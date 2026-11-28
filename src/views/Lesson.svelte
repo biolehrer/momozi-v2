@@ -7,6 +7,7 @@
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import Popup from '../components/Popup.svelte'
+  import RichText from '../components/RichText.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import BuildSentence from '../components/lesson/BuildSentence.svelte'
   import Done from '../components/lesson/Done.svelte'
@@ -52,6 +53,8 @@
     next?: { label: string; go: () => void }
   } | null>(null)
   let confirmExit = $state(false)
+  /** Alltagsszene der Lektion vorab zeigen (lessons.json `scene`); die Runde wird währenddessen vorbereitet */
+  let sceneIntro = $state(!!lesson?.scene)
   let saving = $state(false)
   let error = $state('')
 
@@ -182,6 +185,11 @@
 
   function onkeydown(e: KeyboardEvent) {
     if (confirmExit) return
+    if (sceneIntro && e.key === 'Enter' && !e.repeat) {
+      e.preventDefault()
+      sceneIntro = false
+      return
+    }
     if (e.key === 'Escape') close()
     // kurz warten, damit dieselbe Enter-Taste nicht gleich die Rückmeldung überspringt
     else if (feedback && e.key === 'Enter' && !e.repeat && performance.now() - feedbackAt > 150) {
@@ -229,6 +237,18 @@
       <div class="empty">
         <p>Diese Lektion gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
+      </div>
+    {:else if sceneIntro && lesson?.scene}
+      <div class="scene-intro card-in">
+        <p class="ex-label">Lektion {lesson.number}</p>
+        <h1>{lesson.title}</h1>
+        <p class="scene"><RichText text={lesson.scene} /></p>
+        {#if lesson.goal}<p class="muted goal">{lesson.goal}</p>{/if}
+      </div>
+      <div class="dock bottom">
+        <div class="dock-inner">
+          <button class="btn primary" onclick={() => (sceneIntro = false)}>Los geht’s <kbd class="key">↵</kbd></button>
+        </div>
       </div>
     {:else if !session}
       <p class="muted center loading">Lektion wird vorbereitet …</p>
@@ -371,6 +391,29 @@
   }
   .loading {
     padding-top: 30vh;
+  }
+  .scene-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 8vh;
+  }
+  .scene-intro h1 {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+  .goal {
+    margin: 0;
+  }
+  .scene {
+    margin: 0;
+    padding: 14px 16px;
+    border-left: 4px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    background: var(--surface);
+    font-size: 1.15rem;
+    font-style: italic;
+    line-height: 1.5;
   }
   .empty {
     padding-top: 20vh;
