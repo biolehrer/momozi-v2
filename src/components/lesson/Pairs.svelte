@@ -1,11 +1,13 @@
 <script lang="ts">
-  // Paare finden: Zeichen links, Bedeutung rechts. Ein Fehler zählt für beide beteiligten Wörter.
+  // Paare finden: Zeichen links, Bedeutung rechts (nur die erste Bedeutung, damit die Kacheln gleich groß bleiben).
+  // Ein Fehler zählt für beide beteiligten Wörter.
   import { untrack } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
   import { playKey } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { wordItem } from '../../lib/memory'
+  import { shortMeaning } from '../../lib/lesson/distractors'
   import { shuffle } from '../../lib/rng'
 
   type Pairs = Extract<Exercise, { kind: 'pairs' }>
@@ -52,61 +54,64 @@
 
 <div class="ex">
   <p class="ex-label">Finde die Paare</p>
+  <!-- ein Raster mit gleich hohen Zeilen und gleich breiten Spalten, damit die Kacheln ruhig wirken -->
   <div class="pairs">
-    <div class="col">
-      {#each left as k (k)}
-        {@const w = data.words.get(k)!}
-        <button
-          class="option pair zh"
-          class:selected={selL === k}
-          class:good={matched.includes(k)}
-          class:pop={justMatched === k}
-          class:shake={flash.includes(`l:${k}`)}
-          disabled={matched.includes(k)}
-          onclick={() => pickLeft(k)}
-        >
-          <span class="opt-hz" lang="zh-Hans">{w.s}</span>
-          {#if pinyin}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
-        </button>
-      {/each}
-    </div>
-    <div class="col">
-      {#each right as k (k)}
-        <button
-          class="option pair"
-          class:selected={selR === k}
-          class:good={matched.includes(k)}
-          class:pop={justMatched === k}
-          class:shake={flash.includes(`r:${k}`)}
-          disabled={matched.includes(k)}
-          onclick={() => pickRight(k)}
-        >
-          <span>{data.words.get(k)!.m}</span>
-        </button>
-      {/each}
-    </div>
+    {#each left as k, i (k)}
+      {@const w = data.words.get(k)!}
+      {@const r = right[i]}
+      <button
+        class="option pair zh"
+        style:grid-row={i + 1}
+        class:selected={selL === k}
+        class:good={matched.includes(k)}
+        class:pop={justMatched === k}
+        class:shake={flash.includes(`l:${k}`)}
+        disabled={matched.includes(k)}
+        onclick={() => pickLeft(k)}
+      >
+        <span class="opt-hz" lang="zh-Hans">{w.s}</span>
+        {#if pinyin}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+      </button>
+      <button
+        class="option pair de"
+        style:grid-row={i + 1}
+        class:selected={selR === r}
+        class:good={matched.includes(r)}
+        class:pop={justMatched === r}
+        class:shake={flash.includes(`r:${r}`)}
+        disabled={matched.includes(r)}
+        onclick={() => pickRight(r)}
+      >
+        <span>{shortMeaning(data.words.get(r)!.m)}</span>
+      </button>
+    {/each}
   </div>
 </div>
 
 <style>
   .pairs {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
-    gap: 10px;
-  }
-  .col {
-    display: flex;
-    flex-direction: column;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
     gap: 10px;
   }
   .pair {
-    min-height: 68px;
+    min-height: 72px;
+    padding: 8px 10px;
     justify-content: center;
     text-align: center;
   }
   .pair.zh {
+    grid-column: 1;
     flex-direction: column;
     gap: 0;
+  }
+  .pair.de {
+    grid-column: 2;
+    font-size: 1rem;
+    line-height: 1.25;
+    text-wrap: balance;
+    hyphens: auto;
   }
   .pair .opt-hz {
     font-size: 1.6rem;
