@@ -9,7 +9,8 @@
 //   - Pfad: jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt, Sätze nutzen nur bis dahin gelernte
 //     Wörter, Wiederholungen verweisen nur auf früher Eingeführtes, jedes Wort wird nur einmal neu eingeführt
 //   - Teile einer Lektion: zerlegen ihre Listen der Reihe nach; jeder Teil nutzt nur, was bis zu ihm gelernt ist,
-//     und kein Satz kommt vor dem Teil, der seine Grammatik erklärt
+//     und kein Satz kommt vor dem Teil, der seine Grammatik erklärt; jeder Teil bringt nur eine Handvoll Neues
+//     (Grenzen in part-rules.ts)
 //   - Prüfvermerke: Form und Datum; geprüfte Lektionen nutzen nur geprüfte Grammatik und Zusatzwörter
 //   - Zusatzwortschatz: jedes Zusatzwort hat eine Art (k); vorgezogene HSK-Wörter und Zusatzwörter der Art „wort“
 //     bleiben je Lektion und je Stufe unter einer festen Grenze, Länder, Städte und Sprachen unter einer eigenen
@@ -31,6 +32,7 @@ import { splitNumeric } from '../../src/lib/pinyin.ts'
 import { parseSpoken, plainHanzi, zhPunctuation } from '../../src/lib/sentence.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
+import { checkParts } from './part-rules.ts'
 import { SYLLABLES } from './syllables.ts'
 
 export interface ContentFile {
@@ -57,6 +59,11 @@ export interface CourseInput {
   exceptions?: ReadonlySet<string>
   /** heutiges Datum JJJJ-MM-TT (für Prüfvermerke) */
   today: string
+  /**
+   * Grenzen der Übungsteile (part-rules.ts) nicht prüfen. Nur für die Mini-Kurse in course-rules.test.ts, die für diese
+   * Grenzen zu klein sind; die Grenzen selbst testet part-rules.test.ts. Die Inhaltsprüfung prüft sie immer.
+   */
+  skipPartRules?: boolean
 }
 
 export interface CourseReport {
@@ -646,6 +653,14 @@ export function checkCourse(input: CourseInput): CourseReport {
     // vor dem Teil, der seine Grammatik erklärt
     const partLists = checkPartLists(L)
     c.add(where, partLists)
+    // Wie viel Neues ein Teil bringt (auch ohne parts: dann ist die ganze Lektion ein Teil)
+    if (!partLists.length && !input.skipPartRules) {
+      const wordsOf = (id: string) => {
+        const sw = sentences.get(id)?.s.words
+        return Array.isArray(sw) ? sw : undefined
+      }
+      c.add(where, checkParts(L, partsOf(L), wordsOf, examplesOf))
+    }
     if (L.parts && !partLists.length) {
       const parts = partsOf(L)
       const wordPart = new Map<string, number>()

@@ -148,11 +148,26 @@ Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/l
 - Sätze: Die Wörter ergeben genau die Zeichen; jedes Wort steht in einer Wortliste. `spoken` passt Silbe für Silbe zu den Wörtern; jeder Ton ist der Grundton, der neutrale Ton, eine belegte Lesung oder eine erlaubte Tonänderung (3.-Ton-Sandhi vor einem 3. Ton oder bei Verdopplung, 一 und 不 vor dem folgenden Ton). Satzzeichen in `spoken` passen zu `zh`. `alt` nutzt dieselben Wörter in anderer Folge.
 - Keine doppelten Sätze und keine zwei Sätze mit derselben deutschen Übersetzung, sonst wäre beim Satzbauen unklar, welcher gemeint ist.
 - Pfad: Jedes Wort, jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt. Sätze nutzen nur Wörter, die bis dahin eingeführt sind. `words` stammen aus der Stufe der Lektion, alles andere steht unter `extra`. `review` nennt nur frühere Sätze, `write` nur bekannte Wörter. Jeder Grammatikpunkt hat mindestens zwei eigene Lernsätze in seinem Teil (siehe grammar.json; ohne `parts` in seiner Lektion). Lücken zeigen auf einen Satz der Lektion, und ihre Ablenker sind bekannt und wirklich falsch.
-- Teile: Form (Liste von Objekten mit den erlaubten Listen, kein Teil leer); die Teile ergeben zusammen genau die Listen der Lektion in derselben Reihenfolge. Lern- und Übungssätze eines Teils nutzen nur Wörter aus früheren Lektionen und aus diesem oder früheren Teilen, ebenso die Ablenker seiner Lücken. Kein Satz steht vor dem Teil, der seine Grammatik erklärt (der Satz steht unter den `examples` eines Grammatikpunkts eines späteren Teils). Grenzen wie die Zahl neuer Wörter je Teil kommen aus dem Lehrplan.
+- Teile: Form (Liste von Objekten mit den erlaubten Listen, kein Teil leer); die Teile ergeben zusammen genau die Listen der Lektion in derselben Reihenfolge. Lern- und Übungssätze eines Teils nutzen nur Wörter aus früheren Lektionen und aus diesem oder früheren Teilen, ebenso die Ablenker seiner Lücken. Kein Satz steht vor dem Teil, der seine Grammatik erklärt (der Satz steht unter den `examples` eines Grammatikpunkts eines späteren Teils). Jeder Teil hält die Grenzen aus dem Abschnitt „Übungsteile“ ein; ohne `parts` gilt die ganze Lektion als ein Teil.
 - Zusatzwortschatz: Jedes Zusatzwort hat eine gültige Art (`k`). Die Grenzen aus dem Abschnitt „Zusatzwortschatz“ werden je Lektion und je Stufe eingehalten; Ausnahmen in `scripts/content/extra-exceptions.json` haben einen Grund, gehören zu einer vorhandenen Lektion und werden dort auch gebraucht. Der Stand je Stufe erscheint als Hinweis.
 - Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`. Lektionen ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze oder Grammatikpunkte sind Fehler.
 
-Die Tests dazu stehen in `scripts/content/course-rules.test.ts`.
+Die Tests dazu stehen in `scripts/content/course-rules.test.ts`, für die Grenzen der Übungsteile in `scripts/content/part-rules.test.ts`.
+
+## Übungsteile: wie viel Neues ein Teil bringt
+
+Jede neue Lektion ist in Teile gegliedert (`parts`), ein Teil dauert etwa 5 bis 7 Minuten. Für die Gliederung gelten feste Grenzen; die Inhaltsprüfung kontrolliert sie (`scripts/content/part-rules.ts`):
+
+| Regel | Grenze | Warum |
+| --- | --- | --- |
+| neue Wörter je Teil, Zusatzwörter zählen mit | höchstens 4 | Beim ersten Üben behält man etwa vier neue Dinge auf einmal. Mit fast zehn neuen Wörtern in einer Übung blieb zu wenig hängen. |
+| neue Regeln je Teil | höchstens 1 | Jede Regel bekommt ihre Karte und ihre Sätze für sich. |
+| nach einem Teil mit neuer Regel | ein Teil ohne neue Regel | Die Regel setzt sich, bevor die nächste kommt. Eine Lektion mit drei Regeln hat so mindestens sechs Teile. |
+| eigene Sätze je Teil (Lern- und Übungssätze) | 4 bis 9 | Genug zum Bauen, Hören und Übersetzen, aber nicht länger als etwa 7 Minuten. Dazu kommen Sätze aus früheren Teilen und Lektionen. |
+| Wörter je Lernsatz | mindestens 2 (`BUILD_WORDS_MIN`) | Lernsätze werden gebaut, und beim Satzbau muss es etwas zu bauen geben. Ausdrücke aus einem Wort wie 你好！ sind Übungssätze. |
+| Beispiele einer Regel | nur Wörter bis zu ihrem Teil | Die Regelkarte zeigt alle Beispiele. |
+
+Wiederholungen und Tests führen nichts Neues ein; ihre Teile haben je etwa 8 Wiederholungssätze. Dass kein Satz eine Regel vor ihrer Erklärung nutzt, prüft die Inhaltsprüfung über die `examples` (Abschnitt „Inhaltsprüfung“). Bei Regeln über die Wortstellung (Ort + 有, Verb 不 Verb, Zeit vor dem Verb, mehrere Verben hintereinander) steht nicht jeder passende Satz unter den `examples`; solche Sätze ordnet der Lehrplan beim Schreiben von Hand einem Teil nach der Regel zu.
 
 ## Wie eine Lektion abläuft
 
