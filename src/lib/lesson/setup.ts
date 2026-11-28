@@ -1,12 +1,21 @@
 // Eine Übungsrunde zusammenstellen: Lektion aus dem Pfad oder freie Wiederholung aus der Lernkartei.
 // Hier entscheidet sich, welche Wörter und Sätze als Ablenker taugen (nur bis dahin Gelerntes zuerst) und was aus
 // der Lernkartei mit in die Lektion kommt. Reine Rechenlogik ohne Svelte-Zustand.
-import { introducedSentencesOf, knownBefore, newWordsOf, sentencesBefore, type GrammarPoint, type PathLesson, type Sentence } from '../content.ts'
+import {
+  introducedSentencesOf,
+  knownBefore,
+  newWordsOf,
+  partsOf,
+  sentencesBefore,
+  type GrammarPoint,
+  type PathLesson,
+  type Sentence,
+} from '../content.ts'
 import { pickForReview, type MemoryItem } from '../memory.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import type { Exercise } from './exercises.ts'
-import { planLesson, planPractice, type PlanContext, type ReviewSet } from './plan.ts'
+import { LESSON_SECONDS, PART_SECONDS, planLesson, planPractice, planReview, type PlanContext, type ReviewSet } from './plan.ts'
 
 export interface CourseIndex {
   path: readonly PathLesson[]
@@ -32,6 +41,14 @@ const LESSON_REVIEW_SENTENCES = 3
 export const REVIEW_ITEMS = 12
 export const REVIEW_SIZE = 16
 const PRACTICE_LESSON_SIZE = 24
+/** gemischte Runde einer geschafften Lektion mit Teilen: so viele Sätze daraus */
+const MIX_SENTENCES = 8
+
+/**
+ * Was eine Runde zu einer Lektion übt: einen Teil (Index ab 0) oder, wenn die Lektion mit allen Teilen geschafft ist,
+ * eine gemischte Wiederholung der ganzen Lektion („mix“; bei einer Lektion ohne Teile die Lektion noch einmal)
+ */
+export type LessonRound = number | 'mix'
 
 const isWord = (id: string) => id.startsWith('w:')
 const isSentence = (id: string) => id.startsWith('s:')
@@ -42,10 +59,25 @@ export function splitItems(items: readonly MemoryItem[], allowed: (id: string) =
   return { words: ok.filter((i) => isWord(i.id)).map((i) => i.id.slice(2)), sentences: ok.filter((i) => isSentence(i.id)).map((i) => i.id.slice(2)) }
 }
 
-function context(c: CourseIndex, known: ReadonlySet<string>, first: readonly string[], sentences: string[], level: number, audio: AudioCheck, rng: Rng): PlanContext {
+/**
+ * Was eine Runde braucht. Ablenker: erst `first`, dann Bekanntes, dann weitere Wörter der Stufe außer `later` (Wörter
+ * späterer Teile derselben Lektion: sie sollen nicht als falsche Antwort auftauchen, kurz bevor man sie lernt).
+ */
+function context(
+  c: CourseIndex,
+  known: ReadonlySet<string>,
+  first: readonly string[],
+  sentences: string[],
+  level: number,
+  audio: AudioCheck,
+  rng: Rng,
+  later: ReadonlySet<string> = new Set(),
+): PlanContext {
   const isName = (k: string) => !!c.names?.has(k)
   const knownList = [...known].filter((k) => !isName(k))
-  const rest = (c.levelWords.get(level) ?? []).filter((k) => !known.has(k))
+  const rest = (c.levelWords.get(level) ?? []).filter((k) => !known.has(k) && !later.has(k))
+  // zusammengesetzte Wörter im Wechsel ganz und zerlegt, angefangen mit ganz
+  let split = true
   return {
     word: (k) => c.words.get(k),
     sentence: (id) => c.sentences.get(id),
@@ -59,42 +91,88 @@ function context(c: CourseIndex, known: ReadonlySet<string>, first: readonly str
     wordPool: [...first.filter((k) => !isName(k)), ...shuffle(knownList.filter((k) => !first.includes(k)), rng), ...shuffle(rest, rng)],
     tilePool: knownList,
     sentencePool: sentences,
+    splitTiles: () => (split = !split),
     rng,
   }
 }
 
-/** Übungen für die Lektion an Stelle `index` des Pfads */
-export function planForLesson(c: CourseIndex, index: number, items: readonly MemoryItem[], now: number, audio: AudioCheck, seed: number): Exercise[] {
+/** Wörter der Sätze in Satzfolge, ohne doppelte */
+function wordsOfSentences(c: CourseIndex, ids: readonly string[]): string[] {
+  return [...new Set(ids.flatMap((id) => c.sentences.get(id)?.words ?? []))]
+}
+
+/**
+ * Übungen für die Lektion an Stelle `index` des Pfads: einen Teil (`round`, ab 0) oder die gemischte Runde einer
+ * geschafften Lektion. Bekannt sind die Wörter und Sätze bis einschließlich dieses Teils.
+ */
+export function planForLesson(
+  c: CourseIndex,
+  index: number,
+  items: readonly MemoryItem[],
+  now: number,
+  audio: AudioCheck,
+  seed: number,
+  round: LessonRound = 0,
+): Exercise[] {
   const lesson = c.path[index]
   const rng = makeRng(seed)
+  const parts = partsOf(lesson)
+  const multi = parts.length > 1
+  const mix = round === 'mix' && multi
+  const at = mix ? parts.length - 1 : Math.min(Math.max(0, round === 'mix' ? 0 : round), parts.length - 1)
+  const part = parts[at]
+  const reached = parts.slice(0, at + 1)
   const before = knownBefore(c.path, index)
-  const fresh = newWordsOf(lesson)
-  const known = new Set([...before, ...fresh])
+  const fresh = mix ? newWordsOf(lesson) : newWordsOf(part)
+  const known = new Set([...before, ...reached.flatMap(newWordsOf)])
   const earlier = sentencesBefore(c.path, index)
-  const sentencePool = [...introducedSentencesOf(lesson), ...lesson.review, ...[...earlier].reverse()]
-  const ctx = context(c, known, fresh, [...new Set(sentencePool)], lesson.level, audio, rng)
+  // Ablenker beim Übersetzen: Sätze bis zu diesem Teil zuerst; spätere Teile nur als deutscher Text unter den Antworten
+  const sentencePool = [
+    ...reached.flatMap(introducedSentencesOf),
+    ...reached.flatMap((p) => p.review),
+    ...parts.slice(at + 1).flatMap(introducedSentencesOf),
+    ...[...earlier].reverse(),
+  ]
+  const later = new Set(parts.slice(at + 1).flatMap(newWordsOf))
+  const ctx = context(c, known, fresh, [...new Set(sentencePool)], lesson.level, audio, rng, later)
+  // Wiederholung: Wörter aus den bisherigen Lektionen der Einheit, Test: aus der ganzen Stufe (Namen fragt der Plan
+  // nicht ab)
+  const scopeWords = () => {
+    const inScope = (l: PathLesson) => (lesson.kind === 'test' ? l.level === lesson.level : l.unitId === lesson.unitId)
+    return c.path.slice(0, index + 1).filter(inScope).flatMap(newWordsOf)
+  }
+
+  if (mix) {
+    // gemischte Runde: eine Auswahl der Sätze der Lektion (jedes Mal eine andere) mit ihren Wörtern
+    const pool = lesson.kind === 'neu' ? introducedSentencesOf(lesson) : lesson.review
+    const chosen = shuffle(pool, rng).slice(0, MIX_SENTENCES)
+    const words = lesson.kind === 'neu' ? [...shuffle(newWordsOf(lesson), rng), ...wordsOfSentences(c, chosen)] : [...shuffle(wordsOfSentences(c, chosen), rng), ...shuffle(scopeWords(), rng)]
+    return planReview({ sentences: chosen, words }, ctx)
+  }
 
   if (lesson.kind !== 'neu') {
-    // Wiederholung: Wörter aus den bisherigen Lektionen der Einheit, Test: aus der ganzen Stufe (Namen fragt der Plan
-    // nicht ab). Sätze aus `review`, gemischt: Gibt es mehr, als in eine Runde passen, bringt jeder Durchgang eine
-    // andere Auswahl.
-    const inScope = (l: PathLesson) => (lesson.kind === 'test' ? l.level === lesson.level : l.unitId === lesson.unitId)
-    const scopeWords = c.path.slice(0, index + 1).filter(inScope).flatMap(newWordsOf)
-    return planPractice(
-      { words: [], sentences: shuffle(lesson.review, rng) },
-      ctx,
-      { words: shuffle(scopeWords, rng), sentences: [] },
-      PRACTICE_LESSON_SIZE,
-    )
+    // Teil einer Wiederholung oder eines Tests: seine Sätze verstehen und bauen, dazu ihre Wörter
+    if (multi) return planReview({ sentences: shuffle(part.review, rng), words: [...shuffle(wordsOfSentences(c, part.review), rng), ...shuffle(scopeWords(), rng)] }, ctx)
+    // ohne Teile: Sätze aus `review`, gemischt; gibt es mehr, als in eine Runde passen, bringt jeder Durchgang eine
+    // andere Auswahl
+    return planPractice({ words: [], sentences: shuffle(lesson.review, rng) }, ctx, { words: shuffle(scopeWords(), rng), sentences: [] }, PRACTICE_LESSON_SIZE)
   }
 
   const earlierSet = new Set(earlier)
   const due = pickForReview(items, LESSON_REVIEW_WORDS + LESSON_REVIEW_SENTENCES + 6, now, false)
   const review = splitItems(due, (id) => (isWord(id) ? before.has(id.slice(2)) : earlierSet.has(id.slice(2))))
-  return planLesson(lesson, ctx, {
-    words: review.words.slice(0, LESSON_REVIEW_WORDS),
-    sentences: review.sentences.slice(0, LESSON_REVIEW_SENTENCES),
-  })
+  const previous = parts.slice(0, at)
+  return planLesson(
+    part,
+    ctx,
+    { words: review.words.slice(0, LESSON_REVIEW_WORDS), sentences: review.sentences.slice(0, LESSON_REVIEW_SENTENCES) },
+    {
+      seconds: multi ? PART_SECONDS : LESSON_SECONDS,
+      keepAll: multi,
+      // aus früheren Teilen der Lektion: der letzte Teil zuerst
+      earlier: { sentences: [...previous].reverse().flatMap((p) => shuffle(introducedSentencesOf(p), rng)), words: shuffle(previous.flatMap(newWordsOf), rng) },
+    },
+  )
 }
 
 /**

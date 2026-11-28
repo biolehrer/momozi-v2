@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { buildPath, isReviewed, knownBefore, sentencesBefore, type LessonFile, type Lesson } from './content'
-import { currentLevel, lessonStates, lessonXp, levelSummaries } from './progress'
+import { currentLevel, finishPart, lessonStates, lessonXp, levelSummaries, partsDone } from './progress'
+import type { LessonProgress } from './types'
 
 const R = { by: 'Claude', date: '2026-11-28' }
 const lesson = (id: string, extra: Partial<Lesson> = {}): Lesson => ({
@@ -78,17 +79,62 @@ describe('XP und Stufen', () => {
     expect(lessonXp('neu', true)).toBe(5)
     expect(lessonXp('test', true)).toBe(10)
   })
+  const done = (id: string): [string, LessonProgress] => [id, { lessonId: id, level: 1, xp: 10, doneAt: 1, lastAt: 1, count: 1 }]
   it('Stand je Stufe aus den abgeschlossenen Lektionen', () => {
-    const s = levelSummaries(path, new Set(['h1-l01', 'h1-l03']), [1, 2, 3])
+    const s = levelSummaries(path, new Map([done('h1-l01'), done('h1-l03')]), [1, 2, 3])
     expect(s).toEqual([
       { level: 1, lessons: 3, done: 2, xp: 20, maxXp: 30 },
       { level: 2, lessons: 1, done: 0, xp: 0, maxXp: 10 },
       { level: 3, lessons: 0, done: 0, xp: 0, maxXp: 0 },
     ])
   })
+  it('Lektionen mit Teilen: XP je Teil, abgeschlossen erst mit allen Teilen', () => {
+    const files = structuredClone(FILES)
+    files[1].units[0].lessons[0].parts = [{ words: ['a|a1'] }, { sentences: ['s1'] }, {}]
+    const p = buildPath(files)
+    const half: [string, LessonProgress] = ['h1-l01', { lessonId: 'h1-l01', level: 1, xp: 20, parts: 2, lastAt: 1, count: 2 }]
+    expect(levelSummaries(p, new Map([half]), [1])[0]).toEqual({ level: 1, lessons: 3, done: 0, xp: 20, maxXp: 50 })
+    expect(levelSummaries(p, new Map([done('h1-l01')]), [1])[0]).toEqual({ level: 1, lessons: 3, done: 1, xp: 30, maxXp: 50 })
+  })
   it('aktuelle Stufe', () => {
     expect(currentLevel(path, new Set())).toBe(1)
     expect(currentLevel(path, new Set(['h1-l01', 'h1-l02', 'h1-l03']))).toBe(2)
     expect(currentLevel(path, new Set(path.map((l) => l.id)))).toBe(2)
+  })
+})
+
+describe('Teile einer Lektion', () => {
+  const L = { id: 'l1', level: 1, kind: 'neu' as const, parts: [{}, {}, {}] }
+  it('geschaffte Teile: alte Einträge und abgeschlossene Lektionen zählen ganz', () => {
+    expect(partsDone(undefined, 3)).toBe(0)
+    expect(partsDone({ parts: 1 }, 3)).toBe(1)
+    expect(partsDone({ parts: 5 }, 3)).toBe(3)
+    expect(partsDone({ doneAt: 1 }, 3)).toBe(3)
+    expect(partsDone({ parts: 1, doneAt: 1 }, 4)).toBe(4)
+  })
+  it('der nächste offene Teil bringt volle XP, erst der letzte schließt die Lektion ab', () => {
+    const a = finishPart(undefined, L, 0, 100)
+    expect(a).toMatchObject({ xp: 10, fresh: true, done: 1, total: 3, complete: false })
+    expect(a.record).toEqual({ lessonId: 'l1', level: 1, xp: 10, parts: 1, lastAt: 100, count: 1 })
+    const b = finishPart(a.record, L, 1, 200)
+    const c = finishPart(b.record, L, 2, 300)
+    expect(c).toMatchObject({ xp: 10, fresh: true, done: 3, complete: true })
+    expect(c.record).toMatchObject({ xp: 30, parts: 3, doneAt: 300, lastAt: 300, count: 3 })
+  })
+  it('Wiederholen (gemischte Runde oder schon geschaffter Teil): halbe XP, kein neuer Teil', () => {
+    const a = finishPart(undefined, L, 0, 100)
+    const again = finishPart(a.record, L, 0, 200)
+    expect(again).toMatchObject({ xp: 5, fresh: false, done: 1, complete: false })
+    const finished: LessonProgress = { lessonId: 'l1', level: 1, xp: 10, doneAt: 50, lastAt: 50, count: 1 }
+    const mix = finishPart(finished, L, 'mix', 400)
+    expect(mix).toMatchObject({ xp: 5, fresh: false, done: 3, complete: true })
+    expect(mix.record).toMatchObject({ xp: 15, doneAt: 50, lastAt: 400, count: 2 })
+  })
+  it('Lektion ohne Teile: ein Teil, wie bisher', () => {
+    const one = { id: 'l2', level: 1, kind: 'test' as const }
+    const a = finishPart(undefined, one, 0, 100)
+    expect(a).toMatchObject({ xp: 20, fresh: true, complete: true })
+    expect(a.record.doneAt).toBe(100)
+    expect(finishPart(a.record, one, 'mix', 200)).toMatchObject({ xp: 10, fresh: false })
   })
 })

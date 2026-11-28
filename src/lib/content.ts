@@ -54,9 +54,32 @@ export interface Lesson {
   review: string[]
   /** Wörter, deren Zeichen in dieser Lektion geschrieben werden (Schreibübung folgt) */
   write?: string[]
+  /** Lückenübungen; jede gehört zum Teil, der ihren Satz enthält */
   drills?: Drill[]
+  /**
+   * Gliederung in Teile, kurze Übungseinheiten, die man einzeln durchläuft (etwa 5 bis 7 Minuten). Die Teile zerlegen
+   * die Listen der Lektion der Reihe nach: words (extra, grammar, sentences, practice, review) aller Teile
+   * hintereinander ergeben genau die Liste der Lektion. Ohne `parts` ist die ganze Lektion ein Teil. Lesen über partsOf.
+   */
+  parts?: LessonPart[]
   reviewed?: Reviewed
 }
+
+/** Teil einer Lektion, wie er in lessons.json steht: dieselben Listen wie die Lektion, fehlende sind leer */
+export interface LessonPart {
+  words?: string[]
+  extra?: string[]
+  grammar?: string[]
+  sentences?: string[]
+  practice?: string[]
+  review?: string[]
+}
+
+/** Listen, die die Teile einer Lektion unter sich aufteilen (in dieser Reihenfolge geprüft und angezeigt) */
+export const PART_LISTS = ['words', 'extra', 'grammar', 'sentences', 'practice', 'review'] as const
+
+/** Teil einer Lektion mit allen Listen und seinen Lückenübungen */
+export type Part = Required<LessonPart> & { drills: Drill[] }
 
 export interface Unit {
   id: string
@@ -175,9 +198,35 @@ export function insertKind(title: string): { label: 'Grammatik' | 'Kultur'; titl
   return m ? { label: 'Kultur', title: m[1] } : { label: 'Grammatik', title }
 }
 
-/** Alle neuen Wörter einer Lektion: HSK-Wörter und Zusatzwörter */
-export function newWordsOf(lesson: Pick<Lesson, 'words' | 'extra'>): string[] {
+/** Alle neuen Wörter einer Lektion (oder eines Teils): HSK-Wörter und Zusatzwörter */
+export function newWordsOf(lesson: { readonly words: readonly string[]; readonly extra?: readonly string[] }): string[] {
   return [...lesson.words, ...(lesson.extra ?? [])]
+}
+
+/** Zahl der Teile einer Lektion (ohne `parts`: 1) */
+export function partCount(lesson: Pick<Lesson, 'parts'>): number {
+  return lesson.parts?.length || 1
+}
+
+/**
+ * Die Teile einer Lektion mit allen Listen (fehlende leer). Ohne `parts` ist die ganze Lektion ein Teil. Jede
+ * Lückenübung kommt in den ersten Teil, der ihren Satz enthält (sentences, practice oder review).
+ */
+export function partsOf(lesson: Pick<Lesson, (typeof PART_LISTS)[number] | 'drills' | 'parts'>): Part[] {
+  const source: readonly LessonPart[] = lesson.parts?.length ? lesson.parts : [lesson]
+  const parts: Part[] = source.map((p) => ({
+    words: p.words ?? [],
+    extra: p.extra ?? [],
+    grammar: p.grammar ?? [],
+    sentences: p.sentences ?? [],
+    practice: p.practice ?? [],
+    review: p.review ?? [],
+    drills: [],
+  }))
+  for (const d of lesson.drills ?? []) {
+    parts.find((p) => p.sentences.includes(d.s) || p.practice.includes(d.s) || p.review.includes(d.s))?.drills.push(d)
+  }
+  return parts
 }
 
 /** Alle Sätze, die eine Lektion einführt */

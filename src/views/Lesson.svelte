@@ -1,5 +1,7 @@
 <script lang="ts">
-  // Eine Lektion (#/lektion?id=…) oder die freie Wiederholung (#/wiederholen) als Vollbild ohne Tab-Leiste.
+  // Ein Teil einer Lektion (#/lektion?id=…) oder die freie Wiederholung (#/wiederholen) als Vollbild ohne Tab-Leiste.
+  // Dran ist der nächste offene Teil der Lektion (oder der aus teil=…, ab 1, wenn er schon offen ist); ist die Lektion
+  // mit allen Teilen geschafft, eine gemischte Runde aus der ganzen Lektion.
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
   // (Fehler kommen später noch einmal, der Balken hat ein festes Ziel), lib/progress.svelte.ts speichert am Ende.
   // Wer mittendrin abbricht, verliert nur diese Runde.
@@ -19,11 +21,11 @@
   import WordIntro from '../components/lesson/WordIntro.svelte'
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
   import { course } from '../lib/course.svelte'
-  import type { LessonKind } from '../lib/content'
+  import { partCount, type LessonKind } from '../lib/content'
   import type { Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
-  import { planForLesson, planForReview } from '../lib/lesson/setup'
-  import { levelSummaries } from '../lib/progress'
+  import { planForLesson, planForReview, type LessonRound } from '../lib/lesson/setup'
+  import { levelSummaries, partsDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishReview, progress } from '../lib/progress.svelte'
   import { seedFrom } from '../lib/rng'
   import { back, go, route } from '../lib/router.svelte'
@@ -35,6 +37,11 @@
   const lessonId = route.query.get('id') ?? ''
   const index = isReview ? -1 : data.path.findIndex((l) => l.id === lessonId)
   const lesson = index >= 0 ? data.path[index] : undefined
+  const totalParts = lesson ? partCount(lesson) : 1
+  const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
+  const asked = Number(route.query.get('teil') ?? '') - 1
+  const round: LessonRound =
+    Number.isInteger(asked) && asked >= 0 && asked < totalParts && asked <= doneBefore ? asked : doneBefore >= totalParts ? 'mix' : doneBefore
 
   let session = $state.raw<Session | null>(null)
   /** die Übung, die gerade zu sehen ist (bleibt bei der Rückmeldung stehen, während die Runde schon weiterzählt) */
@@ -49,6 +56,7 @@
     answered: number
     streakStarted: boolean
     level?: { level: number; xp: number; maxXp: number; done: number; lessons: number }
+    parts?: { done: number; total: number }
     next?: { label: string; go: () => void }
   } | null>(null)
   let confirmExit = $state(false)
@@ -77,7 +85,7 @@
     const items = [...progress.items.values()]
     const seed = seedFrom(`${lessonId}:${Date.now()}`)
     const plan = lesson
-      ? planForLesson(data, index, items, Date.now(), check, seed)
+      ? planForLesson(data, index, items, Date.now(), check, seed, round)
       : isReview
         ? planForReview(data, reached(), items, Date.now(), check, seed)
         : []
@@ -143,16 +151,22 @@
     const r = { first: session.first, correct: session.correct, answered: session.answered }
     try {
       if (lesson) {
-        const res = await finishLesson(lesson, r)
+        const res = await finishLesson(lesson, round, r)
         const nextLesson = data.path[index + 1]
+        const id = encodeURIComponent(lesson.id)
         finished = {
-          title: res.firstTime ? DONE_TITLE[lesson.kind] : 'Noch einmal geübt!',
+          title: !res.fresh ? 'Noch einmal geübt!' : res.complete ? DONE_TITLE[lesson.kind] : `Teil ${res.done} von ${res.total} geschafft!`,
           xp: res.xp,
           correct: r.correct,
           answered: r.answered,
           streakStarted: !before,
-          level: levelSummaries(data.path, doneLessons(), [lesson.level])[0],
-          next: nextLesson ? { label: 'Nächste Lektion', go: () => go(`/lektion?id=${nextLesson.id}`, { replace: true }) } : undefined,
+          level: levelSummaries(data.path, progress.lessons, [lesson.level])[0],
+          parts: res.total > 1 ? { done: res.done, total: res.total } : undefined,
+          next: !res.complete
+            ? { label: `Weiter mit Teil ${res.done + 1}`, go: () => go(`/lektion?id=${id}&teil=${res.done + 1}`, { replace: true }) }
+            : nextLesson
+              ? { label: 'Nächste Lektion', go: () => go(`/lektion?id=${encodeURIComponent(nextLesson.id)}`, { replace: true }) }
+              : undefined,
         }
       } else {
         const res = await finishReview(r)
@@ -191,7 +205,9 @@
   }
 
   const pinyin = $derived(app.settings.showPinyin)
-  const title = lesson ? `Lektion ${lesson.number}: ${lesson.title}` : 'Wiederholen'
+  const title = lesson
+    ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 && round !== 'mix' ? ` · Teil ${round + 1} von ${totalParts}` : ''}`
+    : 'Wiederholen'
   const asWord = (ex: Exercise) => (ex.kind === 'word-choice' ? data.words.get(ex.key) : undefined)
   const asSentence = (ex: Exercise) => (ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' ? data.sentences.get(ex.id) : undefined)
 </script>

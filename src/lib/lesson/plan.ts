@@ -1,7 +1,9 @@
 // Ablauf einer Lektion: Aus den Lerninhalten entsteht eine feste Folge von Übungen (gleicher Startwert, gleiche
 // Folge). Reine Rechenlogik ohne Svelte-Zustand, damit sie sich testen lässt.
 //
-// Neue Lektion („neu“):
+// Eine Lektion besteht aus Teilen (content.ts, partsOf), kurzen Einheiten, die man einzeln durchläuft. Jeder Teil ist
+// auf eine Richtzeit ausgelegt (PART_SECONDS, etwa 6 Minuten bei gemütlichem Tempo, geschätzt je Übungsart).
+// Ein Teil einer neuen Lektion („neu“):
 //   1. neue Wörter in Dreiergruppen: vorstellen, dann gleich abfragen (Bedeutung, Hören, Zeichen im Wechsel)
 //   2. Paare finden mit den neuen Wörtern
 //   3. je Grammatikpunkt (auch Kultur-Einschübe): erklären, dann gleich seine Lernsätze vorstellen und bauen, erst
@@ -9,16 +11,21 @@
 //      (content.ts), dieselbe Zuordnung, mit der die Inhaltsprüfung mindestens zwei Sätze je Punkt verlangt. So folgt
 //      nie eine Erklärung direkt auf die andere, und kein Satz wird vor der Regel gebaut, die er zeigt.
 //   4. übrige Lernsätze: vorstellen, dann aus Bausteinen bauen
-//   5. Übungsblock gemischt: Übungssätze (bauen, übersetzen, hören), Lücken, Lernsätze noch einmal anders,
-//      Wiederholung früherer Sätze und Wörter
-// Wiederholung, Test und die freie Wiederholung im Pfad: nur der gemischte Übungsblock aus früher Gelerntem.
+//   5. Übungsblock in zwei Phasen, erst verstehen (übersetzen, hören), dann bilden (bauen, Lücken): jeder Satz des
+//      Teils in zwei bis drei Formen, dazu Sätze aus früheren Teilen der Lektion, Wiederholungssätze und Fälliges aus
+//      der Lernkartei, so viel in die Richtzeit passt, Wichtiges zuerst (fill). Jeder Übungssatz und jede Lücke des
+//      Teils kommt mindestens einmal vor.
+// Teile von Wiederholungen und Tests und die gemischte Runde einer geschafften Lektion (planReview): jeden Satz
+// verstehen und bauen, dazu Wörter. Freie Wiederholung im Pfad und Wiederholungen ohne Teile: planPractice.
+// Gebaut werden nur Sätze aus mindestens zwei Wörtern: Ein Wort allein ist kein Satz und ein einzelner Baustein keine
+// Aufgabe. Zusammengesetzte Wörter liegen im Übungsblock im Wechsel ganz oder zerlegt als Bausteine (你好 oder 你 + 好).
 // Namen (Zusatzwörter mit k: "name") werden nur vorgestellt und kommen dann in Sätzen vor: keine Wortabfrage, keine
 // Paare, keine Ablenker.
-import { newWordsOf, sentencesByGrammar, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
+import { newWordsOf, sentencesByGrammar, type Drill, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
 import { shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
-import { buildTiles, sameMeaning, translationOptions, wordOptions } from './distractors.ts'
-import type { Exercise } from './exercises.ts'
+import { buildTiles, canSplit, sameMeaning, translationOptions, wordOptions } from './distractors.ts'
+import type { Exercise, ExerciseKind } from './exercises.ts'
 
 export interface PlanContext {
   word: (key: string) => Word | undefined
@@ -36,6 +43,11 @@ export interface PlanContext {
   tilePool: string[]
   /** bekannte Sätze für Übersetzungs-Ablenker, bevorzugte zuerst */
   sentencePool: string[]
+  /**
+   * Zerlegt dieser Satzbau zusammengesetzte Wörter in bekannte Wörter (你好 → 你 + 好)? Gefragt wird nur bei Sätzen,
+   * in denen sich etwas zerlegen lässt; die Antwort wechselt bei jedem Aufruf. Fehlt es, bleiben die Wörter ganz.
+   */
+  splitTiles?: () => boolean
   rng: Rng
 }
 
@@ -45,12 +57,56 @@ export interface ReviewSet {
   sentences: string[]
 }
 
+/** Was ein Teil einer neuen Lektion einführt und übt: ein Teil aus partsOf oder eine Lektion ohne Teile */
+export type PartInput = Pick<Lesson, 'words' | 'grammar' | 'sentences' | 'practice' | 'review'> & {
+  extra?: readonly string[]
+  drills?: readonly Drill[]
+}
+
+export interface PartOptions {
+  /** Richtzeit in Sekunden: PART_SECONDS, für eine Lektion ohne Teile LESSON_SECONDS */
+  seconds?: number
+  /** jeder Übungssatz und jede Lücke mindestens einmal, auch wenn die Richtzeit dafür nicht reicht */
+  keepAll?: boolean
+  /** Sätze und Wörter aus früheren Teilen der Lektion, bevorzugte zuerst: festigen, solange Zeit ist */
+  earlier?: ReviewSet
+}
+
+/** Geschätzte Sekunden je Übungsart bei gemütlichem Tempo: lesen, hören, antworten, Rückmeldung lesen */
+export const SECONDS: Readonly<Record<ExerciseKind, number>> = {
+  'word-intro': 8,
+  'word-choice': 7,
+  pairs: 25,
+  grammar: 45,
+  'sentence-intro': 12,
+  build: 20,
+  translate: 12,
+  gap: 12,
+}
+/** Richtzeit eines Lektionsteils: etwa 6 Minuten bei gemütlichem Tempo; wer schnell ist, braucht etwa die Hälfte */
+export const PART_SECONDS = 360
+/** Richtzeit einer Lektion ohne Teile, etwa 10 Minuten */
+export const LESSON_SECONDS = 600
+/** Sätze aus früheren Teilen der Lektion, die ein Teil noch einmal übt */
+const EARLIER_SENTENCES = 4
+/** Wortabfragen in einer Wiederholungsrunde (planReview) höchstens, auch wenn noch Zeit wäre */
+const REVIEW_WORDS = 12
+
 const WORD_OPTIONS = 4
 const TRANSLATE_OPTIONS = 3
 const GROUP = 3
 const PAIRS_MAX = 5
-/** Obergrenze einer Lektion (ohne Wiederholungen von Fehlern), damit sie in etwa 10 Minuten passt */
-const MAX_EXERCISES = 40
+const NONE: ReviewSet = { words: [], sentences: [] }
+
+/** geschätzte Dauer einer Folge von Übungen in Sekunden (ohne Wiederholungen von Fehlern) */
+export function secondsOf(exercises: readonly Exercise[]): number {
+  return exercises.reduce((n, e) => n + SECONDS[e.kind], 0)
+}
+
+/** Satzbau braucht mindestens zwei Wörter: Ein Wort allein ist kein Satz, ein einzelner Baustein nichts zu bauen */
+export function canBuild(s: Pick<Sentence, 'words'>): boolean {
+  return s.words.length >= 2
+}
 
 function wordChoice(key: string, mode: 'zh-de' | 'de-zh' | 'audio-zh', ctx: PlanContext): Exercise {
   const m = mode === 'audio-zh' && !ctx.wordAudio(key) ? 'de-zh' : mode
@@ -76,40 +132,127 @@ function translate(s: Sentence, prompt: 'zh' | 'audio', ctx: PlanContext): Exerc
   return { kind: 'translate', id: s.id, prompt: p, options: translationOptions(s, ctx.sentencePool, ctx.sentence, TRANSLATE_OPTIONS, ctx.rng) }
 }
 
-function build(s: Sentence, prompt: 'de' | 'audio', extra: number, ctx: PlanContext): Exercise {
+/**
+ * Satz aus Bausteinen bauen; ein Satz aus nur einem Wort wird stattdessen übersetzt. `alternate`: zusammengesetzte
+ * Wörter im Wechsel zerlegen (ctx.splitTiles), sonst bleiben sie ganz.
+ */
+function build(s: Sentence, prompt: 'de' | 'audio', extra: number, ctx: PlanContext, alternate = false): Exercise {
+  if (!canBuild(s)) return translate(s, prompt === 'audio' ? 'audio' : 'zh', ctx)
   const p = prompt === 'audio' && !ctx.sentenceAudio(s.id) ? 'de' : prompt
-  return { kind: 'build', id: s.id, prompt: p, tiles: buildTiles(s, ctx.tilePool, ctx.word, extra, ctx.rng) }
+  const split = alternate && !!ctx.splitTiles && canSplit(s, ctx.tilePool, ctx.word) && ctx.splitTiles()
+  return { kind: 'build', id: s.id, prompt: p, tiles: buildTiles(s, ctx.tilePool, ctx.word, extra, ctx.rng, split) }
+}
+
+/**
+ * Formen einer Satzübung: R Übersetzung zum gelesenen Satz wählen, H zum gehörten, B nach der Übersetzung bauen,
+ * D nach dem Gehörten bauen
+ */
+type Form = 'R' | 'H' | 'B' | 'D'
+
+/** Form `f`, wenn sie für den Satz geht: ohne Aufnahme nichts zum Hören, ein einzelnes Wort wird übersetzt statt gebaut */
+function formFor(s: Sentence, f: Form, ctx: PlanContext): Form {
+  const audio = ctx.sentenceAudio(s.id)
+  const g: Form = audio ? f : f === 'H' ? 'R' : f === 'D' ? 'B' : f
+  if (canBuild(s)) return g
+  return g === 'D' && audio ? 'H' : g === 'B' || g === 'D' ? 'R' : g
+}
+
+function sentenceForm(s: Sentence, f: Form, ctx: PlanContext): Exercise {
+  switch (f) {
+    case 'R':
+      return translate(s, 'zh', ctx)
+    case 'H':
+      return translate(s, 'audio', ctx)
+    case 'B':
+      return build(s, 'de', 2, ctx, true)
+    default:
+      return build(s, 'audio', 1, ctx, true)
+  }
 }
 
 /** Satzübung im Wechsel der Formen; `i` wählt die Form */
-const SENTENCE_FORMS = ['build-de', 'translate-zh', 'translate-audio', 'build-audio'] as const
+const ROTATION: readonly Form[] = ['B', 'R', 'H', 'D']
 function sentenceExercise(s: Sentence, i: number, ctx: PlanContext): Exercise {
-  switch (SENTENCE_FORMS[i % SENTENCE_FORMS.length]) {
-    case 'build-de':
-      return build(s, 'de', 2, ctx)
-    case 'translate-zh':
-      return translate(s, 'zh', ctx)
-    case 'translate-audio':
-      return translate(s, 'audio', ctx)
-    default:
-      return build(s, 'audio', 1, ctx)
-  }
+  return sentenceForm(s, formFor(s, ROTATION[i % ROTATION.length], ctx), ctx)
 }
 
 const WORD_MODES = ['zh-de', 'audio-zh', 'de-zh'] as const
 
 /**
- * Übungsblock mischen, ohne dass dieselbe Übungsart oder derselbe Satz direkt hintereinander kommt (soweit möglich)
+ * Übungsblock mischen, ohne dass derselbe Satz oder dieselbe Übungsart direkt hintereinander kommt (soweit möglich;
+ * derselbe Satz zählt mehr)
  */
 export function mixBlock(items: readonly Exercise[], rng: Rng): Exercise[] {
   const out = shuffle(items, rng)
-  const clash = (a: Exercise, b: Exercise) => a.kind === b.kind || ('id' in a && 'id' in b && a.id === b.id)
-  for (let i = 1; i < out.length; i++) {
-    if (!clash(out[i - 1], out[i])) continue
-    const j = out.findIndex((e, k) => k > i && !clash(out[i - 1], e) && (k + 1 >= out.length || !clash(out[i], out[k + 1])))
-    if (j > 0) [out[i], out[j]] = [out[j], out[i]]
+  const sameSentence = (a: Exercise, b: Exercise) => 'id' in a && 'id' in b && a.id === b.id
+  const similar = (a: Exercise, b: Exercise) => a.kind === b.kind || sameSentence(a, b)
+  for (const clash of [sameSentence, similar]) {
+    for (let i = 1; i < out.length; i++) {
+      if (!clash(out[i - 1], out[i])) continue
+      const j = out.findIndex(
+        (e, k) =>
+          k > i &&
+          !clash(out[i - 1], e) &&
+          (k + 1 >= out.length || !clash(out[i], out[k + 1])) &&
+          (k - 1 === i || !sameSentence(out[k - 1], out[i])),
+      )
+      if (j > 0) [out[i], out[j]] = [out[j], out[i]]
+    }
   }
   return out
+}
+
+/** Kandidat für einen Übungsblock; erzeugt wird die Übung erst, wenn sie in die Richtzeit passt */
+interface Slot {
+  /** Übungsart, für die geschätzte Dauer */
+  kind: ExerciseKind
+  /** 0: verstehen (Wörter, übersetzen, hören), 1: bilden (bauen, Lücken) */
+  phase: 0 | 1
+  /** Vorrang: 0 kommt immer (mit keepAll), sonst kleinere zuerst, solange Zeit ist */
+  rank: number
+  make: () => Exercise
+}
+
+function formSlot(s: Sentence, f: Form, rank: number, ctx: PlanContext): Slot {
+  const form = formFor(s, f, ctx)
+  const builds = form === 'B' || form === 'D'
+  return { kind: builds ? 'build' : 'translate', phase: builds ? 1 : 0, rank, make: () => sentenceForm(s, form, ctx) }
+}
+
+/** Satzübungen in den Formen `forms`, soweit sie für den Satz gehen und ohne doppelte, mit Vorrang `ranks` */
+function formSlots(s: Sentence, forms: readonly Form[], ranks: readonly number[], ctx: PlanContext): Slot[] {
+  const out: Form[] = []
+  for (const f of forms) {
+    const g = formFor(s, f, ctx)
+    if (!out.includes(g)) out.push(g)
+  }
+  return out.slice(0, ranks.length).map((f, i) => formSlot(s, f, ranks[i], ctx))
+}
+
+function wordSlot(key: string, mode: number, rank: number, ctx: PlanContext): Slot {
+  return { kind: 'word-choice', phase: 0, rank, make: () => wordChoice(key, WORD_MODES[mode % WORD_MODES.length], ctx) }
+}
+
+/**
+ * Was in `seconds` passt, nach Vorrang; Gleichrangiges in der gegebenen Reihenfolge. Dann je Phase gemischt: erst
+ * verstehen, dann bilden.
+ */
+function fill(slots: readonly Slot[], seconds: number, keepAll: boolean, rng: Rng): Exercise[] {
+  let left = seconds
+  const chosen: Slot[] = []
+  for (const s of [...slots].sort((a, b) => a.rank - b.rank)) {
+    const cost = SECONDS[s.kind]
+    if (cost > left && !(keepAll && s.rank === 0)) continue
+    chosen.push(s)
+    left -= cost
+  }
+  const made = chosen.map((s) => ({ phase: s.phase, ex: s.make() }))
+  return ([0, 1] as const).flatMap((phase) =>
+    mixBlock(
+      made.filter((m) => m.phase === phase).map((m) => m.ex),
+      rng,
+    ),
+  )
 }
 
 /** Übungen für Wiederholungen: Wörter abfragen, Paare, Sätze in wechselnder Form */
@@ -125,34 +268,40 @@ function reviewBlock(set: ReviewSet, ctx: PlanContext, offset = 0): Exercise[] {
   return block
 }
 
-/** Neue Lektion: vorstellen, erklären, üben, wiederholen */
-export function planLesson(lesson: Lesson, ctx: PlanContext, review: ReviewSet = { words: [], sentences: [] }): Exercise[] {
-  if (lesson.kind !== 'neu') return planPractice({ words: newWordsOf(lesson), sentences: lesson.review }, ctx, review, 24)
-
+/**
+ * Ein Teil einer neuen Lektion (oder eine Lektion ohne Teile): vorstellen, erklären, üben, wiederholen. `review`:
+ * fällige Wörter und Sätze aus der Lernkartei, kommen nur dran, wenn noch Zeit ist.
+ */
+export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet = NONE, opts: PartOptions = {}): Exercise[] {
+  const { seconds = LESSON_SECONDS, keepAll = false, earlier = NONE } = opts
   const intro: Exercise[] = []
-  const words = newWordsOf(lesson).filter((k) => ctx.word(k))
+  const words = newWordsOf(part).filter((k) => ctx.word(k))
 
   // 1. Wörter in Gruppen: erst vorstellen, dann gleich abfragen (Namen nur vorstellen)
+  const modeOf = new Map<string, number>()
   for (let g = 0; g < words.length; g += GROUP) {
     const group = words.slice(g, g + GROUP)
     for (const k of group) intro.push({ kind: 'word-intro', key: k })
     shuffle(
       group.filter((k) => !ctx.isName(k)),
       ctx.rng,
-    ).forEach((k, i) => intro.push(wordChoice(k, WORD_MODES[(g + i) % WORD_MODES.length], ctx)))
+    ).forEach((k, i) => {
+      modeOf.set(k, g + i)
+      intro.push(wordChoice(k, WORD_MODES[(g + i) % WORD_MODES.length], ctx))
+    })
   }
   // 2. Paare mit den neuen Wörtern (bei wenigen neuen mit bekannten aufgefüllt)
   const quizWords = words.filter((k) => !ctx.isName(k))
   const pairs = pairsOf([...quizWords, ...shuffle(ctx.tilePool.filter((k) => !words.includes(k)), ctx.rng)], ctx)
   if (pairs && quizWords.length >= 2) intro.push(pairs)
 
-  // 3. Grammatik: jeder Punkt mit seinen Lernsätzen (vorstellen, dann bauen mit einem Ablenker)
-  const learn = lesson.sentences.map(ctx.sentence).filter((s): s is Sentence => !!s)
+  // 3. Grammatik: jeder Punkt mit seinen Lernsätzen (vorstellen, dann bauen mit einem Ablenker, Wörter ganz)
+  const learn = part.sentences.map(ctx.sentence).filter((s): s is Sentence => !!s)
   const learnSentence = (id: string) => {
     const s = ctx.sentence(id)
     if (s) intro.push({ kind: 'sentence-intro', id }, build(s, 'de', 1, ctx))
   }
-  const { groups, rest } = sentencesByGrammar(lesson, (id) => ctx.grammar(id)?.examples)
+  const { groups, rest } = sentencesByGrammar(part, (id) => ctx.grammar(id)?.examples)
   for (const g of groups) {
     if (!ctx.grammar(g.grammar)) continue
     intro.push({ kind: 'grammar', id: g.grammar })
@@ -162,33 +311,74 @@ export function planLesson(lesson: Lesson, ctx: PlanContext, review: ReviewSet =
   // 4. übrige Lernsätze
   rest.forEach(learnSentence)
 
-  // 5. Übungsblock
-  const block: Exercise[] = []
-  lesson.practice.forEach((id, i) => {
+  // 5. Übungsblock: Kandidaten mit Vorrang, dann so viel, wie in die Richtzeit passt
+  const slots: Slot[] = []
+  const used = new Set([...part.sentences, ...part.practice])
+  // Übungssätze sind neu: erst verstehen (kommt immer), dann bauen, dann auf die andere Art verstehen
+  part.practice.forEach((id, i) => {
     const s = ctx.sentence(id)
-    if (s) block.push(sentenceExercise(s, i, ctx))
+    if (s) slots.push(...formSlots(s, i % 2 ? ['H', 'B', 'R'] : ['R', 'D', 'H'], [0, 1, 3], ctx))
   })
-  // Lernsätze noch einmal in anderer Form: verstehen (lesen oder hören)
-  learn.forEach((s, i) => block.push(translate(s, i % 2 ? 'zh' : 'audio', ctx)))
-  for (const d of lesson.drills ?? []) {
+  for (const d of part.drills ?? []) {
     const s = ctx.sentence(d.s)
     const right = s?.words[d.gap]
     if (!s || !right) continue
-    block.push({ kind: 'gap', id: s.id, gap: d.gap, options: shuffle([right, ...d.wrong.filter((k) => ctx.word(k))], ctx.rng) })
+    const options = () => shuffle([right, ...d.wrong.filter((k) => ctx.word(k))], ctx.rng)
+    slots.push({ kind: 'gap', phase: 1, rank: 0, make: () => ({ kind: 'gap', id: s.id, gap: d.gap, options: options() }) })
   }
-  // Wiederholung: Sätze aus der Lektion (review) und aus der Lernkartei
-  const reviewSentences = [...new Set([...lesson.review, ...review.sentences])]
-  block.push(...reviewBlock({ words: review.words.filter((k) => !words.includes(k)), sentences: reviewSentences }, ctx, 1))
+  // Lernsätze sind schon vorgestellt und gebaut: noch einmal verstehen, dann nach dem Gehörten bauen
+  learn.forEach((s, i) => slots.push(...formSlots(s, [i % 2 ? 'R' : 'H', 'D'], [1, 2], ctx)))
+  // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion, aus der Lernkartei
+  const once = (ids: readonly string[], rank: number, max: number, offset: number) => {
+    let n = 0
+    for (const id of ids) {
+      const s = ctx.sentence(id)
+      if (n >= max || !s || used.has(id)) continue
+      used.add(id)
+      slots.push(formSlot(s, ROTATION[(n + offset) % ROTATION.length], rank, ctx))
+      n++
+    }
+  }
+  once(part.review, 2, Infinity, 1)
+  once(earlier.sentences, 3, EARLIER_SENTENCES, 0)
+  once(review.sentences, 4, Infinity, 2)
+  const quizzed = new Set(quizWords)
+  const wordsOnce = (keys: readonly string[], rank: number, offset: number) =>
+    keys
+      .filter((k) => ctx.word(k) && !ctx.isName(k) && !quizzed.has(k))
+      .forEach((k, i) => {
+        quizzed.add(k)
+        slots.push(wordSlot(k, i + offset, rank, ctx))
+      })
+  wordsOnce(review.words, 4, 1)
+  wordsOnce(earlier.words, 5, 2)
+  // neue Wörter des Teils noch einmal in anderer Form, wenn dann noch Zeit ist
+  quizWords.forEach((k) => slots.push(wordSlot(k, (modeOf.get(k) ?? 0) + 1, 6, ctx)))
 
-  const room = Math.max(0, MAX_EXERCISES - intro.length)
-  return [...intro, ...mixBlock(block, ctx.rng).slice(0, room)]
+  return [...intro, ...fill(slots, seconds - secondsOf(intro), keepAll, ctx.rng)]
 }
 
 /**
- * Übungen ohne neue Inhalte: Wiederholungs- und Testlektionen, freie Wiederholung im Pfad. `extra` sind
+ * Teil einer Wiederholung oder eines Tests und die gemischte Runde einer geschafften Lektion: jeden Satz erst
+ * verstehen, dann bauen, dazu Paare und Wörter (bevorzugte zuerst), so viel in die Richtzeit passt. Jeder Satz kommt
+ * mindestens einmal vor.
+ */
+export function planReview(set: ReviewSet, ctx: PlanContext, seconds = PART_SECONDS): Exercise[] {
+  const slots: Slot[] = []
+  const sentences = [...new Set(set.sentences)].map(ctx.sentence).filter((s): s is Sentence => !!s)
+  sentences.forEach((s, i) => slots.push(...formSlots(s, i % 2 ? ['H', 'B'] : ['R', 'D'], [0, 1], ctx)))
+  const words = [...new Set(set.words)].filter((k) => ctx.word(k) && !ctx.isName(k))
+  const pairs = words.length >= 4 ? pairsOf(shuffle(words, ctx.rng), ctx) : null
+  if (pairs) slots.push({ kind: 'pairs', phase: 0, rank: 2, make: () => pairs })
+  words.slice(0, REVIEW_WORDS).forEach((k, i) => slots.push(wordSlot(k, i, 2, ctx)))
+  return fill(slots, seconds, true, ctx.rng)
+}
+
+/**
+ * Übungen ohne neue Inhalte: Wiederholungs- und Testlektionen ohne Teile, freie Wiederholung im Pfad. `extra` sind
  * zusätzlich ausgewählte Elemente (Lernkartei); `size` begrenzt die Zahl der Übungen.
  */
-export function planPractice(set: ReviewSet, ctx: PlanContext, extra: ReviewSet = { words: [], sentences: [] }, size = 16): Exercise[] {
+export function planPractice(set: ReviewSet, ctx: PlanContext, extra: ReviewSet = NONE, size = 16): Exercise[] {
   const words = [...new Set([...extra.words, ...set.words])].filter((k) => ctx.word(k) && !ctx.isName(k))
   const sentences = [...new Set([...extra.sentences, ...set.sentences])].filter((id) => ctx.sentence(id))
   // etwa ein Drittel Wörter, der Rest Sätze; Paare, wenn genug Wörter da sind

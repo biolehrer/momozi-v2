@@ -1,11 +1,13 @@
 <script lang="ts">
   // Übersetzung wählen: zum chinesischen Satz oder zum Gehörten. Antippen prüft sofort, Tasten 1–3 wählen.
+  // Ein „Satz“ aus nur einem Wort (你好！) heißt nicht Satz.
   import { onMount } from 'svelte'
   import SentenceText from '../SentenceText.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, canPlaySentence, playSentence } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import type { Exercise } from '../../lib/lesson/exercises'
+  import { canBuild } from '../../lib/lesson/plan'
   import { app } from '../../lib/state.svelte'
 
   type Translate = Extract<Exercise, { kind: 'translate' }>
@@ -34,7 +36,7 @@
 <svelte:window {onkeydown} />
 
 <div class="ex">
-  <p class="ex-label">{ex.prompt === 'zh' ? 'Was bedeutet der Satz?' : 'Was hörst du?'}</p>
+  <p class="ex-label">{ex.prompt === 'audio' ? 'Was hörst du?' : canBuild(s) ? 'Was bedeutet der Satz?' : 'Was bedeutet das?'}</p>
   <div class="prompt">
     {#if ex.prompt === 'zh'}
       <SentenceText {s} size="lg" {pinyin} />

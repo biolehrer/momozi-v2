@@ -8,6 +8,8 @@
 //     Satzzeichen stimmen überein, weitere Wortstellungen (alt) bestehen aus denselben Wörtern
 //   - Pfad: jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt, Sätze nutzen nur bis dahin gelernte
 //     Wörter, Wiederholungen verweisen nur auf früher Eingeführtes, jedes Wort wird nur einmal neu eingeführt
+//   - Teile einer Lektion: zerlegen ihre Listen der Reihe nach; jeder Teil nutzt nur, was bis zu ihm gelernt ist,
+//     und kein Satz kommt vor dem Teil, der seine Grammatik erklärt
 //   - Prüfvermerke: Form und Datum; geprüfte Lektionen nutzen nur geprüfte Grammatik und Zusatzwörter
 //   - Zusatzwortschatz: jedes Zusatzwort hat eine Art (k); vorgezogene HSK-Wörter und Zusatzwörter der Art „wort“
 //     bleiben je Lektion und je Stufe unter einer festen Grenze, Länder, Städte und Sprachen unter einer eigenen
@@ -16,6 +18,8 @@ import {
   GRAMMAR_OWN_SENTENCES_MIN,
   introducedSentencesOf,
   newWordsOf,
+  PART_LISTS,
+  partsOf,
   sentencesByGrammar,
   type Drill,
   type ExtraKind,
@@ -249,7 +253,7 @@ const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'pa
  * stehen in docs/figuren-und-szenen.md
  */
 const SCENE_MAX = 100
-const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'reviewed']
+const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'parts', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
 
 function checkSentenceForm(o: Obj, words: ReadonlyMap<string, Word>): Problems {
@@ -327,7 +331,46 @@ function checkLessonForm(o: Obj, today: string): Problems {
         if (!wrong.problems.length && !wrong.list.length) p.push(`drills[${i}]: wrong braucht mindestens einen Ablenker`)
       })
   }
+  p.push(...checkPartsForm(o.parts))
   if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
+  return p
+}
+
+/** Form der Teile einer Lektion: Liste von Objekten mit den Listen aus PART_LISTS, kein Teil leer */
+function checkPartsForm(parts: unknown): Problems {
+  if (parts === undefined) return []
+  if (!Array.isArray(parts)) return ['parts ist keine Liste']
+  if (!parts.length) return ['parts ist leer: ohne Gliederung das Feld weglassen']
+  const p: Problems = []
+  parts.forEach((part: unknown, i) => {
+    const where = `parts[${i}]`
+    if (!isObj(part)) return p.push(`${where} ist kein Objekt`)
+    p.push(...unknownFields(part, PART_LISTS).map((x) => `${where}: ${x}`))
+    const lists = PART_LISTS.map((key) => stringList(part, key, false))
+    for (const l of lists) p.push(...l.problems.map((x) => `${where}: ${x}`))
+    if (lists.every((l) => !l.list.length && !l.problems.length)) p.push(`${where} ist leer`)
+  })
+  return p
+}
+
+/** Teile zerlegen die Listen der Lektion der Reihe nach: alle Teile hintereinander ergeben genau jede Liste */
+function checkPartLists(L: Lesson): Problems {
+  if (!L.parts) return []
+  const p: Problems = []
+  const parts = partsOf(L)
+  for (const key of PART_LISTS) {
+    const whole: readonly string[] = L[key] ?? []
+    const joined = parts.flatMap((part) => part[key])
+    if (joined.length === whole.length && joined.every((x, i) => x === whole[i])) continue
+    const list = (xs: string[]) => [...new Set(xs)].map((x) => `„${x}“`).join(', ')
+    const missing = whole.filter((x) => !joined.includes(x))
+    const foreign = joined.filter((x) => !whole.includes(x))
+    const twice = joined.filter((x, i) => joined.indexOf(x) !== i)
+    if (missing.length) p.push(`parts: ${key} ${list(missing)} steht in keinem Teil`)
+    if (foreign.length) p.push(`parts: ${key} ${list(foreign)} steht nicht in ${key} der Lektion`)
+    if (twice.length) p.push(`parts: ${key} ${list(twice)} steht in mehreren Teilen`)
+    if (!missing.length && !foreign.length && !twice.length) p.push(`parts: ${key} der Teile in anderer Reihenfolge als in der Lektion`)
+  }
   return p
 }
 
@@ -510,6 +553,7 @@ export function checkCourse(input: CourseInput): CourseReport {
   path.forEach(({ lesson: L, level, file }, idx) => {
     const where = `${file} ${L.id}`
     const extra = L.extra ?? []
+    const knownBeforeLesson = new Set(known)
     // neue Wörter
     for (const k of L.words) {
       const lvl = levelOf.get(k)
@@ -580,19 +624,51 @@ export function checkCourse(input: CourseInput): CourseReport {
         else if (at === undefined || at > idx) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ ist in ${L.id} noch nicht eingeführt`)
       }
     }
-    // Nach jeder Grammatikerklärung baut man Sätze mit genau dieser Regel (Ablauf in src/lib/lesson/plan.ts)
+    // Nach jeder Grammatikerklärung baut man Sätze mit genau dieser Regel, je Teil der Lektion (Ablauf in
+    // src/lib/lesson/plan.ts)
+    const examplesOf = (g: string) => {
+      const ex = grammar.get(g)?.g.examples
+      return Array.isArray(ex) ? ex : undefined
+    }
     if (L.kind === 'neu') {
-      const examplesOf = (g: string) => {
-        const ex = grammar.get(g)?.g.examples
-        return Array.isArray(ex) ? ex : undefined
-      }
-      for (const { grammar: g, sentences: own } of sentencesByGrammar(L, examplesOf).groups) {
-        if (grammar.has(g) && own.length < GRAMMAR_OWN_SENTENCES_MIN)
-          c.one(
-            where,
-            `Grammatikpunkt „${g}“ hat ${own.length} eigene Lernsätze, nötig sind ${GRAMMAR_OWN_SENTENCES_MIN}: Lernsätze dieser Lektion unter seinen examples eintragen (ein Satz zählt beim letzten Grammatikpunkt der Lektion, der ihn nennt)`,
-          )
-      }
+      partsOf(L).forEach((part, i) => {
+        const unit = L.parts ? 'dieses Teils' : 'dieser Lektion'
+        for (const { grammar: g, sentences: own } of sentencesByGrammar(part, examplesOf).groups) {
+          if (grammar.has(g) && own.length < GRAMMAR_OWN_SENTENCES_MIN)
+            c.one(
+              where,
+              `${L.parts ? `Teil ${i + 1}: ` : ''}Grammatikpunkt „${g}“ hat ${own.length} eigene Lernsätze, nötig sind ${GRAMMAR_OWN_SENTENCES_MIN}: Lernsätze ${unit} unter seinen examples eintragen (ein Satz zählt beim letzten Grammatikpunkt ${L.parts ? 'des Teils' : 'der Lektion'}, der ihn nennt)`,
+            )
+        }
+      })
+    }
+    // Teile: zerlegen die Listen der Lektion; Sätze und Lücken nutzen nur Wörter bis zu ihrem Teil, und kein Satz kommt
+    // vor dem Teil, der seine Grammatik erklärt
+    const partLists = checkPartLists(L)
+    c.add(where, partLists)
+    if (L.parts && !partLists.length) {
+      const parts = partsOf(L)
+      const wordPart = new Map<string, number>()
+      const grammarPart = new Map<string, number>()
+      parts.forEach((part, i) => {
+        for (const k of newWordsOf(part)) wordPart.set(k, i)
+        for (const g of part.grammar) grammarPart.set(g, i)
+      })
+      const partKnown = new Set(knownBeforeLesson)
+      parts.forEach((part, i) => {
+        const pw = `${where} Teil ${i + 1}`
+        for (const k of newWordsOf(part)) partKnown.add(k)
+        const later = (k: string) => !partKnown.has(k) && wordPart.has(k)
+        for (const id of introducedSentencesOf(part)) {
+          const sw = sentences.get(id)?.s.words
+          for (const k of new Set(Array.isArray(sw) ? sw : []))
+            if (later(k)) c.one(pw, `Satz „${id}“ nutzt „${k}“, das erst in Teil ${wordPart.get(k)! + 1} eingeführt wird`)
+          for (const [g, at] of grammarPart)
+            if (at > i && examplesOf(g)?.includes(id)) c.one(pw, `Satz „${id}“ ist Beispiel für „${g}“, der erst in Teil ${at + 1} erklärt wird`)
+        }
+        for (const d of part.drills)
+          for (const k of d.wrong) if (later(k)) c.one(pw, `Lücke in „${d.s}“: Ablenker „${k}“ wird erst in Teil ${wordPart.get(k)! + 1} eingeführt`)
+      })
     }
     // Wiederholung: nur früher Eingeführtes
     for (const id of L.review) {

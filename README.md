@@ -4,7 +4,7 @@ Endlich eine Chinesisch-Lernapp für Deutschsprachige, die nicht mit Abofallen u
 
 Chinesisch lernen für deutsche Muttersprachler: Lernpfad mit Lektionen, Sätzen, Grammatik und Hören. Erklärungen und Übersetzungen direkt Deutsch ↔ Chinesisch. Der Funktionsumfang von [Momozì](https://github.com/biolehrer/momozi) (Schriftzeichen schreiben und abfragen) zieht später als eigener Bereich „Zeichen“ ein.
 
-Bewusst schlicht: ein Lernpfad, XP pro Lektion je HSK-Stufe, Tagesserie. Keine weitere Spielmechanik, kein Konto, kein Sync – der Lernstand bleibt im Browser (IndexedDB).
+Bewusst schlicht: ein Lernpfad aus Lektionen in kurzen Teilen, XP je Teil und HSK-Stufe, Tagesserie. Keine weitere Spielmechanik, kein Konto, kein Sync – der Lernstand bleibt im Browser (IndexedDB).
 
 ## Technik
 

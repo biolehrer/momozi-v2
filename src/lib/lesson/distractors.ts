@@ -62,17 +62,57 @@ export function wordOptions(target: string, pool: readonly string[], word: Looku
   return shuffle([target, ...keys], rng)
 }
 
+/** Schlüssel eines bekannten Worts mit diesen Zeichen und Silben (Großschreibung der Silben egal: 中国 → 中|zhong1) */
+function knownPiece(s: string, n: string, known: ReadonlySet<string>): string | undefined {
+  return [`${s}|${n}`, `${s}|${n.toLowerCase()}`].find((k) => known.has(k))
+}
+
+/**
+ * Zerlegung eines zusammengesetzten Worts in bekannte Wörter mit denselben Silben, möglichst wenige Teile:
+ * 你好|ni3 hao3 → 你|ni3 + 好|hao3, 中国人 → 中国 + 人. Ohne passende Zerlegung (谢谢 xie4 xie5: 谢 mit Ton 5 ist kein
+ * Wort) null.
+ */
+export function splitWord(key: string, word: Lookup, known: ReadonlySet<string>): string[] | null {
+  const w = word(key)
+  if (!w) return null
+  const chars = [...w.s]
+  const syllables = w.n.split(' ')
+  const n = chars.length
+  if (n < 2 || syllables.length !== n) return null
+  // best[i]: kürzeste Zerlegung der Zeichen ab i (ohne das ganze Wort selbst)
+  const best: (string[] | null)[] = Array.from({ length: n + 1 }, () => null)
+  best[n] = []
+  for (let i = n - 1; i >= 0; i--) {
+    for (let j = i + 1; j <= n; j++) {
+      const rest = best[j]
+      if (!rest || (i === 0 && j === n)) continue
+      const piece = knownPiece(chars.slice(i, j).join(''), syllables.slice(i, j).join(' '), known)
+      if (piece && (!best[i] || best[i]!.length > rest.length + 1)) best[i] = [piece, ...rest]
+    }
+  }
+  return best[0]
+}
+
+/** Lässt sich im Satz ein Wort in bekannte Wörter zerlegen (splitWord)? */
+export function canSplit(s: Pick<Sentence, 'words'>, pool: readonly string[], word: Lookup): boolean {
+  const known = new Set(pool)
+  return s.words.some((k) => !!splitWord(k, word, known))
+}
+
 /**
  * Bausteine für „Satz bauen“: die Wörter des Satzes und bis zu `extra` Ablenker, gemischt. Ablenker stecken weder
- * im Satz noch teilen sie eine Bedeutung mit einem Wort des Satzes.
+ * im Satz noch teilen sie eine Bedeutung mit einem Wort des Satzes. `split`: zusammengesetzte Wörter, soweit möglich,
+ * in bekannte Wörter aus `pool` zerlegen (你好 → 你 + 好); richtig ist der gebaute Satz, nicht die Bausteine.
  */
-export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, extra: number, rng: Rng): string[] {
-  const inSentence = s.words.map(word).filter((w): w is Word => !!w)
+export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, extra: number, rng: Rng, split = false): string[] {
+  const known = new Set(pool)
+  const pieces = split ? s.words.flatMap((k) => splitWord(k, word, known) ?? [k]) : s.words
+  const inSentence = [...s.words, ...pieces].map(word).filter((w): w is Word => !!w)
   const plain = [s.zh, ...(s.alt ?? [])].map(plainHanzi)
   const distractors: string[] = []
   const chosen: Word[] = []
   for (const k of shuffle(
-    pool.filter((k) => !s.words.includes(k)),
+    pool.filter((k) => !s.words.includes(k) && !pieces.includes(k)),
     rng,
   )) {
     if (distractors.length >= extra) break
@@ -84,7 +124,7 @@ export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, e
     chosen.push(w)
     distractors.push(k)
   }
-  return shuffle([...s.words, ...distractors], rng)
+  return shuffle([...pieces, ...distractors], rng)
 }
 
 const normDe = (t: string) =>
