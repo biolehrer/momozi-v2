@@ -1356,30 +1356,30 @@
     },
     {
       "id": "h1-l09-s05",
-      "zh": "我妹妹今年十三岁。",
+      "zh": "我妹妹今年十六岁。",
       "words": [
         "我|wo3",
         "妹妹|mei4 mei5",
         "今年|jin1 nian2",
         "十|shi2",
-        "三|san1",
+        "六|liu4",
         "岁|sui4"
       ],
-      "spoken": "wo3/mei4 mei5/jin1 nian2/shi2/san1/sui4 .",
-      "de": "Meine jüngere Schwester ist dieses Jahr dreizehn.",
+      "spoken": "wo3/mei4 mei5/jin1 nian2/shi2/liu4/sui4 .",
+      "de": "Meine jüngere Schwester ist dieses Jahr sechzehn.",
       "note": "Beim Alter steht im Chinesischen gern 今年; im Deutschen lässt man „dieses Jahr“ meist weg."
     },
     {
       "id": "h1-l09-s06",
-      "zh": "他是我弟弟。",
+      "zh": "我弟弟八岁。",
       "words": [
-        "他|ta1",
-        "是|shi4",
         "我|wo3",
-        "弟弟|di4 di5"
+        "弟弟|di4 di5",
+        "八|ba1",
+        "岁|sui4"
       ],
-      "spoken": "ta1/shi4/wo3/di4 di5 .",
-      "de": "Er ist mein jüngerer Bruder."
+      "spoken": "wo3/di4 di5/ba1/sui4 .",
+      "de": "Mein jüngerer Bruder ist acht."
     },
     {
       "id": "h1-l09-s07",
@@ -1395,34 +1395,36 @@
     },
     {
       "id": "h1-l09-s08",
-      "zh": "她是我姐姐。",
+      "zh": "我姐姐今年三十岁。",
       "words": [
-        "她|ta1",
-        "是|shi4",
         "我|wo3",
-        "姐姐|jie3 jie5"
+        "姐姐|jie3 jie5",
+        "今年|jin1 nian2",
+        "三|san1",
+        "十|shi2",
+        "岁|sui4"
       ],
-      "spoken": "ta1/shi4/wo2/jie3 jie5 .",
-      "de": "Sie ist meine ältere Schwester."
+      "spoken": "wo2/jie3 jie5/jin1 nian2/san1/shi2/sui4 .",
+      "de": "Meine ältere Schwester ist dieses Jahr dreißig."
     },
     {
       "id": "h1-l09-s09",
-      "zh": "我哥哥三十岁，我姐姐二十八岁。",
+      "zh": "我哥哥二十五岁，我妹妹十六岁。",
       "words": [
         "我|wo3",
         "哥哥|ge1 ge5",
-        "三|san1",
-        "十|shi2",
-        "岁|sui4",
-        "我|wo3",
-        "姐姐|jie3 jie5",
         "二|er4",
         "十|shi2",
-        "八|ba1",
+        "五|wu3",
+        "岁|sui4",
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "十|shi2",
+        "六|liu4",
         "岁|sui4"
       ],
-      "spoken": "wo3/ge1 ge5/san1/shi2/sui4 , wo2/jie3 jie5/er4/shi2/ba1/sui4 .",
-      "de": "Mein älterer Bruder ist dreißig, meine ältere Schwester achtundzwanzig."
+      "spoken": "wo3/ge1 ge5/er4/shi2/wu3/sui4 , wo3/mei4 mei5/shi2/liu4/sui4 .",
+      "de": "Mein älterer Bruder ist fünfundzwanzig, meine jüngere Schwester sechzehn."
     },
     {
       "id": "h1-l09-s10",
@@ -1438,46 +1440,46 @@
     },
     {
       "id": "h1-l09-s11",
-      "zh": "我今年也二十岁。",
+      "zh": "我今年二十二岁。",
       "words": [
         "我|wo3",
         "今年|jin1 nian2",
-        "也|ye3",
         "二|er4",
         "十|shi2",
+        "二|er4",
         "岁|sui4"
       ],
-      "spoken": "wo3/jin1 nian2/ye3/er4/shi2/sui4 .",
-      "de": "Ich bin dieses Jahr auch zwanzig.",
+      "spoken": "wo3/jin1 nian2/er4/shi2/er4/sui4 .",
+      "de": "Ich bin dieses Jahr zweiundzwanzig.",
       "alt": [
-        "今年我也二十岁。"
+        "今年我二十二岁。"
       ]
     },
     {
       "id": "h1-l09-s12",
-      "zh": "我妹妹不是学生。",
+      "zh": "我妹妹是学生。",
       "words": [
         "我|wo3",
         "妹妹|mei4 mei5",
-        "不|bu4",
         "是|shi4",
         "学生|xue2 sheng1"
       ],
-      "spoken": "wo3/mei4 mei5/bu2/shi4/xue2 sheng1 .",
-      "de": "Meine jüngere Schwester ist keine Schülerin."
+      "spoken": "wo3/mei4 mei5/shi4/xue2 sheng1 .",
+      "de": "Meine jüngere Schwester ist Schülerin."
     },
     {
       "id": "h1-l09-s13",
-      "zh": "你哥哥是老师吗？",
+      "zh": "你哥哥也是学生吗？",
       "words": [
         "你|ni3",
         "哥哥|ge1 ge5",
+        "也|ye3",
         "是|shi4",
-        "老师|lao3 shi1",
+        "学生|xue2 sheng1",
         "吗|ma5"
       ],
-      "spoken": "ni3/ge1 ge5/shi4/lao3 shi1/ma5 ?",
-      "de": "Ist dein älterer Bruder Lehrer?"
+      "spoken": "ni3/ge1 ge5/ye3/shi4/xue2 sheng1/ma5 ?",
+      "de": "Ist dein älterer Bruder auch Student?"
     },
     {
       "id": "h1-l10-s01",
@@ -1535,16 +1537,17 @@
     },
     {
       "id": "h1-l10-s05",
-      "zh": "他有两个妹妹。",
+      "zh": "我妈妈有两个姐姐。",
       "words": [
-        "他|ta1",
+        "我|wo3",
+        "妈妈|ma1 ma5",
         "有|you3",
         "两|liang3",
         "个|ge4",
-        "妹妹|mei4 mei5"
+        "姐姐|jie3 jie5"
       ],
-      "spoken": "ta1/you2/liang3/ge5/mei4 mei5 .",
-      "de": "Er hat zwei jüngere Schwestern."
+      "spoken": "wo3/ma1 ma5/you2/liang3/ge5/jie3 jie5 .",
+      "de": "Meine Mutter hat zwei ältere Schwestern."
     },
     {
       "id": "h1-l10-s06",
@@ -1588,38 +1591,39 @@
     },
     {
       "id": "h1-l10-s09",
-      "zh": "他家有三口人：爸爸、妈妈和他。",
+      "zh": "我家有四口人：爸爸、妈妈、弟弟和我。",
       "words": [
-        "他|ta1",
+        "我|wo3",
         "家|jia1",
         "有|you3",
-        "三|san1",
+        "四|si4",
         "口|kou3",
         "人|ren2",
         "爸爸|ba4 ba5",
         "妈妈|ma1 ma5",
+        "弟弟|di4 di5",
         "和|he2",
-        "他|ta1"
+        "我|wo3"
       ],
-      "spoken": "ta1/jia1/you3/san1/kou3/ren2 : ba4 ba5 , ma1 ma5/he2/ta1 .",
-      "de": "Seine Familie hat drei Personen: Vater, Mutter und ihn."
+      "spoken": "wo3/jia1/you3/si4/kou3/ren2 : ba4 ba5 , ma1 ma5 , di4 di5/he2/wo3 .",
+      "de": "Wir sind zu viert: Vater, Mutter, mein jüngerer Bruder und ich."
     },
     {
       "id": "h1-l10-s10",
-      "zh": "我有两个姐姐和一个弟弟。",
+      "zh": "我有一个哥哥和一个妹妹。",
       "words": [
         "我|wo3",
         "有|you3",
-        "两|liang3",
+        "一|yi1",
         "个|ge4",
-        "姐姐|jie3 jie5",
+        "哥哥|ge1 ge5",
         "和|he2",
         "一|yi1",
         "个|ge4",
-        "弟弟|di4 di5"
+        "妹妹|mei4 mei5"
       ],
-      "spoken": "wo2/you2/liang3/ge5/jie3 jie5/he2/yi2/ge5/di4 di5 .",
-      "de": "Ich habe zwei ältere Schwestern und einen jüngeren Bruder."
+      "spoken": "wo2/you3/yi2/ge5/ge1 ge5/he2/yi2/ge5/mei4 mei5 .",
+      "de": "Ich habe einen älteren Bruder und eine jüngere Schwester."
     },
     {
       "id": "h1-l10-s11",
@@ -1664,17 +1668,18 @@
     },
     {
       "id": "h1-l10-s14",
-      "zh": "我有一个中国朋友。",
+      "zh": "我爸爸和妈妈都很好。",
       "words": [
         "我|wo3",
-        "有|you3",
-        "一|yi1",
-        "个|ge4",
-        "中国|zhong1 guo2",
-        "朋友|peng2 you5"
+        "爸爸|ba4 ba5",
+        "和|he2",
+        "妈妈|ma1 ma5",
+        "都|dou1",
+        "很|hen3",
+        "好|hao3"
       ],
-      "spoken": "wo2/you3/yi2/ge5/zhong1 guo2/peng2 you5 .",
-      "de": "Ich habe einen chinesischen Freund."
+      "spoken": "wo3/ba4 ba5/he2/ma1 ma5/dou1/hen2/hao3 .",
+      "de": "Meinem Vater und meiner Mutter geht es gut."
     },
     {
       "id": "h1-l11-s01",
@@ -1767,16 +1772,16 @@
     },
     {
       "id": "h1-l11-s08",
-      "zh": "我儿子是小学生。",
+      "zh": "我女儿是小学生。",
       "words": [
         "我|wo3",
-        "儿子|er2 zi5",
+        "女儿|nv3 er2",
         "是|shi4",
         "小学生|xiao3 xue2 sheng1"
       ],
-      "spoken": "wo3/er2 zi5/shi4/xiao3 xue2 sheng1 .",
-      "de": "Mein Sohn geht in die Grundschule.",
-      "lit": "Mein Sohn ist Grundschüler."
+      "spoken": "wo2/nv3 er2/shi4/xiao3 xue2 sheng1 .",
+      "de": "Meine Tochter geht in die Grundschule.",
+      "lit": "Meine Tochter ist Grundschülerin."
     },
     {
       "id": "h1-l11-s09",
@@ -1792,29 +1797,28 @@
     },
     {
       "id": "h1-l11-s10",
-      "zh": "这是我的老师。",
+      "zh": "这是我儿子。",
       "words": [
         "这|zhe4",
         "是|shi4",
         "我|wo3",
-        "的|de5",
-        "老师|lao3 shi1"
+        "儿子|er2 zi5"
       ],
-      "spoken": "zhe4/shi4/wo3/de5/lao3 shi1 .",
-      "de": "Das ist meine Lehrerin."
+      "spoken": "zhe4/shi4/wo3/er2 zi5 .",
+      "de": "Das ist mein Sohn."
     },
     {
       "id": "h1-l11-s11",
-      "zh": "她女儿是中学生。",
+      "zh": "我儿子是中学生。",
       "words": [
-        "她|ta1",
-        "女儿|nv3 er2",
+        "我|wo3",
+        "儿子|er2 zi5",
         "是|shi4",
         "中学生|zhong1 xue2 sheng1"
       ],
-      "spoken": "ta1/nv3 er2/shi4/zhong1 xue2 sheng1 .",
-      "de": "Ihre Tochter geht auf die weiterführende Schule.",
-      "lit": "Ihre Tochter ist Mittelschülerin.",
+      "spoken": "wo3/er2 zi5/shi4/zhong1 xue2 sheng1 .",
+      "de": "Mein Sohn geht auf die weiterführende Schule.",
+      "lit": "Mein Sohn ist Mittelschüler.",
       "note": "中学 umfasst in China die Klassen 7 bis 12."
     },
     {
@@ -1832,16 +1836,16 @@
     },
     {
       "id": "h1-l11-s13",
-      "zh": "他们有两个孩子。",
+      "zh": "我有两个孩子。",
       "words": [
-        "他们|ta1 men5",
+        "我|wo3",
         "有|you3",
         "两|liang3",
         "个|ge4",
         "孩子|hai2 zi5"
       ],
-      "spoken": "ta1 men5/you2/liang3/ge5/hai2 zi5 .",
-      "de": "Sie haben zwei Kinder."
+      "spoken": "wo2/you2/liang3/ge5/hai2 zi5 .",
+      "de": "Ich habe zwei Kinder."
     },
     {
       "id": "h1-l11-s14",
@@ -1857,43 +1861,43 @@
     },
     {
       "id": "h1-l11-s15",
-      "zh": "哪个是你哥哥？",
+      "zh": "哪个是你儿子？",
       "words": [
         "哪个|na3 ge5",
         "是|shi4",
         "你|ni3",
-        "哥哥|ge1 ge5"
+        "儿子|er2 zi5"
       ],
-      "spoken": "na3 ge5/shi4/ni3/ge1 ge5 ?",
-      "de": "Welcher ist dein älterer Bruder?"
+      "spoken": "na3 ge5/shi4/ni3/er2 zi5 ?",
+      "de": "Welcher ist dein Sohn?"
     },
     {
       "id": "h1-l12-s01",
-      "zh": "你们学校有多少学生？",
+      "zh": "这个小学有多少学生？",
       "words": [
-        "你们|ni3 men5",
-        "学校|xue2 xiao4",
+        "这个|zhe4 ge5",
+        "小学|xiao3 xue2",
         "有|you3",
         "多少|duo1 shao5",
         "学生|xue2 sheng1"
       ],
-      "spoken": "ni3 men5/xue2 xiao4/you3/duo1 shao5/xue2 sheng1 ?",
-      "de": "Wie viele Schüler hat eure Schule?"
+      "spoken": "zhe4 ge5/xiao3 xue2/you3/duo1 shao5/xue2 sheng1 ?",
+      "de": "Wie viele Schüler hat diese Grundschule?"
     },
     {
       "id": "h1-l12-s02",
-      "zh": "我们学校有八百个学生。",
+      "zh": "这个小学有八百个学生。",
       "words": [
-        "我们|wo3 men5",
-        "学校|xue2 xiao4",
+        "这个|zhe4 ge5",
+        "小学|xiao3 xue2",
         "有|you3",
         "八|ba1",
         "百|bai3",
         "个|ge4",
         "学生|xue2 sheng1"
       ],
-      "spoken": "wo3 men5/xue2 xiao4/you3/ba1/bai3/ge5/xue2 sheng1 .",
-      "de": "Unsere Schule hat achthundert Schüler."
+      "spoken": "zhe4 ge5/xiao3 xue2/you3/ba1/bai3/ge5/xue2 sheng1 .",
+      "de": "Diese Grundschule hat achthundert Schüler."
     },
     {
       "id": "h1-l12-s03",
@@ -1912,10 +1916,10 @@
     },
     {
       "id": "h1-l12-s04",
-      "zh": "他们学校有一百零五个老师。",
+      "zh": "这个中学有一百零五个老师。",
       "words": [
-        "他们|ta1 men5",
-        "学校|xue2 xiao4",
+        "这个|zhe4 ge5",
+        "中学|zhong1 xue2",
         "有|you3",
         "一|yi1",
         "百|bai3",
@@ -1924,14 +1928,14 @@
         "个|ge4",
         "老师|lao3 shi1"
       ],
-      "spoken": "ta1 men5/xue2 xiao4/you3/yi4/bai3/ling2/wu3/ge5/lao3 shi1 .",
-      "de": "Ihre Schule hat hundertfünf Lehrer."
+      "spoken": "zhe4 ge5/zhong1 xue2/you3/yi4/bai3/ling2/wu3/ge5/lao3 shi1 .",
+      "de": "Diese Mittelschule hat hundertfünf Lehrkräfte."
     },
     {
       "id": "h1-l12-s05",
-      "zh": "浩然是我的第一个中国朋友。",
+      "zh": "你是我的第一个中国朋友。",
       "words": [
-        "浩然|hao4 ran2",
+        "你|ni3",
         "是|shi4",
         "我|wo3",
         "的|de5",
@@ -1941,8 +1945,8 @@
         "中国|zhong1 guo2",
         "朋友|peng2 you5"
       ],
-      "spoken": "hao4 ran2/shi4/wo3/de5/di4/yi1/ge5/zhong1 guo2/peng2 you5 .",
-      "de": "Haoran ist mein erster chinesischer Freund."
+      "spoken": "ni3/shi4/wo3/de5/di4/yi1/ge5/zhong1 guo2/peng2 you5 .",
+      "de": "Du bist meine erste chinesische Freundin."
     },
     {
       "id": "h1-l12-s06",
@@ -1985,10 +1989,10 @@
     },
     {
       "id": "h1-l12-s09",
-      "zh": "我们学校有一千二百个学生。",
+      "zh": "这个中学有一千二百个学生。",
       "words": [
-        "我们|wo3 men5",
-        "学校|xue2 xiao4",
+        "这个|zhe4 ge5",
+        "中学|zhong1 xue2",
         "有|you3",
         "一|yi1",
         "千|qian1",
@@ -1997,42 +2001,39 @@
         "个|ge4",
         "学生|xue2 sheng1"
       ],
-      "spoken": "wo3 men5/xue2 xiao4/you3/yi4/qian1/er4/bai3/ge5/xue2 sheng1 .",
-      "de": "Unsere Schule hat 1200 Schüler."
+      "spoken": "zhe4 ge5/zhong1 xue2/you3/yi4/qian1/er4/bai3/ge5/xue2 sheng1 .",
+      "de": "Diese Mittelschule hat 1200 Schüler."
     },
     {
       "id": "h1-l12-s10",
-      "zh": "你们大学有多少大学生？",
+      "zh": "我们大学有多少大学生？",
       "words": [
-        "你们|ni3 men5",
+        "我们|wo3 men5",
         "大学|da4 xue2",
         "有|you3",
         "多少|duo1 shao5",
         "大学生|da4 xue2 sheng1"
       ],
-      "spoken": "ni3 men5/da4 xue2/you3/duo1 shao5/da4 xue2 sheng1 ?",
-      "de": "Wie viele Studenten hat eure Uni?"
+      "spoken": "wo3 men5/da4 xue2/you3/duo1 shao5/da4 xue2 sheng1 ?",
+      "de": "Wie viele Studierende hat unsere Uni?"
     },
     {
       "id": "h1-l12-s11",
-      "zh": "第一个是我哥哥，第二个是我弟弟。",
+      "zh": "王老师是我的第一个中国老师。",
       "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
         "第|di4",
         "一|yi1",
         "个|ge4",
-        "是|shi4",
-        "我|wo3",
-        "哥哥|ge1 ge5",
-        "第|di4",
-        "二|er4",
-        "个|ge4",
-        "是|shi4",
-        "我|wo3",
-        "弟弟|di4 di5"
+        "中国|zhong1 guo2",
+        "老师|lao3 shi1"
       ],
-      "spoken": "di4/yi1/ge5/shi4/wo3/ge1 ge5 , di4/er4/ge5/shi4/wo3/di4 di5 .",
-      "de": "Der Erste ist mein älterer Bruder, der Zweite mein jüngerer.",
-      "note": "Zum Beispiel beim Zeigen auf ein Foto."
+      "spoken": "wang2/lao3 shi1/shi4/wo3/de5/di4/yi1/ge5/zhong1 guo2/lao3 shi1 .",
+      "de": "Herr Wang ist mein erster chinesischer Lehrer."
     },
     {
       "id": "h1-l12-s12",

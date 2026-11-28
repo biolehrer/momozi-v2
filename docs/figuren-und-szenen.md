@@ -22,7 +22,7 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 | Alter | 22 | 20 | 25 | 35 |
 | Tätigkeit | lernt an einer Universität in Peking Chinesisch | studiert an derselben Universität | arbeitet in einer Firma | Arzt in einem Krankenhaus in Peking, spricht gut Chinesisch |
 | Wohnen | im Wohnheim auf dem Campus | bei ihren Eltern | in einer Wohnung hinter der Firma | in Peking |
-| Familie | in Deutschland: Vater, Mutter, älterer Bruder (25), jüngere Schwester (16, Schülerin); fünf Personen | Vater, Mutter, jüngerer Bruder (8, Grundschüler); vier Personen | Vater, Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
+| Familie | in Deutschland: Vater und Mutter (beide Lehrer), älterer Bruder (25, studiert), jüngere Schwester (16, Schülerin); fünf Personen | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater, Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
 | Sonst | | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze | hat einen Hund, fährt Auto |
 
 Weitere Personen:
@@ -40,7 +40,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Einheit 1 ist umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
+Stand: Einheiten 1 und 2 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -53,15 +53,15 @@ Stand: Einheit 1 ist umgesetzt, die übrigen Einheiten sind geplant und werden E
 | 5 Wie heißt du? | Nach dem Unterricht wartet Haoran, ein Freund von Xinyi, vor dem Gebäude. Xinyi stellt ihm Lena vor. |
 | 6 Freut mich! | Am Abend gehen Xinyi und Lena mit Haoran essen. Dort lernen sie seinen Freund Paul kennen, einen deutschen Arzt, und Pauls Kollegin Frau Li. |
 
-### Einheit 2: Zahlen und Familie (geplant)
+### Einheit 2: Zahlen und Familie
 
 | Lektion | Szene |
 | --- | --- |
-| 8 Zahlen bis zehn | Lena besucht Xinyis Familie und spricht mit Xinyis kleinem Bruder, der acht ist. |
-| 9 Wie alt bist du? | Im Café fragen sich Lena und Xinyi nach Alter und Geschwistern. |
-| 10 Meine Familie | Beim Abendessen bei Xinyis Familie fragen die Eltern Lena nach ihrer Familie in Deutschland. |
-| 11 Wer ist das? | Paul zeigt Lena Fotos von seinen Kindern. |
-| 12 Wie viele? | Rundgang über den Campus: Xinyi erzählt Lena, wie viele Studierende die Uni hat und welche Schulen dazugehören. |
+| 8 Zahlen bis zehn | Lena besucht Xinyis Familie. Xinyis kleiner Bruder spielt gerade mit Kindern aus der Nachbarschaft, und Lena fragt sie nach ihrem Alter. |
+| 9 Wie alt bist du? | Im Café fragen sich Lena, Xinyi und Haoran nach ihrem Alter und erzählen von ihren Geschwistern. |
+| 10 Meine Familie | Abendessen bei Xinyis Familie: Xinyis Eltern erzählen von sich und fragen Lena nach ihrer Familie in Deutschland. |
+| 11 Wer ist das? | Paul zeigt Lena und Xinyi auf dem Handy Fotos von seiner Familie. |
+| 12 Wie viele? | Rundgang über den Campus: Xinyi zeigt Lena die Uni und die Grund- und Mittelschule, die zur Uni gehören. |
 
 ### Einheit 3: Orte (geplant: Orientierung in Peking)
 
