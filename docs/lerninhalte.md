@@ -12,7 +12,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Zählwörter), die Lektionen früher brauchen |
 | `content/toene.json` | Bereich „Töne“ im Tab „Zeichen“: Erklärung der Töne, Tonpaare, Tonänderungen, Wörter für die Hörübung |
 
-Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `马克|ma3 ke4`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
+Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `保罗|bao3 luo2`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
 
 ## Prüfvermerk und Freigabe
 
@@ -28,9 +28,10 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
     "id": "h1-l05",
     "title": "Wie heißt du?",
     "goal": "Du kannst nach Namen und Herkunft fragen …",
+    "scene": "Nach dem Unterricht stellt Xinyi Lena ihren Freund Haoran vor.",
     "kind": "neu",
     "words": ["叫|jiao4", "什么|shen2 me5", "名字|ming2 zi5"],
-    "extra": ["安娜|an1 na4", "马克|ma3 ke4"],
+    "extra": ["丽娜|li4 na4", "保罗|bao3 luo2"],
     "grammar": ["h1-g10"],
     "sentences": ["h1-l05-s01", "h1-l05-s02"],
     "practice": ["h1-l05-s09"],
@@ -43,6 +44,7 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 ```
 
 - Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
+- `scene` (optional): ein bis zwei Sätze, höchstens 200 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie im Lektionsfenster über dem Ziel und am Anfang der Lektion.
 - `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test).
 - `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen oder aus `extra-words.json`. Beide gelten ab dieser Lektion als bekannt.
 - `sentences`: Lernsätze (vorgestellt und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
@@ -55,11 +57,11 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 ```json
 { "level": 1, "sentences": [ {
   "id": "h1-l05-s02",
-  "zh": "我叫安娜。",
-  "words": ["我|wo3", "叫|jiao4", "安娜|an1 na4"],
-  "spoken": "wo3/jiao4/an1 na4 .",
-  "de": "Ich heiße Anna.",
-  "lit": "Ich heißen Anna.",
+  "zh": "我叫丽娜。",
+  "words": ["我|wo3", "叫|jiao4", "丽娜|li4 na4"],
+  "spoken": "wo3/jiao4/li4 na4 .",
+  "de": "Ich heiße Lena.",
+  "lit": "Ich heißen Lena.",
   "note": "Kurzer Hinweis",
   "alt": ["…"]
 } ] }
@@ -93,7 +95,7 @@ Kultur-Einschübe (etwa wie chinesische Namen aufgebaut sind) stehen in derselbe
 
 ```json
 { "reviewed": { "by": "Claude", "date": "2026-11-28" },
-  "words": [ { "s": "马克", "n": "Ma3 ke4", "m": "Mark (Vorname)" } ] }
+  "words": [ { "s": "保罗", "n": "Bao3 luo2", "m": "Paul (Vorname)" } ] }
 ```
 
 Gleiche Form wie die HSK-Wörter (`s`, `n`, `m`, optional `x`, `a`), damit die App sie wie Wörter behandelt. Ohne Prüfvermerk lädt die App die Datei nicht.
@@ -160,7 +162,7 @@ Die Audiodatenbank liegt in einem eigenen Repository und erscheint unter `VITE_A
   "voice": { "name": "zf_001", "model": "Kokoro v1.1-zh", "license": "Apache 2.0" },
   "voices": { "zm_010": { "name": "zm_010", "model": "Kokoro v1.1-zh", "license": "Apache 2.0" } },
   "words": { "你好|ni3 hao3": { "f": "words/hsk1/…mp3", "d": 640 } },
-  "sentences": { "h1-l05-s02": { "f": "sentences/hsk1/h1-l05-s02.mp3", "p": "wo3/jiao4/an1 na4 .", "d": 1830, "t": [[0, 300], [320, 610], [630, 1300]] } }
+  "sentences": { "h1-l05-s02": { "f": "sentences/hsk1/h1-l05-s02.mp3", "p": "wo3/jiao4/li4 na4 .", "d": 1830, "t": [[0, 300], [320, 610], [630, 1300]] } }
 }
 ```
 
