@@ -6,6 +6,8 @@
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import Popup from '../components/Popup.svelte'
+  import RichText from '../components/RichText.svelte'
+  import { audio, audioIndex } from '../lib/audio.svelte'
   import { newWordsOf, type PathLesson } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { currentLevel, lessonStates, levelSummaries, type LessonState } from '../lib/progress'
@@ -31,6 +33,8 @@
     return dueCount()
   })
   const hasItems = $derived(progress.items.size > 0)
+  /** Audiodatenbank erreichbar? Sonst läuft die vorläufige Aussprache aus Momozì */
+  const newAudio = $derived(audio.ready && !!audioIndex())
 
   /** Stufen mit ihren Einheiten (in Pfad-Reihenfolge) */
   const levels = $derived(
@@ -111,8 +115,13 @@
       </button>
     {/if}
     <p class="muted small proto">
-      Prototyp: Inhalte und Lernstand können sich noch ändern. Die Aussprache ist vorläufig aus Momozì übernommen, Sätze werden
-      bis zur neuen Audiodatenbank aus Wort-Aufnahmen zusammengesetzt.
+      Prototyp: Inhalte und Lernstand können sich noch ändern.
+      {#if newAudio}
+        Die Aussprache kommt aus der neuen Audiodatenbank (KI-Stimme).
+      {:else}
+        Die Aussprache ist vorläufig aus Momozì übernommen, Sätze werden bis zur neuen Audiodatenbank aus Wort-Aufnahmen
+        zusammengesetzt.
+      {/if}
     </p>
   </aside>
 
@@ -162,6 +171,7 @@
   {@const l = open}
   <Popup title={`Lektion ${l.number} · HSK ${l.level}`} onclose={() => (open = null)}>
     <h3 class="pop-title">{l.title}</h3>
+    {#if l.scene}<p class="scene"><RichText text={l.scene} /></p>{/if}
     {#if l.goal}<p class="muted">{l.goal}</p>{/if}
     {#if newWordsOf(l).length}
       <p class="section-title">Neue Wörter</p>
@@ -391,6 +401,16 @@
   .pop-title {
     font-size: 1.3rem;
     margin-bottom: 4px;
+  }
+  /* Alltagsszene der Lektion */
+  .scene {
+    margin: 8px 0;
+    padding: 8px 12px;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    background: var(--surface-2);
+    font-style: italic;
+    line-height: 1.45;
   }
   .chips {
     display: flex;
