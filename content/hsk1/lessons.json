@@ -552,6 +552,7 @@
           "id": "h1-l08",
           "title": "Zahlen bis zehn",
           "goal": "Du kannst bis zehn zählen und Kinder nach ihrem Alter fragen.",
+          "scene": "Lena besucht Xinyis Familie. Xinyis kleiner Bruder spielt gerade mit Kindern aus der Nachbarschaft, und Lena fragt sie nach ihrem Alter.",
           "kind": "neu",
           "words": [
             "一|yi1",
@@ -627,6 +628,7 @@
           "id": "h1-l09",
           "title": "Wie alt bist du?",
           "goal": "Du kannst Erwachsene nach dem Alter fragen und deine Geschwister nennen.",
+          "scene": "Im Café fragen sich Lena, Xinyi und Haoran nach ihrem Alter und erzählen von ihren Geschwistern.",
           "kind": "neu",
           "words": [
             "多|duo1",
@@ -696,6 +698,7 @@
           "id": "h1-l10",
           "title": "Meine Familie",
           "goal": "Du kannst sagen, wer zu deiner Familie gehört, und andere nach ihrer Familie fragen.",
+          "scene": "Abendessen bei Xinyis Familie: Xinyis Eltern erzählen von sich und fragen Lena nach ihrer Familie in Deutschland.",
           "kind": "neu",
           "words": [
             "家|jia1",
@@ -756,7 +759,7 @@
             },
             {
               "s": "h1-l10-s05",
-              "gap": 2,
+              "gap": 3,
               "wrong": [
                 "二|er4",
                 "口|kou3"
@@ -780,6 +783,7 @@
           "id": "h1-l11",
           "title": "Wer ist das?",
           "goal": "Du kannst auf Personen zeigen, fragen, wer das ist, und über Kinder sprechen.",
+          "scene": "Paul zeigt Lena und Xinyi auf dem Handy Fotos von seiner Familie.",
           "kind": "neu",
           "words": [
             "这|zhe4",
@@ -854,6 +858,7 @@
           "id": "h1-l12",
           "title": "Wie viele?",
           "goal": "Du kannst große Zahlen sagen, nach Mengen fragen und Ordnungszahlen bilden.",
+          "scene": "Rundgang über den Campus: Xinyi zeigt Lena die Uni und die Grund- und Mittelschule, die zur Uni gehören.",
           "kind": "neu",
           "words": [
             "百|bai3",
