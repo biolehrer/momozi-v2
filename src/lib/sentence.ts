@@ -22,8 +22,8 @@ export type SpokenToken = { kind: 'word'; syllables: string[] } | { kind: 'punct
 const isPunctToken = (t: string) => /^[\p{P}]+$/u.test(t) && !t.includes('/')
 
 /**
- * Gesprochenes Pinyin zerlegen: "ni2 hao3 , wo3/jiao4/Ma3 ke4 ." → Wort [ni2 hao3], Satzzeichen „,“,
- * Wort [wo3], Wort [jiao4], Wort [Ma3 ke4], Satzzeichen „.“. Leere Wörter (z. B. „//“) bleiben als leere Liste
+ * Gesprochenes Pinyin zerlegen: "ni2 hao3 , wo3/jiao4/Bao3 luo2 ." → Wort [ni2 hao3], Satzzeichen „,“,
+ * Wort [wo3], Wort [jiao4], Wort [Bao3 luo2], Satzzeichen „.“. Leere Wörter (z. B. „//“) bleiben als leere Liste
  * erhalten, damit die Inhaltsprüfung sie melden kann.
  */
 export function parseSpoken(spoken: string): SpokenToken[] {

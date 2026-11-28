@@ -218,7 +218,9 @@ export function isPermutationOf(plain: string, pieces: readonly string[]): boole
 
 const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'alt']
 const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'patterns', 'examples', 'pitfalls', 'reviewed']
-const LESSON_FIELDS = ['id', 'title', 'goal', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'reviewed']
+/** Höchstlänge der Szene einer Lektion: ein bis zwei Sätze, damit die Anzeige ruhig bleibt */
+const SCENE_MAX = 200
+const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
 
 function checkSentenceForm(o: Obj, words: ReadonlyMap<string, Word>): Problems {
@@ -278,6 +280,8 @@ function checkLessonForm(o: Obj, today: string): Problems {
   const p: Problems = [...unknownFields(o, LESSON_FIELDS), ...idProblems(o.id)]
   p.push(...checkGermanText('title', o.title))
   p.push(...checkGermanText('goal', o.goal, false))
+  p.push(...checkGermanText('scene', o.scene, false))
+  if (typeof o.scene === 'string' && [...o.scene].length > SCENE_MAX) p.push(`scene ist länger als ${SCENE_MAX} Zeichen`)
   if (!KINDS.includes(o.kind as string)) p.push(`kind muss neu, wiederholung oder test sein`)
   for (const key of ['words', 'grammar', 'sentences', 'practice', 'review']) p.push(...stringList(o, key, true).problems)
   for (const key of ['extra', 'write']) p.push(...stringList(o, key, false).problems)
