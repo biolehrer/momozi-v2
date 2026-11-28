@@ -3,40 +3,6 @@
   "grammar": [
     {
       "id": "h1-g01",
-      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Aussprache",
-      "title": "Die vier Töne und der neutrale Ton",
-      "summary": "Jede Silbe hat einen Ton, und der Ton unterscheidet Wörter genauso wie die Laute.",
-      "explain": [
-        "Im Chinesischen trägt jede Silbe einen festen Tonhöhenverlauf, den Ton. Er gehört zum Wort wie seine Laute: mā, má, mǎ und mà sind vier verschiedene Silben mit verschiedenen Bedeutungen. Im Pinyin steht der Ton als Zeichen über dem Vokal.",
-        "1. Ton (ā): hoch und gleichbleibend, wie ein gesungener hoher Ton. 2. Ton (á): steigend, wie bei einer erstaunten Rückfrage „Was?“. 3. Ton (ǎ): tief. Allein oder am Satzende sinkt er und steigt am Schluss wieder etwas an, mitten im Satz bleibt er meist einfach tief. 4. Ton (à): von oben kurz und kräftig fallend, wie ein bestimmtes „Nein!“.",
-        "Dazu kommt der neutrale Ton: kurz und leicht, ohne Tonzeichen. Er steht vor allem auf Endungen und auf der zweiten Silbe mancher Wörter, zum Beispiel bei 们 in 你们 nǐmen.",
-        "Treffen zwei 3. Töne aufeinander, wird der erste wie ein 2. Ton gesprochen: 你好 schreibt man nǐ hǎo und spricht ní hǎo. Das Pinyin in Wörterbüchern und in dieser App zeigt die Grundform nǐ hǎo; die Aufnahmen sprechen die Änderung mit."
-      ],
-      "patterns": [
-        {
-          "form": "ā · á · ǎ · à · a",
-          "de": "1. Ton hoch, 2. steigend, 3. tief, 4. fallend, neutral leicht"
-        },
-        {
-          "form": "3. Ton + 3. Ton → 2. Ton + 3. Ton",
-          "de": "你好 nǐ hǎo wird ní hǎo gesprochen"
-        }
-      ],
-      "examples": [
-        "h1-l01-s01"
-      ],
-      "pitfalls": [
-        "Den 3. Ton mitten im Satz nicht voll tief-hoch ausführen: Dort bleibt er meist nur tief.",
-        "Die Satzmelodie darf die Töne nicht überdecken. Auch in Fragen und Ausrufen behält jede Silbe ihren Ton."
-      ],
-      "level": 1,
-      "reviewed": {
-        "by": "Claude",
-        "date": "2026-11-28"
-      }
-    },
-    {
-      "id": "h1-g02",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 31, 45",
       "title": "Begrüßen und verabschieden",
       "summary": "Man grüßt mit „Person + 好“: 你好, 您好, 老师好, 大家好.",
@@ -66,6 +32,41 @@
       "pitfalls": [
         "你好吗？ ist kein Gruß wie „Hallo“, sondern die Frage „Wie geht es dir?“ (kommt später).",
         "Unter Freunden und in der Familie sagt man 你好 eher selten; dort ruft man sich oft einfach beim Namen."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g02",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Aussprache",
+      "title": "Zwei 3. Töne: 你好 klingt ní hǎo",
+      "summary": "Stehen zwei 3. Töne direkt hintereinander, spricht man den ersten wie einen 2. Ton: 你好 klingt ní hǎo.",
+      "explain": [
+        "你 nǐ und 好 hǎo haben beide den 3. Ton. Direkt hintereinander geht der erste nach oben wie ein 2. Ton: 你好 klingt ní hǎo, nicht zweimal tief.",
+        "Geschrieben wird weiter nǐ hǎo. So steht es im Wörterbuch und im Pinyin der App; die Aufnahmen sprechen die Änderung mit.",
+        "Steht ein leichter Ton dazwischen, ändert sich nichts: 你们好 bleibt nǐmen hǎo, weil 们 im neutralen Ton dazwischen steht.",
+        "Die Regel gilt überall, wo zwei 3. Töne zusammentreffen, auch über Wortgrenzen hinweg. Längere Ketten wie 我很好 kommen in Lektion 6.",
+        "Wie die vier Töne klingen und wie man sie übt, steht im Bereich „Töne“ unter „Zeichen“."
+      ],
+      "patterns": [
+        {
+          "form": "3. Ton + 3. Ton → 2. Ton + 3. Ton",
+          "de": "你好 nǐ hǎo klingt ní hǎo"
+        },
+        {
+          "form": "3. Ton + neutraler Ton + 3. Ton → keine Änderung",
+          "de": "你们好 nǐmen hǎo"
+        }
+      ],
+      "examples": [
+        "h1-l01-s01",
+        "h1-l01-s04"
+      ],
+      "pitfalls": [
+        "Beim Nachschlagen und Tippen gilt die Grundform: nǐ hǎo, nicht ní hǎo."
       ],
       "level": 1,
       "reviewed": {
@@ -457,7 +458,8 @@
         "Eigenschaftswörter wie 好 (gut) oder 高兴 (froh) brauchen kein „sein“: Sie sind selbst das Prädikat. Im einfachen Aussagesatz steht 很 davor: 我很好。 Mir geht es gut. 老师很高兴。 Die Lehrerin freut sich.",
         "很 heißt eigentlich „sehr“, ist hier aber oft kaum betont, eher ein Bindeglied. Wenn man 很 deutlich betont, heißt es „sehr“.",
         "Ohne 很 klingt der Satz wie ein Vergleich oder eine Gegenüberstellung. In Fragen mit 吗 und nach 不 braucht man kein 很: 你好吗？ – 我不高兴。",
-        "Feste Wendung: 认识你很高兴。 Freut mich, dich kennenzulernen (wörtlich: Dich kennen, sehr froh)."
+        "Feste Wendung: 认识你很高兴。 Freut mich, dich kennenzulernen (wörtlich: Dich kennen, sehr froh).",
+        "Aussprache: In 我很好 folgen drei 3. Töne aufeinander. In flüssiger Rede gehen die ersten beiden nach oben wie ein 2. Ton: wó hén hǎo (die Regel von 你好 aus Lektion 1). Langsam und betont hört man auch wǒ hén hǎo."
       ],
       "patterns": [
         {
@@ -478,6 +480,2476 @@
       "pitfalls": [
         "Kein 是 vor dem Eigenschaftswort: 我很好, nicht 我是好 oder 我是很好.",
         "你好吗？ ist eine Lehrbuchfrage. Im Alltag fragt man so eher Bekannte, die man länger nicht gesehen hat."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g15",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 11",
+      "title": "Zahlen von 1 bis 99",
+      "summary": "Zehner und Einer werden aneinandergereiht, der Zehner zuerst: 十一 = 11, 二十 = 20, 二十五 = 25.",
+      "explain": [
+        "Die Zahlen von 1 bis 10: 一 yī, 二 èr, 三 sān, 四 sì, 五 wǔ, 六 liù, 七 qī, 八 bā, 九 jiǔ, 十 shí.",
+        "Ab 11 wird ganz regelmäßig zusammengesetzt, in der Reihenfolge Zehner, Einer: 十一 (zehn-eins) = 11, 十九 = 19, 二十 (zwei-zehn) = 20, 二十一 = 21, 九十九 = 99.",
+        "Beim Zählen und am Ende einer Zahl wird 一 im 1. Ton gesprochen: yī, 十一 shíyī."
+      ],
+      "patterns": [
+        {
+          "form": "十 + Einer",
+          "de": "11 bis 19 (十一, 十二 …)"
+        },
+        {
+          "form": "Zehnerzahl + 十 (+ Einer)",
+          "de": "20 bis 99 (二十, 二十一 …)"
+        }
+      ],
+      "examples": [
+        "h1-l08-s07",
+        "h1-l08-s02"
+      ],
+      "pitfalls": [
+        "Die Reihenfolge ist wie geschrieben: 二十五 ist 25 (zwei-zehn-fünf), nicht wie das deutsche „fünfundzwanzig“.",
+        "Für 10 sagt man nur 十, nicht 一十."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g16",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 36, 44",
+      "title": "Das Alter angeben",
+      "summary": "Beim Alter fehlt 是: 我八岁. Kinder fragt man mit 几岁.",
+      "explain": [
+        "Zahl + 岁 ist selbst das Prädikat, ein „sein“ braucht es nicht: 我八岁。 Ich bin acht (Jahre alt). Genauso funktionieren später Uhrzeit, Datum und Preise.",
+        "In der Verneinung braucht man aber 是: 我不是十岁。 Ich bin nicht zehn.",
+        "几 fragt nach einer kleinen Zahl, meist unter zehn. Mit 你几岁？ fragt man deshalb Kinder nach dem Alter."
+      ],
+      "patterns": [
+        {
+          "form": "Person + Zahl + 岁",
+          "de": "… ist … Jahre alt"
+        },
+        {
+          "form": "Person + 几岁？",
+          "de": "Wie alt ist …? (bei Kindern)"
+        },
+        {
+          "form": "Person + 不是 + Zahl + 岁",
+          "de": "… ist nicht … Jahre alt"
+        }
+      ],
+      "examples": [
+        "h1-l08-s01",
+        "h1-l08-s02",
+        "h1-l08-s06"
+      ],
+      "pitfalls": [
+        "Erwachsene nicht mit 几岁 fragen; das klingt, als spräche man mit einem Kind."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g17",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 8",
+      "title": "Erwachsene nach dem Alter fragen: 多大",
+      "summary": "Unter Erwachsenen fragt man mit 多大 nach dem Alter, oft mit 今年: 你今年多大？",
+      "explain": [
+        "多大 heißt wörtlich „wie groß“ und ist die übliche Frage nach dem Alter unter Gleichaltrigen und gegenüber Jüngeren: 你今年多大？ Wie alt bist du?",
+        "今年 (dieses Jahr) steht gern dabei. Es ist eine Zeitangabe und steht nach dem Subjekt oder ganz vorn, nie am Satzende: 我今年二十岁。",
+        "Ältere Menschen fragt man nicht so direkt; höflichere Wendungen kommen später.",
+        "Bei Familienmitgliedern lässt man 的 meist weg: 我哥哥 mein älterer Bruder, 你姐姐 deine ältere Schwester."
+      ],
+      "patterns": [
+        {
+          "form": "Person + (今年) + 多大？",
+          "de": "Wie alt ist …?"
+        },
+        {
+          "form": "Person + 今年 + Zahl + 岁",
+          "de": "… ist dieses Jahr … Jahre alt"
+        }
+      ],
+      "examples": [
+        "h1-l09-s01",
+        "h1-l09-s02",
+        "h1-l09-s04"
+      ],
+      "pitfalls": [
+        "Chinesisch unterscheidet ältere und jüngere Geschwister: 哥哥 älterer Bruder, 弟弟 jüngerer Bruder, 姐姐 ältere Schwester, 妹妹 jüngere Schwester.",
+        "今年 nicht ans Satzende stellen: 我今年二十岁, nicht 我二十岁今年."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g18",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 53, 20",
+      "title": "有 „haben“ und 没有",
+      "summary": "有 heißt „haben“. Verneint wird es immer mit 没有, nie mit 不.",
+      "explain": [
+        "有 (yǒu) heißt „haben“: 我有一个哥哥。 Ich habe einen älteren Bruder.",
+        "Die Verneinung ist 没有 (méiyǒu): 我没有姐姐。 Ich habe keine ältere Schwester. 不有 gibt es nicht.",
+        "Nach 没有 steht normalerweise keine Zahl: 我没有姐姐, nicht 我没有一个姐姐.",
+        "Wie viele Personen zu einer Familie gehören, fragt man mit 口 (wörtlich „Mund“): 你家有几口人？"
+      ],
+      "patterns": [
+        {
+          "form": "Person + 有 + Nomen",
+          "de": "… hat …"
+        },
+        {
+          "form": "Person + 没有 + Nomen",
+          "de": "… hat kein(e) …"
+        },
+        {
+          "form": "你家有几口人？",
+          "de": "Wie viele Personen seid ihr in deiner Familie?"
+        }
+      ],
+      "examples": [
+        "h1-l10-s01",
+        "h1-l10-s03",
+        "h1-l10-s04"
+      ],
+      "pitfalls": [
+        "Nie 不有 sagen: 没有 ist die einzige Verneinung von 有."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g19",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 12, 11, 32",
+      "title": "Zählwörter: 个, 口 und 两",
+      "summary": "Zwischen Zahl und Nomen steht immer ein Zählwort: 一个哥哥, 两个妹妹. Vor Zählwörtern heißt „zwei“ 两.",
+      "explain": [
+        "Chinesisch zählt Menschen und Dinge nie direkt, sondern immer mit einem Zählwort dazwischen, ähnlich wie im Deutschen „zwei Tassen Tee“ oder „ein Stück Kuchen“, nur bei jedem Nomen: Zahl + Zählwort + Nomen.",
+        "个 (gè, meist leicht gesprochen) ist das häufigste Zählwort, für Menschen und viele Dinge: 一个哥哥, 三个学生.",
+        "口 zählt die Mitglieder einer Familie: 我家有四口人。",
+        "Vor einem Zählwort sagt man für „zwei“ 两 (liǎng): 两个妹妹. 二 (èr) steht beim Zählen, in zusammengesetzten Zahlen und in Ordnungszahlen: 二十, 十二, 第二.",
+        "Auch nach 几 steht ein Zählwort: 几个哥哥？ Wie viele ältere Brüder?"
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 个 + Nomen",
+          "de": "z. B. 三个学生 drei Studenten"
+        },
+        {
+          "form": "两 + Zählwort + Nomen",
+          "de": "zwei … (两个人)"
+        }
+      ],
+      "examples": [
+        "h1-l10-s03",
+        "h1-l10-s05",
+        "h1-l10-s02"
+      ],
+      "pitfalls": [
+        "Nicht 二个: „zwei Personen“ heißt 两个人.",
+        "Das Zählwort nicht weglassen: nicht 三学生, sondern 三个学生."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g20",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Aussprache",
+      "title": "Der Tonwechsel von 一",
+      "summary": "一 klingt je nach Umgebung yī, yí oder yì.",
+      "explain": [
+        "Allein, beim Zählen, am Ende einer Zahl und in Ordnungszahlen bleibt es yī: 一, 十一, 第一.",
+        "Vor einem 4. Ton wird es yí, auch vor 个 (eigentlich gè): 一个 yí ge.",
+        "Vor dem 1., 2. und 3. Ton wird es yì: 一百 yìbǎi, 一千 yìqiān.",
+        "Die App zeigt beim Pinyin den gesprochenen Ton von 一 und 不, wie die meisten Lehrbücher."
+      ],
+      "patterns": [
+        {
+          "form": "一 + 4. Ton → yí",
+          "de": "一个 yí ge"
+        },
+        {
+          "form": "一 + 1./2./3. Ton → yì",
+          "de": "一千 yìqiān, 一百 yìbǎi"
+        }
+      ],
+      "examples": [
+        "h1-l10-s03"
+      ],
+      "pitfalls": [
+        "In Datumsangaben wie 一月 (Januar) und 一号 (der Erste) bleibt 一 im 1. Ton."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g21",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 23, 28",
+      "title": "和 „und“ zwischen Nomen",
+      "summary": "和 verbindet Nomen und Fürwörter: 爸爸和妈妈. Ganze Sätze verbindet es nicht.",
+      "explain": [
+        "和 (hé) heißt „und“, aber nur zwischen Nomen oder Fürwörtern: 爸爸和妈妈, 一个儿子和一个女儿.",
+        "Bei drei und mehr Teilen steht 和 vor dem letzten; die anderen trennt das Aufzählungskomma 、: 爸爸、妈妈和他.",
+        "Zwei Sätze stellt man einfach nebeneinander oder verbindet sie mit 也: 我有哥哥，没有弟弟。"
+      ],
+      "patterns": [
+        {
+          "form": "Nomen + 和 + Nomen",
+          "de": "… und …"
+        },
+        {
+          "form": "A、B 和 C",
+          "de": "A, B und C"
+        }
+      ],
+      "examples": [
+        "h1-l10-s06",
+        "h1-l10-s09"
+      ],
+      "pitfalls": [
+        "Nicht für Sätze und Verben: „Ich bin Studentin und lerne Chinesisch“ wird nicht mit 和 verbunden."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g22",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 10, 8",
+      "title": "这 „dies“, 那 „das dort“ und 哪个 „welcher“",
+      "summary": "这 und 那 stehen allein vor 是 oder mit Zählwort vor einem Nomen: 这个孩子. 哪个 fragt „welcher?“.",
+      "explain": [
+        "这 (zhè) zeigt auf Nahes, 那 (nà) auf Entferntes: 这是我妈妈。 Das ist meine Mutter. 那是谁？ Wer ist das dort?",
+        "Vor einem Nomen braucht 这/那 ein Zählwort: 这个孩子 dieses Kind, 那个人 die Person dort.",
+        "哪个 (nǎge) fragt „welcher, welche, welches?“: 哪个是你女儿？ Welche ist deine Tochter?",
+        "Ohne Nomen steht 这 oder 那 vor allem vor 是. Sonst sagt man 这个 oder 那个."
+      ],
+      "patterns": [
+        {
+          "form": "这 / 那 + 是 + …",
+          "de": "Das (hier/dort) ist …"
+        },
+        {
+          "form": "这 / 那 / 哪 + 个 + Nomen",
+          "de": "dieses / jenes / welches …"
+        }
+      ],
+      "examples": [
+        "h1-l11-s01",
+        "h1-l11-s02",
+        "h1-l11-s05",
+        "h1-l11-s07"
+      ],
+      "pitfalls": [
+        "那 (nà, jener) und 哪 (nǎ, welcher) unterscheiden sich im Ton und im Zeichen: 哪 hat links ein 口.",
+        "Im Alltag hört man 这个 und 那个 oft als zhèige und nèige; beides ist richtig."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g23",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 11, 8",
+      "title": "Große Zahlen und 多少",
+      "summary": "百 hundert, 千 tausend; eine Lücke füllt 零: 一百零五 = 105. 多少 fragt nach Mengen jeder Größe.",
+      "explain": [
+        "Hunderter und Tausender baut man wie die Zehner: 三百 = 300, 八千 = 8000, 三百五十 = 350. Vor 百 und 千 steht immer eine Zahl: 一百 = 100, 一千 = 1000.",
+        "Fehlt in der Mitte eine Stelle, sagt man 零 (líng, null): 一百零五 = 105, 两千零八 = 2008. Mehrere Nullen hintereinander spricht man nur einmal.",
+        "Am Zahlanfang sagt man vor 百 und 千 meist 两: 两百, 两千. Innerhalb einer Zahl steht meist 二: 一千二百 = 1200.",
+        "Ab 100 sagt man die Zehn vollständig: 110 heißt 一百一十.",
+        "多少 (duōshao) fragt „wie viel, wie viele?“ ohne Größenbeschränkung, auch ohne Zählwort: 多少学生？ 几 erwartet eine kleine Zahl und braucht immer ein Zählwort: 几个学生？"
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 百 / 千",
+          "de": "… hundert / … tausend"
+        },
+        {
+          "form": "… 零 …",
+          "de": "Lücke in der Zahl: 一百零五 = 105"
+        },
+        {
+          "form": "多少 + (Zählwort +) Nomen？",
+          "de": "Wie viele …?"
+        }
+      ],
+      "examples": [
+        "h1-l12-s01",
+        "h1-l12-s02",
+        "h1-l12-s04"
+      ],
+      "pitfalls": [
+        "Nicht 百 allein für 100, sondern 一百.",
+        "Nach 几 das Zählwort nicht vergessen: 几个人; bei 多少 ist es freiwillig."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g24",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 68, 1",
+      "title": "Ordnungszahlen mit 第",
+      "summary": "第 + Zahl ergibt die Ordnungszahl: 第一 der Erste, 第二 der Zweite.",
+      "explain": [
+        "第 (dì) vor einer Zahl macht sie zur Ordnungszahl: 第一, 第二, 第十.",
+        "Vor einem Nomen steht danach ein Zählwort: 第一个中国朋友 der erste chinesische Freund.",
+        "In 第一 bleibt 一 im 1. Ton: dì yī. „Zwei“ heißt hier immer 二: 第二."
+      ],
+      "patterns": [
+        {
+          "form": "第 + Zahl (+ Zählwort + Nomen)",
+          "de": "der, die, das …te"
+        }
+      ],
+      "examples": [
+        "h1-l12-s05",
+        "h1-l12-s11"
+      ],
+      "pitfalls": [
+        "第两 gibt es nicht; es heißt 第二."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g25",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 8, 10",
+      "title": "在 als Verb: „sich befinden“",
+      "summary": "Person oder Ding + 在 + Ort heißt „… ist in, an, bei …“. Gefragt wird mit 在哪儿？",
+      "explain": [
+        "在 (zài) als Verb heißt „sich befinden, an einem Ort sein“: 我在这儿。 Ich bin hier. 老师在哪里？ Wo ist die Lehrerin?",
+        "Für Orte nimmt man 在, nicht 是: „Ich bin zu Hause“ heißt 我在家.",
+        "Verneint wird mit 不: 他不在这儿。 Er ist nicht hier. Vor 在 (4. Ton) klingt 不 wie bú.",
+        "Die Ortswörter: 这儿 / 这里 hier, 那儿 / 那里 dort, 哪儿 / 哪里 wo? Die Formen mit 儿 sind typisch für Peking und den Norden, die mit 里 sind überall verbreitet. Beide sind richtig.",
+        "In 哪儿, 这儿 und 那儿 ist 儿 keine eigene Silbe; man hängt nur ein r an: nǎr, zhèr, nàr. In 哪里 wird 里 leicht gesprochen und 哪 klingt wie ná: náli."
+      ],
+      "patterns": [
+        {
+          "form": "Person/Ding + 在 + Ort",
+          "de": "… ist in / an / bei …"
+        },
+        {
+          "form": "… 在哪儿？ / … 在哪里？",
+          "de": "Wo ist …?"
+        }
+      ],
+      "examples": [
+        "h1-l14-s01",
+        "h1-l14-s02",
+        "h1-l14-s03",
+        "h1-l14-s04"
+      ],
+      "pitfalls": [
+        "Für Orte nicht 是 nehmen: 我在家, nicht 我是家.",
+        "Das Fragewort bleibt hinten: 你在哪儿？, nicht 哪儿你在？"
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g26",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 30",
+      "title": "去 „hin“ und 来 „her“ mit Ziel",
+      "summary": "去 und 来 stehen direkt vor dem Ziel, ohne „nach“ oder „zu“: 我去学校.",
+      "explain": [
+        "去 (qù) heißt „hingehen, hinfahren“, weg vom Sprecher. 来 (lái) heißt „kommen“, zum Sprecher hin. Das Ziel folgt ohne Präposition: 我去学校。 Ich gehe zur Schule. 你来我家吗？ Kommst du zu mir nach Hause?",
+        "Ob man geht, fährt oder fliegt, sagen 去 und 来 nicht; sie geben nur die Richtung an.",
+        "Gefragt wird mit 哪儿: 你去哪儿？ Wohin gehst du?"
+      ],
+      "patterns": [
+        {
+          "form": "Person + 去 + Ort",
+          "de": "… geht / fährt zu …"
+        },
+        {
+          "form": "Person + 来 + Ort",
+          "de": "… kommt zu …"
+        }
+      ],
+      "examples": [
+        "h1-l14-s05",
+        "h1-l14-s06",
+        "h1-l14-s07"
+      ],
+      "pitfalls": [
+        "Kein Wort für „nach, zu“ einfügen: 我去学校, nicht 我去在学校.",
+        "Wie bei „hingehen“ und „herkommen“ hängt die Wahl vom Standort des Sprechers ab."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g27",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 26",
+      "title": "呢: „Wo ist …?“",
+      "summary": "Ohne Satz davor fragt „Nomen + 呢？“, wo jemand oder etwas ist: 安娜呢？",
+      "explain": [
+        "Steht 呢 nach einem Nomen und es gibt keine Aussage davor, fragt es nach dem Verbleib: 安娜呢？ Wo ist Anna? 你哥哥呢？ Wo ist dein älterer Bruder?",
+        "Das ist eine kurze, alltägliche Form von „… 在哪儿？“."
+      ],
+      "patterns": [
+        {
+          "form": "Person/Ding + 呢？",
+          "de": "Wo ist …? (wenn man jemanden oder etwas vermisst)"
+        }
+      ],
+      "examples": [
+        "h1-l14-s08"
+      ],
+      "pitfalls": [
+        "Nach einer Aussage heißt Person + 呢 dagegen „und …?“: 我很好，你呢？"
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g28",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 21, 33, 40",
+      "title": "在 + Ort + Verb: Wo man etwas tut",
+      "summary": "Der Ort einer Handlung steht mit 在 vor dem Verb: 我在医院工作 – ich arbeite im Krankenhaus.",
+      "explain": [
+        "Wo etwas geschieht, sagt 在 + Ort, und das steht vor dem Verb: 我在医院工作。 Wörtlich: Ich im Krankenhaus arbeite.",
+        "Im Deutschen steht der Ort meist hinter dem Verb, im Chinesischen davor. Gefragt wird genauso: 你在哪儿工作？ Wo arbeitest du?",
+        "Bei 住 (wohnen) steht der Ort meist dahinter, mit 在: 我住在北京。 Ich wohne in Peking. 我在北京住 ist auch richtig, aber seltener.",
+        "Länder und Städte bekommen kein Ortswort: 在中国, 在北京."
+      ],
+      "patterns": [
+        {
+          "form": "Person + 在 + Ort + Verb (+ Objekt)",
+          "de": "… tut etwas an einem Ort"
+        },
+        {
+          "form": "Person + 住在 + Ort",
+          "de": "… wohnt in …"
+        }
+      ],
+      "examples": [
+        "h1-l15-s01",
+        "h1-l15-s02",
+        "h1-l15-s07",
+        "h1-l15-s08"
+      ],
+      "pitfalls": [
+        "Den Ort nicht hinter das Verb stellen: 我在医院工作, nicht 我工作在医院.",
+        "Kein 里 nach Ländern und Städten: 在中国, nicht 在中国里."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g29",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Wortschatz",
+      "title": "Wortpaare: 汉语 und 中文, 学 und 学习",
+      "summary": "汉语 und 中文 heißen beide „Chinesisch“, 学 und 学习 beide „lernen“. Im Alltag sind sie meist austauschbar.",
+      "explain": [
+        "汉语 (Hànyǔ) ist die chinesische Sprache, wörtlich „Sprache der Han“. 中文 (Zhōngwén) ist Chinesisch als Sprache und Schrift. Man sagt 学汉语 und 学中文, 说汉语 und 说中文; auf Schildern und Büchern steht eher 中文.",
+        "学 und 学习 heißen „lernen, studieren“. 学 ist kurz und steht fast immer mit Objekt: 学中文. 学习 klingt etwas ernsthafter und kann auch allein stehen: 他在学习。 Er lernt gerade.",
+        "Nach dem Beruf fragt man mit 你做什么工作？ Was machst du beruflich? Die Antwort nennt den Beruf mit 是: 我是医生。"
+      ],
+      "patterns": [
+        {
+          "form": "学 / 学习 + 汉语 / 中文",
+          "de": "Chinesisch lernen"
+        },
+        {
+          "form": "你做什么工作？ – 我是 + Beruf",
+          "de": "Was machst du beruflich? – Ich bin …"
+        }
+      ],
+      "examples": [
+        "h1-l15-s04",
+        "h1-l15-s03",
+        "h1-l15-s06",
+        "h1-l15-s09"
+      ],
+      "pitfalls": [
+        "Den Beruf mit 是 nennen, nicht mit 做: 我是医生."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g30",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Höflichkeit",
+      "title": "Höflich fragen mit 请问",
+      "summary": "请问 („darf ich fragen“) leitet Fragen an Fremde ein: 请问，超市在哪儿？",
+      "explain": [
+        "请问 (qǐngwèn) heißt wörtlich „bitte fragen“. Man stellt es vor eine Frage an Unbekannte, an Personal oder an die Lehrkraft: 请问，超市在哪儿？ Entschuldigung, wo ist der Supermarkt?",
+        "Die Frage selbst ist ganz normal gebaut, mit Fragewort oder mit 吗.",
+        "这边 heißt „diese Seite, hier“, 那边 „die andere Seite, dort drüben“. Beim Wegbeschreiben hört man sie ständig: 超市在那边。"
+      ],
+      "patterns": [
+        {
+          "form": "请问，+ Frage？",
+          "de": "Entschuldigung, …?"
+        },
+        {
+          "form": "… 在这边 / 那边",
+          "de": "… ist hier / dort drüben"
+        }
+      ],
+      "examples": [
+        "h1-l16-s01",
+        "h1-l16-s02",
+        "h1-l16-s03"
+      ],
+      "pitfalls": [
+        "Vor einer Frage nicht 对不起 sagen, wenn man niemanden gestört hat; die übliche Einleitung ist 请问."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g31",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 12",
+      "title": "Das Zählwort 家 für Geschäfte und Firmen",
+      "summary": "Geschäfte, Restaurants und Firmen zählt man mit 家: 一家书店, 这家饭店.",
+      "explain": [
+        "家 heißt „Familie, Zuhause“ und ist zugleich das Zählwort für Geschäfte, Restaurants, Kinos, Firmen und Krankenhäuser: 一家书店 eine Buchhandlung, 这家饭店 dieses Restaurant.",
+        "Im Alltag hört man bei manchen Orten auch 个: 一个超市. 家 ist aber das typische Zählwort.",
+        "饭店 heißt meist „Restaurant“; manche großen Hotels heißen ebenfalls 饭店. Was gemeint ist, zeigt der Zusammenhang."
+      ],
+      "patterns": [
+        {
+          "form": "一 / 这 / 那 + 家 + Geschäft",
+          "de": "ein / dieses / jenes Geschäft"
+        }
+      ],
+      "examples": [
+        "h1-l16-s07",
+        "h1-l16-s13"
+      ],
+      "pitfalls": [
+        "Menschen zählt man nicht mit 家: 两个人 heißt „zwei Personen“, 两家人 dagegen „zwei Familien“."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g32",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 3, 2, 34",
+      "title": "Ortswörter: vorne, hinten, drinnen, draußen",
+      "summary": "Bezugsort + Ortswort: 学校后边 hinter der Schule. Das Ortswort steht hinten, nicht vorne wie eine Präposition.",
+      "explain": [
+        "Deutsche Präpositionen wie „vor, hinter, in, auf, unter“ entsprechen Ortswörtern, die hinter dem Bezugsort stehen: 学校后边 hinter der Schule (wörtlich: Schule Hinterseite), 饭店前边 vor dem Restaurant.",
+        "Mit 边 (Seite, leicht gesprochen) entstehen eigene Wörter: 前边 vorn, 后边 hinten, 里边 drinnen, 外边 draußen, 上边 oben, 下边 unten. Sie können auch allein stehen: 我在外边。 Ich bin draußen.",
+        "Mit 在 sagt man, wo etwas ist: 超市在学校后边。 Der Supermarkt ist hinter der Schule."
+      ],
+      "patterns": [
+        {
+          "form": "在 + Bezugsort + 前边 / 后边 / 里边 / 外边 / 上边 / 下边",
+          "de": "vor / hinter / in / außerhalb / auf / unter …"
+        }
+      ],
+      "examples": [
+        "h1-l17-s01",
+        "h1-l17-s03",
+        "h1-l17-s06"
+      ],
+      "pitfalls": [
+        "Die Reihenfolge ist umgekehrt zum Deutschen: „hinter der Schule“ heißt 学校后边, nicht 后边学校.",
+        "前 und 后 sind hier räumlich gemeint; zeitlich heißen sie „vor“ und „nach“ (kommt später)."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g33",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 55, 54",
+      "title": "„Es gibt“: Ort + 有",
+      "summary": "„Es gibt“ heißt Ort + 有 + Ding: 学校前边有一家书店. Mit 是 sagt man, was genau sich dort befindet.",
+      "explain": [
+        "Um zu sagen, dass sich irgendwo etwas befindet, steht der Ort am Satzanfang, dann 有, dann das Ding: 学校前边有一家书店。 Vor der Schule gibt es eine Buchhandlung.",
+        "Das Neue (eine Buchhandlung) steht hinten, meist mit Zahl und Zählwort. Ist das Ding schon bekannt, nimmt man 在: 书店在学校前边。 Die Buchhandlung ist vor der Schule.",
+        "Mit 是 statt 有 sagt man, was genau sich dort befindet: 医院后边是一家超市。 Hinter dem Krankenhaus ist ein Supermarkt.",
+        "有人 heißt „da ist jemand“: 后边有人吗？ Ist da hinten jemand? Verneint wird mit 没有: 学校里边没有超市。"
+      ],
+      "patterns": [
+        {
+          "form": "Ort + 有 + (Zahl + Zählwort +) Nomen",
+          "de": "An … gibt es …"
+        },
+        {
+          "form": "Ort + 是 + Nomen",
+          "de": "An … ist (genau) …"
+        },
+        {
+          "form": "Bekanntes Ding + 在 + Ort",
+          "de": "Das Ding ist an …"
+        }
+      ],
+      "examples": [
+        "h1-l17-s02",
+        "h1-l17-s05",
+        "h1-l17-s07",
+        "h1-l17-s14"
+      ],
+      "pitfalls": [
+        "Der Ort steht vorn: 学校前边有一家书店, nicht 有一家书店学校前边.",
+        "Für ein bestimmtes, bekanntes Ding nimmt man 在: 我的书在桌子上。"
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g34",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 34, 12",
+      "title": "桌子上, 房间里 – kurze Ortswörter und das Zählwort 本",
+      "summary": "上 und 里 hängt man direkt an ein Nomen: 桌子上 auf dem Tisch, 房间里 im Zimmer. Bücher zählt man mit 本.",
+      "explain": [
+        "Statt 上边 und 里边 genügt nach einem Nomen meist 上 oder 里 allein, leicht gesprochen: 桌子上 (zhuōzi shang) auf dem Tisch, 房间里 (fángjiān li) im Zimmer.",
+        "Gegenstände werden erst mit dem Ortswort zum Ort: nicht 我的书在桌子, sondern 我的书在桌子上.",
+        "Bei Ländern und Städten fehlt das Ortswort, bei Gebäuden wie 学校 oder 医院 kann es fehlen: 我在学校。",
+        "本 (běn) ist das Zählwort für Bücher und Hefte: 一本书, 两本书."
+      ],
+      "patterns": [
+        {
+          "form": "Nomen + 上 / 里",
+          "de": "auf / in …"
+        },
+        {
+          "form": "Nomen + 下边",
+          "de": "unter …"
+        },
+        {
+          "form": "Zahl + 本 + 书",
+          "de": "… Buch / Bücher"
+        }
+      ],
+      "examples": [
+        "h1-l18-s01",
+        "h1-l18-s02",
+        "h1-l18-s03",
+        "h1-l18-s06"
+      ],
+      "pitfalls": [
+        "Bei Gegenständen das Ortswort nicht vergessen: 在桌子上, nicht 在桌子.",
+        "Kein 里 nach Ländern und Städten: 在北京, nicht 在北京里."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g35",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 38, 35, 46",
+      "title": "Verb und Objekt: 我喝茶",
+      "summary": "Ein chinesischer Satz läuft meist so: wer – tut – was. 我喝茶。 Ich trinke Tee. Das Verb verändert sich dabei nie.",
+      "explain": [
+        "Die Grundordnung ist Subjekt – Verb – Objekt, wie im deutschen Hauptsatz: 我喝茶。 Ich trinke Tee. 他吃饺子。 Er isst Jiaozi.",
+        "Das Verb hat keine Endungen: 我吃, 你吃, 他吃, 我们吃 – immer 吃. Ob etwas gerade, regelmäßig oder bald geschieht, zeigen der Zusammenhang und Zeitwörter.",
+        "Im Fragesatz bleibt die Reihenfolge gleich. Das Fragewort steht dort, wo in der Antwort die gesuchte Sache steht: 你吃什么？ – 我吃饺子。",
+        "喜欢 „mögen“ steht vor einem Nomen oder vor einem Verb: 我喜欢茶。 Ich mag Tee. 我喜欢喝茶。 Ich trinke gern Tee. Für „gern tun“ gibt es kein eigenes Wort, man sagt 喜欢 + Verb."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + Verb + Objekt",
+          "de": "wer tut was"
+        },
+        {
+          "form": "Subjekt + Verb + 什么？",
+          "de": "Was … ?"
+        },
+        {
+          "form": "喜欢 + Nomen / Verb (+ Objekt)",
+          "de": "mag … / tut gern …"
+        }
+      ],
+      "examples": [
+        "h1-l20-s04",
+        "h1-l20-s01",
+        "h1-l20-s05",
+        "h1-l20-s06"
+      ],
+      "pitfalls": [
+        "Das Fragewort bleibt an seiner Stelle: 你吃什么？, nicht 什么你吃？",
+        "„Ich esse gern Nudeln“ heißt 我喜欢吃面条儿: 喜欢 steht vor dem Verb."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g36",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 49",
+      "title": "Fragen mit „Verb 不 Verb“: 你喝不喝？",
+      "summary": "Statt mit 吗 kann man fragen, indem man das Verb bejaht und verneint hintereinander stellt: 你喝不喝茶？ Trinkst du Tee?",
+      "explain": [
+        "Eine Ja-Nein-Frage entsteht auch so: Verb + 不 + dasselbe Verb. 你喝不喝茶？ Trinkst du Tee? 他是不是你哥哥？ Ist er dein älterer Bruder? Das 不 in der Mitte wird leicht und ohne Ton gesprochen.",
+        "Die Frage klingt etwas direkter als mit 吗, ungefähr „Trinkst du Tee oder nicht?“. Ein 吗 kommt nicht mehr dazu.",
+        "Mit Adjektiven geht es genauso: 你的房间大不大？ Ist dein Zimmer groß? Bei 有 heißt die Form 有没有: 这家饭店有没有饺子？",
+        "Bei zweisilbigen Verben wiederholt man das ganze Wort: 喜欢不喜欢. Im Gespräch hört man auch die Kurzform 喜不喜欢.",
+        "Geantwortet wird mit dem Verb, nicht mit „ja“ oder „nein“: 喝。 Ja. 不喝。 Nein."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 不 + Verb (+ Objekt)？",
+          "de": "… oder nicht?"
+        },
+        {
+          "form": "Adjektiv + 不 + Adjektiv？",
+          "de": "Ist es … ?"
+        },
+        {
+          "form": "有没有 + Nomen？",
+          "de": "Gibt es … / hast du …?"
+        },
+        {
+          "form": "Antwort: Verb / 不 + Verb",
+          "de": "Ja. / Nein."
+        }
+      ],
+      "examples": [
+        "h1-l20-s07",
+        "h1-l20-s08",
+        "h1-l20-s17",
+        "h1-l20-s18"
+      ],
+      "pitfalls": [
+        "Kein 吗 dazu: 你喝不喝茶？, nicht 你喝不喝茶吗？",
+        "Kein 很 in der Frage: 你的房间大不大？, nicht 你的房间很大不大？"
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g37",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 5",
+      "title": "Wünsche: 想 und 要",
+      "summary": "想 + Verb heißt „möchte“, 要 + Verb „will“. 要 + Nomen heißt „möchte haben, nehme“, so bestellt man.",
+      "explain": [
+        "想 vor einem Verb drückt einen Wunsch aus, wie „möchte“: 我想喝茶。 Ich möchte Tee trinken.",
+        "要 vor einem Verb klingt bestimmter, wie „wollen“: 我要学汉语。 Ich will Chinesisch lernen.",
+        "要 vor einem Nomen heißt „haben wollen“. So bestellt man im Restaurant oder im Laden: 我要一杯牛奶。 Ich nehme ein Glas Milch. Etwas höflicher klingt 我想要 …: 我想要一杯茶。 Ich hätte gern eine Tasse Tee.",
+        "Die Verneinung von 想 und 要 vor einem Verb ist meist 不想: 我不想吃鸡蛋。 Ich möchte keine Eier essen. 不要 + Verb ist dagegen eine Aufforderung „tu das nicht“; sie kommt später.",
+        "吃饭 heißt allgemein „essen“, nicht nur „Reis essen“: 我想吃饭。 Ich möchte essen."
+      ],
+      "patterns": [
+        {
+          "form": "想 + Verb",
+          "de": "möchte …"
+        },
+        {
+          "form": "要 + Verb",
+          "de": "will …"
+        },
+        {
+          "form": "要 / 想要 + (Zahl + Zählwort +) Nomen",
+          "de": "nehme … / hätte gern …"
+        },
+        {
+          "form": "不想 + Verb",
+          "de": "möchte nicht …"
+        }
+      ],
+      "examples": [
+        "h1-l21-s01",
+        "h1-l21-s02",
+        "h1-l21-s03",
+        "h1-l21-s07",
+        "h1-l21-s09",
+        "h1-l21-s05"
+      ],
+      "pitfalls": [
+        "Nach 想 steht beim Bestellen ein Verb oder 要: 我想喝茶 oder 我想要茶, nicht 我想茶.",
+        "想 + Person heißt „vermissen“: 我想妈妈 kann „Ich vermisse Mama“ heißen."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g38",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 13",
+      "title": "一杯茶 – Gefäße als Zählwörter, dazu 一点儿",
+      "summary": "Getränke zählt man nach dem Gefäß: 一杯茶 eine Tasse Tee. 一点儿 vor einem Nomen heißt „ein bisschen, etwas“.",
+      "explain": [
+        "Tee, Wasser oder Milch kann man nicht stückweise zählen. Man zählt das Gefäß: 一杯茶 eine Tasse Tee, 两杯水 zwei Glas Wasser. 杯 ist hier ein Zählwort, entliehen vom Nomen 杯子 Glas, Tasse.",
+        "Mit 这 und 那 ebenso: 这杯水 dieses Glas Wasser.",
+        "一点儿 (yìdiǎnr) heißt „ein bisschen, etwas“ und steht vor dem Nomen: 我要一点儿水。 Ich hätte gern etwas Wasser. In Nordchina spricht man das 儿 mit, im Süden sagt man meist 一点.",
+        "Im schnellen Sprechen fällt das 一 vor dem Zählwort manchmal weg (喝杯茶). Die App übt die volle Form."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 杯 + Getränk",
+          "de": "… Tasse(n) / Glas …"
+        },
+        {
+          "form": "这 / 那 + 杯 + Getränk",
+          "de": "diese / jene Tasse …"
+        },
+        {
+          "form": "一点儿 + Nomen",
+          "de": "etwas …, ein bisschen …"
+        }
+      ],
+      "examples": [
+        "h1-l21-s02",
+        "h1-l21-s08",
+        "h1-l21-s15",
+        "h1-l21-s16"
+      ],
+      "pitfalls": [
+        "Kein 个 vor Getränken: 一杯水, nicht 一个水.",
+        "一点儿 steht vor dem Nomen: 一点儿水, nicht 水一点儿."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g39",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 40",
+      "title": "Zeitangaben stehen vorn: 我早上喝茶",
+      "summary": "Wann etwas geschieht, steht vor dem Verb: am Satzanfang oder direkt nach dem Subjekt, nie am Satzende.",
+      "explain": [
+        "Zeitwörter wie 早上 morgens, 中午 mittags und 晚上 abends stehen vor dem Verb: 我早上喝茶。 oder 早上我喝茶。 Morgens trinke ich Tee. Beides ist richtig; am Satzanfang wird die Zeit etwas betont.",
+        "Kommt ein Ort dazu, steht die Zeit meist vor dem Ort: 我们中午在学校吃饭。 Mittags essen wir in der Schule.",
+        "Die Mahlzeiten heißen 早饭 Frühstück, 午饭 Mittagessen und 晚饭 Abendessen. Man „isst“ sie: 吃早饭 frühstücken, 吃午饭 zu Mittag essen.",
+        "做饭 heißt „kochen, Essen machen“. Wie bei 吃饭 steckt 饭 „Essen“ darin."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + Zeit + Verb",
+          "de": "Zu einer Zeit tut jemand etwas"
+        },
+        {
+          "form": "Zeit + Subjekt + Verb",
+          "de": "dasselbe, Zeit betont"
+        },
+        {
+          "form": "Subjekt + Zeit + 在 + Ort + Verb",
+          "de": "Zeit vor Ort"
+        },
+        {
+          "form": "吃 + 早饭 / 午饭 / 晚饭",
+          "de": "frühstücken / zu Mittag / zu Abend essen"
+        }
+      ],
+      "examples": [
+        "h1-l22-s01",
+        "h1-l22-s03",
+        "h1-l22-s04",
+        "h1-l22-s09"
+      ],
+      "pitfalls": [
+        "Die Zeit nicht ans Ende stellen: 我晚上做饭, nicht 我做饭晚上."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g40",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 15, 51",
+      "title": "Wie sehr? 很, 非常, 真, 太 … 了, 有点儿",
+      "summary": "Gradwörter stehen vor dem Adjektiv: 非常好吃 ausgezeichnet, 真好吃 echt lecker, 太贵了 zu teuer, 有点儿贵 etwas teuer.",
+      "explain": [
+        "Vor Adjektiven sagen Gradwörter, wie stark etwas ist. 很 ist oft nur ein Bindeglied (siehe 很 + Adjektiv) und wird kaum betont. 非常 heißt „sehr, außerordentlich“: 这家饭店的菜非常好吃。",
+        "真 heißt „wirklich, echt“ und macht die Aussage zum Ausruf: 饺子真好吃！ Die Jiaozi sind echt lecker!",
+        "太 + Adjektiv + 了 heißt „zu …“, bei etwas Gutem auch „so …!“: 太贵了！ Das ist zu teuer! 太好了！ Super! Das 了 am Ende gehört zum Ausruf.",
+        "有点儿 + Adjektiv heißt „etwas, ein bisschen“ und steht fast immer bei etwas Unangenehmem: 这个菜有点儿贵。 Dieses Gericht ist etwas teuer.",
+        "不太 + Adjektiv schwächt ab: 不太好吃 nicht besonders lecker."
+      ],
+      "patterns": [
+        {
+          "form": "很 / 非常 / 真 + Adjektiv",
+          "de": "sehr / außerordentlich / echt …"
+        },
+        {
+          "form": "太 + Adjektiv + 了",
+          "de": "zu … / so …!"
+        },
+        {
+          "form": "有点儿 + Adjektiv",
+          "de": "etwas …, ein bisschen zu …"
+        },
+        {
+          "form": "不太 + Adjektiv",
+          "de": "nicht besonders …"
+        }
+      ],
+      "examples": [
+        "h1-l23-s02",
+        "h1-l23-s03",
+        "h1-l23-s04",
+        "h1-l23-s05",
+        "h1-l23-s06"
+      ],
+      "pitfalls": [
+        "有点儿 steht vor Adjektiven, 一点儿 vor Nomen: 有点儿贵, aber 一点儿水.",
+        "Im Ausruf mit 太 das 了 nicht vergessen: 太贵了！"
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g41",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 50",
+      "title": "Höflich auffordern mit 请",
+      "summary": "请 vor einem Verb macht eine höfliche Aufforderung: 请喝茶。 Trinken Sie doch einen Tee!",
+      "explain": [
+        "请 (qǐng) vor einem Verb heißt „bitte …!“. Man sagt es Gästen, beim Anbieten von Essen und in Anweisungen: 请喝茶。 请吃饺子。",
+        "Die angesprochene Person kann vorne stehen: 老师，请吃饺子。",
+        "请 steht immer vor dem Verb und nie am Satzende wie das deutsche „bitte“. Auch 请问 „darf ich fragen“ ist so gebaut: bitte + fragen."
+      ],
+      "patterns": [
+        {
+          "form": "请 + Verb (+ Objekt)",
+          "de": "Bitte …!"
+        },
+        {
+          "form": "Anrede，请 + Verb",
+          "de": "…, bitte …!"
+        }
+      ],
+      "examples": [
+        "h1-l23-s07",
+        "h1-l23-s08"
+      ],
+      "pitfalls": [
+        "Nicht ans Ende stellen: 请喝茶, nicht 喝茶请."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g42",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 19, 61",
+      "title": "还: außerdem, dazu noch",
+      "summary": "还 (hái) vor einem Verb oder Adjektiv heißt „außerdem, auch noch“: 我要一杯茶，还要两个包子。",
+      "explain": [
+        "还 vor dem zweiten Verb heißt „und außerdem“: 我要一杯茶，还要两个包子。 Ich nehme eine Tasse Tee und dazu zwei Baozi.",
+        "Vor einem Adjektiv fügt es eine weitere Eigenschaft hinzu: 这家饭店的菜很好吃，还不贵。 Das Essen hier ist lecker und außerdem nicht teuer.",
+        "还有 heißt „und außerdem gibt es / habe ich noch“: 我有一个哥哥，还有一个妹妹。",
+        "还 und 也 unterscheiden sich so: 还 fügt bei derselben Person etwas Weiteres hinzu, 也 sagt, dass eine andere Person dasselbe tut. 我喝茶，他也喝茶。 Ich trinke Tee, er auch."
+      ],
+      "patterns": [
+        {
+          "form": "…，还 + Verb / Adjektiv …",
+          "de": "… und außerdem …"
+        },
+        {
+          "form": "…，还有 + Nomen",
+          "de": "… und außerdem noch …"
+        }
+      ],
+      "examples": [
+        "h1-l23-s09",
+        "h1-l23-s10",
+        "h1-l23-s16"
+      ],
+      "pitfalls": [
+        "Für eine andere Person heißt „auch“ 也, nicht 还: 我喝茶，他也喝茶."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g43",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 70, 14, 44",
+      "title": "Die Uhrzeit: 现在八点半",
+      "summary": "Uhrzeiten werden aus Zahl + 点 (Uhr) + Zahl + 分 (Minuten) gebaut: 八点十分 8:10, 八点半 8:30. Ein 是 braucht man nicht: 现在八点。",
+      "explain": [
+        "Nach der Uhrzeit fragt man mit 现在几点？ Wie spät ist es? Die Antwort: 现在八点。 Es ist acht Uhr. Wie beim Alter steht kein 是; man kann es aber einfügen: 现在是八点。",
+        "Minuten hängt man mit 分 an: 八点十分 8:10, 九点二十分 9:20. Ab zehn Minuten kann 分 wegfallen: 九点二十. Unter zehn Minuten steht 零 davor: 七点零五分 7:05.",
+        "半 heißt „halb“ und steht hinter der Stunde: 八点半 ist 8:30, also „halb neun“. Das Chinesische zählt von der vollen Stunde aus weiter.",
+        "Zwei Uhr heißt 两点, nicht 二点. Zwölf Uhr heißt 十二点."
+      ],
+      "patterns": [
+        {
+          "form": "现在几点？",
+          "de": "Wie spät ist es?"
+        },
+        {
+          "form": "Zahl + 点 (+ Zahl + 分)",
+          "de": "… Uhr (… Minuten)"
+        },
+        {
+          "form": "Zahl + 点半",
+          "de": "halb (nächste Stunde)"
+        },
+        {
+          "form": "Zahl + 点零 + Zahl + 分",
+          "de": "… Uhr null …"
+        }
+      ],
+      "examples": [
+        "h1-l25-s01",
+        "h1-l25-s02",
+        "h1-l25-s03",
+        "h1-l25-s04"
+      ],
+      "pitfalls": [
+        "八点半 ist halb neun, nicht halb acht.",
+        "2 Uhr heißt 两点, nicht 二点."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g44",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 40, 8",
+      "title": "Wann? Uhrzeit vor dem Verb: 我七点起床",
+      "summary": "Die Uhrzeit steht wie jede Zeitangabe vor dem Verb. Bei mehreren Zeitangaben kommt das Größere zuerst: 早上七点.",
+      "explain": [
+        "Wann man etwas tut, steht vor dem Verb: 我七点起床。 Ich stehe um sieben auf. Ein Wort für „um“ gibt es nicht.",
+        "Gefragt wird mit 几点 an derselben Stelle: 你几点起床？ Um wie viel Uhr stehst du auf?",
+        "Kommen Tageszeit und Uhrzeit zusammen, steht das Größere vorn: 早上七点 sieben Uhr morgens, 晚上十一点 elf Uhr abends, 下午三点 drei Uhr nachmittags.",
+        "睡觉 und 睡 heißen beide „schlafen, schlafen gehen“: 我十一点睡觉。 我十一点睡。 Im Gespräch ist 睡 allein sehr häufig."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + Uhrzeit + Verb",
+          "de": "jemand tut um … etwas"
+        },
+        {
+          "form": "Subjekt + 几点 + Verb？",
+          "de": "Um wie viel Uhr …?"
+        },
+        {
+          "form": "Tageszeit + Uhrzeit",
+          "de": "早上七点, 晚上十点"
+        }
+      ],
+      "examples": [
+        "h1-l25-s05",
+        "h1-l25-s06",
+        "h1-l25-s07",
+        "h1-l25-s09"
+      ],
+      "pitfalls": [
+        "Die Uhrzeit nicht ans Ende stellen: 我七点起床, nicht 我起床七点.",
+        "Tageszeit vor Uhrzeit: 晚上十点, nicht 十点晚上."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g45",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 69, 14, 44",
+      "title": "Datum und Wochentage",
+      "summary": "Ein Datum geht vom Großen zum Kleinen: Monat, Tag, Wochentag. Die Wochentage zählt man: 星期一 Montag bis 星期六 Samstag, Sonntag heißt 星期日 oder 星期天.",
+      "explain": [
+        "Die Monate werden gezählt: 一月 Januar, 二月 Februar … 十二月 Dezember. Den Tag nennt man im Gespräch mit 号, geschrieben meist mit 日: 五月一号 / 五月一日 der 1. Mai.",
+        "Die Reihenfolge ist immer vom Großen zum Kleinen: 十一月二十八号星期六 Samstag, der 28. November.",
+        "Die Wochentage: 星期一 Montag, 星期二 Dienstag, 星期三 Mittwoch, 星期四 Donnerstag, 星期五 Freitag, 星期六 Samstag, 星期日 oder 星期天 Sonntag. 星期天 ist im Gespräch häufiger.",
+        "Gefragt wird mit 几: 今天几月几号？ Der Wievielte ist heute? 今天星期几？ Welcher Wochentag ist heute?",
+        "Wie bei Alter und Uhrzeit braucht der Satz kein 是: 今天星期六。 Die Verneinung braucht aber 是: 今天不是星期天。"
+      ],
+      "patterns": [
+        {
+          "form": "Monat + 月 + Tag + 号 / 日",
+          "de": "Datum"
+        },
+        {
+          "form": "星期 + 一 … 六 / 星期日 / 星期天",
+          "de": "Wochentag"
+        },
+        {
+          "form": "今天几月几号？ / 今天星期几？",
+          "de": "Der Wievielte? / Welcher Wochentag?"
+        },
+        {
+          "form": "今天不是 + Datum",
+          "de": "verneint immer mit 不是"
+        }
+      ],
+      "examples": [
+        "h1-l26-s01",
+        "h1-l26-s02",
+        "h1-l26-s04",
+        "h1-l26-s05",
+        "h1-l26-s07"
+      ],
+      "pitfalls": [
+        "Verneint nicht 今天不星期天, sondern 今天不是星期天.",
+        "一月 heißt „Januar“, „ein Monat“ heißt 一个月."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g46",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 14",
+      "title": "Zeitspannen: 一天, 一年, 一个星期, 一个月",
+      "summary": "天 und 年 stehen direkt nach der Zahl: 一天, 两年. 星期 und 月 brauchen 个: 一个星期, 两个月.",
+      "explain": [
+        "天 (Tag) und 年 (Jahr) sind selbst Zählwörter. Man sagt 一天 ein Tag, 三年 drei Jahre, ohne 个.",
+        "星期 (Woche) und 月 (Monat) brauchen 个: 一个星期 eine Woche, 两个月 zwei Monate. 一月 ohne 个 wäre „Januar“.",
+        "So lassen sich Zeiten vergleichen: 一个星期有七天。 Eine Woche hat sieben Tage.",
+        "一天 kann auch „pro Tag“ bedeuten: 你一天喝几杯茶？ Wie viele Tassen Tee trinkst du am Tag?"
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 天 / 年",
+          "de": "… Tag(e) / Jahr(e)"
+        },
+        {
+          "form": "Zahl + 个 + 星期 / 月",
+          "de": "… Woche(n) / Monat(e)"
+        }
+      ],
+      "examples": [
+        "h1-l26-s08",
+        "h1-l26-s09",
+        "h1-l26-s16"
+      ],
+      "pitfalls": [
+        "Kein 个 vor 天 und 年: 一天, nicht 一个天."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g47",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 8",
+      "title": "Fragen mit 什么时候: wann?",
+      "summary": "什么时候 heißt „wann“ und steht wie jede Zeitangabe vor dem Verb: 你什么时候去中国？",
+      "explain": [
+        "什么时候 heißt wörtlich „was für ein Zeitpunkt“. Es fragt allgemein nach der Zeit; 几点 fragt nur nach der Uhrzeit.",
+        "Es steht dort, wo in der Antwort die Zeit steht: 你什么时候去中国？ – 我明年去中国。",
+        "时间 heißt „Zeit“ im Sinn von „Zeit haben“: 你有时间吗？ Hast du Zeit? 我没有时间。 Ich habe keine Zeit.",
+        "去年 letztes Jahr, 今年 dieses Jahr, 明年 nächstes Jahr stehen ebenfalls vor dem Verb. Ob etwas vergangen oder zukünftig ist, zeigt oft nur dieses Zeitwort: 他去年在北京工作。 Letztes Jahr hat er in Peking gearbeitet."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 什么时候 + Verb？",
+          "de": "Wann …?"
+        },
+        {
+          "form": "有时间 / 没有时间",
+          "de": "Zeit haben / keine Zeit haben"
+        }
+      ],
+      "examples": [
+        "h1-l27-s01",
+        "h1-l27-s02",
+        "h1-l27-s03",
+        "h1-l27-s05"
+      ],
+      "pitfalls": [
+        "什么时候 nicht ans Ende stellen: 你什么时候去？, nicht 你去什么时候？",
+        "Für „Zeit haben“ nimmt man 时间, nicht 时候."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g48",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 11",
+      "title": "Stunden und Minuten: 一个小时, 十分钟",
+      "summary": "小时 (Stunde) braucht 个: 一个小时, 半个小时. 分钟 (Minute) steht direkt nach der Zahl: 十分钟.",
+      "explain": [
+        "Für Zeitdauern gibt es eigene Wörter: 两个小时 zwei Stunden, 二十分钟 zwanzig Minuten. Uhrzeiten heißen anders: 两点 zwei Uhr, 两点二十分 zwanzig nach zwei.",
+        "小时 braucht das Zählwort 个: 一个小时, 半个小时 eine halbe Stunde. Bei 分钟 steht kein 个.",
+        "Wie lange ein Weg dauert, sagt man mit 要 „brauchen“: 去学校要半个小时。 Zur Schule braucht man eine halbe Stunde.",
+        "Wie lange man etwas tut („ich lerne zwei Stunden“), wird mit einer eigenen Form gebildet, die erst in HSK 2 kommt."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 个小时",
+          "de": "… Stunde(n)"
+        },
+        {
+          "form": "半个小时",
+          "de": "eine halbe Stunde"
+        },
+        {
+          "form": "Zahl + 分钟",
+          "de": "… Minute(n)"
+        },
+        {
+          "form": "去 + Ort + 要 + Dauer",
+          "de": "nach … braucht man …"
+        }
+      ],
+      "examples": [
+        "h1-l27-s06",
+        "h1-l27-s07",
+        "h1-l27-s14"
+      ],
+      "pitfalls": [
+        "Uhrzeit und Dauer nicht verwechseln: 两点 zwei Uhr, 两个小时 zwei Stunden.",
+        "Kein 个 vor 分钟: 十分钟, nicht 十个分钟."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g49",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 40",
+      "title": "很早, 很晚: Adjektive vor dem Verb",
+      "summary": "Manche Adjektive können mit 很 vor dem Verb stehen und sagen dann, wie man etwas tut: 他很早起床。 Er steht sehr früh auf.",
+      "explain": [
+        "早 heißt „früh“, 晚 „spät“. Mit 很 davor können sie vor dem Verb stehen: 他很早起床。 Er steht sehr früh auf. 我很晚睡觉。 Ich gehe sehr spät schlafen.",
+        "Als Ausruf: 太晚了！ Es ist zu spät! 太早了！ Es ist zu früh!",
+        "早 ist auch ein kurzer Morgengruß: 老师早！ Guten Morgen! Das sagen Schülerinnen und Schüler in China jeden Morgen."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 很早 / 很晚 + Verb",
+          "de": "tut etwas sehr früh / spät"
+        },
+        {
+          "form": "太早了！ / 太晚了！",
+          "de": "zu früh! / zu spät!"
+        }
+      ],
+      "examples": [
+        "h1-l27-s09",
+        "h1-l27-s10",
+        "h1-l27-s11"
+      ],
+      "pitfalls": [
+        "„Er steht früh auf“ heißt 他很早起床; 早 steht vor dem Verb."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g50",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 7",
+      "title": "Verb und Objekt in einem Wort: 上课, 上班, 睡觉",
+      "summary": "Wörter wie 上课 (Unterricht haben), 上班 (zur Arbeit gehen) und 睡觉 (schlafen) bestehen aus Verb + Objekt. Sie nehmen kein weiteres Objekt; ein Zusatz kommt in die Mitte: 上中文课.",
+      "explain": [
+        "Viele Alltagswörter sind eigentlich kleine Sätze aus Verb + Objekt: 上课 „in den Unterricht gehen“, 下课 „aus dem Unterricht kommen“, 上班 „zur Arbeit gehen“, 下班 „Feierabend machen“, 睡觉 „schlafen“.",
+        "Weil das Objekt schon drin steckt, kann kein zweites dahinter stehen. „Chinesischunterricht haben“ heißt 上中文课: Das Beiwort steht in der Mitte, vor 课.",
+        "上 und 下 bedeuten hier „hingehen, anfangen“ und „aufhören, verlassen“: 我八点上班，五点下班。",
+        "Auch 上学 „zur Schule gehen“ gehört dazu."
+      ],
+      "patterns": [
+        {
+          "form": "上课 / 下课",
+          "de": "Unterricht beginnt / ist aus"
+        },
+        {
+          "form": "上班 / 下班",
+          "de": "zur Arbeit gehen / Feierabend machen"
+        },
+        {
+          "form": "上 + Beiwort + 课",
+          "de": "… -unterricht haben"
+        }
+      ],
+      "examples": [
+        "h1-l28-s02",
+        "h1-l28-s03",
+        "h1-l28-s04",
+        "h1-l28-s05"
+      ],
+      "pitfalls": [
+        "Nicht 上课中文, sondern 上中文课."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g51",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 56",
+      "title": "Zwei Handlungen hintereinander: 回家休息",
+      "summary": "Zwei Verben können ohne „und“ oder „um zu“ hintereinander stehen. Das zweite ist oft der Zweck des ersten: 我回家休息。",
+      "explain": [
+        "Im Chinesischen reiht man Handlungen einfach aneinander, in der Reihenfolge, in der sie geschehen: 他下班回家。 Er macht Feierabend und geht nach Hause.",
+        "Oft gibt die zweite Handlung den Zweck an. Mit 去, 来 und 回 ist das sehr häufig: 我来中国学汉语。 Ich komme nach China, um Chinesisch zu lernen. 我中午回家吃饭。 Mittags gehe ich zum Essen nach Hause.",
+        "到 heißt „ankommen“: 他八点到公司。 Er kommt um acht in der Firma an. 回 heißt „zurückgehen“: 回家 nach Hause gehen.",
+        "Die Zeitangabe steht vor dem ersten Verb: 我中午回家吃饭。"
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 去 / 来 / 回 + Ort + Verb (+ Objekt)",
+          "de": "geht / kommt … um … zu …"
+        },
+        {
+          "form": "Subjekt + Verb 1 + Verb 2",
+          "de": "tut erst … und dann …"
+        }
+      ],
+      "examples": [
+        "h1-l28-s06",
+        "h1-l28-s07",
+        "h1-l28-s08",
+        "h1-l28-s17"
+      ],
+      "pitfalls": [
+        "Die Reihenfolge folgt dem Ablauf: erst 去学校, dann 上课: 他去学校上课."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g52",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 67, 12, 36",
+      "title": "Preise: 多少钱？ – 十块钱",
+      "summary": "Nach dem Preis fragt man mit 多少钱？ Die Antwort braucht kein 是: 这本书三十五块。 块 ist das Alltagswort für Yuan, 元 steht auf Preisschildern.",
+      "explain": [
+        "Die Frage nach dem Preis lautet Ding + 多少钱？ – wörtlich „wie viel Geld?“: 这个多少钱？ Wie viel kostet das?",
+        "In der Antwort steht der Betrag direkt hinter dem Ding, ohne Verb: 这本书三十五块。 Dieses Buch kostet 35 Yuan. Das 钱 dahinter kann man sagen oder weglassen: 十块 / 十块钱.",
+        "Die chinesische Währung heißt 人民币, ihre Einheit Yuan. Im Gespräch sagt man 块, geschrieben steht meist 元: 十五元.",
+        "Wie bei der Uhrzeit heißt es 两块, nicht 二块.",
+        "Der Preis pro Stück steht so: 苹果两块钱一个。 Äpfel kosten zwei Yuan das Stück."
+      ],
+      "patterns": [
+        {
+          "form": "Ding + 多少钱？",
+          "de": "Wie viel kostet …?"
+        },
+        {
+          "form": "Ding + Zahl + 块 (钱) / 元",
+          "de": "… kostet … Yuan"
+        },
+        {
+          "form": "Ding + Preis + 一 + Zählwort",
+          "de": "… pro Stück"
+        }
+      ],
+      "examples": [
+        "h1-l30-s01",
+        "h1-l30-s02",
+        "h1-l30-s04",
+        "h1-l30-s10"
+      ],
+      "pitfalls": [
+        "Kein 是 vor dem Preis: 这本书三十五块, nicht 这本书是三十五块 (das ist nur möglich, wenn man etwas richtigstellt).",
+        "2 Yuan heißt 两块, nicht 二块."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g53",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Wortschatz",
+      "title": "Einkaufen: 买, 卖 und 一些",
+      "summary": "买 (mǎi, 3. Ton) heißt „kaufen“, 卖 (mài, 4. Ton) „verkaufen“. 一些 vor einem Nomen heißt „ein paar, etwas“.",
+      "explain": [
+        "买 und 卖 unterscheiden sich nur durch den Ton: 买 mǎi kaufen, 卖 mài verkaufen. Beim Hören hilft der Zusammenhang: 你想买什么？ Was möchtest du kaufen? 这家店卖什么？ Was verkauft dieser Laden?",
+        "买东西 heißt „einkaufen“, wörtlich „Dinge kaufen“. Mit 去 davor: 我去超市买东西。 Ich gehe im Supermarkt einkaufen.",
+        "一些 heißt „einige, ein paar, etwas“ und steht vor dem Nomen. Es passt zu zählbaren und nicht zählbaren Dingen: 一些苹果 ein paar Äpfel, 一些面包 etwas Brot. Ein weiteres Zählwort braucht es nicht.",
+        "东西 heißt „Ding, Sache“. Die zweite Silbe ist leicht: dōngxi."
+      ],
+      "patterns": [
+        {
+          "form": "买 + Ding",
+          "de": "kaufen"
+        },
+        {
+          "form": "卖 + Ding",
+          "de": "verkaufen"
+        },
+        {
+          "form": "去 + Ort + 买东西",
+          "de": "in … einkaufen gehen"
+        },
+        {
+          "form": "一些 + Nomen",
+          "de": "ein paar …, etwas …"
+        }
+      ],
+      "examples": [
+        "h1-l30-s05",
+        "h1-l30-s06",
+        "h1-l30-s08",
+        "h1-l30-s11"
+      ],
+      "pitfalls": [
+        "Auf den Ton achten: mǎi kaufen, mài verkaufen.",
+        "Kein Zählwort nach 一些: 一些苹果, nicht 一些个苹果."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g54",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 10, 8, 12",
+      "title": "这些, 那些, 哪些 und das Zählwort 件",
+      "summary": "这些 „diese“, 那些 „jene“ und 哪些 „welche“ stehen für mehrere Dinge oder Personen. Kleidungsstücke zählt man mit 件.",
+      "explain": [
+        "Mit 些 werden 这, 那 und 哪 zur Mehrzahl: 这些衣服 diese Sachen, 那些人 die Leute dort, 哪些？ welche?",
+        "Nach 这些, 那些 und 哪些 steht kein weiteres Zählwort: 这些苹果, nicht 这些个苹果.",
+        "Für eine einzelne Sache braucht man das passende Zählwort: 这件衣服 dieses Kleidungsstück, 那本书 das Buch dort, 哪件？ welches?",
+        "件 ist das Zählwort für Kleidungsstücke, vor allem für Oberteile wie Hemden, Jacken und Kleider: 一件衣服. 衣服 allein heißt allgemein „Kleidung“."
+      ],
+      "patterns": [
+        {
+          "form": "这些 / 那些 + Nomen",
+          "de": "diese / jene … (Mehrzahl)"
+        },
+        {
+          "form": "哪些 + Nomen？",
+          "de": "welche …?"
+        },
+        {
+          "form": "这 / 那 / 哪 + 件 + 衣服",
+          "de": "dieses / jenes / welches Kleidungsstück"
+        }
+      ],
+      "examples": [
+        "h1-l31-s01",
+        "h1-l31-s02",
+        "h1-l31-s05",
+        "h1-l31-s06",
+        "h1-l31-s07"
+      ],
+      "pitfalls": [
+        "Kein Zählwort nach 这些: 这些衣服, nicht 这些件衣服."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g55",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 39, 29",
+      "title": "Beschreibungen vor dem Nomen: 新衣服, 漂亮的衣服",
+      "summary": "Was ein Nomen näher beschreibt, steht davor. Kurze Adjektive stehen direkt davor (新衣服), längere Beschreibungen mit 的 (很漂亮的衣服).",
+      "explain": [
+        "Wie im Deutschen steht das Adjektiv vor dem Nomen. Einsilbige Adjektive hängen sich meist direkt an: 新衣服 neue Kleidung, 小房间 ein kleines Zimmer, 好朋友 ein guter Freund.",
+        "Mit 很 oder bei zweisilbigen Adjektiven steht meist 的 dazwischen: 很漂亮的衣服 sehr schöne Kleidung, 漂亮的衣服 schöne Kleidung.",
+        "Auch Nomen können beschreiben, ohne 的, wenn sie die Art angeben: 中文书 ein chinesisches Buch, 中国菜 chinesisches Essen.",
+        "Steht 的 am Ende ohne Nomen, ist das Nomen mitgemeint: 新的 ein neues, das neue. 哪些衣服是新的？ Welche Sachen sind neu?"
+      ],
+      "patterns": [
+        {
+          "form": "Einsilbiges Adjektiv + Nomen",
+          "de": "新衣服, 小房间"
+        },
+        {
+          "form": "很 + Adjektiv + 的 + Nomen",
+          "de": "很漂亮的衣服"
+        },
+        {
+          "form": "Nomen + Nomen",
+          "de": "中文书, 中国菜 (Art)"
+        }
+      ],
+      "examples": [
+        "h1-l31-s04",
+        "h1-l31-s09",
+        "h1-l31-s18",
+        "h1-l31-s20"
+      ],
+      "pitfalls": [
+        "Nach 很 + Adjektiv das 的 nicht vergessen: 很漂亮的衣服, nicht 很漂亮衣服."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g56",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 9, 12",
+      "title": "它 und 它们, das Zählwort 只",
+      "summary": "它 (tā) heißt „es“ und steht für Tiere und Dinge, 它们 für mehrere. Viele Tiere zählt man mit 只.",
+      "explain": [
+        "它 wird genauso ausgesprochen wie 他 und 她: tā. Man schreibt es für Tiere und Dinge: 我家有一只小狗，它叫什么名字？",
+        "Im Deutschen hängt das Fürwort vom Geschlecht des Wortes ab (der Hund – er, die Katze – sie). Im Chinesischen heißt es bei Tieren immer 它.",
+        "Für Dinge lässt man 它 im Gespräch oft weg, wenn klar ist, worum es geht.",
+        "只 (zhī) ist das Zählwort für viele Tiere, zum Beispiel Hunde, Katzen und Vögel: 一只猫, 两只狗."
+      ],
+      "patterns": [
+        {
+          "form": "它 / 它们",
+          "de": "es / sie (Tiere, Dinge)"
+        },
+        {
+          "form": "Zahl + 只 + Tier",
+          "de": "… Tier(e)"
+        }
+      ],
+      "examples": [
+        "h1-l32-s02",
+        "h1-l32-s03",
+        "h1-l32-s04",
+        "h1-l32-s11"
+      ],
+      "pitfalls": [
+        "Tiere nicht mit 个 zählen: 一只猫 ist üblich."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g57",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 10",
+      "title": "有的 und 有些: manche",
+      "summary": "有的 und 有些 vor einem Nomen heißen „manche, einige“: 有的人喜欢猫，有的人喜欢狗。",
+      "explain": [
+        "有的 + Nomen heißt „manche“: 有的人喜欢猫。 Manche (Leute) mögen Katzen. Oft steht es zweimal zum Vergleich: 有的人喜欢猫，有的人喜欢狗。 Manche mögen Katzen, manche Hunde.",
+        "有些 heißt fast dasselbe, „einige“: 有些东西很贵。 Manche Sachen sind teuer.",
+        "有的 und 有些 stehen am Satzanfang vor dem Subjekt, nicht hinter dem Verb.",
+        "少 heißt „wenig“: 人很少。 Es sind wenig Leute da. Wie bei 多 steht meist 很 davor."
+      ],
+      "patterns": [
+        {
+          "form": "有的 + Nomen …，有的 + Nomen …",
+          "de": "manche …, andere …"
+        },
+        {
+          "form": "有些 + Nomen …",
+          "de": "einige …"
+        },
+        {
+          "form": "Nomen + 很少",
+          "de": "es gibt wenig …"
+        }
+      ],
+      "examples": [
+        "h1-l32-s09",
+        "h1-l32-s10",
+        "h1-l32-s08"
+      ],
+      "pitfalls": [
+        "„Manche Leute“ steht vorn: 有的人喜欢猫, nicht 喜欢猫有的人."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g58",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 59, 60",
+      "title": "Sätze verbinden: …，也 …",
+      "summary": "Zwei Teilsätze stehen oft einfach mit Komma nebeneinander. 也 im zweiten Teil heißt „auch“: 我喜欢看电影，我朋友也喜欢看电影。",
+      "explain": [
+        "Im Chinesischen braucht man zwischen zwei Teilsätzen oft kein „und“ oder „aber“. Sie stehen mit Komma nebeneinander, die Beziehung ergibt sich aus dem Inhalt: 老师读，我们听。 Die Lehrerin liest vor, wir hören zu.",
+        "也 im zweiten Teil zeigt, dass etwas genauso gilt. Für eine andere Person: 我喜欢看电影，我朋友也喜欢看电影。 Ich sehe gern Filme, mein Freund auch.",
+        "Für dieselbe Person verbindet 也 zwei Tätigkeiten oder Eigenschaften: 他喜欢唱歌，也喜欢看书。 Er singt gern und liest auch gern. Das Subjekt muss im zweiten Teil nicht wiederholt werden.",
+        "也 steht immer vor dem Verb, nie am Satzanfang."
+      ],
+      "patterns": [
+        {
+          "form": "Teilsatz 1，Teilsatz 2",
+          "de": "zwei Aussagen nebeneinander"
+        },
+        {
+          "form": "A + Verb …，B + 也 + Verb …",
+          "de": "A tut …, B auch"
+        },
+        {
+          "form": "A + Verb 1 …，也 + Verb 2 …",
+          "de": "A tut … und auch …"
+        }
+      ],
+      "examples": [
+        "h1-l34-s09",
+        "h1-l34-s13",
+        "h1-l34-s20"
+      ],
+      "pitfalls": [
+        "也 nicht an den Satzanfang stellen: 我朋友也喜欢, nicht 也我朋友喜欢."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g59",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Wortschatz",
+      "title": "Sehen, hören, lesen: 看, 听, 读 und Wörter mit 好",
+      "summary": "看 heißt „ansehen“ und steckt in 看书 (lesen), 看电视 (fernsehen) und 看电影 (einen Film sehen). 读 heißt „laut lesen, vorlesen“. 好 + Verb heißt „gut zum …“: 好吃, 好看, 好听.",
+      "explain": [
+        "看 ist das Grundwort für „ansehen“: 看电视 fernsehen, 看电影 einen Film sehen. Auch stilles Lesen heißt 看: 看书 ein Buch lesen.",
+        "读 heißt „laut lesen, vorlesen“: 老师读，我们听。 In 读书 kann es auch „studieren, zur Schule gehen“ heißen (kommt in der nächsten Lektion).",
+        "听 heißt „hören, zuhören“: 听歌 Lieder hören. 唱歌 heißt „singen“, 写字 „schreiben“ (wörtlich: Zeichen schreiben).",
+        "Mit 好 vor einem Verb entstehen Adjektive: 好吃 lecker (gut zu essen), 好看 schön, sehenswert (gut anzusehen), 好听 schön klingend (gut anzuhören). 这个电影很好看。 Dieser Film ist gut."
+      ],
+      "patterns": [
+        {
+          "form": "看 + 书 / 电视 / 电影",
+          "de": "lesen / fernsehen / Film sehen"
+        },
+        {
+          "form": "听 + 歌",
+          "de": "Lieder hören"
+        },
+        {
+          "form": "好 + 吃 / 看 / 听",
+          "de": "lecker / schön / schön klingend"
+        }
+      ],
+      "examples": [
+        "h1-l34-s02",
+        "h1-l34-s03",
+        "h1-l34-s07",
+        "h1-l34-s13"
+      ],
+      "pitfalls": [
+        "Ein Buch liest man still mit 看: 看书. 读书 meint laut lesen oder lernen."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g60",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 4",
+      "title": "Können: 会 und 能",
+      "summary": "会 heißt „können“ im Sinn von „gelernt haben“ (Sprachen, Kochen, Autofahren). 能 heißt „können“ im Sinn von „in der Lage sein, es geht“.",
+      "explain": [
+        "会 sagt, dass man etwas gelernt hat und beherrscht: 你会说汉语吗？ Sprichst du Chinesisch? 我会做饭。 Ich kann kochen. Auch Lieder singen oder Zeichen schreiben ist eine erlernte Fähigkeit: 会唱, 会写.",
+        "能 sagt, dass etwas möglich ist oder die Umstände es erlauben: 你明天能来吗？ Kannst du morgen kommen? 我明天有事，不能来。 Ich habe morgen etwas vor und kann nicht kommen.",
+        "Verneint wird mit 不: 不会 kann (es) nicht, 不能 kann (jetzt) nicht.",
+        "会 und 能 stehen vor dem Verb. „Ich spreche ein bisschen Chinesisch“ heißt 我会说一点儿汉语。"
+      ],
+      "patterns": [
+        {
+          "form": "会 + Verb",
+          "de": "kann (erlernt)"
+        },
+        {
+          "form": "能 + Verb",
+          "de": "kann (möglich, in der Lage)"
+        },
+        {
+          "form": "不会 / 不能 + Verb",
+          "de": "kann nicht"
+        }
+      ],
+      "examples": [
+        "h1-l35-s01",
+        "h1-l35-s02",
+        "h1-l35-s03",
+        "h1-l35-s05",
+        "h1-l35-s06"
+      ],
+      "pitfalls": [
+        "Sprachen und andere erlernte Dinge mit 会: 我会说汉语, nicht 我能说汉语 (das hieße eher „ich bin in der Lage, Chinesisch zu sprechen“)."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g61",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 6",
+      "title": "Dürfen: 可以",
+      "summary": "可以 heißt „dürfen, können“ im Sinn von Erlaubnis: 我可以看你的书吗？ Darf ich mir dein Buch ansehen?",
+      "explain": [
+        "Um Erlaubnis bittet man mit 可以 + Verb + 吗？: 我可以看你的书吗？",
+        "Die Antwort ist kurz: 可以。 Ja, gern. Ein Verbot klingt mit 不能 meist natürlicher, 不可以 ist strenger: 这里不能说话。",
+        "Nach Regeln fragt man ebenso: 这里可以说话吗？ Darf man hier sprechen?",
+        "可以 kann auch heißen, dass etwas möglich ist: 我们可以去电影院。 Wir können ins Kino gehen."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 可以 + Verb + 吗？",
+          "de": "Darf … ?"
+        },
+        {
+          "form": "可以。",
+          "de": "Ja, das geht / gern."
+        },
+        {
+          "form": "这里可以 + Verb + 吗？",
+          "de": "Darf man hier …?"
+        }
+      ],
+      "examples": [
+        "h1-l35-s07",
+        "h1-l35-s08",
+        "h1-l35-s16"
+      ],
+      "pitfalls": [
+        "Die Antwort auf 可以…吗？ ist 可以 oder 不可以 / 不行, nicht 是 oder 不是."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g62",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 58",
+      "title": "Zwei Objekte: 问你一个问题",
+      "summary": "Manche Verben haben zwei Objekte: erst die Person, dann die Sache. 我问老师一个问题。 Ich stelle der Lehrerin eine Frage.",
+      "explain": [
+        "Nach 问 „fragen“ kann zuerst die gefragte Person und dann die Frage stehen: 我问老师一个问题。 wörtlich „ich frage die Lehrerin eine Frage“.",
+        "Die Reihenfolge ist immer Person vor Sache. Ein Wort für „dem“ oder „der“ gibt es nicht.",
+        "问题 heißt „Frage“ und auch „Problem“: 我有一个问题。 Ich habe eine Frage.",
+        "Das Verb 给 „geben“ funktioniert genauso; es kommt in Lektion 41."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 问 + Person + Sache",
+          "de": "jemanden etwas fragen"
+        }
+      ],
+      "examples": [
+        "h1-l35-s10",
+        "h1-l35-s19"
+      ],
+      "pitfalls": [
+        "Person vor Sache: 问你一个问题, nicht 问一个问题你."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g63",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 57",
+      "title": "Womit? 坐飞机去北京",
+      "summary": "Das Verkehrsmittel steht vor dem Ziel: 坐火车去北京 mit dem Zug nach Peking fahren. Zuerst kommt das „Wie“, dann das „Wohin“.",
+      "explain": [
+        "Wie man irgendwo hinkommt, sagt man mit zwei Verben hintereinander: erst die Art und Weise, dann das Ziel. 我坐火车去北京。 Ich fahre mit dem Zug nach Peking.",
+        "坐 (wörtlich „sitzen“) steht für alle Verkehrsmittel, in denen man mitfährt: 坐火车, 坐飞机, 坐出租车. Wer selbst fährt, sagt 开车: 我爸爸开车去公司。",
+        "坐 heißt auch einfach „sich setzen“: 请坐。 Bitte setzen Sie sich.",
+        "Wie lange die Fahrt dauert, sagt man mit 要: 坐飞机去北京要两个小时。"
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 坐 + Verkehrsmittel + 去 + Ziel",
+          "de": "mit … nach … fahren"
+        },
+        {
+          "form": "Subjekt + 开车 + 去 + Ziel",
+          "de": "mit dem Auto nach … fahren"
+        }
+      ],
+      "examples": [
+        "h1-l36-s02",
+        "h1-l36-s03",
+        "h1-l36-s04",
+        "h1-l36-s11"
+      ],
+      "pitfalls": [
+        "Die Reihenfolge nicht umdrehen: 坐火车去北京, nicht 去北京坐火车 (das hieße eher „nach Peking fahren, um dort Zug zu fahren“)."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g64",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 8",
+      "title": "Wie? 怎么 + Verb",
+      "summary": "怎么 vor einem Verb fragt nach der Art und Weise: 你怎么去北京？ Wie fährst du nach Peking? 这个字怎么读？ Wie spricht man dieses Zeichen aus?",
+      "explain": [
+        "怎么 (zěnme) heißt „wie“ und steht direkt vor dem Verb: 怎么去 wie hinkommen, 怎么说 wie sagen, 怎么写 wie schreiben, 怎么读 wie aussprechen.",
+        "Gefragt wird oft mit der Sache vorn: 这个字怎么读？ 你的名字怎么写？",
+        "Eine sehr nützliche Frage im Unterricht: 这个汉语怎么说？ Wie sagt man das auf Chinesisch?",
+        "怎么 kann auch „warum, wieso“ heißen; das kommt später."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 怎么 + Verb (+ Objekt)？",
+          "de": "Wie …?"
+        },
+        {
+          "form": "Sache + 怎么 + Verb？",
+          "de": "Wie … man …?"
+        }
+      ],
+      "examples": [
+        "h1-l36-s01",
+        "h1-l36-s06",
+        "h1-l36-s07",
+        "h1-l36-s19"
+      ],
+      "pitfalls": [
+        "怎么 steht vor dem Verb: 你怎么去？, nicht 你去怎么？"
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g65",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 8",
+      "title": "Wie ist …? Wie wäre es …? 怎么样",
+      "summary": "怎么样 am Satzende fragt nach einer Einschätzung: 今天天气怎么样？ Wie ist das Wetter heute? Nach einem Vorschlag heißt es „wie wäre es?“.",
+      "explain": [
+        "怎么样 (zěnmeyàng) steht dort, wo in der Antwort die Beschreibung steht: 今天天气怎么样？ – 今天天气很好。",
+        "So fragt man nach Meinungen: 这件衣服怎么样？ Wie findest du dieses Kleidungsstück? 你的新工作怎么样？ Wie ist deine neue Arbeit?",
+        "Nach einem Vorschlag mit Komma heißt es „wie wäre es?“: 我们去看电影，怎么样？ Wollen wir ins Kino gehen?",
+        "Für Wetter: 冷 kalt, 热 heiß, warm; 下雨 regnen, 下雪 schneien. Bei Wetter-Adjektiven steht wie sonst meist 很: 今天很冷。"
+      ],
+      "patterns": [
+        {
+          "form": "Thema + 怎么样？",
+          "de": "Wie ist …?"
+        },
+        {
+          "form": "Vorschlag，怎么样？",
+          "de": "… wie wäre es?"
+        }
+      ],
+      "examples": [
+        "h1-l37-s01",
+        "h1-l37-s04",
+        "h1-l37-s10",
+        "h1-l37-s11"
+      ],
+      "pitfalls": [
+        "怎么样 steht am Ende: 天气怎么样？, nicht 怎么样天气？"
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g66",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 63, 26",
+      "title": "了 am Satzende: Jetzt ist es so",
+      "summary": "了 am Satzende zeigt, dass eine neue Lage eingetreten ist: 下雨了。 Es regnet (jetzt). 天气热了。 Es ist warm geworden.",
+      "explain": [
+        "了 (le) am Ende eines Satzes sagt: „Etwas ist jetzt anders als vorher.“ 下雨了。 Es regnet (jetzt, vorher nicht). 下雪了！ Es schneit!",
+        "Bei Adjektiven heißt das „… geworden“: 天气热了。 Es ist warm geworden.",
+        "Auch bei Uhrzeit und Alter: 八点了。 Es ist schon acht. 我弟弟十岁了。 Mein Bruder ist jetzt zehn.",
+        "Das 了 in 太好了 gehört zum Ausruf. Ein anderes 了 direkt nach dem Verb („erledigt“) kommt in Lektion 39."
+      ],
+      "patterns": [
+        {
+          "form": "Satz + 了",
+          "de": "Jetzt ist es so (neu)"
+        },
+        {
+          "form": "Adjektiv + 了",
+          "de": "… geworden"
+        },
+        {
+          "form": "Uhrzeit / Alter + 了",
+          "de": "schon …, jetzt …"
+        }
+      ],
+      "examples": [
+        "h1-l37-s05",
+        "h1-l37-s06",
+        "h1-l37-s07",
+        "h1-l37-s12",
+        "h1-l37-s19"
+      ],
+      "pitfalls": [
+        "Nicht jedes deutsche „ist“ braucht 了: 今天很冷 beschreibt nur, 今天冷了 sagt, dass es kälter geworden ist."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g67",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 25, 62",
+      "title": "了 nach dem Verb: Es ist geschehen",
+      "summary": "了 direkt nach dem Verb zeigt, dass eine Handlung stattgefunden hat: 我喝了两杯茶。 Ich habe zwei Tassen Tee getrunken.",
+      "explain": [
+        "Chinesische Verben haben keine Vergangenheitsform. 了 direkt nach dem Verb zeigt, dass eine Handlung stattgefunden hat und abgeschlossen ist: 我喝了两杯茶。 Ich habe zwei Tassen Tee getrunken.",
+        "Steht nach 了 ein Objekt, hat es meist eine Mengenangabe: 我买了一件衣服。 Ohne Mengenangabe steht 了 lieber am Satzende: 昨天我去超市了。 Gestern war ich im Supermarkt.",
+        "Gefragt wird mit 了吗？ oder 了没有？: 你吃饭了吗？ Hast du schon gegessen? 他来了没有？ Ist er gekommen?",
+        "了 ist trotzdem keine Vergangenheitsform. Gewohnheiten und Zustände in der Vergangenheit stehen ohne 了: 去年我在中国学习。",
+        "Verneint wird mit 没 und ohne 了 (nächster Punkt)."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + Verb + 了 + Menge + Objekt",
+          "de": "hat … getan"
+        },
+        {
+          "form": "Subjekt + Verb + Objekt + 了",
+          "de": "hat … getan (ohne Mengenangabe)"
+        },
+        {
+          "form": "… 了吗？ / … 了没有？",
+          "de": "Hat … schon …?"
+        }
+      ],
+      "examples": [
+        "h1-l39-s01",
+        "h1-l39-s02",
+        "h1-l39-s04",
+        "h1-l39-s05",
+        "h1-l39-s15"
+      ],
+      "pitfalls": [
+        "了 ist keine Vergangenheitsform: 去年我在北京工作 braucht kein 了.",
+        "In der Verneinung fällt 了 weg: 我没吃早饭, nicht 我没吃了早饭."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g68",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 20, 49",
+      "title": "没 + Verb: nicht getan",
+      "summary": "Was nicht geschehen ist, verneint man mit 没 oder 没有 vor dem Verb, ohne 了: 我没吃早饭。 Ich habe nicht gefrühstückt.",
+      "explain": [
+        "不 verneint Gewohnheiten, Absichten und Zustände: 我不吃早饭。 Ich frühstücke nicht (grundsätzlich). 没 verneint, dass etwas geschehen ist: 我没吃早饭。 Ich habe (heute) nicht gefrühstückt.",
+        "没 ist die Kurzform von 没有; beide können vor dem Verb stehen: 我没看见。 我没有看见。",
+        "Nach 没 steht kein 了.",
+        "Auf eine Frage mit 了吗？ antwortet man kurz mit dem Verb + 了 (吃了。 Ja.) oder mit 没有。 (Nein.)."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 没 (有) + Verb (+ Objekt)",
+          "de": "hat nicht …"
+        },
+        {
+          "form": "Antwort: Verb + 了。 / 没有。",
+          "de": "Ja. / Nein."
+        }
+      ],
+      "examples": [
+        "h1-l39-s03",
+        "h1-l39-s07",
+        "h1-l39-s19",
+        "h1-l39-s22"
+      ],
+      "pitfalls": [
+        "Für etwas, das nicht geschehen ist, nicht 不 nehmen: 他昨天没来.",
+        "Nach 没 kein 了: 我没看见, nicht 我没看见了."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g69",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Wortschatz",
+      "title": "Sehen, wissen, finden: 看见, 听见, 知道, 觉得",
+      "summary": "看见 und 听见 heißen „sehen“ und „hören“ im Sinn von „wahrnehmen“. 知道 heißt „wissen“, 觉得 „finden, meinen“.",
+      "explain": [
+        "看 heißt „ansehen“, 看见 „sehen, erblicken“: Man hat es wirklich gesehen. Ebenso 听 „zuhören“ und 听见 „hören“: 你听见了吗？ Hast du es gehört? Verneint: 我没看见。 Ich habe es nicht gesehen.",
+        "知道 heißt „wissen“: 我不知道。 Ich weiß es nicht. Danach kann eine ganze Frage stehen: 你知道超市在哪儿吗？ Weißt du, wo der Supermarkt ist?",
+        "觉得 heißt „finden, meinen“ und leitet eine Meinung ein: 我觉得这个菜很好吃。 Ich finde dieses Gericht lecker.",
+        "找 heißt „suchen“ und auch „zu jemandem wollen“: 你找谁？ 见 heißt „sehen, treffen“: 明天见！ Bis morgen!",
+        "一半 heißt „die Hälfte“: 我吃了一半。 Ich habe die Hälfte gegessen."
+      ],
+      "patterns": [
+        {
+          "form": "看见 / 听见",
+          "de": "sehen / hören (wahrnehmen)"
+        },
+        {
+          "form": "知道 + Frage + 吗？",
+          "de": "Weißt du, …?"
+        },
+        {
+          "form": "觉得 + Aussage",
+          "de": "finden, dass …"
+        },
+        {
+          "form": "Zeitwort + 见！",
+          "de": "Bis …!"
+        }
+      ],
+      "examples": [
+        "h1-l39-s06",
+        "h1-l39-s10",
+        "h1-l39-s12",
+        "h1-l39-s14"
+      ],
+      "pitfalls": [
+        "„Ich weiß nicht“ heißt 我不知道, nicht 我没知道."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g70",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 17, 64, 65, 66",
+      "title": "Was gerade geschieht: 在, 正在 und 呢",
+      "summary": "在 oder 正在 vor dem Verb heißt „gerade dabei sein“: 他正在打电话。 Er telefoniert gerade. 呢 am Satzende unterstreicht das.",
+      "explain": [
+        "在 vor einem Verb zeigt, dass etwas gerade abläuft: 我在看书。 Ich lese gerade. 正在 betont noch stärker „genau jetzt“: 他正在打电话。",
+        "呢 am Satzende sagt ebenfalls, dass etwas andauert. Es steht zusammen mit 在 oder allein: 妈妈在做饭呢。 Mama kocht gerade. 我吃饭呢。 Ich esse gerade.",
+        "Das 在 ist dasselbe Wort wie in 在家 und 在学校工作. Steht ein Ort dabei, heißt es „in, an“ (在学校工作). Steht 在 direkt vor dem Verb, heißt es „gerade“.",
+        "Gefragt wird mit 你在做什么？ Was machst du gerade? Verneint wird mit 没在: 他没在睡觉。 Er schläft nicht."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 在 / 正在 + Verb (+ Objekt) (+ 呢)",
+          "de": "tut gerade …"
+        },
+        {
+          "form": "Subjekt + Verb (+ Objekt) + 呢",
+          "de": "tut gerade …"
+        },
+        {
+          "form": "Subjekt + 没在 + Verb",
+          "de": "tut gerade nicht …"
+        }
+      ],
+      "examples": [
+        "h1-l40-s01",
+        "h1-l40-s02",
+        "h1-l40-s03",
+        "h1-l40-s05",
+        "h1-l40-s11"
+      ],
+      "pitfalls": [
+        "Die Verneinung heißt 没在, nicht 不正在."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g71",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 27",
+      "title": "Zurufen und telefonieren: 喂, 打电话",
+      "summary": "喂 ruft man jemandem zu, um seine Aufmerksamkeit zu bekommen, und sagt es zur Begrüßung am Telefon. 打电话 heißt „telefonieren“.",
+      "explain": [
+        "喂 ist ein Zuruf wie „He!“ oder „Hallo!“: 喂，这是你的手机吗？ Er klingt locker; Fremde spricht man besser mit 你好 oder 请问 an.",
+        "Am Telefon meldet man sich ebenfalls mit 喂. Dort spricht man es meist mit steigendem Ton: wéi.",
+        "打电话 heißt „telefonieren, anrufen“, wörtlich „Telefon schlagen“. 电话 ist das Telefon, auch der Anruf und die Nummer: 你的电话！ Telefon für dich! 你的电话是多少？ Wie ist deine Nummer?",
+        "Wen man anruft, sagt man mit 给: 给他打电话 „ihn anrufen“. Diese Form kommt in HSK 2."
+      ],
+      "patterns": [
+        {
+          "form": "喂，…",
+          "de": "He, … / Hallo, …"
+        },
+        {
+          "form": "打电话",
+          "de": "telefonieren"
+        },
+        {
+          "form": "… 的电话是多少？",
+          "de": "Wie ist die Nummer von …?"
+        }
+      ],
+      "examples": [
+        "h1-l40-s10",
+        "h1-l40-s06",
+        "h1-l40-s22"
+      ],
+      "pitfalls": [
+        "Kein Objekt hinter 打电话: „ihn anrufen“ heißt 给他打电话 (HSK 2), nicht 打电话他."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g72",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 7",
+      "title": "Krank sein und zum Arzt gehen: 病了, 生病, 看病",
+      "summary": "我病了 heißt „ich bin krank“, wörtlich „ich bin krank geworden“. 看病 heißt „zum Arzt gehen“ oder, beim Arzt, „Kranke behandeln“.",
+      "explain": [
+        "病 heißt „Krankheit“ und „krank sein“, 生病 „krank werden“. Dass jemand krank ist, sagt man mit 了: 我病了。 我弟弟生病了。 Das 了 zeigt die neue Lage.",
+        "看病 heißt „zum Arzt gehen“: 他去医院看病。 In China geht man dafür meist ins Krankenhaus (医院), nicht in eine Praxis. Vom Arzt aus heißt 看病 „Patienten behandeln“: 医生正在看病。",
+        "生病 und 看病 sind, wie 上课, Verb + Objekt in einem Wort."
+      ],
+      "patterns": [
+        {
+          "form": "Person + 病了 / 生病了",
+          "de": "… ist krank"
+        },
+        {
+          "form": "去医院看病",
+          "de": "zum Arzt gehen"
+        }
+      ],
+      "examples": [
+        "h1-l40-s07",
+        "h1-l40-s08",
+        "h1-l40-s09",
+        "h1-l40-s12"
+      ],
+      "pitfalls": [
+        "„Ich bin krank“ heißt 我病了, nicht 我是病."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g73",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 26, 20, 50",
+      "title": "Vorschläge und Aufforderungen: 吧 und 不要",
+      "summary": "吧 am Satzende macht einen Vorschlag: 我们去看电影吧！ Lass uns ins Kino gehen! 不要 + Verb heißt „tu das nicht“: 不要看手机！",
+      "explain": [
+        "吧 (ba) am Satzende macht aus einer Aussage einen Vorschlag oder eine freundliche Aufforderung: 我们去看电影吧！ Lass uns ins Kino gehen! 你休息吧。 Ruh dich doch aus.",
+        "好吧 heißt „na gut, einverstanden“.",
+        "吧 kann auch eine Vermutung ausdrücken („…, oder?“); das kommt in HSK 2.",
+        "不要 vor einem Verb heißt „tu das nicht!“: 不要看手机！ Schau nicht aufs Handy! Mit 请 davor klingt es höflicher."
+      ],
+      "patterns": [
+        {
+          "form": "我们 + Verb … + 吧！",
+          "de": "Lass uns …!"
+        },
+        {
+          "form": "你 + Verb … + 吧",
+          "de": "Tu doch …"
+        },
+        {
+          "form": "不要 + Verb",
+          "de": "Tu … nicht!"
+        }
+      ],
+      "examples": [
+        "h1-l41-s01",
+        "h1-l41-s02",
+        "h1-l41-s03",
+        "h1-l41-s10"
+      ],
+      "pitfalls": [
+        "吧 und 吗 nicht verwechseln: 吗 fragt, 吧 schlägt vor."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g74",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 41",
+      "title": "Mal kurz: Verb + 一下",
+      "summary": "一下 nach einem Verb heißt „mal kurz, eben“ und macht eine Bitte weicher: 你看一下这本书。",
+      "explain": [
+        "一下 (yíxià) steht direkt nach dem Verb und heißt „einmal kurz, eben“: 我们休息一下吧。 Machen wir kurz Pause. 你看一下这本书。 Schau dir mal dieses Buch an.",
+        "Das Objekt steht hinter 一下: 看一下这本书.",
+        "Bitten klingen damit freundlicher. 请问一下 ist eine besonders höfliche Form von 请问."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 一下 (+ Objekt)",
+          "de": "mal kurz …"
+        }
+      ],
+      "examples": [
+        "h1-l41-s04",
+        "h1-l41-s05",
+        "h1-l41-s14"
+      ],
+      "pitfalls": [
+        "Nicht 一下看, sondern 看一下."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g75",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 18",
+      "title": "Noch einmal: 再",
+      "summary": "再 vor dem Verb heißt „noch einmal, wieder“, und zwar für etwas, das noch kommt: 我想再喝一杯茶。",
+      "explain": [
+        "再 (zài) vor dem Verb heißt „noch einmal, noch (mehr), wieder“: 我想再喝一杯茶。 Ich möchte noch eine Tasse Tee trinken. 你明天再来吧。 Komm doch morgen wieder.",
+        "Auch in 再见 steckt es: wörtlich „wieder sehen“.",
+        "Zeitwörter stehen vor 再: 明天再来.",
+        "再 gilt nur für Künftiges. Für „wieder“ in der Vergangenheit gibt es ein anderes Wort, das später kommt."
+      ],
+      "patterns": [
+        {
+          "form": "再 + Verb",
+          "de": "noch einmal / wieder …"
+        },
+        {
+          "form": "再 + Verb + 一 + Zählwort + Nomen",
+          "de": "noch ein …"
+        }
+      ],
+      "examples": [
+        "h1-l41-s06",
+        "h1-l41-s07",
+        "h1-l41-s15"
+      ],
+      "pitfalls": [
+        "再 steht vor dem Verb: 再喝一杯, nicht 喝再一杯."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g76",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 58",
+      "title": "Geben: 给 mit zwei Objekten",
+      "summary": "给 heißt „geben“ und hat zwei Objekte: erst die Person, dann die Sache. 妈妈给我一些钱。 Mama gibt mir etwas Geld.",
+      "explain": [
+        "给 (gěi) funktioniert wie 问: erst die Person, dann die Sache. 妈妈给我一些钱。 Mama gibt mir etwas Geld. 我朋友给我一个苹果。",
+        "给你！ heißt „Hier, bitte!“, wenn man jemandem etwas reicht.",
+        "给 + Person vor einem anderen Verb („für jemanden, an jemanden“: 给他打电话) kommt in HSK 2."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 给 + Person + Sache",
+          "de": "jemandem etwas geben"
+        },
+        {
+          "form": "给你！",
+          "de": "Hier, bitte!"
+        }
+      ],
+      "examples": [
+        "h1-l41-s08",
+        "h1-l41-s09",
+        "h1-l41-s16"
+      ],
+      "pitfalls": [
+        "Person vor Sache: 给我一个苹果, nicht 给一个苹果我."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g77",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 22",
+      "title": "对: richtig, und „zu“ jemandem",
+      "summary": "对 heißt „richtig“: 对！ Genau! 对不对？ …, oder? Vor einer Person heißt es „zu, gegenüber“: 他对我很好。 Er ist nett zu mir.",
+      "explain": [
+        "Als Adjektiv heißt 对 „richtig“: 对，我是老师。 Genau, ich bin Lehrerin. 不对 heißt „falsch“: 这个字不对。",
+        "Am Satzende fragt 对不对？ nach Bestätigung: 你是中国人，对不对？ Du bist Chinesin, oder?",
+        "Vor einer Person heißt 对 „zu, gegenüber“: 老师对我们说汉语。 Die Lehrerin spricht Chinesisch mit uns, wörtlich „zu uns“. 他对我很好。 Er ist sehr nett zu mir.",
+        "对 + Person steht vor dem Verb oder Adjektiv."
+      ],
+      "patterns": [
+        {
+          "form": "对。 / 不对。",
+          "de": "Richtig. / Falsch."
+        },
+        {
+          "form": "…，对不对？",
+          "de": "…, oder?"
+        },
+        {
+          "form": "对 + Person + Verb / Adjektiv",
+          "de": "zu jemandem …"
+        }
+      ],
+      "examples": [
+        "h1-l42-s01",
+        "h1-l42-s02",
+        "h1-l42-s04",
+        "h1-l42-s05"
+      ],
+      "pitfalls": [
+        "对 + Person steht vorn: 他对我很好, nicht 他很好对我."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g78",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 22",
+      "title": "Mit jemandem: 和 + Person",
+      "summary": "和 heißt zwischen Nomen „und“. Vor einer Person und einem Verb heißt es „mit“: 我想和你说话。 Ich möchte mit dir reden.",
+      "explain": [
+        "和 kennst du als „und“ zwischen Nomen. Vor dem Verb heißt 和 + Person „mit jemandem“: 我想和你说话。",
+        "Oft passen beide Lesarten: 我和我妈妈去超市。 Meine Mutter und ich gehen in den Supermarkt / Ich gehe mit meiner Mutter in den Supermarkt. Gemeint ist dasselbe.",
+        "一起 „zusammen“ steht oft dabei (我和她一起去); das Wort kommt in HSK 2."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 和 + Person + Verb",
+          "de": "mit jemandem …"
+        }
+      ],
+      "examples": [
+        "h1-l42-s06",
+        "h1-l42-s14",
+        "h1-l42-s18"
+      ],
+      "pitfalls": [
+        "和 + Person steht vor dem Verb: 我和你说话, nicht 我说话和你."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g79",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Wortschatz",
+      "title": "Mann und Frau, Liebe: 男, 女, 爱",
+      "summary": "男 „männlich“ und 女 „weiblich“ stehen vor Personenwörtern: 女老师, 男朋友. 爱 heißt „lieben“, vor einem Verb „sehr gern tun“.",
+      "explain": [
+        "男 und 女 stehen vor Personenwörtern: 男老师 Lehrer, 女老师 Lehrerin, 男朋友 fester Freund, 女朋友 feste Freundin. Im Gespräch sagt man 男的 und 女的 für „Mann“ und „Frau“: 那个男的是谁？",
+        "朋友 allein ist ein Freund oder eine Freundin ohne Liebesbeziehung. 男朋友 und 女朋友 meinen den Partner oder die Partnerin.",
+        "小朋友, wörtlich „kleiner Freund“, ist die freundliche Anrede und Bezeichnung für Kinder: 小朋友们好！ Hallo, Kinder!",
+        "爱 heißt „lieben“: 我爱你。 Vor einem Verb heißt es „sehr gern tun“: 他爱吃饺子。"
+      ],
+      "patterns": [
+        {
+          "form": "男 / 女 + Personenwort",
+          "de": "männlich / weiblich …"
+        },
+        {
+          "form": "男的 / 女的",
+          "de": "Mann / Frau (umgangssprachlich)"
+        },
+        {
+          "form": "爱 + Person / Verb",
+          "de": "lieben / sehr gern tun"
+        }
+      ],
+      "examples": [
+        "h1-l42-s07",
+        "h1-l42-s09",
+        "h1-l42-s10",
+        "h1-l42-s11",
+        "h1-l42-s12"
+      ],
+      "pitfalls": [
+        "Für den Partner nicht nur 朋友 sagen: 我男朋友 mein (fester) Freund."
       ],
       "level": 1,
       "reviewed": {
