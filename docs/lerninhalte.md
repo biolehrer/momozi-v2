@@ -10,6 +10,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/sentences.json` | alle Sätze der Stufe |
 | `content/hsk<N>/grammar.json` | Grammatikpunkte der Stufe, auf Deutsch erklärt |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Zählwörter), die Lektionen früher brauchen |
+| `content/toene.json` | Bereich „Töne“ im Tab „Zeichen“: Erklärung der Töne, Tonpaare, Tonänderungen, Wörter für die Hörübung |
 
 Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `马克|ma3 ke4`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
 
@@ -89,9 +90,31 @@ Erklärt wird direkt auf Deutsch, ohne Englisch als Zwischensprache. Beispielsä
 
 Gleiche Form wie die HSK-Wörter (`s`, `n`, `m`, optional `x`, `a`), damit die App sie wie Wörter behandelt. Ohne Prüfvermerk lädt die App die Datei nicht.
 
+## toene.json
+
+Die Töne werden im Tab „Zeichen“ unter „Töne“ erklärt und geübt, zusammen mit dem Zeichenschreiben. In den Lektionen stehen nur die konkreten Regeln am Beispiel der Wörter, die gerade dran sind (etwa warum 你好 ní hǎo klingt).
+
+```json
+{ "reviewed": { "by": "Claude", "date": "2026-11-28" },
+  "intro": ["Im Chinesischen trägt jede Silbe …"],
+  "tones": [ { "tone": 1, "title": "1. Ton", "mark": "ā", "text": "hoch und gleichbleibend …", "examples": ["他|ta1", "书|shu1"] } ],
+  "marks": ["Auf a oder e, wenn eines davon in der Silbe ist: hǎo, xiè, mài."],
+  "pitfalls": ["Die Satzmelodie darf die Töne nicht überdecken. …"],
+  "contrasts": [ { "words": ["买|mai3", "卖|mai4"] } ],
+  "rules": [ { "title": "Zwei 3. Töne", "text": "… 你好 klingt ní hǎo …", "examples": ["你好|ni3 hao3"] } ],
+  "practice": ["八|ba1", "茶|cha2", "好|hao3", "是|shi4"] }
+```
+
+- `tones`: die vier Töne und der neutrale Ton (`tone` 5), jeder genau einmal, mit Beispielwörtern zum Anhören.
+- `contrasts`: Wörter, die sich nur im Ton unterscheiden. `rules`: Tonänderungen mit Beispielen, deren Aufnahme die Änderung mitspricht.
+- `marks` und `pitfalls` (optional): wo das Tonzeichen steht, typische Fehler.
+- `practice`: einsilbige Wörter im 1. bis 4. Ton für die Hörübung (`#/toene-ueben`). Eine Runde nimmt 10 Wörter mit Aufnahme, die Töne möglichst gleich oft; falsch erkannte Wörter kommen am Ende der Runde noch einmal. Die Hörübung zählt für die Tagesserie, gibt aber keine XP.
+
+Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/lib/tones.ts`.
+
 ## Inhaltsprüfung
 
-`npm run check:content` prüft alle Dateien unter `content/` (Abschnitt „Lernpfad“):
+`npm run check:content` prüft alle Dateien unter `content/`. Abschnitt „Töne“ (`scripts/content/tone-rules.ts`): Alle Wörter stehen in einer Wortliste oder in `extra-words.json`; Beispiele eines Tons sind einsilbige Wörter in genau diesem Ton (beim neutralen Ton Wörter mit einer leichten Silbe nach der ersten); Tonpaare klingen bis auf den Ton gleich und haben verschiedene Töne; die Hörübung hat nur einsilbige Wörter im 1. bis 4. Ton, keine doppelten und mindestens 5 je Ton. Abschnitt „Lernpfad“:
 
 - Form: erlaubte Felder, IDs in Kleinbuchstaben mit Bindestrich, Pflichtfelder, Satzzeichen.
 - Sätze: Die Wörter ergeben genau die Zeichen; jedes Wort steht in einer Wortliste. `spoken` passt Silbe für Silbe zu den Wörtern; jeder Ton ist der Grundton, der neutrale Ton, eine belegte Lesung oder eine erlaubte Tonänderung (3.-Ton-Sandhi vor einem 3. Ton oder bei Verdopplung, 一 und 不 vor dem folgenden Ton). Satzzeichen in `spoken` passen zu `zh`. `alt` nutzt dieselben Wörter in anderer Folge.

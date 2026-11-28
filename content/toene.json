@@ -1,0 +1,291 @@
+{
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-11-28"
+  },
+  "intro": [
+    "Im Chinesischen trägt jede Silbe einen festen Tonhöhenverlauf, den Ton. Er gehört zum Wort wie seine Laute: mā, má, mǎ und mà sind vier verschiedene Silben mit verschiedenen Bedeutungen (妈 Mutter, 麻 Hanf, 马 Pferd, 骂 schimpfen). Im Pinyin steht der Ton als Zeichen über dem Vokal."
+  ],
+  "tones": [
+    {
+      "tone": 1,
+      "title": "1. Ton",
+      "mark": "ā",
+      "text": "hoch und gleichbleibend, wie ein gesungener hoher Ton",
+      "examples": [
+        "他|ta1",
+        "喝|he1",
+        "书|shu1",
+        "三|san1"
+      ]
+    },
+    {
+      "tone": 2,
+      "title": "2. Ton",
+      "mark": "á",
+      "text": "steigend, wie bei einer erstaunten Rückfrage „Was?“",
+      "examples": [
+        "人|ren2",
+        "茶|cha2",
+        "学|xue2",
+        "十|shi2"
+      ]
+    },
+    {
+      "tone": 3,
+      "title": "3. Ton",
+      "mark": "ǎ",
+      "text": "tief. Allein oder am Satzende sinkt er und steigt am Schluss wieder etwas an, mitten im Satz bleibt er meist einfach tief",
+      "examples": [
+        "我|wo3",
+        "你|ni3",
+        "好|hao3",
+        "五|wu3"
+      ]
+    },
+    {
+      "tone": 4,
+      "title": "4. Ton",
+      "mark": "à",
+      "text": "von oben kurz und kräftig fallend, wie ein bestimmtes „Nein!“",
+      "examples": [
+        "是|shi4",
+        "去|qu4",
+        "大|da4",
+        "四|si4"
+      ]
+    },
+    {
+      "tone": 5,
+      "title": "Neutraler Ton",
+      "mark": "a",
+      "text": "kurz und leicht, ohne Tonzeichen; vor allem auf Endungen und auf der zweiten Silbe mancher Wörter",
+      "examples": [
+        "你们|ni3 men5",
+        "妈妈|ma1 ma5",
+        "谢谢|xie4 xie5"
+      ]
+    }
+  ],
+  "pitfalls": [
+    "Den 3. Ton mitten im Satz nicht voll tief-hoch ausführen: Dort bleibt er meist nur tief.",
+    "Die Satzmelodie darf die Töne nicht überdecken. Auch in Fragen und Ausrufen behält jede Silbe ihren Ton."
+  ],
+  "marks": [
+    "Auf a oder e, wenn eines davon in der Silbe ist: hǎo, xiè, mài.",
+    "Bei ou auf dem o: yǒu, dōu.",
+    "Sonst auf dem letzten Vokal: guì, liù, shuǐ.",
+    "Auf ü steht das Tonzeichen über den Punkten: nǚ, lǜ."
+  ],
+  "contrasts": [
+    {
+      "words": [
+        "买|mai3",
+        "卖|mai4"
+      ]
+    },
+    {
+      "words": [
+        "哪|na3",
+        "那|na4"
+      ]
+    },
+    {
+      "words": [
+        "点|dian3",
+        "店|dian4"
+      ]
+    },
+    {
+      "words": [
+        "好|hao3",
+        "号|hao4"
+      ]
+    },
+    {
+      "words": [
+        "水|shui3",
+        "睡|shui4"
+      ]
+    },
+    {
+      "words": [
+        "喝|he1",
+        "和|he2"
+      ]
+    },
+    {
+      "words": [
+        "十|shi2",
+        "是|shi4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "title": "Zwei 3. Töne",
+      "text": "Stehen zwei 3. Töne direkt hintereinander, spricht man den ersten wie einen 2. Ton: 你好 klingt ní hǎo, nicht zweimal tief. Geschrieben wird weiter nǐ hǎo. Steht ein leichter Ton dazwischen, ändert sich nichts: 你们好 bleibt nǐmen hǎo.",
+      "examples": [
+        "你好|ni3 hao3",
+        "可以|ke3 yi3",
+        "水果|shui3 guo3"
+      ]
+    },
+    {
+      "title": "Ketten von 3. Tönen",
+      "text": "In 我很好 folgen drei 3. Töne aufeinander. In flüssiger Rede gehen die ersten beiden nach oben wie ein 2. Ton: wó hén hǎo. Langsam und betont hört man auch wǒ hén hǎo."
+    },
+    {
+      "title": "Leichte Silben",
+      "text": "Manche Silben werden im neutralen Ton gesprochen, kurz und leicht: die zweite Silbe von 谢谢 xièxie und 客气 kèqi, das 不 in 对不起 duìbuqǐ.",
+      "examples": [
+        "谢谢|xie4 xie5",
+        "对不起|dui4 bu5 qi3"
+      ]
+    },
+    {
+      "title": "不 vor dem 4. Ton",
+      "text": "Vor einer Silbe im 4. Ton spricht man 不 im 2. Ton: 不是 bú shì, 不客气 bú kèqi. Vor allen anderen Tönen bleibt es bù. Die App zeigt den gesprochenen Ton an.",
+      "examples": [
+        "不客气|bu2 ke4 qi5",
+        "不要|bu2 yao4"
+      ]
+    },
+    {
+      "title": "Der Tonwechsel von 一",
+      "text": "Allein, beim Zählen, am Ende einer Zahl und in Ordnungszahlen bleibt 一 yī: 一, 十一, 第一. Vor einem 4. Ton wird es yí, auch vor 个: 一个 yí ge. Vor dem 1., 2. und 3. Ton wird es yì: 一百 yìbǎi, 一千 yìqiān.",
+      "examples": [
+        "一下|yi2 xia4",
+        "一些|yi4 xie1",
+        "一点儿|yi4 dian3 r5"
+      ]
+    }
+  ],
+  "practice": [
+    "八|ba1",
+    "边|bian1",
+    "车|che1",
+    "吃|chi1",
+    "穿|chuan1",
+    "都|dou1",
+    "多|duo1",
+    "分|fen1",
+    "歌|ge1",
+    "喝|he1",
+    "家|jia1",
+    "开|kai1",
+    "猫|mao1",
+    "七|qi1",
+    "千|qian1",
+    "三|san1",
+    "书|shu1",
+    "说|shuo1",
+    "他|ta1",
+    "天|tian1",
+    "听|ting1",
+    "些|xie1",
+    "新|xin1",
+    "真|zhen1",
+    "只|zhi1",
+    "茶|cha2",
+    "读|du2",
+    "国|guo2",
+    "还|hai2",
+    "和|he2",
+    "回|hui2",
+    "来|lai2",
+    "零|ling2",
+    "忙|mang2",
+    "男|nan2",
+    "能|neng2",
+    "年|nian2",
+    "您|nin2",
+    "前|qian2",
+    "钱|qian2",
+    "人|ren2",
+    "谁|shei2",
+    "十|shi2",
+    "玩|wan2",
+    "学|xue2",
+    "元|yuan2",
+    "百|bai3",
+    "本|ben3",
+    "点|dian3",
+    "给|gei3",
+    "狗|gou3",
+    "好|hao3",
+    "很|hen3",
+    "几|ji3",
+    "九|jiu3",
+    "口|kou3",
+    "冷|leng3",
+    "里|li3",
+    "两|liang3",
+    "买|mai3",
+    "哪|na3",
+    "你|ni3",
+    "女|nv3",
+    "请|qing3",
+    "少|shao3",
+    "水|shui3",
+    "晚|wan3",
+    "我|wo3",
+    "五|wu3",
+    "想|xiang3",
+    "小|xiao3",
+    "写|xie3",
+    "雪|xue3",
+    "也|ye3",
+    "有|you3",
+    "雨|yu3",
+    "早|zao3",
+    "找|zhao3",
+    "爱|ai4",
+    "半|ban4",
+    "病|bing4",
+    "菜|cai4",
+    "唱|chang4",
+    "大|da4",
+    "到|dao4",
+    "第|di4",
+    "店|dian4",
+    "对|dui4",
+    "二|er4",
+    "饭|fan4",
+    "贵|gui4",
+    "号|hao4",
+    "后|hou4",
+    "会|hui4",
+    "件|jian4",
+    "见|jian4",
+    "叫|jiao4",
+    "看|kan4",
+    "课|ke4",
+    "块|kuai4",
+    "六|liu4",
+    "卖|mai4",
+    "那|na4",
+    "去|qu4",
+    "热|re4",
+    "日|ri4",
+    "上|shang4",
+    "事|shi4",
+    "是|shi4",
+    "睡|shui4",
+    "四|si4",
+    "岁|sui4",
+    "太|tai4",
+    "外|wai4",
+    "问|wen4",
+    "下|xia4",
+    "要|yao4",
+    "月|yue4",
+    "再|zai4",
+    "在|zai4",
+    "这|zhe4",
+    "住|zhu4",
+    "字|zi4",
+    "做|zuo4",
+    "坐|zuo4"
+  ]
+}

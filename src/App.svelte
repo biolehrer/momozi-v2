@@ -16,6 +16,7 @@
   import Licenses from './views/Licenses.svelte'
   import Path from './views/Path.svelte'
   import Settings from './views/Settings.svelte'
+  import TonePractice from './views/TonePractice.svelte'
   import Words from './views/Words.svelte'
 
   let error = $state('')
@@ -26,8 +27,8 @@
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/lizenzen'].includes(route.path))
-  /** Lektion und Wiederholung: Vollbild ohne Tab-Leiste */
-  const focus = $derived(['/lektion', '/wiederholen'].includes(route.path))
+  /** Lektion, Wiederholung und Hörübung Töne: Vollbild ohne Tab-Leiste */
+  const focus = $derived(['/lektion', '/wiederholen', '/toene-ueben'].includes(route.path))
 
   $effect(() => {
     void viewKey
@@ -63,7 +64,9 @@
 {:else}
   <div class="shell" class:nav={!focus} class:narrow>
     {#key viewKey}
-      {#if focus}
+      {#if route.path === '/toene-ueben'}
+        <TonePractice />
+      {:else if focus}
         <Lesson />
       {:else if route.path === '/zeichen'}
         <Characters />
