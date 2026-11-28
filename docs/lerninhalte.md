@@ -14,6 +14,12 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 
 Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `马克|ma3 ke4`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
 
+## Prüfvermerk und Freigabe
+
+Jede Inhaltsart trägt einen Prüfvermerk `reviewed: { by, date }`: Wer hat Zeichen, Pinyin, Töne, Grammatik und Übersetzung geprüft, und wann. Ohne gültigen Vermerk erscheint nichts in der App.
+
+Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, aber vom Nutzer bzw. der Kursleitung noch nicht freigegeben. In der Prototyp-Phase erscheinen Entwürfe in der App, damit sie dort getestet werden können. Die Inhaltsprüfung listet sie im Abschnitt „Freigabe“ als Hinweis. Nach der Freigabe trägt `by` die Rolle der Person, die freigegeben hat (etwa „Kursleitung“), keine Namen, weil das Repo öffentlich ist.
+
 ## lessons.json
 
 ```json

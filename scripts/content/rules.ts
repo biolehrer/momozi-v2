@@ -266,6 +266,24 @@ export function checkReviewed(reviewed: unknown, today: string): Problems {
   return problems
 }
 
+/**
+ * Prüfvermerk nur von Claude: ein Entwurf. Er ist geprüft und darf im Prototyp erscheinen, die Freigabe durch den
+ * Nutzer bzw. die Kursleitung steht aber noch aus (docs/lerninhalte.md, „Prüfvermerk und Freigabe“).
+ */
+export function isDraftMark(reviewed: unknown): boolean {
+  const by = (reviewed as { by?: unknown } | null | undefined)?.by
+  return typeof by === 'string' && by.trim().toLowerCase() === 'claude'
+}
+
+/** Anzahl der Entwurfs-Vermerke (`reviewed` nur von Claude) irgendwo in einer Inhaltsdatei */
+export function countDrafts(data: unknown): number {
+  if (Array.isArray(data)) return data.reduce((n: number, x) => n + countDrafts(x), 0)
+  if (!data || typeof data !== 'object') return 0
+  let n = 0
+  for (const [k, v] of Object.entries(data)) n += k === 'reviewed' ? (isDraftMark(v) ? 1 : 0) : countDrafts(v)
+  return n
+}
+
 /** Dateien, für die es keine Prüfung gibt – neue Inhaltsarten brauchen zuerst eine Regel */
 export function uncoveredFiles(files: readonly string[], covered: readonly RegExp[]): Problems {
   return files

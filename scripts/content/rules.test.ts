@@ -2,6 +2,8 @@
 import { describe, expect, it } from 'vitest'
 import type { DictEntry, Word, WordList, WordListInfo } from '../../src/lib/types.ts'
 import {
+  countDrafts,
+  isDraftMark,
   buildReadings,
   checkBreakdown,
   checkDictFormat,
@@ -232,5 +234,22 @@ describe('vorbereitet für Lektionen und Sätze', () => {
     const covered = [/^public\/data\/words\/hsk\d+\.json$/]
     expect(uncoveredFiles(['public/data/words/hsk1.json'], covered)).toEqual([])
     expect(uncoveredFiles(['content/lessons/hsk1/01.json'], covered)).toEqual([expect.stringContaining('keine Inhaltsprüfung')])
+  })
+})
+
+describe('Entwürfe (Prüfvermerk nur von Claude)', () => {
+  it('erkennt Vermerke von Claude als Entwurf', () => {
+    expect(isDraftMark({ by: 'Claude', date: '2026-11-28' })).toBe(true)
+    expect(isDraftMark({ by: 'Kursleitung', date: '2026-11-28' })).toBe(false)
+    expect(isDraftMark(undefined)).toBe(false)
+  })
+
+  it('zählt Entwürfe in verschachtelten Inhalten', () => {
+    const data = {
+      reviewed: { by: 'Claude', date: '2026-11-28' },
+      units: [{ lessons: [{ reviewed: { by: 'Claude', date: '2026-11-28' } }, { reviewed: { by: 'Kursleitung', date: '2026-11-29' } }, {}] }],
+    }
+    expect(countDrafts(data)).toBe(2)
+    expect(countDrafts([])).toBe(0)
   })
 })
