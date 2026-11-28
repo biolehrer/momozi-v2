@@ -5,7 +5,7 @@ import type { Word } from '../types'
 import { buildIsCorrect } from './answer'
 import { buildTiles, meaningTerms, sameMeaning, translationOptions, wordOptions } from './distractors'
 import { isIntro, itemsOf, type Exercise } from './exercises'
-import { lessonSentenceOwners, mixBlock, planLesson, planPractice, type PlanContext } from './plan'
+import { mixBlock, planLesson, planPractice, type PlanContext } from './plan'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const WORDS = new Map<string, Word>([
@@ -161,14 +161,6 @@ describe('planLesson', () => {
       .map((e) => (e.kind === 'grammar' ? e.id : `${e.kind === 'build' ? 'bauen' : 'neu'}:${'id' in e ? e.id : ''}`))
     // Lernsätze in ihrer Reihenfolge in der Lektion, s3 erst nach g2, s4 (ohne Punkt) danach
     expect(order.slice(0, 10)).toEqual(['g1', 'neu:s2', 'bauen:s2', 'g2', 'neu:s6', 'bauen:s6', 'neu:s3', 'bauen:s3', 'neu:s4', 'bauen:s4'])
-  })
-
-  it('Zuordnung der Sätze: der letzte Grammatikpunkt, der sie nennt', () => {
-    const owner = lessonSentenceOwners([
-      { id: 'g1', examples: ['a', 'b'] },
-      { id: 'g2', examples: ['b', 'c'] },
-    ])
-    expect(Object.fromEntries(owner)).toEqual({ a: 'g1', b: 'g2', c: 'g2' })
   })
 
   it('Namen werden vorgestellt, aber nicht abgefragt und nicht als Ablenker angeboten', () => {

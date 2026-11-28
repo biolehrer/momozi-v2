@@ -5,16 +5,16 @@
 //   1. neue Wörter in Dreiergruppen: vorstellen, dann gleich abfragen (Bedeutung, Hören, Zeichen im Wechsel)
 //   2. Paare finden mit den neuen Wörtern
 //   3. je Grammatikpunkt (auch Kultur-Einschübe): erklären, dann gleich seine Lernsätze vorstellen und bauen, erst
-//      danach der nächste Punkt. Seine Lernsätze sind die Beispiele (examples), die Lernsätze der Lektion sind; ein
-//      Satz, der Beispiel mehrerer Punkte ist, kommt nach dem letzten davon. So folgt nie eine Erklärung direkt auf
-//      die andere, und kein Satz wird vor der Regel gebaut, die er zeigt (genug Sätze je Punkt: Inhaltsprüfung).
+//      danach der nächste Punkt. Welche Lernsätze zu welchem Punkt gehören, bestimmt sentencesByGrammar
+//      (content.ts), dieselbe Zuordnung, mit der die Inhaltsprüfung mindestens zwei Sätze je Punkt verlangt. So folgt
+//      nie eine Erklärung direkt auf die andere, und kein Satz wird vor der Regel gebaut, die er zeigt.
 //   4. übrige Lernsätze: vorstellen, dann aus Bausteinen bauen
 //   5. Übungsblock gemischt: Übungssätze (bauen, übersetzen, hören), Lücken, Lernsätze noch einmal anders,
 //      Wiederholung früherer Sätze und Wörter
 // Wiederholung, Test und die freie Wiederholung im Pfad: nur der gemischte Übungsblock aus früher Gelerntem.
 // Namen (Zusatzwörter mit k: "name") werden nur vorgestellt und kommen dann in Sätzen vor: keine Wortabfrage, keine
 // Paare, keine Ablenker.
-import { newWordsOf, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
+import { newWordsOf, sentencesByGrammar, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
 import { shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import { buildTiles, sameMeaning, translationOptions, wordOptions } from './distractors.ts'
@@ -99,16 +99,6 @@ function sentenceExercise(s: Sentence, i: number, ctx: PlanContext): Exercise {
 const WORD_MODES = ['zh-de', 'audio-zh', 'de-zh'] as const
 
 /**
- * Zu welchem Grammatikpunkt gehört ein Satz? Zum letzten der Punkte (in Lektionsreihenfolge), der ihn als Beispiel
- * nennt: Dann sind alle Regeln, die der Satz zeigt, erklärt, wenn er gebaut wird. Satz-ID → Grammatik-ID.
- */
-export function lessonSentenceOwners(points: readonly Pick<GrammarPoint, 'id' | 'examples'>[]): Map<string, string> {
-  const owner = new Map<string, string>()
-  for (const g of points) for (const id of g.examples) owner.set(id, g.id)
-  return owner
-}
-
-/**
  * Übungsblock mischen, ohne dass dieselbe Übungsart oder derselbe Satz direkt hintereinander kommt (soweit möglich)
  */
 export function mixBlock(items: readonly Exercise[], rng: Rng): Exercise[] {
@@ -158,18 +148,19 @@ export function planLesson(lesson: Lesson, ctx: PlanContext, review: ReviewSet =
 
   // 3. Grammatik: jeder Punkt mit seinen Lernsätzen (vorstellen, dann bauen mit einem Ablenker)
   const learn = lesson.sentences.map(ctx.sentence).filter((s): s is Sentence => !!s)
-  const learnSentence = (s: Sentence) => {
-    intro.push({ kind: 'sentence-intro', id: s.id }, build(s, 'de', 1, ctx))
+  const learnSentence = (id: string) => {
+    const s = ctx.sentence(id)
+    if (s) intro.push({ kind: 'sentence-intro', id }, build(s, 'de', 1, ctx))
   }
-  const points = lesson.grammar.flatMap((id) => ctx.grammar(id) ?? [])
-  const owner = lessonSentenceOwners(points)
-  for (const g of points) {
-    intro.push({ kind: 'grammar', id: g.id })
-    for (const s of learn) if (owner.get(s.id) === g.id) learnSentence(s)
+  const { groups, rest } = sentencesByGrammar(lesson, (id) => ctx.grammar(id)?.examples)
+  for (const g of groups) {
+    if (!ctx.grammar(g.grammar)) continue
+    intro.push({ kind: 'grammar', id: g.grammar })
+    g.sentences.forEach(learnSentence)
   }
 
   // 4. übrige Lernsätze
-  for (const s of learn) if (!owner.has(s.id)) learnSentence(s)
+  rest.forEach(learnSentence)
 
   // 5. Übungsblock
   const block: Exercise[] = []
