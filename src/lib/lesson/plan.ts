@@ -21,7 +21,7 @@
 // Aufgabe. Zusammengesetzte Wörter liegen im Übungsblock im Wechsel ganz oder zerlegt als Bausteine (你好 oder 你 + 好).
 // Namen (Zusatzwörter mit k: "name") werden nur vorgestellt und kommen dann in Sätzen vor: keine Wortabfrage, keine
 // Paare, keine Ablenker.
-import { newWordsOf, sentencesByGrammar, type Drill, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
+import { BUILD_WORDS_MIN, newWordsOf, sentencesByGrammar, type Drill, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
 import { shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import { buildTiles, canSplit, sameMeaning, translationOptions, wordOptions } from './distractors.ts'
@@ -103,9 +103,9 @@ export function secondsOf(exercises: readonly Exercise[]): number {
   return exercises.reduce((n, e) => n + SECONDS[e.kind], 0)
 }
 
-/** Satzbau braucht mindestens zwei Wörter: Ein Wort allein ist kein Satz, ein einzelner Baustein nichts zu bauen */
+/** Satzbau braucht mindestens zwei Wörter (BUILD_WORDS_MIN): Ein Wort allein ist kein Satz, ein einzelner Baustein nichts zu bauen */
 export function canBuild(s: Pick<Sentence, 'words'>): boolean {
-  return s.words.length >= 2
+  return s.words.length >= BUILD_WORDS_MIN
 }
 
 function wordChoice(key: string, mode: 'zh-de' | 'de-zh' | 'audio-zh', ctx: PlanContext): Exercise {
