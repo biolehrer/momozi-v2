@@ -4340,16 +4340,15 @@
     },
     {
       "id": "h1-l25-s10",
-      "zh": "我上午在公司工作。",
+      "zh": "我上午在学校。",
       "words": [
         "我|wo3",
         "上午|shang4 wu3",
         "在|zai4",
-        "公司|gong1 si1",
-        "工作|gong1 zuo4"
+        "学校|xue2 xiao4"
       ],
-      "spoken": "wo3/shang4 wu3/zai4/gong1 si1/gong1 zuo4 .",
-      "de": "Vormittags arbeite ich in der Firma."
+      "spoken": "wo3/shang4 wu3/zai4/xue2 xiao4 .",
+      "de": "Vormittags bin ich an der Uni."
     },
     {
       "id": "h1-l25-s11",
@@ -4470,17 +4469,17 @@
     },
     {
       "id": "h1-l25-s20",
-      "zh": "我姐姐上午在中学工作。",
+      "zh": "我妈妈上午在大学工作。",
       "words": [
         "我|wo3",
-        "姐姐|jie3 jie5",
+        "妈妈|ma1 ma5",
         "上午|shang4 wu3",
         "在|zai4",
-        "中学|zhong1 xue2",
+        "大学|da4 xue2",
         "工作|gong1 zuo4"
       ],
-      "spoken": "wo2/jie3 jie5/shang4 wu3/zai4/zhong1 xue2/gong1 zuo4 .",
-      "de": "Meine ältere Schwester arbeitet vormittags an einer weiterführenden Schule."
+      "spoken": "wo3/ma1 ma5/shang4 wu3/zai4/da4 xue2/gong1 zuo4 .",
+      "de": "Meine Mutter arbeitet vormittags an der Uni."
     },
     {
       "id": "h1-l25-s21",
@@ -4498,31 +4497,33 @@
     },
     {
       "id": "h1-l25-s22",
-      "zh": "我妹妹是小学生，她八点睡觉。",
+      "zh": "我妹妹是中学生，她十点睡觉。",
       "words": [
         "我|wo3",
         "妹妹|mei4 mei5",
         "是|shi4",
-        "小学生|xiao3 xue2 sheng1",
+        "中学生|zhong1 xue2 sheng1",
         "她|ta1",
-        "八|ba1",
+        "十|shi2",
         "点|dian3",
         "睡觉|shui4 jiao4"
       ],
-      "spoken": "wo3/mei4 mei5/shi4/xiao3 xue2 sheng1 , ta1/ba1/dian3/shui4 jiao4 .",
-      "de": "Meine jüngere Schwester ist Grundschülerin, sie geht um acht schlafen."
+      "spoken": "wo3/mei4 mei5/shi4/zhong1 xue2 sheng1 , ta1/shi2/dian3/shui4 jiao4 .",
+      "de": "Meine jüngere Schwester geht auf die weiterführende Schule, sie geht um zehn schlafen."
     },
     {
       "id": "h1-l25-s23",
-      "zh": "浩然七点起床。",
+      "zh": "我七点起床，你呢？",
       "words": [
-        "浩然|hao4 ran2",
+        "我|wo3",
         "七|qi1",
         "点|dian3",
-        "起床|qi3 chuang2"
+        "起床|qi3 chuang2",
+        "你|ni3",
+        "呢|ne5"
       ],
-      "spoken": "hao4 ran2/qi1/dian2/qi3 chuang2 .",
-      "de": "Haoran steht um sieben auf."
+      "spoken": "wo3/qi1/dian2/qi3 chuang2 , ni3/ne5 ?",
+      "de": "Ich stehe um sieben auf, und du?"
     },
     {
       "id": "h1-l26-s01",
@@ -4650,7 +4651,7 @@
         "吗|ma5"
       ],
       "spoken": "ming2 tian1/ni3/qu4/xue2 xiao4/ma5 ?",
-      "de": "Gehst du morgen zur Schule?"
+      "de": "Gehst du morgen zur Uni?"
     },
     {
       "id": "h1-l26-s11",
@@ -4665,41 +4666,46 @@
     },
     {
       "id": "h1-l26-s12",
-      "zh": "今天五月一日。",
+      "zh": "明天十一月二十九日。",
       "words": [
-        "今天|jin1 tian1",
-        "五|wu3",
-        "月|yue4",
+        "明天|ming2 tian1",
+        "十|shi2",
         "一|yi1",
+        "月|yue4",
+        "二|er4",
+        "十|shi2",
+        "九|jiu3",
         "日|ri4"
       ],
-      "spoken": "jin1 tian1/wu3/yue4/yi1/ri4 .",
-      "de": "Heute ist der 1. Mai."
+      "spoken": "ming2 tian1/shi2/yi1/yue4/er4/shi2/jiu3/ri4 .",
+      "de": "Morgen ist der 29. November."
     },
     {
       "id": "h1-l26-s13",
-      "zh": "我星期天不工作。",
+      "zh": "星期天我不去学校。",
       "words": [
-        "我|wo3",
         "星期天|xing1 qi1 tian1",
+        "我|wo3",
         "不|bu4",
-        "工作|gong1 zuo4"
+        "去|qu4",
+        "学校|xue2 xiao4"
       ],
-      "spoken": "wo3/xing1 qi1 tian1/bu4/gong1 zuo4 .",
-      "de": "Sonntags arbeite ich nicht."
+      "spoken": "xing1 qi1 tian1/wo3/bu2/qu4/xue2 xiao4 .",
+      "de": "Sonntags gehe ich nicht zur Uni."
     },
     {
       "id": "h1-l26-s14",
-      "zh": "他星期一去北京。",
+      "zh": "星期一你在学校吗？",
       "words": [
-        "他|ta1",
         "星期|xing1 qi1",
         "一|yi1",
-        "去|qu4",
-        "北京|bei3 jing1"
+        "你|ni3",
+        "在|zai4",
+        "学校|xue2 xiao4",
+        "吗|ma5"
       ],
-      "spoken": "ta1/xing1 qi1/yi1/qu4/bei3 jing1 .",
-      "de": "Er fährt am Montag nach Peking."
+      "spoken": "xing1 qi1/yi1/ni3/zai4/xue2 xiao4/ma5 ?",
+      "de": "Bist du am Montag an der Uni?"
     },
     {
       "id": "h1-l26-s15",
@@ -4730,31 +4736,31 @@
     },
     {
       "id": "h1-l26-s17",
-      "zh": "我们星期六去电影院。",
+      "zh": "我们星期天去电影院。",
       "words": [
         "我们|wo3 men5",
-        "星期|xing1 qi1",
-        "六|liu4",
+        "星期天|xing1 qi1 tian1",
         "去|qu4",
         "电影院|dian4 ying3 yuan4"
       ],
-      "spoken": "wo3 men5/xing1 qi1/liu4/qu4/dian4 ying3 yuan4 .",
-      "de": "Am Samstag gehen wir ins Kino."
+      "spoken": "wo3 men5/xing1 qi1 tian1/qu4/dian4 ying3 yuan4 .",
+      "de": "Am Sonntag gehen wir ins Kino."
     },
     {
       "id": "h1-l26-s18",
-      "zh": "昨天是星期天，今天是星期一。",
+      "zh": "昨天是星期五，今天是星期六。",
       "words": [
         "昨天|zuo2 tian1",
         "是|shi4",
-        "星期天|xing1 qi1 tian1",
+        "星期|xing1 qi1",
+        "五|wu3",
         "今天|jin1 tian1",
         "是|shi4",
         "星期|xing1 qi1",
-        "一|yi1"
+        "六|liu4"
       ],
-      "spoken": "zuo2 tian1/shi4/xing1 qi1 tian1 , jin1 tian1/shi4/xing1 qi1/yi1 .",
-      "de": "Gestern war Sonntag, heute ist Montag."
+      "spoken": "zuo2 tian1/shi4/xing1 qi1/wu3 , jin1 tian1/shi4/xing1 qi1/liu4 .",
+      "de": "Gestern war Freitag, heute ist Samstag."
     },
     {
       "id": "h1-l26-s19",
@@ -4771,18 +4777,21 @@
     },
     {
       "id": "h1-l26-s20",
-      "zh": "一月一日我们不工作。",
+      "zh": "十二月二十五日是星期五。",
       "words": [
-        "一|yi1",
+        "十|shi2",
+        "二|er4",
         "月|yue4",
-        "一|yi1",
+        "二|er4",
+        "十|shi2",
+        "五|wu3",
         "日|ri4",
-        "我们|wo3 men5",
-        "不|bu4",
-        "工作|gong1 zuo4"
+        "是|shi4",
+        "星期|xing1 qi1",
+        "五|wu3"
       ],
-      "spoken": "yi1/yue4/yi1/ri4/wo3 men5/bu4/gong1 zuo4 .",
-      "de": "Am 1. Januar arbeiten wir nicht."
+      "spoken": "shi2/er4/yue4/er4/shi2/wu3/ri4/shi4/xing1 qi1/wu3 .",
+      "de": "Der 25. Dezember ist ein Freitag."
     },
     {
       "id": "h1-l26-s21",
@@ -4799,29 +4808,30 @@
     },
     {
       "id": "h1-l27-s01",
-      "zh": "你什么时候去中国？",
+      "zh": "你哥哥什么时候来中国？",
       "words": [
         "你|ni3",
+        "哥哥|ge1 ge5",
         "什么|shen2 me5",
         "时候|shi2 hou5",
-        "去|qu4",
+        "来|lai2",
         "中国|zhong1 guo2"
       ],
-      "spoken": "ni3/shen2 me5/shi2 hou5/qu4/zhong1 guo2 ?",
-      "de": "Wann fährst du nach China?",
-      "lit": "Du was für Zeitpunkt gehst nach China?"
+      "spoken": "ni3/ge1 ge5/shen2 me5/shi2 hou5/lai2/zhong1 guo2 ?",
+      "de": "Wann kommt dein älterer Bruder nach China?",
+      "lit": "Dein älterer Bruder was für Zeitpunkt kommt nach China?"
     },
     {
       "id": "h1-l27-s02",
-      "zh": "我明年去中国。",
+      "zh": "他明年来中国。",
       "words": [
-        "我|wo3",
+        "他|ta1",
         "明年|ming2 nian2",
-        "去|qu4",
+        "来|lai2",
         "中国|zhong1 guo2"
       ],
-      "spoken": "wo3/ming2 nian2/qu4/zhong1 guo2 .",
-      "de": "Ich fahre nächstes Jahr nach China."
+      "spoken": "ta1/ming2 nian2/lai2/zhong1 guo2 .",
+      "de": "Er kommt nächstes Jahr nach China."
     },
     {
       "id": "h1-l27-s03",
@@ -4849,16 +4859,19 @@
     },
     {
       "id": "h1-l27-s05",
-      "zh": "他去年在北京工作。",
+      "zh": "我儿子去年在小学，今年在中学。",
       "words": [
-        "他|ta1",
+        "我|wo3",
+        "儿子|er2 zi5",
         "去年|qu4 nian2",
         "在|zai4",
-        "北京|bei3 jing1",
-        "工作|gong1 zuo4"
+        "小学|xiao3 xue2",
+        "今年|jin1 nian2",
+        "在|zai4",
+        "中学|zhong1 xue2"
       ],
-      "spoken": "ta1/qu4 nian2/zai4/bei3 jing1/gong1 zuo4 .",
-      "de": "Letztes Jahr hat er in Peking gearbeitet."
+      "spoken": "wo3/er2 zi5/qu4 nian2/zai4/xiao3 xue2 , jin1 nian2/zai4/zhong1 xue2 .",
+      "de": "Mein Sohn war letztes Jahr in der Grundschule, dieses Jahr ist er auf der weiterführenden Schule."
     },
     {
       "id": "h1-l27-s06",
@@ -4907,15 +4920,15 @@
     },
     {
       "id": "h1-l27-s09",
-      "zh": "他很早起床。",
+      "zh": "我很早起床。",
       "words": [
-        "他|ta1",
+        "我|wo3",
         "很|hen3",
         "早|zao3",
         "起床|qi3 chuang2"
       ],
-      "spoken": "ta1/hen2/zao2/qi3 chuang2 .",
-      "de": "Er steht sehr früh auf."
+      "spoken": "wo2/hen2/zao2/qi3 chuang2 .",
+      "de": "Ich stehe sehr früh auf."
     },
     {
       "id": "h1-l27-s10",
@@ -4930,14 +4943,14 @@
     },
     {
       "id": "h1-l27-s11",
-      "zh": "老师早！",
+      "zh": "保罗，早！",
       "words": [
-        "老师|lao3 shi1",
+        "保罗|bao3 luo2",
         "早|zao3"
       ],
-      "spoken": "lao3 shi1/zao3 !",
-      "de": "Guten Morgen! (zur Lehrkraft)",
-      "lit": "Lehrer früh!"
+      "spoken": "bao3 luo2 , zao3 !",
+      "de": "Guten Morgen, Paul!",
+      "lit": "Paul, früh!"
     },
     {
       "id": "h1-l27-s12",
@@ -4970,17 +4983,18 @@
     },
     {
       "id": "h1-l27-s14",
-      "zh": "去学校要半个小时。",
+      "zh": "去你那儿要半个小时。",
       "words": [
         "去|qu4",
-        "学校|xue2 xiao4",
+        "你|ni3",
+        "那儿|na4 r5",
         "要|yao4",
         "半|ban4",
         "个|ge4",
         "小时|xiao3 shi2"
       ],
-      "spoken": "qu4/xue2 xiao4/yao4/ban4/ge5/xiao3 shi2 .",
-      "de": "Zur Schule braucht man eine halbe Stunde."
+      "spoken": "qu4/ni3/na4 r5/yao4/ban4/ge5/xiao3 shi2 .",
+      "de": "Zu dir braucht man eine halbe Stunde."
     },
     {
       "id": "h1-l27-s15",
@@ -5008,29 +5022,32 @@
     },
     {
       "id": "h1-l27-s17",
-      "zh": "去年我在中国学习。",
+      "zh": "明年我还在中国学习。",
       "words": [
-        "去年|qu4 nian2",
+        "明年|ming2 nian2",
         "我|wo3",
+        "还|hai2",
         "在|zai4",
         "中国|zhong1 guo2",
         "学习|xue2 xi2"
       ],
-      "spoken": "qu4 nian2/wo3/zai4/zhong1 guo2/xue2 xi2 .",
-      "de": "Letztes Jahr habe ich in China studiert."
+      "spoken": "ming2 nian2/wo3/hai2/zai4/zhong1 guo2/xue2 xi2 .",
+      "de": "Nächstes Jahr studiere ich noch in China."
     },
     {
       "id": "h1-l27-s18",
-      "zh": "明年他去哪儿工作？",
+      "zh": "明年你还在北京工作吗？",
       "words": [
         "明年|ming2 nian2",
-        "他|ta1",
-        "去|qu4",
-        "哪儿|na3 r5",
-        "工作|gong1 zuo4"
+        "你|ni3",
+        "还|hai2",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "工作|gong1 zuo4",
+        "吗|ma5"
       ],
-      "spoken": "ming2 nian2/ta1/qu4/na3 r5/gong1 zuo4 ?",
-      "de": "Wo arbeitet er nächstes Jahr?"
+      "spoken": "ming2 nian2/ni3/hai2/zai4/bei3 jing1/gong1 zuo4/ma5 ?",
+      "de": "Arbeitest du nächstes Jahr noch in Peking?"
     },
     {
       "id": "h1-l27-s19",
@@ -5058,18 +5075,18 @@
     },
     {
       "id": "h1-l27-s21",
-      "zh": "我哥哥明年去中国上大学。",
+      "zh": "明年我爸爸妈妈也来中国。",
       "words": [
-        "我|wo3",
-        "哥哥|ge1 ge5",
         "明年|ming2 nian2",
-        "去|qu4",
-        "中国|zhong1 guo2",
-        "上|shang4",
-        "大学|da4 xue2"
+        "我|wo3",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "也|ye3",
+        "来|lai2",
+        "中国|zhong1 guo2"
       ],
-      "spoken": "wo3/ge1 ge5/ming2 nian2/qu4/zhong1 guo2/shang4/da4 xue2 .",
-      "de": "Mein älterer Bruder geht nächstes Jahr in China an die Uni."
+      "spoken": "ming2 nian2/wo3/ba4 ba5/ma1 ma5/ye3/lai2/zhong1 guo2 .",
+      "de": "Nächstes Jahr kommen auch meine Eltern nach China."
     },
     {
       "id": "h1-l27-s22",
@@ -5165,16 +5182,17 @@
     },
     {
       "id": "h1-l28-s06",
-      "zh": "他下班回家。",
+      "zh": "你下班回家吗？",
       "words": [
-        "他|ta1",
+        "你|ni3",
         "下班|xia4 ban1",
         "回|hui2",
-        "家|jia1"
+        "家|jia1",
+        "吗|ma5"
       ],
-      "spoken": "ta1/xia4 ban1/hui2/jia1 .",
-      "de": "Nach der Arbeit geht er nach Hause.",
-      "lit": "Er macht Feierabend, kehrt nach Hause zurück."
+      "spoken": "ni3/xia4 ban1/hui2/jia1/ma5 ?",
+      "de": "Gehst du nach der Arbeit nach Hause?",
+      "lit": "Du machst Feierabend, kehrst nach Hause zurück?"
     },
     {
       "id": "h1-l28-s07",
@@ -5253,16 +5271,17 @@
     },
     {
       "id": "h1-l28-s13",
-      "zh": "他八点到公司。",
+      "zh": "我七点半到公司。",
       "words": [
-        "他|ta1",
-        "八|ba1",
+        "我|wo3",
+        "七|qi1",
         "点|dian3",
+        "半|ban4",
         "到|dao4",
         "公司|gong1 si1"
       ],
-      "spoken": "ta1/ba1/dian3/dao4/gong1 si1 .",
-      "de": "Er kommt um acht in der Firma an."
+      "spoken": "wo3/qi1/dian3/ban4/dao4/gong1 si1 .",
+      "de": "Ich komme um halb acht in der Firma an."
     },
     {
       "id": "h1-l28-s14",
@@ -5316,15 +5335,15 @@
     },
     {
       "id": "h1-l28-s18",
-      "zh": "他去学校上课。",
+      "zh": "我去学校上课。",
       "words": [
-        "他|ta1",
+        "我|wo3",
         "去|qu4",
         "学校|xue2 xiao4",
         "上课|shang4 ke4"
       ],
-      "spoken": "ta1/qu4/xue2 xiao4/shang4 ke4 .",
-      "de": "Er geht zum Unterricht in die Schule."
+      "spoken": "wo3/qu4/xue2 xiao4/shang4 ke4 .",
+      "de": "Ich gehe zum Unterricht an die Uni."
     },
     {
       "id": "h1-l28-s19",
@@ -5367,15 +5386,16 @@
     },
     {
       "id": "h1-l28-s22",
-      "zh": "他今天不上班。",
+      "zh": "你今天不上班吗？",
       "words": [
-        "他|ta1",
+        "你|ni3",
         "今天|jin1 tian1",
         "不|bu4",
-        "上班|shang4 ban1"
+        "上班|shang4 ban1",
+        "吗|ma5"
       ],
-      "spoken": "ta1/jin1 tian1/bu2/shang4 ban1 .",
-      "de": "Er geht heute nicht zur Arbeit."
+      "spoken": "ni3/jin1 tian1/bu2/shang4 ban1/ma5 ?",
+      "de": "Gehst du heute nicht zur Arbeit?"
     },
     {
       "id": "h1-l28-s23",
@@ -5415,34 +5435,32 @@
         "上课|shang4 ke4"
       ],
       "spoken": "wo3/qi1/dian3/dao4/xue2 xiao4 , ba1/dian3/shang4 ke4 .",
-      "de": "Ich komme um sieben in der Schule an, um acht beginnt der Unterricht."
+      "de": "Ich komme um sieben an der Uni an, um acht beginnt der Unterricht."
     },
     {
       "id": "h1-l28-s26",
-      "zh": "欣怡是大学生，今天没有课。",
+      "zh": "我下午没有课。",
       "words": [
-        "欣怡|xin1 yi2",
-        "是|shi4",
-        "大学生|da4 xue2 sheng1",
-        "今天|jin1 tian1",
+        "我|wo3",
+        "下午|xia4 wu3",
         "没有|mei2 you3",
         "课|ke4"
       ],
-      "spoken": "xin1 yi2/shi4/da4 xue2 sheng1 , jin1 tian1/mei2 you3/ke4 .",
-      "de": "Xinyi ist Studentin und hat heute keine Vorlesungen."
+      "spoken": "wo3/xia4 wu3/mei2 you3/ke4 .",
+      "de": "Ich habe nachmittags keine Vorlesungen."
     },
     {
       "id": "h1-l28-s27",
-      "zh": "她们今天都很忙。",
+      "zh": "我们今天都很忙。",
       "words": [
-        "她们|ta1 men5",
+        "我们|wo3 men5",
         "今天|jin1 tian1",
         "都|dou1",
         "很|hen3",
         "忙|mang2"
       ],
-      "spoken": "ta1 men5/jin1 tian1/dou1/hen3/mang2 .",
-      "de": "Sie haben heute alle viel zu tun."
+      "spoken": "wo3 men5/jin1 tian1/dou1/hen3/mang2 .",
+      "de": "Wir haben heute alle viel zu tun."
     },
     {
       "id": "h1-l28-s28",
@@ -5459,19 +5477,18 @@
     },
     {
       "id": "h1-l28-s29",
-      "zh": "我妹妹上小学，我弟弟上中学。",
+      "zh": "我弟弟上小学，他八岁。",
       "words": [
-        "我|wo3",
-        "妹妹|mei4 mei5",
-        "上|shang4",
-        "小学|xiao3 xue2",
         "我|wo3",
         "弟弟|di4 di5",
         "上|shang4",
-        "中学|zhong1 xue2"
+        "小学|xiao3 xue2",
+        "他|ta1",
+        "八|ba1",
+        "岁|sui4"
       ],
-      "spoken": "wo3/mei4 mei5/shang4/xiao3 xue2 , wo3/di4 di5/shang4/zhong1 xue2 .",
-      "de": "Meine jüngere Schwester geht in die Grundschule, mein jüngerer Bruder auf die weiterführende Schule."
+      "spoken": "wo3/di4 di5/shang4/xiao3 xue2 , ta1/ba1/sui4 .",
+      "de": "Mein jüngerer Bruder geht in die Grundschule, er ist acht."
     },
     {
       "id": "h1-l28-s30",
