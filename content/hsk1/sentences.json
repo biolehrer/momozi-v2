@@ -228,6 +228,16 @@
       "de": "Entschuldigung, Lena!"
     },
     {
+      "id": "h1-l02-s16",
+      "zh": "不好意思！",
+      "words": [
+        "不好意思|bu4 hao3 yi4 si5"
+      ],
+      "spoken": "bu4 hao3 yi4 si5 !",
+      "de": "Tut mir leid!",
+      "note": "不好意思 (bù hǎoyìsi) sagt man bei kleinen Versehen, zum Beispiel wenn man zu spät kommt."
+    },
+    {
       "id": "h1-l02-s08",
       "zh": "谢谢您！",
       "words": [
@@ -287,6 +297,16 @@
       ],
       "spoken": "mei2 guan1 xi5 , wo3/mei2 shi4 .",
       "de": "Macht nichts, mir fehlt nichts."
+    },
+    {
+      "id": "h1-l02-s17",
+      "zh": "老师，不好意思！",
+      "words": [
+        "老师|lao3 shi1",
+        "不好意思|bu4 hao3 yi4 si5"
+      ],
+      "spoken": "lao3 shi1 , bu4 hao3 yi4 si5 !",
+      "de": "Entschuldigen Sie! (zur Lehrkraft)"
     },
     {
       "id": "h1-l03-s01",
@@ -471,6 +491,18 @@
       ],
       "spoken": "wo3 men5/shi4/xue2 sheng1 .",
       "de": "Wir sind Studenten."
+    },
+    {
+      "id": "h1-l04-s17",
+      "zh": "他们是中国学生。",
+      "words": [
+        "他们|ta1 men5",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "ta1 men5/shi4/zhong1 guo2/xue2 sheng1 .",
+      "de": "Sie sind chinesische Studenten."
     },
     {
       "id": "h1-l04-s03",
@@ -796,6 +828,19 @@
       "de": "Ich heiße Lena, und du?"
     },
     {
+      "id": "h1-l05-s11",
+      "zh": "你的老师是谁？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "老师|lao3 shi1",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "ni3/de5/lao3 shi1/shi4/shei2 ?",
+      "de": "Wer ist dein Lehrer?"
+    },
+    {
       "id": "h1-l05-s10",
       "zh": "他是王老师。",
       "words": [
@@ -808,19 +853,6 @@
       "de": "Er ist Herr Wang, der Lehrer.",
       "lit": "Er ist Wang Lehrer.",
       "note": "王老师: Lehrkraft mit dem Familiennamen Wang. Im Deutschen sagt man eher „Herr Wang“ oder „Frau Wang“."
-    },
-    {
-      "id": "h1-l05-s11",
-      "zh": "你的老师是谁？",
-      "words": [
-        "你|ni3",
-        "的|de5",
-        "老师|lao3 shi1",
-        "是|shi4",
-        "谁|shei2"
-      ],
-      "spoken": "ni3/de5/lao3 shi1/shi4/shei2 ?",
-      "de": "Wer ist dein Lehrer?"
     },
     {
       "id": "h1-l05-s12",
@@ -1143,6 +1175,318 @@
       "de": "Xinyi ist eine gute Freundin von mir."
     },
     {
+      "id": "h1-l06a-s01",
+      "zh": "你们是哪国人？",
+      "words": [
+        "你们|ni3 men5",
+        "是|shi4",
+        "哪|na3",
+        "国|guo2",
+        "人|ren2"
+      ],
+      "spoken": "ni3 men5/shi4/na3/guo2/ren2 ?",
+      "de": "Woher kommt ihr?",
+      "lit": "Ihr seid welches Land Menschen?"
+    },
+    {
+      "id": "h1-l06a-s02",
+      "zh": "我是美国人。",
+      "words": [
+        "我|wo3",
+        "是|shi4",
+        "美国|mei3 guo2",
+        "人|ren2"
+      ],
+      "spoken": "wo3/shi4/mei3 guo2/ren2 .",
+      "de": "Ich bin Amerikaner.",
+      "note": "美国 (Měiguó) sind die USA. Im Deutschen sagt man oft einfach „Amerika“."
+    },
+    {
+      "id": "h1-l06a-s03",
+      "zh": "她是英国人。",
+      "words": [
+        "她|ta1",
+        "是|shi4",
+        "英国|ying1 guo2",
+        "人|ren2"
+      ],
+      "spoken": "ta1/shi4/ying1 guo2/ren2 .",
+      "de": "Sie ist Britin.",
+      "note": "英国 (Yīngguó) ist Großbritannien. Im Deutschen sagt man oft „England“."
+    },
+    {
+      "id": "h1-l06a-s04",
+      "zh": "他不是意大利人，他是西班牙人。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "是|shi4",
+        "意大利|yi4 da4 li4",
+        "人|ren2",
+        "他|ta1",
+        "是|shi4",
+        "西班牙|xi1 ban1 ya2",
+        "人|ren2"
+      ],
+      "spoken": "ta1/bu2/shi4/yi4 da4 li4/ren2 , ta1/shi4/xi1 ban1 ya2/ren2 .",
+      "de": "Er ist kein Italiener, er ist Spanier."
+    },
+    {
+      "id": "h1-l06a-s05",
+      "zh": "她们是日本人吗？",
+      "words": [
+        "她们|ta1 men5",
+        "是|shi4",
+        "日本|ri4 ben3",
+        "人|ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ta1 men5/shi4/ri4 ben3/ren2/ma5 ?",
+      "de": "Sind sie Japanerinnen?"
+    },
+    {
+      "id": "h1-l06a-s06",
+      "zh": "不是，她们是韩国人。",
+      "words": [
+        "不|bu4",
+        "是|shi4",
+        "她们|ta1 men5",
+        "是|shi4",
+        "韩国|han2 guo2",
+        "人|ren2"
+      ],
+      "spoken": "bu2/shi4 , ta1 men5/shi4/han2 guo2/ren2 .",
+      "de": "Nein, sie sind Südkoreanerinnen.",
+      "note": "韩国 (Hánguó) ist Südkorea."
+    },
+    {
+      "id": "h1-l06a-s07",
+      "zh": "你是奥地利人吗？",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "奥地利|ao4 di4 li4",
+        "人|ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shi4/ao4 di4 li4/ren2/ma5 ?",
+      "de": "Bist du Österreicherin?"
+    },
+    {
+      "id": "h1-l06a-s08",
+      "zh": "不是，我是瑞士人。",
+      "words": [
+        "不|bu4",
+        "是|shi4",
+        "我|wo3",
+        "是|shi4",
+        "瑞士|rui4 shi4",
+        "人|ren2"
+      ],
+      "spoken": "bu2/shi4 , wo3/shi4/rui4 shi4/ren2 .",
+      "de": "Nein, ich bin Schweizerin."
+    },
+    {
+      "id": "h1-l06a-s09",
+      "zh": "我同学是法国人。",
+      "words": [
+        "我|wo3",
+        "同学|tong2 xue2",
+        "是|shi4",
+        "法国|fa3 guo2",
+        "人|ren2"
+      ],
+      "spoken": "wo3/tong2 xue2/shi4/fa3 guo2/ren2 .",
+      "de": "Ein Mitstudent von mir ist Franzose."
+    },
+    {
+      "id": "h1-l06a-s10",
+      "zh": "我们都是欧洲人。",
+      "words": [
+        "我们|wo3 men5",
+        "都|dou1",
+        "是|shi4",
+        "欧洲|ou1 zhou1",
+        "人|ren2"
+      ],
+      "spoken": "wo3 men5/dou1/shi4/ou1 zhou1/ren2 .",
+      "de": "Wir sind alle Europäer.",
+      "note": "欧洲 (Ōuzhōu) ist Europa, 洲 heißt „Kontinent“."
+    },
+    {
+      "id": "h1-l06a-s11",
+      "zh": "我不是欧洲人，我是亚洲人。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "是|shi4",
+        "欧洲|ou1 zhou1",
+        "人|ren2",
+        "我|wo3",
+        "是|shi4",
+        "亚洲|ya4 zhou1",
+        "人|ren2"
+      ],
+      "spoken": "wo3/bu2/shi4/ou1 zhou1/ren2 , wo3/shi4/ya4 zhou1/ren2 .",
+      "de": "Ich komme nicht aus Europa, sondern aus Asien.",
+      "lit": "Ich bin nicht Europa-Mensch, ich bin Asien-Mensch."
+    },
+    {
+      "id": "h1-l06a-s12",
+      "zh": "他是俄罗斯人。",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "俄罗斯|e2 luo2 si1",
+        "人|ren2"
+      ],
+      "spoken": "ta1/shi4/e2 luo2 si1/ren2 .",
+      "de": "Er ist Russe."
+    },
+    {
+      "id": "h1-l06a-s13",
+      "zh": "我是德国人，不是奥地利人。",
+      "words": [
+        "我|wo3",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2",
+        "不|bu4",
+        "是|shi4",
+        "奥地利|ao4 di4 li4",
+        "人|ren2"
+      ],
+      "spoken": "wo3/shi4/de2 guo2/ren2 , bu2/shi4/ao4 di4 li4/ren2 .",
+      "de": "Ich bin Deutsche, keine Österreicherin."
+    },
+    {
+      "id": "h1-l06a-s14",
+      "zh": "他们都是美国人吗？",
+      "words": [
+        "他们|ta1 men5",
+        "都|dou1",
+        "是|shi4",
+        "美国|mei3 guo2",
+        "人|ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ta1 men5/dou1/shi4/mei3 guo2/ren2/ma5 ?",
+      "de": "Sind sie alle Amerikaner?"
+    },
+    {
+      "id": "h1-l06a-s15",
+      "zh": "你同学是哪国人？",
+      "words": [
+        "你|ni3",
+        "同学|tong2 xue2",
+        "是|shi4",
+        "哪|na3",
+        "国|guo2",
+        "人|ren2"
+      ],
+      "spoken": "ni3/tong2 xue2/shi4/na3/guo2/ren2 ?",
+      "de": "Woher kommt deine Mitstudentin?"
+    },
+    {
+      "id": "h1-l06a-s16",
+      "zh": "他不是英国人，他是美国人。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "是|shi4",
+        "英国|ying1 guo2",
+        "人|ren2",
+        "他|ta1",
+        "是|shi4",
+        "美国|mei3 guo2",
+        "人|ren2"
+      ],
+      "spoken": "ta1/bu2/shi4/ying1 guo2/ren2 , ta1/shi4/mei3 guo2/ren2 .",
+      "de": "Er ist kein Brite, er ist Amerikaner."
+    },
+    {
+      "id": "h1-l06a-s17",
+      "zh": "我们不都是欧洲人。",
+      "words": [
+        "我们|wo3 men5",
+        "不|bu4",
+        "都|dou1",
+        "是|shi4",
+        "欧洲|ou1 zhou1",
+        "人|ren2"
+      ],
+      "spoken": "wo3 men5/bu4/dou1/shi4/ou1 zhou1/ren2 .",
+      "de": "Nicht alle von uns sind Europäer."
+    },
+    {
+      "id": "h1-l06a-s18",
+      "zh": "她是法国人吗？",
+      "words": [
+        "她|ta1",
+        "是|shi4",
+        "法国|fa3 guo2",
+        "人|ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ta1/shi4/fa3 guo2/ren2/ma5 ?",
+      "de": "Ist sie Französin?"
+    },
+    {
+      "id": "h1-l06a-s19",
+      "zh": "他们也是亚洲人。",
+      "words": [
+        "他们|ta1 men5",
+        "也|ye3",
+        "是|shi4",
+        "亚洲|ya4 zhou1",
+        "人|ren2"
+      ],
+      "spoken": "ta1 men5/ye3/shi4/ya4 zhou1/ren2 .",
+      "de": "Sie kommen auch aus Asien."
+    },
+    {
+      "id": "h1-l06a-s20",
+      "zh": "认识你们很高兴！",
+      "words": [
+        "认识|ren4 shi5",
+        "你们|ni3 men5",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ren4 shi5/ni3 men5/hen3/gao1 xing4 !",
+      "de": "Freut mich, euch kennenzulernen!"
+    },
+    {
+      "id": "h1-l06a-s21",
+      "zh": "你是俄罗斯人吗？",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "俄罗斯|e2 luo2 si1",
+        "人|ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shi4/e2 luo2 si1/ren2/ma5 ?",
+      "de": "Bist du Russin?"
+    },
+    {
+      "id": "h1-l06a-s22",
+      "zh": "我不是韩国人，我是日本人。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "是|shi4",
+        "韩国|han2 guo2",
+        "人|ren2",
+        "我|wo3",
+        "是|shi4",
+        "日本|ri4 ben3",
+        "人|ren2"
+      ],
+      "spoken": "wo3/bu2/shi4/han2 guo2/ren2 , wo3/shi4/ri4 ben3/ren2 .",
+      "de": "Ich bin kein Südkoreaner, ich bin Japaner."
+    },
+    {
       "id": "h1-l08-s01",
       "zh": "你几岁？",
       "words": [
@@ -1224,6 +1568,19 @@
       ],
       "spoken": "yi1 , er4 , san1 !",
       "de": "Eins, zwei, drei!"
+    },
+    {
+      "id": "h1-l08-s14",
+      "zh": "六、七、八、九、十！",
+      "words": [
+        "六|liu4",
+        "七|qi1",
+        "八|ba1",
+        "九|jiu3",
+        "十|shi2"
+      ],
+      "spoken": "liu4 , qi1 , ba1 , jiu3 , shi2 !",
+      "de": "Sechs, sieben, acht, neun, zehn!"
     },
     {
       "id": "h1-l08-s08",
@@ -1525,6 +1882,19 @@
       "de": "Ich habe einen älteren Bruder."
     },
     {
+      "id": "h1-l10-s15",
+      "zh": "我有一个妹妹。",
+      "words": [
+        "我|wo3",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "妹妹|mei4 mei5"
+      ],
+      "spoken": "wo2/you3/yi2/ge5/mei4 mei5 .",
+      "de": "Ich habe eine jüngere Schwester."
+    },
+    {
       "id": "h1-l10-s04",
       "zh": "我没有姐姐。",
       "words": [
@@ -1577,6 +1947,23 @@
       "de": "Hast du einen jüngeren Bruder?"
     },
     {
+      "id": "h1-l10-s10",
+      "zh": "我有一个哥哥和一个妹妹。",
+      "words": [
+        "我|wo3",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "哥哥|ge1 ge5",
+        "和|he2",
+        "一|yi1",
+        "个|ge4",
+        "妹妹|mei4 mei5"
+      ],
+      "spoken": "wo2/you3/yi2/ge5/ge1 ge5/he2/yi2/ge5/mei4 mei5 .",
+      "de": "Ich habe einen älteren Bruder und eine jüngere Schwester."
+    },
+    {
       "id": "h1-l10-s08",
       "zh": "我有哥哥，没有弟弟。",
       "words": [
@@ -1607,23 +1994,6 @@
       ],
       "spoken": "wo3/jia1/you3/si4/kou3/ren2 : ba4 ba5 , ma1 ma5 , di4 di5/he2/wo3 .",
       "de": "Wir sind zu viert: Vater, Mutter, mein jüngerer Bruder und ich."
-    },
-    {
-      "id": "h1-l10-s10",
-      "zh": "我有一个哥哥和一个妹妹。",
-      "words": [
-        "我|wo3",
-        "有|you3",
-        "一|yi1",
-        "个|ge4",
-        "哥哥|ge1 ge5",
-        "和|he2",
-        "一|yi1",
-        "个|ge4",
-        "妹妹|mei4 mei5"
-      ],
-      "spoken": "wo2/you3/yi2/ge5/ge1 ge5/he2/yi2/ge5/mei4 mei5 .",
-      "de": "Ich habe einen älteren Bruder und eine jüngere Schwester."
     },
     {
       "id": "h1-l10-s11",
@@ -1988,6 +2358,24 @@
       "de": "Wie viele chinesische Freunde hast du?"
     },
     {
+      "id": "h1-l12-s11",
+      "zh": "王老师是我的第一个中国老师。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "第|di4",
+        "一|yi1",
+        "个|ge4",
+        "中国|zhong1 guo2",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "wang2/lao3 shi1/shi4/wo3/de5/di4/yi1/ge5/zhong1 guo2/lao3 shi1 .",
+      "de": "Herr Wang ist mein erster chinesischer Lehrer."
+    },
+    {
       "id": "h1-l12-s09",
       "zh": "这个中学有一千二百个学生。",
       "words": [
@@ -2016,24 +2404,6 @@
       ],
       "spoken": "wo3 men5/da4 xue2/you3/duo1 shao5/da4 xue2 sheng1 ?",
       "de": "Wie viele Studierende hat unsere Uni?"
-    },
-    {
-      "id": "h1-l12-s11",
-      "zh": "王老师是我的第一个中国老师。",
-      "words": [
-        "王|wang2",
-        "老师|lao3 shi1",
-        "是|shi4",
-        "我|wo3",
-        "的|de5",
-        "第|di4",
-        "一|yi1",
-        "个|ge4",
-        "中国|zhong1 guo2",
-        "老师|lao3 shi1"
-      ],
-      "spoken": "wang2/lao3 shi1/shi4/wo3/de5/di4/yi1/ge5/zhong1 guo2/lao3 shi1 .",
-      "de": "Herr Wang ist mein erster chinesischer Lehrer."
     },
     {
       "id": "h1-l12-s12",
@@ -2170,6 +2540,32 @@
       "de": "Wo ist Lena?"
     },
     {
+      "id": "h1-l14-s16",
+      "zh": "我去你那儿，你等我。",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "你|ni3",
+        "那儿|na4 r5",
+        "你|ni3",
+        "等|deng3",
+        "我|wo3"
+      ],
+      "spoken": "wo3/qu4/ni3/na4 r5 , ni2/deng2/wo3 .",
+      "de": "Ich komme zu dir, warte auf mich.",
+      "note": "等 (děng) heißt „warten“. Auf wen man wartet, steht direkt dahinter: 等我 auf mich warten."
+    },
+    {
+      "id": "h1-l14-s15",
+      "zh": "欣怡呢？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "呢|ne5"
+      ],
+      "spoken": "xin1 yi2/ne5 ?",
+      "de": "Wo ist Xinyi?"
+    },
+    {
       "id": "h1-l14-s09",
       "zh": "我妈妈在家。",
       "words": [
@@ -2248,14 +2644,26 @@
       "de": "Ich gehe dorthin, und du?"
     },
     {
-      "id": "h1-l14-s15",
-      "zh": "欣怡呢？",
+      "id": "h1-l14-s17",
+      "zh": "我们等你。",
       "words": [
-        "欣怡|xin1 yi2",
-        "呢|ne5"
+        "我们|wo3 men5",
+        "等|deng3",
+        "你|ni3"
       ],
-      "spoken": "xin1 yi2/ne5 ?",
-      "de": "Wo ist Xinyi?"
+      "spoken": "wo3 men5/deng2/ni3 .",
+      "de": "Wir warten auf dich."
+    },
+    {
+      "id": "h1-l14-s18",
+      "zh": "你等谁？",
+      "words": [
+        "你|ni3",
+        "等|deng3",
+        "谁|shei2"
+      ],
+      "spoken": "ni2/deng3/shei2 ?",
+      "de": "Auf wen wartest du?"
     },
     {
       "id": "h1-l15-s01",
@@ -2582,6 +2990,19 @@
       "de": "Wie heißt der Laden dort?"
     },
     {
+      "id": "h1-l16-s16",
+      "zh": "请问，洗手间在哪儿？",
+      "words": [
+        "请问|qing3 wen4",
+        "洗手间|xi3 shou3 jian1",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "qing3 wen4 , xi2 shou3 jian1/zai4/na3 r5 ?",
+      "de": "Entschuldigung, wo ist die Toilette?",
+      "note": "洗手间 (xǐshǒujiān, wörtlich „Raum zum Händewaschen“) ist das übliche höfliche Wort für Toilette."
+    },
+    {
       "id": "h1-l16-s08",
       "zh": "请问，医院在哪里？",
       "words": [
@@ -2688,6 +3109,17 @@
       ],
       "spoken": "zhe4 bian1/de5/shang1 dian4/hen2/hao3 .",
       "de": "Die Läden hier sind gut."
+    },
+    {
+      "id": "h1-l16-s17",
+      "zh": "洗手间在那边。",
+      "words": [
+        "洗手间|xi3 shou3 jian1",
+        "在|zai4",
+        "那边|na4 bian1"
+      ],
+      "spoken": "xi2 shou3 jian1/zai4/na4 bian1 .",
+      "de": "Die Toilette ist dort drüben."
     },
     {
       "id": "h1-l17-s01",
@@ -4085,6 +4517,20 @@
       "de": "Das Essen in diesem Restaurant ist lecker und außerdem nicht teuer."
     },
     {
+      "id": "h1-l23-s22",
+      "zh": "这个菜真好吃啊！",
+      "words": [
+        "这个|zhe4 ge5",
+        "菜|cai4",
+        "真|zhen1",
+        "好吃|hao3 chi1",
+        "啊|a5"
+      ],
+      "spoken": "zhe4 ge5/cai4/zhen1/hao3 chi1/a5 !",
+      "de": "Dieses Gericht ist wirklich lecker!",
+      "note": "啊 (a, neutraler Ton) am Satzende macht einen Ausruf lebhafter und freundlicher."
+    },
+    {
       "id": "h1-l23-s11",
       "zh": "中国菜真好吃！",
       "words": [
@@ -4220,6 +4666,21 @@
       ],
       "spoken": "bu2 ke4 qi5 , qing3/he1/cha2 .",
       "de": "Gern geschehen, trinken Sie doch einen Tee."
+    },
+    {
+      "id": "h1-l23-s23",
+      "zh": "是啊，太好吃了！",
+      "words": [
+        "是|shi4",
+        "啊|a5",
+        "太|tai4",
+        "好吃|hao3 chi1",
+        "了|le5"
+      ],
+      "spoken": "shi4/a5 , tai4/hao3 chi1/le5 !",
+      "de": "Ja, total lecker!",
+      "lit": "Ist so, zu lecker!",
+      "note": "是啊！ heißt „Ja, stimmt!“ und klingt freundlicher als 是 allein."
     },
     {
       "id": "h1-l25-s01",
@@ -5284,6 +5745,21 @@
       "de": "Ich komme um halb acht in der Firma an."
     },
     {
+      "id": "h1-l28-s31",
+      "zh": "我每天八点上班。",
+      "words": [
+        "我|wo3",
+        "每|mei3",
+        "天|tian1",
+        "八|ba1",
+        "点|dian3",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "wo2/mei3/tian1/ba1/dian3/shang4 ban1 .",
+      "de": "Ich gehe jeden Tag um acht zur Arbeit.",
+      "note": "每 (měi) heißt „jeder, jede, jedes“: 每天 jeden Tag."
+    },
+    {
       "id": "h1-l28-s14",
       "zh": "我弟弟七点上学。",
       "words": [
@@ -5500,6 +5976,20 @@
       ],
       "spoken": "zhong1 xue2 sheng1/hen3/mang2 .",
       "de": "Die Schüler an weiterführenden Schulen haben viel zu tun."
+    },
+    {
+      "id": "h1-l28-s32",
+      "zh": "我每天七点起床。",
+      "words": [
+        "我|wo3",
+        "每|mei3",
+        "天|tian1",
+        "七|qi1",
+        "点|dian3",
+        "起床|qi3 chuang2"
+      ],
+      "spoken": "wo2/mei3/tian1/qi1/dian2/qi3 chuang2 .",
+      "de": "Ich stehe jeden Tag um sieben auf."
     },
     {
       "id": "h1-l30-s01",
@@ -6689,6 +7179,22 @@
       "de": "Du liest vor, ich höre zu."
     },
     {
+      "id": "h1-l34-s20",
+      "zh": "我喜欢唱歌，也喜欢看书。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "唱|chang4",
+        "歌|ge1",
+        "也|ye3",
+        "喜欢|xi3 huan5",
+        "看|kan4",
+        "书|shu1"
+      ],
+      "spoken": "wo2/xi3 huan5/chang4/ge1 , ye2/xi3 huan5/kan4/shu1 .",
+      "de": "Ich singe gern und lese auch gern."
+    },
+    {
       "id": "h1-l34-s14",
       "zh": "这个电影很好看。",
       "words": [
@@ -6765,22 +7271,6 @@
       ],
       "spoken": "wo2/zao3 shang5/ting1/zhong1 wen2/ge1 .",
       "de": "Morgens höre ich chinesische Lieder."
-    },
-    {
-      "id": "h1-l34-s20",
-      "zh": "我喜欢唱歌，也喜欢看书。",
-      "words": [
-        "我|wo3",
-        "喜欢|xi3 huan5",
-        "唱|chang4",
-        "歌|ge1",
-        "也|ye3",
-        "喜欢|xi3 huan5",
-        "看|kan4",
-        "书|shu1"
-      ],
-      "spoken": "wo2/xi3 huan5/chang4/ge1 , ye2/xi3 huan5/kan4/shu1 .",
-      "de": "Ich singe gern und lese auch gern."
     },
     {
       "id": "h1-l34-s21",
@@ -6981,6 +7471,50 @@
       "de": "Was sagst du?"
     },
     {
+      "id": "h1-l35-s25",
+      "zh": "你会说德语吗？",
+      "words": [
+        "你|ni3",
+        "会|hui4",
+        "说|shuo1",
+        "德语|de2 yu3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hui4/shuo1/de2 yu3/ma5 ?",
+      "de": "Sprichst du Deutsch?",
+      "lit": "Kannst du Deutsch sprechen?",
+      "note": "德语 (Déyǔ) ist die deutsche Sprache: 德 aus 德国 und 语 „Sprache“. Genauso heißt Englisch 英语 (Yīngyǔ)."
+    },
+    {
+      "id": "h1-l35-s26",
+      "zh": "我会说一点儿德语。",
+      "words": [
+        "我|wo3",
+        "会|hui4",
+        "说|shuo1",
+        "一点儿|yi4 dian3 r5",
+        "德语|de2 yu3"
+      ],
+      "spoken": "wo3/hui4/shuo1/yi4 dian3 r5/de2 yu3 .",
+      "de": "Ich spreche ein bisschen Deutsch."
+    },
+    {
+      "id": "h1-l35-s19",
+      "zh": "我明天问王老师这个问题。",
+      "words": [
+        "我|wo3",
+        "明天|ming2 tian1",
+        "问|wen4",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "这个|zhe4 ge5",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "wo3/ming2 tian1/wen4/wang2/lao3 shi1/zhe4 ge5/wen4 ti2 .",
+      "de": "Ich frage morgen Herrn Wang danach.",
+      "lit": "Ich frage morgen Herrn Wang diese Frage."
+    },
+    {
       "id": "h1-l35-s13",
       "zh": "我爸爸妈妈不会说汉语。",
       "words": [
@@ -7062,22 +7596,6 @@
       "de": "Hast du eine Frage?"
     },
     {
-      "id": "h1-l35-s19",
-      "zh": "我明天问王老师这个问题。",
-      "words": [
-        "我|wo3",
-        "明天|ming2 tian1",
-        "问|wen4",
-        "王|wang2",
-        "老师|lao3 shi1",
-        "这个|zhe4 ge5",
-        "问题|wen4 ti2"
-      ],
-      "spoken": "wo3/ming2 tian1/wen4/wang2/lao3 shi1/zhe4 ge5/wen4 ti2 .",
-      "de": "Ich frage morgen Herrn Wang danach.",
-      "lit": "Ich frage morgen Herrn Wang diese Frage."
-    },
-    {
       "id": "h1-l35-s20",
       "zh": "这个字你会读吗？",
       "words": [
@@ -7143,6 +7661,278 @@
       ],
       "spoken": "you3 xie1/han4 zi4/wo3/bu2/ren4 shi5 .",
       "de": "Manche Schriftzeichen kenne ich nicht."
+    },
+    {
+      "id": "h1-l35-s27",
+      "zh": "我们也可以说英语。",
+      "words": [
+        "我们|wo3 men5",
+        "也|ye3",
+        "可以|ke3 yi3",
+        "说|shuo1",
+        "英语|ying1 yu3"
+      ],
+      "spoken": "wo3 men5/ye2/ke2 yi3/shuo1/ying1 yu3 .",
+      "de": "Wir können auch Englisch sprechen."
+    },
+    {
+      "id": "h1-l35-s28",
+      "zh": "你的德语很好！",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "德语|de2 yu3",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "ni3/de5/de2 yu3/hen2/hao3 !",
+      "de": "Dein Deutsch ist gut!"
+    },
+    {
+      "id": "h1-l35a-s01",
+      "zh": "请打开书。",
+      "words": [
+        "请|qing3",
+        "打开|da3 kai1",
+        "书|shu1"
+      ],
+      "spoken": "qing2/da3 kai1/shu1 .",
+      "de": "Schlagt bitte die Bücher auf.",
+      "lit": "Bitte öffnet Buch.",
+      "note": "打开 (dǎkāi) heißt „öffnen, aufmachen“."
+    },
+    {
+      "id": "h1-l35a-s02",
+      "zh": "请看第五页。",
+      "words": [
+        "请|qing3",
+        "看|kan4",
+        "第|di4",
+        "五|wu3",
+        "页|ye4"
+      ],
+      "spoken": "qing3/kan4/di4/wu3/ye4 .",
+      "de": "Schaut bitte auf Seite fünf.",
+      "lit": "Bitte seht fünfte Seite.",
+      "note": "页 (yè) ist die Seite."
+    },
+    {
+      "id": "h1-l35a-s03",
+      "zh": "第几页？",
+      "words": [
+        "第|di4",
+        "几|ji3",
+        "页|ye4"
+      ],
+      "spoken": "di4/ji3/ye4 ?",
+      "de": "Welche Seite?",
+      "lit": "Die wievielte Seite?"
+    },
+    {
+      "id": "h1-l35a-s04",
+      "zh": "你们懂不懂？",
+      "words": [
+        "你们|ni3 men5",
+        "懂|dong3",
+        "不|bu4",
+        "懂|dong3"
+      ],
+      "spoken": "ni3 men5/dong3/bu5/dong3 ?",
+      "de": "Versteht ihr das?",
+      "lit": "Ihr versteht, versteht nicht?"
+    },
+    {
+      "id": "h1-l35a-s05",
+      "zh": "王老师，我不懂。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "我|wo3",
+        "不|bu4",
+        "懂|dong3"
+      ],
+      "spoken": "wang2/lao3 shi1 , wo3/bu4/dong3 .",
+      "de": "Herr Wang, ich verstehe das nicht."
+    },
+    {
+      "id": "h1-l35a-s06",
+      "zh": "这个字是什么意思？",
+      "words": [
+        "这个|zhe4 ge5",
+        "字|zi4",
+        "是|shi4",
+        "什么|shen2 me5",
+        "意思|yi4 si5"
+      ],
+      "spoken": "zhe4 ge5/zi4/shi4/shen2 me5/yi4 si5 ?",
+      "de": "Was bedeutet dieses Zeichen?",
+      "lit": "Dieses Zeichen ist was Bedeutung?"
+    },
+    {
+      "id": "h1-l35a-s07",
+      "zh": "请说慢一点儿。",
+      "words": [
+        "请|qing3",
+        "说|shuo1",
+        "慢|man4",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "qing3/shuo1/man4/yi4 dian3 r5 .",
+      "de": "Sprechen Sie bitte etwas langsamer.",
+      "lit": "Bitte sprechen langsam ein bisschen.",
+      "note": "Feste Wendung: 慢一点儿 heißt „etwas langsamer“."
+    },
+    {
+      "id": "h1-l35a-s08",
+      "zh": "你懂我的意思吗？",
+      "words": [
+        "你|ni3",
+        "懂|dong3",
+        "我|wo3",
+        "的|de5",
+        "意思|yi4 si5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/dong2/wo3/de5/yi4 si5/ma5 ?",
+      "de": "Verstehst du, was ich meine?",
+      "lit": "Verstehst du meine Bedeutung?"
+    },
+    {
+      "id": "h1-l35a-s09",
+      "zh": "我可以问一个问题吗？",
+      "words": [
+        "我|wo3",
+        "可以|ke3 yi3",
+        "问|wen4",
+        "一|yi1",
+        "个|ge4",
+        "问题|wen4 ti2",
+        "吗|ma5"
+      ],
+      "spoken": "wo2/ke2 yi3/wen4/yi2/ge5/wen4 ti2/ma5 ?",
+      "de": "Darf ich eine Frage stellen?"
+    },
+    {
+      "id": "h1-l35a-s10",
+      "zh": "谁会读这个字？",
+      "words": [
+        "谁|shei2",
+        "会|hui4",
+        "读|du2",
+        "这个|zhe4 ge5",
+        "字|zi4"
+      ],
+      "spoken": "shei2/hui4/du2/zhe4 ge5/zi4 ?",
+      "de": "Wer kann dieses Zeichen lesen?"
+    },
+    {
+      "id": "h1-l35a-s11",
+      "zh": "请打开书，看第十二页。",
+      "words": [
+        "请|qing3",
+        "打开|da3 kai1",
+        "书|shu1",
+        "看|kan4",
+        "第|di4",
+        "十|shi2",
+        "二|er4",
+        "页|ye4"
+      ],
+      "spoken": "qing2/da3 kai1/shu1 , kan4/di4/shi2/er4/ye4 .",
+      "de": "Schlagt bitte die Bücher auf und schaut auf Seite zwölf."
+    },
+    {
+      "id": "h1-l35a-s12",
+      "zh": "我不懂这个问题。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "懂|dong3",
+        "这个|zhe4 ge5",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "wo3/bu4/dong3/zhe4 ge5/wen4 ti2 .",
+      "de": "Ich verstehe die Frage nicht."
+    },
+    {
+      "id": "h1-l35a-s13",
+      "zh": "老师说什么？",
+      "words": [
+        "老师|lao3 shi1",
+        "说|shuo1",
+        "什么|shen2 me5"
+      ],
+      "spoken": "lao3 shi1/shuo1/shen2 me5 ?",
+      "de": "Was sagt der Lehrer?"
+    },
+    {
+      "id": "h1-l35a-s14",
+      "zh": "第五页，不是第四页。",
+      "words": [
+        "第|di4",
+        "五|wu3",
+        "页|ye4",
+        "不|bu4",
+        "是|shi4",
+        "第|di4",
+        "四|si4",
+        "页|ye4"
+      ],
+      "spoken": "di4/wu3/ye4 , bu2/shi4/di4/si4/ye4 .",
+      "de": "Seite fünf, nicht Seite vier."
+    },
+    {
+      "id": "h1-l35a-s15",
+      "zh": "对不起，我不懂你的意思。",
+      "words": [
+        "对不起|dui4 bu5 qi3",
+        "我|wo3",
+        "不|bu4",
+        "懂|dong3",
+        "你|ni3",
+        "的|de5",
+        "意思|yi4 si5"
+      ],
+      "spoken": "dui4 bu5 qi3 , wo3/bu4/dong2/ni3/de5/yi4 si5 .",
+      "de": "Entschuldigung, ich verstehe nicht, was du meinst."
+    },
+    {
+      "id": "h1-l35a-s16",
+      "zh": "我也不懂。",
+      "words": [
+        "我|wo3",
+        "也|ye3",
+        "不|bu4",
+        "懂|dong3"
+      ],
+      "spoken": "wo2/ye3/bu4/dong3 .",
+      "de": "Ich verstehe es auch nicht."
+    },
+    {
+      "id": "h1-l35a-s17",
+      "zh": "这本书有多少页？",
+      "words": [
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "有|you3",
+        "多少|duo1 shao5",
+        "页|ye4"
+      ],
+      "spoken": "zhe4/ben3/shu1/you3/duo1 shao5/ye4 ?",
+      "de": "Wie viele Seiten hat dieses Buch?"
+    },
+    {
+      "id": "h1-l35a-s18",
+      "zh": "你们有问题吗？",
+      "words": [
+        "你们|ni3 men5",
+        "有|you3",
+        "问题|wen4 ti2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/you3/wen4 ti2/ma5 ?",
+      "de": "Habt ihr Fragen?"
     },
     {
       "id": "h1-l36-s01",
@@ -8659,6 +9449,30 @@
       "lit": "Peking ist sehr lustig."
     },
     {
+      "id": "h1-l41-s30",
+      "zh": "我们一起去吧！",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi3/qu4/ba5 !",
+      "de": "Lass uns zusammen hingehen!",
+      "note": "一起 (yìqǐ) heißt „zusammen“ und steht vor dem Verb."
+    },
+    {
+      "id": "h1-l41-s31",
+      "zh": "走吧！",
+      "words": [
+        "走|zou3",
+        "吧|ba5"
+      ],
+      "spoken": "zou3/ba5 !",
+      "de": "Los, gehen wir!",
+      "note": "走 (zǒu) heißt „gehen“ und auch „losgehen, aufbrechen“."
+    },
+    {
       "id": "h1-l41-s13",
       "zh": "我们去外边玩吧！",
       "words": [
@@ -8886,6 +9700,34 @@
       "de": "Bitte nicht telefonieren, wir essen gerade."
     },
     {
+      "id": "h1-l41-s32",
+      "zh": "太晚了，我走了。",
+      "words": [
+        "太|tai4",
+        "晚|wan3",
+        "了|le5",
+        "我|wo3",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "tai4/wan3/le5 , wo2/zou3/le5 .",
+      "de": "Es ist spät, ich gehe jetzt.",
+      "lit": "Zu spät, ich gehe."
+    },
+    {
+      "id": "h1-l41-s33",
+      "zh": "我们一起吃饭吧！",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "吃|chi1",
+        "饭|fan4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi3/chi1/fan4/ba5 !",
+      "de": "Lass uns zusammen essen!"
+    },
+    {
       "id": "h1-l42-s01",
       "zh": "对，我是学生。",
       "words": [
@@ -9044,19 +9886,6 @@
       "de": "An unserer Schule gibt es viele Lehrerinnen."
     },
     {
-      "id": "h1-l42-s13",
-      "zh": "那个男的是谁？",
-      "words": [
-        "那个|na4 ge5",
-        "男|nan2",
-        "的|de5",
-        "是|shi4",
-        "谁|shei2"
-      ],
-      "spoken": "na4 ge5/nan2/de5/shi4/shei2 ?",
-      "de": "Wer ist der Mann dort?"
-    },
-    {
       "id": "h1-l42-s14",
       "zh": "我和我弟弟去看电影。",
       "words": [
@@ -9070,6 +9899,19 @@
       ],
       "spoken": "wo3/he2/wo3/di4 di5/qu4/kan4/dian4 ying3 .",
       "de": "Ich gehe mit meinem kleinen Bruder ins Kino."
+    },
+    {
+      "id": "h1-l42-s13",
+      "zh": "那个男的是谁？",
+      "words": [
+        "那个|na4 ge5",
+        "男|nan2",
+        "的|de5",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "na4 ge5/nan2/de5/shi4/shei2 ?",
+      "de": "Wer ist der Mann dort?"
     },
     {
       "id": "h1-l42-s15",
