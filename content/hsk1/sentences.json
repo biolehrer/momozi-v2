@@ -208,26 +208,24 @@
     },
     {
       "id": "h1-l02-s13",
-      "zh": "谢谢你，浩然！",
+      "zh": "谢谢你，丽娜！",
       "words": [
         "谢谢|xie4 xie5",
         "你|ni3",
-        "浩然|hao4 ran2"
+        "丽娜|li4 na4"
       ],
-      "spoken": "xie4 xie5/ni3 , hao4 ran2 !",
-      "de": "Danke dir, Haoran!",
-      "note": "浩然 (Hàorán) ist ein chinesischer Vorname."
+      "spoken": "xie4 xie5/ni3 , li4 na4 !",
+      "de": "Danke dir, Lena!"
     },
     {
       "id": "h1-l02-s14",
-      "zh": "保罗，对不起！",
+      "zh": "丽娜，对不起！",
       "words": [
-        "保罗|bao3 luo2",
+        "丽娜|li4 na4",
         "对不起|dui4 bu5 qi3"
       ],
-      "spoken": "bao3 luo2 , dui4 bu5 qi3 !",
-      "de": "Entschuldigung, Paul!",
-      "note": "保罗 (Bǎoluó) ist die chinesische Form von Paul."
+      "spoken": "li4 na4 , dui4 bu5 qi3 !",
+      "de": "Entschuldigung, Lena!"
     },
     {
       "id": "h1-l02-s08",
@@ -281,13 +279,14 @@
     },
     {
       "id": "h1-l02-s15",
-      "zh": "不客气，保罗！",
+      "zh": "没关系，我没事。",
       "words": [
-        "不客气|bu2 ke4 qi5",
-        "保罗|bao3 luo2"
+        "没关系|mei2 guan1 xi5",
+        "我|wo3",
+        "没事|mei2 shi4"
       ],
-      "spoken": "bu2 ke4 qi5 , bao3 luo2 !",
-      "de": "Gern geschehen, Paul!"
+      "spoken": "mei2 guan1 xi5 , wo3/mei2 shi4 .",
+      "de": "Macht nichts, mir fehlt nichts."
     },
     {
       "id": "h1-l03-s01",
@@ -327,15 +326,15 @@
     },
     {
       "id": "h1-l03-s04",
-      "zh": "她是老师吗？",
+      "zh": "她是学生吗？",
       "words": [
         "她|ta1",
         "是|shi4",
-        "老师|lao3 shi1",
+        "学生|xue2 sheng1",
         "吗|ma5"
       ],
-      "spoken": "ta1/shi4/lao3 shi1/ma5 ?",
-      "de": "Ist sie Lehrerin?"
+      "spoken": "ta1/shi4/xue2 sheng1/ma5 ?",
+      "de": "Ist sie Studentin?"
     },
     {
       "id": "h1-l03-s05",
@@ -347,7 +346,7 @@
         "人|ren2"
       ],
       "spoken": "wo3/shi4/de2 guo2/ren2 .",
-      "de": "Ich bin Deutscher."
+      "de": "Ich bin Deutsche."
     },
     {
       "id": "h1-l03-s06",
@@ -364,15 +363,17 @@
     },
     {
       "id": "h1-l03-s07",
-      "zh": "欣怡是中国人。",
+      "zh": "我是学生，他是老师。",
       "words": [
-        "欣怡|xin1 yi2",
+        "我|wo3",
         "是|shi4",
-        "中国|zhong1 guo2",
-        "人|ren2"
+        "学生|xue2 sheng1",
+        "他|ta1",
+        "是|shi4",
+        "老师|lao3 shi1"
       ],
-      "spoken": "xin1 yi2/shi4/zhong1 guo2/ren2 .",
-      "de": "Xinyi ist Chinesin."
+      "spoken": "wo3/shi4/xue2 sheng1 , ta1/shi4/lao3 shi1 .",
+      "de": "Ich bin Studentin, er ist Lehrer."
     },
     {
       "id": "h1-l03-s08",
@@ -409,7 +410,7 @@
         "吗|ma5"
       ],
       "spoken": "nin2/shi4/lao3 shi1/ma5 ?",
-      "de": "Sind Sie Lehrerin?"
+      "de": "Sind Sie der Lehrer?"
     },
     {
       "id": "h1-l03-s11",
@@ -425,16 +426,16 @@
     },
     {
       "id": "h1-l03-s12",
-      "zh": "保罗是德国人吗？",
+      "zh": "你是德国人吗？",
       "words": [
-        "保罗|bao3 luo2",
+        "你|ni3",
         "是|shi4",
         "德国|de2 guo2",
         "人|ren2",
         "吗|ma5"
       ],
-      "spoken": "bao3 luo2/shi4/de2 guo2/ren2/ma5 ?",
-      "de": "Ist Paul Deutscher?"
+      "spoken": "ni3/shi4/de2 guo2/ren2/ma5 ?",
+      "de": "Bist du Deutsche?"
     },
     {
       "id": "h1-l03-s13",
@@ -458,7 +459,7 @@
         "老师|lao3 shi1"
       ],
       "spoken": "wo3/bu2/shi4/lao3 shi1 .",
-      "de": "Ich bin kein Lehrer."
+      "de": "Ich bin keine Lehrerin."
     },
     {
       "id": "h1-l04-s02",
@@ -551,7 +552,7 @@
         "人|ren2"
       ],
       "spoken": "wo3/bu2/shi4/zhong1 guo2/ren2 , wo3/shi4/de2 guo2/ren2 .",
-      "de": "Ich bin kein Chinese, ich bin Deutscher."
+      "de": "Ich bin keine Chinesin, ich bin Deutsche."
     },
     {
       "id": "h1-l04-s09",
@@ -638,33 +639,34 @@
     },
     {
       "id": "h1-l04-s15",
-      "zh": "丽娜是德国人，保罗也是德国人。",
+      "zh": "丽娜不是老师，她也是学生。",
       "words": [
         "丽娜|li4 na4",
+        "不|bu4",
         "是|shi4",
-        "德国|de2 guo2",
-        "人|ren2",
-        "保罗|bao3 luo2",
+        "老师|lao3 shi1",
+        "她|ta1",
         "也|ye3",
         "是|shi4",
-        "德国|de2 guo2",
-        "人|ren2"
+        "学生|xue2 sheng1"
       ],
-      "spoken": "li4 na4/shi4/de2 guo2/ren2 , bao3 luo2/ye3/shi4/de2 guo2/ren2 .",
-      "de": "Lena ist Deutsche, Paul ist auch Deutscher."
+      "spoken": "li4 na4/bu2/shi4/lao3 shi1 , ta1/ye3/shi4/xue2 sheng1 .",
+      "de": "Lena ist keine Lehrerin, sie ist auch Studentin."
     },
     {
       "id": "h1-l04-s16",
-      "zh": "浩然不是德国人。",
+      "zh": "他们不都是德国人。",
       "words": [
-        "浩然|hao4 ran2",
+        "他们|ta1 men5",
         "不|bu4",
+        "都|dou1",
         "是|shi4",
         "德国|de2 guo2",
         "人|ren2"
       ],
-      "spoken": "hao4 ran2/bu2/shi4/de2 guo2/ren2 .",
-      "de": "Haoran ist kein Deutscher."
+      "spoken": "ta1 men5/bu4/dou1/shi4/de2 guo2/ren2 .",
+      "de": "Nicht alle von ihnen sind Deutsche.",
+      "lit": "Sie nicht alle sind Deutsche."
     },
     {
       "id": "h1-l05-s01",
@@ -681,15 +683,16 @@
     },
     {
       "id": "h1-l05-s02",
-      "zh": "我叫陈欣怡。",
+      "zh": "我叫舒丽娜。",
       "words": [
         "我|wo3",
         "叫|jiao4",
-        "陈|chen2",
-        "欣怡|xin1 yi2"
+        "舒|shu1",
+        "丽娜|li4 na4"
       ],
-      "spoken": "wo3/jiao4/chen2/xin1 yi2 .",
-      "de": "Ich heiße Chen Xinyi."
+      "spoken": "wo3/jiao4/shu1/li4 na4 .",
+      "de": "Ich heiße Lena Schulz.",
+      "note": "舒丽娜 (Shū Lìnà) ist Lenas chinesischer Name. 舒 klingt wie der Anfang von Schulz und steht als Familienname vorn."
     },
     {
       "id": "h1-l05-s03",
@@ -715,15 +718,15 @@
     },
     {
       "id": "h1-l05-s05",
-      "zh": "我姓陈。",
+      "zh": "我姓刘。",
       "words": [
         "我|wo3",
         "姓|xing4",
-        "陈|chen2"
+        "刘|liu2"
       ],
-      "spoken": "wo3/xing4/chen2 .",
-      "de": "Mein Familienname ist Chen.",
-      "lit": "Ich heiße-mit-Familiennamen Chen."
+      "spoken": "wo3/xing4/liu2 .",
+      "de": "Mein Familienname ist Liu.",
+      "lit": "Ich heiße-mit-Familiennamen Liu."
     },
     {
       "id": "h1-l05-s06",
@@ -762,7 +765,8 @@
         "浩然|hao4 ran2"
       ],
       "spoken": "wo3/de5/ming2 zi5/jiao4/liu2/hao4 ran2 .",
-      "de": "Mein Name ist Liu Haoran."
+      "de": "Mein Name ist Liu Haoran.",
+      "note": "浩然 (Hàorán) ist ein chinesischer Vorname, 刘 (Liú) der Familienname."
     },
     {
       "id": "h1-l05-s16",
@@ -855,36 +859,44 @@
         "人|ren2"
       ],
       "spoken": "wo3 men5/de5/lao3 shi1/shi4/zhong1 guo2/ren2 .",
-      "de": "Unsere Lehrerin ist Chinesin."
+      "de": "Unser Lehrer ist Chinese."
     },
     {
       "id": "h1-l05-s15",
-      "zh": "我是德国人，你呢？",
+      "zh": "他是谁？",
       "words": [
-        "我|wo3",
+        "他|ta1",
         "是|shi4",
-        "德国|de2 guo2",
-        "人|ren2",
-        "你|ni3",
-        "呢|ne5"
+        "谁|shei2"
       ],
-      "spoken": "wo3/shi4/de2 guo2/ren2 , ni3/ne5 ?",
-      "de": "Ich bin Deutsche, und du?"
+      "spoken": "ta1/shi4/shei2 ?",
+      "de": "Wer ist er?"
     },
     {
       "id": "h1-l05-s17",
-      "zh": "她叫陈欣怡，是中国人。",
+      "zh": "欣怡姓什么？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "姓|xing4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "xin1 yi2/xing4/shen2 me5 ?",
+      "de": "Wie ist Xinyis Familienname?",
+      "lit": "Xinyi heißt-mit-Familiennamen was?"
+    },
+    {
+      "id": "h1-l05-s18",
+      "zh": "她姓陈，叫陈欣怡。",
       "words": [
         "她|ta1",
+        "姓|xing4",
+        "陈|chen2",
         "叫|jiao4",
         "陈|chen2",
-        "欣怡|xin1 yi2",
-        "是|shi4",
-        "中国|zhong1 guo2",
-        "人|ren2"
+        "欣怡|xin1 yi2"
       ],
-      "spoken": "ta1/jiao4/chen2/xin1 yi2 , shi4/zhong1 guo2/ren2 .",
-      "de": "Sie heißt Chen Xinyi und ist Chinesin."
+      "spoken": "ta1/xing4/chen2 , jiao4/chen2/xin1 yi2 .",
+      "de": "Ihr Familienname ist Chen, sie heißt Chen Xinyi."
     },
     {
       "id": "h1-l06-s01",
@@ -941,15 +953,16 @@
     },
     {
       "id": "h1-l06-s05",
-      "zh": "王先生，您好！",
+      "zh": "韦先生，您好！",
       "words": [
-        "王|wang2",
+        "韦|wei2",
         "先生|xian1 sheng5",
         "您|nin2",
         "好|hao3"
       ],
-      "spoken": "wang2/xian1 sheng5 , nin2/hao3 !",
-      "de": "Guten Tag, Herr Wang!"
+      "spoken": "wei2/xian1 sheng5 , nin2/hao3 !",
+      "de": "Guten Tag, Herr Weber!",
+      "note": "韦 (Wéi) ist der chinesische Familienname von Paul Weber, sein ganzer chinesischer Name ist 韦保罗."
     },
     {
       "id": "h1-l06-s06",
@@ -987,33 +1000,30 @@
     },
     {
       "id": "h1-l06-s17",
-      "zh": "我叫舒丽娜，认识你很高兴！",
+      "zh": "我叫陈欣怡，认识您很高兴！",
       "words": [
         "我|wo3",
         "叫|jiao4",
-        "舒|shu1",
-        "丽娜|li4 na4",
+        "陈|chen2",
+        "欣怡|xin1 yi2",
         "认识|ren4 shi5",
-        "你|ni3",
+        "您|nin2",
         "很|hen3",
         "高兴|gao1 xing4"
       ],
-      "spoken": "wo3/jiao4/shu1/li4 na4 , ren4 shi5/ni2/hen3/gao1 xing4 !",
-      "de": "Ich heiße Lena Schulz. Freut mich, dich kennenzulernen!",
-      "note": "舒丽娜 (Shū Lìnà) ist Lenas chinesischer Name. 舒 klingt wie der Anfang von Schulz und steht als Familienname vorn."
+      "spoken": "wo3/jiao4/chen2/xin1 yi2 , ren4 shi5/nin2/hen3/gao1 xing4 !",
+      "de": "Ich heiße Chen Xinyi. Freut mich, Sie kennenzulernen!"
     },
     {
       "id": "h1-l06-s18",
-      "zh": "韦先生，您好！",
+      "zh": "我姓李。",
       "words": [
-        "韦|wei2",
-        "先生|xian1 sheng5",
-        "您|nin2",
-        "好|hao3"
+        "我|wo3",
+        "姓|xing4",
+        "李|li3"
       ],
-      "spoken": "wei2/xian1 sheng5 , nin2/hao3 !",
-      "de": "Guten Tag, Herr Weber!",
-      "note": "韦 (Wéi) ist der chinesische Familienname von Paul Weber, sein ganzer chinesischer Name ist 韦保罗."
+      "spoken": "wo3/xing4/li3 .",
+      "de": "Mein Familienname ist Li."
     },
     {
       "id": "h1-l06-s09",
@@ -1029,15 +1039,17 @@
     },
     {
       "id": "h1-l06-s10",
-      "zh": "认识您很高兴。",
+      "zh": "李女士，认识您很高兴。",
       "words": [
+        "李|li3",
+        "女士|nv3 shi4",
         "认识|ren4 shi5",
         "您|nin2",
         "很|hen3",
         "高兴|gao1 xing4"
       ],
-      "spoken": "ren4 shi5/nin2/hen3/gao1 xing4 .",
-      "de": "Freut mich, Sie kennenzulernen."
+      "spoken": "li2/nv3 shi4 , ren4 shi5/nin2/hen3/gao1 xing4 .",
+      "de": "Frau Li, freut mich, Sie kennenzulernen."
     },
     {
       "id": "h1-l06-s11",
@@ -1053,15 +1065,16 @@
     },
     {
       "id": "h1-l06-s12",
-      "zh": "你认识他吗？",
+      "zh": "你认识保罗吗？",
       "words": [
         "你|ni3",
         "认识|ren4 shi5",
-        "他|ta1",
+        "保罗|bao3 luo2",
         "吗|ma5"
       ],
-      "spoken": "ni3/ren4 shi5/ta1/ma5 ?",
-      "de": "Kennst du ihn?"
+      "spoken": "ni3/ren4 shi5/bao3 luo2/ma5 ?",
+      "de": "Kennst du Paul?",
+      "note": "保罗 (Bǎoluó) ist die chinesische Form von Paul."
     },
     {
       "id": "h1-l06-s13",
@@ -1077,28 +1090,30 @@
     },
     {
       "id": "h1-l06-s14",
-      "zh": "他们都是我的同学。",
+      "zh": "他们都是我的朋友。",
       "words": [
         "他们|ta1 men5",
         "都|dou1",
         "是|shi4",
         "我|wo3",
         "的|de5",
-        "同学|tong2 xue2"
+        "朋友|peng2 you5"
       ],
-      "spoken": "ta1 men5/dou1/shi4/wo3/de5/tong2 xue2 .",
-      "de": "Sie sind alle Mitstudenten von mir."
+      "spoken": "ta1 men5/dou1/shi4/wo3/de5/peng2 you5 .",
+      "de": "Sie sind alle Freunde von mir."
     },
     {
       "id": "h1-l06-s15",
-      "zh": "老师很高兴。",
+      "zh": "你认识李女士吗？",
       "words": [
-        "老师|lao3 shi1",
-        "很|hen3",
-        "高兴|gao1 xing4"
+        "你|ni3",
+        "认识|ren4 shi5",
+        "李|li3",
+        "女士|nv3 shi4",
+        "吗|ma5"
       ],
-      "spoken": "lao3 shi1/hen3/gao1 xing4 .",
-      "de": "Die Lehrerin freut sich."
+      "spoken": "ni3/ren4 shi5/li2/nv3 shi4/ma5 ?",
+      "de": "Kennst du Frau Li?"
     },
     {
       "id": "h1-l06-s16",
