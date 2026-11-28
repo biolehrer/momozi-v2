@@ -9,6 +9,7 @@
           "id": "h1-l01",
           "title": "Hallo!",
           "goal": "Du kannst Menschen begrüßen und dich verabschieden.",
+          "scene": "Lenas erster Tag an der Uni in Peking: Sie begrüßt den Lehrer und die anderen im Kurs. Danach trifft sie ihre Tandempartnerin Xinyi.",
           "kind": "neu",
           "words": [
             "你好|ni3 hao3",
@@ -77,6 +78,7 @@
           "id": "h1-l02",
           "title": "Danke! Entschuldigung!",
           "goal": "Du kannst dich bedanken, dich entschuldigen und darauf antworten.",
+          "scene": "Im Unterricht: Lena kommt zu spät und stößt an ihrem Platz mit einer Mitstudentin zusammen. Man entschuldigt sich und bedankt sich.",
           "kind": "neu",
           "words": [
             "谢谢|xie4 xie5",
@@ -85,10 +87,6 @@
             "没关系|mei2 guan1 xi5",
             "没事|mei2 shi4",
             "我|wo3"
-          ],
-          "extra": [
-            "浩然|hao4 ran2",
-            "保罗|bao3 luo2"
           ],
           "grammar": [
             "h1-g03"
@@ -148,6 +146,7 @@
           "id": "h1-l03",
           "title": "Ich bin Studentin",
           "goal": "Du kannst sagen, wer du bist und woher du kommst, und Ja-Nein-Fragen stellen.",
+          "scene": "Erste Stunde im Chinesischkurs: Lena lernt die anderen Studierenden und den Lehrer kennen. Wer ist Student, wer kommt woher?",
           "kind": "neu",
           "words": [
             "是|shi4",
@@ -228,6 +227,7 @@
           "id": "h1-l04",
           "title": "Nicht, auch und alle",
           "goal": "Du kannst verneinen und mit „auch“ und „alle“ über mehrere Personen sprechen.",
+          "scene": "In der Pause kommen chinesische Studierende in Lenas Kurs. Sie fragen, wer hier Lehrer ist und wer woher kommt.",
           "kind": "neu",
           "words": [
             "不|bu4",
@@ -308,6 +308,7 @@
           "id": "h1-l05",
           "title": "Wie heißt du?",
           "goal": "Du kannst nach Namen und Herkunft fragen und eine Frage mit „und du?“ zurückgeben.",
+          "scene": "Nach dem Unterricht wartet Haoran, ein Freund von Xinyi, vor dem Gebäude. Xinyi stellt ihm Lena vor.",
           "kind": "neu",
           "words": [
             "叫|jiao4",
@@ -323,7 +324,9 @@
             "姓|xing4",
             "王|wang2",
             "陈|chen2",
-            "刘|liu2"
+            "刘|liu2",
+            "浩然|hao4 ran2",
+            "舒|shu1"
           ],
           "grammar": [
             "h1-g10",
@@ -350,7 +353,8 @@
             "h1-l05-s13",
             "h1-l05-s14",
             "h1-l05-s15",
-            "h1-l05-s17"
+            "h1-l05-s17",
+            "h1-l05-s18"
           ],
           "review": [
             "h1-l04-s04",
@@ -398,6 +402,7 @@
           "id": "h1-l06",
           "title": "Freut mich!",
           "goal": "Du kannst sagen, dass du dich freust, jemanden kennenzulernen, und Menschen höflich anreden.",
+          "scene": "Am Abend gehen Xinyi und Lena mit Haoran essen. Dort lernen sie seinen Freund Paul kennen, einen deutschen Arzt, und Pauls Kollegin Frau Li.",
           "kind": "neu",
           "words": [
             "认识|ren4 shi5",
@@ -411,8 +416,8 @@
           ],
           "extra": [
             "李|li3",
-            "舒|shu1",
-            "韦|wei2"
+            "韦|wei2",
+            "保罗|bao3 luo2"
           ],
           "grammar": [
             "h1-g13",

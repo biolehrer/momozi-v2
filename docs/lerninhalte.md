@@ -44,7 +44,7 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 ```
 
 - Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
-- `scene` (optional): ein bis zwei Sätze, höchstens 200 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie im Lektionsfenster über dem Ziel und am Anfang der Lektion.
+- `scene` (optional): ein bis zwei Sätze, höchstens 200 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie im Lektionsfenster über dem Ziel und am Anfang der Lektion. Figuren und Szenen: `docs/figuren-und-szenen.md`.
 - `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test).
 - `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen oder aus `extra-words.json`. Beide gelten ab dieser Lektion als bekannt.
 - `sentences`: Lernsätze (vorgestellt und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.

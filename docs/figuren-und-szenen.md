@@ -1,0 +1,120 @@
+# Figuren und Szenen im Lernpfad
+
+Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion spielt in einer Alltagsszene. Das gibt den Sätzen Zusammenhang, ohne eine Geschichte zu erzählen, der man folgen muss. Diese Datei hält fest, was über die Figuren feststeht und in welcher Szene jede Lektion spielt, damit neue und geänderte Sätze dazu passen.
+
+## Grundsätze
+
+- Jede Lektion spielt in einer Alltagsszene. Sie steht in `scene` der Lektion (ein bis zwei Sätze, siehe `docs/lerninhalte.md`) und wird in der App gezeigt.
+- Alle Lern- und Übungssätze einer Lektion passen in diese Szene: Jemand in der Szene sagt sie, oder sie handeln von dem, worüber dort gesprochen wird. Kein Springen zwischen Themen innerhalb einer Lektion.
+- Es gibt keine Handlung, der man folgen muss. Jede Lektion ist für sich verständlich. Die Einheiten folgen locker Lenas ersten Wochen in Peking.
+- Wiederholungen und der Abschlusstest mischen Sätze aus mehreren Szenen.
+- Wortschatz und Grammatik in der Reihenfolge des HSK-Lehrplans gehen vor. Die Szenen passen sich daran an, nicht umgekehrt.
+- Was hier über die Figuren steht, gilt in allen Lektionen. Was nicht festgelegt ist, bleibt offen und wird erst festgelegt, wenn eine Lektion es braucht; dann kommt es hier dazu.
+- Kein Maskottchen und keine Spielelemente: Die Figuren sind gewöhnliche Menschen in gewöhnlichen Situationen.
+- Namen aus anderen Lehrwerken werden nicht verwendet.
+
+## Die vier Figuren
+
+| | Lena Schulz | Chen Xinyi | Liu Haoran | Paul Weber |
+| --- | --- | --- | --- | --- |
+| Chinesisch | 舒丽娜 Shū Lìnà | 陈欣怡 Chén Xīnyí | 刘浩然 Liú Hàorán | 韦保罗 Wéi Bǎoluó |
+| Herkunft | Deutsche | aus Peking | Chinese | Deutscher |
+| Alter | 22 | 20 | 25 | 35 |
+| Tätigkeit | lernt an einer Universität in Peking Chinesisch | studiert an derselben Universität | arbeitet in einer Firma | Arzt in einem Krankenhaus in Peking, spricht gut Chinesisch |
+| Wohnen | im Wohnheim auf dem Campus | bei ihren Eltern | in einer Wohnung hinter der Firma | in Peking |
+| Familie | in Deutschland: Vater, Mutter, älterer Bruder (25), jüngere Schwester (16, Schülerin); fünf Personen | Vater, Mutter, jüngerer Bruder (8, Grundschüler); vier Personen | Vater, Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
+| Sonst | | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze | hat einen Hund, fährt Auto |
+
+Weitere Personen:
+
+- 王老师 (Wáng lǎoshī): Lenas Chinesischlehrer, ein Mann.
+- 李女士 (Lǐ nǚshì): Frau Li, Pauls Kollegin im Krankenhaus.
+- Mitstudierende in Lenas Kurs kommen aus verschiedenen Ländern und bleiben ohne Namen.
+
+Sprachliches:
+
+- Die Namen werden immer in Familienname und Vorname zerlegt (`陈` + `欣怡`), beide stehen in `content/extra-words.json`.
+- Die deutschen Übersetzungen nennen Lena und Paul bei ihren deutschen Namen („Lena“, „Paul Weber“, „Herr Weber“), Xinyi und Haoran beim chinesischen („Xinyi“, „Chen Xinyi“).
+- Lena ist eine Frau: Sätze, die sie sagt, heißen auf Deutsch „Ich bin Studentin“, „Ich bin Deutsche“.
+- Beim ersten Treffen reden Lena und Xinyi Paul und Frau Li mit 您 an. Paul duzt die Jüngeren.
+
+## Szenen der Lektionen
+
+Stand: Einheit 1 ist umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
+
+### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
+
+| Lektion | Szene |
+| --- | --- |
+| 1 Hallo! | Lenas erster Tag an der Uni in Peking: Sie begrüßt den Lehrer und die anderen im Kurs. Danach trifft sie ihre Tandempartnerin Xinyi. |
+| 2 Danke! Entschuldigung! | Im Unterricht: Lena kommt zu spät und stößt an ihrem Platz mit einer Mitstudentin zusammen. Man entschuldigt sich und bedankt sich. |
+| 3 Ich bin Studentin | Erste Stunde im Chinesischkurs: Lena lernt die anderen Studierenden und den Lehrer kennen. Wer ist Student, wer kommt woher? |
+| 4 Nicht, auch und alle | In der Pause kommen chinesische Studierende in Lenas Kurs. Sie fragen, wer hier Lehrer ist und wer woher kommt. |
+| 5 Wie heißt du? | Nach dem Unterricht wartet Haoran, ein Freund von Xinyi, vor dem Gebäude. Xinyi stellt ihm Lena vor. |
+| 6 Freut mich! | Am Abend gehen Xinyi und Lena mit Haoran essen. Dort lernen sie seinen Freund Paul kennen, einen deutschen Arzt, und Pauls Kollegin Frau Li. |
+
+### Einheit 2: Zahlen und Familie (geplant)
+
+| Lektion | Szene |
+| --- | --- |
+| 8 Zahlen bis zehn | Lena besucht Xinyis Familie und spricht mit Xinyis kleinem Bruder, der acht ist. |
+| 9 Wie alt bist du? | Im Café fragen sich Lena und Xinyi nach Alter und Geschwistern. |
+| 10 Meine Familie | Beim Abendessen bei Xinyis Familie fragen die Eltern Lena nach ihrer Familie in Deutschland. |
+| 11 Wer ist das? | Paul zeigt Lena Fotos von seinen Kindern. |
+| 12 Wie viele? | Rundgang über den Campus: Xinyi erzählt Lena, wie viele Studierende die Uni hat und welche Schulen dazugehören. |
+
+### Einheit 3: Orte (geplant: Orientierung in Peking)
+
+| Lektion | Szene |
+| --- | --- |
+| 14 Wo bist du? | Lena und Xinyi sind auf dem Campus verabredet und finden sich nicht. |
+| 15 Arbeit und Studium | Die vier sitzen zusammen und erzählen, wo sie wohnen und was sie machen. |
+| 16 In der Stadt | Lena ist allein in der Stadt unterwegs und fragt nach dem Weg zu Geschäften. |
+| 17 Vorne und hinten | Haoran zeigt Lena und Xinyi, wo er wohnt und arbeitet. |
+| 18 Im Zimmer | Xinyi besucht Lena in ihrem Zimmer im Wohnheim. |
+
+### Einheit 4: Essen und Trinken (geplant)
+
+| Lektion | Szene |
+| --- | --- |
+| 20 Was isst du gern? | In der Mensa erzählen sich Lena und Xinyi, was sie gern essen und trinken. |
+| 21 Ich möchte … | Lena frühstückt mit Haoran in einem kleinen Lokal und bestellt. |
+| 22 Mahlzeiten | Xinyis Mutter kocht und fragt Lena, was sie morgens, mittags und abends isst. |
+| 23 Lecker! | Haoran lädt die anderen ins Restaurant ein. |
+
+### Einheit 5: Zeit und Alltag (geplant: Lenas Woche)
+
+| Lektion | Szene |
+| --- | --- |
+| 25 Wie spät ist es? | Lena erzählt Xinyi, wann sie aufsteht, Unterricht hat und schlafen geht. |
+| 26 Welcher Tag ist heute? | Lena und Xinyi planen mit dem Kalender ihre Woche. |
+| 27 Wann? | Paul erzählt Lena, seit wann er in Peking lebt und wie lange er arbeitet. |
+| 28 Mein Alltag | Haoran und Lena vergleichen ihren Alltag zwischen Arbeit und Unterricht. |
+
+### Einheit 6: Einkaufen (geplant)
+
+| Lektion | Szene |
+| --- | --- |
+| 30 Was kostet das? | Lena kauft mit Xinyi auf dem Markt ein. |
+| 31 Kleidung | Lena und Xinyi kaufen Kleidung. |
+| 32 Dinge und Tiere | Haoran zeigt Lena auf dem Handy Fotos von seiner Katze und von Pauls Hund. |
+
+### Einheit 7: Freizeit (geplant: Wochenende)
+
+| Lektion | Szene |
+| --- | --- |
+| 34 Was machst du gern? | Lena und Xinyi erzählen sich, was sie in ihrer freien Zeit gern machen. |
+| 35 Was kannst du? | Tandem: Lena und Xinyi sprechen darüber, was sie schon können und wie sie lernen. |
+| 36 Unterwegs | Paul nimmt Lena im Auto mit; sie reden darüber, wie man in Peking und nach Deutschland reist. |
+| 37 Das Wetter | Vor einem Ausflug schauen Lena und Xinyi nach dem Wetter. |
+
+### Einheit 8: Erlebnisse und Menschen (geplant)
+
+| Lektion | Szene |
+| --- | --- |
+| 39 Was hast du gemacht? | Lena sucht ihr Handy. |
+| 40 Gerade jetzt | Lena ist krank und ruft Paul an. |
+| 41 Lass uns … | Lena ist wieder gesund, die Freunde planen einen Ausflug. |
+| 42 Freunde und Familie | Beim Ausflug in den Park mit Pauls Kindern reden alle über Freunde und Familie. |
+
+Die Wiederholungen (Lektionen 7, 13, 19, 24, 29, 33, 38, 43) und der Abschlusstest (44) haben keine eigene Szene.
