@@ -6,7 +6,8 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import type { DictEntry, WordList, WordListInfo } from '../src/lib/types.ts'
+import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
+import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import {
   buildReadings,
   checkDictFormat,
@@ -37,16 +38,21 @@ interface Section {
   name: string
   summary: string
   problems: Problems
+  /** Hinweise, die die Prüfung nicht scheitern lassen */
+  notes?: string[]
 }
 const sections: Section[] = []
 
-function section(name: string, run: () => { summary: string; problems: Problems }) {
+function section(name: string, run: () => { summary: string; problems: Problems; notes?: string[] }) {
   try {
     sections.push({ name, ...run() })
   } catch (e) {
     sections.push({ name, summary: '', problems: [`konnte nicht geprüft werden: ${(e as Error).message}`] })
   }
 }
+
+/** Heutiges Datum in Deutschland (JJJJ-MM-TT), damit ein Prüfvermerk von heute auch im CI (UTC) gilt */
+const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date())
 
 const files = [...listFiles('public/data'), ...listFiles('content')]
 
@@ -77,6 +83,28 @@ section('HSK-Wortlisten', () => {
 
 section('Herkunft', () => ({ summary: 'sources.json', problems: checkSources(readJson('public/data/sources.json')) }))
 
+// Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts)
+section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
+  const hsk = new Map<string, { word: Word; level: number }>()
+  for (const f of files.filter((f) => /^public\/data\/words\/hsk\d+\.json$/.test(f))) {
+    const list = readJson<WordList>(f)
+    for (const word of list.words ?? []) hsk.set(wordKey(word), { word, level: list.level })
+  }
+  const levels = new Map<number, LevelFiles>()
+  for (const f of files) {
+    const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar)\.json$/)
+    if (!m) continue
+    const level = Number(m[1])
+    const entry = levels.get(level) ?? { level }
+    entry[m[2] as 'lessons' | 'sentences' | 'grammar'] = { file: f, data: readJson(f) }
+    levels.set(level, entry)
+  }
+  const EXTRA = 'content/extra-words.json'
+  const extra = files.includes(EXTRA) ? { file: EXTRA, data: readJson(EXTRA) } : undefined
+  if (!levels.size && !extra) return { summary: 'noch keine Lerninhalte', problems: [] }
+  return checkCourse({ levels: [...levels.values()], extra, hsk, readings, exceptions, today })
+})
+
 section('Abdeckung', () => ({
   summary: `${files.length} Dateien`,
   problems: uncoveredFiles(files, [
@@ -84,6 +112,8 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar)\.json$/,
+    /^content\/extra-words\.json$/,
   ]),
 }))
 
@@ -93,6 +123,7 @@ for (const s of sections) {
   const ok = !s.problems.length
   console.log(`  ${ok ? '✓' : '✗'} ${s.name}${s.summary ? `: ${s.summary}` : ''}`)
   for (const p of s.problems.slice(0, Math.max(0, MAX_SHOWN - total))) console.log(`      ${p}`)
+  for (const n of s.notes ?? []) console.log(`      Hinweis: ${n}`)
   total += s.problems.length
 }
 if (total > MAX_SHOWN) console.log(`      … und ${total - MAX_SHOWN} weitere`)

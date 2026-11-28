@@ -1,0 +1,44 @@
+// Übungsarten einer Lektion. Die App erzeugt sie aus den Lerninhalten (lib/lesson/plan.ts); jede Übung nennt nur
+// Schlüssel und IDs, die Anzeige holt sich die Daten selbst.
+import { sentenceItem, wordItem, type ItemId } from '../memory.ts'
+
+export type Exercise =
+  /** neues Wort vorstellen (keine Abfrage) */
+  | { kind: 'word-intro'; key: string }
+  /** Wort abfragen: Bedeutung zum Zeichen, Zeichen zur Bedeutung oder Zeichen zum Gehörten */
+  | { kind: 'word-choice'; key: string; mode: 'zh-de' | 'de-zh' | 'audio-zh'; options: string[] }
+  /** Paare finden: Zeichen und Bedeutung zuordnen */
+  | { kind: 'pairs'; keys: string[] }
+  /** Grammatikpunkt erklären (keine Abfrage) */
+  | { kind: 'grammar'; id: string }
+  /** neuen Satz vorstellen (keine Abfrage) */
+  | { kind: 'sentence-intro'; id: string }
+  /** Satz aus Wort-Bausteinen bauen – nach der deutschen Übersetzung oder nach dem Gehörten */
+  | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[] }
+  /** deutsche Übersetzung wählen – zum chinesischen Satz oder zum Gehörten */
+  | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[] }
+  /** Lücke füllen (feste Ablenker aus den Lerninhalten) */
+  | { kind: 'gap'; id: string; gap: number; options: string[] }
+
+export type ExerciseKind = Exercise['kind']
+
+/** Übungen ohne Abfrage: nur Vorstellen und Erklären */
+export function isIntro(e: Exercise): boolean {
+  return e.kind === 'word-intro' || e.kind === 'grammar' || e.kind === 'sentence-intro'
+}
+
+/** Was eine Übung abfragt – dafür wird das Ergebnis in der Lernkartei eingetragen */
+export function itemsOf(e: Exercise): ItemId[] {
+  switch (e.kind) {
+    case 'word-choice':
+      return [wordItem(e.key)]
+    case 'pairs':
+      return e.keys.map(wordItem)
+    case 'build':
+    case 'translate':
+    case 'gap':
+      return [sentenceItem(e.id)]
+    default:
+      return []
+  }
+}

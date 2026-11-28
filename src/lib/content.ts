@@ -1,0 +1,204 @@
+// Datenmodell der Lerninhalte (Lernpfad). Gilt für die App und für die Inhaltsprüfung (scripts/check-content.ts),
+// deshalb nur abstreifbares TypeScript und Importe mit Endung .ts.
+//
+// Ablage im Repo (je HSK-Stufe ein Ordner, je Inhaltsart eine Datei):
+//   content/hsk1/lessons.json    Einheiten und Lektionen in Pfad-Reihenfolge
+//   content/hsk1/sentences.json  Sätze
+//   content/hsk1/grammar.json    Grammatikpunkte
+//   content/extra-words.json     Wörter außerhalb der HSK-Listen (Namen, Länder …), gleiche Form wie HSK-Wörter
+// Wörter werden überall mit ihrem Schlüssel angegeben (wordKey in types.ts: "你好|ni3 hao3").
+// Kurzfassung mit Beispielen: README, Abschnitt „Lerninhalte“.
+import type { Word } from './types.ts'
+
+/** Prüfvermerk: wer geprüft hat und wann (JJJJ-MM-TT). Inhalte ohne gültigen Vermerk erscheinen nicht in der App. */
+export interface Reviewed {
+  by: string
+  date: string
+}
+
+/** neu: führt Wörter, Grammatik und Sätze ein. wiederholung/test: nur Üben von früher Gelerntem. */
+export type LessonKind = 'neu' | 'wiederholung' | 'test'
+
+/** Lückenübung mit festen Ablenkern: `wrong` sind Wörter, die an der Lücke sicher falsch sind */
+export interface Drill {
+  /** Satz-ID */
+  s: string
+  /** Index der Lücke in `words` des Satzes */
+  gap: number
+  /** Wortschlüssel, die an dieser Stelle sicher falsch sind */
+  wrong: string[]
+}
+
+export interface Lesson {
+  id: string
+  title: string
+  /** ein Satz: was man nach der Lektion kann */
+  goal?: string
+  kind: LessonKind
+  /** neue HSK-Wörter (Schlüssel) */
+  words: string[]
+  /** weitere neue Wörter: aus anderen HSK-Stufen oder aus extra-words.json */
+  extra?: string[]
+  /** neue Grammatikpunkte (IDs) */
+  grammar: string[]
+  /** Lernsätze: werden vorgestellt und geübt */
+  sentences: string[]
+  /** Übungssätze: werden nur geübt */
+  practice: string[]
+  /** früher eingeführte Sätze, die hier wiederholt werden */
+  review: string[]
+  /** Wörter, deren Zeichen in dieser Lektion geschrieben werden (Schreibübung folgt) */
+  write?: string[]
+  drills?: Drill[]
+  reviewed?: Reviewed
+}
+
+export interface Unit {
+  id: string
+  title: string
+  lessons: Lesson[]
+}
+
+export interface LessonFile {
+  level: number
+  units: Unit[]
+}
+
+export interface Sentence {
+  id: string
+  /** Zeichen mit chinesischen Satzzeichen */
+  zh: string
+  /** Wortschlüssel in Satzfolge, ohne Satzzeichen; zusammen genau die Zeichen von zh */
+  words: string[]
+  /**
+   * Pinyin wie gesprochen: Zahlentöne, Wörter durch „/“, Silben eines Wortes durch Leerzeichen, Satzzeichen als
+   * eigene Teile, Töne wie gesprochen (3.-Ton-Sandhi, 一/不, neutrale Töne). Grundlage für die Satz-Audiodatei.
+   * Beispiel: 你好，我叫马克。 → "ni2 hao3 , wo3/jiao4/Ma3 ke4 ."
+   */
+  spoken: string
+  /** deutsche Übersetzung */
+  de: string
+  /** wörtliche Übersetzung (optional) */
+  lit?: string
+  /** kurzer Hinweis (optional) */
+  note?: string
+  /** weitere richtige Wortstellungen mit denselben Wörtern (für „Satz bauen“) */
+  alt?: string[]
+}
+
+export interface SentenceFile {
+  level: number
+  sentences: Sentence[]
+}
+
+export interface GrammarPattern {
+  /** Satzmuster, z. B. "Subjekt + 是 + Nomen" */
+  form: string
+  /** Bedeutung auf Deutsch */
+  de: string
+}
+
+export interface GrammarPoint {
+  id: string
+  level: number
+  /** Nummer im HSK-3.0-Grammatiklehrplan (optional) */
+  ref?: string
+  title: string
+  /** ein Satz */
+  summary: string
+  /** Erklärung in Absätzen, auf Deutsch */
+  explain: string[]
+  patterns: GrammarPattern[]
+  /** Beispielsätze (Satz-IDs) */
+  examples: string[]
+  /** typische Fehler deutscher Lernender (optional) */
+  pitfalls?: string[]
+  reviewed?: Reviewed
+}
+
+export interface GrammarFile {
+  level: number
+  grammar: GrammarPoint[]
+}
+
+export interface ExtraWordsFile {
+  reviewed?: Reviewed
+  words: Word[]
+}
+
+/**
+ * Gültiger Prüfvermerk? Form und Datum; Einzelheiten meldet die Inhaltsprüfung (checkReviewed). Ohne `today` wird
+ * nicht geprüft, ob das Datum in der Zukunft liegt – die App soll Inhalte nicht verstecken, nur weil die Uhr eines
+ * Geräts falsch geht (die Inhaltsprüfung prüft das beim Einchecken).
+ */
+export function isReviewed(r: unknown, today?: string): r is Reviewed {
+  if (!r || typeof r !== 'object') return false
+  const { by, date } = r as { by?: unknown; date?: unknown }
+  if (typeof by !== 'string' || !by.trim() || typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false
+  const parsed = new Date(`${date}T00:00:00Z`)
+  return !isNaN(parsed.getTime()) && parsed.toISOString().startsWith(date) && (today === undefined || date <= today)
+}
+
+/** Lektion im Pfad, mit Stufe, Einheit und Position */
+export interface PathLesson extends Lesson {
+  level: number
+  unitId: string
+  unitTitle: string
+  /** Nummer der Einheit innerhalb der Stufe (ab 1) */
+  unitNumber: number
+  /** Nummer der Lektion innerhalb der Stufe (ab 1) */
+  number: number
+  /** Position im gesamten Pfad (ab 0) */
+  index: number
+}
+
+/** Alle neuen Wörter einer Lektion: HSK-Wörter und Zusatzwörter */
+export function newWordsOf(lesson: Pick<Lesson, 'words' | 'extra'>): string[] {
+  return [...lesson.words, ...(lesson.extra ?? [])]
+}
+
+/** Alle Sätze, die eine Lektion einführt */
+export function introducedSentencesOf(lesson: Pick<Lesson, 'sentences' | 'practice'>): string[] {
+  return [...lesson.sentences, ...lesson.practice]
+}
+
+/**
+ * Lektionen aller Stufen in Pfad-Reihenfolge (Stufe, dann Reihenfolge in der Datei). Sichtbar ist nur der Anfang
+ * bis vor die erste Lektion ohne gültigen Prüfvermerk: Spätere Lektionen bauen auf den früheren auf (Wörter,
+ * Sätze), eine ungeprüfte Lücke würde sie unbrauchbar machen.
+ */
+export function buildPath(files: readonly LessonFile[], today?: string): PathLesson[] {
+  const out: PathLesson[] = []
+  const sorted = [...files].sort((a, b) => a.level - b.level)
+  for (const file of sorted) {
+    let number = 0
+    for (const [u, unit] of file.units.entries()) {
+      for (const lesson of unit.lessons) {
+        if (!isReviewed(lesson.reviewed, today)) return out
+        number++
+        out.push({
+          ...lesson,
+          level: file.level,
+          unitId: unit.id,
+          unitTitle: unit.title,
+          unitNumber: u + 1,
+          number,
+          index: out.length,
+        })
+      }
+    }
+  }
+  return out
+}
+
+/** Wörter, die vor einer Lektion schon gelernt sind (alle neuen Wörter der Lektionen davor) */
+export function knownBefore(path: readonly PathLesson[], index: number): Set<string> {
+  const known = new Set<string>()
+  for (const l of path.slice(0, index)) for (const k of newWordsOf(l)) known.add(k)
+  return known
+}
+
+/** Sätze, die vor einer Lektion schon eingeführt sind */
+export function sentencesBefore(path: readonly PathLesson[], index: number): string[] {
+  return path.slice(0, index).flatMap(introducedSentencesOf)
+}

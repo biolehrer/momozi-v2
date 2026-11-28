@@ -1,0 +1,551 @@
+// Prüfregeln für die Lerninhalte des Lernpfads (Datenmodell: src/lib/content.ts): Lektionen, Sätze, Grammatik und
+// Zusatzwörter. Wie in rules.ts ohne Dateizugriff, damit course-rules.test.ts zeigen kann, dass sie Fehler finden.
+//
+// Geprüft wird u. a.:
+//   - Form aller Dateien (Pflichtfelder, keine unbekannten Felder, deutsche Texte sauber)
+//   - Sätze: Wortzerlegung ergibt den Satz, gesprochenes Pinyin passt Silbe für Silbe zur Grundform der Wörter
+//     (erlaubt sind nur neutraler Ton, 3.-Ton-Sandhi vor einem 3. Ton und der Tonwechsel von 一/不),
+//     Satzzeichen stimmen überein, weitere Wortstellungen (alt) bestehen aus denselben Wörtern
+//   - Pfad: jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt, Sätze nutzen nur bis dahin gelernte
+//     Wörter, Wiederholungen verweisen nur auf früher Eingeführtes, jedes Wort wird nur einmal neu eingeführt
+//   - Prüfvermerke: Form und Datum; geprüfte Lektionen nutzen nur geprüfte Grammatik und Zusatzwörter
+import { introducedSentencesOf, newWordsOf, type Drill, type GrammarPoint, type Lesson, type Sentence } from '../../src/lib/content.ts'
+import { splitNumeric } from '../../src/lib/pinyin.ts'
+import { parseSpoken, plainHanzi, zhPunctuation } from '../../src/lib/sentence.ts'
+import { wordKey, type Word } from '../../src/lib/types.ts'
+import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
+import { SYLLABLES } from './syllables.ts'
+
+export interface ContentFile {
+  file: string
+  data: unknown
+}
+
+export interface LevelFiles {
+  /** Stufe laut Ordnername (content/hsk1 → 1) */
+  level: number
+  lessons?: ContentFile
+  sentences?: ContentFile
+  grammar?: ContentFile
+}
+
+export interface CourseInput {
+  levels: LevelFiles[]
+  extra?: ContentFile
+  /** HSK-Wörter: Schlüssel → Wort und Stufe */
+  hsk: ReadonlyMap<string, { word: Word; level: number }>
+  readings: Readings
+  exceptions?: ReadonlySet<string>
+  /** heutiges Datum JJJJ-MM-TT (für Prüfvermerke) */
+  today: string
+}
+
+export interface CourseReport {
+  problems: Problems
+  /** Hinweise, die die Prüfung nicht scheitern lassen (z. B. Lektionen ohne Prüfvermerk, Abdeckung) */
+  notes: string[]
+  summary: string
+}
+
+type Obj = Record<string, unknown>
+const isObj = (v: unknown): v is Obj => !!v && typeof v === 'object' && !Array.isArray(v)
+
+/** Satzzeichen, die in Sätzen vorkommen dürfen (gelesen werden nur die in PUNCT_SPOKEN, sentence.ts) */
+const ZH_PUNCT = new Set([...'，、。？！：；“”‘’…'])
+/** Satzzeichen im gesprochenen Pinyin */
+const SPOKEN_PUNCT = new Set([',', '.', '?', '!', ':', ';'])
+const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
+
+class Collector {
+  problems: Problems = []
+  add(where: string, list: Problems) {
+    for (const p of list) this.problems.push(`${where}: ${p}`)
+  }
+  one(where: string, p: string) {
+    this.problems.push(`${where}: ${p}`)
+  }
+}
+
+function unknownFields(o: Obj, allowed: readonly string[]): Problems {
+  return Object.keys(o)
+    .filter((k) => !allowed.includes(k))
+    .map((k) => `unbekanntes Feld „${k}“`)
+}
+
+function stringList(o: Obj, key: string, required: boolean): { list: string[]; problems: Problems } {
+  const v = o[key]
+  if (v === undefined) return { list: [], problems: required ? [`${key} fehlt`] : [] }
+  if (!Array.isArray(v) || v.some((x) => typeof x !== 'string' || !x.trim())) return { list: [], problems: [`${key} ist keine Liste von Texten`] }
+  const dup = v.filter((x, i) => v.indexOf(x) !== i)
+  return { list: v as string[], problems: dup.length ? [`${key}: doppelt: ${[...new Set(dup)].join(', ')}`] : [] }
+}
+
+function idProblems(id: unknown): Problems {
+  if (typeof id !== 'string' || !id) return ['id fehlt']
+  return ID.test(id) ? [] : [`id „${id}“: nur Kleinbuchstaben, Ziffern und Bindestriche`]
+}
+
+/** Übersetzung zum Vergleichen: Groß-/Kleinschreibung, Satzzeichen und Leerraum zählen nicht */
+const germanKey = (de: string) =>
+  de
+    .toLowerCase()
+    .replace(/[\p{P}\p{S}]/gu, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+const toneOf = (syl: string) => {
+  const m = syl.match(/([1-5])$/)
+  return m ? Number(m[1]) : 0
+}
+const baseOf = (syl: string) =>
+  syl
+    .toLowerCase()
+    .replace(/u:/g, 'v')
+    .replace(/ü/g, 'v')
+    .replace(/[0-5]$/, '')
+
+/**
+ * Gesprochenes Pinyin eines Satzes gegen die Grundform seiner Wörter: gleiche Wörter, gleiche Silben, nur erlaubte
+ * Tonänderungen, gleiche Satzzeichen wie in den Zeichen.
+ */
+export function checkSpoken(s: Pick<Sentence, 'zh' | 'words' | 'spoken'>, words: ReadonlyMap<string, Word>): Problems {
+  const problems: Problems = []
+  const tokens = parseSpoken(s.spoken)
+  const punct = tokens.flatMap((t) => (t.kind === 'punct' ? [t.text] : []))
+  for (const p of punct) if (!SPOKEN_PUNCT.has(p)) problems.push(`Satzzeichen „${p}“ im gesprochenen Pinyin ist nicht erlaubt (nur , . ? ! : ;)`)
+  const zhP = zhPunctuation(s.zh)
+  if (punct.join(' ') !== zhP.join(' ')) {
+    problems.push(`Satzzeichen im gesprochenen Pinyin (${punct.join(' ') || '–'}) passen nicht zu den Zeichen (${zhP.join(' ') || '–'})`)
+  }
+  const spokenWords = tokens.flatMap((t) => (t.kind === 'word' ? [t.syllables] : []))
+  if (spokenWords.some((w) => !w.length)) problems.push('gesprochenes Pinyin enthält ein leeres Wort (doppeltes „/“?)')
+  if (spokenWords.length !== s.words.length) {
+    problems.push(`gesprochenes Pinyin hat ${spokenWords.length} Wörter, der Satz ${s.words.length}`)
+    return problems
+  }
+
+  // Silben des ganzen Satzes mit Abschnitt (Satzzeichen trennen: kein Sandhi über eine Pause hinweg)
+  interface Syl {
+    ch: string
+    /** Ton der Grundform (oder der weiteren Lesung aus `a`, deren Laute gesprochen wurden) */
+    cit: number
+    said: number
+    /** Töne weiterer Lesungen mit denselben Lauten */
+    alt: Set<number>
+    seg: number
+    erhua: boolean
+  }
+  const syls: Syl[] = []
+  let seg = 0
+  let w = 0
+  for (const t of tokens) {
+    if (t.kind === 'punct') {
+      seg++
+      continue
+    }
+    const key = s.words[w++]
+    const word = words.get(key)
+    if (!word) continue // meldet checkBreakdown
+    const cit = splitNumeric(word.n)
+    const said = t.syllables
+    if (said.length !== cit.length) {
+      problems.push(`„${word.s}“: ${said.length} Silben gesprochen, Grundform hat ${cit.length} (${word.n})`)
+      continue
+    }
+    const readings = [cit, ...(word.a ?? []).map(splitNumeric).filter((a) => a.length === cit.length)]
+    const chars = [...word.s]
+    said.forEach((x, i) => {
+      const lower = x.toLowerCase().replace(/u:/g, 'v').replace(/ü/g, 'v')
+      const m = lower.match(/^([a-z]+)([1-5])$/)
+      if (!m) {
+        problems.push(`„${word.s}“: Silbe „${x}“ ohne Ton (1–5) oder mit unerlaubten Zeichen`)
+        return
+      }
+      if (m[1] !== 'r' && !SYLLABLES.has(m[1])) problems.push(`„${word.s}“: Silbe „${x}“ gibt es im Pinyin nicht`)
+      const same = readings.filter((r) => baseOf(r[i]) === m[1])
+      if (!same.length) {
+        problems.push(`„${chars[i]}“ in „${word.s}“: gesprochen „${x}“, Grundform „${cit[i]}“`)
+        return
+      }
+      syls.push({
+        ch: chars[i],
+        cit: toneOf(same[0][i]),
+        said: Number(m[2]),
+        alt: new Set(same.slice(1).map((r) => toneOf(r[i]))),
+        seg,
+        erhua: m[1] === 'r',
+      })
+    })
+  }
+
+  // nächste Silbe derselben Atemgruppe; Erhua-r zählt nicht als eigene Silbe
+  const nextOf = (i: number): Syl | undefined => {
+    for (let j = i + 1; j < syls.length && syls[j].seg === syls[i].seg; j++) if (!syls[j].erhua) return syls[j]
+    return undefined
+  }
+  syls.forEach((x, i) => {
+    const next = nextOf(i)
+    const t = x.said
+    if (t === x.cit || t === 5 || x.alt.has(t)) return
+    if (x.ch === '一' && (t === 1 || (t === 2 && next?.cit === 4) || (t === 4 && !!next && [1, 2, 3].includes(next.cit)))) return
+    if (x.ch === '不' && (t === 4 || (t === 2 && next?.cit === 4))) return
+    if (x.cit === 3 && t === 2 && !!next && (next.cit === 3 || next.ch === x.ch)) return
+    problems.push(
+      `„${x.ch}“ gesprochen mit Ton ${t}, Grundform Ton ${x.cit}: erlaubt sind nur neutraler Ton, 3.-Ton-Sandhi vor einem 3. Ton und der Tonwechsel von 一/不`,
+    )
+  })
+  return problems
+}
+
+/** Lässt sich `plain` genau aus den Teilen zusammensetzen (jeder Teil einmal, Reihenfolge beliebig)? */
+export function isPermutationOf(plain: string, pieces: readonly string[]): boolean {
+  const left = new Map<string, number>()
+  for (const p of pieces) left.set(p, (left.get(p) ?? 0) + 1)
+  const total = pieces.reduce((n, p) => n + p.length, 0)
+  if (total !== plain.length) return false
+  const go = (pos: number): boolean => {
+    if (pos === plain.length) return true
+    for (const [p, n] of left) {
+      if (!n || !plain.startsWith(p, pos)) continue
+      left.set(p, n - 1)
+      if (go(pos + p.length)) return true
+      left.set(p, n)
+    }
+    return false
+  }
+  return go(0)
+}
+
+const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'alt']
+const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'patterns', 'examples', 'pitfalls', 'reviewed']
+const LESSON_FIELDS = ['id', 'title', 'goal', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'reviewed']
+const KINDS = ['neu', 'wiederholung', 'test']
+
+function checkSentenceForm(o: Obj, words: ReadonlyMap<string, Word>): Problems {
+  const p: Problems = [...unknownFields(o, SENTENCE_FIELDS), ...idProblems(o.id)]
+  const zh = o.zh
+  if (typeof zh !== 'string' || !zh.trim()) return [...p, 'zh fehlt']
+  if (zh !== zh.trim() || /\s/.test(zh)) p.push('zh: enthält Leerraum')
+  for (const ch of new Set(zh)) if (!isHan(ch) && !ZH_PUNCT.has(ch)) p.push(`zh: „${ch}“ ist weder Schriftzeichen noch erlaubtes Satzzeichen (，、。？！：；“”‘’…)`)
+  const wl = stringList(o, 'words', true)
+  p.push(...wl.problems.filter((x) => !x.includes('doppelt')))
+  if (typeof o.spoken !== 'string' || !o.spoken.trim()) p.push('spoken (gesprochenes Pinyin) fehlt')
+  p.push(...checkGermanText('de', o.de))
+  p.push(...checkGermanText('lit', o.lit, false))
+  p.push(...checkGermanText('note', o.note, false))
+  const alt = stringList(o, 'alt', false)
+  p.push(...alt.problems)
+  if (!wl.list.length || p.some((x) => x.startsWith('zh') || x.startsWith('spoken'))) return p
+  p.push(...checkBreakdown(zh, wl.list, words))
+  if (typeof o.spoken === 'string') p.push(...checkSpoken({ zh, words: wl.list, spoken: o.spoken }, words))
+  const pieces = wl.list.map((k) => words.get(k)?.s ?? k.split('|')[0])
+  for (const a of alt.list) {
+    for (const ch of new Set(a)) if (!isHan(ch) && !ZH_PUNCT.has(ch)) p.push(`alt „${a}“: unerlaubtes Zeichen „${ch}“`)
+    if (plainHanzi(a) === plainHanzi(zh)) p.push(`alt „${a}“ ist derselbe Satz wie zh`)
+    else if (!isPermutationOf(plainHanzi(a), pieces)) p.push(`alt „${a}“ besteht nicht aus denselben Wörtern wie der Satz`)
+  }
+  return p
+}
+
+function checkGrammarForm(o: Obj, level: number, today: string): Problems {
+  const p: Problems = [...unknownFields(o, GRAMMAR_FIELDS), ...idProblems(o.id)]
+  if (o.level !== level) p.push(`level ${String(o.level)} passt nicht zur Datei (HSK ${level})`)
+  if (o.ref !== undefined && (typeof o.ref !== 'string' || !o.ref.trim())) p.push('ref ist kein Text')
+  p.push(...checkGermanText('title', o.title))
+  p.push(...checkGermanText('summary', o.summary))
+  const explain = stringList(o, 'explain', true)
+  p.push(...explain.problems)
+  explain.list.forEach((t, i) => p.push(...checkGermanText(`explain[${i}]`, t)))
+  if (!Array.isArray(o.patterns) || !o.patterns.length) p.push('patterns fehlt (mindestens ein Satzmuster)')
+  else
+    o.patterns.forEach((pt, i) => {
+      if (!isObj(pt)) return p.push(`patterns[${i}] ist kein Objekt`)
+      p.push(...unknownFields(pt, ['form', 'de']).map((x) => `patterns[${i}]: ${x}`))
+      p.push(...checkGermanText(`patterns[${i}].form`, pt.form))
+      p.push(...checkGermanText(`patterns[${i}].de`, pt.de))
+    })
+  const ex = stringList(o, 'examples', true)
+  p.push(...ex.problems)
+  if (!ex.list.length && !ex.problems.length) p.push('examples: mindestens ein Beispielsatz')
+  const pit = stringList(o, 'pitfalls', false)
+  p.push(...pit.problems)
+  pit.list.forEach((t, i) => p.push(...checkGermanText(`pitfalls[${i}]`, t)))
+  if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
+  return p
+}
+
+function checkLessonForm(o: Obj, today: string): Problems {
+  const p: Problems = [...unknownFields(o, LESSON_FIELDS), ...idProblems(o.id)]
+  p.push(...checkGermanText('title', o.title))
+  p.push(...checkGermanText('goal', o.goal, false))
+  if (!KINDS.includes(o.kind as string)) p.push(`kind muss neu, wiederholung oder test sein`)
+  for (const key of ['words', 'grammar', 'sentences', 'practice', 'review']) p.push(...stringList(o, key, true).problems)
+  for (const key of ['extra', 'write']) p.push(...stringList(o, key, false).problems)
+  if (o.drills !== undefined) {
+    if (!Array.isArray(o.drills)) p.push('drills ist keine Liste')
+    else
+      o.drills.forEach((d, i) => {
+        if (!isObj(d)) return p.push(`drills[${i}] ist kein Objekt`)
+        p.push(...unknownFields(d, ['s', 'gap', 'wrong']).map((x) => `drills[${i}]: ${x}`))
+        if (typeof d.s !== 'string') p.push(`drills[${i}]: s (Satz-ID) fehlt`)
+        if (!Number.isInteger(d.gap) || (d.gap as number) < 0) p.push(`drills[${i}]: gap muss eine Zahl ab 0 sein`)
+        const wrong = stringList(d, 'wrong', true)
+        p.push(...wrong.problems.map((x) => `drills[${i}]: ${x}`))
+        if (!wrong.problems.length && !wrong.list.length) p.push(`drills[${i}]: wrong braucht mindestens einen Ablenker`)
+      })
+  }
+  if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
+  return p
+}
+
+/** Alle Lerninhalte des Pfads prüfen */
+export function checkCourse(input: CourseInput): CourseReport {
+  const c = new Collector()
+  const notes: string[] = []
+  const { hsk, readings, exceptions, today } = input
+
+  // --- Wörter: HSK-Listen und Zusatzwörter
+  const words = new Map<string, Word>()
+  const levelOf = new Map<string, number | 'extra'>()
+  for (const [k, { word, level }] of hsk) {
+    words.set(k, word)
+    levelOf.set(k, level)
+  }
+  let extraReviewed = false
+  let extraCount = 0
+  if (input.extra) {
+    const { file, data } = input.extra
+    if (!isObj(data) || !Array.isArray(data.words)) c.one(file, 'erwartet { reviewed, words: [...] }')
+    else {
+      c.add(file, unknownFields(data, ['reviewed', 'words']))
+      const rev = checkReviewed(data.reviewed, today)
+      c.add(file, rev)
+      extraReviewed = !rev.length
+      data.words.forEach((w: unknown, i: number) => {
+        const where = `${file} #${i + 1}`
+        if (!isObj(w)) return c.one(where, 'kein Wort')
+        const word = w as unknown as Word
+        c.add(`${where} ${String(word.s)}`, checkWord(word, readings, exceptions))
+        if (typeof word.s !== 'string' || typeof word.n !== 'string') return
+        const key = wordKey(word)
+        const lvl = levelOf.get(key)
+        if (lvl === 'extra') c.one(where, `${key} doppelt`)
+        else if (lvl !== undefined) c.one(where, `${key} steht schon in der Wortliste HSK ${lvl} – dort verwenden`)
+        else {
+          words.set(key, word)
+          levelOf.set(key, 'extra')
+          extraCount++
+        }
+      })
+    }
+  }
+
+  // --- Sätze und Grammatik
+  const sentences = new Map<string, { s: Sentence; file: string }>()
+  const byPlain = new Map<string, string>()
+  const byGerman = new Map<string, string>()
+  const grammar = new Map<string, { g: GrammarPoint; file: string; reviewed: boolean }>()
+  const levels = [...input.levels].sort((a, b) => a.level - b.level)
+  for (const lv of levels) {
+    if (lv.sentences) {
+      const { file, data } = lv.sentences
+      if (!isObj(data) || !Array.isArray(data.sentences)) c.one(file, 'erwartet { level, sentences: [...] }')
+      else {
+        c.add(file, unknownFields(data, ['level', 'sentences']))
+        if (data.level !== lv.level) c.one(file, `level ${String(data.level)} passt nicht zum Ordner (HSK ${lv.level})`)
+        data.sentences.forEach((o: unknown, i: number) => {
+          if (!isObj(o)) return c.one(`${file} #${i + 1}`, 'kein Satz')
+          const where = `${file} ${typeof o.id === 'string' ? o.id : `#${i + 1}`}`
+          c.add(where, checkSentenceForm(o, words))
+          if (typeof o.id !== 'string') return
+          if (sentences.has(o.id)) return c.one(where, `id doppelt (auch in ${sentences.get(o.id)!.file})`)
+          sentences.set(o.id, { s: o as unknown as Sentence, file })
+          if (typeof o.zh === 'string') {
+            const plain = plainHanzi(o.zh)
+            const before = byPlain.get(plain)
+            if (before) c.one(where, `gleicher Satz wie ${before}`)
+            else byPlain.set(plain, o.id)
+          }
+          // Beim Satzbauen ist die Übersetzung die Aufgabe: Zwei Sätze mit derselben Übersetzung wären mehrdeutig
+          if (typeof o.de === 'string') {
+            const de = germanKey(o.de)
+            const before = byGerman.get(de)
+            if (before) c.one(where, `gleiche Übersetzung wie ${before} – beim Satzbauen wäre unklar, welcher Satz gemeint ist`)
+            else byGerman.set(de, o.id)
+          }
+        })
+      }
+    }
+    if (lv.grammar) {
+      const { file, data } = lv.grammar
+      if (!isObj(data) || !Array.isArray(data.grammar)) c.one(file, 'erwartet { level, grammar: [...] }')
+      else {
+        c.add(file, unknownFields(data, ['level', 'grammar']))
+        if (data.level !== lv.level) c.one(file, `level ${String(data.level)} passt nicht zum Ordner (HSK ${lv.level})`)
+        data.grammar.forEach((o: unknown, i: number) => {
+          if (!isObj(o)) return c.one(`${file} #${i + 1}`, 'kein Grammatikpunkt')
+          const where = `${file} ${typeof o.id === 'string' ? o.id : `#${i + 1}`}`
+          const p = checkGrammarForm(o, lv.level, today)
+          c.add(where, p)
+          if (typeof o.id !== 'string') return
+          if (grammar.has(o.id)) return c.one(where, `id doppelt (auch in ${grammar.get(o.id)!.file})`)
+          const reviewed = o.reviewed !== undefined && !checkReviewed(o.reviewed, today).length
+          grammar.set(o.id, { g: o as unknown as GrammarPoint, file, reviewed })
+        })
+      }
+    }
+  }
+
+  // --- Lektionen in Pfad-Reihenfolge
+  interface Entry {
+    lesson: Lesson
+    level: number
+    file: string
+  }
+  const path: Entry[] = []
+  const unitIds = new Set<string>()
+  const lessonIds = new Set<string>()
+  let unitCount = 0
+  for (const lv of levels) {
+    if (!lv.lessons) continue
+    const { file, data } = lv.lessons
+    if (!isObj(data) || !Array.isArray(data.units)) {
+      c.one(file, 'erwartet { level, units: [...] }')
+      continue
+    }
+    c.add(file, unknownFields(data, ['level', 'units']))
+    if (data.level !== lv.level) c.one(file, `level ${String(data.level)} passt nicht zum Ordner (HSK ${lv.level})`)
+    data.units.forEach((u: unknown, ui: number) => {
+      if (!isObj(u)) return c.one(`${file} Einheit ${ui + 1}`, 'keine Einheit')
+      const uWhere = `${file} ${typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}`}`
+      c.add(uWhere, [...unknownFields(u, ['id', 'title', 'lessons']), ...idProblems(u.id), ...checkGermanText('title', u.title)])
+      if (typeof u.id === 'string') {
+        if (unitIds.has(u.id)) c.one(uWhere, 'id doppelt')
+        unitIds.add(u.id)
+      }
+      if (!Array.isArray(u.lessons) || !u.lessons.length) return c.one(uWhere, 'keine Lektionen')
+      unitCount++
+      u.lessons.forEach((o: unknown, li: number) => {
+        if (!isObj(o)) return c.one(`${uWhere} Lektion ${li + 1}`, 'keine Lektion')
+        const where = `${file} ${typeof o.id === 'string' ? o.id : `Lektion ${li + 1}`}`
+        const p = checkLessonForm(o, today)
+        c.add(where, p)
+        if (typeof o.id !== 'string') return
+        if (lessonIds.has(o.id)) return c.one(where, 'id doppelt')
+        lessonIds.add(o.id)
+        if (p.some((x) => x.includes('keine Liste') || x.endsWith(' fehlt'))) return // Form kaputt: Inhalt nicht weiter prüfen
+        path.push({ lesson: o as unknown as Lesson, level: lv.level, file })
+      })
+    })
+  }
+
+  const known = new Set<string>()
+  const wordIntro = new Map<string, string>()
+  const sentenceIntro = new Map<string, number>()
+  const grammarIntro = new Map<string, number>()
+  let unreviewed = 0
+  let firstUnreviewed = ''
+  path.forEach(({ lesson: L, level, file }, idx) => {
+    const where = `${file} ${L.id}`
+    const extra = L.extra ?? []
+    // neue Wörter
+    for (const k of L.words) {
+      const lvl = levelOf.get(k)
+      if (lvl === undefined) c.one(where, `Wort „${k}“ steht in keiner Wortliste`)
+      else if (lvl === 'extra') c.one(where, `„${k}“ ist ein Zusatzwort – unter extra eintragen`)
+      else if (lvl !== level) c.one(where, `„${k}“ ist HSK ${lvl} – in einer HSK-${level}-Lektion unter extra eintragen`)
+    }
+    for (const k of extra) {
+      const lvl = levelOf.get(k)
+      if (lvl === undefined) c.one(where, `Zusatzwort „${k}“ steht weder in einer Wortliste noch in extra-words.json`)
+      else if (lvl === level) c.one(where, `„${k}“ ist HSK ${level} – unter words eintragen`)
+    }
+    for (const k of newWordsOf(L)) {
+      const before = wordIntro.get(k)
+      if (before) c.one(where, `„${k}“ wird schon in ${before} eingeführt`)
+      else wordIntro.set(k, L.id)
+      known.add(k)
+    }
+    // Art der Lektion
+    const hasNew = newWordsOf(L).length + L.grammar.length + L.sentences.length + L.practice.length > 0
+    if (L.kind === 'neu' && !newWordsOf(L).length && !L.sentences.length && !L.practice.length) c.one(where, 'neue Lektion ohne neue Wörter oder Sätze')
+    if (L.kind !== 'neu' && hasNew) c.one(where, `${L.kind}: keine neuen Wörter, Grammatik oder Sätze – nur review`)
+    if (L.kind !== 'neu' && !L.review.length) c.one(where, `${L.kind}: review nennt keine Sätze`)
+    // eingeführte Sätze: nur gelernte Wörter
+    for (const id of introducedSentencesOf(L)) {
+      const entry = sentences.get(id)
+      if (!entry) {
+        c.one(where, `Satz „${id}“ gibt es nicht`)
+        continue
+      }
+      const before = sentenceIntro.get(id)
+      if (before !== undefined) c.one(where, `Satz „${id}“ wird schon in ${path[before].lesson.id} eingeführt`)
+      else sentenceIntro.set(id, idx)
+      if (Array.isArray(entry.s.words)) c.add(`${where} ${id}`, checkOnlyKnownWords(entry.s.words, known))
+    }
+    // Grammatik
+    for (const g of L.grammar) {
+      const entry = grammar.get(g)
+      if (!entry) {
+        c.one(where, `Grammatikpunkt „${g}“ gibt es nicht`)
+        continue
+      }
+      const before = grammarIntro.get(g)
+      if (before !== undefined) c.one(where, `Grammatikpunkt „${g}“ wird schon in ${path[before].lesson.id} eingeführt`)
+      else grammarIntro.set(g, idx)
+      for (const ex of Array.isArray(entry.g.examples) ? entry.g.examples : []) {
+        const at = sentenceIntro.get(ex)
+        if (!sentences.has(ex)) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ gibt es nicht`)
+        else if (at === undefined || at > idx) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ ist in ${L.id} noch nicht eingeführt`)
+      }
+    }
+    // Wiederholung: nur früher Eingeführtes
+    for (const id of L.review) {
+      if (!sentences.has(id)) c.one(where, `review: Satz „${id}“ gibt es nicht`)
+      else {
+        const at = sentenceIntro.get(id)
+        if (at === undefined || at >= idx) c.one(where, `review: Satz „${id}“ wird erst später eingeführt`)
+      }
+    }
+    for (const k of L.write ?? []) if (!known.has(k)) c.one(where, `write: „${k}“ ist bis hierhin nicht gelernt`)
+    // Lücken
+    const usable = new Set([...introducedSentencesOf(L), ...L.review])
+    ;(L.drills ?? []).forEach((d: Drill, i) => {
+      const dw = `${where} drills[${i}]`
+      const s = sentences.get(d.s)?.s
+      if (!usable.has(d.s) || !s) return c.one(dw, `Satz „${d.s}“ gehört nicht zu dieser Lektion (sentences, practice oder review)`)
+      const right = Array.isArray(s.words) ? s.words[d.gap] : undefined
+      if (!right) return c.one(dw, `gap ${d.gap} liegt außerhalb des Satzes`)
+      for (const k of d.wrong) {
+        if (!words.has(k)) c.one(dw, `Ablenker „${k}“ steht in keiner Wortliste`)
+        else if (k === right || words.get(k)!.s === words.get(right)?.s) c.one(dw, `Ablenker „${k}“ ist das richtige Wort`)
+        else if (!known.has(k)) c.one(dw, `Ablenker „${k}“ ist bis hierhin nicht gelernt`)
+      }
+    })
+    // Prüfvermerk
+    if (L.reviewed === undefined) {
+      unreviewed++
+      firstUnreviewed ||= L.id
+    } else if (!checkReviewed(L.reviewed, today).length) {
+      for (const g of L.grammar) if (grammar.get(g) && !grammar.get(g)!.reviewed) c.one(where, `geprüfte Lektion nutzt ungeprüften Grammatikpunkt „${g}“`)
+      const usesExtra = [...extra, ...introducedSentencesOf(L).flatMap((id) => sentences.get(id)?.s.words ?? [])].some((k) => levelOf.get(k) === 'extra')
+      if (usesExtra && !extraReviewed) c.one(where, 'geprüfte Lektion nutzt Zusatzwörter, extra-words.json hat aber keinen gültigen Prüfvermerk')
+    }
+  })
+
+  for (const [id, { file }] of sentences) if (!sentenceIntro.has(id)) c.one(`${file} ${id}`, 'Satz wird in keiner Lektion eingeführt (sentences oder practice)')
+  for (const [id, { file }] of grammar) if (!grammarIntro.has(id)) c.one(`${file} ${id}`, 'Grammatikpunkt wird in keiner Lektion eingeführt')
+
+  if (unreviewed) notes.push(`${unreviewed} Lektion${unreviewed === 1 ? '' : 'en'} ohne Prüfvermerk, ab ${firstUnreviewed} erscheint nichts in der App`)
+  for (const lv of levels) {
+    if (!lv.lessons) continue
+    const all = [...hsk.values()].filter((h) => h.level === lv.level).length
+    const done = [...wordIntro.keys()].filter((k) => levelOf.get(k) === lv.level).length
+    notes.push(`HSK ${lv.level}: ${done} von ${all} Wörtern in Lektionen eingeführt`)
+  }
+
+  const summary =
+    `${path.length} Lektionen in ${unitCount} Einheiten, ${sentences.size} Sätze, ${grammar.size} Grammatikpunkte` +
+    (input.extra ? `, ${extraCount} Zusatzwörter` : '')
+  return { problems: c.problems, notes, summary }
+}

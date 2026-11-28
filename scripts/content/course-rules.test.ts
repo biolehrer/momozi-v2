@@ -1,0 +1,349 @@
+// Prüft die Regeln für Lektionen, Sätze, Grammatik und Zusatzwörter: echte Fehler finden, korrekte Inhalte durchlassen.
+import { describe, expect, it } from 'vitest'
+import type { Word } from '../../src/lib/types.ts'
+import { checkCourse, checkSpoken, isPermutationOf, type CourseInput } from './course-rules.ts'
+import { buildReadings } from './rules.ts'
+
+const W = (s: string, n: string, m: string, extra: Partial<Word> = {}): Word => ({ s, n, m, ...extra })
+const HSK1: Word[] = [
+  W('你', 'ni3', 'du'),
+  W('好', 'hao3', 'gut'),
+  W('你好', 'ni3 hao3', 'hallo'),
+  W('我', 'wo3', 'ich'),
+  W('是', 'shi4', 'sein'),
+  W('老师', 'lao3 shi1', 'Lehrer(in)'),
+  W('学生', 'xue2 sheng1', 'Schüler(in)'),
+  W('不', 'bu4', 'nicht'),
+  W('吗', 'ma5', 'Fragepartikel'),
+  W('也', 'ye3', 'auch'),
+  W('很', 'hen3', 'sehr'),
+  W('一', 'yi1', 'eins'),
+  W('个', 'ge4', 'Zählwort'),
+  W('点', 'dian3', 'Uhr; Punkt'),
+  W('哪儿', 'na3 r5', 'wo'),
+  W('哪', 'na3', 'welche(r, s)', { a: ['nei3'] }),
+  W('国', 'guo2', 'Land'),
+  W('人', 'ren2', 'Mensch'),
+  W('想', 'xiang3', 'denken'),
+  W('高兴', 'gao1 xing4', 'froh'),
+]
+const HSK2: Word[] = [W('姓', 'xing4', 'mit Familiennamen heißen')]
+const hsk = new Map<string, { word: Word; level: number }>([
+  ...HSK1.map((w): [string, { word: Word; level: number }] => [`${w.s}|${w.n}`, { word: w, level: 1 }]),
+  ...HSK2.map((w): [string, { word: Word; level: number }] => [`${w.s}|${w.n}`, { word: w, level: 2 }]),
+])
+const WORDS = new Map([...hsk].map(([k, v]) => [k, v.word]))
+const readings = buildReadings([
+  ['马', 'ma3', 'Pferd'],
+  ['克', 'ke4', 'Gramm'],
+  ['德', 'de2', 'Tugend'],
+  ['国', 'guo2', 'Land'],
+])
+const R = { by: 'Claude', date: '2026-11-28' }
+const TODAY = '2026-11-28'
+
+describe('gesprochenes Pinyin', () => {
+  const ok = (zh: string, words: string[], spoken: string) => expect(checkSpoken({ zh, words, spoken }, WORDS)).toEqual([])
+  const bad = (zh: string, words: string[], spoken: string, part: string) => {
+    const problems = checkSpoken({ zh, words, spoken }, WORDS)
+    expect(problems.join(' | ')).toContain(part)
+  }
+
+  it('Grundform und 3.-Ton-Sandhi, auch über Wortgrenzen', () => {
+    ok('你好！', ['你好|ni3 hao3'], 'ni2 hao3 !')
+    ok('你好！', ['你好|ni3 hao3'], 'ni3 hao3 !')
+    ok('我很好。', ['我|wo3', '很|hen3', '好|hao3'], 'wo2/hen2/hao3 .')
+    ok('我也很高兴。', ['我|wo3', '也|ye3', '很|hen3', '高兴|gao1 xing4'], 'wo2/ye2/hen3/gao1 xing4 .')
+  })
+  it('kein Sandhi vor anderem Ton und über Satzzeichen hinweg', () => {
+    bad('很高兴。', ['很|hen3', '高兴|gao1 xing4'], 'hen2/gao1 xing4 .', 'Ton 2')
+    bad('我，你好！', ['我|wo3', '你好|ni3 hao3'], 'wo2 , ni2 hao3 !', '„我“ gesprochen mit Ton 2')
+  })
+  it('Erhua-r zählt beim Sandhi nicht als Silbe', () => {
+    ok('哪儿好？', ['哪儿|na3 r5', '好|hao3'], 'na2 r5/hao3 ?')
+  })
+  it('Tonwechsel von 一 und 不', () => {
+    ok('不是。', ['不|bu4', '是|shi4'], 'bu2/shi4 .')
+    ok('不好。', ['不|bu4', '好|hao3'], 'bu4/hao3 .')
+    bad('不好。', ['不|bu4', '好|hao3'], 'bu2/hao3 .', '„不“ gesprochen mit Ton 2')
+    ok('一个人。', ['一|yi1', '个|ge4', '人|ren2'], 'yi2/ge5/ren2 .')
+    ok('一点。', ['一|yi1', '点|dian3'], 'yi4/dian3 .')
+    bad('一个。', ['一|yi1', '个|ge4'], 'yi4/ge4 .', '„一“ gesprochen mit Ton 4')
+    bad('不是。', ['不|bu4', '是|shi4'], 'bu1/shi4 .', '„不“ gesprochen mit Ton 1')
+  })
+  it('neutraler Ton und weitere Lesungen aus der Wortliste', () => {
+    ok('想想。', ['想|xiang3', '想|xiang3'], 'xiang2/xiang5 .')
+    ok('哪国人？', ['哪|na3', '国|guo2', '人|ren2'], 'nei3/guo2/ren2 ?')
+  })
+  it('falsche Laute, falscher Ton, falsche Silbenzahl', () => {
+    bad('你好！', ['你好|ni3 hao3'], 'ni3 hao4 !', '„好“ gesprochen mit Ton 4')
+    bad('你好！', ['你好|ni3 hao3'], 'li3 hao3 !', 'Grundform „ni3“')
+    bad('你好！', ['你好|ni3 hao3'], 'ni3 !', '1 Silben gesprochen')
+    bad('你好！', ['你好|ni3 hao3'], 'nii3 hao3 !', 'gibt es im Pinyin nicht')
+    bad('你好！', ['你好|ni3 hao3'], 'ni hao3 !', 'ohne Ton')
+  })
+  it('Wörter und Satzzeichen müssen zum Satz passen', () => {
+    bad('你好！', ['你好|ni3 hao3'], 'ni2 hao3 .', 'Satzzeichen')
+    bad('我是老师。', ['我|wo3', '是|shi4', '老师|lao3 shi1'], 'wo3 shi4/lao3 shi1 .', '2 Wörter, der Satz 3')
+    bad('我是。', ['我|wo3', '是|shi4'], 'wo3//shi4 .', 'leeres Wort')
+  })
+})
+
+describe('isPermutationOf', () => {
+  it('dieselben Wörter in anderer Reihenfolge', () => {
+    expect(isPermutationOf('今天我去', ['我', '今天', '去'])).toBe(true)
+    expect(isPermutationOf('我去今天', ['我', '今天', '去'])).toBe(true)
+    expect(isPermutationOf('我今去', ['我', '今天', '去'])).toBe(false)
+    expect(isPermutationOf('我我去', ['我', '去'])).toBe(false)
+  })
+})
+
+// --- ein kleiner, korrekter Kurs, den die Tests gezielt kaputt machen
+interface Course {
+  lessons: { level: number; units: { id: string; title: string; lessons: Record<string, unknown>[] }[] }
+  sentences: { level: number; sentences: Record<string, unknown>[] }
+  grammar: { level: number; grammar: Record<string, unknown>[] }
+  extra: { reviewed?: unknown; words: Record<string, unknown>[] }
+}
+function course(): Course {
+  return {
+    lessons: {
+      level: 1,
+      units: [
+        {
+          id: 'h1-u01',
+          title: 'Begrüßen',
+          lessons: [
+            {
+              id: 'h1-l01',
+              title: 'Hallo',
+              kind: 'neu',
+              words: ['你好|ni3 hao3', '你|ni3', '好|hao3', '我|wo3', '是|shi4', '老师|lao3 shi1'],
+              extra: ['马克|ma3 ke4'],
+              grammar: ['h1-g01'],
+              sentences: ['s1', 's2'],
+              practice: ['s3'],
+              review: [],
+              write: ['你|ni3'],
+              drills: [{ s: 's2', gap: 1, wrong: ['你|ni3'] }],
+              reviewed: R,
+            },
+            {
+              id: 'h1-l02',
+              title: 'Nicht',
+              kind: 'neu',
+              words: ['不|bu4', '吗|ma5'],
+              extra: ['姓|xing4'],
+              grammar: [],
+              sentences: ['s4'],
+              practice: [],
+              review: ['s2'],
+              reviewed: R,
+            },
+            { id: 'h1-l03', title: 'Wiederholung', kind: 'wiederholung', words: [], grammar: [], sentences: [], practice: [], review: ['s1', 's4'], reviewed: R },
+          ],
+        },
+      ],
+    },
+    sentences: {
+      level: 1,
+      sentences: [
+        { id: 's1', zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!' },
+        { id: 's2', zh: '我是老师。', words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/shi4/lao3 shi1 .', de: 'Ich bin Lehrer.' },
+        { id: 's3', zh: '我是马克。', words: ['我|wo3', '是|shi4', '马克|ma3 ke4'], spoken: 'wo3/shi4/ma3 ke4 .', de: 'Ich bin Mark.' },
+        { id: 's4', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.' },
+      ],
+    },
+    grammar: {
+      level: 1,
+      grammar: [
+        {
+          id: 'h1-g01',
+          level: 1,
+          title: 'Sätze mit 是',
+          summary: 'A 是 B: A ist B.',
+          explain: ['是 verbindet zwei Nomen.'],
+          patterns: [{ form: 'A + 是 + B', de: 'A ist B' }],
+          examples: ['s2'],
+          reviewed: R,
+        },
+      ],
+    },
+    extra: { reviewed: R, words: [{ s: '马克', n: 'Ma3 ke4', m: 'Mark (Vorname)' }] },
+  }
+}
+function run(c: Course, today = TODAY) {
+  const input: CourseInput = {
+    levels: [
+      {
+        level: 1,
+        lessons: { file: 'content/hsk1/lessons.json', data: c.lessons },
+        sentences: { file: 'content/hsk1/sentences.json', data: c.sentences },
+        grammar: { file: 'content/hsk1/grammar.json', data: c.grammar },
+      },
+    ],
+    extra: { file: 'content/extra-words.json', data: c.extra },
+    hsk,
+    readings,
+    today,
+  }
+  return checkCourse(input)
+}
+const lesson = (c: Course, i: number) => c.lessons.units[0].lessons[i]
+const sentence = (c: Course, id: string) => c.sentences.sentences.find((s) => s.id === id)!
+function expectProblem(c: Course, part: string) {
+  const { problems } = run(c)
+  expect(problems.join('\n')).toContain(part)
+}
+
+describe('checkCourse', () => {
+  it('ein korrekter Kurs besteht', () => {
+    const r = run(course())
+    expect(r.problems).toEqual([])
+    expect(r.summary).toBe('3 Lektionen in 1 Einheiten, 4 Sätze, 1 Grammatikpunkte, 1 Zusatzwörter')
+    expect(r.notes).toContain('HSK 1: 8 von 20 Wörtern in Lektionen eingeführt')
+  })
+
+  it('Form: unbekannte Felder, falsche IDs, falsche Stufe, Leerraum im Deutschen', () => {
+    let c = course()
+    lesson(c, 0).n = 1
+    expectProblem(c, 'unbekanntes Feld „n“')
+    c = course()
+    lesson(c, 0).id = 'H1 L01'
+    expectProblem(c, 'nur Kleinbuchstaben')
+    c = course()
+    c.sentences.level = 2
+    expectProblem(c, 'passt nicht zum Ordner')
+    c = course()
+    sentence(c, 's2').de = 'Ich bin  Lehrer.'
+    expectProblem(c, 'doppelte Leerzeichen')
+    c = course()
+    lesson(c, 0).kind = 'neu2'
+    expectProblem(c, 'kind muss')
+  })
+
+  it('Sätze: Zerlegung, Zeichen, weitere Wortstellungen, Doppelte', () => {
+    let c = course()
+    sentence(c, 's2').words = ['我|wo3', '老师|lao3 shi1']
+    expectProblem(c, 'ergibt nicht den Satz')
+    c = course()
+    sentence(c, 's2').zh = '我是老师.'
+    expectProblem(c, 'weder Schriftzeichen noch erlaubtes Satzzeichen')
+    c = course()
+    sentence(c, 's2').alt = ['老师是我。']
+    expect(run(c).problems).toEqual([])
+    sentence(c, 's2').alt = ['我是学生。']
+    expectProblem(c, 'nicht aus denselben Wörtern')
+    c = course()
+    sentence(c, 's3').zh = '我是老师！'
+    sentence(c, 's3').words = ['我|wo3', '是|shi4', '老师|lao3 shi1']
+    sentence(c, 's3').spoken = 'wo3/shi4/lao3 shi1 !'
+    expectProblem(c, 'gleicher Satz wie s2')
+    c = course()
+    sentence(c, 's3').de = 'ich bin Lehrer'
+    expectProblem(c, 'gleiche Übersetzung wie s2')
+    c = course()
+    sentence(c, 's2').spoken = 'wo2/shi4/lao3 shi1 .'
+    expectProblem(c, '„我“ gesprochen mit Ton 2')
+  })
+
+  it('jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt', () => {
+    let c = course()
+    lesson(c, 1).practice = ['s3']
+    expectProblem(c, 'Satz „s3“ wird schon in h1-l01 eingeführt')
+    c = course()
+    lesson(c, 0).practice = []
+    expectProblem(c, 's3: Satz wird in keiner Lektion eingeführt')
+    c = course()
+    lesson(c, 0).grammar = []
+    expectProblem(c, 'h1-g01: Grammatikpunkt wird in keiner Lektion eingeführt')
+    c = course()
+    lesson(c, 0).sentences = ['s1', 's2', 's9']
+    expectProblem(c, 'Satz „s9“ gibt es nicht')
+  })
+
+  it('Sätze nutzen nur bis dahin gelernte Wörter', () => {
+    const c = course()
+    lesson(c, 0).practice = []
+    lesson(c, 1).practice = ['s3']
+    lesson(c, 0).extra = []
+    lesson(c, 1).extra = ['姓|xing4']
+    expectProblem(c, 'Wort „马克|ma3 ke4“ wurde bis hierhin noch nicht gelernt')
+  })
+
+  it('Wiederholung nur von früher Eingeführtem, Grammatik-Beispiele rechtzeitig', () => {
+    let c = course()
+    lesson(c, 0).review = ['s4']
+    expectProblem(c, 'review: Satz „s4“ wird erst später eingeführt')
+    c = course()
+    c.grammar.grammar[0].examples = ['s4']
+    expectProblem(c, 'Beispielsatz „s4“ ist in h1-l01 noch nicht eingeführt')
+  })
+
+  it('Wörter: richtige Stufe, Zusatzwörter unter extra, jedes nur einmal', () => {
+    let c = course()
+    lesson(c, 1).extra = []
+    lesson(c, 1).words = ['不|bu4', '吗|ma5', '姓|xing4']
+    expectProblem(c, '„姓|xing4“ ist HSK 2')
+    c = course()
+    lesson(c, 1).extra = ['姓|xing4', '也|ye3']
+    expectProblem(c, '„也|ye3“ ist HSK 1 – unter words eintragen')
+    c = course()
+    lesson(c, 1).words = ['不|bu4', '吗|ma5', '你|ni3']
+    expectProblem(c, '„你|ni3“ wird schon in h1-l01 eingeführt')
+    c = course()
+    lesson(c, 1).words = ['不|bu4', '吗|ma5', '狗|gou3']
+    expectProblem(c, 'Wort „狗|gou3“ steht in keiner Wortliste')
+    c = course()
+    lesson(c, 0).write = ['不|bu4']
+    expectProblem(c, 'write: „不|bu4“ ist bis hierhin nicht gelernt')
+  })
+
+  it('Zusatzwörter: Form, keine Dopplung mit den HSK-Listen', () => {
+    let c = course()
+    c.extra.words.push({ s: '你', n: 'ni3', m: 'du' })
+    expectProblem(c, 'steht schon in der Wortliste HSK 1')
+    c = course()
+    c.extra.words.push({ s: '德国', n: 'De2 guo2' })
+    expectProblem(c, 'Bedeutung (m) fehlt')
+  })
+
+  it('Lückenübungen', () => {
+    let c = course()
+    lesson(c, 0).drills = [{ s: 's2', gap: 1, wrong: ['是|shi4'] }]
+    expectProblem(c, 'ist das richtige Wort')
+    c = course()
+    lesson(c, 0).drills = [{ s: 's2', gap: 1, wrong: ['不|bu4'] }]
+    expectProblem(c, 'Ablenker „不|bu4“ ist bis hierhin nicht gelernt')
+    c = course()
+    lesson(c, 0).drills = [{ s: 's2', gap: 5, wrong: ['你|ni3'] }]
+    expectProblem(c, 'gap 5 liegt außerhalb des Satzes')
+    c = course()
+    lesson(c, 0).drills = [{ s: 's4', gap: 1, wrong: ['你|ni3'] }]
+    expectProblem(c, 'gehört nicht zu dieser Lektion')
+  })
+
+  it('Wiederholungslektionen führen nichts Neues ein', () => {
+    const c = course()
+    lesson(c, 2).words = ['也|ye3']
+    expectProblem(c, 'wiederholung: keine neuen Wörter')
+  })
+
+  it('Prüfvermerke: ohne Vermerk nur ein Hinweis, geprüft setzt Geprüftes voraus', () => {
+    let c = course()
+    delete lesson(c, 1).reviewed
+    let r = run(c)
+    expect(r.problems).toEqual([])
+    expect(r.notes.join(' ')).toContain('1 Lektion ohne Prüfvermerk, ab h1-l02')
+    c = course()
+    lesson(c, 0).reviewed = { by: 'Claude', date: '2026-11-29' }
+    expectProblem(c, 'liegt in der Zukunft')
+    c = course()
+    delete c.grammar.grammar[0].reviewed
+    expectProblem(c, 'ungeprüften Grammatikpunkt „h1-g01“')
+    c = course()
+    delete c.extra.reviewed
+    r = run(c)
+    expect(r.problems.join('\n')).toContain('extra-words.json hat aber keinen gültigen Prüfvermerk')
+  })
+})

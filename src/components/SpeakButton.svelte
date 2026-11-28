@@ -1,0 +1,66 @@
+<script lang="ts">
+  // Lautsprecher-Taste: leuchtet, solange ihre Aufnahme läuft
+  import Icon from './Icon.svelte'
+
+  let {
+    onclick,
+    active = false,
+    disabled = false,
+    size = 'md',
+    label = 'Anhören',
+  }: { onclick: () => void; active?: boolean; disabled?: boolean; size?: 'sm' | 'md' | 'lg'; label?: string } = $props()
+</script>
+
+<button class="speak {size}" class:active {disabled} aria-label={label} title={label} {onclick}>
+  <Icon name="speaker" size={size === 'lg' ? 40 : size === 'sm' ? 18 : 24} />
+</button>
+
+<style>
+  .speak {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition:
+      background 0.15s,
+      color 0.15s,
+      transform 0.08s;
+  }
+  .speak:active {
+    transform: scale(0.94);
+  }
+  .speak.sm {
+    width: 36px;
+    height: 36px;
+  }
+  .speak.lg {
+    width: 104px;
+    height: 104px;
+    border-width: 2px;
+  }
+  .speak.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  .speak:disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+  .speak:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .speak:not(:disabled):not(.active):hover {
+      background: var(--surface-2);
+    }
+  }
+</style>

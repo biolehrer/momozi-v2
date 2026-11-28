@@ -1,0 +1,150 @@
+# Lerninhalte und Lernpfad
+
+So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie die Inhaltsprüfung sie kontrolliert und wie die App daraus Übungen macht. Die Typen stehen in `src/lib/content.ts`, die Prüfregeln in `scripts/content/course-rules.ts`.
+
+## Dateien
+
+| Datei | Inhalt |
+| --- | --- |
+| `content/hsk<N>/lessons.json` | Einheiten und Lektionen einer HSK-Stufe in Pfad-Reihenfolge |
+| `content/hsk<N>/sentences.json` | alle Sätze der Stufe |
+| `content/hsk<N>/grammar.json` | Grammatikpunkte der Stufe, auf Deutsch erklärt |
+| `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Zählwörter), die Lektionen früher brauchen |
+
+Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `马克|ma3 ke4`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
+
+## lessons.json
+
+```json
+{ "level": 1, "units": [ { "id": "h1-u01", "title": "Begrüßen und vorstellen", "lessons": [
+  {
+    "id": "h1-l05",
+    "title": "Wie heißt du?",
+    "goal": "Du kannst nach Namen und Herkunft fragen …",
+    "kind": "neu",
+    "words": ["叫|jiao4", "什么|shen2 me5", "名字|ming2 zi5"],
+    "extra": ["安娜|an1 na4", "马克|ma3 ke4"],
+    "grammar": ["h1-g10"],
+    "sentences": ["h1-l05-s01", "h1-l05-s02"],
+    "practice": ["h1-l05-s09"],
+    "review": ["h1-l04-s04"],
+    "write": ["叫|jiao4"],
+    "drills": [ { "s": "h1-l05-s01", "gap": 2, "wrong": ["吗|ma5", "呢|ne5"] } ],
+    "reviewed": { "by": "Claude", "date": "2026-11-28" }
+  }
+] } ] }
+```
+
+- Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
+- `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den Lektionen der Einheit.
+- `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen oder aus `extra-words.json`. Beide gelten ab dieser Lektion als bekannt.
+- `sentences`: Lernsätze (vorgestellt und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
+- `write` (optional): Wörter, deren Zeichen in dieser Lektion geschrieben werden (siehe „Zeichen schreiben“ unten).
+- `drills` (optional): Lückenübungen. `gap` ist der Index in `words` des Satzes, `wrong` sind Wörter, die an dieser Stelle sicher falsch sind. Ablenker für Lücken gibt es nur von Hand, weil automatisch gewählte oft auch richtig wären (你是老师＿？ geht mit 吗 und mit 吧).
+- `reviewed`: Prüfvermerk. Er deckt die Lektion und die Sätze, die sie einführt. Die App zeigt den Pfad nur bis zur ersten Lektion ohne gültigen Vermerk.
+
+## sentences.json
+
+```json
+{ "level": 1, "sentences": [ {
+  "id": "h1-l05-s02",
+  "zh": "我叫安娜。",
+  "words": ["我|wo3", "叫|jiao4", "安娜|an1 na4"],
+  "spoken": "wo3/jiao4/an1 na4 .",
+  "de": "Ich heiße Anna.",
+  "lit": "Ich heißen Anna.",
+  "note": "Kurzer Hinweis",
+  "alt": ["…"]
+} ] }
+```
+
+- `words`: Wortschlüssel in Satzfolge ohne Satzzeichen; zusammen genau die Zeichen von `zh`. Sie sind zugleich die Bausteine beim Satzbauen.
+- `spoken`: Pinyin, wie der Satz gesprochen wird. Wörter durch `/`, Silben durch Leerzeichen, Satzzeichen `, . ? ! : ;` als eigene Teile, Zahlentöne wie gesprochen: 3.-Ton-Sandhi auch über Wortgrenzen, Wechsel bei 一 und 不, neutrale Töne. Erhua als eigene Silbe `r5`. Aus `spoken` entstehen die Satzaufnahmen.
+- Angezeigt wird das Pinyin je Zeichen mit den gesprochenen Tönen; nur der 3.-Ton-Sandhi wird wie in Lehrbüchern nicht angezeigt (你好 zeigt nǐ hǎo, die Aufnahme spricht ní hǎo).
+- `de`: deutsche Übersetzung, eindeutig innerhalb der Stufe. `lit` (optional): wörtliche Übersetzung. `note` (optional): Hinweis. `alt` (optional): weitere richtige Wortstellungen mit denselben Wörtern, die beim Satzbauen gelten.
+
+## grammar.json
+
+```json
+{ "level": 1, "grammar": [ {
+  "id": "h1-g10", "level": 1, "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 8, 48",
+  "title": "Fragen mit Fragewort: 什么, 谁, 哪",
+  "summary": "Ein Satz, der den Kern sagt.",
+  "explain": ["Absätze auf Deutsch, Chinesisch darin wird hervorgehoben"],
+  "patterns": [ { "form": "… 什么 …？", "de": "was …?" } ],
+  "examples": ["h1-l05-s01"],
+  "pitfalls": ["typische Fehler"],
+  "reviewed": { "by": "Claude", "date": "2026-11-28" }
+} ] }
+```
+
+Erklärt wird direkt auf Deutsch, ohne Englisch als Zwischensprache. Beispielsätze sind Satz-IDs und müssen spätestens in der Lektion eingeführt sein, die den Punkt einführt. Grammatik ohne Prüfvermerk zeigt die App nicht.
+
+## extra-words.json
+
+```json
+{ "reviewed": { "by": "Claude", "date": "2026-11-28" },
+  "words": [ { "s": "马克", "n": "Ma3 ke4", "m": "Mark (Vorname)" } ] }
+```
+
+Gleiche Form wie die HSK-Wörter (`s`, `n`, `m`, optional `x`, `a`), damit die App sie wie Wörter behandelt. Ohne Prüfvermerk lädt die App die Datei nicht.
+
+## Inhaltsprüfung
+
+`npm run check:content` prüft alle Dateien unter `content/` (Abschnitt „Lernpfad“):
+
+- Form: erlaubte Felder, IDs in Kleinbuchstaben mit Bindestrich, Pflichtfelder, Satzzeichen.
+- Sätze: Die Wörter ergeben genau die Zeichen; jedes Wort steht in einer Wortliste. `spoken` passt Silbe für Silbe zu den Wörtern; jeder Ton ist der Grundton, der neutrale Ton, eine belegte Lesung oder eine erlaubte Tonänderung (3.-Ton-Sandhi vor einem 3. Ton oder bei Verdopplung, 一 und 不 vor dem folgenden Ton). Satzzeichen in `spoken` passen zu `zh`. `alt` nutzt dieselben Wörter in anderer Folge.
+- Keine doppelten Sätze und keine zwei Sätze mit derselben deutschen Übersetzung, sonst wäre beim Satzbauen unklar, welcher gemeint ist.
+- Pfad: Jedes Wort, jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt. Sätze nutzen nur Wörter, die bis dahin eingeführt sind. `words` stammen aus der Stufe der Lektion, alles andere steht unter `extra`. `review` nennt nur frühere Sätze, `write` nur bekannte Wörter. Lücken zeigen auf einen Satz der Lektion, und ihre Ablenker sind bekannt und wirklich falsch.
+- Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`. Lektionen ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze oder Grammatikpunkte sind Fehler.
+
+Die Tests dazu stehen in `scripts/content/course-rules.test.ts`.
+
+## Wie eine Lektion abläuft
+
+Die App erzeugt die Übungen aus den Inhalten (`src/lib/lesson/plan.ts`, eine Lektion dauert etwa zehn Minuten):
+
+1. Neue Wörter in Dreiergruppen: vorstellen (Zeichen, Pinyin, Aussprache, Bedeutung), dann abfragen (Bedeutung wählen, Zeichen wählen, hören).
+2. Paare finden mit den neuen Wörtern.
+3. Grammatik-Karten der Lektion.
+4. Lernsätze: vorstellen, dann aus Bausteinen bauen. Ein Baustein spricht beim Antippen sein Wort, nach der richtigen Lösung kommt der ganze Satz.
+5. Gemischter Block: Übungssätze bauen, übersetzen (Chinesisch → Deutsch als Auswahl), hören und bauen, Lücken, Lernsätze in anderer Form, dazu fällige Wörter und Sätze früherer Lektionen.
+
+Hörübungen gibt es nur, wenn die Aussprache vorhanden ist und automatisch abgespielt wird (Optionen). Eine falsche Antwort kommt drei Übungen später noch einmal, höchstens zweimal; der Fortschrittsbalken hat ein festes Ziel. Wiederholungs- und Testlektionen sowie die freie Wiederholung im Pfad bestehen nur aus dem gemischten Block.
+
+Gedächtnis (`src/lib/memory.ts`): eine Lernkartei für Wörter und Sätze. Nach jeder Lektion zählt für jedes Element der erste Versuch: richtig eine Stufe hoch, falsch zwei zurück. Abstände 1, 2, 4, 8, 16, 32, 64 Tage. „Wiederholen“ holt fällige und schwache Elemente zuerst.
+
+XP (`src/lib/progress.ts`): 10 je neue Lektion oder Wiederholungslektion, 20 je Test, die Hälfte beim erneuten Durchgang, 5 für eine freie Wiederholung. Die XP der ersten Durchgänge füllen den Balken der HSK-Stufe. Dazu die Tagesserie. Weitere Spielmechanik gibt es bewusst nicht.
+
+Der Lernstand liegt nur im Browser (IndexedDB `momozi2`). In der Prototyp-Phase kann er bei Updates verloren gehen.
+
+## Aussprache
+
+Die Audiodatenbank liegt in einem eigenen Repository und erscheint unter `VITE_AUDIO_BASE` (Standard `https://biolehrer.github.io/momozi-audio/`). Die App liest dort `index.json`:
+
+```json
+{
+  "version": "2026-12-01.1",
+  "voice": { "name": "zf_001", "model": "Kokoro v1.1-zh", "license": "Apache 2.0" },
+  "voices": { "zm_010": { "name": "zm_010", "model": "Kokoro v1.1-zh", "license": "Apache 2.0" } },
+  "words": { "你好|ni3 hao3": { "f": "words/hsk1/…mp3", "d": 640 } },
+  "sentences": { "h1-l05-s02": { "f": "sentences/hsk1/h1-l05-s02.mp3", "p": "wo3/jiao4/an1 na4 .", "d": 1830, "t": [[0, 300], [320, 610], [630, 1300]] } }
+}
+```
+
+- `words`: je Wortschlüssel eine Datei; `v` nennt eine Ausweichstimme aus `voices`.
+- `sentences`: je Satz-ID eine Datei. `p` ist genau der `spoken`-Text, aus dem sie entstand. Passt `p` nicht mehr zum Satz, gilt die Datei als veraltet und wird nicht gespielt. `t` (optional) gibt die Wortzeiten in Millisekunden, je Eintrag in `words` ein Paar; damit hebt die App das gesprochene Wort hervor.
+- MP3 mono. Die App gleicht die Lautheit an und speichert abgespielte Dateien für den Offline-Modus.
+
+Vorläufig, bis die Datenbank online ist: Die App nimmt die Wort-Aufnahmen der Momozì-Seite (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab) und setzt Sätze ohne eigene Aufnahme aus den Wörtern zusammen (Stille gekürzt, kurze Pausen). Beides ist in der App als vorläufig gekennzeichnet. Wörter ohne Aufnahme (vor allem Namen) machen den Satz stumm; solche Sätze kommen nicht als Hörübung. Liegt die Datenbank vor, gelten ihre Dateien zuerst, ohne Änderung an der App.
+
+## Zeichen schreiben (Plan)
+
+Zeichen lernen gehört in dieselbe App und denselben Pfad. Geplant in zwei Teilen:
+
+**In den Lektionen.** Jede Lektion nennt in `write` die Wörter, deren Zeichen sie schreiben lässt; das darf später sein als die Einführung des Wortes, damit eine Lektion nicht zu voll wird. Dafür kommt eine Übungsart „Schreiben“ in den gemischten Block: zuerst die Strichfolge ansehen und nachfahren, dann aus dem Gedächtnis schreiben. Die Aufgabe zeigt Bedeutung und Pinyin, die Aussprache läuft sofort, das gedruckte Zeichen erscheint erst nach dem Schreiben (sonst schreibt man ab). Ein Tipp-Knopf zeigt den nächsten Strich und zählt als Fehler. Mehrsilbige Wörter werden Zeichen für Zeichen geschrieben. In den Optionen lässt sich das Schreiben in Lektionen abschalten, etwa am Computer ohne Stift; die Lektion zählt trotzdem.
+
+**Im Tab „Zeichen“.** Hierher kommt der Funktionsumfang von Momozì unverändert: Abfragen zu Schreiben, Pinyin, Ton und Bedeutung mit eigener Planung, Strichfolge, eigene Decks. Zeichen, die eine Lektion schreiben ließ, landen automatisch in diesen Abfragen; was dort fällig ist, zeigt der Pfad als Hinweis. Freies Zeichnen zählt wie in Momozì nicht zum Lernplan.
+
+Technisch: Schreibfläche aus Momozì übernehmen (Hanzi Writer mit Strichdaten aus hanzi-writer-data, Arphic Public License, samt den Anpassungen für Handballen und Apple Pencil), Strichdaten der nächsten Zeichen vorladen und offline speichern. Die Inhaltsprüfung kontrolliert dann zusätzlich, dass es für jedes Zeichen in `write` Strichdaten gibt.

@@ -1,0 +1,72 @@
+// Gedächtnis für den Lernpfad: Wie sicher sitzt ein Wort, ein Satz? Einfache Lernkartei (Leitner-System) mit
+// wachsenden Abständen. Nach jeder Lektion oder Wiederholung wird jedes geübte Element einmal bewertet: ohne Fehler
+// eine Stufe hoch, mit Fehler zwei Stufen zurück. Die Wiederholung holt fällige und schwache Elemente zuerst.
+// Reine Rechenlogik ohne Speicher, damit sie sich testen lässt (gespeichert wird in lib/progress.svelte.ts).
+
+/** Element-IDs: "w:<Wortschlüssel>", "s:<Satz-ID>" */
+export type ItemId = string
+
+export const wordItem = (key: string): ItemId => `w:${key}`
+export const sentenceItem = (id: string): ItemId => `s:${id}`
+
+export interface MemoryItem {
+  id: ItemId
+  /** Fach der Lernkartei, 0 = unsicher */
+  box: number
+  /** fällig ab (Zeitpunkt in ms) */
+  due: number
+  /** wie oft geübt (je Sitzung einmal gezählt) */
+  seen: number
+  /** wie oft mit Fehler */
+  wrong: number
+  /** zuletzt geübt */
+  last: number
+}
+
+/** Abstand je Fach in Tagen: Fach 1 morgen wieder, Fach 2 in zwei Tagen … */
+export const INTERVAL_DAYS = [0, 1, 2, 4, 8, 16, 32, 64] as const
+export const MAX_BOX = INTERVAL_DAYS.length - 1
+
+const DAY = 24 * 60 * 60 * 1000
+
+/** Beginn des Tages in n Tagen (Gerätezeit) – so ist ein Element den ganzen Tag über fällig, nicht erst abends */
+function startOfDayIn(now: number, days: number): number {
+  const d = new Date(now)
+  d.setHours(0, 0, 0, 0)
+  d.setDate(d.getDate() + days)
+  return d.getTime()
+}
+
+/** Ergebnis einer Sitzung eintragen: ohne Fehler eine Stufe hoch, mit Fehler zwei zurück */
+export function rememberResult(prev: MemoryItem | undefined, id: ItemId, correct: boolean, now: number): MemoryItem {
+  const box = correct ? Math.min(MAX_BOX, (prev?.box ?? 0) + 1) : Math.max(0, (prev?.box ?? 0) - 2)
+  return {
+    id,
+    box,
+    due: box === 0 ? now : startOfDayIn(now, INTERVAL_DAYS[box]),
+    seen: (prev?.seen ?? 0) + 1,
+    wrong: (prev?.wrong ?? 0) + (correct ? 0 : 1),
+    last: now,
+  }
+}
+
+export function isDue(item: MemoryItem, now: number): boolean {
+  return item.due <= now
+}
+
+/**
+ * Elemente für eine Wiederholung: zuerst die fälligen (unsichere vor sicheren, häufige Fehler zuerst, am längsten
+ * überfällige zuerst), danach – falls noch Platz ist und `fill` gesetzt – die schwächsten noch nicht fälligen.
+ */
+export function pickForReview(items: readonly MemoryItem[], n: number, now: number, fill = true): MemoryItem[] {
+  const byNeed = (a: MemoryItem, b: MemoryItem) => a.box - b.box || b.wrong - a.wrong || a.due - b.due
+  const due = items.filter((i) => isDue(i, now)).sort(byNeed)
+  if (due.length >= n || !fill) return due.slice(0, n)
+  const rest = items.filter((i) => !isDue(i, now)).sort(byNeed)
+  return [...due, ...rest].slice(0, n)
+}
+
+/** Wie viele Tage bis zur Fälligkeit (0 = heute fällig) – für Anzeigen */
+export function daysUntilDue(item: MemoryItem, now: number): number {
+  return Math.max(0, Math.ceil((item.due - startOfDayIn(now, 0)) / DAY))
+}

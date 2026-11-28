@@ -24,7 +24,7 @@ npm run import-words   # Wortdaten aus Momozì übernehmen (siehe unten)
 
 ## Prüfungen
 
-Jeder Pull Request durchläuft `npm run verify` im CI (`.github/workflows/pruefungen.yml`); veröffentlicht wird nur, was die Prüfungen besteht. Die Inhaltsprüfung (`scripts/check-content.ts`, Regeln in `scripts/content/rules.ts`) kontrolliert die Wortdaten: Pinyin passt zu den Zeichen (Silben, Töne, belegte Lesungen), Bedeutungen vollständig, keine Doppelten, Prüfvermerke gesetzt. Jede Datei unter `public/data/` und `content/` braucht eine Prüfung. Weil das Repo öffentlich ist, sucht die Datenschutzprüfung (`scripts/check-privacy.ts`, Regeln in `scripts/privacy/rules.ts`) in allen Dateien nach Mustern, die nicht hineingehören: E-Mail-Adressen, Links zu privaten Seiten, Pfade auf persönlichen Rechnern, Zugangsschlüssel. Für Claude Code laufen dieselben Prüfungen als Hooks (`.claude/settings.json`), Arbeitsregeln stehen in `CLAUDE.md`.
+Jeder Pull Request durchläuft `npm run verify` im CI (`.github/workflows/pruefungen.yml`); veröffentlicht wird nur, was die Prüfungen besteht. Die Inhaltsprüfung (`scripts/check-content.ts`, Regeln in `scripts/content/rules.ts` und `scripts/content/course-rules.ts`) kontrolliert die Wortdaten (Pinyin passt zu den Zeichen, Bedeutungen vollständig, keine Doppelten, Prüfvermerke gesetzt) und die Lerninhalte (gesprochenes Pinyin, nur bekannte Wörter, alles genau einmal eingeführt, Prüfvermerke). Jede Datei unter `public/data/` und `content/` braucht eine Prüfung. Weil das Repo öffentlich ist, sucht die Datenschutzprüfung (`scripts/check-privacy.ts`, Regeln in `scripts/privacy/rules.ts`) in allen Dateien nach Mustern, die nicht hineingehören: E-Mail-Adressen, Links zu privaten Seiten, Pfade auf persönlichen Rechnern, Zugangsschlüssel. Für Claude Code laufen dieselben Prüfungen als Hooks (`.claude/settings.json`), Arbeitsregeln stehen in `CLAUDE.md`.
 
 ## Wortdaten
 
@@ -38,9 +38,15 @@ Jeder Pull Request durchläuft `npm run verify` im CI (`.github/workflows/pruefu
 
 Die Wörter haben dieselbe Form wie in Momozì (`s`, `n`, `m`, `x`, `h`, `a`, siehe `src/lib/types.ts`).
 
+## Lerninhalte
+
+Der Lernpfad folgt den HSK-Stufen: Einheiten mit Lektionen, jede mit neuen Wörtern, Grammatik und Sätzen, dazu Übung und Wiederholung. Die Inhalte liegen als JSON unter `content/` (`hsk<N>/lessons.json`, `sentences.json`, `grammar.json`, dazu `extra-words.json`), Wörter nur aus den geprüften HSK-Listen oder geprüften Zusatzwörtern. Sätze verwenden nur Wörter, die bis dahin eingeführt sind, und tragen ihr gesprochenes Pinyin mit allen Tonänderungen. Die Übungen (Wörter, Paare, Grammatik, Satz bauen, Übersetzen, Hören, Lücken) erzeugt die App aus diesen Daten. Datenmodell, Prüfregeln, Ablauf einer Lektion und der Plan für das Zeichenschreiben: `docs/lerninhalte.md`.
+
 ## Audio
 
-Audio liegt nicht in diesem Repository. Die Aussprache kommt aus einer eigenen Audiodatenbank mit einer einheitlichen KI-Stimme, damit Wörter und Sätze gleich klingen. Die App erwartet unter `VITE_AUDIO_BASE` (Standard `./audio/`) eine `index.json` (`src/lib/audio.svelte.ts`, Typ `AudioIndex`) und die Dateien daneben. Offline: Der Service Worker speichert abgespielte Dateien, `src/lib/offline.svelte.ts` lädt die Aussprache der nächsten Inhalte im Hintergrund vor (Logik aus Momozì).
+Audio liegt nicht in diesem Repository. Die Aussprache kommt aus einer eigenen Audiodatenbank mit einer einheitlichen KI-Stimme, damit Wörter und Sätze gleich klingen: Wörter und ganze Sätze, jeweils als eigene Datei. Die App erwartet unter `VITE_AUDIO_BASE` (Standard `https://biolehrer.github.io/momozi-audio/`) eine `index.json` (Format in `docs/lerninhalte.md`, Typ `AudioIndex` in `src/lib/audio.svelte.ts`) und die Dateien daneben.
+
+Bis die Datenbank online ist, nutzt der Prototyp vorläufig die Wort-Aufnahmen der Momozì-Seite (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab) und setzt Sätze daraus zusammen; die App kennzeichnet das. Offline: Der Service Worker speichert abgespielte Dateien, `src/lib/offline.svelte.ts` lädt die Aussprache der nächsten Lektionen im Hintergrund vor (Logik aus Momozì).
 
 ## Lizenz
 
