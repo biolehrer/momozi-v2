@@ -413,6 +413,85 @@ describe('checkCourse', () => {
     expectProblem(c, 'gehört nicht zu dieser Lektion')
   })
 
+  describe('Teile einer Lektion', () => {
+    /** h1-l01 in drei Teilen: Begrüßung, dann 是 mit seinen Sätzen, dann Paul */
+    const parted = () => {
+      const c = course()
+      lesson(c, 0).parts = [
+        { words: ['你好|ni3 hao3', '你|ni3', '好|hao3'], sentences: ['s1'] },
+        { words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], grammar: ['h1-g01'], sentences: ['s2', 's5'] },
+        { extra: ['保罗|bao3 luo2'], practice: ['s3'] },
+      ]
+      return c
+    }
+    const parts = (c: Course) => lesson(c, 0).parts as Record<string, string[]>[]
+
+    it('richtig gegliedert besteht, auch eine Wiederholung in Teilen', () => {
+      const c = parted()
+      lesson(c, 2).parts = [{ review: ['s1'] }, { review: ['s4'] }]
+      expect(run(c).problems).toEqual([])
+    })
+
+    it('Form: Liste von Teilen mit bekannten Listen, kein Teil leer', () => {
+      let c = course()
+      lesson(c, 0).parts = {}
+      expectProblem(c, 'parts ist keine Liste')
+      c = course()
+      lesson(c, 0).parts = []
+      expectProblem(c, 'parts ist leer')
+      c = parted()
+      parts(c)[2] = { extra: ['保罗|bao3 luo2'], practice: ['s3'], drills: [] } as never
+      expectProblem(c, 'parts[2]: unbekanntes Feld „drills“')
+      c = parted()
+      ;(lesson(c, 0).parts as unknown[]).push({})
+      expectProblem(c, 'parts[3] ist leer')
+      c = parted()
+      parts(c)[0].words = ['你好|ni3 hao3', '你|ni3', '你|ni3']
+      expectProblem(c, 'parts[0]: words: doppelt')
+    })
+
+    it('die Teile ergeben genau die Listen der Lektion, in derselben Reihenfolge', () => {
+      let c = parted()
+      parts(c)[0].words = ['你好|ni3 hao3', '你|ni3']
+      expectProblem(c, 'parts: words „好|hao3“ steht in keinem Teil')
+      c = parted()
+      parts(c)[2].practice = ['s3', 's4']
+      expectProblem(c, 'parts: practice „s4“ steht nicht in practice der Lektion')
+      c = parted()
+      parts(c)[2].sentences = ['s5']
+      expectProblem(c, 'parts: sentences „s5“ steht in mehreren Teilen')
+      c = parted()
+      parts(c)[1].sentences = ['s5', 's2']
+      expectProblem(c, 'parts: sentences der Teile in anderer Reihenfolge als in der Lektion')
+    })
+
+    it('Sätze und Lücken nutzen nur Wörter bis zu ihrem Teil', () => {
+      let c = parted()
+      parts(c)[1].practice = ['s3']
+      parts(c)[2] = { extra: ['保罗|bao3 luo2'] }
+      expectProblem(c, 'h1-l01 Teil 2: Satz „s3“ nutzt „保罗|bao3 luo2“, das erst in Teil 3 eingeführt wird')
+      c = parted()
+      lesson(c, 0).drills = [
+        { s: 's2', gap: 1, wrong: ['你|ni3'] },
+        { s: 's1', gap: 0, wrong: ['我|wo3'] },
+      ]
+      expectProblem(c, 'h1-l01 Teil 1: Lücke in „s1“: Ablenker „我|wo3“ wird erst in Teil 2 eingeführt')
+      expect(run(c).problems.join('\n')).not.toContain('Lücke in „s2“')
+    })
+
+    it('kein Satz vor dem Teil seiner Grammatik, mindestens zwei eigene Lernsätze im Teil der Regel', () => {
+      let c = parted()
+      parts(c)[1] = { words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], sentences: ['s2', 's5'] }
+      parts(c)[2] = { extra: ['保罗|bao3 luo2'], grammar: ['h1-g01'], practice: ['s3'] }
+      expectProblem(c, 'h1-l01 Teil 2: Satz „s2“ ist Beispiel für „h1-g01“, der erst in Teil 3 erklärt wird')
+      expectProblem(c, 'Teil 3: Grammatikpunkt „h1-g01“ hat 0 eigene Lernsätze, nötig sind 2')
+      c = parted()
+      parts(c)[1].sentences = ['s2']
+      parts(c)[2] = { extra: ['保罗|bao3 luo2'], sentences: ['s5'], practice: ['s3'] }
+      expectProblem(c, 'Teil 2: Grammatikpunkt „h1-g01“ hat 1 eigene Lernsätze, nötig sind 2: Lernsätze dieses Teils')
+    })
+  })
+
   it('Wiederholungslektionen führen nichts Neues ein', () => {
     const c = course()
     lesson(c, 2).words = ['也|ye3']

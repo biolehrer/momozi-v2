@@ -3,9 +3,9 @@ import type { GrammarPoint, Lesson, Sentence } from '../content'
 import { makeRng } from '../rng'
 import type { Word } from '../types'
 import { buildIsCorrect } from './answer'
-import { buildTiles, meaningTerms, sameMeaning, translationOptions, wordOptions } from './distractors'
+import { buildTiles, canSplit, meaningTerms, sameMeaning, splitWord, translationOptions, wordOptions } from './distractors'
 import { isIntro, itemsOf, type Exercise } from './exercises'
-import { mixBlock, planLesson, planPractice, type PlanContext } from './plan'
+import { canBuild, mixBlock, PART_SECONDS, planLesson, planPractice, planReview, secondsOf, type PlanContext } from './plan'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const WORDS = new Map<string, Word>([
@@ -37,6 +37,8 @@ const SENTENCES = new Map<string, Sentence>(
     { id: 's5', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.' },
     { id: 's6', zh: '她是老师。', words: ['她|ta1', '是|shi4', '老师|lao3 shi1'], spoken: 'ta1/shi4/lao3 shi1 .', de: 'Sie ist Lehrerin.' },
     { id: 's7', zh: '谢谢！', words: ['谢谢|xie4 xie5'], spoken: 'xie4 xie5 !', de: 'Danke!' },
+    { id: 's8', zh: '你好，老师！', words: ['你好|ni3 hao3', '老师|lao3 shi1'], spoken: 'ni2 hao3 , lao3 shi1 !', de: 'Hallo, Lehrer!' },
+    { id: 's9', zh: '你好，我是老师。', words: ['你好|ni3 hao3', '我|wo3', '是|shi4', '老师|lao3 shi1'], spoken: 'ni2 hao3 , wo3/shi4/lao3 shi1 .', de: 'Hallo, ich bin Lehrer.' },
   ].map((s) => [s.id, s]),
 )
 const GRAMMAR = new Map<string, GrammarPoint>([
@@ -67,7 +69,7 @@ const LESSON: Lesson = {
 }
 
 function ctx(seed = 1, audio = true): PlanContext {
-  const known = ['你好|ni3 hao3', '谢谢|xie4 xie5', '再见|zai4 jian4', ...LESSON.words]
+  const known = ['你好|ni3 hao3', '你|ni3', '好|hao3', '谢谢|xie4 xie5', '再见|zai4 jian4', ...LESSON.words]
   return {
     word: (k) => WORDS.get(k),
     sentence: (id) => SENTENCES.get(id),
@@ -241,5 +243,137 @@ describe('buildIsCorrect', () => {
     const s = { zh: '我今天去。', alt: ['今天我去。'] }
     expect(buildIsCorrect(s, [w('今天'), w('我'), w('去')])).toBe(true)
     expect(buildIsCorrect(s, [w('我'), w('去'), w('今天')])).toBe(false)
+  })
+})
+
+/** wie in setup.ts: zusammengesetzte Wörter im Wechsel ganz und zerlegt, angefangen mit ganz */
+function alternating(c: PlanContext): PlanContext {
+  let split = true
+  return { ...c, splitTiles: () => (split = !split) }
+}
+const lookup = (k: string) => WORDS.get(k)
+/** Stelle der letzten Satzvorstellung: danach noch ihr Satzbau, dann der Übungsblock */
+const lastIntro = (plan: Exercise[]) => plan.map((e) => e.kind).lastIndexOf('sentence-intro')
+const builds = (plan: Exercise[]) => plan.filter((e): e is Extract<Exercise, { kind: 'build' }> => e.kind === 'build')
+
+describe('Satzbau', () => {
+  it('ein Wort allein ist kein Satz: nie bauen, sondern verstehen', () => {
+    expect(canBuild(SENTENCES.get('s1')!)).toBe(false)
+    expect(canBuild(SENTENCES.get('s8')!)).toBe(true)
+    const lesson: Lesson = { ...LESSON, sentences: ['s1', 's2'], practice: ['s7', 's5'] }
+    for (let seed = 1; seed <= 10; seed++) {
+      const plans = [
+        planLesson(lesson, ctx(seed)),
+        planLesson(lesson, ctx(seed, false)),
+        planPractice({ words: [], sentences: ['s1', 's7', 's2', 's5'] }, ctx(seed)),
+        planReview({ words: [], sentences: ['s1', 's7', 's2'] }, ctx(seed)),
+      ]
+      for (const plan of plans) expect(builds(plan).some((e) => e.id === 's1' || e.id === 's7')).toBe(false)
+      const plan = plans[0]
+      const intro = plan.findIndex((e) => e.kind === 'sentence-intro' && e.id === 's1')
+      expect(plan[intro + 1]).toMatchObject({ kind: 'translate', id: 's1' })
+      expect(plan.some((e) => e.kind === 'translate' && e.id === 's7')).toBe(true)
+    }
+  })
+
+  it('zusammengesetzte Wörter: Zerlegung in bekannte Wörter mit denselben Silben, möglichst wenige Teile', () => {
+    const known = new Set(['你|ni3', '好|hao3', '谢|xie4', '学生|xue2 sheng1'])
+    expect(splitWord('你好|ni3 hao3', lookup, known)).toEqual(['你|ni3', '好|hao3'])
+    expect(splitWord('你好|ni3 hao3', lookup, new Set(['你|ni3']))).toBeNull()
+    expect(splitWord('谢谢|xie4 xie5', lookup, known)).toBeNull() // 谢 mit Ton 5 ist kein Wort
+    expect(splitWord('你|ni3', lookup, known)).toBeNull()
+    const more = new Map<string, Word>([
+      ['大学生|da4 xue2 sheng1', { s: '大学生', n: 'da4 xue2 sheng1', m: 'Student' }],
+      ['中国|Zhong1 guo2', { s: '中国', n: 'Zhong1 guo2', m: 'China' }],
+    ])
+    const all = new Set(['大|da4', '学|xue2', '生|sheng1', '学生|xue2 sheng1', '中|zhong1', '国|guo2'])
+    expect(splitWord('大学生|da4 xue2 sheng1', (k) => more.get(k), all)).toEqual(['大|da4', '学生|xue2 sheng1'])
+    expect(splitWord('中国|Zhong1 guo2', (k) => more.get(k), all)).toEqual(['中|zhong1', '国|guo2'])
+  })
+
+  it('zerlegte Bausteine: dieselben Zeichen, der gebaute Satz zählt, Teile sind keine Ablenker', () => {
+    const s = SENTENCES.get('s8')!
+    const pool = ctx().tilePool
+    expect(canSplit(s, pool, lookup)).toBe(true)
+    expect(canSplit(SENTENCES.get('s2')!, pool, lookup)).toBe(false)
+    for (let seed = 1; seed < 20; seed++) {
+      const tiles = buildTiles(s, pool, lookup, 2, makeRng(seed), true)
+      expect(tiles).toContain('你|ni3')
+      expect(tiles).toContain('好|hao3')
+      expect(tiles).not.toContain('你好|ni3 hao3')
+      expect(tiles).toHaveLength(5)
+      expect(buildTiles(s, pool, lookup, 2, makeRng(seed))).toContain('你好|ni3 hao3')
+    }
+    expect(buildIsCorrect(s, ['你|ni3', '好|hao3', '老师|lao3 shi1'].map((k) => WORDS.get(k)!))).toBe(true)
+  })
+
+  it('im Wechsel ganz und zerlegt; Lernsätze werden nach dem Vorstellen ganz gebaut', () => {
+    for (let seed = 1; seed <= 10; seed++) {
+      const review = builds(planReview({ words: [], sentences: ['s8', 's9', 's2'] }, alternating(ctx(seed))))
+      const withHello = review.filter((e) => e.id !== 's2')
+      expect(withHello.some((e) => e.tiles.includes('你好|ni3 hao3'))).toBe(true)
+      expect(withHello.some((e) => e.tiles.includes('你|ni3') && e.tiles.includes('好|hao3'))).toBe(true)
+      const lesson = planLesson({ ...LESSON, sentences: ['s8', 's9'], grammar: [] }, alternating(ctx(seed)))
+      for (const id of ['s8', 's9']) {
+        const first = lesson.findIndex((e) => e.kind === 'sentence-intro' && e.id === id)
+        expect((lesson[first + 1] as Extract<Exercise, { kind: 'build' }>).tiles).toContain('你好|ni3 hao3')
+      }
+    }
+  })
+})
+
+describe('Teile einer Lektion', () => {
+  const part = {
+    words: ['我|wo3', '是|shi4', '老师|lao3 shi1'],
+    grammar: ['g1'],
+    sentences: ['s2'],
+    practice: ['s5', 's6', 's9'],
+    review: ['s1'],
+    drills: [{ s: 's5', gap: 1, wrong: ['吗|ma5'] }],
+  }
+  const opts = { seconds: PART_SECONDS, keepAll: true, earlier: { sentences: ['s3', 's4'], words: ['他|ta1', '学生|xue2 sheng1'] } }
+  const due = { words: ['谢谢|xie4 xie5'], sentences: ['s7'] }
+
+  it('jeder Übungssatz in mehreren Formen, jede Lücke, frühere Teile; in der Richtzeit', () => {
+    for (let seed = 1; seed <= 10; seed++) {
+      const plan = planLesson(part, alternating(ctx(seed)), due, opts)
+      const count = (id: string) => plan.filter((e) => !isIntro(e) && 'id' in e && e.id === id).length
+      for (const id of part.practice) expect(count(id)).toBeGreaterThanOrEqual(2)
+      expect(plan.some((e) => e.kind === 'gap' && e.id === 's5')).toBe(true)
+      expect(count('s3') + count('s4')).toBeGreaterThan(0)
+      expect(secondsOf(plan)).toBeLessThanOrEqual(PART_SECONDS)
+      expect(secondsOf(plan)).toBeGreaterThan(PART_SECONDS - 25)
+    }
+  })
+
+  it('Übungsblock: erst verstehen, dann bilden', () => {
+    for (let seed = 1; seed <= 10; seed++) {
+      const plan = planLesson(part, ctx(seed), due, opts)
+      const block = plan.slice(lastIntro(plan) + 2)
+      const firstBuild = block.findIndex((e) => e.kind === 'build' || e.kind === 'gap')
+      expect(firstBuild).toBeGreaterThan(0)
+      expect(block.slice(firstBuild).every((e) => e.kind === 'build' || e.kind === 'gap')).toBe(true)
+    }
+  })
+
+  it('reicht die Zeit nicht: Übungssätze und Lücken trotzdem einmal, sonst nichts', () => {
+    const plan = planLesson(part, ctx(), due, { ...opts, seconds: 0 })
+    const block = plan.slice(lastIntro(plan) + 2)
+    expect(block.map((e) => ('id' in e ? e.id : '')).sort()).toEqual(['s5', 's5', 's6', 's9'])
+    expect(planLesson(part, ctx(), due, { seconds: 0 }).filter((e) => !isIntro(e) && e.kind !== 'build' && e.kind !== 'word-choice' && e.kind !== 'pairs')).toEqual([])
+  })
+
+  it('Wiederholungsteil und gemischte Runde: jeder Satz verstehen und bauen, dazu Wörter', () => {
+    const sentences = ['s2', 's3', 's4', 's5', 's6']
+    for (let seed = 1; seed <= 10; seed++) {
+      const plan = planReview({ sentences, words: LESSON.words }, ctx(seed))
+      expect(plan.some(isIntro)).toBe(false)
+      for (const id of sentences) {
+        expect(plan.some((e) => e.kind === 'translate' && e.id === id)).toBe(true)
+        expect(plan.some((e) => e.kind === 'build' && e.id === id)).toBe(true)
+      }
+      expect(plan.some((e) => e.kind === 'word-choice' || e.kind === 'pairs')).toBe(true)
+      expect(secondsOf(plan)).toBeLessThanOrEqual(PART_SECONDS)
+    }
   })
 })

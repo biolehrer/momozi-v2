@@ -1,10 +1,10 @@
-// Lernstand im Lernpfad: abgeschlossene Lektionen, Lernkartei (wie sicher Wörter und Sätze sitzen) und
-// Lernprotokoll – alles in IndexedDB (lib/db.ts). Die Rechenlogik steht in progress.ts und memory.ts.
+// Lernstand im Lernpfad: geschaffte Teile und abgeschlossene Lektionen, Lernkartei (wie sicher Wörter und Sätze
+// sitzen) und Lernprotokoll – alles in IndexedDB (lib/db.ts). Die Rechenlogik steht in progress.ts und memory.ts.
 // Prototyp: Der Lernstand darf bei größeren Umbauten verloren gehen.
 import type { PathLesson } from './content'
 import { db } from './db'
 import { isDue, rememberResult, type ItemId, type MemoryItem } from './memory'
-import { lessonXp, REVIEW_XP } from './progress'
+import { finishPart, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
 import type { Activity, LessonProgress } from './types'
 
@@ -25,8 +25,11 @@ export const progress = {
   },
 }
 
+/** abgeschlossene Lektionen: alle Teile geschafft (Einträge aus der Zeit vor den Teilen gelten als abgeschlossen) */
 export function doneLessons(): Set<string> {
-  return new Set(lessons.keys())
+  const done = new Set<string>()
+  for (const l of lessons.values()) if (l.doneAt !== undefined) done.add(l.lessonId)
+  return done
 }
 
 export function dueCount(now = Date.now()): number {
@@ -83,16 +86,14 @@ async function save(r: RoundResult, activity: Omit<Activity, 'at' | 'correct' | 
   await learnedNow()
 }
 
-/** Lektion abgeschlossen: XP, Lernkartei, Tagesserie */
-export async function finishLesson(lesson: PathLesson, r: RoundResult): Promise<{ xp: number; firstTime: boolean }> {
-  const now = Date.now()
-  const prev = lessons.get(lesson.id)
-  const xp = lessonXp(lesson.kind, !!prev)
-  const record: LessonProgress = prev
-    ? { ...prev, xp: prev.xp + xp, lastAt: now, count: prev.count + 1 }
-    : { lessonId: lesson.id, level: lesson.level, xp, doneAt: now, lastAt: now, count: 1 }
-  await save(r, { kind: 'lektion', lessonId: lesson.id, xp }, record)
-  return { xp, firstTime: !prev }
+/**
+ * Runde zu einer Lektion abgeschlossen (ein Teil ab 0 oder die gemischte Runde „mix“): geschaffte Teile, XP,
+ * Lernkartei, Tagesserie
+ */
+export async function finishLesson(lesson: PathLesson, part: number | 'mix', r: RoundResult): Promise<PartResult> {
+  const res = finishPart(lessons.get(lesson.id), lesson, part, Date.now())
+  await save(r, { kind: 'lektion', lessonId: lesson.id, xp: res.xp }, res.record)
+  return res
 }
 
 /** freie Wiederholung abgeschlossen */
