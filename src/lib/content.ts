@@ -34,7 +34,7 @@ export interface Lesson {
   title: string
   /** ein Satz: was man nach der Lektion kann */
   goal?: string
-  /** ein bis zwei Sätze (höchstens 200 Zeichen): die Alltagsszene, in der die Sätze der Lektion spielen */
+  /** ein kurzer Satz (höchstens 100 Zeichen): die Alltagsszene, in der die Sätze der Lektion spielen */
   scene?: string
   kind: LessonKind
   /** neue HSK-Wörter (Schlüssel) */
