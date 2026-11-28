@@ -237,6 +237,12 @@ export function introducedSentencesOf(lesson: Pick<Lesson, 'sentences' | 'practi
 /** Mindestzahl eigener Lernsätze je Grammatikpunkt einer Lektion (geprüft in scripts/content/course-rules.ts) */
 export const GRAMMAR_OWN_SENTENCES_MIN = 2
 
+/**
+ * So viele Wörter braucht ein Satz, damit man ihn aus Bausteinen bauen kann: Ein Wort allein ist kein Satz, ein einzelner
+ * Baustein nichts zu bauen. Lernsätze brauchen mindestens so viele (scripts/content/part-rules.ts).
+ */
+export const BUILD_WORDS_MIN = 2
+
 export interface GrammarGroup {
   grammar: string
   sentences: string[]

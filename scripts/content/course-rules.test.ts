@@ -186,7 +186,7 @@ function course(): Course {
     },
   }
 }
-function run(c: Course, today = TODAY, extraExceptions?: unknown) {
+function run(c: Course, today = TODAY, extraExceptions?: unknown, partRules = false) {
   const input: CourseInput = {
     levels: [
       {
@@ -201,6 +201,8 @@ function run(c: Course, today = TODAY, extraExceptions?: unknown) {
     hsk,
     readings,
     today,
+    // Der Mini-Kurs ist für die Grenzen der Übungsteile zu klein; sie testet part-rules.test.ts
+    skipPartRules: !partRules,
   }
   return checkCourse(input)
 }
@@ -430,6 +432,15 @@ describe('checkCourse', () => {
       const c = parted()
       lesson(c, 2).parts = [{ review: ['s1'] }, { review: ['s4'] }]
       expect(run(c).problems).toEqual([])
+    })
+
+    it('prüft auch die Grenzen der Übungsteile, ohne parts ist die Lektion ein Teil', () => {
+      const problems = run(course(), TODAY, undefined, true).problems
+      expect(problems).toContain('content/hsk1/lessons.json h1-l01: Teil 1: 7 neue Wörter, erlaubt sind 4 – Lektion in mehr Teile gliedern')
+      expect(problems).toContain(
+        'content/hsk1/lessons.json h1-l01: Lernsatz „s1“ hat weniger als 2 Wörter – beim Satzbau gäbe es nichts zu bauen; als Übungssatz (practice) eintragen',
+      )
+      expect(problems).toContain('content/hsk1/lessons.json h1-l02: Teil 1: 1 eigene Sätze, nötig sind mindestens 4')
     })
 
     it('Form: Liste von Teilen mit bekannten Listen, kein Teil leer', () => {
