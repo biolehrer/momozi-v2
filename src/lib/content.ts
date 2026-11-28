@@ -152,6 +152,15 @@ export interface PathLesson extends Lesson {
   index: number
 }
 
+/**
+ * Art eines Einschubs aus grammar.json: Ein Titel „Kultur: …“ ist ein Kultur-Einschub (etwa zu chinesischen Namen),
+ * alles andere Grammatik. Die App zeigt die Art als Überschrift und den Titel ohne Vorsilbe.
+ */
+export function insertKind(title: string): { label: 'Grammatik' | 'Kultur'; title: string } {
+  const m = title.match(/^Kultur:\s*(\S.*)$/s)
+  return m ? { label: 'Kultur', title: m[1] } : { label: 'Grammatik', title }
+}
+
 /** Alle neuen Wörter einer Lektion: HSK-Wörter und Zusatzwörter */
 export function newWordsOf(lesson: Pick<Lesson, 'words' | 'extra'>): string[] {
   return [...lesson.words, ...(lesson.extra ?? [])]
