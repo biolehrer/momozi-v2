@@ -189,6 +189,27 @@ export interface PathLesson extends Lesson {
   index: number
 }
 
+/** Einheit im Pfad mit ihren Lektionen */
+export interface PathUnit {
+  level: number
+  id: string
+  title: string
+  /** Nummer der Einheit innerhalb der Stufe (ab 1) */
+  number: number
+  lessons: PathLesson[]
+}
+
+/** Die Einheiten des Pfads in Pfad-Reihenfolge, je mit ihren Lektionen */
+export function unitsOf(path: readonly PathLesson[]): PathUnit[] {
+  const units: PathUnit[] = []
+  for (const l of path) {
+    const last = units[units.length - 1]
+    if (last && last.level === l.level && last.id === l.unitId) last.lessons.push(l)
+    else units.push({ level: l.level, id: l.unitId, title: l.unitTitle, number: l.unitNumber, lessons: [l] })
+  }
+  return units
+}
+
 /**
  * Art eines Einschubs aus grammar.json: Ein Titel „Kultur: …“ ist ein Kultur-Einschub (etwa zu chinesischen Namen),
  * alles andere Grammatik. Die App zeigt die Art als Überschrift und den Titel ohne Vorsilbe.

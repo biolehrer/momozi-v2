@@ -116,6 +116,13 @@
 
   <p class="section-title">Über</p>
   <div class="list">
+    <button class="list-item" onclick={() => go('/lehrplan')}>
+      <span class="spacer">
+        <span class="block">Lehrplan</span>
+        <span class="muted small block">Was in welcher Einheit und Lektion drankommt</span>
+      </span>
+      <Icon name="chevron" size={20} />
+    </button>
     <button class="list-item" onclick={() => go('/lizenzen')}>
       <span class="spacer">Quellen &amp; Lizenzen</span>
       <Icon name="chevron" size={20} />

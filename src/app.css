@@ -239,6 +239,10 @@ h2 {
   flex: 1;
 }
 
+.block {
+  display: block;
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--line);
