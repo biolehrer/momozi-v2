@@ -10,7 +10,7 @@
   import Popup from '../components/Popup.svelte'
   import RichText from '../components/RichText.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
-  import { newWordsOf, partCount, type PathLesson } from '../lib/content'
+  import { newWordsOf, partCount, unitsOf, type PathLesson } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { currentLevel, lessonStates, levelSummaries, partsDone, type LessonState } from '../lib/progress'
   import { doneLessons, dueCount, progress } from '../lib/progress.svelte'
@@ -41,17 +41,8 @@
   const newAudio = $derived(audio.ready && !!audioIndex())
 
   /** Stufen mit ihren Einheiten (in Pfad-Reihenfolge) */
-  const levels = $derived(
-    data.levels.map((lvl) => {
-      const units: { id: string; title: string; number: number; lessons: PathLesson[] }[] = []
-      for (const l of data.path.filter((x) => x.level === lvl)) {
-        let u = units.find((x) => x.id === l.unitId)
-        if (!u) units.push((u = { id: l.unitId, title: l.unitTitle, number: l.unitNumber, lessons: [] }))
-        u.lessons.push(l)
-      }
-      return { level: lvl, units }
-    }),
-  )
+  const units = unitsOf(data.path)
+  const levels = data.levels.map((lvl) => ({ level: lvl, units: units.filter((u) => u.level === lvl) }))
 
   let open = $state<PathLesson | null>(null)
   const openState = $derived<LessonState>(open ? states[open.index] : 'locked')

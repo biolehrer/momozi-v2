@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { partCount, partsOf, sentencesByGrammar, insertKind, type Lesson } from './content'
+import { buildPath, partCount, partsOf, sentencesByGrammar, insertKind, unitsOf, type Lesson } from './content'
 
 describe('Einschübe: Grammatik oder Kultur', () => {
   it('Titel mit „Kultur:“ ist ein Kultur-Einschub, die Vorsilbe fällt weg', () => {
@@ -93,5 +93,25 @@ describe('Teile einer Lektion', () => {
   it('eine leere Liste von Teilen zählt wie keine', () => {
     expect(partCount({ parts: [] })).toBe(1)
     expect(partsOf({ ...lesson, parts: [] })).toHaveLength(1)
+  })
+})
+
+describe('Einheiten des Pfads', () => {
+  const lesson = (id: string): Lesson => ({ id, title: id, kind: 'neu', words: [], grammar: [], sentences: [], practice: [], review: [], reviewed: { by: 'Claude', date: '2026-11-28' } })
+  const path = buildPath([
+    { level: 2, units: [{ id: 'u1', title: 'Wieder da', lessons: [lesson('b1')] }] },
+    { level: 1, units: [{ id: 'u1', title: 'Hallo', lessons: [lesson('a1'), lesson('a2')] }, { id: 'u2', title: 'Zahlen', lessons: [lesson('a3')] }] },
+  ])
+
+  it('in Pfad-Reihenfolge, gleiche ID auf verschiedenen Stufen getrennt', () => {
+    expect(unitsOf(path).map((u) => [u.level, u.id, u.number, u.title, u.lessons.map((l) => l.id)])).toEqual([
+      [1, 'u1', 1, 'Hallo', ['a1', 'a2']],
+      [1, 'u2', 2, 'Zahlen', ['a3']],
+      [2, 'u1', 1, 'Wieder da', ['b1']],
+    ])
+  })
+
+  it('leerer Pfad: keine Einheiten', () => {
+    expect(unitsOf([])).toEqual([])
   })
 })

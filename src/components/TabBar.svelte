@@ -16,7 +16,7 @@
   ] as const
 
   function isCurrent(path: string) {
-    if (path === '/einstellungen') return ['/einstellungen', '/lizenzen'].includes(route.path)
+    if (path === '/einstellungen') return ['/einstellungen', '/lizenzen', '/lehrplan'].includes(route.path)
     return route.path === path
   }
 </script>

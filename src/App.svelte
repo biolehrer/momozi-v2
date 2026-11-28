@@ -16,6 +16,7 @@
   import Licenses from './views/Licenses.svelte'
   import Path from './views/Path.svelte'
   import Settings from './views/Settings.svelte'
+  import Syllabus from './views/Syllabus.svelte'
   import TonePractice from './views/TonePractice.svelte'
   import Words from './views/Words.svelte'
 
@@ -26,7 +27,7 @@
   })
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
-  const narrow = $derived(['/einstellungen', '/lizenzen'].includes(route.path))
+  const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan'].includes(route.path))
   /** Lektion, Wiederholung und Hörübung Töne: Vollbild ohne Tab-Leiste */
   const focus = $derived(['/lektion', '/wiederholen', '/toene-ueben'].includes(route.path))
 
@@ -76,6 +77,8 @@
         <Settings />
       {:else if route.path === '/lizenzen'}
         <Licenses />
+      {:else if route.path === '/lehrplan'}
+        <Syllabus />
       {:else}
         <Path />
       {/if}
