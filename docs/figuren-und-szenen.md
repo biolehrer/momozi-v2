@@ -22,8 +22,8 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 | Alter | 22 | 20 | 25 | 35 |
 | Tätigkeit | lernt an einer Universität in Peking Chinesisch | studiert an derselben Universität | arbeitet in einer Firma | Arzt in einem Krankenhaus in Peking, spricht gut Chinesisch und kann Zeichen schreiben |
 | Wohnen | im Wohnheim auf dem Campus | bei ihren Eltern, gleich hinter der Uni | in einer Wohnung hinter der Firma | in Peking |
-| Familie | in Deutschland: Vater und Mutter (beide Lehrer, sprechen kein Chinesisch), älterer Bruder (25, studiert, spricht ein bisschen Chinesisch, schreibt keine Zeichen), jüngere Schwester (16, Schülerin, mag Katzen); fünf Personen; dazu ein kleiner Hund | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater (Taxifahrer), Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
-| Sonst | bleibt auch nächstes Jahr in Peking; Eltern und Bruder wollen sie dann besuchen; fährt nicht Auto | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze (drei Jahre alt) | hat einen großen Hund, fährt Auto (ins Krankenhaus etwa zwanzig Minuten, die Kinder bringt er mit dem Auto zur Schule); arbeitet tagsüber, lernt abends weiter Chinesisch; der Sohn ist dieses Jahr in die Mittelschule gekommen |
+| Familie | in Deutschland: Vater und Mutter (beide Lehrer, sprechen kein Chinesisch), älterer Bruder (25, studiert, spricht ein bisschen Chinesisch, schreibt keine Zeichen; seine Freundin ist Chinesin, Familienname Wang), jüngere Schwester (16, Schülerin, mag Katzen); fünf Personen; dazu ein kleiner Hund | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater (Taxifahrer), Mutter, ältere Schwester (30, hat einen festen Freund) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
+| Sonst | bleibt auch nächstes Jahr in Peking; Eltern und Bruder wollen sie dann besuchen; fährt nicht Auto | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi (kein Paar) und von Paul; hat eine Katze (drei Jahre alt) | hat einen großen Hund, fährt Auto (ins Krankenhaus etwa zwanzig Minuten, die Kinder bringt er mit dem Auto zur Schule); arbeitet tagsüber, lernt abends weiter Chinesisch; der Sohn ist dieses Jahr in die Mittelschule gekommen |
 
 Weitere Personen:
 
@@ -40,7 +40,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Einheiten 1 bis 7 sind umgesetzt, Einheit 8 ist geplant. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
+Stand: Alle acht Einheiten von HSK 1 sind umgesetzt.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -108,13 +108,13 @@ Stand: Einheiten 1 bis 7 sind umgesetzt, Einheit 8 ist geplant. Dabei kann sich 
 | 36 Unterwegs | Paul holt Lena an der Uni ab, und sie fahren mit seinem Auto zu Haoran. Unterwegs reden sie darüber, wie man in Peking unterwegs ist und wie Lenas Eltern herkommen. |
 | 37 Das Wetter | Samstagmorgen: Lena und Xinyi wollen in den Park. In Lenas Zimmer schauen sie nach dem Wetter, doch draußen ist es kalt, und es fängt an zu regnen. |
 
-### Einheit 8: Erlebnisse und Menschen (geplant)
+### Einheit 8: Erlebnisse und Menschen
 
 | Lektion | Szene |
 | --- | --- |
-| 39 Was hast du gemacht? | Lena sucht ihr Handy. |
-| 40 Gerade jetzt | Lena ist krank und ruft Paul an. |
-| 41 Lass uns … | Lena ist wieder gesund, die Freunde planen einen Ausflug. |
-| 42 Freunde und Familie | Beim Ausflug in den Park mit Pauls Kindern reden alle über Freunde und Familie. |
+| 39 Was hast du gemacht? | Sonntagmittag in der Mensa: Lena und Xinyi erzählen beim Essen, was sie am Wochenende gemacht haben. Danach sucht Lena ihr Handy. |
+| 40 Gerade jetzt | Lena ist krank und wartet im Krankenhaus, in dem Paul arbeitet. Zwischendurch telefoniert sie mit Xinyi, die zu Hause beim Essen sitzt. |
+| 41 Lass uns … | Lena ist wieder gesund. Am Sonntag sind sie und Xinyi bei Paul zu Hause. Die Kinder spielen, und die Erwachsenen planen einen Ausflug. |
+| 42 Freunde und Familie | Am Samstag machen Lena, Xinyi und Haoran mit Paul und seinen Kindern einen Ausflug in den Park. Dabei reden alle über Freunde und Familie. |
 
 Die Wiederholungen (Lektionen 7, 13, 19, 24, 29, 33, 38, 43) und der Abschlusstest (44) haben keine eigene Szene.
