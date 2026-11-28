@@ -1,13 +1,15 @@
 <script lang="ts">
-  // Neues Wort vorstellen: Zeichen, Pinyin, Bedeutung, Aussprache (spielt automatisch, wenn eingestellt)
+  // Neues Wort vorstellen: Zeichen, Pinyin, Bedeutung, Aussprache (spielt automatisch, wenn eingestellt). Das Abzeichen
+  // nennt die HSK-Stufe, bei Wörtern aus einer höheren Stufe als die Lektion mit „vorgezogen“, sonst „Zusatzwort“.
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, hasWordAudio, isProvisionalWord, playKey } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import { app } from '../../lib/state.svelte'
+  import { levelBadge } from '../../lib/words'
 
-  let { key, onnext }: { key: string; onnext: () => void } = $props()
+  let { key, lessonLevel, onnext }: { key: string; lessonLevel?: number; onnext: () => void } = $props()
 
   const data = course.data!
   const w = $derived(data.words.get(key)!)
@@ -37,7 +39,7 @@
     <p class="de-big">{w.m}</p>
     {#if also}<p class="also-line">auch: {also}</p>{/if}
     <div class="tags">
-      <span class="badge">{level ? `HSK ${level}` : 'Zusatzwort'}</span>
+      <span class="badge">{levelBadge(level, lessonLevel)}</span>
       {#if audio.ready && isProvisionalWord(key)}<span class="badge">Aussprache vorläufig</span>{/if}
     </div>
   </div>
