@@ -1,9 +1,11 @@
 <script lang="ts">
-  // Grammatikpunkt erklären: Kurzfassung, Erklärung auf Deutsch, Satzmuster, Beispielsätze (anhörbar), Stolperfallen
+  // Grammatikpunkt erklären: Kurzfassung, Erklärung auf Deutsch, Satzmuster, Beispielsätze (anhörbar), Stolperfallen.
+  // Kultur-Einschübe (Titel „Kultur: …“) haben dieselbe Form und heißen in der Überschrift „Kultur“.
   import RichText from '../RichText.svelte'
   import SentenceText from '../SentenceText.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, canPlaySentence, playSentence } from '../../lib/audio.svelte'
+  import { insertKind } from '../../lib/content'
   import { course } from '../../lib/course.svelte'
 
   let { id, pinyin, onnext }: { id: string; pinyin: boolean; onnext: () => void } = $props()
@@ -11,6 +13,7 @@
   const data = course.data!
   const g = $derived(data.grammar.get(id)!)
   const examples = $derived(g.examples.map((x) => data.sentences.get(x)).filter((s) => !!s))
+  const kind = $derived(insertKind(g.title))
 
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Enter' && !e.repeat) {
@@ -23,8 +26,8 @@
 <svelte:window {onkeydown} />
 
 <div class="ex grammar">
-  <p class="ex-label">Grammatik</p>
-  <h2><RichText text={g.title} /></h2>
+  <p class="ex-label">{kind.label}</p>
+  <h2><RichText text={kind.title} /></h2>
   <p class="summary"><RichText text={g.summary} /></p>
   {#each g.explain as p, i (i)}<p><RichText text={p} /></p>{/each}
 

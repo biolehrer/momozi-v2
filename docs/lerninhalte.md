@@ -87,6 +87,8 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 
 Erklärt wird direkt auf Deutsch, ohne Englisch als Zwischensprache. Beispielsätze sind Satz-IDs und müssen spätestens in der Lektion eingeführt sein, die den Punkt einführt. Grammatik ohne Prüfvermerk zeigt die App nicht.
 
+Kultur-Einschübe (etwa wie chinesische Namen aufgebaut sind) stehen in derselben Form in `grammar.json`, mit einem Titel, der mit „Kultur:“ beginnt. Die App zeigt sie mit der Überschrift „Kultur“ statt „Grammatik“ und den Titel ohne die Vorsilbe.
+
 ## extra-words.json
 
 ```json
