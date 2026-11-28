@@ -1,4 +1,10 @@
 {
   "_hinweis": "Lektionen, die mehr als 3 vorgezogene HSK-Wörter oder Zusatzwörter der Art „wort“ einführen dürfen (höchstens 5). Nur mit Freigabe des Nutzers und mit Grund; Regeln in docs/lerninhalte.md, Abschnitt „Zusatzwortschatz“.",
-  "lessons": []
+  "lessons": [
+    {
+      "lesson": "h1-l35a",
+      "limit": 5,
+      "reason": "Unterrichtslektion: bündelt die Unterrichtssprache 打开, 页, 懂, 意思, 慢 (请说慢一点儿) in einer Szene, statt sie über mehrere Lektionen zu verteilen. Vom Nutzer am 28.11.2026 freigegeben."
+    }
+  ]
 }

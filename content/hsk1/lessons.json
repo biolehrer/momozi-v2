@@ -88,6 +88,9 @@
             "没事|mei2 shi4",
             "我|wo3"
           ],
+          "extra": [
+            "不好意思|bu4 hao3 yi4 si5"
+          ],
           "grammar": [
             "h1-g03"
           ],
@@ -100,7 +103,8 @@
             "h1-l02-s06",
             "h1-l02-s07",
             "h1-l02-s13",
-            "h1-l02-s14"
+            "h1-l02-s14",
+            "h1-l02-s16"
           ],
           "practice": [
             "h1-l02-s08",
@@ -108,7 +112,8 @@
             "h1-l02-s10",
             "h1-l02-s11",
             "h1-l02-s12",
-            "h1-l02-s15"
+            "h1-l02-s15",
+            "h1-l02-s17"
           ],
           "review": [
             "h1-l01-s01",
@@ -488,9 +493,101 @@
           }
         },
         {
+          "id": "h1-l06a",
+          "title": "Länder",
+          "goal": "Du kannst sagen, aus welchem Land jemand kommt, und wichtige Länder und Kontinente nennen.",
+          "scene": "Am nächsten Tag im Chinesischkurs: Herr Wang fragt, woher alle kommen. Lenas Mitstudierende kommen aus vielen verschiedenen Ländern.",
+          "kind": "neu",
+          "words": [],
+          "extra": [
+            "美国|mei3 guo2",
+            "英国|ying1 guo2",
+            "意大利|yi4 da4 li4",
+            "西班牙|xi1 ban1 ya2",
+            "日本|ri4 ben3",
+            "韩国|han2 guo2",
+            "奥地利|ao4 di4 li4",
+            "瑞士|rui4 shi4",
+            "法国|fa3 guo2",
+            "欧洲|ou1 zhou1",
+            "亚洲|ya4 zhou1",
+            "俄罗斯|e2 luo2 si1"
+          ],
+          "grammar": [
+            "h1-g81"
+          ],
+          "sentences": [
+            "h1-l06a-s01",
+            "h1-l06a-s02",
+            "h1-l06a-s03",
+            "h1-l06a-s04",
+            "h1-l06a-s05",
+            "h1-l06a-s06",
+            "h1-l06a-s07",
+            "h1-l06a-s08",
+            "h1-l06a-s09",
+            "h1-l06a-s10",
+            "h1-l06a-s11",
+            "h1-l06a-s12"
+          ],
+          "practice": [
+            "h1-l06a-s13",
+            "h1-l06a-s14",
+            "h1-l06a-s15",
+            "h1-l06a-s16",
+            "h1-l06a-s17",
+            "h1-l06a-s18",
+            "h1-l06a-s19",
+            "h1-l06a-s20",
+            "h1-l06a-s21",
+            "h1-l06a-s22"
+          ],
+          "review": [
+            "h1-l05-s07",
+            "h1-l05-s13",
+            "h1-l06-s04",
+            "h1-l04-s06"
+          ],
+          "write": [
+            "的|de5",
+            "很|hen3",
+            "同学|tong2 xue2"
+          ],
+          "drills": [
+            {
+              "s": "h1-l06a-s01",
+              "gap": 2,
+              "wrong": [
+                "吗|ma5",
+                "呢|ne5"
+              ]
+            },
+            {
+              "s": "h1-l06a-s10",
+              "gap": 1,
+              "wrong": [
+                "吗|ma5",
+                "很|hen3"
+              ]
+            },
+            {
+              "s": "h1-l06a-s04",
+              "gap": 1,
+              "wrong": [
+                "吗|ma5",
+                "很|hen3"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-28"
+          }
+        },
+        {
           "id": "h1-l07",
           "title": "Wiederholung: Begrüßen und vorstellen",
-          "goal": "Du festigst alles aus der ersten Einheit: grüßen, danken, dich vorstellen, fragen und verneinen.",
+          "goal": "Du festigst alles aus der ersten Einheit: grüßen, danken, dich vorstellen, nach der Herkunft fragen und verneinen.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
@@ -517,7 +614,9 @@
             "h1-l06-s01",
             "h1-l06-s06",
             "h1-l06-s07",
-            "h1-l06-s13"
+            "h1-l06-s13",
+            "h1-l06a-s04",
+            "h1-l06a-s10"
           ],
           "write": [
             "你好|ni3 hao3",
@@ -535,7 +634,10 @@
             "也|ye3",
             "叫|jiao4",
             "什么|shen2 me5",
-            "名字|ming2 zi5"
+            "名字|ming2 zi5",
+            "的|de5",
+            "很|hen3",
+            "同学|tong2 xue2"
           ],
           "reviewed": {
             "by": "Claude",
@@ -590,16 +692,16 @@
             "h1-l08-s13"
           ],
           "review": [
-            "h1-l06-s02",
-            "h1-l06-s03",
-            "h1-l02-s05",
-            "h1-l02-s07"
+            "h1-l06a-s01",
+            "h1-l06a-s02",
+            "h1-l03-s03",
+            "h1-l03-s04"
           ],
           "write": [
-            "的|de5",
-            "很|hen3",
-            "同学|tong2 xue2",
-            "一|yi1"
+            "一|yi1",
+            "二|er4",
+            "三|san1",
+            "四|si4"
           ],
           "drills": [
             {
@@ -662,14 +764,14 @@
           "review": [
             "h1-l08-s01",
             "h1-l08-s02",
-            "h1-l03-s03",
-            "h1-l03-s04"
+            "h1-l04-s01",
+            "h1-l04-s02"
           ],
           "write": [
-            "二|er4",
-            "三|san1",
-            "四|si4",
-            "五|wu3"
+            "五|wu3",
+            "六|liu4",
+            "七|qi1",
+            "八|ba1"
           ],
           "drills": [
             {
@@ -739,14 +841,14 @@
           "review": [
             "h1-l08-s03",
             "h1-l08-s04",
-            "h1-l04-s01",
-            "h1-l04-s02"
+            "h1-l05-s02",
+            "h1-l05-s03"
           ],
           "write": [
-            "六|liu4",
-            "七|qi1",
-            "八|ba1",
-            "九|jiu3"
+            "九|jiu3",
+            "十|shi2",
+            "几|ji3",
+            "岁|sui4"
           ],
           "drills": [
             {
@@ -822,14 +924,13 @@
           "review": [
             "h1-l09-s01",
             "h1-l09-s02",
-            "h1-l05-s02",
-            "h1-l05-s03"
+            "h1-l06-s02",
+            "h1-l06-s03"
           ],
           "write": [
-            "十|shi2",
-            "几|ji3",
-            "岁|sui4",
-            "多|duo1"
+            "多|duo1",
+            "今年|jin1 nian2",
+            "哥哥|ge1 ge5"
           ],
           "drills": [
             {
@@ -897,13 +998,14 @@
           "review": [
             "h1-l10-s01",
             "h1-l10-s02",
-            "h1-l06-s04",
-            "h1-l06-s05"
+            "h1-l06a-s03",
+            "h1-l06a-s05"
           ],
           "write": [
-            "今年|jin1 nian2",
-            "哥哥|ge1 ge5",
-            "姐姐|jie3 jie5"
+            "姐姐|jie3 jie5",
+            "有|you3",
+            "没有|mei2 you3",
+            "口|kou3"
           ],
           "drills": [
             {
@@ -960,9 +1062,6 @@
             "h1-l12-s12"
           ],
           "write": [
-            "的|de5",
-            "很|hen3",
-            "同学|tong2 xue2",
             "一|yi1",
             "二|er4",
             "三|san1",
@@ -978,7 +1077,10 @@
             "多|duo1",
             "今年|jin1 nian2",
             "哥哥|ge1 ge5",
-            "姐姐|jie3 jie5"
+            "姐姐|jie3 jie5",
+            "有|you3",
+            "没有|mei2 you3",
+            "口|kou3"
           ],
           "reviewed": {
             "by": "Claude",
@@ -1008,6 +1110,9 @@
             "去|qu4",
             "来|lai2"
           ],
+          "extra": [
+            "等|deng3"
+          ],
           "grammar": [
             "h1-g25",
             "h1-g26",
@@ -1021,7 +1126,8 @@
             "h1-l14-s05",
             "h1-l14-s06",
             "h1-l14-s07",
-            "h1-l14-s08"
+            "h1-l14-s08",
+            "h1-l14-s16"
           ],
           "practice": [
             "h1-l14-s09",
@@ -1030,7 +1136,9 @@
             "h1-l14-s12",
             "h1-l14-s13",
             "h1-l14-s14",
-            "h1-l14-s15"
+            "h1-l14-s15",
+            "h1-l14-s17",
+            "h1-l14-s18"
           ],
           "review": [
             "h1-l12-s02",
@@ -1039,10 +1147,10 @@
             "h1-l08-s07"
           ],
           "write": [
-            "有|you3",
-            "没有|mei2 you3",
-            "口|kou3",
-            "个|ge4"
+            "个|ge4",
+            "两|liang3",
+            "和|he2",
+            "爸爸|ba4 ba5"
           ],
           "drills": [
             {
@@ -1121,10 +1229,10 @@
             "h1-l09-s05"
           ],
           "write": [
-            "两|liang3",
-            "和|he2",
-            "爸爸|ba4 ba5",
-            "妈妈|ma1 ma5"
+            "妈妈|ma1 ma5",
+            "这|zhe4",
+            "那|na4",
+            "小学生|xiao3 xue2 sheng1"
           ],
           "drills": [
             {
@@ -1166,6 +1274,9 @@
             "那边|na4 bian1",
             "请问|qing3 wen4"
           ],
+          "extra": [
+            "洗手间|xi3 shou3 jian1"
+          ],
           "grammar": [
             "h1-g30",
             "h1-g31"
@@ -1177,7 +1288,8 @@
             "h1-l16-s04",
             "h1-l16-s05",
             "h1-l16-s06",
-            "h1-l16-s07"
+            "h1-l16-s07",
+            "h1-l16-s16"
           ],
           "practice": [
             "h1-l16-s08",
@@ -1187,7 +1299,8 @@
             "h1-l16-s12",
             "h1-l16-s13",
             "h1-l16-s14",
-            "h1-l16-s15"
+            "h1-l16-s15",
+            "h1-l16-s17"
           ],
           "review": [
             "h1-l14-s03",
@@ -1196,9 +1309,9 @@
             "h1-l10-s06"
           ],
           "write": [
-            "这|zhe4",
-            "那|na4",
-            "儿子|er2 zi5"
+            "儿子|er2 zi5",
+            "女儿|nv3 er2",
+            "百|bai3"
           ],
           "drills": [
             {
@@ -1270,10 +1383,10 @@
             "h1-l11-s03"
           ],
           "write": [
-            "女儿|nv3 er2",
-            "小学生|xiao3 xue2 sheng1",
-            "百|bai3",
-            "多少|duo1 shao5"
+            "多少|duo1 shao5",
+            "在|zai4",
+            "去|qu4",
+            "来|lai2"
           ],
           "drills": [
             {
@@ -1341,10 +1454,9 @@
             "h1-l12-s07"
           ],
           "write": [
-            "在|zai4",
-            "去|qu4",
-            "来|lai2",
-            "学习|xue2 xi2"
+            "工作|gong1 zuo4",
+            "学习|xue2 xi2",
+            "中文|zhong1 wen2"
           ],
           "drills": [
             {
@@ -1402,9 +1514,6 @@
             "h1-l18-s09"
           ],
           "write": [
-            "有|you3",
-            "没有|mei2 you3",
-            "口|kou3",
             "个|ge4",
             "两|liang3",
             "和|he2",
@@ -1412,15 +1521,17 @@
             "妈妈|ma1 ma5",
             "这|zhe4",
             "那|na4",
+            "小学生|xiao3 xue2 sheng1",
             "儿子|er2 zi5",
             "女儿|nv3 er2",
-            "小学生|xiao3 xue2 sheng1",
             "百|bai3",
             "多少|duo1 shao5",
             "在|zai4",
             "去|qu4",
             "来|lai2",
-            "学习|xue2 xi2"
+            "工作|gong1 zuo4",
+            "学习|xue2 xi2",
+            "中文|zhong1 wen2"
           ],
           "reviewed": {
             "by": "Claude",
@@ -1488,8 +1599,9 @@
             "h1-l14-s07"
           ],
           "write": [
-            "工作|gong1 zuo4",
-            "汉语|han4 yu3"
+            "汉语|han4 yu3",
+            "这边|zhe4 bian1",
+            "后|hou4"
           ],
           "drills": [
             {
@@ -1575,10 +1687,10 @@
             "h1-l15-s05"
           ],
           "write": [
-            "中文|zhong1 wen2",
-            "这边|zhe4 bian1",
-            "后|hou4",
-            "上|shang4"
+            "上|shang4",
+            "下|xia4",
+            "书|shu1",
+            "茶|cha2"
           ],
           "drills": [
             {
@@ -1663,10 +1775,9 @@
             "h1-l16-s05"
           ],
           "write": [
-            "下|xia4",
-            "书|shu1",
-            "茶|cha2",
-            "要|yao4"
+            "要|yao4",
+            "一点儿|yi4 dian3 r5",
+            "中午|zhong1 wu3"
           ],
           "drills": [
             {
@@ -1715,6 +1826,9 @@
             "请|qing3",
             "还|hai2"
           ],
+          "extra": [
+            "啊|a5"
+          ],
           "grammar": [
             "h1-g40",
             "h1-g41",
@@ -1730,7 +1844,8 @@
             "h1-l23-s07",
             "h1-l23-s08",
             "h1-l23-s09",
-            "h1-l23-s10"
+            "h1-l23-s10",
+            "h1-l23-s22"
           ],
           "practice": [
             "h1-l23-s11",
@@ -1743,7 +1858,8 @@
             "h1-l23-s18",
             "h1-l23-s19",
             "h1-l23-s20",
-            "h1-l23-s21"
+            "h1-l23-s21",
+            "h1-l23-s23"
           ],
           "review": [
             "h1-l21-s01",
@@ -1752,8 +1868,6 @@
             "h1-l17-s04"
           ],
           "write": [
-            "一点儿|yi4 dian3 r5",
-            "中午|zhong1 wu3",
             "了|le5",
             "还|hai2"
           ],
@@ -1821,9 +1935,7 @@
             "h1-l23-s16"
           ],
           "write": [
-            "工作|gong1 zuo4",
             "汉语|han4 yu3",
-            "中文|zhong1 wen2",
             "这边|zhe4 bian1",
             "后|hou4",
             "上|shang4",
@@ -2135,6 +2247,9 @@
             "忙|mang2",
             "事|shi4"
           ],
+          "extra": [
+            "每|mei3"
+          ],
           "grammar": [
             "h1-g50",
             "h1-g51"
@@ -2152,7 +2267,8 @@
             "h1-l28-s10",
             "h1-l28-s11",
             "h1-l28-s12",
-            "h1-l28-s13"
+            "h1-l28-s13",
+            "h1-l28-s31"
           ],
           "practice": [
             "h1-l28-s14",
@@ -2171,7 +2287,8 @@
             "h1-l28-s27",
             "h1-l28-s28",
             "h1-l28-s29",
-            "h1-l28-s30"
+            "h1-l28-s30",
+            "h1-l28-s32"
           ],
           "review": [
             "h1-l26-s01",
@@ -2664,7 +2781,7 @@
           "id": "h1-l35",
           "title": "Was kannst du?",
           "goal": "Du kannst sagen, was du kannst und darfst, und Fragen stellen.",
-          "scene": "Tandem in der Unibibliothek: Lena und Xinyi erzählen, was sie, ihre Familien und Freunde können. Lena hat ein paar Fragen zu Zeichen.",
+          "scene": "Tandem in der Unibibliothek: Lena und Xinyi erzählen, was sie, ihre Familien und Freunde können und welche Sprachen sie sprechen. Lena hat ein paar Fragen zu Zeichen.",
           "kind": "neu",
           "words": [
             "会|hui4",
@@ -2675,6 +2792,10 @@
             "问|wen4",
             "问题|wen4 ti2",
             "读书|du2 shu1"
+          ],
+          "extra": [
+            "德语|de2 yu3",
+            "英语|ying1 yu3"
           ],
           "grammar": [
             "h1-g60",
@@ -2693,7 +2814,9 @@
             "h1-l35-s09",
             "h1-l35-s10",
             "h1-l35-s11",
-            "h1-l35-s12"
+            "h1-l35-s12",
+            "h1-l35-s25",
+            "h1-l35-s26"
           ],
           "practice": [
             "h1-l35-s13",
@@ -2707,7 +2830,9 @@
             "h1-l35-s21",
             "h1-l35-s22",
             "h1-l35-s23",
-            "h1-l35-s24"
+            "h1-l35-s24",
+            "h1-l35-s27",
+            "h1-l35-s28"
           ],
           "review": [
             "h1-l34-s01",
@@ -2743,6 +2868,82 @@
               "wrong": [
                 "是|shi4",
                 "在|zai4"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-l35a",
+          "title": "Im Unterricht",
+          "goal": "Du kannst im Unterricht sagen, dass du etwas nicht verstehst, nach der Bedeutung fragen und um langsameres Sprechen bitten.",
+          "scene": "Lenas Chinesischstunde bei Herrn Wang: Alle lesen im Buch, und Lena versteht ein Wort nicht. Sie fragt nach.",
+          "kind": "neu",
+          "words": [],
+          "extra": [
+            "打开|da3 kai1",
+            "页|ye4",
+            "懂|dong3",
+            "意思|yi4 si5",
+            "慢|man4"
+          ],
+          "grammar": [
+            "h1-g82"
+          ],
+          "sentences": [
+            "h1-l35a-s01",
+            "h1-l35a-s02",
+            "h1-l35a-s03",
+            "h1-l35a-s04",
+            "h1-l35a-s05",
+            "h1-l35a-s06",
+            "h1-l35a-s07",
+            "h1-l35a-s08"
+          ],
+          "practice": [
+            "h1-l35a-s09",
+            "h1-l35a-s10",
+            "h1-l35a-s11",
+            "h1-l35a-s12",
+            "h1-l35a-s13",
+            "h1-l35a-s14",
+            "h1-l35a-s15",
+            "h1-l35a-s16",
+            "h1-l35a-s17",
+            "h1-l35a-s18"
+          ],
+          "review": [
+            "h1-l35-s12",
+            "h1-l35-s20",
+            "h1-l35-s24",
+            "h1-l35-s18"
+          ],
+          "drills": [
+            {
+              "s": "h1-l35a-s07",
+              "gap": 2,
+              "wrong": [
+                "很|hen3",
+                "太|tai4"
+              ]
+            },
+            {
+              "s": "h1-l35a-s05",
+              "gap": 4,
+              "wrong": [
+                "吗|ma5",
+                "的|de5"
+              ]
+            },
+            {
+              "s": "h1-l35a-s04",
+              "gap": 2,
+              "wrong": [
+                "吗|ma5",
+                "很|hen3"
               ]
             }
           ],
@@ -2801,10 +3002,10 @@
             "h1-l36-s25"
           ],
           "review": [
-            "h1-l34-s03",
-            "h1-l34-s04",
-            "h1-l30-s09",
-            "h1-l30-s12"
+            "h1-l35-s01",
+            "h1-l35-s02",
+            "h1-l31-s03",
+            "h1-l31-s04"
           ],
           "drills": [
             {
@@ -2888,10 +3089,10 @@
             "h1-l37-s27"
           ],
           "review": [
-            "h1-l35-s01",
-            "h1-l35-s02",
-            "h1-l31-s03",
-            "h1-l31-s04"
+            "h1-l35a-s01",
+            "h1-l35a-s02",
+            "h1-l32-s05",
+            "h1-l32-s07"
           ],
           "drills": [
             {
@@ -3033,8 +3234,8 @@
           "review": [
             "h1-l37-s02",
             "h1-l37-s03",
-            "h1-l34-s05",
-            "h1-l34-s07"
+            "h1-l34-s03",
+            "h1-l34-s05"
           ],
           "drills": [
             {
@@ -3119,8 +3320,8 @@
           "review": [
             "h1-l39-s01",
             "h1-l39-s02",
-            "h1-l34-s08",
-            "h1-l34-s10"
+            "h1-l35-s04",
+            "h1-l35-s05"
           ],
           "drills": [
             {
@@ -3168,6 +3369,10 @@
             "玩|wan2",
             "好玩儿|hao3 wan2 r5"
           ],
+          "extra": [
+            "一起|yi4 qi3",
+            "走|zou3"
+          ],
           "grammar": [
             "h1-g73",
             "h1-g74",
@@ -3186,7 +3391,9 @@
             "h1-l41-s09",
             "h1-l41-s10",
             "h1-l41-s11",
-            "h1-l41-s12"
+            "h1-l41-s12",
+            "h1-l41-s30",
+            "h1-l41-s31"
           ],
           "practice": [
             "h1-l41-s13",
@@ -3205,13 +3412,15 @@
             "h1-l41-s26",
             "h1-l41-s27",
             "h1-l41-s28",
-            "h1-l41-s29"
+            "h1-l41-s29",
+            "h1-l41-s32",
+            "h1-l41-s33"
           ],
           "review": [
             "h1-l39-s03",
             "h1-l39-s04",
-            "h1-l35-s04",
-            "h1-l35-s05"
+            "h1-l35a-s03",
+            "h1-l35a-s04"
           ],
           "drills": [
             {
