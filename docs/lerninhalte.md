@@ -36,7 +36,7 @@ Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Piny
 ```
 
 - Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
-- `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den Lektionen der Einheit.
+- `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test).
 - `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen oder aus `extra-words.json`. Beide gelten ab dieser Lektion als bekannt.
 - `sentences`: Lernsätze (vorgestellt und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
 - `write` (optional): Wörter, deren Zeichen in dieser Lektion geschrieben werden (siehe „Zeichen schreiben“ unten).
@@ -111,7 +111,7 @@ Die App erzeugt die Übungen aus den Inhalten (`src/lib/lesson/plan.ts`, eine Le
 4. Lernsätze: vorstellen, dann aus Bausteinen bauen. Ein Baustein spricht beim Antippen sein Wort, nach der richtigen Lösung kommt der ganze Satz.
 5. Gemischter Block: Übungssätze bauen, übersetzen (Chinesisch → Deutsch als Auswahl), hören und bauen, Lücken, Lernsätze in anderer Form, dazu fällige Wörter und Sätze früherer Lektionen.
 
-Hörübungen gibt es nur, wenn die Aussprache vorhanden ist und automatisch abgespielt wird (Optionen). Eine falsche Antwort kommt drei Übungen später noch einmal, höchstens zweimal; der Fortschrittsbalken hat ein festes Ziel. Wiederholungs- und Testlektionen sowie die freie Wiederholung im Pfad bestehen nur aus dem gemischten Block.
+Hörübungen gibt es nur, wenn die Aussprache vorhanden ist und automatisch abgespielt wird (Optionen). Eine falsche Antwort kommt drei Übungen später noch einmal, höchstens zweimal; der Fortschrittsbalken hat ein festes Ziel. Wiederholungs- und Testlektionen sowie die freie Wiederholung im Pfad bestehen nur aus dem gemischten Block. Nennt `review` mehr Sätze, als in eine Runde passen, wählt jeder Durchgang neu aus.
 
 Gedächtnis (`src/lib/memory.ts`): eine Lernkartei für Wörter und Sätze. Nach jeder Lektion zählt für jedes Element der erste Versuch: richtig eine Stufe hoch, falsch zwei zurück. Abstände 1, 2, 4, 8, 16, 32, 64 Tage. „Wiederholen“ holt fällige und schwache Elemente zuerst.
 

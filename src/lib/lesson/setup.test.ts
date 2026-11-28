@@ -21,6 +21,7 @@ const sentences = new Map<string, Sentence>([
   S('s1', '你好！', ['你好|ni3 hao3'], 'ni2 hao3 !', 'Hallo!'),
   S('s2', '我是老师。', ['我|wo3', '是|shi4', '老师|lao3 shi1'], 'wo3/shi4/lao3 shi1 .', 'Ich bin Lehrer.'),
   S('s3', '我是学生。', ['我|wo3', '是|shi4', '学生|xue2 sheng1'], 'wo3/shi4/xue2 sheng1 .', 'Ich bin Schüler.'),
+  S('s4', '我是猫。', ['我|wo3', '是|shi4', '猫|mao1'], 'wo3/shi4/mao1 .', 'Ich bin eine Katze.'),
 ])
 const R = { by: 'Claude', date: '2026-11-28' }
 const files: LessonFile[] = [
@@ -34,6 +35,15 @@ const files: LessonFile[] = [
           { id: 'l1', title: 'Hallo', kind: 'neu', words: ['你好|ni3 hao3', '你|ni3', '好|hao3'], grammar: [], sentences: ['s1'], practice: [], review: [], reviewed: R },
           { id: 'l2', title: 'Ich', kind: 'neu', words: ['我|wo3', '是|shi4', '老师|lao3 shi1', '学生|xue2 sheng1'], grammar: [], sentences: ['s2'], practice: ['s3'], review: ['s1'], reviewed: R },
           { id: 'l3', title: 'Wiederholung', kind: 'wiederholung', words: [], grammar: [], sentences: [], practice: [], review: ['s1', 's2', 's3'], reviewed: R },
+        ],
+      },
+      {
+        id: 'u2',
+        title: 'Zwei',
+        lessons: [
+          { id: 'l4', title: 'Katze', kind: 'neu', words: ['猫|mao1'], grammar: [], sentences: ['s4'], practice: [], review: [], reviewed: R },
+          { id: 'l5', title: 'Wiederholung 2', kind: 'wiederholung', words: [], grammar: [], sentences: [], practice: [], review: ['s4'], reviewed: R },
+          { id: 'l6', title: 'Test', kind: 'test', words: [], grammar: [], sentences: [], practice: [], review: ['s1', 's2', 's3', 's4'], reviewed: R },
         ],
       },
     ],
@@ -71,6 +81,33 @@ describe('Übungsrunde zusammenstellen', () => {
     expect(plan.length).toBeGreaterThan(3)
     expect(plan.every((e) => e.kind !== 'word-intro' && e.kind !== 'sentence-intro')).toBe(true)
     for (const id of plan.flatMap(itemsOf)) expect(['w:', 's:'].some((p) => id.startsWith(p))).toBe(true)
+  })
+
+  it('Wiederholungslektion: nur Wörter der eigenen Einheit', () => {
+    const wordsInPlan = planForLesson(course, 4, [], NOW, audio, 5).flatMap(itemsOf).filter((id) => id.startsWith('w:'))
+    expect(wordsInPlan.length).toBeGreaterThan(0)
+    expect(wordsInPlan.every((id) => id === 'w:猫|mao1')).toBe(true)
+  })
+
+  it('Test: Wörter und Sätze aus der ganzen Stufe', () => {
+    const ids = new Set(planForLesson(course, 5, [], NOW, audio, 6).flatMap(itemsOf))
+    expect(ids.has('w:猫|mao1')).toBe(true)
+    expect(ids.has('w:你好|ni3 hao3')).toBe(true)
+    for (const s of ['s1', 's2', 's3', 's4']) expect(ids.has(`s:${s}`)).toBe(true)
+  })
+
+  it('mehr Sätze in review, als in eine Runde passen: jeder Durchgang wählt anders', () => {
+    // 30 Sätze, von denen nur ein Teil in eine Runde passt; ohne Mischen kämen die letzten nie dran
+    const many = Array.from({ length: 30 }, (_, i) => S(`m${i}`, '我是老师。', ['我|wo3', '是|shi4', '老师|lao3 shi1'], 'wo3/shi4/lao3 shi1 .', `Satz ${i}`))
+    const lessons = files[0].units[0].lessons
+    const bigFiles: LessonFile[] = [
+      { level: 1, units: [{ id: 'u1', title: 'Eins', lessons: [lessons[0], lessons[1], { ...lessons[2], id: 'lt', kind: 'test', review: many.map(([id]) => id) }] }] },
+    ]
+    const big: CourseIndex = { ...course, path: buildPath(bigFiles), sentences: new Map([...sentences, ...many]) }
+    const seen = new Set<string>()
+    for (let seed = 1; seed <= 10; seed++) for (const id of planForLesson(big, 2, [], NOW, audio, seed).flatMap(itemsOf)) seen.add(id)
+    const late = many.slice(20).filter(([id]) => seen.has(`s:${id}`))
+    expect(late.length).toBeGreaterThan(0)
   })
 
   it('freie Wiederholung aus der Lernkartei', () => {
