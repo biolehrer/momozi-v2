@@ -5604,17 +5604,17 @@
     },
     {
       "id": "h1-l30-s09",
-      "zh": "这家超市不卖牛奶。",
+      "zh": "这家超市不卖书。",
       "words": [
         "这|zhe4",
         "家|jia1",
         "超市|chao1 shi4",
         "不|bu4",
         "卖|mai4",
-        "牛奶|niu2 nai3"
+        "书|shu1"
       ],
-      "spoken": "zhe4/jia1/chao1 shi4/bu2/mai4/niu2 nai3 .",
-      "de": "Dieser Supermarkt verkauft keine Milch."
+      "spoken": "zhe4/jia1/chao1 shi4/bu2/mai4/shu1 .",
+      "de": "Dieser Supermarkt verkauft keine Bücher."
     },
     {
       "id": "h1-l30-s10",
@@ -5658,17 +5658,17 @@
     },
     {
       "id": "h1-l30-s13",
-      "zh": "这杯茶十五元。",
+      "zh": "这本书十五元。",
       "words": [
         "这|zhe4",
-        "杯|bei1",
-        "茶|cha2",
+        "本|ben3",
+        "书|shu1",
         "十|shi2",
         "五|wu3",
         "元|yuan2"
       ],
-      "spoken": "zhe4/bei1/cha2/shi2/wu3/yuan2 .",
-      "de": "Diese Tasse Tee kostet 15 Yuan."
+      "spoken": "zhe4/ben3/shu1/shi2/wu3/yuan2 .",
+      "de": "Dieses Buch kostet 15 Yuan."
     },
     {
       "id": "h1-l30-s14",
@@ -5707,31 +5707,31 @@
     },
     {
       "id": "h1-l30-s17",
-      "zh": "这家饭店的菜很便宜。",
+      "zh": "这家超市的东西很便宜。",
       "words": [
         "这|zhe4",
         "家|jia1",
-        "饭店|fan4 dian4",
+        "超市|chao1 shi4",
         "的|de5",
-        "菜|cai4",
+        "东西|dong1 xi5",
         "很|hen3",
         "便宜|pian2 yi5"
       ],
-      "spoken": "zhe4/jia1/fan4 dian4/de5/cai4/hen3/pian2 yi5 .",
-      "de": "Das Essen in diesem Restaurant ist billig."
+      "spoken": "zhe4/jia1/chao1 shi4/de5/dong1 xi5/hen3/pian2 yi5 .",
+      "de": "Die Sachen in diesem Supermarkt sind billig."
     },
     {
       "id": "h1-l30-s18",
-      "zh": "他在书店买书。",
+      "zh": "我去书店买书。",
       "words": [
-        "他|ta1",
-        "在|zai4",
+        "我|wo3",
+        "去|qu4",
         "书店|shu1 dian4",
         "买|mai3",
         "书|shu1"
       ],
-      "spoken": "ta1/zai4/shu1 dian4/mai3/shu1 .",
-      "de": "Er kauft Bücher in der Buchhandlung."
+      "spoken": "wo3/qu4/shu1 dian4/mai3/shu1 .",
+      "de": "Ich gehe in die Buchhandlung, Bücher kaufen."
     },
     {
       "id": "h1-l30-s19",
@@ -5748,17 +5748,17 @@
     },
     {
       "id": "h1-l30-s20",
-      "zh": "一杯茶两块钱。",
+      "zh": "一个面包五块钱。",
       "words": [
         "一|yi1",
-        "杯|bei1",
-        "茶|cha2",
-        "两|liang3",
+        "个|ge4",
+        "面包|mian4 bao1",
+        "五|wu3",
         "块|kuai4",
         "钱|qian2"
       ],
-      "spoken": "yi4/bei1/cha2/liang3/kuai4/qian2 .",
-      "de": "Eine Tasse Tee kostet zwei Yuan."
+      "spoken": "yi2/ge5/mian4 bao1/wu3/kuai4/qian2 .",
+      "de": "Ein Brot kostet fünf Yuan."
     },
     {
       "id": "h1-l30-s21",
@@ -5776,17 +5776,15 @@
     },
     {
       "id": "h1-l30-s22",
-      "zh": "一杯茶二十元。",
+      "zh": "牛奶十二元。",
       "words": [
-        "一|yi1",
-        "杯|bei1",
-        "茶|cha2",
-        "二|er4",
+        "牛奶|niu2 nai3",
         "十|shi2",
+        "二|er4",
         "元|yuan2"
       ],
-      "spoken": "yi4/bei1/cha2/er4/shi2/yuan2 .",
-      "de": "Eine Tasse Tee kostet 20 Yuan."
+      "spoken": "niu2 nai3/shi2/er4/yuan2 .",
+      "de": "Die Milch kostet 12 Yuan."
     },
     {
       "id": "h1-l30-s23",
@@ -5901,16 +5899,15 @@
     },
     {
       "id": "h1-l31-s06",
-      "zh": "那些是谁的书？",
+      "zh": "那些衣服很便宜。",
       "words": [
         "那些|na4 xie1",
-        "是|shi4",
-        "谁|shei2",
-        "的|de5",
-        "书|shu1"
+        "衣服|yi1 fu5",
+        "很|hen3",
+        "便宜|pian2 yi5"
       ],
-      "spoken": "na4 xie1/shi4/shei2/de5/shu1 ?",
-      "de": "Wessen Bücher sind das dort?"
+      "spoken": "na4 xie1/yi1 fu5/hen3/pian2 yi5 .",
+      "de": "Die Sachen dort sind billig."
     },
     {
       "id": "h1-l31-s07",
@@ -5927,15 +5924,16 @@
     },
     {
       "id": "h1-l31-s08",
-      "zh": "今天你穿什么？",
+      "zh": "你想穿哪件？",
       "words": [
-        "今天|jin1 tian1",
         "你|ni3",
+        "想|xiang3",
         "穿|chuan1",
-        "什么|shen2 me5"
+        "哪|na3",
+        "件|jian4"
       ],
-      "spoken": "jin1 tian1/ni3/chuan1/shen2 me5 ?",
-      "de": "Was ziehst du heute an?"
+      "spoken": "ni2/xiang3/chuan1/na3/jian4 ?",
+      "de": "Welches möchtest du anziehen?"
     },
     {
       "id": "h1-l31-s09",
@@ -5981,15 +5979,15 @@
     },
     {
       "id": "h1-l31-s12",
-      "zh": "这些苹果很便宜。",
+      "zh": "这些衣服很便宜。",
       "words": [
         "这些|zhe4 xie1",
-        "苹果|ping2 guo3",
+        "衣服|yi1 fu5",
         "很|hen3",
         "便宜|pian2 yi5"
       ],
-      "spoken": "zhe4 xie1/ping2 guo2/hen3/pian2 yi5 .",
-      "de": "Diese Äpfel sind billig."
+      "spoken": "zhe4 xie1/yi1 fu5/hen3/pian2 yi5 .",
+      "de": "Diese Sachen sind billig."
     },
     {
       "id": "h1-l31-s13",
@@ -6018,15 +6016,17 @@
     },
     {
       "id": "h1-l31-s15",
-      "zh": "我妹妹很漂亮。",
+      "zh": "我妹妹喜欢这些衣服。",
       "words": [
         "我|wo3",
         "妹妹|mei4 mei5",
-        "很|hen3",
-        "漂亮|piao4 liang5"
+        "喜欢|xi3 huan5",
+        "这些|zhe4 xie1",
+        "衣服|yi1 fu5"
       ],
-      "spoken": "wo3/mei4 mei5/hen3/piao4 liang5 .",
-      "de": "Meine jüngere Schwester ist sehr hübsch."
+      "spoken": "wo3/mei4 mei5/xi3 huan5/zhe4 xie1/yi1 fu5 .",
+      "de": "Meine jüngere Schwester mag solche Sachen.",
+      "lit": "Meine jüngere Schwester mag diese Kleider."
     },
     {
       "id": "h1-l31-s16",
@@ -6043,15 +6043,16 @@
     },
     {
       "id": "h1-l31-s17",
-      "zh": "我们学校很新。",
+      "zh": "这些都是新衣服。",
       "words": [
-        "我们|wo3 men5",
-        "学校|xue2 xiao4",
-        "很|hen3",
-        "新|xin1"
+        "这些|zhe4 xie1",
+        "都|dou1",
+        "是|shi4",
+        "新|xin1",
+        "衣服|yi1 fu5"
       ],
-      "spoken": "wo3 men5/xue2 xiao4/hen3/xin1 .",
-      "de": "Unsere Schule ist neu."
+      "spoken": "zhe4 xie1/dou1/shi4/xin1/yi1 fu5 .",
+      "de": "Das sind alles neue Sachen."
     },
     {
       "id": "h1-l31-s18",
@@ -6068,32 +6069,32 @@
     },
     {
       "id": "h1-l31-s19",
-      "zh": "这本书很好看。",
+      "zh": "你穿这件很好看。",
       "words": [
+        "你|ni3",
+        "穿|chuan1",
         "这|zhe4",
-        "本|ben3",
-        "书|shu1",
+        "件|jian4",
         "很|hen3",
         "好看|hao3 kan4"
       ],
-      "spoken": "zhe4/ben3/shu1/hen2/hao3 kan4 .",
-      "de": "Dieses Buch liest sich gut."
+      "spoken": "ni3/chuan1/zhe4/jian4/hen2/hao3 kan4 .",
+      "de": "In dem hier siehst du gut aus.",
+      "lit": "Du trägst dieses Stück, sehr gut aussehend."
     },
     {
       "id": "h1-l31-s20",
-      "zh": "他住在一个小房间里。",
+      "zh": "这是一家小店。",
       "words": [
-        "他|ta1",
-        "住|zhu4",
-        "在|zai4",
+        "这|zhe4",
+        "是|shi4",
         "一|yi1",
-        "个|ge4",
+        "家|jia1",
         "小|xiao3",
-        "房间|fang2 jian1",
-        "里|li3"
+        "店|dian4"
       ],
-      "spoken": "ta1/zhu4/zai4/yi2/ge5/xiao3/fang2 jian1/li5 .",
-      "de": "Er wohnt in einem kleinen Zimmer."
+      "spoken": "zhe4/shi4/yi4/jia1/xiao3/dian4 .",
+      "de": "Das ist ein kleiner Laden."
     },
     {
       "id": "h1-l31-s21",
@@ -6137,16 +6138,16 @@
     },
     {
       "id": "h1-l31-s24",
-      "zh": "她今天穿什么衣服？",
+      "zh": "这件衣服多少钱？",
       "words": [
-        "她|ta1",
-        "今天|jin1 tian1",
-        "穿|chuan1",
-        "什么|shen2 me5",
-        "衣服|yi1 fu5"
+        "这|zhe4",
+        "件|jian4",
+        "衣服|yi1 fu5",
+        "多少|duo1 shao5",
+        "钱|qian2"
       ],
-      "spoken": "ta1/jin1 tian1/chuan1/shen2 me5/yi1 fu5 ?",
-      "de": "Was hat sie heute an?"
+      "spoken": "zhe4/jian4/yi1 fu5/duo1 shao5/qian2 ?",
+      "de": "Wie viel kostet dieses Teil?"
     },
     {
       "id": "h1-l31-s25",
@@ -6259,31 +6260,30 @@
     },
     {
       "id": "h1-l32-s07",
-      "zh": "这家店卖电脑吗？",
+      "zh": "我想买新电脑。",
       "words": [
-        "这|zhe4",
-        "家|jia1",
-        "店|dian4",
-        "卖|mai4",
-        "电脑|dian4 nao3",
-        "吗|ma5"
+        "我|wo3",
+        "想|xiang3",
+        "买|mai3",
+        "新|xin1",
+        "电脑|dian4 nao3"
       ],
-      "spoken": "zhe4/jia1/dian4/mai4/dian4 nao3/ma5 ?",
-      "de": "Verkauft dieser Laden Computer?"
+      "spoken": "wo2/xiang2/mai3/xin1/dian4 nao3 .",
+      "de": "Ich möchte einen neuen Computer kaufen."
     },
     {
       "id": "h1-l32-s08",
-      "zh": "今天超市里人很少。",
+      "zh": "我的书很少。",
       "words": [
-        "今天|jin1 tian1",
-        "超市|chao1 shi4",
-        "里|li3",
-        "人|ren2",
+        "我|wo3",
+        "的|de5",
+        "书|shu1",
         "很|hen3",
         "少|shao3"
       ],
-      "spoken": "jin1 tian1/chao1 shi4/li5/ren2/hen2/shao3 .",
-      "de": "Heute sind wenig Leute im Supermarkt."
+      "spoken": "wo3/de5/shu1/hen2/shao3 .",
+      "de": "Ich habe nur wenige Bücher.",
+      "lit": "Meine Bücher sind wenige."
     },
     {
       "id": "h1-l32-s09",
@@ -6368,84 +6368,88 @@
     },
     {
       "id": "h1-l32-s15",
-      "zh": "这个电脑是谁的？",
+      "zh": "这个电脑是新的吗？",
       "words": [
         "这个|zhe4 ge5",
         "电脑|dian4 nao3",
         "是|shi4",
-        "谁|shei2",
-        "的|de5"
+        "新|xin1",
+        "的|de5",
+        "吗|ma5"
       ],
-      "spoken": "zhe4 ge5/dian4 nao3/shi4/shei2/de5 ?",
-      "de": "Wem gehört dieser Computer?"
+      "spoken": "zhe4 ge5/dian4 nao3/shi4/xin1/de5/ma5 ?",
+      "de": "Ist dieser Computer neu?"
     },
     {
       "id": "h1-l32-s16",
-      "zh": "我们学校学生很少。",
+      "zh": "我妹妹很喜欢猫。",
       "words": [
-        "我们|wo3 men5",
-        "学校|xue2 xiao4",
-        "学生|xue2 sheng1",
+        "我|wo3",
+        "妹妹|mei4 mei5",
         "很|hen3",
-        "少|shao3"
+        "喜欢|xi3 huan5",
+        "猫|mao1"
       ],
-      "spoken": "wo3 men5/xue2 xiao4/xue2 sheng1/hen2/shao3 .",
-      "de": "An unserer Schule gibt es wenige Schüler."
+      "spoken": "wo3/mei4 mei5/hen2/xi3 huan5/mao1 .",
+      "de": "Meine jüngere Schwester mag Katzen sehr."
     },
     {
       "id": "h1-l32-s17",
-      "zh": "有的菜很好吃，有的菜不好吃。",
+      "zh": "我的朋友有的有猫，有的有狗。",
       "words": [
+        "我|wo3",
+        "的|de5",
+        "朋友|peng2 you5",
         "有的|you3 de5",
-        "菜|cai4",
-        "很|hen3",
-        "好吃|hao3 chi1",
+        "有|you3",
+        "猫|mao1",
         "有的|you3 de5",
-        "菜|cai4",
-        "不|bu4",
-        "好吃|hao3 chi1"
+        "有|you3",
+        "狗|gou3"
       ],
-      "spoken": "you3 de5/cai4/hen2/hao3 chi1 , you3 de5/cai4/bu4/hao3 chi1 .",
-      "de": "Manche Gerichte sind lecker, manche nicht."
+      "spoken": "wo3/de5/peng2 you5/you3 de5/you3/mao1 , you3 de5/you2/gou3 .",
+      "de": "Von meinen Freunden haben manche eine Katze, manche einen Hund."
     },
     {
       "id": "h1-l32-s18",
-      "zh": "有些同学不在。",
+      "zh": "有些手机很贵。",
       "words": [
         "有些|you3 xie1",
-        "同学|tong2 xue2",
-        "不|bu4",
-        "在|zai4"
+        "手机|shou3 ji1",
+        "很|hen3",
+        "贵|gui4"
       ],
-      "spoken": "you3 xie1/tong2 xue2/bu2/zai4 .",
-      "de": "Einige Mitschüler sind nicht da."
+      "spoken": "you3 xie1/shou3 ji1/hen3/gui4 .",
+      "de": "Manche Handys sind teuer."
     },
     {
       "id": "h1-l32-s19",
-      "zh": "它们是我的猫。",
+      "zh": "它是我的猫。",
       "words": [
-        "它们|ta1 men5",
+        "它|ta1",
         "是|shi4",
         "我|wo3",
         "的|de5",
         "猫|mao1"
       ],
-      "spoken": "ta1 men5/shi4/wo3/de5/mao1 .",
-      "de": "Das sind meine Katzen."
+      "spoken": "ta1/shi4/wo3/de5/mao1 .",
+      "de": "Das ist meine Katze."
     },
     {
       "id": "h1-l32-s20",
-      "zh": "他家有两只狗。",
+      "zh": "保罗家有一只大狗。",
       "words": [
-        "他|ta1",
+        "保罗|bao3 luo2",
         "家|jia1",
         "有|you3",
-        "两|liang3",
+        "一|yi1",
         "只|zhi1",
+        "大|da4",
         "狗|gou3"
       ],
-      "spoken": "ta1/jia1/you2/liang3/zhi1/gou3 .",
-      "de": "Seine Familie hat zwei Hunde."
+      "spoken": "bao3 luo2/jia1/you3/yi4/zhi1/da4/gou3 .",
+      "de": "Paul hat einen großen Hund.",
+      "lit": "Pauls Zuhause hat einen großen Hund."
     },
     {
       "id": "h1-l32-s21",
@@ -6462,37 +6466,35 @@
     },
     {
       "id": "h1-l32-s22",
-      "zh": "你的狗真漂亮，它几岁？",
+      "zh": "你的猫真漂亮，它几岁？",
       "words": [
         "你|ni3",
         "的|de5",
-        "狗|gou3",
+        "猫|mao1",
         "真|zhen1",
         "漂亮|piao4 liang5",
         "它|ta1",
         "几|ji3",
         "岁|sui4"
       ],
-      "spoken": "ni3/de5/gou3/zhen1/piao4 liang5 , ta1/ji3/sui4 ?",
-      "de": "Dein Hund ist echt hübsch, wie alt ist er?"
+      "spoken": "ni3/de5/mao1/zhen1/piao4 liang5 , ta1/ji3/sui4 ?",
+      "de": "Deine Katze ist echt hübsch, wie alt ist sie?"
     },
     {
       "id": "h1-l32-s23",
-      "zh": "我家有两只猫，它们都很小。",
+      "zh": "我有一只猫，它三岁。",
       "words": [
         "我|wo3",
-        "家|jia1",
         "有|you3",
-        "两|liang3",
+        "一|yi1",
         "只|zhi1",
         "猫|mao1",
-        "它们|ta1 men5",
-        "都|dou1",
-        "很|hen3",
-        "小|xiao3"
+        "它|ta1",
+        "三|san1",
+        "岁|sui4"
       ],
-      "spoken": "wo3/jia1/you2/liang3/zhi1/mao1 , ta1 men5/dou1/hen2/xiao3 .",
-      "de": "Wir haben zwei Katzen, beide sind klein."
+      "spoken": "wo2/you3/yi4/zhi1/mao1 , ta1/san1/sui4 .",
+      "de": "Ich habe eine Katze, sie ist drei."
     },
     {
       "id": "h1-l32-s24",
@@ -6509,18 +6511,16 @@
     },
     {
       "id": "h1-l32-s25",
-      "zh": "我们学校有两千个学生。",
+      "zh": "这个手机两千块。",
       "words": [
-        "我们|wo3 men5",
-        "学校|xue2 xiao4",
-        "有|you3",
+        "这个|zhe4 ge5",
+        "手机|shou3 ji1",
         "两|liang3",
         "千|qian1",
-        "个|ge4",
-        "学生|xue2 sheng1"
+        "块|kuai4"
       ],
-      "spoken": "wo3 men5/xue2 xiao4/you2/liang3/qian1/ge5/xue2 sheng1 .",
-      "de": "Unsere Schule hat zweitausend Schüler."
+      "spoken": "zhe4 ge5/shou3 ji1/liang3/qian1/kuai4 .",
+      "de": "Dieses Handy kostet 2000 Yuan."
     },
     {
       "id": "h1-l34-s01",
