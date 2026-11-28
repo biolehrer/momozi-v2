@@ -185,6 +185,33 @@ export function introducedSentencesOf(lesson: Pick<Lesson, 'sentences' | 'practi
   return [...lesson.sentences, ...lesson.practice]
 }
 
+/** Mindestzahl eigener Lernsätze je Grammatikpunkt einer Lektion (geprüft in scripts/content/course-rules.ts) */
+export const GRAMMAR_OWN_SENTENCES_MIN = 2
+
+export interface GrammarGroup {
+  grammar: string
+  sentences: string[]
+}
+
+/**
+ * Lernsätze einer Lektion je Grammatikpunkt, damit nach jeder Erklärung gleich Sätze mit genau dieser Regel kommen.
+ * Ein Lernsatz gehört zum letzten Grammatikpunkt der Lektion, unter dessen Beispielen (`examples`) er steht; so wird
+ * keine Regel gebaut, bevor sie erklärt ist. Gruppen in der Reihenfolge von `lesson.grammar`, Sätze in der
+ * Reihenfolge von `lesson.sentences`. Lernsätze, die zu keinem Grammatikpunkt gehören, stehen in `rest`.
+ */
+export function sentencesByGrammar(
+  lesson: Pick<Lesson, 'grammar' | 'sentences'>,
+  examplesOf: (grammarId: string) => readonly string[] | undefined,
+): { groups: GrammarGroup[]; rest: string[] } {
+  const own = new Set(lesson.sentences)
+  const owner = new Map<string, string>()
+  for (const g of lesson.grammar) for (const id of examplesOf(g) ?? []) if (own.has(id)) owner.set(id, g)
+  return {
+    groups: lesson.grammar.map((g) => ({ grammar: g, sentences: lesson.sentences.filter((id) => owner.get(id) === g) })),
+    rest: lesson.sentences.filter((id) => !owner.has(id)),
+  }
+}
+
 /**
  * Lektionen aller Stufen in Pfad-Reihenfolge (Stufe, dann Reihenfolge in der Datei). Sichtbar ist nur der Anfang
  * bis vor die erste Lektion ohne gültigen Prüfvermerk: Spätere Lektionen bauen auf den früheren auf (Wörter,

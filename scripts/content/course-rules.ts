@@ -13,8 +13,10 @@
 //     bleiben je Lektion und je Stufe unter einer festen Grenze, Länder, Städte und Sprachen unter einer eigenen
 import {
   EXTRA_KINDS,
+  GRAMMAR_OWN_SENTENCES_MIN,
   introducedSentencesOf,
   newWordsOf,
+  sentencesByGrammar,
   type Drill,
   type ExtraKind,
   type GrammarPoint,
@@ -243,7 +245,8 @@ export function isPermutationOf(plain: string, pieces: readonly string[]): boole
 const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'alt']
 const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'patterns', 'examples', 'pitfalls', 'reviewed']
 /** Höchstlänge der Szene einer Lektion: ein bis zwei Sätze, damit die Anzeige ruhig bleibt */
-const SCENE_MAX = 200
+/** Die App zeigt die Szene dezent; ausführliche Beschreibungen stehen in docs/figuren-und-szenen.md */
+const SCENE_MAX = 100
 const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
 
@@ -573,6 +576,20 @@ export function checkCourse(input: CourseInput): CourseReport {
         const at = sentenceIntro.get(ex)
         if (!sentences.has(ex)) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ gibt es nicht`)
         else if (at === undefined || at > idx) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ ist in ${L.id} noch nicht eingeführt`)
+      }
+    }
+    // Nach jeder Grammatikerklärung baut man Sätze mit genau dieser Regel (Ablauf in src/lib/lesson/plan.ts)
+    if (L.kind === 'neu') {
+      const examplesOf = (g: string) => {
+        const ex = grammar.get(g)?.g.examples
+        return Array.isArray(ex) ? ex : undefined
+      }
+      for (const { grammar: g, sentences: own } of sentencesByGrammar(L, examplesOf).groups) {
+        if (grammar.has(g) && own.length < GRAMMAR_OWN_SENTENCES_MIN)
+          c.one(
+            where,
+            `Grammatikpunkt „${g}“ hat ${own.length} eigene Lernsätze, nötig sind ${GRAMMAR_OWN_SENTENCES_MIN}: Lernsätze dieser Lektion unter seinen examples eintragen (ein Satz zählt beim letzten Grammatikpunkt der Lektion, der ihn nennt)`,
+          )
       }
     }
     // Wiederholung: nur früher Eingeführtes
