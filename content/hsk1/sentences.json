@@ -1,0 +1,961 @@
+{
+  "level": 1,
+  "sentences": [
+    {
+      "id": "h1-l01-s01",
+      "zh": "你好！",
+      "words": [
+        "你好|ni3 hao3"
+      ],
+      "spoken": "ni2 hao3 !",
+      "de": "Hallo!",
+      "lit": "Du gut!"
+    },
+    {
+      "id": "h1-l01-s02",
+      "zh": "您好！",
+      "words": [
+        "您|nin2",
+        "好|hao3"
+      ],
+      "spoken": "nin2/hao3 !",
+      "de": "Guten Tag! (höflich)",
+      "lit": "Sie gut!"
+    },
+    {
+      "id": "h1-l01-s03",
+      "zh": "老师好！",
+      "words": [
+        "老师|lao3 shi1",
+        "好|hao3"
+      ],
+      "spoken": "lao3 shi1/hao3 !",
+      "de": "Guten Tag! (zur Lehrkraft)",
+      "lit": "Lehrer gut!"
+    },
+    {
+      "id": "h1-l01-s04",
+      "zh": "你们好！",
+      "words": [
+        "你们|ni3 men5",
+        "好|hao3"
+      ],
+      "spoken": "ni3 men5/hao3 !",
+      "de": "Hallo, ihr!",
+      "lit": "Ihr gut!"
+    },
+    {
+      "id": "h1-l01-s05",
+      "zh": "大家好！",
+      "words": [
+        "大家|da4 jia1",
+        "好|hao3"
+      ],
+      "spoken": "da4 jia1/hao3 !",
+      "de": "Hallo zusammen!",
+      "lit": "Alle gut!"
+    },
+    {
+      "id": "h1-l01-s06",
+      "zh": "再见！",
+      "words": [
+        "再见|zai4 jian4"
+      ],
+      "spoken": "zai4 jian4 !",
+      "de": "Auf Wiedersehen!",
+      "lit": "Wieder sehen!"
+    },
+    {
+      "id": "h1-l01-s07",
+      "zh": "老师，再见！",
+      "words": [
+        "老师|lao3 shi1",
+        "再见|zai4 jian4"
+      ],
+      "spoken": "lao3 shi1 , zai4 jian4 !",
+      "de": "Auf Wiedersehen! (zur Lehrkraft)"
+    },
+    {
+      "id": "h1-l01-s08",
+      "zh": "老师，您好！",
+      "words": [
+        "老师|lao3 shi1",
+        "您|nin2",
+        "好|hao3"
+      ],
+      "spoken": "lao3 shi1 , nin2/hao3 !",
+      "de": "Guten Tag! (höflich, zur Lehrkraft)"
+    },
+    {
+      "id": "h1-l01-s09",
+      "zh": "大家再见！",
+      "words": [
+        "大家|da4 jia1",
+        "再见|zai4 jian4"
+      ],
+      "spoken": "da4 jia1/zai4 jian4 !",
+      "de": "Tschüss zusammen!"
+    },
+    {
+      "id": "h1-l01-s10",
+      "zh": "好！",
+      "words": [
+        "好|hao3"
+      ],
+      "spoken": "hao3 !",
+      "de": "Gut! / Okay!"
+    },
+    {
+      "id": "h1-l02-s01",
+      "zh": "谢谢！",
+      "words": [
+        "谢谢|xie4 xie5"
+      ],
+      "spoken": "xie4 xie5 !",
+      "de": "Danke!"
+    },
+    {
+      "id": "h1-l02-s02",
+      "zh": "谢谢你！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "你|ni3"
+      ],
+      "spoken": "xie4 xie5/ni3 !",
+      "de": "Danke dir!"
+    },
+    {
+      "id": "h1-l02-s03",
+      "zh": "不客气！",
+      "words": [
+        "不客气|bu2 ke4 qi5"
+      ],
+      "spoken": "bu2 ke4 qi5 !",
+      "de": "Gern geschehen!",
+      "lit": "Nicht förmlich!"
+    },
+    {
+      "id": "h1-l02-s04",
+      "zh": "对不起！",
+      "words": [
+        "对不起|dui4 bu5 qi3"
+      ],
+      "spoken": "dui4 bu5 qi3 !",
+      "de": "Entschuldigung!"
+    },
+    {
+      "id": "h1-l02-s05",
+      "zh": "没关系！",
+      "words": [
+        "没关系|mei2 guan1 xi5"
+      ],
+      "spoken": "mei2 guan1 xi5 !",
+      "de": "Macht nichts!"
+    },
+    {
+      "id": "h1-l02-s06",
+      "zh": "我没事。",
+      "words": [
+        "我|wo3",
+        "没事|mei2 shi4"
+      ],
+      "spoken": "wo3/mei2 shi4 .",
+      "de": "Mir fehlt nichts.",
+      "lit": "Ich habe keine Sache.",
+      "note": "Antwort, wenn jemand fragt, ob alles in Ordnung ist."
+    },
+    {
+      "id": "h1-l02-s07",
+      "zh": "谢谢老师！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "xie4 xie5/lao3 shi1 !",
+      "de": "Danke! (zur Lehrkraft)"
+    },
+    {
+      "id": "h1-l02-s08",
+      "zh": "谢谢您！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "您|nin2"
+      ],
+      "spoken": "xie4 xie5/nin2 !",
+      "de": "Ich danke Ihnen!"
+    },
+    {
+      "id": "h1-l02-s09",
+      "zh": "谢谢大家！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "大家|da4 jia1"
+      ],
+      "spoken": "xie4 xie5/da4 jia1 !",
+      "de": "Danke euch allen!"
+    },
+    {
+      "id": "h1-l02-s10",
+      "zh": "没事，没事！",
+      "words": [
+        "没事|mei2 shi4",
+        "没事|mei2 shi4"
+      ],
+      "spoken": "mei2 shi4 , mei2 shi4 !",
+      "de": "Schon gut, schon gut!"
+    },
+    {
+      "id": "h1-l02-s11",
+      "zh": "老师，对不起！",
+      "words": [
+        "老师|lao3 shi1",
+        "对不起|dui4 bu5 qi3"
+      ],
+      "spoken": "lao3 shi1 , dui4 bu5 qi3 !",
+      "de": "Entschuldigung! (zur Lehrkraft)"
+    },
+    {
+      "id": "h1-l02-s12",
+      "zh": "不客气，再见！",
+      "words": [
+        "不客气|bu2 ke4 qi5",
+        "再见|zai4 jian4"
+      ],
+      "spoken": "bu2 ke4 qi5 , zai4 jian4 !",
+      "de": "Gern geschehen, auf Wiedersehen!"
+    },
+    {
+      "id": "h1-l03-s01",
+      "zh": "我是学生。",
+      "words": [
+        "我|wo3",
+        "是|shi4",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "wo3/shi4/xue2 sheng1 .",
+      "de": "Ich bin Studentin.",
+      "note": "学生 heißt Schüler(in) oder Student(in); es gibt keine weibliche Form."
+    },
+    {
+      "id": "h1-l03-s02",
+      "zh": "你是学生吗？",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "学生|xue2 sheng1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shi4/xue2 sheng1/ma5 ?",
+      "de": "Bist du Student?"
+    },
+    {
+      "id": "h1-l03-s03",
+      "zh": "他是中国人。",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "人|ren2"
+      ],
+      "spoken": "ta1/shi4/zhong1 guo2/ren2 .",
+      "de": "Er ist Chinese."
+    },
+    {
+      "id": "h1-l03-s04",
+      "zh": "她是老师吗？",
+      "words": [
+        "她|ta1",
+        "是|shi4",
+        "老师|lao3 shi1",
+        "吗|ma5"
+      ],
+      "spoken": "ta1/shi4/lao3 shi1/ma5 ?",
+      "de": "Ist sie Lehrerin?"
+    },
+    {
+      "id": "h1-l03-s05",
+      "zh": "我是德国人。",
+      "words": [
+        "我|wo3",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2"
+      ],
+      "spoken": "wo3/shi4/de2 guo2/ren2 .",
+      "de": "Ich bin Deutscher."
+    },
+    {
+      "id": "h1-l03-s06",
+      "zh": "你是中国人吗？",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "人|ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shi4/zhong1 guo2/ren2/ma5 ?",
+      "de": "Bist du Chinesin?"
+    },
+    {
+      "id": "h1-l03-s07",
+      "zh": "她是中国人。",
+      "words": [
+        "她|ta1",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "人|ren2"
+      ],
+      "spoken": "ta1/shi4/zhong1 guo2/ren2 .",
+      "de": "Sie ist Chinesin."
+    },
+    {
+      "id": "h1-l03-s08",
+      "zh": "他是学生吗？",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "学生|xue2 sheng1",
+        "吗|ma5"
+      ],
+      "spoken": "ta1/shi4/xue2 sheng1/ma5 ?",
+      "de": "Ist er Student?"
+    },
+    {
+      "id": "h1-l03-s09",
+      "zh": "老师是中国人吗？",
+      "words": [
+        "老师|lao3 shi1",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "人|ren2",
+        "吗|ma5"
+      ],
+      "spoken": "lao3 shi1/shi4/zhong1 guo2/ren2/ma5 ?",
+      "de": "Ist der Lehrer Chinese?"
+    },
+    {
+      "id": "h1-l03-s10",
+      "zh": "您是老师吗？",
+      "words": [
+        "您|nin2",
+        "是|shi4",
+        "老师|lao3 shi1",
+        "吗|ma5"
+      ],
+      "spoken": "nin2/shi4/lao3 shi1/ma5 ?",
+      "de": "Sind Sie Lehrerin?"
+    },
+    {
+      "id": "h1-l03-s11",
+      "zh": "她是德国人。",
+      "words": [
+        "她|ta1",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2"
+      ],
+      "spoken": "ta1/shi4/de2 guo2/ren2 .",
+      "de": "Sie ist Deutsche."
+    },
+    {
+      "id": "h1-l03-s12",
+      "zh": "他是德国人吗？",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ta1/shi4/de2 guo2/ren2/ma5 ?",
+      "de": "Ist er Deutscher?"
+    },
+    {
+      "id": "h1-l03-s13",
+      "zh": "你好，我是老师。",
+      "words": [
+        "你好|ni3 hao3",
+        "我|wo3",
+        "是|shi4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "ni2 hao3 , wo3/shi4/lao3 shi1 .",
+      "de": "Hallo, ich bin der Lehrer."
+    },
+    {
+      "id": "h1-l04-s01",
+      "zh": "我不是老师。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "是|shi4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "wo3/bu2/shi4/lao3 shi1 .",
+      "de": "Ich bin kein Lehrer."
+    },
+    {
+      "id": "h1-l04-s02",
+      "zh": "我们是学生。",
+      "words": [
+        "我们|wo3 men5",
+        "是|shi4",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "wo3 men5/shi4/xue2 sheng1 .",
+      "de": "Wir sind Studenten."
+    },
+    {
+      "id": "h1-l04-s03",
+      "zh": "他也是学生。",
+      "words": [
+        "他|ta1",
+        "也|ye3",
+        "是|shi4",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "ta1/ye3/shi4/xue2 sheng1 .",
+      "de": "Er ist auch Student."
+    },
+    {
+      "id": "h1-l04-s04",
+      "zh": "我们都是学生。",
+      "words": [
+        "我们|wo3 men5",
+        "都|dou1",
+        "是|shi4",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "wo3 men5/dou1/shi4/xue2 sheng1 .",
+      "de": "Wir sind alle Studenten."
+    },
+    {
+      "id": "h1-l04-s05",
+      "zh": "他们不是中国人。",
+      "words": [
+        "他们|ta1 men5",
+        "不|bu4",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "人|ren2"
+      ],
+      "spoken": "ta1 men5/bu2/shi4/zhong1 guo2/ren2 .",
+      "de": "Sie sind keine Chinesen."
+    },
+    {
+      "id": "h1-l04-s06",
+      "zh": "她们也都是德国人。",
+      "words": [
+        "她们|ta1 men5",
+        "也|ye3",
+        "都|dou1",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2"
+      ],
+      "spoken": "ta1 men5/ye3/dou1/shi4/de2 guo2/ren2 .",
+      "de": "Sie sind auch alle Deutsche.",
+      "note": "她们: eine Gruppe nur aus Frauen."
+    },
+    {
+      "id": "h1-l04-s07",
+      "zh": "你们都是老师吗？",
+      "words": [
+        "你们|ni3 men5",
+        "都|dou1",
+        "是|shi4",
+        "老师|lao3 shi1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/dou1/shi4/lao3 shi1/ma5 ?",
+      "de": "Seid ihr alle Lehrer?"
+    },
+    {
+      "id": "h1-l04-s08",
+      "zh": "我不是中国人，我是德国人。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "人|ren2",
+        "我|wo3",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2"
+      ],
+      "spoken": "wo3/bu2/shi4/zhong1 guo2/ren2 , wo3/shi4/de2 guo2/ren2 .",
+      "de": "Ich bin kein Chinese, ich bin Deutscher."
+    },
+    {
+      "id": "h1-l04-s09",
+      "zh": "他们都不是老师。",
+      "words": [
+        "他们|ta1 men5",
+        "都|dou1",
+        "不|bu4",
+        "是|shi4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "ta1 men5/dou1/bu2/shi4/lao3 shi1 .",
+      "de": "Keiner von ihnen ist Lehrer.",
+      "lit": "Sie alle nicht sind Lehrer."
+    },
+    {
+      "id": "h1-l04-s10",
+      "zh": "他们不都是老师。",
+      "words": [
+        "他们|ta1 men5",
+        "不|bu4",
+        "都|dou1",
+        "是|shi4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "ta1 men5/bu4/dou1/shi4/lao3 shi1 .",
+      "de": "Nicht alle von ihnen sind Lehrer.",
+      "lit": "Sie nicht alle sind Lehrer."
+    },
+    {
+      "id": "h1-l04-s11",
+      "zh": "她不是学生，她是老师。",
+      "words": [
+        "她|ta1",
+        "不|bu4",
+        "是|shi4",
+        "学生|xue2 sheng1",
+        "她|ta1",
+        "是|shi4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "ta1/bu2/shi4/xue2 sheng1 , ta1/shi4/lao3 shi1 .",
+      "de": "Sie ist keine Studentin, sie ist Lehrerin."
+    },
+    {
+      "id": "h1-l04-s12",
+      "zh": "我也不是老师。",
+      "words": [
+        "我|wo3",
+        "也|ye3",
+        "不|bu4",
+        "是|shi4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "wo2/ye3/bu2/shi4/lao3 shi1 .",
+      "de": "Ich bin auch kein Lehrer."
+    },
+    {
+      "id": "h1-l04-s13",
+      "zh": "你们好，我们是德国学生。",
+      "words": [
+        "你们|ni3 men5",
+        "好|hao3",
+        "我们|wo3 men5",
+        "是|shi4",
+        "德国|de2 guo2",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "ni3 men5/hao3 , wo3 men5/shi4/de2 guo2/xue2 sheng1 .",
+      "de": "Hallo, wir sind deutsche Studenten."
+    },
+    {
+      "id": "h1-l04-s14",
+      "zh": "他们是中国学生吗？",
+      "words": [
+        "他们|ta1 men5",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "学生|xue2 sheng1",
+        "吗|ma5"
+      ],
+      "spoken": "ta1 men5/shi4/zhong1 guo2/xue2 sheng1/ma5 ?",
+      "de": "Sind sie chinesische Studenten?"
+    },
+    {
+      "id": "h1-l05-s01",
+      "zh": "你叫什么名字？",
+      "words": [
+        "你|ni3",
+        "叫|jiao4",
+        "什么|shen2 me5",
+        "名字|ming2 zi5"
+      ],
+      "spoken": "ni3/jiao4/shen2 me5/ming2 zi5 ?",
+      "de": "Wie heißt du?",
+      "lit": "Du heißen was Name?"
+    },
+    {
+      "id": "h1-l05-s02",
+      "zh": "我叫安娜。",
+      "words": [
+        "我|wo3",
+        "叫|jiao4",
+        "安娜|an1 na4"
+      ],
+      "spoken": "wo3/jiao4/an1 na4 .",
+      "de": "Ich heiße Anna."
+    },
+    {
+      "id": "h1-l05-s03",
+      "zh": "你呢？",
+      "words": [
+        "你|ni3",
+        "呢|ne5"
+      ],
+      "spoken": "ni3/ne5 ?",
+      "de": "Und du?"
+    },
+    {
+      "id": "h1-l05-s04",
+      "zh": "他叫什么名字？",
+      "words": [
+        "他|ta1",
+        "叫|jiao4",
+        "什么|shen2 me5",
+        "名字|ming2 zi5"
+      ],
+      "spoken": "ta1/jiao4/shen2 me5/ming2 zi5 ?",
+      "de": "Wie heißt er?"
+    },
+    {
+      "id": "h1-l05-s05",
+      "zh": "我姓王。",
+      "words": [
+        "我|wo3",
+        "姓|xing4",
+        "王|wang2"
+      ],
+      "spoken": "wo3/xing4/wang2 .",
+      "de": "Mein Familienname ist Wang.",
+      "lit": "Ich heiße-mit-Familiennamen Wang."
+    },
+    {
+      "id": "h1-l05-s06",
+      "zh": "她是谁？",
+      "words": [
+        "她|ta1",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "ta1/shi4/shei2 ?",
+      "de": "Wer ist sie?"
+    },
+    {
+      "id": "h1-l05-s07",
+      "zh": "你是哪国人？",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "哪|na3",
+        "国|guo2",
+        "人|ren2"
+      ],
+      "spoken": "ni3/shi4/na3/guo2/ren2 ?",
+      "de": "Woher kommst du?",
+      "lit": "Du bist welches Land Mensch?"
+    },
+    {
+      "id": "h1-l05-s08",
+      "zh": "我的名字叫马克。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "名字|ming2 zi5",
+        "叫|jiao4",
+        "马克|ma3 ke4"
+      ],
+      "spoken": "wo3/de5/ming2 zi5/jiao4/ma3 ke4 .",
+      "de": "Mein Name ist Mark."
+    },
+    {
+      "id": "h1-l05-s09",
+      "zh": "我叫马克，你呢？",
+      "words": [
+        "我|wo3",
+        "叫|jiao4",
+        "马克|ma3 ke4",
+        "你|ni3",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/jiao4/ma3 ke4 , ni3/ne5 ?",
+      "de": "Ich heiße Mark, und du?"
+    },
+    {
+      "id": "h1-l05-s10",
+      "zh": "他是王老师。",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "王|wang2",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "ta1/shi4/wang2/lao3 shi1 .",
+      "de": "Er ist Herr Wang, der Lehrer.",
+      "lit": "Er ist Wang Lehrer.",
+      "note": "王老师: Lehrkraft mit dem Familiennamen Wang. Im Deutschen sagt man eher „Herr Wang“ oder „Frau Wang“."
+    },
+    {
+      "id": "h1-l05-s11",
+      "zh": "你的老师是谁？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "老师|lao3 shi1",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "ni3/de5/lao3 shi1/shi4/shei2 ?",
+      "de": "Wer ist dein Lehrer?"
+    },
+    {
+      "id": "h1-l05-s12",
+      "zh": "她是哪国人？",
+      "words": [
+        "她|ta1",
+        "是|shi4",
+        "哪|na3",
+        "国|guo2",
+        "人|ren2"
+      ],
+      "spoken": "ta1/shi4/na3/guo2/ren2 ?",
+      "de": "Woher kommt sie?"
+    },
+    {
+      "id": "h1-l05-s13",
+      "zh": "安娜是德国人。",
+      "words": [
+        "安娜|an1 na4",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2"
+      ],
+      "spoken": "an1 na4/shi4/de2 guo2/ren2 .",
+      "de": "Anna ist Deutsche."
+    },
+    {
+      "id": "h1-l05-s14",
+      "zh": "我们的老师是中国人。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "老师|lao3 shi1",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "人|ren2"
+      ],
+      "spoken": "wo3 men5/de5/lao3 shi1/shi4/zhong1 guo2/ren2 .",
+      "de": "Unsere Lehrerin ist Chinesin."
+    },
+    {
+      "id": "h1-l05-s15",
+      "zh": "我是德国人，你呢？",
+      "words": [
+        "我|wo3",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2",
+        "你|ni3",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/shi4/de2 guo2/ren2 , ni3/ne5 ?",
+      "de": "Ich bin Deutsche, und du?"
+    },
+    {
+      "id": "h1-l06-s01",
+      "zh": "认识你很高兴。",
+      "words": [
+        "认识|ren4 shi5",
+        "你|ni3",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ren4 shi5/ni2/hen3/gao1 xing4 .",
+      "de": "Freut mich, dich kennenzulernen.",
+      "lit": "Dich kennen, sehr froh."
+    },
+    {
+      "id": "h1-l06-s02",
+      "zh": "我也很高兴。",
+      "words": [
+        "我|wo3",
+        "也|ye3",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "wo2/ye2/hen3/gao1 xing4 .",
+      "de": "Ich freue mich auch.",
+      "lit": "Ich auch sehr froh."
+    },
+    {
+      "id": "h1-l06-s03",
+      "zh": "他是我的朋友。",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "ta1/shi4/wo3/de5/peng2 you5 .",
+      "de": "Er ist ein Freund von mir.",
+      "note": "Mit 朋友 ist ein Freund oder eine Freundin gemeint, kein fester Partner."
+    },
+    {
+      "id": "h1-l06-s04",
+      "zh": "她是我同学。",
+      "words": [
+        "她|ta1",
+        "是|shi4",
+        "我|wo3",
+        "同学|tong2 xue2"
+      ],
+      "spoken": "ta1/shi4/wo3/tong2 xue2 .",
+      "de": "Sie ist eine Mitstudentin von mir.",
+      "note": "Bei engen Beziehungen fällt 的 oft weg: 我同学."
+    },
+    {
+      "id": "h1-l06-s05",
+      "zh": "王先生，您好！",
+      "words": [
+        "王|wang2",
+        "先生|xian1 sheng5",
+        "您|nin2",
+        "好|hao3"
+      ],
+      "spoken": "wang2/xian1 sheng5 , nin2/hao3 !",
+      "de": "Guten Tag, Herr Wang!"
+    },
+    {
+      "id": "h1-l06-s06",
+      "zh": "您贵姓？",
+      "words": [
+        "您|nin2",
+        "贵|gui4",
+        "姓|xing4"
+      ],
+      "spoken": "nin2/gui4/xing4 ?",
+      "de": "Wie ist Ihr Familienname?",
+      "lit": "Ihr werter Familienname?"
+    },
+    {
+      "id": "h1-l06-s07",
+      "zh": "我很好。",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "wo2/hen2/hao3 .",
+      "de": "Mir geht es gut."
+    },
+    {
+      "id": "h1-l06-s08",
+      "zh": "你好吗？",
+      "words": [
+        "你好|ni3 hao3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2 hao3/ma5 ?",
+      "de": "Wie geht es dir?",
+      "note": "Lehrbuchklassiker; im Alltag fragt man so eher Bekannte, die man länger nicht gesehen hat."
+    },
+    {
+      "id": "h1-l06-s09",
+      "zh": "李女士，您好！",
+      "words": [
+        "李|li3",
+        "女士|nv3 shi4",
+        "您|nin2",
+        "好|hao3"
+      ],
+      "spoken": "li2/nv3 shi4 , nin2/hao3 !",
+      "de": "Guten Tag, Frau Li!"
+    },
+    {
+      "id": "h1-l06-s10",
+      "zh": "认识您很高兴。",
+      "words": [
+        "认识|ren4 shi5",
+        "您|nin2",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ren4 shi5/nin2/hen3/gao1 xing4 .",
+      "de": "Freut mich, Sie kennenzulernen."
+    },
+    {
+      "id": "h1-l06-s11",
+      "zh": "我们是好朋友。",
+      "words": [
+        "我们|wo3 men5",
+        "是|shi4",
+        "好|hao3",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "wo3 men5/shi4/hao3/peng2 you5 .",
+      "de": "Wir sind gute Freunde."
+    },
+    {
+      "id": "h1-l06-s12",
+      "zh": "你认识他吗？",
+      "words": [
+        "你|ni3",
+        "认识|ren4 shi5",
+        "他|ta1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/ren4 shi5/ta1/ma5 ?",
+      "de": "Kennst du ihn?"
+    },
+    {
+      "id": "h1-l06-s13",
+      "zh": "我不认识她。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "认识|ren4 shi5",
+        "她|ta1"
+      ],
+      "spoken": "wo3/bu2/ren4 shi5/ta1 .",
+      "de": "Ich kenne sie nicht."
+    },
+    {
+      "id": "h1-l06-s14",
+      "zh": "他们都是我的同学。",
+      "words": [
+        "他们|ta1 men5",
+        "都|dou1",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "同学|tong2 xue2"
+      ],
+      "spoken": "ta1 men5/dou1/shi4/wo3/de5/tong2 xue2 .",
+      "de": "Sie sind alle Mitstudenten von mir."
+    },
+    {
+      "id": "h1-l06-s15",
+      "zh": "老师很高兴。",
+      "words": [
+        "老师|lao3 shi1",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "lao3 shi1/hen3/gao1 xing4 .",
+      "de": "Die Lehrerin freut sich."
+    },
+    {
+      "id": "h1-l06-s16",
+      "zh": "我很好，你呢？",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "好|hao3",
+        "你|ni3",
+        "呢|ne5"
+      ],
+      "spoken": "wo2/hen2/hao3 , ni3/ne5 ?",
+      "de": "Mir geht es gut, und dir?"
+    }
+  ]
+}

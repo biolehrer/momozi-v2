@@ -52,13 +52,35 @@ export interface Settings {
   autoplay: boolean
   /** Pinyin nach Ton einfärben */
   toneColors: boolean
+  /** Pinyin über den Zeichen in Übungen (neue Wörter und Sätze zeigen es immer) */
+  showPinyin: boolean
+  /** Testmodus: alle Lektionen des Lernpfads freischalten */
+  unlockAll: boolean
 }
 
-/** Abgeschlossene Lektion im Lernpfad (Datenmodell der Lektionen folgt) */
+/** Lektion im Lernpfad, die mindestens einmal abgeschlossen wurde */
 export interface LessonProgress {
   lessonId: string
   /** HSK-Stufe der Lektion – XP zählen je Stufe */
   level: number
+  /** XP aus allen Durchgängen */
   xp: number
+  /** erster Abschluss */
   doneAt: number
+  /** letzter Abschluss */
+  lastAt: number
+  /** wie oft abgeschlossen */
+  count: number
+}
+
+/** Eintrag im Lernprotokoll: jede abgeschlossene Lektion oder Wiederholung */
+export interface Activity {
+  id?: number
+  at: number
+  kind: 'lektion' | 'wiederholung'
+  lessonId?: string
+  xp: number
+  /** Abfragen beim ersten Versuch richtig / insgesamt */
+  correct: number
+  total: number
 }

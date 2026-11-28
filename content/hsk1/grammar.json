@@ -1,0 +1,489 @@
+{
+  "level": 1,
+  "grammar": [
+    {
+      "id": "h1-g01",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Aussprache",
+      "title": "Die vier Töne und der neutrale Ton",
+      "summary": "Jede Silbe hat einen Ton, und der Ton unterscheidet Wörter genauso wie die Laute.",
+      "explain": [
+        "Im Chinesischen trägt jede Silbe einen festen Tonhöhenverlauf, den Ton. Er gehört zum Wort wie seine Laute: mā, má, mǎ und mà sind vier verschiedene Silben mit verschiedenen Bedeutungen. Im Pinyin steht der Ton als Zeichen über dem Vokal.",
+        "1. Ton (ā): hoch und gleichbleibend, wie ein gesungener hoher Ton. 2. Ton (á): steigend, wie bei einer erstaunten Rückfrage „Was?“. 3. Ton (ǎ): tief. Allein oder am Satzende sinkt er und steigt am Schluss wieder etwas an, mitten im Satz bleibt er meist einfach tief. 4. Ton (à): von oben kurz und kräftig fallend, wie ein bestimmtes „Nein!“.",
+        "Dazu kommt der neutrale Ton: kurz und leicht, ohne Tonzeichen. Er steht vor allem auf Endungen und auf der zweiten Silbe mancher Wörter, zum Beispiel bei 们 in 你们 nǐmen.",
+        "Treffen zwei 3. Töne aufeinander, wird der erste wie ein 2. Ton gesprochen: 你好 schreibt man nǐ hǎo und spricht ní hǎo. Das Pinyin in Wörterbüchern und in dieser App zeigt die Grundform nǐ hǎo; die Aufnahmen sprechen die Änderung mit."
+      ],
+      "patterns": [
+        {
+          "form": "ā · á · ǎ · à · a",
+          "de": "1. Ton hoch, 2. steigend, 3. tief, 4. fallend, neutral leicht"
+        },
+        {
+          "form": "3. Ton + 3. Ton → 2. Ton + 3. Ton",
+          "de": "你好 nǐ hǎo wird ní hǎo gesprochen"
+        }
+      ],
+      "examples": [
+        "h1-l01-s01"
+      ],
+      "pitfalls": [
+        "Den 3. Ton mitten im Satz nicht voll tief-hoch ausführen: Dort bleibt er meist nur tief.",
+        "Die Satzmelodie darf die Töne nicht überdecken. Auch in Fragen und Ausrufen behält jede Silbe ihren Ton."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g02",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 31, 45",
+      "title": "Begrüßen und verabschieden",
+      "summary": "Man grüßt mit „Person + 好“: 你好, 您好, 老师好, 大家好.",
+      "explain": [
+        "你好 heißt wörtlich „du gut“. Nach diesem Muster grüßt man jede Person oder Gruppe: Wer begrüßt wird, steht vorn, dann folgt 好.",
+        "您 ist die höfliche Form von 你, ungefähr wie „Sie“. Man nimmt es für Ältere, Vorgesetzte, Kundschaft und Lehrkräfte. Für mehrere Personen sagt man auch höflich meist 你们.",
+        "Lehrkräfte redet man mit 老师 an. Der übliche Gruß im Unterricht ist 老师好！ oder 老师，您好！",
+        "Zum Abschied sagt man 再见, wörtlich „wieder sehen“. Wer verabschiedet wird, kann davor stehen: 老师，再见！"
+      ],
+      "patterns": [
+        {
+          "form": "Person + 好！",
+          "de": "Hallo …! / Guten Tag …!"
+        },
+        {
+          "form": "(Person,) 再见！",
+          "de": "Auf Wiedersehen …!"
+        }
+      ],
+      "examples": [
+        "h1-l01-s01",
+        "h1-l01-s02",
+        "h1-l01-s03",
+        "h1-l01-s05",
+        "h1-l01-s07"
+      ],
+      "pitfalls": [
+        "你好吗？ ist kein Gruß wie „Hallo“, sondern die Frage „Wie geht es dir?“ (kommt später).",
+        "Unter Freunden und in der Familie sagt man 你好 eher selten; dort ruft man sich oft einfach beim Namen."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g03",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 45",
+      "title": "Danke und Entschuldigung",
+      "summary": "Feste Paare: 谢谢 – 不客气, 对不起 – 没关系 oder 没事.",
+      "explain": [
+        "Auf 谢谢 (danke) antwortet man mit 不客气 (gern geschehen, wörtlich etwa „sei nicht so förmlich“). Wem man dankt, steht dahinter: 谢谢你, 谢谢您, 谢谢老师.",
+        "对不起 heißt „Entschuldigung“ oder „Es tut mir leid“. Man sagt es, wenn man jemandem Unannehmlichkeiten bereitet hat. Die Antwort ist 没关系 (macht nichts) oder umgangssprachlich 没事 (schon gut).",
+        "没事 heißt auch „mir fehlt nichts“: 我没事。 Mir geht es gut, mir ist nichts passiert.",
+        "Achte auf die leichten Silben: Die zweite Silbe von 谢谢 (xièxie), 客气 (kèqi) und 关系 (guānxi) und das 不 in 对不起 (duìbuqǐ) werden im neutralen Ton gesprochen. In 不客气 klingt 不 wie bú, weil ein 4. Ton folgt; die Regel dazu kommt bald."
+      ],
+      "patterns": [
+        {
+          "form": "谢谢 (+ Person)！ – 不客气！",
+          "de": "Danke (…)! – Gern geschehen!"
+        },
+        {
+          "form": "对不起！ – 没关系！/ 没事！",
+          "de": "Entschuldigung! – Macht nichts! / Schon gut!"
+        }
+      ],
+      "examples": [
+        "h1-l02-s01",
+        "h1-l02-s03",
+        "h1-l02-s04",
+        "h1-l02-s05",
+        "h1-l02-s06"
+      ],
+      "pitfalls": [
+        "Um eine fremde Person etwas zu fragen, beginnt man meist mit 请问 („Darf ich fragen …“, kommt später), nicht mit 对不起.",
+        "谢谢 nicht mit zwei vollen 4. Tönen sprechen: Die zweite Silbe ist leicht."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g04",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 52, 42",
+      "title": "Der Satz mit 是: „A ist B“",
+      "summary": "A 是 B sagt, wer oder was A ist. 是 verändert sich nie.",
+      "explain": [
+        "是 (shì) verbindet zwei Nomen oder Pronomen wie das deutsche „sein“: 我是学生。 Ich bin Student.",
+        "Das Verb hat keine Endungen und keine Zeitformen: 我是, 你是, 他是 – immer gleich.",
+        "Artikel gibt es nicht. 他是老师 heißt „Er ist Lehrer“ oder „Er ist der Lehrer“; was gemeint ist, zeigt der Zusammenhang.",
+        "Herkunft: Land + 人 („Mensch“). 中国人 ist ein Chinese oder eine Chinesin, 德国人 ein Deutscher oder eine Deutsche."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 是 + Nomen",
+          "de": "… ist …"
+        },
+        {
+          "form": "Land + 人",
+          "de": "Mensch aus diesem Land (中国人, 德国人)"
+        }
+      ],
+      "examples": [
+        "h1-l03-s01",
+        "h1-l03-s03",
+        "h1-l03-s05"
+      ],
+      "pitfalls": [
+        "是 steht nicht vor Eigenschaftswörtern: „Ich bin gut“ heißt nicht 我是好. Wie man das sagt, lernst du bald.",
+        "Wörter wie 学生, 老师 und 中国人 haben keine männliche und weibliche Form."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g05",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 47, 26",
+      "title": "Ja-Nein-Fragen mit 吗",
+      "summary": "Ein Aussagesatz wird zur Ja-Nein-Frage, indem man 吗 anhängt. Die Wortstellung bleibt.",
+      "explain": [
+        "Hänge 吗 (ma, neutraler Ton) an das Ende eines Aussagesatzes: 你是学生。 Du bist Student. → 你是学生吗？ Bist du Student?",
+        "Anders als im Deutschen wird nichts umgestellt. Das Verb bleibt, wo es ist.",
+        "Mit „Ja“ antwortet man, indem man das Verb wiederholt: 是。 Für „Nein“ kommt die Verneinung, die du in der nächsten Lektion lernst."
+      ],
+      "patterns": [
+        {
+          "form": "Aussagesatz + 吗？",
+          "de": "Ja-Nein-Frage"
+        }
+      ],
+      "examples": [
+        "h1-l03-s02",
+        "h1-l03-s04"
+      ],
+      "pitfalls": [
+        "Nicht umstellen: „Bist du Student?“ heißt 你是学生吗？, nicht 是你学生吗？",
+        "Fragen mit einem Fragewort wie „was“ oder „wer“ bekommen kein 吗 (kommt bald)."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g06",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 9",
+      "title": "Persönliche Fürwörter",
+      "summary": "我 ich, 你 du, 您 Sie, 他 er, 她 sie – ohne Fälle: 我 heißt auch „mir“ und „mich“.",
+      "explain": [
+        "Die Fürwörter: 我 ich, 你 du, 您 Sie (höflich), 他 er, 她 sie.",
+        "他 und 她 klingen gleich: tā. Nur in der Schrift sieht man, ob ein Mann oder eine Frau gemeint ist.",
+        "Es gibt keine Fälle. 我 ist „ich“, „mir“ und „mich“, 你 ist „du“, „dir“ und „dich“. Die Stellung im Satz zeigt die Rolle: 谢谢你 – danke dir."
+      ],
+      "patterns": [
+        {
+          "form": "我 · 你 · 您 · 他 · 她",
+          "de": "ich · du · Sie · er · sie"
+        }
+      ],
+      "examples": [
+        "h1-l02-s02",
+        "h1-l03-s03",
+        "h1-l03-s04"
+      ],
+      "pitfalls": [
+        "Beim Hören weißt du bei tā nur aus dem Zusammenhang, ob „er“ oder „sie“ gemeint ist."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g07",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 2, 9",
+      "title": "Mehrzahl mit 们",
+      "summary": "们 macht aus Fürwörtern die Mehrzahl: 我们 wir, 你们 ihr, 他们 sie, 她们 sie (nur Frauen).",
+      "explain": [
+        "Hängt man 们 (men, neutraler Ton) an ein Fürwort, entsteht die Mehrzahl: 我们 wir, 你们 ihr, 他们 sie, 她们 sie.",
+        "他们 steht für eine Gruppe von Männern oder für eine gemischte Gruppe, 她们 nur für eine Gruppe von Frauen. Gesprochen klingen beide gleich: tāmen.",
+        "Auch an manche Nomen für Personen kann 们 treten, vor allem in der Anrede: 老师们好！ Guten Tag, liebe Lehrkräfte! Nach einer Zahl steht es nie."
+      ],
+      "patterns": [
+        {
+          "form": "我们 · 你们 · 他们 · 她们",
+          "de": "wir · ihr · sie · sie (nur Frauen)"
+        }
+      ],
+      "examples": [
+        "h1-l04-s02",
+        "h1-l04-s05",
+        "h1-l04-s06"
+      ],
+      "pitfalls": [
+        "Kein 们 nach Zahlen: „drei Studenten“ bekommt kein 们.",
+        "Nomen haben sonst keine Mehrzahlform: 学生 ist ein Student oder mehrere Studenten."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g08",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 20",
+      "title": "Verneinung mit 不 und der Tonwechsel von 不",
+      "summary": "不 steht vor dem Verb und verneint es: 我不是老师. Vor einem 4. Ton wird 不 bú gesprochen.",
+      "explain": [
+        "不 (bù) steht direkt vor dem Wort, das es verneint: 我是老师。 → 我不是老师。 Ich bin kein Lehrer.",
+        "Mit 不是 antwortet man auch kurz mit „Nein“: 你是老师吗？ – 不是。",
+        "Tonwechsel: Vor einem Wort im 4. Ton spricht man 不 im 2. Ton: 不是 bú shì, 不客气 bú kèqi. Vor allen anderen Tönen bleibt es bù. Die App zeigt den gesprochenen Ton an.",
+        "Deutsch hat „nicht“ und „kein“; Chinesisch hat für beides vor 是 einfach 不."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 不 + Verb",
+          "de": "Subjekt + nicht/kein …"
+        },
+        {
+          "form": "不 + 4. Ton → bú",
+          "de": "不是 bú shì"
+        }
+      ],
+      "examples": [
+        "h1-l04-s01",
+        "h1-l04-s05"
+      ],
+      "pitfalls": [
+        "不 steht vor dem Verb, nicht am Satzende wie oft im Deutschen: 他不是老师 (nicht 他是老师不)."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g09",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 16, 19",
+      "title": "也 „auch“ und 都 „alle“",
+      "summary": "也 und 都 stehen immer direkt vor dem Verb, nie vor dem Subjekt.",
+      "explain": [
+        "也 (yě) heißt „auch“ und steht nach dem Subjekt, vor dem Verb: 他也是学生。 Er ist auch Student.",
+        "都 (dōu) heißt „alle“ oder „beide“. Es bezieht sich auf die Personen oder Dinge davor und steht ebenfalls vor dem Verb: 我们都是学生。 Wir sind alle Studenten.",
+        "Zusammen kommt 也 vor 都: 她们也都是德国人。 Sie sind auch alle Deutsche.",
+        "Mit 不 kommt es auf die Reihenfolge an: 都不 heißt „alle nicht“, also keiner; 不都 heißt „nicht alle“."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 也 + Verb",
+          "de": "… auch …"
+        },
+        {
+          "form": "Subjekt (Mehrzahl) + 都 + Verb",
+          "de": "… alle …"
+        },
+        {
+          "form": "都不 / 不都",
+          "de": "keiner / nicht alle"
+        }
+      ],
+      "examples": [
+        "h1-l04-s03",
+        "h1-l04-s04",
+        "h1-l04-s06"
+      ],
+      "pitfalls": [
+        "Nicht wie im Deutschen „Auch ich …“ an den Satzanfang stellen: „Auch ich bin Student“ heißt 我也是学生, nicht 也我是学生.",
+        "都 steht nach dem, was es zusammenfasst: 我们都 …, nicht 都我们 …."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g10",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 8, 48",
+      "title": "Fragen mit Fragewort: 什么, 谁, 哪",
+      "summary": "Das Fragewort steht an der Stelle, an der in der Antwort die gesuchte Information steht.",
+      "explain": [
+        "Chinesisch stellt bei Fragen nichts um. Das Fragewort steht dort, wo die Antwort stehen wird: 你叫什么名字？ – 我叫安娜。 什么 („was“) steht genau dort, wo in der Antwort der Name steht.",
+        "谁 heißt „wer“, „wen“ oder „wem“: 她是谁？ Wer ist sie?",
+        "哪 (nǎ) heißt „welche(r, s)“. 你是哪国人？ heißt wörtlich „Du bist Mensch welchen Landes?“. So fragt man nach der Herkunft.",
+        "Fragen mit Fragewort bekommen kein 吗."
+      ],
+      "patterns": [
+        {
+          "form": "… 什么 …？",
+          "de": "was …? / was für ein …?"
+        },
+        {
+          "form": "… 谁 …？",
+          "de": "wer / wen / wem …?"
+        },
+        {
+          "form": "你是哪国人？",
+          "de": "Woher kommst du? (Welche Nationalität?)"
+        }
+      ],
+      "examples": [
+        "h1-l05-s01",
+        "h1-l05-s06",
+        "h1-l05-s07"
+      ],
+      "pitfalls": [
+        "Nicht wie im Deutschen das Fragewort nach vorn holen: „Wer ist sie?“ heißt 她是谁？",
+        "哪 (nǎ, welcher) nicht mit 那 (nà, jener) verwechseln: Die Zeichen und die Töne sind verschieden."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g11",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 26",
+      "title": "呢: „Und du?“",
+      "summary": "Nach einer Aussage fragt „Nomen/Fürwort + 呢？“ nach derselben Sache: 我叫马克，你呢？",
+      "explain": [
+        "Mit 呢 (ne, neutraler Ton) gibt man eine Frage zurück, ohne sie zu wiederholen: 我叫马克，你呢？ Ich heiße Mark, und du?",
+        "Was gefragt ist, ergibt sich aus dem Satz davor: 我是德国人，你呢？ Ich bin Deutscher, und du?"
+      ],
+      "patterns": [
+        {
+          "form": "Aussage, Person + 呢？",
+          "de": "…, und du / und er …?"
+        }
+      ],
+      "examples": [
+        "h1-l05-s03"
+      ],
+      "pitfalls": [
+        "呢 braucht einen Bezug. Ohne vorherige Aussage ist 你呢？ unklar."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g12",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 24",
+      "title": "Besitz mit 的",
+      "summary": "Besitzer + 的 + Besitz: 我的名字 mein Name, 老师的书 das Buch der Lehrerin.",
+      "explain": [
+        "的 (de, neutraler Ton) verbindet den Besitzer mit dem, was ihm gehört. Der Besitzer steht immer vorn: 我的名字 mein Name, 你的老师 dein Lehrer.",
+        "So entstehen auch alle Besitzwörter: 我的 mein, 你的 dein, 他的 sein, 她的 ihr, 我们的 unser.",
+        "Bei engen Beziehungen (Familie, Freunde, Mitschüler) und vor Orten wie Land oder Schule lässt man 的 oft weg: 我同学 mein Mitschüler. Das lernst du nach und nach."
+      ],
+      "patterns": [
+        {
+          "form": "Besitzer + 的 + Nomen",
+          "de": "…s …, … von …"
+        }
+      ],
+      "examples": [
+        "h1-l05-s08"
+      ],
+      "pitfalls": [
+        "Die Reihenfolge ist umgekehrt zu „der Name von mir“: Erst der Besitzer, dann der Besitz."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g13",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Namen",
+      "title": "Nach dem Namen fragen: 叫 und 姓",
+      "summary": "叫 nennt den ganzen Namen oder den Vornamen, 姓 nur den Familiennamen. Höflich fragt man 您贵姓？",
+      "explain": [
+        "Chinesische Namen beginnen mit dem Familiennamen: In 王安娜 wäre 王 der Familienname und 安娜 der Vorname.",
+        "叫 heißt „heißen“ und steht vor dem ganzen Namen oder dem Vornamen: 我叫安娜。 Gefragt wird mit 你叫什么名字？",
+        "姓 heißt „mit Familiennamen heißen“ und steht nur vor dem Familiennamen: 我姓王。 Höflich fragt man 您贵姓？ (wörtlich: Ihr werter Familienname?). Antwort: 我姓王。 – nicht mit 贵.",
+        "Mit dem Familiennamen redet man Personen an: 王老师 Lehrer(in) Wang, 王先生 Herr Wang, 李女士 Frau Li. Die Anrede steht hinter dem Namen."
+      ],
+      "patterns": [
+        {
+          "form": "我叫 + (Vor-)Name",
+          "de": "Ich heiße …"
+        },
+        {
+          "form": "我姓 + Familienname",
+          "de": "Mein Familienname ist …"
+        },
+        {
+          "form": "Familienname + 老师 / 先生 / 女士",
+          "de": "Lehrer(in) … / Herr … / Frau …"
+        }
+      ],
+      "examples": [
+        "h1-l05-s02",
+        "h1-l05-s05",
+        "h1-l06-s05",
+        "h1-l06-s06"
+      ],
+      "pitfalls": [
+        "Nicht 我姓安娜: Nach 姓 kommt nur der Familienname.",
+        "贵 gehört nur in die höfliche Frage 您贵姓？, nie in die eigene Antwort."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g14",
+      "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 43, 37",
+      "title": "Eigenschaften mit 很: 我很好",
+      "summary": "Eigenschaftswörter werden ohne 是 zum Prädikat; im einfachen Aussagesatz steht meist 很 davor.",
+      "explain": [
+        "Eigenschaftswörter wie 好 (gut) oder 高兴 (froh) brauchen kein „sein“: Sie sind selbst das Prädikat. Im einfachen Aussagesatz steht 很 davor: 我很好。 Mir geht es gut. 老师很高兴。 Die Lehrerin freut sich.",
+        "很 heißt eigentlich „sehr“, ist hier aber oft kaum betont, eher ein Bindeglied. Wenn man 很 deutlich betont, heißt es „sehr“.",
+        "Ohne 很 klingt der Satz wie ein Vergleich oder eine Gegenüberstellung. In Fragen mit 吗 und nach 不 braucht man kein 很: 你好吗？ – 我不高兴。",
+        "Feste Wendung: 认识你很高兴。 Freut mich, dich kennenzulernen (wörtlich: Dich kennen, sehr froh)."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 很 + Eigenschaft",
+          "de": "… ist …"
+        },
+        {
+          "form": "认识你很高兴！",
+          "de": "Freut mich, dich kennenzulernen!"
+        }
+      ],
+      "examples": [
+        "h1-l06-s01",
+        "h1-l06-s02",
+        "h1-l06-s07",
+        "h1-l06-s08"
+      ],
+      "pitfalls": [
+        "Kein 是 vor dem Eigenschaftswort: 我很好, nicht 我是好 oder 我是很好.",
+        "你好吗？ ist eine Lehrbuchfrage. Im Alltag fragt man so eher Bekannte, die man länger nicht gesehen hat."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    }
+  ]
+}

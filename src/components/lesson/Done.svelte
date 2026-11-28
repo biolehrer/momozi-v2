@@ -1,0 +1,176 @@
+<script lang="ts">
+  // Abschluss einer Lektion oder Wiederholung: Siegel, XP, Trefferquote, Tagesserie, Stand der HSK-Stufe
+  import CountUp from '../CountUp.svelte'
+  import Icon from '../Icon.svelte'
+  import { streak } from '../../lib/streak.svelte'
+
+  let {
+    title,
+    xp,
+    correct,
+    answered,
+    streakStarted,
+    level,
+    onclose,
+    next,
+  }: {
+    title: string
+    xp: number
+    correct: number
+    answered: number
+    /** heute zum ersten Mal gelernt: Serie wächst */
+    streakStarted: boolean
+    level?: { level: number; xp: number; maxXp: number; done: number; lessons: number }
+    onclose: () => void
+    next?: { label: string; go: () => void }
+  } = $props()
+
+  function onkeydown(e: KeyboardEvent) {
+    if (e.key === 'Enter' && !e.repeat) {
+      e.preventDefault()
+      onclose()
+    }
+  }
+</script>
+
+<svelte:window {onkeydown} />
+
+<div class="done">
+  <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
+  <h1 class="rise" style="--d: 0.25s">{title}</h1>
+  <div class="xp rise" style="--d: 0.35s">+<CountUp to={xp} /> XP</div>
+  {#if answered}
+    <p class="muted rise" style="--d: 0.45s">Beim ersten Versuch richtig: {correct} von {answered}</p>
+  {/if}
+  <div class="streak rise" class:ignite={streakStarted} style="--d: 0.55s">
+    <span class="flame"><Icon name="flame" size={26} /></span>
+    <span><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</span>
+  </div>
+  {#if level && level.maxXp}
+    <div class="level rise" style="--d: 0.65s">
+      <div class="level-head">
+        <span>HSK {level.level}</span>
+        <span class="muted">{level.xp} von {level.maxXp} XP</span>
+      </div>
+      <div class="bar"><span style="width: {(100 * level.xp) / level.maxXp}%"></span></div>
+      <span class="muted small">{level.done} von {level.lessons} Lektionen</span>
+    </div>
+  {/if}
+</div>
+
+<div class="dock bottom">
+  <div class="dock-inner">
+    {#if next}<button class="btn" onclick={next.go}>{next.label}</button>{/if}
+    <button class="btn primary" onclick={onclose}>Weiter <kbd class="key">↵</kbd></button>
+  </div>
+</div>
+
+<style>
+  .done {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+    padding-top: 6vh;
+  }
+  .seal {
+    width: 116px;
+    height: 116px;
+    border-radius: 22px;
+    background: var(--accent);
+    color: #fff8ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow:
+      inset 0 0 0 5px rgb(255 255 255 / 0.18),
+      0 10px 30px rgb(184 67 44 / 0.3);
+    transform: rotate(-4deg);
+    animation: stamp 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
+  }
+  .seal span {
+    font-family: var(--font-zh);
+    font-size: 76px;
+    line-height: 1;
+  }
+  .xp {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .streak {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .flame {
+    color: var(--muted);
+    display: inline-flex;
+  }
+  .streak.ignite .flame {
+    color: var(--hint);
+    animation: ignite 0.6s 0.8s ease-out both;
+  }
+  .level {
+    width: min(360px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 16px;
+    border-radius: var(--radius);
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .level-head {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 650;
+  }
+  .bar {
+    height: 10px;
+    border-radius: 5px;
+    background: var(--surface-2);
+    overflow: hidden;
+  }
+  .bar span {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+    border-radius: 5px;
+    transition: width 0.8s 0.8s ease-out;
+  }
+  .rise {
+    animation: rise 0.4s var(--d, 0s) ease-out both;
+  }
+  @keyframes stamp {
+    from {
+      opacity: 0;
+      transform: scale(1.7) rotate(-14deg);
+    }
+    70% {
+      opacity: 1;
+      transform: scale(0.94) rotate(-3deg);
+    }
+  }
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+  @keyframes ignite {
+    from {
+      color: var(--muted);
+      transform: scale(0.8);
+    }
+    60% {
+      transform: scale(1.25);
+    }
+  }
+</style>

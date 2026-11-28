@@ -1,7 +1,9 @@
 // Lokale Datenbank (IndexedDB). Alles bleibt auf dem Gerät – kein Konto, kein Sync.
 // Eigener Datenbankname: Momozi und Momozi 2 kommen sich auf derselben Seite nicht in die Quere.
+// Prototyp-Phase: Der Lernstand darf bei größeren Umbauten verloren gehen (siehe README).
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
-import type { LessonProgress } from './types'
+import type { MemoryItem } from './memory'
+import type { Activity, LessonProgress } from './types'
 
 interface M2Schema extends DBSchema {
   /** abgeschlossene Lektionen */
@@ -9,24 +11,34 @@ interface M2Schema extends DBSchema {
   /** Lerntage als „JJJJ-M-T“ (Gerätezeit) – daraus wird die Tagesserie berechnet */
   days: { key: string; value: { day: string; at: number } }
   meta: { key: string; value: unknown }
+  /** Lernkartei: wie sicher Wörter und Sätze sitzen (lib/memory.ts) */
+  items: { key: string; value: MemoryItem }
+  /** Lernprotokoll */
+  activity: { key: number; value: Activity }
 }
 
 let dbPromise: Promise<IDBPDatabase<M2Schema>> | null = null
 
 export function db(): Promise<IDBPDatabase<M2Schema>> {
-  dbPromise ??= openDB<M2Schema>('momozi2', 1, {
-    upgrade(d) {
-      const lessons = d.createObjectStore('lessons', { keyPath: 'lessonId' })
-      lessons.createIndex('byLevel', 'level')
-      d.createObjectStore('days', { keyPath: 'day' })
-      d.createObjectStore('meta')
+  dbPromise ??= openDB<M2Schema>('momozi2', 2, {
+    upgrade(d, oldVersion) {
+      if (oldVersion < 1) {
+        const lessons = d.createObjectStore('lessons', { keyPath: 'lessonId' })
+        lessons.createIndex('byLevel', 'level')
+        d.createObjectStore('days', { keyPath: 'day' })
+        d.createObjectStore('meta')
+      }
+      if (oldVersion < 2) {
+        d.createObjectStore('items', { keyPath: 'id' })
+        d.createObjectStore('activity', { keyPath: 'id', autoIncrement: true })
+      }
     },
   })
   return dbPromise
 }
 
 /** Kopie ohne Svelte-Proxies, damit IndexedDB sie speichern kann */
-function plain<T>(v: T): T {
+export function plain<T>(v: T): T {
   return JSON.parse(JSON.stringify(v)) as T
 }
 

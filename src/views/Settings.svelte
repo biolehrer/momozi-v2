@@ -1,10 +1,11 @@
 <script lang="ts">
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
+  import { resetProgress } from '../lib/progress.svelte'
   import { serviceWorkerActive } from '../lib/pwa.svelte'
   import { go } from '../lib/router.svelte'
   import { app, saveSettings } from '../lib/state.svelte'
-  import type { Theme } from '../lib/types'
+  import type { Settings, Theme } from '../lib/types'
 
   const themes: { id: Theme; label: string }[] = [
     { id: 'auto', label: 'Automatisch' },
@@ -15,6 +16,24 @@
   async function setTheme(t: Theme) {
     app.settings.theme = t
     await saveSettings()
+  }
+
+  async function toggle(key: 'showPinyin' | 'unlockAll', e: Event & { currentTarget: HTMLInputElement }) {
+    ;(app.settings as Settings)[key] = e.currentTarget.checked
+    await saveSettings()
+  }
+
+  /** Lernstand löschen: erst nachfragen (zweiter Tipp), dann löschen */
+  let confirmReset = $state(false)
+  let resetDone = $state(false)
+  async function reset() {
+    if (!confirmReset) {
+      confirmReset = true
+      return
+    }
+    await resetProgress()
+    confirmReset = false
+    resetDone = true
   }
 </script>
 
@@ -36,6 +55,22 @@
         await saveSettings()
       }}
     />
+  </label>
+
+  <p class="section-title">Lernen</p>
+  <label class="card row">
+    <span class="spacer">
+      <span>Pinyin in Übungen anzeigen</span>
+      <span class="muted small block">Auch während der Lektion mit 拼 umschaltbar. Neue Wörter und Sätze zeigen es immer.</span>
+    </span>
+    <input type="checkbox" class="switch" checked={app.settings.showPinyin} onchange={(e) => toggle('showPinyin', e)} />
+  </label>
+  <label class="card row" style="margin-top: 12px">
+    <span class="spacer">
+      <span>Alle Lektionen freischalten</span>
+      <span class="muted small block">Zum Ausprobieren: Jede Lektion lässt sich direkt öffnen, auch ohne die davor.</span>
+    </span>
+    <input type="checkbox" class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
   </label>
 
   <p class="section-title">Darstellung</p>
@@ -62,6 +97,22 @@
       }}
     />
   </label>
+
+  <p class="section-title">Lernstand</p>
+  <div class="card stack">
+    <span class="muted small"
+      >Abgeschlossene Lektionen, XP, Lernkartei und Tagesserie liegen nur auf diesem Gerät. Im Prototyp kann der Lernstand bei
+      Updates verloren gehen.</span
+    >
+    {#if resetDone}
+      <span class="small">Lernstand gelöscht.</span>
+    {:else}
+      <button class="btn small" class:bad={confirmReset} onclick={reset}>
+        {confirmReset ? 'Wirklich alles löschen? Noch einmal tippen' : 'Lernstand zurücksetzen'}
+      </button>
+      {#if confirmReset}<button class="btn small ghost" onclick={() => (confirmReset = false)}>Abbrechen</button>{/if}
+    {/if}
+  </div>
 
   <p class="section-title">Über</p>
   <div class="list">

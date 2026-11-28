@@ -27,13 +27,16 @@ export default defineConfig({
         // bei Bedarf gespeichert (Namen auch in src/lib/offline.svelte.ts)
         runtimeCaching: [
           {
-            // Audio liegt nicht im Code-Repo, sondern in der eigenen Audiodatenbank (src/lib/audio.ts)
-            urlPattern: ({ url }) => url.pathname.includes('/audio/') && /\.(mp3|m4a|ogg|opus)$/.test(url.pathname),
+            // Audio liegt nicht im Code-Repo, sondern in der Audiodatenbank (src/lib/audio.svelte.ts) – vorläufig auch
+            // in Momozì. Dateinamen ändern sich mit dem Inhalt, darum einmal laden und behalten.
+            urlPattern: ({ url }) => /\.(mp3|m4a)$/.test(url.pathname),
             handler: 'CacheFirst',
             options: { cacheName: 'm2-audio', expiration: { maxEntries: 40000 }, cacheableResponse: { statuses: [0, 200] } },
           },
           {
-            urlPattern: ({ url }) => url.pathname.includes('/audio/') && url.pathname.endsWith('/index.json'),
+            // Indizes der Audiodatenbank (index.json) und der vorläufigen Aussprache (Momozì: data/audio.json)
+            urlPattern: ({ url }) =>
+              (url.pathname.includes('audio') && url.pathname.endsWith('/index.json')) || url.pathname.endsWith('/data/audio.json'),
             handler: 'StaleWhileRevalidate',
             options: { cacheName: 'm2-audio-index' },
           },

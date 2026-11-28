@@ -1,0 +1,464 @@
+{
+  "level": 1,
+  "units": [
+    {
+      "id": "h1-u01",
+      "title": "Begrüßen und vorstellen",
+      "lessons": [
+        {
+          "id": "h1-l01",
+          "title": "Hallo!",
+          "goal": "Du kannst Menschen begrüßen und dich verabschieden.",
+          "kind": "neu",
+          "words": [
+            "你好|ni3 hao3",
+            "你|ni3",
+            "好|hao3",
+            "您|nin2",
+            "你们|ni3 men5",
+            "老师|lao3 shi1",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "grammar": [
+            "h1-g01",
+            "h1-g02"
+          ],
+          "sentences": [
+            "h1-l01-s01",
+            "h1-l01-s02",
+            "h1-l01-s03",
+            "h1-l01-s04",
+            "h1-l01-s05",
+            "h1-l01-s06",
+            "h1-l01-s07"
+          ],
+          "practice": [
+            "h1-l01-s08",
+            "h1-l01-s09",
+            "h1-l01-s10"
+          ],
+          "review": [],
+          "write": [
+            "你好|ni3 hao3",
+            "你们|ni3 men5"
+          ],
+          "drills": [
+            {
+              "s": "h1-l01-s03",
+              "gap": 1,
+              "wrong": [
+                "你|ni3",
+                "您|nin2"
+              ]
+            },
+            {
+              "s": "h1-l01-s07",
+              "gap": 1,
+              "wrong": [
+                "大家|da4 jia1",
+                "您|nin2"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-l02",
+          "title": "Danke! Entschuldigung!",
+          "goal": "Du kannst dich bedanken, dich entschuldigen und darauf antworten.",
+          "kind": "neu",
+          "words": [
+            "谢谢|xie4 xie5",
+            "不客气|bu2 ke4 qi5",
+            "对不起|dui4 bu5 qi3",
+            "没关系|mei2 guan1 xi5",
+            "没事|mei2 shi4",
+            "我|wo3"
+          ],
+          "grammar": [
+            "h1-g03"
+          ],
+          "sentences": [
+            "h1-l02-s01",
+            "h1-l02-s02",
+            "h1-l02-s03",
+            "h1-l02-s04",
+            "h1-l02-s05",
+            "h1-l02-s06",
+            "h1-l02-s07"
+          ],
+          "practice": [
+            "h1-l02-s08",
+            "h1-l02-s09",
+            "h1-l02-s10",
+            "h1-l02-s11",
+            "h1-l02-s12"
+          ],
+          "review": [
+            "h1-l01-s01",
+            "h1-l01-s03",
+            "h1-l01-s06"
+          ],
+          "write": [
+            "大家|da4 jia1",
+            "我|wo3"
+          ],
+          "drills": [
+            {
+              "s": "h1-l02-s02",
+              "gap": 0,
+              "wrong": [
+                "再见|zai4 jian4",
+                "没关系|mei2 guan1 xi5"
+              ]
+            },
+            {
+              "s": "h1-l02-s06",
+              "gap": 1,
+              "wrong": [
+                "再见|zai4 jian4",
+                "你好|ni3 hao3"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-l03",
+          "title": "Ich bin Studentin",
+          "goal": "Du kannst sagen, wer du bist und woher du kommst, und Ja-Nein-Fragen stellen.",
+          "kind": "neu",
+          "words": [
+            "是|shi4",
+            "学生|xue2 sheng1",
+            "他|ta1",
+            "她|ta1",
+            "吗|ma5",
+            "中国|zhong1 guo2",
+            "人|ren2"
+          ],
+          "extra": [
+            "德国|de2 guo2"
+          ],
+          "grammar": [
+            "h1-g04",
+            "h1-g05",
+            "h1-g06"
+          ],
+          "sentences": [
+            "h1-l03-s01",
+            "h1-l03-s02",
+            "h1-l03-s03",
+            "h1-l03-s04",
+            "h1-l03-s05",
+            "h1-l03-s06"
+          ],
+          "practice": [
+            "h1-l03-s07",
+            "h1-l03-s08",
+            "h1-l03-s09",
+            "h1-l03-s10",
+            "h1-l03-s11",
+            "h1-l03-s12",
+            "h1-l03-s13"
+          ],
+          "review": [
+            "h1-l02-s01",
+            "h1-l02-s04",
+            "h1-l01-s02"
+          ],
+          "write": [
+            "是|shi4",
+            "学生|xue2 sheng1",
+            "他|ta1"
+          ],
+          "drills": [
+            {
+              "s": "h1-l03-s02",
+              "gap": 3,
+              "wrong": [
+                "是|shi4",
+                "你|ni3"
+              ]
+            },
+            {
+              "s": "h1-l03-s01",
+              "gap": 1,
+              "wrong": [
+                "吗|ma5",
+                "好|hao3"
+              ]
+            },
+            {
+              "s": "h1-l03-s05",
+              "gap": 3,
+              "wrong": [
+                "吗|ma5",
+                "好|hao3"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-l04",
+          "title": "Nicht, auch und alle",
+          "goal": "Du kannst verneinen und mit „auch“ und „alle“ über mehrere Personen sprechen.",
+          "kind": "neu",
+          "words": [
+            "不|bu4",
+            "我们|wo3 men5",
+            "他们|ta1 men5",
+            "她们|ta1 men5",
+            "们|men5",
+            "也|ye3",
+            "都|dou1"
+          ],
+          "grammar": [
+            "h1-g07",
+            "h1-g08",
+            "h1-g09"
+          ],
+          "sentences": [
+            "h1-l04-s01",
+            "h1-l04-s02",
+            "h1-l04-s03",
+            "h1-l04-s04",
+            "h1-l04-s05",
+            "h1-l04-s06",
+            "h1-l04-s07"
+          ],
+          "practice": [
+            "h1-l04-s08",
+            "h1-l04-s09",
+            "h1-l04-s10",
+            "h1-l04-s11",
+            "h1-l04-s12",
+            "h1-l04-s13",
+            "h1-l04-s14"
+          ],
+          "review": [
+            "h1-l03-s02",
+            "h1-l03-s05",
+            "h1-l02-s06"
+          ],
+          "write": [
+            "她|ta1",
+            "吗|ma5",
+            "中国|zhong1 guo2"
+          ],
+          "drills": [
+            {
+              "s": "h1-l04-s03",
+              "gap": 1,
+              "wrong": [
+                "吗|ma5",
+                "好|hao3"
+              ]
+            },
+            {
+              "s": "h1-l04-s09",
+              "gap": 1,
+              "wrong": [
+                "吗|ma5",
+                "你|ni3"
+              ]
+            },
+            {
+              "s": "h1-l04-s01",
+              "gap": 1,
+              "wrong": [
+                "吗|ma5",
+                "好|hao3"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-l05",
+          "title": "Wie heißt du?",
+          "goal": "Du kannst nach Namen und Herkunft fragen und eine Frage mit „und du?“ zurückgeben.",
+          "kind": "neu",
+          "words": [
+            "叫|jiao4",
+            "什么|shen2 me5",
+            "名字|ming2 zi5",
+            "的|de5",
+            "呢|ne5",
+            "谁|shei2",
+            "哪|na3",
+            "国|guo2"
+          ],
+          "extra": [
+            "姓|xing4",
+            "安娜|an1 na4",
+            "马克|ma3 ke4",
+            "王|wang2"
+          ],
+          "grammar": [
+            "h1-g10",
+            "h1-g11",
+            "h1-g12"
+          ],
+          "sentences": [
+            "h1-l05-s01",
+            "h1-l05-s02",
+            "h1-l05-s03",
+            "h1-l05-s04",
+            "h1-l05-s05",
+            "h1-l05-s06",
+            "h1-l05-s07",
+            "h1-l05-s08"
+          ],
+          "practice": [
+            "h1-l05-s09",
+            "h1-l05-s10",
+            "h1-l05-s11",
+            "h1-l05-s12",
+            "h1-l05-s13",
+            "h1-l05-s14",
+            "h1-l05-s15"
+          ],
+          "review": [
+            "h1-l04-s04",
+            "h1-l03-s06",
+            "h1-l04-s05"
+          ],
+          "write": [
+            "人|ren2",
+            "不|bu4",
+            "也|ye3",
+            "叫|jiao4"
+          ],
+          "drills": [
+            {
+              "s": "h1-l05-s01",
+              "gap": 2,
+              "wrong": [
+                "吗|ma5",
+                "呢|ne5"
+              ]
+            },
+            {
+              "s": "h1-l05-s07",
+              "gap": 2,
+              "wrong": [
+                "吗|ma5",
+                "呢|ne5"
+              ]
+            },
+            {
+              "s": "h1-l05-s08",
+              "gap": 1,
+              "wrong": [
+                "吗|ma5",
+                "是|shi4"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-l06",
+          "title": "Freut mich!",
+          "goal": "Du kannst sagen, dass du dich freust, jemanden kennenzulernen, und Menschen höflich anreden.",
+          "kind": "neu",
+          "words": [
+            "认识|ren4 shi5",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "朋友|peng2 you5",
+            "同学|tong2 xue2",
+            "先生|xian1 sheng5",
+            "女士|nv3 shi4",
+            "贵|gui4"
+          ],
+          "extra": [
+            "李|li3"
+          ],
+          "grammar": [
+            "h1-g13",
+            "h1-g14"
+          ],
+          "sentences": [
+            "h1-l06-s01",
+            "h1-l06-s02",
+            "h1-l06-s03",
+            "h1-l06-s04",
+            "h1-l06-s05",
+            "h1-l06-s06",
+            "h1-l06-s07",
+            "h1-l06-s08"
+          ],
+          "practice": [
+            "h1-l06-s09",
+            "h1-l06-s10",
+            "h1-l06-s11",
+            "h1-l06-s12",
+            "h1-l06-s13",
+            "h1-l06-s14",
+            "h1-l06-s15",
+            "h1-l06-s16"
+          ],
+          "review": [
+            "h1-l05-s01",
+            "h1-l05-s09",
+            "h1-l04-s06",
+            "h1-l02-s03"
+          ],
+          "write": [
+            "什么|shen2 me5",
+            "名字|ming2 zi5"
+          ],
+          "drills": [
+            {
+              "s": "h1-l06-s07",
+              "gap": 1,
+              "wrong": [
+                "是|shi4",
+                "吗|ma5"
+              ]
+            },
+            {
+              "s": "h1-l06-s03",
+              "gap": 3,
+              "wrong": [
+                "吗|ma5",
+                "很|hen3"
+              ]
+            },
+            {
+              "s": "h1-l06-s06",
+              "gap": 1,
+              "wrong": [
+                "什么|shen2 me5",
+                "谁|shei2"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-28"
+          }
+        }
+      ]
+    }
+  ]
+}

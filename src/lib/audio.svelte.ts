@@ -2,50 +2,105 @@
 // Wiedergabe-Logik aus Momozi übernommen: Web Audio, nach der ersten Berührung „entsperrt“ (iOS), AudioContext
 // wird beim Verlassen der App geschlossen und beim nächsten Antippen frisch angelegt, Lautheit angeglichen.
 //
-// Ablage: AUDIO_BASE/index.json + AUDIO_BASE/<Datei>. AUDIO_BASE kommt aus VITE_AUDIO_BASE (z. B. eine eigene
-// GitHub-Pages-Seite oder ein Release), Standard ist ./audio/ auf derselben Seite.
-// Fehlt der Index, läuft die App ohne Aussprache weiter.
+// Ablage: AUDIO_BASE/index.json + AUDIO_BASE/<Datei>. Standard ist die Audiodatenbank im Repo biolehrer/momozi-audio
+// (GitHub Pages, dieselbe Origin wie die App); VITE_AUDIO_BASE ändert das beim Build. Format von index.json: AudioIndex
+// unten und README, Abschnitt „Audio“. Fehlt der Index, läuft die App ohne diese Aussprache weiter.
+//
+// VORLÄUFIG, bis die neue Audiodatenbank steht: Wörter ohne eigene Aufnahme nimmt die App aus Momozì
+// (PROVISIONAL_BASE: data/audio.json und audio/<Datei>, gemischte Quellen), Sätze ohne eigene Aufnahme setzt sie aus
+// den Wort-Aufnahmen zusammen. Beides ist in der Oberfläche als vorläufig gekennzeichnet und fällt weg, sobald die
+// Datenbank die Wörter und Sätze enthält.
+import type { Sentence } from './content'
 import { wordKey, type Word } from './types'
 
-export const AUDIO_BASE = import.meta.env.VITE_AUDIO_BASE ?? `${import.meta.env.BASE_URL}audio/`
+export const AUDIO_BASE: string = import.meta.env.VITE_AUDIO_BASE ?? 'https://biolehrer.github.io/momozi-audio/'
+/** leer setzen (VITE_PROVISIONAL_AUDIO_BASE=), um die vorläufige Aussprache abzuschalten */
+export const PROVISIONAL_BASE: string = import.meta.env.VITE_PROVISIONAL_AUDIO_BASE ?? 'https://biolehrer.github.io/momozi/'
 
 export interface AudioEntry {
   /** Dateiname relativ zu AUDIO_BASE */
   f: string
-  /** Stimme, falls abweichend von der Hauptstimme (nur Ausnahmen) */
+  /** Stimme, falls abweichend von der Hauptstimme (Schlüssel in `voices`) */
   v?: string
+  /** Dauer in ms */
+  d?: number
+}
+
+export interface SentenceAudio {
+  f: string
+  /** genau der `spoken`-Text, aus dem die Datei erzeugt wurde – passt er nicht mehr zum Satz, gilt sie als veraltet */
+  p: string
+  d?: number
+  /** Wortzeiten in ms, ein Paar je Wort des Satzes */
+  t?: [number, number][]
+}
+
+export interface Voice {
+  name: string
+  model: string
+  license: string
+  url?: string
 }
 
 export interface AudioIndex {
   /** Version der Audiodatenbank – ändert sich bei jedem neuen Lauf */
   version: string
   /** Hauptstimme, Modell und Lizenz für die Lizenzseite */
-  voice: { name: string; model: string; license: string; url?: string }
+  voice: Voice
+  voices?: Record<string, Voice>
   /** wordKey -> Datei */
   words: Record<string, AudioEntry>
+  /** Satz-ID -> Datei */
+  sentences?: Record<string, SentenceAudio>
+}
+
+/** Format von Momozì (data/audio.json) – nur für die vorläufige Aussprache */
+export interface ProvisionalIndex {
+  sources: Record<string, { name: string; license?: string; licenseUrl?: string; url?: string }>
+  words: Record<string, { f: string; s: string; a?: string; l?: string }>
 }
 
 export const audio = $state({
-  index: null as AudioIndex | null,
-  /** wordKey des gerade abgespielten Wortes */
+  /** Indizes geladen (oder endgültig nicht erreichbar) */
+  ready: false,
+  /** Wortschlüssel des gerade gespielten Wortes oder "s:<Satz-ID>" beim Satz */
   playing: null as string | null,
+  /** beim Satz: Index des Wortes, das gerade zu hören ist */
+  activeWord: -1,
 })
+
+// große, unveränderliche Daten bewusst außerhalb von $state (keine tiefen Proxys)
+let index: AudioIndex | null = null
+let provisional: ProvisionalIndex | null = null
+
+export function audioIndex(): AudioIndex | null {
+  return index
+}
+export function provisionalIndex(): ProvisionalIndex | null {
+  return provisional
+}
 
 let ctx: AudioContext | null = null
 let current: AudioBufferSourceNode | null = null
+/** alle Quellen der laufenden Wiedergabe (beim Satz mehrere) */
+let sources: AudioBufferSourceNode[] = []
+let raf = 0
 /** dekodierte Aufnahmen – gelten für jeden AudioContext; die zuletzt gebrauchten MAX_BUFFERS bleiben im Speicher */
 const buffers = new Map<string, Promise<AudioBuffer>>()
-const MAX_BUFFERS = 40
+const MAX_BUFFERS = 60
 const gains = new Map<string, number>()
+const trims = new Map<string, [number, number]>()
 
 /** Lautheit angleichen: Aufnahmen verschiedener Quellen sind unterschiedlich laut */
 const TARGET_RMS = 0.09
 const PEAK_LIMIT = 0.95
+/** Pause zwischen Wörtern, wenn ein Satz aus Wort-Aufnahmen zusammengesetzt wird */
+const WORD_GAP = 0.07
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
-function gainFor(file: string, buffer: AudioBuffer): number {
-  let g = gains.get(file)
+function gainFor(url: string, buffer: AudioBuffer): number {
+  let g = gains.get(url)
   if (g === undefined) {
     const d = buffer.getChannelData(0)
     let sum = 0
@@ -58,22 +113,105 @@ function gainFor(file: string, buffer: AudioBuffer): number {
     }
     const rms = Math.sqrt(sum / Math.max(1, d.length)) || 1
     g = Math.min(TARGET_RMS / rms, PEAK_LIMIT / (peak || 1))
-    gains.set(file, g)
+    gains.set(url, g)
   }
   return g
 }
 
-export async function loadAudioIndex() {
+/**
+ * Hörbarer Bereich einer Aufnahme (Sekunden) – nur zum Zusammensetzen von Sätzen, damit zwischen den Wörtern nicht
+ * das Raumrauschen der Einzelaufnahmen steht. Großzügige Ränder, damit leise Anlaute (s, sh, f, h) erhalten bleiben.
+ * Einzelne Wörter spielen immer vollständig ab Sample 0.
+ */
+function trimFor(url: string, buffer: AudioBuffer): [number, number] {
+  let t = trims.get(url)
+  if (!t) {
+    const d = buffer.getChannelData(0)
+    const frame = Math.max(1, Math.round(buffer.sampleRate * 0.01))
+    const rms: number[] = []
+    for (let i = 0; i < d.length; i += frame) {
+      let sum = 0
+      const end = Math.min(d.length, i + frame)
+      for (let j = i; j < end; j++) sum += d[j] * d[j]
+      rms.push(Math.sqrt(sum / (end - i)))
+    }
+    const max = Math.max(...rms, 0)
+    const threshold = max * 0.08
+    const first = rms.findIndex((r) => r > threshold)
+    let last = rms.length - 1
+    while (last > 0 && rms[last] <= threshold) last--
+    t =
+      first < 0
+        ? [0, buffer.duration]
+        : [Math.max(0, first * 0.01 - 0.05), Math.min(buffer.duration, (last + 1) * 0.01 + 0.08)]
+    trims.set(url, t)
+  }
+  return t
+}
+
+async function fetchJson<T>(url: string): Promise<T | null> {
   try {
-    const res = await fetch(`${AUDIO_BASE}index.json`)
-    if (res.ok) audio.index = (await res.json()) as AudioIndex
+    const res = await fetch(url)
+    return res.ok ? ((await res.json()) as T) : null
   } catch {
-    /* ohne Index gibt es eben keine Aussprache */
+    return null
   }
 }
 
-export function audioFor(w: Word): AudioEntry | undefined {
-  return audio.index?.words[wordKey(w)]
+export async function loadAudioIndex() {
+  const [main, prov] = await Promise.all([
+    fetchJson<AudioIndex>(`${AUDIO_BASE}index.json`),
+    PROVISIONAL_BASE ? fetchJson<ProvisionalIndex>(`${PROVISIONAL_BASE}data/audio.json`) : Promise.resolve(null),
+  ])
+  index = main
+  provisional = prov
+  audio.ready = true
+}
+
+/** Adresse der Aufnahme eines Wortes: eigene Datenbank zuerst, sonst vorläufig aus Momozì */
+export function wordAudioUrl(key: string): string | undefined {
+  const e = index?.words[key]
+  if (e) return `${AUDIO_BASE}${e.f}`
+  const p = provisional?.words[key]
+  if (p) return `${PROVISIONAL_BASE}audio/${p.f}`
+  return undefined
+}
+
+export const hasWordAudio = (key: string) => !!wordAudioUrl(key)
+
+/** Stammt die Aufnahme aus der vorläufigen Quelle? */
+export function isProvisionalWord(key: string): boolean {
+  return !index?.words[key] && !!provisional?.words[key]
+}
+
+/** eigene Satzaufnahme, solange sie zum aktuellen Satz passt */
+function sentenceFile(s: Pick<Sentence, 'id' | 'spoken'>): SentenceAudio | undefined {
+  const e = index?.sentences?.[s.id]
+  return e && e.p === s.spoken ? e : undefined
+}
+
+/** Lässt sich der Satz vorspielen? Eigene Aufnahme oder alle Wörter einzeln */
+export function canPlaySentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>): boolean {
+  return !!sentenceFile(s) || s.words.every(hasWordAudio)
+}
+
+/** Satz wird vorläufig aus Wort-Aufnahmen zusammengesetzt */
+export function isProvisionalSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>): boolean {
+  return !sentenceFile(s) && canPlaySentence(s)
+}
+
+/** Adressen aller Aufnahmen, die für Wörter und Sätze gebraucht werden (Offline-Vorrat) */
+export function audioUrls(keys: Iterable<string>, sentences: Iterable<Pick<Sentence, 'id' | 'spoken' | 'words'>> = []): string[] {
+  const out = new Set<string>()
+  for (const k of keys) {
+    const u = wordAudioUrl(k)
+    if (u) out.add(u)
+  }
+  for (const s of sentences) {
+    const f = sentenceFile(s)
+    if (f) out.add(`${AUDIO_BASE}${f.f}`)
+  }
+  return [...out]
 }
 
 function context(): AudioContext | null {
@@ -124,15 +262,15 @@ export function initAudio() {
   window.addEventListener('pagehide', dropContext)
 }
 
-function load(file: string): Promise<AudioBuffer> {
-  let p = buffers.get(file)
+function load(url: string): Promise<AudioBuffer> {
+  let p = buffers.get(url)
   if (p) {
     // zuletzt gebraucht: ans Ende der Reihe (siehe MAX_BUFFERS)
-    buffers.delete(file)
+    buffers.delete(url)
   } else {
-    const loading = fetch(`${AUDIO_BASE}${file}`)
+    const loading = fetch(url)
       .then((r) => {
-        if (!r.ok) throw new Error(`Audio fehlt: ${file}`)
+        if (!r.ok) throw new Error(`Audio fehlt: ${url}`)
         return r.arrayBuffer()
       })
       .then((data) => {
@@ -141,11 +279,11 @@ function load(file: string): Promise<AudioBuffer> {
         return c.decodeAudioData(data)
       })
     loading.catch(() => {
-      if (buffers.get(file) === loading) buffers.delete(file)
+      if (buffers.get(url) === loading) buffers.delete(url)
     })
     p = loading
   }
-  buffers.set(file, p)
+  buffers.set(url, p)
   for (const key of buffers.keys()) {
     if (buffers.size <= MAX_BUFFERS) break
     buffers.delete(key)
@@ -153,100 +291,157 @@ function load(file: string): Promise<AudioBuffer> {
   return p
 }
 
-/** Aufnahme vorab laden und dekodieren (nächste Karten), damit sie beim Erscheinen sofort abspielt */
-export function preloadAudio(w: Word) {
-  const entry = audioFor(w)
-  if (entry) load(entry.f).then((b) => gainFor(entry.f, b), () => {})
+/** Aufnahmen vorab laden und dekodieren (nächste Übungen), damit sie beim Erscheinen sofort abspielen */
+export function preloadKeys(keys: Iterable<string>) {
+  for (const k of keys) {
+    const url = wordAudioUrl(k)
+    if (url) load(url).then((b) => gainFor(url, b), () => {})
+  }
+}
+
+export function preloadSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>) {
+  const f = sentenceFile(s)
+  if (f) {
+    const url = `${AUDIO_BASE}${f.f}`
+    load(url).catch(() => {})
+  } else preloadKeys(s.words)
 }
 
 export function stopAudio() {
-  try {
-    current?.stop()
-  } catch {
-    /* schon beendet */
+  cancelAnimationFrame(raf)
+  for (const src of sources) {
+    src.onended = null
+    try {
+      src.stop()
+    } catch {
+      /* schon beendet */
+    }
   }
+  sources = []
   current = null
   audio.playing = null
+  audio.activeWord = -1
 }
 
-export async function playWord(w: Word) {
-  const entry = audioFor(w)
-  if (!entry) return
+/** Kontext bereit machen; auf iOS nach dem Entsperren kurz warten – sonst nicht so tun, als liefe es */
+async function running(c: AudioContext): Promise<boolean> {
+  if (c.state !== 'running') await Promise.race([c.resume(), sleep(400)]).catch(() => {})
+  return c === ctx && c.state === 'running'
+}
+
+/**
+ * Wiedergabe beobachten: Ende melden, beim Satz das gesprochene Wort mitführen. Rückfall, falls die Wiedergabe nie
+ * endet: Taste nicht weiter leuchten lassen. Stand die Uhr des Kontexts dabei still, obwohl er „läuft“, ist er stumm
+ * hängen geblieben – verwerfen, das nächste Antippen legt einen frischen an (wie ein Neustart der App).
+ */
+function watch(c: AudioContext, last: AudioBufferSourceNode, startAt: number, endAt: number, starts?: number[]) {
+  current = last
+  const finish = () => {
+    if (current !== last) return
+    cancelAnimationFrame(raf)
+    current = null
+    sources = []
+    audio.playing = null
+    audio.activeWord = -1
+  }
+  last.onended = finish
+  if (starts) {
+    const tick = () => {
+      if (current !== last) return
+      const now = c.currentTime
+      let i = -1
+      while (i + 1 < starts.length && now >= starts[i + 1]) i++
+      if (audio.activeWord !== i) audio.activeWord = i
+      raf = requestAnimationFrame(tick)
+    }
+    raf = requestAnimationFrame(tick)
+  }
+  setTimeout(
+    () => {
+      if (current !== last) return
+      if (ctx === c && c.currentTime - startAt < 0.2) dropContext()
+      else finish()
+    },
+    (endAt - c.currentTime + 2) * 1000,
+  )
+}
+
+function source(c: AudioContext, url: string, buffer: AudioBuffer): AudioBufferSourceNode {
+  const src = c.createBufferSource()
+  src.buffer = buffer
+  const gain = c.createGain()
+  gain.gain.value = gainFor(url, buffer)
+  src.connect(gain).connect(c.destination)
+  return src
+}
+
+/** Ein Wort abspielen (Schlüssel wie wordKey) */
+export async function playKey(key: string) {
+  const url = wordAudioUrl(key)
+  if (!url) return
   const c = prepare()
   if (!c) return
   try {
-    const buffer = await load(entry.f)
-    // noch nicht freigegeben (z. B. nach dem Entsperren noch nicht angetippt): kurz warten – und sonst nicht so
-    // tun, als liefe es (Taste leuchtet nur, wenn wirklich abgespielt wird)
-    if (c.state !== 'running') await Promise.race([c.resume(), sleep(400)]).catch(() => {})
-    if (c !== ctx || c.state !== 'running') return
+    const buffer = await load(url)
+    if (!(await running(c))) return
     stopAudio()
-    const src = c.createBufferSource()
-    src.buffer = buffer
-    const gain = c.createGain()
-    gain.gain.value = gainFor(entry.f, buffer)
-    src.connect(gain).connect(c.destination)
+    const src = source(c, url, buffer)
     const t = c.currentTime
-    const key = wordKey(w)
-    const done = () => {
-      if (current === src) {
-        current = null
-        audio.playing = null
-      }
-    }
-    src.onended = done
-    // Rückfall, falls die Wiedergabe nie endet: Taste nicht weiter leuchten lassen. Stand die Uhr des Kontexts
-    // dabei still, obwohl er „läuft“, ist er stumm hängen geblieben – verwerfen, das nächste Antippen legt einen
-    // frischen an (wie ein Neustart der App). Großzügig bemessen, damit ein spät startender Ton nicht stört.
-    setTimeout(() => {
-      if (current !== src) return
-      if (ctx === c && c.currentTime - t < 0.2) dropContext()
-      else done()
-    }, (buffer.duration + 2) * 1000)
-    current = src
+    sources = [src]
     audio.playing = key
     src.start()
+    watch(c, src, t, t + buffer.duration)
   } catch {
     audio.playing = null
   }
 }
 
+export function playWord(w: Word) {
+  return playKey(wordKey(w))
+}
+
 /**
- * Mehrere Wörter als Satz hintereinander abspielen – alle aus derselben Stimme, lückenlos auf der Uhr des
- * AudioContext geplant (kein Ruckeln durch Timer), mit einer kurzen, gleichmäßigen Pause dazwischen.
- * Wörter ohne Aufnahme werden übersprungen. Für ganze Sätze sind später eigene Satzaufnahmen vorgesehen.
+ * Satz abspielen: eigene Aufnahme, wenn sie zum Satz passt – sonst vorläufig aus den Wort-Aufnahmen zusammengesetzt
+ * (lückenlos auf der Uhr des AudioContext geplant, mit kurzer, gleichmäßiger Pause). `audio.activeWord` zeigt das
+ * Wort, das gerade zu hören ist.
  */
-export async function playSequence(words: Word[], gapMs = 60) {
-  const entries = words.map(audioFor).filter((e): e is AudioEntry => !!e)
-  if (!entries.length) return
+export async function playSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>) {
+  if (!canPlaySentence(s)) return
   const c = prepare()
   if (!c) return
+  const playing = `s:${s.id}`
   try {
-    const decoded = await Promise.all(entries.map((e) => load(e.f)))
-    if (c.state !== 'running') await Promise.race([c.resume(), sleep(400)]).catch(() => {})
-    if (c !== ctx || c.state !== 'running') return
-    stopAudio()
-    let t = c.currentTime + 0.05
-    let last: AudioBufferSourceNode | null = null
-    decoded.forEach((buffer, i) => {
-      const src = c.createBufferSource()
-      src.buffer = buffer
-      const gain = c.createGain()
-      gain.gain.value = gainFor(entries[i].f, buffer)
-      src.connect(gain).connect(c.destination)
+    const file = sentenceFile(s)
+    if (file) {
+      const url = `${AUDIO_BASE}${file.f}`
+      const buffer = await load(url)
+      if (!(await running(c))) return
+      stopAudio()
+      const src = source(c, url, buffer)
+      const t = c.currentTime + 0.02
+      sources = [src]
+      audio.playing = playing
       src.start(t)
-      t += buffer.duration + gapMs / 1000
-      last = src
-    })
-    const end: AudioBufferSourceNode = last!
-    current = end
-    audio.playing = 'satz'
-    end.onended = () => {
-      if (current === end) {
-        current = null
-        audio.playing = null
-      }
+      watch(c, src, t, t + buffer.duration, file.t?.map(([start]) => t + start / 1000))
+      return
     }
+    const urls = s.words.map((k) => wordAudioUrl(k)!)
+    const decoded = await Promise.all(urls.map(load))
+    if (!(await running(c))) return
+    stopAudio()
+    const t0 = c.currentTime + 0.05
+    let t = t0
+    const starts: number[] = []
+    decoded.forEach((buffer, i) => {
+      const [from, to] = trimFor(urls[i], buffer)
+      const src = source(c, urls[i], buffer)
+      src.start(t, from, to - from)
+      starts.push(t)
+      sources.push(src)
+      t += to - from + WORD_GAP
+    })
+    audio.playing = playing
+    watch(c, sources[sources.length - 1], t0, t, starts)
   } catch {
     audio.playing = null
   }

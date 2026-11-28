@@ -3,12 +3,16 @@
   import TabBar from './components/TabBar.svelte'
   import Icon from './components/Icon.svelte'
   import Logo from './components/Logo.svelte'
-  import { loadWordList } from './lib/data'
+  import { audio, audioUrls } from './lib/audio.svelte'
+  import { introducedSentencesOf, newWordsOf } from './lib/content'
+  import { course } from './lib/course.svelte'
   import { scheduleWarmUp } from './lib/offline.svelte'
+  import { doneLessons, progress } from './lib/progress.svelte'
   import { applyUpdate, pwa } from './lib/pwa.svelte'
   import { route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
   import Characters from './views/Characters.svelte'
+  import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
   import Path from './views/Path.svelte'
   import Settings from './views/Settings.svelte'
@@ -22,16 +26,29 @@
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/lizenzen'].includes(route.path))
+  /** Lektion und Wiederholung: Vollbild ohne Tab-Leiste */
+  const focus = $derived(['/lektion', '/wiederholen'].includes(route.path))
 
   $effect(() => {
     void viewKey
     window.scrollTo(0, 0)
   })
 
-  // Offline-Vorrat: Aussprache der nächsten Inhalte vorladen. Bis der Lernpfad steht: HSK 1.
+  // Offline-Vorrat: Aussprache der aktuellen und der nächsten Lektion vorladen (nach Start und nach jeder Lektion)
   $effect(() => {
-    if (!app.ready) return
-    scheduleWarmUp(async () => (await loadWordList('hsk1')).words)
+    if (!app.ready || !audio.ready) return
+    void progress.lessons
+    const data = course.data
+    if (!data) return
+    const done = doneLessons()
+    const i = data.path.findIndex((l) => !done.has(l.id))
+    const next = data.path.slice(Math.max(0, i), i < 0 ? 0 : i + 2)
+    scheduleWarmUp(() =>
+      audioUrls(
+        next.flatMap(newWordsOf),
+        next.flatMap(introducedSentencesOf).flatMap((id) => data.sentences.get(id) ?? []),
+      ),
+    )
   })
 </script>
 
@@ -44,9 +61,11 @@
 {:else if !app.ready}
   <div class="splash" role="status" aria-label="Lädt"><Logo size={88} /></div>
 {:else}
-  <div class="shell nav" class:narrow>
+  <div class="shell" class:nav={!focus} class:narrow>
     {#key viewKey}
-      {#if route.path === '/zeichen'}
+      {#if focus}
+        <Lesson />
+      {:else if route.path === '/zeichen'}
         <Characters />
       {:else if route.path === '/woerter'}
         <Words />
@@ -58,7 +77,7 @@
         <Path />
       {/if}
     {/key}
-    <TabBar />
+    {#if !focus}<TabBar />{/if}
     {#if pwa.needRefresh}
       <div class="update fade-in" role="status">
         <span class="grow">Neue Version verfügbar</span>

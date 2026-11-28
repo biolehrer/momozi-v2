@@ -17,7 +17,7 @@ Momozì 2 ist eine Chinesisch-Lernapp für deutsche Muttersprachler (Überblick 
 - Prüfungen werden nicht abgeschwächt, übersprungen oder gelöscht, um grün zu werden. Ausnahmen in `scripts/content/reading-exceptions.json` nur mit Quelle.
 - Neue Lernlogik bekommt Tests (`*.test.ts` neben der Datei). Rechenlogik ohne Svelte-Zustand schreiben, damit sie sich testen lässt (Beispiel: `computeStreak`).
 - Eine neue Inhaltsart (Lektionen, Grammatik, Sätze) bekommt im selben Pull Request ihre Prüfung in `scripts/check-content.ts`. Die Regeln dafür liegen in `scripts/content/rules.ts` bereit: Pinyin passt zu den Zeichen, Wortzerlegung, nur bereits gelernte Wörter, Audio vorhanden, Prüfvermerk. Dateien ohne Prüfung lässt die Inhaltsprüfung nicht durch.
-- Das Datenmodell für Lektionen ist noch nicht beschlossen. Ein Vorschlag steht in der Beschreibung des ersten Pull Requests, gesichert in den Projektdateien (`/mnt/project-files/sicherung/momozi-v2-pull-requests.md`).
+- Das Datenmodell für Lerninhalte (Lektionen, Sätze, Grammatik, Zusatzwörter, Audio-Index) steht in `docs/lerninhalte.md`, die Typen in `src/lib/content.ts`, die Prüfregeln in `scripts/content/course-rules.ts`.
 
 ## Erfahrungswissen aus Momozì
 
