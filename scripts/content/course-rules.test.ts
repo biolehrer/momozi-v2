@@ -125,7 +125,7 @@ function course(): Course {
               words: ['你好|ni3 hao3', '你|ni3', '好|hao3', '我|wo3', '是|shi4', '老师|lao3 shi1'],
               extra: ['保罗|bao3 luo2'],
               grammar: ['h1-g01'],
-              sentences: ['s1', 's2'],
+              sentences: ['s1', 's2', 's5'],
               practice: ['s3'],
               review: [],
               write: ['你|ni3'],
@@ -156,6 +156,7 @@ function course(): Course {
         { id: 's2', zh: '我是老师。', words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/shi4/lao3 shi1 .', de: 'Ich bin Lehrer.' },
         { id: 's3', zh: '我是保罗。', words: ['我|wo3', '是|shi4', '保罗|bao3 luo2'], spoken: 'wo3/shi4/bao3 luo2 .', de: 'Ich bin Paul.' },
         { id: 's4', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.' },
+        { id: 's5', zh: '你是老师。', words: ['你|ni3', '是|shi4', '老师|lao3 shi1'], spoken: 'ni3/shi4/lao3 shi1 .', de: 'Du bist Lehrer.' },
       ],
     },
     grammar: {
@@ -168,7 +169,7 @@ function course(): Course {
           summary: 'A 是 B: A ist B.',
           explain: ['是 verbindet zwei Nomen.'],
           patterns: [{ form: 'A + 是 + B', de: 'A ist B' }],
-          examples: ['s2'],
+          examples: ['s2', 's5'],
           reviewed: R,
         },
       ],
@@ -214,7 +215,7 @@ describe('checkCourse', () => {
   it('ein korrekter Kurs besteht', () => {
     const r = run(course())
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('3 Lektionen in 1 Einheiten, 4 Sätze, 1 Grammatikpunkte, 5 Zusatzwörter')
+    expect(r.summary).toBe('3 Lektionen in 1 Einheiten, 5 Sätze, 1 Grammatikpunkte, 5 Zusatzwörter')
     expect(r.notes).toContain('HSK 1: 8 von 20 Wörtern in Lektionen eingeführt')
   })
 
@@ -236,7 +237,7 @@ describe('checkCourse', () => {
     expectProblem(c, 'kind muss')
   })
 
-  it('Szene: optional, deutscher Text, höchstens 200 Zeichen', () => {
+  it('Szene: optional, deutscher Text, höchstens 100 Zeichen', () => {
     let c = course()
     lesson(c, 0).scene = 'Erster Tag an der Uni: Lena begrüßt ihre Mitstudentin und den Lehrer.'
     expect(run(c).problems).toEqual([])
@@ -247,10 +248,10 @@ describe('checkCourse', () => {
     lesson(c, 0).scene = 7
     expectProblem(c, 'scene ist kein Text')
     c = course()
-    lesson(c, 0).scene = 'ä'.repeat(200)
+    lesson(c, 0).scene = 'ä'.repeat(100)
     expect(run(c).problems).toEqual([])
-    lesson(c, 0).scene = 'ä'.repeat(201)
-    expectProblem(c, 'scene ist länger als 200 Zeichen')
+    lesson(c, 0).scene = 'ä'.repeat(101)
+    expectProblem(c, 'scene ist länger als 100 Zeichen')
   })
 
   it('Sätze: Zerlegung, Zeichen, weitere Wortstellungen, Doppelte', () => {
@@ -309,6 +310,23 @@ describe('checkCourse', () => {
     c = course()
     c.grammar.grammar[0].examples = ['s4']
     expectProblem(c, 'Beispielsatz „s4“ ist in h1-l01 noch nicht eingeführt')
+  })
+
+  it('Grammatik: mindestens zwei eigene Lernsätze je Punkt, ein Satz zählt beim letzten Punkt', () => {
+    let c = course()
+    c.grammar.grammar[0].examples = ['s2']
+    expectProblem(c, 'Grammatikpunkt „h1-g01“ hat 1 eigene Lernsätze, nötig sind 2')
+    c = course()
+    c.grammar.grammar[0].examples = ['s2', 's3']
+    expectProblem(c, 'Grammatikpunkt „h1-g01“ hat 1 eigene Lernsätze')
+    c = course()
+    c.grammar.grammar.push({ ...c.grammar.grammar[0], id: 'h1-g02', title: 'Noch einmal 是', examples: ['s5', 's1'] })
+    lesson(c, 0).grammar = ['h1-g01', 'h1-g02']
+    expectProblem(c, 'Grammatikpunkt „h1-g01“ hat 1 eigene Lernsätze')
+    expect(run(c).problems.join('\n')).not.toContain('„h1-g02“ hat')
+    lesson(c, 0).grammar = ['h1-g02', 'h1-g01']
+    expectProblem(c, 'Grammatikpunkt „h1-g02“ hat 1 eigene Lernsätze')
+    expect(run(c).problems.join('\n')).not.toContain('„h1-g01“ hat')
   })
 
   it('Wörter: richtige Stufe, Zusatzwörter unter extra, jedes nur einmal', () => {

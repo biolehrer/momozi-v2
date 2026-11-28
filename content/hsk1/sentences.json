@@ -493,6 +493,18 @@
       "de": "Wir sind Studenten."
     },
     {
+      "id": "h1-l04-s17",
+      "zh": "他们是中国学生。",
+      "words": [
+        "他们|ta1 men5",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "ta1 men5/shi4/zhong1 guo2/xue2 sheng1 .",
+      "de": "Sie sind chinesische Studenten."
+    },
+    {
       "id": "h1-l04-s03",
       "zh": "他也是学生。",
       "words": [
@@ -816,6 +828,19 @@
       "de": "Ich heiße Lena, und du?"
     },
     {
+      "id": "h1-l05-s11",
+      "zh": "你的老师是谁？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "老师|lao3 shi1",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "ni3/de5/lao3 shi1/shi4/shei2 ?",
+      "de": "Wer ist dein Lehrer?"
+    },
+    {
       "id": "h1-l05-s10",
       "zh": "他是王老师。",
       "words": [
@@ -828,19 +853,6 @@
       "de": "Er ist Herr Wang, der Lehrer.",
       "lit": "Er ist Wang Lehrer.",
       "note": "王老师: Lehrkraft mit dem Familiennamen Wang. Im Deutschen sagt man eher „Herr Wang“ oder „Frau Wang“."
-    },
-    {
-      "id": "h1-l05-s11",
-      "zh": "你的老师是谁？",
-      "words": [
-        "你|ni3",
-        "的|de5",
-        "老师|lao3 shi1",
-        "是|shi4",
-        "谁|shei2"
-      ],
-      "spoken": "ni3/de5/lao3 shi1/shi4/shei2 ?",
-      "de": "Wer ist dein Lehrer?"
     },
     {
       "id": "h1-l05-s12",
@@ -1558,6 +1570,19 @@
       "de": "Eins, zwei, drei!"
     },
     {
+      "id": "h1-l08-s14",
+      "zh": "六、七、八、九、十！",
+      "words": [
+        "六|liu4",
+        "七|qi1",
+        "八|ba1",
+        "九|jiu3",
+        "十|shi2"
+      ],
+      "spoken": "liu4 , qi1 , ba1 , jiu3 , shi2 !",
+      "de": "Sechs, sieben, acht, neun, zehn!"
+    },
+    {
       "id": "h1-l08-s08",
       "zh": "他六岁，她七岁。",
       "words": [
@@ -1857,6 +1882,19 @@
       "de": "Ich habe einen älteren Bruder."
     },
     {
+      "id": "h1-l10-s15",
+      "zh": "我有一个妹妹。",
+      "words": [
+        "我|wo3",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "妹妹|mei4 mei5"
+      ],
+      "spoken": "wo2/you3/yi2/ge5/mei4 mei5 .",
+      "de": "Ich habe eine jüngere Schwester."
+    },
+    {
       "id": "h1-l10-s04",
       "zh": "我没有姐姐。",
       "words": [
@@ -1909,6 +1947,23 @@
       "de": "Hast du einen jüngeren Bruder?"
     },
     {
+      "id": "h1-l10-s10",
+      "zh": "我有一个哥哥和一个妹妹。",
+      "words": [
+        "我|wo3",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "哥哥|ge1 ge5",
+        "和|he2",
+        "一|yi1",
+        "个|ge4",
+        "妹妹|mei4 mei5"
+      ],
+      "spoken": "wo2/you3/yi2/ge5/ge1 ge5/he2/yi2/ge5/mei4 mei5 .",
+      "de": "Ich habe einen älteren Bruder und eine jüngere Schwester."
+    },
+    {
       "id": "h1-l10-s08",
       "zh": "我有哥哥，没有弟弟。",
       "words": [
@@ -1939,23 +1994,6 @@
       ],
       "spoken": "wo3/jia1/you3/si4/kou3/ren2 : ba4 ba5 , ma1 ma5 , di4 di5/he2/wo3 .",
       "de": "Wir sind zu viert: Vater, Mutter, mein jüngerer Bruder und ich."
-    },
-    {
-      "id": "h1-l10-s10",
-      "zh": "我有一个哥哥和一个妹妹。",
-      "words": [
-        "我|wo3",
-        "有|you3",
-        "一|yi1",
-        "个|ge4",
-        "哥哥|ge1 ge5",
-        "和|he2",
-        "一|yi1",
-        "个|ge4",
-        "妹妹|mei4 mei5"
-      ],
-      "spoken": "wo2/you3/yi2/ge5/ge1 ge5/he2/yi2/ge5/mei4 mei5 .",
-      "de": "Ich habe einen älteren Bruder und eine jüngere Schwester."
     },
     {
       "id": "h1-l10-s11",
@@ -2320,6 +2358,24 @@
       "de": "Wie viele chinesische Freunde hast du?"
     },
     {
+      "id": "h1-l12-s11",
+      "zh": "王老师是我的第一个中国老师。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "第|di4",
+        "一|yi1",
+        "个|ge4",
+        "中国|zhong1 guo2",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "wang2/lao3 shi1/shi4/wo3/de5/di4/yi1/ge5/zhong1 guo2/lao3 shi1 .",
+      "de": "Herr Wang ist mein erster chinesischer Lehrer."
+    },
+    {
       "id": "h1-l12-s09",
       "zh": "这个中学有一千二百个学生。",
       "words": [
@@ -2348,24 +2404,6 @@
       ],
       "spoken": "wo3 men5/da4 xue2/you3/duo1 shao5/da4 xue2 sheng1 ?",
       "de": "Wie viele Studierende hat unsere Uni?"
-    },
-    {
-      "id": "h1-l12-s11",
-      "zh": "王老师是我的第一个中国老师。",
-      "words": [
-        "王|wang2",
-        "老师|lao3 shi1",
-        "是|shi4",
-        "我|wo3",
-        "的|de5",
-        "第|di4",
-        "一|yi1",
-        "个|ge4",
-        "中国|zhong1 guo2",
-        "老师|lao3 shi1"
-      ],
-      "spoken": "wang2/lao3 shi1/shi4/wo3/de5/di4/yi1/ge5/zhong1 guo2/lao3 shi1 .",
-      "de": "Herr Wang ist mein erster chinesischer Lehrer."
     },
     {
       "id": "h1-l12-s12",
@@ -2518,6 +2556,16 @@
       "note": "等 (děng) heißt „warten“. Auf wen man wartet, steht direkt dahinter: 等我 auf mich warten."
     },
     {
+      "id": "h1-l14-s15",
+      "zh": "欣怡呢？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "呢|ne5"
+      ],
+      "spoken": "xin1 yi2/ne5 ?",
+      "de": "Wo ist Xinyi?"
+    },
+    {
       "id": "h1-l14-s09",
       "zh": "我妈妈在家。",
       "words": [
@@ -2594,16 +2642,6 @@
       ],
       "spoken": "wo3/qu4/na4 r5 , ni3/ne5 ?",
       "de": "Ich gehe dorthin, und du?"
-    },
-    {
-      "id": "h1-l14-s15",
-      "zh": "欣怡呢？",
-      "words": [
-        "欣怡|xin1 yi2",
-        "呢|ne5"
-      ],
-      "spoken": "xin1 yi2/ne5 ?",
-      "de": "Wo ist Xinyi?"
     },
     {
       "id": "h1-l14-s17",
@@ -7141,6 +7179,22 @@
       "de": "Du liest vor, ich höre zu."
     },
     {
+      "id": "h1-l34-s20",
+      "zh": "我喜欢唱歌，也喜欢看书。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "唱|chang4",
+        "歌|ge1",
+        "也|ye3",
+        "喜欢|xi3 huan5",
+        "看|kan4",
+        "书|shu1"
+      ],
+      "spoken": "wo2/xi3 huan5/chang4/ge1 , ye2/xi3 huan5/kan4/shu1 .",
+      "de": "Ich singe gern und lese auch gern."
+    },
+    {
       "id": "h1-l34-s14",
       "zh": "这个电影很好看。",
       "words": [
@@ -7217,22 +7271,6 @@
       ],
       "spoken": "wo2/zao3 shang5/ting1/zhong1 wen2/ge1 .",
       "de": "Morgens höre ich chinesische Lieder."
-    },
-    {
-      "id": "h1-l34-s20",
-      "zh": "我喜欢唱歌，也喜欢看书。",
-      "words": [
-        "我|wo3",
-        "喜欢|xi3 huan5",
-        "唱|chang4",
-        "歌|ge1",
-        "也|ye3",
-        "喜欢|xi3 huan5",
-        "看|kan4",
-        "书|shu1"
-      ],
-      "spoken": "wo2/xi3 huan5/chang4/ge1 , ye2/xi3 huan5/kan4/shu1 .",
-      "de": "Ich singe gern und lese auch gern."
     },
     {
       "id": "h1-l34-s21",
@@ -7461,6 +7499,22 @@
       "de": "Ich spreche ein bisschen Deutsch."
     },
     {
+      "id": "h1-l35-s19",
+      "zh": "我明天问王老师这个问题。",
+      "words": [
+        "我|wo3",
+        "明天|ming2 tian1",
+        "问|wen4",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "这个|zhe4 ge5",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "wo3/ming2 tian1/wen4/wang2/lao3 shi1/zhe4 ge5/wen4 ti2 .",
+      "de": "Ich frage morgen Herrn Wang danach.",
+      "lit": "Ich frage morgen Herrn Wang diese Frage."
+    },
+    {
       "id": "h1-l35-s13",
       "zh": "我爸爸妈妈不会说汉语。",
       "words": [
@@ -7540,22 +7594,6 @@
       ],
       "spoken": "ni2/you3/wen4 ti2/ma5 ?",
       "de": "Hast du eine Frage?"
-    },
-    {
-      "id": "h1-l35-s19",
-      "zh": "我明天问王老师这个问题。",
-      "words": [
-        "我|wo3",
-        "明天|ming2 tian1",
-        "问|wen4",
-        "王|wang2",
-        "老师|lao3 shi1",
-        "这个|zhe4 ge5",
-        "问题|wen4 ti2"
-      ],
-      "spoken": "wo3/ming2 tian1/wen4/wang2/lao3 shi1/zhe4 ge5/wen4 ti2 .",
-      "de": "Ich frage morgen Herrn Wang danach.",
-      "lit": "Ich frage morgen Herrn Wang diese Frage."
     },
     {
       "id": "h1-l35-s20",
@@ -9848,19 +9886,6 @@
       "de": "An unserer Schule gibt es viele Lehrerinnen."
     },
     {
-      "id": "h1-l42-s13",
-      "zh": "那个男的是谁？",
-      "words": [
-        "那个|na4 ge5",
-        "男|nan2",
-        "的|de5",
-        "是|shi4",
-        "谁|shei2"
-      ],
-      "spoken": "na4 ge5/nan2/de5/shi4/shei2 ?",
-      "de": "Wer ist der Mann dort?"
-    },
-    {
       "id": "h1-l42-s14",
       "zh": "我和我弟弟去看电影。",
       "words": [
@@ -9874,6 +9899,19 @@
       ],
       "spoken": "wo3/he2/wo3/di4 di5/qu4/kan4/dian4 ying3 .",
       "de": "Ich gehe mit meinem kleinen Bruder ins Kino."
+    },
+    {
+      "id": "h1-l42-s13",
+      "zh": "那个男的是谁？",
+      "words": [
+        "那个|na4 ge5",
+        "男|nan2",
+        "的|de5",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "na4 ge5/nan2/de5/shi4/shei2 ?",
+      "de": "Wer ist der Mann dort?"
     },
     {
       "id": "h1-l42-s15",

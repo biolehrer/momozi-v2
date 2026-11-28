@@ -9,7 +9,7 @@
           "id": "h1-l01",
           "title": "Hallo!",
           "goal": "Du kannst Menschen begrüßen und dich verabschieden.",
-          "scene": "Lenas erster Tag an der Uni in Peking: Sie begrüßt den Lehrer und die anderen im Kurs. Danach trifft sie ihre Tandempartnerin Xinyi.",
+          "scene": "Lenas erster Tag an der Uni: Sie begrüßt den Lehrer und den Kurs.",
           "kind": "neu",
           "words": [
             "你好|ni3 hao3",
@@ -78,7 +78,7 @@
           "id": "h1-l02",
           "title": "Danke! Entschuldigung!",
           "goal": "Du kannst dich bedanken, dich entschuldigen und darauf antworten.",
-          "scene": "Im Unterricht: Lena kommt zu spät und stößt an ihrem Platz mit einer Mitstudentin zusammen. Man entschuldigt sich und bedankt sich.",
+          "scene": "Lena kommt zu spät in den Unterricht.",
           "kind": "neu",
           "words": [
             "谢谢|xie4 xie5",
@@ -151,7 +151,7 @@
           "id": "h1-l03",
           "title": "Ich bin Studentin",
           "goal": "Du kannst sagen, wer du bist und woher du kommst, und Ja-Nein-Fragen stellen.",
-          "scene": "Erste Stunde im Chinesischkurs: Lena lernt die anderen Studierenden und den Lehrer kennen. Wer ist Student, wer kommt woher?",
+          "scene": "Erste Stunde im Chinesischkurs: Die Studierenden stellen sich vor.",
           "kind": "neu",
           "words": [
             "是|shi4",
@@ -232,7 +232,7 @@
           "id": "h1-l04",
           "title": "Nicht, auch und alle",
           "goal": "Du kannst verneinen und mit „auch“ und „alle“ über mehrere Personen sprechen.",
-          "scene": "In der Pause kommen chinesische Studierende in Lenas Kurs. Sie fragen, wer hier Lehrer ist und wer woher kommt.",
+          "scene": "In der Pause kommen chinesische Studierende in Lenas Kurs.",
           "kind": "neu",
           "words": [
             "不|bu4",
@@ -251,6 +251,7 @@
           "sentences": [
             "h1-l04-s01",
             "h1-l04-s02",
+            "h1-l04-s17",
             "h1-l04-s03",
             "h1-l04-s04",
             "h1-l04-s05",
@@ -313,7 +314,7 @@
           "id": "h1-l05",
           "title": "Wie heißt du?",
           "goal": "Du kannst nach Namen und Herkunft fragen und eine Frage mit „und du?“ zurückgeben.",
-          "scene": "Nach dem Unterricht wartet Haoran, ein Freund von Xinyi, vor dem Gebäude. Xinyi stellt ihm Lena vor.",
+          "scene": "Nach dem Unterricht stellt Xinyi Lena ihren Freund Haoran vor.",
           "kind": "neu",
           "words": [
             "叫|jiao4",
@@ -348,12 +349,12 @@
             "h1-l05-s06",
             "h1-l05-s07",
             "h1-l05-s08",
-            "h1-l05-s16"
+            "h1-l05-s16",
+            "h1-l05-s09",
+            "h1-l05-s11"
           ],
           "practice": [
-            "h1-l05-s09",
             "h1-l05-s10",
-            "h1-l05-s11",
             "h1-l05-s12",
             "h1-l05-s13",
             "h1-l05-s14",
@@ -407,7 +408,7 @@
           "id": "h1-l06",
           "title": "Freut mich!",
           "goal": "Du kannst sagen, dass du dich freust, jemanden kennenzulernen, und Menschen höflich anreden.",
-          "scene": "Am Abend gehen Xinyi und Lena mit Haoran essen. Dort lernen sie seinen Freund Paul kennen, einen deutschen Arzt, und Pauls Kollegin Frau Li.",
+          "scene": "Beim Abendessen lernen Lena und Xinyi Haorans Freund Paul kennen.",
           "kind": "neu",
           "words": [
             "认识|ren4 shi5",
@@ -496,7 +497,7 @@
           "id": "h1-l06a",
           "title": "Länder",
           "goal": "Du kannst sagen, aus welchem Land jemand kommt, und wichtige Länder und Kontinente nennen.",
-          "scene": "Am nächsten Tag im Chinesischkurs: Herr Wang fragt, woher alle kommen. Lenas Mitstudierende kommen aus vielen verschiedenen Ländern.",
+          "scene": "Im Kurs erzählen alle, woher sie kommen.",
           "kind": "neu",
           "words": [],
           "extra": [
@@ -654,7 +655,7 @@
           "id": "h1-l08",
           "title": "Zahlen bis zehn",
           "goal": "Du kannst bis zehn zählen und Kinder nach ihrem Alter fragen.",
-          "scene": "Lena besucht Xinyis Familie. Xinyis kleiner Bruder spielt gerade mit Kindern aus der Nachbarschaft, und Lena fragt sie nach ihrem Alter.",
+          "scene": "Bei Xinyis Familie fragt Lena die Nachbarskinder nach ihrem Alter.",
           "kind": "neu",
           "words": [
             "一|yi1",
@@ -681,7 +682,8 @@
             "h1-l08-s04",
             "h1-l08-s05",
             "h1-l08-s06",
-            "h1-l08-s07"
+            "h1-l08-s07",
+            "h1-l08-s14"
           ],
           "practice": [
             "h1-l08-s08",
@@ -730,7 +732,7 @@
           "id": "h1-l09",
           "title": "Wie alt bist du?",
           "goal": "Du kannst Erwachsene nach dem Alter fragen und deine Geschwister nennen.",
-          "scene": "Im Café fragen sich Lena, Xinyi und Haoran nach ihrem Alter und erzählen von ihren Geschwistern.",
+          "scene": "Im Café fragen sich Lena, Xinyi und Haoran nach ihrem Alter.",
           "kind": "neu",
           "words": [
             "多|duo1",
@@ -800,7 +802,7 @@
           "id": "h1-l10",
           "title": "Meine Familie",
           "goal": "Du kannst sagen, wer zu deiner Familie gehört, und andere nach ihrer Familie fragen.",
-          "scene": "Abendessen bei Xinyis Familie: Xinyis Eltern erzählen von sich und fragen Lena nach ihrer Familie in Deutschland.",
+          "scene": "Beim Abendessen fragen Xinyis Eltern Lena nach ihrer Familie.",
           "kind": "neu",
           "words": [
             "家|jia1",
@@ -824,15 +826,16 @@
             "h1-l10-s01",
             "h1-l10-s02",
             "h1-l10-s03",
+            "h1-l10-s15",
             "h1-l10-s04",
             "h1-l10-s05",
             "h1-l10-s06",
-            "h1-l10-s07"
+            "h1-l10-s07",
+            "h1-l10-s10"
           ],
           "practice": [
             "h1-l10-s08",
             "h1-l10-s09",
-            "h1-l10-s10",
             "h1-l10-s11",
             "h1-l10-s12",
             "h1-l10-s13",
@@ -885,7 +888,7 @@
           "id": "h1-l11",
           "title": "Wer ist das?",
           "goal": "Du kannst auf Personen zeigen, fragen, wer das ist, und über Kinder sprechen.",
-          "scene": "Paul zeigt Lena und Xinyi auf dem Handy Fotos von seiner Familie.",
+          "scene": "Paul zeigt auf dem Handy Fotos von seiner Familie.",
           "kind": "neu",
           "words": [
             "这|zhe4",
@@ -959,7 +962,7 @@
           "id": "h1-l12",
           "title": "Wie viele?",
           "goal": "Du kannst große Zahlen sagen, nach Mengen fragen und Ordnungszahlen bilden.",
-          "scene": "Rundgang über den Campus: Xinyi zeigt Lena die Uni und die Grund- und Mittelschule, die zur Uni gehören.",
+          "scene": "Xinyi zeigt Lena den Campus.",
           "kind": "neu",
           "words": [
             "百|bai3",
@@ -985,12 +988,12 @@
             "h1-l12-s05",
             "h1-l12-s06",
             "h1-l12-s07",
-            "h1-l12-s08"
+            "h1-l12-s08",
+            "h1-l12-s11"
           ],
           "practice": [
             "h1-l12-s09",
             "h1-l12-s10",
-            "h1-l12-s11",
             "h1-l12-s12",
             "h1-l12-s13",
             "h1-l12-s14"
@@ -1097,7 +1100,7 @@
           "id": "h1-l14",
           "title": "Wo bist du?",
           "goal": "Du kannst sagen, wo jemand ist und wohin jemand geht.",
-          "scene": "Lena will mit Xinyi und Haoran zu Xinyi nach Hause. Auf dem Campus finden sie sich erst nicht und telefonieren.",
+          "scene": "Auf dem Campus suchen sich Lena, Xinyi und Haoran per Telefon.",
           "kind": "neu",
           "words": [
             "在|zai4",
@@ -1127,7 +1130,8 @@
             "h1-l14-s06",
             "h1-l14-s07",
             "h1-l14-s08",
-            "h1-l14-s16"
+            "h1-l14-s16",
+            "h1-l14-s15"
           ],
           "practice": [
             "h1-l14-s09",
@@ -1136,7 +1140,6 @@
             "h1-l14-s12",
             "h1-l14-s13",
             "h1-l14-s14",
-            "h1-l14-s15",
             "h1-l14-s17",
             "h1-l14-s18"
           ],
@@ -1179,7 +1182,7 @@
           "id": "h1-l15",
           "title": "Arbeit und Studium",
           "goal": "Du kannst sagen, wo du wohnst, arbeitest und Chinesisch lernst.",
-          "scene": "Am Wochenende sitzen Lena, Xinyi, Haoran und Paul zusammen und erzählen, wo sie wohnen und was sie machen.",
+          "scene": "Am Wochenende erzählen die vier, wo sie wohnen und arbeiten.",
           "kind": "neu",
           "words": [
             "住|zhu4",
@@ -1261,7 +1264,7 @@
           "id": "h1-l16",
           "title": "In der Stadt",
           "goal": "Du kannst höflich nach Geschäften fragen und den Weg grob zeigen.",
-          "scene": "Lena ist zum ersten Mal allein in der Stadt unterwegs. Sie sucht einen Supermarkt und eine Buchhandlung und fragt Passanten.",
+          "scene": "Lena ist allein in der Stadt und fragt nach dem Weg.",
           "kind": "neu",
           "words": [
             "商店|shang1 dian4",
@@ -1306,7 +1309,7 @@
             "h1-l14-s03",
             "h1-l14-s04",
             "h1-l10-s03",
-            "h1-l10-s06"
+            "h1-l10-s15"
           ],
           "write": [
             "儿子|er2 zi5",
@@ -1340,7 +1343,7 @@
           "id": "h1-l17",
           "title": "Vorne und hinten",
           "goal": "Du kannst sagen, wo etwas liegt, und dass es irgendwo etwas gibt.",
-          "scene": "Xinyi erklärt Lena, was es rund um die Uni gibt: Läden, Restaurants, ein Kino und ein Krankenhaus.",
+          "scene": "Xinyi erklärt Lena, was es rund um die Uni gibt.",
           "kind": "neu",
           "words": [
             "前|qian2",
@@ -1415,7 +1418,7 @@
           "id": "h1-l18",
           "title": "Im Zimmer",
           "goal": "Du kannst sagen, wo Dinge im Zimmer liegen, und Bücher zählen.",
-          "scene": "Xinyi besucht Lena zum ersten Mal in ihrem Zimmer im Wohnheim.",
+          "scene": "Xinyi besucht Lena in ihrem Zimmer im Wohnheim.",
           "kind": "neu",
           "words": [
             "房间|fang2 jian1",
@@ -1548,7 +1551,7 @@
           "id": "h1-l20",
           "title": "Was isst du gern?",
           "goal": "Du kannst sagen, was du isst und trinkst und was du gern magst.",
-          "scene": "Mittags in der Mensa: Lena und Xinyi holen sich Essen und erzählen, was sie gern essen und trinken.",
+          "scene": "Mittags in der Mensa reden Lena und Xinyi übers Essen.",
           "kind": "neu",
           "words": [
             "吃|chi1",
@@ -1638,7 +1641,7 @@
           "id": "h1-l21",
           "title": "Ich möchte …",
           "goal": "Du kannst Wünsche äußern und Getränke und Essen bestellen.",
-          "scene": "Sonntagmorgen in einem Frühstückslokal: Lena, Xinyi und Haoran bestellen bei der Bedienung.",
+          "scene": "Lena, Xinyi und Haoran bestellen Frühstück.",
           "kind": "neu",
           "words": [
             "想|xiang3",
@@ -1727,7 +1730,7 @@
           "id": "h1-l22",
           "title": "Mahlzeiten",
           "goal": "Du kannst über Frühstück, Mittag- und Abendessen sprechen und sagen, wann du etwas tust.",
-          "scene": "Xinyis Mutter kocht für Xinyi und Lena. In der Küche fragt sie Lena, was sie morgens, mittags und abends isst.",
+          "scene": "Xinyis Mutter fragt Lena in der Küche, was sie morgens, mittags und abends isst.",
           "kind": "neu",
           "words": [
             "早饭|zao3 fan4",
@@ -1814,7 +1817,7 @@
           "id": "h1-l23",
           "title": "Lecker!",
           "goal": "Du kannst Essen loben, sagen, dass etwas zu teuer ist, und Gästen etwas anbieten.",
-          "scene": "Lenas Kurs geht mit Herrn Wang ins Restaurant. Alle probieren, loben das Essen und reden über die Preise.",
+          "scene": "Lenas Kurs geht mit Herrn Wang ins Restaurant.",
           "kind": "neu",
           "words": [
             "好吃|hao3 chi1",
@@ -1963,7 +1966,7 @@
           "id": "h1-l25",
           "title": "Wie spät ist es?",
           "goal": "Du kannst die Uhrzeit sagen und erzählen, wann du aufstehst und schlafen gehst.",
-          "scene": "Ein gewöhnlicher Tag: Von morgens bis abends schaut Lena immer wieder auf die Uhr. In der Pause erzählen sie und Xinyi, wann sie aufstehen und schlafen gehen.",
+          "scene": "Ein gewöhnlicher Tag: Lena schaut immer wieder auf die Uhr.",
           "kind": "neu",
           "words": [
             "现在|xian4 zai4",
@@ -2053,7 +2056,7 @@
           "id": "h1-l26",
           "title": "Welcher Tag ist heute?",
           "goal": "Du kannst nach Datum und Wochentag fragen und darauf antworten.",
-          "scene": "Samstag im Café: Lena und Xinyi schauen in den Kalender und planen die nächsten Tage.",
+          "scene": "Samstag im Café: Lena und Xinyi planen die nächsten Tage.",
           "kind": "neu",
           "words": [
             "今天|jin1 tian1",
@@ -2143,7 +2146,7 @@
           "id": "h1-l27",
           "title": "Wann?",
           "goal": "Du kannst fragen und sagen, wann etwas geschieht und wie lange etwas dauert.",
-          "scene": "Lena und Paul treffen sich früh am Morgen im Café. Paul erzählt von seiner Arbeit im Krankenhaus, Lena von ihren Plänen.",
+          "scene": "Früh am Morgen treffen sich Lena und Paul im Café.",
           "kind": "neu",
           "words": [
             "时候|shi2 hou5",
@@ -2232,7 +2235,7 @@
           "id": "h1-l28",
           "title": "Mein Alltag",
           "goal": "Du kannst von deinem Tagesablauf erzählen: Arbeit, Unterricht, Feierabend.",
-          "scene": "Nach dem Unterricht treffen Lena und Xinyi Haoran. Sie vergleichen ihren Alltag zwischen Arbeit, Uni und Feierabend.",
+          "scene": "Lena, Xinyi und Haoran vergleichen ihren Alltag.",
           "kind": "neu",
           "words": [
             "上班|shang4 ban1",
@@ -2384,7 +2387,7 @@
           "id": "h1-l30",
           "title": "Was kostet das?",
           "goal": "Du kannst nach Preisen fragen, Preise nennen und sagen, was du kaufen möchtest.",
-          "scene": "Samstagvormittag: Lena und Xinyi kaufen im Supermarkt ein und schauen danach in die Buchhandlung nebenan.",
+          "scene": "Lena und Xinyi kaufen im Supermarkt ein.",
           "kind": "neu",
           "words": [
             "买|mai3",
@@ -2471,7 +2474,7 @@
           "id": "h1-l31",
           "title": "Kleidung",
           "goal": "Du kannst über Kleidung sprechen, Dinge beschreiben und auf mehrere Dinge zeigen.",
-          "scene": "Lena und Xinyi suchen in einem kleinen Bekleidungsgeschäft neue Sachen aus und probieren an.",
+          "scene": "Lena und Xinyi probieren in einem Geschäft Kleidung an.",
           "kind": "neu",
           "words": [
             "衣服|yi1 fu5",
@@ -2560,7 +2563,7 @@
           "id": "h1-l32",
           "title": "Dinge und Tiere",
           "goal": "Du kannst über Haustiere und Geräte sprechen und sagen, was manche mögen.",
-          "scene": "Lena besucht Haoran zu Hause. Unter dem Tisch liegt seine Katze, und Haoran zeigt ihr sein neues Handy und Fotos von Tieren.",
+          "scene": "Lena besucht Haoran und seine Katze.",
           "kind": "neu",
           "words": [
             "手机|shou3 ji1",
@@ -2691,7 +2694,7 @@
           "id": "h1-l34",
           "title": "Was machst du gern?",
           "goal": "Du kannst über Hobbys sprechen: lesen, fernsehen, Musik, Filme und Schreiben.",
-          "scene": "Freitagabend im Wohnheim: Lena und Xinyi erzählen sich, was sie gern machen. Sie hören chinesische Lieder, und Xinyi schreibt Lena ein paar Zeichen auf.",
+          "scene": "Freitagabend im Wohnheim: Lena und Xinyi erzählen, was sie gern machen.",
           "kind": "neu",
           "words": [
             "看|kan4",
@@ -2723,7 +2726,8 @@
             "h1-l34-s10",
             "h1-l34-s11",
             "h1-l34-s12",
-            "h1-l34-s13"
+            "h1-l34-s13",
+            "h1-l34-s20"
           ],
           "practice": [
             "h1-l34-s14",
@@ -2732,7 +2736,6 @@
             "h1-l34-s17",
             "h1-l34-s18",
             "h1-l34-s19",
-            "h1-l34-s20",
             "h1-l34-s21",
             "h1-l34-s22",
             "h1-l34-s23"
@@ -2781,7 +2784,7 @@
           "id": "h1-l35",
           "title": "Was kannst du?",
           "goal": "Du kannst sagen, was du kannst und darfst, und Fragen stellen.",
-          "scene": "Tandem in der Unibibliothek: Lena und Xinyi erzählen, was sie, ihre Familien und Freunde können und welche Sprachen sie sprechen. Lena hat ein paar Fragen zu Zeichen.",
+          "scene": "Beim Tandem erzählen Lena und Xinyi, was sie können und welche Sprachen sie sprechen.",
           "kind": "neu",
           "words": [
             "会|hui4",
@@ -2816,7 +2819,8 @@
             "h1-l35-s11",
             "h1-l35-s12",
             "h1-l35-s25",
-            "h1-l35-s26"
+            "h1-l35-s26",
+            "h1-l35-s19"
           ],
           "practice": [
             "h1-l35-s13",
@@ -2825,7 +2829,6 @@
             "h1-l35-s16",
             "h1-l35-s17",
             "h1-l35-s18",
-            "h1-l35-s19",
             "h1-l35-s20",
             "h1-l35-s21",
             "h1-l35-s22",
@@ -2880,7 +2883,7 @@
           "id": "h1-l35a",
           "title": "Im Unterricht",
           "goal": "Du kannst im Unterricht sagen, dass du etwas nicht verstehst, nach der Bedeutung fragen und um langsameres Sprechen bitten.",
-          "scene": "Lenas Chinesischstunde bei Herrn Wang: Alle lesen im Buch, und Lena versteht ein Wort nicht. Sie fragt nach.",
+          "scene": "In Herrn Wangs Stunde versteht Lena ein Wort nicht.",
           "kind": "neu",
           "words": [],
           "extra": [
@@ -2956,7 +2959,7 @@
           "id": "h1-l36",
           "title": "Unterwegs",
           "goal": "Du kannst sagen, wie du irgendwo hinkommst, und fragen, wie man etwas sagt.",
-          "scene": "Paul holt Lena an der Uni ab, und sie fahren mit seinem Auto zu Haoran. Unterwegs reden sie darüber, wie man in Peking unterwegs ist und wie Lenas Eltern herkommen.",
+          "scene": "Paul fährt Lena mit dem Auto zu Haoran.",
           "kind": "neu",
           "words": [
             "坐|zuo4",
@@ -3042,7 +3045,7 @@
           "id": "h1-l37",
           "title": "Das Wetter",
           "goal": "Du kannst über das Wetter sprechen, nach Meinungen fragen und sagen, dass sich etwas verändert hat.",
-          "scene": "Samstagmorgen: Lena und Xinyi wollen in den Park. In Lenas Zimmer schauen sie nach dem Wetter, doch draußen ist es kalt, und es fängt an zu regnen.",
+          "scene": "Lena und Xinyi wollen in den Park, doch es fängt an zu regnen.",
           "kind": "neu",
           "words": [
             "天气|tian1 qi4",
@@ -3179,7 +3182,7 @@
           "id": "h1-l39",
           "title": "Was hast du gemacht?",
           "goal": "Du kannst erzählen, was du getan oder nicht getan hast, und sagen, was du weißt und meinst.",
-          "scene": "Sonntagmittag in der Mensa: Lena und Xinyi erzählen beim Essen, was sie am Wochenende gemacht haben. Danach sucht Lena ihr Handy.",
+          "scene": "Sonntag in der Mensa: Was haben Lena und Xinyi am Wochenende gemacht?",
           "kind": "neu",
           "words": [
             "见|jian4",
@@ -3272,7 +3275,7 @@
           "id": "h1-l40",
           "title": "Gerade jetzt",
           "goal": "Du kannst sagen, was gerade passiert, telefonieren und sagen, dass du krank bist.",
-          "scene": "Lena ist krank und wartet im Krankenhaus, in dem Paul arbeitet. Zwischendurch telefoniert sie mit Xinyi, die zu Hause beim Essen sitzt.",
+          "scene": "Lena ist krank und wartet im Krankenhaus, in dem Paul arbeitet.",
           "kind": "neu",
           "words": [
             "正在|zheng4 zai4",
@@ -3358,7 +3361,7 @@
           "id": "h1-l41",
           "title": "Lass uns …",
           "goal": "Du kannst Vorschläge machen, um etwas bitten, etwas geben und sagen, dass jemand etwas nicht tun soll.",
-          "scene": "Lena ist wieder gesund. Am Sonntag sind sie und Xinyi bei Paul zu Hause. Die Kinder spielen, und die Erwachsenen planen einen Ausflug.",
+          "scene": "Bei Paul zu Hause planen alle einen Ausflug.",
           "kind": "neu",
           "words": [
             "吧|ba5",
@@ -3457,7 +3460,7 @@
           "id": "h1-l42",
           "title": "Freunde und Familie",
           "goal": "Du kannst über Freundschaft und Liebe sprechen, zustimmen und sagen, mit wem du etwas tust.",
-          "scene": "Am Samstag machen Lena, Xinyi und Haoran mit Paul und seinen Kindern einen Ausflug in den Park. Dabei reden alle über Freunde und Familie.",
+          "scene": "Beim Ausflug in den Park reden alle über Freunde und Familie.",
           "kind": "neu",
           "words": [
             "对|dui4",
@@ -3485,11 +3488,11 @@
             "h1-l42-s09",
             "h1-l42-s10",
             "h1-l42-s11",
-            "h1-l42-s12"
+            "h1-l42-s12",
+            "h1-l42-s14"
           ],
           "practice": [
             "h1-l42-s13",
-            "h1-l42-s14",
             "h1-l42-s15",
             "h1-l42-s16",
             "h1-l42-s17",
