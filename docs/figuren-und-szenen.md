@@ -40,7 +40,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Einheiten 1 bis 3 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
+Stand: Einheiten 1 bis 4 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -73,14 +73,14 @@ Stand: Einheiten 1 bis 3 sind umgesetzt, die übrigen Einheiten sind geplant und
 | 17 Vorne und hinten | Xinyi erklärt Lena, was es rund um die Uni gibt: Läden, Restaurants, ein Kino und ein Krankenhaus. |
 | 18 Im Zimmer | Xinyi besucht Lena zum ersten Mal in ihrem Zimmer im Wohnheim. |
 
-### Einheit 4: Essen und Trinken (geplant)
+### Einheit 4: Essen und Trinken
 
 | Lektion | Szene |
 | --- | --- |
-| 20 Was isst du gern? | In der Mensa erzählen sich Lena und Xinyi, was sie gern essen und trinken. |
-| 21 Ich möchte … | Lena frühstückt mit Haoran in einem kleinen Lokal und bestellt. |
-| 22 Mahlzeiten | Xinyis Mutter kocht und fragt Lena, was sie morgens, mittags und abends isst. |
-| 23 Lecker! | Haoran lädt die anderen ins Restaurant ein. |
+| 20 Was isst du gern? | Mittags in der Mensa: Lena und Xinyi holen sich Essen und erzählen, was sie gern essen und trinken. |
+| 21 Ich möchte … | Sonntagmorgen in einem Frühstückslokal: Lena, Xinyi und Haoran bestellen bei der Bedienung. |
+| 22 Mahlzeiten | Xinyis Mutter kocht für Xinyi und Lena. In der Küche fragt sie Lena, was sie morgens, mittags und abends isst. |
+| 23 Lecker! | Lenas Kurs geht mit Herrn Wang ins Restaurant. Alle probieren, loben das Essen und reden über die Preise. |
 
 ### Einheit 5: Zeit und Alltag (geplant: Lenas Woche)
 

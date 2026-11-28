@@ -3223,15 +3223,16 @@
     },
     {
       "id": "h1-l20-s10",
-      "zh": "他不吃米饭。",
+      "zh": "你不吃米饭吗？",
       "words": [
-        "他|ta1",
+        "你|ni3",
         "不|bu4",
         "吃|chi1",
-        "米饭|mi3 fan4"
+        "米饭|mi3 fan4",
+        "吗|ma5"
       ],
-      "spoken": "ta1/bu4/chi1/mi3 fan4 .",
-      "de": "Er isst keinen Reis."
+      "spoken": "ni3/bu4/chi1/mi3 fan4/ma5 ?",
+      "de": "Isst du keinen Reis?"
     },
     {
       "id": "h1-l20-s11",
@@ -3277,16 +3278,17 @@
     },
     {
       "id": "h1-l20-s14",
-      "zh": "丽娜喜欢喝茶吗？",
+      "zh": "你也喜欢喝茶吗？",
       "words": [
-        "丽娜|li4 na4",
+        "你|ni3",
+        "也|ye3",
         "喜欢|xi3 huan5",
         "喝|he1",
         "茶|cha2",
         "吗|ma5"
       ],
-      "spoken": "li4 na4/xi3 huan5/he1/cha2/ma5 ?",
-      "de": "Trinkt Lena gern Tee?"
+      "spoken": "ni2/ye2/xi3 huan5/he1/cha2/ma5 ?",
+      "de": "Trinkst du auch gern Tee?"
     },
     {
       "id": "h1-l20-s15",
@@ -3316,45 +3318,42 @@
     },
     {
       "id": "h1-l20-s17",
-      "zh": "他是不是你哥哥？",
+      "zh": "这是不是饺子？",
       "words": [
-        "他|ta1",
+        "这|zhe4",
         "是|shi4",
         "不|bu4",
         "是|shi4",
-        "你|ni3",
-        "哥哥|ge1 ge5"
+        "饺子|jiao3 zi5"
       ],
-      "spoken": "ta1/shi4/bu5/shi4/ni3/ge1 ge5 ?",
-      "de": "Ist er dein älterer Bruder?"
+      "spoken": "zhe4/shi4/bu5/shi4/jiao3 zi5 ?",
+      "de": "Sind das Jiaozi?"
     },
     {
       "id": "h1-l20-s18",
-      "zh": "这家饭店有没有饺子？",
+      "zh": "这儿有没有饺子？",
       "words": [
-        "这|zhe4",
-        "家|jia1",
-        "饭店|fan4 dian4",
+        "这儿|zhe4 r5",
         "有|you3",
         "没有|mei2 you3",
         "饺子|jiao3 zi5"
       ],
-      "spoken": "zhe4/jia1/fan4 dian4/you3/mei2 you2/jiao3 zi5 ?",
-      "de": "Gibt es in diesem Restaurant Jiaozi?"
+      "spoken": "zhe4 r5/you3/mei2 you2/jiao3 zi5 ?",
+      "de": "Gibt es hier Jiaozi?"
     },
     {
       "id": "h1-l20-s19",
-      "zh": "你的房间大不大？",
+      "zh": "这儿的包子大不大？",
       "words": [
-        "你|ni3",
+        "这儿|zhe4 r5",
         "的|de5",
-        "房间|fang2 jian1",
+        "包子|bao1 zi5",
         "大|da4",
         "不|bu4",
         "大|da4"
       ],
-      "spoken": "ni3/de5/fang2 jian1/da4/bu5/da4 ?",
-      "de": "Ist dein Zimmer groß?"
+      "spoken": "zhe4 r5/de5/bao1 zi5/da4/bu5/da4 ?",
+      "de": "Sind die Baozi hier groß?"
     },
     {
       "id": "h1-l20-s20",
@@ -3482,15 +3481,15 @@
     },
     {
       "id": "h1-l21-s07",
-      "zh": "我要学汉语。",
+      "zh": "我要吃包子。",
       "words": [
         "我|wo3",
         "要|yao4",
-        "学|xue2",
-        "汉语|han4 yu3"
+        "吃|chi1",
+        "包子|bao1 zi5"
       ],
-      "spoken": "wo3/yao4/xue2/han4 yu3 .",
-      "de": "Ich will Chinesisch lernen."
+      "spoken": "wo3/yao4/chi1/bao1 zi5 .",
+      "de": "Ich will Baozi essen."
     },
     {
       "id": "h1-l21-s08",
@@ -3557,7 +3556,8 @@
         "牛奶|niu2 nai3"
       ],
       "spoken": "ma1 ma5 , wo3/yao4/he1/niu2 nai3 .",
-      "de": "Mama, ich will Milch trinken."
+      "de": "Mama, ich will Milch trinken.",
+      "note": "Ein Kind am Nachbartisch."
     },
     {
       "id": "h1-l21-s13",
@@ -3709,7 +3709,7 @@
         "饭|fan4"
       ],
       "spoken": "wo3 men5/zhong1 wu3/zai4/xue2 xiao4/chi1/fan4 .",
-      "de": "Mittags essen wir in der Schule."
+      "de": "Mittags essen wir an der Uni."
     },
     {
       "id": "h1-l22-s04",
@@ -3921,7 +3921,7 @@
         "晚饭|wan3 fan4"
       ],
       "spoken": "wo3/zai4/xue2 xiao4/chi1/wu3 fan4 , zai4/jia1/chi1/wan3 fan4 .",
-      "de": "Zu Mittag esse ich in der Schule, zu Abend zu Hause."
+      "de": "Zu Mittag esse ich an der Uni, zu Abend zu Hause."
     },
     {
       "id": "h1-l22-s20",
@@ -4124,16 +4124,16 @@
     },
     {
       "id": "h1-l23-s14",
-      "zh": "你家真大！",
+      "zh": "这家饭店真大！",
       "words": [
-        "你|ni3",
+        "这|zhe4",
         "家|jia1",
+        "饭店|fan4 dian4",
         "真|zhen1",
         "大|da4"
       ],
-      "spoken": "ni3/jia1/zhen1/da4 !",
-      "de": "Eure Wohnung ist echt groß!",
-      "lit": "Dein Zuhause ist wirklich groß!"
+      "spoken": "zhe4/jia1/fan4 dian4/zhen1/da4 !",
+      "de": "Dieses Restaurant ist echt groß!"
     },
     {
       "id": "h1-l23-s15",
@@ -4149,21 +4149,17 @@
     },
     {
       "id": "h1-l23-s16",
-      "zh": "我有一个哥哥，还有一个妹妹。",
+      "zh": "这儿有饺子，还有包子。",
       "words": [
-        "我|wo3",
+        "这儿|zhe4 r5",
         "有|you3",
-        "一|yi1",
-        "个|ge4",
-        "哥哥|ge1 ge5",
+        "饺子|jiao3 zi5",
         "还|hai2",
         "有|you3",
-        "一|yi1",
-        "个|ge4",
-        "妹妹|mei4 mei5"
+        "包子|bao1 zi5"
       ],
-      "spoken": "wo2/you3/yi2/ge5/ge1 ge5 , hai2/you3/yi2/ge5/mei4 mei5 .",
-      "de": "Ich habe einen älteren Bruder und außerdem eine jüngere Schwester."
+      "spoken": "zhe4 r5/you2/jiao3 zi5 , hai2/you3/bao1 zi5 .",
+      "de": "Hier gibt es Jiaozi und außerdem Baozi."
     },
     {
       "id": "h1-l23-s17",
@@ -4178,15 +4174,16 @@
     },
     {
       "id": "h1-l23-s18",
-      "zh": "这个苹果有点儿大。",
+      "zh": "这儿的茶有点儿贵。",
       "words": [
-        "这个|zhe4 ge5",
-        "苹果|ping2 guo3",
+        "这儿|zhe4 r5",
+        "的|de5",
+        "茶|cha2",
         "有点儿|you3 dian3 r5",
-        "大|da4"
+        "贵|gui4"
       ],
-      "spoken": "zhe4 ge5/ping2 guo3/you2 dian3 r5/da4 .",
-      "de": "Dieser Apfel ist etwas zu groß."
+      "spoken": "zhe4 r5/de5/cha2/you2 dian3 r5/gui4 .",
+      "de": "Der Tee hier ist etwas teuer."
     },
     {
       "id": "h1-l23-s19",
