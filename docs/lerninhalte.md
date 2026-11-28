@@ -108,7 +108,7 @@ Die HSK-Stufen bestimmen Reihenfolge und Umfang. Manche Szenen brauchen trotzdem
 - Nur Wörter vorziehen, keine Grammatik: Ein vorgezogenes Wort muss im Satzbau der Stufe funktionieren (一起 in HSK 1 ja, 还是 für Oder-Fragen nein, weil das HSK-2-Grammatik ist). Ausnahme ist eine feste Wendung mit kurzer Erklärung.
 - Grenzen, von der Inhaltsprüfung kontrolliert: Vorgezogene HSK-Wörter und Zusatzwörter der Art `wort` höchstens 10 % der Wortliste je Stufe (HSK 1: 30) und höchstens 3 je Lektion. Länder, Städte und Sprachen (`ort`, `sprache`) höchstens 20 je Stufe. Namen ohne Grenze.
 - Ausnahmen von der Grenze je Lektion (bis 5) stehen mit Grund in `scripts/content/extra-exceptions.json`. Ausnahmen und höhere Grenzen gibt der Nutzer frei, weil sie die Prüfung lockern.
-- Die App zeigt beim neuen Wort die eigentliche HSK-Stufe oder „Zusatzwort“. XP zählen pro Lektion, Zusatzwörter ändern daran nichts. Ein vorgezogenes Wort gilt ab seiner Lektion als bekannt und wird in seiner eigenen Stufe nicht noch einmal eingeführt.
+- Die App zeigt beim neuen Wort die eigentliche HSK-Stufe, bei einem vorgezogenen Wort mit dem Zusatz „vorgezogen“ (HSK 2 · vorgezogen), sonst „Zusatzwort“. Der Tab „Wörter“ findet Zusatzwörter mit dem Abzeichen „Zusatzwort“, getrennt vom ungeprüften Wörterbuch. Im Test fragt die App Namen (`k: name`) nicht als eigenes Wort ab, sie kommen dort nur in Sätzen vor. XP zählen pro Lektion, Zusatzwörter ändern daran nichts. Ein vorgezogenes Wort gilt ab seiner Lektion als bekannt und wird in seiner eigenen Stufe nicht noch einmal eingeführt.
 - Aufnahmen: Alle HSK-Wörter haben schon eine; neue Zusatzwörter brauchen eine eigene in der Audiodatenbank.
 
 ## toene.json

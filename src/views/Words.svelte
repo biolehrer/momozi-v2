@@ -1,57 +1,35 @@
 <script lang="ts">
-  // Wörter nachschlagen. HSK-Wörter sind von Hand geprüft und nach Gebrauch gewichtet; Treffer aus dem
-  // Wörterbuch (HanDeDict) sind es nicht und werden deshalb sichtbar als „ungeprüft“ gekennzeichnet.
+  // Wörter nachschlagen. Geprüft sind die HSK-Wörter (von Hand geprüft und nach Gebrauch gewichtet) und die
+  // Zusatzwörter aus content/extra-words.json (Namen, Länder, Sprachen und einzelne Wörter außerhalb der HSK-Listen,
+  // Abzeichen „Zusatzwort“). Treffer aus dem Wörterbuch (HanDeDict) sind es nicht: Sie stehen getrennt darunter und
+  // sind sichtbar als „ungeprüft“ gekennzeichnet. Suche und Reihenfolge: lib/words.ts.
   import Header from '../components/Header.svelte'
   import Pinyin from '../components/Pinyin.svelte'
-  import { loadDict, loadWordList } from '../lib/data'
-  import { searchKey } from '../lib/pinyin'
-  import { app } from '../lib/state.svelte'
-  import { wordKey, type Word } from '../lib/types'
+  import { course } from '../lib/course.svelte'
+  import { loadDict } from '../lib/data'
+  import { wordKey } from '../lib/types'
+  import { levelBadge, reviewedWords, searchWords, type WordHit } from '../lib/words'
 
-  interface Hit {
-    w: Word
-    level?: number
-  }
+  const data = course.data!
+  /** geprüfte Wörter nach Stufe; Zusatzwörter haben keine eigene und stehen bei der Stufe ihrer ersten Lektion */
+  const reviewed = reviewedWords(data.words, data.wordLevel, data.path)
 
   let q = $state('')
-  let hsk = $state<Hit[]>([])
-  let dict = $state<Hit[] | null>(null)
+  const raw = $derived(q.trim())
+  const hits = $derived(raw ? searchWords(reviewed, raw) : [])
+  /** Treffer im Wörterbuch, gelten nur für die Eingabe, mit der gesucht wurde */
+  let dict = $state.raw<{ q: string; hits: WordHit[] } | null>(null)
+  const dictHits = $derived(dict && dict.q === raw ? dict.hits : null)
   let dictBusy = $state(false)
 
-  const all = Promise.all(app.wordLists.map(async (l) => (await loadWordList(l.id)).words.map((w) => ({ w, level: l.level }))))
-
-  function matches(w: Word, raw: string, key: string): boolean {
-    if (w.s.includes(raw)) return true
-    if (key && searchKey(w.n) === key) return true
-    const m = raw.toLowerCase()
-    return m.length > 1 && (w.m.toLowerCase().includes(m) || !!w.x?.toLowerCase().includes(m))
-  }
-
-  $effect(() => {
-    const raw = q.trim()
-    dict = null
-    if (!raw) {
-      hsk = []
-      return
-    }
-    const key = searchKey(raw)
-    void all.then((lists) => {
-      if (q.trim() === raw) hsk = lists.flat().filter((h) => matches(h.w, raw, key)).slice(0, 100)
-    })
-  })
-
   async function searchDict() {
-    const raw = q.trim()
-    if (!raw) return
+    const query = raw
+    if (!query) return
     dictBusy = true
     try {
-      const key = searchKey(raw)
-      const known = new Set(hsk.map((h) => wordKey(h.w)))
       const entries = await loadDict()
-      dict = entries
-        .map(([s, n, m]): Hit => ({ w: { s, n, m } }))
-        .filter((h) => !known.has(wordKey(h.w)) && matches(h.w, raw, key))
-        .slice(0, 100)
+      const unknown = entries.map(([s, n, m]): WordHit => ({ w: { s, n, m } })).filter((h) => !data.words.has(wordKey(h.w)))
+      dict = { q: query, hits: searchWords(unknown, query) }
     } finally {
       dictBusy = false
     }
@@ -63,30 +41,30 @@
 <div class="page no-dock stack">
   <input class="input" type="search" placeholder="Zeichen, Pinyin oder Deutsch" bind:value={q} />
 
-  {#if hsk.length}
+  {#if hits.length}
     <div class="list">
-      {#each hsk as h (wordKey(h.w))}
+      {#each hits as h (wordKey(h.w))}
         <div class="list-item">
           <span class="zh word">{h.w.s}</span>
           <span class="grow">
             <span class="muted small block"><Pinyin n={h.w.n} /></span>
             <span class="block">{h.w.m}</span>
           </span>
-          <span class="badge good">HSK {h.level}</span>
+          <span class="badge good">{levelBadge(h.level)}</span>
         </div>
       {/each}
     </div>
-  {:else if q.trim()}
-    <p class="muted">Kein HSK-Wort gefunden.</p>
+  {:else if raw}
+    <p class="muted">Kein geprüftes Wort gefunden.</p>
   {/if}
 
-  {#if q.trim() && dict === null}
+  {#if raw && dictHits === null}
     <button class="btn" disabled={dictBusy} onclick={searchDict}>{dictBusy ? 'Lädt …' : 'Auch im Wörterbuch suchen'}</button>
   {/if}
-  {#if dict}
+  {#if dictHits}
     <p class="muted small">Wörterbuch (HanDeDict): Bedeutungen nicht von Hand geprüft und nicht nach Gebrauch sortiert.</p>
     <div class="list">
-      {#each dict as h (wordKey(h.w))}
+      {#each dictHits as h (wordKey(h.w))}
         <div class="list-item">
           <span class="zh word">{h.w.s}</span>
           <span class="grow">

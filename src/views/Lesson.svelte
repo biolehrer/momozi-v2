@@ -262,7 +262,7 @@
         {@const ex = shown.ex}
         <div class="card-in">
           {#if ex.kind === 'word-intro'}
-            <WordIntro key={ex.key} onnext={seen} />
+            <WordIntro key={ex.key} lessonLevel={lesson?.level} onnext={seen} />
           {:else if ex.kind === 'word-choice'}
             <WordChoice {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'pairs'}
