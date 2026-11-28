@@ -5,7 +5,7 @@
 //   content/hsk1/lessons.json    Einheiten und Lektionen in Pfad-Reihenfolge
 //   content/hsk1/sentences.json  Sätze
 //   content/hsk1/grammar.json    Grammatikpunkte
-//   content/extra-words.json     Wörter außerhalb der HSK-Listen (Namen, Länder …), gleiche Form wie HSK-Wörter
+//   content/extra-words.json     Wörter außerhalb der HSK-Listen (Namen, Länder …), Form wie HSK-Wörter plus Art (k)
 // Wörter werden überall mit ihrem Schlüssel angegeben (wordKey in types.ts: "你好|ni3 hao3").
 // Kurzfassung mit Beispielen: README, Abschnitt „Lerninhalte“.
 import type { Word } from './types.ts'
@@ -39,7 +39,10 @@ export interface Lesson {
   kind: LessonKind
   /** neue HSK-Wörter (Schlüssel) */
   words: string[]
-  /** weitere neue Wörter: aus anderen HSK-Stufen oder aus extra-words.json */
+  /**
+   * weitere neue Wörter: aus anderen HSK-Stufen (vorgezogen) oder aus extra-words.json. Grenzen je Lektion und Stufe:
+   * docs/lerninhalte.md, „Zusatzwortschatz“
+   */
   extra?: string[]
   /** neue Grammatikpunkte (IDs) */
   grammar: string[]
@@ -123,9 +126,18 @@ export interface GrammarFile {
   grammar: GrammarPoint[]
 }
 
+/**
+ * Art eines Zusatzworts (Feld `k`): Personenname, Ort (Land, Stadt, Kontinent außerhalb der HSK-Listen), Sprache oder
+ * sonstiges Wort. Die Art entscheidet, gegen welche Grenze das Wort zählt (docs/lerninhalte.md, „Zusatzwortschatz“).
+ */
+export type ExtraKind = 'name' | 'ort' | 'sprache' | 'wort'
+export const EXTRA_KINDS: readonly ExtraKind[] = ['name', 'ort', 'sprache', 'wort']
+
+export type ExtraWord = Word & { k: ExtraKind }
+
 export interface ExtraWordsFile {
   reviewed?: Reviewed
-  words: Word[]
+  words: ExtraWord[]
 }
 
 /**

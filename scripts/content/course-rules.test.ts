@@ -38,6 +38,10 @@ const readings = buildReadings([
   ['罗', 'luo2', 'Netz'],
   ['德', 'de2', 'Tugend'],
   ['国', 'guo2', 'Land'],
+  ['杯', 'bei1', 'Becher'],
+  ['没', 'mei2', 'nicht'],
+  ['茶', 'cha2', 'Tee'],
+  ['北京', 'bei3 jing1', 'Peking'],
 ])
 const R = { by: 'Claude', date: '2026-11-28' }
 const TODAY = '2026-11-28'
@@ -169,10 +173,19 @@ function course(): Course {
         },
       ],
     },
-    extra: { reviewed: R, words: [{ s: '保罗', n: 'Bao3 luo2', m: 'Paul (Vorname)' }] },
+    extra: {
+      reviewed: R,
+      words: [
+        { s: '保罗', n: 'Bao3 luo2', m: 'Paul (Vorname)', k: 'name' },
+        { s: '北京', n: 'Bei3 jing1', m: 'Peking', k: 'ort' },
+        { s: '杯', n: 'bei1', m: 'Zählwort für Getränke', k: 'wort' },
+        { s: '没', n: 'mei2', m: 'nicht (getan haben)', k: 'wort' },
+        { s: '茶', n: 'cha2', m: 'Tee', k: 'wort' },
+      ],
+    },
   }
 }
-function run(c: Course, today = TODAY) {
+function run(c: Course, today = TODAY, extraExceptions?: unknown) {
   const input: CourseInput = {
     levels: [
       {
@@ -183,6 +196,7 @@ function run(c: Course, today = TODAY) {
       },
     ],
     extra: { file: 'content/extra-words.json', data: c.extra },
+    extraExceptions: extraExceptions === undefined ? undefined : { file: 'scripts/content/extra-exceptions.json', data: extraExceptions },
     hsk,
     readings,
     today,
@@ -200,7 +214,7 @@ describe('checkCourse', () => {
   it('ein korrekter Kurs besteht', () => {
     const r = run(course())
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('3 Lektionen in 1 Einheiten, 4 Sätze, 1 Grammatikpunkte, 1 Zusatzwörter')
+    expect(r.summary).toBe('3 Lektionen in 1 Einheiten, 4 Sätze, 1 Grammatikpunkte, 5 Zusatzwörter')
     expect(r.notes).toContain('HSK 1: 8 von 20 Wörtern in Lektionen eingeführt')
   })
 
@@ -321,8 +335,49 @@ describe('checkCourse', () => {
     c.extra.words.push({ s: '你', n: 'ni3', m: 'du' })
     expectProblem(c, 'steht schon in der Wortliste HSK 1')
     c = course()
-    c.extra.words.push({ s: '德国', n: 'De2 guo2' })
+    c.extra.words.push({ s: '德国', n: 'De2 guo2', k: 'ort' })
     expectProblem(c, 'Bedeutung (m) fehlt')
+  })
+
+  it('Zusatzwortschatz: Art jedes Zusatzworts', () => {
+    let c = course()
+    delete c.extra.words[0].k
+    expectProblem(c, '保罗: Art (k) fehlt oder ist unbekannt')
+    c = course()
+    c.extra.words[1].k = 'stadt'
+    expectProblem(c, '北京: Art (k) fehlt oder ist unbekannt')
+  })
+
+  it('Zusatzwortschatz: Grenzen je Lektion und Stufe, Namen und Orte zählen nicht mit', () => {
+    // HSK 1 hat im Test 20 Wörter: 2 vorgezogene oder Zusatzwörter erlaubt
+    let c = course()
+    lesson(c, 0).extra = ['保罗|bao3 luo2', '北京|bei3 jing1', '杯|bei1']
+    let r = run(c)
+    expect(r.problems).toEqual([])
+    expect(r.notes).toContain('HSK 1: Zusatzwortschatz 2 von 2, Länder, Städte und Sprachen 1 von 20')
+    c = course()
+    lesson(c, 1).extra = ['姓|xing4', '杯|bei1', '没|mei2']
+    r = run(c)
+    expect(r.problems.join('\n')).toContain('HSK 1: 3 vorgezogene oder Zusatzwörter, erlaubt sind 2 (10 % der Wortliste)')
+    expect(r.problems.join('\n')).not.toContain('je Lektion')
+    lesson(c, 1).extra = ['姓|xing4', '杯|bei1', '没|mei2', '茶|cha2']
+    expectProblem(c, 'h1-l02: 4 vorgezogene oder Zusatzwörter, erlaubt sind 3 je Lektion: 姓|xing4, 杯|bei1, 没|mei2, 茶|cha2')
+  })
+
+  it('Zusatzwortschatz: Ausnahmen je Lektion', () => {
+    const c = course()
+    lesson(c, 1).extra = ['姓|xing4', '杯|bei1', '没|mei2', '茶|cha2']
+    const ex = (lessons: unknown[]) => ({ _hinweis: 'Test', lessons })
+    let r = run(c, TODAY, ex([{ lesson: 'h1-l02', limit: 4, reason: 'Unterrichtslektion' }]))
+    expect(r.problems.join('\n')).not.toContain('je Lektion')
+    r = run(c, TODAY, ex([{ lesson: 'h1-l02', limit: 6, reason: 'zu viel' }]))
+    expect(r.problems.join('\n')).toContain('limit muss eine ganze Zahl über 3 und höchstens 5 sein')
+    r = run(c, TODAY, ex([{ lesson: 'h1-l02', limit: 4 }]))
+    expect(r.problems.join('\n')).toContain('reason fehlt')
+    r = run(c, TODAY, ex([{ lesson: 'h1-l09', limit: 4, reason: 'gibt es nicht' }]))
+    expect(r.problems.join('\n')).toContain('Lektion „h1-l09“ gibt es nicht')
+    r = run(course(), TODAY, ex([{ lesson: 'h1-l02', limit: 4, reason: 'unnötig' }]))
+    expect(r.problems.join('\n')).toContain('Ausnahme für h1-l02 ist nicht nötig')
   })
 
   it('Lückenübungen', () => {
