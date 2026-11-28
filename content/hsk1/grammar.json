@@ -83,6 +83,7 @@
         "Auf 谢谢 (danke) antwortet man mit 不客气 (gern geschehen, wörtlich etwa „sei nicht so förmlich“). Wem man dankt, steht dahinter: 谢谢你, 谢谢您, 谢谢老师.",
         "对不起 heißt „Entschuldigung“ oder „Es tut mir leid“. Man sagt es, wenn man jemandem Unannehmlichkeiten bereitet hat. Die Antwort ist 没关系 (macht nichts) oder umgangssprachlich 没事 (schon gut).",
         "没事 heißt auch „mir fehlt nichts“: 我没事。 Mir geht es gut, mir ist nichts passiert.",
+        "不好意思 (bù hǎoyìsi) ist eine leichtere Entschuldigung. Es drückt aus, dass einem etwas unangenehm ist, etwa wenn man zu spät kommt oder jemanden stört. Auch darauf antwortet man mit 没关系 oder 没事.",
         "Achte auf die leichten Silben: Die zweite Silbe von 谢谢 (xièxie), 客气 (kèqi) und 关系 (guānxi) und das 不 in 对不起 (duìbuqǐ) werden im neutralen Ton gesprochen. In 不客气 klingt 不 wie bú, weil ein 4. Ton folgt; die Regel dazu kommt bald."
       ],
       "patterns": [
@@ -93,6 +94,10 @@
         {
           "form": "对不起！ – 没关系！/ 没事！",
           "de": "Entschuldigung! – Macht nichts! / Schon gut!"
+        },
+        {
+          "form": "不好意思！ – 没关系！",
+          "de": "Tut mir leid! – Macht nichts!"
         }
       ],
       "examples": [
@@ -100,7 +105,8 @@
         "h1-l02-s03",
         "h1-l02-s04",
         "h1-l02-s05",
-        "h1-l02-s06"
+        "h1-l02-s06",
+        "h1-l02-s16"
       ],
       "pitfalls": [
         "Um eine fremde Person etwas zu fragen, beginnt man meist mit 请问 („Darf ich fragen …“, kommt später), nicht mit 对不起.",
@@ -514,6 +520,46 @@
       "pitfalls": [
         "Kein 是 vor dem Eigenschaftswort: 我很好, nicht 我是好 oder 我是很好.",
         "你好吗？ ist eine Lehrbuchfrage. Im Alltag fragt man so eher Bekannte, die man länger nicht gesehen hat."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g81",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Länder",
+      "title": "Länder, Nationalitäten und Kontinente",
+      "summary": "Land + 人 ergibt die Nationalität: 美国人 Amerikaner(in). Viele Ländernamen enden auf 国 „Land“.",
+      "explain": [
+        "Die Nationalität bildet man immer gleich: Land + 人 „Mensch“. 美国人 Amerikaner(in), 日本人 Japaner(in), 瑞士人 Schweizer(in). Bei Kontinenten genauso: 欧洲人 Europäer(in), 亚洲人 Asiat(in).",
+        "Viele Ländernamen bestehen aus einer Silbe, die an den Namen erinnert, und 国 „Land“: 德国 (Dé von Deutsch), 美国 (Měi von A-me-rika), 英国 (Yīng von English), 法国 (Fǎ von France). 中国 ist anders: Es heißt wörtlich „Land der Mitte“.",
+        "Andere Namen ahmen nur den Klang nach und haben kein 国: 意大利 Yìdàlì, 西班牙 Xībānyá, 俄罗斯 Éluósī, 奥地利 Àodìlì, 瑞士 Ruìshì. Die Zeichen stehen hier nur für ihren Klang. 日本 heißt wörtlich „Ursprung der Sonne“, wie der japanische Name des Landes.",
+        "洲 (zhōu) heißt „Kontinent“: 欧洲 Europa, 亚洲 Asien. Mit „Amerika“ meint man im Deutschen meist die USA, und das ist 美国. Der Kontinent Amerika heißt 美洲 (Měizhōu)."
+      ],
+      "patterns": [
+        {
+          "form": "Land + 人",
+          "de": "Nationalität: 美国人 Amerikaner(in)"
+        },
+        {
+          "form": "Kontinent + 人",
+          "de": "欧洲人 Europäer(in), 亚洲人 Asiat(in)"
+        },
+        {
+          "form": "你是哪国人？ – 我是 + Land + 人。",
+          "de": "Woher kommst du? – Ich bin …"
+        }
+      ],
+      "examples": [
+        "h1-l06a-s02",
+        "h1-l06a-s10",
+        "h1-l06a-s11"
+      ],
+      "pitfalls": [
+        "Das 人 nicht vergessen: 我是美国人 heißt „Ich bin Amerikaner“, 我是美国 dagegen „Ich bin die USA“.",
+        "Namen ohne 国 bekommen auch keines: 意大利人, nicht 意大利国人."
       ],
       "level": 1,
       "reviewed": {
@@ -2332,7 +2378,7 @@
         "Nach 问 „fragen“ kann zuerst die gefragte Person und dann die Frage stehen: 我明天问王老师这个问题。 wörtlich „ich frage morgen Herrn Wang diese Frage“.",
         "Die Reihenfolge ist immer Person vor Sache. Ein Wort für „dem“ oder „der“ gibt es nicht.",
         "问题 heißt „Frage“ und auch „Problem“: 我有一个问题。 Ich habe eine Frage.",
-        "Das Verb 给 „geben“ funktioniert genauso; es kommt in Lektion 41."
+        "Das Verb 给 „geben“ funktioniert genauso; es kommt in Lektion 43."
       ],
       "patterns": [
         {
@@ -2470,7 +2516,7 @@
         "了 (le) am Ende eines Satzes sagt: „Etwas ist jetzt anders als vorher.“ 下雨了。 Es regnet (jetzt, vorher nicht). 德国下雪了。 In Deutschland schneit es jetzt.",
         "Bei Adjektiven heißt das „… geworden“: 天气冷了。 Es ist kalt geworden. 雨小了。 Der Regen hat nachgelassen.",
         "Auch bei Uhrzeit und Alter: 八点了。 Es ist schon acht. 我弟弟八岁了。 Mein kleiner Bruder ist jetzt acht.",
-        "Das 了 in 太好了 gehört zum Ausruf. Ein anderes 了 direkt nach dem Verb („erledigt“) kommt in Lektion 39."
+        "Das 了 in 太好了 gehört zum Ausruf. Ein anderes 了 direkt nach dem Verb („erledigt“) kommt in Lektion 41."
       ],
       "patterns": [
         {
@@ -2495,6 +2541,50 @@
       ],
       "pitfalls": [
         "Nicht jedes deutsche „ist“ braucht 了: 今天很冷 beschreibt nur, 今天冷了 sagt, dass es kälter geworden ist."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g82",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Unterrichtssprache",
+      "title": "Im Unterricht: 懂, 什么意思 und 请说慢一点儿",
+      "summary": "Mit 是什么意思？ fragt man nach der Bedeutung, mit 请说慢一点儿 bittet man darum, langsamer zu sprechen.",
+      "explain": [
+        "Aufforderungen im Unterricht beginnen mit 请 „bitte“ und dem Verb: 请打开书。 Schlagt die Bücher auf. Die Seite ist eine Ordnungszahl mit 第: 第五页 „die fünfte Seite“, also Seite fünf. Gefragt wird mit 第几页？",
+        "Nach der Bedeutung fragt man mit 是什么意思？: 这个字是什么意思？ Was bedeutet dieses Zeichen? 意思 (yìsi, die zweite Silbe im neutralen Ton) heißt „Bedeutung, Sinn“.",
+        "懂 (dǒng) heißt „verstehen“: 我不懂。 Ich verstehe das nicht. Lehrkräfte fragen oft 懂不懂？ 认识 heißt dagegen „kennen“: 我不认识这个字。 Ich kenne dieses Zeichen nicht.",
+        "请说慢一点儿 ist eine feste Wendung: Bitte sprechen Sie etwas langsamer. Steht 一点儿 hinter einem Eigenschaftswort, heißt das „etwas …er“: 慢一点儿 etwas langsamer. 有点儿 vor dem Eigenschaftswort klingt dagegen nach Kritik: 有点儿贵 etwas (zu) teuer. Mehr dazu in HSK 2."
+      ],
+      "patterns": [
+        {
+          "form": "请 + Verb …",
+          "de": "Bitte …"
+        },
+        {
+          "form": "… 是什么意思？",
+          "de": "Was bedeutet …?"
+        },
+        {
+          "form": "第 + Zahl + 页",
+          "de": "Seite …"
+        },
+        {
+          "form": "请说慢一点儿。",
+          "de": "Bitte sprechen Sie etwas langsamer."
+        }
+      ],
+      "examples": [
+        "h1-l35a-s01",
+        "h1-l35a-s06",
+        "h1-l35a-s07"
+      ],
+      "pitfalls": [
+        "Nicht 请说一点儿慢: 一点儿 steht hinter dem Eigenschaftswort.",
+        "懂 und 认识 nicht verwechseln: Ein Zeichen, das man kennt, 认识 man; was man verstanden hat, 懂 man."
       ],
       "level": 1,
       "reviewed": {
