@@ -2100,14 +2100,14 @@
     },
     {
       "id": "h1-l14-s03",
-      "zh": "老师在哪里？",
+      "zh": "浩然在哪里？",
       "words": [
-        "老师|lao3 shi1",
+        "浩然|hao4 ran2",
         "在|zai4",
         "哪里|na3 li3"
       ],
-      "spoken": "lao3 shi1/zai4/na2 li5 ?",
-      "de": "Wo ist die Lehrerin?"
+      "spoken": "hao4 ran2/zai4/na2 li5 ?",
+      "de": "Wo ist Haoran?"
     },
     {
       "id": "h1-l14-s04",
@@ -2134,14 +2134,17 @@
     },
     {
       "id": "h1-l14-s06",
-      "zh": "我去学校。",
+      "zh": "我去你那儿。",
       "words": [
         "我|wo3",
         "去|qu4",
-        "学校|xue2 xiao4"
+        "你|ni3",
+        "那儿|na4 r5"
       ],
-      "spoken": "wo3/qu4/xue2 xiao4 .",
-      "de": "Ich gehe zur Schule."
+      "spoken": "wo3/qu4/ni3/na4 r5 .",
+      "de": "Ich komme zu dir.",
+      "lit": "Ich gehe dein dort.",
+      "note": "Eine Person ist kein Ort: Wer zu jemandem geht, sagt 我去你那儿."
     },
     {
       "id": "h1-l14-s07",
@@ -2216,7 +2219,8 @@
         "学校|xue2 xiao4"
       ],
       "spoken": "wo3/bu2/zai4/jia1 , wo3/zai4/xue2 xiao4 .",
-      "de": "Ich bin nicht zu Hause, ich bin in der Schule."
+      "de": "Ich bin nicht zu Hause, ich bin an der Uni.",
+      "note": "学校 heißt Schule, Studierende meinen damit aber auch ihre Uni."
     },
     {
       "id": "h1-l14-s13",
@@ -2245,14 +2249,13 @@
     },
     {
       "id": "h1-l14-s15",
-      "zh": "你哥哥呢？",
+      "zh": "欣怡呢？",
       "words": [
-        "你|ni3",
-        "哥哥|ge1 ge5",
+        "欣怡|xin1 yi2",
         "呢|ne5"
       ],
-      "spoken": "ni3/ge1 ge5/ne5 ?",
-      "de": "Wo ist dein älterer Bruder?"
+      "spoken": "xin1 yi2/ne5 ?",
+      "de": "Wo ist Xinyi?"
     },
     {
       "id": "h1-l15-s01",
@@ -2282,15 +2285,14 @@
     },
     {
       "id": "h1-l15-s03",
-      "zh": "我妈妈是医生。",
+      "zh": "我是医生。",
       "words": [
         "我|wo3",
-        "妈妈|ma1 ma5",
         "是|shi4",
         "医生|yi1 sheng1"
       ],
-      "spoken": "wo3/ma1 ma5/shi4/yi1 sheng1 .",
-      "de": "Meine Mutter ist Ärztin."
+      "spoken": "wo3/shi4/yi1 sheng1 .",
+      "de": "Ich bin Arzt."
     },
     {
       "id": "h1-l15-s04",
@@ -2342,15 +2344,16 @@
     },
     {
       "id": "h1-l15-s08",
-      "zh": "我住在北京。",
+      "zh": "我住在学校。",
       "words": [
         "我|wo3",
         "住|zhu4",
         "在|zai4",
-        "北京|bei3 jing1"
+        "学校|xue2 xiao4"
       ],
-      "spoken": "wo3/zhu4/zai4/bei3 jing1 .",
-      "de": "Ich wohne in Peking."
+      "spoken": "wo3/zhu4/zai4/xue2 xiao4 .",
+      "de": "Ich wohne an der Uni.",
+      "note": "Lena wohnt im Wohnheim auf dem Campus."
     },
     {
       "id": "h1-l15-s09",
@@ -2380,20 +2383,20 @@
     },
     {
       "id": "h1-l15-s11",
-      "zh": "我爸爸也是医生，他在医院工作。",
+      "zh": "李女士也是医生，她在医院工作。",
       "words": [
-        "我|wo3",
-        "爸爸|ba4 ba5",
+        "李|li3",
+        "女士|nv3 shi4",
         "也|ye3",
         "是|shi4",
         "医生|yi1 sheng1",
-        "他|ta1",
+        "她|ta1",
         "在|zai4",
         "医院|yi1 yuan4",
         "工作|gong1 zuo4"
       ],
-      "spoken": "wo3/ba4 ba5/ye3/shi4/yi1 sheng1 , ta1/zai4/yi1 yuan4/gong1 zuo4 .",
-      "de": "Mein Vater ist auch Arzt, er arbeitet im Krankenhaus."
+      "spoken": "li2/nv3 shi4/ye3/shi4/yi1 sheng1 , ta1/zai4/yi1 yuan4/gong1 zuo4 .",
+      "de": "Frau Li ist auch Ärztin, sie arbeitet im Krankenhaus."
     },
     {
       "id": "h1-l15-s12",
@@ -2423,29 +2426,31 @@
     },
     {
       "id": "h1-l15-s14",
-      "zh": "我哥哥住在中国。",
+      "zh": "我爸爸妈妈住在德国。",
       "words": [
         "我|wo3",
-        "哥哥|ge1 ge5",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
         "住|zhu4",
         "在|zai4",
-        "中国|zhong1 guo2"
+        "德国|de2 guo2"
       ],
-      "spoken": "wo3/ge1 ge5/zhu4/zai4/zhong1 guo2 .",
-      "de": "Mein älterer Bruder wohnt in China."
+      "spoken": "wo3/ba4 ba5/ma1 ma5/zhu4/zai4/de2 guo2 .",
+      "de": "Meine Eltern wohnen in Deutschland.",
+      "lit": "Mein Vater, meine Mutter wohnen in Deutschland."
     },
     {
       "id": "h1-l15-s15",
-      "zh": "我们在家学汉语。",
+      "zh": "你住在学校吗？",
       "words": [
-        "我们|wo3 men5",
+        "你|ni3",
+        "住|zhu4",
         "在|zai4",
-        "家|jia1",
-        "学|xue2",
-        "汉语|han4 yu3"
+        "学校|xue2 xiao4",
+        "吗|ma5"
       ],
-      "spoken": "wo3 men5/zai4/jia1/xue2/han4 yu3 .",
-      "de": "Wir lernen zu Hause Chinesisch."
+      "spoken": "ni3/zhu4/zai4/xue2 xiao4/ma5 ?",
+      "de": "Wohnst du an der Uni?"
     },
     {
       "id": "h1-l15-s16",
@@ -2458,7 +2463,7 @@
         "工作|gong1 zuo4"
       ],
       "spoken": "ta1 men5/dou1/zai4/bei3 jing1/gong1 zuo4 .",
-      "de": "Sie arbeiten alle in Peking."
+      "de": "Sie arbeiten beide in Peking."
     },
     {
       "id": "h1-l15-s17",
@@ -2590,27 +2595,32 @@
     },
     {
       "id": "h1-l16-s09",
-      "zh": "我妈妈在超市。",
+      "zh": "饭店在这边，超市在那边。",
       "words": [
-        "我|wo3",
-        "妈妈|ma1 ma5",
+        "饭店|fan4 dian4",
         "在|zai4",
-        "超市|chao1 shi4"
+        "这边|zhe4 bian1",
+        "超市|chao1 shi4",
+        "在|zai4",
+        "那边|na4 bian1"
       ],
-      "spoken": "wo3/ma1 ma5/zai4/chao1 shi4 .",
-      "de": "Meine Mutter ist im Supermarkt."
+      "spoken": "fan4 dian4/zai4/zhe4 bian1 , chao1 shi4/zai4/na4 bian1 .",
+      "de": "Das Restaurant ist hier, der Supermarkt dort drüben."
     },
     {
       "id": "h1-l16-s10",
-      "zh": "你去书店吗？",
+      "zh": "我不去电影院，我去书店。",
       "words": [
-        "你|ni3",
+        "我|wo3",
+        "不|bu4",
         "去|qu4",
-        "书店|shu1 dian4",
-        "吗|ma5"
+        "电影院|dian4 ying3 yuan4",
+        "我|wo3",
+        "去|qu4",
+        "书店|shu1 dian4"
       ],
-      "spoken": "ni3/qu4/shu1 dian4/ma5 ?",
-      "de": "Gehst du in die Buchhandlung?"
+      "spoken": "wo3/bu2/qu4/dian4 ying3 yuan4 , wo3/qu4/shu1 dian4 .",
+      "de": "Ich gehe nicht ins Kino, ich gehe in die Buchhandlung."
     },
     {
       "id": "h1-l16-s11",
@@ -2628,56 +2638,56 @@
     },
     {
       "id": "h1-l16-s12",
-      "zh": "我们去电影院。",
+      "zh": "电影院在饭店那边。",
       "words": [
-        "我们|wo3 men5",
-        "去|qu4",
-        "电影院|dian4 ying3 yuan4"
+        "电影院|dian4 ying3 yuan4",
+        "在|zai4",
+        "饭店|fan4 dian4",
+        "那边|na4 bian1"
       ],
-      "spoken": "wo3 men5/qu4/dian4 ying3 yuan4 .",
-      "de": "Wir gehen ins Kino."
+      "spoken": "dian4 ying3 yuan4/zai4/fan4 dian4/na4 bian1 .",
+      "de": "Das Kino ist dort drüben beim Restaurant."
     },
     {
       "id": "h1-l16-s13",
-      "zh": "我哥哥在一家商店工作。",
+      "zh": "那家书店很好。",
       "words": [
-        "我|wo3",
-        "哥哥|ge1 ge5",
-        "在|zai4",
-        "一|yi1",
+        "那|na4",
         "家|jia1",
-        "商店|shang1 dian4",
-        "工作|gong1 zuo4"
+        "书店|shu1 dian4",
+        "很|hen3",
+        "好|hao3"
       ],
-      "spoken": "wo3/ge1 ge5/zai4/yi4/jia1/shang1 dian4/gong1 zuo4 .",
-      "de": "Mein älterer Bruder arbeitet in einem Laden."
+      "spoken": "na4/jia1/shu1 dian4/hen2/hao3 .",
+      "de": "Die Buchhandlung dort ist gut."
     },
     {
       "id": "h1-l16-s14",
-      "zh": "他在一家公司工作。",
-      "words": [
-        "他|ta1",
-        "在|zai4",
-        "一|yi1",
-        "家|jia1",
-        "公司|gong1 si1",
-        "工作|gong1 zuo4"
-      ],
-      "spoken": "ta1/zai4/yi4/jia1/gong1 si1/gong1 zuo4 .",
-      "de": "Er arbeitet bei einer Firma."
-    },
-    {
-      "id": "h1-l16-s15",
-      "zh": "请问，这边是超市吗？",
+      "zh": "请问，这家店是超市吗？",
       "words": [
         "请问|qing3 wen4",
-        "这边|zhe4 bian1",
+        "这|zhe4",
+        "家|jia1",
+        "店|dian4",
         "是|shi4",
         "超市|chao1 shi4",
         "吗|ma5"
       ],
-      "spoken": "qing3 wen4 , zhe4 bian1/shi4/chao1 shi4/ma5 ?",
-      "de": "Entschuldigung, ist hier der Supermarkt?"
+      "spoken": "qing3 wen4 , zhe4/jia1/dian4/shi4/chao1 shi4/ma5 ?",
+      "de": "Entschuldigung, ist dieser Laden ein Supermarkt?"
+    },
+    {
+      "id": "h1-l16-s15",
+      "zh": "这边的商店很好。",
+      "words": [
+        "这边|zhe4 bian1",
+        "的|de5",
+        "商店|shang1 dian4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "zhe4 bian1/de5/shang1 dian4/hen2/hao3 .",
+      "de": "Die Läden hier sind gut."
     },
     {
       "id": "h1-l17-s01",
@@ -2690,7 +2700,7 @@
         "边|bian1"
       ],
       "spoken": "chao1 shi4/zai4/xue2 xiao4/hou4/bian5 .",
-      "de": "Der Supermarkt ist hinter der Schule.",
+      "de": "Der Supermarkt ist hinter der Uni.",
       "lit": "Supermarkt ist Schule Hinterseite."
     },
     {
@@ -2706,7 +2716,7 @@
         "书店|shu1 dian4"
       ],
       "spoken": "xue2 xiao4/qian2/bian5/you3/yi4/jia1/shu1 dian4 .",
-      "de": "Vor der Schule gibt es eine Buchhandlung."
+      "de": "Vor der Uni gibt es eine Buchhandlung."
     },
     {
       "id": "h1-l17-s03",
@@ -2772,7 +2782,8 @@
         "吗|ma5"
       ],
       "spoken": "xue2 xiao4/li3/bian5/you3/chao1 shi4/ma5 ?",
-      "de": "Gibt es in der Schule einen Supermarkt?"
+      "de": "Gibt es an der Uni einen Supermarkt?",
+      "lit": "Schule Innenseite gibt es Supermarkt?"
     },
     {
       "id": "h1-l17-s08",
@@ -2789,18 +2800,18 @@
     },
     {
       "id": "h1-l17-s09",
-      "zh": "他家在公司后边。",
+      "zh": "我家在学校后边。",
       "words": [
-        "他|ta1",
+        "我|wo3",
         "家|jia1",
         "在|zai4",
-        "公司|gong1 si1",
+        "学校|xue2 xiao4",
         "后|hou4",
         "边|bian1"
       ],
-      "spoken": "ta1/jia1/zai4/gong1 si1/hou4/bian5 .",
-      "de": "Seine Wohnung ist hinter der Firma.",
-      "lit": "Sein Zuhause ist Firma Hinterseite."
+      "spoken": "wo3/jia1/zai4/xue2 xiao4/hou4/bian5 .",
+      "de": "Wir wohnen hinter der Uni.",
+      "lit": "Mein Zuhause ist Schule Hinterseite."
     },
     {
       "id": "h1-l17-s10",
@@ -2814,7 +2825,7 @@
         "饭店|fan4 dian4"
       ],
       "spoken": "xue2 xiao4/wai4 bian5/you2/liang3/jia1/fan4 dian4 .",
-      "de": "Außerhalb der Schule gibt es zwei Restaurants."
+      "de": "Außerhalb der Uni gibt es zwei Restaurants."
     },
     {
       "id": "h1-l17-s11",
@@ -2867,7 +2878,7 @@
         "超市|chao1 shi4"
       ],
       "spoken": "xue2 xiao4/li3/bian5/mei2 you3/chao1 shi4 .",
-      "de": "In der Schule gibt es keinen Supermarkt."
+      "de": "An der Uni gibt es keinen Supermarkt."
     },
     {
       "id": "h1-l17-s15",
@@ -2882,22 +2893,20 @@
         "商店|shang1 dian4"
       ],
       "spoken": "wo3 men5/xue2 xiao4/wai4 bian5/you2/hen3/duo1/shang1 dian4 .",
-      "de": "Außerhalb unserer Schule gibt es viele Läden."
+      "de": "Außerhalb unserer Uni gibt es viele Läden."
     },
     {
       "id": "h1-l17-s16",
-      "zh": "我哥哥在国外工作。",
+      "zh": "学校外边有电影院吗？",
       "words": [
-        "我|wo3",
-        "哥哥|ge1 ge5",
-        "在|zai4",
-        "国|guo2",
-        "外|wai4",
-        "工作|gong1 zuo4"
+        "学校|xue2 xiao4",
+        "外边|wai4 bian5",
+        "有|you3",
+        "电影院|dian4 ying3 yuan4",
+        "吗|ma5"
       ],
-      "spoken": "wo3/ge1 ge5/zai4/guo2/wai4/gong1 zuo4 .",
-      "de": "Mein älterer Bruder arbeitet im Ausland.",
-      "lit": "Mein älterer Bruder arbeitet Land außerhalb."
+      "spoken": "xue2 xiao4/wai4 bian5/you3/dian4 ying3 yuan4/ma5 ?",
+      "de": "Gibt es außerhalb der Uni ein Kino?"
     },
     {
       "id": "h1-l18-s01",
@@ -2995,16 +3004,16 @@
     },
     {
       "id": "h1-l18-s08",
-      "zh": "你的房间很大。",
+      "zh": "你的房间很好。",
       "words": [
         "你|ni3",
         "的|de5",
         "房间|fang2 jian1",
         "很|hen3",
-        "大|da4"
+        "好|hao3"
       ],
-      "spoken": "ni3/de5/fang2 jian1/hen3/da4 .",
-      "de": "Dein Zimmer ist groß."
+      "spoken": "ni3/de5/fang2 jian1/hen2/hao3 .",
+      "de": "Dein Zimmer ist schön."
     },
     {
       "id": "h1-l18-s09",
@@ -3089,16 +3098,16 @@
     },
     {
       "id": "h1-l18-s15",
-      "zh": "我们的房间不大。",
+      "zh": "我的房间不大。",
       "words": [
-        "我们|wo3 men5",
+        "我|wo3",
         "的|de5",
         "房间|fang2 jian1",
         "不|bu4",
         "大|da4"
       ],
-      "spoken": "wo3 men5/de5/fang2 jian1/bu2/da4 .",
-      "de": "Unser Zimmer ist nicht groß."
+      "spoken": "wo3/de5/fang2 jian1/bu2/da4 .",
+      "de": "Mein Zimmer ist nicht groß."
     },
     {
       "id": "h1-l20-s01",
