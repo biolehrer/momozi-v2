@@ -96,7 +96,7 @@ describe('Übungsrunde zusammenstellen', () => {
     for (const s of ['s1', 's2', 's3', 's4']) expect(ids.has(`s:${s}`)).toBe(true)
   })
 
-  it('Test: Personennamen nur in Sätzen, nicht als eigene Wortabfrage', () => {
+  it('Personennamen nur in Sätzen: weder in Lektion, Wiederholung, Test noch freier Wiederholung als Wort abgefragt', () => {
     const [l4, l5, l6] = files[0].units[1].lessons
     const named: LessonFile[] = [
       {
@@ -114,17 +114,22 @@ describe('Übungsrunde zusammenstellen', () => {
       sentences: new Map([...sentences, S('s5', '我是王老师。', ['我|wo3', '是|shi4', '王|wang2', '老师|lao3 shi1'], 'wo3/shi4/wang2/lao3 shi1 .', 'Ich bin Lehrer Wang.')]),
       names: new Set(['王|wang2']),
     }
-    const asked = (ci: CourseIndex) => {
+    // Lektion 4 (führt 王 ein), Wiederholung der Einheit, Test der Stufe
+    const asked = (ci: CourseIndex, index: number) => {
       const ids = new Set<string>()
-      for (let seed = 1; seed <= 20; seed++) for (const id of planForLesson(ci, 5, [], NOW, audio, seed).flatMap(itemsOf)) ids.add(id)
+      for (let seed = 1; seed <= 20; seed++) for (const id of planForLesson(ci, index, [], NOW, audio, seed).flatMap(itemsOf)) ids.add(id)
       return ids
     }
-    const ids = asked(c)
-    expect(ids.has('w:王|wang2')).toBe(false)
-    expect(ids.has('s:s5')).toBe(true)
-    expect(ids.has('w:猫|mao1')).toBe(true)
+    for (const index of [3, 4, 5]) expect(asked(c, index).has('w:王|wang2')).toBe(false)
+    expect(asked(c, 5).has('s:s5')).toBe(true)
+    expect(asked(c, 5).has('w:猫|mao1')).toBe(true)
+    // vorgestellt wird der Name trotzdem
+    expect(planForLesson(c, 3, [], NOW, audio, 1).some((e) => e.kind === 'word-intro' && e.key === '王|wang2')).toBe(true)
+    // auch nicht aus der Lernkartei (dort könnte er von früher stehen)
+    const review = planForReview(c, 6, [item('w:王|wang2', NOW - 1, 0), item('w:猫|mao1', NOW - 1, 0)], NOW, audio, 3).flatMap(itemsOf)
+    expect(review).not.toContain('w:王|wang2')
     // ohne die Angabe wäre 王 eine gewöhnliche Wortabfrage
-    expect(asked({ ...c, names: undefined }).has('w:王|wang2')).toBe(true)
+    expect(asked({ ...c, names: undefined }, 5).has('w:王|wang2')).toBe(true)
   })
 
   it('mehr Sätze in review, als in eine Runde passen: jeder Durchgang wählt anders', () => {

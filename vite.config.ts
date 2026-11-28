@@ -34,11 +34,13 @@ export default defineConfig({
             options: { cacheName: 'm2-audio', expiration: { maxEntries: 40000 }, cacheableResponse: { statuses: [0, 200] } },
           },
           {
-            // Indizes der Audiodatenbank (index.json) und der vorläufigen Aussprache (Momozì: data/audio.json)
+            // Indizes der Audiodatenbank (index.json) und der vorläufigen Aussprache (Momozì: data/audio.json): zuerst
+            // aus dem Netz, damit neu gesprochene Sätze schon beim nächsten Start gelten; offline oder bei langsamer
+            // Verbindung aus dem Speicher
             urlPattern: ({ url }) =>
               (url.pathname.includes('audio') && url.pathname.endsWith('/index.json')) || url.pathname.endsWith('/data/audio.json'),
-            handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'm2-audio-index' },
+            handler: 'NetworkFirst',
+            options: { cacheName: 'm2-audio-index', networkTimeoutSeconds: 4 },
           },
           {
             urlPattern: ({ url }) => url.pathname.endsWith('/data/dict.json'),
