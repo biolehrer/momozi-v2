@@ -21,7 +21,7 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 | Herkunft | Deutsche | aus Peking | Chinese | Deutscher |
 | Alter | 22 | 20 | 25 | 35 |
 | Tätigkeit | lernt an einer Universität in Peking Chinesisch | studiert an derselben Universität | arbeitet in einer Firma | Arzt in einem Krankenhaus in Peking, spricht gut Chinesisch |
-| Wohnen | im Wohnheim auf dem Campus | bei ihren Eltern | in einer Wohnung hinter der Firma | in Peking |
+| Wohnen | im Wohnheim auf dem Campus | bei ihren Eltern, gleich hinter der Uni | in einer Wohnung hinter der Firma | in Peking |
 | Familie | in Deutschland: Vater und Mutter (beide Lehrer), älterer Bruder (25, studiert), jüngere Schwester (16, Schülerin); fünf Personen | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater, Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
 | Sonst | | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze | hat einen Hund, fährt Auto |
 
@@ -40,7 +40,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Einheiten 1 und 2 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
+Stand: Einheiten 1 bis 3 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -63,15 +63,15 @@ Stand: Einheiten 1 und 2 sind umgesetzt, die übrigen Einheiten sind geplant und
 | 11 Wer ist das? | Paul zeigt Lena und Xinyi auf dem Handy Fotos von seiner Familie. |
 | 12 Wie viele? | Rundgang über den Campus: Xinyi zeigt Lena die Uni und die Grund- und Mittelschule, die zur Uni gehören. |
 
-### Einheit 3: Orte (geplant: Orientierung in Peking)
+### Einheit 3: Orte (Orientierung in Peking)
 
 | Lektion | Szene |
 | --- | --- |
-| 14 Wo bist du? | Lena und Xinyi sind auf dem Campus verabredet und finden sich nicht. |
-| 15 Arbeit und Studium | Die vier sitzen zusammen und erzählen, wo sie wohnen und was sie machen. |
-| 16 In der Stadt | Lena ist allein in der Stadt unterwegs und fragt nach dem Weg zu Geschäften. |
-| 17 Vorne und hinten | Haoran zeigt Lena und Xinyi, wo er wohnt und arbeitet. |
-| 18 Im Zimmer | Xinyi besucht Lena in ihrem Zimmer im Wohnheim. |
+| 14 Wo bist du? | Lena will mit Xinyi und Haoran zu Xinyi nach Hause. Auf dem Campus finden sie sich erst nicht und telefonieren. |
+| 15 Arbeit und Studium | Am Wochenende sitzen Lena, Xinyi, Haoran und Paul zusammen und erzählen, wo sie wohnen und was sie machen. |
+| 16 In der Stadt | Lena ist zum ersten Mal allein in der Stadt unterwegs. Sie sucht einen Supermarkt und eine Buchhandlung und fragt Passanten. |
+| 17 Vorne und hinten | Xinyi erklärt Lena, was es rund um die Uni gibt: Läden, Restaurants, ein Kino und ein Krankenhaus. |
+| 18 Im Zimmer | Xinyi besucht Lena zum ersten Mal in ihrem Zimmer im Wohnheim. |
 
 ### Einheit 4: Essen und Trinken (geplant)
 
