@@ -1,2 +1,47 @@
-# momozi-v2
-Endlich eine Chinessiche Lernapp für Deutschsprachige lernende, die nicht mit Abofallen und schlechter Qualität um sich wirft.
+# Momozì 2
+
+Endlich eine Chinesisch-Lernapp für Deutschsprachige, die nicht mit Abofallen und schlechter Qualität um sich wirft.
+
+Chinesisch lernen für deutsche Muttersprachler: Lernpfad mit Lektionen, Sätzen, Grammatik und Hören. Erklärungen und Übersetzungen direkt Deutsch ↔ Chinesisch. Der Funktionsumfang von [Momozì](https://github.com/biolehrer/momozi) (Schriftzeichen schreiben und abfragen) zieht später als eigener Bereich „Zeichen“ ein.
+
+Bewusst schlicht: ein Lernpfad, XP pro Lektion je HSK-Stufe, Tagesserie. Keine weitere Spielmechanik, kein Konto, kein Sync – der Lernstand bleibt im Browser (IndexedDB).
+
+## Technik
+
+Wie Momozì: Svelte 5, TypeScript, Vite, installierbare Offline-PWA (Workbox), Deployment per GitHub Actions auf GitHub Pages bei jedem Push auf `main`.
+
+```sh
+npm install
+npm run dev            # Entwicklungsserver
+npm run check          # Typprüfung
+npm test               # Tests (Vitest)
+npm run check:content  # Inhaltsprüfung
+npm run check:privacy  # Datenschutzprüfung
+npm run verify         # alle Prüfungen und Build – wie im CI
+npm run build          # fertige App in dist/
+npm run import-words   # Wortdaten aus Momozì übernehmen (siehe unten)
+```
+
+## Prüfungen
+
+Jeder Pull Request durchläuft `npm run verify` im CI (`.github/workflows/pruefungen.yml`); veröffentlicht wird nur, was die Prüfungen besteht. Die Inhaltsprüfung (`scripts/check-content.ts`, Regeln in `scripts/content/rules.ts`) kontrolliert die Wortdaten: Pinyin passt zu den Zeichen (Silben, Töne, belegte Lesungen), Bedeutungen vollständig, keine Doppelten, Prüfvermerke gesetzt. Jede Datei unter `public/data/` und `content/` braucht eine Prüfung. Weil das Repo öffentlich ist, sucht die Datenschutzprüfung (`scripts/check-privacy.ts`, Regeln in `scripts/privacy/rules.ts`) in allen Dateien nach Mustern, die nicht hineingehören: E-Mail-Adressen, Links zu privaten Seiten, Pfade auf persönlichen Rechnern, Zugangsschlüssel. Für Claude Code laufen dieselben Prüfungen als Hooks (`.claude/settings.json`), Arbeitsregeln stehen in `CLAUDE.md`.
+
+## Wortdaten
+
+`scripts/import-momozi.mjs` übernimmt die Wortdaten aus Momozì, ohne dort etwas zu ändern. Momozì bleibt die Quelle für die Bedeutungen; Korrekturen dort fließen mit einem neuen Lauf nach (`--ref <Commit>` für einen bestimmten Stand, `--from ../momozi` für einen lokalen Klon).
+
+| Datei | Inhalt | Geprüft |
+| --- | --- | --- |
+| `public/data/words/hsk1..6.json` | HSK-3.0-Wortschatz mit deutschen Bedeutungen, von Hand überarbeitet und nach Gebrauch geordnet | ja |
+| `public/data/dict.json` | HanDeDict, unverändert übernommen | **nein** – in der App immer als „ungeprüft“ gekennzeichnet |
+| `public/data/sources.json` | Momozì-Commit und Datum der Übernahme | – |
+
+Die Wörter haben dieselbe Form wie in Momozì (`s`, `n`, `m`, `x`, `h`, `a`, siehe `src/lib/types.ts`).
+
+## Audio
+
+Audio liegt nicht in diesem Repository. Die Aussprache kommt aus einer eigenen Audiodatenbank mit einer einheitlichen KI-Stimme, damit Wörter und Sätze gleich klingen. Die App erwartet unter `VITE_AUDIO_BASE` (Standard `./audio/`) eine `index.json` (`src/lib/audio.svelte.ts`, Typ `AudioIndex`) und die Dateien daneben. Offline: Der Service Worker speichert abgespielte Dateien, `src/lib/offline.svelte.ts` lädt die Aussprache der nächsten Inhalte im Hintergrund vor (Logik aus Momozì).
+
+## Lizenz
+
+Code: MIT (`LICENSE`). Daten: siehe `LICENSES.md` – die Wortdaten stehen wegen HanDeDict unter CC BY-SA.
