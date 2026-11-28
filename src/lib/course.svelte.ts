@@ -57,7 +57,14 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     levelWords.set(list.level, keys)
   }
   const extra = await content<ExtraWordsFile>('/content/extra-words.json')
-  if (extra && isReviewed(extra.reviewed)) for (const w of extra.words) words.set(wordKey(w), w)
+  const names = new Set<string>()
+  if (extra && isReviewed(extra.reviewed)) {
+    for (const w of extra.words) {
+      const k = wordKey(w)
+      words.set(k, w)
+      if (w.k === 'name') names.add(k)
+    }
+  }
   const tones = await content<ToneFile>('/content/toene.json')
 
   const lessonFiles: LessonFile[] = []
@@ -81,6 +88,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     sentences,
     grammar,
     levelWords,
+    names,
     wordLevel,
     levels: lists.map((l) => l.level).sort((a, b) => a - b),
     tones: tones && isReviewed(tones.reviewed) ? tones : null,

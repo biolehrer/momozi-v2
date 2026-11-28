@@ -15,6 +15,8 @@ export interface CourseIndex {
   grammar: ReadonlyMap<string, GrammarPoint>
   /** Wortschlüssel je HSK-Stufe (für Ablenker, wenn die gelernten nicht reichen) */
   levelWords: ReadonlyMap<number, readonly string[]>
+  /** Personennamen (Zusatzwörter mit `k: "name"`): Der Test fragt sie nicht als eigenes Wort ab, nur in Sätzen */
+  names?: ReadonlySet<string>
 }
 
 /** Welche Aufnahmen es gibt (lib/audio.svelte.ts) */
@@ -71,10 +73,16 @@ export function planForLesson(c: CourseIndex, index: number, items: readonly Mem
   const ctx = context(c, known, fresh, [...new Set(sentencePool)], lesson.level, audio, rng)
 
   if (lesson.kind !== 'neu') {
-    // Wiederholung: Wörter aus den bisherigen Lektionen der Einheit, Test: aus der ganzen Stufe. Sätze aus `review`,
-    // gemischt: Gibt es mehr, als in eine Runde passen, bringt jeder Durchgang eine andere Auswahl.
-    const inScope = (l: PathLesson) => (lesson.kind === 'test' ? l.level === lesson.level : l.unitId === lesson.unitId)
-    const scopeWords = c.path.slice(0, index + 1).filter(inScope).flatMap(newWordsOf)
+    // Wiederholung: Wörter aus den bisherigen Lektionen der Einheit, Test: aus der ganzen Stufe, ohne Personennamen
+    // (陈, 欣怡 … sind kein Prüfstoff; sie kommen im Test nur in Sätzen vor). Sätze aus `review`, gemischt: Gibt es
+    // mehr, als in eine Runde passen, bringt jeder Durchgang eine andere Auswahl.
+    const test = lesson.kind === 'test'
+    const inScope = (l: PathLesson) => (test ? l.level === lesson.level : l.unitId === lesson.unitId)
+    const scopeWords = c.path
+      .slice(0, index + 1)
+      .filter(inScope)
+      .flatMap(newWordsOf)
+      .filter((k) => !test || !c.names?.has(k))
     return planPractice(
       { words: [], sentences: shuffle(lesson.review, rng) },
       ctx,

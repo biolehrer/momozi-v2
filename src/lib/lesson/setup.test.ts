@@ -96,6 +96,37 @@ describe('Übungsrunde zusammenstellen', () => {
     for (const s of ['s1', 's2', 's3', 's4']) expect(ids.has(`s:${s}`)).toBe(true)
   })
 
+  it('Test: Personennamen nur in Sätzen, nicht als eigene Wortabfrage', () => {
+    const [l4, l5, l6] = files[0].units[1].lessons
+    const named: LessonFile[] = [
+      {
+        level: 1,
+        units: [
+          files[0].units[0],
+          { ...files[0].units[1], lessons: [{ ...l4, extra: ['王|wang2'], practice: ['s5'] }, l5, { ...l6, review: [...l6.review, 's5'] }] },
+        ],
+      },
+    ]
+    const c: CourseIndex = {
+      ...course,
+      path: buildPath(named),
+      words: new Map([...words, ['王|wang2', { s: '王', n: 'Wang2', m: 'Wang (Familienname)' }]]),
+      sentences: new Map([...sentences, S('s5', '我是王老师。', ['我|wo3', '是|shi4', '王|wang2', '老师|lao3 shi1'], 'wo3/shi4/wang2/lao3 shi1 .', 'Ich bin Lehrer Wang.')]),
+      names: new Set(['王|wang2']),
+    }
+    const asked = (ci: CourseIndex) => {
+      const ids = new Set<string>()
+      for (let seed = 1; seed <= 20; seed++) for (const id of planForLesson(ci, 5, [], NOW, audio, seed).flatMap(itemsOf)) ids.add(id)
+      return ids
+    }
+    const ids = asked(c)
+    expect(ids.has('w:王|wang2')).toBe(false)
+    expect(ids.has('s:s5')).toBe(true)
+    expect(ids.has('w:猫|mao1')).toBe(true)
+    // ohne die Angabe wäre 王 eine gewöhnliche Wortabfrage
+    expect(asked({ ...c, names: undefined }).has('w:王|wang2')).toBe(true)
+  })
+
   it('mehr Sätze in review, als in eine Runde passen: jeder Durchgang wählt anders', () => {
     // 30 Sätze, von denen nur ein Teil in eine Runde passt; ohne Mischen kämen die letzten nie dran
     const many = Array.from({ length: 30 }, (_, i) => S(`m${i}`, '我是老师。', ['我|wo3', '是|shi4', '老师|lao3 shi1'], 'wo3/shi4/lao3 shi1 .', `Satz ${i}`))
