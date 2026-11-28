@@ -171,7 +171,7 @@
   {@const l = open}
   <Popup title={`Lektion ${l.number} · HSK ${l.level}`} onclose={() => (open = null)}>
     <h3 class="pop-title">{l.title}</h3>
-    {#if l.scene}<p class="scene"><RichText text={l.scene} /></p>{/if}
+    {#if l.scene}<p class="scene muted"><RichText text={l.scene} /></p>{/if}
     {#if l.goal}<p class="muted">{l.goal}</p>{/if}
     {#if newWordsOf(l).length}
       <p class="section-title">Neue Wörter</p>
@@ -402,15 +402,11 @@
     font-size: 1.3rem;
     margin-bottom: 4px;
   }
-  /* Alltagsszene der Lektion */
+  /* Alltagsszene der Lektion: nur eine kleine Zeile unter dem Titel */
   .scene {
-    margin: 8px 0;
-    padding: 8px 12px;
-    border-left: 3px solid var(--accent);
-    border-radius: 0 10px 10px 0;
-    background: var(--surface-2);
-    font-style: italic;
-    line-height: 1.45;
+    margin: 0 0 4px;
+    font-size: 0.875rem;
+    line-height: 1.4;
   }
   .chips {
     display: flex;

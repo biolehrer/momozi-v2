@@ -5,7 +5,7 @@ import type { Word } from '../types'
 import { buildIsCorrect } from './answer'
 import { buildTiles, meaningTerms, sameMeaning, translationOptions, wordOptions } from './distractors'
 import { isIntro, itemsOf, type Exercise } from './exercises'
-import { mixBlock, planLesson, planPractice, type PlanContext } from './plan'
+import { lessonSentenceOwners, mixBlock, planLesson, planPractice, type PlanContext } from './plan'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const WORDS = new Map<string, Word>([
@@ -73,6 +73,7 @@ function ctx(seed = 1, audio = true): PlanContext {
     sentence: (id) => SENTENCES.get(id),
     grammar: (id) => GRAMMAR.get(id),
     wordAudio: () => audio,
+    isName: () => false,
     sentenceAudio: () => audio,
     wordPool: [...LESSON.words, ...known, ...WORDS.keys()],
     tilePool: known,
@@ -147,6 +148,45 @@ describe('planLesson', () => {
       const built = at((e) => e.kind === 'build' && e.id === id)
       expect(intro).toBeGreaterThan(grammar)
       expect(built).toBe(intro + 1)
+    }
+  })
+
+  it('jede Grammatik mit ihren Lernsätzen, erst dann die nächste; geteilte Beispiele nach dem letzten Punkt', () => {
+    const point = (id: string, examples: string[]): GrammarPoint => ({ ...GRAMMAR.get('g1')!, id, title: id, examples })
+    // g1 zeigt s2 und s3, g2 zeigt s3 und s6; s4 gehört zu keinem Punkt
+    const grammar = new Map([point('g1', ['s2', 's3']), point('g2', ['s3', 's6', 's1'])].map((g) => [g.id, g]))
+    const lesson: Lesson = { ...LESSON, grammar: ['g1', 'g2'], sentences: ['s6', 's4', 's3', 's2'] }
+    const order = planLesson(lesson, { ...ctx(), grammar: (id) => grammar.get(id) })
+      .filter((e) => e.kind === 'grammar' || e.kind === 'sentence-intro' || (e.kind === 'build' && lesson.sentences.includes(e.id)))
+      .map((e) => (e.kind === 'grammar' ? e.id : `${e.kind === 'build' ? 'bauen' : 'neu'}:${'id' in e ? e.id : ''}`))
+    // Lernsätze in ihrer Reihenfolge in der Lektion, s3 erst nach g2, s4 (ohne Punkt) danach
+    expect(order.slice(0, 10)).toEqual(['g1', 'neu:s2', 'bauen:s2', 'g2', 'neu:s6', 'bauen:s6', 'neu:s3', 'bauen:s3', 'neu:s4', 'bauen:s4'])
+  })
+
+  it('Zuordnung der Sätze: der letzte Grammatikpunkt, der sie nennt', () => {
+    const owner = lessonSentenceOwners([
+      { id: 'g1', examples: ['a', 'b'] },
+      { id: 'g2', examples: ['b', 'c'] },
+    ])
+    expect(Object.fromEntries(owner)).toEqual({ a: 'g1', b: 'g2', c: 'g2' })
+  })
+
+  it('Namen werden vorgestellt, aber nicht abgefragt und nicht als Ablenker angeboten', () => {
+    const name = '他|ta1'
+    const named = { ...ctx(), isName: (k: string) => k === name, wordPool: ctx().wordPool.filter((k) => k !== name), tilePool: ctx().tilePool }
+    for (let seed = 1; seed <= 15; seed++) {
+      const plan = planLesson(LESSON, { ...named, rng: makeRng(seed) })
+      expect(plan.some((e) => e.kind === 'word-intro' && e.key === name)).toBe(true)
+      for (const e of plan) {
+        if (e.kind === 'word-choice') {
+          expect(e.key).not.toBe(name)
+          expect(e.options).not.toContain(name)
+        }
+        if (e.kind === 'pairs') expect(e.keys).not.toContain(name)
+      }
+      const practice = planPractice({ words: LESSON.words, sentences: ['s3'] }, { ...named, rng: makeRng(seed) })
+      expect(practice.some((e) => (e.kind === 'word-choice' && e.key === name) || (e.kind === 'pairs' && e.keys.includes(name)))).toBe(false)
+      expect(practice.some((e) => 'id' in e && e.id === 's3')).toBe(true)
     }
   })
 
