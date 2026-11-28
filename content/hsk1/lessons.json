@@ -2574,6 +2574,7 @@
           "id": "h1-l34",
           "title": "Was machst du gern?",
           "goal": "Du kannst über Hobbys sprechen: lesen, fernsehen, Musik, Filme und Schreiben.",
+          "scene": "Freitagabend im Wohnheim: Lena und Xinyi erzählen sich, was sie gern machen. Sie hören chinesische Lieder, und Xinyi schreibt Lena ein paar Zeichen auf.",
           "kind": "neu",
           "words": [
             "看|kan4",
@@ -2647,7 +2648,7 @@
             },
             {
               "s": "h1-l34-s09",
-              "gap": 6,
+              "gap": 5,
               "wrong": [
                 "吗|ma5",
                 "的|de5"
@@ -2663,6 +2664,7 @@
           "id": "h1-l35",
           "title": "Was kannst du?",
           "goal": "Du kannst sagen, was du kannst und darfst, und Fragen stellen.",
+          "scene": "Tandem in der Unibibliothek: Lena und Xinyi erzählen, was sie, ihre Familien und Freunde können. Lena hat ein paar Fragen zu Zeichen.",
           "kind": "neu",
           "words": [
             "会|hui4",
@@ -2721,7 +2723,7 @@
           "drills": [
             {
               "s": "h1-l35-s01",
-              "gap": 1,
+              "gap": 2,
               "wrong": [
                 "很|hen3",
                 "的|de5"
@@ -2737,7 +2739,7 @@
             },
             {
               "s": "h1-l35-s19",
-              "gap": 1,
+              "gap": 2,
               "wrong": [
                 "是|shi4",
                 "在|zai4"
@@ -2753,6 +2755,7 @@
           "id": "h1-l36",
           "title": "Unterwegs",
           "goal": "Du kannst sagen, wie du irgendwo hinkommst, und fragen, wie man etwas sagt.",
+          "scene": "Paul holt Lena an der Uni ab, und sie fahren mit seinem Auto zu Haoran. Unterwegs reden sie darüber, wie man in Peking unterwegs ist und wie Lenas Eltern herkommen.",
           "kind": "neu",
           "words": [
             "坐|zuo4",
@@ -2814,7 +2817,7 @@
             },
             {
               "s": "h1-l36-s01",
-              "gap": 1,
+              "gap": 3,
               "wrong": [
                 "谁|shei2",
                 "哪|na3"
@@ -2822,7 +2825,7 @@
             },
             {
               "s": "h1-l36-s04",
-              "gap": 2,
+              "gap": 3,
               "wrong": [
                 "老师|lao3 shi1",
                 "学生|xue2 sheng1"
@@ -2838,6 +2841,7 @@
           "id": "h1-l37",
           "title": "Das Wetter",
           "goal": "Du kannst über das Wetter sprechen, nach Meinungen fragen und sagen, dass sich etwas verändert hat.",
+          "scene": "Samstagmorgen: Lena und Xinyi wollen in den Park. In Lenas Zimmer schauen sie nach dem Wetter, doch draußen ist es kalt, und es fängt an zu regnen.",
           "kind": "neu",
           "words": [
             "天气|tian1 qi4",
@@ -2907,8 +2911,8 @@
               ]
             },
             {
-              "s": "h1-l37-s03",
-              "gap": 2,
+              "s": "h1-l37-s09",
+              "gap": 3,
               "wrong": [
                 "名字|ming2 zi5",
                 "书|shu1"

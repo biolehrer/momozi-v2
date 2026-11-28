@@ -2168,11 +2168,11 @@
       "id": "h1-g58",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 59, 60",
       "title": "Sätze verbinden: …，也 …",
-      "summary": "Zwei Teilsätze stehen oft einfach mit Komma nebeneinander. 也 im zweiten Teil heißt „auch“: 我喜欢看电影，我朋友也喜欢看电影。",
+      "summary": "Zwei Teilsätze stehen oft einfach mit Komma nebeneinander. 也 im zweiten Teil heißt „auch“: 我喜欢看电影，浩然也喜欢看电影。",
       "explain": [
-        "Im Chinesischen braucht man zwischen zwei Teilsätzen oft kein „und“ oder „aber“. Sie stehen mit Komma nebeneinander, die Beziehung ergibt sich aus dem Inhalt: 老师读，我们听。 Die Lehrerin liest vor, wir hören zu.",
-        "也 im zweiten Teil zeigt, dass etwas genauso gilt. Für eine andere Person: 我喜欢看电影，我朋友也喜欢看电影。 Ich sehe gern Filme, mein Freund auch.",
-        "Für dieselbe Person verbindet 也 zwei Tätigkeiten oder Eigenschaften: 他喜欢唱歌，也喜欢看书。 Er singt gern und liest auch gern. Das Subjekt muss im zweiten Teil nicht wiederholt werden.",
+        "Im Chinesischen braucht man zwischen zwei Teilsätzen oft kein „und“ oder „aber“. Sie stehen mit Komma nebeneinander, die Beziehung ergibt sich aus dem Inhalt: 你读，我听。 Du liest vor, ich höre zu.",
+        "也 im zweiten Teil zeigt, dass etwas genauso gilt. Für eine andere Person: 我喜欢看电影，浩然也喜欢看电影。 Ich sehe gern Filme, Haoran auch.",
+        "Für dieselbe Person verbindet 也 zwei Tätigkeiten oder Eigenschaften: 我喜欢唱歌，也喜欢看书。 Ich singe gern und lese auch gern. Das Subjekt muss im zweiten Teil nicht wiederholt werden.",
         "也 steht immer vor dem Verb, nie am Satzanfang."
       ],
       "patterns": [
@@ -2195,7 +2195,7 @@
         "h1-l34-s20"
       ],
       "pitfalls": [
-        "也 nicht an den Satzanfang stellen: 我朋友也喜欢, nicht 也我朋友喜欢."
+        "也 nicht an den Satzanfang stellen: 浩然也喜欢, nicht 也浩然喜欢."
       ],
       "level": 1,
       "reviewed": {
@@ -2210,7 +2210,7 @@
       "summary": "看 heißt „ansehen“ und steckt in 看书 (lesen), 看电视 (fernsehen) und 看电影 (einen Film sehen). 读 heißt „laut lesen, vorlesen“. 好 + Verb heißt „gut zum …“: 好吃, 好看, 好听.",
       "explain": [
         "看 ist das Grundwort für „ansehen“: 看电视 fernsehen, 看电影 einen Film sehen. Auch stilles Lesen heißt 看: 看书 ein Buch lesen.",
-        "读 heißt „laut lesen, vorlesen“: 老师读，我们听。 In 读书 kann es auch „studieren, zur Schule gehen“ heißen (kommt in der nächsten Lektion).",
+        "读 heißt „laut lesen, vorlesen“: 你读，我听。 In 读书 kann es auch „studieren, zur Schule gehen“ heißen (kommt in der nächsten Lektion).",
         "听 heißt „hören, zuhören“: 听歌 Lieder hören. 唱歌 heißt „singen“, 写字 „schreiben“ (wörtlich: Zeichen schreiben).",
         "Mit 好 vor einem Verb entstehen Adjektive: 好吃 lecker (gut zu essen), 好看 schön, sehenswert (gut anzusehen), 好听 schön klingend (gut anzuhören). 这个电影很好看。 Dieser Film ist gut."
       ],
@@ -2327,9 +2327,9 @@
       "id": "h1-g62",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 58",
       "title": "Zwei Objekte: 问你一个问题",
-      "summary": "Manche Verben haben zwei Objekte: erst die Person, dann die Sache. 我问老师一个问题。 Ich stelle der Lehrerin eine Frage.",
+      "summary": "Manche Verben haben zwei Objekte: erst die Person, dann die Sache. 我能问你一个问题吗？ Kann ich dich etwas fragen?",
       "explain": [
-        "Nach 问 „fragen“ kann zuerst die gefragte Person und dann die Frage stehen: 我问老师一个问题。 wörtlich „ich frage die Lehrerin eine Frage“.",
+        "Nach 问 „fragen“ kann zuerst die gefragte Person und dann die Frage stehen: 我明天问王老师这个问题。 wörtlich „ich frage morgen Herrn Wang diese Frage“.",
         "Die Reihenfolge ist immer Person vor Sache. Ein Wort für „dem“ oder „der“ gibt es nicht.",
         "问题 heißt „Frage“ und auch „Problem“: 我有一个问题。 Ich habe eine Frage.",
         "Das Verb 给 „geben“ funktioniert genauso; es kommt in Lektion 41."
@@ -2356,13 +2356,13 @@
     {
       "id": "h1-g63",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 57",
-      "title": "Womit? 坐飞机去北京",
-      "summary": "Das Verkehrsmittel steht vor dem Ziel: 坐火车去北京 mit dem Zug nach Peking fahren. Zuerst kommt das „Wie“, dann das „Wohin“.",
+      "title": "Womit? 坐飞机来北京",
+      "summary": "Das Verkehrsmittel steht vor dem Ziel: 坐飞机来北京 mit dem Flugzeug nach Peking kommen. Zuerst kommt das „Wie“, dann das „Wohin“.",
       "explain": [
-        "Wie man irgendwo hinkommt, sagt man mit zwei Verben hintereinander: erst die Art und Weise, dann das Ziel. 我坐火车去北京。 Ich fahre mit dem Zug nach Peking.",
-        "坐 (wörtlich „sitzen“) steht für alle Verkehrsmittel, in denen man mitfährt: 坐火车, 坐飞机, 坐出租车. Wer selbst fährt, sagt 开车: 我爸爸开车去公司。",
+        "Wie man irgendwo hinkommt, sagt man mit zwei Verben hintereinander: erst die Art und Weise, dann das Ziel (mit 去 oder 来): 他们坐飞机来北京。 Sie kommen mit dem Flugzeug nach Peking.",
+        "坐 (wörtlich „sitzen“) steht für alle Verkehrsmittel, in denen man mitfährt: 坐火车, 坐飞机, 坐出租车. Wer selbst fährt, sagt 开车: 我开车去医院。",
         "坐 heißt auch einfach „sich setzen“: 请坐。 Bitte setzen Sie sich.",
-        "Wie lange die Fahrt dauert, sagt man mit 要: 坐飞机去北京要两个小时。"
+        "Wie lange die Fahrt dauert, sagt man mit 要: 我开车去医院要二十分钟。"
       ],
       "patterns": [
         {
@@ -2381,7 +2381,7 @@
         "h1-l36-s11"
       ],
       "pitfalls": [
-        "Die Reihenfolge nicht umdrehen: 坐火车去北京, nicht 去北京坐火车 (das hieße eher „nach Peking fahren, um dort Zug zu fahren“)."
+        "Die Reihenfolge nicht umdrehen: 坐飞机来北京, nicht 来北京坐飞机 (das hieße eher „nach Peking kommen, um dort zu fliegen“)."
       ],
       "level": 1,
       "reviewed": {
@@ -2393,10 +2393,10 @@
       "id": "h1-g64",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 8",
       "title": "Wie? 怎么 + Verb",
-      "summary": "怎么 vor einem Verb fragt nach der Art und Weise: 你怎么去北京？ Wie fährst du nach Peking? 这个字怎么读？ Wie spricht man dieses Zeichen aus?",
+      "summary": "怎么 vor einem Verb fragt nach der Art und Weise: 你爸爸妈妈怎么来北京？ Wie kommen deine Eltern nach Peking? 这个字怎么读？ Wie spricht man dieses Zeichen aus?",
       "explain": [
         "怎么 (zěnme) heißt „wie“ und steht direkt vor dem Verb: 怎么去 wie hinkommen, 怎么说 wie sagen, 怎么写 wie schreiben, 怎么读 wie aussprechen.",
-        "Gefragt wird oft mit der Sache vorn: 这个字怎么读？ 你的名字怎么写？",
+        "Gefragt wird oft mit der Sache vorn: 这个字怎么读？ 你的中文名字怎么写？",
         "Eine sehr nützliche Frage im Unterricht: 这个汉语怎么说？ Wie sagt man das auf Chinesisch?",
         "怎么 kann auch „warum, wieso“ heißen; das kommt später."
       ],
@@ -2432,7 +2432,7 @@
       "summary": "怎么样 am Satzende fragt nach einer Einschätzung: 今天天气怎么样？ Wie ist das Wetter heute? Nach einem Vorschlag heißt es „wie wäre es?“.",
       "explain": [
         "怎么样 (zěnmeyàng) steht dort, wo in der Antwort die Beschreibung steht: 今天天气怎么样？ – 今天天气很好。",
-        "So fragt man nach Meinungen: 这件衣服怎么样？ Wie findest du dieses Kleidungsstück? 你的新工作怎么样？ Wie ist deine neue Arbeit?",
+        "So fragt man nach Meinungen: 这件衣服怎么样？ Wie findest du dieses Kleidungsstück? 这个电影怎么样？ Wie ist dieser Film?",
         "Nach einem Vorschlag mit Komma heißt es „wie wäre es?“: 我们去看电影，怎么样？ Wollen wir ins Kino gehen?",
         "Für Wetter: 冷 kalt, 热 heiß, warm; 下雨 regnen, 下雪 schneien. Bei Wetter-Adjektiven steht wie sonst meist 很: 今天很冷。"
       ],
@@ -2465,11 +2465,11 @@
       "id": "h1-g66",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 63, 26",
       "title": "了 am Satzende: Jetzt ist es so",
-      "summary": "了 am Satzende zeigt, dass eine neue Lage eingetreten ist: 下雨了。 Es regnet (jetzt). 天气热了。 Es ist warm geworden.",
+      "summary": "了 am Satzende zeigt, dass eine neue Lage eingetreten ist: 下雨了。 Es regnet (jetzt). 天气冷了。 Es ist kalt geworden.",
       "explain": [
-        "了 (le) am Ende eines Satzes sagt: „Etwas ist jetzt anders als vorher.“ 下雨了。 Es regnet (jetzt, vorher nicht). 下雪了！ Es schneit!",
-        "Bei Adjektiven heißt das „… geworden“: 天气热了。 Es ist warm geworden.",
-        "Auch bei Uhrzeit und Alter: 八点了。 Es ist schon acht. 我弟弟十岁了。 Mein Bruder ist jetzt zehn.",
+        "了 (le) am Ende eines Satzes sagt: „Etwas ist jetzt anders als vorher.“ 下雨了。 Es regnet (jetzt, vorher nicht). 德国下雪了。 In Deutschland schneit es jetzt.",
+        "Bei Adjektiven heißt das „… geworden“: 天气冷了。 Es ist kalt geworden. 雨小了。 Der Regen hat nachgelassen.",
+        "Auch bei Uhrzeit und Alter: 八点了。 Es ist schon acht. 我弟弟八岁了。 Mein kleiner Bruder ist jetzt acht.",
         "Das 了 in 太好了 gehört zum Ausruf. Ein anderes 了 direkt nach dem Verb („erledigt“) kommt in Lektion 39."
       ],
       "patterns": [

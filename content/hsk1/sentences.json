@@ -6613,34 +6613,34 @@
     },
     {
       "id": "h1-l34-s08",
-      "zh": "欣怡很喜欢唱歌。",
+      "zh": "欣怡，你喜欢唱歌吗？",
       "words": [
         "欣怡|xin1 yi2",
-        "很|hen3",
+        "你|ni3",
         "喜欢|xi3 huan5",
         "唱|chang4",
-        "歌|ge1"
+        "歌|ge1",
+        "吗|ma5"
       ],
-      "spoken": "xin1 yi2/hen2/xi3 huan5/chang4/ge1 .",
-      "de": "Xinyi singt sehr gern."
+      "spoken": "xin1 yi2 , ni2/xi3 huan5/chang4/ge1/ma5 ?",
+      "de": "Xinyi, singst du gern?"
     },
     {
       "id": "h1-l34-s09",
-      "zh": "我喜欢看电影，我朋友也喜欢看电影。",
+      "zh": "我喜欢看电影，浩然也喜欢看电影。",
       "words": [
         "我|wo3",
         "喜欢|xi3 huan5",
         "看|kan4",
         "电影|dian4 ying3",
-        "我|wo3",
-        "朋友|peng2 you5",
+        "浩然|hao4 ran2",
         "也|ye3",
         "喜欢|xi3 huan5",
         "看|kan4",
         "电影|dian4 ying3"
       ],
-      "spoken": "wo2/xi3 huan5/kan4/dian4 ying3 , wo3/peng2 you5/ye2/xi3 huan5/kan4/dian4 ying3 .",
-      "de": "Ich sehe gern Filme, mein Freund auch."
+      "spoken": "wo2/xi3 huan5/kan4/dian4 ying3 , hao4 ran2/ye2/xi3 huan5/kan4/dian4 ying3 .",
+      "de": "Ich sehe gern Filme, Haoran auch."
     },
     {
       "id": "h1-l34-s10",
@@ -6678,15 +6678,15 @@
     },
     {
       "id": "h1-l34-s13",
-      "zh": "老师读，我们听。",
+      "zh": "你读，我听。",
       "words": [
-        "老师|lao3 shi1",
+        "你|ni3",
         "读|du2",
-        "我们|wo3 men5",
+        "我|wo3",
         "听|ting1"
       ],
-      "spoken": "lao3 shi1/du2 , wo3 men5/ting1 .",
-      "de": "Die Lehrerin liest vor, wir hören zu."
+      "spoken": "ni3/du2 , wo3/ting1 .",
+      "de": "Du liest vor, ich höre zu."
     },
     {
       "id": "h1-l34-s14",
@@ -6728,17 +6728,17 @@
     },
     {
       "id": "h1-l34-s17",
-      "zh": "她的字很好看。",
+      "zh": "你的字很好看。",
       "words": [
-        "她|ta1",
+        "你|ni3",
         "的|de5",
         "字|zi4",
         "很|hen3",
         "好看|hao3 kan4"
       ],
-      "spoken": "ta1/de5/zi4/hen2/hao3 kan4 .",
-      "de": "Sie hat eine schöne Handschrift.",
-      "lit": "Ihre Schriftzeichen sind schön."
+      "spoken": "ni3/de5/zi4/hen2/hao3 kan4 .",
+      "de": "Du hast eine schöne Handschrift.",
+      "lit": "Deine Schriftzeichen sind schön."
     },
     {
       "id": "h1-l34-s18",
@@ -6768,9 +6768,9 @@
     },
     {
       "id": "h1-l34-s20",
-      "zh": "他喜欢唱歌，也喜欢看书。",
+      "zh": "我喜欢唱歌，也喜欢看书。",
       "words": [
-        "他|ta1",
+        "我|wo3",
         "喜欢|xi3 huan5",
         "唱|chang4",
         "歌|ge1",
@@ -6779,20 +6779,20 @@
         "看|kan4",
         "书|shu1"
       ],
-      "spoken": "ta1/xi3 huan5/chang4/ge1 , ye2/xi3 huan5/kan4/shu1 .",
-      "de": "Er singt gern und liest auch gern."
+      "spoken": "wo2/xi3 huan5/chang4/ge1 , ye2/xi3 huan5/kan4/shu1 .",
+      "de": "Ich singe gern und lese auch gern."
     },
     {
       "id": "h1-l34-s21",
-      "zh": "你读，我写。",
+      "zh": "你唱，我听。",
       "words": [
         "你|ni3",
-        "读|du2",
+        "唱|chang4",
         "我|wo3",
-        "写|xie3"
+        "听|ting1"
       ],
-      "spoken": "ni3/du2 , wo2/xie3 .",
-      "de": "Du liest vor, ich schreibe."
+      "spoken": "ni3/chang4 , wo3/ting1 .",
+      "de": "Du singst, ich höre zu."
     },
     {
       "id": "h1-l34-s22",
@@ -6820,30 +6820,31 @@
     },
     {
       "id": "h1-l35-s01",
-      "zh": "你会说汉语吗？",
+      "zh": "你哥哥会说汉语吗？",
       "words": [
         "你|ni3",
+        "哥哥|ge1 ge5",
         "会|hui4",
         "说|shuo1",
         "汉语|han4 yu3",
         "吗|ma5"
       ],
-      "spoken": "ni3/hui4/shuo1/han4 yu3/ma5 ?",
-      "de": "Sprichst du Chinesisch?",
-      "lit": "Kannst du Chinesisch sprechen?"
+      "spoken": "ni3/ge1 ge5/hui4/shuo1/han4 yu3/ma5 ?",
+      "de": "Spricht dein älterer Bruder Chinesisch?",
+      "lit": "Kann dein älterer Bruder Chinesisch sprechen?"
     },
     {
       "id": "h1-l35-s02",
-      "zh": "我会说一点儿汉语。",
+      "zh": "他会说一点儿汉语。",
       "words": [
-        "我|wo3",
+        "他|ta1",
         "会|hui4",
         "说|shuo1",
         "一点儿|yi4 dian3 r5",
         "汉语|han4 yu3"
       ],
-      "spoken": "wo3/hui4/shuo1/yi4 dian3 r5/han4 yu3 .",
-      "de": "Ich spreche ein bisschen Chinesisch."
+      "spoken": "ta1/hui4/shuo1/yi4 dian3 r5/han4 yu3 .",
+      "de": "Er spricht ein bisschen Chinesisch."
     },
     {
       "id": "h1-l35-s03",
@@ -6927,17 +6928,17 @@
     },
     {
       "id": "h1-l35-s09",
-      "zh": "老师，我有一个问题。",
+      "zh": "欣怡，我有一个问题。",
       "words": [
-        "老师|lao3 shi1",
+        "欣怡|xin1 yi2",
         "我|wo3",
         "有|you3",
         "一|yi1",
         "个|ge4",
         "问题|wen4 ti2"
       ],
-      "spoken": "lao3 shi1 , wo2/you3/yi2/ge5/wen4 ti2 .",
-      "de": "Ich habe eine Frage. (zur Lehrkraft)"
+      "spoken": "xin1 yi2 , wo2/you3/yi2/ge5/wen4 ti2 .",
+      "de": "Xinyi, ich habe eine Frage."
     },
     {
       "id": "h1-l35-s10",
@@ -6981,16 +6982,18 @@
     },
     {
       "id": "h1-l35-s13",
-      "zh": "我妈妈会说中文。",
+      "zh": "我爸爸妈妈不会说汉语。",
       "words": [
         "我|wo3",
+        "爸爸|ba4 ba5",
         "妈妈|ma1 ma5",
+        "不|bu4",
         "会|hui4",
         "说|shuo1",
-        "中文|zhong1 wen2"
+        "汉语|han4 yu3"
       ],
-      "spoken": "wo3/ma1 ma5/hui4/shuo1/zhong1 wen2 .",
-      "de": "Meine Mutter spricht Chinesisch."
+      "spoken": "wo3/ba4 ba5/ma1 ma5/bu2/hui4/shuo1/han4 yu3 .",
+      "de": "Meine Eltern sprechen kein Chinesisch."
     },
     {
       "id": "h1-l35-s14",
@@ -7008,16 +7011,17 @@
     },
     {
       "id": "h1-l35-s15",
-      "zh": "他今天不能上课。",
+      "zh": "王老师今天不能上课。",
       "words": [
-        "他|ta1",
+        "王|wang2",
+        "老师|lao3 shi1",
         "今天|jin1 tian1",
         "不|bu4",
         "能|neng2",
         "上课|shang4 ke4"
       ],
-      "spoken": "ta1/jin1 tian1/bu4/neng2/shang4 ke4 .",
-      "de": "Er kann heute nicht zum Unterricht kommen."
+      "spoken": "wang2/lao3 shi1/jin1 tian1/bu4/neng2/shang4 ke4 .",
+      "de": "Herr Wang kann heute keinen Unterricht halten."
     },
     {
       "id": "h1-l35-s16",
@@ -7035,14 +7039,15 @@
     },
     {
       "id": "h1-l35-s17",
-      "zh": "他不说话。",
+      "zh": "这里不能说话。",
       "words": [
-        "他|ta1",
+        "这里|zhe4 li3",
         "不|bu4",
+        "能|neng2",
         "说话|shuo1 hua4"
       ],
-      "spoken": "ta1/bu4/shuo1 hua4 .",
-      "de": "Er sagt nichts."
+      "spoken": "zhe4 li5/bu4/neng2/shuo1 hua4 .",
+      "de": "Hier darf man nicht sprechen."
     },
     {
       "id": "h1-l35-s18",
@@ -7058,17 +7063,19 @@
     },
     {
       "id": "h1-l35-s19",
-      "zh": "我问老师一个问题。",
+      "zh": "我明天问王老师这个问题。",
       "words": [
         "我|wo3",
+        "明天|ming2 tian1",
         "问|wen4",
+        "王|wang2",
         "老师|lao3 shi1",
-        "一|yi1",
-        "个|ge4",
+        "这个|zhe4 ge5",
         "问题|wen4 ti2"
       ],
-      "spoken": "wo3/wen4/lao3 shi1/yi2/ge5/wen4 ti2 .",
-      "de": "Ich stelle der Lehrerin eine Frage."
+      "spoken": "wo3/ming2 tian1/wen4/wang2/lao3 shi1/zhe4 ge5/wen4 ti2 .",
+      "de": "Ich frage morgen Herrn Wang danach.",
+      "lit": "Ich frage morgen Herrn Wang diese Frage."
     },
     {
       "id": "h1-l35-s20",
@@ -7086,10 +7093,9 @@
     },
     {
       "id": "h1-l35-s21",
-      "zh": "我哥哥会说汉语，也会写汉字。",
+      "zh": "保罗会说汉语，也会写汉字。",
       "words": [
-        "我|wo3",
-        "哥哥|ge1 ge5",
+        "保罗|bao3 luo2",
         "会|hui4",
         "说|shuo1",
         "汉语|han4 yu3",
@@ -7098,21 +7104,21 @@
         "写|xie3",
         "汉字|han4 zi4"
       ],
-      "spoken": "wo3/ge1 ge5/hui4/shuo1/han4 yu3 , ye3/hui4/xie3/han4 zi4 .",
-      "de": "Mein älterer Bruder spricht Chinesisch und kann auch Schriftzeichen schreiben."
+      "spoken": "bao3 luo2/hui4/shuo1/han4 yu3 , ye3/hui4/xie3/han4 zi4 .",
+      "de": "Paul spricht Chinesisch und kann auch Schriftzeichen schreiben."
     },
     {
       "id": "h1-l35-s22",
-      "zh": "我姐姐在北京读书。",
+      "zh": "我弟弟在小学读书。",
       "words": [
         "我|wo3",
-        "姐姐|jie3 jie5",
+        "弟弟|di4 di5",
         "在|zai4",
-        "北京|bei3 jing1",
+        "小学|xiao3 xue2",
         "读书|du2 shu1"
       ],
-      "spoken": "wo2/jie3 jie5/zai4/bei3 jing1/du2 shu1 .",
-      "de": "Meine ältere Schwester studiert in Peking."
+      "spoken": "wo3/di4 di5/zai4/xiao3 xue2/du2 shu1 .",
+      "de": "Mein kleiner Bruder geht in die Grundschule."
     },
     {
       "id": "h1-l35-s23",
@@ -7123,7 +7129,7 @@
         "老师|lao3 shi1"
       ],
       "spoken": "ni3/wen4/lao3 shi1 .",
-      "de": "Frag die Lehrerin."
+      "de": "Frag den Lehrer."
     },
     {
       "id": "h1-l35-s24",
@@ -7140,55 +7146,57 @@
     },
     {
       "id": "h1-l36-s01",
-      "zh": "你怎么去北京？",
+      "zh": "你爸爸妈妈怎么来北京？",
       "words": [
         "你|ni3",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
         "怎么|zen3 me5",
-        "去|qu4",
+        "来|lai2",
         "北京|bei3 jing1"
       ],
-      "spoken": "ni2/zen3 me5/qu4/bei3 jing1 ?",
-      "de": "Wie fährst du nach Peking?"
+      "spoken": "ni3/ba4 ba5/ma1 ma5/zen3 me5/lai2/bei3 jing1 ?",
+      "de": "Wie kommen deine Eltern nach Peking?"
     },
     {
       "id": "h1-l36-s02",
-      "zh": "我坐火车去北京。",
+      "zh": "他们坐飞机来北京。",
       "words": [
-        "我|wo3",
+        "他们|ta1 men5",
         "坐|zuo4",
-        "火车|huo3 che1",
-        "去|qu4",
+        "飞机|fei1 ji1",
+        "来|lai2",
         "北京|bei3 jing1"
       ],
-      "spoken": "wo3/zuo4/huo3 che1/qu4/bei3 jing1 .",
-      "de": "Ich fahre mit dem Zug nach Peking.",
-      "lit": "Ich sitze Zug, fahre nach Peking."
+      "spoken": "ta1 men5/zuo4/fei1 ji1/lai2/bei3 jing1 .",
+      "de": "Sie kommen mit dem Flugzeug nach Peking.",
+      "lit": "Sie sitzen Flugzeug, kommen nach Peking."
     },
     {
       "id": "h1-l36-s03",
-      "zh": "我爸爸开车去公司。",
+      "zh": "我开车去医院。",
       "words": [
         "我|wo3",
-        "爸爸|ba4 ba5",
         "开车|kai1 che1",
-        "去|qu4",
-        "公司|gong1 si1"
-      ],
-      "spoken": "wo3/ba4 ba5/kai1 che1/qu4/gong1 si1 .",
-      "de": "Mein Vater fährt mit dem Auto in die Firma."
-    },
-    {
-      "id": "h1-l36-s04",
-      "zh": "我们坐出租车去医院。",
-      "words": [
-        "我们|wo3 men5",
-        "坐|zuo4",
-        "出租车|chu1 zu1 che1",
         "去|qu4",
         "医院|yi1 yuan4"
       ],
-      "spoken": "wo3 men5/zuo4/chu1 zu1 che1/qu4/yi1 yuan4 .",
-      "de": "Wir fahren mit dem Taxi ins Krankenhaus."
+      "spoken": "wo3/kai1 che1/qu4/yi1 yuan4 .",
+      "de": "Ich fahre mit dem Auto ins Krankenhaus."
+    },
+    {
+      "id": "h1-l36-s04",
+      "zh": "我晚上坐出租车回学校。",
+      "words": [
+        "我|wo3",
+        "晚上|wan3 shang5",
+        "坐|zuo4",
+        "出租车|chu1 zu1 che1",
+        "回|hui2",
+        "学校|xue2 xiao4"
+      ],
+      "spoken": "wo2/wan3 shang5/zuo4/chu1 zu1 che1/hui2/xue2 xiao4 .",
+      "de": "Am Abend fahre ich mit dem Taxi zur Uni zurück."
     },
     {
       "id": "h1-l36-s05",
@@ -7229,26 +7237,27 @@
     },
     {
       "id": "h1-l36-s08",
-      "zh": "请坐。",
+      "zh": "请上车。",
       "words": [
         "请|qing3",
-        "坐|zuo4"
+        "上|shang4",
+        "车|che1"
       ],
-      "spoken": "qing3/zuo4 .",
-      "de": "Bitte setzen Sie sich."
+      "spoken": "qing3/shang4/che1 .",
+      "de": "Steig bitte ein."
     },
     {
       "id": "h1-l36-s09",
-      "zh": "飞机几点到？",
+      "zh": "我们几点到？",
       "words": [
-        "飞机|fei1 ji1",
+        "我们|wo3 men5",
         "几|ji3",
         "点|dian3",
         "到|dao4"
       ],
-      "spoken": "fei1 ji1/ji2/dian3/dao4 ?",
-      "de": "Um wie viel Uhr landet das Flugzeug?",
-      "lit": "Flugzeug wie viel Uhr ankommen?"
+      "spoken": "wo3 men5/ji2/dian3/dao4 ?",
+      "de": "Wann sind wir da?",
+      "lit": "Wir um wie viel Uhr ankommen?"
     },
     {
       "id": "h1-l36-s10",
@@ -7265,19 +7274,19 @@
     },
     {
       "id": "h1-l36-s11",
-      "zh": "坐飞机去北京要两个小时。",
+      "zh": "我开车去医院要二十分钟。",
       "words": [
-        "坐|zuo4",
-        "飞机|fei1 ji1",
+        "我|wo3",
+        "开车|kai1 che1",
         "去|qu4",
-        "北京|bei3 jing1",
+        "医院|yi1 yuan4",
         "要|yao4",
-        "两|liang3",
-        "个|ge4",
-        "小时|xiao3 shi2"
+        "二|er4",
+        "十|shi2",
+        "分钟|fen1 zhong1"
       ],
-      "spoken": "zuo4/fei1 ji1/qu4/bei3 jing1/yao4/liang3/ge5/xiao3 shi2 .",
-      "de": "Mit dem Flugzeug braucht man zwei Stunden nach Peking."
+      "spoken": "wo3/kai1 che1/qu4/yi1 yuan4/yao4/er4/shi2/fen1 zhong1 .",
+      "de": "Mit dem Auto brauche ich zwanzig Minuten ins Krankenhaus."
     },
     {
       "id": "h1-l36-s12",
@@ -7293,28 +7302,31 @@
     },
     {
       "id": "h1-l36-s13",
-      "zh": "他坐出租车回家。",
+      "zh": "欣怡坐出租车去浩然家。",
       "words": [
-        "他|ta1",
+        "欣怡|xin1 yi2",
         "坐|zuo4",
         "出租车|chu1 zu1 che1",
-        "回|hui2",
+        "去|qu4",
+        "浩然|hao4 ran2",
         "家|jia1"
       ],
-      "spoken": "ta1/zuo4/chu1 zu1 che1/hui2/jia1 .",
-      "de": "Er fährt mit dem Taxi nach Hause."
+      "spoken": "xin1 yi2/zuo4/chu1 zu1 che1/qu4/hao4 ran2/jia1 .",
+      "de": "Xinyi fährt mit dem Taxi zu Haoran."
     },
     {
       "id": "h1-l36-s14",
-      "zh": "你们怎么去学校？",
+      "zh": "你的孩子怎么去学校？",
       "words": [
-        "你们|ni3 men5",
+        "你|ni3",
+        "的|de5",
+        "孩子|hai2 zi5",
         "怎么|zen3 me5",
         "去|qu4",
         "学校|xue2 xiao4"
       ],
-      "spoken": "ni3 men5/zen3 me5/qu4/xue2 xiao4 ?",
-      "de": "Wie kommt ihr zur Schule?"
+      "spoken": "ni3/de5/hai2 zi5/zen3 me5/qu4/xue2 xiao4 ?",
+      "de": "Wie kommen deine Kinder zur Schule?"
     },
     {
       "id": "h1-l36-s15",
@@ -7329,67 +7341,71 @@
     },
     {
       "id": "h1-l36-s16",
-      "zh": "他开出租车。",
+      "zh": "浩然的爸爸开出租车。",
       "words": [
-        "他|ta1",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "爸爸|ba4 ba5",
         "开|kai1",
         "出租车|chu1 zu1 che1"
       ],
-      "spoken": "ta1/kai1/chu1 zu1 che1 .",
-      "de": "Er fährt Taxi.",
+      "spoken": "hao4 ran2/de5/ba4 ba5/kai1/chu1 zu1 che1 .",
+      "de": "Haorans Vater fährt Taxi.",
       "note": "Gemeint ist der Beruf: Er ist Taxifahrer."
     },
     {
       "id": "h1-l36-s17",
-      "zh": "火车上人很多。",
+      "zh": "车里有一只大狗！",
       "words": [
-        "火车|huo3 che1",
-        "上|shang4",
-        "人|ren2",
-        "很|hen3",
-        "多|duo1"
+        "车|che1",
+        "里|li3",
+        "有|you3",
+        "一|yi1",
+        "只|zhi1",
+        "大|da4",
+        "狗|gou3"
       ],
-      "spoken": "huo3 che1/shang5/ren2/hen3/duo1 .",
-      "de": "Im Zug sind viele Leute."
+      "spoken": "che1/li5/you3/yi4/zhi1/da4/gou3 !",
+      "de": "Im Auto sitzt ein großer Hund!"
     },
     {
       "id": "h1-l36-s18",
-      "zh": "他们坐飞机去中国。",
+      "zh": "你喜欢坐火车吗？",
       "words": [
-        "他们|ta1 men5",
+        "你|ni3",
+        "喜欢|xi3 huan5",
         "坐|zuo4",
-        "飞机|fei1 ji1",
-        "去|qu4",
-        "中国|zhong1 guo2"
+        "火车|huo3 che1",
+        "吗|ma5"
       ],
-      "spoken": "ta1 men5/zuo4/fei1 ji1/qu4/zhong1 guo2 .",
-      "de": "Sie fliegen nach China."
+      "spoken": "ni2/xi3 huan5/zuo4/huo3 che1/ma5 ?",
+      "de": "Fährst du gern Zug?"
     },
     {
       "id": "h1-l36-s19",
-      "zh": "你的名字怎么写？",
+      "zh": "你的中文名字怎么写？",
       "words": [
         "你|ni3",
         "的|de5",
+        "中文|zhong1 wen2",
         "名字|ming2 zi5",
         "怎么|zen3 me5",
         "写|xie3"
       ],
-      "spoken": "ni3/de5/ming2 zi5/zen3 me5/xie3 ?",
-      "de": "Wie schreibt man deinen Namen?"
+      "spoken": "ni3/de5/zhong1 wen2/ming2 zi5/zen3 me5/xie3 ?",
+      "de": "Wie schreibt man deinen chinesischen Namen?"
     },
     {
       "id": "h1-l36-s20",
-      "zh": "请坐，请喝茶。",
+      "zh": "请坐前边。",
       "words": [
         "请|qing3",
         "坐|zuo4",
-        "请|qing3",
-        "喝|he1",
-        "茶|cha2"
+        "前|qian2",
+        "边|bian1"
       ],
-      "spoken": "qing3/zuo4 , qing3/he1/cha2 .",
-      "de": "Bitte setzen Sie sich und trinken Sie einen Tee."
+      "spoken": "qing3/zuo4/qian2/bian5 .",
+      "de": "Setz dich bitte nach vorn."
     },
     {
       "id": "h1-l36-s21",
@@ -7408,30 +7424,31 @@
     },
     {
       "id": "h1-l36-s22",
-      "zh": "请开电视。",
+      "zh": "我们开车去浩然家。",
       "words": [
-        "请|qing3",
-        "开|kai1",
-        "电视|dian4 shi4"
+        "我们|wo3 men5",
+        "开车|kai1 che1",
+        "去|qu4",
+        "浩然|hao4 ran2",
+        "家|jia1"
       ],
-      "spoken": "qing3/kai1/dian4 shi4 .",
-      "de": "Mach bitte den Fernseher an."
+      "spoken": "wo3 men5/kai1 che1/qu4/hao4 ran2/jia1 .",
+      "de": "Wir fahren mit dem Auto zu Haoran."
     },
     {
       "id": "h1-l36-s23",
-      "zh": "坐火车去北京要几个小时？",
+      "zh": "开车去浩然家要多少分钟？",
       "words": [
-        "坐|zuo4",
-        "火车|huo3 che1",
+        "开车|kai1 che1",
         "去|qu4",
-        "北京|bei3 jing1",
+        "浩然|hao4 ran2",
+        "家|jia1",
         "要|yao4",
-        "几|ji3",
-        "个|ge4",
-        "小时|xiao3 shi2"
+        "多少|duo1 shao5",
+        "分钟|fen1 zhong1"
       ],
-      "spoken": "zuo4/huo3 che1/qu4/bei3 jing1/yao4/ji3/ge5/xiao3 shi2 ?",
-      "de": "Wie viele Stunden braucht man mit dem Zug nach Peking?"
+      "spoken": "kai1 che1/qu4/hao4 ran2/jia1/yao4/duo1 shao5/fen1 zhong1 ?",
+      "de": "Wie viele Minuten braucht man mit dem Auto zu Haoran?"
     },
     {
       "id": "h1-l36-s24",
@@ -7448,15 +7465,18 @@
     },
     {
       "id": "h1-l36-s25",
-      "zh": "保罗开车去医院。",
+      "zh": "保罗，你的狗叫什么名字？",
       "words": [
         "保罗|bao3 luo2",
-        "开车|kai1 che1",
-        "去|qu4",
-        "医院|yi1 yuan4"
+        "你|ni3",
+        "的|de5",
+        "狗|gou3",
+        "叫|jiao4",
+        "什么|shen2 me5",
+        "名字|ming2 zi5"
       ],
-      "spoken": "bao3 luo2/kai1 che1/qu4/yi1 yuan4 .",
-      "de": "Paul fährt mit dem Auto ins Krankenhaus."
+      "spoken": "bao3 luo2 , ni3/de5/gou3/jiao4/shen2 me5/ming2 zi5 ?",
+      "de": "Paul, wie heißt dein Hund?"
     },
     {
       "id": "h1-l37-s01",
@@ -7471,15 +7491,15 @@
     },
     {
       "id": "h1-l37-s02",
-      "zh": "今天天气很好。",
+      "zh": "昨天天气很好。",
       "words": [
-        "今天|jin1 tian1",
+        "昨天|zuo2 tian1",
         "天气|tian1 qi4",
         "很|hen3",
         "好|hao3"
       ],
-      "spoken": "jin1 tian1/tian1 qi4/hen2/hao3 .",
-      "de": "Heute ist schönes Wetter."
+      "spoken": "zuo2 tian1/tian1 qi4/hen2/hao3 .",
+      "de": "Gestern war schönes Wetter."
     },
     {
       "id": "h1-l37-s03",
@@ -7494,15 +7514,15 @@
     },
     {
       "id": "h1-l37-s04",
-      "zh": "北京的天气怎么样？",
+      "zh": "德国的天气怎么样？",
       "words": [
-        "北京|bei3 jing1",
+        "德国|de2 guo2",
         "的|de5",
         "天气|tian1 qi4",
         "怎么样|zen3 me5 yang4"
       ],
-      "spoken": "bei3 jing1/de5/tian1 qi4/zen3 me5 yang4 ?",
-      "de": "Wie ist das Wetter in Peking?"
+      "spoken": "de2 guo2/de5/tian1 qi4/zen3 me5 yang4 ?",
+      "de": "Wie ist das Wetter in Deutschland?"
     },
     {
       "id": "h1-l37-s05",
@@ -7518,25 +7538,26 @@
     },
     {
       "id": "h1-l37-s06",
-      "zh": "下雪了！",
+      "zh": "德国下雪了。",
       "words": [
+        "德国|de2 guo2",
         "下|xia4",
         "雪|xue3",
         "了|le5"
       ],
-      "spoken": "xia4/xue3/le5 !",
-      "de": "Es schneit!"
+      "spoken": "de2 guo2/xia4/xue3/le5 .",
+      "de": "In Deutschland schneit es jetzt."
     },
     {
       "id": "h1-l37-s07",
-      "zh": "天气热了。",
+      "zh": "天气冷了。",
       "words": [
         "天气|tian1 qi4",
-        "热|re4",
+        "冷|leng3",
         "了|le5"
       ],
-      "spoken": "tian1 qi4/re4/le5 .",
-      "de": "Es ist warm geworden."
+      "spoken": "tian1 qi4/leng3/le5 .",
+      "de": "Es ist kalt geworden."
     },
     {
       "id": "h1-l37-s08",
@@ -7551,14 +7572,16 @@
     },
     {
       "id": "h1-l37-s09",
-      "zh": "外边很热。",
+      "zh": "房间里很热。",
       "words": [
-        "外边|wai4 bian5",
+        "房间|fang2 jian1",
+        "里|li3",
         "很|hen3",
         "热|re4"
       ],
-      "spoken": "wai4 bian5/hen3/re4 .",
-      "de": "Draußen ist es heiß."
+      "spoken": "fang2 jian1/li5/hen3/re4 .",
+      "de": "Im Zimmer ist es warm.",
+      "note": "Im Winter wird in Peking kräftig geheizt."
     },
     {
       "id": "h1-l37-s10",
@@ -7600,39 +7623,38 @@
     },
     {
       "id": "h1-l37-s13",
-      "zh": "今天不冷。",
+      "zh": "明天不冷。",
       "words": [
-        "今天|jin1 tian1",
+        "明天|ming2 tian1",
         "不|bu4",
         "冷|leng3"
       ],
-      "spoken": "jin1 tian1/bu4/leng3 .",
-      "de": "Heute ist es nicht kalt."
+      "spoken": "ming2 tian1/bu4/leng3 .",
+      "de": "Morgen ist es nicht kalt."
     },
     {
       "id": "h1-l37-s14",
-      "zh": "昨天很热。",
+      "zh": "明天天气怎么样？",
       "words": [
-        "昨天|zuo2 tian1",
-        "很|hen3",
-        "热|re4"
+        "明天|ming2 tian1",
+        "天气|tian1 qi4",
+        "怎么样|zen3 me5 yang4"
       ],
-      "spoken": "zuo2 tian1/hen3/re4 .",
-      "de": "Gestern war es heiß."
+      "spoken": "ming2 tian1/tian1 qi4/zen3 me5 yang4 ?",
+      "de": "Wie wird das Wetter morgen?"
     },
     {
       "id": "h1-l37-s15",
-      "zh": "这儿的天气不太好。",
+      "zh": "今天天气不太好。",
       "words": [
-        "这儿|zhe4 r5",
-        "的|de5",
+        "今天|jin1 tian1",
         "天气|tian1 qi4",
         "不|bu4",
         "太|tai4",
         "好|hao3"
       ],
-      "spoken": "zhe4 r5/de5/tian1 qi4/bu2/tai4/hao3 .",
-      "de": "Das Wetter hier ist nicht besonders."
+      "spoken": "jin1 tian1/tian1 qi4/bu2/tai4/hao3 .",
+      "de": "Heute ist das Wetter nicht besonders."
     },
     {
       "id": "h1-l37-s16",
@@ -7658,29 +7680,28 @@
     },
     {
       "id": "h1-l37-s18",
-      "zh": "你的新工作怎么样？",
+      "zh": "我的新衣服怎么样？",
       "words": [
-        "你|ni3",
+        "我|wo3",
         "的|de5",
         "新|xin1",
-        "工作|gong1 zuo4",
+        "衣服|yi1 fu5",
         "怎么样|zen3 me5 yang4"
       ],
-      "spoken": "ni3/de5/xin1/gong1 zuo4/zen3 me5 yang4 ?",
-      "de": "Wie ist deine neue Arbeit?"
+      "spoken": "wo3/de5/xin1/yi1 fu5/zen3 me5 yang4 ?",
+      "de": "Wie findest du meine neuen Sachen?"
     },
     {
       "id": "h1-l37-s19",
-      "zh": "我弟弟十岁了。",
+      "zh": "雨小了。",
       "words": [
-        "我|wo3",
-        "弟弟|di4 di5",
-        "十|shi2",
-        "岁|sui4",
+        "雨|yu3",
+        "小|xiao3",
         "了|le5"
       ],
-      "spoken": "wo3/di4 di5/shi2/sui4/le5 .",
-      "de": "Mein jüngerer Bruder ist jetzt zehn."
+      "spoken": "yu2/xiao3/le5 .",
+      "de": "Der Regen hat nachgelassen.",
+      "lit": "Der Regen ist klein geworden."
     },
     {
       "id": "h1-l37-s20",
@@ -7696,15 +7717,14 @@
     },
     {
       "id": "h1-l37-s21",
-      "zh": "这家书店怎么样？",
+      "zh": "这个电影怎么样？",
       "words": [
-        "这|zhe4",
-        "家|jia1",
-        "书店|shu1 dian4",
+        "这个|zhe4 ge5",
+        "电影|dian4 ying3",
         "怎么样|zen3 me5 yang4"
       ],
-      "spoken": "zhe4/jia1/shu1 dian4/zen3 me5 yang4 ?",
-      "de": "Wie ist diese Buchhandlung?"
+      "spoken": "zhe4 ge5/dian4 ying2/zen3 me5 yang4 ?",
+      "de": "Wie ist dieser Film?"
     },
     {
       "id": "h1-l37-s22",
@@ -7720,29 +7740,30 @@
     },
     {
       "id": "h1-l37-s23",
-      "zh": "白天很热，晚上很冷。",
+      "zh": "白天不太冷，晚上很冷。",
       "words": [
         "白天|bai2 tian1",
-        "很|hen3",
-        "热|re4",
+        "不|bu4",
+        "太|tai4",
+        "冷|leng3",
         "晚上|wan3 shang5",
         "很|hen3",
         "冷|leng3"
       ],
-      "spoken": "bai2 tian1/hen3/re4 , wan3 shang5/hen2/leng3 .",
-      "de": "Tagsüber ist es heiß, nachts kalt."
+      "spoken": "bai2 tian1/bu2/tai4/leng3 , wan3 shang5/hen2/leng3 .",
+      "de": "Tagsüber ist es nicht so kalt, abends sehr kalt."
     },
     {
       "id": "h1-l37-s24",
-      "zh": "北京下雪了。",
+      "zh": "明天下雪吗？",
       "words": [
-        "北京|bei3 jing1",
+        "明天|ming2 tian1",
         "下|xia4",
         "雪|xue3",
-        "了|le5"
+        "吗|ma5"
       ],
-      "spoken": "bei3 jing1/xia4/xue3/le5 .",
-      "de": "In Peking schneit es jetzt."
+      "spoken": "ming2 tian1/xia4/xue3/ma5 ?",
+      "de": "Schneit es morgen?"
     },
     {
       "id": "h1-l37-s25",
@@ -7770,14 +7791,16 @@
     },
     {
       "id": "h1-l37-s27",
-      "zh": "这里很热。",
+      "zh": "我想喝热茶。",
       "words": [
-        "这里|zhe4 li3",
-        "很|hen3",
-        "热|re4"
+        "我|wo3",
+        "想|xiang3",
+        "喝|he1",
+        "热|re4",
+        "茶|cha2"
       ],
-      "spoken": "zhe4 li5/hen3/re4 .",
-      "de": "Hier ist es heiß."
+      "spoken": "wo2/xiang3/he1/re4/cha2 .",
+      "de": "Ich möchte heißen Tee trinken."
     },
     {
       "id": "h1-l39-s01",
