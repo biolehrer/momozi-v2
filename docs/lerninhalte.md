@@ -44,7 +44,7 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 ```
 
 - Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
-- `scene` (optional): ein kurzer Satz, höchstens 100 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie dezent. Figuren und ausführliche Szenenbeschreibungen als Vorlage für neue Sätze: `docs/figuren-und-szenen.md`.
+- `scene` (optional): ein kurzer Satz, höchstens 100 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie klein im Lektionsfenster unter dem Titel. Figuren und ausführliche Szenenbeschreibungen als Vorlage für neue Sätze: `docs/figuren-und-szenen.md`.
 - `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test).
 - `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen (vorgezogen) oder aus `extra-words.json`, mit Grenzen (Abschnitt „Zusatzwortschatz“). Beide gelten ab dieser Lektion als bekannt.
 - `sentences`: Lernsätze (vorgestellt und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
@@ -110,7 +110,7 @@ Die HSK-Stufen bestimmen Reihenfolge und Umfang. Manche Szenen brauchen trotzdem
 - Nur Wörter vorziehen, keine Grammatik: Ein vorgezogenes Wort muss im Satzbau der Stufe funktionieren (一起 in HSK 1 ja, 还是 für Oder-Fragen nein, weil das HSK-2-Grammatik ist). Ausnahme ist eine feste Wendung mit kurzer Erklärung.
 - Grenzen, von der Inhaltsprüfung kontrolliert: Vorgezogene HSK-Wörter und Zusatzwörter der Art `wort` höchstens 10 % der Wortliste je Stufe (HSK 1: 30) und höchstens 3 je Lektion. Länder, Städte und Sprachen (`ort`, `sprache`) höchstens 20 je Stufe. Namen ohne Grenze.
 - Ausnahmen von der Grenze je Lektion (bis 5) stehen mit Grund in `scripts/content/extra-exceptions.json`. Ausnahmen und höhere Grenzen gibt der Nutzer frei, weil sie die Prüfung lockern.
-- Die App zeigt beim neuen Wort die eigentliche HSK-Stufe, bei einem vorgezogenen Wort mit dem Zusatz „vorgezogen“ (HSK 2 · vorgezogen), sonst „Zusatzwort“. Der Tab „Wörter“ findet Zusatzwörter mit dem Abzeichen „Zusatzwort“, getrennt vom ungeprüften Wörterbuch. Im Test fragt die App Namen (`k: name`) nicht als eigenes Wort ab, sie kommen dort nur in Sätzen vor. XP zählen pro Lektion, Zusatzwörter ändern daran nichts. Ein vorgezogenes Wort gilt ab seiner Lektion als bekannt und wird in seiner eigenen Stufe nicht noch einmal eingeführt.
+- Die App zeigt beim neuen Wort die eigentliche HSK-Stufe, bei einem vorgezogenen Wort mit dem Zusatz „vorgezogen“ (HSK 2 · vorgezogen), sonst „Zusatzwort“. Der Tab „Wörter“ findet Zusatzwörter mit dem Abzeichen „Zusatzwort“, getrennt vom ungeprüften Wörterbuch. Namen (`k: name`) stellt die App beim ersten Vorkommen vor, fragt sie aber nie als eigenes Wort ab (auch nicht als Ablenker oder in „Finde die Paare“); geübt werden sie nur in Sätzen. XP zählen pro Lektion, Zusatzwörter ändern daran nichts. Ein vorgezogenes Wort gilt ab seiner Lektion als bekannt und wird in seiner eigenen Stufe nicht noch einmal eingeführt.
 - Aufnahmen: Alle HSK-Wörter haben schon eine; neue Zusatzwörter brauchen eine eigene in der Audiodatenbank.
 
 ## toene.json
@@ -152,10 +152,10 @@ Die Tests dazu stehen in `scripts/content/course-rules.test.ts`.
 
 Die App erzeugt die Übungen aus den Inhalten (`src/lib/lesson/plan.ts`, eine Lektion dauert etwa zehn Minuten):
 
-1. Neue Wörter in Dreiergruppen: vorstellen (Zeichen, Pinyin, Aussprache, Bedeutung), dann abfragen (Bedeutung wählen, Zeichen wählen, hören).
+1. Neue Wörter in Dreiergruppen: vorstellen (Zeichen, Pinyin, Aussprache, Bedeutung), dann abfragen (Bedeutung wählen, Zeichen wählen, hören). Namen werden nur vorgestellt.
 2. Paare finden mit den neuen Wörtern.
-3. Grammatik-Karten der Lektion.
-4. Lernsätze: vorstellen, dann aus Bausteinen bauen. Ein Baustein spricht beim Antippen sein Wort, nach der richtigen Lösung kommt der ganze Satz.
+3. Je Grammatikpunkt (auch Kultur-Einschübe): die Karte, dann gleich seine Lernsätze vorstellen und aus Bausteinen bauen, erst danach der nächste Punkt. Seine Lernsätze sind die Lernsätze der Lektion unter seinen `examples`; ein Satz, der Beispiel mehrerer Punkte der Lektion ist, kommt nach dem letzten davon, damit keine Regel vor ihrer Erklärung gebaut wird. Ein Baustein spricht beim Antippen sein Wort, nach der richtigen Lösung kommt der ganze Satz.
+4. Übrige Lernsätze: vorstellen, dann bauen.
 5. Gemischter Block: Übungssätze bauen, übersetzen (Chinesisch → Deutsch als Auswahl), hören und bauen, Lücken, Lernsätze in anderer Form, dazu fällige Wörter und Sätze früherer Lektionen.
 
 Hörübungen gibt es nur, wenn die Aussprache vorhanden ist und automatisch abgespielt wird (Optionen). Eine falsche Antwort kommt drei Übungen später noch einmal, höchstens zweimal; der Fortschrittsbalken hat ein festes Ziel. Wiederholungs- und Testlektionen sowie die freie Wiederholung im Pfad bestehen nur aus dem gemischten Block. Nennt `review` mehr Sätze, als in eine Runde passen, wählt jeder Durchgang neu aus.
@@ -184,7 +184,7 @@ Die Audiodatenbank liegt in einem eigenen Repository und erscheint unter `VITE_A
 - `sentences`: je Satz-ID eine Datei. `p` ist genau der `spoken`-Text, aus dem sie entstand. Passt `p` nicht mehr zum Satz, gilt die Datei als veraltet und wird nicht gespielt. `t` (optional) gibt die Wortzeiten in Millisekunden, je Eintrag in `words` ein Paar; damit hebt die App das gesprochene Wort hervor.
 - MP3 mono. Die App gleicht die Lautheit an und speichert abgespielte Dateien für den Offline-Modus.
 
-Vorläufig, bis die Datenbank online ist: Die App nimmt die Wort-Aufnahmen der Momozì-Seite (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab) und setzt Sätze ohne eigene Aufnahme aus den Wörtern zusammen (Stille gekürzt, kurze Pausen). Beides ist in der App als vorläufig gekennzeichnet. Wörter ohne Aufnahme (vor allem Namen) machen den Satz stumm; solche Sätze kommen nicht als Hörübung. Liegt die Datenbank vor, gelten ihre Dateien zuerst, ohne Änderung an der App.
+Vorläufig, bis die Datenbank online ist: Die App nimmt die Wort-Aufnahmen der Momozì-Seite (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab) und setzt Sätze ohne eigene Aufnahme aus den Wörtern zusammen (Stille gekürzt, kurze Pausen). Beides ist in der App als vorläufig gekennzeichnet. Wörter ohne Aufnahme (vor allem Namen) machen den Satz stumm; solche Sätze kommen nicht als Hörübung. Liegt die Datenbank vor, gelten ihre Dateien zuerst, ohne Änderung an der App. Zusammengesetzt wird auch, solange die Aufnahme eines Satzes veraltet ist (Text geändert, neue Aufnahme noch nicht im Index). Den Index holt die App bei jedem Start zuerst aus dem Netz und nur offline aus dem Speicher, damit neue Aufnahmen gleich gelten.
 
 ## Zeichen schreiben (Plan)
 

@@ -4,12 +4,17 @@
 // Neue Lektion („neu“):
 //   1. neue Wörter in Dreiergruppen: vorstellen, dann gleich abfragen (Bedeutung, Hören, Zeichen im Wechsel)
 //   2. Paare finden mit den neuen Wörtern
-//   3. Grammatik erklären
-//   4. Lernsätze: vorstellen, dann aus Bausteinen bauen
+//   3. je Grammatikpunkt (auch Kultur-Einschübe): erklären, dann gleich seine Lernsätze vorstellen und bauen, erst
+//      danach der nächste Punkt. Welche Lernsätze zu welchem Punkt gehören, bestimmt sentencesByGrammar
+//      (content.ts), dieselbe Zuordnung, mit der die Inhaltsprüfung mindestens zwei Sätze je Punkt verlangt. So folgt
+//      nie eine Erklärung direkt auf die andere, und kein Satz wird vor der Regel gebaut, die er zeigt.
+//   4. übrige Lernsätze: vorstellen, dann aus Bausteinen bauen
 //   5. Übungsblock gemischt: Übungssätze (bauen, übersetzen, hören), Lücken, Lernsätze noch einmal anders,
 //      Wiederholung früherer Sätze und Wörter
 // Wiederholung, Test und die freie Wiederholung im Pfad: nur der gemischte Übungsblock aus früher Gelerntem.
-import { newWordsOf, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
+// Namen (Zusatzwörter mit k: "name") werden nur vorgestellt und kommen dann in Sätzen vor: keine Wortabfrage, keine
+// Paare, keine Ablenker.
+import { newWordsOf, sentencesByGrammar, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
 import { shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import { buildTiles, sameMeaning, translationOptions, wordOptions } from './distractors.ts'
@@ -21,11 +26,13 @@ export interface PlanContext {
   grammar: (id: string) => GrammarPoint | undefined
   /** gibt es eine Aufnahme für das Wort? */
   wordAudio: (key: string) => boolean
+  /** Personenname? Namen werden nicht als Wort abgefragt */
+  isName: (key: string) => boolean
   /** lässt sich der Satz vorspielen (eigene Aufnahme oder alle Wörter einzeln)? */
   sentenceAudio: (id: string) => boolean
-  /** Wörter für Ablenker in Abfragen, bevorzugte zuerst (Lektion, bekannte, weitere der Stufe) */
+  /** Wörter für Ablenker in Abfragen, bevorzugte zuerst (Lektion, bekannte, weitere der Stufe); ohne Namen */
   wordPool: string[]
-  /** bekannte Wörter für Satzbausteine (nur Gelerntes, damit Ablenker lesbar sind) */
+  /** bekannte Wörter für Satzbausteine (nur Gelerntes, damit Ablenker lesbar sind); ohne Namen */
   tilePool: string[]
   /** bekannte Sätze für Übersetzungs-Ablenker, bevorzugte zuerst */
   sentencePool: string[]
@@ -56,7 +63,7 @@ function pairsOf(keys: readonly string[], ctx: PlanContext): Exercise | null {
   const out: string[] = []
   for (const k of keys) {
     const w = ctx.word(k)
-    if (!w || chosen.some((c) => c.s === w.s || sameMeaning(c, w))) continue
+    if (!w || ctx.isName(k) || chosen.some((c) => c.s === w.s || sameMeaning(c, w))) continue
     chosen.push(w)
     out.push(k)
     if (out.length >= PAIRS_MAX) break
@@ -108,9 +115,9 @@ export function mixBlock(items: readonly Exercise[], rng: Rng): Exercise[] {
 /** Übungen für Wiederholungen: Wörter abfragen, Paare, Sätze in wechselnder Form */
 function reviewBlock(set: ReviewSet, ctx: PlanContext, offset = 0): Exercise[] {
   const block: Exercise[] = []
-  set.words.forEach((k, i) => {
-    if (ctx.word(k)) block.push(wordChoice(k, WORD_MODES[(i + offset) % WORD_MODES.length], ctx))
-  })
+  set.words
+    .filter((k) => ctx.word(k) && !ctx.isName(k))
+    .forEach((k, i) => block.push(wordChoice(k, WORD_MODES[(i + offset) % WORD_MODES.length], ctx)))
   set.sentences.forEach((id, i) => {
     const s = ctx.sentence(id)
     if (s) block.push(sentenceExercise(s, i + offset, ctx))
@@ -125,25 +132,35 @@ export function planLesson(lesson: Lesson, ctx: PlanContext, review: ReviewSet =
   const intro: Exercise[] = []
   const words = newWordsOf(lesson).filter((k) => ctx.word(k))
 
-  // 1. Wörter in Gruppen: erst vorstellen, dann gleich abfragen
+  // 1. Wörter in Gruppen: erst vorstellen, dann gleich abfragen (Namen nur vorstellen)
   for (let g = 0; g < words.length; g += GROUP) {
     const group = words.slice(g, g + GROUP)
     for (const k of group) intro.push({ kind: 'word-intro', key: k })
-    shuffle(group, ctx.rng).forEach((k, i) => intro.push(wordChoice(k, WORD_MODES[(g + i) % WORD_MODES.length], ctx)))
+    shuffle(
+      group.filter((k) => !ctx.isName(k)),
+      ctx.rng,
+    ).forEach((k, i) => intro.push(wordChoice(k, WORD_MODES[(g + i) % WORD_MODES.length], ctx)))
   }
   // 2. Paare mit den neuen Wörtern (bei wenigen neuen mit bekannten aufgefüllt)
-  const pairs = pairsOf([...words, ...shuffle(ctx.tilePool.filter((k) => !words.includes(k)), ctx.rng)], ctx)
-  if (pairs && words.length >= 2) intro.push(pairs)
+  const quizWords = words.filter((k) => !ctx.isName(k))
+  const pairs = pairsOf([...quizWords, ...shuffle(ctx.tilePool.filter((k) => !words.includes(k)), ctx.rng)], ctx)
+  if (pairs && quizWords.length >= 2) intro.push(pairs)
 
-  // 3. Grammatik
-  for (const id of lesson.grammar) if (ctx.grammar(id)) intro.push({ kind: 'grammar', id })
-
-  // 4. Lernsätze: vorstellen, dann bauen (ein Ablenker)
+  // 3. Grammatik: jeder Punkt mit seinen Lernsätzen (vorstellen, dann bauen mit einem Ablenker)
   const learn = lesson.sentences.map(ctx.sentence).filter((s): s is Sentence => !!s)
-  for (const s of learn) {
-    intro.push({ kind: 'sentence-intro', id: s.id })
-    intro.push(build(s, 'de', 1, ctx))
+  const learnSentence = (id: string) => {
+    const s = ctx.sentence(id)
+    if (s) intro.push({ kind: 'sentence-intro', id }, build(s, 'de', 1, ctx))
   }
+  const { groups, rest } = sentencesByGrammar(lesson, (id) => ctx.grammar(id)?.examples)
+  for (const g of groups) {
+    if (!ctx.grammar(g.grammar)) continue
+    intro.push({ kind: 'grammar', id: g.grammar })
+    g.sentences.forEach(learnSentence)
+  }
+
+  // 4. übrige Lernsätze
+  rest.forEach(learnSentence)
 
   // 5. Übungsblock
   const block: Exercise[] = []
@@ -172,7 +189,7 @@ export function planLesson(lesson: Lesson, ctx: PlanContext, review: ReviewSet =
  * zusätzlich ausgewählte Elemente (Lernkartei); `size` begrenzt die Zahl der Übungen.
  */
 export function planPractice(set: ReviewSet, ctx: PlanContext, extra: ReviewSet = { words: [], sentences: [] }, size = 16): Exercise[] {
-  const words = [...new Set([...extra.words, ...set.words])].filter((k) => ctx.word(k))
+  const words = [...new Set([...extra.words, ...set.words])].filter((k) => ctx.word(k) && !ctx.isName(k))
   const sentences = [...new Set([...extra.sentences, ...set.sentences])].filter((id) => ctx.sentence(id))
   // etwa ein Drittel Wörter, der Rest Sätze; Paare, wenn genug Wörter da sind
   const nWords = Math.min(words.length, Math.max(3, Math.round(size / 3)))
