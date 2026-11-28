@@ -1,0 +1,24 @@
+# Quellen und Lizenzen
+
+Momozì 2 besteht aus eigenem Code (MIT-Lizenz, siehe `LICENSE`) und Daten bzw. Bibliotheken anderer Projekte.
+
+## Daten
+
+| Was | Wo | Quelle | Lizenz |
+| --- | --- | --- | --- |
+| Chinesisch-deutsches Wörterbuch | `public/data/dict.json` | [HanDeDict](https://github.com/gugray/HanDeDict) (Gábor L. Ugray, ursprünglich mit Unterstützung der Chinesisch-Deutschen Gesellschaft e. V. Hamburg), gekürzt in Momozì | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.de) |
+| HSK-Wortlisten mit deutschen Bedeutungen | `public/data/words/*.json` | aus [Momozì](https://github.com/biolehrer/momozi) übernommen: Wortliste [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) (MIT), Lesungen ursprünglich aus [CC-CEDICT](https://cc-cedict.org/) (CC BY-SA 4.0), abgeglichen mit der offiziellen HSK-Wortliste 2025/2026; Bedeutungen aus HanDeDict, von Hand überarbeitet | CC BY-SA (wegen HanDeDict) |
+| App-Symbole | `public/icons/` | aus den Strichdaten von 字 ([hanzi-writer-data](https://github.com/chanind/hanzi-writer-data), Arphic) | [Arphic Public License](https://github.com/chanind/hanzi-writer-data/blob/master/ARPHICPL.TXT) |
+| Aussprache | eigene Audiodatenbank, nicht in diesem Repository | Angaben zu Modell, Stimme und Lizenz in deren `index.json`, in der App unter „Quellen & Lizenzen“ | siehe dort |
+
+## Bibliotheken
+
+| Paket | Zweck | Lizenz |
+| --- | --- | --- |
+| [idb](https://github.com/jakearchibald/idb) | IndexedDB-Hilfsfunktionen | ISC |
+| [Workbox](https://github.com/GoogleChrome/workbox) | Service Worker für den Offline-Modus | MIT |
+| [vite-plugin-pwa](https://github.com/vite-pwa/vite-plugin-pwa) | erzeugt den Service Worker (nur beim Bauen) | MIT |
+| [Svelte](https://svelte.dev) | Oberfläche | MIT |
+| [Vite](https://vite.dev) | Bauwerkzeug | MIT |
+
+Momozì 2 ist ein privates, nicht-kommerzielles Projekt ohne Verbindung zu den Herausgebern der HSK-Prüfung (Chinese Testing International) oder zu anderen Lern-Apps.

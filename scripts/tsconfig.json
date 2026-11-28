@@ -1,0 +1,11 @@
+{
+  // Typprüfung der Node-Skripte (Inhaltsprüfung). Node führt sie direkt aus und streicht dabei nur die Typen:
+  // deshalb erasableSyntaxOnly und Importe mit Endung .ts
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2024"],
+    "types": ["node"],
+    "erasableSyntaxOnly": true
+  },
+  "include": ["./**/*.ts"]
+}
