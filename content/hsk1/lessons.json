@@ -1851,6 +1851,7 @@
           "id": "h1-l25",
           "title": "Wie spät ist es?",
           "goal": "Du kannst die Uhrzeit sagen und erzählen, wann du aufstehst und schlafen gehst.",
+          "scene": "Ein gewöhnlicher Tag: Von morgens bis abends schaut Lena immer wieder auf die Uhr. In der Pause erzählen sie und Xinyi, wann sie aufstehen und schlafen gehen.",
           "kind": "neu",
           "words": [
             "现在|xian4 zai4",
@@ -1940,6 +1941,7 @@
           "id": "h1-l26",
           "title": "Welcher Tag ist heute?",
           "goal": "Du kannst nach Datum und Wochentag fragen und darauf antworten.",
+          "scene": "Samstag im Café: Lena und Xinyi schauen in den Kalender und planen die nächsten Tage.",
           "kind": "neu",
           "words": [
             "今天|jin1 tian1",
@@ -2029,6 +2031,7 @@
           "id": "h1-l27",
           "title": "Wann?",
           "goal": "Du kannst fragen und sagen, wann etwas geschieht und wie lange etwas dauert.",
+          "scene": "Lena und Paul treffen sich früh am Morgen im Café. Paul erzählt von seiner Arbeit im Krankenhaus, Lena von ihren Plänen.",
           "kind": "neu",
           "words": [
             "时候|shi2 hou5",
@@ -2085,7 +2088,7 @@
           "drills": [
             {
               "s": "h1-l27-s01",
-              "gap": 2,
+              "gap": 3,
               "wrong": [
                 "名字|ming2 zi5",
                 "书|shu1"
@@ -2117,6 +2120,7 @@
           "id": "h1-l28",
           "title": "Mein Alltag",
           "goal": "Du kannst von deinem Tagesablauf erzählen: Arbeit, Unterricht, Feierabend.",
+          "scene": "Nach dem Unterricht treffen Lena und Xinyi Haoran. Sie vergleichen ihren Alltag zwischen Arbeit, Uni und Feierabend.",
           "kind": "neu",
           "words": [
             "上班|shang4 ban1",
@@ -2194,7 +2198,7 @@
             },
             {
               "s": "h1-l28-s13",
-              "gap": 3,
+              "gap": 4,
               "wrong": [
                 "是|shi4",
                 "很|hen3"

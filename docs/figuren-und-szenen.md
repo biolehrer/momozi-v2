@@ -23,7 +23,7 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 | Tätigkeit | lernt an einer Universität in Peking Chinesisch | studiert an derselben Universität | arbeitet in einer Firma | Arzt in einem Krankenhaus in Peking, spricht gut Chinesisch |
 | Wohnen | im Wohnheim auf dem Campus | bei ihren Eltern, gleich hinter der Uni | in einer Wohnung hinter der Firma | in Peking |
 | Familie | in Deutschland: Vater und Mutter (beide Lehrer), älterer Bruder (25, studiert), jüngere Schwester (16, Schülerin); fünf Personen | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater, Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
-| Sonst | | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze | hat einen Hund, fährt Auto |
+| Sonst | bleibt auch nächstes Jahr in Peking; Eltern und Bruder wollen sie dann besuchen | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze | hat einen Hund, fährt Auto; arbeitet tagsüber, lernt abends weiter Chinesisch; der Sohn ist dieses Jahr in die Mittelschule gekommen |
 
 Weitere Personen:
 
@@ -40,7 +40,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Einheiten 1 bis 4 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
+Stand: Einheiten 1 bis 5 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -82,14 +82,14 @@ Stand: Einheiten 1 bis 4 sind umgesetzt, die übrigen Einheiten sind geplant und
 | 22 Mahlzeiten | Xinyis Mutter kocht für Xinyi und Lena. In der Küche fragt sie Lena, was sie morgens, mittags und abends isst. |
 | 23 Lecker! | Lenas Kurs geht mit Herrn Wang ins Restaurant. Alle probieren, loben das Essen und reden über die Preise. |
 
-### Einheit 5: Zeit und Alltag (geplant: Lenas Woche)
+### Einheit 5: Zeit und Alltag (Lenas Woche)
 
 | Lektion | Szene |
 | --- | --- |
-| 25 Wie spät ist es? | Lena erzählt Xinyi, wann sie aufsteht, Unterricht hat und schlafen geht. |
-| 26 Welcher Tag ist heute? | Lena und Xinyi planen mit dem Kalender ihre Woche. |
-| 27 Wann? | Paul erzählt Lena, seit wann er in Peking lebt und wie lange er arbeitet. |
-| 28 Mein Alltag | Haoran und Lena vergleichen ihren Alltag zwischen Arbeit und Unterricht. |
+| 25 Wie spät ist es? | Ein gewöhnlicher Tag: Von morgens bis abends schaut Lena immer wieder auf die Uhr. In der Pause erzählen sie und Xinyi, wann sie aufstehen und schlafen gehen. |
+| 26 Welcher Tag ist heute? | Samstag im Café: Lena und Xinyi schauen in den Kalender und planen die nächsten Tage. (Heute ist Samstag, der 28. November.) |
+| 27 Wann? | Lena und Paul treffen sich früh am Morgen im Café. Paul erzählt von seiner Arbeit im Krankenhaus, Lena von ihren Plänen. |
+| 28 Mein Alltag | Nach dem Unterricht treffen Lena und Xinyi Haoran. Sie vergleichen ihren Alltag zwischen Arbeit, Uni und Feierabend. |
 
 ### Einheit 6: Einkaufen (geplant)
 
