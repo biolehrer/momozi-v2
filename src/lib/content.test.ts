@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { insertKind, sentencesByGrammar } from './content'
+import { partCount, partsOf, sentencesByGrammar, insertKind, type Lesson } from './content'
 
 describe('Einschübe: Grammatik oder Kultur', () => {
   it('Titel mit „Kultur:“ ist ein Kultur-Einschub, die Vorsilbe fällt weg', () => {
@@ -41,5 +41,57 @@ describe('Lernsätze je Grammatikpunkt', () => {
       { grammar: 'gx', sentences: [] },
     ])
     expect(r.rest).toEqual(['s1'])
+  })
+})
+
+describe('Teile einer Lektion', () => {
+  const lesson: Lesson = {
+    id: 'l1',
+    title: 'Eins',
+    kind: 'neu',
+    words: ['a|a1', 'b|b1', 'c|c1'],
+    extra: ['x|x1'],
+    grammar: ['g1'],
+    sentences: ['s1', 's2'],
+    practice: ['s3'],
+    review: ['s0'],
+    drills: [
+      { s: 's3', gap: 0, wrong: ['b|b1'] },
+      { s: 's0', gap: 1, wrong: ['a|a1'] },
+      { s: 's1', gap: 0, wrong: ['c|c1'] },
+    ],
+  }
+
+  it('ohne parts ist die ganze Lektion ein Teil', () => {
+    expect(partCount(lesson)).toBe(1)
+    expect(partsOf(lesson)).toEqual([
+      {
+        words: ['a|a1', 'b|b1', 'c|c1'],
+        extra: ['x|x1'],
+        grammar: ['g1'],
+        sentences: ['s1', 's2'],
+        practice: ['s3'],
+        review: ['s0'],
+        drills: lesson.drills,
+      },
+    ])
+  })
+
+  it('Teile mit allen Listen, Lücken beim Teil ihres Satzes', () => {
+    const parted: Lesson = {
+      ...lesson,
+      parts: [{ words: ['a|a1', 'b|b1'], grammar: ['g1'], sentences: ['s1'] }, { words: ['c|c1'], extra: ['x|x1'], sentences: ['s2'], practice: ['s3'] }, { review: ['s0'] }],
+    }
+    const parts = partsOf(parted)
+    expect(partCount(parted)).toBe(3)
+    expect(parts.map((p) => p.words)).toEqual([['a|a1', 'b|b1'], ['c|c1'], []])
+    expect(parts.map((p) => p.extra)).toEqual([[], ['x|x1'], []])
+    expect(parts.map((p) => p.drills.map((d) => d.s))).toEqual([['s1'], ['s3'], ['s0']])
+    expect(parts[2]).toMatchObject({ grammar: [], sentences: [], practice: [] })
+  })
+
+  it('eine leere Liste von Teilen zählt wie keine', () => {
+    expect(partCount({ parts: [] })).toBe(1)
+    expect(partsOf({ ...lesson, parts: [] })).toHaveLength(1)
   })
 })

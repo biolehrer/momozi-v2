@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { buildPath, type LessonFile, type Sentence } from '../content'
 import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
-import { itemsOf } from './exercises'
+import { itemsOf, type Exercise } from './exercises'
 import { planForLesson, planForReview, splitItems, type CourseIndex } from './setup'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
@@ -65,7 +65,9 @@ describe('Übungsrunde zusammenstellen', () => {
     const plan = planForLesson(course, 0, [], NOW, audio, 1)
     const ids = new Set(plan.flatMap(itemsOf))
     expect([...ids].every((id) => ['w:你好|ni3 hao3', 'w:你|ni3', 'w:好|hao3', 's:s1'].includes(id))).toBe(true)
-    expect(plan.some((e) => e.kind === 'build' && e.id === 's1')).toBe(true)
+    // 你好！ ist nur ein Wort: kein Satzbau, sondern verstehen
+    expect(plan.some((e) => e.kind === 'build')).toBe(false)
+    expect(plan.some((e) => e.kind === 'translate' && e.id === 's1')).toBe(true)
   })
 
   it('fällige Elemente kommen mit, aber nur bis dahin Gelerntes', () => {
@@ -153,6 +155,66 @@ describe('Übungsrunde zusammenstellen', () => {
     expect(ids.has('w:你|ni3')).toBe(true)
     expect(ids.has('w:好|hao3')).toBe(true)
     expect([...ids].every((id) => !id.includes('老师'))).toBe(true)
+  })
+
+  describe('Lektionen mit Teilen', () => {
+    const [l1, l2, l3] = files[0].units[0].lessons
+    const parted: LessonFile[] = [
+      {
+        level: 1,
+        units: [
+          {
+            ...files[0].units[0],
+            lessons: [
+              l1,
+              { ...l2, parts: [{ words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], sentences: ['s2'] }, { words: ['学生|xue2 sheng1'], practice: ['s3'], review: ['s1'] }] },
+              { ...l3, parts: [{ review: ['s1', 's2'] }, { review: ['s3'] }] },
+            ],
+          },
+          files[0].units[1],
+        ],
+      },
+    ]
+    const c: CourseIndex = { ...course, path: buildPath(parted) }
+    const all = (round: number | 'mix', index = 1) => Array.from({ length: 10 }, (_, i) => planForLesson(c, index, [], NOW, audio, i + 1, round))
+    /** alle Wörter, die in einer Übung zu sehen sind: abgefragt, als Antwort, als Baustein */
+    const visible = (e: Exercise) => ('key' in e ? [e.key] : []).concat(e.kind === 'word-choice' ? e.options : [], e.kind === 'build' ? e.tiles : [], e.kind === 'pairs' ? e.keys : [])
+
+    it('ein Teil führt nur seine Wörter ein und zeigt nichts aus späteren Teilen', () => {
+      for (const plan of all(0)) {
+        expect(plan.filter((e) => e.kind === 'word-intro').map((e) => ('key' in e ? e.key : ''))).toEqual(['我|wo3', '是|shi4', '老师|lao3 shi1'])
+        expect(plan.some((e) => 'id' in e && e.id === 's3')).toBe(false)
+        expect(plan.flatMap(visible)).not.toContain('学生|xue2 sheng1')
+      }
+      for (const plan of all(1)) {
+        expect(plan.filter((e) => e.kind === 'word-intro').map((e) => ('key' in e ? e.key : ''))).toEqual(['学生|xue2 sheng1'])
+        expect(plan.some((e) => e.kind === 'build' && e.id === 's3')).toBe(true)
+        expect(plan.some((e) => e.kind === 'translate' && e.id === 's1')).toBe(true)
+      }
+      // der spätere Teil festigt Sätze aus dem früheren
+      expect(all(1).some((plan) => plan.some((e) => 'id' in e && e.id === 's2'))).toBe(true)
+    })
+
+    it('gemischte Runde einer geschafften Lektion: nichts Neues, Sätze aus allen Teilen', () => {
+      const seen = new Set<string>()
+      for (const plan of all('mix')) {
+        expect(plan.some((e) => e.kind === 'word-intro' || e.kind === 'sentence-intro' || e.kind === 'grammar')).toBe(false)
+        for (const id of plan.flatMap(itemsOf)) seen.add(id)
+      }
+      expect(seen.has('s:s2') && seen.has('s:s3')).toBe(true)
+    })
+
+    it('Teil einer Wiederholung: nur seine Sätze, verstanden und gebaut', () => {
+      for (const plan of all(1, 2)) {
+        const sentencesInPlan = new Set(plan.flatMap(itemsOf).filter((id) => id.startsWith('s:')))
+        expect([...sentencesInPlan]).toEqual(['s:s3'])
+        expect(plan.some((e) => e.kind === 'build' && e.id === 's3')).toBe(true)
+      }
+    })
+
+    it('ohne Teile: die gemischte Runde ist die Lektion noch einmal', () => {
+      expect(planForLesson(c, 0, [], NOW, audio, 5, 'mix')).toEqual(planForLesson(c, 0, [], NOW, audio, 5, 0))
+    })
   })
 
   it('splitItems trennt Wörter und Sätze', () => {

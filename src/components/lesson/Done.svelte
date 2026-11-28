@@ -1,5 +1,6 @@
 <script lang="ts">
-  // Abschluss einer Lektion oder Wiederholung: Siegel, XP, Trefferquote, Tagesserie, Stand der HSK-Stufe
+  // Abschluss eines Lektionsteils oder einer Wiederholung: Siegel, XP, geschaffte Teile der Lektion, Trefferquote,
+  // Tagesserie, Stand der HSK-Stufe
   import CountUp from '../CountUp.svelte'
   import Icon from '../Icon.svelte'
   import { streak } from '../../lib/streak.svelte'
@@ -11,6 +12,7 @@
     answered,
     streakStarted,
     level,
+    parts,
     onclose,
     next,
   }: {
@@ -21,6 +23,8 @@
     /** heute zum ersten Mal gelernt: Serie wächst */
     streakStarted: boolean
     level?: { level: number; xp: number; maxXp: number; done: number; lessons: number }
+    /** Lektion mit mehreren Teilen: wie viele geschafft sind */
+    parts?: { done: number; total: number }
     onclose: () => void
     next?: { label: string; go: () => void }
   } = $props()
@@ -38,6 +42,11 @@
 <div class="done">
   <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
   <h1 class="rise" style="--d: 0.25s">{title}</h1>
+  {#if parts}
+    <div class="parts rise" style="--d: 0.3s" role="img" aria-label="{parts.done} von {parts.total} Teilen der Lektion geschafft">
+      {#each Array.from({ length: parts.total }, (_, i) => i) as i (i)}<span class:on={i < parts.done}></span>{/each}
+    </div>
+  {/if}
   <div class="xp rise" style="--d: 0.35s">+<CountUp to={xp} /> XP</div>
   {#if answered}
     <p class="muted rise" style="--d: 0.45s">Beim ersten Versuch richtig: {correct} von {answered}</p>
@@ -93,6 +102,19 @@
     font-family: var(--font-zh);
     font-size: 76px;
     line-height: 1;
+  }
+  .parts {
+    display: flex;
+    gap: 6px;
+  }
+  .parts span {
+    width: 26px;
+    height: 8px;
+    border-radius: 4px;
+    background: var(--surface-2);
+  }
+  .parts span.on {
+    background: var(--accent);
   }
   .xp {
     font-size: 2.2rem;

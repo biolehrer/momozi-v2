@@ -38,6 +38,10 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
     "review": ["h1-l04-s04"],
     "write": ["叫|jiao4"],
     "drills": [ { "s": "h1-l05-s01", "gap": 2, "wrong": ["吗|ma5", "呢|ne5"] } ],
+    "parts": [
+      { "words": ["叫|jiao4", "什么|shen2 me5"], "extra": ["丽娜|li4 na4"], "grammar": ["h1-g10"], "sentences": ["h1-l05-s01", "h1-l05-s02"] },
+      { "words": ["名字|ming2 zi5"], "extra": ["保罗|bao3 luo2"], "practice": ["h1-l05-s09"], "review": ["h1-l04-s04"] }
+    ],
     "reviewed": { "by": "Claude", "date": "2026-11-28" }
   }
 ] } ] }
@@ -50,6 +54,7 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 - `sentences`: Lernsätze (vorgestellt und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
 - `write` (optional): Wörter, deren Zeichen in dieser Lektion geschrieben werden (siehe „Zeichen schreiben“ unten).
 - `drills` (optional): Lückenübungen. `gap` ist der Index in `words` des Satzes, `wrong` sind Wörter, die an dieser Stelle sicher falsch sind. Ablenker für Lücken gibt es nur von Hand, weil automatisch gewählte oft auch richtig wären (你是老师＿？ geht mit 吗 und mit 吧).
+- `parts` (optional): Gliederung in Teile, kurze Übungseinheiten von etwa 5 bis 7 Minuten, die man einzeln durchläuft (wie die Lektionen bei Duolingo). Jeder Teil hat dieselben Listen wie die Lektion (`words`, `extra`, `grammar`, `sentences`, `practice`, `review`, jede optional). Die Teile zerlegen die Listen der Lektion der Reihe nach: Alle Teile hintereinander ergeben genau jede Liste der Lektion in derselben Reihenfolge; die Listen der Lektion bleiben also vollständig stehen. `drills`, `write`, `goal`, `scene` und `title` bleiben an der Lektion; eine Lücke gehört zum Teil, der ihren Satz enthält. Ohne `parts` ist die ganze Lektion ein Teil. Lesen über `partsOf` in `src/lib/content.ts`. Wiederholungs- und Testlektionen gliedern nur `review`.
 - `reviewed`: Prüfvermerk. Er deckt die Lektion und die Sätze, die sie einführt. Die App zeigt den Pfad nur bis zur ersten Lektion ohne gültigen Vermerk.
 
 ## sentences.json
@@ -110,7 +115,7 @@ Die HSK-Stufen bestimmen Reihenfolge und Umfang. Manche Szenen brauchen trotzdem
 - Nur Wörter vorziehen, keine Grammatik: Ein vorgezogenes Wort muss im Satzbau der Stufe funktionieren (一起 in HSK 1 ja, 还是 für Oder-Fragen nein, weil das HSK-2-Grammatik ist). Ausnahme ist eine feste Wendung mit kurzer Erklärung.
 - Grenzen, von der Inhaltsprüfung kontrolliert: Vorgezogene HSK-Wörter und Zusatzwörter der Art `wort` höchstens 10 % der Wortliste je Stufe (HSK 1: 30) und höchstens 3 je Lektion. Länder, Städte und Sprachen (`ort`, `sprache`) höchstens 20 je Stufe. Namen ohne Grenze.
 - Ausnahmen von der Grenze je Lektion (bis 5) stehen mit Grund in `scripts/content/extra-exceptions.json`. Ausnahmen und höhere Grenzen gibt der Nutzer frei, weil sie die Prüfung lockern.
-- Die App zeigt beim neuen Wort die eigentliche HSK-Stufe, bei einem vorgezogenen Wort mit dem Zusatz „vorgezogen“ (HSK 2 · vorgezogen), sonst „Zusatzwort“. Der Tab „Wörter“ findet Zusatzwörter mit dem Abzeichen „Zusatzwort“, getrennt vom ungeprüften Wörterbuch. Namen (`k: name`) stellt die App beim ersten Vorkommen vor, fragt sie aber nie als eigenes Wort ab (auch nicht als Ablenker oder in „Finde die Paare“); geübt werden sie nur in Sätzen. XP zählen pro Lektion, Zusatzwörter ändern daran nichts. Ein vorgezogenes Wort gilt ab seiner Lektion als bekannt und wird in seiner eigenen Stufe nicht noch einmal eingeführt.
+- Die App zeigt beim neuen Wort die eigentliche HSK-Stufe, bei einem vorgezogenen Wort mit dem Zusatz „vorgezogen“ (HSK 2 · vorgezogen), sonst „Zusatzwort“. Der Tab „Wörter“ findet Zusatzwörter mit dem Abzeichen „Zusatzwort“, getrennt vom ungeprüften Wörterbuch. Namen (`k: name`) stellt die App beim ersten Vorkommen vor, fragt sie aber nie als eigenes Wort ab (auch nicht als Ablenker oder in „Finde die Paare“); geübt werden sie nur in Sätzen. XP zählen pro Teil einer Lektion, Zusatzwörter ändern daran nichts. Ein vorgezogenes Wort gilt ab seiner Lektion als bekannt und wird in seiner eigenen Stufe nicht noch einmal eingeführt.
 - Aufnahmen: Alle HSK-Wörter haben schon eine; neue Zusatzwörter brauchen eine eigene in der Audiodatenbank.
 
 ## toene.json
@@ -142,7 +147,8 @@ Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/l
 - Form: erlaubte Felder, IDs in Kleinbuchstaben mit Bindestrich, Pflichtfelder, Satzzeichen.
 - Sätze: Die Wörter ergeben genau die Zeichen; jedes Wort steht in einer Wortliste. `spoken` passt Silbe für Silbe zu den Wörtern; jeder Ton ist der Grundton, der neutrale Ton, eine belegte Lesung oder eine erlaubte Tonänderung (3.-Ton-Sandhi vor einem 3. Ton oder bei Verdopplung, 一 und 不 vor dem folgenden Ton). Satzzeichen in `spoken` passen zu `zh`. `alt` nutzt dieselben Wörter in anderer Folge.
 - Keine doppelten Sätze und keine zwei Sätze mit derselben deutschen Übersetzung, sonst wäre beim Satzbauen unklar, welcher gemeint ist.
-- Pfad: Jedes Wort, jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt. Sätze nutzen nur Wörter, die bis dahin eingeführt sind. `words` stammen aus der Stufe der Lektion, alles andere steht unter `extra`. `review` nennt nur frühere Sätze, `write` nur bekannte Wörter. Jeder Grammatikpunkt hat mindestens zwei eigene Lernsätze in seiner Lektion (siehe grammar.json). Lücken zeigen auf einen Satz der Lektion, und ihre Ablenker sind bekannt und wirklich falsch.
+- Pfad: Jedes Wort, jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt. Sätze nutzen nur Wörter, die bis dahin eingeführt sind. `words` stammen aus der Stufe der Lektion, alles andere steht unter `extra`. `review` nennt nur frühere Sätze, `write` nur bekannte Wörter. Jeder Grammatikpunkt hat mindestens zwei eigene Lernsätze in seinem Teil (siehe grammar.json; ohne `parts` in seiner Lektion). Lücken zeigen auf einen Satz der Lektion, und ihre Ablenker sind bekannt und wirklich falsch.
+- Teile: Form (Liste von Objekten mit den erlaubten Listen, kein Teil leer); die Teile ergeben zusammen genau die Listen der Lektion in derselben Reihenfolge. Lern- und Übungssätze eines Teils nutzen nur Wörter aus früheren Lektionen und aus diesem oder früheren Teilen, ebenso die Ablenker seiner Lücken. Kein Satz steht vor dem Teil, der seine Grammatik erklärt (der Satz steht unter den `examples` eines Grammatikpunkts eines späteren Teils). Grenzen wie die Zahl neuer Wörter je Teil kommen aus dem Lehrplan.
 - Zusatzwortschatz: Jedes Zusatzwort hat eine gültige Art (`k`). Die Grenzen aus dem Abschnitt „Zusatzwortschatz“ werden je Lektion und je Stufe eingehalten; Ausnahmen in `scripts/content/extra-exceptions.json` haben einen Grund, gehören zu einer vorhandenen Lektion und werden dort auch gebraucht. Der Stand je Stufe erscheint als Hinweis.
 - Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`. Lektionen ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze oder Grammatikpunkte sind Fehler.
 
@@ -150,19 +156,21 @@ Die Tests dazu stehen in `scripts/content/course-rules.test.ts`.
 
 ## Wie eine Lektion abläuft
 
-Die App erzeugt die Übungen aus den Inhalten (`src/lib/lesson/plan.ts`, eine Lektion dauert etwa zehn Minuten):
+Eine Lektion besteht aus Teilen (`parts`), die man einzeln durchläuft; im Pfad zeigt ein Ring um den Lektionsknoten mit einem Abschnitt je Teil, wie viele geschafft sind. Ein Teil ist auf etwa 6 Minuten bei gemütlichem Tempo ausgelegt (wer schnell ist, braucht etwa die Hälfte). Die App schätzt dafür die Dauer je Übungsart (`SECONDS` in `src/lib/lesson/plan.ts`) und füllt den Übungsblock, bis die Richtzeit erreicht ist. Sie erzeugt die Übungen eines Teils aus seinen Inhalten (`src/lib/lesson/plan.ts`):
 
-1. Neue Wörter in Dreiergruppen: vorstellen (Zeichen, Pinyin, Aussprache, Bedeutung), dann abfragen (Bedeutung wählen, Zeichen wählen, hören). Namen werden nur vorgestellt.
+1. Neue Wörter des Teils in Dreiergruppen: vorstellen (Zeichen, Pinyin, Aussprache, Bedeutung), dann abfragen (Bedeutung wählen, Zeichen wählen, hören). Namen werden nur vorgestellt.
 2. Paare finden mit den neuen Wörtern.
-3. Je Grammatikpunkt (auch Kultur-Einschübe): die Karte, dann gleich seine Lernsätze vorstellen und aus Bausteinen bauen, erst danach der nächste Punkt. Seine Lernsätze sind die Lernsätze der Lektion unter seinen `examples`; ein Satz, der Beispiel mehrerer Punkte der Lektion ist, kommt nach dem letzten davon, damit keine Regel vor ihrer Erklärung gebaut wird. Ein Baustein spricht beim Antippen sein Wort, nach der richtigen Lösung kommt der ganze Satz.
+3. Je Grammatikpunkt des Teils (auch Kultur-Einschübe): die Karte, dann gleich seine Lernsätze vorstellen und aus Bausteinen bauen, erst danach der nächste Punkt. Seine Lernsätze sind die Lernsätze des Teils unter seinen `examples`; ein Satz, der Beispiel mehrerer Punkte des Teils ist, kommt nach dem letzten davon, damit keine Regel vor ihrer Erklärung gebaut wird. Ein Baustein spricht beim Antippen sein Wort, nach der richtigen Lösung kommt der ganze Satz.
 4. Übrige Lernsätze: vorstellen, dann bauen.
-5. Gemischter Block: Übungssätze bauen, übersetzen (Chinesisch → Deutsch als Auswahl), hören und bauen, Lücken, Lernsätze in anderer Form, dazu fällige Wörter und Sätze früherer Lektionen.
+5. Übungsblock, erst verstehen (Übersetzung zum gelesenen oder gehörten Satz wählen), dann bilden (bauen nach der Übersetzung oder nach dem Gehörten, Lücken). Nach Vorrang, so viel in die Richtzeit passt: jeder Übungssatz einmal verstehen und jede Lücke (kommen immer), Übungssätze bauen und Lernsätze noch einmal verstehen, Lernsätze nach dem Gehörten bauen und die `review`-Sätze des Teils, bis zu vier Sätze aus früheren Teilen der Lektion und Übungssätze in einer dritten Form, zuletzt Fälliges aus der Lernkartei und Wörter früherer Teile.
 
-Hörübungen gibt es nur, wenn die Aussprache vorhanden ist und automatisch abgespielt wird (Optionen). Eine falsche Antwort kommt drei Übungen später noch einmal, höchstens zweimal; der Fortschrittsbalken hat ein festes Ziel. Wiederholungs- und Testlektionen sowie die freie Wiederholung im Pfad bestehen nur aus dem gemischten Block. Nennt `review` mehr Sätze, als in eine Runde passen, wählt jeder Durchgang neu aus.
+Satzbau gibt es nur für Sätze aus mindestens zwei Wörtern: Ein Wort allein (你好！) ist kein Satz, und ein einzelner Baustein wäre nichts zu bauen. Solche Ausdrücke heißen in der App „Neuer Ausdruck“ und werden nur verstanden (gelesen oder gehört). Im Übungsblock liegen zusammengesetzte Wörter im Wechsel ganz oder in bekannte Wörter mit denselben Silben zerlegt als Bausteine (你好 oder 你 + 好); richtig ist der gebaute Satz, nicht die Bausteine. Direkt nach dem Vorstellen eines Lernsatzes bleiben die Wörter ganz.
+
+Hörübungen gibt es nur, wenn die Aussprache vorhanden ist und automatisch abgespielt wird (Optionen). Eine falsche Antwort kommt drei Übungen später noch einmal, höchstens zweimal; der Fortschrittsbalken hat ein festes Ziel. Teile von Wiederholungs- und Testlektionen: jeden Satz des Teils verstehen und bauen, dazu Paare und Wörter (bevorzugt aus diesen Sätzen). Ist eine Lektion mit allen Teilen geschafft, bringt „Noch einmal üben“ eine gemischte Runde aus der ganzen Lektion, jedes Mal mit anderen Sätzen. Die freie Wiederholung im Pfad und Wiederholungslektionen ohne Teile bestehen nur aus dem gemischten Block; nennt `review` mehr Sätze, als in eine Runde passen, wählt jeder Durchgang neu aus. Eine Lektion ohne `parts` ist ein einziger Teil mit einer Richtzeit von etwa 10 Minuten.
 
 Gedächtnis (`src/lib/memory.ts`): eine Lernkartei für Wörter und Sätze. Nach jeder Lektion zählt für jedes Element der erste Versuch: richtig eine Stufe hoch, falsch zwei zurück. Abstände 1, 2, 4, 8, 16, 32, 64 Tage. „Wiederholen“ holt fällige und schwache Elemente zuerst.
 
-XP (`src/lib/progress.ts`): 10 je neue Lektion oder Wiederholungslektion, 20 je Test, die Hälfte beim erneuten Durchgang, 5 für eine freie Wiederholung. Die XP der ersten Durchgänge füllen den Balken der HSK-Stufe. Dazu die Tagesserie. Weitere Spielmechanik gibt es bewusst nicht.
+XP (`src/lib/progress.ts`): 10 je geschafften Teil einer neuen Lektion oder Wiederholungslektion, 20 je Teil eines Tests, die Hälfte beim erneuten Durchgang, 5 für eine freie Wiederholung. Eine Lektion ist abgeschlossen, wenn alle Teile geschafft sind; die XP der ersten Durchgänge füllen den Balken der HSK-Stufe. Dazu die Tagesserie. Weitere Spielmechanik gibt es bewusst nicht.
 
 Der Lernstand liegt nur im Browser (IndexedDB `momozi2`). In der Prototyp-Phase kann er bei Updates verloren gehen.
 

@@ -1,10 +1,12 @@
 <script lang="ts">
   // Neuen Satz vorstellen: Zeichen mit Pinyin (immer), Übersetzung, wörtlich, Hinweis. Wörter einzeln antippbar.
+  // Ein „Satz“ aus nur einem Wort (你好！) heißt hier Ausdruck.
   import { onMount } from 'svelte'
   import SentenceText from '../SentenceText.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, canPlaySentence, isProvisionalSentence, playSentence } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
+  import { canBuild } from '../../lib/lesson/plan'
   import { app } from '../../lib/state.svelte'
 
   let { id, onnext }: { id: string; onnext: () => void } = $props()
@@ -26,7 +28,7 @@
 <svelte:window {onkeydown} />
 
 <div class="ex">
-  <p class="ex-label">Neuer Satz</p>
+  <p class="ex-label">{canBuild(s) ? 'Neuer Satz' : 'Neuer Ausdruck'}</p>
   <div class="prompt">
     <SentenceText {s} size="lg" pinyin />
     <SpeakButton onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} disabled={!audio.ready || !canPlaySentence(s)} />

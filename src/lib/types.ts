@@ -65,11 +65,16 @@ export interface LessonProgress {
   level: number
   /** XP aus allen Durchgängen */
   xp: number
-  /** erster Abschluss */
-  doneAt: number
-  /** letzter Abschluss */
+  /**
+   * geschaffte Teile der Lektion, der Reihe nach (content.ts, partsOf). Fehlt bei Einträgen aus der Zeit vor den
+   * Teilen; die Lektion gilt dann als ganz geschafft.
+   */
+  parts?: number
+  /** Abschluss aller Teile; fehlt, solange erst ein Teil geschafft ist */
+  doneAt?: number
+  /** letzte Runde */
   lastAt: number
-  /** wie oft abgeschlossen */
+  /** wie viele Runden (Teile und Wiederholungen) */
   count: number
 }
 

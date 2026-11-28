@@ -1,16 +1,18 @@
 <script lang="ts">
-  // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen. XP pro Lektion füllen die Stufe, dazu die
-  // Tagesserie und eine freie Wiederholung aus der Lernkartei. Bewusst keine weitere Spielmechanik.
+  // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen. Eine Lektion hat meist mehrere kurze Teile;
+  // ein Ring um den Knoten zeigt, wie viele geschafft sind. XP je Teil füllen die Stufe, dazu die Tagesserie und eine
+  // freie Wiederholung aus der Lernkartei. Bewusst keine weitere Spielmechanik.
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
+  import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
   import RichText from '../components/RichText.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
-  import { newWordsOf, type PathLesson } from '../lib/content'
+  import { newWordsOf, partCount, type PathLesson } from '../lib/content'
   import { course } from '../lib/course.svelte'
-  import { currentLevel, lessonStates, levelSummaries, type LessonState } from '../lib/progress'
+  import { currentLevel, lessonStates, levelSummaries, partsDone, type LessonState } from '../lib/progress'
   import { doneLessons, dueCount, progress } from '../lib/progress.svelte'
   import { go } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
@@ -23,7 +25,9 @@
     return doneLessons()
   })
   const states = $derived(lessonStates(data.path, done, app.settings.unlockAll))
-  const summaries = $derived(levelSummaries(data.path, done, data.levels))
+  const summaries = $derived(levelSummaries(data.path, progress.lessons, data.levels))
+  /** geschaffte Teile einer Lektion */
+  const partsOf = (l: PathLesson) => partsDone(progress.lessons.get(l.id), partCount(l))
   const level = $derived(currentLevel(data.path, done))
   const summary = $derived(summaries.find((s) => s.level === level))
   const nextIndex = $derived(states.indexOf('current'))
@@ -59,6 +63,15 @@
 
   const kindLabel = (l: PathLesson) =>
     l.kind === 'neu' ? `${newWordsOf(l).length} neue Wörter · ${l.sentences.length + l.practice.length} Sätze` : l.kind === 'test' ? 'Test' : 'Wiederholung'
+
+  /** Beschriftung zum Starten: welcher Teil dran ist */
+  function startLabel(l: PathLesson, st: LessonState): string {
+    const total = partCount(l)
+    const n = partsOf(l)
+    if (st === 'done' || n >= total) return 'Noch einmal üben'
+    if (total === 1) return 'Starten'
+    return n ? `Weiter mit Teil ${n + 1} von ${total}` : `Teil 1 von ${total} starten`
+  }
 </script>
 
 <Header title="Lernen" />
@@ -88,7 +101,10 @@
       {#if nextLesson}
         <button class="btn primary block next" onclick={() => start(nextLesson)}>
           <span class="next-text">
-            <span class="small">{done.size ? 'Weiter' : 'Los geht’s'} · Lektion {nextLesson.number}</span>
+            <span class="small"
+              >{done.size || partsOf(nextLesson) ? 'Weiter' : 'Los geht’s'} · Lektion {nextLesson.number}{#if partCount(nextLesson) > 1}&nbsp;· Teil {partsOf(nextLesson) +
+                  1} von {partCount(nextLesson)}{/if}</span
+            >
             <span class="ellipsis">{nextLesson.title}</span>
           </span>
           <Icon name="chevron" />
@@ -135,15 +151,18 @@
             <ol class="nodes">
               {#each u.lessons as l (l.id)}
                 {@const st = states[l.index]}
+                {@const total = partCount(l)}
                 <li>
                   <button class="node {st}" onclick={() => (open = l)}>
-                    <span class="dot" aria-hidden="true">
+                    <span class="dot" class:ringed={total > 1 && st !== 'locked'} aria-hidden="true">
+                      {#if total > 1 && st !== 'locked'}<PartRing {total} done={partsOf(l)} />{/if}
                       {#if st === 'done'}<Icon name="check" size={20} stroke={3} />{:else if st === 'locked'}<Icon name="lock" size={18} />{:else}{l.number}{/if}
                     </span>
                     <span class="text">
                       <span class="title">{l.title}</span>
                       <span class="muted small">Lektion {l.number} · {kindLabel(l)}</span>
                     </span>
+                    {#if total > 1 && st !== 'locked'}<span class="sr-only">{partsOf(l)} von {total} Teilen geschafft</span>{/if}
                     {#if st === 'current'}<span class="badge accent">Als Nächstes</span>{/if}
                   </button>
                 </li>
@@ -190,6 +209,16 @@
         {#each l.grammar as id (id)}<li>{data.grammar.get(id)?.title ?? id}</li>{/each}
       </ul>
     {/if}
+    {#if partCount(l) > 1}
+      {@const total = partCount(l)}
+      {@const n = partsOf(l)}
+      <div class="pop-parts">
+        <span class="segments" aria-hidden="true">
+          {#each Array.from({ length: total }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
+        </span>
+        <span class="small">{total} Teile, je etwa 5 Minuten · {n} geschafft</span>
+      </div>
+    {/if}
     <p class="muted small">
       {#if l.kind === 'neu'}
         {l.sentences.length} neue Sätze · {l.practice.length} Übungssätze{#if l.review.length}&nbsp;· {l.review.length} zum Wiederholen{/if}
@@ -202,7 +231,7 @@
     {#if openState === 'locked'}
       <p class="notice">Erst die Lektionen davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
     {:else}
-      <button class="btn primary block start" onclick={() => start(l)}>{openState === 'done' ? 'Noch einmal üben' : 'Starten'}</button>
+      <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
     {/if}
   </Popup>
 {/if}
@@ -375,6 +404,16 @@
     color: var(--accent);
     box-shadow: 0 0 0 4px var(--accent-soft);
   }
+  /* Ring mit einem Abschnitt je Teil, mittig um den Knoten (48 px Knoten, 2 px Rand, 60 px Ring) */
+  .dot :global(.ring) {
+    position: absolute;
+    left: -8px;
+    top: -8px;
+    pointer-events: none;
+  }
+  .node.current .dot.ringed {
+    box-shadow: none;
+  }
   .node.open .dot {
     border-color: var(--outline);
   }
@@ -397,6 +436,15 @@
   }
   .later .grow {
     flex: 1;
+  }
+  /* nur für Bildschirmleser: der Ring selbst ist ausgeblendet */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .pop-title {
     font-size: 1.3rem;
@@ -428,6 +476,26 @@
   .grammar {
     margin: 0;
     padding-left: 20px;
+  }
+  .pop-parts {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 12px 0 4px;
+  }
+  .segments {
+    display: inline-flex;
+    gap: 4px;
+  }
+  .segments span {
+    width: 18px;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--surface-2);
+  }
+  .segments span.on {
+    background: var(--accent);
   }
   .start {
     margin-top: 16px;
