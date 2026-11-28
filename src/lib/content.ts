@@ -34,6 +34,8 @@ export interface Lesson {
   title: string
   /** ein Satz: was man nach der Lektion kann */
   goal?: string
+  /** ein bis zwei Sätze (höchstens 200 Zeichen): die Alltagsszene, in der die Sätze der Lektion spielen */
+  scene?: string
   kind: LessonKind
   /** neue HSK-Wörter (Schlüssel) */
   words: string[]
@@ -73,7 +75,7 @@ export interface Sentence {
   /**
    * Pinyin wie gesprochen: Zahlentöne, Wörter durch „/“, Silben eines Wortes durch Leerzeichen, Satzzeichen als
    * eigene Teile, Töne wie gesprochen (3.-Ton-Sandhi, 一/不, neutrale Töne). Grundlage für die Satz-Audiodatei.
-   * Beispiel: 你好，我叫马克。 → "ni2 hao3 , wo3/jiao4/Ma3 ke4 ."
+   * Beispiel: 你好，我叫保罗。 → "ni2 hao3 , wo3/jiao4/Bao3 luo2 ."
    */
   spoken: string
   /** deutsche Übersetzung */

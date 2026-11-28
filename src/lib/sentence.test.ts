@@ -6,7 +6,7 @@ const WORDS: Record<string, Word> = {
   '你好|ni3 hao3': { s: '你好', n: 'ni3 hao3', m: 'hallo!' },
   '我|wo3': { s: '我', n: 'wo3', m: 'ich' },
   '叫|jiao4': { s: '叫', n: 'jiao4', m: 'heißen' },
-  '马克|ma3 ke4': { s: '马克', n: 'Ma3 ke4', m: 'Mark (Name)' },
+  '保罗|bao3 luo2': { s: '保罗', n: 'Bao3 luo2', m: 'Paul (Name)' },
   '也|ye3': { s: '也', n: 'ye3', m: 'auch' },
   '不|bu4': { s: '不', n: 'bu4', m: 'nicht' },
   '去|qu4': { s: '去', n: 'qu4', m: 'gehen' },
@@ -19,12 +19,12 @@ const lookup = (k: string) => WORDS[k]
 
 describe('parseSpoken', () => {
   it('Wörter, Silben und Satzzeichen', () => {
-    expect(parseSpoken('ni2 hao3 , wo3/jiao4/Ma3 ke4 .')).toEqual([
+    expect(parseSpoken('ni2 hao3 , wo3/jiao4/Bao3 luo2 .')).toEqual([
       { kind: 'word', syllables: ['ni2', 'hao3'] },
       { kind: 'punct', text: ',' },
       { kind: 'word', syllables: ['wo3'] },
       { kind: 'word', syllables: ['jiao4'] },
-      { kind: 'word', syllables: ['Ma3', 'ke4'] },
+      { kind: 'word', syllables: ['Bao3', 'luo2'] },
       { kind: 'punct', text: '.' },
     ])
   })
@@ -41,11 +41,11 @@ describe('parseSpoken', () => {
 
 describe('zhPunctuation und plainHanzi', () => {
   it('chinesische Satzzeichen in Pinyin-Schreibweise', () => {
-    expect(zhPunctuation('你好，我叫马克。你呢？')).toEqual([',', '.', '?'])
+    expect(zhPunctuation('你好，我叫保罗。你呢？')).toEqual([',', '.', '?'])
     expect(zhPunctuation('“好！”')).toEqual(['!'])
   })
   it('nur gelesene Zeichen', () => {
-    expect(plainHanzi('你好，我叫马克。')).toBe('你好我叫马克')
+    expect(plainHanzi('你好，我叫保罗。')).toBe('你好我叫保罗')
   })
 })
 
@@ -69,7 +69,7 @@ describe('displaySyllable', () => {
 describe('sentenceParts', () => {
   it('Wörter mit Anzeige-Pinyin je Zeichen, Satzzeichen dazwischen', () => {
     const parts = sentenceParts(
-      { zh: '你好，我叫马克。', words: ['你好|ni3 hao3', '我|wo3', '叫|jiao4', '马克|ma3 ke4'], spoken: 'ni2 hao3 , wo3/jiao4/Ma3 ke4 .' },
+      { zh: '你好，我叫保罗。', words: ['你好|ni3 hao3', '我|wo3', '叫|jiao4', '保罗|bao3 luo2'], spoken: 'ni2 hao3 , wo3/jiao4/Bao3 luo2 .' },
       lookup,
     )
     expect(parts.map((p) => (p.kind === 'punct' ? p.text : p.chars.map((c) => `${c.ch}:${c.syl}`).join(' ')))).toEqual([
@@ -77,7 +77,7 @@ describe('sentenceParts', () => {
       '，',
       '我:wo3',
       '叫:jiao4',
-      '马:Ma3 克:ke4',
+      '保:Bao3 罗:luo2',
       '。',
     ])
     expect(parts[0]).toMatchObject({ kind: 'word', key: '你好|ni3 hao3', index: 0 })

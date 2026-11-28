@@ -34,8 +34,8 @@ const hsk = new Map<string, { word: Word; level: number }>([
 ])
 const WORDS = new Map([...hsk].map(([k, v]) => [k, v.word]))
 const readings = buildReadings([
-  ['马', 'ma3', 'Pferd'],
-  ['克', 'ke4', 'Gramm'],
+  ['保', 'bao3', 'schützen'],
+  ['罗', 'luo2', 'Netz'],
   ['德', 'de2', 'Tugend'],
   ['国', 'guo2', 'Land'],
 ])
@@ -119,7 +119,7 @@ function course(): Course {
               title: 'Hallo',
               kind: 'neu',
               words: ['你好|ni3 hao3', '你|ni3', '好|hao3', '我|wo3', '是|shi4', '老师|lao3 shi1'],
-              extra: ['马克|ma3 ke4'],
+              extra: ['保罗|bao3 luo2'],
               grammar: ['h1-g01'],
               sentences: ['s1', 's2'],
               practice: ['s3'],
@@ -150,7 +150,7 @@ function course(): Course {
       sentences: [
         { id: 's1', zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!' },
         { id: 's2', zh: '我是老师。', words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/shi4/lao3 shi1 .', de: 'Ich bin Lehrer.' },
-        { id: 's3', zh: '我是马克。', words: ['我|wo3', '是|shi4', '马克|ma3 ke4'], spoken: 'wo3/shi4/ma3 ke4 .', de: 'Ich bin Mark.' },
+        { id: 's3', zh: '我是保罗。', words: ['我|wo3', '是|shi4', '保罗|bao3 luo2'], spoken: 'wo3/shi4/bao3 luo2 .', de: 'Ich bin Paul.' },
         { id: 's4', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.' },
       ],
     },
@@ -169,7 +169,7 @@ function course(): Course {
         },
       ],
     },
-    extra: { reviewed: R, words: [{ s: '马克', n: 'Ma3 ke4', m: 'Mark (Vorname)' }] },
+    extra: { reviewed: R, words: [{ s: '保罗', n: 'Bao3 luo2', m: 'Paul (Vorname)' }] },
   }
 }
 function run(c: Course, today = TODAY) {
@@ -222,6 +222,23 @@ describe('checkCourse', () => {
     expectProblem(c, 'kind muss')
   })
 
+  it('Szene: optional, deutscher Text, höchstens 200 Zeichen', () => {
+    let c = course()
+    lesson(c, 0).scene = 'Erster Tag an der Uni: Lena begrüßt ihre Mitstudentin und den Lehrer.'
+    expect(run(c).problems).toEqual([])
+    c = course()
+    lesson(c, 0).scene = 'Im Unterricht. '
+    expectProblem(c, 'scene: Leerzeichen am Anfang oder Ende')
+    c = course()
+    lesson(c, 0).scene = 7
+    expectProblem(c, 'scene ist kein Text')
+    c = course()
+    lesson(c, 0).scene = 'ä'.repeat(200)
+    expect(run(c).problems).toEqual([])
+    lesson(c, 0).scene = 'ä'.repeat(201)
+    expectProblem(c, 'scene ist länger als 200 Zeichen')
+  })
+
   it('Sätze: Zerlegung, Zeichen, weitere Wortstellungen, Doppelte', () => {
     let c = course()
     sentence(c, 's2').words = ['我|wo3', '老师|lao3 shi1']
@@ -268,7 +285,7 @@ describe('checkCourse', () => {
     lesson(c, 1).practice = ['s3']
     lesson(c, 0).extra = []
     lesson(c, 1).extra = ['姓|xing4']
-    expectProblem(c, 'Wort „马克|ma3 ke4“ wurde bis hierhin noch nicht gelernt')
+    expectProblem(c, 'Wort „保罗|bao3 luo2“ wurde bis hierhin noch nicht gelernt')
   })
 
   it('Wiederholung nur von früher Eingeführtem, Grammatik-Beispiele rechtzeitig', () => {
