@@ -8,11 +8,13 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
+import { checkTones } from './content/tone-rules.ts'
 import {
   buildReadings,
   checkDictFormat,
   checkSources,
   checkWordLists,
+  countDrafts,
   uncoveredFiles,
   type Problems,
 } from './content/rules.ts'
@@ -83,13 +85,16 @@ section('HSK-Wortlisten', () => {
 
 section('Herkunft', () => ({ summary: 'sources.json', problems: checkSources(readJson('public/data/sources.json')) }))
 
+// Wörter der HSK-Listen für die Prüfungen der Lerninhalte
+const hsk = new Map<string, { word: Word; level: number }>()
+for (const f of files.filter((f) => /^public\/data\/words\/hsk\d+\.json$/.test(f))) {
+  const list = readJson<WordList>(f)
+  for (const word of list.words ?? []) hsk.set(wordKey(word), { word, level: list.level })
+}
+const EXTRA = 'content/extra-words.json'
+
 // Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts)
 section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
-  const hsk = new Map<string, { word: Word; level: number }>()
-  for (const f of files.filter((f) => /^public\/data\/words\/hsk\d+\.json$/.test(f))) {
-    const list = readJson<WordList>(f)
-    for (const word of list.words ?? []) hsk.set(wordKey(word), { word, level: list.level })
-  }
   const levels = new Map<number, LevelFiles>()
   for (const f of files) {
     const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar)\.json$/)
@@ -99,10 +104,34 @@ section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
     entry[m[2] as 'lessons' | 'sentences' | 'grammar'] = { file: f, data: readJson(f) }
     levels.set(level, entry)
   }
-  const EXTRA = 'content/extra-words.json'
   const extra = files.includes(EXTRA) ? { file: EXTRA, data: readJson(EXTRA) } : undefined
   if (!levels.size && !extra) return { summary: 'noch keine Lerninhalte', problems: [] }
   return checkCourse({ levels: [...levels.values()], extra, hsk, readings, exceptions, today })
+})
+
+// Bereich „Töne“ (Typen: src/lib/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
+// Zusatzwörtern; ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad.
+const TONES = 'content/toene.json'
+if (files.includes(TONES))
+  section('Töne', () => {
+    const words = new Map<string, Word>([...hsk].map(([k, { word }]) => [k, word]))
+    if (files.includes(EXTRA)) {
+      const extra = readJson<{ words?: unknown }>(EXTRA).words
+      for (const w of Array.isArray(extra) ? (extra as Word[]) : []) if (typeof w?.s === 'string' && typeof w?.n === 'string') words.set(wordKey(w), w)
+    }
+    return checkTones(TONES, readJson(TONES), words, today)
+  })
+
+// Freigabe: Prüfvermerke nur von Claude sind Entwürfe (docs/lerninhalte.md). Kein Fehler, aber jeder Lauf zeigt, was noch
+// die Durchsicht des Nutzers bzw. der Kursleitung braucht.
+section('Freigabe', () => {
+  const notes = files
+    .filter((f) => /^content\/.+\.json$/.test(f))
+    .flatMap((f) => {
+      const n = countDrafts(readJson(f))
+      return n ? [`${f}: ${n} Prüfvermerk${n === 1 ? '' : 'e'} nur von Claude (Entwurf, Freigabe offen)`] : []
+    })
+  return { summary: notes.length ? `Entwürfe in ${notes.length} Datei${notes.length === 1 ? '' : 'en'}` : 'alles freigegeben', problems: [], notes }
 })
 
 section('Abdeckung', () => ({
@@ -114,6 +143,7 @@ section('Abdeckung', () => ({
     /^public\/data\/words\/hsk\d+\.json$/,
     /^content\/hsk\d+\/(lessons|sentences|grammar)\.json$/,
     /^content\/extra-words\.json$/,
+    /^content\/toene\.json$/,
   ]),
 }))
 

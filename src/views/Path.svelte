@@ -100,6 +100,16 @@
         </button>
       {/if}
     </div>
+    {#if data.tones && !done.size}
+      <button class="card tones-hint" onclick={() => go('/zeichen')}>
+        <span class="hint-marks" aria-hidden="true"><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span>
+        <span class="hint-text">
+          <strong>Neu im Chinesischen?</strong>
+          <span class="muted small">Hör dir vorher die vier Töne an. Erklärung und Hörübung findest du unter „Zeichen“.</span>
+        </span>
+        <Icon name="chevron" />
+      </button>
+    {/if}
     <p class="muted small proto">
       Prototyp: Inhalte und Lernstand können sich noch ändern. Die Aussprache ist vorläufig aus Momozì übernommen, Sätze werden
       bis zur neuen Audiodatenbank aus Wort-Aufnahmen zusammengesetzt.
@@ -188,6 +198,36 @@
 {/if}
 
 <style>
+  .tones-hint {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    text-align: left;
+    color: var(--ink);
+    font: inherit;
+    cursor: pointer;
+  }
+  .tones-hint :global(svg:last-child) {
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+  .hint-marks {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 44px;
+    flex-shrink: 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.15;
+    text-align: center;
+  }
+  .hint-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
   .layout {
     display: flex;
     flex-direction: column;
