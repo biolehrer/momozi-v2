@@ -9,7 +9,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/lessons.json` | Einheiten und Lektionen einer HSK-Stufe in Pfad-Reihenfolge |
 | `content/hsk<N>/sentences.json` | alle Sätze der Stufe |
 | `content/hsk<N>/grammar.json` | Grammatikpunkte der Stufe, auf Deutsch erklärt |
-| `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Zählwörter), die Lektionen früher brauchen |
+| `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter), siehe „Zusatzwortschatz“ |
 | `content/toene.json` | Bereich „Töne“ im Tab „Zeichen“: Erklärung der Töne, Tonpaare, Tonänderungen, Wörter für die Hörübung |
 
 Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `保罗|bao3 luo2`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
@@ -46,7 +46,7 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 - Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
 - `scene` (optional): ein bis zwei Sätze, höchstens 200 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie im Lektionsfenster über dem Ziel und am Anfang der Lektion. Figuren und Szenen: `docs/figuren-und-szenen.md`.
 - `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test).
-- `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen oder aus `extra-words.json`. Beide gelten ab dieser Lektion als bekannt.
+- `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen (vorgezogen) oder aus `extra-words.json`, mit Grenzen (Abschnitt „Zusatzwortschatz“). Beide gelten ab dieser Lektion als bekannt.
 - `sentences`: Lernsätze (vorgestellt und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
 - `write` (optional): Wörter, deren Zeichen in dieser Lektion geschrieben werden (siehe „Zeichen schreiben“ unten).
 - `drills` (optional): Lückenübungen. `gap` ist der Index in `words` des Satzes, `wrong` sind Wörter, die an dieser Stelle sicher falsch sind. Ablenker für Lücken gibt es nur von Hand, weil automatisch gewählte oft auch richtig wären (你是老师＿？ geht mit 吗 und mit 吧).
@@ -95,10 +95,21 @@ Kultur-Einschübe (etwa wie chinesische Namen aufgebaut sind) stehen in derselbe
 
 ```json
 { "reviewed": { "by": "Claude", "date": "2026-11-28" },
-  "words": [ { "s": "保罗", "n": "Bao3 luo2", "m": "Paul (Vorname)" } ] }
+  "words": [ { "s": "保罗", "n": "Bao3 luo2", "m": "Paul (Vorname)", "k": "name" } ] }
 ```
 
-Gleiche Form wie die HSK-Wörter (`s`, `n`, `m`, optional `x`, `a`), damit die App sie wie Wörter behandelt. Ohne Prüfvermerk lädt die App die Datei nicht.
+Gleiche Form wie die HSK-Wörter (`s`, `n`, `m`, optional `x`, `a`), damit die App sie wie Wörter behandelt, dazu die Art `k`: `name` (Personen), `ort` (Länder, Städte, Kontinente außerhalb der HSK-Listen), `sprache` oder `wort` (alles andere). Ein Zusatzwort darf kein HSK-Wort doppeln. Bedeutungen werden wie bei den HSK-Wörtern direkt auf Deutsch geschrieben und gegengeprüft. Ohne Prüfvermerk lädt die App die Datei nicht.
+
+## Zusatzwortschatz
+
+Die HSK-Stufen bestimmen Reihenfolge und Umfang. Manche Szenen brauchen trotzdem Wörter, die erst in einer höheren Stufe oder in keiner HSK-Liste stehen (Unterrichtssprache, Länder und Sprachen, häufige Alltagswörter). Dafür gilt:
+
+- Zuerst mit den Wörtern der Stufe umformulieren. Geht das nicht natürlich, ein Wort aus der niedrigsten passenden Stufe vorziehen; Wörter außerhalb der HSK-Listen nur für Namen, Länder und Sprachen oder eine klare Alltagslücke.
+- Nur Wörter vorziehen, keine Grammatik: Ein vorgezogenes Wort muss im Satzbau der Stufe funktionieren (一起 in HSK 1 ja, 还是 für Oder-Fragen nein, weil das HSK-2-Grammatik ist). Ausnahme ist eine feste Wendung mit kurzer Erklärung.
+- Grenzen, von der Inhaltsprüfung kontrolliert: Vorgezogene HSK-Wörter und Zusatzwörter der Art `wort` höchstens 10 % der Wortliste je Stufe (HSK 1: 30) und höchstens 3 je Lektion. Länder, Städte und Sprachen (`ort`, `sprache`) höchstens 20 je Stufe. Namen ohne Grenze.
+- Ausnahmen von der Grenze je Lektion (bis 5) stehen mit Grund in `scripts/content/extra-exceptions.json`. Ausnahmen und höhere Grenzen gibt der Nutzer frei, weil sie die Prüfung lockern.
+- Die App zeigt beim neuen Wort die eigentliche HSK-Stufe oder „Zusatzwort“. XP zählen pro Lektion, Zusatzwörter ändern daran nichts. Ein vorgezogenes Wort gilt ab seiner Lektion als bekannt und wird in seiner eigenen Stufe nicht noch einmal eingeführt.
+- Aufnahmen: Alle HSK-Wörter haben schon eine; neue Zusatzwörter brauchen eine eigene in der Audiodatenbank.
 
 ## toene.json
 
@@ -130,6 +141,7 @@ Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/l
 - Sätze: Die Wörter ergeben genau die Zeichen; jedes Wort steht in einer Wortliste. `spoken` passt Silbe für Silbe zu den Wörtern; jeder Ton ist der Grundton, der neutrale Ton, eine belegte Lesung oder eine erlaubte Tonänderung (3.-Ton-Sandhi vor einem 3. Ton oder bei Verdopplung, 一 und 不 vor dem folgenden Ton). Satzzeichen in `spoken` passen zu `zh`. `alt` nutzt dieselben Wörter in anderer Folge.
 - Keine doppelten Sätze und keine zwei Sätze mit derselben deutschen Übersetzung, sonst wäre beim Satzbauen unklar, welcher gemeint ist.
 - Pfad: Jedes Wort, jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt. Sätze nutzen nur Wörter, die bis dahin eingeführt sind. `words` stammen aus der Stufe der Lektion, alles andere steht unter `extra`. `review` nennt nur frühere Sätze, `write` nur bekannte Wörter. Lücken zeigen auf einen Satz der Lektion, und ihre Ablenker sind bekannt und wirklich falsch.
+- Zusatzwortschatz: Jedes Zusatzwort hat eine gültige Art (`k`). Die Grenzen aus dem Abschnitt „Zusatzwortschatz“ werden je Lektion und je Stufe eingehalten; Ausnahmen in `scripts/content/extra-exceptions.json` haben einen Grund, gehören zu einer vorhandenen Lektion und werden dort auch gebraucht. Der Stand je Stufe erscheint als Hinweis.
 - Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`. Lektionen ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze oder Grammatikpunkte sind Fehler.
 
 Die Tests dazu stehen in `scripts/content/course-rules.test.ts`.

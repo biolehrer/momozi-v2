@@ -9,7 +9,18 @@
 //   - Pfad: jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt, Sätze nutzen nur bis dahin gelernte
 //     Wörter, Wiederholungen verweisen nur auf früher Eingeführtes, jedes Wort wird nur einmal neu eingeführt
 //   - Prüfvermerke: Form und Datum; geprüfte Lektionen nutzen nur geprüfte Grammatik und Zusatzwörter
-import { introducedSentencesOf, newWordsOf, type Drill, type GrammarPoint, type Lesson, type Sentence } from '../../src/lib/content.ts'
+//   - Zusatzwortschatz: jedes Zusatzwort hat eine Art (k); vorgezogene HSK-Wörter und Zusatzwörter der Art „wort“
+//     bleiben je Lektion und je Stufe unter einer festen Grenze, Länder, Städte und Sprachen unter einer eigenen
+import {
+  EXTRA_KINDS,
+  introducedSentencesOf,
+  newWordsOf,
+  type Drill,
+  type ExtraKind,
+  type GrammarPoint,
+  type Lesson,
+  type Sentence,
+} from '../../src/lib/content.ts'
 import { splitNumeric } from '../../src/lib/pinyin.ts'
 import { parseSpoken, plainHanzi, zhPunctuation } from '../../src/lib/sentence.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
@@ -32,6 +43,8 @@ export interface LevelFiles {
 export interface CourseInput {
   levels: LevelFiles[]
   extra?: ContentFile
+  /** Ausnahmen von der Grenze je Lektion (scripts/content/extra-exceptions.json) */
+  extraExceptions?: ContentFile
   /** HSK-Wörter: Schlüssel → Wort und Stufe */
   hsk: ReadonlyMap<string, { word: Word; level: number }>
   readings: Readings
@@ -55,6 +68,17 @@ const ZH_PUNCT = new Set([...'，、。？！：；“”‘’…'])
 /** Satzzeichen im gesprochenen Pinyin */
 const SPOKEN_PUNCT = new Set([',', '.', '?', '!', ':', ';'])
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
+
+// Zusatzwortschatz (docs/lerninhalte.md, „Zusatzwortschatz“). Die Grenzen anzuheben lockert die Prüfung und braucht
+// die Freigabe des Nutzers (CLAUDE.md).
+/** vorgezogene HSK-Wörter und Zusatzwörter der Art „wort“: höchstens dieser Anteil der Wortliste je Stufe */
+export const EXTRA_SHARE = 0.1
+/** Länder, Städte und Sprachen (Art „ort“ und „sprache“): höchstens so viele je Stufe */
+export const PLACES_PER_LEVEL = 20
+/** vorgezogene HSK-Wörter und Zusatzwörter der Art „wort“: höchstens so viele je Lektion … */
+export const EXTRA_PER_LESSON = 3
+/** … und mit Eintrag in extra-exceptions.json höchstens so viele */
+export const EXTRA_PER_LESSON_MAX = 5
 
 class Collector {
   problems: Problems = []
@@ -317,6 +341,7 @@ export function checkCourse(input: CourseInput): CourseReport {
   }
   let extraReviewed = false
   let extraCount = 0
+  const kindOf = new Map<string, ExtraKind>()
   if (input.extra) {
     const { file, data } = input.extra
     if (!isObj(data) || !Array.isArray(data.words)) c.one(file, 'erwartet { reviewed, words: [...] }')
@@ -328,8 +353,11 @@ export function checkCourse(input: CourseInput): CourseReport {
       data.words.forEach((w: unknown, i: number) => {
         const where = `${file} #${i + 1}`
         if (!isObj(w)) return c.one(where, 'kein Wort')
-        const word = w as unknown as Word
+        const { k: kind, ...rest } = w
+        const word = rest as unknown as Word
         c.add(`${where} ${String(word.s)}`, checkWord(word, readings, exceptions))
+        const validKind = EXTRA_KINDS.includes(kind as ExtraKind)
+        if (!validKind) c.one(`${where} ${String(word.s)}`, `Art (k) fehlt oder ist unbekannt – erlaubt: ${EXTRA_KINDS.join(', ')}`)
         if (typeof word.s !== 'string' || typeof word.n !== 'string') return
         const key = wordKey(word)
         const lvl = levelOf.get(key)
@@ -338,8 +366,30 @@ export function checkCourse(input: CourseInput): CourseReport {
         else {
           words.set(key, word)
           levelOf.set(key, 'extra')
+          if (validKind) kindOf.set(key, kind as ExtraKind)
           extraCount++
         }
+      })
+    }
+  }
+
+  // --- Ausnahmen von der Grenze je Lektion
+  const lessonLimits = new Map<string, { limit: number; where: string }>()
+  if (input.extraExceptions) {
+    const { file, data } = input.extraExceptions
+    if (!isObj(data) || !Array.isArray(data.lessons)) c.one(file, 'erwartet { lessons: [{ lesson, limit, reason }] }')
+    else {
+      c.add(file, unknownFields(data, ['_hinweis', 'lessons']))
+      data.lessons.forEach((e: unknown, i: number) => {
+        const where = `${file} #${i + 1}`
+        if (!isObj(e)) return c.one(where, 'keine Ausnahme')
+        c.add(where, [...unknownFields(e, ['lesson', 'limit', 'reason']), ...checkGermanText('reason', e.reason)])
+        if (typeof e.lesson !== 'string' || !e.lesson) return c.one(where, 'lesson fehlt')
+        const limit = e.limit
+        if (typeof limit !== 'number' || !Number.isInteger(limit) || limit <= EXTRA_PER_LESSON || limit > EXTRA_PER_LESSON_MAX)
+          return c.one(where, `limit muss eine ganze Zahl über ${EXTRA_PER_LESSON} und höchstens ${EXTRA_PER_LESSON_MAX} sein`)
+        if (lessonLimits.has(e.lesson)) return c.one(where, `${e.lesson} doppelt`)
+        lessonLimits.set(e.lesson, { limit, where })
       })
     }
   }
@@ -449,6 +499,9 @@ export function checkCourse(input: CourseInput): CourseReport {
   const grammarIntro = new Map<string, number>()
   let unreviewed = 0
   let firstUnreviewed = ''
+  /** je Stufe: vorgezogene HSK-Wörter und „wort“-Zusatzwörter, Länder, Städte und Sprachen */
+  const extraUse = new Map<number, { words: Set<string>; places: Set<string> }>()
+  const exceptionUsed = new Set<string>()
   path.forEach(({ lesson: L, level, file }, idx) => {
     const where = `${file} ${L.id}`
     const extra = L.extra ?? []
@@ -470,6 +523,25 @@ export function checkCourse(input: CourseInput): CourseReport {
       else wordIntro.set(k, L.id)
       known.add(k)
     }
+    // Zusatzwortschatz: Grenze je Lektion; Summen je Stufe stehen unten
+    const use = extraUse.get(level) ?? { words: new Set<string>(), places: new Set<string>() }
+    extraUse.set(level, use)
+    const counted: string[] = []
+    for (const k of extra) {
+      const lvl = levelOf.get(k)
+      const kind = kindOf.get(k)
+      if ((typeof lvl === 'number' && lvl > level) || kind === 'wort') counted.push(k)
+      else if (kind === 'ort' || kind === 'sprache') use.places.add(k)
+    }
+    for (const k of counted) use.words.add(k)
+    const exception = lessonLimits.get(L.id)
+    if (exception) {
+      exceptionUsed.add(L.id)
+      if (counted.length <= EXTRA_PER_LESSON) c.one(exception.where, `Ausnahme für ${L.id} ist nicht nötig (${counted.length} vorgezogene oder Zusatzwörter)`)
+    }
+    const limit = exception?.limit ?? EXTRA_PER_LESSON
+    if (counted.length > limit)
+      c.one(where, `${counted.length} vorgezogene oder Zusatzwörter, erlaubt sind ${limit} je Lektion: ${counted.join(', ')}`)
     // Art der Lektion
     const hasNew = newWordsOf(L).length + L.grammar.length + L.sentences.length + L.practice.length > 0
     if (L.kind === 'neu' && !newWordsOf(L).length && !L.sentences.length && !L.practice.length) c.one(where, 'neue Lektion ohne neue Wörter oder Sätze')
@@ -546,7 +618,17 @@ export function checkCourse(input: CourseInput): CourseReport {
     const all = [...hsk.values()].filter((h) => h.level === lv.level).length
     const done = [...wordIntro.keys()].filter((k) => levelOf.get(k) === lv.level).length
     notes.push(`HSK ${lv.level}: ${done} von ${all} Wörtern in Lektionen eingeführt`)
+    const use = extraUse.get(lv.level) ?? { words: new Set<string>(), places: new Set<string>() }
+    const max = Math.floor(all * EXTRA_SHARE)
+    if (use.words.size > max)
+      c.one(lv.lessons.file, `HSK ${lv.level}: ${use.words.size} vorgezogene oder Zusatzwörter, erlaubt sind ${max} (${EXTRA_SHARE * 100} % der Wortliste)`)
+    if (use.places.size > PLACES_PER_LEVEL)
+      c.one(lv.lessons.file, `HSK ${lv.level}: ${use.places.size} Länder, Städte und Sprachen, erlaubt sind ${PLACES_PER_LEVEL}`)
+    notes.push(
+      `HSK ${lv.level}: Zusatzwortschatz ${use.words.size} von ${max}, Länder, Städte und Sprachen ${use.places.size} von ${PLACES_PER_LEVEL}`,
+    )
   }
+  for (const [id, { where }] of lessonLimits) if (!exceptionUsed.has(id)) c.one(where, `Lektion „${id}“ gibt es nicht`)
 
   const summary =
     `${path.length} Lektionen in ${unitCount} Einheiten, ${sentences.size} Sätze, ${grammar.size} Grammatikpunkte` +
