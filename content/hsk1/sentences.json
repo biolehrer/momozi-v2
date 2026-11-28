@@ -7896,43 +7896,43 @@
     },
     {
       "id": "h1-l39-s08",
-      "zh": "你找谁？",
+      "zh": "你找什么？",
       "words": [
         "你|ni3",
         "找|zhao3",
-        "谁|shei2"
+        "什么|shen2 me5"
       ],
-      "spoken": "ni2/zhao3/shei2 ?",
-      "de": "Zu wem möchtest du?",
-      "lit": "Du suchst wen?"
+      "spoken": "ni2/zhao3/shen2 me5 ?",
+      "de": "Was suchst du?"
     },
     {
       "id": "h1-l39-s09",
-      "zh": "我找王老师。",
+      "zh": "我找我的手机。",
       "words": [
         "我|wo3",
         "找|zhao3",
-        "王|wang2",
-        "老师|lao3 shi1"
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1"
       ],
-      "spoken": "wo2/zhao3/wang2/lao3 shi1 .",
-      "de": "Ich möchte zu Herrn Wang, dem Lehrer.",
-      "lit": "Ich suche Wang Lehrer."
+      "spoken": "wo2/zhao2/wo3/de5/shou3 ji1 .",
+      "de": "Ich suche mein Handy."
     },
     {
       "id": "h1-l39-s10",
-      "zh": "你知道他的名字吗？",
+      "zh": "你知道我的手机在哪儿吗？",
       "words": [
         "你|ni3",
         "知道|zhi1 dao4",
-        "他|ta1",
+        "我|wo3",
         "的|de5",
-        "名字|ming2 zi5",
+        "手机|shou3 ji1",
+        "在|zai4",
+        "哪儿|na3 r5",
         "吗|ma5"
       ],
-      "spoken": "ni3/zhi1 dao4/ta1/de5/ming2 zi5/ma5 ?",
-      "de": "Weißt du, wie er heißt?",
-      "lit": "Weißt du seinen Namen?"
+      "spoken": "ni3/zhi1 dao4/wo3/de5/shou3 ji1/zai4/na3 r5/ma5 ?",
+      "de": "Weißt du, wo mein Handy ist?"
     },
     {
       "id": "h1-l39-s11",
@@ -8070,31 +8070,31 @@
     },
     {
       "id": "h1-l39-s22",
-      "zh": "他来了没有？",
+      "zh": "浩然来了没有？",
       "words": [
-        "他|ta1",
+        "浩然|hao4 ran2",
         "来|lai2",
         "了|le5",
         "没有|mei2 you3"
       ],
-      "spoken": "ta1/lai2/le5/mei2 you3 ?",
-      "de": "Ist er gekommen?"
+      "spoken": "hao4 ran2/lai2/le5/mei2 you3 ?",
+      "de": "Ist Haoran schon da?",
+      "lit": "Ist Haoran gekommen oder nicht?"
     },
     {
       "id": "h1-l39-s23",
-      "zh": "我在超市看见我的老师了。",
+      "zh": "我在超市看见王老师了。",
       "words": [
         "我|wo3",
         "在|zai4",
         "超市|chao1 shi4",
         "看见|kan4 jian4",
-        "我|wo3",
-        "的|de5",
+        "王|wang2",
         "老师|lao3 shi1",
         "了|le5"
       ],
-      "spoken": "wo3/zai4/chao1 shi4/kan4 jian4/wo3/de5/lao3 shi1/le5 .",
-      "de": "Ich habe meine Lehrerin im Supermarkt gesehen."
+      "spoken": "wo3/zai4/chao1 shi4/kan4 jian4/wang2/lao3 shi1/le5 .",
+      "de": "Ich habe Herrn Wang im Supermarkt gesehen."
     },
     {
       "id": "h1-l39-s24",
@@ -8111,30 +8111,30 @@
     },
     {
       "id": "h1-l39-s25",
-      "zh": "你知道超市在哪儿吗？",
+      "zh": "你知道浩然在哪儿吗？",
       "words": [
         "你|ni3",
         "知道|zhi1 dao4",
-        "超市|chao1 shi4",
+        "浩然|hao4 ran2",
         "在|zai4",
         "哪儿|na3 r5",
         "吗|ma5"
       ],
-      "spoken": "ni3/zhi1 dao4/chao1 shi4/zai4/na3 r5/ma5 ?",
-      "de": "Weißt du, wo der Supermarkt ist?"
+      "spoken": "ni3/zhi1 dao4/hao4 ran2/zai4/na3 r5/ma5 ?",
+      "de": "Weißt du, wo Haoran ist?"
     },
     {
       "id": "h1-l39-s26",
-      "zh": "我找我的手机。",
+      "zh": "我的手机在这儿！",
       "words": [
         "我|wo3",
-        "找|zhao3",
-        "我|wo3",
         "的|de5",
-        "手机|shou3 ji1"
+        "手机|shou3 ji1",
+        "在|zai4",
+        "这儿|zhe4 r5"
       ],
-      "spoken": "wo2/zhao2/wo3/de5/shou3 ji1 .",
-      "de": "Ich suche mein Handy."
+      "spoken": "wo3/de5/shou3 ji1/zai4/zhe4 r5 !",
+      "de": "Hier ist mein Handy!"
     },
     {
       "id": "h1-l39-s27",
@@ -8155,17 +8155,18 @@
     },
     {
       "id": "h1-l39-s28",
-      "zh": "昨天我见王老师了。",
+      "zh": "我觉得这件衣服很漂亮。",
       "words": [
-        "昨天|zuo2 tian1",
         "我|wo3",
-        "见|jian4",
-        "王|wang2",
-        "老师|lao3 shi1",
-        "了|le5"
+        "觉得|jue2 de5",
+        "这|zhe4",
+        "件|jian4",
+        "衣服|yi1 fu5",
+        "很|hen3",
+        "漂亮|piao4 liang5"
       ],
-      "spoken": "zuo2 tian1/wo3/jian4/wang2/lao3 shi1/le5 .",
-      "de": "Gestern habe ich Herrn Wang, den Lehrer, getroffen."
+      "spoken": "wo3/jue2 de5/zhe4/jian4/yi1 fu5/hen3/piao4 liang5 .",
+      "de": "Ich finde das Kleidungsstück sehr schön."
     },
     {
       "id": "h1-l39-s29",
@@ -8206,39 +8207,40 @@
     },
     {
       "id": "h1-l40-s03",
-      "zh": "浩然正在打电话。",
+      "zh": "保罗正在打电话。",
       "words": [
-        "浩然|hao4 ran2",
+        "保罗|bao3 luo2",
         "正在|zheng4 zai4",
         "打电话|da3 dian4 hua4"
       ],
-      "spoken": "hao4 ran2/zheng4 zai4/da3 dian4 hua4 .",
-      "de": "Haoran telefoniert gerade."
+      "spoken": "bao3 luo2/zheng4 zai4/da3 dian4 hua4 .",
+      "de": "Paul telefoniert gerade."
     },
     {
       "id": "h1-l40-s04",
-      "zh": "孩子们在睡觉呢。",
+      "zh": "那个孩子在睡觉呢。",
       "words": [
+        "那个|na4 ge5",
         "孩子|hai2 zi5",
-        "们|men5",
         "在|zai4",
         "睡觉|shui4 jiao4",
         "呢|ne5"
       ],
-      "spoken": "hai2 zi5/men5/zai4/shui4 jiao4/ne5 .",
-      "de": "Die Kinder schlafen gerade."
+      "spoken": "na4 ge5/hai2 zi5/zai4/shui4 jiao4/ne5 .",
+      "de": "Das Kind dort schläft gerade."
     },
     {
       "id": "h1-l40-s05",
-      "zh": "妈妈在做饭呢。",
+      "zh": "我妈妈在做饭呢。",
       "words": [
+        "我|wo3",
         "妈妈|ma1 ma5",
         "在|zai4",
         "做饭|zuo4 fan4",
         "呢|ne5"
       ],
-      "spoken": "ma1 ma5/zai4/zuo4 fan4/ne5 .",
-      "de": "Mama kocht gerade."
+      "spoken": "wo3/ma1 ma5/zai4/zuo4 fan4/ne5 .",
+      "de": "Meine Mutter kocht gerade."
     },
     {
       "id": "h1-l40-s06",
@@ -8249,7 +8251,7 @@
         "电话|dian4 hua4"
       ],
       "spoken": "ni3/de5/dian4 hua4 !",
-      "de": "Telefon für dich!",
+      "de": "Dein Telefon klingelt!",
       "lit": "Dein Telefon!"
     },
     {
@@ -8266,31 +8268,32 @@
     },
     {
       "id": "h1-l40-s08",
-      "zh": "我弟弟生病了，今天不上学。",
+      "zh": "我弟弟也生病了，今天不上学。",
       "words": [
         "我|wo3",
         "弟弟|di4 di5",
+        "也|ye3",
         "生病|sheng1 bing4",
         "了|le5",
         "今天|jin1 tian1",
         "不|bu4",
         "上学|shang4 xue2"
       ],
-      "spoken": "wo3/di4 di5/sheng1 bing4/le5 , jin1 tian1/bu2/shang4 xue2 .",
-      "de": "Mein jüngerer Bruder ist krank und geht heute nicht zur Schule."
+      "spoken": "wo3/di4 di5/ye3/sheng1 bing4/le5 , jin1 tian1/bu2/shang4 xue2 .",
+      "de": "Mein kleiner Bruder ist auch krank und geht heute nicht zur Schule."
     },
     {
       "id": "h1-l40-s09",
-      "zh": "他去医院看病。",
+      "zh": "我来医院看病。",
       "words": [
-        "他|ta1",
-        "去|qu4",
+        "我|wo3",
+        "来|lai2",
         "医院|yi1 yuan4",
         "看病|kan4 bing4"
       ],
-      "spoken": "ta1/qu4/yi1 yuan4/kan4 bing4 .",
-      "de": "Er geht zum Arzt.",
-      "lit": "Er geht ins Krankenhaus, sich behandeln lassen."
+      "spoken": "wo3/lai2/yi1 yuan4/kan4 bing4 .",
+      "de": "Ich bin zum Arzt hier.",
+      "lit": "Ich komme ins Krankenhaus, mich behandeln lassen."
     },
     {
       "id": "h1-l40-s10",
@@ -8346,27 +8349,29 @@
     },
     {
       "id": "h1-l40-s14",
-      "zh": "他在听歌。",
+      "zh": "我爸爸在听歌。",
       "words": [
-        "他|ta1",
+        "我|wo3",
+        "爸爸|ba4 ba5",
         "在|zai4",
         "听|ting1",
         "歌|ge1"
       ],
-      "spoken": "ta1/zai4/ting1/ge1 .",
-      "de": "Er hört gerade Musik."
+      "spoken": "wo3/ba4 ba5/zai4/ting1/ge1 .",
+      "de": "Mein Vater hört gerade Musik."
     },
     {
       "id": "h1-l40-s15",
-      "zh": "我爸爸正在开车。",
+      "zh": "同学们正在上课。",
       "words": [
-        "我|wo3",
-        "爸爸|ba4 ba5",
+        "同学|tong2 xue2",
+        "们|men5",
         "正在|zheng4 zai4",
-        "开车|kai1 che1"
+        "上课|shang4 ke4"
       ],
-      "spoken": "wo3/ba4 ba5/zheng4 zai4/kai1 che1 .",
-      "de": "Mein Vater fährt gerade Auto."
+      "spoken": "tong2 xue2/men5/zheng4 zai4/shang4 ke4 .",
+      "de": "Die anderen aus dem Kurs haben gerade Unterricht.",
+      "lit": "Die Mitstudierenden haben gerade Unterricht."
     },
     {
       "id": "h1-l40-s16",
@@ -8382,9 +8387,10 @@
     },
     {
       "id": "h1-l40-s17",
-      "zh": "他没在睡觉，他在看电视。",
+      "zh": "我弟弟没在睡觉，他在看电视。",
       "words": [
-        "他|ta1",
+        "我|wo3",
+        "弟弟|di4 di5",
         "没|mei2",
         "在|zai4",
         "睡觉|shui4 jiao4",
@@ -8393,8 +8399,8 @@
         "看|kan4",
         "电视|dian4 shi4"
       ],
-      "spoken": "ta1/mei2/zai4/shui4 jiao4 , ta1/zai4/kan4/dian4 shi4 .",
-      "de": "Er schläft nicht, er sieht fern."
+      "spoken": "wo3/di4 di5/mei2/zai4/shui4 jiao4 , ta1/zai4/kan4/dian4 shi4 .",
+      "de": "Mein kleiner Bruder schläft nicht, er sieht fern."
     },
     {
       "id": "h1-l40-s18",
@@ -8410,29 +8416,29 @@
     },
     {
       "id": "h1-l40-s19",
-      "zh": "我姐姐在打电话呢。",
+      "zh": "我在打电话呢。",
       "words": [
         "我|wo3",
-        "姐姐|jie3 jie5",
         "在|zai4",
         "打电话|da3 dian4 hua4",
         "呢|ne5"
       ],
-      "spoken": "wo2/jie3 jie5/zai4/da3 dian4 hua4/ne5 .",
-      "de": "Meine ältere Schwester telefoniert gerade."
+      "spoken": "wo3/zai4/da3 dian4 hua4/ne5 .",
+      "de": "Ich telefoniere gerade."
     },
     {
       "id": "h1-l40-s20",
-      "zh": "我不想去看病。",
+      "zh": "我弟弟不想去看病。",
       "words": [
         "我|wo3",
+        "弟弟|di4 di5",
         "不|bu4",
         "想|xiang3",
         "去|qu4",
         "看病|kan4 bing4"
       ],
-      "spoken": "wo3/bu4/xiang3/qu4/kan4 bing4 .",
-      "de": "Ich will nicht zum Arzt."
+      "spoken": "wo3/di4 di5/bu4/xiang3/qu4/kan4 bing4 .",
+      "de": "Mein kleiner Bruder will nicht zum Arzt."
     },
     {
       "id": "h1-l40-s21",
@@ -8579,29 +8585,30 @@
     },
     {
       "id": "h1-l41-s07",
-      "zh": "你明天再来吧。",
+      "zh": "我们明天再说吧。",
       "words": [
-        "你|ni3",
+        "我们|wo3 men5",
         "明天|ming2 tian1",
         "再|zai4",
-        "来|lai2",
+        "说|shuo1",
         "吧|ba5"
       ],
-      "spoken": "ni3/ming2 tian1/zai4/lai2/ba5 .",
-      "de": "Komm doch morgen wieder."
+      "spoken": "wo3 men5/ming2 tian1/zai4/shuo1/ba5 .",
+      "de": "Lass uns morgen weiter darüber reden."
     },
     {
       "id": "h1-l41-s08",
-      "zh": "妈妈给我一些钱。",
+      "zh": "爸爸，给我一个苹果！",
       "words": [
-        "妈妈|ma1 ma5",
+        "爸爸|ba4 ba5",
         "给|gei3",
         "我|wo3",
-        "一些|yi4 xie1",
-        "钱|qian2"
+        "一|yi1",
+        "个|ge4",
+        "苹果|ping2 guo3"
       ],
-      "spoken": "ma1 ma5/gei2/wo3/yi4 xie1/qian2 .",
-      "de": "Mama gibt mir etwas Geld."
+      "spoken": "ba4 ba5 , gei2/wo3/yi2/ge5/ping2 guo3 !",
+      "de": "Papa, gib mir einen Apfel!"
     },
     {
       "id": "h1-l41-s09",
@@ -8653,28 +8660,28 @@
     },
     {
       "id": "h1-l41-s13",
-      "zh": "我们去超市吧。",
+      "zh": "我们去外边玩吧！",
       "words": [
         "我们|wo3 men5",
         "去|qu4",
-        "超市|chao1 shi4",
+        "外边|wai4 bian5",
+        "玩|wan2",
         "吧|ba5"
       ],
-      "spoken": "wo3 men5/qu4/chao1 shi4/ba5 .",
-      "de": "Gehen wir in den Supermarkt."
+      "spoken": "wo3 men5/qu4/wai4 bian5/wan2/ba5 !",
+      "de": "Lass uns draußen spielen!"
     },
     {
       "id": "h1-l41-s14",
-      "zh": "请问一下，书店在哪儿？",
+      "zh": "我们问一下浩然。",
       "words": [
-        "请问|qing3 wen4",
+        "我们|wo3 men5",
+        "问|wen4",
         "一下|yi2 xia4",
-        "书店|shu1 dian4",
-        "在|zai4",
-        "哪儿|na3 r5"
+        "浩然|hao4 ran2"
       ],
-      "spoken": "qing3 wen4/yi2 xia4 , shu1 dian4/zai4/na3 r5 ?",
-      "de": "Entschuldigung, darf ich kurz fragen, wo die Buchhandlung ist?"
+      "spoken": "wo3 men5/wen4/yi2 xia4/hao4 ran2 .",
+      "de": "Fragen wir mal Haoran."
     },
     {
       "id": "h1-l41-s15",
@@ -8691,29 +8698,29 @@
     },
     {
       "id": "h1-l41-s16",
-      "zh": "我朋友给我一个苹果。",
+      "zh": "我给你们一些水果。",
       "words": [
         "我|wo3",
-        "朋友|peng2 you5",
         "给|gei3",
-        "我|wo3",
-        "一|yi1",
-        "个|ge4",
-        "苹果|ping2 guo3"
+        "你们|ni3 men5",
+        "一些|yi4 xie1",
+        "水果|shui3 guo3"
       ],
-      "spoken": "wo3/peng2 you5/gei2/wo3/yi2/ge5/ping2 guo3 .",
-      "de": "Mein Freund gibt mir einen Apfel."
+      "spoken": "wo2/gei2/ni3 men5/yi4 xie1/shui2 guo3 .",
+      "de": "Ich gebe euch etwas Obst."
     },
     {
       "id": "h1-l41-s17",
-      "zh": "你不要去。",
+      "zh": "你明天不要去上课。",
       "words": [
         "你|ni3",
+        "明天|ming2 tian1",
         "不要|bu2 yao4",
-        "去|qu4"
+        "去|qu4",
+        "上课|shang4 ke4"
       ],
-      "spoken": "ni3/bu2 yao4/qu4 .",
-      "de": "Geh nicht hin."
+      "spoken": "ni3/ming2 tian1/bu2 yao4/qu4/shang4 ke4 .",
+      "de": "Geh morgen nicht zum Unterricht."
     },
     {
       "id": "h1-l41-s18",
@@ -8731,29 +8738,28 @@
     },
     {
       "id": "h1-l41-s19",
-      "zh": "我的小狗很好玩儿。",
+      "zh": "我们的狗很好玩儿。",
       "words": [
-        "我|wo3",
+        "我们|wo3 men5",
         "的|de5",
-        "小|xiao3",
         "狗|gou3",
         "很|hen3",
         "好玩儿|hao3 wan2 r5"
       ],
-      "spoken": "wo3/de5/xiao2/gou3/hen2/hao3 wan2 r5 .",
-      "de": "Mein kleiner Hund ist lustig."
+      "spoken": "wo3 men5/de5/gou2/hen2/hao3 wan2 r5 .",
+      "de": "Unser Hund ist lustig."
     },
     {
       "id": "h1-l41-s20",
-      "zh": "不要喝太多。",
+      "zh": "不要吃太多。",
       "words": [
         "不要|bu2 yao4",
-        "喝|he1",
+        "吃|chi1",
         "太|tai4",
         "多|duo1"
       ],
-      "spoken": "bu2 yao4/he1/tai4/duo1 .",
-      "de": "Trink nicht zu viel."
+      "spoken": "bu2 yao4/chi1/tai4/duo1 .",
+      "de": "Iss nicht zu viel."
     },
     {
       "id": "h1-l41-s21",
@@ -8773,16 +8779,18 @@
     },
     {
       "id": "h1-l41-s22",
-      "zh": "我们明天再去吧。",
+      "zh": "我们星期六去玩吧！",
       "words": [
         "我们|wo3 men5",
-        "明天|ming2 tian1",
-        "再|zai4",
+        "星期|xing1 qi1",
+        "六|liu4",
         "去|qu4",
+        "玩|wan2",
         "吧|ba5"
       ],
-      "spoken": "wo3 men5/ming2 tian1/zai4/qu4/ba5 .",
-      "de": "Gehen wir doch morgen wieder hin."
+      "spoken": "wo3 men5/xing1 qi1/liu4/qu4/wan2/ba5 !",
+      "de": "Lass uns am Samstag einen Ausflug machen!",
+      "lit": "Wir gehen Samstag spielen!"
     },
     {
       "id": "h1-l41-s23",
@@ -8824,30 +8832,33 @@
     },
     {
       "id": "h1-l41-s26",
-      "zh": "喂，我们去吃饭吧！",
+      "zh": "孩子们，回家吃饭吧！",
       "words": [
-        "喂|wei4",
-        "我们|wo3 men5",
-        "去|qu4",
+        "孩子|hai2 zi5",
+        "们|men5",
+        "回|hui2",
+        "家|jia1",
         "吃|chi1",
         "饭|fan4",
         "吧|ba5"
       ],
-      "spoken": "wei4 , wo3 men5/qu4/chi1/fan4/ba5 !",
-      "de": "Hey, lass uns essen gehen!"
+      "spoken": "hai2 zi5/men5 , hui2/jia1/chi1/fan4/ba5 !",
+      "de": "Kinder, kommt rein zum Essen!",
+      "lit": "Kinder, nach Hause zurückkommen und essen!"
     },
     {
       "id": "h1-l41-s27",
-      "zh": "没关系，明天再来吧。",
+      "zh": "没关系，我们星期天再去吧。",
       "words": [
         "没关系|mei2 guan1 xi5",
-        "明天|ming2 tian1",
+        "我们|wo3 men5",
+        "星期天|xing1 qi1 tian1",
         "再|zai4",
-        "来|lai2",
+        "去|qu4",
         "吧|ba5"
       ],
-      "spoken": "mei2 guan1 xi5 , ming2 tian1/zai4/lai2/ba5 .",
-      "de": "Macht nichts, komm doch morgen wieder."
+      "spoken": "mei2 guan1 xi5 , wo3 men5/xing1 qi1 tian1/zai4/qu4/ba5 .",
+      "de": "Macht nichts, dann gehen wir eben am Sonntag."
     },
     {
       "id": "h1-l41-s28",
@@ -8862,28 +8873,29 @@
     },
     {
       "id": "h1-l41-s29",
-      "zh": "不要打电话，我们在上课。",
+      "zh": "不要打电话，我们在吃饭。",
       "words": [
         "不要|bu2 yao4",
         "打电话|da3 dian4 hua4",
         "我们|wo3 men5",
         "在|zai4",
-        "上课|shang4 ke4"
+        "吃|chi1",
+        "饭|fan4"
       ],
-      "spoken": "bu2 yao4/da3 dian4 hua4 , wo3 men5/zai4/shang4 ke4 .",
-      "de": "Bitte nicht telefonieren, wir haben gerade Unterricht."
+      "spoken": "bu2 yao4/da3 dian4 hua4 , wo3 men5/zai4/chi1/fan4 .",
+      "de": "Bitte nicht telefonieren, wir essen gerade."
     },
     {
       "id": "h1-l42-s01",
-      "zh": "对，我是老师。",
+      "zh": "对，我是学生。",
       "words": [
         "对|dui4",
         "我|wo3",
         "是|shi4",
-        "老师|lao3 shi1"
+        "学生|xue2 sheng1"
       ],
-      "spoken": "dui4 , wo3/shi4/lao3 shi1 .",
-      "de": "Genau, ich bin Lehrerin."
+      "spoken": "dui4 , wo3/shi4/xue2 sheng1 .",
+      "de": "Genau, ich bin Studentin."
     },
     {
       "id": "h1-l42-s02",
@@ -8915,43 +8927,44 @@
     },
     {
       "id": "h1-l42-s04",
-      "zh": "他对我很好。",
+      "zh": "哥哥对我很好。",
       "words": [
-        "他|ta1",
+        "哥哥|ge1 ge5",
         "对|dui4",
         "我|wo3",
         "很|hen3",
         "好|hao3"
       ],
-      "spoken": "ta1/dui4/wo2/hen2/hao3 .",
-      "de": "Er ist sehr nett zu mir."
+      "spoken": "ge1 ge5/dui4/wo2/hen2/hao3 .",
+      "de": "Mein großer Bruder ist sehr lieb zu mir."
     },
     {
       "id": "h1-l42-s05",
-      "zh": "老师对我们说汉语。",
+      "zh": "王老师对我们说汉语。",
       "words": [
+        "王|wang2",
         "老师|lao3 shi1",
         "对|dui4",
         "我们|wo3 men5",
         "说|shuo1",
         "汉语|han4 yu3"
       ],
-      "spoken": "lao3 shi1/dui4/wo3 men5/shuo1/han4 yu3 .",
-      "de": "Die Lehrerin spricht Chinesisch mit uns.",
-      "lit": "Die Lehrerin spricht zu uns Chinesisch."
+      "spoken": "wang2/lao3 shi1/dui4/wo3 men5/shuo1/han4 yu3 .",
+      "de": "Herr Wang spricht Chinesisch mit uns.",
+      "lit": "Lehrer Wang spricht zu uns Chinesisch."
     },
     {
       "id": "h1-l42-s06",
-      "zh": "我想和你说话。",
+      "zh": "我想和你玩。",
       "words": [
         "我|wo3",
         "想|xiang3",
         "和|he2",
         "你|ni3",
-        "说话|shuo1 hua4"
+        "玩|wan2"
       ],
-      "spoken": "wo2/xiang3/he2/ni3/shuo1 hua4 .",
-      "de": "Ich möchte mit dir reden."
+      "spoken": "wo2/xiang3/he2/ni3/wan2 .",
+      "de": "Ich möchte mit dir spielen."
     },
     {
       "id": "h1-l42-s07",
@@ -8967,16 +8980,18 @@
     },
     {
       "id": "h1-l42-s08",
-      "zh": "我女朋友是中国人。",
+      "zh": "我哥哥的女朋友是中国人。",
       "words": [
         "我|wo3",
+        "哥哥|ge1 ge5",
+        "的|de5",
         "女朋友|nv3 peng2 you5",
         "是|shi4",
         "中国|zhong1 guo2",
         "人|ren2"
       ],
-      "spoken": "wo2/nv3 peng2 you5/shi4/zhong1 guo2/ren2 .",
-      "de": "Meine Freundin ist Chinesin."
+      "spoken": "wo3/ge1 ge5/de5/nv3 peng2 you5/shi4/zhong1 guo2/ren2 .",
+      "de": "Die Freundin meines älteren Bruders ist Chinesin."
     },
     {
       "id": "h1-l42-s09",
@@ -8991,14 +9006,15 @@
     },
     {
       "id": "h1-l42-s10",
-      "zh": "我爱你。",
+      "zh": "爸爸，我爱你！",
       "words": [
+        "爸爸|ba4 ba5",
         "我|wo3",
         "爱|ai4",
         "你|ni3"
       ],
-      "spoken": "wo3/ai4/ni3 .",
-      "de": "Ich liebe dich."
+      "spoken": "ba4 ba5 , wo3/ai4/ni3 !",
+      "de": "Papa, ich hab dich lieb!"
     },
     {
       "id": "h1-l42-s11",
@@ -9042,30 +9058,32 @@
     },
     {
       "id": "h1-l42-s14",
-      "zh": "我和我妈妈去超市。",
+      "zh": "我和我弟弟去看电影。",
       "words": [
         "我|wo3",
         "和|he2",
         "我|wo3",
-        "妈妈|ma1 ma5",
+        "弟弟|di4 di5",
         "去|qu4",
-        "超市|chao1 shi4"
+        "看|kan4",
+        "电影|dian4 ying3"
       ],
-      "spoken": "wo3/he2/wo3/ma1 ma5/qu4/chao1 shi4 .",
-      "de": "Meine Mutter und ich gehen in den Supermarkt."
+      "spoken": "wo3/he2/wo3/di4 di5/qu4/kan4/dian4 ying3 .",
+      "de": "Ich gehe mit meinem kleinen Bruder ins Kino."
     },
     {
       "id": "h1-l42-s15",
-      "zh": "他是我的男朋友。",
+      "zh": "他不是我的男朋友。",
       "words": [
         "他|ta1",
+        "不|bu4",
         "是|shi4",
         "我|wo3",
         "的|de5",
         "男朋友|nan2 peng2 you5"
       ],
-      "spoken": "ta1/shi4/wo3/de5/nan2 peng2 you5 .",
-      "de": "Er ist mein fester Freund."
+      "spoken": "ta1/bu2/shi4/wo3/de5/nan2 peng2 you5 .",
+      "de": "Er ist nicht mein fester Freund."
     },
     {
       "id": "h1-l42-s16",
@@ -9095,17 +9113,18 @@
     },
     {
       "id": "h1-l42-s18",
-      "zh": "她和男朋友在看电影。",
+      "zh": "我姐姐和男朋友在看电影。",
       "words": [
-        "她|ta1",
+        "我|wo3",
+        "姐姐|jie3 jie5",
         "和|he2",
         "男朋友|nan2 peng2 you5",
         "在|zai4",
         "看|kan4",
         "电影|dian4 ying3"
       ],
-      "spoken": "ta1/he2/nan2 peng2 you5/zai4/kan4/dian4 ying3 .",
-      "de": "Sie sieht gerade mit ihrem Freund einen Film."
+      "spoken": "wo2/jie3 jie5/he2/nan2 peng2 you5/zai4/kan4/dian4 ying3 .",
+      "de": "Meine ältere Schwester sieht gerade mit ihrem Freund einen Film."
     },
     {
       "id": "h1-l42-s19",
@@ -9135,61 +9154,61 @@
     },
     {
       "id": "h1-l42-s21",
-      "zh": "你女朋友对你好吗？",
+      "zh": "浩然，你有女朋友吗？",
       "words": [
+        "浩然|hao4 ran2",
         "你|ni3",
+        "有|you3",
         "女朋友|nv3 peng2 you5",
-        "对|dui4",
-        "你|ni3",
-        "好|hao3",
         "吗|ma5"
       ],
-      "spoken": "ni2/nv3 peng2 you5/dui4/ni2/hao3/ma5 ?",
-      "de": "Ist deine Freundin nett zu dir?"
+      "spoken": "hao4 ran2 , ni2/you2/nv3 peng2 you5/ma5 ?",
+      "de": "Haoran, hast du eine feste Freundin?"
     },
     {
       "id": "h1-l42-s22",
-      "zh": "小朋友，你家在哪儿？",
+      "zh": "小朋友，你几岁了？",
       "words": [
         "小朋友|xiao3 peng2 you3",
         "你|ni3",
-        "家|jia1",
-        "在|zai4",
-        "哪儿|na3 r5"
+        "几|ji3",
+        "岁|sui4",
+        "了|le5"
       ],
-      "spoken": "xiao3 peng2 you5 , ni3/jia1/zai4/na3 r5 ?",
-      "de": "Wo wohnst du denn? (zu einem Kind)"
+      "spoken": "xiao3 peng2 you5 , ni2/ji3/sui4/le5 ?",
+      "de": "Wie alt bist du denn? (zu einem Kind)"
     },
     {
       "id": "h1-l42-s23",
-      "zh": "他的女朋友姓王。",
+      "zh": "我哥哥的女朋友姓王。",
       "words": [
-        "他|ta1",
+        "我|wo3",
+        "哥哥|ge1 ge5",
         "的|de5",
         "女朋友|nv3 peng2 you5",
         "姓|xing4",
         "王|wang2"
       ],
-      "spoken": "ta1/de5/nv3 peng2 you5/xing4/wang2 .",
-      "de": "Der Familienname seiner Freundin ist Wang."
+      "spoken": "wo3/ge1 ge5/de5/nv3 peng2 you5/xing4/wang2 .",
+      "de": "Die Freundin meines älteren Bruders heißt mit Familiennamen Wang."
     },
     {
       "id": "h1-l42-s24",
-      "zh": "我们学校男学生很少。",
+      "zh": "我们学校男老师很少。",
       "words": [
         "我们|wo3 men5",
         "学校|xue2 xiao4",
         "男|nan2",
-        "学生|xue2 sheng1",
+        "老师|lao3 shi1",
         "很|hen3",
         "少|shao3"
       ],
-      "spoken": "wo3 men5/xue2 xiao4/nan2/xue2 sheng1/hen2/shao3 .",
-      "de": "An unserer Schule gibt es wenige männliche Studenten."
+      "spoken": "wo3 men5/xue2 xiao4/nan2/lao3 shi1/hen2/shao3 .",
+      "de": "An unserer Schule gibt es nur wenige männliche Lehrer."
     },
     {
       "id": "h1-l42-s25",
-      "zh": "女的是我姐姐，男的是我哥哥。",
+      "zh": "女的是我姐姐，男的是她男朋友。",
       "words": [
         "女|nv3",
         "的|de5",
@@ -9199,11 +9218,11 @@
         "男|nan2",
         "的|de5",
         "是|shi4",
-        "我|wo3",
-        "哥哥|ge1 ge5"
+        "她|ta1",
+        "男朋友|nan2 peng2 you5"
       ],
-      "spoken": "nv3/de5/shi4/wo2/jie3 jie5 , nan2/de5/shi4/wo3/ge1 ge5 .",
-      "de": "Die Frau ist meine ältere Schwester, der Mann mein älterer Bruder."
+      "spoken": "nv3/de5/shi4/wo2/jie3 jie5 , nan2/de5/shi4/ta1/nan2 peng2 you5 .",
+      "de": "Die Frau ist meine ältere Schwester, der Mann ihr Freund."
     },
     {
       "id": "h1-l42-s26",
