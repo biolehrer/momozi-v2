@@ -20,10 +20,10 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 | Chinesisch | 舒丽娜 Shū Lìnà | 陈欣怡 Chén Xīnyí | 刘浩然 Liú Hàorán | 韦保罗 Wéi Bǎoluó |
 | Herkunft | Deutsche | aus Peking | Chinese | Deutscher |
 | Alter | 22 | 20 | 25 | 35 |
-| Tätigkeit | lernt an einer Universität in Peking Chinesisch | studiert an derselben Universität | arbeitet in einer Firma | Arzt in einem Krankenhaus in Peking, spricht gut Chinesisch |
+| Tätigkeit | lernt an einer Universität in Peking Chinesisch | studiert an derselben Universität | arbeitet in einer Firma | Arzt in einem Krankenhaus in Peking, spricht gut Chinesisch und kann Zeichen schreiben |
 | Wohnen | im Wohnheim auf dem Campus | bei ihren Eltern, gleich hinter der Uni | in einer Wohnung hinter der Firma | in Peking |
-| Familie | in Deutschland: Vater und Mutter (beide Lehrer), älterer Bruder (25, studiert), jüngere Schwester (16, Schülerin, mag Katzen); fünf Personen; dazu ein kleiner Hund | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater, Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
-| Sonst | bleibt auch nächstes Jahr in Peking; Eltern und Bruder wollen sie dann besuchen | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze (drei Jahre alt) | hat einen großen Hund, fährt Auto; arbeitet tagsüber, lernt abends weiter Chinesisch; der Sohn ist dieses Jahr in die Mittelschule gekommen |
+| Familie | in Deutschland: Vater und Mutter (beide Lehrer, sprechen kein Chinesisch), älterer Bruder (25, studiert, spricht ein bisschen Chinesisch, schreibt keine Zeichen), jüngere Schwester (16, Schülerin, mag Katzen); fünf Personen; dazu ein kleiner Hund | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater (Taxifahrer), Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
+| Sonst | bleibt auch nächstes Jahr in Peking; Eltern und Bruder wollen sie dann besuchen; fährt nicht Auto | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze (drei Jahre alt) | hat einen großen Hund, fährt Auto (ins Krankenhaus etwa zwanzig Minuten, die Kinder bringt er mit dem Auto zur Schule); arbeitet tagsüber, lernt abends weiter Chinesisch; der Sohn ist dieses Jahr in die Mittelschule gekommen |
 
 Weitere Personen:
 
@@ -40,7 +40,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Einheiten 1 bis 6 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
+Stand: Einheiten 1 bis 7 sind umgesetzt, Einheit 8 ist geplant. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -99,14 +99,14 @@ Stand: Einheiten 1 bis 6 sind umgesetzt, die übrigen Einheiten sind geplant und
 | 31 Kleidung | Lena und Xinyi suchen in einem kleinen Bekleidungsgeschäft neue Sachen aus und probieren an. |
 | 32 Dinge und Tiere | Lena besucht Haoran zu Hause. Unter dem Tisch liegt seine Katze, und Haoran zeigt ihr sein neues Handy und Fotos von Tieren. |
 
-### Einheit 7: Freizeit (geplant: Wochenende)
+### Einheit 7: Freizeit
 
 | Lektion | Szene |
 | --- | --- |
-| 34 Was machst du gern? | Lena und Xinyi erzählen sich, was sie in ihrer freien Zeit gern machen. |
-| 35 Was kannst du? | Tandem: Lena und Xinyi sprechen darüber, was sie schon können und wie sie lernen. |
-| 36 Unterwegs | Paul nimmt Lena im Auto mit; sie reden darüber, wie man in Peking und nach Deutschland reist. |
-| 37 Das Wetter | Vor einem Ausflug schauen Lena und Xinyi nach dem Wetter. |
+| 34 Was machst du gern? | Freitagabend im Wohnheim: Lena und Xinyi erzählen sich, was sie gern machen. Sie hören chinesische Lieder, und Xinyi schreibt Lena ein paar Zeichen auf. |
+| 35 Was kannst du? | Tandem in der Unibibliothek: Lena und Xinyi erzählen, was sie, ihre Familien und Freunde können. Lena hat ein paar Fragen zu Zeichen. |
+| 36 Unterwegs | Paul holt Lena an der Uni ab, und sie fahren mit seinem Auto zu Haoran. Unterwegs reden sie darüber, wie man in Peking unterwegs ist und wie Lenas Eltern herkommen. |
+| 37 Das Wetter | Samstagmorgen: Lena und Xinyi wollen in den Park. In Lenas Zimmer schauen sie nach dem Wetter, doch draußen ist es kalt, und es fängt an zu regnen. |
 
 ### Einheit 8: Erlebnisse und Menschen (geplant)
 
