@@ -92,6 +92,8 @@ for (const f of files.filter((f) => /^public\/data\/words\/hsk\d+\.json$/.test(f
   for (const word of list.words ?? []) hsk.set(wordKey(word), { word, level: list.level })
 }
 const EXTRA = 'content/extra-words.json'
+/** Ausnahmen von der Grenze für Zusatzwörter je Lektion (nur mit Freigabe des Nutzers) */
+const EXTRA_EXCEPTIONS = 'scripts/content/extra-exceptions.json'
 
 // Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts)
 section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
@@ -105,8 +107,11 @@ section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
     levels.set(level, entry)
   }
   const extra = files.includes(EXTRA) ? { file: EXTRA, data: readJson(EXTRA) } : undefined
+  const extraExceptions = fs.existsSync(path.join(ROOT, EXTRA_EXCEPTIONS))
+    ? { file: EXTRA_EXCEPTIONS, data: readJson(EXTRA_EXCEPTIONS) }
+    : undefined
   if (!levels.size && !extra) return { summary: 'noch keine Lerninhalte', problems: [] }
-  return checkCourse({ levels: [...levels.values()], extra, hsk, readings, exceptions, today })
+  return checkCourse({ levels: [...levels.values()], extra, extraExceptions, hsk, readings, exceptions, today })
 })
 
 // Bereich „Töne“ (Typen: src/lib/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
