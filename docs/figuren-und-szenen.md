@@ -22,8 +22,8 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 | Alter | 22 | 20 | 25 | 35 |
 | Tätigkeit | lernt an einer Universität in Peking Chinesisch | studiert an derselben Universität | arbeitet in einer Firma | Arzt in einem Krankenhaus in Peking, spricht gut Chinesisch |
 | Wohnen | im Wohnheim auf dem Campus | bei ihren Eltern, gleich hinter der Uni | in einer Wohnung hinter der Firma | in Peking |
-| Familie | in Deutschland: Vater und Mutter (beide Lehrer), älterer Bruder (25, studiert), jüngere Schwester (16, Schülerin); fünf Personen | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater, Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
-| Sonst | bleibt auch nächstes Jahr in Peking; Eltern und Bruder wollen sie dann besuchen | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze | hat einen Hund, fährt Auto; arbeitet tagsüber, lernt abends weiter Chinesisch; der Sohn ist dieses Jahr in die Mittelschule gekommen |
+| Familie | in Deutschland: Vater und Mutter (beide Lehrer), älterer Bruder (25, studiert), jüngere Schwester (16, Schülerin, mag Katzen); fünf Personen; dazu ein kleiner Hund | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater, Mutter, ältere Schwester (30) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
+| Sonst | bleibt auch nächstes Jahr in Peking; Eltern und Bruder wollen sie dann besuchen | Lenas Tandempartnerin, bald eine gute Freundin; singt gern | ein Freund von Xinyi und von Paul; hat eine Katze (drei Jahre alt) | hat einen großen Hund, fährt Auto; arbeitet tagsüber, lernt abends weiter Chinesisch; der Sohn ist dieses Jahr in die Mittelschule gekommen |
 
 Weitere Personen:
 
@@ -40,7 +40,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Einheiten 1 bis 5 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
+Stand: Einheiten 1 bis 6 sind umgesetzt, die übrigen Einheiten sind geplant und werden Einheit für Einheit umgesetzt. Dabei kann sich eine geplante Szene noch ändern, wenn die Sätze der Lektion besser in eine andere passen.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -91,13 +91,13 @@ Stand: Einheiten 1 bis 5 sind umgesetzt, die übrigen Einheiten sind geplant und
 | 27 Wann? | Lena und Paul treffen sich früh am Morgen im Café. Paul erzählt von seiner Arbeit im Krankenhaus, Lena von ihren Plänen. |
 | 28 Mein Alltag | Nach dem Unterricht treffen Lena und Xinyi Haoran. Sie vergleichen ihren Alltag zwischen Arbeit, Uni und Feierabend. |
 
-### Einheit 6: Einkaufen (geplant)
+### Einheit 6: Einkaufen
 
 | Lektion | Szene |
 | --- | --- |
-| 30 Was kostet das? | Lena kauft mit Xinyi auf dem Markt ein. |
-| 31 Kleidung | Lena und Xinyi kaufen Kleidung. |
-| 32 Dinge und Tiere | Haoran zeigt Lena auf dem Handy Fotos von seiner Katze und von Pauls Hund. |
+| 30 Was kostet das? | Samstagvormittag: Lena und Xinyi kaufen im Supermarkt ein und schauen danach in die Buchhandlung nebenan. |
+| 31 Kleidung | Lena und Xinyi suchen in einem kleinen Bekleidungsgeschäft neue Sachen aus und probieren an. |
+| 32 Dinge und Tiere | Lena besucht Haoran zu Hause. Unter dem Tisch liegt seine Katze, und Haoran zeigt ihr sein neues Handy und Fotos von Tieren. |
 
 ### Einheit 7: Freizeit (geplant: Wochenende)
 

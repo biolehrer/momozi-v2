@@ -2267,6 +2267,7 @@
           "id": "h1-l30",
           "title": "Was kostet das?",
           "goal": "Du kannst nach Preisen fragen, Preise nennen und sagen, was du kaufen möchtest.",
+          "scene": "Samstagvormittag: Lena und Xinyi kaufen im Supermarkt ein und schauen danach in die Buchhandlung nebenan.",
           "kind": "neu",
           "words": [
             "买|mai3",
@@ -2336,8 +2337,8 @@
               ]
             },
             {
-              "s": "h1-l30-s20",
-              "gap": 3,
+              "s": "h1-l30-s10",
+              "gap": 1,
               "wrong": [
                 "第|di4",
                 "岁|sui4"
@@ -2353,6 +2354,7 @@
           "id": "h1-l31",
           "title": "Kleidung",
           "goal": "Du kannst über Kleidung sprechen, Dinge beschreiben und auf mehrere Dinge zeigen.",
+          "scene": "Lena und Xinyi suchen in einem kleinen Bekleidungsgeschäft neue Sachen aus und probieren an.",
           "kind": "neu",
           "words": [
             "衣服|yi1 fu5",
@@ -2441,6 +2443,7 @@
           "id": "h1-l32",
           "title": "Dinge und Tiere",
           "goal": "Du kannst über Haustiere und Geräte sprechen und sagen, was manche mögen.",
+          "scene": "Lena besucht Haoran zu Hause. Unter dem Tisch liegt seine Katze, und Haoran zeigt ihr sein neues Handy und Fotos von Tieren.",
           "kind": "neu",
           "words": [
             "手机|shou3 ji1",
@@ -2512,7 +2515,7 @@
             },
             {
               "s": "h1-l32-s08",
-              "gap": 5,
+              "gap": 4,
               "wrong": [
                 "吗|ma5",
                 "的|de5"
