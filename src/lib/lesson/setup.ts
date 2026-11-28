@@ -71,9 +71,16 @@ export function planForLesson(c: CourseIndex, index: number, items: readonly Mem
   const ctx = context(c, known, fresh, [...new Set(sentencePool)], lesson.level, audio, rng)
 
   if (lesson.kind !== 'neu') {
-    // Wiederholung und Test: Wörter aus den bisherigen Lektionen der Einheit, Sätze aus `review`
-    const unitWords = c.path.slice(0, index + 1).filter((l) => l.unitId === lesson.unitId).flatMap(newWordsOf)
-    return planPractice({ words: [], sentences: lesson.review }, ctx, { words: shuffle(unitWords, rng), sentences: [] }, PRACTICE_LESSON_SIZE)
+    // Wiederholung: Wörter aus den bisherigen Lektionen der Einheit, Test: aus der ganzen Stufe. Sätze aus `review`,
+    // gemischt: Gibt es mehr, als in eine Runde passen, bringt jeder Durchgang eine andere Auswahl.
+    const inScope = (l: PathLesson) => (lesson.kind === 'test' ? l.level === lesson.level : l.unitId === lesson.unitId)
+    const scopeWords = c.path.slice(0, index + 1).filter(inScope).flatMap(newWordsOf)
+    return planPractice(
+      { words: [], sentences: shuffle(lesson.review, rng) },
+      ctx,
+      { words: shuffle(scopeWords, rng), sentences: [] },
+      PRACTICE_LESSON_SIZE,
+    )
   }
 
   const earlierSet = new Set(earlier)

@@ -19,6 +19,7 @@
   import WordIntro from '../components/lesson/WordIntro.svelte'
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
   import { course } from '../lib/course.svelte'
+  import type { LessonKind } from '../lib/content'
   import type { Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { planForLesson, planForReview } from '../lib/lesson/setup'
@@ -133,6 +134,8 @@
     } else if (ex.kind === 'word-choice' && ex.mode === 'de-zh') playKey(ex.key)
   }
 
+  const DONE_TITLE: Record<LessonKind, string> = { neu: 'Lektion geschafft!', wiederholung: 'Wiederholung geschafft!', test: 'Test geschafft!' }
+
   async function finish() {
     if (!session || saving) return
     saving = true
@@ -143,7 +146,7 @@
         const res = await finishLesson(lesson, r)
         const nextLesson = data.path[index + 1]
         finished = {
-          title: res.firstTime ? 'Lektion geschafft!' : 'Noch einmal geübt!',
+          title: res.firstTime ? DONE_TITLE[lesson.kind] : 'Noch einmal geübt!',
           xp: res.xp,
           correct: r.correct,
           answered: r.answered,

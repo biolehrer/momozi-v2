@@ -173,8 +173,10 @@
     <p class="muted small">
       {#if l.kind === 'neu'}
         {l.sentences.length} neue Sätze · {l.practice.length} Übungssätze{#if l.review.length}&nbsp;· {l.review.length} zum Wiederholen{/if}
+      {:else if l.kind === 'test'}
+        Test mit Sätzen und Wörtern aus ganz HSK {l.level} ({l.review.length} Sätze zur Auswahl)
       {:else}
-        Wiederholung von {l.review.length} Sätzen und den Wörtern der Einheit
+        Wiederholung mit Sätzen und Wörtern aus Einheit {l.unitNumber} ({l.review.length} Sätze zur Auswahl)
       {/if}
     </p>
     {#if openState === 'locked'}
