@@ -244,8 +244,10 @@ export function isPermutationOf(plain: string, pieces: readonly string[]): boole
 
 const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'alt']
 const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'patterns', 'examples', 'pitfalls', 'reviewed']
-/** Höchstlänge der Szene einer Lektion: ein kurzer Satz, damit die Anzeige dezent bleibt */
-/** Die App zeigt die Szene dezent; ausführliche Beschreibungen stehen in docs/figuren-und-szenen.md */
+/**
+ * Höchstlänge der Szene einer Lektion: ein kurzer Satz, damit die Anzeige dezent bleibt. Ausführliche Beschreibungen
+ * stehen in docs/figuren-und-szenen.md
+ */
 const SCENE_MAX = 100
 const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
