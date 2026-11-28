@@ -23,6 +23,14 @@ export function meaningTerms(m: string): Set<string> {
   )
 }
 
+/**
+ * Erste Bedeutung für knappe Anzeigen (Paare finden): "gut; schön; in Ordnung" → "gut". Eindeutig bleibt sie, weil
+ * Paare nur aus Wörtern ohne gemeinsame Bedeutung entstehen (sameMeaning).
+ */
+export function shortMeaning(m: string): string {
+  return m.split(';')[0].trim() || m.trim()
+}
+
 /** Teilen zwei Wörter eine Bedeutung? Dann taugt keines als Ablenker für das andere. */
 export function sameMeaning(a: Word, b: Word): boolean {
   const ta = meaningTerms(a.m)
