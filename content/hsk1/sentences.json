@@ -76,6 +76,28 @@
       "de": "Auf Wiedersehen! (zur Lehrkraft)"
     },
     {
+      "id": "h1-l01-s11",
+      "zh": "欣怡，你好！",
+      "words": [
+        "欣怡|xin1 yi2",
+        "你好|ni3 hao3"
+      ],
+      "spoken": "xin1 yi2 , ni2 hao3 !",
+      "de": "Hallo, Xinyi!",
+      "note": "欣怡 (Xīnyí) ist ein chinesischer Vorname. Unter Freunden ruft man sich beim Vornamen."
+    },
+    {
+      "id": "h1-l01-s12",
+      "zh": "丽娜，再见！",
+      "words": [
+        "丽娜|li4 na4",
+        "再见|zai4 jian4"
+      ],
+      "spoken": "li4 na4 , zai4 jian4 !",
+      "de": "Tschüss, Lena!",
+      "note": "丽娜 (Lìnà) ist der chinesische Vorname von Lena, einer Deutschen."
+    },
+    {
       "id": "h1-l01-s08",
       "zh": "老师，您好！",
       "words": [
@@ -104,6 +126,16 @@
       ],
       "spoken": "hao3 !",
       "de": "Gut! / Okay!"
+    },
+    {
+      "id": "h1-l01-s13",
+      "zh": "你好，丽娜！",
+      "words": [
+        "你好|ni3 hao3",
+        "丽娜|li4 na4"
+      ],
+      "spoken": "ni2 hao3 , li4 na4 !",
+      "de": "Hallo, Lena!"
     },
     {
       "id": "h1-l02-s01",
@@ -175,6 +207,29 @@
       "de": "Danke! (zur Lehrkraft)"
     },
     {
+      "id": "h1-l02-s13",
+      "zh": "谢谢你，浩然！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "你|ni3",
+        "浩然|hao4 ran2"
+      ],
+      "spoken": "xie4 xie5/ni3 , hao4 ran2 !",
+      "de": "Danke dir, Haoran!",
+      "note": "浩然 (Hàorán) ist ein chinesischer Vorname."
+    },
+    {
+      "id": "h1-l02-s14",
+      "zh": "保罗，对不起！",
+      "words": [
+        "保罗|bao3 luo2",
+        "对不起|dui4 bu5 qi3"
+      ],
+      "spoken": "bao3 luo2 , dui4 bu5 qi3 !",
+      "de": "Entschuldigung, Paul!",
+      "note": "保罗 (Bǎoluó) ist die chinesische Form von Paul."
+    },
+    {
       "id": "h1-l02-s08",
       "zh": "谢谢您！",
       "words": [
@@ -223,6 +278,16 @@
       ],
       "spoken": "bu2 ke4 qi5 , zai4 jian4 !",
       "de": "Gern geschehen, auf Wiedersehen!"
+    },
+    {
+      "id": "h1-l02-s15",
+      "zh": "不客气，保罗！",
+      "words": [
+        "不客气|bu2 ke4 qi5",
+        "保罗|bao3 luo2"
+      ],
+      "spoken": "bu2 ke4 qi5 , bao3 luo2 !",
+      "de": "Gern geschehen, Paul!"
     },
     {
       "id": "h1-l03-s01",
@@ -299,15 +364,15 @@
     },
     {
       "id": "h1-l03-s07",
-      "zh": "她是中国人。",
+      "zh": "欣怡是中国人。",
       "words": [
-        "她|ta1",
+        "欣怡|xin1 yi2",
         "是|shi4",
         "中国|zhong1 guo2",
         "人|ren2"
       ],
-      "spoken": "ta1/shi4/zhong1 guo2/ren2 .",
-      "de": "Sie ist Chinesin."
+      "spoken": "xin1 yi2/shi4/zhong1 guo2/ren2 .",
+      "de": "Xinyi ist Chinesin."
     },
     {
       "id": "h1-l03-s08",
@@ -360,16 +425,16 @@
     },
     {
       "id": "h1-l03-s12",
-      "zh": "他是德国人吗？",
+      "zh": "保罗是德国人吗？",
       "words": [
-        "他|ta1",
+        "保罗|bao3 luo2",
         "是|shi4",
         "德国|de2 guo2",
         "人|ren2",
         "吗|ma5"
       ],
-      "spoken": "ta1/shi4/de2 guo2/ren2/ma5 ?",
-      "de": "Ist er Deutscher?"
+      "spoken": "bao3 luo2/shi4/de2 guo2/ren2/ma5 ?",
+      "de": "Ist Paul Deutscher?"
     },
     {
       "id": "h1-l03-s13",
@@ -572,6 +637,36 @@
       "de": "Sind sie chinesische Studenten?"
     },
     {
+      "id": "h1-l04-s15",
+      "zh": "丽娜是德国人，保罗也是德国人。",
+      "words": [
+        "丽娜|li4 na4",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2",
+        "保罗|bao3 luo2",
+        "也|ye3",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2"
+      ],
+      "spoken": "li4 na4/shi4/de2 guo2/ren2 , bao3 luo2/ye3/shi4/de2 guo2/ren2 .",
+      "de": "Lena ist Deutsche, Paul ist auch Deutscher."
+    },
+    {
+      "id": "h1-l04-s16",
+      "zh": "浩然不是德国人。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "是|shi4",
+        "德国|de2 guo2",
+        "人|ren2"
+      ],
+      "spoken": "hao4 ran2/bu2/shi4/de2 guo2/ren2 .",
+      "de": "Haoran ist kein Deutscher."
+    },
+    {
       "id": "h1-l05-s01",
       "zh": "你叫什么名字？",
       "words": [
@@ -586,14 +681,15 @@
     },
     {
       "id": "h1-l05-s02",
-      "zh": "我叫安娜。",
+      "zh": "我叫陈欣怡。",
       "words": [
         "我|wo3",
         "叫|jiao4",
-        "安娜|an1 na4"
+        "陈|chen2",
+        "欣怡|xin1 yi2"
       ],
-      "spoken": "wo3/jiao4/an1 na4 .",
-      "de": "Ich heiße Anna."
+      "spoken": "wo3/jiao4/chen2/xin1 yi2 .",
+      "de": "Ich heiße Chen Xinyi."
     },
     {
       "id": "h1-l05-s03",
@@ -619,15 +715,15 @@
     },
     {
       "id": "h1-l05-s05",
-      "zh": "我姓王。",
+      "zh": "我姓陈。",
       "words": [
         "我|wo3",
         "姓|xing4",
-        "王|wang2"
+        "陈|chen2"
       ],
-      "spoken": "wo3/xing4/wang2 .",
-      "de": "Mein Familienname ist Wang.",
-      "lit": "Ich heiße-mit-Familiennamen Wang."
+      "spoken": "wo3/xing4/chen2 .",
+      "de": "Mein Familienname ist Chen.",
+      "lit": "Ich heiße-mit-Familiennamen Chen."
     },
     {
       "id": "h1-l05-s06",
@@ -656,29 +752,44 @@
     },
     {
       "id": "h1-l05-s08",
-      "zh": "我的名字叫马克。",
+      "zh": "我的名字叫刘浩然。",
       "words": [
         "我|wo3",
         "的|de5",
         "名字|ming2 zi5",
         "叫|jiao4",
-        "马克|ma3 ke4"
+        "刘|liu2",
+        "浩然|hao4 ran2"
       ],
-      "spoken": "wo3/de5/ming2 zi5/jiao4/ma3 ke4 .",
-      "de": "Mein Name ist Mark."
+      "spoken": "wo3/de5/ming2 zi5/jiao4/liu2/hao4 ran2 .",
+      "de": "Mein Name ist Liu Haoran."
+    },
+    {
+      "id": "h1-l05-s16",
+      "zh": "他姓刘，叫刘浩然。",
+      "words": [
+        "他|ta1",
+        "姓|xing4",
+        "刘|liu2",
+        "叫|jiao4",
+        "刘|liu2",
+        "浩然|hao4 ran2"
+      ],
+      "spoken": "ta1/xing4/liu2 , jiao4/liu2/hao4 ran2 .",
+      "de": "Sein Familienname ist Liu, er heißt Liu Haoran."
     },
     {
       "id": "h1-l05-s09",
-      "zh": "我叫马克，你呢？",
+      "zh": "我叫丽娜，你呢？",
       "words": [
         "我|wo3",
         "叫|jiao4",
-        "马克|ma3 ke4",
+        "丽娜|li4 na4",
         "你|ni3",
         "呢|ne5"
       ],
-      "spoken": "wo3/jiao4/ma3 ke4 , ni3/ne5 ?",
-      "de": "Ich heiße Mark, und du?"
+      "spoken": "wo3/jiao4/li4 na4 , ni3/ne5 ?",
+      "de": "Ich heiße Lena, und du?"
     },
     {
       "id": "h1-l05-s10",
@@ -722,15 +833,15 @@
     },
     {
       "id": "h1-l05-s13",
-      "zh": "安娜是德国人。",
+      "zh": "丽娜是德国人。",
       "words": [
-        "安娜|an1 na4",
+        "丽娜|li4 na4",
         "是|shi4",
         "德国|de2 guo2",
         "人|ren2"
       ],
-      "spoken": "an1 na4/shi4/de2 guo2/ren2 .",
-      "de": "Anna ist Deutsche."
+      "spoken": "li4 na4/shi4/de2 guo2/ren2 .",
+      "de": "Lena ist Deutsche."
     },
     {
       "id": "h1-l05-s14",
@@ -759,6 +870,21 @@
       ],
       "spoken": "wo3/shi4/de2 guo2/ren2 , ni3/ne5 ?",
       "de": "Ich bin Deutsche, und du?"
+    },
+    {
+      "id": "h1-l05-s17",
+      "zh": "她叫陈欣怡，是中国人。",
+      "words": [
+        "她|ta1",
+        "叫|jiao4",
+        "陈|chen2",
+        "欣怡|xin1 yi2",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "人|ren2"
+      ],
+      "spoken": "ta1/jiao4/chen2/xin1 yi2 , shi4/zhong1 guo2/ren2 .",
+      "de": "Sie heißt Chen Xinyi und ist Chinesin."
     },
     {
       "id": "h1-l06-s01",
@@ -860,6 +986,36 @@
       "note": "Lehrbuchklassiker; im Alltag fragt man so eher Bekannte, die man länger nicht gesehen hat."
     },
     {
+      "id": "h1-l06-s17",
+      "zh": "我叫舒丽娜，认识你很高兴！",
+      "words": [
+        "我|wo3",
+        "叫|jiao4",
+        "舒|shu1",
+        "丽娜|li4 na4",
+        "认识|ren4 shi5",
+        "你|ni3",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "wo3/jiao4/shu1/li4 na4 , ren4 shi5/ni2/hen3/gao1 xing4 !",
+      "de": "Ich heiße Lena Schulz. Freut mich, dich kennenzulernen!",
+      "note": "舒丽娜 (Shū Lìnà) ist Lenas chinesischer Name. 舒 klingt wie der Anfang von Schulz und steht als Familienname vorn."
+    },
+    {
+      "id": "h1-l06-s18",
+      "zh": "韦先生，您好！",
+      "words": [
+        "韦|wei2",
+        "先生|xian1 sheng5",
+        "您|nin2",
+        "好|hao3"
+      ],
+      "spoken": "wei2/xian1 sheng5 , nin2/hao3 !",
+      "de": "Guten Tag, Herr Weber!",
+      "note": "韦 (Wéi) ist der chinesische Familienname von Paul Weber, sein ganzer chinesischer Name ist 韦保罗."
+    },
+    {
       "id": "h1-l06-s09",
       "zh": "李女士，您好！",
       "words": [
@@ -956,6 +1112,20 @@
       ],
       "spoken": "wo2/hen2/hao3 , ni3/ne5 ?",
       "de": "Mir geht es gut, und dir?"
+    },
+    {
+      "id": "h1-l06-s19",
+      "zh": "欣怡是我的好朋友。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "好|hao3",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "xin1 yi2/shi4/wo3/de5/hao3/peng2 you5 .",
+      "de": "Xinyi ist eine gute Freundin von mir."
     },
     {
       "id": "h1-l08-s01",
@@ -1744,9 +1914,9 @@
     },
     {
       "id": "h1-l12-s05",
-      "zh": "他是我的第一个中国朋友。",
+      "zh": "浩然是我的第一个中国朋友。",
       "words": [
-        "他|ta1",
+        "浩然|hao4 ran2",
         "是|shi4",
         "我|wo3",
         "的|de5",
@@ -1756,8 +1926,8 @@
         "中国|zhong1 guo2",
         "朋友|peng2 you5"
       ],
-      "spoken": "ta1/shi4/wo3/de5/di4/yi1/ge5/zhong1 guo2/peng2 you5 .",
-      "de": "Er ist mein erster chinesischer Freund."
+      "spoken": "hao4 ran2/shi4/wo3/de5/di4/yi1/ge5/zhong1 guo2/peng2 you5 .",
+      "de": "Haoran ist mein erster chinesischer Freund."
     },
     {
       "id": "h1-l12-s06",
@@ -1972,13 +2142,13 @@
     },
     {
       "id": "h1-l14-s08",
-      "zh": "安娜呢？",
+      "zh": "丽娜呢？",
       "words": [
-        "安娜|an1 na4",
+        "丽娜|li4 na4",
         "呢|ne5"
       ],
-      "spoken": "an1 na4/ne5 ?",
-      "de": "Wo ist Anna?"
+      "spoken": "li4 na4/ne5 ?",
+      "de": "Wo ist Lena?"
     },
     {
       "id": "h1-l14-s09",
@@ -2121,15 +2291,15 @@
     },
     {
       "id": "h1-l15-s05",
-      "zh": "他在公司工作。",
+      "zh": "浩然在公司工作。",
       "words": [
-        "他|ta1",
+        "浩然|hao4 ran2",
         "在|zai4",
         "公司|gong1 si1",
         "工作|gong1 zuo4"
       ],
-      "spoken": "ta1/zai4/gong1 si1/gong1 zuo4 .",
-      "de": "Er arbeitet in einer Firma."
+      "spoken": "hao4 ran2/zai4/gong1 si1/gong1 zuo4 .",
+      "de": "Haoran arbeitet in einer Firma."
     },
     {
       "id": "h1-l15-s06",
@@ -2273,6 +2443,33 @@
       ],
       "spoken": "ta1 men5/dou1/zai4/bei3 jing1/gong1 zuo4 .",
       "de": "Sie arbeiten alle in Peking."
+    },
+    {
+      "id": "h1-l15-s17",
+      "zh": "保罗是医生，在医院工作。",
+      "words": [
+        "保罗|bao3 luo2",
+        "是|shi4",
+        "医生|yi1 sheng1",
+        "在|zai4",
+        "医院|yi1 yuan4",
+        "工作|gong1 zuo4"
+      ],
+      "spoken": "bao3 luo2/shi4/yi1 sheng1 , zai4/yi1 yuan4/gong1 zuo4 .",
+      "de": "Paul ist Arzt und arbeitet im Krankenhaus."
+    },
+    {
+      "id": "h1-l15-s18",
+      "zh": "丽娜在北京学汉语。",
+      "words": [
+        "丽娜|li4 na4",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "学|xue2",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "li4 na4/zai4/bei3 jing1/xue2/han4 yu3 .",
+      "de": "Lena lernt in Peking Chinesisch."
     },
     {
       "id": "h1-l16-s01",
@@ -3055,16 +3252,16 @@
     },
     {
       "id": "h1-l20-s14",
-      "zh": "她喜欢喝茶吗？",
+      "zh": "丽娜喜欢喝茶吗？",
       "words": [
-        "她|ta1",
+        "丽娜|li4 na4",
         "喜欢|xi3 huan5",
         "喝|he1",
         "茶|cha2",
         "吗|ma5"
       ],
-      "spoken": "ta1/xi3 huan5/he1/cha2/ma5 ?",
-      "de": "Trinkt sie gern Tee?"
+      "spoken": "li4 na4/xi3 huan5/he1/cha2/ma5 ?",
+      "de": "Trinkt Lena gern Tee?"
     },
     {
       "id": "h1-l20-s15",
@@ -4294,6 +4491,18 @@
       "de": "Meine jüngere Schwester ist Grundschülerin, sie geht um acht schlafen."
     },
     {
+      "id": "h1-l25-s23",
+      "zh": "浩然七点起床。",
+      "words": [
+        "浩然|hao4 ran2",
+        "七|qi1",
+        "点|dian3",
+        "起床|qi3 chuang2"
+      ],
+      "spoken": "hao4 ran2/qi1/dian2/qi3 chuang2 .",
+      "de": "Haoran steht um sieben auf."
+    },
+    {
       "id": "h1-l26-s01",
       "zh": "今天星期几？",
       "words": [
@@ -5188,17 +5397,17 @@
     },
     {
       "id": "h1-l28-s26",
-      "zh": "他是大学生，今天没有课。",
+      "zh": "欣怡是大学生，今天没有课。",
       "words": [
-        "他|ta1",
+        "欣怡|xin1 yi2",
         "是|shi4",
         "大学生|da4 xue2 sheng1",
         "今天|jin1 tian1",
         "没有|mei2 you3",
         "课|ke4"
       ],
-      "spoken": "ta1/shi4/da4 xue2 sheng1 , jin1 tian1/mei2 you3/ke4 .",
-      "de": "Er ist Student und hat heute keine Vorlesungen."
+      "spoken": "xin1 yi2/shi4/da4 xue2 sheng1 , jin1 tian1/mei2 you3/ke4 .",
+      "de": "Xinyi ist Studentin und hat heute keine Vorlesungen."
     },
     {
       "id": "h1-l28-s27",
@@ -5913,6 +6122,20 @@
       "de": "Welches ist deins?"
     },
     {
+      "id": "h1-l31-s26",
+      "zh": "丽娜的新衣服很漂亮。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "新|xin1",
+        "衣服|yi1 fu5",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "li4 na4/de5/xin1/yi1 fu5/hen3/piao4 liang5 .",
+      "de": "Lenas neue Kleidung ist sehr schön."
+    },
+    {
       "id": "h1-l32-s01",
       "zh": "你家有狗吗？",
       "words": [
@@ -6351,16 +6574,16 @@
     },
     {
       "id": "h1-l34-s08",
-      "zh": "她很喜欢唱歌。",
+      "zh": "欣怡很喜欢唱歌。",
       "words": [
-        "她|ta1",
+        "欣怡|xin1 yi2",
         "很|hen3",
         "喜欢|xi3 huan5",
         "唱|chang4",
         "歌|ge1"
       ],
-      "spoken": "ta1/hen2/xi3 huan5/chang4/ge1 .",
-      "de": "Sie singt sehr gern."
+      "spoken": "xin1 yi2/hen2/xi3 huan5/chang4/ge1 .",
+      "de": "Xinyi singt sehr gern."
     },
     {
       "id": "h1-l34-s09",
@@ -7185,6 +7408,18 @@
       "de": "Mein Auto steht dort drüben."
     },
     {
+      "id": "h1-l36-s25",
+      "zh": "保罗开车去医院。",
+      "words": [
+        "保罗|bao3 luo2",
+        "开车|kai1 che1",
+        "去|qu4",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "bao3 luo2/kai1 che1/qu4/yi1 yuan4 .",
+      "de": "Paul fährt mit dem Auto ins Krankenhaus."
+    },
+    {
       "id": "h1-l37-s01",
       "zh": "今天天气怎么样？",
       "words": [
@@ -7909,14 +8144,14 @@
     },
     {
       "id": "h1-l40-s03",
-      "zh": "他正在打电话。",
+      "zh": "浩然正在打电话。",
       "words": [
-        "他|ta1",
+        "浩然|hao4 ran2",
         "正在|zheng4 zai4",
         "打电话|da3 dian4 hua4"
       ],
-      "spoken": "ta1/zheng4 zai4/da3 dian4 hua4 .",
-      "de": "Er telefoniert gerade."
+      "spoken": "hao4 ran2/zheng4 zai4/da3 dian4 hua4 .",
+      "de": "Haoran telefoniert gerade."
     },
     {
       "id": "h1-l40-s04",
@@ -8865,19 +9100,16 @@
     },
     {
       "id": "h1-l42-s23",
-      "zh": "她是我的女朋友，她叫安娜。",
+      "zh": "他的女朋友姓王。",
       "words": [
-        "她|ta1",
-        "是|shi4",
-        "我|wo3",
+        "他|ta1",
         "的|de5",
         "女朋友|nv3 peng2 you5",
-        "她|ta1",
-        "叫|jiao4",
-        "安娜|an1 na4"
+        "姓|xing4",
+        "王|wang2"
       ],
-      "spoken": "ta1/shi4/wo3/de5/nv3 peng2 you5 , ta1/jiao4/an1 na4 .",
-      "de": "Sie ist meine Freundin, sie heißt Anna."
+      "spoken": "ta1/de5/nv3 peng2 you5/xing4/wang2 .",
+      "de": "Der Familienname seiner Freundin ist Wang."
     },
     {
       "id": "h1-l42-s24",
@@ -8910,6 +9142,20 @@
       ],
       "spoken": "nv3/de5/shi4/wo2/jie3 jie5 , nan2/de5/shi4/wo3/ge1 ge5 .",
       "de": "Die Frau ist meine ältere Schwester, der Mann mein älterer Bruder."
+    },
+    {
+      "id": "h1-l42-s26",
+      "zh": "欣怡和丽娜是好朋友。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "和|he2",
+        "丽娜|li4 na4",
+        "是|shi4",
+        "好|hao3",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "xin1 yi2/he2/li4 na4/shi4/hao3/peng2 you5 .",
+      "de": "Xinyi und Lena sind gute Freundinnen."
     }
   ]
 }

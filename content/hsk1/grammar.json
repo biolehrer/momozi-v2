@@ -319,7 +319,7 @@
       "title": "Fragen mit Fragewort: 什么, 谁, 哪",
       "summary": "Das Fragewort steht an der Stelle, an der in der Antwort die gesuchte Information steht.",
       "explain": [
-        "Chinesisch stellt bei Fragen nichts um. Das Fragewort steht dort, wo die Antwort stehen wird: 你叫什么名字？ – 我叫安娜。 什么 („was“) steht genau dort, wo in der Antwort der Name steht.",
+        "Chinesisch stellt bei Fragen nichts um. Das Fragewort steht dort, wo die Antwort stehen wird: 你叫什么名字？ – 我叫陈欣怡。 什么 („was“) steht genau dort, wo in der Antwort der Name steht.",
         "谁 heißt „wer“, „wen“ oder „wem“: 她是谁？ Wer ist sie?",
         "哪 (nǎ) heißt „welche(r, s)“. 你是哪国人？ heißt wörtlich „Du bist Mensch welchen Landes?“. So fragt man nach der Herkunft.",
         "Fragen mit Fragewort bekommen kein 吗."
@@ -357,9 +357,9 @@
       "id": "h1-g11",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 26",
       "title": "呢: „Und du?“",
-      "summary": "Nach einer Aussage fragt „Nomen/Fürwort + 呢？“ nach derselben Sache: 我叫马克，你呢？",
+      "summary": "Nach einer Aussage fragt „Nomen/Fürwort + 呢？“ nach derselben Sache: 我叫刘浩然，你呢？",
       "explain": [
-        "Mit 呢 (ne, neutraler Ton) gibt man eine Frage zurück, ohne sie zu wiederholen: 我叫马克，你呢？ Ich heiße Mark, und du?",
+        "Mit 呢 (ne, neutraler Ton) gibt man eine Frage zurück, ohne sie zu wiederholen: 我叫刘浩然，你呢？ Ich heiße Liu Haoran, und du?",
         "Was gefragt ist, ergibt sich aus dem Satz davor: 我是德国人，你呢？ Ich bin Deutscher, und du?"
       ],
       "patterns": [
@@ -409,14 +409,48 @@
       }
     },
     {
+      "id": "h1-g80",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: So funktionieren chinesische Namen",
+      "summary": "Der Familienname steht vorn: In 陈欣怡 ist 陈 der Familienname und 欣怡 der Vorname.",
+      "explain": [
+        "Chinesische Namen beginnen mit dem Familiennamen, danach folgt der Vorname: 陈欣怡 Chén Xīnyí, 刘浩然 Liú Hàorán. Der Familienname hat fast immer eine Silbe, der Vorname eine oder zwei.",
+        "Wenige Familiennamen sind sehr verbreitet, die fünf häufigsten sind 王, 李, 张, 刘 und 陈. Vornamen wählen die Eltern frei nach ihrer Bedeutung: 欣怡 heißt etwa „fröhlich und heiter“, 浩然 „weit und aufrecht“.",
+        "Freunde und Mitschüler rufen sich beim Vornamen (欣怡) oder beim ganzen Namen (陈欣怡). Lehrkräfte und Fremde redet man mit dem Familiennamen und einer Anrede an: 王老师. Weitere Anreden kommen in Lektion 6.",
+        "Wer Chinesisch lernt, bekommt oft einen chinesischen Namen, der ähnlich klingt wie der eigene. Aus Lena Schulz wird 舒丽娜 Shū Lìnà, aus Paul Weber 韦保罗 Wéi Bǎoluó. Auch hier steht der Familienname vorn."
+      ],
+      "patterns": [
+        {
+          "form": "Familienname + Vorname",
+          "de": "陈欣怡: Familienname 陈, Vorname 欣怡"
+        },
+        {
+          "form": "Familienname + 老师",
+          "de": "王老师: Lehrer(in) Wang"
+        }
+      ],
+      "examples": [
+        "h1-l05-s02",
+        "h1-l05-s16",
+        "h1-l05-s10"
+      ],
+      "pitfalls": [
+        "Nicht in deutscher Reihenfolge „Xinyi Chen“ sagen: Auf Chinesisch heißt sie 陈欣怡."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "h1-g13",
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Namen",
       "title": "Nach dem Namen fragen: 叫 und 姓",
       "summary": "叫 nennt den ganzen Namen oder den Vornamen, 姓 nur den Familiennamen. Höflich fragt man 您贵姓？",
       "explain": [
-        "Chinesische Namen beginnen mit dem Familiennamen: In 王安娜 wäre 王 der Familienname und 安娜 der Vorname.",
-        "叫 heißt „heißen“ und steht vor dem ganzen Namen oder dem Vornamen: 我叫安娜。 Gefragt wird mit 你叫什么名字？",
-        "姓 heißt „mit Familiennamen heißen“ und steht nur vor dem Familiennamen: 我姓王。 Höflich fragt man 您贵姓？ (wörtlich: Ihr werter Familienname?). Antwort: 我姓王。 – nicht mit 贵.",
+        "叫 heißt „heißen“ und steht vor dem ganzen Namen oder dem Vornamen: 我叫陈欣怡。 我叫欣怡。 Gefragt wird mit 你叫什么名字？",
+        "姓 heißt „mit Familiennamen heißen“ und steht nur vor dem Familiennamen: 我姓陈。 Höflich fragt man 您贵姓？ (wörtlich: Ihr werter Familienname?). Antwort: 我姓陈。 – nicht mit 贵.",
         "Mit dem Familiennamen redet man Personen an: 王老师 Lehrer(in) Wang, 王先生 Herr Wang, 李女士 Frau Li. Die Anrede steht hinter dem Namen."
       ],
       "patterns": [
@@ -440,7 +474,7 @@
         "h1-l06-s06"
       ],
       "pitfalls": [
-        "Nicht 我姓安娜: Nach 姓 kommt nur der Familienname.",
+        "Nicht 我姓欣怡: Nach 姓 kommt nur der Familienname.",
         "贵 gehört nur in die höfliche Frage 您贵姓？, nie in die eigene Antwort."
       ],
       "level": 1,
@@ -921,9 +955,9 @@
       "id": "h1-g27",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 26",
       "title": "呢: „Wo ist …?“",
-      "summary": "Ohne Satz davor fragt „Nomen + 呢？“, wo jemand oder etwas ist: 安娜呢？",
+      "summary": "Ohne Satz davor fragt „Nomen + 呢？“, wo jemand oder etwas ist: 丽娜呢？",
       "explain": [
-        "Steht 呢 nach einem Nomen und es gibt keine Aussage davor, fragt es nach dem Verbleib: 安娜呢？ Wo ist Anna? 你哥哥呢？ Wo ist dein älterer Bruder?",
+        "Steht 呢 nach einem Nomen und es gibt keine Aussage davor, fragt es nach dem Verbleib: 丽娜呢？ Wo ist Lena? 你哥哥呢？ Wo ist dein älterer Bruder?",
         "Das ist eine kurze, alltägliche Form von „… 在哪儿？“."
       ],
       "patterns": [
@@ -2596,9 +2630,9 @@
       "id": "h1-g70",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 17, 64, 65, 66",
       "title": "Was gerade geschieht: 在, 正在 und 呢",
-      "summary": "在 oder 正在 vor dem Verb heißt „gerade dabei sein“: 他正在打电话。 Er telefoniert gerade. 呢 am Satzende unterstreicht das.",
+      "summary": "在 oder 正在 vor dem Verb heißt „gerade dabei sein“: 浩然正在打电话。 Haoran telefoniert gerade. 呢 am Satzende unterstreicht das.",
       "explain": [
-        "在 vor einem Verb zeigt, dass etwas gerade abläuft: 我在看书。 Ich lese gerade. 正在 betont noch stärker „genau jetzt“: 他正在打电话。",
+        "在 vor einem Verb zeigt, dass etwas gerade abläuft: 我在看书。 Ich lese gerade. 正在 betont noch stärker „genau jetzt“: 浩然正在打电话。",
         "呢 am Satzende sagt ebenfalls, dass etwas andauert. Es steht zusammen mit 在 oder allein: 妈妈在做饭呢。 Mama kocht gerade. 我吃饭呢。 Ich esse gerade.",
         "Das 在 ist dasselbe Wort wie in 在家 und 在学校工作. Steht ein Ort dabei, heißt es „in, an“ (在学校工作). Steht 在 direkt vor dem Verb, heißt es „gerade“.",
         "Gefragt wird mit 你在做什么？ Was machst du gerade? Verneint wird mit 没在: 他没在睡觉。 Er schläft nicht."
