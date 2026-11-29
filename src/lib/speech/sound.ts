@@ -6,6 +6,11 @@
 // Abgelehnt wird nur, wenn eine grob andere Silbe (syllable.ts) deutlich näher liegt als die verlangte. Feine
 // Unterschiede (zh/j, an/ang, i/ü) zählen nicht, weil sie sich so nicht verlässlich trennen lassen.
 //
+// Zweite Stufe für den Anlaut: Bei gleichem Vokal überdeckt der Rest der Silbe einen falschen Anfang (bai statt ai
+// oder mai). Für Silben ohne Anlaut oder mit m, n, l, r vergleicht die App deshalb zusätzlich mit stärker
+// gewichtetem Anfang gegen Silben mit gleichem Auslaut und Verschlusslaut (b, d, g, p, t, k). Nur gegen diese:
+// Atemgeräusch vor dem Wort klingt wie ein Reibelaut (f, s, h) und würde sonst richtige Aussprache ablehnen.
+//
 // Andere Stimmen als die Vorlage: Die Frequenzachse der Aufnahme wird in mehreren Stufen gestaucht und gedehnt
 // (VTLN, gegen andere Längen des Sprechtrakts: Männer-, Kinderstimme); jede Vorlage zählt mit ihrer besten Stufe, die
 // verlangte Silbe hat also keinen Vorteil. Keine Mittelwert-Normierung der MFCC: Bei kurzen Silben mit verschieden
@@ -13,7 +18,7 @@
 //
 // Schwellen gemessen mit scripts/speech/eval-sounds.ts. Reine Rechenlogik (Tests: sound.test.ts).
 import { decimate } from './pitch.ts'
-import { soundTier } from './syllable.ts'
+import { parseSyllable, soundTier } from './syllable.ts'
 
 /** Merkmale je Messpunkt (MFCC c1…c12, ein Messpunkt je 20 ms) */
 export const DIM = 12
@@ -229,8 +234,9 @@ export function soundFeatures(samples: Float32Array, sampleRate: number, alpha =
 /**
  * DTW-Abstand zweier Merkmalsfolgen (symmetrisch, je Schritt normiert). Ein Band begrenzt, wie stark die Zeit
  * verzerrt werden darf. `cutoff`: Abbruch, sobald der Abstand sicher darüber liegt (spart Rechenzeit).
+ * `onset`/`weight`: Paare, bei denen einer der beiden Messpunkte unter den ersten `onset` liegt, zählen `weight`-fach.
  */
-export function dtw(a: Features, b: Features, cutoff = Infinity, band = 0.35): number {
+export function dtw(a: Features, b: Features, cutoff = Infinity, band = 0.35, onset = 0, weight = 1): number {
   const n = a.n
   const m = b.n
   if (!n || !m) return Infinity
@@ -256,6 +262,7 @@ export function dtw(a: Features, b: Features, cutoff = Infinity, band = 0.35): n
         d += x * x
       }
       d = Math.sqrt(d)
+      if (i <= onset || j <= onset) d *= weight
       const v = Math.min(prev[j - 1] + 2 * d, prev[j] + d, cur[j - 1] + d)
       cur[j] = v
       if (v < rowMin) rowMin = v
@@ -333,13 +340,43 @@ export const SOUND_THRESHOLD = 7.5
 /** Mindestabstand Sprache zu Grundrauschen (dB); darunter urteilt der Lautvergleich nicht */
 export const MIN_SNR_DB = 20
 
+/** Anlaut-Stufe: die ersten 4 Messpunkte (80 ms) zählen dreifach */
+export const ONSET_FRAMES = 4
+export const ONSET_WEIGHT = 3
+/**
+ * Ab diesem Vorsprung einer Silbe mit Verschlusslaut (Anlaut-Stufe) gilt die Aufnahme als falsch. Gemessen wie
+ * SOUND_THRESHOLD: kostet 0,4–1,1 Prozentpunkte mehr abgelehnte richtige Aussprache; b statt m/n rutscht dann noch in
+ * 3–12 % der Fälle durch statt in 22–53 %, b/d/g vor einem Vokal (bai statt ai) in gut der Hälfte statt in 75–85 %.
+ */
+export const ONSET_THRESHOLD = 10
+/** Anlaute, deren Anfang die zweite Stufe prüft, und die Anlaute, gegen die sie prüft */
+const ONSET_TARGETS = new Set(['', 'm', 'n', 'l', 'r'])
+const STOPS = new Set(['b', 'd', 'g', 'p', 't', 'k'])
+
 export interface SoundCheck {
   /** ok: passt ungefähr; wrong: klang deutlich nach einer anderen Silbe; silent: nichts zu hören; noisy: zu laut drumherum */
   verdict: 'ok' | 'wrong' | 'silent' | 'noisy'
   /** Abstand verlangte Silbe minus nächste grob andere (negativ = verlangte liegt näher) */
   margin: number
-  /** nächste grob andere Silbe */
+  /** dasselbe für die Anlaut-Stufe (nur bei Silben ohne Anlaut oder mit m, n, l, r) */
+  onsetMargin?: number
+  /** nächste grob andere Silbe (bei 'wrong' die, die näher lag) */
   closest?: string
+  /** bei 'wrong': ganze Silbe oder nur der Anfang (Anlaut-Stufe) */
+  stage?: 'whole' | 'onset'
+}
+
+/** Gegenspieler der Anlaut-Stufe: grob andere Silbe mit gleichem Auslaut und Verschlusslaut als Anlaut */
+export function isOnsetRival(syllable: string, other: string): boolean {
+  const a = parseSyllable(syllable)
+  if (!ONSET_TARGETS.has(a.initial)) return false
+  const b = parseSyllable(other)
+  return b.final === a.final && STOPS.has(b.initial) && soundTier(syllable, other) === 'grob'
+}
+
+/** Urteil aus beiden Vorsprüngen */
+export function soundVerdict(margin: number, onsetMargin: number | undefined, threshold = SOUND_THRESHOLD, onsetThreshold = ONSET_THRESHOLD): 'ok' | 'wrong' {
+  return margin > threshold || (onsetMargin !== undefined && onsetMargin > onsetThreshold) ? 'wrong' : 'ok'
 }
 
 /**
@@ -353,6 +390,7 @@ export function checkSound(
   templates: readonly Template[],
   reference?: Features | null,
   threshold = SOUND_THRESHOLD,
+  onsetThreshold = ONSET_THRESHOLD,
 ): SoundCheck {
   const s = spectra(samples, sampleRate)
   if (!s.db.length) return { verdict: 'silent', margin: 0 }
@@ -365,8 +403,12 @@ export function checkSound(
   const warped = WARPS.map((a) => mfcc(s, range, a))
   const own = templates.filter((t) => t.syllable === syllable).map((t) => t.features)
   if (reference) own.push(reference)
-  let dT = Infinity
-  for (const f of warped) for (const t of own) dT = Math.min(dT, dtw(f, t, dT))
+  const nearest = (list: readonly Features[], onset = 0, weight = 1) => {
+    let d = Infinity
+    for (const f of warped) for (const t of list) d = Math.min(d, dtw(f, t, d, 0.35, onset, weight))
+    return d
+  }
+  const dT = nearest(own)
   if (!Number.isFinite(dT)) return { verdict: 'silent', margin: 0 }
   // andere Silben: nur prüfen, ob eine deutlich näher liegt; weiter entfernte früh abbrechen
   let dG = Infinity
@@ -385,25 +427,65 @@ export function checkSound(
     }
   }
   const margin = dT - dG
-  return { verdict: margin > threshold ? 'wrong' : 'ok', margin, closest }
+  if (margin > threshold) return { verdict: 'wrong', margin, closest, stage: 'whole' }
+  // Anlaut-Stufe
+  const rivals = templates.filter((t) => isOnsetRival(syllable, t.syllable))
+  if (!rivals.length) return { verdict: 'ok', margin, closest }
+  const oT = nearest(own, ONSET_FRAMES, ONSET_WEIGHT)
+  let oG = Infinity
+  let rival: string | undefined
+  for (const t of rivals) {
+    for (const f of warped) {
+      const d = dtw(f, t.features, oG, 0.35, ONSET_FRAMES, ONSET_WEIGHT)
+      if (d < oG) {
+        oG = d
+        rival = t.syllable
+      }
+    }
+  }
+  const onsetMargin = oT - oG
+  return onsetMargin > onsetThreshold ? { verdict: 'wrong', margin, onsetMargin, closest: rival, stage: 'onset' } : { verdict: 'ok', margin, onsetMargin, closest }
 }
 
 /** Abstand der Aufnahme zu jeder Vorlage (beste Verzerrungsstufe), ohne Abbruch – für die Auswertung */
-export function templateDistances(samples: Float32Array, sampleRate: number, templates: readonly Template[]): Float64Array | null {
+export function templateDistances(
+  samples: Float32Array,
+  sampleRate: number,
+  templates: readonly Template[],
+): { plain: Float64Array; onset: Float64Array } | null {
   const s = spectra(samples, sampleRate)
   const range = speechFrames(s.db)
   if (!range) return null
   const warped = WARPS.map((a) => mfcc(s, range, a))
-  return Float64Array.from(templates, (t) => Math.min(...warped.map((f) => dtw(f, t.features))))
+  const best = (t: Template, onset: number, weight: number) => Math.min(...warped.map((f) => dtw(f, t.features, Infinity, 0.35, onset, weight)))
+  return {
+    plain: Float64Array.from(templates, (t) => best(t, 0, 1)),
+    onset: Float64Array.from(templates, (t) => best(t, ONSET_FRAMES, ONSET_WEIGHT)),
+  }
 }
 
-/** Vorsprung der nächsten grob anderen Silbe aus vorberechneten Abständen (wie in checkSound) */
-export function marginFor(syllable: string, distances: Float64Array, templates: readonly Template[]): number {
+/** Vorsprünge der nächsten grob anderen Silbe aus vorberechneten Abständen (wie in checkSound) */
+export function marginsFor(
+  syllable: string,
+  distances: { plain: Float64Array; onset: Float64Array },
+  templates: readonly Template[],
+): { margin: number; onsetMargin?: number } {
   let dT = Infinity
   let dG = Infinity
+  let oT = Infinity
+  let oG = Infinity
+  let rivals = 0
   templates.forEach((t, i) => {
-    if (t.syllable === syllable) dT = Math.min(dT, distances[i])
-    else if (soundTier(syllable, t.syllable) === 'grob') dG = Math.min(dG, distances[i])
+    if (t.syllable === syllable) {
+      dT = Math.min(dT, distances.plain[i])
+      oT = Math.min(oT, distances.onset[i])
+    } else if (soundTier(syllable, t.syllable) === 'grob') {
+      dG = Math.min(dG, distances.plain[i])
+      if (isOnsetRival(syllable, t.syllable)) {
+        rivals++
+        oG = Math.min(oG, distances.onset[i])
+      }
+    }
   })
-  return dT - dG
+  return { margin: dT - dG, onsetMargin: rivals ? oT - oG : undefined }
 }

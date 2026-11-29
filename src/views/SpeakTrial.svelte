@@ -1,8 +1,9 @@
 <script lang="ts">
   // Versuch „Sprechen“ (#/sprechen, erreichbar über die Optionen): Vorlage hören, nachsprechen, beide Aufnahmen
-  // nacheinander vergleichen. Bei Wörtern misst die App die Tonhöhe auf dem Gerät und sagt, ob der Ton passt
-  // (lib/speech/). Ohne KI, ohne Netz für die Auswertung, nichts wird hochgeladen oder gespeichert – nur das
-  // Ergebnisprotokoll des Versuchs (Wort, Zielton, gemessener Ton, Daumen) bleibt im Browser.
+  // nacheinander vergleichen. Bei Wörtern prüft die App auf dem Gerät Ton, groben Laut und Behauchung
+  // (lib/speech/word-check.ts). Ohne KI, ohne Netz für die Auswertung, nichts wird hochgeladen – nur das
+  // Ergebnisprotokoll des Versuchs (Wort, Zielton, gemessener Ton, Daumen) bleibt im Browser. Eine Aufnahme lässt sich
+  // auf Wunsch als WAV-Datei sichern.
   import { onDestroy } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
@@ -13,8 +14,10 @@
   import { shortMeaning } from '../lib/lesson/distractors'
   import { trackPitch } from '../lib/speech/pitch'
   import { mic, micSupported, playClips, loadBuffer, record, releaseAudio, stopRecording, toBuffer, type Clip } from '../lib/speech/mic.svelte'
-  import { checkSound, decodeTemplates, soundFeatures, syllableOfKey, type Features, type SoundCheck, type Template, type TemplateFile } from '../lib/speech/sound'
-  import { targetCurve, type Movement, type Tone } from '../lib/speech/tone-check'
+  import { NEUTRAL_HINT, soundFeedback, toneHead, toneHint } from '../lib/speech/feedback'
+  import { decodeTemplates, soundFeatures, type Features, type SoundCheck, type Template, type TemplateFile } from '../lib/speech/sound'
+  import { targetCurve, type Tone } from '../lib/speech/tone-check'
+  import { encodeWav } from '../lib/speech/wav'
   import {
     analyseTake,
     clipAndGain,
@@ -22,7 +25,6 @@
     tonesOfKey,
     TRIAL_ITEMS,
     utteranceCurve,
-    type SyllableVerdict,
     type TakeAnalysis,
     type TrialItem,
     type TrialKind,
@@ -36,32 +38,8 @@
     { id: 'sentence', label: 'Sätze' },
   ]
 
-  const HINTS: Record<Tone, string> = {
-    1: 'Der 1. Ton setzt hoch an und bleibt gerade.',
-    2: 'Der 2. Ton steigt aus der Mitte nach oben, wie ein erstauntes „Was?“.',
-    3: 'Der 3. Ton geht tief hinunter und am Ende wieder etwas hoch.',
-    4: 'Der 4. Ton fällt kurz und kräftig von oben nach unten, wie ein bestimmtes „Nein!“.',
-  }
-  const HALF_THIRD = 'Der 3. Ton vor einer weiteren Silbe geht nur tief hinunter und steigt nicht wieder.'
-  const MOVED: Record<Movement, string> = {
-    flat: 'Deine Stimme ist gleich geblieben.',
-    rise: 'Deine Stimme ist gestiegen.',
-    fall: 'Deine Stimme ist gefallen.',
-    dip: 'Deine Stimme ist erst gefallen und dann gestiegen.',
-  }
-  /**
-   * Hinweis zu einer Silbe, deren Ton nicht passt: was die Stimme gemacht hat (gemessen, verlässlich) und wie der
-   * Zielton läuft. Der 3. Ton vor einer weiteren Silbe steigt nicht wieder.
-   */
-  function hint(s: SyllableVerdict, i: number, count: number): string {
-    if (s.target === 5) return ''
-    const half = s.target === 3 && i < count - 1
-    const expected: Movement = s.target === 1 ? 'flat' : s.target === 2 ? 'rise' : s.target === 4 || half ? 'fall' : 'dip'
-    const moved = s.movement === expected ? 'Die Richtung stimmt, nur noch nicht deutlich genug.' : s.movement ? MOVED[s.movement] : ''
-    return `${moved} ${half ? HALF_THIRD : HINTS[s.target]}`.trim()
-  }
-  /** Kopfzeile: einen anderen Ton nur nennen, wenn die Messung eindeutig ist */
-  const missed = (s: SyllableVerdict) => (s.clear && s.heard ? `klang wie der ${s.heard}. Ton` : 'noch nicht getroffen')
+  /** Kurzform für die Silbenliste bei Zweisilbern */
+  const toneShort = (head: string) => head.replace(/^Ton /, '')
 
   // Vorlagen für den groben Lautvergleich (nur Einsilber), einmal laden
   let templatesLoading: Promise<Template[]> | null = null
@@ -105,7 +83,7 @@
   }
   let reference = $state.raw<Reference | null>(null)
   let referenceFailed = $state(false)
-  let take = $state.raw<{ buffer: AudioBuffer; analysis: TakeAnalysis; sound?: SoundCheck } | null>(null)
+  let take = $state.raw<{ buffer: AudioBuffer; samples: Float32Array; analysis: TakeAnalysis } | null>(null)
   /** Hinweis, wenn nichts zu hören war */
   let nothing = $state(false)
   /** Daumen zum letzten Urteil (Ton und Laut) */
@@ -185,18 +163,34 @@
       if (!mic.error) nothing = true
       return
     }
-    const analysis = analyseTake(t.samples, t.sampleRate, forItem)
-    let sound: SoundCheck | undefined
-    if (forItem.kind === 'one' && analysis.status === 'ok') {
+    let templates: Template[] | undefined
+    if (forItem.kind === 'one') {
       try {
-        sound = checkSound(t.samples, t.sampleRate, syllableOfKey(forItem.id), await loadTemplates(), reference?.sound)
+        templates = await loadTemplates()
       } catch {
-        sound = undefined
+        templates = undefined
       }
       if (forItem !== item) return
     }
-    take = { buffer: toBuffer(t), analysis, sound }
-    if (forItem.kind !== 'sentence') log({ kind: forItem.kind, id: forItem.id, analysis, sound })
+    const analysis = analyseTake(t.samples, t.sampleRate, forItem, { templates, reference: reference?.sound })
+    take = { buffer: toBuffer(t), samples: t.samples, analysis }
+    if (forItem.kind !== 'sentence') log({ kind: forItem.kind, id: forItem.id, analysis })
+  }
+
+  /** eigene Aufnahme als WAV-Datei sichern (z. B. um ein falsches Urteil zu melden) */
+  function saveTake() {
+    if (!take || !item) return
+    const name = (item.id.split('|')[1] ?? 'satz').replace(/\s+/g, '-')
+    const d = new Date()
+    const two = (n: number) => String(n).padStart(2, '0')
+    const stamp = `${d.getFullYear()}${two(d.getMonth() + 1)}${two(d.getDate())}-${two(d.getHours())}${two(d.getMinutes())}`
+    const blob = new Blob([encodeWav(take.samples, take.buffer.sampleRate)], { type: 'audio/wav' })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = `sprechen-${name}-${stamp}.wav`
+    a.click()
+    setTimeout(() => URL.revokeObjectURL(url), 5000)
   }
 
   function go(step: number) {
@@ -228,10 +222,18 @@
     if (!a || !item || item.kind === 'sentence') return null
     if (a.status === 'silent') return { kind: 'none' as const, text: 'Keine Stimme erkannt. Etwas lauter oder näher ans Mikrofon.' }
     if (a.status === 'short') return { kind: 'none' as const, text: 'Zu kurz, um den Ton zu erkennen. Das Wort etwas gedehnter sprechen.' }
-    const rated = a.syllables.filter((s) => s.ok !== undefined)
-    const allOk = rated.every((s) => s.ok) && take?.sound?.verdict !== 'wrong'
-    return { kind: allOk ? ('good' as const) : ('bad' as const), syllables: a.syllables }
+    if (a.status !== 'ok') return null
+    return { kind: a.ok ? ('good' as const) : ('bad' as const), syllables: a.syllables, sound: soundFeedback(a, item.id), neutral: a.neutralTooLong }
   })
+  /** Farbe eines Zeichens: Ton der Silbe, beim ersten Zeichen auch der Laut (Anfang des Worts) */
+  function charState(i: number): 'good' | 'bad' | null {
+    if (!verdict || verdict.kind === 'none') return null
+    const s = verdict.syllables[i]
+    if (s?.ok === false || (i === 0 && verdict.sound?.ok === false)) return 'bad'
+    return s?.ok ? 'good' : null
+  }
+  /** Laut wurde wirklich beurteilt (nicht nur „nicht geprüft“) */
+  const soundRated = $derived(!!take && (take.analysis.sound?.verdict === 'ok' || take.analysis.sound?.verdict === 'wrong' || !!take.analysis.aspiration))
 
   // ---- Protokoll des Versuchs (nur im Browser) ----
   interface LogEntry {
@@ -246,8 +248,12 @@
     fair?: boolean
     /** Lautvergleich (nur Einsilber) */
     sound?: SoundCheck['verdict']
-    /** nächste grob andere Silbe, wenn der Laut nicht passte */
+    /** bei falschem Laut: ganze Silbe oder nur der Anfang */
+    stage?: SoundCheck['stage']
+    /** nächste grob andere Silbe, wenn der Laut nicht passte (nur fürs Protokoll) */
     closest?: string
+    /** Behauchung am Wortanfang */
+    aspiration?: 'ok' | 'weak'
     /** Daumen: Lag die App beim Laut richtig? */
     soundFair?: boolean
   }
@@ -269,7 +275,8 @@
       /* privater Modus: Protokoll nur für diese Sitzung */
     }
   }
-  function log({ kind, id, analysis, sound }: { kind: TrialKind; id: string; analysis: TakeAnalysis; sound?: SoundCheck }) {
+  function log({ kind, id, analysis }: { kind: TrialKind; id: string; analysis: TakeAnalysis }) {
+    const sound = analysis.sound
     const targets = tonesOfKey(id)
     entries.push({
       at: new Date().toISOString(),
@@ -279,7 +286,9 @@
       heard: targets.map((_, i) => analysis.syllables[i]?.heard ?? null),
       ok: targets.map((_, i) => analysis.syllables[i]?.ok ?? null),
       sound: sound?.verdict,
+      stage: sound?.stage,
       closest: sound?.verdict === 'wrong' ? sound.closest : undefined,
+      aspiration: analysis.aspiration,
     })
     saveLog()
   }
@@ -317,9 +326,17 @@
         .map((t, i) => (t === 5 ? 'neutral' : `Ziel ${t}, gemessen ${e.heard[i] ?? '–'}, ${e.ok[i] ? 'richtig' : e.ok[i] === false ? 'falsch' : '–'}`))
         .join(' / ')
       const fair = e.fair === undefined ? '' : e.fair ? ' · Ton-Urteil stimmt' : ' · Ton-Urteil falsch'
-      const sound = e.sound === 'ok' ? ' · Laut passt' : e.sound === 'wrong' ? ` · Laut falsch (am nächsten ${e.closest ?? '–'})` : e.sound === 'noisy' ? ' · Laut nicht geprüft (laut)' : ''
+      const sound =
+        e.sound === 'ok'
+          ? ' · Laut passt'
+          : e.sound === 'wrong'
+            ? ` · Laut falsch (${e.stage === 'onset' ? 'Anfang, ' : ''}nahe ${e.closest ?? '–'})`
+            : e.sound === 'noisy'
+              ? ' · Laut nicht geprüft (laut)'
+              : ''
+      const hauch = e.aspiration === 'weak' ? ' · Hauch zu schwach' : e.aspiration === 'ok' ? ' · Hauch passt' : ''
       const soundFair = e.soundFair === undefined ? '' : e.soundFair ? ', Laut-Urteil stimmt' : ', Laut-Urteil falsch'
-      return `${word(e.id)}: ${res}${fair}${sound}${soundFair}`
+      return `${word(e.id)}: ${res}${fair}${sound}${hauch}${soundFair}`
     })
     const text = `Sprechübung (Versuch) – ${stats.total} Versuche · Ton-Urteil ${stats.fair}× richtig, ${stats.unfair}× falsch · Laut-Urteil ${stats.soundFair}× richtig, ${stats.soundUnfair}× falsch\n${lines.join('\n')}`
     try {
@@ -352,7 +369,8 @@
   <p class="notice small">
     Versuch: Hör die Vorlage, sprich nach und vergleiche. Bei Wörtern misst die App deine Tonhöhe direkt auf dem Gerät und
     prüft den Ton. Bei Einsilbern prüft sie grob auch den Laut: Eine ganz andere Silbe fällt meist auf, feine Unterschiede
-    wie zh/j oder an/ang nicht. Die Aufnahmen bleiben auf diesem Gerät und verschwinden, wenn du die Seite verlässt.
+    wie zh/j oder an/ang nicht. Bei p, t, k, q, c, ch am Wortanfang hört sie, ob genug Hauch kommt. Die Aufnahmen bleiben auf
+    diesem Gerät und verschwinden, wenn du die Seite verlässt; „Aufnahme sichern“ speichert eine als Datei.
   </p>
 
   <div class="segmented" role="group" aria-label="Übungsart">
@@ -361,7 +379,7 @@
     {/each}
   </div>
   {#if kind === 'two'}
-    <p class="muted small">Bei zwei Silben ist die Tonprüfung noch unsicher, den Laut prüft die App hier noch nicht.</p>
+    <p class="muted small">Bei zwei Silben ist die Tonprüfung noch unsicher. Vom Laut prüft die App hier nur den Hauch am Wortanfang.</p>
   {:else if kind === 'sentence'}
     <p class="muted small">Bei Sätzen urteilt die App nicht. Vergleiche die Satzmelodie und hör dir beide Aufnahmen nacheinander an.</p>
   {/if}
@@ -379,7 +397,7 @@
       <div class="prompt">
         {#if word}
           <p class="hz zh" lang="zh-Hans">
-            {#each chars as ch, i (i)}<span class:good={verdict?.kind !== 'none' && verdict?.syllables?.[i]?.ok === true} class:bad={verdict?.kind !== 'none' && verdict?.syllables?.[i]?.ok === false}>{ch}</span>{/each}
+            {#each chars as ch, i (i)}<span class:good={charState(i) === 'good'} class:bad={charState(i) === 'bad'}>{ch}</span>{/each}
           </p>
           <p class="py"><Pinyin n={word.n} /></p>
           <p class="muted">{shortMeaning(word.m)}</p>
@@ -448,22 +466,10 @@
             {@const s = verdict.syllables[0]}
             <p class="head" class:ok={s.ok} class:no={!s.ok}>
               <Icon name={s.ok ? 'check' : 'close'} size={20} stroke={3} />
-              {s.ok ? 'Ton passt' : `Ton ${missed(s)}`}
+              {toneHead(s)}
             </p>
-            {#if !s.ok && s.target !== 5}<p class="small">{hint(s, 0, 1)}</p>{/if}
-            {#if take?.sound}
-              {@const snd = take.sound}
-              {#if snd.verdict === 'ok'}
-                <p class="head sound-line ok"><Icon name="check" size={18} stroke={3} /> Laut passt ungefähr</p>
-              {:else if snd.verdict === 'wrong'}
-                <p class="head sound-line no"><Icon name="close" size={18} stroke={3} /> Laut: klang nach einer anderen Silbe</p>
-                <p class="small">Hör dir die Vorlage noch einmal an und achte auf den Anlaut und den Vokal.{snd.closest ? ` Am nächsten lag „${snd.closest}“.` : ''}</p>
-              {:else if snd.verdict === 'noisy'}
-                <p class="small muted">Laut nicht geprüft: Drumherum ist es zu laut.</p>
-              {/if}
-            {:else if take}
-              <p class="small muted">Laut nicht geprüft.</p>
-            {/if}
+            {#if !s.ok && s.target !== 5}<p class="small">{toneHint(s, 0, 1)}</p>{/if}
+            {@render soundLine(verdict.sound, true)}
           {:else}
             <ul class="sylls">
               {#each verdict.syllables as s, i (i)}
@@ -474,23 +480,37 @@
                   {:else if s.ok}
                     <span class="ok"><Icon name="check" size={16} stroke={3} /> {s.target}. Ton passt</span>
                   {:else}
-                    <span class="no"><Icon name="close" size={16} stroke={3} /> {s.target}. Ton {missed(s)}</span>
+                    <span class="no"><Icon name="close" size={16} stroke={3} /> {s.target}. Ton {toneShort(toneHead(s))}</span>
                   {/if}
                 </li>
               {/each}
             </ul>
             {#each verdict.syllables as s, i (i)}
-              {#if s.ok === false && s.target !== 5}<p class="small">{chars[i]}: {hint(s, i, verdict.syllables.length)}</p>{/if}
+              {#if s.ok === false && s.target !== 5}<p class="small">{chars[i]}: {toneHint(s, i, verdict.syllables.length)}</p>{/if}
             {/each}
+            {#if verdict.neutral}<p class="small muted">{NEUTRAL_HINT}</p>{/if}
+            {@render soundLine(verdict.sound, false)}
           {/if}
         </div>
       {/if}
+
+      {#snippet soundLine(fb: ReturnType<typeof soundFeedback>, always: boolean)}
+        {#if fb && (fb.text || fb.head.startsWith('Laut passt'))}
+          <p class="head sound-line" class:ok={fb.ok} class:no={!fb.ok}><Icon name={fb.ok ? 'check' : 'close'} size={18} stroke={3} /> {fb.head}</p>
+          {#if fb.text}<p class="small">{fb.text}</p>{/if}
+        {:else if fb}
+          <p class="small muted">{fb.head}</p>
+        {:else if always}
+          <p class="small muted">Laut nicht geprüft.</p>
+        {/if}
+      {/snippet}
 
       {#if take}
         <div class="after">
           <button class="btn small" class:primary={mic.playing === 'own'} disabled={listening} onclick={playOwn}>
             <Icon name="play" size={16} /> Nur ich
           </button>
+          <button class="btn small ghost" disabled={listening} onclick={saveTake}>Aufnahme sichern</button>
           {#if verdict && verdict.kind !== 'none'}
             <div class="judges">
               <div class="judge">
@@ -498,7 +518,7 @@
                 <button class="btn small" class:good={judged === true} onclick={() => judge(true)} aria-label="Ja, das Ton-Urteil stimmt">Ja</button>
                 <button class="btn small" class:bad={judged === false} onclick={() => judge(false)} aria-label="Nein, das Ton-Urteil stimmt nicht">Nein</button>
               </div>
-              {#if take.sound && (take.sound.verdict === 'ok' || take.sound.verdict === 'wrong')}
+              {#if soundRated}
                 <div class="judge">
                   <span class="small muted">Laut-Urteil richtig?</span>
                   <button class="btn small" class:good={soundJudged === true} onclick={() => judgeSound(true)} aria-label="Ja, das Laut-Urteil stimmt">Ja</button>

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { checkSound, decodeTemplates, dtw, encodeTemplates, soundFeatures, spectra, speechFrames, type Template } from './sound'
+import { checkSound, decodeTemplates, DIM, dtw, encodeTemplates, isOnsetRival, marginsFor, soundFeatures, soundVerdict, spectra, speechFrames, type Features, type Template } from './sound'
 import { formantSyllable } from './synth.test-helper'
 
 const A: [number, number, number] = [750, 1250, 2700]
@@ -31,6 +31,45 @@ describe('dtw', () => {
     expect(dtw(a, a)).toBe(0)
     expect(dtw(a, aSlow)).toBeLessThan(dtw(a, i) / 2)
     expect(dtw(a, i, dtw(a, aSlow))).toBe(Infinity)
+  })
+})
+
+describe('Anlaut-Stufe', () => {
+  it('gewichtet den Anfang stärker', () => {
+    const seq = (first: number): Features => {
+      const data = new Float32Array(20 * DIM)
+      for (let i = 0; i < 20; i++) data[i * DIM] = i < 3 ? first : 1
+      return { data, n: 20 }
+    }
+    const plain = dtw(seq(1), seq(6))
+    expect(plain).toBeGreaterThan(0)
+    expect(dtw(seq(1), seq(6), Infinity, 0.35, 4, 3)).toBeGreaterThan(2 * plain)
+  })
+
+  it('prüft Vokal, m, n, l, r am Anfang nur gegen Verschlusslaute mit gleichem Auslaut', () => {
+    expect(isOnsetRival('ai', 'bai')).toBe(true)
+    expect(isOnsetRival('mai', 'bai')).toBe(true)
+    expect(isOnsetRival('nian', 'dian')).toBe(true)
+    expect(isOnsetRival('ai', 'ba')).toBe(false)
+    expect(isOnsetRival('mei', 'fei')).toBe(false)
+    expect(isOnsetRival('mai', 'nai')).toBe(false)
+    expect(isOnsetRival('shu', 'bu')).toBe(false)
+  })
+
+  it('lehnt ab, wenn eine der beiden Stufen deutlich gegen die verlangte Silbe spricht', () => {
+    expect(soundVerdict(-2, undefined)).toBe('ok')
+    expect(soundVerdict(9, undefined)).toBe('wrong')
+    expect(soundVerdict(-2, 4)).toBe('ok')
+    expect(soundVerdict(-2, 12)).toBe('wrong')
+  })
+
+  it('rechnet die Vorsprünge aus vorberechneten Abständen', () => {
+    const t = (key: string): Template => ({ key, syllable: key.split('|')[1].replace(/\d$/, ''), features: { data: new Float32Array(DIM), n: 1 } })
+    const templates = [t('爱|ai4'), t('白|bai2'), t('书|shu1')]
+    const m = marginsFor('ai', { plain: Float64Array.from([10, 9, 30]), onset: Float64Array.from([20, 8, 40]) }, templates)
+    expect(m.margin).toBe(1)
+    expect(m.onsetMargin).toBe(12)
+    expect(marginsFor('shu', { plain: Float64Array.from([10, 9, 30]), onset: Float64Array.from([20, 8, 40]) }, templates).onsetMargin).toBeUndefined()
   })
 })
 
