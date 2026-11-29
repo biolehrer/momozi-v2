@@ -38,7 +38,7 @@
   .inner {
     max-width: var(--col);
     margin: 0 auto;
-    min-height: 60px;
+    min-height: var(--header-h);
     display: flex;
     align-items: center;
     gap: 4px;

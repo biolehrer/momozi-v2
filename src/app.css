@@ -65,6 +65,8 @@
   --font-zh: 'Kaiti SC', 'STKaiti', 'KaiTi', 'Noto Serif SC', 'Songti SC', 'Noto Sans SC', 'PingFang SC', serif;
   --radius: 16px;
   --tabbar-h: 64px;
+  /* Kopfzeile oben (Header.svelte), ohne den Rand für die Statusleiste; darunter haften die Einheitenköpfe im Pfad */
+  --header-h: 60px;
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --safe-left: env(safe-area-inset-left, 0px);
