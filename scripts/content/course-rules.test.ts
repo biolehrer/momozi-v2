@@ -525,7 +525,7 @@ describe('checkCourse', () => {
     })
   })
 
-  it('Grammatiktexte: Pinyin in Klammern passt zu den Zeichen, Stellen ohne eindeutiges Pinyin ergeben einen Hinweis', () => {
+  it('Grammatiktexte: Pinyin in Klammern passt zu den Zeichen, jede Stelle hat eindeutiges Pinyin (außer 儿 allein)', () => {
     let c = course()
     c.grammar.grammar[0].explain = ['国 (guó) heißt „Land“.']
     expect(run(c).problems).toEqual([])
@@ -533,10 +533,10 @@ describe('checkCourse', () => {
     expectProblem(c, 'h1-g01: explain[0]: Pinyin in Klammern hinter „国“: „国“ mit Ton 4 (guo4) ist nicht belegt')
     c = course()
     c.grammar.grammar[0].pitfalls = ['Nicht mit 钟 verwechseln.']
-    const r = run(c)
-    expect(r.problems).toEqual([])
-    expect(r.notes.join(' ')).toContain('Grammatik: 1 chinesische Stelle ohne eindeutiges Pinyin')
-    expect(r.notes.join(' ')).toContain('h1-g01 pitfalls[0]: „钟“ steht in keiner Wortliste')
+    expectProblem(c, 'h1-g01: pitfalls[0]: kein eindeutiges Pinyin für „钟“ („钟“ steht in keiner Wortliste); Abhilfe: Pinyin in Klammern dahinter')
+    // 儿 allein ist das Zeichen als Endung
+    c.grammar.grammar[0].pitfalls = ['Das 儿 ist keine eigene Silbe.']
+    expect(run(c).problems).toEqual([])
   })
 
   it('Wiederholungslektionen führen nichts Neues ein', () => {
