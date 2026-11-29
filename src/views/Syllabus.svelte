@@ -3,6 +3,7 @@
   // Wörter, Grammatik). Erzeugt aus den Lerninhalten (lib/syllabus.ts), zeigt also immer den aktuellen Stand und nur
   // geprüfte Inhalte. Die Lektionen sind zugeklappt, damit die Übersicht kurz bleibt.
   import Header from '../components/Header.svelte'
+  import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import RichText from '../components/RichText.svelte'
@@ -72,7 +73,7 @@
                       {@const w = data.words.get(k)!}
                       {@const level = data.wordLevel.get(k)}
                       <tr>
-                        <td class="word"><span class="py"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans">{w.s}</span></td>
+                        <td class="word"><span class="py"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span></td>
                         <td class="de">{w.m}{#if level !== l.level}{' '}<span class="badge">{levelBadge(level, l.level)}</span>{/if}</td>
                       </tr>
                     {/each}

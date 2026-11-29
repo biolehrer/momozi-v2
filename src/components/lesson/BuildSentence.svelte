@@ -5,6 +5,7 @@
   // die Anrede am anderen Ende ergibt (lib/lesson/answer.ts). Satzzeichen stehen von selbst im Antwortfeld.
   // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin-mode.ts).
   import { onMount } from 'svelte'
+  import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey, playSentence } from '../../lib/audio.svelte'
@@ -86,7 +87,7 @@
       <span class="answer-word">
         <button class="tile" disabled={checked !== null} onclick={() => tap(id)}>
           {#if showsPinyin(pinyin, tiles[id].key)}<span class="t-py"><Pinyin n={tiles[id].w.n} /></span>{/if}
-          <span class="t-hz" lang="zh-Hans">{tiles[id].w.s}</span>
+          <span class="t-hz" lang="zh-Hans"><Hanzi s={tiles[id].w.s} n={tiles[id].w.n} /></span>
         </button>
         {#if part.marks}<span class="punct" lang="zh-Hans" aria-hidden="true">{part.marks}</span>{/if}
       </span>
@@ -98,7 +99,7 @@
     {#each tiles as t (t.id)}
       <button class="tile" class:used={chosen.includes(t.id)} disabled={chosen.includes(t.id) || checked !== null} onclick={() => tap(t.id)}>
         {#if showsPinyin(pinyin, t.key)}<span class="t-py"><Pinyin n={t.w.n} /></span>{/if}
-        <span class="t-hz" lang="zh-Hans">{t.w.s}</span>
+        <span class="t-hz" lang="zh-Hans"><Hanzi s={t.w.s} n={t.w.n} color={!chosen.includes(t.id)} /></span>
       </button>
     {/each}
   </div>

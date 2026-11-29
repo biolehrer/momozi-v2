@@ -2,6 +2,7 @@
   // Lücke füllen: Satz mit Lücke und Übersetzung, feste Auswahl aus den Lerninhalten (drills). Tasten 1–3 wählen.
   // Pinyin im Satz je Wort (Pinyin-Stufe); bei den Antworten richtet es sich nach dem gesuchten Wort, damit es nicht
   // verrät, welche Antwort neu ist. Nach der Antwort steht es überall.
+  import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SentenceText from '../SentenceText.svelte'
   import { course } from '../../lib/course.svelte'
@@ -50,7 +51,7 @@
       >
         <kbd class="key">{i + 1}</kbd>
         {#if optionPinyin || chosen}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
-        <span class="opt-hz" lang="zh-Hans">{w.s}</span>
+        <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
       </button>
     {/each}
   </div>

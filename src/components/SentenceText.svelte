@@ -3,8 +3,10 @@
   // Antippen eines Wortes spielt nur dieses Wort; beim Abspielen des ganzen Satzes ist das gesprochene Wort markiert.
   // pinyin: über allen Wörtern, über keinem oder je Wort (Pinyin-Stufe, lib/pinyin-mode.ts). Steht über einem Wort kein
   // Pinyin, zeigt Antippen es kurz (lib/peek.svelte.ts); reveal deckt es über allen Wörtern auf (Geschichte, Gespräch).
-  // Aufgedecktes Pinyin steht in der Akzentfarbe. Hat kein Wort Pinyin, entfällt die Pinyin-Zeile, und aufgedecktes
-  // Pinyin erscheint als kleines Schild über dem Zeichen, damit der Satz nicht springt.
+  // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tone-colors.ts), das Pinyin bleibt grau; eine
+  // bewertete Lücke zeigt stattdessen die Farbe der Bewertung. Aufgedecktes Pinyin steht in der Akzentfarbe. Hat kein
+  // Wort Pinyin, entfällt die Pinyin-Zeile, und aufgedecktes Pinyin erscheint als kleines Schild über dem Zeichen, damit
+  // der Satz nicht springt.
   // gap: dieses Wort ist eine Lücke (Lückenübung); fill füllt sie (nach der Antwort).
   // Außen ein span (als Flexbox), damit der Satz auch in einem Knopf stehen darf (Geschichte: Antippen zeigt die
   // Übersetzung); dann tappable={false}, sonst stünden Knöpfe im Knopf. Umbrochen wird zwischen Gruppen (wrapGroups):
@@ -18,6 +20,7 @@
   import { showsPinyin, type PinyinShow } from '../lib/pinyin-mode'
   import { sentenceParts, wrapGroups } from '../lib/sentence'
   import { app } from '../lib/state.svelte'
+  import { syllableColors, toneClass } from '../lib/tone-colors'
 
   let {
     s,
@@ -57,16 +60,12 @@
     if (!showsPinyin(pinyin, key)) peek.show(String(index))
     if (hasAudio(key)) playKey(key)
   }
-  const toneClass = (syl: string) => {
-    if (!app.settings.toneColors) return ''
-    const t = syl.match(/([1-5])$/)?.[1]
-    return t ? `tone${t}` : ''
-  }
 </script>
 
-{#snippet charsOf(chars: { ch: string; syl: string }[])}
+{#snippet charsOf(chars: { ch: string; syl: string }[], colored: boolean)}
+  {@const tones = colored ? syllableColors(chars.map((c) => c.syl)) : []}
   {#each chars as c, j (j)}<span class="ch"
-      ><span class="py {toneClass(c.syl)}">{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz">{c.ch}</span></span
+      ><span class="py">{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}">{c.ch}</span></span
     >{/each}
 {/snippet}
 
@@ -84,6 +83,7 @@
       {@const key = keyAt(p.index, p.key)}
       {@const own = showsPinyin(pinyin, key)}
       {@const peeked = !own && (reveal || peek.has(String(p.index)))}
+      {@const colored = app.settings.toneColors && !(p.index === gap && fillState)}
       {@const cls = [
         'word',
         p.index === gap && 'filled',
@@ -94,9 +94,9 @@
         peeked && 'peek',
       ]}
       {#if canTap(key)}
-        <button class={cls} onclick={() => tap(p.index, key)}>{@render charsOf(chars)}</button>
+        <button class={cls} onclick={() => tap(p.index, key)}>{@render charsOf(chars, colored)}</button>
       {:else}
-        <span class={cls}>{@render charsOf(chars)}</span>
+        <span class={cls}>{@render charsOf(chars, colored)}</span>
       {/if}
     {/if}
   {/each}</span>{/each}

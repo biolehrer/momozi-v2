@@ -3,6 +3,7 @@
   // Wörter aus content/toene.json (practice), nur mit Aufnahme, die vier Töne gleich oft (lib/tones.ts toneRound).
   // Falsch erkannte Wörter kommen am Ende der Runde noch einmal. Keine XP, die Übung zählt für die Tagesserie.
   import { onDestroy, onMount } from 'svelte'
+  import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import SpeakButton from '../components/SpeakButton.svelte'
@@ -232,7 +233,7 @@
           <strong>{correct ? 'Richtig!' : `Das war der ${tone}. Ton.`}</strong>
         </div>
         <div class="fb-word">
-          <span class="zh" lang="zh-Hans">{word.s}</span>
+          <span class="zh" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
           <span class="muted"><Pinyin n={word.n} /></span>
           <span>{shortMeaning(word.m)}</span>
         </div>

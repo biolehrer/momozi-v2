@@ -2,6 +2,7 @@
   // Paare finden: Zeichen links, Bedeutung rechts (nur die erste Bedeutung, damit die Kacheln gleich groß bleiben).
   // Ein Fehler zählt für beide beteiligten Wörter. Pinyin je Wort nach der Pinyin-Stufe (lib/pinyin-mode.ts).
   import { untrack } from 'svelte'
+  import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import { playKey } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
@@ -71,7 +72,7 @@
         onclick={() => pickLeft(k)}
       >
         {#if showsPinyin(pinyin, k)}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
-        <span class="opt-hz" lang="zh-Hans">{w.s}</span>
+        <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
       </button>
       <button
         class="option pair de"

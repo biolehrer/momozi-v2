@@ -4,6 +4,7 @@
   // Abzeichen „Zusatzwort“). Treffer aus dem Wörterbuch (HanDeDict) sind es nicht: Sie stehen getrennt darunter und
   // sind sichtbar als „ungeprüft“ gekennzeichnet. Suche und Reihenfolge: lib/words.ts.
   import Header from '../components/Header.svelte'
+  import Hanzi from '../components/Hanzi.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import { course } from '../lib/course.svelte'
   import { loadDict } from '../lib/data'
@@ -45,7 +46,7 @@
     <div class="list">
       {#each hits as h (wordKey(h.w))}
         <div class="list-item">
-          <span class="zh word">{h.w.s}</span>
+          <span class="zh word"><Hanzi s={h.w.s} n={h.w.n} /></span>
           <span class="grow">
             <span class="muted small block"><Pinyin n={h.w.n} /></span>
             <span class="block">{h.w.m}</span>
@@ -66,7 +67,7 @@
     <div class="list">
       {#each dictHits as h (wordKey(h.w))}
         <div class="list-item">
-          <span class="zh word">{h.w.s}</span>
+          <span class="zh word"><Hanzi s={h.w.s} n={h.w.n} /></span>
           <span class="grow">
             <span class="muted small block"><Pinyin n={h.w.n} /></span>
             <span class="block">{h.w.m}</span>

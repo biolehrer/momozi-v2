@@ -765,7 +765,7 @@ kbd.key,
   }
 }
 
-/* ---------- Tonfarben (components/Pinyin.svelte, components/Hanzi.svelte) ---------- */
+/* ---------- Tonfarben: „Töne farbig“ färbt die Zeichen (components/Hanzi.svelte, SentenceText, RichText; lib/tone-colors.ts) ---------- */
 .tone1 {
   color: var(--tone1);
 }
