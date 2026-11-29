@@ -1,0 +1,116 @@
+// Satzbau in jeder Runde: plant jeden Teil jeder Lektion, die gemischte Runde einer Lektion mit Teilen und jedes
+// Training so, wie die App es tut (src/lib/lesson/setup.ts), mit und ohne Aufnahmen und mit mehreren Startwerten.
+// Jede Runde mit Sätzen, die sich bauen lassen (mindestens zwei Wörter), muss Satzbau enthalten, den ersten spätestens
+// zur Hälfte ihrer geschätzten Dauer (SECONDS in src/lib/lesson/plan.ts): Wer eine Runde nur halb schafft, soll
+// trotzdem Sätze gebaut haben (Rückmeldung des Nutzers vom 29.11.2026). Sprechübungen kommen erst nach der Planung
+// dazu (src/lib/lesson/speak.ts) und zählen hier nicht.
+// Die Daten lädt die App in src/lib/course.svelte.ts; courseIndex baut denselben Stand aus den Dateien nach.
+import {
+  buildNodes,
+  buildPath,
+  isReviewed,
+  partsOf,
+  pathSteps,
+  trainingLessons,
+  type ExtraWordsFile,
+  type GrammarFile,
+  type GrammarPoint,
+  type LessonFile,
+  type Sentence,
+  type SentenceFile,
+} from '../../src/lib/content.ts'
+import type { Exercise } from '../../src/lib/lesson/exercises.ts'
+import { canBuild, secondsOf } from '../../src/lib/lesson/plan.ts'
+import { planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
+import { wordKey, type Word } from '../../src/lib/types.ts'
+import type { Problems } from './rules.ts'
+
+/** so viele Startwerte je Runde: Die Planung mischt, Satzbau soll bei jedem früh kommen */
+export const PLAN_SEEDS = 6
+/** spätestens bei diesem Anteil der geschätzten Dauer einer Runde beginnt der erste Satzbau */
+export const FIRST_BUILD_BY = 0.5
+
+const AUDIO: Record<string, AudioCheck> = {
+  'mit Aufnahmen': { word: () => true, sentence: () => true },
+  'ohne Aufnahmen': { word: () => false, sentence: () => false },
+}
+
+export interface CourseFiles {
+  /** Wörter der HSK-Listen mit ihrer Stufe */
+  hsk: ReadonlyMap<string, { word: Word; level: number }>
+  /** content/extra-words.json */
+  extra?: ExtraWordsFile
+  /** je Stufe: content/hskN/lessons.json, sentences.json, grammar.json */
+  levels: readonly { lessons?: LessonFile; sentences?: SentenceFile; grammar?: GrammarFile }[]
+}
+
+/** Lernpfad, wie die App ihn lädt: nur geprüfte Lektionen, Grammatik und Zusatzwörter */
+export function courseIndex(files: CourseFiles): CourseIndex & { lessonFiles: LessonFile[] } {
+  const words = new Map<string, Word>()
+  const levelWords = new Map<number, string[]>()
+  for (const [k, { word, level }] of files.hsk) {
+    words.set(k, word)
+    levelWords.set(level, [...(levelWords.get(level) ?? []), k])
+  }
+  const names = new Set<string>()
+  if (files.extra && isReviewed(files.extra.reviewed)) {
+    for (const w of files.extra.words) {
+      const k = wordKey(w)
+      words.set(k, w)
+      if (w.k === 'name') names.add(k)
+    }
+  }
+  const sentences = new Map<string, Sentence>()
+  const grammar = new Map<string, GrammarPoint>()
+  const lessonFiles: LessonFile[] = []
+  for (const l of files.levels) {
+    if (l.lessons) lessonFiles.push(l.lessons)
+    for (const s of l.sentences?.sentences ?? []) sentences.set(s.id, s)
+    for (const g of l.grammar?.grammar ?? []) if (isReviewed(g.reviewed)) grammar.set(g.id, g)
+  }
+  return { path: buildPath(lessonFiles), words, sentences, grammar, levelWords, names, lessonFiles }
+}
+
+/** Problem einer Runde, sonst null: kein Satzbau oder der erste zu spät */
+export function buildProblem(plan: readonly Exercise[], sentence: (id: string) => Sentence | undefined): string | null {
+  const buildable = plan.some((e) => (e.kind === 'translate' || e.kind === 'build' || e.kind === 'gap') && canBuild(sentence(e.id) ?? { words: [] }))
+  if (!buildable) return null
+  const first = plan.findIndex((e) => e.kind === 'build')
+  if (first < 0) return 'kein Satzbau, obwohl es Sätze zum Bauen gibt'
+  const share = secondsOf(plan.slice(0, first)) / secondsOf(plan)
+  return share > FIRST_BUILD_BY
+    ? `erster Satzbau erst nach ${Math.round(share * 100)} % der Runde (Übung ${first + 1} von ${plan.length}), spätestens zur Hälfte`
+    : null
+}
+
+/** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh */
+export function checkPlans(files: CourseFiles): { summary: string; problems: Problems } {
+  const c = courseIndex(files)
+  const problems: Problems = []
+  const sentence = (id: string) => c.sentences.get(id)
+  let rounds = 0
+  const check = (where: string, plan: (audio: AudioCheck, seed: number) => Exercise[]) => {
+    rounds++
+    for (const [label, audio] of Object.entries(AUDIO)) {
+      for (let seed = 1; seed <= PLAN_SEEDS; seed++) {
+        const problem = buildProblem(plan(audio, seed), sentence)
+        if (problem) {
+          problems.push(`${where}: ${problem} (Startwert ${seed}, ${label})`)
+          return
+        }
+      }
+    }
+  }
+  c.path.forEach((lesson, index) => {
+    const parts = partsOf(lesson)
+    const list: LessonRound[] = parts.map((_, i) => i)
+    if (parts.length > 1) list.push('mix')
+    for (const r of list)
+      check(`${lesson.id} ${r === 'mix' ? 'gemischte Runde' : `Teil ${r + 1}`}`, (audio, seed) => planForLesson(c, index, [], 0, audio, seed, r))
+  })
+  const nodes = buildNodes(c.lessonFiles, c.path)
+  const steps = pathSteps(c.path, nodes)
+  for (const node of nodes.filter((n) => n.kind === 'training'))
+    check(node.id, (audio, seed) => planForTraining(c, trainingLessons(steps, node), audio, seed))
+  return { summary: `${rounds} Runden mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen`, problems }
+}

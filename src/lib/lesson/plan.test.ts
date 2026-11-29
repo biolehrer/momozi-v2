@@ -19,7 +19,7 @@ import {
   wordOptions,
 } from './distractors'
 import { isIntro, itemsOf, type Exercise } from './exercises'
-import { canBuild, mixBlock, PART_SECONDS, planLesson, planPractice, planReview, secondsOf, type PlanContext } from './plan'
+import { canBuild, interleave, mixBlock, PART_SECONDS, planLesson, planPractice, planReview, secondsOf, type PlanContext } from './plan'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const WORDS = new Map<string, Word>([
@@ -395,6 +395,31 @@ describe('mixBlock', () => {
   })
 })
 
+describe('interleave', () => {
+  const w = (key: string): Exercise => ({ kind: 'word-choice', key, mode: 'zh-de', options: [key] })
+  const t = (id: string): Exercise => ({ kind: 'translate', id, prompt: 'zh', options: [] })
+  const b = (id: string): Exercise => ({ kind: 'build', id, prompt: 'de', tiles: [] })
+  const show = (ex: Exercise[]) => ex.map((e) => (e.kind === 'word-choice' ? e.key : e.kind === 'build' ? `B:${e.id}` : 'id' in e ? `T:${e.id}` : e.kind)).join(' ')
+
+  it('Bilden gleichmäßig verteilt, je am Anfang seines Abschnitts, statt am Ende', () => {
+    expect(show(interleave([w('1'), w('2'), w('3'), w('4'), w('5'), w('6')], [b('a'), b('b'), b('c')]))).toBe('B:a 1 2 B:b 3 4 B:c 5 6')
+  })
+
+  it('denselben Satz erst verstehen, dann bilden, nicht direkt hintereinander', () => {
+    expect(show(interleave([w('1'), t('a'), w('2'), w('3')], [b('a')]))).toBe('T:a 1 B:a 2 3')
+    // zweimal zu verstehen: Bauen geht nach dem ersten Mal; b wartet auf nichts und kommt gleich
+    expect(show(interleave([t('a'), w('1'), w('2'), t('a'), w('3')], [b('a'), b('b')]))).toBe('B:b T:a 1 B:a 2 T:a 3')
+    // bleibt am Ende nur derselbe Satz, rückt er weiter nach vorn
+    expect(show(interleave([t('a'), w('1'), t('a')], [b('a'), b('c')]))).toBe('T:a B:c T:a 1 B:a')
+  })
+
+  it('nur eine der beiden Listen: unverändert', () => {
+    expect(interleave([], [b('a'), b('b')])).toEqual([b('a'), b('b')])
+    expect(interleave([w('1'), t('a')], [])).toEqual([w('1'), t('a')])
+    expect(interleave([], [])).toEqual([])
+  })
+})
+
 describe('planPractice', () => {
   it('nur die gewählten Inhalte, höchstens size Übungen, keine Vorstellungen', () => {
     const plan = planPractice({ words: LESSON.words, sentences: ['s2', 's3', 's5', 's6'] }, ctx(), undefined, 8)
@@ -522,13 +547,24 @@ describe('Teile einer Lektion', () => {
     }
   })
 
-  it('Übungsblock: erst verstehen, dann bilden', () => {
+  it('Übungsblock: Bilden über den ganzen Block verteilt, denselben Satz erst verstehen', () => {
+    const produces = (e: Exercise) => e.kind === 'build' || e.kind === 'gap'
+    const sentenceOf = (e: Exercise | undefined) => (e && (e.kind === 'translate' || produces(e)) && 'id' in e ? e.id : undefined)
     for (let seed = 1; seed <= 10; seed++) {
       const plan = planLesson(part, ctx(seed), due, opts)
       const block = plan.slice(blockStart(plan, part.sentences))
-      const firstBuild = block.findIndex((e) => e.kind === 'build' || e.kind === 'gap')
-      expect(firstBuild).toBeGreaterThan(0)
-      expect(block.slice(firstBuild).every((e) => e.kind === 'build' || e.kind === 'gap')).toBe(true)
+      const at = block.flatMap((e, i) => (produces(e) ? [i] : []))
+      // nicht erst am Ende: das erste Bilden im ersten Drittel des Blocks, das letzte in der zweiten Hälfte
+      expect(at[0]).toBeLessThan(block.length / 3)
+      expect(at[at.length - 1]).toBeGreaterThanOrEqual(block.length / 2)
+      block.forEach((e, i) => {
+        const id = sentenceOf(e)
+        // nie zweimal derselbe Satz direkt hintereinander
+        if (id) expect(sentenceOf(block[i - 1])).not.toBe(id)
+        // gibt es den Satz im Block auch zu verstehen, kommt das zuerst
+        const understood = block.findIndex((x) => x.kind === 'translate' && x.id === id)
+        if (produces(e) && understood >= 0) expect(understood).toBeLessThan(i)
+      })
     }
   })
 
