@@ -48,6 +48,10 @@ Audio liegt nicht in diesem Repository. Die Aussprache kommt aus einer eigenen A
 
 Bis die Datenbank online ist, nutzt der Prototyp vorläufig die Wort-Aufnahmen der Momozì-Seite (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab) und setzt Sätze daraus zusammen; die App kennzeichnet das. Offline: Der Service Worker speichert abgespielte Dateien, `src/lib/offline.svelte.ts` lädt die Aussprache der nächsten Lektionen im Hintergrund vor (Logik aus Momozì).
 
+## Sprechen (Versuch)
+
+Unter Optionen → Versuche: Vorlage hören, nachsprechen, beide Aufnahmen nacheinander anhören. Bei ein- und zweisilbigen Wörtern misst die App die Tonhöhe direkt auf dem Gerät (YIN mit Pfadsuche, `src/lib/speech/pitch.ts`) und prüft die Form der Tonkurve mit festen Regeln (`src/lib/speech/tone-check.ts`) – ohne KI, ohne Netz, die Aufnahmen bleiben im Arbeitsspeicher. Laute prüft sie nicht. Wie treffsicher das ist, misst `scripts/speech/eval-tones.ts` an Aufnahmen mit bekanntem Ton (braucht ffmpeg).
+
 ## Lizenz
 
 Code: MIT (`LICENSE`). Daten: siehe `LICENSES.md` – die Wortdaten stehen wegen HanDeDict unter CC BY-SA.
