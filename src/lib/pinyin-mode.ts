@@ -55,7 +55,7 @@ export function secureWordCount(items: Iterable<MemoryItem>): number {
   return n
 }
 
-/** Kurzer Stand von „Automatisch“ für Optionen und das Zahnrad-Menü */
+/** Kurzer Stand von „Automatisch“ für die Optionen */
 export function autoStatus(lessonsDone: number, secureWords: number): string {
   if (lessonsDone < AUTO_AFTER_LESSONS) {
     const left = AUTO_AFTER_LESSONS - lessonsDone
@@ -63,6 +63,13 @@ export function autoStatus(lessonsDone: number, secureWords: number): string {
   }
   if (!secureWords) return 'Noch ist kein Wort sicher. Sicher ist ein Wort, wenn es in drei Runden richtig war.'
   return secureWords === 1 ? 'Gerade steht 1 Wort ohne Pinyin.' : `Gerade stehen ${secureWords} Wörter ohne Pinyin.`
+}
+
+/** Dasselbe knapp, für das Zahnrad-Fenster in Lektion und Leseansicht */
+export function autoStatusShort(lessonsDone: number, secureWords: number): string {
+  if (lessonsDone < AUTO_AFTER_LESSONS) return `Überall Pinyin, bis ${AUTO_AFTER_LESSONS} Lektionen geschafft sind`
+  if (!secureWords) return 'Noch kein Wort sicher'
+  return secureWords === 1 ? '1 Wort ohne Pinyin' : `${secureWords} Wörter ohne Pinyin`
 }
 
 /** Gespeicherte Stufe lesen. Früher gab es nur an und aus (showPinyin): an wird zu „Automatisch“, dem neuen Standard */
