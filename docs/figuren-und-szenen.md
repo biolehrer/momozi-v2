@@ -29,7 +29,7 @@ Weitere Personen:
 
 - 王老师 (Wáng lǎoshī): Lenas Chinesischlehrer, ein Mann.
 - 李女士 (Lǐ nǚshì): Frau Li, Pauls Kollegin im Krankenhaus.
-- Mitstudierende in Lenas Kurs kommen aus verschiedenen Ländern in Europa, Asien und Amerika (Lektion „Länder“) und bleiben ohne Namen. Einzige Ausnahme ist ein Mitstudent aus den USA, der mit Familiennamen auch Wang heißt; Herr Wang nennt ihn 王同学 (Geschichte „Wer ist Herr Wang?“).
+- Mitstudierende in Lenas Kurs kommen aus verschiedenen Ländern in Europa, Asien und Amerika (Lektion „Länder“) und bleiben ohne Namen. Einzige Ausnahme ist ein Mitstudent aus den USA, der mit Familiennamen auch Wang heißt (Geschichte „Zweimal Wang“).
 
 Sprachliches:
 
@@ -40,7 +40,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektionsnummern, die die App zeigt (Position im Pfad); Trainings, Geschichten und Podcasts zählen dabei nicht mit. Sie weichen ab Lektion 7 von den Kennungen in den Daten ab, weil die Lektionen „Länder“ (`h1-l06a`) und „Im Unterricht“ (`h1-l35a`) nachträglich eingefügt wurden.
+Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektionsnummern, die die App zeigt (Position im Pfad); Trainings, Geschichten, Gespräche und Podcasts zählen dabei nicht mit. Sie weichen ab Lektion 7 von den Kennungen in den Daten ab, weil die Lektionen „Länder“ (`h1-l06a`) und „Im Unterricht“ (`h1-l35a`) nachträglich eingefügt wurden.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -121,33 +121,42 @@ Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektio
 
 Die Tests am Ende der Einheiten (Lektionen 8, 14, 20, 25, 30, 34, 40, 45), die Trainings und der Abschlusstest (46) haben keine eigene Szene.
 
-## Geschichten und Podcasts
+## Geschichten, Gespräche und Podcasts
 
-Zwischen den Lektionen stehen kurze Geschichten (nur zum Lesen) und Podcasts (Xinyi und Haoran im Gespräch; das Audio kommt später, bis dahin zeigt der Pfad den Knoten ohne Inhalt). Format und Regeln: `docs/lerninhalte.md`, Abschnitt „Training, Geschichte, Gespräch und Podcast“. Jeder Text ist eine kleine, abgeschlossene Begebenheit mit den festen Figuren und spielt in derselben Welt wie die Lektionen davor.
+Zwischen den Lektionen stehen drei Arten kurzer Texte mit den festen Figuren. Sie spielen in derselben Welt wie die Lektionen davor und sind bewusst kurz und einfach. Format und Regeln: `docs/lerninhalte.md`, Abschnitt „Training, Geschichte, Gespräch und Podcast“.
+
+- Geschichten: kurze Erzähltexte nur zum Lesen, ohne Sprecherrollen und ohne wörtliche Rede, 3 bis 6 kurze Sätze und 2 Fragen. Je eine steht direkt vor dem Test jeder Einheit.
+- Gespräche: Rollenspiele in Alltagsszenen. Die Lernenden spielen Lena, das Gegenüber ist ein Mann, damit später eine Frauen- und eine Männerstimme sprechen. 5 bis 8 Zeilen, Lena spricht mindestens zwei davon, dazu 2 Fragen. Ein Gespräch steht hinter der Lektion, mit der die Wörter seiner Szene vollständig sind.
+- Podcasts: Xinyi und Haoran im Gespräch, höchstens 10 Zeilen und 2 Fragen, nur wenige je Stufe. Sie stehen nach einem Training.
+
+Gespräche und Podcasts werden vertont, sobald die Hauptstimme steht und die Männerstimme im selben Stil gebaut ist. Bis dahin sind die Gespräche nur zum Lesen da, und die Podcasts stehen als „kommt später“ im Pfad.
 
 | Nach Lektion | Text | Worum es geht |
 | --- | --- | --- |
-| 7 Länder | Geschichte „Wer ist Herr Wang?“ | Lenas erster Tag im Kurs: Sie hält einen Mitstudenten namens Wang für den Lehrer. |
-| 11 Meine Familie | Podcast „Große Schwester, kleiner Bruder“ | Xinyi und Haoran erzählen von ihren Familien und vergleichen, wer älter ist. |
-| 13 Wie viele? | Geschichte „Die zweite große Schwester“ | Lena besucht Xinyis Familie, und Xinyis kleiner Bruder fragt sie aus. |
-| 19 Im Zimmer | Geschichte „Treffpunkt Buchhandlung“ | Lena sucht die Buchhandlung, in der Xinyi wartet, und merkt: Es gibt zwei Supermärkte. |
-| 22 Ich möchte … | Podcast „Jiaozi oder Baozi?“ | Xinyi und Haoran reden übers Essen und bekommen Hunger. |
-| 24 Lecker! | Geschichte „Jiaozi oder Hamburger?“ | Abendessen bei Xinyis Familie: Der kleine Bruder will einen Hamburger, und Lena kommt aus Hamburg. |
-| 29 Mein Alltag | Geschichte „Ein früher Anruf“ | Lena steht pünktlich im Unterrichtsraum, doch es ist Samstag. |
-| 32 Kleidung | Podcast „Teuer oder billig?“ | Haoran trägt etwas Neues, und Xinyi erzählt, wo sie ihre Kleidung kauft. |
-| 33 Dinge und Tiere | Geschichte „Zweimal Katze“ | Lena und Xinyi handeln in einem kleinen Kleiderladen um zwei Kleidungsstücke mit Katzenmotiv. |
-| 39 Das Wetter | Geschichte „Ein Lied für Regentage“ | Regen statt Kino: Xinyi singt Lena ein chinesisches Lied vor. |
-| 42 Gerade jetzt | Podcast „Wie war dein Wochenende?“ | Haoran war krank und hat Paul im Krankenhaus gesehen, Xinyi war mit Lena im Kino. |
+| 7 Länder | Geschichte „Zweimal Wang“ | Lenas Lehrer heißt Wang, und ein Mitstudent aus den USA auch. |
+| 11 Meine Familie | Podcast „Große Schwester, kleiner Bruder“ | Xinyi und Haoran erzählen von ihren Familien. |
+| 13 Wie viele? | Geschichte „Zwei große Schwestern“ | Xinyis kleiner Bruder, seine große Schule und seine „deutsche große Schwester“ Lena. |
+| 18 Vorne und hinten | Gespräch „Nach dem Weg fragen“ | Lena fragt einen Passanten nach einer Buchhandlung vor dem Krankenhaus, und das Krankenhaus steht direkt hinter ihr. |
+| 19 Im Zimmer | Geschichte „Vorne oder hinten?“ | Lena und Xinyi warten aufeinander, jede in einer anderen Buchhandlung an der Uni. |
+| 22 Ich möchte … | Gespräch „Frühstück bestellen“ | Haoran holt das Frühstück und fragt Lena, was sie möchte. |
+| 24 Lecker! | Geschichte „Jiaozi statt Hamburger“ | Lena kommt aus Hamburg, isst aber lieber Jiaozi, am liebsten bei Xinyis Mutter. |
+| 29 Mein Alltag | Geschichte „Niemand da“ | Lena kommt pünktlich zum Unterricht, aber es ist Samstag. |
+| 33 Dinge und Tiere | Gespräch „Handeln im Kleiderladen“ | Lena handelt einen Verkäufer von 300 auf 150 Yuan herunter. |
+| 33 Dinge und Tiere | Geschichte „Hund, Katze, Bruder“ | Wer welches Tier hat; Xinyi hat keins, dafür einen kleinen Bruder. |
+| 38 Unterwegs | Gespräch „Mit dem Taxi“ | Der Taxifahrer erzählt, dass sein Sohn mit einer Deutschen befreundet ist, und ist Haorans Vater. |
+| 39 Das Wetter | Geschichte „Ein Lied für Regentage“ | Regen statt Kino: Xinyi singt, und Lena lernt mitzusingen. |
+| 42 Gerade jetzt | Podcast „Wie war dein Wochenende?“ | Haoran war krank, Xinyi war mit Lena im Kino. |
 | 44 Freunde und Familie | Geschichte „Ein Sonntag bei Paul“ | Lena sucht bei Paul ihr Handy, und Pauls Tochter spielt gerade damit. |
 
-Die Podcasts stehen nach dem Training, das auf die genannte Lektion folgt, die Geschichten direkt vor dem Test der Einheit.
+Die Podcasts stehen nach dem Training, das auf die genannte Lektion folgt; das Gespräch nach Lektion 22 ebenso.
 
 Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
 
 - Xinyi und Haoran machen zusammen einen kleinen Podcast für Chinesischlernende. Sie begrüßen mit 大家好 und fragen am Ende die Hörer, wie es bei ihnen ist.
-- Kinder sprechen junge Frauen wie Lena mit 姐姐 an; auch Paul nennt Lena vor seinen Kindern 丽娜姐姐.
+- Kinder sprechen junge Frauen wie Lena mit 姐姐 an; für Xinyis kleinen Bruder ist Lena seine „deutsche große Schwester“.
 - Xinyis kleiner Bruder geht auf eine große Grundschule mit 800 Kindern.
 - Lena hat freitags um acht Uhr Unterricht.
-- Lena isst lieber Jiaozi als Hamburger. Morgens isst sie gern Brot und trinkt Milch.
-- Xinyi kauft ihre Kleidung in kleinen, billigen Läden hinter der Uni. Haoran kauft auch mal teure Sachen. Er liebt Katzen.
-- Paul arbeitet manchmal auch am Sonntag. Lena verlegt öfter ihr Handy (Lektion 41 und Geschichte „Ein Sonntag bei Paul“).
+- Lena isst lieber Jiaozi als Hamburger. Morgens isst sie gern Brot und trinkt Milch (Lektion 23).
+- Xinyi hat kein Haustier.
+- Haorans Vater weiß von Lena, Haoran hat ihm von ihr erzählt.
+- Lena verlegt öfter ihr Handy (Lektion 41 und Geschichte „Ein Sonntag bei Paul“).
