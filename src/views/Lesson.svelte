@@ -1,8 +1,9 @@
 <script lang="ts">
   // Ein Teil einer Lektion (#/lektion?id=…), ein Training (#/lektion?id=h1-tr01: gemischte, etwas längere Runde zu den
-  // Lektionen davor), die freie Wiederholung (#/wiederholen) oder der Einstufungstest vor einem Sprung im Pfad
-  // (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine Sprechübungen, am Ende die
-  // Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
+  // Lektionen davor), das Training einer ganzen Einheit (#/lektion?einheit=…, empfohlen nach einem nicht bestandenen
+  // Abschlusstest; zählt wie eine Wiederholung), die freie Wiederholung (#/wiederholen) oder der Einstufungstest vor
+  // einem Sprung im Pfad (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine
+  // Sprechübungen, am Ende die Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
   // Dran ist der nächste offene Teil der Lektion (oder der aus teil=…, ab 1, wenn er schon offen ist); ist die Lektion
   // mit allen Teilen geschafft, eine gemischte Runde aus der ganzen Lektion.
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
@@ -52,8 +53,11 @@
   const index = isReview || isPlacement ? -1 : data.path.findIndex((l) => l.id === lessonId)
   const lesson = index >= 0 ? data.path[index] : undefined
   const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
+  /** Training einer ganzen Einheit: ihre neuen Lektionen */
+  const unitLessons = isReview || isPlacement || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
+  const unitTraining = unitLessons.length ? { number: unitLessons[0].unitNumber, title: unitLessons[0].unitTitle } : undefined
   /** Lektionen, die das Training übt */
-  const trained = training ? trainingLessons(data.steps, training) : []
+  const trained = training ? trainingLessons(data.steps, training) : unitLessons
   /** Einstufungstest: Einheit, zu der man springen will, und was der Sprung von hier aus überspringt */
   const goalStep = isPlacement ? data.steps.find((s) => s.unitId === route.query.get('ziel')) : undefined
   const goal = goalStep ? { id: goalStep.unitId, number: goalStep.unitNumber, title: goalStep.unitTitle } : undefined
@@ -61,7 +65,7 @@
   /** Einstufungstest: aus welcher Einheit jedes abgefragte Wort und jeder Satz stammt */
   let unitOf = new Map<string, string>()
   /** in der Farbe ihrer Einheit (freie Wiederholung: Grundfarbe) */
-  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number
+  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number ?? unitTraining?.number
   const tint = unit ? `tint ${unitHue(unit)}` : undefined
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
@@ -125,7 +129,7 @@
     if (placement) unitOf = placement.unitOf
     const planned = lesson
       ? planForLesson(data, index, items, Date.now(), check, seed, round)
-      : training
+      : training || unitTraining
         ? planForTraining(data, trained, check, seed)
         : isReview
           ? planForReview(data, reached(), items, Date.now(), check, seed)
@@ -255,6 +259,9 @@
       } else if (isPlacement) {
         const res = await finishPlacement(r)
         placed = { result: placementResult(r.first, unitOf, skipped), xp: res.xp }
+      } else if (unitTraining) {
+        const res = await finishReview(r)
+        finished = { title: 'Training geschafft!', xp: res.xp, correct: r.correct, answered: r.answered, streakStarted: !before }
       } else {
         const res = await finishReview(r)
         finished = { title: 'Wiederholung geschafft!', xp: res.xp, correct: r.correct, answered: r.answered, streakStarted: !before }
@@ -317,9 +324,11 @@
     ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 ? (round === 'mix' ? ' · Wiederholung' : ` · Teil ${round + 1} von ${totalParts}`) : ''}`
     : training
       ? `Training: ${lessonRange(trained) || 'gemischt'}`
-      : isPlacement
-        ? 'Einstufungstest'
-        : 'Wiederholen'
+      : unitTraining
+        ? `Training: Einheit ${unitTraining.number} · ${unitTraining.title}`
+        : isPlacement
+          ? 'Einstufungstest'
+          : 'Wiederholen'
   const asWord = (ex: Exercise) => (ex.kind === 'word-choice' ? data.words.get(ex.key) : undefined)
   const asSentence = (ex: Exercise) => (ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' ? data.sentences.get(ex.id) : undefined)
 </script>
@@ -333,7 +342,7 @@
   <div class="top">
     <button
       class="icon-btn"
-      aria-label={training ? 'Training schließen' : isReview ? 'Wiederholung schließen' : isPlacement ? 'Einstufungstest schließen' : 'Lektion schließen'}
+      aria-label={training || unitTraining ? 'Training schließen' : isReview ? 'Wiederholung schließen' : isPlacement ? 'Einstufungstest schließen' : 'Lektion schließen'}
       onclick={close}><Icon name="close" /></button
     >
     {#if finished || placed}
@@ -373,13 +382,13 @@
         <p>Diese Einheit gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
-    {:else if !lesson && !training && !isReview && !isPlacement}
+    {:else if !lesson && !training && !unitTraining && !isReview && !isPlacement}
       <div class="empty">
         <p>Diese Lektion gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if !session}
-      <p class="muted center loading">{training ? 'Training' : isPlacement ? 'Einstufungstest' : 'Lektion'} wird vorbereitet …</p>
+      <p class="muted center loading">{training || unitTraining ? 'Training' : isPlacement ? 'Einstufungstest' : 'Lektion'} wird vorbereitet …</p>
     {:else if !shown}
       <div class="empty">
         <p>
@@ -387,7 +396,7 @@
             ? 'Gerade gibt es nichts zu wiederholen. Mach zuerst eine Lektion.'
             : isPlacement
               ? 'Hier gibt es nichts abzufragen: Bis dahin ist keine Lektion mehr offen.'
-              : training
+              : training || unitTraining
               ? 'Für dieses Training gibt es noch keine Übungen.'
               : 'Diese Lektion hat noch keine Übungen.'}
         </p>
@@ -476,7 +485,7 @@
 
 {#if confirmExit}
   <Popup
-    title={training ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : isPlacement ? 'Test abbrechen?' : 'Lektion verlassen?'}
+    title={training || unitTraining ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : isPlacement ? 'Test abbrechen?' : 'Lektion verlassen?'}
     onclose={() => (confirmExit = false)}
   >
     <p>

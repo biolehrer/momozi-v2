@@ -43,6 +43,7 @@
     type PathUnitSteps,
   } from '../lib/content'
   import { course } from '../lib/course.svelte'
+  import { EXAM_MINUTES, examTaskCount } from '../lib/exam'
   import { isIconName, type IconName } from '../lib/icons'
   import { currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
@@ -224,6 +225,7 @@
 
   /** Kopfzeile im Fenster eines Knotens */
   function popupTitle(s: PathStep): string {
+    if (s.kind === 'test') return s.title
     if (!isNodeStep(s)) return `Lektion ${s.number} · ${s.title}`
     return `${KIND_NAMES[s.kind]} · ${s.kind === 'training' ? trainingLabel(s) : s.title}`
   }
@@ -242,6 +244,7 @@
   function startLabel(s: PathStep, st: StepState): string {
     const total = totalOf(s)
     const n = partsOf(s)
+    if (s.kind === 'test') return st === 'done' ? 'Noch einmal ablegen' : 'Zur Prüfung'
     if (s.kind === 'geschichte' || s.kind === 'gespraech') return again(s, st) ? 'Noch einmal lesen' : 'Lesen'
     if (again(s, st)) return s.kind === 'neu' ? 'Wiederholen' : 'Noch einmal üben'
     if (total === 1) return 'Starten'
@@ -448,6 +451,14 @@
   <Popup title={popupTitle(l)} sheet onclose={() => (open = null)}>
     <!-- Teile und Start-Knopf in der Farbe der Einheit -->
     <div class="tint {unitHue(l.unitNumber)}">
+      {#if l.kind === 'test'}
+        <!-- klar als längere Prüfung erkennbar, nicht als schnelle Lektion (Startseite: views/Exam.svelte) -->
+        <p class="exam-facts">
+          <Icon name="trophy" size={18} /><span
+            >{@render dotted(['Prüfung', `${examTaskCount((data.readings.get(l.level) ?? []).length > 0)} Aufgaben`, `etwa ${EXAM_MINUTES} Minuten`])}</span
+          >
+        </p>
+      {/if}
       {#if l.goal}<p class="goal">{l.goal}</p>{/if}
       {#if total > 1}
         <div class="pop-parts">
@@ -1027,6 +1038,18 @@
   .goal {
     margin: 2px 0 0;
     line-height: 1.45;
+  }
+  .exam-facts {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 8px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .exam-facts :global(svg) {
+    flex: none;
   }
   .pop-parts {
     display: flex;

@@ -11,12 +11,13 @@ export type StepState = LessonState | 'soon'
 
 /**
  * XP, wenn ein Teil einer Lektion zum ersten Mal geschafft ist (eine Lektion ohne Teile ist ein Teil), ebenso für
- * Training, Geschichte, Gespräch und Podcast
+ * Training, Geschichte, Gespräch und Podcast. Der Abschlusstest einer Stufe (lib/exam.ts) bringt sie, wenn er bestanden
+ * ist.
  */
 export const LESSON_XP: Readonly<Record<LessonKind | NodeKind, number>> = {
   neu: 10,
   wiederholung: 10,
-  test: 20,
+  test: 100,
   training: 10,
   geschichte: 10,
   gespraech: 10,

@@ -1,9 +1,11 @@
 // Lernstand im Lernpfad: geschaffte Teile und abgeschlossene Lektionen, Lernkartei (wie sicher Wörter und Sätze
 // sitzen) und Lernprotokoll – alles in IndexedDB (lib/db.ts). Die Rechenlogik steht in progress.ts und memory.ts.
-// Dazu das Sprungziel: die Einheit, zu der man zuletzt vorgesprungen ist (lib/placement.ts), im Speicher „meta“.
+// Dazu das Sprungziel: die Einheit, zu der man zuletzt vorgesprungen ist (lib/placement.ts), und beim Abschlusstest
+// (lib/exam.ts) der angefangene Versuch und der Lesetext des letzten Versuchs, alles im Speicher „meta“.
 // Prototyp: Der Lernstand darf bei größeren Umbauten verloren gehen.
 import type { PathLesson, PathNodeEntry } from './content'
-import { db, getMeta } from './db'
+import { db, getMeta, plain } from './db'
+import type { ExamState } from './exam'
 import { isDue, rememberResult, type ItemId, type MemoryItem } from './memory'
 import { finishPart, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
@@ -160,7 +162,49 @@ export async function finishPlacement(r: RoundResult): Promise<{ xp: number }> {
   return { xp: REVIEW_XP }
 }
 
-/** Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie, Sprung); Einstellungen bleiben */
+/** Schlüssel im Speicher „meta“: angefangener Versuch eines Abschlusstests und Lesetext seines letzten Versuchs */
+const EXAM_KEY = 'exam:'
+const EXAM_LAST_KEY = 'exam-last:'
+/** alle Schlüssel, die mit `prefix` beginnen */
+const startingWith = (prefix: string) => IDBKeyRange.bound(prefix, `${prefix}\uffff`)
+
+/** Abschlusstest `lessonId`: der gespeicherte Versuch (ungeprüft, lib/exam.ts resumable) und der letzte Lesetext */
+export async function loadExam(lessonId: string): Promise<{ state: unknown; lastReading?: string }> {
+  const [state, last] = await Promise.all([getMeta<unknown>(EXAM_KEY + lessonId), getMeta<unknown>(EXAM_LAST_KEY + lessonId)])
+  return { state, ...(typeof last === 'string' ? { lastReading: last } : {}) }
+}
+
+/** angefangenen Versuch speichern (nach dem Start und nach jeder Antwort), damit man nach einer Pause weitermacht */
+export async function saveExam(state: ExamState) {
+  await (await db()).put('meta', plain(state), EXAM_KEY + state.lesson)
+}
+
+/** angefangenen Versuch verwerfen (neu anfangen) */
+export async function dropExam(lessonId: string) {
+  await (await db()).delete('meta', EXAM_KEY + lessonId)
+}
+
+/**
+ * Abschlusstest abgegeben (lib/exam.ts, examResult): Bestanden ist die Testlektion geschafft, beim ersten Mal mit
+ * LESSON_XP.test, danach mit der Hälfte; nicht bestanden gibt es XP wie für eine Wiederholung. Die Antworten zu Wörtern
+ * und Sätzen (examAnswers) kommen in jedem Fall in die Lernkartei, Fehler also bald zur Wiederholung. Der Versuch wird
+ * gelöscht, sein Lesetext gemerkt (beim nächsten Versuch kommt ein anderer).
+ */
+export async function finishExam(lesson: PathLesson, passed: boolean, r: RoundResult, reading?: string): Promise<{ xp: number; fresh: boolean }> {
+  const res = passed ? finishPart(lessons.get(lesson.id), lesson, 0, Date.now()) : undefined
+  const xp = res?.xp ?? REVIEW_XP
+  await save(r, { kind: 'pruefung', lessonId: lesson.id, xp }, res?.record)
+  const d = await db()
+  const tx = d.transaction('meta', 'readwrite')
+  await Promise.all([
+    tx.store.delete(EXAM_KEY + lesson.id),
+    ...(reading ? [tx.store.put(reading, EXAM_LAST_KEY + lesson.id)] : []),
+    tx.done,
+  ])
+  return { xp, fresh: !!res?.fresh }
+}
+
+/** Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie, Sprung, Abschlusstests); Einstellungen bleiben */
 export async function resetProgress() {
   const d = await db()
   const tx = d.transaction(['lessons', 'items', 'activity', 'days', 'meta'], 'readwrite')
@@ -170,6 +214,8 @@ export async function resetProgress() {
     tx.objectStore('activity').clear(),
     tx.objectStore('days').clear(),
     tx.objectStore('meta').delete('jump'),
+    tx.objectStore('meta').delete(startingWith(EXAM_KEY)),
+    tx.objectStore('meta').delete(startingWith(EXAM_LAST_KEY)),
     tx.done,
   ])
   lessons = new Map()

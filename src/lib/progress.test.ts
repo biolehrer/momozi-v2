@@ -77,7 +77,8 @@ describe('XP und Stufen', () => {
   it('Wiederholen bringt halbe XP', () => {
     expect(lessonXp('neu', false)).toBe(10)
     expect(lessonXp('neu', true)).toBe(5)
-    expect(lessonXp('test', true)).toBe(10)
+    expect(lessonXp('test', false)).toBe(100)
+    expect(lessonXp('test', true)).toBe(50)
   })
   const done = (id: string): [string, LessonProgress] => [id, { lessonId: id, level: 1, xp: 10, doneAt: 1, lastAt: 1, count: 1 }]
   it('Stand je Stufe aus den abgeschlossenen Lektionen', () => {
@@ -138,12 +139,12 @@ describe('Teile einer Lektion', () => {
     expect(mix).toMatchObject({ xp: 5, fresh: false, done: 3, complete: true })
     expect(mix.record).toMatchObject({ xp: 15, doneAt: 50, lastAt: 400, count: 2 })
   })
-  it('Lektion ohne Teile: ein Teil, wie bisher', () => {
+  it('Lektion ohne Teile (etwa der Abschlusstest): ein Teil, wie bisher', () => {
     const one = { id: 'l2', level: 1, kind: 'test' as const }
     const a = finishPart(undefined, one, 0, 100)
-    expect(a).toMatchObject({ xp: 20, fresh: true, complete: true })
+    expect(a).toMatchObject({ xp: 100, fresh: true, complete: true })
     expect(a.record.doneAt).toBe(100)
-    expect(finishPart(a.record, one, 'mix', 200)).toMatchObject({ xp: 10, fresh: false })
+    expect(finishPart(a.record, one, 'mix', 200)).toMatchObject({ xp: 50, fresh: false })
   })
 })
 
