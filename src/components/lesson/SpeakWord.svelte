@@ -1,9 +1,10 @@
 <script lang="ts">
   // Sprechübung in der Lektion (lib/lesson/speak.ts): ein Wort hören und nachsprechen. Die App prüft auf dem Gerät Ton,
   // groben Laut und Hauch (lib/speech/word-check.ts, Urteil lessonOk: bei Zweisilbern zählt nur die erste Silbe).
-  // Nichts davon zählt als Fehler. Unten links „Gerade nicht“ (blendet Sprechübungen eine Weile aus), rechts „Weiter“:
-  // erst aktiv, wenn das Wort passte (grün mit Häkchen), nach dem zweiten Fehlversuch zurückhaltend grau als „Trotzdem
-  // weiter“, damit Weitergehen nicht wie ein Erfolg aussieht. Die Rückmeldung ist je Befund eine kurze Zeile; war der
+  // Nichts davon zählt als Fehler, und sprechen darf man so oft man will: Das Mikrofon wird nie gesperrt, es zählt der
+  // letzte Versuch. Unten links „Gerade nicht“ (blendet Sprechübungen eine Weile aus), rechts „Weiter“: erst aktiv, wenn
+  // das Wort passte (grün mit Häkchen), nach dem zweiten Fehlversuch zusätzlich als Ausweg zurückhaltend grau als
+  // „Trotzdem weiter“, damit Weitergehen nicht wie ein Erfolg aussieht. Die Rückmeldung ist je Befund eine kurze Zeile; war der
   // Ton falsch oder unklar, zeigt ab dann die Tonhöhen-Grafik die eigene Kurve über der Soll-Kurve (vorher nicht, das
   // wäre beim ersten Versuch zu viel). Die Aufnahme bleibt im Arbeitsspeicher.
   // Pinyin nach der Pinyin-Stufe wie bei den Wortabfragen, nach dem ersten Versuch immer.
@@ -41,7 +42,7 @@
   /** Klangbild der Vorlage für den Lautvergleich (nur Einsilber) */
   let reference: Features | null = null
   let check = $state.raw<WordCheck | null>(null)
-  /** bewertete Versuche */
+  /** bewertete Versuche (ab SPEAK_TRIES gibt es „Trotzdem weiter“) */
   let tries = $state(0)
   /** letzter Versuch ohne Urteil: nichts gehört oder zu kurz */
   let missed = $state<'silent' | 'short' | null>(null)
@@ -94,7 +95,6 @@
       stopRecording()
       return
     }
-    if (finished) return
     missed = null
     const take = await record({ silence: 0.6, max: 4, timeout: 6 })
     if (!take) {
@@ -200,7 +200,6 @@
       class="mic"
       class:recording={listening}
       style:--level={mic.level}
-      disabled={finished}
       onclick={onMic}
       aria-label={listening ? 'Aufnahme beenden' : tries ? 'Noch einmal sprechen' : 'Sprechen'}
     >

@@ -1,8 +1,9 @@
 // Lehrplan zum Nachlesen (Optionen → Lehrplan): was in welcher Einheit und Lektion drankommt, mit Ziel, Szene, neuen
 // Wörtern und Grammatik. Erzeugt aus dem Lernpfad, damit die Übersicht nicht veraltet. Sie zeigt nur, was die App
 // auch sonst zeigt: geprüfte Lektionen (buildPath), geprüfte Grammatikpunkte und Wörter aus den geprüften Listen.
+// Dazu die Kurzübersicht einer Einheit (unitOverview) für das kleine Fenster beim Tipp auf ihren Kopf im Lernpfad.
 // Reine Rechenlogik ohne Svelte-Zustand.
-import { insertKind, newWordsOf, partCount, unitsOf, type GrammarPoint, type PathLesson } from './content.ts'
+import { insertKind, isNodeStep, newWordsOf, partCount, unitsOf, type GrammarPoint, type PathLesson, type PathStep } from './content.ts'
 
 export interface SyllabusLesson {
   lesson: PathLesson
@@ -84,4 +85,63 @@ export function syllabus(
       culture,
     }
   })
+}
+
+/**
+ * Kurzübersicht einer Einheit: Umfang, was außer den Lektionen kommt, eigener Stand. Kein ganzer Lehrplan; was man
+ * inhaltlich lernt, steht als Text an der Einheit (Unit.goal), nicht als Liste der Lektionstitel.
+ */
+export interface UnitOverview {
+  /** Umfang: „5 Lektionen“, „41 neue Wörter“, „4 Grammatikpunkte“, „1 Kultur-Einschub“ (was fehlt, entfällt) */
+  facts: string[]
+  /** weitere Schritte nach Art: „2 Trainings“, „1 Geschichte“, „1 Gespräch“, „1 Test“, „1 Abschlusstest“ */
+  extras: string[]
+  /** neue Lektionen der Einheit und wie viele davon geschafft sind */
+  lessons: number
+  done: number
+  /** alle Schritte der Einheit geschafft (Podcasts ohne Aufnahme zählen nicht) */
+  complete: boolean
+}
+
+/** weitere Schritte einer Einheit in dieser Reihenfolge, mit Einzahl und Mehrzahl */
+const EXTRAS: readonly [PathStep['kind'], string, string][] = [
+  ['training', 'Training', 'Trainings'],
+  ['geschichte', 'Geschichte', 'Geschichten'],
+  ['gespraech', 'Gespräch', 'Gespräche'],
+  ['podcast', 'Podcast', 'Podcasts'],
+  ['wiederholung', 'Test', 'Tests'],
+  ['test', 'Abschlusstest', 'Abschlusstests'],
+]
+
+/**
+ * Kurzübersicht einer Einheit aus ihren Schritten im Pfad (unitStepsOf). Gezählt wird nur, was die App kennt (wie im
+ * Lehrplan); Podcasts ohne Aufnahme (`soon`) fehlen, wie sie auch nichts aufhalten.
+ */
+export function unitOverview(
+  steps: readonly PathStep[],
+  done: ReadonlySet<string>,
+  words: ReadonlyMap<string, unknown>,
+  grammar: GrammarTitles,
+): UnitOverview {
+  const real = steps.filter((s) => !(isNodeStep(s) && s.soon))
+  const lessons = real.filter((s): s is PathLesson => s.kind === 'neu')
+  const entries = lessons.map((l) => lessonEntry(l, words, grammar))
+  const ws = new Set(entries.flatMap((e) => e.words)).size
+  const ids = entries.flatMap((e) => e.grammar)
+  const culture = ids.filter((id) => isCulture(grammar, id)).length
+  const facts = [count(lessons.length, 'Lektion', 'Lektionen')]
+  if (ws) facts.push(count(ws, 'neues Wort', 'neue Wörter'))
+  if (ids.length > culture) facts.push(count(ids.length - culture, 'Grammatikpunkt', 'Grammatikpunkte'))
+  if (culture) facts.push(count(culture, 'Kultur-Einschub', 'Kultur-Einschübe'))
+  const extras = EXTRAS.flatMap(([kind, one, many]) => {
+    const n = real.filter((s) => s.kind === kind).length
+    return n ? [count(n, one, many)] : []
+  })
+  return {
+    facts,
+    extras,
+    lessons: lessons.length,
+    done: lessons.filter((l) => done.has(l.id)).length,
+    complete: real.length > 0 && real.every((s) => done.has(s.id)),
+  }
 }

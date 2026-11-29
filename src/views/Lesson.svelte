@@ -1,6 +1,8 @@
 <script lang="ts">
   // Ein Teil einer Lektion (#/lektion?id=…), ein Training (#/lektion?id=h1-tr01: gemischte, etwas längere Runde zu den
-  // Lektionen davor) oder die freie Wiederholung (#/wiederholen) als Vollbild ohne Tab-Leiste.
+  // Lektionen davor), die freie Wiederholung (#/wiederholen) oder der Einstufungstest vor einem Sprung im Pfad
+  // (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine Sprechübungen, am Ende die
+  // Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
   // Dran ist der nächste offene Teil der Lektion (oder der aus teil=…, ab 1, wenn er schon offen ist); ist die Lektion
   // mit allen Teilen geschafft, eine gemischte Runde aus der ganzen Lektion.
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
@@ -19,6 +21,7 @@
   import Gap from '../components/lesson/Gap.svelte'
   import GrammarCard from '../components/lesson/GrammarCard.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
+  import PlacementDone from '../components/lesson/PlacementDone.svelte'
   import SpeakWord from '../components/lesson/SpeakWord.svelte'
   import Translate from '../components/lesson/Translate.svelte'
   import WordChoice from '../components/lesson/WordChoice.svelte'
@@ -29,12 +32,13 @@
   import { lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
   import type { Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
-  import { planForLesson, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
+  import { planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
   import { missedWords } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
-  import { levelSummaries, partsDone } from '../lib/progress'
-  import { doneLessons, finishLesson, finishNode, finishReview, progress } from '../lib/progress.svelte'
+  import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
+  import { levelSummaries, nextLesson, partsDone, stepStates } from '../lib/progress'
+  import { doneLessons, finishLesson, finishNode, finishPlacement, finishReview, jumpTo, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom } from '../lib/rng'
   import { pauseSpeaking, speakingNow } from '../lib/speak.svelte'
   import { back, go, route } from '../lib/router.svelte'
@@ -43,14 +47,21 @@
 
   const data = course.data!
   const isReview = route.path === '/wiederholen'
-  const lessonId = route.query.get('id') ?? ''
-  const index = isReview ? -1 : data.path.findIndex((l) => l.id === lessonId)
+  const isPlacement = route.path === '/einstufung'
+  const lessonId = isPlacement ? '' : (route.query.get('id') ?? '')
+  const index = isReview || isPlacement ? -1 : data.path.findIndex((l) => l.id === lessonId)
   const lesson = index >= 0 ? data.path[index] : undefined
   const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
   /** Lektionen, die das Training übt */
   const trained = training ? trainingLessons(data.steps, training) : []
+  /** Einstufungstest: Einheit, zu der man springen will, und was der Sprung von hier aus überspringt */
+  const goalStep = isPlacement ? data.steps.find((s) => s.unitId === route.query.get('ziel')) : undefined
+  const goal = goalStep ? { id: goalStep.unitId, number: goalStep.unitNumber, title: goalStep.unitTitle } : undefined
+  const skipped = goal ? placementUnits(goal.id) : []
+  /** Einstufungstest: aus welcher Einheit jedes abgefragte Wort und jeder Satz stammt */
+  let unitOf = new Map<string, string>()
   /** in der Farbe ihrer Einheit (freie Wiederholung: Grundfarbe) */
-  const unit = lesson?.unitNumber ?? training?.unitNumber
+  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number
   const tint = unit ? `tint ${unitHue(unit)}` : undefined
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
@@ -76,17 +87,24 @@
     parts?: { done: number; total: number }
     next?: { label: string; go: () => void }
   } | null>(null)
+  /** Ende des Einstufungstests: Ergebnis und Wahl, wohin es geht */
+  let placed = $state.raw<{ result: PlacementResult; xp: number } | null>(null)
   let confirmExit = $state(false)
   /** Zahnrad-Fenster offen: Tasten gehören ihm */
   let menuOpen = $state(false)
   let saving = $state(false)
   let error = $state('')
 
-  /** Stelle der nächsten offenen Lektion im Pfad */
+  /** Stelle der nächsten offenen Lektion im Pfad (nach einem Sprung: ab der Einheit, zu der man gesprungen ist) */
   function reached(): number {
+    return nextLesson(data.path, doneLessons(), Math.max(0, unitStart(data.path, progress.jump)))
+  }
+
+  /** Was ein Sprung zur Einheit `target` vom nächsten Schritt im Pfad aus überspringt */
+  function placementUnits(target: string) {
     const done = doneLessons()
-    const i = data.path.findIndex((l) => !done.has(l.id))
-    return i < 0 ? data.path.length : i
+    const states = stepStates(data.steps, done, false, unitStart(data.steps, progress.jump))
+    return skippedUnits(data.steps, done, states.indexOf('current'), target)
   }
 
   async function waitForAudio(ms: number) {
@@ -103,16 +121,20 @@
     }
     const items = [...progress.items.values()]
     const seed = seedFrom(`${lessonId}:${Date.now()}`)
+    const placement = isPlacement ? planForPlacement(data, skipped, check, seed) : undefined
+    if (placement) unitOf = placement.unitOf
     const planned = lesson
       ? planForLesson(data, index, items, Date.now(), check, seed, round)
       : training
         ? planForTraining(data, trained, check, seed)
         : isReview
           ? planForReview(data, reached(), items, Date.now(), check, seed)
-          : []
-    // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen)
-    const plan = speakingNow() ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
-    session = startSession(plan)
+          : (placement?.plan ?? [])
+    // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest
+    const plan =
+      speakingNow() && !isPlacement ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
+    // Einstufungstest: Fehler kommen nicht noch einmal, gewertet wird ohnehin nur der erste Versuch
+    session = isPlacement ? startSession(plan, 0) : startSession(plan)
     shown = currentEntry(session) ?? null
     preloadAhead()
   })
@@ -230,6 +252,9 @@
           level: levelSummaries(data.path, progress.lessons, [training.level], data.nodes)[0],
           next: nextStep(training.id),
         }
+      } else if (isPlacement) {
+        const res = await finishPlacement(r)
+        placed = { result: placementResult(r.first, unitOf, skipped), xp: res.xp }
       } else {
         const res = await finishReview(r)
         finished = { title: 'Wiederholung geschafft!', xp: res.xp, correct: r.correct, answered: r.answered, streakStarted: !before }
@@ -242,9 +267,29 @@
   }
 
   function close() {
-    if (finished || !session || session.done === 0) leave()
+    if (finished || placed || !session || session.done === 0) leave()
     else confirmExit = true
   }
+
+  /** Einstufungstest: zur Einheit `unitId` springen (Antworten zum Übersprungenen in die Lernkartei) oder bleiben */
+  async function choose(unitId: string | null) {
+    if (!session || saving) return
+    saving = true
+    try {
+      if (unitId) await jumpTo(unitId, skippedAnswers(session.first, unitOf, skipped, unitId))
+      leave()
+    } catch (e) {
+      error = e instanceof Error ? e.message : String(e)
+    } finally {
+      saving = false
+    }
+  }
+
+  /** Einstufungstest nicht bestanden: Einheit, ab der man lernen sollte, und ob man dort schon ist */
+  const suggested = $derived(placed?.result.suggest ? skipped.find((u) => u.id === placed?.result.suggest) : undefined)
+  const suggestedHere = $derived(
+    !!suggested && unitStart(data.steps, suggested.id) <= stepStates(data.steps, doneLessons(), false, unitStart(data.steps, progress.jump)).indexOf('current'),
+  )
 
   function leave() {
     stopAudio()
@@ -272,7 +317,9 @@
     ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 ? (round === 'mix' ? ' · Wiederholung' : ` · Teil ${round + 1} von ${totalParts}`) : ''}`
     : training
       ? `Training: ${lessonRange(trained) || 'gemischt'}`
-      : 'Wiederholen'
+      : isPlacement
+        ? 'Einstufungstest'
+        : 'Wiederholen'
   const asWord = (ex: Exercise) => (ex.kind === 'word-choice' ? data.words.get(ex.key) : undefined)
   const asSentence = (ex: Exercise) => (ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' ? data.sentences.get(ex.id) : undefined)
 </script>
@@ -284,10 +331,12 @@
 <div class={tint} style:display="contents">
 <div class="lesson">
   <div class="top">
-    <button class="icon-btn" aria-label={training ? 'Training schließen' : isReview ? 'Wiederholung schließen' : 'Lektion schließen'} onclick={close}
-      ><Icon name="close" /></button
+    <button
+      class="icon-btn"
+      aria-label={training ? 'Training schließen' : isReview ? 'Wiederholung schließen' : isPlacement ? 'Einstufungstest schließen' : 'Lektion schließen'}
+      onclick={close}><Icon name="close" /></button
     >
-    {#if finished}
+    {#if finished || placed}
       <div class="grow"></div>
     {:else}
       <div
@@ -309,19 +358,36 @@
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
     {:else if finished}
       <Done {...finished} onclose={leave} />
-    {:else if !lesson && !training && !isReview}
+    {:else if placed && goal}
+      <PlacementDone
+        result={placed.result}
+        target={goal}
+        suggest={suggested}
+        here={suggestedHere}
+        xp={placed.xp}
+        busy={saving}
+        onchoose={(u) => void choose(u)}
+      />
+    {:else if isPlacement && !goal}
+      <div class="empty">
+        <p>Diese Einheit gibt es nicht (mehr).</p>
+        <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
+      </div>
+    {:else if !lesson && !training && !isReview && !isPlacement}
       <div class="empty">
         <p>Diese Lektion gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if !session}
-      <p class="muted center loading">{training ? 'Training' : 'Lektion'} wird vorbereitet …</p>
+      <p class="muted center loading">{training ? 'Training' : isPlacement ? 'Einstufungstest' : 'Lektion'} wird vorbereitet …</p>
     {:else if !shown}
       <div class="empty">
         <p>
           {isReview
             ? 'Gerade gibt es nichts zu wiederholen. Mach zuerst eine Lektion.'
-            : training
+            : isPlacement
+              ? 'Hier gibt es nichts abzufragen: Bis dahin ist keine Lektion mehr offen.'
+              : training
               ? 'Für dieses Training gibt es noch keine Übungen.'
               : 'Diese Lektion hat noch keine Übungen.'}
         </p>
@@ -409,8 +475,15 @@
 </div>
 
 {#if confirmExit}
-  <Popup title={training ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : 'Lektion verlassen?'} onclose={() => (confirmExit = false)}>
-    <p>Dein Fortschritt in dieser Runde geht verloren. Bereits abgeschlossene Lektionen bleiben erhalten.</p>
+  <Popup
+    title={training ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : isPlacement ? 'Test abbrechen?' : 'Lektion verlassen?'}
+    onclose={() => (confirmExit = false)}
+  >
+    <p>
+      {isPlacement
+        ? 'Der Test wird nicht gewertet, und du bleibst im Lernpfad, wo du bist.'
+        : 'Dein Fortschritt in dieser Runde geht verloren. Bereits abgeschlossene Lektionen bleiben erhalten.'}
+    </p>
     <div class="actions">
       <button class="btn" onclick={leave}>Verlassen</button>
       <button class="btn primary" onclick={() => (confirmExit = false)}>Weiterlernen</button>

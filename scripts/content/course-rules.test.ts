@@ -105,7 +105,7 @@ describe('isPermutationOf', () => {
 
 // --- ein kleiner, korrekter Kurs, den die Tests gezielt kaputt machen
 interface Course {
-  lessons: { level: number; units: { id: string; title: string; icon?: unknown; lessons: Record<string, unknown>[] }[] }
+  lessons: { level: number; units: { id: string; title: string; icon?: unknown; goal?: unknown; lessons: Record<string, unknown>[] }[] }
   sentences: { level: number; sentences: Record<string, unknown>[] }
   grammar: { level: number; grammar: Record<string, unknown>[] }
   extra: { reviewed?: unknown; words: Record<string, unknown>[] }
@@ -257,6 +257,18 @@ describe('checkCourse', () => {
     expectProblem(c, 'icon: Symbol „schale“ gibt es nicht')
     c.lessons.units[0].icon = 'toString'
     expectProblem(c, 'icon: Symbol „toString“ gibt es nicht')
+  })
+
+  it('Lernziel einer Einheit: optional, deutscher Text, höchstens 160 Zeichen', () => {
+    const c = course()
+    c.lessons.units[0].goal = 'Du lernst, Leute zu begrüßen, dich vorzustellen und nach dem Namen zu fragen.'
+    expect(run(c).problems).toEqual([])
+    c.lessons.units[0].goal = 'Du lernst  begrüßen.'
+    expectProblem(c, 'goal: doppelte Leerzeichen')
+    c.lessons.units[0].goal = 'Du lernst '.repeat(17).trim()
+    expectProblem(c, 'goal ist länger als 160 Zeichen')
+    c.lessons.units[0].goal = 3
+    expectProblem(c, 'goal ist kein Text')
   })
 
   it('Szene: optional, deutscher Text, höchstens 100 Zeichen', () => {

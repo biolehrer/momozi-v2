@@ -684,6 +684,35 @@ export function planTraining(set: TrainingSet, ctx: PlanContext, seconds = TRAIN
   return fill(slots, seconds, true, ctx.rng)
 }
 
+/** Wortabfragen im Einstufungstest: Zeichen lesen und Gehörtes erkennen im Wechsel */
+const PLACEMENT_WORD_MODES = ['zh-de', 'audio-zh'] as const
+
+/**
+ * Einstufungstest vor einem Sprung im Pfad (lib/placement.ts): je Gruppe (übersprungene Einheit) ihre Wörter und
+ * Sätze, Gruppe für Gruppe, damit die Auswertung sieht, ab welcher Einheit es hakt. Wörter erkennen (Zeichen lesen,
+ * Gehörtes erkennen im Wechsel), Sätze im Wechsel verstehen und selbst bauen (Wörter ganz); in jeder Gruppe Wort und
+ * Satz abwechselnd, ein Wort vorneweg. Liefert die Übungen je Gruppe.
+ */
+export function planPlacement(groups: readonly ReviewSet[], ctx: PlanContext): Exercise[][] {
+  let w = 0
+  let n = 0
+  return groups.map((g) => {
+    const words = g.words
+      .filter((k) => ctx.word(k) && !ctx.isName(k))
+      .map((k) => wordChoice(k, PLACEMENT_WORD_MODES[w++ % PLACEMENT_WORD_MODES.length], ctx))
+    const sentences = g.sentences
+      .map(ctx.sentence)
+      .filter((s): s is Sentence => !!s)
+      .map((s) => (n++ % 2 ? build(s, 'de', ctx) : translate(s, 'zh', ctx)))
+    const out: Exercise[] = []
+    for (let i = 0; i < Math.max(words.length, sentences.length); i++) {
+      if (words[i]) out.push(words[i])
+      if (sentences[i]) out.push(sentences[i])
+    }
+    return out
+  })
+}
+
 /**
  * Übungen ohne neue Inhalte: Wiederholungs- und Testlektionen ohne Teile, freie Wiederholung im Pfad. `extra` sind
  * zusätzlich ausgewählte Elemente (Lernkartei); `size` begrenzt die Zahl der Übungen.

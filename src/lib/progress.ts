@@ -101,20 +101,21 @@ export function lessonStates(path: readonly PathLesson[], done: ReadonlySet<stri
 /**
  * Zustand jedes Schritts im Pfad (Lektionen und Knoten in Pfad-Reihenfolge). Dran ist der erste offene Schritt hinter
  * dem letzten geschafften; davor Ausgelassenes bleibt frei (etwa ein Training, das es beim Lernen noch nicht gab).
- * Alles danach ist gesperrt, außer im Testmodus (`unlockAll`). Knoten, die es noch nicht gibt (`soon`), halten nichts
- * auf.
+ * Ebenso nach einem Sprung (`start`: Stelle des ersten Schritts der Einheit, zu der man vorgesprungen ist,
+ * placement.ts): Alles davor bleibt frei, dran ist der erste offene Schritt ab dort. Alles danach ist gesperrt, außer im
+ * Testmodus (`unlockAll`). Knoten, die es noch nicht gibt (`soon`), halten nichts auf.
  */
-export function stepStates(steps: readonly { id: string; soon?: boolean }[], done: ReadonlySet<string>, unlockAll = false): StepState[] {
-  let last = -1
+export function stepStates(steps: readonly { id: string; soon?: boolean }[], done: ReadonlySet<string>, unlockAll = false, start = -1): StepState[] {
+  let last = start - 1
   steps.forEach((s, i) => {
-    if (done.has(s.id)) last = i
+    if (done.has(s.id)) last = Math.max(last, i)
   })
   const current = steps.findIndex((s, i) => i > last && !s.soon && !done.has(s.id))
   return steps.map((s, i) => {
     if (s.soon) return 'soon'
     if (done.has(s.id)) return 'done'
     if (i === current) return 'current'
-    return i < last || unlockAll ? 'open' : 'locked'
+    return i <= last || unlockAll ? 'open' : 'locked'
   })
 }
 
@@ -155,7 +156,16 @@ export function levelSummaries(
   })
 }
 
-/** Stufe, in der man gerade lernt: die der nächsten Lektion, sonst die der letzten */
-export function currentLevel(path: readonly PathLesson[], done: ReadonlySet<string>): number {
-  return (path.find((l) => !done.has(l.id)) ?? path[path.length - 1])?.level ?? 1
+/**
+ * Stelle der nächsten offenen Lektion im Pfad (ab `from`, nach einem Sprung die erste Lektion der Zieleinheit); alle
+ * geschafft: Länge des Pfads
+ */
+export function nextLesson(path: readonly PathLesson[], done: ReadonlySet<string>, from = 0): number {
+  const i = path.findIndex((l, k) => k >= from && !done.has(l.id))
+  return i < 0 ? path.length : i
+}
+
+/** Stufe, in der man gerade lernt: die der nächsten Lektion (ab `from`, siehe nextLesson), sonst die der letzten */
+export function currentLevel(path: readonly PathLesson[], done: ReadonlySet<string>, from = 0): number {
+  return (path[nextLesson(path, done, from)] ?? path[path.length - 1])?.level ?? 1
 }

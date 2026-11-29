@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { buildNodes, buildPath, isReviewed, knownBefore, sentencesBefore, type LessonFile, type Lesson, type PathNodeEntry } from './content'
-import { currentLevel, finishPart, lessonStates, lessonXp, levelSummaries, partsDone, stepStates } from './progress'
+import { currentLevel, finishPart, lessonStates, lessonXp, levelSummaries, nextLesson, partsDone, stepStates } from './progress'
 import type { LessonProgress } from './types'
 
 const R = { by: 'Claude', date: '2026-11-28' }
@@ -100,6 +100,14 @@ describe('XP und Stufen', () => {
     expect(currentLevel(path, new Set())).toBe(1)
     expect(currentLevel(path, new Set(['h1-l01', 'h1-l02', 'h1-l03']))).toBe(2)
     expect(currentLevel(path, new Set(path.map((l) => l.id)))).toBe(2)
+    // nach einem Sprung: ab der Zieleinheit
+    expect(currentLevel(path, new Set(), 3)).toBe(2)
+  })
+  it('nächste offene Lektion, nach einem Sprung ab der Zieleinheit', () => {
+    expect(nextLesson(path, new Set())).toBe(0)
+    expect(nextLesson(path, new Set(['h1-l01']))).toBe(1)
+    expect(nextLesson(path, new Set(), 2)).toBe(2)
+    expect(nextLesson(path, new Set(path.map((l) => l.id)))).toBe(path.length)
   })
 })
 
@@ -157,6 +165,17 @@ describe('Schritte im Pfad: Lektionen und Knoten', () => {
 
   it('alles geschafft: nichts mehr dran', () => {
     expect(stepStates(steps, new Set(['l1', 'l2', 't1', 'l3', 'l4']))).not.toContain('current')
+  })
+
+  it('nach einem Sprung: dran ist das Sprungziel, alles davor bleibt frei', () => {
+    expect(stepStates(steps, new Set(), false, 4)).toEqual(['open', 'open', 'open', 'soon', 'current', 'locked'])
+    expect(stepStates(steps, new Set(['l1']), false, 4)).toEqual(['done', 'open', 'open', 'soon', 'current', 'locked'])
+    // schon weiter als das Sprungziel: wie ohne Sprung
+    expect(stepStates(steps, new Set(['l1', 'l2', 't1', 'l3']), false, 1)).toEqual(['done', 'done', 'done', 'soon', 'done', 'current'])
+    // Sprungziel schon geschafft: der nächste offene Schritt danach
+    expect(stepStates(steps, new Set(['l3']), false, 4)).toEqual(['open', 'open', 'open', 'soon', 'done', 'current'])
+    // ohne gültiges Ziel (Einheit gibt es nicht mehr): wie ohne Sprung
+    expect(stepStates(steps, new Set(), false, -1)).toEqual(stepStates(steps, new Set()))
   })
 })
 

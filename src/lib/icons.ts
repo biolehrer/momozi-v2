@@ -52,6 +52,8 @@ export const ICONS = {
   clipboardCheck:
     'M9 3.5h6v3H9zM8 5H6.5A1.5 1.5 0 0 0 5 6.5v13A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-13A1.5 1.5 0 0 0 17.5 5H16M9 13.5l2 2 4-4.5',
   trophy: 'M7.5 4h9v5a4.5 4.5 0 0 1-9 0V4ZM7.5 5.5H5v1a3 3 0 0 0 3 3M16.5 5.5H19v1a3 3 0 0 1-3 3M12 13.5V17M10.5 17h3l1 3.5h-5l1-3.5Z',
+  // Vorspringen zu einer späteren Einheit (Lernpfad): ein Bogen mit Pfeil über drei Punkte, die man auslässt
+  jump: 'M3.5 14.5C5.5 3.5 17.5 3.5 20 14M21.52 10.96L20 14L17.27 11.97M7.5 19.5h.01M12 19.5h.01M16.5 19.5h.01',
   // Einheiten im Lernpfad (Feld icon einer Einheit in lessons.json, im farbigen Kopf ihres Abschnitts): Visitenkarte,
   // Haus mit Tür, Ortsmarke, Schale mit Stäbchen, Uhr, Tasche, Drachen, Kamera
   card: 'M4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9A1.5 1.5 0 0 1 4.5 6ZM8.5 12a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5ZM5.8 15.5a2.8 2.8 0 0 1 5.4 0M13.5 10h4M13.5 13.5h3',

@@ -290,6 +290,8 @@ const SCENE_MAX = 100
  * Titel und soll dort in wenige Zeilen passen
  */
 const GOAL_MAX = 130
+/** Lernziel einer Einheit (Unit.goal): ein, zwei Sätze */
+const UNIT_GOAL_MAX = 160
 const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'parts', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
 /** Training, Geschichte und Podcast haben keine eigenen Listen */
@@ -881,10 +883,12 @@ export function checkCourse(input: CourseInput): CourseReport {
       if (!isObj(u)) return c.one(`${file} Einheit ${ui + 1}`, 'keine Einheit')
       const uWhere = `${file} ${typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}`}`
       c.add(uWhere, [
-        ...unknownFields(u, ['id', 'title', 'icon', 'lessons']),
+        ...unknownFields(u, ['id', 'title', 'icon', 'goal', 'lessons']),
         ...idProblems(u.id),
         ...checkGermanText('title', u.title),
         ...unitIconProblems(u.icon),
+        ...checkGermanText('goal', u.goal, false),
+        ...(typeof u.goal === 'string' && [...u.goal].length > UNIT_GOAL_MAX ? [`goal ist länger als ${UNIT_GOAL_MAX} Zeichen`] : []),
       ])
       if (typeof u.id === 'string') {
         if (unitIds.has(u.id)) c.one(uWhere, 'id doppelt')

@@ -120,6 +120,11 @@ export interface Unit {
   title: string
   /** Symbol der Einheit im Lernpfad, auf den Knoten ihrer Lektionen (Name aus lib/icons.ts; ohne: Lektionsnummer) */
   icon?: string
+  /**
+   * Was man in der Einheit lernt, grob und in ganzen Sätzen („Du lernst …“), höchstens 160 Zeichen. Steht in der
+   * Übersicht beim Tipp auf den Kopf der Einheit im Pfad; ohne: dort nur Umfang und Stand.
+   */
+  goal?: string
   /** Lektionen und weitere Knoten in Pfad-Reihenfolge */
   lessons: (Lesson | PathNode)[]
 }
@@ -314,6 +319,8 @@ export interface PathLesson extends Lesson {
   unitNumber: number
   /** Symbol der Einheit (Unit.icon) */
   unitIcon?: string
+  /** was man in der Einheit lernt (Unit.goal) */
+  unitGoal?: string
   /** Nummer der Lektion innerhalb der Stufe (ab 1) */
   number: number
   /** Position im gesamten Pfad (ab 0) */
@@ -337,6 +344,7 @@ export interface PathNodeEntry extends PathNode {
   unitTitle: string
   unitNumber: number
   unitIcon?: string
+  unitGoal?: string
   /** Lektionen davor im Pfad: Der Knoten steht zwischen path[at - 1] und path[at] */
   at: number
   /** gibt es noch nicht (Podcast ohne Aufnahme): steht im Pfad, hält aber nichts auf */
@@ -350,9 +358,9 @@ export function isNodeStep(step: PathStep): step is PathNodeEntry {
   return (NODE_KINDS as readonly string[]).includes(step.kind)
 }
 
-/** Symbol einer Einheit für ihre Schritte im Pfad (nur wenn sie eins hat) */
-function iconOf(unit: Unit): { unitIcon?: string } {
-  return unit.icon ? { unitIcon: unit.icon } : {}
+/** Symbol und Lernziel einer Einheit für ihre Schritte im Pfad (nur, was sie hat) */
+function unitInfo(unit: Unit): { unitIcon?: string; unitGoal?: string } {
+  return { ...(unit.icon ? { unitIcon: unit.icon } : {}), ...(unit.goal ? { unitGoal: unit.goal } : {}) }
 }
 
 /**
@@ -369,7 +377,7 @@ export function buildNodes(files: readonly LessonFile[], path: readonly PathLess
           if (path[at]?.id !== entry.id) return out
           at++
         } else if (isReviewed(entry.reviewed, today))
-          out.push({ ...entry, level: file.level, unitId: unit.id, unitTitle: unit.title, unitNumber: u + 1, ...iconOf(unit), at })
+          out.push({ ...entry, level: file.level, unitId: unit.id, unitTitle: unit.title, unitNumber: u + 1, ...unitInfo(unit), at })
       }
     }
   }
@@ -449,6 +457,7 @@ export interface PathUnitSteps {
   title: string
   number: number
   icon?: string
+  goal?: string
   steps: PathStep[]
 }
 
@@ -458,7 +467,16 @@ export function unitStepsOf(steps: readonly PathStep[]): PathUnitSteps[] {
   for (const s of steps) {
     const last = units[units.length - 1]
     if (last && last.level === s.level && last.id === s.unitId) last.steps.push(s)
-    else units.push({ level: s.level, id: s.unitId, title: s.unitTitle, number: s.unitNumber, ...(s.unitIcon ? { icon: s.unitIcon } : {}), steps: [s] })
+    else
+      units.push({
+        level: s.level,
+        id: s.unitId,
+        title: s.unitTitle,
+        number: s.unitNumber,
+        ...(s.unitIcon ? { icon: s.unitIcon } : {}),
+        ...(s.unitGoal ? { goal: s.unitGoal } : {}),
+        steps: [s],
+      })
   }
   return units
 }
@@ -574,7 +592,7 @@ export function buildPath(files: readonly LessonFile[], today?: string): PathLes
           unitId: unit.id,
           unitTitle: unit.title,
           unitNumber: u + 1,
-          ...iconOf(unit),
+          ...unitInfo(unit),
           number,
           index: out.length,
         })
