@@ -45,9 +45,20 @@ export function sandhiNote(key: string, i: number, s: SyllableVerdict): string {
   return written === '3' && s.target === 2 ? 'Vor einem weiteren 3. Ton spricht man den 3. Ton als 2. Ton.' : ''
 }
 
-/** Hinweis zur zweiten Silbe in Lektionen, wenn sie eindeutig nach einem anderen Ton klang (kein Fehler) */
-export function secondSyllableHint(s: SyllableVerdict): string {
-  return `Zweite Silbe: Sie klang wie der ${s.heard}. Ton. ${toneHint(s, 1, 2)}`
+/**
+ * Kurzfassung für Sprechübungen in Lektionen: eine Zeile zum Ton der ersten Silbe, ohne Erklärung (die Grafik zeigt,
+ * wie der Ton laufen soll). Einen anderen Ton nennt sie nur, wenn die Messung eindeutig ist. null: Ton passt.
+ */
+export function toneLine(s: SyllableVerdict | undefined): string | null {
+  if (!s || s.ok !== false) return null
+  return s.clear && s.heard ? `Ton falsch, eher wie der ${s.heard}. Ton` : 'Ton falsch'
+}
+
+/** Kurzfassung zum Laut für Sprechübungen in Lektionen (eine Zeile). null: Laut passt oder wurde nicht geprüft. */
+export function soundLine(check: Pick<WordCheck, 'sound' | 'aspiration'>): string | null {
+  if (check.sound?.verdict === 'wrong') return check.sound.stage === 'onset' ? 'Anfang klang anders' : 'Laut ganz anders'
+  if (check.aspiration === 'weak') return 'Zu wenig Hauch am Anfang'
+  return null
 }
 
 /** unbehauchter Partner je behauchtem Anlaut */

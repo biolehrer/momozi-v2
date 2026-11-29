@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { trackPitch } from './pitch'
 import { formantSyllable, syllable, toneF0 } from './synth.test-helper'
 import { acceptTone, checkTwoSyllables } from './tone-check'
-import { checkWord, lessonOk, secondSyllableSlip, syllablesOfKey, tonesOfKey, type SyllableVerdict, type WordCheck } from './word-check'
+import { checkWord, lessonOk, syllablesOfKey, tonesOfKey, type SyllableVerdict, type WordCheck } from './word-check'
 
 const A: [number, number, number] = [750, 1250, 2700]
 
@@ -101,12 +101,5 @@ describe('Urteil in Lektionen', () => {
     expect(lessonOk(word([syl(2, true)]))).toBe(true)
     expect(lessonOk(word([syl(2, false, 4)]))).toBe(false)
     expect(lessonOk(word([syl(2, true)], { sound: { verdict: 'wrong', margin: -5 } }))).toBe(false)
-  })
-
-  it('Hinweis zur zweiten Silbe nur bei eindeutig anderem Ton', () => {
-    expect(secondSyllableSlip(word([syl(4, true), syl(1, false, 4, true)]))).toBe(true)
-    expect(secondSyllableSlip(word([syl(4, true), syl(3, false, 2, false)]))).toBe(false)
-    expect(secondSyllableSlip(word([syl(4, true), syl(5, undefined)]))).toBe(false)
-    expect(secondSyllableSlip(word([syl(4, true)]))).toBe(false)
   })
 })
