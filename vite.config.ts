@@ -8,7 +8,12 @@ const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8')) as { version: st
 export default defineConfig({
   // relative Pfade: funktioniert unter https://<name>.github.io/<repo>/ unabhängig vom Repo-Namen
   base: './',
-  define: { __APP_VERSION__: JSON.stringify(pkg.version) },
+  define: {
+    __APP_VERSION__: JSON.stringify(pkg.version),
+    // Stand des Builds (Optionen → Über), damit man sieht, ob die neueste Fassung läuft; im CI mit Commit
+    __BUILD_TIME__: JSON.stringify(new Date().toISOString()),
+    __BUILD_COMMIT__: JSON.stringify((process.env.GITHUB_SHA ?? '').slice(0, 7)),
+  },
   plugins: [
     svelte(),
     // Offline-Modus: Service Worker (Workbox), gleiche Aufteilung wie in Momozi
