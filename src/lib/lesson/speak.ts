@@ -1,7 +1,7 @@
 // Sprechübungen in Lektionen: ab und zu ein einzelnes Wort nachsprechen, verstreut zwischen den übrigen Übungen. Keine
-// eigene Sprech-Einheit, nichts davon zählt als Fehler: Eine Sprechübung lässt sich überspringen, nach höchstens zwei
-// Versuchen geht es immer weiter, und „Ich kann gerade nicht sprechen“ blendet Sprechübungen eine Weile aus (Bus,
-// Bahn, Büro). Einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht.
+// eigene Sprech-Einheit, nichts davon zählt als Fehler: Nach höchstens zwei Versuchen geht es immer weiter („Trotzdem
+// weiter“), und „Gerade nicht“ („Ich kann gerade nicht sprechen“) blendet Sprechübungen eine Weile aus (Bus, Bahn,
+// Büro). Einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht.
 // Geprüft wird auf dem Gerät (lib/speech/word-check.ts, Urteil lessonOk). Reine Rechenlogik ohne Svelte-Zustand.
 import type { Rng } from '../rng.ts'
 import { tonesOfKey } from '../speech/word-check.ts'

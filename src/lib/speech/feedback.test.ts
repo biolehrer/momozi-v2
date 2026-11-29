@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { sandhiNote, secondSyllableHint, soundFeedback, toneHead, toneHint } from './feedback'
+import { sandhiNote, soundFeedback, soundLine, toneHead, toneHint, toneLine } from './feedback'
 import type { SyllableVerdict } from './word-check'
 
 const syl = (s: Partial<SyllableVerdict>): SyllableVerdict => ({ target: 3, region: [0, 10], contour: [], ...s })
@@ -26,11 +26,20 @@ describe('Tonänderung', () => {
   })
 })
 
-describe('zweite Silbe in Lektionen', () => {
-  it('nennt den gehörten Ton und wie der Zielton läuft', () => {
-    expect(secondSyllableHint(syl({ target: 1, ok: false, heard: 4, clear: true, movement: 'fall' }))).toBe(
-      'Zweite Silbe: Sie klang wie der 4. Ton. Deine Stimme ist gefallen. Der 1. Ton setzt hoch an und bleibt gerade.',
-    )
+describe('Kurzfassung für Lektionen', () => {
+  it('Ton: eine Zeile, anderer Ton nur bei eindeutiger Messung', () => {
+    expect(toneLine(syl({ target: 4, ok: true }))).toBeNull()
+    expect(toneLine(syl({ target: 4, ok: false, heard: 1, clear: true }))).toBe('Ton falsch, eher wie der 1. Ton')
+    expect(toneLine(syl({ target: 4, ok: false, heard: 1, clear: false }))).toBe('Ton falsch')
+    expect(toneLine(undefined)).toBeNull()
+  })
+
+  it('Laut: ganz anders, Anfang oder Hauch', () => {
+    expect(soundLine({ sound: { verdict: 'wrong', margin: 9, stage: 'whole' } })).toBe('Laut ganz anders')
+    expect(soundLine({ sound: { verdict: 'wrong', margin: 1, stage: 'onset' } })).toBe('Anfang klang anders')
+    expect(soundLine({ aspiration: 'weak' })).toBe('Zu wenig Hauch am Anfang')
+    expect(soundLine({ sound: { verdict: 'ok', margin: -3 }, aspiration: 'ok' })).toBeNull()
+    expect(soundLine({ sound: { verdict: 'noisy', margin: 0 } })).toBeNull()
   })
 })
 

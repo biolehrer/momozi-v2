@@ -158,16 +158,10 @@ export function checkWord(samples: Float32Array, sampleRate: number, key: string
 
 /**
  * Urteil für Sprechübungen in Lektionen: nachsichtiger als `ok`. Bei Zweisilbern zählt nur die erste Silbe, weil die
- * Messung die zweite an echten Aufnahmen zu oft verkennt (3. und 2. Ton am Wortende); zu ihr gibt es höchstens einen
- * Hinweis (secondSyllableSlip). Laut und Hauch zählen wie bei `ok`.
+ * Messung die zweite an echten Aufnahmen zu oft verkennt (3. und 2. Ton am Wortende). Laut und Hauch zählen wie bei
+ * `ok`.
  */
 export function lessonOk(c: WordCheck): boolean {
   if (c.status !== 'ok') return false
   return c.syllables[0]?.ok !== false && c.sound?.verdict !== 'wrong' && c.aspiration !== 'weak'
-}
-
-/** Die zweite Silbe klang eindeutig nach einem anderen Ton: Anlass für einen Hinweis in Lektionen, kein Fehler */
-export function secondSyllableSlip(c: WordCheck): boolean {
-  const s = c.syllables[1]
-  return !!s && s.ok === false && !!s.clear && s.heard !== undefined && s.heard !== s.target
 }
