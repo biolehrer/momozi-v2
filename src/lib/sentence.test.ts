@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { displaySyllable, parseSpoken, plainHanzi, sentenceParts, spokenWords, zhPunctuation } from './sentence'
+import { displaySyllable, parseSpoken, plainHanzi, sentenceParts, spokenWords, wrapGroups, zhPunctuation, type SentencePart } from './sentence'
 import type { Word } from './types'
 
 const WORDS: Record<string, Word> = {
@@ -98,5 +98,23 @@ describe('sentenceParts', () => {
   it('falsch ausgerichtetes gesprochenes Pinyin: Grundform statt Unsinn', () => {
     const parts = sentenceParts({ zh: '你好', words: ['你好|ni3 hao3'], spoken: 'ni2' }, lookup)
     expect(parts[0].kind === 'word' && parts[0].chars.map((c) => c.syl)).toEqual(['ni3', 'hao3'])
+  })
+})
+
+describe('wrapGroups', () => {
+  const w = (key: string): SentencePart => ({ kind: 'word', key, index: 0, chars: [] })
+  const p = (text: string): SentencePart => ({ kind: 'punct', text })
+  const shape = (groups: SentencePart[][]) => groups.map((g) => g.map((x) => (x.kind === 'word' ? x.key : x.text)).join(''))
+
+  it('Satzzeichen hängen am Wort davor, öffnende am Wort danach', () => {
+    const parts = [w('浩然'), p('，'), w('你'), w('家'), w('有'), w('几'), w('口'), w('人'), p('？')]
+    expect(shape(wrapGroups(parts))).toEqual(['浩然，', '你', '家', '有', '几', '口', '人？'])
+    expect(shape(wrapGroups([w('他'), w('说'), p('：'), p('“'), w('你好'), p('！'), p('”')]))).toEqual(['他', '说：', '“你好！”'])
+  })
+
+  it('Satzzeichen am Anfang bleiben für sich, nichts geht verloren', () => {
+    expect(shape(wrapGroups([p('…'), w('好')]))).toEqual(['…', '好'])
+    expect(shape(wrapGroups([w('好'), p('（')]))).toEqual(['好', '（'])
+    expect(wrapGroups([])).toEqual([])
   })
 })

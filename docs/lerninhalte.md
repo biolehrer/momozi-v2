@@ -9,8 +9,9 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/lessons.json` | Einheiten und Lektionen einer HSK-Stufe in Pfad-Reihenfolge |
 | `content/hsk<N>/sentences.json` | alle Sätze der Stufe |
 | `content/hsk<N>/grammar.json` | Grammatikpunkte der Stufe, auf Deutsch erklärt |
-| `content/hsk<N>/stories.json` | Geschichten der Stufe: kurze Lesetexte mit Verständnisfragen, siehe „Training, Geschichte und Podcast“ |
-| `content/hsk<N>/podcasts.json` | Podcast-Skripte der Stufe: Gespräche für zwei Stimmen mit Verständnisfragen |
+| `content/hsk<N>/stories.json` | Geschichten der Stufe: kurze erzählte Lesetexte mit Verständnisfragen, siehe „Training, Geschichte, Gespräch und Podcast“ |
+| `content/hsk<N>/conversations.json` | Gespräche der Stufe: Rollenspiele in Alltagssituationen (nach dem Weg fragen, bestellen …) mit Verständnisfragen |
+| `content/hsk<N>/podcasts.json` | Podcast-Skripte der Stufe: wenige Hörtexte für zwei Stimmen mit Verständnisfragen, Aufnahmen kommen später |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter), siehe „Zusatzwortschatz“ |
 | `content/toene.json` | Bereich „Töne“ im Tab „Zeichen“: Erklärung der Töne, Tonpaare, Tonänderungen, Wörter für die Hörübung |
 
@@ -25,7 +26,7 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 ## lessons.json
 
 ```json
-{ "level": 1, "units": [ { "id": "h1-u01", "title": "Begrüßen und vorstellen", "lessons": [
+{ "level": 1, "units": [ { "id": "h1-u01", "title": "Begrüßen und vorstellen", "icon": "card", "lessons": [
   {
     "id": "h1-l05",
     "title": "Wie heißt du?",
@@ -50,10 +51,11 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 ```
 
 - Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
+- `icon` (optional, an der Einheit): Symbol auf den Knoten der neuen Lektionen dieser Einheit, passend zum Thema (Visitenkarte, Haus, Ortsmarke, Schale, Uhr, Tasche, Drachen, Kamera in HSK 1). Erlaubt sind die Namen aus `src/lib/icons.ts`, eigene Zeichnungen im Stil der übrigen Symbole. Das Symbol bleibt stehen, wenn die Lektion geschafft (gefüllt) oder gesperrt (blass) ist. Ohne `icon` zeigt der Knoten seine Nummer, geschafft einen Haken und gesperrt ein Schloss.
 - Der Lehrplan zum Nachlesen (Optionen → Lehrplan, `src/lib/syllabus.ts`) entsteht aus denselben Daten: Einheiten, Lektionen mit `goal` und `scene`, neue Wörter und Grammatikpunkte mit ihrer Kurzfassung (`summary`). Er zeigt nur, was auch im Pfad steht, also nur geprüfte Lektionen.
 - `goal`: ein Satz, höchstens 130 Zeichen: was man nach der Lektion kann („Du kannst …“, bei Tests „Du zeigst …“). Pflicht für jede Lektion; die App zeigt es im kleinen Lektionsfenster des Pfads unter dem Titel, zusammen mit den geschafften Teilen und dem Start-Knopf, und im Lehrplan.
 - `scene` (optional): ein kurzer Satz, höchstens 100 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie im Lehrplan (Optionen → Lehrplan). Figuren und ausführliche Szenenbeschreibungen als Vorlage für neue Sätze: `docs/figuren-und-szenen.md`.
-- `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` (der Test am Ende jeder Einheit, Titel „Test: <Einheit>“) oder `test` (Abschlusstest der Stufe). Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test). Dazu kommen die Knoten `training`, `geschichte` und `podcast` ohne eigene Listen (Abschnitt „Training, Geschichte und Podcast“).
+- `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` (der Test am Ende jeder Einheit, Titel „Test: <Einheit>“) oder `test` (Abschlusstest der Stufe). Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test). Dazu kommen die Knoten `training`, `geschichte`, `gespraech` und `podcast` ohne eigene Listen (Abschnitt „Training, Geschichte, Gespräch und Podcast“).
 - `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen (vorgezogen) oder aus `extra-words.json`, mit Grenzen (Abschnitt „Zusatzwortschatz“). Beide gelten ab dieser Lektion als bekannt.
 - `sentences`: Lernsätze (gleich selbst aus Bausteinen übersetzt, ohne sie vorher fertig zu zeigen, und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
 - `write` (optional): Wörter, deren Zeichen in dieser Lektion geschrieben werden (siehe „Zeichen schreiben“ unten).
@@ -61,41 +63,70 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 - `parts` (optional): Gliederung in Teile, kurze Übungseinheiten von etwa 5 bis 7 Minuten, die man einzeln durchläuft (wie die Lektionen bei Duolingo). Jeder Teil hat dieselben Listen wie die Lektion (`words`, `extra`, `grammar`, `sentences`, `practice`, `review`, jede optional). Die Teile zerlegen die Listen der Lektion der Reihe nach: Alle Teile hintereinander ergeben genau jede Liste der Lektion in derselben Reihenfolge; die Listen der Lektion bleiben also vollständig stehen. `drills`, `write`, `goal`, `scene` und `title` bleiben an der Lektion; eine Lücke gehört zum Teil, der ihren Satz enthält. Ohne `parts` ist die ganze Lektion ein Teil. Lesen über `partsOf` in `src/lib/content.ts`. Wiederholungs- und Testlektionen gliedern nur `review`.
 - `reviewed`: Prüfvermerk. Er deckt die Lektion und die Sätze, die sie einführt. Die App zeigt den Pfad nur bis zur ersten Lektion ohne gültigen Vermerk.
 
-## Training, Geschichte und Podcast
+## Training, Geschichte, Gespräch und Podcast
 
 Zwischen den Lektionen stehen in `lessons.json` weitere Knoten. Sie haben nur `id`, `kind`, `title`, `goal` und `reviewed`, keine eigenen Listen:
 
 ```json
 { "id": "h1-tr01", "kind": "training", "title": "Training", "goal": "Du übst Wörter und Sätze der ersten Lektionen.", "reviewed": { "by": "Claude", "date": "2026-11-29" } },
-{ "id": "h1-st01", "kind": "geschichte", "title": "Lenas erster Tag", "goal": "Du liest eine kurze Geschichte und verstehst sie.", "reviewed": { "by": "Claude", "date": "2026-11-29" } }
+{ "id": "h1-st01", "kind": "geschichte", "title": "Wer ist Herr Wang?", "goal": "Du liest eine kurze Geschichte und verstehst sie.", "reviewed": { "by": "Claude", "date": "2026-11-29" } },
+{ "id": "h1-cv01", "kind": "gespraech", "title": "Im Teehaus", "goal": "Du verstehst, wie man etwas zu trinken bestellt.", "reviewed": { "by": "Claude", "date": "2026-11-29" } }
 ```
 
 - `training`: eine längere Übung zum Stoff seit dem letzten Training oder Test. Die App stellt sie aus vorhandenen Wörtern, Sätzen und Aufnahmen zusammen: jeder Grammatikpunkt des Abschnitts mit mindestens einem Lernsatz, neue Wörter bevorzugt, etwa anderthalbmal so lang wie ein Teil. Ein Training steht deshalb nur hinter mindestens einer neuen Lektion.
-- `geschichte`: ein kurzer Text nur zum Lesen, ohne Audio, mit Verständnisfragen. `id` ist die ID der Geschichte in `stories.json` derselben Stufe.
-- `podcast`: ein Gespräch zum Hören mit Verständnisfragen. `id` ist die ID des Skripts in `podcasts.json`. Die Aufnahmen kommen später mit einer zweiten, männlichen Stimme; bis dahin bleibt der Knoten ein Platzhalter („kommt später“).
+- `geschichte`: ein kurzer erzählter Text nur zum Lesen, mit Verständnisfragen. Es spricht nur der Erzähler, ohne Sprecher und Rollen; Dialoge gehören ins Gespräch. `id` ist die ID der Geschichte in `stories.json` derselben Stufe.
+- `gespraech`: ein Rollenspiel in einer Alltagssituation (nach dem Weg fragen, bestellen, einkaufen, Taxi fahren) mit Verständnisfragen. `id` ist die ID des Gesprächs in `conversations.json`. Vorerst nur zum Lesen. Die Aufnahmen kommen später, je Sprecher mit seiner Stimme (`voice`), sobald die Hauptstimme gut klingt und es eine passende männliche Stimme gibt.
+- `podcast`: ein Hörtext für zwei Stimmen mit Verständnisfragen. `id` ist die ID des Skripts in `podcasts.json`. Podcasts gibt es nur wenige. Ihre Aufnahmen kommen wie bei den Gesprächen später; bis dahin bleibt der Knoten ein Platzhalter („kommt später“): blass, ohne Start-Knopf, er hält im Pfad nichts auf und zählt nicht zum Stand der Stufe.
 - Die Knoten-IDs teilen sich den Namensraum mit den Lektions-IDs, jede gibt es nur einmal. Jeder Text steht also genau einmal im Pfad.
-- Noch zeigt der Pfad diese Knoten nicht (`buildPath` überspringt sie). Daten und Prüfung gibt es schon, damit die Texte entstehen können.
 
-`stories.json` und `podcasts.json` haben denselben Aufbau, nur heißt die Liste `stories` bzw. `podcasts`:
+Im Pfad (Reihenfolge: `pathSteps` in `src/lib/content.ts`, Zustand: `stepStates` in `src/lib/progress.ts`):
+
+- Jeder Knoten zeigt das Symbol seiner Art: Training eine Hantel, Geschichte ein Buch, Gespräch zwei Sprechblasen, Podcast Kopfhörer. Der Test am Ende einer Einheit zeigt ein Klemmbrett mit Haken, der Abschlusstest der Stufe einen Pokal, neue Lektionen das Symbol ihrer Einheit (`icon`). Die Zeichnungen stehen in `src/lib/icons.ts`.
+- Ein Knoten erscheint, wenn er einen gültigen Prüfvermerk hat und vor dem Ende des Pfads steht (der Pfad endet vor der ersten Lektion ohne Vermerk). Geschichte, Gespräch und Podcast brauchen zusätzlich einen geprüften Text.
+- Ein Knoten zählt wie eine Lektion mit einem Teil. Dran ist der erste offene Schritt hinter dem zuletzt geschafften; was davor offen blieb (etwa ein Training, das es beim Lernen noch nicht gab), bleibt frei und hält nichts auf.
+- Der Weiter-Knopf am Ende einer Lektion oder eines Knotens führt zum nächsten Schritt („Zum Training“, „Zur Geschichte“, „Zum Gespräch“, sonst „Nächste Lektion“) und überspringt Podcasts ohne Aufnahme.
+
+Geschichte und Gespräch öffnen die Leseansicht (`#/geschichte?id=…` bzw. `#/gespraech?id=…`, `src/views/Story.svelte`, Rechenlogik in `src/lib/story.ts`). Man liest Abschnitt für Abschnitt: Eine Frage steht direkt nach ihrer Zeile `at`, und der Text geht weiter, sobald sie richtig beantwortet ist; Fragen ohne `at` kommen am Ende. Ein Tipp auf eine Zeile zeigt die Übersetzung (dazu `lit` und `note`). Im Gespräch stehen die Zeilen als Sprechblasen: die Rolle der Lernenden (`role`) rechts wie eigene Nachrichten, alle anderen links, der deutsche Name über der Blase, sobald jemand anderes spricht. Ohne `role` steht, wer zuerst spricht, links, der Nächste rechts. So lässt sich später jede Zeile mit der Stimme ihres Sprechers abspielen.
+
+`stories.json`, `conversations.json` und `podcasts.json` haben denselben Aufbau, nur heißt die Liste `stories`, `conversations` bzw. `podcasts`. Eine Geschichte hat keine Sprecher:
 
 ```json
 { "level": 1, "stories": [ {
   "id": "h1-st01",
-  "title": "Lenas erster Tag",
-  "scene": "Lena ist neu im Sprachkurs.",
-  "speakers": { "lena": { "name": "丽娜", "de": "Lena", "voice": "f" } },
+  "title": "Wer ist Herr Wang?",
+  "scene": "Lenas erster Tag im Chinesischkurs.",
+  "speakers": {},
   "lines": [
-    { "id": "h1-st01-01", "who": "lena", "zh": "我是丽娜。", "words": ["我|wo3", "是|shi4", "丽娜|li4 na4"], "spoken": "wo3/shi4/li4 na4 .", "de": "Ich bin Lena." }
+    { "id": "h1-st01-01", "zh": "丽娜是德国学生。她的老师姓王。", "words": ["丽娜|li4 na4", "是|shi4", "德国|de2 guo2", "学生|xue2 sheng1", "她|ta1", "的|de5", "老师|lao3 shi1", "姓|xing4", "王|wang2"], "spoken": "li4 na4/shi4/de2 guo2/xue2 sheng1 . ta1/de5/lao3 shi1/xing4/wang2 .", "de": "Lena ist eine deutsche Studentin. Ihr Lehrer heißt Wang." }
   ],
-  "questions": [ { "at": "h1-st01-01", "q": "Wie heißt sie?", "options": ["Lena", "Xinyi", "Paul"], "answer": 0 } ],
+  "questions": [ { "q": "Wie heißt Lenas Lehrer?", "options": ["Wang", "Lena", "Paul"], "answer": 0 } ],
   "reviewed": { "by": "Claude", "date": "2026-11-29" }
 } ] }
 ```
 
-- `id`: Geschichten `h<N>-st<NN>`, Podcasts `h<N>-pc<NN>`, Zeilen `<id des Texts>-<NN>`. Zeilen-IDs sind über alle Texte und Sätze eindeutig.
+Im Gespräch spricht jede Zeile jemand aus `speakers`, und `role` sagt, wessen Rolle die Lernenden übernehmen:
+
+```json
+{ "level": 1, "conversations": [ {
+  "id": "h1-cv01",
+  "title": "Im Teehaus",
+  "scene": "Xinyi und Lena sitzen im Teehaus und bestellen.",
+  "speakers": { "xinyi": { "name": "欣怡", "de": "Xinyi", "voice": "f" }, "lena": { "name": "丽娜", "de": "Lena", "voice": "f" } },
+  "role": "lena",
+  "lines": [
+    { "id": "h1-cv01-01", "who": "xinyi", "zh": "你想喝什么？", "words": ["你|ni3", "想|xiang3", "喝|he1", "什么|shen2 me5"], "spoken": "ni2/xiang3/he1/shen2 me5 ?", "de": "Was möchtest du trinken?" },
+    { "id": "h1-cv01-02", "who": "lena", "zh": "我想喝一杯茶。", "words": ["我|wo3", "想|xiang3", "喝|he1", "一|yi1", "杯|bei1", "茶|cha2"], "spoken": "wo2/xiang3/he1/yi4/bei1/cha2 .", "de": "Ich möchte eine Tasse Tee trinken." }
+  ],
+  "questions": [ { "q": "Was möchte Lena trinken?", "options": ["Tee", "Wasser", "Kaffee"], "answer": 0 } ],
+  "reviewed": { "by": "Claude", "date": "2026-11-29" }
+} ] }
+```
+
+- `id`: Geschichten `h<N>-st<NN>`, Gespräche `h<N>-cv<NN>`, Podcasts `h<N>-pc<NN>`, Zeilen `<id des Texts>-<NN>`. Zeilen-IDs sind über alle Texte und Sätze eindeutig.
 - `title`, `scene`: wie bei Lektionen (`scene` höchstens 100 Zeichen).
-- `speakers`: Schlüssel (Kleinbuchstaben) → `name` (chinesischer Name, nur Schriftzeichen, die an der Stelle des Knotens schon gelernt sind), `de` (deutscher Name oder Rolle), `voice` (optional, `f` oder `m`, für die spätere Aufnahme).
-- `lines`: Zeilen in der Form von Sätzen (`zh`, `words`, `spoken`, `de`, optional `lit` und `note`, kein `alt`) und mit derselben Prüfung: Zerlegung, gesprochenes Pinyin, nur Wörter, die an der Stelle des Knotens im Pfad bekannt sind. `who` ist der Schlüssel des Sprechers; ohne `who` spricht der Erzähler, das gibt es nur in Geschichten. Zeilen stehen nicht in `sentences.json`, damit sie nicht in Satzbau, Lernkartei oder Satzaufnahme landen, und gelten nicht als eingeführte Sätze.
+- `speakers`: Schlüssel (Kleinbuchstaben) → `name` (chinesischer Name, nur Schriftzeichen, die an der Stelle des Knotens schon gelernt sind), `de` (deutscher Name oder Rolle, etwa „Verkäuferin“), `voice` (optional, `f` oder `m`, für die spätere Aufnahme). Ein Gespräch hat mindestens zwei Sprecher. Eine Geschichte hat keine (`{}`); Sprecher in Geschichten ergeben vorerst einen Hinweis und werden zum Fehler, sobald die Geschichten von HSK 1 umgeschrieben sind.
+- `role` (nur im Gespräch, optional): Schlüssel des Sprechers, dessen Rolle die Lernenden übernehmen; seine Zeilen stehen rechts. Er steht in `speakers` und spricht mindestens eine Zeile.
+- `lines`: Zeilen in der Form von Sätzen (`zh`, `words`, `spoken`, `de`, optional `lit` und `note`, kein `alt`) und mit derselben Prüfung: Zerlegung, gesprochenes Pinyin, nur Wörter, die an der Stelle des Knotens im Pfad bekannt sind. `who` ist der Schlüssel des Sprechers: Im Gespräch und im Podcast hat jede Zeile einen, in der Geschichte keine (ohne `who` spricht der Erzähler; Zeilen mit `who` ergeben dort vorerst einen Hinweis). Zeilen stehen nicht in `sentences.json`, damit sie nicht in Satzbau, Lernkartei oder Satzaufnahme landen, und gelten nicht als eingeführte Sätze.
 - `questions`: mindestens eine Verständnisfrage auf Deutsch (es geht ums Verstehen, nicht ums Übersetzen). `q` ist die Frage, `options` sind 2 bis 4 verschiedene Antworten, `answer` ist die Stelle der richtigen Antwort (ab 0). `at` (optional): ID der Zeile, nach der die Frage kommt; ohne `at` kommt sie am Ende.
 - `reviewed`: Prüfvermerk des Texts. Ein geprüfter Knoten darf nur auf einen geprüften Text zeigen.
 
@@ -202,15 +233,15 @@ Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/l
 
 `npm run check:content` prüft alle Dateien unter `content/`. Abschnitt „Töne“ (`scripts/content/tone-rules.ts`): Alle Wörter stehen in einer Wortliste oder in `extra-words.json`; Beispiele eines Tons sind einsilbige Wörter in genau diesem Ton (beim neutralen Ton Wörter mit einer leichten Silbe nach der ersten); Tonpaare klingen bis auf den Ton gleich und haben verschiedene Töne; die Hörübung hat nur einsilbige Wörter im 1. bis 4. Ton, keine doppelten und mindestens 5 je Ton. Abschnitt „Lernpfad“:
 
-- Form: erlaubte Felder, IDs in Kleinbuchstaben mit Bindestrich, Pflichtfelder, Satzzeichen.
+- Form: erlaubte Felder, IDs in Kleinbuchstaben mit Bindestrich, Pflichtfelder, Satzzeichen, Symbole der Einheiten (`icon`) aus `src/lib/icons.ts`.
 - Sätze: Die Wörter ergeben genau die Zeichen; jedes Wort steht in einer Wortliste. `spoken` passt Silbe für Silbe zu den Wörtern; jeder Ton ist der Grundton, der neutrale Ton, eine belegte Lesung oder eine erlaubte Tonänderung (3.-Ton-Sandhi vor einem 3. Ton oder bei Verdopplung, 一 und 不 vor dem folgenden Ton). Satzzeichen in `spoken` passen zu `zh`. `alt` nutzt dieselben Wörter in anderer Folge.
 - Keine doppelten Sätze und keine zwei Sätze mit derselben deutschen Übersetzung, sonst wäre beim Satzbauen unklar, welcher gemeint ist.
 - Pfad: Jedes Wort, jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt. Sätze nutzen nur Wörter, die bis dahin eingeführt sind. `words` stammen aus der Stufe der Lektion, alles andere steht unter `extra`. `review` nennt nur frühere Sätze, `write` nur bekannte Wörter. Jeder Grammatikpunkt hat mindestens zwei eigene Lernsätze in seinem Teil (siehe grammar.json; ohne `parts` in seiner Lektion). Lücken zeigen auf einen Satz der Lektion, und ihre Ablenker sind bekannt und wirklich falsch.
 - Teile: Form (Liste von Objekten mit den erlaubten Listen, kein Teil leer); die Teile ergeben zusammen genau die Listen der Lektion in derselben Reihenfolge. Lern- und Übungssätze eines Teils nutzen nur Wörter aus früheren Lektionen und aus diesem oder früheren Teilen, ebenso die Ablenker seiner Lücken. Kein Satz steht vor dem Teil, der seine Grammatik erklärt (der Satz steht unter den `examples` eines Grammatikpunkts eines späteren Teils). Jeder Teil hält die Grenzen aus dem Abschnitt „Übungsteile“ ein; ohne `parts` gilt die ganze Lektion als ein Teil.
 - Zusatzwortschatz: Jedes Zusatzwort hat eine gültige Art (`k`). Die Grenzen aus dem Abschnitt „Zusatzwortschatz“ werden je Lektion und je Stufe eingehalten; Ausnahmen in `scripts/content/extra-exceptions.json` haben einen Grund, gehören zu einer vorhandenen Lektion und werden dort auch gebraucht. Der Stand je Stufe erscheint als Hinweis.
-- Training, Geschichte und Podcast: Knoten ohne Listen; ein Training nur, wenn seit dem letzten Training oder Test eine neue Lektion kam. Jede Geschichte und jeder Podcast steht genau einmal im Pfad, mit passender Art und Stufe. Zeilen werden wie Sätze geprüft und nutzen nur Wörter, die an dieser Stelle bekannt sind; auch die Zeichen der Sprechernamen sind dort schon gelernt. Im Podcast hat jede Zeile einen Sprecher aus `speakers`. Jeder Text hat mindestens eine Frage mit 2 bis 4 verschiedenen Antworten und gültiger Lösung; `at` zeigt auf eine Zeile desselben Texts.
+- Training, Geschichte, Gespräch und Podcast: Knoten ohne Listen; ein Training nur, wenn seit dem letzten Training oder Test eine neue Lektion kam. Jeder Text steht genau einmal im Pfad, mit passender Art und Stufe. Zeilen werden wie Sätze geprüft und nutzen nur Wörter, die an dieser Stelle bekannt sind; auch die Zeichen der Sprechernamen sind dort schon gelernt. Im Gespräch und im Podcast hat jede Zeile einen Sprecher aus `speakers`. Ein Gespräch hat mindestens zwei Sprecher; `role` gibt es nur dort, sie steht in `speakers` und spricht mindestens eine Zeile. Geschichten mit Sprechern oder mit `who` ergeben vorerst einen Hinweis. Jeder Text hat mindestens eine Frage mit 2 bis 4 verschiedenen Antworten und gültiger Lösung; `at` zeigt auf eine Zeile desselben Texts.
 - Grammatik-Texte: Pinyin in Klammern hinter einer chinesischen Stelle muss zu den Zeichen passen (wie `spoken` bei Sätzen). Jede Stelle hat eindeutiges Pinyin, außer 儿 allein (Abschnitt grammar.json).
-- Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`; ebenso ein geprüfter Text, und ein geprüfter Knoten braucht einen geprüften Text. Lektionen, Knoten und Texte ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze, Grammatikpunkte, Geschichten oder Podcasts sind Fehler.
+- Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`; ebenso ein geprüfter Text, und ein geprüfter Knoten braucht einen geprüften Text. Lektionen, Knoten und Texte ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze, Grammatikpunkte und Texte (Geschichten, Gespräche, Podcasts) sind Fehler.
 
 Die Tests dazu stehen in `scripts/content/course-rules.test.ts`, für die Grenzen der Übungsteile in `scripts/content/part-rules.test.ts`.
 
@@ -251,7 +282,7 @@ Hörübungen gibt es nur, wenn die Aussprache vorhanden ist und automatisch abge
 
 Gedächtnis (`src/lib/memory.ts`): eine Lernkartei für Wörter und Sätze. Nach jeder Lektion zählt für jedes Element der erste Versuch: richtig eine Stufe hoch, falsch zwei zurück. Abstände 1, 2, 4, 8, 16, 32, 64 Tage. „Wiederholen“ holt fällige und schwache Elemente zuerst.
 
-XP (`src/lib/progress.ts`): 10 je geschafften Teil einer neuen Lektion oder Wiederholungslektion, 20 je Teil eines Tests, die Hälfte beim erneuten Durchgang, 5 für eine freie Wiederholung. Eine Lektion ist abgeschlossen, wenn alle Teile geschafft sind; die XP der ersten Durchgänge füllen den Balken der HSK-Stufe. Dazu die Tagesserie. Weitere Spielmechanik gibt es bewusst nicht.
+XP (`src/lib/progress.ts`): 10 je geschafften Teil einer neuen Lektion oder eines Tests am Ende einer Einheit (`wiederholung`) und je Training, Geschichte oder Gespräch, 20 je Teil des Abschlusstests (`test`), die Hälfte beim erneuten Durchgang, 5 für eine freie Wiederholung. Eine Lektion ist abgeschlossen, wenn alle Teile geschafft sind; die XP der ersten Durchgänge füllen den Balken der HSK-Stufe (Podcasts ohne Aufnahme zählen nicht mit). Dazu die Tagesserie. Weitere Spielmechanik gibt es bewusst nicht.
 
 Der Lernstand liegt nur im Browser (IndexedDB `momozi2`). In der Prototyp-Phase kann er bei Updates verloren gehen.
 

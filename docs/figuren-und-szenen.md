@@ -123,7 +123,7 @@ Die Tests am Ende der Einheiten (Lektionen 8, 14, 20, 25, 30, 34, 40, 45), die T
 
 ## Geschichten und Podcasts
 
-Zwischen den Lektionen stehen kurze Geschichten (nur zum Lesen) und Podcasts (Xinyi und Haoran im Gespräch; das Audio kommt später, bis dahin zeigt der Pfad den Knoten ohne Inhalt). Format und Regeln: `docs/lerninhalte.md`, Abschnitt „Training, Geschichte und Podcast“. Jeder Text ist eine kleine, abgeschlossene Begebenheit mit den festen Figuren und spielt in derselben Welt wie die Lektionen davor.
+Zwischen den Lektionen stehen kurze Geschichten (nur zum Lesen) und Podcasts (Xinyi und Haoran im Gespräch; das Audio kommt später, bis dahin zeigt der Pfad den Knoten ohne Inhalt). Format und Regeln: `docs/lerninhalte.md`, Abschnitt „Training, Geschichte, Gespräch und Podcast“. Jeder Text ist eine kleine, abgeschlossene Begebenheit mit den festen Figuren und spielt in derselben Welt wie die Lektionen davor.
 
 | Nach Lektion | Text | Worum es geht |
 | --- | --- | --- |

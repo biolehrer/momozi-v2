@@ -1,19 +1,32 @@
 // Fortschritt im Lernpfad: welche Lektion dran ist, XP und Stand je HSK-Stufe. Bewusst schlicht: XP gibt es pro
-// geschafftem Teil einer Lektion, die Stufe füllt sich mit den geschafften Teilen. Reine Rechenlogik (Speicher:
-// progress.svelte.ts).
-import { partCount, type LessonKind, type PathLesson } from './content.ts'
+// geschafftem Teil einer Lektion und pro Training, Geschichte oder Gespräch, die Stufe füllt sich damit. Reine Rechenlogik
+// (Speicher: progress.svelte.ts).
+import { partCount, type LessonKind, type NodeKind, type PathLesson, type PathNodeEntry } from './content.ts'
 import type { LessonProgress } from './types.ts'
 
 /** done: abgeschlossen · current: als Nächstes dran · open: frei (Testmodus) · locked: noch gesperrt */
 export type LessonState = 'done' | 'current' | 'open' | 'locked'
+/** wie LessonState; soon: Knoten, den es noch nicht gibt (Podcast ohne Aufnahme) */
+export type StepState = LessonState | 'soon'
 
-/** XP, wenn ein Teil einer Lektion zum ersten Mal geschafft ist (eine Lektion ohne Teile ist ein Teil) */
-export const LESSON_XP: Readonly<Record<LessonKind, number>> = { neu: 10, wiederholung: 10, test: 20 }
+/**
+ * XP, wenn ein Teil einer Lektion zum ersten Mal geschafft ist (eine Lektion ohne Teile ist ein Teil), ebenso für
+ * Training, Geschichte, Gespräch und Podcast
+ */
+export const LESSON_XP: Readonly<Record<LessonKind | NodeKind, number>> = {
+  neu: 10,
+  wiederholung: 10,
+  test: 20,
+  training: 10,
+  geschichte: 10,
+  gespraech: 10,
+  podcast: 10,
+}
 /** XP für eine freie Wiederholung im Pfad */
 export const REVIEW_XP = 5
 
 /** Teil oder Lektion noch einmal gemacht: halbe XP (zählt zur Gesamtzahl, nicht zur Stufe) */
-export function lessonXp(kind: LessonKind, repeat: boolean): number {
+export function lessonXp(kind: LessonKind | NodeKind, repeat: boolean): number {
   const xp = LESSON_XP[kind]
   return repeat ? Math.ceil(xp / 2) : xp
 }
@@ -44,11 +57,12 @@ export interface PartResult {
 
 /**
  * Runde zu einer Lektion abgeschlossen: `part` ist der geübte Teil (ab 0) oder „mix“ für die gemischte Runde. Neu
- * geschafft ist nur der nächste offene Teil (volle XP); alles andere zählt als Wiederholung (halbe XP).
+ * geschafft ist nur der nächste offene Teil (volle XP); alles andere zählt als Wiederholung (halbe XP). Training,
+ * Geschichte, Gespräch und Podcast zählen wie eine Lektion mit einem Teil.
  */
 export function finishPart(
   prev: LessonProgress | undefined,
-  lesson: Pick<PathLesson, 'id' | 'level' | 'kind' | 'parts'>,
+  lesson: Pick<PathLesson, 'id' | 'level' | 'parts'> & { kind: LessonKind | NodeKind },
   part: number | 'mix',
   now: number,
 ): PartResult {
@@ -84,33 +98,59 @@ export function lessonStates(path: readonly PathLesson[], done: ReadonlySet<stri
   })
 }
 
+/**
+ * Zustand jedes Schritts im Pfad (Lektionen und Knoten in Pfad-Reihenfolge). Dran ist der erste offene Schritt hinter
+ * dem letzten geschafften; davor Ausgelassenes bleibt frei (etwa ein Training, das es beim Lernen noch nicht gab).
+ * Alles danach ist gesperrt, außer im Testmodus (`unlockAll`). Knoten, die es noch nicht gibt (`soon`), halten nichts
+ * auf.
+ */
+export function stepStates(steps: readonly { id: string; soon?: boolean }[], done: ReadonlySet<string>, unlockAll = false): StepState[] {
+  let last = -1
+  steps.forEach((s, i) => {
+    if (done.has(s.id)) last = i
+  })
+  const current = steps.findIndex((s, i) => i > last && !s.soon && !done.has(s.id))
+  return steps.map((s, i) => {
+    if (s.soon) return 'soon'
+    if (done.has(s.id)) return 'done'
+    if (i === current) return 'current'
+    return i < last || unlockAll ? 'open' : 'locked'
+  })
+}
+
 export interface LevelSummary {
   level: number
   /** Lektionen der Stufe im Pfad (nur geprüfte) */
   lessons: number
   /** abgeschlossene Lektionen (alle Teile) */
   done: number
-  /** XP aus erstmals geschafften Teilen in dieser Stufe */
+  /** XP aus erstmals geschafften Teilen, Trainings, Geschichten und Gesprächen in dieser Stufe */
   xp: number
-  /** XP, wenn alle Teile aller Lektionen der Stufe geschafft sind */
+  /** XP, wenn alle Teile aller Lektionen und alle Knoten der Stufe geschafft sind */
   maxXp: number
 }
 
-/** Stand je HSK-Stufe aus dem Lernstand je Lektion; Stufen ohne Lektionen erscheinen mit 0 Lektionen */
+/**
+ * Stand je HSK-Stufe aus dem Lernstand je Lektion und Knoten; Stufen ohne Lektionen erscheinen mit 0 Lektionen.
+ * Knoten, die es noch nicht gibt (`soon`), zählen nicht.
+ */
 export function levelSummaries(
   path: readonly PathLesson[],
   records: ReadonlyMap<string, Pick<LessonProgress, 'parts' | 'doneAt'>>,
   levels: readonly number[],
+  nodes: readonly PathNodeEntry[] = [],
 ): LevelSummary[] {
   return levels.map((level) => {
     const inLevel = path.filter((l) => l.level === level)
     const done = (l: PathLesson) => partsDone(records.get(l.id), partCount(l))
+    const nodesIn = nodes.filter((n) => n.level === level && !n.soon)
+    const nodeDone = (n: PathNodeEntry) => records.get(n.id)?.doneAt !== undefined
     return {
       level,
       lessons: inLevel.length,
       done: inLevel.filter((l) => done(l) >= partCount(l)).length,
-      xp: inLevel.reduce((n, l) => n + done(l) * LESSON_XP[l.kind], 0),
-      maxXp: inLevel.reduce((n, l) => n + partCount(l) * LESSON_XP[l.kind], 0),
+      xp: inLevel.reduce((n, l) => n + done(l) * LESSON_XP[l.kind], 0) + nodesIn.reduce((n, x) => n + (nodeDone(x) ? LESSON_XP[x.kind] : 0), 0),
+      maxXp: inLevel.reduce((n, l) => n + partCount(l) * LESSON_XP[l.kind], 0) + nodesIn.reduce((n, x) => n + LESSON_XP[x.kind], 0),
     }
   })
 }

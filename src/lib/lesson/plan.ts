@@ -93,6 +93,8 @@ export const SECONDS: Readonly<Record<ExerciseKind, number>> = {
 export const PART_SECONDS = 360
 /** Richtzeit einer Lektion ohne Teile, etwa 10 Minuten */
 export const LESSON_SECONDS = 600
+/** Richtzeit eines Trainings: anderthalb Teile, etwa 9 Minuten */
+export const TRAINING_SECONDS = Math.round(PART_SECONDS * 1.5)
 /** Sätze aus früheren Teilen der Lektion, die ein Teil noch einmal übt */
 const EARLIER_SENTENCES = 4
 /** Wortabfragen in einer Wiederholungsrunde (planReview) höchstens, auch wenn noch Zeit wäre */
@@ -390,6 +392,46 @@ export function planReview(set: ReviewSet, ctx: PlanContext, seconds = PART_SECO
   const pairs = words.length >= 4 ? pairsOf(shuffle(words, ctx.rng), ctx) : null
   if (pairs) slots.push({ kind: 'pairs', phase: 0, rank: 2, make: () => pairs })
   words.slice(0, REVIEW_WORDS).forEach((k, i) => slots.push(wordSlot(k, i, 2, ctx)))
+  return fill(slots, seconds, true, ctx.rng)
+}
+
+/** Was ein Training übt: der Stoff mehrerer Lektionen */
+export interface TrainingSet {
+  /** Lernsätze je Grammatikpunkt (und Kultur-Einschub) dieser Lektionen */
+  grammar: readonly (readonly string[])[]
+  /** alle Lern- und Übungssätze dieser Lektionen */
+  sentences: readonly string[]
+  /** ihre neuen Wörter */
+  words: readonly string[]
+}
+
+/**
+ * Training zum Stoff mehrerer Lektionen, etwa anderthalbmal so lang wie ein Teil: je Grammatikpunkt ein Lernsatz zum
+ * Bauen (kommt immer), dann die neuen Wörter (Paare, Abfragen in wechselnder Form), dann weitere Sätze im Wechsel
+ * verstehen und bauen, so viel in die Richtzeit passt. Erst verstehen, dann bilden.
+ */
+export function planTraining(set: TrainingSet, ctx: PlanContext, seconds = TRAINING_SECONDS): Exercise[] {
+  const slots: Slot[] = []
+  const used = new Set<string>()
+  for (const ids of set.grammar) {
+    const s = shuffle(ids.filter((id) => !used.has(id)), ctx.rng)
+      .map(ctx.sentence)
+      .find((x): x is Sentence => !!x)
+    if (!s) continue
+    used.add(s.id)
+    slots.push(formSlot(s, 'B', 0, ctx))
+  }
+  const words = [...new Set(set.words)].filter((k) => ctx.word(k) && !ctx.isName(k))
+  const pairs = words.length >= 4 ? pairsOf(shuffle(words, ctx.rng), ctx) : null
+  if (pairs) slots.push({ kind: 'pairs', phase: 0, rank: 1, make: () => pairs })
+  shuffle(words, ctx.rng).forEach((k, i) => slots.push(wordSlot(k, i, 1, ctx)))
+  shuffle(
+    [...new Set(set.sentences)].filter((id) => !used.has(id)),
+    ctx.rng,
+  )
+    .map(ctx.sentence)
+    .filter((x): x is Sentence => !!x)
+    .forEach((x, i) => slots.push(formSlot(x, ROTATION[i % ROTATION.length], 2, ctx)))
   return fill(slots, seconds, true, ctx.rng)
 }
 

@@ -7,6 +7,7 @@ import {
   newWordsOf,
   partsOf,
   sentencesBefore,
+  sentencesByGrammar,
   type GrammarPoint,
   type PathLesson,
   type Sentence,
@@ -16,7 +17,7 @@ import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import { sentenceIndex, type CourseSentences } from './distractors.ts'
 import type { Exercise } from './exercises.ts'
-import { LESSON_SECONDS, PART_SECONDS, planLesson, planPractice, planReview, type PlanContext, type ReviewSet } from './plan.ts'
+import { LESSON_SECONDS, PART_SECONDS, planLesson, planPractice, planReview, planTraining, type PlanContext, type ReviewSet } from './plan.ts'
 
 export interface CourseIndex {
   path: readonly PathLesson[]
@@ -184,6 +185,23 @@ export function planForLesson(
       earlier: { sentences: [...previous].reverse().flatMap((p) => shuffle(introducedSentencesOf(p), rng)), words: shuffle(previous.flatMap(newWordsOf), rng) },
     },
   )
+}
+
+/**
+ * Training zu den Lektionen `lessons` (trainingLessons in content.ts): ihre Grammatik, Wörter und Sätze gemischt.
+ * Bekannt ist alles bis einschließlich der letzten dieser Lektionen; Ablenker zuerst aus ihnen.
+ */
+export function planForTraining(c: CourseIndex, lessons: readonly PathLesson[], audio: AudioCheck, seed: number): Exercise[] {
+  const last = lessons[lessons.length - 1]
+  if (!last) return []
+  const rng = makeRng(seed)
+  const reached = last.index + 1
+  const words = lessons.flatMap(newWordsOf)
+  const sentences = lessons.flatMap(introducedSentencesOf)
+  const pool = [...new Set([...sentences, ...[...sentencesBefore(c.path, reached)].reverse()])]
+  const ctx = context(c, knownBefore(c.path, reached), words, pool, last.level, audio, rng)
+  const grammar = lessons.flatMap((l) => sentencesByGrammar(l, (id) => c.grammar.get(id)?.examples).groups.map((g) => g.sentences))
+  return planTraining({ grammar: grammar.filter((g) => g.length), sentences, words }, ctx)
 }
 
 /**
