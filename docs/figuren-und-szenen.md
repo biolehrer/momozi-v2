@@ -18,12 +18,12 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 | | Lena Schulz | Chen Xinyi | Liu Haoran | Paul Weber |
 | --- | --- | --- | --- | --- |
 | Chinesisch | 舒丽娜 Shū Lìnà | 陈欣怡 Chén Xīnyí | 刘浩然 Liú Hàorán | 韦保罗 Wéi Bǎoluó |
-| Herkunft | Deutsche | aus Peking | Chinese | Deutscher |
+| Herkunft | Deutsche, aus Hamburg | aus Peking | Chinese | Deutscher, aus München |
 | Alter | 22 | 20 | 25 | 35 |
 | Tätigkeit | lernt an einer Universität in Peking Chinesisch | studiert an derselben Universität | arbeitet in einer Firma | Arzt in einem Krankenhaus in Peking, spricht gut Chinesisch und kann Zeichen schreiben |
 | Wohnen | im Wohnheim auf dem Campus | bei ihren Eltern, gleich hinter der Uni | in einer Wohnung hinter der Firma | in Peking |
-| Familie | in Deutschland: Vater und Mutter (beide Lehrer, sprechen kein Chinesisch), älterer Bruder (25, studiert, spricht ein bisschen Chinesisch, schreibt keine Zeichen; seine Freundin ist Chinesin, Familienname Wang), jüngere Schwester (16, Schülerin, mag Katzen); fünf Personen; dazu ein kleiner Hund | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater (Taxifahrer), Mutter, ältere Schwester (30, hat einen festen Freund) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
-| Sonst | bleibt auch nächstes Jahr in Peking; Eltern und Bruder wollen sie dann besuchen; spricht Englisch; fährt nicht Auto | Lenas Tandempartnerin, bald eine gute Freundin; lernt Deutsch und spricht schon ein bisschen, spricht Englisch; singt gern | ein Freund von Xinyi (kein Paar) und von Paul; hat eine Katze (drei Jahre alt) | hat einen großen Hund, fährt Auto (ins Krankenhaus etwa zwanzig Minuten, die Kinder bringt er mit dem Auto zur Schule); arbeitet tagsüber, lernt abends weiter Chinesisch; der Sohn ist dieses Jahr in die Mittelschule gekommen |
+| Familie | in Hamburg: Vater und Mutter (beide Lehrer, sprechen kein Chinesisch), älterer Bruder (25, studiert in Berlin, spricht ein bisschen Chinesisch, schreibt keine Zeichen; seine Freundin ist Chinesin, Familienname Wang), jüngere Schwester (16, Schülerin, mag Katzen); fünf Personen; dazu ein kleiner Hund | Vater, Mutter (Hochschullehrerin), jüngerer Bruder (8, Grundschüler); vier Personen | Vater (Taxifahrer), Mutter, ältere Schwester (30, hat einen festen Freund) | Sohn (12, Mittelschule), Tochter (7, Grundschule) |
+| Sonst | bleibt auch nächstes Jahr in Peking; Eltern und Bruder wollen sie dann besuchen (die Eltern fahren mit dem Zug nach Frankfurt und fliegen von dort); spricht Englisch; fährt nicht Auto | Lenas Tandempartnerin, bald eine gute Freundin; lernt Deutsch und spricht schon ein bisschen, spricht Englisch; singt gern | ein Freund von Xinyi (kein Paar) und von Paul; hat eine Katze (drei Jahre alt) | hat einen großen Hund, fährt Auto (ins Krankenhaus etwa zwanzig Minuten, die Kinder bringt er mit dem Auto zur Schule); arbeitet tagsüber, lernt abends weiter Chinesisch; der Sohn ist dieses Jahr in die Mittelschule gekommen |
 
 Weitere Personen:
 
@@ -69,7 +69,7 @@ Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektio
 | Lektion | Szene in der App | Hintergrund für neue Sätze |
 | --- | --- | --- |
 | 15 Wo bist du? | Auf dem Campus suchen sich Lena, Xinyi und Haoran per Telefon. | Lena will mit Xinyi und Haoran zu Xinyi nach Hause. Auf dem Campus finden sie sich erst nicht und telefonieren. |
-| 16 Arbeit und Studium | Am Wochenende erzählen die vier, wo sie wohnen und arbeiten. | Am Wochenende sitzen Lena, Xinyi, Haoran und Paul zusammen und erzählen, wo sie wohnen und was sie machen. |
+| 16 Arbeit und Studium | Am Wochenende erzählen die vier, wo sie wohnen und arbeiten. | Am Wochenende sitzen Lena, Xinyi, Haoran und Paul zusammen und erzählen, wo sie wohnen, was sie machen und woher sie kommen. |
 | 17 In der Stadt | Lena ist allein in der Stadt und fragt nach dem Weg. | Lena ist zum ersten Mal allein in der Stadt unterwegs. Sie sucht einen Supermarkt und eine Buchhandlung und fragt Passanten. |
 | 18 Vorne und hinten | Xinyi erklärt Lena, was es rund um die Uni gibt. | Xinyi erklärt Lena, was es rund um die Uni gibt: Läden, Restaurants, ein Kino und ein Krankenhaus. |
 | 19 Im Zimmer | Xinyi besucht Lena in ihrem Zimmer im Wohnheim. | Xinyi besucht Lena zum ersten Mal in ihrem Zimmer im Wohnheim. |
