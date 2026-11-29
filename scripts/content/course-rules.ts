@@ -14,11 +14,15 @@
 //   - Prüfvermerke: Form und Datum; geprüfte Lektionen nutzen nur geprüfte Grammatik und Zusatzwörter
 //   - Zusatzwortschatz: jedes Zusatzwort hat eine Art (k); vorgezogene HSK-Wörter und Zusatzwörter der Art „wort“
 //     bleiben je Lektion und je Stufe unter einer festen Grenze, Länder, Städte und Sprachen unter einer eigenen
+//   - weitere Knoten (Training, Geschichte, Podcast): ohne eigene Listen; Training nur nach neuem Stoff; Geschichten
+//     und Podcasts stehen genau einmal im Pfad, ihre Zeilen sind geformt wie Sätze und nutzen nur bis dahin gelernte
+//     Wörter, Fragen haben 2 bis 4 Antworten
 import {
   EXTRA_KINDS,
   GRAMMAR_OWN_SENTENCES_MIN,
   introducedSentencesOf,
   newWordsOf,
+  NODE_KINDS,
   PART_LISTS,
   partsOf,
   sentencesByGrammar,
@@ -26,6 +30,9 @@ import {
   type ExtraKind,
   type GrammarPoint,
   type Lesson,
+  type NodeKind,
+  type PathNode,
+  type ReadingText,
   type Sentence,
 } from '../../src/lib/content.ts'
 import { splitNumeric } from '../../src/lib/pinyin.ts'
@@ -46,6 +53,10 @@ export interface LevelFiles {
   lessons?: ContentFile
   sentences?: ContentFile
   grammar?: ContentFile
+  /** Geschichten (optional) */
+  stories?: ContentFile
+  /** Podcasts (optional) */
+  podcasts?: ContentFile
 }
 
 export interface CourseInput {
@@ -267,9 +278,18 @@ const SCENE_MAX = 100
 const GOAL_MAX = 130
 const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'parts', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
+/** Training, Geschichte und Podcast haben keine eigenen Listen */
+const NODE_FIELDS = ['id', 'title', 'goal', 'kind', 'reviewed']
+const TEXT_FIELDS = ['id', 'title', 'scene', 'speakers', 'lines', 'questions', 'reviewed']
+const LINE_FIELDS = ['id', 'who', 'zh', 'words', 'spoken', 'de', 'lit', 'note']
+const SPEAKER_FIELDS = ['name', 'de', 'voice']
+const QUESTION_FIELDS = ['at', 'q', 'options', 'answer']
+/** Antworten je Verständnisfrage einer Geschichte oder eines Podcasts */
+export const OPTIONS_MIN = 2
+export const OPTIONS_MAX = 4
 
-function checkSentenceForm(o: Obj, words: ReadonlyMap<string, Word>): Problems {
-  const p: Problems = [...unknownFields(o, SENTENCE_FIELDS), ...idProblems(o.id)]
+function checkSentenceForm(o: Obj, words: ReadonlyMap<string, Word>, fields: readonly string[] = SENTENCE_FIELDS): Problems {
+  const p: Problems = [...unknownFields(o, fields), ...idProblems(o.id)]
   const zh = o.zh
   if (typeof zh !== 'string' || !zh.trim()) return [...p, 'zh fehlt']
   if (zh !== zh.trim() || /\s/.test(zh)) p.push('zh: enthält Leerraum')
@@ -328,7 +348,7 @@ function checkLessonForm(o: Obj, today: string): Problems {
   if (typeof o.goal === 'string' && [...o.goal].length > GOAL_MAX) p.push(`goal ist länger als ${GOAL_MAX} Zeichen`)
   p.push(...checkGermanText('scene', o.scene, false))
   if (typeof o.scene === 'string' && [...o.scene].length > SCENE_MAX) p.push(`scene ist länger als ${SCENE_MAX} Zeichen`)
-  if (!KINDS.includes(o.kind as string)) p.push(`kind muss neu, wiederholung oder test sein`)
+  if (!KINDS.includes(o.kind as string)) p.push(`kind muss neu, wiederholung, test, ${NODE_KINDS.join(', ')} sein`)
   for (const key of ['words', 'grammar', 'sentences', 'practice', 'review']) p.push(...stringList(o, key, true).problems)
   for (const key of ['extra', 'write']) p.push(...stringList(o, key, false).problems)
   if (o.drills !== undefined) {
@@ -345,6 +365,81 @@ function checkLessonForm(o: Obj, today: string): Problems {
       })
   }
   p.push(...checkPartsForm(o.parts))
+  if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
+  return p
+}
+
+/** Form eines weiteren Knotens (Training, Geschichte, Podcast) in lessons.json: wie eine Lektion, aber ohne Listen */
+function checkNodeForm(o: Obj, today: string): Problems {
+  const p: Problems = [...unknownFields(o, NODE_FIELDS).map((x) => `${x} (${String(o.kind)} hat keine eigenen Listen)`), ...idProblems(o.id)]
+  p.push(...checkGermanText('title', o.title))
+  p.push(...checkGermanText('goal', o.goal))
+  if (typeof o.goal === 'string' && [...o.goal].length > GOAL_MAX) p.push(`goal ist länger als ${GOAL_MAX} Zeichen`)
+  if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
+  return p
+}
+
+type TextKind = Exclude<NodeKind, 'training'>
+
+/**
+ * Form einer Geschichte oder eines Podcasts: Titel und Szene, Sprecher (chinesischer und deutscher Name, Stimme),
+ * Zeilen wie Sätze (im Podcast spricht jede Zeile jemand aus `speakers`), mindestens eine Verständnisfrage mit
+ * 2 bis 4 verschiedenen Antworten. Ob die Wörter bekannt sind, prüft checkCourse an der Stelle des Knotens im Pfad.
+ */
+function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>, today: string): Problems {
+  const p: Problems = [...unknownFields(o, TEXT_FIELDS), ...idProblems(o.id)]
+  p.push(...checkGermanText('title', o.title))
+  p.push(...checkGermanText('scene', o.scene))
+  if (typeof o.scene === 'string' && [...o.scene].length > SCENE_MAX) p.push(`scene ist länger als ${SCENE_MAX} Zeichen`)
+  const speakers = isObj(o.speakers) ? o.speakers : undefined
+  if (!speakers) p.push('speakers fehlt (Schlüssel → { name, de, voice })')
+  else {
+    for (const [key, sp] of Object.entries(speakers)) {
+      const w = `speakers.${key}`
+      if (!ID.test(key)) p.push(`${w}: Schlüssel nur aus Kleinbuchstaben, Ziffern und Bindestrichen`)
+      if (!isObj(sp)) {
+        p.push(`${w} ist kein Objekt`)
+        continue
+      }
+      p.push(...unknownFields(sp, SPEAKER_FIELDS).map((x) => `${w}: ${x}`))
+      if (typeof sp.name !== 'string' || !sp.name || ![...sp.name].every(isHan)) p.push(`${w}: name fehlt (chinesischer Name, nur Schriftzeichen)`)
+      p.push(...checkGermanText(`${w}.de`, sp.de))
+      if (sp.voice !== undefined && sp.voice !== 'f' && sp.voice !== 'm') p.push(`${w}: voice muss „f“ oder „m“ sein`)
+    }
+    if (kind === 'podcast' && !Object.keys(speakers).length) p.push('speakers: ein Podcast braucht Sprecher')
+  }
+  const lineIds = new Set<string>()
+  if (!Array.isArray(o.lines) || !o.lines.length) p.push('lines fehlt (mindestens eine Zeile)')
+  else
+    o.lines.forEach((line: unknown, i: number) => {
+      if (!isObj(line)) return p.push(`lines[${i}] ist keine Zeile`)
+      const w = `Zeile ${typeof line.id === 'string' ? line.id : i + 1}`
+      p.push(...checkSentenceForm(line, words, LINE_FIELDS).map((x) => `${w}: ${x}`))
+      if (typeof line.id === 'string') {
+        if (lineIds.has(line.id)) p.push(`${w}: id doppelt`)
+        lineIds.add(line.id)
+      }
+      if (line.who === undefined) {
+        if (kind === 'podcast') p.push(`${w}: who fehlt (im Podcast spricht jede Zeile jemand aus speakers)`)
+      } else if (typeof line.who !== 'string' || !speakers || !Object.hasOwn(speakers, line.who)) {
+        p.push(`${w}: who „${String(line.who)}“ steht nicht in speakers`)
+      }
+    })
+  if (!Array.isArray(o.questions) || !o.questions.length) p.push('questions fehlt (mindestens eine Verständnisfrage)')
+  else
+    o.questions.forEach((q: unknown, i: number) => {
+      const w = `questions[${i}]`
+      if (!isObj(q)) return p.push(`${w} ist keine Frage`)
+      p.push(...unknownFields(q, QUESTION_FIELDS).map((x) => `${w}: ${x}`))
+      if (q.at !== undefined && (typeof q.at !== 'string' || !lineIds.has(q.at))) p.push(`${w}: at „${String(q.at)}“ ist keine Zeile dieses Texts`)
+      p.push(...checkGermanText(`${w}.q`, q.q))
+      const options = stringList(q, 'options', true)
+      p.push(...options.problems.map((x) => `${w}: ${x}`))
+      options.list.forEach((t, j) => p.push(...checkGermanText(`${w}.options[${j}]`, t)))
+      const n = options.list.length
+      if (!options.problems.length && (n < OPTIONS_MIN || n > OPTIONS_MAX)) p.push(`${w}: ${OPTIONS_MIN} bis ${OPTIONS_MAX} Antworten (options), nicht ${n}`)
+      if (!Number.isInteger(q.answer) || (q.answer as number) < 0 || (q.answer as number) >= n) p.push(`${w}: answer muss die Stelle der richtigen Antwort in options sein (ab 0)`)
+    })
   if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
   return p
 }
@@ -511,13 +606,66 @@ export function checkCourse(input: CourseInput): CourseReport {
     }
   }
 
-  // --- Lektionen in Pfad-Reihenfolge
+  // --- Geschichten und Podcasts
+  const TEXT_FILES = [
+    { key: 'stories', kind: 'geschichte' },
+    { key: 'podcasts', kind: 'podcast' },
+  ] as const
+  interface TextEntry {
+    t: ReadingText
+    file: string
+    kind: TextKind
+    level: number
+    /** Knoten im Pfad, der den Text zeigt */
+    usedBy?: string
+  }
+  const texts = new Map<string, TextEntry>()
+  const lineFile = new Map<string, string>()
+  for (const lv of levels) {
+    for (const { key, kind } of TEXT_FILES) {
+      if (!lv[key]) continue
+      const { file, data } = lv[key]
+      if (!isObj(data) || !Array.isArray(data[key])) {
+        c.one(file, `erwartet { level, ${key}: [...] }`)
+        continue
+      }
+      c.add(file, unknownFields(data, ['level', key]))
+      if (data.level !== lv.level) c.one(file, `level ${String(data.level)} passt nicht zum Ordner (HSK ${lv.level})`)
+      ;(data[key] as unknown[]).forEach((o, i) => {
+        if (!isObj(o)) return c.one(`${file} #${i + 1}`, 'kein Text')
+        const where = `${file} ${typeof o.id === 'string' ? o.id : `#${i + 1}`}`
+        c.add(where, checkTextForm(o, kind, words, today))
+        if (typeof o.id !== 'string') return
+        if (texts.has(o.id)) return c.one(where, `id doppelt (auch in ${texts.get(o.id)!.file})`)
+        texts.set(o.id, { t: o as unknown as ReadingText, file, kind, level: lv.level })
+        // Zeilen-IDs: eindeutig über alle Texte und Sätze (doppelte im selben Text meldet checkTextForm)
+        const own = new Set<string>()
+        for (const line of Array.isArray(o.lines) ? o.lines : []) {
+          if (!isObj(line) || typeof line.id !== 'string' || own.has(line.id)) continue
+          own.add(line.id)
+          const before = sentences.has(line.id) ? sentences.get(line.id)!.file : lineFile.get(line.id)
+          if (before) c.one(where, `Zeile ${line.id}: id schon vergeben (${before})`)
+          else lineFile.set(line.id, file)
+        }
+      })
+    }
+  }
+
+  // --- Lektionen in Pfad-Reihenfolge, dazu die weiteren Knoten mit ihrer Stelle
   interface Entry {
     lesson: Lesson
     level: number
     file: string
   }
   const path: Entry[] = []
+  interface NodeEntry {
+    node: PathNode
+    level: number
+    file: string
+    /** Zahl der Lektionen davor: Der Knoten steht vor path[at] */
+    at: number
+  }
+  const nodes: NodeEntry[] = []
   const unitIds = new Set<string>()
   const lessonIds = new Set<string>()
   let unitCount = 0
@@ -543,6 +691,14 @@ export function checkCourse(input: CourseInput): CourseReport {
       u.lessons.forEach((o: unknown, li: number) => {
         if (!isObj(o)) return c.one(`${uWhere} Lektion ${li + 1}`, 'keine Lektion')
         const where = `${file} ${typeof o.id === 'string' ? o.id : `Lektion ${li + 1}`}`
+        if (NODE_KINDS.includes(o.kind as NodeKind)) {
+          c.add(where, checkNodeForm(o, today))
+          if (typeof o.id !== 'string') return
+          if (lessonIds.has(o.id)) return c.one(where, 'id doppelt')
+          lessonIds.add(o.id)
+          nodes.push({ node: o as unknown as PathNode, level: lv.level, file, at: path.length })
+          return
+        }
         const p = checkLessonForm(o, today)
         c.add(where, p)
         if (typeof o.id !== 'string') return
@@ -563,7 +719,45 @@ export function checkCourse(input: CourseInput): CourseReport {
   /** je Stufe: vorgezogene HSK-Wörter und „wort“-Zusatzwörter, Länder, Städte und Sprachen */
   const extraUse = new Map<number, { words: Set<string>; places: Set<string> }>()
   const exceptionUsed = new Set<string>()
+  // Weitere Knoten an ihrer Stelle im Pfad: bekannt ist, was die Lektionen davor eingeführt haben
+  let newSinceTraining = 0
+  const unreviewedNodes: string[] = []
+  const isReviewed = (r: unknown) => r !== undefined && !checkReviewed(r, today).length
+  const checkNode = ({ node: n, level, file }: NodeEntry) => {
+    const where = `${file} ${n.id}`
+    if (n.kind === 'training') {
+      if (!newSinceTraining) c.one(where, 'Training ohne neue Lektion seit dem letzten Training oder Test: Es gäbe nichts zu üben')
+      newSinceTraining = 0
+      if (n.reviewed === undefined) unreviewedNodes.push(n.id)
+      return
+    }
+    // Jede Knoten-ID gibt es nur einmal (wie Lektions-IDs), also steht auch jeder Text höchstens einmal im Pfad
+    const text = texts.get(n.id)
+    if (!text) return c.one(where, `${n.kind === 'geschichte' ? 'Geschichte' : 'Podcast'} „${n.id}“ steht nicht in ${n.kind === 'geschichte' ? 'stories.json' : 'podcasts.json'}`)
+    if (text.kind !== n.kind) return c.one(where, `„${n.id}“ steht in ${text.file}, der Knoten ist aber „${n.kind}“`)
+    if (text.level !== level) return c.one(where, `„${n.id}“ steht in ${text.file}, nicht bei HSK ${level}`)
+    text.usedBy = n.id
+    const tWhere = `${text.file} ${n.id}`
+    const lines = Array.isArray(text.t.lines) ? text.t.lines.filter(isObj) : []
+    for (const line of lines) if (Array.isArray(line.words)) c.add(`${tWhere} ${String(line.id)}`, checkOnlyKnownWords(line.words, known))
+    const chars = new Set([...known].flatMap((k) => [...k.split('|')[0]]))
+    for (const [key, sp] of Object.entries(isObj(text.t.speakers) ? text.t.speakers : {})) {
+      if (isObj(sp) && typeof sp.name === 'string' && ![...sp.name].every((ch) => chars.has(ch)))
+        c.one(tWhere, `speakers.${key}: „${sp.name}“ enthält Zeichen, die bis hierhin nicht gelernt sind`)
+    }
+    if (n.reviewed === undefined || text.t.reviewed === undefined) unreviewedNodes.push(n.id)
+    if (isReviewed(n.reviewed) && text.t.reviewed === undefined) c.one(where, `geprüfter Knoten zeigt den ungeprüften Text aus ${text.file}`)
+    const usesExtra = lines.some((line) => Array.isArray(line.words) && line.words.some((k) => levelOf.get(k) === 'extra'))
+    if (isReviewed(text.t.reviewed) && usesExtra && !extraReviewed) c.one(tWhere, 'geprüfter Text nutzt Zusatzwörter, extra-words.json hat aber keinen gültigen Prüfvermerk')
+  }
+  let nextNode = 0
+  const nodesUpTo = (idx: number) => {
+    while (nextNode < nodes.length && nodes[nextNode].at <= idx) checkNode(nodes[nextNode++])
+  }
   path.forEach(({ lesson: L, level, file }, idx) => {
+    nodesUpTo(idx)
+    if (L.kind === 'neu') newSinceTraining++
+    else newSinceTraining = 0
     const where = `${file} ${L.id}`
     const extra = L.extra ?? []
     const knownBeforeLesson = new Set(known)
@@ -725,6 +919,15 @@ export function checkCourse(input: CourseInput): CourseReport {
     }
   })
 
+  nodesUpTo(Number.POSITIVE_INFINITY)
+  for (const [id, text] of texts)
+    if (!text.usedBy) c.one(`${text.file} ${id}`, `steht nicht im Pfad: in lessons.json einen Eintrag mit kind „${text.kind}“ und id „${id}“ anlegen`)
+  if (unreviewedNodes.length) {
+    const n = unreviewedNodes.length
+    const ids = unreviewedNodes.slice(0, 5).join(', ') + (n > 5 ? ` und ${n - 5} weitere` : '')
+    notes.push(`${n} ${n === 1 ? 'Training, Geschichte oder Podcast' : 'Trainings, Geschichten oder Podcasts'} ohne Prüfvermerk: ${ids}`)
+  }
+
   for (const [id, { file }] of sentences) if (!sentenceIntro.has(id)) c.one(`${file} ${id}`, 'Satz wird in keiner Lektion eingeführt (sentences oder practice)')
   for (const [id, { file }] of grammar) if (!grammarIntro.has(id)) c.one(`${file} ${id}`, 'Grammatikpunkt wird in keiner Lektion eingeführt')
 
@@ -746,8 +949,13 @@ export function checkCourse(input: CourseInput): CourseReport {
   }
   for (const [id, { where }] of lessonLimits) if (!exceptionUsed.has(id)) c.one(where, `Lektion „${id}“ gibt es nicht`)
 
+  const counted = (n: number, one: string, many: string) => (n ? `, ${n} ${n === 1 ? one : many}` : '')
+  const textCount = (kind: TextKind) => [...texts.values()].filter((t) => t.kind === kind).length
   const summary =
     `${path.length} Lektionen in ${unitCount} Einheiten, ${sentences.size} Sätze, ${grammar.size} Grammatikpunkte` +
-    (input.extra ? `, ${extraCount} Zusatzwörter` : '')
+    (input.extra ? `, ${extraCount} Zusatzwörter` : '') +
+    counted(nodes.filter((n) => n.node.kind === 'training').length, 'Training', 'Trainings') +
+    counted(textCount('geschichte'), 'Geschichte', 'Geschichten') +
+    counted(textCount('podcast'), 'Podcast', 'Podcasts')
   return { problems: c.problems, notes, summary }
 }
