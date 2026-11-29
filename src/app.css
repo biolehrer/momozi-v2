@@ -26,6 +26,35 @@
   --tone3: #2563d4;
   --tone4: #8b3fb8;
   --tone5: #8a8580;
+  /* Lernpfad: eine Farbe je Einheit (Kopf des Abschnitts, Knoten, Ring, Weg), Zinnober, Jade, Indigo, Ocker, Pflaume,
+     Grün, Rosé, Petrol, ab Einheit 9 wieder von vorn. Dazu eine zarte Fläche (gesperrte Knoten, Lichthof) und eine
+     Linienfarbe (Weg, offene Abschnitte des Rings). Schrift auf der Farbe (--unit-ink) hat mindestens 4,5:1 Kontrast. */
+  --unit-ink: #ffffff;
+  --unit-veil: rgb(255 255 255 / 0.2);
+  --unit-1: #b8432c;
+  --unit-1-soft: #f5e2d9;
+  --unit-1-line: #eac4b9;
+  --unit-2: #1d7a62;
+  --unit-2-soft: #dfeae0;
+  --unit-2-line: #bbd5c9;
+  --unit-3: #3b5ba5;
+  --unit-3-soft: #e4e5ea;
+  --unit-3-line: #c4ccdd;
+  --unit-4: #a35f0f;
+  --unit-4-soft: #f2e6d5;
+  --unit-4-line: #e3cdb0;
+  --unit-5: #86479c;
+  --unit-5-soft: #eee3e9;
+  --unit-5-line: #dbc6da;
+  --unit-6: #457a26;
+  --unit-6-soft: #e5ead8;
+  --unit-6-line: #c7d5b7;
+  --unit-7: #b03a6c;
+  --unit-7-soft: #f4e1e2;
+  --unit-7-line: #e7c2cc;
+  --unit-8: #1b6b8f;
+  --unit-8-soft: #dfe8e7;
+  --unit-8-line: #bbd0d6;
 
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
   --font-zh: 'Kaiti SC', 'STKaiti', 'KaiTi', 'Noto Serif SC', 'Songti SC', 'Noto Sans SC', 'PingFang SC', serif;
@@ -97,6 +126,32 @@
     --tone3: #6aa6ff;
     --tone4: #c98af5;
     --tone5: #a39e98;
+    --unit-ink: #1b120e;
+    --unit-veil: rgb(0 0 0 / 0.14);
+    --unit-1: #e2654a;
+    --unit-1-soft: #412820;
+    --unit-1-line: #613428;
+    --unit-2: #4cc3a3;
+    --unit-2-soft: #263930;
+    --unit-2-line: #2e5447;
+    --unit-3: #8ea8f2;
+    --unit-3-soft: #32343e;
+    --unit-3-line: #444b61;
+    --unit-4: #e6a64c;
+    --unit-4-soft: #423421;
+    --unit-4-line: #624a29;
+    --unit-5: #c793df;
+    --unit-5-soft: #3c313b;
+    --unit-5-line: #57445b;
+    --unit-6: #8ecf6b;
+    --unit-6-soft: #323b26;
+    --unit-6-line: #445834;
+    --unit-7: #f08bb6;
+    --unit-7-soft: #442f34;
+    --unit-7-line: #65414d;
+    --unit-8: #5cb8e2;
+    --unit-8-soft: #29373c;
+    --unit-8-line: #33505c;
   }
 }
 
@@ -125,6 +180,32 @@
   --tone3: #6aa6ff;
   --tone4: #c98af5;
   --tone5: #a39e98;
+  --unit-ink: #1b120e;
+  --unit-veil: rgb(0 0 0 / 0.14);
+  --unit-1: #e2654a;
+  --unit-1-soft: #412820;
+  --unit-1-line: #613428;
+  --unit-2: #4cc3a3;
+  --unit-2-soft: #263930;
+  --unit-2-line: #2e5447;
+  --unit-3: #8ea8f2;
+  --unit-3-soft: #32343e;
+  --unit-3-line: #444b61;
+  --unit-4: #e6a64c;
+  --unit-4-soft: #423421;
+  --unit-4-line: #624a29;
+  --unit-5: #c793df;
+  --unit-5-soft: #3c313b;
+  --unit-5-line: #57445b;
+  --unit-6: #8ecf6b;
+  --unit-6-soft: #323b26;
+  --unit-6-line: #445834;
+  --unit-7: #f08bb6;
+  --unit-7-soft: #442f34;
+  --unit-7-line: #65414d;
+  --unit-8: #5cb8e2;
+  --unit-8-soft: #29373c;
+  --unit-8-line: #33505c;
 }
 
 *,
