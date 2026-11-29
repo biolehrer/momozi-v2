@@ -2,7 +2,7 @@
 // damit Versuch und spätere Sprechübungen in den Lektionen dieselben Sätze verwenden.
 import { parseSyllable } from './syllable.ts'
 import type { Movement, Tone } from './tone-check.ts'
-import { syllablesOfKey, type SyllableVerdict, type WordCheck } from './word-check.ts'
+import { borderline, syllablesOfKey, type SyllableVerdict, type WordCheck } from './word-check.ts'
 
 const HINTS: Record<Tone, string> = {
   1: 'Der 1. Ton setzt hoch an und bleibt gerade.',
@@ -59,6 +59,13 @@ export function soundLine(check: Pick<WordCheck, 'sound' | 'aspiration'>): strin
   if (check.sound?.verdict === 'wrong') return check.sound.stage === 'onset' ? 'Anfang klang anders' : 'Laut ganz anders'
   if (check.aspiration === 'weak') return 'Zu wenig Hauch am Anfang'
   return null
+}
+
+/** Rückmeldung für Sprechübungen in Lektionen: je Befund eine kurze Zeile (Ton, Laut), leer, wenn alles passt */
+export function lessonLines(check: WordCheck): string[] {
+  if (check.status !== 'ok') return []
+  const lines = [toneLine(check.syllables[0]), soundLine(check)].filter((l): l is string => !!l)
+  return lines.length || !borderline(check) ? lines : ['Ton und Laut unklar']
 }
 
 /** unbehauchter Partner je behauchtem Anlaut */
