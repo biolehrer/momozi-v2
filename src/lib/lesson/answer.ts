@@ -100,6 +100,63 @@ export function checkBuild(
   return false
 }
 
+/** „Auch richtig“ beim Satzbau: welche Art und welche Wörter des Kurssatzes anders stehen (für die Rückmeldung) */
+export interface AlsoRight {
+  note: 'alt' | 'anrede'
+  /** Stellen in `words` des Satzes */
+  marks: number[]
+}
+
+/** Stellen der Teile (Länge in Zeichen je Teil), die den Zeichenbereich [from, to) berühren */
+function partsIn(lengths: readonly number[], from: number, to: number): number[] {
+  const out: number[] = []
+  let at = 0
+  lengths.forEach((len, i) => {
+    if (at < to && at + len > from) out.push(i)
+    at += len
+  })
+  return out
+}
+
+/**
+ * Was steht bei einer „auch richtigen“ Antwort anders als im Kurs? Für die Rückmeldung, die es im Satz des Kurses und
+ * in der gebauten Antwort markiert, damit man hinschaut. `anrede`: die Anrede (im Kurs der erste Satzteil, wenn er nur
+ * aus Anreden besteht, sonst der letzte; in der Antwort steht sie am anderen Ende). `alt`: alles zwischen dem gleichen
+ * Anfang und dem gleichen Ende von Kurssatz und Antwort. Ergebnis: Stellen in `s.words` und in `answer`.
+ */
+export function differingParts(
+  s: Pick<Sentence, 'zh' | 'words'>,
+  answer: readonly Pick<Word, 's'>[],
+  result: 'alt' | 'anrede',
+  isAddress: (key: string) => boolean = () => false,
+): { course: number[]; answer: number[] } {
+  const courseLengths = s.words.map((k) => [...hanziOf(k)].length)
+  const answerLengths = answer.map((w) => [...w.s].length)
+  const given = answerLengths.reduce((a, b) => a + b, 0)
+  if (result === 'anrede') {
+    const parts = clausesOf(s)
+    const vocative = (ws: readonly string[]) => ws.length > 0 && ws.every(isAddress)
+    if (parts.length < 2) return { course: [], answer: [] }
+    const front = vocative(parts[0])
+    const clause = front ? parts[0] : parts[parts.length - 1]
+    if (!vocative(clause)) return { course: [], answer: [] }
+    const len = clause.reduce((n, k) => n + [...hanziOf(k)].length, 0)
+    const first = front ? 0 : s.words.length - clause.length
+    return {
+      course: Array.from({ length: clause.length }, (_, i) => first + i),
+      // in der Antwort am anderen Ende
+      answer: front ? partsIn(answerLengths, given - len, given) : partsIn(answerLengths, 0, len),
+    }
+  }
+  const a = [...plainHanzi(s.zh)]
+  const b = [...answer.map((w) => w.s).join('')]
+  let head = 0
+  while (head < a.length && head < b.length && a[head] === b[head]) head++
+  let tail = 0
+  while (tail < a.length - head && tail < b.length - head && a[a.length - 1 - tail] === b[b.length - 1 - tail]) tail++
+  return { course: partsIn(courseLengths, head, a.length - tail), answer: partsIn(answerLengths, head, b.length - tail) }
+}
+
 export function buildIsCorrect(s: Pick<Sentence, 'zh' | 'alt' | 'words'>, chosen: readonly Pick<Word, 's'>[], isAddress?: (key: string) => boolean): boolean {
   return checkBuild(s, chosen, isAddress) !== false
 }

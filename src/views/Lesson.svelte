@@ -62,7 +62,7 @@
   /** die Übung, die gerade zu sehen ist (bleibt bei der Rückmeldung stehen, während die Runde schon weiterzählt) */
   let shown = $state.raw<SessionEntry | null>(null)
   let step = $state(0)
-  let feedback = $state<{ correct: boolean; note?: string; explain?: boolean } | null>(null)
+  let feedback = $state<{ correct: boolean; note?: string; explain?: boolean; marks?: number[] } | null>(null)
   /** Sätze, deren wörtliche Übersetzung und Hinweis schon in einer Rückmeldung standen (je Runde einmal) */
   const explained = new Set<string>()
   let feedbackAt = 0
@@ -165,7 +165,7 @@
     dropSpeaking()
   }
 
-  function result(correct: boolean, detail: { wrongItems?: string[]; note?: string } = {}) {
+  function result(correct: boolean, detail: { wrongItems?: string[]; note?: string; marks?: number[] } = {}) {
     if (!session || !shown) return
     const ex = shown.ex
     session = answer(session, correct, detail.wrongItems ?? [])
@@ -173,7 +173,7 @@
     const s = 'id' in ex && ex.kind !== 'grammar' ? data.sentences.get(ex.id) : undefined
     const explain = !!s && !!(s.lit || s.note) && !explained.has(s.id)
     if (explain && s) explained.add(s.id)
-    feedback = { correct, note: detail.note, explain }
+    feedback = { correct, note: detail.note, explain, marks: detail.marks }
     feedbackAt = performance.now()
     // Lösung anhören: der ganze Satz nach dem Bauen und nach der Lücke, das Wort, wenn es gesucht war
     if (!app.settings.autoplay) return
@@ -255,7 +255,8 @@
     if (confirmExit || menuOpen) return
     if (e.key === 'Escape') close()
     // kurz warten, damit dieselbe Enter-Taste nicht gleich die Rückmeldung überspringt
-    else if (feedback && e.key === 'Enter' && !e.repeat && performance.now() - feedbackAt > 150) {
+    // bei „Auch richtig“ etwas länger, damit ein schnelles zweites Enter den Hinweis nicht überspringt
+    else if (feedback && e.key === 'Enter' && !e.repeat && performance.now() - feedbackAt > (feedback.note ? 700 : 150)) {
       e.preventDefault()
       next()
     }
@@ -339,7 +340,7 @@
           {:else if ex.kind === 'grammar'}
             <GrammarCard id={ex.id} example={ex.example} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'build'}
-            <BuildSentence {ex} {pinyin} onresult={(c, note) => result(c, { note })} />
+            <BuildSentence {ex} {pinyin} onresult={(c, also) => result(c, also)} />
           {:else if ex.kind === 'translate'}
             <Translate {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'gap'}
@@ -360,7 +361,7 @@
       <div class="fb-inner">
         <div class="fb-head">
           <span class="fb-icon"><Icon name={feedback.correct ? 'check' : 'close'} size={20} stroke={3} /></span>
-          <strong>{feedback.correct ? 'Richtig!' : 'Nicht ganz.'}</strong>
+          <strong>{feedback.correct ? (feedback.note ? 'Auch richtig!' : 'Richtig!') : 'Nicht ganz.'}</strong>
         </div>
         {#if w}
           <div class="fb-word">
@@ -371,12 +372,25 @@
           </div>
         {:else if ex.kind === 'pairs'}
           <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden – die mit Fehler kommen bald wieder.'}</p>
+        {:else if s && feedback.note}
+          <!-- „Auch richtig“ (BuildSentence): Grund in normaler Größe und der Satz des Kurses auf eigener Karte; was anders
+               steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht -->
+          {@const front = feedback.marks?.[0] === 0}
+          <p class="fb-why">
+            <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
+            <span>{feedback.note === 'anrede' ? 'Die Anrede kann vorn oder hinten stehen.' : 'Deine Wortstellung geht auch.'}</span>
+          </p>
+          <div class="fb-sentence fb-model">
+            <p class="fb-model-label">
+              {feedback.note === 'anrede' ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:` : 'Meistens sagt man es so:'}
+            </p>
+            <SentenceText {s} size="sm" pinyin marks={feedback.marks} />
+            <p class="fb-text">{s.de}</p>
+            {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
+            {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
+          </div>
         {:else if s}
-          {#if feedback.note === 'alt'}
-            <p class="fb-text small">Auch richtig. Meistens sagt man:</p>
-          {:else if feedback.note === 'anrede'}
-            <p class="fb-text small">Auch richtig: Die Anrede kann vorn oder hinten stehen. Im Kurs steht sie so:</p>
-          {:else if !feedback.correct}
+          {#if !feedback.correct}
             <p class="fb-text small">Richtig ist:</p>
           {/if}
           <div class="fb-sentence">
@@ -522,6 +536,34 @@
   .fb-extra {
     margin-top: 4px;
     opacity: 0.85;
+  }
+  /* „Auch richtig“: Grund groß genug zum Lesen, Satz des Kurses auf eigener Karte */
+  .fb-why {
+    margin: 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-weight: 650;
+    line-height: 1.35;
+  }
+  .fb-bulb {
+    display: inline-flex;
+    flex-shrink: 0;
+    color: var(--hint);
+  }
+  .fb-model {
+    padding: 10px 14px 12px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .fb-model-label {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--muted);
   }
   .actions {
     display: flex;

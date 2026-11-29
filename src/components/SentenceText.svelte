@@ -8,6 +8,7 @@
   // Wort Pinyin, entfällt die Pinyin-Zeile, und aufgedecktes Pinyin erscheint als kleines Schild über dem Zeichen, damit
   // der Satz nicht springt.
   // gap: dieses Wort ist eine Lücke (Lückenübung); fill füllt sie (nach der Antwort).
+  // marks: diese Wörter markiert (Textmarker), etwa was bei „Auch richtig“ anders steht als in der eigenen Antwort.
   // Außen ein span (als Flexbox), damit der Satz auch in einem Knopf stehen darf (Geschichte: Antippen zeigt die
   // Übersetzung); dann tappable={false}, sonst stünden Knöpfe im Knopf. Umbrochen wird zwischen Gruppen (wrapGroups):
   // Satzzeichen beginnen keine Zeile.
@@ -31,6 +32,7 @@
     gap = -1,
     fill = null,
     fillState = null,
+    marks = [],
   }: {
     s: Pick<Sentence, 'id' | 'zh' | 'words' | 'spoken'>
     pinyin?: PinyinShow
@@ -40,6 +42,7 @@
     gap?: number
     fill?: string | null
     fillState?: 'good' | 'bad' | null
+    marks?: readonly number[]
   } = $props()
 
   const parts = $derived(sentenceParts(s, (k) => course.data?.words.get(k)))
@@ -88,6 +91,7 @@
         'word',
         p.index === gap && 'filled',
         p.index === gap && fillState,
+        marks.includes(p.index) && 'mark',
         playingThis && audio.activeWord === p.index && 'active',
         audio.playing === key && 'speaking',
         !own && !peeked && 'no-py',
@@ -186,6 +190,9 @@
   }
   .punct .hz {
     padding: 0 1px;
+  }
+  .word.mark {
+    background: var(--mark);
   }
   .word.active,
   .word.speaking {
