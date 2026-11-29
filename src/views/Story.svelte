@@ -1,7 +1,7 @@
 <script lang="ts">
   // Geschichte (#/geschichte?id=…) und Gespräch (#/gespraech?id=…) lesen, als Vollbild ohne Tab-Leiste. Erst kommt eine
   // kurze Startkarte (Art, Titel, Szene, wie die Worthilfe geht), dann steht der kurze Text für sich, darüber nur der
-  // Titel (antippen zeigt die Szene) und der Zähler der Worthilfen, unten „Weiter zu den Aufgaben“. Dann kommt jede
+  // Titel und der Zähler der Worthilfen, unten „Weiter zu den Aufgaben“. Dann kommt jede
   // Aufgabe als eigener Bildschirm, in der Reihenfolge der Daten: Verständnisfrage (bei einer Frage mit `at` zeigt „Wo
   // steht das?“ die Zeile im Text), Lücke in einer Zeile, Zeilen in die richtige Reihenfolge bringen, Wortpaare. Von
   // jeder Aufgabe führt „Zurück zum Text“ zum Nachschlagen und wieder zurück, ohne dass Antworten verloren gehen
@@ -91,8 +91,6 @@
   const missedItems: ItemId[] = []
   /** Startkarte, Text oder Aufgabe */
   let view = $state<'intro' | 'text' | 'question'>('intro')
-  /** über dem Text: Szene aufgeklappt (Antippen des Titels) */
-  let showScene = $state(false)
   /** die Aufgabe, bei der man ist, auch während man im Text nachschlägt; -1: beim ersten Lesen */
   let current = $state(-1)
   /** Zeile, die „Wo steht das?“ im Text markiert */
@@ -495,24 +493,14 @@
     {:else}
       <header class="head">
         <div class="title-row">
-          <!-- nur der Titel; die Szene zeigt ein Tipp darauf -->
-          <h1>
-            <button class="title-btn" aria-expanded={showScene} onclick={() => (showScene = !showScene)}>
-              {text.title}<span class="more" class:open={showScene} aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span>
-            </button>
-          </h1>
+          <!-- nur der Titel; Szene und Rolle stehen auf der Startkarte davor -->
+          <h1>{text.title}</h1>
           {#if !reviewing}
             <span class="helps" class:spent={!helpsLeft} role="status">
               {helpsLeft ? `Noch ${helpsLeft} ${helpsLeft === 1 ? 'Worthilfe' : 'Worthilfen'}` : 'Keine Worthilfe mehr'}
             </span>
           {/if}
         </div>
-        {#if showScene}
-          <div class="scene-box">
-            <p>{text.scene}</p>
-            {#if roleNote}<p class="small muted">{roleNote}</p>{/if}
-          </div>
-        {/if}
         {#if reviewing}
           <p class="muted small">
             Tippe auf {chat ? 'eine Sprechblase' : 'eine Zeile'},
@@ -692,50 +680,13 @@
     font-size: 1.5rem;
     line-height: 1.25;
   }
-  /* über dem Text: Titel (antippen zeigt die Szene) und Zähler der Worthilfen in einer Reihe */
+  /* über dem Text: Titel und Zähler der Worthilfen in einer Reihe */
   .title-row {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 6px 12px;
-  }
-  .title-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    min-height: 44px;
-    margin: 0 -6px;
-    padding: 0 6px;
-    border: none;
-    border-radius: 10px;
-    background: none;
-    color: inherit;
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-  }
-  .title-btn:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-  .more {
-    display: inline-flex;
-    color: var(--muted);
-    transform: rotate(90deg);
-    transition: transform 0.2s ease;
-  }
-  .more.open {
-    transform: rotate(-90deg);
-  }
-  .scene-box {
-    padding: 10px 14px;
-    border-radius: 12px;
-    background: var(--surface-2);
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    line-height: 1.45;
   }
   .scene {
     margin: 0;
