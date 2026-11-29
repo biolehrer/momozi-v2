@@ -243,6 +243,12 @@ function difficulty(e: Exercise): number {
 /** Zwei Übungen zum selben Satz liegen mindestens so viele Stellen auseinander: mindestens eine andere dazwischen */
 const SAME_SENTENCE_APART = 2
 
+/**
+ * Höchstens so oft Bilden (bauen, Lücken) direkt hintereinander, in der Einführung wie im Übungsblock (Rückmeldung
+ * des Nutzers vom 29.11.2026: mehrere Sätze am Stück zu bauen fühlte sich seltsam an)
+ */
+export const MAX_PRODUCE_RUN = 2
+
 /** Wie weit die Schwereren nach hinten rücken (Anteil des Blocks) */
 const RAMP = 0.15
 
@@ -298,7 +304,8 @@ export function arrange(understand: readonly Exercise[], produce: readonly Exerc
   )
   /** Sätze, die man im Block erst versteht und danach bildet */
   const toUnderstand = new Set(base.map(sentenceOf).filter((id) => id !== undefined && !built.has(id)))
-  const bound = produce.filter((e) => toUnderstand.has(sentenceOf(e)!))
+  // zum selben Satz das Leichtere zuerst: nach der Übersetzung bauen vor nach dem Gehörten
+  const bound = produce.filter((e) => toUnderstand.has(sentenceOf(e)!)).sort((a, b) => difficulty(a) - difficulty(b))
   // Hat ein Satz etwas zu bilden, kommt sein erstes Verstehen so früh, dass danach noch Platz dafür ist (mit Abstand)
   for (const id of new Set(bound.map(sentenceOf))) {
     const i = base.findIndex((e) => sentenceOf(e) === id)
@@ -369,33 +376,69 @@ export function arrange(understand: readonly Exercise[], produce: readonly Exerc
 const produces = (e: Exercise | undefined) => e?.kind === 'build' || e?.kind === 'gap'
 
 /**
- * Was danach noch direkt hintereinander zum selben Satz liegt, auseinanderrücken: eine der beiden Übungen dorthin,
- * wo es weniger solche Nachbarn gibt, ohne mehr als zweimal Bilden am Stück zu erzeugen, wo es sich vermeiden lässt,
- * ohne Bilden an den Anfang oder (bei Sätzen aus `toUnderstand`) vor das erste Verstehen seines Satzes zu ziehen; bei
- * gleich guten Stellen die nächste. Geht es nicht, bleibt es so.
+ * Was danach noch stört, auseinanderrücken: zwei Übungen zum selben Satz direkt hintereinander (wiegt schwerer) und
+ * Bilden öfter als MAX_PRODUCE_RUN am Stück (bleibt, wenn am Ende nur noch Bilden übrig ist). Dafür eine der Übungen
+ * woandershin oder etwas zum Verstehen in die Reihe Bilden hinein, dorthin, wo es insgesamt weniger solche Stellen
+ * gibt, ohne Bilden an den Anfang oder (bei Sätzen aus `toUnderstand`) vor das erste Verstehen seines Satzes zu ziehen;
+ * bei gleich guten Stellen die nächste. Geht es nicht, bleibt es so.
  */
 function separate(list: Exercise[], before: readonly Exercise[], toUnderstand: ReadonlySet<string | undefined>): Exercise[] {
   const at = (l: readonly Exercise[], k: number) => (k >= 0 ? l[k] : before[before.length + k])
-  const neighbours = (l: readonly Exercise[]) => l.filter((e, k) => sentenceOf(e) !== undefined && sentenceOf(e) === sentenceOf(at(l, k - 1))).length
-  const thirds = (l: readonly Exercise[]) => l.filter((e, k) => produces(e) && produces(at(l, k - 1)) && produces(at(l, k - 2))).length
-  const score = (l: readonly Exercise[]) => neighbours(l) * (l.length + 1) + thirds(l)
+  /** an Stelle k derselbe Satz wie direkt davor */
+  const twin = (l: readonly Exercise[], k: number) => sentenceOf(l[k]) !== undefined && sentenceOf(l[k]) === sentenceOf(at(l, k - 1))
+  /** an Stelle k Bilden, davor schon MAX_PRODUCE_RUN-mal */
+  const tooMany = (l: readonly Exercise[], k: number) => {
+    for (let j = 0; j <= MAX_PRODUCE_RUN; j++) if (!produces(at(l, k - j))) return false
+    return true
+  }
+  const count = (l: readonly Exercise[], bad: (l: readonly Exercise[], k: number) => boolean) => l.filter((_, k) => bad(l, k)).length
+  const score = (l: readonly Exercise[]) => count(l, twin) * (l.length + 1) + count(l, tooMany)
   const understoodFirst = (l: readonly Exercise[]) =>
     l.every((e, k) => !produces(e) || !toUnderstand.has(sentenceOf(e)) || l.slice(0, k).some((u) => u.kind === 'translate' && u.id === sentenceOf(e)))
   const inOrder = (l: readonly Exercise[]) => !(produces(l[0]) && l.some((e) => !produces(e))) && understoodFirst(l)
   let current = score(list)
-  for (let i = 1; i < list.length && neighbours(list) > 0; i++) {
-    if (sentenceOf(list[i]) === undefined || sentenceOf(list[i]) !== sentenceOf(list[i - 1])) continue
-    let best: { l: Exercise[]; score: number; d: number } | undefined
-    for (const from of [i - 1, i])
-      for (let to = 0; to < list.length; to++) {
-        if (to === from) continue
-        const moved = list.slice()
-        moved.splice(to, 0, ...moved.splice(from, 1))
-        const s = score(moved)
-        const d = Math.abs(to - from)
-        if (s < current && inOrder(moved) && (!best || s < best.score || (s === best.score && d < best.d))) best = { l: moved, score: s, d }
-      }
-    if (!best) continue
+  for (let i = 1; i < list.length && current > 0; i++) {
+    const pair = twin(list, i)
+    const run = tooMany(list, i)
+    if (!pair && !run) continue
+    /** beste Folge bisher: weniger Störstellen, bei gleich vielen die kleinere Verschiebung */
+    const best: { l?: Exercise[]; score: number; d: number } = { score: current, d: Infinity }
+    const consider = (l: Exercise[], d: number) => {
+      const s = score(l)
+      if ((s < best.score || (s === best.score && best.l && d < best.d)) && inOrder(l)) Object.assign(best, { l, score: s, d })
+    }
+    /** Übung von Stelle f nach Stelle to verschieben */
+    const shift = (f: number, to: number) => {
+      if (f === to) return
+      const l = list.slice()
+      l.splice(to, 0, ...l.splice(f, 1))
+      consider(l, Math.abs(to - f))
+    }
+    /** zwei Übungen tauschen */
+    const swap = (a: number, b: number) => {
+      if (a === b) return
+      const l = list.slice()
+      ;[l[a], l[b]] = [l[b], l[a]]
+      consider(l, Math.abs(a - b))
+    }
+    // eine der beiden Übungen zum selben Satz woandershin oder gegen eine andere tauschen
+    if (pair)
+      for (const k of [i - 1, i])
+        for (let to = 0; to < list.length; to++) {
+          shift(k, to)
+          swap(k, to)
+        }
+    if (run) {
+      const inRun = Array.from({ length: MAX_PRODUCE_RUN + 1 }, (_, j) => i - j).filter((k) => k >= 0)
+      // Bilden aus der Reihe woandershin oder etwas zum Verstehen hinein bzw. dagegen tauschen
+      for (const k of inRun) for (let to = 0; to < list.length; to++) shift(k, to)
+      list.forEach((e, f) => {
+        if (produces(e)) return
+        for (let to = Math.max(0, i - MAX_PRODUCE_RUN - 1); to <= Math.min(list.length - 1, i + 1); to++) shift(f, to)
+        for (const k of inRun) swap(f, k)
+      })
+    }
+    if (!best.l) continue
     list = best.l
     current = best.score
     i = 0
@@ -497,11 +540,18 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
   const pairs = pairsOf([...quizWords, ...shuffle(ctx.tilePool.filter((k) => !words.includes(k)), ctx.rng)], ctx)
   if (pairs && quizWords.length >= 2) intro.push(pairs)
 
-  // 3. Grammatik: jeder Punkt mit seinen Lernsätzen, gleich selbst gebaut (nach der Übersetzung, Wörter ganz)
+  // 3. Grammatik: jeder Punkt mit seinen Lernsätzen, gleich selbst gebaut (nach der Übersetzung, Wörter ganz), aber
+  //    höchstens MAX_PRODUCE_RUN am Stück: Weitere Lernsätze baut man sicher im Übungsblock, zwischen Übungen zum
+  //    Verstehen (sonst kamen nach einer Karte bis zu fünf Sätze hintereinander)
   const learn = part.sentences.map(ctx.sentence).filter((s): s is Sentence => !!s)
+  /** Lernsätze, die erst im Übungsblock gebaut werden */
+  const deferred = new Set<string>()
   const learnSentence = (id: string) => {
     const s = ctx.sentence(id)
-    if (s) intro.push(build(s, 'de', ctx))
+    if (!s) return
+    const last = intro.slice(-MAX_PRODUCE_RUN)
+    if (canBuild(s) && last.length === MAX_PRODUCE_RUN && last.every(produces)) deferred.add(id)
+    else intro.push(build(s, 'de', ctx))
   }
   const { groups, rest } = sentencesByGrammar(part, (id) => ctx.grammar(id)?.examples)
   /** Beispiele der Grammatikkarten: nicht gleich gebaut, sondern sicher im Übungsblock */
@@ -517,7 +567,7 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     ;(others.length ? others : g.sentences).forEach(learnSentence)
   }
 
-  // 4. übrige Lernsätze
+  // 4. übrige Lernsätze, ebenso
   rest.forEach(learnSentence)
 
   // 5. Übungsblock: Kandidaten mit Vorrang, dann so viel, wie in die Richtzeit passt
@@ -536,10 +586,17 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     slots.push({ kind: 'gap', phase: 1, rank: 0, make: () => ({ kind: 'gap', id: s.id, gap: d.gap, options: options() }) })
   }
   // Lernsätze sind schon gebaut: noch einmal verstehen, dann nach dem Gehörten bauen. Beispiele der Grammatikkarten
-  // standen nur auf der Karte: jetzt sicher selbst bauen, dann verstehen, wenn Zeit ist
-  learn.forEach((s, i) =>
-    slots.push(...(shown.has(s.id) ? formSlots(s, ['B', i % 2 ? 'R' : 'H'], [0, 2], ctx) : formSlots(s, [i % 2 ? 'R' : 'H', 'D'], [1, 2], ctx))),
-  )
+  // standen nur auf der Karte: jetzt sicher selbst bauen, dann verstehen, wenn Zeit ist. Zurückgestellte Lernsätze
+  // (siehe 3.) bauen sicher wie das Beispiel, dazu wie die übrigen Lernsätze verstehen und nach dem Gehörten bauen
+  learn.forEach((s, i) => {
+    const understand: Form = i % 2 ? 'R' : 'H'
+    if (shown.has(s.id)) slots.push(...formSlots(s, ['B', understand], [0, 2], ctx))
+    else {
+      // zurückgestellt: hier zum ersten Mal gebaut, die Wörter ganz wie in der Einführung
+      if (deferred.has(s.id)) slots.push({ kind: 'build', phase: 1, rank: 0, make: () => build(s, 'de', ctx) })
+      slots.push(...formSlots(s, [understand, 'D'], [1, 2], ctx))
+    }
+  })
   // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion, aus der Lernkartei
   const once = (ids: readonly string[], rank: number, max: number, offset: number) => {
     let n = 0
