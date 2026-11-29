@@ -152,7 +152,7 @@ Wo die Knoten stehen und was die Texte dürfen (HSK 1, im Generator festgelegt):
 - Eine Geschichte je Einheit, direkt vor dem Test. Ein Gespräch steht hinter der Lektion, mit der die Wörter seiner Szene vollständig sind; in HSK 1 sind es vier (nach dem Weg fragen, Frühstück bestellen, handeln, Taxi fahren). Podcasts gibt es nur ein bis drei je Stufe, jeder direkt nach einem Training; in HSK 1 sind es zwei. So bleibt es bei wenigen, übersichtlichen Texten je Stufe.
 - Die Texte handeln von den festen Figuren (`docs/figuren-und-szenen.md`) und sind eigene Texte, keine Übernahmen aus anderen Lehrwerken oder Seiten.
 - Sie nutzen nur Wörter und Grammatik, die bis zum Knoten eingeführt sind. Die Wörter kontrolliert die Inhaltsprüfung, die Grammatik nicht: Sie wird beim Schreiben gegen die bis dahin eingeführten Grammatikpunkte geprüft (zum Beispiel kein 了 nach dem Verb vor der Lektion, die es einführt).
-- Die Texte sind kurz und einfach: Eine Geschichte hat 3 bis 6 kurze Zeilen, ein Gespräch 5 bis 8, ein Podcast 6 bis 10, dazu je 2 Fragen am Ende.
+- Die Texte sind kurz und einfach: Eine Geschichte hat 3 bis 6 kurze Zeilen, ein Gespräch 5 bis 8, ein Podcast 6 bis 10. Nach einer Geschichte kommen 5 Aufgaben: 2 Verständnisfragen, dann eine Lücke, eine Reihenfolge oder eine zweite Lücke und zum Schluss Wortpaare. Nach einem Gespräch oder Podcast kommen 2 Verständnisfragen.
 - Im Gespräch spielen die Lernenden eine Figur (`role`), die mindestens zwei Zeilen spricht. Gespräch und Podcast haben genau zwei Sprecher, eine Frauen- und eine Männerstimme (`voice` `f` und `m`), damit sie später mit den beiden Stimmen der App vertont werden können.
 
 ## sentences.json

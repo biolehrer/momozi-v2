@@ -91,6 +91,33 @@
             "Er ist Chinese."
           ],
           "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-st01-02",
+          "gap": 3,
+          "wrong": [
+            "很|hen3",
+            "不|bu4"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h1-st01-03",
+          "gap": 3,
+          "wrong": [
+            "吗|ma5",
+            "姓|xing4"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "老师|lao3 shi1",
+            "同学|tong2 xue2",
+            "德国|de2 guo2",
+            "美国|mei3 guo2"
+          ]
         }
       ],
       "reviewed": {
@@ -197,6 +224,32 @@
             "8"
           ],
           "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-st02-04",
+          "gap": 2,
+          "wrong": [
+            "二|er4",
+            "第|di4"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-st02-01",
+            "h1-st02-02",
+            "h1-st02-03"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "弟弟|di4 di5",
+            "姐姐|jie3 jie5",
+            "学校|xue2 xiao4",
+            "小学生|xiao3 xue2 sheng1"
+          ]
         }
       ],
       "reviewed": {
@@ -295,6 +348,33 @@
             "zu Hause"
           ],
           "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-st03-02",
+          "gap": 1,
+          "wrong": [
+            "有|you3",
+            "是|shi4"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h1-st03-03",
+          "gap": 4,
+          "wrong": [
+            "住|zhu4",
+            "去|qu4"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "书店|shu1 dian4",
+            "学校|xue2 xiao4",
+            "前|qian2",
+            "后|hou4"
+          ]
         }
       ],
       "reviewed": {
@@ -405,6 +485,33 @@
             "Sie isst lieber einen Hamburger."
           ],
           "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-st04-04",
+          "gap": 3,
+          "wrong": [
+            "做饭|zuo4 fan4",
+            "米饭|mi3 fan4"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h1-st04-05",
+          "gap": 1,
+          "wrong": [
+            "一点儿|yi4 dian3 r5",
+            "吗|ma5"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "饺子|jiao3 zi5",
+            "晚上|wan3 shang5",
+            "好吃|hao3 chi1",
+            "喜欢|xi3 huan5"
+          ]
         }
       ],
       "reviewed": {
@@ -520,6 +627,32 @@
             "Herr Wang ist krank."
           ],
           "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-st05-03",
+          "gap": 3,
+          "wrong": [
+            "点|dian3",
+            "号|hao4"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-st05-02",
+            "h1-st05-03",
+            "h1-st05-05"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "起床|qi3 chuang2",
+            "睡觉|shui4 jiao4",
+            "上课|shang4 ke4",
+            "今天|jin1 tian1"
+          ]
         }
       ],
       "reviewed": {
@@ -633,6 +766,33 @@
             "einen Hund"
           ],
           "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-st06-01",
+          "gap": 4,
+          "wrong": [
+            "件|jian4",
+            "本|ben3"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h1-st06-04",
+          "gap": 1,
+          "wrong": [
+            "吗|ma5",
+            "很|hen3"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "狗|gou3",
+            "猫|mao1",
+            "非常|fei1 chang2",
+            "小|xiao3"
+          ]
         }
       ],
       "reviewed": {
@@ -765,6 +925,33 @@
             "doch ins Kino zu gehen"
           ],
           "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-st07-05",
+          "gap": 5,
+          "wrong": [
+            "有点儿|you3 dian3 r5",
+            "非常|fei1 chang2"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-st07-02",
+            "h1-st07-03",
+            "h1-st07-05",
+            "h1-st07-06"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "电影|dian4 ying3",
+            "下雨|xia4 yu3",
+            "唱|chang4",
+            "好听|hao3 ting1"
+          ]
         }
       ],
       "reviewed": {
@@ -889,6 +1076,33 @@
             "auf einem Stuhl"
           ],
           "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-st08-06",
+          "gap": 3,
+          "wrong": [
+            "喜欢|xi3 huan5",
+            "正在|zheng4 zai4"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-st08-02",
+            "h1-st08-04",
+            "h1-st08-05",
+            "h1-st08-06"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "手机|shou3 ji1",
+            "桌子|zhuo1 zi5",
+            "椅子|yi3 zi5",
+            "小朋友|xiao3 peng2 you3"
+          ]
         }
       ],
       "reviewed": {
