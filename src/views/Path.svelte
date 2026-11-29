@@ -5,11 +5,12 @@
   // weitere Spielmechanik. Die freie Wiederholung der Lernkartei steht im Tab „Üben“ (PracticeHub.svelte).
   // Aussehen: ein scrollbarer Weg statt einer Liste. Jede Einheit ist ein Abschnitt mit farbigem Kopf (Nummer, Titel,
   // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Der Kopf bleibt beim
-  // Scrollen unter der Kopfzeile stehen, bis der Kopf der nächsten Einheit ihn hinausschiebt. Darunter stehen die
-  // Knoten groß auf einer geraden Linie in der Mitte, die Beschriftung abwechselnd rechts und links daneben; die Linie
-  // ist bis zum letzten geschafften Knoten farbig. Jeder Knoten zeigt das Symbol seiner Art, Lektionen alle dasselbe
-  // (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den Knoten zeigt, wie viele
-  // geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
+  // Scrollen unter der Kopfzeile stehen, bis der Kopf der nächsten Einheit ihn hinausschiebt. Darunter schlängelt sich
+  // ein Weg durch die großen Knoten, in jeder Einheit anders (lib/trail.ts: Bögen verschiedener Weite, Stationen wie
+  // Training und Geschichte außen am Scheitel, der Test in der Mitte); die Beschriftung steht auf der Seite mit mehr
+  // Platz. Der Weg ist bis zum nächsten Knoten dunkelgrau (gegangen), danach hellgrau. Jeder Knoten zeigt das Symbol
+  // seiner Art, Lektionen alle dasselbe (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den
+  // Knoten zeigt, wie viele geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
   // Keine Knöpfe über dem Weg: Man tippt auf einen Knoten und startet im kleinen Fenster. Eine geschaffte Lektion
   // bietet dort „Wiederholen“ (gemischte Runde aus allen Teilen).
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
@@ -31,6 +32,7 @@
   import { go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
+  import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
 
   const data = course.data!
 
@@ -48,11 +50,39 @@
   const partsOf = (s: PathStep) => partsDone(progress.lessons.get(s.id), totalOf(s))
   const level = $derived(currentLevel(data.path, done))
   const nextStep = $derived<PathStep | undefined>(data.steps[states.indexOf('current')])
+  /** bis hierher ist man gekommen (nächster Knoten oder letzter geschaffter): der Weg dorthin ist gegangen */
+  const reached = $derived(new Set(data.steps.slice(0, Math.max(states.indexOf('current'), states.lastIndexOf('done')) + 1).map((s) => s.id)))
   /** Audiodatenbank erreichbar? Sonst läuft die vorläufige Aussprache aus Momozì */
   const newAudio = $derived(audio.ready && !!audioIndex())
 
   /** Stufen mit ihren Einheiten (in Pfad-Reihenfolge) */
   const units = unitStepsOf(data.steps)
+  /** Form des Wegs je Einheit (lib/trail.ts): seitliche Lage der Knoten und Seite ihrer Beschriftung */
+  const shapes = new Map(
+    units.map((u) => {
+      const x = trailOffsets(u.steps.map((s) => s.kind), u.number)
+      return [u.id, { x, sides: labelSides(x) }]
+    }),
+  )
+  /** gezeichneter Weg je Einheit: Größe der Fläche und ein Wegstück von Knoten zu Knoten */
+  let ways = $state<Record<string, { w: number; h: number; d: string[] }>>({})
+
+  /** Weg einer Einheit an ihren Knoten messen und zeichnen, neu bei jeder Größenänderung (Breite, Schrift, Umbruch) */
+  function drawWay(id: string) {
+    return (box: HTMLElement) => {
+      const draw = () => {
+        const b = box.getBoundingClientRect()
+        const points: Point[] = [...box.querySelectorAll<HTMLElement>('.spot')].map((spot) => {
+          const r = spot.getBoundingClientRect()
+          return { x: r.left + r.width / 2 - b.left, y: r.top + r.height / 2 - b.top }
+        })
+        ways[id] = { w: b.width, h: b.height, d: trailSegments(points) }
+      }
+      const observer = new ResizeObserver(draw)
+      observer.observe(box)
+      return () => observer.disconnect()
+    }
+  }
   const levels = data.levels.map((lvl) => ({ level: lvl, units: units.filter((u) => u.level === lvl) }))
   /** angezeigte Stufe: aus der Adresse, sonst die Stufe der nächsten Lektion; nur Stufen mit Lektionen */
   const asked = Number(route.query.get('hsk'))
@@ -198,6 +228,7 @@
       </button>
     {/if}
     {#each shownUnits as u (u.id)}
+      {@const shape = shapes.get(u.id)}
       <section class="unit tint {unitHue(u.number)}" aria-labelledby="unit-{u.id}">
         <!-- bleibt beim Scrollen oben stehen, bis der Kopf der nächsten Einheit kommt -->
         <div class="banner-wrap">
@@ -209,31 +240,42 @@
             {#if isIconName(u.icon)}<span class="banner-icon" aria-hidden="true"><Icon name={u.icon} size={30} /></span>{/if}
           </header>
         </div>
-        <ol class="trail">
-          {#each u.steps as s, i (s.id)}
-            {@const st = stateOf.get(s.id) ?? 'locked'}
-            {@const total = totalOf(s)}
-            {@const ring = total > 1 && st !== 'locked'}
-            {@const lb = label(s)}
-            <!-- Beschriftung abwechselnd rechts und links vom Knoten -->
-            <li class="stop {st}" class:flip={i % 2 === 1}>
-              <button class="node" onclick={() => (open = s)}>
-                <span class="spot" aria-hidden="true">
-                  {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
-                  <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
-                  <span class="dot" class:ringed={ring}><Icon name={KIND_ICONS[s.kind]} size={30} /></span>
-                </span>
-                <span class="label">
-                  <span class="title">{lb.title}</span>
-                  <span class="sub">{lb.sub}</span>
-                  {#if st === 'current'}<span class="next-badge">Als Nächstes</span>{/if}
-                </span>
-                {#if st === 'done' || st === 'locked'}<span class="sr-only">{st === 'done' ? 'geschafft' : 'gesperrt'}</span>{/if}
-                {#if ring}<span class="sr-only">{partsOf(s)} von {total} Teilen geschafft</span>{/if}
-              </button>
-            </li>
-          {/each}
-        </ol>
+        <!-- der Weg liegt unter den Knoten: ein Stück je Schritt, dunkel bis zum nächsten Knoten, danach hell -->
+        <div class="trail-box" {@attach drawWay(u.id)}>
+          {#if ways[u.id]}
+            {@const way = ways[u.id]}
+            <svg class="way" width={way.w} height={way.h} viewBox="0 0 {way.w} {way.h}" aria-hidden="true">
+              {#each way.d as d, i (i)}
+                <path {d} class:walked={reached.has(u.steps[i + 1]?.id ?? '')} />
+              {/each}
+            </svg>
+          {/if}
+          <ol class="trail">
+            {#each u.steps as s, i (s.id)}
+              {@const st = stateOf.get(s.id) ?? 'locked'}
+              {@const total = totalOf(s)}
+              {@const ring = total > 1 && st !== 'locked'}
+              {@const lb = label(s)}
+              <!-- Knoten seitlich versetzt (--dx), die Beschriftung auf der Seite mit mehr Platz -->
+              <li class="stop {st}" class:flip={shape?.sides[i] === 'left'} style:--dx={shape?.x[i] ?? 0}>
+                <button class="node" onclick={() => (open = s)}>
+                  <span class="spot" aria-hidden="true">
+                    {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
+                    <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
+                    <span class="dot" class:ringed={ring}><Icon name={KIND_ICONS[s.kind]} size={30} /></span>
+                  </span>
+                  <span class="label">
+                    <span class="title">{lb.title}</span>
+                    <span class="sub">{lb.sub}</span>
+                    {#if st === 'current'}<span class="next-badge">Als Nächstes</span>{/if}
+                  </span>
+                  {#if st === 'done' || st === 'locked'}<span class="sr-only">{st === 'done' ? 'geschafft' : 'gesperrt'}</span>{/if}
+                  {#if ring}<span class="sr-only">{partsOf(s)} von {total} Teilen geschafft</span>{/if}
+                </button>
+              </li>
+            {/each}
+          </ol>
+        </div>
       </section>
     {:else}
       <p class="muted">Für HSK {shown} folgen die Lektionen.</p>
@@ -528,10 +570,12 @@
     --banner-h: 96px;
   }
   .unit {
-    /* Knoten, Ring darum und Abstand zwischen zwei Knoten */
+    /* Knoten, Ring darum, Abstand zwischen zwei Knoten und wie weit ein Knoten höchstens zur Seite rückt (Anteil der
+       Breite, lib/trail.ts gibt je Knoten -1 bis 1 vor) */
     --node: 64px;
     --spot: 84px;
-    --gap: 26px;
+    --gap: 46px;
+    --swing: min(23%, 110px);
     --line: var(--u-line);
   }
   /* Kopf der Einheit: bleibt unter der Kopfzeile stehen, solange sein Abschnitt zu sehen ist (sticky im Abschnitt).
@@ -597,6 +641,7 @@
   }
   /* unten der Abstand zur nächsten Einheit (siehe .banner-wrap) */
   .trail {
+    position: relative;
     list-style: none;
     margin: 0;
     padding: 30px 0 32px;
@@ -604,30 +649,37 @@
     flex-direction: column;
     gap: var(--gap);
   }
+  /* Weg unter den Knoten (SVG, gezeichnet in drawWay): breit und rund, gegangen dunkelgrau, noch offen hellgrau */
+  .trail-box {
+    position: relative;
+  }
+  .way {
+    position: absolute;
+    left: 0;
+    top: 0;
+    overflow: visible;
+    pointer-events: none;
+  }
+  .way path {
+    fill: none;
+    stroke: var(--trail-off);
+    stroke-width: 10;
+    stroke-linecap: round;
+    transition: stroke 0.4s ease-out;
+  }
+  .way path.walked {
+    stroke: var(--trail-on);
+  }
   .stop {
     position: relative;
   }
-  /* gerade Linie von Knoten zu Knoten, farbig ab einem geschafften Knoten */
-  .stop:not(:last-child)::after {
-    content: '';
-    position: absolute;
-    left: 50%;
-    width: 6px;
-    margin-left: -3px;
-    top: calc(var(--spot) / 2);
-    bottom: calc(-1 * (var(--gap) + var(--spot) / 2));
-    border-radius: 3px;
-    background: var(--u-line);
-  }
-  .stop.done:not(:last-child)::after {
-    background: var(--u);
-  }
+  /* Knoten um --dx versetzt: Spalte 1 reicht bis kurz vor den Knoten, Spalte 3 nimmt den Rest */
   .node {
     position: relative;
     z-index: 1;
     width: 100%;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) var(--spot) minmax(0, 1fr);
+    grid-template-columns: calc(50% + var(--dx, 0) * var(--swing) - var(--spot) / 2 - 12px) var(--spot) minmax(0, 1fr);
     column-gap: 12px;
     align-items: start;
     padding: 0;
