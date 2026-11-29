@@ -10,6 +10,7 @@
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import Popup from '../components/Popup.svelte'
+  import QuickMenu from '../components/QuickMenu.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import BuildSentence from '../components/lesson/BuildSentence.svelte'
   import Done from '../components/lesson/Done.svelte'
@@ -25,11 +26,13 @@
   import type { Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { planForLesson, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
+  import { missedWords } from '../lib/pinyin-mode'
+  import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { levelSummaries, partsDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishNode, finishReview, progress } from '../lib/progress.svelte'
   import { seedFrom } from '../lib/rng'
   import { back, go, route } from '../lib/router.svelte'
-  import { app, saveSettings } from '../lib/state.svelte'
+  import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
 
   const data = course.data!
@@ -65,6 +68,8 @@
     next?: { label: string; go: () => void }
   } | null>(null)
   let confirmExit = $state(false)
+  /** Zahnrad-Fenster offen: Tasten gehören ihm */
+  let menuOpen = $state(false)
   let saving = $state(false)
   let error = $state('')
 
@@ -215,13 +220,8 @@
     back('/')
   }
 
-  async function togglePinyin() {
-    app.settings.showPinyin = !app.settings.showPinyin
-    await saveSettings()
-  }
-
   function onkeydown(e: KeyboardEvent) {
-    if (confirmExit) return
+    if (confirmExit || menuOpen) return
     if (e.key === 'Escape') close()
     // kurz warten, damit dieselbe Enter-Taste nicht gleich die Rückmeldung überspringt
     else if (feedback && e.key === 'Enter' && !e.repeat && performance.now() - feedbackAt > 150) {
@@ -230,7 +230,12 @@
     }
   }
 
-  const pinyin = $derived(app.settings.showPinyin)
+  /**
+   * Pinyin in den Übungen nach der Pinyin-Stufe (lib/pinyin-mode.ts); ein Wort, das in dieser Runde falsch war, zeigt es
+   * gleich wieder. Grammatikkarten erklären Neues und zeigen es außer bei „Aus“ überall.
+   */
+  const pinyin = $derived(currentPinyin(missedWords(session?.first ?? {})))
+  const explainPinyin = $derived(app.settings.pinyin !== 'aus')
   const title = lesson
     ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 && round !== 'mix' ? ` · Teil ${round + 1} von ${totalParts}` : ''}`
     : training
@@ -262,7 +267,7 @@
       >
         <span style="width: {100 * (session ? progressOf(session) : 0)}%"></span>
       </div>
-      <button class="py-toggle" aria-pressed={pinyin} title="Pinyin anzeigen" aria-label="Pinyin anzeigen" onclick={togglePinyin}>拼</button>
+      <QuickMenu bind:open={menuOpen} />
     {/if}
   </div>
 
@@ -300,7 +305,7 @@
           {:else if ex.kind === 'pairs'}
             <Pairs {ex} {pinyin} onresult={(c, wrongItems) => result(c, { wrongItems })} />
           {:else if ex.kind === 'grammar'}
-            <GrammarCard id={ex.id} example={ex.example} {pinyin} onnext={seen} />
+            <GrammarCard id={ex.id} example={ex.example} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'build'}
             <BuildSentence {ex} {pinyin} onresult={(c, note) => result(c, { note })} />
           {:else if ex.kind === 'translate'}
@@ -356,10 +361,10 @@
 </div>
 
 {#if confirmExit}
-  <Popup title={training ? 'Training abbrechen?' : isReview ? 'Wiederholung abbrechen?' : 'Lektion abbrechen?'} onclose={() => (confirmExit = false)}>
+  <Popup title={training ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : 'Lektion verlassen?'} onclose={() => (confirmExit = false)}>
     <p>Dein Fortschritt in dieser Runde geht verloren. Bereits abgeschlossene Lektionen bleiben erhalten.</p>
     <div class="actions">
-      <button class="btn" onclick={leave}>Abbrechen</button>
+      <button class="btn" onclick={leave}>Verlassen</button>
       <button class="btn primary" onclick={() => (confirmExit = false)}>Weiterlernen</button>
     </div>
   </Popup>
@@ -377,7 +382,7 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: calc(var(--safe-top) + 6px) 14px 6px 6px;
+    padding: calc(var(--safe-top) + 6px) 6px 6px;
     max-width: 760px;
     margin: 0 auto;
   }
@@ -397,23 +402,6 @@
     background: var(--accent);
     border-radius: 6px;
     transition: width 0.35s ease;
-  }
-  .py-toggle {
-    width: 44px;
-    height: 44px;
-    flex-shrink: 0;
-    border-radius: 12px;
-    border: 1px solid var(--line);
-    background: transparent;
-    font-family: var(--font-zh);
-    font-size: 1.3rem;
-    color: var(--muted);
-    cursor: pointer;
-  }
-  .py-toggle[aria-pressed='true'] {
-    background: var(--accent-soft);
-    border-color: transparent;
-    color: var(--accent);
   }
   .body {
     max-width: 680px;

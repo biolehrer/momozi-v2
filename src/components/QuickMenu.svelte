@@ -1,0 +1,213 @@
+<script lang="ts">
+  // Zahnrad oben rechts in Lektionen, Geschichten und Gesprächen: ein kleines Fenster für Einstellungen, die man mitten
+  // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
+  // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“. Weitere Punkte kommen als eigene Zeile dazu.
+  // Eine Wahl wirkt sofort, das Fenster bleibt offen, damit man sieht, was sich ändert; es schließt mit dem Zahnrad,
+  // mit Escape, mit Antippen außerhalb oder wenn der Fokus es verlässt. Pfeiltasten wählen die Pinyin-Stufe wie bei
+  // Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
+  import { tick } from 'svelte'
+  import Icon from './Icon.svelte'
+  import { PINYIN_MODES, type PinyinMode } from '../lib/pinyin-mode'
+  import { currentAutoStatusShort, setPinyinMode } from '../lib/pinyin-mode.svelte'
+  import { app, saveSettings } from '../lib/state.svelte'
+
+  let { open = $bindable(false) }: { open?: boolean } = $props()
+
+  const LABEL: Record<PinyinMode, string> = { immer: 'Immer', automatisch: 'Automatisch', aus: 'Aus' }
+
+  let root = $state<HTMLElement | null>(null)
+  let button = $state<HTMLButtonElement | null>(null)
+  let panel = $state<HTMLElement | null>(null)
+
+  const radios = () => [...(panel?.querySelectorAll<HTMLElement>('[role="radio"]') ?? [])]
+
+  async function show() {
+    open = true
+    await tick()
+    radios()
+      .find((el) => el.getAttribute('aria-checked') === 'true')
+      ?.focus()
+  }
+
+  function hide(refocus = true) {
+    open = false
+    if (refocus) button?.focus()
+  }
+
+  async function choose(mode: PinyinMode) {
+    await setPinyinMode(mode)
+  }
+
+  async function setToneColors(on: boolean) {
+    app.settings.toneColors = on
+    await saveSettings()
+  }
+
+  function onkeydown(e: KeyboardEvent) {
+    e.stopPropagation()
+    if (e.key === 'Escape') {
+      e.preventDefault()
+      return hide()
+    }
+    const step = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0
+    const list = radios()
+    const i = list.indexOf(document.activeElement as HTMLElement)
+    if (!step || i < 0) return
+    e.preventDefault()
+    const k = (i + step + list.length) % list.length
+    list[k].focus()
+    void choose(PINYIN_MODES[k])
+  }
+
+  function onpointerdown(e: PointerEvent) {
+    if (open && root && !root.contains(e.target as Node)) hide(false)
+  }
+
+  /** Fokus verlässt das Fenster (Tab): schließen */
+  function onfocusout(e: FocusEvent) {
+    const to = e.relatedTarget as Node | null
+    if (open && to && root && !root.contains(to)) hide(false)
+  }
+</script>
+
+<svelte:window {onpointerdown} />
+
+<div class="quick" bind:this={root} {onfocusout}>
+  <button
+    class="icon-btn"
+    class:open
+    bind:this={button}
+    aria-label="Einstellungen"
+    title="Einstellungen"
+    aria-haspopup="dialog"
+    aria-expanded={open}
+    onclick={() => (open ? hide() : show())}><Icon name="gear" /></button
+  >
+  {#if open}
+    <div class="panel" role="dialog" aria-label="Einstellungen" tabindex="-1" bind:this={panel} {onkeydown}>
+      <p class="title" id="quick-pinyin">Pinyin</p>
+      <div class="seg" role="radiogroup" aria-labelledby="quick-pinyin">
+        {#each PINYIN_MODES as m (m)}
+          {@const on = app.settings.pinyin === m}
+          <button role="radio" aria-checked={on} tabindex={on ? 0 : -1} onclick={() => choose(m)}>{LABEL[m]}</button>
+        {/each}
+      </div>
+      {#if app.settings.pinyin === 'automatisch'}<p class="status">{currentAutoStatusShort()}</p>{/if}
+      <label class="row">
+        <span class="row-text">
+          <span class="label">Töne farbig</span>
+          <span class="sample" aria-hidden="true"
+            ><span class="tone1">mā</span> <span class="tone2">má</span> <span class="tone3">mǎ</span> <span class="tone4">mà</span></span
+          >
+        </span>
+        <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => setToneColors(e.currentTarget.checked)} />
+      </label>
+    </div>
+  {/if}
+</div>
+
+<style>
+  .quick {
+    position: relative;
+    flex-shrink: 0;
+  }
+  .icon-btn {
+    color: var(--muted);
+  }
+  .icon-btn.open {
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+  .panel {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    z-index: 40;
+    width: min(300px, calc(100vw - 24px));
+    padding: 10px 12px 12px;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
+    animation: panel-in 0.14s ease-out;
+  }
+  .panel:focus {
+    outline: none;
+  }
+  .title {
+    margin: 2px 2px 8px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  /* Pinyin-Stufe: drei Felder in einer Zeile wie .segmented in den Optionen, etwas kleiner */
+  .seg {
+    display: flex;
+    gap: 3px;
+    padding: 3px;
+    border-radius: 12px;
+    background: var(--surface-2);
+  }
+  .seg button {
+    flex: 1 1 auto;
+    min-height: 40px;
+    padding: 0 8px;
+    border: none;
+    border-radius: 9px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .seg button[aria-checked='true'] {
+    background: var(--surface);
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+  }
+  .seg button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+  }
+  .status {
+    margin: 6px 2px 0;
+    font-size: 0.8rem;
+    line-height: 1.3;
+    color: var(--muted);
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    cursor: pointer;
+  }
+  .row-text {
+    flex: 1;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 2px 10px;
+  }
+  .label {
+    font-weight: 600;
+  }
+  .sample {
+    font-size: 0.9rem;
+  }
+  .switch:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  @keyframes panel-in {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+  }
+</style>

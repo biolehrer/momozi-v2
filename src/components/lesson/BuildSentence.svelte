@@ -3,6 +3,7 @@
   // (lib/lesson/distractors.ts). Antippen eines Bausteins spielt nur dieses Wort; nach der Lösung spielt die Lektion
   // den ganzen Satz (views/Lesson.svelte). Richtig ist jede Folge, die den Satz, eine weitere Wortstellung (alt) oder
   // die Anrede am anderen Ende ergibt (lib/lesson/answer.ts). Satzzeichen stehen von selbst im Antwortfeld.
+  // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin-mode.ts).
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
@@ -10,10 +11,11 @@
   import { course } from '../../lib/course.svelte'
   import { addressCheck, answerLayout, checkBuild, type BuildResult } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
+  import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
   import { app } from '../../lib/state.svelte'
 
   type Build = Extract<Exercise, { kind: 'build' }>
-  let { ex, pinyin, onresult }: { ex: Build; pinyin: boolean; onresult: (correct: boolean, note?: Exclude<BuildResult, 'exact' | false>) => void } =
+  let { ex, pinyin, onresult }: { ex: Build; pinyin: PinyinShow; onresult: (correct: boolean, note?: Exclude<BuildResult, 'exact' | false>) => void } =
     $props()
 
   const data = course.data!
@@ -83,7 +85,7 @@
       <!-- Baustein und folgendes Satzzeichen bleiben beim Umbruch zusammen -->
       <span class="answer-word">
         <button class="tile" disabled={checked !== null} onclick={() => tap(id)}>
-          {#if pinyin}<span class="t-py"><Pinyin n={tiles[id].w.n} /></span>{/if}
+          {#if showsPinyin(pinyin, tiles[id].key)}<span class="t-py"><Pinyin n={tiles[id].w.n} /></span>{/if}
           <span class="t-hz" lang="zh-Hans">{tiles[id].w.s}</span>
         </button>
         {#if part.marks}<span class="punct" lang="zh-Hans" aria-hidden="true">{part.marks}</span>{/if}
@@ -95,7 +97,7 @@
   <div class="bank">
     {#each tiles as t (t.id)}
       <button class="tile" class:used={chosen.includes(t.id)} disabled={chosen.includes(t.id) || checked !== null} onclick={() => tap(t.id)}>
-        {#if pinyin}<span class="t-py"><Pinyin n={t.w.n} /></span>{/if}
+        {#if showsPinyin(pinyin, t.key)}<span class="t-py"><Pinyin n={t.w.n} /></span>{/if}
         <span class="t-hz" lang="zh-Hans">{t.w.s}</span>
       </button>
     {/each}
