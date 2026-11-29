@@ -1,11 +1,11 @@
 <script lang="ts">
   // Sprechübung in der Lektion (lib/lesson/speak.ts): ein Wort hören und nachsprechen. Die App prüft auf dem Gerät Ton,
-  // groben Laut und Hauch (lib/speech/word-check.ts, nachsichtiges Urteil lessonOk: bei Zweisilbern zählt nur die
-  // erste Silbe). Nichts davon zählt als Fehler. Unten links „Gerade nicht“ (blendet Sprechübungen eine Weile aus),
-  // rechts „Weiter“: erst aktiv, wenn das Wort passte (grün mit Häkchen), nach dem zweiten Fehlversuch zurückhaltend
-  // grau als „Trotzdem weiter“, damit Weitergehen nicht wie ein Erfolg aussieht. Die Rückmeldung ist eine kurze
-  // Zeile; war der Ton falsch, zeigt die Tonhöhen-Grafik die eigene Kurve über der Soll-Kurve. Die Aufnahme bleibt im
-  // Arbeitsspeicher.
+  // groben Laut und Hauch (lib/speech/word-check.ts, Urteil lessonOk: bei Zweisilbern zählt nur die erste Silbe).
+  // Nichts davon zählt als Fehler. Unten links „Gerade nicht“ (blendet Sprechübungen eine Weile aus), rechts „Weiter“:
+  // erst aktiv, wenn das Wort passte (grün mit Häkchen), nach dem zweiten Fehlversuch zurückhaltend grau als „Trotzdem
+  // weiter“, damit Weitergehen nicht wie ein Erfolg aussieht. Die Rückmeldung ist je Befund eine kurze Zeile; war der
+  // Ton falsch oder unklar, zeigt ab dann die Tonhöhen-Grafik die eigene Kurve über der Soll-Kurve (vorher nicht, das
+  // wäre beim ersten Versuch zu viel). Die Aufnahme bleibt im Arbeitsspeicher.
   // Pinyin nach der Pinyin-Stufe wie bei den Wortabfragen, nach dem ersten Versuch immer.
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
@@ -19,12 +19,12 @@
   import { SPEAK_PAUSE_MINUTES, SPEAK_TRIES } from '../../lib/lesson/speak'
   import { Peek } from '../../lib/peek.svelte'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
-  import { soundLine, toneLine } from '../../lib/speech/feedback'
+  import { lessonLines, soundLine } from '../../lib/speech/feedback'
   import { loadBuffer, mic, record, releaseAudio, stopRecording } from '../../lib/speech/mic.svelte'
   import { soundFeatures, type Features, type Template } from '../../lib/speech/sound'
   import { loadTemplates } from '../../lib/speech/templates'
   import { targetCurve, type Tone } from '../../lib/speech/tone-check'
-  import { checkWord, lessonOk, tonesOfKey, type WordCheck } from '../../lib/speech/word-check'
+  import { borderline, checkWord, lessonOk, tonesOfKey, type WordCheck } from '../../lib/speech/word-check'
   import { app } from '../../lib/state.svelte'
   import { coloredChars, toneClass } from '../../lib/tone-colors'
 
@@ -53,20 +53,21 @@
   const finished = $derived(ok || tries >= SPEAK_TRIES)
   const listening = $derived(mic.phase !== 'idle')
   /** kurze Rückmeldung: Ton der ersten Silbe, Laut */
-  const lines = $derived(check && check.status === 'ok' ? [toneLine(check.syllables[0]), soundLine(check)].filter((l): l is string => !!l) : [])
+  const lines = $derived(check ? lessonLines(check) : [])
   const soundWrong = $derived(!!check && !!soundLine(check))
   /** Ton der ersten Silbe falsch: Grafik zeigen */
   const toneWrong = $derived(check?.status === 'ok' && check.syllables[0]?.ok === false)
+  /** Tonhöhen-Grafik erst nach einem Versuch mit falschem oder unklarem Ton (als Hilfe), danach bleibt sie */
+  let showChart = $state(false)
 
   // Soll und Ist für die Grafik; bei Zweisilbern ist nur die erste Silbe rot markierbar (nur sie zählt)
   const chart = $derived.by((): ChartSyllable[] => {
-    if (!check || check.status !== 'ok') return []
-    const c = check
+    const c = check?.status === 'ok' ? check : null
     return tones.map((t, i) => ({
       target: targetCurve(t, tones.length === 1 ? 'alone' : i === 0 ? 'first' : 'last', 20, i > 0 && tones[i - 1] !== 5 ? (tones[i - 1] as Tone) : undefined),
       tone: t,
-      own: c.syllables[i]?.contour,
-      ok: i === 0 ? c.syllables[0]?.ok : undefined,
+      own: c?.syllables[i]?.contour,
+      ok: c && i === 0 ? c.syllables[0]?.ok : undefined,
     }))
   })
 
@@ -115,6 +116,7 @@
     }
     check = c
     tries++
+    if (c.syllables[0]?.ok === false || borderline(c)) showChart = true
   }
 
   /** Farbe eines Zeichens: die erste Silbe zählt (Ton, Laut, Hauch), die zweite nur, wenn sie passt */
@@ -135,13 +137,15 @@
 
 <svelte:window {onkeydown} />
 
-<!-- mit Grafik etwas enger, damit alles ohne Scrollen auf einen Handy-Bildschirm passt -->
-<div class="ex" class:tight={!ok && toneWrong}>
+<!-- Aufteilung von oben nach unten: Wort, Rückmeldung, Tasten zum Anhören und Sprechen (über „Gerade nicht“ und
+     „Weiter“ im Daumenbereich). Die Übung füllt den Bildschirm: ohne Grafik steht das Wort groß in der Mitte, mit
+     Grafik rückt es nach oben und die Grafik füllt die Mitte. -->
+<div class="ex say" class:with-chart={showChart}>
   <p class="ex-label">Sprich nach</p>
   <div class="prompt">
     {#if own || check}
       <div class="py-big"><Pinyin n={w.n} /></div>
-      <div class="hz-big" lang="zh-Hans">
+      <div class="hz-word" lang="zh-Hans">
         {#each chars as ch, i (i)}<span
             class={check ? undefined : toneClass(charTones[i])}
             class:good={charState(i) === 'good'}
@@ -152,10 +156,42 @@
       <!-- ohne Pinyin: Antippen zeigt es kurz; der Platz bleibt, damit nichts springt -->
       <button class="peek-word" aria-label="{w.s}: Pinyin kurz zeigen" onclick={() => peek.show(key)}>
         <span class="py-big" class:peeked={peek.has(key)}><Pinyin n={w.n} /></span>
-        <span class="hz-big" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
+        <span class="hz-word" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
       </button>
     {/if}
     <p class="muted meaning">{shortMeaning(w.m)}</p>
+  </div>
+
+  <div class="result">
+    {#if mic.phase === 'starting'}
+      <p class="status" role="status">Mikrofon wird geöffnet …</p>
+    {:else if mic.phase === 'listening'}
+      <p class="status" role="status">{mic.heard ? 'Ich höre dich …' : 'Sprich jetzt.'}</p>
+    {:else if mic.error}
+      <p class="status" role="status">
+        {mic.error === 'denied' ? 'Das Mikrofon ist hier gesperrt.' : mic.error === 'nodevice' ? 'Kein Mikrofon gefunden.' : 'Das Mikrofon ließ sich nicht öffnen.'}
+      </p>
+    {:else if missed}
+      <p class="status" role="status">{missed === 'silent' ? 'Nichts gehört. Noch einmal?' : 'Zu kurz. Sprich das Wort etwas gedehnter.'}</p>
+    {:else if check && check.status === 'ok'}
+      <div class="verdict" class:good={ok} role="status">
+        <span class="v-icon"><Icon name={ok ? 'check' : 'close'} size={16} stroke={3} /></span>
+        <span class="v-lines">
+          {#if ok}<span>Gut gesprochen!</span>{:else}{#each lines as l (l)}<span>{l}</span>{/each}{/if}
+        </span>
+      </div>
+    {:else}
+      <p class="status">Tippe aufs Mikrofon und sprich nach.</p>
+    {/if}
+    {#if showChart}
+      <div class="chart">
+        <PitchChart syllables={chart} />
+        <p class="legend small muted">
+          <span class="swatch target" style:--c="var(--tone{tones[0]})"></span>so soll es klingen
+          <span class="swatch own" class:bad={toneWrong}></span>du
+        </p>
+      </div>
+    {/if}
   </div>
 
   <div class="controls">
@@ -170,33 +206,8 @@
     >
       <Icon name={listening ? 'stop' : 'mic'} size={34} />
     </button>
-  </div>
-
-  <div class="result">
-    {#if mic.phase === 'starting'}
-      <p class="status small" role="status">Mikrofon wird geöffnet …</p>
-    {:else if mic.phase === 'listening'}
-      <p class="status small" role="status">{mic.heard ? 'Ich höre dich …' : 'Sprich jetzt.'}</p>
-    {:else if mic.error}
-      <p class="status small" role="status">
-        {mic.error === 'denied' ? 'Das Mikrofon ist hier gesperrt.' : mic.error === 'nodevice' ? 'Kein Mikrofon gefunden.' : 'Das Mikrofon ließ sich nicht öffnen.'}
-      </p>
-    {:else if missed}
-      <p class="status small" role="status">{missed === 'silent' ? 'Nichts gehört. Noch einmal?' : 'Zu kurz. Sprich das Wort etwas gedehnter.'}</p>
-    {:else if check && check.status === 'ok'}
-      <p class="verdict" class:good={ok} role="status">
-        <Icon name={ok ? 'check' : 'close'} size={18} stroke={3} />
-        <span>{ok ? 'Gut gesprochen!' : lines.join(' · ')}</span>
-      </p>
-      {#if !ok && toneWrong}
-        <div class="chart">
-          <PitchChart syllables={chart} />
-          <p class="legend small muted"><span class="swatch target"></span>so soll es klingen <span class="swatch own"></span>du</p>
-        </div>
-      {/if}
-    {:else}
-      <p class="status small">Tippe aufs Mikrofon und sprich nach.</p>
-    {/if}
+    <!-- Platzhalter in Breite der Anhören-Taste, damit das Mikrofon mittig steht -->
+    <span class="balance" aria-hidden="true"></span>
   </div>
 </div>
 
@@ -218,12 +229,152 @@
 </div>
 
 <style>
+  /* Bildschirmhoch zwischen Kopfzeile (60px) und Tasten unten; der untere Rand der Lektion (130px) wird zum Teil
+     genutzt. Auf großen Bildschirmen nicht höher als nötig. */
+  .say {
+    min-height: min(760px, calc(100dvh - var(--safe-top) - var(--safe-bottom) - 164px));
+    margin-bottom: -30px;
+  }
+  /* ohne Grafik: Wort mittig im freien Raum, Rückmeldung direkt darunter */
+  .say .prompt {
+    flex: 1;
+    justify-content: center;
+    gap: 6px;
+    padding: 4px 0 0;
+  }
+  .with-chart .prompt {
+    flex: none;
+  }
+  .hz-word {
+    font-family: var(--font-zh);
+    font-size: clamp(4.4rem, 22vw, 6.4rem);
+    line-height: 1.1;
+  }
+  .with-chart .hz-word {
+    font-size: clamp(3.6rem, 17vw, 5.4rem);
+  }
+  .meaning {
+    margin: 0;
+  }
+  /* ohne Pinyin: wie bei den Wortabfragen (WordChoice) verdeckt, Antippen zeigt es kurz */
+  .peek-word {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    padding: 0 12px;
+    border-radius: 14px;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .peek-word .py-big {
+    visibility: hidden;
+  }
+  .peek-word .py-big.peeked {
+    visibility: visible;
+    color: var(--accent);
+  }
+  .peek-word:focus-visible {
+    outline: 2px solid var(--accent);
+  }
+  .result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+  }
+  .with-chart .result {
+    flex: 1;
+  }
+  .status {
+    margin: 0;
+    min-height: 2.4em;
+    display: flex;
+    align-items: center;
+    color: var(--muted);
+  }
+  .hz-word .good {
+    color: var(--good);
+  }
+  .hz-word .bad {
+    color: var(--bad);
+  }
+  /* Urteil: eine Zeile je Befund, ohne Erklärsätze */
+  .verdict {
+    min-height: 2.4em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--bad);
+    font-weight: 700;
+    text-align: left;
+  }
+  .verdict.good {
+    color: var(--good);
+  }
+  .v-icon {
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: currentColor;
+  }
+  .v-icon :global(svg) {
+    color: var(--surface);
+  }
+  .v-lines {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+  }
+  .chart {
+    width: 100%;
+    max-width: 320px;
+  }
+  .legend {
+    margin: 4px 0 0;
+    display: flex;
+    gap: 6px 10px;
+    align-items: center;
+    justify-content: center;
+  }
+  .swatch {
+    display: inline-block;
+    width: 18px;
+    border-radius: 3px;
+    margin-right: -4px;
+  }
+  .swatch.target {
+    height: 10px;
+    border-radius: 5px;
+    background: var(--c);
+    opacity: 0.35;
+  }
+  .swatch.own {
+    height: 3px;
+    background: var(--ink);
+  }
+  .swatch.own.bad {
+    background: var(--bad);
+  }
   .controls {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 22px;
-    margin-top: 8px;
+    gap: 28px;
+    padding-bottom: 4px;
+  }
+  .balance {
+    width: 48px;
   }
   .mic {
     width: 88px;
@@ -252,87 +403,24 @@
     box-shadow: 0 0 0 calc(4px + var(--level, 0) * 18px) var(--accent-soft);
     transition: box-shadow 0.08s linear;
   }
-  .tight .prompt {
-    gap: 4px;
-    padding-top: 2px;
-  }
-  .tight .hz-big {
-    font-size: 2.8rem;
-  }
-  .tight .meaning {
-    display: none;
-  }
-  .tight .mic {
-    width: 68px;
-    height: 68px;
-  }
-  .tight .controls {
-    margin-top: 4px;
-  }
-  .tight .result {
-    margin-top: 8px;
-    gap: 6px;
-  }
-  .result {
-    margin-top: 12px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-    text-align: center;
-  }
-  .status {
-    margin: 0;
-    color: var(--muted);
-  }
-  .hz-big .good {
-    color: var(--good);
-  }
-  .hz-big .bad {
-    color: var(--bad);
-  }
-  .verdict {
-    margin: 0;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 14px;
-    border-radius: 999px;
-    background: var(--bad-soft);
-    color: var(--bad);
-    font-weight: 700;
-    text-wrap: balance;
-  }
-  .verdict.good {
-    background: var(--good-soft);
-    color: var(--good);
-  }
-  .chart {
-    width: 100%;
-    max-width: 270px;
-  }
-  .legend {
-    margin: 2px 0 0;
-    display: flex;
-    gap: 6px 10px;
-    align-items: center;
-    justify-content: center;
-  }
-  .swatch {
-    display: inline-block;
-    width: 18px;
-    border-radius: 3px;
-    margin-right: -4px;
-  }
-  .swatch.target {
-    height: 10px;
-    border-radius: 5px;
-    background: var(--muted);
-    opacity: 0.3;
-  }
-  .swatch.own {
-    height: 3px;
-    background: var(--ink);
+  /* kleine Handys: alles etwas kleiner, damit nichts scrollt */
+  @media (max-height: 700px) {
+    .say {
+      gap: 10px;
+    }
+    .with-chart .hz-word {
+      font-size: 3.2rem;
+    }
+    .py-big {
+      font-size: 1.15rem;
+    }
+    .chart {
+      max-width: 250px;
+    }
+    .mic {
+      width: 72px;
+      height: 72px;
+    }
   }
   /* „Gerade nicht“: zurückhaltend grau, zweizeilig */
   .btn.later {

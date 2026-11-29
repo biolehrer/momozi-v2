@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { sandhiNote, soundFeedback, soundLine, toneHead, toneHint, toneLine } from './feedback'
-import type { SyllableVerdict } from './word-check'
+import { lessonLines, sandhiNote, soundFeedback, soundLine, toneHead, toneHint, toneLine } from './feedback'
+import { SOUND_SURE, TONE_SURE, type SyllableVerdict, type WordCheck } from './word-check'
 
 const syl = (s: Partial<SyllableVerdict>): SyllableVerdict => ({ target: 3, region: [0, 10], contour: [], ...s })
 
@@ -40,6 +40,19 @@ describe('Kurzfassung für Lektionen', () => {
     expect(soundLine({ aspiration: 'weak' })).toBe('Zu wenig Hauch am Anfang')
     expect(soundLine({ sound: { verdict: 'ok', margin: -3 }, aspiration: 'ok' })).toBeNull()
     expect(soundLine({ sound: { verdict: 'noisy', margin: 0 } })).toBeNull()
+  })
+})
+
+describe('Zeilen in Lektionen', () => {
+  const check = (s: SyllableVerdict, extra: Partial<WordCheck> = {}): WordCheck => ({ status: 'ok', syllables: [s], ok: s.ok !== false, ...extra })
+  it('je Befund eine Zeile, beim Grenzfall „Ton und Laut unklar“', () => {
+    expect(lessonLines(check(syl({ ok: true, fit: 0.9 })))).toEqual([])
+    expect(lessonLines(check(syl({ ok: false, heard: 1, clear: true }), { sound: { verdict: 'wrong', margin: 9, stage: 'whole' } }))).toEqual([
+      'Ton falsch, eher wie der 1. Ton',
+      'Laut ganz anders',
+    ])
+    expect(lessonLines(check(syl({ ok: true, fit: TONE_SURE - 0.1 }), { sound: { verdict: 'ok', margin: SOUND_SURE + 1 } }))).toEqual(['Ton und Laut unklar'])
+    expect(lessonLines({ status: 'silent', syllables: [], ok: false })).toEqual([])
   })
 })
 

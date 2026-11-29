@@ -1,6 +1,7 @@
 <script lang="ts">
   // Abschluss eines Lektionsteils oder einer Wiederholung: Siegel, XP, geschaffte Teile der Lektion, Trefferquote,
-  // Tagesserie, Stand der HSK-Stufe
+  // Tagesserie, Stand der HSK-Stufe. Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
+  // der Weg zum Nachlesen mit Übersetzung (extra).
   import CountUp from '../CountUp.svelte'
   import Icon from '../Icon.svelte'
   import { streak } from '../../lib/streak.svelte'
@@ -15,6 +16,8 @@
     parts,
     onclose,
     next,
+    note,
+    extra,
   }: {
     title: string
     xp: number
@@ -27,6 +30,10 @@
     parts?: { done: number; total: number }
     onclose: () => void
     next?: { label: string; go: () => void }
+    /** kleine Zeile unter der Trefferquote */
+    note?: string
+    /** weiterer Knopf unter der Trefferquote */
+    extra?: { label: string; go: () => void }
   } = $props()
 
   function onkeydown(e: KeyboardEvent) {
@@ -51,6 +58,8 @@
   {#if answered}
     <p class="muted rise" style="--d: 0.45s">Beim ersten Versuch richtig: {correct} von {answered}</p>
   {/if}
+  {#if note}<p class="muted small note rise" style="--d: 0.5s">{note}</p>{/if}
+  {#if extra}<button class="btn extra rise" style="--d: 0.5s" onclick={extra.go}>{extra.label}</button>{/if}
   <div class="streak rise" class:ignite={streakStarted} style="--d: 0.55s">
     <span class="flame"><Icon name="flame" size={26} /></span>
     <span><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</span>
@@ -115,6 +124,13 @@
   }
   .parts span.on {
     background: var(--accent);
+  }
+  /* dicht unter der Trefferquote (deren Absatz hat unten 1em Rand) */
+  .note {
+    margin: -24px 0 0;
+  }
+  .extra {
+    min-height: 44px;
   }
   .xp {
     font-size: 2.2rem;

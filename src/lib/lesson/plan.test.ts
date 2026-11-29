@@ -19,7 +19,7 @@ import {
   wordOptions,
 } from './distractors'
 import { isIntro, itemsOf, type Exercise } from './exercises'
-import { arrange, canBuild, mixBlock, PART_SECONDS, planLesson, planPractice, planReview, secondsOf, type PlanContext } from './plan'
+import { arrange, canBuild, MAX_PRODUCE_RUN, mixBlock, PART_SECONDS, planLesson, planPractice, planReview, secondsOf, type PlanContext } from './plan'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const WORDS = new Map<string, Word>([
@@ -340,6 +340,32 @@ describe('planLesson', () => {
     }
   })
 
+  it('nach einer Grammatikkarte höchstens zweimal bauen, weitere Lernsätze sicher im Übungsblock', () => {
+    const point = (id: string, examples: string[]): GrammarPoint => ({ ...GRAMMAR.get('g1')!, id, title: id, examples })
+    const grammar = new Map([point('g1', ['s2', 's3', 's5', 's6', 's9'])].map((g) => [g.id, g]))
+    const lesson: Lesson = { ...LESSON, grammar: ['g1'], sentences: ['s2', 's3', 's5', 's6', 's9'], practice: [], drills: [] }
+    for (let seed = 1; seed <= 10; seed++) {
+      const plan = planLesson(lesson, { ...ctx(seed), grammar: (id) => grammar.get(id) }, undefined, { keepAll: true, seconds: PART_SECONDS })
+      const card = plan.findIndex((e) => e.kind === 'grammar')
+      // s2 steht als Beispiel auf der Karte, gleich danach zwei Lernsätze, dann etwas zum Verstehen
+      expect(plan.slice(card + 1, card + 4).map(label)).toEqual(['build:s3', 'build:s5', expect.not.stringMatching(/^(build|gap)/)])
+      // s6 und s9 baut man im Übungsblock auf jeden Fall nach der Übersetzung
+      for (const id of ['s6', 's9']) expect(plan.slice(card + 3).some((e) => e.kind === 'build' && e.id === id && e.prompt === 'de')).toBe(true)
+      expect(longestProduceRun(plan)).toBeLessThanOrEqual(MAX_PRODUCE_RUN)
+    }
+  })
+
+  it('übrige Lernsätze ohne Grammatik ebenso', () => {
+    const lesson: Lesson = { ...LESSON, grammar: [], sentences: ['s2', 's3', 's5', 's6'], practice: [], drills: [] }
+    for (let seed = 1; seed <= 10; seed++) {
+      const plan = planLesson(lesson, ctx(seed), undefined, { keepAll: true, seconds: PART_SECONDS })
+      const first = plan.findIndex((e) => e.kind === 'build')
+      expect(plan.slice(first, first + 3).map(label)).toEqual(['build:s2', 'build:s3', expect.not.stringMatching(/^(build|gap)/)])
+      for (const id of ['s5', 's6']) expect(plan.slice(first + 2).some((e) => e.kind === 'build' && e.id === id && e.prompt === 'de')).toBe(true)
+      expect(longestProduceRun(plan)).toBeLessThanOrEqual(MAX_PRODUCE_RUN)
+    }
+  })
+
   it('Namen werden vorgestellt, aber nicht abgefragt und nicht als Ablenker angeboten', () => {
     const name = '他|ta1'
     const named = { ...ctx(), isName: (k: string) => k === name, wordPool: ctx().wordPool.filter((k) => k !== name), tilePool: ctx().tilePool }
@@ -436,6 +462,11 @@ describe('arrange', () => {
     expect(produces(out[0])).toBe(false)
   })
 
+  it('sonst dreimal Bilden am Stück: etwas zum Verstehen rückt dazwischen, wo es geht', () => {
+    expect(show(arrange([w('0'), t('b')], [b('a'), b('b'), g('b')]))).toBe('T:b B:a B:b 0 G:b')
+    expect(show(arrange([t('a'), t('b')], [b('a'), g('b'), b('c')]))).toBe('T:b B:c T:a G:b B:a')
+  })
+
   it('bleibt nur derselbe Satz übrig, rückt eine Übung so, dass er nicht direkt hintereinander kommt', () => {
     expect(show(arrange([t('a'), w('1'), t('a')], [b('a'), b('c')]))).toBe('T:a 1 T:a B:c B:a')
   })
@@ -522,6 +553,17 @@ const lookup = (k: string) => WORDS.get(k)
 const blockStart = (plan: Exercise[], learn: readonly string[]) =>
   Math.max(...learn.map((id) => plan.findIndex((e) => e.kind === 'build' && e.id === id))) + 1
 const builds = (plan: Exercise[]) => plan.filter((e): e is Extract<Exercise, { kind: 'build' }> => e.kind === 'build')
+/** wie oft höchstens Bilden (bauen, Lücken) am Stück */
+function longestProduceRun(plan: readonly Exercise[]): number {
+  let longest = 0
+  let run = 0
+  for (const e of plan) {
+    run = e.kind === 'build' || e.kind === 'gap' ? run + 1 : 0
+    longest = Math.max(longest, run)
+  }
+  return longest
+}
+const label = (e: Exercise | undefined) => (e && 'id' in e ? `${e.kind}:${e.id}` : e?.kind)
 
 describe('Satzbau', () => {
   it('ein Wort allein ist kein Satz: nie bauen, sondern verstehen', () => {
@@ -580,10 +622,14 @@ describe('Satzbau', () => {
       expect(withHello.some((e) => e.tiles.includes('你好|ni3 hao3'))).toBe(true)
       expect(withHello.some((e) => e.tiles.includes('你|ni3') && e.tiles.includes('好|hao3'))).toBe(true)
       const lesson = planLesson({ ...LESSON, sentences: ['s8', 's9'], grammar: [] }, alternating(ctx(seed)))
-      for (const id of ['s8', 's9']) {
-        const first = lesson.find((e): e is Extract<Exercise, { kind: 'build' }> => e.kind === 'build' && e.id === id)
-        expect(first?.tiles).toContain('你好|ni3 hao3')
-      }
+      // auch Lernsätze, die erst im Übungsblock gebaut werden (nach zwei Lernsätzen am Stück)
+      const fourInARow: Lesson = { ...LESSON, sentences: ['s2', 's3', 's8', 's9'], grammar: [], practice: [], drills: [] }
+      const later = planLesson(fourInARow, alternating(ctx(seed)), undefined, { keepAll: true, seconds: PART_SECONDS })
+      for (const plan of [lesson, later])
+        for (const id of ['s8', 's9']) {
+          const first = plan.find((e): e is Extract<Exercise, { kind: 'build' }> => e.kind === 'build' && e.id === id)
+          expect(first?.tiles).toContain('你好|ni3 hao3')
+        }
     }
   })
 })

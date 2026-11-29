@@ -39,6 +39,7 @@ import {
   type Sentence,
 } from '../../src/lib/content.ts'
 import { isIconName } from '../../src/lib/icons.ts'
+import { INTERCHANGEABLE, sameMeaning, shortMeaning } from '../../src/lib/lesson/distractors.ts'
 import { splitNumeric } from '../../src/lib/pinyin.ts'
 import { parseSpoken, plainHanzi, zhPunctuation } from '../../src/lib/sentence.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
@@ -300,6 +301,22 @@ const QUESTION_FIELDS = ['at', 'q', 'options', 'answer']
 /** Antworten je Verständnisfrage einer Geschichte oder eines Podcasts */
 export const OPTIONS_MIN = 2
 export const OPTIONS_MAX = 4
+/** Aufgabenformen neben der Verständnisfrage (TextTask in src/lib/content.ts) und ihre Felder */
+const TASK_FIELDS = {
+  gap: ['type', 'line', 'gap', 'wrong'],
+  order: ['type', 'lines'],
+  pairs: ['type', 'words'],
+} as const
+type TaskType = keyof typeof TASK_FIELDS
+const isTaskType = (t: unknown): t is TaskType => typeof t === 'string' && Object.hasOwn(TASK_FIELDS, t)
+/** Ablenker je Lücke */
+export const GAP_WRONG = 2
+/** Zeilen je Reihenfolge-Aufgabe */
+export const ORDER_MIN = 3
+export const ORDER_MAX = 4
+/** Wörter je Paare-Aufgabe */
+export const PAIRS_MIN = 3
+export const PAIRS_MAX = 5
 
 function checkSentenceForm(o: Obj, words: ReadonlyMap<string, Word>, fields: readonly string[] = SENTENCE_FIELDS): Problems {
   const p: Problems = [...unknownFields(o, fields), ...idProblems(o.id)]
@@ -402,11 +419,12 @@ const TEXT_KINDS: Readonly<Record<TextKind, { name: string; file: string }>> = {
 }
 
 /**
- * Form eines Texts: Titel und Szene, Sprecher (chinesischer und deutscher Name, Stimme), Zeilen wie Sätze, mindestens
- * eine Verständnisfrage mit 2 bis 4 verschiedenen Antworten. Im Gespräch und im Podcast spricht jede Zeile jemand aus
- * `speakers`; das Gespräch hat mindestens zwei Sprecher und optional die Rolle der Lernenden (`role`). Die Geschichte
- * ist reiner Erzähltext: keine Sprecher, keine Zeile mit `who` (Dialoge gehören ins Gespräch). Ob die Wörter bekannt
- * sind, prüft checkCourse an der Stelle des Knotens im Pfad.
+ * Form eines Texts: Titel und Szene, Sprecher (chinesischer und deutscher Name, Stimme), Zeilen wie Sätze, Aufgaben
+ * (checkTask), darunter mindestens eine Verständnisfrage mit 2 bis 4 verschiedenen Antworten; Fragen mit Bezug auf eine
+ * Zeile (`at`) folgen dem Text. Im Gespräch und im Podcast spricht jede Zeile jemand aus `speakers`; das Gespräch hat
+ * mindestens zwei Sprecher und optional die Rolle der Lernenden (`role`). Die Geschichte ist reiner Erzähltext: keine
+ * Sprecher, keine Zeile mit `who` (Dialoge gehören ins Gespräch). Ob die Wörter bekannt sind, prüft checkCourse an der
+ * Stelle des Knotens im Pfad.
  */
 function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>, today: string): Problems {
   const p: Problems = [...unknownFields(o, TEXT_FIELDS), ...idProblems(o.id)]
@@ -434,7 +452,8 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
     if (kind === 'geschichte' && n) p.push('speakers: eine Geschichte hat keine Sprecher (speakers: {}, Dialoge gehören ins Gespräch)')
   }
   const spoken = new Set<string>()
-  const lineIds = new Set<string>()
+  /** Zeilen nach ID, in Textreihenfolge */
+  const lines = new Map<string, Obj>()
   if (!Array.isArray(o.lines) || !o.lines.length) p.push('lines fehlt (mindestens eine Zeile)')
   else
     o.lines.forEach((line: unknown, i: number) => {
@@ -442,8 +461,8 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
       const w = `Zeile ${typeof line.id === 'string' ? line.id : i + 1}`
       p.push(...checkSentenceForm(line, words, LINE_FIELDS).map((x) => `${w}: ${x}`))
       if (typeof line.id === 'string') {
-        if (lineIds.has(line.id)) p.push(`${w}: id doppelt`)
-        lineIds.add(line.id)
+        if (lines.has(line.id)) p.push(`${w}: id doppelt`)
+        else lines.set(line.id, line)
       }
       if (kind === 'geschichte') {
         if (line.who !== undefined) p.push(`${w}: who gibt es in der Geschichte nicht (sie hat nur den Erzähler, Dialoge gehören ins Gespräch)`)
@@ -458,13 +477,27 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
     else if (typeof o.role !== 'string' || !speakers || !Object.hasOwn(speakers, o.role)) p.push(`role „${String(o.role)}“ steht nicht in speakers`)
     else if (!spoken.has(o.role)) p.push(`role „${o.role}“ spricht in keiner Zeile`)
   }
+  const lineOrder = new Map([...lines.keys()].map((id, i) => [id, i]))
   if (!Array.isArray(o.questions) || !o.questions.length) p.push('questions fehlt (mindestens eine Verständnisfrage)')
-  else
+  else {
+    if (!o.questions.some((q) => isObj(q) && q.type === undefined)) p.push('questions: mindestens eine Verständnisfrage (Aufgabe ohne type)')
+    /** Zeile der letzten Frage mit `at` */
+    let lastAt: string | undefined
     o.questions.forEach((q: unknown, i: number) => {
       const w = `questions[${i}]`
-      if (!isObj(q)) return p.push(`${w} ist keine Frage`)
+      if (!isObj(q)) return p.push(`${w} ist keine Aufgabe`)
+      if (q.type !== undefined) {
+        if (isTaskType(q.type)) p.push(...checkTask(q, q.type, lines, words).map((x) => `${w}: ${x}`))
+        else p.push(`${w}: type „${String(q.type)}“ gibt es nicht (${Object.keys(TASK_FIELDS).join(', ')}; ohne type eine Verständnisfrage)`)
+        return
+      }
       p.push(...unknownFields(q, QUESTION_FIELDS).map((x) => `${w}: ${x}`))
-      if (q.at !== undefined && (typeof q.at !== 'string' || !lineIds.has(q.at))) p.push(`${w}: at „${String(q.at)}“ ist keine Zeile dieses Texts`)
+      if (q.at !== undefined) {
+        if (typeof q.at !== 'string' || !lines.has(q.at)) p.push(`${w}: at „${String(q.at)}“ ist keine Zeile dieses Texts`)
+        else if (lastAt !== undefined && lineOrder.get(q.at)! < lineOrder.get(lastAt)!)
+          p.push(`${w}: at „${q.at}“ steht im Text vor „${lastAt}“, der Zeile einer früheren Frage: Fragen mit at folgen dem Text`)
+        else lastAt = q.at
+      }
       p.push(...checkGermanText(`${w}.q`, q.q))
       const options = stringList(q, 'options', true)
       p.push(...options.problems.map((x) => `${w}: ${x}`))
@@ -473,7 +506,98 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
       if (!options.problems.length && (n < OPTIONS_MIN || n > OPTIONS_MAX)) p.push(`${w}: ${OPTIONS_MIN} bis ${OPTIONS_MAX} Antworten (options), nicht ${n}`)
       if (!Number.isInteger(q.answer) || (q.answer as number) < 0 || (q.answer as number) >= n) p.push(`${w}: answer muss die Stelle der richtigen Antwort in options sein (ab 0)`)
     })
+  }
   if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
+  return p
+}
+
+const hanziOf = (key: string) => key.split('|')[0]
+
+/**
+ * Form einer Aufgabe neben der Verständnisfrage (docs/lerninhalte.md, „Aufgaben zum Text“):
+ * - Lücke (`gap`): eine Zeile dieses Texts, eine gültige Stelle darin, deren Wort in der Zeile nur einmal steht (sonst
+ *   verrät sich die Lücke), und genau 2 Ablenker aus den Wortlisten mit verschiedenen Zeichen, die weder das richtige
+ *   Wort sind noch seine Zeichen haben noch es oft ersetzen können (INTERCHANGEABLE, sonst könnte der Satz richtig
+ *   bleiben). Eine gemeinsame Bedeutung allein schließt einen Ablenker nicht aus: Gerade 两/二, 在/是, 吗/呢 oder
+ *   一点儿/有点儿 üben den Unterschied. Dass jeder Ablenker den Satz sicher falsch macht, bleibt Sache der Prüfung beim
+ *   Prüfvermerk. Ob die Ablenker bis hierhin gelernt sind, prüft checkCourse an der Stelle des Knotens im Pfad.
+ * - Reihenfolge (`order`): 3 bis 4 verschiedene Zeilen dieses Texts in Textreihenfolge (die App mischt sie), keine zwei
+ *   gleich lautend.
+ * - Paare (`pairs`): 3 bis 5 Wörter, die im Text vorkommen, mit verschiedenen Zeichen und ohne gemeinsame Bedeutung
+ *   (sameMeaning; die App zeigt die erste Bedeutung, shortMeaning).
+ */
+function checkTask(q: Obj, type: TaskType, lines: ReadonlyMap<string, Obj>, words: ReadonlyMap<string, Word>): Problems {
+  const p = unknownFields(q, TASK_FIELDS[type])
+  if (type === 'gap') {
+    const line = typeof q.line === 'string' ? lines.get(q.line) : undefined
+    if (!line) p.push(`line „${String(q.line)}“ ist keine Zeile dieses Texts`)
+    const keys = line && Array.isArray(line.words) ? line.words.filter((k): k is string => typeof k === 'string') : []
+    let right: string | undefined
+    if (!Number.isInteger(q.gap) || (q.gap as number) < 0) p.push('gap muss eine Zahl ab 0 sein')
+    else if (line && (q.gap as number) >= keys.length) p.push(`gap ${String(q.gap)} liegt außerhalb der Zeile`)
+    else right = keys[q.gap as number]
+    if (right && keys.filter((k) => hanziOf(k) === hanziOf(right)).length > 1)
+      p.push(`„${hanziOf(right)}“ steht mehrmals in der Zeile: Die Lücke verrät sich`)
+    const wrong = stringList(q, 'wrong', true)
+    p.push(...wrong.problems)
+    if (!wrong.problems.length && wrong.list.length !== GAP_WRONG) p.push(`wrong: genau ${GAP_WRONG} Ablenker, nicht ${wrong.list.length}`)
+    const r = right === undefined ? undefined : words.get(right)
+    const bySign = new Map<string, string>()
+    for (const k of wrong.list) {
+      const d = words.get(k)
+      if (!d) {
+        p.push(`Ablenker „${k}“ steht in keiner Wortliste`)
+        continue
+      }
+      const twin = bySign.get(d.s)
+      if (twin !== undefined && twin !== k) p.push(`Ablenker „${twin}“ und „${k}“ haben dieselben Zeichen`)
+      bySign.set(d.s, k)
+      if (k === right) p.push(`Ablenker „${k}“ ist das richtige Wort`)
+      else if (r && d.s === r.s) p.push(`Ablenker „${k}“ hat dieselben Zeichen wie das richtige Wort`)
+      else if (r && INTERCHANGEABLE.some((g) => g.includes(d.s) && g.includes(r.s)))
+        p.push(`Ablenker „${k}“ kann „${right}“ oft ersetzen (INTERCHANGEABLE in distractors.ts): Der Satz könnte richtig bleiben`)
+    }
+  } else if (type === 'order') {
+    const ids = stringList(q, 'lines', true)
+    p.push(...ids.problems)
+    if (ids.problems.length) return p
+    const n = ids.list.length
+    if (n < ORDER_MIN || n > ORDER_MAX) p.push(`${ORDER_MIN} bis ${ORDER_MAX} Zeilen (lines), nicht ${n}`)
+    const own = ids.list.filter((id) => lines.has(id))
+    for (const id of ids.list) if (!lines.has(id)) p.push(`lines: „${id}“ ist keine Zeile dieses Texts`)
+    const order = [...lines.keys()]
+    if (own.some((id, i) => i > 0 && order.indexOf(id) < order.indexOf(own[i - 1])))
+      p.push('lines: in der Reihenfolge des Texts angeben (die App mischt sie)')
+    const byText = new Map<string, string>()
+    for (const id of own) {
+      const zh = lines.get(id)!.zh
+      const text = typeof zh === 'string' ? plainHanzi(zh) : ''
+      const twin = byText.get(text)
+      if (twin !== undefined) p.push(`lines: „${twin}“ und „${id}“ lauten gleich, die Reihenfolge wäre nicht eindeutig`)
+      else byText.set(text, id)
+    }
+  } else {
+    const keys = stringList(q, 'words', true)
+    p.push(...keys.problems)
+    if (keys.problems.length) return p
+    const n = keys.list.length
+    if (n < PAIRS_MIN || n > PAIRS_MAX) p.push(`${PAIRS_MIN} bis ${PAIRS_MAX} Wörter (words), nicht ${n}`)
+    const inText = new Set([...lines.values()].flatMap((line) => (Array.isArray(line.words) ? line.words : [])))
+    const found: [string, Word][] = []
+    for (const k of keys.list) {
+      const w = words.get(k)
+      if (!w) p.push(`words: „${k}“ steht in keiner Wortliste`)
+      else if (!inText.has(k)) p.push(`words: „${k}“ kommt im Text nicht vor`)
+      else found.push([k, w])
+    }
+    found.forEach(([a, wa], i) => {
+      for (const [b, wb] of found.slice(i + 1)) {
+        if (wa.s === wb.s) p.push(`words: „${a}“ und „${b}“ haben dieselben Zeichen`)
+        else if (sameMeaning(wa, wb) || shortMeaning(wa.m) === shortMeaning(wb.m))
+          p.push(`words: „${a}“ und „${b}“ teilen eine Bedeutung, die Paare wären nicht eindeutig`)
+      }
+    })
+  }
   return p
 }
 
@@ -820,6 +944,12 @@ export function checkCourse(input: CourseInput): CourseReport {
     const tWhere = `${text.file} ${n.id}`
     const lines = Array.isArray(text.t.lines) ? text.t.lines.filter(isObj) : []
     for (const line of lines) if (Array.isArray(line.words)) c.add(`${tWhere} ${String(line.id)}`, checkOnlyKnownWords(line.words, known))
+    // Lücken: Ablenker nur aus bis hierhin gelernten Wörtern (die übrigen Aufgaben nehmen ihre Wörter aus dem Text)
+    ;(Array.isArray(text.t.questions) ? text.t.questions : []).forEach((q: unknown, i) => {
+      if (!isObj(q) || q.type !== 'gap' || !Array.isArray(q.wrong)) return
+      for (const k of q.wrong)
+        if (typeof k === 'string' && words.has(k) && !known.has(k)) c.one(tWhere, `questions[${i}]: Ablenker „${k}“ ist bis hierhin nicht gelernt`)
+    })
     const chars = new Set([...known].flatMap((k) => [...k.split('|')[0]]))
     for (const [key, sp] of Object.entries(isObj(text.t.speakers) ? text.t.speakers : {})) {
       if (isObj(sp) && typeof sp.name === 'string' && ![...sp.name].every((ch) => chars.has(ch)))

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { trackPitch } from './pitch'
 import { formantSyllable, syllable, toneF0 } from './synth.test-helper'
 import { acceptTone, checkTwoSyllables } from './tone-check'
-import { checkWord, lessonOk, syllablesOfKey, tonesOfKey, type SyllableVerdict, type WordCheck } from './word-check'
+import { borderline, checkWord, lessonOk, SOUND_SURE, syllablesOfKey, TONE_SURE, tonesOfKey, type SyllableVerdict, type WordCheck } from './word-check'
 
 const A: [number, number, number] = [750, 1250, 2700]
 
@@ -101,5 +101,21 @@ describe('Urteil in Lektionen', () => {
     expect(lessonOk(word([syl(2, true)]))).toBe(true)
     expect(lessonOk(word([syl(2, false, 4)]))).toBe(false)
     expect(lessonOk(word([syl(2, true)], { sound: { verdict: 'wrong', margin: -5 } }))).toBe(false)
+  })
+
+  it('Einsilber: fällt durch, wenn Ton und Laut beide nur knapp passen („ban“ statt wǒ)', () => {
+    const knapp = { ...syl(3, true), fit: TONE_SURE - 0.1 }
+    const sicher = { ...syl(3, true), fit: TONE_SURE + 0.1 }
+    const lautKnapp = { sound: { verdict: 'ok' as const, margin: SOUND_SURE + 1 } }
+    const lautSicher = { sound: { verdict: 'ok' as const, margin: SOUND_SURE - 1 } }
+    expect(borderline(word([knapp], lautKnapp))).toBe(true)
+    expect(lessonOk(word([knapp], lautKnapp))).toBe(false)
+    // eins von beiden sicher: besteht
+    expect(lessonOk(word([sicher], lautKnapp))).toBe(true)
+    expect(lessonOk(word([knapp], lautSicher))).toBe(true)
+    // ohne Lautvergleich (keine Vorlagen, Lärm) oder bei Zweisilbern gibt es keinen Grenzfall
+    expect(lessonOk(word([knapp]))).toBe(true)
+    expect(lessonOk(word([knapp], { sound: { verdict: 'noisy', margin: 0 } }))).toBe(true)
+    expect(borderline(word([knapp, syl(1, true)], lautKnapp))).toBe(false)
   })
 })

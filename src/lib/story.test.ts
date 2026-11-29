@@ -1,25 +1,73 @@
 import { describe, expect, it } from 'vitest'
-import type { TextLine, TextQuestion } from './content'
-import { chatSides, namedLines, nextLineHelp, questionOrder, readingShare } from './story'
+import type { TextLine } from './content'
+import { makeRng } from './rng'
+import { chatSides, gapChoices, namedLines, nextLineHelp, orderDeck, orderPick, readingResult, readingShare, WORD_HELPS, wordTap } from './story'
 
 const line = (id: string, who?: string): TextLine => ({ id, ...(who ? { who } : {}), zh: '好。', words: ['好|hao3'], spoken: 'hao3 .', de: 'Gut.' })
-const question = (q: string, at?: string): TextQuestion => ({ ...(at ? { at } : {}), q, options: ['Ja', 'Nein'], answer: 0 })
 
-describe('questionOrder', () => {
-  it('in der Reihenfolge des Texts: nach der Zeile at, Fragen ohne at am Ende', () => {
-    const order = questionOrder({ lines: [line('a'), line('b'), line('c')], questions: [question('Ende'), question('zu c', 'c'), question('zu a', 'a'), question('auch zu c', 'c')] })
-    expect(order.map((q) => q.q)).toEqual(['zu a', 'zu c', 'auch zu c', 'Ende'])
+describe('gapChoices', () => {
+  it('richtig ist das Wort an der Lücke, dazu die beiden Ablenker, gemischt', () => {
+    const line = { words: ['丽娜|li4 na4', '在|zai4', '书店|shu1 dian4', '等|deng3', '欣怡|xin1 yi2'] }
+    const { right, options } = gapChoices({ gap: 1, wrong: ['有|you3', '是|shi4'] }, line, makeRng(1))
+    expect(right).toBe('在|zai4')
+    expect([...options].sort()).toEqual(['在|zai4', '是|shi4', '有|you3'].sort())
+  })
+})
+
+describe('orderDeck', () => {
+  it('gemischt, aber nie schon in der richtigen Reihenfolge', () => {
+    const lines = ['a', 'b', 'c']
+    for (let seed = 1; seed <= 50; seed++) {
+      const deck = orderDeck(lines, makeRng(seed))
+      expect([...deck].sort()).toEqual(lines)
+      expect(deck).not.toEqual(lines)
+    }
+  })
+})
+
+describe('orderPick', () => {
+  it('jede angetippte Zeile bekommt die nächste Nummer', () => {
+    expect(orderPick([], 'b')).toEqual(['b'])
+    expect(orderPick(['b'], 'a')).toEqual(['b', 'a'])
   })
 
-  it('ohne at bleibt die Reihenfolge der Daten; eine Zeile, die es nicht gibt, zählt wie kein at', () => {
-    const order = questionOrder({ lines: [line('a')], questions: [question('eins'), question('weg', 'x'), question('drei')] })
-    expect(order.map((q) => q.q)).toEqual(['eins', 'weg', 'drei'])
+  it('eine nummerierte Zeile gibt ihre Nummer und alle späteren zurück', () => {
+    expect(orderPick(['b', 'a', 'c'], 'a')).toEqual(['b'])
+    expect(orderPick(['b', 'a'], 'b')).toEqual([])
+  })
+})
+
+describe('wordTap', () => {
+  it('erst das fehlende Pinyin, dann die Bedeutung', () => {
+    expect(wordTap('好|hao3', false, [])).toBe('pinyin')
+    expect(wordTap('好|hao3', true, [])).toBe('bedeutung')
   })
 
-  it('ändert die Daten nicht', () => {
-    const questions = [question('Ende'), question('zu a', 'a')]
-    questionOrder({ lines: [line('a')], questions })
-    expect(questions.map((q) => q.q)).toEqual(['Ende', 'zu a'])
+  it('höchstens drei Worthilfen je Text, danach keine mehr', () => {
+    expect(WORD_HELPS).toBe(3)
+    expect(wordTap('好|hao3', true, ['我|wo3', '是|shi4'])).toBe('bedeutung')
+    expect(wordTap('好|hao3', true, ['我|wo3', '是|shi4', '人|ren2'])).toBe('aus')
+    // fehlendes Pinyin kostet nichts und geht auch ohne Worthilfe
+    expect(wordTap('好|hao3', false, ['我|wo3', '是|shi4', '人|ren2'])).toBe('pinyin')
+  })
+
+  it('ein schon aufgedecktes Wort kostet nichts mehr', () => {
+    expect(wordTap('我|wo3', true, ['我|wo3', '是|shi4', '人|ren2'])).toBe('wieder')
+    expect(wordTap('我|wo3', false, ['我|wo3'])).toBe('wieder')
+  })
+})
+
+describe('readingResult', () => {
+  it('jede Worthilfe zählt als Fehler und kommt als nicht gewusst in die Lernkartei', () => {
+    expect(readingResult(2, 2, ['老师|lao3 shi1'])).toEqual({ first: { 'w:老师|lao3 shi1': false }, correct: 2, answered: 3 })
+  })
+
+  it('Wörter verfehlter Lücken und Paare kommen ebenso in die Lernkartei', () => {
+    expect(readingResult(3, 5, [], ['w:在|zai4', 'w:前|qian2'])).toEqual({ first: { 'w:在|zai4': false, 'w:前|qian2': false }, correct: 3, answered: 5 })
+  })
+
+  it('ohne Worthilfen zählen nur die Fragen', () => {
+    expect(readingResult(1, 2, [])).toEqual({ first: {}, correct: 1, answered: 2 })
   })
 })
 

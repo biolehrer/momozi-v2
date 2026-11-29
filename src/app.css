@@ -10,6 +10,9 @@
   --ink: #1f1b16;
   --muted: #6f675b;
   --line: #ddd2bf;
+  /* Weg im Lernpfad: gegangen dunkelgrau, noch offen hellgrau (im dunklen Schema umgekehrt hell und dunkel) */
+  --trail-on: #6a6256;
+  --trail-off: #dcd2c0;
   --accent: #b8432c;
   --accent-ink: #ffffff;
   --accent-soft: #f8e9e2;
@@ -136,6 +139,8 @@
     --ink: #f0e8da;
     --muted: #a69d8e;
     --line: #383229;
+    --trail-on: #a39a8b;
+    --trail-off: #39332b;
     --accent: #e8705a;
     --accent-ink: #1b120e;
     --accent-soft: #341e18;
@@ -199,6 +204,8 @@
   --ink: #f0e8da;
   --muted: #a69d8e;
   --line: #383229;
+  --trail-on: #a39a8b;
+  --trail-off: #39332b;
   --accent: #e8705a;
   --accent-ink: #1b120e;
   --accent-soft: #341e18;

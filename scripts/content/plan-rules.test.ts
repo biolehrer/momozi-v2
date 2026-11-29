@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Sentence } from '../../src/lib/content.ts'
 import type { Exercise } from '../../src/lib/lesson/exercises.ts'
-import { buildProblem } from './plan-rules.ts'
+import { buildProblem, runProblem } from './plan-rules.ts'
 
 const SENTENCES = new Map<string, Pick<Sentence, 'id' | 'words'>>([
   ['s1', { id: 's1', words: ['你好|ni3 hao3'] }],
@@ -11,6 +11,7 @@ const sentence = (id: string) => SENTENCES.get(id) as Sentence | undefined
 const w = (key: string): Exercise => ({ kind: 'word-choice', key, mode: 'zh-de', options: [key] })
 const t = (id: string): Exercise => ({ kind: 'translate', id, prompt: 'zh', options: [] })
 const b = (id: string): Exercise => ({ kind: 'build', id, prompt: 'de', tiles: [] })
+const g = (id: string): Exercise => ({ kind: 'gap', id, gap: 0, options: [] })
 
 describe('Satzbau in den Runden', () => {
   it('ohne Sätze zum Bauen kein Problem (ein Wort allein ist kein Satz)', () => {
@@ -27,5 +28,17 @@ describe('Satzbau in den Runden', () => {
     expect(buildProblem([t('s2'), t('s2'), b('s2')], sentence)).toMatch(/erst nach 55 % der Runde \(Übung 3 von 3\)/)
     // 12 von 44 s davor
     expect(buildProblem([t('s2'), b('s2'), t('s2')], sentence)).toBeNull()
+  })
+})
+
+describe('Bilden am Stück', () => {
+  it('zweimal am Stück ist in Ordnung', () => {
+    expect(runProblem([t('s2'), b('s2'), g('s3'), t('s1'), b('s1'), b('s2')])).toBeNull()
+  })
+
+  it('dreimal oder öfter: die längste Reihe wird genannt, Lücken zählen mit', () => {
+    expect(runProblem([t('s2'), b('s2'), b('s3'), g('s1'), t('s1'), b('s1'), b('s2'), b('s3'), b('s4')])).toBe(
+      '4-mal Bilden am Stück (Übung 6 bis 9 von 9), höchstens 2',
+    )
   })
 })

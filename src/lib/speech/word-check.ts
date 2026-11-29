@@ -30,6 +30,8 @@ export interface SyllableVerdict {
   movement?: Movement
   /** Ton passt (undefined: nicht bewertet) */
   ok?: boolean
+  /** wie gut der Zielton passt (0–1, undefined: nicht bewertet) */
+  fit?: number
   /** Messpunkte der Silbe */
   region: [number, number]
   /** Kurve in Halbtönen (Einsilber: relativ zur Silbe, Zweisilber: relativ zum Wort) */
@@ -125,6 +127,7 @@ export function checkWord(samples: Float32Array, sampleRate: number, key: string
         clear: clearTone(r.scores!),
         movement: movement(r.contour!),
         ok: target === 5 ? undefined : acceptTone(r.scores!, target),
+        fit: target === 5 ? undefined : r.scores![target],
         region: r.region!,
         contour: r.contour!,
       },
@@ -140,6 +143,7 @@ export function checkWord(samples: Float32Array, sampleRate: number, key: string
         clear: target === 5 ? undefined : clearTone(s.scores),
         movement: movement(s.contour),
         ok: target === 5 ? undefined : acceptTone(s.scores, target),
+        fit: target === 5 ? undefined : s.scores[target],
         region: s.region,
         contour: s.contour,
       }
@@ -157,11 +161,29 @@ export function checkWord(samples: Float32Array, sampleRate: number, key: string
 }
 
 /**
- * Urteil für Sprechübungen in Lektionen: nachsichtiger als `ok`. Bei Zweisilbern zählt nur die erste Silbe, weil die
+ * Grenzfall bei Einsilbern: Ton und Laut sind beide nur knapp angenommen. Jede Prüfung allein lässt Grenzfälle durch
+ * (lieber durchlassen als frustrieren), zusammen sprechen sie aber gegen das Wort: Ein ganz anderes Wort im falschen
+ * Ton („ban“ im 1. Ton statt wǒ) lag bei tiefen Stimmen oft bei beiden knapp unter der Grenze. Ton knapp: Der Zielton
+ * passt schlechter als `TONE_SURE` (richtig gesprochen meist über 0,8). Laut knapp: Eine grob andere Silbe liegt um
+ * mehr als `SOUND_SURE` näher. Gemessen an 512 Einsilbern einer echten Sprecherin, auch tiefer gestellt und mit
+ * Handy-Klang (scripts/speech/eval-lesson.ts): Ein ganz anderes Wort im falschen Ton besteht statt in 0,4–1,0 % nur
+ * noch in 0,3–0,6 % der Fälle; richtige Aussprache fällt dafür um 0,4–0,8 Prozentpunkte öfter durch.
+ */
+export const TONE_SURE = 0.5
+export const SOUND_SURE = 3
+
+export function borderline(c: WordCheck): boolean {
+  const s = c.syllables[0]
+  if (c.status !== 'ok' || c.syllables.length !== 1 || s?.ok !== true || s.fit === undefined) return false
+  return c.sound?.verdict === 'ok' && s.fit < TONE_SURE && c.sound.margin > SOUND_SURE
+}
+
+/**
+ * Urteil für Sprechübungen in Lektionen. Bei Zweisilbern nachsichtiger als `ok`: Es zählt nur die erste Silbe, weil die
  * Messung die zweite an echten Aufnahmen zu oft verkennt (3. und 2. Ton am Wortende). Laut und Hauch zählen wie bei
- * `ok`.
+ * `ok`. Bei Einsilbern fällt zusätzlich der Grenzfall durch (`borderline`).
  */
 export function lessonOk(c: WordCheck): boolean {
   if (c.status !== 'ok') return false
-  return c.syllables[0]?.ok !== false && c.sound?.verdict !== 'wrong' && c.aspiration !== 'weak'
+  return c.syllables[0]?.ok !== false && c.sound?.verdict !== 'wrong' && c.aspiration !== 'weak' && !borderline(c)
 }
