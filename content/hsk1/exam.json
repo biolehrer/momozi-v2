@@ -1,0 +1,568 @@
+{
+  "level": 1,
+  "readings": [
+    {
+      "id": "h1-pr01",
+      "title": "Besuch aus Deutschland",
+      "scene": "Lenas Familie plant eine Reise nach Peking. Wer kommt mit, und wer spricht welche Sprache?",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h1-pr01-01",
+          "zh": "丽娜在北京学习汉语，明年也在这儿。",
+          "words": [
+            "丽娜|li4 na4",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "学习|xue2 xi2",
+            "汉语|han4 yu3",
+            "明年|ming2 nian2",
+            "也|ye3",
+            "在|zai4",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "li4 na4/zai4/bei3 jing1/xue2 xi2/han4 yu3 , ming2 nian2/ye3/zai4/zhe4 r5 .",
+          "de": "Lena lernt in Peking Chinesisch und bleibt auch nächstes Jahr hier.",
+          "lit": "Lena lernt in Peking Chinesisch, nächstes Jahr ist sie auch hier."
+        },
+        {
+          "id": "h1-pr01-02",
+          "zh": "她的爸爸、妈妈和哥哥想来北京看她。",
+          "words": [
+            "她|ta1",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "和|he2",
+            "哥哥|ge1 ge5",
+            "想|xiang3",
+            "来|lai2",
+            "北京|bei3 jing1",
+            "看|kan4",
+            "她|ta1"
+          ],
+          "spoken": "ta1/de5/ba4 ba5 , ma1 ma5/he2/ge1 ge5/xiang3/lai2/bei3 jing1/kan4/ta1 .",
+          "de": "Ihr Vater, ihre Mutter und ihr großer Bruder wollen sie in Peking besuchen.",
+          "lit": "Ihr Vater, ihre Mutter und ihr großer Bruder wollen nach Peking kommen und sie sehen."
+        },
+        {
+          "id": "h1-pr01-03",
+          "zh": "爸爸妈妈坐火车去法兰克福，在那儿坐飞机来北京。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "坐|zuo4",
+            "火车|huo3 che1",
+            "去|qu4",
+            "法兰克福|fa3 lan2 ke4 fu2",
+            "在|zai4",
+            "那儿|na4 r5",
+            "坐|zuo4",
+            "飞机|fei1 ji1",
+            "来|lai2",
+            "北京|bei3 jing1"
+          ],
+          "spoken": "ba4 ba5/ma1 ma5/zuo4/huo3 che1/qu4/fa3 lan2 ke4 fu2 , zai4/na4 r5/zuo4/fei1 ji1/lai2/bei3 jing1 .",
+          "de": "Die Eltern fahren mit dem Zug nach Frankfurt und fliegen von dort nach Peking.",
+          "lit": "Vater und Mutter nehmen den Zug nach Frankfurt und dort das Flugzeug nach Peking."
+        },
+        {
+          "id": "h1-pr01-04",
+          "zh": "丽娜的妹妹不来，她在汉堡上学。",
+          "words": [
+            "丽娜|li4 na4",
+            "的|de5",
+            "妹妹|mei4 mei5",
+            "不|bu4",
+            "来|lai2",
+            "她|ta1",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "上学|shang4 xue2"
+          ],
+          "spoken": "li4 na4/de5/mei4 mei5/bu4/lai2 , ta1/zai4/han4 bao3/shang4 xue2 .",
+          "de": "Lenas kleine Schwester kommt nicht mit, sie geht in Hamburg zur Schule."
+        },
+        {
+          "id": "h1-pr01-05",
+          "zh": "爸爸妈妈不会说汉语，哥哥会说一点儿。",
+          "words": [
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "不|bu4",
+            "会|hui4",
+            "说|shuo1",
+            "汉语|han4 yu3",
+            "哥哥|ge1 ge5",
+            "会|hui4",
+            "说|shuo1",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "ba4 ba5/ma1 ma5/bu2/hui4/shuo1/han4 yu3 , ge1 ge5/hui4/shuo1/yi4 dian3 r5 .",
+          "de": "Die Eltern sprechen kein Chinesisch, der Bruder ein bisschen.",
+          "lit": "Vater und Mutter können nicht Chinesisch sprechen, der große Bruder kann ein bisschen."
+        },
+        {
+          "id": "h1-pr01-06",
+          "zh": "欣怡会说一点儿德语，她想和丽娜的爸爸妈妈说德语。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "会|hui4",
+            "说|shuo1",
+            "一点儿|yi4 dian3 r5",
+            "德语|de2 yu3",
+            "她|ta1",
+            "想|xiang3",
+            "和|he2",
+            "丽娜|li4 na4",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "德语|de2 yu3"
+          ],
+          "spoken": "xin1 yi2/hui4/shuo1/yi4 dian3 r5/de2 yu3 , ta1/xiang3/he2/li4 na4/de5/ba4 ba5/ma1 ma5/shuo1/de2 yu3 .",
+          "de": "Xinyi spricht ein bisschen Deutsch und möchte mit Lenas Eltern Deutsch sprechen.",
+          "lit": "Xinyi kann ein bisschen Deutsch sprechen, sie möchte mit Lenas Vater und Mutter Deutsch sprechen."
+        },
+        {
+          "id": "h1-pr01-07",
+          "zh": "丽娜呢？她想和哥哥说汉语！",
+          "words": [
+            "丽娜|li4 na4",
+            "呢|ne5",
+            "她|ta1",
+            "想|xiang3",
+            "和|he2",
+            "哥哥|ge1 ge5",
+            "说|shuo1",
+            "汉语|han4 yu3"
+          ],
+          "spoken": "li4 na4/ne5 ? ta1/xiang3/he2/ge1 ge5/shuo1/han4 yu3 !",
+          "de": "Und Lena? Sie möchte mit ihrem Bruder Chinesisch sprechen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer möchte Lena nächstes Jahr besuchen?",
+          "options": [
+            "ihre Eltern und ihr großer Bruder",
+            "nur ihre Eltern",
+            "ihre Eltern und ihre kleine Schwester"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie reisen Lenas Eltern nach Peking?",
+          "options": [
+            "mit dem Zug nach Frankfurt, dann mit dem Flugzeug",
+            "nur mit dem Flugzeug, ab Hamburg",
+            "mit dem Auto nach Frankfurt, dann mit dem Zug"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer in Lenas Familie spricht ein bisschen Chinesisch?",
+          "options": [
+            "ihr Bruder",
+            "ihre Mutter",
+            "niemand"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was möchte Lena?",
+          "options": [
+            "mit ihrem Bruder Chinesisch sprechen",
+            "mit Xinyi Deutsch sprechen",
+            "mit ihren Eltern nach Hamburg fliegen"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "id": "h1-pr02",
+      "title": "Pauls langer Tag",
+      "scene": "Ein ganz normaler Tag bei Paul und seinen Kindern, vom Morgen bis zum Abend.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h1-pr02-01",
+          "zh": "保罗是医生，他在北京的一家医院工作。",
+          "words": [
+            "保罗|bao3 luo2",
+            "是|shi4",
+            "医生|yi1 sheng1",
+            "他|ta1",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "的|de5",
+            "一|yi1",
+            "家|jia1",
+            "医院|yi1 yuan4",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "bao3 luo2/shi4/yi1 sheng1 , ta1/zai4/bei3 jing1/de5/yi4/jia1/yi1 yuan4/gong1 zuo4 .",
+          "de": "Paul ist Arzt, er arbeitet in einem Krankenhaus in Peking."
+        },
+        {
+          "id": "h1-pr02-02",
+          "zh": "早上七点半，他的儿子和女儿坐他的车去学校。",
+          "words": [
+            "早上|zao3 shang5",
+            "七|qi1",
+            "点|dian3",
+            "半|ban4",
+            "他|ta1",
+            "的|de5",
+            "儿子|er2 zi5",
+            "和|he2",
+            "女儿|nv3 er2",
+            "坐|zuo4",
+            "他|ta1",
+            "的|de5",
+            "车|che1",
+            "去|qu4",
+            "学校|xue2 xiao4"
+          ],
+          "spoken": "zao3 shang5/qi1/dian3/ban4 , ta1/de5/er2 zi5/he2/nv3 er2/zuo4/ta1/de5/che1/qu4/xue2 xiao4 .",
+          "de": "Um halb acht bringt er seinen Sohn und seine Tochter mit dem Auto zur Schule.",
+          "lit": "Morgens um halb acht fahren sein Sohn und seine Tochter in seinem Auto zur Schule."
+        },
+        {
+          "id": "h1-pr02-03",
+          "zh": "他开车去医院要二十分钟。",
+          "words": [
+            "他|ta1",
+            "开车|kai1 che1",
+            "去|qu4",
+            "医院|yi1 yuan4",
+            "要|yao4",
+            "二|er4",
+            "十|shi2",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "ta1/kai1 che1/qu4/yi1 yuan4/yao4/er4/shi2/fen1 zhong1 .",
+          "de": "Zum Krankenhaus fährt er zwanzig Minuten.",
+          "lit": "Er fährt mit dem Auto ins Krankenhaus, das dauert zwanzig Minuten."
+        },
+        {
+          "id": "h1-pr02-04",
+          "zh": "白天他非常忙，没有时间吃午饭。",
+          "words": [
+            "白天|bai2 tian1",
+            "他|ta1",
+            "非常|fei1 chang2",
+            "忙|mang2",
+            "没有|mei2 you3",
+            "时间|shi2 jian1",
+            "吃|chi1",
+            "午饭|wu3 fan4"
+          ],
+          "spoken": "bai2 tian1/ta1/fei1 chang2/mang2 , mei2 you3/shi2 jian1/chi1/wu3 fan4 .",
+          "de": "Tagsüber hat er viel zu tun und keine Zeit zum Mittagessen.",
+          "lit": "Tagsüber ist er sehr beschäftigt, hat keine Zeit, zu Mittag zu essen."
+        },
+        {
+          "id": "h1-pr02-05",
+          "zh": "晚上，他回家做饭，和孩子们吃晚饭。",
+          "words": [
+            "晚上|wan3 shang5",
+            "他|ta1",
+            "回|hui2",
+            "家|jia1",
+            "做饭|zuo4 fan4",
+            "和|he2",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "吃|chi1",
+            "晚饭|wan3 fan4"
+          ],
+          "spoken": "wan3 shang5 , ta1/hui2/jia1/zuo4 fan4 , he2/hai2 zi5/men5/chi1/wan3 fan4 .",
+          "de": "Abends fährt er nach Hause, kocht und isst mit den Kindern.",
+          "lit": "Abends kehrt er nach Hause zurück, kocht, isst mit den Kindern zu Abend."
+        },
+        {
+          "id": "h1-pr02-06",
+          "zh": "九点孩子们睡觉了，保罗学习汉语。",
+          "words": [
+            "九|jiu3",
+            "点|dian3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "睡觉|shui4 jiao4",
+            "了|le5",
+            "保罗|bao3 luo2",
+            "学习|xue2 xi2",
+            "汉语|han4 yu3"
+          ],
+          "spoken": "jiu2/dian3/hai2 zi5/men5/shui4 jiao4/le5 , bao3 luo2/xue2 xi2/han4 yu3 .",
+          "de": "Um neun gehen die Kinder schlafen, und Paul lernt Chinesisch.",
+          "lit": "Um neun Uhr schlafen die Kinder (jetzt), Paul lernt Chinesisch."
+        },
+        {
+          "id": "h1-pr02-07",
+          "zh": "今天他的女儿不想睡觉。",
+          "words": [
+            "今天|jin1 tian1",
+            "他|ta1",
+            "的|de5",
+            "女儿|nv3 er2",
+            "不|bu4",
+            "想|xiang3",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "jin1 tian1/ta1/de5/nv3 er2/bu4/xiang3/shui4 jiao4 .",
+          "de": "Heute will seine Tochter nicht schlafen."
+        },
+        {
+          "id": "h1-pr02-08",
+          "zh": "她也想写汉字！",
+          "words": [
+            "她|ta1",
+            "也|ye3",
+            "想|xiang3",
+            "写|xie3",
+            "汉字|han4 zi4"
+          ],
+          "spoken": "ta1/ye2/xiang2/xie3/han4 zi4 !",
+          "de": "Sie will auch Zeichen schreiben!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie kommen Pauls Kinder zur Schule?",
+          "options": [
+            "mit Pauls Auto",
+            "mit dem Taxi",
+            "mit dem Zug"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie lange fährt Paul zum Krankenhaus?",
+          "options": [
+            "zwanzig Minuten",
+            "zehn Minuten",
+            "zwei Stunden"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht Paul, wenn die Kinder schlafen?",
+          "options": [
+            "Er lernt Chinesisch.",
+            "Er arbeitet im Krankenhaus.",
+            "Er sieht fern."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was möchte Pauls Tochter heute?",
+          "options": [
+            "Zeichen schreiben",
+            "früh schlafen gehen",
+            "fernsehen"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "id": "h1-pr03",
+      "title": "Ein Samstag in der Stadt",
+      "scene": "Lena und Xinyi haben am Samstag frei und fahren in die Stadt.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h1-pr03-01",
+          "zh": "星期六上午，丽娜和欣怡坐出租车去买东西。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "上午|shang4 wu3",
+            "丽娜|li4 na4",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "坐|zuo4",
+            "出租车|chu1 zu1 che1",
+            "去|qu4",
+            "买|mai3",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "xing1 qi1/liu4/shang4 wu3 , li4 na4/he2/xin1 yi2/zuo4/chu1 zu1 che1/qu4/mai3/dong1 xi5 .",
+          "de": "Am Samstagvormittag fahren Lena und Xinyi mit dem Taxi zum Einkaufen.",
+          "lit": "Samstagvormittag nehmen Lena und Xinyi ein Taxi und gehen Sachen kaufen."
+        },
+        {
+          "id": "h1-pr03-02",
+          "zh": "欣怡想买新衣服，丽娜想买汉语书。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "想|xiang3",
+            "买|mai3",
+            "新|xin1",
+            "衣服|yi1 fu5",
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "买|mai3",
+            "汉语|han4 yu3",
+            "书|shu1"
+          ],
+          "spoken": "xin1 yi2/xiang2/mai3/xin1/yi1 fu5 , li4 na4/xiang2/mai3/han4 yu3/shu1 .",
+          "de": "Xinyi möchte neue Kleidung kaufen, Lena chinesische Bücher.",
+          "lit": "Xinyi möchte neue Kleidung kaufen, Lena möchte Chinesischbücher kaufen."
+        },
+        {
+          "id": "h1-pr03-03",
+          "zh": "书店里有很多汉语书，丽娜买了两本。",
+          "words": [
+            "书店|shu1 dian4",
+            "里|li3",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "汉语|han4 yu3",
+            "书|shu1",
+            "丽娜|li4 na4",
+            "买|mai3",
+            "了|le5",
+            "两|liang3",
+            "本|ben3"
+          ],
+          "spoken": "shu1 dian4/li5/you2/hen3/duo1/han4 yu3/shu1 , li4 na4/mai3/le5/liang2/ben3 .",
+          "de": "In der Buchhandlung gibt es viele chinesische Bücher, Lena kauft zwei."
+        },
+        {
+          "id": "h1-pr03-04",
+          "zh": "欣怡买了一件很漂亮的衣服。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "买|mai3",
+            "了|le5",
+            "一|yi1",
+            "件|jian4",
+            "很|hen3",
+            "漂亮|piao4 liang5",
+            "的|de5",
+            "衣服|yi1 fu5"
+          ],
+          "spoken": "xin1 yi2/mai3/le5/yi2/jian4/hen3/piao4 liang5/de5/yi1 fu5 .",
+          "de": "Xinyi kauft etwas sehr Schönes zum Anziehen.",
+          "lit": "Xinyi kauft ein sehr schönes Kleidungsstück."
+        },
+        {
+          "id": "h1-pr03-05",
+          "zh": "中午她们在饭店吃面条儿。",
+          "words": [
+            "中午|zhong1 wu3",
+            "她们|ta1 men5",
+            "在|zai4",
+            "饭店|fan4 dian4",
+            "吃|chi1",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "zhong1 wu3/ta1 men5/zai4/fan4 dian4/chi1/mian4 tiao2 r5 .",
+          "de": "Mittags essen sie in einem Restaurant Nudeln."
+        },
+        {
+          "id": "h1-pr03-06",
+          "zh": "下午下雨了，她们坐出租车回学校。",
+          "words": [
+            "下午|xia4 wu3",
+            "下雨|xia4 yu3",
+            "了|le5",
+            "她们|ta1 men5",
+            "坐|zuo4",
+            "出租车|chu1 zu1 che1",
+            "回|hui2",
+            "学校|xue2 xiao4"
+          ],
+          "spoken": "xia4 wu3/xia4 yu3/le5 , ta1 men5/zuo4/chu1 zu1 che1/hui2/xue2 xiao4 .",
+          "de": "Am Nachmittag fängt es an zu regnen, und sie fahren mit dem Taxi zurück zur Uni.",
+          "lit": "Nachmittags regnet es (jetzt), sie nehmen ein Taxi zurück zur Uni."
+        },
+        {
+          "id": "h1-pr03-07",
+          "zh": "到学校了，丽娜的书呢？",
+          "words": [
+            "到|dao4",
+            "学校|xue2 xiao4",
+            "了|le5",
+            "丽娜|li4 na4",
+            "的|de5",
+            "书|shu1",
+            "呢|ne5"
+          ],
+          "spoken": "dao4/xue2 xiao4/le5 , li4 na4/de5/shu1/ne5 ?",
+          "de": "An der Uni angekommen: Wo sind Lenas Bücher?",
+          "lit": "Sie sind an der Uni angekommen, und Lenas Bücher?"
+        },
+        {
+          "id": "h1-pr03-08",
+          "zh": "书在出租车上！",
+          "words": [
+            "书|shu1",
+            "在|zai4",
+            "出租车|chu1 zu1 che1",
+            "上|shang4"
+          ],
+          "spoken": "shu1/zai4/chu1 zu1 che1/shang5 !",
+          "de": "Die Bücher liegen im Taxi!",
+          "lit": "Die Bücher sind im Taxi!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was kauft Xinyi?",
+          "options": [
+            "etwas zum Anziehen",
+            "zwei Bücher",
+            "ein Handy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Bücher kauft Lena?",
+          "options": [
+            "zwei",
+            "eins",
+            "viele"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie ist das Wetter am Nachmittag?",
+          "options": [
+            "Es regnet.",
+            "Es schneit.",
+            "Es ist heiß."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo sind Lenas Bücher am Ende?",
+          "options": [
+            "im Taxi",
+            "im Restaurant",
+            "in der Buchhandlung"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    }
+  ]
+}
