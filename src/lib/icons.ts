@@ -36,8 +36,10 @@ export const ICONS = {
   lock: 'M7.5 11V8a4.5 4.5 0 0 1 9 0v3M5.5 11h13v9.5h-13V11Z',
   mic: 'M12 3.5a3 3 0 0 0-3 3V12a3 3 0 0 0 6 0V6.5a3 3 0 0 0-3-3ZM5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3',
   stop: 'M7.5 7.5h9v9h-9z',
-  // Knoten im Lernpfad: Training (Hantel), Geschichte (Buch), Gespräch (Sprechblasen), Podcast (Kopfhörer), Test am
-  // Ende einer Einheit (Klemmbrett mit Haken), Abschlusstest am Ende einer Stufe (Pokal)
+  // Knoten im Lernpfad: Lektion (vorläufig Spiralheft, die Wahl steht noch aus), Training (Hantel), Geschichte (Buch),
+  // Gespräch (Sprechblasen), Podcast (Kopfhörer), Test am Ende einer Einheit (Klemmbrett mit Haken), Abschlusstest am
+  // Ende einer Stufe (Pokal)
+  notebook: 'M8.5 3.5H18A1.5 1.5 0 0 1 19.5 5V19A1.5 1.5 0 0 1 18 20.5H8.5A1.5 1.5 0 0 1 7 19V5A1.5 1.5 0 0 1 8.5 3.5ZM4.5 7.5H9M4.5 12H9M4.5 16.5H9M11.5 7.5H16V11H11.5Z',
   dumbbell:
     'M8.5 12 15.5 12M6.5 5.5L7 5.5A1.5 1.5 0 0 1 8.5 7L8.5 17A1.5 1.5 0 0 1 7 18.5L6.5 18.5A1.5 1.5 0 0 1 5 17L5 7A1.5 1.5 0 0 1 6.5 5.5ZM17 5.5L17.5 5.5A1.5 1.5 0 0 1 19 7L19 17A1.5 1.5 0 0 1 17.5 18.5L17 18.5A1.5 1.5 0 0 1 15.5 17L15.5 7A1.5 1.5 0 0 1 17 5.5ZM3.5 8.5L4 8.5A1 1 0 0 1 5 9.5L5 14.5A1 1 0 0 1 4 15.5L3.5 15.5A1 1 0 0 1 2.5 14.5L2.5 9.5A1 1 0 0 1 3.5 8.5ZM20 8.5L20.5 8.5A1 1 0 0 1 21.5 9.5L21.5 14.5A1 1 0 0 1 20.5 15.5L20 15.5A1 1 0 0 1 19 14.5L19 9.5A1 1 0 0 1 20 8.5Z',
   book: 'M12 7c-1.7-1.6-4.2-2.5-8-2.5V18c3.8 0 6.3.9 8 2.5 1.7-1.6 4.2-2.5 8-2.5V4.5c-3.8 0-6.3.9-8 2.5ZM12 7v13.5',
@@ -47,8 +49,8 @@ export const ICONS = {
   clipboardCheck:
     'M9 3.5h6v3H9zM8 5H6.5A1.5 1.5 0 0 0 5 6.5v13A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-13A1.5 1.5 0 0 0 17.5 5H16M9 13.5l2 2 4-4.5',
   trophy: 'M7.5 4h9v5a4.5 4.5 0 0 1-9 0V4ZM7.5 5.5H5v1a3 3 0 0 0 3 3M16.5 5.5H19v1a3 3 0 0 1-3 3M12 13.5V17M10.5 17h3l1 3.5h-5l1-3.5Z',
-  // Einheiten im Lernpfad (Feld icon einer Einheit in lessons.json): Visitenkarte, Haus mit Tür, Ortsmarke, Schale mit
-  // Stäbchen, Uhr, Tasche, Drachen, Kamera
+  // Einheiten im Lernpfad (Feld icon einer Einheit in lessons.json, im farbigen Kopf ihres Abschnitts): Visitenkarte,
+  // Haus mit Tür, Ortsmarke, Schale mit Stäbchen, Uhr, Tasche, Drachen, Kamera
   card: 'M4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9A1.5 1.5 0 0 1 4.5 6ZM8.5 12a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5ZM5.8 15.5a2.8 2.8 0 0 1 5.4 0M13.5 10h4M13.5 13.5h3',
   house: 'M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5h4v5',
   pin: 'M12 21s6.5-5.8 6.5-11.5a6.5 6.5 0 0 0-13 0C5.5 15.2 12 21 12 21ZM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z',

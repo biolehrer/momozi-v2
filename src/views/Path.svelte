@@ -1,20 +1,25 @@
 <script lang="ts">
   // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen, dazwischen Training (gemischte Übung zu den
   // Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag, vorerst zum Lesen) und
-  // Podcast (zum Hören; kommt später). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den Knoten zeigt, wie
-  // viele geschafft sind. Jeder Knoten zeigt ein Symbol: Lektionen das ihrer Einheit, die anderen Arten je ihr eigenes.
-  // XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie und eine freie Wiederholung aus der Lernkartei.
-  // Bewusst keine weitere Spielmechanik.
+  // Podcast (zum Hören; kommt später). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie und eine freie
+  // Wiederholung aus der Lernkartei. Bewusst keine weitere Spielmechanik.
+  // Aussehen: ein scrollbarer Weg statt einer Liste. Jede Einheit ist ein Abschnitt mit farbigem Kopf (Nummer, Titel,
+  // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Darunter stehen die
+  // Knoten groß auf einer geraden Linie in der Mitte, die Beschriftung abwechselnd rechts und links daneben; die Linie
+  // ist bis zum letzten geschafften Knoten farbig. Jeder Knoten zeigt das Symbol seiner Art, Lektionen alle dasselbe
+  // (vorläufig ein Spiralheft). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den Knoten zeigt, wie viele
+  // geschafft sind. Liegt der nächste Knoten weiter unten, scrollt die Seite beim Öffnen dorthin.
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
   // nächsten Lektion (#/?hsk=2).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
+  import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
-  import { isNodeStep, lessonRange, newWordsOf, partCount, stepPath, trainingLessons, unitStepsOf, type PathNodeEntry, type PathStep } from '../lib/content'
+  import { isNodeStep, lessonRange, partCount, stepPath, trainingLessons, unitStepsOf, type PathNodeEntry, type PathStep } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { isIconName, type IconName } from '../lib/icons'
   import { currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
@@ -77,8 +82,12 @@
     go(stepPath(s))
   }
 
-  /** Symbol je Art; Lektionen zeigen das Symbol ihrer Einheit (ohne Symbol: ihre Nummer) */
-  const KIND_ICONS: Readonly<Record<Exclude<PathStep['kind'], 'neu'>, IconName>> = {
+  /** Farbe einer Einheit: hue-1 bis hue-8, ab Einheit 9 wieder von vorn */
+  const hueOf = (unitNumber: number) => `hue-${((unitNumber - 1) % 8) + 1}`
+
+  /** Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts */
+  const KIND_ICONS: Readonly<Record<PathStep['kind'], IconName>> = {
+    neu: 'notebook',
     wiederholung: 'clipboardCheck',
     test: 'trophy',
     training: 'dumbbell',
@@ -86,34 +95,27 @@
     gespraech: 'chat',
     podcast: 'headphones',
   }
-  const iconOf = (s: PathStep): IconName | undefined => (s.kind !== 'neu' ? KIND_ICONS[s.kind] : isIconName(s.unitIcon) ? s.unitIcon : undefined)
 
   /** Lektionen, die ein Training übt: „Lektion 1 bis 3“ */
   const trainingLabel = (t: PathNodeEntry) => lessonRange(trainingLessons(data.steps, t)) || 'Gemischte Übung'
 
-  /** Fragen eines Texts: „3 Fragen“ */
-  const questionsOf = (s: PathNodeEntry) => {
-    const n = data.texts.get(s.id)?.questions.length ?? 0
-    return `${n} ${n === 1 ? 'Frage' : 'Fragen'}`
-  }
-
-  /** Zeile unter dem Titel eines Knotens */
-  function subtitle(s: PathStep): string {
+  /** Beschriftung neben einem Knoten: kurzer Titel und eine kleine Zeile darunter */
+  function label(s: PathStep): { title: string; sub: string } {
     switch (s.kind) {
       case 'neu':
-        return `Lektion ${s.number} · ${newWordsOf(s).length} neue Wörter · ${s.sentences.length + s.practice.length} Sätze`
+        return { title: s.title, sub: `Lektion ${s.number}` }
       case 'wiederholung':
-        return `Lektion ${s.number} · alles aus Einheit ${s.unitNumber}`
+        return { title: 'Test', sub: `alles aus Einheit ${s.unitNumber}` }
       case 'test':
-        return `Lektion ${s.number} · alles aus HSK ${s.level}`
+        return { title: 'Abschlusstest', sub: `alles aus HSK ${s.level}` }
       case 'training':
-        return `${trainingLabel(s)} · gemischt`
+        return { title: 'Training', sub: trainingLabel(s) }
       case 'geschichte':
-        return `Geschichte zum Lesen · ${questionsOf(s)}`
+        return { title: s.title, sub: 'Geschichte' }
       case 'gespraech':
-        return `Gespräch zum Lesen · ${questionsOf(s)}`
+        return { title: s.title, sub: 'Gespräch' }
       case 'podcast':
-        return 'Podcast zum Hören · kommt später'
+        return { title: s.title, sub: 'Podcast · kommt später' }
     }
   }
 
@@ -145,9 +147,21 @@
   function nextLabel(s: PathStep): string {
     if (isNodeStep(s)) return KIND_NAMES[s.kind]
     const total = partCount(s)
-    return `Lektion ${s.number}${total > 1 ? ` · Teil ${partsOf(s) + 1} von ${total}` : ''}`
+    return `Lektion ${s.number}${total > 1 ? ` · Teil ${partsOf(s) + 1} von ${total}` : ''}`
   }
   const nextTitle = (s: PathStep) => (s.kind === 'training' ? trainingLabel(s) : s.title)
+
+  /** der Weg (alle Abschnitte), um den nächsten Knoten ins Bild zu holen */
+  let way: HTMLElement | undefined = $state()
+  // Liegt der nächste Knoten unterhalb des sichtbaren Bereichs, beim Öffnen der Seite dorthin scrollen (nach dem
+  // Sprung nach oben beim Seitenwechsel in App.svelte, darum erst im nächsten Bild)
+  onMount(() => {
+    const frame = requestAnimationFrame(() => {
+      const el = way?.querySelector<HTMLElement>('.stop.current')
+      if (el && el.getBoundingClientRect().bottom > window.innerHeight * 0.8) el.scrollIntoView({ block: 'center' })
+    })
+    return () => cancelAnimationFrame(frame)
+  })
 </script>
 
 <Header title="Lernen">
@@ -174,7 +188,8 @@
   <aside class="side stack">
     <div class="summary">
       {#if nextStep}
-        <button class="btn primary block next" onclick={() => start(nextStep)}>
+        <!-- in der Farbe der Einheit, in der es weitergeht -->
+        <button class="btn primary block next tint {hueOf(nextStep.unitNumber)}" onclick={() => start(nextStep)}>
           <span class="next-text">
             <span class="small">{done.size || partsOf(nextStep) ? 'Weiter' : 'Los geht’s'} · {nextLabel(nextStep)}</span>
             <span class="ellipsis">{nextTitle(nextStep)}</span>
@@ -202,6 +217,47 @@
         <Icon name="chevron" />
       </button>
     {/if}
+  </aside>
+
+  <div class="main" bind:this={way}>
+    {#each shownUnits as u (u.id)}
+      <section class="unit tint {hueOf(u.number)}" aria-labelledby="unit-{u.id}">
+        <header class="banner">
+          <span class="banner-text">
+            <span class="kicker">Einheit {u.number}</span>
+            <h3 id="unit-{u.id}">{u.title}</h3>
+          </span>
+          {#if isIconName(u.icon)}<span class="banner-icon" aria-hidden="true"><Icon name={u.icon} size={30} /></span>{/if}
+        </header>
+        <ol class="trail">
+          {#each u.steps as s, i (s.id)}
+            {@const st = stateOf.get(s.id) ?? 'locked'}
+            {@const total = totalOf(s)}
+            {@const ring = total > 1 && st !== 'locked'}
+            {@const lb = label(s)}
+            <!-- Beschriftung abwechselnd rechts und links vom Knoten -->
+            <li class="stop {st}" class:flip={i % 2 === 1}>
+              <button class="node" onclick={() => (open = s)}>
+                <span class="spot" aria-hidden="true">
+                  {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
+                  <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
+                  <span class="dot" class:ringed={ring}><Icon name={KIND_ICONS[s.kind]} size={30} /></span>
+                </span>
+                <span class="label">
+                  <span class="title">{lb.title}</span>
+                  <span class="sub">{lb.sub}</span>
+                  {#if st === 'current'}<span class="next-badge">Als Nächstes</span>{/if}
+                </span>
+                {#if st === 'done' || st === 'locked'}<span class="sr-only">{st === 'done' ? 'geschafft' : 'gesperrt'}</span>{/if}
+                {#if ring}<span class="sr-only">{partsOf(s)} von {total} Teilen geschafft</span>{/if}
+              </button>
+            </li>
+          {/each}
+        </ol>
+      </section>
+    {:else}
+      <p class="muted">Für HSK {shown} folgen die Lektionen.</p>
+    {/each}
     <p class="muted small proto">
       Prototyp: Inhalte und Lernstand können sich noch ändern.
       {#if newAudio}
@@ -211,43 +267,6 @@
         zusammengesetzt.
       {/if}
     </p>
-  </aside>
-
-  <div class="main">
-    {#each shownUnits as u (u.id)}
-      <section class="unit card">
-        <h3><span class="muted">Einheit {u.number}</span> {u.title}</h3>
-        <ol class="nodes">
-          {#each u.steps as s (s.id)}
-            {@const st = stateOf.get(s.id) ?? 'locked'}
-            {@const total = totalOf(s)}
-            {@const ring = total > 1 && st !== 'locked'}
-            {@const icon = iconOf(s)}
-            <li>
-              <button class="node {st}" onclick={() => (open = s)}>
-                <span class="dot" class:ringed={ring} aria-hidden="true">
-                  {#if ring}<PartRing {total} done={partsOf(s)} />{/if}
-                  <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen; Nummern wie bisher -->
-                  {#if icon}<Icon name={icon} size={22} />{:else if st === 'done'}<Icon name="check" size={20} stroke={3} />{:else if st === 'locked'}<Icon
-                      name="lock"
-                      size={18}
-                    />{:else if !isNodeStep(s)}{s.number}{/if}
-                </span>
-                <span class="text">
-                  <span class="title">{s.kind === 'training' ? 'Training' : s.title}</span>
-                  <span class="muted small">{subtitle(s)}</span>
-                </span>
-                {#if st === 'done' || st === 'locked'}<span class="sr-only">{st === 'done' ? 'geschafft' : 'gesperrt'}</span>{/if}
-                {#if ring}<span class="sr-only">{partsOf(s)} von {total} Teilen geschafft</span>{/if}
-                {#if st === 'current'}<span class="badge accent">Als Nächstes</span>{/if}
-              </button>
-            </li>
-          {/each}
-        </ol>
-      </section>
-    {:else}
-      <p class="muted">Für HSK {shown} folgen die Lektionen.</p>
-    {/each}
   </div>
 </div>
 
@@ -317,24 +336,27 @@
   {@const total = totalOf(l)}
   {@const n = partsOf(l)}
   <Popup title={popupTitle(l)} sheet onclose={() => (open = null)}>
-    {#if l.goal}<p class="goal">{l.goal}</p>{/if}
-    {#if total > 1}
-      <div class="pop-parts">
-        <span class="segments" aria-hidden="true">
-          {#each Array.from({ length: total }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
-        </span>
-        <span class="small muted"
-          >{n >= total ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : `${total} Teile`}</span
-        >
-      </div>
-    {/if}
-    {#if openState === 'soon'}
-      <p class="notice">Kommt später: Für den Podcast fehlt noch die Aufnahme.</p>
-    {:else if openState === 'locked'}
-      <p class="notice">Erst alles davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
-    {:else}
-      <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
-    {/if}
+    <!-- Teile und Start-Knopf in der Farbe der Einheit -->
+    <div class="tint {hueOf(l.unitNumber)}">
+      {#if l.goal}<p class="goal">{l.goal}</p>{/if}
+      {#if total > 1}
+        <div class="pop-parts">
+          <span class="segments" aria-hidden="true">
+            {#each Array.from({ length: total }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
+          </span>
+          <span class="small muted"
+            >{n >= total ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : `${total} Teile`}</span
+          >
+        </div>
+      {/if}
+      {#if openState === 'soon'}
+        <p class="notice">Kommt später: Für den Podcast fehlt noch die Aufnahme.</p>
+      {:else if openState === 'locked'}
+        <p class="notice">Erst alles davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
+      {:else}
+        <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
+      {/if}
+    </div>
   </Popup>
 {/if}
 
@@ -372,7 +394,13 @@
   .layout {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 24px;
+  }
+  /* Weiter-Knopf und Hinweise so breit wie der Weg darunter */
+  .side {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
   }
   .summary {
     display: flex;
@@ -530,116 +558,262 @@
     font-weight: 600;
   }
   .proto {
-    margin: 0 4px;
+    margin: 8px 4px 0;
+  }
+
+  /* Farbe einer Einheit (Werte in app.css): als Akzent für Knoten, Ring, Abzeichen und Knöpfe darin */
+  .hue-1 {
+    --u: var(--unit-1);
+    --u-soft: var(--unit-1-soft);
+    --u-line: var(--unit-1-line);
+  }
+  .hue-2 {
+    --u: var(--unit-2);
+    --u-soft: var(--unit-2-soft);
+    --u-line: var(--unit-2-line);
+  }
+  .hue-3 {
+    --u: var(--unit-3);
+    --u-soft: var(--unit-3-soft);
+    --u-line: var(--unit-3-line);
+  }
+  .hue-4 {
+    --u: var(--unit-4);
+    --u-soft: var(--unit-4-soft);
+    --u-line: var(--unit-4-line);
+  }
+  .hue-5 {
+    --u: var(--unit-5);
+    --u-soft: var(--unit-5-soft);
+    --u-line: var(--unit-5-line);
+  }
+  .hue-6 {
+    --u: var(--unit-6);
+    --u-soft: var(--unit-6-soft);
+    --u-line: var(--unit-6-line);
+  }
+  .hue-7 {
+    --u: var(--unit-7);
+    --u-soft: var(--unit-7-soft);
+    --u-line: var(--unit-7-line);
+  }
+  .hue-8 {
+    --u: var(--unit-8);
+    --u-soft: var(--unit-8-soft);
+    --u-line: var(--unit-8-line);
+  }
+  .tint {
+    --accent: var(--u);
+    --accent-ink: var(--unit-ink);
+    --accent-soft: var(--u-soft);
+  }
+
+  /* Weg: Abschnitte je Einheit, schmal und mittig, auch auf großen Bildschirmen */
+  .main {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
   }
   .unit {
-    padding: 14px 10px 10px;
-    margin-bottom: 14px;
+    /* Knoten, Ring darum und Abstand zwischen zwei Knoten */
+    --node: 64px;
+    --spot: 84px;
+    --gap: 26px;
+    --line: var(--u-line);
+    margin-bottom: 36px;
   }
-  .unit h3 {
-    font-size: 1.05rem;
-    padding: 0 8px 6px;
-  }
-  .unit h3 .muted {
-    font-weight: 600;
-    margin-right: 4px;
-  }
-  .nodes {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    position: relative;
-  }
-  /* Verbindungslinie zwischen den Lektionen */
-  .nodes li {
-    position: relative;
-  }
-  .nodes li:not(:last-child)::after {
-    content: '';
-    position: absolute;
-    left: 33px;
-    top: 52px;
-    bottom: -8px;
-    width: 2px;
-    background: var(--line);
-  }
-  .node {
-    width: 100%;
+  .banner {
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 8px 10px;
-    border: none;
-    background: transparent;
-    border-radius: 14px;
-    text-align: left;
-    cursor: pointer;
-    color: inherit;
-    touch-action: manipulation;
+    padding: 16px 16px 16px 20px;
+    border-radius: 20px;
+    background: var(--u);
+    color: var(--unit-ink);
   }
-  .node:active {
-    background: var(--surface-2);
+  .banner-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
   }
-  .dot {
-    width: 48px;
-    height: 48px;
+  .kicker {
+    font-size: 0.78rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.9;
+  }
+  .banner h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.25;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .banner-icon {
+    width: 56px;
+    height: 56px;
     flex-shrink: 0;
     border-radius: 50%;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-weight: 750;
-    font-size: 1.05rem;
-    border: 2px solid var(--line);
-    background: var(--surface);
-    position: relative;
-    z-index: 1;
+    background: var(--unit-veil);
   }
-  .node.done .dot {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: var(--accent-ink);
-  }
-  .node.current .dot {
-    border-color: var(--accent);
-    color: var(--accent);
-    box-shadow: 0 0 0 4px var(--accent-soft);
-  }
-  /* Ring mit einem Abschnitt je Teil, mittig um den Knoten (48 px Knoten, 2 px Rand, 60 px Ring) */
-  .dot :global(.ring) {
-    position: absolute;
-    left: -8px;
-    top: -8px;
-    pointer-events: none;
-  }
-  .node.current .dot.ringed {
-    box-shadow: none;
-  }
-  .node.open .dot {
-    border-color: var(--outline);
-  }
-  .node.locked .dot {
-    color: var(--muted);
-    background: var(--surface-2);
-    border-color: var(--surface-2);
-  }
-  .node.locked .title,
-  .node.soon .title {
-    color: var(--muted);
-  }
-  /* Podcast ohne Aufnahme: gestrichelter Rand, Symbol blass */
-  .node.soon .dot {
-    color: var(--muted);
-    border-style: dashed;
-  }
-  .text {
-    flex: 1;
-    min-width: 0;
+  .trail {
+    list-style: none;
+    margin: 0;
+    padding: 30px 0 4px;
     display: flex;
     flex-direction: column;
+    gap: var(--gap);
   }
+  .stop {
+    position: relative;
+  }
+  /* gerade Linie von Knoten zu Knoten, farbig ab einem geschafften Knoten */
+  .stop:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    width: 6px;
+    margin-left: -3px;
+    top: calc(var(--spot) / 2);
+    bottom: calc(-1 * (var(--gap) + var(--spot) / 2));
+    border-radius: 3px;
+    background: var(--u-line);
+  }
+  .stop.done:not(:last-child)::after {
+    background: var(--u);
+  }
+  .node {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--spot) minmax(0, 1fr);
+    column-gap: 12px;
+    align-items: start;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .node:focus-visible {
+    outline: none;
+  }
+  .node:focus-visible .dot {
+    outline: 3px solid var(--u);
+    outline-offset: 4px;
+  }
+  /* Platz für Knoten und Ring; die Fläche in Seitenfarbe lässt die Linie kurz vor dem Ring enden */
+  .spot {
+    grid-column: 2;
+    grid-row: 1;
+    position: relative;
+    width: var(--spot);
+    height: var(--spot);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--bg);
+  }
+  .spot :global(.ring) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .dot {
+    width: var(--node);
+    height: var(--node);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid var(--u);
+    background: var(--surface);
+    color: var(--u);
+    transition: transform 0.1s ease;
+  }
+  .node:active .dot {
+    transform: scale(0.95);
+  }
+  .stop.done .dot {
+    background: var(--u);
+    color: var(--unit-ink);
+    box-shadow: inset 0 -4px 0 rgb(0 0 0 / 0.16);
+  }
+  .stop.current .dot {
+    box-shadow: 0 0 0 6px var(--u-soft);
+  }
+  .stop.current .dot.ringed {
+    box-shadow: none;
+  }
+  .stop.locked .dot {
+    background: var(--u-soft);
+    border-color: var(--u-soft);
+  }
+  .stop.locked .dot :global(svg) {
+    opacity: 0.55;
+  }
+  /* Podcast ohne Aufnahme: gestrichelter Rand, Symbol blass */
+  .stop.soon .dot {
+    border-style: dashed;
+    border-color: var(--u-line);
+    color: var(--muted);
+  }
+  .label {
+    grid-column: 3;
+    grid-row: 1;
+    min-height: var(--spot);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2px;
+    min-width: 0;
+  }
+  .stop.flip .label {
+    grid-column: 1;
+    align-items: flex-end;
+    text-align: right;
+  }
+  /* etwas kleiner, damit lange Wörter wie „Entschuldigung!“ am Handy ganz in die Spalte passen (ohne Silbentrennung,
+     die Safari auch dort setzt, wo das Wort in die nächste Zeile passt) */
   .title {
-    font-weight: 650;
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+  }
+  .sub {
+    font-size: 0.84rem;
+    line-height: 1.3;
+    color: var(--muted);
+  }
+  .stop.locked .title,
+  .stop.soon .title {
+    color: var(--muted);
+  }
+  .next-badge {
+    margin-top: 4px;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--u);
+    color: var(--unit-ink);
+    font-size: 0.75rem;
+    font-weight: 750;
+    white-space: nowrap;
   }
   /* nur für Bildschirmleser: der Ring selbst ist ausgeblendet */
   .sr-only {
@@ -679,11 +853,26 @@
     margin-top: 16px;
   }
   @media (hover: hover) and (pointer: fine) {
-    .node:hover {
-      background: var(--surface-2);
+    .node:hover .dot {
+      transform: scale(1.04);
     }
   }
-  /* Tablet quer / PC: Übersicht links, Pfad rechts */
+  @media (prefers-reduced-motion: reduce) {
+    .dot {
+      transition: none;
+    }
+  }
+  /* schmale Handys (bis 380 px): Knoten etwas kleiner, damit die Beschriftung genug Platz hat */
+  @media (max-width: 380px) {
+    .unit {
+      --node: 58px;
+      --spot: 76px;
+    }
+    .node {
+      column-gap: 10px;
+    }
+  }
+  /* Tablet quer / PC: Übersicht links, Weg rechts */
   @media (min-width: 1100px) {
     .layout {
       display: grid;
@@ -692,6 +881,7 @@
       gap: 28px;
     }
     .side {
+      max-width: none;
       position: sticky;
       top: calc(var(--safe-top) + 72px);
     }
