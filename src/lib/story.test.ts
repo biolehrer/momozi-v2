@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { TextLine, TextQuestion } from './content'
-import { chatSides, namedLines, nextLineHelp, questionOrder, readingShare } from './story'
+import { chatSides, namedLines, nextLineHelp, questionOrder, readingResult, readingShare, WORD_HELPS, wordTap } from './story'
 
 const line = (id: string, who?: string): TextLine => ({ id, ...(who ? { who } : {}), zh: '好。', words: ['好|hao3'], spoken: 'hao3 .', de: 'Gut.' })
 const question = (q: string, at?: string): TextQuestion => ({ ...(at ? { at } : {}), q, options: ['Ja', 'Nein'], answer: 0 })
@@ -20,6 +20,36 @@ describe('questionOrder', () => {
     const questions = [question('Ende'), question('zu a', 'a')]
     questionOrder({ lines: [line('a')], questions })
     expect(questions.map((q) => q.q)).toEqual(['Ende', 'zu a'])
+  })
+})
+
+describe('wordTap', () => {
+  it('erst das fehlende Pinyin, dann die Bedeutung', () => {
+    expect(wordTap('好|hao3', false, [])).toBe('pinyin')
+    expect(wordTap('好|hao3', true, [])).toBe('bedeutung')
+  })
+
+  it('höchstens drei Worthilfen je Text, danach keine mehr', () => {
+    expect(WORD_HELPS).toBe(3)
+    expect(wordTap('好|hao3', true, ['我|wo3', '是|shi4'])).toBe('bedeutung')
+    expect(wordTap('好|hao3', true, ['我|wo3', '是|shi4', '人|ren2'])).toBe('aus')
+    // fehlendes Pinyin kostet nichts und geht auch ohne Worthilfe
+    expect(wordTap('好|hao3', false, ['我|wo3', '是|shi4', '人|ren2'])).toBe('pinyin')
+  })
+
+  it('ein schon aufgedecktes Wort kostet nichts mehr', () => {
+    expect(wordTap('我|wo3', true, ['我|wo3', '是|shi4', '人|ren2'])).toBe('wieder')
+    expect(wordTap('我|wo3', false, ['我|wo3'])).toBe('wieder')
+  })
+})
+
+describe('readingResult', () => {
+  it('jede Worthilfe zählt als Fehler und kommt als nicht gewusst in die Lernkartei', () => {
+    expect(readingResult(2, 2, ['老师|lao3 shi1'])).toEqual({ first: { 'w:老师|lao3 shi1': false }, correct: 2, answered: 3 })
+  })
+
+  it('ohne Worthilfen zählen nur die Fragen', () => {
+    expect(readingResult(1, 2, [])).toEqual({ first: {}, correct: 1, answered: 2 })
   })
 })
 

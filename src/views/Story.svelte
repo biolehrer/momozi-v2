@@ -4,10 +4,13 @@
   // führt „Zurück zum Text“ zum Nachschlagen und wieder zur Frage, ohne dass Antworten verloren gehen (lib/story.ts).
   // Die Geschichte ist Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Vorerst nur zum
   // Lesen, ohne Aussprache (Aufnahmen je Sprecher kommen später). Pinyin über den Zeichen nach der Pinyin-Stufe wie in
-  // den Übungen (lib/pinyin-mode.ts, umstellbar über das Zahnrad). Antippen einer Zeile deckt erst das fehlende Pinyin
-  // auf, dann die Übersetzung (nextLineHelp). Weiter geht es, wenn die Frage richtig beantwortet ist; ausgewertet wird
-  // der erste Versuch. Am Ende XP wie für ein Training (progress.svelte.ts, finishNode). Podcasts kommen erst mit ihrer
-  // Aufnahme.
+  // den Übungen (lib/pinyin-mode.ts, umstellbar über das Zahnrad). Beim Lesen keine Übersetzung ganzer Sätze: Antippen
+  // eines Wortes deckt erst sein fehlendes Pinyin auf, dann seine Bedeutung unter der Zeile (wordTap). Bedeutungen gibt
+  // es höchstens drei je Text (WORD_HELPS, Zähler über dem Text); jede zählt als Fehler und bringt ihr Wort als nicht
+  // gewusst in die Lernkartei (readingResult). Weiter geht es, wenn die Frage richtig beantwortet ist; ausgewertet wird
+  // der erste Versuch. Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit
+  // Übersetzung nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts
+  // kommen erst mit ihrer Aufnahme.
   import { tick } from 'svelte'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
@@ -19,12 +22,13 @@
   import { course } from '../lib/course.svelte'
   import { showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
+  import { displayPinyin } from '../lib/pinyin'
   import { levelSummaries } from '../lib/progress'
   import { finishNode, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom, shuffle } from '../lib/rng'
   import { back, go, route } from '../lib/router.svelte'
   import { streak } from '../lib/streak.svelte'
-  import { chatSides, namedLines, nextLineHelp, questionOrder, readingShare, type LineHelp } from '../lib/story'
+  import { chatSides, namedLines, nextLineHelp, questionOrder, readingResult, readingShare, WORD_HELPS, wordTap, type LineHelp } from '../lib/story'
   import type { TextLine } from '../lib/content'
 
   const data = course.data!
@@ -54,7 +58,17 @@
   /** die Frage, bei der man ist, auch während man im Text nachschlägt; -1: beim ersten Lesen */
   let current = $state(-1)
   const solved = $derived(answers.filter((a) => a.solved).length)
-  /** Hilfe je Zeile: aufgedecktes Pinyin, dazu die Übersetzung */
+  /** beim Lesen: Wörter mit aufgedecktem Pinyin und Wörter mit aufgedeckter Bedeutung (die Worthilfen) */
+  let peeked = $state<string[]>([])
+  let helped = $state<string[]>([])
+  /** Bedeutungen unter den Zeilen: je Zeile die Wörter, deren Bedeutung dort steht */
+  let glosses = $state<Record<string, string[]>>({})
+  /** Zeile, unter der steht, dass keine Worthilfe mehr übrig ist */
+  let spentAt = $state('')
+  const helpsLeft = $derived(WORD_HELPS - helped.length)
+  /** nach den Fragen: den Text mit Übersetzung nachlesen */
+  let reviewing = $state(false)
+  /** Hilfe je Zeile beim Nachlesen: aufgedecktes Pinyin, dazu die Übersetzung */
   let help = $state<Record<string, LineHelp>>({})
   /** Zeitpunkt der richtigen Antwort: dieselbe Enter-Taste überspringt nicht gleich das „Richtig!“ */
   let solvedAt = 0
@@ -69,6 +83,8 @@
     streakStarted: boolean
     level?: { level: number; xp: number; maxXp: number; done: number; lessons: number }
     next?: { label: string; go: () => void }
+    note?: string
+    extra?: { label: string; go: () => void }
   } | null>(null)
   let confirmExit = $state(false)
   /** Zahnrad-Fenster offen: Tasten gehören ihm */
@@ -84,6 +100,21 @@
   const helpOf = (line: TextLine): LineHelp => help[line.id] ?? 'keine'
 
   const speaker = (who: string) => text?.speakers[who]?.de ?? who
+
+  /** Stellen der Zeile, deren Wort zu den Schlüsseln gehört */
+  const placesOf = (line: TextLine, keys: readonly string[]) => line.words.flatMap((k, i) => (keys.includes(k) ? [i] : []))
+
+  /** Antippen eines Wortes beim Lesen: erst fehlendes Pinyin, dann die Bedeutung unter dieser Zeile (eine Worthilfe) */
+  function tapWord(line: TextLine, key: string) {
+    const tap = wordTap(key, showsPinyin(pinyin, key) || peeked.includes(key), helped)
+    spentAt = tap === 'aus' ? line.id : ''
+    if (tap === 'pinyin') peeked.push(key)
+    if (tap === 'bedeutung') helped.push(key)
+    const here = glosses[line.id] ?? []
+    // eine schon aufgedeckte Bedeutung lässt sich unter jeder Zeile zeigen und wieder wegtippen
+    if (tap === 'bedeutung' || (tap === 'wieder' && !here.includes(key))) glosses[line.id] = [...here, key]
+    else if (tap === 'wieder') glosses[line.id] = here.filter((k) => k !== key)
+  }
 
   /** Frage `i` (ab 0) zeigen, von oben */
   async function showQuestion(i: number) {
@@ -129,18 +160,20 @@
     if (!node || saving || finished) return
     saving = true
     const before = streak.today
-    const correct = answers.filter((a) => !a.wrong.length).length
+    const result = readingResult(answers.filter((a) => !a.wrong.length).length, questions.length, helped)
     try {
-      const res = await finishNode(node, { first: {}, correct, answered: questions.length })
+      const res = await finishNode(node, result)
       const after = stepAfter(data.steps, node.id)
       finished = {
         title: res.fresh ? `${kindName} gelesen!` : 'Noch einmal gelesen!',
         xp: res.xp,
-        correct,
-        answered: questions.length,
+        correct: result.correct,
+        answered: result.answered,
         streakStarted: !before,
         level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
         next: after ? { label: nextStepLabel(after), go: () => go(stepPath(after), { replace: true }) } : undefined,
+        note: helped.length ? `${helped.length === 1 ? 'Eine Worthilfe zählt' : `${helped.length} Worthilfen zählen`} als Fehler.` : undefined,
+        extra: { label: 'Text mit Übersetzung lesen', go: review },
       }
       window.scrollTo({ top: 0 })
     } catch (e) {
@@ -148,6 +181,20 @@
     } finally {
       saving = false
     }
+  }
+
+  /** nach den Fragen: zum Text mit Übersetzung */
+  async function review() {
+    reviewing = true
+    view = 'text'
+    await tick()
+    window.scrollTo({ top: 0 })
+  }
+
+  async function backToResult() {
+    reviewing = false
+    await tick()
+    window.scrollTo({ top: 0 })
   }
 
   function close() {
@@ -163,10 +210,19 @@
   const share = $derived(readingShare(current >= 0, solved, questions.length))
 
   function onkeydown(e: KeyboardEvent) {
-    if (confirmExit || menuOpen || finished || !text) return
+    if (confirmExit || menuOpen || !text) return
+    if (reviewing) {
+      // Enter auf einer Zeile toggelt deren Übersetzung; sonst geht es zurück zum Ergebnis
+      if (e.key === 'Escape' || (e.key === 'Enter' && !e.repeat && !(e.target instanceof HTMLButtonElement))) {
+        e.preventDefault()
+        backToResult()
+      }
+      return
+    }
+    if (finished) return
     if (e.key === 'Escape') return close()
     if (e.key === 'Enter' && !e.repeat) {
-      // im Text toggelt Enter auf einer Zeile deren Übersetzung; sonst geht es weiter wie mit dem Knopf unten
+      // im Text gehört Enter auf einem Wort dem Wort; sonst geht es weiter wie mit dem Knopf unten
       if (view === 'text' && !(e.target instanceof HTMLButtonElement)) {
         e.preventDefault()
         toQuestions()
@@ -192,6 +248,7 @@
     <button class="icon-btn" aria-label="{kindName} schließen" onclick={close}><Icon name="close" /></button>
     {#if finished}
       <div class="grow"></div>
+      {#if reviewing}<QuickMenu bind:open={menuOpen} />{/if}
     {:else}
       <div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(100 * share)}>
         <span style="width: {100 * share}%"></span>
@@ -200,10 +257,10 @@
     {/if}
   </div>
 
-  <div class="body" class:docked={!!text && !finished && !error}>
+  <div class="body" class:docked={!!text && (!finished || reviewing) && !error}>
     {#if error}
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
-    {:else if finished}
+    {:else if finished && !reviewing}
       <Done {...finished} onclose={leave} />
     {:else if !node || !text}
       <div class="empty">
@@ -243,10 +300,20 @@
         <h1>{text.title}</h1>
         <p class="muted scene">{text.scene}</p>
         <p class="muted small">
-          {#if chat && text.role && text.speakers[text.role]}Du bist {speaker(text.role)}, deine Zeilen stehen rechts.{' '}{/if}Tippe auf
-          {chat ? 'eine Sprechblase' : 'eine Zeile'},
-          {anyMissing ? 'um das fehlende Pinyin zu sehen, und noch einmal für die Übersetzung.' : 'um die Übersetzung zu sehen.'}
+          {#if chat && text.role && text.speakers[text.role]}Du bist {speaker(text.role)}, deine Zeilen stehen rechts.{' '}{/if}
+          {#if reviewing}
+            Tippe auf {chat ? 'eine Sprechblase' : 'eine Zeile'},
+            {anyMissing ? 'um das fehlende Pinyin zu sehen, und noch einmal für die Übersetzung.' : 'um die Übersetzung zu sehen.'}
+          {:else}
+            Unbekanntes Wort? Tippe darauf, {anyMissing ? 'erst für das Pinyin, dann für die Bedeutung' : 'um die Bedeutung zu sehen'}. Jede
+            Bedeutung zählt als Fehler. Ganze Sätze übersetzt siehst du nach den Fragen.
+          {/if}
         </p>
+        {#if !reviewing}
+          <span class="helps" class:spent={!helpsLeft} role="status">
+            {helpsLeft ? `Noch ${helpsLeft} ${helpsLeft === 1 ? 'Worthilfe' : 'Worthilfen'}` : 'Keine Worthilfe mehr'}
+          </span>
+        {/if}
       </header>
 
       <ol class="lines" class:chat>
@@ -256,19 +323,44 @@
           <li class="line" class:right={!!line.who && sides.get(line.who) === 'right'} class:turn={i > 0 && text.lines[i - 1].who !== line.who}>
             {#if line.who && named.has(line.id)}<span class="who">{speaker(line.who)}</span>{/if}
             <div class="bubble">
-              <button
-                class="line-btn"
-                aria-expanded={h === 'übersetzung'}
-                onclick={() => (help[line.id] = nextLineHelp(h, pinyinMissing(line)))}
-              >
-                <SentenceText s={line} {pinyin} reveal={h !== 'keine'} size="sm" tappable={false} />
-              </button>
-              {#if h === 'übersetzung'}
-                <div class="de">
-                  <p>{line.de}</p>
-                  {#if line.lit}<p class="small muted">Wörtlich: {line.lit}</p>{/if}
-                  {#if line.note}<p class="small muted">{line.note}</p>{/if}
+              {#if reviewing}
+                <button
+                  class="line-btn"
+                  aria-expanded={h === 'übersetzung'}
+                  onclick={() => (help[line.id] = nextLineHelp(h, pinyinMissing(line)))}
+                >
+                  <SentenceText s={line} {pinyin} reveal={h !== 'keine'} size="sm" tappable={false} />
+                </button>
+                {#if h === 'übersetzung'}
+                  <div class="de">
+                    <p>{line.de}</p>
+                    {#if line.lit}<p class="small muted">Wörtlich: {line.lit}</p>{/if}
+                    {#if line.note}<p class="small muted">{line.note}</p>{/if}
+                  </div>
+                {/if}
+              {:else}
+                <!-- jedes Wort ein Knopf: erst fehlendes Pinyin, dann die Bedeutung (markiert, darunter erklärt) -->
+                <div class="line-text">
+                  <SentenceText
+                    s={line}
+                    {pinyin}
+                    size="sm"
+                    revealed={placesOf(line, [...peeked, ...helped])}
+                    marks={placesOf(line, helped)}
+                    ontap={(_, key) => tapWord(line, key)}
+                  />
                 </div>
+                {#if glosses[line.id]?.length || spentAt === line.id}
+                  <div class="glosses" aria-live="polite">
+                    {#each glosses[line.id] ?? [] as k (k)}
+                      {@const w = data.words.get(k)}
+                      {#if w}
+                        <p class="gloss"><span class="g-zh" lang="zh-Hans">{w.s}</span> <span class="g-py">{displayPinyin(w.n)}</span> {w.m}</p>
+                      {/if}
+                    {/each}
+                    {#if spentAt === line.id}<p class="gloss spent">Keine Worthilfe mehr übrig. Nach den Fragen kannst du alles nachlesen.</p>{/if}
+                  </div>
+                {/if}
               {/if}
             </div>
           </li>
@@ -279,10 +371,12 @@
 </div>
 
 <!-- Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
-{#if text && node && !finished && !error}
+{#if text && node && (!finished || reviewing) && !error}
   <div class="dock bottom">
     <div class="dock-inner">
-      {#if !asking}
+      {#if reviewing}
+        <button class="btn primary" onclick={backToResult}>Zurück zum Ergebnis <kbd class="key">↵</kbd></button>
+      {:else if !asking}
         <button class="btn primary" disabled={saving} onclick={toQuestions}>
           {!questions.length ? 'Fertig' : current < 0 ? 'Weiter zu den Fragen' : `Zurück zu Frage ${current + 1}`}
           <kbd class="key">↵</kbd>
@@ -432,6 +526,49 @@
       background: var(--surface-2);
     }
   }
+  /* beim Lesen: der Satz mit Wörtern zum Antippen, darunter die aufgedeckten Bedeutungen */
+  .line-text {
+    padding: 6px 8px;
+  }
+  .line-text :global(.sentence) {
+    justify-content: flex-start;
+  }
+  .glosses {
+    padding: 0 10px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .gloss {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+  .g-zh {
+    font-family: var(--font-zh);
+    font-weight: 600;
+  }
+  .g-py {
+    color: var(--muted);
+  }
+  .gloss.spent {
+    color: var(--muted);
+  }
+  /* Zähler der Worthilfen über dem Text */
+  .helps {
+    align-self: flex-start;
+    margin-top: 4px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 650;
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+  .helps.spent {
+    color: var(--muted);
+    background: var(--surface-2);
+  }
   .de {
     padding: 2px 10px 8px;
     display: flex;
@@ -476,8 +613,12 @@
       background: transparent;
     }
   }
-  .chat .de {
+  .chat .de,
+  .chat .glosses {
     padding: 0 14px 10px;
+  }
+  .chat .line-text {
+    padding: 8px 14px;
   }
   /* Frage: ein Bildschirm je Frage */
   .question {
