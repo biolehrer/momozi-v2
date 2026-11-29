@@ -2,8 +2,9 @@
   // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen. Eine Lektion hat meist mehrere kurze Teile;
   // ein Ring um den Knoten zeigt, wie viele geschafft sind. XP je Teil füllen die Stufe, dazu die Tagesserie und eine
   // freie Wiederholung aus der Lernkartei. Bewusst keine weitere Spielmechanik.
-  // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie und
-  // die XP (Antippen: kurze Erklärung). Gezeigt wird eine Stufe, ohne Angabe die der nächsten Lektion (#/?hsk=2).
+  // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
+  // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
+  // nächsten Lektion (#/?hsk=2).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
@@ -50,7 +51,11 @@
   const later = levels.filter((l) => !l.units.length).map((l) => l.level)
 
   let picker = $state(false)
-  let stats = $state(false)
+  /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe oben) */
+  let streakOpen = $state(false)
+  let xpOpen = $state(false)
+  /** Stand der angezeigten Stufe für den XP-Balken */
+  const shownSummary = $derived(summaries.find((x) => x.level === shown))
 
   function pick(lvl: number) {
     picker = false
@@ -89,11 +94,11 @@
         class:lit={streak.today}
         aria-haspopup="dialog"
         aria-label="{streak.days} {streak.days === 1 ? 'Tag' : 'Tage'} in Folge"
-        onclick={() => (stats = true)}
+        onclick={() => (streakOpen = true)}
       >
         <Icon name="flame" size={18} />{streak.days}
       </button>
-      <button class="pill xp" aria-haspopup="dialog" onclick={() => (stats = true)}>{progress.xp} XP</button>
+      <button class="pill xp" aria-haspopup="dialog" onclick={() => (xpOpen = true)}>{progress.xp} XP</button>
     </div>
   {/snippet}
 </Header>
@@ -195,8 +200,8 @@
   </Popup>
 {/if}
 
-{#if stats}
-  <Popup title="Tagesserie und XP" sheet onclose={() => (stats = false)}>
+{#if streakOpen}
+  <Popup title="Tagesserie" sheet onclose={() => (streakOpen = false)}>
     <div class="big flame" class:lit={streak.today}>
       <Icon name="flame" size={34} />
       <span><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</span>
@@ -205,8 +210,34 @@
       {streak.today ? 'Heute schon gelernt.' : 'Heute noch nicht gelernt.'} Jeder Tag zählt, an dem du einen Teil einer Lektion,
       eine Wiederholung oder die Hörübung zu den Tönen abschließt.
     </p>
+  </Popup>
+{/if}
+
+{#if xpOpen}
+  <Popup title="XP" sheet onclose={() => (xpOpen = false)}>
     <div class="big xp-big"><strong>{progress.xp}</strong> XP insgesamt</div>
-    <p class="stat-text">XP gibt es für jeden geschafften Teil einer Lektion und für jede Wiederholung.</p>
+    {#if shownSummary && shownSummary.lessons}
+      {@const x = shownSummary}
+      <div class="xp-level">
+        <div class="xp-level-head">
+          <strong>HSK {x.level}</strong>
+          <span class="small muted">{x.xp} von {x.maxXp} XP</span>
+        </div>
+        <span
+          class="bar"
+          role="progressbar"
+          aria-label="XP in HSK {x.level}"
+          aria-valuemin={0}
+          aria-valuemax={x.maxXp}
+          aria-valuenow={x.xp}
+        ><span style="width: {x.maxXp ? (100 * x.xp) / x.maxXp : 0}%"></span></span>
+        <span class="small muted">{x.done} von {x.lessons} Lektionen geschafft</span>
+      </div>
+    {/if}
+    <p class="stat-text">
+      XP gibt es für jeden geschafften Teil einer Lektion und für jede Wiederholung.{#if shownSummary?.lessons}{' '}Der
+        Balken zeigt, wie weit du in HSK {shownSummary.level} bist.{/if}
+    </p>
   </Popup>
 {/if}
 
@@ -374,7 +405,7 @@
   .later {
     margin: 12px 2px 0;
   }
-  /* Tagesserie und XP */
+  /* Fenster zu Tagesserie und XP */
   .big {
     display: flex;
     align-items: center;
@@ -385,11 +416,24 @@
   .big strong {
     font-size: 1.5rem;
   }
-  .xp-big {
-    margin-top: 16px;
-  }
   .xp-big strong {
     color: var(--accent);
+  }
+  .xp-level {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 14px;
+  }
+  .xp-level-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .xp-level .bar {
+    height: 10px;
+    border-radius: 5px;
   }
   .stat-text {
     margin: 6px 0 0;
