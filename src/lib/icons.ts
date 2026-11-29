@@ -36,10 +36,9 @@ export const ICONS = {
   lock: 'M7.5 11V8a4.5 4.5 0 0 1 9 0v3M5.5 11h13v9.5h-13V11Z',
   mic: 'M12 3.5a3 3 0 0 0-3 3V12a3 3 0 0 0 6 0V6.5a3 3 0 0 0-3-3ZM5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3',
   stop: 'M7.5 7.5h9v9h-9z',
-  // Knoten im Lernpfad: Lektion (vorläufig Spiralheft, die Wahl steht noch aus), Training (Hantel), Geschichte (Buch),
-  // Gespräch (Sprechblasen), Podcast (Kopfhörer), Test am Ende einer Einheit (Klemmbrett mit Haken), Abschlusstest am
-  // Ende einer Stufe (Pokal)
-  notebook: 'M8.5 3.5H18A1.5 1.5 0 0 1 19.5 5V19A1.5 1.5 0 0 1 18 20.5H8.5A1.5 1.5 0 0 1 7 19V5A1.5 1.5 0 0 1 8.5 3.5ZM4.5 7.5H9M4.5 12H9M4.5 16.5H9M11.5 7.5H16V11H11.5Z',
+  // Knoten im Lernpfad: Lektion (Bleistift), Training (Hantel), Geschichte (Buch), Gespräch (Sprechblasen), Podcast
+  // (Kopfhörer), Test am Ende einer Einheit (Klemmbrett mit Haken), Abschlusstest am Ende einer Stufe (Pokal)
+  pencil: 'M7.05 12.71L15.36 4.4A1.75 1.75 0 0 1 17.83 4.4L19.6 6.17A1.75 1.75 0 0 1 19.6 8.64L11.29 16.95L5.28 18.72ZM7.05 12.71L11.29 16.95M13.77 5.99L18.01 10.23',
   dumbbell:
     'M8.5 12 15.5 12M6.5 5.5L7 5.5A1.5 1.5 0 0 1 8.5 7L8.5 17A1.5 1.5 0 0 1 7 18.5L6.5 18.5A1.5 1.5 0 0 1 5 17L5 7A1.5 1.5 0 0 1 6.5 5.5ZM17 5.5L17.5 5.5A1.5 1.5 0 0 1 19 7L19 17A1.5 1.5 0 0 1 17.5 18.5L17 18.5A1.5 1.5 0 0 1 15.5 17L15.5 7A1.5 1.5 0 0 1 17 5.5ZM3.5 8.5L4 8.5A1 1 0 0 1 5 9.5L5 14.5A1 1 0 0 1 4 15.5L3.5 15.5A1 1 0 0 1 2.5 14.5L2.5 9.5A1 1 0 0 1 3.5 8.5ZM20 8.5L20.5 8.5A1 1 0 0 1 21.5 9.5L21.5 14.5A1 1 0 0 1 20.5 15.5L20 15.5A1 1 0 0 1 19 14.5L19 9.5A1 1 0 0 1 20 8.5Z',
   book: 'M12 7c-1.7-1.6-4.2-2.5-8-2.5V18c3.8 0 6.3.9 8 2.5 1.7-1.6 4.2-2.5 8-2.5V4.5c-3.8 0-6.3.9-8 2.5ZM12 7v13.5',

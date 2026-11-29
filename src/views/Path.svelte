@@ -7,7 +7,7 @@
   // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Darunter stehen die
   // Knoten groß auf einer geraden Linie in der Mitte, die Beschriftung abwechselnd rechts und links daneben; die Linie
   // ist bis zum letzten geschafften Knoten farbig. Jeder Knoten zeigt das Symbol seiner Art, Lektionen alle dasselbe
-  // (vorläufig ein Spiralheft). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den Knoten zeigt, wie viele
+  // (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den Knoten zeigt, wie viele
   // geschafft sind. Liegt der nächste Knoten weiter unten, scrollt die Seite beim Öffnen dorthin.
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
@@ -87,7 +87,7 @@
 
   /** Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts */
   const KIND_ICONS: Readonly<Record<PathStep['kind'], IconName>> = {
-    neu: 'notebook',
+    neu: 'pencil',
     wiederholung: 'clipboardCheck',
     test: 'trophy',
     training: 'dumbbell',
