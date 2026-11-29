@@ -260,6 +260,11 @@ const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'pa
  * stehen in docs/figuren-und-szenen.md
  */
 const SCENE_MAX = 100
+/**
+ * Höchstlänge des Lernziels einer Lektion („Du kannst …“): Es steht im kleinen Lektionsfenster des Pfads unter dem
+ * Titel und soll dort in wenige Zeilen passen
+ */
+const GOAL_MAX = 130
 const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'parts', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
 
@@ -319,7 +324,8 @@ function checkGrammarForm(o: Obj, level: number, today: string): Problems {
 function checkLessonForm(o: Obj, today: string): Problems {
   const p: Problems = [...unknownFields(o, LESSON_FIELDS), ...idProblems(o.id)]
   p.push(...checkGermanText('title', o.title))
-  p.push(...checkGermanText('goal', o.goal, false))
+  p.push(...checkGermanText('goal', o.goal))
+  if (typeof o.goal === 'string' && [...o.goal].length > GOAL_MAX) p.push(`goal ist länger als ${GOAL_MAX} Zeichen`)
   p.push(...checkGermanText('scene', o.scene, false))
   if (typeof o.scene === 'string' && [...o.scene].length > SCENE_MAX) p.push(`scene ist länger als ${SCENE_MAX} Zeichen`)
   if (!KINDS.includes(o.kind as string)) p.push(`kind muss neu, wiederholung oder test sein`)
