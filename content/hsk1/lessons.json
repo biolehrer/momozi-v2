@@ -461,6 +461,16 @@
           }
         },
         {
+          "id": "h1-tr01",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Hallo!“, „Danke! Entschuldigung!“ und „Ich bin Studentin“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l04",
           "title": "Nicht, auch und alle",
           "goal": "Du kannst verneinen und mit „auch“ und „alle“ über mehrere Personen sprechen.",
@@ -888,6 +898,16 @@
           }
         },
         {
+          "id": "h1-tr02",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Nicht, auch und alle“ und „Wie heißt du?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l06",
           "title": "Freut mich!",
           "goal": "Du kannst sagen, dass du dich freust, jemanden kennenzulernen, und Menschen höflich anreden.",
@@ -1238,9 +1258,19 @@
           }
         },
         {
+          "id": "h1-st01",
+          "title": "Wer ist Herr Wang?",
+          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l07",
-          "title": "Wiederholung: Begrüßen und vorstellen",
-          "goal": "Du festigst alles aus der ersten Einheit: grüßen, danken, dich vorstellen, nach der Herkunft fragen und verneinen.",
+          "title": "Test: Begrüßen und vorstellen",
+          "goal": "Du zeigst, was du aus der ersten Einheit kannst: grüßen, danken, dich vorstellen, nach der Herkunft fragen und verneinen.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
@@ -1331,7 +1361,7 @@
           ],
           "reviewed": {
             "by": "Claude",
-            "date": "2026-11-28"
+            "date": "2026-11-29"
           }
         }
       ]
@@ -1854,6 +1884,26 @@
           }
         },
         {
+          "id": "h1-tr03",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Zahlen bis zehn“, „Wie alt bist du?“ und „Meine Familie“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
+          "id": "h1-pc01",
+          "title": "Große Schwester, kleiner Bruder",
+          "goal": "Du hörst Xinyi und Haoran zu und beantwortest Fragen dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l11",
           "title": "Wer ist das?",
           "goal": "Du kannst auf Personen zeigen, fragen, wer das ist, und über Kinder sprechen.",
@@ -2149,9 +2199,19 @@
           }
         },
         {
+          "id": "h1-st02",
+          "title": "Die zweite große Schwester",
+          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l13",
-          "title": "Wiederholung: Zahlen und Familie",
-          "goal": "Du festigst Zahlen, Altersangaben, Zählwörter und alles rund um die Familie.",
+          "title": "Test: Zahlen und Familie",
+          "goal": "Du zeigst, was du über Zahlen, Altersangaben, Zählwörter und die Familie gelernt hast.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
@@ -2236,7 +2296,7 @@
           ],
           "reviewed": {
             "by": "Claude",
-            "date": "2026-11-28"
+            "date": "2026-11-29"
           }
         }
       ]
@@ -2762,6 +2822,16 @@
           }
         },
         {
+          "id": "h1-tr04",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Wo bist du?“, „Arbeit und Studium“ und „In der Stadt“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l17",
           "title": "Vorne und hinten",
           "goal": "Du kannst sagen, wo etwas liegt, und dass es irgendwo etwas gibt.",
@@ -3027,9 +3097,19 @@
           }
         },
         {
+          "id": "h1-st03",
+          "title": "Treffpunkt Buchhandlung",
+          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l19",
-          "title": "Wiederholung: Orte",
-          "goal": "Du festigst, wie man nach Orten fragt und sagt, wo jemand ist, wohnt und arbeitet.",
+          "title": "Test: Orte",
+          "goal": "Du zeigst, dass du nach Orten fragen und sagen kannst, wo jemand ist, wohnt und arbeitet.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
@@ -3115,7 +3195,7 @@
           ],
           "reviewed": {
             "by": "Claude",
-            "date": "2026-11-28"
+            "date": "2026-11-29"
           }
         }
       ]
@@ -3451,6 +3531,26 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-tr05",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Was isst du gern?“ und „Ich möchte …“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
+          "id": "h1-pc02",
+          "title": "Jiaozi oder Baozi?",
+          "goal": "Du hörst Xinyi und Haoran zu und beantwortest Fragen dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
           }
         },
         {
@@ -3799,9 +3899,19 @@
           }
         },
         {
+          "id": "h1-st04",
+          "title": "Jiaozi oder Hamburger?",
+          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l24",
-          "title": "Wiederholung: Essen und Trinken",
-          "goal": "Du festigst, wie man über Essen spricht, bestellt und Wünsche äußert.",
+          "title": "Test: Essen und Trinken",
+          "goal": "Du zeigst, dass du über Essen sprechen, bestellen und Wünsche äußern kannst.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
@@ -3881,7 +3991,7 @@
           ],
           "reviewed": {
             "by": "Claude",
-            "date": "2026-11-28"
+            "date": "2026-11-29"
           }
         }
       ]
@@ -4224,6 +4334,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-tr06",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Wie spät ist es?“ und „Welcher Tag ist heute?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
           }
         },
         {
@@ -4600,9 +4720,19 @@
           }
         },
         {
+          "id": "h1-st05",
+          "title": "Ein früher Anruf",
+          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l29",
-          "title": "Wiederholung: Zeit und Alltag",
-          "goal": "Du festigst Uhrzeit, Datum und Tagesablauf.",
+          "title": "Test: Zeit und Alltag",
+          "goal": "Du zeigst, was du über Uhrzeit, Datum und Tagesablauf gelernt hast.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
@@ -4679,7 +4809,7 @@
           ],
           "reviewed": {
             "by": "Claude",
-            "date": "2026-11-28"
+            "date": "2026-11-29"
           }
         }
       ]
@@ -5029,6 +5159,26 @@
           }
         },
         {
+          "id": "h1-tr07",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Was kostet das?“ und „Kleidung“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
+          "id": "h1-pc03",
+          "title": "Teuer oder billig?",
+          "goal": "Du hörst Xinyi und Haoran zu und beantwortest Fragen dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l32",
           "title": "Dinge und Tiere",
           "goal": "Du kannst über Haustiere und Geräte sprechen und sagen, was manche mögen.",
@@ -5196,9 +5346,19 @@
           }
         },
         {
+          "id": "h1-st06",
+          "title": "Zweimal Katze",
+          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l33",
-          "title": "Wiederholung: Einkaufen",
-          "goal": "Du festigst Preise, Einkaufen, Kleidung und Beschreibungen.",
+          "title": "Test: Einkaufen",
+          "goal": "Du zeigst, was du über Preise, Einkaufen, Kleidung und Beschreibungen gelernt hast.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
@@ -5264,7 +5424,7 @@
           ],
           "reviewed": {
             "by": "Claude",
-            "date": "2026-11-28"
+            "date": "2026-11-29"
           }
         }
       ]
@@ -5788,6 +5948,16 @@
           }
         },
         {
+          "id": "h1-tr08",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Was machst du gern?“, „Was kannst du?“ und „Im Unterricht“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l36",
           "title": "Unterwegs",
           "goal": "Du kannst sagen, wie du irgendwo hinkommst, und fragen, wie man etwas sagt.",
@@ -6126,9 +6296,19 @@
           }
         },
         {
+          "id": "h1-st07",
+          "title": "Ein Lied für Regentage",
+          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l38",
-          "title": "Wiederholung: Freizeit",
-          "goal": "Du festigst Hobbys, Können und Dürfen, Verkehrsmittel und Wetter.",
+          "title": "Test: Freizeit",
+          "goal": "Du zeigst, was du über Hobbys, Können und Dürfen, Verkehrsmittel und Wetter gelernt hast.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
@@ -6202,7 +6382,7 @@
           ],
           "reviewed": {
             "by": "Claude",
-            "date": "2026-11-28"
+            "date": "2026-11-29"
           }
         }
       ]
@@ -6573,6 +6753,26 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-tr09",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Was hast du gemacht?“ und „Gerade jetzt“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
+          "id": "h1-pc04",
+          "title": "Wie war dein Wochenende?",
+          "goal": "Du hörst Xinyi und Haoran zu und beantwortest Fragen dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
           }
         },
         {
@@ -6987,9 +7187,19 @@
           }
         },
         {
+          "id": "h1-st08",
+          "title": "Ein Sonntag bei Paul",
+          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l43",
-          "title": "Wiederholung: Erlebnisse und Menschen",
-          "goal": "Du festigst Vergangenes, Verlauf, Vorschläge und Beziehungen.",
+          "title": "Test: Erlebnisse und Menschen",
+          "goal": "Du zeigst, was du über Vergangenes, Verlauf, Vorschläge und Beziehungen gelernt hast.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
@@ -7062,12 +7272,12 @@
           ],
           "reviewed": {
             "by": "Claude",
-            "date": "2026-11-28"
+            "date": "2026-11-29"
           }
         },
         {
           "id": "h1-l44",
-          "title": "Abschlusstest HSK 1",
+          "title": "Abschlusstest: HSK 1",
           "goal": "Du zeigst, dass du den Stoff von HSK 1 sicher beherrschst: Wörter, Grammatik und Satzbau aus allen acht Einheiten.",
           "kind": "test",
           "words": [],
@@ -7185,7 +7395,7 @@
           ],
           "reviewed": {
             "by": "Claude",
-            "date": "2026-11-28"
+            "date": "2026-11-29"
           }
         }
       ]

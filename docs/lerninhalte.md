@@ -51,9 +51,9 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 
 - Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
 - Der Lehrplan zum Nachlesen (Optionen → Lehrplan, `src/lib/syllabus.ts`) entsteht aus denselben Daten: Einheiten, Lektionen mit `goal` und `scene`, neue Wörter und Grammatikpunkte mit ihrer Kurzfassung (`summary`). Er zeigt nur, was auch im Pfad steht, also nur geprüfte Lektionen.
-- `goal`: ein Satz, höchstens 130 Zeichen: was man nach der Lektion kann („Du kannst …“, bei Wiederholungen „Du festigst …“). Pflicht für jede Lektion; die App zeigt es im kleinen Lektionsfenster des Pfads unter dem Titel, zusammen mit den geschafften Teilen und dem Start-Knopf, und im Lehrplan.
+- `goal`: ein Satz, höchstens 130 Zeichen: was man nach der Lektion kann („Du kannst …“, bei Tests „Du zeigst …“). Pflicht für jede Lektion; die App zeigt es im kleinen Lektionsfenster des Pfads unter dem Titel, zusammen mit den geschafften Teilen und dem Start-Knopf, und im Lehrplan.
 - `scene` (optional): ein kurzer Satz, höchstens 100 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie im Lehrplan (Optionen → Lehrplan). Figuren und ausführliche Szenenbeschreibungen als Vorlage für neue Sätze: `docs/figuren-und-szenen.md`.
-- `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test). Dazu kommen die Knoten `training`, `geschichte` und `podcast` ohne eigene Listen (Abschnitt „Training, Geschichte und Podcast“).
+- `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` (der Test am Ende jeder Einheit, Titel „Test: <Einheit>“) oder `test` (Abschlusstest der Stufe). Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test). Dazu kommen die Knoten `training`, `geschichte` und `podcast` ohne eigene Listen (Abschnitt „Training, Geschichte und Podcast“).
 - `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen (vorgezogen) oder aus `extra-words.json`, mit Grenzen (Abschnitt „Zusatzwortschatz“). Beide gelten ab dieser Lektion als bekannt.
 - `sentences`: Lernsätze (gleich selbst aus Bausteinen übersetzt, ohne sie vorher fertig zu zeigen, und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
 - `write` (optional): Wörter, deren Zeichen in dieser Lektion geschrieben werden (siehe „Zeichen schreiben“ unten).
@@ -98,6 +98,14 @@ Zwischen den Lektionen stehen in `lessons.json` weitere Knoten. Sie haben nur `i
 - `lines`: Zeilen in der Form von Sätzen (`zh`, `words`, `spoken`, `de`, optional `lit` und `note`, kein `alt`) und mit derselben Prüfung: Zerlegung, gesprochenes Pinyin, nur Wörter, die an der Stelle des Knotens im Pfad bekannt sind. `who` ist der Schlüssel des Sprechers; ohne `who` spricht der Erzähler, das gibt es nur in Geschichten. Zeilen stehen nicht in `sentences.json`, damit sie nicht in Satzbau, Lernkartei oder Satzaufnahme landen, und gelten nicht als eingeführte Sätze.
 - `questions`: mindestens eine Verständnisfrage auf Deutsch (es geht ums Verstehen, nicht ums Übersetzen). `q` ist die Frage, `options` sind 2 bis 4 verschiedene Antworten, `answer` ist die Stelle der richtigen Antwort (ab 0). `at` (optional): ID der Zeile, nach der die Frage kommt; ohne `at` kommt sie am Ende.
 - `reviewed`: Prüfvermerk des Texts. Ein geprüfter Knoten darf nur auf einen geprüften Text zeigen.
+
+Wo die Knoten stehen und was die Texte dürfen (HSK 1, im Generator festgelegt):
+
+- Training nach etwa 8 bis 15 neuen Übungsteilen, mindestens eins je Einheit, nie direkt vor dem Test. In HSK 1 sind das 9 Trainings.
+- Eine Geschichte je Einheit, direkt vor dem Test. Ein Podcast in jeder zweiten Einheit, direkt nach dem Training. So bleibt es bei wenigen, übersichtlichen Texten je Stufe.
+- Die Texte handeln von den festen Figuren (`docs/figuren-und-szenen.md`) und sind eigene Texte, keine Übernahmen aus anderen Lehrwerken oder Seiten.
+- Sie nutzen nur Wörter und Grammatik, die bis zum Knoten eingeführt sind. Die Wörter kontrolliert die Inhaltsprüfung, die Grammatik nicht: Sie wird beim Schreiben gegen die bis dahin eingeführten Grammatikpunkte geprüft (zum Beispiel kein 了 nach dem Verb vor der Lektion, die es einführt).
+- Eine Geschichte hat 10 bis 17 Zeilen, ein Podcast 15 bis 20, dazu 3 bis 4 Fragen. Fragen mit `at` stehen bei Geschichten mitten im Text, bei Podcasts kommen alle am Ende.
 
 ## sentences.json
 
