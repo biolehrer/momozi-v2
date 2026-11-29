@@ -16,9 +16,12 @@
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
   // nächsten Lektion (#/?hsk=2).
-  // Vorspringen: Eine noch gesperrte Einheit trägt im Kopf „Springen“. Antippen (Kopf oder gesperrter Knoten der
-  // Einheit) öffnet „Zu Einheit N springen?“ mit zwei Wegen: ein freiwilliger Einstufungstest zu dem, was man
-  // überspringt (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
+  // Ein Tipp auf den Kopf einer Einheit zeigt eine kurze Übersicht: Themen (die Lektionstitel), Umfang, was außer den
+  // Lektionen kommt, eigener Stand, dazu ein Verweis auf den Lehrplan (lib/syllabus.ts, unitOverview).
+  // Vorspringen: Die erste Lektion einer noch gesperrten Einheit trägt unter ihrer Beschriftung „Springen“ (wo sonst
+  // „Als Nächstes“ steht); Antippen öffnet „Zu Einheit N springen?“, ebenso der Knopf im Fenster jedes anderen
+  // gesperrten Knotens der Einheit. Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
+  // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   import { onMount, tick } from 'svelte'
@@ -43,6 +46,7 @@
   import { isIconName, type IconName } from '../lib/icons'
   import { currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
+  import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
@@ -129,8 +133,22 @@
     const first = data.steps.find((s) => s.unitId === unitId && !(isNodeStep(s) && s.soon))
     return !!first && stateOf.get(first.id) === 'locked'
   }
+  /**
+   * erste Schritte noch gesperrter Einheiten: tragen „Springen“, Antippen öffnet gleich das Fenster zum Springen (die
+   * Lektion selbst ist ja noch nicht dran)
+   */
+  const jumpStarts = $derived(
+    new Set(
+      units.flatMap((u) => {
+        const first = u.steps.find((s) => !(isNodeStep(s) && s.soon))
+        return first && stateOf.get(first.id) === 'locked' ? [first.id] : []
+      }),
+    ),
+  )
   /** Einheit im Fenster „Zu Einheit N springen?“ */
   let jumpUnit = $state.raw<PathUnitSteps | null>(null)
+  /** Einheit, deren Übersicht offen ist (Tipp auf ihren Kopf) */
+  let overview = $state.raw<PathUnitSteps | null>(null)
   /** was ein Sprung dorthin überspringt: offene Lektionen je Einheit */
   const skipped = $derived(jumpUnit ? skippedUnits(data.steps, done, current, jumpUnit.id) : [])
   const skippedLessons = $derived(skipped.reduce((n, u) => n + u.lessons.length, 0))
@@ -144,6 +162,12 @@
   function askJump(unitId: string) {
     open = null
     jumpUnit = units.find((u) => u.id === unitId) ?? null
+  }
+
+  /** aus der Übersicht einer Einheit in den Lehrplan, dort gleich bei dieser Einheit */
+  function moreAbout(u: PathUnitSteps) {
+    overview = null
+    go(`/lehrplan?einheit=${encodeURIComponent(u.id)}`)
   }
 
   function placement(u: PathUnitSteps) {
@@ -285,18 +309,15 @@
       <section class="unit tint {unitHue(u.number)}" aria-labelledby="unit-{u.id}">
         <!-- bleibt beim Scrollen oben stehen, bis der Kopf der nächsten Einheit kommt -->
         <div class="banner-wrap">
-          <header class="banner" class:jumpable={canJump(u.id)}>
+          <header class="banner">
             <span class="banner-text">
-              <span class="kicker-row">
-                <span class="kicker">Einheit {u.number}</span>
-                {#if canJump(u.id)}
-                  <!-- der ganze Kopf ist die Tippfläche (::after), der Knopf trägt Name und Fokus -->
-                  <button class="jump-chip" aria-haspopup="dialog" aria-label="Zu Einheit {u.number} springen" onclick={() => askJump(u.id)}
-                    ><Icon name="jump" size={16} stroke={2.25} />Springen</button
-                  >
-                {/if}
-              </span>
-              <h3 id="unit-{u.id}">{u.title}</h3>
+              <span class="kicker">Einheit {u.number}</span>
+              <!-- der ganze Kopf ist die Tippfläche (::after), der Knopf trägt Name und Fokus: Übersicht der Einheit -->
+              <h3 id="unit-{u.id}">
+                <button class="unit-btn" aria-haspopup="dialog" onclick={() => (overview = u)}
+                  >{u.title}<span class="caret" aria-hidden="true"><Icon name="chevron" size={18} stroke={2.75} /></span></button
+                >
+              </h3>
             </span>
             {#if isIconName(u.icon)}<span class="banner-icon" aria-hidden="true"><Icon name={u.icon} size={30} /></span>{/if}
           </header>
@@ -317,9 +338,10 @@
               {@const total = totalOf(s)}
               {@const ring = total > 1 && st !== 'locked'}
               {@const lb = label(s)}
+              {@const jumpHere = jumpStarts.has(s.id)}
               <!-- Knoten seitlich versetzt (--dx), die Beschriftung auf der Seite mit mehr Platz -->
               <li class="stop {st}" class:flip={shape?.sides[i] === 'left'} style:--dx={shape?.x[i] ?? 0}>
-                <button class="node" onclick={() => (open = s)}>
+                <button class="node" aria-haspopup="dialog" onclick={() => (jumpHere ? askJump(u.id) : (open = s))}>
                   <span class="spot" aria-hidden="true">
                     {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
                     <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
@@ -329,6 +351,7 @@
                     <span class="title">{lb.title}</span>
                     <span class="sub">{lb.sub}</span>
                     {#if st === 'current'}<span class="next-badge">Als Nächstes</span>{/if}
+                    {#if jumpHere}<span class="jump-badge"><Icon name="jump" size={15} stroke={2.25} />Springen</span>{/if}
                   </span>
                   {#if st === 'done' || st === 'locked'}<span class="sr-only">{st === 'done' ? 'geschafft' : 'gesperrt'}</span>{/if}
                   {#if ring}<span class="sr-only">{partsOf(s)} von {total} Teilen geschafft</span>{/if}
@@ -451,6 +474,31 @@
         {/if}
         <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
       {/if}
+    </div>
+  </Popup>
+{/if}
+
+<!-- Aufzählung mit Mittelpunkten; umbrochen wird nur zwischen den Einträgen -->
+{#snippet dotted(list: readonly string[])}
+  {#each list as item, i (i)}<span class="nowrap">{item}</span>{#if i < list.length - 1}{' · '}{/if}{/each}
+{/snippet}
+
+{#if overview}
+  {@const u = overview}
+  {@const o = unitOverview(u.steps, done, data.words, data.grammar)}
+  <Popup title="Einheit {u.number} · {u.title}" sheet onclose={() => (overview = null)}>
+    <!-- kurz: Umfang, Themen, was sonst kommt, eigener Stand; alles Weitere steht im Lehrplan -->
+    <div class="tint {unitHue(u.number)}">
+      <p class="ov-facts">{@render dotted(o.facts)}</p>
+      <p class="ov-row"><span class="ov-label">Themen</span><span>{@render dotted(o.topics)}</span></p>
+      {#if o.extras.length}<p class="ov-row"><span class="ov-label">Außerdem</span><span>{@render dotted(o.extras)}</span></p>{/if}
+      <div class="ov-state">
+        <span class="bar" aria-hidden="true"><span style="width: {o.complete ? 100 : o.lessons ? (100 * o.done) / o.lessons : 0}%"></span></span>
+        <span class="small muted"
+          >{o.complete ? 'Alles geschafft' : o.done ? `${o.done} von ${o.lessons} Lektionen geschafft` : 'Noch keine Lektion geschafft'}</span
+        >
+      </div>
+      <button class="ov-more" onclick={() => moreAbout(u)}>Mehr im Lehrplan<Icon name="chevron" size={18} /></button>
     </div>
   </Popup>
 {/if}
@@ -720,50 +768,51 @@
     text-transform: uppercase;
     opacity: 0.9;
   }
-  .kicker-row {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 4px 10px;
-  }
-  /* noch gesperrte Einheit: „Springen“ im Kopf, der ganze Kopf ist die Tippfläche */
-  .banner.jumpable {
-    position: relative;
-  }
-  .jump-chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    min-height: 26px;
-    padding: 2px 10px 2px 8px;
-    border: 0;
-    border-radius: 999px;
-    background: var(--unit-veil);
-    color: inherit;
-    font: inherit;
-    font-size: 0.78rem;
-    font-weight: 750;
-    cursor: pointer;
-  }
-  .jump-chip::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 20px;
-  }
-  .jump-chip:focus-visible {
-    outline: none;
-  }
-  .jump-chip:focus-visible::after {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
   .banner h3 {
     margin: 0;
     font-size: 1.25rem;
     line-height: 1.25;
     font-weight: 800;
     text-wrap: balance;
+  }
+  /* Titel als Knopf: der ganze Kopf ist die Tippfläche (::after über dem Kopf); der kleine Pfeil zeigt, dass ein Fenster
+     aufgeht (wie bei „HSK 1“ oben) */
+  .banner {
+    position: relative;
+  }
+  .unit-btn {
+    display: inline;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .unit-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+  }
+  .unit-btn:focus-visible {
+    outline: none;
+  }
+  .unit-btn:focus-visible::after {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .unit-btn .caret {
+    display: inline-flex;
+    margin: 0 0 0 4px;
+    vertical-align: -2px;
+    color: inherit;
+    opacity: 0.8;
+  }
+  .banner:active {
+    filter: brightness(0.96);
   }
   .banner-icon {
     width: 56px;
@@ -943,6 +992,24 @@
     font-weight: 750;
     white-space: nowrap;
   }
+  /* erste Lektion einer gesperrten Einheit: an der Stelle von „Als Nächstes“, aber nur umrandet */
+  .jump-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 5px;
+    padding: 2px 10px 2px 8px;
+    border: 1.5px solid var(--u);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 0.75rem;
+    font-weight: 750;
+    white-space: nowrap;
+  }
+  .jump-badge :global(svg) {
+    color: var(--u);
+  }
   /* nur für Bildschirmleser: der Ring selbst ist ausgeblendet */
   .sr-only {
     position: absolute;
@@ -1053,12 +1120,66 @@
     justify-content: center;
     gap: 8px;
   }
+  /* Übersicht einer Einheit: wenige Zeilen, Beschriftung klein über dem Text */
+  .nowrap {
+    white-space: nowrap;
+  }
+  .ov-facts {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+  .ov-row {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 14px 0 0;
+    line-height: 1.45;
+  }
+  .ov-label {
+    font-size: 0.75rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .ov-state {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 16px 0 0;
+  }
+  .ov-state .bar span {
+    background: var(--u);
+  }
+  .ov-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    min-height: 44px;
+    margin: 8px -4px -6px;
+    padding: 0 4px;
+    border: 0;
+    border-radius: 10px;
+    background: none;
+    color: var(--ink);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .ov-more:focus-visible {
+    outline: 2px solid var(--accent);
+  }
   @media (hover: hover) and (pointer: fine) {
     .node:hover .dot {
       transform: scale(1.04);
     }
-    .banner.jumpable:hover .jump-chip {
-      filter: brightness(1.08);
+    .banner:hover {
+      filter: brightness(1.05);
+    }
+    .node:hover .jump-badge {
+      background: var(--u-soft);
     }
     .choice:hover {
       filter: brightness(1.04);

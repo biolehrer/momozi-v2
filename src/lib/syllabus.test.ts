@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { buildPath, type Lesson, type LessonFile } from './content'
-import { count, syllabus } from './syllabus'
+import { buildNodes, buildPath, pathSteps, unitStepsOf, type Lesson, type LessonFile, type PathNode } from './content'
+import { count, syllabus, unitOverview } from './syllabus'
 
 const reviewed = { by: 'Claude', date: '2026-11-28' }
 const lesson = (id: string, more: Partial<Lesson> = {}): Lesson => ({
@@ -81,5 +81,57 @@ describe('Lehrplan', () => {
     expect(count(1, 'Teil', 'Teile')).toBe('1 Teil')
     expect(count(0, 'Teil', 'Teile')).toBe('0 Teile')
     expect(count(4, 'Teil', 'Teile')).toBe('4 Teile')
+  })
+})
+
+describe('Kurzübersicht einer Einheit', () => {
+  const node = (id: string, kind: PathNode['kind']): PathNode => ({ id, kind, title: `Titel ${id}`, reviewed })
+  const withNodes: LessonFile[] = [
+    {
+      level: 1,
+      units: [
+        {
+          id: 'u1',
+          title: 'Begrüßen',
+          lessons: [
+            lesson('l1', { title: 'Hallo!', words: ['你|ni3', '好|hao3'], extra: ['丽娜|li4 na4'], grammar: ['g1', 'k1'] }),
+            node('t1', 'training'),
+            lesson('l2', { title: 'Wer ist das?', words: ['好|hao3', '是|shi4'], grammar: ['g2'] }),
+            node('st1', 'geschichte'),
+            node('pc1', 'podcast'),
+            node('t2', 'training'),
+            lesson('l3', { kind: 'wiederholung', review: ['s1'] }),
+          ],
+        },
+        { id: 'u2', title: 'Zahlen', lessons: [lesson('l4', { title: 'Zahlen', words: ['是|shi4'] }), lesson('l5', { kind: 'test', review: ['s1'] })] },
+      ],
+    },
+  ]
+  const p = buildPath(withNodes)
+  // Podcasts ohne Aufnahme stehen als „kommt später“ im Pfad (course.svelte.ts)
+  const nodes = buildNodes(withNodes, p).map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
+  const [u1, u2] = unitStepsOf(pathSteps(p, nodes))
+
+  it('Themen sind die Titel der neuen Lektionen, dazu der Umfang; jedes Wort einmal, Kultur extra', () => {
+    const o = unitOverview(u1.steps, new Set(), words, grammar)
+    expect(o.topics).toEqual(['Hallo!', 'Wer ist das?'])
+    expect(o.facts).toEqual(['2 Lektionen', '4 neue Wörter', '2 Grammatikpunkte', '1 Kultur-Einschub'])
+    expect(o.lessons).toBe(2)
+  })
+
+  it('weitere Schritte nach Art gezählt, Podcast ohne Aufnahme nicht', () => {
+    expect(unitOverview(u1.steps, new Set(), words, grammar).extras).toEqual(['2 Trainings', '1 Geschichte', '1 Test'])
+    expect(unitOverview(u2.steps, new Set(), words, grammar).extras).toEqual(['1 Abschlusstest'])
+  })
+
+  it('Stand: geschaffte neue Lektionen; ganz geschafft erst mit allen Schritten außer dem Podcast ohne Aufnahme', () => {
+    const lessonsDone = unitOverview(u1.steps, new Set(['l1', 'l2']), words, grammar)
+    expect([lessonsDone.done, lessonsDone.complete]).toEqual([2, false])
+    const all = unitOverview(u1.steps, new Set(['l1', 'l2', 't1', 't2', 'st1', 'l3']), words, grammar)
+    expect([all.done, all.complete]).toEqual([2, true])
+  })
+
+  it('was fehlt, entfällt: Einheit ohne Grammatik nennt nur Lektionen und Wörter', () => {
+    expect(unitOverview(u2.steps, new Set(), words, grammar).facts).toEqual(['1 Lektion', '1 neues Wort'])
   })
 })
