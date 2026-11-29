@@ -46,7 +46,7 @@
 
 <Header title={part === 'toene' ? 'Töne' : 'Zeichen üben'} backTo="/ueben" />
 
-<div class="page stack" class:no-dock={part !== 'toene'}>
+<div class="page stack ink" class:no-dock={part !== 'toene'}>
 
   {#if part === 'toene' && tones}
     <div class="intro">
