@@ -18,7 +18,7 @@
 //     und Podcasts stehen genau einmal im Pfad, ihre Zeilen sind geformt wie Sätze und nutzen nur bis dahin gelernte
 //     Wörter, Fragen haben 2 bis 4 Antworten
 //   - Pinyin über den chinesischen Stellen der Grammatiktexte (src/lib/zh-text.ts): Pinyin in Klammern passt zu den
-//     Zeichen; Stellen ohne eindeutiges Pinyin ergeben vorerst einen Hinweis
+//     Zeichen; jede Stelle hat eindeutiges Pinyin, außer 儿 allein (gemeint ist das Zeichen als Endung)
 import {
   EXTRA_KINDS,
   GRAMMAR_OWN_SENTENCES_MIN,
@@ -610,6 +610,7 @@ export function checkCourse(input: CourseInput): CourseReport {
   }
 
   // --- Pinyin über den chinesischen Stellen der Grammatiktexte (wie die App es zeigt, src/lib/zh-text.ts)
+  const ERHUA = '儿'
   const readers = new Map<number, ZhReader>()
   const readerFor = (level: number) => {
     let r = readers.get(level)
@@ -620,7 +621,6 @@ export function checkCourse(input: CourseInput): CourseReport {
     }
     return r
   }
-  const unreadable: string[] = []
   for (const [id, { g, file }] of grammar) {
     const texts: [string, unknown][] = [
       ['title', g.title],
@@ -637,7 +637,9 @@ export function checkCourse(input: CourseInput): CourseReport {
       const parts = zhTextParts(text, reader)
       parts.forEach((part, i) => {
         if (part.kind !== 'zh') return
-        if (part.problem) unreadable.push(`${id} ${label}: ${part.problem}`)
+        // 儿 allein meint das Zeichen als Endung (Erhua): bleibt ohne Pinyin
+        if (part.problem && part.text !== ERHUA)
+          c.one(`${file} ${id}`, `${label}: kein eindeutiges Pinyin für „${part.text}“ (${part.problem}); Abhilfe: Pinyin in Klammern dahinter`)
         // Pinyin in Klammern ist die Lesung, die über den Zeichen erscheint: muss zu den Zeichen passen
         if (part.words && parts[i + 1]?.kind === 'reading') {
           const read = part.words.flat().filter((ch) => ch.syl)
@@ -647,10 +649,6 @@ export function checkCourse(input: CourseInput): CourseReport {
       })
     }
   }
-  if (unreadable.length)
-    notes.push(
-      `Grammatik: ${unreadable.length} chinesische Stelle${unreadable.length === 1 ? '' : 'n'} ohne eindeutiges Pinyin (erscheinen ohne Pinyin; Abhilfe: Pinyin in Klammern dahinter): ${unreadable.join('; ')}`,
-    )
 
   // --- Geschichten und Podcasts
   const TEXT_FILES = [
