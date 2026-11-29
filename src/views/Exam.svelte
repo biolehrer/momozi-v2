@@ -381,10 +381,11 @@
 
     {#if lesson && phase === 'start'}
       <div class="dock bottom">
-        <div class="dock-inner" class:stack={!!saved && audioOk}>
+        <div class="dock-inner">
           {#if saved && audioOk}
-            <button class="btn primary" onclick={resume}>Weitermachen <kbd class="key">↵</kbd></button>
+            <!-- nebeneinander, damit die Leiste nicht höher wird und nichts verdeckt -->
             <button class="btn" disabled={saving} onclick={() => void restart()}>Neu anfangen</button>
+            <button class="btn primary" onclick={resume}>Weitermachen <kbd class="key">↵</kbd></button>
           {:else}
             <button class="btn primary" disabled={!audioOk || saving} onclick={() => void begin()}>Prüfung starten <kbd class="key">↵</kbd></button>
           {/if}
@@ -508,9 +509,6 @@
     flex-direction: column;
     gap: 8px;
     line-height: 1.45;
-  }
-  .stack {
-    flex-direction: column;
   }
   /* Kopf jeder Aufgabe: Teil und Stand */
   .where {
