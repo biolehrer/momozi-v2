@@ -170,6 +170,7 @@ describe('Weitere Knoten im Pfad', () => {
           id: 'u1',
           title: 'Hallo',
           icon: 'card',
+          goal: 'Du lernst, dich zu begrüßen.',
           lessons: [
             lesson('a1'),
             lesson('a2'),
@@ -208,9 +209,9 @@ describe('Weitere Knoten im Pfad', () => {
 
   it('Schritte: Lektionen und Knoten in Pfad-Reihenfolge, je Einheit gruppiert', () => {
     expect(ids(steps)).toEqual(['a1', 'a2', 't1', 'st1', 'a3', 'cv1', 'w1', 'a4', 'pc1', 'a5', 't2'])
-    expect(unitStepsOf(steps).map((u) => [u.id, u.number, u.icon, ids(u.steps)])).toEqual([
-      ['u1', 1, 'card', ['a1', 'a2', 't1', 'st1', 'a3', 'cv1', 'w1']],
-      ['u2', 2, undefined, ['a4', 'pc1', 'a5', 't2']],
+    expect(unitStepsOf(steps).map((u) => [u.id, u.number, u.icon, u.goal, ids(u.steps)])).toEqual([
+      ['u1', 1, 'card', 'Du lernst, dich zu begrüßen.', ['a1', 'a2', 't1', 'st1', 'a3', 'cv1', 'w1']],
+      ['u2', 2, undefined, undefined, ['a4', 'pc1', 'a5', 't2']],
     ])
     expect(pathSteps([], [])).toEqual([])
   })

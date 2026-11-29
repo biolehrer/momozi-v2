@@ -16,11 +16,11 @@
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
   // nächsten Lektion (#/?hsk=2).
-  // Ein Tipp auf den Kopf einer Einheit zeigt eine kurze Übersicht: Themen (die Lektionstitel), Umfang, was außer den
-  // Lektionen kommt, eigener Stand, dazu ein Verweis auf den Lehrplan (lib/syllabus.ts, unitOverview).
+  // Ein Tipp auf den Kopf einer Einheit zeigt eine kurze Übersicht: Umfang, was man lernt (ein, zwei Sätze, Unit.goal),
+  // was außer den Lektionen kommt, eigener Stand, dazu ein Verweis auf den Lehrplan (lib/syllabus.ts, unitOverview).
   // Vorspringen: Die erste Lektion einer noch gesperrten Einheit trägt unter ihrer Beschriftung „Springen“ (wo sonst
   // „Als Nächstes“ steht); Antippen öffnet „Zu Einheit N springen?“, ebenso der Knopf im Fenster jedes anderen
-  // gesperrten Knotens der Einheit. Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
+  // gesperrten Knotens der Einheit (dort neben dem grauen Knopf „Gesperrt“ mit Schloss statt des Start-Knopfs). Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
@@ -462,12 +462,16 @@
       {#if openState === 'soon'}
         <p class="notice">Kommt später: Für den Podcast fehlt noch die Aufnahme.</p>
       {:else if openState === 'locked' && canJump(l.unitId)}
-        <p class="notice">Einheit {l.unitNumber} ist noch nicht dran. Wenn du den Stoff davor schon kannst, spring einfach hin.</p>
-        <button class="btn block start jump-btn" onclick={() => askJump(l.unitId)}
-          ><Icon name="jump" size={20} />Zu Einheit {l.unitNumber} springen</button
-        >
+        <!-- statt des Start-Knopfs: grau mit Schloss (für „Gesperrt“ samt Text reicht die Breite nicht), daneben der Ausweg -->
+        <div class="start lock-row">
+          <button class="btn locked" disabled aria-label="Gesperrt"><Icon name="lock" size={20} /></button>
+          <button class="btn primary jump-btn" onclick={() => askJump(l.unitId)}
+            ><Icon name="jump" size={20} />Zu Einheit {l.unitNumber} springen</button
+          >
+        </div>
       {:else if openState === 'locked'}
-        <p class="notice">Erst die Schritte davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
+        <button class="btn block start locked" disabled><Icon name="lock" size={20} />Gesperrt</button>
+        <p class="lock-hint">Erst die Schritte davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
       {:else}
         {#if l.kind === 'neu' && total > 1 && again(l, openState)}
           <p class="again">Die Wiederholung fragt Sätze und Wörter aus allen Teilen gemischt ab, jedes Mal eine andere Auswahl.</p>
@@ -487,10 +491,10 @@
   {@const u = overview}
   {@const o = unitOverview(u.steps, done, data.words, data.grammar)}
   <Popup title="Einheit {u.number} · {u.title}" sheet onclose={() => (overview = null)}>
-    <!-- kurz: Umfang, Themen, was sonst kommt, eigener Stand; alles Weitere steht im Lehrplan -->
+    <!-- kurz: Umfang, was man lernt, was sonst kommt, eigener Stand; alles Weitere steht im Lehrplan -->
     <div class="tint {unitHue(u.number)}">
       <p class="ov-facts">{@render dotted(o.facts)}</p>
-      <p class="ov-row"><span class="ov-label">Themen</span><span>{@render dotted(o.topics)}</span></p>
+      {#if u.goal}<p class="ov-row"><span class="ov-label">Was du lernst</span><span>{u.goal}</span></p>{/if}
       {#if o.extras.length}<p class="ov-row"><span class="ov-label">Außerdem</span><span>{@render dotted(o.extras)}</span></p>{/if}
       <div class="ov-state">
         <span class="bar" aria-hidden="true"><span style="width: {o.complete ? 100 : o.lessons ? (100 * o.done) / o.lessons : 0}%"></span></span>
@@ -1114,11 +1118,33 @@
     line-height: 1.4;
     opacity: 0.85;
   }
-  .jump-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
+  /* gesperrter Knoten: grauer Knopf mit Schloss an der Stelle des Start-Knopfs, in einer springbaren Einheit daneben
+     der Sprung */
+  .btn.locked {
+    opacity: 1;
+    background: var(--surface-2);
+    border-color: transparent;
+    color: var(--muted);
+  }
+  .lock-row {
+    display: flex;
+    gap: 10px;
+  }
+  .lock-row .locked {
+    flex-shrink: 0;
+    width: 56px;
+    padding: 0;
+  }
+  .lock-row .jump-btn {
+    flex: 1;
+    min-width: 0;
+    padding: 0 14px;
+  }
+  .lock-hint {
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.45;
   }
   /* Übersicht einer Einheit: wenige Zeilen, Beschriftung klein über dem Text */
   .nowrap {
