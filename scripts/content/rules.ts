@@ -8,7 +8,7 @@
 
 import { normalizeNumeric, splitNumeric } from '../../src/lib/pinyin.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../../src/lib/types.ts'
-import { SYLLABLES } from './syllables.ts'
+import { SYLLABLES } from '../../src/lib/syllables.ts'
 
 export type Problems = string[]
 

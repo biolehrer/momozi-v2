@@ -69,8 +69,8 @@
         disabled={matched.includes(k)}
         onclick={() => pickLeft(k)}
       >
-        <span class="opt-hz" lang="zh-Hans">{w.s}</span>
         {#if pinyin}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+        <span class="opt-hz" lang="zh-Hans">{w.s}</span>
       </button>
       <button
         class="option pair de"

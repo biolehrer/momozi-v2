@@ -1,18 +1,22 @@
 <script lang="ts">
-  // Grammatikpunkt erklären: Kurzfassung, Erklärung auf Deutsch, Satzmuster, Beispielsätze (anhörbar), Stolperfallen.
+  // Grammatikpunkt erklären: Kurzfassung, Erklärung auf Deutsch, Satzmuster, ein Beispielsatz (anhörbar), Stolperfallen.
+  // Das Beispiel wählt der Lektionsablauf (plan.ts): einer der Lernsätze der Regel; die übrigen baut man danach selbst.
+  // Mit Pinyin-Anzeige steht über den chinesischen Stellen im Text Pinyin (RichText, zh-text.ts); der Zeilenabstand
+  // ist dann überall gleich groß, damit Zeilen mit und ohne Pinyin nicht springen.
   // Kultur-Einschübe (Titel „Kultur: …“) haben dieselbe Form und heißen in der Überschrift „Kultur“.
   import RichText from '../RichText.svelte'
   import SentenceText from '../SentenceText.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, canPlaySentence, playSentence } from '../../lib/audio.svelte'
   import { insertKind } from '../../lib/content'
-  import { course } from '../../lib/course.svelte'
+  import { course, zhReaderFor } from '../../lib/course.svelte'
 
-  let { id, pinyin, onnext }: { id: string; pinyin: boolean; onnext: () => void } = $props()
+  let { id, example, pinyin, onnext }: { id: string; example?: string; pinyin: boolean; onnext: () => void } = $props()
 
   const data = course.data!
   const g = $derived(data.grammar.get(id)!)
-  const examples = $derived(g.examples.map((x) => data.sentences.get(x)).filter((s) => !!s))
+  const reader = $derived(zhReaderFor(g.level))
+  const shown = $derived(data.sentences.get(example ?? '') ?? g.examples.map((x) => data.sentences.get(x)).find((s) => !!s))
   const kind = $derived(insertKind(g.title))
 
   function onkeydown(e: KeyboardEvent) {
@@ -25,33 +29,34 @@
 
 <svelte:window {onkeydown} />
 
-<div class="ex grammar">
+<div class="ex grammar" class:py={pinyin}>
   <p class="ex-label">{kind.label}</p>
-  <h2><RichText text={kind.title} /></h2>
-  <p class="summary"><RichText text={g.summary} /></p>
-  {#each g.explain as p, i (i)}<p><RichText text={p} /></p>{/each}
+  <h2><RichText text={kind.title} {reader} {pinyin} /></h2>
+  <p class="summary"><RichText text={g.summary} {reader} {pinyin} /></p>
+  {#each g.explain as p, i (i)}<p><RichText text={p} {reader} {pinyin} /></p>{/each}
 
   <div class="patterns">
     {#each g.patterns as pt, i (i)}
       <div class="pattern">
-        <span class="form"><RichText text={pt.form} /></span>
-        <span class="pde">{pt.de}</span>
+        <span class="form"><RichText text={pt.form} {reader} {pinyin} /></span>
+        <span class="pde"><RichText text={pt.de} {reader} {pinyin} /></span>
       </div>
     {/each}
   </div>
 
-  {#if examples.length}
-    <p class="section-title">Beispiele</p>
-    <div class="examples">
-      {#each examples as s (s.id)}
-        <div class="example">
-          <div class="ex-text">
-            <SentenceText {s} size="sm" {pinyin} />
-            <p class="de">{s.de}</p>
-          </div>
-          <SpeakButton size="sm" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} disabled={!audio.ready || !canPlaySentence(s)} />
-        </div>
-      {/each}
+  {#if shown}
+    <p class="section-title">Beispiel</p>
+    <div class="example">
+      <div class="ex-text">
+        <SentenceText s={shown} size="sm" {pinyin} />
+        <p class="de">{shown.de}</p>
+      </div>
+      <SpeakButton
+        size="sm"
+        onclick={() => playSentence(shown)}
+        active={audio.playing === `s:${shown.id}`}
+        disabled={!audio.ready || !canPlaySentence(shown)}
+      />
     </div>
   {/if}
 
@@ -59,7 +64,7 @@
     <div class="pitfalls">
       <strong>Achtung</strong>
       <ul>
-        {#each g.pitfalls as p, i (i)}<li><RichText text={p} /></li>{/each}
+        {#each g.pitfalls as p, i (i)}<li><RichText text={p} {reader} {pinyin} /></li>{/each}
       </ul>
     </div>
   {/if}
@@ -79,6 +84,17 @@
   .grammar p {
     margin: 0;
     line-height: 1.55;
+  }
+  /* Mit Pinyin: gleichmäßig größerer Zeilenabstand, damit das Pinyin in jede Zeile passt und keine Zeile springt
+     (die chinesischen Stellen selbst haben eine kleinere Zeilenhöhe, RichText) */
+  .grammar.py p,
+  .grammar.py li,
+  .grammar.py .form,
+  .grammar.py .pde {
+    line-height: 2;
+  }
+  .grammar.py h2 {
+    line-height: 1.7;
   }
   .summary {
     font-weight: 650;
@@ -105,11 +121,6 @@
   .pde {
     color: var(--muted);
     font-size: 0.95rem;
-  }
-  .examples {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
   }
   .example {
     display: flex;

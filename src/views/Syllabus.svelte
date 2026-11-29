@@ -72,7 +72,7 @@
                       {@const w = data.words.get(k)!}
                       {@const level = data.wordLevel.get(k)}
                       <tr>
-                        <td class="word"><span class="zh" lang="zh-Hans">{w.s}</span><span class="py"><Pinyin n={w.n} /></span></td>
+                        <td class="word"><span class="py"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans">{w.s}</span></td>
                         <td class="de">{w.m}{#if level !== l.level}{' '}<span class="badge">{levelBadge(level, l.level)}</span>{/if}</td>
                       </tr>
                     {/each}
@@ -186,7 +186,7 @@
     padding: 5px 0;
     vertical-align: top;
   }
-  /* Zeichen über dem Pinyin, so schmal wie nötig; die Bedeutung bekommt den Rest und bricht um */
+  /* Pinyin über den Zeichen (wie überall in der App), so schmal wie nötig; die Bedeutung bekommt den Rest und bricht um */
   .words .word {
     width: 1%;
     padding-right: 16px;
@@ -204,8 +204,9 @@
     color: var(--muted);
     font-size: 0.8rem;
   }
+  /* Bedeutung auf Höhe der Zeichen (unter dem Pinyin) */
   .words .de {
-    padding-top: 6px;
+    padding-top: 21px;
     overflow-wrap: anywhere;
   }
   .grammar {

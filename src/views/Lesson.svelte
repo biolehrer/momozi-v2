@@ -269,7 +269,7 @@
           {:else if ex.kind === 'pairs'}
             <Pairs {ex} {pinyin} onresult={(c, wrongItems) => result(c, { wrongItems })} />
           {:else if ex.kind === 'grammar'}
-            <GrammarCard id={ex.id} {pinyin} onnext={seen} />
+            <GrammarCard id={ex.id} example={ex.example} {pinyin} onnext={seen} />
           {:else if ex.kind === 'build'}
             <BuildSentence {ex} {pinyin} onresult={(c, note) => result(c, { note })} />
           {:else if ex.kind === 'translate'}

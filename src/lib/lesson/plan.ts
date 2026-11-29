@@ -9,7 +9,8 @@
 //   3. je Grammatikpunkt (auch Kultur-Einschübe): erklären, dann gleich seine Lernsätze aus Bausteinen bauen, erst
 //      danach der nächste Punkt. Welche Lernsätze zu welchem Punkt gehören, bestimmt sentencesByGrammar
 //      (content.ts), dieselbe Zuordnung, mit der die Inhaltsprüfung mindestens zwei Sätze je Punkt verlangt. So folgt
-//      nie eine Erklärung direkt auf die andere, und kein Satz wird vor der Regel gebaut, die er zeigt.
+//      nie eine Erklärung direkt auf die andere, und kein Satz wird vor der Regel gebaut, die er zeigt. Die Karte
+//      zeigt einen dieser Sätze als Beispiel; gebaut werden danach die übrigen, das Beispiel sicher im Übungsblock.
 //   4. übrige Lernsätze bauen
 //   Lernsätze werden nicht erst fertig vorgestellt: Man übersetzt sie gleich selbst aus Bausteinen, mit ein paar
 //   Ablenkern als Fallen (selbst knobeln prägt sich besser ein). Die Rückmeldung zeigt danach den Satz, beim ersten
@@ -310,10 +311,17 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     if (s) intro.push(build(s, 'de', ctx))
   }
   const { groups, rest } = sentencesByGrammar(part, (id) => ctx.grammar(id)?.examples)
+  /** Beispiele der Grammatikkarten: nicht gleich gebaut, sondern sicher im Übungsblock */
+  const shown = new Set<string>()
   for (const g of groups) {
-    if (!ctx.grammar(g.grammar)) continue
-    intro.push({ kind: 'grammar', id: g.grammar })
-    g.sentences.forEach(learnSentence)
+    const point = ctx.grammar(g.grammar)
+    if (!point) continue
+    // Ein Lernsatz allein bleibt zum Bauen da (nie zwei Erklärungen hintereinander); die Karte zeigt ihn trotzdem
+    const [first, ...others] = g.sentences
+    const example = first ?? point.examples.find((id) => ctx.sentence(id))
+    intro.push(example ? { kind: 'grammar', id: g.grammar, example } : { kind: 'grammar', id: g.grammar })
+    if (others.length) shown.add(first)
+    ;(others.length ? others : g.sentences).forEach(learnSentence)
   }
 
   // 4. übrige Lernsätze
@@ -334,8 +342,11 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     const options = () => shuffle([right, ...d.wrong.filter((k) => ctx.word(k))], ctx.rng)
     slots.push({ kind: 'gap', phase: 1, rank: 0, make: () => ({ kind: 'gap', id: s.id, gap: d.gap, options: options() }) })
   }
-  // Lernsätze sind schon gebaut: noch einmal verstehen, dann nach dem Gehörten bauen
-  learn.forEach((s, i) => slots.push(...formSlots(s, [i % 2 ? 'R' : 'H', 'D'], [1, 2], ctx)))
+  // Lernsätze sind schon gebaut: noch einmal verstehen, dann nach dem Gehörten bauen. Beispiele der Grammatikkarten
+  // standen nur auf der Karte: jetzt sicher selbst bauen, dann verstehen, wenn Zeit ist
+  learn.forEach((s, i) =>
+    slots.push(...(shown.has(s.id) ? formSlots(s, ['B', i % 2 ? 'R' : 'H'], [0, 2], ctx) : formSlots(s, [i % 2 ? 'R' : 'H', 'D'], [1, 2], ctx))),
+  )
   // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion, aus der Lernkartei
   const once = (ids: readonly string[], rank: number, max: number, offset: number) => {
     let n = 0

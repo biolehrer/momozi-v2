@@ -16,6 +16,7 @@ import { loadWordList } from './data'
 import type { CourseIndex } from './lesson/setup'
 import type { ToneFile } from './tones'
 import { wordKey, type Word, type WordListInfo } from './types'
+import { zhReader, type ZhReader } from './zh-text'
 
 const modules = import.meta.glob('/content/**/*.json', { import: 'default' })
 
@@ -34,6 +35,22 @@ export const course = {
   get data(): Course | null {
     return data
   },
+}
+
+/** Nachschlagen für Pinyin über chinesischen Stellen in Erklärtexten einer HSK-Stufe (zh-text.ts), je Stufe einmal gebaut */
+const readers = new WeakMap<Course, Map<number, ZhReader>>()
+export function zhReaderFor(level: number): ZhReader | undefined {
+  const d = data
+  if (!d) return undefined
+  let byLevel = readers.get(d)
+  if (!byLevel) readers.set(d, (byLevel = new Map()))
+  let reader = byLevel.get(level)
+  if (!reader) {
+    // zum Kurs gehören die HSK-Listen bis zu dieser Stufe und die Zusatzwörter (ohne Stufe)
+    reader = zhReader(d.words, (k) => (d.wordLevel.get(k) ?? 0) <= level, d.sentences.values())
+    byLevel.set(level, reader)
+  }
+  return reader
 }
 
 async function content<T>(path: string): Promise<T | undefined> {
