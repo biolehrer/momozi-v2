@@ -5,12 +5,17 @@
 // Ablage: AUDIO_BASE/index.json + AUDIO_BASE/<Datei>. Standard ist die Audiodatenbank im Repo biolehrer/momozi-audio
 // (GitHub Pages, dieselbe Origin wie die App); VITE_AUDIO_BASE ändert das beim Build. Format von index.json: AudioIndex
 // unten und README, Abschnitt „Audio“. Fehlt der Index, läuft die App ohne diese Aussprache weiter.
+// Die Datenbank benennt Dateien nach ihrem Inhalt; die App speichert gehörte Dateien dauerhaft (Offline-Modus), lädt
+// den Index beim Start und nach längerer Pause neu und räumt je neuem Stand, was der Index nicht mehr nennt
+// (audio-cache.ts).
 //
 // VORLÄUFIG, bis die neue Audiodatenbank steht: Wörter ohne eigene Aufnahme nimmt die App aus Momozì
 // (PROVISIONAL_BASE: data/audio.json und audio/<Datei>, gemischte Quellen), Sätze ohne eigene Aufnahme setzt sie aus
 // den Wort-Aufnahmen zusammen. Beides ist in der Oberfläche als vorläufig gekennzeichnet und fällt weg, sobald die
 // Datenbank die Wörter und Sätze enthält.
+import { staleAudioUrls } from './audio-cache'
 import type { Sentence } from './content'
+import { CACHE } from './offline.svelte'
 import { wordKey, type Word } from './types'
 
 export const AUDIO_BASE: string = import.meta.env.VITE_AUDIO_BASE ?? 'https://biolehrer.github.io/momozi-audio/'
@@ -158,14 +163,45 @@ async function fetchJson<T>(url: string): Promise<T | null> {
   }
 }
 
+/** Zeitpunkt des letzten Ladens; nach REFRESH_AFTER im Hintergrund lädt die App den Index beim Zurückkommen neu */
+let loadedAt = 0
+const REFRESH_AFTER = 10 * 60 * 1000
+
 export async function loadAudioIndex() {
   const [main, prov] = await Promise.all([
     fetchJson<AudioIndex>(`${AUDIO_BASE}index.json`),
     PROVISIONAL_BASE ? fetchJson<ProvisionalIndex>(`${PROVISIONAL_BASE}data/audio.json`) : Promise.resolve(null),
   ])
-  index = main
-  provisional = prov
+  // ein fehlgeschlagenes Nachladen (etwa offline) behält den bisherigen Stand
+  if (main || !index) index = main
+  if (prov || !provisional) provisional = prov
+  loadedAt = Date.now()
   audio.ready = true
+  if (main) void pruneAudioCache(main)
+}
+
+/** Stand der Datenbank, zu dem der Speicher zuletzt aufgeräumt wurde */
+const PRUNED_KEY = 'm2-audio-pruned'
+
+/** Einmal je neuem Stand der Datenbank: gespeicherte Aufnahmen entfernen, die der Index nicht mehr nennt */
+async function pruneAudioCache(idx: AudioIndex) {
+  if (typeof caches === 'undefined') return
+  try {
+    if (localStorage.getItem(PRUNED_KEY) === idx.version) return
+  } catch {
+    /* ohne localStorage: jedes Mal prüfen */
+  }
+  try {
+    const base = new URL(AUDIO_BASE, location.href).href
+    const files = [...Object.values(idx.words), ...Object.values(idx.sentences ?? {})]
+    const current = new Set(files.map((e) => new URL(e.f, base).href))
+    const cache = await caches.open(CACHE.audio)
+    const cached = (await cache.keys()).map((r) => r.url)
+    await Promise.all(staleAudioUrls(cached, base, current).map((u) => cache.delete(u)))
+    localStorage.setItem(PRUNED_KEY, idx.version)
+  } catch {
+    /* Aufräumen ist nur Ordnung: beim nächsten Start noch einmal */
+  }
 }
 
 /** Adresse der Aufnahme eines Wortes: eigene Datenbank zuerst, sonst vorläufig aus Momozì */
@@ -269,6 +305,8 @@ export function initAudio() {
   for (const type of ['pointerdown', 'pointerup', 'keydown'] as const) window.addEventListener(type, unlockAudio, opts)
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') dropContext()
+    // nach längerer Pause neue Aufnahmen übernehmen, ohne dass die App neu starten muss
+    else if (audio.ready && Date.now() - loadedAt > REFRESH_AFTER) void loadAudioIndex()
   })
   window.addEventListener('pagehide', dropContext)
 }
