@@ -7,7 +7,7 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 - Jede Lektion spielt in einer Alltagsszene. In `scene` der Lektion steht sie als ein kurzer Satz (höchstens 100 Zeichen, siehe `docs/lerninhalte.md`), den die App im Lehrplan (Optionen → Lehrplan) zeigt. Die ausführlichere Beschreibung in den Tabellen unten ist die Vorlage für neue und geänderte Sätze und erscheint nicht in der App.
 - Alle Lern- und Übungssätze einer Lektion passen in diese Szene: Jemand in der Szene sagt sie, oder sie handeln von dem, worüber dort gesprochen wird. Kein Springen zwischen Themen innerhalb einer Lektion.
 - Es gibt keine Handlung, der man folgen muss. Jede Lektion ist für sich verständlich. Die Einheiten folgen locker Lenas ersten Wochen in Peking.
-- Wiederholungen und der Abschlusstest mischen Sätze aus mehreren Szenen.
+- Die Tests am Ende der Einheiten, die Trainings und der Abschlusstest mischen Sätze aus mehreren Szenen.
 - Wortschatz und Grammatik in der Reihenfolge des HSK-Lehrplans gehen vor. Die Szenen passen sich daran an, nicht umgekehrt.
 - Was hier über die Figuren steht, gilt in allen Lektionen. Was nicht festgelegt ist, bleibt offen und wird erst festgelegt, wenn eine Lektion es braucht; dann kommt es hier dazu.
 - Kein Maskottchen und keine Spielelemente: Die Figuren sind gewöhnliche Menschen in gewöhnlichen Situationen.
@@ -29,7 +29,7 @@ Weitere Personen:
 
 - 王老师 (Wáng lǎoshī): Lenas Chinesischlehrer, ein Mann.
 - 李女士 (Lǐ nǚshì): Frau Li, Pauls Kollegin im Krankenhaus.
-- Mitstudierende in Lenas Kurs kommen aus verschiedenen Ländern in Europa, Asien und Amerika (Lektion „Länder“) und bleiben ohne Namen.
+- Mitstudierende in Lenas Kurs kommen aus verschiedenen Ländern in Europa, Asien und Amerika (Lektion „Länder“) und bleiben ohne Namen. Einzige Ausnahme ist ein Mitstudent aus den USA, der mit Familiennamen auch Wang heißt; Herr Wang nennt ihn 王同学 (Geschichte „Wer ist Herr Wang?“).
 
 Sprachliches:
 
@@ -40,7 +40,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektionsnummern, die die App zeigt (Position im Pfad). Sie weichen ab Lektion 7 von den Kennungen in den Daten ab, weil die Lektionen „Länder“ (`h1-l06a`) und „Im Unterricht“ (`h1-l35a`) nachträglich eingefügt wurden.
+Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektionsnummern, die die App zeigt (Position im Pfad); Trainings, Geschichten und Podcasts zählen dabei nicht mit. Sie weichen ab Lektion 7 von den Kennungen in den Daten ab, weil die Lektionen „Länder“ (`h1-l06a`) und „Im Unterricht“ (`h1-l35a`) nachträglich eingefügt wurden.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -119,4 +119,35 @@ Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektio
 | 43 Lass uns … | Bei Paul zu Hause planen alle einen Ausflug. | Lena ist wieder gesund. Am Sonntag sind sie und Xinyi bei Paul zu Hause. Die Kinder spielen, und die Erwachsenen planen einen Ausflug. |
 | 44 Freunde und Familie | Beim Ausflug in den Park reden alle über Freunde und Familie. | Am Samstag machen Lena, Xinyi und Haoran mit Paul und seinen Kindern einen Ausflug in den Park. Dabei reden alle über Freunde und Familie. |
 
-Die Wiederholungen (Lektionen 8, 14, 20, 25, 30, 34, 40, 45) und der Abschlusstest (46) haben keine eigene Szene.
+Die Tests am Ende der Einheiten (Lektionen 8, 14, 20, 25, 30, 34, 40, 45), die Trainings und der Abschlusstest (46) haben keine eigene Szene.
+
+## Geschichten und Podcasts
+
+Zwischen den Lektionen stehen kurze Geschichten (nur zum Lesen) und Podcasts (Xinyi und Haoran im Gespräch; das Audio kommt später, bis dahin zeigt der Pfad den Knoten ohne Inhalt). Format und Regeln: `docs/lerninhalte.md`, Abschnitt „Training, Geschichte und Podcast“. Jeder Text ist eine kleine, abgeschlossene Begebenheit mit den festen Figuren und spielt in derselben Welt wie die Lektionen davor.
+
+| Nach Lektion | Text | Worum es geht |
+| --- | --- | --- |
+| 7 Länder | Geschichte „Wer ist Herr Wang?“ | Lenas erster Tag im Kurs: Sie hält einen Mitstudenten namens Wang für den Lehrer. |
+| 11 Meine Familie | Podcast „Große Schwester, kleiner Bruder“ | Xinyi und Haoran erzählen von ihren Familien und vergleichen, wer älter ist. |
+| 13 Wie viele? | Geschichte „Die zweite große Schwester“ | Lena besucht Xinyis Familie, und Xinyis kleiner Bruder fragt sie aus. |
+| 19 Im Zimmer | Geschichte „Treffpunkt Buchhandlung“ | Lena sucht die Buchhandlung, in der Xinyi wartet, und merkt: Es gibt zwei Supermärkte. |
+| 22 Ich möchte … | Podcast „Jiaozi oder Baozi?“ | Xinyi und Haoran reden übers Essen und bekommen Hunger. |
+| 24 Lecker! | Geschichte „Jiaozi oder Hamburger?“ | Abendessen bei Xinyis Familie: Der kleine Bruder will einen Hamburger, und Lena kommt aus Hamburg. |
+| 29 Mein Alltag | Geschichte „Ein früher Anruf“ | Lena steht pünktlich im Unterrichtsraum, doch es ist Samstag. |
+| 32 Kleidung | Podcast „Teuer oder billig?“ | Haoran trägt etwas Neues, und Xinyi erzählt, wo sie ihre Kleidung kauft. |
+| 33 Dinge und Tiere | Geschichte „Zweimal Katze“ | Lena und Xinyi handeln in einem kleinen Kleiderladen um zwei Kleidungsstücke mit Katzenmotiv. |
+| 39 Das Wetter | Geschichte „Ein Lied für Regentage“ | Regen statt Kino: Xinyi singt Lena ein chinesisches Lied vor. |
+| 42 Gerade jetzt | Podcast „Wie war dein Wochenende?“ | Haoran war krank und hat Paul im Krankenhaus gesehen, Xinyi war mit Lena im Kino. |
+| 44 Freunde und Familie | Geschichte „Ein Sonntag bei Paul“ | Lena sucht bei Paul ihr Handy, und Pauls Tochter spielt gerade damit. |
+
+Die Podcasts stehen nach dem Training, das auf die genannte Lektion folgt, die Geschichten direkt vor dem Test der Einheit.
+
+Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
+
+- Xinyi und Haoran machen zusammen einen kleinen Podcast für Chinesischlernende. Sie begrüßen mit 大家好 und fragen am Ende die Hörer, wie es bei ihnen ist.
+- Kinder sprechen junge Frauen wie Lena mit 姐姐 an; auch Paul nennt Lena vor seinen Kindern 丽娜姐姐.
+- Xinyis kleiner Bruder geht auf eine große Grundschule mit 800 Kindern.
+- Lena hat freitags um acht Uhr Unterricht.
+- Lena isst lieber Jiaozi als Hamburger. Morgens isst sie gern Brot und trinkt Milch.
+- Xinyi kauft ihre Kleidung in kleinen, billigen Läden hinter der Uni. Haoran kauft auch mal teure Sachen. Er liebt Katzen.
+- Paul arbeitet manchmal auch am Sonntag. Lena verlegt öfter ihr Handy (Lektion 41 und Geschichte „Ein Sonntag bei Paul“).

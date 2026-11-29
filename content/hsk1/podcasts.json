@@ -1,0 +1,1423 @@
+{
+  "level": 1,
+  "podcasts": [
+    {
+      "id": "h1-pc01",
+      "title": "Große Schwester, kleiner Bruder",
+      "scene": "Xinyi und Haoran erzählen von ihren Familien.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-pc01-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi."
+        },
+        {
+          "id": "h1-pc01-02",
+          "who": "haoran",
+          "zh": "大家好！我是浩然。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/hao4 ran2 .",
+          "de": "Hallo zusammen! Ich bin Haoran."
+        },
+        {
+          "id": "h1-pc01-03",
+          "who": "xinyi",
+          "zh": "浩然，你家有几口人？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "家|jia1",
+            "有|you3",
+            "几|ji3",
+            "口|kou3",
+            "人|ren2"
+          ],
+          "spoken": "hao4 ran2 , ni3/jia1/you2/ji2/kou3/ren2 ?",
+          "de": "Haoran, wie viele seid ihr in deiner Familie?",
+          "lit": "Haoran, dein Zuhause hat wie viele Personen?"
+        },
+        {
+          "id": "h1-pc01-04",
+          "who": "haoran",
+          "zh": "我家有四口人：爸爸、妈妈、姐姐和我。",
+          "words": [
+            "我|wo3",
+            "家|jia1",
+            "有|you3",
+            "四|si4",
+            "口|kou3",
+            "人|ren2",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "姐姐|jie3 jie5",
+            "和|he2",
+            "我|wo3"
+          ],
+          "spoken": "wo3/jia1/you3/si4/kou3/ren2 : ba4 ba5 , ma1 ma5 , jie3 jie5/he2/wo3 .",
+          "de": "Wir sind zu viert: mein Vater, meine Mutter, meine große Schwester und ich."
+        },
+        {
+          "id": "h1-pc01-05",
+          "who": "xinyi",
+          "zh": "你姐姐多大？",
+          "words": [
+            "你|ni3",
+            "姐姐|jie3 jie5",
+            "多|duo1",
+            "大|da4"
+          ],
+          "spoken": "ni2/jie3 jie5/duo1/da4 ?",
+          "de": "Wie alt ist deine Schwester?"
+        },
+        {
+          "id": "h1-pc01-06",
+          "who": "haoran",
+          "zh": "她今年三十岁。欣怡，你家呢？",
+          "words": [
+            "她|ta1",
+            "今年|jin1 nian2",
+            "三|san1",
+            "十|shi2",
+            "岁|sui4",
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "家|jia1",
+            "呢|ne5"
+          ],
+          "spoken": "ta1/jin1 nian2/san1/shi2/sui4 . xin1 yi2 , ni3/jia1/ne5 ?",
+          "de": "Sie ist dieses Jahr dreißig. Und deine Familie, Xinyi?"
+        },
+        {
+          "id": "h1-pc01-07",
+          "who": "xinyi",
+          "zh": "我家也有四口人：爸爸、妈妈、弟弟和我。",
+          "words": [
+            "我|wo3",
+            "家|jia1",
+            "也|ye3",
+            "有|you3",
+            "四|si4",
+            "口|kou3",
+            "人|ren2",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "弟弟|di4 di5",
+            "和|he2",
+            "我|wo3"
+          ],
+          "spoken": "wo3/jia1/ye2/you3/si4/kou3/ren2 : ba4 ba5 , ma1 ma5 , di4 di5/he2/wo3 .",
+          "de": "Wir sind auch zu viert: mein Vater, meine Mutter, mein kleiner Bruder und ich."
+        },
+        {
+          "id": "h1-pc01-08",
+          "who": "haoran",
+          "zh": "你弟弟几岁？",
+          "words": [
+            "你|ni3",
+            "弟弟|di4 di5",
+            "几|ji3",
+            "岁|sui4"
+          ],
+          "spoken": "ni3/di4 di5/ji3/sui4 ?",
+          "de": "Wie alt ist dein kleiner Bruder?"
+        },
+        {
+          "id": "h1-pc01-09",
+          "who": "xinyi",
+          "zh": "他八岁。",
+          "words": [
+            "他|ta1",
+            "八|ba1",
+            "岁|sui4"
+          ],
+          "spoken": "ta1/ba1/sui4 .",
+          "de": "Er ist acht."
+        },
+        {
+          "id": "h1-pc01-10",
+          "who": "haoran",
+          "zh": "我有姐姐，你有弟弟。我是弟弟，你是姐姐！",
+          "words": [
+            "我|wo3",
+            "有|you3",
+            "姐姐|jie3 jie5",
+            "你|ni3",
+            "有|you3",
+            "弟弟|di4 di5",
+            "我|wo3",
+            "是|shi4",
+            "弟弟|di4 di5",
+            "你|ni3",
+            "是|shi4",
+            "姐姐|jie3 jie5"
+          ],
+          "spoken": "wo2/you2/jie3 jie5 , ni2/you3/di4 di5 . wo3/shi4/di4 di5 , ni3/shi4/jie3 jie5 !",
+          "de": "Ich habe eine große Schwester, du hast einen kleinen Bruder. Ich bin ein kleiner Bruder, du bist eine große Schwester!"
+        },
+        {
+          "id": "h1-pc01-11",
+          "who": "xinyi",
+          "zh": "我是姐姐，你是弟弟？不是，不是！你二十五岁，我二十岁！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "姐姐|jie3 jie5",
+            "你|ni3",
+            "是|shi4",
+            "弟弟|di4 di5",
+            "不|bu4",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "你|ni3",
+            "二|er4",
+            "十|shi2",
+            "五|wu3",
+            "岁|sui4",
+            "我|wo3",
+            "二|er4",
+            "十|shi2",
+            "岁|sui4"
+          ],
+          "spoken": "wo3/shi4/jie3 jie5 , ni3/shi4/di4 di5 ? bu2/shi4 , bu2/shi4 ! ni3/er4/shi2/wu3/sui4 , wo3/er4/shi2/sui4 !",
+          "de": "Ich bin die große Schwester und du der kleine Bruder? Nein, nein! Du bist fünfundzwanzig, ich bin zwanzig!"
+        },
+        {
+          "id": "h1-pc01-12",
+          "who": "haoran",
+          "zh": "你的朋友丽娜呢？她家有几口人？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "丽娜|li4 na4",
+            "呢|ne5",
+            "她|ta1",
+            "家|jia1",
+            "有|you3",
+            "几|ji3",
+            "口|kou3",
+            "人|ren2"
+          ],
+          "spoken": "ni3/de5/peng2 you5/li4 na4/ne5 ? ta1/jia1/you2/ji2/kou3/ren2 ?",
+          "de": "Und deine Freundin Lena? Wie viele sind sie in ihrer Familie?"
+        },
+        {
+          "id": "h1-pc01-13",
+          "who": "xinyi",
+          "zh": "她家有五口人：爸爸、妈妈、哥哥、妹妹和丽娜。",
+          "words": [
+            "她|ta1",
+            "家|jia1",
+            "有|you3",
+            "五|wu3",
+            "口|kou3",
+            "人|ren2",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "哥哥|ge1 ge5",
+            "妹妹|mei4 mei5",
+            "和|he2",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "ta1/jia1/you2/wu2/kou3/ren2 : ba4 ba5 , ma1 ma5 , ge1 ge5 , mei4 mei5/he2/li4 na4 .",
+          "de": "Sie sind zu fünft: Vater, Mutter, ein großer Bruder, eine kleine Schwester und Lena."
+        },
+        {
+          "id": "h1-pc01-14",
+          "who": "haoran",
+          "zh": "她哥哥多大？",
+          "words": [
+            "她|ta1",
+            "哥哥|ge1 ge5",
+            "多|duo1",
+            "大|da4"
+          ],
+          "spoken": "ta1/ge1 ge5/duo1/da4 ?",
+          "de": "Wie alt ist ihr großer Bruder?"
+        },
+        {
+          "id": "h1-pc01-15",
+          "who": "xinyi",
+          "zh": "二十五岁。",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "五|wu3",
+            "岁|sui4"
+          ],
+          "spoken": "er4/shi2/wu3/sui4 .",
+          "de": "Fünfundzwanzig."
+        },
+        {
+          "id": "h1-pc01-16",
+          "who": "haoran",
+          "zh": "我也二十五岁！",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "二|er4",
+            "十|shi2",
+            "五|wu3",
+            "岁|sui4"
+          ],
+          "spoken": "wo2/ye3/er4/shi2/wu3/sui4 !",
+          "de": "Ich bin auch fünfundzwanzig!"
+        },
+        {
+          "id": "h1-pc01-17",
+          "who": "xinyi",
+          "zh": "你们呢？你们家有几口人？",
+          "words": [
+            "你们|ni3 men5",
+            "呢|ne5",
+            "你们|ni3 men5",
+            "家|jia1",
+            "有|you3",
+            "几|ji3",
+            "口|kou3",
+            "人|ren2"
+          ],
+          "spoken": "ni3 men5/ne5 ? ni3 men5/jia1/you2/ji2/kou3/ren2 ?",
+          "de": "Und ihr? Wie viele seid ihr in euren Familien?"
+        },
+        {
+          "id": "h1-pc01-18",
+          "who": "haoran",
+          "zh": "谢谢大家！再见！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "xie4 xie5/da4 jia1 ! zai4 jian4 !",
+          "de": "Danke euch! Tschüss!"
+        },
+        {
+          "id": "h1-pc01-19",
+          "who": "xinyi",
+          "zh": "再见！",
+          "words": [
+            "再见|zai4 jian4"
+          ],
+          "spoken": "zai4 jian4 !",
+          "de": "Tschüss!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Personen hat Haorans Familie?",
+          "options": [
+            "vier",
+            "fünf",
+            "drei"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie alt ist Haorans große Schwester?",
+          "options": [
+            "30",
+            "25",
+            "20"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum sagt Xinyi „不是，不是“?",
+          "options": [
+            "Sie ist jünger als Haoran.",
+            "Sie hat keinen Bruder.",
+            "Haoran hat keine Schwester."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer ist genauso alt wie Lenas großer Bruder?",
+          "options": [
+            "Haoran",
+            "Xinyi",
+            "Haorans Schwester"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "id": "h1-pc02",
+      "title": "Jiaozi oder Baozi?",
+      "scene": "Xinyi und Haoran reden übers Essen und bekommen dabei Hunger.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-pc02-01",
+          "who": "haoran",
+          "zh": "大家好，我是浩然。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/hao4 ran2 .",
+          "de": "Hallo zusammen, ich bin Haoran."
+        },
+        {
+          "id": "h1-pc02-02",
+          "who": "xinyi",
+          "zh": "我是欣怡。大家好！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "大家|da4 jia1",
+            "好|hao3"
+          ],
+          "spoken": "wo3/shi4/xin1 yi2 . da4 jia1/hao3 !",
+          "de": "Ich bin Xinyi. Hallo!"
+        },
+        {
+          "id": "h1-pc02-03",
+          "who": "haoran",
+          "zh": "欣怡，你喜欢吃什么？",
+          "words": [
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "xin1 yi2 , ni2/xi3 huan5/chi1/shen2 me5 ?",
+          "de": "Xinyi, was isst du gern?"
+        },
+        {
+          "id": "h1-pc02-04",
+          "who": "xinyi",
+          "zh": "我喜欢吃饺子。你呢？",
+          "words": [
+            "我|wo3",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "饺子|jiao3 zi5",
+            "你|ni3",
+            "呢|ne5"
+          ],
+          "spoken": "wo2/xi3 huan5/chi1/jiao3 zi5 . ni3/ne5 ?",
+          "de": "Ich esse gern Jiaozi. Und du?"
+        },
+        {
+          "id": "h1-pc02-05",
+          "who": "haoran",
+          "zh": "我也喜欢吃饺子，也喜欢吃面条儿。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "饺子|jiao3 zi5",
+            "也|ye3",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "wo2/ye2/xi3 huan5/chi1/jiao3 zi5 , ye2/xi3 huan5/chi1/mian4 tiao2 r5 .",
+          "de": "Ich esse auch gern Jiaozi, und Nudeln auch.",
+          "lit": "Ich esse auch gern Jiaozi, esse auch gern Nudeln."
+        },
+        {
+          "id": "h1-pc02-06",
+          "who": "xinyi",
+          "zh": "米饭和面条儿，你喜欢哪个？",
+          "words": [
+            "米饭|mi3 fan4",
+            "和|he2",
+            "面条儿|mian4 tiao2 r5",
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "哪个|na3 ge5"
+          ],
+          "spoken": "mi3 fan4/he2/mian4 tiao2 r5 , ni2/xi3 huan5/na3 ge5 ?",
+          "de": "Reis oder Nudeln – was magst du lieber?",
+          "lit": "Reis und Nudeln, du magst welches?"
+        },
+        {
+          "id": "h1-pc02-07",
+          "who": "haoran",
+          "zh": "面条儿！我很喜欢面条儿。",
+          "words": [
+            "面条儿|mian4 tiao2 r5",
+            "我|wo3",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "mian4 tiao2 r5 ! wo2/hen2/xi3 huan5/mian4 tiao2 r5 .",
+          "de": "Nudeln! Ich mag Nudeln sehr."
+        },
+        {
+          "id": "h1-pc02-08",
+          "who": "haoran",
+          "zh": "你呢？饺子和包子，你喜欢哪个？",
+          "words": [
+            "你|ni3",
+            "呢|ne5",
+            "饺子|jiao3 zi5",
+            "和|he2",
+            "包子|bao1 zi5",
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "哪个|na3 ge5"
+          ],
+          "spoken": "ni3/ne5 ? jiao3 zi5/he2/bao1 zi5 , ni2/xi3 huan5/na3 ge5 ?",
+          "de": "Und du? Jiaozi oder Baozi – was magst du lieber?"
+        },
+        {
+          "id": "h1-pc02-09",
+          "who": "xinyi",
+          "zh": "我两个都喜欢！",
+          "words": [
+            "我|wo3",
+            "两|liang3",
+            "个|ge4",
+            "都|dou1",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "wo2/liang3/ge5/dou1/xi3 huan5 !",
+          "de": "Ich mag beide!",
+          "lit": "Ich mag alle zwei!"
+        },
+        {
+          "id": "h1-pc02-10",
+          "who": "haoran",
+          "zh": "你喝不喝茶？",
+          "words": [
+            "你|ni3",
+            "喝|he1",
+            "不|bu4",
+            "喝|he1",
+            "茶|cha2"
+          ],
+          "spoken": "ni3/he1/bu5/he1/cha2 ?",
+          "de": "Trinkst du Tee?"
+        },
+        {
+          "id": "h1-pc02-11",
+          "who": "xinyi",
+          "zh": "喝！我很喜欢喝茶。",
+          "words": [
+            "喝|he1",
+            "我|wo3",
+            "很|hen3",
+            "喜欢|xi3 huan5",
+            "喝|he1",
+            "茶|cha2"
+          ],
+          "spoken": "he1 ! wo2/hen2/xi3 huan5/he1/cha2 .",
+          "de": "Ja! Ich trinke sehr gern Tee.",
+          "lit": "Trinke ich! Ich trinke sehr gern Tee."
+        },
+        {
+          "id": "h1-pc02-12",
+          "who": "haoran",
+          "zh": "你的德国朋友丽娜呢？她喜欢吃什么？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "德国|de2 guo2",
+            "朋友|peng2 you5",
+            "丽娜|li4 na4",
+            "呢|ne5",
+            "她|ta1",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "ni3/de5/de2 guo2/peng2 you5/li4 na4/ne5 ? ta1/xi3 huan5/chi1/shen2 me5 ?",
+          "de": "Und deine deutsche Freundin Lena? Was isst sie gern?"
+        },
+        {
+          "id": "h1-pc02-13",
+          "who": "xinyi",
+          "zh": "她喜欢吃面包，喝牛奶。德国有很多面包！",
+          "words": [
+            "她|ta1",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "面包|mian4 bao1",
+            "喝|he1",
+            "牛奶|niu2 nai3",
+            "德国|de2 guo2",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "面包|mian4 bao1"
+          ],
+          "spoken": "ta1/xi3 huan5/chi1/mian4 bao1 , he1/niu2 nai3 . de2 guo2/you2/hen3/duo1/mian4 bao1 !",
+          "de": "Sie isst gern Brot und trinkt gern Milch. In Deutschland gibt es sehr viel Brot!",
+          "lit": "Sie isst gern Brot, trinkt Milch. Deutschland hat sehr viel Brot!"
+        },
+        {
+          "id": "h1-pc02-14",
+          "who": "haoran",
+          "zh": "我想吃饺子。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "吃|chi1",
+            "饺子|jiao3 zi5"
+          ],
+          "spoken": "wo2/xiang3/chi1/jiao3 zi5 .",
+          "de": "Ich hätte Lust auf Jiaozi.",
+          "lit": "Ich möchte Jiaozi essen."
+        },
+        {
+          "id": "h1-pc02-15",
+          "who": "xinyi",
+          "zh": "我也想吃！你要几个？",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "想|xiang3",
+            "吃|chi1",
+            "你|ni3",
+            "要|yao4",
+            "几|ji3",
+            "个|ge4"
+          ],
+          "spoken": "wo2/ye2/xiang3/chi1 ! ni3/yao4/ji3/ge5 ?",
+          "de": "Ich auch! Wie viele willst du?",
+          "lit": "Ich möchte auch essen! Du willst wie viele?"
+        },
+        {
+          "id": "h1-pc02-16",
+          "who": "haoran",
+          "zh": "二十个！",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "er4/shi2/ge5 !",
+          "de": "Zwanzig!"
+        },
+        {
+          "id": "h1-pc02-17",
+          "who": "xinyi",
+          "zh": "二十个？我要十个。",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "我|wo3",
+            "要|yao4",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "er4/shi2/ge5 ? wo3/yao4/shi2/ge5 .",
+          "de": "Zwanzig? Ich nehme zehn."
+        },
+        {
+          "id": "h1-pc02-18",
+          "who": "haoran",
+          "zh": "我们去吃饺子！大家再见！",
+          "words": [
+            "我们|wo3 men5",
+            "去|qu4",
+            "吃|chi1",
+            "饺子|jiao3 zi5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "wo3 men5/qu4/chi1/jiao3 zi5 ! da4 jia1/zai4 jian4 !",
+          "de": "Wir gehen Jiaozi essen! Tschüss, alle zusammen!"
+        },
+        {
+          "id": "h1-pc02-19",
+          "who": "xinyi",
+          "zh": "再见！",
+          "words": [
+            "再见|zai4 jian4"
+          ],
+          "spoken": "zai4 jian4 !",
+          "de": "Tschüss!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was mag Haoran lieber, Reis oder Nudeln?",
+          "options": [
+            "Nudeln",
+            "Reis",
+            "beides gleich"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Xinyi zu Jiaozi und Baozi?",
+          "options": [
+            "Sie mag beide.",
+            "Sie mag nur Jiaozi.",
+            "Sie mag keins von beiden."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was isst und trinkt Lena gern?",
+          "options": [
+            "Brot und Milch",
+            "Reis und Tee",
+            "Jiaozi und Wasser"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Jiaozi möchte Haoran?",
+          "options": [
+            "zwanzig",
+            "zehn",
+            "zwei"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "id": "h1-pc03",
+      "title": "Teuer oder billig?",
+      "scene": "Haoran trägt etwas Neues, und Xinyi erzählt, wo sie ihre Kleidung kauft.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-pc03-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi."
+        },
+        {
+          "id": "h1-pc03-02",
+          "who": "haoran",
+          "zh": "我是浩然。大家好！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "大家|da4 jia1",
+            "好|hao3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . da4 jia1/hao3 !",
+          "de": "Ich bin Haoran. Hallo!"
+        },
+        {
+          "id": "h1-pc03-03",
+          "who": "xinyi",
+          "zh": "浩然，你的衣服很漂亮！是新的吗？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "的|de5",
+            "衣服|yi1 fu5",
+            "很|hen3",
+            "漂亮|piao4 liang5",
+            "是|shi4",
+            "新|xin1",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "hao4 ran2 , ni3/de5/yi1 fu5/hen3/piao4 liang5 ! shi4/xin1/de5/ma5 ?",
+          "de": "Haoran, was du anhast, sieht toll aus! Ist das neu?",
+          "lit": "Haoran, deine Kleidung ist sehr schön! Ist sie neu?"
+        },
+        {
+          "id": "h1-pc03-04",
+          "who": "haoran",
+          "zh": "是，是新的。好看吗？",
+          "words": [
+            "是|shi4",
+            "是|shi4",
+            "新|xin1",
+            "的|de5",
+            "好看|hao3 kan4",
+            "吗|ma5"
+          ],
+          "spoken": "shi4 , shi4/xin1/de5 . hao3 kan4/ma5 ?",
+          "de": "Ja, das ist neu. Sieht es gut aus?"
+        },
+        {
+          "id": "h1-pc03-05",
+          "who": "xinyi",
+          "zh": "非常好看！多少钱？",
+          "words": [
+            "非常|fei1 chang2",
+            "好看|hao3 kan4",
+            "多少|duo1 shao5",
+            "钱|qian2"
+          ],
+          "spoken": "fei1 chang2/hao3 kan4 ! duo1 shao5/qian2 ?",
+          "de": "Super! Was hat es gekostet?",
+          "lit": "Außerordentlich gut aussehend! Wie viel Geld?"
+        },
+        {
+          "id": "h1-pc03-06",
+          "who": "haoran",
+          "zh": "八百块。",
+          "words": [
+            "八|ba1",
+            "百|bai3",
+            "块|kuai4"
+          ],
+          "spoken": "ba1/bai3/kuai4 .",
+          "de": "Achthundert Yuan."
+        },
+        {
+          "id": "h1-pc03-07",
+          "who": "xinyi",
+          "zh": "八百块？太贵了！",
+          "words": [
+            "八|ba1",
+            "百|bai3",
+            "块|kuai4",
+            "太|tai4",
+            "贵|gui4",
+            "了|le5"
+          ],
+          "spoken": "ba1/bai3/kuai4 ? tai4/gui4/le5 !",
+          "de": "Achthundert? Das ist zu teuer!"
+        },
+        {
+          "id": "h1-pc03-08",
+          "who": "haoran",
+          "zh": "不贵！这件衣服很好。",
+          "words": [
+            "不|bu4",
+            "贵|gui4",
+            "这|zhe4",
+            "件|jian4",
+            "衣服|yi1 fu5",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "bu2/gui4 ! zhe4/jian4/yi1 fu5/hen2/hao3 .",
+          "de": "Gar nicht teuer! Das ist ein sehr gutes Teil.",
+          "lit": "Nicht teuer! Dieses Kleidungsstück ist sehr gut."
+        },
+        {
+          "id": "h1-pc03-09",
+          "who": "xinyi",
+          "zh": "我的衣服都很便宜。这件一百块。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "衣服|yi1 fu5",
+            "都|dou1",
+            "很|hen3",
+            "便宜|pian2 yi5",
+            "这|zhe4",
+            "件|jian4",
+            "一|yi1",
+            "百|bai3",
+            "块|kuai4"
+          ],
+          "spoken": "wo3/de5/yi1 fu5/dou1/hen3/pian2 yi5 . zhe4/jian4/yi4/bai3/kuai4 .",
+          "de": "Meine Sachen sind alle billig. Das hier hat hundert Yuan gekostet.",
+          "lit": "Meine Kleider sind alle sehr billig. Dieses Stück hundert Yuan."
+        },
+        {
+          "id": "h1-pc03-10",
+          "who": "haoran",
+          "zh": "一百块？你在哪儿买衣服？",
+          "words": [
+            "一|yi1",
+            "百|bai3",
+            "块|kuai4",
+            "你|ni3",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "买|mai3",
+            "衣服|yi1 fu5"
+          ],
+          "spoken": "yi4/bai3/kuai4 ? ni3/zai4/na2 r5/mai3/yi1 fu5 ?",
+          "de": "Hundert? Wo kaufst du deine Sachen?"
+        },
+        {
+          "id": "h1-pc03-11",
+          "who": "xinyi",
+          "zh": "学校后边有一些小店。那些店的衣服很便宜，也很好看。",
+          "words": [
+            "学校|xue2 xiao4",
+            "后|hou4",
+            "边|bian1",
+            "有|you3",
+            "一些|yi4 xie1",
+            "小|xiao3",
+            "店|dian4",
+            "那些|na4 xie1",
+            "店|dian4",
+            "的|de5",
+            "衣服|yi1 fu5",
+            "很|hen3",
+            "便宜|pian2 yi5",
+            "也|ye3",
+            "很|hen3",
+            "好看|hao3 kan4"
+          ],
+          "spoken": "xue2 xiao4/hou4/bian5/you3/yi4 xie1/xiao3/dian4 . na4 xie1/dian4/de5/yi1 fu5/hen3/pian2 yi5 , ye2/hen2/hao3 kan4 .",
+          "de": "Hinter der Uni gibt es ein paar kleine Läden. Die Sachen dort sind billig und sehen auch gut aus.",
+          "lit": "Hinter der Schule gibt es einige kleine Läden. Die Kleider jener Läden sind sehr billig, auch sehr schön."
+        },
+        {
+          "id": "h1-pc03-12",
+          "who": "haoran",
+          "zh": "我也想去！",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "想|xiang3",
+            "去|qu4"
+          ],
+          "spoken": "wo2/ye2/xiang3/qu4 !",
+          "de": "Da will ich auch hin!",
+          "lit": "Ich möchte auch hingehen!"
+        },
+        {
+          "id": "h1-pc03-13",
+          "who": "xinyi",
+          "zh": "星期天上午，我和丽娜去买东西。你也来吗？",
+          "words": [
+            "星期天|xing1 qi1 tian1",
+            "上午|shang4 wu3",
+            "我|wo3",
+            "和|he2",
+            "丽娜|li4 na4",
+            "去|qu4",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "你|ni3",
+            "也|ye3",
+            "来|lai2",
+            "吗|ma5"
+          ],
+          "spoken": "xing1 qi1 tian1/shang4 wu3 , wo3/he2/li4 na4/qu4/mai3/dong1 xi5 . ni2/ye3/lai2/ma5 ?",
+          "de": "Am Sonntagvormittag gehen Lena und ich einkaufen. Kommst du mit?",
+          "lit": "Sonntagvormittag gehen ich und Lena Sachen kaufen. Kommst du auch?"
+        },
+        {
+          "id": "h1-pc03-14",
+          "who": "haoran",
+          "zh": "好啊！我还想买一件新衣服。",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "我|wo3",
+            "还|hai2",
+            "想|xiang3",
+            "买|mai3",
+            "一|yi1",
+            "件|jian4",
+            "新|xin1",
+            "衣服|yi1 fu5"
+          ],
+          "spoken": "hao3/a5 ! wo3/hai2/xiang2/mai3/yi2/jian4/xin1/yi1 fu5 .",
+          "de": "Gern! Ich möchte noch ein neues Teil kaufen.",
+          "lit": "Gut! Ich möchte außerdem ein neues Kleidungsstück kaufen."
+        },
+        {
+          "id": "h1-pc03-15",
+          "who": "xinyi",
+          "zh": "你们呢？你们在哪儿买衣服？",
+          "words": [
+            "你们|ni3 men5",
+            "呢|ne5",
+            "你们|ni3 men5",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "买|mai3",
+            "衣服|yi1 fu5"
+          ],
+          "spoken": "ni3 men5/ne5 ? ni3 men5/zai4/na2 r5/mai3/yi1 fu5 ?",
+          "de": "Und ihr? Wo kauft ihr eure Kleidung?"
+        },
+        {
+          "id": "h1-pc03-16",
+          "who": "haoran",
+          "zh": "谢谢大家，再见！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "xie4 xie5/da4 jia1 , zai4 jian4 !",
+          "de": "Danke euch, tschüss!"
+        },
+        {
+          "id": "h1-pc03-17",
+          "who": "xinyi",
+          "zh": "再见！",
+          "words": [
+            "再见|zai4 jian4"
+          ],
+          "spoken": "zai4 jian4 !",
+          "de": "Tschüss!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viel hat Haorans neues Kleidungsstück gekostet?",
+          "options": [
+            "800 Yuan",
+            "100 Yuan",
+            "80 Yuan"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Xinyi zu dem Preis?",
+          "options": [
+            "Das ist zu teuer.",
+            "Das ist billig.",
+            "Das ist ein guter Preis."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo kauft Xinyi ihre Kleidung?",
+          "options": [
+            "in kleinen Läden hinter der Uni",
+            "im Supermarkt",
+            "in einem großen Geschäft in der Stadt"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann geht Xinyi mit Lena einkaufen?",
+          "options": [
+            "am Sonntagvormittag",
+            "am Samstagnachmittag",
+            "am Montagabend"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "id": "h1-pc04",
+      "title": "Wie war dein Wochenende?",
+      "scene": "Xinyi und Haoran erzählen, was sie am Samstag und Sonntag gemacht haben.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-pc04-01",
+          "who": "xinyi",
+          "zh": "大家好，我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen, ich bin Xinyi."
+        },
+        {
+          "id": "h1-pc04-02",
+          "who": "haoran",
+          "zh": "大家好，我是浩然。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/hao4 ran2 .",
+          "de": "Hallo zusammen, ich bin Haoran."
+        },
+        {
+          "id": "h1-pc04-03",
+          "who": "xinyi",
+          "zh": "浩然，星期六你做什么了？",
+          "words": [
+            "浩然|hao4 ran2",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "你|ni3",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2 , xing1 qi1/liu4/ni3/zuo4/shen2 me5/le5 ?",
+          "de": "Haoran, was hast du am Samstag gemacht?"
+        },
+        {
+          "id": "h1-pc04-04",
+          "who": "haoran",
+          "zh": "星期六我病了，在家睡觉。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "我|wo3",
+            "病|bing4",
+            "了|le5",
+            "在|zai4",
+            "家|jia1",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "xing1 qi1/liu4/wo3/bing4/le5 , zai4/jia1/shui4 jiao4 .",
+          "de": "Am Samstag war ich krank und habe zu Hause geschlafen.",
+          "lit": "Samstag bin ich krank geworden, schlafe zu Hause."
+        },
+        {
+          "id": "h1-pc04-05",
+          "who": "xinyi",
+          "zh": "你病了？我不知道！你现在怎么样？",
+          "words": [
+            "你|ni3",
+            "病|bing4",
+            "了|le5",
+            "我|wo3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "现在|xian4 zai4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ni3/bing4/le5 ? wo3/bu4/zhi1 dao4 ! ni3/xian4 zai4/zen3 me5 yang4 ?",
+          "de": "Du warst krank? Das wusste ich nicht! Wie geht es dir jetzt?",
+          "lit": "Du bist krank geworden? Ich weiß nicht! Du jetzt wie?"
+        },
+        {
+          "id": "h1-pc04-06",
+          "who": "haoran",
+          "zh": "现在好了。星期天我去医院看病了。",
+          "words": [
+            "现在|xian4 zai4",
+            "好|hao3",
+            "了|le5",
+            "星期天|xing1 qi1 tian1",
+            "我|wo3",
+            "去|qu4",
+            "医院|yi1 yuan4",
+            "看病|kan4 bing4",
+            "了|le5"
+          ],
+          "spoken": "xian4 zai4/hao3/le5 . xing1 qi1 tian1/wo3/qu4/yi1 yuan4/kan4 bing4/le5 .",
+          "de": "Jetzt geht es mir wieder gut. Am Sonntag war ich beim Arzt im Krankenhaus.",
+          "lit": "Jetzt (ist es) gut (geworden). Sonntag bin ich ins Krankenhaus gegangen, mich untersuchen lassen."
+        },
+        {
+          "id": "h1-pc04-07",
+          "who": "xinyi",
+          "zh": "你去哪家医院了？",
+          "words": [
+            "你|ni3",
+            "去|qu4",
+            "哪|na3",
+            "家|jia1",
+            "医院|yi1 yuan4",
+            "了|le5"
+          ],
+          "spoken": "ni3/qu4/na3/jia1/yi1 yuan4/le5 ?",
+          "de": "In welchem Krankenhaus warst du?"
+        },
+        {
+          "id": "h1-pc04-08",
+          "who": "haoran",
+          "zh": "保罗的医院。我在医院看见保罗了，他正在工作。",
+          "words": [
+            "保罗|bao3 luo2",
+            "的|de5",
+            "医院|yi1 yuan4",
+            "我|wo3",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "看见|kan4 jian4",
+            "保罗|bao3 luo2",
+            "了|le5",
+            "他|ta1",
+            "正在|zheng4 zai4",
+            "工作|gong1 zuo4"
+          ],
+          "spoken": "bao3 luo2/de5/yi1 yuan4 . wo3/zai4/yi1 yuan4/kan4 jian4/bao3 luo2/le5 , ta1/zheng4 zai4/gong1 zuo4 .",
+          "de": "In dem Krankenhaus, in dem Paul arbeitet. Ich habe ihn dort gesehen, er war gerade bei der Arbeit.",
+          "lit": "Pauls Krankenhaus. Ich habe im Krankenhaus Paul gesehen, er arbeitete gerade."
+        },
+        {
+          "id": "h1-pc04-09",
+          "who": "xinyi",
+          "zh": "星期天保罗也工作吗？",
+          "words": [
+            "星期天|xing1 qi1 tian1",
+            "保罗|bao3 luo2",
+            "也|ye3",
+            "工作|gong1 zuo4",
+            "吗|ma5"
+          ],
+          "spoken": "xing1 qi1 tian1/bao3 luo2/ye3/gong1 zuo4/ma5 ?",
+          "de": "Paul arbeitet auch am Sonntag?"
+        },
+        {
+          "id": "h1-pc04-10",
+          "who": "haoran",
+          "zh": "是啊，医生很忙。你呢？你星期天做什么了？",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "医生|yi1 sheng1",
+            "很|hen3",
+            "忙|mang2",
+            "你|ni3",
+            "呢|ne5",
+            "你|ni3",
+            "星期天|xing1 qi1 tian1",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "shi4/a5 , yi1 sheng1/hen3/mang2 . ni3/ne5 ? ni3/xing1 qi1 tian1/zuo4/shen2 me5/le5 ?",
+          "de": "Ja, Ärzte haben viel zu tun. Und du? Was hast du am Sonntag gemacht?",
+          "lit": "Ja, Ärzte sind sehr beschäftigt. …"
+        },
+        {
+          "id": "h1-pc04-11",
+          "who": "xinyi",
+          "zh": "我和丽娜去看电影了。",
+          "words": [
+            "我|wo3",
+            "和|he2",
+            "丽娜|li4 na4",
+            "去|qu4",
+            "看|kan4",
+            "电影|dian4 ying3",
+            "了|le5"
+          ],
+          "spoken": "wo3/he2/li4 na4/qu4/kan4/dian4 ying3/le5 .",
+          "de": "Lena und ich waren im Kino.",
+          "lit": "Ich und Lena sind einen Film sehen gegangen."
+        },
+        {
+          "id": "h1-pc04-12",
+          "who": "haoran",
+          "zh": "电影怎么样？",
+          "words": [
+            "电影|dian4 ying3",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "dian4 ying2/zen3 me5 yang4 ?",
+          "de": "Wie war der Film?"
+        },
+        {
+          "id": "h1-pc04-13",
+          "who": "xinyi",
+          "zh": "我觉得很好看。丽娜懂了一半。",
+          "words": [
+            "我|wo3",
+            "觉得|jue2 de5",
+            "很|hen3",
+            "好看|hao3 kan4",
+            "丽娜|li4 na4",
+            "懂|dong3",
+            "了|le5",
+            "一半|yi2 ban4"
+          ],
+          "spoken": "wo3/jue2 de5/hen2/hao3 kan4 . li4 na4/dong3/le5/yi2 ban4 .",
+          "de": "Ich fand ihn sehr gut. Lena hat die Hälfte verstanden.",
+          "lit": "Ich finde, sehr sehenswert. Lena hat die Hälfte verstanden."
+        },
+        {
+          "id": "h1-pc04-14",
+          "who": "haoran",
+          "zh": "一半也很好！",
+          "words": [
+            "一半|yi2 ban4",
+            "也|ye3",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "yi2 ban4/ye2/hen2/hao3 !",
+          "de": "Die Hälfte ist doch auch gut!",
+          "lit": "Die Hälfte ist auch sehr gut!"
+        },
+        {
+          "id": "h1-pc04-15",
+          "who": "xinyi",
+          "zh": "是啊！她的汉语很好。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "她|ta1",
+            "的|de5",
+            "汉语|han4 yu3",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "shi4/a5 ! ta1/de5/han4 yu3/hen2/hao3 .",
+          "de": "Stimmt! Ihr Chinesisch ist sehr gut."
+        },
+        {
+          "id": "h1-pc04-16",
+          "who": "haoran",
+          "zh": "你们呢？星期六和星期天，你们做什么了？",
+          "words": [
+            "你们|ni3 men5",
+            "呢|ne5",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "和|he2",
+            "星期天|xing1 qi1 tian1",
+            "你们|ni3 men5",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "ni3 men5/ne5 ? xing1 qi1/liu4/he2/xing1 qi1 tian1 , ni3 men5/zuo4/shen2 me5/le5 ?",
+          "de": "Und ihr? Was habt ihr am Samstag und Sonntag gemacht?"
+        },
+        {
+          "id": "h1-pc04-17",
+          "who": "xinyi",
+          "zh": "谢谢大家！再见！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "xie4 xie5/da4 jia1 ! zai4 jian4 !",
+          "de": "Danke euch! Tschüss!"
+        },
+        {
+          "id": "h1-pc04-18",
+          "who": "haoran",
+          "zh": "再见！",
+          "words": [
+            "再见|zai4 jian4"
+          ],
+          "spoken": "zai4 jian4 !",
+          "de": "Tschüss!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was war am Samstag mit Haoran?",
+          "options": [
+            "Er war krank.",
+            "Er hat gearbeitet.",
+            "Er war im Kino."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wen hat Haoran im Krankenhaus gesehen?",
+          "options": [
+            "Paul",
+            "Lena",
+            "Herrn Wang"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was haben Xinyi und Lena am Sonntag gemacht?",
+          "options": [
+            "Sie waren im Kino.",
+            "Sie waren einkaufen.",
+            "Sie haben Jiaozi gegessen."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viel hat Lena vom Film verstanden?",
+          "options": [
+            "die Hälfte",
+            "alles",
+            "fast nichts"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    }
+  ]
+}
