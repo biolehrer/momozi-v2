@@ -404,9 +404,9 @@ const TEXT_KINDS: Readonly<Record<TextKind, { name: string; file: string }>> = {
 /**
  * Form eines Texts: Titel und Szene, Sprecher (chinesischer und deutscher Name, Stimme), Zeilen wie Sätze, mindestens
  * eine Verständnisfrage mit 2 bis 4 verschiedenen Antworten. Im Gespräch und im Podcast spricht jede Zeile jemand aus
- * `speakers`; das Gespräch hat mindestens zwei Sprecher und optional die Rolle der Lernenden (`role`). Ob die Wörter
- * bekannt sind, prüft checkCourse an der Stelle des Knotens im Pfad; dass Geschichten ohne Sprecher auskommen,
- * storyRoleNotes.
+ * `speakers`; das Gespräch hat mindestens zwei Sprecher und optional die Rolle der Lernenden (`role`). Die Geschichte
+ * ist reiner Erzähltext: keine Sprecher, keine Zeile mit `who` (Dialoge gehören ins Gespräch). Ob die Wörter bekannt
+ * sind, prüft checkCourse an der Stelle des Knotens im Pfad.
  */
 function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>, today: string): Problems {
   const p: Problems = [...unknownFields(o, TEXT_FIELDS), ...idProblems(o.id)]
@@ -431,6 +431,7 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
     const n = Object.keys(speakers).length
     if (kind === 'podcast' && !n) p.push('speakers: ein Podcast braucht Sprecher')
     if (kind === 'gespraech' && n < 2) p.push('speakers: ein Gespräch braucht mindestens zwei Sprecher')
+    if (kind === 'geschichte' && n) p.push('speakers: eine Geschichte hat keine Sprecher (speakers: {}, Dialoge gehören ins Gespräch)')
   }
   const spoken = new Set<string>()
   const lineIds = new Set<string>()
@@ -444,8 +445,10 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
         if (lineIds.has(line.id)) p.push(`${w}: id doppelt`)
         lineIds.add(line.id)
       }
-      if (line.who === undefined) {
-        if (kind !== 'geschichte') p.push(`${w}: who fehlt (im ${TEXT_KINDS[kind].name} spricht jede Zeile jemand aus speakers)`)
+      if (kind === 'geschichte') {
+        if (line.who !== undefined) p.push(`${w}: who gibt es in der Geschichte nicht (sie hat nur den Erzähler, Dialoge gehören ins Gespräch)`)
+      } else if (line.who === undefined) {
+        p.push(`${w}: who fehlt (im ${TEXT_KINDS[kind].name} spricht jede Zeile jemand aus speakers)`)
       } else if (typeof line.who !== 'string' || !speakers || !Object.hasOwn(speakers, line.who)) {
         p.push(`${w}: who „${String(line.who)}“ steht nicht in speakers`)
       } else spoken.add(line.who)
@@ -472,19 +475,6 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
     })
   if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
   return p
-}
-
-/**
- * Geschichten sind reiner Erzähltext: keine Sprecher, keine Zeile mit `who` (Dialoge gehören ins Gespräch). Vorerst
- * nur ein Hinweis, weil die ersten Geschichten noch Sprecher haben; wird zum Fehler, sobald sie umgeschrieben sind.
- */
-export function storyRoleNotes(o: Obj): string[] {
-  const out: string[] = []
-  if (isObj(o.speakers) && Object.keys(o.speakers).length) out.push('Geschichte mit Sprechern (speakers sollte leer sein, Dialoge gehören ins Gespräch)')
-  const lines = Array.isArray(o.lines) ? o.lines.filter(isObj) : []
-  const withWho = lines.filter((l) => l.who !== undefined).length
-  if (withWho) out.push(`${withWho} ${withWho === 1 ? 'Zeile' : 'Zeilen'} mit who (Geschichten haben nur den Erzähler)`)
-  return out
 }
 
 /** Form der Teile einer Lektion: Liste von Objekten mit den Listen aus PART_LISTS, kein Teil leer */
@@ -720,7 +710,6 @@ export function checkCourse(input: CourseInput): CourseReport {
         if (!isObj(o)) return c.one(`${file} #${i + 1}`, 'kein Text')
         const where = `${file} ${typeof o.id === 'string' ? o.id : `#${i + 1}`}`
         c.add(where, checkTextForm(o, kind, words, today))
-        if (kind === 'geschichte') notes.push(...storyRoleNotes(o).map((x) => `${where}: ${x}`))
         if (typeof o.id !== 'string') return
         if (texts.has(o.id)) return c.one(where, `id doppelt (auch in ${texts.get(o.id)!.file})`)
         texts.set(o.id, { t: o as unknown as ReadingText, file, kind, level: lv.level })
