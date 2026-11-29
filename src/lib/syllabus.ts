@@ -51,7 +51,7 @@ function lessonEntry(l: PathLesson, words: ReadonlyMap<string, unknown>, grammar
     if (ws.length) facts.push(count(ws.length, 'neues Wort', 'neue Wörter'))
     if (gs.length > culture) facts.push(count(gs.length - culture, 'Grammatikpunkt', 'Grammatikpunkte'))
     if (culture) facts.push(count(culture, 'Kultur-Einschub', 'Kultur-Einschübe'))
-  } else facts.push(l.kind === 'test' ? 'Test' : 'Wiederholung')
+  } else facts.push(l.kind === 'test' ? 'Abschlusstest' : 'Test')
   const parts = partCount(l)
   if (parts > 1) facts.push(count(parts, 'Teil', 'Teile'))
   return { lesson: l, words: ws, grammar: gs, facts }

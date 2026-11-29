@@ -88,6 +88,28 @@ export type SentencePart =
   | { kind: 'word'; key: string; index: number; word?: Word; chars: SentenceChar[] }
   | { kind: 'punct'; text: string }
 
+/** öffnende Satzzeichen: Sie enden keine Zeile (wrapGroups) */
+const OPENING_PUNCT = new Set([...'“‘《（「『'])
+
+/**
+ * Teile eines Satzes zu Gruppen, die beim Umbrechen zusammenbleiben (wie im Chinesischen üblich): Satzzeichen beginnen
+ * keine Zeile, sie hängen am Wort davor; öffnende Anführungszeichen und Klammern enden keine, sie hängen am Wort danach.
+ */
+export function wrapGroups(parts: readonly SentencePart[]): SentencePart[][] {
+  const groups: SentencePart[][] = []
+  let open: SentencePart[] = []
+  for (const p of parts) {
+    if (p.kind === 'punct' && OPENING_PUNCT.has(p.text)) open.push(p)
+    else if (p.kind === 'punct' && groups.length && !open.length) groups[groups.length - 1].push(p)
+    else {
+      groups.push([...open, p])
+      open = []
+    }
+  }
+  if (open.length) groups.push(open)
+  return groups
+}
+
 /**
  * Satz für die Anzeige zerlegen: Wörter (mit Anzeige-Pinyin je Zeichen) und Satzzeichen in der Reihenfolge von zh.
  * `lookup` liefert das Wort zu einem Schlüssel (HSK-Liste oder Zusatzwörter).

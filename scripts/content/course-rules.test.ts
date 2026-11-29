@@ -105,11 +105,12 @@ describe('isPermutationOf', () => {
 
 // --- ein kleiner, korrekter Kurs, den die Tests gezielt kaputt machen
 interface Course {
-  lessons: { level: number; units: { id: string; title: string; lessons: Record<string, unknown>[] }[] }
+  lessons: { level: number; units: { id: string; title: string; icon?: unknown; lessons: Record<string, unknown>[] }[] }
   sentences: { level: number; sentences: Record<string, unknown>[] }
   grammar: { level: number; grammar: Record<string, unknown>[] }
   extra: { reviewed?: unknown; words: Record<string, unknown>[] }
   stories?: { level: number; stories: Text[] }
+  conversations?: { level: number; conversations: Text[] }
   podcasts?: { level: number; podcasts: Text[] }
 }
 type Text = Record<string, unknown> & { speakers: Record<string, Record<string, unknown>>; lines: Record<string, unknown>[]; questions: Record<string, unknown>[] }
@@ -201,6 +202,7 @@ function inputOf(c: Course, today = TODAY, extraExceptions?: unknown, partRules 
         sentences: { file: 'content/hsk1/sentences.json', data: c.sentences },
         grammar: { file: 'content/hsk1/grammar.json', data: c.grammar },
         ...(c.stories && { stories: { file: 'content/hsk1/stories.json', data: c.stories } }),
+        ...(c.conversations && { conversations: { file: 'content/hsk1/conversations.json', data: c.conversations } }),
         ...(c.podcasts && { podcasts: { file: 'content/hsk1/podcasts.json', data: c.podcasts } }),
       },
     ],
@@ -245,6 +247,16 @@ describe('checkCourse', () => {
     c = course()
     lesson(c, 0).kind = 'neu2'
     expectProblem(c, 'kind muss')
+  })
+
+  it('Symbol einer Einheit: optional, nur Symbole aus src/lib/icons.ts', () => {
+    const c = course()
+    c.lessons.units[0].icon = 'bowl'
+    expect(run(c).problems).toEqual([])
+    c.lessons.units[0].icon = 'schale'
+    expectProblem(c, 'icon: Symbol „schale“ gibt es nicht')
+    c.lessons.units[0].icon = 'toString'
+    expectProblem(c, 'icon: Symbol „toString“ gibt es nicht')
   })
 
   it('Szene: optional, deutscher Text, höchstens 100 Zeichen', () => {
@@ -564,7 +576,8 @@ describe('checkCourse', () => {
   })
 })
 
-// --- Training, Geschichte und Podcast: weitere Knoten im Pfad, Texte in stories.json und podcasts.json
+// --- Training, Geschichte, Gespräch und Podcast: weitere Knoten im Pfad, Texte in stories.json, conversations.json und
+// podcasts.json
 function withNodes(c = course()): Course {
   c.lessons.units[0].lessons.splice(
     2,
@@ -572,6 +585,7 @@ function withNodes(c = course()): Course {
     { id: 'h1-tr01', kind: 'training', title: 'Training', goal: 'Du übst, was du bisher gelernt hast.', reviewed: R },
     { id: 'h1-st01', kind: 'geschichte', title: 'Der erste Tag', goal: 'Du liest eine kurze Geschichte.', reviewed: R },
     { id: 'h1-pc01', kind: 'podcast', title: 'Bist du Lehrer?', goal: 'Du verstehst ein kurzes Gespräch.', reviewed: R },
+    { id: 'h1-cv01', kind: 'gespraech', title: 'Im Kurs', goal: 'Du sprichst mit der Lehrerin.', reviewed: R },
   )
   c.stories = {
     level: 1,
@@ -587,6 +601,27 @@ function withNodes(c = course()): Course {
           { id: 'h1-st01-03', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.', note: 'Paul spricht weiter.' },
         ],
         questions: [{ at: 'h1-st01-03', q: 'Ist Paul Lehrer?', options: ['Ja', 'Nein'], answer: 1 }],
+        reviewed: R,
+      },
+    ],
+  }
+  c.conversations = {
+    level: 1,
+    conversations: [
+      {
+        id: 'h1-cv01',
+        title: 'Im Kurs',
+        scene: 'Paul spricht mit der Lehrerin.',
+        speakers: {
+          a: { name: '老师', de: 'die Lehrerin', voice: 'f' },
+          b: { name: '保罗', de: 'Paul', voice: 'm' },
+        },
+        role: 'b',
+        lines: [
+          { id: 'h1-cv01-01', who: 'a', zh: '你是老师吗？', words: ['你|ni3', '是|shi4', '老师|lao3 shi1', '吗|ma5'], spoken: 'ni3/shi4/lao3 shi1/ma5 ?', de: 'Bist du Lehrer?' },
+          { id: 'h1-cv01-02', who: 'b', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.' },
+        ],
+        questions: [{ q: 'Ist Paul Lehrer?', options: ['Nein', 'Ja'], answer: 0 }],
         reviewed: R,
       },
     ],
@@ -619,14 +654,15 @@ function withNodes(c = course()): Course {
 const entry = (c: Course, id: string) => c.lessons.units[0].lessons.find((l) => l.id === id)!
 const story = (c: Course) => c.stories!.stories[0]
 const podcast = (c: Course) => c.podcasts!.podcasts[0]
+const conversation = (c: Course) => c.conversations!.conversations[0]
 const node = (id: string, kind: string) => ({ id, kind, title: 'Noch einmal', goal: 'Du übst weiter.', reviewed: R })
 
-describe('Training, Geschichte und Podcast', () => {
+describe('Training, Geschichte, Gespräch und Podcast', () => {
   it('ein korrekter Kurs mit weiteren Knoten besteht', () => {
     const r = run(withNodes())
     expect(r.problems).toEqual([])
     expect(r.notes.join(' ')).not.toContain('ohne Prüfvermerk')
-    expect(r.summary).toBe('3 Lektionen in 1 Einheiten, 5 Sätze, 1 Grammatikpunkte, 5 Zusatzwörter, 1 Training, 1 Geschichte, 1 Podcast')
+    expect(r.summary).toBe('3 Lektionen in 1 Einheiten, 5 Sätze, 1 Grammatikpunkte, 5 Zusatzwörter, 1 Training, 1 Geschichte, 1 Gespräch, 1 Podcast')
   })
 
   it('Knoten: keine eigenen Listen, Lernziel Pflicht, IDs eindeutig neben den Lektionen', () => {
@@ -644,7 +680,7 @@ describe('Training, Geschichte und Podcast', () => {
     expectProblem(c, 'h1-l01: id doppelt')
     c = withNodes()
     entry(c, 'h1-tr01').kind = 'trainieren'
-    expectProblem(c, 'kind muss neu, wiederholung, test, training, geschichte, podcast sein')
+    expectProblem(c, 'kind muss neu, wiederholung, test, training, geschichte, gespraech, podcast sein')
   })
 
   it('Training nur, wenn es seit dem letzten Training oder Test neuen Stoff gibt', () => {
@@ -668,6 +704,9 @@ describe('Training, Geschichte und Podcast', () => {
     c = withNodes()
     entry(c, 'h1-pc01').kind = 'geschichte'
     expectProblem(c, '„h1-pc01“ steht in content/hsk1/podcasts.json, der Knoten ist aber „geschichte“')
+    c = withNodes()
+    entry(c, 'h1-cv01').id = 'h1-cv02'
+    expectProblem(c, 'h1-cv02: Gespräch „h1-cv02“ steht nicht in conversations.json')
     c = withNodes()
     c.lessons.units[0].lessons.push(node('h1-st01', 'geschichte'))
     expectProblem(c, 'h1-st01: id doppelt')
@@ -725,6 +764,42 @@ describe('Training, Geschichte und Podcast', () => {
     expectProblem(c, 'ein Podcast braucht Sprecher')
   })
 
+  it('Gespräch: mindestens zwei Sprecher, jede Zeile mit who, Rolle der Lernenden aus speakers', () => {
+    let c = withNodes()
+    delete conversation(c).lines[0].who
+    expectProblem(c, 'Zeile h1-cv01-01: who fehlt (im Gespräch spricht jede Zeile jemand aus speakers)')
+    c = withNodes()
+    conversation(c).speakers = { b: conversation(c).speakers.b }
+    for (const line of conversation(c).lines) line.who = 'b'
+    expectProblem(c, 'speakers: ein Gespräch braucht mindestens zwei Sprecher')
+    c = withNodes()
+    conversation(c).role = 'c'
+    expectProblem(c, 'role „c“ steht nicht in speakers')
+    c = withNodes()
+    conversation(c).speakers.c = { name: '老师', de: 'ein Lehrer', voice: 'm' }
+    conversation(c).role = 'c'
+    expectProblem(c, 'role „c“ spricht in keiner Zeile')
+    c = withNodes()
+    delete conversation(c).role
+    expect(run(c).problems).toEqual([])
+    c = withNodes()
+    story(c).role = 'paul'
+    expectProblem(c, 'h1-st01: role gibt es nur im Gespräch')
+  })
+
+  it('Geschichte: Sprecher und who melden vorerst nur einen Hinweis (Geschichten sind Erzähltext)', () => {
+    let r = run(withNodes())
+    expect(r.problems).toEqual([])
+    expect(r.notes).toContain('content/hsk1/stories.json h1-st01: Geschichte mit Sprechern (speakers sollte leer sein, Dialoge gehören ins Gespräch)')
+    expect(r.notes).toContain('content/hsk1/stories.json h1-st01: 2 Zeilen mit who (Geschichten haben nur den Erzähler)')
+    const c = withNodes()
+    story(c).speakers = {}
+    for (const line of story(c).lines) delete line.who
+    r = run(c)
+    expect(r.problems).toEqual([])
+    expect(r.notes.join('\n')).not.toContain('stories.json h1-st01')
+  })
+
   it('Fragen: mindestens eine, 2 bis 4 verschiedene Antworten, gültige Lösung, Bezug auf eine eigene Zeile', () => {
     let c = withNodes()
     story(c).questions = []
@@ -774,6 +849,9 @@ describe('Training, Geschichte und Podcast', () => {
     c = withNodes()
     c.stories = { level: 1 } as unknown as Course['stories']
     expectProblem(c, 'stories.json: erwartet { level, stories: [...] }')
+    c = withNodes()
+    c.conversations = { level: 1 } as unknown as Course['conversations']
+    expectProblem(c, 'conversations.json: erwartet { level, conversations: [...] }')
   })
 
   it('Prüfvermerk: ohne Vermerk nur ein Hinweis, geprüft setzt Geprüftes voraus', () => {
@@ -785,7 +863,7 @@ describe('Training, Geschichte und Podcast', () => {
     delete entry(c, 'h1-st01').reviewed
     r = run(c)
     expect(r.problems).toEqual([])
-    expect(r.notes).toContain('2 Trainings, Geschichten oder Podcasts ohne Prüfvermerk: h1-tr01, h1-st01')
+    expect(r.notes).toContain('2 Trainings, Geschichten, Gespräche oder Podcasts ohne Prüfvermerk: h1-tr01, h1-st01')
     c = withNodes()
     story(c).reviewed = { by: 'Claude', date: '2026-11-29' }
     expectProblem(c, 'liegt in der Zukunft')

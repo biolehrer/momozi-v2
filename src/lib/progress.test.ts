@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { buildPath, isReviewed, knownBefore, sentencesBefore, type LessonFile, type Lesson } from './content'
-import { currentLevel, finishPart, lessonStates, lessonXp, levelSummaries, partsDone } from './progress'
+import { buildNodes, buildPath, isReviewed, knownBefore, sentencesBefore, type LessonFile, type Lesson, type PathNodeEntry } from './content'
+import { currentLevel, finishPart, lessonStates, lessonXp, levelSummaries, partsDone, stepStates } from './progress'
 import type { LessonProgress } from './types'
 
 const R = { by: 'Claude', date: '2026-11-28' }
@@ -136,5 +136,65 @@ describe('Teile einer Lektion', () => {
     expect(a).toMatchObject({ xp: 20, fresh: true, complete: true })
     expect(a.record.doneAt).toBe(100)
     expect(finishPart(a.record, one, 'mix', 200)).toMatchObject({ xp: 10, fresh: false })
+  })
+})
+
+describe('Schritte im Pfad: Lektionen und Knoten', () => {
+  const steps = [{ id: 'l1' }, { id: 'l2' }, { id: 't1' }, { id: 'pc1', soon: true }, { id: 'l3' }, { id: 'l4' }]
+
+  it('dran ist der erste offene Schritt hinter dem letzten geschafften, Knoten ohne Inhalt halten nichts auf', () => {
+    expect(stepStates(steps, new Set())).toEqual(['current', 'locked', 'locked', 'soon', 'locked', 'locked'])
+    expect(stepStates(steps, new Set(['l1', 'l2', 't1']))).toEqual(['done', 'done', 'done', 'soon', 'current', 'locked'])
+  })
+
+  it('davor Ausgelassenes bleibt frei (etwa ein Training, das es beim Lernen noch nicht gab)', () => {
+    expect(stepStates(steps, new Set(['l1', 'l2', 'l3']))).toEqual(['done', 'done', 'open', 'soon', 'done', 'current'])
+  })
+
+  it('Testmodus: alles frei, was es gibt', () => {
+    expect(stepStates(steps, new Set(['l1']), true)).toEqual(['done', 'current', 'open', 'soon', 'open', 'open'])
+  })
+
+  it('alles geschafft: nichts mehr dran', () => {
+    expect(stepStates(steps, new Set(['l1', 'l2', 't1', 'l3', 'l4']))).not.toContain('current')
+  })
+})
+
+describe('XP für Knoten', () => {
+  const files: LessonFile[] = [
+    {
+      level: 1,
+      units: [
+        {
+          id: 'u1',
+          title: 'Eins',
+          lessons: [
+            lesson('l1'),
+            { id: 't1', kind: 'training', title: 'Training', reviewed: R },
+            { id: 'st1', kind: 'geschichte', title: 'Geschichte', reviewed: R },
+            { id: 'cv1', kind: 'gespraech', title: 'Gespräch', reviewed: R },
+            { id: 'pc1', kind: 'podcast', title: 'Podcast', reviewed: R },
+          ],
+        },
+      ],
+    },
+  ]
+  const path = buildPath(files)
+  const nodes: PathNodeEntry[] = buildNodes(files, path).map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
+  const done = (id: string): [string, LessonProgress] => [id, { lessonId: id, level: 1, xp: 10, doneAt: 1, lastAt: 1, count: 1 }]
+
+  it('Training, Geschichte und Gespräch zählen zur Stufe, ein Podcast ohne Aufnahme nicht', () => {
+    expect(levelSummaries(path, new Map(), [1], nodes)[0]).toEqual({ level: 1, lessons: 1, done: 0, xp: 0, maxXp: 40 })
+    expect(levelSummaries(path, new Map([done('l1'), done('st1'), done('cv1')]), [1], nodes)[0]).toEqual({ level: 1, lessons: 1, done: 1, xp: 30, maxXp: 40 })
+    // ohne Knoten wie bisher
+    expect(levelSummaries(path, new Map([done('l1')]), [1])[0]).toEqual({ level: 1, lessons: 1, done: 1, xp: 10, maxXp: 10 })
+  })
+
+  it('ein Knoten ist ein Teil: beim ersten Mal volle XP, danach halbe', () => {
+    const cv = nodes.find((n) => n.id === 'cv1')!
+    const first = finishPart(undefined, cv, 0, 100)
+    expect(first).toMatchObject({ xp: 10, fresh: true, complete: true })
+    expect(finishPart(first.record, cv, 0, 200)).toMatchObject({ xp: 5, fresh: false })
+    expect(lessonXp('gespraech', false)).toBe(10)
   })
 })

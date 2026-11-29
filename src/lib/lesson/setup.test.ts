@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { buildPath, type Lesson, type LessonFile, type Sentence } from '../content'
+import { buildPath, type GrammarPoint, type Lesson, type LessonFile, type Sentence } from '../content'
 import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
 import { itemsOf, type Exercise } from './exercises'
-import { planForLesson, planForReview, splitItems, type CourseIndex } from './setup'
+import { planForLesson, planForReview, planForTraining, splitItems, type CourseIndex } from './setup'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
@@ -219,5 +219,36 @@ describe('Übungsrunde zusammenstellen', () => {
 
   it('splitItems trennt Wörter und Sätze', () => {
     expect(splitItems([item('w:a|a1', 0), item('s:x', 0), item('w:b|b1', 0)], (id) => id !== 'w:b|b1')).toEqual({ words: ['a|a1'], sentences: ['x'] })
+  })
+})
+
+describe('Training', () => {
+  const allowed = new Set(['w:你好|ni3 hao3', 'w:你|ni3', 'w:好|hao3', 'w:我|wo3', 'w:是|shi4', 'w:老师|lao3 shi1', 'w:学生|xue2 sheng1', 's:s1', 's:s2', 's:s3'])
+
+  it('übt nur Wörter und Sätze der trainierten Lektionen, Wörter und Sätze gemischt', () => {
+    for (const seed of [1, 2, 3]) {
+      const plan = planForTraining(course, course.path.slice(0, 2), audio, seed)
+      const ids = new Set(plan.flatMap(itemsOf))
+      expect([...ids].filter((id) => !allowed.has(id))).toEqual([])
+      expect(plan.some((e) => itemsOf(e).some((id) => id.startsWith('w:')))).toBe(true)
+      expect(plan.some((e) => itemsOf(e).some((id) => id.startsWith('s:')))).toBe(true)
+    }
+  })
+
+  it('je Grammatikpunkt kommt ein Lernsatz zum Bauen sicher vor', () => {
+    const g1 = { id: 'g1', title: 'Sätze mit 是', examples: ['s2', 's3'] } as unknown as GrammarPoint
+    const withGrammar: CourseIndex = {
+      ...course,
+      path: buildPath([{ ...files[0], units: [{ ...files[0].units[0], lessons: files[0].units[0].lessons.map((l) => (l.id === 'l2' ? { ...(l as Lesson), grammar: ['g1'] } : l)) }, files[0].units[1]] }]),
+      grammar: new Map([['g1', g1]]),
+    }
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const plan = planForTraining(withGrammar, withGrammar.path.slice(0, 2), audio, seed)
+      expect(plan.some((e) => e.kind === 'build' && e.id === 's2')).toBe(true)
+    }
+  })
+
+  it('ohne Lektionen: nichts zu üben', () => {
+    expect(planForTraining(course, [], audio, 1)).toEqual([])
   })
 })

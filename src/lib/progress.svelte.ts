@@ -1,7 +1,7 @@
 // Lernstand im Lernpfad: geschaffte Teile und abgeschlossene Lektionen, Lernkartei (wie sicher Wörter und Sätze
 // sitzen) und Lernprotokoll – alles in IndexedDB (lib/db.ts). Die Rechenlogik steht in progress.ts und memory.ts.
 // Prototyp: Der Lernstand darf bei größeren Umbauten verloren gehen.
-import type { PathLesson } from './content'
+import type { PathLesson, PathNodeEntry } from './content'
 import { db } from './db'
 import { isDue, rememberResult, type ItemId, type MemoryItem } from './memory'
 import { finishPart, REVIEW_XP, type PartResult } from './progress'
@@ -93,6 +93,13 @@ async function save(r: RoundResult, activity: Omit<Activity, 'at' | 'correct' | 
 export async function finishLesson(lesson: PathLesson, part: number | 'mix', r: RoundResult): Promise<PartResult> {
   const res = finishPart(lessons.get(lesson.id), lesson, part, Date.now())
   await save(r, { kind: 'lektion', lessonId: lesson.id, xp: res.xp }, res.record)
+  return res
+}
+
+/** Training, Geschichte oder Gespräch abgeschlossen: wie eine Lektion mit einem Teil (beim ersten Mal volle XP) */
+export async function finishNode(node: PathNodeEntry, r: RoundResult): Promise<PartResult> {
+  const res = finishPart(lessons.get(node.id), node, 0, Date.now())
+  await save(r, { kind: 'lektion', lessonId: node.id, xp: res.xp }, res.record)
   return res
 }
 

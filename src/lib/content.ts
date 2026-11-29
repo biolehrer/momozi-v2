@@ -2,11 +2,13 @@
 // deshalb nur abstreifbares TypeScript und Importe mit Endung .ts.
 //
 // Ablage im Repo (je HSK-Stufe ein Ordner, je Inhaltsart eine Datei):
-//   content/hsk1/lessons.json    Einheiten und Lektionen in Pfad-Reihenfolge, dazu Training, Geschichte und Podcast
-//   content/hsk1/sentences.json  Sätze
-//   content/hsk1/grammar.json    Grammatikpunkte
-//   content/hsk1/stories.json    Geschichten (Lesetexte mit Fragen), optional
-//   content/hsk1/podcasts.json   Podcasts (Dialoge mit Fragen, Aufnahme folgt), optional
+//   content/hsk1/lessons.json        Einheiten und Lektionen in Pfad-Reihenfolge, dazu Training, Geschichte, Gespräch
+//                                    und Podcast
+//   content/hsk1/sentences.json      Sätze
+//   content/hsk1/grammar.json        Grammatikpunkte
+//   content/hsk1/stories.json        Geschichten (Erzähltexte mit Fragen), optional
+//   content/hsk1/conversations.json  Gespräche (Rollenspiele im Alltag mit Fragen), optional
+//   content/hsk1/podcasts.json       Podcasts (Dialoge zum Hören mit Fragen, Aufnahme folgt), optional
 //   content/extra-words.json     Wörter außerhalb der HSK-Listen (Namen, Länder …), Form wie HSK-Wörter plus Art (k)
 // Wörter werden überall mit ihrem Schlüssel angegeben (wordKey in types.ts: "你好|ni3 hao3").
 // Kurzfassung mit Beispielen: README, Abschnitt „Lerninhalte“.
@@ -88,11 +90,15 @@ export type Part = Required<LessonPart> & { drills: Drill[] }
 
 /**
  * Weitere Knoten im Pfad, ohne eigene Listen. training: übt den Stoff seit dem letzten Training oder Test, die App
- * stellt die Übungen zusammen. geschichte: Lesetext mit Fragen (stories.json). podcast: Dialog zum Hören mit Fragen
- * (podcasts.json; bis zur Aufnahme nur als Platzhalter). Geschichte und Podcast tragen die id ihres Texts.
+ * stellt die Übungen zusammen. geschichte: Erzähltext mit Fragen, ohne Sprecher (stories.json). gespraech:
+ * Rollenspiel im Alltag, zwei oder mehr Sprecher, mit Fragen (conversations.json; vorerst zum Lesen, später mit
+ * Aufnahme je Sprecher). podcast: Dialog zum Hören mit Fragen (podcasts.json; bis zur Aufnahme nur als Platzhalter).
+ * Geschichte, Gespräch und Podcast tragen die id ihres Texts.
  */
-export type NodeKind = 'training' | 'geschichte' | 'podcast'
-export const NODE_KINDS: readonly NodeKind[] = ['training', 'geschichte', 'podcast']
+export type NodeKind = 'training' | 'geschichte' | 'gespraech' | 'podcast'
+export const NODE_KINDS: readonly NodeKind[] = ['training', 'geschichte', 'gespraech', 'podcast']
+/** Knoten mit Text (alle außer Training) */
+export type TextKind = Exclude<NodeKind, 'training'>
 
 /** Eintrag eines weiteren Knotens in lessons.json */
 export interface PathNode {
@@ -104,7 +110,7 @@ export interface PathNode {
   reviewed?: Reviewed
 }
 
-/** Ist der Eintrag ein weiterer Knoten (Training, Geschichte, Podcast) statt einer Lektion? */
+/** Ist der Eintrag ein weiterer Knoten (Training, Geschichte, Gespräch, Podcast) statt einer Lektion? */
 export function isNode(entry: Lesson | PathNode): entry is PathNode {
   return (NODE_KINDS as readonly string[]).includes(entry.kind)
 }
@@ -112,6 +118,8 @@ export function isNode(entry: Lesson | PathNode): entry is PathNode {
 export interface Unit {
   id: string
   title: string
+  /** Symbol der Einheit im Lernpfad, auf den Knoten ihrer Lektionen (Name aus lib/icons.ts; ohne: Lektionsnummer) */
+  icon?: string
   /** Lektionen und weitere Knoten in Pfad-Reihenfolge */
   lessons: (Lesson | PathNode)[]
 }
@@ -129,9 +137,9 @@ export interface Speaker {
 }
 
 /**
- * Zeile einer Geschichte oder eines Podcasts: Form und Prüfung wie ein Satz (Wortzerlegung, gesprochenes Pinyin, nur
- * bekannte Wörter), steht aber nicht in sentences.json und kommt so nicht in Satzbau, Lernkartei oder Satzaufnahme.
- * `who`: Schlüssel aus `speakers`; ohne spricht der Erzähler (nur in Geschichten).
+ * Zeile eines Texts: Form und Prüfung wie ein Satz (Wortzerlegung, gesprochenes Pinyin, nur bekannte Wörter), steht
+ * aber nicht in sentences.json und kommt so nicht in Satzbau, Lernkartei oder Satzaufnahme. `who`: Schlüssel aus
+ * `speakers`; in Gesprächen und Podcasts spricht jede Zeile jemand, Geschichten haben nur den Erzähler (ohne `who`).
  */
 export interface TextLine {
   id: string
@@ -152,13 +160,16 @@ export interface TextQuestion {
   answer: number
 }
 
-/** Geschichte oder Podcast */
+/** Geschichte, Gespräch oder Podcast */
 export interface ReadingText {
   id: string
   title: string
   /** ein kurzer Satz (höchstens 100 Zeichen) wie die Szene einer Lektion */
   scene: string
+  /** Geschichte: leer */
   speakers: Record<string, Speaker>
+  /** nur Gespräch: Schlüssel aus `speakers`, den die Lernenden spielen (steht rechts, wie eigene Nachrichten) */
+  role?: string
   lines: TextLine[]
   questions: TextQuestion[]
   reviewed?: Reviewed
@@ -167,6 +178,11 @@ export interface ReadingText {
 export interface StoryFile {
   level: number
   stories: ReadingText[]
+}
+
+export interface ConversationFile {
+  level: number
+  conversations: ReadingText[]
 }
 
 export interface PodcastFile {
@@ -268,6 +284,8 @@ export interface PathLesson extends Lesson {
   unitTitle: string
   /** Nummer der Einheit innerhalb der Stufe (ab 1) */
   unitNumber: number
+  /** Symbol der Einheit (Unit.icon) */
+  unitIcon?: string
   /** Nummer der Lektion innerhalb der Stufe (ab 1) */
   number: number
   /** Position im gesamten Pfad (ab 0) */
@@ -282,6 +300,139 @@ export interface PathUnit {
   /** Nummer der Einheit innerhalb der Stufe (ab 1) */
   number: number
   lessons: PathLesson[]
+}
+
+/** Training, Geschichte, Gespräch oder Podcast im Pfad, mit Stufe, Einheit und Stelle zwischen den Lektionen */
+export interface PathNodeEntry extends PathNode {
+  level: number
+  unitId: string
+  unitTitle: string
+  unitNumber: number
+  unitIcon?: string
+  /** Lektionen davor im Pfad: Der Knoten steht zwischen path[at - 1] und path[at] */
+  at: number
+  /** gibt es noch nicht (Podcast ohne Aufnahme): steht im Pfad, hält aber nichts auf */
+  soon?: boolean
+}
+
+/** Schritt im Pfad: Lektion oder weiterer Knoten (an `kind` zu unterscheiden, isNodeStep) */
+export type PathStep = PathLesson | PathNodeEntry
+
+export function isNodeStep(step: PathStep): step is PathNodeEntry {
+  return (NODE_KINDS as readonly string[]).includes(step.kind)
+}
+
+/** Symbol einer Einheit für ihre Schritte im Pfad (nur wenn sie eins hat) */
+function iconOf(unit: Unit): { unitIcon?: string } {
+  return unit.icon ? { unitIcon: unit.icon } : {}
+}
+
+/**
+ * Training, Geschichte, Gespräch und Podcast mit gültigem Prüfvermerk, in Pfad-Reihenfolge, mit ihrer Stelle zwischen den
+ * Lektionen aus `buildPath`. Knoten hinter dem sichtbaren Teil des Pfads (ab der ersten ungeprüften Lektion) fehlen.
+ */
+export function buildNodes(files: readonly LessonFile[], path: readonly PathLesson[], today?: string): PathNodeEntry[] {
+  const out: PathNodeEntry[] = []
+  let at = 0
+  for (const file of [...files].sort((a, b) => a.level - b.level)) {
+    for (const [u, unit] of file.units.entries()) {
+      for (const entry of unit.lessons) {
+        if (!isNode(entry)) {
+          if (path[at]?.id !== entry.id) return out
+          at++
+        } else if (isReviewed(entry.reviewed, today))
+          out.push({ ...entry, level: file.level, unitId: unit.id, unitTitle: unit.title, unitNumber: u + 1, ...iconOf(unit), at })
+      }
+    }
+  }
+  return out
+}
+
+/** Lektionen und Knoten in Pfad-Reihenfolge; ein Knoten steht vor der Lektion an seiner Stelle `at` */
+export function pathSteps(path: readonly PathLesson[], nodes: readonly PathNodeEntry[]): PathStep[] {
+  const steps: PathStep[] = []
+  let n = 0
+  for (let i = 0; i <= path.length; i++) {
+    while (n < nodes.length && nodes[n].at <= i) steps.push(nodes[n++])
+    if (i < path.length) steps.push(path[i])
+  }
+  return steps
+}
+
+/**
+ * Lektionen, die ein Training übt: die neuen Lektionen derselben Stufe seit dem letzten Training, der letzten
+ * Wiederholung oder dem letzten Test davor, in Pfad-Reihenfolge
+ */
+export function trainingLessons(steps: readonly PathStep[], training: PathNodeEntry): PathLesson[] {
+  const out: PathLesson[] = []
+  for (let i = steps.findIndex((s) => s.id === training.id) - 1; i >= 0; i--) {
+    const s = steps[i]
+    if (s.level !== training.level) break
+    if (isNodeStep(s)) {
+      if (s.kind === 'training') break
+      continue
+    }
+    if (s.kind !== 'neu') break
+    out.unshift(s)
+  }
+  return out
+}
+
+/** Welche Lektionen etwa ein Training übt: „Lektion 7“, „Lektion 4 und 5“, „Lektion 1 bis 3“ (leer: „“) */
+export function lessonRange(lessons: readonly Pick<PathLesson, 'number'>[]): string {
+  const first = lessons[0]
+  const last = lessons[lessons.length - 1]
+  if (!first || !last) return ''
+  if (lessons.length === 1) return `Lektion ${first.number}`
+  return `Lektion ${first.number} ${lessons.length === 2 ? 'und' : 'bis'} ${last.number}`
+}
+
+/**
+ * Adresse eines Schritts in der App: Lektion und Training laufen als Übungsrunde (#/lektion), Geschichte und Gespräch
+ * haben ihre eigene Seite zum Lesen (#/geschichte, #/gespraech)
+ */
+export function stepPath(step: Pick<PathStep, 'id' | 'kind'>): string {
+  const page = step.kind === 'geschichte' || step.kind === 'gespraech' ? step.kind : 'lektion'
+  return `/${page}?id=${encodeURIComponent(step.id)}`
+}
+
+const NEXT_LABEL: Partial<Record<PathStep['kind'], string>> = {
+  training: 'Zum Training',
+  geschichte: 'Zur Geschichte',
+  gespraech: 'Zum Gespräch',
+}
+
+/** Beschriftung des Knopfs zum nächsten Schritt am Ende einer Runde */
+export function nextStepLabel(step: Pick<PathStep, 'kind'>): string {
+  return NEXT_LABEL[step.kind] ?? 'Nächste Lektion'
+}
+
+/** Der nächste Schritt nach `id`, den man schon machen kann (übersprungen: Podcasts ohne Aufnahme) */
+export function stepAfter(steps: readonly PathStep[], id: string): PathStep | undefined {
+  const i = steps.findIndex((s) => s.id === id)
+  if (i < 0) return undefined
+  return steps.slice(i + 1).find((s) => !(isNodeStep(s) && s.soon))
+}
+
+/** Einheit im Pfad mit ihren Lektionen und Knoten */
+export interface PathUnitSteps {
+  level: number
+  id: string
+  title: string
+  number: number
+  icon?: string
+  steps: PathStep[]
+}
+
+/** Die Einheiten des Pfads mit Lektionen und Knoten in Pfad-Reihenfolge */
+export function unitStepsOf(steps: readonly PathStep[]): PathUnitSteps[] {
+  const units: PathUnitSteps[] = []
+  for (const s of steps) {
+    const last = units[units.length - 1]
+    if (last && last.level === s.level && last.id === s.unitId) last.steps.push(s)
+    else units.push({ level: s.level, id: s.unitId, title: s.unitTitle, number: s.unitNumber, ...(s.unitIcon ? { icon: s.unitIcon } : {}), steps: [s] })
+  }
+  return units
 }
 
 /** Die Einheiten des Pfads in Pfad-Reihenfolge, je mit ihren Lektionen */
@@ -385,7 +536,7 @@ export function buildPath(files: readonly LessonFile[], today?: string): PathLes
     let number = 0
     for (const [u, unit] of file.units.entries()) {
       for (const lesson of unit.lessons) {
-        // Training, Geschichte und Podcast zeigt der Pfad noch nicht
+        // Training, Geschichte, Gespräch und Podcast: buildNodes
         if (isNode(lesson)) continue
         if (!isReviewed(lesson.reviewed, today)) return out
         number++
@@ -395,6 +546,7 @@ export function buildPath(files: readonly LessonFile[], today?: string): PathLes
           unitId: unit.id,
           unitTitle: unit.title,
           unitNumber: u + 1,
+          ...iconOf(unit),
           number,
           index: out.length,
         })

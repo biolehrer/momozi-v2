@@ -67,10 +67,10 @@ describe('Lehrplan', () => {
     expect(only.units[0].lessons[0].facts[0]).toBe('1 neues Wort')
   })
 
-  it('Wiederholung und Test ohne Wortzahlen', () => {
+  it('Test (Wiederholung) und Abschlusstest ohne Wortzahlen', () => {
     const [l3, l4] = hsk1.units[1].lessons
-    expect(l3.facts).toEqual(['Wiederholung'])
-    expect(l4.facts).toEqual(['Test', '2 Teile'])
+    expect(l3.facts).toEqual(['Test'])
+    expect(l4.facts).toEqual(['Abschlusstest', '2 Teile'])
   })
 
   it('Summen der Stufe: jedes Wort einmal', () => {
