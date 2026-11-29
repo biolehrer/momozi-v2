@@ -13,7 +13,7 @@
 // (PROVISIONAL_BASE: data/audio.json und audio/<Datei>, gemischte Quellen), Sätze ohne eigene Aufnahme setzt sie aus
 // den Wort-Aufnahmen zusammen. Beides ist in der Oberfläche als vorläufig gekennzeichnet und fällt weg, sobald die
 // Datenbank die Wörter und Sätze enthält.
-import { staleAudioUrls } from './audio-cache'
+import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import type { Sentence } from './content'
 import { CACHE } from './offline.svelte'
 import { wordKey, type Word } from './types'
@@ -72,6 +72,11 @@ export const audio = $state({
   playing: null as string | null,
   /** beim Satz: Index des Wortes, das gerade zu hören ist */
   activeWord: -1,
+  /**
+   * zählt hoch, sobald ein Index (neu) geladen ist: Anzeigen, die von ihm abhängen (graue Knöpfe), rechnen dann neu.
+   * Die Abfragen unten lesen ihn mit; automatisches Abspielen darum nicht in einem $effect, sondern in onMount.
+   */
+  stamp: 0,
 })
 
 // große, unveränderliche Daten bewusst außerhalb von $state (keine tiefen Proxys)
@@ -79,9 +84,11 @@ let index: AudioIndex | null = null
 let provisional: ProvisionalIndex | null = null
 
 export function audioIndex(): AudioIndex | null {
+  void audio.stamp
   return index
 }
 export function provisionalIndex(): ProvisionalIndex | null {
+  void audio.stamp
   return provisional
 }
 
@@ -154,9 +161,9 @@ function trimFor(url: string, buffer: AudioBuffer): [number, number] {
   return t
 }
 
-async function fetchJson<T>(url: string): Promise<T | null> {
+async function fetchJson<T>(url: string, init?: RequestInit): Promise<T | null> {
   try {
-    const res = await fetch(url)
+    const res = await fetch(url, init)
     return res.ok ? ((await res.json()) as T) : null
   } catch {
     return null
@@ -168,16 +175,49 @@ let loadedAt = 0
 const REFRESH_AFTER = 10 * 60 * 1000
 
 export async function loadAudioIndex() {
-  const [main, prov] = await Promise.all([
-    fetchJson<AudioIndex>(`${AUDIO_BASE}index.json`),
+  const [, prov] = await Promise.all([
+    refreshIndex(),
     PROVISIONAL_BASE ? fetchJson<ProvisionalIndex>(`${PROVISIONAL_BASE}data/audio.json`) : Promise.resolve(null),
   ])
-  // ein fehlgeschlagenes Nachladen (etwa offline) behält den bisherigen Stand
-  if (main || !index) index = main
-  if (prov || !provisional) provisional = prov
-  loadedAt = Date.now()
+  if (prov) provisional = prov
   audio.ready = true
-  if (main) void pruneAudioCache(main)
+  audio.stamp++
+  retryMissingIndex()
+}
+
+/** Index der Datenbank (neu) laden; ein fehlgeschlagenes Nachladen (etwa offline) behält den bisherigen Stand */
+async function refreshIndex() {
+  // am HTTP-Cache vorbei (GitHub Pages hält Dateien 10 Minuten), damit ein neuer Stand sofort gilt; meist ist das nur
+  // eine kurze Rückfrage beim Server (304)
+  const main = await fetchJson<AudioIndex>(`${AUDIO_BASE}index.json`, { cache: 'no-cache' })
+  loadedAt = Date.now()
+  if (!main) return
+  index = main
+  audio.stamp++
+  void pruneAudioCache(main)
+}
+
+/** Index beim Start nicht bekommen (etwa kurz nicht erreichbar): nach 5, 20 und 60 Sekunden noch einmal versuchen */
+const RETRY_AFTER = [5_000, 20_000, 60_000]
+
+function retryMissingIndex(attempt = 0) {
+  if (index || attempt >= RETRY_AFTER.length) return
+  setTimeout(async () => {
+    if (index) return
+    await refreshIndex()
+    retryMissingIndex(attempt + 1)
+  }, RETRY_AFTER[attempt])
+}
+
+/** nach einer fehlenden Datei (404) den Index neu laden: höchstens einmal pro Minute */
+const refreshAfterMiss = throttled(() => refreshIndex(), 60 * 1000)
+
+/**
+ * Aufnahme laden, deren Adresse `resolve` aus dem aktuellen Index liest; fehlt die Datei der Datenbank (etwa weil sie
+ * inzwischen neu gesprochen ist und anders heißt), mit neu geladenem Index noch einmal (audio-cache.ts)
+ */
+function latest(resolve: () => string | undefined): Promise<{ url: string; data: AudioBuffer }> {
+  return loadLatest(resolve, load, refreshAfterMiss)
 }
 
 /** Stand der Datenbank, zu dem der Speicher zuletzt aufgeräumt wurde */
@@ -206,6 +246,7 @@ async function pruneAudioCache(idx: AudioIndex) {
 
 /** Adresse der Aufnahme eines Wortes: eigene Datenbank zuerst, sonst vorläufig aus Momozì */
 export function wordAudioUrl(key: string): string | undefined {
+  void audio.stamp
   const e = index?.words[key]
   if (e) return `${AUDIO_BASE}${e.f}`
   const p = provisional?.words[key]
@@ -217,6 +258,7 @@ export const hasWordAudio = (key: string) => !!wordAudioUrl(key)
 
 /** Stammt die Aufnahme aus der vorläufigen Quelle? */
 export function isProvisionalWord(key: string): boolean {
+  void audio.stamp
   return !index?.words[key] && !!provisional?.words[key]
 }
 
@@ -227,6 +269,7 @@ export function sentenceAudioUrl(s: Pick<Sentence, 'id' | 'spoken'>): string | u
 }
 
 function sentenceFile(s: Pick<Sentence, 'id' | 'spoken'>): SentenceAudio | undefined {
+  void audio.stamp
   const e = index?.sentences?.[s.id]
   return e && e.p === s.spoken ? e : undefined
 }
@@ -306,7 +349,7 @@ export function initAudio() {
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') dropContext()
     // nach längerer Pause neue Aufnahmen übernehmen, ohne dass die App neu starten muss
-    else if (audio.ready && Date.now() - loadedAt > REFRESH_AFTER) void loadAudioIndex()
+    else if (audio.ready && (!index || Date.now() - loadedAt > REFRESH_AFTER)) void refreshIndex()
   })
   window.addEventListener('pagehide', dropContext)
 }
@@ -319,6 +362,7 @@ function load(url: string): Promise<AudioBuffer> {
   } else {
     const loading = fetch(url)
       .then((r) => {
+        if (r.status === 404 && url.startsWith(AUDIO_BASE)) throw new MissingAudio(`Audio fehlt: ${url}`)
         if (!r.ok) throw new Error(`Audio fehlt: ${url}`)
         return r.arrayBuffer()
       })
@@ -343,17 +387,13 @@ function load(url: string): Promise<AudioBuffer> {
 /** Aufnahmen vorab laden und dekodieren (nächste Übungen), damit sie beim Erscheinen sofort abspielen */
 export function preloadKeys(keys: Iterable<string>) {
   for (const k of keys) {
-    const url = wordAudioUrl(k)
-    if (url) load(url).then((b) => gainFor(url, b), () => {})
+    if (wordAudioUrl(k)) latest(() => wordAudioUrl(k)).then(({ url, data }) => gainFor(url, data), () => {})
   }
 }
 
 export function preloadSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>) {
-  const f = sentenceFile(s)
-  if (f) {
-    const url = `${AUDIO_BASE}${f.f}`
-    load(url).catch(() => {})
-  } else preloadKeys(s.words)
+  if (sentenceFile(s)) latest(() => sentenceAudioUrl(s)).catch(() => {})
+  else preloadKeys(s.words)
 }
 
 export function stopAudio() {
@@ -426,12 +466,11 @@ function source(c: AudioContext, url: string, buffer: AudioBuffer): AudioBufferS
 
 /** Ein Wort abspielen (Schlüssel wie wordKey) */
 export async function playKey(key: string) {
-  const url = wordAudioUrl(key)
-  if (!url) return
+  if (!wordAudioUrl(key)) return
   const c = prepare()
   if (!c) return
   try {
-    const buffer = await load(url)
+    const { url, data: buffer } = await latest(() => wordAudioUrl(key))
     if (!(await running(c))) return
     stopAudio()
     const src = source(c, url, buffer)
@@ -460,10 +499,10 @@ export async function playSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>)
   if (!c) return
   const playing = `s:${s.id}`
   try {
-    const file = sentenceFile(s)
-    if (file) {
-      const url = `${AUDIO_BASE}${file.f}`
-      const buffer = await load(url)
+    if (sentenceFile(s)) {
+      const { url, data: buffer } = await latest(() => sentenceAudioUrl(s))
+      // Wortzeiten aus dem Eintrag, der zur geladenen Datei gehört (der Index kann inzwischen neu sein)
+      const times = sentenceAudioUrl(s) === url ? sentenceFile(s)?.t : undefined
       if (!(await running(c))) return
       stopAudio()
       const src = source(c, url, buffer)
@@ -471,19 +510,18 @@ export async function playSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>)
       sources = [src]
       audio.playing = playing
       src.start(t)
-      watch(c, src, t, t + buffer.duration, file.t?.map(([start]) => t + start / 1000))
+      watch(c, src, t, t + buffer.duration, times?.map(([start]) => t + start / 1000))
       return
     }
-    const urls = s.words.map((k) => wordAudioUrl(k)!)
-    const decoded = await Promise.all(urls.map(load))
+    const loaded = await Promise.all(s.words.map((k) => latest(() => wordAudioUrl(k))))
     if (!(await running(c))) return
     stopAudio()
     const t0 = c.currentTime + 0.05
     let t = t0
     const starts: number[] = []
-    decoded.forEach((buffer, i) => {
-      const [from, to] = trimFor(urls[i], buffer)
-      const src = source(c, urls[i], buffer)
+    loaded.forEach(({ url, data: buffer }) => {
+      const [from, to] = trimFor(url, buffer)
+      const src = source(c, url, buffer)
       src.start(t, from, to - from)
       starts.push(t)
       sources.push(src)
