@@ -249,6 +249,25 @@ export function acceptTone(scores: Record<Tone, number>, target: Tone, margin = 
 /** Spielraum für acceptTone (Werte 0–1) */
 export const ACCEPT_MARGIN = 0.15
 
+/**
+ * Ist der gemessene Ton eindeutig? Nur dann nennt die App ihn („klang wie der 2. Ton“); sonst beschreibt sie nur
+ * die Bewegung der Stimme. Im Test lag die Benennung vor allem beim 3. Ton oft daneben.
+ */
+export function clearTone(scores: Record<Tone, number>): boolean {
+  const sorted = TONES.map((t) => scores[t]).sort((a, b) => b - a)
+  return sorted[0] >= 0.6 && sorted[0] - sorted[1] >= 0.35
+}
+
+export type Movement = 'flat' | 'rise' | 'fall' | 'dip'
+
+/** Was die Stimme in der Silbe gemacht hat – direkt gemessen, darum verlässlicher als die Benennung eines Tons */
+export function movement(c: readonly number[]): Movement {
+  const { minPos, fall, rise, range, change } = toneFeatures(c)
+  if (range < 2.5) return 'flat'
+  if (fall >= 2 && rise >= 2 && minPos > 0.2 && minPos < 0.85) return 'dip'
+  return change >= 0 ? 'rise' : 'fall'
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 // Zweisilbige Wörter (Versuch): Wort in zwei Silben teilen und jede Silbe im Zusammenhang bewerten.
 //

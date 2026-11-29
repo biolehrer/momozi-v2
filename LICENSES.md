@@ -11,6 +11,7 @@ Momozì 2 besteht aus eigenem Code (MIT-Lizenz, siehe `LICENSE`) und Daten bzw. 
 | App-Symbole | `public/icons/` | aus den Strichdaten von 字 ([hanzi-writer-data](https://github.com/chanind/hanzi-writer-data), Arphic) | [Arphic Public License](https://github.com/chanind/hanzi-writer-data/blob/master/ARPHICPL.TXT) |
 | Lerninhalte (Lektionen, Sätze, Grammatik, Zusatzwörter, Töne) | `content/` | für Momozì 2 geschrieben und geprüft; Wörter aus den HSK-Listen oben | wie das Repository (`LICENSE`) |
 | Aussprache | eigene Audiodatenbank, nicht in diesem Repository | Angaben zu Modell, Stimme und Lizenz in deren `index.json`, in der App unter „Quellen & Lizenzen“ | siehe dort |
+| Lautvorlagen für die Sprechübung | `public/data/speech/silben.json` | Klangmerkmale (keine Tonaufnahmen), berechnet aus den Einsilbern der eigenen Audiodatenbank (Stimme zf_001 von [Kokoro v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh)) | Apache 2.0 (Kokoro) |
 | Vorläufige Aussprache (Prototyp) | Wort-Aufnahmen der [Momozì-Seite](https://biolehrer.github.io/momozi/), zur Laufzeit geladen, nicht in diesem Repository | Quellen je Datei in Momozìs `audio/CREDITS.txt`, in der App unter „Quellen & Lizenzen“ | siehe dort |
 
 ## Bibliotheken
