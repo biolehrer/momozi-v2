@@ -1,7 +1,7 @@
 <script lang="ts">
   // Schwebendes Fenster mit Rand ringsum (auch auf dem Handy) statt einer neuen Seite. Schließt mit Esc, Tippen
   // daneben oder der Schließen-Taste. Kleine Fenster (sheet, etwa die Lektion im Pfad) sind schmaler, haben eine
-  // dezente Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt.
+  // ruhige Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
 
@@ -73,10 +73,13 @@
   .popup.sheet {
     width: min(420px, calc(100vw - 32px));
   }
+  /* ruhige Kopfzeile, die umbricht statt abzuschneiden (etwa „Lektion 8 · Wiederholung: Begrüßen und vorstellen“) */
   .popup.sheet .head h2 {
-    font-size: 0.875rem;
+    font-size: 0.95rem;
     font-weight: 600;
-    color: var(--muted);
+    line-height: 1.3;
+    white-space: normal;
+    overflow: visible;
   }
   /* Handy: unten über der Tab-Leiste (Breiten wie in TabBar.svelte) */
   @media (max-width: 699px) {

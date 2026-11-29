@@ -2,6 +2,8 @@
   // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen. Eine Lektion hat meist mehrere kurze Teile;
   // ein Ring um den Knoten zeigt, wie viele geschafft sind. XP je Teil füllen die Stufe, dazu die Tagesserie und eine
   // freie Wiederholung aus der Lernkartei. Bewusst keine weitere Spielmechanik.
+  // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie und
+  // die XP (Antippen: kurze Erklärung). Gezeigt wird eine Stufe, ohne Angabe die der nächsten Lektion (#/?hsk=2).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
@@ -12,7 +14,7 @@
   import { course } from '../lib/course.svelte'
   import { currentLevel, lessonStates, levelSummaries, partsDone, type LessonState } from '../lib/progress'
   import { doneLessons, dueCount, progress } from '../lib/progress.svelte'
-  import { go } from '../lib/router.svelte'
+  import { go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
 
@@ -27,7 +29,6 @@
   /** geschaffte Teile einer Lektion */
   const partsOf = (l: PathLesson) => partsDone(progress.lessons.get(l.id), partCount(l))
   const level = $derived(currentLevel(data.path, done))
-  const summary = $derived(summaries.find((s) => s.level === level))
   const nextIndex = $derived(states.indexOf('current'))
   const nextLesson = $derived(nextIndex >= 0 ? data.path[nextIndex] : undefined)
   const due = $derived.by(() => {
@@ -41,6 +42,20 @@
   /** Stufen mit ihren Einheiten (in Pfad-Reihenfolge) */
   const units = unitsOf(data.path)
   const levels = data.levels.map((lvl) => ({ level: lvl, units: units.filter((u) => u.level === lvl) }))
+  /** angezeigte Stufe: aus der Adresse, sonst die Stufe der nächsten Lektion; nur Stufen mit Lektionen */
+  const asked = Number(route.query.get('hsk'))
+  const shown = $derived(levels.some((l) => l.level === asked && l.units.length) ? asked : level)
+  const shownUnits = $derived(levels.find((l) => l.level === shown)?.units ?? [])
+  /** Stufen ohne Lektionen: in der Auswahl nur als Hinweis */
+  const later = levels.filter((l) => !l.units.length).map((l) => l.level)
+
+  let picker = $state(false)
+  let stats = $state(false)
+
+  function pick(lvl: number) {
+    picker = false
+    if (lvl !== shown) go(lvl === level ? '/' : `/?hsk=${lvl}`, { replace: true })
+  }
 
   let open = $state<PathLesson | null>(null)
   const openState = $derived<LessonState>(open ? states[open.index] : 'locked')
@@ -63,30 +78,29 @@
   }
 </script>
 
-<Header title="Lernen" />
+<Header title="Lernen">
+  {#snippet actions()}
+    <div class="status">
+      <button class="pill" aria-haspopup="dialog" aria-label="HSK {shown}, Stufe wählen" onclick={() => (picker = true)}>
+        HSK {shown}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span>
+      </button>
+      <button
+        class="pill flame"
+        class:lit={streak.today}
+        aria-haspopup="dialog"
+        aria-label="{streak.days} {streak.days === 1 ? 'Tag' : 'Tage'} in Folge"
+        onclick={() => (stats = true)}
+      >
+        <Icon name="flame" size={18} />{streak.days}
+      </button>
+      <button class="pill xp" aria-haspopup="dialog" onclick={() => (stats = true)}>{progress.xp} XP</button>
+    </div>
+  {/snippet}
+</Header>
 
 <div class="page no-dock layout">
   <aside class="side stack">
-    <div class="card summary">
-      <div class="row">
-        <span class="flame" class:lit={streak.today}><Icon name="flame" /></span>
-        <div class="spacer">
-          <div><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</div>
-          <div class="muted small">{streak.today ? 'Heute schon gelernt' : 'Heute noch nicht gelernt'}</div>
-        </div>
-        <span class="badge" title="XP insgesamt">{progress.xp} XP</span>
-      </div>
-
-      {#if summary && summary.lessons}
-        <div class="level">
-          <div class="level-head">
-            <strong>HSK {summary.level}</strong>
-            <span class="muted small">{summary.xp} von {summary.maxXp} XP · {summary.done} von {summary.lessons} Lektionen</span>
-          </div>
-          <div class="bar" aria-hidden="true"><span style="width: {summary.maxXp ? (100 * summary.xp) / summary.maxXp : 0}%"></span></div>
-        </div>
-      {/if}
-
+    <div class="summary">
       {#if nextLesson}
         <button class="btn primary block next" onclick={() => start(nextLesson)}>
           <span class="next-text">
@@ -131,56 +145,76 @@
   </aside>
 
   <div class="main">
-    {#each levels as lv (lv.level)}
-      {#if lv.units.length}
-        <h2 class="level-title">HSK {lv.level}</h2>
-        {#each lv.units as u (u.id)}
-          <section class="unit card">
-            <h3><span class="muted">Einheit {u.number}</span> {u.title}</h3>
-            <ol class="nodes">
-              {#each u.lessons as l (l.id)}
-                {@const st = states[l.index]}
-                {@const total = partCount(l)}
-                <li>
-                  <button class="node {st}" onclick={() => (open = l)}>
-                    <span class="dot" class:ringed={total > 1 && st !== 'locked'} aria-hidden="true">
-                      {#if total > 1 && st !== 'locked'}<PartRing {total} done={partsOf(l)} />{/if}
-                      {#if st === 'done'}<Icon name="check" size={20} stroke={3} />{:else if st === 'locked'}<Icon name="lock" size={18} />{:else}{l.number}{/if}
-                    </span>
-                    <span class="text">
-                      <span class="title">{l.title}</span>
-                      <span class="muted small">Lektion {l.number} · {kindLabel(l)}</span>
-                    </span>
-                    {#if total > 1 && st !== 'locked'}<span class="sr-only">{partsOf(l)} von {total} Teilen geschafft</span>{/if}
-                    {#if st === 'current'}<span class="badge accent">Als Nächstes</span>{/if}
-                  </button>
-                </li>
-              {/each}
-            </ol>
-          </section>
-        {/each}
-      {/if}
+    {#each shownUnits as u (u.id)}
+      <section class="unit card">
+        <h3><span class="muted">Einheit {u.number}</span> {u.title}</h3>
+        <ol class="nodes">
+          {#each u.lessons as l (l.id)}
+            {@const st = states[l.index]}
+            {@const total = partCount(l)}
+            <li>
+              <button class="node {st}" onclick={() => (open = l)}>
+                <span class="dot" class:ringed={total > 1 && st !== 'locked'} aria-hidden="true">
+                  {#if total > 1 && st !== 'locked'}<PartRing {total} done={partsOf(l)} />{/if}
+                  {#if st === 'done'}<Icon name="check" size={20} stroke={3} />{:else if st === 'locked'}<Icon name="lock" size={18} />{:else}{l.number}{/if}
+                </span>
+                <span class="text">
+                  <span class="title">{l.title}</span>
+                  <span class="muted small">Lektion {l.number} · {kindLabel(l)}</span>
+                </span>
+                {#if total > 1 && st !== 'locked'}<span class="sr-only">{partsOf(l)} von {total} Teilen geschafft</span>{/if}
+                {#if st === 'current'}<span class="badge accent">Als Nächstes</span>{/if}
+              </button>
+            </li>
+          {/each}
+        </ol>
+      </section>
+    {:else}
+      <p class="muted">Für HSK {shown} folgen die Lektionen.</p>
     {/each}
-
-    {#if levels.some((l) => !l.units.length)}
-      <div class="list later">
-        {#each levels.filter((l) => !l.units.length) as lv (lv.level)}
-          <div class="list-item">
-            <span class="grow">HSK {lv.level}</span>
-            <span class="muted small">Lektionen folgen</span>
-          </div>
-        {/each}
-      </div>
-    {/if}
   </div>
 </div>
+
+{#if picker}
+  <Popup title="HSK-Stufe" sheet onclose={() => (picker = false)}>
+    <div class="levels">
+      {#each summaries.filter((x) => x.lessons) as x (x.level)}
+        <button class="level-row" class:on={x.level === shown} aria-pressed={x.level === shown} onclick={() => pick(x.level)}>
+          <span class="lv">HSK {x.level}</span>
+          <span class="grow">
+            <span class="small muted">{x.done} von {x.lessons} Lektionen · {x.xp} von {x.maxXp} XP</span>
+            <span class="bar" aria-hidden="true"><span style="width: {x.maxXp ? (100 * x.xp) / x.maxXp : 0}%"></span></span>
+          </span>
+          {#if x.level === shown}<Icon name="check" size={20} stroke={2.5} />{/if}
+        </button>
+      {/each}
+    </div>
+    {#if later.length}
+      <p class="muted small later">HSK {later[0]}{#if later.length > 1}&nbsp;bis {later[later.length - 1]}{/if}: Lektionen folgen.</p>
+    {/if}
+  </Popup>
+{/if}
+
+{#if stats}
+  <Popup title="Tagesserie und XP" sheet onclose={() => (stats = false)}>
+    <div class="big flame" class:lit={streak.today}>
+      <Icon name="flame" size={34} />
+      <span><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</span>
+    </div>
+    <p class="stat-text">
+      {streak.today ? 'Heute schon gelernt.' : 'Heute noch nicht gelernt.'} Jeder Tag zählt, an dem du einen Teil einer Lektion,
+      eine Wiederholung oder die Hörübung zu den Tönen abschließt.
+    </p>
+    <div class="big xp-big"><strong>{progress.xp}</strong> XP insgesamt</div>
+    <p class="stat-text">XP gibt es für jeden geschafften Teil einer Lektion und für jede Wiederholung.</p>
+  </Popup>
+{/if}
 
 {#if open}
   {@const l = open}
   {@const total = partCount(l)}
   {@const n = partsOf(l)}
-  <Popup title={`Lektion ${l.number} · HSK ${l.level}`} sheet onclose={() => (open = null)}>
-    <h3 class="pop-title">{l.title}</h3>
+  <Popup title={`Lektion ${l.number} · ${l.title}`} sheet onclose={() => (open = null)}>
     {#if l.goal}<p class="goal">{l.goal}</p>{/if}
     {#if total > 1}
       <div class="pop-parts">
@@ -188,7 +222,7 @@
           {#each Array.from({ length: total }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
         </span>
         <span class="small muted"
-          >{n >= total ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : `${total} Teile, je etwa 5 Minuten`}</span
+          >{n >= total ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : `${total} Teile`}</span
         >
       </div>
     {/if}
@@ -239,30 +273,95 @@
   .summary {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 12px;
   }
-  .flame {
+  /* Kopfzeile: Stufe, Tagesserie, XP als kleine Knöpfe */
+  .status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill {
     display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    height: 36px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .pill:active {
+    background: var(--surface-2);
+  }
+  .pill:focus-visible,
+  .level-row:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .caret {
+    display: inline-flex;
+    margin-right: -4px;
+    color: var(--muted);
+    transform: rotate(90deg);
+  }
+  .pill.xp {
+    color: var(--accent);
+  }
+  .flame :global(svg) {
     color: var(--muted);
   }
-  .flame.lit {
+  .flame.lit :global(svg) {
     color: var(--hint);
   }
-  .level {
+  /* Auswahl der Stufe mit ihrem Stand */
+  .levels {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .level-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .level-row.on {
+    border-color: var(--accent);
+  }
+  .level-row :global(svg) {
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+  .lv {
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .level-row .grow {
+    flex: 1;
+    min-width: 0;
     display: flex;
     flex-direction: column;
     gap: 6px;
   }
-  .level-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 8px;
-    flex-wrap: wrap;
-  }
   .bar {
-    height: 10px;
-    border-radius: 5px;
+    display: block;
+    height: 8px;
+    border-radius: 4px;
     background: var(--surface-2);
     overflow: hidden;
   }
@@ -270,8 +369,33 @@
     display: block;
     height: 100%;
     background: var(--accent);
-    border-radius: 5px;
-    transition: width 0.6s ease-out;
+    border-radius: 4px;
+  }
+  .later {
+    margin: 12px 2px 0;
+  }
+  /* Tagesserie und XP */
+  .big {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    margin-top: 4px;
+  }
+  .big strong {
+    font-size: 1.5rem;
+  }
+  .xp-big {
+    margin-top: 16px;
+  }
+  .xp-big strong {
+    color: var(--accent);
+  }
+  .stat-text {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.45;
   }
   .next {
     justify-content: space-between;
@@ -290,10 +414,6 @@
   }
   .proto {
     margin: 0 4px;
-  }
-  .level-title {
-    margin: 8px 4px 10px;
-    font-size: 1.25rem;
   }
   .unit {
     padding: 14px 10px 10px;
@@ -398,9 +518,6 @@
   .title {
     font-weight: 650;
   }
-  .later .grow {
-    flex: 1;
-  }
   /* nur für Bildschirmleser: der Ring selbst ist ausgeblendet */
   .sr-only {
     position: absolute;
@@ -410,12 +527,9 @@
     clip-path: inset(50%);
     white-space: nowrap;
   }
-  .pop-title {
-    font-size: 1.3rem;
-  }
   /* Lernziel: was man in der Lektion lernt (Wörter und Grammatik stehen im Lehrplan unter Optionen) */
   .goal {
-    margin: 6px 0 0;
+    margin: 2px 0 0;
     line-height: 1.45;
   }
   .pop-parts {
