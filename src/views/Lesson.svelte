@@ -24,6 +24,7 @@
   import WordChoice from '../components/lesson/WordChoice.svelte'
   import WordIntro from '../components/lesson/WordIntro.svelte'
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
+  import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
   import { lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
   import type { Exercise } from '../lib/lesson/exercises'
@@ -48,6 +49,9 @@
   const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
   /** Lektionen, die das Training übt */
   const trained = training ? trainingLessons(data.steps, training) : []
+  /** in der Farbe ihrer Einheit (freie Wiederholung: Grundfarbe) */
+  const unit = lesson?.unitNumber ?? training?.unitNumber
+  const tint = unit ? `tint ${unitHue(unit)}` : undefined
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
   const asked = Number(route.query.get('teil') ?? '') - 1
@@ -270,6 +274,7 @@
 
 <svelte:head><title>{title} – Momozì 2</title></svelte:head>
 
+<div class={tint} style:display="contents">
 <div class="lesson">
   <div class="top">
     <button class="icon-btn" aria-label={training ? 'Training schließen' : isReview ? 'Wiederholung schließen' : 'Lektion schließen'} onclick={close}
@@ -392,6 +397,7 @@
     </div>
   </Popup>
 {/if}
+</div>
 
 <style>
   .lesson {
