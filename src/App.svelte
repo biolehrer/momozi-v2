@@ -7,6 +7,8 @@
   import { introducedSentencesOf, newWordsOf } from './lib/content'
   import { course } from './lib/course.svelte'
   import { scheduleWarmUp } from './lib/offline.svelte'
+  import { unitStart } from './lib/placement'
+  import { nextLesson } from './lib/progress'
   import { doneLessons, progress } from './lib/progress.svelte'
   import { applyUpdate, pwa } from './lib/pwa.svelte'
   import { route } from './lib/router.svelte'
@@ -31,8 +33,8 @@
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
-  /** Lektion, Training, Wiederholung, Geschichte, Gespräch und Hörübung Töne: Vollbild ohne Tab-Leiste */
-  const focus = $derived(['/lektion', '/wiederholen', '/toene-ueben', '/geschichte', '/gespraech'].includes(route.path))
+  /** Lektion, Training, Wiederholung, Einstufungstest, Geschichte, Gespräch und Hörübung Töne: Vollbild ohne Tab-Leiste */
+  const focus = $derived(['/lektion', '/wiederholen', '/einstufung', '/toene-ueben', '/geschichte', '/gespraech'].includes(route.path))
 
   $effect(() => {
     void viewKey
@@ -45,9 +47,9 @@
     void progress.lessons
     const data = course.data
     if (!data) return
-    const done = doneLessons()
-    const i = data.path.findIndex((l) => !done.has(l.id))
-    const next = data.path.slice(Math.max(0, i), i < 0 ? 0 : i + 2)
+    // nach einem Sprung ab der Einheit, zu der man gesprungen ist
+    const i = nextLesson(data.path, doneLessons(), Math.max(0, unitStart(data.path, progress.jump)))
+    const next = data.path.slice(i, i + 2)
     scheduleWarmUp(() =>
       audioUrls(
         next.flatMap(newWordsOf),

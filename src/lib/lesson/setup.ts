@@ -12,12 +12,24 @@ import {
   type PathLesson,
   type Sentence,
 } from '../content.ts'
-import { pickForReview, type MemoryItem } from '../memory.ts'
+import { pickForReview, type ItemId, type MemoryItem } from '../memory.ts'
+import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import { sentenceIndex, type CourseSentences } from './distractors.ts'
-import type { Exercise } from './exercises.ts'
-import { LESSON_SECONDS, PART_SECONDS, planLesson, planPractice, planReview, planTraining, type PlanContext, type ReviewSet } from './plan.ts'
+import { itemsOf, type Exercise } from './exercises.ts'
+import {
+  canBuild,
+  LESSON_SECONDS,
+  PART_SECONDS,
+  planLesson,
+  planPlacement,
+  planPractice,
+  planReview,
+  planTraining,
+  type PlanContext,
+  type ReviewSet,
+} from './plan.ts'
 
 export interface CourseIndex {
   path: readonly PathLesson[]
@@ -216,4 +228,50 @@ export function planForReview(c: CourseIndex, reached: number, items: readonly M
   const sentences = [...new Set([...sentencesBefore(c.path, reached), ...usable.filter((i) => isSentence(i.id)).map((i) => i.id.slice(2))])]
   const level = c.path[Math.min(reached, c.path.length - 1)]?.level ?? 1
   return planPractice(set, context(c, known, set.words, sentences.reverse(), level, audio, rng), undefined, REVIEW_SIZE)
+}
+
+/** Einstufungstest: die Übungen und aus welcher übersprungenen Einheit jedes abgefragte Wort und jeder Satz stammt */
+export interface PlacementPlan {
+  plan: Exercise[]
+  unitOf: Map<ItemId, string>
+}
+
+/**
+ * Einstufungstest vor einem Sprung im Pfad (lib/placement.ts, skippedUnits): je übersprungener Einheit tasksPerUnit
+ * Aufgaben aus ihren noch offenen Lektionen, etwa zur Hälfte Sätze (nur baubare; eigene Lern- und Übungssätze vor
+ * wiederholten) und Wörter, zufällig gewählt; fehlt das eine, füllt das andere auf. Kein Wort und kein Satz zweimal.
+ * Bekannt (Ablenker, Bausteine) ist alles bis zum Ende der letzten übersprungenen Lektion, Ablenker zuerst aus den
+ * übersprungenen Wörtern.
+ */
+export function planForPlacement(c: CourseIndex, units: readonly SkippedUnit[], audio: AudioCheck, seed: number): PlacementPlan {
+  const lessons = units.flatMap((u) => u.lessons)
+  if (!lessons.length) return { plan: [], unitOf: new Map() }
+  const rng = makeRng(seed)
+  const end = Math.max(...lessons.map((l) => l.index)) + 1
+  const n = tasksPerUnit(units.length)
+  const usable = (k: string) => c.words.has(k) && !c.names?.has(k)
+  const buildable = (id: string) => {
+    const s = c.sentences.get(id)
+    return !!s && canBuild(s)
+  }
+  const usedWords = new Set<string>()
+  const usedSentences = new Set<string>()
+  const groups: ReviewSet[] = units.map((u) => {
+    const words = shuffle([...new Set(u.lessons.flatMap(newWordsOf))].filter((k) => usable(k) && !usedWords.has(k)), rng)
+    const fresh = (ids: string[]) => shuffle([...new Set(ids)].filter((id) => buildable(id) && !usedSentences.has(id)), rng)
+    const own = fresh(u.lessons.filter((l) => l.kind === 'neu').flatMap(introducedSentencesOf))
+    const sentences = [...new Set([...own, ...fresh(u.lessons.flatMap((l) => l.review))])]
+    const nSentences = Math.min(sentences.length, Math.max(Math.ceil(n / 2), n - words.length))
+    const set = { words: words.slice(0, n - nSentences), sentences: sentences.slice(0, nSentences) }
+    set.words.forEach((k) => usedWords.add(k))
+    set.sentences.forEach((id) => usedSentences.add(id))
+    return set
+  })
+  const skippedWords = shuffle([...new Set(lessons.flatMap(newWordsOf))], rng)
+  const pool = [...new Set([...groups.flatMap((g) => g.sentences), ...[...sentencesBefore(c.path, end)].reverse()])]
+  const ctx = context(c, knownBefore(c.path, end), skippedWords, pool, c.path[end - 1]?.level ?? 1, audio, rng)
+  const planned = planPlacement(groups, ctx)
+  const unitOf = new Map<ItemId, string>()
+  planned.forEach((exercises, i) => exercises.flatMap(itemsOf).forEach((id) => unitOf.set(id, units[i].id)))
+  return { plan: planned.flat(), unitOf }
 }

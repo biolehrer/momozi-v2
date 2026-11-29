@@ -16,19 +16,34 @@
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
   // nächsten Lektion (#/?hsk=2).
+  // Vorspringen: Eine noch gesperrte Einheit trägt im Kopf „Springen“. Antippen (Kopf oder gesperrter Knoten der
+  // Einheit) öffnet „Zu Einheit N springen?“ mit zwei Wegen: ein freiwilliger Einstufungstest zu dem, was man
+  // überspringt (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
+  // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
-  import { onMount } from 'svelte'
+  import { onMount, tick } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
-  import { isNodeStep, lessonRange, partCount, stepPath, trainingLessons, unitStepsOf, type PathNodeEntry, type PathStep } from '../lib/content'
+  import {
+    isNodeStep,
+    lessonRange,
+    partCount,
+    stepPath,
+    trainingLessons,
+    unitStepsOf,
+    type PathNodeEntry,
+    type PathStep,
+    type PathUnitSteps,
+  } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { isIconName, type IconName } from '../lib/icons'
   import { currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
-  import { doneLessons, progress } from '../lib/progress.svelte'
+  import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
+  import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
@@ -40,7 +55,8 @@
     void progress.lessons
     return doneLessons()
   })
-  const states = $derived(stepStates(data.steps, done, app.settings.unlockAll))
+  /** nach einem Sprung: Stelle der Einheit, zu der man gesprungen ist (davor bleibt alles offen) */
+  const states = $derived(stepStates(data.steps, done, app.settings.unlockAll, unitStart(data.steps, progress.jump)))
   /** Zustand je Schritt (nach id) */
   const stateOf = $derived(new Map(data.steps.map((s, i) => [s.id, states[i]])))
   const summaries = $derived(levelSummaries(data.path, progress.lessons, data.levels, data.nodes))
@@ -48,8 +64,10 @@
   const totalOf = (s: PathStep) => (isNodeStep(s) ? 1 : partCount(s))
   /** geschaffte Teile eines Schritts */
   const partsOf = (s: PathStep) => partsDone(progress.lessons.get(s.id), totalOf(s))
-  const level = $derived(currentLevel(data.path, done))
-  const nextStep = $derived<PathStep | undefined>(data.steps[states.indexOf('current')])
+  const level = $derived(currentLevel(data.path, done, Math.max(0, unitStart(data.path, progress.jump))))
+  /** Stelle des nächsten Schritts (-1: alles geschafft) */
+  const current = $derived(states.indexOf('current'))
+  const nextStep = $derived<PathStep | undefined>(data.steps[current])
   /** bis hierher ist man gekommen (nächster Knoten oder letzter geschaffter): der Weg dorthin ist gegangen */
   const reached = $derived(new Set(data.steps.slice(0, Math.max(states.indexOf('current'), states.lastIndexOf('done')) + 1).map((s) => s.id)))
   /** Audiodatenbank erreichbar? Sonst läuft die vorläufige Aussprache aus Momozì */
@@ -105,6 +123,41 @@
 
   let open = $state.raw<PathStep | null>(null)
   const openState = $derived<StepState>(open ? (stateOf.get(open.id) ?? 'locked') : 'locked')
+
+  /** Einheit, zu der man vorspringen kann: ihr erster Schritt ist noch gesperrt (kommt erst nach dem nächsten) */
+  const canJump = (unitId: string) => {
+    const first = data.steps.find((s) => s.unitId === unitId && !(isNodeStep(s) && s.soon))
+    return !!first && stateOf.get(first.id) === 'locked'
+  }
+  /** Einheit im Fenster „Zu Einheit N springen?“ */
+  let jumpUnit = $state.raw<PathUnitSteps | null>(null)
+  /** was ein Sprung dorthin überspringt: offene Lektionen je Einheit */
+  const skipped = $derived(jumpUnit ? skippedUnits(data.steps, done, current, jumpUnit.id) : [])
+  const skippedLessons = $derived(skipped.reduce((n, u) => n + u.lessons.length, 0))
+  /** „Einheit 1“, „Einheit 1 und 2“, „Einheit 1 bis 4“ */
+  const skippedRange = $derived.by(() => {
+    const [a, b] = [skipped[0]?.number, skipped[skipped.length - 1]?.number]
+    return skipped.length > 2 ? `Einheit ${a} bis ${b}` : skipped.length === 2 ? `Einheit ${a} und ${b}` : `Einheit ${a}`
+  })
+  const placementTasks = $derived(skipped.length * tasksPerUnit(skipped.length))
+
+  function askJump(unitId: string) {
+    open = null
+    jumpUnit = units.find((u) => u.id === unitId) ?? null
+  }
+
+  function placement(u: PathUnitSteps) {
+    jumpUnit = null
+    go(`/einstufung?ziel=${encodeURIComponent(u.id)}`)
+  }
+
+  /** „Ich weiß, was ich tue“: gleich springen und den neuen nächsten Knoten ins Bild holen */
+  async function jumpNow(u: PathUnitSteps) {
+    jumpUnit = null
+    await jumpTo(u.id)
+    await tick()
+    way?.querySelector<HTMLElement>('.stop.current .spot')?.scrollIntoView({ block: 'center', behavior: 'smooth' })
+  }
 
   function start(s: PathStep) {
     open = null
@@ -232,9 +285,17 @@
       <section class="unit tint {unitHue(u.number)}" aria-labelledby="unit-{u.id}">
         <!-- bleibt beim Scrollen oben stehen, bis der Kopf der nächsten Einheit kommt -->
         <div class="banner-wrap">
-          <header class="banner">
+          <header class="banner" class:jumpable={canJump(u.id)}>
             <span class="banner-text">
-              <span class="kicker">Einheit {u.number}</span>
+              <span class="kicker-row">
+                <span class="kicker">Einheit {u.number}</span>
+                {#if canJump(u.id)}
+                  <!-- der ganze Kopf ist die Tippfläche (::after), der Knopf trägt Name und Fokus -->
+                  <button class="jump-chip" aria-haspopup="dialog" aria-label="Zu Einheit {u.number} springen" onclick={() => askJump(u.id)}
+                    ><Icon name="jump" size={16} stroke={2.25} />Springen</button
+                  >
+                {/if}
+              </span>
               <h3 id="unit-{u.id}">{u.title}</h3>
             </span>
             {#if isIconName(u.icon)}<span class="banner-icon" aria-hidden="true"><Icon name={u.icon} size={30} /></span>{/if}
@@ -323,7 +384,7 @@
     </div>
     <p class="stat-text">
       {streak.today ? 'Heute schon gelernt.' : 'Heute noch nicht gelernt.'} Jeder Tag zählt, an dem du einen Teil einer Lektion,
-      ein Training, eine Geschichte, ein Gespräch, eine Wiederholung oder die Hörübung zu den Tönen abschließt.
+      ein Training, eine Geschichte, ein Gespräch, eine Wiederholung, einen Einstufungstest oder die Hörübung zu den Tönen abschließt.
     </p>
   </Popup>
 {/if}
@@ -350,7 +411,8 @@
       </div>
     {/if}
     <p class="stat-text">
-      XP gibt es für jeden geschafften Teil einer Lektion, für Trainings, Geschichten, Gespräche und jede Wiederholung.{#if shownSummary?.lessons}{' '}Der
+      XP gibt es für jeden geschafften Teil einer Lektion, für Trainings, Geschichten, Gespräche, jede Wiederholung und jeden
+      Einstufungstest.{#if shownSummary?.lessons}{' '}Der
         Balken zeigt, wie weit du in HSK {shownSummary.level} bist.{/if}
     </p>
   </Popup>
@@ -376,14 +438,50 @@
       {/if}
       {#if openState === 'soon'}
         <p class="notice">Kommt später: Für den Podcast fehlt noch die Aufnahme.</p>
+      {:else if openState === 'locked' && canJump(l.unitId)}
+        <p class="notice">Einheit {l.unitNumber} ist noch nicht dran. Wenn du den Stoff davor schon kannst, spring einfach hin.</p>
+        <button class="btn block start jump-btn" onclick={() => askJump(l.unitId)}
+          ><Icon name="jump" size={20} />Zu Einheit {l.unitNumber} springen</button
+        >
       {:else if openState === 'locked'}
-        <p class="notice">Erst alles davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
+        <p class="notice">Erst die Schritte davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
       {:else}
         {#if l.kind === 'neu' && total > 1 && again(l, openState)}
           <p class="again">Die Wiederholung fragt Sätze und Wörter aus allen Teilen gemischt ab, jedes Mal eine andere Auswahl.</p>
         {/if}
         <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
       {/if}
+    </div>
+  </Popup>
+{/if}
+
+{#if jumpUnit}
+  {@const u = jumpUnit}
+  <Popup title="Zu Einheit {u.number} springen?" sheet onclose={() => (jumpUnit = null)}>
+    <div class="tint {unitHue(u.number)}">
+      <p class="jump-target">
+        <span class="jump-icon" aria-hidden="true"><Icon name="jump" size={26} /></span>
+        <span><strong>{u.title}</strong><br /><span class="muted small">Einheit {u.number} · HSK {u.level}</span></span>
+      </p>
+      {#if skipped.length}
+        <p class="jump-skip">
+          Du überspringst {skippedLessons === 1 ? 'eine Lektion' : `${skippedLessons} Lektionen`} aus {skippedRange}. Sie bleiben offen,
+          du kannst sie jederzeit nachholen.
+        </p>
+        <button class="choice main" onclick={() => placement(u)}>
+          <span class="choice-title">Einstufungstest machen</span>
+          <span class="choice-sub"
+            >Etwa {placementTasks} Fragen zum übersprungenen Stoff, {placementMinutes(placementTasks)} Minuten. Ab 80 % richtig
+            springst du.</span
+          >
+        </button>
+      {:else}
+        <p class="jump-skip">Dazwischen ist nur noch Training oder Lesestoff offen. Das bleibt offen, du kannst es jederzeit nachholen.</p>
+      {/if}
+      <button class="choice" onclick={() => jumpNow(u)}>
+        <span class="choice-title">Ich weiß, was ich tue</span>
+        <span class="choice-sub">Direkt springen, ganz ohne Test.</span>
+      </button>
     </div>
   </Popup>
 {/if}
@@ -622,6 +720,44 @@
     text-transform: uppercase;
     opacity: 0.9;
   }
+  .kicker-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+  /* noch gesperrte Einheit: „Springen“ im Kopf, der ganze Kopf ist die Tippfläche */
+  .banner.jumpable {
+    position: relative;
+  }
+  .jump-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 26px;
+    padding: 2px 10px 2px 8px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--unit-veil);
+    color: inherit;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 750;
+    cursor: pointer;
+  }
+  .jump-chip::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+  }
+  .jump-chip:focus-visible {
+    outline: none;
+  }
+  .jump-chip:focus-visible::after {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
   .banner h3 {
     margin: 0;
     font-size: 1.25rem;
@@ -854,9 +990,78 @@
   .again + .start {
     margin-top: 12px;
   }
+  /* Fenster „Zu Einheit N springen?“: Ziel, was übersprungen wird, zwei Wege als große Knöpfe */
+  .jump-target {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 2px 0 0;
+    line-height: 1.35;
+  }
+  .jump-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--u);
+    color: var(--unit-ink);
+  }
+  .jump-skip {
+    margin: 14px 0 0;
+    line-height: 1.45;
+  }
+  .choice {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    width: 100%;
+    margin-top: 12px;
+    padding: 13px 16px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .choice.main {
+    margin-top: 16px;
+    border-color: transparent;
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .choice:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .choice-title {
+    font-weight: 750;
+    font-size: 1.02rem;
+  }
+  .choice-sub {
+    font-size: 0.88rem;
+    line-height: 1.4;
+    opacity: 0.85;
+  }
+  .jump-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
   @media (hover: hover) and (pointer: fine) {
     .node:hover .dot {
       transform: scale(1.04);
+    }
+    .banner.jumpable:hover .jump-chip {
+      filter: brightness(1.08);
+    }
+    .choice:hover {
+      filter: brightness(1.04);
     }
   }
   @media (prefers-reduced-motion: reduce) {
