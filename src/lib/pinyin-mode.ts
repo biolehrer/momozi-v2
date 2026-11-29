@@ -61,7 +61,7 @@ export function autoStatus(lessonsDone: number, secureWords: number): string {
     const left = AUTO_AFTER_LESSONS - lessonsDone
     return `Noch steht überall Pinyin. Nach ${left === 1 ? 'einer weiteren Lektion' : `${left} weiteren Lektionen`} fällt es bei sicheren Wörtern weg.`
   }
-  if (!secureWords) return 'Noch ist kein Wort sicher. Sicher ist ein Wort, wenn es in drei Runden richtig war.'
+  if (!secureWords) return 'Noch ist kein Wort sicher.'
   return secureWords === 1 ? 'Gerade steht 1 Wort ohne Pinyin.' : `Gerade stehen ${secureWords} Wörter ohne Pinyin.`
 }
 

@@ -6,8 +6,8 @@
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
   // (Fehler kommen später noch einmal, der Balken hat ein festes Ziel), lib/progress.svelte.ts speichert am Ende.
   // Wer mittendrin abbricht, verliert nur diese Runde.
-  // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie an und nicht pausiert sind.
-  import { onDestroy, onMount, untrack } from 'svelte'
+  // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind.
+  import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
@@ -161,11 +161,6 @@
     dropSpeaking()
   }
 
-  // Sprechübungen im Zahnrad ausgeschaltet: auch in dieser Runde keine mehr
-  $effect(() => {
-    if (!speakingNow() && session?.queue.some((q) => q.ex.kind === 'speak')) untrack(dropSpeaking)
-  })
-
   function result(correct: boolean, detail: { wrongItems?: string[]; note?: string } = {}) {
     if (!session || !shown) return
     const ex = shown.ex
@@ -293,7 +288,7 @@
       >
         <span style="width: {100 * (session ? progressOf(session) : 0)}%"></span>
       </div>
-      <QuickMenu bind:open={menuOpen} speak />
+      <QuickMenu bind:open={menuOpen} />
     {/if}
   </div>
 

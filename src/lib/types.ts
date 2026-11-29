@@ -60,8 +60,6 @@ export interface Settings {
   pinyin: PinyinMode
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
-  /** ab und zu ein Wort nachsprechen (lib/lesson/speak.ts) */
-  speak: boolean
 }
 
 /** Lektion im Lernpfad, die mindestens einmal abgeschlossen wurde */
