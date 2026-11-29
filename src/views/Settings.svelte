@@ -98,6 +98,17 @@
     />
   </label>
 
+  <p class="section-title">Versuche</p>
+  <div class="list">
+    <button class="list-item" onclick={() => go('/sprechen')}>
+      <span class="spacer">
+        <span class="block">Sprechen (Versuch)</span>
+        <span class="muted small block">Nachsprechen und den Ton prüfen lassen – braucht das Mikrofon</span>
+      </span>
+      <Icon name="chevron" size={20} />
+    </button>
+  </div>
+
   <p class="section-title">Lernstand</p>
   <div class="card stack">
     <span class="muted small"

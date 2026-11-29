@@ -185,6 +185,11 @@ export function isProvisionalWord(key: string): boolean {
 }
 
 /** eigene Satzaufnahme, solange sie zum aktuellen Satz passt */
+export function sentenceAudioUrl(s: Pick<Sentence, 'id' | 'spoken'>): string | undefined {
+  const f = sentenceFile(s)
+  return f ? `${AUDIO_BASE}${f.f}` : undefined
+}
+
 function sentenceFile(s: Pick<Sentence, 'id' | 'spoken'>): SentenceAudio | undefined {
   const e = index?.sentences?.[s.id]
   return e && e.p === s.spoken ? e : undefined
@@ -243,12 +248,18 @@ function prepare(): AudioContext | null {
   return c
 }
 
+/** Mikrofon offen (Versuch „Sprechen“, speech/mic.svelte.ts): Audio-Sitzung dann nicht auf reine Wiedergabe stellen */
+let capturing = false
+export function setCapturing(on: boolean) {
+  capturing = on
+}
+
 /** Bei jeder Berührung aufrufen: entsperrt die Wiedergabe (iOS/Safari) */
 export function unlockAudio() {
   prepare()
   // iOS 16.4+: auch bei Stummschalter abspielen, wie bei Medien üblich
   const session = (navigator as Navigator & { audioSession?: { type: string } }).audioSession
-  if (session && session.type !== 'playback') session.type = 'playback'
+  if (session && !capturing && session.type !== 'playback') session.type = 'playback'
 }
 
 /** einmal beim Start: bei jeder Berührung entsperren, beim Verlassen der App den AudioContext schließen */
