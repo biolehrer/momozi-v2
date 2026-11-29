@@ -1,22 +1,29 @@
 <script lang="ts">
-  // Geschichte (#/geschichte?id=…) und Gespräch (#/gespraech?id=…) lesen, als Vollbild ohne Tab-Leiste. Erst steht der
-  // kurze Text für sich, unten „Weiter zu den Fragen“. Dann kommt jede Verständnisfrage als eigener Bildschirm; von dort
-  // führt „Zurück zum Text“ zum Nachschlagen und wieder zur Frage, ohne dass Antworten verloren gehen (lib/story.ts).
+  // Geschichte (#/geschichte?id=…) und Gespräch (#/gespraech?id=…) lesen, als Vollbild ohne Tab-Leiste. Erst kommt eine
+  // kurze Startkarte (Art, Titel, Szene, wie die Worthilfe geht), dann steht der kurze Text für sich, darüber nur der
+  // Titel (antippen zeigt die Szene) und der Zähler der Worthilfen, unten „Weiter zu den Aufgaben“. Dann kommt jede
+  // Aufgabe als eigener Bildschirm, in der Reihenfolge der Daten: Verständnisfrage (bei einer Frage mit `at` zeigt „Wo
+  // steht das?“ die Zeile im Text), Lücke in einer Zeile, Zeilen in die richtige Reihenfolge bringen, Wortpaare. Von
+  // jeder Aufgabe führt „Zurück zum Text“ zum Nachschlagen und wieder zurück, ohne dass Antworten verloren gehen
+  // (lib/story.ts).
   // Die Geschichte ist Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Vorerst nur zum
   // Lesen, ohne Aussprache (Aufnahmen je Sprecher kommen später). Pinyin über den Zeichen nach der Pinyin-Stufe wie in
   // den Übungen (lib/pinyin-mode.ts, umstellbar über das Zahnrad). Beim Lesen keine Übersetzung ganzer Sätze: Antippen
-  // eines Wortes deckt erst sein fehlendes Pinyin auf, dann seine Bedeutung unter der Zeile (wordTap). Bedeutungen gibt
-  // es höchstens drei je Text (WORD_HELPS, Zähler über dem Text); jede zählt als Fehler und bringt ihr Wort als nicht
-  // gewusst in die Lernkartei (readingResult). Weiter geht es, wenn die Frage richtig beantwortet ist; ausgewertet wird
-  // der erste Versuch. Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit
-  // Übersetzung nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts
-  // kommen erst mit ihrer Aufnahme.
+  // eines Wortes deckt erst sein fehlendes Pinyin auf, dann seine Bedeutung, gesammelt unter dem Text (wordTap).
+  // Bedeutungen gibt es höchstens drei je Text (WORD_HELPS, Zähler über dem Text); jede zählt als Fehler und bringt ihr
+  // Wort als nicht gewusst in die Lernkartei (readingResult), ebenso die Wörter verfehlter Lücken und falsch
+  // zugeordneter Paare. Weiter geht es, wenn die Aufgabe gelöst ist; ausgewertet wird der erste Versuch. Am Ende XP wie
+  // für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung nachlesen (Antippen
+  // einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts kommen erst mit ihrer Aufnahme.
   import { tick } from 'svelte'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
   import QuickMenu from '../components/QuickMenu.svelte'
+  import Hanzi from '../components/Hanzi.svelte'
+  import Pinyin from '../components/Pinyin.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import Done from '../components/lesson/Done.svelte'
+  import Pairs from '../components/lesson/Pairs.svelte'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
@@ -24,11 +31,24 @@
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { displayPinyin } from '../lib/pinyin'
   import { levelSummaries } from '../lib/progress'
+  import { wordItem, type ItemId } from '../lib/memory'
   import { finishNode, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom, shuffle } from '../lib/rng'
   import { back, go, route } from '../lib/router.svelte'
   import { streak } from '../lib/streak.svelte'
-  import { chatSides, namedLines, nextLineHelp, questionOrder, readingResult, readingShare, WORD_HELPS, wordTap, type LineHelp } from '../lib/story'
+  import {
+    chatSides,
+    gapChoices,
+    namedLines,
+    nextLineHelp,
+    orderDeck,
+    orderPick,
+    readingResult,
+    readingShare,
+    WORD_HELPS,
+    wordTap,
+    type LineHelp,
+  } from '../lib/story'
   import type { TextLine } from '../lib/content'
 
   const data = course.data!
@@ -46,25 +66,46 @@
   const sides = text && chat ? chatSides(text) : new Map<string, 'left' | 'right'>()
   /** Zeilen mit Namen darüber: nur wenn auf der Seite jemand anderes spricht */
   const named = text ? namedLines(text.lines, sides) : new Set<string>()
-  const questions = text ? questionOrder(text) : []
-  /** Antworten je Frage in gemischter Reihenfolge (in den Daten steht die richtige oft vorn) */
+  /** Aufgaben in der Reihenfolge der Daten */
+  const tasks = text?.questions ?? []
+  /** nur Verständnisfragen: „Frage“, sonst „Aufgabe“ */
+  const onlyQuestions = tasks.every((t) => !t.type)
+  const taskName = onlyQuestions ? 'Frage' : 'Aufgabe'
+  const tasksName = onlyQuestions ? 'Fragen' : 'Aufgaben'
+  const lineById = new Map((text?.lines ?? []).map((l) => [l.id, l]))
+  // gemischt je Aufgabe: Antworten der Fragen (in den Daten steht die richtige oft vorn), Antworten der Lücken, Zeilen
+  // der Reihenfolge
   const rng = makeRng(seedFrom(`${id}:${Date.now()}`))
-  const orders = questions.map((q) => shuffle([...q.options.keys()], rng))
+  const orders = tasks.map((t) => (t.type ? [] : shuffle([...t.options.keys()], rng)))
+  const gaps = tasks.map((t) => (t.type === 'gap' && lineById.has(t.line) ? gapChoices(t, lineById.get(t.line)!, rng) : null))
+  const decks = tasks.map((t) => (t.type === 'order' ? orderDeck(t.lines, rng) : []))
 
-  /** je Frage: falsch gewählte Antworten, gelöst */
-  let answers = $state(questions.map(() => ({ wrong: [] as number[], solved: false })))
-  /** Text oder Frage */
-  let view = $state<'text' | 'question'>('text')
-  /** die Frage, bei der man ist, auch während man im Text nachschlägt; -1: beim ersten Lesen */
+  /**
+   * je Aufgabe: falsch gewählte Antworten (Frage: Stelle, Lücke: Wort), angetippte Zeilen der Reihenfolge, beim ersten
+   * Versuch verfehlt (Reihenfolge, Paare), Wackeln nach falscher Reihenfolge, gelöst
+   */
+  let answers = $state(
+    tasks.map(() => ({ wrong: [] as number[], wrongKeys: [] as string[], picked: [] as string[], missed: false, shake: false, solved: false })),
+  )
+  /** Lernkartei: Wörter verfehlter Lücken und falsch zugeordneter Paare */
+  const missedItems: ItemId[] = []
+  /** Startkarte, Text oder Aufgabe */
+  let view = $state<'intro' | 'text' | 'question'>('intro')
+  /** über dem Text: Szene aufgeklappt (Antippen des Titels) */
+  let showScene = $state(false)
+  /** die Aufgabe, bei der man ist, auch während man im Text nachschlägt; -1: beim ersten Lesen */
   let current = $state(-1)
+  /** Zeile, die „Wo steht das?“ im Text markiert */
+  let pointed = $state('')
   const solved = $derived(answers.filter((a) => a.solved).length)
   /** beim Lesen: Wörter mit aufgedecktem Pinyin und Wörter mit aufgedeckter Bedeutung (die Worthilfen) */
   let peeked = $state<string[]>([])
   let helped = $state<string[]>([])
-  /** Bedeutungen unter den Zeilen: je Zeile die Wörter, deren Bedeutung dort steht */
-  let glosses = $state<Record<string, string[]>>({})
-  /** Zeile, unter der steht, dass keine Worthilfe mehr übrig ist */
-  let spentAt = $state('')
+  /** zuletzt ein Wort ohne übrige Worthilfe angetippt: der Hinweis steht unter dem Text */
+  let spent = $state(false)
+  /** Bedeutung, die unter dem Text kurz aufleuchtet (eben aufgedeckt oder noch einmal angetippt) */
+  let flash = $state('')
+  let flashTimer: ReturnType<typeof setTimeout> | undefined
   const helpsLeft = $derived(WORD_HELPS - helped.length)
   /** nach den Fragen: den Text mit Übersetzung nachlesen */
   let reviewing = $state(false)
@@ -100,26 +141,35 @@
   const helpOf = (line: TextLine): LineHelp => help[line.id] ?? 'keine'
 
   const speaker = (who: string) => text?.speakers[who]?.de ?? who
+  /** Gespräch: wen man spielt */
+  const roleNote = chat && text?.role && text.speakers[text.role] ? `Du bist ${speaker(text.role)}, deine Zeilen stehen rechts.` : ''
 
   /** Stellen der Zeile, deren Wort zu den Schlüsseln gehört */
   const placesOf = (line: TextLine, keys: readonly string[]) => line.words.flatMap((k, i) => (keys.includes(k) ? [i] : []))
 
-  /** Antippen eines Wortes beim Lesen: erst fehlendes Pinyin, dann die Bedeutung unter dieser Zeile (eine Worthilfe) */
-  function tapWord(line: TextLine, key: string) {
+  /**
+   * Antippen eines Wortes beim Lesen: erst fehlendes Pinyin, dann die Bedeutung (eine Worthilfe). Bedeutungen stehen
+   * gesammelt unter dem Text; eine neue oder noch einmal angetippte leuchtet dort kurz auf.
+   */
+  async function tapWord(key: string) {
     const tap = wordTap(key, showsPinyin(pinyin, key) || peeked.includes(key), helped)
-    spentAt = tap === 'aus' ? line.id : ''
+    spent = tap === 'aus'
     if (tap === 'pinyin') peeked.push(key)
     if (tap === 'bedeutung') helped.push(key)
-    const here = glosses[line.id] ?? []
-    // eine schon aufgedeckte Bedeutung lässt sich unter jeder Zeile zeigen und wieder wegtippen
-    if (tap === 'bedeutung' || (tap === 'wieder' && !here.includes(key))) glosses[line.id] = [...here, key]
-    else if (tap === 'wieder') glosses[line.id] = here.filter((k) => k !== key)
+    if (tap !== 'bedeutung' && tap !== 'wieder') return
+    flash = key
+    clearTimeout(flashTimer)
+    flashTimer = setTimeout(() => (flash = ''), 1400)
+    await tick()
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+    document.getElementById(`gloss-${helped.indexOf(key)}`)?.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' })
   }
 
-  /** Frage `i` (ab 0) zeigen, von oben */
+  /** Aufgabe `i` (ab 0) zeigen, von oben */
   async function showQuestion(i: number) {
     current = i
     view = 'question'
+    pointed = ''
     await tick()
     window.scrollTo({ top: 0 })
     questionHead?.focus()
@@ -132,27 +182,69 @@
     window.scrollTo({ top: 0 })
   }
 
-  /** aus dem Text weiter: zur Frage, bei der man war, beim ersten Mal zur ersten */
+  /** „Wo steht das?“: zum Text, die Zeile mittig und markiert */
+  async function showLine(lineId: string) {
+    pointed = lineId
+    view = 'text'
+    await tick()
+    document.getElementById(`line-${lineId}`)?.scrollIntoView({ block: 'center' })
+  }
+
+  /** aus dem Text weiter: zur Aufgabe, bei der man war, beim ersten Mal zur ersten */
   function toQuestions() {
-    if (!questions.length) return finish()
+    if (!tasks.length) return finish()
     showQuestion(Math.max(current, 0))
   }
 
-  /** Antwort `o` auf die Frage, bei der man ist */
-  function choose(o: number) {
-    const a = answers[current]
-    if (!a || a.solved || a.wrong.includes(o)) return
-    if (o !== questions[current].answer) {
-      a.wrong.push(o)
-      return
-    }
-    a.solved = true
+  function solve() {
+    answers[current].solved = true
     solvedAt = performance.now()
   }
 
-  /** nach der richtigen Antwort: nächste Frage oder Abschluss */
+  /** Antwort `o` auf die Verständnisfrage, bei der man ist */
+  function choose(o: number) {
+    const t = tasks[current]
+    const a = answers[current]
+    if (!t || t.type || a.solved || a.wrong.includes(o)) return
+    if (o !== t.answer) a.wrong.push(o)
+    else solve()
+  }
+
+  /** Wort `k` für die Lücke; beim ersten Fehlgriff kommt das richtige Wort als nicht gewusst in die Lernkartei */
+  function chooseGap(k: string) {
+    const g = gaps[current]
+    const a = answers[current]
+    if (!g || a.solved || a.wrongKeys.includes(k)) return
+    if (k === g.right) return solve()
+    if (!a.wrongKeys.length) missedItems.push(wordItem(g.right))
+    a.wrongKeys.push(k)
+  }
+
+  /** Zeile antippen (Reihenfolge): nächste Nummer; sind alle nummeriert, wird geprüft, falsch fängt es neu an */
+  function pickLine(lineId: string) {
+    const t = tasks[current]
+    const a = answers[current]
+    if (t?.type !== 'order' || a.solved || a.shake) return
+    a.picked = orderPick(a.picked, lineId)
+    if (a.picked.length < t.lines.length) return
+    if (a.picked.every((x, i) => x === t.lines[i])) return solve()
+    a.missed = true
+    a.shake = true
+    setTimeout(() => {
+      a.shake = false
+      a.picked = []
+    }, 700)
+  }
+
+  /** Wortpaare: ein falsches Paar zählt sofort (auch wenn man danach im Text nachschlägt) */
+  function pairsMistake(items: string[]) {
+    answers[current].missed = true
+    missedItems.push(...items)
+  }
+
+  /** nach der richtigen Antwort: nächste Aufgabe oder Abschluss */
   function next() {
-    if (current + 1 < questions.length) showQuestion(current + 1)
+    if (current + 1 < tasks.length) showQuestion(current + 1)
     else finish()
   }
 
@@ -160,7 +252,8 @@
     if (!node || saving || finished) return
     saving = true
     const before = streak.today
-    const result = readingResult(answers.filter((a) => !a.wrong.length).length, questions.length, helped)
+    const firstTry = answers.filter((a) => !a.wrong.length && !a.wrongKeys.length && !a.missed).length
+    const result = readingResult(firstTry, tasks.length, helped, missedItems)
     try {
       const res = await finishNode(node, result)
       const after = stepAfter(data.steps, node.id)
@@ -206,8 +299,8 @@
     back('/')
   }
 
-  const asking = $derived(view === 'question' && current >= 0 && current < questions.length)
-  const share = $derived(readingShare(current >= 0, solved, questions.length))
+  const asking = $derived(view === 'question' && current >= 0 && current < tasks.length)
+  const share = $derived(readingShare(current >= 0, solved, tasks.length))
 
   function onkeydown(e: KeyboardEvent) {
     if (confirmExit || menuOpen || !text) return
@@ -223,7 +316,10 @@
     if (e.key === 'Escape') return close()
     if (e.key === 'Enter' && !e.repeat) {
       // im Text gehört Enter auf einem Wort dem Wort; sonst geht es weiter wie mit dem Knopf unten
-      if (view === 'text' && !(e.target instanceof HTMLButtonElement)) {
+      if (view === 'intro' && !(e.target instanceof HTMLButtonElement)) {
+        e.preventDefault()
+        showText()
+      } else if (view === 'text' && !(e.target instanceof HTMLButtonElement)) {
         e.preventDefault()
         toQuestions()
       } else if (asking && answers[current].solved && performance.now() - solvedAt > 150) {
@@ -232,9 +328,14 @@
       }
       return
     }
-    // Tasten 1–4 wählen eine Antwort
+    // Tasten 1–4 wählen eine Antwort oder die nächste Zeile der Reihenfolge
     const n = Number(e.key)
-    if (asking && n >= 1 && n <= orders[current].length) choose(orders[current][n - 1])
+    if (!asking || !Number.isInteger(n) || n < 1) return
+    const t = tasks[current]
+    const g = gaps[current]
+    if (!t.type && n <= orders[current].length) choose(orders[current][n - 1])
+    else if (t.type === 'gap' && g && n <= g.options.length) chooseGap(g.options[n - 1])
+    else if (t.type === 'order' && n <= decks[current].length) pickLine(decks[current][n - 1])
   }
 </script>
 
@@ -268,51 +369,155 @@
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if asking}
-      {@const q = questions[current]}
+      {@const t = tasks[current]}
       {@const a = answers[current]}
-      <section class="question" aria-labelledby="question-head">
-        <span class="q-label">Frage {current + 1} von {questions.length}</span>
-        <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>{q.q}</h2>
-        <div class="options one">
-          {#each orders[current] as o, k (o)}
-            <button
-              class="option"
-              class:good={a.solved && o === q.answer}
-              class:bad={a.wrong.includes(o)}
-              class:dim={a.solved && o !== q.answer && !a.wrong.includes(o)}
-              disabled={a.solved || a.wrong.includes(o)}
-              onclick={() => choose(o)}
-            >
-              {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
-              {q.options[o]}
-            </button>
-          {/each}
-        </div>
-        {#if a.solved}
-          <p class="q-result good" role="status"><Icon name="check" size={18} stroke={3} />Richtig!</p>
-        {:else if a.wrong.length}
-          <p class="q-result bad" role="status">Nicht ganz. Schau im Text nach und versuch es noch einmal.</p>
-        {/if}
+      {#key current}
+        <section class="question" aria-labelledby="question-head">
+          <span class="q-label">{taskName} {current + 1} von {tasks.length}</span>
+          {#if !t.type}
+            <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>{t.q}</h2>
+            <div class="options one">
+              {#each orders[current] as o, k (o)}
+                <button
+                  class="option"
+                  class:good={a.solved && o === t.answer}
+                  class:bad={a.wrong.includes(o)}
+                  class:dim={a.solved && o !== t.answer && !a.wrong.includes(o)}
+                  disabled={a.solved || a.wrong.includes(o)}
+                  onclick={() => choose(o)}
+                >
+                  {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
+                  {t.options[o]}
+                </button>
+              {/each}
+            </div>
+            {#if t.at && !a.solved}
+              {@const at = t.at}
+              <button class="btn where" onclick={() => showLine(at)}><Icon name="search" size={18} />Wo steht das?</button>
+            {/if}
+          {:else if t.type === 'gap'}
+            {@const line = lineById.get(t.line)}
+            {@const g = gaps[current]}
+            <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>Welches Wort fehlt?</h2>
+            {#if line && g}
+              <div class="gap-line">
+                <SentenceText s={line} {pinyin} size="lg" gap={t.gap} fill={a.solved ? g.right : null} fillState={a.solved ? 'good' : null} />
+              </div>
+              <div class="options zh">
+                {#each g.options as k, i (k)}
+                  {@const w = data.words.get(k)}
+                  <button
+                    class="option"
+                    class:good={a.solved && k === g.right}
+                    class:bad={a.wrongKeys.includes(k)}
+                    class:dim={a.solved && k !== g.right && !a.wrongKeys.includes(k)}
+                    disabled={a.solved || a.wrongKeys.includes(k)}
+                    onclick={() => chooseGap(k)}
+                  >
+                    {#if !a.solved}<kbd class="key">{i + 1}</kbd>{/if}
+                    {#if w}
+                      <!-- Pinyin wie beim gesuchten Wort, damit es nicht verrät, welche Antwort neu ist -->
+                      {#if showsPinyin(pinyin, g.right) || a.solved}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+                      <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
+                    {:else}{k}{/if}
+                  </button>
+                {/each}
+              </div>
+            {/if}
+          {:else if t.type === 'order'}
+            <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>
+              In welcher Reihenfolge stehen die Sätze {chat ? 'im Gespräch' : 'in der Geschichte'}?
+            </h2>
+            <p class="muted small hint">Tippe sie der Reihe nach an. Nochmal antippen nimmt die Nummer zurück.</p>
+            <ol class="deck">
+              {#each decks[current] as lineId, k (lineId)}
+                {@const line = lineById.get(lineId)}
+                {@const n = a.picked.indexOf(lineId)}
+                {#if line}
+                  <li>
+                    <button
+                      class="option card"
+                      class:picked={n >= 0}
+                      class:good={a.solved}
+                      class:shake={a.shake}
+                      disabled={a.solved}
+                      aria-label={n >= 0 ? `Satz ${k + 1}, an Stelle ${n + 1}` : `Satz ${k + 1}`}
+                      onclick={() => pickLine(lineId)}
+                    >
+                      <span class="num" aria-hidden="true">{n >= 0 ? n + 1 : ''}</span>
+                      <span class="card-text">
+                        {#if line.who}<span class="who-small">{speaker(line.who)}</span>{/if}
+                        <SentenceText s={line} {pinyin} size="sm" tappable={false} />
+                      </span>
+                    </button>
+                  </li>
+                {/if}
+              {/each}
+            </ol>
+          {:else}
+            <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>
+              Finde die Paare aus {chat ? 'dem Gespräch' : 'der Geschichte'}.
+            </h2>
+            {#if a.solved}
+              <p class="muted small">Alle Paare gefunden.</p>
+            {:else}
+              <div class="pairs-task">
+                <Pairs ex={{ kind: 'pairs', keys: t.words }} {pinyin} onresult={() => solve()} onmistake={pairsMistake} />
+              </div>
+            {/if}
+          {/if}
+          {#if a.solved}
+            <p class="q-result good" role="status"><Icon name="check" size={18} stroke={3} />Richtig!</p>
+          {:else if a.wrong.length || a.wrongKeys.length || (t.type === 'order' && a.missed && (a.shake || !a.picked.length))}
+            <p class="q-result bad" role="status">Nicht ganz. Schau im Text nach und versuch es noch einmal.</p>
+          {/if}
+        </section>
+      {/key}
+    {:else if view === 'intro' && !reviewing}
+      <!-- Startkarte: worum es geht und wie die Worthilfe funktioniert, damit über dem Text nur der Text steht -->
+      <section class="intro" aria-labelledby="intro-head">
+        <span class="kicker"><Icon name={chat ? 'chat' : 'book'} size={18} />{kindName}</span>
+        <h1 id="intro-head">{text.title}</h1>
+        <p class="meta">{text.lines.length} {text.lines.length === 1 ? 'Satz' : 'Sätze'} · {tasks.length} {tasks.length === 1 ? taskName : tasksName}</p>
+        <p class="scene">{text.scene}</p>
+        {#if roleNote}<p class="muted">{roleNote}</p>{/if}
+        <ul class="facts">
+          <li>
+            <Icon name="search" size={20} />
+            <span>
+              Unbekanntes Wort? Tippe darauf, {anyMissing ? 'erst für das Pinyin, dann für die Bedeutung' : 'um die Bedeutung zu sehen'}.
+              Höchstens {WORD_HELPS} Bedeutungen, jede zählt als Fehler.
+            </span>
+          </li>
+          <li><Icon name="eye" size={20} /><span>Ganze Sätze übersetzt siehst du nach den {tasksName}.</span></li>
+        </ul>
       </section>
     {:else}
       <header class="head">
-        <span class="kicker"><Icon name={chat ? 'chat' : 'book'} size={18} />{kindName}</span>
-        <h1>{text.title}</h1>
-        <p class="muted scene">{text.scene}</p>
-        <p class="muted small">
-          {#if chat && text.role && text.speakers[text.role]}Du bist {speaker(text.role)}, deine Zeilen stehen rechts.{' '}{/if}
-          {#if reviewing}
+        <div class="title-row">
+          <!-- nur der Titel; die Szene zeigt ein Tipp darauf -->
+          <h1>
+            <button class="title-btn" aria-expanded={showScene} onclick={() => (showScene = !showScene)}>
+              {text.title}<span class="more" class:open={showScene} aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span>
+            </button>
+          </h1>
+          {#if !reviewing}
+            <span class="helps" class:spent={!helpsLeft} role="status">
+              {helpsLeft ? `Noch ${helpsLeft} ${helpsLeft === 1 ? 'Worthilfe' : 'Worthilfen'}` : 'Keine Worthilfe mehr'}
+            </span>
+          {/if}
+        </div>
+        {#if showScene}
+          <div class="scene-box">
+            <p>{text.scene}</p>
+            {#if roleNote}<p class="small muted">{roleNote}</p>{/if}
+          </div>
+        {/if}
+        {#if reviewing}
+          <p class="muted small">
             Tippe auf {chat ? 'eine Sprechblase' : 'eine Zeile'},
             {anyMissing ? 'um das fehlende Pinyin zu sehen, und noch einmal für die Übersetzung.' : 'um die Übersetzung zu sehen.'}
-          {:else}
-            Unbekanntes Wort? Tippe darauf, {anyMissing ? 'erst für das Pinyin, dann für die Bedeutung' : 'um die Bedeutung zu sehen'}. Jede
-            Bedeutung zählt als Fehler. Ganze Sätze übersetzt siehst du nach den Fragen.
-          {/if}
-        </p>
-        {#if !reviewing}
-          <span class="helps" class:spent={!helpsLeft} role="status">
-            {helpsLeft ? `Noch ${helpsLeft} ${helpsLeft === 1 ? 'Worthilfe' : 'Worthilfen'}` : 'Keine Worthilfe mehr'}
-          </span>
+          </p>
         {/if}
       </header>
 
@@ -320,7 +525,13 @@
         {#each text.lines as line, i (line.id)}
           {@const h = helpOf(line)}
           <!-- turn: jemand anderes spricht als in der Zeile davor (etwas mehr Abstand) -->
-          <li class="line" class:right={!!line.who && sides.get(line.who) === 'right'} class:turn={i > 0 && text.lines[i - 1].who !== line.who}>
+          <li
+            class="line"
+            id="line-{line.id}"
+            class:right={!!line.who && sides.get(line.who) === 'right'}
+            class:turn={i > 0 && text.lines[i - 1].who !== line.who}
+            class:pointed={pointed === line.id}
+          >
             {#if line.who && named.has(line.id)}<span class="who">{speaker(line.who)}</span>{/if}
             <div class="bubble">
               {#if reviewing}
@@ -339,7 +550,7 @@
                   </div>
                 {/if}
               {:else}
-                <!-- jedes Wort ein Knopf: erst fehlendes Pinyin, dann die Bedeutung (markiert, darunter erklärt) -->
+                <!-- jedes Wort ein Knopf: erst fehlendes Pinyin, dann die Bedeutung (markiert, erklärt unter dem Text) -->
                 <div class="line-text">
                   <SentenceText
                     s={line}
@@ -347,25 +558,29 @@
                     size="sm"
                     revealed={placesOf(line, [...peeked, ...helped])}
                     marks={placesOf(line, helped)}
-                    ontap={(_, key) => tapWord(line, key)}
+                    ontap={(_, key) => tapWord(key)}
                   />
                 </div>
-                {#if glosses[line.id]?.length || spentAt === line.id}
-                  <div class="glosses" aria-live="polite">
-                    {#each glosses[line.id] ?? [] as k (k)}
-                      {@const w = data.words.get(k)}
-                      {#if w}
-                        <p class="gloss"><span class="g-zh" lang="zh-Hans">{w.s}</span> <span class="g-py">{displayPinyin(w.n)}</span> {w.m}</p>
-                      {/if}
-                    {/each}
-                    {#if spentAt === line.id}<p class="gloss spent">Keine Worthilfe mehr übrig. Nach den Fragen kannst du alles nachlesen.</p>{/if}
-                  </div>
-                {/if}
               {/if}
             </div>
           </li>
         {/each}
       </ol>
+      {#if !reviewing && (helped.length || spent)}
+        <!-- aufgedeckte Bedeutungen gesammelt unter dem Text, damit die Zeilen beieinander bleiben -->
+        <section class="lookup" aria-label="Nachgeschlagen" aria-live="polite">
+          <span class="lookup-head" aria-hidden="true">Nachgeschlagen</span>
+          {#each helped as k, i (k)}
+            {@const w = data.words.get(k)}
+            {#if w}
+              <p class="gloss" class:flash={flash === k} id="gloss-{i}">
+                <span class="g-zh" lang="zh-Hans">{w.s}</span> <span class="g-py">{displayPinyin(w.n)}</span> <span class="g-de">{w.m}</span>
+              </p>
+            {/if}
+          {/each}
+          {#if spent}<p class="gloss spent">Keine Worthilfe mehr übrig. Nach den {tasksName} kannst du alles nachlesen.</p>{/if}
+        </section>
+      {/if}
     {/if}
   </div>
 </div>
@@ -376,14 +591,16 @@
     <div class="dock-inner">
       {#if reviewing}
         <button class="btn primary" onclick={backToResult}>Zurück zum Ergebnis <kbd class="key">↵</kbd></button>
+      {:else if view === 'intro'}
+        <button class="btn primary" onclick={showText}>Lesen <kbd class="key">↵</kbd></button>
       {:else if !asking}
         <button class="btn primary" disabled={saving} onclick={toQuestions}>
-          {!questions.length ? 'Fertig' : current < 0 ? 'Weiter zu den Fragen' : `Zurück zu Frage ${current + 1}`}
+          {!tasks.length ? 'Fertig' : current < 0 ? `Weiter zu den ${tasksName}` : `Zurück zu ${taskName} ${current + 1}`}
           <kbd class="key">↵</kbd>
         </button>
       {:else if answers[current].solved}
         <button class="btn good" disabled={saving} onclick={next}>
-          {current + 1 < questions.length ? 'Weiter' : 'Fertig'} <kbd class="key">↵</kbd>
+          {current + 1 < tasks.length ? 'Weiter' : 'Fertig'} <kbd class="key">↵</kbd>
         </button>
       {:else}
         <button class="btn to-text" onclick={showText}><Icon name={chat ? 'chat' : 'book'} size={20} />Zurück zum Text</button>
@@ -474,10 +691,98 @@
     margin: 0;
     font-size: 1.5rem;
     line-height: 1.25;
-    text-wrap: balance;
+  }
+  /* über dem Text: Titel (antippen zeigt die Szene) und Zähler der Worthilfen in einer Reihe */
+  .title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 12px;
+  }
+  .title-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    margin: 0 -6px;
+    padding: 0 6px;
+    border: none;
+    border-radius: 10px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .title-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .more {
+    display: inline-flex;
+    color: var(--muted);
+    transform: rotate(90deg);
+    transition: transform 0.2s ease;
+  }
+  .more.open {
+    transform: rotate(-90deg);
+  }
+  .scene-box {
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: var(--surface-2);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    line-height: 1.45;
   }
   .scene {
+    margin: 0;
+    font-size: 1.1rem;
     line-height: 1.45;
+  }
+  /* Startkarte vor dem Lesen */
+  .intro {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 12vh;
+  }
+  .intro h1 {
+    margin: 0;
+    font-size: 1.75rem;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  .intro p {
+    margin: 0;
+  }
+  .meta {
+    margin-top: -4px !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .facts {
+    list-style: none;
+    margin: 14px 0 0;
+    padding: 14px 0 0;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+  .facts li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .facts :global(svg) {
+    flex: none;
+    margin-top: 1px;
   }
   .lines {
     list-style: none;
@@ -533,16 +838,45 @@
   .line-text :global(.sentence) {
     justify-content: flex-start;
   }
-  .glosses {
-    padding: 0 10px 8px;
+  /* aufgedeckte Bedeutungen unter dem Text */
+  .lookup {
+    margin-top: 22px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
     display: flex;
     flex-direction: column;
     gap: 2px;
   }
+  .lookup-head {
+    margin-bottom: 4px;
+    font-size: 0.78rem;
+    font-weight: 650;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
   .gloss {
-    margin: 0;
-    font-size: 0.9rem;
+    margin: 0 -8px;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 0.95rem;
     line-height: 1.45;
+    /* beim Hinscrollen über dem Knopf unten */
+    scroll-margin-bottom: calc(120px + var(--safe-bottom));
+  }
+  .gloss.flash {
+    animation: flash 1.4s ease-out;
+  }
+  @keyframes flash {
+    from,
+    30% {
+      background: var(--accent-soft);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .gloss.flash {
+      background: var(--accent-soft);
+    }
   }
   .g-zh {
     font-family: var(--font-zh);
@@ -556,8 +890,6 @@
   }
   /* Zähler der Worthilfen über dem Text */
   .helps {
-    align-self: flex-start;
-    margin-top: 4px;
     padding: 4px 12px;
     border-radius: 999px;
     font-size: 0.85rem;
@@ -613,8 +945,7 @@
       background: transparent;
     }
   }
-  .chat .de,
-  .chat .glosses {
+  .chat .de {
     padding: 0 14px 10px;
   }
   .chat .line-text {
@@ -648,6 +979,88 @@
   .question .option {
     min-height: 56px;
     font-size: 1rem;
+  }
+  .where {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  /* „Wo steht das?“: die Zeile im Text markiert */
+  .line.pointed .bubble {
+    border-radius: 12px;
+    box-shadow: 0 0 0 3px var(--accent);
+    background: var(--accent-soft);
+  }
+  .gap-line {
+    padding: 8px 0 4px;
+  }
+  .hint {
+    margin: -6px 0 4px;
+  }
+  /* Reihenfolge: Karten mit Nummer links */
+  .deck {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .card {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+  }
+  .card-text {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .card-text :global(.sentence) {
+    justify-content: flex-start;
+  }
+  .who-small {
+    font-size: 0.78rem;
+    font-weight: 650;
+    color: var(--muted);
+  }
+  .num {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px dashed var(--line);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 750;
+  }
+  .card.picked .num {
+    border: none;
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .card.shake {
+    border-color: var(--bad);
+    background: var(--bad-soft);
+    animation: shake 0.35s;
+  }
+  @keyframes shake {
+    25% {
+      transform: translateX(-5px);
+    }
+    75% {
+      transform: translateX(5px);
+    }
+  }
+  /* Wortpaare: die Überschrift steht schon über der Aufgabe */
+  .pairs-task :global(.ex-label) {
+    display: none;
   }
   .q-result {
     margin: 0;

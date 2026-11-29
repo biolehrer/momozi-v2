@@ -1,20 +1,32 @@
-// Geschichte und Gespräch lesen (später auch hören): erst der Text für sich, dann jede Frage einzeln, in der
-// Reihenfolge des Texts; im Gespräch je Sprecher eine Seite für die Sprechblasen. Beim Lesen deckt Antippen eines Wortes
-// erst sein fehlendes Pinyin auf, dann seine Bedeutung: höchstens WORD_HELPS Worthilfen je Text, jede zählt als Fehler.
-// Ganze Sätze übersetzt gibt es erst nach den Fragen zum Nachlesen (Antippen einer Zeile). Reine Rechenlogik für
-// views/Story.svelte.
-import type { ReadingText, TextLine, TextQuestion } from './content.ts'
+// Geschichte und Gespräch lesen (später auch hören): erst der Text für sich, dann jede Aufgabe einzeln, in der
+// Reihenfolge der Daten (Verständnisfragen, Lücke, Reihenfolge, Wortpaare); im Gespräch je Sprecher eine Seite für die
+// Sprechblasen. Beim Lesen deckt Antippen eines Wortes erst sein fehlendes Pinyin auf, dann seine Bedeutung: höchstens
+// WORD_HELPS Worthilfen je Text, jede zählt als Fehler. Ganze Sätze übersetzt gibt es erst nach den Aufgaben zum
+// Nachlesen (Antippen einer Zeile). Reine Rechenlogik für views/Story.svelte.
+import type { ReadingText, TextGap, TextLine } from './content.ts'
 import { wordItem, type ItemId } from './memory.ts'
+import { shuffle, type Rng } from './rng.ts'
+
+/** Lücke: das richtige Wort (`words[gap]` der Zeile) und die drei Antworten gemischt */
+export function gapChoices(task: Pick<TextGap, 'gap' | 'wrong'>, line: Pick<TextLine, 'words'>, rng: Rng): { right: string; options: string[] } {
+  const right = line.words[task.gap]
+  return { right, options: shuffle([right, ...task.wrong], rng) }
+}
+
+/** Reihenfolge: die Zeilen gemischt, aber nie schon in der richtigen Reihenfolge (sonst um eins verschoben) */
+export function orderDeck(lines: readonly string[], rng: Rng): string[] {
+  const deck = shuffle(lines, rng)
+  if (deck.length > 1 && deck.every((id, i) => id === lines[i])) deck.push(deck.shift()!)
+  return deck
+}
 
 /**
- * Fragen in der Reihenfolge des Texts: nach der Stelle ihrer Zeile `at`, Fragen ohne `at` (oder mit einer Zeile, die es
- * nicht gibt) am Ende. Sonst bleibt die Reihenfolge der Daten.
+ * Antippen einer Zeile in der Reihenfolge-Aufgabe: Sie bekommt die nächste Nummer. Eine schon nummerierte Zeile gibt
+ * ihre Nummer zurück und alle späteren mit, so lässt sich ab dort neu ordnen.
  */
-export function questionOrder(text: Pick<ReadingText, 'lines' | 'questions'>): TextQuestion[] {
-  const pos = new Map(text.lines.map((l, i) => [l.id, i]))
-  const end = text.lines.length
-  const at = (q: TextQuestion) => (q.at !== undefined ? (pos.get(q.at) ?? end) : end)
-  return [...text.questions].sort((a, b) => at(a) - at(b))
+export function orderPick(picked: readonly string[], id: string): string[] {
+  const at = picked.indexOf(id)
+  return at < 0 ? [...picked, id] : picked.slice(0, at)
 }
 
 /** so viele Wörter darf man beim Lesen eines Texts aufdecken (ihre Bedeutung); jedes zählt als Fehler */
@@ -38,15 +50,18 @@ export function wordTap(key: string, pinyinShown: boolean, helped: readonly stri
 }
 
 /**
- * Ergebnis eines Texts für den Lernstand: richtig sind die Fragen, die beim ersten Versuch stimmten; jede Worthilfe
- * zählt als Fehler und bringt ihr Wort als nicht gewusst in die Lernkartei
+ * Ergebnis eines Texts für den Lernstand: richtig sind die Aufgaben, die beim ersten Versuch stimmten; jede Worthilfe
+ * zählt als Fehler und bringt ihr Wort als nicht gewusst in die Lernkartei, ebenso `missed` (Wörter einer verfehlten
+ * Lücke oder falsch zugeordneter Paare)
  */
 export function readingResult(
   firstTry: number,
-  questions: number,
+  tasks: number,
   helped: readonly string[],
+  missed: readonly ItemId[] = [],
 ): { first: Record<ItemId, boolean>; correct: number; answered: number } {
-  return { first: Object.fromEntries(helped.map((k) => [wordItem(k), false])), correct: firstTry, answered: questions + helped.length }
+  const first = Object.fromEntries([...helped.map(wordItem), ...missed].map((id) => [id, false]))
+  return { first, correct: firstTry, answered: tasks + helped.length }
 }
 
 /** Hilfe zu einer Zeile beim Nachlesen: keine, fehlendes Pinyin aufgedeckt, dazu die Übersetzung */
@@ -62,9 +77,9 @@ export function nextLineHelp(help: LineHelp, pinyinMissing: boolean): LineHelp {
   return help === 'pinyin' ? 'übersetzung' : 'keine'
 }
 
-/** Fortschrittsbalken: der Text zählt als ein Schritt (gelesen, sobald man zu den Fragen geht), jede gelöste Frage als einer */
-export function readingShare(read: boolean, solved: number, questions: number): number {
-  return Math.min(1, ((read ? 1 : 0) + solved) / (1 + questions))
+/** Fortschrittsbalken: der Text zählt als ein Schritt (gelesen, sobald man zu den Aufgaben geht), jede gelöste als einer */
+export function readingShare(read: boolean, solved: number, tasks: number): number {
+  return Math.min(1, ((read ? 1 : 0) + solved) / (1 + tasks))
 }
 
 /**
