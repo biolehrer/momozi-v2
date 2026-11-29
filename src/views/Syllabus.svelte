@@ -31,7 +31,7 @@
   </p>
   <p class="muted small note">
     Prototyp: Der Lehrplan ist noch ein Entwurf und kann sich ändern.{#if data.tones}{' '}Die Grundlagen der Töne stehen nicht
-      in den Lektionen, sondern unter „Zeichen“.{/if}
+      in den Lektionen, sondern unter „Üben“.{/if}
   </p>
 
   {#if shown.length}

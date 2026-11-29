@@ -3,7 +3,7 @@ import { normalizeNumeric } from './pinyin.ts'
 import type { PinyinMode } from './pinyin-mode.ts'
 
 /**
- * Ein Wort – gleiche Form wie in Momozi, damit sich der Bereich „Zeichen“ später ohne Umbau übernehmen lässt.
+ * Ein Wort – gleiche Form wie in Momozi, damit sich „Zeichen üben“ (Tab „Üben“) später ohne Umbau übernehmen lässt.
  * Felder: s = vereinfachte Zeichen, n = Pinyin in Zahlenschreibweise ("ni3 hao3"), m = deutsche Kurzbedeutung,
  * x = weitere Bedeutungen (Gruppen durch " / "), h = 1: weitere Bedeutungen von Hand nach Alltagsgebrauch sortiert,
  * a = weitere richtige Lesungen.

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { daysUntilDue, isDue, isSecure, MAX_BOX, pickForReview, rememberResult, runOf, type MemoryItem } from './memory'
+import { daysUntilDue, dueSummary, isDue, isSecure, MAX_BOX, pickForReview, rememberResult, runOf, type MemoryItem } from './memory'
 
 // Zeitzone Europe/Berlin (vitest.config.ts)
 const at = (d: number, h = 20) => new Date(2026, 10, d, h, 0).getTime()
@@ -96,5 +96,22 @@ describe('pickForReview', () => {
     const items = [item('a', 3, at(1)), item('d', 0, at(30)), item('e', 2, at(30))]
     expect(pickForReview(items, 3, at(10)).map((i) => i.id)).toEqual(['a', 'd', 'e'])
     expect(pickForReview(items, 3, at(10), false).map((i) => i.id)).toEqual(['a'])
+  })
+})
+
+describe('dueSummary', () => {
+  const item = (id: string, due: number): MemoryItem => ({ id, box: 1, due, seen: 1, wrong: 0, last: 0 })
+
+  it('leere Kartei: nichts fällig, nichts wartet', () => {
+    expect(dueSummary([], at(10))).toEqual({ words: 0, sentences: 0, nextInDays: null })
+  })
+
+  it('zählt fällige Wörter und Sätze getrennt und nennt das nächste noch nicht fällige', () => {
+    const now = at(10)
+    const tomorrow = rememberResult(undefined, 'w:明天', true, now).due
+    const inFour = rememberResult(rememberResult(rememberResult(undefined, 's:x', true, now), 's:x', true, now), 's:x', true, now).due
+    const items = [item('w:你好', now - 1), item('w:好', now), item('s:h1-001', at(2)), item('w:明天', tomorrow), item('s:x', inFour)]
+    expect(dueSummary(items, now)).toEqual({ words: 2, sentences: 1, nextInDays: 1 })
+    expect(dueSummary(items.slice(4), now)).toEqual({ words: 0, sentences: 0, nextInDays: 4 })
   })
 })

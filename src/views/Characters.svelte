@@ -1,9 +1,10 @@
 <script lang="ts">
-  // Bereich „Zeichen“ mit zwei Teilen:
-  // - „Töne“: die vier Töne und der neutrale Ton zum Anhören, Tonpaare, Tonänderungen und die Hörübung
+  // Zwei Unterseiten des Bereichs „Üben“ (PracticeHub.svelte), früher der Tab „Zeichen“:
+  // - „Töne“ (#/toene): die vier Töne und der neutrale Ton zum Anhören, Tonpaare, Tonänderungen und die Hörübung
   //   (#/toene-ueben). Inhalte aus content/toene.json; in den Lektionen stehen nur die konkreten Regeln am Beispiel.
-  // - „Schreiben“: Hier zieht später der heutige Funktionsumfang von Momozì ein (Schreiben mit Strichfolge, Pinyin-,
-  //   Ton- und Bedeutungsabfrage, eigene Decks). Datenform der Wörter ist dafür bereits gleich.
+  // - „Zeichen üben“ (#/schreiben): Hier zieht später der heutige Funktionsumfang von Momozì ein (Schreiben mit
+  //   Strichfolge, Pinyin-, Ton- und Bedeutungsabfrage, eigene Decks). Datenform der Wörter ist dafür bereits gleich.
+  // Die alte Adresse #/zeichen (mit ?teil=schreiben) führt auf dieselben Seiten.
   // Verbindung zum Lernpfad: Jede Lektion nennt unter `write` die Wörter, deren Zeichen in ihr geschrieben werden
   // (content/hskN/lessons.json). Die Schreibübung kommt als eigene Übungsart in die Lektion, und hier lassen sich alle
   // Schreibwörter der abgeschlossenen Lektionen frei wiederholen.
@@ -23,13 +24,7 @@
   const tones = data.tones
 
   type Part = 'toene' | 'schreiben'
-  let part = $state<Part>(!tones || route.query.get('teil') === 'schreiben' ? 'schreiben' : 'toene')
-
-  function show(p: Part) {
-    part = p
-    // Adresse mitführen, ohne die Ansicht neu aufzubauen: Zurück aus der Hörübung landet wieder im selben Teil
-    history.replaceState(history.state, '', p === 'schreiben' ? '#/zeichen?teil=schreiben' : '#/zeichen')
-  }
+  const part: Part = !tones || route.path === '/schreiben' || route.query.get('teil') === 'schreiben' ? 'schreiben' : 'toene'
 
   // Beispiele vorab laden, damit schon das erste Antippen sofort klingt
   $effect(() => {
@@ -49,15 +44,9 @@
   })
 </script>
 
-<Header title="Zeichen" />
+<Header title={part === 'toene' ? 'Töne' : 'Zeichen üben'} backTo="/ueben" />
 
 <div class="page stack" class:no-dock={part !== 'toene'}>
-  {#if tones}
-    <div class="segmented" role="group" aria-label="Teil des Bereichs">
-      <button aria-pressed={part === 'toene'} onclick={() => show('toene')}>Töne</button>
-      <button aria-pressed={part === 'schreiben'} onclick={() => show('schreiben')}>Schreiben</button>
-    </div>
-  {/if}
 
   {#if part === 'toene' && tones}
     <div class="intro">

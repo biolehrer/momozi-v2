@@ -17,7 +17,8 @@ export const ICONS = {
   edit: 'M4 20h4L19 9l-4-4L4 16v4ZM13 7l4 4',
   eye: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12ZM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z',
   replay: 'M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5V9H9',
-  // Tuschpinsel (Tab „Zeichen“): Stiel, Zwinge, bauchige Spitze; bewusst anders als der Bleistift der Lektionen
+  // Tuschpinsel („Zeichen schreiben“ unter „Üben“): Stiel, Zwinge, bauchige Spitze; bewusst anders als der Bleistift
+  // der Lektionen
   brush: 'M15.97 8.03 20.5 3.5M14.49 6.54 17.46 9.51M13.36 7.68C11.45 7.89 8.12 11.63 4.94 19.06C12.37 15.88 16.11 12.55 16.32 10.64Z',
   chevron: 'M9 5l7 7-7 7',
   share: 'M12 3.5v11M7.5 8 12 3.5 16.5 8M5.5 11v8A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5v-8',
@@ -31,6 +32,8 @@ export const ICONS = {
   speaker: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5ZM15.5 9a4.5 4.5 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11',
   undo: 'M9 14 4.5 9.5 9 5M4.5 9.5H15a5 5 0 0 1 0 10h-3',
   flag: 'M6 21V4M6 4.5h11.5l-2.5 4.25 2.5 4.25H6',
+  // Doktorhut (Tab „Üben“): Brett als Raute, Kappe mit runder Unterkante, Quaste an der rechten Ecke
+  cap: 'M12 4 21.5 8.75 12 13.5 2.5 8.75ZM6.5 10.75v5.75c0 1.5 2.5 2.75 5.5 2.75s5.5-1.25 5.5-2.75v-5.75M21.5 8.75V15',
   flame:
     'M12 21.5c-3.6 0-6.5-2.7-6.5-6.3 0-2.6 1.4-4.4 2.9-6 .2 1.6.9 2.7 2 3.3-.4-3.3 1.2-6.4 3.6-9 .4 3 2.3 4.6 3.7 6.3 1.3 1.5 1.8 3 1.8 5.1 0 3.8-3 6.6-7.5 6.6ZM12 21.5c-1.7 0-3-1.2-3-2.9 0-1.6 1.1-2.6 2.3-3.6.1 1 .6 1.6 1.3 1.9.2-1.4.9-2.5 1.9-3.3.3 1.6 1.5 2.4 1.5 4.3 0 2.1-1.6 3.6-4 3.6Z',
   bulb: 'M8.6 14.2a6 6 0 1 1 6.8 0c-.8.6-1.4 1.6-1.4 2.8h-4c0-1.2-.6-2.2-1.4-2.8ZM9.5 20h5',

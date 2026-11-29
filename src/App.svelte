@@ -15,6 +15,7 @@
   import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
   import Path from './views/Path.svelte'
+  import PracticeHub from './views/PracticeHub.svelte'
   import Settings from './views/Settings.svelte'
   import SpeakTrial from './views/SpeakTrial.svelte'
   import Story from './views/Story.svelte'
@@ -73,7 +74,10 @@
         <Story />
       {:else if focus}
         <Lesson />
-      {:else if route.path === '/zeichen'}
+      {:else if route.path === '/ueben'}
+        <PracticeHub />
+      {:else if route.path === '/toene' || route.path === '/schreiben' || route.path === '/zeichen'}
+        <!-- Unterseiten von „Üben“ (#/zeichen: frühere Adresse des Tabs „Zeichen“) -->
         <Characters />
       {:else if route.path === '/woerter'}
         <Words />
