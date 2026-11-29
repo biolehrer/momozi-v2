@@ -90,7 +90,7 @@ describe('XP und Stufen', () => {
   })
   it('Lektionen mit Teilen: XP je Teil, abgeschlossen erst mit allen Teilen', () => {
     const files = structuredClone(FILES)
-    files[1].units[0].lessons[0].parts = [{ words: ['a|a1'] }, { sentences: ['s1'] }, {}]
+    ;(files[1].units[0].lessons[0] as Lesson).parts = [{ words: ['a|a1'] }, { sentences: ['s1'] }, {}]
     const p = buildPath(files)
     const half: [string, LessonProgress] = ['h1-l01', { lessonId: 'h1-l01', level: 1, xp: 20, parts: 2, lastAt: 1, count: 2 }]
     expect(levelSummaries(p, new Map([half]), [1])[0]).toEqual({ level: 1, lessons: 3, done: 0, xp: 20, maxXp: 50 })

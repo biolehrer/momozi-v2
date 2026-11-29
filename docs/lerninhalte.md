@@ -9,6 +9,8 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/lessons.json` | Einheiten und Lektionen einer HSK-Stufe in Pfad-Reihenfolge |
 | `content/hsk<N>/sentences.json` | alle Sätze der Stufe |
 | `content/hsk<N>/grammar.json` | Grammatikpunkte der Stufe, auf Deutsch erklärt |
+| `content/hsk<N>/stories.json` | Geschichten der Stufe: kurze Lesetexte mit Verständnisfragen, siehe „Training, Geschichte und Podcast“ |
+| `content/hsk<N>/podcasts.json` | Podcast-Skripte der Stufe: Gespräche für zwei Stimmen mit Verständnisfragen |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter), siehe „Zusatzwortschatz“ |
 | `content/toene.json` | Bereich „Töne“ im Tab „Zeichen“: Erklärung der Töne, Tonpaare, Tonänderungen, Wörter für die Hörübung |
 
@@ -51,13 +53,51 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 - Der Lehrplan zum Nachlesen (Optionen → Lehrplan, `src/lib/syllabus.ts`) entsteht aus denselben Daten: Einheiten, Lektionen mit `goal` und `scene`, neue Wörter und Grammatikpunkte mit ihrer Kurzfassung (`summary`). Er zeigt nur, was auch im Pfad steht, also nur geprüfte Lektionen.
 - `goal`: ein Satz, höchstens 130 Zeichen: was man nach der Lektion kann („Du kannst …“, bei Wiederholungen „Du festigst …“). Pflicht für jede Lektion; die App zeigt es im kleinen Lektionsfenster des Pfads unter dem Titel, zusammen mit den geschafften Teilen und dem Start-Knopf, und im Lehrplan.
 - `scene` (optional): ein kurzer Satz, höchstens 100 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie im Lehrplan (Optionen → Lehrplan). Figuren und ausführliche Szenenbeschreibungen als Vorlage für neue Sätze: `docs/figuren-und-szenen.md`.
-- `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test).
+- `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test). Dazu kommen die Knoten `training`, `geschichte` und `podcast` ohne eigene Listen (Abschnitt „Training, Geschichte und Podcast“).
 - `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen (vorgezogen) oder aus `extra-words.json`, mit Grenzen (Abschnitt „Zusatzwortschatz“). Beide gelten ab dieser Lektion als bekannt.
-- `sentences`: Lernsätze (vorgestellt und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
+- `sentences`: Lernsätze (gleich selbst aus Bausteinen übersetzt, ohne sie vorher fertig zu zeigen, und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.
 - `write` (optional): Wörter, deren Zeichen in dieser Lektion geschrieben werden (siehe „Zeichen schreiben“ unten).
 - `drills` (optional): Lückenübungen. `gap` ist der Index in `words` des Satzes, `wrong` sind Wörter, die an dieser Stelle sicher falsch sind. Ablenker für Lücken gibt es nur von Hand, weil automatisch gewählte oft auch richtig wären (你是老师＿？ geht mit 吗 und mit 吧).
 - `parts` (optional): Gliederung in Teile, kurze Übungseinheiten von etwa 5 bis 7 Minuten, die man einzeln durchläuft (wie die Lektionen bei Duolingo). Jeder Teil hat dieselben Listen wie die Lektion (`words`, `extra`, `grammar`, `sentences`, `practice`, `review`, jede optional). Die Teile zerlegen die Listen der Lektion der Reihe nach: Alle Teile hintereinander ergeben genau jede Liste der Lektion in derselben Reihenfolge; die Listen der Lektion bleiben also vollständig stehen. `drills`, `write`, `goal`, `scene` und `title` bleiben an der Lektion; eine Lücke gehört zum Teil, der ihren Satz enthält. Ohne `parts` ist die ganze Lektion ein Teil. Lesen über `partsOf` in `src/lib/content.ts`. Wiederholungs- und Testlektionen gliedern nur `review`.
 - `reviewed`: Prüfvermerk. Er deckt die Lektion und die Sätze, die sie einführt. Die App zeigt den Pfad nur bis zur ersten Lektion ohne gültigen Vermerk.
+
+## Training, Geschichte und Podcast
+
+Zwischen den Lektionen stehen in `lessons.json` weitere Knoten. Sie haben nur `id`, `kind`, `title`, `goal` und `reviewed`, keine eigenen Listen:
+
+```json
+{ "id": "h1-tr01", "kind": "training", "title": "Training", "goal": "Du übst Wörter und Sätze der ersten Lektionen.", "reviewed": { "by": "Claude", "date": "2026-11-29" } },
+{ "id": "h1-st01", "kind": "geschichte", "title": "Lenas erster Tag", "goal": "Du liest eine kurze Geschichte und verstehst sie.", "reviewed": { "by": "Claude", "date": "2026-11-29" } }
+```
+
+- `training`: eine längere Übung zum Stoff seit dem letzten Training oder Test. Die App stellt sie aus vorhandenen Wörtern, Sätzen und Aufnahmen zusammen: jeder Grammatikpunkt des Abschnitts mit mindestens einem Lernsatz, neue Wörter bevorzugt, etwa anderthalbmal so lang wie ein Teil. Ein Training steht deshalb nur hinter mindestens einer neuen Lektion.
+- `geschichte`: ein kurzer Text nur zum Lesen, ohne Audio, mit Verständnisfragen. `id` ist die ID der Geschichte in `stories.json` derselben Stufe.
+- `podcast`: ein Gespräch zum Hören mit Verständnisfragen. `id` ist die ID des Skripts in `podcasts.json`. Die Aufnahmen kommen später mit einer zweiten, männlichen Stimme; bis dahin bleibt der Knoten ein Platzhalter („kommt später“).
+- Die Knoten-IDs teilen sich den Namensraum mit den Lektions-IDs, jede gibt es nur einmal. Jeder Text steht also genau einmal im Pfad.
+- Noch zeigt der Pfad diese Knoten nicht (`buildPath` überspringt sie). Daten und Prüfung gibt es schon, damit die Texte entstehen können.
+
+`stories.json` und `podcasts.json` haben denselben Aufbau, nur heißt die Liste `stories` bzw. `podcasts`:
+
+```json
+{ "level": 1, "stories": [ {
+  "id": "h1-st01",
+  "title": "Lenas erster Tag",
+  "scene": "Lena ist neu im Sprachkurs.",
+  "speakers": { "lena": { "name": "丽娜", "de": "Lena", "voice": "f" } },
+  "lines": [
+    { "id": "h1-st01-01", "who": "lena", "zh": "我是丽娜。", "words": ["我|wo3", "是|shi4", "丽娜|li4 na4"], "spoken": "wo3/shi4/li4 na4 .", "de": "Ich bin Lena." }
+  ],
+  "questions": [ { "at": "h1-st01-01", "q": "Wie heißt sie?", "options": ["Lena", "Xinyi", "Paul"], "answer": 0 } ],
+  "reviewed": { "by": "Claude", "date": "2026-11-29" }
+} ] }
+```
+
+- `id`: Geschichten `h<N>-st<NN>`, Podcasts `h<N>-pc<NN>`, Zeilen `<id des Texts>-<NN>`. Zeilen-IDs sind über alle Texte und Sätze eindeutig.
+- `title`, `scene`: wie bei Lektionen (`scene` höchstens 100 Zeichen).
+- `speakers`: Schlüssel (Kleinbuchstaben) → `name` (chinesischer Name, nur Schriftzeichen, die an der Stelle des Knotens schon gelernt sind), `de` (deutscher Name oder Rolle), `voice` (optional, `f` oder `m`, für die spätere Aufnahme).
+- `lines`: Zeilen in der Form von Sätzen (`zh`, `words`, `spoken`, `de`, optional `lit` und `note`, kein `alt`) und mit derselben Prüfung: Zerlegung, gesprochenes Pinyin, nur Wörter, die an der Stelle des Knotens im Pfad bekannt sind. `who` ist der Schlüssel des Sprechers; ohne `who` spricht der Erzähler, das gibt es nur in Geschichten. Zeilen stehen nicht in `sentences.json`, damit sie nicht in Satzbau, Lernkartei oder Satzaufnahme landen, und gelten nicht als eingeführte Sätze.
+- `questions`: mindestens eine Verständnisfrage auf Deutsch (es geht ums Verstehen, nicht ums Übersetzen). `q` ist die Frage, `options` sind 2 bis 4 verschiedene Antworten, `answer` ist die Stelle der richtigen Antwort (ab 0). `at` (optional): ID der Zeile, nach der die Frage kommt; ohne `at` kommt sie am Ende.
+- `reviewed`: Prüfvermerk des Texts. Ein geprüfter Knoten darf nur auf einen geprüften Text zeigen.
 
 ## sentences.json
 
@@ -77,7 +117,7 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 - `words`: Wortschlüssel in Satzfolge ohne Satzzeichen; zusammen genau die Zeichen von `zh`. Sie sind zugleich die Bausteine beim Satzbauen.
 - `spoken`: Pinyin, wie der Satz gesprochen wird. Wörter durch `/`, Silben durch Leerzeichen, Satzzeichen `, . ? ! : ;` als eigene Teile, Zahlentöne wie gesprochen: 3.-Ton-Sandhi auch über Wortgrenzen, Wechsel bei 一 und 不, neutrale Töne. Erhua als eigene Silbe `r5`. Aus `spoken` entstehen die Satzaufnahmen.
 - Angezeigt wird das Pinyin je Zeichen mit den gesprochenen Tönen; nur der 3.-Ton-Sandhi wird wie in Lehrbüchern nicht angezeigt (你好 zeigt nǐ hǎo, die Aufnahme spricht ní hǎo).
-- `de`: deutsche Übersetzung, eindeutig innerhalb der Stufe. `lit` (optional): wörtliche Übersetzung. `note` (optional): Hinweis. `alt` (optional): weitere richtige Wortstellungen mit denselben Wörtern, die beim Satzbauen gelten.
+- `de`: deutsche Übersetzung, eindeutig innerhalb der Stufe. Weil Lernsätze nicht vorgestellt werden, muss sie allein zum Satz führen; Hinweise in Klammern („(höflich)“, „(zur Lehrkraft)“) unterscheiden ähnliche Sätze. `lit` (optional): wörtliche Übersetzung. `note` (optional): Hinweis. Beide zeigt die Rückmeldung nach der ersten Antwort zum Satz. `alt` (optional): weitere richtige Wortstellungen mit denselben Wörtern, die beim Satzbauen gelten. Eine durch Komma abgetrennte Anrede am Anfang oder Ende (丽娜，再见！) gilt an beiden Enden als richtig und braucht keinen `alt`-Eintrag.
 
 ## grammar.json
 
@@ -152,7 +192,8 @@ Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/l
 - Pfad: Jedes Wort, jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt. Sätze nutzen nur Wörter, die bis dahin eingeführt sind. `words` stammen aus der Stufe der Lektion, alles andere steht unter `extra`. `review` nennt nur frühere Sätze, `write` nur bekannte Wörter. Jeder Grammatikpunkt hat mindestens zwei eigene Lernsätze in seinem Teil (siehe grammar.json; ohne `parts` in seiner Lektion). Lücken zeigen auf einen Satz der Lektion, und ihre Ablenker sind bekannt und wirklich falsch.
 - Teile: Form (Liste von Objekten mit den erlaubten Listen, kein Teil leer); die Teile ergeben zusammen genau die Listen der Lektion in derselben Reihenfolge. Lern- und Übungssätze eines Teils nutzen nur Wörter aus früheren Lektionen und aus diesem oder früheren Teilen, ebenso die Ablenker seiner Lücken. Kein Satz steht vor dem Teil, der seine Grammatik erklärt (der Satz steht unter den `examples` eines Grammatikpunkts eines späteren Teils). Jeder Teil hält die Grenzen aus dem Abschnitt „Übungsteile“ ein; ohne `parts` gilt die ganze Lektion als ein Teil.
 - Zusatzwortschatz: Jedes Zusatzwort hat eine gültige Art (`k`). Die Grenzen aus dem Abschnitt „Zusatzwortschatz“ werden je Lektion und je Stufe eingehalten; Ausnahmen in `scripts/content/extra-exceptions.json` haben einen Grund, gehören zu einer vorhandenen Lektion und werden dort auch gebraucht. Der Stand je Stufe erscheint als Hinweis.
-- Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`. Lektionen ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze oder Grammatikpunkte sind Fehler.
+- Training, Geschichte und Podcast: Knoten ohne Listen; ein Training nur, wenn seit dem letzten Training oder Test eine neue Lektion kam. Jede Geschichte und jeder Podcast steht genau einmal im Pfad, mit passender Art und Stufe. Zeilen werden wie Sätze geprüft und nutzen nur Wörter, die an dieser Stelle bekannt sind; auch die Zeichen der Sprechernamen sind dort schon gelernt. Im Podcast hat jede Zeile einen Sprecher aus `speakers`. Jeder Text hat mindestens eine Frage mit 2 bis 4 verschiedenen Antworten und gültiger Lösung; `at` zeigt auf eine Zeile desselben Texts.
+- Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`; ebenso ein geprüfter Text, und ein geprüfter Knoten braucht einen geprüften Text. Lektionen, Knoten und Texte ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze, Grammatikpunkte, Geschichten oder Podcasts sind Fehler.
 
 Die Tests dazu stehen in `scripts/content/course-rules.test.ts`, für die Grenzen der Übungsteile in `scripts/content/part-rules.test.ts`.
 
@@ -177,11 +218,15 @@ Eine Lektion besteht aus Teilen (`parts`), die man einzeln durchläuft; im Pfad 
 
 1. Neue Wörter des Teils in Dreiergruppen: vorstellen (Zeichen, Pinyin, Aussprache, Bedeutung), dann abfragen (Bedeutung wählen, Zeichen wählen, hören). Namen werden nur vorgestellt.
 2. Paare finden mit den neuen Wörtern.
-3. Je Grammatikpunkt des Teils (auch Kultur-Einschübe): die Karte, dann gleich seine Lernsätze vorstellen und aus Bausteinen bauen, erst danach der nächste Punkt. Seine Lernsätze sind die Lernsätze des Teils unter seinen `examples`; ein Satz, der Beispiel mehrerer Punkte des Teils ist, kommt nach dem letzten davon, damit keine Regel vor ihrer Erklärung gebaut wird. Ein Baustein spricht beim Antippen sein Wort, nach der richtigen Lösung kommt der ganze Satz.
-4. Übrige Lernsätze: vorstellen, dann bauen.
+3. Je Grammatikpunkt des Teils (auch Kultur-Einschübe): die Karte, dann gleich seine Lernsätze aus Bausteinen übersetzen, erst danach der nächste Punkt. Die Sätze werden vorher nicht fertig gezeigt: Man knobelt sie aus der Übersetzung selbst zusammen, die Rückmeldung zeigt danach den Satz. Seine Lernsätze sind die Lernsätze des Teils unter seinen `examples`; ein Satz, der Beispiel mehrerer Punkte des Teils ist, kommt nach dem letzten davon, damit keine Regel vor ihrer Erklärung gebaut wird. Ein Baustein spricht beim Antippen sein Wort, nach der richtigen Lösung kommt der ganze Satz.
+4. Übrige Lernsätze: ebenso gleich bauen.
 5. Übungsblock, erst verstehen (Übersetzung zum gelesenen oder gehörten Satz wählen), dann bilden (bauen nach der Übersetzung oder nach dem Gehörten, Lücken). Nach Vorrang, so viel in die Richtzeit passt: jeder Übungssatz einmal verstehen und jede Lücke (kommen immer), Übungssätze bauen und Lernsätze noch einmal verstehen, Lernsätze nach dem Gehörten bauen und die `review`-Sätze des Teils, bis zu vier Sätze aus früheren Teilen der Lektion und Übungssätze in einer dritten Form, zuletzt Fälliges aus der Lernkartei und Wörter früherer Teile.
 
-Satzbau gibt es nur für Sätze aus mindestens zwei Wörtern: Ein Wort allein (你好！) ist kein Satz, und ein einzelner Baustein wäre nichts zu bauen. Solche Ausdrücke heißen in der App „Neuer Ausdruck“ und werden nur verstanden (gelesen oder gehört). Im Übungsblock liegen zusammengesetzte Wörter im Wechsel ganz oder in bekannte Wörter mit denselben Silben zerlegt als Bausteine (你好 oder 你 + 好); richtig ist der gebaute Satz, nicht die Bausteine. Direkt nach dem Vorstellen eines Lernsatzes bleiben die Wörter ganz.
+Satzbau gibt es nur für Sätze aus mindestens zwei Wörtern: Ein Wort allein (你好！) ist kein Satz, und ein einzelner Baustein wäre nichts zu bauen. Solche Ausdrücke heißen in der App „Neuer Ausdruck“ und werden nur verstanden (gelesen oder gehört). Im Übungsblock liegen zusammengesetzte Wörter im Wechsel ganz oder in bekannte Wörter mit denselben Silben zerlegt als Bausteine (你好 oder 你 + 好); richtig ist der gebaute Satz, nicht die Bausteine. Beim ersten Bauen eines Lernsatzes bleiben die Wörter ganz.
+
+Zu den Bausteinen des Satzes kommen Ablenker als Fallen: drei beim Bauen nach der Übersetzung, zwei nach dem Gehörten, zusammen höchstens neun Bausteine (`TILE_DISTRACTORS` in `plan.ts`, `MAX_TILES` in `distractors.ts`). Ablenker sind bekannte Wörter, zuerst solche, die im Kurs mit den Wörtern des Satzes vorkommen (他 statt 她, 德国 statt 中国, 买 statt 卖), dann kürzlich gelernte. Kein Ablenker darf eine zweite richtige Lösung ergeben. Deshalb fallen heraus: Füllwörter, die man oft auch zusätzlich einbauen könnte (的, 了, 很, 是, 这个 …), Wörter mit gleicher Bedeutung und austauschbare (想 und 要, 大家 und 你们), Wörter, die zu einem Wort des Satzes ebenso gut dazukommen dürften (吃 nach 喜欢, 天气 bei 冷, 现在 bei Uhrzeiten, 今年 bei Altersangaben), Pronomen in Sätzen ohne Pronomen (不要看手机 und 你不要看手机), alles, was der deutsche Satz ausspricht (吃 bei „Essen“), 吗 in Fragen, nach dem Gehörten Gleichklingendes (他 und 她) und jedes Wort, mit dem sich ein anderer Satz des Kurses mit derselben Übersetzung legen ließe; hat der Satz einen Hinweis in Klammern, genügt dafür schon ein gemeinsames Inhaltswort (谢谢您 „Ich danke Ihnen!“ für „Danke! (zur Lehrkraft)“). Die Regeln stehen in `src/lib/lesson/distractors.ts`.
+
+Satzzeichen wählt man nicht selbst: Das Antwortfeld zeigt sie an ihrer Stelle, sobald die Bausteine bis dahin passen, am Ende das Schlusszeichen. Eine durch Komma abgetrennte Anrede darf auch am anderen Ende stehen (再见，丽娜 statt 丽娜，再见); die Rückmeldung sagt dann, wie der Satz im Kurs steht.
 
 Hörübungen gibt es nur, wenn die Aussprache vorhanden ist und automatisch abgespielt wird (Optionen). Eine falsche Antwort kommt drei Übungen später noch einmal, höchstens zweimal; der Fortschrittsbalken hat ein festes Ziel. Teile von Wiederholungs- und Testlektionen: jeden Satz des Teils verstehen und bauen, dazu Paare und Wörter (bevorzugt aus diesen Sätzen). Ist eine Lektion mit allen Teilen geschafft, bringt „Noch einmal üben“ eine gemischte Runde aus der ganzen Lektion, jedes Mal mit anderen Sätzen. Die freie Wiederholung im Pfad und Wiederholungslektionen ohne Teile bestehen nur aus dem gemischten Block; nennt `review` mehr Sätze, als in eine Runde passen, wählt jeder Durchgang neu aus. Eine Lektion ohne `parts` ist ein einziger Teil mit einer Richtzeit von etwa 10 Minuten.
 

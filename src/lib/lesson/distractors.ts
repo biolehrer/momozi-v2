@@ -1,6 +1,13 @@
 // Ablenker für Auswahlübungen und Satzbausteine. Grundregel: Ein Ablenker darf nie auch richtig sein. Deshalb
 // fallen Wörter mit gleicher Bedeutung heraus (这儿/这里 „hier“, 二/两 „zwei“), ebenso Bausteine, die im Satz schon
 // stecken, und Übersetzungen, die gleich lauten. Lückenübungen nutzen nur feste, geprüfte Ablenker (drills).
+// Beim Satzbau kommen dazu: keine Füllwörter, die man oft auch zusätzlich einbauen könnte (NO_DISTRACTOR), keine
+// Wörter, die ein Wort des Satzes ersetzen könnten (INTERCHANGEABLE) oder zu ihm ebenso gut dazukommen dürften
+// (OPTIONAL_WITH), keine Pronomen in Sätzen ohne Pronomen (PRONOUNS), nichts, was der deutsche Satz ausspricht
+// (mentionedIn), kein 吗 in Fragen, beim Bauen nach dem Gehörten nichts, was gleich klingt (他/她), und kein Ablenker,
+// mit dem sich ein anderer Satz des Kurses mit derselben Übersetzung legen ließe (clashes). Bevorzugt werden Wörter,
+// die im Kurs mit den Wörtern des Satzes zusammen vorkommen (echte Fallen wie 他 statt 她 oder 德国 statt 中国), dann
+// kürzlich gelernte.
 import type { Sentence } from '../content.ts'
 import { shuffle, type Rng } from '../rng.ts'
 import { plainHanzi } from '../sentence.ts'
@@ -100,39 +107,262 @@ export function canSplit(s: Pick<Sentence, 'words'>, pool: readonly string[], wo
 }
 
 /**
- * Bausteine für „Satz bauen“: die Wörter des Satzes und bis zu `extra` Ablenker, gemischt. Ablenker stecken weder
- * im Satz noch teilen sie eine Bedeutung mit einem Wort des Satzes. `split`: zusammengesetzte Wörter, soweit möglich,
- * in bekannte Wörter aus `pool` zerlegen (你好 → 你 + 好); richtig ist der gebaute Satz, nicht die Bausteine.
+ * Wörter, die man in vielen Sätzen auch zusätzlich einbauen könnte, ohne dass sich die deutsche Übersetzung ändert
+ * (verglichen werden die Zeichen): Partikeln (的 了 着 过 呢 啊 吧 …), 是 (今天星期一 und 今天是星期一), das blasse
+ * „sehr“ 很, 一 und 个 (有个朋友 und 有一个朋友), 在 und 正在 für die Verlaufsform, 就, 一下, 和 und 跟 (丽娜、欣怡 und
+ * 丽娜和欣怡), dazu 这 und 那 mit 这个, 那个, 这些, 那些, weil man den deutschen Artikel („das Essen“) oft auch so
+ * wiedergeben kann. Als Ablenker beim Satzbau würden sie richtige Sätze als falsch werten lassen.
  */
-export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, extra: number, rng: Rng, split = false): string[] {
-  const known = new Set(pool)
-  const pieces = split ? s.words.flatMap((k) => splitWord(k, word, known) ?? [k]) : s.words
-  const inSentence = [...s.words, ...pieces].map(word).filter((w): w is Word => !!w)
-  const plain = [s.zh, ...(s.alt ?? [])].map(plainHanzi)
-  const distractors: string[] = []
-  const chosen: Word[] = []
-  for (const k of shuffle(
-    pool.filter((k) => !s.words.includes(k) && !pieces.includes(k)),
-    rng,
-  )) {
-    if (distractors.length >= extra) break
-    const w = word(k)
-    if (!w) continue
-    if (plain.some((p) => p.includes(w.s))) continue
-    if (inSentence.some((x) => x.s.includes(w.s) || w.s.includes(x.s) || sameMeaning(x, w))) continue
-    if (chosen.some((x) => x.s === w.s || sameMeaning(x, w))) continue
-    chosen.push(w)
-    distractors.push(k)
+export const NO_DISTRACTOR: ReadonlySet<string> = new Set([
+  ...['的', '了', '着', '过', '地', '得', '呢', '啊', '呀', '吧', '哦', '嘛', '啦'],
+  ...['是', '很', '一', '个', '在', '正在', '正', '就', '一下', '和', '跟'],
+  ...['这', '那', '这个', '那个', '这些', '那些'],
+])
+
+/**
+ * Wörter, die einander oft ersetzen können, obwohl ihre Bedeutungen in der Wortliste keinen gemeinsamen Begriff haben
+ * (sonst fängt sameMeaning sie ab): Steht eins im Satz, ist keins der anderen Ablenker. Verglichen werden die Zeichen.
+ */
+export const INTERCHANGEABLE: readonly (readonly string[])[] = [
+  ['想', '要'], // „möchten“ und „wollen“
+  ['喜欢', '爱'], // „mögen“ und „gern tun“
+  ['对', '是'], // „Ja.“
+  ['有', '没'], // 没去 und 没有去
+  ['很', '真', '太', '非常', '挺', '特别'], // „sehr“, „wirklich“
+  ['大家', '你们'], // 大家好 und 你们好 „Hallo zusammen!“
+  ['对不起', '不好意思'], // „Entschuldigung!“
+]
+
+/**
+ * Wörter, die zu bestimmten Wörtern des Satzes dazukommen dürfen, ohne dass sich die deutsche Übersetzung ändert:
+ * Steht ein Wort aus `with` im Satz, ist keins aus `words` Ablenker. Verglichen werden die Zeichen.
+ */
+export const OPTIONAL_WITH: readonly { with: readonly string[]; words: readonly string[] }[] = [
+  // 我喜欢中国菜 und 我喜欢吃中国菜 „Ich mag chinesisches Essen“, 我喜欢中国歌 und 我喜欢听中国歌
+  { with: ['喜欢', '爱'], words: ['吃', '喝', '看', '听'] },
+  // 我要茶 und 我要喝茶 „Ich möchte Tee“
+  { with: ['想', '要'], words: ['吃', '喝'] },
+  // 今天很冷 und 今天天气很冷 „Heute ist es kalt“
+  { with: ['冷', '热', '下雨', '下', '雪', '雨'], words: ['天气', '天'] },
+  // 你姐姐多大 und 你姐姐今年多大 „Wie alt ist deine ältere Schwester?“
+  { with: ['多大', '岁'], words: ['今年'] },
+  // 八点了 und 现在八点了 „Es ist schon acht“, 下雨了 und 现在下雨了 „Es regnet“, 太晚了 und 现在太晚了
+  { with: ['点', '晚', '早', '了'], words: ['现在'] },
+  // 这个很便宜 und 这个东西很便宜 „Das ist billig“
+  { with: ['这', '那', '这个', '那个'], words: ['东西'] },
+]
+
+/**
+ * Personalpronomen und 大家. In einem Satz ohne eins lässt sich oft eins ergänzen, ohne dass er falsch wird
+ * (不要看手机 und 你不要看手机 „Schau nicht aufs Handy!“, 明天见 und 我们明天见 „Bis morgen!“); dort sind sie keine
+ * Ablenker. Was der deutsche Satz ausspricht, schließt mentionedIn ohnehin aus.
+ */
+export const PRONOUNS: ReadonlySet<string> = new Set(['我', '你', '您', '他', '她', '它', '我们', '你们', '他们', '她们', '它们', '大家', '咱们'])
+
+/**
+ * Formen eines deutschen Worts für den Vergleich mit dem deutschen Satz: klein, ä/ö/ü → a/o/u, dazu ohne übliche
+ * Endungen (trinkst, trinken → trink; Lehrerin → lehrer), soweit drei Buchstaben bleiben
+ */
+function formsDe(word: string): string[] {
+  const w = word.toLowerCase().replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss')
+  const out = [w]
+  for (const ending of [/(en|st|et|e|t|n)$/, /(innen|in)$/]) {
+    const stem = w.replace(ending, '')
+    if (stem !== w && stem.length >= 3) out.push(stem)
   }
-  return shuffle([...pieces, ...distractors], rng)
+  return out
 }
 
+/**
+ * Spricht der deutsche Satz aus, was das Wort bedeutet? Dann könnte es in einer richtigen Übersetzung stehen
+ * („Magst du chinesisches Essen?“ mit 吃 „essen“, „Er ist Lehrer, nicht Student“ mit 他), taugt also nicht als Falle.
+ * Verglichen werden die Bedeutungen ohne Klammern mit den Wörtern des Satzes, einfache Endungen abgeschnitten
+ * („trinkst“ und „trinken“); mehrteilige Bedeutungen als Wortfolge.
+ */
+export function mentionedIn(de: string, w: Pick<Word, 'm'>): boolean {
+  const text = normDe(de)
+  const words = new Set(text.split(' ').flatMap(formsDe))
+  for (const term of meaningTerms(w.m)) {
+    if (term.includes(' ')) {
+      if (` ${text} `.includes(` ${normDe(term)} `)) return true
+    } else if (formsDe(term).some((f) => words.has(f))) return true
+  }
+  return false
+}
+
+/** So viele Bausteine liegen beim Satzbau höchstens aus (Satz und Ablenker); einen Ablenker gibt es trotzdem, wenn möglich */
+export const MAX_TILES = 9
+/** aus so vielen der zuerst genannten (kürzlich gelernten) möglichen Ablenkern wird zufällig gewählt */
+const RECENT = 12
+
+/** Deutsche Übersetzung zum Vergleichen: ohne Satzzeichen und Großschreibung */
 const normDe = (t: string) =>
   t
     .toLowerCase()
     .replace(/[.,!?;:…„“"'»«()–-]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
+
+/** Deutsche Übersetzung ohne Hinweise in Klammern, Satzzeichen und Großschreibung: „Guten Tag! (höflich)“ → „guten tag“ */
+const coreDe = (t: string) => normDe(t.replace(/\([^)]*\)/g, ' '))
+
+/** Lassen sich die Zeichen `text` aus den Bausteinen legen, jeder höchstens einmal? */
+export function canAssemble(text: string, tiles: readonly string[]): boolean {
+  const chars = new Set(tiles.join(''))
+  if (![...text].every((ch) => chars.has(ch))) return false
+  const used = tiles.map(() => false)
+  const from = (i: number): boolean => {
+    if (i === text.length) return true
+    for (let j = 0; j < tiles.length; j++) {
+      if (used[j] || !tiles[j] || !text.startsWith(tiles[j], i)) continue
+      used[j] = true
+      if (from(i + tiles[j].length)) return true
+      used[j] = false
+    }
+    return false
+  }
+  return from(0)
+}
+
+/** Die Sätze des Kurses, aufbereitet für die Wahl der Ablenker */
+export interface CourseSentences {
+  /** Sätze, in denen ein Zeichen vorkommt (für clashes) */
+  withChar: (char: string) => readonly Sentence[]
+  /**
+   * Kommen zwei Wörter (Zeichen) im Kurs im selben Satz vor? Sehr häufige Wörter (in mehr als COMMON aller Sätze,
+   * etwa 我 oder 你) zählen nicht, sonst wäre alles verwandt.
+   */
+  together: (a: string, b: string) => boolean
+}
+
+/** Anteil der Sätze, ab dem ein Wort als sehr häufig gilt */
+const COMMON = 0.08
+
+/** Verzeichnisse: Zeichen → Sätze, Wort → Wörter im selben Satz */
+export function sentenceIndex(sentences: Iterable<Sentence>): CourseSentences {
+  const index = new Map<string, Sentence[]>()
+  const pairs = new Map<string, Set<string>>()
+  const count = new Map<string, number>()
+  let total = 0
+  for (const s of sentences) {
+    total++
+    for (const ch of new Set(plainHanzi([s.zh, ...(s.alt ?? [])].join('')))) {
+      const list = index.get(ch)
+      if (list) list.push(s)
+      else index.set(ch, [s])
+    }
+    const words = [...new Set(s.words.map((k) => k.split('|')[0]))]
+    for (const a of words) {
+      count.set(a, (count.get(a) ?? 0) + 1)
+      let set = pairs.get(a)
+      if (!set) pairs.set(a, (set = new Set()))
+      for (const b of words) if (b !== a) set.add(b)
+    }
+  }
+  const common = (w: string) => (count.get(w) ?? 0) > total * COMMON
+  return {
+    withChar: (ch) => index.get(ch) ?? [],
+    together: (a, b) => !common(a) && !common(b) && !!pairs.get(a)?.has(b),
+  }
+}
+
+/** häufige deutsche Wörter ab vier Buchstaben, die nichts über den Inhalt eines Satzes sagen (für clashes) */
+const FUNCTION_DE = new Set(
+  'eine einen einem einer eines bist sind seid sein nicht kein keine keinen euch ihnen mich dich sich unser aber oder auch noch schon sehr hier dort doch denn wird werden haben habe hast'.split(
+    ' ',
+  ),
+)
+
+/** Inhaltswörter einer Übersetzung (ab vier Buchstaben) in ihren Formen (formsDe) */
+function contentForms(text: string): Set<string> {
+  return new Set(
+    text
+      .split(' ')
+      .filter((w) => w.length >= 4 && !FUNCTION_DE.has(w))
+      .flatMap(formsDe),
+  )
+}
+
+/**
+ * Ergibt ein Ablenker zusammen mit den Bausteinen einen anderen Satz des Kurses, der dasselbe heißt? Verglichen wird
+ * die Übersetzung ohne Hinweise in Klammern. Hat der gesuchte Satz selbst einen Hinweis („Danke! (zur Lehrkraft)“),
+ * beschreibt der die Lage, und andere Sätze dafür wären oft auch richtig (谢谢您 „Ich danke Ihnen!“); dann genügt
+ * schon ein gemeinsames Inhaltswort („danke“). Ganz anderes (老师好 „Guten Tag!“ statt 老师，再见！) bleibt eine Falle.
+ */
+export function clashes(target: Sentence, d: Pick<Word, 's'>, tiles: readonly string[], course: CourseSentences): boolean {
+  const core = coreDe(target.de)
+  const forms = /\(/.test(target.de) ? contentForms(core) : null
+  const similar = (de: string) => {
+    const other = coreDe(de)
+    return other === core || (!!forms && [...contentForms(other)].some((f) => forms.has(f)))
+  }
+  for (const t of course.withChar([...d.s][0])) {
+    if (t.id === target.id || !similar(t.de)) continue
+    if ([t.zh, ...(t.alt ?? [])].map(plainHanzi).some((p) => p.includes(d.s) && canAssemble(p, tiles))) return true
+  }
+  return false
+}
+
+/** Klingen zwei Wörter gleich (Silben und Töne der Grundform)? 他 und 她 sind beide tā. */
+export function sameSound(a: Pick<Word, 'n'>, b: Pick<Word, 'n'>): boolean {
+  return a.n.toLowerCase() === b.n.toLowerCase()
+}
+
+export interface TileOptions {
+  /** zusammengesetzte Wörter, soweit möglich, in bekannte Wörter aus dem Vorrat zerlegen (你好 → 你 + 好) */
+  split?: boolean
+  /** nach dem Gehörten bauen: kein Ablenker, der wie ein Wort des Satzes klingt */
+  audio?: boolean
+  /** Sätze des Kurses: kein Ablenker, der einen gleichwertigen anderen Satz ergäbe (clashes); verwandte zuerst */
+  course?: CourseSentences
+}
+
+/**
+ * Bausteine für „Satz bauen“: die Wörter des Satzes und bis zu `want` Ablenker (zusammen höchstens MAX_TILES, aber
+ * mindestens ein Ablenker, wenn es einen gibt), gemischt. `pool`: bekannte Wörter, kürzlich gelernte zuerst. Gewählt
+ * wird zufällig, zuerst unter den Wörtern, die im Kurs mit einem Wort des Satzes zusammen vorkommen, dann unter den
+ * übrigen, jeweils zuerst unter den RECENT ersten. Ablenker stecken weder im Satz noch teilen sie Zeichen oder eine
+ * Bedeutung mit einem Wort des Satzes oder miteinander; dazu die Regeln oben in der Datei. Richtig ist der gebaute
+ * Satz, nicht die Bausteine.
+ */
+export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, want: number, rng: Rng, opts: TileOptions = {}): string[] {
+  const known = new Set(pool)
+  const pieces = opts.split ? s.words.flatMap((k) => splitWord(k, word, known) ?? [k]) : s.words
+  const inSentence = [...s.words, ...pieces].map(word).filter((w): w is Word => !!w)
+  const plain = [s.zh, ...(s.alt ?? [])].map(plainHanzi)
+  const question = /[？?]\s*$/.test(s.zh)
+  const has = (h: string) => inSentence.some((w) => w.s === h)
+  const blocked = new Set([
+    ...INTERCHANGEABLE.filter((g) => g.some(has)).flat(),
+    ...OPTIONAL_WITH.filter((o) => o.with.some(has)).flatMap((o) => o.words),
+    ...(inSentence.some((w) => PRONOUNS.has(w.s)) ? [] : PRONOUNS),
+  ])
+  const n = Math.min(want, Math.max(1, MAX_TILES - pieces.length))
+  const tiles = pieces.map((k) => word(k)?.s ?? '')
+  const course = opts.course
+  const related = (w: Word) => !!course && inSentence.some((x) => !NO_DISTRACTOR.has(x.s) && course.together(x.s, w.s))
+  const candidates = pool.filter((k) => !s.words.includes(k) && !pieces.includes(k))
+  const near = candidates.filter((k) => {
+    const w = word(k)
+    return !!w && related(w)
+  })
+  const far = candidates.filter((k) => !near.includes(k))
+  const order = [near, far].flatMap((list) => [...shuffle(list.slice(0, RECENT), rng), ...shuffle(list.slice(RECENT), rng)])
+  const distractors: string[] = []
+  const chosen: Word[] = []
+  for (const k of order) {
+    if (distractors.length >= n) break
+    const w = word(k)
+    if (!w || NO_DISTRACTOR.has(w.s) || blocked.has(w.s) || (question && w.s === '吗')) continue
+    if (plain.some((p) => p.includes(w.s)) || mentionedIn(s.de, w)) continue
+    if (inSentence.some((x) => x.s.includes(w.s) || w.s.includes(x.s) || sameMeaning(x, w) || (opts.audio && sameSound(x, w)))) continue
+    if (chosen.some((x) => x.s.includes(w.s) || w.s.includes(x.s) || sameMeaning(x, w) || (opts.audio && sameSound(x, w)))) continue
+    if (course && clashes(s, w, [...tiles, ...chosen.map((x) => x.s), w.s], course)) continue
+    chosen.push(w)
+    distractors.push(k)
+  }
+  return shuffle([...pieces, ...distractors], rng)
+}
 
 /** Antwortmöglichkeiten für „Übersetzung wählen“: der Satz und bis zu n − 1 andere mit anders lautender Übersetzung */
 export function translationOptions(

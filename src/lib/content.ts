@@ -2,9 +2,11 @@
 // deshalb nur abstreifbares TypeScript und Importe mit Endung .ts.
 //
 // Ablage im Repo (je HSK-Stufe ein Ordner, je Inhaltsart eine Datei):
-//   content/hsk1/lessons.json    Einheiten und Lektionen in Pfad-Reihenfolge
+//   content/hsk1/lessons.json    Einheiten und Lektionen in Pfad-Reihenfolge, dazu Training, Geschichte und Podcast
 //   content/hsk1/sentences.json  Sätze
 //   content/hsk1/grammar.json    Grammatikpunkte
+//   content/hsk1/stories.json    Geschichten (Lesetexte mit Fragen), optional
+//   content/hsk1/podcasts.json   Podcasts (Dialoge mit Fragen, Aufnahme folgt), optional
 //   content/extra-words.json     Wörter außerhalb der HSK-Listen (Namen, Länder …), Form wie HSK-Wörter plus Art (k)
 // Wörter werden überall mit ihrem Schlüssel angegeben (wordKey in types.ts: "你好|ni3 hao3").
 // Kurzfassung mit Beispielen: README, Abschnitt „Lerninhalte“.
@@ -49,7 +51,7 @@ export interface Lesson {
   extra?: string[]
   /** neue Grammatikpunkte (IDs) */
   grammar: string[]
-  /** Lernsätze: werden vorgestellt und geübt */
+  /** Lernsätze: werden gleich aus Bausteinen übersetzt (nicht erst fertig gezeigt) und geübt */
   sentences: string[]
   /** Übungssätze: werden nur geübt */
   practice: string[]
@@ -84,15 +86,92 @@ export const PART_LISTS = ['words', 'extra', 'grammar', 'sentences', 'practice',
 /** Teil einer Lektion mit allen Listen und seinen Lückenübungen */
 export type Part = Required<LessonPart> & { drills: Drill[] }
 
+/**
+ * Weitere Knoten im Pfad, ohne eigene Listen. training: übt den Stoff seit dem letzten Training oder Test, die App
+ * stellt die Übungen zusammen. geschichte: Lesetext mit Fragen (stories.json). podcast: Dialog zum Hören mit Fragen
+ * (podcasts.json; bis zur Aufnahme nur als Platzhalter). Geschichte und Podcast tragen die id ihres Texts.
+ */
+export type NodeKind = 'training' | 'geschichte' | 'podcast'
+export const NODE_KINDS: readonly NodeKind[] = ['training', 'geschichte', 'podcast']
+
+/** Eintrag eines weiteren Knotens in lessons.json */
+export interface PathNode {
+  id: string
+  kind: NodeKind
+  title: string
+  /** ein Satz, höchstens 130 Zeichen, wie bei Lektionen („Du liest …“) */
+  goal?: string
+  reviewed?: Reviewed
+}
+
+/** Ist der Eintrag ein weiterer Knoten (Training, Geschichte, Podcast) statt einer Lektion? */
+export function isNode(entry: Lesson | PathNode): entry is PathNode {
+  return (NODE_KINDS as readonly string[]).includes(entry.kind)
+}
+
 export interface Unit {
   id: string
   title: string
-  lessons: Lesson[]
+  /** Lektionen und weitere Knoten in Pfad-Reihenfolge */
+  lessons: (Lesson | PathNode)[]
 }
 
 export interface LessonFile {
   level: number
   units: Unit[]
+}
+
+/** Sprecher oder Figur eines Texts: chinesischer Name, deutscher Name, Stimme für eine spätere Aufnahme */
+export interface Speaker {
+  name: string
+  de: string
+  voice?: 'f' | 'm'
+}
+
+/**
+ * Zeile einer Geschichte oder eines Podcasts: Form und Prüfung wie ein Satz (Wortzerlegung, gesprochenes Pinyin, nur
+ * bekannte Wörter), steht aber nicht in sentences.json und kommt so nicht in Satzbau, Lernkartei oder Satzaufnahme.
+ * `who`: Schlüssel aus `speakers`; ohne spricht der Erzähler (nur in Geschichten).
+ */
+export interface TextLine {
+  id: string
+  who?: string
+  zh: string
+  words: string[]
+  spoken: string
+  de: string
+  lit?: string
+  note?: string
+}
+
+/** Verständnisfrage auf Deutsch: nach der Zeile `at` (ohne: am Ende), 2 bis 4 Antworten, `answer` ist die richtige */
+export interface TextQuestion {
+  at?: string
+  q: string
+  options: string[]
+  answer: number
+}
+
+/** Geschichte oder Podcast */
+export interface ReadingText {
+  id: string
+  title: string
+  /** ein kurzer Satz (höchstens 100 Zeichen) wie die Szene einer Lektion */
+  scene: string
+  speakers: Record<string, Speaker>
+  lines: TextLine[]
+  questions: TextQuestion[]
+  reviewed?: Reviewed
+}
+
+export interface StoryFile {
+  level: number
+  stories: ReadingText[]
+}
+
+export interface PodcastFile {
+  level: number
+  podcasts: ReadingText[]
 }
 
 export interface Sentence {
@@ -109,11 +188,14 @@ export interface Sentence {
   spoken: string
   /** deutsche Übersetzung */
   de: string
-  /** wörtliche Übersetzung (optional) */
+  /** wörtliche Übersetzung (optional; steht nach der ersten Antwort in der Rückmeldung) */
   lit?: string
-  /** kurzer Hinweis (optional) */
+  /** kurzer Hinweis (optional; steht nach der ersten Antwort in der Rückmeldung) */
   note?: string
-  /** weitere richtige Wortstellungen mit denselben Wörtern (für „Satz bauen“) */
+  /**
+   * weitere richtige Wortstellungen mit denselben Wörtern (für „Satz bauen“). Eine durch Komma abgetrennte Anrede am
+   * Anfang oder Ende gilt ohnehin an beiden Enden (answer.ts).
+   */
   alt?: string[]
 }
 
@@ -303,6 +385,8 @@ export function buildPath(files: readonly LessonFile[], today?: string): PathLes
     let number = 0
     for (const [u, unit] of file.units.entries()) {
       for (const lesson of unit.lessons) {
+        // Training, Geschichte und Podcast zeigt der Pfad noch nicht
+        if (isNode(lesson)) continue
         if (!isReviewed(lesson.reviewed, today)) return out
         number++
         out.push({

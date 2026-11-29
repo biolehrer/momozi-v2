@@ -948,6 +948,22 @@ kbd.key,
   font-size: 0.95rem;
   align-self: center;
 }
+/* ein gewählter Baustein mit den Satzzeichen, die ihm folgen: bricht nur als Ganzes um */
+.answer-word {
+  display: inline-flex;
+  align-items: flex-end;
+}
+/* Satzzeichen im Antwortfeld: stehen von selbst an ihrer Stelle, auf der Grundlinie der Zeichen in den Bausteinen */
+.answer-line .punct {
+  font-family: var(--font-zh);
+  font-size: 1.75rem;
+  line-height: 1.1;
+  padding-bottom: 10px;
+  /* Komma und Punkt sitzen links in ihrem Feld: rechts etwas Luft wegnehmen */
+  margin: 0 -0.3em 0 2px;
+  color: var(--muted);
+  user-select: none;
+}
 .bank {
   display: flex;
   flex-wrap: wrap;

@@ -15,7 +15,6 @@
   import Gap from '../components/lesson/Gap.svelte'
   import GrammarCard from '../components/lesson/GrammarCard.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
-  import SentenceIntro from '../components/lesson/SentenceIntro.svelte'
   import Translate from '../components/lesson/Translate.svelte'
   import WordChoice from '../components/lesson/WordChoice.svelte'
   import WordIntro from '../components/lesson/WordIntro.svelte'
@@ -47,7 +46,9 @@
   /** die Übung, die gerade zu sehen ist (bleibt bei der Rückmeldung stehen, während die Runde schon weiterzählt) */
   let shown = $state.raw<SessionEntry | null>(null)
   let step = $state(0)
-  let feedback = $state<{ correct: boolean; note?: string } | null>(null)
+  let feedback = $state<{ correct: boolean; note?: string; explain?: boolean } | null>(null)
+  /** Sätze, deren wörtliche Übersetzung und Hinweis schon in einer Rückmeldung standen (je Runde einmal) */
+  const explained = new Set<string>()
   let feedbackAt = 0
   let finished = $state<{
     title: string
@@ -132,7 +133,11 @@
     if (!session || !shown) return
     const ex = shown.ex
     session = answer(session, correct, detail.wrongItems ?? [])
-    feedback = { correct, note: detail.note }
+    // Lernsätze werden nicht vorgestellt: wörtliche Übersetzung und Hinweis stehen beim ersten Mal in der Rückmeldung
+    const s = 'id' in ex && ex.kind !== 'grammar' ? data.sentences.get(ex.id) : undefined
+    const explain = !!s && !!(s.lit || s.note) && !explained.has(s.id)
+    if (explain && s) explained.add(s.id)
+    feedback = { correct, note: detail.note, explain }
     feedbackAt = performance.now()
     // Lösung anhören: der ganze Satz nach dem Bauen und nach der Lücke, das Wort, wenn es gesucht war
     if (!app.settings.autoplay) return
@@ -265,8 +270,6 @@
             <Pairs {ex} {pinyin} onresult={(c, wrongItems) => result(c, { wrongItems })} />
           {:else if ex.kind === 'grammar'}
             <GrammarCard id={ex.id} {pinyin} onnext={seen} />
-          {:else if ex.kind === 'sentence-intro'}
-            <SentenceIntro id={ex.id} onnext={seen} />
           {:else if ex.kind === 'build'}
             <BuildSentence {ex} {pinyin} onresult={(c, note) => result(c, { note })} />
           {:else if ex.kind === 'translate'}
@@ -301,12 +304,16 @@
         {:else if s}
           {#if feedback.note === 'alt'}
             <p class="fb-text small">Auch richtig. Meistens sagt man:</p>
+          {:else if feedback.note === 'anrede'}
+            <p class="fb-text small">Auch richtig: Die Anrede kann vorn oder hinten stehen. Im Kurs steht sie so:</p>
           {:else if !feedback.correct}
             <p class="fb-text small">Richtig ist:</p>
           {/if}
           <div class="fb-sentence">
             <SentenceText {s} size="sm" pinyin />
             <p class="fb-text">{s.de}</p>
+            {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
+            {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
           </div>
         {/if}
         <button class="btn block" class:good={feedback.correct} class:primary={!feedback.correct} onclick={next}>
@@ -457,6 +464,10 @@
   }
   .fb-sentence :global(.sentence) {
     justify-content: flex-start;
+  }
+  .fb-extra {
+    margin-top: 4px;
+    opacity: 0.85;
   }
   .actions {
     display: flex;
