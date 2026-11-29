@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { soundFeedback, toneHead, toneHint } from './feedback'
+import { sandhiNote, secondSyllableHint, soundFeedback, toneHead, toneHint } from './feedback'
 import type { SyllableVerdict } from './word-check'
 
 const syl = (s: Partial<SyllableVerdict>): SyllableVerdict => ({ target: 3, region: [0, 10], contour: [], ...s })
@@ -15,6 +15,22 @@ describe('Ton', () => {
     expect(toneHint(syl({ ok: false, movement: 'dip' }), 0, 1)).toMatch(/^Die Richtung stimmt/)
     expect(toneHint(syl({ ok: false, movement: 'rise' }), 0, 1)).toMatch(/^Deine Stimme ist gestiegen\. Der 3\. Ton geht tief/)
     expect(toneHint(syl({ ok: false, movement: 'fall' }), 0, 2)).toMatch(/^Die Richtung stimmt.*steigt nicht wieder/)
+  })
+})
+
+describe('Tonänderung', () => {
+  it('erklärt, warum ein geschriebener 3. Ton als 2. verlangt ist', () => {
+    expect(sandhiNote('你好|ni3 hao3', 0, syl({ target: 2 }))).toMatch(/als 2\. Ton/)
+    expect(sandhiNote('你好|ni3 hao3', 1, syl({ target: 3 }))).toBe('')
+    expect(sandhiNote('来|lai2', 0, syl({ target: 2 }))).toBe('')
+  })
+})
+
+describe('zweite Silbe in Lektionen', () => {
+  it('nennt den gehörten Ton und wie der Zielton läuft', () => {
+    expect(secondSyllableHint(syl({ target: 1, ok: false, heard: 4, clear: true, movement: 'fall' }))).toBe(
+      'Zweite Silbe: Sie klang wie der 4. Ton. Deine Stimme ist gefallen. Der 1. Ton setzt hoch an und bleibt gerade.',
+    )
   })
 })
 

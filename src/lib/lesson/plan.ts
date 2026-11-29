@@ -88,6 +88,8 @@ export const SECONDS: Readonly<Record<ExerciseKind, number>> = {
   build: 20,
   translate: 12,
   gap: 12,
+  // wird erst nach der Planung eingestreut (speak.ts) und zählt nicht zur Richtzeit
+  speak: 15,
 }
 /** Richtzeit eines Lektionsteils: etwa 6 Minuten bei gemütlichem Tempo; wer schnell ist, braucht etwa die Hälfte */
 export const PART_SECONDS = 360
