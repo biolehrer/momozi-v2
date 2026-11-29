@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import type { Sentence } from '../../src/lib/content.ts'
 import type { Exercise } from '../../src/lib/lesson/exercises.ts'
-import { buildProblem, runProblem } from './plan-rules.ts'
+import type { ExamTask } from '../../src/lib/exam.ts'
+import { buildProblem, examProblem, runProblem } from './plan-rules.ts'
 
 const SENTENCES = new Map<string, Pick<Sentence, 'id' | 'words'>>([
   ['s1', { id: 's1', words: ['你好|ni3 hao3'] }],
@@ -39,6 +40,30 @@ describe('Bilden am Stück', () => {
   it('dreimal oder öfter: die längste Reihe wird genannt, Lücken zählen mit', () => {
     expect(runProblem([t('s2'), b('s2'), b('s3'), g('s1'), t('s1'), b('s1'), b('s2'), b('s3'), b('s4')])).toBe(
       '4-mal Bilden am Stück (Übung 6 bis 9 von 9), höchstens 2',
+    )
+  })
+})
+
+describe('Abschlusstest', () => {
+  const task = (slot: 'hearWord' | 'buildAudio', n: number): ExamTask[] =>
+    Array.from({ length: n }, () => ({ part: slot === 'hearWord' ? 'hoeren' : 'satzbau', slot, unit: 'u1', ex: w('我|wo3') }))
+  const full = (['hearWord', 'hearSentence', 'readSentence', 'gap', 'buildDe', 'buildAudio'] as const).flatMap((slot) =>
+    Array.from({ length: { hearWord: 6, hearSentence: 6, readSentence: 6, gap: 6, buildDe: 8, buildAudio: 4 }[slot] }, () => ({
+      part: 'hoeren' as const,
+      slot,
+      unit: 'u1',
+      ex: w('我|wo3'),
+    })),
+  )
+
+  it('alle Aufgabenarten voll: kein Problem, Fragen zum Lesetext zählen nicht mit', () => {
+    expect(examProblem(full)).toBeNull()
+    expect(examProblem([...full, { part: 'lesetext', text: 'h1-pr01', q: 0 }])).toBeNull()
+  })
+
+  it('fehlende Aufgaben je Art genannt', () => {
+    expect(examProblem([...task('hearWord', 6), ...task('buildAudio', 3)])).toBe(
+      'zu wenig Aufgaben: Sätze hören 0 von 6, Sätze lesen 0 von 6, Lücken füllen 0 von 6, Sätze nach der Vorgabe bauen 0 von 8, Sätze nach dem Gehörten bauen 3 von 4',
     )
   })
 })

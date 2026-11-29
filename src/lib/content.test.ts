@@ -236,6 +236,7 @@ describe('Weitere Knoten im Pfad', () => {
     expect(stepPath(nodeOf('st1'))).toBe('/geschichte?id=st1')
     expect(stepPath(nodeOf('cv1'))).toBe('/gespraech?id=cv1')
     expect(stepPath({ id: 'a b', kind: 'neu' })).toBe('/lektion?id=a%20b')
+    expect(stepPath({ id: 'h1-l44', kind: 'test' })).toBe('/pruefung?id=h1-l44')
     expect([path[0], nodeOf('t1'), nodeOf('st1'), nodeOf('cv1'), path[3]].map(nextStepLabel)).toEqual([
       'Nächste Lektion',
       'Zum Training',
@@ -243,6 +244,7 @@ describe('Weitere Knoten im Pfad', () => {
       'Zum Gespräch',
       'Nächste Lektion',
     ])
+    expect(nextStepLabel({ kind: 'test' })).toBe('Zum Abschlusstest')
   })
 
   it('der nächste Schritt überspringt, was es noch nicht gibt', () => {

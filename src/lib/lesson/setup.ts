@@ -8,10 +8,13 @@ import {
   partsOf,
   sentencesBefore,
   sentencesByGrammar,
+  type Drill,
   type GrammarPoint,
   type PathLesson,
+  type ReadingText,
   type Sentence,
 } from '../content.ts'
+import { balancedPick, EXAM_SLOTS, examQuestions, pickReading, SLOT_ORDER, type ExamSlot, type ExamTask } from '../exam.ts'
 import { pickForReview, type ItemId, type MemoryItem } from '../memory.ts'
 import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
@@ -22,6 +25,7 @@ import {
   canBuild,
   LESSON_SECONDS,
   PART_SECONDS,
+  planExam,
   planLesson,
   planPlacement,
   planPractice,
@@ -274,4 +278,85 @@ export function planForPlacement(c: CourseIndex, units: readonly SkippedUnit[], 
   const unitOf = new Map<ItemId, string>()
   planned.forEach((exercises, i) => exercises.flatMap(itemsOf).forEach((id) => unitOf.set(id, units[i].id)))
   return { plan: planned.flat(), unitOf }
+}
+
+/** Abschlusstest: die Aufgaben eines Versuchs und sein Lesetext */
+export interface ExamPlan {
+  tasks: ExamTask[]
+  reading?: string
+}
+
+/**
+ * Abschlusstest der Stufe `level` (lib/exam.ts): aus jeder Einheit der Stufe etwa gleich viele Wörter und Sätze
+ * (balancedPick), Sätze nur aus mindestens zwei Wörtern, Hören nur mit Aufnahme, Lücken aus den drills der Lektionen.
+ * Nach dem Lesen kommen die Verständnisfragen eines Lesetexts (pickReading: nicht `lastReading`). Bekannt (Ablenker,
+ * Bausteine) ist alles bis zum Ende der Stufe.
+ */
+export function planForExam(
+  c: CourseIndex,
+  level: number,
+  readings: readonly ReadingText[],
+  lastReading: string | undefined,
+  audio: AudioCheck,
+  seed: number,
+): ExamPlan {
+  const rng = makeRng(seed)
+  const inLevel = c.path.filter((l) => l.level === level)
+  const lessons = inLevel.filter((l) => l.kind === 'neu')
+  if (!lessons.length) return { tasks: [] }
+  const units = [...new Set(lessons.map((l) => l.unitId))]
+  const end = Math.max(...inLevel.map((l) => l.index)) + 1
+  const of = (unit: string) => lessons.filter((l) => l.unitId === unit)
+  const perUnit = (list: (unit: string) => string[]) => new Map(units.map((u) => [u, list(u)]))
+  /** echter Satz: mindestens zwei Wörter */
+  const real = (id: string) => {
+    const s = c.sentences.get(id)
+    return s && canBuild(s) ? s : undefined
+  }
+  const heard = (id: string) => audio.sentence(real(id)!)
+  const words = perUnit((u) => of(u).flatMap(newWordsOf).filter((k) => c.words.has(k) && !c.names?.has(k) && audio.word(k)))
+  const sentences = perUnit((u) => of(u).flatMap(introducedSentencesOf).filter((id) => !!real(id)))
+  /** Lücken: je Satz die erste aus den drills, bei der Einheit der Lektion, die sie übt */
+  const drills = new Map<string, Drill>()
+  for (const l of lessons) for (const d of l.drills ?? []) if (real(d.s) && !drills.has(d.s)) drills.set(d.s, d)
+  const gaps = perUnit((u) => of(u).flatMap((l) => (l.drills ?? []).map((d) => d.s)).filter((id) => drills.has(id)))
+  const picked = balancedPick(
+    [
+      { slot: 'hearWord', byUnit: words, pool: 'word' },
+      { slot: 'hearSentence', byUnit: perUnit((u) => sentences.get(u)!.filter(heard)), pool: 'sentence' },
+      { slot: 'readSentence', byUnit: sentences, pool: 'sentence' },
+      { slot: 'gap', byUnit: gaps, pool: 'sentence' },
+      { slot: 'buildDe', byUnit: sentences, pool: 'sentence' },
+      { slot: 'buildAudio', byUnit: perUnit((u) => sentences.get(u)!.filter(heard)), pool: 'sentence' },
+    ],
+    units,
+    rng,
+  )
+  const ids = (slot: ExamSlot) => (picked.get(slot) ?? []).map((p) => p.id)
+  const pool = shuffle([...new Set(sentencesBefore(c.path, end))], rng)
+  const ctx = context(c, knownBefore(c.path, end), [], pool, level, audio, rng)
+  const built = planExam(
+    {
+      hearWord: ids('hearWord'),
+      hearSentence: ids('hearSentence'),
+      readSentence: ids('readSentence'),
+      gap: ids('gap').map((id) => drills.get(id)!),
+      buildDe: ids('buildDe'),
+      buildAudio: ids('buildAudio'),
+    },
+    ctx,
+  )
+  const reading = pickReading(readings, lastReading, rng)
+  const text = readings.find((t) => t.id === reading)
+  const tasks: ExamTask[] = []
+  for (const slot of SLOT_ORDER) {
+    const part = EXAM_SLOTS[slot].part
+    ;(picked.get(slot) ?? []).forEach((p, i) => {
+      const ex = built[slot][i]
+      if (ex) tasks.push({ part, slot, unit: p.unit, ex })
+    })
+    // der Lesetext nach dem Lesen, vor dem Satzbau
+    if (slot === 'gap' && text) for (const q of examQuestions(text)) tasks.push({ part: 'lesetext', text: text.id, q })
+  }
+  return { tasks, ...(text ? { reading: text.id } : {}) }
 }

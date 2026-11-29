@@ -223,6 +223,15 @@ export interface PodcastFile {
   podcasts: ReadingText[]
 }
 
+/**
+ * Lesetexte für den Abschlusstest einer Stufe (content/hskN/exam.json, lib/exam.ts): Form wie eine Geschichte, 6 bis 8
+ * Zeilen und genau 4 Verständnisfragen; je Versuch kommt einer dran
+ */
+export interface ExamFile {
+  level: number
+  readings: ReadingText[]
+}
+
 export interface Sentence {
   id: string
   /** Zeichen mit chinesischen Satzzeichen */
@@ -425,10 +434,10 @@ export function lessonRange(lessons: readonly Pick<PathLesson, 'number'>[]): str
 
 /**
  * Adresse eines Schritts in der App: Lektion und Training laufen als Übungsrunde (#/lektion), Geschichte und Gespräch
- * haben ihre eigene Seite zum Lesen (#/geschichte, #/gespraech)
+ * haben ihre eigene Seite zum Lesen (#/geschichte, #/gespraech), der Abschlusstest seine Prüfungsseite (#/pruefung)
  */
 export function stepPath(step: Pick<PathStep, 'id' | 'kind'>): string {
-  const page = step.kind === 'geschichte' || step.kind === 'gespraech' ? step.kind : 'lektion'
+  const page = step.kind === 'geschichte' || step.kind === 'gespraech' ? step.kind : step.kind === 'test' ? 'pruefung' : 'lektion'
   return `/${page}?id=${encodeURIComponent(step.id)}`
 }
 
@@ -436,6 +445,7 @@ const NEXT_LABEL: Partial<Record<PathStep['kind'], string>> = {
   training: 'Zum Training',
   geschichte: 'Zur Geschichte',
   gespraech: 'Zum Gespräch',
+  test: 'Zum Abschlusstest',
 }
 
 /** Beschriftung des Knopfs zum nächsten Schritt am Ende einer Runde */

@@ -14,6 +14,7 @@
   import { route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
   import Characters from './views/Characters.svelte'
+  import Exam from './views/Exam.svelte'
   import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
   import Path from './views/Path.svelte'
@@ -33,8 +34,10 @@
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
-  /** Lektion, Training, Wiederholung, Einstufungstest, Geschichte, Gespräch und Hörübung Töne: Vollbild ohne Tab-Leiste */
-  const focus = $derived(['/lektion', '/wiederholen', '/einstufung', '/toene-ueben', '/geschichte', '/gespraech'].includes(route.path))
+  /** Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch und Hörübung Töne: Vollbild ohne Tab-Leiste */
+  const focus = $derived(
+    ['/lektion', '/wiederholen', '/einstufung', '/pruefung', '/toene-ueben', '/geschichte', '/gespraech'].includes(route.path),
+  )
 
   $effect(() => {
     void viewKey
@@ -74,6 +77,8 @@
         <TonePractice />
       {:else if route.path === '/geschichte' || route.path === '/gespraech'}
         <Story />
+      {:else if route.path === '/pruefung'}
+        <Exam />
       {:else if focus}
         <Lesson />
       {:else if route.path === '/ueben'}
