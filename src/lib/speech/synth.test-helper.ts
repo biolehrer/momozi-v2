@@ -75,3 +75,63 @@ export function toneF0(tone: 1 | 2 | 3 | 4, mid: number): (t: number) => number 
       return (t) => st(5 - t * 10)
   }
 }
+
+/**
+ * Silbe aus Formantsynthese (Pulsfolge durch Resonatoren): optional ein Reibelaut vorn (Rauschen, hochpassartig),
+ * dann ein Vokal, dessen Formanten von `from` nach `to` gleiten. `scale` verschiebt alle Formanten (tiefere Stimme
+ * < 1). Für Tests des Lautvergleichs.
+ */
+export function formantSyllable(opts: {
+  rate?: number
+  f0?: number
+  from: [number, number, number]
+  to?: [number, number, number]
+  duration?: number
+  fricative?: number
+  scale?: number
+  seed?: number
+}): Float32Array {
+  const { rate = 22050, f0 = 220, from, to = from, duration = 0.35, fricative = 0, scale = 1, seed = 3 } = opts
+  const rng = makeRng(seed)
+  const pad = Math.round(0.15 * rate)
+  const nf = Math.round(fricative * rate)
+  const nv = Math.round(duration * rate)
+  const out = new Float32Array(2 * pad + nf + nv)
+  // Reibelaut: Rauschen, Ableitung hebt die Höhen an
+  let last = 0
+  for (let i = 0; i < nf; i++) {
+    const r = rng() * 2 - 1
+    out[pad + i] = (r - last) * 0.15
+    last = r
+  }
+  // Vokal: Pulse durch drei Resonatoren mit gleitenden Formanten
+  const y1 = [0, 0, 0]
+  const y2 = [0, 0, 0]
+  let phase = 0
+  for (let i = 0; i < nv; i++) {
+    const t = i / nv
+    phase += f0 / rate
+    let x = 0
+    if (phase >= 1) {
+      phase -= 1
+      x = 1
+    }
+    for (let k = 0; k < 3; k++) {
+      const f = (from[k] + (to[k] - from[k]) * t) * scale
+      const bw = 60 + 0.06 * f
+      const r = Math.exp((-Math.PI * bw) / rate)
+      const a1 = 2 * r * Math.cos((2 * Math.PI * f) / rate)
+      const a2 = -r * r
+      const y = x * (1 - r) + a1 * y1[k] + a2 * y2[k]
+      y2[k] = y1[k]
+      y1[k] = y
+      x = y
+    }
+    const env = Math.min(1, i / (0.02 * rate), (nv - i) / (0.04 * rate))
+    out[pad + nf + i] = x * env
+  }
+  let peak = 0
+  for (const v of out) peak = Math.max(peak, Math.abs(v))
+  for (let i = 0; i < out.length; i++) out[i] = (out[i] / peak) * 0.5 + (rng() - 0.5) * 2e-5
+  return out
+}

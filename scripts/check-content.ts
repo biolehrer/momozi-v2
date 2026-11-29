@@ -8,6 +8,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
+import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
 import {
   buildReadings,
@@ -128,6 +129,11 @@ if (files.includes(TONES))
     return checkTones(TONES, readJson(TONES), words, today)
   })
 
+// Lautvorlagen der Sprechübung (Format: TemplateFile in src/lib/speech/sound.ts, Regeln: scripts/content/speech-rules.ts)
+const SOUND_TEMPLATES = 'public/data/speech/silben.json'
+if (files.includes(SOUND_TEMPLATES))
+  section('Lautvorlagen (Sprechübung)', () => checkSoundTemplates(SOUND_TEMPLATES, readJson(SOUND_TEMPLATES), readings, exceptions))
+
 // Freigabe: Prüfvermerke nur von Claude sind Entwürfe (docs/lerninhalte.md). Kein Fehler, aber jeder Lauf zeigt, was noch
 // die Durchsicht des Nutzers bzw. der Kursleitung braucht.
 section('Freigabe', () => {
@@ -150,6 +156,7 @@ section('Abdeckung', () => ({
     /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
+    /^public\/data\/speech\/silben\.json$/,
   ]),
 }))
 

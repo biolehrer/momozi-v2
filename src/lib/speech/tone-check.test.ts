@@ -3,6 +3,8 @@ import { trackPitch } from './pitch'
 import {
   acceptTone,
   checkSyllable,
+  clearTone,
+  movement,
   checkTwoSyllables,
   cleanSyllable,
   dropWeakTail,
@@ -140,5 +142,23 @@ describe('toContour', () => {
   it('Halbtöne relativ zum Median, gleichmäßig auf n Punkte', () => {
     const c = toContour(Float64Array.from([100, 200, 400]), 200, 5)
     expect(c.map((v) => Math.round(v))).toEqual([-12, -6, 0, 6, 12])
+  })
+})
+
+describe('movement', () => {
+  const contour = (f: (t: number) => number) => Array.from({ length: 20 }, (_, i) => f(i / 19))
+  it('beschreibt, was die Stimme gemacht hat', () => {
+    expect(movement(contour(() => 0.5))).toBe('flat')
+    expect(movement(contour((t) => -3 + 6 * t))).toBe('rise')
+    expect(movement(contour((t) => 4 - 8 * t))).toBe('fall')
+    expect(movement(contour((t) => 3 * (2 * t - 1) ** 2 - 1.5))).toBe('dip')
+  })
+})
+
+describe('clearTone', () => {
+  it('nennt einen Ton nur bei deutlichem Vorsprung', () => {
+    expect(clearTone({ 1: 0.05, 2: 0.9, 3: 0.2, 4: 0.01 })).toBe(true)
+    expect(clearTone({ 1: 0.05, 2: 0.7, 3: 0.55, 4: 0.01 })).toBe(false)
+    expect(clearTone({ 1: 0.5, 2: 0.1, 3: 0.1, 4: 0.1 })).toBe(false)
   })
 })

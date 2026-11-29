@@ -50,7 +50,9 @@ Bis die Datenbank online ist, nutzt der Prototyp vorläufig die Wort-Aufnahmen d
 
 ## Sprechen (Versuch)
 
-Unter Optionen → Versuche: Vorlage hören, nachsprechen, beide Aufnahmen nacheinander anhören. Bei ein- und zweisilbigen Wörtern misst die App die Tonhöhe direkt auf dem Gerät (YIN mit Pfadsuche, `src/lib/speech/pitch.ts`) und prüft die Form der Tonkurve mit festen Regeln (`src/lib/speech/tone-check.ts`) – ohne KI, ohne Netz, die Aufnahmen bleiben im Arbeitsspeicher. Laute prüft sie nicht. Wie treffsicher das ist, misst `scripts/speech/eval-tones.ts` an Aufnahmen mit bekanntem Ton (braucht ffmpeg).
+Unter Optionen → Versuche: Vorlage hören, nachsprechen, beide Aufnahmen nacheinander anhören. Bei ein- und zweisilbigen Wörtern misst die App die Tonhöhe direkt auf dem Gerät (YIN mit Pfadsuche, `src/lib/speech/pitch.ts`) und prüft die Form der Tonkurve mit festen Regeln (`src/lib/speech/tone-check.ts`) – ohne KI, ohne Netz, die Aufnahmen bleiben im Arbeitsspeicher. Wie treffsicher das ist, misst `scripts/speech/eval-tones.ts` an Aufnahmen mit bekanntem Ton (braucht ffmpeg).
+
+Bei Einsilbern vergleicht die App zusätzlich grob den Laut (`src/lib/speech/sound.ts`): Klangmerkmale (MFCC) der Aufnahme werden per DTW mit Vorlagen aller Einsilber verglichen, mit Stimmlagen-Ausgleich (VTLN) für tiefere und höhere Stimmen. Abgelehnt wird nur, wenn eine Silbe mit deutlich anderem Anlaut oder Auslaut (`src/lib/speech/syllable.ts`) klar näher liegt als die verlangte; feine Unterschiede (z. B. b/p, an/ang) prüft sie nicht. Die Vorlagen in `public/data/speech/silben.json` erzeugt `scripts/speech/build-sound-templates.ts` aus den Einsilbern der Audiodatenbank, `scripts/speech/eval-sounds.ts` misst Fehlablehnungen und durchgelassene falsche Silben an Aufnahmen einer echten Sprecherin (beide brauchen ffmpeg).
 
 ## Lizenz
 

@@ -2,7 +2,7 @@
 // Die Wörter stammen aus der geprüften HSK-1-Liste, die Sätze aus den geprüften Lernsätzen – der Versuch bringt
 // keine neuen Inhalte mit.
 import { HOP, medianF0, semitones, speechRange, trackPitch, type PitchTrack } from './pitch.ts'
-import { acceptTone, checkSyllable, checkTwoSyllables, spokenTones, type Tone } from './tone-check.ts'
+import { acceptTone, checkSyllable, checkTwoSyllables, clearTone, movement, spokenTones, type Movement, type Tone } from './tone-check.ts'
 
 export type TrialKind = 'one' | 'two' | 'sentence'
 
@@ -43,6 +43,10 @@ export interface SyllableVerdict {
   target: Tone | 5
   /** gemessen am ehesten */
   heard?: Tone
+  /** `heard` ist eindeutig (nur dann nennt die App den Ton) */
+  clear?: boolean
+  /** was die Stimme gemacht hat */
+  movement?: Movement
   /** Ton passt (undefined: nicht bewertet) */
   ok?: boolean
   /** Messpunkte der Silbe */
@@ -98,7 +102,8 @@ export function analyseTake(samples: Float32Array, sampleRate: number, item: Tri
     if (r.status !== 'ok') return { ...base, status: r.status, syllables: [] }
     const target = tones[0]
     const ok = target === 5 ? undefined : acceptTone(r.scores!, target)
-    return { ...base, status: 'ok', syllables: [{ target, heard: r.best, ok, region: r.region!, contour: r.contour! }] }
+    const syllable = { target, heard: r.best, clear: clearTone(r.scores!), movement: movement(r.contour!), ok }
+    return { ...base, status: 'ok', syllables: [{ ...syllable, region: r.region!, contour: r.contour! }] }
   }
   const r = checkTwoSyllables(track)
   if (r.status !== 'ok') return { ...base, status: r.status, syllables: [] }
@@ -110,6 +115,8 @@ export function analyseTake(samples: Float32Array, sampleRate: number, item: Tri
       return {
         target,
         heard: target === 5 ? undefined : s.best,
+        clear: target === 5 ? undefined : clearTone(s.scores),
+        movement: movement(s.contour),
         ok: target === 5 ? undefined : acceptTone(s.scores, target),
         region: s.region,
         contour: s.contour,
