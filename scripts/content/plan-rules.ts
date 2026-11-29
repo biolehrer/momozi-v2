@@ -2,8 +2,10 @@
 // Training so, wie die App es tut (src/lib/lesson/setup.ts), mit und ohne Aufnahmen und mit mehreren Startwerten.
 // Jede Runde mit Sätzen, die sich bauen lassen (mindestens zwei Wörter), muss Satzbau enthalten, den ersten spätestens
 // zur Hälfte ihrer geschätzten Dauer (SECONDS in src/lib/lesson/plan.ts): Wer eine Runde nur halb schafft, soll
-// trotzdem Sätze gebaut haben (Rückmeldung des Nutzers vom 29.11.2026). Sprechübungen kommen erst nach der Planung
-// dazu (src/lib/lesson/speak.ts) und zählen hier nicht.
+// trotzdem Sätze gebaut haben (Rückmeldung des Nutzers vom 29.11.2026). Außerdem nie öfter als MAX_PRODUCE_RUN-mal
+// Bilden (bauen, Lücken) am Stück, auch nicht in der Einführung (Rückmeldung vom 29.11.2026 abends: nach einer
+// Grammatikkarte kamen bis zu fünf Sätze zum Bauen hintereinander). Sprechübungen kommen erst nach der Planung dazu
+// (src/lib/lesson/speak.ts) und zählen hier nicht.
 // Die Daten lädt die App in src/lib/course.svelte.ts; courseIndex baut denselben Stand aus den Dateien nach.
 import {
   buildNodes,
@@ -20,7 +22,7 @@ import {
   type SentenceFile,
 } from '../../src/lib/content.ts'
 import type { Exercise } from '../../src/lib/lesson/exercises.ts'
-import { canBuild, secondsOf } from '../../src/lib/lesson/plan.ts'
+import { canBuild, MAX_PRODUCE_RUN, secondsOf } from '../../src/lib/lesson/plan.ts'
 import { planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
 import type { Problems } from './rules.ts'
@@ -83,7 +85,20 @@ export function buildProblem(plan: readonly Exercise[], sentence: (id: string) =
     : null
 }
 
-/** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh */
+/** Problem einer Runde, sonst null: öfter als MAX_PRODUCE_RUN-mal Bilden am Stück (die längste Reihe) */
+export function runProblem(plan: readonly Exercise[]): string | null {
+  let longest = { from: 0, length: 0 }
+  let from = 0
+  plan.forEach((e, i) => {
+    if (e.kind !== 'build' && e.kind !== 'gap') from = i + 1
+    else if (i + 1 - from > longest.length) longest = { from, length: i + 1 - from }
+  })
+  if (longest.length <= MAX_PRODUCE_RUN) return null
+  const where = `Übung ${longest.from + 1} bis ${longest.from + longest.length} von ${plan.length}`
+  return `${longest.length}-mal Bilden am Stück (${where}), höchstens ${MAX_PRODUCE_RUN}`
+}
+
+/** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh, und nie zu oft am Stück */
 export function checkPlans(files: CourseFiles): { summary: string; problems: Problems } {
   const c = courseIndex(files)
   const problems: Problems = []
@@ -93,7 +108,8 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     rounds++
     for (const [label, audio] of Object.entries(AUDIO)) {
       for (let seed = 1; seed <= PLAN_SEEDS; seed++) {
-        const problem = buildProblem(plan(audio, seed), sentence)
+        const planned = plan(audio, seed)
+        const problem = buildProblem(planned, sentence) ?? runProblem(planned)
         if (problem) {
           problems.push(`${where}: ${problem} (Startwert ${seed}, ${label})`)
           return

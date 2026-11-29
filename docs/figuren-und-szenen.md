@@ -125,7 +125,7 @@ Die Tests am Ende der Einheiten (Lektionen 8, 14, 20, 25, 30, 34, 40, 45), die T
 
 Zwischen den Lektionen stehen drei Arten kurzer Texte mit den festen Figuren. Sie spielen in derselben Welt wie die Lektionen davor und sind bewusst kurz und einfach. Format und Regeln: `docs/lerninhalte.md`, Abschnitt „Training, Geschichte, Gespräch und Podcast“.
 
-- Geschichten: kurze Erzähltexte nur zum Lesen, ohne Sprecherrollen und ohne wörtliche Rede, 3 bis 6 kurze Sätze und 2 Fragen. Je eine steht direkt vor dem Test jeder Einheit.
+- Geschichten: kurze Erzähltexte nur zum Lesen, ohne Sprecherrollen und ohne wörtliche Rede, 3 bis 6 kurze Sätze, danach 2 Verständnisfragen und 3 Aufgaben am Text (Lücke, Reihenfolge oder zweite Lücke, Wortpaare). Je eine steht direkt vor dem Test jeder Einheit.
 - Gespräche: Rollenspiele in Alltagsszenen. Die Lernenden spielen Lena, das Gegenüber ist ein Mann, damit später eine Frauen- und eine Männerstimme sprechen. 5 bis 8 Zeilen, Lena spricht mindestens zwei davon, dazu 2 Fragen. Ein Gespräch steht hinter der Lektion, mit der die Wörter seiner Szene vollständig sind.
 - Podcasts: Xinyi und Haoran im Gespräch, höchstens 10 Zeilen und 2 Fragen, nur wenige je Stufe. Sie stehen nach einem Training.
 

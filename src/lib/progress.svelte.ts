@@ -1,8 +1,9 @@
 // Lernstand im Lernpfad: geschaffte Teile und abgeschlossene Lektionen, Lernkartei (wie sicher Wörter und Sätze
 // sitzen) und Lernprotokoll – alles in IndexedDB (lib/db.ts). Die Rechenlogik steht in progress.ts und memory.ts.
+// Dazu das Sprungziel: die Einheit, zu der man zuletzt vorgesprungen ist (lib/placement.ts), im Speicher „meta“.
 // Prototyp: Der Lernstand darf bei größeren Umbauten verloren gehen.
 import type { PathLesson, PathNodeEntry } from './content'
-import { db } from './db'
+import { db, getMeta } from './db'
 import { isDue, rememberResult, type ItemId, type MemoryItem } from './memory'
 import { finishPart, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
@@ -11,6 +12,13 @@ import type { Activity, LessonProgress } from './types'
 let lessons = $state.raw(new Map<string, LessonProgress>())
 let items = $state.raw(new Map<string, MemoryItem>())
 let totalXp = $state(0)
+let jump = $state<string | undefined>()
+
+/** Sprung im Pfad, wie er gespeichert wird */
+interface Jump {
+  unit: string
+  at: number
+}
 
 export const progress = {
   get lessons(): ReadonlyMap<string, LessonProgress> {
@@ -22,6 +30,10 @@ export const progress = {
   /** alle XP aus Lektionen und Wiederholungen */
   get xp(): number {
     return totalXp
+  },
+  /** Einheit, zu der man zuletzt vorgesprungen ist (fehlt: nie gesprungen); davor Übersprungenes bleibt offen */
+  get jump(): string | undefined {
+    return jump
   },
 }
 
@@ -40,10 +52,11 @@ export function dueCount(now = Date.now()): number {
 
 export async function loadProgress() {
   const d = await db()
-  const [ls, its, acts] = await Promise.all([d.getAll('lessons'), d.getAll('items'), d.getAll('activity')])
+  const [ls, its, acts, j] = await Promise.all([d.getAll('lessons'), d.getAll('items'), d.getAll('activity'), getMeta<Jump>('jump')])
   lessons = new Map(ls.map((l) => [l.lessonId, l]))
   items = new Map(its.map((i) => [i.id, i]))
   totalXp = acts.reduce((n, a) => n + a.xp, 0)
+  jump = typeof j?.unit === 'string' ? j.unit : undefined
 }
 
 /** Ergebnis einer Übungsrunde (lib/lesson/session.ts) */
@@ -56,13 +69,9 @@ export interface RoundResult {
 
 async function save(r: RoundResult, activity: Omit<Activity, 'at' | 'correct' | 'total'>, lesson?: LessonProgress) {
   const now = Date.now()
+  const changed = remembered(r.first, now)
   const next = new Map(items)
-  const changed: MemoryItem[] = []
-  for (const [id, ok] of Object.entries(r.first)) {
-    const item = rememberResult(items.get(id), id, ok, now)
-    next.set(id, item)
-    changed.push(item)
-  }
+  for (const item of changed) next.set(item.id, item)
   const d = await db()
   const tx = d.transaction(['lessons', 'items', 'activity'], 'readwrite')
   try {
@@ -109,19 +118,63 @@ export async function finishReview(r: RoundResult): Promise<{ xp: number }> {
   return { xp: REVIEW_XP }
 }
 
-/** Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie); Einstellungen bleiben */
+/** erster Versuch je Wort oder Satz als Einträge der Lernkartei */
+function remembered(first: Readonly<Record<ItemId, boolean>>, now: number): MemoryItem[] {
+  return Object.entries(first).map(([id, ok]) => rememberResult(items.get(id), id, ok, now))
+}
+
+/**
+ * Zu einer späteren Einheit springen (lib/placement.ts): Ihr erster offener Schritt ist dann dran, alles davor bleibt
+ * offen. Bringt keine XP, Übersprungenes zählt nicht als geschafft. `answers`: nach einem Einstufungstest die Antworten
+ * zu dem, was man überspringt (skippedAnswers); sie kommen in die Lernkartei, was danebenging, also bald zur
+ * Wiederholung.
+ */
+export async function jumpTo(unitId: string, answers: Readonly<Record<ItemId, boolean>> = {}) {
+  const changed = remembered(answers, Date.now())
+  const d = await db()
+  const tx = d.transaction(['items', 'meta'], 'readwrite')
+  try {
+    await Promise.all([
+      ...changed.map((i) => tx.objectStore('items').put(i)),
+      tx.objectStore('meta').put({ unit: unitId, at: Date.now() } satisfies Jump, 'jump'),
+      tx.done,
+    ])
+  } catch (e) {
+    try {
+      tx.abort()
+    } catch {
+      /* schon beendet */
+    }
+    throw e
+  }
+  if (changed.length) items = new Map([...items, ...changed.map((i) => [i.id, i] as const)])
+  jump = unitId
+}
+
+/**
+ * Einstufungstest abgeschlossen: XP und Tagesserie wie eine freie Wiederholung. In die Lernkartei kommen die Antworten
+ * erst, wenn man danach springt (jumpTo); sonst kommt der Stoff mit den Lektionen.
+ */
+export async function finishPlacement(r: RoundResult): Promise<{ xp: number }> {
+  await save({ ...r, first: {} }, { kind: 'einstufung', xp: REVIEW_XP })
+  return { xp: REVIEW_XP }
+}
+
+/** Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie, Sprung); Einstellungen bleiben */
 export async function resetProgress() {
   const d = await db()
-  const tx = d.transaction(['lessons', 'items', 'activity', 'days'], 'readwrite')
+  const tx = d.transaction(['lessons', 'items', 'activity', 'days', 'meta'], 'readwrite')
   await Promise.all([
     tx.objectStore('lessons').clear(),
     tx.objectStore('items').clear(),
     tx.objectStore('activity').clear(),
     tx.objectStore('days').clear(),
+    tx.objectStore('meta').delete('jump'),
     tx.done,
   ])
   lessons = new Map()
   items = new Map()
   totalXp = 0
+  jump = undefined
   await refreshStreak()
 }

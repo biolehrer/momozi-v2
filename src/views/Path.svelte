@@ -5,32 +5,53 @@
   // weitere Spielmechanik. Die freie Wiederholung der Lernkartei steht im Tab „Üben“ (PracticeHub.svelte).
   // Aussehen: ein scrollbarer Weg statt einer Liste. Jede Einheit ist ein Abschnitt mit farbigem Kopf (Nummer, Titel,
   // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Der Kopf bleibt beim
-  // Scrollen unter der Kopfzeile stehen, bis der Kopf der nächsten Einheit ihn hinausschiebt. Darunter stehen die
-  // Knoten groß auf einer geraden Linie in der Mitte, die Beschriftung abwechselnd rechts und links daneben; die Linie
-  // ist bis zum letzten geschafften Knoten farbig. Jeder Knoten zeigt das Symbol seiner Art, Lektionen alle dasselbe
-  // (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den Knoten zeigt, wie viele
-  // geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
+  // Scrollen unter der Kopfzeile stehen, bis der Kopf der nächsten Einheit ihn hinausschiebt. Darunter schlängelt sich
+  // ein Weg durch die großen Knoten, in jeder Einheit anders (lib/trail.ts: Bögen verschiedener Weite, Stationen wie
+  // Training und Geschichte außen am Scheitel, der Test in der Mitte); die Beschriftung steht auf der Seite mit mehr
+  // Platz. Der Weg ist bis zum nächsten Knoten dunkelgrau (gegangen), danach hellgrau. Jeder Knoten zeigt das Symbol
+  // seiner Art, Lektionen alle dasselbe (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den
+  // Knoten zeigt, wie viele geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
   // Keine Knöpfe über dem Weg: Man tippt auf einen Knoten und startet im kleinen Fenster. Eine geschaffte Lektion
   // bietet dort „Wiederholen“ (gemischte Runde aus allen Teilen).
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
   // nächsten Lektion (#/?hsk=2).
+  // Ein Tipp auf den Kopf einer Einheit zeigt eine kurze Übersicht: Themen (die Lektionstitel), Umfang, was außer den
+  // Lektionen kommt, eigener Stand, dazu ein Verweis auf den Lehrplan (lib/syllabus.ts, unitOverview).
+  // Vorspringen: Die erste Lektion einer noch gesperrten Einheit trägt unter ihrer Beschriftung „Springen“ (wo sonst
+  // „Als Nächstes“ steht); Antippen öffnet „Zu Einheit N springen?“, ebenso der Knopf im Fenster jedes anderen
+  // gesperrten Knotens der Einheit. Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
+  // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
+  // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
-  import { onMount } from 'svelte'
+  import { onMount, tick } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
-  import { isNodeStep, lessonRange, partCount, stepPath, trainingLessons, unitStepsOf, type PathNodeEntry, type PathStep } from '../lib/content'
+  import {
+    isNodeStep,
+    lessonRange,
+    partCount,
+    stepPath,
+    trainingLessons,
+    unitStepsOf,
+    type PathNodeEntry,
+    type PathStep,
+    type PathUnitSteps,
+  } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { isIconName, type IconName } from '../lib/icons'
   import { currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
-  import { doneLessons, progress } from '../lib/progress.svelte'
+  import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
+  import { unitOverview } from '../lib/syllabus'
+  import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
+  import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
 
   const data = course.data!
 
@@ -38,7 +59,8 @@
     void progress.lessons
     return doneLessons()
   })
-  const states = $derived(stepStates(data.steps, done, app.settings.unlockAll))
+  /** nach einem Sprung: Stelle der Einheit, zu der man gesprungen ist (davor bleibt alles offen) */
+  const states = $derived(stepStates(data.steps, done, app.settings.unlockAll, unitStart(data.steps, progress.jump)))
   /** Zustand je Schritt (nach id) */
   const stateOf = $derived(new Map(data.steps.map((s, i) => [s.id, states[i]])))
   const summaries = $derived(levelSummaries(data.path, progress.lessons, data.levels, data.nodes))
@@ -46,13 +68,43 @@
   const totalOf = (s: PathStep) => (isNodeStep(s) ? 1 : partCount(s))
   /** geschaffte Teile eines Schritts */
   const partsOf = (s: PathStep) => partsDone(progress.lessons.get(s.id), totalOf(s))
-  const level = $derived(currentLevel(data.path, done))
-  const nextStep = $derived<PathStep | undefined>(data.steps[states.indexOf('current')])
+  const level = $derived(currentLevel(data.path, done, Math.max(0, unitStart(data.path, progress.jump))))
+  /** Stelle des nächsten Schritts (-1: alles geschafft) */
+  const current = $derived(states.indexOf('current'))
+  const nextStep = $derived<PathStep | undefined>(data.steps[current])
+  /** bis hierher ist man gekommen (nächster Knoten oder letzter geschaffter): der Weg dorthin ist gegangen */
+  const reached = $derived(new Set(data.steps.slice(0, Math.max(states.indexOf('current'), states.lastIndexOf('done')) + 1).map((s) => s.id)))
   /** Audiodatenbank erreichbar? Sonst läuft die vorläufige Aussprache aus Momozì */
   const newAudio = $derived(audio.ready && !!audioIndex())
 
   /** Stufen mit ihren Einheiten (in Pfad-Reihenfolge) */
   const units = unitStepsOf(data.steps)
+  /** Form des Wegs je Einheit (lib/trail.ts): seitliche Lage der Knoten und Seite ihrer Beschriftung */
+  const shapes = new Map(
+    units.map((u) => {
+      const x = trailOffsets(u.steps.map((s) => s.kind), u.number)
+      return [u.id, { x, sides: labelSides(x) }]
+    }),
+  )
+  /** gezeichneter Weg je Einheit: Größe der Fläche und ein Wegstück von Knoten zu Knoten */
+  let ways = $state<Record<string, { w: number; h: number; d: string[] }>>({})
+
+  /** Weg einer Einheit an ihren Knoten messen und zeichnen, neu bei jeder Größenänderung (Breite, Schrift, Umbruch) */
+  function drawWay(id: string) {
+    return (box: HTMLElement) => {
+      const draw = () => {
+        const b = box.getBoundingClientRect()
+        const points: Point[] = [...box.querySelectorAll<HTMLElement>('.spot')].map((spot) => {
+          const r = spot.getBoundingClientRect()
+          return { x: r.left + r.width / 2 - b.left, y: r.top + r.height / 2 - b.top }
+        })
+        ways[id] = { w: b.width, h: b.height, d: trailSegments(points) }
+      }
+      const observer = new ResizeObserver(draw)
+      observer.observe(box)
+      return () => observer.disconnect()
+    }
+  }
   const levels = data.levels.map((lvl) => ({ level: lvl, units: units.filter((u) => u.level === lvl) }))
   /** angezeigte Stufe: aus der Adresse, sonst die Stufe der nächsten Lektion; nur Stufen mit Lektionen */
   const asked = Number(route.query.get('hsk'))
@@ -75,6 +127,61 @@
 
   let open = $state.raw<PathStep | null>(null)
   const openState = $derived<StepState>(open ? (stateOf.get(open.id) ?? 'locked') : 'locked')
+
+  /** Einheit, zu der man vorspringen kann: ihr erster Schritt ist noch gesperrt (kommt erst nach dem nächsten) */
+  const canJump = (unitId: string) => {
+    const first = data.steps.find((s) => s.unitId === unitId && !(isNodeStep(s) && s.soon))
+    return !!first && stateOf.get(first.id) === 'locked'
+  }
+  /**
+   * erste Schritte noch gesperrter Einheiten: tragen „Springen“, Antippen öffnet gleich das Fenster zum Springen (die
+   * Lektion selbst ist ja noch nicht dran)
+   */
+  const jumpStarts = $derived(
+    new Set(
+      units.flatMap((u) => {
+        const first = u.steps.find((s) => !(isNodeStep(s) && s.soon))
+        return first && stateOf.get(first.id) === 'locked' ? [first.id] : []
+      }),
+    ),
+  )
+  /** Einheit im Fenster „Zu Einheit N springen?“ */
+  let jumpUnit = $state.raw<PathUnitSteps | null>(null)
+  /** Einheit, deren Übersicht offen ist (Tipp auf ihren Kopf) */
+  let overview = $state.raw<PathUnitSteps | null>(null)
+  /** was ein Sprung dorthin überspringt: offene Lektionen je Einheit */
+  const skipped = $derived(jumpUnit ? skippedUnits(data.steps, done, current, jumpUnit.id) : [])
+  const skippedLessons = $derived(skipped.reduce((n, u) => n + u.lessons.length, 0))
+  /** „Einheit 1“, „Einheit 1 und 2“, „Einheit 1 bis 4“ */
+  const skippedRange = $derived.by(() => {
+    const [a, b] = [skipped[0]?.number, skipped[skipped.length - 1]?.number]
+    return skipped.length > 2 ? `Einheit ${a} bis ${b}` : skipped.length === 2 ? `Einheit ${a} und ${b}` : `Einheit ${a}`
+  })
+  const placementTasks = $derived(skipped.length * tasksPerUnit(skipped.length))
+
+  function askJump(unitId: string) {
+    open = null
+    jumpUnit = units.find((u) => u.id === unitId) ?? null
+  }
+
+  /** aus der Übersicht einer Einheit in den Lehrplan, dort gleich bei dieser Einheit */
+  function moreAbout(u: PathUnitSteps) {
+    overview = null
+    go(`/lehrplan?einheit=${encodeURIComponent(u.id)}`)
+  }
+
+  function placement(u: PathUnitSteps) {
+    jumpUnit = null
+    go(`/einstufung?ziel=${encodeURIComponent(u.id)}`)
+  }
+
+  /** „Ich weiß, was ich tue“: gleich springen und den neuen nächsten Knoten ins Bild holen */
+  async function jumpNow(u: PathUnitSteps) {
+    jumpUnit = null
+    await jumpTo(u.id)
+    await tick()
+    way?.querySelector<HTMLElement>('.stop.current .spot')?.scrollIntoView({ block: 'center', behavior: 'smooth' })
+  }
 
   function start(s: PathStep) {
     open = null
@@ -198,42 +305,61 @@
       </button>
     {/if}
     {#each shownUnits as u (u.id)}
+      {@const shape = shapes.get(u.id)}
       <section class="unit tint {unitHue(u.number)}" aria-labelledby="unit-{u.id}">
         <!-- bleibt beim Scrollen oben stehen, bis der Kopf der nächsten Einheit kommt -->
         <div class="banner-wrap">
           <header class="banner">
             <span class="banner-text">
               <span class="kicker">Einheit {u.number}</span>
-              <h3 id="unit-{u.id}">{u.title}</h3>
+              <!-- der ganze Kopf ist die Tippfläche (::after), der Knopf trägt Name und Fokus: Übersicht der Einheit -->
+              <h3 id="unit-{u.id}">
+                <button class="unit-btn" aria-haspopup="dialog" onclick={() => (overview = u)}
+                  >{u.title}<span class="caret" aria-hidden="true"><Icon name="chevron" size={18} stroke={2.75} /></span></button
+                >
+              </h3>
             </span>
             {#if isIconName(u.icon)}<span class="banner-icon" aria-hidden="true"><Icon name={u.icon} size={30} /></span>{/if}
           </header>
         </div>
-        <ol class="trail">
-          {#each u.steps as s, i (s.id)}
-            {@const st = stateOf.get(s.id) ?? 'locked'}
-            {@const total = totalOf(s)}
-            {@const ring = total > 1 && st !== 'locked'}
-            {@const lb = label(s)}
-            <!-- Beschriftung abwechselnd rechts und links vom Knoten -->
-            <li class="stop {st}" class:flip={i % 2 === 1}>
-              <button class="node" onclick={() => (open = s)}>
-                <span class="spot" aria-hidden="true">
-                  {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
-                  <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
-                  <span class="dot" class:ringed={ring}><Icon name={KIND_ICONS[s.kind]} size={30} /></span>
-                </span>
-                <span class="label">
-                  <span class="title">{lb.title}</span>
-                  <span class="sub">{lb.sub}</span>
-                  {#if st === 'current'}<span class="next-badge">Als Nächstes</span>{/if}
-                </span>
-                {#if st === 'done' || st === 'locked'}<span class="sr-only">{st === 'done' ? 'geschafft' : 'gesperrt'}</span>{/if}
-                {#if ring}<span class="sr-only">{partsOf(s)} von {total} Teilen geschafft</span>{/if}
-              </button>
-            </li>
-          {/each}
-        </ol>
+        <!-- der Weg liegt unter den Knoten: ein Stück je Schritt, dunkel bis zum nächsten Knoten, danach hell -->
+        <div class="trail-box" {@attach drawWay(u.id)}>
+          {#if ways[u.id]}
+            {@const way = ways[u.id]}
+            <svg class="way" width={way.w} height={way.h} viewBox="0 0 {way.w} {way.h}" aria-hidden="true">
+              {#each way.d as d, i (i)}
+                <path {d} class:walked={reached.has(u.steps[i + 1]?.id ?? '')} />
+              {/each}
+            </svg>
+          {/if}
+          <ol class="trail">
+            {#each u.steps as s, i (s.id)}
+              {@const st = stateOf.get(s.id) ?? 'locked'}
+              {@const total = totalOf(s)}
+              {@const ring = total > 1 && st !== 'locked'}
+              {@const lb = label(s)}
+              {@const jumpHere = jumpStarts.has(s.id)}
+              <!-- Knoten seitlich versetzt (--dx), die Beschriftung auf der Seite mit mehr Platz -->
+              <li class="stop {st}" class:flip={shape?.sides[i] === 'left'} style:--dx={shape?.x[i] ?? 0}>
+                <button class="node" aria-haspopup="dialog" onclick={() => (jumpHere ? askJump(u.id) : (open = s))}>
+                  <span class="spot" aria-hidden="true">
+                    {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
+                    <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
+                    <span class="dot" class:ringed={ring}><Icon name={KIND_ICONS[s.kind]} size={30} /></span>
+                  </span>
+                  <span class="label">
+                    <span class="title">{lb.title}</span>
+                    <span class="sub">{lb.sub}</span>
+                    {#if st === 'current'}<span class="next-badge">Als Nächstes</span>{/if}
+                    {#if jumpHere}<span class="jump-badge"><Icon name="jump" size={15} stroke={2.25} />Springen</span>{/if}
+                  </span>
+                  {#if st === 'done' || st === 'locked'}<span class="sr-only">{st === 'done' ? 'geschafft' : 'gesperrt'}</span>{/if}
+                  {#if ring}<span class="sr-only">{partsOf(s)} von {total} Teilen geschafft</span>{/if}
+                </button>
+              </li>
+            {/each}
+          </ol>
+        </div>
       </section>
     {:else}
       <p class="muted">Für HSK {shown} folgen die Lektionen.</p>
@@ -281,7 +407,7 @@
     </div>
     <p class="stat-text">
       {streak.today ? 'Heute schon gelernt.' : 'Heute noch nicht gelernt.'} Jeder Tag zählt, an dem du einen Teil einer Lektion,
-      ein Training, eine Geschichte, ein Gespräch, eine Wiederholung oder die Hörübung zu den Tönen abschließt.
+      ein Training, eine Geschichte, ein Gespräch, eine Wiederholung, einen Einstufungstest oder die Hörübung zu den Tönen abschließt.
     </p>
   </Popup>
 {/if}
@@ -308,7 +434,8 @@
       </div>
     {/if}
     <p class="stat-text">
-      XP gibt es für jeden geschafften Teil einer Lektion, für Trainings, Geschichten, Gespräche und jede Wiederholung.{#if shownSummary?.lessons}{' '}Der
+      XP gibt es für jeden geschafften Teil einer Lektion, für Trainings, Geschichten, Gespräche, jede Wiederholung und jeden
+      Einstufungstest.{#if shownSummary?.lessons}{' '}Der
         Balken zeigt, wie weit du in HSK {shownSummary.level} bist.{/if}
     </p>
   </Popup>
@@ -334,14 +461,75 @@
       {/if}
       {#if openState === 'soon'}
         <p class="notice">Kommt später: Für den Podcast fehlt noch die Aufnahme.</p>
+      {:else if openState === 'locked' && canJump(l.unitId)}
+        <p class="notice">Einheit {l.unitNumber} ist noch nicht dran. Wenn du den Stoff davor schon kannst, spring einfach hin.</p>
+        <button class="btn block start jump-btn" onclick={() => askJump(l.unitId)}
+          ><Icon name="jump" size={20} />Zu Einheit {l.unitNumber} springen</button
+        >
       {:else if openState === 'locked'}
-        <p class="notice">Erst alles davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
+        <p class="notice">Erst die Schritte davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
       {:else}
         {#if l.kind === 'neu' && total > 1 && again(l, openState)}
           <p class="again">Die Wiederholung fragt Sätze und Wörter aus allen Teilen gemischt ab, jedes Mal eine andere Auswahl.</p>
         {/if}
         <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
       {/if}
+    </div>
+  </Popup>
+{/if}
+
+<!-- Aufzählung mit Mittelpunkten; umbrochen wird nur zwischen den Einträgen -->
+{#snippet dotted(list: readonly string[])}
+  {#each list as item, i (i)}<span class="nowrap">{item}</span>{#if i < list.length - 1}{' · '}{/if}{/each}
+{/snippet}
+
+{#if overview}
+  {@const u = overview}
+  {@const o = unitOverview(u.steps, done, data.words, data.grammar)}
+  <Popup title="Einheit {u.number} · {u.title}" sheet onclose={() => (overview = null)}>
+    <!-- kurz: Umfang, Themen, was sonst kommt, eigener Stand; alles Weitere steht im Lehrplan -->
+    <div class="tint {unitHue(u.number)}">
+      <p class="ov-facts">{@render dotted(o.facts)}</p>
+      <p class="ov-row"><span class="ov-label">Themen</span><span>{@render dotted(o.topics)}</span></p>
+      {#if o.extras.length}<p class="ov-row"><span class="ov-label">Außerdem</span><span>{@render dotted(o.extras)}</span></p>{/if}
+      <div class="ov-state">
+        <span class="bar" aria-hidden="true"><span style="width: {o.complete ? 100 : o.lessons ? (100 * o.done) / o.lessons : 0}%"></span></span>
+        <span class="small muted"
+          >{o.complete ? 'Alles geschafft' : o.done ? `${o.done} von ${o.lessons} Lektionen geschafft` : 'Noch keine Lektion geschafft'}</span
+        >
+      </div>
+      <button class="ov-more" onclick={() => moreAbout(u)}>Mehr im Lehrplan<Icon name="chevron" size={18} /></button>
+    </div>
+  </Popup>
+{/if}
+
+{#if jumpUnit}
+  {@const u = jumpUnit}
+  <Popup title="Zu Einheit {u.number} springen?" sheet onclose={() => (jumpUnit = null)}>
+    <div class="tint {unitHue(u.number)}">
+      <p class="jump-target">
+        <span class="jump-icon" aria-hidden="true"><Icon name="jump" size={26} /></span>
+        <span><strong>{u.title}</strong><br /><span class="muted small">Einheit {u.number} · HSK {u.level}</span></span>
+      </p>
+      {#if skipped.length}
+        <p class="jump-skip">
+          Du überspringst {skippedLessons === 1 ? 'eine Lektion' : `${skippedLessons} Lektionen`} aus {skippedRange}. Sie bleiben offen,
+          du kannst sie jederzeit nachholen.
+        </p>
+        <button class="choice main" onclick={() => placement(u)}>
+          <span class="choice-title">Einstufungstest machen</span>
+          <span class="choice-sub"
+            >Etwa {placementTasks} Fragen zum übersprungenen Stoff, {placementMinutes(placementTasks)} Minuten. Ab 80 % richtig
+            springst du.</span
+          >
+        </button>
+      {:else}
+        <p class="jump-skip">Dazwischen ist nur noch Training oder Lesestoff offen. Das bleibt offen, du kannst es jederzeit nachholen.</p>
+      {/if}
+      <button class="choice" onclick={() => jumpNow(u)}>
+        <span class="choice-title">Ich weiß, was ich tue</span>
+        <span class="choice-sub">Direkt springen, ganz ohne Test.</span>
+      </button>
     </div>
   </Popup>
 {/if}
@@ -528,10 +716,12 @@
     --banner-h: 96px;
   }
   .unit {
-    /* Knoten, Ring darum und Abstand zwischen zwei Knoten */
+    /* Knoten, Ring darum, Abstand zwischen zwei Knoten und wie weit ein Knoten höchstens zur Seite rückt (Anteil der
+       Breite, lib/trail.ts gibt je Knoten -1 bis 1 vor) */
     --node: 64px;
     --spot: 84px;
-    --gap: 26px;
+    --gap: 46px;
+    --swing: min(23%, 110px);
     --line: var(--u-line);
   }
   /* Kopf der Einheit: bleibt unter der Kopfzeile stehen, solange sein Abschnitt zu sehen ist (sticky im Abschnitt).
@@ -585,6 +775,45 @@
     font-weight: 800;
     text-wrap: balance;
   }
+  /* Titel als Knopf: der ganze Kopf ist die Tippfläche (::after über dem Kopf); der kleine Pfeil zeigt, dass ein Fenster
+     aufgeht (wie bei „HSK 1“ oben) */
+  .banner {
+    position: relative;
+  }
+  .unit-btn {
+    display: inline;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .unit-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+  }
+  .unit-btn:focus-visible {
+    outline: none;
+  }
+  .unit-btn:focus-visible::after {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .unit-btn .caret {
+    display: inline-flex;
+    margin: 0 0 0 4px;
+    vertical-align: -2px;
+    color: inherit;
+    opacity: 0.8;
+  }
+  .banner:active {
+    filter: brightness(0.96);
+  }
   .banner-icon {
     width: 56px;
     height: 56px;
@@ -597,6 +826,7 @@
   }
   /* unten der Abstand zur nächsten Einheit (siehe .banner-wrap) */
   .trail {
+    position: relative;
     list-style: none;
     margin: 0;
     padding: 30px 0 32px;
@@ -604,30 +834,37 @@
     flex-direction: column;
     gap: var(--gap);
   }
+  /* Weg unter den Knoten (SVG, gezeichnet in drawWay): breit und rund, gegangen dunkelgrau, noch offen hellgrau */
+  .trail-box {
+    position: relative;
+  }
+  .way {
+    position: absolute;
+    left: 0;
+    top: 0;
+    overflow: visible;
+    pointer-events: none;
+  }
+  .way path {
+    fill: none;
+    stroke: var(--trail-off);
+    stroke-width: 10;
+    stroke-linecap: round;
+    transition: stroke 0.4s ease-out;
+  }
+  .way path.walked {
+    stroke: var(--trail-on);
+  }
   .stop {
     position: relative;
   }
-  /* gerade Linie von Knoten zu Knoten, farbig ab einem geschafften Knoten */
-  .stop:not(:last-child)::after {
-    content: '';
-    position: absolute;
-    left: 50%;
-    width: 6px;
-    margin-left: -3px;
-    top: calc(var(--spot) / 2);
-    bottom: calc(-1 * (var(--gap) + var(--spot) / 2));
-    border-radius: 3px;
-    background: var(--u-line);
-  }
-  .stop.done:not(:last-child)::after {
-    background: var(--u);
-  }
+  /* Knoten um --dx versetzt: Spalte 1 reicht bis kurz vor den Knoten, Spalte 3 nimmt den Rest */
   .node {
     position: relative;
     z-index: 1;
     width: 100%;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) var(--spot) minmax(0, 1fr);
+    grid-template-columns: calc(50% + var(--dx, 0) * var(--swing) - var(--spot) / 2 - 12px) var(--spot) minmax(0, 1fr);
     column-gap: 12px;
     align-items: start;
     padding: 0;
@@ -755,6 +992,24 @@
     font-weight: 750;
     white-space: nowrap;
   }
+  /* erste Lektion einer gesperrten Einheit: an der Stelle von „Als Nächstes“, aber nur umrandet */
+  .jump-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 5px;
+    padding: 2px 10px 2px 8px;
+    border: 1.5px solid var(--u);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 0.75rem;
+    font-weight: 750;
+    white-space: nowrap;
+  }
+  .jump-badge :global(svg) {
+    color: var(--u);
+  }
   /* nur für Bildschirmleser: der Ring selbst ist ausgeblendet */
   .sr-only {
     position: absolute;
@@ -802,9 +1057,132 @@
   .again + .start {
     margin-top: 12px;
   }
+  /* Fenster „Zu Einheit N springen?“: Ziel, was übersprungen wird, zwei Wege als große Knöpfe */
+  .jump-target {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 2px 0 0;
+    line-height: 1.35;
+  }
+  .jump-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--u);
+    color: var(--unit-ink);
+  }
+  .jump-skip {
+    margin: 14px 0 0;
+    line-height: 1.45;
+  }
+  .choice {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    width: 100%;
+    margin-top: 12px;
+    padding: 13px 16px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .choice.main {
+    margin-top: 16px;
+    border-color: transparent;
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .choice:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .choice-title {
+    font-weight: 750;
+    font-size: 1.02rem;
+  }
+  .choice-sub {
+    font-size: 0.88rem;
+    line-height: 1.4;
+    opacity: 0.85;
+  }
+  .jump-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  /* Übersicht einer Einheit: wenige Zeilen, Beschriftung klein über dem Text */
+  .nowrap {
+    white-space: nowrap;
+  }
+  .ov-facts {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+  .ov-row {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 14px 0 0;
+    line-height: 1.45;
+  }
+  .ov-label {
+    font-size: 0.75rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .ov-state {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 16px 0 0;
+  }
+  .ov-state .bar span {
+    background: var(--u);
+  }
+  .ov-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    min-height: 44px;
+    margin: 8px -4px -6px;
+    padding: 0 4px;
+    border: 0;
+    border-radius: 10px;
+    background: none;
+    color: var(--ink);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .ov-more:focus-visible {
+    outline: 2px solid var(--accent);
+  }
   @media (hover: hover) and (pointer: fine) {
     .node:hover .dot {
       transform: scale(1.04);
+    }
+    .banner:hover {
+      filter: brightness(1.05);
+    }
+    .node:hover .jump-badge {
+      background: var(--u-soft);
+    }
+    .choice:hover {
+      filter: brightness(1.04);
     }
   }
   @media (prefers-reduced-motion: reduce) {

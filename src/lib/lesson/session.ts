@@ -27,10 +27,12 @@ export interface Session {
   /** Abfragen beim ersten Versuch: richtig und insgesamt (Vorstellen und Erklären zählen nicht) */
   correct: number
   answered: number
+  /** so oft kommt eine falsch beantwortete Übung wieder (fehlt: MAX_RETRIES; Einstufungstest: 0) */
+  retries?: number
 }
 
-export function startSession(plan: readonly Exercise[]): Session {
-  return { queue: plan.map((ex) => ({ ex, tries: 0 })), total: plan.length, done: 0, first: {}, correct: 0, answered: 0 }
+export function startSession(plan: readonly Exercise[], retries = MAX_RETRIES): Session {
+  return { queue: plan.map((ex) => ({ ex, tries: 0 })), total: plan.length, done: 0, first: {}, correct: 0, answered: 0, retries }
 }
 
 export function currentEntry(s: Session): SessionEntry | undefined {
@@ -68,7 +70,7 @@ export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId
     }
   }
   // Paare werden ohnehin bis zum Ende gelöst; alles andere kommt nach einem Fehler noch einmal
-  const retry = quiz && !correct && head.ex.kind !== 'pairs' && head.tries < MAX_RETRIES
+  const retry = quiz && !correct && head.ex.kind !== 'pairs' && head.tries < (s.retries ?? MAX_RETRIES)
   const queue = [...rest]
   if (retry) queue.splice(Math.min(RETRY_GAP, queue.length), 0, { ex: head.ex, tries: head.tries + 1 })
   else done++
