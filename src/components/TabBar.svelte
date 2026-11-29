@@ -10,13 +10,14 @@
 
   const tabs = [
     { path: '/', label: 'Lernen', icon: 'flag' },
-    { path: '/zeichen', label: 'Zeichen', icon: 'brush' },
+    { path: '/ueben', label: 'Üben', icon: 'cap' },
     { path: '/woerter', label: 'Wörter', icon: 'search' },
     { path: '/einstellungen', label: 'Optionen', icon: 'settings' },
   ] as const
 
   function isCurrent(path: string) {
     if (path === '/einstellungen') return ['/einstellungen', '/lizenzen', '/lehrplan'].includes(route.path)
+    if (path === '/ueben') return ['/ueben', '/toene', '/schreiben', '/zeichen', '/sprechen'].includes(route.path)
     return route.path === path
   }
 </script>

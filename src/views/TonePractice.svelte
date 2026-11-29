@@ -108,7 +108,7 @@
 
   function leave() {
     stopAudio()
-    back('/zeichen')
+    back('/toene')
   }
 
   function onkeydown(e: KeyboardEvent) {

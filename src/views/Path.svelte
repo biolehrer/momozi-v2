@@ -1,8 +1,8 @@
 <script lang="ts">
   // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen, dazwischen Training (gemischte Übung zu den
   // Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag, vorerst zum Lesen) und
-  // Podcast (zum Hören; kommt später). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie und eine freie
-  // Wiederholung aus der Lernkartei. Bewusst keine weitere Spielmechanik.
+  // Podcast (zum Hören; kommt später). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie. Bewusst keine
+  // weitere Spielmechanik. Die freie Wiederholung der Lernkartei steht im Tab „Üben“ (PracticeHub.svelte).
   // Aussehen: ein scrollbarer Weg statt einer Liste. Jede Einheit ist ein Abschnitt mit farbigem Kopf (Nummer, Titel,
   // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Der Kopf bleibt beim
   // Scrollen unter der Kopfzeile stehen, bis der Kopf der nächsten Einheit ihn hinausschiebt. Darunter stehen die
@@ -11,8 +11,7 @@
   // (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den Knoten zeigt, wie viele
   // geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
   // Keine Knöpfe über dem Weg: Man tippt auf einen Knoten und startet im kleinen Fenster. Eine geschaffte Lektion
-  // bietet dort „Wiederholen“ (gemischte Runde aus allen Teilen); beim nächsten Knoten steht zusätzlich „Fälliges
-  // wiederholen“ (freie Wiederholung aus der Lernkartei), sobald etwas fällig ist.
+  // bietet dort „Wiederholen“ (gemischte Runde aus allen Teilen).
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
   // nächsten Lektion (#/?hsk=2).
@@ -28,7 +27,7 @@
   import { course } from '../lib/course.svelte'
   import { isIconName, type IconName } from '../lib/icons'
   import { currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
-  import { doneLessons, dueCount, progress } from '../lib/progress.svelte'
+  import { doneLessons, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
@@ -49,11 +48,6 @@
   const partsOf = (s: PathStep) => partsDone(progress.lessons.get(s.id), totalOf(s))
   const level = $derived(currentLevel(data.path, done))
   const nextStep = $derived<PathStep | undefined>(data.steps[states.indexOf('current')])
-  /** fällige Wörter und Sätze in der Lernkartei (für „Fälliges wiederholen“) */
-  const due = $derived.by(() => {
-    void progress.items
-    return dueCount()
-  })
   /** Audiodatenbank erreichbar? Sonst läuft die vorläufige Aussprache aus Momozì */
   const newAudio = $derived(audio.ready && !!audioIndex())
 
@@ -85,12 +79,6 @@
   function start(s: PathStep) {
     open = null
     go(stepPath(s))
-  }
-
-  /** freie Wiederholung der fälligen Wörter und Sätze */
-  function reviewDue() {
-    open = null
-    go('/wiederholen')
   }
 
   /** Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts */
@@ -200,11 +188,11 @@
 <div class="page no-dock">
   <div class="main" bind:this={way}>
     {#if data.tones && !done.size}
-      <button class="card tones-hint" onclick={() => go('/zeichen')}>
+      <button class="card tones-hint" onclick={() => go('/toene')}>
         <span class="hint-marks" aria-hidden="true"><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span>
         <span class="hint-text">
           <strong>Neu im Chinesischen?</strong>
-          <span class="muted small">Hör dir vorher die vier Töne an. Erklärung und Hörübung findest du unter „Zeichen“.</span>
+          <span class="muted small">Hör dir vorher die vier Töne an. Erklärung und Hörübung findest du unter „Üben“.</span>
         </span>
         <Icon name="chevron" />
       </button>
@@ -251,13 +239,7 @@
       <p class="muted">Für HSK {shown} folgen die Lektionen.</p>
     {/each}
     {#if !nextStep && shownUnits.length}
-      <!-- alles geschafft: kein nächster Knoten, darum die freie Wiederholung hier -->
-      <div class="card finish">
-        <p>Alle bisherigen Lektionen geschafft. Weitere folgen.</p>
-        {#if due}
-          <button class="btn block" onclick={reviewDue}><Icon name="replay" size={20} />Fälliges wiederholen<span class="badge">{due}</span></button>
-        {/if}
-      </div>
+      <p class="card finish">Alle bisherigen Lektionen geschafft. Weitere folgen. Wiederholen kannst du jederzeit unter „Üben“.</p>
     {/if}
     <p class="muted small proto">
       Prototyp: Inhalte und Lernstand können sich noch ändern.
@@ -359,12 +341,6 @@
           <p class="again">Die Wiederholung fragt Sätze und Wörter aus allen Teilen gemischt ab, jedes Mal eine andere Auswahl.</p>
         {/if}
         <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
-        {#if openState === 'current' && due}
-          <!-- Lernkartei über alle Lektionen; steht beim nächsten Knoten, weil man dort ohnehin hintippt -->
-          <button class="btn block due" onclick={reviewDue}
-            ><Icon name="replay" size={20} />Fälliges wiederholen<span class="badge accent">{due}</span></button
-          >
-        {/if}
       {/if}
     </div>
   </Popup>
@@ -539,13 +515,8 @@
   }
   /* Ende des Pfads, wenn alles geschafft ist */
   .finish {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-bottom: 16px;
-  }
-  .finish p {
-    margin: 0;
+    margin: 0 0 16px;
+    line-height: 1.45;
   }
 
   /* Weg: Abschnitte je Einheit, schmal und mittig, auch auf großen Bildschirmen */
@@ -830,9 +801,6 @@
   }
   .again + .start {
     margin-top: 12px;
-  }
-  .due {
-    margin-top: 10px;
   }
   @media (hover: hover) and (pointer: fine) {
     .node:hover .dot {
