@@ -664,7 +664,7 @@
      der Tab-Leiste (scrollIntoView zentriert den Knoten samt diesem Rand) */
   .stop.current .spot {
     scroll-margin-top: calc(var(--safe-top) + var(--header-h) + var(--banner-h));
-    scroll-margin-bottom: calc(var(--tabbar-h) + var(--safe-bottom));
+    scroll-margin-bottom: var(--tabbar-space);
   }
   .spot :global(.ring) {
     position: absolute;
