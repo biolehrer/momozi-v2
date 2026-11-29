@@ -7,6 +7,9 @@
   import { app, saveSettings } from '../lib/state.svelte'
   import type { Settings, Theme } from '../lib/types'
 
+  /** Stand der App in Ortszeit, etwa „29.11.2026, 11:47“ */
+  const built = new Date(__BUILD_TIME__).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })
+
   const themes: { id: Theme; label: string }[] = [
     { id: 'auto', label: 'Automatisch' },
     { id: 'light', label: 'Hell' },
@@ -143,6 +146,8 @@
     </button>
   </div>
   <p class="muted small" style="margin: 16px 4px">
-    Version {__APP_VERSION__} · {serviceWorkerActive() ? 'offline verfügbar' : 'Offline-Modus noch nicht aktiv'}
+    Version {__APP_VERSION__} vom {built}{#if __BUILD_COMMIT__}&nbsp;({__BUILD_COMMIT__}){/if} · {serviceWorkerActive()
+      ? 'offline verfügbar'
+      : 'Offline-Modus noch nicht aktiv'}
   </p>
 </div>

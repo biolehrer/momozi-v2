@@ -3,6 +3,10 @@
 /// <reference types="vite-plugin-pwa/client" />
 
 declare const __APP_VERSION__: string
+/** Zeitpunkt des Builds (ISO) */
+declare const __BUILD_TIME__: string
+/** Commit des Builds (kurz), leer außerhalb des CI */
+declare const __BUILD_COMMIT__: string
 
 interface ImportMetaEnv {
   /** Basisadresse der Audiodatenbank (mit / am Ende); Standard: https://biolehrer.github.io/momozi-audio/ */

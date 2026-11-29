@@ -21,8 +21,19 @@ export function initPwa() {
       pwa.offlineReady = true
     },
     onRegisteredSW(_url, reg) {
-      // bei längerer Nutzung stündlich nach Updates schauen
-      if (reg) setInterval(() => reg.update().catch(() => {}), 60 * 60 * 1000)
+      if (!reg) return
+      // bei längerer Nutzung stündlich nach Updates schauen, dazu jedes Mal, wenn die App wieder in den Vordergrund
+      // kommt: Am Handy läuft eine installierte App oft tagelang aus dem Hintergrund weiter, ohne neu zu laden
+      // (höchstens einmal pro Minute)
+      let last = Date.now()
+      const check = () => {
+        last = Date.now()
+        reg.update().catch(() => {})
+      }
+      setInterval(check, 60 * 60 * 1000)
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible' && Date.now() - last > 60 * 1000) check()
+      })
     },
   })
 }
