@@ -50,9 +50,14 @@ Bis die Datenbank online ist, nutzt der Prototyp vorläufig die Wort-Aufnahmen d
 
 ## Sprechen (Versuch)
 
-Unter Optionen → Versuche: Vorlage hören, nachsprechen, beide Aufnahmen nacheinander anhören. Bei ein- und zweisilbigen Wörtern misst die App die Tonhöhe direkt auf dem Gerät (YIN mit Pfadsuche, `src/lib/speech/pitch.ts`) und prüft die Form der Tonkurve mit festen Regeln (`src/lib/speech/tone-check.ts`) – ohne KI, ohne Netz, die Aufnahmen bleiben im Arbeitsspeicher. Wie treffsicher das ist, misst `scripts/speech/eval-tones.ts` an Aufnahmen mit bekanntem Ton (braucht ffmpeg).
+Unter Optionen → Versuche: Vorlage hören, nachsprechen, beide Aufnahmen nacheinander anhören. Bei ein- und zweisilbigen Wörtern prüft die App direkt auf dem Gerät, ohne KI und ohne Netz; die Aufnahmen bleiben im Arbeitsspeicher, „Aufnahme sichern“ speichert eine auf Wunsch als WAV-Datei. Die ganze Prüfung eines Worts steckt in `src/lib/speech/word-check.ts` (Wort und Aufnahme rein, Urteil raus), die Rückmeldungen in Worten in `src/lib/speech/feedback.ts` – so lassen sie sich auch in Sprechübungen der Lektionen verwenden.
 
-Bei Einsilbern vergleicht die App zusätzlich grob den Laut (`src/lib/speech/sound.ts`): Klangmerkmale (MFCC) der Aufnahme werden per DTW mit Vorlagen aller Einsilber verglichen, mit Stimmlagen-Ausgleich (VTLN) für tiefere und höhere Stimmen. Abgelehnt wird nur, wenn eine Silbe mit deutlich anderem Anlaut oder Auslaut (`src/lib/speech/syllable.ts`) klar näher liegt als die verlangte; feine Unterschiede (z. B. b/p, an/ang) prüft sie nicht. Die Vorlagen in `public/data/speech/silben.json` erzeugt `scripts/speech/build-sound-templates.ts` aus den Einsilbern der Audiodatenbank, `scripts/speech/eval-sounds.ts` misst Fehlablehnungen und durchgelassene falsche Silben an Aufnahmen einer echten Sprecherin (beide brauchen ffmpeg).
+- **Ton:** Tonhöhe per YIN mit Pfadsuche (`src/lib/speech/pitch.ts`), Form der Tonkurve mit festen Regeln (`src/lib/speech/tone-check.ts`). Treffsicherheit misst `scripts/speech/eval-tones.ts` an Aufnahmen mit bekanntem Ton.
+- **Grober Laut (Einsilber):** Klangmerkmale (MFCC) der Aufnahme werden per DTW mit Vorlagen aller Einsilber verglichen, mit Stimmlagen-Ausgleich (VTLN) für tiefere und höhere Stimmen (`src/lib/speech/sound.ts`). Abgelehnt wird nur, wenn eine Silbe mit deutlich anderem Anlaut oder Auslaut (`src/lib/speech/syllable.ts`) klar näher liegt als die verlangte; eine zweite Stufe mit stärker gewichtetem Anfang erkennt Verschlusslaute vor dem Vokal oder statt m/n (bai statt ai oder mai). Feine Unterschiede (z. B. an/ang, zh/z) prüft sie nicht. Die Vorlagen in `public/data/speech/silben.json` erzeugt `scripts/speech/build-sound-templates.ts` aus den Einsilbern der Audiodatenbank.
+- **Behauchung am Wortanfang:** Bei p, t, k, q, c, ch misst `src/lib/speech/onset.ts` das stimmlose Stück vor dem Vokal; ist es zu kurz, klang es wie b, d, g, j, z, zh.
+- **Neutraler Ton:** nur ein Hinweis, wenn die zweite Silbe deutlich länger ist als die erste.
+
+Fehlablehnungen und durchgelassene Fehler bei Laut und Behauchung misst `scripts/speech/eval-sounds.ts` an Aufnahmen einer echten Sprecherin (beide Messskripte brauchen ffmpeg).
 
 ## Lizenz
 
