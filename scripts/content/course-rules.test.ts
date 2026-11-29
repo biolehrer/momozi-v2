@@ -1,4 +1,5 @@
-// Prüft die Regeln für Lektionen, Sätze, Grammatik und Zusatzwörter: echte Fehler finden, korrekte Inhalte durchlassen.
+// Prüft die Regeln für Lektionen, Sätze, Grammatik, Zusatzwörter, Trainings, Geschichten und Podcasts: echte Fehler finden,
+// korrekte Inhalte durchlassen.
 import { describe, expect, it } from 'vitest'
 import type { Word } from '../../src/lib/types.ts'
 import { checkCourse, checkSpoken, isPermutationOf, type CourseInput } from './course-rules.ts'
@@ -108,7 +109,10 @@ interface Course {
   sentences: { level: number; sentences: Record<string, unknown>[] }
   grammar: { level: number; grammar: Record<string, unknown>[] }
   extra: { reviewed?: unknown; words: Record<string, unknown>[] }
+  stories?: { level: number; stories: Text[] }
+  podcasts?: { level: number; podcasts: Text[] }
 }
+type Text = Record<string, unknown> & { speakers: Record<string, Record<string, unknown>>; lines: Record<string, unknown>[]; questions: Record<string, unknown>[] }
 function course(): Course {
   return {
     lessons: {
@@ -188,14 +192,16 @@ function course(): Course {
     },
   }
 }
-function run(c: Course, today = TODAY, extraExceptions?: unknown, partRules = false) {
-  const input: CourseInput = {
+function inputOf(c: Course, today = TODAY, extraExceptions?: unknown, partRules = false): CourseInput {
+  return {
     levels: [
       {
         level: 1,
         lessons: { file: 'content/hsk1/lessons.json', data: c.lessons },
         sentences: { file: 'content/hsk1/sentences.json', data: c.sentences },
         grammar: { file: 'content/hsk1/grammar.json', data: c.grammar },
+        ...(c.stories && { stories: { file: 'content/hsk1/stories.json', data: c.stories } }),
+        ...(c.podcasts && { podcasts: { file: 'content/hsk1/podcasts.json', data: c.podcasts } }),
       },
     ],
     extra: { file: 'content/extra-words.json', data: c.extra },
@@ -206,8 +212,8 @@ function run(c: Course, today = TODAY, extraExceptions?: unknown, partRules = fa
     // Der Mini-Kurs ist für die Grenzen der Übungsteile zu klein; sie testet part-rules.test.ts
     skipPartRules: !partRules,
   }
-  return checkCourse(input)
 }
+const run = (...args: Parameters<typeof inputOf>) => checkCourse(inputOf(...args))
 const lesson = (c: Course, i: number) => c.lessons.units[0].lessons[i]
 const sentence = (c: Course, id: string) => c.sentences.sentences.find((s) => s.id === id)!
 function expectProblem(c: Course, part: string) {
@@ -541,5 +547,236 @@ describe('checkCourse', () => {
     delete c.extra.reviewed
     r = run(c)
     expect(r.problems.join('\n')).toContain('extra-words.json hat aber keinen gültigen Prüfvermerk')
+  })
+})
+
+// --- Training, Geschichte und Podcast: weitere Knoten im Pfad, Texte in stories.json und podcasts.json
+function withNodes(c = course()): Course {
+  c.lessons.units[0].lessons.splice(
+    2,
+    0,
+    { id: 'h1-tr01', kind: 'training', title: 'Training', goal: 'Du übst, was du bisher gelernt hast.', reviewed: R },
+    { id: 'h1-st01', kind: 'geschichte', title: 'Der erste Tag', goal: 'Du liest eine kurze Geschichte.', reviewed: R },
+    { id: 'h1-pc01', kind: 'podcast', title: 'Bist du Lehrer?', goal: 'Du verstehst ein kurzes Gespräch.', reviewed: R },
+  )
+  c.stories = {
+    level: 1,
+    stories: [
+      {
+        id: 'h1-st01',
+        title: 'Der erste Tag',
+        scene: 'Paul ist neu im Kurs.',
+        speakers: { paul: { name: '保罗', de: 'Paul', voice: 'm' } },
+        lines: [
+          { id: 'h1-st01-01', who: 'paul', zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!' },
+          { id: 'h1-st01-02', who: 'paul', zh: '我是保罗。', words: ['我|wo3', '是|shi4', '保罗|bao3 luo2'], spoken: 'wo3/shi4/bao3 luo2 .', de: 'Ich bin Paul.' },
+          { id: 'h1-st01-03', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.', note: 'Paul spricht weiter.' },
+        ],
+        questions: [{ at: 'h1-st01-03', q: 'Ist Paul Lehrer?', options: ['Ja', 'Nein'], answer: 1 }],
+        reviewed: R,
+      },
+    ],
+  }
+  c.podcasts = {
+    level: 1,
+    podcasts: [
+      {
+        id: 'h1-pc01',
+        title: 'Bist du Lehrer?',
+        scene: 'Zwei Menschen lernen sich kennen.',
+        speakers: {
+          a: { name: '老师', de: 'die Lehrerin', voice: 'f' },
+          b: { name: '保罗', de: 'Paul', voice: 'm' },
+        },
+        lines: [
+          { id: 'h1-pc01-01', who: 'a', zh: '你是老师吗？', words: ['你|ni3', '是|shi4', '老师|lao3 shi1', '吗|ma5'], spoken: 'ni3/shi4/lao3 shi1/ma5 ?', de: 'Bist du Lehrer?' },
+          { id: 'h1-pc01-02', who: 'b', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.' },
+        ],
+        questions: [
+          { q: 'Wer ist kein Lehrer?', options: ['Paul', 'die Lehrerin', 'beide'], answer: 0 },
+          { at: 'h1-pc01-01', q: 'Was fragt die Lehrerin?', options: ['ob Paul Lehrer ist', 'wie Paul heißt'], answer: 0 },
+        ],
+        reviewed: R,
+      },
+    ],
+  }
+  return c
+}
+const entry = (c: Course, id: string) => c.lessons.units[0].lessons.find((l) => l.id === id)!
+const story = (c: Course) => c.stories!.stories[0]
+const podcast = (c: Course) => c.podcasts!.podcasts[0]
+const node = (id: string, kind: string) => ({ id, kind, title: 'Noch einmal', goal: 'Du übst weiter.', reviewed: R })
+
+describe('Training, Geschichte und Podcast', () => {
+  it('ein korrekter Kurs mit weiteren Knoten besteht', () => {
+    const r = run(withNodes())
+    expect(r.problems).toEqual([])
+    expect(r.notes.join(' ')).not.toContain('ohne Prüfvermerk')
+    expect(r.summary).toBe('3 Lektionen in 1 Einheiten, 5 Sätze, 1 Grammatikpunkte, 5 Zusatzwörter, 1 Training, 1 Geschichte, 1 Podcast')
+  })
+
+  it('Knoten: keine eigenen Listen, Lernziel Pflicht, IDs eindeutig neben den Lektionen', () => {
+    let c = withNodes()
+    entry(c, 'h1-tr01').words = ['也|ye3']
+    expectProblem(c, 'h1-tr01: unbekanntes Feld „words“ (training hat keine eigenen Listen)')
+    c = withNodes()
+    delete entry(c, 'h1-st01').goal
+    expectProblem(c, 'h1-st01: goal fehlt')
+    c = withNodes()
+    entry(c, 'h1-pc01').goal = 'ä'.repeat(131)
+    expectProblem(c, 'goal ist länger als 130 Zeichen')
+    c = withNodes()
+    entry(c, 'h1-tr01').id = 'h1-l01'
+    expectProblem(c, 'h1-l01: id doppelt')
+    c = withNodes()
+    entry(c, 'h1-tr01').kind = 'trainieren'
+    expectProblem(c, 'kind muss neu, wiederholung, test, training, geschichte, podcast sein')
+  })
+
+  it('Training nur, wenn es seit dem letzten Training oder Test neuen Stoff gibt', () => {
+    let c = withNodes()
+    c.lessons.units[0].lessons.splice(3, 0, node('h1-tr02', 'training'))
+    expectProblem(c, 'h1-tr02: Training ohne neue Lektion')
+    c = withNodes()
+    c.lessons.units[0].lessons.push(node('h1-tr02', 'training'))
+    expectProblem(c, 'h1-tr02: Training ohne neue Lektion')
+    c = course()
+    c.lessons.units[0].lessons.unshift(node('h1-tr00', 'training'))
+    expectProblem(c, 'h1-tr00: Training ohne neue Lektion')
+  })
+
+  it('jede Geschichte und jeder Podcast steht genau einmal im Pfad, mit passender Art und Stufe', () => {
+    let c = withNodes()
+    entry(c, 'h1-st01').id = 'h1-st02'
+    let problems = run(c).problems.join('\n')
+    expect(problems).toContain('h1-st02: Geschichte „h1-st02“ steht nicht in stories.json')
+    expect(problems).toContain('stories.json h1-st01: steht nicht im Pfad')
+    c = withNodes()
+    entry(c, 'h1-pc01').kind = 'geschichte'
+    expectProblem(c, '„h1-pc01“ steht in content/hsk1/podcasts.json, der Knoten ist aber „geschichte“')
+    c = withNodes()
+    c.lessons.units[0].lessons.push(node('h1-st01', 'geschichte'))
+    expectProblem(c, 'h1-st01: id doppelt')
+    // Text einer anderen Stufe
+    c = withNodes()
+    const hsk2 = { level: 2, stories: [{ ...story(c), id: 'h1-st09', lines: [{ ...story(c).lines[0], id: 'h1-st09-01' }], questions: [{ q: 'Wer grüßt?', options: ['Paul', 'Lena'], answer: 0 }] }] }
+    c.lessons.units[0].lessons.push(node('h1-st09', 'geschichte'))
+    const input = inputOf(c)
+    input.levels.push({ level: 2, stories: { file: 'content/hsk2/stories.json', data: hsk2 } })
+    problems = checkCourse(input).problems.join('\n')
+    expect(problems).toContain('„h1-st09“ steht in content/hsk2/stories.json, nicht bei HSK 1')
+  })
+
+  it('Zeilen sind wie Sätze geformt und nutzen nur bis dahin gelernte Wörter, auch in den Namen', () => {
+    let c = withNodes()
+    // Geschichte schon hinter h1-l01: 不 kommt erst in h1-l02
+    const lessons = c.lessons.units[0].lessons
+    lessons.splice(1, 0, ...lessons.splice(3, 1))
+    expectProblem(c, 'h1-st01 h1-st01-03: Wort „不|bu4“ wurde bis hierhin noch nicht gelernt')
+    c = withNodes()
+    story(c).speakers.lena = { name: '丽娜', de: 'Lena', voice: 'f' }
+    expectProblem(c, 'speakers.lena: „丽娜“ enthält Zeichen, die bis hierhin nicht gelernt sind')
+    c = withNodes()
+    story(c).speakers.paul.name = 'Paul'
+    expectProblem(c, 'speakers.paul: name fehlt (chinesischer Name, nur Schriftzeichen)')
+    c = withNodes()
+    story(c).lines[2].spoken = 'wo3/bu1/shi4/lao3 shi1 .'
+    expectProblem(c, 'Zeile h1-st01-03: „不“ gesprochen mit Ton 1')
+    c = withNodes()
+    story(c).lines[0].alt = ['好你！']
+    expectProblem(c, 'Zeile h1-st01-01: unbekanntes Feld „alt“')
+    c = withNodes()
+    story(c).lines[1].words = ['我|wo3', '保罗|bao3 luo2']
+    expectProblem(c, 'Zeile h1-st01-02: ')
+    c = withNodes()
+    story(c).lines = []
+    expectProblem(c, 'lines fehlt')
+  })
+
+  it('Sprecher: in der Geschichte freiwillig, im Podcast bei jeder Zeile', () => {
+    let c = withNodes()
+    delete story(c).lines[0].who
+    expect(run(c).problems).toEqual([])
+    c = withNodes()
+    delete podcast(c).lines[0].who
+    expectProblem(c, 'Zeile h1-pc01-01: who fehlt')
+    c = withNodes()
+    podcast(c).lines[1].who = 'c'
+    expectProblem(c, 'Zeile h1-pc01-02: who „c“ steht nicht in speakers')
+    c = withNodes()
+    podcast(c).speakers.a.voice = 'w'
+    expectProblem(c, 'speakers.a: voice muss „f“ oder „m“ sein')
+    c = withNodes()
+    podcast(c).speakers = {}
+    expectProblem(c, 'ein Podcast braucht Sprecher')
+  })
+
+  it('Fragen: mindestens eine, 2 bis 4 verschiedene Antworten, gültige Lösung, Bezug auf eine eigene Zeile', () => {
+    let c = withNodes()
+    story(c).questions = []
+    expectProblem(c, 'questions fehlt')
+    c = withNodes()
+    story(c).questions[0].options = ['Nein']
+    expectProblem(c, 'questions[0]: 2 bis 4 Antworten (options), nicht 1')
+    c = withNodes()
+    story(c).questions[0].options = ['Ja', 'Nein', 'Vielleicht', 'Weiß nicht', 'Egal']
+    expectProblem(c, 'nicht 5')
+    c = withNodes()
+    story(c).questions[0].options = ['Ja', 'Ja']
+    expectProblem(c, 'questions[0]: options: doppelt: Ja')
+    c = withNodes()
+    story(c).questions[0].answer = 2
+    expectProblem(c, 'questions[0]: answer muss die Stelle der richtigen Antwort')
+    c = withNodes()
+    story(c).questions[0].answer = '1'
+    expectProblem(c, 'questions[0]: answer muss die Stelle der richtigen Antwort')
+    c = withNodes()
+    story(c).questions[0].at = 'h1-pc01-01'
+    expectProblem(c, 'questions[0]: at „h1-pc01-01“ ist keine Zeile dieses Texts')
+    c = withNodes()
+    story(c).questions[0].q = 'Ist Paul Lehrer? '
+    expectProblem(c, 'questions[0].q: Leerzeichen am Anfang oder Ende')
+  })
+
+  it('Zeilen-IDs: eindeutig im Text, über alle Texte und neben den Sätzen', () => {
+    let c = withNodes()
+    story(c).lines[1].id = 'h1-st01-01'
+    expectProblem(c, 'Zeile h1-st01-01: id doppelt')
+    c = withNodes()
+    story(c).lines[0].id = 's1'
+    expectProblem(c, 'Zeile s1: id schon vergeben (content/hsk1/sentences.json)')
+    c = withNodes()
+    podcast(c).lines[1].id = 'h1-st01-01'
+    expectProblem(c, 'Zeile h1-st01-01: id schon vergeben (content/hsk1/stories.json)')
+  })
+
+  it('Datei: Aufbau und Stufe', () => {
+    let c = withNodes()
+    ;(c.stories as unknown as Record<string, unknown>).texts = c.stories!.stories
+    expectProblem(c, 'stories.json: unbekanntes Feld „texts“')
+    c = withNodes()
+    c.podcasts!.level = 2
+    expectProblem(c, 'podcasts.json: level 2 passt nicht zum Ordner (HSK 1)')
+    c = withNodes()
+    c.stories = { level: 1 } as unknown as Course['stories']
+    expectProblem(c, 'stories.json: erwartet { level, stories: [...] }')
+  })
+
+  it('Prüfvermerk: ohne Vermerk nur ein Hinweis, geprüft setzt Geprüftes voraus', () => {
+    let c = withNodes()
+    delete story(c).reviewed
+    delete entry(c, 'h1-tr01').reviewed
+    let r = run(c)
+    expect(r.problems.join('\n')).toContain('h1-st01: geprüfter Knoten zeigt den ungeprüften Text aus content/hsk1/stories.json')
+    delete entry(c, 'h1-st01').reviewed
+    r = run(c)
+    expect(r.problems).toEqual([])
+    expect(r.notes).toContain('2 Trainings, Geschichten oder Podcasts ohne Prüfvermerk: h1-tr01, h1-st01')
+    c = withNodes()
+    story(c).reviewed = { by: 'Claude', date: '2026-11-29' }
+    expectProblem(c, 'liegt in der Zukunft')
+    c = withNodes()
+    delete c.extra.reviewed
+    expectProblem(c, 'stories.json h1-st01: geprüfter Text nutzt Zusatzwörter, extra-words.json hat aber keinen gültigen Prüfvermerk')
   })
 })

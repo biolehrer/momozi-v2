@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildPath, partCount, partsOf, sentencesByGrammar, insertKind, unitsOf, type Lesson } from './content'
+import { buildPath, isNode, partCount, partsOf, sentencesByGrammar, insertKind, unitsOf, type Lesson, type PathNode } from './content'
 
 describe('Einschübe: Grammatik oder Kultur', () => {
   it('Titel mit „Kultur:“ ist ein Kultur-Einschub, die Vorsilbe fällt weg', () => {
@@ -113,5 +113,17 @@ describe('Einheiten des Pfads', () => {
 
   it('leerer Pfad: keine Einheiten', () => {
     expect(unitsOf([])).toEqual([])
+  })
+
+  it('Training, Geschichte und Podcast stehen noch nicht im Pfad und zählen bei den Nummern nicht mit', () => {
+    const training: PathNode = { id: 't1', kind: 'training', title: 'Training', goal: 'Du übst.', reviewed: { by: 'Claude', date: '2026-11-28' } }
+    const unreviewed: PathNode = { id: 'st1', kind: 'geschichte', title: 'Geschichte' }
+    expect(isNode(training)).toBe(true)
+    expect(isNode(lesson('a1'))).toBe(false)
+    const withNodes = buildPath([{ level: 1, units: [{ id: 'u1', title: 'Hallo', lessons: [lesson('a1'), training, unreviewed, lesson('a2')] }] }])
+    expect(withNodes.map((l) => [l.id, l.number, l.index])).toEqual([
+      ['a1', 1, 0],
+      ['a2', 2, 1],
+    ])
   })
 })

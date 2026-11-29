@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildPath, type LessonFile, type Sentence } from '../content'
+import { buildPath, type Lesson, type LessonFile, type Sentence } from '../content'
 import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
 import { itemsOf, type Exercise } from './exercises'
@@ -99,7 +99,7 @@ describe('Übungsrunde zusammenstellen', () => {
   })
 
   it('Personennamen nur in Sätzen: weder in Lektion, Wiederholung, Test noch freier Wiederholung als Wort abgefragt', () => {
-    const [l4, l5, l6] = files[0].units[1].lessons
+    const [l4, l5, l6] = files[0].units[1].lessons as Lesson[]
     const named: LessonFile[] = [
       {
         level: 1,
@@ -137,7 +137,7 @@ describe('Übungsrunde zusammenstellen', () => {
   it('mehr Sätze in review, als in eine Runde passen: jeder Durchgang wählt anders', () => {
     // 30 Sätze, von denen nur ein Teil in eine Runde passt; ohne Mischen kämen die letzten nie dran
     const many = Array.from({ length: 30 }, (_, i) => S(`m${i}`, '我是老师。', ['我|wo3', '是|shi4', '老师|lao3 shi1'], 'wo3/shi4/lao3 shi1 .', `Satz ${i}`))
-    const lessons = files[0].units[0].lessons
+    const lessons = files[0].units[0].lessons as Lesson[]
     const bigFiles: LessonFile[] = [
       { level: 1, units: [{ id: 'u1', title: 'Eins', lessons: [lessons[0], lessons[1], { ...lessons[2], id: 'lt', kind: 'test', review: many.map(([id]) => id) }] }] },
     ]
@@ -158,7 +158,7 @@ describe('Übungsrunde zusammenstellen', () => {
   })
 
   describe('Lektionen mit Teilen', () => {
-    const [l1, l2, l3] = files[0].units[0].lessons
+    const [l1, l2, l3] = files[0].units[0].lessons as Lesson[]
     const parted: LessonFile[] = [
       {
         level: 1,
