@@ -6,19 +6,33 @@
   // Antwort „auch richtig“, markiert das Antwortfeld, was anders steht als im Kurs, und die Rückmeldung (Lesson.svelte)
   // markiert dasselbe im Satz des Kurses (differingParts).
   // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin-mode.ts).
+  // Im Abschlusstest (onpick, views/Exam.svelte) gibt es kein „Prüfen“: Jede Änderung meldet die Antwort, wie sie gerade
+  // steht (gewertet wie sonst, aber ohne Rückmeldung); weiter geht es mit dem Knopf der Prüfungsseite.
   import { onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey, playSentence } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
+  import type { ExamAnswer } from '../../lib/exam'
   import { addressCheck, answerLayout, checkBuild, differingParts, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
   import { app } from '../../lib/state.svelte'
 
   type Build = Extract<Exercise, { kind: 'build' }>
-  let { ex, pinyin, onresult }: { ex: Build; pinyin: PinyinShow; onresult: (correct: boolean, also?: AlsoRight) => void } = $props()
+  let {
+    ex,
+    pinyin,
+    onresult,
+    onpick,
+  }: {
+    ex: Build
+    pinyin: PinyinShow
+    onresult?: (correct: boolean, also?: AlsoRight) => void
+    /** Abschlusstest: die Antwort nach jeder Änderung (null: nichts gewählt) */
+    onpick?: (pick: ExamAnswer | null) => void
+  } = $props()
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
@@ -42,28 +56,43 @@
       chosen = [...chosen, id]
       playKey(tiles[id].key)
     }
+    picked()
+  }
+
+  /** Abschlusstest: die Antwort, wie sie gerade steht, mit Satzzeichen wie im Antwortfeld */
+  function picked() {
+    if (!onpick) return
+    if (!chosen.length) return onpick(null)
+    const words = chosen.map((id) => tiles[id].w)
+    const given = answerLayout(s.zh, words.map((w) => w.s))
+      .map((part) => words[part.tile].s + part.marks)
+      .join('')
+    onpick({ correct: checkBuild(s, words, isAddress) !== false, given })
   }
 
   function check() {
-    if (!chosen.length || checked !== null) return
+    if (!chosen.length || checked !== null || onpick) return
     const words = chosen.map((id) => tiles[id].w)
     const res = checkBuild(s, words, isAddress)
     checked = res !== false
     if (res === 'alt' || res === 'anrede') {
       const diff = differingParts(s, words, res, isAddress)
       marked = diff.answer
-      onresult(true, { note: res, marks: diff.course })
-    } else onresult(res !== false)
+      onresult?.(true, { note: res, marks: diff.course })
+    } else onresult?.(res !== false)
   }
 
   function onkeydown(e: KeyboardEvent) {
     if (checked !== null) return
     if (e.key === 'Enter' && !e.repeat) {
+      // im Abschlusstest geht Enter an die Prüfungsseite (weiter)
+      if (onpick) return
       e.preventDefault()
       check()
     } else if (e.key === 'Backspace' && chosen.length) {
       e.preventDefault()
       chosen = chosen.slice(0, -1)
+      picked()
     } else {
       const n = Number(e.key)
       const free = tiles.filter((t) => !chosen.includes(t.id))
@@ -109,8 +138,10 @@
   </div>
 </div>
 
-<div class="dock bottom">
-  <div class="dock-inner">
-    <button class="btn primary" disabled={!chosen.length || checked !== null} onclick={check}>Prüfen <kbd class="key">↵</kbd></button>
+{#if !onpick}
+  <div class="dock bottom">
+    <div class="dock-inner">
+      <button class="btn primary" disabled={!chosen.length || checked !== null} onclick={check}>Prüfen <kbd class="key">↵</kbd></button>
+    </div>
   </div>
-</div>
+{/if}

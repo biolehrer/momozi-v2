@@ -97,16 +97,16 @@ const EXTRA = 'content/extra-words.json'
 /** Ausnahmen von der Grenze für Zusatzwörter je Lektion (nur mit Freigabe des Nutzers) */
 const EXTRA_EXCEPTIONS = 'scripts/content/extra-exceptions.json'
 
-// Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts), mit Geschichten, Gesprächen und
-// Podcasts
+// Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts), mit Geschichten, Gesprächen,
+// Podcasts und den Lesetexten des Abschlusstests
 section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
   const levels = new Map<number, LevelFiles>()
   for (const f of files) {
-    const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar|stories|conversations|podcasts)\.json$/)
+    const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar|stories|conversations|podcasts|exam)\.json$/)
     if (!m) continue
     const level = Number(m[1])
     const entry = levels.get(level) ?? { level }
-    entry[m[2] as 'lessons' | 'sentences' | 'grammar' | 'stories' | 'conversations' | 'podcasts'] = { file: f, data: readJson(f) }
+    entry[m[2] as 'lessons' | 'sentences' | 'grammar' | 'stories' | 'conversations' | 'podcasts' | 'exam'] = { file: f, data: readJson(f) }
     levels.set(level, entry)
   }
   const extra = files.includes(EXTRA) ? { file: EXTRA, data: readJson(EXTRA) } : undefined
@@ -168,7 +168,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts|exam)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^public\/data\/speech\/silben\.json$/,

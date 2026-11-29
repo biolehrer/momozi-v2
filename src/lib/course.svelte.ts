@@ -2,13 +2,15 @@
 // gebündelt und vom Service Worker offline gespeichert), dazu die HSK-Wortlisten und die Zusatzwörter.
 // In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und der Bereich Töne (content/toene.json) nur
 // mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast (buildNodes), die drei mit Text nur mit
-// geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad.
+// geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
+// Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts).
 import {
   buildNodes,
   buildPath,
   isReviewed,
   pathSteps,
   type ConversationFile,
+  type ExamFile,
   type ExtraWordsFile,
   type GrammarFile,
   type GrammarPoint,
@@ -42,6 +44,8 @@ export interface Course extends CourseIndex {
   steps: PathStep[]
   /** geprüfte Geschichten, Gespräche und Podcasts nach id */
   texts: ReadonlyMap<string, ReadingText>
+  /** geprüfte Lesetexte für den Abschlusstest je Stufe */
+  readings: ReadonlyMap<number, readonly ReadingText[]>
 }
 
 let data = $state.raw<Course | null>(null)
@@ -103,21 +107,25 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const sentences = new Map<string, Sentence>()
   const grammar = new Map<string, GrammarPoint>()
   const texts = new Map<string, ReadingText>()
+  const readings = new Map<number, ReadingText[]>()
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
         content<StoryFile>(`/content/hsk${level}/stories.json`),
         content<ConversationFile>(`/content/hsk${level}/conversations.json`),
         content<PodcastFile>(`/content/hsk${level}/podcasts.json`),
+        content<ExamFile>(`/content/hsk${level}/exam.json`),
       ])
       if (l) lessonFiles.push(l)
       for (const x of s?.sentences ?? []) sentences.set(x.id, x)
       for (const x of g?.grammar ?? []) if (isReviewed(x.reviewed)) grammar.set(x.id, x)
       for (const x of [...(st?.stories ?? []), ...(cv?.conversations ?? []), ...(pc?.podcasts ?? [])])
         if (isReviewed(x.reviewed)) texts.set(x.id, x)
+      const own = (ex?.readings ?? []).filter((x) => isReviewed(x.reviewed))
+      if (own.length) readings.set(level, own)
     }),
   )
   const path = buildPath(lessonFiles)
@@ -130,6 +138,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     nodes,
     steps: pathSteps(path, nodes),
     texts,
+    readings,
     words,
     sentences,
     grammar,
