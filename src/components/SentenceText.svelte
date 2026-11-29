@@ -9,9 +9,11 @@
   // der Satz nicht springt.
   // gap: dieses Wort ist eine Lücke (Lückenübung); fill füllt sie (nach der Antwort).
   // marks: diese Wörter markiert (Textmarker), etwa was bei „Auch richtig“ anders steht als in der eigenen Antwort.
-  // Außen ein span (als Flexbox), damit der Satz auch in einem Knopf stehen darf (Geschichte: Antippen zeigt die
-  // Übersetzung); dann tappable={false}, sonst stünden Knöpfe im Knopf. Umbrochen wird zwischen Gruppen (wrapGroups):
-  // Satzzeichen beginnen keine Zeile.
+  // revealed: über diesen Wörtern steht das Pinyin wie kurz aufgedeckt, aber bleibend (Geschichte: aufgedeckte Wörter).
+  // ontap: jedes Wort ist ein Knopf, Antippen ruft ontap auf statt Pinyin zu zeigen und abzuspielen (Geschichte:
+  // Worthilfen). Außen ein span (als Flexbox), damit der Satz auch in einem Knopf stehen darf (Geschichte nach den
+  // Fragen: Antippen zeigt die Übersetzung); dann tappable={false}, sonst stünden Knöpfe im Knopf. Umbrochen wird
+  // zwischen Gruppen (wrapGroups): Satzzeichen beginnen keine Zeile.
   import { onDestroy } from 'svelte'
   import type { Sentence } from '../lib/content'
   import { course } from '../lib/course.svelte'
@@ -33,6 +35,8 @@
     fill = null,
     fillState = null,
     marks = [],
+    revealed = [],
+    ontap,
   }: {
     s: Pick<Sentence, 'id' | 'zh' | 'words' | 'spoken'>
     pinyin?: PinyinShow
@@ -43,6 +47,8 @@
     fill?: string | null
     fillState?: 'good' | 'bad' | null
     marks?: readonly number[]
+    revealed?: readonly number[]
+    ontap?: (index: number, key: string) => void
   } = $props()
 
   const parts = $derived(sentenceParts(s, (k) => course.data?.words.get(k)))
@@ -58,7 +64,7 @@
 
   // Aufnahmen laden im Hintergrund: neu zeichnen, sobald der Index da ist
   const hasAudio = (key: string) => audio.ready && hasWordAudio(key)
-  const canTap = (key: string) => tappable && (hasAudio(key) || !showsPinyin(pinyin, key))
+  const canTap = (key: string) => !!ontap || (tappable && (hasAudio(key) || !showsPinyin(pinyin, key)))
   function tap(index: number, key: string) {
     if (!showsPinyin(pinyin, key)) peek.show(String(index))
     if (hasAudio(key)) playKey(key)
@@ -85,7 +91,7 @@
         p.index === gap && fillWord ? [...fillWord.s].map((ch, j) => ({ ch, syl: fillWord.n.split(' ')[j] ?? '' })) : p.chars}
       {@const key = keyAt(p.index, p.key)}
       {@const own = showsPinyin(pinyin, key)}
-      {@const peeked = !own && (reveal || peek.has(String(p.index)))}
+      {@const peeked = !own && (reveal || revealed.includes(p.index) || peek.has(String(p.index)))}
       {@const colored = app.settings.toneColors && !(p.index === gap && fillState)}
       {@const cls = [
         'word',
@@ -98,7 +104,7 @@
         peeked && 'peek',
       ]}
       {#if canTap(key)}
-        <button class={cls} onclick={() => tap(p.index, key)}>{@render charsOf(chars, colored)}</button>
+        <button class={cls} onclick={() => (ontap ? ontap(p.index, key) : tap(p.index, key))}>{@render charsOf(chars, colored)}</button>
       {:else}
         <span class={cls}>{@render charsOf(chars, colored)}</span>
       {/if}
