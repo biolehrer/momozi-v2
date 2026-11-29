@@ -17,7 +17,8 @@ export const ICONS = {
   edit: 'M4 20h4L19 9l-4-4L4 16v4ZM13 7l4 4',
   eye: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12ZM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z',
   replay: 'M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5V9H9',
-  brush: 'M14.5 4.5 19.5 9.5 11 18l-5-5 8.5-8.5ZM6 13l-2.5 7.5L11 18',
+  // Tuschpinsel (Tab „Zeichen“): Stiel, Zwinge, bauchige Spitze; bewusst anders als der Bleistift der Lektionen
+  brush: 'M15.97 8.03 20.5 3.5M14.49 6.54 17.46 9.51M13.36 7.68C11.45 7.89 8.12 11.63 4.94 19.06C12.37 15.88 16.11 12.55 16.32 10.64Z',
   chevron: 'M9 5l7 7-7 7',
   share: 'M12 3.5v11M7.5 8 12 3.5 16.5 8M5.5 11v8A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5v-8',
   shield: 'M12 3 5 5.8v5.5c0 4.3 3 8 7 9.2 4-1.2 7-4.9 7-9.2V5.8L12 3ZM9 12l2.2 2.2L15.5 10',

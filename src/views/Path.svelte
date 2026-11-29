@@ -19,6 +19,7 @@
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
+  import { unitHue } from '../lib/colors'
   import { isNodeStep, lessonRange, partCount, stepPath, trainingLessons, unitStepsOf, type PathNodeEntry, type PathStep } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { isIconName, type IconName } from '../lib/icons'
@@ -82,8 +83,6 @@
     go(stepPath(s))
   }
 
-  /** Farbe einer Einheit: hue-1 bis hue-8, ab Einheit 9 wieder von vorn */
-  const hueOf = (unitNumber: number) => `hue-${((unitNumber - 1) % 8) + 1}`
 
   /** Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts */
   const KIND_ICONS: Readonly<Record<PathStep['kind'], IconName>> = {
@@ -189,7 +188,7 @@
     <div class="summary">
       {#if nextStep}
         <!-- in der Farbe der Einheit, in der es weitergeht -->
-        <button class="btn primary block next tint {hueOf(nextStep.unitNumber)}" onclick={() => start(nextStep)}>
+        <button class="btn primary block next tint {unitHue(nextStep.unitNumber)}" onclick={() => start(nextStep)}>
           <span class="next-text">
             <span class="small">{done.size || partsOf(nextStep) ? 'Weiter' : 'Los geht’s'} · {nextLabel(nextStep)}</span>
             <span class="ellipsis">{nextTitle(nextStep)}</span>
@@ -221,7 +220,7 @@
 
   <div class="main" bind:this={way}>
     {#each shownUnits as u (u.id)}
-      <section class="unit tint {hueOf(u.number)}" aria-labelledby="unit-{u.id}">
+      <section class="unit tint {unitHue(u.number)}" aria-labelledby="unit-{u.id}">
         <header class="banner">
           <span class="banner-text">
             <span class="kicker">Einheit {u.number}</span>
@@ -337,7 +336,7 @@
   {@const n = partsOf(l)}
   <Popup title={popupTitle(l)} sheet onclose={() => (open = null)}>
     <!-- Teile und Start-Knopf in der Farbe der Einheit -->
-    <div class="tint {hueOf(l.unitNumber)}">
+    <div class="tint {unitHue(l.unitNumber)}">
       {#if l.goal}<p class="goal">{l.goal}</p>{/if}
       {#if total > 1}
         <div class="pop-parts">
@@ -443,9 +442,6 @@
     color: var(--muted);
     transform: rotate(90deg);
   }
-  .pill.xp {
-    color: var(--accent);
-  }
   .flame :global(svg) {
     color: var(--muted);
   }
@@ -500,7 +496,7 @@
   .bar span {
     display: block;
     height: 100%;
-    background: var(--accent);
+    background: var(--xp);
     border-radius: 4px;
   }
   .later {
@@ -516,9 +512,6 @@
   }
   .big strong {
     font-size: 1.5rem;
-  }
-  .xp-big strong {
-    color: var(--accent);
   }
   .xp-level {
     display: flex;
@@ -559,53 +552,6 @@
   }
   .proto {
     margin: 8px 4px 0;
-  }
-
-  /* Farbe einer Einheit (Werte in app.css): als Akzent für Knoten, Ring, Abzeichen und Knöpfe darin */
-  .hue-1 {
-    --u: var(--unit-1);
-    --u-soft: var(--unit-1-soft);
-    --u-line: var(--unit-1-line);
-  }
-  .hue-2 {
-    --u: var(--unit-2);
-    --u-soft: var(--unit-2-soft);
-    --u-line: var(--unit-2-line);
-  }
-  .hue-3 {
-    --u: var(--unit-3);
-    --u-soft: var(--unit-3-soft);
-    --u-line: var(--unit-3-line);
-  }
-  .hue-4 {
-    --u: var(--unit-4);
-    --u-soft: var(--unit-4-soft);
-    --u-line: var(--unit-4-line);
-  }
-  .hue-5 {
-    --u: var(--unit-5);
-    --u-soft: var(--unit-5-soft);
-    --u-line: var(--unit-5-line);
-  }
-  .hue-6 {
-    --u: var(--unit-6);
-    --u-soft: var(--unit-6-soft);
-    --u-line: var(--unit-6-line);
-  }
-  .hue-7 {
-    --u: var(--unit-7);
-    --u-soft: var(--unit-7-soft);
-    --u-line: var(--unit-7-line);
-  }
-  .hue-8 {
-    --u: var(--unit-8);
-    --u-soft: var(--unit-8-soft);
-    --u-line: var(--unit-8-line);
-  }
-  .tint {
-    --accent: var(--u);
-    --accent-ink: var(--unit-ink);
-    --accent-soft: var(--u-soft);
   }
 
   /* Weg: Abschnitte je Einheit, schmal und mittig, auch auf großen Bildschirmen */

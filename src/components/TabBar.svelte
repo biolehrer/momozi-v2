@@ -41,14 +41,20 @@
 </nav>
 
 <style>
+  /* Handy: kleine Pille hinter dem Symbol des aktuellen Tabs (Farbe nur dezent, Tusche statt Rot) */
   .icon-wrap {
     position: relative;
     display: inline-flex;
+    padding: 3px 16px;
+    border-radius: 999px;
+  }
+  .tab.current .icon-wrap {
+    background: var(--accent-soft);
   }
   .icon-wrap .dot {
     position: absolute;
-    top: -2px;
-    right: -4px;
+    top: 1px;
+    right: 12px;
     width: 9px;
     height: 9px;
     border-radius: 50%;
@@ -91,6 +97,7 @@
   }
   .tab.current {
     color: var(--accent);
+    font-weight: 750;
   }
   .tab:focus-visible {
     outline: 2px solid var(--accent);
@@ -132,6 +139,16 @@
     }
     .tab.current {
       background: var(--accent-soft);
+    }
+    .icon-wrap {
+      padding: 0;
+    }
+    .tab.current .icon-wrap {
+      background: none;
+    }
+    .icon-wrap .dot {
+      top: -2px;
+      right: -4px;
     }
   }
 
