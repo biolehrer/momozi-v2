@@ -1,7 +1,9 @@
 <script lang="ts">
   // Lehrplan zum Nachlesen, unten in den Optionen: was in welcher Einheit und Lektion drankommt (Ziel, Szene, neue
   // Wörter, Grammatik). Erzeugt aus den Lerninhalten (lib/syllabus.ts), zeigt also immer den aktuellen Stand und nur
-  // geprüfte Inhalte. Die Lektionen sind zugeklappt, damit die Übersicht kurz bleibt.
+  // geprüfte Inhalte. Die Lektionen sind zugeklappt, damit die Übersicht kurz bleibt. Aus der Übersicht einer Einheit
+  // im Lernpfad (#/lehrplan?einheit=…) steht die Seite gleich bei dieser Einheit.
+  import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
@@ -10,6 +12,7 @@
   import { insertKind } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { count, syllabus } from '../lib/syllabus'
+  import { route } from '../lib/router.svelte'
   import { levelBadge } from '../lib/words'
 
   const data = course.data!
@@ -20,6 +23,14 @@
 
   /** alle Lektionen auf- oder zuklappen; danach lässt sich jede weiter einzeln umschalten */
   let all = $state(false)
+
+  // aus dem Lernpfad: gleich zur Einheit, erst im nächsten Bild (nach dem Sprung nach oben beim Seitenwechsel)
+  const unitId = route.query.get('einheit')
+  onMount(() => {
+    if (!unitId) return
+    const frame = requestAnimationFrame(() => document.getElementById(`syl-${unitId}`)?.scrollIntoView({ block: 'start' }))
+    return () => cancelAnimationFrame(frame)
+  })
 </script>
 
 <Header title="Lehrplan" backTo="/einstellungen" />
@@ -49,7 +60,7 @@
       </span>
     </div>
     {#each lv.units as u (u.id)}
-      <p class="section-title">Einheit {u.number} · {u.title}</p>
+      <p class="section-title unit-title" id="syl-{u.id}">Einheit {u.number} · {u.title}</p>
       <div class="list">
         {#each u.lessons as entry (entry.lesson.id)}
           {@const l = entry.lesson}
@@ -110,6 +121,10 @@
 </div>
 
 <style>
+  /* beim Sprung zur Einheit nicht unter der Kopfzeile verschwinden */
+  .unit-title {
+    scroll-margin-top: calc(var(--safe-top) + var(--header-h) + 8px);
+  }
   .intro {
     margin: 4px 4px 6px;
   }
