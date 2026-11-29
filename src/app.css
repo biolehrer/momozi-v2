@@ -31,6 +31,8 @@
   --grid: #e2b5a4;
   --outline: #d8cdbb;
   --hint: #d9902a;
+  /* Textmarker: was bei „Auch richtig“ anders steht als in der eigenen Antwort */
+  --mark: rgb(232 160 40 / 0.3);
   /* Wörterbuch-Treffer (nicht von Hand geprüft) in der Suche */
   --dict: #2f6b8a;
   --dict-soft: #e4edf1;
@@ -150,6 +152,7 @@
     --grid: #4f2f26;
     --outline: #4a443a;
     --hint: #e8b04f;
+    --mark: rgb(232 176 79 / 0.3);
     --dict: #7db3d0;
     --dict-soft: #172630;
     --link: #7db3d0;
@@ -212,6 +215,7 @@
   --grid: #4f2f26;
   --outline: #4a443a;
   --hint: #e8b04f;
+  --mark: rgb(232 176 79 / 0.3);
   --dict: #7db3d0;
   --dict-soft: #172630;
   --link: #7db3d0;
@@ -1187,6 +1191,11 @@ kbd.key,
 .tile .t-py {
   font-size: 0.78rem;
   color: var(--muted);
+}
+/* „Auch richtig“: Baustein, der anders steht als im Kurs (wie der Textmarker im Satz der Rückmeldung) */
+.tile.mark {
+  background: linear-gradient(var(--mark), var(--mark)), var(--surface);
+  border-color: var(--hint);
 }
 /* benutzter Baustein: Platz bleibt frei, damit nichts verrutscht */
 .tile.used {
