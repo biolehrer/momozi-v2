@@ -39,6 +39,17 @@ describe('Übungsrunde', () => {
     expect(s.correct).toBe(0)
   })
 
+  it('ohne Wiederholungen (Einstufungstest): ein Fehler zählt und es geht weiter', () => {
+    let s = startSession([q('a|a1'), q('b|b1')], 0)
+    s = answer(s, false)
+    expect(s.queue.map((e) => e.tries)).toEqual([0])
+    expect(s.done).toBe(1)
+    s = answer(s, true)
+    expect(isFinished(s)).toBe(true)
+    expect(s.first).toEqual({ 'w:a|a1': false, 'w:b|b1': true })
+    expect([s.correct, s.answered]).toEqual([1, 2])
+  })
+
   it(`höchstens ${MAX_RETRIES} Wiederholungen nach Fehlern`, () => {
     let s = startSession([q('a|a1')])
     for (let i = 0; i <= MAX_RETRIES; i++) s = answer(s, false)

@@ -3,7 +3,7 @@ import { buildPath, type GrammarPoint, type Lesson, type LessonFile, type Senten
 import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
 import { itemsOf, type Exercise } from './exercises'
-import { planForLesson, planForReview, planForTraining, splitItems, type CourseIndex } from './setup'
+import { planForLesson, planForPlacement, planForReview, planForTraining, splitItems, type CourseIndex } from './setup'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
@@ -250,5 +250,50 @@ describe('Training', () => {
 
   it('ohne Lektionen: nichts zu üben', () => {
     expect(planForTraining(course, [], audio, 1)).toEqual([])
+  })
+})
+
+describe('Einstufungstest', () => {
+  const units = [
+    { id: 'u1', number: 1, title: 'Eins', lessons: course.path.slice(0, 3) },
+    { id: 'u2', number: 2, title: 'Zwei', lessons: course.path.slice(3, 6) },
+  ]
+
+  it('fragt Einheit für Einheit Wörter und Sätze aus ihren offenen Lektionen ab und ordnet sie zu', () => {
+    const { plan, unitOf } = planForPlacement(course, units, audio, 1)
+    const ids = plan.flatMap(itemsOf)
+    // je Einheit bis zu sechs Aufgaben, etwa zur Hälfte baubare Sätze (你好！ ist nur ein Wort; Einheit 1 hat nur
+    // zwei), der Rest Wörter; Einheit 2 hat nur ein neues Wort und einen eigenen Satz
+    expect(ids.length).toBe(8)
+    expect(new Set(ids).size).toBe(ids.length)
+    expect(ids.slice(0, 6).every((id) => unitOf.get(id) === 'u1')).toBe(true)
+    expect(ids.slice(6).every((id) => unitOf.get(id) === 'u2')).toBe(true)
+    expect(ids.filter((id) => id.startsWith('s:')).sort()).toEqual(['s:s2', 's:s3', 's:s4'])
+    expect(unitOf.get('w:猫|mao1')).toBe('u2')
+    // in jeder Einheit zuerst ein Wort, dann im Wechsel; Sätze verstehen und bauen im Wechsel
+    expect(plan.map((e) => e.kind)).toEqual([
+      'word-choice',
+      'translate',
+      'word-choice',
+      'build',
+      'word-choice',
+      'word-choice',
+      'word-choice',
+      'translate',
+    ])
+    expect([...unitOf.keys()].sort()).toEqual([...ids].sort())
+  })
+
+  it('gleicher Startwert, gleicher Test; ohne Lektionen nichts', () => {
+    expect(planForPlacement(course, units, audio, 7).plan).toEqual(planForPlacement(course, units, audio, 7).plan)
+    expect(planForPlacement(course, [], audio, 7)).toEqual({ plan: [], unitOf: new Map() })
+  })
+
+  it('Bausteine nur aus Gelerntem bis zur letzten übersprungenen Lektion', () => {
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const tiles = planForPlacement(course, units.slice(0, 1), audio, seed).plan.flatMap((e) => (e.kind === 'build' ? e.tiles : []))
+      expect(tiles.length).toBeGreaterThan(0)
+      expect(tiles.some((k) => k.startsWith('猫'))).toBe(false)
+    }
   })
 })
