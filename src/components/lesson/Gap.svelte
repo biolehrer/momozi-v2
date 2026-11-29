@@ -45,8 +45,8 @@
         onclick={() => choose(k)}
       >
         <kbd class="key">{i + 1}</kbd>
-        <span class="opt-hz" lang="zh-Hans">{w.s}</span>
         {#if pinyin || chosen}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+        <span class="opt-hz" lang="zh-Hans">{w.s}</span>
       </button>
     {/each}
   </div>

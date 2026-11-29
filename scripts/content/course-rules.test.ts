@@ -525,6 +525,20 @@ describe('checkCourse', () => {
     })
   })
 
+  it('Grammatiktexte: Pinyin in Klammern passt zu den Zeichen, Stellen ohne eindeutiges Pinyin ergeben einen Hinweis', () => {
+    let c = course()
+    c.grammar.grammar[0].explain = ['国 (guó) heißt „Land“.']
+    expect(run(c).problems).toEqual([])
+    c.grammar.grammar[0].explain = ['国 (guò) heißt „Land“.']
+    expectProblem(c, 'h1-g01: explain[0]: Pinyin in Klammern hinter „国“: „国“ mit Ton 4 (guo4) ist nicht belegt')
+    c = course()
+    c.grammar.grammar[0].pitfalls = ['Nicht mit 钟 verwechseln.']
+    const r = run(c)
+    expect(r.problems).toEqual([])
+    expect(r.notes.join(' ')).toContain('Grammatik: 1 chinesische Stelle ohne eindeutiges Pinyin')
+    expect(r.notes.join(' ')).toContain('h1-g01 pitfalls[0]: „钟“ steht in keiner Wortliste')
+  })
+
   it('Wiederholungslektionen führen nichts Neues ein', () => {
     const c = course()
     lesson(c, 2).words = ['也|ye3']

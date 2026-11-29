@@ -1,6 +1,7 @@
 // Alle Silben des Hochchinesischen ohne Ton, in der Schreibweise der Daten (ü als "v").
 // Grundlage: die übliche Pinyin-Silbentabelle, ergänzt um Ausrufe- und Randsilben (m, n, ng, hm, hng, yo, lo, …).
 // Eine Silbe, die hier fehlt, ist fast immer ein Tippfehler. Wenn eine echte Silbe fehlt: hier ergänzen.
+// Genutzt von der Inhaltsprüfung und von der App (Pinyin in Klammern in Erklärtexten zerlegen, zh-text.ts).
 
 const TABLE = `
 a ai an ang ao

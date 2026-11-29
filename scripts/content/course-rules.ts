@@ -17,6 +17,8 @@
 //   - weitere Knoten (Training, Geschichte, Podcast): ohne eigene Listen; Training nur nach neuem Stoff; Geschichten
 //     und Podcasts stehen genau einmal im Pfad, ihre Zeilen sind geformt wie Sätze und nutzen nur bis dahin gelernte
 //     Wörter, Fragen haben 2 bis 4 Antworten
+//   - Pinyin über den chinesischen Stellen der Grammatiktexte (src/lib/zh-text.ts): Pinyin in Klammern passt zu den
+//     Zeichen; Stellen ohne eindeutiges Pinyin ergeben vorerst einen Hinweis
 import {
   EXTRA_KINDS,
   GRAMMAR_OWN_SENTENCES_MIN,
@@ -38,9 +40,10 @@ import {
 import { splitNumeric } from '../../src/lib/pinyin.ts'
 import { parseSpoken, plainHanzi, zhPunctuation } from '../../src/lib/sentence.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
-import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
+import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
+import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
 import { checkParts } from './part-rules.ts'
-import { SYLLABLES } from './syllables.ts'
+import { SYLLABLES } from '../../src/lib/syllables.ts'
 
 export interface ContentFile {
   file: string
@@ -605,6 +608,49 @@ export function checkCourse(input: CourseInput): CourseReport {
       }
     }
   }
+
+  // --- Pinyin über den chinesischen Stellen der Grammatiktexte (wie die App es zeigt, src/lib/zh-text.ts)
+  const readers = new Map<number, ZhReader>()
+  const readerFor = (level: number) => {
+    let r = readers.get(level)
+    if (!r) {
+      // zum Kurs gehören die HSK-Listen bis zu dieser Stufe und die Zusatzwörter
+      r = zhReader(words, (k) => levelOf.get(k) === 'extra' || (levelOf.get(k) as number) <= level, [...sentences.values()].map((e) => e.s))
+      readers.set(level, r)
+    }
+    return r
+  }
+  const unreadable: string[] = []
+  for (const [id, { g, file }] of grammar) {
+    const texts: [string, unknown][] = [
+      ['title', g.title],
+      ['summary', g.summary],
+      ...(Array.isArray(g.explain) ? g.explain : []).map((t, i): [string, unknown] => [`explain[${i}]`, t]),
+      ...(Array.isArray(g.patterns) ? g.patterns : []).flatMap((pt, i): [string, unknown][] =>
+        isObj(pt) ? [[`patterns[${i}].form`, pt.form], [`patterns[${i}].de`, pt.de]] : [],
+      ),
+      ...(Array.isArray(g.pitfalls) ? g.pitfalls : []).map((t, i): [string, unknown] => [`pitfalls[${i}]`, t]),
+    ]
+    const reader = readerFor(typeof g.level === 'number' ? g.level : 1)
+    for (const [label, text] of texts) {
+      if (typeof text !== 'string') continue
+      const parts = zhTextParts(text, reader)
+      parts.forEach((part, i) => {
+        if (part.kind !== 'zh') return
+        if (part.problem) unreadable.push(`${id} ${label}: ${part.problem}`)
+        // Pinyin in Klammern ist die Lesung, die über den Zeichen erscheint: muss zu den Zeichen passen
+        if (part.words && parts[i + 1]?.kind === 'reading') {
+          const read = part.words.flat().filter((ch) => ch.syl)
+          const problems = checkPinyin(read.map((ch) => ch.ch).join(''), read.map((ch) => ch.syl).join(' '), readings, exceptions)
+          c.add(`${file} ${id}`, problems.map((x) => `${label}: Pinyin in Klammern hinter „${part.text}“: ${x}`))
+        }
+      })
+    }
+  }
+  if (unreadable.length)
+    notes.push(
+      `Grammatik: ${unreadable.length} chinesische Stelle${unreadable.length === 1 ? '' : 'n'} ohne eindeutiges Pinyin (erscheinen ohne Pinyin; Abhilfe: Pinyin in Klammern dahinter): ${unreadable.join('; ')}`,
+    )
 
   // --- Geschichten und Podcasts
   const TEXT_FILES = [

@@ -20,8 +20,8 @@
     title={playable ? 'Anhören' : 'Aussprache noch nicht geladen'}
     onclick={() => playKey(key)}
   >
-    <span class="hz zh" lang="zh-Hans">{w.s}</span>
     <span class="py"><Pinyin n={w.n} /></span>
+    <span class="hz zh" lang="zh-Hans">{w.s}</span>
     {#if meaning}<span class="m">{shortMeaning(w.m)}</span>{/if}
     {#if playable}<span class="spk" aria-hidden="true"><Icon name="speaker" size={14} /></span>{/if}
   </button>

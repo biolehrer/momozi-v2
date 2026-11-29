@@ -1,0 +1,179 @@
+import { describe, expect, it } from 'vitest'
+import { wordKey, type Word } from './types'
+import { readingOf, zhReader, zhTextParts, type TextPart } from './zh-text'
+
+const W = (s: string, n: string): Word => ({ s, n, m: '' })
+// Stufe je Wort; Zusatzwörter haben keine
+const WORDS: [Word, number | undefined][] = [
+  ...[
+    W('你', 'ni3'),
+    W('好', 'hao3'),
+    W('你好', 'ni3 hao3'),
+    W('我', 'wo3'),
+    W('是', 'shi4'),
+    W('老师', 'lao3 shi1'),
+    W('不', 'bu4'),
+    W('一', 'yi1'),
+    W('个', 'ge4'),
+    W('十', 'shi2'),
+    W('分', 'fen1'),
+    W('分钟', 'fen1 zhong1'),
+    W('看', 'kan4'),
+    W('喝', 'he1'),
+    W('对', 'dui4'),
+    W('不客气', 'bu2 ke4 qi5'),
+    W('哪', 'na3'),
+    W('哪儿', 'na3 r5'),
+    W('月', 'yue4'),
+    W('杯', 'bei1'),
+    W('茶', 'cha2'),
+    W('第', 'di4'),
+    W('点', 'dian3'),
+    W('百', 'bai3'),
+    W('二', 'er4'),
+    W('喜欢', 'xi3 huan5'),
+    W('中国', 'Zhong1 guo2'),
+    W('人', 'ren2'),
+    W('吗', 'ma5'),
+    W('德国', 'De2 guo2'),
+  ].map((w): [Word, number] => [w, 1]),
+  [W('十分', 'shi2 fen1'), 4],
+  [W('看', 'kan1'), 5],
+  [W('行', 'xing2'), 3],
+  [W('行', 'hang2'), 5],
+  [W('关系', 'guan1 xi4'), 3],
+  [W('客气', 'ke4 qi5'), 4],
+  [W('丽娜', 'Li4 na4'), undefined],
+]
+const level = new Map(WORDS.map(([w, l]) => [wordKey(w), l]))
+const reader = zhReader(
+  WORDS.map(([w]) => [wordKey(w), w] as const),
+  (k) => (level.get(k) ?? 0) <= 1,
+  [
+    { zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .' },
+    { zh: '你是老师，对不对？', words: ['你|ni3', '是|shi4', '老师|lao3 shi1', '对|dui4', '不|bu4', '对|dui4'], spoken: 'ni3/shi4/lao3 shi1 , dui4/bu5/dui4 ?' },
+  ],
+)
+
+/** Silben der ersten chinesischen Stelle; Satzzeichen als „·“ */
+function pinyin(text: string): string {
+  const zh = zhTextParts(text, reader).find((p) => p.kind === 'zh')
+  if (!zh || zh.kind !== 'zh') throw new Error('keine chinesische Stelle')
+  if (!zh.words) return `?? ${zh.problem}`
+  return zh.words
+    .flat()
+    .map((c) => c.syl || '·')
+    .join(' ')
+}
+
+/** Wörter der ersten chinesischen Stelle, durch „|“ getrennt */
+function words(text: string): string {
+  const zh = zhTextParts(text, reader).find((p) => p.kind === 'zh')
+  if (!zh || zh.kind !== 'zh' || !zh.words) throw new Error('keine chinesische Stelle mit Pinyin')
+  return zh.words.map((w) => w.map((c) => c.ch).join('')).join('|')
+}
+
+describe('chinesische Stellen in deutschen Texten', () => {
+  it('trennt deutsche und chinesische Teile; ohne Nachschlagen ohne Pinyin', () => {
+    expect(zhTextParts('A 是 B: A ist B.')).toEqual<TextPart[]>([
+      { kind: 'de', text: 'A ' },
+      { kind: 'zh', text: '是' },
+      { kind: 'de', text: ' B: A ist B.' },
+    ])
+    // Satzzeichen allein sind keine chinesische Stelle
+    expect(zhTextParts('So: … und weiter').every((p) => p.kind === 'de')).toBe(true)
+  })
+
+  it('Wörter aus den Listen: Kurs zuerst, sonst die übrigen Listen, Schreibweise aus der Liste', () => {
+    expect(pinyin('是 verbindet zwei Nomen')).toBe('shi4')
+    // 3.-Ton-Sandhi zeigt die App nicht an
+    expect(pinyin('Gruß: 你好')).toBe('ni3 hao3')
+    // 看 kān gibt es erst in HSK 5: Im Kurs heißt es kàn
+    expect(pinyin('看')).toBe('kan4')
+    // 客气 steht nur in einer späteren Liste
+    expect(pinyin('客气')).toBe('ke4 qi5')
+    expect(pinyin('中国人 ist ein Chinese')).toBe('Zhong1 guo2 ren2')
+    expect(pinyin('丽娜')).toBe('Li4 na4')
+  })
+
+  it('möglichst wenige Wörter, bei Gleichstand Wörter aus dem Kurs: 十分钟 ist 十 + 分钟, nicht 十分 + 钟', () => {
+    expect(pinyin('十分钟')).toBe('shi2 fen1 zhong1')
+  })
+
+  it('kein Pinyin bei unbekannten Zeichen oder mehreren Lesungen', () => {
+    expect(pinyin('Die Formen mit 钟')).toBe('?? „钟“ steht in keiner Wortliste')
+    expect(pinyin('行')).toMatch(/^\?\? „行“ ist mehrdeutig: (xing2 oder hang2|hang2 oder xing2)$/)
+  })
+
+  it('Sätze des Kurses: Pinyin wie beim Satz, auch ohne oder mit anderen Satzzeichen', () => {
+    expect(pinyin('我不是老师')).toBe('wo3 bu2 shi4 lao3 shi1')
+    expect(pinyin('你是老师，对不对？')).toBe('ni3 shi4 lao3 shi1 · dui4 bu5 dui4 ·')
+  })
+
+  it('gesprochene Töne von 不: vor dem 4. Ton bú, in „Verb 不 Verb“ leicht, in Listenwörtern wie in der Liste', () => {
+    expect(pinyin('不是')).toBe('bu2 shi4')
+    expect(pinyin('不好')).toBe('bu4 hao3')
+    expect(pinyin('我是老师不')).toBe('wo3 shi4 lao3 shi1 bu4')
+    expect(pinyin('喝不喝')).toBe('he1 bu5 he1')
+    expect(pinyin('对不对')).toBe('dui4 bu5 dui4')
+    expect(pinyin('喜欢不喜欢')).toBe('xi3 huan5 bu5 xi3 huan5')
+    expect(pinyin('不客气')).toBe('bu2 ke4 qi5')
+  })
+
+  it('gesprochene Töne von 一 und das leichte 个', () => {
+    expect(pinyin('一个')).toBe('yi2 ge5')
+    expect(pinyin('一杯茶')).toBe('yi4 bei1 cha2')
+    expect(pinyin('一百')).toBe('yi4 bai3')
+    // allein, am Ende einer Zahl, als Ordnungszahl, im Datum und beim Zählen bleibt es yī
+    expect(pinyin('一')).toBe('yi1')
+    expect(pinyin('十一')).toBe('shi2 yi1')
+    expect(pinyin('一百一十')).toBe('yi4 bai3 yi1 shi2')
+    expect(pinyin('第一个')).toBe('di4 yi1 ge5')
+    expect(pinyin('一月')).toBe('yi1 yue4')
+    expect(pinyin('一二')).toBe('yi1 er4')
+    expect(pinyin('一、二')).toBe('yi1 · er4')
+    // 一点: ein bisschen (yì) oder ein Uhr (yī)? Nicht raten
+    expect(pinyin('一点')).toBe('?? „一点“: Ton von 一 hängt von der Bedeutung ab')
+  })
+
+  it('Pinyin in Klammern direkt dahinter ist die Lesung und entfällt, wenn Pinyin über den Zeichen steht', () => {
+    const parts = zhTextParts('关系 (guānxi) wird leicht gesprochen.', reader)
+    expect(parts).toEqual<TextPart[]>([
+      {
+        kind: 'zh',
+        text: '关系',
+        words: [
+          [
+            { ch: '关', syl: 'guan1' },
+            { ch: '系', syl: 'xi5' },
+          ],
+        ],
+      },
+      { kind: 'reading', text: ' (guānxi)' },
+      { kind: 'de', text: ' wird leicht gesprochen.' },
+    ])
+    expect(pinyin('In 哪儿 (nǎr) hört man ein r.')).toBe('na3 r5')
+    // keine Lesung: deutscher Text, Satzzeichen, falsche Silbenzahl
+    for (const text of ['吗 (ma, neutraler Ton)', '德国 (Dé von Deutsch)', '关系 (guān)']) {
+      expect(zhTextParts(text, reader).some((p) => p.kind === 'reading')).toBe(false)
+    }
+    expect(pinyin('关系 (guān)')).toBe('guan1 xi4')
+  })
+
+  it('Zeichen nach Wörtern gruppiert, Satzzeichen beim Wort davor (kein Umbruch mitten im Wort)', () => {
+    expect(words('十分钟')).toBe('十|分钟')
+    expect(words('你好，老师！')).toBe('你好，|老师！')
+    expect(words('你是老师，对不对？')).toBe('你|是|老师，|对|不|对？')
+    expect(words('关系 (guānxi)')).toBe('关系')
+  })
+
+  it('Pinyin in Klammern in Silben zerlegen: genau eine Silbe je Zeichen, Erhua-r bei 儿', () => {
+    expect(readingOf('bù hǎoyìsi', [...'不好意思'])).toEqual(['bu4', 'hao3', 'yi4', 'si5'])
+    expect(readingOf('xièxie', [...'谢谢'])).toEqual(['xie4', 'xie5'])
+    expect(readingOf('Hànyǔ', [...'汉语'])).toEqual(['Han4', 'yu3'])
+    expect(readingOf('yìdiǎnr', [...'一点儿'])).toEqual(['yi4', 'dian3', 'r5'])
+    expect(readingOf('nǚ’ér', [...'女儿'])).toEqual(['nv3', 'er2'])
+    expect(readingOf('Deutsch', [...'德国'])).toBeNull()
+    expect(readingOf('ni hao', [...'你好'])).toBeNull()
+  })
+})

@@ -10,7 +10,8 @@ export type Exercise =
   /** Paare finden: Zeichen und Bedeutung zuordnen */
   | { kind: 'pairs'; keys: string[] }
   /** Grammatikpunkt erklären (keine Abfrage) */
-  | { kind: 'grammar'; id: string }
+  /** Grammatik erklären; `example`: der eine Beispielsatz auf der Karte (die übrigen Lernsätze werden danach gebaut) */
+  | { kind: 'grammar'; id: string; example?: string }
   /** Satz aus Wort-Bausteinen bauen (mit Ablenkern) – nach der deutschen Übersetzung oder nach dem Gehörten */
   | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[] }
   /** deutsche Übersetzung wählen – zum chinesischen Satz oder zum Gehörten */

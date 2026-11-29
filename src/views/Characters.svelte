@@ -146,7 +146,7 @@
     {#if write.length}
       <div class="chips">
         {#each write as w (w.s + w.n)}
-          <span class="wchip"><span class="zh" lang="zh-Hans">{w.s}</span><span class="muted small"><Pinyin n={w.n} /></span></span>
+          <span class="wchip"><span class="muted small"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans">{w.s}</span></span>
         {/each}
       </div>
       <p class="muted small">Die Schreibübung dazu folgt.</p>

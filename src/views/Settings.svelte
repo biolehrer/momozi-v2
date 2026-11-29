@@ -60,8 +60,11 @@
   <p class="section-title">Lernen</p>
   <label class="card row">
     <span class="spacer">
-      <span>Pinyin in Übungen anzeigen</span>
-      <span class="muted small block">Auch während der Lektion mit 拼 umschaltbar. Neue Wörter und Sätze zeigen es immer.</span>
+      <span>Pinyin anzeigen</span>
+      <span class="muted small block"
+        >Über den Zeichen in Übungen und Grammatik-Erklärungen. Auch während der Lektion mit 拼 umschaltbar. Neue Wörter und die
+        Lösung nach jeder Antwort zeigen es immer.</span
+      >
     </span>
     <input type="checkbox" class="switch" checked={app.settings.showPinyin} onchange={(e) => toggle('showPinyin', e)} />
   </label>

@@ -61,8 +61,8 @@
       >
         <kbd class="key">{i + 1}</kbd>
         {#if zhOptions}
-          <span class="opt-hz" lang="zh-Hans">{o.s}</span>
           {#if pinyin || chosen}<span class="opt-py"><Pinyin n={o.n} /></span>{/if}
+          <span class="opt-hz" lang="zh-Hans">{o.s}</span>
         {:else}
           <span>{o.m}</span>
         {/if}

@@ -320,8 +320,24 @@ describe('planLesson', () => {
     const order = planLesson(lesson, { ...ctx(), grammar: (id) => grammar.get(id) })
       .filter((e) => e.kind === 'grammar' || (e.kind === 'build' && lesson.sentences.includes(e.id)))
       .map((e) => (e.kind === 'grammar' ? e.id : `bauen:${'id' in e ? e.id : ''}`))
-    // Lernsätze in ihrer Reihenfolge in der Lektion, s3 erst nach g2, s4 (ohne Punkt) danach
-    expect(order.slice(0, 6)).toEqual(['g1', 'bauen:s2', 'g2', 'bauen:s6', 'bauen:s3', 'bauen:s4'])
+    // Lernsätze in ihrer Reihenfolge in der Lektion, s3 erst nach g2, s4 (ohne Punkt) danach. g2 zeigt s6 als
+    // Beispiel, gebaut wird es erst im Übungsblock; s2 ist der einzige Satz von g1 und wird gleich gebaut
+    expect(order.slice(0, 5)).toEqual(['g1', 'bauen:s2', 'g2', 'bauen:s3', 'bauen:s4'])
+  })
+
+  it('die Grammatikkarte zeigt einen ihrer Lernsätze als Beispiel, gebaut wird es sicher im Übungsblock', () => {
+    const point = (id: string, examples: string[]): GrammarPoint => ({ ...GRAMMAR.get('g1')!, id, title: id, examples })
+    const grammar = new Map([point('g1', ['s2', 's3', 's6'])].map((g) => [g.id, g]))
+    const lesson: Lesson = { ...LESSON, grammar: ['g1'], sentences: ['s3', 's2', 's6'] }
+    for (let seed = 1; seed <= 10; seed++) {
+      const plan = planLesson(lesson, { ...ctx(seed), grammar: (id) => grammar.get(id) }, undefined, { keepAll: true, seconds: 60 })
+      const card = plan.findIndex((e) => e.kind === 'grammar')
+      expect(plan[card]).toEqual({ kind: 'grammar', id: 'g1', example: 's3' })
+      // gleich danach die übrigen Lernsätze, das Beispiel nicht
+      expect(plan.slice(card + 1, card + 3).map((e) => ('id' in e ? `${e.kind}:${e.id}` : e.kind))).toEqual(['build:s2', 'build:s6'])
+      // im Übungsblock auf jeden Fall nach der Übersetzung gebaut, auch wenn die Zeit knapp ist
+      expect(plan.slice(card + 3).some((e) => e.kind === 'build' && e.id === 's3' && e.prompt === 'de')).toBe(true)
+    }
   })
 
   it('Namen werden vorgestellt, aber nicht abgefragt und nicht als Ablenker angeboten', () => {
