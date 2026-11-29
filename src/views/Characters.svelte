@@ -8,6 +8,7 @@
   // (content/hskN/lessons.json). Die Schreibübung kommt als eigene Übungsart in die Lektion, und hier lassen sich alle
   // Schreibwörter der abgeschlossenen Lektionen frei wiederholen.
   import Header from '../components/Header.svelte'
+  import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import RichText from '../components/RichText.svelte'
@@ -146,7 +147,7 @@
     {#if write.length}
       <div class="chips">
         {#each write as w (w.s + w.n)}
-          <span class="wchip"><span class="muted small"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans">{w.s}</span></span>
+          <span class="wchip"><span class="muted small"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span></span>
         {/each}
       </div>
       <p class="muted small">Die Schreibübung dazu folgt.</p>

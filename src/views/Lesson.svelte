@@ -8,6 +8,7 @@
   // Wer mittendrin abbricht, verliert nur diese Runde.
   // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie an und nicht pausiert sind.
   import { onDestroy, onMount, untrack } from 'svelte'
+  import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import Popup from '../components/Popup.svelte'
@@ -358,7 +359,7 @@
         {#if w}
           <div class="fb-word">
             {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
-            <span class="zh" lang="zh-Hans">{w.s}</span>
+            <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
             <span class="muted"><Pinyin n={w.n} /></span>
             <span>{w.m}</span>
           </div>

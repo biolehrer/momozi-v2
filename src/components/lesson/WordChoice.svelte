@@ -5,6 +5,7 @@
   // manche Antworten Pinyin, verriete das, welche neu sind. Nach der Antwort steht es überall. Steht über dem gefragten
   // Zeichen keins, zeigt Antippen es kurz.
   import { onDestroy, onMount } from 'svelte'
+  import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
@@ -50,12 +51,12 @@
     {#if ex.mode === 'zh-de'}
       {#if own || chosen}
         <div class="py-big"><Pinyin n={w.n} /></div>
-        <div class="hz-big" lang="zh-Hans">{w.s}</div>
+        <div class="hz-big" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></div>
       {:else}
         <!-- ohne Pinyin: Antippen zeigt es kurz; der Platz bleibt, damit nichts springt -->
         <button class="peek-word" aria-label="{w.s}: Pinyin kurz zeigen" onclick={() => peek.show(ex.key)}>
           <span class="py-big" class:peeked={peek.has(ex.key)}><Pinyin n={w.n} /></span>
-          <span class="hz-big" lang="zh-Hans">{w.s}</span>
+          <span class="hz-big" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
         </button>
       {/if}
       <SpeakButton size="sm" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} disabled={!audio.ready || !hasWordAudio(ex.key)} />
@@ -79,7 +80,7 @@
         <kbd class="key">{i + 1}</kbd>
         {#if zhOptions}
           {#if own || chosen}<span class="opt-py"><Pinyin n={o.n} /></span>{/if}
-          <span class="opt-hz" lang="zh-Hans">{o.s}</span>
+          <span class="opt-hz" lang="zh-Hans"><Hanzi s={o.s} n={o.n} /></span>
         {:else}
           <span>{o.m}</span>
         {/if}

@@ -5,6 +5,7 @@
   // „Ich kann gerade nicht sprechen“ blendet Sprechübungen für eine Weile aus. Die Aufnahme bleibt im Arbeitsspeicher.
   // Pinyin nach der Pinyin-Stufe wie bei den Wortabfragen, nach dem ersten Versuch immer.
   import { onDestroy, onMount } from 'svelte'
+  import Hanzi from '../Hanzi.svelte'
   import Icon from '../Icon.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
@@ -20,12 +21,15 @@
   import { loadTemplates } from '../../lib/speech/templates'
   import { checkWord, lessonOk, secondSyllableSlip, tonesOfKey, type WordCheck } from '../../lib/speech/word-check'
   import { app } from '../../lib/state.svelte'
+  import { coloredChars, toneClass } from '../../lib/tone-colors'
 
   let { key, pinyin, onnext, onpause }: { key: string; pinyin: PinyinShow; onnext: () => void; onpause: () => void } = $props()
 
   const data = course.data!
   const w = $derived(data.words.get(key)!)
   const chars = $derived([...w.s])
+  /** Tonfarben der Zeichen („Töne farbig“), bis ein Versuch bewertet ist; danach zeigen sie die Bewertung */
+  const charTones = $derived(app.settings.toneColors ? (coloredChars(w.s, w.n)?.map((c) => c.tone) ?? []) : [])
   const oneSyllable = $derived(tonesOfKey(key).length === 1)
 
   /** Klangbild der Vorlage für den Lautvergleich (nur Einsilber) */
@@ -115,13 +119,17 @@
     {#if own || check}
       <div class="py-big"><Pinyin n={w.n} /></div>
       <div class="hz-big" lang="zh-Hans">
-        {#each chars as ch, i (i)}<span class:good={charState(i) === 'good'} class:bad={charState(i) === 'bad'}>{ch}</span>{/each}
+        {#each chars as ch, i (i)}<span
+            class={check ? undefined : toneClass(charTones[i])}
+            class:good={charState(i) === 'good'}
+            class:bad={charState(i) === 'bad'}>{ch}</span
+          >{/each}
       </div>
     {:else}
       <!-- ohne Pinyin: Antippen zeigt es kurz; der Platz bleibt, damit nichts springt -->
       <button class="peek-word" aria-label="{w.s}: Pinyin kurz zeigen" onclick={() => peek.show(key)}>
         <span class="py-big" class:peeked={peek.has(key)}><Pinyin n={w.n} /></span>
-        <span class="hz-big" lang="zh-Hans">{w.s}</span>
+        <span class="hz-big" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
       </button>
     {/if}
     <p class="muted">{shortMeaning(w.m)}</p>

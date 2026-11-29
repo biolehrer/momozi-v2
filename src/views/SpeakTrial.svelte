@@ -5,6 +5,7 @@
   // Ergebnisprotokoll des Versuchs (Wort, Zielton, gemessener Ton, Daumen) bleibt im Browser. Eine Aufnahme lässt sich
   // auf Wunsch als WAV-Datei sichern.
   import { onDestroy } from 'svelte'
+  import Hanzi from '../components/Hanzi.svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
@@ -12,6 +13,7 @@
   import { audio, sentenceAudioUrl, wordAudioUrl } from '../lib/audio.svelte'
   import { course } from '../lib/course.svelte'
   import { shortMeaning } from '../lib/lesson/distractors'
+  import { sentenceParts } from '../lib/sentence'
   import { trackPitch } from '../lib/speech/pitch'
   import { mic, micSupported, playClips, loadBuffer, record, releaseAudio, stopRecording, toBuffer, type Clip } from '../lib/speech/mic.svelte'
   import { NEUTRAL_HINT, sandhiNote, soundFeedback, toneHead, toneHint } from '../lib/speech/feedback'
@@ -30,6 +32,8 @@
     type TrialItem,
     type TrialKind,
   } from '../lib/speech/trial'
+  import { app } from '../lib/state.svelte'
+  import { coloredChars, toneClass } from '../lib/tone-colors'
 
   const data = course.data!
 
@@ -59,6 +63,12 @@
   const sentence = $derived(item?.kind === 'sentence' ? data.sentences.get(item.id) : undefined)
   const tones = $derived(item && item.kind !== 'sentence' ? tonesOfKey(item.id) : [])
   const chars = $derived(word ? [...word.s] : [])
+  /** Tonfarben der Zeichen („Töne farbig“), bis ein Versuch bewertet ist; danach zeigen sie die Bewertung */
+  const charTones = $derived(word && app.settings.toneColors ? (coloredChars(word.s, word.n)?.map((c) => c.tone) ?? []) : [])
+  /** Silben des Satzes wie über den Zeichen in der App (gesprochene Töne von 一 und 不), für „Töne farbig“ */
+  const sentenceSyllables = $derived(
+    sentence ? sentenceParts(sentence, (k) => data.words.get(k)).flatMap((p) => (p.kind === 'word' ? p.chars.map((c) => c.syl) : [])).join(' ') : '',
+  )
 
   interface Reference {
     buffer: AudioBuffer
@@ -385,12 +395,16 @@
       <div class="prompt">
         {#if word}
           <p class="hz zh" lang="zh-Hans">
-            {#each chars as ch, i (i)}<span class:good={charState(i) === 'good'} class:bad={charState(i) === 'bad'}>{ch}</span>{/each}
+            {#each chars as ch, i (i)}<span
+              class={verdict && verdict.kind !== 'none' ? undefined : toneClass(charTones[i])}
+              class:good={charState(i) === 'good'}
+              class:bad={charState(i) === 'bad'}>{ch}</span
+            >{/each}
           </p>
           <p class="py"><Pinyin n={word.n} /></p>
           <p class="muted">{shortMeaning(word.m)}</p>
         {:else if sentence}
-          <p class="hz-sentence zh" lang="zh-Hans">{sentence.zh}</p>
+          <p class="hz-sentence zh" lang="zh-Hans"><Hanzi s={sentence.zh} n={sentenceSyllables} /></p>
           <p class="muted">{sentence.de}</p>
         {/if}
       </div>

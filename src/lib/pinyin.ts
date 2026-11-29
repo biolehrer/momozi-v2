@@ -80,7 +80,8 @@ function numSyllableTone(syl: string): Tone {
   return (t === 0 ? 5 : t) as Tone
 }
 
-function isErhua(syl: string): boolean {
+/** Erhua-„r“ als eigene Silbe in Zahlenschreibweise („na3 r5“ für 哪儿): keine Silbe mit eigenem Ton */
+export function isErhua(syl: string): boolean {
   return /^r[05]?$/i.test(syl)
 }
 
