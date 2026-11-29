@@ -1,8 +1,9 @@
 <script lang="ts">
   // Zahnrad oben rechts in Lektionen, Geschichten und Gesprächen: ein kleines Fenster für Einstellungen, die man mitten
   // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
-  // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“, in Lektionen (`speak`) auch der Schalter für
-  // Sprechübungen samt laufender Pause. Weitere Punkte kommen als eigene Zeile dazu.
+  // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tone-colors.ts), in
+  // Lektionen (`speak`) auch der Schalter für Sprechübungen samt laufender Pause. Weitere Punkte kommen als eigene Zeile
+  // dazu.
   // Eine Wahl wirkt sofort, das Fenster bleibt offen, damit man sieht, was sich ändert; es schließt mit dem Zahnrad,
   // mit Escape, mit Antippen außerhalb oder wenn der Fokus es verlässt. Pfeiltasten wählen die Pinyin-Stufe wie bei
   // Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
@@ -99,8 +100,9 @@
       <label class="row">
         <span class="row-text">
           <span class="label">Töne farbig</span>
-          <span class="sample" aria-hidden="true"
-            ><span class="tone1">mā</span> <span class="tone2">má</span> <span class="tone3">mǎ</span> <span class="tone4">mà</span></span
+          <span class="sample zh" lang="zh-Hans" aria-hidden="true"
+            ><span class="tone1">妈</span> <span class="tone2">麻</span> <span class="tone3">马</span> <span class="tone4">骂</span>
+            <span class="tone5">吗</span></span
           >
         </span>
         <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => setToneColors(e.currentTarget.checked)} />
@@ -210,7 +212,7 @@
     font-weight: 600;
   }
   .sample {
-    font-size: 0.9rem;
+    font-size: 1.1rem;
   }
   .link {
     border: none;

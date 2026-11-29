@@ -136,8 +136,10 @@
     <span class="spacer">
       <span>Töne farbig</span>
       <span class="muted small block"
-        >Pinyin in der Farbe seines Tons: <span class="tone1">mā</span> <span class="tone2">má</span> <span class="tone3">mǎ</span>
-        <span class="tone4">mà</span> <span class="tone5">ma</span></span
+        >Jedes Zeichen in der Farbe seines Tons, das Pinyin bleibt grau: <span class="zh tone-sample" lang="zh-Hans"
+          ><span class="tone1">妈</span> <span class="tone2">麻</span> <span class="tone3">马</span> <span class="tone4">骂</span>
+          <span class="tone5">吗</span></span
+        ></span
       >
     </span>
     <input
@@ -200,6 +202,10 @@
 </div>
 
 <style>
+  .tone-sample {
+    font-size: 1.25em;
+    white-space: nowrap;
+  }
   .pause {
     margin-top: 6px;
   }

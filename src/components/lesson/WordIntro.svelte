@@ -2,6 +2,7 @@
   // Neues Wort vorstellen: Zeichen, Pinyin, Bedeutung, Aussprache (spielt automatisch, wenn eingestellt). Das Abzeichen
   // nennt die HSK-Stufe, bei Wörtern aus einer höheren Stufe als die Lektion mit „vorgezogen“, sonst „Zusatzwort“.
   import { onMount } from 'svelte'
+  import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, hasWordAudio, isProvisionalWord, playKey } from '../../lib/audio.svelte'
@@ -34,7 +35,7 @@
   <p class="ex-label">Neues Wort</p>
   <div class="prompt">
     <div class="py-big"><Pinyin n={w.n} /></div>
-    <div class="hz-huge" lang="zh-Hans">{w.s}</div>
+    <div class="hz-huge" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></div>
     <SpeakButton onclick={() => playKey(key)} active={audio.playing === key} disabled={!audio.ready || !hasWordAudio(key)} />
     <p class="de-big">{w.m}</p>
     {#if also}<p class="also-line">auch: {also}</p>{/if}
