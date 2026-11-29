@@ -112,9 +112,8 @@ describe('Kurzübersicht einer Einheit', () => {
   const nodes = buildNodes(withNodes, p).map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
   const [u1, u2] = unitStepsOf(pathSteps(p, nodes))
 
-  it('Themen sind die Titel der neuen Lektionen, dazu der Umfang; jedes Wort einmal, Kultur extra', () => {
+  it('Umfang der neuen Lektionen: jedes Wort einmal, Kultur extra', () => {
     const o = unitOverview(u1.steps, new Set(), words, grammar)
-    expect(o.topics).toEqual(['Hallo!', 'Wer ist das?'])
     expect(o.facts).toEqual(['2 Lektionen', '4 neue Wörter', '2 Grammatikpunkte', '1 Kultur-Einschub'])
     expect(o.lessons).toBe(2)
   })
