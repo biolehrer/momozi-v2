@@ -1260,8 +1260,8 @@
         },
         {
           "id": "h1-st01",
-          "title": "Wer ist Herr Wang?",
-          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "title": "Zweimal Wang",
+          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -1898,7 +1898,7 @@
         {
           "id": "h1-pc01",
           "title": "Große Schwester, kleiner Bruder",
-          "goal": "Du hörst Xinyi und Haoran zu und beantwortest Fragen dazu.",
+          "goal": "Du hörst Xinyi und Haoran zu und beantwortest zwei Fragen dazu.",
           "kind": "podcast",
           "reviewed": {
             "by": "Claude",
@@ -2202,8 +2202,8 @@
         },
         {
           "id": "h1-st02",
-          "title": "Die zweite große Schwester",
-          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "title": "Zwei große Schwestern",
+          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -2982,6 +2982,16 @@
           }
         },
         {
+          "id": "h1-cv01",
+          "title": "Nach dem Weg fragen",
+          "goal": "Du spielst Lena und fragst einen Passanten nach einer Buchhandlung.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l18",
           "title": "Im Zimmer",
           "goal": "Du kannst sagen, wo Dinge im Zimmer liegen, und Bücher zählen.",
@@ -3101,8 +3111,8 @@
         },
         {
           "id": "h1-st03",
-          "title": "Treffpunkt Buchhandlung",
-          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "title": "Vorne oder hinten?",
+          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -3548,10 +3558,10 @@
           }
         },
         {
-          "id": "h1-pc02",
-          "title": "Jiaozi oder Baozi?",
-          "goal": "Du hörst Xinyi und Haoran zu und beantwortest Fragen dazu.",
-          "kind": "podcast",
+          "id": "h1-cv02",
+          "title": "Frühstück bestellen",
+          "goal": "Du spielst Lena und sagst Haoran, was du zum Frühstück möchtest.",
+          "kind": "gespraech",
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-29"
@@ -3904,8 +3914,8 @@
         },
         {
           "id": "h1-st04",
-          "title": "Jiaozi oder Hamburger?",
-          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "title": "Jiaozi statt Hamburger",
+          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -4726,8 +4736,8 @@
         },
         {
           "id": "h1-st05",
-          "title": "Ein früher Anruf",
-          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "title": "Niemand da",
+          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -5175,16 +5185,6 @@
           }
         },
         {
-          "id": "h1-pc03",
-          "title": "Teuer oder billig?",
-          "goal": "Du hörst Xinyi und Haoran zu und beantwortest Fragen dazu.",
-          "kind": "podcast",
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-11-29"
-          }
-        },
-        {
           "id": "h1-l32",
           "title": "Dinge und Tiere",
           "goal": "Du kannst über Haustiere und Geräte sprechen und sagen, was manche mögen.",
@@ -5352,9 +5352,19 @@
           }
         },
         {
+          "id": "h1-cv03",
+          "title": "Handeln im Kleiderladen",
+          "goal": "Du spielst Lena und handelst im Kleiderladen den Preis herunter.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-st06",
-          "title": "Zweimal Katze",
-          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "title": "Hund, Katze, Bruder",
+          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -6138,6 +6148,16 @@
           }
         },
         {
+          "id": "h1-cv04",
+          "title": "Mit dem Taxi",
+          "goal": "Du spielst Lena und unterhältst dich im Taxi mit dem Fahrer.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-11-29"
+          }
+        },
+        {
           "id": "h1-l37",
           "title": "Das Wetter",
           "goal": "Du kannst über das Wetter sprechen, nach Meinungen fragen und sagen, dass sich etwas verändert hat.",
@@ -6305,7 +6325,7 @@
         {
           "id": "h1-st07",
           "title": "Ein Lied für Regentage",
-          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -6774,9 +6794,9 @@
           }
         },
         {
-          "id": "h1-pc04",
+          "id": "h1-pc02",
           "title": "Wie war dein Wochenende?",
-          "goal": "Du hörst Xinyi und Haoran zu und beantwortest Fragen dazu.",
+          "goal": "Du hörst Xinyi und Haoran zu und beantwortest zwei Fragen dazu.",
           "kind": "podcast",
           "reviewed": {
             "by": "Claude",
@@ -7197,7 +7217,7 @@
         {
           "id": "h1-st08",
           "title": "Ein Sonntag bei Paul",
-          "goal": "Du liest eine kurze Geschichte und beantwortest Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",

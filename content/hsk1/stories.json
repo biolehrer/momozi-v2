@@ -3,270 +3,92 @@
   "stories": [
     {
       "id": "h1-st01",
-      "title": "Wer ist Herr Wang?",
-      "scene": "Lenas erster Tag im Chinesischkurs. Sie sucht ihren Lehrer, Herrn Wang.",
-      "speakers": {
-        "lena": {
-          "name": "丽娜",
-          "de": "Lena"
-        },
-        "wang": {
-          "name": "同学",
-          "de": "ein Mitstudent"
-        },
-        "laoshi": {
-          "name": "王老师",
-          "de": "Herr Wang"
-        }
-      },
+      "title": "Zweimal Wang",
+      "scene": "Lenas Chinesischkurs: ein Lehrer aus China, Mitstudierende aus aller Welt.",
+      "speakers": {},
       "lines": [
         {
           "id": "h1-st01-01",
-          "zh": "丽娜是德国学生。她的老师姓王。",
+          "zh": "丽娜是德国人，她是学生。",
           "words": [
             "丽娜|li4 na4",
             "是|shi4",
             "德国|de2 guo2",
-            "学生|xue2 sheng1",
+            "人|ren2",
+            "她|ta1",
+            "是|shi4",
+            "学生|xue2 sheng1"
+          ],
+          "spoken": "li4 na4/shi4/de2 guo2/ren2 , ta1/shi4/xue2 sheng1 .",
+          "de": "Lena ist Deutsche, sie ist Studentin."
+        },
+        {
+          "id": "h1-st01-02",
+          "zh": "她的老师姓王，是中国人。",
+          "words": [
             "她|ta1",
             "的|de5",
             "老师|lao3 shi1",
             "姓|xing4",
-            "王|wang2"
-          ],
-          "spoken": "li4 na4/shi4/de2 guo2/xue2 sheng1 . ta1/de5/lao3 shi1/xing4/wang2 .",
-          "de": "Lena ist eine deutsche Studentin. Ihr Lehrer heißt Wang.",
-          "lit": "Lena ist deutsche Studentin. Ihr Lehrer hat den Familiennamen Wang."
-        },
-        {
-          "id": "h1-st01-02",
-          "who": "lena",
-          "zh": "您好！您是王老师吗？",
-          "words": [
-            "您|nin2",
-            "好|hao3",
-            "您|nin2",
-            "是|shi4",
             "王|wang2",
-            "老师|lao3 shi1",
-            "吗|ma5"
+            "是|shi4",
+            "中国|zhong1 guo2",
+            "人|ren2"
           ],
-          "spoken": "nin2/hao3 ! nin2/shi4/wang2/lao3 shi1/ma5 ?",
-          "de": "Guten Tag! Sind Sie Herr Wang?",
-          "lit": "Sie gut! Sind Sie Lehrer Wang?"
+          "spoken": "ta1/de5/lao3 shi1/xing4/wang2 , shi4/zhong1 guo2/ren2 .",
+          "de": "Ihr Lehrer heißt Wang und ist Chinese.",
+          "lit": "Ihr Lehrer hat den Familiennamen Wang, ist Chinese."
         },
         {
           "id": "h1-st01-03",
-          "who": "wang",
-          "zh": "不是，我不是老师。我也是学生。",
+          "zh": "她的同学都不是中国人。",
           "words": [
+            "她|ta1",
+            "的|de5",
+            "同学|tong2 xue2",
+            "都|dou1",
             "不|bu4",
             "是|shi4",
-            "我|wo3",
-            "不|bu4",
-            "是|shi4",
-            "老师|lao3 shi1",
-            "我|wo3",
-            "也|ye3",
-            "是|shi4",
-            "学生|xue2 sheng1"
+            "中国|zhong1 guo2",
+            "人|ren2"
           ],
-          "spoken": "bu2/shi4 , wo3/bu2/shi4/lao3 shi1 . wo2/ye3/shi4/xue2 sheng1 .",
-          "de": "Nein, ich bin kein Lehrer. Ich bin auch Student."
+          "spoken": "ta1/de5/tong2 xue2/dou1/bu2/shi4/zhong1 guo2/ren2 .",
+          "de": "Keiner ihrer Mitstudierenden ist Chinese.",
+          "lit": "Ihre Mitstudierenden sind alle nicht Chinesen."
         },
         {
           "id": "h1-st01-04",
-          "who": "lena",
-          "zh": "对不起！",
+          "zh": "她的美国同学也姓王！",
           "words": [
-            "对不起|dui4 bu5 qi3"
-          ],
-          "spoken": "dui4 bu5 qi3 !",
-          "de": "Oh, Entschuldigung!"
-        },
-        {
-          "id": "h1-st01-05",
-          "who": "wang",
-          "zh": "没关系。我也姓王！",
-          "words": [
-            "没关系|mei2 guan1 xi5",
-            "我|wo3",
-            "也|ye3",
-            "姓|xing4",
-            "王|wang2"
-          ],
-          "spoken": "mei2 guan1 xi5 . wo2/ye3/xing4/wang2 !",
-          "de": "Macht nichts. Ich heiße auch Wang!"
-        },
-        {
-          "id": "h1-st01-06",
-          "who": "lena",
-          "zh": "你也姓王吗？你是中国人吗？",
-          "words": [
-            "你|ni3",
-            "也|ye3",
-            "姓|xing4",
-            "王|wang2",
-            "吗|ma5",
-            "你|ni3",
-            "是|shi4",
-            "中国|zhong1 guo2",
-            "人|ren2",
-            "吗|ma5"
-          ],
-          "spoken": "ni2/ye3/xing4/wang2/ma5 ? ni3/shi4/zhong1 guo2/ren2/ma5 ?",
-          "de": "Du heißt auch Wang? Bist du Chinese?",
-          "note": "Lena sagt jetzt 你 statt 您: Er ist Student wie sie."
-        },
-        {
-          "id": "h1-st01-07",
-          "who": "wang",
-          "zh": "不是，我是美国人。",
-          "words": [
-            "不|bu4",
-            "是|shi4",
-            "我|wo3",
-            "是|shi4",
-            "美国|mei3 guo2",
-            "人|ren2"
-          ],
-          "spoken": "bu2/shi4 , wo3/shi4/mei3 guo2/ren2 .",
-          "de": "Nein, ich bin Amerikaner.",
-          "note": "Viele Amerikaner haben chinesische Vorfahren und einen chinesischen Familiennamen."
-        },
-        {
-          "id": "h1-st01-08",
-          "who": "laoshi",
-          "zh": "大家好！我姓王，我是你们的老师。",
-          "words": [
-            "大家|da4 jia1",
-            "好|hao3",
-            "我|wo3",
-            "姓|xing4",
-            "王|wang2",
-            "我|wo3",
-            "是|shi4",
-            "你们|ni3 men5",
+            "她|ta1",
             "的|de5",
-            "老师|lao3 shi1"
-          ],
-          "spoken": "da4 jia1/hao3 ! wo3/xing4/wang2 , wo3/shi4/ni3 men5/de5/lao3 shi1 .",
-          "de": "Hallo zusammen! Ich heiße Wang, ich bin euer Lehrer."
-        },
-        {
-          "id": "h1-st01-09",
-          "who": "lena",
-          "zh": "王老师好！我叫舒丽娜，我是德国人。",
-          "words": [
-            "王|wang2",
-            "老师|lao3 shi1",
-            "好|hao3",
-            "我|wo3",
-            "叫|jiao4",
-            "舒|shu1",
-            "丽娜|li4 na4",
-            "我|wo3",
-            "是|shi4",
-            "德国|de2 guo2",
-            "人|ren2"
-          ],
-          "spoken": "wang2/lao3 shi1/hao3 ! wo3/jiao4/shu1/li4 na4 , wo3/shi4/de2 guo2/ren2 .",
-          "de": "Guten Tag, Herr Wang! Ich heiße Lena Schulz, ich bin Deutsche."
-        },
-        {
-          "id": "h1-st01-10",
-          "who": "laoshi",
-          "zh": "你好，丽娜！你呢？你叫什么名字？",
-          "words": [
-            "你好|ni3 hao3",
-            "丽娜|li4 na4",
-            "你|ni3",
-            "呢|ne5",
-            "你|ni3",
-            "叫|jiao4",
-            "什么|shen2 me5",
-            "名字|ming2 zi5"
-          ],
-          "spoken": "ni2 hao3 , li4 na4 ! ni3/ne5 ? ni3/jiao4/shen2 me5/ming2 zi5 ?",
-          "de": "Hallo, Lena! Und du? Wie heißt du?"
-        },
-        {
-          "id": "h1-st01-11",
-          "who": "wang",
-          "zh": "老师，我也姓王！",
-          "words": [
-            "老师|lao3 shi1",
-            "我|wo3",
+            "美国|mei3 guo2",
+            "同学|tong2 xue2",
             "也|ye3",
             "姓|xing4",
             "王|wang2"
           ],
-          "spoken": "lao3 shi1 , wo2/ye3/xing4/wang2 !",
-          "de": "Herr Wang, ich heiße auch Wang!",
-          "lit": "Lehrer, ich heiße auch Wang!"
-        },
-        {
-          "id": "h1-st01-12",
-          "who": "laoshi",
-          "zh": "是吗？你好，王同学！",
-          "words": [
-            "是|shi4",
-            "吗|ma5",
-            "你好|ni3 hao3",
-            "王|wang2",
-            "同学|tong2 xue2"
-          ],
-          "spoken": "shi4/ma5 ? ni2 hao3 , wang2/tong2 xue2 !",
-          "de": "Ach ja? Hallo, Student Wang!",
-          "lit": "Ist das so? Hallo, Mitstudent Wang!",
-          "note": "Lehrkräfte sprechen Studierende oft mit Familienname + 同学 an."
-        },
-        {
-          "id": "h1-st01-13",
-          "zh": "他不是王老师，他是王同学。",
-          "words": [
-            "他|ta1",
-            "不|bu4",
-            "是|shi4",
-            "王|wang2",
-            "老师|lao3 shi1",
-            "他|ta1",
-            "是|shi4",
-            "王|wang2",
-            "同学|tong2 xue2"
-          ],
-          "spoken": "ta1/bu2/shi4/wang2/lao3 shi1 , ta1/shi4/wang2/tong2 xue2 .",
-          "de": "Er ist nicht der Lehrer Wang, sondern der Student Wang."
+          "spoken": "ta1/de5/mei3 guo2/tong2 xue2/ye3/xing4/wang2 !",
+          "de": "Aber ihr amerikanischer Mitstudent heißt auch Wang!",
+          "lit": "Ihr amerikanischer Mitstudent hat auch den Familiennamen Wang!"
         }
       ],
       "questions": [
         {
-          "at": "h1-st01-03",
-          "q": "Ist der Mann, den Lena anspricht, ihr Lehrer?",
+          "q": "Wer ist Chinese?",
           "options": [
-            "Nein, er ist auch Student.",
-            "Ja, er ist ihr Lehrer.",
-            "Nein, er ist ein Freund von Xinyi."
+            "Herr Wang, der Lehrer",
+            "Lena",
+            "der amerikanische Mitstudent"
           ],
           "answer": 0
         },
         {
-          "at": "h1-st01-07",
-          "q": "Woher kommt der Student?",
+          "q": "Was ist an Lenas amerikanischem Mitstudenten besonders?",
           "options": [
-            "aus den USA",
-            "aus China",
-            "aus Deutschland",
-            "aus Japan"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Was haben der Lehrer und der Student gemeinsam?",
-          "options": [
-            "den Familiennamen",
-            "das Land, aus dem sie kommen",
-            "den Beruf"
+            "Er heißt auch Wang.",
+            "Er ist auch Lehrer.",
+            "Er ist Chinese."
           ],
           "answer": 0
         }
@@ -278,122 +100,52 @@
     },
     {
       "id": "h1-st02",
-      "title": "Die zweite große Schwester",
-      "scene": "Lena besucht Xinyis Familie. Xinyis kleiner Bruder hat viele Fragen.",
-      "speakers": {
-        "didi": {
-          "name": "弟弟",
-          "de": "Xinyis kleiner Bruder"
-        },
-        "lena": {
-          "name": "丽娜",
-          "de": "Lena"
-        },
-        "xinyi": {
-          "name": "欣怡",
-          "de": "Xinyi"
-        }
-      },
+      "title": "Zwei große Schwestern",
+      "scene": "Xinyis Familie: ein kleiner Bruder, eine große Schule und eine zweite große Schwester.",
+      "speakers": {},
       "lines": [
         {
           "id": "h1-st02-01",
-          "zh": "这是欣怡的家。欣怡有一个弟弟，他八岁，是小学生。",
+          "zh": "欣怡家有四口人：爸爸、妈妈、弟弟和她。",
           "words": [
-            "这|zhe4",
-            "是|shi4",
             "欣怡|xin1 yi2",
-            "的|de5",
             "家|jia1",
-            "欣怡|xin1 yi2",
             "有|you3",
-            "一|yi1",
-            "个|ge4",
+            "四|si4",
+            "口|kou3",
+            "人|ren2",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
             "弟弟|di4 di5",
-            "他|ta1",
+            "和|he2",
+            "她|ta1"
+          ],
+          "spoken": "xin1 yi2/jia1/you3/si4/kou3/ren2 : ba4 ba5 , ma1 ma5 , di4 di5/he2/ta1 .",
+          "de": "Xinyis Familie, das sind vier Personen: ihr Vater, ihre Mutter, ihr kleiner Bruder und sie.",
+          "lit": "Xinyis Familie hat vier Personen: Vater, Mutter, kleiner Bruder und sie."
+        },
+        {
+          "id": "h1-st02-02",
+          "zh": "她弟弟今年八岁，是小学生。",
+          "words": [
+            "她|ta1",
+            "弟弟|di4 di5",
+            "今年|jin1 nian2",
             "八|ba1",
             "岁|sui4",
             "是|shi4",
             "小学生|xiao3 xue2 sheng1"
           ],
-          "spoken": "zhe4/shi4/xin1 yi2/de5/jia1 . xin1 yi2/you3/yi2/ge5/di4 di5 , ta1/ba1/sui4 , shi4/xiao3 xue2 sheng1 .",
-          "de": "Das ist Xinyis Zuhause. Xinyi hat einen kleinen Bruder. Er ist acht und geht in die Grundschule.",
-          "lit": "… er ist acht Jahre, ist Grundschüler."
-        },
-        {
-          "id": "h1-st02-02",
-          "who": "didi",
-          "zh": "姐姐，你好！你今年多大？",
-          "words": [
-            "姐姐|jie3 jie5",
-            "你好|ni3 hao3",
-            "你|ni3",
-            "今年|jin1 nian2",
-            "多|duo1",
-            "大|da4"
-          ],
-          "spoken": "jie3 jie5 , ni2 hao3 ! ni3/jin1 nian2/duo1/da4 ?",
-          "de": "Hallo! Wie alt bist du?",
-          "lit": "Große Schwester, hallo! Du dieses Jahr wie alt?",
-          "note": "Kinder sprechen junge Frauen oft mit 姐姐 „große Schwester“ an."
+          "spoken": "ta1/di4 di5/jin1 nian2/ba1/sui4 , shi4/xiao3 xue2 sheng1 .",
+          "de": "Ihr kleiner Bruder ist acht und geht in die Grundschule.",
+          "lit": "Ihr kleiner Bruder ist dieses Jahr acht Jahre alt, ist Grundschüler."
         },
         {
           "id": "h1-st02-03",
-          "who": "lena",
-          "zh": "我二十二岁。你呢？你几岁？",
+          "zh": "他的学校很大，有八百个学生。",
           "words": [
-            "我|wo3",
-            "二|er4",
-            "十|shi2",
-            "二|er4",
-            "岁|sui4",
-            "你|ni3",
-            "呢|ne5",
-            "你|ni3",
-            "几|ji3",
-            "岁|sui4"
-          ],
-          "spoken": "wo3/er4/shi2/er4/sui4 . ni3/ne5 ? ni2/ji3/sui4 ?",
-          "de": "Ich bin zweiundzwanzig. Und du? Wie alt bist du?",
-          "note": "Ein Kind fragt man mit 几岁 nach dem Alter, Jugendliche und Erwachsene mit 多大."
-        },
-        {
-          "id": "h1-st02-04",
-          "who": "didi",
-          "zh": "我八岁。你是大学生吗？",
-          "words": [
-            "我|wo3",
-            "八|ba1",
-            "岁|sui4",
-            "你|ni3",
-            "是|shi4",
-            "大学生|da4 xue2 sheng1",
-            "吗|ma5"
-          ],
-          "spoken": "wo3/ba1/sui4 . ni3/shi4/da4 xue2 sheng1/ma5 ?",
-          "de": "Ich bin acht. Bist du Studentin?"
-        },
-        {
-          "id": "h1-st02-05",
-          "who": "lena",
-          "zh": "是。你是小学生吗？",
-          "words": [
-            "是|shi4",
-            "你|ni3",
-            "是|shi4",
-            "小学生|xiao3 xue2 sheng1",
-            "吗|ma5"
-          ],
-          "spoken": "shi4 . ni3/shi4/xiao3 xue2 sheng1/ma5 ?",
-          "de": "Ja. Und du gehst in die Grundschule?",
-          "lit": "Ja. Bist du Grundschüler?"
-        },
-        {
-          "id": "h1-st02-06",
-          "who": "didi",
-          "zh": "是！我们学校很大，有八百个学生！",
-          "words": [
-            "是|shi4",
-            "我们|wo3 men5",
+            "他|ta1",
+            "的|de5",
             "学校|xue2 xiao4",
             "很|hen3",
             "大|da4",
@@ -403,148 +155,46 @@
             "个|ge4",
             "学生|xue2 sheng1"
           ],
-          "spoken": "shi4 ! wo3 men5/xue2 xiao4/hen3/da4 , you3/ba1/bai3/ge5/xue2 sheng1 !",
-          "de": "Ja! Unsere Schule ist groß, sie hat achthundert Schüler!"
+          "spoken": "ta1/de5/xue2 xiao4/hen3/da4 , you3/ba1/bai3/ge5/xue2 sheng1 .",
+          "de": "Seine Schule ist groß, sie hat achthundert Schüler."
         },
         {
-          "id": "h1-st02-07",
-          "who": "didi",
-          "zh": "姐姐，你家有几口人？",
+          "id": "h1-st02-04",
+          "zh": "弟弟有两个姐姐：欣怡和德国姐姐丽娜！",
           "words": [
+            "弟弟|di4 di5",
+            "有|you3",
+            "两|liang3",
+            "个|ge4",
             "姐姐|jie3 jie5",
-            "你|ni3",
-            "家|jia1",
-            "有|you3",
-            "几|ji3",
-            "口|kou3",
-            "人|ren2"
-          ],
-          "spoken": "jie3 jie5 , ni3/jia1/you2/ji2/kou3/ren2 ?",
-          "de": "Wie viele seid ihr in deiner Familie?",
-          "lit": "Große Schwester, dein Zuhause hat wie viele Personen?"
-        },
-        {
-          "id": "h1-st02-08",
-          "who": "lena",
-          "zh": "我家有五口人：爸爸、妈妈、哥哥、妹妹和我。",
-          "words": [
-            "我|wo3",
-            "家|jia1",
-            "有|you3",
-            "五|wu3",
-            "口|kou3",
-            "人|ren2",
-            "爸爸|ba4 ba5",
-            "妈妈|ma1 ma5",
-            "哥哥|ge1 ge5",
-            "妹妹|mei4 mei5",
+            "欣怡|xin1 yi2",
             "和|he2",
-            "我|wo3"
-          ],
-          "spoken": "wo3/jia1/you2/wu2/kou3/ren2 : ba4 ba5 , ma1 ma5 , ge1 ge5 , mei4 mei5/he2/wo3 .",
-          "de": "Wir sind zu fünft: mein Vater, meine Mutter, mein großer Bruder, meine kleine Schwester und ich."
-        },
-        {
-          "id": "h1-st02-09",
-          "who": "didi",
-          "zh": "你有哥哥，也有妹妹！我没有哥哥，也没有妹妹。",
-          "words": [
-            "你|ni3",
-            "有|you3",
-            "哥哥|ge1 ge5",
-            "也|ye3",
-            "有|you3",
-            "妹妹|mei4 mei5",
-            "我|wo3",
-            "没有|mei2 you3",
-            "哥哥|ge1 ge5",
-            "也|ye3",
-            "没有|mei2 you3",
-            "妹妹|mei4 mei5"
-          ],
-          "spoken": "ni2/you3/ge1 ge5 , ye2/you3/mei4 mei5 ! wo3/mei2 you3/ge1 ge5 , ye3/mei2 you3/mei4 mei5 .",
-          "de": "Du hast einen großen Bruder und eine kleine Schwester! Ich habe keinen großen Bruder und keine kleine Schwester."
-        },
-        {
-          "id": "h1-st02-10",
-          "who": "didi",
-          "zh": "我有一个姐姐，她二十岁。",
-          "words": [
-            "我|wo3",
-            "有|you3",
-            "一|yi1",
-            "个|ge4",
+            "德国|de2 guo2",
             "姐姐|jie3 jie5",
-            "她|ta1",
-            "二|er4",
-            "十|shi2",
-            "岁|sui4"
+            "丽娜|li4 na4"
           ],
-          "spoken": "wo2/you3/yi2/ge5/jie3 jie5 , ta1/er4/shi2/sui4 .",
-          "de": "Ich habe eine große Schwester, sie ist zwanzig."
-        },
-        {
-          "id": "h1-st02-11",
-          "who": "didi",
-          "zh": "丽娜姐姐，你是我的第二个姐姐！",
-          "words": [
-            "丽娜|li4 na4",
-            "姐姐|jie3 jie5",
-            "你|ni3",
-            "是|shi4",
-            "我|wo3",
-            "的|de5",
-            "第|di4",
-            "二|er4",
-            "个|ge4",
-            "姐姐|jie3 jie5"
-          ],
-          "spoken": "li4 na4/jie3 jie5 , ni3/shi4/wo3/de5/di4/er4/ge5/jie3 jie5 !",
-          "de": "Lena, du bist meine zweite große Schwester!"
-        },
-        {
-          "id": "h1-st02-12",
-          "who": "xinyi",
-          "zh": "我是第一个！",
-          "words": [
-            "我|wo3",
-            "是|shi4",
-            "第|di4",
-            "一|yi1",
-            "个|ge4"
-          ],
-          "spoken": "wo3/shi4/di4/yi1/ge5 !",
-          "de": "Und ich bin die erste!",
-          "lit": "Ich bin die erste!"
+          "spoken": "di4 di5/you2/liang3/ge5/jie3 jie5 : xin1 yi2/he2/de2 guo2/jie3 jie5/li4 na4 !",
+          "de": "Ihr kleiner Bruder hat zwei große Schwestern: Xinyi und seine deutsche große Schwester Lena!",
+          "lit": "Der kleine Bruder hat zwei große Schwestern: Xinyi und die deutsche große Schwester Lena!",
+          "note": "Kinder sprechen junge Frauen oft mit 姐姐 „große Schwester“ an."
         }
       ],
       "questions": [
         {
-          "at": "h1-st02-06",
-          "q": "Wie viele Schüler hat die Schule des Jungen?",
+          "q": "Wie alt ist Xinyis kleiner Bruder?",
+          "options": [
+            "acht",
+            "zehn",
+            "achtzehn"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Schüler hat die Schule von Xinyis Bruder?",
           "options": [
             "800",
             "80",
-            "8000"
-          ],
-          "answer": 0
-        },
-        {
-          "at": "h1-st02-09",
-          "q": "Was sagt der Junge über sich?",
-          "options": [
-            "Er hat keinen großen Bruder und keine kleine Schwester.",
-            "Er hat einen großen Bruder.",
-            "Er hat eine kleine Schwester."
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Wer ist die „erste“ große Schwester des Jungen?",
-          "options": [
-            "Xinyi",
-            "Lena",
-            "Lenas Schwester"
+            "8"
           ],
           "answer": 0
         }
@@ -556,282 +206,93 @@
     },
     {
       "id": "h1-st03",
-      "title": "Treffpunkt Buchhandlung",
-      "scene": "Lena will Xinyi in einer Buchhandlung treffen. Aber wo ist die Buchhandlung?",
-      "speakers": {
-        "lena": {
-          "name": "丽娜",
-          "de": "Lena"
-        },
-        "xiansheng": {
-          "name": "先生",
-          "de": "ein Passant"
-        },
-        "xinyi": {
-          "name": "欣怡",
-          "de": "Xinyi"
-        }
-      },
+      "title": "Vorne oder hinten?",
+      "scene": "Lena und Xinyi wollen sich in der Buchhandlung an der Uni treffen. Nur: in welcher?",
+      "speakers": {},
       "lines": [
         {
           "id": "h1-st03-01",
-          "who": "xinyi",
-          "zh": "丽娜，我在书店等你。书店在超市后边。",
+          "zh": "学校前边有一家书店，后边也有一家。",
           "words": [
-            "丽娜|li4 na4",
-            "我|wo3",
-            "在|zai4",
+            "学校|xue2 xiao4",
+            "前|qian2",
+            "边|bian1",
+            "有|you3",
+            "一|yi1",
+            "家|jia1",
             "书店|shu1 dian4",
-            "等|deng3",
-            "你|ni3",
-            "书店|shu1 dian4",
-            "在|zai4",
-            "超市|chao1 shi4",
             "后|hou4",
-            "边|bian1"
+            "边|bian1",
+            "也|ye3",
+            "有|you3",
+            "一|yi1",
+            "家|jia1"
           ],
-          "spoken": "li4 na4 , wo3/zai4/shu1 dian4/deng2/ni3 . shu1 dian4/zai4/chao1 shi4/hou4/bian5 .",
-          "de": "Lena, ich warte in der Buchhandlung auf dich. Sie ist hinter dem Supermarkt.",
-          "lit": "Lena, ich warte in der Buchhandlung auf dich. Die Buchhandlung ist hinter dem Supermarkt.",
-          "note": "Eine Nachricht von Xinyi."
+          "spoken": "xue2 xiao4/qian2/bian5/you3/yi4/jia1/shu1 dian4 , hou4/bian5/ye2/you3/yi4/jia1 .",
+          "de": "Vor der Uni gibt es eine Buchhandlung, und dahinter gibt es auch eine.",
+          "lit": "Vorne an der Schule gibt es eine Buchhandlung, hinten gibt es auch eine."
         },
         {
           "id": "h1-st03-02",
-          "zh": "丽娜在超市后边，那儿没有书店，有一家饭店。",
+          "zh": "丽娜在书店等欣怡。",
           "words": [
             "丽娜|li4 na4",
             "在|zai4",
-            "超市|chao1 shi4",
-            "后|hou4",
-            "边|bian1",
-            "那儿|na4 r5",
-            "没有|mei2 you3",
             "书店|shu1 dian4",
-            "有|you3",
-            "一|yi1",
-            "家|jia1",
-            "饭店|fan4 dian4"
+            "等|deng3",
+            "欣怡|xin1 yi2"
           ],
-          "spoken": "li4 na4/zai4/chao1 shi4/hou4/bian5 , na4 r5/mei2 you3/shu1 dian4 , you3/yi4/jia1/fan4 dian4 .",
-          "de": "Lena ist hinter dem Supermarkt. Aber dort ist keine Buchhandlung, sondern ein Restaurant.",
-          "lit": "Lena ist hinter dem Supermarkt, dort gibt es keine Buchhandlung, es gibt ein Restaurant."
+          "spoken": "li4 na4/zai4/shu1 dian4/deng3/xin1 yi2 .",
+          "de": "Lena wartet in der Buchhandlung auf Xinyi."
         },
         {
           "id": "h1-st03-03",
-          "who": "lena",
-          "zh": "先生，请问，书店在超市后边吗？",
+          "zh": "欣怡也在书店等丽娜。",
           "words": [
-            "先生|xian1 sheng5",
-            "请问|qing3 wen4",
-            "书店|shu1 dian4",
+            "欣怡|xin1 yi2",
+            "也|ye3",
             "在|zai4",
-            "超市|chao1 shi4",
-            "后|hou4",
-            "边|bian1",
-            "吗|ma5"
+            "书店|shu1 dian4",
+            "等|deng3",
+            "丽娜|li4 na4"
           ],
-          "spoken": "xian1 sheng5 , qing3 wen4 , shu1 dian4/zai4/chao1 shi4/hou4/bian5/ma5 ?",
-          "de": "Entschuldigung, ist die Buchhandlung hinter dem Supermarkt?",
-          "lit": "Herr, darf ich fragen, ist die Buchhandlung hinter dem Supermarkt?"
+          "spoken": "xin1 yi2/ye3/zai4/shu1 dian4/deng3/li4 na4 .",
+          "de": "Auch Xinyi wartet in der Buchhandlung auf Lena."
         },
         {
           "id": "h1-st03-04",
-          "who": "xiansheng",
-          "zh": "书店？这儿有两家超市。书店在那家超市后边。",
-          "words": [
-            "书店|shu1 dian4",
-            "这儿|zhe4 r5",
-            "有|you3",
-            "两|liang3",
-            "家|jia1",
-            "超市|chao1 shi4",
-            "书店|shu1 dian4",
-            "在|zai4",
-            "那|na4",
-            "家|jia1",
-            "超市|chao1 shi4",
-            "后|hou4",
-            "边|bian1"
-          ],
-          "spoken": "shu1 dian4 ? zhe4 r5/you2/liang3/jia1/chao1 shi4 . shu1 dian4/zai4/na4/jia1/chao1 shi4/hou4/bian5 .",
-          "de": "Die Buchhandlung? Hier gibt es zwei Supermärkte. Die Buchhandlung ist hinter dem anderen.",
-          "lit": "… Die Buchhandlung ist hinter jenem Supermarkt."
-        },
-        {
-          "id": "h1-st03-05",
-          "who": "lena",
-          "zh": "那家超市在哪儿？",
-          "words": [
-            "那|na4",
-            "家|jia1",
-            "超市|chao1 shi4",
-            "在|zai4",
-            "哪儿|na3 r5"
-          ],
-          "spoken": "na4/jia1/chao1 shi4/zai4/na3 r5 ?",
-          "de": "Und wo ist der andere Supermarkt?",
-          "lit": "Jener Supermarkt ist wo?"
-        },
-        {
-          "id": "h1-st03-06",
-          "who": "xiansheng",
-          "zh": "在那边，在电影院前边。",
-          "words": [
-            "在|zai4",
-            "那边|na4 bian1",
-            "在|zai4",
-            "电影院|dian4 ying3 yuan4",
-            "前|qian2",
-            "边|bian1"
-          ],
-          "spoken": "zai4/na4 bian1 , zai4/dian4 ying3 yuan4/qian2/bian5 .",
-          "de": "Da drüben, vor dem Kino."
-        },
-        {
-          "id": "h1-st03-07",
-          "who": "lena",
-          "zh": "谢谢您！",
-          "words": [
-            "谢谢|xie4 xie5",
-            "您|nin2"
-          ],
-          "spoken": "xie4 xie5/nin2 !",
-          "de": "Vielen Dank!"
-        },
-        {
-          "id": "h1-st03-08",
-          "zh": "那家超市后边有一家书店。书店不大，书很多。",
-          "words": [
-            "那|na4",
-            "家|jia1",
-            "超市|chao1 shi4",
-            "后|hou4",
-            "边|bian1",
-            "有|you3",
-            "一|yi1",
-            "家|jia1",
-            "书店|shu1 dian4",
-            "书店|shu1 dian4",
-            "不|bu4",
-            "大|da4",
-            "书|shu1",
-            "很|hen3",
-            "多|duo1"
-          ],
-          "spoken": "na4/jia1/chao1 shi4/hou4/bian5/you3/yi4/jia1/shu1 dian4 . shu1 dian4/bu2/da4 , shu1/hen3/duo1 .",
-          "de": "Hinter dem anderen Supermarkt ist eine Buchhandlung. Sie ist nicht groß, aber es gibt viele Bücher.",
-          "lit": "… Die Buchhandlung ist nicht groß, die Bücher sind viele."
-        },
-        {
-          "id": "h1-st03-09",
-          "zh": "丽娜在书店里。欣怡呢？",
+          "zh": "丽娜在前边，欣怡在后边！",
           "words": [
             "丽娜|li4 na4",
             "在|zai4",
-            "书店|shu1 dian4",
-            "里|li3",
+            "前|qian2",
+            "边|bian1",
             "欣怡|xin1 yi2",
-            "呢|ne5"
-          ],
-          "spoken": "li4 na4/zai4/shu1 dian4/li5 . xin1 yi2/ne5 ?",
-          "de": "Lena ist in der Buchhandlung. Aber wo ist Xinyi?"
-        },
-        {
-          "id": "h1-st03-10",
-          "who": "lena",
-          "zh": "欣怡，你在哪儿？",
-          "words": [
-            "欣怡|xin1 yi2",
-            "你|ni3",
             "在|zai4",
-            "哪儿|na3 r5"
-          ],
-          "spoken": "xin1 yi2 , ni3/zai4/na3 r5 ?",
-          "de": "Xinyi, wo bist du?"
-        },
-        {
-          "id": "h1-st03-11",
-          "who": "xinyi",
-          "zh": "我在这儿，在你后边！",
-          "words": [
-            "我|wo3",
-            "在|zai4",
-            "这儿|zhe4 r5",
-            "在|zai4",
-            "你|ni3",
             "后|hou4",
             "边|bian1"
           ],
-          "spoken": "wo3/zai4/zhe4 r5 , zai4/ni3/hou4/bian5 !",
-          "de": "Hier bin ich, hinter dir!"
-        },
-        {
-          "id": "h1-st03-12",
-          "who": "lena",
-          "zh": "这儿有两家超市！",
-          "words": [
-            "这儿|zhe4 r5",
-            "有|you3",
-            "两|liang3",
-            "家|jia1",
-            "超市|chao1 shi4"
-          ],
-          "spoken": "zhe4 r5/you2/liang3/jia1/chao1 shi4 !",
-          "de": "Hier gibt es zwei Supermärkte!"
-        },
-        {
-          "id": "h1-st03-13",
-          "who": "xinyi",
-          "zh": "两家？是吗？对不起！",
-          "words": [
-            "两|liang3",
-            "家|jia1",
-            "是|shi4",
-            "吗|ma5",
-            "对不起|dui4 bu5 qi3"
-          ],
-          "spoken": "liang3/jia1 ? shi4/ma5 ? dui4 bu5 qi3 !",
-          "de": "Zwei? Echt? Tut mir leid!",
-          "lit": "Zwei? Ist das so? Entschuldigung!"
+          "spoken": "li4 na4/zai4/qian2/bian5 , xin1 yi2/zai4/hou4/bian5 !",
+          "de": "Lena wartet vorne, Xinyi hinten!",
+          "lit": "Lena ist vorne, Xinyi ist hinten!"
         }
       ],
       "questions": [
         {
-          "at": "h1-st03-02",
-          "q": "Was ist hinter dem ersten Supermarkt?",
+          "q": "Wie viele Buchhandlungen gibt es an der Uni?",
           "options": [
-            "ein Restaurant",
-            "eine Buchhandlung",
-            "ein Kino"
+            "zwei",
+            "eine",
+            "drei"
           ],
           "answer": 0
         },
         {
-          "at": "h1-st03-06",
-          "q": "Wo ist der zweite Supermarkt?",
+          "q": "Wo wartet Xinyi?",
           "options": [
-            "vor dem Kino",
-            "hinter dem Kino",
-            "hinter dem Restaurant"
-          ],
-          "answer": 0
-        },
-        {
-          "at": "h1-st03-11",
-          "q": "Wo ist Xinyi, als Lena sie ruft?",
-          "options": [
-            "direkt hinter Lena",
-            "vor der Buchhandlung",
-            "im Restaurant"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Warum findet Lena die Buchhandlung nicht gleich?",
-          "options": [
-            "Es gibt zwei Supermärkte.",
-            "Die Buchhandlung ist sehr klein.",
-            "Xinyi wartet im Kino."
+            "in der Buchhandlung hinter der Uni",
+            "in der Buchhandlung vor der Uni",
+            "zu Hause"
           ],
           "answer": 0
         }
@@ -843,30 +304,44 @@
     },
     {
       "id": "h1-st04",
-      "title": "Jiaozi oder Hamburger?",
-      "scene": "Abendessen bei Xinyis Familie. Es gibt Jiaozi, aber Xinyis kleiner Bruder will etwas anderes.",
-      "speakers": {
-        "mama": {
-          "name": "妈妈",
-          "de": "Xinyis Mutter"
-        },
-        "lena": {
-          "name": "丽娜",
-          "de": "Lena"
-        },
-        "didi": {
-          "name": "弟弟",
-          "de": "Xinyis kleiner Bruder"
-        },
-        "xinyi": {
-          "name": "欣怡",
-          "de": "Xinyi"
-        }
-      },
+      "title": "Jiaozi statt Hamburger",
+      "scene": "Lena kommt aus Hamburg, isst aber am liebsten Jiaozi, am besten bei Xinyis Mutter.",
+      "speakers": {},
       "lines": [
         {
           "id": "h1-st04-01",
-          "zh": "晚上，丽娜在欣怡家吃饭。晚饭吃饺子。",
+          "zh": "丽娜是汉堡人。",
+          "words": [
+            "丽娜|li4 na4",
+            "是|shi4",
+            "汉堡|han4 bao3",
+            "人|ren2"
+          ],
+          "spoken": "li4 na4/shi4/han4 bao3/ren2 .",
+          "de": "Lena ist Hamburgerin.",
+          "lit": "Lena ist ein Hamburg-Mensch.",
+          "note": "汉堡 ist die Stadt Hamburg und auch das Wort für Hamburger."
+        },
+        {
+          "id": "h1-st04-02",
+          "zh": "她不喜欢吃汉堡，她喜欢吃饺子。",
+          "words": [
+            "她|ta1",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "汉堡|han4 bao3",
+            "她|ta1",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "饺子|jiao3 zi5"
+          ],
+          "spoken": "ta1/bu4/xi3 huan5/chi1/han4 bao3 , ta1/xi3 huan5/chi1/jiao3 zi5 .",
+          "de": "Hamburger isst sie nicht gern, sie isst gern Jiaozi."
+        },
+        {
+          "id": "h1-st04-03",
+          "zh": "晚上，丽娜在欣怡家吃饭。",
           "words": [
             "晚上|wan3 shang5",
             "丽娜|li4 na4",
@@ -874,230 +349,60 @@
             "欣怡|xin1 yi2",
             "家|jia1",
             "吃|chi1",
-            "饭|fan4",
-            "晚饭|wan3 fan4",
-            "吃|chi1",
-            "饺子|jiao3 zi5"
+            "饭|fan4"
           ],
-          "spoken": "wan3 shang5 , li4 na4/zai4/xin1 yi2/jia1/chi1/fan4 . wan3 fan4/chi1/jiao3 zi5 .",
-          "de": "Am Abend isst Lena bei Xinyis Familie. Es gibt Jiaozi.",
-          "lit": "Abends isst Lena in Xinyis Zuhause. Zum Abendessen isst man Jiaozi."
-        },
-        {
-          "id": "h1-st04-02",
-          "who": "mama",
-          "zh": "丽娜，请吃饺子！",
-          "words": [
-            "丽娜|li4 na4",
-            "请|qing3",
-            "吃|chi1",
-            "饺子|jiao3 zi5"
-          ],
-          "spoken": "li4 na4 , qing3/chi1/jiao3 zi5 !",
-          "de": "Lena, nimm dir doch Jiaozi!",
-          "lit": "Lena, bitte iss Jiaozi!"
-        },
-        {
-          "id": "h1-st04-03",
-          "who": "lena",
-          "zh": "谢谢！真好吃！",
-          "words": [
-            "谢谢|xie4 xie5",
-            "真|zhen1",
-            "好吃|hao3 chi1"
-          ],
-          "spoken": "xie4 xie5 ! zhen1/hao3 chi1 !",
-          "de": "Danke! Die sind echt lecker!"
+          "spoken": "wan3 shang5 , li4 na4/zai4/xin1 yi2/jia1/chi1/fan4 .",
+          "de": "Am Abend isst Lena bei Xinyis Familie.",
+          "lit": "Abends isst Lena in Xinyis Zuhause."
         },
         {
           "id": "h1-st04-04",
-          "who": "didi",
-          "zh": "妈妈，我不想吃饺子。我想吃汉堡！",
+          "zh": "欣怡的妈妈做饺子。",
           "words": [
+            "欣怡|xin1 yi2",
+            "的|de5",
             "妈妈|ma1 ma5",
-            "我|wo3",
-            "不|bu4",
-            "想|xiang3",
-            "吃|chi1",
-            "饺子|jiao3 zi5",
-            "我|wo3",
-            "想|xiang3",
-            "吃|chi1",
-            "汉堡|han4 bao3"
+            "做|zuo4",
+            "饺子|jiao3 zi5"
           ],
-          "spoken": "ma1 ma5 , wo3/bu4/xiang3/chi1/jiao3 zi5 . wo2/xiang3/chi1/han4 bao3 !",
-          "de": "Mama, ich will keine Jiaozi. Ich will einen Hamburger!",
-          "lit": "Mama, ich möchte nicht Jiaozi essen. Ich möchte Hamburger essen!",
-          "note": "汉堡 heißt „Hamburger“ und ist auch der Name der Stadt Hamburg."
+          "spoken": "xin1 yi2/de5/ma1 ma5/zuo4/jiao3 zi5 .",
+          "de": "Xinyis Mutter macht Jiaozi."
         },
         {
           "id": "h1-st04-05",
-          "who": "mama",
-          "zh": "汉堡？我们家没有汉堡。",
+          "zh": "饺子太好吃了，丽娜还想吃！",
           "words": [
-            "汉堡|han4 bao3",
-            "我们|wo3 men5",
-            "家|jia1",
-            "没有|mei2 you3",
-            "汉堡|han4 bao3"
-          ],
-          "spoken": "han4 bao3 ? wo3 men5/jia1/mei2 you3/han4 bao3 .",
-          "de": "Hamburger? Die haben wir nicht.",
-          "lit": "Hamburger? Unser Zuhause hat keine Hamburger."
-        },
-        {
-          "id": "h1-st04-06",
-          "who": "lena",
-          "zh": "我家在汉堡！",
-          "words": [
-            "我|wo3",
-            "家|jia1",
-            "在|zai4",
-            "汉堡|han4 bao3"
-          ],
-          "spoken": "wo3/jia1/zai4/han4 bao3 !",
-          "de": "Mein Zuhause ist in Hamburg!"
-        },
-        {
-          "id": "h1-st04-07",
-          "who": "didi",
-          "zh": "什么？你家在汉堡里？",
-          "words": [
-            "什么|shen2 me5",
-            "你|ni3",
-            "家|jia1",
-            "在|zai4",
-            "汉堡|han4 bao3",
-            "里|li3"
-          ],
-          "spoken": "shen2 me5 ? ni3/jia1/zai4/han4 bao2/li3 ?",
-          "de": "Was? Dein Zuhause ist in einem Hamburger?",
-          "lit": "Was? Dein Zuhause ist im Hamburger drin?"
-        },
-        {
-          "id": "h1-st04-08",
-          "who": "xinyi",
-          "zh": "弟弟，汉堡在德国！丽娜是汉堡人。",
-          "words": [
-            "弟弟|di4 di5",
-            "汉堡|han4 bao3",
-            "在|zai4",
-            "德国|de2 guo2",
-            "丽娜|li4 na4",
-            "是|shi4",
-            "汉堡|han4 bao3",
-            "人|ren2"
-          ],
-          "spoken": "di4 di5 , han4 bao3/zai4/de2 guo2 ! li4 na4/shi4/han4 bao3/ren2 .",
-          "de": "Kleiner, Hamburg ist in Deutschland! Lena ist Hamburgerin.",
-          "lit": "Kleiner Bruder, Hamburg ist in Deutschland! Lena ist ein Hamburg-Mensch."
-        },
-        {
-          "id": "h1-st04-09",
-          "who": "didi",
-          "zh": "汉堡人喜欢吃汉堡吗？",
-          "words": [
-            "汉堡|han4 bao3",
-            "人|ren2",
-            "喜欢|xi3 huan5",
-            "吃|chi1",
-            "汉堡|han4 bao3",
-            "吗|ma5"
-          ],
-          "spoken": "han4 bao3/ren2/xi3 huan5/chi1/han4 bao3/ma5 ?",
-          "de": "Essen Hamburger gern Hamburger?",
-          "lit": "Hamburg-Menschen essen gern Hamburger?"
-        },
-        {
-          "id": "h1-st04-10",
-          "who": "lena",
-          "zh": "我不喜欢吃汉堡。我非常喜欢吃饺子！",
-          "words": [
-            "我|wo3",
-            "不|bu4",
-            "喜欢|xi3 huan5",
-            "吃|chi1",
-            "汉堡|han4 bao3",
-            "我|wo3",
-            "非常|fei1 chang2",
-            "喜欢|xi3 huan5",
-            "吃|chi1",
-            "饺子|jiao3 zi5"
-          ],
-          "spoken": "wo3/bu4/xi3 huan5/chi1/han4 bao3 . wo3/fei1 chang2/xi3 huan5/chi1/jiao3 zi5 !",
-          "de": "Ich esse nicht gern Hamburger. Ich esse total gern Jiaozi!"
-        },
-        {
-          "id": "h1-st04-11",
-          "zh": "弟弟也吃饺子。",
-          "words": [
-            "弟弟|di4 di5",
-            "也|ye3",
-            "吃|chi1",
-            "饺子|jiao3 zi5"
-          ],
-          "spoken": "di4 di5/ye3/chi1/jiao3 zi5 .",
-          "de": "Da isst der kleine Bruder auch Jiaozi.",
-          "lit": "Der kleine Bruder isst auch Jiaozi."
-        },
-        {
-          "id": "h1-st04-12",
-          "who": "didi",
-          "zh": "妈妈，饺子真好吃！我还要！",
-          "words": [
-            "妈妈|ma1 ma5",
             "饺子|jiao3 zi5",
-            "真|zhen1",
-            "好吃|hao3 chi1",
-            "我|wo3",
-            "还|hai2",
-            "要|yao4"
-          ],
-          "spoken": "ma1 ma5 , jiao3 zi5/zhen1/hao3 chi1 ! wo3/hai2/yao4 !",
-          "de": "Mama, die Jiaozi sind echt lecker! Ich will noch mehr!",
-          "lit": "Mama, Jiaozi echt lecker! Ich will noch!"
-        },
-        {
-          "id": "h1-st04-13",
-          "who": "mama",
-          "zh": "太好了！",
-          "words": [
             "太|tai4",
-            "好|hao3",
-            "了|le5"
+            "好吃|hao3 chi1",
+            "了|le5",
+            "丽娜|li4 na4",
+            "还|hai2",
+            "想|xiang3",
+            "吃|chi1"
           ],
-          "spoken": "tai4/hao3/le5 !",
-          "de": "Super!",
-          "lit": "Zu gut!"
+          "spoken": "jiao3 zi5/tai4/hao3 chi1/le5 , li4 na4/hai2/xiang3/chi1 !",
+          "de": "Die Jiaozi sind so lecker, Lena möchte noch mehr!",
+          "lit": "Die Jiaozi sind zu lecker, Lena möchte noch essen!",
+          "note": "太 … 了 heißt bei Lob „so, echt“, bei Kritik „zu“ (太贵了 „zu teuer“)."
         }
       ],
       "questions": [
         {
-          "at": "h1-st04-04",
-          "q": "Was möchte der kleine Bruder essen?",
+          "q": "Was isst Lena lieber?",
           "options": [
-            "einen Hamburger",
             "Jiaozi",
-            "Nudeln"
+            "Hamburger",
+            "beides gleich gern"
           ],
           "answer": 0
         },
         {
-          "at": "h1-st04-08",
-          "q": "Was meint Lena mit „我家在汉堡“?",
+          "q": "Wie findet Lena die Jiaozi von Xinyis Mutter?",
           "options": [
-            "Ihre Familie wohnt in der Stadt Hamburg.",
-            "Sie hat zu Hause Hamburger.",
-            "Sie isst gern Hamburger."
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Was isst der kleine Bruder am Ende?",
-          "options": [
-            "Jiaozi",
-            "einen Hamburger",
-            "Reis"
+            "Sehr lecker, sie möchte noch mehr.",
+            "Nicht so gut.",
+            "Sie isst lieber einen Hamburger."
           ],
           "answer": 0
         }
@@ -1109,51 +414,50 @@
     },
     {
       "id": "h1-st05",
-      "title": "Ein früher Anruf",
-      "scene": "Ein früher Morgen: Lena will zum Unterricht. Aber wo sind die anderen?",
-      "speakers": {
-        "lena": {
-          "name": "丽娜",
-          "de": "Lena"
-        },
-        "xinyi": {
-          "name": "欣怡",
-          "de": "Xinyi"
-        }
-      },
+      "title": "Niemand da",
+      "scene": "Lena ist pünktlich zum Unterricht. Nur die anderen kommen nicht.",
+      "speakers": {},
       "lines": [
         {
           "id": "h1-st05-01",
-          "zh": "早上七点，丽娜起床。星期五她八点有课。",
+          "zh": "丽娜星期五八点有课。",
           "words": [
-            "早上|zao3 shang5",
-            "七|qi1",
-            "点|dian3",
             "丽娜|li4 na4",
-            "起床|qi3 chuang2",
             "星期|xing1 qi1",
             "五|wu3",
-            "她|ta1",
             "八|ba1",
             "点|dian3",
             "有|you3",
             "课|ke4"
           ],
-          "spoken": "zao3 shang5/qi1/dian3 , li4 na4/qi3 chuang2 . xing1 qi1/wu3/ta1/ba1/dian2/you3/ke4 .",
-          "de": "Morgens um sieben steht Lena auf. Freitags hat sie um acht Unterricht.",
-          "lit": "Morgens sieben Uhr, Lena steht auf. Freitag hat sie um acht Uhr Unterricht."
+          "spoken": "li4 na4/xing1 qi1/wu3/ba1/dian2/you3/ke4 .",
+          "de": "Freitags hat Lena um acht Unterricht.",
+          "lit": "Lena hat Freitag um acht Uhr Unterricht."
         },
         {
           "id": "h1-st05-02",
-          "zh": "七点五十，丽娜去上课。八点十分，王老师不在，同学们也不在。",
+          "zh": "今天她七点起床，七点五十去上课。",
           "words": [
+            "今天|jin1 tian1",
+            "她|ta1",
+            "七|qi1",
+            "点|dian3",
+            "起床|qi3 chuang2",
             "七|qi1",
             "点|dian3",
             "五|wu3",
             "十|shi2",
-            "丽娜|li4 na4",
             "去|qu4",
-            "上课|shang4 ke4",
+            "上课|shang4 ke4"
+          ],
+          "spoken": "jin1 tian1/ta1/qi1/dian2/qi3 chuang2 , qi1/dian2/wu3/shi2/qu4/shang4 ke4 .",
+          "de": "Heute steht sie um sieben auf und geht um zehn vor acht zum Unterricht.",
+          "lit": "Heute steht sie um sieben Uhr auf, geht um sieben Uhr fünfzig zum Unterricht."
+        },
+        {
+          "id": "h1-st05-03",
+          "zh": "八点十分，王老师不在，同学们也不在。",
+          "words": [
             "八|ba1",
             "点|dian3",
             "十|shi2",
@@ -1168,170 +472,38 @@
             "不|bu4",
             "在|zai4"
           ],
-          "spoken": "qi1/dian2/wu3/shi2 , li4 na4/qu4/shang4 ke4 . ba1/dian3/shi2/fen1 , wang2/lao3 shi1/bu2/zai4 , tong2 xue2/men5/ye3/bu2/zai4 .",
-          "de": "Um zehn vor acht geht Lena zum Unterricht. Um zehn nach acht ist Herr Wang nicht da, die anderen auch nicht.",
-          "lit": "Sieben Uhr fünfzig, Lena geht zum Unterricht. Acht Uhr zehn, Lehrer Wang ist nicht da, die Mitstudierenden auch nicht."
-        },
-        {
-          "id": "h1-st05-03",
-          "who": "lena",
-          "zh": "人呢？",
-          "words": [
-            "人|ren2",
-            "呢|ne5"
-          ],
-          "spoken": "ren2/ne5 ?",
-          "de": "Wo sind denn alle?",
-          "lit": "Und die Leute?"
+          "spoken": "ba1/dian3/shi2/fen1 , wang2/lao3 shi1/bu2/zai4 , tong2 xue2/men5/ye3/bu2/zai4 .",
+          "de": "Um zehn nach acht ist Herr Wang nicht da, und die anderen auch nicht.",
+          "lit": "Acht Uhr zehn, Lehrer Wang ist nicht da, die Mitstudierenden sind auch nicht da."
         },
         {
           "id": "h1-st05-04",
-          "who": "lena",
-          "zh": "欣怡，你好！你现在在哪儿？",
+          "zh": "今天是星期六！",
           "words": [
-            "欣怡|xin1 yi2",
-            "你好|ni3 hao3",
-            "你|ni3",
-            "现在|xian4 zai4",
-            "在|zai4",
-            "哪儿|na3 r5"
-          ],
-          "spoken": "xin1 yi2 , ni2 hao3 ! ni3/xian4 zai4/zai4/na3 r5 ?",
-          "de": "Hallo Xinyi! Wo bist du gerade?",
-          "note": "Lena ruft Xinyi an."
-        },
-        {
-          "id": "h1-st05-05",
-          "who": "xinyi",
-          "zh": "我在家睡觉。现在几点？",
-          "words": [
-            "我|wo3",
-            "在|zai4",
-            "家|jia1",
-            "睡觉|shui4 jiao4",
-            "现在|xian4 zai4",
-            "几|ji3",
-            "点|dian3"
-          ],
-          "spoken": "wo3/zai4/jia1/shui4 jiao4 . xian4 zai4/ji2/dian3 ?",
-          "de": "Ich bin zu Hause und schlafe. Wie spät ist es?",
-          "lit": "Ich schlafe zu Hause. Jetzt wie viel Uhr?"
-        },
-        {
-          "id": "h1-st05-06",
-          "who": "lena",
-          "zh": "八点十分。我在学校，八点有课，王老师不在！",
-          "words": [
-            "八|ba1",
-            "点|dian3",
-            "十|shi2",
-            "分|fen1",
-            "我|wo3",
-            "在|zai4",
-            "学校|xue2 xiao4",
-            "八|ba1",
-            "点|dian3",
-            "有|you3",
-            "课|ke4",
-            "王|wang2",
-            "老师|lao3 shi1",
-            "不|bu4",
-            "在|zai4"
-          ],
-          "spoken": "ba1/dian3/shi2/fen1 . wo3/zai4/xue2 xiao4 , ba1/dian2/you3/ke4 , wang2/lao3 shi1/bu2/zai4 !",
-          "de": "Zehn nach acht. Ich bin an der Uni. Um acht ist Unterricht, aber Herr Wang ist nicht da!"
-        },
-        {
-          "id": "h1-st05-07",
-          "who": "xinyi",
-          "zh": "八点十分？太早了！丽娜，今天星期六！",
-          "words": [
-            "八|ba1",
-            "点|dian3",
-            "十|shi2",
-            "分|fen1",
-            "太|tai4",
-            "早|zao3",
-            "了|le5",
-            "丽娜|li4 na4",
             "今天|jin1 tian1",
+            "是|shi4",
             "星期|xing1 qi1",
             "六|liu4"
           ],
-          "spoken": "ba1/dian3/shi2/fen1 ? tai4/zao3/le5 ! li4 na4 , jin1 tian1/xing1 qi1/liu4 !",
-          "de": "Zehn nach acht? Viel zu früh! Lena, heute ist Samstag!",
-          "lit": "Acht Uhr zehn? Zu früh! Lena, heute ist Samstag!"
+          "spoken": "jin1 tian1/shi4/xing1 qi1/liu4 !",
+          "de": "Heute ist Samstag!"
         },
         {
-          "id": "h1-st05-08",
-          "who": "lena",
-          "zh": "星期六？今天不是星期五吗？",
+          "id": "h1-st05-05",
+          "zh": "丽娜回房间睡觉。",
           "words": [
-            "星期|xing1 qi1",
-            "六|liu4",
-            "今天|jin1 tian1",
-            "不|bu4",
-            "是|shi4",
-            "星期|xing1 qi1",
-            "五|wu3",
-            "吗|ma5"
-          ],
-          "spoken": "xing1 qi1/liu4 ? jin1 tian1/bu2/shi4/xing1 qi1/wu3/ma5 ?",
-          "de": "Samstag? Ist heute nicht Freitag?"
-        },
-        {
-          "id": "h1-st05-09",
-          "who": "xinyi",
-          "zh": "不是。今天星期六，没有课。",
-          "words": [
-            "不|bu4",
-            "是|shi4",
-            "今天|jin1 tian1",
-            "星期|xing1 qi1",
-            "六|liu4",
-            "没有|mei2 you3",
-            "课|ke4"
-          ],
-          "spoken": "bu2/shi4 . jin1 tian1/xing1 qi1/liu4 , mei2 you3/ke4 .",
-          "de": "Nein. Heute ist Samstag, da ist kein Unterricht."
-        },
-        {
-          "id": "h1-st05-10",
-          "who": "lena",
-          "zh": "没有课？太好了！我回房间睡觉！",
-          "words": [
-            "没有|mei2 you3",
-            "课|ke4",
-            "太|tai4",
-            "好|hao3",
-            "了|le5",
-            "我|wo3",
+            "丽娜|li4 na4",
             "回|hui2",
             "房间|fang2 jian1",
             "睡觉|shui4 jiao4"
           ],
-          "spoken": "mei2 you3/ke4 ? tai4/hao3/le5 ! wo3/hui2/fang2 jian1/shui4 jiao4 !",
-          "de": "Kein Unterricht? Super! Ich gehe zurück in mein Zimmer und schlafe!"
-        },
-        {
-          "id": "h1-st05-11",
-          "who": "xinyi",
-          "zh": "我也去睡觉！再见！",
-          "words": [
-            "我|wo3",
-            "也|ye3",
-            "去|qu4",
-            "睡觉|shui4 jiao4",
-            "再见|zai4 jian4"
-          ],
-          "spoken": "wo2/ye3/qu4/shui4 jiao4 ! zai4 jian4 !",
-          "de": "Ich schlafe auch weiter! Tschüss!",
-          "lit": "Ich gehe auch schlafen! Tschüss!"
+          "spoken": "li4 na4/hui2/fang2 jian1/shui4 jiao4 .",
+          "de": "Lena geht zurück in ihr Zimmer und schläft weiter.",
+          "lit": "Lena kehrt ins Zimmer zurück und schläft."
         }
       ],
       "questions": [
         {
-          "at": "h1-st05-01",
           "q": "Wann hat Lena freitags Unterricht?",
           "options": [
             "um acht",
@@ -1341,31 +513,11 @@
           "answer": 0
         },
         {
-          "at": "h1-st05-05",
-          "q": "Was macht Xinyi gerade?",
+          "q": "Warum sind Herr Wang und die anderen nicht da?",
           "options": [
-            "Sie schläft zu Hause.",
-            "Sie ist im Unterricht.",
-            "Sie frühstückt."
-          ],
-          "answer": 0
-        },
-        {
-          "at": "h1-st05-09",
-          "q": "Welcher Tag ist heute?",
-          "options": [
-            "Samstag",
-            "Freitag",
-            "Sonntag"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Was macht Lena jetzt?",
-          "options": [
-            "Sie geht zurück in ihr Zimmer und schläft.",
-            "Sie wartet auf Herrn Wang.",
-            "Sie geht zu Xinyi nach Hause."
+            "Heute ist Samstag.",
+            "Der Unterricht ist später.",
+            "Herr Wang ist krank."
           ],
           "answer": 0
         }
@@ -1377,327 +529,108 @@
     },
     {
       "id": "h1-st06",
-      "title": "Zweimal Katze",
-      "scene": "Lena und Xinyi sind in einem kleinen Kleidergeschäft. Lena hat etwas Schönes entdeckt.",
-      "speakers": {
-        "lena": {
-          "name": "丽娜",
-          "de": "Lena"
-        },
-        "xinyi": {
-          "name": "欣怡",
-          "de": "Xinyi"
-        },
-        "maijia": {
-          "name": "卖衣服的",
-          "de": "der Verkäufer"
-        }
-      },
+      "title": "Hund, Katze, Bruder",
+      "scene": "Wer hat welches Tier? Ein Blick auf Lena und ihre Freunde.",
+      "speakers": {},
       "lines": [
         {
           "id": "h1-st06-01",
-          "zh": "星期六，丽娜和欣怡去买东西。",
+          "zh": "丽娜家有一只狗，它很小。",
           "words": [
-            "星期|xing1 qi1",
-            "六|liu4",
             "丽娜|li4 na4",
-            "和|he2",
-            "欣怡|xin1 yi2",
-            "去|qu4",
-            "买|mai3",
-            "东西|dong1 xi5"
+            "家|jia1",
+            "有|you3",
+            "一|yi1",
+            "只|zhi1",
+            "狗|gou3",
+            "它|ta1",
+            "很|hen3",
+            "小|xiao3"
           ],
-          "spoken": "xing1 qi1/liu4 , li4 na4/he2/xin1 yi2/qu4/mai3/dong1 xi5 .",
-          "de": "Am Samstag gehen Lena und Xinyi einkaufen."
+          "spoken": "li4 na4/jia1/you3/yi4/zhi1/gou3 , ta1/hen2/xiao3 .",
+          "de": "Lenas Familie hat einen Hund, er ist klein."
         },
         {
           "id": "h1-st06-02",
-          "zh": "这家小店卖衣服。有的衣服很贵，有的很便宜。",
+          "zh": "保罗也有一只狗，它非常大。",
           "words": [
-            "这|zhe4",
-            "家|jia1",
-            "小|xiao3",
-            "店|dian4",
-            "卖|mai4",
-            "衣服|yi1 fu5",
-            "有的|you3 de5",
-            "衣服|yi1 fu5",
-            "很|hen3",
-            "贵|gui4",
-            "有的|you3 de5",
-            "很|hen3",
-            "便宜|pian2 yi5"
+            "保罗|bao3 luo2",
+            "也|ye3",
+            "有|you3",
+            "一|yi1",
+            "只|zhi1",
+            "狗|gou3",
+            "它|ta1",
+            "非常|fei1 chang2",
+            "大|da4"
           ],
-          "spoken": "zhe4/jia1/xiao3/dian4/mai4/yi1 fu5 . you3 de5/yi1 fu5/hen3/gui4 , you3 de5/hen3/pian2 yi5 .",
-          "de": "Dieser kleine Laden verkauft Kleidung. Manche Sachen sind teuer, manche sind billig."
+          "spoken": "bao3 luo2/ye2/you3/yi4/zhi1/gou3 , ta1/fei1 chang2/da4 .",
+          "de": "Paul hat auch einen Hund, der ist riesig.",
+          "lit": "Paul hat auch einen Hund, er ist außerordentlich groß."
         },
         {
           "id": "h1-st06-03",
-          "who": "lena",
-          "zh": "欣怡，这件衣服真好看！上边有一只猫。",
+          "zh": "浩然没有狗，他有一只猫。",
           "words": [
-            "欣怡|xin1 yi2",
-            "这|zhe4",
-            "件|jian4",
-            "衣服|yi1 fu5",
-            "真|zhen1",
-            "好看|hao3 kan4",
-            "上|shang4",
-            "边|bian1",
+            "浩然|hao4 ran2",
+            "没有|mei2 you3",
+            "狗|gou3",
+            "他|ta1",
             "有|you3",
             "一|yi1",
             "只|zhi1",
             "猫|mao1"
           ],
-          "spoken": "xin1 yi2 , zhe4/jian4/yi1 fu5/zhen1/hao3 kan4 ! shang4/bian5/you3/yi4/zhi1/mao1 .",
-          "de": "Xinyi, das hier ist echt schön! Da ist eine Katze drauf.",
-          "lit": "Xinyi, dieses Kleidungsstück ist echt schön! Oben drauf ist eine Katze."
+          "spoken": "hao4 ran2/mei2 you2/gou3 , ta1/you3/yi4/zhi1/mao1 .",
+          "de": "Haoran hat keinen Hund, er hat eine Katze."
         },
         {
           "id": "h1-st06-04",
-          "who": "xinyi",
-          "zh": "你喜欢猫吗？",
+          "zh": "欣怡呢？她没有狗，也没有猫。",
           "words": [
-            "你|ni3",
-            "喜欢|xi3 huan5",
-            "猫|mao1",
-            "吗|ma5"
+            "欣怡|xin1 yi2",
+            "呢|ne5",
+            "她|ta1",
+            "没有|mei2 you3",
+            "狗|gou3",
+            "也|ye3",
+            "没有|mei2 you3",
+            "猫|mao1"
           ],
-          "spoken": "ni2/xi3 huan5/mao1/ma5 ?",
-          "de": "Magst du Katzen?"
+          "spoken": "xin1 yi2/ne5 ? ta1/mei2 you2/gou3 , ye3/mei2 you3/mao1 .",
+          "de": "Und Xinyi? Sie hat weder einen Hund noch eine Katze.",
+          "lit": "Und Xinyi? Sie hat keinen Hund, hat auch keine Katze."
         },
         {
           "id": "h1-st06-05",
-          "who": "lena",
-          "zh": "我妹妹非常喜欢猫。我想买这件。",
+          "zh": "她有一个弟弟！",
           "words": [
-            "我|wo3",
-            "妹妹|mei4 mei5",
-            "非常|fei1 chang2",
-            "喜欢|xi3 huan5",
-            "猫|mao1",
-            "我|wo3",
-            "想|xiang3",
-            "买|mai3",
-            "这|zhe4",
-            "件|jian4"
-          ],
-          "spoken": "wo3/mei4 mei5/fei1 chang2/xi3 huan5/mao1 . wo2/xiang2/mai3/zhe4/jian4 .",
-          "de": "Meine kleine Schwester liebt Katzen. Ich möchte das hier kaufen.",
-          "lit": "Meine jüngere Schwester mag Katzen außerordentlich. Ich möchte dieses Stück kaufen."
-        },
-        {
-          "id": "h1-st06-06",
-          "who": "lena",
-          "zh": "请问，这件衣服多少钱？",
-          "words": [
-            "请问|qing3 wen4",
-            "这|zhe4",
-            "件|jian4",
-            "衣服|yi1 fu5",
-            "多少|duo1 shao5",
-            "钱|qian2"
-          ],
-          "spoken": "qing3 wen4 , zhe4/jian4/yi1 fu5/duo1 shao5/qian2 ?",
-          "de": "Entschuldigung, wie viel kostet das hier?"
-        },
-        {
-          "id": "h1-st06-07",
-          "who": "maijia",
-          "zh": "三百块。",
-          "words": [
-            "三|san1",
-            "百|bai3",
-            "块|kuai4"
-          ],
-          "spoken": "san1/bai3/kuai4 .",
-          "de": "Dreihundert Yuan."
-        },
-        {
-          "id": "h1-st06-08",
-          "who": "lena",
-          "zh": "三百块？太贵了！",
-          "words": [
-            "三|san1",
-            "百|bai3",
-            "块|kuai4",
-            "太|tai4",
-            "贵|gui4",
-            "了|le5"
-          ],
-          "spoken": "san1/bai3/kuai4 ? tai4/gui4/le5 !",
-          "de": "Dreihundert? Das ist zu teuer!"
-        },
-        {
-          "id": "h1-st06-09",
-          "who": "xinyi",
-          "zh": "一百块！",
-          "words": [
-            "一|yi1",
-            "百|bai3",
-            "块|kuai4"
-          ],
-          "spoken": "yi4/bai3/kuai4 !",
-          "de": "Hundert!",
-          "note": "In kleinen Läden und auf Märkten wird in China oft gehandelt."
-        },
-        {
-          "id": "h1-st06-10",
-          "who": "maijia",
-          "zh": "一百块太少了！两百块。",
-          "words": [
-            "一|yi1",
-            "百|bai3",
-            "块|kuai4",
-            "太|tai4",
-            "少|shao3",
-            "了|le5",
-            "两|liang3",
-            "百|bai3",
-            "块|kuai4"
-          ],
-          "spoken": "yi4/bai3/kuai4/tai4/shao3/le5 ! liang2/bai3/kuai4 .",
-          "de": "Hundert ist zu wenig! Zweihundert."
-        },
-        {
-          "id": "h1-st06-11",
-          "who": "xinyi",
-          "zh": "一百五十块一件，我们买两件！",
-          "words": [
-            "一|yi1",
-            "百|bai3",
-            "五|wu3",
-            "十|shi2",
-            "块|kuai4",
-            "一|yi1",
-            "件|jian4",
-            "我们|wo3 men5",
-            "买|mai3",
-            "两|liang3",
-            "件|jian4"
-          ],
-          "spoken": "yi4/bai2/wu3/shi2/kuai4/yi2/jian4 , wo3 men5/mai2/liang3/jian4 !",
-          "de": "Hundertfünfzig pro Stück, und wir nehmen zwei!",
-          "lit": "Hundertfünfzig Yuan ein Stück, wir kaufen zwei Stück!"
-        },
-        {
-          "id": "h1-st06-12",
-          "who": "maijia",
-          "zh": "两件？好！",
-          "words": [
-            "两|liang3",
-            "件|jian4",
-            "好|hao3"
-          ],
-          "spoken": "liang3/jian4 ? hao3 !",
-          "de": "Zwei? Abgemacht!",
-          "lit": "Zwei Stück? Gut!"
-        },
-        {
-          "id": "h1-st06-13",
-          "who": "lena",
-          "zh": "两件？",
-          "words": [
-            "两|liang3",
-            "件|jian4"
-          ],
-          "spoken": "liang3/jian4 ?",
-          "de": "Zwei?"
-        },
-        {
-          "id": "h1-st06-14",
-          "who": "xinyi",
-          "zh": "一件是你妹妹的，一件是浩然的。他有一只猫！",
-          "words": [
-            "一|yi1",
-            "件|jian4",
-            "是|shi4",
-            "你|ni3",
-            "妹妹|mei4 mei5",
-            "的|de5",
-            "一|yi1",
-            "件|jian4",
-            "是|shi4",
-            "浩然|hao4 ran2",
-            "的|de5",
-            "他|ta1",
+            "她|ta1",
             "有|you3",
             "一|yi1",
-            "只|zhi1",
-            "猫|mao1"
+            "个|ge4",
+            "弟弟|di4 di5"
           ],
-          "spoken": "yi2/jian4/shi4/ni3/mei4 mei5/de5 , yi2/jian4/shi4/hao4 ran2/de5 . ta1/you3/yi4/zhi1/mao1 !",
-          "de": "Eins für deine Schwester, eins für Haoran. Er hat eine Katze!",
-          "lit": "Ein Stück ist das deiner Schwester, ein Stück ist Haorans. Er hat eine Katze!"
-        },
-        {
-          "id": "h1-st06-15",
-          "who": "lena",
-          "zh": "浩然穿这件衣服？",
-          "words": [
-            "浩然|hao4 ran2",
-            "穿|chuan1",
-            "这|zhe4",
-            "件|jian4",
-            "衣服|yi1 fu5"
-          ],
-          "spoken": "hao4 ran2/chuan1/zhe4/jian4/yi1 fu5 ?",
-          "de": "Haoran zieht so etwas an?",
-          "lit": "Haoran trägt dieses Kleidungsstück?"
-        },
-        {
-          "id": "h1-st06-16",
-          "who": "xinyi",
-          "zh": "穿！他很喜欢猫！",
-          "words": [
-            "穿|chuan1",
-            "他|ta1",
-            "很|hen3",
-            "喜欢|xi3 huan5",
-            "猫|mao1"
-          ],
-          "spoken": "chuan1 ! ta1/hen2/xi3 huan5/mao1 !",
-          "de": "Klar! Er liebt Katzen!",
-          "lit": "Trägt er! Er mag Katzen sehr!"
+          "spoken": "ta1/you3/yi2/ge5/di4 di5 !",
+          "de": "Sie hat einen kleinen Bruder!"
         }
       ],
       "questions": [
         {
-          "at": "h1-st06-05",
-          "q": "Für wen möchte Lena das Kleidungsstück kaufen?",
+          "q": "Wessen Hund ist klein?",
           "options": [
-            "für ihre kleine Schwester",
-            "für Xinyi",
-            "für ihren großen Bruder"
+            "der Hund von Lenas Familie",
+            "Pauls Hund",
+            "Haorans Hund"
           ],
           "answer": 0
         },
         {
-          "at": "h1-st06-07",
-          "q": "Wie viel möchte der Verkäufer am Anfang?",
+          "q": "Welches Tier hat Xinyi?",
           "options": [
-            "300 Yuan",
-            "150 Yuan",
-            "200 Yuan"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Wie viel kostet ein Stück am Ende?",
-          "options": [
-            "150 Yuan",
-            "100 Yuan",
-            "200 Yuan",
-            "300 Yuan"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Warum kauft Xinyi zwei Stück?",
-          "options": [
-            "Eins ist für Haoran, er hat eine Katze.",
-            "Eins ist für sie selbst.",
-            "Zwei Stück sind billiger als eins."
+            "keins",
+            "eine Katze",
+            "einen Hund"
           ],
           "answer": 0
         }
@@ -1710,241 +643,113 @@
     {
       "id": "h1-st07",
       "title": "Ein Lied für Regentage",
-      "scene": "Samstag: Lena und Xinyi wollen ins Kino. Doch dann ändert sich das Wetter.",
-      "speakers": {
-        "lena": {
-          "name": "丽娜",
-          "de": "Lena"
-        },
-        "xinyi": {
-          "name": "欣怡",
-          "de": "Xinyi"
-        }
-      },
+      "scene": "Regen am Samstag: Lena und Xinyi bleiben drinnen, und Xinyi singt.",
+      "speakers": {},
       "lines": [
         {
           "id": "h1-st07-01",
-          "zh": "星期六上午，丽娜和欣怡在丽娜的房间里。",
+          "zh": "星期六下午，丽娜和欣怡想去看电影。",
           "words": [
             "星期|xing1 qi1",
             "六|liu4",
-            "上午|shang4 wu3",
+            "下午|xia4 wu3",
             "丽娜|li4 na4",
             "和|he2",
             "欣怡|xin1 yi2",
-            "在|zai4",
-            "丽娜|li4 na4",
-            "的|de5",
-            "房间|fang2 jian1",
-            "里|li3"
+            "想|xiang3",
+            "去|qu4",
+            "看|kan4",
+            "电影|dian4 ying3"
           ],
-          "spoken": "xing1 qi1/liu4/shang4 wu3 , li4 na4/he2/xin1 yi2/zai4/li4 na4/de5/fang2 jian1/li5 .",
-          "de": "Samstagvormittag. Lena und Xinyi sind in Lenas Zimmer."
+          "spoken": "xing1 qi1/liu4/xia4 wu3 , li4 na4/he2/xin1 yi2/xiang3/qu4/kan4/dian4 ying3 .",
+          "de": "Am Samstagnachmittag wollen Lena und Xinyi ins Kino.",
+          "lit": "Samstagnachmittag wollen Lena und Xinyi einen Film sehen gehen."
         },
         {
           "id": "h1-st07-02",
-          "who": "lena",
-          "zh": "我们下午去看电影，怎么样？",
+          "zh": "下雨了，雨很大。",
           "words": [
-            "我们|wo3 men5",
-            "下午|xia4 wu3",
-            "去|qu4",
-            "看|kan4",
-            "电影|dian4 ying3",
-            "怎么样|zen3 me5 yang4"
-          ],
-          "spoken": "wo3 men5/xia4 wu3/qu4/kan4/dian4 ying3 , zen3 me5 yang4 ?",
-          "de": "Wollen wir am Nachmittag ins Kino gehen?",
-          "lit": "Wir gehen am Nachmittag einen Film sehen, wie wäre das?"
-        },
-        {
-          "id": "h1-st07-03",
-          "who": "xinyi",
-          "zh": "好啊！",
-          "words": [
-            "好|hao3",
-            "啊|a5"
-          ],
-          "spoken": "hao3/a5 !",
-          "de": "Gern!",
-          "lit": "Gut!"
-        },
-        {
-          "id": "h1-st07-04",
-          "zh": "下午，下雨了。外边很冷，雨很大。",
-          "words": [
-            "下午|xia4 wu3",
             "下雨|xia4 yu3",
             "了|le5",
-            "外边|wai4 bian5",
-            "很|hen3",
-            "冷|leng3",
             "雨|yu3",
             "很|hen3",
             "大|da4"
           ],
-          "spoken": "xia4 wu3 , xia4 yu3/le5 . wai4 bian5/hen2/leng3 , yu2/hen3/da4 .",
-          "de": "Am Nachmittag fängt es an zu regnen. Draußen ist es kalt, und es regnet stark.",
-          "lit": "Nachmittags regnet es (jetzt). Draußen ist es sehr kalt, der Regen ist groß."
+          "spoken": "xia4 yu3/le5 , yu2/hen3/da4 .",
+          "de": "Da fängt es an zu regnen, und zwar richtig.",
+          "lit": "Es regnet jetzt, der Regen ist groß."
+        },
+        {
+          "id": "h1-st07-03",
+          "zh": "她们不去了，在丽娜的房间里听歌。",
+          "words": [
+            "她们|ta1 men5",
+            "不|bu4",
+            "去|qu4",
+            "了|le5",
+            "在|zai4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "房间|fang2 jian1",
+            "里|li3",
+            "听|ting1",
+            "歌|ge1"
+          ],
+          "spoken": "ta1 men5/bu2/qu4/le5 , zai4/li4 na4/de5/fang2 jian1/li5/ting1/ge1 .",
+          "de": "Sie gehen dann doch nicht hin und hören in Lenas Zimmer Musik.",
+          "lit": "Sie gehen nicht (mehr), hören in Lenas Zimmer Lieder."
+        },
+        {
+          "id": "h1-st07-04",
+          "zh": "欣怡会唱很多中国歌，真好听！",
+          "words": [
+            "欣怡|xin1 yi2",
+            "会|hui4",
+            "唱|chang4",
+            "很|hen3",
+            "多|duo1",
+            "中国|zhong1 guo2",
+            "歌|ge1",
+            "真|zhen1",
+            "好听|hao3 ting1"
+          ],
+          "spoken": "xin1 yi2/hui4/chang4/hen3/duo1/zhong1 guo2/ge1 , zhen1/hao3 ting1 !",
+          "de": "Xinyi kann viele chinesische Lieder singen, wunderschön!",
+          "lit": "Xinyi kann viele chinesische Lieder singen, wirklich schön zu hören!"
         },
         {
           "id": "h1-st07-05",
-          "who": "xinyi",
-          "zh": "雨太大了！我们在这儿听歌，怎么样？",
+          "zh": "丽娜请欣怡唱慢一点儿。",
           "words": [
-            "雨|yu3",
-            "太|tai4",
-            "大|da4",
-            "了|le5",
-            "我们|wo3 men5",
-            "在|zai4",
-            "这儿|zhe4 r5",
-            "听|ting1",
-            "歌|ge1",
-            "怎么样|zen3 me5 yang4"
-          ],
-          "spoken": "yu3/tai4/da4/le5 ! wo3 men5/zai4/zhe4 r5/ting1/ge1 , zen3 me5 yang4 ?",
-          "de": "Es regnet viel zu stark! Sollen wir lieber hier Musik hören?",
-          "lit": "Der Regen ist zu groß! Wir hören hier Lieder, wie wäre das?"
-        },
-        {
-          "id": "h1-st07-06",
-          "who": "lena",
-          "zh": "好！你会唱中国歌吗？",
-          "words": [
-            "好|hao3",
-            "你|ni3",
-            "会|hui4",
-            "唱|chang4",
-            "中国|zhong1 guo2",
-            "歌|ge1",
-            "吗|ma5"
-          ],
-          "spoken": "hao3 ! ni3/hui4/chang4/zhong1 guo2/ge1/ma5 ?",
-          "de": "Gute Idee! Kannst du chinesische Lieder singen?",
-          "lit": "Gut! Kannst du chinesische Lieder singen?"
-        },
-        {
-          "id": "h1-st07-07",
-          "who": "xinyi",
-          "zh": "会！我很喜欢唱歌。",
-          "words": [
-            "会|hui4",
-            "我|wo3",
-            "很|hen3",
-            "喜欢|xi3 huan5",
-            "唱|chang4",
-            "歌|ge1"
-          ],
-          "spoken": "hui4 ! wo2/hen2/xi3 huan5/chang4/ge1 .",
-          "de": "Klar! Ich singe sehr gern.",
-          "lit": "Kann ich! Ich singe sehr gern Lieder."
-        },
-        {
-          "id": "h1-st07-08",
-          "zh": "欣怡唱歌，丽娜听。",
-          "words": [
-            "欣怡|xin1 yi2",
-            "唱|chang4",
-            "歌|ge1",
             "丽娜|li4 na4",
-            "听|ting1"
-          ],
-          "spoken": "xin1 yi2/chang4/ge1 , li4 na4/ting1 .",
-          "de": "Xinyi singt, Lena hört zu."
-        },
-        {
-          "id": "h1-st07-09",
-          "who": "lena",
-          "zh": "真好听！我不懂，请唱慢一点儿！",
-          "words": [
-            "真|zhen1",
-            "好听|hao3 ting1",
-            "我|wo3",
-            "不|bu4",
-            "懂|dong3",
             "请|qing3",
+            "欣怡|xin1 yi2",
             "唱|chang4",
             "慢|man4",
             "一点儿|yi4 dian3 r5"
           ],
-          "spoken": "zhen1/hao3 ting1 ! wo3/bu4/dong3 , qing3/chang4/man4/yi4 dian3 r5 !",
-          "de": "Wunderschön! Aber ich verstehe es nicht. Sing bitte etwas langsamer!",
-          "lit": "Echt schön zu hören! Ich verstehe nicht, bitte sing etwas langsamer!"
+          "spoken": "li4 na4/qing3/xin1 yi2/chang4/man4/yi4 dian3 r5 .",
+          "de": "Lena bittet Xinyi, etwas langsamer zu singen."
         },
         {
-          "id": "h1-st07-10",
-          "who": "xinyi",
-          "zh": "天气冷了，下雨了，你在哪里？我在这里等你。",
+          "id": "h1-st07-06",
+          "zh": "现在丽娜也会唱了！",
           "words": [
-            "天气|tian1 qi4",
-            "冷|leng3",
-            "了|le5",
-            "下雨|xia4 yu3",
-            "了|le5",
-            "你|ni3",
-            "在|zai4",
-            "哪里|na3 li3",
-            "我|wo3",
-            "在|zai4",
-            "这里|zhe4 li3",
-            "等|deng3",
-            "你|ni3"
-          ],
-          "spoken": "tian1 qi4/leng3/le5 , xia4 yu3/le5 , ni3/zai4/na2 li5 ? wo3/zai4/zhe4 li5/deng2/ni3 .",
-          "de": "Es ist kalt geworden, es regnet, wo bist du? Ich warte hier auf dich.",
-          "note": "Das singt Xinyi, jetzt ganz langsam."
-        },
-        {
-          "id": "h1-st07-11",
-          "who": "lena",
-          "zh": "我懂了！我也会唱！",
-          "words": [
-            "我|wo3",
-            "懂|dong3",
-            "了|le5",
-            "我|wo3",
+            "现在|xian4 zai4",
+            "丽娜|li4 na4",
             "也|ye3",
             "会|hui4",
-            "唱|chang4"
-          ],
-          "spoken": "wo2/dong3/le5 ! wo2/ye3/hui4/chang4 !",
-          "de": "Jetzt verstehe ich es! Das kann ich auch singen!",
-          "lit": "Ich verstehe (jetzt)! Ich kann auch singen!"
-        },
-        {
-          "id": "h1-st07-12",
-          "zh": "外边下雨，丽娜和欣怡在房间里唱歌。",
-          "words": [
-            "外边|wai4 bian5",
-            "下雨|xia4 yu3",
-            "丽娜|li4 na4",
-            "和|he2",
-            "欣怡|xin1 yi2",
-            "在|zai4",
-            "房间|fang2 jian1",
-            "里|li3",
             "唱|chang4",
-            "歌|ge1"
+            "了|le5"
           ],
-          "spoken": "wai4 bian5/xia4 yu3 , li4 na4/he2/xin1 yi2/zai4/fang2 jian1/li5/chang4/ge1 .",
-          "de": "Draußen regnet es, und Lena und Xinyi singen im Zimmer."
+          "spoken": "xian4 zai4/li4 na4/ye3/hui4/chang4/le5 !",
+          "de": "Jetzt kann Lena auch mitsingen!",
+          "lit": "Jetzt kann Lena auch singen!"
         }
       ],
       "questions": [
         {
-          "at": "h1-st07-03",
-          "q": "Was schlägt Lena zuerst vor?",
-          "options": [
-            "ins Kino zu gehen",
-            "Musik zu hören",
-            "einkaufen zu gehen"
-          ],
-          "answer": 0
-        },
-        {
-          "at": "h1-st07-05",
-          "q": "Warum bleiben sie im Zimmer?",
+          "q": "Warum gehen die beiden nicht ins Kino?",
           "options": [
             "Es regnet stark.",
             "Das Kino ist zu teuer.",
@@ -1953,21 +758,11 @@
           "answer": 0
         },
         {
-          "at": "h1-st07-09",
-          "q": "Warum soll Xinyi langsamer singen?",
+          "q": "Worum bittet Lena Xinyi?",
           "options": [
-            "Lena versteht das Lied nicht.",
-            "Xinyi singt zu laut.",
-            "Lena möchte das Lied aufschreiben."
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Worum geht es in Xinyis Lied?",
-          "options": [
-            "Jemand wartet bei Regen auf einen anderen Menschen.",
-            "Jemand fährt mit dem Zug nach Peking.",
-            "Jemand geht gern ins Kino."
+            "etwas langsamer zu singen",
+            "ein deutsches Lied zu singen",
+            "doch ins Kino zu gehen"
           ],
           "answer": 0
         }
@@ -1980,113 +775,39 @@
     {
       "id": "h1-st08",
       "title": "Ein Sonntag bei Paul",
-      "scene": "Sonntag bei Paul zu Hause. Die Kinder spielen, die Erwachsenen reden – und Lena sucht etwas.",
-      "speakers": {
-        "lena": {
-          "name": "丽娜",
-          "de": "Lena"
-        },
-        "xinyi": {
-          "name": "欣怡",
-          "de": "Xinyi"
-        },
-        "paul": {
-          "name": "保罗",
-          "de": "Paul"
-        },
-        "nver": {
-          "name": "女儿",
-          "de": "Pauls Tochter"
-        }
-      },
+      "scene": "Sonntag bei Paul: Lena sucht ihr Handy, und jemand anders spielt schon damit.",
+      "speakers": {},
       "lines": [
         {
           "id": "h1-st08-01",
-          "zh": "星期天，丽娜和欣怡在保罗家。保罗的儿子和女儿在玩。",
+          "zh": "星期天，丽娜在保罗家玩。",
           "words": [
             "星期天|xing1 qi1 tian1",
             "丽娜|li4 na4",
-            "和|he2",
-            "欣怡|xin1 yi2",
             "在|zai4",
             "保罗|bao3 luo2",
             "家|jia1",
-            "保罗|bao3 luo2",
-            "的|de5",
-            "儿子|er2 zi5",
-            "和|he2",
-            "女儿|nv3 er2",
-            "在|zai4",
             "玩|wan2"
           ],
-          "spoken": "xing1 qi1 tian1 , li4 na4/he2/xin1 yi2/zai4/bao3 luo2/jia1 . bao3 luo2/de5/er2 zi5/he2/nv3 er2/zai4/wan2 .",
-          "de": "Am Sonntag sind Lena und Xinyi bei Paul zu Hause. Pauls Sohn und Tochter spielen."
+          "spoken": "xing1 qi1 tian1 , li4 na4/zai4/bao3 luo2/jia1/wan2 .",
+          "de": "Am Sonntag ist Lena bei Paul zu Besuch.",
+          "lit": "Am Sonntag vergnügt sich Lena bei Paul zu Hause."
         },
         {
           "id": "h1-st08-02",
-          "who": "paul",
-          "zh": "丽娜，你找什么？",
+          "zh": "她的手机呢？",
           "words": [
-            "丽娜|li4 na4",
-            "你|ni3",
-            "找|zhao3",
-            "什么|shen2 me5"
+            "她|ta1",
+            "的|de5",
+            "手机|shou3 ji1",
+            "呢|ne5"
           ],
-          "spoken": "li4 na4 , ni2/zhao3/shen2 me5 ?",
-          "de": "Lena, was suchst du?"
+          "spoken": "ta1/de5/shou3 ji1/ne5 ?",
+          "de": "Wo ist denn ihr Handy?",
+          "lit": "Und ihr Handy?"
         },
         {
           "id": "h1-st08-03",
-          "who": "lena",
-          "zh": "我找我的手机。你们看见了吗？",
-          "words": [
-            "我|wo3",
-            "找|zhao3",
-            "我|wo3",
-            "的|de5",
-            "手机|shou3 ji1",
-            "你们|ni3 men5",
-            "看见|kan4 jian4",
-            "了|le5",
-            "吗|ma5"
-          ],
-          "spoken": "wo2/zhao2/wo3/de5/shou3 ji1 . ni3 men5/kan4 jian4/le5/ma5 ?",
-          "de": "Ich suche mein Handy. Habt ihr es gesehen?",
-          "lit": "Ich suche mein Handy. Habt ihr gesehen?"
-        },
-        {
-          "id": "h1-st08-04",
-          "who": "xinyi",
-          "zh": "没看见。",
-          "words": [
-            "没|mei2",
-            "看见|kan4 jian4"
-          ],
-          "spoken": "mei2/kan4 jian4 .",
-          "de": "Hab ich nicht gesehen.",
-          "lit": "Nicht gesehen."
-        },
-        {
-          "id": "h1-st08-05",
-          "who": "paul",
-          "zh": "我也没看见。桌子上没有吗？",
-          "words": [
-            "我|wo3",
-            "也|ye3",
-            "没|mei2",
-            "看见|kan4 jian4",
-            "桌子|zhuo1 zi5",
-            "上|shang4",
-            "没有|mei2 you3",
-            "吗|ma5"
-          ],
-          "spoken": "wo2/ye3/mei2/kan4 jian4 . zhuo1 zi5/shang5/mei2 you3/ma5 ?",
-          "de": "Ich auch nicht. Liegt es nicht auf dem Tisch?",
-          "lit": "Ich habe es auch nicht gesehen. Auf dem Tisch ist es nicht?"
-        },
-        {
-          "id": "h1-st08-06",
-          "who": "lena",
           "zh": "桌子上没有，椅子上也没有。",
           "words": [
             "桌子|zhuo1 zi5",
@@ -2098,173 +819,60 @@
             "没有|mei2 you3"
           ],
           "spoken": "zhuo1 zi5/shang5/mei2 you3 , yi3 zi5/shang5/ye3/mei2 you3 .",
-          "de": "Auf dem Tisch nicht und auf den Stühlen auch nicht."
+          "de": "Auf dem Tisch ist es nicht, auf den Stühlen auch nicht.",
+          "lit": "Auf dem Tisch gibt es (es) nicht, auf den Stühlen auch nicht."
         },
         {
-          "id": "h1-st08-07",
-          "who": "xinyi",
-          "zh": "我打电话吧！",
+          "id": "h1-st08-04",
+          "zh": "保罗的女儿正在房间里玩手机。",
           "words": [
-            "我|wo3",
-            "打电话|da3 dian4 hua4",
-            "吧|ba5"
-          ],
-          "spoken": "wo2/da3 dian4 hua4/ba5 !",
-          "de": "Ich ruf mal an!",
-          "lit": "Ich telefoniere, ja?"
-        },
-        {
-          "id": "h1-st08-08",
-          "who": "nver",
-          "zh": "你好！",
-          "words": [
-            "你好|ni3 hao3"
-          ],
-          "spoken": "ni2 hao3 !",
-          "de": "Hallo?",
-          "note": "Pauls Tochter geht an Lenas Handy."
-        },
-        {
-          "id": "h1-st08-09",
-          "who": "xinyi",
-          "zh": "你好！你是保罗的女儿吗？",
-          "words": [
-            "你好|ni3 hao3",
-            "你|ni3",
-            "是|shi4",
             "保罗|bao3 luo2",
             "的|de5",
             "女儿|nv3 er2",
-            "吗|ma5"
-          ],
-          "spoken": "ni2 hao3 ! ni3/shi4/bao3 luo2/de5/nv3 er2/ma5 ?",
-          "de": "Hallo! Bist du Pauls Tochter?"
-        },
-        {
-          "id": "h1-st08-10",
-          "who": "nver",
-          "zh": "是！",
-          "words": [
-            "是|shi4"
-          ],
-          "spoken": "shi4 !",
-          "de": "Ja!"
-        },
-        {
-          "id": "h1-st08-11",
-          "who": "xinyi",
-          "zh": "你在哪儿？你在做什么？",
-          "words": [
-            "你|ni3",
-            "在|zai4",
-            "哪儿|na3 r5",
-            "你|ni3",
-            "在|zai4",
-            "做|zuo4",
-            "什么|shen2 me5"
-          ],
-          "spoken": "ni3/zai4/na3 r5 ? ni3/zai4/zuo4/shen2 me5 ?",
-          "de": "Wo bist du? Was machst du gerade?"
-        },
-        {
-          "id": "h1-st08-12",
-          "who": "nver",
-          "zh": "我在房间里。我正在玩手机呢！",
-          "words": [
-            "我|wo3",
-            "在|zai4",
+            "正在|zheng4 zai4",
             "房间|fang2 jian1",
             "里|li3",
-            "我|wo3",
-            "正在|zheng4 zai4",
             "玩|wan2",
-            "手机|shou3 ji1",
-            "呢|ne5"
+            "手机|shou3 ji1"
           ],
-          "spoken": "wo3/zai4/fang2 jian1/li5 . wo3/zheng4 zai4/wan2/shou3 ji1/ne5 !",
-          "de": "Ich bin in meinem Zimmer. Ich spiele gerade mit dem Handy!",
-          "lit": "Ich bin im Zimmer. Ich spiele gerade Handy!"
+          "spoken": "bao3 luo2/de5/nv3 er2/zheng4 zai4/fang2 jian1/li5/wan2/shou3 ji1 .",
+          "de": "Pauls Tochter spielt gerade in ihrem Zimmer mit einem Handy.",
+          "lit": "Pauls Tochter spielt gerade im Zimmer Handy."
         },
         {
-          "id": "h1-st08-13",
-          "who": "lena",
-          "zh": "那是我的手机！",
+          "id": "h1-st08-05",
+          "zh": "那是丽娜的手机！",
           "words": [
             "那|na4",
             "是|shi4",
-            "我|wo3",
+            "丽娜|li4 na4",
             "的|de5",
             "手机|shou3 ji1"
           ],
-          "spoken": "na4/shi4/wo3/de5/shou3 ji1 !",
-          "de": "Das ist mein Handy!"
+          "spoken": "na4/shi4/li4 na4/de5/shou3 ji1 !",
+          "de": "Das ist Lenas Handy!"
         },
         {
-          "id": "h1-st08-14",
-          "who": "paul",
-          "zh": "手机是丽娜姐姐的，给她吧！",
+          "id": "h1-st08-06",
+          "zh": "这个小朋友觉得丽娜的手机很好玩儿。",
           "words": [
-            "手机|shou3 ji1",
-            "是|shi4",
+            "这|zhe4",
+            "个|ge4",
+            "小朋友|xiao3 peng2 you3",
+            "觉得|jue2 de5",
             "丽娜|li4 na4",
-            "姐姐|jie3 jie5",
             "的|de5",
-            "给|gei3",
-            "她|ta1",
-            "吧|ba5"
+            "手机|shou3 ji1",
+            "很|hen3",
+            "好玩儿|hao3 wan2 r5"
           ],
-          "spoken": "shou3 ji1/shi4/li4 na4/jie3 jie5/de5 , gei3/ta1/ba5 !",
-          "de": "Das Handy gehört Lena, gib es ihr!",
-          "lit": "Das Handy ist das der großen Schwester Lena, gib (es) ihr!"
-        },
-        {
-          "id": "h1-st08-15",
-          "who": "nver",
-          "zh": "我再玩一下，好吗？",
-          "words": [
-            "我|wo3",
-            "再|zai4",
-            "玩|wan2",
-            "一下|yi2 xia4",
-            "好|hao3",
-            "吗|ma5"
-          ],
-          "spoken": "wo3/zai4/wan2/yi2 xia4 , hao3/ma5 ?",
-          "de": "Darf ich noch ein bisschen spielen?",
-          "lit": "Ich spiele noch kurz, gut?"
-        },
-        {
-          "id": "h1-st08-16",
-          "who": "lena",
-          "zh": "好吧，再玩一下！",
-          "words": [
-            "好|hao3",
-            "吧|ba5",
-            "再|zai4",
-            "玩|wan2",
-            "一下|yi2 xia4"
-          ],
-          "spoken": "hao3/ba5 , zai4/wan2/yi2 xia4 !",
-          "de": "Na gut, noch ein bisschen!",
-          "lit": "Na gut, spiel noch kurz!"
-        },
-        {
-          "id": "h1-st08-17",
-          "who": "nver",
-          "zh": "谢谢姐姐！",
-          "words": [
-            "谢谢|xie4 xie5",
-            "姐姐|jie3 jie5"
-          ],
-          "spoken": "xie4 xie5/jie3 jie5 !",
-          "de": "Danke, Lena!",
-          "lit": "Danke, große Schwester!",
-          "note": "Kinder sprechen junge Frauen oft mit 姐姐 an."
+          "spoken": "zhe4/ge5/xiao3 peng2 you5/jue2 de5/li4 na4/de5/shou3 ji1/hen2/hao3 wan2 r5 .",
+          "de": "Die Kleine findet Lenas Handy toll.",
+          "lit": "Dieses Kind findet, Lenas Handy macht sehr Spaß."
         }
       ],
       "questions": [
         {
-          "at": "h1-st08-03",
           "q": "Was sucht Lena?",
           "options": [
             "ihr Handy",
@@ -2274,31 +882,11 @@
           "answer": 0
         },
         {
-          "at": "h1-st08-10",
-          "q": "Wer meldet sich am Telefon?",
+          "q": "Wo ist das Handy?",
           "options": [
-            "Pauls Tochter",
-            "Pauls Sohn",
-            "Paul"
-          ],
-          "answer": 0
-        },
-        {
-          "at": "h1-st08-12",
-          "q": "Was macht das Mädchen gerade?",
-          "options": [
-            "Sie spielt mit dem Handy.",
-            "Sie schläft.",
-            "Sie sieht fern."
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Was antwortet Lena am Ende?",
-          "options": [
-            "Das Mädchen darf noch ein bisschen spielen.",
-            "Das Mädchen soll sofort aufhören.",
-            "Xinyi soll noch einmal anrufen."
+            "bei Pauls Tochter im Zimmer",
+            "auf dem Tisch",
+            "auf einem Stuhl"
           ],
           "answer": 0
         }

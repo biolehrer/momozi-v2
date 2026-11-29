@@ -1,0 +1,557 @@
+{
+  "level": 1,
+  "conversations": [
+    {
+      "id": "h1-cv01",
+      "title": "Nach dem Weg fragen",
+      "scene": "Lena sucht in der Stadt eine Buchhandlung und fragt einen Passanten.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiansheng": {
+          "name": "先生",
+          "de": "Passant",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-cv01-01",
+          "who": "lena",
+          "zh": "请问，这儿有书店吗？",
+          "words": [
+            "请问|qing3 wen4",
+            "这儿|zhe4 r5",
+            "有|you3",
+            "书店|shu1 dian4",
+            "吗|ma5"
+          ],
+          "spoken": "qing3 wen4 , zhe4 r5/you3/shu1 dian4/ma5 ?",
+          "de": "Entschuldigung, gibt es hier eine Buchhandlung?",
+          "lit": "Darf ich fragen, gibt es hier eine Buchhandlung?"
+        },
+        {
+          "id": "h1-cv01-02",
+          "who": "xiansheng",
+          "zh": "有，医院前边有一家。",
+          "words": [
+            "有|you3",
+            "医院|yi1 yuan4",
+            "前|qian2",
+            "边|bian1",
+            "有|you3",
+            "一|yi1",
+            "家|jia1"
+          ],
+          "spoken": "you3 , yi1 yuan4/qian2/bian5/you3/yi4/jia1 .",
+          "de": "Ja, vor dem Krankenhaus ist eine.",
+          "lit": "Gibt es, vor dem Krankenhaus gibt es eine."
+        },
+        {
+          "id": "h1-cv01-03",
+          "who": "lena",
+          "zh": "医院？医院在哪儿？",
+          "words": [
+            "医院|yi1 yuan4",
+            "医院|yi1 yuan4",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "yi1 yuan4 ? yi1 yuan4/zai4/na3 r5 ?",
+          "de": "Krankenhaus? Wo ist denn das Krankenhaus?",
+          "lit": "Krankenhaus? Wo ist das Krankenhaus?"
+        },
+        {
+          "id": "h1-cv01-04",
+          "who": "xiansheng",
+          "zh": "在你后边！",
+          "words": [
+            "在|zai4",
+            "你|ni3",
+            "后|hou4",
+            "边|bian1"
+          ],
+          "spoken": "zai4/ni3/hou4/bian5 !",
+          "de": "Direkt hinter Ihnen!",
+          "lit": "Hinter dir!",
+          "note": "Im Chinesischen ist 你 auch unter Fremden normal. 您 ist besonders höflich, etwa gegenüber Älteren; darum sagt Lena 谢谢您."
+        },
+        {
+          "id": "h1-cv01-05",
+          "who": "lena",
+          "zh": "在我后边？谢谢您！",
+          "words": [
+            "在|zai4",
+            "我|wo3",
+            "后|hou4",
+            "边|bian1",
+            "谢谢|xie4 xie5",
+            "您|nin2"
+          ],
+          "spoken": "zai4/wo3/hou4/bian5 ? xie4 xie5/nin2 !",
+          "de": "Hinter mir? Vielen Dank!",
+          "lit": "Hinter mir? Danke Ihnen!"
+        },
+        {
+          "id": "h1-cv01-06",
+          "who": "xiansheng",
+          "zh": "不客气。",
+          "words": [
+            "不客气|bu2 ke4 qi5"
+          ],
+          "spoken": "bu2 ke4 qi5 .",
+          "de": "Gern geschehen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo ist die Buchhandlung?",
+          "options": [
+            "vor dem Krankenhaus",
+            "hinter dem Krankenhaus",
+            "in der Uni"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wo ist das Krankenhaus?",
+          "options": [
+            "direkt hinter Lena",
+            "weit weg",
+            "vor Lena"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "id": "h1-cv02",
+      "title": "Frühstück bestellen",
+      "scene": "Sonntagmorgen im Frühstückslokal: Haoran holt das Essen und fragt Lena, was sie möchte.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-cv02-01",
+          "who": "haoran",
+          "zh": "丽娜，你想吃什么？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "想|xiang3",
+            "吃|chi1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "li4 na4 , ni2/xiang3/chi1/shen2 me5 ?",
+          "de": "Lena, was möchtest du essen?"
+        },
+        {
+          "id": "h1-cv02-02",
+          "who": "lena",
+          "zh": "我想吃包子。",
+          "words": [
+            "我|wo3",
+            "想|xiang3",
+            "吃|chi1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "wo2/xiang3/chi1/bao1 zi5 .",
+          "de": "Ich hätte gern Baozi.",
+          "lit": "Ich möchte Baozi essen."
+        },
+        {
+          "id": "h1-cv02-03",
+          "who": "haoran",
+          "zh": "要几个？",
+          "words": [
+            "要|yao4",
+            "几|ji3",
+            "个|ge4"
+          ],
+          "spoken": "yao4/ji3/ge5 ?",
+          "de": "Wie viele?",
+          "lit": "Willst du wie viele?"
+        },
+        {
+          "id": "h1-cv02-04",
+          "who": "lena",
+          "zh": "两个。",
+          "words": [
+            "两|liang3",
+            "个|ge4"
+          ],
+          "spoken": "liang3/ge5 .",
+          "de": "Zwei."
+        },
+        {
+          "id": "h1-cv02-05",
+          "who": "haoran",
+          "zh": "喝什么？茶？",
+          "words": [
+            "喝|he1",
+            "什么|shen2 me5",
+            "茶|cha2"
+          ],
+          "spoken": "he1/shen2 me5 ? cha2 ?",
+          "de": "Und zu trinken? Tee?",
+          "lit": "Trinkst was? Tee?"
+        },
+        {
+          "id": "h1-cv02-06",
+          "who": "lena",
+          "zh": "我不喝茶，我要一杯牛奶。",
+          "words": [
+            "我|wo3",
+            "不|bu4",
+            "喝|he1",
+            "茶|cha2",
+            "我|wo3",
+            "要|yao4",
+            "一|yi1",
+            "杯|bei1",
+            "牛奶|niu2 nai3"
+          ],
+          "spoken": "wo3/bu4/he1/cha2 , wo3/yao4/yi4/bei1/niu2 nai3 .",
+          "de": "Nein, keinen Tee. Ich nehme ein Glas Milch.",
+          "lit": "Ich trinke nicht Tee, ich will ein Glas Milch."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Baozi möchte Lena?",
+          "options": [
+            "zwei",
+            "eins",
+            "zehn"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was möchte Lena trinken?",
+          "options": [
+            "Milch",
+            "Tee",
+            "Wasser"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "id": "h1-cv03",
+      "title": "Handeln im Kleiderladen",
+      "scene": "Ein kleiner Kleiderladen: Lena gefällt ein Teil, der Preis aber nicht.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "maijia": {
+          "name": "卖衣服的",
+          "de": "Verkäufer",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-cv03-01",
+          "who": "lena",
+          "zh": "请问，这件衣服多少钱？",
+          "words": [
+            "请问|qing3 wen4",
+            "这|zhe4",
+            "件|jian4",
+            "衣服|yi1 fu5",
+            "多少|duo1 shao5",
+            "钱|qian2"
+          ],
+          "spoken": "qing3 wen4 , zhe4/jian4/yi1 fu5/duo1 shao5/qian2 ?",
+          "de": "Entschuldigung, was kostet das hier?",
+          "lit": "Darf ich fragen, dieses Kleidungsstück, wie viel Geld?"
+        },
+        {
+          "id": "h1-cv03-02",
+          "who": "maijia",
+          "zh": "三百块。",
+          "words": [
+            "三|san1",
+            "百|bai3",
+            "块|kuai4"
+          ],
+          "spoken": "san1/bai3/kuai4 .",
+          "de": "Dreihundert Yuan."
+        },
+        {
+          "id": "h1-cv03-03",
+          "who": "lena",
+          "zh": "太贵了！一百块，好吗？",
+          "words": [
+            "太|tai4",
+            "贵|gui4",
+            "了|le5",
+            "一|yi1",
+            "百|bai3",
+            "块|kuai4",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "tai4/gui4/le5 ! yi4/bai3/kuai4 , hao3/ma5 ?",
+          "de": "Das ist zu teuer! Hundert, okay?",
+          "lit": "Zu teuer! Hundert Yuan, gut?",
+          "note": "In kleinen Läden und auf Märkten wird in China oft gehandelt. In Kaufhäusern und Supermärkten gelten feste Preise."
+        },
+        {
+          "id": "h1-cv03-04",
+          "who": "maijia",
+          "zh": "一百块太少了！两百块。",
+          "words": [
+            "一|yi1",
+            "百|bai3",
+            "块|kuai4",
+            "太|tai4",
+            "少|shao3",
+            "了|le5",
+            "两|liang3",
+            "百|bai3",
+            "块|kuai4"
+          ],
+          "spoken": "yi4/bai3/kuai4/tai4/shao3/le5 ! liang2/bai3/kuai4 .",
+          "de": "Hundert ist zu wenig! Zweihundert."
+        },
+        {
+          "id": "h1-cv03-05",
+          "who": "lena",
+          "zh": "一百五十块，好吗？",
+          "words": [
+            "一|yi1",
+            "百|bai3",
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "yi4/bai2/wu3/shi2/kuai4 , hao3/ma5 ?",
+          "de": "Hundertfünfzig, okay?"
+        },
+        {
+          "id": "h1-cv03-06",
+          "who": "maijia",
+          "zh": "好，一百五十块！",
+          "words": [
+            "好|hao3",
+            "一|yi1",
+            "百|bai3",
+            "五|wu3",
+            "十|shi2",
+            "块|kuai4"
+          ],
+          "spoken": "hao3 , yi4/bai2/wu3/shi2/kuai4 !",
+          "de": "Gut, hundertfünfzig!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viel möchte der Verkäufer am Anfang?",
+          "options": [
+            "300 Yuan",
+            "200 Yuan",
+            "150 Yuan"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Für wie viel kauft Lena das Teil?",
+          "options": [
+            "150 Yuan",
+            "100 Yuan",
+            "200 Yuan"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    },
+    {
+      "id": "h1-cv04",
+      "title": "Mit dem Taxi",
+      "scene": "Lena fährt mit dem Taxi zur Uni, und der Fahrer erzählt gern.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiansheng": {
+          "name": "先生",
+          "de": "Taxifahrer",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-cv04-01",
+          "who": "xiansheng",
+          "zh": "您好！去哪儿？",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "去|qu4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "nin2/hao3 ! qu4/na3 r5 ?",
+          "de": "Guten Tag! Wohin soll es gehen?",
+          "lit": "Hallo! Wohin?"
+        },
+        {
+          "id": "h1-cv04-02",
+          "who": "lena",
+          "zh": "我回学校。",
+          "words": [
+            "我|wo3",
+            "回|hui2",
+            "学校|xue2 xiao4"
+          ],
+          "spoken": "wo3/hui2/xue2 xiao4 .",
+          "de": "Zur Uni, bitte.",
+          "lit": "Ich kehre zur Uni zurück."
+        },
+        {
+          "id": "h1-cv04-03",
+          "who": "xiansheng",
+          "zh": "您是哪国人？",
+          "words": [
+            "您|nin2",
+            "是|shi4",
+            "哪|na3",
+            "国|guo2",
+            "人|ren2"
+          ],
+          "spoken": "nin2/shi4/na3/guo2/ren2 ?",
+          "de": "Woher kommen Sie?",
+          "lit": "Aus welchem Land sind Sie?"
+        },
+        {
+          "id": "h1-cv04-04",
+          "who": "lena",
+          "zh": "我是德国人。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "德国|de2 guo2",
+            "人|ren2"
+          ],
+          "spoken": "wo3/shi4/de2 guo2/ren2 .",
+          "de": "Ich bin Deutsche."
+        },
+        {
+          "id": "h1-cv04-05",
+          "who": "xiansheng",
+          "zh": "德国人？我儿子有一个德国朋友，叫丽娜。",
+          "words": [
+            "德国|de2 guo2",
+            "人|ren2",
+            "我|wo3",
+            "儿子|er2 zi5",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "德国|de2 guo2",
+            "朋友|peng2 you5",
+            "叫|jiao4",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "de2 guo2/ren2 ? wo3/er2 zi5/you3/yi2/ge5/de2 guo2/peng2 you5 , jiao4/li4 na4 .",
+          "de": "Deutsche? Mein Sohn ist mit einer Deutschen befreundet, sie heißt Lena.",
+          "lit": "Deutsche? Mein Sohn hat eine deutsche Freundin, heißt Lena."
+        },
+        {
+          "id": "h1-cv04-06",
+          "who": "lena",
+          "zh": "我是丽娜！您是浩然的爸爸吗？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "您|nin2",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/shi4/li4 na4 ! nin2/shi4/hao4 ran2/de5/ba4 ba5/ma5 ?",
+          "de": "Ich bin Lena! Sind Sie Haorans Vater?"
+        },
+        {
+          "id": "h1-cv04-07",
+          "who": "xiansheng",
+          "zh": "是啊！丽娜，你好！",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "丽娜|li4 na4",
+            "你好|ni3 hao3"
+          ],
+          "spoken": "shi4/a5 ! li4 na4 , ni2 hao3 !",
+          "de": "Genau! Hallo, Lena!",
+          "lit": "Ja! Lena, hallo!",
+          "note": "Jetzt sagt er 你 statt 您: Lena ist eine Freundin seines Sohnes."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wohin fährt Lena?",
+          "options": [
+            "zur Uni",
+            "zum Krankenhaus",
+            "ins Kino"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer ist der Taxifahrer?",
+          "options": [
+            "Haorans Vater",
+            "Lenas Lehrer",
+            "Xinyis Vater"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-11-29"
+      }
+    }
+  ]
+}
