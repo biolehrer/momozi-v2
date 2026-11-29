@@ -85,6 +85,30 @@ export function pickForReview(items: readonly MemoryItem[], n: number, now: numb
   return [...due, ...rest].slice(0, n)
 }
 
+/** Stand der Lernkartei für „Üben“: fällige Wörter und Sätze und wann das Nächste fällig wird */
+export interface DueSummary {
+  words: number
+  sentences: number
+  /** in wie vielen Tagen das nächste noch nicht fällige Element fällig wird (1 = morgen); null, wenn keins wartet */
+  nextInDays: number | null
+}
+
+export function dueSummary(items: Iterable<MemoryItem>, now: number): DueSummary {
+  let words = 0
+  let sentences = 0
+  let next: number | null = null
+  for (const item of items) {
+    if (isDue(item, now)) {
+      if (item.id.startsWith('w:')) words++
+      else if (item.id.startsWith('s:')) sentences++
+    } else {
+      const days = daysUntilDue(item, now)
+      if (next === null || days < next) next = days
+    }
+  }
+  return { words, sentences, nextInDays: next }
+}
+
 /** Wie viele Tage bis zur Fälligkeit (0 = heute fällig) – für Anzeigen */
 export function daysUntilDue(item: MemoryItem, now: number): number {
   return Math.max(0, Math.ceil((item.due - startOfDayIn(now, 0)) / DAY))

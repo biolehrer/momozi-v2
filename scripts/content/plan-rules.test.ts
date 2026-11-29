@@ -1,0 +1,31 @@
+import { describe, expect, it } from 'vitest'
+import type { Sentence } from '../../src/lib/content.ts'
+import type { Exercise } from '../../src/lib/lesson/exercises.ts'
+import { buildProblem } from './plan-rules.ts'
+
+const SENTENCES = new Map<string, Pick<Sentence, 'id' | 'words'>>([
+  ['s1', { id: 's1', words: ['你好|ni3 hao3'] }],
+  ['s2', { id: 's2', words: ['我|wo3', '是|shi4', '学生|xue2 sheng1'] }],
+])
+const sentence = (id: string) => SENTENCES.get(id) as Sentence | undefined
+const w = (key: string): Exercise => ({ kind: 'word-choice', key, mode: 'zh-de', options: [key] })
+const t = (id: string): Exercise => ({ kind: 'translate', id, prompt: 'zh', options: [] })
+const b = (id: string): Exercise => ({ kind: 'build', id, prompt: 'de', tiles: [] })
+
+describe('Satzbau in den Runden', () => {
+  it('ohne Sätze zum Bauen kein Problem (ein Wort allein ist kein Satz)', () => {
+    expect(buildProblem([w('我|wo3'), w('是|shi4')], sentence)).toBeNull()
+    expect(buildProblem([w('我|wo3'), t('s1')], sentence)).toBeNull()
+  })
+
+  it('Sätze zum Bauen, aber kein Satzbau', () => {
+    expect(buildProblem([w('我|wo3'), t('s2'), t('s1')], sentence)).toMatch(/kein Satzbau/)
+  })
+
+  it('der erste Satzbau spätestens zur Hälfte der geschätzten Dauer', () => {
+    // 2 × 12 s übersetzen, dann 20 s bauen: 24 von 44 s davor
+    expect(buildProblem([t('s2'), t('s2'), b('s2')], sentence)).toMatch(/erst nach 55 % der Runde \(Übung 3 von 3\)/)
+    // 12 von 44 s davor
+    expect(buildProblem([t('s2'), b('s2'), t('s2')], sentence)).toBeNull()
+  })
+})

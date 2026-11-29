@@ -1,4 +1,6 @@
-/* Farben als Hex-Werte (Hanzi Writer braucht Hex). Papier, Tusche und Zinnoberrot. */
+/* Farben als Hex-Werte (Hanzi Writer braucht Hex). Papier und Tusche: Die App selbst bleibt ruhig (Akzent Tusche),
+   Farbe bringen die Einheiten. Lernpfad, Lektionen und Knoten zeigen die Farbe ihrer Einheit (.tint), Rot steht vor
+   allem für Fehler. */
 :root {
   color-scheme: light;
   --bg: #f5efe3;
@@ -7,9 +9,9 @@
   --ink: #1f1b16;
   --muted: #6f675b;
   --line: #ddd2bf;
-  --accent: #b8432c;
-  --accent-ink: #ffffff;
-  --accent-soft: #f3ddd4;
+  --accent: #2c2720;
+  --accent-ink: #fbf6ec;
+  --accent-soft: #e8dfcf;
   --good: #2e7d4f;
   --good-soft: #dcefe2;
   --bad: #b3261e;
@@ -20,17 +22,51 @@
   /* Wörterbuch-Treffer (nicht von Hand geprüft) in der Suche */
   --dict: #2f6b8a;
   --dict-soft: #e4edf1;
+  /* Verweise; XP (Balken, Fortschritt der Stufe) */
+  --link: #2f6b8a;
+  --xp: #b57a12;
   /* Tonfarben wie in Pleco (Einstellung „Töne farbig“): 1 rot, 2 grün, 3 blau, 4 lila, neutral grau */
   --tone1: #d62839;
   --tone2: #23964a;
   --tone3: #2563d4;
   --tone4: #8b3fb8;
   --tone5: #8a8580;
+  /* Eine Farbe je Einheit (im Lernpfad Kopf des Abschnitts, Knoten, Ring, Weg; beim Üben der Akzent), Pflaume, Ocker,
+     Jade, Zinnober, Petrol, Rosé, Grün, Indigo, ab Einheit 9 wieder von vorn. Dazu eine zarte Fläche (gesperrte Knoten, Lichthof) und eine
+     Linienfarbe (Weg, offene Abschnitte des Rings). Schrift auf der Farbe (--unit-ink) hat mindestens 4,5:1 Kontrast. */
+  --unit-ink: #ffffff;
+  --unit-veil: rgb(255 255 255 / 0.2);
+  --unit-1: #86479c;
+  --unit-1-soft: #eee3e9;
+  --unit-1-line: #dbc6da;
+  --unit-2: #a35f0f;
+  --unit-2-soft: #f2e6d5;
+  --unit-2-line: #e3cdb0;
+  --unit-3: #1d7a62;
+  --unit-3-soft: #dfeae0;
+  --unit-3-line: #bbd5c9;
+  --unit-4: #b8432c;
+  --unit-4-soft: #f5e2d9;
+  --unit-4-line: #eac4b9;
+  --unit-5: #1b6b8f;
+  --unit-5-soft: #dfe8e7;
+  --unit-5-line: #bbd0d6;
+  --unit-6: #b03a6c;
+  --unit-6-soft: #f4e1e2;
+  --unit-6-line: #e7c2cc;
+  --unit-7: #457a26;
+  --unit-7-soft: #e5ead8;
+  --unit-7-line: #c7d5b7;
+  --unit-8: #3b5ba5;
+  --unit-8-soft: #e4e5ea;
+  --unit-8-line: #c4ccdd;
 
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
   --font-zh: 'Kaiti SC', 'STKaiti', 'KaiTi', 'Noto Serif SC', 'Songti SC', 'Noto Sans SC', 'PingFang SC', serif;
   --radius: 16px;
   --tabbar-h: 64px;
+  /* Kopfzeile oben (Header.svelte), ohne den Rand für die Statusleiste; darunter haften die Einheitenköpfe im Pfad */
+  --header-h: 60px;
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --safe-left: env(safe-area-inset-left, 0px);
@@ -80,9 +116,9 @@
     --ink: #f0e8da;
     --muted: #a69d8e;
     --line: #383229;
-    --accent: #e2654a;
-    --accent-ink: #1b120e;
-    --accent-soft: #3a211a;
+    --accent: #ece3d3;
+    --accent-ink: #1a1713;
+    --accent-soft: #302a23;
     --good: #5cc488;
     --good-soft: #1c3326;
     --bad: #f07167;
@@ -92,11 +128,39 @@
     --hint: #e8b04f;
     --dict: #7db3d0;
     --dict-soft: #172630;
+    --link: #7db3d0;
+    --xp: #e2a944;
     --tone1: #ff6b6b;
     --tone2: #5ad17f;
     --tone3: #6aa6ff;
     --tone4: #c98af5;
     --tone5: #a39e98;
+    --unit-ink: #1b120e;
+    --unit-veil: rgb(0 0 0 / 0.14);
+    --unit-1: #c793df;
+    --unit-1-soft: #3c313b;
+    --unit-1-line: #57445b;
+    --unit-2: #e6a64c;
+    --unit-2-soft: #423421;
+    --unit-2-line: #624a29;
+    --unit-3: #4cc3a3;
+    --unit-3-soft: #263930;
+    --unit-3-line: #2e5447;
+    --unit-4: #e2654a;
+    --unit-4-soft: #412820;
+    --unit-4-line: #613428;
+    --unit-5: #5cb8e2;
+    --unit-5-soft: #29373c;
+    --unit-5-line: #33505c;
+    --unit-6: #f08bb6;
+    --unit-6-soft: #442f34;
+    --unit-6-line: #65414d;
+    --unit-7: #8ecf6b;
+    --unit-7-soft: #323b26;
+    --unit-7-line: #445834;
+    --unit-8: #8ea8f2;
+    --unit-8-soft: #32343e;
+    --unit-8-line: #444b61;
   }
 }
 
@@ -108,9 +172,9 @@
   --ink: #f0e8da;
   --muted: #a69d8e;
   --line: #383229;
-  --accent: #e2654a;
-  --accent-ink: #1b120e;
-  --accent-soft: #3a211a;
+  --accent: #ece3d3;
+  --accent-ink: #1a1713;
+  --accent-soft: #302a23;
   --good: #5cc488;
   --good-soft: #1c3326;
   --bad: #f07167;
@@ -120,11 +184,39 @@
   --hint: #e8b04f;
   --dict: #7db3d0;
   --dict-soft: #172630;
+  --link: #7db3d0;
+  --xp: #e2a944;
   --tone1: #ff6b6b;
   --tone2: #5ad17f;
   --tone3: #6aa6ff;
   --tone4: #c98af5;
   --tone5: #a39e98;
+  --unit-ink: #1b120e;
+  --unit-veil: rgb(0 0 0 / 0.14);
+  --unit-1: #c793df;
+  --unit-1-soft: #3c313b;
+  --unit-1-line: #57445b;
+  --unit-2: #e6a64c;
+  --unit-2-soft: #423421;
+  --unit-2-line: #624a29;
+  --unit-3: #4cc3a3;
+  --unit-3-soft: #263930;
+  --unit-3-line: #2e5447;
+  --unit-4: #e2654a;
+  --unit-4-soft: #412820;
+  --unit-4-line: #613428;
+  --unit-5: #5cb8e2;
+  --unit-5-soft: #29373c;
+  --unit-5-line: #33505c;
+  --unit-6: #f08bb6;
+  --unit-6-soft: #442f34;
+  --unit-6-line: #65414d;
+  --unit-7: #8ecf6b;
+  --unit-7-soft: #323b26;
+  --unit-7-line: #445834;
+  --unit-8: #8ea8f2;
+  --unit-8-soft: #32343e;
+  --unit-8-line: #444b61;
 }
 
 *,
@@ -170,7 +262,55 @@ input[type='checkbox'] {
 }
 
 a {
-  color: var(--accent);
+  color: var(--link);
+}
+
+/* Farbe einer Einheit (unitHue in lib/colors.ts): .hue-1 bis .hue-8 setzen --u, --u-soft und --u-line; .tint macht sie
+   zum Akzent für alles darin (Knöpfe, Balken, Auswahl) */
+.hue-1 {
+  --u: var(--unit-1);
+  --u-soft: var(--unit-1-soft);
+  --u-line: var(--unit-1-line);
+}
+.hue-2 {
+  --u: var(--unit-2);
+  --u-soft: var(--unit-2-soft);
+  --u-line: var(--unit-2-line);
+}
+.hue-3 {
+  --u: var(--unit-3);
+  --u-soft: var(--unit-3-soft);
+  --u-line: var(--unit-3-line);
+}
+.hue-4 {
+  --u: var(--unit-4);
+  --u-soft: var(--unit-4-soft);
+  --u-line: var(--unit-4-line);
+}
+.hue-5 {
+  --u: var(--unit-5);
+  --u-soft: var(--unit-5-soft);
+  --u-line: var(--unit-5-line);
+}
+.hue-6 {
+  --u: var(--unit-6);
+  --u-soft: var(--unit-6-soft);
+  --u-line: var(--unit-6-line);
+}
+.hue-7 {
+  --u: var(--unit-7);
+  --u-soft: var(--unit-7-soft);
+  --u-line: var(--unit-7-line);
+}
+.hue-8 {
+  --u: var(--unit-8);
+  --u-soft: var(--unit-8-soft);
+  --u-line: var(--unit-8-line);
+}
+.tint {
+  --accent: var(--u);
+  --accent-ink: var(--unit-ink);
+  --accent-soft: var(--u-soft);
 }
 
 h1,

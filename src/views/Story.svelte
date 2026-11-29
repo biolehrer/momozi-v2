@@ -15,6 +15,7 @@
   import SentenceText from '../components/SentenceText.svelte'
   import Done from '../components/lesson/Done.svelte'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
+  import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
   import { showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
@@ -29,6 +30,8 @@
   const data = course.data!
   const id = route.query.get('id') ?? ''
   const node = data.nodes.find((n) => n.id === id && (n.kind === 'geschichte' || n.kind === 'gespraech'))
+  /** in der Farbe ihrer Einheit */
+  const tint = node ? `tint ${unitHue(node.unitNumber)}` : undefined
   /** Podcast ohne Aufnahme: gibt es noch nicht */
   const soon = data.nodes.some((n) => n.id === id && n.soon)
   /** Gespräch: Zeilen als Sprechblasen */
@@ -183,6 +186,7 @@
 
 <svelte:head><title>{text ? `${text.title} – ` : ''}Momozì 2</title></svelte:head>
 
+<div class={tint} style:display="contents">
 <div class="story">
   <div class="top">
     <button class="icon-btn" aria-label="{kindName} schließen" onclick={close}><Icon name="close" /></button>
@@ -303,6 +307,7 @@
     </div>
   </Popup>
 {/if}
+</div>
 
 <style>
   .story {

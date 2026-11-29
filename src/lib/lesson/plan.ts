@@ -15,10 +15,12 @@
 //   Lernsätze werden nicht erst fertig vorgestellt: Man übersetzt sie gleich selbst aus Bausteinen, mit ein paar
 //   Ablenkern als Fallen (selbst knobeln prägt sich besser ein). Die Rückmeldung zeigt danach den Satz, beim ersten
 //   Mal auch die wörtliche Übersetzung und den Hinweis.
-//   5. Übungsblock in zwei Phasen, erst verstehen (übersetzen, hören), dann bilden (bauen, Lücken): jeder Satz des
-//      Teils in zwei bis drei Formen, dazu Sätze aus früheren Teilen der Lektion, Wiederholungssätze und Fälliges aus
-//      der Lernkartei, so viel in die Richtzeit passt, Wichtiges zuerst (fill). Jeder Übungssatz und jede Lücke des
-//      Teils kommt mindestens einmal vor.
+//   5. Übungsblock: jeder Satz des Teils in zwei bis drei Formen, dazu Sätze aus früheren Teilen der Lektion,
+//      Wiederholungssätze und Fälliges aus der Lernkartei, so viel in die Richtzeit passt, Wichtiges zuerst (fill).
+//      Jeder Übungssatz und jede Lücke des Teils kommt mindestens einmal vor. Angeordnet nach einer festen Logik,
+//      aber gemischt statt in Abschnitten je Übungsart (arrange): leicht beginnen, einen Satz erst verstehen
+//      (übersetzen, hören) und ein, zwei Übungen später selbst bilden (bauen, Lücken), Wörter dazwischen verteilt. So
+//      kommt Satzbau von Anfang an immer wieder dran, auch wer nur einen Teil der Runde schafft, hat Sätze gebaut.
 // Teile von Wiederholungen und Tests und die gemischte Runde einer geschafften Lektion (planReview): jeden Satz
 // verstehen und bauen, dazu Wörter. Freie Wiederholung im Pfad und Wiederholungen ohne Teile: planPractice.
 // Gebaut werden nur Sätze aus mindestens zwei Wörtern: Ein Wort allein ist kein Satz und ein einzelner Baustein keine
@@ -215,11 +217,197 @@ export function mixBlock(items: readonly Exercise[], rng: Rng): Exercise[] {
   return out
 }
 
+/** Der Satz einer Satzübung (übersetzen, bauen, Lücke) */
+function sentenceOf(e: Exercise | undefined): string | undefined {
+  return e?.kind === 'translate' || e?.kind === 'build' || e?.kind === 'gap' ? e.id : undefined
+}
+
+/** Wie schwer eine Übung ist, 0 bis 3: Wort erkennen, Satz lesen, Satz hören oder Lücke, bauen, nach dem Gehörten bauen */
+function difficulty(e: Exercise): number {
+  switch (e.kind) {
+    case 'word-choice':
+      return e.mode === 'zh-de' ? 0 : 1
+    case 'pairs':
+      return 0
+    case 'translate':
+      return e.prompt === 'zh' ? 1 : 2
+    case 'gap':
+      return 2
+    case 'build':
+      return e.prompt === 'de' ? 2 : 3
+    default:
+      return 1
+  }
+}
+
+/** Zwei Übungen zum selben Satz liegen mindestens so viele Stellen auseinander: mindestens eine andere dazwischen */
+const SAME_SENTENCE_APART = 2
+
+/** Wie weit die Schwereren nach hinten rücken (Anteil des Blocks) */
+const RAMP = 0.15
+
+/**
+ * Sanft ansteigend: Die Leichtesten verteilen sich über den Block bis auf das letzte Stück (RAMP), die Schwersten über
+ * den Block ohne das erste Stück, gleich Schwere in ihrer Reihenfolge. Liefert je Übung ihre Stelle zwischen 0 und 1.
+ */
+function ramp(list: readonly Exercise[]): { e: Exercise; at: number }[] {
+  const levels = [...new Set(list.map(difficulty))].sort((a, b) => a - b)
+  const out = list.map((e) => {
+    const g = levels.indexOf(difficulty(e))
+    const same = list.filter((x) => difficulty(x) === difficulty(e))
+    const from = levels.length > 1 ? (RAMP * g) / (levels.length - 1) : 0
+    const width = levels.length > 1 ? 1 - RAMP : 1
+    return { e, at: from + (width * (same.indexOf(e) + 0.5)) / same.length }
+  })
+  return out.sort((a, b) => a.at - b.at)
+}
+
+/** Listen nach ihren Stellen (0 bis 1) zu einer Folge verzahnen */
+function merge(...lists: { e: Exercise; at: number }[][]): Exercise[] {
+  return lists
+    .flat()
+    .map((x, i) => ({ ...x, i }))
+    .sort((a, b) => a.at - b.at || a.i - b.i)
+    .map((x) => x.e)
+}
+
+/**
+ * Übungsblock anordnen: einer festen Logik nach, aber gemischt statt in Abschnitten je Übungsart.
+ * - Verstehen: Wörter und Sätze gleichmäßig gemischt, sanft ansteigend (lesen eher vor hören, Wort erkennen eher vor
+ *   Wort schreiben oder hören).
+ * - Bilden (bauen, Lücken) folgt seinem Satz: kurz nachdem man ihn zum ersten Mal verstanden hat, mit mindestens
+ *   einer anderen Übung dazwischen. Sätze, die man schon kennt (im Block nur zu bilden oder in der Einführung schon
+ *   gebaut), verteilen sich über den ganzen Block, ebenfalls sanft ansteigend (nach der Übersetzung bauen eher vor nach
+ *   dem Gehörten). Wartet mehr als eine, kommt die zuerst, die am längsten wartet.
+ * - Nach dem Bilden kommt erst wieder etwas zum Verstehen; nur wenn mehr zu bilden als zu verstehen bleibt, zweimal
+ *   Bilden am Stück, nie dreimal. Die Runde beginnt nicht mit Bilden, und zwei Übungen zum selben Satz liegen nicht
+ *   direkt hintereinander (soweit es geht).
+ * So kommt Satzbau von Anfang an immer wieder dran: Wer nur einen Teil der Runde schafft, hat trotzdem Sätze gebaut.
+ * `before`: was in der Runde direkt davor kommt (Einführung einer Lektion), für den Abstand zum selben Satz und welche
+ * Sätze man schon gebaut hat.
+ */
+export function arrange(understand: readonly Exercise[], produce: readonly Exercise[], before: readonly Exercise[] = []): Exercise[] {
+  const built = new Set(before.filter(produces).map(sentenceOf))
+  // Sätze, die man danach bildet, unter gleich schweren zuerst verstehen: So beginnt das Bilden früh, und die nur zu
+  // verstehenden halten später Abstand zwischen dem Bilden
+  const later = (e: Exercise) => !produce.some((p) => sentenceOf(p) === sentenceOf(e)) || built.has(sentenceOf(e))
+  const translations = understand.filter((e) => e.kind === 'translate')
+  const base = merge(
+    ramp([...translations.filter((e) => !later(e)), ...translations.filter(later)]),
+    ramp(understand.filter((e) => e.kind !== 'translate')),
+  )
+  /** Sätze, die man im Block erst versteht und danach bildet */
+  const toUnderstand = new Set(base.map(sentenceOf).filter((id) => id !== undefined && !built.has(id)))
+  const bound = produce.filter((e) => toUnderstand.has(sentenceOf(e)!))
+  // Hat ein Satz etwas zu bilden, kommt sein erstes Verstehen so früh, dass danach noch Platz dafür ist (mit Abstand)
+  for (const id of new Set(bound.map(sentenceOf))) {
+    const i = base.findIndex((e) => sentenceOf(e) === id)
+    const latest = Math.max(0, base.length - 1 - SAME_SENTENCE_APART * bound.filter((e) => sentenceOf(e) === id).length)
+    if (i > latest) base.splice(latest, 0, ...base.splice(i, 1))
+  }
+  const n = base.length + produce.length
+  const out: Exercise[] = []
+  /** wo ein Satz zuletzt vorkam und wo er zum ersten Mal verstanden wurde */
+  const last = new Map<string, number>()
+  before.forEach((e, i) => {
+    const id = sentenceOf(e)
+    if (id) last.set(id, i - before.length)
+  })
+  const understoodAt = new Map<string, number>()
+  /** zu bilden, mit der Stelle, ab der die Übung dran sein darf */
+  const todo = [
+    ...bound.map((e) => ({ e, ready: () => (understoodAt.get(sentenceOf(e)!) ?? Infinity) + SAME_SENTENCE_APART })),
+    ...ramp(produce.filter((e) => !toUnderstand.has(sentenceOf(e)!))).map(({ e, at }) => ({ e, ready: () => Math.floor(at * n) })),
+  ]
+  const apart = (e: Exercise) => {
+    const id = sentenceOf(e)
+    return !id || (last.get(id) ?? -Infinity) <= out.length - SAME_SENTENCE_APART
+  }
+  const push = (e: Exercise) => {
+    const id = sentenceOf(e)
+    if (id) {
+      if (e.kind === 'translate' && !understoodAt.has(id)) understoodAt.set(id, out.length)
+      last.set(id, out.length)
+    }
+    out.push(e)
+  }
+  let b = 0
+  /**
+   * die Übung zum Bilden, die am längsten wartet (ohne `now`: auch noch nicht bereite), nicht direkt nach ihrem Satz
+   * und nicht vor dem Rest zum Verstehen, wenn der nur noch zu ihrem Satz gehört
+   */
+  const waiting = (now = Infinity) => {
+    let best = -1
+    todo.forEach((t, i) => {
+      const crowds = b < base.length && base.slice(b).every((e) => sentenceOf(e) === sentenceOf(t.e))
+      if (t.ready() <= now && apart(t.e) && !crowds && (best < 0 || t.ready() < todo[best].ready())) best = i
+    })
+    return best
+  }
+  while (b < base.length || todo.length) {
+    const k = out.length
+    const before1 = out[k - 1] ?? before[before.length + k - 1]
+    const before2 = out[k - 2] ?? before[before.length + k - 2]
+    const left = base.length - b
+    const next = waiting(k)
+    const pause = left > 0 && (k === 0 || (produces(before1) && (todo.length <= left || produces(before2))))
+    if (next >= 0 && !pause) {
+      push(todo.splice(next, 1)[0].e)
+    } else if (left > 0) {
+      // die nächste zum Verstehen, nicht direkt hinter einer zum selben Satz, soweit möglich
+      const j = base.findIndex((e, i) => i >= b && apart(e))
+      if (j > b) base.splice(b, 0, ...base.splice(j, 1))
+      push(base[b++])
+    } else {
+      // nur noch Bilden übrig (was dann am selben Satz klebt, löst separate)
+      push(todo.splice(Math.max(waiting(), 0), 1)[0].e)
+    }
+  }
+  return separate(out, before, toUnderstand)
+}
+
+const produces = (e: Exercise | undefined) => e?.kind === 'build' || e?.kind === 'gap'
+
+/**
+ * Was danach noch direkt hintereinander zum selben Satz liegt, auseinanderrücken: eine der beiden Übungen dorthin,
+ * wo es weniger solche Nachbarn gibt, ohne mehr als zweimal Bilden am Stück zu erzeugen, wo es sich vermeiden lässt,
+ * ohne Bilden an den Anfang oder (bei Sätzen aus `toUnderstand`) vor das erste Verstehen seines Satzes zu ziehen; bei
+ * gleich guten Stellen die nächste. Geht es nicht, bleibt es so.
+ */
+function separate(list: Exercise[], before: readonly Exercise[], toUnderstand: ReadonlySet<string | undefined>): Exercise[] {
+  const at = (l: readonly Exercise[], k: number) => (k >= 0 ? l[k] : before[before.length + k])
+  const neighbours = (l: readonly Exercise[]) => l.filter((e, k) => sentenceOf(e) !== undefined && sentenceOf(e) === sentenceOf(at(l, k - 1))).length
+  const thirds = (l: readonly Exercise[]) => l.filter((e, k) => produces(e) && produces(at(l, k - 1)) && produces(at(l, k - 2))).length
+  const score = (l: readonly Exercise[]) => neighbours(l) * (l.length + 1) + thirds(l)
+  const understoodFirst = (l: readonly Exercise[]) =>
+    l.every((e, k) => !produces(e) || !toUnderstand.has(sentenceOf(e)) || l.slice(0, k).some((u) => u.kind === 'translate' && u.id === sentenceOf(e)))
+  const inOrder = (l: readonly Exercise[]) => !(produces(l[0]) && l.some((e) => !produces(e))) && understoodFirst(l)
+  let current = score(list)
+  for (let i = 1; i < list.length && neighbours(list) > 0; i++) {
+    if (sentenceOf(list[i]) === undefined || sentenceOf(list[i]) !== sentenceOf(list[i - 1])) continue
+    let best: { l: Exercise[]; score: number; d: number } | undefined
+    for (const from of [i - 1, i])
+      for (let to = 0; to < list.length; to++) {
+        if (to === from) continue
+        const moved = list.slice()
+        moved.splice(to, 0, ...moved.splice(from, 1))
+        const s = score(moved)
+        const d = Math.abs(to - from)
+        if (s < current && inOrder(moved) && (!best || s < best.score || (s === best.score && d < best.d))) best = { l: moved, score: s, d }
+      }
+    if (!best) continue
+    list = best.l
+    current = best.score
+    i = 0
+  }
+  return list
+}
+
 /** Kandidat für einen Übungsblock; erzeugt wird die Übung erst, wenn sie in die Richtzeit passt */
 interface Slot {
   /** Übungsart, für die geschätzte Dauer */
   kind: ExerciseKind
-  /** 0: verstehen (Wörter, übersetzen, hören), 1: bilden (bauen, Lücken) */
+  /** 0: verstehen (Wörter, übersetzen, hören), 1: bilden (bauen, Lücken); im Block angeordnet von arrange */
   phase: 0 | 1
   /** Vorrang: 0 kommt immer (mit keepAll), sonst kleinere zuerst, solange Zeit ist */
   rank: number
@@ -247,10 +435,10 @@ function wordSlot(key: string, mode: number, rank: number, ctx: PlanContext): Sl
 }
 
 /**
- * Was in `seconds` passt, nach Vorrang; Gleichrangiges in der gegebenen Reihenfolge. Dann je Phase gemischt: erst
- * verstehen, dann bilden.
+ * Was in `seconds` passt, nach Vorrang; Gleichrangiges in der gegebenen Reihenfolge. Dann je Phase gemischt und
+ * angeordnet (arrange): Bilden kurz nach dem Verstehen seines Satzes, über den ganzen Block verteilt.
  */
-function fill(slots: readonly Slot[], seconds: number, keepAll: boolean, rng: Rng): Exercise[] {
+function fill(slots: readonly Slot[], seconds: number, keepAll: boolean, rng: Rng, before: readonly Exercise[] = []): Exercise[] {
   let left = seconds
   const chosen: Slot[] = []
   for (const s of [...slots].sort((a, b) => a.rank - b.rank)) {
@@ -260,12 +448,13 @@ function fill(slots: readonly Slot[], seconds: number, keepAll: boolean, rng: Rn
     left -= cost
   }
   const made = chosen.map((s) => ({ phase: s.phase, ex: s.make() }))
-  return ([0, 1] as const).flatMap((phase) =>
+  const [understand, produce] = ([0, 1] as const).map((phase) =>
     mixBlock(
       made.filter((m) => m.phase === phase).map((m) => m.ex),
       rng,
     ),
   )
+  return arrange(understand, produce, before)
 }
 
 /** Übungen für Wiederholungen: Wörter abfragen, Paare, Sätze in wechselnder Form */
@@ -378,7 +567,7 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
   // neue Wörter des Teils noch einmal in anderer Form, wenn dann noch Zeit ist
   quizWords.forEach((k) => slots.push(wordSlot(k, (modeOf.get(k) ?? 0) + 1, 6, ctx)))
 
-  return [...intro, ...fill(slots, seconds - secondsOf(intro), keepAll, ctx.rng)]
+  return [...intro, ...fill(slots, seconds - secondsOf(intro), keepAll, ctx.rng, intro)]
 }
 
 /**
@@ -410,7 +599,8 @@ export interface TrainingSet {
 /**
  * Training zum Stoff mehrerer Lektionen, etwa anderthalbmal so lang wie ein Teil: je Grammatikpunkt ein Lernsatz zum
  * Bauen (kommt immer), dann die neuen Wörter (Paare, Abfragen in wechselnder Form), dann weitere Sätze im Wechsel
- * verstehen und bauen, so viel in die Richtzeit passt. Erst verstehen, dann bilden.
+ * verstehen und bauen, so viel in die Richtzeit passt (Vorrang in dieser Reihenfolge). Angeordnet wie ein Übungsblock
+ * (arrange): leicht beginnen, Satzbau über das ganze Training verteilt.
  */
 export function planTraining(set: TrainingSet, ctx: PlanContext, seconds = TRAINING_SECONDS): Exercise[] {
   const slots: Slot[] = []
