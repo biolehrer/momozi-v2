@@ -1,9 +1,9 @@
 <script lang="ts">
   // Zahnrad oben rechts in Lektionen, Geschichten und Gesprächen: ein kleines Fenster für Einstellungen, die man mitten
   // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
-  // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tone-colors.ts), in
-  // Lektionen (`speak`) auch der Schalter für Sprechübungen samt laufender Pause. Weitere Punkte kommen als eigene Zeile
-  // dazu.
+  // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tone-colors.ts).
+  // Weitere Punkte kommen als eigene Zeile dazu. Sprechübungen haben bewusst keinen Schalter, nur „Ich kann gerade nicht
+  // sprechen“ in der Übung selbst.
   // Eine Wahl wirkt sofort, das Fenster bleibt offen, damit man sieht, was sich ändert; es schließt mit dem Zahnrad,
   // mit Escape, mit Antippen außerhalb oder wenn der Fokus es verlässt. Pfeiltasten wählen die Pinyin-Stufe wie bei
   // Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
@@ -11,11 +11,9 @@
   import Icon from './Icon.svelte'
   import { PINYIN_MODES, type PinyinMode } from '../lib/pinyin-mode'
   import { currentAutoStatusShort, setPinyinMode } from '../lib/pinyin-mode.svelte'
-  import { pauseEndLabel, resumeSpeaking, setSpeaking, speakPaused } from '../lib/speak.svelte'
-  import { micSupported } from '../lib/speech/mic.svelte'
   import { app, saveSettings } from '../lib/state.svelte'
 
-  let { open = $bindable(false), speak = false }: { open?: boolean; speak?: boolean } = $props()
+  let { open = $bindable(false) }: { open?: boolean } = $props()
 
   const LABEL: Record<PinyinMode, string> = { immer: 'Immer', automatisch: 'Automatisch', aus: 'Aus' }
 
@@ -107,15 +105,6 @@
         </span>
         <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => setToneColors(e.currentTarget.checked)} />
       </label>
-      {#if speak && micSupported()}
-        <label class="row">
-          <span class="row-text"><span class="label">Sprechübungen</span></span>
-          <input type="checkbox" class="switch" checked={app.settings.speak} onchange={(e) => setSpeaking(e.currentTarget.checked)} />
-        </label>
-        {#if app.settings.speak && speakPaused()}
-          <p class="status">Pause bis {pauseEndLabel()} Uhr · <button class="link" onclick={resumeSpeaking}>jetzt fortsetzen</button></p>
-        {/if}
-      {/if}
     </div>
   {/if}
 </div>
@@ -178,8 +167,10 @@
     cursor: pointer;
     touch-action: manipulation;
   }
+  /* gewählte Stufe leicht in der Akzentfarbe hervorgehoben (wie in den Optionen) */
   .seg button[aria-checked='true'] {
-    background: var(--surface);
+    background: var(--accent-soft);
+    color: var(--accent);
     box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
   }
   .seg button:focus-visible {
@@ -213,15 +204,6 @@
   }
   .sample {
     font-size: 1.1rem;
-  }
-  .link {
-    border: none;
-    background: none;
-    padding: 0;
-    font: inherit;
-    color: var(--accent);
-    text-decoration: underline;
-    cursor: pointer;
   }
   .switch:focus-visible {
     outline: 2px solid var(--accent);

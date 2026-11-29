@@ -42,16 +42,15 @@ describe('Sprechübungen einstreuen', () => {
   })
 })
 
-describe('Pause und Schalter', () => {
+describe('Pause', () => {
   const now = 1_000_000
   it('Pause dauert 20 Minuten', () => {
     expect(SPEAK_PAUSE_MINUTES).toBe(20)
     expect(pauseUntil(now) - now).toBe(20 * 60_000)
   })
-  it('Sprechübungen nur mit Schalter an, Mikrofon und ohne laufende Pause', () => {
-    const on = { on: true, supported: true, pausedUntil: 0 }
+  it('Sprechübungen nur mit Mikrofon und ohne laufende Pause', () => {
+    const on = { supported: true, pausedUntil: 0 }
     expect(speakingAllowed(on, now)).toBe(true)
-    expect(speakingAllowed({ ...on, on: false }, now)).toBe(false)
     expect(speakingAllowed({ ...on, supported: false }, now)).toBe(false)
     expect(speakingAllowed({ ...on, pausedUntil: pauseUntil(now) }, now + 60_000)).toBe(false)
     expect(speakingAllowed({ ...on, pausedUntil: pauseUntil(now) }, pauseUntil(now))).toBe(true)

@@ -1,7 +1,7 @@
 // Sprechübungen in Lektionen: ab und zu ein einzelnes Wort nachsprechen, verstreut zwischen den übrigen Übungen. Keine
 // eigene Sprech-Einheit, nichts davon zählt als Fehler: Eine Sprechübung lässt sich überspringen, nach höchstens zwei
 // Versuchen geht es immer weiter, und „Ich kann gerade nicht sprechen“ blendet Sprechübungen eine Weile aus (Bus,
-// Bahn, Büro). In den Optionen und im Zahnrad lassen sie sich ganz ausschalten.
+// Bahn, Büro). Einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht.
 // Geprüft wird auf dem Gerät (lib/speech/word-check.ts, Urteil lessonOk). Reine Rechenlogik ohne Svelte-Zustand.
 import type { Rng } from '../rng.ts'
 import { tonesOfKey } from '../speech/word-check.ts'
@@ -48,8 +48,6 @@ export function pauseUntil(now: number): number {
 }
 
 export interface SpeakState {
-  /** Schalter in den Optionen */
-  on: boolean
   /** Browser erlaubt ein Mikrofon */
   supported: boolean
   /** Pause bis (ms seit 1970), 0 ohne Pause */
@@ -58,5 +56,5 @@ export interface SpeakState {
 
 /** Kommen gerade Sprechübungen? */
 export function speakingAllowed(s: SpeakState, now: number): boolean {
-  return s.on && s.supported && s.pausedUntil <= now
+  return s.supported && s.pausedUntil <= now
 }
