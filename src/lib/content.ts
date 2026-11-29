@@ -49,7 +49,7 @@ export interface Lesson {
   extra?: string[]
   /** neue Grammatikpunkte (IDs) */
   grammar: string[]
-  /** Lernsätze: werden vorgestellt und geübt */
+  /** Lernsätze: werden gleich aus Bausteinen übersetzt (nicht erst fertig gezeigt) und geübt */
   sentences: string[]
   /** Übungssätze: werden nur geübt */
   practice: string[]
@@ -109,11 +109,14 @@ export interface Sentence {
   spoken: string
   /** deutsche Übersetzung */
   de: string
-  /** wörtliche Übersetzung (optional) */
+  /** wörtliche Übersetzung (optional; steht nach der ersten Antwort in der Rückmeldung) */
   lit?: string
-  /** kurzer Hinweis (optional) */
+  /** kurzer Hinweis (optional; steht nach der ersten Antwort in der Rückmeldung) */
   note?: string
-  /** weitere richtige Wortstellungen mit denselben Wörtern (für „Satz bauen“) */
+  /**
+   * weitere richtige Wortstellungen mit denselben Wörtern (für „Satz bauen“). Eine durch Komma abgetrennte Anrede am
+   * Anfang oder Ende gilt ohnehin an beiden Enden (answer.ts).
+   */
   alt?: string[]
 }
 

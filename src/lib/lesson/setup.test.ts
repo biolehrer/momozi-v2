@@ -81,7 +81,7 @@ describe('Übungsrunde zusammenstellen', () => {
   it('Wiederholungslektion: Wörter der Einheit, Sätze aus review, nichts Neues', () => {
     const plan = planForLesson(course, 2, [], NOW, audio, 3)
     expect(plan.length).toBeGreaterThan(3)
-    expect(plan.every((e) => e.kind !== 'word-intro' && e.kind !== 'sentence-intro')).toBe(true)
+    expect(plan.every((e) => e.kind !== 'word-intro' && e.kind !== 'grammar')).toBe(true)
     for (const id of plan.flatMap(itemsOf)) expect(['w:', 's:'].some((p) => id.startsWith(p))).toBe(true)
   })
 
@@ -198,7 +198,7 @@ describe('Übungsrunde zusammenstellen', () => {
     it('gemischte Runde einer geschafften Lektion: nichts Neues, Sätze aus allen Teilen', () => {
       const seen = new Set<string>()
       for (const plan of all('mix')) {
-        expect(plan.some((e) => e.kind === 'word-intro' || e.kind === 'sentence-intro' || e.kind === 'grammar')).toBe(false)
+        expect(plan.some((e) => e.kind === 'word-intro' || e.kind === 'grammar')).toBe(false)
         for (const id of plan.flatMap(itemsOf)) seen.add(id)
       }
       expect(seen.has('s:s2') && seen.has('s:s3')).toBe(true)

@@ -11,9 +11,7 @@ export type Exercise =
   | { kind: 'pairs'; keys: string[] }
   /** Grammatikpunkt erklären (keine Abfrage) */
   | { kind: 'grammar'; id: string }
-  /** neuen Satz vorstellen (keine Abfrage) */
-  | { kind: 'sentence-intro'; id: string }
-  /** Satz aus Wort-Bausteinen bauen – nach der deutschen Übersetzung oder nach dem Gehörten */
+  /** Satz aus Wort-Bausteinen bauen (mit Ablenkern) – nach der deutschen Übersetzung oder nach dem Gehörten */
   | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[] }
   /** deutsche Übersetzung wählen – zum chinesischen Satz oder zum Gehörten */
   | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[] }
@@ -24,7 +22,7 @@ export type ExerciseKind = Exercise['kind']
 
 /** Übungen ohne Abfrage: nur Vorstellen und Erklären */
 export function isIntro(e: Exercise): boolean {
-  return e.kind === 'word-intro' || e.kind === 'grammar' || e.kind === 'sentence-intro'
+  return e.kind === 'word-intro' || e.kind === 'grammar'
 }
 
 /** Was eine Übung abfragt – dafür wird das Ergebnis in der Lernkartei eingetragen */

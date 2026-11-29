@@ -1,25 +1,29 @@
 <script lang="ts">
-  // Satz aus Wort-Bausteinen bauen – nach der deutschen Übersetzung oder nach dem Gehörten. Antippen eines Bausteins
-  // spielt nur dieses Wort; nach der richtigen Lösung spielt die Lektion den ganzen Satz (views/Lesson.svelte).
-  // Richtig ist jede Folge, die den Satz oder eine weitere Wortstellung (alt) ergibt (lib/lesson/answer.ts).
+  // Satz aus Wort-Bausteinen bauen – nach der deutschen Übersetzung oder nach dem Gehörten, mit ein paar Ablenkern
+  // (lib/lesson/distractors.ts). Antippen eines Bausteins spielt nur dieses Wort; nach der Lösung spielt die Lektion
+  // den ganzen Satz (views/Lesson.svelte). Richtig ist jede Folge, die den Satz, eine weitere Wortstellung (alt) oder
+  // die Anrede am anderen Ende ergibt (lib/lesson/answer.ts). Satzzeichen stehen von selbst im Antwortfeld.
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey, playSentence } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
-  import { buildIsCorrect } from '../../lib/lesson/answer'
+  import { addressCheck, answerLayout, checkBuild, type BuildResult } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
-  import { plainHanzi } from '../../lib/sentence'
   import { app } from '../../lib/state.svelte'
 
   type Build = Extract<Exercise, { kind: 'build' }>
-  let { ex, pinyin, onresult }: { ex: Build; pinyin: boolean; onresult: (correct: boolean, note?: string) => void } = $props()
+  let { ex, pinyin, onresult }: { ex: Build; pinyin: boolean; onresult: (correct: boolean, note?: Exclude<BuildResult, 'exact' | false>) => void } =
+    $props()
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
   const tiles = $derived(ex.tiles.map((key, id) => ({ id, key, w: data.words.get(key)! })))
   let chosen = $state<number[]>([])
   let checked = $state<boolean | null>(null)
+  const isAddress = addressCheck(data.names)
+  /** Antwortfeld: gewählte Bausteine mit den Satzzeichen des Satzes an ihrer Stelle */
+  const layout = $derived(answerLayout(s.zh, chosen.map((id) => tiles[id].w.s)))
 
   onMount(() => {
     if (ex.prompt === 'audio' && app.settings.autoplay) playSentence(s)
@@ -36,11 +40,13 @@
 
   function check() {
     if (!chosen.length || checked !== null) return
-    const words = chosen.map((id) => tiles[id].w)
-    const ok = buildIsCorrect(s, words)
-    checked = ok
-    const built = words.map((w) => w.s).join('')
-    onresult(ok, ok && built !== plainHanzi(s.zh) ? 'alt' : undefined)
+    const res = checkBuild(
+      s,
+      chosen.map((id) => tiles[id].w),
+      isAddress,
+    )
+    checked = res !== false
+    onresult(res !== false, res === 'alt' || res === 'anrede' ? res : undefined)
   }
 
   function onkeydown(e: KeyboardEvent) {
@@ -62,7 +68,7 @@
 <svelte:window {onkeydown} />
 
 <div class="ex">
-  <p class="ex-label">{ex.prompt === 'de' ? 'Bilde den Satz' : 'Was hörst du? Bilde den Satz'}</p>
+  <p class="ex-label">{ex.prompt === 'de' ? 'Übersetze ins Chinesische' : 'Was hörst du? Bilde den Satz'}</p>
   <div class="prompt">
     {#if ex.prompt === 'de'}
       <p class="de-big">{s.de}</p>
@@ -72,11 +78,16 @@
   </div>
 
   <div class="answer-line" class:good={checked === true} class:bad={checked === false} aria-label="Deine Antwort">
-    {#each chosen as id (id)}
-      <button class="tile" disabled={checked !== null} onclick={() => tap(id)}>
-        {#if pinyin}<span class="t-py"><Pinyin n={tiles[id].w.n} /></span>{/if}
-        <span class="t-hz" lang="zh-Hans">{tiles[id].w.s}</span>
-      </button>
+    {#each layout as part (chosen[part.tile])}
+      {@const id = chosen[part.tile]}
+      <!-- Baustein und folgendes Satzzeichen bleiben beim Umbruch zusammen -->
+      <span class="answer-word">
+        <button class="tile" disabled={checked !== null} onclick={() => tap(id)}>
+          {#if pinyin}<span class="t-py"><Pinyin n={tiles[id].w.n} /></span>{/if}
+          <span class="t-hz" lang="zh-Hans">{tiles[id].w.s}</span>
+        </button>
+        {#if part.marks}<span class="punct" lang="zh-Hans" aria-hidden="true">{part.marks}</span>{/if}
+      </span>
     {/each}
     {#if !chosen.length}<span class="placeholder">Tippe die Wörter in der richtigen Reihenfolge an.</span>{/if}
   </div>
