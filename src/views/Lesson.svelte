@@ -356,10 +356,10 @@
 </div>
 
 {#if confirmExit}
-  <Popup title={training ? 'Training abbrechen?' : isReview ? 'Wiederholung abbrechen?' : 'Lektion abbrechen?'} onclose={() => (confirmExit = false)}>
+  <Popup title={training ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : 'Lektion verlassen?'} onclose={() => (confirmExit = false)}>
     <p>Dein Fortschritt in dieser Runde geht verloren. Bereits abgeschlossene Lektionen bleiben erhalten.</p>
     <div class="actions">
-      <button class="btn" onclick={leave}>Abbrechen</button>
+      <button class="btn" onclick={leave}>Verlassen</button>
       <button class="btn primary" onclick={() => (confirmExit = false)}>Weiterlernen</button>
     </div>
   </Popup>
