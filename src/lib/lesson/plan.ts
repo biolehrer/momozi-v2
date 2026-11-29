@@ -6,11 +6,14 @@
 // Ein Teil einer neuen Lektion („neu“):
 //   1. neue Wörter in Dreiergruppen: vorstellen, dann gleich abfragen (Bedeutung, Hören, Zeichen im Wechsel)
 //   2. Paare finden mit den neuen Wörtern
-//   3. je Grammatikpunkt (auch Kultur-Einschübe): erklären, dann gleich seine Lernsätze vorstellen und bauen, erst
+//   3. je Grammatikpunkt (auch Kultur-Einschübe): erklären, dann gleich seine Lernsätze aus Bausteinen bauen, erst
 //      danach der nächste Punkt. Welche Lernsätze zu welchem Punkt gehören, bestimmt sentencesByGrammar
 //      (content.ts), dieselbe Zuordnung, mit der die Inhaltsprüfung mindestens zwei Sätze je Punkt verlangt. So folgt
 //      nie eine Erklärung direkt auf die andere, und kein Satz wird vor der Regel gebaut, die er zeigt.
-//   4. übrige Lernsätze: vorstellen, dann aus Bausteinen bauen
+//   4. übrige Lernsätze bauen
+//   Lernsätze werden nicht erst fertig vorgestellt: Man übersetzt sie gleich selbst aus Bausteinen, mit ein paar
+//   Ablenkern als Fallen (selbst knobeln prägt sich besser ein). Die Rückmeldung zeigt danach den Satz, beim ersten
+//   Mal auch die wörtliche Übersetzung und den Hinweis.
 //   5. Übungsblock in zwei Phasen, erst verstehen (übersetzen, hören), dann bilden (bauen, Lücken): jeder Satz des
 //      Teils in zwei bis drei Formen, dazu Sätze aus früheren Teilen der Lektion, Wiederholungssätze und Fälliges aus
 //      der Lernkartei, so viel in die Richtzeit passt, Wichtiges zuerst (fill). Jeder Übungssatz und jede Lücke des
@@ -19,12 +22,13 @@
 // verstehen und bauen, dazu Wörter. Freie Wiederholung im Pfad und Wiederholungen ohne Teile: planPractice.
 // Gebaut werden nur Sätze aus mindestens zwei Wörtern: Ein Wort allein ist kein Satz und ein einzelner Baustein keine
 // Aufgabe. Zusammengesetzte Wörter liegen im Übungsblock im Wechsel ganz oder zerlegt als Bausteine (你好 oder 你 + 好).
+// Ablenker beim Satzbau: drei, nach dem Gehörten zwei (TILE_DISTRACTORS), Regeln in distractors.ts.
 // Namen (Zusatzwörter mit k: "name") werden nur vorgestellt und kommen dann in Sätzen vor: keine Wortabfrage, keine
 // Paare, keine Ablenker.
 import { BUILD_WORDS_MIN, newWordsOf, sentencesByGrammar, type Drill, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
 import { shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
-import { buildTiles, canSplit, sameMeaning, translationOptions, wordOptions } from './distractors.ts'
+import { buildTiles, canSplit, sameMeaning, translationOptions, wordOptions, type CourseSentences } from './distractors.ts'
 import type { Exercise, ExerciseKind } from './exercises.ts'
 
 export interface PlanContext {
@@ -39,7 +43,7 @@ export interface PlanContext {
   sentenceAudio: (id: string) => boolean
   /** Wörter für Ablenker in Abfragen, bevorzugte zuerst (Lektion, bekannte, weitere der Stufe); ohne Namen */
   wordPool: string[]
-  /** bekannte Wörter für Satzbausteine (nur Gelerntes, damit Ablenker lesbar sind); ohne Namen */
+  /** bekannte Wörter für Satzbausteine (nur Gelerntes, damit Ablenker lesbar sind), kürzlich gelernte zuerst; ohne Namen */
   tilePool: string[]
   /** bekannte Sätze für Übersetzungs-Ablenker, bevorzugte zuerst */
   sentencePool: string[]
@@ -48,6 +52,8 @@ export interface PlanContext {
    * in denen sich etwas zerlegen lässt; die Antwort wechselt bei jedem Aufruf. Fehlt es, bleiben die Wörter ganz.
    */
   splitTiles?: () => boolean
+  /** alle Sätze des Kurses: Ablenker dürfen keinen gleichwertigen anderen Satz ergeben, verwandte Wörter zuerst */
+  course?: CourseSentences
   rng: Rng
 }
 
@@ -78,7 +84,6 @@ export const SECONDS: Readonly<Record<ExerciseKind, number>> = {
   'word-choice': 7,
   pairs: 25,
   grammar: 45,
-  'sentence-intro': 12,
   build: 20,
   translate: 12,
   gap: 12,
@@ -94,6 +99,8 @@ const REVIEW_WORDS = 12
 
 const WORD_OPTIONS = 4
 const TRANSLATE_OPTIONS = 3
+/** Ablenker beim Satzbau nach der Übersetzung bzw. nach dem Gehörten (höchstens; distractors.ts begrenzt die Bausteine) */
+export const TILE_DISTRACTORS = { de: 3, audio: 2 } as const
 const GROUP = 3
 const PAIRS_MAX = 5
 const NONE: ReviewSet = { words: [], sentences: [] }
@@ -136,11 +143,12 @@ function translate(s: Sentence, prompt: 'zh' | 'audio', ctx: PlanContext): Exerc
  * Satz aus Bausteinen bauen; ein Satz aus nur einem Wort wird stattdessen übersetzt. `alternate`: zusammengesetzte
  * Wörter im Wechsel zerlegen (ctx.splitTiles), sonst bleiben sie ganz.
  */
-function build(s: Sentence, prompt: 'de' | 'audio', extra: number, ctx: PlanContext, alternate = false): Exercise {
+function build(s: Sentence, prompt: 'de' | 'audio', ctx: PlanContext, alternate = false): Exercise {
   if (!canBuild(s)) return translate(s, prompt === 'audio' ? 'audio' : 'zh', ctx)
   const p = prompt === 'audio' && !ctx.sentenceAudio(s.id) ? 'de' : prompt
   const split = alternate && !!ctx.splitTiles && canSplit(s, ctx.tilePool, ctx.word) && ctx.splitTiles()
-  return { kind: 'build', id: s.id, prompt: p, tiles: buildTiles(s, ctx.tilePool, ctx.word, extra, ctx.rng, split) }
+  const tiles = buildTiles(s, ctx.tilePool, ctx.word, TILE_DISTRACTORS[p], ctx.rng, { split, audio: p === 'audio', course: ctx.course })
+  return { kind: 'build', id: s.id, prompt: p, tiles }
 }
 
 /**
@@ -164,9 +172,9 @@ function sentenceForm(s: Sentence, f: Form, ctx: PlanContext): Exercise {
     case 'H':
       return translate(s, 'audio', ctx)
     case 'B':
-      return build(s, 'de', 2, ctx, true)
+      return build(s, 'de', ctx, true)
     default:
-      return build(s, 'audio', 1, ctx, true)
+      return build(s, 'audio', ctx, true)
   }
 }
 
@@ -295,11 +303,11 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
   const pairs = pairsOf([...quizWords, ...shuffle(ctx.tilePool.filter((k) => !words.includes(k)), ctx.rng)], ctx)
   if (pairs && quizWords.length >= 2) intro.push(pairs)
 
-  // 3. Grammatik: jeder Punkt mit seinen Lernsätzen (vorstellen, dann bauen mit einem Ablenker, Wörter ganz)
+  // 3. Grammatik: jeder Punkt mit seinen Lernsätzen, gleich selbst gebaut (nach der Übersetzung, Wörter ganz)
   const learn = part.sentences.map(ctx.sentence).filter((s): s is Sentence => !!s)
   const learnSentence = (id: string) => {
     const s = ctx.sentence(id)
-    if (s) intro.push({ kind: 'sentence-intro', id }, build(s, 'de', 1, ctx))
+    if (s) intro.push(build(s, 'de', ctx))
   }
   const { groups, rest } = sentencesByGrammar(part, (id) => ctx.grammar(id)?.examples)
   for (const g of groups) {
@@ -326,7 +334,7 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     const options = () => shuffle([right, ...d.wrong.filter((k) => ctx.word(k))], ctx.rng)
     slots.push({ kind: 'gap', phase: 1, rank: 0, make: () => ({ kind: 'gap', id: s.id, gap: d.gap, options: options() }) })
   }
-  // Lernsätze sind schon vorgestellt und gebaut: noch einmal verstehen, dann nach dem Gehörten bauen
+  // Lernsätze sind schon gebaut: noch einmal verstehen, dann nach dem Gehörten bauen
   learn.forEach((s, i) => slots.push(...formSlots(s, [i % 2 ? 'R' : 'H', 'D'], [1, 2], ctx)))
   // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion, aus der Lernkartei
   const once = (ids: readonly string[], rank: number, max: number, offset: number) => {

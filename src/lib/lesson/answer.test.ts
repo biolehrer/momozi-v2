@@ -1,0 +1,79 @@
+import { describe, expect, it } from 'vitest'
+import { addressCheck, answerLayout, checkBuild, clausesOf, punctuationOf, vocativeOrders } from './answer'
+
+const names = new Set(['丽娜|li4 na4', '欣怡|xin1 yi2', '王|wang2'])
+const isAddress = addressCheck(names)
+const w = (...s: string[]) => s.map((x) => ({ s: x }))
+
+const bye = { zh: '丽娜，再见！', words: ['丽娜|li4 na4', '再见|zai4 jian4'] }
+const helloLena = { zh: '你好，丽娜！', words: ['你好|ni3 hao3', '丽娜|li4 na4'] }
+const both = { zh: '丽娜、欣怡，你们好！', words: ['丽娜|li4 na4', '欣怡|xin1 yi2', '你们|ni3 men5', '好|hao3'] }
+const teacher = { zh: '王老师，我不懂。', words: ['王|wang2', '老师|lao3 shi1', '我|wo3', '不|bu4', '懂|dong3'] }
+const intro = { zh: '你好，我是老师。', words: ['你好|ni3 hao3', '我|wo3', '是|shi4', '老师|lao3 shi1'] }
+
+describe('Satzteile und Anrede', () => {
+  it('Satzteile zwischen Kommas; 、 trennt nur innerhalb eines Teils', () => {
+    expect(clausesOf(bye)).toEqual([['丽娜|li4 na4'], ['再见|zai4 jian4']])
+    expect(clausesOf(both)).toEqual([
+      ['丽娜|li4 na4', '欣怡|xin1 yi2'],
+      ['你们|ni3 men5', '好|hao3'],
+    ])
+    expect(clausesOf({ zh: '我是老师。', words: ['我|wo3', '是|shi4', '老师|lao3 shi1'] })).toEqual([['我|wo3', '是|shi4', '老师|lao3 shi1']])
+  })
+
+  it('Anrede vorn oder hinten: auch am anderen Ende richtig', () => {
+    expect(vocativeOrders(bye, isAddress)).toEqual(['再见丽娜'])
+    expect(vocativeOrders(helloLena, isAddress)).toEqual(['丽娜你好'])
+    expect(vocativeOrders(both, isAddress)).toEqual(['你们好丽娜欣怡'])
+    expect(vocativeOrders(teacher, isAddress)).toEqual(['我不懂王老师'])
+  })
+
+  it('ohne Anrede als eigenen Satzteil keine weitere Wortstellung', () => {
+    expect(vocativeOrders(intro, isAddress)).toEqual([])
+    expect(vocativeOrders({ zh: '丽娜是学生。', words: ['丽娜|li4 na4', '是|shi4', '学生|xue2 sheng1'] }, isAddress)).toEqual([])
+    // 我妈妈 ist keine Anrede, sondern das Thema des Satzes
+    expect(vocativeOrders({ zh: '我妈妈，她是老师。', words: ['我|wo3', '妈妈|ma1 ma5', '她|ta1', '是|shi4', '老师|lao3 shi1'] }, isAddress)).toEqual([])
+  })
+
+  it('Ergebnis: genau, weitere Wortstellung, Anrede am anderen Ende, falsch', () => {
+    expect(checkBuild(bye, w('丽娜', '再见'), isAddress)).toBe('exact')
+    expect(checkBuild(bye, w('再见', '丽娜'), isAddress)).toBe('anrede')
+    expect(checkBuild(bye, w('再见', '丽娜'))).toBe(false)
+    expect(checkBuild(intro, w('我', '是', '老师', '你好'), isAddress)).toBe(false)
+    const alt = { zh: '我今年二十二岁。', alt: ['今年我二十二岁。'], words: ['我|wo3', '今年|jin1 nian2', '二十二|er4 shi2 er4', '岁|sui4'] }
+    expect(checkBuild(alt, w('今年', '我', '二十二', '岁'), isAddress)).toBe('alt')
+  })
+})
+
+describe('Satzzeichen im Antwortfeld', () => {
+  it('Satzzeichen mit ihrer Stelle in gelesenen Zeichen', () => {
+    expect(punctuationOf('你好，丽娜！')).toEqual([
+      { at: 2, text: '，' },
+      { at: 4, text: '！' },
+    ])
+    expect(punctuationOf('丽娜、欣怡，你们好！')).toEqual([
+      { at: 2, text: '、' },
+      { at: 4, text: '，' },
+      { at: 7, text: '！' },
+    ])
+  })
+
+  const t = (...marks: string[]) => marks.map((m, tile) => ({ tile, marks: m }))
+
+  it('Schlusszeichen steht hinter dem letzten Baustein', () => {
+    expect(answerLayout('我是美国人。', ['我', '是', '美国', '人'])).toEqual(t('', '', '', '。'))
+    expect(answerLayout('我是美国人。', ['我'])).toEqual(t('。'))
+    expect(answerLayout('我是美国人。', [])).toEqual([])
+  })
+
+  it('Komma an seiner Stelle; hängt es am Ende, noch kein Schlusszeichen', () => {
+    expect(answerLayout('你好，丽娜！', ['你好'])).toEqual(t('，'))
+    expect(answerLayout('你好，丽娜！', ['你好', '丽娜'])).toEqual(t('，', '！'))
+    // zerlegt gebaut: das Komma kommt erst nach 好
+    expect(answerLayout('你好，丽娜！', ['你', '好', '丽娜'])).toEqual(t('', '，', '！'))
+    // Anrede am anderen Ende: steht genauso richtig da
+    expect(answerLayout('丽娜，再见！', ['再见', '丽娜'])).toEqual(t('，', '！'))
+    // mehrere Zeichen an einer Stelle bleiben zusammen
+    expect(answerLayout('一、二、三！', ['一', '二', '三'])).toEqual(t('、', '、', '！'))
+  })
+})

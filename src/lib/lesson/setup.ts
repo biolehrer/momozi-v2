@@ -14,6 +14,7 @@ import {
 import { pickForReview, type MemoryItem } from '../memory.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
+import { sentenceIndex, type CourseSentences } from './distractors.ts'
 import type { Exercise } from './exercises.ts'
 import { LESSON_SECONDS, PART_SECONDS, planLesson, planPractice, planReview, type PlanContext, type ReviewSet } from './plan.ts'
 
@@ -53,6 +54,14 @@ export type LessonRound = number | 'mix'
 const isWord = (id: string) => id.startsWith('w:')
 const isSentence = (id: string) => id.startsWith('s:')
 
+/** Sätze des Kurses, einmal je Kurs aufbereitet (für die Ablenker beim Satzbau) */
+const indexes = new WeakMap<ReadonlyMap<string, Sentence>, CourseSentences>()
+function courseSentences(c: CourseIndex): CourseSentences {
+  let index = indexes.get(c.sentences)
+  if (!index) indexes.set(c.sentences, (index = sentenceIndex(c.sentences.values())))
+  return index
+}
+
 /** Fällige Elemente in Wörter und Sätze aufteilen; nur was `allowed` erlaubt (bis dahin gelernt) */
 export function splitItems(items: readonly MemoryItem[], allowed: (id: string) => boolean): ReviewSet {
   const ok = items.filter((i) => allowed(i.id))
@@ -62,6 +71,7 @@ export function splitItems(items: readonly MemoryItem[], allowed: (id: string) =
 /**
  * Was eine Runde braucht. Ablenker: erst `first`, dann Bekanntes, dann weitere Wörter der Stufe außer `later` (Wörter
  * späterer Teile derselben Lektion: sie sollen nicht als falsche Antwort auftauchen, kurz bevor man sie lernt).
+ * Satzbausteine nur aus Bekanntem: erst `first`, dann das zuletzt Gelernte (`known` in Lernreihenfolge).
  */
 function context(
   c: CourseIndex,
@@ -89,9 +99,10 @@ function context(
       return !!s && audio.sentence(s)
     },
     wordPool: [...first.filter((k) => !isName(k)), ...shuffle(knownList.filter((k) => !first.includes(k)), rng), ...shuffle(rest, rng)],
-    tilePool: knownList,
+    tilePool: [...first.filter((k) => known.has(k) && !isName(k)), ...knownList.filter((k) => !first.includes(k)).reverse()],
     sentencePool: sentences,
     splitTiles: () => (split = !split),
+    course: courseSentences(c),
     rng,
   }
 }
