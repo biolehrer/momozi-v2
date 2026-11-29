@@ -136,7 +136,7 @@
 
 <svelte:head><title>Töne üben – Momozì 2</title></svelte:head>
 
-<div class="drill">
+<div class="drill ink">
   <div class="top">
     <button class="icon-btn" aria-label="Übung schließen" onclick={leave}><Icon name="close" /></button>
     {#if !finished}
@@ -406,8 +406,8 @@
     width: 116px;
     height: 116px;
     border-radius: 22px;
-    background: var(--accent);
-    color: #fff8ef;
+    background: var(--seal);
+    color: var(--seal-ink);
     display: flex;
     align-items: center;
     justify-content: center;

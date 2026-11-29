@@ -1,7 +1,8 @@
 <script lang="ts">
   // Schwebendes Fenster mit Rand ringsum (auch auf dem Handy) statt einer neuen Seite. Schließt mit Esc, Tippen
   // daneben oder der Schließen-Taste. Kleine Fenster (sheet, etwa die Lektion im Pfad) sind schmaler, haben eine
-  // ruhige Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt.
+  // ruhige Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt (sie liegt dann über
+  // dem abgedunkelten Grund, siehe TabBar.svelte).
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
 
@@ -81,17 +82,15 @@
     white-space: normal;
     overflow: visible;
   }
-  /* Handy: unten über der Tab-Leiste (Breiten wie in TabBar.svelte) */
+  /* Handy: unten über der schwebenden Tab-Leiste (Breiten wie in TabBar.svelte) */
   @media (max-width: 699px) {
-    .backdrop.sheet {
-      bottom: calc(var(--tabbar-h) + var(--safe-bottom));
-    }
     .popup.sheet {
       top: auto;
-      bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 8px);
+      bottom: calc(var(--tabbar-space) + 8px);
       transform: translateX(-50%);
-      width: calc(100vw - 16px);
-      max-height: calc(100dvh - var(--tabbar-h) - var(--safe-bottom) - var(--safe-top) - 24px);
+      /* so breit wie die Tab-Leiste darunter */
+      width: calc(100vw - 24px - var(--safe-left) - var(--safe-right));
+      max-height: calc(100dvh - var(--tabbar-space) - var(--safe-top) - 24px);
       animation: sheet-in 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
     }
   }
