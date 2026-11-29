@@ -152,13 +152,40 @@ export interface TextLine {
   note?: string
 }
 
-/** Verständnisfrage auf Deutsch: nach der Zeile `at` (ohne: am Ende), 2 bis 4 Antworten, `answer` ist die richtige */
+/**
+ * Verständnisfrage auf Deutsch: 2 bis 4 Antworten, `answer` ist die richtige. `at`: die Zeile, in der die Antwort steht
+ * („Wo steht das?“ markiert sie); Fragen mit `at` stehen in der Reihenfolge ihrer Zeilen.
+ */
 export interface TextQuestion {
+  type?: undefined
   at?: string
   q: string
   options: string[]
   answer: number
 }
+
+/** Lücke in einer Zeile des Texts wie die drills der Lektionen: richtig ist `words[gap]` der Zeile, dazu zwei Ablenker */
+export interface TextGap {
+  type: 'gap'
+  line: string
+  gap: number
+  wrong: string[]
+}
+
+/** 3 bis 4 Zeilen des Texts in die richtige Reihenfolge bringen; in den Daten stehen sie in der Reihenfolge des Texts */
+export interface TextOrder {
+  type: 'order'
+  lines: string[]
+}
+
+/** Wortpaare: 3 bis 5 Wörter aus dem Text ihrer Bedeutung zuordnen */
+export interface TextPairs {
+  type: 'pairs'
+  words: string[]
+}
+
+/** Aufgabe zu einem Text, in der Reihenfolge der Daten: Verständnisfrage (ohne `type`), Lücke, Reihenfolge, Wortpaare */
+export type TextTask = TextQuestion | TextGap | TextOrder | TextPairs
 
 /** Geschichte, Gespräch oder Podcast */
 export interface ReadingText {
@@ -171,7 +198,8 @@ export interface ReadingText {
   /** nur Gespräch: Schlüssel aus `speakers`, den die Lernenden spielen (steht rechts, wie eigene Nachrichten) */
   role?: string
   lines: TextLine[]
-  questions: TextQuestion[]
+  /** Aufgaben nach dem Lesen (Verständnisfragen und die Formen aus TextTask) */
+  questions: TextTask[]
   reviewed?: Reviewed
 }
 

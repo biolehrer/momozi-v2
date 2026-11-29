@@ -1,6 +1,7 @@
 <script lang="ts">
   // Paare finden: Zeichen links, Bedeutung rechts (nur die erste Bedeutung, damit die Kacheln gleich groß bleiben).
-  // Ein Fehler zählt für beide beteiligten Wörter. Pinyin je Wort nach der Pinyin-Stufe (lib/pinyin-mode.ts).
+  // Ein Fehler zählt für beide beteiligten Wörter; onmistake meldet ihn sofort (Geschichte: bleibt gezählt, auch wenn man
+  // zwischendurch im Text nachschlägt). Pinyin je Wort nach der Pinyin-Stufe (lib/pinyin-mode.ts).
   import { untrack } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -13,7 +14,17 @@
   import { shuffle } from '../../lib/rng'
 
   type Pairs = Extract<Exercise, { kind: 'pairs' }>
-  let { ex, pinyin, onresult }: { ex: Pairs; pinyin: PinyinShow; onresult: (correct: boolean, wrongItems: string[]) => void } = $props()
+  let {
+    ex,
+    pinyin,
+    onresult,
+    onmistake,
+  }: {
+    ex: Pairs
+    pinyin: PinyinShow
+    onresult: (correct: boolean, wrongItems: string[]) => void
+    onmistake?: (wrongItems: string[]) => void
+  } = $props()
 
   const data = course.data!
   // einmal mischen, wenn die Übung erscheint
@@ -37,6 +48,7 @@
     } else {
       mistakes.add(l)
       mistakes.add(r)
+      onmistake?.([l, r].map(wordItem))
       flash = [`l:${l}`, `r:${r}`]
       setTimeout(() => (flash = []), 450)
     }

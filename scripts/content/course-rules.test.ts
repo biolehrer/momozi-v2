@@ -829,6 +829,121 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
     expectProblem(c, 'questions[0].q: Leerzeichen am Anfang oder Ende')
   })
 
+  it('Fragen mit Bezug auf eine Zeile folgen dem Text', () => {
+    const c = withNodes()
+    podcast(c).questions.push({ at: 'h1-pc01-02', q: 'Was sagt Paul?', options: ['dass er kein Lehrer ist', 'wie er heißt'], answer: 0 })
+    expect(run(c).problems).toEqual([])
+    podcast(c).questions.reverse()
+    expectProblem(c, 'questions[1]: at „h1-pc01-01“ steht im Text vor „h1-pc01-02“, der Zeile einer früheren Frage')
+  })
+
+  describe('Aufgaben zum Text: Lücke, Reihenfolge, Paare', () => {
+    const gap = (extra: Record<string, unknown> = {}) => ({ type: 'gap', line: 'h1-st01-03', gap: 3, wrong: ['吗|ma5', '好|hao3'], ...extra })
+    const order = (lines = ['h1-st01-01', 'h1-st01-02', 'h1-st01-03']) => ({ type: 'order', lines })
+    const pairs = (words = ['我|wo3', '老师|lao3 shi1', '保罗|bao3 luo2']) => ({ type: 'pairs', words })
+    /** Geschichte mit Verständnisfrage und den Aufgaben */
+    function withTasks(...tasks: Record<string, unknown>[]) {
+      const c = withNodes()
+      story(c).questions.push(...tasks)
+      return c
+    }
+    /** wie run, mit zusätzlichen oder geänderten HSK-1-Wörtern */
+    function problemsWith(c: Course, ...changed: Word[]) {
+      const input = inputOf(c)
+      input.hsk = new Map([...input.hsk, ...changed.map((w): [string, { word: Word; level: number }] => [`${w.s}|${w.n}`, { word: w, level: 1 }])])
+      return checkCourse(input).problems.join('\n')
+    }
+
+    it('korrekte Aufgaben bestehen, auch im Gespräch', () => {
+      expect(run(withTasks(gap(), order(), pairs())).problems).toEqual([])
+      const c = withNodes()
+      conversation(c).questions.push({ type: 'gap', line: 'h1-cv01-01', gap: 2, wrong: ['好|hao3', '不|bu4'] }, { type: 'pairs', words: ['你|ni3', '我|wo3', '老师|lao3 shi1'] })
+      expect(run(c).problems).toEqual([])
+    })
+
+    it('unbekannte Art, unbekannte Felder, mindestens eine Verständnisfrage', () => {
+      expectProblem(withTasks({ ...gap(), type: 'luecke' }), 'questions[1]: type „luecke“ gibt es nicht (gap, order, pairs; ohne type eine Verständnisfrage)')
+      expectProblem(withTasks(gap({ q: 'Welches Wort fehlt?' })), 'questions[1]: unbekanntes Feld „q“')
+      expectProblem(withTasks(order(), { ...pairs(), lines: [] }), 'questions[2]: unbekanntes Feld „lines“')
+      const c = withTasks(gap())
+      story(c).questions.shift()
+      expectProblem(c, 'questions: mindestens eine Verständnisfrage (Aufgabe ohne type)')
+    })
+
+    it('Lücke: Zeile dieses Texts, gültige Stelle, Wort nur einmal in der Zeile', () => {
+      expectProblem(withTasks(gap({ line: 'h1-cv01-01' })), 'questions[1]: line „h1-cv01-01“ ist keine Zeile dieses Texts')
+      expectProblem(withTasks(gap({ gap: 4 })), 'questions[1]: gap 4 liegt außerhalb der Zeile')
+      expectProblem(withTasks(gap({ gap: -1 })), 'questions[1]: gap muss eine Zahl ab 0 sein')
+      expectProblem(withTasks(gap({ gap: '3' })), 'questions[1]: gap muss eine Zahl ab 0 sein')
+      const c = withTasks(gap({ line: 'h1-st01-04', gap: 0 }))
+      story(c).lines.push({ id: 'h1-st01-04', zh: '我是我。', words: ['我|wo3', '是|shi4', '我|wo3'], spoken: 'wo3/shi4/wo3 .', de: 'Ich bin ich.' })
+      expectProblem(c, 'questions[1]: „我“ steht mehrmals in der Zeile: Die Lücke verrät sich')
+    })
+
+    it('Lücke: genau zwei verschiedene Ablenker, die den Satz nicht richtig lassen', () => {
+      expectProblem(withTasks(gap({ wrong: ['吗|ma5'] })), 'questions[1]: wrong: genau 2 Ablenker, nicht 1')
+      expectProblem(withTasks(gap({ wrong: ['吗|ma5', '好|hao3', '你|ni3'] })), 'wrong: genau 2 Ablenker, nicht 3')
+      expectProblem(withTasks(gap({ wrong: ['吗|ma5', '吗|ma5'] })), 'questions[1]: wrong: doppelt: 吗|ma5')
+      expectProblem(withTasks(gap({ wrong: ['吗|ma5', '老师|lao3 shi1'] })), 'questions[1]: Ablenker „老师|lao3 shi1“ ist das richtige Wort')
+      expectProblem(withTasks(gap({ wrong: ['吗|ma5', '老|lao3'] })), 'questions[1]: Ablenker „老|lao3“ steht in keiner Wortliste')
+      // dieselben Zeichen mit anderer Lesung: als Ablenker sähe es aus wie das richtige Wort
+      let c = withTasks(gap({ wrong: ['吗|ma5', '老师|lao3 shi5'] }))
+      expect(problemsWith(c, W('老师', 'lao3 shi5', 'Lehrer(in)'))).toContain('Ablenker „老师|lao3 shi5“ hat dieselben Zeichen wie das richtige Wort')
+      c = withTasks(gap({ wrong: ['吗|ma2', '吗|ma5'] }))
+      expect(problemsWith(c, W('吗', 'ma2', 'was'))).toContain('Ablenker „吗|ma2“ und „吗|ma5“ haben dieselben Zeichen')
+      // Wörter, die einander oft ersetzen: 我真好 wäre auch richtig
+      c = withTasks(gap({ line: 'h1-st01-04', gap: 1, wrong: ['吗|ma5', '真|zhen1'] }))
+      story(c).lines.push({ id: 'h1-st01-04', zh: '我很好。', words: ['我|wo3', '很|hen3', '好|hao3'], spoken: 'wo3/hen3/hao3 .', de: 'Mir geht es gut.' })
+      expect(problemsWith(c, W('真', 'zhen1', 'wirklich'))).toContain(
+        'Ablenker „真|zhen1“ kann „很|hen3“ oft ersetzen (INTERCHANGEABLE in distractors.ts): Der Satz könnte richtig bleiben',
+      )
+      // eine gemeinsame Bedeutung allein schließt einen Ablenker nicht aus (两/二 üben gerade den Unterschied)
+      c = withTasks(gap({ wrong: ['吗|ma5', '教师|jiao4 shi1'] }))
+      expect(problemsWith(c, W('教师', 'jiao4 shi1', 'Lehrer(in)'))).not.toContain('Der Satz könnte richtig bleiben')
+    })
+
+    it('Lücke: Ablenker sind an der Stelle im Pfad schon gelernt', () => {
+      expectProblem(withTasks(gap({ wrong: ['吗|ma5', '也|ye3'] })), 'stories.json h1-st01: questions[1]: Ablenker „也|ye3“ ist bis hierhin nicht gelernt')
+      // vor h1-l02 ist 吗 noch nicht gelernt
+      const c = withTasks(gap())
+      const lessons = c.lessons.units[0].lessons
+      lessons.splice(1, 0, ...lessons.splice(3, 1))
+      story(c).lines.pop()
+      story(c).questions = [{ q: 'Wer ist Paul?', options: ['ich', 'du'], answer: 0 }, gap({ line: 'h1-st01-02', gap: 2, wrong: ['吗|ma5', '你|ni3'] })]
+      expectProblem(c, 'questions[1]: Ablenker „吗|ma5“ ist bis hierhin nicht gelernt')
+    })
+
+    it('Reihenfolge: 3 bis 4 verschiedene Zeilen dieses Texts in Textreihenfolge, keine gleich lautend', () => {
+      expectProblem(withTasks(order(['h1-st01-01', 'h1-st01-02'])), 'questions[1]: 3 bis 4 Zeilen (lines), nicht 2')
+      expectProblem(withTasks(order(['h1-st01-01', 'h1-st01-02', 'h1-cv01-01'])), 'questions[1]: lines: „h1-cv01-01“ ist keine Zeile dieses Texts')
+      expectProblem(withTasks(order(['h1-st01-01', 'h1-st01-03', 'h1-st01-02'])), 'questions[1]: lines: in der Reihenfolge des Texts angeben')
+      expectProblem(withTasks(order(['h1-st01-01', 'h1-st01-01', 'h1-st01-02'])), 'questions[1]: lines: doppelt: h1-st01-01')
+      expectProblem(withTasks({ type: 'order' }), 'questions[1]: lines fehlt')
+      let c = withTasks(order(['h1-st01-01', 'h1-st01-02', 'h1-st01-03', 'h1-st01-04', 'h1-st01-05']))
+      story(c).lines.push(
+        { id: 'h1-st01-04', zh: '你是老师。', words: ['你|ni3', '是|shi4', '老师|lao3 shi1'], spoken: 'ni3/shi4/lao3 shi1 .', de: 'Du bist Lehrer.' },
+        { id: 'h1-st01-05', zh: '你好。', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 .', de: 'Hallo.' },
+      )
+      expectProblem(c, 'questions[1]: 3 bis 4 Zeilen (lines), nicht 5')
+      c = withTasks(order(['h1-st01-01', 'h1-st01-02', 'h1-st01-05']))
+      story(c).lines.push({ id: 'h1-st01-05', zh: '你好。', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 .', de: 'Hallo.' })
+      expectProblem(c, 'questions[1]: lines: „h1-st01-01“ und „h1-st01-05“ lauten gleich, die Reihenfolge wäre nicht eindeutig')
+    })
+
+    it('Paare: 3 bis 5 Wörter aus dem Text, verschiedene Zeichen und Bedeutungen', () => {
+      expectProblem(withTasks(pairs(['我|wo3', '老师|lao3 shi1'])), 'questions[1]: 3 bis 5 Wörter (words), nicht 2')
+      expectProblem(withTasks(pairs(['我|wo3', '老师|lao3 shi1', '保罗|bao3 luo2', '你好|ni3 hao3', '不|bu4', '是|shi4'])), 'nicht 6')
+      expectProblem(withTasks(pairs(['我|wo3', '老师|lao3 shi1', '好|hao3'])), 'questions[1]: words: „好|hao3“ kommt im Text nicht vor')
+      expectProblem(withTasks(pairs(['我|wo3', '老师|lao3 shi1', '老|lao3'])), 'questions[1]: words: „老|lao3“ steht in keiner Wortliste')
+      expectProblem(withTasks(pairs(['我|wo3', '我|wo3', '老师|lao3 shi1'])), 'questions[1]: words: doppelt: 我|wo3')
+      // gemeinsame Bedeutung oder gleiche Kurzbedeutung: Zwei Karten passten zu einer Bedeutung
+      let c = withTasks(pairs(['我|wo3', '老师|lao3 shi1', '是|shi4']))
+      expect(problemsWith(c, W('是', 'shi4', 'sein; ich'))).toContain('words: „我|wo3“ und „是|shi4“ teilen eine Bedeutung, die Paare wären nicht eindeutig')
+      c = withTasks(pairs(['不|bu4', '老师|lao3 shi1', '是|shi4']))
+      expect(problemsWith(c, W('不', 'bu4', '(Partikel)'), W('是', 'shi4', '(Partikel)'))).toContain('words: „不|bu4“ und „是|shi4“ teilen eine Bedeutung')
+    })
+  })
+
   it('Zeilen-IDs: eindeutig im Text, über alle Texte und neben den Sätzen', () => {
     let c = withNodes()
     story(c).lines[1].id = 'h1-st01-01'
