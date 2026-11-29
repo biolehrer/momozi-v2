@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { TextLine, TextQuestion } from './content'
-import { chatSides, namedLines, questionOrder, readingShare } from './story'
+import { chatSides, namedLines, nextLineHelp, questionOrder, readingShare } from './story'
 
 const line = (id: string, who?: string): TextLine => ({ id, ...(who ? { who } : {}), zh: '好。', words: ['好|hao3'], spoken: 'hao3 .', de: 'Gut.' })
 const question = (q: string, at?: string): TextQuestion => ({ ...(at ? { at } : {}), q, options: ['Ja', 'Nein'], answer: 0 })
@@ -58,5 +58,18 @@ describe('namedLines', () => {
     const lines = [line('0'), line('1', 'a'), line('2', 'lena'), line('3', 'b'), line('4', 'lena'), line('5', 'a')]
     const sides = chatSides({ role: 'lena', lines })
     expect([...namedLines(lines, sides)]).toEqual(['1', '2', '3', '5'])
+  })
+})
+
+describe('nextLineHelp', () => {
+  it('fehlt Pinyin: erst das Pinyin, dann die Übersetzung, dann wieder zu', () => {
+    expect(nextLineHelp('keine', true)).toBe('pinyin')
+    expect(nextLineHelp('pinyin', true)).toBe('übersetzung')
+    expect(nextLineHelp('übersetzung', true)).toBe('keine')
+  })
+
+  it('steht über allen Wörtern Pinyin: gleich die Übersetzung', () => {
+    expect(nextLineHelp('keine', false)).toBe('übersetzung')
+    expect(nextLineHelp('übersetzung', false)).toBe('keine')
   })
 })

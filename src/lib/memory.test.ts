@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { daysUntilDue, isDue, MAX_BOX, pickForReview, rememberResult, type MemoryItem } from './memory'
+import { daysUntilDue, isDue, isSecure, MAX_BOX, pickForReview, rememberResult, runOf, type MemoryItem } from './memory'
 
 // Zeitzone Europe/Berlin (vitest.config.ts)
 const at = (d: number, h = 20) => new Date(2026, 10, d, h, 0).getTime()
@@ -34,6 +34,53 @@ describe('rememberResult', () => {
     let m: MemoryItem | undefined
     for (let i = 0; i < 20; i++) m = rememberResult(m, 'x', true, at(1))
     expect(m!.box).toBe(MAX_BOX)
+  })
+})
+
+describe('richtige Runden in Folge und sicher gelernt', () => {
+  it('jede richtige Runde zählt weiter, ein Fehler setzt auf 0', () => {
+    let m = rememberResult(undefined, 'w:你|ni3', true, at(1))
+    m = rememberResult(m, 'w:你|ni3', true, at(2))
+    expect(m.run).toBe(2)
+    m = rememberResult(m, 'w:你|ni3', false, at(3))
+    expect(m.run).toBe(0)
+    m = rememberResult(m, 'w:你|ni3', true, at(4))
+    expect(m.run).toBe(1)
+  })
+
+  it('Einträge von vor dem Feld: so viele richtige Runden, wie das Fach hoch ist', () => {
+    const old: MemoryItem = { id: 'w:好|hao3', box: 4, due: at(1), seen: 5, wrong: 1, last: at(1) }
+    expect(runOf(old)).toBe(4)
+    expect(rememberResult(old, old.id, true, at(2)).run).toBe(5)
+  })
+
+  it('sicher ab Fach 3, also nach drei richtigen Runden ohne Fehler', () => {
+    let m: MemoryItem | undefined
+    expect(isSecure(m)).toBe(false)
+    for (const d of [1, 2, 4]) {
+      expect(isSecure(m)).toBe(false)
+      m = rememberResult(m, 'x', true, at(d))
+    }
+    expect(m!.box).toBe(3)
+    expect(isSecure(m)).toBe(true)
+  })
+
+  it('nach einem Fehler nicht mehr sicher, erst nach der nächsten richtigen Runde wieder (wenn das Fach reicht)', () => {
+    let m: MemoryItem = { id: 'x', box: 6, due: at(1), seen: 6, wrong: 0, last: at(1), run: 6 }
+    expect(isSecure(m)).toBe(true)
+    m = rememberResult(m, 'x', false, at(2))
+    expect(m.box).toBe(4)
+    expect(isSecure(m)).toBe(false)
+    m = rememberResult(m, 'x', true, at(3))
+    expect(isSecure(m)).toBe(true)
+
+    // aus Fach 3 fällt ein Fehler auf Fach 1: zwei richtige Runden bis Fach 3
+    let n: MemoryItem = { id: 'y', box: 3, due: at(1), seen: 3, wrong: 0, last: at(1), run: 3 }
+    n = rememberResult(n, 'y', false, at(2))
+    n = rememberResult(n, 'y', true, at(3))
+    expect(isSecure(n)).toBe(false)
+    n = rememberResult(n, 'y', true, at(4))
+    expect(isSecure(n)).toBe(true)
   })
 })
 

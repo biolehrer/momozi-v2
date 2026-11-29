@@ -1,5 +1,6 @@
 // mit Endung, damit auch Node (scripts/check-content.ts) die Datei direkt laden kann
 import { normalizeNumeric } from './pinyin.ts'
+import type { PinyinMode } from './pinyin-mode.ts'
 
 /**
  * Ein Wort – gleiche Form wie in Momozi, damit sich der Bereich „Zeichen“ später ohne Umbau übernehmen lässt.
@@ -52,8 +53,11 @@ export interface Settings {
   autoplay: boolean
   /** Pinyin nach Ton einfärben */
   toneColors: boolean
-  /** Pinyin über den Zeichen in Übungen (neue Wörter und Sätze zeigen es immer) */
-  showPinyin: boolean
+  /**
+   * Pinyin über den Zeichen in Übungen, Geschichten und Gesprächen (lib/pinyin-mode.ts): immer, automatisch (nicht über
+   * sicheren Wörtern) oder aus. Neue Wörter und die Lösung nach einer Antwort zeigen es immer.
+   */
+  pinyin: PinyinMode
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
 }
