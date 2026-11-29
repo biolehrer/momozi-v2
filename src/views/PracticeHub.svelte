@@ -1,0 +1,262 @@
+<script lang="ts">
+  // Bereich „Üben“ (Tab neben „Lernen“): alles, was zum Lernpfad dazukommt. Oben groß „Wiederholen“, die freie
+  // Wiederholung der Lernkartei (#/wiederholen), mit den fälligen Wörtern und Sätzen (dueSummary in lib/memory.ts).
+  // Darunter die Grundlagen als Kacheln: Pinyin lernen (kommt später), Töne (Erklärung und Hörübung, #/toene), Zeichen
+  // üben (#/schreiben; dort zieht später Momozì ein) und Sprechen (Versuch, #/sprechen). Weitere Zusatzübungen kommen
+  // als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
+  import Header from '../components/Header.svelte'
+  import Icon from '../components/Icon.svelte'
+  import { course } from '../lib/course.svelte'
+  import { dueSummary } from '../lib/memory'
+  import { progress } from '../lib/progress.svelte'
+  import { go } from '../lib/router.svelte'
+
+  const data = course.data!
+
+  const summary = $derived(dueSummary(progress.items.values(), Date.now()))
+  const due = $derived(summary.words + summary.sentences)
+  const hasItems = $derived(progress.items.size > 0)
+
+  const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
+
+  /** Zeile unter „Wiederholen“: was fällig ist, sonst wann das Nächste kommt */
+  const dueLine = $derived.by(() => {
+    if (!hasItems) return 'Hier sammeln sich die Wörter und Sätze aus deinen Lektionen.'
+    if (due) {
+      const parts = [
+        summary.words ? count(summary.words, 'Wort', 'Wörter') : '',
+        summary.sentences ? count(summary.sentences, 'Satz', 'Sätze') : '',
+      ].filter(Boolean)
+      return `${parts.join(' und ')} ${due === 1 ? 'ist' : 'sind'} fällig.`
+    }
+    const when = summary.nextInDays === 1 ? 'morgen' : `in ${summary.nextInDays} Tagen`
+    return `Gerade ist nichts fällig, das Nächste ${when}. Üben kannst du trotzdem.`
+  })
+</script>
+
+<Header title="Üben" />
+
+<div class="page no-dock">
+  <div class="hub">
+    <!-- großer Knopf: Wiederholung der Lernkartei; ohne Fälliges ruhiger, ohne Einträge gesperrt -->
+    <button class="review tint hue-5" class:quiet={!due} disabled={!hasItems} onclick={() => go('/wiederholen')}>
+      <span class="review-icon" aria-hidden="true"><Icon name="replay" size={30} /></span>
+      <span class="review-text">
+        <span class="review-title">Wiederholen</span>
+        <span class="review-sub">{dueLine}</span>
+      </span>
+      {#if due}<span class="review-count" aria-hidden="true">{due}</span>{/if}
+    </button>
+
+    <div class="tiles">
+      <div class="tile hue-2 soon">
+        <span class="tile-icon glyph" aria-hidden="true">pīn</span>
+        <span class="tile-title">Pinyin lernen</span>
+        <span class="tile-sub">Laute und Schreibweise</span>
+        <span class="tag">Kommt später</span>
+      </div>
+      {#if data.tones}
+        <button class="tile hue-1" onclick={() => go('/toene')}>
+          <span class="tile-icon marks" aria-hidden="true"
+            ><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span
+          >
+          <span class="tile-title">Töne</span>
+          <span class="tile-sub">Erklärung und Hörübung</span>
+        </button>
+      {/if}
+      <button class="tile hue-8" onclick={() => go('/schreiben')}>
+        <span class="tile-icon" aria-hidden="true"><Icon name="brush" size={26} /></span>
+        <span class="tile-title">Zeichen üben</span>
+        <span class="tile-sub">Schreiben mit Strichfolge</span>
+        <span class="tag">Kommt bald</span>
+      </button>
+      <button class="tile hue-3" onclick={() => go('/sprechen')}>
+        <span class="tile-icon" aria-hidden="true"><Icon name="mic" size={26} /></span>
+        <span class="tile-title">Sprechen</span>
+        <span class="tile-sub">Nachsprechen und den Ton prüfen lassen</span>
+        <span class="tag">Versuch</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<style>
+  .hub {
+    max-width: 560px;
+    margin: 0 auto;
+  }
+  /* großer Knopf in der Farbe Petrol, mit leichter Kante unten wie die geschafften Knoten im Pfad */
+  .review {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    min-height: 116px;
+    padding: 18px 18px 18px 20px;
+    border: 0;
+    border-radius: 22px;
+    background: var(--u);
+    color: var(--unit-ink);
+    box-shadow: inset 0 -5px 0 rgb(0 0 0 / 0.16);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .review:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: inset 0 -3px 0 rgb(0 0 0 / 0.16);
+  }
+  /* nichts fällig: hell statt kräftig, aber weiter antippbar */
+  .review.quiet {
+    background: var(--u-soft);
+    color: var(--ink);
+    box-shadow: inset 0 0 0 1px var(--u-line);
+  }
+  .review:disabled {
+    cursor: default;
+  }
+  .review:focus-visible,
+  .tile:focus-visible {
+    outline: 3px solid var(--u);
+    outline-offset: 3px;
+  }
+  .review-icon {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--unit-veil);
+  }
+  .review.quiet .review-icon {
+    background: var(--surface);
+    color: var(--u);
+  }
+  .review-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .review-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    line-height: 1.2;
+  }
+  .review-sub {
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+  .review.quiet .review-sub {
+    color: var(--muted);
+  }
+  .review-count {
+    min-width: 46px;
+    height: 46px;
+    padding: 0 10px;
+    flex-shrink: 0;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--unit-veil);
+    font-size: 1.2rem;
+    font-weight: 800;
+  }
+  /* Kacheln darunter, zwei nebeneinander */
+  .tiles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .tile {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    min-height: 150px;
+    padding: 16px;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button.tile:active {
+    background: var(--surface-2);
+  }
+  .tile.soon {
+    cursor: default;
+  }
+  .tile-icon {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--u-soft);
+    color: var(--u);
+  }
+  .tile.soon .tile-icon,
+  .tile.soon .tile-title {
+    opacity: 0.6;
+  }
+  .glyph {
+    font-size: 1.05rem;
+    font-weight: 750;
+  }
+  /* die vier Tonzeichen in Tonfarben, zwei mal zwei */
+  .marks {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-content: center;
+    padding: 0 9px;
+    font-size: 0.98rem;
+    font-weight: 750;
+    line-height: 1.1;
+    text-align: center;
+  }
+  .tile-title {
+    font-size: 1.02rem;
+    font-weight: 750;
+    line-height: 1.25;
+  }
+  .tile-sub {
+    font-size: 0.86rem;
+    line-height: 1.35;
+    color: var(--muted);
+  }
+  .tag {
+    position: absolute;
+    top: 14px;
+    right: 12px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .review:not(:disabled):hover {
+      filter: brightness(1.05);
+    }
+    button.tile:hover {
+      background: var(--surface-2);
+    }
+  }
+</style>

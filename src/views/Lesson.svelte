@@ -6,30 +6,39 @@
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
   // (Fehler kommen später noch einmal, der Balken hat ein festes Ziel), lib/progress.svelte.ts speichert am Ende.
   // Wer mittendrin abbricht, verliert nur diese Runde.
+  // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind.
   import { onDestroy, onMount } from 'svelte'
+  import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import Popup from '../components/Popup.svelte'
+  import QuickMenu from '../components/QuickMenu.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import BuildSentence from '../components/lesson/BuildSentence.svelte'
   import Done from '../components/lesson/Done.svelte'
   import Gap from '../components/lesson/Gap.svelte'
   import GrammarCard from '../components/lesson/GrammarCard.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
+  import SpeakWord from '../components/lesson/SpeakWord.svelte'
   import Translate from '../components/lesson/Translate.svelte'
   import WordChoice from '../components/lesson/WordChoice.svelte'
   import WordIntro from '../components/lesson/WordIntro.svelte'
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
+  import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
   import { lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
   import type { Exercise } from '../lib/lesson/exercises'
-  import { answer, currentEntry, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
+  import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { planForLesson, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
+  import { addSpeaking, speakable } from '../lib/lesson/speak'
+  import { missedWords } from '../lib/pinyin-mode'
+  import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { levelSummaries, partsDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishNode, finishReview, progress } from '../lib/progress.svelte'
-  import { seedFrom } from '../lib/rng'
+  import { makeRng, seedFrom } from '../lib/rng'
+  import { pauseSpeaking, speakingNow } from '../lib/speak.svelte'
   import { back, go, route } from '../lib/router.svelte'
-  import { app, saveSettings } from '../lib/state.svelte'
+  import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
 
   const data = course.data!
@@ -40,6 +49,9 @@
   const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
   /** Lektionen, die das Training übt */
   const trained = training ? trainingLessons(data.steps, training) : []
+  /** in der Farbe ihrer Einheit (freie Wiederholung: Grundfarbe) */
+  const unit = lesson?.unitNumber ?? training?.unitNumber
+  const tint = unit ? `tint ${unitHue(unit)}` : undefined
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
   const asked = Number(route.query.get('teil') ?? '') - 1
@@ -50,7 +62,7 @@
   /** die Übung, die gerade zu sehen ist (bleibt bei der Rückmeldung stehen, während die Runde schon weiterzählt) */
   let shown = $state.raw<SessionEntry | null>(null)
   let step = $state(0)
-  let feedback = $state<{ correct: boolean; note?: string; explain?: boolean } | null>(null)
+  let feedback = $state<{ correct: boolean; note?: string; explain?: boolean; marks?: number[] } | null>(null)
   /** Sätze, deren wörtliche Übersetzung und Hinweis schon in einer Rückmeldung standen (je Runde einmal) */
   const explained = new Set<string>()
   let feedbackAt = 0
@@ -65,6 +77,8 @@
     next?: { label: string; go: () => void }
   } | null>(null)
   let confirmExit = $state(false)
+  /** Zahnrad-Fenster offen: Tasten gehören ihm */
+  let menuOpen = $state(false)
   let saving = $state(false)
   let error = $state('')
 
@@ -89,13 +103,15 @@
     }
     const items = [...progress.items.values()]
     const seed = seedFrom(`${lessonId}:${Date.now()}`)
-    const plan = lesson
+    const planned = lesson
       ? planForLesson(data, index, items, Date.now(), check, seed, round)
       : training
         ? planForTraining(data, trained, check, seed)
         : isReview
           ? planForReview(data, reached(), items, Date.now(), check, seed)
           : []
+    // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen)
+    const plan = speakingNow() ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
     session = startSession(plan)
     shown = currentEntry(session) ?? null
     preloadAhead()
@@ -135,7 +151,21 @@
     next()
   }
 
-  function result(correct: boolean, detail: { wrongItems?: string[]; note?: string } = {}) {
+  /** Sprechübungen für den Rest der Runde streichen; steht gerade eine da, geht es gleich weiter */
+  function dropSpeaking() {
+    if (!session) return
+    const speaking = shown?.ex.kind === 'speak'
+    session = dropPending(session, (e) => e.kind === 'speak')
+    if (speaking) next()
+  }
+
+  /** „Ich kann gerade nicht sprechen“: Pause (gilt auch für die nächsten Runden) und weiter */
+  function pauseSpeak() {
+    pauseSpeaking()
+    dropSpeaking()
+  }
+
+  function result(correct: boolean, detail: { wrongItems?: string[]; note?: string; marks?: number[] } = {}) {
     if (!session || !shown) return
     const ex = shown.ex
     session = answer(session, correct, detail.wrongItems ?? [])
@@ -143,7 +173,7 @@
     const s = 'id' in ex && ex.kind !== 'grammar' ? data.sentences.get(ex.id) : undefined
     const explain = !!s && !!(s.lit || s.note) && !explained.has(s.id)
     if (explain && s) explained.add(s.id)
-    feedback = { correct, note: detail.note, explain }
+    feedback = { correct, note: detail.note, explain, marks: detail.marks }
     feedbackAt = performance.now()
     // Lösung anhören: der ganze Satz nach dem Bauen und nach der Lücke, das Wort, wenn es gesucht war
     if (!app.settings.autoplay) return
@@ -172,7 +202,13 @@
         const res = await finishLesson(lesson, round, r)
         const id = encodeURIComponent(lesson.id)
         finished = {
-          title: !res.fresh ? 'Noch einmal geübt!' : res.complete ? DONE_TITLE[lesson.kind] : `Teil ${res.done} von ${res.total} geschafft!`,
+          title: !res.fresh
+            ? round === 'mix' && lesson.kind === 'neu' && totalParts > 1
+              ? 'Lektion wiederholt!'
+              : 'Noch einmal geübt!'
+            : res.complete
+              ? DONE_TITLE[lesson.kind]
+              : `Teil ${res.done} von ${res.total} geschafft!`,
           xp: res.xp,
           correct: r.correct,
           answered: r.answered,
@@ -215,24 +251,25 @@
     back('/')
   }
 
-  async function togglePinyin() {
-    app.settings.showPinyin = !app.settings.showPinyin
-    await saveSettings()
-  }
-
   function onkeydown(e: KeyboardEvent) {
-    if (confirmExit) return
+    if (confirmExit || menuOpen) return
     if (e.key === 'Escape') close()
     // kurz warten, damit dieselbe Enter-Taste nicht gleich die Rückmeldung überspringt
-    else if (feedback && e.key === 'Enter' && !e.repeat && performance.now() - feedbackAt > 150) {
+    // bei „Auch richtig“ etwas länger, damit ein schnelles zweites Enter den Hinweis nicht überspringt
+    else if (feedback && e.key === 'Enter' && !e.repeat && performance.now() - feedbackAt > (feedback.note ? 700 : 150)) {
       e.preventDefault()
       next()
     }
   }
 
-  const pinyin = $derived(app.settings.showPinyin)
+  /**
+   * Pinyin in den Übungen nach der Pinyin-Stufe (lib/pinyin-mode.ts); ein Wort, das in dieser Runde falsch war, zeigt es
+   * gleich wieder. Grammatikkarten erklären Neues und zeigen es außer bei „Aus“ überall.
+   */
+  const pinyin = $derived(currentPinyin(missedWords(session?.first ?? {})))
+  const explainPinyin = $derived(app.settings.pinyin !== 'aus')
   const title = lesson
-    ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 && round !== 'mix' ? ` · Teil ${round + 1} von ${totalParts}` : ''}`
+    ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 ? (round === 'mix' ? ' · Wiederholung' : ` · Teil ${round + 1} von ${totalParts}`) : ''}`
     : training
       ? `Training: ${lessonRange(trained) || 'gemischt'}`
       : 'Wiederholen'
@@ -244,6 +281,7 @@
 
 <svelte:head><title>{title} – Momozì 2</title></svelte:head>
 
+<div class={tint} style:display="contents">
 <div class="lesson">
   <div class="top">
     <button class="icon-btn" aria-label={training ? 'Training schließen' : isReview ? 'Wiederholung schließen' : 'Lektion schließen'} onclick={close}
@@ -262,7 +300,7 @@
       >
         <span style="width: {100 * (session ? progressOf(session) : 0)}%"></span>
       </div>
-      <button class="py-toggle" aria-pressed={pinyin} title="Pinyin anzeigen" aria-label="Pinyin anzeigen" onclick={togglePinyin}>拼</button>
+      <QuickMenu bind:open={menuOpen} />
     {/if}
   </div>
 
@@ -300,13 +338,15 @@
           {:else if ex.kind === 'pairs'}
             <Pairs {ex} {pinyin} onresult={(c, wrongItems) => result(c, { wrongItems })} />
           {:else if ex.kind === 'grammar'}
-            <GrammarCard id={ex.id} example={ex.example} {pinyin} onnext={seen} />
+            <GrammarCard id={ex.id} example={ex.example} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'build'}
-            <BuildSentence {ex} {pinyin} onresult={(c, note) => result(c, { note })} />
+            <BuildSentence {ex} {pinyin} onresult={(c, also) => result(c, also)} />
           {:else if ex.kind === 'translate'}
             <Translate {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'gap'}
             <Gap {ex} {pinyin} onresult={(c) => result(c)} />
+          {:else if ex.kind === 'speak'}
+            <SpeakWord key={ex.key} {pinyin} onnext={seen} onpause={pauseSpeak} />
           {/if}
         </div>
       {/key}
@@ -321,23 +361,36 @@
       <div class="fb-inner">
         <div class="fb-head">
           <span class="fb-icon"><Icon name={feedback.correct ? 'check' : 'close'} size={20} stroke={3} /></span>
-          <strong>{feedback.correct ? 'Richtig!' : 'Nicht ganz.'}</strong>
+          <strong>{feedback.correct ? (feedback.note ? 'Auch richtig!' : 'Richtig!') : 'Nicht ganz.'}</strong>
         </div>
         {#if w}
           <div class="fb-word">
             {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
-            <span class="zh" lang="zh-Hans">{w.s}</span>
+            <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
             <span class="muted"><Pinyin n={w.n} /></span>
             <span>{w.m}</span>
           </div>
         {:else if ex.kind === 'pairs'}
           <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden – die mit Fehler kommen bald wieder.'}</p>
+        {:else if s && feedback.note}
+          <!-- „Auch richtig“ (BuildSentence): Grund in normaler Größe und der Satz des Kurses auf eigener Karte; was anders
+               steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht -->
+          {@const front = feedback.marks?.[0] === 0}
+          <p class="fb-why">
+            <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
+            <span>{feedback.note === 'anrede' ? 'Die Anrede kann vorn oder hinten stehen.' : 'Deine Wortstellung geht auch.'}</span>
+          </p>
+          <div class="fb-sentence fb-model">
+            <p class="fb-model-label">
+              {feedback.note === 'anrede' ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:` : 'Meistens sagt man es so:'}
+            </p>
+            <SentenceText {s} size="sm" pinyin marks={feedback.marks} />
+            <p class="fb-text">{s.de}</p>
+            {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
+            {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
+          </div>
         {:else if s}
-          {#if feedback.note === 'alt'}
-            <p class="fb-text small">Auch richtig. Meistens sagt man:</p>
-          {:else if feedback.note === 'anrede'}
-            <p class="fb-text small">Auch richtig: Die Anrede kann vorn oder hinten stehen. Im Kurs steht sie so:</p>
-          {:else if !feedback.correct}
+          {#if !feedback.correct}
             <p class="fb-text small">Richtig ist:</p>
           {/if}
           <div class="fb-sentence">
@@ -356,14 +409,15 @@
 </div>
 
 {#if confirmExit}
-  <Popup title={training ? 'Training abbrechen?' : isReview ? 'Wiederholung abbrechen?' : 'Lektion abbrechen?'} onclose={() => (confirmExit = false)}>
+  <Popup title={training ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : 'Lektion verlassen?'} onclose={() => (confirmExit = false)}>
     <p>Dein Fortschritt in dieser Runde geht verloren. Bereits abgeschlossene Lektionen bleiben erhalten.</p>
     <div class="actions">
-      <button class="btn" onclick={leave}>Abbrechen</button>
+      <button class="btn" onclick={leave}>Verlassen</button>
       <button class="btn primary" onclick={() => (confirmExit = false)}>Weiterlernen</button>
     </div>
   </Popup>
 {/if}
+</div>
 
 <style>
   .lesson {
@@ -377,7 +431,7 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: calc(var(--safe-top) + 6px) 14px 6px 6px;
+    padding: calc(var(--safe-top) + 6px) 6px 6px;
     max-width: 760px;
     margin: 0 auto;
   }
@@ -397,23 +451,6 @@
     background: var(--accent);
     border-radius: 6px;
     transition: width 0.35s ease;
-  }
-  .py-toggle {
-    width: 44px;
-    height: 44px;
-    flex-shrink: 0;
-    border-radius: 12px;
-    border: 1px solid var(--line);
-    background: transparent;
-    font-family: var(--font-zh);
-    font-size: 1.3rem;
-    color: var(--muted);
-    cursor: pointer;
-  }
-  .py-toggle[aria-pressed='true'] {
-    background: var(--accent-soft);
-    border-color: transparent;
-    color: var(--accent);
   }
   .body {
     max-width: 680px;
@@ -499,6 +536,34 @@
   .fb-extra {
     margin-top: 4px;
     opacity: 0.85;
+  }
+  /* „Auch richtig“: Grund groß genug zum Lesen, Satz des Kurses auf eigener Karte */
+  .fb-why {
+    margin: 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-weight: 650;
+    line-height: 1.35;
+  }
+  .fb-bulb {
+    display: inline-flex;
+    flex-shrink: 0;
+    color: var(--hint);
+  }
+  .fb-model {
+    padding: 10px 14px 12px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .fb-model-label {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--muted);
   }
   .actions {
     display: flex;

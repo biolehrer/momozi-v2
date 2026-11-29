@@ -1,29 +1,37 @@
 <script lang="ts">
-  // Geschichte (#/geschichte?id=…) und Gespräch (#/gespraech?id=…) lesen, als Vollbild ohne Tab-Leiste: ein kurzer
-  // Text in Zeilen, Abschnitt für Abschnitt, mit Verständnisfragen dazwischen (lib/story.ts). Die Geschichte ist
-  // Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Vorerst nur zum Lesen, ohne
-  // Aussprache (Aufnahmen je Sprecher kommen später): Pinyin über den Zeichen (拼 schaltet um wie in den Übungen),
-  // Antippen einer Zeile zeigt die Übersetzung. Weiter geht es, wenn die Frage richtig beantwortet ist; ausgewertet
-  // wird der erste Versuch. Am Ende XP wie für ein Training (progress.svelte.ts, finishNode). Podcasts kommen erst mit
-  // ihrer Aufnahme.
+  // Geschichte (#/geschichte?id=…) und Gespräch (#/gespraech?id=…) lesen, als Vollbild ohne Tab-Leiste. Erst steht der
+  // kurze Text für sich, unten „Weiter zu den Fragen“. Dann kommt jede Verständnisfrage als eigener Bildschirm; von dort
+  // führt „Zurück zum Text“ zum Nachschlagen und wieder zur Frage, ohne dass Antworten verloren gehen (lib/story.ts).
+  // Die Geschichte ist Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Vorerst nur zum
+  // Lesen, ohne Aussprache (Aufnahmen je Sprecher kommen später). Pinyin über den Zeichen nach der Pinyin-Stufe wie in
+  // den Übungen (lib/pinyin-mode.ts, umstellbar über das Zahnrad). Antippen einer Zeile deckt erst das fehlende Pinyin
+  // auf, dann die Übersetzung (nextLineHelp). Weiter geht es, wenn die Frage richtig beantwortet ist; ausgewertet wird
+  // der erste Versuch. Am Ende XP wie für ein Training (progress.svelte.ts, finishNode). Podcasts kommen erst mit ihrer
+  // Aufnahme.
   import { tick } from 'svelte'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
+  import QuickMenu from '../components/QuickMenu.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import Done from '../components/lesson/Done.svelte'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
+  import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
+  import { showsPinyin } from '../lib/pinyin-mode'
+  import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { levelSummaries } from '../lib/progress'
   import { finishNode, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom, shuffle } from '../lib/rng'
   import { back, go, route } from '../lib/router.svelte'
-  import { app, saveSettings } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
-  import { chatSides, storyItems, visibleCount } from '../lib/story'
+  import { chatSides, namedLines, nextLineHelp, questionOrder, readingShare, type LineHelp } from '../lib/story'
+  import type { TextLine } from '../lib/content'
 
   const data = course.data!
   const id = route.query.get('id') ?? ''
   const node = data.nodes.find((n) => n.id === id && (n.kind === 'geschichte' || n.kind === 'gespraech'))
+  /** in der Farbe ihrer Einheit */
+  const tint = node ? `tint ${unitHue(node.unitNumber)}` : undefined
   /** Podcast ohne Aufnahme: gibt es noch nicht */
   const soon = data.nodes.some((n) => n.id === id && n.soon)
   /** Gespräch: Zeilen als Sprechblasen */
@@ -32,20 +40,26 @@
   const text = node ? data.texts.get(node.id) : undefined
   /** Seite der Sprechblasen je Sprecher */
   const sides = text && chat ? chatSides(text) : new Map<string, 'left' | 'right'>()
-  const items = text ? storyItems(text) : []
-  const questionCount = items.filter((x) => x.kind === 'question').length
-  /** Antworten je Teil in gemischter Reihenfolge (in den Daten steht die richtige oft vorn) */
+  /** Zeilen mit Namen darüber: nur wenn auf der Seite jemand anderes spricht */
+  const named = text ? namedLines(text.lines, sides) : new Set<string>()
+  const questions = text ? questionOrder(text) : []
+  /** Antworten je Frage in gemischter Reihenfolge (in den Daten steht die richtige oft vorn) */
   const rng = makeRng(seedFrom(`${id}:${Date.now()}`))
-  const orders = items.map((x) => (x.kind === 'question' ? shuffle([...x.question.options.keys()], rng) : []))
+  const orders = questions.map((q) => shuffle([...q.options.keys()], rng))
 
   /** je Frage: falsch gewählte Antworten, gelöst */
-  let answers = $state(Array.from({ length: questionCount }, () => ({ wrong: [] as number[], solved: false })))
-  /** Fragen werden der Reihe nach gelöst */
+  let answers = $state(questions.map(() => ({ wrong: [] as number[], solved: false })))
+  /** Text oder Frage */
+  let view = $state<'text' | 'question'>('text')
+  /** die Frage, bei der man ist, auch während man im Text nachschlägt; -1: beim ersten Lesen */
+  let current = $state(-1)
   const solved = $derived(answers.filter((a) => a.solved).length)
-  const visible = $derived(visibleCount(items, solved))
-  const complete = $derived(!!text && solved >= questionCount)
-  /** Zeilen mit sichtbarer Übersetzung */
-  let translated = $state<Record<string, boolean>>({})
+  /** Hilfe je Zeile: aufgedecktes Pinyin, dazu die Übersetzung */
+  let help = $state<Record<string, LineHelp>>({})
+  /** Zeitpunkt der richtigen Antwort: dieselbe Enter-Taste überspringt nicht gleich das „Richtig!“ */
+  let solvedAt = 0
+  /** Überschrift der Frage, bekommt beim Wechsel den Fokus (Tastatur, Bildschirmleser) */
+  let questionHead = $state<HTMLElement | null>(null)
 
   let finished = $state<{
     title: string
@@ -57,32 +71,58 @@
     next?: { label: string; go: () => void }
   } | null>(null)
   let confirmExit = $state(false)
+  /** Zahnrad-Fenster offen: Tasten gehören ihm */
+  let menuOpen = $state(false)
   let saving = $state(false)
   let error = $state('')
 
-  const pinyin = $derived(app.settings.showPinyin)
-
-  async function togglePinyin() {
-    app.settings.showPinyin = !app.settings.showPinyin
-    await saveSettings()
-  }
+  /** Pinyin über den Wörtern nach der Pinyin-Stufe */
+  const pinyin = $derived(currentPinyin())
+  /** steht über einem Wort der Zeile kein Pinyin? */
+  const pinyinMissing = (line: TextLine) => line.words.some((k) => !showsPinyin(pinyin, k))
+  const anyMissing = $derived(!!text?.lines.some(pinyinMissing))
+  const helpOf = (line: TextLine): LineHelp => help[line.id] ?? 'keine'
 
   const speaker = (who: string) => text?.speakers[who]?.de ?? who
 
-  /** Antwort `o` auf Frage `qi` (ab 0); richtig: der nächste Abschnitt erscheint und rückt ins Bild */
-  async function choose(qi: number, o: number, answer: number) {
-    const a = answers[qi]
+  /** Frage `i` (ab 0) zeigen, von oben */
+  async function showQuestion(i: number) {
+    current = i
+    view = 'question'
+    await tick()
+    window.scrollTo({ top: 0 })
+    questionHead?.focus()
+  }
+
+  /** zum Text, zum ersten Lesen oder Nachschlagen */
+  async function showText() {
+    view = 'text'
+    await tick()
+    window.scrollTo({ top: 0 })
+  }
+
+  /** aus dem Text weiter: zur Frage, bei der man war, beim ersten Mal zur ersten */
+  function toQuestions() {
+    if (!questions.length) return finish()
+    showQuestion(Math.max(current, 0))
+  }
+
+  /** Antwort `o` auf die Frage, bei der man ist */
+  function choose(o: number) {
+    const a = answers[current]
     if (!a || a.solved || a.wrong.includes(o)) return
-    if (o !== answer) {
+    if (o !== questions[current].answer) {
       a.wrong.push(o)
       return
     }
-    const before = visible
     a.solved = true
-    await tick()
-    const target = document.getElementById(visible > before ? `item-${before}` : 'story-end')
-    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    target?.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: visible > before ? 'start' : 'end' })
+    solvedAt = performance.now()
+  }
+
+  /** nach der richtigen Antwort: nächste Frage oder Abschluss */
+  function next() {
+    if (current + 1 < questions.length) showQuestion(current + 1)
+    else finish()
   }
 
   async function finish() {
@@ -91,17 +131,18 @@
     const before = streak.today
     const correct = answers.filter((a) => !a.wrong.length).length
     try {
-      const res = await finishNode(node, { first: {}, correct, answered: questionCount })
-      const next = stepAfter(data.steps, node.id)
+      const res = await finishNode(node, { first: {}, correct, answered: questions.length })
+      const after = stepAfter(data.steps, node.id)
       finished = {
         title: res.fresh ? `${kindName} gelesen!` : 'Noch einmal gelesen!',
         xp: res.xp,
         correct,
-        answered: questionCount,
+        answered: questions.length,
         streakStarted: !before,
         level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
-        next: next ? { label: nextStepLabel(next), go: () => go(stepPath(next), { replace: true }) } : undefined,
+        next: after ? { label: nextStepLabel(after), go: () => go(stepPath(after), { replace: true }) } : undefined,
       }
+      window.scrollTo({ top: 0 })
     } catch (e) {
       error = e instanceof Error ? e.message : String(e)
     } finally {
@@ -118,18 +159,26 @@
     back('/')
   }
 
-  /** die Frage, die gerade offen ist (Stelle in items), sonst -1 */
-  const openQuestion = $derived(visible > 0 && items[visible - 1]?.kind === 'question' && !complete ? visible - 1 : -1)
+  const asking = $derived(view === 'question' && current >= 0 && current < questions.length)
+  const share = $derived(readingShare(current >= 0, solved, questions.length))
 
   function onkeydown(e: KeyboardEvent) {
-    if (confirmExit || finished) return
+    if (confirmExit || menuOpen || finished || !text) return
     if (e.key === 'Escape') return close()
-    // Tasten 1–4 wählen eine Antwort der offenen Frage
-    const item = items[openQuestion]
-    const n = Number(e.key)
-    if (item?.kind === 'question' && n >= 1 && n <= orders[openQuestion].length) {
-      choose(item.number - 1, orders[openQuestion][n - 1], item.question.answer)
+    if (e.key === 'Enter' && !e.repeat) {
+      // im Text toggelt Enter auf einer Zeile deren Übersetzung; sonst geht es weiter wie mit dem Knopf unten
+      if (view === 'text' && !(e.target instanceof HTMLButtonElement)) {
+        e.preventDefault()
+        toQuestions()
+      } else if (asking && answers[current].solved && performance.now() - solvedAt > 150) {
+        e.preventDefault()
+        next()
+      }
+      return
     }
+    // Tasten 1–4 wählen eine Antwort
+    const n = Number(e.key)
+    if (asking && n >= 1 && n <= orders[current].length) choose(orders[current][n - 1])
   }
 </script>
 
@@ -137,21 +186,21 @@
 
 <svelte:head><title>{text ? `${text.title} – ` : ''}Momozì 2</title></svelte:head>
 
+<div class={tint} style:display="contents">
 <div class="story">
   <div class="top">
     <button class="icon-btn" aria-label="{kindName} schließen" onclick={close}><Icon name="close" /></button>
     {#if finished}
       <div class="grow"></div>
     {:else}
-      {@const share = items.length ? (complete ? 1 : visible / items.length) : 0}
       <div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(100 * share)}>
         <span style="width: {100 * share}%"></span>
       </div>
-      <button class="py-toggle" aria-pressed={pinyin} title="Pinyin anzeigen" aria-label="Pinyin anzeigen" onclick={togglePinyin}>拼</button>
+      <QuickMenu bind:open={menuOpen} />
     {/if}
   </div>
 
-  <div class="body">
+  <div class="body" class:docked={!!text && !finished && !error}>
     {#if error}
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
     {:else if finished}
@@ -161,6 +210,33 @@
         <p>{soon ? 'Dieser Podcast kommt später: Die Aufnahme fehlt noch.' : `${chat ? 'Dieses Gespräch' : 'Diese Geschichte'} gibt es nicht (mehr).`}</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
+    {:else if asking}
+      {@const q = questions[current]}
+      {@const a = answers[current]}
+      <section class="question" aria-labelledby="question-head">
+        <span class="q-label">Frage {current + 1} von {questions.length}</span>
+        <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>{q.q}</h2>
+        <div class="options one">
+          {#each orders[current] as o, k (o)}
+            <button
+              class="option"
+              class:good={a.solved && o === q.answer}
+              class:bad={a.wrong.includes(o)}
+              class:dim={a.solved && o !== q.answer && !a.wrong.includes(o)}
+              disabled={a.solved || a.wrong.includes(o)}
+              onclick={() => choose(o)}
+            >
+              {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
+              {q.options[o]}
+            </button>
+          {/each}
+        </div>
+        {#if a.solved}
+          <p class="q-result good" role="status"><Icon name="check" size={18} stroke={3} />Richtig!</p>
+        {:else if a.wrong.length}
+          <p class="q-result bad" role="status">Nicht ganz. Schau im Text nach und versuch es noch einmal.</p>
+        {/if}
+      </section>
     {:else}
       <header class="head">
         <span class="kicker"><Icon name={chat ? 'chat' : 'book'} size={18} />{kindName}</span>
@@ -168,72 +244,59 @@
         <p class="muted scene">{text.scene}</p>
         <p class="muted small">
           {#if chat && text.role && text.speakers[text.role]}Du bist {speaker(text.role)}, deine Zeilen stehen rechts.{' '}{/if}Tippe auf
-          {chat ? 'eine Sprechblase' : 'eine Zeile'}, um die Übersetzung zu sehen.
+          {chat ? 'eine Sprechblase' : 'eine Zeile'},
+          {anyMissing ? 'um das fehlende Pinyin zu sehen, und noch einmal für die Übersetzung.' : 'um die Übersetzung zu sehen.'}
         </p>
       </header>
 
-      <ol class="items" class:chat>
-        {#each items.slice(0, visible) as item, i (i)}
-          {#if item.kind === 'line'}
-            {@const line = item.line}
-            {@const prev = items[i - 1]}
-            <!-- Name nur, wenn jemand anderes spricht als in der Zeile davor -->
-            {@const named = !!line.who && !(prev?.kind === 'line' && prev.line.who === line.who)}
-            <li class="line" class:right={!!line.who && sides.get(line.who) === 'right'} class:named id="item-{i}">
-              {#if named && line.who}<span class="who">{speaker(line.who)}</span>{/if}
-              <div class="bubble">
-                <button class="line-btn" aria-expanded={!!translated[line.id]} onclick={() => (translated[line.id] = !translated[line.id])}>
-                  <SentenceText s={line} {pinyin} size="sm" tappable={false} />
-                </button>
-                {#if translated[line.id]}
-                  <div class="de">
-                    <p>{line.de}</p>
-                    {#if line.lit}<p class="small muted">Wörtlich: {line.lit}</p>{/if}
-                    {#if line.note}<p class="small muted">{line.note}</p>{/if}
-                  </div>
-                {/if}
-              </div>
-            </li>
-          {:else}
-            {@const q = item.question}
-            {@const qi = item.number - 1}
-            {@const a = answers[qi]}
-            <li class="question card" id="item-{i}">
-              <span class="q-label">Frage {item.number} von {questionCount}</span>
-              <p class="q">{q.q}</p>
-              <div class="options one">
-                {#each orders[i] as o, k (o)}
-                  <button
-                    class="option"
-                    class:good={a.solved && o === q.answer}
-                    class:bad={a.wrong.includes(o)}
-                    class:dim={a.solved && o !== q.answer && !a.wrong.includes(o)}
-                    disabled={a.solved || a.wrong.includes(o)}
-                    onclick={() => choose(qi, o, q.answer)}
-                  >
-                    {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
-                    {q.options[o]}
-                  </button>
-                {/each}
-              </div>
-              {#if a.solved}
-                <p class="q-result good" role="status"><Icon name="check" size={18} stroke={3} />Richtig!</p>
-              {:else if a.wrong.length}
-                <p class="q-result bad" role="status">Nicht ganz. Lies die Zeilen davor noch einmal.</p>
+      <ol class="lines" class:chat>
+        {#each text.lines as line, i (line.id)}
+          {@const h = helpOf(line)}
+          <!-- turn: jemand anderes spricht als in der Zeile davor (etwas mehr Abstand) -->
+          <li class="line" class:right={!!line.who && sides.get(line.who) === 'right'} class:turn={i > 0 && text.lines[i - 1].who !== line.who}>
+            {#if line.who && named.has(line.id)}<span class="who">{speaker(line.who)}</span>{/if}
+            <div class="bubble">
+              <button
+                class="line-btn"
+                aria-expanded={h === 'übersetzung'}
+                onclick={() => (help[line.id] = nextLineHelp(h, pinyinMissing(line)))}
+              >
+                <SentenceText s={line} {pinyin} reveal={h !== 'keine'} size="sm" tappable={false} />
+              </button>
+              {#if h === 'übersetzung'}
+                <div class="de">
+                  <p>{line.de}</p>
+                  {#if line.lit}<p class="small muted">Wörtlich: {line.lit}</p>{/if}
+                  {#if line.note}<p class="small muted">{line.note}</p>{/if}
+                </div>
               {/if}
-            </li>
-          {/if}
+            </div>
+          </li>
         {/each}
       </ol>
-
-      <div id="story-end">
-        {#if complete}
-          <button class="btn primary block" disabled={saving} onclick={finish}>Fertig</button>
-        {/if}
-      </div>
     {/if}
   </div>
 </div>
+
+<!-- Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
+{#if text && node && !finished && !error}
+  <div class="dock bottom">
+    <div class="dock-inner">
+      {#if !asking}
+        <button class="btn primary" disabled={saving} onclick={toQuestions}>
+          {!questions.length ? 'Fertig' : current < 0 ? 'Weiter zu den Fragen' : `Zurück zu Frage ${current + 1}`}
+          <kbd class="key">↵</kbd>
+        </button>
+      {:else if answers[current].solved}
+        <button class="btn good" disabled={saving} onclick={next}>
+          {current + 1 < questions.length ? 'Weiter' : 'Fertig'} <kbd class="key">↵</kbd>
+        </button>
+      {:else}
+        <button class="btn to-text" onclick={showText}><Icon name={chat ? 'chat' : 'book'} size={20} />Zurück zum Text</button>
+      {/if}
+    </div>
+  </div>
+{/if}
 
 {#if confirmExit}
   <Popup title="{kindName} verlassen?" onclose={() => (confirmExit = false)}>
@@ -244,6 +307,7 @@
     </div>
   </Popup>
 {/if}
+</div>
 
 <style>
   .story {
@@ -257,7 +321,7 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: calc(var(--safe-top) + 6px) 14px 6px 6px;
+    padding: calc(var(--safe-top) + 6px) 6px 6px;
     max-width: 760px;
     margin: 0 auto;
   }
@@ -278,27 +342,14 @@
     border-radius: 6px;
     transition: width 0.35s ease;
   }
-  .py-toggle {
-    width: 44px;
-    height: 44px;
-    flex-shrink: 0;
-    border-radius: 12px;
-    border: 1px solid var(--line);
-    background: transparent;
-    font-family: var(--font-zh);
-    font-size: 1.3rem;
-    color: var(--muted);
-    cursor: pointer;
-  }
-  .py-toggle[aria-pressed='true'] {
-    background: var(--accent-soft);
-    border-color: transparent;
-    color: var(--accent);
-  }
   .body {
     max-width: 680px;
     margin: 0 auto;
     padding: 8px 20px calc(48px + var(--safe-bottom));
+  }
+  /* Platz für den Knopf unten, damit er nichts verdeckt */
+  .body.docked {
+    padding-bottom: calc(112px + var(--safe-bottom));
   }
   .empty {
     padding-top: 20vh;
@@ -334,7 +385,7 @@
   .scene {
     line-height: 1.45;
   }
-  .items {
+  .lines {
     list-style: none;
     margin: 0;
     padding: 0;
@@ -342,17 +393,10 @@
     flex-direction: column;
     gap: 6px;
   }
-  /* Neue Abschnitte rücken unter die Kopfzeile, nicht dahinter */
-  .items > li,
-  #story-end {
-    scroll-margin-top: calc(var(--safe-top) + 72px);
-    scroll-margin-bottom: 24px;
-  }
   .line {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    animation: card-in 0.25s ease-out;
   }
   .who {
     font-size: 0.8rem;
@@ -405,8 +449,8 @@
   .chat .line.right {
     align-items: flex-end;
   }
-  .chat .line.named:not(:first-child) {
-    margin-top: 8px;
+  .chat .line.turn {
+    margin-top: 6px;
   }
   .chat .who {
     padding: 0 14px;
@@ -435,11 +479,12 @@
   .chat .de {
     padding: 0 14px 10px;
   }
+  /* Frage: ein Bildschirm je Frage */
   .question {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    margin: 10px 0;
+    gap: 12px;
+    padding-top: 12px;
     animation: card-in 0.25s ease-out;
   }
   .q-label {
@@ -450,13 +495,17 @@
     color: var(--muted);
   }
   .q {
-    margin: 0;
+    margin: 0 0 6px;
     font-weight: 650;
-    font-size: 1.05rem;
-    line-height: 1.4;
+    font-size: 1.25rem;
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+  .q:focus {
+    outline: none;
   }
   .question .option {
-    min-height: 52px;
+    min-height: 56px;
     font-size: 1rem;
   }
   .q-result {
@@ -472,8 +521,11 @@
   .q-result.bad {
     color: var(--bad);
   }
-  #story-end {
-    margin-top: 16px;
+  .to-text {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
   }
   .actions {
     display: flex;

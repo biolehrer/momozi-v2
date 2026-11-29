@@ -18,12 +18,19 @@ export type Exercise =
   | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[] }
   /** Lücke füllen (feste Ablenker aus den Lerninhalten) */
   | { kind: 'gap'; id: string; gap: number; options: string[] }
+  /** Wort nachsprechen (lib/lesson/speak.ts): überspringbar, ohne Wertung und ohne Eintrag in die Lernkartei */
+  | { kind: 'speak'; key: string }
 
 export type ExerciseKind = Exercise['kind']
 
 /** Übungen ohne Abfrage: nur Vorstellen und Erklären */
 export function isIntro(e: Exercise): boolean {
   return e.kind === 'word-intro' || e.kind === 'grammar'
+}
+
+/** Übungen, die als Antwort zählen (Trefferquote, Wiederholen nach Fehlern): alles außer Vorstellen, Erklären, Sprechen */
+export function isGraded(e: Exercise): boolean {
+  return !isIntro(e) && e.kind !== 'speak'
 }
 
 /** Was eine Übung abfragt – dafür wird das Ergebnis in der Lernkartei eingetragen */

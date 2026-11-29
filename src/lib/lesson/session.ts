@@ -4,7 +4,7 @@
 // Für die Lernkartei zählt je Wort oder Satz nur der erste Versuch der Runde.
 // Reine Rechenlogik ohne Svelte-Zustand, damit sie sich testen lässt.
 import type { ItemId } from '../memory.ts'
-import { isIntro, itemsOf, type Exercise } from './exercises.ts'
+import { isGraded, itemsOf, type Exercise } from './exercises.ts'
 
 export const MAX_RETRIES = 2
 /** so viele Übungen später kommt eine falsch beantwortete wieder */
@@ -47,7 +47,8 @@ export function progressOf(s: Session): number {
 }
 
 /**
- * Antwort auf die aktuelle Übung eintragen. Vorstellungen und Erklärungen mit `correct = true` weiterschalten.
+ * Antwort auf die aktuelle Übung eintragen. Vorstellungen, Erklärungen und Sprechübungen mit `correct = true`
+ * weiterschalten; sie zählen nicht als Antwort.
  * `wrongItems`: bei Übungen mit mehreren Elementen (Paare) die, bei denen ein Fehler passiert ist.
  */
 export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId[] = []): Session {
@@ -56,7 +57,7 @@ export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId
   const first = { ...s.first }
   let { done, answered } = s
   let right = s.correct
-  const quiz = !isIntro(head.ex)
+  const quiz = isGraded(head.ex)
   if (quiz) {
     for (const id of itemsOf(head.ex)) {
       if (!(id in first)) first[id] = head.ex.kind === 'pairs' ? !wrongItems.includes(id) : correct
@@ -72,4 +73,15 @@ export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId
   if (retry) queue.splice(Math.min(RETRY_GAP, queue.length), 0, { ex: head.ex, tries: head.tries + 1 })
   else done++
   return { ...s, queue, first, done, answered, correct: right }
+}
+
+/**
+ * Noch ausstehende Übungen entfernen, auf die `drop` zutrifft (z. B. Sprechübungen nach „Ich kann gerade nicht
+ * sprechen“). Der Balken bleibt stimmig: Das Ziel schrumpft um die entfernten Übungen der ursprünglichen Folge.
+ */
+export function dropPending(s: Session, drop: (e: Exercise) => boolean): Session {
+  const queue = s.queue.filter((q) => !drop(q.ex))
+  if (queue.length === s.queue.length) return s
+  // jeder Eintrag der Warteschlange steht für genau eine noch nicht erledigte Übung der ursprünglichen Folge
+  return { ...s, queue, total: s.total - (s.queue.length - queue.length) }
 }

@@ -249,6 +249,25 @@ export function acceptTone(scores: Record<Tone, number>, target: Tone, margin = 
 /** Spielraum für acceptTone (Werte 0–1) */
 export const ACCEPT_MARGIN = 0.15
 
+/**
+ * Ist der gemessene Ton eindeutig? Nur dann nennt die App ihn („klang wie der 2. Ton“); sonst beschreibt sie nur
+ * die Bewegung der Stimme. Im Test lag die Benennung vor allem beim 3. Ton oft daneben.
+ */
+export function clearTone(scores: Record<Tone, number>): boolean {
+  const sorted = TONES.map((t) => scores[t]).sort((a, b) => b - a)
+  return sorted[0] >= 0.6 && sorted[0] - sorted[1] >= 0.35
+}
+
+export type Movement = 'flat' | 'rise' | 'fall' | 'dip'
+
+/** Was die Stimme in der Silbe gemacht hat – direkt gemessen, darum verlässlicher als die Benennung eines Tons */
+export function movement(c: readonly number[]): Movement {
+  const { minPos, fall, rise, range, change } = toneFeatures(c)
+  if (range < 2.5) return 'flat'
+  if (fall >= 2 && rise >= 2 && minPos > 0.2 && minPos < 0.85) return 'dip'
+  return change >= 0 ? 'rise' : 'fall'
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 // Zweisilbige Wörter (Versuch): Wort in zwei Silben teilen und jede Silbe im Zusammenhang bewerten.
 //
@@ -265,6 +284,8 @@ const MIN_VOICED_IN_WORD = 5
 const TRIM = 0.2
 /** am Wortende darf der 4. Ton so viel tiefer beginnen als der höchste Punkt der ersten Silbe (Halbtöne) */
 const T4_END = 5
+/** ab diesem Fall (Halbtöne) ist die erste Silbe eines Worts eher ein 4. Ton als ein halber 3. */
+const BIG_FALL = 6
 
 export interface WordSyllable {
   region: [number, number]
@@ -327,14 +348,16 @@ export function splitTwo(track: Pick<PitchTrack, 'f0' | 'rms'>, [a, b]: [number,
 }
 
 /**
- * Zweisilbiges Wort prüfen. `tones`: gesprochene Töne (nach Tonänderung, z. B. 你好 → 2, 3); 5 = neutral, wird
- * nicht bewertet (Kurve wird trotzdem geliefert).
+ * Zweisilbiges Wort messen: je Silbe Kurve und Punkte je Ton. `at`: Silbengrenze als Anteil am Wort (0–1) vorgeben,
+ * statt sie an der Lücke oder leisesten Stelle zu suchen (splitTwo). Geht ein Nasal oder l in die nächste Silbe über,
+ * liegt die gefundene Grenze manchmal zu spät (word-check.ts versucht dann weitere Grenzen).
  */
-export function checkTwoSyllables(track: PitchTrack): WordCheck {
+export function checkTwoSyllables(track: PitchTrack, at?: number): WordCheck {
   const found = mainRegion(track.f0, 0, track.f0.length, WORD_GAP)
   if (!found) return { status: 'silent' }
   const region = dropWeakTail(track, found)
-  const [end1, start2] = splitTwo(track, region)
+  const m = at === undefined ? 0 : region[0] + Math.round((region[1] - region[0]) * at)
+  const [end1, start2] = at === undefined ? splitTwo(track, region) : [m, m]
   const parts: [number, number][] = [
     [region[0], end1],
     [start2, region[1]],
@@ -360,20 +383,23 @@ export function checkTwoSyllables(track: PitchTrack): WordCheck {
   const syllables = parts.map((p, i): WordSyllable => {
     const scores = toneScores(shapes[i], i === 1 && creak)
     const o = 1 - i
-    const { rise } = toneFeatures(shapes[i])
+    const { rise, change } = toneFeatures(shapes[i])
+    const fallSize = -change
     /** wie weit die Silbe unter dem höchsten Punkt der anderen bleibt */
     const below = tops[o] - tops[i]
     /** wie viel tiefer ihr Tiefpunkt liegt als der der anderen */
     const deeper = bottoms[o] - bottoms[i]
     // 3. Ton im Wort: bleibt tief unter der anderen Silbe und steigt kaum („halber“ 3. Ton) …
-    const half = i === 0 ? sig((below - 2) * 1.5) * sig((2 - rise) * 2) : 0
+    // (ein großer Fall ist kein halber 3. Ton, sondern ein 4.)
+    const half = i === 0 ? sig((below - 2) * 1.5) * sig((2 - rise) * 2) * sig((BIG_FALL - fallSize) * 1.5) : 0
     // … oder steigt am Wortende aus einer Tiefe, die die andere Silbe nicht erreicht
     const dip = i === 1 ? sig((rise - 2) * 1.5) * sig((deeper - 3.5) * 1.5) : 0
     scores[3] = Math.max(scores[3], half, dip)
     if (dip > 0.5) scores[2] *= 1 - dip
     // 4. Ton am Wortanfang beginnt oben – ein Fall von tief unten ist eher der halbe 3. Ton
     // (am Wortende liegt alles etwas tiefer: Die Stimme sinkt über das Wort)
-    scores[4] *= sig(((i === 0 ? 2.5 : T4_END) - (tops[o] - starts[i])) * 1.5)
+    // Fällt die erste Silbe groß, zählt sie trotzdem als 4. Ton (z. B. wenn die zweite Silbe stark betont ist)
+    scores[4] *= Math.max(sig(((i === 0 ? 2.5 : T4_END) - (tops[o] - starts[i])) * 1.5), i === 0 ? sig((fallSize - BIG_FALL) * 1.5) : 0)
     // 1. Ton liegt oben – deutlich unter der anderen Silbe spricht dagegen
     scores[1] *= sig((3 - (tops[o] - levels[i])) * 1.5)
     return { region: p, contour: contours[i], level: levels[i], scores, best: bestTone(scores) }

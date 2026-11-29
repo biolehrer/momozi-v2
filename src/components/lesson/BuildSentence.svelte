@@ -2,25 +2,31 @@
   // Satz aus Wort-Bausteinen bauen – nach der deutschen Übersetzung oder nach dem Gehörten, mit ein paar Ablenkern
   // (lib/lesson/distractors.ts). Antippen eines Bausteins spielt nur dieses Wort; nach der Lösung spielt die Lektion
   // den ganzen Satz (views/Lesson.svelte). Richtig ist jede Folge, die den Satz, eine weitere Wortstellung (alt) oder
-  // die Anrede am anderen Ende ergibt (lib/lesson/answer.ts). Satzzeichen stehen von selbst im Antwortfeld.
+  // die Anrede am anderen Ende ergibt (lib/lesson/answer.ts). Satzzeichen stehen von selbst im Antwortfeld. Ist die
+  // Antwort „auch richtig“, markiert das Antwortfeld, was anders steht als im Kurs, und die Rückmeldung (Lesson.svelte)
+  // markiert dasselbe im Satz des Kurses (differingParts).
+  // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin-mode.ts).
   import { onMount } from 'svelte'
+  import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey, playSentence } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
-  import { addressCheck, answerLayout, checkBuild, type BuildResult } from '../../lib/lesson/answer'
+  import { addressCheck, answerLayout, checkBuild, differingParts, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
+  import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
   import { app } from '../../lib/state.svelte'
 
   type Build = Extract<Exercise, { kind: 'build' }>
-  let { ex, pinyin, onresult }: { ex: Build; pinyin: boolean; onresult: (correct: boolean, note?: Exclude<BuildResult, 'exact' | false>) => void } =
-    $props()
+  let { ex, pinyin, onresult }: { ex: Build; pinyin: PinyinShow; onresult: (correct: boolean, also?: AlsoRight) => void } = $props()
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
   const tiles = $derived(ex.tiles.map((key, id) => ({ id, key, w: data.words.get(key)! })))
   let chosen = $state<number[]>([])
   let checked = $state<boolean | null>(null)
+  /** Stellen im Antwortfeld, die bei „auch richtig“ anders stehen als im Kurs */
+  let marked = $state<number[]>([])
   const isAddress = addressCheck(data.names)
   /** Antwortfeld: gewählte Bausteine mit den Satzzeichen des Satzes an ihrer Stelle */
   const layout = $derived(answerLayout(s.zh, chosen.map((id) => tiles[id].w.s)))
@@ -40,13 +46,14 @@
 
   function check() {
     if (!chosen.length || checked !== null) return
-    const res = checkBuild(
-      s,
-      chosen.map((id) => tiles[id].w),
-      isAddress,
-    )
+    const words = chosen.map((id) => tiles[id].w)
+    const res = checkBuild(s, words, isAddress)
     checked = res !== false
-    onresult(res !== false, res === 'alt' || res === 'anrede' ? res : undefined)
+    if (res === 'alt' || res === 'anrede') {
+      const diff = differingParts(s, words, res, isAddress)
+      marked = diff.answer
+      onresult(true, { note: res, marks: diff.course })
+    } else onresult(res !== false)
   }
 
   function onkeydown(e: KeyboardEvent) {
@@ -82,9 +89,9 @@
       {@const id = chosen[part.tile]}
       <!-- Baustein und folgendes Satzzeichen bleiben beim Umbruch zusammen -->
       <span class="answer-word">
-        <button class="tile" disabled={checked !== null} onclick={() => tap(id)}>
-          {#if pinyin}<span class="t-py"><Pinyin n={tiles[id].w.n} /></span>{/if}
-          <span class="t-hz" lang="zh-Hans">{tiles[id].w.s}</span>
+        <button class="tile" class:mark={marked.includes(part.tile)} disabled={checked !== null} onclick={() => tap(id)}>
+          {#if showsPinyin(pinyin, tiles[id].key)}<span class="t-py"><Pinyin n={tiles[id].w.n} /></span>{/if}
+          <span class="t-hz" lang="zh-Hans"><Hanzi s={tiles[id].w.s} n={tiles[id].w.n} /></span>
         </button>
         {#if part.marks}<span class="punct" lang="zh-Hans" aria-hidden="true">{part.marks}</span>{/if}
       </span>
@@ -95,8 +102,8 @@
   <div class="bank">
     {#each tiles as t (t.id)}
       <button class="tile" class:used={chosen.includes(t.id)} disabled={chosen.includes(t.id) || checked !== null} onclick={() => tap(t.id)}>
-        {#if pinyin}<span class="t-py"><Pinyin n={t.w.n} /></span>{/if}
-        <span class="t-hz" lang="zh-Hans">{t.w.s}</span>
+        {#if showsPinyin(pinyin, t.key)}<span class="t-py"><Pinyin n={t.w.n} /></span>{/if}
+        <span class="t-hz" lang="zh-Hans"><Hanzi s={t.w.s} n={t.w.n} color={!chosen.includes(t.id)} /></span>
       </button>
     {/each}
   </div>

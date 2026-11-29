@@ -594,11 +594,11 @@ function withNodes(c = course()): Course {
         id: 'h1-st01',
         title: 'Der erste Tag',
         scene: 'Paul ist neu im Kurs.',
-        speakers: { paul: { name: '保罗', de: 'Paul', voice: 'm' } },
+        speakers: {},
         lines: [
-          { id: 'h1-st01-01', who: 'paul', zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!' },
-          { id: 'h1-st01-02', who: 'paul', zh: '我是保罗。', words: ['我|wo3', '是|shi4', '保罗|bao3 luo2'], spoken: 'wo3/shi4/bao3 luo2 .', de: 'Ich bin Paul.' },
-          { id: 'h1-st01-03', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.', note: 'Paul spricht weiter.' },
+          { id: 'h1-st01-01', zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!' },
+          { id: 'h1-st01-02', zh: '我是保罗。', words: ['我|wo3', '是|shi4', '保罗|bao3 luo2'], spoken: 'wo3/shi4/bao3 luo2 .', de: 'Ich bin Paul.' },
+          { id: 'h1-st01-03', zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .', de: 'Ich bin kein Lehrer.', note: 'Paul erzählt.' },
         ],
         questions: [{ at: 'h1-st01-03', q: 'Ist Paul Lehrer?', options: ['Ja', 'Nein'], answer: 1 }],
         reviewed: R,
@@ -727,11 +727,11 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
     lessons.splice(1, 0, ...lessons.splice(3, 1))
     expectProblem(c, 'h1-st01 h1-st01-03: Wort „不|bu4“ wurde bis hierhin noch nicht gelernt')
     c = withNodes()
-    story(c).speakers.lena = { name: '丽娜', de: 'Lena', voice: 'f' }
+    conversation(c).speakers.lena = { name: '丽娜', de: 'Lena', voice: 'f' }
     expectProblem(c, 'speakers.lena: „丽娜“ enthält Zeichen, die bis hierhin nicht gelernt sind')
     c = withNodes()
-    story(c).speakers.paul.name = 'Paul'
-    expectProblem(c, 'speakers.paul: name fehlt (chinesischer Name, nur Schriftzeichen)')
+    conversation(c).speakers.b.name = 'Paul'
+    expectProblem(c, 'speakers.b: name fehlt (chinesischer Name, nur Schriftzeichen)')
     c = withNodes()
     story(c).lines[2].spoken = 'wo3/bu1/shi4/lao3 shi1 .'
     expectProblem(c, 'Zeile h1-st01-03: „不“ gesprochen mit Ton 1')
@@ -746,11 +746,8 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
     expectProblem(c, 'lines fehlt')
   })
 
-  it('Sprecher: in der Geschichte freiwillig, im Podcast bei jeder Zeile', () => {
+  it('Sprecher: im Podcast bei jeder Zeile', () => {
     let c = withNodes()
-    delete story(c).lines[0].who
-    expect(run(c).problems).toEqual([])
-    c = withNodes()
     delete podcast(c).lines[0].who
     expectProblem(c, 'Zeile h1-pc01-01: who fehlt')
     c = withNodes()
@@ -787,17 +784,22 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
     expectProblem(c, 'h1-st01: role gibt es nur im Gespräch')
   })
 
-  it('Geschichte: Sprecher und who melden vorerst nur einen Hinweis (Geschichten sind Erzähltext)', () => {
-    let r = run(withNodes())
-    expect(r.problems).toEqual([])
-    expect(r.notes).toContain('content/hsk1/stories.json h1-st01: Geschichte mit Sprechern (speakers sollte leer sein, Dialoge gehören ins Gespräch)')
-    expect(r.notes).toContain('content/hsk1/stories.json h1-st01: 2 Zeilen mit who (Geschichten haben nur den Erzähler)')
-    const c = withNodes()
-    story(c).speakers = {}
-    for (const line of story(c).lines) delete line.who
-    r = run(c)
+  it('Geschichte: reiner Erzähltext ohne Sprecher und ohne who (Dialoge gehören ins Gespräch)', () => {
+    const r = run(withNodes())
     expect(r.problems).toEqual([])
     expect(r.notes.join('\n')).not.toContain('stories.json h1-st01')
+    let c = withNodes()
+    story(c).speakers = { paul: { name: '保罗', de: 'Paul', voice: 'm' } }
+    expectProblem(c, 'stories.json h1-st01: speakers: eine Geschichte hat keine Sprecher (speakers: {}, Dialoge gehören ins Gespräch)')
+    c = withNodes()
+    story(c).lines[0].who = 'paul'
+    expectProblem(c, 'Zeile h1-st01-01: who gibt es in der Geschichte nicht (sie hat nur den Erzähler, Dialoge gehören ins Gespräch)')
+    c = withNodes()
+    story(c).speakers = { paul: { name: '保罗', de: 'Paul', voice: 'm' } }
+    story(c).lines[0].who = 'paul'
+    const problems = run(c).problems.join('\n')
+    expect(problems).toContain('eine Geschichte hat keine Sprecher')
+    expect(problems).toContain('Zeile h1-st01-01: who gibt es in der Geschichte nicht')
   })
 
   it('Fragen: mindestens eine, 2 bis 4 verschiedene Antworten, gültige Lösung, Bezug auf eine eigene Zeile', () => {

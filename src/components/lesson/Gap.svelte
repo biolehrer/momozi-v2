@@ -1,16 +1,21 @@
 <script lang="ts">
   // Lücke füllen: Satz mit Lücke und Übersetzung, feste Auswahl aus den Lerninhalten (drills). Tasten 1–3 wählen.
+  // Pinyin im Satz je Wort (Pinyin-Stufe); bei den Antworten richtet es sich nach dem gesuchten Wort, damit es nicht
+  // verrät, welche Antwort neu ist. Nach der Antwort steht es überall.
+  import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SentenceText from '../SentenceText.svelte'
   import { course } from '../../lib/course.svelte'
   import type { Exercise } from '../../lib/lesson/exercises'
+  import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
 
   type Gap = Extract<Exercise, { kind: 'gap' }>
-  let { ex, pinyin, onresult }: { ex: Gap; pinyin: boolean; onresult: (correct: boolean) => void } = $props()
+  let { ex, pinyin, onresult }: { ex: Gap; pinyin: PinyinShow; onresult: (correct: boolean) => void } = $props()
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
   const right = $derived(s.words[ex.gap])
+  const optionPinyin = $derived(showsPinyin(pinyin, right))
   let chosen = $state<string | null>(null)
 
   function choose(k: string) {
@@ -45,8 +50,8 @@
         onclick={() => choose(k)}
       >
         <kbd class="key">{i + 1}</kbd>
-        {#if pinyin || chosen}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
-        <span class="opt-hz" lang="zh-Hans">{w.s}</span>
+        {#if optionPinyin || chosen}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+        <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
       </button>
     {/each}
   </div>

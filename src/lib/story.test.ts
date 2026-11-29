@@ -1,34 +1,37 @@
 import { describe, expect, it } from 'vitest'
 import type { TextLine, TextQuestion } from './content'
-import { chatSides, storyItems, visibleCount } from './story'
+import { chatSides, namedLines, nextLineHelp, questionOrder, readingShare } from './story'
 
 const line = (id: string, who?: string): TextLine => ({ id, ...(who ? { who } : {}), zh: '好。', words: ['好|hao3'], spoken: 'hao3 .', de: 'Gut.' })
 const question = (q: string, at?: string): TextQuestion => ({ ...(at ? { at } : {}), q, options: ['Ja', 'Nein'], answer: 0 })
-const shape = (items: ReturnType<typeof storyItems>) => items.map((x) => (x.kind === 'line' ? x.line.id : `F${x.number}:${x.question.q}`))
 
-describe('storyItems', () => {
-  it('Fragen direkt nach ihrer Zeile, ohne at am Ende, fortlaufend nummeriert', () => {
-    const items = storyItems({ lines: [line('a'), line('b'), line('c')], questions: [question('Ende'), question('nach b', 'b'), question('auch nach b', 'b')] })
-    expect(shape(items)).toEqual(['a', 'b', 'F1:nach b', 'F2:auch nach b', 'c', 'F3:Ende'])
+describe('questionOrder', () => {
+  it('in der Reihenfolge des Texts: nach der Zeile at, Fragen ohne at am Ende', () => {
+    const order = questionOrder({ lines: [line('a'), line('b'), line('c')], questions: [question('Ende'), question('zu c', 'c'), question('zu a', 'a'), question('auch zu c', 'c')] })
+    expect(order.map((q) => q.q)).toEqual(['zu a', 'zu c', 'auch zu c', 'Ende'])
   })
 
-  it('Frage zu einer Zeile, die es nicht gibt: am Ende', () => {
-    expect(shape(storyItems({ lines: [line('a')], questions: [question('weg', 'x')] }))).toEqual(['a', 'F1:weg'])
+  it('ohne at bleibt die Reihenfolge der Daten; eine Zeile, die es nicht gibt, zählt wie kein at', () => {
+    const order = questionOrder({ lines: [line('a')], questions: [question('eins'), question('weg', 'x'), question('drei')] })
+    expect(order.map((q) => q.q)).toEqual(['eins', 'weg', 'drei'])
+  })
+
+  it('ändert die Daten nicht', () => {
+    const questions = [question('Ende'), question('zu a', 'a')]
+    questionOrder({ lines: [line('a')], questions })
+    expect(questions.map((q) => q.q)).toEqual(['Ende', 'zu a'])
   })
 })
 
-describe('visibleCount', () => {
-  const items = storyItems({ lines: [line('a'), line('b'), line('c')], questions: [question('nach a', 'a'), question('Ende')] })
-
-  it('bis einschließlich der nächsten offenen Frage, dann alles', () => {
-    expect(visibleCount(items, 0)).toBe(2)
-    expect(visibleCount(items, 1)).toBe(5)
-    expect(visibleCount(items, 2)).toBe(5)
+describe('readingShare', () => {
+  it('Text und jede gelöste Frage sind je ein Schritt', () => {
+    expect(readingShare(false, 0, 2)).toBe(0)
+    expect(readingShare(true, 0, 2)).toBeCloseTo(1 / 3)
+    expect(readingShare(true, 2, 2)).toBe(1)
   })
 
-  it('ohne Fragen ist alles zu sehen', () => {
-    const plain = storyItems({ lines: [line('a'), line('b')], questions: [] })
-    expect(visibleCount(plain, 0)).toBe(2)
+  it('ohne Fragen ist der gelesene Text alles', () => {
+    expect(readingShare(true, 0, 0)).toBe(1)
   })
 })
 
@@ -41,5 +44,32 @@ describe('chatSides', () => {
   it('ohne Rolle: wer zuerst spricht links, der Nächste rechts, weitere abwechselnd; Erzählzeilen ohne Seite', () => {
     const sides = chatSides({ lines: [line('0'), line('1', 'a'), line('2', 'b'), line('3', 'a'), line('4', 'c')] })
     expect(Object.fromEntries(sides)).toEqual({ a: 'left', b: 'right', c: 'left' })
+  })
+})
+
+describe('namedLines', () => {
+  it('zu zweit steht jeder Name nur über der ersten Zeile seiner Seite', () => {
+    const lines = [line('1', 'lena'), line('2', 'passant'), line('3', 'lena'), line('4', 'passant'), line('5', 'passant')]
+    const sides = chatSides({ role: 'lena', lines })
+    expect([...namedLines(lines, sides)]).toEqual(['1', '2'])
+  })
+
+  it('wechselt auf einer Seite der Sprecher, steht der Name wieder da; Erzählzeilen haben keinen', () => {
+    const lines = [line('0'), line('1', 'a'), line('2', 'lena'), line('3', 'b'), line('4', 'lena'), line('5', 'a')]
+    const sides = chatSides({ role: 'lena', lines })
+    expect([...namedLines(lines, sides)]).toEqual(['1', '2', '3', '5'])
+  })
+})
+
+describe('nextLineHelp', () => {
+  it('fehlt Pinyin: erst das Pinyin, dann die Übersetzung, dann wieder zu', () => {
+    expect(nextLineHelp('keine', true)).toBe('pinyin')
+    expect(nextLineHelp('pinyin', true)).toBe('übersetzung')
+    expect(nextLineHelp('übersetzung', true)).toBe('keine')
+  })
+
+  it('steht über allen Wörtern Pinyin: gleich die Übersetzung', () => {
+    expect(nextLineHelp('keine', false)).toBe('übersetzung')
+    expect(nextLineHelp('übersetzung', false)).toBe('keine')
   })
 })

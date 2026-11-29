@@ -3,6 +3,7 @@
   // Wörter aus content/toene.json (practice), nur mit Aufnahme, die vier Töne gleich oft (lib/tones.ts toneRound).
   // Falsch erkannte Wörter kommen am Ende der Runde noch einmal. Keine XP, die Übung zählt für die Tagesserie.
   import { onDestroy, onMount } from 'svelte'
+  import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import SpeakButton from '../components/SpeakButton.svelte'
@@ -107,7 +108,7 @@
 
   function leave() {
     stopAudio()
-    back('/zeichen')
+    back('/toene')
   }
 
   function onkeydown(e: KeyboardEvent) {
@@ -135,7 +136,7 @@
 
 <svelte:head><title>Töne üben – Momozì 2</title></svelte:head>
 
-<div class="drill">
+<div class="drill ink">
   <div class="top">
     <button class="icon-btn" aria-label="Übung schließen" onclick={leave}><Icon name="close" /></button>
     {#if !finished}
@@ -232,7 +233,7 @@
           <strong>{correct ? 'Richtig!' : `Das war der ${tone}. Ton.`}</strong>
         </div>
         <div class="fb-word">
-          <span class="zh" lang="zh-Hans">{word.s}</span>
+          <span class="zh" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
           <span class="muted"><Pinyin n={word.n} /></span>
           <span>{shortMeaning(word.m)}</span>
         </div>
@@ -405,8 +406,8 @@
     width: 116px;
     height: 116px;
     border-radius: 22px;
-    background: var(--accent);
-    color: #fff8ef;
+    background: var(--seal);
+    color: var(--seal-ink);
     display: flex;
     align-items: center;
     justify-content: center;

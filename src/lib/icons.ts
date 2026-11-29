@@ -6,6 +6,8 @@ export const ICONS = {
   search: 'M10.5 17.5a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM15.5 15.5 20.5 20.5',
   settings:
     'M4 7h8M16 7h4M4 17h3M11 17h9M14 9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM9 19.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z',
+  // Zahnrad: kleines Menü mit Einstellungen während einer Übung (Pinyin-Stufe, Töne farbig)
+  gear: 'M10.48 5.42L10.87 2.82A9.25 9.25 0 0 1 13.13 2.82L13.52 5.42A6.75 6.75 0 0 1 15.58 6.28L17.69 4.71A9.25 9.25 0 0 1 19.29 6.31L17.72 8.42A6.75 6.75 0 0 1 18.58 10.48L21.18 10.87A9.25 9.25 0 0 1 21.18 13.13L18.58 13.52A6.75 6.75 0 0 1 17.72 15.58L19.29 17.69A9.25 9.25 0 0 1 17.69 19.29L15.58 17.72A6.75 6.75 0 0 1 13.52 18.58L13.13 21.18A9.25 9.25 0 0 1 10.87 21.18L10.48 18.58A6.75 6.75 0 0 1 8.42 17.72L6.31 19.29A9.25 9.25 0 0 1 4.71 17.69L6.28 15.58A6.75 6.75 0 0 1 5.42 13.52L2.82 13.13A9.25 9.25 0 0 1 2.82 10.87L5.42 10.48A6.75 6.75 0 0 1 6.28 8.42L4.71 6.31A9.25 9.25 0 0 1 6.31 4.71L8.42 6.28A6.75 6.75 0 0 1 10.48 5.42ZM14.75 12a2.75 2.75 0 1 0 -5.5 0a2.75 2.75 0 1 0 5.5 0Z',
   back: 'M15 5 8 12l7 7',
   close: 'M6 6l12 12M18 6 6 18',
   plus: 'M12 5v14M5 12h14',
@@ -15,7 +17,9 @@ export const ICONS = {
   edit: 'M4 20h4L19 9l-4-4L4 16v4ZM13 7l4 4',
   eye: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12ZM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z',
   replay: 'M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5V9H9',
-  brush: 'M14.5 4.5 19.5 9.5 11 18l-5-5 8.5-8.5ZM6 13l-2.5 7.5L11 18',
+  // Tuschpinsel („Zeichen schreiben“ unter „Üben“): Stiel, Zwinge, bauchige Spitze; bewusst anders als der Bleistift
+  // der Lektionen
+  brush: 'M15.97 8.03 20.5 3.5M14.49 6.54 17.46 9.51M13.36 7.68C11.45 7.89 8.12 11.63 4.94 19.06C12.37 15.88 16.11 12.55 16.32 10.64Z',
   chevron: 'M9 5l7 7-7 7',
   share: 'M12 3.5v11M7.5 8 12 3.5 16.5 8M5.5 11v8A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5v-8',
   shield: 'M12 3 5 5.8v5.5c0 4.3 3 8 7 9.2 4-1.2 7-4.9 7-9.2V5.8L12 3ZM9 12l2.2 2.2L15.5 10',
@@ -28,14 +32,17 @@ export const ICONS = {
   speaker: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5ZM15.5 9a4.5 4.5 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11',
   undo: 'M9 14 4.5 9.5 9 5M4.5 9.5H15a5 5 0 0 1 0 10h-3',
   flag: 'M6 21V4M6 4.5h11.5l-2.5 4.25 2.5 4.25H6',
+  // Doktorhut (Tab „Üben“): Brett als Raute, Kappe mit runder Unterkante, Quaste an der rechten Ecke
+  cap: 'M12 4 21.5 8.75 12 13.5 2.5 8.75ZM6.5 10.75v5.75c0 1.5 2.5 2.75 5.5 2.75s5.5-1.25 5.5-2.75v-5.75M21.5 8.75V15',
   flame:
     'M12 21.5c-3.6 0-6.5-2.7-6.5-6.3 0-2.6 1.4-4.4 2.9-6 .2 1.6.9 2.7 2 3.3-.4-3.3 1.2-6.4 3.6-9 .4 3 2.3 4.6 3.7 6.3 1.3 1.5 1.8 3 1.8 5.1 0 3.8-3 6.6-7.5 6.6ZM12 21.5c-1.7 0-3-1.2-3-2.9 0-1.6 1.1-2.6 2.3-3.6.1 1 .6 1.6 1.3 1.9.2-1.4.9-2.5 1.9-3.3.3 1.6 1.5 2.4 1.5 4.3 0 2.1-1.6 3.6-4 3.6Z',
   bulb: 'M8.6 14.2a6 6 0 1 1 6.8 0c-.8.6-1.4 1.6-1.4 2.8h-4c0-1.2-.6-2.2-1.4-2.8ZM9.5 20h5',
   lock: 'M7.5 11V8a4.5 4.5 0 0 1 9 0v3M5.5 11h13v9.5h-13V11Z',
   mic: 'M12 3.5a3 3 0 0 0-3 3V12a3 3 0 0 0 6 0V6.5a3 3 0 0 0-3-3ZM5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3',
   stop: 'M7.5 7.5h9v9h-9z',
-  // Knoten im Lernpfad: Training (Hantel), Geschichte (Buch), Gespräch (Sprechblasen), Podcast (Kopfhörer), Test am
-  // Ende einer Einheit (Klemmbrett mit Haken), Abschlusstest am Ende einer Stufe (Pokal)
+  // Knoten im Lernpfad: Lektion (Bleistift), Training (Hantel), Geschichte (Buch), Gespräch (Sprechblasen), Podcast
+  // (Kopfhörer), Test am Ende einer Einheit (Klemmbrett mit Haken), Abschlusstest am Ende einer Stufe (Pokal)
+  pencil: 'M7.05 12.71L15.36 4.4A1.75 1.75 0 0 1 17.83 4.4L19.6 6.17A1.75 1.75 0 0 1 19.6 8.64L11.29 16.95L5.28 18.72ZM7.05 12.71L11.29 16.95M13.77 5.99L18.01 10.23',
   dumbbell:
     'M8.5 12 15.5 12M6.5 5.5L7 5.5A1.5 1.5 0 0 1 8.5 7L8.5 17A1.5 1.5 0 0 1 7 18.5L6.5 18.5A1.5 1.5 0 0 1 5 17L5 7A1.5 1.5 0 0 1 6.5 5.5ZM17 5.5L17.5 5.5A1.5 1.5 0 0 1 19 7L19 17A1.5 1.5 0 0 1 17.5 18.5L17 18.5A1.5 1.5 0 0 1 15.5 17L15.5 7A1.5 1.5 0 0 1 17 5.5ZM3.5 8.5L4 8.5A1 1 0 0 1 5 9.5L5 14.5A1 1 0 0 1 4 15.5L3.5 15.5A1 1 0 0 1 2.5 14.5L2.5 9.5A1 1 0 0 1 3.5 8.5ZM20 8.5L20.5 8.5A1 1 0 0 1 21.5 9.5L21.5 14.5A1 1 0 0 1 20.5 15.5L20 15.5A1 1 0 0 1 19 14.5L19 9.5A1 1 0 0 1 20 8.5Z',
   book: 'M12 7c-1.7-1.6-4.2-2.5-8-2.5V18c3.8 0 6.3.9 8 2.5 1.7-1.6 4.2-2.5 8-2.5V4.5c-3.8 0-6.3.9-8 2.5ZM12 7v13.5',
@@ -45,8 +52,8 @@ export const ICONS = {
   clipboardCheck:
     'M9 3.5h6v3H9zM8 5H6.5A1.5 1.5 0 0 0 5 6.5v13A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-13A1.5 1.5 0 0 0 17.5 5H16M9 13.5l2 2 4-4.5',
   trophy: 'M7.5 4h9v5a4.5 4.5 0 0 1-9 0V4ZM7.5 5.5H5v1a3 3 0 0 0 3 3M16.5 5.5H19v1a3 3 0 0 1-3 3M12 13.5V17M10.5 17h3l1 3.5h-5l1-3.5Z',
-  // Einheiten im Lernpfad (Feld icon einer Einheit in lessons.json): Visitenkarte, Haus mit Tür, Ortsmarke, Schale mit
-  // Stäbchen, Uhr, Tasche, Drachen, Kamera
+  // Einheiten im Lernpfad (Feld icon einer Einheit in lessons.json, im farbigen Kopf ihres Abschnitts): Visitenkarte,
+  // Haus mit Tür, Ortsmarke, Schale mit Stäbchen, Uhr, Tasche, Drachen, Kamera
   card: 'M4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9A1.5 1.5 0 0 1 4.5 6ZM8.5 12a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5ZM5.8 15.5a2.8 2.8 0 0 1 5.4 0M13.5 10h4M13.5 13.5h3',
   house: 'M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5h4v5',
   pin: 'M12 21s6.5-5.8 6.5-11.5a6.5 6.5 0 0 0-13 0C5.5 15.2 12 21 12 21ZM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z',

@@ -2,7 +2,9 @@
 // Die Wörter stammen aus der geprüften HSK-1-Liste, die Sätze aus den geprüften Lernsätzen – der Versuch bringt
 // keine neuen Inhalte mit.
 import { HOP, medianF0, semitones, speechRange, trackPitch, type PitchTrack } from './pitch.ts'
-import { acceptTone, checkSyllable, checkTwoSyllables, spokenTones, type Tone } from './tone-check.ts'
+import { checkWord, type WordCheck, type WordCheckOptions } from './word-check.ts'
+
+export { tonesOfKey, type SyllableVerdict } from './word-check.ts'
 
 export type TrialKind = 'one' | 'two' | 'sentence'
 
@@ -33,30 +35,10 @@ export const TRIAL_ITEMS: Record<TrialKind, TrialItem[]> = {
   sentence: SENTENCES.map((id) => ({ kind: 'sentence', id })),
 }
 
-/** gesprochene Töne eines Wortschlüssels */
-export function tonesOfKey(key: string): (Tone | 5)[] {
-  return spokenTones(key.split('|')[1] ?? '')
-}
-
-export interface SyllableVerdict {
-  /** Zielton (5 = neutral, wird nicht bewertet) */
-  target: Tone | 5
-  /** gemessen am ehesten */
-  heard?: Tone
-  /** Ton passt (undefined: nicht bewertet) */
-  ok?: boolean
-  /** Messpunkte der Silbe */
-  region: [number, number]
-  /** Kurve in Halbtönen (Einsilber: relativ zur Silbe, Zweisilber: relativ zum Wort) */
-  contour: number[]
-}
-
-export interface TakeAnalysis {
+export interface TakeAnalysis extends Omit<WordCheck, 'ok'> {
   track: PitchTrack
-  /** 'ok' | 'silent' (keine Stimme) | 'short' (zu kurz für den Ton) */
-  status: 'ok' | 'silent' | 'short'
-  /** je Silbe (nur Wörter) */
-  syllables: SyllableVerdict[]
+  /** Gesamturteil bei Wörtern (bei Sätzen kein Urteil) */
+  ok?: boolean
   /** Ausschnitt zum Abspielen in Sekunden (Sprechbereich mit etwas Rand) */
   clip: [number, number]
   /** Lautstärke-Faktor für gleich laute Wiedergabe */
@@ -86,36 +68,20 @@ export function clipAndGain(samples: Float32Array, sampleRate: number, track: Pi
   return { clip, gain: Math.min(TARGET_RMS / rms, PEAK_LIMIT / (peak || 1), 30) }
 }
 
-/** Aufnahme auswerten: Tonhöhe messen und – bei Wörtern – jede Silbe gegen ihren Zielton prüfen */
-export function analyseTake(samples: Float32Array, sampleRate: number, item: TrialItem): TakeAnalysis {
+/**
+ * Aufnahme auswerten: Tonhöhe messen und – bei Wörtern – Ton, groben Laut und Behauchung prüfen (word-check.ts).
+ * `options.templates`: Vorlagen für den Lautvergleich; ohne sie bleibt der Laut ungeprüft.
+ */
+export function analyseTake(
+  samples: Float32Array,
+  sampleRate: number,
+  item: TrialItem,
+  options: Omit<WordCheckOptions, 'track'> = {},
+): TakeAnalysis {
   const track = trackPitch(samples, sampleRate)
   const { clip, gain } = clipAndGain(samples, sampleRate, track)
-  const base = { track, clip, gain }
-  if (item.kind === 'sentence') return { ...base, status: medianF0(track) ? 'ok' : 'silent', syllables: [] }
-  const tones = tonesOfKey(item.id)
-  if (item.kind === 'one') {
-    const r = checkSyllable(track)
-    if (r.status !== 'ok') return { ...base, status: r.status, syllables: [] }
-    const target = tones[0]
-    const ok = target === 5 ? undefined : acceptTone(r.scores!, target)
-    return { ...base, status: 'ok', syllables: [{ target, heard: r.best, ok, region: r.region!, contour: r.contour! }] }
-  }
-  const r = checkTwoSyllables(track)
-  if (r.status !== 'ok') return { ...base, status: r.status, syllables: [] }
-  return {
-    ...base,
-    status: 'ok',
-    syllables: r.syllables!.map((s, i) => {
-      const target = tones[i] ?? 5
-      return {
-        target,
-        heard: target === 5 ? undefined : s.best,
-        ok: target === 5 ? undefined : acceptTone(s.scores, target),
-        region: s.region,
-        contour: s.contour,
-      }
-    }),
-  }
+  if (item.kind === 'sentence') return { track, clip, gain, status: medianF0(track) ? 'ok' : 'silent', syllables: [] }
+  return { track, clip, gain, ...checkWord(samples, sampleRate, item.id, { ...options, track }) }
 }
 
 /**

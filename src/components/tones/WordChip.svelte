@@ -1,5 +1,6 @@
 <script lang="ts">
   // Wort zum Antippen: Zeichen, Pinyin und auf Wunsch die Bedeutung. Spielt die Aufnahme und leuchtet, solange sie läuft.
+  import Hanzi from '../Hanzi.svelte'
   import Icon from '../Icon.svelte'
   import Pinyin from '../Pinyin.svelte'
   import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
@@ -21,7 +22,7 @@
     onclick={() => playKey(key)}
   >
     <span class="py"><Pinyin n={w.n} /></span>
-    <span class="hz zh" lang="zh-Hans">{w.s}</span>
+    <span class="hz zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
     {#if meaning}<span class="m">{shortMeaning(w.m)}</span>{/if}
     {#if playable}<span class="spk" aria-hidden="true"><Icon name="speaker" size={14} /></span>{/if}
   </button>

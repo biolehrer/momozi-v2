@@ -3,24 +3,28 @@
   // Mit `pinyin` und `reader` steht Pinyin über jedem Zeichen (Ruby, wie überall in der App über den Zeichen); woher es
   // kommt, steht in lib/zh-text.ts. Ein Wort bleibt dann auf einer Zeile. Pinyin in Klammern hinter einer Stelle steht dann schon über den Zeichen und
   // entfällt. Stellen ohne eindeutiges Pinyin bleiben ohne (die Inhaltsprüfung meldet sie).
+  // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tone-colors.ts), auch ohne Pinyin-Anzeige; das
+  // Pinyin bleibt grau.
   import { numSyllableToMarked } from '../lib/pinyin'
   import { app } from '../lib/state.svelte'
+  import { syllableColors, toneClass } from '../lib/tone-colors'
   import { zhTextParts, type ZhReader } from '../lib/zh-text'
 
   let { text, reader, pinyin = false }: { text: string; reader?: ZhReader; pinyin?: boolean } = $props()
 
-  const parts = $derived(zhTextParts(text, pinyin ? reader : undefined))
-  const toneClass = (syl: string) => {
-    if (!app.settings.toneColors) return undefined
-    const t = syl.match(/([1-5])$/)?.[1]
-    return t ? `tone${t}` : undefined
-  }
+  /** Silben braucht es für das Pinyin über den Zeichen und für die Tonfarben */
+  const parts = $derived(zhTextParts(text, pinyin || app.settings.toneColors ? reader : undefined))
+  const colored = $derived(app.settings.toneColors)
 </script>
 
-{#each parts as p, i (i)}{#if p.kind === 'de'}{p.text}{:else if p.kind === 'zh'}<span class="zh-inline" lang="zh-Hans"
-      >{#if p.words}{#each p.words as w, j (j)}{#if j}<wbr />{/if}<span class="w"
-            >{#each w as c, k (k)}{#if c.syl}<ruby>{c.ch}<rt class={toneClass(c.syl)}>{numSyllableToMarked(c.syl)}</rt></ruby
-                >{:else}{c.ch}{/if}{/each}</span
+{#each parts as p, i (i)}{#if p.kind === 'de'}{p.text}{:else if p.kind === 'reading'}{#if !pinyin}{p.text}{/if}{:else if p.kind === 'zh'}<span
+      class="zh-inline"
+      lang="zh-Hans"
+      >{#if p.words}{#each p.words as w, j (j)}{@const tones = colored ? syllableColors(w.map((c) => c.syl)) : []}{#if j}<wbr />{/if}<span
+            class="w"
+            >{#each w as c, k (k)}{#if c.syl && pinyin}<ruby
+                  ><span class={toneClass(tones[k])}>{c.ch}</span><rt>{numSyllableToMarked(c.syl)}</rt></ruby
+                >{:else}<span class={toneClass(tones[k])}>{c.ch}</span>{/if}{/each}</span
           >{/each}{:else}{p.text}{/if}</span
     >{/if}{/each}
 

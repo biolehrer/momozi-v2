@@ -2,7 +2,7 @@
 
 Endlich eine Chinesisch-Lernapp für Deutschsprachige, die nicht mit Abofallen und schlechter Qualität um sich wirft.
 
-Chinesisch lernen für deutsche Muttersprachler: Lernpfad mit Lektionen, Sätzen, Grammatik und Hören. Erklärungen und Übersetzungen direkt Deutsch ↔ Chinesisch. Der Funktionsumfang von [Momozì](https://github.com/biolehrer/momozi) (Schriftzeichen schreiben und abfragen) zieht später als eigener Bereich „Zeichen“ ein.
+Chinesisch lernen für deutsche Muttersprachler: Lernpfad mit Lektionen, Sätzen, Grammatik und Hören. Erklärungen und Übersetzungen direkt Deutsch ↔ Chinesisch. Der Funktionsumfang von [Momozì](https://github.com/biolehrer/momozi) (Schriftzeichen schreiben und abfragen) zieht später unter „Zeichen üben“ im Tab „Üben“ ein.
 
 Bewusst schlicht: ein Lernpfad aus Lektionen in kurzen Teilen, XP je Teil und HSK-Stufe, Tagesserie. Keine weitere Spielmechanik, kein Konto, kein Sync – der Lernstand bleibt im Browser (IndexedDB).
 
@@ -40,7 +40,7 @@ Die Wörter haben dieselbe Form wie in Momozì (`s`, `n`, `m`, `x`, `h`, `a`, si
 
 ## Lerninhalte
 
-Der Lernpfad folgt den HSK-Stufen: Einheiten mit Lektionen, jede mit neuen Wörtern, Grammatik und Sätzen, dazu Übung und Wiederholung. Die Inhalte liegen als JSON unter `content/` (`hsk<N>/lessons.json`, `sentences.json`, `grammar.json`, dazu `extra-words.json`), Wörter nur aus den geprüften HSK-Listen oder geprüften Zusatzwörtern. Sätze verwenden nur Wörter, die bis dahin eingeführt sind, und tragen ihr gesprochenes Pinyin mit allen Tonänderungen. Die Übungen (Wörter, Paare, Grammatik, Satz bauen, Übersetzen, Hören, Lücken) erzeugt die App aus diesen Daten. Die Töne werden im Tab „Zeichen“ unter „Töne“ erklärt und mit einer Hörübung geübt (`content/toene.json`); die Lektionen erklären nur die konkreten Regeln an ihren Wörtern. Datenmodell, Prüfregeln, Ablauf einer Lektion und der Plan für das Zeichenschreiben: `docs/lerninhalte.md`.
+Der Lernpfad folgt den HSK-Stufen: Einheiten mit Lektionen, jede mit neuen Wörtern, Grammatik und Sätzen, dazu Übung und Wiederholung. Die Inhalte liegen als JSON unter `content/` (`hsk<N>/lessons.json`, `sentences.json`, `grammar.json`, dazu `extra-words.json`), Wörter nur aus den geprüften HSK-Listen oder geprüften Zusatzwörtern. Sätze verwenden nur Wörter, die bis dahin eingeführt sind, und tragen ihr gesprochenes Pinyin mit allen Tonänderungen. Die Übungen (Wörter, Paare, Grammatik, Satz bauen, Übersetzen, Hören, Lücken) erzeugt die App aus diesen Daten. Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und mit einer Hörübung geübt (`content/toene.json`); die Lektionen erklären nur die konkreten Regeln an ihren Wörtern. Datenmodell, Prüfregeln, Ablauf einer Lektion und der Plan für das Zeichenschreiben: `docs/lerninhalte.md`.
 
 ## Audio
 
@@ -48,9 +48,16 @@ Audio liegt nicht in diesem Repository. Die Aussprache kommt aus einer eigenen A
 
 Bis die Datenbank online ist, nutzt der Prototyp vorläufig die Wort-Aufnahmen der Momozì-Seite (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab) und setzt Sätze daraus zusammen; die App kennzeichnet das. Offline: Der Service Worker speichert abgespielte Dateien, `src/lib/offline.svelte.ts` lädt die Aussprache der nächsten Lektionen im Hintergrund vor (Logik aus Momozì).
 
-## Sprechen (Versuch)
+## Sprechen
 
-Unter Optionen → Versuche: Vorlage hören, nachsprechen, beide Aufnahmen nacheinander anhören. Bei ein- und zweisilbigen Wörtern misst die App die Tonhöhe direkt auf dem Gerät (YIN mit Pfadsuche, `src/lib/speech/pitch.ts`) und prüft die Form der Tonkurve mit festen Regeln (`src/lib/speech/tone-check.ts`) – ohne KI, ohne Netz, die Aufnahmen bleiben im Arbeitsspeicher. Laute prüft sie nicht. Wie treffsicher das ist, misst `scripts/speech/eval-tones.ts` an Aufnahmen mit bekanntem Ton (braucht ffmpeg).
+In Lektionen kommen ab und zu Sprechübungen für einzelne Wörter (`src/lib/lesson/speak.ts`, Anzeige `src/components/lesson/SpeakWord.svelte`): ohne Wertung, mit „Gerade nicht“ (blendet sie 20 Minuten aus), ohne Schalter zum dauerhaften Ausschalten; nach dem zweiten Fehlversuch geht es mit „Trotzdem weiter“ weiter. Unter „Üben“ → Sprechen (Versuch) gibt es außerdem eine Versuchsseite: Vorlage hören, nachsprechen, beide Aufnahmen nacheinander anhören, Urteile bewerten. Bei ein- und zweisilbigen Wörtern prüft die App direkt auf dem Gerät, ohne KI und ohne Netz; die Aufnahmen bleiben im Arbeitsspeicher, „Aufnahme sichern“ auf der Versuchsseite speichert eine auf Wunsch als WAV-Datei. Die ganze Prüfung eines Worts steckt in `src/lib/speech/word-check.ts` (Wort und Aufnahme rein, Urteil raus; `lessonOk` ist das nachsichtigere Urteil für Lektionen), die Rückmeldungen in Worten in `src/lib/speech/feedback.ts`.
+
+- **Ton:** Tonhöhe per YIN mit Pfadsuche (`src/lib/speech/pitch.ts`), Form der Tonkurve mit festen Regeln (`src/lib/speech/tone-check.ts`). Bei Zweisilbern ohne Lücke zwischen den Silben versucht `word-check.ts` weitere Silbengrenzen. Treffsicherheit misst `scripts/speech/eval-tones.ts` an Aufnahmen mit bekanntem Ton.
+- **Grober Laut (Einsilber):** Klangmerkmale (MFCC) der Aufnahme werden per DTW mit Vorlagen aller Einsilber verglichen, mit Stimmlagen-Ausgleich (VTLN) für tiefere und höhere Stimmen (`src/lib/speech/sound.ts`). Abgelehnt wird nur, wenn eine Silbe mit deutlich anderem Anlaut oder Auslaut (`src/lib/speech/syllable.ts`) klar näher liegt als die verlangte; eine zweite Stufe mit stärker gewichtetem Anfang erkennt Verschlusslaute vor dem Vokal oder statt m/n (bai statt ai oder mai). Feine Unterschiede (z. B. an/ang, zh/z) prüft sie nicht. Die Vorlagen in `public/data/speech/silben.json` erzeugt `scripts/speech/build-sound-templates.ts` aus den Einsilbern der Audiodatenbank.
+- **Behauchung am Wortanfang:** Bei p, t, k, q, c, ch misst `src/lib/speech/onset.ts` das stimmlose Stück vor dem Vokal; ist es zu kurz, klang es wie b, d, g, j, z, zh.
+- **Neutraler Ton:** nur ein Hinweis, wenn die zweite Silbe deutlich länger ist als die erste.
+
+Fehlablehnungen und durchgelassene Fehler bei Laut und Behauchung misst `scripts/speech/eval-sounds.ts` an Aufnahmen einer echten Sprecherin (beide Messskripte brauchen ffmpeg).
 
 ## Lizenz
 

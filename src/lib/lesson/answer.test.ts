@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { addressCheck, answerLayout, checkBuild, clausesOf, punctuationOf, vocativeOrders } from './answer'
+import { addressCheck, answerLayout, checkBuild, clausesOf, differingParts, punctuationOf, vocativeOrders } from './answer'
 
 const names = new Set(['丽娜|li4 na4', '欣怡|xin1 yi2', '王|wang2'])
 const isAddress = addressCheck(names)
@@ -42,6 +42,25 @@ describe('Satzteile und Anrede', () => {
     expect(checkBuild(intro, w('我', '是', '老师', '你好'), isAddress)).toBe(false)
     const alt = { zh: '我今年二十二岁。', alt: ['今年我二十二岁。'], words: ['我|wo3', '今年|jin1 nian2', '二十二|er4 shi2 er4', '岁|sui4'] }
     expect(checkBuild(alt, w('今年', '我', '二十二', '岁'), isAddress)).toBe('alt')
+  })
+})
+
+describe('Was bei „auch richtig“ anders steht', () => {
+  it('Anrede: im Kurs der Satzteil mit der Anrede, in der Antwort dieselbe am anderen Ende', () => {
+    expect(differingParts(bye, w('再见', '丽娜'), 'anrede', isAddress)).toEqual({ course: [0], answer: [1] })
+    expect(differingParts(helloLena, w('丽娜', '你', '好'), 'anrede', isAddress)).toEqual({ course: [1], answer: [0] })
+    expect(differingParts(both, w('你们', '好', '丽娜', '欣怡'), 'anrede', isAddress)).toEqual({ course: [0, 1], answer: [2, 3] })
+    expect(differingParts(teacher, w('我', '不', '懂', '王', '老师'), 'anrede', isAddress)).toEqual({ course: [0, 1], answer: [3, 4] })
+  })
+
+  it('weitere Wortstellung: alles zwischen gleichem Anfang und gleichem Ende', () => {
+    const age = { zh: '我今年二十二岁。', words: ['我|wo3', '今年|jin1 nian2', '二十二|er4 shi2 er4', '岁|sui4'] }
+    expect(differingParts(age, w('今年', '我', '二十二', '岁'), 'alt')).toEqual({ course: [0, 1], answer: [0, 1] })
+    const time = { zh: '我明天上午去学校。', words: ['我|wo3', '明天|ming2 tian1', '上午|shang4 wu3', '去|qu4', '学校|xue2 xiao4'] }
+    expect(differingParts(time, w('明天', '上午', '我', '去', '学校'), 'alt')).toEqual({ course: [0, 1, 2], answer: [0, 1, 2] })
+    // Bausteine anders geschnitten (你 + 好 statt 你好): gezählt wird in Zeichen
+    const helloAge = { zh: '你好，我今年二十二岁。', words: ['你好|ni3 hao3', '我|wo3', '今年|jin1 nian2', '二十二|er4 shi2 er4', '岁|sui4'] }
+    expect(differingParts(helloAge, w('你', '好', '今年', '我', '二十二', '岁'), 'alt')).toEqual({ course: [1, 2], answer: [2, 3] })
   })
 })
 

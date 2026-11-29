@@ -1,55 +1,78 @@
 <script lang="ts">
   // Ein Satz mit Pinyin über jedem Zeichen (Töne wie gesprochen, ohne 3.-Ton-Sandhi – lib/sentence.ts).
   // Antippen eines Wortes spielt nur dieses Wort; beim Abspielen des ganzen Satzes ist das gesprochene Wort markiert.
+  // pinyin: über allen Wörtern, über keinem oder je Wort (Pinyin-Stufe, lib/pinyin-mode.ts). Steht über einem Wort kein
+  // Pinyin, zeigt Antippen es kurz (lib/peek.svelte.ts); reveal deckt es über allen Wörtern auf (Geschichte, Gespräch).
+  // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tone-colors.ts), das Pinyin bleibt grau; eine
+  // bewertete Lücke zeigt stattdessen die Farbe der Bewertung. Aufgedecktes Pinyin steht in der Akzentfarbe. Hat kein
+  // Wort Pinyin, entfällt die Pinyin-Zeile, und aufgedecktes Pinyin erscheint als kleines Schild über dem Zeichen, damit
+  // der Satz nicht springt.
   // gap: dieses Wort ist eine Lücke (Lückenübung); fill füllt sie (nach der Antwort).
+  // marks: diese Wörter markiert (Textmarker), etwa was bei „Auch richtig“ anders steht als in der eigenen Antwort.
   // Außen ein span (als Flexbox), damit der Satz auch in einem Knopf stehen darf (Geschichte: Antippen zeigt die
   // Übersetzung); dann tappable={false}, sonst stünden Knöpfe im Knopf. Umbrochen wird zwischen Gruppen (wrapGroups):
   // Satzzeichen beginnen keine Zeile.
+  import { onDestroy } from 'svelte'
   import type { Sentence } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { audio, hasWordAudio, playKey } from '../lib/audio.svelte'
+  import { Peek } from '../lib/peek.svelte'
   import { numSyllableToMarked } from '../lib/pinyin'
+  import { showsPinyin, type PinyinShow } from '../lib/pinyin-mode'
   import { sentenceParts, wrapGroups } from '../lib/sentence'
   import { app } from '../lib/state.svelte'
+  import { syllableColors, toneClass } from '../lib/tone-colors'
 
   let {
     s,
     pinyin = true,
+    reveal = false,
     size = 'md',
     tappable = true,
     gap = -1,
     fill = null,
     fillState = null,
+    marks = [],
   }: {
-    s: Sentence
-    pinyin?: boolean
+    s: Pick<Sentence, 'id' | 'zh' | 'words' | 'spoken'>
+    pinyin?: PinyinShow
+    reveal?: boolean
     size?: 'sm' | 'md' | 'lg'
     tappable?: boolean
     gap?: number
     fill?: string | null
     fillState?: 'good' | 'bad' | null
+    marks?: readonly number[]
   } = $props()
 
   const parts = $derived(sentenceParts(s, (k) => course.data?.words.get(k)))
   const groups = $derived(wrapGroups(parts))
   const playingThis = $derived(audio.playing === `s:${s.id}`)
-  // Aufnahmen laden im Hintergrund: neu zeichnen, sobald der Index da ist
-  const canTap = (key: string) => tappable && audio.ready && hasWordAudio(key)
-  const toneClass = (syl: string) => {
-    if (!app.settings.toneColors) return ''
-    const t = syl.match(/([1-5])$/)?.[1]
-    return t ? `tone${t}` : ''
-  }
   const fillWord = $derived(fill ? course.data?.words.get(fill) : undefined)
+  /** Schlüssel des Wortes an Stelle `index` (die gefüllte Lücke zeigt das gewählte Wort) */
+  const keyAt = (index: number, key: string) => (index === gap && fill ? fill : key)
+  /** Pinyin-Zeile: sobald über einem Wort Pinyin steht (sonst entfällt sie) */
+  const rows = $derived(reveal || parts.some((p) => p.kind === 'word' && showsPinyin(pinyin, keyAt(p.index, p.key))))
+  const peek = new Peek()
+  onDestroy(() => peek.clear())
+
+  // Aufnahmen laden im Hintergrund: neu zeichnen, sobald der Index da ist
+  const hasAudio = (key: string) => audio.ready && hasWordAudio(key)
+  const canTap = (key: string) => tappable && (hasAudio(key) || !showsPinyin(pinyin, key))
+  function tap(index: number, key: string) {
+    if (!showsPinyin(pinyin, key)) peek.show(String(index))
+    if (hasAudio(key)) playKey(key)
+  }
 </script>
 
-{#snippet charsOf(chars: { ch: string; syl: string }[])}
+{#snippet charsOf(chars: { ch: string; syl: string }[], colored: boolean)}
+  {@const tones = colored ? syllableColors(chars.map((c) => c.syl)) : []}
   {#each chars as c, j (j)}<span class="ch"
-      ><span class="py {toneClass(c.syl)}">{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz">{c.ch}</span></span
+      ><span class="py">{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}">{c.ch}</span></span
     >{/each}
 {/snippet}
 
-<span class="sentence {size}" class:pinyin lang="zh-Hans">
+<span class="sentence {size}" class:pinyin={rows} lang="zh-Hans">
   {#each groups as g, gi (gi)}<span class="group">{#each g as p, i (i)}
     {#if p.kind === 'punct'}
       <span class="punct"><span class="py" aria-hidden="true">&nbsp;</span><span class="hz">{p.text}</span></span>
@@ -60,18 +83,24 @@
     {:else}
       {@const chars =
         p.index === gap && fillWord ? [...fillWord.s].map((ch, j) => ({ ch, syl: fillWord.n.split(' ')[j] ?? '' })) : p.chars}
-      {@const key = p.index === gap && fill ? fill : p.key}
+      {@const key = keyAt(p.index, p.key)}
+      {@const own = showsPinyin(pinyin, key)}
+      {@const peeked = !own && (reveal || peek.has(String(p.index)))}
+      {@const colored = app.settings.toneColors && !(p.index === gap && fillState)}
       {@const cls = [
         'word',
         p.index === gap && 'filled',
         p.index === gap && fillState,
+        marks.includes(p.index) && 'mark',
         playingThis && audio.activeWord === p.index && 'active',
         audio.playing === key && 'speaking',
+        !own && !peeked && 'no-py',
+        peeked && 'peek',
       ]}
       {#if canTap(key)}
-        <button class={cls} onclick={() => playKey(key)}>{@render charsOf(chars)}</button>
+        <button class={cls} onclick={() => tap(p.index, key)}>{@render charsOf(chars, colored)}</button>
       {:else}
-        <span class={cls}>{@render charsOf(chars)}</span>
+        <span class={cls}>{@render charsOf(chars, colored)}</span>
       {/if}
     {/if}
   {/each}</span>{/each}
@@ -120,6 +149,29 @@
   .sentence:not(.pinyin) .py {
     display: none;
   }
+  /* Wort ohne Pinyin: Platz bleibt, damit die Zeichen in einer Höhe stehen und Aufdecken nichts verschiebt */
+  .word.no-py .py {
+    visibility: hidden;
+  }
+  .word.peek .py {
+    color: var(--accent);
+  }
+  /* ohne Pinyin-Zeile: aufgedecktes Pinyin als kleines Schild über dem Zeichen */
+  .sentence:not(.pinyin) .word.peek .ch {
+    position: relative;
+  }
+  .sentence:not(.pinyin) .word.peek .py {
+    display: block;
+    position: absolute;
+    bottom: calc(100% + 2px);
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 1px 5px;
+    border-radius: 6px;
+    background: var(--surface);
+    box-shadow: 0 1px 4px rgb(0 0 0 / 0.18);
+    z-index: 1;
+  }
   .hz {
     font-family: var(--font-zh);
     font-size: 1.9rem;
@@ -138,6 +190,9 @@
   }
   .punct .hz {
     padding: 0 1px;
+  }
+  .word.mark {
+    background: var(--mark);
   }
   .word.active,
   .word.speaking {

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Exercise } from './exercises'
-import { answer, currentEntry, isFinished, MAX_RETRIES, progressOf, RETRY_GAP, startSession } from './session'
+import { answer, currentEntry, dropPending, isFinished, MAX_RETRIES, progressOf, RETRY_GAP, startSession } from './session'
 
 const intro: Exercise = { kind: 'word-intro', key: 'a|a1' }
 const q = (key: string): Exercise => ({ kind: 'word-choice', key, mode: 'zh-de', options: [key] })
@@ -51,5 +51,34 @@ describe('Übungsrunde', () => {
     const s = answer(startSession([pairs]), false, ['w:b|b1'])
     expect(isFinished(s)).toBe(true)
     expect(s.first).toEqual({ 'w:a|a1': true, 'w:b|b1': false, 'w:c|c1': true })
+  })
+})
+
+describe('Sprechübungen in der Runde', () => {
+  const speak = (key: string): Exercise => ({ kind: 'speak', key })
+
+  it('zählen nicht als Antwort und kommen nie wieder', () => {
+    let s = startSession([speak('a|a1'), q('a|a1')])
+    s = answer(s, true)
+    expect(s.answered).toBe(0)
+    expect(s.first).toEqual({})
+    expect(currentEntry(s)?.ex).toEqual(q('a|a1'))
+    expect(progressOf(s)).toBe(1 / 2)
+  })
+
+  it('„Ich kann gerade nicht sprechen“: ausstehende Sprechübungen fallen weg, der Balken bleibt stimmig', () => {
+    let s = startSession([q('a|a1'), speak('a|a1'), q('b|b1'), speak('b|b1')])
+    s = answer(s, false) // a falsch: kommt wieder
+    s = dropPending(s, (e) => e.kind === 'speak')
+    expect(s.queue.map((e) => e.ex.kind)).toEqual(['word-choice', 'word-choice'])
+    expect(s.total).toBe(2)
+    s = answer(answer(s, true), true)
+    expect(isFinished(s)).toBe(true)
+    expect(progressOf(s)).toBe(1)
+  })
+
+  it('ohne Treffer bleibt die Runde unverändert', () => {
+    const s = startSession([q('a|a1')])
+    expect(dropPending(s, (e) => e.kind === 'speak')).toBe(s)
   })
 })

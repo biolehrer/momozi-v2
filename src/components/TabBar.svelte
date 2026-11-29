@@ -1,6 +1,6 @@
 <script lang="ts">
   // Hauptnavigation – je nach Bildschirm:
-  //  Handy (< 700 px): Leiste unten
+  //  Handy (< 700 px): schwebende Leiste unten mit runden Ecken
   //  Tablet hochkant (≥ 700 px): schmale Icon-Leiste links
   //  Tablet quer / PC (≥ 1100 px): Seitenleiste links mit Namen
   import Icon from './Icon.svelte'
@@ -10,13 +10,14 @@
 
   const tabs = [
     { path: '/', label: 'Lernen', icon: 'flag' },
-    { path: '/zeichen', label: 'Zeichen', icon: 'brush' },
+    { path: '/ueben', label: 'Üben', icon: 'cap' },
     { path: '/woerter', label: 'Wörter', icon: 'search' },
     { path: '/einstellungen', label: 'Optionen', icon: 'settings' },
   ] as const
 
   function isCurrent(path: string) {
     if (path === '/einstellungen') return ['/einstellungen', '/lizenzen', '/lehrplan'].includes(route.path)
+    if (path === '/ueben') return ['/ueben', '/toene', '/schreiben', '/zeichen', '/sprechen'].includes(route.path)
     return route.path === path
   }
 </script>
@@ -41,29 +42,11 @@
 </nav>
 
 <style>
-  .icon-wrap {
-    position: relative;
-    display: inline-flex;
-  }
-  .icon-wrap .dot {
-    position: absolute;
-    top: -2px;
-    right: -4px;
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
-    background: var(--bad);
-    border: 2px solid var(--bg);
-  }
+  /* Handy (< 700 px): schwebende Leiste mit runden Ecken, etwas Abstand zu den Rändern, aber über die ganze Breite,
+     leicht durchscheinend; der aktuelle Tab in der Akzentfarbe (Rot) mit kleiner Pille hinter dem Symbol */
   .tabbar {
     position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
     z-index: 10;
-    background: var(--surface);
-    border-top: 1px solid var(--line);
-    padding-bottom: var(--safe-bottom);
   }
   .brand {
     display: none;
@@ -72,7 +55,25 @@
     max-width: 560px;
     margin: 0 auto;
     display: flex;
-    height: var(--tabbar-h);
+  }
+  .icon-wrap {
+    position: relative;
+    display: inline-flex;
+    padding: 3px 16px;
+    border-radius: 999px;
+  }
+  .tab.current .icon-wrap {
+    background: var(--accent-soft);
+  }
+  .icon-wrap .dot {
+    position: absolute;
+    top: 1px;
+    right: 12px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--bad);
+    border: 2px solid var(--surface);
   }
   .tab {
     flex: 1;
@@ -91,18 +92,46 @@
   }
   .tab.current {
     color: var(--accent);
+    font-weight: 750;
   }
   .tab:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: -2px;
   }
+  @media (max-width: 699px) {
+    .tabbar {
+      left: calc(12px + var(--safe-left));
+      right: calc(12px + var(--safe-right));
+      bottom: var(--tabbar-gap);
+      border-radius: 24px;
+      border: 1px solid var(--tabbar-line);
+      background: var(--tabbar-bg);
+      box-shadow: var(--tabbar-shadow);
+      -webkit-backdrop-filter: blur(18px) saturate(1.5);
+      backdrop-filter: blur(18px) saturate(1.5);
+    }
+    /* Höhe samt Rand genau --tabbar-h (Seiten und Fenster rechnen damit, app.css) */
+    .inner {
+      height: calc(var(--tabbar-h) - 2px);
+      padding: 0 4px;
+    }
+    .tab {
+      border-radius: 20px;
+    }
+    /* Ist ein kleines Fenster offen (die Lektion im Pfad), liegt die Leiste über dem abgedunkelten Grund und bleibt
+       bedienbar (components/Popup.svelte) */
+    :global(html:has(.backdrop.sheet)) .tabbar {
+      z-index: 42;
+    }
+  }
   /* ---------- Rail: schmale Leiste links ---------- */
   @media (min-width: 700px) {
     .tabbar {
       top: 0;
-      right: auto;
+      bottom: 0;
+      left: 0;
       width: var(--nav-w);
-      border-top: none;
+      background: var(--surface);
       border-right: 1px solid var(--line);
       padding: calc(var(--safe-top) + 16px) 0 calc(var(--safe-bottom) + 16px) var(--safe-left);
       display: flex;
@@ -118,7 +147,6 @@
     }
     .inner {
       flex-direction: column;
-      height: auto;
       max-width: none;
       margin: 0;
       padding: 0 10px;
@@ -132,6 +160,16 @@
     }
     .tab.current {
       background: var(--accent-soft);
+    }
+    .icon-wrap {
+      padding: 0;
+    }
+    .tab.current .icon-wrap {
+      background: none;
+    }
+    .icon-wrap .dot {
+      top: -2px;
+      right: -4px;
     }
   }
 

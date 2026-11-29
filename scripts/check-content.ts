@@ -8,6 +8,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
+import { checkPlans, type CourseFiles } from './content/plan-rules.ts'
+import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
 import {
   buildReadings,
@@ -115,6 +117,20 @@ section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
   return checkCourse({ levels: [...levels.values()], extra, extraExceptions, hsk, readings, exceptions, today })
 })
 
+// Satzbau in jeder Runde (Regeln: scripts/content/plan-rules.ts): die Planung der App mit den echten Lerninhalten
+section('Satzbau in den Runden', () => {
+  const levels: CourseFiles['levels'][number][] = []
+  for (const f of files) {
+    const m = f.match(/^content\/hsk(\d+)\/lessons\.json$/)
+    if (!m) continue
+    const dir = `content/hsk${m[1]}`
+    const opt = <T>(name: string) => (files.includes(`${dir}/${name}.json`) ? readJson<T>(`${dir}/${name}.json`) : undefined)
+    levels.push({ lessons: readJson(f), sentences: opt('sentences'), grammar: opt('grammar') })
+  }
+  if (!levels.length) return { summary: 'noch keine Lektionen', problems: [] }
+  return checkPlans({ hsk, extra: files.includes(EXTRA) ? readJson(EXTRA) : undefined, levels })
+})
+
 // Bereich „Töne“ (Typen: src/lib/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
 // Zusatzwörtern; ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad.
 const TONES = 'content/toene.json'
@@ -127,6 +143,11 @@ if (files.includes(TONES))
     }
     return checkTones(TONES, readJson(TONES), words, today)
   })
+
+// Lautvorlagen der Sprechübung (Format: TemplateFile in src/lib/speech/sound.ts, Regeln: scripts/content/speech-rules.ts)
+const SOUND_TEMPLATES = 'public/data/speech/silben.json'
+if (files.includes(SOUND_TEMPLATES))
+  section('Lautvorlagen (Sprechübung)', () => checkSoundTemplates(SOUND_TEMPLATES, readJson(SOUND_TEMPLATES), readings, exceptions))
 
 // Freigabe: Prüfvermerke nur von Claude sind Entwürfe (docs/lerninhalte.md). Kein Fehler, aber jeder Lauf zeigt, was noch
 // die Durchsicht des Nutzers bzw. der Kursleitung braucht.
@@ -150,6 +171,7 @@ section('Abdeckung', () => ({
     /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
+    /^public\/data\/speech\/silben\.json$/,
   ]),
 }))
 
