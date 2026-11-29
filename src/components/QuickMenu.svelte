@@ -1,23 +1,19 @@
 <script lang="ts">
   // Zahnrad oben rechts in Lektionen, Geschichten und Gesprächen: ein kleines Fenster für Einstellungen, die man mitten
-  // in einer Übung umstellen möchte. Vorerst nur die Pinyin-Stufe (lib/pinyin-mode.ts); weitere Punkte kommen als eigener
-  // Abschnitt mit Überschrift dazu, alles Übrige bleibt in den Optionen.
+  // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
+  // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“. Weitere Punkte kommen als eigene Zeile dazu.
   // Eine Wahl wirkt sofort, das Fenster bleibt offen, damit man sieht, was sich ändert; es schließt mit dem Zahnrad,
-  // mit Escape, mit Antippen außerhalb oder wenn der Fokus es verlässt. Pfeiltasten wählen wie bei Optionsfeldern. Tasten
-  // im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
+  // mit Escape, mit Antippen außerhalb oder wenn der Fokus es verlässt. Pfeiltasten wählen die Pinyin-Stufe wie bei
+  // Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
   import { tick } from 'svelte'
   import Icon from './Icon.svelte'
   import { PINYIN_MODES, type PinyinMode } from '../lib/pinyin-mode'
-  import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
-  import { app } from '../lib/state.svelte'
+  import { currentAutoStatusShort, setPinyinMode } from '../lib/pinyin-mode.svelte'
+  import { app, saveSettings } from '../lib/state.svelte'
 
   let { open = $bindable(false) }: { open?: boolean } = $props()
 
-  const PINYIN: Record<PinyinMode, { label: string; hint: string }> = {
-    immer: { label: 'Immer', hint: 'Über jedem Wort' },
-    automatisch: { label: 'Automatisch', hint: 'Nicht über Wörtern, die du sicher kannst' },
-    aus: { label: 'Aus', hint: 'Nur bei neuen Wörtern und in der Lösung' },
-  }
+  const LABEL: Record<PinyinMode, string> = { immer: 'Immer', automatisch: 'Automatisch', aus: 'Aus' }
 
   let root = $state<HTMLElement | null>(null)
   let button = $state<HTMLButtonElement | null>(null)
@@ -40,6 +36,11 @@
 
   async function choose(mode: PinyinMode) {
     await setPinyinMode(mode)
+  }
+
+  async function setToneColors(on: boolean) {
+    app.settings.toneColors = on
+    await saveSettings()
   }
 
   function onkeydown(e: KeyboardEvent) {
@@ -84,22 +85,23 @@
   >
   {#if open}
     <div class="panel" role="dialog" aria-label="Einstellungen" tabindex="-1" bind:this={panel} {onkeydown}>
-      <p class="title" id="quick-pinyin">Pinyin über den Zeichen</p>
-      <div role="radiogroup" aria-labelledby="quick-pinyin">
+      <p class="title" id="quick-pinyin">Pinyin</p>
+      <div class="seg" role="radiogroup" aria-labelledby="quick-pinyin">
         {#each PINYIN_MODES as m (m)}
           {@const on = app.settings.pinyin === m}
-          <button class="item" role="radio" aria-checked={on} tabindex={on ? 0 : -1} onclick={() => choose(m)}>
-            <span class="mark">{#if on}<Icon name="check" size={18} stroke={2.5} />{/if}</span>
-            <span class="text">
-              <span class="label">{PINYIN[m].label}</span>
-              <span class="hint">{PINYIN[m].hint}</span>
-            </span>
-          </button>
+          <button role="radio" aria-checked={on} tabindex={on ? 0 : -1} onclick={() => choose(m)}>{LABEL[m]}</button>
         {/each}
       </div>
-      <p class="foot">
-        Antippen eines Wortes zeigt sein Pinyin kurz an.{#if app.settings.pinyin === 'automatisch'}{' '}{currentAutoStatus()}{/if}
-      </p>
+      {#if app.settings.pinyin === 'automatisch'}<p class="status">{currentAutoStatusShort()}</p>{/if}
+      <label class="row">
+        <span class="row-text">
+          <span class="label">Töne farbig</span>
+          <span class="sample" aria-hidden="true"
+            ><span class="tone1">mā</span> <span class="tone2">má</span> <span class="tone3">mǎ</span> <span class="tone4">mà</span></span
+          >
+        </span>
+        <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => setToneColors(e.currentTarget.checked)} />
+      </label>
     </div>
   {/if}
 </div>
@@ -121,8 +123,8 @@
     top: calc(100% + 6px);
     right: 0;
     z-index: 40;
-    width: min(310px, calc(100vw - 28px));
-    padding: 8px;
+    width: min(300px, calc(100vw - 24px));
+    padding: 10px 12px 12px;
     border-radius: 18px;
     border: 1px solid var(--line);
     background: var(--surface);
@@ -133,67 +135,74 @@
     outline: none;
   }
   .title {
-    margin: 4px 10px 6px;
+    margin: 2px 2px 8px;
     font-size: 0.8rem;
     font-weight: 700;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--muted);
   }
-  .item {
+  /* Pinyin-Stufe: drei Felder in einer Zeile wie .segmented in den Optionen, etwas kleiner */
+  .seg {
     display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    width: 100%;
-    min-height: 48px;
-    padding: 8px 10px;
-    border: none;
+    gap: 3px;
+    padding: 3px;
     border-radius: 12px;
+    background: var(--surface-2);
+  }
+  .seg button {
+    flex: 1 1 auto;
+    min-height: 40px;
+    padding: 0 8px;
+    border: none;
+    border-radius: 9px;
     background: transparent;
     color: var(--ink);
     font: inherit;
-    text-align: left;
+    font-size: 0.92rem;
+    font-weight: 600;
     cursor: pointer;
     touch-action: manipulation;
   }
-  .item[aria-checked='true'] {
-    background: var(--accent-soft);
+  .seg button[aria-checked='true'] {
+    background: var(--surface);
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
   }
-  .item:focus-visible {
+  .seg button:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: -2px;
   }
-  .mark {
-    width: 20px;
-    flex-shrink: 0;
-    padding-top: 2px;
-    color: var(--accent);
+  .status {
+    margin: 6px 2px 0;
+    font-size: 0.8rem;
+    line-height: 1.3;
+    color: var(--muted);
   }
-  .text {
+  .row {
     display: flex;
-    flex-direction: column;
-    gap: 1px;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    cursor: pointer;
+  }
+  .row-text {
+    flex: 1;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 2px 10px;
   }
   .label {
     font-weight: 600;
   }
-  .hint {
-    font-size: 0.85rem;
-    color: var(--muted);
+  .sample {
+    font-size: 0.9rem;
   }
-  .foot {
-    margin: 6px 10px 4px;
-    font-size: 0.8rem;
-    line-height: 1.35;
-    color: var(--muted);
-  }
-  @media (hover: hover) and (pointer: fine) {
-    .item:hover {
-      background: var(--surface-2);
-    }
-    .item[aria-checked='true']:hover {
-      background: var(--accent-soft);
-    }
+  .switch:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
   }
   @keyframes panel-in {
     from {

@@ -87,8 +87,8 @@
       >{pinyinAbout}{#if app.settings.pinyin === 'automatisch'}{' '}{currentAutoStatus()}{/if}</span
     >
     <span class="muted small"
-      >Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer. Antippen eines Wortes zeigt es kurz an. Während einer
-      Lektion lässt sich die Stufe über das Zahnrad oben rechts umstellen.</span
+      >Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer. Antippen eines Wortes zeigt es kurz an. In Lektionen,
+      Geschichten und Gesprächen lassen sich die Stufe und „Töne farbig“ über das Zahnrad oben rechts umstellen.</span
     >
   </div>
   <label class="card row" style="margin-top: 12px">

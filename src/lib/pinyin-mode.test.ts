@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { MemoryItem } from './memory'
-import { AUTO_AFTER_LESSONS, autoStatus, missedWords, pinyinModeOf, pinyinShow, secureWordCount, showsPinyin, type PinyinState } from './pinyin-mode'
+import { AUTO_AFTER_LESSONS, autoStatus, autoStatusShort, missedWords, pinyinModeOf, pinyinShow, secureWordCount, showsPinyin, type PinyinState } from './pinyin-mode'
 
 const item = (key: string, box: number, run = box): MemoryItem => ({ id: `w:${key}`, box, due: 0, seen: box, wrong: 0, last: 0, run })
 const items = new Map([item('你好|ni3 hao3', 4), item('老师|lao3 shi1', 2), item('再见|zai4 jian4', 5, 0)].map((i) => [i.id, i]))
@@ -55,6 +55,13 @@ describe('secureWordCount und autoStatus', () => {
     expect(autoStatus(AUTO_AFTER_LESSONS, 0)).toContain('kein Wort sicher')
     expect(autoStatus(AUTO_AFTER_LESSONS, 1)).toBe('Gerade steht 1 Wort ohne Pinyin.')
     expect(autoStatus(AUTO_AFTER_LESSONS + 4, 12)).toBe('Gerade stehen 12 Wörter ohne Pinyin.')
+  })
+
+  it('knapp fürs Zahnrad-Fenster', () => {
+    expect(autoStatusShort(1, 0)).toBe(`Überall Pinyin, bis ${AUTO_AFTER_LESSONS} Lektionen geschafft sind`)
+    expect(autoStatusShort(AUTO_AFTER_LESSONS, 0)).toBe('Noch kein Wort sicher')
+    expect(autoStatusShort(AUTO_AFTER_LESSONS, 1)).toBe('1 Wort ohne Pinyin')
+    expect(autoStatusShort(AUTO_AFTER_LESSONS, 14)).toBe('14 Wörter ohne Pinyin')
   })
 })
 
