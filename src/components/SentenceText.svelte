@@ -2,11 +2,14 @@
   // Ein Satz mit Pinyin über jedem Zeichen (Töne wie gesprochen, ohne 3.-Ton-Sandhi – lib/sentence.ts).
   // Antippen eines Wortes spielt nur dieses Wort; beim Abspielen des ganzen Satzes ist das gesprochene Wort markiert.
   // gap: dieses Wort ist eine Lücke (Lückenübung); fill füllt sie (nach der Antwort).
+  // Außen ein span (als Flexbox), damit der Satz auch in einem Knopf stehen darf (Geschichte: Antippen zeigt die
+  // Übersetzung); dann tappable={false}, sonst stünden Knöpfe im Knopf. Umbrochen wird zwischen Gruppen (wrapGroups):
+  // Satzzeichen beginnen keine Zeile.
   import type { Sentence } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { audio, hasWordAudio, playKey } from '../lib/audio.svelte'
   import { numSyllableToMarked } from '../lib/pinyin'
-  import { sentenceParts } from '../lib/sentence'
+  import { sentenceParts, wrapGroups } from '../lib/sentence'
   import { app } from '../lib/state.svelte'
 
   let {
@@ -28,6 +31,7 @@
   } = $props()
 
   const parts = $derived(sentenceParts(s, (k) => course.data?.words.get(k)))
+  const groups = $derived(wrapGroups(parts))
   const playingThis = $derived(audio.playing === `s:${s.id}`)
   // Aufnahmen laden im Hintergrund: neu zeichnen, sobald der Index da ist
   const canTap = (key: string) => tappable && audio.ready && hasWordAudio(key)
@@ -45,8 +49,8 @@
     >{/each}
 {/snippet}
 
-<div class="sentence {size}" class:pinyin lang="zh-Hans">
-  {#each parts as p, i (i)}
+<span class="sentence {size}" class:pinyin lang="zh-Hans">
+  {#each groups as g, gi (gi)}<span class="group">{#each g as p, i (i)}
     {#if p.kind === 'punct'}
       <span class="punct"><span class="py" aria-hidden="true">&nbsp;</span><span class="hz">{p.text}</span></span>
     {:else if p.index === gap && !fillWord}
@@ -70,8 +74,8 @@
         <span class={cls}>{@render charsOf(chars)}</span>
       {/if}
     {/if}
-  {/each}
-</div>
+  {/each}</span>{/each}
+</span>
 
 <style>
   .sentence {
@@ -81,6 +85,10 @@
     justify-content: center;
     row-gap: 6px;
     line-height: 1.1;
+  }
+  .group {
+    display: inline-flex;
+    align-items: flex-end;
   }
   .word,
   .punct {

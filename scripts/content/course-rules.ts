@@ -2,7 +2,8 @@
 // Zusatzwörter. Wie in rules.ts ohne Dateizugriff, damit course-rules.test.ts zeigen kann, dass sie Fehler finden.
 //
 // Geprüft wird u. a.:
-//   - Form aller Dateien (Pflichtfelder, keine unbekannten Felder, deutsche Texte sauber)
+//   - Form aller Dateien (Pflichtfelder, keine unbekannten Felder, deutsche Texte sauber); das Symbol einer Einheit
+//     gibt es in src/lib/icons.ts
 //   - Sätze: Wortzerlegung ergibt den Satz, gesprochenes Pinyin passt Silbe für Silbe zur Grundform der Wörter
 //     (erlaubt sind nur neutraler Ton, 3.-Ton-Sandhi vor einem 3. Ton und der Tonwechsel von 一/不),
 //     Satzzeichen stimmen überein, weitere Wortstellungen (alt) bestehen aus denselben Wörtern
@@ -37,6 +38,7 @@ import {
   type ReadingText,
   type Sentence,
 } from '../../src/lib/content.ts'
+import { isIconName } from '../../src/lib/icons.ts'
 import { splitNumeric } from '../../src/lib/pinyin.ts'
 import { parseSpoken, plainHanzi, zhPunctuation } from '../../src/lib/sentence.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
@@ -58,6 +60,8 @@ export interface LevelFiles {
   grammar?: ContentFile
   /** Geschichten (optional) */
   stories?: ContentFile
+  /** Gespräche (optional) */
+  conversations?: ContentFile
   /** Podcasts (optional) */
   podcasts?: ContentFile
 }
@@ -134,6 +138,12 @@ function stringList(o: Obj, key: string, required: boolean): { list: string[]; p
 function idProblems(id: unknown): Problems {
   if (typeof id !== 'string' || !id) return ['id fehlt']
   return ID.test(id) ? [] : [`id „${id}“: nur Kleinbuchstaben, Ziffern und Bindestriche`]
+}
+
+/** Symbol einer Einheit (darf fehlen, dann zeigt der Pfad Lektionsnummern) */
+function unitIconProblems(icon: unknown): Problems {
+  if (icon === undefined || isIconName(icon)) return []
+  return [`icon: Symbol „${String(icon)}“ gibt es nicht (Namen in src/lib/icons.ts)`]
 }
 
 /** Übersetzung zum Vergleichen: Groß-/Kleinschreibung, Satzzeichen und Leerraum zählen nicht */
@@ -283,7 +293,7 @@ const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra',
 const KINDS = ['neu', 'wiederholung', 'test']
 /** Training, Geschichte und Podcast haben keine eigenen Listen */
 const NODE_FIELDS = ['id', 'title', 'goal', 'kind', 'reviewed']
-const TEXT_FIELDS = ['id', 'title', 'scene', 'speakers', 'lines', 'questions', 'reviewed']
+const TEXT_FIELDS = ['id', 'title', 'scene', 'speakers', 'role', 'lines', 'questions', 'reviewed']
 const LINE_FIELDS = ['id', 'who', 'zh', 'words', 'spoken', 'de', 'lit', 'note']
 const SPEAKER_FIELDS = ['name', 'de', 'voice']
 const QUESTION_FIELDS = ['at', 'q', 'options', 'answer']
@@ -384,10 +394,19 @@ function checkNodeForm(o: Obj, today: string): Problems {
 
 type TextKind = Exclude<NodeKind, 'training'>
 
+/** Name einer Textart in Meldungen und ihre Datei */
+const TEXT_KINDS: Readonly<Record<TextKind, { name: string; file: string }>> = {
+  geschichte: { name: 'Geschichte', file: 'stories.json' },
+  gespraech: { name: 'Gespräch', file: 'conversations.json' },
+  podcast: { name: 'Podcast', file: 'podcasts.json' },
+}
+
 /**
- * Form einer Geschichte oder eines Podcasts: Titel und Szene, Sprecher (chinesischer und deutscher Name, Stimme),
- * Zeilen wie Sätze (im Podcast spricht jede Zeile jemand aus `speakers`), mindestens eine Verständnisfrage mit
- * 2 bis 4 verschiedenen Antworten. Ob die Wörter bekannt sind, prüft checkCourse an der Stelle des Knotens im Pfad.
+ * Form eines Texts: Titel und Szene, Sprecher (chinesischer und deutscher Name, Stimme), Zeilen wie Sätze, mindestens
+ * eine Verständnisfrage mit 2 bis 4 verschiedenen Antworten. Im Gespräch und im Podcast spricht jede Zeile jemand aus
+ * `speakers`; das Gespräch hat mindestens zwei Sprecher und optional die Rolle der Lernenden (`role`). Ob die Wörter
+ * bekannt sind, prüft checkCourse an der Stelle des Knotens im Pfad; dass Geschichten ohne Sprecher auskommen,
+ * storyRoleNotes.
  */
 function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>, today: string): Problems {
   const p: Problems = [...unknownFields(o, TEXT_FIELDS), ...idProblems(o.id)]
@@ -409,8 +428,11 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
       p.push(...checkGermanText(`${w}.de`, sp.de))
       if (sp.voice !== undefined && sp.voice !== 'f' && sp.voice !== 'm') p.push(`${w}: voice muss „f“ oder „m“ sein`)
     }
-    if (kind === 'podcast' && !Object.keys(speakers).length) p.push('speakers: ein Podcast braucht Sprecher')
+    const n = Object.keys(speakers).length
+    if (kind === 'podcast' && !n) p.push('speakers: ein Podcast braucht Sprecher')
+    if (kind === 'gespraech' && n < 2) p.push('speakers: ein Gespräch braucht mindestens zwei Sprecher')
   }
+  const spoken = new Set<string>()
   const lineIds = new Set<string>()
   if (!Array.isArray(o.lines) || !o.lines.length) p.push('lines fehlt (mindestens eine Zeile)')
   else
@@ -423,11 +445,16 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
         lineIds.add(line.id)
       }
       if (line.who === undefined) {
-        if (kind === 'podcast') p.push(`${w}: who fehlt (im Podcast spricht jede Zeile jemand aus speakers)`)
+        if (kind !== 'geschichte') p.push(`${w}: who fehlt (im ${TEXT_KINDS[kind].name} spricht jede Zeile jemand aus speakers)`)
       } else if (typeof line.who !== 'string' || !speakers || !Object.hasOwn(speakers, line.who)) {
         p.push(`${w}: who „${String(line.who)}“ steht nicht in speakers`)
-      }
+      } else spoken.add(line.who)
     })
+  if (o.role !== undefined) {
+    if (kind !== 'gespraech') p.push('role gibt es nur im Gespräch (die Rolle der Lernenden)')
+    else if (typeof o.role !== 'string' || !speakers || !Object.hasOwn(speakers, o.role)) p.push(`role „${String(o.role)}“ steht nicht in speakers`)
+    else if (!spoken.has(o.role)) p.push(`role „${o.role}“ spricht in keiner Zeile`)
+  }
   if (!Array.isArray(o.questions) || !o.questions.length) p.push('questions fehlt (mindestens eine Verständnisfrage)')
   else
     o.questions.forEach((q: unknown, i: number) => {
@@ -445,6 +472,19 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
     })
   if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
   return p
+}
+
+/**
+ * Geschichten sind reiner Erzähltext: keine Sprecher, keine Zeile mit `who` (Dialoge gehören ins Gespräch). Vorerst
+ * nur ein Hinweis, weil die ersten Geschichten noch Sprecher haben; wird zum Fehler, sobald sie umgeschrieben sind.
+ */
+export function storyRoleNotes(o: Obj): string[] {
+  const out: string[] = []
+  if (isObj(o.speakers) && Object.keys(o.speakers).length) out.push('Geschichte mit Sprechern (speakers sollte leer sein, Dialoge gehören ins Gespräch)')
+  const lines = Array.isArray(o.lines) ? o.lines.filter(isObj) : []
+  const withWho = lines.filter((l) => l.who !== undefined).length
+  if (withWho) out.push(`${withWho} ${withWho === 1 ? 'Zeile' : 'Zeilen'} mit who (Geschichten haben nur den Erzähler)`)
+  return out
 }
 
 /** Form der Teile einer Lektion: Liste von Objekten mit den Listen aus PART_LISTS, kein Teil leer */
@@ -650,9 +690,10 @@ export function checkCourse(input: CourseInput): CourseReport {
     }
   }
 
-  // --- Geschichten und Podcasts
+  // --- Geschichten, Gespräche und Podcasts
   const TEXT_FILES = [
     { key: 'stories', kind: 'geschichte' },
+    { key: 'conversations', kind: 'gespraech' },
     { key: 'podcasts', kind: 'podcast' },
   ] as const
   interface TextEntry {
@@ -679,6 +720,7 @@ export function checkCourse(input: CourseInput): CourseReport {
         if (!isObj(o)) return c.one(`${file} #${i + 1}`, 'kein Text')
         const where = `${file} ${typeof o.id === 'string' ? o.id : `#${i + 1}`}`
         c.add(where, checkTextForm(o, kind, words, today))
+        if (kind === 'geschichte') notes.push(...storyRoleNotes(o).map((x) => `${where}: ${x}`))
         if (typeof o.id !== 'string') return
         if (texts.has(o.id)) return c.one(where, `id doppelt (auch in ${texts.get(o.id)!.file})`)
         texts.set(o.id, { t: o as unknown as ReadingText, file, kind, level: lv.level })
@@ -725,7 +767,12 @@ export function checkCourse(input: CourseInput): CourseReport {
     data.units.forEach((u: unknown, ui: number) => {
       if (!isObj(u)) return c.one(`${file} Einheit ${ui + 1}`, 'keine Einheit')
       const uWhere = `${file} ${typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}`}`
-      c.add(uWhere, [...unknownFields(u, ['id', 'title', 'lessons']), ...idProblems(u.id), ...checkGermanText('title', u.title)])
+      c.add(uWhere, [
+        ...unknownFields(u, ['id', 'title', 'icon', 'lessons']),
+        ...idProblems(u.id),
+        ...checkGermanText('title', u.title),
+        ...unitIconProblems(u.icon),
+      ])
       if (typeof u.id === 'string') {
         if (unitIds.has(u.id)) c.one(uWhere, 'id doppelt')
         unitIds.add(u.id)
@@ -777,7 +824,7 @@ export function checkCourse(input: CourseInput): CourseReport {
     }
     // Jede Knoten-ID gibt es nur einmal (wie Lektions-IDs), also steht auch jeder Text höchstens einmal im Pfad
     const text = texts.get(n.id)
-    if (!text) return c.one(where, `${n.kind === 'geschichte' ? 'Geschichte' : 'Podcast'} „${n.id}“ steht nicht in ${n.kind === 'geschichte' ? 'stories.json' : 'podcasts.json'}`)
+    if (!text) return c.one(where, `${TEXT_KINDS[n.kind].name} „${n.id}“ steht nicht in ${TEXT_KINDS[n.kind].file}`)
     if (text.kind !== n.kind) return c.one(where, `„${n.id}“ steht in ${text.file}, der Knoten ist aber „${n.kind}“`)
     if (text.level !== level) return c.one(where, `„${n.id}“ steht in ${text.file}, nicht bei HSK ${level}`)
     text.usedBy = n.id
@@ -969,7 +1016,7 @@ export function checkCourse(input: CourseInput): CourseReport {
   if (unreviewedNodes.length) {
     const n = unreviewedNodes.length
     const ids = unreviewedNodes.slice(0, 5).join(', ') + (n > 5 ? ` und ${n - 5} weitere` : '')
-    notes.push(`${n} ${n === 1 ? 'Training, Geschichte oder Podcast' : 'Trainings, Geschichten oder Podcasts'} ohne Prüfvermerk: ${ids}`)
+    notes.push(`${n} ${n === 1 ? 'Training, Geschichte, Gespräch oder Podcast' : 'Trainings, Geschichten, Gespräche oder Podcasts'} ohne Prüfvermerk: ${ids}`)
   }
 
   for (const [id, { file }] of sentences) if (!sentenceIntro.has(id)) c.one(`${file} ${id}`, 'Satz wird in keiner Lektion eingeführt (sentences oder practice)')
@@ -1000,6 +1047,7 @@ export function checkCourse(input: CourseInput): CourseReport {
     (input.extra ? `, ${extraCount} Zusatzwörter` : '') +
     counted(nodes.filter((n) => n.node.kind === 'training').length, 'Training', 'Trainings') +
     counted(textCount('geschichte'), 'Geschichte', 'Geschichten') +
+    counted(textCount('gespraech'), 'Gespräch', 'Gespräche') +
     counted(textCount('podcast'), 'Podcast', 'Podcasts')
   return { problems: c.problems, notes, summary }
 }

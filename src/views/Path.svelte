@@ -1,7 +1,10 @@
 <script lang="ts">
-  // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen. Eine Lektion hat meist mehrere kurze Teile;
-  // ein Ring um den Knoten zeigt, wie viele geschafft sind. XP je Teil füllen die Stufe, dazu die Tagesserie und eine
-  // freie Wiederholung aus der Lernkartei. Bewusst keine weitere Spielmechanik.
+  // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen, dazwischen Training (gemischte Übung zu den
+  // Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag, vorerst zum Lesen) und
+  // Podcast (zum Hören; kommt später). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den Knoten zeigt, wie
+  // viele geschafft sind. Jeder Knoten zeigt ein Symbol: Lektionen das ihrer Einheit, die anderen Arten je ihr eigenes.
+  // XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie und eine freie Wiederholung aus der Lernkartei.
+  // Bewusst keine weitere Spielmechanik.
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
   // nächsten Lektion (#/?hsk=2).
@@ -11,9 +14,10 @@
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
-  import { newWordsOf, partCount, unitsOf, type PathLesson } from '../lib/content'
+  import { isNodeStep, lessonRange, newWordsOf, partCount, stepPath, trainingLessons, unitStepsOf, type PathNodeEntry, type PathStep } from '../lib/content'
   import { course } from '../lib/course.svelte'
-  import { currentLevel, lessonStates, levelSummaries, partsDone, type LessonState } from '../lib/progress'
+  import { isIconName, type IconName } from '../lib/icons'
+  import { currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
   import { doneLessons, dueCount, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
@@ -25,13 +29,16 @@
     void progress.lessons
     return doneLessons()
   })
-  const states = $derived(lessonStates(data.path, done, app.settings.unlockAll))
-  const summaries = $derived(levelSummaries(data.path, progress.lessons, data.levels))
-  /** geschaffte Teile einer Lektion */
-  const partsOf = (l: PathLesson) => partsDone(progress.lessons.get(l.id), partCount(l))
+  const states = $derived(stepStates(data.steps, done, app.settings.unlockAll))
+  /** Zustand je Schritt (nach id) */
+  const stateOf = $derived(new Map(data.steps.map((s, i) => [s.id, states[i]])))
+  const summaries = $derived(levelSummaries(data.path, progress.lessons, data.levels, data.nodes))
+  /** Teile eines Schritts: Lektionen haben meist mehrere, die anderen Knoten einen */
+  const totalOf = (s: PathStep) => (isNodeStep(s) ? 1 : partCount(s))
+  /** geschaffte Teile eines Schritts */
+  const partsOf = (s: PathStep) => partsDone(progress.lessons.get(s.id), totalOf(s))
   const level = $derived(currentLevel(data.path, done))
-  const nextIndex = $derived(states.indexOf('current'))
-  const nextLesson = $derived(nextIndex >= 0 ? data.path[nextIndex] : undefined)
+  const nextStep = $derived<PathStep | undefined>(data.steps[states.indexOf('current')])
   const due = $derived.by(() => {
     void progress.items
     return dueCount()
@@ -41,7 +48,7 @@
   const newAudio = $derived(audio.ready && !!audioIndex())
 
   /** Stufen mit ihren Einheiten (in Pfad-Reihenfolge) */
-  const units = unitsOf(data.path)
+  const units = unitStepsOf(data.steps)
   const levels = data.levels.map((lvl) => ({ level: lvl, units: units.filter((u) => u.level === lvl) }))
   /** angezeigte Stufe: aus der Adresse, sonst die Stufe der nächsten Lektion; nur Stufen mit Lektionen */
   const asked = Number(route.query.get('hsk'))
@@ -62,25 +69,85 @@
     if (lvl !== shown) go(lvl === level ? '/' : `/?hsk=${lvl}`, { replace: true })
   }
 
-  let open = $state<PathLesson | null>(null)
-  const openState = $derived<LessonState>(open ? states[open.index] : 'locked')
+  let open = $state.raw<PathStep | null>(null)
+  const openState = $derived<StepState>(open ? (stateOf.get(open.id) ?? 'locked') : 'locked')
 
-  function start(l: PathLesson) {
+  function start(s: PathStep) {
     open = null
-    go(`/lektion?id=${encodeURIComponent(l.id)}`)
+    go(stepPath(s))
   }
 
-  const kindLabel = (l: PathLesson) =>
-    l.kind === 'neu' ? `${newWordsOf(l).length} neue Wörter · ${l.sentences.length + l.practice.length} Sätze` : l.kind === 'test' ? 'Test' : 'Wiederholung'
+  /** Symbol je Art; Lektionen zeigen das Symbol ihrer Einheit (ohne Symbol: ihre Nummer) */
+  const KIND_ICONS: Readonly<Record<Exclude<PathStep['kind'], 'neu'>, IconName>> = {
+    wiederholung: 'clipboardCheck',
+    test: 'trophy',
+    training: 'dumbbell',
+    geschichte: 'book',
+    gespraech: 'chat',
+    podcast: 'headphones',
+  }
+  const iconOf = (s: PathStep): IconName | undefined => (s.kind !== 'neu' ? KIND_ICONS[s.kind] : isIconName(s.unitIcon) ? s.unitIcon : undefined)
+
+  /** Lektionen, die ein Training übt: „Lektion 1 bis 3“ */
+  const trainingLabel = (t: PathNodeEntry) => lessonRange(trainingLessons(data.steps, t)) || 'Gemischte Übung'
+
+  /** Fragen eines Texts: „3 Fragen“ */
+  const questionsOf = (s: PathNodeEntry) => {
+    const n = data.texts.get(s.id)?.questions.length ?? 0
+    return `${n} ${n === 1 ? 'Frage' : 'Fragen'}`
+  }
+
+  /** Zeile unter dem Titel eines Knotens */
+  function subtitle(s: PathStep): string {
+    switch (s.kind) {
+      case 'neu':
+        return `Lektion ${s.number} · ${newWordsOf(s).length} neue Wörter · ${s.sentences.length + s.practice.length} Sätze`
+      case 'wiederholung':
+        return `Lektion ${s.number} · alles aus Einheit ${s.unitNumber}`
+      case 'test':
+        return `Lektion ${s.number} · alles aus HSK ${s.level}`
+      case 'training':
+        return `${trainingLabel(s)} · gemischt`
+      case 'geschichte':
+        return `Geschichte zum Lesen · ${questionsOf(s)}`
+      case 'gespraech':
+        return `Gespräch zum Lesen · ${questionsOf(s)}`
+      case 'podcast':
+        return 'Podcast zum Hören · kommt später'
+    }
+  }
+
+  /** Kopfzeile im Fenster eines Knotens */
+  function popupTitle(s: PathStep): string {
+    if (!isNodeStep(s)) return `Lektion ${s.number} · ${s.title}`
+    return `${KIND_NAMES[s.kind]} · ${s.kind === 'training' ? trainingLabel(s) : s.title}`
+  }
+
+  const KIND_NAMES: Readonly<Record<PathNodeEntry['kind'], string>> = {
+    training: 'Training',
+    geschichte: 'Geschichte',
+    gespraech: 'Gespräch',
+    podcast: 'Podcast',
+  }
 
   /** Beschriftung zum Starten: welcher Teil dran ist */
-  function startLabel(l: PathLesson, st: LessonState): string {
-    const total = partCount(l)
-    const n = partsOf(l)
-    if (st === 'done' || n >= total) return 'Noch einmal üben'
+  function startLabel(s: PathStep, st: StepState): string {
+    const total = totalOf(s)
+    const n = partsOf(s)
+    const again = st === 'done' || n >= total
+    if (s.kind === 'geschichte' || s.kind === 'gespraech') return again ? 'Noch einmal lesen' : 'Lesen'
+    if (again) return 'Noch einmal üben'
     if (total === 1) return 'Starten'
     return n ? `Weiter mit Teil ${n + 1} von ${total}` : `Teil 1 von ${total} starten`
   }
+
+  /** Knopf „Weiter“: was als Nächstes dran ist (kleine Zeile) und worum es geht (große Zeile) */
+  function nextLabel(s: PathStep): string {
+    if (isNodeStep(s)) return KIND_NAMES[s.kind]
+    const total = partCount(s)
+    return `Lektion ${s.number}${total > 1 ? ` · Teil ${partsOf(s) + 1} von ${total}` : ''}`
+  }
+  const nextTitle = (s: PathStep) => (s.kind === 'training' ? trainingLabel(s) : s.title)
 </script>
 
 <Header title="Lernen">
@@ -106,14 +173,11 @@
 <div class="page no-dock layout">
   <aside class="side stack">
     <div class="summary">
-      {#if nextLesson}
-        <button class="btn primary block next" onclick={() => start(nextLesson)}>
+      {#if nextStep}
+        <button class="btn primary block next" onclick={() => start(nextStep)}>
           <span class="next-text">
-            <span class="small"
-              >{done.size || partsOf(nextLesson) ? 'Weiter' : 'Los geht’s'} · Lektion {nextLesson.number}{#if partCount(nextLesson) > 1}&nbsp;· Teil {partsOf(nextLesson) +
-                  1} von {partCount(nextLesson)}{/if}</span
-            >
-            <span class="ellipsis">{nextLesson.title}</span>
+            <span class="small">{done.size || partsOf(nextStep) ? 'Weiter' : 'Los geht’s'} · {nextLabel(nextStep)}</span>
+            <span class="ellipsis">{nextTitle(nextStep)}</span>
           </span>
           <Icon name="chevron" />
         </button>
@@ -154,20 +218,27 @@
       <section class="unit card">
         <h3><span class="muted">Einheit {u.number}</span> {u.title}</h3>
         <ol class="nodes">
-          {#each u.lessons as l (l.id)}
-            {@const st = states[l.index]}
-            {@const total = partCount(l)}
+          {#each u.steps as s (s.id)}
+            {@const st = stateOf.get(s.id) ?? 'locked'}
+            {@const total = totalOf(s)}
+            {@const ring = total > 1 && st !== 'locked'}
+            {@const icon = iconOf(s)}
             <li>
-              <button class="node {st}" onclick={() => (open = l)}>
-                <span class="dot" class:ringed={total > 1 && st !== 'locked'} aria-hidden="true">
-                  {#if total > 1 && st !== 'locked'}<PartRing {total} done={partsOf(l)} />{/if}
-                  {#if st === 'done'}<Icon name="check" size={20} stroke={3} />{:else if st === 'locked'}<Icon name="lock" size={18} />{:else}{l.number}{/if}
+              <button class="node {st}" onclick={() => (open = s)}>
+                <span class="dot" class:ringed={ring} aria-hidden="true">
+                  {#if ring}<PartRing {total} done={partsOf(s)} />{/if}
+                  <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen; Nummern wie bisher -->
+                  {#if icon}<Icon name={icon} size={22} />{:else if st === 'done'}<Icon name="check" size={20} stroke={3} />{:else if st === 'locked'}<Icon
+                      name="lock"
+                      size={18}
+                    />{:else if !isNodeStep(s)}{s.number}{/if}
                 </span>
                 <span class="text">
-                  <span class="title">{l.title}</span>
-                  <span class="muted small">Lektion {l.number} · {kindLabel(l)}</span>
+                  <span class="title">{s.kind === 'training' ? 'Training' : s.title}</span>
+                  <span class="muted small">{subtitle(s)}</span>
                 </span>
-                {#if total > 1 && st !== 'locked'}<span class="sr-only">{partsOf(l)} von {total} Teilen geschafft</span>{/if}
+                {#if st === 'done' || st === 'locked'}<span class="sr-only">{st === 'done' ? 'geschafft' : 'gesperrt'}</span>{/if}
+                {#if ring}<span class="sr-only">{partsOf(s)} von {total} Teilen geschafft</span>{/if}
                 {#if st === 'current'}<span class="badge accent">Als Nächstes</span>{/if}
               </button>
             </li>
@@ -208,7 +279,7 @@
     </div>
     <p class="stat-text">
       {streak.today ? 'Heute schon gelernt.' : 'Heute noch nicht gelernt.'} Jeder Tag zählt, an dem du einen Teil einer Lektion,
-      eine Wiederholung oder die Hörübung zu den Tönen abschließt.
+      ein Training, eine Geschichte, ein Gespräch, eine Wiederholung oder die Hörübung zu den Tönen abschließt.
     </p>
   </Popup>
 {/if}
@@ -235,7 +306,7 @@
       </div>
     {/if}
     <p class="stat-text">
-      XP gibt es für jeden geschafften Teil einer Lektion und für jede Wiederholung.{#if shownSummary?.lessons}{' '}Der
+      XP gibt es für jeden geschafften Teil einer Lektion, für Trainings, Geschichten, Gespräche und jede Wiederholung.{#if shownSummary?.lessons}{' '}Der
         Balken zeigt, wie weit du in HSK {shownSummary.level} bist.{/if}
     </p>
   </Popup>
@@ -243,9 +314,9 @@
 
 {#if open}
   {@const l = open}
-  {@const total = partCount(l)}
+  {@const total = totalOf(l)}
   {@const n = partsOf(l)}
-  <Popup title={`Lektion ${l.number} · ${l.title}`} sheet onclose={() => (open = null)}>
+  <Popup title={popupTitle(l)} sheet onclose={() => (open = null)}>
     {#if l.goal}<p class="goal">{l.goal}</p>{/if}
     {#if total > 1}
       <div class="pop-parts">
@@ -257,8 +328,10 @@
         >
       </div>
     {/if}
-    {#if openState === 'locked'}
-      <p class="notice">Erst die Lektionen davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
+    {#if openState === 'soon'}
+      <p class="notice">Kommt später: Für den Podcast fehlt noch die Aufnahme.</p>
+    {:else if openState === 'locked'}
+      <p class="notice">Erst alles davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
     {:else}
       <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
     {/if}
@@ -550,8 +623,14 @@
     background: var(--surface-2);
     border-color: var(--surface-2);
   }
-  .node.locked .title {
+  .node.locked .title,
+  .node.soon .title {
     color: var(--muted);
+  }
+  /* Podcast ohne Aufnahme: gestrichelter Rand, Symbol blass */
+  .node.soon .dot {
+    color: var(--muted);
+    border-style: dashed;
   }
   .text {
     flex: 1;

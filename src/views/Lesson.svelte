@@ -1,5 +1,6 @@
 <script lang="ts">
-  // Ein Teil einer Lektion (#/lektion?id=…) oder die freie Wiederholung (#/wiederholen) als Vollbild ohne Tab-Leiste.
+  // Ein Teil einer Lektion (#/lektion?id=…), ein Training (#/lektion?id=h1-tr01: gemischte, etwas längere Runde zu den
+  // Lektionen davor) oder die freie Wiederholung (#/wiederholen) als Vollbild ohne Tab-Leiste.
   // Dran ist der nächste offene Teil der Lektion (oder der aus teil=…, ab 1, wenn er schon offen ist); ist die Lektion
   // mit allen Teilen geschafft, eine gemischte Runde aus der ganzen Lektion.
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
@@ -20,12 +21,12 @@
   import WordIntro from '../components/lesson/WordIntro.svelte'
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
   import { course } from '../lib/course.svelte'
-  import { partCount, type LessonKind } from '../lib/content'
+  import { lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
   import type { Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
-  import { planForLesson, planForReview, type LessonRound } from '../lib/lesson/setup'
+  import { planForLesson, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { levelSummaries, partsDone } from '../lib/progress'
-  import { doneLessons, finishLesson, finishReview, progress } from '../lib/progress.svelte'
+  import { doneLessons, finishLesson, finishNode, finishReview, progress } from '../lib/progress.svelte'
   import { seedFrom } from '../lib/rng'
   import { back, go, route } from '../lib/router.svelte'
   import { app, saveSettings } from '../lib/state.svelte'
@@ -36,6 +37,9 @@
   const lessonId = route.query.get('id') ?? ''
   const index = isReview ? -1 : data.path.findIndex((l) => l.id === lessonId)
   const lesson = index >= 0 ? data.path[index] : undefined
+  const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
+  /** Lektionen, die das Training übt */
+  const trained = training ? trainingLessons(data.steps, training) : []
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
   const asked = Number(route.query.get('teil') ?? '') - 1
@@ -87,9 +91,11 @@
     const seed = seedFrom(`${lessonId}:${Date.now()}`)
     const plan = lesson
       ? planForLesson(data, index, items, Date.now(), check, seed, round)
-      : isReview
-        ? planForReview(data, reached(), items, Date.now(), check, seed)
-        : []
+      : training
+        ? planForTraining(data, trained, check, seed)
+        : isReview
+          ? planForReview(data, reached(), items, Date.now(), check, seed)
+          : []
     session = startSession(plan)
     shown = currentEntry(session) ?? null
     preloadAhead()
@@ -147,7 +153,14 @@
     } else if (ex.kind === 'word-choice' && ex.mode === 'de-zh') playKey(ex.key)
   }
 
-  const DONE_TITLE: Record<LessonKind, string> = { neu: 'Lektion geschafft!', wiederholung: 'Wiederholung geschafft!', test: 'Test geschafft!' }
+  const DONE_TITLE: Record<LessonKind, string> = { neu: 'Lektion geschafft!', wiederholung: 'Test geschafft!', test: 'Abschlusstest geschafft!' }
+
+  /** Knopf am Ende: weiter zum nächsten Schritt im Pfad (Lektion, Training, Geschichte oder Gespräch) */
+  function nextStep(id: string): { label: string; go: () => void } | undefined {
+    const next = stepAfter(data.steps, id)
+    if (!next) return undefined
+    return { label: nextStepLabel(next), go: () => go(stepPath(next), { replace: true }) }
+  }
 
   async function finish() {
     if (!session || saving) return
@@ -157,7 +170,6 @@
     try {
       if (lesson) {
         const res = await finishLesson(lesson, round, r)
-        const nextLesson = data.path[index + 1]
         const id = encodeURIComponent(lesson.id)
         finished = {
           title: !res.fresh ? 'Noch einmal geübt!' : res.complete ? DONE_TITLE[lesson.kind] : `Teil ${res.done} von ${res.total} geschafft!`,
@@ -165,13 +177,22 @@
           correct: r.correct,
           answered: r.answered,
           streakStarted: !before,
-          level: levelSummaries(data.path, progress.lessons, [lesson.level])[0],
+          level: levelSummaries(data.path, progress.lessons, [lesson.level], data.nodes)[0],
           parts: res.total > 1 ? { done: res.done, total: res.total } : undefined,
           next: !res.complete
             ? { label: `Weiter mit Teil ${res.done + 1}`, go: () => go(`/lektion?id=${id}&teil=${res.done + 1}`, { replace: true }) }
-            : nextLesson
-              ? { label: 'Nächste Lektion', go: () => go(`/lektion?id=${encodeURIComponent(nextLesson.id)}`, { replace: true }) }
-              : undefined,
+            : nextStep(lesson.id),
+        }
+      } else if (training) {
+        const res = await finishNode(training, r)
+        finished = {
+          title: res.fresh ? 'Training geschafft!' : 'Noch einmal geübt!',
+          xp: res.xp,
+          correct: r.correct,
+          answered: r.answered,
+          streakStarted: !before,
+          level: levelSummaries(data.path, progress.lessons, [training.level], data.nodes)[0],
+          next: nextStep(training.id),
         }
       } else {
         const res = await finishReview(r)
@@ -212,7 +233,9 @@
   const pinyin = $derived(app.settings.showPinyin)
   const title = lesson
     ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 && round !== 'mix' ? ` · Teil ${round + 1} von ${totalParts}` : ''}`
-    : 'Wiederholen'
+    : training
+      ? `Training: ${lessonRange(trained) || 'gemischt'}`
+      : 'Wiederholen'
   const asWord = (ex: Exercise) => (ex.kind === 'word-choice' ? data.words.get(ex.key) : undefined)
   const asSentence = (ex: Exercise) => (ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' ? data.sentences.get(ex.id) : undefined)
 </script>
@@ -223,7 +246,9 @@
 
 <div class="lesson">
   <div class="top">
-    <button class="icon-btn" aria-label="Lektion schließen" onclick={close}><Icon name="close" /></button>
+    <button class="icon-btn" aria-label={training ? 'Training schließen' : isReview ? 'Wiederholung schließen' : 'Lektion schließen'} onclick={close}
+      ><Icon name="close" /></button
+    >
     {#if finished}
       <div class="grow"></div>
     {:else}
@@ -246,16 +271,22 @@
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
     {:else if finished}
       <Done {...finished} onclose={leave} />
-    {:else if !lesson && !isReview}
+    {:else if !lesson && !training && !isReview}
       <div class="empty">
         <p>Diese Lektion gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if !session}
-      <p class="muted center loading">Lektion wird vorbereitet …</p>
+      <p class="muted center loading">{training ? 'Training' : 'Lektion'} wird vorbereitet …</p>
     {:else if !shown}
       <div class="empty">
-        <p>{isReview ? 'Gerade gibt es nichts zu wiederholen. Mach zuerst eine Lektion.' : 'Diese Lektion hat noch keine Übungen.'}</p>
+        <p>
+          {isReview
+            ? 'Gerade gibt es nichts zu wiederholen. Mach zuerst eine Lektion.'
+            : training
+              ? 'Für dieses Training gibt es noch keine Übungen.'
+              : 'Diese Lektion hat noch keine Übungen.'}
+        </p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else}
@@ -325,7 +356,7 @@
 </div>
 
 {#if confirmExit}
-  <Popup title="Lektion abbrechen?" onclose={() => (confirmExit = false)}>
+  <Popup title={training ? 'Training abbrechen?' : isReview ? 'Wiederholung abbrechen?' : 'Lektion abbrechen?'} onclose={() => (confirmExit = false)}>
     <p>Dein Fortschritt in dieser Runde geht verloren. Bereits abgeschlossene Lektionen bleiben erhalten.</p>
     <div class="actions">
       <button class="btn" onclick={leave}>Abbrechen</button>

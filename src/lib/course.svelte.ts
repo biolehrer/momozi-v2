@@ -1,16 +1,25 @@
 // Lerninhalte laden: Lektionen, Sätze und Grammatik (content/hskN/*.json – beim Build als eigene kleine Dateien
 // gebündelt und vom Service Worker offline gespeichert), dazu die HSK-Wortlisten und die Zusatzwörter.
 // In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und der Bereich Töne (content/toene.json) nur
-// mit gültigem Prüfvermerk.
+// mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast (buildNodes), die drei mit Text nur mit
+// geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad.
 import {
+  buildNodes,
   buildPath,
   isReviewed,
+  pathSteps,
+  type ConversationFile,
   type ExtraWordsFile,
   type GrammarFile,
   type GrammarPoint,
   type LessonFile,
+  type PathNodeEntry,
+  type PathStep,
+  type PodcastFile,
+  type ReadingText,
   type Sentence,
   type SentenceFile,
+  type StoryFile,
 } from './content'
 import { loadWordList } from './data'
 import type { CourseIndex } from './lesson/setup'
@@ -27,6 +36,12 @@ export interface Course extends CourseIndex {
   wordLevel: ReadonlyMap<string, number>
   /** Bereich „Töne“ unter Zeichen */
   tones: ToneFile | null
+  /** Training, Geschichte, Gespräch und Podcast im Pfad */
+  nodes: PathNodeEntry[]
+  /** Lektionen und Knoten in Pfad-Reihenfolge */
+  steps: PathStep[]
+  /** geprüfte Geschichten, Gespräche und Podcasts nach id */
+  texts: ReadonlyMap<string, ReadingText>
 }
 
 let data = $state.raw<Course | null>(null)
@@ -87,20 +102,34 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const lessonFiles: LessonFile[] = []
   const sentences = new Map<string, Sentence>()
   const grammar = new Map<string, GrammarPoint>()
+  const texts = new Map<string, ReadingText>()
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g] = await Promise.all([
+      const [l, s, g, st, cv, pc] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
+        content<StoryFile>(`/content/hsk${level}/stories.json`),
+        content<ConversationFile>(`/content/hsk${level}/conversations.json`),
+        content<PodcastFile>(`/content/hsk${level}/podcasts.json`),
       ])
       if (l) lessonFiles.push(l)
       for (const x of s?.sentences ?? []) sentences.set(x.id, x)
       for (const x of g?.grammar ?? []) if (isReviewed(x.reviewed)) grammar.set(x.id, x)
+      for (const x of [...(st?.stories ?? []), ...(cv?.conversations ?? []), ...(pc?.podcasts ?? [])])
+        if (isReviewed(x.reviewed)) texts.set(x.id, x)
     }),
   )
+  const path = buildPath(lessonFiles)
+  const nodes = buildNodes(lessonFiles, path)
+    .filter((n) => n.kind === 'training' || texts.has(n.id))
+    // Podcasts: noch keine Aufnahmen
+    .map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
   data = {
-    path: buildPath(lessonFiles),
+    path,
+    nodes,
+    steps: pathSteps(path, nodes),
+    texts,
     words,
     sentences,
     grammar,

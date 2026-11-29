@@ -17,6 +17,7 @@
   import Path from './views/Path.svelte'
   import Settings from './views/Settings.svelte'
   import SpeakTrial from './views/SpeakTrial.svelte'
+  import Story from './views/Story.svelte'
   import Syllabus from './views/Syllabus.svelte'
   import TonePractice from './views/TonePractice.svelte'
   import Words from './views/Words.svelte'
@@ -29,8 +30,8 @@
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
-  /** Lektion, Wiederholung und Hörübung Töne: Vollbild ohne Tab-Leiste */
-  const focus = $derived(['/lektion', '/wiederholen', '/toene-ueben'].includes(route.path))
+  /** Lektion, Training, Wiederholung, Geschichte, Gespräch und Hörübung Töne: Vollbild ohne Tab-Leiste */
+  const focus = $derived(['/lektion', '/wiederholen', '/toene-ueben', '/geschichte', '/gespraech'].includes(route.path))
 
   $effect(() => {
     void viewKey
@@ -68,6 +69,8 @@
     {#key viewKey}
       {#if route.path === '/toene-ueben'}
         <TonePractice />
+      {:else if route.path === '/geschichte' || route.path === '/gespraech'}
+        <Story />
       {:else if focus}
         <Lesson />
       {:else if route.path === '/zeichen'}

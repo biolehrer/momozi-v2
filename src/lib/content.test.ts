@@ -1,5 +1,25 @@
 import { describe, expect, it } from 'vitest'
-import { buildPath, isNode, partCount, partsOf, sentencesByGrammar, insertKind, unitsOf, type Lesson, type PathNode } from './content'
+import {
+  buildNodes,
+  buildPath,
+  insertKind,
+  isNode,
+  lessonRange,
+  nextStepLabel,
+  partCount,
+  partsOf,
+  pathSteps,
+  sentencesByGrammar,
+  stepAfter,
+  stepPath,
+  trainingLessons,
+  unitsOf,
+  unitStepsOf,
+  type Lesson,
+  type LessonFile,
+  type PathNode,
+  type PathNodeEntry,
+} from './content'
 
 describe('Einschübe: Grammatik oder Kultur', () => {
   it('Titel mit „Kultur:“ ist ein Kultur-Einschub, die Vorsilbe fällt weg', () => {
@@ -115,7 +135,7 @@ describe('Einheiten des Pfads', () => {
     expect(unitsOf([])).toEqual([])
   })
 
-  it('Training, Geschichte und Podcast stehen noch nicht im Pfad und zählen bei den Nummern nicht mit', () => {
+  it('Training, Geschichte, Gespräch und Podcast sind keine Lektionen und zählen bei den Nummern nicht mit', () => {
     const training: PathNode = { id: 't1', kind: 'training', title: 'Training', goal: 'Du übst.', reviewed: { by: 'Claude', date: '2026-11-28' } }
     const unreviewed: PathNode = { id: 'st1', kind: 'geschichte', title: 'Geschichte' }
     expect(isNode(training)).toBe(true)
@@ -125,5 +145,110 @@ describe('Einheiten des Pfads', () => {
       ['a1', 1, 0],
       ['a2', 2, 1],
     ])
+  })
+})
+
+describe('Weitere Knoten im Pfad', () => {
+  const R = { by: 'Claude', date: '2026-11-28' }
+  const lesson = (id: string, kind: Lesson['kind'] = 'neu', reviewed = true): Lesson => ({
+    id,
+    title: id,
+    kind,
+    words: [],
+    grammar: [],
+    sentences: [],
+    practice: [],
+    review: [],
+    ...(reviewed ? { reviewed: R } : {}),
+  })
+  const node = (id: string, kind: PathNode['kind'], reviewed = true): PathNode => ({ id, kind, title: id, goal: 'Du übst.', ...(reviewed ? { reviewed: R } : {}) })
+  const files = (a3Reviewed = true): LessonFile[] => [
+    {
+      level: 1,
+      units: [
+        {
+          id: 'u1',
+          title: 'Hallo',
+          icon: 'card',
+          lessons: [
+            lesson('a1'),
+            lesson('a2'),
+            node('t1', 'training'),
+            node('st1', 'geschichte'),
+            lesson('a3', 'neu', a3Reviewed),
+            node('x1', 'geschichte', false),
+            node('cv1', 'gespraech'),
+            lesson('w1', 'wiederholung'),
+          ],
+        },
+        { id: 'u2', title: 'Zahlen', lessons: [lesson('a4'), node('pc1', 'podcast'), lesson('a5'), node('t2', 'training')] },
+      ],
+    },
+  ]
+  const path = buildPath(files())
+  const nodes = buildNodes(files(), path)
+  const steps = pathSteps(path, nodes)
+  const ids = (xs: readonly { id: string }[]) => xs.map((x) => x.id)
+  const nodeOf = (id: string) => nodes.find((n) => n.id === id)!
+
+  it('Knoten mit Prüfvermerk, mit ihrer Stelle zwischen den Lektionen und dem Symbol der Einheit', () => {
+    expect(nodes.map((n) => [n.id, n.kind, n.at, n.unitId, n.unitNumber, n.unitIcon])).toEqual([
+      ['t1', 'training', 2, 'u1', 1, 'card'],
+      ['st1', 'geschichte', 2, 'u1', 1, 'card'],
+      ['cv1', 'gespraech', 3, 'u1', 1, 'card'],
+      ['pc1', 'podcast', 5, 'u2', 2, undefined],
+      ['t2', 'training', 6, 'u2', 2, undefined],
+    ])
+  })
+
+  it('hinter der ersten ungeprüften Lektion stehen auch keine Knoten mehr', () => {
+    const f = files(false)
+    expect(ids(buildNodes(f, buildPath(f)))).toEqual(['t1', 'st1'])
+  })
+
+  it('Schritte: Lektionen und Knoten in Pfad-Reihenfolge, je Einheit gruppiert', () => {
+    expect(ids(steps)).toEqual(['a1', 'a2', 't1', 'st1', 'a3', 'cv1', 'w1', 'a4', 'pc1', 'a5', 't2'])
+    expect(unitStepsOf(steps).map((u) => [u.id, u.number, u.icon, ids(u.steps)])).toEqual([
+      ['u1', 1, 'card', ['a1', 'a2', 't1', 'st1', 'a3', 'cv1', 'w1']],
+      ['u2', 2, undefined, ['a4', 'pc1', 'a5', 't2']],
+    ])
+    expect(pathSteps([], [])).toEqual([])
+  })
+
+  it('ein Training übt die neuen Lektionen seit dem letzten Training oder Test', () => {
+    expect(ids(trainingLessons(steps, nodeOf('t1')))).toEqual(['a1', 'a2'])
+    // über Geschichte, Gespräch und Podcast hinweg, bis zur Wiederholung am Ende von Einheit 1
+    expect(ids(trainingLessons(steps, nodeOf('t2')))).toEqual(['a4', 'a5'])
+    expect(lessonRange(trainingLessons(steps, nodeOf('t2')))).toBe('Lektion 5 und 6')
+  })
+
+  it('Lektionen eines Trainings in Worten', () => {
+    expect(lessonRange([])).toBe('')
+    expect(lessonRange([{ number: 7 }])).toBe('Lektion 7')
+    expect(lessonRange([{ number: 4 }, { number: 5 }])).toBe('Lektion 4 und 5')
+    expect(lessonRange([{ number: 1 }, { number: 2 }, { number: 3 }])).toBe('Lektion 1 bis 3')
+  })
+
+  it('Adresse und Knopf zum nächsten Schritt', () => {
+    expect(stepPath(path[0])).toBe('/lektion?id=a1')
+    expect(stepPath(nodeOf('t1'))).toBe('/lektion?id=t1')
+    expect(stepPath(nodeOf('st1'))).toBe('/geschichte?id=st1')
+    expect(stepPath(nodeOf('cv1'))).toBe('/gespraech?id=cv1')
+    expect(stepPath({ id: 'a b', kind: 'neu' })).toBe('/lektion?id=a%20b')
+    expect([path[0], nodeOf('t1'), nodeOf('st1'), nodeOf('cv1'), path[3]].map(nextStepLabel)).toEqual([
+      'Nächste Lektion',
+      'Zum Training',
+      'Zur Geschichte',
+      'Zum Gespräch',
+      'Nächste Lektion',
+    ])
+  })
+
+  it('der nächste Schritt überspringt, was es noch nicht gibt', () => {
+    const withSoon = steps.map((s) => (s.id === 'pc1' ? ({ ...s, soon: true } as PathNodeEntry) : s))
+    expect(stepAfter(withSoon, 'a4')?.id).toBe('a5')
+    expect(stepAfter(withSoon, 'st1')?.id).toBe('a3')
+    expect(stepAfter(withSoon, 't2')).toBeUndefined()
+    expect(stepAfter(withSoon, 'gibt-es-nicht')).toBeUndefined()
   })
 })
