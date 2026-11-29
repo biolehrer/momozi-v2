@@ -7,7 +7,7 @@ import { loadProgress } from './progress.svelte'
 import { refreshStreak, startStreakClock } from './streak.svelte'
 import type { Settings, WordListInfo } from './types'
 
-const DEFAULT_SETTINGS: Settings = { theme: 'auto', autoplay: true, toneColors: false, pinyin: 'automatisch', unlockAll: false }
+const DEFAULT_SETTINGS: Settings = { theme: 'auto', autoplay: true, toneColors: false, pinyin: 'automatisch', unlockAll: false, speak: true }
 
 export const app = $state({
   ready: false,

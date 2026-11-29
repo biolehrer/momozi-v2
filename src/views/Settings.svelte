@@ -5,6 +5,9 @@
   import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
   import { resetProgress } from '../lib/progress.svelte'
   import { serviceWorkerActive } from '../lib/pwa.svelte'
+  import { SPEAK_PAUSE_MINUTES } from '../lib/lesson/speak'
+  import { pauseEndLabel, resumeSpeaking, setSpeaking, speakPaused } from '../lib/speak.svelte'
+  import { micSupported } from '../lib/speech/mic.svelte'
   import { go } from '../lib/router.svelte'
   import { app, saveSettings } from '../lib/state.svelte'
   import type { Settings, Theme } from '../lib/types'
@@ -88,9 +91,33 @@
     >
     <span class="muted small"
       >Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer. Antippen eines Wortes zeigt es kurz an. In Lektionen,
-      Geschichten und Gesprächen lassen sich die Stufe und „Töne farbig“ über das Zahnrad oben rechts umstellen.</span
+      Geschichten und Gesprächen lassen sich die Stufe und „Töne farbig“ über das Zahnrad oben rechts umstellen, in Lektionen auch
+      die Sprechübungen.</span
     >
   </div>
+  <label class="card row" style="margin-top: 12px">
+    <span class="spacer">
+      <span>Sprechübungen</span>
+      <span class="muted small block"
+        >Ab und zu ein Wort nachsprechen, höchstens zweimal je Runde. Die App prüft Ton und groben Laut direkt auf dem Gerät, ohne KI,
+        und lädt nichts hoch. Jede Sprechübung lässt sich überspringen; „Ich kann gerade nicht sprechen“ blendet sie {SPEAK_PAUSE_MINUTES} Minuten
+        aus. Braucht das Mikrofon.{#if !micSupported()}{' '}Dieser Browser erlaubt hier kein Mikrofon, deshalb kommen gerade keine.{/if}</span
+      >
+      {#if app.settings.speak && speakPaused()}
+        <span class="small block pause"
+          >Pause bis {pauseEndLabel()} Uhr ·
+          <button
+            class="link"
+            onclick={(e) => {
+              e.preventDefault()
+              resumeSpeaking()
+            }}>jetzt fortsetzen</button
+          ></span
+        >
+      {/if}
+    </span>
+    <input type="checkbox" class="switch" checked={app.settings.speak} onchange={(e) => setSpeaking(e.currentTarget.checked)} />
+  </label>
   <label class="card row" style="margin-top: 12px">
     <span class="spacer">
       <span>Alle Lektionen freischalten</span>
@@ -171,3 +198,18 @@
       : 'Offline-Modus noch nicht aktiv'}
   </p>
 </div>
+
+<style>
+  .pause {
+    margin-top: 6px;
+  }
+  .link {
+    border: none;
+    background: none;
+    padding: 0;
+    font: inherit;
+    color: var(--accent);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+</style>

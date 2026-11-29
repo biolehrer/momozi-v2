@@ -14,8 +14,9 @@
   import { shortMeaning } from '../lib/lesson/distractors'
   import { trackPitch } from '../lib/speech/pitch'
   import { mic, micSupported, playClips, loadBuffer, record, releaseAudio, stopRecording, toBuffer, type Clip } from '../lib/speech/mic.svelte'
-  import { NEUTRAL_HINT, soundFeedback, toneHead, toneHint } from '../lib/speech/feedback'
-  import { decodeTemplates, soundFeatures, type Features, type SoundCheck, type Template, type TemplateFile } from '../lib/speech/sound'
+  import { NEUTRAL_HINT, sandhiNote, soundFeedback, toneHead, toneHint } from '../lib/speech/feedback'
+  import { soundFeatures, type Features, type SoundCheck, type Template } from '../lib/speech/sound'
+  import { loadTemplates } from '../lib/speech/templates'
   import { targetCurve, type Tone } from '../lib/speech/tone-check'
   import { encodeWav } from '../lib/speech/wav'
   import {
@@ -40,19 +41,6 @@
 
   /** Kurzform für die Silbenliste bei Zweisilbern */
   const toneShort = (head: string) => head.replace(/^Ton /, '')
-
-  // Vorlagen für den groben Lautvergleich (nur Einsilber), einmal laden
-  let templatesLoading: Promise<Template[]> | null = null
-  function loadTemplates(): Promise<Template[]> {
-    templatesLoading ??= fetch(`${import.meta.env.BASE_URL}data/speech/silben.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error('Vorlagen fehlen')
-        return r.json() as Promise<TemplateFile>
-      })
-      .then(decodeTemplates)
-    templatesLoading.catch(() => (templatesLoading = null))
-    return templatesLoading
-  }
 
   let kind = $state<TrialKind>('one')
   let pos = $state(0)
@@ -486,7 +474,7 @@
               {/each}
             </ul>
             {#each verdict.syllables as s, i (i)}
-              {#if s.ok === false && s.target !== 5}<p class="small">{chars[i]}: {toneHint(s, i, verdict.syllables.length)}</p>{/if}
+              {#if s.ok === false && s.target !== 5}<p class="small">{chars[i]}: {`${sandhiNote(item.id, i, s)} ${toneHint(s, i, verdict.syllables.length)}`.trim()}</p>{/if}
             {/each}
             {#if verdict.neutral}<p class="small muted">{NEUTRAL_HINT}</p>{/if}
             {@render soundLine(verdict.sound, false)}

@@ -36,6 +36,20 @@ export function toneHint(s: SyllableVerdict, i: number, count: number): string {
   return `${moved} ${half ? HALF_THIRD : HINTS[s.target]}`.trim()
 }
 
+/**
+ * Geschriebener 3. Ton, der vor einem weiteren 3. Ton als 2. gesprochen wird (你好: nǐ wird ní): Ohne diesen Hinweis
+ * wirkt „klang wie der 3. Ton“ wie ein Widerspruch zum Pinyin. `key`: Wortschlüssel, `i`: Silbe.
+ */
+export function sandhiNote(key: string, i: number, s: SyllableVerdict): string {
+  const written = (key.split('|')[1] ?? '').trim().split(/\s+/)[i]?.match(/[1-5]$/)?.[0]
+  return written === '3' && s.target === 2 ? 'Vor einem weiteren 3. Ton spricht man den 3. Ton als 2. Ton.' : ''
+}
+
+/** Hinweis zur zweiten Silbe in Lektionen, wenn sie eindeutig nach einem anderen Ton klang (kein Fehler) */
+export function secondSyllableHint(s: SyllableVerdict): string {
+  return `Zweite Silbe: Sie klang wie der ${s.heard}. Ton. ${toneHint(s, 1, 2)}`
+}
+
 /** unbehauchter Partner je behauchtem Anlaut */
 const UNASPIRATED: Record<string, string> = { p: 'b', t: 'd', k: 'g', q: 'j', c: 'z', ch: 'zh' }
 

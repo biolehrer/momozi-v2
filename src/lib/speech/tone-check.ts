@@ -348,14 +348,16 @@ export function splitTwo(track: Pick<PitchTrack, 'f0' | 'rms'>, [a, b]: [number,
 }
 
 /**
- * Zweisilbiges Wort prüfen. `tones`: gesprochene Töne (nach Tonänderung, z. B. 你好 → 2, 3); 5 = neutral, wird
- * nicht bewertet (Kurve wird trotzdem geliefert).
+ * Zweisilbiges Wort messen: je Silbe Kurve und Punkte je Ton. `at`: Silbengrenze als Anteil am Wort (0–1) vorgeben,
+ * statt sie an der Lücke oder leisesten Stelle zu suchen (splitTwo). Geht ein Nasal oder l in die nächste Silbe über,
+ * liegt die gefundene Grenze manchmal zu spät (word-check.ts versucht dann weitere Grenzen).
  */
-export function checkTwoSyllables(track: PitchTrack): WordCheck {
+export function checkTwoSyllables(track: PitchTrack, at?: number): WordCheck {
   const found = mainRegion(track.f0, 0, track.f0.length, WORD_GAP)
   if (!found) return { status: 'silent' }
   const region = dropWeakTail(track, found)
-  const [end1, start2] = splitTwo(track, region)
+  const m = at === undefined ? 0 : region[0] + Math.round((region[1] - region[0]) * at)
+  const [end1, start2] = at === undefined ? splitTwo(track, region) : [m, m]
   const parts: [number, number][] = [
     [region[0], end1],
     [start2, region[1]],

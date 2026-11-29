@@ -6,7 +6,8 @@
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
   // (Fehler kommen später noch einmal, der Balken hat ein festes Ziel), lib/progress.svelte.ts speichert am Ende.
   // Wer mittendrin abbricht, verliert nur diese Runde.
-  import { onDestroy, onMount } from 'svelte'
+  // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie an und nicht pausiert sind.
+  import { onDestroy, onMount, untrack } from 'svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import Popup from '../components/Popup.svelte'
@@ -17,6 +18,7 @@
   import Gap from '../components/lesson/Gap.svelte'
   import GrammarCard from '../components/lesson/GrammarCard.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
+  import SpeakWord from '../components/lesson/SpeakWord.svelte'
   import Translate from '../components/lesson/Translate.svelte'
   import WordChoice from '../components/lesson/WordChoice.svelte'
   import WordIntro from '../components/lesson/WordIntro.svelte'
@@ -24,13 +26,15 @@
   import { course } from '../lib/course.svelte'
   import { lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
   import type { Exercise } from '../lib/lesson/exercises'
-  import { answer, currentEntry, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
+  import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { planForLesson, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
+  import { addSpeaking, speakable } from '../lib/lesson/speak'
   import { missedWords } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { levelSummaries, partsDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishNode, finishReview, progress } from '../lib/progress.svelte'
-  import { seedFrom } from '../lib/rng'
+  import { makeRng, seedFrom } from '../lib/rng'
+  import { pauseSpeaking, speakingNow } from '../lib/speak.svelte'
   import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
@@ -94,13 +98,15 @@
     }
     const items = [...progress.items.values()]
     const seed = seedFrom(`${lessonId}:${Date.now()}`)
-    const plan = lesson
+    const planned = lesson
       ? planForLesson(data, index, items, Date.now(), check, seed, round)
       : training
         ? planForTraining(data, trained, check, seed)
         : isReview
           ? planForReview(data, reached(), items, Date.now(), check, seed)
           : []
+    // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen)
+    const plan = speakingNow() ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
     session = startSession(plan)
     shown = currentEntry(session) ?? null
     preloadAhead()
@@ -139,6 +145,25 @@
     session = answer(session, true)
     next()
   }
+
+  /** Sprechübungen für den Rest der Runde streichen; steht gerade eine da, geht es gleich weiter */
+  function dropSpeaking() {
+    if (!session) return
+    const speaking = shown?.ex.kind === 'speak'
+    session = dropPending(session, (e) => e.kind === 'speak')
+    if (speaking) next()
+  }
+
+  /** „Ich kann gerade nicht sprechen“: Pause (gilt auch für die nächsten Runden) und weiter */
+  function pauseSpeak() {
+    pauseSpeaking()
+    dropSpeaking()
+  }
+
+  // Sprechübungen im Zahnrad ausgeschaltet: auch in dieser Runde keine mehr
+  $effect(() => {
+    if (!speakingNow() && session?.queue.some((q) => q.ex.kind === 'speak')) untrack(dropSpeaking)
+  })
 
   function result(correct: boolean, detail: { wrongItems?: string[]; note?: string } = {}) {
     if (!session || !shown) return
@@ -267,7 +292,7 @@
       >
         <span style="width: {100 * (session ? progressOf(session) : 0)}%"></span>
       </div>
-      <QuickMenu bind:open={menuOpen} />
+      <QuickMenu bind:open={menuOpen} speak />
     {/if}
   </div>
 
@@ -312,6 +337,8 @@
             <Translate {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'gap'}
             <Gap {ex} {pinyin} onresult={(c) => result(c)} />
+          {:else if ex.kind === 'speak'}
+            <SpeakWord key={ex.key} {pinyin} onnext={seen} onpause={pauseSpeak} />
           {/if}
         </div>
       {/key}

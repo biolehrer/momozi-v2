@@ -19,6 +19,7 @@ import path from 'node:path'
 import { makeRng } from '../../src/lib/rng.ts'
 import { trackPitch } from '../../src/lib/speech/pitch.ts'
 import { acceptTone, checkSyllable, checkTwoSyllables, spokenTones, TONES, type Tone } from '../../src/lib/speech/tone-check.ts'
+import { measureTwoSyllables } from '../../src/lib/speech/word-check.ts'
 
 const args = new Map<string, string>()
 for (let i = 2; i < process.argv.length; i += 2) args.set(process.argv[i].replace(/^--/, ''), process.argv[i + 1] ?? '')
@@ -75,6 +76,12 @@ let takenWrong = 0
 let others = 0
 let wordsAll = 0
 let wordsOk = 0
+// Zweisilber mit Ausweichgrenzen (word-check.ts): ganze Wörter, erste Silbe (Urteil in Lektionen), falscher erster Ton
+let altWords = 0
+let altWordsOk = 0
+let altFirstOk = 0
+let altWrongFirst = 0
+let altWrongFirstCaught = 0
 const started = performance.now()
 
 for (const [key, entry] of items) {
@@ -112,6 +119,21 @@ for (const [key, entry] of items) {
   })
   wordsAll++
   if (all) wordsOk++
+  if (syllables === 2) {
+    const accepts = (t: readonly (Tone | 5)[], only?: number) => {
+      const w = measureTwoSyllables(track, t)
+      return w.status === 'ok' && w.syllables!.every((s, i) => (only !== undefined && i !== only) || t[i] === 5 || acceptTone(s.scores, t[i] as Tone))
+    }
+    altWords++
+    if (accepts(tones)) altWordsOk++
+    if (accepts(tones, 0)) altFirstOk++
+    if (tones[0] !== 5)
+      for (const t of TONES)
+        if (t !== tones[0]) {
+          altWrongFirst++
+          if (!accepts([t, tones[1]], 0)) altWrongFirstCaught++
+        }
+  }
 }
 
 console.log(`${items.length} Dateien${filter ? `, Filter ${filter}` : ''}${snr !== undefined ? `, Rauschen ${snr} dB` : ''}`)
@@ -119,6 +141,10 @@ console.log(`  ohne auswertbare Stimme   ${none}`)
 console.log(`  Ton erkannt               ${pct(right, rated)}`)
 console.log(`  richtiger Ton angenommen  ${pct(takenRight, rated)}${syllables > 1 ? `  (ganze Wörter: ${pct(wordsOk, wordsAll)})` : ''}`)
 console.log(`  falscher Ton angenommen   ${pct(takenWrong, others)}`)
+if (syllables === 2) {
+  console.log(`  mit Ausweichgrenzen (word-check.ts): ganze Wörter angenommen ${pct(altWordsOk, altWords)}, erste Silbe ${pct(altFirstOk, altWords)}`)
+  console.log(`    falscher Ton auf der ersten Silbe erkannt ${pct(altWrongFirstCaught, altWrongFirst)}`)
+}
 const labels = [...new Set([...confusion.keys()].map((k) => k.split('>')[0]))].sort()
 for (const l of labels) {
   const row = TONES.map((t: Tone) => `${t}: ${String(confusion.get(`${l}>${t}`) ?? 0).padStart(4)}`).join('  ')

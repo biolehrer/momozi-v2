@@ -7,7 +7,17 @@
 import { checkAspiration } from './onset.ts'
 import { trackPitch, type PitchTrack } from './pitch.ts'
 import { checkSound, type Features, type SoundCheck, type Template } from './sound.ts'
-import { acceptTone, checkSyllable, checkTwoSyllables, clearTone, movement, spokenTones, type Movement, type Tone } from './tone-check.ts'
+import {
+  acceptTone,
+  checkSyllable,
+  checkTwoSyllables,
+  clearTone,
+  movement,
+  spokenTones,
+  type Movement,
+  type Tone,
+  type WordCheck as TwoSyllableCheck,
+} from './tone-check.ts'
 
 export interface SyllableVerdict {
   /** Zielton (5 = neutral, wird nicht bewertet) */
@@ -47,6 +57,34 @@ export interface WordCheck {
  * der Silben mit vollem Ton. Deshalb nur ein Hinweis.
  */
 export const NEUTRAL_MAX_RATIO = 1.2
+
+/**
+ * Weitere Silbengrenzen (Anteil am Wort), wenn die gefundene Grenze die Zieltöne nicht annimmt. Geht ein Nasal oder l
+ * in die nächste Silbe über (中文, 东南), fehlt die Lücke zwischen den Silben, und die leiseste Stelle liegt oft schon im
+ * tiefen Anfang der zweiten Silbe: Dann fällt die erste scheinbar ab und klingt wie ein 4. Ton. Gemessen an 3.277
+ * echten Zweisilbern (scripts/speech/eval-tones.ts --syllables 2): Die erste Silbe wird dadurch nur noch in 2 % statt
+ * 7 % der Fälle zu Unrecht abgelehnt, ein falscher Ton auf der ersten Silbe fällt weiter in 92 % statt 96 % auf.
+ */
+export const ALT_SPLITS: readonly number[] = [0.45, 0.55]
+
+/**
+ * Zweisilber messen und dabei die Silbengrenze wählen, die die Zieltöne am besten annimmt (die erste Silbe zählt mehr,
+ * darauf beruht das Urteil in den Lektionen). Ohne passende Ausweichgrenze bleibt die gefundene.
+ */
+export function measureTwoSyllables(track: PitchTrack, tones: readonly (Tone | 5)[]): TwoSyllableCheck {
+  const fit = (w: TwoSyllableCheck) =>
+    w.status !== 'ok' ? -1 : w.syllables!.reduce((n, s, i) => n + (tones[i] === 5 || acceptTone(s.scores, tones[i] as Tone) ? (i === 0 ? 2 : 1) : 0), 0)
+  let best = checkTwoSyllables(track)
+  if (best.status !== 'ok') return best
+  let score = fit(best)
+  for (const at of ALT_SPLITS) {
+    if (score === 3) break
+    const alt = checkTwoSyllables(track, at)
+    const f = fit(alt)
+    if (f > score) [best, score] = [alt, f]
+  }
+  return best
+}
 
 /** gesprochene Töne eines Wortschlüssels ("好|hao3", "你好|ni3 hao3"; 你好 → 2, 3) */
 export function tonesOfKey(key: string): (Tone | 5)[] {
@@ -92,7 +130,7 @@ export function checkWord(samples: Float32Array, sampleRate: number, key: string
       },
     ]
   } else {
-    const r = checkTwoSyllables(track)
+    const r = measureTwoSyllables(track, tones)
     if (r.status !== 'ok') return { status: r.status, syllables: [], ok: false }
     syllables = r.syllables!.map((s, i) => {
       const target = tones[i] ?? 5
@@ -116,4 +154,20 @@ export function checkWord(samples: Float32Array, sampleRate: number, key: string
   }
   const ok = syllables.every((s) => s.ok !== false) && sound?.verdict !== 'wrong' && aspiration !== 'weak'
   return { status: 'ok', syllables, sound, aspiration, neutralTooLong, ok }
+}
+
+/**
+ * Urteil für Sprechübungen in Lektionen: nachsichtiger als `ok`. Bei Zweisilbern zählt nur die erste Silbe, weil die
+ * Messung die zweite an echten Aufnahmen zu oft verkennt (3. und 2. Ton am Wortende); zu ihr gibt es höchstens einen
+ * Hinweis (secondSyllableSlip). Laut und Hauch zählen wie bei `ok`.
+ */
+export function lessonOk(c: WordCheck): boolean {
+  if (c.status !== 'ok') return false
+  return c.syllables[0]?.ok !== false && c.sound?.verdict !== 'wrong' && c.aspiration !== 'weak'
+}
+
+/** Die zweite Silbe klang eindeutig nach einem anderen Ton: Anlass für einen Hinweis in Lektionen, kein Fehler */
+export function secondSyllableSlip(c: WordCheck): boolean {
+  const s = c.syllables[1]
+  return !!s && s.ok === false && !!s.clear && s.heard !== undefined && s.heard !== s.target
 }

@@ -1,7 +1,8 @@
 <script lang="ts">
   // Zahnrad oben rechts in Lektionen, Geschichten und Gesprächen: ein kleines Fenster für Einstellungen, die man mitten
   // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
-  // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“. Weitere Punkte kommen als eigene Zeile dazu.
+  // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“, in Lektionen (`speak`) auch der Schalter für
+  // Sprechübungen samt laufender Pause. Weitere Punkte kommen als eigene Zeile dazu.
   // Eine Wahl wirkt sofort, das Fenster bleibt offen, damit man sieht, was sich ändert; es schließt mit dem Zahnrad,
   // mit Escape, mit Antippen außerhalb oder wenn der Fokus es verlässt. Pfeiltasten wählen die Pinyin-Stufe wie bei
   // Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
@@ -9,9 +10,11 @@
   import Icon from './Icon.svelte'
   import { PINYIN_MODES, type PinyinMode } from '../lib/pinyin-mode'
   import { currentAutoStatusShort, setPinyinMode } from '../lib/pinyin-mode.svelte'
+  import { pauseEndLabel, resumeSpeaking, setSpeaking, speakPaused } from '../lib/speak.svelte'
+  import { micSupported } from '../lib/speech/mic.svelte'
   import { app, saveSettings } from '../lib/state.svelte'
 
-  let { open = $bindable(false) }: { open?: boolean } = $props()
+  let { open = $bindable(false), speak = false }: { open?: boolean; speak?: boolean } = $props()
 
   const LABEL: Record<PinyinMode, string> = { immer: 'Immer', automatisch: 'Automatisch', aus: 'Aus' }
 
@@ -102,6 +105,15 @@
         </span>
         <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => setToneColors(e.currentTarget.checked)} />
       </label>
+      {#if speak && micSupported()}
+        <label class="row">
+          <span class="row-text"><span class="label">Sprechübungen</span></span>
+          <input type="checkbox" class="switch" checked={app.settings.speak} onchange={(e) => setSpeaking(e.currentTarget.checked)} />
+        </label>
+        {#if app.settings.speak && speakPaused()}
+          <p class="status">Pause bis {pauseEndLabel()} Uhr · <button class="link" onclick={resumeSpeaking}>jetzt fortsetzen</button></p>
+        {/if}
+      {/if}
     </div>
   {/if}
 </div>
@@ -199,6 +211,15 @@
   }
   .sample {
     font-size: 0.9rem;
+  }
+  .link {
+    border: none;
+    background: none;
+    padding: 0;
+    font: inherit;
+    color: var(--accent);
+    text-decoration: underline;
+    cursor: pointer;
   }
   .switch:focus-visible {
     outline: 2px solid var(--accent);
