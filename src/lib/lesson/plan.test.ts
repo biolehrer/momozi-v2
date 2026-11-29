@@ -19,7 +19,7 @@ import {
   wordOptions,
 } from './distractors'
 import { isIntro, itemsOf, type Exercise } from './exercises'
-import { canBuild, interleave, mixBlock, PART_SECONDS, planLesson, planPractice, planReview, secondsOf, type PlanContext } from './plan'
+import { arrange, canBuild, mixBlock, PART_SECONDS, planLesson, planPractice, planReview, secondsOf, type PlanContext } from './plan'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const WORDS = new Map<string, Word>([
@@ -395,28 +395,93 @@ describe('mixBlock', () => {
   })
 })
 
-describe('interleave', () => {
-  const w = (key: string): Exercise => ({ kind: 'word-choice', key, mode: 'zh-de', options: [key] })
-  const t = (id: string): Exercise => ({ kind: 'translate', id, prompt: 'zh', options: [] })
-  const b = (id: string): Exercise => ({ kind: 'build', id, prompt: 'de', tiles: [] })
-  const show = (ex: Exercise[]) => ex.map((e) => (e.kind === 'word-choice' ? e.key : e.kind === 'build' ? `B:${e.id}` : 'id' in e ? `T:${e.id}` : e.kind)).join(' ')
+describe('arrange', () => {
+  const w = (key: string, mode: 'zh-de' | 'de-zh' = 'zh-de'): Exercise => ({ kind: 'word-choice', key, mode, options: [key] })
+  const t = (id: string, prompt: 'zh' | 'audio' = 'zh'): Exercise => ({ kind: 'translate', id, prompt, options: [] })
+  const b = (id: string, prompt: 'de' | 'audio' = 'de'): Exercise => ({ kind: 'build', id, prompt, tiles: [] })
+  const g = (id: string): Exercise => ({ kind: 'gap', id, gap: 0, options: [] })
+  const show = (ex: Exercise[]) =>
+    ex
+      .map((e) => {
+        if (e.kind === 'word-choice') return (e.mode === 'zh-de' ? '' : 'd') + e.key
+        if (e.kind === 'build') return `${e.prompt === 'de' ? 'B' : 'D'}:${e.id}`
+        if (e.kind === 'gap') return `G:${e.id}`
+        return 'id' in e ? `${e.kind === 'translate' && e.prompt === 'audio' ? 'H' : 'T'}:${e.id}` : e.kind
+      })
+      .join(' ')
+  const produces = (e: Exercise | undefined) => e?.kind === 'build' || e?.kind === 'gap'
+  const sentenceOf = (e: Exercise | undefined) => (e && (e.kind === 'translate' || produces(e)) && 'id' in e ? e.id : undefined)
 
-  it('Bilden gleichmäßig verteilt, je am Anfang seines Abschnitts, statt am Ende', () => {
-    expect(show(interleave([w('1'), w('2'), w('3'), w('4'), w('5'), w('6')], [b('a'), b('b'), b('c')]))).toBe('B:a 1 2 B:b 3 4 B:c 5 6')
+  it('Bilden verteilt über den Block, nicht am Anfang', () => {
+    expect(show(arrange([w('1'), w('2'), w('3'), w('4'), w('5'), w('6')], [b('a'), b('b'), b('c')]))).toBe('1 B:a 2 3 B:b 4 5 B:c 6')
   })
 
-  it('denselben Satz erst verstehen, dann bilden, nicht direkt hintereinander', () => {
-    expect(show(interleave([w('1'), t('a'), w('2'), w('3')], [b('a')]))).toBe('T:a 1 B:a 2 3')
-    // zweimal zu verstehen: Bauen geht nach dem ersten Mal; b wartet auf nichts und kommt gleich
-    expect(show(interleave([t('a'), w('1'), w('2'), t('a'), w('3')], [b('a'), b('b')]))).toBe('B:b T:a 1 B:a 2 T:a 3')
-    // bleibt am Ende nur derselbe Satz, rückt er weiter nach vorn
-    expect(show(interleave([t('a'), w('1'), t('a')], [b('a'), b('c')]))).toBe('T:a B:c T:a 1 B:a')
+  it('denselben Satz erst verstehen, kurz danach bilden, nicht direkt hintereinander', () => {
+    expect(show(arrange([w('1'), t('a'), w('2'), w('3')], [b('a')]))).toBe('1 T:a 2 B:a 3')
+    // zweimal zu verstehen: Bauen geht nach dem ersten Mal; b ist nur zu bilden und kommt an seiner Stelle
+    expect(show(arrange([t('a'), w('1'), w('2'), t('a'), w('3')], [b('a'), b('b')]))).toBe('1 T:a 2 B:a 3 B:b T:a')
+    // was danach zu bilden ist, unter gleich schweren zuerst verstehen; die nur zu verstehenden halten danach Abstand
+    expect(show(arrange([t('x'), w('1'), t('y'), w('2'), t('a'), w('3')], [b('a', 'audio')]))).toBe('T:a 1 D:a T:x 2 T:y 3')
   })
 
-  it('nur eine der beiden Listen: unverändert', () => {
-    expect(interleave([], [b('a'), b('b')])).toEqual([b('a'), b('b')])
-    expect(interleave([w('1'), t('a')], [])).toEqual([w('1'), t('a')])
-    expect(interleave([], [])).toEqual([])
+  it('leicht beginnen: lesen vor hören, Wort erkennen vor Wort schreiben', () => {
+    const out = show(arrange([t('a', 'audio'), t('b'), w('3', 'de-zh'), w('1'), t('c', 'audio'), t('d'), w('2')], []))
+    expect(out).toBe('T:b 1 H:a d3 T:d 2 H:c')
+  })
+
+  it('mehr zu bilden als zu verstehen: höchstens zweimal am Stück, solange es noch etwas zu verstehen gibt', () => {
+    const out = arrange([t('a'), t('b'), t('c')], [b('a'), g('a'), b('b'), g('b'), b('c'), g('c')])
+    const lastUnderstood = out.length - 1 - [...out].reverse().findIndex((e) => !produces(e))
+    out.slice(0, lastUnderstood).forEach((e, i) => expect(produces(e) && produces(out[i + 1]) && produces(out[i + 2])).toBe(false))
+    expect(produces(out[0])).toBe(false)
+  })
+
+  it('bleibt nur derselbe Satz übrig, rückt eine Übung so, dass er nicht direkt hintereinander kommt', () => {
+    expect(show(arrange([t('a'), w('1'), t('a')], [b('a'), b('c')]))).toBe('T:a 1 T:a B:c B:a')
+  })
+
+  it('davor: nicht mit demselben Satz weiter, dort schon gebaute Sätze lassen sich gleich bilden', () => {
+    expect(show(arrange([t('a'), t('b'), w('1')], [], [b('a')]))).toBe('1 T:a T:b')
+    const understand = [t('x'), w('1'), t('y'), w('2'), t('a'), w('3')]
+    expect(show(arrange(understand, [b('a', 'audio')], [b('a')]))).toBe('T:x 1 T:y D:a 2 T:a 3')
+  })
+
+  it('zufällige Blöcke: alles genau einmal, Regeln eingehalten', () => {
+    for (let seed = 1; seed <= 200; seed++) {
+      const rng = makeRng(seed)
+      const pick = (n: number) => Math.floor(rng() * n)
+      const understand: Exercise[] = []
+      const produce: Exercise[] = []
+      for (let i = 0; i < 3 + pick(6); i++) understand.push(w(String(i), pick(2) ? 'zh-de' : 'de-zh'))
+      const ids = ['a', 'b', 'c', 'd', 'e'].slice(0, 1 + pick(5))
+      for (const id of ids) {
+        if (pick(4)) understand.push(t(id, pick(2) ? 'zh' : 'audio'))
+        for (let k = pick(3); k > 0; k--) produce.push(pick(3) ? b(id, pick(2) ? 'de' : 'audio') : g(id))
+      }
+      const before = pick(2) ? [b(ids[0])] : []
+      const out = arrange(mixBlock(understand, rng), mixBlock(produce, rng), before)
+      expect([...out].sort((x, y) => show([x]).localeCompare(show([y])))).toEqual(
+        [...understand, ...produce].sort((x, y) => show([x]).localeCompare(show([y]))),
+      )
+      // nie mit Bilden anfangen, solange es etwas zu verstehen gibt
+      expect(produces(out[0])).toBe(false)
+      out.forEach((e, i) => {
+        const id = sentenceOf(e)
+        // nicht im Block zu verstehen oder davor gebaut: frei, sonst erst nach dem ersten Verstehen
+        const understood = out.findIndex((x) => x.kind === 'translate' && x.id === id)
+        if (produces(e) && understood >= 0 && !before.some((x) => sentenceOf(x) === id)) expect(understood).toBeLessThan(i)
+      })
+      // genug anderes dazwischen (mindestens so viele Wörter wie Satzübungen): derselbe Satz nie direkt hintereinander
+      const sentenceItems = out.filter((e) => sentenceOf(e)).length
+      if (out.length - sentenceItems >= sentenceItems)
+        out.forEach((e, i) => sentenceOf(e) && expect(sentenceOf(i ? out[i - 1] : before.at(-1))).not.toBe(sentenceOf(e)))
+    }
+  })
+
+  it('nur eine der beiden Listen', () => {
+    expect(arrange([], [b('a'), b('b')])).toEqual([b('a'), b('b')])
+    expect(show(arrange([w('1'), t('a')], []))).toBe('T:a 1')
+    expect(arrange([], [])).toEqual([])
   })
 })
 
@@ -561,9 +626,10 @@ describe('Teile einer Lektion', () => {
         const id = sentenceOf(e)
         // nie zweimal derselbe Satz direkt hintereinander
         if (id) expect(sentenceOf(block[i - 1])).not.toBe(id)
-        // gibt es den Satz im Block auch zu verstehen, kommt das zuerst
+        // gibt es den Satz im Block auch zu verstehen, kommt das zuerst (außer bei Lernsätzen: schon in der Einführung
+        // gebaut)
         const understood = block.findIndex((x) => x.kind === 'translate' && x.id === id)
-        if (produces(e) && understood >= 0) expect(understood).toBeLessThan(i)
+        if (produces(e) && understood >= 0 && !part.sentences.includes(id!)) expect(understood).toBeLessThan(i)
       })
     }
   })
