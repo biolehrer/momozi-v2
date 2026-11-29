@@ -1,7 +1,7 @@
 // Sprechübungen in Lektionen: ab und zu ein einzelnes Wort nachsprechen, verstreut zwischen den übrigen Übungen. Keine
-// eigene Sprech-Einheit, nichts davon zählt als Fehler: Nach höchstens zwei Versuchen geht es immer weiter („Trotzdem
-// weiter“), und „Gerade nicht“ („Ich kann gerade nicht sprechen“) blendet Sprechübungen eine Weile aus (Bus, Bahn,
-// Büro). Einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht.
+// eigene Sprech-Einheit, nichts davon zählt als Fehler: Sprechen darf man so oft man will, nach zwei Fehlversuchen kommt
+// als Ausweg „Trotzdem weiter“ dazu, und „Gerade nicht“ („Ich kann gerade nicht sprechen“) blendet Sprechübungen eine
+// Weile aus (Bus, Bahn, Büro). Einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht.
 // Geprüft wird auf dem Gerät (lib/speech/word-check.ts, Urteil lessonOk). Reine Rechenlogik ohne Svelte-Zustand.
 import type { Rng } from '../rng.ts'
 import { tonesOfKey } from '../speech/word-check.ts'
@@ -9,7 +9,7 @@ import type { Exercise } from './exercises.ts'
 
 /** höchstens so viele Sprechübungen je Runde (Teil einer Lektion, Training, Wiederholung) */
 export const SPEAK_PER_ROUND = 2
-/** so viele bewertete Versuche je Sprechübung, danach geht es weiter */
+/** nach so vielen Fehlversuchen gibt es „Trotzdem weiter“ (das Mikrofon bleibt frei) */
 export const SPEAK_TRIES = 2
 /** „Ich kann gerade nicht sprechen“: so lange (Minuten) keine Sprechübungen */
 export const SPEAK_PAUSE_MINUTES = 20
