@@ -4,11 +4,15 @@
   // Podcast (zum Hören; kommt später). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie und eine freie
   // Wiederholung aus der Lernkartei. Bewusst keine weitere Spielmechanik.
   // Aussehen: ein scrollbarer Weg statt einer Liste. Jede Einheit ist ein Abschnitt mit farbigem Kopf (Nummer, Titel,
-  // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Darunter stehen die
+  // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Der Kopf bleibt beim
+  // Scrollen unter der Kopfzeile stehen, bis der Kopf der nächsten Einheit ihn hinausschiebt. Darunter stehen die
   // Knoten groß auf einer geraden Linie in der Mitte, die Beschriftung abwechselnd rechts und links daneben; die Linie
   // ist bis zum letzten geschafften Knoten farbig. Jeder Knoten zeigt das Symbol seiner Art, Lektionen alle dasselbe
   // (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den Knoten zeigt, wie viele
-  // geschafft sind. Liegt der nächste Knoten weiter unten, scrollt die Seite beim Öffnen dorthin.
+  // geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
+  // Keine Knöpfe über dem Weg: Man tippt auf einen Knoten und startet im kleinen Fenster. Eine geschaffte Lektion
+  // bietet dort „Wiederholen“ (gemischte Runde aus allen Teilen); beim nächsten Knoten steht zusätzlich „Fälliges
+  // wiederholen“ (freie Wiederholung aus der Lernkartei), sobald etwas fällig ist.
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
   // nächsten Lektion (#/?hsk=2).
@@ -45,11 +49,11 @@
   const partsOf = (s: PathStep) => partsDone(progress.lessons.get(s.id), totalOf(s))
   const level = $derived(currentLevel(data.path, done))
   const nextStep = $derived<PathStep | undefined>(data.steps[states.indexOf('current')])
+  /** fällige Wörter und Sätze in der Lernkartei (für „Fälliges wiederholen“) */
   const due = $derived.by(() => {
     void progress.items
     return dueCount()
   })
-  const hasItems = $derived(progress.items.size > 0)
   /** Audiodatenbank erreichbar? Sonst läuft die vorläufige Aussprache aus Momozì */
   const newAudio = $derived(audio.ready && !!audioIndex())
 
@@ -64,7 +68,7 @@
   const later = levels.filter((l) => !l.units.length).map((l) => l.level)
 
   let picker = $state(false)
-  /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe oben) */
+  /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe in der Kopfzeile) */
   let streakOpen = $state(false)
   let xpOpen = $state(false)
   /** Stand der angezeigten Stufe für den XP-Balken */
@@ -83,6 +87,11 @@
     go(stepPath(s))
   }
 
+  /** freie Wiederholung der fälligen Wörter und Sätze */
+  function reviewDue() {
+    open = null
+    go('/wiederholen')
+  }
 
   /** Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts */
   const KIND_ICONS: Readonly<Record<PathStep['kind'], IconName>> = {
@@ -131,33 +140,38 @@
     podcast: 'Podcast',
   }
 
+  /** schon ganz geschafft: Starten bringt eine Wiederholung (Lektion mit Teilen: gemischte Runde aus allen Teilen) */
+  const again = (s: PathStep, st: StepState) => st === 'done' || partsOf(s) >= totalOf(s)
+
   /** Beschriftung zum Starten: welcher Teil dran ist */
   function startLabel(s: PathStep, st: StepState): string {
     const total = totalOf(s)
     const n = partsOf(s)
-    const again = st === 'done' || n >= total
-    if (s.kind === 'geschichte' || s.kind === 'gespraech') return again ? 'Noch einmal lesen' : 'Lesen'
-    if (again) return 'Noch einmal üben'
+    if (s.kind === 'geschichte' || s.kind === 'gespraech') return again(s, st) ? 'Noch einmal lesen' : 'Lesen'
+    if (again(s, st)) return s.kind === 'neu' ? 'Wiederholen' : 'Noch einmal üben'
     if (total === 1) return 'Starten'
     return n ? `Weiter mit Teil ${n + 1} von ${total}` : `Teil 1 von ${total} starten`
   }
 
-  /** Knopf „Weiter“: was als Nächstes dran ist (kleine Zeile) und worum es geht (große Zeile) */
-  function nextLabel(s: PathStep): string {
-    if (isNodeStep(s)) return KIND_NAMES[s.kind]
-    const total = partCount(s)
-    return `Lektion ${s.number}${total > 1 ? ` · Teil ${partsOf(s) + 1} von ${total}` : ''}`
-  }
-  const nextTitle = (s: PathStep) => (s.kind === 'training' ? trainingLabel(s) : s.title)
-
   /** der Weg (alle Abschnitte), um den nächsten Knoten ins Bild zu holen */
   let way: HTMLElement | undefined = $state()
-  // Liegt der nächste Knoten unterhalb des sichtbaren Bereichs, beim Öffnen der Seite dorthin scrollen (nach dem
-  // Sprung nach oben beim Seitenwechsel in App.svelte, darum erst im nächsten Bild)
+  // Beim Öffnen der Seite den nächsten Knoten etwa in die Mitte holen, und zwar in die Mitte des freien Bereichs unter
+  // Kopfzeile und Einheitenkopf (scroll-margin am Knoten, siehe .stop.current .spot). Erst im nächsten Bild, nach dem
+  // Sprung nach oben beim Seitenwechsel in App.svelte. Ganz oben im Pfad bleibt die Seite oben stehen.
   onMount(() => {
     const frame = requestAnimationFrame(() => {
-      const el = way?.querySelector<HTMLElement>('.stop.current')
-      if (el && el.getBoundingClientRect().bottom > window.innerHeight * 0.8) el.scrollIntoView({ block: 'center' })
+      const spot = way?.querySelector<HTMLElement>('.stop.current .spot')
+      if (!spot) return
+      spot.scrollIntoView({ block: 'center' })
+      // nicht mitten im Wechsel zweier Einheitenköpfe stehen bleiben (vom vorigen Kopf nur ein Streifen zu sehen),
+      // sondern auf den näheren sauberen Stand rücken: neuer Kopf genau oben oder der vorige ganz darüber
+      const unit = spot.closest('.unit')
+      const wrap = unit?.querySelector<HTMLElement>('.banner-wrap')
+      const prev = unit?.previousElementSibling?.classList.contains('unit') ? unit.previousElementSibling.querySelector<HTMLElement>('.banner-wrap') : null
+      if (!wrap || !prev) return
+      const over = wrap.getBoundingClientRect().top - parseFloat(getComputedStyle(wrap).top)
+      const h = prev.offsetHeight
+      if (over > 0 && over < h) window.scrollBy(0, over <= h / 2 ? over : over - h)
     })
     return () => cancelAnimationFrame(frame)
   })
@@ -183,29 +197,8 @@
   {/snippet}
 </Header>
 
-<div class="page no-dock layout">
-  <aside class="side stack">
-    <div class="summary">
-      {#if nextStep}
-        <!-- in der Farbe der Einheit, in der es weitergeht -->
-        <button class="btn primary block next tint {unitHue(nextStep.unitNumber)}" onclick={() => start(nextStep)}>
-          <span class="next-text">
-            <span class="small">{done.size || partsOf(nextStep) ? 'Weiter' : 'Los geht’s'} · {nextLabel(nextStep)}</span>
-            <span class="ellipsis">{nextTitle(nextStep)}</span>
-          </span>
-          <Icon name="chevron" />
-        </button>
-      {:else if data.path.length}
-        <p class="muted small">Alle bisherigen Lektionen geschafft. Weitere folgen.</p>
-      {/if}
-      {#if hasItems}
-        <button class="btn block" onclick={() => go('/wiederholen')}>
-          <Icon name="replay" size={20} />
-          Wiederholen
-          {#if due}<span class="badge accent">{due} fällig</span>{/if}
-        </button>
-      {/if}
-    </div>
+<div class="page no-dock">
+  <div class="main" bind:this={way}>
     {#if data.tones && !done.size}
       <button class="card tones-hint" onclick={() => go('/zeichen')}>
         <span class="hint-marks" aria-hidden="true"><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span>
@@ -216,18 +209,18 @@
         <Icon name="chevron" />
       </button>
     {/if}
-  </aside>
-
-  <div class="main" bind:this={way}>
     {#each shownUnits as u (u.id)}
       <section class="unit tint {unitHue(u.number)}" aria-labelledby="unit-{u.id}">
-        <header class="banner">
-          <span class="banner-text">
-            <span class="kicker">Einheit {u.number}</span>
-            <h3 id="unit-{u.id}">{u.title}</h3>
-          </span>
-          {#if isIconName(u.icon)}<span class="banner-icon" aria-hidden="true"><Icon name={u.icon} size={30} /></span>{/if}
-        </header>
+        <!-- bleibt beim Scrollen oben stehen, bis der Kopf der nächsten Einheit kommt -->
+        <div class="banner-wrap">
+          <header class="banner">
+            <span class="banner-text">
+              <span class="kicker">Einheit {u.number}</span>
+              <h3 id="unit-{u.id}">{u.title}</h3>
+            </span>
+            {#if isIconName(u.icon)}<span class="banner-icon" aria-hidden="true"><Icon name={u.icon} size={30} /></span>{/if}
+          </header>
+        </div>
         <ol class="trail">
           {#each u.steps as s, i (s.id)}
             {@const st = stateOf.get(s.id) ?? 'locked'}
@@ -257,6 +250,15 @@
     {:else}
       <p class="muted">Für HSK {shown} folgen die Lektionen.</p>
     {/each}
+    {#if !nextStep && shownUnits.length}
+      <!-- alles geschafft: kein nächster Knoten, darum die freie Wiederholung hier -->
+      <div class="card finish">
+        <p>Alle bisherigen Lektionen geschafft. Weitere folgen.</p>
+        {#if due}
+          <button class="btn block" onclick={reviewDue}><Icon name="replay" size={20} />Fälliges wiederholen<span class="badge">{due}</span></button>
+        {/if}
+      </div>
+    {/if}
     <p class="muted small proto">
       Prototyp: Inhalte und Lernstand können sich noch ändern.
       {#if newAudio}
@@ -353,7 +355,16 @@
       {:else if openState === 'locked'}
         <p class="notice">Erst alles davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
       {:else}
+        {#if l.kind === 'neu' && total > 1 && again(l, openState)}
+          <p class="again">Die Wiederholung fragt Sätze und Wörter aus allen Teilen gemischt ab, jedes Mal eine andere Auswahl.</p>
+        {/if}
         <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
+        {#if openState === 'current' && due}
+          <!-- Lernkartei über alle Lektionen; steht beim nächsten Knoten, weil man dort ohnehin hintippt -->
+          <button class="btn block due" onclick={reviewDue}
+            ><Icon name="replay" size={20} />Fälliges wiederholen<span class="badge accent">{due}</span></button
+          >
+        {/if}
       {/if}
     </div>
   </Popup>
@@ -390,21 +401,9 @@
     flex-direction: column;
     gap: 2px;
   }
-  .layout {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  }
-  /* Weiter-Knopf und Hinweise so breit wie der Weg darunter */
-  .side {
-    width: 100%;
-    max-width: 560px;
-    margin: 0 auto;
-  }
-  .summary {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+  /* Hinweis für Anfänger über dem Weg */
+  .main > .tones-hint {
+    margin-bottom: 16px;
   }
   /* Kopfzeile: Stufe, Tagesserie, XP als kleine Knöpfe */
   .status {
@@ -535,23 +534,18 @@
     font-size: 0.92rem;
     line-height: 1.45;
   }
-  .next {
-    justify-content: space-between;
-    text-align: left;
-    min-height: 64px;
-  }
-  .next-text {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    line-height: 1.25;
-  }
-  .next-text .small {
-    opacity: 0.85;
-    font-weight: 600;
-  }
   .proto {
     margin: 8px 4px 0;
+  }
+  /* Ende des Pfads, wenn alles geschafft ist */
+  .finish {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .finish p {
+    margin: 0;
   }
 
   /* Weg: Abschnitte je Einheit, schmal und mittig, auch auf großen Bildschirmen */
@@ -559,6 +553,8 @@
     width: 100%;
     max-width: 560px;
     margin: 0 auto;
+    /* Höhe des Einheitenkopfs samt Rand darüber, für die Mitte beim Öffnen (der Kopf ist meist einzeilig) */
+    --banner-h: 96px;
   }
   .unit {
     /* Knoten, Ring darum und Abstand zwischen zwei Knoten */
@@ -566,7 +562,27 @@
     --spot: 84px;
     --gap: 26px;
     --line: var(--u-line);
-    margin-bottom: 36px;
+  }
+  /* Kopf der Einheit: bleibt unter der Kopfzeile stehen, solange sein Abschnitt zu sehen ist (sticky im Abschnitt).
+     Der Abstand zur nächsten Einheit steht im Abschnitt (unten im Weg), darum schiebt der nächste Kopf ihn genau dann
+     hinaus, wenn er oben ankommt. Der Rand in Seitenfarbe deckt den Weg auch an den runden Ecken ab, der Verlauf
+     darunter lässt die Knoten weich verschwinden. */
+  .banner-wrap {
+    position: sticky;
+    top: calc(var(--safe-top) + var(--header-h));
+    z-index: 3;
+    padding-top: 8px;
+    background: var(--bg);
+  }
+  .banner-wrap::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: 14px;
+    background: linear-gradient(var(--bg), transparent);
+    pointer-events: none;
   }
   .banner {
     display: flex;
@@ -608,10 +624,11 @@
     justify-content: center;
     background: var(--unit-veil);
   }
+  /* unten der Abstand zur nächsten Einheit (siehe .banner-wrap) */
   .trail {
     list-style: none;
     margin: 0;
-    padding: 30px 0 4px;
+    padding: 30px 0 32px;
     display: flex;
     flex-direction: column;
     gap: var(--gap);
@@ -671,6 +688,12 @@
     justify-content: center;
     border-radius: 50%;
     background: var(--bg);
+  }
+  /* Beim Öffnen steht der nächste Knoten in der Mitte des freien Bereichs: unter Kopfzeile und Einheitenkopf, über
+     der Tab-Leiste (scrollIntoView zentriert den Knoten samt diesem Rand) */
+  .stop.current .spot {
+    scroll-margin-top: calc(var(--safe-top) + var(--header-h) + var(--banner-h));
+    scroll-margin-bottom: calc(var(--tabbar-h) + var(--safe-bottom));
   }
   .spot :global(.ring) {
     position: absolute;
@@ -798,6 +821,19 @@
   .start {
     margin-top: 16px;
   }
+  /* geschaffte Lektion: was „Wiederholen“ bringt */
+  .again {
+    margin: 14px 0 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+  .again + .start {
+    margin-top: 12px;
+  }
+  .due {
+    margin-top: 10px;
+  }
   @media (hover: hover) and (pointer: fine) {
     .node:hover .dot {
       transform: scale(1.04);
@@ -816,20 +852,6 @@
     }
     .node {
       column-gap: 10px;
-    }
-  }
-  /* Tablet quer / PC: Übersicht links, Weg rechts */
-  @media (min-width: 1100px) {
-    .layout {
-      display: grid;
-      grid-template-columns: 340px minmax(0, 1fr);
-      align-items: start;
-      gap: 28px;
-    }
-    .side {
-      max-width: none;
-      position: sticky;
-      top: calc(var(--safe-top) + 72px);
     }
   }
 </style>
