@@ -8,10 +8,11 @@
   import { course } from '../../lib/course.svelte'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { canBuild } from '../../lib/lesson/plan'
+  import type { PinyinShow } from '../../lib/pinyin-mode'
   import { app } from '../../lib/state.svelte'
 
   type Translate = Extract<Exercise, { kind: 'translate' }>
-  let { ex, pinyin, onresult }: { ex: Translate; pinyin: boolean; onresult: (correct: boolean) => void } = $props()
+  let { ex, pinyin, onresult }: { ex: Translate; pinyin: PinyinShow; onresult: (correct: boolean) => void } = $props()
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)

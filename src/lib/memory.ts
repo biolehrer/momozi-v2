@@ -21,6 +21,8 @@ export interface MemoryItem {
   wrong: number
   /** zuletzt geübt */
   last: number
+  /** richtige Runden in Folge seit dem letzten Fehler (fehlt bei Einträgen von vor diesem Feld: runOf) */
+  run?: number
 }
 
 /** Abstand je Fach in Tagen: Fach 1 morgen wieder, Fach 2 in zwei Tagen … */
@@ -47,7 +49,24 @@ export function rememberResult(prev: MemoryItem | undefined, id: ItemId, correct
     seen: (prev?.seen ?? 0) + 1,
     wrong: (prev?.wrong ?? 0) + (correct ? 0 : 1),
     last: now,
+    run: correct ? (prev ? runOf(prev) : 0) + 1 : 0,
   }
+}
+
+/** Richtige Runden in Folge; Einträge von vor diesem Feld zählen so viele, wie ihr Fach hoch ist (bestmögliche Schätzung) */
+export function runOf(item: MemoryItem): number {
+  return item.run ?? item.box
+}
+
+/** Fach, ab dem ein Element als sicher gilt: in mindestens drei Runden richtig (Fehler werfen zwei Fächer zurück) */
+export const SECURE_BOX = 3
+
+/**
+ * Sicher gelernt: mindestens im Fach SECURE_BOX und beim letzten Mal ohne Fehler. Nach einem Fehler ist ein Element
+ * erst wieder sicher, wenn es danach einmal richtig war (und dann noch mindestens im Fach SECURE_BOX liegt).
+ */
+export function isSecure(item: MemoryItem | undefined): boolean {
+  return !!item && item.box >= SECURE_BOX && runOf(item) >= 1
 }
 
 export function isDue(item: MemoryItem, now: number): boolean {

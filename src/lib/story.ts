@@ -1,6 +1,6 @@
 // Geschichte und Gespräch lesen (später auch hören): erst der Text für sich, dann jede Frage einzeln, in der
-// Reihenfolge des Texts; im Gespräch je Sprecher eine Seite für die Sprechblasen. Reine Rechenlogik für
-// views/Story.svelte.
+// Reihenfolge des Texts; im Gespräch je Sprecher eine Seite für die Sprechblasen; Antippen einer Zeile deckt Pinyin und
+// Übersetzung auf. Reine Rechenlogik für views/Story.svelte.
 import type { ReadingText, TextLine, TextQuestion } from './content.ts'
 
 /**
@@ -12,6 +12,19 @@ export function questionOrder(text: Pick<ReadingText, 'lines' | 'questions'>): T
   const end = text.lines.length
   const at = (q: TextQuestion) => (q.at !== undefined ? (pos.get(q.at) ?? end) : end)
   return [...text.questions].sort((a, b) => at(a) - at(b))
+}
+
+/** Hilfe zu einer Zeile: keine, fehlendes Pinyin aufgedeckt, dazu die Übersetzung */
+export type LineHelp = 'keine' | 'pinyin' | 'übersetzung'
+
+/**
+ * Antippen einer Zeile deckt Schritt für Schritt auf: erst das Pinyin, das über einigen Wörtern fehlt (Pinyin-Stufe
+ * „Automatisch“ oder „Aus“), dann die Übersetzung, beim nächsten Antippen ist beides wieder zu. Fehlt kein Pinyin,
+ * kommt gleich die Übersetzung.
+ */
+export function nextLineHelp(help: LineHelp, pinyinMissing: boolean): LineHelp {
+  if (help === 'keine') return pinyinMissing ? 'pinyin' : 'übersetzung'
+  return help === 'pinyin' ? 'übersetzung' : 'keine'
 }
 
 /** Fortschrittsbalken: der Text zählt als ein Schritt (gelesen, sobald man zu den Fragen geht), jede gelöste Frage als einer */

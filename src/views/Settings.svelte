@@ -1,6 +1,8 @@
 <script lang="ts">
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
+  import type { PinyinMode } from '../lib/pinyin-mode'
+  import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
   import { resetProgress } from '../lib/progress.svelte'
   import { serviceWorkerActive } from '../lib/pwa.svelte'
   import { go } from '../lib/router.svelte'
@@ -21,7 +23,20 @@
     await saveSettings()
   }
 
-  async function toggle(key: 'showPinyin' | 'unlockAll', e: Event & { currentTarget: HTMLInputElement }) {
+  /** Pinyin-Stufen (lib/pinyin-mode.ts) mit Erklärung */
+  const pinyinModes: { id: PinyinMode; label: string; about: string }[] = [
+    { id: 'immer', label: 'Immer', about: 'Über jedem Wort in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
+    {
+      id: 'automatisch',
+      label: 'Automatisch',
+      about:
+        'Über Wörtern, die du sicher kannst, steht in Übungen, Geschichten und Gesprächen kein Pinyin mehr. Sicher ist ein Wort, wenn es in mindestens drei Runden richtig war, zuletzt ohne Fehler. Nach einem Fehler ist das Pinyin sofort wieder da. In den ersten drei Lektionen und in Grammatik-Erklärungen steht es überall.',
+    },
+    { id: 'aus', label: 'Aus', about: 'Kein Pinyin in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
+  ]
+  const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
+
+  async function toggle(key: 'unlockAll', e: Event & { currentTarget: HTMLInputElement }) {
     ;(app.settings as Settings)[key] = e.currentTarget.checked
     await saveSettings()
   }
@@ -61,16 +76,21 @@
   </label>
 
   <p class="section-title">Lernen</p>
-  <label class="card row">
-    <span class="spacer">
-      <span>Pinyin anzeigen</span>
-      <span class="muted small block"
-        >Über den Zeichen in Übungen und Grammatik-Erklärungen. Auch während der Lektion mit 拼 umschaltbar. Neue Wörter und die
-        Lösung nach jeder Antwort zeigen es immer.</span
-      >
-    </span>
-    <input type="checkbox" class="switch" checked={app.settings.showPinyin} onchange={(e) => toggle('showPinyin', e)} />
-  </label>
+  <div class="card stack">
+    <span id="pinyin-title">Pinyin über den Zeichen</span>
+    <div class="segmented" role="group" aria-labelledby="pinyin-title">
+      {#each pinyinModes as m (m.id)}
+        <button aria-pressed={app.settings.pinyin === m.id} onclick={() => setPinyinMode(m.id)}>{m.label}</button>
+      {/each}
+    </div>
+    <span class="muted small"
+      >{pinyinAbout}{#if app.settings.pinyin === 'automatisch'}{' '}{currentAutoStatus()}{/if}</span
+    >
+    <span class="muted small"
+      >Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer. Antippen eines Wortes zeigt es kurz an. Während einer
+      Lektion lässt sich die Stufe über das Zahnrad oben rechts umstellen.</span
+    >
+  </div>
   <label class="card row" style="margin-top: 12px">
     <span class="spacer">
       <span>Alle Lektionen freischalten</span>

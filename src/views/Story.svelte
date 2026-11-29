@@ -3,24 +3,28 @@
   // kurze Text für sich, unten „Weiter zu den Fragen“. Dann kommt jede Verständnisfrage als eigener Bildschirm; von dort
   // führt „Zurück zum Text“ zum Nachschlagen und wieder zur Frage, ohne dass Antworten verloren gehen (lib/story.ts).
   // Die Geschichte ist Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Vorerst nur zum
-  // Lesen, ohne Aussprache (Aufnahmen je Sprecher kommen später): Pinyin über den Zeichen (拼 schaltet um wie in den
-  // Übungen), Antippen einer Zeile zeigt die Übersetzung. Weiter geht es, wenn die Frage richtig beantwortet ist;
-  // ausgewertet wird der erste Versuch. Am Ende XP wie für ein Training (progress.svelte.ts, finishNode). Podcasts
-  // kommen erst mit ihrer Aufnahme.
+  // Lesen, ohne Aussprache (Aufnahmen je Sprecher kommen später). Pinyin über den Zeichen nach der Pinyin-Stufe wie in
+  // den Übungen (lib/pinyin-mode.ts, umstellbar über das Zahnrad). Antippen einer Zeile deckt erst das fehlende Pinyin
+  // auf, dann die Übersetzung (nextLineHelp). Weiter geht es, wenn die Frage richtig beantwortet ist; ausgewertet wird
+  // der erste Versuch. Am Ende XP wie für ein Training (progress.svelte.ts, finishNode). Podcasts kommen erst mit ihrer
+  // Aufnahme.
   import { tick } from 'svelte'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
+  import QuickMenu from '../components/QuickMenu.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import Done from '../components/lesson/Done.svelte'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { course } from '../lib/course.svelte'
+  import { showsPinyin } from '../lib/pinyin-mode'
+  import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { levelSummaries } from '../lib/progress'
   import { finishNode, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom, shuffle } from '../lib/rng'
   import { back, go, route } from '../lib/router.svelte'
-  import { app, saveSettings } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
-  import { chatSides, namedLines, questionOrder, readingShare } from '../lib/story'
+  import { chatSides, namedLines, nextLineHelp, questionOrder, readingShare, type LineHelp } from '../lib/story'
+  import type { TextLine } from '../lib/content'
 
   const data = course.data!
   const id = route.query.get('id') ?? ''
@@ -47,8 +51,8 @@
   /** die Frage, bei der man ist, auch während man im Text nachschlägt; -1: beim ersten Lesen */
   let current = $state(-1)
   const solved = $derived(answers.filter((a) => a.solved).length)
-  /** Zeilen mit sichtbarer Übersetzung */
-  let translated = $state<Record<string, boolean>>({})
+  /** Hilfe je Zeile: aufgedecktes Pinyin, dazu die Übersetzung */
+  let help = $state<Record<string, LineHelp>>({})
   /** Zeitpunkt der richtigen Antwort: dieselbe Enter-Taste überspringt nicht gleich das „Richtig!“ */
   let solvedAt = 0
   /** Überschrift der Frage, bekommt beim Wechsel den Fokus (Tastatur, Bildschirmleser) */
@@ -64,15 +68,17 @@
     next?: { label: string; go: () => void }
   } | null>(null)
   let confirmExit = $state(false)
+  /** Zahnrad-Fenster offen: Tasten gehören ihm */
+  let menuOpen = $state(false)
   let saving = $state(false)
   let error = $state('')
 
-  const pinyin = $derived(app.settings.showPinyin)
-
-  async function togglePinyin() {
-    app.settings.showPinyin = !app.settings.showPinyin
-    await saveSettings()
-  }
+  /** Pinyin über den Wörtern nach der Pinyin-Stufe */
+  const pinyin = $derived(currentPinyin())
+  /** steht über einem Wort der Zeile kein Pinyin? */
+  const pinyinMissing = (line: TextLine) => line.words.some((k) => !showsPinyin(pinyin, k))
+  const anyMissing = $derived(!!text?.lines.some(pinyinMissing))
+  const helpOf = (line: TextLine): LineHelp => help[line.id] ?? 'keine'
 
   const speaker = (who: string) => text?.speakers[who]?.de ?? who
 
@@ -154,7 +160,7 @@
   const share = $derived(readingShare(current >= 0, solved, questions.length))
 
   function onkeydown(e: KeyboardEvent) {
-    if (confirmExit || finished || !text) return
+    if (confirmExit || menuOpen || finished || !text) return
     if (e.key === 'Escape') return close()
     if (e.key === 'Enter' && !e.repeat) {
       // im Text toggelt Enter auf einer Zeile deren Übersetzung; sonst geht es weiter wie mit dem Knopf unten
@@ -186,7 +192,7 @@
       <div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(100 * share)}>
         <span style="width: {100 * share}%"></span>
       </div>
-      <button class="py-toggle" aria-pressed={pinyin} title="Pinyin anzeigen" aria-label="Pinyin anzeigen" onclick={togglePinyin}>拼</button>
+      <QuickMenu bind:open={menuOpen} />
     {/if}
   </div>
 
@@ -234,20 +240,26 @@
         <p class="muted scene">{text.scene}</p>
         <p class="muted small">
           {#if chat && text.role && text.speakers[text.role]}Du bist {speaker(text.role)}, deine Zeilen stehen rechts.{' '}{/if}Tippe auf
-          {chat ? 'eine Sprechblase' : 'eine Zeile'}, um die Übersetzung zu sehen.
+          {chat ? 'eine Sprechblase' : 'eine Zeile'},
+          {anyMissing ? 'um das fehlende Pinyin zu sehen, und noch einmal für die Übersetzung.' : 'um die Übersetzung zu sehen.'}
         </p>
       </header>
 
       <ol class="lines" class:chat>
         {#each text.lines as line, i (line.id)}
+          {@const h = helpOf(line)}
           <!-- turn: jemand anderes spricht als in der Zeile davor (etwas mehr Abstand) -->
           <li class="line" class:right={!!line.who && sides.get(line.who) === 'right'} class:turn={i > 0 && text.lines[i - 1].who !== line.who}>
             {#if line.who && named.has(line.id)}<span class="who">{speaker(line.who)}</span>{/if}
             <div class="bubble">
-              <button class="line-btn" aria-expanded={!!translated[line.id]} onclick={() => (translated[line.id] = !translated[line.id])}>
-                <SentenceText s={line} {pinyin} size="sm" tappable={false} />
+              <button
+                class="line-btn"
+                aria-expanded={h === 'übersetzung'}
+                onclick={() => (help[line.id] = nextLineHelp(h, pinyinMissing(line)))}
+              >
+                <SentenceText s={line} {pinyin} reveal={h !== 'keine'} size="sm" tappable={false} />
               </button>
-              {#if translated[line.id]}
+              {#if h === 'übersetzung'}
                 <div class="de">
                   <p>{line.de}</p>
                   {#if line.lit}<p class="small muted">Wörtlich: {line.lit}</p>{/if}
@@ -304,7 +316,7 @@
     display: flex;
     align-items: center;
     gap: 10px;
-    padding: calc(var(--safe-top) + 6px) 14px 6px 6px;
+    padding: calc(var(--safe-top) + 6px) 6px 6px;
     max-width: 760px;
     margin: 0 auto;
   }
@@ -324,23 +336,6 @@
     background: var(--accent);
     border-radius: 6px;
     transition: width 0.35s ease;
-  }
-  .py-toggle {
-    width: 44px;
-    height: 44px;
-    flex-shrink: 0;
-    border-radius: 12px;
-    border: 1px solid var(--line);
-    background: transparent;
-    font-family: var(--font-zh);
-    font-size: 1.3rem;
-    color: var(--muted);
-    cursor: pointer;
-  }
-  .py-toggle[aria-pressed='true'] {
-    background: var(--accent-soft);
-    border-color: transparent;
-    color: var(--accent);
   }
   .body {
     max-width: 680px;
