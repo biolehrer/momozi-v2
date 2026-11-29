@@ -32,7 +32,10 @@ export interface Drill {
 export interface Lesson {
   id: string
   title: string
-  /** ein Satz: was man nach der Lektion kann */
+  /**
+   * ein Satz, höchstens 130 Zeichen: was man nach der Lektion kann („Du kannst …“; Wiederholung „Du festigst …“).
+   * Steht im kleinen Lektionsfenster des Pfads und im Lehrplan; die Inhaltsprüfung verlangt es für jede Lektion.
+   */
   goal?: string
   /** ein kurzer Satz (höchstens 100 Zeichen): die Alltagsszene, in der die Sätze der Lektion spielen */
   scene?: string

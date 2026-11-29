@@ -1,10 +1,16 @@
 <script lang="ts">
   // Schwebendes Fenster mit Rand ringsum (auch auf dem Handy) statt einer neuen Seite. Schließt mit Esc, Tippen
-  // daneben oder der Schließen-Taste.
+  // daneben oder der Schließen-Taste. Kleine Fenster (sheet, etwa die Lektion im Pfad) sind schmaler, haben eine
+  // dezente Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
 
-  let { title, onclose, children }: { title: string; onclose: () => void; children: Snippet } = $props()
+  let {
+    title,
+    onclose,
+    children,
+    sheet = false,
+  }: { title: string; onclose: () => void; children: Snippet; sheet?: boolean } = $props()
 
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Escape') {
@@ -16,8 +22,8 @@
 
 <svelte:window {onkeydown} />
 
-<div class="backdrop" role="presentation" onclick={onclose}></div>
-<div class="popup" role="dialog" aria-modal="true" aria-label={title}>
+<div class="backdrop" class:sheet role="presentation" onclick={onclose}></div>
+<div class="popup" class:sheet role="dialog" aria-modal="true" aria-label={title}>
   <div class="head">
     <h2 class="ellipsis">{title}</h2>
     <button class="icon-btn" aria-label="Schließen" onclick={onclose}><Icon name="close" /></button>
@@ -63,6 +69,34 @@
     overflow-y: auto;
     padding: 4px 20px 20px;
     overscroll-behavior: contain;
+  }
+  .popup.sheet {
+    width: min(420px, calc(100vw - 32px));
+  }
+  .popup.sheet .head h2 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  /* Handy: unten über der Tab-Leiste (Breiten wie in TabBar.svelte) */
+  @media (max-width: 699px) {
+    .backdrop.sheet {
+      bottom: calc(var(--tabbar-h) + var(--safe-bottom));
+    }
+    .popup.sheet {
+      top: auto;
+      bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 8px);
+      transform: translateX(-50%);
+      width: calc(100vw - 16px);
+      max-height: calc(100dvh - var(--tabbar-h) - var(--safe-bottom) - var(--safe-top) - 24px);
+      animation: sheet-in 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
+    }
+  }
+  @keyframes sheet-in {
+    from {
+      opacity: 0;
+      transform: translate(-50%, 24px);
+    }
   }
   @keyframes fade-bg {
     from {

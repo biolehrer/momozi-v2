@@ -4,7 +4,7 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 
 ## Grundsätze
 
-- Jede Lektion spielt in einer Alltagsszene. In `scene` der Lektion steht sie als ein kurzer Satz (höchstens 100 Zeichen, siehe `docs/lerninhalte.md`), den die App dezent zeigt. Die ausführlichere Beschreibung in den Tabellen unten ist die Vorlage für neue und geänderte Sätze und erscheint nicht in der App.
+- Jede Lektion spielt in einer Alltagsszene. In `scene` der Lektion steht sie als ein kurzer Satz (höchstens 100 Zeichen, siehe `docs/lerninhalte.md`), den die App im Lehrplan (Optionen → Lehrplan) zeigt. Die ausführlichere Beschreibung in den Tabellen unten ist die Vorlage für neue und geänderte Sätze und erscheint nicht in der App.
 - Alle Lern- und Übungssätze einer Lektion passen in diese Szene: Jemand in der Szene sagt sie, oder sie handeln von dem, worüber dort gesprochen wird. Kein Springen zwischen Themen innerhalb einer Lektion.
 - Es gibt keine Handlung, der man folgen muss. Jede Lektion ist für sich verständlich. Die Einheiten folgen locker Lenas ersten Wochen in Peking.
 - Wiederholungen und der Abschlusstest mischen Sätze aus mehreren Szenen.

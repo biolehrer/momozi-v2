@@ -5,10 +5,8 @@
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
-  import Pinyin from '../components/Pinyin.svelte'
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
-  import RichText from '../components/RichText.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
   import { newWordsOf, partCount, unitsOf, type PathLesson } from '../lib/content'
   import { course } from '../lib/course.svelte'
@@ -179,46 +177,21 @@
 
 {#if open}
   {@const l = open}
-  <Popup title={`Lektion ${l.number} · HSK ${l.level}`} onclose={() => (open = null)}>
+  {@const total = partCount(l)}
+  {@const n = partsOf(l)}
+  <Popup title={`Lektion ${l.number} · HSK ${l.level}`} sheet onclose={() => (open = null)}>
     <h3 class="pop-title">{l.title}</h3>
-    {#if l.scene}<p class="scene muted"><RichText text={l.scene} /></p>{/if}
-    {#if l.goal}<p class="muted">{l.goal}</p>{/if}
-    {#if newWordsOf(l).length}
-      <p class="section-title">Neue Wörter</p>
-      <div class="chips">
-        {#each newWordsOf(l) as k (k)}
-          {@const w = data.words.get(k)}
-          {#if w}
-            <span class="wchip"><span class="zh" lang="zh-Hans">{w.s}</span><span class="muted small"><Pinyin n={w.n} /></span></span>
-          {/if}
-        {/each}
-      </div>
-    {/if}
-    {#if l.grammar.length}
-      <p class="section-title">Grammatik</p>
-      <ul class="grammar">
-        {#each l.grammar as id (id)}<li>{data.grammar.get(id)?.title ?? id}</li>{/each}
-      </ul>
-    {/if}
-    {#if partCount(l) > 1}
-      {@const total = partCount(l)}
-      {@const n = partsOf(l)}
+    {#if l.goal}<p class="goal">{l.goal}</p>{/if}
+    {#if total > 1}
       <div class="pop-parts">
         <span class="segments" aria-hidden="true">
           {#each Array.from({ length: total }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
         </span>
-        <span class="small">{total} Teile, je etwa 5 Minuten · {n} geschafft</span>
+        <span class="small muted"
+          >{n >= total ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : `${total} Teile, je etwa 5 Minuten`}</span
+        >
       </div>
     {/if}
-    <p class="muted small">
-      {#if l.kind === 'neu'}
-        {l.sentences.length} neue Sätze · {l.practice.length} Übungssätze{#if l.review.length}&nbsp;· {l.review.length} zum Wiederholen{/if}
-      {:else if l.kind === 'test'}
-        Test mit Sätzen und Wörtern aus ganz HSK {l.level} ({l.review.length} Sätze zur Auswahl)
-      {:else}
-        Wiederholung mit Sätzen und Wörtern aus Einheit {l.unitNumber} ({l.review.length} Sätze zur Auswahl)
-      {/if}
-    </p>
     {#if openState === 'locked'}
       <p class="notice">Erst die Lektionen davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
     {:else}
@@ -439,41 +412,18 @@
   }
   .pop-title {
     font-size: 1.3rem;
-    margin-bottom: 4px;
   }
-  /* Alltagsszene der Lektion: nur eine kleine Zeile unter dem Titel */
-  .scene {
-    margin: 0 0 4px;
-    font-size: 0.875rem;
-    line-height: 1.4;
-  }
-  .chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .wchip {
-    display: inline-flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 6px 10px;
-    border-radius: 12px;
-    background: var(--surface-2);
-    line-height: 1.2;
-  }
-  .wchip .zh {
-    font-size: 1.4rem;
-  }
-  .grammar {
-    margin: 0;
-    padding-left: 20px;
+  /* Lernziel: was man in der Lektion lernt (Wörter und Grammatik stehen im Lehrplan unter Optionen) */
+  .goal {
+    margin: 6px 0 0;
+    line-height: 1.45;
   }
   .pop-parts {
     display: flex;
     align-items: center;
     gap: 10px;
     flex-wrap: wrap;
-    margin: 12px 0 4px;
+    margin: 14px 0 0;
   }
   .segments {
     display: inline-flex;

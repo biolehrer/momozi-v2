@@ -49,7 +49,8 @@ Ein Vermerk von Claude allein (`"by": "Claude"`) heißt **Entwurf**: geprüft, a
 
 - Die Reihenfolge in der Datei ist die Reihenfolge im Pfad; Lektionsnummern leitet die App ab.
 - Der Lehrplan zum Nachlesen (Optionen → Lehrplan, `src/lib/syllabus.ts`) entsteht aus denselben Daten: Einheiten, Lektionen mit `goal` und `scene`, neue Wörter und Grammatikpunkte mit ihrer Kurzfassung (`summary`). Er zeigt nur, was auch im Pfad steht, also nur geprüfte Lektionen.
-- `scene` (optional): ein kurzer Satz, höchstens 100 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie klein im Lektionsfenster unter dem Titel. Figuren und ausführliche Szenenbeschreibungen als Vorlage für neue Sätze: `docs/figuren-und-szenen.md`.
+- `goal`: ein Satz, höchstens 130 Zeichen: was man nach der Lektion kann („Du kannst …“, bei Wiederholungen „Du festigst …“). Pflicht für jede Lektion; die App zeigt es im kleinen Lektionsfenster des Pfads unter dem Titel, zusammen mit den geschafften Teilen und dem Start-Knopf, und im Lehrplan.
+- `scene` (optional): ein kurzer Satz, höchstens 100 Zeichen. Die Alltagsszene, in der die Sätze der Lektion spielen; die App zeigt sie im Lehrplan (Optionen → Lehrplan). Figuren und ausführliche Szenenbeschreibungen als Vorlage für neue Sätze: `docs/figuren-und-szenen.md`.
 - `kind`: `neu` (neue Wörter, Grammatik und Sätze), `wiederholung` oder `test`. Wiederholung und Test haben keine neuen Inhalte, nur `review`; die Wörter holt die App aus den bisherigen Lektionen der Einheit (Wiederholung) oder der ganzen Stufe (Test).
 - `words`: neue Wörter aus der HSK-Stufe der Lektion. `extra`: neue Wörter aus anderen Stufen (vorgezogen) oder aus `extra-words.json`, mit Grenzen (Abschnitt „Zusatzwortschatz“). Beide gelten ab dieser Lektion als bekannt.
 - `sentences`: Lernsätze (vorgestellt und geübt). `practice`: Übungssätze (nur geübt). `review`: früher eingeführte Sätze, die wiederkommen.

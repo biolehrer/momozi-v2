@@ -121,6 +121,7 @@ function course(): Course {
             {
               id: 'h1-l01',
               title: 'Hallo',
+              goal: 'Du kannst Menschen begrüßen.',
               kind: 'neu',
               words: ['你好|ni3 hao3', '你|ni3', '好|hao3', '我|wo3', '是|shi4', '老师|lao3 shi1'],
               extra: ['保罗|bao3 luo2'],
@@ -135,6 +136,7 @@ function course(): Course {
             {
               id: 'h1-l02',
               title: 'Nicht',
+              goal: 'Du kannst verneinen.',
               kind: 'neu',
               words: ['不|bu4', '吗|ma5'],
               extra: ['姓|xing4'],
@@ -144,7 +146,7 @@ function course(): Course {
               review: ['s2'],
               reviewed: R,
             },
-            { id: 'h1-l03', title: 'Wiederholung', kind: 'wiederholung', words: [], grammar: [], sentences: [], practice: [], review: ['s1', 's4'], reviewed: R },
+            { id: 'h1-l03', title: 'Wiederholung', goal: 'Du festigst die erste Einheit.', kind: 'wiederholung', words: [], grammar: [], sentences: [], practice: [], review: ['s1', 's4'], reviewed: R },
           ],
         },
       ],
@@ -254,6 +256,20 @@ describe('checkCourse', () => {
     expect(run(c).problems).toEqual([])
     lesson(c, 0).scene = 'ä'.repeat(101)
     expectProblem(c, 'scene ist länger als 100 Zeichen')
+  })
+
+  it('Lernziel: Pflicht, deutscher Text, höchstens 130 Zeichen', () => {
+    let c = course()
+    delete lesson(c, 0).goal
+    expectProblem(c, 'goal fehlt')
+    c = course()
+    lesson(c, 0).goal = 'Du kannst grüßen. '
+    expectProblem(c, 'goal: Leerzeichen am Anfang oder Ende')
+    c = course()
+    lesson(c, 0).goal = 'ä'.repeat(130)
+    expect(run(c).problems).toEqual([])
+    lesson(c, 0).goal = 'ä'.repeat(131)
+    expectProblem(c, 'goal ist länger als 130 Zeichen')
   })
 
   it('Sätze: Zerlegung, Zeichen, weitere Wortstellungen, Doppelte', () => {
