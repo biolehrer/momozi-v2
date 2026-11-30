@@ -6,7 +6,10 @@
   // steht das?“ die Zeile im Text), Lücke in einer Zeile, Zeilen in die richtige Reihenfolge bringen, Wortpaare. Von
   // jeder Aufgabe führt „Zurück zum Text“ zum Nachschlagen und wieder zurück, ohne dass Antworten verloren gehen
   // (lib/story.ts).
-  // Die Geschichte ist Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Vorerst nur zum
+  // Die Geschichte ist Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Beim ersten
+  // Lesen läuft das Gespräch wie ein Chat ab: Nachricht für Nachricht, „Weiter“ bringt die nächste, vor einer Nachricht
+  // des Gegenübers zeigt eine Tipp-Anzeige kurz „…“, die eigenen gleiten von rechts herein; „Alles zeigen“ springt ans
+  // Ende. Wer später zum Text zurückkehrt (Nachschlagen, Nachlesen), sieht alles auf einmal. Vorerst nur zum
   // Lesen, ohne Aussprache (Aufnahmen je Sprecher kommen später). Pinyin über den Zeichen nach der Pinyin-Stufe wie in
   // den Übungen (lib/pinyin-mode.ts, umstellbar über das Zahnrad). Beim Lesen keine Übersetzung ganzer Sätze: Antippen
   // eines Wortes deckt erst sein fehlendes Pinyin auf, dann seine Bedeutung, gesammelt unter dem Text (wordTap).
@@ -17,7 +20,8 @@
   // Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung
   // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts kommen erst
   // mit ihrer Aufnahme.
-  import { tick } from 'svelte'
+  import { onDestroy, tick } from 'svelte'
+  import { fly } from 'svelte/transition'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
   import QuickMenu from '../components/QuickMenu.svelte'
@@ -95,6 +99,15 @@
   )
   /** Lernkartei: Wörter verfehlter Lücken und falsch zugeordneter Paare */
   const missedItems: ItemId[] = []
+  /**
+   * Gespräch beim ersten Lesen: so viele Nachrichten sind schon da; typing: die Tipp-Anzeige vor der nächsten.
+   * Danach (Aufgaben, Nachlesen) stehen immer alle da.
+   */
+  let revealed = $state(0)
+  let typing = $state(false)
+  let typingTimer: ReturnType<typeof setTimeout> | undefined
+  onDestroy(() => clearTimeout(typingTimer))
+  const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
   /** Startkarte, Text oder Aufgabe */
   let view = $state<'intro' | 'text' | 'question'>('intro')
   /** die Aufgabe, bei der man ist, auch während man im Text nachschlägt; -1: beim ersten Lesen */
@@ -111,6 +124,7 @@
   let flash = $state('')
   let flashTimer: ReturnType<typeof setTimeout> | undefined
   const helpsLeft = $derived(WORD_HELPS - helped.length)
+  let helpPulse = $state(false)
   /** nach den Fragen: den Text mit Übersetzung nachlesen */
   let reviewing = $state(false)
   /** Hilfe je Zeile beim Nachlesen: aufgedecktes Pinyin, dazu die Übersetzung */
@@ -170,7 +184,13 @@
     const tap = wordTap(key, showsPinyin(pinyin, key) || peeked.includes(key), helped)
     spent = tap === 'aus'
     if (tap === 'pinyin') peeked.push(key)
-    if (tap === 'bedeutung') helped.push(key)
+    if (tap === 'bedeutung') {
+      helped.push(key)
+      // der Zähler der Worthilfen zuckt kurz, damit man sieht, dass eine verbraucht ist
+      helpPulse = false
+      await tick()
+      helpPulse = true
+    }
     if (tap !== 'bedeutung' && tap !== 'wieder') return
     flash = key
     clearTimeout(flashTimer)
@@ -190,11 +210,42 @@
     questionHead?.focus()
   }
 
-  /** zum Text, zum ersten Lesen oder Nachschlagen */
+  /** zum Text, zum ersten Lesen oder Nachschlagen; ein Gespräch beginnt beim ersten Mal mit seiner ersten Nachricht */
   async function showText() {
     view = 'text'
     await tick()
     window.scrollTo({ top: 0 })
+    if (playing && !revealed) revealNext()
+  }
+
+  /**
+   * Nächste Nachricht des Gesprächs: Vor einer des Gegenübers erst die Tipp-Anzeige, je nach Länge 0,5 bis 1 s; ein
+   * Tipp währenddessen zeigt sie gleich. Eigene Nachrichten (und alle bei „Bewegung reduzieren“) kommen sofort.
+   */
+  function revealNext() {
+    if (!text || revealed >= text.lines.length) return
+    clearTimeout(typingTimer)
+    const line = text.lines[revealed]
+    const own = !!line.who && sides.get(line.who) === 'right'
+    if (typing || own || still()) return showNext()
+    typing = true
+    typingTimer = setTimeout(showNext, Math.min(1000, 450 + 60 * line.words.length))
+  }
+
+  async function showNext() {
+    typing = false
+    if (!text || revealed >= text.lines.length) return
+    const line = text.lines[revealed]
+    revealed++
+    await tick()
+    document.getElementById(`line-${line.id}`)?.scrollIntoView({ block: 'nearest', behavior: still() ? 'auto' : 'smooth' })
+  }
+
+  /** „Alles zeigen“: das ganze Gespräch auf einmal */
+  function revealAll() {
+    clearTimeout(typingTimer)
+    typing = false
+    revealed = text?.lines.length ?? 0
   }
 
   /** „Wo steht das?“: zum Text, die Zeile mittig und markiert */
@@ -319,6 +370,12 @@
   }
 
   const asking = $derived(view === 'question' && current >= 0 && current < tasks.length)
+  /** Gespräch läuft noch Nachricht für Nachricht ab (erstes Lesen, noch nicht alles da) */
+  const playing = $derived(chat && !!text && !reviewing && current < 0 && revealed < text.lines.length)
+  /** Zeilen, die zu sehen sind */
+  const visible = $derived(!text ? [] : chat && !reviewing && current < 0 ? text.lines.slice(0, revealed) : text.lines)
+  /** die Nachricht, für die gerade die Tipp-Anzeige steht */
+  const upcoming = $derived(typing ? text?.lines[revealed] : undefined)
   /** die Aufgabe, bei der man ist, gerade falsch beantwortet (bis zum nächsten Versuch; Reihenfolge: nach dem Wackeln) */
   const wrongNow = $derived.by(() => {
     if (!asking) return false
@@ -347,7 +404,8 @@
         showText()
       } else if (view === 'text' && !(e.target instanceof HTMLButtonElement)) {
         e.preventDefault()
-        toQuestions()
+        if (playing) revealNext()
+        else toQuestions()
       } else if (asking && answers[current].solved && performance.now() - solvedAt > 150) {
         e.preventDefault()
         next()
@@ -525,7 +583,7 @@
           <!-- nur der Titel; Szene und Rolle stehen auf der Startkarte davor -->
           <h1>{text.title}</h1>
           {#if !reviewing}
-            <span class="helps" class:spent={!helpsLeft} role="status">
+            <span class="helps" class:spent={!helpsLeft} class:pulse={helpPulse} role="status" onanimationend={() => (helpPulse = false)}>
               {helpsLeft ? `Noch ${helpsLeft} ${helpsLeft === 1 ? 'Worthilfe' : 'Worthilfen'}` : 'Keine Worthilfe mehr'}
             </span>
           {/if}
@@ -538,8 +596,8 @@
         {/if}
       </header>
 
-      <ol class="lines" class:chat>
-        {#each text.lines as line, i (line.id)}
+      <ol class="lines" class:chat aria-live={chat && current < 0 && !reviewing ? 'polite' : undefined}>
+        {#each visible as line, i (line.id)}
           {@const h = helpOf(line)}
           <!-- turn: jemand anderes spricht als in der Zeile davor (etwas mehr Abstand) -->
           <li
@@ -548,6 +606,7 @@
             class:right={!!line.who && sides.get(line.who) === 'right'}
             class:turn={i > 0 && text.lines[i - 1].who !== line.who}
             class:pointed={pointed === line.id}
+            in:fly={{ x: !!line.who && sides.get(line.who) === 'right' ? 28 : 0, y: !!line.who && sides.get(line.who) === 'right' ? 0 : 8, duration: 220 }}
           >
             {#if line.who && named.has(line.id)}<span class="who">{speaker(line.who)}</span>{/if}
             <div class="bubble">
@@ -582,6 +641,16 @@
             </div>
           </li>
         {/each}
+        {#if upcoming}
+          <!-- Tipp-Anzeige: das Gegenüber schreibt gleich -->
+          {@const right = !!upcoming.who && sides.get(upcoming.who) === 'right'}
+          <li class="line typing-line" class:right class:turn={revealed > 0 && text.lines[revealed - 1].who !== upcoming.who}>
+            {#if upcoming.who && named.has(upcoming.id)}<span class="who">{speaker(upcoming.who)}</span>{/if}
+            <div class="bubble dots" role="img" aria-label="{upcoming.who ? speaker(upcoming.who) : ''} schreibt …">
+              <span></span><span></span><span></span>
+            </div>
+          </li>
+        {/if}
       </ol>
       {#if !reviewing && (helped.length || spent)}
         <!-- aufgedeckte Bedeutungen gesammelt unter dem Text, damit die Zeilen beieinander bleiben -->
@@ -621,6 +690,9 @@
         <button class="btn primary" onclick={backToResult}>Zurück zum Ergebnis <kbd class="key">↵</kbd></button>
       {:else if view === 'intro'}
         <button class="btn primary" onclick={showText}>Lesen <kbd class="key">↵</kbd></button>
+      {:else if view === 'text' && playing}
+        <button class="btn" onclick={revealAll}>Alles zeigen</button>
+        <button class="btn primary" onclick={revealNext}>Weiter <kbd class="key">↵</kbd></button>
       {:else if !asking}
         <button class="btn primary" disabled={saving} onclick={toQuestions}>
           {!tasks.length ? 'Fertig' : current < 0 ? `Weiter zu den ${tasksName}` : `Zurück zu ${taskName} ${current + 1}`}
@@ -895,6 +967,14 @@
     color: var(--muted);
     background: var(--surface-2);
   }
+  .helps.pulse {
+    animation: help-pulse 0.4s ease-out;
+  }
+  @keyframes help-pulse {
+    40% {
+      transform: scale(1.12);
+    }
+  }
   .de {
     padding: 2px 10px 8px;
     display: flex;
@@ -944,6 +1024,36 @@
   }
   .chat .line-text {
     padding: 8px 14px;
+  }
+  /* neue Nachricht nicht hinter dem Knopf unten */
+  .chat .line {
+    scroll-margin-bottom: calc(130px + var(--safe-bottom));
+  }
+  /* Tipp-Anzeige: drei Punkte, die nacheinander aufleuchten */
+  .chat .dots {
+    display: inline-flex;
+    gap: 5px;
+    padding: 14px 16px;
+  }
+  .dots span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--muted);
+    opacity: 0.35;
+    animation: dot 1s infinite ease-in-out;
+  }
+  .dots span:nth-child(2) {
+    animation-delay: 0.15s;
+  }
+  .dots span:nth-child(3) {
+    animation-delay: 0.3s;
+  }
+  @keyframes dot {
+    30% {
+      opacity: 1;
+      transform: translateY(-2px);
+    }
   }
   /* Frage: ein Bildschirm je Frage */
   .question {
