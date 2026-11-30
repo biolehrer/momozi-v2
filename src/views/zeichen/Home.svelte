@@ -52,15 +52,12 @@
     return () => (stale = true)
   })
 
-  // Erstes Öffnen: Momo erklärt kurz, was man hier tut (lib/momo/hints.ts), sobald der Lernstand steht; die Karte
-  // bleibt scharf. Höchstens einmal, solange die Seite offen ist (auch mit „Momo jedes Mal zeigen“).
+  // Erstes Öffnen: Momo erklärt kurz, was man hier tut (lib/momo/hints.ts), sobald der Lernstand steht; nichts bleibt
+  // scharf. Höchstens einmal, solange die Seite offen ist (auch mit „Momo jedes Mal zeigen“).
   let momoShown = false
   $effect(() => {
     if (!ov || momoShown || !momoWants('zeichenueben')) return
-    return queueMomo(['zeichenueben'], {
-      spot: () => document.querySelector('.home .stand'),
-      onshow: () => (momoShown = true),
-    })
+    return queueMomo(['zeichenueben'], { onshow: () => (momoShown = true) })
   })
 
   const todo = $derived(ov ? ov.due + ov.newToday : 0)
