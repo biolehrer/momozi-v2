@@ -1,6 +1,7 @@
 // Eine Übungsrunde zusammenstellen: Lektion aus dem Pfad oder freie Wiederholung aus der Lernkartei.
 // Hier entscheidet sich, welche Wörter und Sätze als Ablenker taugen (nur bis dahin Gelerntes zuerst) und was aus
-// der Lernkartei mit in die Lektion kommt. Reine Rechenlogik ohne Svelte-Zustand.
+// der Lernkartei mit in die Lektion kommt. Runden der Lektionsseite tragen zu jeder Hörübung ihre stille Fassung für
+// „Gerade nicht hören“ (withSilent in plan.ts), der Abschlusstest nicht. Reine Rechenlogik ohne Svelte-Zustand.
 import {
   introducedSentencesOf,
   knownBefore,
@@ -31,6 +32,7 @@ import {
   planPractice,
   planReview,
   planTraining,
+  withSilent,
   type PlanContext,
   type ReviewSet,
 } from './plan.ts'
@@ -175,22 +177,29 @@ export function planForLesson(
     const pool = lesson.kind === 'neu' ? introducedSentencesOf(lesson) : lesson.review
     const chosen = shuffle(pool, rng).slice(0, MIX_SENTENCES)
     const words = lesson.kind === 'neu' ? [...shuffle(newWordsOf(lesson), rng), ...wordsOfSentences(c, chosen)] : [...shuffle(wordsOfSentences(c, chosen), rng), ...shuffle(scopeWords(), rng)]
-    return planReview({ sentences: chosen, words }, ctx)
+    return withSilent(planReview({ sentences: chosen, words }, ctx), ctx)
   }
 
   if (lesson.kind !== 'neu') {
     // Teil einer Wiederholung oder eines Tests: seine Sätze verstehen und bauen, dazu ihre Wörter
-    if (multi) return planReview({ sentences: shuffle(part.review, rng), words: [...shuffle(wordsOfSentences(c, part.review), rng), ...shuffle(scopeWords(), rng)] }, ctx)
+    if (multi)
+      return withSilent(
+        planReview({ sentences: shuffle(part.review, rng), words: [...shuffle(wordsOfSentences(c, part.review), rng), ...shuffle(scopeWords(), rng)] }, ctx),
+        ctx,
+      )
     // ohne Teile: Sätze aus `review`, gemischt; gibt es mehr, als in eine Runde passen, bringt jeder Durchgang eine
     // andere Auswahl
-    return planPractice({ words: [], sentences: shuffle(lesson.review, rng) }, ctx, { words: shuffle(scopeWords(), rng), sentences: [] }, PRACTICE_LESSON_SIZE)
+    return withSilent(
+      planPractice({ words: [], sentences: shuffle(lesson.review, rng) }, ctx, { words: shuffle(scopeWords(), rng), sentences: [] }, PRACTICE_LESSON_SIZE),
+      ctx,
+    )
   }
 
   const earlierSet = new Set(earlier)
   const due = pickForReview(items, LESSON_REVIEW_WORDS + LESSON_REVIEW_SENTENCES + 6, now, false)
   const review = splitItems(due, (id) => (isWord(id) ? before.has(id.slice(2)) : earlierSet.has(id.slice(2))))
   const previous = parts.slice(0, at)
-  return planLesson(
+  const plan = planLesson(
     part,
     ctx,
     { words: review.words.slice(0, LESSON_REVIEW_WORDS), sentences: review.sentences.slice(0, LESSON_REVIEW_SENTENCES) },
@@ -201,6 +210,7 @@ export function planForLesson(
       earlier: { sentences: [...previous].reverse().flatMap((p) => shuffle(introducedSentencesOf(p), rng)), words: shuffle(previous.flatMap(newWordsOf), rng) },
     },
   )
+  return withSilent(plan, ctx)
 }
 
 /**
@@ -217,7 +227,7 @@ export function planForTraining(c: CourseIndex, lessons: readonly PathLesson[], 
   const pool = [...new Set([...sentences, ...[...sentencesBefore(c.path, reached)].reverse()])]
   const ctx = context(c, knownBefore(c.path, reached), words, pool, last.level, audio, rng)
   const grammar = lessons.flatMap((l) => sentencesByGrammar(l, (id) => c.grammar.get(id)?.examples).groups.map((g) => g.sentences))
-  return planTraining({ grammar: grammar.filter((g) => g.length), sentences, words }, ctx)
+  return withSilent(planTraining({ grammar: grammar.filter((g) => g.length), sentences, words }, ctx), ctx)
 }
 
 /**
@@ -231,7 +241,8 @@ export function planForReview(c: CourseIndex, reached: number, items: readonly M
   const known = new Set([...knownBefore(c.path, reached), ...usable.filter((i) => isWord(i.id)).map((i) => i.id.slice(2))])
   const sentences = [...new Set([...sentencesBefore(c.path, reached), ...usable.filter((i) => isSentence(i.id)).map((i) => i.id.slice(2))])]
   const level = c.path[Math.min(reached, c.path.length - 1)]?.level ?? 1
-  return planPractice(set, context(c, known, set.words, sentences.reverse(), level, audio, rng), undefined, REVIEW_SIZE)
+  const ctx = context(c, known, set.words, sentences.reverse(), level, audio, rng)
+  return withSilent(planPractice(set, ctx, undefined, REVIEW_SIZE), ctx)
 }
 
 /** Einstufungstest: die Übungen und aus welcher übersprungenen Einheit jedes abgefragte Wort und jeder Satz stammt */
@@ -277,7 +288,7 @@ export function planForPlacement(c: CourseIndex, units: readonly SkippedUnit[], 
   const planned = planPlacement(groups, ctx)
   const unitOf = new Map<ItemId, string>()
   planned.forEach((exercises, i) => exercises.flatMap(itemsOf).forEach((id) => unitOf.set(id, units[i].id)))
-  return { plan: planned.flat(), unitOf }
+  return { plan: withSilent(planned.flat(), ctx), unitOf }
 }
 
 /** Abschlusstest: die Aufgaben eines Versuchs und sein Lesetext */

@@ -6,6 +6,7 @@
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import { playKey } from '../../lib/audio.svelte'
+  import { tapSounds } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { wordItem } from '../../lib/memory'
@@ -56,7 +57,7 @@
   function pickLeft(k: string) {
     if (matched.includes(k)) return
     selL = selL === k ? null : k
-    if (selL) playKey(k)
+    if (selL && tapSounds()) playKey(k)
     check()
   }
   function pickRight(k: string) {

@@ -10,6 +10,8 @@
   // (Fehler kommen später noch einmal, der Balken hat ein festes Ziel), lib/progress.svelte.ts speichert am Ende.
   // Wer mittendrin abbricht, verliert nur diese Runde.
   // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind.
+  // „Gerade nicht hören“ im Zahnrad (lib/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
+  // stille Fassung (withSilent in lib/lesson/plan.ts), auch die, die gerade dasteht, solange sie unbeantwortet ist.
   import { onDestroy, onMount, untrack } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
@@ -31,7 +33,8 @@
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
   import { insertKind, lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
-  import type { Exercise } from '../lib/lesson/exercises'
+  import { autoplayOn, hearing } from '../lib/hearing.svelte'
+  import { shownExercise, type Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
@@ -78,6 +81,10 @@
   let session = $state.raw<Session | null>(null)
   /** die Übung, die gerade zu sehen ist (bleibt bei der Rückmeldung stehen, während die Runde schon weiterzählt) */
   let shown = $state.raw<SessionEntry | null>(null)
+  /** was davon zu sehen ist: bei „Gerade nicht hören“ statt einer Hörübung ihre stille Fassung */
+  let current = $state.raw<Exercise | null>(null)
+  /** zählt, wenn der Schalter die Übung tauscht, die gerade dasteht (zeichnet sie neu) */
+  let swap = $state(0)
   let step = $state(0)
   let feedback = $state<{ correct: boolean; note?: string; explain?: boolean; marks?: number[] } | null>(null)
   /** Sätze, deren wörtliche Übersetzung und Hinweis schon in einer Rückmeldung standen (je Runde einmal) */
@@ -119,6 +126,7 @@
   }
 
   onMount(async () => {
+    hearing.paused = false
     // Hörübungen nur, wenn die Aussprache geladen ist und automatisch spielen darf (sonst: Bus und Bahn)
     await waitForAudio(4000)
     const check = {
@@ -141,11 +149,31 @@
       speakingNow() && !isPlacement ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
     // Einstufungstest: Fehler kommen nicht noch einmal, gewertet wird ohnehin nur der erste Versuch
     session = isPlacement ? startSession(plan, 0) : startSession(plan)
-    shown = currentEntry(session) ?? null
+    show(currentEntry(session))
     preloadAhead()
   })
 
-  onDestroy(stopAudio)
+  onDestroy(() => {
+    stopAudio()
+    hearing.paused = false
+  })
+
+  /** die nächste Übung zeigen */
+  function show(entry: SessionEntry | undefined) {
+    shown = entry ?? null
+    current = entry ? shownExercise(entry.ex, hearing.paused) : null
+  }
+
+  /** „Gerade nicht hören“ an oder aus; die Übung, die gerade dasteht, wechselt mit, solange sie unbeantwortet ist */
+  function setHearingPaused(paused: boolean) {
+    hearing.paused = paused
+    if (paused) stopAudio()
+    if (!shown || feedback) return
+    const ex = shownExercise(shown.ex, paused)
+    if (ex === current) return
+    current = ex
+    swap++
+  }
 
   /** Aussprache der nächsten Übungen vorab laden */
   function preloadAhead() {
@@ -168,7 +196,7 @@
       void finish()
       return
     }
-    shown = currentEntry(session) ?? null
+    show(currentEntry(session))
     step++
     preloadAhead()
   }
@@ -194,8 +222,8 @@
   }
 
   function result(correct: boolean, detail: { wrongItems?: string[]; note?: string; marks?: number[] } = {}) {
-    if (!session || !shown) return
-    const ex = shown.ex
+    if (!session || !shown || !current) return
+    const ex = current
     session = answer(session, correct, detail.wrongItems ?? [])
     // Lernsätze werden nicht vorgestellt: wörtliche Übersetzung und Hinweis stehen beim ersten Mal in der Rückmeldung
     const s = 'id' in ex && ex.kind !== 'grammar' ? data.sentences.get(ex.id) : undefined
@@ -204,7 +232,7 @@
     feedback = { correct, note: detail.note, explain, marks: detail.marks }
     feedbackAt = performance.now()
     // Lösung anhören: der ganze Satz nach dem Bauen und nach der Lücke, das Wort, wenn es gesucht war
-    if (!app.settings.autoplay) return
+    if (!autoplayOn()) return
     if (ex.kind === 'build' || ex.kind === 'gap') {
       const s = data.sentences.get(ex.id)
       if (s) playSentence(s)
@@ -339,7 +367,7 @@
    */
   let momoShown = false
   $effect(() => {
-    const ex = shown?.ex
+    const ex = current
     if (!ex || feedback || finished || placed || isPlacement || momoShown) return
     const later = untrack(() => session?.queue.slice(1).map((e) => e.ex) ?? [])
     const ids = roundHints(
@@ -388,7 +416,7 @@
       >
         <span style="width: {100 * (session ? progressOf(session) : 0)}%"></span>
       </div>
-      <QuickMenu bind:open={menuOpen} />
+      <QuickMenu bind:open={menuOpen} hearingPaused={hearing.paused} onhearing={setHearingPaused} />
     {/if}
   </div>
 
@@ -419,7 +447,7 @@
       </div>
     {:else if !session}
       <p class="muted center loading">{training || unitTraining ? 'Training' : isPlacement ? 'Einstufungstest' : 'Lektion'} wird vorbereitet …</p>
-    {:else if !shown}
+    {:else if !shown || !current}
       <div class="empty">
         <p>
           {isReview
@@ -433,8 +461,8 @@
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else}
-      {#key step}
-        {@const ex = shown.ex}
+      {#key `${step}:${swap}`}
+        {@const ex = current}
         <div class="card-in">
           {#if ex.kind === 'word-intro'}
             <WordIntro key={ex.key} lessonLevel={lesson?.level} onnext={seen} />
@@ -458,8 +486,8 @@
     {/if}
   </div>
 
-  {#if feedback && shown}
-    {@const ex = shown.ex}
+  {#if feedback && current}
+    {@const ex = current}
     {@const w = asWord(ex)}
     {@const s = asSentence(ex)}
     <div class="feedback" class:good={feedback.correct} class:bad={!feedback.correct} role="status">
