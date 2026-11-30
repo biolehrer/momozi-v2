@@ -9,6 +9,7 @@ import path from 'node:path'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
+import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkPlans, type CourseFiles } from './content/plan-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkStrokes } from './content/stroke-rules.ts'
@@ -148,6 +149,11 @@ function courseWords(): Map<string, Word> {
 const TONES = 'content/toene.json'
 if (files.includes(TONES)) section('Töne', () => checkTones(TONES, readJson(TONES), courseWords(), today))
 
+// Bereich „Pinyin üben“ (Typen: src/lib/pinyin-course.ts, Regeln: scripts/content/pinyin-rules.ts): Etappen mit
+// Aussprachehilfen und Hörübungen; alle Silben aus der Silbentabelle (src/lib/pinyin-table.ts)
+const PINYIN = 'content/pinyin.json'
+if (files.includes(PINYIN)) section('Pinyin', () => checkPinyin(PINYIN, readJson(PINYIN), today))
+
 // Momos Hinweise (Auslöser und Typen: src/lib/momo/hints.ts, Regeln: scripts/content/momo-rules.ts). Chinesisch darin
 // aus den HSK-Listen und Zusatzwörtern; {lektion:…} nur mit Grammatikpunkten, die eine Lektion einführt.
 const MOMO = 'content/momo.json'
@@ -204,6 +210,7 @@ section('Abdeckung', () => ({
     /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts|exam)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
+    /^content\/pinyin\.json$/,
     /^content\/momo\.json$/,
     /^public\/data\/speech\/silben\.json$/,
   ]),

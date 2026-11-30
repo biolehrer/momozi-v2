@@ -1,8 +1,18 @@
-// Wischen zwischen den Reitern von „Zeichen üben“ (Zeichnen ↔ Decks), ohne Svelte-Zustand (Tests: swipe.test.ts).
-// Ein Wisch zählt nur, wenn er deutlich waagerecht und zügig ist; senkrechtes Scrollen bleibt unberührt.
+// Wischen zwischen den Reitern von „Zeichen üben“ (Zeichnen ↔ Decks) und „Pinyin üben“ (Lernen ↔ Tabelle), ohne
+// Svelte-Zustand (Tests: swipe.test.ts). Ein Wisch zählt nur, wenn er deutlich waagerecht und zügig ist; senkrechtes
+// Scrollen bleibt unberührt. Gewechselt wird nur innerhalb eines Bereichs.
 
 /** Reiter in ihrer Reihenfolge von links nach rechts (wie in ZeichenNav.svelte) */
 export const SWIPE_TABS = ['/zeichen', '/zeichen/decks'] as const
+/** Reiter von „Pinyin üben“ (wie in views/pinyin/PinyinNav.svelte) */
+export const PINYIN_TABS = ['/pinyin', '/pinyin/tabelle'] as const
+
+const GROUPS: readonly (readonly string[])[] = [SWIPE_TABS, PINYIN_TABS]
+
+/** Reiter des Bereichs, zu dem `path` gehört */
+export function tabGroup(path: string): readonly string[] | undefined {
+  return GROUPS.find((g) => g.includes(path))
+}
 
 /** so weit muss der Finger mindestens waagerecht wandern (px) */
 export const SWIPE_MIN = 60
@@ -13,9 +23,9 @@ const MAX_MS = 700
 /** am Rand beginnende Wische gehören dem System (Zurück-Geste in Safari) */
 export const EDGE = 24
 
-/** Stelle des Reiters im Wischen, -1: kein Reiter */
+/** Stelle des Reiters in seinem Bereich, -1: kein Reiter */
 export function tabIndex(path: string): number {
-  return (SWIPE_TABS as readonly string[]).indexOf(path)
+  return tabGroup(path)?.indexOf(path) ?? -1
 }
 
 /**
@@ -23,8 +33,9 @@ export function tabIndex(path: string): number {
  * Nachbar in diese Richtung.
  */
 export function swipeTarget(path: string, dx: number, dy: number, ms: number): string | null {
-  const i = tabIndex(path)
-  if (i < 0) return null
+  const group = tabGroup(path)
+  if (!group) return null
   if (Math.abs(dx) < SWIPE_MIN || Math.abs(dx) < STEEPNESS * Math.abs(dy) || ms > MAX_MS) return null
-  return SWIPE_TABS[dx < 0 ? i + 1 : i - 1] ?? null
+  const i = group.indexOf(path)
+  return group[dx < 0 ? i + 1 : i - 1] ?? null
 }

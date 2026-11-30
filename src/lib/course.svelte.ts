@@ -1,8 +1,8 @@
 // Lerninhalte laden: Lektionen, Sätze und Grammatik (content/hskN/*.json – beim Build als eigene kleine Dateien
 // gebündelt und vom Service Worker offline gespeichert), dazu die HSK-Wortlisten und die Zusatzwörter.
-// In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und der Bereich Töne (content/toene.json) nur
-// mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast (buildNodes), die drei mit Text nur mit
-// geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
+// In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und die Bereiche Töne (content/toene.json) und
+// Pinyin (content/pinyin.json) nur mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
+// (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
 // Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts).
 import {
   buildNodes,
@@ -26,6 +26,7 @@ import {
 } from './content'
 import { loadWordList } from './data'
 import type { CourseIndex } from './lesson/setup'
+import type { PinyinFile } from './pinyin-course'
 import type { ToneFile } from './tones'
 import { wordKey, type Word, type WordListInfo } from './types'
 import { zhReader, type ZhReader } from './zh-text'
@@ -39,6 +40,8 @@ export interface Course extends CourseIndex {
   wordLevel: ReadonlyMap<string, number>
   /** Bereich „Töne“ unter Zeichen */
   tones: ToneFile | null
+  /** Bereich „Pinyin üben“ (content/pinyin.json), nur mit Prüfvermerk */
+  pinyin: PinyinFile | null
   /** Training, Geschichte, Gespräch, Podcast und Zeichen-Knoten im Pfad */
   nodes: PathNodeEntry[]
   /** Lektionen und Knoten in Pfad-Reihenfolge */
@@ -103,6 +106,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     }
   }
   const tones = await content<ToneFile>('/content/toene.json')
+  const pinyin = await content<PinyinFile>('/content/pinyin.json')
 
   const lessonFiles: LessonFile[] = []
   const sentences = new Map<string, Sentence>()
@@ -150,5 +154,6 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     wordLevel,
     levels: lists.map((l) => l.level).sort((a, b) => a - b),
     tones: tones && isReviewed(tones.reviewed) ? tones : null,
+    pinyin: pinyin && isReviewed(pinyin.reviewed) ? pinyin : null,
   }
 }

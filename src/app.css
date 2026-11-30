@@ -1246,17 +1246,21 @@ kbd.key,
   }
 }
 
-/* Folienwechsel zwischen den Reitern Zeichnen und Decks unter „Zeichen üben“ (lib/zeichen/slide.ts): Seite und
+/* Folienwechsel zwischen den Reitern Zeichnen und Decks unter „Zeichen üben“ und Lernen und Tabelle unter „Pinyin
+   üben“ (lib/zeichen/slide.ts; es ist immer nur einer der beiden Bereiche zu sehen): Seite und
    Knopfleiste schieben sich gemeinsam zur Seite, die neue federt am Ende leicht nach. Kopfzeile und Tab-Leiste bekommen
    nur eigene Namen, damit sie über der wandernden Seite liegen und stehen bleiben. Alles nur, solange data-slide gesetzt
    ist; der Rest der Seite wechselt sofort. */
-:root[data-slide] .zeichen-area > .page {
+:root[data-slide] .zeichen-area > .page,
+:root[data-slide] .pinyin-area > .page {
   view-transition-name: zeichen-page;
 }
-:root[data-slide] .zeichen-area > .dock {
+:root[data-slide] .zeichen-area > .dock,
+:root[data-slide] .pinyin-area > .dock {
   view-transition-name: zeichen-dock;
 }
-:root[data-slide] .zeichen-head {
+:root[data-slide] .zeichen-head,
+:root[data-slide] .pinyin-head {
   view-transition-name: zeichen-head;
 }
 :root[data-slide] .tabbar {

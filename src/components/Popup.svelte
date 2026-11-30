@@ -23,7 +23,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="backdrop" class:sheet role="presentation" onclick={onclose}></div>
+<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose}></div>
 <div class="popup" class:sheet role="dialog" aria-modal="true" aria-label={title}>
   <div class="head">
     <h2 class="ellipsis">{title}</h2>

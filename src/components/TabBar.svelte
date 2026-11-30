@@ -16,8 +16,9 @@
 
   function isCurrent(path: string) {
     if (path === '/einstellungen') return ['/einstellungen', '/lizenzen', '/lehrplan'].includes(route.path)
-    // „Zeichen üben“ mit allen Unterseiten (#/zeichen/…) gehört zu „Üben“
-    if (path === '/ueben') return ['/ueben', '/toene', '/sprechen'].includes(route.path) || route.path.startsWith('/zeichen')
+    // „Zeichen üben“ und „Pinyin üben“ mit allen Unterseiten (#/zeichen/…, #/pinyin/…) gehören zu „Üben“
+    if (path === '/ueben')
+      return ['/ueben', '/toene', '/sprechen'].includes(route.path) || route.path.startsWith('/zeichen') || route.path.startsWith('/pinyin')
     return route.path === path
   }
 </script>
