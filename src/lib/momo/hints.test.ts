@@ -29,6 +29,11 @@ describe('hintDue', () => {
     expect(hintDue('pinyin', new Set(['grammatik', 'pinyin']))).toBe(false)
   })
 
+  it('zeigt selbst aufgerufene Hinweise (Karte „Neu im Chinesischen?“) bei jedem Tipp, auch vor Momos Vorstellung', () => {
+    expect(hintDue('einstieg', new Set())).toBe(true)
+    expect(hintDue('einstieg', new Set(['einstieg', 'grammatik']))).toBe(true)
+  })
+
   it('zeigt zum Testen jeden Hinweis bei jedem Anlass', () => {
     expect(hintDue('grammatik', new Set(['grammatik']), true)).toBe(true)
     expect(hintDue('sprechen', new Set(), true)).toBe(true)

@@ -12,6 +12,9 @@
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut
 //   woerterbuch   Suche unter „Zeichen üben“: Schalter „Auch im Wörterbuch suchen“ zum ersten Mal eingeschaltet;
 //                 Treffer aus HanDeDict sind ungeprüft und haben keine Aussprache
+//   einstieg      auf Wunsch: Tipp auf die Karte „Neu im Chinesischen?“ oben im Lernpfad (nur bis 3 Lektionen
+//                 geschafft sind), jedes Mal: Zeichen, Pinyin zuerst lernen, Töne; auf der zweiten Seite bleibt der
+//                 Tab „Üben“ scharf
 // Bei den Hinweisen unter „Zeichen üben“ (zeichen, zeichenueben, woerterbuch) bleibt nichts scharf, der ganze
 // Hintergrund ist unscharf.
 // pinyin und sprechen kommen immer wieder vor; sie warten, bis Momo sich vorgestellt hat, und lassen den einmaligen
@@ -27,7 +30,18 @@ import type { Reviewed } from '../content.ts'
 import type { Exercise } from '../lesson/exercises.ts'
 import type { MomoPose } from './figure.ts'
 
-export const MOMO_HINTS = ['grammatik', 'lena', 'lesen', 'pruefung', 'pinyin', 'sprechen', 'zeichen', 'zeichenueben', 'woerterbuch'] as const
+export const MOMO_HINTS = [
+  'grammatik',
+  'lena',
+  'lesen',
+  'pruefung',
+  'pinyin',
+  'sprechen',
+  'zeichen',
+  'zeichenueben',
+  'woerterbuch',
+  'einstieg',
+] as const
 
 export type MomoHintId = (typeof MOMO_HINTS)[number]
 
@@ -39,6 +53,9 @@ export const INTRO_HINT: MomoHintId = 'grammatik'
  * und lassen einem einmaligen Moment in derselben Runde den Vortritt (roundHints).
  */
 export const RECURRING: ReadonlySet<MomoHintId> = new Set<MomoHintId>(['pinyin', 'sprechen'])
+
+/** Hinweise, die man selbst aufruft (Karte „Neu im Chinesischen?“): Sie kommen bei jedem Tipp, nicht nur einmal */
+export const ON_DEMAND: ReadonlySet<MomoHintId> = new Set<MomoHintId>(['einstieg'])
 
 /** Platzhalter in den Texten; `lektion` braucht eine Grammatik-ID, `stufe` nennt die Seite, die den Hinweis zeigt */
 export const PLACEHOLDERS = ['lektion', 'sprechpause', 'bestehen', 'stufe'] as const
@@ -73,10 +90,10 @@ export interface MomoFile {
 
 /**
  * Darf der Hinweis jetzt kommen? Noch nicht gezeigt, und Momo hat sich vorgestellt, wo das nötig ist; zum Testen
- * (`always`) bei jedem Anlass.
+ * (`always`) bei jedem Anlass. Selbst aufgerufene Hinweise (ON_DEMAND) kommen immer.
  */
 export function hintDue(id: MomoHintId, seen: ReadonlySet<string>, always = false): boolean {
-  return always || (!seen.has(id) && (!RECURRING.has(id) || seen.has(INTRO_HINT)))
+  return always || ON_DEMAND.has(id) || (!seen.has(id) && (!RECURRING.has(id) || seen.has(INTRO_HINT)))
 }
 
 /**

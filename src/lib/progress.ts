@@ -162,6 +162,16 @@ export function levelSummaries(
  * Stelle der nächsten offenen Lektion im Pfad (ab `from`, nach einem Sprung die erste Lektion der Zieleinheit); alle
  * geschafft: Länge des Pfads
  */
+/** so viele neue Lektionen lang steht oben im Lernpfad die Karte „Neu im Chinesischen?“ */
+export const BEGINNER_LESSONS = 3
+
+/** Anfangszeit: noch keine BEGINNER_LESSONS neuen Lektionen geschafft (Karte „Neu im Chinesischen?“) */
+export function beginnerPhase(path: readonly Pick<PathLesson, 'id' | 'kind'>[], done: ReadonlySet<string>): boolean {
+  let n = 0
+  for (const l of path) if (l.kind === 'neu' && done.has(l.id)) n++
+  return n < BEGINNER_LESSONS
+}
+
 export function nextLesson(path: readonly PathLesson[], done: ReadonlySet<string>, from = 0): number {
   const i = path.findIndex((l, k) => k >= from && !done.has(l.id))
   return i < 0 ? path.length : i

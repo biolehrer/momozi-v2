@@ -2,7 +2,7 @@
   // Momos Auftritt (Zustand: lib/momo/momo.svelte.ts): Der Bildschirm wird leicht unscharf, Momo springt von unten herein
   // und landet unten links, darüber seine Sprechblase. Beim Landen federn Ohren, Haarbüschel und Schwanz nach, bei
   // seinem ersten Hinweis winkt er, danach blinzelt er nur noch. Was er erklärt, bleibt scharf (Loch im Schleier mit
-  // hellem Ring, lib/momo/spot.ts). Ein Tipp irgendwo blättert weiter (lange Hinweise haben zwei Seiten) oder schließt,
+  // hellem Ring, lib/momo/spot.ts; je Seite, siehe measure). Ein Tipp irgendwo blättert weiter (lange Hinweise haben zwei Seiten) oder schließt,
   // ebenso Enter und Leertaste; Esc schließt. Solange er da ist, gehören Tasten und Tipps ihm, nicht der Übung darunter.
   // Mit „Bewegung reduzieren“ erscheint er ohne Sprung und Gesten (app.css schaltet Animationen ab).
   import { onMount, tick } from 'svelte'
@@ -18,7 +18,8 @@
   let next = $state<HTMLButtonElement | null>(null)
 
   function measure() {
-    const el = momo.open?.spot?.()
+    const o = momo.open
+    const el = o?.spot?.(o.page)
     const vw = window.innerWidth
     const vh = window.innerHeight
     const ring = el ? spotRect(el.getBoundingClientRect(), vw, vh) : null
@@ -39,6 +40,15 @@
       window.removeEventListener('keydown', onkey, true)
       if (before instanceof HTMLElement && before.isConnected) before.focus({ preventScroll: true })
     }
+  })
+
+  // neue Seite: Was scharf bleibt, kann sich ändern (Einstieg: auf der zweiten Seite der Tab „Üben“)
+  let measuredPage = 0
+  $effect(() => {
+    const p = open?.page ?? 0
+    if (p === measuredPage) return
+    measuredPage = p
+    measure()
   })
 
   /** Tasten gehören Momo: Enter und Leertaste blättern (auf dem Knopf über seinen Klick), Esc schließt, Tab bleibt hier */
