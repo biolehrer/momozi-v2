@@ -9,8 +9,12 @@
   // Die Geschichte ist Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Beim ersten
   // Lesen läuft das Gespräch wie ein Chat ab: Nachricht für Nachricht, „Weiter“ bringt die nächste, vor einer Nachricht
   // des Gegenübers zeigt eine Tipp-Anzeige kurz „…“, die eigenen gleiten von rechts herein; „Alles zeigen“ springt ans
-  // Ende. Wer später zum Text zurückkehrt (Nachschlagen, Nachlesen), sieht alles auf einmal. Vorerst nur zum
-  // Lesen, ohne Aussprache (Aufnahmen je Sprecher kommen später). Pinyin über den Zeichen nach der Pinyin-Stufe wie in
+  // Ende. Wer später zum Text zurückkehrt (Nachschlagen, Nachlesen), sieht alles auf einmal. Gespräche sind vertont,
+  // jede Zeile mit der Stimme ihres Sprechers (Audiodatenbank, Abschnitt sentences unter der Zeilen-ID): Neben jeder
+  // Sprechblase spielt ein Lautsprecher die Zeile, und beim ersten Lesen spielt jede neue Nachricht von selbst, wenn
+  // „Aussprache automatisch abspielen“ an ist und im Zahnrad nicht „Gerade nicht hören“ (gilt nur für dieses Gespräch).
+  // Ein „Alles abspielen“ gibt es bewusst nicht: Das erste Lesen spielt das Gespräch ohnehin Zeile für Zeile im eigenen
+  // Tempo vor. Geschichten bleiben ohne Vorlesen. Pinyin über den Zeichen nach der Pinyin-Stufe wie in
   // den Übungen (lib/pinyin-mode.ts, umstellbar über das Zahnrad). Beim Lesen keine Übersetzung ganzer Sätze: Antippen
   // eines Wortes deckt erst sein fehlendes Pinyin auf, dann seine Bedeutung, gesammelt unter dem Text (wordTap).
   // Bedeutungen gibt es höchstens drei je Text (WORD_HELPS, Zähler über dem Text); jede zählt als Fehler und bringt ihr
@@ -20,7 +24,7 @@
   // Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung
   // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts kommen erst
   // mit ihrer Aufnahme.
-  import { onDestroy, tick } from 'svelte'
+  import { onDestroy, onMount, tick } from 'svelte'
   import { fly } from 'svelte/transition'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
@@ -28,14 +32,17 @@
   import Hanzi from '../components/Hanzi.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import SentenceText from '../components/SentenceText.svelte'
+  import SpeakButton from '../components/SpeakButton.svelte'
   import Done from '../components/lesson/Done.svelte'
   import FeedbackSheet from '../components/FeedbackSheet.svelte'
   import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
+  import { audio, playSentence, preloadSentence, sentenceAudioUrl, stopAudio } from '../lib/audio.svelte'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
   import { haptic } from '../lib/haptics'
+  import { autoplayOn, hearing } from '../lib/hearing.svelte'
   import { momoWants, queueMomo } from '../lib/momo/momo.svelte'
   import { showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
@@ -106,7 +113,22 @@
   let revealed = $state(0)
   let typing = $state(false)
   let typingTimer: ReturnType<typeof setTimeout> | undefined
-  onDestroy(() => clearTimeout(typingTimer))
+  // „Gerade nicht hören“ gilt nur für dieses Gespräch
+  onMount(() => {
+    hearing.paused = false
+  })
+  onDestroy(() => {
+    clearTimeout(typingTimer)
+    stopAudio()
+    hearing.paused = false
+  })
+  /** Gespräch: Zeile mit eigener Aufnahme (Stimme ihres Sprechers); Geschichten bleiben ohne Vorlesen */
+  const voiced = (line: TextLine) => chat && !!sentenceAudioUrl(line)
+  /** „Gerade nicht hören“ an oder aus (Zahnrad); an hält auch, was gerade spielt */
+  function setHearingPaused(paused: boolean) {
+    hearing.paused = paused
+    if (paused) stopAudio()
+  }
   const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
   /** Startkarte, Text oder Aufgabe */
   let view = $state<'intro' | 'text' | 'question'>('intro')
@@ -170,6 +192,10 @@
   const helpOf = (line: TextLine): LineHelp => help[line.id] ?? 'keine'
 
   const speaker = (who: string) => text?.speakers[who]?.de ?? who
+  /** Zahnrad: im Gespräch mit „Gerade nicht hören“ (nur für dieses Gespräch) */
+  const hearingMenu = $derived(
+    chat ? { hearingPaused: hearing.paused, onhearing: setHearingPaused, hearingNote: 'Nur für dieses Gespräch.' } : {},
+  )
   /** Gespräch: wen man spielt */
   const roleNote = chat && text?.role && text.speakers[text.role] ? `Du bist ${speaker(text.role)}, deine Zeilen stehen rechts.` : ''
 
@@ -215,7 +241,10 @@
     view = 'text'
     await tick()
     window.scrollTo({ top: 0 })
-    if (playing && !revealed) revealNext()
+    if (playing && !revealed) {
+      text?.lines.slice(0, 2).forEach((l) => voiced(l) && preloadSentence(l))
+      revealNext()
+    }
   }
 
   /**
@@ -237,6 +266,10 @@
     if (!text || revealed >= text.lines.length) return
     const line = text.lines[revealed]
     revealed++
+    // die neue Nachricht spielt von selbst (wenn sie darf), die übernächste lädt schon
+    if (autoplayOn() && voiced(line)) void playSentence(line)
+    const after = text.lines[revealed]
+    if (after && voiced(after)) preloadSentence(after)
     await tick()
     document.getElementById(`line-${line.id}`)?.scrollIntoView({ block: 'nearest', behavior: still() ? 'auto' : 'smooth' })
   }
@@ -433,12 +466,12 @@
     <button class="icon-btn" aria-label="{kindName} schließen" onclick={close}><Icon name="close" /></button>
     {#if finished}
       <div class="grow"></div>
-      {#if reviewing}<QuickMenu bind:open={menuOpen} />{/if}
+      {#if reviewing}<QuickMenu bind:open={menuOpen} {...hearingMenu} />{/if}
     {:else}
       <div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(100 * share)}>
         <span style="width: {100 * share}%"></span>
       </div>
-      <QuickMenu bind:open={menuOpen} />
+      <QuickMenu bind:open={menuOpen} {...hearingMenu} />
     {/if}
   </div>
 
@@ -609,6 +642,7 @@
             in:fly={{ x: !!line.who && sides.get(line.who) === 'right' ? 28 : 0, y: !!line.who && sides.get(line.who) === 'right' ? 0 : 8, duration: 220 }}
           >
             {#if line.who && named.has(line.id)}<span class="who">{speaker(line.who)}</span>{/if}
+            <div class="msg">
             <div class="bubble">
               {#if reviewing}
                 <button
@@ -638,6 +672,16 @@
                   />
                 </div>
               {/if}
+            </div>
+            {#if voiced(line)}
+              <SpeakButton
+                size="sm"
+                label="Zeile anhören"
+                active={audio.playing === `s:${line.id}`}
+                disabled={!audio.ready}
+                onclick={() => playSentence(line)}
+              />
+            {/if}
             </div>
           </li>
         {/each}
@@ -998,8 +1042,21 @@
   .chat .who {
     padding: 0 14px;
   }
+  /* Sprechblase mit Lautsprecher daneben, auf der Seite zur Mitte hin */
+  .chat .msg {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    width: 100%;
+  }
+  .chat .right .msg {
+    flex-direction: row-reverse;
+  }
+  .chat .msg :global(.speak) {
+    margin-bottom: 2px;
+  }
   .chat .bubble {
-    max-width: min(85%, 520px);
+    max-width: min(80%, 520px);
     border-radius: 18px 18px 18px 6px;
     background: var(--surface-2);
   }

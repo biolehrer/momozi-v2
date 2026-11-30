@@ -1,6 +1,6 @@
 <script lang="ts">
   // Seite „Speicher“ (Optionen → Speicher verwalten): wie viel die App auf dem Gerät belegt und wofür, je HSK-Stufe
-  // alles für unterwegs laden (Ton der Wörter und Sätze, Strichfolgen der Zeichen; dazu die Silben unter
+  // alles für unterwegs laden (Ton der Wörter, Sätze und Gespräche, Strichfolgen der Zeichen; dazu die Silben unter
   // „Pinyin üben“) und die Zwischenspeicher leeren. Stufen ohne Lektionen (nur Wörter für „Zeichen üben“) stehen
   // eingeklappt unter „Weitere Stufen“. Laden und Messen in lib/offline.svelte.ts, Rechenlogik in lib/storage.ts.
   import { onMount } from 'svelte'
@@ -65,12 +65,14 @@
     const out: Pack[] = []
     for (const level of d.levels) {
       const c = levelContent(level, d)
-      const files = audioFiles(c.words, c.sentences.flatMap((id) => d.sentences.get(id) ?? []))
+      // Lernsätze und Zeilen der Gespräche (eigene Aufnahmen je Sprecher)
+      const talk = d.nodes.filter((n) => n.level === level && n.kind === 'gespraech').flatMap((n) => d.texts.get(n.id)?.lines ?? [])
+      const files = audioFiles(c.words, [...c.sentences.flatMap((id) => d.sentences.get(id) ?? []), ...talk])
       if (!files.length) continue
       out.push({
         id: `hsk${level}`,
         title: `HSK ${level}`,
-        about: c.lessons ? 'Ton der Wörter und Sätze, Strichfolgen der Zeichen' : 'Ton der Wörter und Strichfolgen für „Zeichen üben“',
+        about: c.lessons ? 'Ton der Wörter, Sätze und Gespräche, Strichfolgen der Zeichen' : 'Ton der Wörter und Strichfolgen für „Zeichen üben“',
         more: !c.lessons,
         audio: absolute(files),
         strokes: hanziOfWords(c.words).map((ch) => ({ url: absoluteUrl(strokeUrl(ch)), bytes: STROKE_FILE_AVG })),

@@ -41,6 +41,8 @@ export interface SentenceAudio {
   d?: number
   /** Wortzeiten in ms, ein Paar je Wort des Satzes */
   t?: [number, number][]
+  /** Stimme, falls abweichend von der Hauptstimme (Gespräche: Männerzeilen) */
+  v?: string
 }
 
 export interface Voice {
