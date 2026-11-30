@@ -92,6 +92,11 @@ export const audio = $state({
   /** beim Satz: Index des Wortes, das gerade zu hören ist */
   activeWord: -1,
   /**
+   * beim Wort oder bei der Silbe: wann ab jetzt die Stimme zu hören ist und wie lange (s, ohne Stille am Rand; Töne:
+   * Punkt auf der Tonkurve, components/tones/ToneContour.svelte). Jedes Abspielen bringt ein neues Objekt.
+   */
+  span: null as { delay: number; dur: number } | null,
+  /**
    * zählt hoch, sobald ein Index (neu) geladen ist: Anzeigen, die von ihm abhängen (graue Knöpfe), rechnen dann neu.
    * Die Abfragen unten lesen ihn mit; automatisches Abspielen darum nicht in einem $effect, sondern in onMount.
    */
@@ -491,6 +496,7 @@ export function stopAudio() {
   current = null
   audio.playing = null
   audio.activeWord = -1
+  audio.span = null
 }
 
 /** Kontext bereit machen; auf iOS nach dem Entsperren kurz warten – sonst nicht so tun, als liefe es */
@@ -513,6 +519,7 @@ function watch(c: AudioContext, last: AudioBufferSourceNode, startAt: number, en
     sources = []
     audio.playing = null
     audio.activeWord = -1
+    audio.span = null
   }
   last.onended = finish
   if (starts) {
@@ -604,8 +611,10 @@ async function playOne(playing: string, resolve: () => string | undefined) {
     stopAudio()
     const src = source(c, url, buffer)
     const t = startTime(c)
+    const [from, to] = trimFor(url, buffer)
     sources = [src]
     audio.playing = playing
+    audio.span = { delay: t - c.currentTime + from, dur: to - from }
     src.start(t)
     watch(c, src, t, t + buffer.duration)
   } catch {

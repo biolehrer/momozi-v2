@@ -283,7 +283,7 @@ Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und geübt; daneb
   "practice": ["八|ba1", "茶|cha2", "好|hao3", "是|shi4"] }
 ```
 
-- `tones`: die vier Töne und der neutrale Ton (`tone` 5), jeder genau einmal, mit Beispielwörtern zum Anhören.
+- `tones`: die vier Töne und der neutrale Ton (`tone` 5), jeder genau einmal, mit Beispielwörtern zum Anhören. Spielt ein Beispiel, läuft auf der Tonkurve der Karte ein Punkt mit, solange die Stimme klingt (ohne die Stille am Rand der Aufnahme, `contourMotion` in `src/lib/tones.ts`); beim neutralen Ton tippt der Punkt einmal an, wenn die leichte Silbe kommt. Bei „Bewegung reduzieren“ bleibt die Kurve still.
 - `contrasts`: Wörter, die sich nur im Ton unterscheiden. `rules`: Tonänderungen mit Beispielen, deren Aufnahme die Änderung mitspricht.
 - `marks` und `pitfalls` (optional): wo das Tonzeichen steht, typische Fehler.
 - `practice`: einsilbige Wörter im 1. bis 4. Ton für die Hörübung (`#/toene-ueben`). Eine Runde nimmt 10 Wörter mit Aufnahme, die Töne möglichst gleich oft; falsch erkannte Wörter kommen am Ende der Runde noch einmal. Die Hörübung zählt für die Tagesserie, gibt aber keine XP.

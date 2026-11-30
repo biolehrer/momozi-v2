@@ -104,6 +104,23 @@ export function contourPath(tone: ToneNumber): string {
   }
 }
 
+/** so kurz läuft der Punkt mindestens über die Kurve (s), auch wenn die Stimme kürzer ist */
+export const MOTION_MIN = 0.25
+
+/**
+ * Punkt auf der Tonkurve beim Abspielen (components/tones/ToneContour.svelte, SVG animateMotion): Er wartet am Anfang
+ * der Kurve, bis die Stimme einsetzt (`delay`), und läuft dann gleichmäßig bis zum Ende, solange sie klingt (`dur`).
+ */
+export function contourMotion(delay: number, dur: number): { dur: number; keyTimes: string; keyPoints: string } {
+  const wait = Math.max(0, delay)
+  const run = Math.max(MOTION_MIN, dur)
+  const total = wait + run
+  const f = Math.round((wait / total) * 1000) / 1000
+  return f > 0
+    ? { dur: total, keyTimes: `0;${f};1`, keyPoints: '0;0;1' }
+    : { dur: total, keyTimes: '0;1', keyPoints: '0;1' }
+}
+
 /** Ergebnis je Ton beim ersten Versuch */
 export type ToneScore = Record<1 | 2 | 3 | 4, { right: number; total: number }>
 
