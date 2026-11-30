@@ -1,7 +1,9 @@
 // Momos Hinweise: wann welcher dran ist (Texte: content/momo.json, Prüfung: scripts/content/momo-rules.ts, Anzeige:
 // components/momo/MomoLayer.svelte, Zustand: lib/momo/momo.svelte.ts). Momo kommt nur, wenn etwas zum ersten Mal
 // drankommt, und zeigt jeden Hinweis einmal:
-//   grammatik     erste Grammatikkarte (keine Kultur-Karte): Momo stellt sich vor und winkt
+//   hallo         allererstes Öffnen, oben im Lernpfad (greetDue): Momo stellt sich kurz vor und winkt, die Karte
+//                 „Neu im Chinesischen?“ bleibt scharf; sonst geht es gleich mit Lektion 1 los. Keine Einführungstour.
+//   grammatik     erste Grammatikkarte (keine Kultur-Karte)
 //   lena          Lena wird zum ersten Mal vorgestellt (Wort `word` des Hinweises); ihre Karte bleibt scharf
 //   lesen         erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf
 //   pruefung      Startseite des ersten Abschlusstests (zwei Seiten)
@@ -17,7 +19,8 @@
 //                 Tab „Üben“ scharf
 // Bei den Hinweisen unter „Zeichen üben“ (zeichen, zeichenueben, woerterbuch) bleibt nichts scharf, der ganze
 // Hintergrund ist unscharf.
-// pinyin und sprechen kommen immer wieder vor; sie warten, bis Momo sich vorgestellt hat, und lassen den einmaligen
+// pinyin und sprechen kommen immer wieder vor; sie warten, bis Momo sich vorgestellt hat (beim ersten Öffnen, auf
+// Geräten von früher bei der ersten Grammatikkarte), und lassen den einmaligen
 // Momenten (erste Grammatikkarte, Lena) den Vortritt. Höchstens ein Hinweis auf einmal, in einer Lektionsrunde höchstens
 // einer (Lesson.svelte); er kommt, wenn eine Übung erscheint, nie mitten in einer Antwort.
 // Ausschalten lässt Momo sich nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. Zum Testen kommt er mit
@@ -31,6 +34,7 @@ import type { Exercise } from '../lesson/exercises.ts'
 import type { MomoPose } from './figure.ts'
 
 export const MOMO_HINTS = [
+  'hallo',
   'grammatik',
   'lena',
   'lesen',
@@ -45,8 +49,16 @@ export const MOMO_HINTS = [
 
 export type MomoHintId = (typeof MOMO_HINTS)[number]
 
-/** der Hinweis, mit dem Momo sich vorstellt */
-export const INTRO_HINT: MomoHintId = 'grammatik'
+/**
+ * Hinweise, nach denen Momo sich vorgestellt hat: beim ersten Öffnen (hallo); wer ihn kennt, seit er sich noch bei der
+ * ersten Grammatikkarte vorstellte, bekommt hallo nicht mehr (greetDue)
+ */
+export const INTRO_HINTS: ReadonlySet<MomoHintId> = new Set<MomoHintId>(['hallo', 'grammatik'])
+
+/** Stellt Momo sich jetzt vor? Nur, solange er noch gar keinen Hinweis gezeigt hat (auch nach „zurücksetzen“) */
+export function greetDue(seen: ReadonlySet<string>): boolean {
+  return seen.size === 0
+}
 
 /**
  * Hinweise, deren Anlass immer wieder kommt (Sprechübung, fehlendes Pinyin): Sie warten, bis Momo sich vorgestellt hat,
@@ -93,7 +105,7 @@ export interface MomoFile {
  * (`always`) bei jedem Anlass. Selbst aufgerufene Hinweise (ON_DEMAND) kommen immer.
  */
 export function hintDue(id: MomoHintId, seen: ReadonlySet<string>, always = false): boolean {
-  return always || ON_DEMAND.has(id) || (!seen.has(id) && (!RECURRING.has(id) || seen.has(INTRO_HINT)))
+  return always || ON_DEMAND.has(id) || (!seen.has(id) && (!RECURRING.has(id) || [...INTRO_HINTS].some((x) => seen.has(x))))
 }
 
 /**
