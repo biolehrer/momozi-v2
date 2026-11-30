@@ -1,0 +1,60 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+import { checkPinyin } from './pinyin-rules'
+
+const TODAY = '2026-11-30'
+const real = () => JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../content/pinyin.json'), 'utf8'))
+
+/** Probleme der echten Datei nach einer Änderung */
+function problemsAfter(change: (d: ReturnType<typeof real>) => void): string[] {
+  const d = real()
+  change(d)
+  return checkPinyin('pinyin.json', d, TODAY).problems
+}
+
+describe('checkPinyin', () => {
+  it('lässt die echte Datei durch', () => {
+    expect(checkPinyin('pinyin.json', real(), TODAY).problems).toEqual([])
+  })
+
+  it('verlangt einen Prüfvermerk', () => {
+    expect(problemsAfter((d) => delete d.reviewed).join()).toMatch(/Prüfvermerk/)
+  })
+
+  it('lässt nur Silben der Tabelle mit Ton 1 bis 4 zu', () => {
+    expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].examples = ['ba5'])).join()).toMatch(/keine Silbe der Tabelle/)
+    expect(problemsAfter((d) => (d.units[0].stages[0].listen[0] = ['bai2', 'fiao2'])).join()).toMatch(/keine Silbe der Tabelle/)
+    expect(problemsAfter((d) => (d.units[0].stages[0].listen[0] = ['bai2', 'jv2'])).join()).toMatch(/keine Silbe der Tabelle/)
+  })
+
+  it('verlangt Hörgruppen im selben Ton, die sich nur im geübten Laut unterscheiden', () => {
+    expect(problemsAfter((d) => (d.units[0].stages[0].listen[0] = ['bai2', 'pai3'])).join()).toMatch(/verschiedenen Tönen/)
+    // Anlaut-Etappe: gleicher Auslaut
+    expect(problemsAfter((d) => (d.units[0].stages[0].listen[0] = ['bai2', 'pao2'])).join()).toMatch(/denselben Auslaut/)
+    // Auslaut-Etappe: gleicher Anlaut
+    expect(problemsAfter((d) => (d.units[1].stages[1].listen[0] = ['mai3', 'bei3'])).join()).toMatch(/denselben Anlaut/)
+    expect(problemsAfter((d) => (d.units[1].stages[1].listen[0] = ['mai3'])).join()).toMatch(/zwei bis vier/)
+  })
+
+  it('prüft, dass Beispiele den erklärten Laut enthalten', () => {
+    expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].examples = ['pa4'])).join()).toMatch(/enthält den Laut „b“ nicht/)
+    expect(problemsAfter((d) => (d.units[1].stages[1].sounds[1].examples = ['mai3'])).join()).toMatch(/enthält den Laut „ei“ nicht/)
+  })
+
+  it('lässt als falsche Schreibweise keine gültige Silbe zu', () => {
+    const spell = (d: ReturnType<typeof real>) => d.units[2].stages[1].spell
+    expect(problemsAfter((d) => (spell(d)[0] = { say: 'ju3', wrong: ['zu3'] })).join()).toMatch(/gültige Silbe/)
+    expect(problemsAfter((d) => (spell(d)[0] = { say: 'ju3', wrong: ['jv4'] })).join()).toMatch(/anderen Ton/)
+  })
+
+  it('verlangt, dass alle Anlaute und Auslaute der Tabelle erklärt werden', () => {
+    expect(problemsAfter((d) => d.units[0].stages.splice(3, 1)).join()).toMatch(/Anlaut „j“ wird in keiner/)
+    expect(problemsAfter((d) => d.units[1].stages[2].sounds.pop()).join()).toMatch(/Auslaut „ong“ wird in keiner/)
+  })
+
+  it('findet doppelte Etappen und unbekannte Felder', () => {
+    expect(problemsAfter((d) => (d.units[0].stages[1].id = 'bpmf')).join()).toMatch(/doppelt/)
+    expect(problemsAfter((d) => (d.units[0].stages[0].extra = 1)).join()).toMatch(/unbekanntes Feld/)
+  })
+})

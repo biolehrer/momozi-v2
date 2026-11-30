@@ -15,6 +15,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/exam.json` | Lesetexte für den Abschlusstest der Stufe, siehe „Abschlusstest“ |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter), siehe „Zusatzwortschatz“ |
 | `content/toene.json` | Seite „Töne“ im Tab „Üben“: Erklärung der Töne, Tonpaare, Tonänderungen, Wörter für die Hörübung |
+| `content/pinyin.json` | Bereich „Pinyin üben“ im Tab „Üben“: Etappen mit Aussprachehilfen und Hörübungen, siehe „pinyin.json“ |
 | `content/momo.json` | Momos Hinweise: kurze Erklärungen, wenn in der App etwas zum ersten Mal drankommt, siehe „momo.json“ |
 
 Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `保罗|bao3 luo2`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
@@ -269,6 +270,32 @@ Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und geübt; daneb
 
 Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/lib/tones.ts`.
 
+## pinyin.json
+
+„Pinyin üben“ im Tab „Üben“ (`src/views/pinyin/`) hat zwei Reiter: **Lernen**, ein kurzer eigener Pfad in Etappen, und **Tabelle**, die große Silbentabelle zum Anhören. Die Töne erklärt der Bereich „Töne“; der Pinyin-Pfad verweist nur dorthin.
+
+```json
+{ "reviewed": { "by": "Claude", "date": "2026-11-30" },
+  "intro": ["Pinyin ist die Lautschrift für Hochchinesisch. …"],
+  "units": [ { "id": "anlaute", "title": "Anlaute", "text": "…", "focus": "initial",
+    "stages": [ { "id": "bpmf", "title": "b p m f", "glyph": "b p", "goal": "…", "intro": "…",
+      "sounds": [ { "sound": "b", "text": "Stimmlos und ohne Hauch …", "examples": ["ba1", "bai2"] } ],
+      "listen": [ ["bai2", "pai2"], ["bao1", "pao1"] ],
+      "spell": [ { "say": "ju3", "wrong": ["jv3"] } ] } ] } ] }
+```
+
+- Silben mit Ton stehen als Schlüssel wie im Abschnitt `syllables` der Audiodatenbank: klein, Tonziffer 1–4, ü als v nur dort, wo die Punkte geschrieben werden (`ba1`, `lv4`, `nve4`, aber `ju3`, `yue4`). Erlaubt sind nur Silben der Silbentabelle (`src/lib/pinyin-table.ts`).
+- `units`: Gruppen von Etappen. `focus` sagt, was sie üben: `initial` (Anlaute), `final` (Auslaute) oder `spelling` (Schreibregeln). Zusammen erklären die Anlaut- und Auslaut-Etappen jeden Anlaut und Auslaut der Tabelle (`-i` darf bei den Schreibregeln stehen).
+- `stages`: `glyph` ist das Kürzel im Knoten (höchstens 5 Zeichen), `goal` ein Satz unter dem Titel, `intro` und `tip` optional. `sounds` sind die Laute oder Regeln mit Aussprachehilfe für Deutschsprachige und Beispielsilben zum Antippen; in Anlaut- und Auslaut-Etappen enthält jedes Beispiel genau diesen Laut.
+- `listen`: Gruppen von zwei bis vier Silben im selben Ton. Eine erklingt, man wählt, welche („Welche Silbe hörst du?“). In Anlaut-Etappen unterscheiden sie sich nur im Anlaut, in Auslaut-Etappen nur im Auslaut.
+- `spell` (optional): „Wie schreibt man, was du hörst?“: `say` erklingt, daneben stehen falsche Schreibweisen im selben Ton, die keine gültigen Silben sind (`jv3` für jǚ).
+
+Eine Etappe zeigt erst ihre Laute, dann eine Runde von höchstens 8 Aufgaben, reihum aus den Gruppen gezogen; nur Silben mit Aufnahme erklingen (`drillItems` in `src/lib/pinyin-course.ts`), jede Etappe braucht dafür mindestens 6 verschiedene. Falsche Antworten kommen am Ende der Runde noch einmal. Die Runde zählt für die Tagesserie, gibt keine XP und hakt die Etappe ab (meta `pinyin` in IndexedDB). Alle Etappen sind offen; die erste noch nicht geschaffte trägt „Als Nächstes“.
+
+Die Silbentabelle (`src/lib/pinyin-table.ts`) leitet sich aus der Silbenliste `src/lib/syllables.ts` ab, ohne die silbischen Nasale (m, n, ng, hm, hng) und ohne lo, yo und cei: 410 Silben, Anlaute als Spalten, Auslaute als Zeilen. Eine Silbe antippen zeigt die vier Töne zum Anhören, je mit einem einsilbigen Wort aus den HSK-Listen als Beispiel, und die Etappen zu Anlaut und Auslaut. Silben ohne Aufnahme stehen blass, einzelne fehlende Töne heißen „Ton kommt noch“.
+
+Ohne Prüfvermerk zeigt die App den Bereich nicht. Prüfregeln: `scripts/content/pinyin-rules.ts`.
+
 ## momo.json
 
 Momo, das Maskottchen der App (ein kleiner Roter Panda), erklärt Neues genau dann, wenn es zum ersten Mal drankommt, und jeden Hinweis nur einmal. In den Lernsätzen kommt er nicht vor. Wann welcher Hinweis kommt, legt die App fest (`src/lib/momo/hints.ts`); die Datei enthält die Texte.
@@ -354,7 +381,7 @@ Sprechübungen (`src/lib/lesson/speak.ts`): Nach der Planung streut die App höc
 
 Hörübungen gibt es nur, wenn die Aussprache vorhanden ist und automatisch abgespielt wird (Optionen). Eine falsche Antwort kommt drei Übungen später noch einmal, höchstens zweimal; der Fortschrittsbalken hat ein festes Ziel. Teile von Wiederholungslektionen: jeden Satz des Teils verstehen und bauen, dazu Paare und Wörter (bevorzugt aus diesen Sätzen). Ist eine Lektion mit allen Teilen geschafft, bringt „Wiederholen“ eine gemischte Runde aus der ganzen Lektion, jedes Mal mit anderen Sätzen. Die freie Wiederholung im Pfad und Wiederholungslektionen ohne Teile bestehen nur aus dem gemischten Block; nennt `review` mehr Sätze, als in eine Runde passen, wählt jeder Durchgang neu aus. Eine Lektion ohne `parts` ist ein einziger Teil mit einer Richtzeit von etwa 10 Minuten.
 
-Gedächtnis (`src/lib/memory.ts`): eine Lernkartei für Wörter und Sätze. Nach jeder Lektion zählt für jedes Element der erste Versuch: richtig eine Stufe hoch, falsch zwei zurück. Abstände 1, 2, 4, 8, 16, 32, 64 Tage. „Wiederholen“ im Tab „Üben“ (`src/views/PracticeHub.svelte`) holt fällige und schwache Elemente zuerst; oben steht dort groß, wie viele Wörter und Sätze fällig sind (`dueSummary`), darunter Kacheln für Pinyin lernen (kommt später), Töne (`#/toene`), Zeichen üben (`#/zeichen`) und Sprechen (Versuch, `#/sprechen`). Dazu zählt die Kartei die richtigen Runden in Folge (`run`, ein Fehler setzt sie auf 0; ältere Einträge ohne das Feld zählen ihr Fach). Daraus ergibt sich „sicher gelernt“ für die Pinyin-Stufe.
+Gedächtnis (`src/lib/memory.ts`): eine Lernkartei für Wörter und Sätze. Nach jeder Lektion zählt für jedes Element der erste Versuch: richtig eine Stufe hoch, falsch zwei zurück. Abstände 1, 2, 4, 8, 16, 32, 64 Tage. „Wiederholen“ im Tab „Üben“ (`src/views/PracticeHub.svelte`) holt fällige und schwache Elemente zuerst; oben steht dort groß, wie viele Wörter und Sätze fällig sind (`dueSummary`), darunter Kacheln für Pinyin lernen (`#/pinyin`), Töne (`#/toene`), Zeichen üben (`#/zeichen`) und Sprechen (Versuch, `#/sprechen`). Dazu zählt die Kartei die richtigen Runden in Folge (`run`, ein Fehler setzt sie auf 0; ältere Einträge ohne das Feld zählen ihr Fach). Daraus ergibt sich „sicher gelernt“ für die Pinyin-Stufe.
 
 XP (`src/lib/progress.ts`): 10 je geschafften Teil einer neuen Lektion oder eines Tests am Ende einer Einheit (`wiederholung`) und je Training, Geschichte oder Gespräch, 100 für den bestandenen Abschlusstest (`test`), die Hälfte beim erneuten Durchgang, 5 für eine freie Wiederholung und für einen nicht bestandenen Abschlusstest. Eine Lektion ist abgeschlossen, wenn alle Teile geschafft sind; die XP der ersten Durchgänge füllen den Balken der HSK-Stufe (Podcasts ohne Aufnahme zählen nicht mit). Dazu die Tagesserie. Weitere Spielmechanik gibt es bewusst nicht.
 
@@ -375,6 +402,7 @@ Die Audiodatenbank liegt in einem eigenen Repository und erscheint unter `VITE_A
 ```
 
 - `words`: je Wortschlüssel eine Datei; `v` nennt eine Ausweichstimme aus `voices`.
+- `syllables` (optional): je Silbe der Pinyin-Tabelle mit Ton eine Datei (`"ma1": { "f": "…", "d": 520 }`, Schlüssel wie in `pinyin.json`); gibt es die Silbe schon als Einsilber, zeigt der Eintrag auf dessen Datei. Fehlt eine Silbe, nimmt die App einen Einsilber aus `words` (ein Zeichen, eine Silbe) mit demselben Pinyin.
 - `sentences`: je Satz-ID eine Datei. `p` ist genau der `spoken`-Text, aus dem sie entstand. Passt `p` nicht mehr zum Satz, gilt die Datei als veraltet und wird nicht gespielt. `t` (optional) gibt die Wortzeiten in Millisekunden, je Eintrag in `words` ein Paar; damit hebt die App das gesprochene Wort hervor.
 - MP3 mono. Die App gleicht die Lautheit an und speichert abgespielte Dateien für den Offline-Modus.
 - Dateinamen tragen eine Prüfsumme des Inhalts (`name.<8 Zeichen SHA-1>.mp3`), damit neu Gesprochenes einen neuen Namen bekommt: Die App speichert jede Datei dauerhaft unter ihrem Namen und fragt nicht nach, ob sie sich geändert hat. `version` ändert sich bei jeder Veröffentlichung. Die App lädt den Index am HTTP-Cache vorbei (GitHub Pages hält Dateien sonst 10 Minuten): beim Start, nach längerer Pause und wenn eine Datei fehlt (404); dann versucht sie die neue Adresse. Einmal je `version` entfernt sie gespeicherte Dateien, die der Index nicht mehr nennt (`src/lib/audio-cache.ts`).

@@ -1,12 +1,12 @@
-// Wechsel zwischen den Reitern Zeichnen und Decks unter „Zeichen üben“ wie ein Folienwechsel: Der alte Reiter schiebt
-// sich zur Seite hinaus, der neue kommt von der anderen Seite herein und federt am Ende leicht nach. Kopfzeile und
-// Tab-Leiste bleiben stehen. Läuft über die View Transitions des Browsers (Animation in app.css, „Folienwechsel“): Für
+// Wechsel zwischen den Reitern Zeichnen und Decks unter „Zeichen üben“ (ebenso Lernen und Tabelle unter „Pinyin
+// üben“) wie ein Folienwechsel: Der alte Reiter schiebt sich zur Seite hinaus, der neue kommt von der anderen Seite
+// herein und federt am Ende leicht nach. Kopfzeile und Tab-Leiste bleiben stehen. Läuft über die View Transitions des Browsers (Animation in app.css, „Folienwechsel“): Für
 // die Dauer des Wechsels steht die Richtung in data-slide an <html>, nur dann tragen Seite, Knopfleiste, Kopfzeile und
 // Tab-Leiste ihre Namen. Ohne View Transitions (ältere Browser) oder bei „Bewegung reduzieren“ wechselt der Reiter
 // sofort; ZeichenArea.svelte lässt die neue Seite dann nur hereingleiten.
 import { tick } from 'svelte'
 import { go } from '../router.svelte'
-import { tabIndex } from './swipe'
+import { tabGroup, tabIndex } from './swipe'
 
 /** Läuft gerade ein Folienwechsel? Dann gleitet die neue Seite nicht noch einmal extra herein */
 export function sliding(): boolean {
@@ -20,7 +20,7 @@ export function switchTab(to: string, from: string) {
   const b = tabIndex(to)
   const root = document.documentElement
   const still = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
-  if (a < 0 || b < 0 || still || typeof document.startViewTransition !== 'function' || sliding()) {
+  if (a < 0 || b < 0 || tabGroup(from) !== tabGroup(to) || still || typeof document.startViewTransition !== 'function' || sliding()) {
     go(to, { replace: true })
     return
   }

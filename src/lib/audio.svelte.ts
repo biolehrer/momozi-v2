@@ -15,6 +15,7 @@
 // Datenbank die Wörter und Sätze enthält.
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import type { Sentence } from './content'
+import { syllableFilesFromWords } from './pinyin-course'
 import { CACHE } from './offline.svelte'
 import { wordKey, type Word } from './types'
 
@@ -57,6 +58,11 @@ export interface AudioIndex {
   words: Record<string, AudioEntry>
   /** Satz-ID -> Datei */
   sentences?: Record<string, SentenceAudio>
+  /**
+   * Silben der Pinyin-Tabelle mit Ton („ma1“, „lv3“, „ju2“; lib/pinyin-table.ts) -> Datei. Gibt es die Silbe schon als
+   * Einsilber, zeigt der Eintrag auf dessen Datei.
+   */
+  syllables?: Record<string, AudioEntry>
 }
 
 /** Format von Momozì (data/audio.json) – nur für die vorläufige Aussprache */
@@ -233,7 +239,7 @@ async function pruneAudioCache(idx: AudioIndex) {
   }
   try {
     const base = new URL(AUDIO_BASE, location.href).href
-    const files = [...Object.values(idx.words), ...Object.values(idx.sentences ?? {})]
+    const files = [...Object.values(idx.words), ...Object.values(idx.sentences ?? {}), ...Object.values(idx.syllables ?? {})]
     const current = new Set(files.map((e) => new URL(e.f, base).href))
     const cache = await caches.open(CACHE.audio)
     const cached = (await cache.keys()).map((r) => r.url)
@@ -261,6 +267,26 @@ export function isProvisionalWord(key: string): boolean {
   void audio.stamp
   return !index?.words[key] && !!provisional?.words[key]
 }
+
+/** Einsilber je Silbe mit Ton, je Stand des Index einmal gebaut (Ersatz für fehlende Einträge in `syllables`) */
+const singleSyllables = new WeakMap<AudioIndex, Map<string, string>>()
+
+/**
+ * Adresse der Aufnahme einer Silbe mit Ton („ba1“, „lv4“; Pinyin üben): eigener Abschnitt `syllables` der Datenbank,
+ * sonst ein Einsilber aus ihren Wörtern. Nur die eigene Datenbank, damit alle Silben mit derselben Stimme klingen.
+ */
+export function syllableAudioUrl(key: string): string | undefined {
+  void audio.stamp
+  if (!index) return undefined
+  const e = index.syllables?.[key]
+  if (e) return `${AUDIO_BASE}${e.f}`
+  let words = singleSyllables.get(index)
+  if (!words) singleSyllables.set(index, (words = syllableFilesFromWords(index.words)))
+  const f = words.get(key)
+  return f ? `${AUDIO_BASE}${f}` : undefined
+}
+
+export const hasSyllableAudio = (key: string) => !!syllableAudioUrl(key)
 
 /** eigene Satzaufnahme, solange sie zum aktuellen Satz passt */
 export function sentenceAudioUrl(s: Pick<Sentence, 'id' | 'spoken'>): string | undefined {
@@ -391,6 +417,12 @@ export function preloadKeys(keys: Iterable<string>) {
   }
 }
 
+export function preloadSyllables(keys: Iterable<string>) {
+  for (const k of keys) {
+    if (syllableAudioUrl(k)) latest(() => syllableAudioUrl(k)).then(({ url, data }) => gainFor(url, data), () => {})
+  }
+}
+
 export function preloadSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>) {
   if (sentenceFile(s)) latest(() => sentenceAudioUrl(s)).catch(() => {})
   else preloadKeys(s.words)
@@ -465,18 +497,28 @@ function source(c: AudioContext, url: string, buffer: AudioBuffer): AudioBufferS
 }
 
 /** Ein Wort abspielen (Schlüssel wie wordKey) */
-export async function playKey(key: string) {
-  if (!wordAudioUrl(key)) return
+export function playKey(key: string) {
+  return playOne(key, () => wordAudioUrl(key))
+}
+
+/** Eine Silbe mit Ton abspielen („ba1“); `audio.playing` ist dabei „p:ba1“ */
+export function playSyllable(key: string) {
+  return playOne(`p:${key}`, () => syllableAudioUrl(key))
+}
+
+/** eine einzelne Aufnahme abspielen; `playing` steht solange in audio.playing */
+async function playOne(playing: string, resolve: () => string | undefined) {
+  if (!resolve()) return
   const c = prepare()
   if (!c) return
   try {
-    const { url, data: buffer } = await latest(() => wordAudioUrl(key))
+    const { url, data: buffer } = await latest(resolve)
     if (!(await running(c))) return
     stopAudio()
     const src = source(c, url, buffer)
     const t = c.currentTime
     sources = [src]
-    audio.playing = key
+    audio.playing = playing
     src.start()
     watch(c, src, t, t + buffer.duration)
   } catch {

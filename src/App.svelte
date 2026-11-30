@@ -20,6 +20,8 @@
   import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
   import Path from './views/Path.svelte'
+  import PinyinArea from './views/pinyin/PinyinArea.svelte'
+  import PinyinStage from './views/pinyin/PinyinStage.svelte'
   import PracticeHub from './views/PracticeHub.svelte'
   import Settings from './views/Settings.svelte'
   import SpeakTrial from './views/SpeakTrial.svelte'
@@ -36,8 +38,9 @@
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
   /**
-   * Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch, Hörübung Töne und unter
-   * „Zeichen üben“ Übungsrunde (auch die eines Zeichen-Knotens im Pfad) und freies Zeichnen: Vollbild ohne Tab-Leiste
+   * Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch, Hörübung Töne, eine Etappe
+   * unter „Pinyin üben“ und unter „Zeichen üben“ Übungsrunde (auch die eines Zeichen-Knotens im Pfad) und freies
+   * Zeichnen: Vollbild ohne Tab-Leiste
    */
   const focus = $derived(
     [
@@ -46,6 +49,7 @@
       '/einstufung',
       '/pruefung',
       '/toene-ueben',
+      '/pinyin/etappe',
       '/geschichte',
       '/gespraech',
       '/zeichen/ueben',
@@ -109,6 +113,8 @@
     {#key viewKey}
       {#if route.path === '/toene-ueben'}
         <TonePractice />
+      {:else if route.path === '/pinyin/etappe'}
+        <PinyinStage />
       {:else if route.path === '/geschichte' || route.path === '/gespraech'}
         <Story />
       {:else if route.path === '/pruefung'}
@@ -129,6 +135,8 @@
       {:else if route.path === '/toene'}
         <!-- Unterseite von „Üben“ -->
         <Characters />
+      {:else if route.path === '/pinyin' || route.path === '/pinyin/tabelle'}
+        <PinyinArea />
       {:else if route.path === '/einstellungen'}
         <Settings />
       {:else if route.path === '/lizenzen'}
