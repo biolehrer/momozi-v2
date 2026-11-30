@@ -2,6 +2,7 @@
   // Paare finden: Zeichen links, Bedeutung rechts (nur die erste Bedeutung, damit die Kacheln gleich groß bleiben).
   // Ein Fehler zählt für beide beteiligten Wörter; onmistake meldet ihn sofort (Geschichte: bleibt gezählt, auch wenn man
   // zwischendurch im Text nachschlägt). Pinyin je Wort nach der Pinyin-Stufe (lib/pinyin-mode.ts).
+  // Die gewählte Karte hebt sich mit einem Rahmen in der Farbe der Einheit ab, bis die zweite dazukommt.
   import { untrack } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -130,6 +131,13 @@
   }
   .pair .opt-hz {
     font-size: 1.6rem;
+  }
+  /* gewählte Karte deutlich: Rahmen in der Farbe der Einheit, leicht angehoben */
+  .pair.selected {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgb(0 0 0 / 0.12);
   }
   .pair.good {
     opacity: 0.55;

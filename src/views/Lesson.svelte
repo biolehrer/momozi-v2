@@ -272,7 +272,7 @@
           level: levelSummaries(data.path, progress.lessons, [lesson.level], data.nodes)[0],
           parts: res.total > 1 ? { done: res.done, total: res.total } : undefined,
           next: !res.complete
-            ? { label: `Weiter mit Teil ${res.done + 1}`, go: () => go(`/lektion?id=${id}&teil=${res.done + 1}`, { replace: true }) }
+            ? { label: `Teil ${res.done + 1} starten`, go: () => go(`/lektion?id=${id}&teil=${res.done + 1}`, { replace: true }) }
             : nextStep(lesson.id),
         }
       } else if (training) {
@@ -490,11 +490,14 @@
     {@const ex = current}
     {@const w = asWord(ex)}
     {@const s = asSentence(ex)}
-    <div class="feedback" class:good={feedback.correct} class:bad={!feedback.correct} role="status">
+    {@const solvedPairs = ex.kind === 'pairs' && !feedback.correct}
+    <!-- Paare werden immer bis zum Ende gelöst: mit Fehlern unterwegs ist das kein „Nicht ganz.“ in Rot, sondern ein
+         ruhiges „Geschafft“ (die Wörter mit Fehler kommen über die Lernkartei bald wieder) -->
+    <div class="feedback" class:good={feedback.correct} class:bad={!feedback.correct && !solvedPairs} class:calm={solvedPairs} role="status">
       <div class="fb-inner">
         <div class="fb-head">
-          <span class="fb-icon"><Icon name={feedback.correct ? 'check' : 'close'} size={20} stroke={3} /></span>
-          <strong>{feedback.correct ? (feedback.note ? 'Auch richtig!' : 'Richtig!') : 'Nicht ganz.'}</strong>
+          <span class="fb-icon"><Icon name={feedback.correct || solvedPairs ? 'check' : 'close'} size={20} stroke={3} /></span>
+          <strong>{feedback.correct ? (feedback.note ? 'Auch richtig!' : 'Richtig!') : solvedPairs ? 'Geschafft!' : 'Nicht ganz.'}</strong>
         </div>
         {#if w}
           <div class="fb-word">
@@ -504,7 +507,7 @@
             <span>{w.m}</span>
           </div>
         {:else if ex.kind === 'pairs'}
-          <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden – die mit Fehler kommen bald wieder.'}</p>
+          <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden. Die Wörter mit Fehler kommen bald wieder.'}</p>
         {:else if s && feedback.note}
           <!-- „Auch richtig“ (BuildSentence): Grund in normaler Größe und der Satz des Kurses auf eigener Karte; was anders
                steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht -->
@@ -627,6 +630,9 @@
   .feedback.bad {
     background: var(--bad-soft);
   }
+  .feedback.calm {
+    background: var(--surface-2);
+  }
   .fb-inner {
     max-width: 680px;
     margin: 0 auto;
@@ -645,6 +651,9 @@
   }
   .bad .fb-head {
     color: var(--bad);
+  }
+  .calm .fb-head {
+    color: var(--accent);
   }
   .fb-icon {
     width: 32px;

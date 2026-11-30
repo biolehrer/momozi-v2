@@ -26,6 +26,8 @@
   })
 </script>
 
+<svelte:head><title>Töne – Momozì 2</title></svelte:head>
+
 <Header title="Töne" backTo="/ueben" />
 
 <div class="page stack" class:no-dock={!tones}>

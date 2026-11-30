@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Exercise } from './exercises'
+import { makeRng } from '../rng'
 import { answer, currentEntry, dropPending, isFinished, MAX_RETRIES, progressOf, RETRY_GAP, startSession } from './session'
 
 const intro: Exercise = { kind: 'word-intro', key: 'a|a1' }
@@ -91,5 +92,16 @@ describe('Sprechübungen in der Runde', () => {
   it('ohne Treffer bleibt die Runde unverändert', () => {
     const s = startSession([q('a|a1')])
     expect(dropPending(s, (e) => e.kind === 'speak')).toBe(s)
+  })
+})
+
+describe('Wiederholung nach einem Fehler', () => {
+  it('kommt mit neu gemischten Antworten wieder', () => {
+    const ex: Exercise = { kind: 'translate', id: 's1', prompt: 'zh', options: ['s1', 's2', 's3'] }
+    let s = answer(startSession([ex]), false, [], makeRng(5))
+    const again = currentEntry(s)?.ex
+    expect(again?.kind === 'translate' && again.options.indexOf('s1')).not.toBe(0)
+    s = answer(s, true)
+    expect(isFinished(s)).toBe(true)
   })
 })

@@ -38,6 +38,8 @@
   })
 </script>
 
+<svelte:head><title>Lehrplan – Momozì 2</title></svelte:head>
+
 <Header title="Lehrplan" backTo="/einstellungen" />
 
 <div class="page no-dock">

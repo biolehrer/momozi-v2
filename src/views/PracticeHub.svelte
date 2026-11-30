@@ -36,6 +36,8 @@
   })
 </script>
 
+<svelte:head><title>Üben – Momozì 2</title></svelte:head>
+
 <Header title="Üben" />
 
 <div class="page no-dock">
