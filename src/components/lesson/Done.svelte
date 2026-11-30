@@ -4,7 +4,8 @@
   // der Weg zum Nachlesen mit Übersetzung (extra).
   import CountUp from '../CountUp.svelte'
   import Icon from '../Icon.svelte'
-  import { streak } from '../../lib/streak.svelte'
+  import RollNumber from '../RollNumber.svelte'
+  import { streak, streakStep } from '../../lib/streak.svelte'
 
   let {
     title,
@@ -36,6 +37,10 @@
     extra?: { label: string; go: () => void }
   } = $props()
 
+  // erste Übung des Tages: Die Serie zählt sichtbar weiter (alter Wert, dann der neue), die Anzeige leuchtet kurz auf
+  const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
+  const streakDays = $derived(streakRise?.to ?? streak.days)
+
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Enter' && !e.repeat) {
       e.preventDefault()
@@ -60,9 +65,11 @@
   {/if}
   {#if note}<p class="muted small note rise" style="--d: 0.5s">{note}</p>{/if}
   {#if extra}<button class="btn extra rise" style="--d: 0.5s" onclick={extra.go}>{extra.label}</button>{/if}
-  <div class="streak rise" class:ignite={streakStarted} style="--d: 0.55s">
-    <span class="flame"><Icon name="flame" size={26} /></span>
-    <span><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</span>
+  <div class="rise" style="--d: 0.55s">
+    <div class="streak" class:ignite={streakStarted} class:streak-pop={streakStarted} style="--pop-delay: 1s">
+      <span class="flame"><Icon name="flame" size={26} /></span>
+      <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={1050} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+    </div>
   </div>
   {#if level && level.maxXp}
     <div class="level rise" style="--d: 0.65s">
@@ -153,7 +160,7 @@
   }
   .streak.ignite .flame {
     color: var(--hint);
-    animation: ignite 0.6s 0.8s ease-out both;
+    animation: ignite 0.6s 0.95s ease-out both;
   }
   .level {
     width: min(360px, 100%);

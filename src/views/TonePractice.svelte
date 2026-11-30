@@ -5,6 +5,7 @@
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
+  import RollNumber from '../components/RollNumber.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import SpeakButton from '../components/SpeakButton.svelte'
   import ToneContour from '../components/tones/ToneContour.svelte'
@@ -15,7 +16,7 @@
   import { makeRng, seedFrom } from '../lib/rng'
   import { back } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
-  import { learnedNow, streak } from '../lib/streak.svelte'
+  import { learnedNow, streak, streakStep } from '../lib/streak.svelte'
   import {
     answerDrill,
     drillFinished,
@@ -41,6 +42,9 @@
   let chosenAt = 0
   let finished = $state(false)
   let streakStarted = $state(false)
+  // erste Übung des Tages: Die Serie zählt sichtbar weiter, die Anzeige leuchtet kurz auf
+  const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
+  const streakDays = $derived(streakRise?.to ?? streak.days)
 
   async function waitForAudio(ms: number) {
     const until = Date.now() + ms
@@ -173,9 +177,9 @@
             {/if}
           {/each}
         </div>
-        <div class="streak" class:ignite={streakStarted}>
+        <div class="streak" class:ignite={streakStarted} class:streak-pop={streakStarted} style="--pop-delay: 0.45s">
           <span class="flame"><Icon name="flame" size={24} /></span>
-          <span><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</span>
+          <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={500} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
         </div>
       </div>
       <div class="dock bottom">
@@ -465,7 +469,7 @@
     display: inline-flex;
   }
   .streak.ignite .flame {
-    animation: ignite 0.6s ease-out 0.2s both;
+    animation: ignite 0.6s ease-out 0.35s both;
   }
   @keyframes ignite {
     from {

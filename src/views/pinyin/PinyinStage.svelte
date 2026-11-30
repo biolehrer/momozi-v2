@@ -7,6 +7,7 @@
   // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab.
   import { onDestroy, onMount } from 'svelte'
   import Icon from '../../components/Icon.svelte'
+  import RollNumber from '../../components/RollNumber.svelte'
   import RichText from '../../components/RichText.svelte'
   import SpeakButton from '../../components/SpeakButton.svelte'
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
@@ -32,7 +33,7 @@
   import { makeRng, seedFrom } from '../../lib/rng'
   import { back, go, route } from '../../lib/router.svelte'
   import { app } from '../../lib/state.svelte'
-  import { learnedNow, streak } from '../../lib/streak.svelte'
+  import { learnedNow, streak, streakStep } from '../../lib/streak.svelte'
 
   const file = course.data?.pinyin ?? null
   const stage = file ? allStages(file).find((s) => s.id === route.query.get('id')) : undefined
@@ -48,6 +49,9 @@
   let chosen = $state<string | null>(null)
   let chosenAt = 0
   let streakStarted = $state(false)
+  // erste Übung des Tages: Die Serie zählt sichtbar weiter, die Anzeige leuchtet kurz auf
+  const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
+  const streakDays = $derived(streakRise?.to ?? streak.days)
   /** zu wenige Aufnahmen für eine Runde */
   let tooFew = $state(false)
   /** Laute, deren genauere Erklärung aufgeklappt ist */
@@ -225,9 +229,9 @@
         <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
         <h1>Etappe geschafft!</h1>
         <p class="muted">Beim ersten Versuch richtig: {run.firstRight} von {run.total}</p>
-        <div class="streak" class:ignite={streakStarted}>
+        <div class="streak" class:ignite={streakStarted} class:streak-pop={streakStarted} style="--pop-delay: 0.45s">
           <span class="flame"><Icon name="flame" size={24} /></span>
-          <span><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</span>
+          <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={500} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
         </div>
       </div>
       <div class="dock bottom">
@@ -613,7 +617,7 @@
     display: inline-flex;
   }
   .streak.ignite .flame {
-    animation: ignite 0.6s ease-out 0.2s both;
+    animation: ignite 0.6s ease-out 0.35s both;
   }
   @keyframes ignite {
     from {

@@ -1,3 +1,8 @@
+<script module lang="ts">
+  /** zuletzt oben gezeigte Tagesserie (bleibt erhalten, während man eine Lektion oder Übung macht) */
+  let headerDays: number | undefined
+</script>
+
 <script lang="ts">
   // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen, dazwischen Training (gemischte Übung zu den
   // Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag, vorerst zum Lesen) und
@@ -27,6 +32,7 @@
   import { onMount, tick } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
+  import RollNumber from '../components/RollNumber.svelte'
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
@@ -51,7 +57,7 @@
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
-  import { streak } from '../lib/streak.svelte'
+  import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
 
   const data = course.data!
@@ -117,6 +123,12 @@
   let picker = $state(false)
   /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe in der Kopfzeile) */
   let streakOpen = $state(false)
+  // Tagesserie oben: Ist sie gewachsen, seit die Anzeige sie zuletzt zeigte (etwa nach der ersten Lektion des Tages),
+  // zählt die Zahl beim Zurückkommen einmal sichtbar weiter und die Anzeige leuchtet kurz auf
+  const streakFrom = streakRiseFrom(headerDays, streak.days)
+  $effect(() => {
+    headerDays = streak.days
+  })
   let xpOpen = $state(false)
   /** Stand der angezeigten Stufe für den XP-Balken */
   const shownSummary = $derived(summaries.find((x) => x.level === shown))
@@ -306,11 +318,14 @@
       <button
         class="pill flame"
         class:lit={streak.today}
+        class:ignite={streakFrom !== undefined}
+        class:streak-pop={streakFrom !== undefined}
+        style:--pop-delay="0.45s"
         aria-haspopup="dialog"
         aria-label="{streak.days} {streak.days === 1 ? 'Tag' : 'Tage'} in Folge"
         onclick={() => (streakOpen = true)}
       >
-        <Icon name="flame" size={18} />{streak.days}
+        <Icon name="flame" size={18} /><RollNumber from={streakFrom} to={streak.days} delay={500} />
       </button>
       <button class="pill xp" aria-haspopup="dialog" onclick={() => (xpOpen = true)}>{progress.xp} XP</button>
     </div>
@@ -665,6 +680,19 @@
   }
   .flame.lit :global(svg) {
     color: var(--hint);
+  }
+  /* Serie gerade gewachsen: Die Flamme geht an, während die Anzeige aufleuchtet (.streak-pop in app.css) */
+  .flame.ignite :global(svg) {
+    animation: flame-ignite 0.6s 0.4s ease-out both;
+  }
+  @keyframes flame-ignite {
+    from {
+      color: var(--muted);
+      transform: scale(0.8);
+    }
+    60% {
+      transform: scale(1.3);
+    }
   }
   /* Auswahl der Stufe mit ihrem Stand */
   .levels {
