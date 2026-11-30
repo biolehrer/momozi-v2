@@ -63,6 +63,18 @@ export function examParts(withReading: boolean): { id: ExamPartId; name: string 
   return EXAM_PARTS.filter((p) => withReading || p.id !== 'lesetext')
 }
 
+/** Aufbau für den Lehrplan: je Teil die Zahl der Aufgaben und die Aufgabenarten (der Lesetext hat nur seine Fragen) */
+export function examOutline(withReading: boolean): { id: ExamPartId; name: string; tasks: number; kinds: string[] }[] {
+  return examParts(withReading).map((p) => {
+    const slots = Object.values(EXAM_SLOTS).filter((s) => s.part === p.id)
+    return {
+      ...p,
+      tasks: p.id === 'lesetext' ? EXAM_QUESTIONS : slots.reduce((n, s) => n + s.tasks, 0),
+      kinds: slots.map((s) => s.name),
+    }
+  })
+}
+
 /** so viele Punkte braucht man von `total` zum Bestehen: EXAM_PASS, aufgerundet (32 von 40) */
 export function examNeeded(total: number): number {
   return Math.ceil(EXAM_PASS * total - 1e-9)

@@ -3,6 +3,8 @@
   // Wörter, Grammatik). Erzeugt aus den Lerninhalten (lib/syllabus.ts), zeigt also immer den aktuellen Stand und nur
   // geprüfte Inhalte. Die Lektionen sind zugeklappt, damit die Übersicht kurz bleibt. Aus der Übersicht einer Einheit
   // im Lernpfad (#/lehrplan?einheit=…) steht die Seite gleich bei dieser Einheit.
+  // Der Abschlusstest ist keine Lektion: Statt Wörtern und Grammatik stehen dort sein Aufbau (Teile mit Aufgaben) und
+  // der Ablauf (Dauer, Wertung, was nach „nicht bestanden“ kommt), mit denselben Zahlen wie der Test selbst (lib/exam.ts).
   import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
   import Hanzi from '../components/Hanzi.svelte'
@@ -11,6 +13,7 @@
   import RichText from '../components/RichText.svelte'
   import { insertKind } from '../lib/content'
   import { course } from '../lib/course.svelte'
+  import { EXAM_MINUTES, EXAM_PASS, examNeeded, examOutline, examTaskCount } from '../lib/exam'
   import { count, syllabus } from '../lib/syllabus'
   import { route } from '../lib/router.svelte'
   import { levelBadge } from '../lib/words'
@@ -20,6 +23,8 @@
   const shown = levels.filter((l) => l.units.length)
   /** Stufen ohne Lektionen */
   const later = levels.filter((l) => !l.units.length).map((l) => l.level)
+  /** Abschlusstest einer Stufe: ohne Lesetext fehlt dieser Teil */
+  const withReading = (level: number) => (data.readings.get(level) ?? []).length > 0
 
   /** alle Lektionen auf- oder zuklappen; danach lässt sich jede weiter einzeln umschalten */
   let all = $state(false)
@@ -68,13 +73,39 @@
             <summary>
               <span class="grow">
                 <span class="title">{l.title}</span>
-                <span class="muted small">Lektion {l.number} · {entry.facts.join(' · ')}</span>
+                <span class="muted small"
+                  >{#if l.kind === 'test'}Prüfung · {examTaskCount(withReading(l.level))} Aufgaben · etwa {EXAM_MINUTES} Minuten{:else}Lektion
+                    {l.number} · {entry.facts.join(' · ')}{/if}</span
+                >
               </span>
               <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>
             </summary>
             <div class="body">
               {#if l.goal}<p>{l.goal}</p>{/if}
               {#if l.scene}<p class="muted small"><RichText text={l.scene} /></p>{/if}
+              {#if l.kind === 'test'}
+                {@const total = examTaskCount(withReading(l.level))}
+                <p class="label">Aufbau</p>
+                <ul class="grammar">
+                  {#each examOutline(withReading(l.level)) as p (p.id)}
+                    <li>
+                      <span class="g-title"
+                        >{p.name} · {p.id === 'lesetext' ? count(p.tasks, 'Frage', 'Fragen') : count(p.tasks, 'Aufgabe', 'Aufgaben')}</span
+                      >
+                      <span class="muted small">{p.id === 'lesetext' ? 'zu einem kurzen, neuen Text' : p.kinds.join(', ')}</span>
+                    </li>
+                  {/each}
+                </ul>
+                <p class="label">Ablauf</p>
+                <p>
+                  Etwa {EXAM_MINUTES} Minuten, ohne Zeitlimit. Ob deine Antworten richtig sind, siehst du erst am Ende. Bestanden
+                  hast du ab {Math.round(EXAM_PASS * 100)} Prozent, also mit {examNeeded(total)} von {total} Punkten.
+                </p>
+                <p>
+                  Klappt es noch nicht, nennt die Auswertung die Einheiten mit den meisten Fehlern, jeweils mit ihrem Training.
+                  Deine Fehler übst du unter „Üben“ weiter, und den Test kannst du jederzeit mit neuen Aufgaben wiederholen.
+                </p>
+              {/if}
               {#if entry.words.length}
                 <p class="label">Neue Wörter</p>
                 <table class="words">

@@ -126,8 +126,10 @@
   .grammar.py h2 {
     line-height: 1.7;
   }
-  /* Kurzfassung: eigener Kasten, damit sie sich von Titel und Erklärung abhebt */
-  .summary {
+  /* Kurzfassung: eigener Kasten, damit sie sich von Titel und Erklärung abhebt; darunter etwas mehr Luft als zwischen
+     den Absätzen der Erklärung (Rückmeldung des Nutzers vom 30.11.2026) */
+  .grammar .summary {
+    margin-bottom: 10px;
     padding: 12px 14px;
     border-radius: 14px;
     background: var(--surface);

@@ -806,7 +806,7 @@ kbd.key,
   .fine-only {
     display: inline;
   }
-  .btn:not(:disabled):not(.primary):not(.good):not(.bad):hover,
+  .btn:not(:disabled, [aria-disabled='true']):not(.primary):not(.good):not(.bad):hover,
   .icon-btn:hover,
   .list-item:is(button, label, a):hover,
   .chip:not([aria-selected='true']):hover {
