@@ -11,6 +11,7 @@
   import { audio, canPlaySentence, playSentence } from '../../lib/audio.svelte'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
+  import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
   import type { ExamAnswer } from '../../lib/exam'
   import type { Exercise } from '../../lib/lesson/exercises'
@@ -56,7 +57,7 @@
     }
     if (chosen) return
     chosen = id
-    haptic(id === ex.id ? 'good' : 'bad')
+    answerCue(id === ex.id)
     onresult?.(id === ex.id)
   }
 

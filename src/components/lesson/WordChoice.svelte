@@ -13,6 +13,7 @@
   import SpeakButton from '../SpeakButton.svelte'
   import OptionMark from './OptionMark.svelte'
   import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
+  import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
@@ -66,7 +67,7 @@
     }
     if (chosen) return
     chosen = k
-    haptic(k === ex.key ? 'good' : 'bad')
+    answerCue(k === ex.key)
     onresult?.(k === ex.key)
   }
 

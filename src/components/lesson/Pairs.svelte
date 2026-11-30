@@ -9,6 +9,7 @@
   import { playKey } from '../../lib/audio.svelte'
   import { tapSounds } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
+  import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { wordItem } from '../../lib/memory'
@@ -45,12 +46,12 @@
     const [l, r] = [selL, selR]
     selL = selR = null
     if (l === r) {
-      haptic('good')
+      answerCue(true)
       matched = [...matched, l]
       justMatched = l
       if (matched.length === ex.keys.length) setTimeout(() => onresult(mistakes.size === 0, [...mistakes].map(wordItem)), 300)
     } else {
-      haptic('bad')
+      answerCue(false)
       mistakes.add(l)
       mistakes.add(r)
       onmistake?.([l, r].map(wordItem))

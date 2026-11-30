@@ -13,6 +13,7 @@
 // (PROVISIONAL_BASE: data/audio.json und audio/<Datei>, gemischte Quellen), Sätze ohne eigene Aufnahme setzt sie aus
 // den Wort-Aufnahmen zusammen. Beides ist in der Oberfläche als vorläufig gekennzeichnet und fällt weg, sobald die
 // Datenbank die Wörter und Sätze enthält.
+import type { CueNote } from './cue-notes'
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import type { Sentence } from './content'
 import { syllableFilesFromWords } from './pinyin-course'
@@ -554,6 +555,44 @@ export function playSyllable(key: string) {
   return playOne(`p:${key}`, () => syllableAudioUrl(key))
 }
 
+/** Ende des letzten Klangs für richtig oder falsch auf der Uhr seines AudioContext: Die Aussprache danach wartet es ab */
+let cue: { c: AudioContext; end: number } | null = null
+
+/**
+ * Kurzer Klang aus Tönen (lib/cue-notes.ts, Klänge für richtig und falsch): sanft ein- und ausgeblendet, unabhängig von
+ * der laufenden Aussprache (stopAudio hält ihn nicht an). Wirkt nur aus einer Berührung heraus, wie alles hier.
+ */
+export function playNotes(notes: readonly CueNote[]) {
+  const c = prepare()
+  if (!c || c.state === 'closed') return
+  try {
+    const t0 = c.currentTime + 0.01
+    let end = t0
+    for (const n of notes) {
+      const a = t0 + n.at
+      const e = a + n.dur
+      const osc = c.createOscillator()
+      osc.type = n.wave
+      osc.frequency.setValueAtTime(n.f, a)
+      if (n.to) osc.frequency.exponentialRampToValueAtTime(n.to, e)
+      const gain = c.createGain()
+      gain.gain.setValueAtTime(0.0001, a)
+      gain.gain.exponentialRampToValueAtTime(n.gain, a + 0.008)
+      gain.gain.exponentialRampToValueAtTime(0.0001, e)
+      osc.connect(gain).connect(c.destination)
+      osc.start(a)
+      osc.stop(e + 0.02)
+      end = Math.max(end, e)
+    }
+    cue = { c, end: end + 0.03 }
+  } catch {
+    // ohne Klang weiter
+  }
+}
+
+/** frühester Beginn einer Aufnahme: nicht in einen gerade spielenden Klang hinein */
+const startTime = (c: AudioContext, lead = 0) => Math.max(c.currentTime + lead, cue?.c === c ? cue.end : 0)
+
 /** eine einzelne Aufnahme abspielen; `playing` steht solange in audio.playing */
 async function playOne(playing: string, resolve: () => string | undefined) {
   if (!resolve()) return
@@ -564,10 +603,10 @@ async function playOne(playing: string, resolve: () => string | undefined) {
     if (!(await running(c))) return
     stopAudio()
     const src = source(c, url, buffer)
-    const t = c.currentTime
+    const t = startTime(c)
     sources = [src]
     audio.playing = playing
-    src.start()
+    src.start(t)
     watch(c, src, t, t + buffer.duration)
   } catch {
     audio.playing = null
@@ -596,7 +635,7 @@ export async function playSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>)
       if (!(await running(c))) return
       stopAudio()
       const src = source(c, url, buffer)
-      const t = c.currentTime + 0.02
+      const t = startTime(c, 0.02)
       sources = [src]
       audio.playing = playing
       src.start(t)
@@ -606,7 +645,7 @@ export async function playSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>)
     const loaded = await Promise.all(s.words.map((k) => latest(() => wordAudioUrl(k))))
     if (!(await running(c))) return
     stopAudio()
-    const t0 = c.currentTime + 0.05
+    const t0 = startTime(c, 0.05)
     let t = t0
     const starts: number[] = []
     loaded.forEach(({ url, data: buffer }) => {
