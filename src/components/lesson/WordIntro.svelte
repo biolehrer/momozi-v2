@@ -1,7 +1,8 @@
 <script lang="ts">
   // Neues Wort vorstellen: Zeichen, Pinyin, Bedeutung, Aussprache (spielt automatisch, wenn eingestellt). Das Abzeichen
   // nennt die HSK-Stufe, bei Wörtern aus einer höheren Stufe als die Lektion mit „vorgezogen“, sonst „Zusatzwort“.
-  // Darunter die Strichfolge, die sich beim Erscheinen einmal aufbaut (StrokeOrder.svelte). Weitere Bedeutungen sind
+  // Darunter die Strichfolge, die sich beim Erscheinen einmal aufbaut, bei Wörtern aus mehreren Zeichen mit ihrer
+  // Zerlegung (你 du + 好 gut, content/hskN/word-parts.json; StrokeOrder.svelte). Weitere Bedeutungen sind
   // eingeklappt („Weitere Bedeutungen“): Ihre Beispiele enthalten oft Zeichen, die man noch nicht kennt.
   import { onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
@@ -48,7 +49,7 @@
       </button>
       {#if alsoOpen}<p class="also-line">{also}</p>{/if}
     {/if}
-    {#key key}<StrokeOrder s={w.s} n={w.n} />{/key}
+    {#key key}<StrokeOrder s={w.s} n={w.n} parts={data.parts.get(key)} />{/key}
     <div class="tags">
       <span class="badge">{levelBadge(level, lessonLevel)}</span>
       {#if audio.ready && isProvisionalWord(key)}<span class="badge">Aussprache vorläufig</span>{/if}

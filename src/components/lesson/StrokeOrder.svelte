@@ -5,19 +5,35 @@
   // seines Tons wie das große Zeichen darüber. Bei „Bewegung reduzieren“ steht das Wort gleich fertig da.
   // Hanzi Writer lädt erst hier (eigener Teil des Codes), die Strichdaten wie unter „Zeichen üben“ (lib/zeichen/strokes.ts,
   // offline aus dem Zwischenspeicher). Fehlen sie, steht das Zeichen als Schrift im Kästchen.
+  // Zerlegung (parts, aus content/hskN/word-parts.json): Unter jedem Teil steht kurz, was er im Wort bedeutet (你 du,
+  // 好 gut); ein Teil aus mehreren Zeichen (出租 vermieten) hält seine Kästchen zusammen. Reine Funktion in Klammern
+  // steht kursiv. Ohne Zerlegung nur die Kästchen.
   import type HanziWriter from 'hanzi-writer'
   import { onDestroy, onMount, untrack } from 'svelte'
   import { app } from '../../lib/state.svelte'
+  import type { WordPart } from '../../lib/content'
   import { REPLAY, charBudget, strokePace, type StrokePace } from '../../lib/stroke-pace'
   import { coloredChars } from '../../lib/tone-colors'
   import { loadStrokes } from '../../lib/zeichen/strokes'
 
-  let { s, n }: { s: string; n: string } = $props()
+  let { s, n, parts }: { s: string; n: string; parts?: readonly WordPart[] } = $props()
 
   /** Kantenlänge eines Kästchens (px) */
   const SIZE = 76
   /** Schriftzeichen des Wortes (ohne Satzzeichen); für ein anderes Wort legt WordIntro die Strichfolge neu an ({#key}) */
   const chars = untrack(() => [...s].filter((ch) => /\p{Script=Han}/u.test(ch)))
+  /** Kästchen in Gruppen: je Teil der Zerlegung mit seiner Bedeutung, sonst jedes Zeichen für sich */
+  const groups = $derived.by(() => {
+    if (parts && parts.map(([zh]) => zh).join('') === chars.join('')) {
+      let at = 0
+      return parts.map(([zh, de]) => {
+        const idx = [...zh].map((_, k) => at + k)
+        at += idx.length
+        return { idx, de }
+      })
+    }
+    return chars.map((_, i) => ({ idx: [i], de: '' }))
+  })
   const tones = $derived(app.settings.toneColors ? coloredChars(s, n)?.filter((c) => /\p{Script=Han}/u.test(c.ch)) : null)
 
   const hosts: HTMLDivElement[] = $state([])
@@ -126,23 +142,33 @@
   })
 </script>
 
+{#snippet tile(i: number)}
+  {@const ch = chars[i]}
+  <button class="tile" aria-label="Strichfolge von {ch} abspielen" title="Strichfolge abspielen" onclick={() => replay(i)}>
+    <svg class="grid" viewBox="0 0 100 100" aria-hidden="true" preserveAspectRatio="none">
+      <rect x="0.5" y="0.5" width="99" height="99" rx="6" class="frame" />
+      <line x1="2" y1="2" x2="98" y2="98" />
+      <line x1="98" y1="2" x2="2" y2="98" />
+      <line x1="50" y1="0.5" x2="50" y2="99.5" />
+      <line x1="0.5" y1="50" x2="99.5" y2="50" />
+    </svg>
+    {#if failed[i]}
+      <span class="plain" lang="zh-Hans">{ch}</span>
+    {:else}
+      <div class="host" bind:this={hosts[i]} aria-hidden="true"></div>
+    {/if}
+  </button>
+{/snippet}
+
 {#if chars.length}
-  <div class="strokes" role="group" aria-label="Strichfolge">
-    {#each chars as ch, i (i)}
-      <button class="tile" aria-label="Strichfolge von {ch} abspielen" title="Strichfolge abspielen" onclick={() => replay(i)}>
-        <svg class="grid" viewBox="0 0 100 100" aria-hidden="true" preserveAspectRatio="none">
-          <rect x="0.5" y="0.5" width="99" height="99" rx="6" class="frame" />
-          <line x1="2" y1="2" x2="98" y2="98" />
-          <line x1="98" y1="2" x2="2" y2="98" />
-          <line x1="50" y1="0.5" x2="50" y2="99.5" />
-          <line x1="0.5" y1="50" x2="99.5" y2="50" />
-        </svg>
-        {#if failed[i]}
-          <span class="plain" lang="zh-Hans">{ch}</span>
-        {:else}
-          <div class="host" bind:this={hosts[i]} aria-hidden="true"></div>
-        {/if}
-      </button>
+  <div class="strokes" role="group" aria-label={groups.some((g) => g.de) ? 'Strichfolge und Zerlegung' : 'Strichfolge'}>
+    {#each groups as g, gi (gi)}
+      <div class="part">
+        <div class="tiles">
+          {#each g.idx as i (i)}{@render tile(i)}{/each}
+        </div>
+        {#if g.de}<span class="part-de" class:fn={g.de.startsWith('(')}>{g.de}</span>{/if}
+      </div>
     {/each}
   </div>
 {/if}
@@ -150,9 +176,33 @@
 <style>
   .strokes {
     display: flex;
-    gap: 10px;
+    gap: 10px 16px;
     justify-content: center;
+    align-items: flex-start;
     flex-wrap: wrap;
+  }
+  .part {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  .tiles {
+    display: flex;
+    gap: 4px;
+  }
+  /* Bedeutung des Teils: höchstens so breit wie seine Kästchen, sonst umbrechen */
+  .part-de {
+    width: 0;
+    min-width: 100%;
+    font-size: 0.8rem;
+    line-height: 1.25;
+    text-align: center;
+    color: var(--muted);
+    text-wrap: balance;
+  }
+  .part-de.fn {
+    font-style: italic;
   }
   .tile {
     position: relative;

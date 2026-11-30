@@ -314,6 +314,20 @@ export interface ExtraWordsFile {
 }
 
 /**
+ * Ein Teil eines Wortes für die Zerlegung auf der Karte „Neues Wort“: Zeichen (eins oder ein bekanntes Teilwort) und
+ * kurze deutsche Bedeutung, wie das Zeichen im Wort gemeint ist. Reine Funktion steht in Klammern: „(Mehrzahl)“.
+ */
+export type WordPart = readonly [zh: string, de: string]
+
+/** content/hskN/word-parts.json: Zerlegung ausgewählter Wörter aus mehreren Zeichen (你好 → 你 du + 好 gut) */
+export interface WordPartsFile {
+  level: number
+  reviewed?: Reviewed
+  /** Wortschlüssel → Teile in Wortfolge; zusammen genau die Zeichen des Wortes */
+  words: Record<string, WordPart[]>
+}
+
+/**
  * Gültiger Prüfvermerk? Form und Datum; Einzelheiten meldet die Inhaltsprüfung (checkReviewed). Ohne `today` wird
  * nicht geprüft, ob das Datum in der Zukunft liegt – die App soll Inhalte nicht verstecken, nur weil die Uhr eines
  * Geräts falsch geht (die Inhaltsprüfung prüft das beim Einchecken).

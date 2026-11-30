@@ -22,6 +22,8 @@ import {
   type Sentence,
   type SentenceFile,
   type StoryFile,
+  type WordPart,
+  type WordPartsFile,
   zeichenNodes,
 } from './content'
 import { loadWordList } from './data'
@@ -52,6 +54,8 @@ export interface Course extends CourseIndex {
   texts: ReadonlyMap<string, ReadingText>
   /** geprüfte Lesetexte für den Abschlusstest je Stufe */
   readings: ReadonlyMap<number, readonly ReadingText[]>
+  /** Zerlegung ausgewählter Wörter für die Karte „Neues Wort“ (content/hskN/word-parts.json, nur mit Prüfvermerk) */
+  parts: ReadonlyMap<string, readonly WordPart[]>
 }
 
 let data = $state.raw<Course | null>(null)
@@ -116,9 +120,10 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const grammar = new Map<string, GrammarPoint>()
   const texts = new Map<string, ReadingText>()
   const readings = new Map<number, ReadingText[]>()
+  const parts = new Map<string, readonly WordPart[]>()
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -126,7 +131,9 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<ConversationFile>(`/content/hsk${level}/conversations.json`),
         content<PodcastFile>(`/content/hsk${level}/podcasts.json`),
         content<ExamFile>(`/content/hsk${level}/exam.json`),
+        content<WordPartsFile>(`/content/hsk${level}/word-parts.json`),
       ])
+      if (wp && isReviewed(wp.reviewed)) for (const [k, v] of Object.entries(wp.words)) parts.set(k, v)
       if (l) lessonFiles.push(l)
       for (const x of s?.sentences ?? []) sentences.set(x.id, x)
       if (s) levelSentences.set(level, s.sentences.map((x) => x.id))
@@ -150,6 +157,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     steps: pathSteps(path, nodes),
     texts,
     readings,
+    parts,
     words,
     sentences,
     grammar,
