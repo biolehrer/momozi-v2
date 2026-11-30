@@ -2,7 +2,7 @@ import { createEmptyCard, fsrs, Rating, State } from 'ts-fsrs'
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import { wordKey, type Word } from '../types'
-import { cardId, dailyCounts, isDue, NEXT_SHOWN, overviewOf, planSession, SECURE_DAYS, toneQuizPossible, typesFor, uniteWords } from './plan'
+import { cardId, isDue, NEXT_SHOWN, overviewOf, planSession, SECURE_DAYS, toneQuizPossible, typesFor, uniteWords } from './plan'
 import type { CardRecord, QuizType } from './types'
 
 const ALL: Record<QuizType, boolean> = { write: true, pinyin: true, tone: true, meaning: true }
@@ -131,25 +131,5 @@ describe('Überblick und Übungsrunde', () => {
   it('Karten ausgeschalteter Abfragearten kommen nicht dran', () => {
     const items = planSession([ni], cards, { enabled: { ...ALL, write: false }, newLimit: 0, now: NOW })
     expect(items).toEqual([])
-  })
-})
-
-describe('dailyCounts', () => {
-  // Montag, 30.11.2026, 9 Uhr in Gerätezeit (die Tage zählen in Gerätezeit, die Zeitzone der Tests ist beliebig)
-  const MONDAY = new Date(2026, 10, 30, 9).getTime()
-
-  it('zählt Antworten je Tag der letzten Woche, ältester Tag zuerst, mit Wochentag', () => {
-    const at = (daysAgo: number, hour: number) => {
-      return new Date(2026, 10, 30 - daysAgo, hour).getTime()
-    }
-    const days = dailyCounts([at(0, 8), at(0, 23), at(1, 0), at(6, 12), at(7, 23), MONDAY + DAY], MONDAY)
-    expect(days).toHaveLength(7)
-    expect(days.map((d) => d.count)).toEqual([1, 0, 0, 0, 0, 1, 2])
-    expect(days.map((d) => d.weekday)).toEqual(['Di', 'Mi', 'Do', 'Fr', 'Sa', 'So', 'Mo'])
-    expect(days[6].day).toBe('2026-11-30')
-  })
-
-  it('kennt die Zahl der Tage', () => {
-    expect(dailyCounts([], MONDAY, 3).map((d) => d.day)).toEqual(['2026-11-28', '2026-11-29', '2026-11-30'])
   })
 })

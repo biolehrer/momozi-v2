@@ -65,7 +65,7 @@
         </button>
       {/if}
       <button class="tile hue-8" onclick={() => go('/zeichen')}>
-        <span class="tile-icon" aria-hidden="true"><Icon name="brush" size={26} /></span>
+        <span class="tile-icon hanzi zh" lang="zh-Hans" aria-hidden="true">字</span>
         <span class="tile-title">Zeichen üben</span>
         <span class="tile-sub">Schreiben mit Strichfolge, Wörter und Decks</span>
       </button>
@@ -212,6 +212,11 @@
   .tile.soon .tile-icon,
   .tile.soon .tile-title {
     opacity: 0.6;
+  }
+  /* 字 (zì, Schriftzeichen) als Symbol für „Zeichen üben“ */
+  .hanzi {
+    font-size: 1.6rem;
+    line-height: 1;
   }
   .glyph {
     font-size: 1.05rem;

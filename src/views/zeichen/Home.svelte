@@ -1,25 +1,20 @@
 <script lang="ts">
-  // Reiter „Zeichnen“ (#/zeichen). Zwei Karten, ein Knopf:
-  //  - Lernstand der gewählten Quelle: oben die Aufklapp-Auswahl (Zeichen aus den Lektionen oder Meine Decks,
-  //    lib/zeichen/settings.ts), dann wie viele Wörter gelernt sind, aufgeteilt in sicher, am Lernen und noch neu, was
-  //    heute fällig ist und welche Zeichen als Nächstes kommen
-  //  - die Übung der letzten sieben Tage (Antworten je Tag, alle Decks) und die Tagesserie
-  // Unten „Üben starten“ (oder eine offene Runde fortsetzen) und darüber klein „Frei zeichnen“. Die Zahlen rechnet
+  // Reiter „Zeichnen“ (#/zeichen). Eine Karte mit dem Lernstand der gewählten Quelle: oben die Aufklapp-Auswahl
+  // (Zeichen aus den Lektionen oder Meine Decks, lib/zeichen/settings.ts), dann wie viele Wörter gelernt sind,
+  // aufgeteilt in sicher, am Lernen und noch neu, was heute fällig ist und welche Zeichen als Nächstes kommen. Unten „Üben starten“ (oder eine offene Runde fortsetzen) und darüber klein „Frei zeichnen“. Die Zahlen rechnet
   // lib/zeichen/plan.ts.
   import Hanzi from '../../components/Hanzi.svelte'
   import Icon from '../../components/Icon.svelte'
   import SourceMenu from '../../components/zeichen/SourceMenu.svelte'
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
   import { go } from '../../lib/router.svelte'
-  import { streak } from '../../lib/streak.svelte'
-  import type { DayCount, Overview } from '../../lib/zeichen/plan'
+  import type { Overview } from '../../lib/zeichen/plan'
   import { sessionMatches } from '../../lib/zeichen/settings'
-  import { introducedKeys, overview, recentActivity, resumableSession } from '../../lib/zeichen/srs'
+  import { introducedKeys, overview, resumableSession } from '../../lib/zeichen/srs'
   import { deckName, lessonWords, practiceDecks, setSource, zeichen } from '../../lib/zeichen/state.svelte'
   import type { PracticeSource } from '../../lib/zeichen/types'
 
   let ov = $state<Overview | null>(null)
-  let days = $state<DayCount[]>([])
   let resumeLeft = $state(0)
   let resumeDeck = $state('')
   /** schon kennengelernte Wörter (alle Decks) */
@@ -45,11 +40,10 @@
   $effect(() => {
     const settings = $state.snapshot(zeichen.settings)
     let stale = false
-    void Promise.all([overview(), resumableSession(), introducedKeys(), recentActivity()]).then(([o, s, k, d]) => {
+    void Promise.all([overview(), resumableSession(), introducedKeys()]).then(([o, s, k]) => {
       if (stale) return
       ov = o
       known = k.size
-      days = d
       const open = s && sessionMatches(s, settings.source) ? s : undefined
       resumeLeft = open ? open.items.length - open.index : 0
       resumeDeck = open?.deckId ? deckName(open.deckId) : ''
@@ -68,13 +62,10 @@
   )
   const learning = $derived(ov ? ov.learned - ov.secure : 0)
   const fresh = $derived(ov ? ov.total - ov.learned : 0)
-  const maxDay = $derived(Math.max(1, ...days.map((d) => d.count)))
-  const week = $derived(days.reduce((n, d) => n + d.count, 0))
 
   function count(n: number) {
     return `${n} ${n === 1 ? 'Wort' : 'Wörter'}`
   }
-  const answers = (n: number) => `${n} ${n === 1 ? 'Antwort' : 'Antworten'}`
 </script>
 
 <ZeichenNav />
@@ -161,33 +152,6 @@
     {/if}
   </section>
 
-  <section class="card week" aria-label="Deine Übung der letzten sieben Tage">
-    <div class="week-head">
-      <span class="title">Letzte 7 Tage</span>
-      {#if streak.days > 0}
-        <span class="streak small" class:lit={streak.today}>
-          <Icon name="flame" size={16} />
-          {streak.days}
-          {streak.days === 1 ? 'Tag' : 'Tage'} in Folge
-        </span>
-      {/if}
-    </div>
-    <ol class="cols">
-      {#each days as d, i (d.day)}
-        {@const today = i === days.length - 1}
-        <li class="col" title="{today ? 'Heute' : d.weekday}: {answers(d.count)}" aria-label="{today ? 'Heute' : d.weekday}: {answers(d.count)}">
-          <span class="val small" aria-hidden="true">{today && d.count ? d.count : ''}</span>
-          <span class="area" aria-hidden="true">
-            {#if d.count}<span class="bar" class:today style:height="{(d.count / maxDay) * 100}%"></span>{/if}
-          </span>
-          <span class="wd small" class:today aria-hidden="true">{today ? 'heute' : d.weekday}</span>
-        </li>
-      {/each}
-    </ol>
-    <p class="sum small muted">
-      {week ? `${answers(week)} in Zeichen üben` : 'Noch nichts geübt. Jede Antwort in einer Übungsrunde zählt hier.'}
-    </p>
-  </section>
 </div>
 
 <div class="dock tall">
@@ -342,71 +306,6 @@
   .small-btn {
     min-height: 44px;
     margin-top: 8px;
-  }
-
-  /* Übung der letzten sieben Tage: eine Reihe, heute hervorgehoben, die übrigen Tage zurückgenommen */
-  .week-head {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .title {
-    font-weight: 650;
-    flex: 1;
-  }
-  .streak {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    color: var(--muted);
-  }
-  .streak.lit :global(svg) {
-    color: var(--hint);
-  }
-  .cols {
-    list-style: none;
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    margin: 10px 0 0;
-    padding: 0;
-  }
-  .col {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-  .val {
-    height: 1.4em;
-    font-weight: 650;
-  }
-  .area {
-    position: relative;
-    width: 100%;
-    height: 72px;
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    border-bottom: 1px solid var(--line);
-  }
-  .bar {
-    width: min(22px, 60%);
-    min-height: 3px;
-    border-radius: 4px 4px 0 0;
-    background: color-mix(in oklab, var(--muted) 40%, var(--surface));
-  }
-  .bar.today {
-    background: var(--accent);
-  }
-  .wd {
-    margin-top: 6px;
-    color: var(--muted);
-  }
-  .wd.today {
-    color: var(--ink);
-    font-weight: 650;
-  }
-  .sum {
-    margin: 10px 0 0;
   }
 
   /* „Frei zeichnen“ klein und ruhig über dem Knopf zum Üben; der Grund des Docks deckt auch diese Zeile */

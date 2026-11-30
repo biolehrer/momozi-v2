@@ -153,30 +153,3 @@ export function planSession(
     rand,
   )
 }
-
-const WEEKDAYS = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa']
-
-export interface DayCount {
-  /** „JJJJ-MM-TT“ */
-  day: string
-  /** Mo, Di, … */
-  weekday: string
-  count: number
-}
-
-/** Antworten je Tag (Gerätezeit) über die letzten `days` Tage bis heute, ältester zuerst; ältere Zeiten zählen nicht */
-export function dailyCounts(times: Iterable<number>, now: number, days = 7): DayCount[] {
-  const today = new Date(now)
-  const out: DayCount[] = []
-  const index = new Map<string, number>()
-  for (let i = days - 1; i >= 0; i--) {
-    const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() - i)
-    index.set(dayString(d), out.length)
-    out.push({ day: dayString(d), weekday: WEEKDAYS[d.getDay()], count: 0 })
-  }
-  for (const t of times) {
-    const i = index.get(dayString(new Date(t)))
-    if (i !== undefined) out[i].count++
-  }
-  return out
-}
