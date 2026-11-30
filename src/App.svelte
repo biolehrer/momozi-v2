@@ -27,6 +27,7 @@
   import PracticeHub from './views/PracticeHub.svelte'
   import Settings from './views/Settings.svelte'
   import SpeakTrial from './views/SpeakTrial.svelte'
+  import Storage from './views/Storage.svelte'
   import Story from './views/Story.svelte'
   import Syllabus from './views/Syllabus.svelte'
   import TonePractice from './views/TonePractice.svelte'
@@ -38,7 +39,7 @@
   })
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
-  const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
+  const narrow = $derived(['/einstellungen', '/speicher', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
   /**
    * Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch, Hörübung Töne, eine Etappe
    * unter „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines Zeichen-Knotens im Pfad) und freies
@@ -147,6 +148,8 @@
         <ClipsHome />
       {:else if route.path === '/einstellungen'}
         <Settings />
+      {:else if route.path === '/speicher'}
+        <Storage />
       {:else if route.path === '/lizenzen'}
         <Licenses />
       {:else if route.path === '/lehrplan'}

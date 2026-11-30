@@ -1,7 +1,7 @@
 // Offline-Vorrat (Logik aus Momozi): Aussprache der Wörter und Sätze, die als Nächstes drankommen, wird still im
 // Hintergrund in denselben Zwischenspeicher gelegt, den auch der Service Worker nutzt (vite.config.ts,
 // runtimeCaching). Im Lernpfad sind das die aktuelle und die nächste Lektion (App.svelte).
-// Dazu der Abschnitt „Speicher“ in den Optionen (components/StorageSetting.svelte): belegten Platz je
+// Dazu die Seite „Speicher“ (views/Storage.svelte, Optionen → Speicher verwalten): belegten Platz je
 // Zwischenspeicher messen, auf Wunsch alles einer HSK-Stufe für unterwegs laden (Ton und Strichfolgen) und die
 // Zwischenspeicher leeren. Rechenlogik dazu in lib/storage.ts.
 import { DICT_URL } from './data'

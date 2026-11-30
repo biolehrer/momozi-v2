@@ -15,7 +15,7 @@
   ] as const
 
   function isCurrent(path: string) {
-    if (path === '/einstellungen') return ['/einstellungen', '/lizenzen', '/lehrplan'].includes(route.path)
+    if (path === '/einstellungen') return ['/einstellungen', '/speicher', '/lizenzen', '/lehrplan'].includes(route.path)
     // „Zeichen üben“, „Pinyin üben“ und die Clips mit allen Unterseiten (#/zeichen/…, #/pinyin/…, #/clips/…) gehören zu „Üben“
     if (path === '/ueben')
       return (
