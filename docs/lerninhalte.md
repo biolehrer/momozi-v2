@@ -13,6 +13,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/conversations.json` | Gespräche der Stufe: Rollenspiele in Alltagssituationen (nach dem Weg fragen, bestellen …) mit Verständnisfragen |
 | `content/hsk<N>/podcasts.json` | Podcast-Skripte der Stufe: wenige Hörtexte für zwei Stimmen mit Verständnisfragen, Aufnahmen kommen später |
 | `content/hsk<N>/exam.json` | Lesetexte für den Abschlusstest der Stufe, siehe „Abschlusstest“ |
+| `content/hsk<N>/word-parts.json` | Zerlegung von Wörtern aus mehreren Zeichen für die Karte „Neues Wort“ (你好 → 你 du + 好 gut), siehe „word-parts.json“ |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter), siehe „Zusatzwortschatz“ |
 | `content/toene.json` | Seite „Töne“ im Tab „Üben“: Erklärung der Töne, Tonpaare, Tonänderungen, Wörter für die Hörübung |
 | `content/pinyin.json` | Bereich „Pinyin üben“ im Tab „Üben“: Etappen mit Aussprachehilfen und Hörübungen, siehe „pinyin.json“ |
@@ -229,6 +230,23 @@ Kultur-Einschübe (etwa wie chinesische Namen aufgebaut sind) stehen in derselbe
 3. Wörter der geprüften Listen: möglichst wenige Wörter, bei Gleichstand Wörter des Kurses (HSK-Listen bis zur Stufe des Punkts und Zusatzwörter), sonst die übrigen HSK-Listen. Wie bei Sätzen mit den gesprochenen Tönen von 一 und 不 und dem leichten 个, ohne 3.-Ton-Sandhi.
 
 Lässt sich das Pinyin nicht eindeutig bestimmen (ein Zeichen steht in keiner Liste, ein Wort hat mehrere Lesungen, bei 一点 hängt der Ton von der Bedeutung ab), ist das ein Fehler der Inhaltsprüfung; Abhilfe ist Pinyin in Klammern dahinter. Ausgenommen ist 儿 allein: Gemeint ist das Zeichen als Endung (Erhua), es bleibt ohne Pinyin. Ein Wort bricht dabei nicht über zwei Zeilen, und alle Zeilen haben denselben Abstand, ob mit Pinyin oder ohne.
+
+## word-parts.json
+
+Auf der Karte „Neues Wort“ steht unter jedem Zeichen seine Strichfolge; bei Wörtern aus mehreren Zeichen darunter kurz, was jeder Teil im Wort bedeutet. Das schlägt die Brücke zu „Wörtlich: …“ in der Rückmeldung und hilft beim Merken (电脑 Strom + Gehirn).
+
+```json
+{ "level": 1, "reviewed": { "by": "Claude", "date": "2026-11-30" },
+  "words": {
+    "你好|ni3 hao3": [["你", "du"], ["好", "gut"]],
+    "出租车|chu1 zu1 che1": [["出租", "vermieten"], ["车", "Wagen"]],
+    "一点儿|yi4 dian3 r5": [["一", "eins"], ["点", "Punkt"], ["儿", "(r-Endung)"]] } }
+```
+
+- `words`: Wortschlüssel → Teile in Wortfolge, je Teil `[Zeichen, Bedeutung]`. Zusammen ergeben die Teile genau die Zeichen des Wortes. Ein Teil ist meist ein Zeichen, kann aber ein Teilwort sein, das man als Ganzes kennt (出租 vermieten, 朋友 Freund, 星期 Woche); seine Kästchen stehen dann zusammen.
+- Die Bedeutung sagt, was der Teil in diesem Wort bedeutet, kurz (höchstens 18 Zeichen, passt unter ein Kästchen), ohne chinesische Zeichen. Reine Funktion steht ganz in Klammern und erscheint kursiv: `(Mehrzahl)` (们), `(Zählwort)` (个), `(Nachsilbe)` (子 in 桌子), `(r-Endung)` (儿 in 哪儿), `(Vorsilbe)` (老 in 老师).
+- Nur Wörter, bei denen die Zerlegung hilft und nicht in die Irre führt. Undurchsichtige Wörter (对不起, 什么, 知道) und Verdopplungen (哥哥, 妈妈) bleiben ohne Eintrag; ihre Karte zeigt nur die Strichfolge.
+- `npm run check:content` prüft: Wort aus den HSK-Listen oder Zusatzwörtern mit mehreren Zeichen, mindestens zwei Teile, Teile ergeben das Wort, Bedeutungen kurz und deutsch, Prüfvermerk (`scripts/content/parts-rules.ts`). Ob eine Bedeutung stimmt, prüft der Mensch.
 
 ## extra-words.json
 

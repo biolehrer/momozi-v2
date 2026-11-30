@@ -9,6 +9,7 @@ import path from 'node:path'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
+import { checkWordParts } from './content/parts-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkPlans, type CourseFiles } from './content/plan-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
@@ -144,6 +145,11 @@ function courseWords(): Map<string, Word> {
   return words
 }
 
+// Zerlegung von Wörtern für die Karte „Neues Wort“ (Typen: WordPartsFile in src/lib/content.ts, Regeln:
+// scripts/content/parts-rules.ts)
+for (const f of files.filter((f) => /^content\/hsk\d+\/word-parts\.json$/.test(f)))
+  section(`Zerlegung ${f.split('/')[1].toUpperCase()}`, () => checkWordParts(f, readJson(f), { words: courseWords(), today }))
+
 // Bereich „Töne“ (Typen: src/lib/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
 // Zusatzwörtern.
 const TONES = 'content/toene.json'
@@ -207,7 +213,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts|exam)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts|exam|word-parts)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,
