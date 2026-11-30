@@ -1,70 +1,34 @@
 <script lang="ts">
   // Reiter „Tabelle“ unter „Pinyin üben“ (#/pinyin/tabelle): alle Silben des Hochchinesischen, Anlaute als Spalten,
   // Auslaute als Zeilen (lib/pinyin-table.ts). Die Tabelle scrollt in einem eigenen Feld in beide Richtungen, Kopfzeile
-  // und erste Spalte bleiben stehen. Antippen einer Silbe öffnet ein kleines Fenster mit den vier Tönen zum Anhören, je
-  // mit einem einsilbigen Wort aus den HSK-Listen als Beispiel, und dem Weg zu den Etappen, die Anlaut und Auslaut
-  // erklären. Silben ohne jede Aufnahme stehen blass; einzelne fehlende Töne heißen im Fenster „Ton kommt noch“.
-  import Hanzi from '../../components/Hanzi.svelte'
-  import Popup from '../../components/Popup.svelte'
-  import ToneContour from '../../components/tones/ToneContour.svelte'
-  import { audio, hasSyllableAudio, playSyllable, preloadSyllables } from '../../lib/audio.svelte'
-  import { course } from '../../lib/course.svelte'
-  import { shortMeaning } from '../../lib/lesson/distractors'
-  import { examplesBySyllable, NO_INITIAL_STAGE, stagesBySound, type PinyinFile } from '../../lib/pinyin-course'
-  import { cellOf, markSyllable, syllableAt, syllableKey, TABLE_FINALS, TABLE_INITIALS } from '../../lib/pinyin-table'
-  import { go } from '../../lib/router.svelte'
-  import type { ToneNumber } from '../../lib/tones'
+  // und erste Spalte bleiben stehen. Antippen spielt die Silbe einmal, normal gesprochen (meist im gleichbleibenden
+  // 1. Ton, plainSyllableKey); die vier Töne übt der Bereich „Töne“. Wunsch des Nutzers vom 30.11.2026: vier Töne je
+  // Silbe waren hier zu viel. Silben ohne Aufnahme stehen blass.
+  import { audio, plainSyllable, preloadSyllables, playSyllable } from '../../lib/audio.svelte'
+  import { syllableAt, TABLE_FINALS, TABLE_INITIALS } from '../../lib/pinyin-table'
 
-  let { file }: { file: PinyinFile } = $props()
-
-  const TONES = [1, 2, 3, 4] as const
   /** Anlautgruppen wie in den Etappen; jede zweite Gruppe leicht getönt */
   const GROUPS = [[''], ['b', 'p', 'm', 'f'], ['d', 't', 'n', 'l'], ['g', 'k', 'h'], ['j', 'q', 'x'], ['zh', 'ch', 'sh', 'r'], ['z', 'c', 's']]
   const groupOf = new Map(GROUPS.flatMap((g, i) => g.map((x) => [x, i] as const)))
 
-  const data = course.data!
-  const examples = examplesBySyllable(data.words, (k) => data.wordLevel.get(k), (k) => !!data.names?.has(k))
-  const initialStages = $derived(stagesBySound(file, 'initial'))
-  const finalStages = $derived(stagesBySound(file, 'final'))
-
-  let open = $state<string | null>(null)
-
-  /** hat die Silbe in mindestens einem Ton eine Aufnahme? */
-  function audible(syl: string): boolean {
+  /** Aufnahme je Silbe, neu bestimmt, sobald ein neuer Index da ist */
+  const keys = $derived.by(() => {
     void audio.stamp
-    return audio.ready && TONES.some((t) => hasSyllableAudio(syllableKey(syl, t)))
-  }
-
-  function show(syl: string) {
-    open = syl
-    preloadSyllables(TONES.map((t) => syllableKey(syl, t)))
-  }
-
-  const cell = $derived(open ? cellOf(open) : null)
-  const finalLabel = $derived(cell ? (TABLE_FINALS.find((f) => f.id === cell.final)?.label ?? cell.final) : '')
-  const written = $derived(open ? open.replace(/v/g, 'ü') : '')
-  /** Zusammensetzung der Silbe in Worten; die Schreibweise nur, wenn sie von Anlaut + Auslaut abweicht (yi, ju, gui) */
-  const parts = $derived.by(() => {
-    if (!cell) return ''
-    const both = cell.initial ? `Anlaut ${cell.initial} + Auslaut ${finalLabel}` : `ohne Anlaut, Auslaut ${finalLabel}`
-    const plain = `${cell.initial}${finalLabel.replace(/^-/, '')}`
-    return plain === written ? both : `${both}, geschrieben ${written}`
+    const out = new Map<string, string | undefined>()
+    if (!audio.ready) return out
+    for (const f of TABLE_FINALS) {
+      for (const i of TABLE_INITIALS) {
+        const syl = syllableAt(i, f.id)
+        if (syl) out.set(syl, plainSyllable(syl))
+      }
+    }
+    return out
   })
-  const initialStage = $derived(cell ? initialStages.get(cell.initial) : undefined)
-  const finalStage = $derived(finalLabel ? finalStages.get(finalLabel) : undefined)
-  /** Etappe zur Schreibweise bei Silben ohne Anlaut (y und w) */
-  const spellingStage = $derived(
-    cell && !cell.initial && /^[iuv]/.test(cell.final) ? file.units.flatMap((u) => u.stages).find((s) => s.id === NO_INITIAL_STAGE) : undefined,
-  )
-
-  function openStage(id: string) {
-    open = null
-    go(`/pinyin/etappe?id=${id}`)
-  }
+  const anyMute = $derived(audio.ready && [...keys.values()].some((k) => !k))
 </script>
 
 <div class="page table-page no-dock">
-  <p class="hint muted small">Tippe eine Silbe an, um sie in allen vier Tönen zu hören. Oben stehen die Anlaute, links die Auslaute.</p>
+  <p class="hint muted small">Tippe eine Silbe an, um sie zu hören. Oben stehen die Anlaute, links die Auslaute.</p>
 
   <div class="table-scroll" role="region" aria-label="Silbentabelle" tabindex="-1">
     <table>
@@ -84,8 +48,14 @@
               {@const syl = syllableAt(i, f.id)}
               <td class:alt={groupOf.get(i)! % 2 === 1}>
                 {#if syl}
-                  <button class="cell" class:mute={!audible(syl)} class:current={open === syl} onclick={() => show(syl)}
-                    >{syl.replace(/v/g, 'ü')}</button
+                  {@const key = keys.get(syl)}
+                  <button
+                    class="cell"
+                    class:mute={!key}
+                    class:current={!!key && audio.playing === `p:${key}`}
+                    disabled={!key}
+                    onpointerdown={() => key && preloadSyllables([key])}
+                    onclick={() => key && playSyllable(key)}>{syl.replace(/v/g, 'ü')}</button
                   >
                 {/if}
               </td>
@@ -95,40 +65,8 @@
       </tbody>
     </table>
   </div>
-  <p class="legend muted small"><span class="swatch" aria-hidden="true"></span> blass: Aufnahmen kommen noch</p>
+  {#if anyMute}<p class="legend muted small"><span class="swatch" aria-hidden="true"></span> blass: Aufnahme kommt noch</p>{/if}
 </div>
-
-{#if open && cell}
-  <Popup title="Silbe {written}" sheet onclose={() => (open = null)}>
-    <p class="parts">{parts}</p>
-    <div class="tones">
-      {#each TONES as t (t)}
-        {@const key = syllableKey(open, t)}
-        {@const playable = audio.ready && hasSyllableAudio(key)}
-        {@const ex = examples.get(key)}
-        <button class="tone-row" class:active={audio.playing === `p:${key}`} disabled={!playable} onclick={() => playSyllable(key)}>
-          <ToneContour tone={t as ToneNumber} size={36} />
-          <span class="py tone{t}">{markSyllable(open, t)}</span>
-          <span class="ex">
-            {#if !playable}
-              <span class="muted small">Ton kommt noch</span>
-            {:else if ex}
-              <span class="zh" lang="zh-Hans"><Hanzi s={ex.s} n={ex.n} /></span>
-              <span class="muted small m">{shortMeaning(ex.m)}</span>
-            {/if}
-          </span>
-        </button>
-      {/each}
-    </div>
-    {#if initialStage || finalStage || spellingStage}
-      <div class="more">
-        {#if initialStage}<button class="btn small" onclick={() => openStage(initialStage.id)}>Etappe {initialStage.title}</button>{/if}
-        {#if finalStage && finalStage.id !== initialStage?.id}<button class="btn small" onclick={() => openStage(finalStage.id)}>Etappe {finalStage.title}</button>{/if}
-        {#if spellingStage}<button class="btn small" onclick={() => openStage(spellingStage.id)}>Etappe {spellingStage.title}</button>{/if}
-      </div>
-    {/if}
-  </Popup>
-{/if}
 
 <style>
   .table-page {
@@ -219,6 +157,7 @@
   .cell.mute {
     color: var(--muted);
     opacity: 0.55;
+    cursor: default;
   }
   .cell.current {
     background: var(--accent);
@@ -244,67 +183,6 @@
     background: var(--muted);
     opacity: 0.35;
   }
-  .parts {
-    margin: 0 0 12px;
-    line-height: 1.4;
-  }
-  .tones {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .tone-row {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 56px;
-    padding: 6px 14px;
-    border-radius: 14px;
-    border: 1px solid var(--line);
-    border-bottom-width: 3px;
-    background: var(--surface);
-    color: var(--ink);
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-    touch-action: manipulation;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .tone-row:disabled {
-    cursor: default;
-    border-style: dashed;
-    border-bottom-width: 1px;
-  }
-  .tone-row.active {
-    border-color: var(--accent);
-    background: var(--accent-soft);
-  }
-  .py {
-    min-width: 4.2em;
-    font-size: 1.35rem;
-    font-weight: 650;
-  }
-  .ex {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    align-items: baseline;
-    gap: 8px;
-  }
-  .ex .zh {
-    font-size: 1.4rem;
-  }
-  .m {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .more {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 14px;
-  }
   .sr-only {
     position: absolute;
     width: 1px;
@@ -314,12 +192,9 @@
     white-space: nowrap;
   }
   @media (hover: hover) and (pointer: fine) {
-    .cell:not(.current):hover {
+    .cell:not(.current):not(:disabled):hover {
       background: var(--accent-soft);
       border-radius: 8px;
-    }
-    .tone-row:not(:disabled):not(.active):hover {
-      background: var(--surface-2);
     }
   }
 </style>

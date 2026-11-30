@@ -4,14 +4,12 @@ import {
   doneCount,
   drillItems,
   emptyProgress,
-  examplesBySyllable,
   markStage,
   nextStage,
   runFinished,
   runItem,
   runProgress,
   stageAfter,
-  stagesBySound,
   startRun,
   syllableFilesFromWords,
   unitOf,
@@ -115,13 +113,6 @@ describe('Lernstand', () => {
     expect(unitOf(file, 'ai')?.id).toBe('f')
     expect(unitOf(file, 'alt')).toBeUndefined()
   })
-
-  it('findet zu Anlaut und Auslaut die erklärende Etappe, -i bei den Schreibregeln', () => {
-    expect(stagesBySound(file, 'initial').get('d')?.id).toBe('dt')
-    expect(stagesBySound(file, 'final').get('ai')?.id).toBe('ai')
-    expect(stagesBySound(file, 'final').get('-i')?.id).toBe('kurz')
-    expect(stagesBySound(file, 'initial').get('ai')).toBeUndefined()
-  })
 })
 
 describe('Aufnahmen und Beispiele je Silbe', () => {
@@ -137,22 +128,5 @@ describe('Aufnahmen und Beispiele je Silbe', () => {
     expect(files.get('nv3')).toBe('c.mp3')
     expect(files.has('ba4')).toBe(false)
     expect(files.get('de5')).toBe('e.mp3')
-  })
-
-  it('wählt als Beispiel das Wort der niedrigsten Stufe und lässt Namen weg', () => {
-    const words: [string, { s: string; n: string }][] = [
-      ['把|ba3', { s: '把', n: 'ba3' }],
-      ['靶|ba3', { s: '靶', n: 'ba3' }],
-      ['八|ba1', { s: '八', n: 'ba1' }],
-      ['女|nü3', { s: '女', n: 'nü3' }],
-      ['丽|li4', { s: '丽', n: 'li4' }],
-      ['你好|ni3 hao3', { s: '你好', n: 'ni3 hao3' }],
-    ]
-    const level: Record<string, number> = { '把|ba3': 3, '靶|ba3': 1, '八|ba1': 1 }
-    const ex = examplesBySyllable(words, (k) => level[k], (k) => k === '丽|li4')
-    expect(ex.get('ba3')?.s).toBe('靶')
-    expect(ex.get('nv3')?.s).toBe('女')
-    expect(ex.has('li4')).toBe(false)
-    expect(ex.size).toBe(3)
   })
 })

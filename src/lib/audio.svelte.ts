@@ -16,6 +16,7 @@
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import type { Sentence } from './content'
 import { syllableFilesFromWords } from './pinyin-course'
+import { plainSyllableKey, type SyllableQuality } from './pinyin-table'
 import { sentenceFileBytes, wordFileBytes, type OfflineFile } from './storage'
 import { CACHE } from './offline.svelte'
 import { wordKey, type Word } from './types'
@@ -61,9 +62,17 @@ export interface AudioIndex {
   sentences?: Record<string, SentenceAudio>
   /**
    * Silben der Pinyin-Tabelle mit Ton („ma1“, „lv3“, „ju2“; lib/pinyin-table.ts) -> Datei. Gibt es die Silbe schon als
-   * Einsilber, zeigt der Eintrag auf dessen Datei.
+   * Einsilber, zeigt der Eintrag auf dessen Datei und nennt das Wort in `w`; sonst sagt `q`, wie sicher die Aufnahme
+   * erkannt wurde.
    */
-  syllables?: Record<string, AudioEntry>
+  syllables?: Record<string, SyllableAudio>
+}
+
+export interface SyllableAudio extends AudioEntry {
+  /** Einsilber, dessen Aufnahme die Silbe nutzt („我|wo3“) */
+  w?: string
+  /** Prüfung einer neu gebauten Silbe: Silbe und Ton erkannt, nur die Silbe erkannt oder nur nach Tonmaß ausgewählt */
+  q?: 'ton' | 'silbe' | 'nur_tonmass'
 }
 
 /** Format von Momozì (data/audio.json) – nur für die vorläufige Aussprache */
@@ -288,6 +297,21 @@ export function syllableAudioUrl(key: string): string | undefined {
 }
 
 export const hasSyllableAudio = (key: string) => !!syllableAudioUrl(key)
+
+/**
+ * Wie sicher die Aufnahme einer Silbe mit Ton ist (lib/pinyin-table.ts, SyllableQuality). Neu gebaute Silben ohne
+ * Prüfangabe gelten als „Silbe erkannt“.
+ */
+export function syllableQuality(key: string): SyllableQuality | undefined {
+  void audio.stamp
+  if (!index) return undefined
+  const e = index.syllables?.[key]
+  if (e) return e.w ? 'wort' : e.q === 'ton' ? 'ton' : e.q === 'nur_tonmass' ? 'tonmass' : 'silbe'
+  return hasSyllableAudio(key) ? 'wort' : undefined
+}
+
+/** die eine Aufnahme, die die Silbentabelle für eine Silbe ohne Ton spielt („ma“ → meist „ma1“) */
+export const plainSyllable = (syllable: string) => plainSyllableKey(syllable, syllableQuality)
 
 /** eigene Satzaufnahme, solange sie zum aktuellen Satz passt */
 export function sentenceAudioUrl(s: Pick<Sentence, 'id' | 'spoken'>): string | undefined {

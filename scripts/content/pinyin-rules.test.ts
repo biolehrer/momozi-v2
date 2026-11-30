@@ -71,8 +71,4 @@ describe('checkPinyin', () => {
     expect(problemsAfter((d) => d.intro.push(long, long, long)).join()).toMatch(/intro: zusammen länger/)
     expect(problemsAfter((d) => d.units[0].stages[0].sounds[0].examples.push('bo1')).join()).toMatch(/mehr als 3 Beispiele/)
   })
-
-  it('verlangt die Etappe zur Schreibweise ohne Anlaut, auf die die Tabelle verweist', () => {
-    expect(problemsAfter((d) => (d.units[2].stages[0].id = 'anders')).join()).toMatch(/Schreibweise ohne Anlaut/)
-  })
 })
