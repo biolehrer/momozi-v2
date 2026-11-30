@@ -1346,3 +1346,33 @@ kbd.key,
     transform: translateX(100vw);
   }
 }
+
+/* ---------- Tagesserie: kurzes Aufleuchten, wenn sie wächst ----------
+   Am Ende der ersten Übung des Tages (components/lesson/Done.svelte, Töne, Pinyin) und oben im Lernpfad beim
+   Zurückkommen: kurz größer, mit warmem Schein in der Farbe der Flamme, während die Zahl weiterrollt
+   (components/RollNumber.svelte). Wann es losgeht, sagt --pop-delay. */
+.streak-pop {
+  border-radius: 999px;
+  animation: streak-pop 0.8s var(--pop-delay, 0s) ease-out both;
+}
+@keyframes streak-pop {
+  0% {
+    transform: none;
+    box-shadow:
+      0 0 0 0 color-mix(in srgb, var(--hint) 0%, transparent),
+      0 0 0 0 color-mix(in srgb, var(--hint) 0%, transparent);
+  }
+  35% {
+    transform: scale(1.14);
+    border-color: var(--hint);
+    box-shadow:
+      0 0 0 5px color-mix(in srgb, var(--hint) 28%, transparent),
+      0 0 24px 6px color-mix(in srgb, var(--hint) 40%, transparent);
+  }
+  100% {
+    transform: none;
+    box-shadow:
+      0 0 0 12px color-mix(in srgb, var(--hint) 0%, transparent),
+      0 0 24px 6px color-mix(in srgb, var(--hint) 0%, transparent);
+  }
+}

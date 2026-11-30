@@ -29,6 +29,22 @@ export function computeStreak(learned: ReadonlySet<string>, now: Date): { days: 
   return { days, today, warn }
 }
 
+/**
+ * Abschluss der ersten Übung des Tages: Serie vorher und nachher, damit die Zahl sichtbar hochzählt. Stimmt auch,
+ * solange „heute gelernt“ noch nicht gespeichert ist (der Abschluss erscheint manchmal schon vorher).
+ */
+export function streakStep(s: { days: number; today: boolean }): { from: number; to: number } {
+  return s.today ? { from: s.days - 1, to: s.days } : { from: s.days, to: s.days + 1 }
+}
+
+/**
+ * Anzeige oben im Lernpfad: Ist die Serie gewachsen, seit die Anzeige sie zuletzt zeigte (etwa nach der ersten Lektion
+ * des Tages), dann der alte Wert, von dem die Zahl einmal hochzählt; sonst nichts.
+ */
+export function streakRiseFrom(lastShown: number | undefined, days: number): number | undefined {
+  return lastShown !== undefined && days > lastShown ? lastShown : undefined
+}
+
 function recompute(now = new Date()) {
   Object.assign(streak, computeStreak(learned, now))
 }
