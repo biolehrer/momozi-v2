@@ -6,11 +6,16 @@
   // Antwort „auch richtig“, markiert das Antwortfeld, was anders steht als im Kurs, und die Rückmeldung (Lesson.svelte)
   // markiert dasselbe im Satz des Kurses (differingParts).
   // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin-mode.ts).
+  // Ein angetippter Baustein gleitet an seinen Platz im Antwortfeld und beim Zurücknehmen wieder in die Auswahl (FLIP,
+  // 200 ms); die übrigen rücken weich nach. Im Antwortfeld lassen sich Bausteine ziehen: an eine andere Stelle
+  // (eine Marke zeigt, wo sie landen, lib/lesson/reorder.ts) oder aus dem Feld heraus, dann sind sie wieder in der
+  // Auswahl. Ziehen gibt es nur im Antwortfeld: In der Auswahl soll Wischen weiter die Seite bewegen.
   // Im Abschlusstest (onpick, views/Exam.svelte) gibt es kein „Prüfen“: Jede Änderung meldet die Antwort, wie sie gerade
   // steht (gewertet wie sonst, aber ohne Rückmeldung); weiter geht es mit dem Knopf der Prüfungsseite. Antippen spielt
   // dort nichts (sonst wäre die Aussprache eine Hilfe, wo Pinyin fehlt), und geht man zur Aufgabe zurück, stehen die
   // gewählten Bausteine wieder im Antwortfeld (initial).
-  import { onMount } from 'svelte'
+  import { onDestroy, onMount, tick } from 'svelte'
+  import { flip } from 'svelte/animate'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
@@ -21,6 +26,7 @@
   import type { ExamAnswer } from '../../lib/exam'
   import { addressCheck, answerLayout, checkBuild, differingParts, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
+  import { dropIndex, moved } from '../../lib/lesson/reorder'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
 
   type Build = Extract<Exercise, { kind: 'build' }>
@@ -60,15 +66,118 @@
     return (initial ?? []).filter((id, i, all) => Number.isInteger(id) && id >= 0 && id < ex.tiles.length && all.indexOf(id) === i)
   }
 
-  function tap(id: number) {
-    if (checked !== null) return
+  let line = $state<HTMLElement | null>(null)
+  let bank = $state<HTMLElement | null>(null)
+  const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+
+  /** Knopf eines Bausteins im Antwortfeld oder in der Auswahl */
+  function tileEl(where: 'line' | 'bank', id: number): HTMLElement | null {
+    return (where === 'line' ? line : bank)?.querySelector<HTMLElement>(`[data-tile="${id}"]`) ?? null
+  }
+
+  /** FLIP: Der Baustein steht schon an seinem neuen Platz und gleitet von `from` (wo er eben war) dorthin */
+  function glide(el: HTMLElement | null, from: DOMRect | undefined) {
+    if (!el || !from || still()) return
+    const to = el.getBoundingClientRect()
+    const dx = from.left - to.left
+    const dy = from.top - to.top
+    if (Math.abs(dx) < 1 && Math.abs(dy) < 1) return
+    el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'none' }], {
+      duration: 200,
+      easing: 'cubic-bezier(0.2, 0.8, 0.3, 1)',
+    })
+  }
+
+  async function tap(id: number) {
+    if (checked !== null || performance.now() - draggedAt < 400) return
     haptic('tap')
-    if (chosen.includes(id)) chosen = chosen.filter((x) => x !== id)
+    const inLine = chosen.includes(id)
+    const from = tileEl(inLine ? 'line' : 'bank', id)?.getBoundingClientRect()
+    if (inLine) chosen = chosen.filter((x) => x !== id)
     else {
       chosen = [...chosen, id]
       if (tapSounds() && !onpick) playKey(tiles[id].key)
     }
     picked()
+    await tick()
+    glide(tileEl(inLine ? 'bank' : 'line', id), from)
+  }
+
+  /**
+   * Ziehen im Antwortfeld: Erst ab 8 px Bewegung wird aus dem Antippen ein Ziehen. Der Baustein folgt dem Finger,
+   * die Marke zeigt die Stelle, an der er landet (at; null: außerhalb des Felds, dann geht er zurück in die Auswahl).
+   */
+  let drag = $state<{ id: number; dx: number; dy: number; at: number | null; mark: { x: number; y: number; h: number } | null } | null>(null)
+  let press: { id: number; x: number; y: number; pointer: number } | null = null
+  /** Zeitpunkt des letzten Loslassens nach einem Ziehen: Der Klick, der danach noch kommt, ist kein Antippen */
+  let draggedAt = 0
+
+  function down(e: PointerEvent, id: number) {
+    if (checked !== null || (e.pointerType === 'mouse' && e.button !== 0)) return
+    press = { id, x: e.clientX, y: e.clientY, pointer: e.pointerId }
+    window.addEventListener('pointermove', move)
+    window.addEventListener('pointerup', up)
+    window.addEventListener('pointercancel', cancel)
+  }
+
+  function stopListening() {
+    window.removeEventListener('pointermove', move)
+    window.removeEventListener('pointerup', up)
+    window.removeEventListener('pointercancel', cancel)
+  }
+  onDestroy(stopListening)
+
+  /** Bausteine im Antwortfeld außer dem gezogenen, mit ihren Flächen */
+  function others(id: number) {
+    return chosen.filter((x) => x !== id).flatMap((x) => tileEl('line', x)?.getBoundingClientRect() ?? [])
+  }
+
+  function move(e: PointerEvent) {
+    if (!press || e.pointerId !== press.pointer || !line) return
+    const dx = e.clientX - press.x
+    const dy = e.clientY - press.y
+    if (!drag && Math.hypot(dx, dy) < 8) return
+    e.preventDefault()
+    const box = line.getBoundingClientRect()
+    // etwas Spielraum über und unter dem Feld, damit man es mit dem Finger nicht knapp verfehlt
+    const inside = e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top - 24 && e.clientY <= box.bottom + 24
+    const rest = others(press.id)
+    const at = inside ? dropIndex(rest, e.clientX, e.clientY) : null
+    drag = { id: press.id, dx, dy, at, mark: at === null ? null : markAt(rest, at, box) }
+  }
+
+  /** Lage der Marke im Antwortfeld: vor dem Baustein an Stelle `at`, sonst hinter dem letzten */
+  function markAt(rest: DOMRect[], at: number, box: DOMRect) {
+    const r = rest[at] ?? rest[rest.length - 1]
+    if (!r) return { x: 6, y: box.height - 70, h: 58 }
+    const x = at < rest.length ? r.left - 5 : r.right + 5
+    return { x: x - box.left, y: r.top - box.top, h: r.height }
+  }
+
+  async function up(e: PointerEvent) {
+    if (!press || e.pointerId !== press.pointer) return
+    stopListening()
+    const d = drag
+    press = null
+    if (!d) return
+    draggedAt = performance.now()
+    // wo der Baustein gerade zu sehen ist (mit Verschiebung), damit er von dort an seinen Platz gleitet
+    const from = tileEl('line', d.id)?.getBoundingClientRect()
+    drag = null
+    const pos = chosen.indexOf(d.id)
+    if (pos < 0) return
+    haptic('tap')
+    chosen = d.at === null ? chosen.filter((x) => x !== d.id) : moved(chosen, pos, d.at)
+    picked()
+    await tick()
+    glide(tileEl(d.at === null ? 'bank' : 'line', d.id), from)
+  }
+
+  function cancel(e: PointerEvent) {
+    if (!press || e.pointerId !== press.pointer) return
+    stopListening()
+    press = null
+    drag = null
   }
 
   /** Abschlusstest: die Antwort, wie sie gerade steht, mit Satzzeichen wie im Antwortfeld */
@@ -126,12 +235,21 @@
     {/if}
   </div>
 
-  <div class="answer-line" class:good={checked === true} class:bad={checked === false} aria-label="Deine Antwort">
+  <div class="answer-line" class:good={checked === true} class:bad={checked === false} aria-label="Deine Antwort" bind:this={line}>
     {#each layout as part (chosen[part.tile])}
       {@const id = chosen[part.tile]}
-      <!-- Baustein und folgendes Satzzeichen bleiben beim Umbruch zusammen -->
-      <span class="answer-word">
-        <button class="tile" class:mark={marked.includes(part.tile)} disabled={checked !== null} onclick={() => tap(id)}>
+      <!-- Baustein und folgendes Satzzeichen bleiben beim Umbruch zusammen; rücken weich nach, wenn sich die Reihe ändert -->
+      <span class="answer-word" animate:flip={{ duration: still() ? 0 : 200 }}>
+        <button
+          class="tile"
+          class:mark={marked.includes(part.tile)}
+          class:dragging={drag?.id === id}
+          style:transform={drag?.id === id ? `translate(${drag.dx}px, ${drag.dy}px)` : undefined}
+          data-tile={id}
+          disabled={checked !== null}
+          onpointerdown={(e) => down(e, id)}
+          onclick={() => tap(id)}
+        >
           {#if showsPinyin(pinyin, tiles[id].key)}<span class="t-py"><Pinyin n={tiles[id].w.n} /></span>{/if}
           <span class="t-hz" lang="zh-Hans"><Hanzi s={tiles[id].w.s} n={tiles[id].w.n} /></span>
         </button>
@@ -139,11 +257,20 @@
       </span>
     {/each}
     {#if !chosen.length}<span class="placeholder">Tippe die Wörter in der richtigen Reihenfolge an.</span>{/if}
+    {#if drag?.mark}
+      <span class="drop-mark" style:left="{drag.mark.x}px" style:top="{drag.mark.y}px" style:height="{drag.mark.h}px" aria-hidden="true"></span>
+    {/if}
   </div>
 
-  <div class="bank">
+  <div class="bank" bind:this={bank}>
     {#each tiles as t (t.id)}
-      <button class="tile" class:used={chosen.includes(t.id)} disabled={chosen.includes(t.id) || checked !== null} onclick={() => tap(t.id)}>
+      <button
+        class="tile"
+        class:used={chosen.includes(t.id)}
+        data-tile={t.id}
+        disabled={chosen.includes(t.id) || checked !== null}
+        onclick={() => tap(t.id)}
+      >
         {#if showsPinyin(pinyin, t.key)}<span class="t-py"><Pinyin n={t.w.n} /></span>{/if}
         <span class="t-hz" lang="zh-Hans"><Hanzi s={t.w.s} n={t.w.n} color={!chosen.includes(t.id)} /></span>
       </button>
@@ -158,3 +285,28 @@
     </div>
   </div>
 {/if}
+
+<style>
+  .answer-line {
+    position: relative;
+  }
+  /* im Antwortfeld lassen sich Bausteine ziehen: Der Finger bewegt dort nicht die Seite */
+  .answer-line .tile {
+    touch-action: none;
+  }
+  .tile.dragging {
+    position: relative;
+    z-index: 2;
+    cursor: grabbing;
+    box-shadow: 0 8px 20px rgb(0 0 0 / 0.18);
+    transition: none;
+  }
+  .drop-mark {
+    position: absolute;
+    width: 3px;
+    margin-left: -1.5px;
+    border-radius: 2px;
+    background: var(--accent);
+    pointer-events: none;
+  }
+</style>
