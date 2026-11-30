@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Übersicht des Bereichs mit echtem Material (Kachel unter „Üben“, #/clips; Name und Plan in lib/clips.ts). Stand:
+  // Übersicht des Bereichs mit echtem Material (ruht, vorerst ohne Kachel unter „Üben“, #/clips; Name und Plan in lib/clips.ts). Stand:
   // Gerüst ohne Inhalte. Oben eine kurze Einführung, darunter der Beispiel-Ablauf (#/clips/beispiel) und je HSK-Stufe
   // leere Plätze, die zeigen, was eine Karte später trägt: Vorschaubild, Szene, Länge und wie viele Wörter man schon
   // kennt. Ganz unten, woher das Material kommen darf. Die Tab-Leiste bleibt sichtbar.

@@ -1,14 +1,15 @@
 // Bereich für echtes Material unter „Üben“: kurze Clips (etwa 20–60 Sekunden) mit echten Sprechern, kein KI-Material.
-// Stand: Gerüst ohne Inhalte. Zu sehen sind die Übersicht (views/clips/ClipsHome.svelte, #/clips) und ein Beispiel-
-// Ablauf mit Platzhaltern (views/clips/ClipExample.svelte, #/clips/beispiel).
+// Stand: Gerüst ohne Inhalte, der Bereich ruht. Unter „Üben“ steht vorerst keine Kachel; erreichbar sind die Übersicht
+// (views/clips/ClipsHome.svelte, #/clips) und ein Beispiel-Ablauf mit Platzhaltern (views/clips/ClipExample.svelte,
+// #/clips/beispiel) nur über ihre Adresse. Zum Wiederaufnehmen die Kachel in views/PracticeHub.svelte ergänzen.
 //
 // Der Name ist ein Vorschlag und steht nur hier, damit eine Umbenennung eine Zeile bleibt (die Adressen heißen
 // neutral #/clips).
 //
-// Material: nur frei lizenziert (z. B. CC0, CC BY, CC BY-SA; selbst gehostet wie die Audiodatenbank) oder vom
-// Rechteinhaber selbst veröffentlicht und eingebettet, nie Kopien geschützter Videos. Eingebettete Videos laden erst
-// nach einem Tipp, weil dabei Daten an die Plattform gehen. Datenmodell und Inhaltsprüfung
-// (scripts/check-content.ts) kommen mit dem ersten Clip.
+// Material: Frei nutzbares natürliches Material gibt es kaum unterhalb von HSK 5. Vorgesehen ist darum, Videos der
+// Kanäle zu verlinken statt einzubetten: Die App öffnet das Video bei der Plattform, lädt selbst nichts von dort und
+// kopiert nichts. Nie Kopien geschützter Videos. Datenmodell und Inhaltsprüfung (scripts/check-content.ts) kommen mit
+// dem ersten Clip.
 
 export const CLIPS_NAME = 'O-Ton'
 export const CLIPS_TAGLINE = 'Echte Sprecher in kurzen Clips'

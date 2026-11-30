@@ -3,12 +3,11 @@
   // Wiederholung der Lernkartei (#/wiederholen), mit den fälligen Wörtern und Sätzen (dueSummary in lib/memory.ts).
   // Darunter die Grundlagen als Kacheln: Pinyin lernen (kurzer Pfad in Etappen und die Silbentabelle, #/pinyin,
   // views/pinyin/), Töne (Erklärung und Hörübung, #/toene), Zeichen üben (eigener Bereich aus Momozì mit Schreiben,
-  // Abfragen, Wortsuche und Decks, #/zeichen, views/zeichen/), Sprechen (Versuch, #/sprechen) und kurze Clips mit echten
-  // Sprechern (#/clips, views/clips/, noch ein Gerüst ohne Inhalte; Name in lib/clips.ts). Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
+  // Abfragen, Wortsuche und Decks, #/zeichen, views/zeichen/), Sprechen (Versuch, #/sprechen). Der Bereich mit Clips echter
+  // Sprecher (#/clips, lib/clips.ts) ruht und hat vorerst keine Kachel. Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
   // Die Übungen dahinter gehören zu keiner Einheit und nehmen die Akzentfarbe Siegelrot (Knöpfe, Balken, Auswahl).
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
-  import { CLIPS_NAME, CLIPS_TAGLINE } from '../lib/clips'
   import { course } from '../lib/course.svelte'
   import { dueSummary } from '../lib/memory'
   import { progress } from '../lib/progress.svelte'
@@ -78,12 +77,6 @@
         <span class="tile-title">Sprechen</span>
         <span class="tile-sub">Nachsprechen und den Ton prüfen lassen</span>
         <span class="tag">Versuch</span>
-      </button>
-      <button class="tile hue-6" onclick={() => go('/clips')}>
-        <span class="tile-icon" aria-hidden="true"><Icon name="clip" size={26} /></span>
-        <span class="tile-title">{CLIPS_NAME}</span>
-        <span class="tile-sub">{CLIPS_TAGLINE}</span>
-        <span class="tag">Bald</span>
       </button>
     </div>
   </div>
