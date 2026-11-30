@@ -16,6 +16,7 @@
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import type { Sentence } from './content'
 import { syllableFilesFromWords } from './pinyin-course'
+import { sentenceFileBytes, wordFileBytes, type OfflineFile } from './storage'
 import { CACHE } from './offline.svelte'
 import { wordKey, type Word } from './types'
 
@@ -311,17 +312,38 @@ export function isProvisionalSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words
 }
 
 /** Adressen aller Aufnahmen, die für Wörter und Sätze gebraucht werden (Offline-Vorrat) */
-export function audioUrls(keys: Iterable<string>, sentences: Iterable<Pick<Sentence, 'id' | 'spoken' | 'words'>> = []): string[] {
-  const out = new Set<string>()
+export function audioUrls(keys: Iterable<string>, sentences: Iterable<Pick<Sentence, 'id' | 'spoken'>> = []): string[] {
+  return audioFiles(keys, sentences).map((f) => f.url)
+}
+
+/**
+ * Aufnahmen für Wörter, Sätze und Silben der Pinyin-Tabelle mit geschätzter Größe (lib/storage.ts), jede Adresse
+ * einmal: für den Offline-Vorrat und „Für unterwegs laden“ in den Optionen
+ */
+export function audioFiles(
+  keys: Iterable<string>,
+  sentences: Iterable<Pick<Sentence, 'id' | 'spoken'>> = [],
+  syllables: Iterable<string> = [],
+): OfflineFile[] {
+  void audio.stamp
+  const out = new Map<string, number>()
   for (const k of keys) {
-    const u = wordAudioUrl(k)
-    if (u) out.add(u)
+    const e = index?.words[k]
+    if (e) out.set(`${AUDIO_BASE}${e.f}`, wordFileBytes(e.d))
+    else {
+      const u = wordAudioUrl(k)
+      if (u) out.set(u, wordFileBytes())
+    }
   }
   for (const s of sentences) {
     const f = sentenceFile(s)
-    if (f) out.add(`${AUDIO_BASE}${f.f}`)
+    if (f) out.set(`${AUDIO_BASE}${f.f}`, sentenceFileBytes(f.d))
   }
-  return [...out]
+  for (const k of syllables) {
+    const u = syllableAudioUrl(k)
+    if (u && !out.has(u)) out.set(u, wordFileBytes(index?.syllables?.[k]?.d))
+  }
+  return [...out].map(([url, bytes]) => ({ url, bytes }))
 }
 
 function context(): AudioContext | null {
