@@ -123,9 +123,7 @@
         <label class="row">
           <span class="row-text">
             <span class="label">Gerade nicht hören</span>
-            <span class="note"
-              >Nur für diese Runde und eher ein Notbehelf: Statt Hörübungen kommen Lese- und Bauübungen, nichts spielt von selbst.</span
-            >
+            <span class="note">Nur für diese Runde, eher ein Notbehelf.</span>
           </span>
           <input type="checkbox" class="switch" checked={hearingPaused} onchange={(e) => onhearing(e.currentTarget.checked)} />
         </label>
