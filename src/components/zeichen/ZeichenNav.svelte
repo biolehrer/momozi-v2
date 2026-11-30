@@ -1,8 +1,8 @@
 <script lang="ts">
-  // Kopfzeile im Bereich „Zeichen üben“: Zurück zu „Üben“, die drei Reiter als schlichte Schrift mit einem kleinen
-  // Punkt dazwischen (Zeichnen · Wörter · Decks) und das Zahnrad für die Einstellungen der Übung (neue Wörter am Tag,
-  // Abfragearten). Die Tab-Leiste unten bleibt sichtbar. Ein Reiterwechsel ersetzt den Eintrag im Verlauf, damit
-  // „Zurück“ direkt zu „Üben“ führt und nicht durch alle Reiter.
+  // Kopfzeile im Bereich „Zeichen üben“: Zurück zu „Üben“, die Reiter als schlichte Schrift mit einem kleinen Punkt
+  // dazwischen (Zeichnen · Decks), rechts die Lupe für die Wortsuche (#/zeichen/woerter) und das Zahnrad für die
+  // Einstellungen der Übung (neue Wörter am Tag, Abfragearten). Die Tab-Leiste unten bleibt sichtbar. Ein Wechsel
+  // zwischen Reitern und Suche ersetzt den Eintrag im Verlauf, damit „Zurück“ direkt zu „Üben“ führt.
   import Icon from '../Icon.svelte'
   import Popup from '../Popup.svelte'
   import { back, go, route } from '../../lib/router.svelte'
@@ -11,9 +11,10 @@
 
   const TABS = [
     { path: '/zeichen', label: 'Zeichnen' },
-    { path: '/zeichen/woerter', label: 'Wörter' },
     { path: '/zeichen/decks', label: 'Decks' },
   ] as const
+  const SEARCH = '/zeichen/woerter'
+
 
   let settings = $state(false)
 
@@ -44,6 +45,16 @@
         >
       {/each}
     </nav>
+    <button
+      class="icon-btn search"
+      class:current={route.path === SEARCH}
+      aria-label="Suche"
+      title="Wörter suchen"
+      aria-current={route.path === SEARCH ? 'page' : undefined}
+      onclick={() => open(SEARCH)}
+    >
+      <Icon name="search" />
+    </button>
     <button class="icon-btn" aria-label="Einstellungen für Zeichen üben" onclick={() => (settings = true)}>
       <Icon name="gear" />
     </button>
@@ -55,7 +66,7 @@
     <div class="row new">
       <span class="grow">
         <span class="block">Neue Wörter am Tag</span>
-        <span class="muted small block">aus den aktiven Decks</span>
+        <span class="muted small block">Lektionen und Meine Decks zusammen</span>
       </span>
       <div class="stepper">
         <button
@@ -146,6 +157,11 @@
     border-radius: 50%;
     background: var(--muted);
     opacity: 0.55;
+  }
+  /* Suche geöffnet: Lupe hervorgehoben wie ein gewählter Reiter */
+  .search.current {
+    background: var(--surface-2);
+    color: var(--ink);
   }
   .new {
     padding: 6px 0 2px;

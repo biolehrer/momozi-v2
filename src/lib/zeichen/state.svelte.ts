@@ -1,13 +1,15 @@
-// Zustand von „Zeichen üben“: Einstellungen (neue Wörter am Tag, Abfragearten, aktive Decks), eigene Decks und die
-// Wortquellen. Lädt erst beim ersten Öffnen des Bereichs (initZeichen), damit der Start der App nicht wartet.
+// Zustand von „Zeichen üben“: Einstellungen (neue Wörter am Tag, Abfragearten, Lektionen oder Meine Decks), eigene
+// Decks und die Wortquellen. Lädt erst beim ersten Öffnen des Bereichs (initZeichen), damit der Start der App nicht
+// wartet. Die Regeln für die Einstellungen stehen in settings.ts.
 //
 // Decks:
 //  - „Aus deinen Lektionen“ (LESSONS): die Wörter, deren Zeichen eine abgeschlossene Lektion schreiben lässt
-//    (Feld `write` in content/hskN/lessons.json), in der Reihenfolge des Lernpfads
+//    (Feld `write` in content/hskN/lessons.json), in der Reihenfolge des Lernpfads; anfangs das, was „Üben starten“ übt
 //  - HSK 1 bis 6: die geprüften Wortlisten (public/data/words/)
-//  - „Markiert“ (FLAGGED): alle Wörter mit ⚑, übt alle Karten auf einmal, nicht Teil der täglichen Übung
-//  - eigene Decks: Wörter aus der Suche (Reiter „Wörter“) oder einer eingefügten Vokabelliste; Wörter aus dem
-//    Wörterbuch bleiben dort als „ungeprüft“ gekennzeichnet (isReviewedWord)
+//  - „Markiert“ (FLAGGED): alle Wörter mit ⚑, übt alle Karten auf einmal, nur einzeln zu üben
+//  - eigene Decks: Wörter aus der Suche (Lupe oben) oder einer eingefügten Vokabelliste; Wörter aus dem Wörterbuch
+//    bleiben dort als „ungeprüft“ gekennzeichnet (isReviewedWord)
+// HSK-Listen und eigene Decks kommen nur dran, wenn man sie selbst unter „Meine Decks“ einschaltet (activeDecks).
 import { db, getMeta, setMeta } from '../db'
 import { course } from '../course.svelte'
 import { loadWordList } from '../data'
@@ -16,21 +18,13 @@ import { app } from '../state.svelte'
 import { wordKey, type Word } from '../types'
 import { flaggedWords, loadMarks } from './marks.svelte'
 import { uniteWords } from './plan'
-import { QUIZ_TYPES, type CustomDeck, type QuizType, type ZeichenSettings } from './types'
+import { DEFAULT_ZEICHEN, FLAGGED, LESSONS, practiceDeckIds, readSettings } from './settings'
+import { QUIZ_TYPES, type CustomDeck, type PracticeSource, type QuizType, type ZeichenSettings } from './types'
 
-/** automatisches Deck: Schreibwörter der abgeschlossenen Lektionen */
-export const LESSONS = 'lektionen'
-/** automatisches Deck: alle markierten Wörter */
-export const FLAGGED = 'markiert'
+export { FLAGGED, LESSONS }
 
 const SETTINGS_KEY = 'zeichen:settings'
 const INIT_KEY = 'zeichen:init'
-
-export const DEFAULT_ZEICHEN: ZeichenSettings = {
-  newPerDay: 10,
-  types: { write: true, pinyin: true, tone: true, meaning: true },
-  activeDecks: [LESSONS],
-}
 
 export const zeichen = $state({
   ready: false,
@@ -51,19 +45,15 @@ export function initZeichen(): Promise<void> {
 
 async function load() {
   const saved = await getMeta<Partial<ZeichenSettings>>(SETTINGS_KEY)
-  zeichen.settings = {
-    ...structuredClone(DEFAULT_ZEICHEN),
-    ...saved,
-    types: { ...DEFAULT_ZEICHEN.types, ...saved?.types },
-  }
   let decks = await (await db()).getAll('decks')
+  zeichen.settings = readSettings(saved, decks)
+  if (saved && saved.source === undefined) await saveZeichenSettings()
   if (!(await getMeta(INIT_KEY))) {
-    // beim allerersten Öffnen ein leeres eigenes Deck, in das die Suche Wörter legen kann
+    // beim allerersten Öffnen ein leeres eigenes Deck, in das die Suche Wörter legen kann (nicht eingeschaltet)
     if (!decks.length) {
       const d = createDeck('Mein Deck')
       await (await db()).put('decks', d)
       decks = [d]
-      zeichen.settings.activeDecks.push(d.id)
     }
     await setMeta(INIT_KEY, true)
     await saveZeichenSettings()
@@ -115,11 +105,25 @@ export async function removeDeck(id: string) {
   }
 }
 
+/** Lektionen oder Meine Decks für „Üben starten“ */
+export async function setSource(source: PracticeSource) {
+  zeichen.settings.source = source
+  await saveZeichenSettings()
+}
+
+/** Decks hinter „Üben starten“ */
+export function practiceDecks(): string[] {
+  return practiceDeckIds(zeichen.settings)
+}
+
+/** Unter „Meine Decks“ eingeschaltet? */
 export function isActive(id: string): boolean {
   return zeichen.settings.activeDecks.includes(id)
 }
 
+/** Unter „Meine Decks“ ein- oder ausschalten (nur eigene Decks und HSK-Listen) */
 export async function setActive(id: string, on: boolean) {
+  if (id === LESSONS || id === FLAGGED) return
   const list = zeichen.settings.activeDecks.filter((x) => x !== id)
   if (on) list.push(id)
   zeichen.settings.activeDecks = list

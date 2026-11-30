@@ -50,12 +50,20 @@ export interface CardLogRecord {
   at: number
 }
 
+/**
+ * Was „Üben starten“ übt (Umschalter auf der Seite „Zeichnen“): die Schreibwörter der abgeschlossenen Lektionen oder
+ * die selbst eingeschalteten Decks („Meine Decks“)
+ */
+export type PracticeSource = 'lessons' | 'own'
+
 export interface ZeichenSettings {
-  /** neue Wörter am Tag (über alle aktiven Decks) */
+  /** neue Wörter am Tag (Lektionen und Meine Decks zusammen) */
   newPerDay: number
   /** Abfragearten, mindestens eine bleibt an */
   types: Record<QuizType, boolean>
-  /** Decks in der täglichen Übung („Üben starten“) */
+  /** Lektionen oder Meine Decks */
+  source: PracticeSource
+  /** eingeschaltete Decks unter „Meine Decks“ (eigene Decks und HSK-Listen, nie die automatischen) */
   activeDecks: string[]
 }
 
@@ -65,6 +73,8 @@ export interface Session {
   date: string
   /** gesetzt, wenn nur ein einzelnes Deck geübt wird */
   deckId?: string
+  /** sonst: woraus die Runde stammt (Lektionen oder Meine Decks) */
+  source?: PracticeSource
   items: SessionItem[]
   index: number
   /** Fortschritt innerhalb eines Wortes beim Schreiben (gespeichert nach jedem Zeichen) */

@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Ein Deck (#/zeichen/deck?id=…), aus Momozì: seine Wörter, ob es in die tägliche Übung kommt, es einzeln üben. Eigene
+  // Ein Deck (#/zeichen/deck?id=…), aus Momozì: seine Wörter, ob es unter „Meine Decks“ dran kommt, es einzeln üben. Eigene
   // Decks lassen sich umbenennen und löschen und bekommen über „Wörter hinzufügen“ neue Wörter (#/zeichen/auswahl).
   // Wörter aus dem Wörterbuch sind auch hier als „ungeprüft“ gekennzeichnet.
   import Hanzi from '../../components/Hanzi.svelte'
@@ -134,10 +134,10 @@
         <div class="muted small">Die geprüfte Wortliste {set.name}.</div>
       {/if}
       <div>{(words ?? []).length} {(words ?? []).length === 1 ? 'Wort' : 'Wörter'} · {learnedCount} gelernt</div>
-      {#if id !== FLAGGED}
+      {#if id !== FLAGGED && id !== LESSONS}
         <label class="row">
           <span class="spacer">
-            <span class="block">In tägliche Übung aufnehmen</span>
+            <span class="block">Unter „Meine Decks“ üben</span>
             <span class="muted small block">Gilt für „Üben starten“ unter „Zeichnen“</span>
           </span>
           <input type="checkbox" class="switch" checked={isActive(id)} onchange={(e) => setActive(id, e.currentTarget.checked)} />

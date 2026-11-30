@@ -1,9 +1,9 @@
 <script lang="ts">
   // Bereich „Zeichen üben“ (Kachel unter „Üben“), aus Momozì übernommen: Zeichen mit Strichfolge schreiben, Pinyin, Töne
-  // und Bedeutung abfragen (FSRS), eigene Decks. Oben drei Reiter (Zeichnen · Wörter · Decks, ZeichenNav.svelte), unten
-  // bleibt die Tab-Leiste. Übungsrunde und freies Zeichnen laufen im Vollbild wie eine Lektion.
-  //   #/zeichen                Zeichnen: was heute dran ist, Üben starten, frei zeichnen, aktive Decks
-  //   #/zeichen/woerter        Wörter: Suche (geprüfte Wörter, auf Wunsch das Wörterbuch), Auswahl, Vokabelliste einfügen
+  // und Bedeutung abfragen (FSRS), eigene Decks. Oben zwei Reiter (Zeichnen · Decks) und die Lupe für die Wortsuche
+  // (ZeichenNav.svelte), unten bleibt die Tab-Leiste. Übungsrunde und freies Zeichnen laufen im Vollbild wie eine Lektion.
+  //   #/zeichen                Zeichnen: Lektionen oder Meine Decks, Lernstand, Üben starten, frei zeichnen
+  //   #/zeichen/woerter        Suche (Lupe): geprüfte Wörter, auf Wunsch das Wörterbuch, Auswahl, Vokabelliste einfügen
   //   #/zeichen/decks          Decks: aus den Lektionen, markiert, eigene, HSK 1–6
   //   #/zeichen/deck?id=…      ein Deck
   //   #/zeichen/auswahl?deck=… Wörter für ein Deck aussuchen

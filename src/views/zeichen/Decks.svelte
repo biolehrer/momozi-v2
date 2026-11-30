@@ -1,8 +1,8 @@
 <script lang="ts">
-  // Reiter „Decks“ (#/zeichen/decks), aus Momozì: welche Wörter in die tägliche Übung kommen. Automatisch: die
-  // Schreibwörter der abgeschlossenen Lektionen und alle markierten Wörter (⚑, nicht Teil der täglichen Übung). Dazu die
-  // eigenen Decks (Wörter aus dem Reiter „Wörter“) und die HSK-Listen 1–6. Der Schalter nimmt ein Deck in die tägliche
-  // Übung auf; jedes Deck lässt sich auch einzeln üben.
+  // Reiter „Decks“ (#/zeichen/decks), aus Momozì. Automatisch: die Schreibwörter der abgeschlossenen Lektionen (übt
+  // „Üben starten“ unter „Lektionen“) und alle markierten Wörter (⚑, nur einzeln). Dazu die eigenen Decks (Wörter aus
+  // der Suche) und die HSK-Listen 1–6. Ihr Schalter nimmt ein Deck unter „Meine Decks“ auf, zum gezielten Lernen; von
+  // sich aus ist keins eingeschaltet. Jedes Deck lässt sich auch einzeln üben.
   import Icon from '../../components/Icon.svelte'
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
   import { go } from '../../lib/router.svelte'
@@ -47,17 +47,13 @@
   <p class="section-title first">Automatisch</p>
   <div class="list cols">
     <div class="list-item">
-      <button class="grow open" onclick={() => go(`/zeichen/deck?id=${LESSONS}`)}>
-        <span class="block"><strong>Aus deinen Lektionen</strong> <span class="muted small">· {count(fromLessons)}</span></span>
-        <span class="muted small block">Die Zeichen zum Schreiben aus den abgeschlossenen Lektionen</span>
+      <button class="grow open with-chevron" onclick={() => go(`/zeichen/deck?id=${LESSONS}`)}>
+        <span class="grow">
+          <span class="block"><strong>Aus deinen Lektionen</strong> <span class="muted small">· {count(fromLessons)}</span></span>
+          <span class="muted small block">Die Zeichen zum Schreiben aus den abgeschlossenen Lektionen, unter „Lektionen“ geübt</span>
+        </span>
+        <Icon name="chevron" size={18} />
       </button>
-      <input
-        type="checkbox"
-        class="switch"
-        aria-label="Aus deinen Lektionen in die tägliche Übung aufnehmen"
-        checked={isActive(LESSONS)}
-        onchange={(e) => setActive(LESSONS, e.currentTarget.checked)}
-      />
     </div>
     {#if flagged}
       <div class="list-item">
@@ -82,7 +78,7 @@
         <input
           type="checkbox"
           class="switch"
-          aria-label="{d.name} in die tägliche Übung aufnehmen"
+          aria-label="{d.name} unter Meine Decks üben"
           checked={isActive(d.id)}
           onchange={(e) => setActive(d.id, e.currentTarget.checked)}
         />
@@ -102,14 +98,16 @@
         <input
           type="checkbox"
           class="switch"
-          aria-label="{s.name} in die tägliche Übung aufnehmen"
+          aria-label="{s.name} unter Meine Decks üben"
           checked={isActive(s.id)}
           onchange={(e) => setActive(s.id, e.currentTarget.checked)}
         />
       </div>
     {/each}
   </div>
-  <p class="muted small hint">Der Schalter legt fest, ob ein Deck in die tägliche Übung kommt. Üben lässt sich jedes Deck auch einzeln.</p>
+  <p class="muted small hint">
+    Eingeschaltete Decks übst du unter „Meine Decks“ auf der Seite „Zeichnen“. Jedes Deck lässt sich auch einzeln üben.
+  </p>
 
   {#if creating}
     <form class="card stack fade-in" onsubmit={create}>
@@ -154,6 +152,15 @@
     cursor: pointer;
     color: inherit;
     font: inherit;
+  }
+  .with-chevron {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .with-chevron .grow {
+    flex: 1;
+    min-width: 0;
   }
   .hint {
     margin: 8px 4px 16px;
