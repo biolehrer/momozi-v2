@@ -155,8 +155,8 @@
   }
   /* gewählter Reiter im Akzentrot der App, wie der gewählte Punkt der Tab-Leiste unten */
   .tab.current {
-    color: var(--red);
-    background: var(--red-soft);
+    color: var(--accent);
+    background: var(--accent-soft);
     font-weight: 750;
   }
   .tab:focus-visible {
@@ -175,8 +175,8 @@
   }
   /* Suche geöffnet: Lupe hervorgehoben wie ein gewählter Reiter */
   .search.current {
-    background: var(--red-soft);
-    color: var(--red);
+    background: var(--accent-soft);
+    color: var(--accent);
   }
   .new {
     padding: 6px 0 2px;

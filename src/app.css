@@ -1,7 +1,7 @@
 /* Farben als Hex-Werte (Hanzi Writer braucht Hex). Papier, Tusche und ein wenig Siegelrot: Die App selbst bleibt ruhig
    in Tusche, Rot wie im App-Symbol setzt kleine Akzente (Akzentfarbe: aktueller Tab, Schalter, Auswahl, Fokus, Stempel
    am Ende einer Lektion). Farbe bringen die Einheiten: Lernpfad, Lektionen und Knoten zeigen die Farbe ihrer Einheit
-   (.tint). Was unter „Üben“ zu keiner Einheit gehört (Wiederholen, Töne, Sprechen), übt in Siegelrot. */
+   (.tint). Was unter „Üben“ zu keiner Einheit gehört (Wiederholen, Töne, Zeichen üben, Sprechen), übt in Siegelrot. */
 :root {
   color-scheme: light;
   --bg: #f5efe3;
@@ -16,13 +16,6 @@
   --accent: #b8432c;
   --accent-ink: #ffffff;
   --accent-soft: #f8e9e2;
-  /* Akzentrot der App, auch dort erreichbar, wo .ink oder eine Einheitsfarbe den Akzent ersetzt (gewählter Reiter) */
-  --red: #b8432c;
-  --red-soft: #f8e9e2;
-  /* Akzent in Tusche für Bereiche ohne Rot (.ink) */
-  --ink-accent: #2c2720;
-  --ink-accent-ink: #fbf6ec;
-  --ink-accent-soft: #e8dfcf;
   /* Stempel am Ende einer Lektion: immer Siegelrot wie das App-Symbol, in beiden Farbschemata */
   --seal: #b8432c;
   --seal-ink: #fff8ef;
@@ -147,11 +140,6 @@
     --accent: #e8705a;
     --accent-ink: #1b120e;
     --accent-soft: #341e18;
-    --red: #e8705a;
-    --red-soft: #341e18;
-    --ink-accent: #ece3d3;
-    --ink-accent-ink: #1a1713;
-    --ink-accent-soft: #302a23;
     --tabbar-bg: rgb(30 27 23 / 0.86);
     --tabbar-line: rgb(255 244 225 / 0.09);
     --tabbar-shadow: 0 10px 30px rgb(0 0 0 / 0.5), 0 2px 6px rgb(0 0 0 / 0.3);
@@ -214,11 +202,6 @@
   --accent: #e8705a;
   --accent-ink: #1b120e;
   --accent-soft: #341e18;
-  --red: #e8705a;
-  --red-soft: #341e18;
-  --ink-accent: #ece3d3;
-  --ink-accent-ink: #1a1713;
-  --ink-accent-soft: #302a23;
   --tabbar-bg: rgb(30 27 23 / 0.86);
   --tabbar-line: rgb(255 244 225 / 0.09);
   --tabbar-shadow: 0 10px 30px rgb(0 0 0 / 0.5), 0 2px 6px rgb(0 0 0 / 0.3);
@@ -401,12 +384,6 @@ a {
   --accent: var(--u);
   --accent-ink: var(--unit-ink);
   --accent-soft: var(--u-soft);
-}
-/* ganz in Tusche, ohne Rot: Zeichen üben (views/zeichen/) */
-.ink {
-  --accent: var(--ink-accent);
-  --accent-ink: var(--ink-accent-ink);
-  --accent-soft: var(--ink-accent-soft);
 }
 
 h1,
