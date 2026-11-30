@@ -10,7 +10,7 @@
   // (Fehler kommen später noch einmal, der Balken hat ein festes Ziel), lib/progress.svelte.ts speichert am Ende.
   // Wer mittendrin abbricht, verliert nur diese Runde.
   // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind.
-  import { onDestroy, onMount } from 'svelte'
+  import { onDestroy, onMount, untrack } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
@@ -30,12 +30,14 @@
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
-  import { lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
+  import { insertKind, lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
   import type { Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
-  import { missedWords } from '../lib/pinyin-mode'
+  import { roundHints } from '../lib/momo/hints'
+  import { momoWants, momoWord, queueMomo } from '../lib/momo/momo.svelte'
+  import { missedWords, showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
   import { levelSummaries, nextLesson, partsDone, stepStates } from '../lib/progress'
@@ -329,6 +331,34 @@
         : isPlacement
           ? 'Einstufungstest'
           : 'Wiederholen'
+
+  /**
+   * Momo erklärt Neues, wenn es zum ersten Mal drankommt (lib/momo/hints.ts): die erste Grammatikkarte, Lena, die erste
+   * Sprechübung, das erste fehlende Pinyin. Er kommt, wenn eine Übung erscheint, höchstens einmal je Runde und nicht im
+   * Einstufungstest; bei Lena bleibt ihre Karte scharf.
+   */
+  let momoShown = false
+  $effect(() => {
+    const ex = shown?.ex
+    if (!ex || feedback || finished || placed || isPlacement || momoShown) return
+    const later = untrack(() => session?.queue.slice(1).map((e) => e.ex) ?? [])
+    const ids = roundHints(
+      ex,
+      later,
+      {
+        culture: (id) => insertKind(data.grammar.get(id)?.title ?? '').label === 'Kultur',
+        lenaWord: momoWord('lena'),
+        pinyinMissing: (keys) => app.settings.pinyin === 'automatisch' && keys.some((k) => !showsPinyin(pinyin, k)),
+        sentenceWords: (id) => data.sentences.get(id)?.words,
+      },
+      momoWants,
+    )
+    return queueMomo(ids, {
+      spot: (id) => (id === 'lena' ? document.querySelector('.card-in .prompt') : null),
+      onshow: () => (momoShown = true),
+    })
+  })
+
   const asWord = (ex: Exercise) => (ex.kind === 'word-choice' ? data.words.get(ex.key) : undefined)
   const asSentence = (ex: Exercise) => (ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' ? data.sentences.get(ex.id) : undefined)
 </script>

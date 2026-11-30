@@ -10,7 +10,7 @@ Die Sätze des Lernpfads handeln von wenigen festen Figuren, und jede Lektion sp
 - Die Tests am Ende der Einheiten, die Trainings und der Abschlusstest mischen Sätze aus mehreren Szenen.
 - Wortschatz und Grammatik in der Reihenfolge des HSK-Lehrplans gehen vor. Die Szenen passen sich daran an, nicht umgekehrt.
 - Was hier über die Figuren steht, gilt in allen Lektionen. Was nicht festgelegt ist, bleibt offen und wird erst festgelegt, wenn eine Lektion es braucht; dann kommt es hier dazu.
-- Kein Maskottchen und keine Spielelemente: Die Figuren sind gewöhnliche Menschen in gewöhnlichen Situationen.
+- Keine Spielelemente in den Sätzen: Die Figuren sind gewöhnliche Menschen in gewöhnlichen Situationen. Momo, das Maskottchen der App (ein kleiner Roter Panda), erklärt Neues, wenn es zum ersten Mal drankommt (`content/momo.json`), kommt aber in den Lernsätzen nicht vor.
 - Namen aus anderen Lehrwerken werden nicht verwendet.
 
 ## Die vier Figuren

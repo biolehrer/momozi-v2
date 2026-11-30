@@ -2,12 +2,13 @@ import { getMeta, setMeta } from './db'
 import { loadAudioIndex } from './audio.svelte'
 import { loadCourse } from './course.svelte'
 import { loadWordIndex } from './data'
+import { loadMomo } from './momo/momo.svelte'
 import { pinyinModeOf } from './pinyin-mode'
 import { loadProgress } from './progress.svelte'
 import { refreshStreak, startStreakClock } from './streak.svelte'
 import type { Settings, WordListInfo } from './types'
 
-const DEFAULT_SETTINGS: Settings = { theme: 'auto', autoplay: true, toneColors: false, pinyin: 'automatisch', unlockAll: false }
+const DEFAULT_SETTINGS: Settings = { theme: 'auto', autoplay: true, toneColors: false, pinyin: 'automatisch', unlockAll: false, momo: true }
 
 export const app = $state({
   ready: false,
@@ -24,7 +25,7 @@ export async function initApp() {
   app.settings = { ...DEFAULT_SETTINGS, ...rest, pinyin: pinyinModeOf(saved) }
   // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten
   void loadAudioIndex()
-  ;[app.wordLists] = await Promise.all([loadWordIndex(), refreshStreak(), loadProgress()])
+  ;[app.wordLists] = await Promise.all([loadWordIndex(), refreshStreak(), loadProgress(), loadMomo()])
   await loadCourse(app.wordLists)
   startStreakClock()
   applyTheme()

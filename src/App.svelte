@@ -3,6 +3,7 @@
   import TabBar from './components/TabBar.svelte'
   import Icon from './components/Icon.svelte'
   import Logo from './components/Logo.svelte'
+  import MomoLayer from './components/momo/MomoLayer.svelte'
   import { audio, audioUrls } from './lib/audio.svelte'
   import { introducedSentencesOf, newWordsOf } from './lib/content'
   import { course } from './lib/course.svelte'
@@ -10,6 +11,7 @@
   import { unitStart } from './lib/placement'
   import { nextLesson } from './lib/progress'
   import { doneLessons, progress } from './lib/progress.svelte'
+  import { dismissMomo, momo } from './lib/momo/momo.svelte'
   import { applyUpdate, pwa } from './lib/pwa.svelte'
   import { route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
@@ -42,6 +44,8 @@
   $effect(() => {
     void viewKey
     window.scrollTo(0, 0)
+    // Momos Hinweis gehört zur Seite, auf der er kam
+    dismissMomo()
   })
 
   // Offline-Vorrat: Aussprache der aktuellen und der nächsten Lektion vorladen (nach Start und nach jeder Lektion)
@@ -101,6 +105,7 @@
       {/if}
     {/key}
     {#if !focus}<TabBar />{/if}
+    {#if momo.open}<MomoLayer />{/if}
     {#if pwa.needRefresh}
       <div class="update fade-in" role="status">
         <span class="grow">Neue Version verfügbar</span>

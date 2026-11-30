@@ -1,0 +1,77 @@
+{
+  "reviewed": { "by": "Claude", "date": "2026-11-30" },
+  "hints": [
+    {
+      "id": "grammatik",
+      "where": "Erste Grammatikkarte (keine Kultur-Karte), im Lernpfad Lektion 1, Teil 1. Momos erster Auftritt: Er stellt sich vor und winkt.",
+      "pose": "erklaert",
+      "wave": true,
+      "pages": [
+        {
+          "title": "Hallo, ich bin Momo!",
+          "text": "Ich melde mich nur, wenn etwas zum ersten Mal drankommt. Jetzt ist es die Grammatik, und die ist im Chinesischen zum Glück viel einfacher als im Deutschen: kein der, die, das, keine Fälle, und Verben werden nicht gebeugt."
+        }
+      ]
+    },
+    {
+      "id": "lena",
+      "where": "Lena wird zum ersten Mal vorgestellt (Lektion 1, Teil 2). Ihre Karte bleibt scharf.",
+      "pose": "erklaert",
+      "word": "丽娜|li4 na4",
+      "pages": [
+        {
+          "title": "Das ist Lena",
+          "text": "Lena ist eine von vier Figuren, die dir in den Sätzen immer wieder begegnen. Sie kommt aus Hamburg, lernt in Peking Chinesisch und heißt dort 丽娜 Lìnà, weil das ähnlich klingt wie Lena. Mehr über chinesische Namen erfährst du in Lektion {lektion:h1-g80}."
+        }
+      ]
+    },
+    {
+      "id": "lesen",
+      "where": "Erste Geschichte (am Ende von Einheit 1: „Zweimal Wang“), sobald der Text kommt. Der Zähler der Worthilfen oben rechts bleibt scharf; die Startkarte davor lässt die Zeile zur Worthilfe dieses eine Mal weg.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Deine erste Geschichte",
+          "text": "Hier liest du ohne Übersetzung, wie in einem echten Text. Hängst du an einem Wort fest, tippe darauf: Fehlt das Pinyin, kommt erst das, beim nächsten Tipp die Bedeutung. Jede Bedeutung zählt als Fehler, und wie viele dir bleiben, steht oben."
+        }
+      ]
+    },
+    {
+      "id": "pruefung",
+      "where": "Startseite des Abschlusstests, vor dem ersten Versuch (Wortlaut aus dem Bauplan). Zwei Seiten, ein Tipp blättert weiter.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Kurz bevor du startest",
+          "text": "Dieser Abschlusstest ist ein Übungstest von Momozì, keine offiziell anerkannte Prüfung. Ein HSK-Zertifikat bekommst du nur in der echten HSK-Prüfung, und die legst du bei einem offiziellen Prüfungszentrum ab. In Deutschland gibt es solche Zentren zum Beispiel an einigen Konfuzius-Instituten und Universitäten."
+        },
+        {
+          "text": "Wörter und Grammatik für HSK {stufe} hast du hier vollständig gelernt. Die echte Prüfung hat aber eigene Aufgabenformen und eine feste Zeit. Mach deshalb vorher ein paar offizielle Probetests, dann überrascht dich dort nichts. Frag bei der Anmeldung auch nach, ob dort schon nach dem neuen HSK-Lehrplan von 2025 geprüft wird, dem Momozì folgt. Hier hast du ab {bestehen} Prozent bestanden. Viel Erfolg!",
+          "pose": "freut"
+        }
+      ]
+    },
+    {
+      "id": "pinyin",
+      "where": "Pinyin-Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt (frühestens nach drei Lektionen).",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Wo ist das Pinyin?",
+          "text": "Über Wörtern, die du sicher kannst, fällt das Pinyin ab jetzt weg, damit du die Zeichen selbst liest. Tippst du ein Wort an, siehst du es kurz, und nach einem Fehler ist es gleich wieder da. Über das Zahnrad oben stellst du ein, wie viel Pinyin du sehen willst."
+        }
+      ]
+    },
+    {
+      "id": "sprechen",
+      "where": "Erste Sprechübung in einer Lektion.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Sprich mit!",
+          "text": "Sprich das Wort nach, die App prüft dann auf deinem Gerät, ob Ton und Laut ungefähr passen. Nichts davon zählt als Fehler, und die Aufnahme verlässt dein Gerät nicht. Passt es gerade nicht, tippe auf „Gerade nicht“, dann pausieren die Sprechübungen {sprechpause} Minuten."
+        }
+      ]
+    }
+  ]
+}

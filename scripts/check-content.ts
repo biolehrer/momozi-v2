@@ -8,6 +8,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
+import { checkMomo } from './content/momo-rules.ts'
 import { checkPlans, type CourseFiles } from './content/plan-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
@@ -131,17 +132,33 @@ section('Satzbau in den Runden', () => {
   return checkPlans({ hsk, extra: files.includes(EXTRA) ? readJson(EXTRA) : undefined, levels })
 })
 
+/** Wörter der HSK-Listen und Zusatzwörter; ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad */
+function courseWords(): Map<string, Word> {
+  const words = new Map<string, Word>([...hsk].map(([k, { word }]) => [k, word]))
+  if (files.includes(EXTRA)) {
+    const extra = readJson<{ words?: unknown }>(EXTRA).words
+    for (const w of Array.isArray(extra) ? (extra as Word[]) : []) if (typeof w?.s === 'string' && typeof w?.n === 'string') words.set(wordKey(w), w)
+  }
+  return words
+}
+
 // Bereich „Töne“ (Typen: src/lib/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
-// Zusatzwörtern; ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad.
+// Zusatzwörtern.
 const TONES = 'content/toene.json'
-if (files.includes(TONES))
-  section('Töne', () => {
-    const words = new Map<string, Word>([...hsk].map(([k, { word }]) => [k, word]))
-    if (files.includes(EXTRA)) {
-      const extra = readJson<{ words?: unknown }>(EXTRA).words
-      for (const w of Array.isArray(extra) ? (extra as Word[]) : []) if (typeof w?.s === 'string' && typeof w?.n === 'string') words.set(wordKey(w), w)
+if (files.includes(TONES)) section('Töne', () => checkTones(TONES, readJson(TONES), courseWords(), today))
+
+// Momos Hinweise (Auslöser und Typen: src/lib/momo/hints.ts, Regeln: scripts/content/momo-rules.ts). Chinesisch darin
+// aus den HSK-Listen und Zusatzwörtern; {lektion:…} nur mit Grammatikpunkten, die eine Lektion einführt.
+const MOMO = 'content/momo.json'
+if (files.includes(MOMO))
+  section('Momos Hinweise', () => {
+    const lessonGrammar = new Set<string>()
+    for (const f of files.filter((f) => /^content\/hsk\d+\/lessons\.json$/.test(f))) {
+      const file = readJson<{ units?: { lessons?: { kind?: string; grammar?: unknown }[] }[] }>(f)
+      for (const u of file.units ?? [])
+        for (const l of u.lessons ?? []) if (l.kind === 'neu' && Array.isArray(l.grammar)) for (const g of l.grammar) lessonGrammar.add(String(g))
     }
-    return checkTones(TONES, readJson(TONES), words, today)
+    return checkMomo(MOMO, readJson(MOMO), { words: courseWords(), lessonGrammar, today })
   })
 
 // Lautvorlagen der Sprechübung (Format: TemplateFile in src/lib/speech/sound.ts, Regeln: scripts/content/speech-rules.ts)
@@ -171,6 +188,7 @@ section('Abdeckung', () => ({
     /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts|exam)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
+    /^content\/momo\.json$/,
     /^public\/data\/speech\/silben\.json$/,
   ]),
 }))
