@@ -363,7 +363,7 @@
 
 <Header title="Sprechen · Versuch" backTo="/ueben" />
 
-<div class="page no-dock trial ink">
+<div class="page no-dock trial">
   <p class="notice small">
     Versuch: Hör die Vorlage, sprich nach und vergleiche. Bei Wörtern misst die App deine Tonhöhe direkt auf dem Gerät und
     prüft den Ton. Bei Einsilbern prüft sie grob auch den Laut: Eine ganz andere Silbe fällt meist auf, feine Unterschiede

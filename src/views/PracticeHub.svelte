@@ -4,6 +4,7 @@
   // Darunter die Grundlagen als Kacheln: Pinyin lernen (kommt später), Töne (Erklärung und Hörübung, #/toene), Zeichen
   // üben (eigener Bereich aus Momozì mit Schreiben, Abfragen, Wortsuche und Decks, #/zeichen, views/zeichen/) und
   // Sprechen (Versuch, #/sprechen). Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
+  // Die Übungen dahinter gehören zu keiner Einheit und nehmen die Akzentfarbe Siegelrot (Knöpfe, Balken, Auswahl).
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import { course } from '../lib/course.svelte'
