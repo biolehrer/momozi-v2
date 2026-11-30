@@ -4,7 +4,7 @@
   // verrät, welche Antwort neu ist. Nach der Antwort steht es überall.
   // Im Abschlusstest (onpick, views/Exam.svelte) ohne Übersetzung und ohne Rückmeldung: Die gewählte Antwort steht in
   // der Lücke, lässt sich ändern und verrät weder richtig noch falsch noch Pinyin; Antippen der Wörter (Pinyin, Aussprache)
-  // gibt es dort nicht.
+  // gibt es dort nicht. Geht man zur Aufgabe zurück, steht die Wahl wieder da (initial).
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SentenceText from '../SentenceText.svelte'
@@ -19,20 +19,32 @@
     pinyin,
     onresult,
     onpick,
-  }: { ex: Gap; pinyin: PinyinShow; onresult?: (correct: boolean) => void; onpick?: (pick: ExamAnswer) => void } = $props()
+    initial,
+  }: {
+    ex: Gap
+    pinyin: PinyinShow
+    onresult?: (correct: boolean) => void
+    onpick?: (pick: ExamAnswer) => void
+    /** Abschlusstest: Stelle der schon gewählten Antwort in `options` */
+    initial?: number
+  } = $props()
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
   const right = $derived(s.words[ex.gap])
   const optionPinyin = $derived(showsPinyin(pinyin, right))
-  let chosen = $state<string | null>(null)
+  let chosen = $state<string | null>(firstChoice())
   /** Lösung zeigen: nach der Antwort, nicht im Abschlusstest */
   const solved = $derived(!!chosen && !onpick)
+
+  function firstChoice(): string | null {
+    return initial === undefined ? null : (ex.options[initial] ?? null)
+  }
 
   function choose(k: string) {
     if (onpick) {
       chosen = k
-      onpick({ correct: k === right, given: data.words.get(k)!.s })
+      onpick({ correct: k === right, given: data.words.get(k)!.s, choice: ex.options.indexOf(k) })
       return
     }
     if (chosen) return

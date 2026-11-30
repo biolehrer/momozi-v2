@@ -7,7 +7,9 @@
   // markiert dasselbe im Satz des Kurses (differingParts).
   // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin-mode.ts).
   // Im Abschlusstest (onpick, views/Exam.svelte) gibt es kein „Prüfen“: Jede Änderung meldet die Antwort, wie sie gerade
-  // steht (gewertet wie sonst, aber ohne Rückmeldung); weiter geht es mit dem Knopf der Prüfungsseite.
+  // steht (gewertet wie sonst, aber ohne Rückmeldung); weiter geht es mit dem Knopf der Prüfungsseite. Antippen spielt
+  // dort nichts (sonst wäre die Aussprache eine Hilfe, wo Pinyin fehlt), und geht man zur Aufgabe zurück, stehen die
+  // gewählten Bausteine wieder im Antwortfeld (initial).
   import { onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -26,18 +28,21 @@
     pinyin,
     onresult,
     onpick,
+    initial,
   }: {
     ex: Build
     pinyin: PinyinShow
     onresult?: (correct: boolean, also?: AlsoRight) => void
     /** Abschlusstest: die Antwort nach jeder Änderung (null: nichts gewählt) */
     onpick?: (pick: ExamAnswer | null) => void
+    /** Abschlusstest: schon gewählte Bausteine der Reihe nach (Stellen in `tiles`) */
+    initial?: readonly number[]
   } = $props()
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
   const tiles = $derived(ex.tiles.map((key, id) => ({ id, key, w: data.words.get(key)! })))
-  let chosen = $state<number[]>([])
+  let chosen = $state<number[]>(firstTiles())
   let checked = $state<boolean | null>(null)
   /** Stellen im Antwortfeld, die bei „auch richtig“ anders stehen als im Kurs */
   let marked = $state<number[]>([])
@@ -49,12 +54,17 @@
     if (ex.prompt === 'audio' && autoplayOn()) playSentence(s)
   })
 
+  /** Abschlusstest: Bausteine, die schon im Antwortfeld standen (gültige Stellen, jede einmal) */
+  function firstTiles(): number[] {
+    return (initial ?? []).filter((id, i, all) => Number.isInteger(id) && id >= 0 && id < ex.tiles.length && all.indexOf(id) === i)
+  }
+
   function tap(id: number) {
     if (checked !== null) return
     if (chosen.includes(id)) chosen = chosen.filter((x) => x !== id)
     else {
       chosen = [...chosen, id]
-      if (tapSounds()) playKey(tiles[id].key)
+      if (tapSounds() && !onpick) playKey(tiles[id].key)
     }
     picked()
   }
@@ -67,7 +77,7 @@
     const given = answerLayout(s.zh, words.map((w) => w.s))
       .map((part) => words[part.tile].s + part.marks)
       .join('')
-    onpick({ correct: checkBuild(s, words, isAddress) !== false, given })
+    onpick({ correct: checkBuild(s, words, isAddress) !== false, given, choice: [...chosen] })
   }
 
   function check() {

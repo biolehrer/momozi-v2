@@ -7,7 +7,10 @@
 // (balancedPick); der Lesetext ist nicht derselbe wie beim letzten Mal (pickReading). Gibt es für die Stufe keinen
 // Lesetext, entfällt der Teil, und die Grenze zum Bestehen richtet sich nach den übrigen Aufgaben.
 // Prüfungsmodus: keine Rückmeldung bis zum Ende, Fehler kommen nicht noch einmal, keine Übersetzungshilfe, kein
-// Zeitlimit. Wer unterbricht, macht beim nächsten Öffnen an derselben Stelle weiter (ExamState, gespeichert in
+// Zeitlimit. Vor dem Start wählt man, ob mit oder ohne Pinyin (gilt für den ganzen Versuch). Vor jedem Teil steht ein
+// kurzes Fenster; innerhalb des Teils kann man zu schon beantworteten Aufgaben zurück und Antworten ändern (canVisit).
+// Wer den Teil abschließt („Sicher weiter?“), kommt nicht mehr dorthin zurück; nach dem letzten Teil gibt man ab
+// (stepAfter). Wer unterbricht, macht beim nächsten Öffnen an derselben Stelle weiter (ExamState, gespeichert in
 // progress.svelte.ts). Wertung: ein Punkt je Aufgabe, bestanden ab EXAM_PASS. Die offizielle HSK-1-Prüfung verlangt
 // bisher 60 %; die App ist bewusst strenger, weil ihre Aufgaben vertrauter sind.
 // Reine Rechenlogik ohne Svelte-Zustand (Übungen bauen: lesson/setup.ts planForExam).
@@ -25,6 +28,21 @@ export const EXAM_PARTS: readonly { id: ExamPartId; name: string }[] = [
   { id: 'lesetext', name: 'Lesetext' },
   { id: 'satzbau', name: 'Satzbau' },
 ]
+
+/** worum es im Teil geht, für das Fenster davor */
+export const EXAM_PART_INFO: Readonly<Record<ExamPartId, string>> = {
+  hoeren: 'Du hörst Wörter und Sätze und wählst, was passt.',
+  lesen: 'Du liest Sätze, wählst ihre Bedeutung und füllst Lücken.',
+  lesetext: 'Du liest einen kurzen Text und beantwortest Fragen dazu. Den Text kannst du bei jeder Frage wieder aufrufen.',
+  satzbau: 'Du baust Sätze aus Bausteinen, nach der deutschen Vorgabe und nach dem Gehörten.',
+}
+
+/**
+ * Bis zu dieser HSK-Stufe steht in der offiziellen Prüfung bisher Pinyin über den Zeichen (Probeprüfungen HSK 1 und 2:
+ * „试卷上的试题都加拼音“, alle Aufgaben mit Pinyin). Für höhere Stufen und für das neue Prüfungsformat ist das nicht
+ * belegt; die Frage vor dem Start nennt dann keine Regel, sondern fragt nur.
+ */
+export const OFFICIAL_PINYIN_MAX_LEVEL = 2
 
 /** Aufgabenarten aus Wörtern und Sätzen der Stufe; der Lesetext hat seine Verständnisfragen */
 export type ExamSlot = 'hearWord' | 'hearSentence' | 'readSentence' | 'gap' | 'buildDe' | 'buildAudio'
@@ -95,7 +113,16 @@ export interface ExamAnswer {
   correct: boolean
   /** was man gewählt oder gebaut hat, so wie es die Auswertung zeigt */
   given: string
+  /**
+   * was gewählt ist, damit es beim Zurückgehen wieder dasteht: die Stelle der Antwort unter den Wahlmöglichkeiten der
+   * Aufgabe (`options`, beim Lesetext die der Frage) oder beim Satzbau die Bausteine in der gewählten Reihenfolge
+   * (Stellen in `tiles`)
+   */
+  choice?: number | number[]
 }
+
+/** Antworten eines Versuchs, je Aufgabe an derselben Stelle; null: noch offen */
+export type ExamAnswers = readonly (Pick<ExamAnswer, 'correct'> | null | undefined)[]
 
 /** Kandidaten einer Aufgabenart: Wort- oder Satzschlüssel je Einheit */
 export interface SlotCandidates {
@@ -183,7 +210,7 @@ export interface ExamResult {
  * Auswertung: ein Punkt je richtig beantworteter Aufgabe (fehlt eine Antwort, zählt sie als falsch), bestanden ab
  * EXAM_PASS. `units`: die Einheiten der Stufe in Pfad-Reihenfolge.
  */
-export function examResult(tasks: readonly ExamTask[], answers: readonly Pick<ExamAnswer, 'correct'>[], units: readonly string[]): ExamResult {
+export function examResult(tasks: readonly ExamTask[], answers: ExamAnswers, units: readonly string[]): ExamResult {
   const ok = (i: number) => answers[i]?.correct === true
   const total = tasks.length
   const correct = tasks.filter((_, i) => ok(i)).length
@@ -206,26 +233,100 @@ export function examResult(tasks: readonly ExamTask[], answers: readonly Pick<Ex
 }
 
 /** Antworten für die Lernkartei: je abgefragtes Wort und je Satz, ob es richtig war (Fragen zum Lesetext zählen nicht) */
-export function examAnswers(tasks: readonly ExamTask[], answers: readonly Pick<ExamAnswer, 'correct'>[]): Record<ItemId, boolean> {
+export function examAnswers(tasks: readonly ExamTask[], answers: ExamAnswers): Record<ItemId, boolean> {
   const out: Record<ItemId, boolean> = {}
   tasks.forEach((t, i) => {
-    if (t.part === 'lesetext' || !answers[i]) return
-    for (const id of itemsOf(t.ex)) out[id] = answers[i].correct
+    const a = answers[i]
+    if (t.part === 'lesetext' || !a) return
+    for (const id of itemsOf(t.ex)) out[id] = a.correct
   })
   return out
 }
 
-/** Ein angefangener Versuch, wie er gespeichert wird */
+/** Ein angefangener Versuch, wie er gespeichert wird (bis zur Abgabe) */
 export interface ExamState {
   /** id der Testlektion */
   lesson: string
   /** Beginn des Versuchs */
   started: number
   tasks: ExamTask[]
-  /** Antworten auf die ersten Aufgaben, der Reihe nach */
-  answers: ExamAnswer[]
+  /** Antworten je Aufgabe, an derselben Stelle wie in `tasks`; null: noch offen */
+  answers: (ExamAnswer | null)[]
+  /**
+   * Stelle der Aufgabe, bis zu der man gekommen ist: Im Teil dieser Aufgabe kann man bis hierhin zurück, Teile davor sind
+   * abgeschlossen
+   */
+  reached: number
+  /** mit Pinyin über den Zeichen (vor dem Start gewählt) */
+  pinyin: boolean
   /** Lesetext dieses Versuchs */
   reading?: string
+}
+
+/** Ein Teil im Versuch: die Aufgaben von `start` bis vor `end`; `number` zählt ab 1 */
+export interface ExamSpan {
+  id: ExamPartId
+  name: string
+  number: number
+  start: number
+  end: number
+}
+
+/** Teile eines Versuchs in Prüfungsreihenfolge (die Aufgaben eines Teils stehen beieinander, lesson/setup.ts planForExam) */
+export function examSpans(tasks: readonly Pick<ExamTask, 'part'>[]): ExamSpan[] {
+  const out: ExamSpan[] = []
+  tasks.forEach((t, i) => {
+    const last = out[out.length - 1]
+    if (last?.id === t.part) last.end = i + 1
+    else out.push({ id: t.part, name: EXAM_PARTS.find((p) => p.id === t.part)?.name ?? t.part, number: out.length + 1, start: i, end: i + 1 })
+  })
+  return out
+}
+
+/** Teil, zu dem Aufgabe `i` gehört */
+export function spanAt(spans: readonly ExamSpan[], i: number): ExamSpan | undefined {
+  return spans.find((s) => i >= s.start && i < s.end)
+}
+
+/**
+ * Darf man zu Aufgabe `i`? Nur im laufenden Teil, dem Teil von `reached`, und nicht weiter als bis `reached`:
+ * Abgeschlossene Teile bleiben zu, und überspringen lässt sich nichts.
+ */
+export function canVisit(spans: readonly ExamSpan[], reached: number, i: number): boolean {
+  const s = spanAt(spans, reached)
+  return !!s && i >= s.start && i <= reached
+}
+
+/** Was nach „Weiter“ auf Aufgabe `at` kommt: die nächste Aufgabe des Teils oder das Fenster, das ihn abschließt */
+export type ExamStep = { task: number } | { close: ExamSpan; next?: ExamSpan }
+
+/**
+ * Nach „Weiter“: im Teil die nächste Aufgabe, nach seiner letzten das Fenster „Sicher weiter?“ mit dem nächsten Teil,
+ * nach dem letzten Teil die Abgabe (ohne `next`)
+ */
+export function stepAfter(spans: readonly ExamSpan[], at: number): ExamStep {
+  const k = spans.findIndex((s) => at >= s.start && at < s.end)
+  if (k < 0) return { task: at + 1 }
+  const s = spans[k]
+  if (at + 1 < s.end) return { task: at + 1 }
+  const next = spans[k + 1]
+  return next ? { close: s, next } : { close: s }
+}
+
+/**
+ * Beim Öffnen eines Versuchs (Start oder Weitermachen): Steht man am Anfang eines Teils, der noch nicht begonnen ist,
+ * kommt erst das Fenster des Teils.
+ */
+export function startsWithWindow(spans: readonly ExamSpan[], answers: ExamAnswers, reached: number): boolean {
+  const s = spanAt(spans, reached)
+  return !!s && reached === s.start && !answers[reached]
+}
+
+/** noch offene Aufgaben eines Teils */
+export function openCount(span: Pick<ExamSpan, 'start' | 'end'>, answers: ExamAnswers): number {
+  let n = 0
+  for (let i = span.start; i < span.end; i++) if (!answers[i]) n++
+  return n
 }
 
 /** Was es im Kurs gibt (zum Prüfen gespeicherter Versuche) */
@@ -256,21 +357,47 @@ export function examTaskUsable(t: ExamTask, has: ExamContent): boolean {
   }
 }
 
+/** gespeicherte Antwort: richtig oder falsch, Text für die Auswertung, die Wahl als Stelle oder Liste von Stellen */
+function validAnswer(a: unknown): boolean {
+  if (!a || typeof a !== 'object') return false
+  const x = a as Partial<ExamAnswer>
+  const index = (v: unknown) => Number.isInteger(v) && (v as number) >= 0
+  const choice = x.choice === undefined || index(x.choice) || (Array.isArray(x.choice) && x.choice.every(index))
+  return typeof x.correct === 'boolean' && typeof x.given === 'string' && choice
+}
+
 /**
- * Gespeicherten Versuch weiterführen? Nur ein unfertiger Versuch dieser Testlektion, dessen Aufgaben alle noch zum
- * Kurs passen (nach einer Änderung der Inhalte fängt man neu an).
+ * Gespeicherten Versuch weiterführen: nur ein Versuch dieser Testlektion, dessen Aufgaben alle noch zum Kurs passen
+ * (nach einer Änderung der Inhalte fängt man neu an). Gespeichert ist er bis zur Abgabe (finishExam löscht ihn), auch
+ * wenn schon alle Aufgaben beantwortet sind. Versuche aus der Zeit, als Antworten nur der Reihe nach kamen (ohne
+ * `reached` und `pinyin`), gehen an der ersten offenen Aufgabe weiter, mit Pinyin.
  */
-export function resumable(state: unknown, lessonId: string, has: ExamContent): state is ExamState {
-  if (!state || typeof state !== 'object') return false
-  const s = state as Partial<ExamState>
-  return (
-    s.lesson === lessonId &&
-    typeof s.started === 'number' &&
-    Array.isArray(s.tasks) &&
-    Array.isArray(s.answers) &&
-    s.tasks.length > 0 &&
-    s.answers.length < s.tasks.length &&
-    s.answers.every((a) => !!a && typeof a.correct === 'boolean' && typeof a.given === 'string') &&
-    s.tasks.every((t) => !!t && typeof t === 'object' && examTaskUsable(t, has))
-  )
+export function resumeExam(state: unknown, lessonId: string, has: ExamContent): ExamState | null {
+  if (!state || typeof state !== 'object') return null
+  const s = state as { [K in keyof ExamState]?: unknown }
+  const tasks = s.tasks
+  const answers = s.answers
+  if (s.lesson !== lessonId || typeof s.started !== 'number' || !Array.isArray(tasks) || !tasks.length || !Array.isArray(answers)) return null
+  if (answers.length > tasks.length || !answers.every((a) => a == null || validAnswer(a))) return null
+  if (s.reading !== undefined && typeof s.reading !== 'string') return null
+  if (s.pinyin !== undefined && typeof s.pinyin !== 'boolean') return null
+  if (!tasks.every((t) => !!t && typeof t === 'object' && examTaskUsable(t as ExamTask, has))) return null
+  let reached: number
+  if (s.reached === undefined) {
+    // früher: Antworten lückenlos der Reihe nach, und die letzte Antwort gab den Test ab
+    if (answers.length >= tasks.length || answers.some((a) => a == null)) return null
+    reached = answers.length
+  } else {
+    if (!Number.isInteger(s.reached) || (s.reached as number) < 0 || (s.reached as number) >= tasks.length) return null
+    reached = s.reached as number
+  }
+  return {
+    lesson: lessonId,
+    started: s.started,
+    tasks: tasks as ExamTask[],
+    answers: tasks.map((_, i) => (answers[i] as ExamAnswer | null | undefined) ?? null),
+    reached,
+    pinyin: s.pinyin ?? true,
+    ...(typeof s.reading === 'string' ? { reading: s.reading } : {}),
+  }
 }
