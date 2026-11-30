@@ -5,6 +5,7 @@ import {
   EXAM_SLOTS,
   examAnswers,
   examNeeded,
+  examOutline,
   examParts,
   examPercent,
   examQuestions,
@@ -30,6 +31,21 @@ describe('Abschlusstest: Eckdaten', () => {
     expect(examParts(true).map((p) => p.name)).toEqual(['Hören', 'Lesen', 'Lesetext', 'Satzbau'])
     expect(examTaskCount(false)).toBe(36)
     expect(examParts(false).map((p) => p.id)).toEqual(['hoeren', 'lesen', 'satzbau'])
+  })
+
+  it('Aufbau für den Lehrplan: Aufgaben je Teil ergeben die Summe, Arten in Prüfungsreihenfolge', () => {
+    const outline = examOutline(true)
+    expect(outline.map((p) => [p.name, p.tasks])).toEqual([
+      ['Hören', 12],
+      ['Lesen', 12],
+      ['Lesetext', 4],
+      ['Satzbau', 12],
+    ])
+    expect(outline.reduce((n, p) => n + p.tasks, 0)).toBe(examTaskCount(true))
+    expect(outline[0].kinds).toEqual(['Wörter hören', 'Sätze hören'])
+    expect(outline[2].kinds).toEqual([])
+    expect(examOutline(false).map((p) => p.id)).toEqual(['hoeren', 'lesen', 'satzbau'])
+    expect(examOutline(false).reduce((n, p) => n + p.tasks, 0)).toBe(examTaskCount(false))
   })
 
   it('bestanden ab 80 %: 32 von 40, 29 von 36; Prozent gerundet', () => {

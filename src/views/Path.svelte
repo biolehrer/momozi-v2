@@ -165,6 +165,18 @@
     jumpUnit = units.find((u) => u.id === unitId) ?? null
   }
 
+  /** Tipp auf „Gesperrt“: kurz rot, das Schloss wackelt; ein neuer Tipp startet die Rückmeldung von vorn */
+  let denied = $state(false)
+  let deniedTimer = 0
+  function deny() {
+    clearTimeout(deniedTimer)
+    denied = false
+    requestAnimationFrame(() => {
+      denied = true
+      deniedTimer = window.setTimeout(() => (denied = false), 520)
+    })
+  }
+
   /** aus der Übersicht einer Einheit in den Lehrplan, dort gleich bei dieser Einheit */
   function moreAbout(u: PathUnitSteps) {
     overview = null
@@ -473,15 +485,15 @@
       {#if openState === 'soon'}
         <p class="notice">Kommt später: Für den Podcast fehlt noch die Aufnahme.</p>
       {:else if openState === 'locked' && canJump(l.unitId)}
-        <!-- statt des Start-Knopfs: grau mit Schloss (für „Gesperrt“ samt Text reicht die Breite nicht), daneben der Ausweg -->
+        <!-- statt des Start-Knopfs zwei gleich große Knöpfe: der Ausweg zurückhaltend, rechts das Schloss -->
         <div class="start lock-row">
-          <button class="btn locked" disabled aria-label="Gesperrt"><Icon name="lock" size={20} /></button>
-          <button class="btn primary jump-btn" onclick={() => askJump(l.unitId)}
-            ><Icon name="jump" size={20} />Zu Einheit {l.unitNumber} springen</button
+          <button class="btn jump-btn" onclick={() => askJump(l.unitId)} aria-label="Zu Einheit {l.unitNumber} springen"
+            ><Icon name="jump" size={20} />Springen</button
           >
+          {@render lockButton()}
         </div>
       {:else if openState === 'locked'}
-        <button class="btn block start locked" disabled><Icon name="lock" size={20} />Gesperrt</button>
+        <div class="start">{@render lockButton()}</div>
         <p class="lock-hint">Erst die Schritte davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
       {:else}
         {#if l.kind === 'neu' && total > 1 && again(l, openState)}
@@ -492,6 +504,13 @@
     </div>
   </Popup>
 {/if}
+
+<!-- gesperrt: antippbar, damit es eine Rückmeldung gibt (kurz rot, das Schloss wackelt); öffnet nichts -->
+{#snippet lockButton()}
+  <button class="btn block locked" class:denied aria-disabled="true" onclick={deny}
+    ><span class="lock-icon"><Icon name="lock" size={20} /></span>Gesperrt</button
+  >
+{/snippet}
 
 <!-- Aufzählung mit Mittelpunkten; umbrochen wird nur zwischen den Einträgen -->
 {#snippet dotted(list: readonly string[])}
@@ -1141,27 +1160,59 @@
     line-height: 1.4;
     opacity: 0.85;
   }
-  /* gesperrter Knoten: grauer Knopf mit Schloss an der Stelle des Start-Knopfs, in einer springbaren Einheit daneben
-     der Sprung */
+  /* gesperrter Knoten: grauer Knopf mit Schloss an der Stelle des Start-Knopfs, in einer springbaren Einheit links
+     daneben gleich groß der Sprung, nur umrandet in der Farbe der Einheit */
   .btn.locked {
-    opacity: 1;
     background: var(--surface-2);
     border-color: transparent;
     color: var(--muted);
+    cursor: default;
+    transition:
+      background-color 0.4s ease-out,
+      border-color 0.4s ease-out,
+      color 0.4s ease-out;
+  }
+  /* Rückmeldung beim Antippen: kurz rot, dann zurück; das Schloss wackelt wie beim Rütteln */
+  .btn.locked.denied {
+    background: var(--bad-soft);
+    border-color: var(--bad);
+    color: var(--bad);
+    transition-duration: 0.06s;
+  }
+  .lock-icon {
+    display: inline-flex;
+    transform-origin: 50% 15%;
+  }
+  .denied .lock-icon {
+    animation: lock-wiggle 0.45s ease-in-out;
+  }
+  @keyframes lock-wiggle {
+    20% {
+      transform: rotate(-16deg);
+    }
+    40% {
+      transform: rotate(13deg);
+    }
+    60% {
+      transform: rotate(-8deg);
+    }
+    80% {
+      transform: rotate(4deg);
+    }
   }
   .lock-row {
     display: flex;
     gap: 10px;
   }
-  .lock-row .locked {
-    flex-shrink: 0;
-    width: 56px;
-    padding: 0;
-  }
-  .lock-row .jump-btn {
-    flex: 1;
+  .lock-row > .btn {
+    flex: 1 1 0;
     min-width: 0;
-    padding: 0 14px;
+    padding: 0 12px;
+  }
+  .jump-btn {
+    background: transparent;
+    border: 1.5px solid var(--u);
+    color: var(--u);
   }
   .lock-hint {
     margin: 10px 0 0;
