@@ -42,7 +42,7 @@
       {#each tones.tones as t (t.tone)}
         <section class="card tone" class:neutral={t.tone === 5}>
           <div class="tone-head">
-            <ToneContour tone={t.tone} />
+            <ToneContour tone={t.tone} run={t.examples.includes(audio.playing ?? '') ? audio.span : null} />
             <h3>{t.title}</h3>
             <span class="mark tone{t.tone}" aria-label="Tonzeichen {t.mark}">{t.mark}</span>
           </div>
