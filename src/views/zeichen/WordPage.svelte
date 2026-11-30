@@ -1,7 +1,7 @@
 <script lang="ts">
   // Ein Wort (#/zeichen/wort?k=…), aus der Wortseite von Momozì: Strichfolge ansehen und abspielen, selbst zeichnen (nur
   // Übung, bewertet nichts), Aussprache, Bedeutungen, zu einem eigenen Deck hinzufügen, markieren oder ausblenden und der
-  // Lernstand je Abfrageart. Geöffnet aus dem Reiter „Wörter“ (dann mit ?ziel=Deck), aus „Wörter hinzufügen“ eines Decks
+  // Lernstand je Abfrageart. Geöffnet aus der Wortsuche (dann mit ?ziel=Deck), aus „Wörter hinzufügen“ eines Decks
   // (?deck=…&from=auswahl) oder aus einem Deck (?deck=…). Wörter aus dem Wörterbuch bringen sich selbst mit (?w=…).
   import { onMount } from 'svelte'
   import Hanzi from '../../components/Hanzi.svelte'
@@ -20,7 +20,7 @@
   import { SENSE_SEP } from '../../lib/zeichen/meaning'
   import { typesFor } from '../../lib/zeichen/plan'
   import { wordProgress } from '../../lib/zeichen/srs'
-  import { createDeck, isReviewedWord, saveDeck, setActive, zeichen } from '../../lib/zeichen/state.svelte'
+  import { createDeck, isReviewedWord, saveDeck, zeichen } from '../../lib/zeichen/state.svelte'
   import { QUIZ_LABEL, QUIZ_TYPES, type CardRecord, type QuizType } from '../../lib/zeichen/types'
 
   const key = route.query.get('k') ?? ''
@@ -93,8 +93,8 @@
     if (!word) return
     let deck = targetDeck
     if (!deck) {
+      // nicht eingeschaltet: unter „Meine Decks“ landet nur, was man selbst einschaltet
       deck = createDeck('Mein Deck')
-      await setActive(deck.id, true)
       target = deck.id
     }
     if (!deck.words.some((w) => wordKey(w) === key)) await saveDeck({ ...deck, words: [...deck.words, word] })

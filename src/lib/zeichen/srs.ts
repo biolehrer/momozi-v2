@@ -9,7 +9,7 @@ import { wordKey, type Word } from '../types'
 import { flaggedWords, isHidden } from './marks.svelte'
 import { cardId, dayString, overviewOf, planSession, typesFor, type Overview } from './plan'
 import { writeWeight, type SketchGroup } from './sketch'
-import { current, FLAGGED, hskSets, lessonWords, LESSONS, wordsOfDecks, zeichen } from './state.svelte'
+import { current, FLAGGED, hskSets, lessonWords, LESSONS, practiceDecks, wordsOfDecks, zeichen } from './state.svelte'
 import { INTRO_META, SESSION_META, type CardRecord, type QuizType, type Session } from './types'
 
 const scheduler = fsrs({ enable_fuzz: true, request_retention: 0.9 })
@@ -37,14 +37,14 @@ async function addIntroduced(delta: number) {
   await setMeta(INTRO_META, { day: dayString(), count: Math.max(0, (await introducedToday()) + delta) })
 }
 
-/** Wörter für die Übung: aktive Decks oder ein einzelnes Deck, ohne ausgeblendete */
+/** Wörter für die Übung: die gewählte Quelle (Lektionen oder Meine Decks) oder ein einzelnes Deck, ohne ausgeblendete */
 async function practiceWords(deckId?: string): Promise<Word[]> {
-  const words = await wordsOfDecks(deckId ? [deckId] : zeichen.settings.activeDecks)
+  const words = await wordsOfDecks(deckId ? [deckId] : practiceDecks())
   return words.filter((w) => !isHidden(w))
 }
 
 /**
- * Überblick über die aktiven Decks, oder nur über ein Deck (dann ohne Tageslimit für neue Wörter: etwa die Vokabeln der
+ * Überblick über die gewählte Quelle (Lektionen oder Meine Decks), oder nur über ein Deck (dann ohne Tageslimit für neue Wörter: etwa die Vokabeln der
  * letzten Kursstunde). Das Deck „Markiert“ übt alle seine Karten, auch nicht fällige.
  */
 export async function overview(deckId?: string): Promise<Overview> {
@@ -66,7 +66,8 @@ export async function buildSession(deckId?: string): Promise<Session> {
     everything: deckId === FLAGGED,
     now: Date.now(),
   })
-  return { date: dayString(), deckId, items, index: 0, charIndex: 0, stats: { good: 0, again: 0, learned: 0 } }
+  const source = deckId ? undefined : zeichen.settings.source
+  return { date: dayString(), deckId, source, items, index: 0, charIndex: 0, stats: { good: 0, again: 0, learned: 0 } }
 }
 
 export async function saveSession(s: Session) {

@@ -27,8 +27,8 @@
 </script>
 
 <script lang="ts">
-  // Reiter „Wörter“ (#/zeichen/woerter) und „Wörter hinzufügen“ eines Decks (#/zeichen/auswahl?deck=…), aus der Suche von
-  // Momozì. Durchsucht die geprüften Wörter (HSK 1–6 und Zusatzwörter) nach Zeichen, Pinyin oder Deutsch, auf Wunsch
+  // Wortsuche (Lupe oben, #/zeichen/woerter) und „Wörter hinzufügen“ eines Decks (#/zeichen/auswahl?deck=…), aus der
+  // Suche von Momozì. Durchsucht die geprüften Wörter (HSK 1–6 und Zusatzwörter) nach Zeichen, Pinyin oder Deutsch, auf Wunsch
   // auch das Wörterbuch (HanDeDict): dessen Treffer stehen getrennt darunter und sind als „ungeprüft“ gekennzeichnet.
   // Antippen öffnet das Wort. Mit „Auswählen“ mehrere ankreuzen und in ein eigenes Deck legen, oder eine Vokabelliste
   // einfügen: Die App sucht die Wörter heraus und kreuzt sie an. Suche und Zerlegung: lib/zeichen/search.ts.
@@ -47,7 +47,7 @@
   import { levelBadge, reviewedWords } from '../../lib/words'
   import { isFlagged, isHidden } from '../../lib/zeichen/marks.svelte'
   import { itemEntries, itemFromDict, matchTokens, search, tokenize, type PasteEntry } from '../../lib/zeichen/search'
-  import { createDeck, saveDeck, setActive, zeichen } from '../../lib/zeichen/state.svelte'
+  import { createDeck, saveDeck, zeichen } from '../../lib/zeichen/state.svelte'
 
   const PAGE = 80
   const fromDeck = route.path === '/zeichen/auswahl' ? (route.query.get('deck') ?? '') : null
@@ -242,8 +242,8 @@
   async function addSelected() {
     let deck = targetDeck
     if (!deck) {
+      // nicht eingeschaltet: unter „Meine Decks“ landet nur, was man selbst einschaltet
       deck = createDeck('Mein Deck')
-      await setActive(deck.id, true)
       target = deck.id
     }
     const existing = new Set(deck.words.map(wordKey))
