@@ -28,6 +28,12 @@ describe('hintDue', () => {
     expect(hintDue('sprechen', new Set(['grammatik']))).toBe(true)
     expect(hintDue('pinyin', new Set(['grammatik', 'pinyin']))).toBe(false)
   })
+
+  it('zeigt zum Testen jeden Hinweis bei jedem Anlass', () => {
+    expect(hintDue('grammatik', new Set(['grammatik']), true)).toBe(true)
+    expect(hintDue('sprechen', new Set(), true)).toBe(true)
+    expect(hintDue('grammatik', new Set(['grammatik']), false)).toBe(false)
+  })
 })
 
 describe('fillText', () => {

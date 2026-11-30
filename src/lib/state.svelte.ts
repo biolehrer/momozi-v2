@@ -8,7 +8,14 @@ import { loadProgress } from './progress.svelte'
 import { refreshStreak, startStreakClock } from './streak.svelte'
 import type { Settings, WordListInfo } from './types'
 
-const DEFAULT_SETTINGS: Settings = { theme: 'auto', autoplay: true, toneColors: false, pinyin: 'automatisch', unlockAll: false, momo: true }
+const DEFAULT_SETTINGS: Settings = {
+  theme: 'auto',
+  autoplay: true,
+  toneColors: false,
+  pinyin: 'automatisch',
+  unlockAll: false,
+  momoAlways: false,
+}
 
 export const app = $state({
   ready: false,
@@ -19,9 +26,10 @@ export const app = $state({
 
 export async function initApp() {
   // Früher hieß die Pinyin-Einstellung showPinyin (nur an/aus); sie wird zur Stufe (pinyinModeOf). Einen Schalter für
-  // Sprechübungen (speak) gab es kurz; er entfällt, damit ein früher gespeichertes „aus“ nicht ohne Schalter hängen bleibt
-  const saved = await getMeta<Partial<Settings> & { showPinyin?: boolean; speak?: boolean }>('settings')
-  const { showPinyin: _old, speak: _speak, ...rest } = saved ?? {}
+  // Sprechübungen (speak) und einen für Momo (momo) gab es kurz; sie entfallen, damit ein früher gespeichertes „aus“
+  // nicht ohne Schalter hängen bleibt
+  const saved = await getMeta<Partial<Settings> & { showPinyin?: boolean; speak?: boolean; momo?: boolean }>('settings')
+  const { showPinyin: _old, speak: _speak, momo: _momo, ...rest } = saved ?? {}
   app.settings = { ...DEFAULT_SETTINGS, ...rest, pinyin: pinyinModeOf(saved) }
   // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten
   void loadAudioIndex()

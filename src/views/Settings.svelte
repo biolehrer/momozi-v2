@@ -38,12 +38,12 @@
   ]
   const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
 
-  async function toggle(key: 'unlockAll', e: Event & { currentTarget: HTMLInputElement }) {
+  async function toggle(key: 'unlockAll' | 'momoAlways', e: Event & { currentTarget: HTMLInputElement }) {
     ;(app.settings as Settings)[key] = e.currentTarget.checked
     await saveSettings()
   }
 
-  /** Momos Hinweise wieder zeigen (alle, an ihren Stellen) */
+  /** zum Testen: Momos Hinweise wieder zeigen (alle, an ihren Stellen) */
   let momoReset = $state(false)
   async function showMomoAgain() {
     await resetMomo()
@@ -100,32 +100,6 @@
       Geschichten und Gesprächen lassen sich die Stufe und „Töne farbig“ über das Zahnrad oben rechts umstellen.</span
     >
   </div>
-  <!-- Momo, der Rote Panda, erklärt Neues beim ersten Mal (lib/momo) -->
-  <div class="card stack" style="margin-top: 12px">
-    <label class="row">
-      <span class="momo-face" aria-hidden="true"><Momo size={46} /></span>
-      <span class="spacer">
-        <span>Hinweise von Momo</span>
-        <span class="muted small block"
-          >Momo, der kleine Rote Panda, erklärt Neues, wenn es zum ersten Mal drankommt. Jeden Hinweis zeigt er nur einmal.</span
-        >
-      </span>
-      <input
-        type="checkbox"
-        class="switch"
-        checked={app.settings.momo}
-        onchange={async (e) => {
-          app.settings.momo = e.currentTarget.checked
-          await saveSettings()
-        }}
-      />
-    </label>
-    {#if momo.seen.length}
-      <button class="btn small" onclick={showMomoAgain}>Alle Hinweise noch einmal zeigen</button>
-    {:else if momoReset}
-      <span class="muted small">Momo zeigt seine Hinweise wieder, sobald die Stellen drankommen.</span>
-    {/if}
-  </div>
   <label class="card row" style="margin-top: 12px">
     <span class="spacer">
       <span>Alle Lektionen freischalten</span>
@@ -133,6 +107,25 @@
     </span>
     <input type="checkbox" class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
   </label>
+  <!-- Zum Testen: Momo (lib/momo) bei jedem Anlass statt nur beim ersten Mal, oder seine Hinweise einmal von vorn.
+       Ausschalten lässt er sich nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. -->
+  <div class="card stack" style="margin-top: 12px">
+    <label class="row">
+      <span class="momo-face" aria-hidden="true"><Momo size={40} /></span>
+      <span class="spacer">
+        <span>Momo jedes Mal zeigen</span>
+        <span class="muted small block"
+          >Zum Ausprobieren: Momo erklärt bei jedem Anlass, nicht nur beim ersten Mal (höchstens einmal je Runde).</span
+        >
+      </span>
+      <input type="checkbox" class="switch" checked={app.settings.momoAlways} onchange={(e) => toggle('momoAlways', e)} />
+    </label>
+    {#if momo.seen.length}
+      <button class="btn small" onclick={showMomoAgain}>Momos Hinweise zurücksetzen</button>
+    {:else if momoReset}
+      <span class="muted small">Momo zeigt seine Hinweise wieder, sobald die Stellen drankommen.</span>
+    {/if}
+  </div>
 
   <p class="section-title">Darstellung</p>
   <div class="segmented" role="group" aria-label="Farbschema">
