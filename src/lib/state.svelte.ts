@@ -15,6 +15,7 @@ const DEFAULT_SETTINGS: Settings = {
   toneColors: false,
   pinyin: 'automatisch',
   textSize: DEFAULT_TEXT_SIZE,
+  haptics: true,
   unlockAll: false,
   momoAlways: false,
 }

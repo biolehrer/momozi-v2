@@ -8,7 +8,9 @@
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SentenceText from '../SentenceText.svelte'
+  import OptionMark from './OptionMark.svelte'
   import { course } from '../../lib/course.svelte'
+  import { haptic } from '../../lib/haptics'
   import type { ExamAnswer } from '../../lib/exam'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
@@ -44,11 +46,13 @@
   function choose(k: string) {
     if (onpick) {
       chosen = k
+      haptic('tap')
       onpick({ correct: k === right, given: data.words.get(k)!.s, choice: ex.options.indexOf(k) })
       return
     }
     if (chosen) return
     chosen = k
+    haptic(k === right ? 'good' : 'bad')
     onresult?.(k === right)
   }
 
@@ -83,6 +87,7 @@
         class:good={solved && k === right}
         class:bad={solved && chosen === k && k !== right}
         class:dim={solved && k !== right && chosen !== k}
+        class:picked={solved && chosen === k}
         disabled={solved}
         aria-pressed={onpick ? chosen === k : undefined}
         onclick={() => choose(k)}
@@ -90,6 +95,7 @@
         <kbd class="key">{i + 1}</kbd>
         {#if optionPinyin || solved}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
         <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
+        <OptionMark mark={!solved ? null : k === right ? 'good' : chosen === k ? 'bad' : null} />
       </button>
     {/each}
   </div>

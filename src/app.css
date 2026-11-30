@@ -709,6 +709,12 @@ h2 {
   transform: translateX(20px);
 }
 
+/* nicht verfügbar (etwa Vibration am iPhone): blass, nicht antippbar */
+.switch:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
 .switch:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
@@ -1145,6 +1151,55 @@ kbd.key,
 .option.dim {
   opacity: 0.45;
 }
+/* Reaktion auf die gewählte Antwort (150–300 ms, eine Bewegung): richtig ploppt sie kurz auf, falsch wackelt sie
+   waagerecht wie bei den Paaren. Die richtige Antwort neben einer falschen Wahl bleibt still. „Bewegung reduzieren“
+   schaltet beides ab (Regel oben). */
+.option.good.picked {
+  animation: answer-pop 0.18s ease-out;
+}
+.option.bad {
+  animation: answer-shake 0.3s ease-in-out;
+}
+/* richtig und falsch nicht nur an der Farbe: Häkchen oder Kreuz in der Ecke (components/lesson/OptionMark.svelte) */
+.opt-mark {
+  flex-shrink: 0;
+  margin-left: auto;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--surface);
+  animation: fade 0.15s ease-out;
+}
+.opt-mark.good {
+  background: var(--good);
+}
+.opt-mark.bad {
+  background: var(--bad);
+}
+.options.zh .opt-mark,
+.choice .opt-mark {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+@keyframes answer-pop {
+  50% {
+    transform: scale(1.04);
+  }
+}
+@keyframes answer-shake {
+  20%,
+  60% {
+    transform: translateX(-5px);
+  }
+  40%,
+  80% {
+    transform: translateX(5px);
+  }
+}
 .option:disabled {
   cursor: default;
 }
@@ -1178,6 +1233,11 @@ kbd.key,
 }
 .answer-line.bad {
   border-color: var(--bad);
+  animation: answer-shake 0.3s ease-in-out;
+}
+/* richtig gebaut: die Bausteine ploppen kurz auf */
+.answer-line.good .tile {
+  animation: answer-pop 0.18s ease-out;
 }
 .answer-line .placeholder {
   color: var(--muted);

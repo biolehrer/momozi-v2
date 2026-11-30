@@ -21,6 +21,7 @@
   import SentenceText from '../components/SentenceText.svelte'
   import BuildSentence from '../components/lesson/BuildSentence.svelte'
   import Done from '../components/lesson/Done.svelte'
+  import FeedbackSheet from '../components/FeedbackSheet.svelte'
   import Gap from '../components/lesson/Gap.svelte'
   import GrammarCard from '../components/lesson/GrammarCard.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
@@ -493,54 +494,49 @@
     {@const solvedPairs = ex.kind === 'pairs' && !feedback.correct}
     <!-- Paare werden immer bis zum Ende gelöst: mit Fehlern unterwegs ist das kein „Nicht ganz.“ in Rot, sondern ein
          ruhiges „Geschafft“ (die Wörter mit Fehler kommen über die Lernkartei bald wieder) -->
-    <div class="feedback" class:good={feedback.correct} class:bad={!feedback.correct && !solvedPairs} class:calm={solvedPairs} role="status">
-      <div class="fb-inner">
-        <div class="fb-head">
-          <span class="fb-icon"><Icon name={feedback.correct || solvedPairs ? 'check' : 'close'} size={20} stroke={3} /></span>
-          <strong>{feedback.correct ? (feedback.note ? 'Auch richtig!' : 'Richtig!') : solvedPairs ? 'Geschafft!' : 'Nicht ganz.'}</strong>
+    <FeedbackSheet
+      tone={feedback.correct ? 'good' : solvedPairs ? 'calm' : 'bad'}
+      title={feedback.correct ? (feedback.note ? 'Auch richtig!' : 'Richtig!') : solvedPairs ? 'Geschafft!' : 'Nicht ganz.'}
+      onnext={next}
+    >
+      {#if w}
+        <div class="fb-word">
+          {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
+          <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
+          <span class="muted"><Pinyin n={w.n} /></span>
+          <span>{w.m}</span>
         </div>
-        {#if w}
-          <div class="fb-word">
-            {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
-            <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
-            <span class="muted"><Pinyin n={w.n} /></span>
-            <span>{w.m}</span>
-          </div>
-        {:else if ex.kind === 'pairs'}
-          <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden. Die Wörter mit Fehler kommen bald wieder.'}</p>
-        {:else if s && feedback.note}
-          <!-- „Auch richtig“ (BuildSentence): Grund in normaler Größe und der Satz des Kurses auf eigener Karte; was anders
-               steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht -->
-          {@const front = feedback.marks?.[0] === 0}
-          <p class="fb-why">
-            <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
-            <span>{feedback.note === 'anrede' ? 'Die Anrede kann vorn oder hinten stehen.' : 'Deine Wortstellung geht auch.'}</span>
+      {:else if ex.kind === 'pairs'}
+        <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden. Die Wörter mit Fehler kommen bald wieder.'}</p>
+      {:else if s && feedback.note}
+        <!-- „Auch richtig“ (BuildSentence): Grund in normaler Größe und der Satz des Kurses auf eigener Karte; was anders
+             steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht -->
+        {@const front = feedback.marks?.[0] === 0}
+        <p class="fb-why">
+          <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
+          <span>{feedback.note === 'anrede' ? 'Die Anrede kann vorn oder hinten stehen.' : 'Deine Wortstellung geht auch.'}</span>
+        </p>
+        <div class="fb-sentence fb-model">
+          <p class="fb-model-label">
+            {feedback.note === 'anrede' ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:` : 'Meistens sagt man es so:'}
           </p>
-          <div class="fb-sentence fb-model">
-            <p class="fb-model-label">
-              {feedback.note === 'anrede' ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:` : 'Meistens sagt man es so:'}
-            </p>
-            <SentenceText {s} size="sm" pinyin marks={feedback.marks} />
-            <p class="fb-text">{s.de}</p>
-            {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
-            {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
-          </div>
-        {:else if s}
-          {#if !feedback.correct}
-            <p class="fb-text small">Richtig ist:</p>
-          {/if}
-          <div class="fb-sentence">
-            <SentenceText {s} size="sm" pinyin />
-            <p class="fb-text">{s.de}</p>
-            {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
-            {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
-          </div>
+          <SentenceText {s} size="sm" pinyin marks={feedback.marks} />
+          <p class="fb-text">{s.de}</p>
+          {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
+          {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
+        </div>
+      {:else if s}
+        {#if !feedback.correct}
+          <p class="fb-text small">Richtig ist:</p>
         {/if}
-        <button class="btn block" class:good={feedback.correct} class:primary={!feedback.correct} onclick={next}>
-          Weiter <kbd class="key">↵</kbd>
-        </button>
-      </div>
-    </div>
+        <div class="fb-sentence">
+          <SentenceText {s} size="sm" pinyin />
+          <p class="fb-text">{s.de}</p>
+          {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
+          {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
+        </div>
+      {/if}
+    </FeedbackSheet>
   {/if}
 </div>
 
@@ -614,59 +610,6 @@
     gap: 16px;
     text-align: center;
   }
-  .feedback {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 30;
-    padding: 16px 20px calc(16px + var(--safe-bottom));
-    border-top: 1px solid var(--line);
-    animation: slide-up 0.2s ease-out;
-  }
-  .feedback.good {
-    background: var(--good-soft);
-  }
-  .feedback.bad {
-    background: var(--bad-soft);
-  }
-  .feedback.calm {
-    background: var(--surface-2);
-  }
-  .fb-inner {
-    max-width: 680px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .fb-head {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 1.2rem;
-  }
-  .good .fb-head {
-    color: var(--good);
-  }
-  .bad .fb-head {
-    color: var(--bad);
-  }
-  .calm .fb-head {
-    color: var(--accent);
-  }
-  .fb-icon {
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: currentColor;
-  }
-  .fb-icon :global(svg) {
-    color: var(--surface);
-  }
   .fb-word {
     display: flex;
     flex-wrap: wrap;
@@ -721,10 +664,5 @@
   }
   .actions > * {
     flex: 1;
-  }
-  @keyframes slide-up {
-    from {
-      transform: translateY(100%);
-    }
   }
 </style>

@@ -4,6 +4,8 @@
   // Falsch erkannte Wörter kommen am Ende der Runde noch einmal. Keine XP, die Übung zählt für die Tagesserie.
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
+  import FeedbackSheet from '../components/FeedbackSheet.svelte'
+  import OptionMark from '../components/lesson/OptionMark.svelte'
   import Icon from '../components/Icon.svelte'
   import RollNumber from '../components/RollNumber.svelte'
   import Pinyin from '../components/Pinyin.svelte'
@@ -11,6 +13,7 @@
   import ToneContour from '../components/tones/ToneContour.svelte'
   import { audio, hasWordAudio, playKey, preloadKeys, stopAudio } from '../lib/audio.svelte'
   import { course } from '../lib/course.svelte'
+  import { haptic } from '../lib/haptics'
   import { shortMeaning } from '../lib/lesson/distractors'
   import { numSyllableToMarked } from '../lib/pinyin'
   import { makeRng, seedFrom } from '../lib/rng'
@@ -86,6 +89,7 @@
     if (chosen || !drill || !tone) return
     chosen = t
     chosenAt = performance.now()
+    haptic(t === tone ? 'good' : 'bad')
     drill = answerDrill(drill, t === tone)
     // Falsch: das Wort gleich noch einmal hören, jetzt mit dem richtigen Ton vor Augen
     if (t !== tone && current && app.settings.autoplay) playKey(current)
@@ -214,6 +218,7 @@
                 class:good={!!chosen && t === tone}
                 class:bad={chosen === t && t !== tone}
                 class:dim={!!chosen && t !== tone && chosen !== t}
+                class:picked={chosen === t}
                 disabled={!!chosen}
                 onclick={() => choose(t)}
               >
@@ -221,6 +226,7 @@
                 <ToneContour tone={t} size={44} />
                 <span class="choice-py">{withTone(t)}</span>
                 <span class="muted small">{t}. Ton</span>
+                <OptionMark mark={!chosen ? null : t === tone ? 'good' : chosen === t ? 'bad' : null} />
               </button>
             {/each}
           </div>
@@ -230,22 +236,13 @@
   </div>
 
   {#if chosen && word && tone && !finished}
-    <div class="feedback" class:good={correct} class:bad={!correct} role="status">
-      <div class="fb-inner">
-        <div class="fb-head">
-          <span class="fb-icon"><Icon name={correct ? 'check' : 'close'} size={20} stroke={3} /></span>
-          <strong>{correct ? 'Richtig!' : `Das war der ${tone}. Ton.`}</strong>
-        </div>
-        <div class="fb-word">
-          <span class="zh" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
-          <span class="muted"><Pinyin n={word.n} /></span>
-          <span>{shortMeaning(word.m)}</span>
-        </div>
-        <button class="btn block" class:good={correct} class:primary={!correct} onclick={next}>
-          Weiter <kbd class="key">↵</kbd>
-        </button>
+    <FeedbackSheet tone={correct ? 'good' : 'bad'} title={correct ? 'Richtig!' : `Das war der ${tone}. Ton.`} onnext={next}>
+      <div class="fb-word">
+        <span class="zh" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
+        <span class="muted"><Pinyin n={word.n} /></span>
+        <span>{shortMeaning(word.m)}</span>
       </div>
-    </div>
+    </FeedbackSheet>
   {/if}
 </div>
 
@@ -327,54 +324,7 @@
     }
   }
 
-  /* Rückmeldung unten (wie in der Lektion) */
-  .feedback {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 30;
-    padding: 16px 20px calc(16px + var(--safe-bottom));
-    border-top: 1px solid var(--line);
-    animation: slide-up 0.2s ease-out;
-  }
-  .feedback.good {
-    background: var(--good-soft);
-  }
-  .feedback.bad {
-    background: var(--bad-soft);
-  }
-  .fb-inner {
-    max-width: 680px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .fb-head {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 1.2rem;
-  }
-  .good .fb-head {
-    color: var(--good);
-  }
-  .bad .fb-head {
-    color: var(--bad);
-  }
-  .fb-icon {
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: currentColor;
-  }
-  .fb-icon :global(svg) {
-    color: var(--surface);
-  }
+  /* Rückmeldung unten (components/FeedbackSheet.svelte, wie in der Lektion) */
   .fb-word {
     display: flex;
     flex-wrap: wrap;
@@ -383,11 +333,6 @@
   }
   .fb-word .zh {
     font-size: 1.7rem;
-  }
-  @keyframes slide-up {
-    from {
-      transform: translateY(100%);
-    }
   }
 
   /* Abschluss */
