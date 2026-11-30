@@ -70,7 +70,7 @@
       <p class="muted">„Pinyin üben“ ist noch nicht verfügbar.</p>
     </div>
   {:else if route.path === '/pinyin/tabelle'}
-    <PinyinTable {file} />
+    <PinyinTable />
   {:else}
     <PinyinPath {file} />
   {/if}

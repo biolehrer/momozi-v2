@@ -3,7 +3,9 @@ import {
   cellOf,
   isTableKey,
   markSyllable,
+  plainSyllableKey,
   splitSyllableKey,
+  type SyllableQuality,
   syllableAt,
   TABLE_FINALS,
   TABLE_INITIALS,
@@ -71,5 +73,16 @@ describe('Silbentabelle', () => {
     expect(isTableKey('jv3')).toBe(false)
     expect(isTableKey('ma5')).toBe(false)
     expect(isTableKey('hng2')).toBe(false)
+  })
+
+  it('wählt je Silbe eine Aufnahme: den 1. Ton, bei unsicherer Silbe einen sicheren anderen Ton', () => {
+    const q = (m: Record<string, SyllableQuality>) => (k: string) => m[k]
+    expect(plainSyllableKey('ma', q({ ma1: 'silbe', ma3: 'wort' }))).toBe('ma1')
+    expect(plainSyllableKey('ma', q({ ma1: 'tonmass', ma2: 'silbe', ma3: 'wort', ma4: 'ton' }))).toBe('ma4')
+    expect(plainSyllableKey('ma', q({ ma1: 'tonmass', ma2: 'silbe', ma3: 'wort' }))).toBe('ma3')
+    expect(plainSyllableKey('ma', q({ ma2: 'silbe' }))).toBe('ma2')
+    expect(plainSyllableKey('ei', q({ ei1: 'tonmass', ei4: 'tonmass' }))).toBe('ei1')
+    expect(plainSyllableKey('er', q({ er2: 'tonmass' }))).toBe('er2')
+    expect(plainSyllableKey('nv', q({}))).toBeUndefined()
   })
 })

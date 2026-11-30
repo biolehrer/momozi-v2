@@ -7,7 +7,7 @@
 // Die Texte bleiben knapp (Rückmeldung des Nutzers vom 30.11.2026: auf den ersten Blick zu viel Text): Die
 // Aussprachehilfe, die immer zu sehen ist, hat höchstens MAX_HINT Zeichen, Genaueres steht in `more` und erscheint erst
 // auf Antippen.
-import { allStages, NO_INITIAL_STAGE, type PinyinFocus } from '../../src/lib/pinyin-course.ts'
+import { allStages, type PinyinFocus } from '../../src/lib/pinyin-course.ts'
 import { cellOf, isTableKey, splitSyllableKey, TABLE_FINALS, TABLE_INITIALS } from '../../src/lib/pinyin-table.ts'
 import { SYLLABLES } from '../../src/lib/syllables.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
@@ -70,8 +70,6 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
   const covered: Record<'initial' | 'final', Set<string>> = { initial: new Set(), final: new Set() }
   let stageCount = 0
   let itemCount = 0
-  /** Schwerpunkt der Gruppe mit der Etappe NO_INITIAL_STAGE (undefined: fehlt) */
-  let noInitialStage: PinyinFocus | undefined
 
   list('units', data.units).forEach((u, ui) => {
     const ul = `units[${ui}]`
@@ -98,7 +96,6 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
       const label = typeof id === 'string' ? `Etappe „${id}“` : sl
       for (const f of ['title', 'glyph', 'goal']) text(`${label}.${f}`, s[f])
       short(`${label}.goal`, s.goal, MAX_GOAL)
-      if (id === NO_INITIAL_STAGE) noInitialStage = focus
       if (typeof s.glyph === 'string' && [...s.glyph].length > MAX_GLYPH) p(`${label}: glyph länger als ${MAX_GLYPH} Zeichen`)
       text(`${label}.intro`, s.intro, false)
       text(`${label}.tip`, s.tip, false)
@@ -175,9 +172,6 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
       if (say.size < MIN_SAY) p(`${label}: nur ${say.size} verschiedene Silben zum Hören (mindestens ${MIN_SAY})`)
     })
   })
-
-  // auf diese Etappe verweist die Silbentabelle bei Silben ohne Anlaut
-  if (noInitialStage !== 'spelling') p(`Etappe „${NO_INITIAL_STAGE}“ (Schreibweise ohne Anlaut) fehlt bei den Schreibregeln`)
 
   // alle Anlaute und Auslaute der Tabelle kommen in einer Etappe vor
   for (const i of TABLE_INITIALS) if (i && !covered.initial.has(i)) p(`Anlaut „${i}“ wird in keiner Anlaut-Etappe erklärt`)

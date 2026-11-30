@@ -119,3 +119,36 @@ export function isTableKey(key: string): boolean {
   const s = splitSyllableKey(key)
   return !!s && s.tone <= 4 && TABLE_SYLLABLES.includes(s.syllable)
 }
+
+/**
+ * Güte einer Silbenaufnahme in der Audiodatenbank: `wort` (geprüfte Wortaufnahme eines Einsilbers), `ton` (Silbe und
+ * Ton erkannt), `silbe` (Silbe erkannt, Ton unsicher), `tonmass` (nur nach dem gemessenen Tonverlauf ausgewählt, die
+ * Silbe selbst ist unsicher). undefined: keine Aufnahme.
+ */
+export type SyllableQuality = 'wort' | 'ton' | 'silbe' | 'tonmass'
+
+const RANK: Record<SyllableQuality, number> = { wort: 3, ton: 3, silbe: 2, tonmass: 1 }
+/** andere Töne, wenn der 1. Ton unsicher ist, in dieser Reihenfolge */
+const FALLBACK_TONES = [4, 2, 3]
+
+/**
+ * Die eine Aufnahme, die die Silbentabelle beim Antippen spielt (Wunsch des Nutzers vom 30.11.2026: eine normale
+ * Aussprache je Silbe statt vier Töne; die Töne übt der Bereich „Töne“). Ohne Ton lässt sich eine Silbe nicht sprechen,
+ * darum der gleichbleibende 1. Ton, solange wenigstens die Silbe sicher erkannt ist. Sonst ein anderer Ton mit
+ * sicherer Aufnahme (der beste, bei Gleichstand 4., 2., 3. Ton), sonst doch der 1. Ton. undefined: keine Aufnahme.
+ */
+export function plainSyllableKey(syllable: string, quality: (key: string) => SyllableQuality | undefined): string | undefined {
+  const rank = (tone: number) => {
+    const q = quality(syllableKey(syllable, tone))
+    return q ? RANK[q] : 0
+  }
+  if (rank(1) >= RANK.silbe) return syllableKey(syllable, 1)
+  let best = 0
+  let bestRank = RANK.silbe - 1
+  for (const t of FALLBACK_TONES) {
+    if (rank(t) > bestRank) [best, bestRank] = [t, rank(t)]
+  }
+  if (best) return syllableKey(syllable, best)
+  const any = [1, ...FALLBACK_TONES].find((t) => rank(t) > 0)
+  return any ? syllableKey(syllable, any) : undefined
+}

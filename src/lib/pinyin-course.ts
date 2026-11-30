@@ -176,9 +176,6 @@ export function markStage(p: PinyinProgress, id: string, score: number, now: num
   return { stages: { ...p.stages, [id]: { at: now, best: Math.max(score, old?.best ?? 0) } } }
 }
 
-/** Etappe zur Schreibweise von Silben ohne Anlaut (yi, wu, yu); die Silbentabelle verweist bei solchen Silben darauf */
-export const NO_INITIAL_STAGE = 'y-w-ue'
-
 /** alle Etappen in Pfad-Reihenfolge */
 export function allStages(file: Pick<PinyinFile, 'units'>): PinyinStage[] {
   return file.units.flatMap((u) => u.stages)
@@ -204,44 +201,6 @@ export function stageAfter(file: Pick<PinyinFile, 'units'>, id: string): PinyinS
   const all = allStages(file)
   const i = all.findIndex((s) => s.id === id)
   return i < 0 ? undefined : all[i + 1]
-}
-
-/**
- * Etappe, die einen Laut erklärt, je Anlaut bzw. Auslaut (für den Verweis aus der Silbentabelle). Schlüssel wie die
- * Laute der Etappen („zh“, „ian“, „ü“): zuerst aus den Gruppen mit diesem Schwerpunkt, dann aus den Schreibregeln
- * („-i“).
- */
-export function stagesBySound(file: Pick<PinyinFile, 'units'>, focus: 'initial' | 'final'): Map<string, PinyinStage> {
-  const out = new Map<string, PinyinStage>()
-  for (const f of [focus, 'spelling']) {
-    for (const u of file.units) {
-      if (u.focus !== f) continue
-      for (const s of u.stages) for (const x of s.sounds) if (!out.has(x.sound)) out.set(x.sound, s)
-    }
-  }
-  return out
-}
-
-/**
- * Beispielwort je Silbe mit Ton für die Silbentabelle: einsilbige Wörter (ein Zeichen) aus den geprüften Listen, bei
- * mehreren das aus der niedrigsten Stufe (`level`, Zusatzwörter ohne Stufe zuletzt), sonst das erste. Namen fallen weg
- * (`skip`).
- */
-export function examplesBySyllable<W extends { s: string; n: string }>(
-  words: Iterable<[string, W]>,
-  level: (key: string) => number | undefined,
-  skip: (key: string) => boolean = () => false,
-): Map<string, W> {
-  const out = new Map<string, { w: W; level: number }>()
-  for (const [key, w] of words) {
-    if ([...w.s].length !== 1 || skip(key)) continue
-    const py = w.n.trim().toLowerCase().replace(/ü|u:/g, 'v')
-    if (!/^[a-z]+[1-4]$/.test(py)) continue
-    const lv = level(key) ?? Infinity
-    const old = out.get(py)
-    if (!old || lv < old.level) out.set(py, { w, level: lv })
-  }
-  return new Map([...out].map(([k, v]) => [k, v.w]))
 }
 
 /**
