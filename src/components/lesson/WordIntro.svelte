@@ -1,10 +1,13 @@
 <script lang="ts">
   // Neues Wort vorstellen: Zeichen, Pinyin, Bedeutung, Aussprache (spielt automatisch, wenn eingestellt). Das Abzeichen
   // nennt die HSK-Stufe, bei Wörtern aus einer höheren Stufe als die Lektion mit „vorgezogen“, sonst „Zusatzwort“.
+  // Darunter die Strichfolge, die sich beim Erscheinen einmal aufbaut (StrokeOrder.svelte). Weitere Bedeutungen sind
+  // eingeklappt („Weitere Bedeutungen“): Ihre Beispiele enthalten oft Zeichen, die man noch nicht kennt.
   import { onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
+  import StrokeOrder from './StrokeOrder.svelte'
   import { audio, hasWordAudio, isProvisionalWord, playKey } from '../../lib/audio.svelte'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
@@ -16,6 +19,7 @@
   const w = $derived(data.words.get(key)!)
   const level = $derived(data.wordLevel.get(key))
   const also = $derived(w.x?.split(' / ').slice(0, 2).join(' · '))
+  let alsoOpen = $state(false)
 
   onMount(() => {
     if (autoplayOn()) playKey(key)
@@ -38,7 +42,13 @@
     <div class="hz-huge" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></div>
     <SpeakButton onclick={() => playKey(key)} active={audio.playing === key} disabled={!audio.ready || !hasWordAudio(key)} />
     <p class="de-big">{w.m}</p>
-    {#if also}<p class="also-line">auch: {also}</p>{/if}
+    {#if also}
+      <button class="also-toggle" aria-expanded={alsoOpen} onclick={() => (alsoOpen = !alsoOpen)}>
+        Weitere Bedeutungen<span class="caret" class:open={alsoOpen} aria-hidden="true">›</span>
+      </button>
+      {#if alsoOpen}<p class="also-line">{also}</p>{/if}
+    {/if}
+    {#key key}<StrokeOrder s={w.s} n={w.n} />{/key}
     <div class="tags">
       <span class="badge">{levelBadge(level, lessonLevel)}</span>
       {#if audio.ready && isProvisionalWord(key)}<span class="badge">Aussprache vorläufig</span>{/if}
@@ -51,6 +61,30 @@
 </div>
 
 <style>
+  .also-toggle {
+    margin: -4px 0 0;
+    padding: 4px 10px;
+    border: 0;
+    border-radius: 999px;
+    background: none;
+    font: inherit;
+    font-size: 0.8rem;
+    color: var(--muted);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .also-toggle .caret {
+    display: inline-block;
+    transition: transform 0.15s;
+  }
+  .also-toggle .caret.open {
+    transform: rotate(90deg);
+  }
+  .also-line {
+    margin-top: -6px !important;
+  }
   .tags {
     display: flex;
     gap: 6px;
