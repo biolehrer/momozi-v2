@@ -16,6 +16,9 @@
   // Platz. Der Weg ist bis zum nächsten Knoten dunkelgrau (gegangen), danach hellgrau. Jeder Knoten zeigt das Symbol
   // seiner Art, Lektionen alle dasselbe (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den
   // Knoten zeigt, wie viele geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
+  // Der nächste Knoten atmet (ein Lichthof wird langsam größer und kleiner), gesperrte tragen unten rechts ein kleines
+  // Schloss, geschaffte Lektionen oben rechts einen kleinen Stempel 好 im Siegelrot, je Lektion etwas anders gedreht und
+  // versetzt (lib/stamp.ts). Bei „Bewegung reduzieren“ steht der Lichthof still.
   // Keine Knöpfe über dem Weg: Man tippt auf einen Knoten und startet im kleinen Fenster. Eine geschaffte Lektion
   // bietet dort „Wiederholen“ (gemischte Runde aus allen Teilen).
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
@@ -60,6 +63,7 @@
   import { greetDue } from '../lib/momo/hints'
   import { momo, queueMomo, showMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
+  import { stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
 
@@ -401,7 +405,7 @@
               <!-- Knoten seitlich versetzt (--dx), die Beschriftung auf der Seite mit mehr Platz -->
               <li class="stop {st}" class:flip={shape?.sides[i] === 'left'} style:--dx={shape?.x[i] ?? 0}>
                 <button class="node" aria-haspopup="dialog" onclick={() => (jumpHere ? askJump(u.id) : (open = s))}>
-                  <span class="spot" aria-hidden="true">
+                  <span class="spot" class:ringed={ring} aria-hidden="true">
                     {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
                     <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
                     <span class="dot" class:ringed={ring}
@@ -410,6 +414,11 @@
                           size={30}
                         />{/if}</span
                     >
+                    {#if st === 'locked' && !(isNodeStep(s) && s.soon)}<span class="lock-badge"><Icon name="lock" size={13} stroke={2.5} /></span>{/if}
+                    {#if st === 'done' && s.kind === 'neu'}
+                      {@const pose = stampPose(s.id)}
+                      <span class="stamp" style:--rot="{pose.rot}deg" style:--sx="{pose.dx}px" style:--sy="{pose.dy}px" lang="zh-Hans">好</span>
+                    {/if}
                   </span>
                   <span class="label">
                     <span class="title">{lb.title}</span>
@@ -1040,11 +1049,76 @@
     color: var(--unit-ink);
     box-shadow: inset 0 -4px 0 rgb(0 0 0 / 0.16);
   }
-  .stop.current .dot {
-    box-shadow: 0 0 0 6px var(--u-soft);
+  /* der nächste Knoten atmet: ein Lichthof in der Farbe der Einheit, langsam größer und kleiner (bei „Bewegung
+     reduzieren“ steht er still) */
+  .dot {
+    position: relative;
   }
-  .stop.current .dot.ringed {
-    box-shadow: none;
+  .stop.current .spot::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: var(--u-soft);
+    animation: breathe 2.8s ease-in-out infinite alternate;
+  }
+  .stop.current .dot:not(.ringed) {
+    box-shadow: 0 0 0 4px var(--bg);
+  }
+  /* mit Ring um den Knoten: der Lichthof liegt außen um den Ring */
+  .stop.current .spot.ringed::before {
+    inset: -7px;
+  }
+  @keyframes breathe {
+    from {
+      transform: scale(0.88);
+      opacity: 0.5;
+    }
+    to {
+      transform: scale(1.04);
+      opacity: 1;
+    }
+  }
+  /* gesperrt: kleines Schloss unten rechts am Knoten */
+  .lock-badge {
+    position: absolute;
+    right: calc((var(--spot) - var(--node)) / 2 - 4px);
+    bottom: calc((var(--spot) - var(--node)) / 2 - 4px);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface);
+    color: var(--muted);
+    box-shadow:
+      0 0 0 2px var(--bg),
+      inset 0 0 0 1px var(--line);
+  }
+  /* geschaffte Lektion: kleiner Stempel 好 oben rechts, je Lektion etwas anders (lib/stamp.ts); bewusst klein und ohne
+     Schatten, damit er nicht vom Weg ablenkt */
+  .stamp {
+    position: absolute;
+    right: calc((var(--spot) - var(--node)) / 2 - 9px);
+    top: calc((var(--spot) - var(--node)) / 2 - 9px);
+    width: 23px;
+    height: 23px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--seal);
+    color: var(--seal-ink);
+    font-family: var(--font-zh);
+    font-size: 15px;
+    line-height: 1;
+    opacity: 0.92;
+    box-shadow:
+      inset 0 0 0 2px rgb(255 255 255 / 0.2),
+      0 0 0 2px var(--bg);
+    transform: translate(var(--sx), var(--sy)) rotate(var(--rot));
+    pointer-events: none;
   }
   .stop.locked .dot {
     background: var(--u-soft);
