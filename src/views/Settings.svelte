@@ -1,6 +1,8 @@
 <script lang="ts">
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
+  import Momo from '../components/momo/Momo.svelte'
+  import { momo, resetMomo } from '../lib/momo/momo.svelte'
   import type { PinyinMode } from '../lib/pinyin-mode'
   import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
   import { resetProgress } from '../lib/progress.svelte'
@@ -39,6 +41,13 @@
   async function toggle(key: 'unlockAll', e: Event & { currentTarget: HTMLInputElement }) {
     ;(app.settings as Settings)[key] = e.currentTarget.checked
     await saveSettings()
+  }
+
+  /** Momos Hinweise wieder zeigen (alle, an ihren Stellen) */
+  let momoReset = $state(false)
+  async function showMomoAgain() {
+    await resetMomo()
+    momoReset = true
   }
 
   /** Lernstand löschen: erst nachfragen (zweiter Tipp), dann löschen */
@@ -90,6 +99,32 @@
       >Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer. Antippen eines Wortes zeigt es kurz an. In Lektionen,
       Geschichten und Gesprächen lassen sich die Stufe und „Töne farbig“ über das Zahnrad oben rechts umstellen.</span
     >
+  </div>
+  <!-- Momo, der Rote Panda, erklärt Neues beim ersten Mal (lib/momo) -->
+  <div class="card stack" style="margin-top: 12px">
+    <label class="row">
+      <span class="momo-face" aria-hidden="true"><Momo size={46} /></span>
+      <span class="spacer">
+        <span>Hinweise von Momo</span>
+        <span class="muted small block"
+          >Momo, der kleine Rote Panda, erklärt Neues, wenn es zum ersten Mal drankommt. Jeden Hinweis zeigt er nur einmal.</span
+        >
+      </span>
+      <input
+        type="checkbox"
+        class="switch"
+        checked={app.settings.momo}
+        onchange={async (e) => {
+          app.settings.momo = e.currentTarget.checked
+          await saveSettings()
+        }}
+      />
+    </label>
+    {#if momo.seen.length}
+      <button class="btn small" onclick={showMomoAgain}>Alle Hinweise noch einmal zeigen</button>
+    {:else if momoReset}
+      <span class="muted small">Momo zeigt seine Hinweise wieder, sobald die Stellen drankommen.</span>
+    {/if}
   </div>
   <label class="card row" style="margin-top: 12px">
     <span class="spacer">
@@ -164,6 +199,10 @@
 </div>
 
 <style>
+  .momo-face {
+    align-self: flex-start;
+    margin: -2px 0 -4px -2px;
+  }
   .tone-sample {
     font-size: 1.25em;
     white-space: nowrap;

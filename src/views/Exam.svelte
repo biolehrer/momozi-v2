@@ -37,6 +37,7 @@
     type ExamState,
   } from '../lib/exam'
   import { planForExam, type AudioCheck } from '../lib/lesson/setup'
+  import { queueMomo } from '../lib/momo/momo.svelte'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { dropExam, finishExam, loadExam, progress, saveExam } from '../lib/progress.svelte'
   import { makeRng, seedFrom, shuffle } from '../lib/rng'
@@ -114,6 +115,12 @@
   })
 
   onDestroy(stopAudio)
+
+  // Vor dem ersten Versuch erklärt Momo auf der Startseite, was der Test ist und was nicht (lib/momo/hints.ts)
+  $effect(() => {
+    if (phase !== 'start' || !lesson || saved) return
+    return queueMomo(['pruefung'], { facts: { stufe: String(level) } })
+  })
 
   /** Aufgabe `i` zeigen: am Anfang des Lesetexts erst der Text */
   function show(state: ExamState) {

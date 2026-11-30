@@ -15,6 +15,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/exam.json` | Lesetexte für den Abschlusstest der Stufe, siehe „Abschlusstest“ |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter), siehe „Zusatzwortschatz“ |
 | `content/toene.json` | Seite „Töne“ im Tab „Üben“: Erklärung der Töne, Tonpaare, Tonänderungen, Wörter für die Hörübung |
+| `content/momo.json` | Momos Hinweise: kurze Erklärungen, wenn in der App etwas zum ersten Mal drankommt, siehe „momo.json“ |
 
 Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `保罗|bao3 luo2`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
 
@@ -267,9 +268,29 @@ Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und geübt; dort 
 
 Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/lib/tones.ts`.
 
+## momo.json
+
+Momo, das Maskottchen der App (ein kleiner Roter Panda), erklärt Neues genau dann, wenn es zum ersten Mal drankommt, und jeden Hinweis nur einmal. In den Lernsätzen kommt er nicht vor. Wann welcher Hinweis kommt, legt die App fest (`src/lib/momo/hints.ts`); die Datei enthält die Texte.
+
+```json
+{ "reviewed": { "by": "Claude", "date": "2026-11-30" },
+  "hints": [
+    { "id": "lena", "where": "Lena wird zum ersten Mal vorgestellt (Lektion 1, Teil 2).", "pose": "erklaert", "word": "丽娜|li4 na4",
+      "pages": [ { "title": "Das ist Lena", "text": "… heißt dort 丽娜 Lìnà … Mehr über chinesische Namen erfährst du in Lektion {lektion:h1-g80}." } ] } ] }
+```
+
+- `id`: einer der Hinweise der App, jeder genau einmal: `grammatik` (erste Grammatikkarte, keine Kultur-Karte; Momo stellt sich vor), `lena` (Lena wird vorgestellt), `lesen` (erste Geschichte, sobald der Text kommt), `pruefung` (Startseite des Abschlusstests), `pinyin` (erste Übung, in der bei der Pinyin-Stufe „Automatisch“ Pinyin fehlt), `sprechen` (erste Sprechübung).
+- `where`: wo und wann der Hinweis kommt, für die Durchsicht; erscheint nicht in der App.
+- `pose`: Haltung `sitzt`, `erklaert` oder `freut` (Zeichnung: `src/lib/momo/figure.ts`). `wave`: Momo winkt beim Landen (beim ersten Hinweis). `word` (nur bei `lena`): das Wort, bei dessen Vorstellung Momo kommt.
+- `pages`: eine oder zwei Seiten, ein Tipp blättert weiter. Die erste hat eine Überschrift `title` (höchstens 40 Zeichen); jeder `text` hat höchstens 420 Zeichen, damit die Sprechblase auf dem Handy Platz hat. Eine Seite kann eine eigene `pose` haben.
+- Platzhalter halten Zahlen aktuell: `{lektion:<Grammatik-ID>}` (Nummer der Lektion, die den Punkt einführt), `{sprechpause}` (Minuten Pause nach „Gerade nicht“), `{bestehen}` (Prozent zum Bestehen des Abschlusstests), `{stufe}` (HSK-Stufe des Tests, nur im Hinweis `pruefung`). Lässt sich ein Platzhalter nicht füllen, kommt der Hinweis nicht.
+- Chinesisch in den Texten sind Wörter aus den HSK-Listen oder `extra-words.json`; Pinyin mit Tonzeichen direkt dahinter passt zu den Zeichen.
+
+In einer Lektionsrunde kommt höchstens ein Hinweis, und nie mitten in eine Antwort. Sprechen und Pinyin kommen immer wieder vor: Sie warten, bis Momo sich vorgestellt hat, und lassen der ersten Grammatikkarte und Lena in derselben Runde den Vortritt. Im Einstufungstest kommt Momo nicht. Welche Hinweise schon kamen, merkt sich das Gerät; in den Optionen lässt sich Momo ausschalten, und alle Hinweise lassen sich noch einmal zeigen. Ohne Prüfvermerk bleibt Momo weg. Auftritt: `src/components/momo/MomoLayer.svelte`.
+
 ## Inhaltsprüfung
 
-`npm run check:content` prüft alle Dateien unter `content/`. Abschnitt „Töne“ (`scripts/content/tone-rules.ts`): Alle Wörter stehen in einer Wortliste oder in `extra-words.json`; Beispiele eines Tons sind einsilbige Wörter in genau diesem Ton (beim neutralen Ton Wörter mit einer leichten Silbe nach der ersten); Tonpaare klingen bis auf den Ton gleich und haben verschiedene Töne; die Hörübung hat nur einsilbige Wörter im 1. bis 4. Ton, keine doppelten und mindestens 5 je Ton. Abschnitt „Lernpfad“:
+`npm run check:content` prüft alle Dateien unter `content/`. Abschnitt „Töne“ (`scripts/content/tone-rules.ts`): Alle Wörter stehen in einer Wortliste oder in `extra-words.json`; Beispiele eines Tons sind einsilbige Wörter in genau diesem Ton (beim neutralen Ton Wörter mit einer leichten Silbe nach der ersten); Tonpaare klingen bis auf den Ton gleich und haben verschiedene Töne; die Hörübung hat nur einsilbige Wörter im 1. bis 4. Ton, keine doppelten und mindestens 5 je Ton. Abschnitt „Momos Hinweise“ (`scripts/content/momo-rules.ts`): die Regeln aus dem Abschnitt „momo.json“. Abschnitt „Lernpfad“:
 
 - Form: erlaubte Felder, IDs in Kleinbuchstaben mit Bindestrich, Pflichtfelder, Satzzeichen, Symbole der Einheiten (`icon`) aus `src/lib/icons.ts`, Länge der Lernziele (`goal` einer Lektion höchstens 130, einer Einheit höchstens 160 Zeichen).
 - Sätze: Die Wörter ergeben genau die Zeichen; jedes Wort steht in einer Wortliste. `spoken` passt Silbe für Silbe zu den Wörtern; jeder Ton ist der Grundton, der neutrale Ton, eine belegte Lesung oder eine erlaubte Tonänderung (3.-Ton-Sandhi vor einem 3. Ton oder bei Verdopplung, 一 und 不 vor dem folgenden Ton). Satzzeichen in `spoken` passen zu `zh`. `alt` nutzt dieselben Wörter in anderer Folge.
@@ -283,7 +304,7 @@ Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/l
 - Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`; ebenso ein geprüfter Text, und ein geprüfter Knoten braucht einen geprüften Text. Lektionen, Knoten und Texte ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze, Grammatikpunkte und Texte (Geschichten, Gespräche, Podcasts) sind Fehler.
 - Satzbau in den Runden (`scripts/content/plan-rules.ts`): Die Prüfung plant jeden Teil jeder Lektion, die gemischte Runde jeder Lektion mit Teilen und jedes Training so, wie die App es tut, mit und ohne Aufnahmen und mit sechs Startwerten. Jede Runde mit Sätzen aus mindestens zwei Wörtern enthält Satzbau, den ersten spätestens zur Hälfte ihrer geschätzten Dauer (`SECONDS` in `src/lib/lesson/plan.ts`; Sprechübungen zählen nicht mit). Sonst hätte, wer eine Runde nur halb schafft, nichts gebaut. Außerdem kommt Bilden (bauen, Lücken) in keiner Runde öfter als zweimal am Stück (`MAX_PRODUCE_RUN`), auch nicht in der Einführung. Den Abschlusstest jeder Stufe plant die Prüfung ebenfalls mit sechs Startwerten (mit Aufnahmen): Jeder Aufgabentyp muss voll werden.
 
-Die Tests dazu stehen in `scripts/content/course-rules.test.ts`, für die Grenzen der Übungsteile in `scripts/content/part-rules.test.ts`, für den Satzbau in den Runden in `scripts/content/plan-rules.test.ts`.
+Die Tests dazu stehen in `scripts/content/course-rules.test.ts`, für die Grenzen der Übungsteile in `scripts/content/part-rules.test.ts`, für den Satzbau in den Runden in `scripts/content/plan-rules.test.ts`, für Momos Hinweise in `scripts/content/momo-rules.test.ts`.
 
 ## Übungsteile: wie viel Neues ein Teil bringt
 

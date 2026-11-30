@@ -27,6 +27,7 @@
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
+  import { momoWants, queueMomo } from '../lib/momo/momo.svelte'
   import { showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { displayPinyin } from '../lib/pinyin'
@@ -133,6 +134,17 @@
 
   /** Pinyin über den Wörtern nach der Pinyin-Stufe */
   const pinyin = $derived(currentPinyin())
+
+  /**
+   * Erste Geschichte: Wenn der Text kommt, erklärt Momo das Lesen ohne Übersetzung und die Worthilfen; ihr Zähler bleibt
+   * scharf (lib/momo/hints.ts). Die Startkarte lässt die Zeile zur Worthilfe dieses eine Mal weg, damit sie nicht doppelt
+   * kommt.
+   */
+  const momoReading = !!text && !chat && momoWants('lesen')
+  $effect(() => {
+    if (!momoReading || view !== 'text' || current >= 0 || reviewing || finished) return
+    return queueMomo(['lesen'], { spot: () => document.querySelector('.head .helps') })
+  })
   /** steht über einem Wort der Zeile kein Pinyin? */
   const pinyinMissing = (line: TextLine) => line.words.some((k) => !showsPinyin(pinyin, k))
   const anyMissing = $derived(!!text?.lines.some(pinyinMissing))
@@ -480,13 +492,15 @@
         <p class="scene">{text.scene}</p>
         {#if roleNote}<p class="muted">{roleNote}</p>{/if}
         <ul class="facts">
-          <li>
-            <Icon name="search" size={20} />
-            <span>
-              Unbekanntes Wort? Tippe darauf, {anyMissing ? 'erst für das Pinyin, dann für die Bedeutung' : 'um die Bedeutung zu sehen'}.
-              Höchstens {WORD_HELPS} Bedeutungen, jede zählt als Fehler.
-            </span>
-          </li>
+          {#if !momoReading}
+            <li>
+              <Icon name="search" size={20} />
+              <span>
+                Unbekanntes Wort? Tippe darauf, {anyMissing ? 'erst für das Pinyin, dann für die Bedeutung' : 'um die Bedeutung zu sehen'}.
+                Höchstens {WORD_HELPS} Bedeutungen, jede zählt als Fehler.
+              </span>
+            </li>
+          {/if}
           <li><Icon name="eye" size={20} /><span>Ganze Sätze übersetzt siehst du nach den {tasksName}.</span></li>
         </ul>
       </section>

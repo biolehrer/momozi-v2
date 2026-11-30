@@ -260,6 +260,48 @@
   --unit-8-line: #444b61;
 }
 
+/* Momo, der Rote Panda, der Neues erklärt (components/momo): Seine Farben bleiben in beiden Farbschemata gleich, im
+   dunklen Schema bekommt er einen hellen Rand. Hinter seinen Hinweisen liegt ein Schleier, der den Bildschirm leicht
+   unscharf macht; was er erklärt, bleibt scharf und bekommt einen hellen Ring. */
+:root {
+  --m2-fur: #d4623b;
+  --m2-fur-body: #c95a35;
+  --m2-cream: #fff8ee;
+  --m2-ring: #f5cba3;
+  --m2-dark: #4a2a21;
+  --m2-pad: #eaa491;
+  --m2-eye: #2a1915;
+  --m2-hi: #ffffff;
+  --m2-blush: rgb(240 120 104 / 0.5);
+  --m2-mouth-in: #6a2622;
+  --m2-tongue: #ef8778;
+  --m2-line: #4a281e;
+  --m2-ink: #231814;
+  --m2-neck: rgb(110 36 18 / 0.2);
+  --m2-rim: transparent;
+  --momo-veil: rgb(245 239 227 / 0.38);
+  --momo-ring: rgb(255 252 245 / 0.95);
+  --momo-shadow: 0 18px 50px rgb(60 42 20 / 0.2), 0 3px 10px rgb(60 42 20 / 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --m2-line: #3a1f17;
+    --m2-rim: #f3ebde;
+    --momo-veil: rgb(20 18 15 / 0.42);
+    --momo-ring: rgb(240 232 218 / 0.9);
+    --momo-shadow: 0 18px 50px rgb(0 0 0 / 0.55), 0 3px 10px rgb(0 0 0 / 0.3);
+  }
+}
+
+:root[data-theme='dark'] {
+  --m2-line: #3a1f17;
+  --m2-rim: #f3ebde;
+  --momo-veil: rgb(20 18 15 / 0.42);
+  --momo-ring: rgb(240 232 218 / 0.9);
+  --momo-shadow: 0 18px 50px rgb(0 0 0 / 0.55), 0 3px 10px rgb(0 0 0 / 0.3);
+}
+
 *,
 *::before,
 *::after {
