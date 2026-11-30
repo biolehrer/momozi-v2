@@ -5,7 +5,7 @@
   // manche Antworten Pinyin, verriete das, welche neu sind. Nach der Antwort steht es überall. Steht über dem gefragten
   // Zeichen keins, zeigt Antippen es kurz.
   // Im Abschlusstest (onpick, views/Exam.svelte) keine Rückmeldung: Die Wahl ist nur markiert, lässt sich ändern und
-  // verrät weder richtig noch falsch noch Pinyin.
+  // verrät weder richtig noch falsch noch Pinyin. Geht man zur Aufgabe zurück, steht die Wahl wieder da (initial).
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -24,12 +24,20 @@
     pinyin,
     onresult,
     onpick,
-  }: { ex: WordChoice; pinyin: PinyinShow; onresult?: (correct: boolean) => void; onpick?: (pick: ExamAnswer) => void } = $props()
+    initial,
+  }: {
+    ex: WordChoice
+    pinyin: PinyinShow
+    onresult?: (correct: boolean) => void
+    onpick?: (pick: ExamAnswer) => void
+    /** Abschlusstest: Stelle der schon gewählten Antwort in `options` */
+    initial?: number
+  } = $props()
 
   const data = course.data!
   const w = $derived(data.words.get(ex.key)!)
   const zhOptions = $derived(ex.mode !== 'zh-de')
-  let chosen = $state<string | null>(null)
+  let chosen = $state<string | null>(firstChoice())
   /** Lösung zeigen: nach der Antwort, nicht im Abschlusstest */
   const solved = $derived(!!chosen && !onpick)
   /** Pinyin beim gefragten Wort und bei den Antworten */
@@ -41,10 +49,14 @@
     if (ex.mode !== 'de-zh' && autoplayOn()) playKey(ex.key)
   })
 
+  function firstChoice(): string | null {
+    return initial === undefined ? null : (ex.options[initial] ?? null)
+  }
+
   function choose(k: string) {
     if (onpick) {
       chosen = k
-      onpick({ correct: k === ex.key, given: data.words.get(k)!.s })
+      onpick({ correct: k === ex.key, given: data.words.get(k)!.s, choice: ex.options.indexOf(k) })
       return
     }
     if (chosen) return

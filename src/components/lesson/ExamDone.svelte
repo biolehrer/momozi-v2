@@ -1,8 +1,9 @@
 <script lang="ts">
   // Auswertung des Abschlusstests (lib/exam.ts, views/Exam.svelte): Punkte, Einordnung (bereit für die offizielle
   // Prüfung oder noch etwas üben), XP, Punkte je Teil, bei „nicht bestanden“ die zwei Einheiten mit den meisten Fehlern
-  // mit ihrem Training, dann jeder Fehler mit der richtigen Lösung und der eigenen Antwort. Erst hier steht der Lesetext
-  // mit Übersetzung (aufklappbar).
+  // mit ihrem Training, dann jeder Fehler mit der richtigen Lösung und der eigenen Antwort (offene Aufgaben: „keine
+  // Antwort“). Erst hier steht der Lesetext mit Übersetzung (aufklappbar). Eine kleine Zeile nennt, ob der Versuch mit
+  // oder ohne Pinyin lief.
   import CountUp from '../CountUp.svelte'
   import Hanzi from '../Hanzi.svelte'
   import Icon from '../Icon.svelte'
@@ -27,18 +28,22 @@
     xp,
     reading,
     weakest,
+    pinyin,
     onclose,
     ontrain,
   }: {
     result: ExamResult
     tasks: readonly ExamTask[]
-    answers: readonly ExamAnswer[]
+    /** je Aufgabe; null: offen geblieben */
+    answers: readonly (ExamAnswer | null)[]
     level: number
     xp: number
     /** Lesetext dieses Versuchs */
     reading?: ReadingText
     /** nicht bestanden: Einheiten mit den meisten Fehlern */
     weakest: readonly UnitRef[]
+    /** mit Pinyin geschrieben (vor dem Start gewählt) */
+    pinyin: boolean
     onclose: () => void
     /** Training einer Einheit starten */
     ontrain: (unitId: string) => void
@@ -66,6 +71,7 @@
   <h1 class="rise" style="--d: 0.15s">
     {result.passed ? 'Bestanden' : 'Noch nicht bestanden'}: {result.correct} von {result.total} Punkten ({result.percent} %)
   </h1>
+  <p class="mode rise" style="--d: 0.18s">{pinyin ? 'Mit Pinyin' : 'Ohne Pinyin'}</p>
   <p class="verdict rise" style="--d: 0.2s">
     {#if result.passed}
       Du bist bereit für die offizielle HSK-{level}-Prüfung. Mach vorher noch einen offiziellen Probetest, damit dich die
@@ -112,7 +118,7 @@
       <ol>
         {#each result.wrong as i (i)}
           {@const t = tasks[i]}
-          {@const given = answers[i]?.given ?? ''}
+          {@const given = answers[i]?.given}
           <li class="miss">
             <span class="miss-kind">Aufgabe {i + 1} · {t.part === 'lesetext' ? 'Lesetext' : EXAM_SLOTS[t.slot].name}</span>
             {#if t.part === 'lesetext'}
@@ -146,8 +152,12 @@
             <p class="yours">
               <Icon name="close" size={16} stroke={2.75} />
               <span>
-                {t.part !== 'lesetext' && t.ex.kind === 'build' ? 'Dein Satz' : 'Deine Antwort'}:
-                <span lang={zhAnswer(t) ? 'zh-Hans' : undefined} class:zh-given={zhAnswer(t)}>{given}</span>
+                {#if given === undefined}
+                  Keine Antwort
+                {:else}
+                  {t.part !== 'lesetext' && t.ex.kind === 'build' ? 'Dein Satz' : 'Deine Antwort'}:
+                  <span lang={zhAnswer(t) ? 'zh-Hans' : undefined} class:zh-given={zhAnswer(t)}>{given}</span>
+                {/if}
               </span>
             </p>
           </li>
@@ -219,6 +229,16 @@
     margin: 0;
     max-width: 34rem;
     line-height: 1.5;
+  }
+  /* mit oder ohne Pinyin geschrieben */
+  .mode {
+    margin: -4px 0 0;
+    padding: 3px 12px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 650;
   }
   .xp {
     margin: 4px 0 0;

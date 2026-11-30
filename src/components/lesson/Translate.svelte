@@ -1,7 +1,8 @@
 <script lang="ts">
   // Übersetzung wählen: zum chinesischen Satz oder zum Gehörten. Antippen prüft sofort, Tasten 1–3 wählen.
   // Ein „Satz“ aus nur einem Wort (你好！) heißt nicht Satz.
-  // Im Abschlusstest (onpick, views/Exam.svelte) keine Rückmeldung: Die Wahl ist nur markiert und lässt sich ändern.
+  // Im Abschlusstest (onpick, views/Exam.svelte) keine Rückmeldung: Die Wahl ist nur markiert und lässt sich ändern;
+  // geht man zur Aufgabe zurück, steht sie wieder da (initial).
   // Der chinesische Satz ist dort eine Leseaufgabe: kein Abspielen, kein Antippen der Wörter.
   import { onMount } from 'svelte'
   import SentenceText from '../SentenceText.svelte'
@@ -20,13 +21,25 @@
     pinyin,
     onresult,
     onpick,
-  }: { ex: Translate; pinyin: PinyinShow; onresult?: (correct: boolean) => void; onpick?: (pick: ExamAnswer) => void } = $props()
+    initial,
+  }: {
+    ex: Translate
+    pinyin: PinyinShow
+    onresult?: (correct: boolean) => void
+    onpick?: (pick: ExamAnswer) => void
+    /** Abschlusstest: Stelle der schon gewählten Antwort in `options` */
+    initial?: number
+  } = $props()
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
-  let chosen = $state<string | null>(null)
+  let chosen = $state<string | null>(firstChoice())
   /** Lösung zeigen: nach der Antwort, nicht im Abschlusstest */
   const solved = $derived(!!chosen && !onpick)
+
+  function firstChoice(): string | null {
+    return initial === undefined ? null : (ex.options[initial] ?? null)
+  }
 
   onMount(() => {
     if (autoplayOn() && !(onpick && ex.prompt === 'zh')) playSentence(s)
@@ -35,7 +48,7 @@
   function choose(id: string) {
     if (onpick) {
       chosen = id
-      onpick({ correct: id === ex.id, given: data.sentences.get(id)!.de })
+      onpick({ correct: id === ex.id, given: data.sentences.get(id)!.de, choice: ex.options.indexOf(id) })
       return
     }
     if (chosen) return

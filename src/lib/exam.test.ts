@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import type { TextTask } from './content'
 import {
   balancedPick,
+  canVisit,
   EXAM_SLOTS,
   examAnswers,
   examNeeded,
@@ -10,12 +11,16 @@ import {
   examPercent,
   examQuestions,
   examResult,
+  examSpans,
   examTaskCount,
   examTaskUsable,
+  openCount,
   pickReading,
-  resumable,
+  resumeExam,
+  spanAt,
+  startsWithWindow,
+  stepAfter,
   type ExamContent,
-  type ExamState,
   type ExamTask,
   type SlotCandidates,
 } from './exam'
@@ -149,6 +154,12 @@ describe('Abschlusstest: Auswertung', () => {
     expect(r.wrong).toEqual([1, 2, 5])
   })
 
+  it('offene Aufgaben (null) zählen als falsch und kommen nicht in die Lernkartei', () => {
+    const answers = [{ correct: true }, null, null, { correct: true }, null, { correct: true }]
+    expect(examResult(tasks, answers, units)).toMatchObject({ correct: 3, wrong: [1, 2, 4] })
+    expect(examAnswers(tasks, answers)).toEqual({ 'w:a': true, 's:s2': true })
+  })
+
   it('die zwei Einheiten mit den meisten Fehlern, bei Gleichstand die frühere; Fragen zum Lesetext zählen nicht', () => {
     const r = examResult(
       [word('u3', 'a'), word('u1', 'b'), word('u3', 'c'), word('u2', 'd'), question(0)],
@@ -169,25 +180,99 @@ describe('Abschlusstest: Auswertung', () => {
   })
 })
 
+describe('Abschlusstest: Teile und Zurückgehen', () => {
+  // Hören 0–2, Lesetext 3–4, Satzbau 5–6
+  const tasks = [word('u1', 'a'), word('u1', 'b'), word('u2', 'c'), question(0), question(1), sentence('u1', 's1'), sentence('u2', 's2')]
+  const spans = examSpans(tasks)
+
+  it('Teile in Prüfungsreihenfolge mit Nummer und Stellen', () => {
+    expect(spans.map((s) => [s.id, s.name, s.number, s.start, s.end])).toEqual([
+      ['hoeren', 'Hören', 1, 0, 3],
+      ['lesetext', 'Lesetext', 2, 3, 5],
+      ['satzbau', 'Satzbau', 3, 5, 7],
+    ])
+    expect(spanAt(spans, 4)?.id).toBe('lesetext')
+    expect(spanAt(spans, 7)).toBeUndefined()
+  })
+
+  it('zurück nur im laufenden Teil und nicht über die erreichte Aufgabe hinaus', () => {
+    expect([0, 1, 2].map((i) => canVisit(spans, 1, i))).toEqual([true, true, false])
+    // im Lesetext: Hören ist abgeschlossen
+    expect([2, 3, 4].map((i) => canVisit(spans, 4, i))).toEqual([false, true, true])
+    expect(canVisit(spans, 5, 4)).toBe(false)
+  })
+
+  it('Weiter: nächste Aufgabe im Teil, am Ende „Sicher weiter?“ mit dem nächsten Teil, zuletzt die Abgabe', () => {
+    expect(stepAfter(spans, 0)).toEqual({ task: 1 })
+    expect(stepAfter(spans, 2)).toEqual({ close: spans[0], next: spans[1] })
+    expect(stepAfter(spans, 4)).toEqual({ close: spans[1], next: spans[2] })
+    expect(stepAfter(spans, 6)).toEqual({ close: spans[2] })
+  })
+
+  it('Fenster beim Öffnen nur am Anfang eines Teils, der noch nicht begonnen ist', () => {
+    const none = tasks.map(() => null)
+    expect(startsWithWindow(spans, none, 0)).toBe(true)
+    expect(startsWithWindow(spans, none, 3)).toBe(true)
+    expect(startsWithWindow(spans, none, 4)).toBe(false)
+    const first = none.map((a, i) => (i === 3 ? { correct: true } : a))
+    expect(startsWithWindow(spans, first, 3)).toBe(false)
+  })
+
+  it('offene Aufgaben eines Teils', () => {
+    expect(openCount(spans[0], [{ correct: false }, null, { correct: true }])).toBe(1)
+    expect(openCount(spans[2], [])).toBe(2)
+  })
+})
+
 describe('Abschlusstest: angefangener Versuch', () => {
   const has: ExamContent = {
     word: (k) => ['a', 'b', '好|hao3', '我|wo3', '是|shi4'].includes(k),
     sentence: (id) => (id === 's1' ? { words: ['我|wo3', '是|shi4'] } : undefined),
     question: (text, q) => (text === 'pr1' && q < 4 ? { q: 'Frage', options: ['a', 'b'], answer: 0 } : undefined),
   }
-  const state: ExamState = { lesson: 't', started: 1, tasks: [word('u1', 'a'), sentence('u1', 's1'), question(3)], answers: [{ correct: true, given: 'a' }] }
+  const tasks = [word('u1', 'a'), sentence('u1', 's1'), question(3)]
+  const state = {
+    lesson: 't',
+    started: 1,
+    tasks,
+    answers: [{ correct: true, given: 'a', choice: 0 }, null, null],
+    reached: 1,
+    pinyin: false,
+    reading: 'pr1',
+  }
 
-  it('weiter, wenn alles noch im Kurs steht und der Versuch nicht fertig ist', () => {
-    expect(resumable(state, 't', has)).toBe(true)
-    expect(resumable(state, 'andere', has)).toBe(false)
-    expect(resumable({ ...state, answers: state.tasks.map(() => ({ correct: true, given: '' })) }, 't', has)).toBe(false)
-    expect(resumable(undefined, 't', has)).toBe(false)
+  it('weiter, wenn alles noch im Kurs steht, mit Antworten an ihrer Stelle', () => {
+    expect(resumeExam(state, 't', has)).toEqual(state)
+    expect(resumeExam(state, 'andere', has)).toBeNull()
+    expect(resumeExam(undefined, 't', has)).toBeNull()
+  })
+
+  it('auch ganz beantwortet, solange nicht abgegeben; Lücken und Bausteine als Wahl', () => {
+    const all = { ...state, reached: 2, answers: [null, { correct: false, given: '是我', choice: [1, 0] }, { correct: true, given: 'a', choice: 0 }] }
+    expect(resumeExam(all, 't', has)?.answers).toEqual(all.answers)
+  })
+
+  it('Versuche von früher (Antworten der Reihe nach): an der ersten offenen Aufgabe weiter, mit Pinyin', () => {
+    const old = { lesson: 't', started: 1, tasks, answers: [{ correct: true, given: 'a' }] }
+    expect(resumeExam(old, 't', has)).toEqual({ ...old, answers: [{ correct: true, given: 'a' }, null, null], reached: 1, pinyin: true })
+    // früher gab die letzte Antwort den Test ab: ganz beantwortet heißt dort fertig
+    expect(resumeExam({ ...old, answers: tasks.map(() => ({ correct: true, given: '' })) }, 't', has)).toBeNull()
+  })
+
+  it('neu anfangen bei ungültigem Stand', () => {
+    expect(resumeExam({ ...state, reached: 3 }, 't', has)).toBeNull()
+    expect(resumeExam({ ...state, reached: 1.5 }, 't', has)).toBeNull()
+    expect(resumeExam({ ...state, pinyin: 'ja' }, 't', has)).toBeNull()
+    expect(resumeExam({ ...state, answers: [{ correct: 'ja', given: 'a' }] }, 't', has)).toBeNull()
+    expect(resumeExam({ ...state, answers: [{ correct: true, given: 'a', choice: -1 }] }, 't', has)).toBeNull()
+    expect(resumeExam({ ...state, answers: [null, null, null, null] }, 't', has)).toBeNull()
   })
 
   it('neu anfangen, wenn ein Wort, ein Satz oder eine Frage fehlt', () => {
-    expect(resumable({ ...state, tasks: [...state.tasks, word('u2', 'weg')] }, 't', has)).toBe(false)
-    expect(resumable({ ...state, tasks: [...state.tasks, sentence('u2', 's9')] }, 't', has)).toBe(false)
-    expect(resumable({ ...state, tasks: [...state.tasks, question(4)] }, 't', has)).toBe(false)
+    const more = (t: ExamTask) => ({ ...state, tasks: [...tasks, t], answers: [...state.answers, null] })
+    expect(resumeExam(more(word('u2', 'weg')), 't', has)).toBeNull()
+    expect(resumeExam(more(sentence('u2', 's9')), 't', has)).toBeNull()
+    expect(resumeExam(more(question(4)), 't', has)).toBeNull()
   })
 
   it('Lücke nur mit gültiger Stelle im Satz', () => {
