@@ -19,6 +19,8 @@
   // Der nächste Knoten atmet (ein Lichthof wird langsam größer und kleiner), gesperrte tragen unten rechts ein kleines
   // Schloss, geschaffte Lektionen oben rechts einen kleinen Stempel 好 im Siegelrot, je Lektion etwas anders gedreht und
   // versetzt (lib/stamp.ts). Bei „Bewegung reduzieren“ steht der Lichthof still.
+  // Zurück im Pfad bewegt sich einmal, was seit dem letzten Besuch geschafft ist (lib/path-return.ts): Ring, Stempel,
+  // der Weg tuscht sich bis zum nächsten Knoten, der kurz aufspringt.
   // Keine Knöpfe über dem Weg: Man tippt auf einen Knoten und startet im kleinen Fenster. Eine geschaffte Lektion
   // bietet dort „Wiederholen“ (gemischte Runde aus allen Teilen).
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
@@ -33,7 +35,7 @@
   // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“, lib/momo/hints.ts).
-  import { onMount, tick } from 'svelte'
+  import { onDestroy, onMount, tick, untrack } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import RollNumber from '../components/RollNumber.svelte'
@@ -66,6 +68,7 @@
   import { stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
+  import { WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
 
   const data = course.data!
 
@@ -88,6 +91,22 @@
   const nextStep = $derived<PathStep | undefined>(data.steps[current])
   /** bis hierher ist man gekommen (nächster Knoten oder letzter geschaffter): der Weg dorthin ist gegangen */
   const reached = $derived(new Set(data.steps.slice(0, Math.max(states.indexOf('current'), states.lastIndexOf('done')) + 1).map((s) => s.id)))
+  /** jetziger Stand, für den Vergleich beim nächsten Besuch (lib/path-return.ts) */
+  const snapshot = (): PathSnapshot => ({
+    parts: new Map(data.steps.filter((s) => totalOf(s) > 1).map((s) => [s.id, partsOf(s)])),
+    reached: new Set(reached),
+    done: new Set(data.steps.filter((s) => s.kind === 'neu' && stateOf.get(s.id) === 'done').map((s) => s.id)),
+  })
+  /**
+   * Zurück im Pfad: Was seit dem letzten Besuch geschafft ist, bewegt sich einmal (Ring füllt sich, Stempel, Weg tuscht
+   * sich bis zum nächsten Knoten, der aufspringt), danach steht alles still
+   */
+  const fresh = untrack(() => pathChanges(lastPath(), snapshot(), nextStep?.id ?? null))
+  const timeline = returnTimeline(fresh)
+  /** Reihenfolge der neu gegangenen Abschnitte: einer nach dem anderen */
+  const walkOrder = new Map([...fresh.walked].map((id, k) => [id, k]))
+  untrack(() => rememberPath(snapshot()))
+  onDestroy(() => rememberPath(snapshot()))
   /** Audiodatenbank erreichbar? Sonst läuft die vorläufige Aussprache aus Momozì */
   const newAudio = $derived(audio.ready && !!audioIndex())
 
@@ -390,7 +409,10 @@
             {@const way = ways[u.id]}
             <svg class="way" width={way.w} height={way.h} viewBox="0 0 {way.w} {way.h}" aria-hidden="true">
               {#each way.d as d, i (i)}
-                <path {d} class:walked={reached.has(u.steps[i + 1]?.id ?? '')} />
+                {@const to = u.steps[i + 1]?.id ?? ''}
+                <path {d} class:walked={reached.has(to) && !walkOrder.has(to)} />
+                <!-- neu gegangen: die Tusche läuft einmal am Weg entlang -->
+                {#if walkOrder.has(to)}<path {d} class="ink" pathLength="1" style:animation-delay="{timeline.trail + WALK_S * (walkOrder.get(to) ?? 0)}s" />{/if}
               {/each}
             </svg>
           {/if}
@@ -402,10 +424,16 @@
               {@const lb = label(s)}
               {@const jumpHere = jumpStarts.has(s.id)}
               <!-- Knoten seitlich versetzt (--dx), die Beschriftung auf der Seite mit mehr Platz -->
-              <li class="stop {st}" class:flip={shape?.sides[i] === 'left'} style:--dx={shape?.x[i] ?? 0}>
+              <li
+                class="stop {st}"
+                class:flip={shape?.sides[i] === 'left'}
+                class:popped={fresh.popped === s.id}
+                style:--dx={shape?.x[i] ?? 0}
+                style:--pop-delay={fresh.popped === s.id ? `${timeline.pop}s` : undefined}
+              >
                 <button class="node" aria-haspopup="dialog" onclick={() => (jumpHere ? askJump(u.id) : (open = s))}>
                   <span class="spot" class:ringed={ring} aria-hidden="true">
-                    {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
+                    {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={84} stroke={5} />{/if}
                     <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
                     <span class="dot" class:ringed={ring}
                       >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else}<Icon
@@ -416,7 +444,15 @@
                     {#if st === 'locked' && !(isNodeStep(s) && s.soon)}<span class="lock-badge"><Icon name="lock" size={13} stroke={2.5} /></span>{/if}
                     {#if st === 'done' && s.kind === 'neu'}
                       {@const pose = stampPose(s.id)}
-                      <span class="stamp" style:--rot="{pose.rot}deg" style:--sx="{pose.dx}px" style:--sy="{pose.dy}px" lang="zh-Hans">好</span>
+                      <span
+                        class="stamp"
+                        class:fresh={fresh.stamped.has(s.id)}
+                        style:--rot="{pose.rot}deg"
+                        style:--sx="{pose.dx}px"
+                        style:--sy="{pose.dy}px"
+                        style:--stamp-delay="{timeline.stamp}s"
+                        lang="zh-Hans">好</span
+                      >
                     {/if}
                   </span>
                   <span class="label">
@@ -973,6 +1009,27 @@
   .way path.walked {
     stroke: var(--trail-on);
   }
+  /* neu gegangener Abschnitt: die Tusche läuft einmal am Weg entlang (ohne Bewegung steht er gleich dunkel da) */
+  .way path.ink {
+    stroke: var(--trail-on);
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+    animation: ink 0.6s ease-in-out backwards;
+  }
+  @keyframes ink {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+  /* nächster Knoten, bei dem der Weg gerade angekommen ist: springt einmal auf */
+  .stop.popped .dot {
+    animation: node-pop 0.5s var(--pop-delay, 0s) cubic-bezier(0.3, 0.7, 0.4, 1.4) backwards;
+  }
+  @keyframes node-pop {
+    from {
+      transform: scale(0.7);
+    }
+  }
   .stop {
     position: relative;
   }
@@ -1118,6 +1175,16 @@
       0 0 0 2px var(--bg);
     transform: translate(var(--sx), var(--sy)) rotate(var(--rot));
     pointer-events: none;
+  }
+  /* gerade geschafft: der Stempel wird einmal aufgedrückt */
+  .stamp.fresh {
+    animation: stamp-in 0.4s var(--stamp-delay, 0s) cubic-bezier(0.2, 0.8, 0.3, 1.2) backwards;
+  }
+  @keyframes stamp-in {
+    from {
+      opacity: 0;
+      transform: translate(var(--sx), var(--sy)) rotate(calc(var(--rot) - 14deg)) scale(1.9);
+    }
   }
   .stop.locked .dot {
     background: var(--u-soft);
