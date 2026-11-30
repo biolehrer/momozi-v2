@@ -2,8 +2,8 @@
   // Bereich „Üben“ (Tab neben „Lernen“): alles, was zum Lernpfad dazukommt. Oben groß „Wiederholen“, die freie
   // Wiederholung der Lernkartei (#/wiederholen), mit den fälligen Wörtern und Sätzen (dueSummary in lib/memory.ts).
   // Darunter die Grundlagen als Kacheln: Pinyin lernen (kommt später), Töne (Erklärung und Hörübung, #/toene), Zeichen
-  // üben (#/schreiben; dort zieht später Momozì ein) und Sprechen (Versuch, #/sprechen). Weitere Zusatzübungen kommen
-  // als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
+  // üben (eigener Bereich aus Momozì mit Schreiben, Abfragen, Wortsuche und Decks, #/zeichen, views/zeichen/) und
+  // Sprechen (Versuch, #/sprechen). Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import { course } from '../lib/course.svelte'
@@ -64,11 +64,10 @@
           <span class="tile-sub">Erklärung und Hörübung</span>
         </button>
       {/if}
-      <button class="tile hue-8" onclick={() => go('/schreiben')}>
+      <button class="tile hue-8" onclick={() => go('/zeichen')}>
         <span class="tile-icon" aria-hidden="true"><Icon name="brush" size={26} /></span>
         <span class="tile-title">Zeichen üben</span>
-        <span class="tile-sub">Schreiben mit Strichfolge</span>
-        <span class="tag">Kommt bald</span>
+        <span class="tile-sub">Schreiben mit Strichfolge, Wörter und Decks</span>
       </button>
       <button class="tile hue-3" onclick={() => go('/sprechen')}>
         <span class="tile-icon" aria-hidden="true"><Icon name="mic" size={26} /></span>

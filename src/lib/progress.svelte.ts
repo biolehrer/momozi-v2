@@ -10,6 +10,7 @@ import { isDue, rememberResult, type ItemId, type MemoryItem } from './memory'
 import { finishPart, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
 import type { Activity, LessonProgress } from './types'
+import { INTRO_META, SESSION_META } from './zeichen/types'
 
 let lessons = $state.raw(new Map<string, LessonProgress>())
 let items = $state.raw(new Map<string, MemoryItem>())
@@ -204,16 +205,23 @@ export async function finishExam(lesson: PathLesson, passed: boolean, r: RoundRe
   return { xp, fresh: !!res?.fresh }
 }
 
-/** Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie, Sprung, Abschlusstests); Einstellungen bleiben */
+/**
+ * Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie, Sprung, Abschlusstests, unter „Zeichen üben“ die
+ * Karten und die offene Runde); Einstellungen, eigene Decks und Markierungen bleiben
+ */
 export async function resetProgress() {
   const d = await db()
-  const tx = d.transaction(['lessons', 'items', 'activity', 'days', 'meta'], 'readwrite')
+  const tx = d.transaction(['lessons', 'items', 'activity', 'days', 'cards', 'cardLog', 'meta'], 'readwrite')
   await Promise.all([
     tx.objectStore('lessons').clear(),
     tx.objectStore('items').clear(),
     tx.objectStore('activity').clear(),
     tx.objectStore('days').clear(),
+    tx.objectStore('cards').clear(),
+    tx.objectStore('cardLog').clear(),
     tx.objectStore('meta').delete('jump'),
+    tx.objectStore('meta').delete(SESSION_META),
+    tx.objectStore('meta').delete(INTRO_META),
     tx.objectStore('meta').delete(startingWith(EXAM_KEY)),
     tx.objectStore('meta').delete(startingWith(EXAM_LAST_KEY)),
     tx.done,

@@ -4,7 +4,7 @@
 import { DICT_URL } from './data'
 
 /** Namen wie in vite.config.ts */
-export const CACHE = { audio: 'm2-audio', dict: 'm2-dict' } as const
+export const CACHE = { audio: 'm2-audio', dict: 'm2-dict', strokes: 'm2-strokes' } as const
 
 export const offline = $state({ running: false, done: 0, total: 0 })
 

@@ -2,7 +2,7 @@
 
 Endlich eine Chinesisch-Lernapp für Deutschsprachige, die nicht mit Abofallen und schlechter Qualität um sich wirft.
 
-Chinesisch lernen für deutsche Muttersprachler: Lernpfad mit Lektionen, Sätzen, Grammatik und Hören. Erklärungen und Übersetzungen direkt Deutsch ↔ Chinesisch. Der Funktionsumfang von [Momozì](https://github.com/biolehrer/momozi) (Schriftzeichen schreiben und abfragen) zieht später unter „Zeichen üben“ im Tab „Üben“ ein.
+Chinesisch lernen für deutsche Muttersprachler: Lernpfad mit Lektionen, Sätzen, Grammatik und Hören. Erklärungen und Übersetzungen direkt Deutsch ↔ Chinesisch. Unter „Zeichen üben“ im Tab „Üben“ steckt der Funktionsumfang von [Momozì](https://github.com/biolehrer/momozi): Schriftzeichen mit Strichfolge schreiben, Pinyin, Töne und Bedeutung abfragen (FSRS), Wörter suchen und eigene Decks anlegen.
 
 Bewusst schlicht: ein Lernpfad aus Lektionen in kurzen Teilen, XP je Teil und HSK-Stufe, Tagesserie. Keine weitere Spielmechanik, kein Konto, kein Sync – der Lernstand bleibt im Browser (IndexedDB).
 
@@ -40,7 +40,7 @@ Die Wörter haben dieselbe Form wie in Momozì (`s`, `n`, `m`, `x`, `h`, `a`, si
 
 ## Lerninhalte
 
-Der Lernpfad folgt den HSK-Stufen: Einheiten mit Lektionen, jede mit neuen Wörtern, Grammatik und Sätzen, dazu Übung und Wiederholung. Die Inhalte liegen als JSON unter `content/` (`hsk<N>/lessons.json`, `sentences.json`, `grammar.json`, dazu `extra-words.json`), Wörter nur aus den geprüften HSK-Listen oder geprüften Zusatzwörtern. Sätze verwenden nur Wörter, die bis dahin eingeführt sind, und tragen ihr gesprochenes Pinyin mit allen Tonänderungen. Die Übungen (Wörter, Paare, Grammatik, Satz bauen, Übersetzen, Hören, Lücken) erzeugt die App aus diesen Daten. Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und mit einer Hörübung geübt (`content/toene.json`); die Lektionen erklären nur die konkreten Regeln an ihren Wörtern. Momo, das Maskottchen der App (ein kleiner Roter Panda), erklärt Neues, wenn es zum ersten Mal drankommt, jeden Hinweis einmal (Texte in `content/momo.json`, Logik in `src/lib/momo/`, abschaltbar in den Optionen). Datenmodell, Prüfregeln, Ablauf einer Lektion und der Plan für das Zeichenschreiben: `docs/lerninhalte.md`.
+Der Lernpfad folgt den HSK-Stufen: Einheiten mit Lektionen, jede mit neuen Wörtern, Grammatik und Sätzen, dazu Übung und Wiederholung. Die Inhalte liegen als JSON unter `content/` (`hsk<N>/lessons.json`, `sentences.json`, `grammar.json`, dazu `extra-words.json`), Wörter nur aus den geprüften HSK-Listen oder geprüften Zusatzwörtern. Sätze verwenden nur Wörter, die bis dahin eingeführt sind, und tragen ihr gesprochenes Pinyin mit allen Tonänderungen. Die Übungen (Wörter, Paare, Grammatik, Satz bauen, Übersetzen, Hören, Lücken) erzeugt die App aus diesen Daten. Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und mit einer Hörübung geübt (`content/toene.json`); die Lektionen erklären nur die konkreten Regeln an ihren Wörtern. Momo, das Maskottchen der App (ein kleiner Roter Panda), erklärt Neues, wenn es zum ersten Mal drankommt, jeden Hinweis einmal (Texte in `content/momo.json`, Logik in `src/lib/momo/`, abschaltbar in den Optionen). Datenmodell, Prüfregeln, Ablauf einer Lektion und das Zeichenschreiben: `docs/lerninhalte.md`.
 
 ## Audio
 

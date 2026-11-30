@@ -11,13 +11,13 @@
   const tabs = [
     { path: '/', label: 'Lernen', icon: 'flag' },
     { path: '/ueben', label: 'Üben', icon: 'cap' },
-    { path: '/woerter', label: 'Wörter', icon: 'search' },
     { path: '/einstellungen', label: 'Optionen', icon: 'settings' },
   ] as const
 
   function isCurrent(path: string) {
     if (path === '/einstellungen') return ['/einstellungen', '/lizenzen', '/lehrplan'].includes(route.path)
-    if (path === '/ueben') return ['/ueben', '/toene', '/schreiben', '/zeichen', '/sprechen'].includes(route.path)
+    // „Zeichen üben“ mit allen Unterseiten (#/zeichen/…) gehört zu „Üben“
+    if (path === '/ueben') return ['/ueben', '/toene', '/sprechen'].includes(route.path) || route.path.startsWith('/zeichen')
     return route.path === path
   }
 </script>

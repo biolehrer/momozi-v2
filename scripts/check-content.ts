@@ -11,6 +11,7 @@ import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkPlans, type CourseFiles } from './content/plan-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
+import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
 import {
   buildReadings,
@@ -165,6 +166,21 @@ if (files.includes(MOMO))
 const SOUND_TEMPLATES = 'public/data/speech/silben.json'
 if (files.includes(SOUND_TEMPLATES))
   section('Lautvorlagen (Sprechübung)', () => checkSoundTemplates(SOUND_TEMPLATES, readJson(SOUND_TEMPLATES), readings, exceptions))
+
+// Strichdaten für „Zeichen üben“ (Regeln: scripts/content/stroke-rules.ts): für jedes Zeichen in `write` der Lektionen;
+// fehlende bei den übrigen Wörtern der Listen nur als Hinweis
+const STROKE_DIR = path.join(ROOT, 'node_modules/hanzi-writer-data')
+section('Strichdaten (Zeichen üben)', () => {
+  if (!fs.existsSync(STROKE_DIR)) return { summary: '', problems: ['Paket hanzi-writer-data fehlt (npm install)'] }
+  const write: { where: string; keys: string[] }[] = []
+  for (const f of files.filter((f) => /^content\/hsk\d+\/lessons\.json$/.test(f))) {
+    const file = readJson<{ units?: { lessons?: { id?: string; write?: unknown }[] }[] }>(f)
+    for (const u of file.units ?? [])
+      for (const l of u.lessons ?? [])
+        if (Array.isArray(l.write)) write.push({ where: `${f} ${l.id ?? '?'}`, keys: l.write.map(String) })
+  }
+  return checkStrokes({ write, words: courseWords().keys(), has: (c) => fs.existsSync(path.join(STROKE_DIR, `${c}.json`)) })
+})
 
 // Freigabe: Prüfvermerke nur von Claude sind Entwürfe (docs/lerninhalte.md). Kein Fehler, aber jeder Lauf zeigt, was noch
 // die Durchsicht des Nutzers bzw. der Kursleitung braucht.

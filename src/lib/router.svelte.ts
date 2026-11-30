@@ -32,7 +32,7 @@ export function back(fallback = '/') {
   else go(fallback, { replace: true })
 }
 
-export const TAB_ROOTS = ['/', '/ueben', '/woerter', '/einstellungen']
+export const TAB_ROOTS = ['/', '/ueben', '/einstellungen']
 
 /** Wechsel zwischen Hauptbereichen: Zurück führt immer zur Startseite, nicht durch alle Tabs */
 export function goTab(path: string) {

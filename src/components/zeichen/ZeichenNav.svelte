@@ -1,0 +1,184 @@
+<script lang="ts">
+  // Kopfzeile im Bereich „Zeichen üben“: Zurück zu „Üben“, die drei Reiter als schlichte Schrift mit einem kleinen
+  // Punkt dazwischen (Zeichnen · Wörter · Decks) und das Zahnrad für die Einstellungen der Übung (neue Wörter am Tag,
+  // Abfragearten). Die Tab-Leiste unten bleibt sichtbar. Ein Reiterwechsel ersetzt den Eintrag im Verlauf, damit
+  // „Zurück“ direkt zu „Üben“ führt und nicht durch alle Reiter.
+  import Icon from '../Icon.svelte'
+  import Popup from '../Popup.svelte'
+  import { back, go, route } from '../../lib/router.svelte'
+  import { setNewPerDay, setQuizType, zeichen } from '../../lib/zeichen/state.svelte'
+  import { QUIZ_HINT, QUIZ_LABEL, QUIZ_TYPES, type QuizType } from '../../lib/zeichen/types'
+
+  const TABS = [
+    { path: '/zeichen', label: 'Zeichnen' },
+    { path: '/zeichen/woerter', label: 'Wörter' },
+    { path: '/zeichen/decks', label: 'Decks' },
+  ] as const
+
+  let settings = $state(false)
+
+  function open(path: string) {
+    if (route.path !== path) go(path, { replace: true })
+  }
+
+  async function toggleType(t: QuizType, input: HTMLInputElement) {
+    await setQuizType(t, input.checked)
+    // die letzte eingeschaltete Abfrageart bleibt an
+    input.checked = zeichen.settings.types[t]
+  }
+</script>
+
+<header class="header">
+  <div class="inner">
+    <button class="icon-btn" onclick={() => back('/ueben')} aria-label="Zurück zu Üben">
+      <Icon name="back" />
+    </button>
+    <nav class="tabs" aria-label="Zeichen üben">
+      {#each TABS as t, i (t.path)}
+        {#if i > 0}<span class="sep" aria-hidden="true"></span>{/if}
+        <button
+          class="tab"
+          class:current={route.path === t.path}
+          aria-current={route.path === t.path ? 'page' : undefined}
+          onclick={() => open(t.path)}>{t.label}</button
+        >
+      {/each}
+    </nav>
+    <button class="icon-btn" aria-label="Einstellungen für Zeichen üben" onclick={() => (settings = true)}>
+      <Icon name="gear" />
+    </button>
+  </div>
+</header>
+
+{#if settings}
+  <Popup title="Zeichen üben" onclose={() => (settings = false)}>
+    <div class="row new">
+      <span class="grow">
+        <span class="block">Neue Wörter am Tag</span>
+        <span class="muted small block">aus den aktiven Decks</span>
+      </span>
+      <div class="stepper">
+        <button
+          class="icon-btn"
+          aria-label="Weniger"
+          disabled={zeichen.settings.newPerDay <= 0}
+          onclick={() => setNewPerDay(zeichen.settings.newPerDay - 1)}>−</button
+        >
+        <span class="value" aria-live="polite">{zeichen.settings.newPerDay}</span>
+        <button
+          class="icon-btn"
+          aria-label="Mehr"
+          disabled={zeichen.settings.newPerDay >= 50}
+          onclick={() => setNewPerDay(zeichen.settings.newPerDay + 1)}><Icon name="plus" size={20} /></button
+        >
+      </div>
+    </div>
+
+    <p class="section-title">Abfragearten</p>
+    <div class="list">
+      {#each QUIZ_TYPES as t (t)}
+        <label class="list-item">
+          <span class="grow">
+            <span class="block">{QUIZ_LABEL[t]}</span>
+            <span class="muted small block">{QUIZ_HINT[t]}</span>
+          </span>
+          <input type="checkbox" class="switch" checked={zeichen.settings.types[t]} onchange={(e) => toggleType(t, e.currentTarget)} />
+        </label>
+      {/each}
+    </div>
+    <p class="muted small note">Jede Abfrageart hat ihren eigenen Lernstand. Ausgeschaltete kommen nicht mehr dran, bis du sie wieder einschaltest.</p>
+  </Popup>
+{/if}
+
+<style>
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 6;
+    background: var(--bg);
+    padding-top: var(--safe-top);
+  }
+  .inner {
+    max-width: var(--col);
+    margin: 0 auto;
+    min-height: var(--header-h);
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding: 4px 4px 4px 4px;
+  }
+  .tabs {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .tab {
+    flex-shrink: 0;
+    min-height: 44px;
+    padding: 0 6px;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 1.12rem;
+    font-weight: 600;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .tab.current {
+    color: var(--ink);
+    font-weight: 750;
+  }
+  .tab:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+  }
+  /* kleiner Punkt als Trenner */
+  .sep {
+    flex-shrink: 0;
+    width: 4px;
+    height: 4px;
+    margin: 0 4px;
+    border-radius: 50%;
+    background: var(--muted);
+    opacity: 0.55;
+  }
+  .new {
+    padding: 6px 0 2px;
+  }
+  .grow {
+    flex: 1;
+    min-width: 0;
+  }
+  .stepper {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    font-size: 1.3rem;
+  }
+  .stepper .icon-btn:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+  .value {
+    min-width: 2ch;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .note {
+    margin: 10px 4px 0;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .tab:not(.current):hover {
+      color: var(--ink);
+    }
+  }
+</style>
