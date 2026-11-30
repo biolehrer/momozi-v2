@@ -1,7 +1,18 @@
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import type { Word } from '../types'
-import { interleave, MIN_GAP, orderSession, requeue, type DueCard } from './order'
+import {
+  interleave,
+  MIN_GAP,
+  mixCards,
+  orderPathRound,
+  orderSession,
+  pathGroups,
+  requeue,
+  requeueNear,
+  type DueCard,
+  type PathFresh,
+} from './order'
 import type { QuizType, SessionItem } from './types'
 
 const w = (s: string, n = 'a1'): Word => ({ s, n, m: s })
@@ -84,5 +95,142 @@ describe('orderSession', () => {
     expect(pos('五')).toBeLessThan(pos('一'))
     const learn = out.findIndex((x) => x.kind === 'learn')
     for (const [i, x] of out.entries()) if (x.word.s === '新' && x.kind === 'quiz') expect(i).toBeGreaterThan(learn)
+  })
+})
+
+/** Stellen, an denen zwei Karten zum selben Wort direkt aufeinander folgen */
+function sameNeighbours(items: SessionItem[]): number {
+  return items.filter((it, i) => i > 0 && items[i - 1].word.s === it.word.s).length
+}
+
+describe('pathGroups', () => {
+  it('teilt in Zweiergruppen, ein übriges Wort kommt zur letzten dazu', () => {
+    expect(pathGroups(0)).toEqual([])
+    expect(pathGroups(1)).toEqual([1])
+    expect(pathGroups(2)).toEqual([2])
+    expect(pathGroups(3)).toEqual([3])
+    expect(pathGroups(4)).toEqual([2, 2])
+    expect(pathGroups(5)).toEqual([2, 3])
+    expect(pathGroups(7)).toEqual([2, 2, 3])
+  })
+})
+
+describe('mixCards', () => {
+  it('verliert nichts und stellt Karten zum selben Wort nicht nebeneinander, wenn es geht', () => {
+    for (let seed = 1; seed <= 40; seed++) {
+      const items = [w('一'), w('二'), w('三')].flatMap((x) => TYPES.map((t) => quiz(x, t)))
+      const out = mixCards(items, undefined, makeRng(seed))
+      expect(out).toHaveLength(items.length)
+      expect(new Set(out)).toEqual(new Set(items))
+      expect(sameNeighbours(out)).toBe(0)
+    }
+  })
+
+  it('beachtet die Karte davor', () => {
+    const a = w('一')
+    const b = w('二')
+    for (let seed = 1; seed <= 20; seed++) {
+      const out = mixCards([quiz(a, 'write'), quiz(b, 'write'), quiz(a, 'pinyin')], { kind: 'learn', word: a }, makeRng(seed))
+      // 一 kam gerade dran: erst 二, danach geht es nicht mehr ohne zwei 一 hintereinander
+      expect(out.map((x) => x.word.s)).toEqual(['二', '一', '一'])
+    }
+  })
+
+  it('wiederholt dieselbe Abfrageart nicht direkt, wenn es eine andere gibt', () => {
+    const a = w('一')
+    const b = w('二')
+    for (let seed = 1; seed <= 20; seed++) {
+      const items = [quiz(a, 'write'), quiz(a, 'meaning'), quiz(b, 'write'), quiz(b, 'meaning')]
+      const out = mixCards(items, quiz(w('三'), 'write'), makeRng(seed))
+      expect(out[0].kind === 'quiz' && out[0].type).toBe('meaning')
+    }
+  })
+})
+
+describe('orderPathRound (Zeichen-Knoten im Lernpfad)', () => {
+  const fresh = (s: string): PathFresh => ({ word: w(s), types: [...TYPES], later: ['write'] })
+  const words = ['一', '二', '三', '四', '五']
+  const learnAt = (out: SessionItem[], s: string) => out.findIndex((x) => x.kind === 'learn' && x.word.s === s)
+
+  it('höchstens drei neue Wörter am Stück, und jede Gruppe ist abgefragt, bevor die nächste kommt', () => {
+    for (let seed = 1; seed <= 30; seed++) {
+      const out = orderPathRound(words.map(fresh), [], makeRng(seed))
+      // längste Folge von Kennenlern-Karten
+      let run = 0
+      let longest = 0
+      for (const x of out) longest = Math.max(longest, (run = x.kind === 'learn' ? run + 1 : 0))
+      expect(longest).toBeLessThanOrEqual(3)
+      // Gruppen 2 + 3: erst 一 二 und ihre ersten Abfragen, dann 三 四 五
+      expect([learnAt(out, '一'), learnAt(out, '二')]).toEqual([0, 1])
+      const third = learnAt(out, '三')
+      for (const s of ['一', '二']) {
+        const first = out.filter((x) => x.kind === 'quiz' && x.word.s === s).slice(0, TYPES.length)
+        for (const q of first) expect(out.indexOf(q)).toBeLessThan(third)
+      }
+      expect([learnAt(out, '四'), learnAt(out, '五')]).toEqual([third + 1, third + 2])
+    }
+  })
+
+  it('nimmt jede Karte genau einmal mit: Kennenlernen, Abfragen, später ein zweites Schreiben', () => {
+    const known = [quiz(w('六'), 'write'), quiz(w('七'), 'write'), quiz(w('七'), 'tone')]
+    const out = orderPathRound(words.map(fresh), known, makeRng(3))
+    expect(out).toHaveLength(words.length * 6 + known.length)
+    for (const s of words) {
+      const mine = out.filter((x) => x.word.s === s)
+      expect(mine[0].kind).toBe('learn')
+      expect(mine.map((x) => (x.kind === 'learn' ? 'learn' : x.type)).sort()).toEqual(['learn', 'meaning', 'pinyin', 'tone', 'write', 'write'])
+    }
+    for (const k of known) expect(out).toContain(k)
+  })
+
+  it('das zweite Schreiben kommt eine Gruppe später, zwischen den Abfragen der nächsten Wörter', () => {
+    for (let seed = 1; seed <= 20; seed++) {
+      const out = orderPathRound(words.map(fresh), [], makeRng(seed))
+      const third = learnAt(out, '三')
+      for (const s of ['一', '二']) {
+        const writes = out.flatMap((x, i) => (x.kind === 'quiz' && x.type === 'write' && x.word.s === s ? [i] : []))
+        expect(writes).toHaveLength(2)
+        expect(writes[0]).toBeLessThan(third)
+        expect(writes[1]).toBeGreaterThan(third)
+      }
+    }
+  })
+
+  it('keine zwei Karten zum selben Wort direkt hintereinander', () => {
+    for (let seed = 1; seed <= 30; seed++) {
+      expect(sameNeighbours(orderPathRound(words.map(fresh), [quiz(w('六'), 'write')], makeRng(seed)))).toBe(0)
+    }
+  })
+
+  it('nur bekannte Wörter: gemischt, ohne Kennenlernen', () => {
+    const known = [quiz(w('六'), 'write'), quiz(w('六'), 'tone'), quiz(w('七'), 'write')]
+    const out = orderPathRound([], known, makeRng(1))
+    expect(out).toHaveLength(3)
+    expect(out.every((x) => x.kind === 'quiz')).toBe(true)
+    expect(sameNeighbours(out)).toBe(0)
+  })
+})
+
+describe('requeueNear (Nochmal im Lernpfad)', () => {
+  const items = ['一', '二', '三', '四', '五', '六', '七'].map((s) => quiz(w(s), 'write'))
+
+  it('bringt eine Kopie nach etwa drei Karten und lässt den Rest, wie er ist', () => {
+    const out = requeueNear(items, 1)
+    expect(out).toHaveLength(items.length + 1)
+    expect(out[5]).toEqual({ ...items[1], repeat: true })
+    expect(out.filter((x) => !(x.kind === 'quiz' && x.repeat))).toEqual(items)
+  })
+
+  it('weicht einer Karte zum selben Wort aus', () => {
+    const a = w('一')
+    const list = [quiz(a, 'write'), quiz(w('二'), 'write'), quiz(w('三'), 'write'), quiz(a, 'tone'), quiz(w('四'), 'write'), quiz(w('五'), 'write')]
+    const out = requeueNear(list, 0)
+    expect(sameNeighbours(out)).toBe(0)
+    expect(out.filter((x) => x.kind === 'quiz' && x.repeat)).toHaveLength(1)
+  })
+
+  it('am Ende der Runde: hinten anhängen', () => {
+    expect(requeueNear(items, items.length - 1).at(-1)).toEqual({ ...items[items.length - 1], repeat: true })
+    expect(requeueNear(items, items.length - 2).at(-1)).toEqual({ ...items[items.length - 2], repeat: true })
   })
 })

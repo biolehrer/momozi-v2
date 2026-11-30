@@ -1,5 +1,6 @@
 // Reihenfolge einer Übungsrunde unter „Zeichen üben“ (aus Momozì): Karten zum selben Wort nie kurz hintereinander,
-// neue Wörter zwischen die Wiederholungen gemischt.
+// neue Wörter zwischen die Wiederholungen gemischt. Dazu die Runde eines Zeichen-Knotens im Lernpfad (orderPathRound):
+// neue Wörter in kleinen Gruppen, jede gleich abgefragt, bevor die nächste kommt.
 // Nur reine Funktionen ohne App-Zustand (Tests: order.test.ts).
 import type { Word } from '../types.ts'
 import type { QuizType, SessionItem } from './types.ts'
@@ -91,6 +92,117 @@ export function requeue(items: SessionItem[], index: number, gap = MIN_GAP): Ses
   rest.splice(Math.min(rest.length, gap), 0, it.kind === 'quiz' ? { ...it, repeat: true } : { ...it })
   const recent = items.slice(Math.max(0, index + 1 - (gap + 1)), index + 1)
   return [...items.slice(0, index + 1), ...interleave(rest, gap, recent)]
+}
+
+/** So viele andere Karten liegen im Lernpfad etwa zwischen einer Karte mit „Nochmal“ und ihrer Wiederholung */
+export const PATH_REQUEUE_GAP = 3
+
+/**
+ * „Nochmal“ in der Runde eines Zeichen-Knotens: Die Kopie (`repeat`) kommt nach etwa `gap` anderen Karten wieder, der
+ * Rest bleibt, wie er ist. requeue() brächte die Runde neu auf Abstand und zöge dabei die Kennenlern-Karten der
+ * nächsten Gruppe nach vorn (orderPathRound). Direkt neben einer Karte zum selben Wort landet die Kopie nur, wenn sonst
+ * kein Platz in der Nähe ist.
+ */
+export function requeueNear(items: SessionItem[], index: number, gap = PATH_REQUEUE_GAP): SessionItem[] {
+  const it = items[index]
+  const copy: SessionItem = it.kind === 'quiz' ? { ...it, repeat: true } : { ...it }
+  const rest = items.slice(index + 1)
+  const k = spreadKey(it)
+  // p: so viele Karten kommen vor der Kopie; p = 0 hieße direkt nach der Karte selbst
+  const free = (p: number) => p > 0 && spreadKey(rest[p - 1]) !== k && (p >= rest.length || spreadKey(rest[p]) !== k)
+  const near = Math.min(gap, rest.length)
+  let at = near
+  for (let d = 0; d <= gap; d++) {
+    const hit = [near + d, near - d].find((p) => p <= rest.length && free(p))
+    if (hit !== undefined) {
+      at = hit
+      break
+    }
+  }
+  rest.splice(at, 0, copy)
+  return [...items.slice(0, index + 1), ...rest]
+}
+
+/**
+ * Karten mischen: möglichst nie zwei Karten zum selben Wort und nie zweimal dieselbe Abfrageart hintereinander, sonst
+ * zufällig. Ein Wort mit vielen offenen Karten kommt öfter dran; eines, das sonst nicht mehr ohne Nachbarn zum selben
+ * Wort unterzubringen wäre, sofort. `prev`: die Karte davor.
+ */
+export function mixCards(items: readonly SessionItem[], prev?: SessionItem, rand: () => number = Math.random): SessionItem[] {
+  const byWord = new Map<string, SessionItem[]>()
+  for (const it of shuffle([...items], rand)) byWord.set(spreadKey(it), [...(byWord.get(spreadKey(it)) ?? []), it])
+  const out: SessionItem[] = []
+  let last = prev
+  for (let left = items.length; left > 0; left--) {
+    const open = [...byWord].filter(([, list]) => list.length > 0)
+    const others = open.filter(([key]) => !last || key !== spreadKey(last))
+    const pool = others.length ? others : open
+    // braucht ab jetzt jede zweite Stelle: muss gleich dran
+    let entry = pool.find(([, list]) => 2 * list.length - 1 >= left)
+    if (!entry) {
+      let r = rand() * pool.reduce((n, [, list]) => n + list.length, 0)
+      entry = pool.find(([, list]) => (r -= list.length) < 0) ?? pool[pool.length - 1]
+    }
+    const list = entry[1]
+    const lastType = last?.kind === 'quiz' ? last.type : undefined
+    const i = Math.max(0, list.findIndex((it) => it.kind !== 'quiz' || it.type !== lastType))
+    const [it] = list.splice(i, 1)
+    out.push(it)
+    last = it
+  }
+  return out
+}
+
+/** So viele neue Wörter lernt man im Lernpfad höchstens am Stück kennen, bevor sie abgefragt werden (siehe pathGroups) */
+export const PATH_NEW_RUN = 2
+
+/**
+ * Größen der Gruppen neuer Wörter: je `run`, ein einzelnes übriges Wort kommt zur letzten Gruppe dazu
+ * (5 → 2 + 3, 4 → 2 + 2, 3 → 3). Mehr als `run` + 1 neue am Stück gibt es also nie.
+ */
+export function pathGroups(n: number, run = PATH_NEW_RUN): number[] {
+  const sizes: number[] = []
+  for (let left = n; left > 0; ) {
+    const take = left === run + 1 ? left : Math.min(run, left)
+    sizes.push(take)
+    left -= take
+  }
+  return sizes
+}
+
+/** neues Wort in der Runde eines Zeichen-Knotens: `types` gleich nach dem Kennenlernen, `later` eine Gruppe später */
+export interface PathFresh {
+  word: Word
+  types: QuizType[]
+  later: QuizType[]
+}
+
+/**
+ * Runde eines Zeichen-Knotens im Lernpfad anordnen. Die neuen Wörter kommen in Gruppen von zwei, höchstens drei
+ * (pathGroups): erst ihre Kennenlern-Karten, dann ihre Abfragen gemischt mit den späteren Abfragen der Gruppe davor
+ * (`later`, meist ein zweites Schreiben) und einem Teil der schon bekannten Karten (`known`). Erst danach kommen die
+ * nächsten neuen Wörter. Zum Schluss die späteren Abfragen der letzten Gruppe und die übrigen bekannten Karten.
+ * Gemischt wird mit mixCards: abwechslungsreich, ohne zwei Karten zum selben Wort hintereinander, wo es geht.
+ */
+export function orderPathRound(fresh: readonly PathFresh[], known: readonly SessionItem[], rand: () => number = Math.random): SessionItem[] {
+  const sizes = pathGroups(fresh.length)
+  const out: SessionItem[] = []
+  const mix = (items: SessionItem[]) => out.push(...mixCards(items, out[out.length - 1], rand))
+  const quizzes = (f: PathFresh, types: QuizType[]) => types.map((type): SessionItem => ({ kind: 'quiz', word: f.word, type }))
+  let carry: SessionItem[] = []
+  let from = 0
+  let k = 0
+  sizes.forEach((size, g) => {
+    const group = fresh.slice(from, (from += size))
+    out.push(...group.map((f): SessionItem => ({ kind: 'learn', word: f.word })))
+    // die bekannten Karten gleichmäßig auf die Gruppen und den Schluss verteilen
+    const upto = Math.round(((g + 1) * known.length) / (sizes.length + 1))
+    mix([...group.flatMap((f) => quizzes(f, f.types)), ...carry, ...known.slice(k, upto)])
+    k = upto
+    carry = group.flatMap((f) => quizzes(f, f.later))
+  })
+  mix([...carry, ...known.slice(k)])
+  return out
 }
 
 /** fällige Karte mit Fälligkeitszeitpunkt (ms) */

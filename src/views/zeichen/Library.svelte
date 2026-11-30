@@ -37,6 +37,7 @@
   import Hanzi from '../../components/Hanzi.svelte'
   import Header from '../../components/Header.svelte'
   import Icon from '../../components/Icon.svelte'
+  import KeyboardSheet from '../../components/KeyboardSheet.svelte'
   import Pinyin from '../../components/Pinyin.svelte'
   import WordSpeak from '../../components/zeichen/WordSpeak.svelte'
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
@@ -99,22 +100,6 @@
     // zurück aus einem geöffneten Wort: an dieselbe Stelle der Liste
     if (prev?.scrollY) void tick().then(() => requestAnimationFrame(() => window.scrollTo(0, prev.scrollY)))
     return () => clearTimeout(timer)
-  })
-
-  /** Höhe der Bildschirmtastatur (iOS verkleinert das Layout nicht), damit das Fenster darüber bleibt */
-  let keyboard = $state(0)
-  $effect(() => {
-    const vv = window.visualViewport
-    if (!pasteOpen || !vv) return
-    const update = () => (keyboard = Math.max(0, window.innerHeight - vv.height - vv.offsetTop))
-    update()
-    vv.addEventListener('resize', update)
-    vv.addEventListener('scroll', update)
-    return () => {
-      vv.removeEventListener('resize', update)
-      vv.removeEventListener('scroll', update)
-      keyboard = 0
-    }
   })
 
   function remember() {
@@ -476,35 +461,29 @@
 {/if}
 
 {#if pasteOpen}
-  <!-- Antippen daneben schließt das Fenster; der Text bleibt bis „Abbrechen“ erhalten -->
-  <div class="sheet-backdrop fade-in" aria-hidden="true" onclick={() => (pasteOpen = false)}></div>
-  <div
-    class="sheet card stack fade-in"
-    class:over-keyboard={keyboard > 0}
-    style:--kb="{keyboard}px"
-    role="dialog"
-    aria-label="Vokabelliste einfügen"
-    tabindex="-1"
-    onkeydown={(e) => e.key === 'Escape' && (pasteOpen = false)}
-  >
-    <label for="paste-text"><strong>Vokabelliste einfügen</strong></label>
-    <!-- svelte-ignore a11y_autofocus -->
-    <textarea id="paste-text" class="input area" bind:value={pasteText} autofocus placeholder={'z. B. 老师 学生 谢谢\noder ein Wort pro Zeile'}
-    ></textarea>
-    <p class="muted small">Pinyin, Übersetzungen oder Nummern dürfen mit drinstehen. Die App sucht sich die Schriftzeichen heraus.</p>
-    <div class="row">
-      <button
-        class="btn"
-        onclick={() => {
-          pasteText = ''
-          pasteOpen = false
-        }}>Abbrechen</button
-      >
-      <button class="btn primary spacer" onclick={runPaste} disabled={!pasteText.trim() || dictLoading}>
-        {dictLoading ? 'Lädt …' : 'Wörter finden'}
-      </button>
+  <!-- Antippen daneben schließt das Fenster, der Text bleibt bis „Abbrechen“ erhalten; am Handy und iPad über der
+       Tastatur, am Computer mittig (KeyboardSheet) -->
+  <KeyboardSheet label="Vokabelliste einfügen" onclose={() => (pasteOpen = false)}>
+    <div class="stack">
+      <label for="paste-text"><strong>Vokabelliste einfügen</strong></label>
+      <!-- svelte-ignore a11y_autofocus -->
+      <textarea id="paste-text" class="input area" bind:value={pasteText} autofocus placeholder={'z. B. 老师 学生 谢谢\noder ein Wort pro Zeile'}
+      ></textarea>
+      <p class="muted small">Pinyin, Übersetzungen oder Nummern dürfen mit drinstehen. Die App sucht sich die Schriftzeichen heraus.</p>
+      <div class="row">
+        <button
+          class="btn"
+          onclick={() => {
+            pasteText = ''
+            pasteOpen = false
+          }}>Abbrechen</button
+        >
+        <button class="btn primary spacer" onclick={runPaste} disabled={!pasteText.trim() || dictLoading}>
+          {dictLoading ? 'Lädt …' : 'Wörter finden'}
+        </button>
+      </div>
     </div>
-  </div>
+  </KeyboardSheet>
 {/if}
 
 <style>
@@ -619,26 +598,6 @@
   }
   .icon-btn.active {
     background: var(--surface-2);
-  }
-  .sheet-backdrop {
-    position: fixed;
-    inset: 0;
-    background: rgb(20 16 12 / 0.38);
-    z-index: 20;
-  }
-  .sheet {
-    position: fixed;
-    z-index: 21;
-    left: calc(var(--nav-w) + 12px);
-    right: 12px;
-    bottom: calc(var(--tabbar-space) + 12px);
-    max-width: 560px;
-    margin: 0 auto;
-    box-shadow: 0 12px 40px rgb(0 0 0 / 0.3);
-  }
-  /* Bildschirmtastatur offen: direkt über der Tastatur statt über der Tab-Leiste */
-  .sheet.over-keyboard {
-    bottom: calc(var(--kb) + 8px);
   }
   .dock.with-target {
     padding-top: 28px;

@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Reiter „Zeichnen“ (#/zeichen). Eine Karte mit dem Lernstand der gewählten Quelle: oben die Aufklapp-Auswahl
+  // Reiter „Zeichnen“ (#/zeichen). Beim ersten Öffnen erklärt Momo kurz, was man hier tut. Eine Karte mit dem Lernstand der gewählten Quelle: oben die Aufklapp-Auswahl
   // (Zeichen aus den Lektionen oder Meine Decks, lib/zeichen/settings.ts), dann wie viele Wörter gelernt sind,
   // aufgeteilt in sicher, am Lernen und noch neu, was heute fällig ist und welche Zeichen als Nächstes kommen. Unten „Üben starten“ (oder eine offene Runde fortsetzen) und darüber klein „Frei zeichnen“. Die Zahlen rechnet
   // lib/zeichen/plan.ts.
@@ -7,6 +7,7 @@
   import Icon from '../../components/Icon.svelte'
   import SourceMenu from '../../components/zeichen/SourceMenu.svelte'
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
+  import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import { go } from '../../lib/router.svelte'
   import type { Overview } from '../../lib/zeichen/plan'
   import { sessionMatches } from '../../lib/zeichen/settings'
@@ -49,6 +50,17 @@
       resumeDeck = open?.deckId ? deckName(open.deckId) : ''
     })
     return () => (stale = true)
+  })
+
+  // Erstes Öffnen: Momo erklärt kurz, was man hier tut (lib/momo/hints.ts), sobald der Lernstand steht; die Karte
+  // bleibt scharf. Höchstens einmal, solange die Seite offen ist (auch mit „Momo jedes Mal zeigen“).
+  let momoShown = false
+  $effect(() => {
+    if (!ov || momoShown || !momoWants('zeichenueben')) return
+    return queueMomo(['zeichenueben'], {
+      spot: () => document.querySelector('.home .stand'),
+      onshow: () => (momoShown = true),
+    })
   })
 
   const todo = $derived(ov ? ov.due + ov.newToday : 0)

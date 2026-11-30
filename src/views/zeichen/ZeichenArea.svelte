@@ -53,10 +53,10 @@
   let area = $state<HTMLElement | null>(null)
   let start: { x: number; y: number; t: number } | null = null
 
-  /** Nur Wische auf dem Bereich selbst; die in Feldern, Menüs und Fenstern gehören dorthin */
+  /** Nur Wische auf dem Bereich selbst; die in Feldern, Menüs und Fenstern (samt abgedunkeltem Grund) gehören dorthin */
   function ownGesture(t: EventTarget | null): boolean {
     if (!(t instanceof Element) || !area?.contains(t)) return true
-    return !!t.closest('input, textarea, select, [role="menu"], [role="dialog"]')
+    return !!t.closest('input, textarea, select, [role="menu"], [role="dialog"], [data-backdrop]')
   }
 
   function onTouchStart(e: TouchEvent) {

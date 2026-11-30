@@ -5,7 +5,7 @@
 import { State } from 'ts-fsrs'
 import { tonesOf } from '../pinyin.ts'
 import { wordKey, type Word } from '../types.ts'
-import { orderSession, type DueCard } from './order.ts'
+import { orderPathRound, orderSession, type DueCard, type PathFresh } from './order.ts'
 import { QUIZ_TYPES, type CardRecord, type QuizType, type SessionItem } from './types.ts'
 
 export function cardId(key: string, type: QuizType): string {
@@ -157,9 +157,10 @@ export function planSession(
 
 /**
  * Runde eines Zeichen-Knotens im Lernpfad, mit dem Schwerpunkt Schreiben: Ein neues Wort kommt wie unter „Zeichen üben“
- * (Kennenlernen mit Strichfolge, dann jede eingeschaltete Abfrageart) und wird dazu ein zweites Mal aus dem Gedächtnis
- * geschrieben. Ein schon eingeführtes Wort wird einmal geschrieben, dazu kommt, was von ihm sonst fällig ist. Schreiben
- * ist immer dabei, auch wenn es unter „Zeichen üben“ ausgeschaltet ist.
+ * (Kennenlernen mit Strichfolge, dann jede eingeschaltete Abfrageart) und wird eine Gruppe später ein zweites Mal aus
+ * dem Gedächtnis geschrieben. Ein schon eingeführtes Wort wird einmal geschrieben, dazu kommt, was von ihm sonst fällig
+ * ist. Schreiben ist immer dabei, auch wenn es unter „Zeichen üben“ ausgeschaltet ist. Neue Wörter kommen in Gruppen
+ * von zwei, höchstens drei, und werden abgefragt, bevor die nächsten kommen (orderPathRound).
  */
 export function planPathRound(
   words: readonly Word[],
@@ -168,22 +169,24 @@ export function planPathRound(
   rand: () => number = Math.random,
 ): SessionItem[] {
   const end = endOfDay(o.now)
-  const due: DueCard[] = []
-  const fresh: { word: Word; types: QuizType[] }[] = []
+  const known: DueCard[] = []
+  const fresh: PathFresh[] = []
   for (const w of words) {
     const k = wordKey(w)
     const others = typesFor(w, o.enabled).filter((t) => t !== 'write')
     const write = cards.get(cardId(k, 'write'))
     const existing = others.map((t) => cards.get(cardId(k, t)))
     if (!write && existing.every((c) => !c)) {
-      fresh.push({ word: w, types: ['write', ...others, 'write'] })
+      fresh.push({ word: w, types: ['write', ...others], later: ['write'] })
       continue
     }
-    due.push({ item: { kind: 'quiz', word: w, type: 'write' }, at: write ? new Date(write.fsrs.due).getTime() : 0 })
+    known.push({ item: { kind: 'quiz', word: w, type: 'write' }, at: write ? new Date(write.fsrs.due).getTime() : 0 })
     others.forEach((type, i) => {
       const c = existing[i]
-      if (isDue(c, o.now, end)) due.push({ item: { kind: 'quiz', word: w, type }, at: c ? new Date(c.fsrs.due).getTime() : 0 })
+      if (isDue(c, o.now, end)) known.push({ item: { kind: 'quiz', word: w, type }, at: c ? new Date(c.fsrs.due).getTime() : 0 })
     })
   }
-  return orderSession(due, fresh, rand)
+  // bekannte Karten nach Fälligkeit
+  const knownItems = known.sort((a, b) => a.at - b.at).map((d) => d.item)
+  return orderPathRound(fresh, knownItems, rand)
 }

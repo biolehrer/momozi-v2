@@ -39,7 +39,13 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       },
       { id: 'pinyin', where: 'Pinyin fehlt.', pose: 'erklaert', pages: [page('Wo ist das Pinyin?')] },
       { id: 'sprechen', where: 'Sprechübung.', pose: 'sitzt', pages: [{ title: 'Sprich mit!', text: '{sprechpause} Minuten Pause.' }] },
-      { id: 'zeichen', where: 'Erster Zeichen-Knoten.', pose: 'erklaert', pages: [page('Schreiben braucht Übung')] },
+      {
+        id: 'zeichen',
+        where: 'Erster Zeichen-Knoten.',
+        pose: 'erklaert',
+        pages: [page('Zeichen schreiben'), { text: 'Übe selbst unter „Zeichen üben“.', pose: 'freut' }],
+      },
+      { id: 'zeichenueben', where: 'Zeichen üben.', pose: 'erklaert', pages: [page('Zeichen üben')] },
     ],
   }
 }
@@ -48,7 +54,7 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('7 Hinweise, 8 Seiten')
+    expect(r.summary).toBe('8 Hinweise, 10 Seiten')
   })
 
   it('verlangt einen Prüfvermerk', () => {

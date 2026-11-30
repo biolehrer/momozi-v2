@@ -1,13 +1,15 @@
 // Momos Hinweise: wann welcher dran ist (Texte: content/momo.json, Prüfung: scripts/content/momo-rules.ts, Anzeige:
 // components/momo/MomoLayer.svelte, Zustand: lib/momo/momo.svelte.ts). Momo kommt nur, wenn etwas zum ersten Mal
 // drankommt, und zeigt jeden Hinweis einmal:
-//   grammatik  erste Grammatikkarte (keine Kultur-Karte): Momo stellt sich vor und winkt
-//   lena       Lena wird zum ersten Mal vorgestellt (Wort `word` des Hinweises); ihre Karte bleibt scharf
-//   lesen      erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf
-//   pruefung   Startseite des ersten Abschlusstests (zwei Seiten)
-//   pinyin     Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt
-//   sprechen   erste Sprechübung
-//   zeichen    Abschluss des ersten Zeichen-Knotens im Lernpfad: selbst unter „Zeichen üben“ weiterüben
+//   grammatik     erste Grammatikkarte (keine Kultur-Karte): Momo stellt sich vor und winkt
+//   lena          Lena wird zum ersten Mal vorgestellt (Wort `word` des Hinweises); ihre Karte bleibt scharf
+//   lesen         erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf
+//   pruefung      Startseite des ersten Abschlusstests (zwei Seiten)
+//   pinyin        Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt
+//   sprechen      erste Sprechübung
+//   zeichen       erster Zeichen-Knoten im Lernpfad, erste Karte (zwei Seiten): wie Schreiben geht, und dass man
+//                 unter „Zeichen üben“ selbst weiterübt; das Wort oben auf der Karte bleibt scharf
+//   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut; die Karte mit dem Lernstand bleibt scharf
 // pinyin und sprechen kommen immer wieder vor; sie warten, bis Momo sich vorgestellt hat, und lassen den einmaligen
 // Momenten (erste Grammatikkarte, Lena) den Vortritt. Höchstens ein Hinweis auf einmal, in einer Lektionsrunde höchstens
 // einer (Lesson.svelte); er kommt, wenn eine Übung erscheint, nie mitten in einer Antwort.
@@ -21,7 +23,7 @@ import type { Reviewed } from '../content.ts'
 import type { Exercise } from '../lesson/exercises.ts'
 import type { MomoPose } from './figure.ts'
 
-export const MOMO_HINTS = ['grammatik', 'lena', 'lesen', 'pruefung', 'pinyin', 'sprechen', 'zeichen'] as const
+export const MOMO_HINTS = ['grammatik', 'lena', 'lesen', 'pruefung', 'pinyin', 'sprechen', 'zeichen', 'zeichenueben'] as const
 
 export type MomoHintId = (typeof MOMO_HINTS)[number]
 

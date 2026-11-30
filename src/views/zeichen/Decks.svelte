@@ -4,6 +4,7 @@
   // der Suche) und die HSK-Listen 1–6. Ihr Schalter nimmt ein Deck unter „Meine Decks“ auf, zum gezielten Lernen; von
   // sich aus ist keins eingeschaltet. Jedes Deck lässt sich auch einzeln üben.
   import Icon from '../../components/Icon.svelte'
+  import KeyboardSheet from '../../components/KeyboardSheet.svelte'
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
   import { go } from '../../lib/router.svelte'
   import { flaggedWords } from '../../lib/zeichen/marks.svelte'
@@ -43,7 +44,7 @@
 
 <ZeichenNav />
 
-<div class="page" class:no-dock={creating}>
+<div class="page">
   <p class="section-title first">Automatisch</p>
   <div class="list cols">
     <div class="list-item">
@@ -109,8 +110,18 @@
     Eingeschaltete Decks übst du unter „Meine Decks“ auf der Seite „Zeichnen“. Jedes Deck lässt sich auch einzeln üben.
   </p>
 
-  {#if creating}
-    <form class="card stack fade-in" onsubmit={create}>
+</div>
+
+<div class="dock">
+  <div class="dock-inner">
+    <button class="btn primary" onclick={() => (creating = true)}><Icon name="plus" /> Neues Deck</button>
+  </div>
+</div>
+
+{#if creating}
+  <!-- am Handy und iPad über der Tastatur, am Computer mittig (KeyboardSheet) -->
+  <KeyboardSheet label="Neues Deck" onclose={() => (creating = false)}>
+    <form class="stack" onsubmit={create}>
       <div class="field">
         <label for="deck-name">Name des neuen Decks</label>
         <!-- svelte-ignore a11y_autofocus -->
@@ -121,15 +132,7 @@
         <button type="submit" class="btn primary spacer" disabled={!name.trim()}>Anlegen</button>
       </div>
     </form>
-  {/if}
-</div>
-
-{#if !creating}
-  <div class="dock">
-    <div class="dock-inner">
-      <button class="btn primary" onclick={() => (creating = true)}><Icon name="plus" /> Neues Deck</button>
-    </div>
-  </div>
+  </KeyboardSheet>
 {/if}
 
 <style>

@@ -139,6 +139,15 @@ describe('planPathRound (Zeichen-Knoten im Lernpfad)', () => {
   const kinds = (items: ReturnType<typeof planPathRound>, w: Word) =>
     items.filter((x) => x.word.s === w.s).map((x) => (x.kind === 'learn' ? 'learn' : x.type))
 
+  it('höchstens drei neue Wörter am Stück: Gruppen werden abgefragt, bevor die nächsten kommen', () => {
+    const words = ['一', '二', '三', '四', '五'].map((s): Word => ({ s, n: 'yi1', m: s }))
+    const items = planPathRound(words, new Map(), { enabled: ALL, now: NOW }, rng())
+    expect(items.slice(0, 2).map((x) => x.kind)).toEqual(['learn', 'learn'])
+    expect(items[2].kind).toBe('quiz')
+    expect(items.filter((x) => x.kind === 'learn').map((x) => x.word.s)).toEqual(['一', '二', '三', '四', '五'])
+    expect(items).toHaveLength(30)
+  })
+
   it('neues Wort: kennenlernen, jede Abfrageart und ein zweites Mal schreiben, Kennenlernen zuerst', () => {
     const items = planPathRound([ni, hao], new Map(), { enabled: ALL, now: NOW }, rng())
     for (const w of [ni, hao]) {
