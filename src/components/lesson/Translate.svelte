@@ -68,7 +68,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="ex">
+<div class="ex thumb" class:sheet-room={!onpick}>
   <p class="ex-label">{ex.prompt === 'audio' ? 'Was hörst du?' : canBuild(s) ? 'Was bedeutet der Satz?' : 'Was bedeutet das?'}</p>
   <div class="prompt">
     {#if ex.prompt === 'zh'}

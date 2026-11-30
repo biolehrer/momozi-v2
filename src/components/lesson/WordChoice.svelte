@@ -78,7 +78,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="ex">
+<div class="ex thumb" class:sheet-room={!onpick}>
   <p class="ex-label">{ex.mode === 'zh-de' ? 'Was bedeutet das?' : ex.mode === 'de-zh' ? 'Welches Wort passt?' : 'Was hörst du?'}</p>
   <div class="prompt">
     {#if ex.mode === 'zh-de'}

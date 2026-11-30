@@ -507,7 +507,7 @@
           <span class="muted">Aufgabe {at + 1} von {attempt.tasks.length}</span>
         </p>
         {#key at}
-          <div class="card-in">
+          <div class="card-in task">
             {#if task.part === 'lesetext'}
               {#if textView && reading}
                 <!-- der Text ohne Übersetzung und ohne Worthilfen; Pinyin wie vor dem Start gewählt -->
@@ -642,10 +642,14 @@
 </div>
 
 <style>
+  /* von oben bis unten als Spalte: Aufgaben mit Antworten in Daumennähe (.ex.thumb in app.css) füllen den Platz */
   .exam {
     min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
   }
   .top {
+    width: 100%;
     position: sticky;
     top: 0;
     z-index: 6;
@@ -682,9 +686,20 @@
     transition: width 0.35s ease;
   }
   .body {
+    flex: 1;
+    width: 100%;
     max-width: 680px;
     margin: 0 auto;
     padding: 4px 20px calc(170px + var(--safe-bottom));
+  }
+  .body:has(> .task) {
+    display: flex;
+    flex-direction: column;
+  }
+  .task {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
   }
   .card-in {
     animation: card-in 0.2s ease-out;

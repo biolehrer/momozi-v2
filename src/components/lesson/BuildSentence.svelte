@@ -225,7 +225,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="ex">
+<div class="ex thumb">
   <p class="ex-label">{ex.prompt === 'de' ? 'Übersetze ins Chinesische' : 'Was hörst du? Bilde den Satz'}</p>
   <div class="prompt">
     {#if ex.prompt === 'de'}
