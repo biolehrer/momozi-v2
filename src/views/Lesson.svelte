@@ -569,10 +569,14 @@
 </div>
 
 <style>
+  /* von oben bis unten als Spalte: Übungen mit Antworten in Daumennähe (.ex.thumb in app.css) füllen den Platz */
   .lesson {
     min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
   }
   .top {
+    width: 100%;
     position: sticky;
     top: 0;
     z-index: 6;
@@ -602,11 +606,20 @@
     transition: width 0.35s ease;
   }
   .body {
+    flex: 1;
+    width: 100%;
     max-width: 680px;
     margin: 0 auto;
     padding: 4px 20px calc(130px + var(--safe-bottom));
   }
+  .body:has(> .card-in) {
+    display: flex;
+    flex-direction: column;
+  }
   .card-in {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
     animation: card-in 0.2s ease-out;
   }
   .loading {

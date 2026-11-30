@@ -1032,6 +1032,23 @@ kbd.key,
   gap: 16px;
   padding-top: 6px;
 }
+/* Antworten in Daumennähe (.thumb): Am Handy füllt die Übung den Platz bis zum unteren Rand der Seite, die Aufgabe
+   bleibt oben, die Antworten (bzw. die Bausteine) rutschen nach unten über den Knopf. Bei Auswahlaufgaben in der Lektion
+   (.sheet-room) bleibt darunter etwas Luft, damit das Fenster der Rückmeldung die gewählte Antwort nicht verdeckt. Die
+   Seite muss dafür als Spalte bis zum unteren Rand gebaut sein (Lektion, Abschlusstest); sonst bleibt alles oben.
+   Breitere Bildschirme (Tablet, Rechner) lassen die Antworten unter der Aufgabe. */
+@media (max-width: 699px) {
+  .ex.thumb {
+    flex: 1;
+  }
+  .ex.thumb.sheet-room {
+    padding-bottom: 80px;
+  }
+  .ex.thumb > .options,
+  .ex.thumb > .bank {
+    margin-top: auto;
+  }
+}
 .ex-label {
   margin: 0;
   font-weight: 700;

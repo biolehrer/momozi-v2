@@ -390,6 +390,8 @@ Zu den Bausteinen des Satzes kommen Ablenker als Fallen: drei beim Bauen nach de
 
 Satzzeichen wählt man nicht selbst: Das Antwortfeld zeigt sie an ihrer Stelle, sobald die Bausteine bis dahin passen, am Ende das Schlusszeichen. Eine durch Komma abgetrennte Anrede darf auch am anderen Ende stehen (再见，丽娜 statt 丽娜，再见). In diesem Fall und bei einer weiteren Wortstellung (`alt`) heißt die Rückmeldung „Auch richtig!“: Sie nennt den Grund in normaler Schrift und zeigt den Satz des Kurses auf einer eigenen Karte. Was anders steht, ist dort und im Antwortfeld wie mit einem Textmarker markiert (`differingParts` in `src/lib/lesson/answer.ts`), damit man nicht nur das Grün sieht. Ein schnelles zweites Enter überspringt diesen Hinweis nicht.
 
+Am Handy stehen die Antworten unten in Daumennähe: Die Aufgabe bleibt oben, die Antworten zum Antippen (Wort wählen, Satz verstehen, Lücke) und die Bausteine beim Satzbau rutschen nach unten über den Knopf, auch im Abschlusstest. In der Lektion bleibt unter den Antworten zum Antippen etwas Luft, damit das Fenster der Rückmeldung die gewählte Antwort nicht verdeckt (`.ex.thumb` in `src/app.css`). Auf breiteren Bildschirmen stehen die Antworten direkt unter der Aufgabe.
+
 Pinyin steht über den Zeichen. Wie viel davon, bestimmt die Pinyin-Stufe (`src/lib/pinyin-mode.ts`), einstellbar in den Optionen und während einer Lektion, Geschichte oder eines Gesprächs über das Zahnrad oben rechts:
 
 - **Immer**: über jedem Wort.
