@@ -181,3 +181,27 @@ export function nextLesson(path: readonly PathLesson[], done: ReadonlySet<string
 export function currentLevel(path: readonly PathLesson[], done: ReadonlySet<string>, from = 0): number {
   return (path[nextLesson(path, done, from)] ?? path[path.length - 1])?.level ?? 1
 }
+
+/** Einheit für den eigenen Abschluss-Bildschirm */
+export interface UnitDone {
+  number: number
+  title: string
+  icon?: string
+}
+
+/**
+ * Ist mit dem gerade erstmals ganz geschafften Schritt `id` seine Einheit fertig (alle Schritte außer „kommt später“
+ * geschafft)? Dann die Einheit, sonst null. Weil der Schritt vorher offen war, war es die Einheit auch: Der Abschluss
+ * der Einheit kommt so genau einmal.
+ */
+export function unitJustDone(
+  steps: readonly { id: string; unitId: string; level: number; unitNumber: number; unitTitle: string; unitIcon?: string; soon?: boolean }[],
+  done: ReadonlySet<string>,
+  id: string,
+): UnitDone | null {
+  const step = steps.find((s) => s.id === id)
+  if (!step || !done.has(id)) return null
+  const unit = steps.filter((s) => s.level === step.level && s.unitId === step.unitId && !s.soon)
+  if (!unit.every((s) => done.has(s.id))) return null
+  return { number: step.unitNumber, title: step.unitTitle, ...(step.unitIcon ? { icon: step.unitIcon } : {}) }
+}

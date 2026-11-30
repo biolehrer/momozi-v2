@@ -47,9 +47,9 @@
   import { showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { displayPinyin } from '../lib/pinyin'
-  import { levelSummaries } from '../lib/progress'
+  import { levelSummaries, unitJustDone, type UnitDone } from '../lib/progress'
   import { wordItem, type ItemId } from '../lib/memory'
-  import { finishNode, progress } from '../lib/progress.svelte'
+  import { doneLessons, finishNode, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom, shuffle } from '../lib/rng'
   import { back, go, route } from '../lib/router.svelte'
   import { streak } from '../lib/streak.svelte'
@@ -163,6 +163,7 @@
     answered: number
     streakStarted: boolean
     level?: { level: number; xp: number; maxXp: number; done: number; lessons: number }
+    unit?: UnitDone
     next?: { label: string; go: () => void }
     note?: string
     extra?: { label: string; go: () => void }
@@ -367,6 +368,7 @@
         answered: result.answered,
         streakStarted: !before,
         level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
+        unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), node.id) ?? undefined) : undefined,
         next: after ? { label: nextStepLabel(after), go: () => go(stepPath(after), { replace: true }) } : undefined,
         note: helped.length ? `${helped.length === 1 ? 'Eine Worthilfe zählt' : `${helped.length} Worthilfen zählen`} als Fehler.` : undefined,
         extra: { label: 'Text mit Übersetzung lesen', go: review },

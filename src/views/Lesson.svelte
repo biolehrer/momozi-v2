@@ -44,7 +44,7 @@
   import { missedWords, showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
-  import { levelSummaries, nextLesson, partsDone, stepStates } from '../lib/progress'
+  import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishNode, finishPlacement, finishReview, jumpTo, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom } from '../lib/rng'
   import { pauseSpeaking, speakingNow } from '../lib/speak.svelte'
@@ -100,6 +100,7 @@
     streakStarted: boolean
     level?: { level: number; xp: number; maxXp: number; done: number; lessons: number }
     parts?: { done: number; total: number }
+    unit?: UnitDone
     next?: { label: string; go: () => void }
   } | null>(null)
   /** Ende des Einstufungstests: Ergebnis und Wahl, wohin es geht */
@@ -279,6 +280,7 @@
           streakStarted: !before,
           level: levelSummaries(data.path, progress.lessons, [lesson.level], data.nodes)[0],
           parts: res.total > 1 ? { done: res.done, total: res.total } : undefined,
+          unit: res.fresh && res.complete ? (unitJustDone(data.steps, doneLessons(), lesson.id) ?? undefined) : undefined,
           next: !res.complete
             ? { label: `Teil ${res.done + 1} starten`, go: () => go(`/lektion?id=${id}&teil=${res.done + 1}`, { replace: true }) }
             : nextStep(lesson.id),
@@ -292,6 +294,7 @@
           answered: r.answered,
           streakStarted: !before,
           level: levelSummaries(data.path, progress.lessons, [training.level], data.nodes)[0],
+          unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), training.id) ?? undefined) : undefined,
           next: nextStep(training.id),
         }
       } else if (isPlacement) {
