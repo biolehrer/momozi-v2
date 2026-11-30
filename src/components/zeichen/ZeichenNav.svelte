@@ -1,10 +1,12 @@
 <script lang="ts">
   // Kopfzeile im Bereich „Zeichen üben“: Zurück zu „Üben“, die Reiter als schlichte Schrift mit einem kleinen Punkt
   // dazwischen (Zeichnen · Decks), rechts die Lupe für die Wortsuche (#/zeichen/woerter) und das Zahnrad für die
-  // Einstellungen der Übung (neue Wörter am Tag, Abfragearten). Die Tab-Leiste unten bleibt sichtbar. Ein Wechsel
-  // zwischen Reitern und Suche ersetzt den Eintrag im Verlauf, damit „Zurück“ direkt zu „Üben“ führt.
+  // Einstellungen der Übung (neue Wörter am Tag, Abfragearten). Nach der Lupe hat das Suchfeld gleich den Fokus. Die
+  // Tab-Leiste unten bleibt sichtbar. Ein Wechsel zwischen Reitern und Suche ersetzt den Eintrag im Verlauf, damit
+  // „Zurück“ direkt zu „Üben“ führt.
   import Icon from '../Icon.svelte'
   import Popup from '../Popup.svelte'
+  import { holdFocus } from '../../lib/focus-bridge'
   import { back, go, route } from '../../lib/router.svelte'
   import { switchTab } from '../../lib/zeichen/slide'
   import { setNewPerDay, setQuizType, zeichen } from '../../lib/zeichen/state.svelte'
@@ -22,8 +24,11 @@
   /** Reiter wie ein Folienwechsel (lib/zeichen/slide.ts), die Suche gewöhnlich */
   function open(path: string) {
     if (route.path === path) return
-    if (path === SEARCH) go(path, { replace: true })
-    else switchTab(path, route.path)
+    if (path === SEARCH) {
+      // das Suchfeld bekommt gleich den Fokus, am Handy mit Tastatur (lib/focus-bridge.ts)
+      holdFocus()
+      go(path, { replace: true })
+    } else switchTab(path, route.path)
   }
 
   async function toggleType(t: QuizType, input: HTMLInputElement) {
