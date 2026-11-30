@@ -31,8 +31,9 @@ export function meaningTerms(m: string): Set<string> {
 }
 
 /**
- * Erste Bedeutung für knappe Anzeigen (Paare finden): "gut; schön; in Ordnung" → "gut". Eindeutig bleibt sie, weil
- * Paare nur aus Wörtern ohne gemeinsame Bedeutung entstehen (sameMeaning).
+ * Erste Bedeutung für knappe Anzeigen (Paare finden, Antworten bei „Was bedeutet das?“): "gut; schön; in Ordnung" →
+ * "gut". Eindeutig bleibt sie, weil Paare und Antworten nur aus Wörtern ohne gemeinsame Bedeutung entstehen
+ * (sameMeaning).
  */
 export function shortMeaning(m: string): string {
   return m.split(';')[0].trim() || m.trim()
@@ -364,7 +365,11 @@ export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, w
   return shuffle([...pieces, ...distractors], rng)
 }
 
-/** Antwortmöglichkeiten für „Übersetzung wählen“: der Satz und bis zu n − 1 andere mit anders lautender Übersetzung */
+/**
+ * Antwortmöglichkeiten für „Übersetzung wählen“: der Satz und bis zu n − 1 andere mit anders lautender Übersetzung.
+ * Übersetzungen, die sich nur im Hinweis in Klammern unterscheiden („Guten Tag! (höflich)“ und „Guten Tag! (zur
+ * Lehrkraft)“), gelten als gleich: Beim Hören ließe sich zwischen ihnen nur raten.
+ */
 export function translationOptions(
   target: Sentence,
   pool: readonly string[],
@@ -372,7 +377,7 @@ export function translationOptions(
   n: number,
   rng: Rng,
 ): string[] {
-  const seen = new Set([normDe(target.de)])
+  const seen = new Set([coreDe(target.de)])
   const out: string[] = []
   const candidates = pool.filter((id) => id !== target.id)
   const head = shuffle(candidates.slice(0, Math.max(8, n * 3)), rng)
@@ -380,7 +385,7 @@ export function translationOptions(
     if (out.length >= n - 1) break
     const s = sentence(id)
     if (!s) continue
-    const d = normDe(s.de)
+    const d = coreDe(s.de)
     if (seen.has(d)) continue
     seen.add(d)
     out.push(id)
