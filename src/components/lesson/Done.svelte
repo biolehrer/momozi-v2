@@ -1,12 +1,17 @@
 <script lang="ts">
   // Abschluss eines Lektionsteils oder einer Wiederholung: Siegel, XP, geschaffte Teile der Lektion, Trefferquote,
   // Tagesserie, Stand der HSK-Stufe. Nach dem Siegel hüpft Momo klein daneben und freut sich mit (ohne Sprechblase; bei
-  // „Bewegung reduzieren“ sitzt er gleich da). Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
+  // „Bewegung reduzieren“ sitzt er gleich da).
+  // Ist damit eine ganze Einheit geschafft (unit, lib/progress.ts: unitJustDone), kommt einmal ein eigener Abschluss: das
+  // Siegel in der Farbe der Einheit mit ihrem Symbol, „Einheit N geschafft!“ mit ihrem Titel und ein kurzer Regen aus
+  // Papierschnipseln (das einzige Konfetti der App neben dem Ende einer Stufe; ohne Bewegung gar keins). Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
   // der Weg zum Nachlesen mit Übersetzung (extra).
   import CountUp from '../CountUp.svelte'
   import Icon from '../Icon.svelte'
   import Momo from '../momo/Momo.svelte'
   import RollNumber from '../RollNumber.svelte'
+  import { isIconName } from '../../lib/icons'
+  import type { UnitDone } from '../../lib/progress'
   import { streak, streakStep } from '../../lib/streak.svelte'
 
   let {
@@ -21,6 +26,7 @@
     next,
     note,
     extra,
+    unit,
   }: {
     title: string
     xp: number
@@ -37,7 +43,16 @@
     note?: string
     /** weiterer Knopf unter der Trefferquote */
     extra?: { label: string; go: () => void }
+    /** damit ist diese Einheit ganz geschafft: eigener Abschluss */
+    unit?: UnitDone
   } = $props()
+
+  /** Papierschnipsel beim Abschluss einer Einheit: fächern vom Siegel nach oben aus und fallen dann (feste Werte) */
+  const CONFETTI = Array.from({ length: 18 }, (_, i) => {
+    const a = ((-165 + (150 * i) / 17) * Math.PI) / 180
+    const r = 92 + ((i * 37) % 64)
+    return { x: Math.round(Math.cos(a) * r), y: Math.round(Math.sin(a) * r), rot: ((i * 67) % 360) - 180, delay: 0.32 + (i % 5) * 0.03, k: i % 4 }
+  })
 
   /**
    * Knöpfe unten: Gibt es einen nächsten Schritt (nächster Teil, nächste Lektion, Geschichte …), ist er der
@@ -61,10 +76,22 @@
 
 <div class="done">
   <div class="seal-row" aria-hidden="true">
-    <div class="seal"><span lang="zh-Hans">好</span></div>
+    {#if unit}
+      <span class="confetti">
+        {#each CONFETTI as c, i (i)}<i class="c{c.k}" style:--x="{c.x}px" style:--y="{c.y}px" style:--r="{c.rot}deg" style:--cd="{c.delay}s"></i>{/each}
+      </span>
+    {/if}
+    <div class="seal" class:unit-seal={!!unit}>
+      {#if unit && isIconName(unit.icon)}<Icon name={unit.icon} size={62} stroke={2} />{:else}<span lang="zh-Hans">好</span>{/if}
+    </div>
     <span class="momo-hop"><Momo pose="freut" size={76} /></span>
   </div>
-  <h1 class="rise" style="--d: 0.25s">{title}</h1>
+  {#if unit}
+    <h1 class="rise" style="--d: 0.25s">Einheit {unit.number} geschafft!</h1>
+    <p class="unit-title rise" style="--d: 0.3s">{unit.title}</p>
+  {:else}
+    <h1 class="rise" style="--d: 0.25s">{title}</h1>
+  {/if}
   {#if parts}
     <div class="parts rise" style="--d: 0.3s" role="img" aria-label="{parts.done} von {parts.total} Teilen der Lektion geschafft">
       {#each Array.from({ length: parts.total }, (_, i) => i) as i (i)}<span class:on={i < parts.done}></span>{/each}
@@ -139,6 +166,64 @@
     bottom: -16px;
     transform-origin: 50% 100%;
     animation: hop 0.75s 0.4s cubic-bezier(0.3, 0.7, 0.4, 1) both;
+  }
+  /* Abschluss einer Einheit: Siegel in ihrer Farbe mit ihrem Symbol */
+  .seal.unit-seal {
+    background: var(--u, var(--seal));
+    color: var(--unit-ink, var(--seal-ink));
+    box-shadow:
+      inset 0 0 0 5px rgb(255 255 255 / 0.2),
+      0 10px 30px color-mix(in srgb, var(--u, var(--seal)) 35%, transparent);
+  }
+  .unit-title {
+    margin: -8px 0 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .confetti {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+  }
+  /* ohne Bewegung unsichtbar: nur die Animation zeigt die Schnipsel */
+  .confetti i {
+    position: absolute;
+    left: -4px;
+    top: -6px;
+    width: 8px;
+    height: 12px;
+    border-radius: 2px;
+    opacity: 0;
+    animation: confetti 1.5s var(--cd, 0.3s) cubic-bezier(0.2, 0.7, 0.4, 1) both;
+  }
+  .confetti .c0 {
+    background: var(--u, var(--seal));
+  }
+  .confetti .c1 {
+    background: var(--seal);
+  }
+  .confetti .c2 {
+    background: var(--hint);
+  }
+  .confetti .c3 {
+    background: var(--u-soft, var(--surface-2));
+  }
+  @keyframes confetti {
+    0% {
+      opacity: 1;
+      transform: translate(0, 0) rotate(0) scale(0.5);
+    }
+    45% {
+      opacity: 1;
+      transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: translate(calc(var(--x) * 1.15), calc(var(--y) + 90px)) rotate(calc(var(--r) * 2)) scale(0.9);
+    }
   }
   .seal span {
     font-family: var(--font-zh);

@@ -20,8 +20,8 @@
   import { unitHue } from '../../lib/colors'
   import { lessonRange, nextStepLabel, stepAfter, stepPath } from '../../lib/content'
   import { course } from '../../lib/course.svelte'
-  import { levelSummaries } from '../../lib/progress'
-  import { finishNode, progress } from '../../lib/progress.svelte'
+  import { levelSummaries, unitJustDone } from '../../lib/progress'
+  import { doneLessons, finishNode, progress } from '../../lib/progress.svelte'
   import { back, go, route } from '../../lib/router.svelte'
   import { refreshStreak, streak } from '../../lib/streak.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
@@ -161,6 +161,7 @@
         answered,
         streakStarted: !todayBefore,
         level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
+        unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), node.id) ?? undefined) : undefined,
         next: next ? { label: nextStepLabel(next), go: () => go(stepPath(next), { replace: true }) } : undefined,
         note: 'Alle Zeichen deiner Lektionen übst du unter „Üben“ in „Zeichen üben“.',
         extra: { label: 'Zu „Zeichen üben“', go: () => go('/zeichen', { replace: true }) },
