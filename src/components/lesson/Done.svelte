@@ -1,9 +1,11 @@
 <script lang="ts">
   // Abschluss eines Lektionsteils oder einer Wiederholung: Siegel, XP, geschaffte Teile der Lektion, Trefferquote,
-  // Tagesserie, Stand der HSK-Stufe. Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
+  // Tagesserie, Stand der HSK-Stufe. Nach dem Siegel hüpft Momo klein daneben und freut sich mit (ohne Sprechblase; bei
+  // „Bewegung reduzieren“ sitzt er gleich da). Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
   // der Weg zum Nachlesen mit Übersetzung (extra).
   import CountUp from '../CountUp.svelte'
   import Icon from '../Icon.svelte'
+  import Momo from '../momo/Momo.svelte'
   import RollNumber from '../RollNumber.svelte'
   import { streak, streakStep } from '../../lib/streak.svelte'
 
@@ -58,7 +60,10 @@
 <svelte:window {onkeydown} />
 
 <div class="done">
-  <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
+  <div class="seal-row" aria-hidden="true">
+    <div class="seal"><span lang="zh-Hans">好</span></div>
+    <span class="momo-hop"><Momo pose="freut" size={76} /></span>
+  </div>
   <h1 class="rise" style="--d: 0.25s">{title}</h1>
   {#if parts}
     <div class="parts rise" style="--d: 0.3s" role="img" aria-label="{parts.done} von {parts.total} Teilen der Lektion geschafft">
@@ -123,6 +128,17 @@
       0 10px 30px rgb(184 67 44 / 0.3);
     transform: rotate(-4deg);
     animation: stamp 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
+  }
+  .seal-row {
+    position: relative;
+  }
+  /* Momo sitzt rechts unten am Siegel und hüpft nach dem Stempeln herein */
+  .momo-hop {
+    position: absolute;
+    left: calc(100% - 20px);
+    bottom: -16px;
+    transform-origin: 50% 100%;
+    animation: hop 0.75s 0.4s cubic-bezier(0.3, 0.7, 0.4, 1) both;
   }
   .seal span {
     font-family: var(--font-zh);
@@ -211,6 +227,22 @@
     70% {
       opacity: 1;
       transform: scale(0.94) rotate(-3deg);
+    }
+  }
+  @keyframes hop {
+    from {
+      opacity: 0;
+      transform: translate(-14px, 26px) scale(0.7);
+    }
+    45% {
+      opacity: 1;
+      transform: translate(0, -12px) scale(1.02);
+    }
+    72% {
+      transform: translate(0, 0) scale(1.06, 0.92);
+    }
+    86% {
+      transform: translate(0, -2px) scale(0.98, 1.03);
     }
   }
   @keyframes rise {
