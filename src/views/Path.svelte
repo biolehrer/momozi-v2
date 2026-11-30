@@ -320,9 +320,8 @@
       if (over > 0 && over < h) window.scrollBy(0, over <= h / 2 ? over : over - h)
     })
     // Beim allerersten Öffnen stellt Momo sich kurz vor (keine Einführungstour), damit er nicht überraschend mitten in
-    // Lektion 1 auftaucht: Neue schauen sich die Karte „Neu im Chinesischen?“ an (bleibt scharf), alle anderen fangen
-    // gleich an oder springen weiter
-    const greet = data.tones && beginner && greetDue(new Set(momo.seen)) ? queueMomo(['hallo'], { spot: () => document.querySelector('.tones-hint') }) : () => {}
+    // Lektion 1 auftaucht; scharf bleibt nur die Wahl der HSK-Stufe oben (für alle, die schon etwas können)
+    const greet = beginner && greetDue(new Set(momo.seen)) ? queueMomo(['hallo'], { spot: () => document.querySelector('.level-pill') }) : () => {}
     return () => {
       cancelAnimationFrame(frame)
       greet()
@@ -335,7 +334,7 @@
 <Header title="Lernen">
   {#snippet actions()}
     <div class="status">
-      <button class="pill" aria-haspopup="dialog" aria-label="HSK {shown}, Stufe wählen" onclick={() => (picker = true)}>
+      <button class="pill level-pill" aria-haspopup="dialog" aria-label="HSK {shown}, Stufe wählen" onclick={() => (picker = true)}>
         HSK {shown}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span>
       </button>
       <button
