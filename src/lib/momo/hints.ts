@@ -1,8 +1,8 @@
 // Momos Hinweise: wann welcher dran ist (Texte: content/momo.json, Prüfung: scripts/content/momo-rules.ts, Anzeige:
 // components/momo/MomoLayer.svelte, Zustand: lib/momo/momo.svelte.ts). Momo kommt nur, wenn etwas zum ersten Mal
 // drankommt, und zeigt jeden Hinweis einmal:
-//   hallo         allererstes Öffnen, oben im Lernpfad (greetDue): Momo stellt sich kurz vor und winkt, die Karte
-//                 „Neu im Chinesischen?“ bleibt scharf; sonst geht es gleich mit Lektion 1 los. Keine Einführungstour.
+//   hallo         allererstes Öffnen, oben im Lernpfad (greetDue): Momo stellt sich kurz vor und winkt, die Wahl der
+//                 HSK-Stufe oben bleibt scharf (für alle, die schon etwas können). Keine Einführungstour.
 //   grammatik     erste Grammatikkarte (keine Kultur-Karte)
 //   lena          Lena wird zum ersten Mal vorgestellt (Wort `word` des Hinweises); ihre Karte bleibt scharf
 //   lesen         erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf

@@ -3,13 +3,13 @@
   "hints": [
     {
       "id": "hallo",
-      "where": "Allererstes Öffnen der App, oben im Lernpfad, solange Momo noch keinen Hinweis gezeigt hat. Er stellt sich vor und winkt; die Karte „Neu im Chinesischen?“ bleibt scharf. Keine Einführungstour.",
+      "where": "Allererstes Öffnen der App, oben im Lernpfad, solange Momo noch keinen Hinweis gezeigt hat. Er stellt sich kurz vor und winkt; die Wahl der HSK-Stufe oben bleibt scharf. Keine Einführungstour.",
       "pose": "erklaert",
       "wave": true,
       "pages": [
         {
           "title": "Hallo, ich bin Momo!",
-          "text": "Ich melde mich nur, wenn etwas zum ersten Mal drankommt. Neu im Chinesischen? Dann schau dir zuerst das hier an, sonst fang gleich mit Lektion 1 an. Kannst du schon etwas, dann spring weiter, wo im Weg „Springen“ steht."
+          "text": "Ich melde mich nur, wenn etwas zum ersten Mal drankommt. Kannst du schon etwas Chinesisch? Hier oben wechselst du die HSK-Stufe."
         }
       ]
     },
