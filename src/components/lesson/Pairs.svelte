@@ -9,6 +9,7 @@
   import { playKey } from '../../lib/audio.svelte'
   import { tapSounds } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
+  import { haptic } from '../../lib/haptics'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { wordItem } from '../../lib/memory'
   import { shortMeaning } from '../../lib/lesson/distractors'
@@ -44,10 +45,12 @@
     const [l, r] = [selL, selR]
     selL = selR = null
     if (l === r) {
+      haptic('good')
       matched = [...matched, l]
       justMatched = l
       if (matched.length === ex.keys.length) setTimeout(() => onresult(mistakes.size === 0, [...mistakes].map(wordItem)), 300)
     } else {
+      haptic('bad')
       mistakes.add(l)
       mistakes.add(r)
       onmistake?.([l, r].map(wordItem))
@@ -59,11 +62,13 @@
     if (matched.includes(k)) return
     selL = selL === k ? null : k
     if (selL && tapSounds()) playKey(k)
+    if (!(selL && selR)) haptic('tap')
     check()
   }
   function pickRight(k: string) {
     if (matched.includes(k)) return
     selR = selR === k ? null : k
+    if (!(selL && selR)) haptic('tap')
     check()
   }
 </script>

@@ -12,9 +12,11 @@
   // eines Wortes deckt erst sein fehlendes Pinyin auf, dann seine Bedeutung, gesammelt unter dem Text (wordTap).
   // Bedeutungen gibt es höchstens drei je Text (WORD_HELPS, Zähler über dem Text); jede zählt als Fehler und bringt ihr
   // Wort als nicht gewusst in die Lernkartei (readingResult), ebenso die Wörter verfehlter Lücken und falsch
-  // zugeordneter Paare. Weiter geht es, wenn die Aufgabe gelöst ist; ausgewertet wird der erste Versuch. Am Ende XP wie
-  // für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung nachlesen (Antippen
-  // einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts kommen erst mit ihrer Aufnahme.
+  // zugeordneter Paare. Weiter geht es, wenn die Aufgabe gelöst ist; ausgewertet wird der erste Versuch. Die Rückmeldung
+  // kommt wie in den Lektionen als Fenster von unten (FeedbackSheet), nach einer falschen Antwort mit „Zurück zum Text“.
+  // Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung
+  // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts kommen erst
+  // mit ihrer Aufnahme.
   import { tick } from 'svelte'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
@@ -23,10 +25,13 @@
   import Pinyin from '../components/Pinyin.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import Done from '../components/lesson/Done.svelte'
+  import FeedbackSheet from '../components/FeedbackSheet.svelte'
+  import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
+  import { haptic } from '../lib/haptics'
   import { momoWants, queueMomo } from '../lib/momo/momo.svelte'
   import { showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
@@ -216,6 +221,7 @@
     const t = tasks[current]
     const a = answers[current]
     if (!t || t.type || a.solved || a.wrong.includes(o)) return
+    haptic(o === t.answer ? 'good' : 'bad')
     if (o !== t.answer) a.wrong.push(o)
     else solve()
   }
@@ -225,6 +231,7 @@
     const g = gaps[current]
     const a = answers[current]
     if (!g || a.solved || a.wrongKeys.includes(k)) return
+    haptic(k === g.right ? 'good' : 'bad')
     if (k === g.right) return solve()
     if (!a.wrongKeys.length) missedItems.push(wordItem(g.right))
     a.wrongKeys.push(k)
@@ -236,8 +243,10 @@
     const a = answers[current]
     if (t?.type !== 'order' || a.solved || a.shake) return
     a.picked = orderPick(a.picked, lineId)
-    if (a.picked.length < t.lines.length) return
-    if (a.picked.every((x, i) => x === t.lines[i])) return solve()
+    if (a.picked.length < t.lines.length) return haptic('tap')
+    const right = a.picked.every((x, i) => x === t.lines[i])
+    haptic(right ? 'good' : 'bad')
+    if (right) return solve()
     a.missed = true
     a.shake = true
     setTimeout(() => {
@@ -310,6 +319,13 @@
   }
 
   const asking = $derived(view === 'question' && current >= 0 && current < tasks.length)
+  /** die Aufgabe, bei der man ist, gerade falsch beantwortet (bis zum nächsten Versuch; Reihenfolge: nach dem Wackeln) */
+  const wrongNow = $derived.by(() => {
+    if (!asking) return false
+    const a = answers[current]
+    if (a.solved) return false
+    return !!(a.wrong.length || a.wrongKeys.length || (tasks[current].type === 'order' && a.missed && (a.shake || !a.picked.length)))
+  })
   const share = $derived(readingShare(current >= 0, solved, tasks.length))
 
   function onkeydown(e: KeyboardEvent) {
@@ -368,7 +384,7 @@
     {/if}
   </div>
 
-  <div class="body" class:docked={!!text && (!finished || reviewing) && !error}>
+  <div class="body" class:docked={!!text && (!finished || reviewing) && !error} class:sheet={wrongNow}>
     {#if error}
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
     {:else if finished && !reviewing}
@@ -393,11 +409,13 @@
                   class:good={a.solved && o === t.answer}
                   class:bad={a.wrong.includes(o)}
                   class:dim={a.solved && o !== t.answer && !a.wrong.includes(o)}
+                  class:picked={a.solved && o === t.answer}
                   disabled={a.solved || a.wrong.includes(o)}
                   onclick={() => choose(o)}
                 >
                   {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
-                  {t.options[o]}
+                  <span>{t.options[o]}</span>
+                  <OptionMark mark={a.solved && o === t.answer ? 'good' : a.wrong.includes(o) ? 'bad' : null} />
                 </button>
               {/each}
             </div>
@@ -421,6 +439,7 @@
                     class:good={a.solved && k === g.right}
                     class:bad={a.wrongKeys.includes(k)}
                     class:dim={a.solved && k !== g.right && !a.wrongKeys.includes(k)}
+                    class:picked={a.solved && k === g.right}
                     disabled={a.solved || a.wrongKeys.includes(k)}
                     onclick={() => chooseGap(k)}
                   >
@@ -430,6 +449,7 @@
                       {#if showsPinyin(pinyin, g.right) || a.solved}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
                       <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
                     {:else}{k}{/if}
+                    <OptionMark mark={a.solved && k === g.right ? 'good' : a.wrongKeys.includes(k) ? 'bad' : null} />
                   </button>
                 {/each}
               </div>
@@ -475,11 +495,6 @@
                 <Pairs ex={{ kind: 'pairs', keys: t.words }} {pinyin} onresult={() => solve()} onmistake={pairsMistake} />
               </div>
             {/if}
-          {/if}
-          {#if a.solved}
-            <p class="q-result good" role="status"><Icon name="check" size={18} stroke={3} />Richtig!</p>
-          {:else if a.wrong.length || a.wrongKeys.length || (t.type === 'order' && a.missed && (a.shake || !a.picked.length))}
-            <p class="q-result bad" role="status">Nicht ganz. Schau im Text nach und versuch es noch einmal.</p>
           {/if}
         </section>
       {/key}
@@ -587,8 +602,19 @@
   </div>
 </div>
 
-<!-- Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
-{#if text && node && (!finished || reviewing) && !error}
+<!-- Rückmeldung zur Aufgabe als Fenster von unten wie in den Lektionen (components/FeedbackSheet.svelte): gelöst mit
+     „Weiter“, nach einer falschen Antwort mit dem Weg zurück zum Text (man versucht es danach noch einmal) -->
+{#if asking && answers[current].solved}
+  <FeedbackSheet tone="good" title="Richtig!" label={current + 1 < tasks.length ? 'Weiter' : 'Fertig'} busy={saving} onnext={next} />
+{:else if asking && wrongNow}
+  <FeedbackSheet tone="bad" title="Nicht ganz.">
+    <p class="fb-text">Schau im Text nach und versuch es noch einmal.</p>
+    {#snippet actions()}
+      <button class="btn block to-text" onclick={showText}><Icon name={chat ? 'chat' : 'book'} size={20} />Zurück zum Text</button>
+    {/snippet}
+  </FeedbackSheet>
+<!-- sonst: Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
+{:else if text && node && (!finished || reviewing) && !error}
   <div class="dock bottom">
     <div class="dock-inner">
       {#if reviewing}
@@ -599,10 +625,6 @@
         <button class="btn primary" disabled={saving} onclick={toQuestions}>
           {!tasks.length ? 'Fertig' : current < 0 ? `Weiter zu den ${tasksName}` : `Zurück zu ${taskName} ${current + 1}`}
           <kbd class="key">↵</kbd>
-        </button>
-      {:else if answers[current].solved}
-        <button class="btn good" disabled={saving} onclick={next}>
-          {current + 1 < tasks.length ? 'Weiter' : 'Fertig'} <kbd class="key">↵</kbd>
         </button>
       {:else}
         <button class="btn to-text" onclick={showText}><Icon name={chat ? 'chat' : 'book'} size={20} />Zurück zum Text</button>
@@ -663,6 +685,13 @@
   /* Platz für den Knopf unten, damit er nichts verdeckt */
   .body.docked {
     padding-bottom: calc(112px + var(--safe-bottom));
+  }
+  /* Rückmeldung nach einer falschen Antwort: höher als der Knopf, die Antworten bleiben darüber erreichbar */
+  .body.sheet {
+    padding-bottom: calc(190px + var(--safe-bottom));
+  }
+  .fb-text {
+    margin: 0;
   }
   .empty {
     padding-top: 20vh;
@@ -1026,19 +1055,6 @@
   /* Wortpaare: die Überschrift steht schon über der Aufgabe */
   .pairs-task :global(.ex-label) {
     display: none;
-  }
-  .q-result {
-    margin: 0;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    font-weight: 650;
-  }
-  .q-result.good {
-    color: var(--good);
-  }
-  .q-result.bad {
-    color: var(--bad);
   }
   .to-text {
     display: inline-flex;

@@ -10,7 +10,9 @@
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
+  import OptionMark from './OptionMark.svelte'
   import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
+  import { haptic } from '../../lib/haptics'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import type { ExamAnswer } from '../../lib/exam'
@@ -56,11 +58,13 @@
   function choose(k: string) {
     if (onpick) {
       chosen = k
+      haptic('tap')
       onpick({ correct: k === ex.key, given: data.words.get(k)!.s, choice: ex.options.indexOf(k) })
       return
     }
     if (chosen) return
     chosen = k
+    haptic(k === ex.key ? 'good' : 'bad')
     onresult?.(k === ex.key)
   }
 
@@ -102,6 +106,7 @@
         class:good={solved && k === ex.key}
         class:bad={solved && chosen === k && k !== ex.key}
         class:dim={solved && k !== ex.key && chosen !== k}
+        class:picked={solved && chosen === k}
         disabled={solved}
         aria-pressed={onpick ? chosen === k : undefined}
         onclick={() => choose(k)}
@@ -113,6 +118,7 @@
         {:else}
           <span>{o.m}</span>
         {/if}
+        <OptionMark mark={!solved ? null : k === ex.key ? 'good' : chosen === k ? 'bad' : null} />
       </button>
     {/each}
   </div>

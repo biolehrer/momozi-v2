@@ -5,6 +5,7 @@
   import Momo from '../components/momo/Momo.svelte'
   import TextSizeSetting from '../components/TextSizeSetting.svelte'
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
+  import { canVibrate } from '../lib/haptics'
   import { measureStorage } from '../lib/offline.svelte'
   import type { PinyinMode } from '../lib/pinyin-mode'
   import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
@@ -17,6 +18,9 @@
 
   /** Stand der App in Ortszeit, etwa „29.11.2026, 11:47“ */
   const built = new Date(__BUILD_TIME__).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })
+
+  /** Vibration gibt es nur, wo der Browser sie kennt (Android); sonst steht der Schalter ausgegraut mit Grund da */
+  const vibrates = canVibrate()
 
   const themes: { id: Theme; label: string }[] = [
     { id: 'auto', label: 'Automatisch' },
@@ -93,6 +97,28 @@
       checked={app.settings.autoplay}
       onchange={async (e) => {
         app.settings.autoplay = e.currentTarget.checked
+        await saveSettings()
+      }}
+    />
+  </label>
+
+  <p class="section-title">Rückmeldung</p>
+  <label class="card row">
+    <span class="spacer">
+      <span>Vibration</span>
+      <span class="muted small block"
+        >{vibrates
+          ? 'Kurzes Vibrieren bei richtigen und falschen Antworten und beim Antippen von Bausteinen.'
+          : 'Auf diesem Gerät nicht möglich. Web-Apps dürfen nur auf Android-Handys vibrieren, nicht auf iPhone und iPad.'}</span
+      >
+    </span>
+    <input
+      type="checkbox"
+      class="switch"
+      disabled={!vibrates}
+      checked={vibrates && app.settings.haptics}
+      onchange={async (e) => {
+        app.settings.haptics = e.currentTarget.checked
         await saveSettings()
       }}
     />

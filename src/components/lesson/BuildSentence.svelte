@@ -17,6 +17,7 @@
   import { audio, playKey, playSentence } from '../../lib/audio.svelte'
   import { autoplayOn, tapSounds } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
+  import { haptic } from '../../lib/haptics'
   import type { ExamAnswer } from '../../lib/exam'
   import { addressCheck, answerLayout, checkBuild, differingParts, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
@@ -61,6 +62,7 @@
 
   function tap(id: number) {
     if (checked !== null) return
+    haptic('tap')
     if (chosen.includes(id)) chosen = chosen.filter((x) => x !== id)
     else {
       chosen = [...chosen, id]
@@ -85,6 +87,7 @@
     const words = chosen.map((id) => tiles[id].w)
     const res = checkBuild(s, words, isAddress)
     checked = res !== false
+    haptic(checked ? 'good' : 'bad')
     if (res === 'alt' || res === 'anrede') {
       const diff = differingParts(s, words, res, isAddress)
       marked = diff.answer
