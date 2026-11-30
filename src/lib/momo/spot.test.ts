@@ -14,6 +14,10 @@ describe('spotRect', () => {
     expect(spotRect({ left: 20, top: 900, width: 200, height: 50 }, 390, 844)).toBeNull()
     expect(spotRect({ left: 20, top: -200, width: 200, height: 50 }, 390, 844)).toBeNull()
   })
+
+  it('gibt nichts zurück für ein Element ohne eigene Fläche (display: contents)', () => {
+    expect(spotRect({ left: 0, top: 0, width: 0, height: 0 }, 390, 844)).toBeNull()
+  })
 })
 
 describe('holeClip', () => {

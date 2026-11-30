@@ -5,6 +5,7 @@
   import Hanzi from '../../components/Hanzi.svelte'
   import Header from '../../components/Header.svelte'
   import Icon from '../../components/Icon.svelte'
+  import KeyboardSheet from '../../components/KeyboardSheet.svelte'
   import Pinyin from '../../components/Pinyin.svelte'
   import Popup from '../../components/Popup.svelte'
   import { searchKey } from '../../lib/pinyin'
@@ -105,19 +106,6 @@
   {#if !exists}
     <p>Dieses Deck gibt es nicht (mehr).</p>
   {:else}
-    {#if renaming}
-      <form class="card stack fade-in rename" onsubmit={rename}>
-        <div class="field">
-          <label for="rename">Neuer Name</label>
-          <!-- svelte-ignore a11y_autofocus -->
-          <input id="rename" class="input" bind:value={newName} maxlength="60" autofocus />
-        </div>
-        <div class="row">
-          <button type="button" class="btn" onclick={() => (renaming = false)}>Abbrechen</button>
-          <button type="submit" class="btn primary spacer" disabled={!newName.trim()}>Speichern</button>
-        </div>
-      </form>
-    {/if}
 
     <div class="card stack">
       {#if id === LESSONS}
@@ -211,6 +199,23 @@
   </div>
 {/if}
 
+{#if renaming && custom}
+  <!-- am Handy und iPad über der Tastatur, am Computer mittig (KeyboardSheet) -->
+  <KeyboardSheet label="Deck umbenennen" onclose={() => (renaming = false)}>
+    <form class="stack" onsubmit={rename}>
+      <div class="field">
+        <label for="rename">Neuer Name</label>
+        <!-- svelte-ignore a11y_autofocus -->
+        <input id="rename" class="input" bind:value={newName} maxlength="60" autofocus />
+      </div>
+      <div class="row">
+        <button type="button" class="btn" onclick={() => (renaming = false)}>Abbrechen</button>
+        <button type="submit" class="btn primary spacer" disabled={!newName.trim()}>Speichern</button>
+      </div>
+    </form>
+  </KeyboardSheet>
+{/if}
+
 {#if confirmDelete && custom}
   <Popup title="Deck löschen?" onclose={() => (confirmDelete = false)}>
     <p class="confirm">„{custom.name}“ wird gelöscht. Der Lernstand der Wörter bleibt erhalten.</p>
@@ -222,9 +227,6 @@
 {/if}
 
 <style>
-  .rename {
-    margin-bottom: 12px;
-  }
   .flag-mark {
     color: var(--accent);
     display: inline-flex;

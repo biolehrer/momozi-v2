@@ -8,13 +8,17 @@ export interface Rect {
   h: number
 }
 
-/** Bereich um ein Element (getBoundingClientRect) mit etwas Luft, auf den Bildschirm beschränkt; null, wenn nichts zu sehen ist */
+/**
+ * Bereich um ein Element (getBoundingClientRect) mit etwas Luft, auf den Bildschirm beschränkt; null, wenn nichts zu
+ * sehen ist (auch bei einem Element ohne eigene Fläche, etwa mit display: contents)
+ */
 export function spotRect(
   r: { left: number; top: number; width: number; height: number },
   vw: number,
   vh: number,
   pad = 8,
 ): Rect | null {
+  if (r.width <= 0 || r.height <= 0) return null
   const x = Math.max(0, r.left - pad)
   const y = Math.max(0, r.top - pad)
   const x2 = Math.min(vw, r.left + r.width + pad)

@@ -27,7 +27,7 @@
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import { isFlagged, setMark } from '../../lib/zeichen/marks.svelte'
-  import { requeue } from '../../lib/zeichen/order'
+  import { requeue, requeueNear } from '../../lib/zeichen/order'
   import { preloadWords } from '../../lib/zeichen/speech'
   import {
     buildPathSession,
@@ -170,11 +170,17 @@
     }
   }
 
-  // Erster Zeichen-Knoten geschafft: Momo rät, die Zeichen selbst unter „Zeichen üben“ weiterzuüben (lib/momo/hints.ts).
-  // Nichts bleibt scharf: Seine Sprechblase läge ohnehin über dem Knopf dorthin.
+  // Erster Zeichen-Knoten: Sobald die erste Karte steht, erklärt Momo, wie Schreiben geht und dass man die Zeichen unter
+  // „Zeichen üben“ selbst weiterübt (lib/momo/hints.ts). Das neue Wort oben bleibt scharf (die Zeichenfläche läge zum
+  // größten Teil unter seiner Sprechblase). Tippt man vorher schon, kommt er bei der nächsten Karte; höchstens einmal je
+  // Runde (auch mit „Momo jedes Mal zeigen“).
+  let momoShown = false
   $effect(() => {
-    if (!pathDone || !momoWants('zeichen')) return
-    return queueMomo(['zeichen'])
+    if (!pathMode || !item || momoShown || !momoWants('zeichen')) return
+    return queueMomo(['zeichen'], {
+      spot: () => document.querySelector('.practice .learn .head'),
+      onshow: () => (momoShown = true),
+    })
   })
 
   async function persist() {
@@ -202,8 +208,10 @@
       if (grade === 1) {
         session.stats.again++
         if (!item.repeat) session.stats.missed = (session.stats.missed ?? 0) + 1
-        // später in dieser Runde noch einmal, mit Abstand zu den anderen Karten desselben Worts
-        session.items = requeue($state.snapshot(session.items) as SessionItem[], session.index)
+        // später in dieser Runde noch einmal, mit Abstand zu den anderen Karten desselben Worts; im Lernpfad bleibt die
+        // Reihenfolge der Gruppen dabei, wie sie ist (lib/zeichen/order.ts)
+        const items = $state.snapshot(session.items) as SessionItem[]
+        session.items = pathMode ? requeueNear(items, session.index) : requeue(items, session.index)
       } else {
         session.stats.good++
       }
