@@ -1,16 +1,18 @@
 <script lang="ts">
+  import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Momo from '../components/momo/Momo.svelte'
-  import StorageSetting from '../components/StorageSetting.svelte'
   import TextSizeSetting from '../components/TextSizeSetting.svelte'
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
+  import { measureStorage } from '../lib/offline.svelte'
   import type { PinyinMode } from '../lib/pinyin-mode'
   import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
   import { resetProgress } from '../lib/progress.svelte'
   import { serviceWorkerActive } from '../lib/pwa.svelte'
   import { go } from '../lib/router.svelte'
   import { app, saveSettings } from '../lib/state.svelte'
+  import { formatBytes } from '../lib/storage'
   import type { Settings, Theme } from '../lib/types'
 
   /** Stand der App in Ortszeit, etwa „29.11.2026, 11:47“ */
@@ -51,6 +53,14 @@
     await resetMomo()
     momoReset = true
   }
+
+  /** belegter Platz für den Eintrag „Speicher verwalten“ (Seite views/Storage.svelte) */
+  let used = $state<number | null>(null)
+  onMount(() => {
+    measureStorage()
+      .then((u) => (used = u ? u.audio + u.dict + u.strokes + u.app : null))
+      .catch(() => {})
+  })
 
   /** Lernstand löschen: erst nachfragen (zweiter Tipp), dann löschen */
   let confirmReset = $state(false)
@@ -158,7 +168,16 @@
   </label>
 
   <p class="section-title">Speicher</p>
-  <StorageSetting />
+  <div class="list">
+    <button class="list-item" onclick={() => go('/speicher')}>
+      <span class="spacer">
+        <span class="block">Speicher verwalten</span>
+        <span class="muted small block">Für unterwegs laden, Zwischenspeicher leeren</span>
+      </span>
+      {#if used !== null}<span class="muted small used">{formatBytes(used)}</span>{/if}
+      <Icon name="chevron" size={20} />
+    </button>
+  </div>
 
   <p class="section-title">Lernstand</p>
   <div class="card stack">
@@ -201,6 +220,9 @@
   .momo-face {
     align-self: flex-start;
     margin: -2px 0 -4px -2px;
+  }
+  .used {
+    white-space: nowrap;
   }
   .tone-sample {
     font-size: 1.25em;

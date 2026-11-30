@@ -1,8 +1,8 @@
-// Speicher in den Optionen (components/StorageSetting.svelte): wie viel die App auf dem Gerät belegt und was sich je
-// HSK-Stufe für unterwegs laden lässt. Vor dem Laden schätzt die App die Größe der Aufnahmen aus ihren Dauern im
-// Index der Audiodatenbank: MP3 mit 64 kbit/s sind 8 Bytes je Millisekunde, dazu ein fester Anteil je Datei. Für
-// Wörter gemessen am 30.11.2026 an allen 5174 Wort-Aufnahmen: Größe = 8 · d + 5822 Bytes, ohne Abweichung (`d` zählt
-// die Stille an den Rändern nicht mit). Bei Sätzen ist `d` die Länge der ganzen Datei.
+// Seite „Speicher“ (views/Storage.svelte, Optionen → Speicher verwalten): wie viel die App auf dem Gerät belegt und
+// was sich je HSK-Stufe für unterwegs laden lässt. Vor dem Laden schätzt die App die Größe der Aufnahmen aus ihren
+// Dauern im Index der Audiodatenbank: MP3 mit 64 kbit/s sind 8 Bytes je Millisekunde, dazu ein fester Anteil je Datei.
+// Für Wörter gemessen am 30.11.2026 an allen 5174 Wort-Aufnahmen: Größe = 8 · d + 5822 Bytes, ohne Abweichung (`d`
+// zählt die Stille an den Rändern nicht mit). Bei Sätzen ist `d` die Länge der ganzen Datei.
 // Reine Rechenlogik ohne Svelte-Zustand; Zwischenspeicher und Laden in lib/offline.svelte.ts.
 
 /** Bytes je Millisekunde Ton: MP3 mit 64 kbit/s */
