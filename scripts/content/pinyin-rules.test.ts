@@ -33,28 +33,46 @@ describe('checkPinyin', () => {
     // Anlaut-Etappe: gleicher Auslaut
     expect(problemsAfter((d) => (d.units[0].stages[0].listen[0] = ['bai2', 'pao2'])).join()).toMatch(/denselben Auslaut/)
     // Auslaut-Etappe: gleicher Anlaut
-    expect(problemsAfter((d) => (d.units[1].stages[1].listen[0] = ['mai3', 'bei3'])).join()).toMatch(/denselben Anlaut/)
-    expect(problemsAfter((d) => (d.units[1].stages[1].listen[0] = ['mai3'])).join()).toMatch(/zwei bis vier/)
+    expect(problemsAfter((d) => (d.units[1].stages[0].listen[0] = ['mai3', 'bei3'])).join()).toMatch(/denselben Anlaut/)
+    expect(problemsAfter((d) => (d.units[1].stages[0].listen[0] = ['mai3'])).join()).toMatch(/zwei bis vier/)
   })
 
   it('prüft, dass Beispiele den erklärten Laut enthalten', () => {
     expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].examples = ['pa4'])).join()).toMatch(/enthält den Laut „b“ nicht/)
-    expect(problemsAfter((d) => (d.units[1].stages[1].sounds[1].examples = ['mai3'])).join()).toMatch(/enthält den Laut „ei“ nicht/)
+    const ei = (d: ReturnType<typeof real>) => d.units[1].stages[0].sounds.find((x: { sound: string }) => x.sound === 'ei')
+    expect(problemsAfter((d) => (ei(d).examples = ['mai3'])).join()).toMatch(/enthält den Laut „ei“ nicht/)
   })
 
   it('lässt als falsche Schreibweise keine gültige Silbe zu', () => {
-    const spell = (d: ReturnType<typeof real>) => d.units[2].stages[1].spell
+    const spell = (d: ReturnType<typeof real>) => d.units[2].stages[0].spell
     expect(problemsAfter((d) => (spell(d)[0] = { say: 'ju3', wrong: ['zu3'] })).join()).toMatch(/gültige Silbe/)
     expect(problemsAfter((d) => (spell(d)[0] = { say: 'ju3', wrong: ['jv4'] })).join()).toMatch(/anderen Ton/)
   })
 
   it('verlangt, dass alle Anlaute und Auslaute der Tabelle erklärt werden', () => {
-    expect(problemsAfter((d) => d.units[0].stages.splice(3, 1)).join()).toMatch(/Anlaut „j“ wird in keiner/)
-    expect(problemsAfter((d) => d.units[1].stages[2].sounds.pop()).join()).toMatch(/Auslaut „ong“ wird in keiner/)
+    expect(problemsAfter((d) => d.units[0].stages.splice(1, 1)).join()).toMatch(/Anlaut „j“ wird in keiner/)
+    const dropOng = (d: ReturnType<typeof real>) => {
+      for (const st of d.units[1].stages) st.sounds = st.sounds.filter((x: { sound: string }) => x.sound !== 'ong')
+    }
+    expect(problemsAfter(dropOng).join()).toMatch(/Auslaut „ong“ wird in keiner/)
   })
 
   it('findet doppelte Etappen und unbekannte Felder', () => {
-    expect(problemsAfter((d) => (d.units[0].stages[1].id = 'bpmf')).join()).toMatch(/doppelt/)
+    expect(problemsAfter((d) => (d.units[0].stages[1].id = d.units[0].stages[0].id)).join()).toMatch(/doppelt/)
     expect(problemsAfter((d) => (d.units[0].stages[0].extra = 1)).join()).toMatch(/unbekanntes Feld/)
+  })
+
+  it('hält die Texte knapp, Genaueres steht in more', () => {
+    const long = 'Stimmlos und ohne Luftstoß, für deutsche Ohren zwischen b und p.'
+    expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].text = long)).join()).toMatch(/länger als 45 Zeichen/)
+    expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].more = long))).toEqual([])
+    expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].more = 3)).join()).toMatch(/more ist kein Text/)
+    expect(problemsAfter((d) => (d.units[0].stages[0].goal = `${long} ${long}`)).join()).toMatch(/länger als 90 Zeichen/)
+    expect(problemsAfter((d) => d.intro.push(long, long, long)).join()).toMatch(/intro: zusammen länger/)
+    expect(problemsAfter((d) => d.units[0].stages[0].sounds[0].examples.push('bo1')).join()).toMatch(/mehr als 3 Beispiele/)
+  })
+
+  it('verlangt die Etappe zur Schreibweise ohne Anlaut, auf die die Tabelle verweist', () => {
+    expect(problemsAfter((d) => (d.units[2].stages[0].id = 'anders')).join()).toMatch(/Schreibweise ohne Anlaut/)
   })
 })

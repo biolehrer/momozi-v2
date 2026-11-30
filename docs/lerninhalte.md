@@ -276,21 +276,22 @@ Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/l
 
 ```json
 { "reviewed": { "by": "Claude", "date": "2026-11-30" },
-  "intro": ["Pinyin ist die Lautschrift für Hochchinesisch. …"],
-  "units": [ { "id": "anlaute", "title": "Anlaute", "text": "…", "focus": "initial",
-    "stages": [ { "id": "bpmf", "title": "b p m f", "glyph": "b p", "goal": "…", "intro": "…",
-      "sounds": [ { "sound": "b", "text": "Stimmlos und ohne Hauch …", "examples": ["ba1", "bai2"] } ],
+  "intro": ["Pinyin schreibt Chinesisch mit lateinischen Buchstaben, …"],
+  "units": [ { "id": "anlaute", "title": "Anlaute", "text": "Der Konsonant am Anfang der Silbe.", "focus": "initial",
+    "stages": [ { "id": "b-bis-l", "title": "b p m f d t n l", "glyph": "b p", "goal": "Der Hauch unterscheidet b von p und d von t.",
+      "sounds": [ { "sound": "b", "text": "Ohne Hauch, wie p in „Spiel“", "more": "Stimmlos und ohne Luftstoß, …", "examples": ["ba1", "bai2"] } ],
       "listen": [ ["bai2", "pai2"], ["bao1", "pao1"] ],
       "spell": [ { "say": "ju3", "wrong": ["jv3"] } ] } ] } ] }
 ```
 
 - Silben mit Ton stehen als Schlüssel wie im Abschnitt `syllables` der Audiodatenbank: klein, Tonziffer 1–4, ü als v nur dort, wo die Punkte geschrieben werden (`ba1`, `lv4`, `nve4`, aber `ju3`, `yue4`). Erlaubt sind nur Silben der Silbentabelle (`src/lib/pinyin-table.ts`).
-- `units`: Gruppen von Etappen. `focus` sagt, was sie üben: `initial` (Anlaute), `final` (Auslaute) oder `spelling` (Schreibregeln). Zusammen erklären die Anlaut- und Auslaut-Etappen jeden Anlaut und Auslaut der Tabelle (`-i` darf bei den Schreibregeln stehen).
-- `stages`: `glyph` ist das Kürzel im Knoten (höchstens 5 Zeichen), `goal` ein Satz unter dem Titel, `intro` und `tip` optional. `sounds` sind die Laute oder Regeln mit Aussprachehilfe für Deutschsprachige und Beispielsilben zum Antippen; in Anlaut- und Auslaut-Etappen enthält jedes Beispiel genau diesen Laut.
+- `units`: die Teile des Pfads. `focus` sagt, was sie üben: `initial` (Anlaute), `final` (Auslaute) oder `spelling` (Schreibregeln). Zusammen erklären die Anlaut- und Auslaut-Etappen jeden Anlaut und Auslaut der Tabelle (`-i` darf bei den Schreibregeln stehen). Bei den Schreibregeln steht die Etappe `y-w-ue` (Silben ohne Anlaut); auf sie verweist die Silbentabelle bei yi, wu, yu und Co.
+- `stages`: lieber wenige Etappen mit mehreren Lauten als viele kleine (Wunsch des Nutzers vom 30.11.2026). `glyph` ist das Kürzel im Knoten (höchstens 5 Zeichen), `goal` ein Satz unter dem Titel, `intro` und `tip` optional. `sounds` sind die Laute oder Regeln mit Beispielsilben zum Antippen; in Anlaut- und Auslaut-Etappen enthält jedes Beispiel genau diesen Laut.
+- Wenig Text auf den ersten Blick: `text` ist die kurze Aussprachehilfe für Deutschsprachige, die immer zu sehen ist; `more` (optional) erklärt genauer und erscheint erst auf Antippen. Höchstgrenzen: `text` 45 Zeichen, `goal` 90, `text` eines Teils 60, `intro` zusammen 260, höchstens 3 Beispielsilben je Laut (eine Zeile auf dem Handy).
 - `listen`: Gruppen von zwei bis vier Silben im selben Ton. Eine erklingt, man wählt, welche („Welche Silbe hörst du?“). In Anlaut-Etappen unterscheiden sie sich nur im Anlaut, in Auslaut-Etappen nur im Auslaut.
 - `spell` (optional): „Wie schreibt man, was du hörst?“: `say` erklingt, daneben stehen falsche Schreibweisen im selben Ton, die keine gültigen Silben sind (`jv3` für jǚ).
 
-Eine Etappe zeigt erst ihre Laute, dann eine Runde von höchstens 8 Aufgaben, reihum aus den Gruppen gezogen; nur Silben mit Aufnahme erklingen (`drillItems` in `src/lib/pinyin-course.ts`), jede Etappe braucht dafür mindestens 6 verschiedene. Falsche Antworten kommen am Ende der Runde noch einmal. Die Runde zählt für die Tagesserie, gibt keine XP und hakt die Etappe ab (meta `pinyin` in IndexedDB). Alle Etappen sind offen; die erste noch nicht geschaffte trägt „Als Nächstes“.
+Eine Etappe zeigt erst ihre Laute, dann eine Runde von höchstens 10 Aufgaben, reihum aus den Gruppen gezogen; nur Silben mit Aufnahme erklingen (`drillItems` in `src/lib/pinyin-course.ts`), jede Etappe braucht dafür mindestens 6 verschiedene. Falsche Antworten kommen am Ende der Runde noch einmal. Die Runde zählt für die Tagesserie, gibt keine XP und hakt die Etappe ab (meta `pinyin` in IndexedDB; Einträge zu Etappen, die es nicht mehr gibt, zählen nicht). Alle Etappen sind offen; die erste noch nicht geschaffte trägt „Als Nächstes“. Der Weg zum Bereich „Töne“ steht klein am Ende des Pfads.
 
 Die Silbentabelle (`src/lib/pinyin-table.ts`) leitet sich aus der Silbenliste `src/lib/syllables.ts` ab, ohne die silbischen Nasale (m, n, ng, hm, hng) und ohne lo, yo und cei: 410 Silben, Anlaute als Spalten, Auslaute als Zeilen. Eine Silbe antippen zeigt die vier Töne zum Anhören, je mit einem einsilbigen Wort aus den HSK-Listen als Beispiel, und die Etappen zu Anlaut und Auslaut. Silben ohne Aufnahme stehen blass, einzelne fehlende Töne heißen „Ton kommt noch“.
 

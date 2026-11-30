@@ -4,7 +4,10 @@
 // genau dem, was die Etappe übt: bei den Anlauten nur im Anlaut, bei den Auslauten nur im Auslaut, immer im selben Ton.
 // Falsche Schreibweisen in „Wie schreibt man das?“ dürfen keine gültigen Silben sein, sonst wäre die Antwort nicht
 // eindeutig. Die Laute der Anlaut- und Auslautgruppen decken alle Anlaute und Auslaute der Tabelle ab.
-import { allStages, type PinyinFocus } from '../../src/lib/pinyin-course.ts'
+// Die Texte bleiben knapp (Rückmeldung des Nutzers vom 30.11.2026: auf den ersten Blick zu viel Text): Die
+// Aussprachehilfe, die immer zu sehen ist, hat höchstens MAX_HINT Zeichen, Genaueres steht in `more` und erscheint erst
+// auf Antippen.
+import { allStages, NO_INITIAL_STAGE, type PinyinFocus } from '../../src/lib/pinyin-course.ts'
 import { cellOf, isTableKey, splitSyllableKey, TABLE_FINALS, TABLE_INITIALS } from '../../src/lib/pinyin-table.ts'
 import { SYLLABLES } from '../../src/lib/syllables.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
@@ -12,10 +15,17 @@ import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 const FIELDS = new Set(['reviewed', 'intro', 'units'])
 const UNIT_FIELDS = new Set(['id', 'title', 'text', 'focus', 'stages'])
 const STAGE_FIELDS = new Set(['id', 'title', 'glyph', 'goal', 'intro', 'sounds', 'tip', 'listen', 'spell'])
-const SOUND_FIELDS = new Set(['sound', 'text', 'examples'])
+const SOUND_FIELDS = new Set(['sound', 'text', 'more', 'examples'])
 const FOCUS: readonly PinyinFocus[] = ['initial', 'final', 'spelling']
 /** so lang darf das Kürzel im Knoten sein */
 const MAX_GLYPH = 5
+/** so lang dürfen die Texte sein, die immer zu sehen sind (Zeichen) */
+const MAX_HINT = 45
+const MAX_GOAL = 90
+const MAX_UNIT_TEXT = 60
+const MAX_INTRO = 260
+/** Beispielsilben je Laut: höchstens so viele, damit sie auf dem Handy in eine Zeile passen */
+const MAX_EXAMPLES = 3
 /** so viele verschiedene Silben müssen in einer Etappe erklingen können, damit eine Runde zustande kommt */
 const MIN_SAY = 6
 
@@ -49,11 +59,19 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
   const intro = list('intro', data.intro)
   if (!intro.length) p('intro: fehlt')
   intro.forEach((t, i) => text(`intro[${i}]`, t))
+  const introLength = intro.reduce((n: number, t) => n + (typeof t === 'string' ? t.length : 0), 0)
+  if (introLength > MAX_INTRO) p(`intro: zusammen länger als ${MAX_INTRO} Zeichen`)
+  /** Text, der immer zu sehen ist: höchstens `max` Zeichen */
+  const short = (label: string, v: unknown, max: number) => {
+    if (typeof v === 'string' && v.length > max) p(`${label}: länger als ${max} Zeichen (Genaueres gehört in „more“)`)
+  }
 
   const ids = new Set<string>()
   const covered: Record<'initial' | 'final', Set<string>> = { initial: new Set(), final: new Set() }
   let stageCount = 0
   let itemCount = 0
+  /** Schwerpunkt der Gruppe mit der Etappe NO_INITIAL_STAGE (undefined: fehlt) */
+  let noInitialStage: PinyinFocus | undefined
 
   list('units', data.units).forEach((u, ui) => {
     const ul = `units[${ui}]`
@@ -62,6 +80,7 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
     if (typeof u.id !== 'string' || !/^[a-z0-9-]+$/.test(u.id)) p(`${ul}: id fehlt oder enthält mehr als a–z, 0–9 und -`)
     text(`${ul}.title`, u.title)
     text(`${ul}.text`, u.text)
+    short(`${ul}.text`, u.text, MAX_UNIT_TEXT)
     const focus = u.focus as PinyinFocus
     if (!FOCUS.includes(focus)) p(`${ul}: focus muss initial, final oder spelling sein`)
     const stages = list(`${ul}.stages`, u.stages)
@@ -78,6 +97,8 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
       else ids.add(id)
       const label = typeof id === 'string' ? `Etappe „${id}“` : sl
       for (const f of ['title', 'glyph', 'goal']) text(`${label}.${f}`, s[f])
+      short(`${label}.goal`, s.goal, MAX_GOAL)
+      if (id === NO_INITIAL_STAGE) noInitialStage = focus
       if (typeof s.glyph === 'string' && [...s.glyph].length > MAX_GLYPH) p(`${label}: glyph länger als ${MAX_GLYPH} Zeichen`)
       text(`${label}.intro`, s.intro, false)
       text(`${label}.tip`, s.tip, false)
@@ -90,8 +111,11 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
         for (const k of Object.keys(x)) if (!SOUND_FIELDS.has(k)) p(`${xl}: unbekanntes Feld „${k}“`)
         text(`${xl}.sound`, x.sound)
         text(`${xl}.text`, x.text)
+        short(`${xl}.text`, x.text, MAX_HINT)
+        text(`${xl}.more`, x.more, false)
         const examples = list(`${xl}.examples`, x.examples)
         if (!examples.length) p(`${xl}: Beispiele fehlen`)
+        if (examples.length > MAX_EXAMPLES) p(`${xl}: mehr als ${MAX_EXAMPLES} Beispiele`)
         for (const e of examples) syllable(`${xl}.examples`, e)
         if (typeof x.sound === 'string' && (focus === 'initial' || focus === 'final')) covered[focus].add(x.sound)
         // die Beispiele einer Anlaut- bzw. Auslautgruppe enthalten diesen Laut
@@ -151,6 +175,9 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
       if (say.size < MIN_SAY) p(`${label}: nur ${say.size} verschiedene Silben zum Hören (mindestens ${MIN_SAY})`)
     })
   })
+
+  // auf diese Etappe verweist die Silbentabelle bei Silben ohne Anlaut
+  if (noInitialStage !== 'spelling') p(`Etappe „${NO_INITIAL_STAGE}“ (Schreibweise ohne Anlaut) fehlt bei den Schreibregeln`)
 
   // alle Anlaute und Auslaute der Tabelle kommen in einer Etappe vor
   for (const i of TABLE_INITIALS) if (i && !covered.initial.has(i)) p(`Anlaut „${i}“ wird in keiner Anlaut-Etappe erklärt`)

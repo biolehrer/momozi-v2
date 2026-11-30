@@ -10,7 +10,7 @@
   import { audio, hasSyllableAudio, playSyllable, preloadSyllables } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import { shortMeaning } from '../../lib/lesson/distractors'
-  import { examplesBySyllable, stagesBySound, type PinyinFile } from '../../lib/pinyin-course'
+  import { examplesBySyllable, NO_INITIAL_STAGE, stagesBySound, type PinyinFile } from '../../lib/pinyin-course'
   import { cellOf, markSyllable, syllableAt, syllableKey, TABLE_FINALS, TABLE_INITIALS } from '../../lib/pinyin-table'
   import { go } from '../../lib/router.svelte'
   import type { ToneNumber } from '../../lib/tones'
@@ -54,7 +54,7 @@
   const finalStage = $derived(finalLabel ? finalStages.get(finalLabel) : undefined)
   /** Etappe zur Schreibweise bei Silben ohne Anlaut (y und w) */
   const spellingStage = $derived(
-    cell && !cell.initial && /^[iuv]/.test(cell.final) ? file.units.flatMap((u) => u.stages).find((s) => s.id === 'yw') : undefined,
+    cell && !cell.initial && /^[iuv]/.test(cell.final) ? file.units.flatMap((u) => u.stages).find((s) => s.id === NO_INITIAL_STAGE) : undefined,
   )
 
   function openStage(id: string) {
