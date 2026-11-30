@@ -12,7 +12,10 @@ export type PinyinFocus = 'initial' | 'final' | 'spelling'
 export interface PinyinSound {
   /** wie er geschrieben wird („zh“, „ian“) oder kurz die Regel („ü → yu“) */
   sound: string
+  /** kurze Aussprachehilfe, immer zu sehen („Wie ch in „ich“, nie „ks““) */
   text: string
+  /** genauere Erklärung, erst auf Antippen, optional */
+  more?: string
   /** Silben mit Ton zum Anhören */
   examples: string[]
 }
@@ -65,7 +68,7 @@ export interface DrillItem {
 }
 
 /** so viele Aufgaben hat eine Runde höchstens */
-export const ROUND_SIZE = 8
+export const ROUND_SIZE = 10
 /** mit weniger Aufgaben (zu wenig Aufnahmen) gibt es keine Runde */
 export const MIN_ROUND = 3
 
@@ -173,9 +176,22 @@ export function markStage(p: PinyinProgress, id: string, score: number, now: num
   return { stages: { ...p.stages, [id]: { at: now, best: Math.max(score, old?.best ?? 0) } } }
 }
 
+/** Etappe zur Schreibweise von Silben ohne Anlaut (yi, wu, yu); die Silbentabelle verweist bei solchen Silben darauf */
+export const NO_INITIAL_STAGE = 'y-w-ue'
+
 /** alle Etappen in Pfad-Reihenfolge */
 export function allStages(file: Pick<PinyinFile, 'units'>): PinyinStage[] {
   return file.units.flatMap((u) => u.stages)
+}
+
+/** Gruppe, zu der eine Etappe gehört */
+export function unitOf(file: Pick<PinyinFile, 'units'>, id: string): PinyinUnit | undefined {
+  return file.units.find((u) => u.stages.some((s) => s.id === id))
+}
+
+/** Zahl der geschafften Etappen; Einträge zu Etappen, die es nicht mehr gibt, zählen nicht */
+export function doneCount(file: Pick<PinyinFile, 'units'>, p: PinyinProgress): number {
+  return allStages(file).filter((s) => p.stages[s.id]).length
 }
 
 /** erste Etappe, die noch nicht geschafft ist (undefined: alle geschafft) */

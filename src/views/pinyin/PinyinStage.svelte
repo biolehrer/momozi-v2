@@ -1,6 +1,7 @@
 <script lang="ts">
   // Eine Etappe unter „Pinyin üben“ (#/pinyin/etappe?id=…), Vollbild wie eine Lektion. Erst die Laute der Etappe mit
-  // Aussprachehilfen und Beispielsilben zum Antippen, dann eine kurze Runde (lib/pinyin-course.ts, drillItems):
+  // kurzen Aussprachehilfen (Genaueres auf Antippen) und Beispielsilben zum Anhören, dann eine kurze Runde
+  // (lib/pinyin-course.ts, drillItems):
   // „Welche Silbe hörst du?“ mit ähnlichen Silben im selben Ton und in den Schreib-Etappen „Wie schreibt man das?“ mit
   // falschen Schreibweisen daneben. Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal.
   // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab.
@@ -22,6 +23,7 @@
     runProgress,
     stageAfter,
     startRun,
+    unitOf,
     type DrillItem,
     type PinyinRun,
   } from '../../lib/pinyin-course'
@@ -35,6 +37,7 @@
   const file = course.data?.pinyin ?? null
   const stage = file ? allStages(file).find((s) => s.id === route.query.get('id')) : undefined
   const after = file && stage ? stageAfter(file, stage.id) : undefined
+  const unit = file && stage ? unitOf(file, stage.id) : undefined
 
   type Phase = 'learn' | 'drill' | 'done'
   let phase = $state<Phase>('learn')
@@ -47,6 +50,12 @@
   let streakStarted = $state(false)
   /** zu wenige Aufnahmen für eine Runde */
   let tooFew = $state(false)
+  /** Laute, deren genauere Erklärung aufgeklappt ist */
+  let opened = $state<string[]>([])
+
+  function toggleMore(sound: string) {
+    opened = opened.includes(sound) ? opened.filter((x) => x !== sound) : [...opened, sound]
+  }
 
   void loadPinyinProgress()
   const wasDone = $derived(!!stage && !!pinyinProgress.value.stages[stage.id])
@@ -172,22 +181,36 @@
       </div>
     {:else if phase === 'learn'}
       <div class="learn card-in">
-        <h1>{stage.title}</h1>
-        <p class="goal">{stage.goal}</p>
+        <header class="s-head">
+          {#if unit}<p class="kicker">{unit.title}</p>{/if}
+          <h1>{stage.title}</h1>
+        </header>
+        <p class="summary">{stage.goal}</p>
         {#if stage.intro}<p class="intro"><RichText text={stage.intro} /></p>{/if}
-        <div class="sounds">
+        <ul class="sounds">
           {#each stage.sounds as s (s.sound)}
-            <section class="sound">
-              <h2 class="sound-name">{s.sound}</h2>
-              <p class="sound-text"><RichText text={s.text} /></p>
+            {@const isOpen = opened.includes(s.sound)}
+            <li class="sound">
+              <div class="sound-head" class:stack={[...s.sound].length > 4}>
+                <span class="sound-name">{s.sound}</span>
+                {#if s.more}
+                  <button class="hint more-btn" aria-expanded={isOpen} onclick={() => toggleMore(s.sound)}>
+                    <span><RichText text={s.text} /></span>
+                    <span class="chev" class:up={isOpen} aria-hidden="true"><Icon name="chevron" size={16} /></span>
+                    <span class="sr-only">{isOpen ? 'Weniger' : 'Genauer'}</span>
+                  </button>
+                {:else}
+                  <span class="hint"><RichText text={s.text} /></span>
+                {/if}
+              </div>
+              {#if s.more && isOpen}<p class="more"><RichText text={s.more} /></p>{/if}
               <div class="chips">
                 {#each s.examples as k (k)}<SyllableChip key={k} />{/each}
               </div>
-            </section>
+            </li>
           {/each}
-        </div>
+        </ul>
         {#if stage.tip}<p class="tip"><RichText text={stage.tip} /></p>{/if}
-        <p class="muted small">Tipp: Silben antippen zum Anhören.</p>
         {#if tooFew}
           <p class="notice" role="status">Für diese Etappe fehlen noch Aufnahmen. Die Hörübung kommt, sobald die Töne da sind.</p>
         {/if}
@@ -312,46 +335,136 @@
     text-align: center;
   }
 
-  /* Laute der Etappe */
-  .learn h1 {
-    margin: 4px 0 4px;
-    font-size: 1.7rem;
+  /* Laute der Etappe. Kopf wie bei der Grammatikkarte: Teil klein darüber, Titel, feine Linie, darunter das Ziel als
+     eigener Kasten (Rückmeldung des Nutzers vom 30.11.2026: Köpfe klar absetzen, wenig Text auf den ersten Blick) */
+  .s-head {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 4px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
   }
-  .goal {
-    margin: 0 0 12px;
-    font-weight: 600;
+  .kicker {
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
     color: var(--accent);
+  }
+  .learn h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    line-height: 1.25;
+  }
+  .summary {
+    margin: 16px 0 14px;
+    padding: 10px 14px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    font-weight: 650;
+    line-height: 1.45;
   }
   .intro {
     margin: 0 0 14px;
     line-height: 1.5;
   }
+  /* alle Laute in einer Liste, getrennt durch feine Linien */
   .sounds {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-bottom: 12px;
-  }
-  .sound {
-    padding: 12px 14px 14px;
+    list-style: none;
+    margin: 0 0 14px;
+    padding: 0;
     border-radius: 16px;
     background: var(--surface);
     border: 1px solid var(--line);
   }
+  .sound {
+    padding: 10px 14px 12px;
+  }
+  .sound + .sound {
+    border-top: 1px solid var(--line);
+  }
+  .sound-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  /* lange Namen (Schreibregeln wie „i → yi, ya …“): Aussprachehilfe darunter statt daneben */
+  .sound-head.stack {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+  }
   .sound-name {
-    margin: 0 0 4px;
-    font-size: 1.45rem;
+    flex-shrink: 0;
+    min-width: 2.2em;
+    font-size: 1.3rem;
     font-weight: 750;
     color: var(--accent);
   }
-  .sound-text {
-    margin: 0 0 10px;
+  .hint {
+    flex: 1;
+    min-width: 0;
+    line-height: 1.4;
+  }
+  .more-btn {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .more-btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .chev {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-self: center;
+    color: var(--muted);
+    transform: rotate(90deg);
+    transition: transform 0.15s;
+  }
+  .chev.up {
+    transform: rotate(-90deg);
+  }
+  .more {
+    margin: -2px 0 12px;
+    color: var(--muted);
+    font-size: 0.95rem;
     line-height: 1.5;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
   }
   .chips {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+  }
+  /* Beispielsilben etwas kleiner als sonst, damit die Liste kurz bleibt */
+  .chips :global(.syl) {
+    min-height: 40px;
+    padding: 4px 12px;
+    font-size: 1.05rem;
   }
   .tip {
     margin: 0 0 12px;

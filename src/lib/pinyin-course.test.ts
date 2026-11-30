@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   answerRun,
+  doneCount,
   drillItems,
   emptyProgress,
   examplesBySyllable,
@@ -13,6 +14,7 @@ import {
   stagesBySound,
   startRun,
   syllableFilesFromWords,
+  unitOf,
   type PinyinFile,
   type PinyinStage,
 } from './pinyin-course.ts'
@@ -104,6 +106,14 @@ describe('Lernstand', () => {
     expect(nextStage(file, p)?.id).toBe('dt')
     expect(stageAfter(file, 'dt')?.id).toBe('ai')
     expect(stageAfter(file, 'kurz')).toBeUndefined()
+  })
+
+  it('zählt nur Etappen, die es noch gibt, und kennt ihre Gruppe', () => {
+    let p = markStage(emptyProgress(), 'bp', 1, 1)
+    p = markStage(p, 'alt', 1, 2)
+    expect(doneCount(file, p)).toBe(1)
+    expect(unitOf(file, 'ai')?.id).toBe('f')
+    expect(unitOf(file, 'alt')).toBeUndefined()
   })
 
   it('findet zu Anlaut und Auslaut die erklärende Etappe, -i bei den Schreibregeln', () => {
