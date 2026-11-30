@@ -15,6 +15,9 @@
 // Datenbank die Wörter und Sätze enthält.
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import type { Sentence } from './content'
+import { syllableFilesFromWords } from './pinyin-course'
+import { plainSyllableKey, type SyllableQuality } from './pinyin-table'
+import { sentenceFileBytes, wordFileBytes, type OfflineFile } from './storage'
 import { CACHE } from './offline.svelte'
 import { wordKey, type Word } from './types'
 
@@ -57,6 +60,19 @@ export interface AudioIndex {
   words: Record<string, AudioEntry>
   /** Satz-ID -> Datei */
   sentences?: Record<string, SentenceAudio>
+  /**
+   * Silben der Pinyin-Tabelle mit Ton („ma1“, „lv3“, „ju2“; lib/pinyin-table.ts) -> Datei. Gibt es die Silbe schon als
+   * Einsilber, zeigt der Eintrag auf dessen Datei und nennt das Wort in `w`; sonst sagt `q`, wie sicher die Aufnahme
+   * erkannt wurde.
+   */
+  syllables?: Record<string, SyllableAudio>
+}
+
+export interface SyllableAudio extends AudioEntry {
+  /** Einsilber, dessen Aufnahme die Silbe nutzt („我|wo3“) */
+  w?: string
+  /** Prüfung einer neu gebauten Silbe: Silbe und Ton erkannt, nur die Silbe erkannt oder nur nach Tonmaß ausgewählt */
+  q?: 'ton' | 'silbe' | 'nur_tonmass'
 }
 
 /** Format von Momozì (data/audio.json) – nur für die vorläufige Aussprache */
@@ -233,7 +249,7 @@ async function pruneAudioCache(idx: AudioIndex) {
   }
   try {
     const base = new URL(AUDIO_BASE, location.href).href
-    const files = [...Object.values(idx.words), ...Object.values(idx.sentences ?? {})]
+    const files = [...Object.values(idx.words), ...Object.values(idx.sentences ?? {}), ...Object.values(idx.syllables ?? {})]
     const current = new Set(files.map((e) => new URL(e.f, base).href))
     const cache = await caches.open(CACHE.audio)
     const cached = (await cache.keys()).map((r) => r.url)
@@ -262,6 +278,41 @@ export function isProvisionalWord(key: string): boolean {
   return !index?.words[key] && !!provisional?.words[key]
 }
 
+/** Einsilber je Silbe mit Ton, je Stand des Index einmal gebaut (Ersatz für fehlende Einträge in `syllables`) */
+const singleSyllables = new WeakMap<AudioIndex, Map<string, string>>()
+
+/**
+ * Adresse der Aufnahme einer Silbe mit Ton („ba1“, „lv4“; Pinyin üben): eigener Abschnitt `syllables` der Datenbank,
+ * sonst ein Einsilber aus ihren Wörtern. Nur die eigene Datenbank, damit alle Silben mit derselben Stimme klingen.
+ */
+export function syllableAudioUrl(key: string): string | undefined {
+  void audio.stamp
+  if (!index) return undefined
+  const e = index.syllables?.[key]
+  if (e) return `${AUDIO_BASE}${e.f}`
+  let words = singleSyllables.get(index)
+  if (!words) singleSyllables.set(index, (words = syllableFilesFromWords(index.words)))
+  const f = words.get(key)
+  return f ? `${AUDIO_BASE}${f}` : undefined
+}
+
+export const hasSyllableAudio = (key: string) => !!syllableAudioUrl(key)
+
+/**
+ * Wie sicher die Aufnahme einer Silbe mit Ton ist (lib/pinyin-table.ts, SyllableQuality). Neu gebaute Silben ohne
+ * Prüfangabe gelten als „Silbe erkannt“.
+ */
+export function syllableQuality(key: string): SyllableQuality | undefined {
+  void audio.stamp
+  if (!index) return undefined
+  const e = index.syllables?.[key]
+  if (e) return e.w ? 'wort' : e.q === 'ton' ? 'ton' : e.q === 'nur_tonmass' ? 'tonmass' : 'silbe'
+  return hasSyllableAudio(key) ? 'wort' : undefined
+}
+
+/** die eine Aufnahme, die die Silbentabelle für eine Silbe ohne Ton spielt („ma“ → meist „ma1“) */
+export const plainSyllable = (syllable: string) => plainSyllableKey(syllable, syllableQuality)
+
 /** eigene Satzaufnahme, solange sie zum aktuellen Satz passt */
 export function sentenceAudioUrl(s: Pick<Sentence, 'id' | 'spoken'>): string | undefined {
   const f = sentenceFile(s)
@@ -285,17 +336,38 @@ export function isProvisionalSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words
 }
 
 /** Adressen aller Aufnahmen, die für Wörter und Sätze gebraucht werden (Offline-Vorrat) */
-export function audioUrls(keys: Iterable<string>, sentences: Iterable<Pick<Sentence, 'id' | 'spoken' | 'words'>> = []): string[] {
-  const out = new Set<string>()
+export function audioUrls(keys: Iterable<string>, sentences: Iterable<Pick<Sentence, 'id' | 'spoken'>> = []): string[] {
+  return audioFiles(keys, sentences).map((f) => f.url)
+}
+
+/**
+ * Aufnahmen für Wörter, Sätze und Silben der Pinyin-Tabelle mit geschätzter Größe (lib/storage.ts), jede Adresse
+ * einmal: für den Offline-Vorrat und „Für unterwegs laden“ in den Optionen
+ */
+export function audioFiles(
+  keys: Iterable<string>,
+  sentences: Iterable<Pick<Sentence, 'id' | 'spoken'>> = [],
+  syllables: Iterable<string> = [],
+): OfflineFile[] {
+  void audio.stamp
+  const out = new Map<string, number>()
   for (const k of keys) {
-    const u = wordAudioUrl(k)
-    if (u) out.add(u)
+    const e = index?.words[k]
+    if (e) out.set(`${AUDIO_BASE}${e.f}`, wordFileBytes(e.d))
+    else {
+      const u = wordAudioUrl(k)
+      if (u) out.set(u, wordFileBytes())
+    }
   }
   for (const s of sentences) {
     const f = sentenceFile(s)
-    if (f) out.add(`${AUDIO_BASE}${f.f}`)
+    if (f) out.set(`${AUDIO_BASE}${f.f}`, sentenceFileBytes(f.d))
   }
-  return [...out]
+  for (const k of syllables) {
+    const u = syllableAudioUrl(k)
+    if (u && !out.has(u)) out.set(u, wordFileBytes(index?.syllables?.[k]?.d))
+  }
+  return [...out].map(([url, bytes]) => ({ url, bytes }))
 }
 
 function context(): AudioContext | null {
@@ -391,6 +463,12 @@ export function preloadKeys(keys: Iterable<string>) {
   }
 }
 
+export function preloadSyllables(keys: Iterable<string>) {
+  for (const k of keys) {
+    if (syllableAudioUrl(k)) latest(() => syllableAudioUrl(k)).then(({ url, data }) => gainFor(url, data), () => {})
+  }
+}
+
 export function preloadSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>) {
   if (sentenceFile(s)) latest(() => sentenceAudioUrl(s)).catch(() => {})
   else preloadKeys(s.words)
@@ -465,18 +543,28 @@ function source(c: AudioContext, url: string, buffer: AudioBuffer): AudioBufferS
 }
 
 /** Ein Wort abspielen (Schlüssel wie wordKey) */
-export async function playKey(key: string) {
-  if (!wordAudioUrl(key)) return
+export function playKey(key: string) {
+  return playOne(key, () => wordAudioUrl(key))
+}
+
+/** Eine Silbe mit Ton abspielen („ba1“); `audio.playing` ist dabei „p:ba1“ */
+export function playSyllable(key: string) {
+  return playOne(`p:${key}`, () => syllableAudioUrl(key))
+}
+
+/** eine einzelne Aufnahme abspielen; `playing` steht solange in audio.playing */
+async function playOne(playing: string, resolve: () => string | undefined) {
+  if (!resolve()) return
   const c = prepare()
   if (!c) return
   try {
-    const { url, data: buffer } = await latest(() => wordAudioUrl(key))
+    const { url, data: buffer } = await latest(resolve)
     if (!(await running(c))) return
     stopAudio()
     const src = source(c, url, buffer)
     const t = c.currentTime
     sources = [src]
-    audio.playing = key
+    audio.playing = playing
     src.start()
     watch(c, src, t, t + buffer.duration)
   } catch {

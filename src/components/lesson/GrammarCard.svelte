@@ -4,6 +4,9 @@
   // Mit Pinyin-Anzeige steht über den chinesischen Stellen im Text Pinyin (RichText, zh-text.ts); der Zeilenabstand
   // ist dann überall gleich groß, damit Zeilen mit und ohne Pinyin nicht springen.
   // Kultur-Einschübe (Titel „Kultur: …“) haben dieselbe Form und heißen in der Überschrift „Kultur“.
+  // Der Kopf (Art und Titel) ist durch Abstand und eine feine Linie vom Inhalt abgesetzt; darunter steht die Kurzfassung
+  // als eigener Kasten, dann die Erklärung (Rückmeldung des Nutzers vom 29.11.2026: Kopf, Kurzfassung und Erklärung
+  // waren kaum zu unterscheiden).
   import RichText from '../RichText.svelte'
   import SentenceText from '../SentenceText.svelte'
   import SpeakButton from '../SpeakButton.svelte'
@@ -30,10 +33,14 @@
 <svelte:window {onkeydown} />
 
 <div class="ex grammar" class:py={pinyin}>
-  <p class="ex-label">{kind.label}</p>
-  <h2><RichText text={kind.title} {reader} {pinyin} /></h2>
+  <header class="g-head">
+    <p class="kicker">{kind.label}</p>
+    <h2><RichText text={kind.title} {reader} {pinyin} /></h2>
+  </header>
   <p class="summary"><RichText text={g.summary} {reader} {pinyin} /></p>
-  {#each g.explain as p, i (i)}<p><RichText text={p} {reader} {pinyin} /></p>{/each}
+  <div class="explain">
+    {#each g.explain as p, i (i)}<p><RichText text={p} {reader} {pinyin} /></p>{/each}
+  </div>
 
   <div class="patterns">
     {#each g.patterns as pt, i (i)}
@@ -76,10 +83,33 @@
 
 <style>
   .grammar {
-    gap: 10px;
+    gap: 14px;
+  }
+  /* Kopf: Art klein darüber, Titel groß, mit Abstand und Linie zum Inhalt */
+  .g-head {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: 16px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid var(--line);
+  }
+  .kicker {
+    font-size: 0.8rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
   }
   .grammar h2 {
+    margin: 0;
     font-size: 1.45rem;
+    line-height: 1.3;
+  }
+  .explain {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
   }
   .grammar p {
     margin: 0;
@@ -96,9 +126,16 @@
   .grammar.py h2 {
     line-height: 1.7;
   }
-  .summary {
+  /* Kurzfassung: eigener Kasten, damit sie sich von Titel und Erklärung abhebt; darunter etwas mehr Luft als zwischen
+     den Absätzen der Erklärung (Rückmeldung des Nutzers vom 30.11.2026) */
+  .grammar .summary {
+    margin-bottom: 10px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
     font-weight: 650;
-    font-size: 1.08rem;
+    font-size: 1.05rem;
   }
   .patterns {
     display: flex;

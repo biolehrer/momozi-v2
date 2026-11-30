@@ -18,6 +18,7 @@
   import type { Sentence } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { audio, hasWordAudio, playKey } from '../lib/audio.svelte'
+  import { tapSounds } from '../lib/hearing.svelte'
   import { Peek } from '../lib/peek.svelte'
   import { numSyllableToMarked } from '../lib/pinyin'
   import { showsPinyin, type PinyinShow } from '../lib/pinyin-mode'
@@ -63,7 +64,7 @@
   onDestroy(() => peek.clear())
 
   // Aufnahmen laden im Hintergrund: neu zeichnen, sobald der Index da ist
-  const hasAudio = (key: string) => audio.ready && hasWordAudio(key)
+  const hasAudio = (key: string) => audio.ready && hasWordAudio(key) && tapSounds()
   const canTap = (key: string) => !!ontap || (tappable && (hasAudio(key) || !showsPinyin(pinyin, key)))
   function tap(index: number, key: string) {
     if (!showsPinyin(pinyin, key)) peek.show(String(index))

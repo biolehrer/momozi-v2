@@ -6,8 +6,8 @@
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, hasWordAudio, isProvisionalWord, playKey } from '../../lib/audio.svelte'
+  import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
-  import { app } from '../../lib/state.svelte'
   import { levelBadge } from '../../lib/words'
 
   let { key, lessonLevel, onnext }: { key: string; lessonLevel?: number; onnext: () => void } = $props()
@@ -18,7 +18,7 @@
   const also = $derived(w.x?.split(' / ').slice(0, 2).join(' · '))
 
   onMount(() => {
-    if (app.settings.autoplay) playKey(key)
+    if (autoplayOn()) playKey(key)
   })
 
   function onkeydown(e: KeyboardEvent) {

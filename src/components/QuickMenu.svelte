@@ -2,8 +2,11 @@
   // Zahnrad oben rechts in Lektionen, Geschichten und Gesprächen: ein kleines Fenster für Einstellungen, die man mitten
   // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
   // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tone-colors.ts).
-  // Weitere Punkte kommen als eigene Zeile dazu. Sprechübungen haben bewusst keinen Schalter, nur „Ich kann gerade nicht
-  // sprechen“ in der Übung selbst.
+  // Weitere Punkte kommen als eigene Zeile dazu. In Lektionen gibt es „Gerade nicht hören“ (lib/hearing.svelte.ts): Es
+  // gilt nur für die laufende Runde, eine kleine Zeile sagt, dass es eher ein Notbehelf ist, und solange es an ist,
+  // trägt das Zahnrad einen durchgestrichenen Lautsprecher. Sprechübungen haben bewusst keinen Schalter, nur „Ich kann
+  // gerade nicht sprechen“ in der Übung selbst. Im Abschlusstest ist Pinyin vor dem Start für den ganzen Versuch gewählt
+  // (fixedPinyin): Statt des Umschalters steht dort nur, was gilt.
   // Eine Wahl wirkt sofort, das Fenster bleibt offen, damit man sieht, was sich ändert; es schließt mit dem Zahnrad,
   // mit Escape, mit Antippen außerhalb oder wenn der Fokus es verlässt. Pfeiltasten wählen die Pinyin-Stufe wie bei
   // Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
@@ -13,7 +16,20 @@
   import { currentAutoStatusShort, setPinyinMode } from '../lib/pinyin-mode.svelte'
   import { app, saveSettings } from '../lib/state.svelte'
 
-  let { open = $bindable(false) }: { open?: boolean } = $props()
+  let {
+    open = $bindable(false),
+    hearingPaused = false,
+    onhearing,
+    fixedPinyin,
+  }: {
+    open?: boolean
+    /** „Gerade nicht hören“ ist an */
+    hearingPaused?: boolean
+    /** nur in Lektionen: schaltet „Gerade nicht hören“ für die laufende Runde */
+    onhearing?: (paused: boolean) => void
+    /** Abschlusstest: Pinyin ist für den Versuch fest gewählt (an oder aus) */
+    fixedPinyin?: boolean
+  } = $props()
 
   const LABEL: Record<PinyinMode, string> = { immer: 'Immer', automatisch: 'Automatisch', aus: 'Aus' }
 
@@ -79,22 +95,28 @@
     class="icon-btn"
     class:open
     bind:this={button}
-    aria-label="Einstellungen"
+    aria-label={hearingPaused ? 'Einstellungen, gerade nicht hören ist an' : 'Einstellungen'}
     title="Einstellungen"
     aria-haspopup="dialog"
     aria-expanded={open}
-    onclick={() => (open ? hide() : show())}><Icon name="gear" /></button
+    onclick={() => (open ? hide() : show())}
+    ><Icon name="gear" />{#if hearingPaused}<span class="off-mark" aria-hidden="true"><Icon name="speakerOff" size={12} stroke={2.4} /></span
+      >{/if}</button
   >
   {#if open}
     <div class="panel" role="dialog" aria-label="Einstellungen" tabindex="-1" bind:this={panel} {onkeydown}>
       <p class="title" id="quick-pinyin">Pinyin</p>
-      <div class="seg" role="radiogroup" aria-labelledby="quick-pinyin">
-        {#each PINYIN_MODES as m (m)}
-          {@const on = app.settings.pinyin === m}
-          <button role="radio" aria-checked={on} tabindex={on ? 0 : -1} onclick={() => choose(m)}>{LABEL[m]}</button>
-        {/each}
-      </div>
-      {#if app.settings.pinyin === 'automatisch'}<p class="status">{currentAutoStatusShort()}</p>{/if}
+      {#if fixedPinyin !== undefined}
+        <p class="fixed">{fixedPinyin ? 'Mit Pinyin' : 'Ohne Pinyin'}, für diesen Test gewählt</p>
+      {:else}
+        <div class="seg" role="radiogroup" aria-labelledby="quick-pinyin">
+          {#each PINYIN_MODES as m (m)}
+            {@const on = app.settings.pinyin === m}
+            <button role="radio" aria-checked={on} tabindex={on ? 0 : -1} onclick={() => choose(m)}>{LABEL[m]}</button>
+          {/each}
+        </div>
+        {#if app.settings.pinyin === 'automatisch'}<p class="status">{currentAutoStatusShort()}</p>{/if}
+      {/if}
       <label class="row">
         <span class="row-text">
           <span class="label">Töne farbig</span>
@@ -105,6 +127,15 @@
         </span>
         <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => setToneColors(e.currentTarget.checked)} />
       </label>
+      {#if onhearing}
+        <label class="row">
+          <span class="row-text">
+            <span class="label">Gerade nicht hören</span>
+            <span class="note">Nur für diese Runde, eher ein Notbehelf.</span>
+          </span>
+          <input type="checkbox" class="switch" checked={hearingPaused} onchange={(e) => onhearing(e.currentTarget.checked)} />
+        </label>
+      {/if}
     </div>
   {/if}
 </div>
@@ -115,7 +146,23 @@
     flex-shrink: 0;
   }
   .icon-btn {
+    position: relative;
     color: var(--muted);
+  }
+  /* „Gerade nicht hören“ ist an: kleiner durchgestrichener Lautsprecher am Zahnrad */
+  .off-mark {
+    position: absolute;
+    right: 1px;
+    bottom: 1px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent-soft);
+    color: var(--accent);
+    box-shadow: 0 0 0 2px var(--bg);
   }
   .icon-btn.open {
     background: var(--surface-2);
@@ -183,6 +230,15 @@
     line-height: 1.3;
     color: var(--muted);
   }
+  /* Abschlusstest: Pinyin steht für den Versuch fest */
+  .fixed {
+    margin: 0 2px;
+    padding: 9px 12px;
+    border-radius: 12px;
+    background: var(--surface-2);
+    font-size: 0.92rem;
+    font-weight: 600;
+  }
   .row {
     display: flex;
     align-items: center;
@@ -204,6 +260,12 @@
   }
   .sample {
     font-size: 1.1rem;
+  }
+  .note {
+    flex-basis: 100%;
+    font-size: 0.8rem;
+    line-height: 1.3;
+    color: var(--muted);
   }
   .switch:focus-visible {
     outline: 2px solid var(--accent);

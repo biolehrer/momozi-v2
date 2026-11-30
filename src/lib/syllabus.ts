@@ -87,10 +87,11 @@ export function syllabus(
   })
 }
 
-/** Kurzübersicht einer Einheit: Themen, Umfang, was außer den Lektionen kommt, eigener Stand. Kein ganzer Lehrplan. */
+/**
+ * Kurzübersicht einer Einheit: Umfang, was außer den Lektionen kommt, eigener Stand. Kein ganzer Lehrplan; was man
+ * inhaltlich lernt, steht als Text an der Einheit (Unit.goal), nicht als Liste der Lektionstitel.
+ */
 export interface UnitOverview {
-  /** Titel der neuen Lektionen, in Pfad-Reihenfolge: die Themen der Einheit */
-  topics: string[]
   /** Umfang: „5 Lektionen“, „41 neue Wörter“, „4 Grammatikpunkte“, „1 Kultur-Einschub“ (was fehlt, entfällt) */
   facts: string[]
   /** weitere Schritte nach Art: „2 Trainings“, „1 Geschichte“, „1 Gespräch“, „1 Test“, „1 Abschlusstest“ */
@@ -105,6 +106,7 @@ export interface UnitOverview {
 /** weitere Schritte einer Einheit in dieser Reihenfolge, mit Einzahl und Mehrzahl */
 const EXTRAS: readonly [PathStep['kind'], string, string][] = [
   ['training', 'Training', 'Trainings'],
+  ['zeichen', 'Zeichenübung', 'Zeichenübungen'],
   ['geschichte', 'Geschichte', 'Geschichten'],
   ['gespraech', 'Gespräch', 'Gespräche'],
   ['podcast', 'Podcast', 'Podcasts'],
@@ -137,7 +139,6 @@ export function unitOverview(
     return n ? [count(n, one, many)] : []
   })
   return {
-    topics: lessons.map((l) => l.title),
     facts,
     extras,
     lessons: lessons.length,

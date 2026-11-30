@@ -1,7 +1,7 @@
 /* Farben als Hex-Werte (Hanzi Writer braucht Hex). Papier, Tusche und ein wenig Siegelrot: Die App selbst bleibt ruhig
    in Tusche, Rot wie im App-Symbol setzt kleine Akzente (Akzentfarbe: aktueller Tab, Schalter, Auswahl, Fokus, Stempel
    am Ende einer Lektion). Farbe bringen die Einheiten: Lernpfad, Lektionen und Knoten zeigen die Farbe ihrer Einheit
-   (.tint). Töne üben bleibt ganz in Tusche (.ink), damit nichts mit den Tonfarben verwechselt wird. */
+   (.tint). Was unter „Üben“ zu keiner Einheit gehört (Wiederholen, Töne, Zeichen üben, Sprechen), übt in Siegelrot. */
 :root {
   color-scheme: light;
   --bg: #f5efe3;
@@ -16,10 +16,6 @@
   --accent: #b8432c;
   --accent-ink: #ffffff;
   --accent-soft: #f8e9e2;
-  /* Akzent in Tusche für Bereiche ohne Rot (.ink) */
-  --ink-accent: #2c2720;
-  --ink-accent-ink: #fbf6ec;
-  --ink-accent-soft: #e8dfcf;
   /* Stempel am Ende einer Lektion: immer Siegelrot wie das App-Symbol, in beiden Farbschemata */
   --seal: #b8432c;
   --seal-ink: #fff8ef;
@@ -144,9 +140,6 @@
     --accent: #e8705a;
     --accent-ink: #1b120e;
     --accent-soft: #341e18;
-    --ink-accent: #ece3d3;
-    --ink-accent-ink: #1a1713;
-    --ink-accent-soft: #302a23;
     --tabbar-bg: rgb(30 27 23 / 0.86);
     --tabbar-line: rgb(255 244 225 / 0.09);
     --tabbar-shadow: 0 10px 30px rgb(0 0 0 / 0.5), 0 2px 6px rgb(0 0 0 / 0.3);
@@ -209,9 +202,6 @@
   --accent: #e8705a;
   --accent-ink: #1b120e;
   --accent-soft: #341e18;
-  --ink-accent: #ece3d3;
-  --ink-accent-ink: #1a1713;
-  --ink-accent-soft: #302a23;
   --tabbar-bg: rgb(30 27 23 / 0.86);
   --tabbar-line: rgb(255 244 225 / 0.09);
   --tabbar-shadow: 0 10px 30px rgb(0 0 0 / 0.5), 0 2px 6px rgb(0 0 0 / 0.3);
@@ -260,6 +250,48 @@
   --unit-8-line: #444b61;
 }
 
+/* Momo, der Rote Panda, der Neues erklärt (components/momo): Seine Farben bleiben in beiden Farbschemata gleich, im
+   dunklen Schema bekommt er einen hellen Rand. Hinter seinen Hinweisen liegt ein Schleier, der den Bildschirm leicht
+   unscharf macht; was er erklärt, bleibt scharf und bekommt einen hellen Ring. */
+:root {
+  --m2-fur: #d4623b;
+  --m2-fur-body: #c95a35;
+  --m2-cream: #fff8ee;
+  --m2-ring: #f5cba3;
+  --m2-dark: #4a2a21;
+  --m2-pad: #eaa491;
+  --m2-eye: #2a1915;
+  --m2-hi: #ffffff;
+  --m2-blush: rgb(240 120 104 / 0.5);
+  --m2-mouth-in: #6a2622;
+  --m2-tongue: #ef8778;
+  --m2-line: #4a281e;
+  --m2-ink: #231814;
+  --m2-neck: rgb(110 36 18 / 0.2);
+  --m2-rim: transparent;
+  --momo-veil: rgb(245 239 227 / 0.38);
+  --momo-ring: rgb(255 252 245 / 0.95);
+  --momo-shadow: 0 18px 50px rgb(60 42 20 / 0.2), 0 3px 10px rgb(60 42 20 / 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --m2-line: #3a1f17;
+    --m2-rim: #f3ebde;
+    --momo-veil: rgb(20 18 15 / 0.42);
+    --momo-ring: rgb(240 232 218 / 0.9);
+    --momo-shadow: 0 18px 50px rgb(0 0 0 / 0.55), 0 3px 10px rgb(0 0 0 / 0.3);
+  }
+}
+
+:root[data-theme='dark'] {
+  --m2-line: #3a1f17;
+  --m2-rim: #f3ebde;
+  --momo-veil: rgb(20 18 15 / 0.42);
+  --momo-ring: rgb(240 232 218 / 0.9);
+  --momo-shadow: 0 18px 50px rgb(0 0 0 / 0.55), 0 3px 10px rgb(0 0 0 / 0.3);
+}
+
 *,
 *::before,
 *::after {
@@ -275,8 +307,9 @@ body {
   overscroll-behavior: none;
 }
 
+/* Grundschrift 17 px in rem, damit sie mit der Schriftgröße aus den Optionen wächst (lib/text-size.ts) */
 body {
-  font: 17px/1.45 var(--font);
+  font: 1.0625rem/1.45 var(--font);
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
   min-height: 100dvh;
@@ -352,13 +385,6 @@ a {
   --accent: var(--u);
   --accent-ink: var(--unit-ink);
   --accent-soft: var(--u-soft);
-}
-/* ganz in Tusche, ohne Rot: Töne (rote oder farbige Bedienelemente ließen sich mit den Tonfarben verwechseln), Zeichen
-   üben und der Sprech-Versuch */
-.ink {
-  --accent: var(--ink-accent);
-  --accent-ink: var(--ink-accent-ink);
-  --accent-soft: var(--ink-accent-soft);
 }
 
 h1,
@@ -479,6 +505,16 @@ h2 {
 .dock .btn {
   padding: 0 12px;
   white-space: nowrap;
+}
+
+/* größere Schrift (Optionen): Beschriftungen nebeneinanderstehender Knöpfe brechen um, statt über den Knopf zu laufen
+   („Weiter mit Teil 2“ am schmalen Handy) */
+:root[data-large-text] .dock .btn {
+  padding-block: 6px;
+  line-height: 1.2;
+  white-space: normal;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 
 /* ---------- Tasten ---------- */
@@ -806,7 +842,7 @@ kbd.key,
   .fine-only {
     display: inline;
   }
-  .btn:not(:disabled):not(.primary):not(.good):not(.bad):hover,
+  .btn:not(:disabled, [aria-disabled='true']):not(.primary):not(.good):not(.bad):hover,
   .icon-btn:hover,
   .list-item:is(button, label, a):hover,
   .chip:not([aria-selected='true']):hover {
@@ -1074,10 +1110,14 @@ kbd.key,
   text-align: center;
   gap: 2px;
   min-height: 96px;
+  /* Bezugsbreite für die Größe der Zeichen (cqi, siehe .opt-hz) */
+  container-type: inline-size;
 }
 .option .opt-hz {
   font-family: var(--font-zh);
-  font-size: 2.1rem;
+  /* höchstens so groß, dass drei Zeichen in eine Zeile der Kachel passen: Bei großer Schrift (Optionen) bräche 没关系 am
+     Handy sonst um */
+  font-size: min(2.1rem, 31cqi);
   line-height: 1.15;
 }
 .option .opt-py {
@@ -1218,5 +1258,136 @@ kbd.key,
   .tile:not(:disabled):hover {
     border-color: var(--outline);
     background: var(--surface-2);
+  }
+}
+
+/* Folienwechsel zwischen den Reitern Zeichnen und Decks unter „Zeichen üben“ und Lernen und Tabelle unter „Pinyin
+   üben“ (lib/zeichen/slide.ts; es ist immer nur einer der beiden Bereiche zu sehen): Seite und
+   Knopfleiste schieben sich gemeinsam zur Seite, die neue federt am Ende leicht nach. Kopfzeile und Tab-Leiste bekommen
+   nur eigene Namen, damit sie über der wandernden Seite liegen und stehen bleiben. Alles nur, solange data-slide gesetzt
+   ist; der Rest der Seite wechselt sofort. */
+:root[data-slide] .zeichen-area > .page,
+:root[data-slide] .pinyin-area > .page {
+  view-transition-name: zeichen-page;
+}
+:root[data-slide] .zeichen-area > .dock,
+:root[data-slide] .pinyin-area > .dock {
+  view-transition-name: zeichen-dock;
+}
+:root[data-slide] .zeichen-head,
+:root[data-slide] .pinyin-head {
+  view-transition-name: zeichen-head;
+}
+:root[data-slide] .tabbar {
+  view-transition-name: tabbar;
+}
+:root[data-slide]::view-transition-old(root),
+:root[data-slide]::view-transition-new(root),
+:root[data-slide]::view-transition-group(zeichen-page),
+:root[data-slide]::view-transition-group(zeichen-dock) {
+  animation: none;
+}
+/* Knopfleisten verschieden hoch: beide am unteren Rand */
+:root[data-slide]::view-transition-old(zeichen-dock),
+:root[data-slide]::view-transition-new(zeichen-dock) {
+  inset-block: auto 0;
+}
+:root[data-slide='next']::view-transition-old(zeichen-page),
+:root[data-slide='next']::view-transition-old(zeichen-dock) {
+  animation: slide-out-left 0.5s both;
+}
+:root[data-slide='next']::view-transition-new(zeichen-page),
+:root[data-slide='next']::view-transition-new(zeichen-dock) {
+  animation: slide-in-right 0.5s both;
+}
+:root[data-slide='prev']::view-transition-old(zeichen-page),
+:root[data-slide='prev']::view-transition-old(zeichen-dock) {
+  animation: slide-out-right 0.5s both;
+}
+:root[data-slide='prev']::view-transition-new(zeichen-page),
+:root[data-slide='prev']::view-transition-new(zeichen-dock) {
+  animation: slide-in-left 0.5s both;
+}
+/* beide Seiten im Gleichschritt um eine ganze Bildschirmbreite: erst zügig, dann ein Stück zu weit und zurück */
+@keyframes slide-in-right {
+  0% {
+    transform: translateX(100vw);
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  70% {
+    transform: translateX(-8px);
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes slide-out-left {
+  0% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  70% {
+    transform: translateX(calc(-100vw - 8px));
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    transform: translateX(-100vw);
+  }
+}
+@keyframes slide-in-left {
+  0% {
+    transform: translateX(-100vw);
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  70% {
+    transform: translateX(8px);
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes slide-out-right {
+  0% {
+    transform: none;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  }
+  70% {
+    transform: translateX(calc(100vw + 8px));
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    transform: translateX(100vw);
+  }
+}
+
+/* ---------- Tagesserie: kurzes Aufleuchten, wenn sie wächst ----------
+   Am Ende der ersten Übung des Tages (components/lesson/Done.svelte, Töne, Pinyin) und oben im Lernpfad beim
+   Zurückkommen: kurz größer, mit warmem Schein in der Farbe der Flamme, während die Zahl weiterrollt
+   (components/RollNumber.svelte). Wann es losgeht, sagt --pop-delay. */
+.streak-pop {
+  border-radius: 999px;
+  animation: streak-pop 0.8s var(--pop-delay, 0s) ease-out both;
+}
+@keyframes streak-pop {
+  0% {
+    transform: none;
+    box-shadow:
+      0 0 0 0 color-mix(in srgb, var(--hint) 0%, transparent),
+      0 0 0 0 color-mix(in srgb, var(--hint) 0%, transparent);
+  }
+  35% {
+    transform: scale(1.14);
+    border-color: var(--hint);
+    box-shadow:
+      0 0 0 5px color-mix(in srgb, var(--hint) 28%, transparent),
+      0 0 24px 6px color-mix(in srgb, var(--hint) 40%, transparent);
+  }
+  100% {
+    transform: none;
+    box-shadow:
+      0 0 0 12px color-mix(in srgb, var(--hint) 0%, transparent),
+      0 0 24px 6px color-mix(in srgb, var(--hint) 0%, transparent);
   }
 }

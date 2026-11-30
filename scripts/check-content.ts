@@ -8,8 +8,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
+import { checkMomo } from './content/momo-rules.ts'
+import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkPlans, type CourseFiles } from './content/plan-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
+import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
 import {
   buildReadings,
@@ -97,16 +100,16 @@ const EXTRA = 'content/extra-words.json'
 /** Ausnahmen von der Grenze für Zusatzwörter je Lektion (nur mit Freigabe des Nutzers) */
 const EXTRA_EXCEPTIONS = 'scripts/content/extra-exceptions.json'
 
-// Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts), mit Geschichten, Gesprächen und
-// Podcasts
+// Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts), mit Geschichten, Gesprächen,
+// Podcasts und den Lesetexten des Abschlusstests
 section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
   const levels = new Map<number, LevelFiles>()
   for (const f of files) {
-    const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar|stories|conversations|podcasts)\.json$/)
+    const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar|stories|conversations|podcasts|exam)\.json$/)
     if (!m) continue
     const level = Number(m[1])
     const entry = levels.get(level) ?? { level }
-    entry[m[2] as 'lessons' | 'sentences' | 'grammar' | 'stories' | 'conversations' | 'podcasts'] = { file: f, data: readJson(f) }
+    entry[m[2] as 'lessons' | 'sentences' | 'grammar' | 'stories' | 'conversations' | 'podcasts' | 'exam'] = { file: f, data: readJson(f) }
     levels.set(level, entry)
   }
   const extra = files.includes(EXTRA) ? { file: EXTRA, data: readJson(EXTRA) } : undefined
@@ -131,23 +134,59 @@ section('Satzbau in den Runden', () => {
   return checkPlans({ hsk, extra: files.includes(EXTRA) ? readJson(EXTRA) : undefined, levels })
 })
 
+/** Wörter der HSK-Listen und Zusatzwörter; ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad */
+function courseWords(): Map<string, Word> {
+  const words = new Map<string, Word>([...hsk].map(([k, { word }]) => [k, word]))
+  if (files.includes(EXTRA)) {
+    const extra = readJson<{ words?: unknown }>(EXTRA).words
+    for (const w of Array.isArray(extra) ? (extra as Word[]) : []) if (typeof w?.s === 'string' && typeof w?.n === 'string') words.set(wordKey(w), w)
+  }
+  return words
+}
+
 // Bereich „Töne“ (Typen: src/lib/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
-// Zusatzwörtern; ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad.
+// Zusatzwörtern.
 const TONES = 'content/toene.json'
-if (files.includes(TONES))
-  section('Töne', () => {
-    const words = new Map<string, Word>([...hsk].map(([k, { word }]) => [k, word]))
-    if (files.includes(EXTRA)) {
-      const extra = readJson<{ words?: unknown }>(EXTRA).words
-      for (const w of Array.isArray(extra) ? (extra as Word[]) : []) if (typeof w?.s === 'string' && typeof w?.n === 'string') words.set(wordKey(w), w)
+if (files.includes(TONES)) section('Töne', () => checkTones(TONES, readJson(TONES), courseWords(), today))
+
+// Bereich „Pinyin üben“ (Typen: src/lib/pinyin-course.ts, Regeln: scripts/content/pinyin-rules.ts): Etappen mit
+// Aussprachehilfen und Hörübungen; alle Silben aus der Silbentabelle (src/lib/pinyin-table.ts)
+const PINYIN = 'content/pinyin.json'
+if (files.includes(PINYIN)) section('Pinyin', () => checkPinyin(PINYIN, readJson(PINYIN), today))
+
+// Momos Hinweise (Auslöser und Typen: src/lib/momo/hints.ts, Regeln: scripts/content/momo-rules.ts). Chinesisch darin
+// aus den HSK-Listen und Zusatzwörtern; {lektion:…} nur mit Grammatikpunkten, die eine Lektion einführt.
+const MOMO = 'content/momo.json'
+if (files.includes(MOMO))
+  section('Momos Hinweise', () => {
+    const lessonGrammar = new Set<string>()
+    for (const f of files.filter((f) => /^content\/hsk\d+\/lessons\.json$/.test(f))) {
+      const file = readJson<{ units?: { lessons?: { kind?: string; grammar?: unknown }[] }[] }>(f)
+      for (const u of file.units ?? [])
+        for (const l of u.lessons ?? []) if (l.kind === 'neu' && Array.isArray(l.grammar)) for (const g of l.grammar) lessonGrammar.add(String(g))
     }
-    return checkTones(TONES, readJson(TONES), words, today)
+    return checkMomo(MOMO, readJson(MOMO), { words: courseWords(), lessonGrammar, today })
   })
 
 // Lautvorlagen der Sprechübung (Format: TemplateFile in src/lib/speech/sound.ts, Regeln: scripts/content/speech-rules.ts)
 const SOUND_TEMPLATES = 'public/data/speech/silben.json'
 if (files.includes(SOUND_TEMPLATES))
   section('Lautvorlagen (Sprechübung)', () => checkSoundTemplates(SOUND_TEMPLATES, readJson(SOUND_TEMPLATES), readings, exceptions))
+
+// Strichdaten für „Zeichen üben“ (Regeln: scripts/content/stroke-rules.ts): für jedes Zeichen in `write` der Lektionen;
+// fehlende bei den übrigen Wörtern der Listen nur als Hinweis
+const STROKE_DIR = path.join(ROOT, 'node_modules/hanzi-writer-data')
+section('Strichdaten (Zeichen üben)', () => {
+  if (!fs.existsSync(STROKE_DIR)) return { summary: '', problems: ['Paket hanzi-writer-data fehlt (npm install)'] }
+  const write: { where: string; keys: string[] }[] = []
+  for (const f of files.filter((f) => /^content\/hsk\d+\/lessons\.json$/.test(f))) {
+    const file = readJson<{ units?: { lessons?: { id?: string; write?: unknown }[] }[] }>(f)
+    for (const u of file.units ?? [])
+      for (const l of u.lessons ?? [])
+        if (Array.isArray(l.write)) write.push({ where: `${f} ${l.id ?? '?'}`, keys: l.write.map(String) })
+  }
+  return checkStrokes({ write, words: courseWords().keys(), has: (c) => fs.existsSync(path.join(STROKE_DIR, `${c}.json`)) })
+})
 
 // Freigabe: Prüfvermerke nur von Claude sind Entwürfe (docs/lerninhalte.md). Kein Fehler, aber jeder Lauf zeigt, was noch
 // die Durchsicht des Nutzers bzw. der Kursleitung braucht.
@@ -168,9 +207,11 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts|exam)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
+    /^content\/pinyin\.json$/,
+    /^content\/momo\.json$/,
     /^public\/data\/speech\/silben\.json$/,
   ]),
 }))

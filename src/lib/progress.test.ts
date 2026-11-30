@@ -1,6 +1,17 @@
 import { describe, expect, it } from 'vitest'
 import { buildNodes, buildPath, isReviewed, knownBefore, sentencesBefore, type LessonFile, type Lesson, type PathNodeEntry } from './content'
-import { currentLevel, finishPart, lessonStates, lessonXp, levelSummaries, nextLesson, partsDone, stepStates } from './progress'
+import {
+  BEGINNER_LESSONS,
+  beginnerPhase,
+  currentLevel,
+  finishPart,
+  lessonStates,
+  lessonXp,
+  levelSummaries,
+  nextLesson,
+  partsDone,
+  stepStates,
+} from './progress'
 import type { LessonProgress } from './types'
 
 const R = { by: 'Claude', date: '2026-11-28' }
@@ -77,7 +88,8 @@ describe('XP und Stufen', () => {
   it('Wiederholen bringt halbe XP', () => {
     expect(lessonXp('neu', false)).toBe(10)
     expect(lessonXp('neu', true)).toBe(5)
-    expect(lessonXp('test', true)).toBe(10)
+    expect(lessonXp('test', false)).toBe(100)
+    expect(lessonXp('test', true)).toBe(50)
   })
   const done = (id: string): [string, LessonProgress] => [id, { lessonId: id, level: 1, xp: 10, doneAt: 1, lastAt: 1, count: 1 }]
   it('Stand je Stufe aus den abgeschlossenen Lektionen', () => {
@@ -138,12 +150,12 @@ describe('Teile einer Lektion', () => {
     expect(mix).toMatchObject({ xp: 5, fresh: false, done: 3, complete: true })
     expect(mix.record).toMatchObject({ xp: 15, doneAt: 50, lastAt: 400, count: 2 })
   })
-  it('Lektion ohne Teile: ein Teil, wie bisher', () => {
+  it('Lektion ohne Teile (etwa der Abschlusstest): ein Teil, wie bisher', () => {
     const one = { id: 'l2', level: 1, kind: 'test' as const }
     const a = finishPart(undefined, one, 0, 100)
-    expect(a).toMatchObject({ xp: 20, fresh: true, complete: true })
+    expect(a).toMatchObject({ xp: 100, fresh: true, complete: true })
     expect(a.record.doneAt).toBe(100)
-    expect(finishPart(a.record, one, 'mix', 200)).toMatchObject({ xp: 10, fresh: false })
+    expect(finishPart(a.record, one, 'mix', 200)).toMatchObject({ xp: 50, fresh: false })
   })
 })
 
@@ -215,5 +227,27 @@ describe('XP für Knoten', () => {
     expect(first).toMatchObject({ xp: 10, fresh: true, complete: true })
     expect(finishPart(first.record, cv, 0, 200)).toMatchObject({ xp: 5, fresh: false })
     expect(lessonXp('gespraech', false)).toBe(10)
+  })
+})
+
+describe('Anfangszeit (Karte „Neu im Chinesischen?“)', () => {
+  const path = [
+    { id: 'l1', kind: 'neu' as const },
+    { id: 't1', kind: 'wiederholung' as const },
+    { id: 'l2', kind: 'neu' as const },
+    { id: 'l3', kind: 'neu' as const },
+    { id: 'l4', kind: 'neu' as const },
+  ]
+
+  it('bis drei neue Lektionen geschafft sind', () => {
+    expect(BEGINNER_LESSONS).toBe(3)
+    expect(beginnerPhase(path, new Set())).toBe(true)
+    expect(beginnerPhase(path, new Set(['l1', 'l2']))).toBe(true)
+    expect(beginnerPhase(path, new Set(['l1', 'l2', 'l3']))).toBe(false)
+  })
+
+  it('Tests und Knoten zählen nicht mit', () => {
+    expect(beginnerPhase(path, new Set(['l1', 't1', 'l2']))).toBe(true)
+    expect(beginnerPhase(path, new Set(['l1', 't1', 'l2', 'x9']))).toBe(true)
   })
 })

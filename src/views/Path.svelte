@@ -1,3 +1,8 @@
+<script module lang="ts">
+  /** zuletzt oben gezeigte Tagesserie (bleibt erhalten, während man eine Lektion oder Übung macht) */
+  let headerDays: number | undefined
+</script>
+
 <script lang="ts">
   // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen, dazwischen Training (gemischte Übung zu den
   // Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag, vorerst zum Lesen) und
@@ -16,17 +21,18 @@
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
   // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
   // nächsten Lektion (#/?hsk=2).
-  // Ein Tipp auf den Kopf einer Einheit zeigt eine kurze Übersicht: Themen (die Lektionstitel), Umfang, was außer den
-  // Lektionen kommt, eigener Stand, dazu ein Verweis auf den Lehrplan (lib/syllabus.ts, unitOverview).
+  // Ein Tipp auf den Kopf einer Einheit zeigt eine kurze Übersicht: Umfang, was man lernt (ein, zwei Sätze, Unit.goal),
+  // was außer den Lektionen kommt, eigener Stand, dazu ein Verweis auf den Lehrplan (lib/syllabus.ts, unitOverview).
   // Vorspringen: Die erste Lektion einer noch gesperrten Einheit trägt unter ihrer Beschriftung „Springen“ (wo sonst
   // „Als Nächstes“ steht); Antippen öffnet „Zu Einheit N springen?“, ebenso der Knopf im Fenster jedes anderen
-  // gesperrten Knotens der Einheit. Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
+  // gesperrten Knotens der Einheit (dort neben dem grauen Knopf „Gesperrt“ mit Schloss statt des Start-Knopfs). Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   import { onMount, tick } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
+  import RollNumber from '../components/RollNumber.svelte'
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
@@ -43,14 +49,16 @@
     type PathUnitSteps,
   } from '../lib/content'
   import { course } from '../lib/course.svelte'
+  import { EXAM_MINUTES, examTaskCount } from '../lib/exam'
   import { isIconName, type IconName } from '../lib/icons'
-  import { currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
+  import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
+  import { showMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
-  import { streak } from '../lib/streak.svelte'
+  import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
 
   const data = course.data!
@@ -115,7 +123,20 @@
 
   let picker = $state(false)
   /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe in der Kopfzeile) */
+  /** Karte „Neu im Chinesischen?“ oben, bis die ersten Lektionen geschafft sind */
+  const beginner = $derived(beginnerPhase(data.path, done))
+  /** Momo erklärt kurz Zeichen, Pinyin und Töne; auf der zweiten Seite bleibt der Tab „Üben“ scharf. Ohne seinen Text: Töne */
+  function explainBasics() {
+    const shown = showMomo(['einstieg'], { spot: (_, page) => (page === 1 ? document.querySelector('.tabbar [data-tab="/ueben"]') : null) })
+    if (!shown) go('/toene')
+  }
   let streakOpen = $state(false)
+  // Tagesserie oben: Ist sie gewachsen, seit die Anzeige sie zuletzt zeigte (etwa nach der ersten Lektion des Tages),
+  // zählt die Zahl beim Zurückkommen einmal sichtbar weiter und die Anzeige leuchtet kurz auf
+  const streakFrom = streakRiseFrom(headerDays, streak.days)
+  $effect(() => {
+    headerDays = streak.days
+  })
   let xpOpen = $state(false)
   /** Stand der angezeigten Stufe für den XP-Balken */
   const shownSummary = $derived(summaries.find((x) => x.level === shown))
@@ -164,6 +185,18 @@
     jumpUnit = units.find((u) => u.id === unitId) ?? null
   }
 
+  /** Tipp auf „Gesperrt“: kurz rot, das Schloss wackelt; ein neuer Tipp startet die Rückmeldung von vorn */
+  let denied = $state(false)
+  let deniedTimer = 0
+  function deny() {
+    clearTimeout(deniedTimer)
+    denied = false
+    requestAnimationFrame(() => {
+      denied = true
+      deniedTimer = window.setTimeout(() => (denied = false), 520)
+    })
+  }
+
   /** aus der Übersicht einer Einheit in den Lehrplan, dort gleich bei dieser Einheit */
   function moreAbout(u: PathUnitSteps) {
     overview = null
@@ -188,8 +221,11 @@
     go(stepPath(s))
   }
 
-  /** Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts */
-  const KIND_ICONS: Readonly<Record<PathStep['kind'], IconName>> = {
+  /**
+   * Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts. Zeichen-Knoten
+   * tragen statt eines Symbols das Zeichen 字, wie die Kachel „Zeichen üben“ unter „Üben“.
+   */
+  const KIND_ICONS: Readonly<Record<Exclude<PathStep['kind'], 'zeichen'>, IconName>> = {
     neu: 'pencil',
     wiederholung: 'clipboardCheck',
     test: 'trophy',
@@ -201,6 +237,10 @@
 
   /** Lektionen, die ein Training übt: „Lektion 1 bis 3“ */
   const trainingLabel = (t: PathNodeEntry) => lessonRange(trainingLessons(data.steps, t)) || 'Gemischte Übung'
+  /** Lektionen, aus denen die Zeichen eines Zeichen-Knotens stammen */
+  const zeichenLabel = (z: PathNodeEntry) => lessonRange(data.path.filter((l) => z.covers?.includes(l.id)))
+  /** Wörter eines Zeichen-Knotens zum Anzeigen */
+  const zeichenWords = (z: PathNodeEntry) => (z.write ?? []).flatMap((k) => data.words.get(k) ?? [])
 
   /** Beschriftung neben einem Knoten: kurzer Titel und eine kleine Zeile darunter */
   function label(s: PathStep): { title: string; sub: string } {
@@ -213,6 +253,8 @@
         return { title: 'Abschlusstest', sub: `alles aus HSK ${s.level}` }
       case 'training':
         return { title: 'Training', sub: trainingLabel(s) }
+      case 'zeichen':
+        return { title: s.title, sub: zeichenLabel(s) }
       case 'geschichte':
         return { title: s.title, sub: 'Geschichte' }
       case 'gespraech':
@@ -224,11 +266,13 @@
 
   /** Kopfzeile im Fenster eines Knotens */
   function popupTitle(s: PathStep): string {
+    if (s.kind === 'test') return s.title
     if (!isNodeStep(s)) return `Lektion ${s.number} · ${s.title}`
+    if (s.kind === 'zeichen') return `${s.title} · ${zeichenLabel(s)}`
     return `${KIND_NAMES[s.kind]} · ${s.kind === 'training' ? trainingLabel(s) : s.title}`
   }
 
-  const KIND_NAMES: Readonly<Record<PathNodeEntry['kind'], string>> = {
+  const KIND_NAMES: Readonly<Record<Exclude<PathNodeEntry['kind'], 'zeichen'>, string>> = {
     training: 'Training',
     geschichte: 'Geschichte',
     gespraech: 'Gespräch',
@@ -242,6 +286,7 @@
   function startLabel(s: PathStep, st: StepState): string {
     const total = totalOf(s)
     const n = partsOf(s)
+    if (s.kind === 'test') return st === 'done' ? 'Noch einmal ablegen' : 'Zur Prüfung'
     if (s.kind === 'geschichte' || s.kind === 'gespraech') return again(s, st) ? 'Noch einmal lesen' : 'Lesen'
     if (again(s, st)) return s.kind === 'neu' ? 'Wiederholen' : 'Noch einmal üben'
     if (total === 1) return 'Starten'
@@ -281,11 +326,14 @@
       <button
         class="pill flame"
         class:lit={streak.today}
+        class:ignite={streakFrom !== undefined}
+        class:streak-pop={streakFrom !== undefined}
+        style:--pop-delay="0.45s"
         aria-haspopup="dialog"
         aria-label="{streak.days} {streak.days === 1 ? 'Tag' : 'Tage'} in Folge"
         onclick={() => (streakOpen = true)}
       >
-        <Icon name="flame" size={18} />{streak.days}
+        <Icon name="flame" size={18} /><RollNumber from={streakFrom} to={streak.days} delay={500} />
       </button>
       <button class="pill xp" aria-haspopup="dialog" onclick={() => (xpOpen = true)}>{progress.xp} XP</button>
     </div>
@@ -294,12 +342,12 @@
 
 <div class="page no-dock">
   <div class="main" bind:this={way}>
-    {#if data.tones && !done.size}
-      <button class="card tones-hint" onclick={() => go('/toene')}>
+    {#if data.tones && beginner}
+      <button class="card tones-hint" aria-haspopup="dialog" onclick={explainBasics}>
         <span class="hint-marks" aria-hidden="true"><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span>
         <span class="hint-text">
           <strong>Neu im Chinesischen?</strong>
-          <span class="muted small">Hör dir vorher die vier Töne an. Erklärung und Hörübung findest du unter „Üben“.</span>
+          <span class="muted small">Kurz erklärt: Zeichen, Pinyin und Töne.</span>
         </span>
         <Icon name="chevron" />
       </button>
@@ -345,7 +393,12 @@
                   <span class="spot" aria-hidden="true">
                     {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
                     <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
-                    <span class="dot" class:ringed={ring}><Icon name={KIND_ICONS[s.kind]} size={30} /></span>
+                    <span class="dot" class:ringed={ring}
+                      >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else}<Icon
+                          name={KIND_ICONS[s.kind]}
+                          size={30}
+                        />{/if}</span
+                    >
                   </span>
                   <span class="label">
                     <span class="title">{lb.title}</span>
@@ -448,7 +501,21 @@
   <Popup title={popupTitle(l)} sheet onclose={() => (open = null)}>
     <!-- Teile und Start-Knopf in der Farbe der Einheit -->
     <div class="tint {unitHue(l.unitNumber)}">
+      {#if l.kind === 'test'}
+        <!-- klar als längere Prüfung erkennbar, nicht als schnelle Lektion (Startseite: views/Exam.svelte) -->
+        <p class="exam-facts">
+          <Icon name="trophy" size={18} /><span
+            >{@render dotted(['Prüfung', `${examTaskCount((data.readings.get(l.level) ?? []).length > 0)} Aufgaben`, `etwa ${EXAM_MINUTES} Minuten`])}</span
+          >
+        </p>
+      {/if}
       {#if l.goal}<p class="goal">{l.goal}</p>{/if}
+      {#if l.kind === 'zeichen'}
+        <p class="goal">Ein paar Zeichen aus den Lektionen davor: erst die Strichfolge ansehen und nachzeichnen, dann aus dem Kopf schreiben.</p>
+        <p class="write-words zh" lang="zh-Hans">
+          {#each zeichenWords(l) as w, i (w.s + w.n)}{#if i}<span class="gap"></span>{/if}<span class="nowrap">{w.s}</span>{/each}
+        </p>
+      {/if}
       {#if total > 1}
         <div class="pop-parts">
           <span class="segments" aria-hidden="true">
@@ -462,12 +529,16 @@
       {#if openState === 'soon'}
         <p class="notice">Kommt später: Für den Podcast fehlt noch die Aufnahme.</p>
       {:else if openState === 'locked' && canJump(l.unitId)}
-        <p class="notice">Einheit {l.unitNumber} ist noch nicht dran. Wenn du den Stoff davor schon kannst, spring einfach hin.</p>
-        <button class="btn block start jump-btn" onclick={() => askJump(l.unitId)}
-          ><Icon name="jump" size={20} />Zu Einheit {l.unitNumber} springen</button
-        >
+        <!-- statt des Start-Knopfs zwei gleich große Knöpfe: der Ausweg zurückhaltend, rechts das Schloss -->
+        <div class="start lock-row">
+          <button class="btn jump-btn" onclick={() => askJump(l.unitId)} aria-label="Zu Einheit {l.unitNumber} springen"
+            ><Icon name="jump" size={20} />Springen</button
+          >
+          {@render lockButton()}
+        </div>
       {:else if openState === 'locked'}
-        <p class="notice">Erst die Schritte davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
+        <div class="start">{@render lockButton()}</div>
+        <p class="lock-hint">Erst die Schritte davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
       {:else}
         {#if l.kind === 'neu' && total > 1 && again(l, openState)}
           <p class="again">Die Wiederholung fragt Sätze und Wörter aus allen Teilen gemischt ab, jedes Mal eine andere Auswahl.</p>
@@ -478,6 +549,13 @@
   </Popup>
 {/if}
 
+<!-- gesperrt: antippbar, damit es eine Rückmeldung gibt (kurz rot, das Schloss wackelt); öffnet nichts -->
+{#snippet lockButton()}
+  <button class="btn block locked" class:denied aria-disabled="true" onclick={deny}
+    ><span class="lock-icon"><Icon name="lock" size={20} /></span>Gesperrt</button
+  >
+{/snippet}
+
 <!-- Aufzählung mit Mittelpunkten; umbrochen wird nur zwischen den Einträgen -->
 {#snippet dotted(list: readonly string[])}
   {#each list as item, i (i)}<span class="nowrap">{item}</span>{#if i < list.length - 1}{' · '}{/if}{/each}
@@ -487,10 +565,10 @@
   {@const u = overview}
   {@const o = unitOverview(u.steps, done, data.words, data.grammar)}
   <Popup title="Einheit {u.number} · {u.title}" sheet onclose={() => (overview = null)}>
-    <!-- kurz: Umfang, Themen, was sonst kommt, eigener Stand; alles Weitere steht im Lehrplan -->
+    <!-- kurz: Umfang, was man lernt, was sonst kommt, eigener Stand; alles Weitere steht im Lehrplan -->
     <div class="tint {unitHue(u.number)}">
       <p class="ov-facts">{@render dotted(o.facts)}</p>
-      <p class="ov-row"><span class="ov-label">Themen</span><span>{@render dotted(o.topics)}</span></p>
+      {#if u.goal}<p class="ov-row"><span class="ov-label">Was du lernst</span><span>{u.goal}</span></p>{/if}
       {#if o.extras.length}<p class="ov-row"><span class="ov-label">Außerdem</span><span>{@render dotted(o.extras)}</span></p>{/if}
       <div class="ov-state">
         <span class="bar" aria-hidden="true"><span style="width: {o.complete ? 100 : o.lessons ? (100 * o.done) / o.lessons : 0}%"></span></span>
@@ -586,10 +664,18 @@
     background: var(--surface);
     color: var(--ink);
     font: inherit;
-    font-size: 0.9rem;
+    /* wächst mit der Schriftgröße (Optionen) nur bis 17 px, damit „Lernen“ daneben am Handy ganz lesbar bleibt */
+    font-size: min(0.9rem, 17px);
     font-weight: 700;
     white-space: nowrap;
     cursor: pointer;
+  }
+  /* größere Schrift (Optionen): Knöpfe etwas schmaler, damit „Lernen“ daneben am Handy ganz bleibt */
+  :global(:root[data-large-text]) .status {
+    gap: 4px;
+  }
+  :global(:root[data-large-text]) .pill {
+    padding: 0 9px;
   }
   .pill:active {
     background: var(--surface-2);
@@ -610,6 +696,19 @@
   }
   .flame.lit :global(svg) {
     color: var(--hint);
+  }
+  /* Serie gerade gewachsen: Die Flamme geht an, während die Anzeige aufleuchtet (.streak-pop in app.css) */
+  .flame.ignite :global(svg) {
+    animation: flame-ignite 0.6s 0.4s ease-out both;
+  }
+  @keyframes flame-ignite {
+    from {
+      color: var(--muted);
+      transform: scale(0.8);
+    }
+    60% {
+      transform: scale(1.3);
+    }
   }
   /* Auswahl der Stufe mit ihrem Stand */
   .levels {
@@ -940,8 +1039,15 @@
     background: var(--u-soft);
     border-color: var(--u-soft);
   }
-  .stop.locked .dot :global(svg) {
+  .stop.locked .dot :global(svg),
+  .stop.locked .dot .glyph {
     opacity: 0.55;
+  }
+  /* Zeichen-Knoten: das Zeichen 字 statt eines Symbols, etwa so groß wie die Symbole */
+  .glyph {
+    font-family: var(--font-zh);
+    font-size: 30px;
+    line-height: 1;
   }
   /* Podcast ohne Aufnahme: gestrichelter Rand, Symbol blass */
   .stop.soon .dot {
@@ -966,12 +1072,18 @@
     text-align: right;
   }
   /* etwas kleiner, damit lange Wörter wie „Entschuldigung!“ am Handy ganz in die Spalte passen (ohne Silbentrennung,
-     die Safari auch dort setzt, wo das Wort in die nächste Zeile passt) */
+     die Safari auch dort setzt, wo das Wort in die nächste Zeile passt). Bei größerer Schrift (Optionen) passen sie
+     nicht mehr: Dann trennt die Silbentrennung, und wo sie nicht greift, bricht das Wort am Zeilenende um, statt über
+     den Rand zu laufen. */
   .title {
     font-size: 0.95rem;
     font-weight: 700;
     line-height: 1.25;
-    overflow-wrap: break-word;
+    overflow-wrap: anywhere;
+  }
+  :global(:root[data-large-text]) .title {
+    -webkit-hyphens: auto;
+    hyphens: auto;
   }
   .sub {
     font-size: 0.84rem;
@@ -1023,6 +1135,28 @@
   .goal {
     margin: 2px 0 0;
     line-height: 1.45;
+  }
+  /* Wörter eines Zeichen-Knotens, groß und mit Abstand */
+  .write-words {
+    margin: 12px 0 0;
+    font-size: 1.7rem;
+    line-height: 1.4;
+  }
+  .write-words .gap {
+    display: inline-block;
+    width: 0.6em;
+  }
+  .exam-facts {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 8px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .exam-facts :global(svg) {
+    flex: none;
   }
   .pop-parts {
     display: flex;
@@ -1114,11 +1248,65 @@
     line-height: 1.4;
     opacity: 0.85;
   }
-  .jump-btn {
+  /* gesperrter Knoten: grauer Knopf mit Schloss an der Stelle des Start-Knopfs, in einer springbaren Einheit links
+     daneben gleich groß der Sprung, nur umrandet in der Farbe der Einheit */
+  .btn.locked {
+    background: var(--surface-2);
+    border-color: transparent;
+    color: var(--muted);
+    cursor: default;
+    transition:
+      background-color 0.4s ease-out,
+      border-color 0.4s ease-out,
+      color 0.4s ease-out;
+  }
+  /* Rückmeldung beim Antippen: kurz rot, dann zurück; das Schloss wackelt wie beim Rütteln */
+  .btn.locked.denied {
+    background: var(--bad-soft);
+    border-color: var(--bad);
+    color: var(--bad);
+    transition-duration: 0.06s;
+  }
+  .lock-icon {
     display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
+    transform-origin: 50% 15%;
+  }
+  .denied .lock-icon {
+    animation: lock-wiggle 0.45s ease-in-out;
+  }
+  @keyframes lock-wiggle {
+    20% {
+      transform: rotate(-16deg);
+    }
+    40% {
+      transform: rotate(13deg);
+    }
+    60% {
+      transform: rotate(-8deg);
+    }
+    80% {
+      transform: rotate(4deg);
+    }
+  }
+  .lock-row {
+    display: flex;
+    gap: 10px;
+  }
+  .lock-row > .btn {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 12px;
+  }
+  .jump-btn {
+    background: transparent;
+    border: 1.5px solid var(--u);
+    color: var(--u);
+  }
+  .lock-hint {
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.45;
   }
   /* Übersicht einer Einheit: wenige Zeilen, Beschriftung klein über dem Text */
   .nowrap {

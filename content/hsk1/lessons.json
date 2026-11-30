@@ -5,6 +5,7 @@
       "id": "h1-u01",
       "title": "Begrüßen und vorstellen",
       "icon": "card",
+      "goal": "Du lernst, Menschen zu begrüßen, dich vorzustellen und andere nach Namen und Herkunft zu fragen. Danach kannst du schon ein kurzes Kennenlerngespräch führen.",
       "lessons": [
         {
           "id": "h1-l01",
@@ -1261,7 +1262,7 @@
         {
           "id": "h1-st01",
           "title": "Zweimal Wang",
-          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -1371,6 +1372,7 @@
       "id": "h1-u02",
       "title": "Zahlen und Familie",
       "icon": "house",
+      "goal": "Du lernst die Zahlen, fragst nach dem Alter und erzählst von deiner Familie. Außerdem zählst du Menschen und Dinge und fragst, wie viele es sind.",
       "lessons": [
         {
           "id": "h1-l08",
@@ -2203,7 +2205,7 @@
         {
           "id": "h1-st02",
           "title": "Zwei große Schwestern",
-          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -2307,6 +2309,7 @@
       "id": "h1-u03",
       "title": "Orte",
       "icon": "pin",
+      "goal": "Du lernst zu sagen, wo du bist, wohin du gehst und wo etwas liegt. Dazu fragst du höflich nach dem Weg und erzählst, wo du wohnst und arbeitest.",
       "lessons": [
         {
           "id": "h1-l14",
@@ -3112,7 +3115,7 @@
         {
           "id": "h1-st03",
           "title": "Vorne oder hinten?",
-          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -3217,6 +3220,7 @@
       "id": "h1-u04",
       "title": "Essen und Trinken",
       "icon": "bowl",
+      "goal": "Du lernst, über Essen und Trinken zu sprechen, Wünsche zu äußern und zu bestellen. Außerdem lobst du das Essen und bietest Gästen etwas an.",
       "lessons": [
         {
           "id": "h1-l20",
@@ -3915,7 +3919,7 @@
         {
           "id": "h1-st04",
           "title": "Jiaozi statt Hamburger",
-          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -4014,6 +4018,7 @@
       "id": "h1-u05",
       "title": "Zeit und Alltag",
       "icon": "clock",
+      "goal": "Du lernst, Uhrzeit und Datum zu nennen und zu fragen, wann etwas passiert und wie lange es dauert. Damit erzählst du von deinem Alltag.",
       "lessons": [
         {
           "id": "h1-l25",
@@ -4737,7 +4742,7 @@
         {
           "id": "h1-st05",
           "title": "Niemand da",
-          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -4833,6 +4838,7 @@
       "id": "h1-u06",
       "title": "Einkaufen",
       "icon": "bag",
+      "goal": "Du lernst einzukaufen: nach dem Preis fragen, handeln und Kleidung beschreiben. Dazu sprichst du über Haustiere und Geräte.",
       "lessons": [
         {
           "id": "h1-l30",
@@ -5364,7 +5370,7 @@
         {
           "id": "h1-st06",
           "title": "Hund, Katze, Bruder",
-          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -5449,6 +5455,7 @@
       "id": "h1-u07",
       "title": "Freizeit",
       "icon": "kite",
+      "goal": "Du lernst, über Hobbys und das Wetter zu sprechen und zu sagen, was du kannst und darfst. Dazu fragst du im Unterricht nach und sagst, womit du unterwegs bist.",
       "lessons": [
         {
           "id": "h1-l34",
@@ -6325,7 +6332,7 @@
         {
           "id": "h1-st07",
           "title": "Ein Lied für Regentage",
-          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -6418,6 +6425,7 @@
       "id": "h1-u08",
       "title": "Erlebnisse und Menschen",
       "icon": "camera",
+      "goal": "Du lernst zu erzählen, was du gemacht hast und was gerade passiert. Außerdem machst du Vorschläge, telefonierst und sprichst über Freundschaft und Liebe.",
       "lessons": [
         {
           "id": "h1-l39",
@@ -7217,7 +7225,7 @@
         {
           "id": "h1-st08",
           "title": "Ein Sonntag bei Paul",
-          "goal": "Du liest eine kurze Geschichte und beantwortest zwei Fragen dazu.",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
           "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
@@ -7312,115 +7320,7 @@
           "grammar": [],
           "sentences": [],
           "practice": [],
-          "review": [
-            "h1-l03-s09",
-            "h1-l04-s08",
-            "h1-l05-s14",
-            "h1-l06-s14",
-            "h1-l09-s09",
-            "h1-l10-s09",
-            "h1-l12-s11",
-            "h1-l15-s11",
-            "h1-l16-s11",
-            "h1-l17-s15",
-            "h1-l18-s13",
-            "h1-l20-s16",
-            "h1-l21-s15",
-            "h1-l22-s10",
-            "h1-l23-s10",
-            "h1-l23-s12",
-            "h1-l25-s03",
-            "h1-l25-s18",
-            "h1-l26-s05",
-            "h1-l26-s18",
-            "h1-l27-s13",
-            "h1-l28-s21",
-            "h1-l30-s04",
-            "h1-l30-s17",
-            "h1-l31-s21",
-            "h1-l32-s17",
-            "h1-l34-s15",
-            "h1-l35-s07",
-            "h1-l35-s21",
-            "h1-l36-s13",
-            "h1-l37-s07",
-            "h1-l37-s15",
-            "h1-l39-s03",
-            "h1-l39-s23",
-            "h1-l40-s13",
-            "h1-l41-s05",
-            "h1-l41-s06",
-            "h1-l41-s16",
-            "h1-l42-s04",
-            "h1-l42-s14"
-          ],
-          "write": [
-            "对|dui4",
-            "男|nan2",
-            "爱|ai4"
-          ],
-          "parts": [
-            {
-              "review": [
-                "h1-l03-s09",
-                "h1-l04-s08",
-                "h1-l05-s14",
-                "h1-l06-s14",
-                "h1-l09-s09",
-                "h1-l10-s09",
-                "h1-l12-s11",
-                "h1-l15-s11"
-              ]
-            },
-            {
-              "review": [
-                "h1-l16-s11",
-                "h1-l17-s15",
-                "h1-l18-s13",
-                "h1-l20-s16",
-                "h1-l21-s15",
-                "h1-l22-s10",
-                "h1-l23-s10",
-                "h1-l23-s12"
-              ]
-            },
-            {
-              "review": [
-                "h1-l25-s03",
-                "h1-l25-s18",
-                "h1-l26-s05",
-                "h1-l26-s18",
-                "h1-l27-s13",
-                "h1-l28-s21",
-                "h1-l30-s04",
-                "h1-l30-s17"
-              ]
-            },
-            {
-              "review": [
-                "h1-l31-s21",
-                "h1-l32-s17",
-                "h1-l34-s15",
-                "h1-l35-s07",
-                "h1-l35-s21",
-                "h1-l36-s13",
-                "h1-l37-s07",
-                "h1-l37-s15"
-              ]
-            },
-            {
-              "review": [
-                "h1-l39-s03",
-                "h1-l39-s23",
-                "h1-l40-s13",
-                "h1-l41-s05",
-                "h1-l41-s06",
-                "h1-l41-s16",
-                "h1-l42-s04",
-                "h1-l42-s14"
-              ]
-            }
-          ],
+          "review": [],
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-29"

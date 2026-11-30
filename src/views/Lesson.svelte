@@ -1,15 +1,18 @@
 <script lang="ts">
   // Ein Teil einer Lektion (#/lektion?id=…), ein Training (#/lektion?id=h1-tr01: gemischte, etwas längere Runde zu den
-  // Lektionen davor), die freie Wiederholung (#/wiederholen) oder der Einstufungstest vor einem Sprung im Pfad
-  // (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine Sprechübungen, am Ende die
-  // Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
+  // Lektionen davor), das Training einer ganzen Einheit (#/lektion?einheit=…, empfohlen nach einem nicht bestandenen
+  // Abschlusstest; zählt wie eine Wiederholung), die freie Wiederholung (#/wiederholen) oder der Einstufungstest vor
+  // einem Sprung im Pfad (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine
+  // Sprechübungen, am Ende die Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
   // Dran ist der nächste offene Teil der Lektion (oder der aus teil=…, ab 1, wenn er schon offen ist); ist die Lektion
   // mit allen Teilen geschafft, eine gemischte Runde aus der ganzen Lektion.
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
   // (Fehler kommen später noch einmal, der Balken hat ein festes Ziel), lib/progress.svelte.ts speichert am Ende.
   // Wer mittendrin abbricht, verliert nur diese Runde.
   // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind.
-  import { onDestroy, onMount } from 'svelte'
+  // „Gerade nicht hören“ im Zahnrad (lib/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
+  // stille Fassung (withSilent in lib/lesson/plan.ts), auch die, die gerade dasteht, solange sie unbeantwortet ist.
+  import { onDestroy, onMount, untrack } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
@@ -29,12 +32,15 @@
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
-  import { lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
-  import type { Exercise } from '../lib/lesson/exercises'
+  import { insertKind, lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
+  import { autoplayOn, hearing } from '../lib/hearing.svelte'
+  import { shownExercise, type Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
-  import { missedWords } from '../lib/pinyin-mode'
+  import { roundHints } from '../lib/momo/hints'
+  import { momoWants, momoWord, queueMomo } from '../lib/momo/momo.svelte'
+  import { missedWords, showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
   import { levelSummaries, nextLesson, partsDone, stepStates } from '../lib/progress'
@@ -52,8 +58,11 @@
   const index = isReview || isPlacement ? -1 : data.path.findIndex((l) => l.id === lessonId)
   const lesson = index >= 0 ? data.path[index] : undefined
   const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
+  /** Training einer ganzen Einheit: ihre neuen Lektionen */
+  const unitLessons = isReview || isPlacement || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
+  const unitTraining = unitLessons.length ? { number: unitLessons[0].unitNumber, title: unitLessons[0].unitTitle } : undefined
   /** Lektionen, die das Training übt */
-  const trained = training ? trainingLessons(data.steps, training) : []
+  const trained = training ? trainingLessons(data.steps, training) : unitLessons
   /** Einstufungstest: Einheit, zu der man springen will, und was der Sprung von hier aus überspringt */
   const goalStep = isPlacement ? data.steps.find((s) => s.unitId === route.query.get('ziel')) : undefined
   const goal = goalStep ? { id: goalStep.unitId, number: goalStep.unitNumber, title: goalStep.unitTitle } : undefined
@@ -61,7 +70,7 @@
   /** Einstufungstest: aus welcher Einheit jedes abgefragte Wort und jeder Satz stammt */
   let unitOf = new Map<string, string>()
   /** in der Farbe ihrer Einheit (freie Wiederholung: Grundfarbe) */
-  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number
+  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number ?? unitTraining?.number
   const tint = unit ? `tint ${unitHue(unit)}` : undefined
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
@@ -72,6 +81,10 @@
   let session = $state.raw<Session | null>(null)
   /** die Übung, die gerade zu sehen ist (bleibt bei der Rückmeldung stehen, während die Runde schon weiterzählt) */
   let shown = $state.raw<SessionEntry | null>(null)
+  /** was davon zu sehen ist: bei „Gerade nicht hören“ statt einer Hörübung ihre stille Fassung */
+  let current = $state.raw<Exercise | null>(null)
+  /** zählt, wenn der Schalter die Übung tauscht, die gerade dasteht (zeichnet sie neu) */
+  let swap = $state(0)
   let step = $state(0)
   let feedback = $state<{ correct: boolean; note?: string; explain?: boolean; marks?: number[] } | null>(null)
   /** Sätze, deren wörtliche Übersetzung und Hinweis schon in einer Rückmeldung standen (je Runde einmal) */
@@ -113,6 +126,7 @@
   }
 
   onMount(async () => {
+    hearing.paused = false
     // Hörübungen nur, wenn die Aussprache geladen ist und automatisch spielen darf (sonst: Bus und Bahn)
     await waitForAudio(4000)
     const check = {
@@ -125,7 +139,7 @@
     if (placement) unitOf = placement.unitOf
     const planned = lesson
       ? planForLesson(data, index, items, Date.now(), check, seed, round)
-      : training
+      : training || unitTraining
         ? planForTraining(data, trained, check, seed)
         : isReview
           ? planForReview(data, reached(), items, Date.now(), check, seed)
@@ -135,11 +149,31 @@
       speakingNow() && !isPlacement ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
     // Einstufungstest: Fehler kommen nicht noch einmal, gewertet wird ohnehin nur der erste Versuch
     session = isPlacement ? startSession(plan, 0) : startSession(plan)
-    shown = currentEntry(session) ?? null
+    show(currentEntry(session))
     preloadAhead()
   })
 
-  onDestroy(stopAudio)
+  onDestroy(() => {
+    stopAudio()
+    hearing.paused = false
+  })
+
+  /** die nächste Übung zeigen */
+  function show(entry: SessionEntry | undefined) {
+    shown = entry ?? null
+    current = entry ? shownExercise(entry.ex, hearing.paused) : null
+  }
+
+  /** „Gerade nicht hören“ an oder aus; die Übung, die gerade dasteht, wechselt mit, solange sie unbeantwortet ist */
+  function setHearingPaused(paused: boolean) {
+    hearing.paused = paused
+    if (paused) stopAudio()
+    if (!shown || feedback) return
+    const ex = shownExercise(shown.ex, paused)
+    if (ex === current) return
+    current = ex
+    swap++
+  }
 
   /** Aussprache der nächsten Übungen vorab laden */
   function preloadAhead() {
@@ -162,7 +196,7 @@
       void finish()
       return
     }
-    shown = currentEntry(session) ?? null
+    show(currentEntry(session))
     step++
     preloadAhead()
   }
@@ -188,8 +222,8 @@
   }
 
   function result(correct: boolean, detail: { wrongItems?: string[]; note?: string; marks?: number[] } = {}) {
-    if (!session || !shown) return
-    const ex = shown.ex
+    if (!session || !shown || !current) return
+    const ex = current
     session = answer(session, correct, detail.wrongItems ?? [])
     // Lernsätze werden nicht vorgestellt: wörtliche Übersetzung und Hinweis stehen beim ersten Mal in der Rückmeldung
     const s = 'id' in ex && ex.kind !== 'grammar' ? data.sentences.get(ex.id) : undefined
@@ -198,7 +232,7 @@
     feedback = { correct, note: detail.note, explain, marks: detail.marks }
     feedbackAt = performance.now()
     // Lösung anhören: der ganze Satz nach dem Bauen und nach der Lücke, das Wort, wenn es gesucht war
-    if (!app.settings.autoplay) return
+    if (!autoplayOn()) return
     if (ex.kind === 'build' || ex.kind === 'gap') {
       const s = data.sentences.get(ex.id)
       if (s) playSentence(s)
@@ -255,6 +289,9 @@
       } else if (isPlacement) {
         const res = await finishPlacement(r)
         placed = { result: placementResult(r.first, unitOf, skipped), xp: res.xp }
+      } else if (unitTraining) {
+        const res = await finishReview(r)
+        finished = { title: 'Training geschafft!', xp: res.xp, correct: r.correct, answered: r.answered, streakStarted: !before }
       } else {
         const res = await finishReview(r)
         finished = { title: 'Wiederholung geschafft!', xp: res.xp, correct: r.correct, answered: r.answered, streakStarted: !before }
@@ -317,9 +354,39 @@
     ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 ? (round === 'mix' ? ' · Wiederholung' : ` · Teil ${round + 1} von ${totalParts}`) : ''}`
     : training
       ? `Training: ${lessonRange(trained) || 'gemischt'}`
-      : isPlacement
-        ? 'Einstufungstest'
-        : 'Wiederholen'
+      : unitTraining
+        ? `Training: Einheit ${unitTraining.number} · ${unitTraining.title}`
+        : isPlacement
+          ? 'Einstufungstest'
+          : 'Wiederholen'
+
+  /**
+   * Momo erklärt Neues, wenn es zum ersten Mal drankommt (lib/momo/hints.ts): die erste Grammatikkarte, Lena, die erste
+   * Sprechübung, das erste fehlende Pinyin. Er kommt, wenn eine Übung erscheint, höchstens einmal je Runde und nicht im
+   * Einstufungstest; bei Lena bleibt ihre Karte scharf.
+   */
+  let momoShown = false
+  $effect(() => {
+    const ex = current
+    if (!ex || feedback || finished || placed || isPlacement || momoShown) return
+    const later = untrack(() => session?.queue.slice(1).map((e) => e.ex) ?? [])
+    const ids = roundHints(
+      ex,
+      later,
+      {
+        culture: (id) => insertKind(data.grammar.get(id)?.title ?? '').label === 'Kultur',
+        lenaWord: momoWord('lena'),
+        pinyinMissing: (keys) => app.settings.pinyin === 'automatisch' && keys.some((k) => !showsPinyin(pinyin, k)),
+        sentenceWords: (id) => data.sentences.get(id)?.words,
+      },
+      momoWants,
+    )
+    return queueMomo(ids, {
+      spot: (id) => (id === 'lena' ? document.querySelector('.card-in .prompt') : null),
+      onshow: () => (momoShown = true),
+    })
+  })
+
   const asWord = (ex: Exercise) => (ex.kind === 'word-choice' ? data.words.get(ex.key) : undefined)
   const asSentence = (ex: Exercise) => (ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' ? data.sentences.get(ex.id) : undefined)
 </script>
@@ -333,7 +400,7 @@
   <div class="top">
     <button
       class="icon-btn"
-      aria-label={training ? 'Training schließen' : isReview ? 'Wiederholung schließen' : isPlacement ? 'Einstufungstest schließen' : 'Lektion schließen'}
+      aria-label={training || unitTraining ? 'Training schließen' : isReview ? 'Wiederholung schließen' : isPlacement ? 'Einstufungstest schließen' : 'Lektion schließen'}
       onclick={close}><Icon name="close" /></button
     >
     {#if finished || placed}
@@ -349,7 +416,7 @@
       >
         <span style="width: {100 * (session ? progressOf(session) : 0)}%"></span>
       </div>
-      <QuickMenu bind:open={menuOpen} />
+      <QuickMenu bind:open={menuOpen} hearingPaused={hearing.paused} onhearing={setHearingPaused} />
     {/if}
   </div>
 
@@ -373,29 +440,29 @@
         <p>Diese Einheit gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
-    {:else if !lesson && !training && !isReview && !isPlacement}
+    {:else if !lesson && !training && !unitTraining && !isReview && !isPlacement}
       <div class="empty">
         <p>Diese Lektion gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if !session}
-      <p class="muted center loading">{training ? 'Training' : isPlacement ? 'Einstufungstest' : 'Lektion'} wird vorbereitet …</p>
-    {:else if !shown}
+      <p class="muted center loading">{training || unitTraining ? 'Training' : isPlacement ? 'Einstufungstest' : 'Lektion'} wird vorbereitet …</p>
+    {:else if !shown || !current}
       <div class="empty">
         <p>
           {isReview
             ? 'Gerade gibt es nichts zu wiederholen. Mach zuerst eine Lektion.'
             : isPlacement
               ? 'Hier gibt es nichts abzufragen: Bis dahin ist keine Lektion mehr offen.'
-              : training
+              : training || unitTraining
               ? 'Für dieses Training gibt es noch keine Übungen.'
               : 'Diese Lektion hat noch keine Übungen.'}
         </p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else}
-      {#key step}
-        {@const ex = shown.ex}
+      {#key `${step}:${swap}`}
+        {@const ex = current}
         <div class="card-in">
           {#if ex.kind === 'word-intro'}
             <WordIntro key={ex.key} lessonLevel={lesson?.level} onnext={seen} />
@@ -419,8 +486,8 @@
     {/if}
   </div>
 
-  {#if feedback && shown}
-    {@const ex = shown.ex}
+  {#if feedback && current}
+    {@const ex = current}
     {@const w = asWord(ex)}
     {@const s = asSentence(ex)}
     <div class="feedback" class:good={feedback.correct} class:bad={!feedback.correct} role="status">
@@ -476,7 +543,7 @@
 
 {#if confirmExit}
   <Popup
-    title={training ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : isPlacement ? 'Test abbrechen?' : 'Lektion verlassen?'}
+    title={training || unitTraining ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : isPlacement ? 'Test abbrechen?' : 'Lektion verlassen?'}
     onclose={() => (confirmExit = false)}
   >
     <p>

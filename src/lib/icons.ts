@@ -30,6 +30,8 @@ export const ICONS = {
   clipboard:
     'M9 3.5h6v3H9zM8 5H6.5A1.5 1.5 0 0 0 5 6.5v13A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-13A1.5 1.5 0 0 0 17.5 5H16M8.5 11.5h7M8.5 15.5h5',
   speaker: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5ZM15.5 9a4.5 4.5 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11',
+  // Lautsprecher durchgestrichen: „Gerade nicht hören“ ist an (Zahnrad in der Lektion)
+  speakerOff: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5ZM16 9.5l5 5M21 9.5l-5 5',
   undo: 'M9 14 4.5 9.5 9 5M4.5 9.5H15a5 5 0 0 1 0 10h-3',
   flag: 'M6 21V4M6 4.5h11.5l-2.5 4.25 2.5 4.25H6',
   // Doktorhut (Tab „Üben“): Brett als Raute, Kappe mit runder Unterkante, Quaste an der rechten Ecke
@@ -65,6 +67,8 @@ export const ICONS = {
   kite: 'M12 2.5 18 9l-6 8.5L6 9l6-6.5ZM6 9h12M12 2.5v15M12 17.5c-1.5 1.2 1.5 2.3 0 3.5',
   camera:
     'M4.5 7.5h3L9 5h6l1.5 2.5h3A1.5 1.5 0 0 1 21 9v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18V9a1.5 1.5 0 0 1 1.5-1.5ZM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z',
+  // Bildschirm mit Abspielzeichen: Bereich mit echten Clips (lib/clips.ts, ruht)
+  clip: 'M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM10 9.25v5.5L14.5 12 10 9.25Z',
 } as const
 
 export type IconName = keyof typeof ICONS

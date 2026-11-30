@@ -2,12 +2,22 @@ import { getMeta, setMeta } from './db'
 import { loadAudioIndex } from './audio.svelte'
 import { loadCourse } from './course.svelte'
 import { loadWordIndex } from './data'
+import { loadMomo } from './momo/momo.svelte'
 import { pinyinModeOf } from './pinyin-mode'
 import { loadProgress } from './progress.svelte'
 import { refreshStreak, startStreakClock } from './streak.svelte'
+import { DEFAULT_TEXT_SIZE, isLargeText, rootFontSize, textSizeOf } from './text-size'
 import type { Settings, WordListInfo } from './types'
 
-const DEFAULT_SETTINGS: Settings = { theme: 'auto', autoplay: true, toneColors: false, pinyin: 'automatisch', unlockAll: false }
+const DEFAULT_SETTINGS: Settings = {
+  theme: 'auto',
+  autoplay: true,
+  toneColors: false,
+  pinyin: 'automatisch',
+  textSize: DEFAULT_TEXT_SIZE,
+  unlockAll: false,
+  momoAlways: false,
+}
 
 export const app = $state({
   ready: false,
@@ -18,13 +28,14 @@ export const app = $state({
 
 export async function initApp() {
   // Früher hieß die Pinyin-Einstellung showPinyin (nur an/aus); sie wird zur Stufe (pinyinModeOf). Einen Schalter für
-  // Sprechübungen (speak) gab es kurz; er entfällt, damit ein früher gespeichertes „aus“ nicht ohne Schalter hängen bleibt
-  const saved = await getMeta<Partial<Settings> & { showPinyin?: boolean; speak?: boolean }>('settings')
-  const { showPinyin: _old, speak: _speak, ...rest } = saved ?? {}
-  app.settings = { ...DEFAULT_SETTINGS, ...rest, pinyin: pinyinModeOf(saved) }
+  // Sprechübungen (speak) und einen für Momo (momo) gab es kurz; sie entfallen, damit ein früher gespeichertes „aus“
+  // nicht ohne Schalter hängen bleibt
+  const saved = await getMeta<Partial<Settings> & { showPinyin?: boolean; speak?: boolean; momo?: boolean }>('settings')
+  const { showPinyin: _old, speak: _speak, momo: _momo, ...rest } = saved ?? {}
+  app.settings = { ...DEFAULT_SETTINGS, ...rest, pinyin: pinyinModeOf(saved), textSize: textSizeOf(rest.textSize) }
   // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten
   void loadAudioIndex()
-  ;[app.wordLists] = await Promise.all([loadWordIndex(), refreshStreak(), loadProgress()])
+  ;[app.wordLists] = await Promise.all([loadWordIndex(), refreshStreak(), loadProgress(), loadMomo()])
   await loadCourse(app.wordLists)
   startStreakClock()
   applyTheme()
@@ -38,8 +49,14 @@ export async function saveSettings() {
   applyTheme()
 }
 
+/**
+ * Farbschema und Schriftgröße (lib/text-size.ts) am Wurzelelement setzen; data-large-text kennzeichnet Stufen über dem
+ * Standard (etwa für Silbentrennung in engen Spalten)
+ */
 export function applyTheme() {
   const root = document.documentElement
+  root.style.fontSize = rootFontSize(app.settings.textSize)
+  root.toggleAttribute('data-large-text', isLargeText(app.settings.textSize))
   const t = app.settings.theme
   if (t === 'auto') delete root.dataset.theme
   else root.dataset.theme = t

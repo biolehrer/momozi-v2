@@ -1,54 +1,35 @@
 <script lang="ts">
-  // Zwei Unterseiten des Bereichs „Üben“ (PracticeHub.svelte), früher der Tab „Zeichen“:
-  // - „Töne“ (#/toene): die vier Töne und der neutrale Ton zum Anhören, Tonpaare, Tonänderungen und die Hörübung
-  //   (#/toene-ueben). Inhalte aus content/toene.json; in den Lektionen stehen nur die konkreten Regeln am Beispiel.
-  // - „Zeichen üben“ (#/schreiben): Hier zieht später der heutige Funktionsumfang von Momozì ein (Schreiben mit
-  //   Strichfolge, Pinyin-, Ton- und Bedeutungsabfrage, eigene Decks). Datenform der Wörter ist dafür bereits gleich.
-  // Die alte Adresse #/zeichen (mit ?teil=schreiben) führt auf dieselben Seiten.
-  // Verbindung zum Lernpfad: Jede Lektion nennt unter `write` die Wörter, deren Zeichen in ihr geschrieben werden
-  // (content/hskN/lessons.json). Die Schreibübung kommt als eigene Übungsart in die Lektion, und hier lassen sich alle
-  // Schreibwörter der abgeschlossenen Lektionen frei wiederholen.
+  // „Töne“ (#/toene), Unterseite des Bereichs „Üben“ (PracticeHub.svelte), früher Teil des Tabs „Zeichen“: die vier
+  // Töne und der neutrale Ton zum Anhören, Tonpaare, Tonänderungen und die Hörübung (#/toene-ueben). Inhalte aus
+  // content/toene.json; in den Lektionen stehen nur die konkreten Regeln am Beispiel. „Zeichen üben“ hat einen eigenen
+  // Bereich (views/zeichen/).
   import Header from '../components/Header.svelte'
-  import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
-  import Pinyin from '../components/Pinyin.svelte'
   import RichText from '../components/RichText.svelte'
   import ToneContour from '../components/tones/ToneContour.svelte'
   import WordChip from '../components/tones/WordChip.svelte'
   import { audio, preloadKeys } from '../lib/audio.svelte'
   import { course } from '../lib/course.svelte'
-  import { doneLessons, progress } from '../lib/progress.svelte'
-  import { go, route } from '../lib/router.svelte'
+  import { go } from '../lib/router.svelte'
 
   const data = course.data!
   const tones = data.tones
 
-  type Part = 'toene' | 'schreiben'
-  const part: Part = !tones || route.path === '/schreiben' || route.query.get('teil') === 'schreiben' ? 'schreiben' : 'toene'
-
   // Beispiele vorab laden, damit schon das erste Antippen sofort klingt
   $effect(() => {
-    if (!tones || part !== 'toene' || !audio.ready) return
+    if (!tones || !audio.ready) return
     preloadKeys([
       ...tones.tones.flatMap((t) => t.examples),
       ...tones.contrasts.flatMap((c) => c.words),
       ...tones.rules.flatMap((r) => r.examples ?? []),
     ])
   })
-
-  const write = $derived.by(() => {
-    void progress.lessons
-    const done = doneLessons()
-    const keys = new Set(data.path.filter((l) => done.has(l.id)).flatMap((l) => l.write ?? []))
-    return [...keys].map((k) => data.words.get(k)).filter((w) => !!w)
-  })
 </script>
 
-<Header title={part === 'toene' ? 'Töne' : 'Zeichen üben'} backTo="/ueben" />
+<Header title="Töne" backTo="/ueben" />
 
-<div class="page stack ink" class:no-dock={part !== 'toene'}>
-
-  {#if part === 'toene' && tones}
+<div class="page stack" class:no-dock={!tones}>
+  {#if tones}
     <div class="intro">
       {#each tones.intro as p, i (i)}<p><RichText text={p} /></p>{/each}
       <p class="muted small">Tipp: Wörter antippen zum Anhören.</p>
@@ -127,24 +108,7 @@
       </div>
     </div>
   {:else}
-    <div class="notice">
-      Hier kommt das Zeichenlernen aus Momozì hin: Schreiben mit Strichfolge, Abfrage von Pinyin, Tönen und Bedeutung, eigene
-      Decks. Das Schreiben wird außerdem Teil der Lektionen: Jede Lektion legt fest, welche Zeichen in ihr geschrieben werden.
-    </div>
-
-    <p class="section-title">Zum Schreiben aus deinen Lektionen</p>
-    {#if write.length}
-      <div class="chips">
-        {#each write as w (w.s + w.n)}
-          <span class="wchip"><span class="muted small"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span></span>
-        {/each}
-      </div>
-      <p class="muted small">Die Schreibübung dazu folgt.</p>
-    {:else}
-      <p class="muted small">Noch keine. Sie erscheinen hier, sobald du Lektionen abschließt.</p>
-    {/if}
-
-    <a class="btn" href="https://biolehrer.github.io/momozi/" target="_blank" rel="noopener">Momozì öffnen</a>
+    <p class="muted">Die Töne sind noch nicht verfügbar.</p>
   {/if}
 </div>
 
@@ -236,19 +200,6 @@
   }
   .notes li + li {
     margin-top: 4px;
-  }
-  .wchip {
-    display: inline-flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 8px 12px;
-    border-radius: 12px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    line-height: 1.2;
-  }
-  .wchip .zh {
-    font-size: 1.8rem;
   }
   @media (min-width: 700px) {
     .tones,

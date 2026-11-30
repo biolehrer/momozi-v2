@@ -1,9 +1,7 @@
-// Wörter anzeigen und nachschlagen: das Abzeichen mit der HSK-Stufe (beim neuen Wort in der Lektion und im Tab
-// „Wörter“) und die Suche über die geprüften Wörter, also die HSK-Listen und die Zusatzwörter aus
-// content/extra-words.json. Das ungeprüfte Wörterbuch (HanDeDict) sucht der Tab getrennt davon mit derselben Suche.
-// Reine Rechenlogik ohne Svelte-Zustand.
+// Wörter anzeigen: das Abzeichen mit der HSK-Stufe (beim neuen Wort in der Lektion und in der Wortsuche unter „Zeichen
+// üben“) und die Reihenfolge der geprüften Wörter, also der HSK-Listen und der Zusatzwörter aus
+// content/extra-words.json. Die Suche selbst steht in lib/zeichen/search.ts. Reine Rechenlogik ohne Svelte-Zustand.
 import { newWordsOf, type Lesson } from './content.ts'
-import { searchKey } from './pinyin.ts'
 import type { Word } from './types.ts'
 
 /**
@@ -17,7 +15,7 @@ export function levelBadge(level: number | undefined, lessonLevel?: number): str
 
 export interface WordHit {
   w: Word
-  /** HSK-Stufe; fehlt bei Zusatzwörtern und im Wörterbuch */
+  /** HSK-Stufe; fehlt bei Zusatzwörtern */
   level?: number
 }
 
@@ -38,43 +36,4 @@ export function reviewedWords(
     .map(([k, w]) => ({ k, h: { w, level: wordLevel.get(k) } }))
     .sort((a, b) => rank(a.k) - rank(b.k))
     .map((x) => x.h)
-}
-
-/** 0: passt genau, 1: enthält die Eingabe */
-export type Match = 0 | 1
-
-/** einzelne Bedeutungen, klein geschrieben: „USA; Amerika“ → usa, amerika */
-function meanings(w: Word): string[] {
-  return [w.m, w.x ?? '']
-    .flatMap((m) => m.toLowerCase().split(/[;,/()]/))
-    .map((m) => m.trim())
-    .filter(Boolean)
-}
-
-/**
- * Passt ein Wort zur Eingabe? Genau (0): dieselben Zeichen, dasselbe Pinyin (Töne egal) oder eine ganze Bedeutung.
- * Teilweise (1): Die Zeichen oder eine Bedeutung enthalten die Eingabe; Bedeutungen erst ab zwei Buchstaben.
- */
-export function matchWord(w: Word, raw: string, key = searchKey(raw)): Match | undefined {
-  const q = raw.trim()
-  if (!q) return undefined
-  if (w.s === q || (key && searchKey(w.n) === key)) return 0
-  const m = q.toLowerCase()
-  const inMeaning = m.length > 1 && (w.m.toLowerCase().includes(m) || !!w.x?.toLowerCase().includes(m))
-  if (inMeaning && meanings(w).includes(m)) return 0
-  return inMeaning || w.s.includes(q) ? 1 : undefined
-}
-
-/** Treffer der Suche: genaue zuerst, sonst in der Reihenfolge von `hits` (siehe reviewedWords). Höchstens `limit`. */
-export function searchWords(hits: Iterable<WordHit>, raw: string, limit = 100): WordHit[] {
-  const key = searchKey(raw)
-  const found: { h: WordHit; m: Match }[] = []
-  for (const h of hits) {
-    const m = matchWord(h.w, raw, key)
-    if (m !== undefined) found.push({ h, m })
-  }
-  return found
-    .sort((a, b) => a.m - b.m)
-    .slice(0, limit)
-    .map((f) => f.h)
 }

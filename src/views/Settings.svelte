@@ -1,6 +1,10 @@
 <script lang="ts">
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
+  import Momo from '../components/momo/Momo.svelte'
+  import StorageSetting from '../components/StorageSetting.svelte'
+  import TextSizeSetting from '../components/TextSizeSetting.svelte'
+  import { momo, resetMomo } from '../lib/momo/momo.svelte'
   import type { PinyinMode } from '../lib/pinyin-mode'
   import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
   import { resetProgress } from '../lib/progress.svelte'
@@ -36,9 +40,16 @@
   ]
   const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
 
-  async function toggle(key: 'unlockAll', e: Event & { currentTarget: HTMLInputElement }) {
+  async function toggle(key: 'unlockAll' | 'momoAlways', e: Event & { currentTarget: HTMLInputElement }) {
     ;(app.settings as Settings)[key] = e.currentTarget.checked
     await saveSettings()
+  }
+
+  /** zum Testen: Momos Hinweise wieder zeigen (alle, an ihren Stellen) */
+  let momoReset = $state(false)
+  async function showMomoAgain() {
+    await resetMomo()
+    momoReset = true
   }
 
   /** Lernstand löschen: erst nachfragen (zweiter Tipp), dann löschen */
@@ -98,6 +109,25 @@
     </span>
     <input type="checkbox" class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
   </label>
+  <!-- Zum Testen: Momo (lib/momo) bei jedem Anlass statt nur beim ersten Mal, oder seine Hinweise einmal von vorn.
+       Ausschalten lässt er sich nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. -->
+  <div class="card stack" style="margin-top: 12px">
+    <label class="row">
+      <span class="momo-face" aria-hidden="true"><Momo size={40} /></span>
+      <span class="spacer">
+        <span>Momo jedes Mal zeigen</span>
+        <span class="muted small block"
+          >Zum Ausprobieren: Momo erklärt bei jedem Anlass, nicht nur beim ersten Mal (höchstens einmal je Runde).</span
+        >
+      </span>
+      <input type="checkbox" class="switch" checked={app.settings.momoAlways} onchange={(e) => toggle('momoAlways', e)} />
+    </label>
+    {#if momo.seen.length}
+      <button class="btn small" onclick={showMomoAgain}>Momos Hinweise zurücksetzen</button>
+    {:else if momoReset}
+      <span class="muted small">Momo zeigt seine Hinweise wieder, sobald die Stellen drankommen.</span>
+    {/if}
+  </div>
 
   <p class="section-title">Darstellung</p>
   <div class="segmented" role="group" aria-label="Farbschema">
@@ -105,6 +135,7 @@
       <button aria-pressed={app.settings.theme === th.id} onclick={() => setTheme(th.id)}>{th.label}</button>
     {/each}
   </div>
+  <div style="margin-top: 12px"><TextSizeSetting /></div>
   <label class="card row" style="margin-top: 12px">
     <span class="spacer">
       <span>Töne farbig</span>
@@ -126,11 +157,14 @@
     />
   </label>
 
+  <p class="section-title">Speicher</p>
+  <StorageSetting />
+
   <p class="section-title">Lernstand</p>
   <div class="card stack">
     <span class="muted small"
-      >Abgeschlossene Lektionen, XP, Lernkartei und Tagesserie liegen nur auf diesem Gerät. Im Prototyp kann der Lernstand bei
-      Updates verloren gehen.</span
+      >Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen nur auf diesem Gerät.
+      Im Prototyp kann der Lernstand bei Updates verloren gehen. Zurücksetzen behält deine eigenen Decks.</span
     >
     {#if resetDone}
       <span class="small">Lernstand gelöscht.</span>
@@ -164,6 +198,10 @@
 </div>
 
 <style>
+  .momo-face {
+    align-self: flex-start;
+    margin: -2px 0 -4px -2px;
+  }
   .tone-sample {
     font-size: 1.25em;
     white-space: nowrap;

@@ -18,8 +18,20 @@ import {
   translationOptions,
   wordOptions,
 } from './distractors'
-import { isIntro, itemsOf, type Exercise } from './exercises'
-import { arrange, canBuild, MAX_PRODUCE_RUN, mixBlock, PART_SECONDS, planLesson, planPractice, planReview, secondsOf, type PlanContext } from './plan'
+import { isIntro, isListening, itemsOf, shownExercise, type Exercise } from './exercises'
+import {
+  arrange,
+  canBuild,
+  MAX_PRODUCE_RUN,
+  mixBlock,
+  PART_SECONDS,
+  planLesson,
+  planPractice,
+  planReview,
+  secondsOf,
+  withSilent,
+  type PlanContext,
+} from './plan'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const WORDS = new Map<string, Word>([
@@ -699,5 +711,74 @@ describe('Teile einer Lektion', () => {
       expect(plan.some((e) => e.kind === 'word-choice' || e.kind === 'pairs')).toBe(true)
       expect(secondsOf(plan)).toBeLessThanOrEqual(PART_SECONDS)
     }
+  })
+})
+
+describe('Gerade nicht hören: stille Fassung jeder Hörübung (withSilent)', () => {
+  /** Form zum Vergleichen: Wort und Abfrageart oder Satz mit R/H/B/D */
+  const form = (e: Exercise | undefined) =>
+    e?.kind === 'word-choice'
+      ? `${e.key}:${e.mode}`
+      : e?.kind === 'translate'
+        ? `${e.id}:${e.prompt === 'zh' ? 'R' : 'H'}`
+        : e?.kind === 'build'
+          ? `${e.id}:${e.prompt === 'de' ? 'B' : 'D'}`
+          : e?.kind
+  const strip = (e: Exercise) => {
+    if (!('silent' in e)) return e
+    const { silent: _silent, ...rest } = e
+    return rest
+  }
+  const word = (mode: 'zh-de' | 'de-zh' | 'audio-zh'): Exercise => ({ kind: 'word-choice', key: '老师|lao3 shi1', mode, options: [] })
+  const translate = (id: string, prompt: 'zh' | 'audio'): Exercise => ({ kind: 'translate', id, prompt, options: [] })
+  const build = (id: string, prompt: 'de' | 'audio'): Exercise => ({ kind: 'build', id, prompt, tiles: [] })
+
+  it('jede Hörübung bekommt eine stille Übung mit demselben Wort oder Satz, die Runde selbst bleibt gleich', () => {
+    for (let seed = 1; seed <= 10; seed++) {
+      const c = ctx(seed)
+      const planned = planLesson(LESSON, c)
+      const plan = withSilent(planned, c)
+      expect(plan.some(isListening)).toBe(true)
+      expect(plan.map(strip)).toEqual(planned)
+      for (const e of plan) {
+        const silent = 'silent' in e ? e.silent : undefined
+        if (!isListening(e)) {
+          expect(silent).toBeUndefined()
+          continue
+        }
+        expect(silent).toBeDefined()
+        expect(isListening(silent!)).toBe(false)
+        expect(itemsOf(silent!)).toEqual(itemsOf(e))
+      }
+    }
+  })
+
+  it('nimmt eine Form, die die Runde für dieses Wort oder diesen Satz noch nicht hat', () => {
+    const c = ctx(3)
+    const silentOf = (plan: Exercise[]) => withSilent(plan, c).map((e) => form('silent' in e ? e.silent : undefined))
+    // Zeichen zum Gehörten: zur Bedeutung, gibt es die schon, Bedeutung zum Zeichen
+    expect(silentOf([word('audio-zh')])).toEqual(['老师|lao3 shi1:de-zh'])
+    expect(silentOf([word('de-zh'), word('audio-zh')])).toEqual([undefined, '老师|lao3 shi1:zh-de'])
+    // Übersetzung zum Gehörten: zum gelesenen Satz, gibt es den schon, nach der Übersetzung bauen
+    expect(silentOf([translate('s2', 'audio')])).toEqual(['s2:R'])
+    expect(silentOf([translate('s2', 'zh'), translate('s2', 'audio')])).toEqual([undefined, 's2:B'])
+    // nach dem Gehörten bauen: nach der Übersetzung, gibt es das schon, übersetzen
+    expect(silentOf([build('s2', 'audio')])).toEqual(['s2:B'])
+    expect(silentOf([build('s2', 'de'), build('s2', 'audio')])).toEqual([undefined, 's2:R'])
+    // zwei Hörübungen zum selben Satz: verschiedene stille Formen
+    expect(silentOf([translate('s3', 'audio'), translate('s3', 'audio')])).toEqual(['s3:R', 's3:B'])
+  })
+
+  it('ist keine Form mehr frei, bleibt es bei der ersten (ein Wort allein wird nicht gebaut)', () => {
+    const plan = withSilent([translate('s1', 'zh'), translate('s1', 'audio')], ctx(2))
+    expect(form('silent' in plan[1] ? plan[1].silent : undefined)).toBe('s1:R')
+  })
+
+  it('die Lektion zeigt die stille Fassung nur, solange der Schalter an ist', () => {
+    const [e] = withSilent([translate('s2', 'audio')], ctx(4))
+    expect(shownExercise(e, false)).toBe(e)
+    expect(form(shownExercise(e, true))).toBe('s2:R')
+    const reading = translate('s2', 'zh')
+    expect(shownExercise(reading, true)).toBe(reading)
   })
 })

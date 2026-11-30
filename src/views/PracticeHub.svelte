@@ -1,9 +1,11 @@
 <script lang="ts">
   // Bereich „Üben“ (Tab neben „Lernen“): alles, was zum Lernpfad dazukommt. Oben groß „Wiederholen“, die freie
   // Wiederholung der Lernkartei (#/wiederholen), mit den fälligen Wörtern und Sätzen (dueSummary in lib/memory.ts).
-  // Darunter die Grundlagen als Kacheln: Pinyin lernen (kommt später), Töne (Erklärung und Hörübung, #/toene), Zeichen
-  // üben (#/schreiben; dort zieht später Momozì ein) und Sprechen (Versuch, #/sprechen). Weitere Zusatzübungen kommen
-  // als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
+  // Darunter die Grundlagen als Kacheln: Pinyin lernen (kurzer Pfad in Etappen und die Silbentabelle, #/pinyin,
+  // views/pinyin/), Töne (Erklärung und Hörübung, #/toene), Zeichen üben (eigener Bereich aus Momozì mit Schreiben,
+  // Abfragen, Wortsuche und Decks, #/zeichen, views/zeichen/), Sprechen (Versuch, #/sprechen). Der Bereich mit Clips echter
+  // Sprecher (#/clips, lib/clips.ts) ruht und hat vorerst keine Kachel. Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
+  // Die Übungen dahinter gehören zu keiner Einheit und nehmen die Akzentfarbe Siegelrot (Knöpfe, Balken, Auswahl).
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import { course } from '../lib/course.svelte'
@@ -49,12 +51,13 @@
     </button>
 
     <div class="tiles">
-      <div class="tile hue-2 soon">
-        <span class="tile-icon glyph" aria-hidden="true">pīn</span>
-        <span class="tile-title">Pinyin lernen</span>
-        <span class="tile-sub">Laute und Schreibweise</span>
-        <span class="tag">Kommt später</span>
-      </div>
+      {#if data.pinyin}
+        <button class="tile hue-2" onclick={() => go('/pinyin')}>
+          <span class="tile-icon glyph" aria-hidden="true">pīn</span>
+          <span class="tile-title">Pinyin lernen</span>
+          <span class="tile-sub">Laute, Schreibweise und die große Silbentabelle</span>
+        </button>
+      {/if}
       {#if data.tones}
         <button class="tile hue-1" onclick={() => go('/toene')}>
           <span class="tile-icon marks" aria-hidden="true"
@@ -64,11 +67,10 @@
           <span class="tile-sub">Erklärung und Hörübung</span>
         </button>
       {/if}
-      <button class="tile hue-8" onclick={() => go('/schreiben')}>
-        <span class="tile-icon" aria-hidden="true"><Icon name="brush" size={26} /></span>
+      <button class="tile hue-8" onclick={() => go('/zeichen')}>
+        <span class="tile-icon hanzi zh" lang="zh-Hans" aria-hidden="true">字</span>
         <span class="tile-title">Zeichen üben</span>
-        <span class="tile-sub">Schreiben mit Strichfolge</span>
-        <span class="tag">Kommt bald</span>
+        <span class="tile-sub">Schreiben mit Strichfolge, Wörter und Decks</span>
       </button>
       <button class="tile hue-3" onclick={() => go('/sprechen')}>
         <span class="tile-icon" aria-hidden="true"><Icon name="mic" size={26} /></span>
@@ -196,9 +198,6 @@
   button.tile:active {
     background: var(--surface-2);
   }
-  .tile.soon {
-    cursor: default;
-  }
   .tile-icon {
     width: 50px;
     height: 50px;
@@ -210,9 +209,10 @@
     background: var(--u-soft);
     color: var(--u);
   }
-  .tile.soon .tile-icon,
-  .tile.soon .tile-title {
-    opacity: 0.6;
+  /* 字 (zì, Schriftzeichen) als Symbol für „Zeichen üben“ */
+  .hanzi {
+    font-size: 1.6rem;
+    line-height: 1;
   }
   .glyph {
     font-size: 1.05rem;

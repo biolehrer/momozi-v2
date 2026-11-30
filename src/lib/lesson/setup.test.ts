@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { buildPath, type GrammarPoint, type Lesson, type LessonFile, type Sentence } from '../content'
+import { buildPath, type GrammarPoint, type Lesson, type LessonFile, type ReadingText, type Sentence } from '../content'
 import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
-import { itemsOf, type Exercise } from './exercises'
-import { planForLesson, planForPlacement, planForReview, planForTraining, splitItems, type CourseIndex } from './setup'
+import { isListening, itemsOf, type Exercise } from './exercises'
+import { planForExam, planForLesson, planForPlacement, planForReview, planForTraining, splitItems, type CourseIndex } from './setup'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
@@ -295,5 +295,67 @@ describe('Einstufungstest', () => {
       expect(tiles.length).toBeGreaterThan(0)
       expect(tiles.some((k) => k.startsWith('猫'))).toBe(false)
     }
+  })
+})
+
+describe('Abschlusstest', () => {
+  // wie der Kurs oben, dazu eine Lücke in Lektion 2
+  const withDrill: LessonFile[] = structuredClone(files)
+  ;(withDrill[0].units[0].lessons[1] as Lesson).drills = [{ s: 's2', gap: 2, wrong: ['猫|mao1', '你|ni3'] }]
+  const c: CourseIndex = { ...course, path: buildPath(withDrill) }
+  const reading = (id: string): ReadingText => ({
+    id,
+    title: 'Text',
+    scene: 'Szene',
+    speakers: {},
+    lines: [],
+    questions: [{ type: 'pairs', words: [] }, ...[1, 2, 3, 4, 5].map((n) => ({ q: `Frage ${n}`, options: ['ja', 'nein'], answer: 0 }))],
+  })
+  const texts = [reading('pr1'), reading('pr2')]
+
+  it('Teile in Prüfungsreihenfolge; knappe Arten zuerst, jeder Satz und jedes Wort nur einmal', () => {
+    const { tasks, reading: chosen } = planForExam(c, 1, texts, 'pr1', audio, 1)
+    // die Lücke nimmt s2, Satzbau nach dem Gehörten s3 und s4; für die übrigen Satzarten bleibt nichts.
+    // Hören: sechs Wörter, das einzige aus Einheit 2 (猫) zuerst, weil sie am wenigsten Aufgaben hat
+    expect(tasks.map((t) => t.part)).toEqual([...Array(6).fill('hoeren'), 'lesen', ...Array(4).fill('lesetext'), 'satzbau', 'satzbau'])
+    expect(chosen).toBe('pr2')
+    const ex = tasks.flatMap((t) => (t.part === 'lesetext' ? [] : [t.ex]))
+    expect(ex[6]).toMatchObject({ kind: 'gap', id: 's2', gap: 2 })
+    expect(ex[6].kind === 'gap' && [...ex[6].options].sort()).toEqual(['你|ni3', '猫|mao1', '老师|lao3 shi1'])
+    expect(ex.slice(7).map((e) => e.kind === 'build' && [e.id, e.prompt])).toEqual([
+      ['s3', 'audio'],
+      ['s4', 'audio'],
+    ])
+    expect(ex.slice(0, 6).every((e) => e.kind === 'word-choice' && e.mode === 'audio-zh')).toBe(true)
+    const ids = ex.flatMap(itemsOf)
+    expect(new Set(ids).size).toBe(ids.length)
+    expect(tasks.find((t) => t.part !== 'lesetext' && itemsOf(t.ex).includes('w:猫|mao1'))).toMatchObject({ unit: 'u2' })
+    // Fragen zum Lesetext: nur Verständnisfragen, höchstens vier
+    expect(tasks.flatMap((t) => (t.part === 'lesetext' ? [t.q] : []))).toEqual([1, 2, 3, 4])
+  })
+
+  it('ohne Aufnahmen kein Hören; ohne Lesetext kein Lesetext', () => {
+    const silent = { word: () => false, sentence: () => false }
+    const { tasks, reading: chosen } = planForExam(c, 1, [], undefined, silent, 1)
+    expect(chosen).toBeUndefined()
+    expect(tasks.map((t) => (t.part === 'lesetext' ? t.part : t.slot))).toEqual(['gap', 'buildDe', 'buildDe'])
+  })
+
+  it('gleicher Startwert, gleicher Test; Stufe ohne Lektionen: nichts', () => {
+    expect(planForExam(c, 1, texts, undefined, audio, 5)).toEqual(planForExam(c, 1, texts, undefined, audio, 5))
+    expect(planForExam(c, 2, texts, undefined, audio, 5)).toEqual({ tasks: [] })
+  })
+
+  it('„Gerade nicht hören“ gibt es nur in Runden der Lektionsseite, nicht im Abschlusstest', () => {
+    const rounds: Exercise[][] = [
+      planForLesson(c, 1, [], NOW, audio, 3),
+      planForTraining(c, c.path.slice(0, 2), audio, 3),
+      planForReview(c, 2, [], NOW, audio, 3),
+    ]
+    for (const plan of rounds) for (const e of plan) expect('silent' in e && !!e.silent).toBe(isListening(e))
+    expect(rounds[0].some(isListening)).toBe(true)
+    const { tasks } = planForExam(c, 1, texts, undefined, audio, 1)
+    expect(tasks.some((t) => t.part !== 'lesetext' && isListening(t.ex))).toBe(true)
+    expect(tasks.some((t) => t.part !== 'lesetext' && 'silent' in t.ex)).toBe(false)
   })
 })

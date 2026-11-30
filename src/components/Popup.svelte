@@ -23,10 +23,10 @@
 
 <svelte:window {onkeydown} />
 
-<div class="backdrop" class:sheet role="presentation" onclick={onclose}></div>
+<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose}></div>
 <div class="popup" class:sheet role="dialog" aria-modal="true" aria-label={title}>
   <div class="head">
-    <h2 class="ellipsis">{title}</h2>
+    <h2>{title}</h2>
     <button class="icon-btn" aria-label="Schließen" onclick={onclose}><Icon name="close" /></button>
   </div>
   <div class="content">{@render children()}</div>
@@ -62,9 +62,13 @@
     gap: 8px;
     padding: 10px 8px 4px 20px;
   }
+  /* Titel brechen um statt abzuschneiden, auch bei großer Schrift (Optionen) am schmalen Handy */
   .head h2 {
     flex: 1;
+    min-width: 0;
     font-size: 1.1rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
   }
   .content {
     overflow-y: auto;
@@ -74,13 +78,11 @@
   .popup.sheet {
     width: min(420px, calc(100vw - 32px));
   }
-  /* ruhige Kopfzeile, die umbricht statt abzuschneiden (etwa „Lektion 8 · Wiederholung: Begrüßen und vorstellen“) */
+  /* ruhige Kopfzeile, oft zweizeilig (etwa „Lektion 8 · Wiederholung: Begrüßen und vorstellen“) */
   .popup.sheet .head h2 {
     font-size: 0.95rem;
     font-weight: 600;
     line-height: 1.3;
-    white-space: normal;
-    overflow: visible;
   }
   /* Handy: unten über der schwebenden Tab-Leiste (Breiten wie in TabBar.svelte) */
   @media (max-width: 699px) {

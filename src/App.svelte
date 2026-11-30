@@ -3,6 +3,7 @@
   import TabBar from './components/TabBar.svelte'
   import Icon from './components/Icon.svelte'
   import Logo from './components/Logo.svelte'
+  import MomoLayer from './components/momo/MomoLayer.svelte'
   import { audio, audioUrls } from './lib/audio.svelte'
   import { introducedSentencesOf, newWordsOf } from './lib/content'
   import { course } from './lib/course.svelte'
@@ -10,20 +11,25 @@
   import { unitStart } from './lib/placement'
   import { nextLesson } from './lib/progress'
   import { doneLessons, progress } from './lib/progress.svelte'
+  import { dismissMomo, momo } from './lib/momo/momo.svelte'
   import { applyUpdate, pwa } from './lib/pwa.svelte'
-  import { route } from './lib/router.svelte'
+  import { go, route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
   import Characters from './views/Characters.svelte'
+  import ClipExample from './views/clips/ClipExample.svelte'
+  import ClipsHome from './views/clips/ClipsHome.svelte'
+  import Exam from './views/Exam.svelte'
   import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
   import Path from './views/Path.svelte'
+  import PinyinArea from './views/pinyin/PinyinArea.svelte'
+  import PinyinStage from './views/pinyin/PinyinStage.svelte'
   import PracticeHub from './views/PracticeHub.svelte'
   import Settings from './views/Settings.svelte'
   import SpeakTrial from './views/SpeakTrial.svelte'
   import Story from './views/Story.svelte'
   import Syllabus from './views/Syllabus.svelte'
   import TonePractice from './views/TonePractice.svelte'
-  import Words from './views/Words.svelte'
 
   let error = $state('')
 
@@ -33,12 +39,50 @@
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
-  /** Lektion, Training, Wiederholung, Einstufungstest, Geschichte, Gespräch und Hörübung Töne: Vollbild ohne Tab-Leiste */
-  const focus = $derived(['/lektion', '/wiederholen', '/einstufung', '/toene-ueben', '/geschichte', '/gespraech'].includes(route.path))
+  /**
+   * Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch, Hörübung Töne, eine Etappe
+   * unter „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines Zeichen-Knotens im Pfad) und freies
+   * Zeichnen, ein Clip mit echten Sprechern: Vollbild ohne Tab-Leiste
+   */
+  const focus = $derived(
+    [
+      '/lektion',
+      '/wiederholen',
+      '/einstufung',
+      '/pruefung',
+      '/toene-ueben',
+      '/pinyin/etappe',
+      '/geschichte',
+      '/gespraech',
+      '/zeichen/ueben',
+      '/zeichen/pfad',
+      '/zeichen/frei',
+      '/clips/beispiel',
+    ].includes(route.path),
+  )
+  const zeichenArea = $derived(route.path === '/zeichen' || route.path.startsWith('/zeichen/'))
+  /** „Zeichen üben“ (mit Hanzi Writer und FSRS) erst beim ersten Öffnen laden, damit der Start nicht darauf wartet */
+  let zeichenModule: Promise<typeof import('./views/zeichen/ZeichenArea.svelte')> | null = null
+  function loadZeichen() {
+    zeichenModule ??= import('./views/zeichen/ZeichenArea.svelte').catch((e) => {
+      zeichenModule = null
+      throw e
+    })
+    return zeichenModule
+  }
+
+  // frühere Adressen: #/schreiben (Kachel „Zeichen üben“, bevor der Bereich kam) und der Tab „Wörter“ (die Suche gehört
+  // jetzt zu „Zeichen üben“)
+  $effect(() => {
+    if (route.path === '/schreiben') go('/zeichen', { replace: true })
+    else if (route.path === '/woerter') go('/zeichen/woerter', { replace: true })
+  })
 
   $effect(() => {
     void viewKey
     window.scrollTo(0, 0)
+    // Momos Hinweis gehört zur Seite, auf der er kam
+    dismissMomo()
   })
 
   // Offline-Vorrat: Aussprache der aktuellen und der nächsten Lektion vorladen (nach Start und nach jeder Lektion)
@@ -72,17 +116,35 @@
     {#key viewKey}
       {#if route.path === '/toene-ueben'}
         <TonePractice />
+      {:else if route.path === '/pinyin/etappe'}
+        <PinyinStage />
       {:else if route.path === '/geschichte' || route.path === '/gespraech'}
         <Story />
+      {:else if route.path === '/pruefung'}
+        <Exam />
+      {:else if route.path === '/clips/beispiel'}
+        <ClipExample />
+      {:else if zeichenArea}
+        {#await loadZeichen() then m}
+          <m.default />
+        {:catch}
+          <div class="page stack">
+            <p>„Zeichen üben“ konnte nicht laden. Besteht eine Internetverbindung?</p>
+            <button class="btn" onclick={() => location.reload()}>Neu laden</button>
+          </div>
+        {/await}
       {:else if focus}
         <Lesson />
       {:else if route.path === '/ueben'}
         <PracticeHub />
-      {:else if route.path === '/toene' || route.path === '/schreiben' || route.path === '/zeichen'}
-        <!-- Unterseiten von „Üben“ (#/zeichen: frühere Adresse des Tabs „Zeichen“) -->
+      {:else if route.path === '/toene'}
+        <!-- Unterseite von „Üben“ -->
         <Characters />
-      {:else if route.path === '/woerter'}
-        <Words />
+      {:else if route.path === '/pinyin' || route.path === '/pinyin/tabelle'}
+        <PinyinArea />
+      {:else if route.path === '/clips'}
+        <!-- echtes Material: Clips mit echten Sprechern (Gerüst, lib/clips.ts) -->
+        <ClipsHome />
       {:else if route.path === '/einstellungen'}
         <Settings />
       {:else if route.path === '/lizenzen'}
@@ -96,6 +158,7 @@
       {/if}
     {/key}
     {#if !focus}<TabBar />{/if}
+    {#if momo.open}<MomoLayer />{/if}
     {#if pwa.needRefresh}
       <div class="update fade-in" role="status">
         <span class="grow">Neue Version verfügbar</span>

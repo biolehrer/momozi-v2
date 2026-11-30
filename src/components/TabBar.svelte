@@ -11,13 +11,17 @@
   const tabs = [
     { path: '/', label: 'Lernen', icon: 'flag' },
     { path: '/ueben', label: 'Üben', icon: 'cap' },
-    { path: '/woerter', label: 'Wörter', icon: 'search' },
     { path: '/einstellungen', label: 'Optionen', icon: 'settings' },
   ] as const
 
   function isCurrent(path: string) {
     if (path === '/einstellungen') return ['/einstellungen', '/lizenzen', '/lehrplan'].includes(route.path)
-    if (path === '/ueben') return ['/ueben', '/toene', '/schreiben', '/zeichen', '/sprechen'].includes(route.path)
+    // „Zeichen üben“, „Pinyin üben“ und die Clips mit allen Unterseiten (#/zeichen/…, #/pinyin/…, #/clips/…) gehören zu „Üben“
+    if (path === '/ueben')
+      return (
+        ['/ueben', '/toene', '/sprechen'].includes(route.path) ||
+        ['/zeichen', '/pinyin', '/clips'].some((p) => route.path === p || route.path.startsWith(p + '/'))
+      )
     return route.path === path
   }
 </script>
@@ -29,7 +33,13 @@
   </div>
   <div class="inner">
     {#each tabs as t (t.path)}
-      <button class="tab" class:current={isCurrent(t.path)} aria-current={isCurrent(t.path) ? 'page' : undefined} onclick={() => goTab(t.path)}>
+      <button
+        class="tab"
+        class:current={isCurrent(t.path)}
+        data-tab={t.path}
+        aria-current={isCurrent(t.path) ? 'page' : undefined}
+        onclick={() => goTab(t.path)}
+      >
         <span class="icon-wrap">
           <Icon name={t.icon} size={24} />
           <!-- kurz vor Mitternacht, Serie läuft, heute noch nicht geübt (lib/streak.svelte.ts) -->

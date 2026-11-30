@@ -1,6 +1,7 @@
 // mit Endung, damit auch Node (scripts/check-content.ts) die Datei direkt laden kann
 import { normalizeNumeric } from './pinyin.ts'
 import type { PinyinMode } from './pinyin-mode.ts'
+import type { TextSize } from './text-size.ts'
 
 /**
  * Ein Wort – gleiche Form wie in Momozi, damit sich „Zeichen üben“ (Tab „Üben“) später ohne Umbau übernehmen lässt.
@@ -58,8 +59,12 @@ export interface Settings {
    * sicheren Wörtern) oder aus. Neue Wörter und die Lösung nach einer Antwort zeigen es immer.
    */
   pinyin: PinyinMode
+  /** Schriftgröße: Grundschrift in px, eine der Stufen aus lib/text-size.ts (Standard 17) */
+  textSize: TextSize
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
+  /** Testmodus: Momos Hinweise bei jedem Anlass zeigen, nicht nur beim ersten Mal (lib/momo) */
+  momoAlways: boolean
 }
 
 /** Lektion im Lernpfad, die mindestens einmal abgeschlossen wurde */
@@ -82,11 +87,11 @@ export interface LessonProgress {
   count: number
 }
 
-/** Eintrag im Lernprotokoll: jede abgeschlossene Lektion, Wiederholung oder jeder Einstufungstest */
+/** Eintrag im Lernprotokoll: jede abgeschlossene Lektion, Wiederholung, jeder Einstufungstest und Abschlusstest */
 export interface Activity {
   id?: number
   at: number
-  kind: 'lektion' | 'wiederholung' | 'einstufung'
+  kind: 'lektion' | 'wiederholung' | 'einstufung' | 'pruefung'
   lessonId?: string
   xp: number
   /** Abfragen beim ersten Versuch richtig / insgesamt */

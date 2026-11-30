@@ -4,42 +4,69 @@
   // Pinyin richtet sich nach dem gefragten Wort (Pinyin-Stufe, lib/pinyin-mode.ts), auch bei den Antworten: Hätten nur
   // manche Antworten Pinyin, verriete das, welche neu sind. Nach der Antwort steht es überall. Steht über dem gefragten
   // Zeichen keins, zeigt Antippen es kurz.
+  // Im Abschlusstest (onpick, views/Exam.svelte) keine Rückmeldung: Die Wahl ist nur markiert, lässt sich ändern und
+  // verrät weder richtig noch falsch noch Pinyin. Geht man zur Aufgabe zurück, steht die Wahl wieder da (initial).
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
+  import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
+  import type { ExamAnswer } from '../../lib/exam'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { Peek } from '../../lib/peek.svelte'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
-  import { app } from '../../lib/state.svelte'
 
   type WordChoice = Extract<Exercise, { kind: 'word-choice' }>
-  let { ex, pinyin, onresult }: { ex: WordChoice; pinyin: PinyinShow; onresult: (correct: boolean) => void } = $props()
+  let {
+    ex,
+    pinyin,
+    onresult,
+    onpick,
+    initial,
+  }: {
+    ex: WordChoice
+    pinyin: PinyinShow
+    onresult?: (correct: boolean) => void
+    onpick?: (pick: ExamAnswer) => void
+    /** Abschlusstest: Stelle der schon gewählten Antwort in `options` */
+    initial?: number
+  } = $props()
 
   const data = course.data!
   const w = $derived(data.words.get(ex.key)!)
   const zhOptions = $derived(ex.mode !== 'zh-de')
-  let chosen = $state<string | null>(null)
+  let chosen = $state<string | null>(firstChoice())
+  /** Lösung zeigen: nach der Antwort, nicht im Abschlusstest */
+  const solved = $derived(!!chosen && !onpick)
   /** Pinyin beim gefragten Wort und bei den Antworten */
   const own = $derived(showsPinyin(pinyin, ex.key))
   const peek = new Peek()
   onDestroy(() => peek.clear())
 
   onMount(() => {
-    if (ex.mode !== 'de-zh' && app.settings.autoplay) playKey(ex.key)
+    if (ex.mode !== 'de-zh' && autoplayOn()) playKey(ex.key)
   })
 
+  function firstChoice(): string | null {
+    return initial === undefined ? null : (ex.options[initial] ?? null)
+  }
+
   function choose(k: string) {
+    if (onpick) {
+      chosen = k
+      onpick({ correct: k === ex.key, given: data.words.get(k)!.s, choice: ex.options.indexOf(k) })
+      return
+    }
     if (chosen) return
     chosen = k
-    onresult(k === ex.key)
+    onresult?.(k === ex.key)
   }
 
   function onkeydown(e: KeyboardEvent) {
     const n = Number(e.key)
-    if (!chosen && n >= 1 && n <= ex.options.length) choose(ex.options[n - 1])
+    if (!solved && n >= 1 && n <= ex.options.length) choose(ex.options[n - 1])
   }
 </script>
 
@@ -49,7 +76,7 @@
   <p class="ex-label">{ex.mode === 'zh-de' ? 'Was bedeutet das?' : ex.mode === 'de-zh' ? 'Welches Wort passt?' : 'Was hörst du?'}</p>
   <div class="prompt">
     {#if ex.mode === 'zh-de'}
-      {#if own || chosen}
+      {#if own || solved}
         <div class="py-big"><Pinyin n={w.n} /></div>
         <div class="hz-big" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></div>
       {:else}
@@ -71,15 +98,17 @@
       {@const o = data.words.get(k)!}
       <button
         class="option"
-        class:good={!!chosen && k === ex.key}
-        class:bad={chosen === k && k !== ex.key}
-        class:dim={!!chosen && k !== ex.key && chosen !== k}
-        disabled={!!chosen}
+        class:selected={!!onpick && chosen === k}
+        class:good={solved && k === ex.key}
+        class:bad={solved && chosen === k && k !== ex.key}
+        class:dim={solved && k !== ex.key && chosen !== k}
+        disabled={solved}
+        aria-pressed={onpick ? chosen === k : undefined}
         onclick={() => choose(k)}
       >
         <kbd class="key">{i + 1}</kbd>
         {#if zhOptions}
-          {#if own || chosen}<span class="opt-py"><Pinyin n={o.n} /></span>{/if}
+          {#if own || solved}<span class="opt-py"><Pinyin n={o.n} /></span>{/if}
           <span class="opt-hz" lang="zh-Hans"><Hanzi s={o.s} n={o.n} /></span>
         {:else}
           <span>{o.m}</span>

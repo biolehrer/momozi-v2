@@ -1,0 +1,723 @@
+{
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-11-30"
+  },
+  "intro": ["Jede Pinyin-Silbe hat einen Anlaut, einen Auslaut und einen Ton, etwa mā: Anlaut m, Auslaut a, 1. Ton. Viele Buchstaben klingen anders als im Deutschen."],
+  "units": [
+    {
+      "id": "anlaute",
+      "title": "Anlaute",
+      "text": "Der Konsonant am Anfang der Silbe.",
+      "focus": "initial",
+      "stages": [
+        {
+          "id": "b-bis-l",
+          "title": "b p m f d t n l",
+          "glyph": "b p",
+          "goal": "Der Hauch unterscheidet b von p und d von t.",
+          "sounds": [
+            {
+              "sound": "b",
+              "text": "Ohne Hauch, wie p in „Spiel“",
+              "more": "Stimmlos und ohne Luftstoß, für deutsche Ohren zwischen b und p. Halte eine Hand vor den Mund: Bei b spürst du keinen Luftstoß, bei p einen deutlichen.",
+              "examples": ["ba1", "bai2", "bu4"]
+            },
+            {
+              "sound": "p",
+              "text": "Mit kräftigem Hauch, wie in „Post“",
+              "more": "Wie das deutsche p, nur mit noch kräftigerem Luftstoß.",
+              "examples": ["pa4", "pao3", "pi2"]
+            },
+            {
+              "sound": "m",
+              "text": "Wie im Deutschen",
+              "examples": ["ma3", "mai3", "mi3"]
+            },
+            {
+              "sound": "f",
+              "text": "Wie im Deutschen",
+              "examples": ["fa1", "fan4", "fei1"]
+            },
+            {
+              "sound": "d",
+              "text": "Ohne Hauch, wie t in „Stein“",
+              "more": "Stimmlos und ohne Luftstoß, für deutsche Ohren zwischen d und t.",
+              "examples": ["da4", "dong1", "dui4"]
+            },
+            {
+              "sound": "t",
+              "text": "Mit kräftigem Hauch, wie in „Tag“",
+              "examples": ["ta1", "tian1", "tou2"]
+            },
+            {
+              "sound": "n",
+              "text": "Wie im Deutschen",
+              "examples": ["ni3", "nan2", "niu2"]
+            },
+            {
+              "sound": "l",
+              "text": "Wie im Deutschen",
+              "examples": ["lai2", "lao3", "liu4"]
+            }
+          ],
+          "listen": [
+            ["bai2", "pai2"],
+            ["bao1", "pao1"],
+            ["bei4", "pei4"],
+            ["bian1", "pian1"],
+            ["bi1", "pi1"],
+            ["ben1", "pen1"],
+            ["mei2", "fei2"],
+            ["man3", "fan3"],
+            ["dou1", "tou1"],
+            ["dong1", "tong1"],
+            ["dui4", "tui4"],
+            ["duo1", "tuo1"],
+            ["dao4", "tao4"],
+            ["di1", "ti1"],
+            ["nan2", "lan2"],
+            ["ni2", "li2"],
+            ["niu2", "liu2"]
+          ]
+        },
+        {
+          "id": "g-bis-x",
+          "title": "g k h j q x",
+          "glyph": "j q x",
+          "goal": "Hinten im Mund g, k und h, mit flacher Zunge j, q und x.",
+          "sounds": [
+            {
+              "sound": "g",
+              "text": "Ohne Hauch, wie k in „Skat“",
+              "examples": ["ge4", "gao1", "gui4"]
+            },
+            {
+              "sound": "k",
+              "text": "Mit kräftigem Hauch, wie in „Kopf“",
+              "examples": ["kai1", "kan4", "kuai4"]
+            },
+            {
+              "sound": "h",
+              "text": "Wie ch in „Bach“, nur leichter",
+              "more": "Kein deutsches h, sondern ein Reibelaut hinten im Mund.",
+              "examples": ["hao3", "he1", "huo3"]
+            },
+            {
+              "sound": "j",
+              "text": "Fast wie „dj“, ohne Hauch",
+              "more": "Ein t ohne Luftstoß, das sofort in das ch aus „ich“ übergeht. Bei j, q und x liegt die Zunge flach, die Spitze unten hinter den Zähnen, und die Lippen sind breit. Danach folgt immer i oder ü.",
+              "examples": ["ji1", "jia1", "jiu3"]
+            },
+            {
+              "sound": "q",
+              "text": "Wie j mit kräftigem Hauch, nie „kw“",
+              "more": "Etwa „tch“ mit dem ch aus „ich“.",
+              "examples": ["qi1", "qian2", "qu4"]
+            },
+            {
+              "sound": "x",
+              "text": "Wie ch in „ich“, nie „ks“",
+              "examples": ["xi1", "xiao3", "xue2"]
+            }
+          ],
+          "listen": [
+            ["gai1", "kai1"],
+            ["gou3", "kou3"],
+            ["gong1", "kong1"],
+            ["gan3", "kan3"],
+            ["gu3", "ku3"],
+            ["guai4", "kuai4"],
+            ["kao3", "hao3"],
+            ["ken3", "hen3"],
+            ["gua1", "hua1"],
+            ["ji1", "qi1", "xi1"],
+            ["jian1", "qian1", "xian1"],
+            ["jin1", "qin1", "xin1"],
+            ["jiang1", "qiang1", "xiang1"],
+            ["jie1", "qie1", "xie1"],
+            ["jiao1", "qiao1"],
+            ["ju3", "qu3"]
+          ]
+        },
+        {
+          "id": "zh-bis-s",
+          "title": "zh ch sh r z c s",
+          "glyph": "zh z",
+          "goal": "Bei zh, ch, sh und r biegt sich die Zunge nach hinten, bei z, c und s bleibt sie vorn.",
+          "sounds": [
+            {
+              "sound": "zh",
+              "text": "Wie „dsch“ in „Dschungel“, ohne Hauch",
+              "more": "Die Zungenspitze biegt sich nach oben und etwas nach hinten zum Gaumen. Dadurch klingen zh, ch, sh und r dunkler als z, c und s.",
+              "examples": ["zhong1", "zhao3", "zhu4"]
+            },
+            {
+              "sound": "ch",
+              "text": "Wie „tsch“ in „tschüss“, mit Hauch",
+              "examples": ["chi1", "cha2", "chuan2"]
+            },
+            {
+              "sound": "sh",
+              "text": "Wie „sch“ in „Schule“",
+              "more": "Mit hochgebogener Zungenspitze.",
+              "examples": ["shi4", "shu1", "shui3"]
+            },
+            {
+              "sound": "r",
+              "text": "Ähnlich wie g in „Garage“",
+              "more": "Kein gerolltes r und kein Rachen-r, sondern wie sh mit Stimme.",
+              "examples": ["re4", "ren2", "rou4"]
+            },
+            {
+              "sound": "z",
+              "text": "Wie „ds“, ohne Hauch",
+              "more": "Die Zungenspitze liegt vorn hinter den oberen Zähnen. z klingt weicher als das deutsche z.",
+              "examples": ["zai4", "zao3", "zuo4"]
+            },
+            {
+              "sound": "c",
+              "text": "Wie z in „Zahn“, mit Hauch, nie k",
+              "examples": ["cai4", "cuo4", "cong2"]
+            },
+            {
+              "sound": "s",
+              "text": "Immer wie s in „Haus“",
+              "more": "Immer stimmlos, nie summend wie in „Sonne“.",
+              "examples": ["san1", "si4", "suan4"]
+            }
+          ],
+          "tip": "Das i in zhi oder si ist kein i. Mehr dazu in der Etappe „Kurzformen und -i“.",
+          "listen": [
+            ["zhi1", "chi1", "shi1"],
+            ["zhao3", "chao3", "shao3"],
+            ["zhou1", "chou1", "shou1"],
+            ["zhu4", "chu4", "shu4"],
+            ["zhuang1", "chuang1", "shuang1"],
+            ["shi4", "ri4"],
+            ["shou4", "rou4"],
+            ["shang4", "rang4"],
+            ["she4", "re4"],
+            ["zai4", "cai4"],
+            ["zuo4", "cuo4"],
+            ["zao3", "cao3"],
+            ["zi4", "ci4"],
+            ["si4", "shi4"],
+            ["zu3", "zhu3"],
+            ["san1", "shan1"],
+            ["cao3", "chao3"],
+            ["zang1", "zhang1"],
+            ["sui4", "shui4"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auslaute",
+      "title": "Auslaute",
+      "text": "Alles, was nach dem Anlaut kommt.",
+      "focus": "final",
+      "stages": [
+        {
+          "id": "vokale",
+          "title": "Vokale",
+          "glyph": "a e",
+          "goal": "Einzelne Vokale und ai, ei, ao, ou. Vorsicht bei e und ei.",
+          "sounds": [
+            {
+              "sound": "a",
+              "text": "Wie in „Vater“",
+              "examples": ["ba1", "ta1", "na4"]
+            },
+            {
+              "sound": "o",
+              "text": "Nach b, p, m, f fast wie „uo“",
+              "more": "Allein steht o fast nur nach b, p, m und f: bo klingt fast wie „buo“.",
+              "examples": ["bo1", "po4", "mo1"]
+            },
+            {
+              "sound": "e",
+              "text": "Ein o mit breiten Lippen",
+              "more": "Kein deutsches e wie in „See“: Sprich ein o und zieh dabei die Lippen breit, statt sie zu runden. So entsteht ein dunkler Laut hinten im Mund.",
+              "examples": ["he1", "ge4", "re4"]
+            },
+            {
+              "sound": "i",
+              "text": "Wie in „Liebe“",
+              "examples": ["mi3", "ni3", "qi1"]
+            },
+            {
+              "sound": "u",
+              "text": "Wie in „Mut“",
+              "examples": ["bu4", "lu4", "shu1"]
+            },
+            {
+              "sound": "ü",
+              "text": "Wie in „über“",
+              "more": "Nach j, q, x und y schreibt man es ohne Punkte: qu, yu.",
+              "examples": ["nv3", "lv4", "qu4"]
+            },
+            {
+              "sound": "er",
+              "text": "Dunkles e mit hochgebogener Zunge",
+              "more": "Steht immer allein, ohne Anlaut. Die Zungenspitze biegt sich dabei nach oben hinten wie bei r.",
+              "examples": ["er2", "er4"]
+            },
+            {
+              "sound": "ai",
+              "text": "Wie ei in „Eis“",
+              "examples": ["ai4", "lai2", "mai3"]
+            },
+            {
+              "sound": "ei",
+              "text": "Wie in „Hey“, nicht wie in „Eis“",
+              "examples": ["bei3", "mei3", "gei3"]
+            },
+            {
+              "sound": "ao",
+              "text": "Wie au in „Haus“",
+              "examples": ["hao3", "mao1", "zao3"]
+            },
+            {
+              "sound": "ou",
+              "text": "Ein o, das zum u gleitet",
+              "more": "„o-u“ in einem Zug, nicht wie das ou in „Tour“.",
+              "examples": ["dou1", "zou3", "shou3"]
+            }
+          ],
+          "listen": [
+            ["lu4", "lv4"],
+            ["ni3", "nv3"],
+            ["he1", "ha1"],
+            ["de2", "da2"],
+            ["ke3", "ka3"],
+            ["po4", "pa4"],
+            ["mi3", "mu3"],
+            ["li4", "lu4"],
+            ["she2", "shu2"],
+            ["mai3", "mei3"],
+            ["lai2", "lei2"],
+            ["bai3", "bei3"],
+            ["gao1", "gou1"],
+            ["dao4", "dou4"],
+            ["zao3", "zou3"],
+            ["hao4", "hou4"],
+            ["shao3", "shou3"],
+            ["tao1", "tou1"]
+          ]
+        },
+        {
+          "id": "nasale",
+          "title": "n und ng",
+          "glyph": "ng",
+          "goal": "-n endet vorn wie in „Mann“, -ng hinten wie in „lang“.",
+          "sounds": [
+            {
+              "sound": "an",
+              "text": "Wie in „Mann“",
+              "more": "Bei -n berührt die Zungenspitze am Ende den Gaumen hinter den oberen Zähnen.",
+              "examples": ["fan4", "kan4", "san1"]
+            },
+            {
+              "sound": "ang",
+              "text": "Wie in „lang“, das a etwas dunkler",
+              "more": "Bei -ng bleibt die Zungenspitze unten, der Laut entsteht hinten im Mund.",
+              "examples": ["fang4", "chang2", "shang4"]
+            },
+            {
+              "sound": "en",
+              "text": "Dunkles e mit n",
+              "more": "Ähnlich wie „en“ in „haben“, wenn man es deutlich spricht.",
+              "examples": ["men2", "hen3", "ren2"]
+            },
+            {
+              "sound": "eng",
+              "text": "Dunkles e mit ng",
+              "examples": ["deng3", "neng2", "leng3"]
+            },
+            {
+              "sound": "ong",
+              "text": "Wie „ung“ in „Zunge“",
+              "more": "Nicht wie das o in „Gong“.",
+              "examples": ["dong1", "hong2", "zhong1"]
+            },
+            {
+              "sound": "in",
+              "text": "Wie in „Berlin“",
+              "examples": ["xin1", "jin4", "yin1"]
+            },
+            {
+              "sound": "ing",
+              "text": "Wie in „Ring“",
+              "examples": ["ming2", "qing3", "ting1"]
+            }
+          ],
+          "listen": [
+            ["fan4", "fang4"],
+            ["chan2", "chang2"],
+            ["shan1", "shang1"],
+            ["gan1", "gang1"],
+            ["tan2", "tang2"],
+            ["chen2", "cheng2"],
+            ["zhen1", "zheng1"],
+            ["ren2", "reng2"],
+            ["deng1", "dong1"],
+            ["zheng1", "zhong1"],
+            ["xin4", "xing4"],
+            ["lin2", "ling2"],
+            ["yin2", "ying2"]
+          ]
+        },
+        {
+          "id": "i-reihe",
+          "title": "i-Reihe",
+          "glyph": "ia",
+          "goal": "Das i gleitet in den nächsten Laut. Vorsicht bei ie und ian.",
+          "sounds": [
+            {
+              "sound": "ia",
+              "text": "Wie „ja“",
+              "examples": ["jia1", "xia4", "ya2"]
+            },
+            {
+              "sound": "ie",
+              "text": "Wie „jä“",
+              "more": "Das e klingt hier hell wie ä.",
+              "examples": ["jie1", "xie2", "ye4"]
+            },
+            {
+              "sound": "iao",
+              "text": "Wie „jau“",
+              "examples": ["xiao3", "jiao4", "yao4"]
+            },
+            {
+              "sound": "iu",
+              "text": "Wie „jou“",
+              "more": "Geschrieben iu, gesprochen i und ou.",
+              "examples": ["liu4", "jiu3", "niu2"]
+            },
+            {
+              "sound": "ian",
+              "text": "Wie „jän“, nicht „jan“",
+              "more": "Das a klingt hier hell wie ä.",
+              "examples": ["tian1", "qian2", "yan3"]
+            },
+            {
+              "sound": "iang",
+              "text": "Wie „jang“",
+              "examples": ["xiang3", "liang3", "jiang3"]
+            },
+            {
+              "sound": "iong",
+              "text": "Etwa wie „jung“",
+              "examples": ["xiong2", "qiong2", "yong4"]
+            }
+          ],
+          "listen": [
+            ["jia1", "jie1"],
+            ["jian1", "jiang1"],
+            ["qian2", "qiang2"],
+            ["xian4", "xiang4"],
+            ["lian2", "liang2"],
+            ["jiu3", "jiao3"],
+            ["qiu2", "qiao2"],
+            ["yan2", "yang2"],
+            ["yao4", "you4"],
+            ["ya2", "ye2"]
+          ]
+        },
+        {
+          "id": "u-ue-reihe",
+          "title": "u- und ü-Reihe",
+          "glyph": "u ü",
+          "goal": "Das u oder ü gleitet in den nächsten Laut.",
+          "sounds": [
+            {
+              "sound": "ua",
+              "text": "Wie „wa“",
+              "examples": ["hua1", "gua4", "wa1"]
+            },
+            {
+              "sound": "uo",
+              "text": "Wie „wo“",
+              "examples": ["duo1", "guo2", "shuo1"]
+            },
+            {
+              "sound": "uai",
+              "text": "Wie „wai“",
+              "examples": ["kuai4", "huai4", "wai4"]
+            },
+            {
+              "sound": "ui",
+              "text": "Wie „wej“",
+              "more": "Geschrieben ui, gesprochen u und ei.",
+              "examples": ["gui4", "dui4", "shui3"]
+            },
+            {
+              "sound": "uan",
+              "text": "Wie „wan“",
+              "examples": ["duan3", "huan4", "wan3"]
+            },
+            {
+              "sound": "un",
+              "text": "Wie „wen“, kurz",
+              "more": "Geschrieben un, gesprochen u und en, mit dunklem, kurzem e.",
+              "examples": ["lun2", "chun2", "kun4"]
+            },
+            {
+              "sound": "uang",
+              "text": "Wie „wang“",
+              "examples": ["guang1", "huang2", "chuang2"]
+            },
+            {
+              "sound": "ueng",
+              "text": "Nur ohne Anlaut, als weng",
+              "more": "Gesprochen u und eng.",
+              "examples": ["weng1"]
+            },
+            {
+              "sound": "üe",
+              "text": "Wie „üä“",
+              "more": "Nach j, q, x und y ohne Punkte geschrieben: jue, que, xue, yue.",
+              "examples": ["xue2", "yue4", "que1"]
+            },
+            {
+              "sound": "üan",
+              "text": "Wie „üän“",
+              "more": "Das a klingt hier hell wie ä.",
+              "examples": ["quan2", "yuan3", "xuan3"]
+            },
+            {
+              "sound": "ün",
+              "text": "ü und n",
+              "more": "Geschrieben jun, qun, xun, yun.",
+              "examples": ["yun2", "qun2", "yun4"]
+            }
+          ],
+          "listen": [
+            ["guan1", "guang1"],
+            ["huan2", "huang2"],
+            ["chuan2", "chuang2"],
+            ["zhuan4", "zhuang4"],
+            ["gui4", "guo4"],
+            ["hui4", "huo4"],
+            ["dui1", "duo1"],
+            ["tui1", "tuo1"],
+            ["gua4", "guai4"],
+            ["zhun3", "zhuan3"],
+            ["dun1", "duan1"],
+            ["quan2", "qun2"],
+            ["yuan2", "yun2"],
+            ["que1", "qu1"],
+            ["xuan3", "xue3"],
+            ["juan3", "ju3"],
+            ["yue4", "yun4"],
+            ["yuan4", "yue4"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schreibweise",
+      "title": "Schreibweise",
+      "text": "Regeln, die nur die Schrift betreffen, nicht den Klang.",
+      "focus": "spelling",
+      "stages": [
+        {
+          "id": "y-w-ue",
+          "title": "y, w und ü",
+          "glyph": "y w",
+          "goal": "Silben ohne Anlaut bekommen y oder w, und das ü verliert oft seine Punkte.",
+          "sounds": [
+            {
+              "sound": "i → yi, ya …",
+              "text": "i wird zu y oder bekommt y davor",
+              "more": "Steht i allein, schreibt man yi. Vor in und ing kommt ein y dazu: yin, ying. Sonst wird das i zum y: ya, ye, yao, you, yan, yang, yong.",
+              "examples": ["yi1", "ya2", "you3"]
+            },
+            {
+              "sound": "u → wu, wa …",
+              "text": "u wird zu w oder bekommt w davor",
+              "more": "Steht u allein, schreibt man wu. Sonst wird das u zum w: wa, wo, wai, wei, wan, wen, wang, weng. Dieses w ist kein deutsches w: Die Lippen runden sich wie bei u, die Zähne berühren sie nicht.",
+              "examples": ["wu3", "wo3", "wei4"]
+            },
+            {
+              "sound": "ü → yu",
+              "text": "y davor, die Punkte fallen weg",
+              "more": "yu, yue, yuan und yun klingen mit ü, nicht wie „ju“.",
+              "examples": ["yu2", "yue4", "yuan3"]
+            },
+            {
+              "sound": "ju qu xu",
+              "text": "Das u ist hier ein ü",
+              "more": "Nach j, q, x und y kann nur ü stehen, darum lässt man die Punkte weg: ju, jue, juan, jun, ebenso mit q und x.",
+              "examples": ["ju3", "qu4", "xu1"]
+            },
+            {
+              "sound": "nü lü",
+              "text": "Nach n und l bleiben die Punkte",
+              "more": "Dort gibt es beides, u und ü: nu und nü, lu und lü, dazu nüe und lüe.",
+              "examples": ["lu4", "lv4", "nv3"]
+            }
+          ],
+          "listen": [
+            ["yi2", "yu2"],
+            ["wu3", "yu3"],
+            ["yan2", "yuan2"],
+            ["yin1", "yun1"],
+            ["ye4", "yue4"],
+            ["lu4", "lv4"],
+            ["nu3", "nv3"]
+          ],
+          "spell": [
+            {
+              "say": "yi1",
+              "wrong": ["i1"]
+            },
+            {
+              "say": "you3",
+              "wrong": ["iou3", "yiu3"]
+            },
+            {
+              "say": "yan3",
+              "wrong": ["ian3"]
+            },
+            {
+              "say": "ying2",
+              "wrong": ["ing2"]
+            },
+            {
+              "say": "wu3",
+              "wrong": ["u3"]
+            },
+            {
+              "say": "wo3",
+              "wrong": ["uo3"]
+            },
+            {
+              "say": "wei4",
+              "wrong": ["uei4", "wui4"]
+            },
+            {
+              "say": "wen4",
+              "wrong": ["uen4", "wun4"]
+            },
+            {
+              "say": "yu2",
+              "wrong": ["v2", "yv2"]
+            },
+            {
+              "say": "yue4",
+              "wrong": ["ve4", "yve4"]
+            },
+            {
+              "say": "yuan3",
+              "wrong": ["van3", "yvan3"]
+            },
+            {
+              "say": "ju3",
+              "wrong": ["jv3"]
+            },
+            {
+              "say": "qu4",
+              "wrong": ["qv4"]
+            },
+            {
+              "say": "xu1",
+              "wrong": ["xv1"]
+            },
+            {
+              "say": "xue2",
+              "wrong": ["xve2"]
+            },
+            {
+              "say": "quan2",
+              "wrong": ["qvan2"]
+            },
+            {
+              "say": "yun2",
+              "wrong": ["yvn2"]
+            },
+            {
+              "say": "qun2",
+              "wrong": ["qvn2"]
+            }
+          ]
+        },
+        {
+          "id": "kurz-i",
+          "title": "Kurzformen und -i",
+          "glyph": "-i",
+          "goal": "iu, ui und un sind gekürzt, und nach z, c, s, zh, ch, sh und r ist das i kein i.",
+          "sounds": [
+            {
+              "sound": "iu = iou",
+              "text": "Gesprochen „jou“",
+              "more": "Nach einem Anlaut schreibt man iou kurz als iu: liu, jiu, niu.",
+              "examples": ["liu4", "jiu3", "xiu1"]
+            },
+            {
+              "sound": "ui = uei",
+              "text": "Gesprochen „wej“",
+              "more": "Nach einem Anlaut schreibt man uei kurz als ui: gui, dui, shui.",
+              "examples": ["gui4", "dui4", "shui3"]
+            },
+            {
+              "sound": "un = uen",
+              "text": "Gesprochen „wen“ mit kurzem e",
+              "more": "Nach einem Anlaut schreibt man uen kurz als un: dun, lun, chun.",
+              "examples": ["lun2", "kun4", "cun1"]
+            },
+            {
+              "sound": "-i",
+              "text": "Kein i, eher ein Summen",
+              "more": "Nach z, c, s, zh, ch, sh und r bleibt die Zunge, wo sie beim Anlaut war, und nur die Stimme klingt weiter. si klingt wie ein s, das in ein Summen übergeht, shi wie ein sch, das in ein Summen übergeht. Nie wie „si“ in „Sieb“.",
+              "examples": ["zi4", "si4", "shi2"]
+            }
+          ],
+          "listen": [
+            ["si4", "xi4"],
+            ["shi4", "xi4"],
+            ["zi4", "ji4"],
+            ["ci4", "qi4"],
+            ["ri4", "li4"]
+          ],
+          "spell": [
+            {
+              "say": "liu4",
+              "wrong": ["liou4"]
+            },
+            {
+              "say": "jiu3",
+              "wrong": ["jiou3"]
+            },
+            {
+              "say": "niu2",
+              "wrong": ["niou2"]
+            },
+            {
+              "say": "gui4",
+              "wrong": ["guei4"]
+            },
+            {
+              "say": "dui4",
+              "wrong": ["duei4"]
+            },
+            {
+              "say": "shui3",
+              "wrong": ["shuei3"]
+            },
+            {
+              "say": "dun4",
+              "wrong": ["duen4"]
+            },
+            {
+              "say": "lun2",
+              "wrong": ["luen2"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

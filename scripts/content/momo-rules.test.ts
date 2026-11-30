@@ -1,0 +1,136 @@
+import { describe, expect, it } from 'vitest'
+import type { Word } from '../../src/lib/types'
+import { MAX_TEXT, checkChinese, checkMomo, checkPlaceholders } from './momo-rules'
+
+const W = (s: string, n: string, m = 'x'): [string, Word] => [`${s}|${n}`, { s, n, m }]
+const words = new Map<string, Word>([W('丽娜', 'li4 na4'), W('你好', 'ni3 hao3'), W('好', 'hao3')])
+const lessonGrammar = new Set(['h1-g80'])
+const TODAY = '2026-11-30'
+const ctx = { words, lessonGrammar, today: TODAY }
+
+interface Hint {
+  id: string
+  where: string
+  pose: string
+  wave?: boolean
+  word?: string
+  pages: { title?: string; text: string; pose?: string }[]
+}
+
+function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
+  const page = (title?: string) => ({ ...(title ? { title } : {}), text: 'Ein kurzer Text.' })
+  return {
+    reviewed: { by: 'Claude', date: TODAY },
+    hints: [
+      { id: 'grammatik', where: 'Erste Grammatikkarte.', pose: 'erklaert', wave: true, pages: [page('Hallo, ich bin Momo!')] },
+      {
+        id: 'lena',
+        where: 'Lena kommt.',
+        pose: 'erklaert',
+        word: '丽娜|li4 na4',
+        pages: [{ title: 'Das ist Lena', text: 'Sie heißt 丽娜 Lìnà. Mehr in Lektion {lektion:h1-g80}.' }],
+      },
+      { id: 'lesen', where: 'Erste Geschichte.', pose: 'erklaert', pages: [page('Lesen')] },
+      {
+        id: 'pruefung',
+        where: 'Abschlusstest.',
+        pose: 'erklaert',
+        pages: [page('Kurz bevor du startest'), { text: 'HSK {stufe}, ab {bestehen} Prozent.', pose: 'freut' }],
+      },
+      { id: 'pinyin', where: 'Pinyin fehlt.', pose: 'erklaert', pages: [page('Wo ist das Pinyin?')] },
+      { id: 'sprechen', where: 'Sprechübung.', pose: 'sitzt', pages: [{ title: 'Sprich mit!', text: '{sprechpause} Minuten Pause.' }] },
+      {
+        id: 'zeichen',
+        where: 'Erster Zeichen-Knoten.',
+        pose: 'erklaert',
+        pages: [page('Zeichen schreiben'), { text: 'Übe selbst unter „Zeichen üben“.', pose: 'freut' }],
+      },
+      { id: 'zeichenueben', where: 'Zeichen üben.', pose: 'erklaert', pages: [page('Zeichen üben')] },
+      { id: 'woerterbuch', where: 'Wörterbuch.', pose: 'erklaert', pages: [page('Wörter aus dem Wörterbuch')] },
+      {
+        id: 'einstieg',
+        where: 'Karte „Neu im Chinesischen?“.',
+        pose: 'erklaert',
+        wave: true,
+        pages: [page('Neu im Chinesischen?'), { title: 'Vier Töne', text: 'So heißt mā Mama, mǎ dagegen Pferd.', pose: 'freut' }],
+      },
+    ],
+  }
+}
+
+describe('checkMomo', () => {
+  it('lässt eine gültige Datei durch', () => {
+    const r = checkMomo('momo.json', valid(), ctx)
+    expect(r.problems).toEqual([])
+    expect(r.summary).toBe('10 Hinweise, 13 Seiten')
+  })
+
+  it('verlangt einen Prüfvermerk', () => {
+    const d = valid()
+    delete d.reviewed
+    expect(checkMomo('momo.json', d, ctx).problems.join(' ')).toContain('Prüfvermerk')
+  })
+
+  it('kennt nur die Hinweise der App, jeden genau einmal', () => {
+    const d = valid()
+    d.hints[2].id = 'grammatik'
+    const problems = checkMomo('momo.json', d, ctx).problems.join('\n')
+    expect(problems).toContain('kommt doppelt vor')
+    expect(problems).toContain('Hinweis „lesen“ fehlt')
+    const e = valid()
+    e.hints[0].id = 'tour'
+    expect(checkMomo('momo.json', e, ctx).problems.join(' ')).toContain('id muss einer der Hinweise der App sein')
+  })
+
+  it('verlangt eine oder zwei Seiten, die erste mit Überschrift', () => {
+    const d = valid()
+    d.hints[2].pages = [{ text: 'Ohne Überschrift.' }]
+    expect(checkMomo('momo.json', d, ctx).problems.join(' ')).toContain('braucht eine Überschrift')
+    const e = valid()
+    e.hints[2].pages = []
+    expect(checkMomo('momo.json', e, ctx).problems.join(' ')).toContain('eine oder zwei Seiten')
+  })
+
+  it('hält die Texte kurz', () => {
+    const d = valid()
+    d.hints[0].pages[0].text = 'a'.repeat(MAX_TEXT + 1)
+    expect(checkMomo('momo.json', d, ctx).problems.join(' ')).toContain(`höchstens ${MAX_TEXT}`)
+  })
+
+  it('prüft Haltung und das Wort für Lena', () => {
+    const d = valid()
+    d.hints[0].pose = 'tanzt'
+    d.hints[1].word = '莉娜|li4 na4'
+    d.hints[2] = { ...d.hints[2], word: '你好|ni3 hao3' }
+    const problems = checkMomo('momo.json', d, ctx).problems.join('\n')
+    expect(problems).toContain('pose muss')
+    expect(problems).toContain('word muss das Wort sein')
+    expect(problems).toContain('word gibt es nur beim Hinweis „lena“')
+  })
+})
+
+describe('checkPlaceholders', () => {
+  it('kennt nur auflösbare Platzhalter', () => {
+    expect(checkPlaceholders('t', 'Lektion {lektion:h1-g80}', 'lena', lessonGrammar)).toEqual([])
+    expect(checkPlaceholders('t', 'Lektion {lektion:h1-g99}', 'lena', lessonGrammar)[0]).toContain('keinen Grammatikpunkt')
+    expect(checkPlaceholders('t', 'Lektion {lektion}', 'lena', lessonGrammar)[0]).toContain('keinen Grammatikpunkt')
+    expect(checkPlaceholders('t', '{morgen}', 'lena', lessonGrammar)[0]).toContain('unbekannter Platzhalter')
+    expect(checkPlaceholders('t', '{bestehen:80}', 'pruefung', lessonGrammar)[0]).toContain('braucht keine Angabe')
+    expect(checkPlaceholders('t', 'HSK {stufe}', 'lesen', lessonGrammar)[0]).toContain('nur im Hinweis „pruefung“')
+    expect(checkPlaceholders('t', 'offen { geblieben', 'lesen', lessonGrammar)[0]).toContain('geschweifte Klammer')
+  })
+})
+
+describe('checkChinese', () => {
+  it('lässt bekannte Wörter mit passendem Pinyin durch', () => {
+    expect(checkChinese('t', 'Sie heißt dort 丽娜 Lìnà, weil …', words)).toEqual([])
+    expect(checkChinese('t', 'Sie heißt dort 丽娜 Lì nà.', words)).toEqual([])
+    expect(checkChinese('t', 'Auf Chinesisch 你好 sagen', words)).toEqual([])
+  })
+
+  it('findet unbekannte Wörter und falsches Pinyin', () => {
+    expect(checkChinese('t', 'Momo heißt 墨墨.', words)[0]).toContain('kein Wort aus den HSK-Listen')
+    expect(checkChinese('t', 'Sie heißt 丽娜 Lìná.', words)[0]).toContain('erwartet „lì nà“')
+    expect(checkChinese('t', 'Sie heißt 丽娜 Lìnàa.', words)[0]).toContain('passt nicht')
+  })
+})

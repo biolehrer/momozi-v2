@@ -46,6 +46,7 @@ import { wordKey, type Word } from '../../src/lib/types.ts'
 import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
 import { checkParts } from './part-rules.ts'
+import { EXAM_QUESTIONS } from '../../src/lib/exam.ts'
 import { SYLLABLES } from '../../src/lib/syllables.ts'
 
 export interface ContentFile {
@@ -65,6 +66,8 @@ export interface LevelFiles {
   conversations?: ContentFile
   /** Podcasts (optional) */
   podcasts?: ContentFile
+  /** Lesetexte für den Abschlusstest der Stufe (optional) */
+  exam?: ContentFile
 }
 
 export interface CourseInput {
@@ -290,6 +293,8 @@ const SCENE_MAX = 100
  * Titel und soll dort in wenige Zeilen passen
  */
 const GOAL_MAX = 130
+/** Lernziel einer Einheit (Unit.goal): ein, zwei Sätze */
+const UNIT_GOAL_MAX = 160
 const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'parts', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
 /** Training, Geschichte und Podcast haben keine eigenen Listen */
@@ -300,6 +305,9 @@ const SPEAKER_FIELDS = ['name', 'de', 'voice']
 const QUESTION_FIELDS = ['at', 'q', 'options', 'answer']
 /** Antworten je Verständnisfrage einer Geschichte oder eines Podcasts */
 export const OPTIONS_MIN = 2
+/** Zeilen eines Lesetexts im Abschlusstest (content/hskN/exam.json) */
+export const EXAM_LINES_MIN = 6
+export const EXAM_LINES_MAX = 8
 export const OPTIONS_MAX = 4
 /** Aufgabenformen neben der Verständnisfrage (TextTask in src/lib/content.ts) und ihre Felder */
 const TASK_FIELDS = {
@@ -508,6 +516,27 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
     })
   }
   if (o.reviewed !== undefined) p.push(...checkReviewed(o.reviewed, today))
+  return p
+}
+
+/**
+ * Lesetext für den Abschlusstest (content/hskN/exam.json, src/lib/exam.ts): Form wie eine Geschichte (checkTextForm,
+ * reiner Erzähltext), dazu EXAM_LINES_MIN bis EXAM_LINES_MAX Zeilen und genau EXAM_QUESTIONS Verständnisfragen ohne
+ * `at` (der Test zeigt keine Stelle im Text) und ohne weitere Aufgabenformen. Ob die Wörter bis zum Ende der Stufe
+ * gelernt sind, prüft checkCourse beim Abschlusstest der Stufe.
+ */
+function checkExamText(o: Obj, words: ReadonlyMap<string, Word>, today: string): Problems {
+  const p = checkTextForm(o, 'geschichte', words, today)
+  const n = Array.isArray(o.lines) ? o.lines.length : 0
+  if (n && (n < EXAM_LINES_MIN || n > EXAM_LINES_MAX)) p.push(`${EXAM_LINES_MIN} bis ${EXAM_LINES_MAX} Zeilen, nicht ${n}`)
+  if (Array.isArray(o.questions)) {
+    if (o.questions.length !== EXAM_QUESTIONS) p.push(`genau ${EXAM_QUESTIONS} Verständnisfragen, nicht ${o.questions.length}`)
+    o.questions.forEach((q: unknown, i: number) => {
+      if (!isObj(q)) return
+      if (q.type !== undefined) p.push(`questions[${i}]: im Abschlusstest nur Verständnisfragen (ohne type)`)
+      else if (q.at !== undefined) p.push(`questions[${i}]: at gibt es im Abschlusstest nicht (der Test zeigt keine Stelle im Text)`)
+    })
+  }
   return p
 }
 
@@ -850,6 +879,45 @@ export function checkCourse(input: CourseInput): CourseReport {
     }
   }
 
+  // --- Lesetexte für den Abschlusstest: Form hier, bekannte Wörter beim Abschlusstest der Stufe (unten)
+  interface ExamEntry {
+    t: ReadingText
+    file: string
+  }
+  const examTexts = new Map<number, ExamEntry[]>()
+  for (const lv of levels) {
+    if (!lv.exam) continue
+    const { file, data } = lv.exam
+    if (!isObj(data) || !Array.isArray(data.readings)) {
+      c.one(file, 'erwartet { level, readings: [...] }')
+      continue
+    }
+    c.add(file, unknownFields(data, ['level', 'readings']))
+    if (data.level !== lv.level) c.one(file, `level ${String(data.level)} passt nicht zum Ordner (HSK ${lv.level})`)
+    const list: ExamEntry[] = []
+    examTexts.set(lv.level, list)
+    data.readings.forEach((o: unknown, i: number) => {
+      if (!isObj(o)) return c.one(`${file} #${i + 1}`, 'kein Text')
+      const where = `${file} ${typeof o.id === 'string' ? o.id : `#${i + 1}`}`
+      c.add(where, checkExamText(o, words, today))
+      if (typeof o.id !== 'string') return
+      if (texts.has(o.id) || list.some((e) => e.t.id === o.id)) return c.one(where, `id doppelt (auch in ${texts.get(o.id)?.file ?? file})`)
+      list.push({ t: o as unknown as ReadingText, file })
+      // Zeilen-IDs: eindeutig über alle Texte und Sätze
+      const own = new Set<string>()
+      for (const line of Array.isArray(o.lines) ? o.lines : []) {
+        if (!isObj(line) || typeof line.id !== 'string' || own.has(line.id)) continue
+        own.add(line.id)
+        const before = sentences.has(line.id) ? sentences.get(line.id)!.file : lineFile.get(line.id)
+        if (before) c.one(where, `Zeile ${line.id}: id schon vergeben (${before})`)
+        else lineFile.set(line.id, file)
+      }
+    })
+  }
+  /** Stufen, deren Abschlusstest schon geprüft ist (höchstens einer je Stufe) */
+  const examLevels = new Set<number>()
+  let unreviewedReadings = 0
+
   // --- Lektionen in Pfad-Reihenfolge, dazu die weiteren Knoten mit ihrer Stelle
   interface Entry {
     lesson: Lesson
@@ -881,10 +949,12 @@ export function checkCourse(input: CourseInput): CourseReport {
       if (!isObj(u)) return c.one(`${file} Einheit ${ui + 1}`, 'keine Einheit')
       const uWhere = `${file} ${typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}`}`
       c.add(uWhere, [
-        ...unknownFields(u, ['id', 'title', 'icon', 'lessons']),
+        ...unknownFields(u, ['id', 'title', 'icon', 'goal', 'lessons']),
         ...idProblems(u.id),
         ...checkGermanText('title', u.title),
         ...unitIconProblems(u.icon),
+        ...checkGermanText('goal', u.goal, false),
+        ...(typeof u.goal === 'string' && [...u.goal].length > UNIT_GOAL_MAX ? [`goal ist länger als ${UNIT_GOAL_MAX} Zeichen`] : []),
       ])
       if (typeof u.id === 'string') {
         if (unitIds.has(u.id)) c.one(uWhere, 'id doppelt')
@@ -960,6 +1030,17 @@ export function checkCourse(input: CourseInput): CourseReport {
     const usesExtra = lines.some((line) => Array.isArray(line.words) && line.words.some((k) => levelOf.get(k) === 'extra'))
     if (isReviewed(text.t.reviewed) && usesExtra && !extraReviewed) c.one(tWhere, 'geprüfter Text nutzt Zusatzwörter, extra-words.json hat aber keinen gültigen Prüfvermerk')
   }
+  /** Lesetexte des Abschlusstests der Stufe: nur Wörter, die bis zum Test gelernt sind */
+  const checkExam = (level: number, knownNow: ReadonlySet<string>) => {
+    for (const { t, file } of examTexts.get(level) ?? []) {
+      const tWhere = `${file} ${t.id}`
+      const lines = Array.isArray(t.lines) ? t.lines.filter(isObj) : []
+      for (const line of lines) if (Array.isArray(line.words)) c.add(`${tWhere} ${String(line.id)}`, checkOnlyKnownWords(line.words, knownNow))
+      if (t.reviewed === undefined) unreviewedReadings++
+      const usesExtra = lines.some((line) => Array.isArray(line.words) && line.words.some((k) => levelOf.get(k) === 'extra'))
+      if (isReviewed(t.reviewed) && usesExtra && !extraReviewed) c.one(tWhere, 'geprüfter Text nutzt Zusatzwörter, extra-words.json hat aber keinen gültigen Prüfvermerk')
+    }
+  }
   let nextNode = 0
   const nodesUpTo = (idx: number) => {
     while (nextNode < nodes.length && nodes[nextNode].at <= idx) checkNode(nodes[nextNode++])
@@ -1012,7 +1093,17 @@ export function checkCourse(input: CourseInput): CourseReport {
     const hasNew = newWordsOf(L).length + L.grammar.length + L.sentences.length + L.practice.length > 0
     if (L.kind === 'neu' && !newWordsOf(L).length && !L.sentences.length && !L.practice.length) c.one(where, 'neue Lektion ohne neue Wörter oder Sätze')
     if (L.kind !== 'neu' && hasNew) c.one(where, `${L.kind}: keine neuen Wörter, Grammatik oder Sätze – nur review`)
-    if (L.kind !== 'neu' && !L.review.length) c.one(where, `${L.kind}: review nennt keine Sätze`)
+    if (L.kind === 'wiederholung' && !L.review.length) c.one(where, 'wiederholung: review nennt keine Sätze')
+    // Abschlusstest: stellt seine Aufgaben bei jedem Versuch selbst zusammen (src/lib/exam.ts), am Ende der Stufe,
+    // einmal je Stufe; die Lesetexte dazu prüft checkExam mit allem bis hierhin Gelernten
+    if (L.kind === 'test') {
+      if (L.review.length || L.parts || L.drills)
+        c.one(where, 'test: der Abschlusstest stellt seine Aufgaben selbst zusammen (src/lib/exam.ts) – review leer, ohne parts und drills')
+      if (path.slice(idx + 1).some((e) => e.level === level)) c.one(where, `test: der Abschlusstest steht am Ende von HSK ${level}, danach keine Lektion der Stufe`)
+      if (examLevels.has(level)) c.one(where, `test: HSK ${level} hat schon einen Abschlusstest`)
+      examLevels.add(level)
+      checkExam(level, known)
+    }
     // eingeführte Sätze: nur gelernte Wörter
     for (const id of introducedSentencesOf(L)) {
       const entry = sentences.get(id)
@@ -1130,6 +1221,10 @@ export function checkCourse(input: CourseInput): CourseReport {
   })
 
   nodesUpTo(Number.POSITIVE_INFINITY)
+  for (const [level, list] of examTexts)
+    if (list.length && !examLevels.has(level)) c.one(list[0].file, `HSK ${level} hat keinen Abschlusstest (Lektion mit kind „test“), die Lesetexte erscheinen nirgends`)
+  for (const level of examLevels) if (!examTexts.get(level)?.length) notes.push(`HSK ${level}: Abschlusstest ohne Lesetext (content/hsk${level}/exam.json fehlt oder ist leer)`)
+  if (unreviewedReadings) notes.push(`${unreviewedReadings} ${unreviewedReadings === 1 ? 'Lesetext' : 'Lesetexte'} für den Abschlusstest ohne Prüfvermerk`)
   for (const [id, text] of texts)
     if (!text.usedBy) c.one(`${text.file} ${id}`, `steht nicht im Pfad: in lessons.json einen Eintrag mit kind „${text.kind}“ und id „${id}“ anlegen`)
   if (unreviewedNodes.length) {
@@ -1167,6 +1262,7 @@ export function checkCourse(input: CourseInput): CourseReport {
     counted(nodes.filter((n) => n.node.kind === 'training').length, 'Training', 'Trainings') +
     counted(textCount('geschichte'), 'Geschichte', 'Geschichten') +
     counted(textCount('gespraech'), 'Gespräch', 'Gespräche') +
-    counted(textCount('podcast'), 'Podcast', 'Podcasts')
+    counted(textCount('podcast'), 'Podcast', 'Podcasts') +
+    counted([...examTexts.values()].flat().length, 'Lesetext für den Abschlusstest', 'Lesetexte für den Abschlusstest')
   return { problems: c.problems, notes, summary }
 }

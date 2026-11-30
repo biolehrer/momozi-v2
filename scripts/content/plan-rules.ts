@@ -6,6 +6,8 @@
 // Bilden (bauen, Lücken) am Stück, auch nicht in der Einführung (Rückmeldung vom 29.11.2026 abends: nach einer
 // Grammatikkarte kamen bis zu fünf Sätze zum Bauen hintereinander). Sprechübungen kommen erst nach der Planung dazu
 // (src/lib/lesson/speak.ts) und zählen hier nicht.
+// Der Abschlusstest einer Stufe stellt seine Aufgaben selbst zusammen (src/lib/exam.ts, planForExam): Er muss bei jedem
+// Startwert alle Aufgaben bekommen, die EXAM_SLOTS verlangt (mit Aufnahmen; ohne startet ihn die App nicht).
 // Die Daten lädt die App in src/lib/course.svelte.ts; courseIndex baut denselben Stand aus den Dateien nach.
 import {
   buildNodes,
@@ -21,9 +23,10 @@ import {
   type Sentence,
   type SentenceFile,
 } from '../../src/lib/content.ts'
+import { EXAM_SLOTS, type ExamSlot, type ExamTask } from '../../src/lib/exam.ts'
 import type { Exercise } from '../../src/lib/lesson/exercises.ts'
 import { canBuild, MAX_PRODUCE_RUN, secondsOf } from '../../src/lib/lesson/plan.ts'
-import { planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
+import { planForExam, planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
 import type { Problems } from './rules.ts'
 
@@ -98,7 +101,16 @@ export function runProblem(plan: readonly Exercise[]): string | null {
   return `${longest.length}-mal Bilden am Stück (${where}), höchstens ${MAX_PRODUCE_RUN}`
 }
 
-/** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh, und nie zu oft am Stück */
+/** Problem eines Abschlusstests, sonst null: eine Aufgabenart hat weniger Aufgaben als EXAM_SLOTS verlangt */
+export function examProblem(tasks: readonly ExamTask[]): string | null {
+  const short = (Object.keys(EXAM_SLOTS) as ExamSlot[]).flatMap((slot) => {
+    const n = tasks.filter((t) => t.part !== 'lesetext' && t.slot === slot).length
+    return n < EXAM_SLOTS[slot].tasks ? [`${EXAM_SLOTS[slot].name} ${n} von ${EXAM_SLOTS[slot].tasks}`] : []
+  })
+  return short.length ? `zu wenig Aufgaben: ${short.join(', ')}` : null
+}
+
+/** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh, und nie zu oft am Stück; dazu die Abschlusstests */
 export function checkPlans(files: CourseFiles): { summary: string; problems: Problems } {
   const c = courseIndex(files)
   const problems: Problems = []
@@ -118,6 +130,8 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     }
   }
   c.path.forEach((lesson, index) => {
+    // der Abschlusstest stellt seine Aufgaben selbst zusammen (unten)
+    if (lesson.kind === 'test') return
     const parts = partsOf(lesson)
     const list: LessonRound[] = parts.map((_, i) => i)
     if (parts.length > 1) list.push('mix')
@@ -128,5 +142,16 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
   const steps = pathSteps(c.path, nodes)
   for (const node of nodes.filter((n) => n.kind === 'training'))
     check(node.id, (audio, seed) => planForTraining(c, trainingLessons(steps, node), audio, seed))
-  return { summary: `${rounds} Runden mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen`, problems }
+  const examLevels = [...new Set(c.path.filter((l) => l.kind === 'test').map((l) => l.level))]
+  for (const level of examLevels) {
+    for (let seed = 1; seed <= PLAN_SEEDS; seed++) {
+      const problem = examProblem(planForExam(c, level, [], undefined, AUDIO['mit Aufnahmen'], seed).tasks)
+      if (problem) {
+        problems.push(`Abschlusstest HSK ${level}: ${problem} (Startwert ${seed})`)
+        break
+      }
+    }
+  }
+  const exams = examLevels.length ? `, dazu ${examLevels.length === 1 ? 'ein Abschlusstest' : `${examLevels.length} Abschlusstests`}` : ''
+  return { summary: `${rounds} Runden mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen${exams}`, problems }
 }
