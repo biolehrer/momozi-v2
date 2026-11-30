@@ -51,6 +51,7 @@
   import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
+  import { preloadStrokes } from '../lib/zeichen/strokes'
 
   const data = course.data!
   const isReview = route.path === '/wiederholen'
@@ -181,6 +182,11 @@
     if (!session) return
     for (const { ex } of session.queue.slice(0, 3)) {
       if ('key' in ex) preloadKeys([ex.key])
+      // Strichfolge auf der Karte „Neues Wort“
+      if (ex.kind === 'word-intro') {
+        const w = data.words.get(ex.key)
+        if (w) preloadStrokes(w.s)
+      }
       if (ex.kind === 'pairs') preloadKeys(ex.keys)
       if (ex.kind === 'build') preloadKeys(ex.tiles)
       if ('id' in ex && ex.kind !== 'grammar') {
