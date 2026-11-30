@@ -1,5 +1,5 @@
 // Prüfregeln für die Zerlegung von Wörtern (content/hskN/word-parts.json; Typen: WordPartsFile in src/lib/content.ts,
-// Anzeige: components/lesson/StrokeOrder.svelte auf der Karte „Neues Wort“). Jedes Wort steht in den HSK-Listen oder
+// Anzeige: components/lesson/IntroHanzi.svelte auf der Karte „Neues Wort“). Jedes Wort steht in den HSK-Listen oder
 // Zusatzwörtern und hat mehrere Zeichen; seine Teile ergeben zusammen genau diese Zeichen, ein Teil ist ein Zeichen
 // oder ein Teilwort. Jede Bedeutung ist kurz und deutsch (passt unter ein Kästchen), ohne chinesische Zeichen; reine
 // Funktion steht ganz in Klammern („(Mehrzahl)“). Ob die Bedeutung stimmt, prüft der Mensch: Prüfvermerk.

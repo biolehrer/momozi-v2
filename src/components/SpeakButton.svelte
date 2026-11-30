@@ -1,6 +1,8 @@
 <script lang="ts">
-  // Lautsprecher-Taste: leuchtet, solange ihre Aufnahme läuft
+  // Lautsprecher-Taste: leuchtet, solange ihre Aufnahme läuft. Mit `icon` dieselbe runde Taste für anderes, das läuft
+  // (Pinsel: Strichfolge abspielen auf der Karte „Neues Wort“)
   import Icon from './Icon.svelte'
+  import type { IconName } from '../lib/icons'
 
   let {
     onclick,
@@ -8,11 +10,12 @@
     disabled = false,
     size = 'md',
     label = 'Anhören',
-  }: { onclick: () => void; active?: boolean; disabled?: boolean; size?: 'sm' | 'md' | 'lg'; label?: string } = $props()
+    icon = 'speaker',
+  }: { onclick: () => void; active?: boolean; disabled?: boolean; size?: 'sm' | 'md' | 'lg'; label?: string; icon?: IconName } = $props()
 </script>
 
 <button class="speak {size}" class:active {disabled} aria-label={label} title={label} {onclick}>
-  <Icon name="speaker" size={size === 'lg' ? 40 : size === 'sm' ? 18 : 24} />
+  <Icon name={icon} size={size === 'lg' ? 40 : size === 'sm' ? 18 : 24} />
 </button>
 
 <style>
