@@ -141,10 +141,10 @@
   }
   .tab {
     flex-shrink: 0;
-    min-height: 44px;
-    padding: 0 6px;
+    min-height: 40px;
+    padding: 0 12px;
     border: none;
-    border-radius: 10px;
+    border-radius: 12px;
     background: transparent;
     color: var(--muted);
     font-size: 1.12rem;
@@ -153,8 +153,10 @@
     touch-action: manipulation;
     -webkit-tap-highlight-color: transparent;
   }
+  /* gewählter Reiter im Akzentrot der App, wie der gewählte Punkt der Tab-Leiste unten */
   .tab.current {
-    color: var(--ink);
+    color: var(--red);
+    background: var(--red-soft);
     font-weight: 750;
   }
   .tab:focus-visible {
@@ -166,15 +168,15 @@
     flex-shrink: 0;
     width: 4px;
     height: 4px;
-    margin: 0 4px;
+    margin: 0 2px;
     border-radius: 50%;
     background: var(--muted);
     opacity: 0.55;
   }
   /* Suche geöffnet: Lupe hervorgehoben wie ein gewählter Reiter */
   .search.current {
-    background: var(--surface-2);
-    color: var(--ink);
+    background: var(--red-soft);
+    color: var(--red);
   }
   .new {
     padding: 6px 0 2px;

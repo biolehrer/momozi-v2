@@ -16,6 +16,9 @@
   --accent: #b8432c;
   --accent-ink: #ffffff;
   --accent-soft: #f8e9e2;
+  /* Akzentrot der App, auch dort erreichbar, wo .ink oder eine Einheitsfarbe den Akzent ersetzt (gewählter Reiter) */
+  --red: #b8432c;
+  --red-soft: #f8e9e2;
   /* Akzent in Tusche für Bereiche ohne Rot (.ink) */
   --ink-accent: #2c2720;
   --ink-accent-ink: #fbf6ec;
@@ -144,6 +147,8 @@
     --accent: #e8705a;
     --accent-ink: #1b120e;
     --accent-soft: #341e18;
+    --red: #e8705a;
+    --red-soft: #341e18;
     --ink-accent: #ece3d3;
     --ink-accent-ink: #1a1713;
     --ink-accent-soft: #302a23;
@@ -209,6 +214,8 @@
   --accent: #e8705a;
   --accent-ink: #1b120e;
   --accent-soft: #341e18;
+  --red: #e8705a;
+  --red-soft: #341e18;
   --ink-accent: #ece3d3;
   --ink-accent-ink: #1a1713;
   --ink-accent-soft: #302a23;
