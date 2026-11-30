@@ -153,6 +153,18 @@ describe('Ablenker', () => {
     expect(opts).toContain('s2')
     expect(new Set(opts.map((id) => SENTENCES.get(id)!.de)).size).toBe(3)
   })
+  it('Übersetzungen: keine, die sich nur in der Klammer unterscheiden', () => {
+    const more = new Map<string, Sentence>([
+      ['a', { id: 'a', zh: '您好！', words: ['您好|nin2 hao3'], spoken: 'nin2 hao3 !', de: 'Guten Tag! (höflich)' }],
+      ['b', { id: 'b', zh: '老师好！', words: ['老师|lao3 shi1', '好|hao3'], spoken: 'lao3 shi1 hao3 !', de: 'Guten Tag! (zur Lehrkraft)' }],
+      ['c', { id: 'c', zh: '我是老师。', words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/shi4/lao3 shi1 .', de: 'Ich bin Lehrer.' }],
+    ])
+    for (let seed = 1; seed < 20; seed++) {
+      const opts = translationOptions(more.get('a')!, [...more.keys()], (id) => more.get(id), 3, makeRng(seed))
+      expect(opts).toContain('a')
+      expect(opts).not.toContain('b')
+    }
+  })
 })
 
 describe('Ablenker beim Satzbau', () => {
