@@ -106,6 +106,7 @@ export interface UnitOverview {
 /** weitere Schritte einer Einheit in dieser Reihenfolge, mit Einzahl und Mehrzahl */
 const EXTRAS: readonly [PathStep['kind'], string, string][] = [
   ['training', 'Training', 'Trainings'],
+  ['zeichen', 'Zeichenübung', 'Zeichenübungen'],
   ['geschichte', 'Geschichte', 'Geschichten'],
   ['gespraech', 'Gespräch', 'Gespräche'],
   ['podcast', 'Podcast', 'Podcasts'],

@@ -99,6 +99,13 @@ export type NodeKind = 'training' | 'geschichte' | 'gespraech' | 'podcast'
 export const NODE_KINDS: readonly NodeKind[] = ['training', 'geschichte', 'gespraech', 'podcast']
 /** Knoten mit Text (alle außer Training) */
 export type TextKind = Exclude<NodeKind, 'training'>
+/**
+ * Knoten, die der Pfad selbst einfügt und die nicht in lessons.json stehen. zeichen: ein paar Zeichen aus den Lektionen
+ * davor mit Strichfolge schreiben (zeichenNodes)
+ */
+export type PathOnlyKind = 'zeichen'
+/** Art eines weiteren Knotens im Pfad: aus lessons.json oder vom Pfad eingefügt */
+export type StepNodeKind = NodeKind | PathOnlyKind
 
 /** Eintrag eines weiteren Knotens in lessons.json */
 export interface PathNode {
@@ -346,8 +353,12 @@ export interface PathUnit {
   lessons: PathLesson[]
 }
 
-/** Training, Geschichte, Gespräch oder Podcast im Pfad, mit Stufe, Einheit und Stelle zwischen den Lektionen */
-export interface PathNodeEntry extends PathNode {
+/**
+ * Training, Geschichte, Gespräch oder Podcast im Pfad, mit Stufe, Einheit und Stelle zwischen den Lektionen; dazu die
+ * Zeichen-Knoten, die der Pfad selbst einfügt (zeichenNodes)
+ */
+export interface PathNodeEntry extends Omit<PathNode, 'kind'> {
+  kind: StepNodeKind
   level: number
   unitId: string
   unitTitle: string
@@ -358,13 +369,17 @@ export interface PathNodeEntry extends PathNode {
   at: number
   /** gibt es noch nicht (Podcast ohne Aufnahme): steht im Pfad, hält aber nichts auf */
   soon?: boolean
+  /** Zeichen-Knoten: die Wörter, deren Zeichen er schreiben lässt (Schlüssel, aus `write` der Lektionen) */
+  write?: string[]
+  /** Zeichen-Knoten: die Lektionen, aus denen sie stammen (ids, in Pfad-Reihenfolge) */
+  covers?: string[]
 }
 
 /** Schritt im Pfad: Lektion oder weiterer Knoten (an `kind` zu unterscheiden, isNodeStep) */
 export type PathStep = PathLesson | PathNodeEntry
 
 export function isNodeStep(step: PathStep): step is PathNodeEntry {
-  return (NODE_KINDS as readonly string[]).includes(step.kind)
+  return step.kind === 'zeichen' || (NODE_KINDS as readonly string[]).includes(step.kind)
 }
 
 /** Symbol und Lernziel einer Einheit für ihre Schritte im Pfad (nur, was sie hat) */
@@ -423,6 +438,98 @@ export function trainingLessons(steps: readonly PathStep[], training: PathNodeEn
   return out
 }
 
+/** Zeichen-Knoten: höchstens so viele Wörter und so viele Zeichen zusammen (eine Runde von etwa 5 Minuten) */
+export const ZEICHEN_WORDS = 5
+export const ZEICHEN_CHARS = 8
+
+/**
+ * Ein paar Wörter zum Schreiben aus den Lektionen (Feld `write`): reihum aus jeder Lektion eins, damit jede vorkommt,
+ * höchstens ZEICHEN_WORDS Wörter mit zusammen höchstens ZEICHEN_CHARS Zeichen. Ein Wort, das nicht mehr passt, wird
+ * übersprungen, ein kürzeres danach kann noch kommen.
+ */
+export function zeichenWords(lessons: readonly Pick<Lesson, 'write'>[]): string[] {
+  const lists = lessons.map((l) => l.write ?? [])
+  const out: string[] = []
+  let chars = 0
+  for (let round = 0; out.length < ZEICHEN_WORDS && lists.some((l) => l.length > round); round++) {
+    for (const list of lists) {
+      const k = list[round]
+      if (k === undefined || out.includes(k) || out.length >= ZEICHEN_WORDS) continue
+      const n = [...k.split('|')[0]].length
+      if (chars + n > ZEICHEN_CHARS) continue
+      out.push(k)
+      chars += n
+    }
+  }
+  return out
+}
+
+/** Ab so vielen neuen Lektionen gilt eine Einheit als lang und bekommt zwei Zeichen-Knoten statt einem */
+export const ZEICHEN_LONG_UNIT = 6
+
+/**
+ * Zeichen schreiben im Pfad: Jede Einheit mit Wörtern zum Schreiben (Feld `write` ihrer Lektionen) bekommt einen Knoten
+ * „zeichen“, eine lange Einheit (ab ZEICHEN_LONG_UNIT neuen Lektionen) zwei. Jeder lässt ein paar Wörter aus den
+ * Lektionen davor schreiben (zeichenWords). Er steht hinter dem Training der Einheit (bei zweien hinter den letzten
+ * beiden), und zwar erst nach der nächsten Lektion, damit zwei Übungen nicht direkt aufeinanderfolgen; kommt in der
+ * Einheit keine Lektion mehr, direkt hinter dem Training. Ein Zeichen-Knoten deckt die Lektionen seit dem vorigen ab.
+ * Hat die Einheit kein Training mit Wörtern zum Schreiben davor, steht ein Knoten mit Wörtern aus der ganzen Einheit
+ * vor ihrem Test. An derselben Stelle wie andere Knoten kommt er nach ihnen. Die id leitet sich vom Training oder von
+ * der Einheit ab, damit der Lernstand am Knoten hängen bleibt. Gibt alle Knoten in Pfad-Reihenfolge zurück.
+ */
+export function zeichenNodes(path: readonly PathLesson[], nodes: readonly PathNodeEntry[]): PathNodeEntry[] {
+  const added: PathNodeEntry[] = []
+  for (const u of unitStepsOf(pathSteps(path, nodes))) {
+    const lessons = u.steps.filter((s): s is PathLesson => s.kind === 'neu')
+    const max = lessons.length >= ZEICHEN_LONG_UNIT ? 2 : 1
+    const trainings = u.steps.filter((s): s is PathNodeEntry => s.kind === 'training').slice(-max)
+    const own: PathNodeEntry[] = []
+    let from = -1
+    for (const t of trainings) {
+      const until = u.steps.indexOf(t)
+      const covered = lessons.filter((l) => {
+        const i = u.steps.indexOf(l)
+        return i > from && i < until
+      })
+      from = until
+      const after = path[t.at]
+      const at = after && after.kind === 'neu' && after.level === t.level && after.unitId === t.unitId ? t.at + 1 : t.at
+      const node = zeichenNode(t, `${t.id}-zeichen`, at, covered)
+      if (node) own.push(node)
+    }
+    if (!own.length) {
+      const test = u.steps.find((s): s is PathLesson => s.kind === 'wiederholung')
+      const last = lessons[lessons.length - 1]
+      const node = last && zeichenNode(last, `${u.id}-zeichen`, test ? test.index : last.index + 1, lessons)
+      if (node) own.push(node)
+    }
+    added.push(...own)
+  }
+  // stabil sortiert: an derselben Stelle zuerst die Knoten aus lessons.json, dann der Zeichen-Knoten
+  return [...nodes, ...added].sort((a, b) => a.at - b.at)
+}
+
+/** Zeichen-Knoten an der Stelle `at` mit Wörtern aus `lessons`, Stufe und Einheit wie `like`; ohne Wörter keiner */
+function zeichenNode(like: PathStep, id: string, at: number, lessons: readonly PathLesson[]): PathNodeEntry | undefined {
+  const write = zeichenWords(lessons)
+  if (!write.length) return undefined
+  const { level, unitId, unitTitle, unitNumber, unitIcon, unitGoal } = like
+  return {
+    id,
+    kind: 'zeichen',
+    title: 'Zeichen schreiben',
+    level,
+    unitId,
+    unitTitle,
+    unitNumber,
+    ...(unitIcon ? { unitIcon } : {}),
+    ...(unitGoal ? { unitGoal } : {}),
+    at,
+    write,
+    covers: lessons.map((l) => l.id),
+  }
+}
+
 /** Welche Lektionen etwa ein Training übt: „Lektion 7“, „Lektion 4 und 5“, „Lektion 1 bis 3“ (leer: „“) */
 export function lessonRange(lessons: readonly Pick<PathLesson, 'number'>[]): string {
   const first = lessons[0]
@@ -434,15 +541,24 @@ export function lessonRange(lessons: readonly Pick<PathLesson, 'number'>[]): str
 
 /**
  * Adresse eines Schritts in der App: Lektion und Training laufen als Übungsrunde (#/lektion), Geschichte und Gespräch
- * haben ihre eigene Seite zum Lesen (#/geschichte, #/gespraech), der Abschlusstest seine Prüfungsseite (#/pruefung)
+ * haben ihre eigene Seite zum Lesen (#/geschichte, #/gespraech), der Abschlusstest seine Prüfungsseite (#/pruefung),
+ * ein Zeichen-Knoten eine Runde unter „Zeichen üben“ (#/zeichen/pfad)
  */
 export function stepPath(step: Pick<PathStep, 'id' | 'kind'>): string {
-  const page = step.kind === 'geschichte' || step.kind === 'gespraech' ? step.kind : step.kind === 'test' ? 'pruefung' : 'lektion'
+  const page =
+    step.kind === 'geschichte' || step.kind === 'gespraech'
+      ? step.kind
+      : step.kind === 'test'
+        ? 'pruefung'
+        : step.kind === 'zeichen'
+          ? 'zeichen/pfad'
+          : 'lektion'
   return `/${page}?id=${encodeURIComponent(step.id)}`
 }
 
 const NEXT_LABEL: Partial<Record<PathStep['kind'], string>> = {
   training: 'Zum Training',
+  zeichen: 'Zu den Zeichen',
   geschichte: 'Zur Geschichte',
   gespraech: 'Zum Gespräch',
   test: 'Zum Abschlusstest',

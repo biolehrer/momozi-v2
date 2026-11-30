@@ -37,7 +37,7 @@
   const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
   /**
    * Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch, Hörübung Töne und unter
-   * „Zeichen üben“ Übungsrunde und freies Zeichnen: Vollbild ohne Tab-Leiste
+   * „Zeichen üben“ Übungsrunde (auch die eines Zeichen-Knotens im Pfad) und freies Zeichnen: Vollbild ohne Tab-Leiste
    */
   const focus = $derived(
     [
@@ -49,6 +49,7 @@
       '/geschichte',
       '/gespraech',
       '/zeichen/ueben',
+      '/zeichen/pfad',
       '/zeichen/frei',
     ].includes(route.path),
   )

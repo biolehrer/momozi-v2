@@ -1,6 +1,7 @@
 // Was heute unter „Zeichen üben“ dran ist (aus Momozì, lib/srs.ts): fällige Karten und neue Wörter der gewählten
-// Decks. Reine Rechenlogik ohne Datenbank und Svelte-Zustand (Tests: plan.test.ts); lib/zeichen/srs.ts holt die Karten
-// aus der Datenbank und ruft diese Funktionen auf.
+// Decks, dazu die Runde eines Zeichen-Knotens im Lernpfad (planPathRound). Reine Rechenlogik ohne Datenbank und
+// Svelte-Zustand (Tests: plan.test.ts); lib/zeichen/srs.ts holt die Karten aus der Datenbank und ruft diese Funktionen
+// auf.
 import { State } from 'ts-fsrs'
 import { tonesOf } from '../pinyin.ts'
 import { wordKey, type Word } from '../types.ts'
@@ -152,4 +153,37 @@ export function planSession(
     fresh.slice(0, limit).map((word) => ({ word, types: typesFor(word, o.enabled) })),
     rand,
   )
+}
+
+/**
+ * Runde eines Zeichen-Knotens im Lernpfad, mit dem Schwerpunkt Schreiben: Ein neues Wort kommt wie unter „Zeichen üben“
+ * (Kennenlernen mit Strichfolge, dann jede eingeschaltete Abfrageart) und wird dazu ein zweites Mal aus dem Gedächtnis
+ * geschrieben. Ein schon eingeführtes Wort wird einmal geschrieben, dazu kommt, was von ihm sonst fällig ist. Schreiben
+ * ist immer dabei, auch wenn es unter „Zeichen üben“ ausgeschaltet ist.
+ */
+export function planPathRound(
+  words: readonly Word[],
+  cards: ReadonlyMap<string, CardRecord>,
+  o: Pick<PlanOptions, 'enabled' | 'now'>,
+  rand: () => number = Math.random,
+): SessionItem[] {
+  const end = endOfDay(o.now)
+  const due: DueCard[] = []
+  const fresh: { word: Word; types: QuizType[] }[] = []
+  for (const w of words) {
+    const k = wordKey(w)
+    const others = typesFor(w, o.enabled).filter((t) => t !== 'write')
+    const write = cards.get(cardId(k, 'write'))
+    const existing = others.map((t) => cards.get(cardId(k, t)))
+    if (!write && existing.every((c) => !c)) {
+      fresh.push({ word: w, types: ['write', ...others, 'write'] })
+      continue
+    }
+    due.push({ item: { kind: 'quiz', word: w, type: 'write' }, at: write ? new Date(write.fsrs.due).getTime() : 0 })
+    others.forEach((type, i) => {
+      const c = existing[i]
+      if (isDue(c, o.now, end)) due.push({ item: { kind: 'quiz', word: w, type }, at: c ? new Date(c.fsrs.due).getTime() : 0 })
+    })
+  }
+  return orderSession(due, fresh, rand)
 }

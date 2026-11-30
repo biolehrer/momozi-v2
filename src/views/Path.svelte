@@ -201,8 +201,11 @@
     go(stepPath(s))
   }
 
-  /** Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts */
-  const KIND_ICONS: Readonly<Record<PathStep['kind'], IconName>> = {
+  /**
+   * Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts. Zeichen-Knoten
+   * tragen statt eines Symbols das Zeichen 字, wie die Kachel „Zeichen üben“ unter „Üben“.
+   */
+  const KIND_ICONS: Readonly<Record<Exclude<PathStep['kind'], 'zeichen'>, IconName>> = {
     neu: 'pencil',
     wiederholung: 'clipboardCheck',
     test: 'trophy',
@@ -214,6 +217,10 @@
 
   /** Lektionen, die ein Training übt: „Lektion 1 bis 3“ */
   const trainingLabel = (t: PathNodeEntry) => lessonRange(trainingLessons(data.steps, t)) || 'Gemischte Übung'
+  /** Lektionen, aus denen die Zeichen eines Zeichen-Knotens stammen */
+  const zeichenLabel = (z: PathNodeEntry) => lessonRange(data.path.filter((l) => z.covers?.includes(l.id)))
+  /** Wörter eines Zeichen-Knotens zum Anzeigen */
+  const zeichenWords = (z: PathNodeEntry) => (z.write ?? []).flatMap((k) => data.words.get(k) ?? [])
 
   /** Beschriftung neben einem Knoten: kurzer Titel und eine kleine Zeile darunter */
   function label(s: PathStep): { title: string; sub: string } {
@@ -226,6 +233,8 @@
         return { title: 'Abschlusstest', sub: `alles aus HSK ${s.level}` }
       case 'training':
         return { title: 'Training', sub: trainingLabel(s) }
+      case 'zeichen':
+        return { title: s.title, sub: zeichenLabel(s) }
       case 'geschichte':
         return { title: s.title, sub: 'Geschichte' }
       case 'gespraech':
@@ -239,10 +248,11 @@
   function popupTitle(s: PathStep): string {
     if (s.kind === 'test') return s.title
     if (!isNodeStep(s)) return `Lektion ${s.number} · ${s.title}`
+    if (s.kind === 'zeichen') return `${s.title} · ${zeichenLabel(s)}`
     return `${KIND_NAMES[s.kind]} · ${s.kind === 'training' ? trainingLabel(s) : s.title}`
   }
 
-  const KIND_NAMES: Readonly<Record<PathNodeEntry['kind'], string>> = {
+  const KIND_NAMES: Readonly<Record<Exclude<PathNodeEntry['kind'], 'zeichen'>, string>> = {
     training: 'Training',
     geschichte: 'Geschichte',
     gespraech: 'Gespräch',
@@ -360,7 +370,12 @@
                   <span class="spot" aria-hidden="true">
                     {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
                     <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
-                    <span class="dot" class:ringed={ring}><Icon name={KIND_ICONS[s.kind]} size={30} /></span>
+                    <span class="dot" class:ringed={ring}
+                      >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else}<Icon
+                          name={KIND_ICONS[s.kind]}
+                          size={30}
+                        />{/if}</span
+                    >
                   </span>
                   <span class="label">
                     <span class="title">{lb.title}</span>
@@ -472,6 +487,12 @@
         </p>
       {/if}
       {#if l.goal}<p class="goal">{l.goal}</p>{/if}
+      {#if l.kind === 'zeichen'}
+        <p class="goal">Ein paar Zeichen aus den Lektionen davor: erst die Strichfolge ansehen und nachzeichnen, dann aus dem Kopf schreiben.</p>
+        <p class="write-words zh" lang="zh-Hans">
+          {#each zeichenWords(l) as w, i (w.s + w.n)}{#if i}<span class="gap"></span>{/if}<span class="nowrap">{w.s}</span>{/each}
+        </p>
+      {/if}
       {#if total > 1}
         <div class="pop-parts">
           <span class="segments" aria-hidden="true">
@@ -974,8 +995,15 @@
     background: var(--u-soft);
     border-color: var(--u-soft);
   }
-  .stop.locked .dot :global(svg) {
+  .stop.locked .dot :global(svg),
+  .stop.locked .dot .glyph {
     opacity: 0.55;
+  }
+  /* Zeichen-Knoten: das Zeichen 字 statt eines Symbols, etwa so groß wie die Symbole */
+  .glyph {
+    font-family: var(--font-zh);
+    font-size: 30px;
+    line-height: 1;
   }
   /* Podcast ohne Aufnahme: gestrichelter Rand, Symbol blass */
   .stop.soon .dot {
@@ -1057,6 +1085,16 @@
   .goal {
     margin: 2px 0 0;
     line-height: 1.45;
+  }
+  /* Wörter eines Zeichen-Knotens, groß und mit Abstand */
+  .write-words {
+    margin: 12px 0 0;
+    font-size: 1.7rem;
+    line-height: 1.4;
+  }
+  .write-words .gap {
+    display: inline-block;
+    width: 0.6em;
   }
   .exam-facts {
     display: flex;

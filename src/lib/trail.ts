@@ -4,16 +4,17 @@
 // Bogen nach innen und wieder hinaus. Auf derselben Seite bleibt er erst, wenn er schon auf beiden Seiten war, und nie
 // zwei Bögen nacheinander, damit keine Einheit an einem Rand klebt. Jede Einheit bekommt so ihre eigene Form, immer dieselbe (Startwert aus der Nummer
 // der Einheit); benachbarte Einheiten schwingen zuerst zu verschiedenen Seiten. Trainings, Geschichten, Gespräche und
-// Podcasts liegen als Stationen weit draußen am Scheitel eines Bogens, Lektionen näher an der Mitte; der Test am Ende
+// Podcasts liegen als Stationen weit draußen am Scheitel eines Bogens, Lektionen und Zeichen-Knoten näher an der Mitte; der Test am Ende
 // einer Einheit steht wie ihr erster Knoten in der Mitte. Reine Rechenlogik ohne Svelte-Zustand (views/Path.svelte
 // misst die Knoten und zeichnet den Weg).
-import type { LessonKind, NodeKind } from './content.ts'
+import type { LessonKind, StepNodeKind } from './content.ts'
 import { makeRng, seedFrom } from './rng.ts'
 
 /** Art eines Knotens im Pfad: Lektionen heißen „neu“, Tests „wiederholung“ (Einheit) und „test“ (Stufe) */
-export type StepKind = LessonKind | NodeKind
+export type StepKind = LessonKind | StepNodeKind
 const isFinale = (kind: StepKind) => kind === 'wiederholung' || kind === 'test'
-const isStation = (kind: StepKind) => kind !== 'neu' && !isFinale(kind)
+/** Zeichen-Knoten sind kleine Übungen wie eine Lektion und stehen auch so, sonst gäbe es mit Training und Gespräch Zickzack */
+const isStation = (kind: StepKind) => kind !== 'neu' && kind !== 'zeichen' && !isFinale(kind)
 
 /** Stationen liegen mindestens so weit draußen (Anteil des Spielraums) */
 export const STATION_OUT = 0.85

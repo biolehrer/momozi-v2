@@ -4,20 +4,33 @@
   // lib/zeichen/srs.ts). ?deck=… übt ein einzelnes Deck, ?fortsetzen=1 setzt die offene Runde von heute fort.
   // „Nochmal“ hängt die Karte mit Abstand wieder an, „Rückgängig“ nimmt den letzten Schritt ganz zurück. Zählt für die
   // Tagesserie, gibt aber keine XP: die gehören zum Lernpfad.
-  import { onMount, untrack } from 'svelte'
+  // Dieselbe Seite spielt auch einen Zeichen-Knoten im Lernpfad (#/zeichen/pfad?id=…, lib/content.ts zeichenNodes): ein
+  // paar Wörter aus den Lektionen davor, mit Schwerpunkt Schreiben (planPathRound in lib/zeichen/plan.ts), in der Farbe
+  // der Einheit. Die Bewertungen landen wie sonst im Lernstand von „Zeichen üben“; am Ende zählt der Knoten im Pfad als
+  // geschafft (XP, Abschluss wie nach einem Training). Diese Runde wird nicht gespeichert: Wer abbricht, macht den
+  // Knoten noch einmal, und eine offene Runde unter „Zeichen üben“ bleibt stehen.
+  import { onMount, untrack, type ComponentProps } from 'svelte'
   import CountUp from '../../components/CountUp.svelte'
   import Icon from '../../components/Icon.svelte'
+  import Done from '../../components/lesson/Done.svelte'
   import LearnCard from '../../components/zeichen/LearnCard.svelte'
   import RevealQuiz from '../../components/zeichen/RevealQuiz.svelte'
   import ToneQuiz from '../../components/zeichen/ToneQuiz.svelte'
   import WriteQuiz from '../../components/zeichen/WriteQuiz.svelte'
-  import { back, route } from '../../lib/router.svelte'
+  import { unitHue } from '../../lib/colors'
+  import { lessonRange, nextStepLabel, stepAfter, stepPath } from '../../lib/content'
+  import { course } from '../../lib/course.svelte'
+  import { levelSummaries } from '../../lib/progress'
+  import { finishNode, progress } from '../../lib/progress.svelte'
+  import { back, go, route } from '../../lib/router.svelte'
   import { refreshStreak, streak } from '../../lib/streak.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
+  import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import { isFlagged, setMark } from '../../lib/zeichen/marks.svelte'
   import { requeue } from '../../lib/zeichen/order'
   import { preloadWords } from '../../lib/zeichen/speech'
   import {
+    buildPathSession,
     buildSession,
     clearSession,
     markIntroduced,
@@ -32,6 +45,15 @@
   import { deckName, FLAGGED, isReviewedWord } from '../../lib/zeichen/state.svelte'
   import { preloadStrokes } from '../../lib/zeichen/strokes'
   import type { Session, SessionItem } from '../../lib/zeichen/types'
+
+  /** Zeichen-Knoten im Lernpfad (#/zeichen/pfad?id=…), sonst eine Runde unter „Zeichen üben“ */
+  const pathMode = route.path === '/zeichen/pfad'
+  const data = course.data
+  const node = pathMode ? data?.nodes.find((n) => n.kind === 'zeichen' && n.id === route.query.get('id')) : undefined
+  const nodeWords = (node?.write ?? []).flatMap((k) => data?.words.get(k) ?? [])
+  /** Lektionen, aus denen die Wörter des Knotens stammen: „Lektion 1 bis 3“ */
+  const nodeRange = node && data ? lessonRange(data.path.filter((l) => node.covers?.includes(l.id))) : ''
+  const tint = node ? `tint ${unitHue(node.unitNumber)}` : ''
 
   let session = $state<Session | null>(null)
   let busy = false
@@ -49,10 +71,18 @@
   let finale = $state<Finale | null>(null)
   let finishing = false
 
+  /** Abschluss eines Zeichen-Knotens: wie nach einem Training (components/lesson/Done.svelte) */
+  let pathDone = $state<Omit<ComponentProps<typeof Done>, 'onclose'> | null>(null)
+  let error = $state('')
+
   /** wohin „Beenden“ und „Fertig“ führen, wenn die Runde direkt geöffnet wurde */
-  const leaveTo = $derived(session?.deckId ? `/zeichen/deck?id=${encodeURIComponent(session.deckId)}` : '/zeichen')
+  const leaveTo = $derived(pathMode ? '/' : session?.deckId ? `/zeichen/deck?id=${encodeURIComponent(session.deckId)}` : '/zeichen')
 
   onMount(async () => {
+    if (pathMode) {
+      if (nodeWords.length) session = await buildPathSession(nodeWords)
+      return
+    }
     let s = route.query.get('fortsetzen') ? await resumableSession() : undefined
     s ??= await buildSession(route.query.get('deck') ?? undefined)
     session = s
@@ -95,6 +125,7 @@
   async function prepareFinale() {
     const s = session
     if (!s) return
+    if (node) return finishPath(s)
     const deckId = s.deckId
     const ov = deckId === FLAGGED ? null : await overview(deckId)
     const name = deckId ? deckName(deckId) : ''
@@ -110,16 +141,54 @@
     }
   }
 
+  /**
+   * Zeichen-Knoten geschafft: im Pfad abhaken (XP, Tagesserie). Beim ersten Versuch richtig zählen nur die geplanten
+   * Abfragen, nicht ihre Kopien nach „Nochmal“. Danach lässt sich nichts mehr zurücknehmen.
+   */
+  async function finishPath(s: Session) {
+    if (!node || !data || pathDone) return
+    const answered = s.items.filter((it) => it.kind === 'quiz' && !it.repeat).length
+    const correct = Math.max(0, answered - (s.stats.missed ?? 0))
+    try {
+      const res = await finishNode(node, { first: {}, correct, answered })
+      steps.length = 0
+      canUndo = false
+      const next = stepAfter(data.steps, node.id)
+      pathDone = {
+        title: res.fresh ? 'Zeichen geschafft!' : 'Noch einmal geübt!',
+        xp: res.xp,
+        correct,
+        answered,
+        streakStarted: !todayBefore,
+        level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
+        next: next ? { label: nextStepLabel(next), go: () => go(stepPath(next), { replace: true }) } : undefined,
+        note: 'Alle Zeichen deiner Lektionen übst du unter „Üben“ in „Zeichen üben“.',
+        extra: { label: 'Zu „Zeichen üben“', go: () => go('/zeichen', { replace: true }) },
+      }
+    } catch (e) {
+      error = e instanceof Error ? e.message : String(e)
+    }
+  }
+
+  // Erster Zeichen-Knoten geschafft: Momo rät, die Zeichen selbst unter „Zeichen üben“ weiterzuüben (lib/momo/hints.ts).
+  // Nichts bleibt scharf: Seine Sprechblase läge ohnehin über dem Knopf dorthin.
+  $effect(() => {
+    if (!pathDone || !momoWants('zeichen')) return
+    return queueMomo(['zeichen'])
+  })
+
   async function persist() {
-    if (session) await saveSession($state.snapshot(session) as Session)
+    // die Runde eines Zeichen-Knotens wird nicht gespeichert
+    if (session && !pathMode) await saveSession($state.snapshot(session) as Session)
   }
 
   async function advance() {
     if (!session) return
     session.index++
     session.charIndex = 0
-    if (session.index >= session.items.length) await clearSession()
-    else await persist()
+    if (session.index >= session.items.length) {
+      if (!pathMode) await clearSession()
+    } else await persist()
   }
 
   async function rate(grade: 1 | 3) {
@@ -132,6 +201,7 @@
       canUndo = true
       if (grade === 1) {
         session.stats.again++
+        if (!item.repeat) session.stats.missed = (session.stats.missed ?? 0) + 1
         // später in dieser Runde noch einmal, mit Abstand zu den anderen Karten desselben Worts
         session.items = requeue($state.snapshot(session.items) as SessionItem[], session.index)
       } else {
@@ -205,7 +275,8 @@
       if (!canUndo) return
       consume(e)
       void undo()
-    } else if (session && !item && isPrimary(k)) {
+    } else if (session && !item && !pathMode && isPrimary(k)) {
+      // im Lernpfad übernimmt der Abschluss (Done) die Eingabetaste
       consume(e)
       leave()
     }
@@ -220,9 +291,9 @@
 
 <svelte:window onkeydown={onKey} />
 
-<svelte:head><title>Zeichen üben – Momozì 2</title></svelte:head>
+<svelte:head><title>{pathMode ? 'Zeichen schreiben' : 'Zeichen üben'} – Momozì 2</title></svelte:head>
 
-<div class="practice">
+<div class="practice {tint}">
   <header class="bar">
     <button class="icon-btn" onclick={leave} aria-label="Übung beenden" title="Übung beenden (Esc)">
       <Icon name="close" />
@@ -254,16 +325,37 @@
       <Icon name="undo" size={22} />
     </button>
   </header>
-  {#if session?.deckId || (item && !isReviewedWord(item.word))}
+  {#if (node && !pathDone) || session?.deckId || (item && !isReviewedWord(item.word))}
     <p class="deck-label small muted">
+      {#if node}Zeichen schreiben{#if nodeRange}{' · '}{nodeRange}{/if}{/if}
       {#if session?.deckId}{deckName(session.deckId)}{/if}
       {#if item && !isReviewedWord(item.word)}<span class="badge dict" title="Aus dem Wörterbuch, Bedeutung nicht von Hand geprüft">ungeprüft</span>{/if}
     </p>
   {/if}
 
   <main class="body">
-    {#if !session}
+    {#if error}
+      <div class="done">
+        <h2>Das hat nicht geklappt</h2>
+        <p class="muted">{error}</p>
+      </div>
+      <div class="dock bottom solo">
+        <div class="dock-inner"><button class="btn primary" onclick={leave}>Zum Lernpfad</button></div>
+      </div>
+    {:else if pathMode && !nodeWords.length}
+      <div class="done">
+        <h2>Diesen Schritt gibt es nicht (mehr)</h2>
+        <p class="muted">Im Lernpfad steht, was als Nächstes dran ist.</p>
+      </div>
+      <div class="dock bottom solo">
+        <div class="dock-inner"><button class="btn primary" onclick={leave}>Zum Lernpfad</button></div>
+      </div>
+    {:else if pathDone}
+      <Done {...pathDone} onclose={leave} />
+    {:else if !session}
       <p class="muted center">Wird vorbereitet …</p>
+    {:else if pathMode && !item}
+      <p class="muted center">Wird gespeichert …</p>
     {:else if !item}
       <div class="done">
         {#if total === 0}

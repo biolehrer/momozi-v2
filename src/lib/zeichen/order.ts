@@ -82,12 +82,13 @@ export function interleave(queue: SessionItem[], gap = MIN_GAP, recent: SessionI
 
 
 /**
- * „Nochmal“ für die Karte an Stelle `index`: eine Kopie kommt nach etwa `gap` anderen Karten wieder,
- * der Rest der Sitzung wird dafür neu auf Abstand gebracht. Gibt die neue Kartenliste zurück.
+ * „Nochmal“ für die Karte an Stelle `index`: eine Kopie (als Wiederholung markiert, `repeat`) kommt nach etwa `gap`
+ * anderen Karten wieder, der Rest der Sitzung wird dafür neu auf Abstand gebracht. Gibt die neue Kartenliste zurück.
  */
 export function requeue(items: SessionItem[], index: number, gap = MIN_GAP): SessionItem[] {
   const rest = items.slice(index + 1)
-  rest.splice(Math.min(rest.length, gap), 0, { ...items[index] })
+  const it = items[index]
+  rest.splice(Math.min(rest.length, gap), 0, it.kind === 'quiz' ? { ...it, repeat: true } : { ...it })
   const recent = items.slice(Math.max(0, index + 1 - (gap + 1)), index + 1)
   return [...items.slice(0, index + 1), ...interleave(rest, gap, recent)]
 }

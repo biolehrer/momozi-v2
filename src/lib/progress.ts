@@ -1,7 +1,7 @@
 // Fortschritt im Lernpfad: welche Lektion dran ist, XP und Stand je HSK-Stufe. Bewusst schlicht: XP gibt es pro
-// geschafftem Teil einer Lektion und pro Training, Geschichte oder Gespräch, die Stufe füllt sich damit. Reine Rechenlogik
+// geschafftem Teil einer Lektion und pro Training, Geschichte, Gespräch oder Zeichen-Knoten, die Stufe füllt sich damit. Reine Rechenlogik
 // (Speicher: progress.svelte.ts).
-import { partCount, type LessonKind, type NodeKind, type PathLesson, type PathNodeEntry } from './content.ts'
+import { partCount, type LessonKind, type PathLesson, type PathNodeEntry, type StepNodeKind } from './content.ts'
 import type { LessonProgress } from './types.ts'
 
 /** done: abgeschlossen · current: als Nächstes dran · open: frei (Testmodus) · locked: noch gesperrt */
@@ -11,10 +11,10 @@ export type StepState = LessonState | 'soon'
 
 /**
  * XP, wenn ein Teil einer Lektion zum ersten Mal geschafft ist (eine Lektion ohne Teile ist ein Teil), ebenso für
- * Training, Geschichte, Gespräch und Podcast. Der Abschlusstest einer Stufe (lib/exam.ts) bringt sie, wenn er bestanden
+ * Training, Geschichte, Gespräch, Podcast und Zeichen-Knoten. Der Abschlusstest einer Stufe (lib/exam.ts) bringt sie, wenn er bestanden
  * ist.
  */
-export const LESSON_XP: Readonly<Record<LessonKind | NodeKind, number>> = {
+export const LESSON_XP: Readonly<Record<LessonKind | StepNodeKind, number>> = {
   neu: 10,
   wiederholung: 10,
   test: 100,
@@ -22,12 +22,13 @@ export const LESSON_XP: Readonly<Record<LessonKind | NodeKind, number>> = {
   geschichte: 10,
   gespraech: 10,
   podcast: 10,
+  zeichen: 10,
 }
 /** XP für eine freie Wiederholung im Pfad */
 export const REVIEW_XP = 5
 
 /** Teil oder Lektion noch einmal gemacht: halbe XP (zählt zur Gesamtzahl, nicht zur Stufe) */
-export function lessonXp(kind: LessonKind | NodeKind, repeat: boolean): number {
+export function lessonXp(kind: LessonKind | StepNodeKind, repeat: boolean): number {
   const xp = LESSON_XP[kind]
   return repeat ? Math.ceil(xp / 2) : xp
 }
@@ -63,7 +64,7 @@ export interface PartResult {
  */
 export function finishPart(
   prev: LessonProgress | undefined,
-  lesson: Pick<PathLesson, 'id' | 'level' | 'parts'> & { kind: LessonKind | NodeKind },
+  lesson: Pick<PathLesson, 'id' | 'level' | 'parts'> & { kind: LessonKind | StepNodeKind },
   part: number | 'mix',
   now: number,
 ): PartResult {
