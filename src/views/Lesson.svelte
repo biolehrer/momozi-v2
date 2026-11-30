@@ -182,10 +182,11 @@
     if (!session) return
     for (const { ex } of session.queue.slice(0, 3)) {
       if ('key' in ex) preloadKeys([ex.key])
-      // Strichfolge auf der Karte „Neues Wort“
+      // Strichfolge auf der Karte „Neues Wort“: Strichdaten und Hanzi Writer, damit das Zeichen sich gleich schreibt
       if (ex.kind === 'word-intro') {
         const w = data.words.get(ex.key)
         if (w) preloadStrokes(w.s)
+        void import('hanzi-writer').catch(() => {})
       }
       if (ex.kind === 'pairs') preloadKeys(ex.keys)
       if (ex.kind === 'build') preloadKeys(ex.tiles)

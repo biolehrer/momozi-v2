@@ -233,7 +233,7 @@ Lässt sich das Pinyin nicht eindeutig bestimmen (ein Zeichen steht in keiner Li
 
 ## word-parts.json
 
-Auf der Karte „Neues Wort“ steht unter jedem Zeichen seine Strichfolge; bei Wörtern aus mehreren Zeichen darunter kurz, was jeder Teil im Wort bedeutet. Das schlägt die Brücke zu „Wörtlich: …“ in der Rückmeldung und hilft beim Merken (电脑 Strom + Gehirn).
+Auf der Karte „Neues Wort“ gibt es jedes Zeichen nur einmal: Es schreibt sich beim Erscheinen selbst (Strichfolge, das ganze Wort in etwa 1,5 s) und geht dann weich in die Druckschrift über, die man überall sonst sieht; das geschriebene Zeichen liegt dabei genau auf dem gedruckten (`src/lib/ink-fit.ts`). Ein Tipp auf ein Zeichen schreibt es ruhig noch einmal, die Pinsel-Taste neben dem Lautsprecher das ganze Wort. Bei „Bewegung reduzieren“ steht gleich die Druckschrift da, die Strichfolge kommt nur auf Tipp. Bei Wörtern aus mehreren Zeichen steht unter den Zeichen klein, was jeder Teil im Wort bedeutet. Das schlägt die Brücke zu „Wörtlich: …“ in der Rückmeldung und hilft beim Merken (电脑 Strom + Gehirn).
 
 ```json
 { "level": 1, "reviewed": { "by": "Claude", "date": "2026-11-30" },

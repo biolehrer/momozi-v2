@@ -1,5 +1,5 @@
-// Tempo der Strichfolge auf der Karte „Neues Wort“ (components/lesson/StrokeOrder.svelte): Das Wort baut sich einmal
-// auf, Zeichen nach Zeichen, zusammen etwa 1,5 s (bei drei und mehr Zeichen je Zeichen mindestens 0,6 s, sonst wird es
+// Tempo der Strichfolge auf der Karte „Neues Wort“ (components/lesson/IntroHanzi.svelte): Das Wort schreibt sich einmal
+// selbst, Zeichen nach Zeichen, zusammen etwa 1,5 s (bei drei und mehr Zeichen je Zeichen mindestens 0,6 s, sonst wird es
 // zum Flackern). Antippen eines Zeichens spielt es ruhig noch einmal ab (REPLAY), zum Mitschauen.
 // Hanzi Writer braucht für einen Strich (Länge + 600) / (3 · speed) ms, die Länge in seinen Einheiten ist im Mittel
 // etwa 400; zwischen zwei Strichen wartet er `delay` ms. Reine Rechenlogik.
