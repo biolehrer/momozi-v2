@@ -30,9 +30,10 @@
   // Wortsuche (Lupe oben, #/zeichen/woerter) und „Wörter hinzufügen“ eines Decks (#/zeichen/auswahl?deck=…), aus der
   // Suche von Momozì. Durchsucht die geprüften Wörter (HSK 1–6 und Zusatzwörter) nach Zeichen, Pinyin oder Deutsch, auf Wunsch
   // auch das Wörterbuch (HanDeDict): dessen Treffer stehen getrennt darunter und sind als „ungeprüft“ gekennzeichnet.
+  // Schaltet man das Wörterbuch zum ersten Mal ein, erklärt Momo, was das heißt (ungeprüft, keine Aussprache).
   // Antippen öffnet das Wort. Mit „Auswählen“ mehrere ankreuzen und in ein eigenes Deck legen, oder eine Vokabelliste
   // einfügen: Die App sucht die Wörter heraus und kreuzt sie an. Suche und Zerlegung: lib/zeichen/search.ts.
-  import { onMount, tick } from 'svelte'
+  import { onDestroy, onMount, tick } from 'svelte'
   import { SvelteMap } from 'svelte/reactivity'
   import Hanzi from '../../components/Hanzi.svelte'
   import Header from '../../components/Header.svelte'
@@ -43,6 +44,7 @@
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
   import { course } from '../../lib/course.svelte'
   import { loadDict } from '../../lib/data'
+  import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import { back, go, route } from '../../lib/router.svelte'
   import { wordKey } from '../../lib/types'
   import { levelBadge, reviewedWords } from '../../lib/words'
@@ -169,6 +171,19 @@
     limit = PAGE
     // query statt q: q wird erst kurz nach dem Tippen gesetzt
     if (on && query.trim()) void ensureDict()
+    // zum ersten Mal eingeschaltet: Momo erklärt, dass die Treffer ungeprüft sind und keine Aussprache haben
+    // (lib/momo/hints.ts). Nichts bleibt scharf; eine offene Bildschirmtastatur geht zu, sonst läge sie über ihm.
+    if (on && momoWants('woerterbuch')) {
+      cancelMomo()
+      cancelMomo = queueMomo(['woerterbuch'], { onshow: closeKeyboard })
+    }
+  }
+  let cancelMomo = () => {}
+  onDestroy(() => cancelMomo())
+
+  function closeKeyboard() {
+    const el = document.activeElement
+    if (el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement) el.blur()
   }
 
   const reviewedKeys = new Set(reviewed.items.map((i) => i.key))
