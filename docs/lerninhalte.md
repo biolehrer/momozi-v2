@@ -392,6 +392,8 @@ Satzzeichen wählt man nicht selbst: Das Antwortfeld zeigt sie an ihrer Stelle, 
 
 Am Handy stehen die Antworten unten in Daumennähe: Die Aufgabe bleibt oben, die Antworten zum Antippen (Wort wählen, Satz verstehen, Lücke) und die Bausteine beim Satzbau rutschen nach unten über den Knopf, auch im Abschlusstest. In der Lektion bleibt unter den Antworten zum Antippen etwas Luft, damit das Fenster der Rückmeldung die gewählte Antwort nicht verdeckt (`.ex.thumb` in `src/app.css`). Auf breiteren Bildschirmen stehen die Antworten direkt unter der Aufgabe.
 
+Sätze sind gleichmäßig gesetzt: Jedes Zeichen und jedes Satzzeichen steht in einem gleich breiten Kästchen, das Pinyin je Zeichen mittig darüber, zwischen Wörtern nur ein schmaler Zwischenraum (`src/components/SentenceText.svelte`). Eine breite Silbe ragt über ihr Kästchen hinaus, statt die Zeile auseinanderzuziehen; die Größen sind so bemessen, dass sich die Silben in keinem Satz und keiner Zeile von HSK 1 berühren (am knappsten: zhōng, chuáng).
+
 Pinyin steht über den Zeichen. Wie viel davon, bestimmt die Pinyin-Stufe (`src/lib/pinyin-mode.ts`), einstellbar in den Optionen und während einer Lektion, Geschichte oder eines Gesprächs über das Zahnrad oben rechts:
 
 - **Immer**: über jedem Wort.
