@@ -4,6 +4,7 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import type { MemoryItem } from './memory'
 import type { Activity, LessonProgress } from './types'
+import type { CardLogRecord, CardRecord, CustomDeck } from './zeichen/types'
 
 interface M2Schema extends DBSchema {
   /** abgeschlossene Lektionen */
@@ -15,12 +16,18 @@ interface M2Schema extends DBSchema {
   items: { key: string; value: MemoryItem }
   /** Lernprotokoll */
   activity: { key: number; value: Activity }
+  /** Zeichen üben: je Wort und Abfrageart eine Karte mit ihrer Planung (lib/zeichen/srs.ts) */
+  cards: { key: string; value: CardRecord; indexes: { byWord: string } }
+  /** Zeichen üben: jede Bewertung */
+  cardLog: { key: number; value: CardLogRecord }
+  /** Zeichen üben: eigene Decks */
+  decks: { key: string; value: CustomDeck }
 }
 
 let dbPromise: Promise<IDBPDatabase<M2Schema>> | null = null
 
 export function db(): Promise<IDBPDatabase<M2Schema>> {
-  dbPromise ??= openDB<M2Schema>('momozi2', 2, {
+  dbPromise ??= openDB<M2Schema>('momozi2', 3, {
     upgrade(d, oldVersion) {
       if (oldVersion < 1) {
         const lessons = d.createObjectStore('lessons', { keyPath: 'lessonId' })
@@ -31,6 +38,12 @@ export function db(): Promise<IDBPDatabase<M2Schema>> {
       if (oldVersion < 2) {
         d.createObjectStore('items', { keyPath: 'id' })
         d.createObjectStore('activity', { keyPath: 'id', autoIncrement: true })
+      }
+      if (oldVersion < 3) {
+        const cards = d.createObjectStore('cards', { keyPath: 'id' })
+        cards.createIndex('byWord', 'wordKey')
+        d.createObjectStore('cardLog', { autoIncrement: true })
+        d.createObjectStore('decks', { keyPath: 'id' })
       }
     },
   })

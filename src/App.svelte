@@ -13,7 +13,7 @@
   import { doneLessons, progress } from './lib/progress.svelte'
   import { dismissMomo, momo } from './lib/momo/momo.svelte'
   import { applyUpdate, pwa } from './lib/pwa.svelte'
-  import { route } from './lib/router.svelte'
+  import { go, route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
   import Characters from './views/Characters.svelte'
   import Exam from './views/Exam.svelte'
@@ -26,7 +26,6 @@
   import Story from './views/Story.svelte'
   import Syllabus from './views/Syllabus.svelte'
   import TonePractice from './views/TonePractice.svelte'
-  import Words from './views/Words.svelte'
 
   let error = $state('')
 
@@ -36,10 +35,40 @@
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
-  /** Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch und Hörübung Töne: Vollbild ohne Tab-Leiste */
+  /**
+   * Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch, Hörübung Töne und unter
+   * „Zeichen üben“ Übungsrunde und freies Zeichnen: Vollbild ohne Tab-Leiste
+   */
   const focus = $derived(
-    ['/lektion', '/wiederholen', '/einstufung', '/pruefung', '/toene-ueben', '/geschichte', '/gespraech'].includes(route.path),
+    [
+      '/lektion',
+      '/wiederholen',
+      '/einstufung',
+      '/pruefung',
+      '/toene-ueben',
+      '/geschichte',
+      '/gespraech',
+      '/zeichen/ueben',
+      '/zeichen/frei',
+    ].includes(route.path),
   )
+  const zeichenArea = $derived(route.path === '/zeichen' || route.path.startsWith('/zeichen/'))
+  /** „Zeichen üben“ (mit Hanzi Writer und FSRS) erst beim ersten Öffnen laden, damit der Start nicht darauf wartet */
+  let zeichenModule: Promise<typeof import('./views/zeichen/ZeichenArea.svelte')> | null = null
+  function loadZeichen() {
+    zeichenModule ??= import('./views/zeichen/ZeichenArea.svelte').catch((e) => {
+      zeichenModule = null
+      throw e
+    })
+    return zeichenModule
+  }
+
+  // frühere Adressen: #/schreiben (Kachel „Zeichen üben“, bevor der Bereich kam) und der Tab „Wörter“ (die Suche gehört
+  // jetzt zu „Zeichen üben“)
+  $effect(() => {
+    if (route.path === '/schreiben') go('/zeichen', { replace: true })
+    else if (route.path === '/woerter') go('/zeichen/woerter', { replace: true })
+  })
 
   $effect(() => {
     void viewKey
@@ -83,15 +112,22 @@
         <Story />
       {:else if route.path === '/pruefung'}
         <Exam />
+      {:else if zeichenArea}
+        {#await loadZeichen() then m}
+          <m.default />
+        {:catch}
+          <div class="page stack">
+            <p>„Zeichen üben“ konnte nicht laden. Besteht eine Internetverbindung?</p>
+            <button class="btn" onclick={() => location.reload()}>Neu laden</button>
+          </div>
+        {/await}
       {:else if focus}
         <Lesson />
       {:else if route.path === '/ueben'}
         <PracticeHub />
-      {:else if route.path === '/toene' || route.path === '/schreiben' || route.path === '/zeichen'}
-        <!-- Unterseiten von „Üben“ (#/zeichen: frühere Adresse des Tabs „Zeichen“) -->
+      {:else if route.path === '/toene'}
+        <!-- Unterseite von „Üben“ -->
         <Characters />
-      {:else if route.path === '/woerter'}
-        <Words />
       {:else if route.path === '/einstellungen'}
         <Settings />
       {:else if route.path === '/lizenzen'}

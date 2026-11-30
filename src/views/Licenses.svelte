@@ -44,6 +44,16 @@
       BY-SA wie HanDeDict.
     </p>
   </div>
+  <div class="card">
+    <h2>Strichfolgen</h2>
+    <p>
+      Unter „Zeichen üben“: Strichdaten aus dem Projekt
+      <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noopener">Make Me a Hanzi</a>
+      (<a href="https://github.com/chanind/hanzi-writer-data" target="_blank" rel="noopener">hanzi-writer-data</a>), gewonnen aus
+      Schriften von Arphic Technology. Lizenz:
+      <a href="strokes/ARPHICPL.TXT" target="_blank" rel="noopener">Arphic Public License</a>.
+    </p>
+  </div>
   {#if index}
     <div class="card">
       <h2>Aussprache</h2>
@@ -80,6 +90,17 @@
       </p>
     </div>
   {/if}
+  <div class="card">
+    <h2>Bibliotheken</h2>
+    <ul>
+      <li>Svelte, MIT-Lizenz</li>
+      <li>idb, © Jake Archibald, ISC-Lizenz</li>
+      <li>Hanzi Writer, © David Chanin, MIT-Lizenz</li>
+      <li>ts-fsrs (Wiederholungsplan FSRS), © Open Spaced Repetition, MIT-Lizenz</li>
+      <li>Workbox (Offline-Modus), © Google, MIT-Lizenz</li>
+      <li>Vite (nur zum Bauen), MIT-Lizenz</li>
+    </ul>
+  </div>
   {#if sources}
     <p class="muted small">
       Stand der Wortdaten: {sources.imported} · Momozì {sources.momoziCommit?.slice(0, 7)} · HanDeDict {sources.handedictDate?.slice(0, 10)}

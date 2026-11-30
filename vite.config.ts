@@ -1,7 +1,54 @@
-import { defineConfig } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
 import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'node:fs'
+import path from 'node:path'
+
+const STROKE_DIR = path.resolve('node_modules/hanzi-writer-data')
+
+/** Dateiname einer Strichdaten-Datei: Unicode-Codepunkt in Hex, z. B. 我 -> 6211.json (wie in src/lib/zeichen/strokes.ts) */
+function strokeFileName(ch: string): string {
+  return ch.codePointAt(0)!.toString(16) + '.json'
+}
+
+/**
+ * Strichdaten für „Zeichen üben“ (hanzi-writer-data, Arphic Public License) unter ./strokes/<hex>.json, wie in Momozì:
+ * im Entwicklungsserver direkt aus node_modules, beim Bauen als Kopie in dist/strokes. So liegen alle Daten auf der
+ * eigenen Seite (kein fremdes CDN) und werden nur bei Bedarf geladen.
+ */
+function strokes(): Plugin {
+  return {
+    name: 'momozi-strokes',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const m = req.url?.match(/\/strokes\/([0-9a-f]+)\.json(?:\?.*)?$/)
+        if (!m) return next()
+        const ch = String.fromCodePoint(parseInt(m[1], 16))
+        const file = path.join(STROKE_DIR, `${ch}.json`)
+        if (!fs.existsSync(file)) {
+          res.statusCode = 404
+          return res.end()
+        }
+        res.setHeader('Content-Type', 'application/json')
+        fs.createReadStream(file).pipe(res)
+      })
+    },
+    writeBundle(options) {
+      const out = path.join(options.dir ?? 'dist', 'strokes')
+      fs.mkdirSync(out, { recursive: true })
+      let count = 0
+      for (const f of fs.readdirSync(STROKE_DIR)) {
+        if (!f.endsWith('.json') || f === 'package.json') continue
+        const ch = f.slice(0, -5)
+        if ([...ch].length !== 1) continue
+        fs.copyFileSync(path.join(STROKE_DIR, f), path.join(out, strokeFileName(ch)))
+        count++
+      }
+      fs.copyFileSync(path.join(STROKE_DIR, 'ARPHICPL.TXT'), path.join(out, 'ARPHICPL.TXT'))
+      this.info(`${count} Strichdaten-Dateien kopiert`)
+    },
+  }
+}
 
 const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8')) as { version: string }
 
@@ -16,6 +63,7 @@ export default defineConfig({
   },
   plugins: [
     svelte(),
+    strokes(),
     // Offline-Modus: Service Worker (Workbox), gleiche Aufteilung wie in Momozi
     VitePWA({
       registerType: 'prompt', // Updates erst nach Tippen auf „Aktualisieren“
@@ -24,8 +72,8 @@ export default defineConfig({
       workbox: {
         // fest gespeichert: App und HSK-Wortlisten (klein)
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}', 'data/words/*.json', 'data/sources.json'],
-        // große Symbole braucht nur das System beim Installieren; Wörterbuch und Audio kommen bei Bedarf
-        globIgnores: ['audio/**', 'data/dict.json', 'icons/icon-512.png', 'icons/icon-maskable-512.png'],
+        // große Symbole braucht nur das System beim Installieren; Wörterbuch, Audio und Strichdaten kommen bei Bedarf
+        globIgnores: ['audio/**', 'strokes/**', 'data/dict.json', 'icons/icon-512.png', 'icons/icon-maskable-512.png'],
         navigateFallback: 'index.html',
         clientsClaim: true,
         cleanupOutdatedCaches: true,
@@ -51,6 +99,12 @@ export default defineConfig({
             urlPattern: ({ url }) => url.pathname.endsWith('/data/dict.json'),
             handler: 'StaleWhileRevalidate',
             options: { cacheName: 'm2-dict' },
+          },
+          {
+            // Strichdaten unter „Zeichen üben“ (Plugin strokes oben): ändern sich nicht, einmal laden und behalten
+            urlPattern: ({ url }) => url.pathname.includes('/strokes/'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'm2-strokes', expiration: { maxEntries: 12000 } },
           },
         ],
       },

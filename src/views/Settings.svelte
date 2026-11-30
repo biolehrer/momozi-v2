@@ -164,8 +164,8 @@
   <p class="section-title">Lernstand</p>
   <div class="card stack">
     <span class="muted small"
-      >Abgeschlossene Lektionen, XP, Lernkartei und Tagesserie liegen nur auf diesem Gerät. Im Prototyp kann der Lernstand bei
-      Updates verloren gehen.</span
+      >Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen nur auf diesem Gerät.
+      Im Prototyp kann der Lernstand bei Updates verloren gehen. Zurücksetzen behält deine eigenen Decks.</span
     >
     {#if resetDone}
       <span class="small">Lernstand gelöscht.</span>
