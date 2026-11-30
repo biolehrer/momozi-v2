@@ -67,6 +67,8 @@ export const ICONS = {
   kite: 'M12 2.5 18 9l-6 8.5L6 9l6-6.5ZM6 9h12M12 2.5v15M12 17.5c-1.5 1.2 1.5 2.3 0 3.5',
   camera:
     'M4.5 7.5h3L9 5h6l1.5 2.5h3A1.5 1.5 0 0 1 21 9v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18V9a1.5 1.5 0 0 1 1.5-1.5ZM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z',
+  // Bildschirm mit Abspielzeichen: Bereich mit echten Clips unter „Üben“ (lib/clips.ts)
+  clip: 'M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM10 9.25v5.5L14.5 12 10 9.25Z',
 } as const
 
 export type IconName = keyof typeof ICONS
