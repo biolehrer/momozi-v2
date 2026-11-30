@@ -15,8 +15,8 @@
   //   #/zeichen/wort?k=…       ein Wort
   //   #/zeichen/ueben          Übungsrunde (?deck=…, ?fortsetzen=1)
   //   #/zeichen/frei           frei zeichnen
-  // Der Bereich lädt seinen Zustand erst beim ersten Öffnen (initZeichen), damit der Start der App nicht wartet. Alles
-  // steht in Tusche (.ink); nur der gewählte Reiter trägt das Akzentrot. Zwischen Zeichnen und Decks wechselt man auch
+  // Der Bereich lädt seinen Zustand erst beim ersten Öffnen (initZeichen), damit der Start der App nicht wartet. Er übt
+  // im Akzentrot der App, wie alles unter „Üben“, das zu keiner Einheit gehört. Zwischen Zeichnen und Decks wechselt man auch
   // mit einem Wisch (lib/zeichen/swipe.ts); der neue Reiter gleitet dabei aus der passenden Richtung herein.
   import { onDestroy } from 'svelte'
   import { go, route } from '../../lib/router.svelte'
@@ -76,7 +76,7 @@
 
 <svelte:window ontouchstart={onTouchStart} ontouchend={onTouchEnd} ontouchcancel={() => (start = null)} />
 
-<div class="ink" class:slide-left={slide === 'left'} class:slide-right={slide === 'right'} bind:this={area}>
+<div class="area" class:slide-left={slide === 'left'} class:slide-right={slide === 'right'} bind:this={area}>
   {#if error}
     <div class="page stack">
       <p>„Zeichen üben“ konnte nicht laden: {error}</p>
