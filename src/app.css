@@ -1034,7 +1034,8 @@ kbd.key,
 }
 /* Antworten in Daumennähe (.thumb): Am Handy füllt die Übung den Platz bis zum unteren Rand der Seite, die Aufgabe
    bleibt oben, die Antworten (bzw. die Bausteine) rutschen nach unten über den Knopf. Bei Auswahlaufgaben in der Lektion
-   (.sheet-room) bleibt darunter etwas Luft, damit das Fenster der Rückmeldung die gewählte Antwort nicht verdeckt. Die
+   (.sheet-room) bleibt darunter etwas Luft, damit das Fenster der Rückmeldung die gewählte Antwort nicht verdeckt (bei
+   Sätzen mehr, weil die Rückmeldung dort den ganzen Satz zeigt: --sheet-room in components/lesson/Translate.svelte). Die
    Seite muss dafür als Spalte bis zum unteren Rand gebaut sein (Lektion, Abschlusstest); sonst bleibt alles oben.
    Breitere Bildschirme (Tablet, Rechner) lassen die Antworten unter der Aufgabe. */
 @media (max-width: 699px) {
@@ -1042,7 +1043,7 @@ kbd.key,
     flex: 1;
   }
   .ex.thumb.sheet-room {
-    padding-bottom: 80px;
+    padding-bottom: var(--sheet-room, 80px);
   }
   .ex.thumb > .options,
   .ex.thumb > .bank {
