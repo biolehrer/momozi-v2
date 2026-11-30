@@ -2,9 +2,11 @@
   // Schwebendes Fenster mit Rand ringsum (auch auf dem Handy) statt einer neuen Seite. Schließt mit Esc, Tippen
   // daneben oder der Schließen-Taste. Kleine Fenster (sheet, etwa die Lektion im Pfad) sind schmaler, haben eine
   // ruhige Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt (sie liegt dann über
-  // dem abgedunkelten Grund, siehe TabBar.svelte).
+  // dem abgedunkelten Grund, siehe TabBar.svelte). Dort tragen sie oben einen Griff und lassen sich am Griff oder an der
+  // Kopfzeile nach unten wegwischen (lib/sheet-swipe.ts).
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
+  import { backdropFade, sheetCloses, sheetOffset } from '../lib/sheet-swipe'
 
   let {
     title,
@@ -12,6 +14,27 @@
     children,
     sheet = false,
   }: { title: string; onclose: () => void; children: Snippet; sheet?: boolean } = $props()
+
+  /** gezogen (px) und laufender Zug */
+  let dy = $state(0)
+  let drag: { id: number; y: number; t: number } | null = $state(null)
+
+  function down(e: PointerEvent) {
+    if (!sheet || !matchMedia('(max-width: 699px)').matches) return
+    if (e.button !== 0 || (e.target as HTMLElement).closest('button')) return
+    drag = { id: e.pointerId, y: e.clientY, t: e.timeStamp }
+    ;(e.currentTarget as HTMLElement).setPointerCapture(e.pointerId)
+  }
+  function move(e: PointerEvent) {
+    if (drag?.id === e.pointerId) dy = sheetOffset(drag.y, e.clientY)
+  }
+  function up(e: PointerEvent) {
+    if (drag?.id !== e.pointerId) return
+    const closes = e.type === 'pointerup' && sheetCloses(dy, e.timeStamp - drag.t)
+    drag = null
+    if (closes) onclose()
+    else dy = 0
+  }
 
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Escape') {
@@ -23,9 +46,19 @@
 
 <svelte:window {onkeydown} />
 
-<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose}></div>
-<div class="popup" class:sheet role="dialog" aria-modal="true" aria-label={title}>
-  <div class="head">
+<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose} style:opacity={dy ? backdropFade(dy) : undefined}></div>
+<div
+  class="popup"
+  class:sheet
+  class:dragging={!!drag}
+  role="dialog"
+  aria-modal="true"
+  aria-label={title}
+  style:--drag={dy ? `${dy}px` : undefined}
+>
+  <!-- Griff und Kopfzeile: zum Wegwischen (nur am Handy, siehe down) -->
+  <div class="head" role="presentation" onpointerdown={down} onpointermove={move} onpointerup={up} onpointercancel={up}>
+    {#if sheet}<span class="grip" aria-hidden="true"></span>{/if}
     <h2>{title}</h2>
     <button class="icon-btn" aria-label="Schließen" onclick={onclose}><Icon name="close" /></button>
   </div>
@@ -70,6 +103,9 @@
     line-height: 1.25;
     overflow-wrap: anywhere;
   }
+  .grip {
+    display: none;
+  }
   .content {
     overflow-y: auto;
     padding: 4px 20px 20px;
@@ -89,11 +125,33 @@
     .popup.sheet {
       top: auto;
       bottom: calc(var(--tabbar-space) + 8px);
-      transform: translateX(-50%);
+      transform: translate(-50%, var(--drag, 0px));
+      transition: transform 0.2s ease-out;
       /* so breit wie die Tab-Leiste darunter */
       width: calc(100vw - 24px - var(--safe-left) - var(--safe-right));
       max-height: calc(100dvh - var(--tabbar-space) - var(--safe-top) - 24px);
       animation: sheet-in 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
+    }
+    /* beim Ziehen folgt das Fenster dem Finger ohne Verzögerung; losgelassen gleitet es zurück */
+    .popup.sheet.dragging {
+      transition: none;
+    }
+    .popup.sheet .head {
+      position: relative;
+      padding-top: 18px;
+      touch-action: none;
+      cursor: grab;
+    }
+    .popup.sheet .grip {
+      display: block;
+      position: absolute;
+      top: 7px;
+      left: 50%;
+      width: 36px;
+      height: 5px;
+      margin-left: -18px;
+      border-radius: 3px;
+      background: var(--line);
     }
   }
   @keyframes sheet-in {
