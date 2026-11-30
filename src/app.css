@@ -1,7 +1,7 @@
 /* Farben als Hex-Werte (Hanzi Writer braucht Hex). Papier, Tusche und ein wenig Siegelrot: Die App selbst bleibt ruhig
    in Tusche, Rot wie im App-Symbol setzt kleine Akzente (Akzentfarbe: aktueller Tab, Schalter, Auswahl, Fokus, Stempel
    am Ende einer Lektion). Farbe bringen die Einheiten: Lernpfad, Lektionen und Knoten zeigen die Farbe ihrer Einheit
-   (.tint). Töne üben bleibt ganz in Tusche (.ink), damit nichts mit den Tonfarben verwechselt wird. */
+   (.tint). Was unter „Üben“ zu keiner Einheit gehört (Wiederholen, Töne, Sprechen), übt in Siegelrot. */
 :root {
   color-scheme: light;
   --bg: #f5efe3;
@@ -395,8 +395,7 @@ a {
   --accent-ink: var(--unit-ink);
   --accent-soft: var(--u-soft);
 }
-/* ganz in Tusche, ohne Rot: Töne (rote oder farbige Bedienelemente ließen sich mit den Tonfarben verwechseln), Zeichen
-   üben und der Sprech-Versuch */
+/* ganz in Tusche, ohne Rot: Zeichen üben (views/zeichen/) */
 .ink {
   --accent: var(--ink-accent);
   --accent-ink: var(--ink-accent-ink);

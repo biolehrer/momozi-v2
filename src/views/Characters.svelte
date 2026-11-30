@@ -28,7 +28,7 @@
 
 <Header title="Töne" backTo="/ueben" />
 
-<div class="page stack ink" class:no-dock={!tones}>
+<div class="page stack" class:no-dock={!tones}>
   {#if tones}
     <div class="intro">
       {#each tones.intro as p, i (i)}<p><RichText text={p} /></p>{/each}
