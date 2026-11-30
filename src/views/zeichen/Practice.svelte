@@ -171,16 +171,13 @@
   }
 
   // Erster Zeichen-Knoten: Sobald die erste Karte steht, erklärt Momo, wie Schreiben geht und dass man die Zeichen unter
-  // „Zeichen üben“ selbst weiterübt (lib/momo/hints.ts). Das neue Wort oben bleibt scharf (die Zeichenfläche läge zum
-  // größten Teil unter seiner Sprechblase). Tippt man vorher schon, kommt er bei der nächsten Karte; höchstens einmal je
-  // Runde (auch mit „Momo jedes Mal zeigen“).
+  // „Zeichen üben“ selbst weiterübt (lib/momo/hints.ts). Nichts bleibt scharf, der ganze Hintergrund ist unscharf
+  // (Wunsch des Nutzers für den Zeichen-Bereich). Tippt man vorher schon, kommt er bei der nächsten Karte; höchstens
+  // einmal je Runde (auch mit „Momo jedes Mal zeigen“).
   let momoShown = false
   $effect(() => {
     if (!pathMode || !item || momoShown || !momoWants('zeichen')) return
-    return queueMomo(['zeichen'], {
-      spot: () => document.querySelector('.practice .learn .head'),
-      onshow: () => (momoShown = true),
-    })
+    return queueMomo(['zeichen'], { onshow: () => (momoShown = true) })
   })
 
   async function persist() {

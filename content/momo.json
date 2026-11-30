@@ -75,7 +75,7 @@
     },
     {
       "id": "zeichen",
-      "where": "Erster Zeichen-Knoten im Lernpfad (Einheit 1, hinter Lektion 4), sobald die erste Karte steht. Zwei Seiten, das Wort oben auf der Karte bleibt scharf.",
+      "where": "Erster Zeichen-Knoten im Lernpfad (Einheit 1, hinter Lektion 4), sobald die erste Karte steht. Zwei Seiten, nichts bleibt scharf.",
       "pose": "erklaert",
       "pages": [
         {
@@ -90,7 +90,7 @@
     },
     {
       "id": "zeichenueben",
-      "where": "Erstes Öffnen von „Zeichen üben“ (Üben, Reiter „Zeichnen“), sobald der Lernstand geladen ist. Die Karte mit dem Lernstand bleibt scharf.",
+      "where": "Erstes Öffnen von „Zeichen üben“ (Üben, Reiter „Zeichnen“), sobald der Lernstand geladen ist. Nichts bleibt scharf.",
       "pose": "erklaert",
       "pages": [
         {
