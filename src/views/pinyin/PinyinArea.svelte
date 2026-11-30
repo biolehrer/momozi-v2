@@ -38,7 +38,7 @@
   /** Nur Wische auf dem Bereich selbst; in der Tabelle (scrollt seitwärts) und in Fenstern nicht */
   function ownGesture(t: EventTarget | null): boolean {
     if (!(t instanceof Element) || !area?.contains(t)) return true
-    return !!t.closest('input, textarea, select, [role="menu"], [role="dialog"], .table-scroll')
+    return !!t.closest('input, textarea, select, [role="menu"], [role="dialog"], [data-backdrop], .table-scroll')
   }
 
   function onTouchStart(e: TouchEvent) {
