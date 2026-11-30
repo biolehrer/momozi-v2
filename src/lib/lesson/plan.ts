@@ -124,7 +124,7 @@ export function canBuild(s: Pick<Sentence, 'words'>): boolean {
 
 function wordChoice(key: string, mode: 'zh-de' | 'de-zh' | 'audio-zh', ctx: PlanContext): Exercise {
   const m = mode === 'audio-zh' && !ctx.wordAudio(key) ? 'de-zh' : mode
-  return { kind: 'word-choice', key, mode: m, options: wordOptions(key, ctx.wordPool, ctx.word, WORD_OPTIONS, ctx.rng) }
+  return { kind: 'word-choice', key, mode: m, options: wordOptions(key, ctx.wordPool, ctx.word, WORD_OPTIONS, ctx.rng, m) }
 }
 
 /** Paare: bis zu PAIRS_MAX Wörter ohne gemeinsame Bedeutung (sonst wären zwei Zuordnungen richtig) */
