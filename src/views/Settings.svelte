@@ -2,6 +2,7 @@
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Momo from '../components/momo/Momo.svelte'
+  import StorageSetting from '../components/StorageSetting.svelte'
   import TextSizeSetting from '../components/TextSizeSetting.svelte'
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
   import type { PinyinMode } from '../lib/pinyin-mode'
@@ -155,6 +156,9 @@
       }}
     />
   </label>
+
+  <p class="section-title">Speicher</p>
+  <StorageSetting />
 
   <p class="section-title">Lernstand</p>
   <div class="card stack">

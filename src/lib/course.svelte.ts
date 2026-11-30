@@ -38,6 +38,8 @@ export interface Course extends CourseIndex {
   levels: number[]
   /** HSK-Stufe je Wort; Zusatzwörter haben keine */
   wordLevel: ReadonlyMap<string, number>
+  /** Satz-IDs je Stufe (content/hskN/sentences.json), etwa für „Für unterwegs laden“ in den Optionen */
+  levelSentences: ReadonlyMap<number, readonly string[]>
   /** Bereich „Töne“ unter Zeichen */
   tones: ToneFile | null
   /** Bereich „Pinyin üben“ (content/pinyin.json), nur mit Prüfvermerk */
@@ -110,6 +112,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
 
   const lessonFiles: LessonFile[] = []
   const sentences = new Map<string, Sentence>()
+  const levelSentences = new Map<number, string[]>()
   const grammar = new Map<string, GrammarPoint>()
   const texts = new Map<string, ReadingText>()
   const readings = new Map<number, ReadingText[]>()
@@ -126,6 +129,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
       ])
       if (l) lessonFiles.push(l)
       for (const x of s?.sentences ?? []) sentences.set(x.id, x)
+      if (s) levelSentences.set(level, s.sentences.map((x) => x.id))
       for (const x of g?.grammar ?? []) if (isReviewed(x.reviewed)) grammar.set(x.id, x)
       for (const x of [...(st?.stories ?? []), ...(cv?.conversations ?? []), ...(pc?.podcasts ?? [])])
         if (isReviewed(x.reviewed)) texts.set(x.id, x)
@@ -152,6 +156,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     levelWords,
     names,
     wordLevel,
+    levelSentences,
     levels: lists.map((l) => l.level).sort((a, b) => a - b),
     tones: tones && isReviewed(tones.reviewed) ? tones : null,
     pinyin: pinyin && isReviewed(pinyin.reviewed) ? pinyin : null,
