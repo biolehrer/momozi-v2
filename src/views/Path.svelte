@@ -664,10 +664,18 @@
     background: var(--surface);
     color: var(--ink);
     font: inherit;
-    font-size: 0.9rem;
+    /* wächst mit der Schriftgröße (Optionen) nur bis 17 px, damit „Lernen“ daneben am Handy ganz lesbar bleibt */
+    font-size: min(0.9rem, 17px);
     font-weight: 700;
     white-space: nowrap;
     cursor: pointer;
+  }
+  /* größere Schrift (Optionen): Knöpfe etwas schmaler, damit „Lernen“ daneben am Handy ganz bleibt */
+  :global(:root[data-large-text]) .status {
+    gap: 4px;
+  }
+  :global(:root[data-large-text]) .pill {
+    padding: 0 9px;
   }
   .pill:active {
     background: var(--surface-2);
@@ -1064,12 +1072,18 @@
     text-align: right;
   }
   /* etwas kleiner, damit lange Wörter wie „Entschuldigung!“ am Handy ganz in die Spalte passen (ohne Silbentrennung,
-     die Safari auch dort setzt, wo das Wort in die nächste Zeile passt) */
+     die Safari auch dort setzt, wo das Wort in die nächste Zeile passt). Bei größerer Schrift (Optionen) passen sie
+     nicht mehr: Dann trennt die Silbentrennung, und wo sie nicht greift, bricht das Wort am Zeilenende um, statt über
+     den Rand zu laufen. */
   .title {
     font-size: 0.95rem;
     font-weight: 700;
     line-height: 1.25;
-    overflow-wrap: break-word;
+    overflow-wrap: anywhere;
+  }
+  :global(:root[data-large-text]) .title {
+    -webkit-hyphens: auto;
+    hyphens: auto;
   }
   .sub {
     font-size: 0.84rem;

@@ -6,6 +6,7 @@ import { loadMomo } from './momo/momo.svelte'
 import { pinyinModeOf } from './pinyin-mode'
 import { loadProgress } from './progress.svelte'
 import { refreshStreak, startStreakClock } from './streak.svelte'
+import { DEFAULT_TEXT_SIZE, isLargeText, rootFontSize, textSizeOf } from './text-size'
 import type { Settings, WordListInfo } from './types'
 
 const DEFAULT_SETTINGS: Settings = {
@@ -13,6 +14,7 @@ const DEFAULT_SETTINGS: Settings = {
   autoplay: true,
   toneColors: false,
   pinyin: 'automatisch',
+  textSize: DEFAULT_TEXT_SIZE,
   unlockAll: false,
   momoAlways: false,
 }
@@ -30,7 +32,7 @@ export async function initApp() {
   // nicht ohne Schalter hängen bleibt
   const saved = await getMeta<Partial<Settings> & { showPinyin?: boolean; speak?: boolean; momo?: boolean }>('settings')
   const { showPinyin: _old, speak: _speak, momo: _momo, ...rest } = saved ?? {}
-  app.settings = { ...DEFAULT_SETTINGS, ...rest, pinyin: pinyinModeOf(saved) }
+  app.settings = { ...DEFAULT_SETTINGS, ...rest, pinyin: pinyinModeOf(saved), textSize: textSizeOf(rest.textSize) }
   // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten
   void loadAudioIndex()
   ;[app.wordLists] = await Promise.all([loadWordIndex(), refreshStreak(), loadProgress(), loadMomo()])
@@ -47,8 +49,14 @@ export async function saveSettings() {
   applyTheme()
 }
 
+/**
+ * Farbschema und Schriftgröße (lib/text-size.ts) am Wurzelelement setzen; data-large-text kennzeichnet Stufen über dem
+ * Standard (etwa für Silbentrennung in engen Spalten)
+ */
 export function applyTheme() {
   const root = document.documentElement
+  root.style.fontSize = rootFontSize(app.settings.textSize)
+  root.toggleAttribute('data-large-text', isLargeText(app.settings.textSize))
   const t = app.settings.theme
   if (t === 'auto') delete root.dataset.theme
   else root.dataset.theme = t

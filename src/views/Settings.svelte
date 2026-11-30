@@ -2,6 +2,7 @@
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Momo from '../components/momo/Momo.svelte'
+  import TextSizeSetting from '../components/TextSizeSetting.svelte'
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
   import type { PinyinMode } from '../lib/pinyin-mode'
   import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
@@ -133,6 +134,7 @@
       <button aria-pressed={app.settings.theme === th.id} onclick={() => setTheme(th.id)}>{th.label}</button>
     {/each}
   </div>
+  <div style="margin-top: 12px"><TextSizeSetting /></div>
   <label class="card row" style="margin-top: 12px">
     <span class="spacer">
       <span>Töne farbig</span>
