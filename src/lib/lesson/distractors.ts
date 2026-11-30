@@ -49,21 +49,87 @@ export function sameMeaning(a: Word, b: Word): boolean {
 type Lookup = (key: string) => Word | undefined
 
 /**
- * Antwortmöglichkeiten für eine Wortabfrage: das gesuchte Wort und bis zu n − 1 Ablenker aus `pool`
- * (in dessen Reihenfolge bevorzugt: erst Wörter der Lektion, dann bekannte, dann weitere der Stufe), gemischt.
+ * Art einer Bedeutung, grob am Deutschen abgelesen (erste Bedeutung, erste Fassung vor dem Komma): Frage („wie
+ * viel?“), Ausruf oder Gruß („hallo!“), Zahl, Funktionswort („Partikel …“, „Zählwort …“), Verb (endet auf eine Grundform
+ * wie „lernen“, „Auto fahren“), Nomen (großgeschrieben, auch „jüngerer Bruder“), sonst Rest (Adjektive, Pronomen,
+ * Adverbien …). Ablenker gleicher Art lassen sich nicht einfach ausschließen: Zu 你好 „hallo!“ passt „Entschuldigung!“
+ * besser als „Zimmer“.
  */
-export function wordOptions(target: string, pool: readonly string[], word: Lookup, n: number, rng: Rng): string[] {
+export type MeaningClass = 'frage' | 'ausruf' | 'zahl' | 'funktion' | 'verb' | 'nomen' | 'rest'
+
+const NUMBERS = new Set(
+  'null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf zwanzig hundert tausend zehntausend'.split(' '),
+)
+
+export function meaningClass(m: string): MeaningClass {
+  const first = shortMeaning(m)
+    .replace(/\([^)]*\)/g, ' ')
+    .trim()
+  if (/\?$/.test(first)) return 'frage'
+  if (/!$/.test(first)) return 'ausruf'
+  const words = (first.split(',')[0] ?? '').trim().split(/\s+/).filter(Boolean)
+  const last = words[words.length - 1] ?? ''
+  if (words.length === 1 && NUMBERS.has(last.toLowerCase())) return 'zahl'
+  if (/^(?:Partikel|Fragepartikel|Zählwort|Strukturpartikel|Präposition|Hilfsverb)/.test(words[0] ?? '')) return 'funktion'
+  if (/^\p{Lu}/u.test(last)) return 'nomen'
+  if (last.length >= 4 && /(?:en|ern|eln)$/.test(last)) return 'verb'
+  if (words.some((w) => /^\p{Lu}/u.test(w))) return 'nomen'
+  return 'rest'
+}
+
+/** Silben einer Lesung ohne Töne, mit Anlaut und Auslaut: "hao3" → { base: "hao", initial: "h", final: "ao" } */
+function syllables(n: string): { base: string; initial: string; final: string }[] {
+  return n
+    .toLowerCase()
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((x) => {
+      const base = x.replace(/[0-9]/g, '').replace('ü', 'v')
+      const initial = base.match(/^(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])/)?.[0] ?? ''
+      return { base, initial, final: base.slice(initial.length) }
+    })
+}
+
+/**
+ * Wie ähnlich klingt ein Ablenker? 2: dieselben Silben, nur andere Töne (mǎi/mài); 1: gleich viele Silben, und an
+ * einer Stelle stimmt die Silbe, der Anlaut oder der Auslaut (hǎo/hào, hǎo/gǎo, shì/shū); sonst 0. Gleich klingende
+ * Wörter (他/她) taugen beim Hören gar nicht (sameSound).
+ */
+export function soundAffinity(a: Pick<Word, 'n'>, b: Pick<Word, 'n'>): number {
+  const x = syllables(a.n)
+  const y = syllables(b.n)
+  if (x.length !== y.length || !x.length) return 0
+  if (x.every((s, i) => s.base === y[i].base)) return 2
+  return x.some((s, i) => s.base === y[i].base || (s.initial && s.initial === y[i].initial) || (s.final && s.final === y[i].final)) ? 1 : 0
+}
+
+/** Art der Wortabfrage: Bedeutung zum Zeichen, Zeichen zur Bedeutung, Zeichen zum Gehörten */
+export type ChoiceMode = 'zh-de' | 'de-zh' | 'audio-zh'
+
+/**
+ * Antwortmöglichkeiten für eine Wortabfrage: das gesuchte Wort und bis zu n − 1 Ablenker aus `pool` (in dessen
+ * Reihenfolge bevorzugt: erst Wörter der Lektion, dann bekannte, dann weitere der Stufe), gemischt. Vor der Reihenfolge
+ * zählt, wie gut ein Ablenker passt: bei Bedeutungen dieselbe Art (meaningClass), beim Hören ähnlicher Klang
+ * (soundAffinity); gleich klingende Wörter fallen beim Hören heraus, sonst wären zwei Antworten richtig.
+ */
+export function wordOptions(target: string, pool: readonly string[], word: Lookup, n: number, rng: Rng, mode: ChoiceMode = 'zh-de'): string[] {
   const t = word(target)
   if (!t) return [target]
   const picked: Word[] = []
   const keys: string[] = []
   // aus den ersten Kandidaten zufällig wählen, damit nicht immer dieselben Ablenker kommen
   const candidates = pool.filter((k) => k !== target)
-  const head = shuffle(candidates.slice(0, Math.max(8, n * 3)), rng)
-  for (const k of [...head, ...candidates.slice(Math.max(8, n * 3))]) {
+  const headSize = Math.max(8, n * 3)
+  const ordered = [...shuffle(candidates.slice(0, headSize), rng), ...candidates.slice(headSize)]
+  const tClass = meaningClass(t.m)
+  const affinity = (w: Word | undefined) => (!w ? 0 : mode === 'audio-zh' ? soundAffinity(t, w) : meaningClass(w.m) === tClass ? 1 : 0)
+  // nach Passung, bei gleicher Passung in der Reihenfolge des Vorrats (sort ist stabil)
+  const scored = ordered.map((k) => ({ k, a: affinity(word(k)) })).sort((p, q) => q.a - p.a)
+  for (const { k } of scored) {
     if (keys.length >= n - 1) break
     const w = word(k)
     if (!w || w.s === t.s || sameMeaning(w, t) || picked.some((p) => p.s === w.s || sameMeaning(p, w))) continue
+    if (mode === 'audio-zh' && (sameSound(w, t) || picked.some((p) => sameSound(p, w)))) continue
     picked.push(w)
     keys.push(k)
   }
