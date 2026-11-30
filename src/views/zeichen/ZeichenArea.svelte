@@ -14,13 +14,15 @@
   //   #/zeichen/auswahl?deck=… Wörter für ein Deck aussuchen
   //   #/zeichen/wort?k=…       ein Wort
   //   #/zeichen/ueben          Übungsrunde (?deck=…, ?fortsetzen=1)
+  //   #/zeichen/pfad?id=…      Zeichen-Knoten im Lernpfad (Zeichen schreiben, dieselbe Übungsrunde)
   //   #/zeichen/frei           frei zeichnen
   // Der Bereich lädt seinen Zustand erst beim ersten Öffnen (initZeichen), damit der Start der App nicht wartet. Er übt
-  // im Akzentrot der App, wie alles unter „Üben“, das zu keiner Einheit gehört. Zwischen Zeichnen und Decks wechselt man auch
-  // mit einem Wisch (lib/zeichen/swipe.ts); der neue Reiter gleitet dabei aus der passenden Richtung herein.
+  // im Akzentrot der App, wie alles unter „Üben“, das zu keiner Einheit gehört. Zwischen Zeichnen und Decks wechselt man
+  // auch mit einem Wisch (lib/zeichen/swipe.ts); der Wechsel läuft wie ein Folienwechsel (lib/zeichen/slide.ts).
   import { onDestroy } from 'svelte'
-  import { go, route } from '../../lib/router.svelte'
+  import { route } from '../../lib/router.svelte'
   import { initZeichen, zeichen } from '../../lib/zeichen/state.svelte'
+  import { sliding, switchTab } from '../../lib/zeichen/slide'
   import { EDGE, swipeTarget, tabIndex } from '../../lib/zeichen/swipe'
   import Deck from './Deck.svelte'
   import Decks from './Decks.svelte'
@@ -34,9 +36,12 @@
 
   initZeichen().catch((e) => (error = e instanceof Error ? e.message : String(e)))
 
-  /** Richtung, aus der der neue Reiter hereingleitet (Wechsel Zeichnen ↔ Decks, per Wisch oder Antippen) */
+  /**
+   * Richtung, aus der der neue Reiter hereingleitet (Wechsel Zeichnen ↔ Decks, per Wisch oder Antippen), nur ohne
+   * Folienwechsel (lib/zeichen/slide.ts): in Browsern ohne View Transitions
+   */
   const tab = tabIndex(route.path)
-  const slide = tab >= 0 && lastTab >= 0 && tab !== lastTab ? (tab > lastTab ? 'left' : 'right') : null
+  const slide = tab >= 0 && lastTab >= 0 && tab !== lastTab && !sliding() ? (tab > lastTab ? 'left' : 'right') : null
   lastTab = tab
   // wer den Bereich verlässt und wiederkommt, sieht kein Gleiten. Beim Abbau liefert route noch die alte Seite,
   // die Adresse zeigt schon die neue.
@@ -68,7 +73,7 @@
     const p = e.changedTouches[0]
     const to = swipeTarget(route.path, p.clientX - start.x, p.clientY - start.y, e.timeStamp - start.t)
     start = null
-    if (to) go(to, { replace: true })
+    if (to) switchTab(to, route.path)
   }
 </script>
 
@@ -76,7 +81,7 @@
 
 <svelte:window ontouchstart={onTouchStart} ontouchend={onTouchEnd} ontouchcancel={() => (start = null)} />
 
-<div class="area" class:slide-left={slide === 'left'} class:slide-right={slide === 'right'} bind:this={area}>
+<div class="area zeichen-area" class:slide-left={slide === 'left'} class:slide-right={slide === 'right'} bind:this={area}>
   {#if error}
     <div class="page stack">
       <p>„Zeichen üben“ konnte nicht laden: {error}</p>
@@ -84,7 +89,7 @@
     </div>
   {:else if !zeichen.ready}
     <p class="muted loading" role="status">Lädt …</p>
-  {:else if route.path === '/zeichen/ueben'}
+  {:else if route.path === '/zeichen/ueben' || route.path === '/zeichen/pfad'}
     <Practice />
   {:else if route.path === '/zeichen/frei'}
     <Sketch />
@@ -102,23 +107,41 @@
 </div>
 
 <style>
-  /* neuer Reiter gleitet herein: nach rechts gewechselt (Wisch nach links) von rechts, sonst von links */
+  /* ohne Folienwechsel: der neue Reiter gleitet herein, nach rechts gewechselt (Wisch nach links) von rechts, sonst von
+     links, und federt leicht nach */
+  .area {
+    overflow-x: clip;
+  }
   .slide-left :global(.page) {
-    animation: from-right 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+    animation: from-right 0.45s both;
   }
   .slide-right :global(.page) {
-    animation: from-left 0.24s cubic-bezier(0.2, 0.8, 0.2, 1);
+    animation: from-left 0.45s both;
   }
   @keyframes from-right {
-    from {
-      opacity: 0.4;
-      transform: translateX(36px);
+    0% {
+      transform: translateX(100vw);
+      animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+    }
+    70% {
+      transform: translateX(-8px);
+      animation-timing-function: ease-in-out;
+    }
+    100% {
+      transform: none;
     }
   }
   @keyframes from-left {
-    from {
-      opacity: 0.4;
-      transform: translateX(-36px);
+    0% {
+      transform: translateX(-100vw);
+      animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+    }
+    70% {
+      transform: translateX(8px);
+      animation-timing-function: ease-in-out;
+    }
+    100% {
+      transform: none;
     }
   }
   @media (prefers-reduced-motion: reduce) {

@@ -6,6 +6,7 @@
   import Icon from '../Icon.svelte'
   import Popup from '../Popup.svelte'
   import { back, go, route } from '../../lib/router.svelte'
+  import { switchTab } from '../../lib/zeichen/slide'
   import { setNewPerDay, setQuizType, zeichen } from '../../lib/zeichen/state.svelte'
   import { QUIZ_HINT, QUIZ_LABEL, QUIZ_TYPES, type QuizType } from '../../lib/zeichen/types'
 
@@ -18,8 +19,11 @@
 
   let settings = $state(false)
 
+  /** Reiter wie ein Folienwechsel (lib/zeichen/slide.ts), die Suche gewöhnlich */
   function open(path: string) {
-    if (route.path !== path) go(path, { replace: true })
+    if (route.path === path) return
+    if (path === SEARCH) go(path, { replace: true })
+    else switchTab(path, route.path)
   }
 
   async function toggleType(t: QuizType, input: HTMLInputElement) {
@@ -29,7 +33,7 @@
   }
 </script>
 
-<header class="header">
+<header class="header zeichen-head">
   <div class="inner">
     <div class="side">
       <button class="icon-btn" onclick={() => back('/ueben')} aria-label="Zurück zu Üben">

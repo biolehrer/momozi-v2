@@ -4,6 +4,7 @@ import {
   buildPath,
   insertKind,
   isNode,
+  isNodeStep,
   lessonRange,
   nextStepLabel,
   partCount,
@@ -15,6 +16,11 @@ import {
   trainingLessons,
   unitsOf,
   unitStepsOf,
+  ZEICHEN_CHARS,
+  ZEICHEN_LONG_UNIT,
+  ZEICHEN_WORDS,
+  zeichenNodes,
+  zeichenWords,
   type Lesson,
   type LessonFile,
   type PathNode,
@@ -253,5 +259,110 @@ describe('Weitere Knoten im Pfad', () => {
     expect(stepAfter(withSoon, 'st1')?.id).toBe('a3')
     expect(stepAfter(withSoon, 't2')).toBeUndefined()
     expect(stepAfter(withSoon, 'gibt-es-nicht')).toBeUndefined()
+  })
+})
+
+describe('Zeichen-Knoten im Pfad', () => {
+  const R = { by: 'Claude', date: '2026-11-28' }
+  const lesson = (id: string, write: string[] = [], kind: Lesson['kind'] = 'neu'): Lesson => ({
+    id,
+    title: id,
+    kind,
+    words: [],
+    grammar: [],
+    sentences: [],
+    practice: [],
+    review: [],
+    write,
+    reviewed: R,
+  })
+  const node = (id: string, kind: PathNode['kind']): PathNode => ({ id, kind, title: id, reviewed: R })
+  const w = (s: string) => `${s}|x`
+  const build = (units: LessonFile['units']) => {
+    const f: LessonFile[] = [{ level: 1, units }]
+    const path = buildPath(f)
+    const nodes = zeichenNodes(path, buildNodes(f, path))
+    return { path, nodes, steps: pathSteps(path, nodes) }
+  }
+  const ids = (xs: readonly { id: string }[]) => xs.map((x) => x.id)
+
+  it('wählt reihum aus jeder Lektion ein Wort, höchstens fünf Wörter mit zusammen acht Zeichen', () => {
+    const a = { write: [w('你好'), w('你们')] }
+    const b = { write: [w('大家'), w('我')] }
+    const c = { write: [w('是'), w('学生'), w('他')] }
+    expect(zeichenWords([a, b, c])).toEqual([w('你好'), w('大家'), w('是'), w('你们'), w('我')])
+    expect(zeichenWords([{ write: ['一|yi1', '二|er4', '三|san1', '四|si4', '五|wu3', '六|liu4'] }])).toHaveLength(ZEICHEN_WORDS)
+    // ein zu langes Wort wird übersprungen, ein kürzeres danach passt noch
+    const long = zeichenWords([{ write: [w('一二三四'), w('五六七'), w('八九'), w('十')] }])
+    expect(long).toEqual([w('一二三四'), w('五六七'), w('十')])
+    expect(long.reduce((n, k) => n + [...k.split('|')[0]].length, 0)).toBeLessThanOrEqual(ZEICHEN_CHARS)
+    expect(zeichenWords([{}, { write: [] }])).toEqual([])
+  })
+
+  it('je Einheit einer hinter dem Training, erst nach der nächsten Lektion, mit Wörtern aus den Lektionen davor', () => {
+    const { nodes, steps } = build([
+      {
+        id: 'u1',
+        title: 'Eins',
+        icon: 'card',
+        lessons: [lesson('a1', [w('你')]), lesson('a2', [w('好')]), node('t1', 'training'), lesson('a3', [w('我')]), node('g1', 'gespraech'), lesson('a4'), lesson('w1', [], 'wiederholung')],
+      },
+    ])
+    expect(ids(steps)).toEqual(['a1', 'a2', 't1', 'a3', 'g1', 't1-zeichen', 'a4', 'w1'])
+    const z = nodes.find((n) => n.kind === 'zeichen')!
+    expect([z.title, z.write, z.covers, z.unitId, z.unitNumber, z.unitIcon, z.level]).toEqual(['Zeichen schreiben', [w('你'), w('好')], ['a1', 'a2'], 'u1', 1, 'card', 1])
+    expect(isNodeStep(z)).toBe(true)
+    expect(stepPath(z)).toBe('/zeichen/pfad?id=t1-zeichen')
+    expect(nextStepLabel(z)).toBe('Zu den Zeichen')
+  })
+
+  it('an derselben Stelle nach den Knoten aus lessons.json; ohne weitere Lektion direkt hinter dem Training', () => {
+    const { steps } = build([
+      {
+        id: 'u1',
+        title: 'Eins',
+        lessons: [lesson('a1', [w('你')]), node('t1', 'training'), lesson('a2'), node('g1', 'gespraech'), lesson('a3'), lesson('w1', [], 'wiederholung')],
+      },
+    ])
+    expect(ids(steps)).toEqual(['a1', 't1', 'a2', 'g1', 't1-zeichen', 'a3', 'w1'])
+    const { steps: end } = build([{ id: 'u1', title: 'Eins', lessons: [lesson('a1', [w('你')]), node('t1', 'training'), lesson('w1', [], 'wiederholung')] }])
+    expect(ids(end)).toEqual(['a1', 't1', 't1-zeichen', 'w1'])
+  })
+
+  it('lange Einheiten bekommen zwei, jeder mit den Lektionen seit dem vorigen', () => {
+    const many = (from: number, n: number) => Array.from({ length: n }, (_, i) => lesson(`a${from + i}`, [w(String.fromCodePoint(0x4e00 + from + i))]))
+    const { nodes } = build([
+      {
+        id: 'u1',
+        title: 'Lang',
+        lessons: [...many(1, 2), node('t1', 'training'), ...many(3, 2), node('t2', 'training'), ...many(5, 1), node('t3', 'training'), ...many(6, 1), lesson('w1', [], 'wiederholung')],
+      },
+      { id: 'u2', title: 'Kurz', lessons: [...many(10, 2), node('t4', 'training'), ...many(12, 2), node('t5', 'training'), ...many(14, 1)] },
+    ])
+    const z = nodes.filter((n) => n.kind === 'zeichen')
+    // Einheit 1 hat 6 neue Lektionen: zwei Knoten hinter den letzten beiden Trainings; Einheit 2 nur einer
+    expect(z.map((n) => [n.id, n.covers])).toEqual([
+      ['t2-zeichen', ['a1', 'a2', 'a3', 'a4']],
+      ['t3-zeichen', ['a5']],
+      ['t5-zeichen', ['a10', 'a11', 'a12', 'a13']],
+    ])
+    expect(ZEICHEN_LONG_UNIT).toBe(6)
+  })
+
+  it('ohne Training mit Wörtern davor einer vor dem Test, mit Wörtern aus der ganzen Einheit; ohne Wörter keiner', () => {
+    const { steps, nodes } = build([
+      { id: 'u1', title: 'Eins', lessons: [lesson('a1'), node('t1', 'training'), lesson('a2', [w('对')]), node('s1', 'geschichte'), lesson('w1', [], 'wiederholung')] },
+      { id: 'u2', title: 'Zwei', lessons: [lesson('a3'), node('t2', 'training'), lesson('a4'), lesson('w2', [], 'wiederholung')] },
+    ])
+    expect(ids(steps)).toEqual(['a1', 't1', 'a2', 's1', 'u1-zeichen', 'w1', 'a3', 't2', 'a4', 'w2'])
+    expect(nodes.find((n) => n.id === 'u1-zeichen')?.covers).toEqual(['a1', 'a2'])
+  })
+
+  it('stört die Trainings nicht: ein Training übt weiter die Lektionen seit dem letzten Training', () => {
+    const { steps } = build([
+      { id: 'u1', title: 'Eins', lessons: [lesson('a1', [w('你')]), node('t1', 'training'), lesson('a2'), lesson('a3'), node('t2', 'training'), lesson('w1', [], 'wiederholung')] },
+    ])
+    const t2 = steps.find((s) => s.id === 't2') as PathNodeEntry
+    expect(ids(trainingLessons(steps, t2))).toEqual(['a2', 'a3'])
   })
 })

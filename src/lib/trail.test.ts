@@ -32,6 +32,19 @@ describe('Form des Lernpfads', () => {
     }
   })
 
+  it('Zeichen-Knoten stehen wie Lektionen, nicht als Station am Scheitel', () => {
+    const kinds: StepKind[] = ['neu', 'neu', 'training', 'neu', 'zeichen', 'gespraech', 'neu', 'wiederholung']
+    let inside = 0
+    for (const seed of SEEDS) {
+      const x = trailOffsets(kinds, seed)
+      expect(Math.abs(x[2])).toBeGreaterThanOrEqual(STATION_OUT - 1e-9)
+      expect(Math.abs(x[5])).toBeGreaterThanOrEqual(STATION_OUT - 1e-9)
+      if (Math.abs(x[4]) < STATION_OUT) inside++
+    }
+    // als Station stünde er nie weiter innen
+    expect(inside).toBeGreaterThan(0)
+  })
+
   it('nutzt beide Seiten; benachbarte Einheiten schwingen zuerst zu verschiedenen Seiten', () => {
     for (const kinds of [UNIT, LESSONS])
       for (const seed of SEEDS) {

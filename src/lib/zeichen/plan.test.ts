@@ -2,7 +2,7 @@ import { createEmptyCard, fsrs, Rating, State } from 'ts-fsrs'
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import { wordKey, type Word } from '../types'
-import { cardId, isDue, NEXT_SHOWN, overviewOf, planSession, SECURE_DAYS, toneQuizPossible, typesFor, uniteWords } from './plan'
+import { cardId, isDue, NEXT_SHOWN, overviewOf, planPathRound, planSession, SECURE_DAYS, toneQuizPossible, typesFor, uniteWords } from './plan'
 import type { CardRecord, QuizType } from './types'
 
 const ALL: Record<QuizType, boolean> = { write: true, pinyin: true, tone: true, meaning: true }
@@ -131,5 +131,42 @@ describe('Überblick und Übungsrunde', () => {
   it('Karten ausgeschalteter Abfragearten kommen nicht dran', () => {
     const items = planSession([ni], cards, { enabled: { ...ALL, write: false }, newLimit: 0, now: NOW })
     expect(items).toEqual([])
+  })
+})
+
+describe('planPathRound (Zeichen-Knoten im Lernpfad)', () => {
+  const rng = () => makeRng(7)
+  const kinds = (items: ReturnType<typeof planPathRound>, w: Word) =>
+    items.filter((x) => x.word.s === w.s).map((x) => (x.kind === 'learn' ? 'learn' : x.type))
+
+  it('neues Wort: kennenlernen, jede Abfrageart und ein zweites Mal schreiben, Kennenlernen zuerst', () => {
+    const items = planPathRound([ni, hao], new Map(), { enabled: ALL, now: NOW }, rng())
+    for (const w of [ni, hao]) {
+      expect(kinds(items, w).sort()).toEqual(['learn', 'meaning', 'pinyin', 'tone', 'write', 'write'])
+      const first = items.findIndex((x) => x.word.s === w.s)
+      expect(items[first].kind).toBe('learn')
+    }
+  })
+
+  it('schreiben ist immer dabei, auch wenn es unter „Zeichen üben“ aus ist', () => {
+    const items = planPathRound([ni], new Map(), { enabled: { ...ALL, write: false, tone: false }, now: NOW }, rng())
+    expect(kinds(items, ni).sort()).toEqual(['learn', 'meaning', 'pinyin', 'write', 'write'])
+  })
+
+  it('schon eingeführtes Wort: einmal schreiben, dazu was sonst fällig ist, ohne Kennenlernen', () => {
+    const cards = new Map(
+      [
+        record(ni, 'write', NOW + 5 * DAY, State.Review),
+        record(ni, 'pinyin', NOW - DAY, State.Review),
+        record(ni, 'tone', NOW + 5 * DAY, State.Review),
+        record(ni, 'meaning', NOW + 5 * DAY, State.Review),
+      ].map((c) => [c.id, c]),
+    )
+    const items = planPathRound([ni], cards, { enabled: ALL, now: NOW }, rng())
+    expect(kinds(items, ni).sort()).toEqual(['pinyin', 'write'])
+  })
+
+  it('ohne Wörter keine Karten', () => {
+    expect(planPathRound([], new Map(), { enabled: ALL, now: NOW })).toEqual([])
   })
 })

@@ -22,6 +22,7 @@ import {
   type Sentence,
   type SentenceFile,
   type StoryFile,
+  zeichenNodes,
 } from './content'
 import { loadWordList } from './data'
 import type { CourseIndex } from './lesson/setup'
@@ -38,7 +39,7 @@ export interface Course extends CourseIndex {
   wordLevel: ReadonlyMap<string, number>
   /** Bereich „Töne“ unter Zeichen */
   tones: ToneFile | null
-  /** Training, Geschichte, Gespräch und Podcast im Pfad */
+  /** Training, Geschichte, Gespräch, Podcast und Zeichen-Knoten im Pfad */
   nodes: PathNodeEntry[]
   /** Lektionen und Knoten in Pfad-Reihenfolge */
   steps: PathStep[]
@@ -129,10 +130,12 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     }),
   )
   const path = buildPath(lessonFiles)
-  const nodes = buildNodes(lessonFiles, path)
+  const fromFiles = buildNodes(lessonFiles, path)
     .filter((n) => n.kind === 'training' || texts.has(n.id))
     // Podcasts: noch keine Aufnahmen
     .map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
+  // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte)
+  const nodes = zeichenNodes(path, fromFiles)
   data = {
     path,
     nodes,

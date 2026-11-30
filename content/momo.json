@@ -72,6 +72,17 @@
           "text": "Sprich das Wort nach, die App prüft dann auf deinem Gerät, ob Ton und Laut ungefähr passen. Nichts davon zählt als Fehler, und die Aufnahme verlässt dein Gerät nicht. Passt es gerade nicht, tippe auf „Gerade nicht“, dann pausieren die Sprechübungen {sprechpause} Minuten."
         }
       ]
+    },
+    {
+      "id": "zeichen",
+      "where": "Abschluss des ersten Zeichen-Knotens im Lernpfad (Einheit 1, hinter Lektion 4), nach kurzer Pause über dem Abschluss.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Schreiben braucht Übung",
+          "text": "Im Lernpfad schreibst du nur ab und zu ein paar Zeichen. Willst du besser lesen und schreiben, übe sie selbst unter „Üben“ bei „Zeichen üben“. Dort kommen alle Zeichen deiner Lektionen dran, jedes genau dann, wenn du es sonst bald vergessen würdest. Ein paar Minuten am Tag reichen."
+        }
+      ]
     }
   ]
 }

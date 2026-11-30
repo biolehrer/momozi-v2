@@ -67,7 +67,8 @@ export interface ZeichenSettings {
   activeDecks: string[]
 }
 
-export type SessionItem = { kind: 'learn'; word: Word } | { kind: 'quiz'; word: Word; type: QuizType }
+/** `repeat`: Kopie nach „Nochmal“ (order.ts, requeue), zählt nicht als erster Versuch */
+export type SessionItem = { kind: 'learn'; word: Word } | { kind: 'quiz'; word: Word; type: QuizType; repeat?: boolean }
 
 export interface Session {
   date: string
@@ -79,5 +80,6 @@ export interface Session {
   index: number
   /** Fortschritt innerhalb eines Wortes beim Schreiben (gespeichert nach jedem Zeichen) */
   charIndex: number
-  stats: { good: number; again: number; learned: number }
+  /** missed: Abfragen, die beim ersten Versuch danebengingen (für die Runde eines Zeichen-Knotens im Lernpfad) */
+  stats: { good: number; again: number; learned: number; missed?: number }
 }

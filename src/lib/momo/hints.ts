@@ -7,6 +7,7 @@
 //   pruefung   Startseite des ersten Abschlusstests (zwei Seiten)
 //   pinyin     Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt
 //   sprechen   erste Sprechübung
+//   zeichen    Abschluss des ersten Zeichen-Knotens im Lernpfad: selbst unter „Zeichen üben“ weiterüben
 // pinyin und sprechen kommen immer wieder vor; sie warten, bis Momo sich vorgestellt hat, und lassen den einmaligen
 // Momenten (erste Grammatikkarte, Lena) den Vortritt. Höchstens ein Hinweis auf einmal, in einer Lektionsrunde höchstens
 // einer (Lesson.svelte); er kommt, wenn eine Übung erscheint, nie mitten in einer Antwort.
@@ -20,7 +21,7 @@ import type { Reviewed } from '../content.ts'
 import type { Exercise } from '../lesson/exercises.ts'
 import type { MomoPose } from './figure.ts'
 
-export const MOMO_HINTS = ['grammatik', 'lena', 'lesen', 'pruefung', 'pinyin', 'sprechen'] as const
+export const MOMO_HINTS = ['grammatik', 'lena', 'lesen', 'pruefung', 'pinyin', 'sprechen', 'zeichen'] as const
 
 export type MomoHintId = (typeof MOMO_HINTS)[number]
 

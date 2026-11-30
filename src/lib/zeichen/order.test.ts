@@ -65,6 +65,9 @@ describe('requeue', () => {
     expect(again - 1).toBeGreaterThanOrEqual(MIN_GAP)
     // davor bleibt alles wie gehabt
     expect(out[0]).toEqual(items[0])
+    // die Kopie zählt nicht als erster Versuch
+    expect(out[again]).toEqual({ ...items[0], repeat: true })
+    expect(out.filter((x) => x.kind === 'quiz' && x.repeat)).toHaveLength(1)
   })
 })
 

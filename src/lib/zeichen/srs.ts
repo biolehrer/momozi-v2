@@ -7,7 +7,7 @@ import { loadWordList } from '../data'
 import { learnedNow } from '../streak.svelte'
 import { wordKey, type Word } from '../types'
 import { flaggedWords, isHidden } from './marks.svelte'
-import { cardId, dayString, overviewOf, planSession, typesFor, type Overview } from './plan'
+import { cardId, dayString, overviewOf, planPathRound, planSession, typesFor, type Overview } from './plan'
 import { writeWeight, type SketchGroup } from './sketch'
 import { current, FLAGGED, hskSets, lessonWords, LESSONS, practiceDecks, wordsOfDecks, zeichen } from './state.svelte'
 import { INTRO_META, SESSION_META, type CardRecord, type QuizType, type Session } from './types'
@@ -68,6 +68,15 @@ export async function buildSession(deckId?: string): Promise<Session> {
   })
   const source = deckId ? undefined : zeichen.settings.source
   return { date: dayString(), deckId, source, items, index: 0, charIndex: 0, stats: { good: 0, again: 0, learned: 0 } }
+}
+
+/**
+ * Runde eines Zeichen-Knotens im Lernpfad (planPathRound): die Wörter des Knotens, auch ausgeblendete (der Knoten gehört
+ * zum Lernpfad). Wird nicht als offene Runde gespeichert, eine angefangene Runde unter „Zeichen üben“ bleibt also stehen.
+ */
+export async function buildPathSession(words: readonly Word[]): Promise<Session> {
+  const items = planPathRound(words, await cardMap(), { enabled: zeichen.settings.types, now: Date.now() })
+  return { date: dayString(), items, index: 0, charIndex: 0, stats: { good: 0, again: 0, learned: 0, missed: 0 } }
 }
 
 export async function saveSession(s: Session) {
