@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Exercise } from '../lesson/exercises'
-import { fillText, hintDue, hintsForExercise, lessonOfGrammar, roundHints, shownWords, type ExerciseContext } from './hints'
+import { fillText, greetDue, hintDue, hintsForExercise, lessonOfGrammar, roundHints, shownWords, type ExerciseContext } from './hints'
 
 const sentences: Record<string, string[]> = { s1: ['我|wo3', '是|shi4', '学生|xue2 sheng1'] }
 const sentenceWords = (id: string) => sentences[id]
@@ -25,8 +25,12 @@ describe('hintDue', () => {
   it('lässt Pinyin und Sprechen warten, bis Momo sich vorgestellt hat', () => {
     expect(hintDue('sprechen', new Set())).toBe(false)
     expect(hintDue('pinyin', new Set(['lena']))).toBe(false)
+    expect(hintDue('sprechen', new Set(['hallo']))).toBe(true)
+    expect(hintDue('pinyin', new Set(['hallo', 'pinyin']))).toBe(false)
+  })
+
+  it('zählt auf Geräten von früher die erste Grammatikkarte als Vorstellung', () => {
     expect(hintDue('sprechen', new Set(['grammatik']))).toBe(true)
-    expect(hintDue('pinyin', new Set(['grammatik', 'pinyin']))).toBe(false)
   })
 
   it('zeigt selbst aufgerufene Hinweise (Karte „Neu im Chinesischen?“) bei jedem Tipp, auch vor Momos Vorstellung', () => {
@@ -38,6 +42,16 @@ describe('hintDue', () => {
     expect(hintDue('grammatik', new Set(['grammatik']), true)).toBe(true)
     expect(hintDue('sprechen', new Set(), true)).toBe(true)
     expect(hintDue('grammatik', new Set(['grammatik']), false)).toBe(false)
+  })
+})
+
+describe('greetDue', () => {
+  it('stellt Momo nur vor, solange er noch keinen Hinweis gezeigt hat', () => {
+    expect(greetDue(new Set())).toBe(true)
+    expect(greetDue(new Set(['hallo']))).toBe(false)
+    // kennt ihn schon von der ersten Grammatikkarte (vor dem Gruß beim ersten Öffnen)
+    expect(greetDue(new Set(['grammatik']))).toBe(false)
+    expect(greetDue(new Set(['einstieg']))).toBe(false)
   })
 })
 

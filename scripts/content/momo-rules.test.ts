@@ -22,7 +22,7 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
   return {
     reviewed: { by: 'Claude', date: TODAY },
     hints: [
-      { id: 'grammatik', where: 'Erste Grammatikkarte.', pose: 'erklaert', wave: true, pages: [page('Hallo, ich bin Momo!')] },
+      { id: 'grammatik', where: 'Erste Grammatikkarte.', pose: 'erklaert', pages: [page('Deine erste Grammatik')] },
       {
         id: 'lena',
         where: 'Lena kommt.',
@@ -54,6 +54,7 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
         wave: true,
         pages: [page('Neu im Chinesischen?'), { title: 'Vier Töne', text: 'So heißt mā Mama, mǎ dagegen Pferd.', pose: 'freut' }],
       },
+      { id: 'hallo', where: 'Erstes Öffnen.', pose: 'erklaert', wave: true, pages: [page('Hallo, ich bin Momo!')] },
     ],
   }
 }
@@ -62,7 +63,7 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('10 Hinweise, 13 Seiten')
+    expect(r.summary).toBe('11 Hinweise, 14 Seiten')
   })
 
   it('verlangt einen Prüfvermerk', () => {

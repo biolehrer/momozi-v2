@@ -2,14 +2,25 @@
   "reviewed": { "by": "Claude", "date": "2026-11-30" },
   "hints": [
     {
-      "id": "grammatik",
-      "where": "Erste Grammatikkarte (keine Kultur-Karte), im Lernpfad Lektion 1, Teil 1. Momos erster Auftritt: Er stellt sich vor und winkt.",
+      "id": "hallo",
+      "where": "Allererstes Öffnen der App, oben im Lernpfad, solange Momo noch keinen Hinweis gezeigt hat. Er stellt sich vor und winkt; die Karte „Neu im Chinesischen?“ bleibt scharf. Keine Einführungstour.",
       "pose": "erklaert",
       "wave": true,
       "pages": [
         {
           "title": "Hallo, ich bin Momo!",
-          "text": "Ich melde mich nur, wenn etwas zum ersten Mal drankommt. Jetzt ist es die Grammatik, und die ist im Chinesischen zum Glück viel einfacher als im Deutschen: kein der, die, das, keine Fälle, und Verben werden nicht gebeugt."
+          "text": "Ich melde mich nur, wenn etwas zum ersten Mal drankommt. Neu im Chinesischen? Dann schau dir zuerst das hier an, sonst fang gleich mit Lektion 1 an. Kannst du schon etwas, dann spring weiter, wo im Weg „Springen“ steht."
+        }
+      ]
+    },
+    {
+      "id": "grammatik",
+      "where": "Erste Grammatikkarte (keine Kultur-Karte), im Lernpfad Lektion 1, Teil 1. Vorgestellt hat Momo sich schon beim ersten Öffnen.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Deine erste Grammatik",
+          "text": "Grammatik ist im Chinesischen zum Glück viel einfacher als im Deutschen: kein der, die, das, keine Fälle, und Verben werden nicht gebeugt. Lies die Regel in Ruhe durch, danach übst du sie."
         }
       ]
     },

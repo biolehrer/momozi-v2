@@ -29,6 +29,7 @@
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
+  // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“, lib/momo/hints.ts).
   import { onMount, tick } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
@@ -56,7 +57,8 @@
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
-  import { showMomo } from '../lib/momo/momo.svelte'
+  import { greetDue } from '../lib/momo/hints'
+  import { momo, queueMomo, showMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
@@ -313,7 +315,14 @@
       const h = prev.offsetHeight
       if (over > 0 && over < h) window.scrollBy(0, over <= h / 2 ? over : over - h)
     })
-    return () => cancelAnimationFrame(frame)
+    // Beim allerersten Öffnen stellt Momo sich kurz vor (keine Einführungstour), damit er nicht überraschend mitten in
+    // Lektion 1 auftaucht: Neue schauen sich die Karte „Neu im Chinesischen?“ an (bleibt scharf), alle anderen fangen
+    // gleich an oder springen weiter
+    const greet = data.tones && beginner && greetDue(new Set(momo.seen)) ? queueMomo(['hallo'], { spot: () => document.querySelector('.tones-hint') }) : () => {}
+    return () => {
+      cancelAnimationFrame(frame)
+      greet()
+    }
   })
 </script>
 
