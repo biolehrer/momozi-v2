@@ -508,7 +508,7 @@ h2 {
 }
 
 /* größere Schrift (Optionen): Beschriftungen nebeneinanderstehender Knöpfe brechen um, statt über den Knopf zu laufen
-   („Weiter mit Teil 2“ am schmalen Handy) */
+   („Zum Lernpfad“ neben „Teil 2 starten“ am schmalen Handy) */
 :root[data-large-text] .dock .btn {
   padding-block: 6px;
   line-height: 1.2;
@@ -1253,8 +1253,9 @@ kbd.key,
 .tile.used .t-py {
   color: transparent;
 }
+/* eine gewählte Antwort bleibt unter dem Mauszeiger deutlich gewählt (sonst sähe sie nur etwas heller aus) */
 @media (hover: hover) and (pointer: fine) {
-  .option:not(:disabled):hover,
+  .option:not(:disabled, .selected):hover,
   .tile:not(:disabled):hover {
     border-color: var(--outline);
     background: var(--surface-2);

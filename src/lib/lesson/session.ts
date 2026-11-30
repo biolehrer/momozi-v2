@@ -1,10 +1,12 @@
 // Ablauf einer laufenden Übungsrunde (Lektion oder Wiederholung): Übung für Übung. Falsch Beantwortetes kommt ein
-// paar Übungen später noch einmal, höchstens MAX_RETRIES-mal. Der Fortschrittsbalken hat ein festes Ziel: Er zählt
-// die Übungen der ursprünglichen Folge, eine Wiederholung nach einem Fehler bewegt ihn nicht.
+// paar Übungen später noch einmal, höchstens MAX_RETRIES-mal, mit neu gemischten Antworten (remixed). Der
+// Fortschrittsbalken hat ein festes Ziel: Er zählt die Übungen der ursprünglichen Folge, eine Wiederholung nach einem
+// Fehler bewegt ihn nicht.
 // Für die Lernkartei zählt je Wort oder Satz nur der erste Versuch der Runde.
 // Reine Rechenlogik ohne Svelte-Zustand, damit sie sich testen lässt.
 import type { ItemId } from '../memory.ts'
-import { isGraded, itemsOf, type Exercise } from './exercises.ts'
+import type { Rng } from '../rng.ts'
+import { isGraded, itemsOf, remixed, type Exercise } from './exercises.ts'
 
 export const MAX_RETRIES = 2
 /** so viele Übungen später kommt eine falsch beantwortete wieder */
@@ -52,8 +54,9 @@ export function progressOf(s: Session): number {
  * Antwort auf die aktuelle Übung eintragen. Vorstellungen, Erklärungen und Sprechübungen mit `correct = true`
  * weiterschalten; sie zählen nicht als Antwort.
  * `wrongItems`: bei Übungen mit mehreren Elementen (Paare) die, bei denen ein Fehler passiert ist.
+ * Kommt eine Übung nach einem Fehler wieder, stehen ihre Antworten an anderen Stellen (`rng` mischt sie).
  */
-export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId[] = []): Session {
+export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId[] = [], rng: Rng = Math.random): Session {
   const [head, ...rest] = s.queue
   if (!head) return s
   const first = { ...s.first }
@@ -72,7 +75,7 @@ export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId
   // Paare werden ohnehin bis zum Ende gelöst; alles andere kommt nach einem Fehler noch einmal
   const retry = quiz && !correct && head.ex.kind !== 'pairs' && head.tries < (s.retries ?? MAX_RETRIES)
   const queue = [...rest]
-  if (retry) queue.splice(Math.min(RETRY_GAP, queue.length), 0, { ex: head.ex, tries: head.tries + 1 })
+  if (retry) queue.splice(Math.min(RETRY_GAP, queue.length), 0, { ex: remixed(head.ex, rng), tries: head.tries + 1 })
   else done++
   return { ...s, queue, first, done, answered, correct: right }
 }

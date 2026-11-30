@@ -317,6 +317,8 @@
   })
 </script>
 
+<svelte:head><title>Lernen – Momozì 2</title></svelte:head>
+
 <Header title="Lernen">
   {#snippet actions()}
     <div class="status">

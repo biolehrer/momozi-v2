@@ -23,6 +23,8 @@
   })
 </script>
 
+<svelte:head><title>Quellen &amp; Lizenzen – Momozì 2</title></svelte:head>
+
 <Header title="Quellen & Lizenzen" backTo="/einstellungen" />
 
 <div class="page no-dock stack">

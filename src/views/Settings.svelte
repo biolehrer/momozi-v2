@@ -76,6 +76,8 @@
   }
 </script>
 
+<svelte:head><title>Optionen – Momozì 2</title></svelte:head>
+
 <Header title="Optionen" />
 
 <div class="page no-dock">

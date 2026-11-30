@@ -2,6 +2,7 @@
 // Schlüssel und IDs, die Anzeige holt sich die Daten selbst. Hörübungen tragen ihre stille Fassung mit (`silent`, siehe
 // withSilent in plan.ts): Die zeigt die Lektion an ihrer Stelle, solange „Gerade nicht hören“ an ist.
 import { sentenceItem, wordItem, type ItemId } from '../memory.ts'
+import { shuffle, type Rng } from '../rng.ts'
 
 export type Exercise =
   /** neues Wort vorstellen (keine Abfrage) */
@@ -58,4 +59,36 @@ export function itemsOf(e: Exercise): ItemId[] {
     default:
       return []
   }
+}
+
+/**
+ * Für die Wiederholung nach einem Fehler: Antworten (Wortabfrage, Übersetzung, Lücke) und Bausteine (Satzbau) neu
+ * gemischt, so dass keine an ihrer alten Stelle bleibt. Sonst merkt man sich die Stelle statt der Antwort. Die stille
+ * Fassung einer Hörübung wird mitgemischt; alles andere bleibt, wie es ist.
+ */
+export function remixed(e: Exercise, rng: Rng): Exercise {
+  const silent = 'silent' in e && e.silent ? { silent: remixed(e.silent, rng) } : {}
+  switch (e.kind) {
+    case 'word-choice':
+    case 'translate':
+    case 'gap':
+      return { ...e, options: deranged(e.options, rng), ...silent }
+    case 'build':
+      return { ...e, tiles: deranged(e.tiles, rng), ...silent }
+    default:
+      return e
+  }
+}
+
+/** neue Reihenfolge, in der kein Element an seiner alten Stelle steht (bei einem Element unverändert) */
+export function deranged<T>(items: readonly T[], rng: Rng): T[] {
+  const n = items.length
+  if (n < 2) return [...items]
+  // Stellen zufällig mischen, bis keine an ihrem Platz bleibt (bei n ≥ 2 im Mittel nach knapp drei Versuchen)
+  for (let attempt = 0; attempt < 50; attempt++) {
+    const order = shuffle([...items.keys()], rng)
+    if (order.every((from, to) => from !== to)) return order.map((i) => items[i])
+  }
+  // sicherer Rückfall: alles um eine Stelle verschieben
+  return items.map((_, i) => items[(i + 1) % n])
 }

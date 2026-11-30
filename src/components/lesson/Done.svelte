@@ -37,6 +37,12 @@
     extra?: { label: string; go: () => void }
   } = $props()
 
+  /**
+   * Knöpfe unten: Gibt es einen nächsten Schritt (nächster Teil, nächste Lektion, Geschichte …), ist er der
+   * hervorgehobene Knopf und Enter führt dorthin; daneben geht es zurück zum Lernpfad. Sonst nur „Weiter“ zum Pfad.
+   */
+  const go = $derived(next?.go ?? onclose)
+
   // erste Übung des Tages: Die Serie zählt sichtbar weiter (alter Wert, dann der neue), die Anzeige leuchtet kurz auf
   const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
   const streakDays = $derived(streakRise?.to ?? streak.days)
@@ -44,7 +50,7 @@
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Enter' && !e.repeat) {
       e.preventDefault()
-      onclose()
+      go()
     }
   }
 </script>
@@ -85,8 +91,12 @@
 
 <div class="dock bottom">
   <div class="dock-inner">
-    {#if next}<button class="btn" onclick={next.go}>{next.label}</button>{/if}
-    <button class="btn primary" onclick={onclose}>Weiter <kbd class="key">↵</kbd></button>
+    {#if next}
+      <button class="btn" onclick={onclose}>Zum Lernpfad</button>
+      <button class="btn primary" onclick={next.go}>{next.label} <kbd class="key">↵</kbd></button>
+    {:else}
+      <button class="btn primary" onclick={onclose}>Weiter <kbd class="key">↵</kbd></button>
+    {/if}
   </div>
 </div>
 

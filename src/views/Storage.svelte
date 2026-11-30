@@ -154,6 +154,8 @@
   })
 </script>
 
+<svelte:head><title>Speicher – Momozì 2</title></svelte:head>
+
 <Header title="Speicher" backTo="/einstellungen" />
 
 <div class="page no-dock">
