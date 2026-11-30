@@ -27,10 +27,12 @@ describe('Tonänderung', () => {
 })
 
 describe('Kurzfassung für Lektionen', () => {
-  it('Ton: eine Zeile, anderer Ton nur bei eindeutiger Messung', () => {
+  it('Ton: eine Zeile, nennt immer den Ton, nach dem es eher klang', () => {
     expect(toneLine(syl({ target: 4, ok: true }))).toBeNull()
-    expect(toneLine(syl({ target: 4, ok: false, heard: 1, clear: true }))).toBe('Ton falsch, eher wie der 1. Ton')
-    expect(toneLine(syl({ target: 4, ok: false, heard: 1, clear: false }))).toBe('Ton falsch')
+    expect(toneLine(syl({ target: 4, ok: false, heard: 1, clear: true }))).toBe('Ton falsch, eher wie der 1.\u00a0Ton')
+    expect(toneLine(syl({ target: 4, ok: false, heard: 1, clear: false }))).toBe('Ton falsch, eher wie der 1.\u00a0Ton')
+    expect(toneLine(syl({ target: 4, ok: false }))).toBe('Ton falsch')
+    expect(toneLine(syl({ target: 2, ok: false, heard: 1 }), '学')).toBe('Ton von 学 falsch, eher wie der 1.\u00a0Ton')
     expect(toneLine(undefined)).toBeNull()
   })
 
@@ -45,14 +47,21 @@ describe('Kurzfassung für Lektionen', () => {
 
 describe('Zeilen in Lektionen', () => {
   const check = (s: SyllableVerdict, extra: Partial<WordCheck> = {}): WordCheck => ({ status: 'ok', syllables: [s], ok: s.ok !== false, ...extra })
-  it('je Befund eine Zeile, beim Grenzfall „Ton und Laut unklar“', () => {
+  it('je Befund eine Zeile, im Grenzfall wohin Ton und Laut eher gingen', () => {
     expect(lessonLines(check(syl({ ok: true, fit: 0.9 })))).toEqual([])
     expect(lessonLines(check(syl({ ok: false, heard: 1, clear: true }), { sound: { verdict: 'wrong', margin: 9, stage: 'whole' } }))).toEqual([
-      'Ton falsch, eher wie der 1. Ton',
+      'Ton falsch, eher wie der 1.\u00a0Ton',
       'Laut ganz anders',
     ])
-    expect(lessonLines(check(syl({ ok: true, fit: TONE_SURE - 0.1 }), { sound: { verdict: 'ok', margin: SOUND_SURE + 1 } }))).toEqual(['Ton und Laut unklar'])
+    const knapp = { sound: { verdict: 'ok' as const, margin: SOUND_SURE + 1 } }
+    expect(lessonLines(check(syl({ target: 3, ok: true, heard: 1, fit: TONE_SURE - 0.1 }), knapp))).toEqual(['Ton unklar, eher wie der 1.\u00a0Ton', 'Laut klang eher anders'])
+    expect(lessonLines(check(syl({ target: 3, ok: true, heard: 3, fit: TONE_SURE - 0.1 }), knapp))).toEqual(['Ton nicht deutlich', 'Laut klang eher anders'])
     expect(lessonLines({ status: 'silent', syllables: [], ok: false })).toEqual([])
+  })
+
+  it('Zweisilber: nennt das Zeichen der ersten Silbe', () => {
+    const w: WordCheck = { status: 'ok', syllables: [syl({ target: 2, ok: false, heard: 1 }), syl({ target: 1, ok: true })], ok: false }
+    expect(lessonLines(w, '学生')).toEqual(['Ton von 学 falsch, eher wie der 1.\u00a0Ton'])
   })
 })
 

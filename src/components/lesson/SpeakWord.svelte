@@ -21,22 +21,17 @@
   import { SPEAK_PAUSE_MINUTES, SPEAK_TRIES } from '../../lib/lesson/speak'
   import { Peek } from '../../lib/peek.svelte'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
-  import { lessonLines, soundLine } from '../../lib/speech/feedback'
+  import { lessonLines } from '../../lib/speech/feedback'
   import { loadBuffer, mic, record, releaseAudio, stopRecording } from '../../lib/speech/mic.svelte'
   import { soundFeatures, type Features, type Template } from '../../lib/speech/sound'
   import { loadTemplates } from '../../lib/speech/templates'
   import { targetCurve, type Tone } from '../../lib/speech/tone-check'
   import { borderline, checkWord, lessonOk, tonesOfKey, type WordCheck } from '../../lib/speech/word-check'
-  import { app } from '../../lib/state.svelte'
-  import { coloredChars, toneClass } from '../../lib/tone-colors'
 
   let { key, pinyin, onnext, onpause }: { key: string; pinyin: PinyinShow; onnext: () => void; onpause: () => void } = $props()
 
   const data = course.data!
   const w = $derived(data.words.get(key)!)
-  const chars = $derived([...w.s])
-  /** Tonfarben der Zeichen („Töne farbig“), bis ein Versuch bewertet ist; danach zeigen sie die Bewertung */
-  const charTones = $derived(app.settings.toneColors ? (coloredChars(w.s, w.n)?.map((c) => c.tone) ?? []) : [])
   const tones = $derived(tonesOfKey(key))
   const oneSyllable = $derived(tones.length === 1)
 
@@ -55,8 +50,7 @@
   const finished = $derived(ok || tries >= SPEAK_TRIES)
   const listening = $derived(mic.phase !== 'idle')
   /** kurze Rückmeldung: Ton der ersten Silbe, Laut */
-  const lines = $derived(check ? lessonLines(check) : [])
-  const soundWrong = $derived(!!check && !!soundLine(check))
+  const lines = $derived(check ? lessonLines(check, w.s) : [])
   /** Ton der ersten Silbe falsch: Grafik zeigen */
   const toneWrong = $derived(check?.status === 'ok' && check.syllables[0]?.ok === false)
   /** Tonhöhen-Grafik erst nach einem Versuch mit falschem oder unklarem Ton (als Hilfe), danach bleibt sie */
@@ -120,14 +114,6 @@
     if (c.syllables[0]?.ok === false || borderline(c)) showChart = true
   }
 
-  /** Farbe eines Zeichens: die erste Silbe zählt (Ton, Laut, Hauch), die zweite nur, wenn sie passt */
-  function charState(i: number): 'good' | 'bad' | null {
-    if (!check || check.status !== 'ok') return null
-    const s = check.syllables[i]
-    if (i === 0) return s?.ok === false || soundWrong ? 'bad' : s?.ok ? 'good' : null
-    return s?.ok ? 'good' : null
-  }
-
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Enter' && !e.repeat && finished) {
       e.preventDefault()
@@ -146,13 +132,8 @@
   <div class="prompt">
     {#if own || check}
       <div class="py-big"><Pinyin n={w.n} /></div>
-      <div class="hz-word" lang="zh-Hans">
-        {#each chars as ch, i (i)}<span
-            class={check ? undefined : toneClass(charTones[i])}
-            class:good={charState(i) === 'good'}
-            class:bad={charState(i) === 'bad'}>{ch}</span
-          >{/each}
-      </div>
+      <!-- die Zeichen behalten ihre Farbe („Töne farbig“); das Urteil steht nur in der Rückmeldung darunter -->
+      <div class="hz-word" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></div>
     {:else}
       <!-- ohne Pinyin: Antippen zeigt es kurz; der Platz bleibt, damit nichts springt -->
       <button class="peek-word" aria-label="{w.s}: Pinyin kurz zeigen" onclick={() => peek.show(key)}>
@@ -299,12 +280,6 @@
     align-items: center;
     color: var(--muted);
   }
-  .hz-word .good {
-    color: var(--good);
-  }
-  .hz-word .bad {
-    color: var(--bad);
-  }
   /* Urteil: eine Zeile je Befund, ohne Erklärsätze */
   .verdict {
     min-height: 2.4em;
@@ -335,6 +310,7 @@
     display: flex;
     flex-direction: column;
     line-height: 1.25;
+    text-wrap: balance;
   }
   .chart {
     width: 100%;
