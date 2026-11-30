@@ -10,6 +10,8 @@
 // pinyin und sprechen kommen immer wieder vor; sie warten, bis Momo sich vorgestellt hat, und lassen den einmaligen
 // Momenten (erste Grammatikkarte, Lena) den Vortritt. Höchstens ein Hinweis auf einmal, in einer Lektionsrunde höchstens
 // einer (Lesson.svelte); er kommt, wenn eine Übung erscheint, nie mitten in einer Antwort.
+// Ausschalten lässt Momo sich nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. Zum Testen kommt er mit
+// `always` (Optionen: „Momo jedes Mal zeigen“) bei jedem Anlass, weiter höchstens einmal je Runde.
 // Platzhalter halten Zahlen in den Texten aktuell: {lektion:<Grammatik-ID>} (Nummer der Lektion mit diesem
 // Grammatikpunkt), {sprechpause} (Minuten Pause nach „Gerade nicht“), {bestehen} (Prozent zum Bestehen des
 // Abschlusstests), {stufe} (HSK-Stufe des Abschlusstests, nennt die Seite).
@@ -62,9 +64,12 @@ export interface MomoFile {
   hints: MomoHint[]
 }
 
-/** Darf der Hinweis jetzt kommen? (noch nicht gezeigt, und Momo hat sich vorgestellt, wo das nötig ist) */
-export function hintDue(id: MomoHintId, seen: ReadonlySet<string>): boolean {
-  return !seen.has(id) && (!RECURRING.has(id) || seen.has(INTRO_HINT))
+/**
+ * Darf der Hinweis jetzt kommen? Noch nicht gezeigt, und Momo hat sich vorgestellt, wo das nötig ist; zum Testen
+ * (`always`) bei jedem Anlass.
+ */
+export function hintDue(id: MomoHintId, seen: ReadonlySet<string>, always = false): boolean {
+  return always || (!seen.has(id) && (!RECURRING.has(id) || seen.has(INTRO_HINT)))
 }
 
 /**

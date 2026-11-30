@@ -1,9 +1,10 @@
 // Momo im Einsatz: welcher Hinweis gerade offen ist, welche schon kamen (nur auf diesem Gerät, IndexedDB „momo-seen“),
 // und die Texte aus content/momo.json, nur mit Prüfvermerk. Wann welcher Hinweis dran ist: lib/momo/hints.ts; Anzeige:
 // components/momo/MomoLayer.svelte (in App.svelte). Die Seiten rufen queueMomo auf, wenn etwas Neues erscheint: Nach
-// einer kurzen Pause, wenn die neue Übung steht, kommt der erste fällige Hinweis, sofern Momo in den Optionen an ist und
-// gerade kein anderer offen ist. Tippt man vorher schon etwas an, wartet der Hinweis auf die nächste passende Stelle.
-// Ein Hinweis gilt als gezeigt, sobald er erscheint. In den Optionen lassen sich alle wieder zeigen (resetMomo).
+// einer kurzen Pause, wenn die neue Übung steht, kommt der erste fällige Hinweis, sofern gerade kein anderer offen ist.
+// Tippt man vorher schon etwas an, wartet der Hinweis auf die nächste passende Stelle. Ein Hinweis gilt als gezeigt,
+// sobald er erscheint. Zum Testen (Optionen, bei „Alle Lektionen freischalten“): „Momo jedes Mal zeigen“
+// (app.settings.momoAlways) und „Momos Hinweise zurücksetzen“ (resetMomo).
 import { untrack } from 'svelte'
 import { isReviewed } from '../content'
 import { course } from '../course.svelte'
@@ -65,9 +66,9 @@ export function momoWord(id: MomoHintId): string | undefined {
   return hints.get(id)?.word
 }
 
-/** Käme der Hinweis jetzt? (Momo an, Text da, noch nicht gezeigt, gerade kein anderer offen) */
+/** Käme der Hinweis jetzt? (Text da, noch nicht gezeigt oder Testmodus, gerade kein anderer offen) */
 export function momoWants(id: MomoHintId): boolean {
-  return untrack(() => app.settings.momo && hints.has(id) && !momo.open && hintDue(id, new Set(momo.seen)))
+  return untrack(() => hints.has(id) && !momo.open && hintDue(id, new Set(momo.seen), app.settings.momoAlways))
 }
 
 /** Werte für die Platzhalter (hints.ts); `facts`: was die Seite beisteuert, etwa die Stufe des Abschlusstests */
@@ -106,8 +107,10 @@ export function showMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): bo
       if (text === null || title === null) return false
       pages.push({ title, text, pose: p.pose ?? hint.pose })
     }
-    momo.seen = [...momo.seen, id]
-    void setMeta(SEEN_KEY, momo.seen).catch(() => {})
+    if (!momo.seen.includes(id)) {
+      momo.seen = [...momo.seen, id]
+      void setMeta(SEEN_KEY, momo.seen).catch(() => {})
+    }
     clearTimeout(leaveTimer)
     momo.closing = false
     momo.open = { id, pages, page: 0, wave: !!hint.wave, spot: opts.spot ? () => opts.spot!(id) : undefined }
@@ -163,7 +166,7 @@ export function dismissMomo() {
   })
 }
 
-/** alle Hinweise wieder zeigen (Optionen) */
+/** alle Hinweise wieder zeigen (Optionen, zum Testen) */
 export async function resetMomo() {
   momo.seen = []
   await setMeta(SEEN_KEY, [])

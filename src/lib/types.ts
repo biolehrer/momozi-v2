@@ -60,8 +60,8 @@ export interface Settings {
   pinyin: PinyinMode
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
-  /** Momo erklärt Neues, wenn es zum ersten Mal drankommt (lib/momo) */
-  momo: boolean
+  /** Testmodus: Momos Hinweise bei jedem Anlass zeigen, nicht nur beim ersten Mal (lib/momo) */
+  momoAlways: boolean
 }
 
 /** Lektion im Lernpfad, die mindestens einmal abgeschlossen wurde */
