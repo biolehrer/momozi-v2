@@ -33,8 +33,8 @@ export interface MomoOpen {
   page: number
   /** winkt beim Landen */
   wave: boolean
-  /** was scharf bleibt */
-  spot?: () => Element | null
+  /** was auf Seite `page` scharf bleibt */
+  spot?: (page: number) => Element | null
 }
 
 export const momo = $state({
@@ -85,8 +85,8 @@ function factsFor(extra: Readonly<Record<string, string>> = {}) {
 }
 
 export interface MomoOptions {
-  /** was scharf bleibt, je Hinweis */
-  spot?: (id: MomoHintId) => Element | null
+  /** was scharf bleibt, je Hinweis und Seite */
+  spot?: (id: MomoHintId, page: number) => Element | null
   /** Werte für Platzhalter, die nur die Seite kennt */
   facts?: Readonly<Record<string, string>>
   /** wenn der Hinweis erscheint */
@@ -113,7 +113,7 @@ export function showMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): bo
     }
     clearTimeout(leaveTimer)
     momo.closing = false
-    momo.open = { id, pages, page: 0, wave: !!hint.wave, spot: opts.spot ? () => opts.spot!(id) : undefined }
+    momo.open = { id, pages, page: 0, wave: !!hint.wave, spot: opts.spot ? (page) => opts.spot!(id, page) : undefined }
     opts.onshow?.(id)
     return true
   })

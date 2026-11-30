@@ -308,14 +308,16 @@ Momo, das Maskottchen der App (ein kleiner Roter Panda), erklärt Neues genau da
       "pages": [ { "title": "Das ist Lena", "text": "… heißt dort 丽娜 Lìnà … Mehr über chinesische Namen erfährst du in Lektion {lektion:h1-g80}." } ] } ] }
 ```
 
-- `id`: einer der Hinweise der App, jeder genau einmal: `grammatik` (erste Grammatikkarte, keine Kultur-Karte; Momo stellt sich vor), `lena` (Lena wird vorgestellt), `lesen` (erste Geschichte, sobald der Text kommt), `pruefung` (Startseite des Abschlusstests), `pinyin` (erste Übung, in der bei der Pinyin-Stufe „Automatisch“ Pinyin fehlt), `sprechen` (erste Sprechübung).
+- `id`: einer der Hinweise der App, jeder genau einmal: `grammatik` (erste Grammatikkarte, keine Kultur-Karte; Momo stellt sich vor), `lena` (Lena wird vorgestellt), `lesen` (erste Geschichte, sobald der Text kommt), `pruefung` (Startseite des Abschlusstests), `pinyin` (erste Übung, in der bei der Pinyin-Stufe „Automatisch“ Pinyin fehlt), `sprechen` (erste Sprechübung), `zeichen`, `zeichenueben` und `woerterbuch` (unter „Zeichen üben“, siehe dort) sowie `einstieg` (auf Wunsch, siehe unten).
 - `where`: wo und wann der Hinweis kommt, für die Durchsicht; erscheint nicht in der App.
-- `pose`: Haltung `sitzt`, `erklaert` oder `freut` (Zeichnung: `src/lib/momo/figure.ts`). `wave`: Momo winkt beim Landen (beim ersten Hinweis). `word` (nur bei `lena`): das Wort, bei dessen Vorstellung Momo kommt.
+- `pose`: Haltung `sitzt`, `erklaert` oder `freut` (Zeichnung: `src/lib/momo/figure.ts`). `wave`: Momo winkt beim Landen (beim ersten Hinweis und beim Einstieg). `word` (nur bei `lena`): das Wort, bei dessen Vorstellung Momo kommt.
 - `pages`: eine oder zwei Seiten, ein Tipp blättert weiter. Die erste hat eine Überschrift `title` (höchstens 40 Zeichen); jeder `text` hat höchstens 420 Zeichen, damit die Sprechblase auf dem Handy Platz hat. Eine Seite kann eine eigene `pose` haben.
 - Platzhalter halten Zahlen aktuell: `{lektion:<Grammatik-ID>}` (Nummer der Lektion, die den Punkt einführt), `{sprechpause}` (Minuten Pause nach „Gerade nicht“), `{bestehen}` (Prozent zum Bestehen des Abschlusstests), `{stufe}` (HSK-Stufe des Tests, nur im Hinweis `pruefung`). Lässt sich ein Platzhalter nicht füllen, kommt der Hinweis nicht.
 - Chinesisch in den Texten sind Wörter aus den HSK-Listen oder `extra-words.json`; Pinyin mit Tonzeichen direkt dahinter passt zu den Zeichen.
 
 In einer Lektionsrunde kommt höchstens ein Hinweis, und nie mitten in eine Antwort. Sprechen und Pinyin kommen immer wieder vor: Sie warten, bis Momo sich vorgestellt hat, und lassen der ersten Grammatikkarte und Lena in derselben Runde den Vortritt. Im Einstufungstest kommt Momo nicht. Welche Hinweise schon kamen, merkt sich das Gerät. Einen Schalter zum Ausschalten gibt es bewusst nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. Zum Testen stehen in den Optionen neben „Alle Lektionen freischalten“ der Schalter „Momo jedes Mal zeigen“ (bei jedem Anlass, weiter höchstens einer je Runde) und „Momos Hinweise zurücksetzen“. Ohne Prüfvermerk bleibt Momo weg. Auftritt: `src/components/momo/MomoLayer.svelte`.
+
+Auf Wunsch erklärt Momo den Einstieg (`einstieg`): Bis 3 neue Lektionen geschafft sind (`beginnerPhase` in `src/lib/progress.ts`), steht oben im Lernpfad dezent die Karte „Neu im Chinesischen?“. Ein Tipp darauf ruft Momo, jedes Mal (`ON_DEMAND` in `src/lib/momo/hints.ts`): Seite 1 Zeichen und Pinyin, und warum man Pinyin zuerst lernt; Seite 2 die Töne und wo man Pinyin und Töne übt. Auf der zweiten Seite bleibt der Tab „Üben“ scharf (was scharf bleibt, kann je Seite verschieden sein). Ohne Text führt die Karte wie früher zu den Tönen.
 
 ## Inhaltsprüfung
 

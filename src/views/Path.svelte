@@ -51,11 +51,12 @@
   import { course } from '../lib/course.svelte'
   import { EXAM_MINUTES, examTaskCount } from '../lib/exam'
   import { isIconName, type IconName } from '../lib/icons'
-  import { currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
+  import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
+  import { showMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
@@ -122,6 +123,13 @@
 
   let picker = $state(false)
   /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe in der Kopfzeile) */
+  /** Karte „Neu im Chinesischen?“ oben, bis die ersten Lektionen geschafft sind */
+  const beginner = $derived(beginnerPhase(data.path, done))
+  /** Momo erklärt kurz Zeichen, Pinyin und Töne; auf der zweiten Seite bleibt der Tab „Üben“ scharf. Ohne seinen Text: Töne */
+  function explainBasics() {
+    const shown = showMomo(['einstieg'], { spot: (_, page) => (page === 1 ? document.querySelector('.tabbar [data-tab="/ueben"]') : null) })
+    if (!shown) go('/toene')
+  }
   let streakOpen = $state(false)
   // Tagesserie oben: Ist sie gewachsen, seit die Anzeige sie zuletzt zeigte (etwa nach der ersten Lektion des Tages),
   // zählt die Zahl beim Zurückkommen einmal sichtbar weiter und die Anzeige leuchtet kurz auf
@@ -334,12 +342,12 @@
 
 <div class="page no-dock">
   <div class="main" bind:this={way}>
-    {#if data.tones && !done.size}
-      <button class="card tones-hint" onclick={() => go('/toene')}>
+    {#if data.tones && beginner}
+      <button class="card tones-hint" aria-haspopup="dialog" onclick={explainBasics}>
         <span class="hint-marks" aria-hidden="true"><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span>
         <span class="hint-text">
           <strong>Neu im Chinesischen?</strong>
-          <span class="muted small">Hör dir vorher die vier Töne an. Erklärung und Hörübung findest du unter „Üben“.</span>
+          <span class="muted small">Kurz erklärt: Zeichen, Pinyin und Töne.</span>
         </span>
         <Icon name="chevron" />
       </button>

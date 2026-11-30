@@ -47,6 +47,13 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       },
       { id: 'zeichenueben', where: 'Zeichen üben.', pose: 'erklaert', pages: [page('Zeichen üben')] },
       { id: 'woerterbuch', where: 'Wörterbuch.', pose: 'erklaert', pages: [page('Wörter aus dem Wörterbuch')] },
+      {
+        id: 'einstieg',
+        where: 'Karte „Neu im Chinesischen?“.',
+        pose: 'erklaert',
+        wave: true,
+        pages: [page('Neu im Chinesischen?'), { title: 'Vier Töne', text: 'So heißt mā Mama, mǎ dagegen Pferd.', pose: 'freut' }],
+      },
     ],
   }
 }
@@ -55,7 +62,7 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('9 Hinweise, 11 Seiten')
+    expect(r.summary).toBe('10 Hinweise, 13 Seiten')
   })
 
   it('verlangt einen Prüfvermerk', () => {

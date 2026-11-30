@@ -33,7 +33,13 @@
   </div>
   <div class="inner">
     {#each tabs as t (t.path)}
-      <button class="tab" class:current={isCurrent(t.path)} aria-current={isCurrent(t.path) ? 'page' : undefined} onclick={() => goTab(t.path)}>
+      <button
+        class="tab"
+        class:current={isCurrent(t.path)}
+        data-tab={t.path}
+        aria-current={isCurrent(t.path) ? 'page' : undefined}
+        onclick={() => goTab(t.path)}
+      >
         <span class="icon-wrap">
           <Icon name={t.icon} size={24} />
           <!-- kurz vor Mitternacht, Serie läuft, heute noch nicht geübt (lib/streak.svelte.ts) -->

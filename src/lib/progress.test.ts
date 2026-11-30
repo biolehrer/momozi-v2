@@ -1,6 +1,17 @@
 import { describe, expect, it } from 'vitest'
 import { buildNodes, buildPath, isReviewed, knownBefore, sentencesBefore, type LessonFile, type Lesson, type PathNodeEntry } from './content'
-import { currentLevel, finishPart, lessonStates, lessonXp, levelSummaries, nextLesson, partsDone, stepStates } from './progress'
+import {
+  BEGINNER_LESSONS,
+  beginnerPhase,
+  currentLevel,
+  finishPart,
+  lessonStates,
+  lessonXp,
+  levelSummaries,
+  nextLesson,
+  partsDone,
+  stepStates,
+} from './progress'
 import type { LessonProgress } from './types'
 
 const R = { by: 'Claude', date: '2026-11-28' }
@@ -216,5 +227,27 @@ describe('XP für Knoten', () => {
     expect(first).toMatchObject({ xp: 10, fresh: true, complete: true })
     expect(finishPart(first.record, cv, 0, 200)).toMatchObject({ xp: 5, fresh: false })
     expect(lessonXp('gespraech', false)).toBe(10)
+  })
+})
+
+describe('Anfangszeit (Karte „Neu im Chinesischen?“)', () => {
+  const path = [
+    { id: 'l1', kind: 'neu' as const },
+    { id: 't1', kind: 'wiederholung' as const },
+    { id: 'l2', kind: 'neu' as const },
+    { id: 'l3', kind: 'neu' as const },
+    { id: 'l4', kind: 'neu' as const },
+  ]
+
+  it('bis drei neue Lektionen geschafft sind', () => {
+    expect(BEGINNER_LESSONS).toBe(3)
+    expect(beginnerPhase(path, new Set())).toBe(true)
+    expect(beginnerPhase(path, new Set(['l1', 'l2']))).toBe(true)
+    expect(beginnerPhase(path, new Set(['l1', 'l2', 'l3']))).toBe(false)
+  })
+
+  it('Tests und Knoten zählen nicht mit', () => {
+    expect(beginnerPhase(path, new Set(['l1', 't1', 'l2']))).toBe(true)
+    expect(beginnerPhase(path, new Set(['l1', 't1', 'l2', 'x9']))).toBe(true)
   })
 })
