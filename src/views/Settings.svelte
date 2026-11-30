@@ -123,6 +123,26 @@
       }}
     />
   </label>
+  <label class="card row">
+    <span class="spacer">
+      <span>Klänge bei Antworten</span>
+      <span class="muted small block"
+        >{app.settings.autoplay
+          ? 'Ein kurzer, leiser Klang bei richtigen und falschen Antworten.'
+          : 'Spielt nur, wenn „Aussprache automatisch abspielen“ an ist.'}</span
+      >
+    </span>
+    <input
+      type="checkbox"
+      class="switch"
+      disabled={!app.settings.autoplay}
+      checked={app.settings.autoplay && app.settings.cueSounds}
+      onchange={async (e) => {
+        app.settings.cueSounds = e.currentTarget.checked
+        await saveSettings()
+      }}
+    />
+  </label>
 
   <p class="section-title">Lernen</p>
   <div class="card stack">

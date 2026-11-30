@@ -1,0 +1,51 @@
+import { afterEach, describe, expect, it, vi } from 'vitest'
+
+const playNotes = vi.fn()
+vi.mock('./audio.svelte', () => ({ playNotes }))
+
+const { answerCue, cuesOn } = await import('./cues')
+const { CUE_MAX, CUE_NOTES, cueLength } = await import('./cue-notes')
+const { hearing } = await import('./hearing.svelte')
+const { app } = await import('./state.svelte')
+
+describe('Klänge für richtig und falsch', () => {
+  afterEach(() => {
+    playNotes.mockClear()
+    app.settings.cueSounds = true
+    app.settings.autoplay = true
+    hearing.paused = false
+  })
+
+  it('sind kürzer als 150 ms, damit die Aussprache danach nicht wartet', () => {
+    expect(cueLength(CUE_NOTES.good)).toBeLessThanOrEqual(CUE_MAX)
+    expect(cueLength(CUE_NOTES.bad)).toBeLessThanOrEqual(CUE_MAX)
+  })
+
+  it('richtig steigt und klingt heller als falsch', () => {
+    const good = CUE_NOTES.good
+    expect(good[good.length - 1].f).toBeGreaterThan(good[0].f)
+    expect(Math.max(...CUE_NOTES.bad.map((n) => n.f))).toBeLessThan(Math.min(...good.map((n) => n.f)))
+  })
+
+  it('spielen den passenden Klang', () => {
+    answerCue(true)
+    answerCue(false)
+    expect(playNotes.mock.calls).toEqual([[CUE_NOTES.good], [CUE_NOTES.bad]])
+  })
+
+  it('still mit eigenem Schalter aus', () => {
+    app.settings.cueSounds = false
+    answerCue(true)
+    expect(playNotes).not.toHaveBeenCalled()
+  })
+
+  it('still, wenn die Aussprache nicht von selbst spielt (Optionen oder „Gerade nicht hören“)', () => {
+    app.settings.autoplay = false
+    expect(cuesOn()).toBe(false)
+    app.settings.autoplay = true
+    hearing.paused = true
+    expect(cuesOn()).toBe(false)
+    answerCue(false)
+    expect(playNotes).not.toHaveBeenCalled()
+  })
+})

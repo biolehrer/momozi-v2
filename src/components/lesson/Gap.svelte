@@ -10,6 +10,7 @@
   import SentenceText from '../SentenceText.svelte'
   import OptionMark from './OptionMark.svelte'
   import { course } from '../../lib/course.svelte'
+  import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
   import type { ExamAnswer } from '../../lib/exam'
   import type { Exercise } from '../../lib/lesson/exercises'
@@ -52,7 +53,7 @@
     }
     if (chosen) return
     chosen = k
-    haptic(k === right ? 'good' : 'bad')
+    answerCue(k === right)
     onresult?.(k === right)
   }
 

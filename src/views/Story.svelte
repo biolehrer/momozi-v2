@@ -41,6 +41,7 @@
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
+  import { answerCue } from '../lib/cues'
   import { haptic } from '../lib/haptics'
   import { autoplayOn, hearing } from '../lib/hearing.svelte'
   import { momoWants, queueMomo } from '../lib/momo/momo.svelte'
@@ -306,7 +307,7 @@
     const t = tasks[current]
     const a = answers[current]
     if (!t || t.type || a.solved || a.wrong.includes(o)) return
-    haptic(o === t.answer ? 'good' : 'bad')
+    answerCue(o === t.answer)
     if (o !== t.answer) a.wrong.push(o)
     else solve()
   }
@@ -316,7 +317,7 @@
     const g = gaps[current]
     const a = answers[current]
     if (!g || a.solved || a.wrongKeys.includes(k)) return
-    haptic(k === g.right ? 'good' : 'bad')
+    answerCue(k === g.right)
     if (k === g.right) return solve()
     if (!a.wrongKeys.length) missedItems.push(wordItem(g.right))
     a.wrongKeys.push(k)

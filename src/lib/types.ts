@@ -63,6 +63,8 @@ export interface Settings {
   textSize: TextSize
   /** kurz vibrieren bei Antworten und beim Antippen von Bausteinen (lib/haptics.ts; nur wo das Gerät es kann) */
   haptics: boolean
+  /** kurzer Klang bei richtigen und falschen Antworten (lib/cues.ts; nur, wenn die Aussprache von selbst spielt) */
+  cueSounds: boolean
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
   /** Testmodus: Momos Hinweise bei jedem Anlass zeigen, nicht nur beim ersten Mal (lib/momo) */
