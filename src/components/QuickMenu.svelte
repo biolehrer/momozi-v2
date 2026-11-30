@@ -4,6 +4,7 @@
   // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tone-colors.ts).
   // Weitere Punkte kommen als eigene Zeile dazu. In Lektionen gibt es „Gerade nicht hören“ (lib/hearing.svelte.ts): Es
   // gilt nur für die laufende Runde, eine kleine Zeile sagt, dass es eher ein Notbehelf ist, und solange es an ist,
+  // (in Gesprächen gilt es nur für das Gespräch und hält das automatische Abspielen der Zeilen an)
   // trägt das Zahnrad einen durchgestrichenen Lautsprecher. Sprechübungen haben bewusst keinen Schalter, nur „Ich kann
   // gerade nicht sprechen“ in der Übung selbst. Im Abschlusstest ist Pinyin vor dem Start für den ganzen Versuch gewählt
   // (fixedPinyin): Statt des Umschalters steht dort nur, was gilt.
@@ -20,13 +21,16 @@
     open = $bindable(false),
     hearingPaused = false,
     onhearing,
+    hearingNote = 'Nur für diese Runde, eher ein Notbehelf.',
     fixedPinyin,
   }: {
     open?: boolean
     /** „Gerade nicht hören“ ist an */
     hearingPaused?: boolean
-    /** nur in Lektionen: schaltet „Gerade nicht hören“ für die laufende Runde */
+    /** in Lektionen und Gesprächen: schaltet „Gerade nicht hören“ für die laufende Runde bzw. das Gespräch */
     onhearing?: (paused: boolean) => void
+    /** kleine Zeile unter „Gerade nicht hören“ */
+    hearingNote?: string
     /** Abschlusstest: Pinyin ist für den Versuch fest gewählt (an oder aus) */
     fixedPinyin?: boolean
   } = $props()
@@ -131,7 +135,7 @@
         <label class="row">
           <span class="row-text">
             <span class="label">Gerade nicht hören</span>
-            <span class="note">Nur für diese Runde, eher ein Notbehelf.</span>
+            <span class="note">{hearingNote}</span>
           </span>
           <input type="checkbox" class="switch" checked={hearingPaused} onchange={(e) => onhearing(e.currentTarget.checked)} />
         </label>
