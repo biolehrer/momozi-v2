@@ -10,7 +10,10 @@
 //   zeichen       erster Zeichen-Knoten im Lernpfad, erste Karte (zwei Seiten): wie Schreiben geht, und dass man
 //                 unter „Zeichen üben“ selbst weiterübt
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut
-// Bei den beiden Zeichen-Hinweisen bleibt nichts scharf, der ganze Hintergrund ist unscharf.
+//   woerterbuch   Suche unter „Zeichen üben“: Schalter „Auch im Wörterbuch suchen“ zum ersten Mal eingeschaltet;
+//                 Treffer aus HanDeDict sind ungeprüft und haben keine Aussprache
+// Bei den Hinweisen unter „Zeichen üben“ (zeichen, zeichenueben, woerterbuch) bleibt nichts scharf, der ganze
+// Hintergrund ist unscharf.
 // pinyin und sprechen kommen immer wieder vor; sie warten, bis Momo sich vorgestellt hat, und lassen den einmaligen
 // Momenten (erste Grammatikkarte, Lena) den Vortritt. Höchstens ein Hinweis auf einmal, in einer Lektionsrunde höchstens
 // einer (Lesson.svelte); er kommt, wenn eine Übung erscheint, nie mitten in einer Antwort.
@@ -24,7 +27,7 @@ import type { Reviewed } from '../content.ts'
 import type { Exercise } from '../lesson/exercises.ts'
 import type { MomoPose } from './figure.ts'
 
-export const MOMO_HINTS = ['grammatik', 'lena', 'lesen', 'pruefung', 'pinyin', 'sprechen', 'zeichen', 'zeichenueben'] as const
+export const MOMO_HINTS = ['grammatik', 'lena', 'lesen', 'pruefung', 'pinyin', 'sprechen', 'zeichen', 'zeichenueben', 'woerterbuch'] as const
 
 export type MomoHintId = (typeof MOMO_HINTS)[number]
 

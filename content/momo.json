@@ -98,6 +98,17 @@
           "text": "Hier übst du die Zeichen aller Lektionen, die du abgeschlossen hast. Jeden Tag kommen ein paar neue dazu, und was du bald vergessen würdest, kommt wieder dran. Du schreibst die Zeichen und übst dazu Pinyin, Töne und Bedeutung. Unter „Decks“ übst du auf Wunsch auch HSK-Listen oder eigene Decks."
         }
       ]
+    },
+    {
+      "id": "woerterbuch",
+      "where": "Unter „Zeichen üben“ in der Suche (Lupe), wenn man den Schalter „Auch im Wörterbuch suchen“ zum ersten Mal einschaltet. Nichts bleibt scharf; eine offene Bildschirmtastatur geht dafür zu.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Wörter aus dem Wörterbuch",
+          "text": "Jetzt suchst du auch im freien Wörterbuch HanDeDict. Seine Treffer stehen mit „ungeprüft“ unter den geprüften Wörtern: Bedeutung und Pinyin hat dort niemand von Hand geprüft, im Zweifel lieber gegenprüfen. Eine Aussprache gibt es für sie nicht, darum fehlt der Lautsprecher. Schreiben üben kannst du sie trotzdem in einem eigenen Deck. Die HSK-Wörter und die Zusatzwörter aus den Lektionen sind geprüft und vertont."
+        }
+      ]
     }
   ]
 }
