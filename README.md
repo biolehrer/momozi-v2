@@ -22,6 +22,8 @@ npm run build          # fertige App in dist/
 npm run import-words   # Wortdaten aus Momozì übernehmen (siehe unten)
 ```
 
+Die Schriftgröße lässt sich in den Optionen in fünf Stufen einstellen (`src/lib/text-size.ts`, Regler mit Vorschau in `src/components/TextSizeSetting.svelte`). Die App setzt dafür die Schrift des Wurzelelements; alles in rem und em wächst mit, Flächen und Abstände in px bleiben. Neue Stile geben Schriftgrößen deshalb in rem an, px nur für Symbole und Zeichen in festen Flächen. Wo es bei großer Schrift eng wird (Kopfzeilen, Knöpfe nebeneinander), hilft `min(…rem, …px)` oder das Merkmal `data-large-text` am Wurzelelement (Stufen über dem Standard).
+
 ## Prüfungen
 
 Jeder Pull Request durchläuft `npm run verify` im CI (`.github/workflows/pruefungen.yml`); veröffentlicht wird nur, was die Prüfungen besteht. Die Inhaltsprüfung (`scripts/check-content.ts`, Regeln in `scripts/content/rules.ts`, `scripts/content/course-rules.ts`, `scripts/content/tone-rules.ts` und `scripts/content/pinyin-rules.ts`) kontrolliert die Wortdaten (Pinyin passt zu den Zeichen, Bedeutungen vollständig, keine Doppelten, Prüfvermerke gesetzt) und die Lerninhalte (gesprochenes Pinyin, nur bekannte Wörter, alles genau einmal eingeführt, Prüfvermerke). Jede Datei unter `public/data/` und `content/` braucht eine Prüfung. Weil das Repo öffentlich ist, sucht die Datenschutzprüfung (`scripts/check-privacy.ts`, Regeln in `scripts/privacy/rules.ts`) in allen Dateien nach Mustern, die nicht hineingehören: E-Mail-Adressen, Links zu privaten Seiten, Pfade auf persönlichen Rechnern, Zugangsschlüssel. Für Claude Code laufen dieselben Prüfungen als Hooks (`.claude/settings.json`), Arbeitsregeln stehen in `CLAUDE.md`.

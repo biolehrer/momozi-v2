@@ -307,8 +307,9 @@ body {
   overscroll-behavior: none;
 }
 
+/* Grundschrift 17 px in rem, damit sie mit der Schriftgröße aus den Optionen wächst (lib/text-size.ts) */
 body {
-  font: 17px/1.45 var(--font);
+  font: 1.0625rem/1.45 var(--font);
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: transparent;
   min-height: 100dvh;
@@ -504,6 +505,16 @@ h2 {
 .dock .btn {
   padding: 0 12px;
   white-space: nowrap;
+}
+
+/* größere Schrift (Optionen): Beschriftungen nebeneinanderstehender Knöpfe brechen um, statt über den Knopf zu laufen
+   („Weiter mit Teil 2“ am schmalen Handy) */
+:root[data-large-text] .dock .btn {
+  padding-block: 6px;
+  line-height: 1.2;
+  white-space: normal;
+  -webkit-hyphens: auto;
+  hyphens: auto;
 }
 
 /* ---------- Tasten ---------- */
@@ -1099,10 +1110,14 @@ kbd.key,
   text-align: center;
   gap: 2px;
   min-height: 96px;
+  /* Bezugsbreite für die Größe der Zeichen (cqi, siehe .opt-hz) */
+  container-type: inline-size;
 }
 .option .opt-hz {
   font-family: var(--font-zh);
-  font-size: 2.1rem;
+  /* höchstens so groß, dass drei Zeichen in eine Zeile der Kachel passen: Bei großer Schrift (Optionen) bräche 没关系 am
+     Handy sonst um */
+  font-size: min(2.1rem, 31cqi);
   line-height: 1.15;
 }
 .option .opt-py {

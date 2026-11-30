@@ -117,13 +117,15 @@
     background: var(--bg);
     padding-top: var(--safe-top);
   }
-  /* Reiter in der Mitte, links Zurück, rechts Lupe und Zahnrad: zwei gleich breite Seiten halten sie mittig */
+  /* Reiter in der Mitte, links Zurück, rechts Lupe und Zahnrad: zwei gleich breite Seiten halten sie mittig. Wird es
+     eng (große Schrift am schmalen Handy), behält jede Seite mindestens den Platz ihrer Knöpfe, statt dass die Reiter
+     darüberlaufen */
   .inner {
     max-width: var(--col);
     margin: 0 auto;
     min-height: var(--header-h);
     display: grid;
-    grid-template-columns: 1fr auto 1fr;
+    grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
     align-items: center;
     gap: 2px;
     padding: 4px;
@@ -151,7 +153,8 @@
     border-radius: 12px;
     background: transparent;
     color: var(--muted);
-    font-size: 1.12rem;
+    /* wächst mit der Schriftgröße (Optionen) nur bis 21 px, damit beide Reiter neben die Knöpfe passen */
+    font-size: min(1.12rem, 21px);
     font-weight: 600;
     cursor: pointer;
     touch-action: manipulation;

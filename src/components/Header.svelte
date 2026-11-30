@@ -51,6 +51,11 @@
   .title.with-back {
     font-size: 1.2rem;
   }
+  /* mit Knöpfen rechts (Lernen: HSK, Serie, XP) wächst der Titel mit der Schriftgröße (Optionen) nur bis 25 px, damit er
+     am Handy neben ihnen ganz bleibt */
+  .inner:has(.actions) .title:not(.with-back) {
+    font-size: min(1.35rem, 25px);
+  }
   .inner:has(.icon-btn:first-child) {
     padding-left: 4px;
   }
