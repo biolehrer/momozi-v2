@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { buildPath, type GrammarPoint, type Lesson, type LessonFile, type ReadingText, type Sentence } from '../content'
 import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
-import { itemsOf, type Exercise } from './exercises'
+import { isListening, itemsOf, type Exercise } from './exercises'
 import { planForExam, planForLesson, planForPlacement, planForReview, planForTraining, splitItems, type CourseIndex } from './setup'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
@@ -344,5 +344,18 @@ describe('Abschlusstest', () => {
   it('gleicher Startwert, gleicher Test; Stufe ohne Lektionen: nichts', () => {
     expect(planForExam(c, 1, texts, undefined, audio, 5)).toEqual(planForExam(c, 1, texts, undefined, audio, 5))
     expect(planForExam(c, 2, texts, undefined, audio, 5)).toEqual({ tasks: [] })
+  })
+
+  it('„Gerade nicht hören“ gibt es nur in Runden der Lektionsseite, nicht im Abschlusstest', () => {
+    const rounds: Exercise[][] = [
+      planForLesson(c, 1, [], NOW, audio, 3),
+      planForTraining(c, c.path.slice(0, 2), audio, 3),
+      planForReview(c, 2, [], NOW, audio, 3),
+    ]
+    for (const plan of rounds) for (const e of plan) expect('silent' in e && !!e.silent).toBe(isListening(e))
+    expect(rounds[0].some(isListening)).toBe(true)
+    const { tasks } = planForExam(c, 1, texts, undefined, audio, 1)
+    expect(tasks.some((t) => t.part !== 'lesetext' && isListening(t.ex))).toBe(true)
+    expect(tasks.some((t) => t.part !== 'lesetext' && 'silent' in t.ex)).toBe(false)
   })
 })

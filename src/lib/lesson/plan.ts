@@ -32,7 +32,7 @@ import { BUILD_WORDS_MIN, newWordsOf, sentencesByGrammar, type Drill, type Gramm
 import { shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import { buildTiles, canSplit, sameMeaning, translationOptions, wordOptions, type CourseSentences } from './distractors.ts'
-import type { Exercise, ExerciseKind } from './exercises.ts'
+import { isListening, type Exercise, type ExerciseKind } from './exercises.ts'
 
 export interface PlanContext {
   word: (key: string) => Word | undefined
@@ -192,6 +192,51 @@ function sentenceExercise(s: Sentence, i: number, ctx: PlanContext): Exercise {
 }
 
 const WORD_MODES = ['zh-de', 'audio-zh', 'de-zh'] as const
+
+/** Form einer Übung zu einem Wort oder Satz (Wort und Abfrageart, Satz und R/H/B/D), um doppelte zu erkennen */
+function formKey(e: Exercise): string | undefined {
+  switch (e.kind) {
+    case 'word-choice':
+      return `w:${e.key}:${e.mode}`
+    case 'translate':
+      return `s:${e.id}:${e.prompt === 'zh' ? 'R' : 'H'}`
+    case 'build':
+      return `s:${e.id}:${e.prompt === 'de' ? 'B' : 'D'}`
+    default:
+      return undefined
+  }
+}
+
+/** Stille Formen für eine Hörübung, die erste bevorzugt; erzeugt wird erst die gewählte */
+function silentForms(e: Exercise, ctx: PlanContext): { key: string; make: () => Exercise }[] {
+  if (!isListening(e)) return []
+  if (e.kind === 'word-choice') {
+    return (['de-zh', 'zh-de'] as const).map((m) => ({ key: `w:${e.key}:${m}`, make: () => wordChoice(e.key, m, ctx) }))
+  }
+  const s = e.kind === 'translate' || e.kind === 'build' ? ctx.sentence(e.id) : undefined
+  if (!s) return []
+  const forms: Form[] = e.kind === 'translate' ? ['R', 'B'] : ['B', 'R']
+  return forms.filter((f) => f === 'R' || canBuild(s)).map((f) => ({ key: `s:${s.id}:${f}`, make: () => sentenceForm(s, f, ctx) }))
+}
+
+/**
+ * „Gerade nicht hören“ (Zahnrad in der Lektion, gilt nur für die laufende Runde): Jede Hörübung der Runde bekommt ihre
+ * stille Fassung mit demselben Wort oder Satz (`silent`); die zeigt die Lektion an ihrer Stelle, solange der Schalter
+ * an ist, und die Runde bleibt so lang, wie sie ist. Gewählt wird eine Form, die die Runde für dieses Wort oder diesen
+ * Satz noch nicht hat, damit nicht dieselbe Übung zweimal kommt: Zeichen zum Gehörten → zur Bedeutung, sonst Bedeutung
+ * zum Zeichen; Übersetzung zum Gehörten → zum gelesenen Satz, sonst nach der Übersetzung bauen; nach dem Gehörten bauen
+ * → nach der Übersetzung, sonst übersetzen. Ist keine Form mehr frei, bleibt es bei der ersten.
+ */
+export function withSilent(plan: readonly Exercise[], ctx: PlanContext): Exercise[] {
+  const used = new Set(plan.map(formKey).filter((k) => k !== undefined))
+  return plan.map((e) => {
+    const forms = silentForms(e, ctx)
+    if (!forms.length) return e
+    const form = forms.find((f) => !used.has(f.key)) ?? forms[0]
+    used.add(form.key)
+    return { ...e, silent: form.make() }
+  })
+}
 
 /**
  * Übungsblock mischen, ohne dass derselbe Satz oder dieselbe Übungsart direkt hintereinander kommt (soweit möglich;

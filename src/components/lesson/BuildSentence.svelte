@@ -13,12 +13,12 @@
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey, playSentence } from '../../lib/audio.svelte'
+  import { autoplayOn, tapSounds } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import type { ExamAnswer } from '../../lib/exam'
   import { addressCheck, answerLayout, checkBuild, differingParts, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
-  import { app } from '../../lib/state.svelte'
 
   type Build = Extract<Exercise, { kind: 'build' }>
   let {
@@ -46,7 +46,7 @@
   const layout = $derived(answerLayout(s.zh, chosen.map((id) => tiles[id].w.s)))
 
   onMount(() => {
-    if (ex.prompt === 'audio' && app.settings.autoplay) playSentence(s)
+    if (ex.prompt === 'audio' && autoplayOn()) playSentence(s)
   })
 
   function tap(id: number) {
@@ -54,7 +54,7 @@
     if (chosen.includes(id)) chosen = chosen.filter((x) => x !== id)
     else {
       chosen = [...chosen, id]
-      playKey(tiles[id].key)
+      if (tapSounds()) playKey(tiles[id].key)
     }
     picked()
   }

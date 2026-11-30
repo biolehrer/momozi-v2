@@ -7,12 +7,12 @@
   import SentenceText from '../SentenceText.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, canPlaySentence, playSentence } from '../../lib/audio.svelte'
+  import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import type { ExamAnswer } from '../../lib/exam'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { canBuild } from '../../lib/lesson/plan'
   import type { PinyinShow } from '../../lib/pinyin-mode'
-  import { app } from '../../lib/state.svelte'
 
   type Translate = Extract<Exercise, { kind: 'translate' }>
   let {
@@ -29,7 +29,7 @@
   const solved = $derived(!!chosen && !onpick)
 
   onMount(() => {
-    if (app.settings.autoplay && !(onpick && ex.prompt === 'zh')) playSentence(s)
+    if (autoplayOn() && !(onpick && ex.prompt === 'zh')) playSentence(s)
   })
 
   function choose(id: string) {

@@ -1,27 +1,38 @@
 // Übungsarten einer Lektion. Die App erzeugt sie aus den Lerninhalten (lib/lesson/plan.ts); jede Übung nennt nur
-// Schlüssel und IDs, die Anzeige holt sich die Daten selbst.
+// Schlüssel und IDs, die Anzeige holt sich die Daten selbst. Hörübungen tragen ihre stille Fassung mit (`silent`, siehe
+// withSilent in plan.ts): Die zeigt die Lektion an ihrer Stelle, solange „Gerade nicht hören“ an ist.
 import { sentenceItem, wordItem, type ItemId } from '../memory.ts'
 
 export type Exercise =
   /** neues Wort vorstellen (keine Abfrage) */
   | { kind: 'word-intro'; key: string }
   /** Wort abfragen: Bedeutung zum Zeichen, Zeichen zur Bedeutung oder Zeichen zum Gehörten */
-  | { kind: 'word-choice'; key: string; mode: 'zh-de' | 'de-zh' | 'audio-zh'; options: string[] }
+  | { kind: 'word-choice'; key: string; mode: 'zh-de' | 'de-zh' | 'audio-zh'; options: string[]; silent?: Exercise }
   /** Paare finden: Zeichen und Bedeutung zuordnen */
   | { kind: 'pairs'; keys: string[] }
   /** Grammatikpunkt erklären (keine Abfrage) */
   /** Grammatik erklären; `example`: der eine Beispielsatz auf der Karte (die übrigen Lernsätze werden danach gebaut) */
   | { kind: 'grammar'; id: string; example?: string }
   /** Satz aus Wort-Bausteinen bauen (mit Ablenkern) – nach der deutschen Übersetzung oder nach dem Gehörten */
-  | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[] }
+  | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[]; silent?: Exercise }
   /** deutsche Übersetzung wählen – zum chinesischen Satz oder zum Gehörten */
-  | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[] }
+  | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[]; silent?: Exercise }
   /** Lücke füllen (feste Ablenker aus den Lerninhalten) */
   | { kind: 'gap'; id: string; gap: number; options: string[] }
   /** Wort nachsprechen (lib/lesson/speak.ts): überspringbar, ohne Wertung und ohne Eintrag in die Lernkartei */
   | { kind: 'speak'; key: string }
 
 export type ExerciseKind = Exercise['kind']
+
+/** Hörübung: Wort zum Gehörten wählen, Übersetzung zum Gehörten wählen, Satz nach dem Gehörten bauen */
+export function isListening(e: Exercise): boolean {
+  return (e.kind === 'word-choice' && e.mode === 'audio-zh') || ((e.kind === 'translate' || e.kind === 'build') && e.prompt === 'audio')
+}
+
+/** Was die Lektion zeigt: bei „Gerade nicht hören“ statt einer Hörübung ihre stille Fassung, sonst die Übung selbst */
+export function shownExercise(e: Exercise, hearingPaused: boolean): Exercise {
+  return (hearingPaused && 'silent' in e && e.silent) || e
+}
 
 /** Übungen ohne Abfrage: nur Vorstellen und Erklären */
 export function isIntro(e: Exercise): boolean {

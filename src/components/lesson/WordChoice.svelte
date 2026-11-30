@@ -11,12 +11,12 @@
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
+  import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import type { ExamAnswer } from '../../lib/exam'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { Peek } from '../../lib/peek.svelte'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
-  import { app } from '../../lib/state.svelte'
 
   type WordChoice = Extract<Exercise, { kind: 'word-choice' }>
   let {
@@ -38,7 +38,7 @@
   onDestroy(() => peek.clear())
 
   onMount(() => {
-    if (ex.mode !== 'de-zh' && app.settings.autoplay) playKey(ex.key)
+    if (ex.mode !== 'de-zh' && autoplayOn()) playKey(ex.key)
   })
 
   function choose(k: string) {

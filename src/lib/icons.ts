@@ -30,6 +30,8 @@ export const ICONS = {
   clipboard:
     'M9 3.5h6v3H9zM8 5H6.5A1.5 1.5 0 0 0 5 6.5v13A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-13A1.5 1.5 0 0 0 17.5 5H16M8.5 11.5h7M8.5 15.5h5',
   speaker: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5ZM15.5 9a4.5 4.5 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11',
+  // Lautsprecher durchgestrichen: „Gerade nicht hören“ ist an (Zahnrad in der Lektion)
+  speakerOff: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5ZM16 9.5l5 5M21 9.5l-5 5',
   undo: 'M9 14 4.5 9.5 9 5M4.5 9.5H15a5 5 0 0 1 0 10h-3',
   flag: 'M6 21V4M6 4.5h11.5l-2.5 4.25 2.5 4.25H6',
   // Doktorhut (Tab „Üben“): Brett als Raute, Kappe mit runder Unterkante, Quaste an der rechten Ecke
