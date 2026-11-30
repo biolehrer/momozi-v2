@@ -16,6 +16,8 @@
   import { go, route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
   import Characters from './views/Characters.svelte'
+  import ClipExample from './views/clips/ClipExample.svelte'
+  import ClipsHome from './views/clips/ClipsHome.svelte'
   import Exam from './views/Exam.svelte'
   import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
@@ -39,8 +41,8 @@
   const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
   /**
    * Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch, Hörübung Töne, eine Etappe
-   * unter „Pinyin üben“ und unter „Zeichen üben“ Übungsrunde (auch die eines Zeichen-Knotens im Pfad) und freies
-   * Zeichnen: Vollbild ohne Tab-Leiste
+   * unter „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines Zeichen-Knotens im Pfad) und freies
+   * Zeichnen, ein Clip mit echten Sprechern: Vollbild ohne Tab-Leiste
    */
   const focus = $derived(
     [
@@ -55,6 +57,7 @@
       '/zeichen/ueben',
       '/zeichen/pfad',
       '/zeichen/frei',
+      '/clips/beispiel',
     ].includes(route.path),
   )
   const zeichenArea = $derived(route.path === '/zeichen' || route.path.startsWith('/zeichen/'))
@@ -119,6 +122,8 @@
         <Story />
       {:else if route.path === '/pruefung'}
         <Exam />
+      {:else if route.path === '/clips/beispiel'}
+        <ClipExample />
       {:else if zeichenArea}
         {#await loadZeichen() then m}
           <m.default />
@@ -137,6 +142,9 @@
         <Characters />
       {:else if route.path === '/pinyin' || route.path === '/pinyin/tabelle'}
         <PinyinArea />
+      {:else if route.path === '/clips'}
+        <!-- echtes Material: Clips mit echten Sprechern (Gerüst, lib/clips.ts) -->
+        <ClipsHome />
       {:else if route.path === '/einstellungen'}
         <Settings />
       {:else if route.path === '/lizenzen'}
