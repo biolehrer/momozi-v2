@@ -7,7 +7,7 @@ import { loadWordList } from '../data'
 import { learnedNow } from '../streak.svelte'
 import { wordKey, type Word } from '../types'
 import { flaggedWords, isHidden } from './marks.svelte'
-import { cardId, dayString, overviewOf, planSession, typesFor, type Overview } from './plan'
+import { cardId, dailyCounts, dayString, overviewOf, planSession, typesFor, type DayCount, type Overview } from './plan'
 import { writeWeight, type SketchGroup } from './sketch'
 import { current, FLAGGED, hskSets, lessonWords, LESSONS, practiceDecks, wordsOfDecks, zeichen } from './state.svelte'
 import { INTRO_META, SESSION_META, type CardRecord, type QuizType, type Session } from './types'
@@ -83,6 +83,22 @@ export async function resumableSession(): Promise<Session | undefined> {
   const s = await getMeta<Session>(SESSION_META)
   if (s && s.date === dayString() && s.index < s.items.length) return s
   return undefined
+}
+
+/**
+ * Antworten je Tag über die letzten Tage (alle Decks). Liest das Protokoll von hinten (der Schlüssel wächst mit der Zeit)
+ * und hört auf, sobald der Zeitraum vorbei ist.
+ */
+export async function recentActivity(days = 7, now = Date.now()): Promise<DayCount[]> {
+  const d = new Date(now)
+  const start = new Date(d.getFullYear(), d.getMonth(), d.getDate() - (days - 1)).getTime()
+  const times: number[] = []
+  let cursor = await (await db()).transaction('cardLog').store.openCursor(null, 'prev')
+  while (cursor && cursor.value.at >= start) {
+    times.push(cursor.value.at)
+    cursor = await cursor.continue()
+  }
+  return dailyCounts(times, now, days)
 }
 
 /** Alles, was nötig ist, um eine Bewertung zurückzunehmen („Rückgängig“) */

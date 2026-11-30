@@ -11,6 +11,12 @@ export function cardId(key: string, type: QuizType): string {
   return `${key}#${type}`
 }
 
+/** Ab so vielen Tagen Stabilität (FSRS: Abstand, nach dem man die Karte noch zu 90 % weiß) gilt eine Karte als sicher */
+export const SECURE_DAYS = 21
+
+/** so viele der neuen Wörter von heute zeigt der Überblick („Als Nächstes“) */
+export const NEXT_SHOWN = 8
+
 /** Tag als „JJJJ-MM-TT“ in Gerätezeit (Tageszähler für neue Wörter, offene Runde von heute) */
 export function dayString(d = new Date()): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
@@ -81,7 +87,16 @@ export interface Overview {
   newToday: number
   /** schon eingeführte Wörter */
   learned: number
+  /** davon sicher: jede Abfrageart in der Wiederholung mit mindestens SECURE_DAYS Tagen Stabilität */
+  secure: number
   total: number
+  /** die ersten der neuen Wörter von heute, in der Reihenfolge, in der sie kommen (höchstens NEXT_SHOWN) */
+  next: Word[]
+}
+
+/** Sicher gelernt: Für jede eingeschaltete Abfrageart gibt es eine Karte, und keine wackelt mehr */
+function isSecure(cards: readonly (CardRecord | undefined)[]): boolean {
+  return cards.length > 0 && cards.every((c) => !!c && c.fsrs.state === State.Review && c.fsrs.stability >= SECURE_DAYS)
 }
 
 /** Fällige Karten und neue Wörter; ausgeblendete Wörter sind vorher herausgefiltert */
@@ -89,6 +104,7 @@ function collect(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>,
   const end = endOfDay(o.now)
   const due: DueCard[] = []
   const fresh: Word[] = []
+  let secure = 0
   for (const w of words) {
     const k = wordKey(w)
     const types = typesFor(w, o.enabled)
@@ -97,6 +113,7 @@ function collect(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>,
       fresh.push(w)
       continue
     }
+    if (isSecure(existing)) secure++
     types.forEach((type, i) => {
       const c = existing[i]
       if (o.everything || isDue(c, o.now, end)) {
@@ -104,17 +121,20 @@ function collect(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>,
       }
     })
   }
-  return { due, fresh }
+  return { due, fresh, secure }
 }
 
 /** Überblick: fällige Karten, neue Wörter für heute, gelernte Wörter */
 export function overviewOf(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>, o: PlanOptions): Overview {
-  const { due, fresh } = collect(words, cards, o)
+  const { due, fresh, secure } = collect(words, cards, o)
+  const newToday = Math.max(0, Math.min(fresh.length, o.newLimit))
   return {
     due: due.length,
-    newToday: Math.max(0, Math.min(fresh.length, o.newLimit)),
+    newToday,
     learned: words.length - fresh.length,
+    secure,
     total: words.length,
+    next: fresh.slice(0, Math.min(newToday, NEXT_SHOWN)),
   }
 }
 
@@ -132,4 +152,31 @@ export function planSession(
     fresh.slice(0, limit).map((word) => ({ word, types: typesFor(word, o.enabled) })),
     rand,
   )
+}
+
+const WEEKDAYS = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa']
+
+export interface DayCount {
+  /** „JJJJ-MM-TT“ */
+  day: string
+  /** Mo, Di, … */
+  weekday: string
+  count: number
+}
+
+/** Antworten je Tag (Gerätezeit) über die letzten `days` Tage bis heute, ältester zuerst; ältere Zeiten zählen nicht */
+export function dailyCounts(times: Iterable<number>, now: number, days = 7): DayCount[] {
+  const today = new Date(now)
+  const out: DayCount[] = []
+  const index = new Map<string, number>()
+  for (let i = days - 1; i >= 0; i--) {
+    const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() - i)
+    index.set(dayString(d), out.length)
+    out.push({ day: dayString(d), weekday: WEEKDAYS[d.getDay()], count: 0 })
+  }
+  for (const t of times) {
+    const i = index.get(dayString(new Date(t)))
+    if (i !== undefined) out[i].count++
+  }
+  return out
 }

@@ -2,7 +2,7 @@ import { createEmptyCard, fsrs, Rating, State } from 'ts-fsrs'
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import { wordKey, type Word } from '../types'
-import { cardId, isDue, overviewOf, planSession, toneQuizPossible, typesFor, uniteWords } from './plan'
+import { cardId, dailyCounts, isDue, NEXT_SHOWN, overviewOf, planSession, SECURE_DAYS, toneQuizPossible, typesFor, uniteWords } from './plan'
 import type { CardRecord, QuizType } from './types'
 
 const ALL: Record<QuizType, boolean> = { write: true, pinyin: true, tone: true, meaning: true }
@@ -81,9 +81,38 @@ describe('Überblick und Übungsrunde', () => {
 
   it('zählt fällige Karten, neue Wörter und gelernte Wörter', () => {
     const ov = overviewOf(words, cards, { enabled: ALL, newLimit: 1, now: NOW })
-    expect(ov).toEqual({ due: 1, newToday: 1, learned: 1, total: 3 })
+    expect(ov).toEqual({ due: 1, newToday: 1, learned: 1, secure: 0, total: 3, next: [hao] })
     expect(overviewOf(words, cards, { enabled: ALL, newLimit: 0, now: NOW }).newToday).toBe(0)
     expect(overviewOf(words, cards, { enabled: ALL, newLimit: Infinity, now: NOW }).newToday).toBe(2)
+  })
+
+  it('zeigt als Nächstes die neuen Wörter von heute in ihrer Reihenfolge, höchstens NEXT_SHOWN', () => {
+    expect(overviewOf(words, cards, { enabled: ALL, newLimit: 2, now: NOW }).next).toEqual([hao, nihao])
+    expect(overviewOf(words, cards, { enabled: ALL, newLimit: 0, now: NOW }).next).toEqual([])
+    const many = Array.from({ length: 20 }, (_, i): Word => ({ s: String.fromCodePoint(0x4e00 + i), n: 'yi1', m: String(i) }))
+    expect(overviewOf(many, cards, { enabled: ALL, newLimit: Infinity, now: NOW }).next).toHaveLength(NEXT_SHOWN)
+  })
+
+  it('zählt ein Wort als sicher, wenn jede eingeschaltete Abfrageart stabil in der Wiederholung ist', () => {
+    const stable = (w: Word, t: QuizType, stability: number, state: State = State.Review): CardRecord => {
+      const c = record(w, t, NOW + 30 * DAY, state)
+      return { ...c, fsrs: { ...c.fsrs, stability } }
+    }
+    const all = (stability: number, skip?: QuizType, state?: State) =>
+      new Map(
+        (['write', 'pinyin', 'tone', 'meaning'] as QuizType[])
+          .filter((t) => t !== skip)
+          .map((t) => [cardId(wordKey(hao), t), stable(hao, t, t === 'tone' ? stability : SECURE_DAYS + 5, state)]),
+      )
+    const secure = (m: Map<string, CardRecord>, enabled = ALL) => overviewOf([hao], m, { enabled, newLimit: 0, now: NOW }).secure
+    expect(secure(all(SECURE_DAYS))).toBe(1)
+    expect(secure(all(SECURE_DAYS - 1))).toBe(0)
+    // eine Abfrageart ohne Karte (etwa später eingeschaltet): noch nicht sicher
+    expect(secure(all(SECURE_DAYS, 'pinyin'))).toBe(0)
+    // ausgeschaltet zählt sie nicht
+    expect(secure(all(SECURE_DAYS, 'pinyin'), { ...ALL, pinyin: false })).toBe(1)
+    // vergessen und neu gelernt: wackelt wieder
+    expect(secure(all(SECURE_DAYS + 10, undefined, State.Relearning))).toBe(0)
   })
 
   it('„Markiert“ übt alle Karten, auch nicht fällige', () => {
@@ -102,5 +131,25 @@ describe('Überblick und Übungsrunde', () => {
   it('Karten ausgeschalteter Abfragearten kommen nicht dran', () => {
     const items = planSession([ni], cards, { enabled: { ...ALL, write: false }, newLimit: 0, now: NOW })
     expect(items).toEqual([])
+  })
+})
+
+describe('dailyCounts', () => {
+  // Montag, 30.11.2026, 9 Uhr in Gerätezeit (die Tage zählen in Gerätezeit, die Zeitzone der Tests ist beliebig)
+  const MONDAY = new Date(2026, 10, 30, 9).getTime()
+
+  it('zählt Antworten je Tag der letzten Woche, ältester Tag zuerst, mit Wochentag', () => {
+    const at = (daysAgo: number, hour: number) => {
+      return new Date(2026, 10, 30 - daysAgo, hour).getTime()
+    }
+    const days = dailyCounts([at(0, 8), at(0, 23), at(1, 0), at(6, 12), at(7, 23), MONDAY + DAY], MONDAY)
+    expect(days).toHaveLength(7)
+    expect(days.map((d) => d.count)).toEqual([1, 0, 0, 0, 0, 1, 2])
+    expect(days.map((d) => d.weekday)).toEqual(['Di', 'Mi', 'Do', 'Fr', 'Sa', 'So', 'Mo'])
+    expect(days[6].day).toBe('2026-11-30')
+  })
+
+  it('kennt die Zahl der Tage', () => {
+    expect(dailyCounts([], MONDAY, 3).map((d) => d.day)).toEqual(['2026-11-28', '2026-11-29', '2026-11-30'])
   })
 })

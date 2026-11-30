@@ -31,9 +31,11 @@
 
 <header class="header">
   <div class="inner">
-    <button class="icon-btn" onclick={() => back('/ueben')} aria-label="Zurück zu Üben">
-      <Icon name="back" />
-    </button>
+    <div class="side">
+      <button class="icon-btn" onclick={() => back('/ueben')} aria-label="Zurück zu Üben">
+        <Icon name="back" />
+      </button>
+    </div>
     <nav class="tabs" aria-label="Zeichen üben">
       {#each TABS as t, i (t.path)}
         {#if i > 0}<span class="sep" aria-hidden="true"></span>{/if}
@@ -45,19 +47,21 @@
         >
       {/each}
     </nav>
-    <button
-      class="icon-btn search"
-      class:current={route.path === SEARCH}
-      aria-label="Suche"
-      title="Wörter suchen"
-      aria-current={route.path === SEARCH ? 'page' : undefined}
-      onclick={() => open(SEARCH)}
-    >
-      <Icon name="search" />
-    </button>
-    <button class="icon-btn" aria-label="Einstellungen für Zeichen üben" onclick={() => (settings = true)}>
-      <Icon name="gear" />
-    </button>
+    <div class="side end">
+      <button
+        class="icon-btn search"
+        class:current={route.path === SEARCH}
+        aria-label="Suche"
+        title="Wörter suchen"
+        aria-current={route.path === SEARCH ? 'page' : undefined}
+        onclick={() => open(SEARCH)}
+      >
+        <Icon name="search" />
+      </button>
+      <button class="icon-btn" aria-label="Einstellungen für Zeichen üben" onclick={() => (settings = true)}>
+        <Icon name="gear" />
+      </button>
+    </div>
   </div>
 </header>
 
@@ -109,22 +113,31 @@
     background: var(--bg);
     padding-top: var(--safe-top);
   }
+  /* Reiter in der Mitte, links Zurück, rechts Lupe und Zahnrad: zwei gleich breite Seiten halten sie mittig */
   .inner {
     max-width: var(--col);
     margin: 0 auto;
     min-height: var(--header-h);
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 2px;
+    padding: 4px;
+  }
+  .side {
     display: flex;
     align-items: center;
     gap: 2px;
-    padding: 4px 4px 4px 4px;
+    min-width: 0;
+  }
+  .side.end {
+    justify-content: flex-end;
   }
   .tabs {
-    flex: 1;
     min-width: 0;
     display: flex;
     align-items: center;
-    overflow-x: auto;
-    scrollbar-width: none;
+    justify-content: center;
   }
   .tab {
     flex-shrink: 0;
