@@ -47,11 +47,14 @@ export function sandhiNote(key: string, i: number, s: SyllableVerdict): string {
 
 /**
  * Kurzfassung für Sprechübungen in Lektionen: eine Zeile zum Ton der ersten Silbe, ohne Erklärung (die Grafik zeigt,
- * wie der Ton laufen soll). Einen anderen Ton nennt sie nur, wenn die Messung eindeutig ist. null: Ton passt.
+ * wie der Ton laufen soll). Sie nennt immer den Ton, nach dem es am ehesten klang (der Nutzer will das wissen, auch wenn
+ * die Messung nicht eindeutig ist; die Grafik zeigt die Kurve dazu). Bei Zweisilbern steht das Zeichen der ersten Silbe
+ * dabei (`first`), weil nur sie zählt. null: Ton passt.
  */
-export function toneLine(s: SyllableVerdict | undefined): string | null {
+export function toneLine(s: SyllableVerdict | undefined, first?: string): string | null {
   if (!s || s.ok !== false) return null
-  return s.clear && s.heard ? `Ton falsch, eher wie der ${s.heard}. Ton` : 'Ton falsch'
+  const head = first ? `Ton von ${first} falsch` : 'Ton falsch'
+  return s.heard && s.heard !== s.target ? `${head}, eher wie der ${s.heard}.\u00a0Ton` : head
 }
 
 /** Kurzfassung zum Laut für Sprechübungen in Lektionen (eine Zeile). null: Laut passt oder wurde nicht geprüft. */
@@ -61,11 +64,18 @@ export function soundLine(check: Pick<WordCheck, 'sound' | 'aspiration'>): strin
   return null
 }
 
-/** Rückmeldung für Sprechübungen in Lektionen: je Befund eine kurze Zeile (Ton, Laut), leer, wenn alles passt */
-export function lessonLines(check: WordCheck): string[] {
+/**
+ * Rückmeldung für Sprechübungen in Lektionen: je Befund eine kurze Zeile (Ton, Laut), leer, wenn alles passt. `word`:
+ * die Zeichen des Worts (bei Zweisilbern nennt die Tonzeile das erste). Im Grenzfall (Ton und Laut beide knapp,
+ * `borderline`) sagen beide Zeilen, wohin es eher ging.
+ */
+export function lessonLines(check: WordCheck, word = ''): string[] {
   if (check.status !== 'ok') return []
-  const lines = [toneLine(check.syllables[0]), soundLine(check)].filter((l): l is string => !!l)
-  return lines.length || !borderline(check) ? lines : ['Ton und Laut unklar']
+  const s = check.syllables[0]
+  const first = check.syllables.length > 1 ? [...word][0] : undefined
+  const lines = [toneLine(s, first), soundLine(check)].filter((l): l is string => !!l)
+  if (lines.length || !borderline(check)) return lines
+  return [s?.heard && s.heard !== s.target ? `Ton unklar, eher wie der ${s.heard}.\u00a0Ton` : 'Ton nicht deutlich', 'Laut klang eher anders']
 }
 
 /** unbehauchter Partner je behauchtem Anlaut */
