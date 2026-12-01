@@ -17,8 +17,9 @@
   // seiner Art, Lektionen alle dasselbe (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den
   // Knoten zeigt, wie viele geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
   // Der nächste Knoten atmet (ein Lichthof wird langsam größer und kleiner), gesperrte tragen unten rechts ein kleines
-  // Schloss, geschaffte Lektionen oben rechts einen kleinen Stempel 好 im Siegelrot, je Lektion etwas anders gedreht und
-  // versetzt (lib/stamp.ts). Bei „Bewegung reduzieren“ steht der Lichthof still.
+  // Schloss. Einen kleinen Stempel 好 im Siegelrot oben rechts gibt es sparsam, nur am bestandenen Test einer Einheit und
+  // am Abschlusstest, je Knoten etwas anders gedreht und versetzt (lib/stamp.ts). Bei „Bewegung reduzieren“ steht der
+  // Lichthof still.
   // Zurück im Pfad bewegt sich einmal, was seit dem letzten Besuch geschafft ist (lib/path-return.ts): Ring, Stempel,
   // der Weg tuscht sich bis zum nächsten Knoten, der kurz aufspringt.
   // Keine Knöpfe über dem Weg: Man tippt auf einen Knoten und startet im kleinen Fenster. Eine geschaffte Lektion
@@ -65,7 +66,7 @@
   import { greetDue } from '../lib/momo/hints'
   import { momo, queueMomo, showMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
-  import { stampPose } from '../lib/stamp'
+  import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
   import { WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
@@ -95,7 +96,7 @@
   const snapshot = (): PathSnapshot => ({
     parts: new Map(data.steps.filter((s) => totalOf(s) > 1).map((s) => [s.id, partsOf(s)])),
     reached: new Set(reached),
-    done: new Set(data.steps.filter((s) => s.kind === 'neu' && stateOf.get(s.id) === 'done').map((s) => s.id)),
+    done: new Set(data.steps.filter((s) => hasStamp(s.kind) && stateOf.get(s.id) === 'done').map((s) => s.id)),
   })
   /**
    * Zurück im Pfad: Was seit dem letzten Besuch geschafft ist, bewegt sich einmal (Ring füllt sich, Stempel, Weg tuscht
@@ -442,7 +443,7 @@
                         />{/if}</span
                     >
                     {#if st === 'locked' && !(isNodeStep(s) && s.soon)}<span class="lock-badge"><Icon name="lock" size={13} stroke={2.5} /></span>{/if}
-                    {#if st === 'done' && s.kind === 'neu'}
+                    {#if st === 'done' && hasStamp(s.kind)}
                       {@const pose = stampPose(s.id)}
                       <span
                         class="stamp"
@@ -1150,7 +1151,7 @@
     color: var(--muted);
     box-shadow: 0 0 0 2px var(--bg);
   }
-  /* geschaffte Lektion: kleiner Stempel 好 oben rechts, je Lektion etwas anders (lib/stamp.ts); bewusst klein und ohne
+  /* bestandener Test: kleiner Stempel 好 oben rechts, je Knoten etwas anders (lib/stamp.ts); bewusst klein und ohne
      Schatten, damit er nicht vom Weg ablenkt */
   .stamp {
     position: absolute;

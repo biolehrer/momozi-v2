@@ -1,15 +1,15 @@
 // Rückkehr in den Lernpfad: Was hat sich seit dem letzten Besuch getan? Der Pfad merkt sich beim Verlassen, wie weit
 // man war (nur im Speicher, nicht gespeichert), und vergleicht beim nächsten Öffnen. Neu geschaffte Teile füllen ihren
-// Abschnitt im Ring, eine neu geschaffte Lektion bekommt ihren Stempel, dann tuscht sich der Weg bis zum nächsten
-// Knoten, und der springt kurz auf (views/Path.svelte). Beim ersten Öffnen nach dem Start der App gibt es nichts zu
-// vergleichen, da bleibt alles still. Reine Rechenlogik, dazu die Merkstelle.
+// Abschnitt im Ring, ein neu bestandener Test bekommt seinen Stempel (lib/stamp.ts), dann tuscht sich der Weg bis zum
+// nächsten Knoten, und der springt kurz auf (views/Path.svelte). Beim ersten Öffnen nach dem Start der App gibt es
+// nichts zu vergleichen, da bleibt alles still. Reine Rechenlogik, dazu die Merkstelle.
 
 export interface PathSnapshot {
   /** geschaffte Teile je Lektion mit mehreren Teilen */
   parts: ReadonlyMap<string, number>
   /** Schritte, bis zu denen der Weg dunkel ist (bis zum nächsten Knoten) */
   reached: ReadonlySet<string>
-  /** ganz geschaffte Lektionen (die mit Stempel) */
+  /** geschaffte Knoten mit Stempel (Tests, lib/stamp.ts) */
   done: ReadonlySet<string>
 }
 
@@ -18,7 +18,7 @@ export interface PathChanges {
   ringFrom: ReadonlyMap<string, number>
   /** Schritte, bis zu denen der Weg jetzt neu dunkel ist */
   walked: ReadonlySet<string>
-  /** neu ganz geschaffte Lektionen (Stempel) */
+  /** neu geschaffte Knoten mit Stempel */
   stamped: ReadonlySet<string>
   /** der nächste Knoten, wenn der Weg neu bei ihm angekommen ist */
   popped: string | null
