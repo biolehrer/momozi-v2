@@ -1135,7 +1135,7 @@
       opacity: 1;
     }
   }
-  /* gesperrt: kleines Schloss unten rechts am Knoten */
+  /* gesperrt: kleines Schloss unten rechts am Knoten, im selben Grau wie der Knoten */
   .lock-badge {
     position: absolute;
     right: calc((var(--spot) - var(--node)) / 2 - 4px);
@@ -1146,11 +1146,9 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: var(--surface);
+    background: var(--surface-2);
     color: var(--muted);
-    box-shadow:
-      0 0 0 2px var(--bg),
-      inset 0 0 0 1px var(--line);
+    box-shadow: 0 0 0 2px var(--bg);
   }
   /* geschaffte Lektion: kleiner Stempel 好 oben rechts, je Lektion etwas anders (lib/stamp.ts); bewusst klein und ohne
      Schatten, damit er nicht vom Weg ablenkt */
@@ -1186,13 +1184,15 @@
       transform: translate(var(--sx), var(--sy)) rotate(calc(var(--rot) - 14deg)) scale(1.9);
     }
   }
+  /* gesperrt: grau statt in der Farbe der Einheit, damit gesperrte Knoten hinter dem nächsten zurücktreten */
   .stop.locked .dot {
-    background: var(--u-soft);
-    border-color: var(--u-soft);
+    background: var(--surface-2);
+    border-color: var(--surface-2);
+    color: var(--muted);
   }
   .stop.locked .dot :global(svg),
   .stop.locked .dot .glyph {
-    opacity: 0.55;
+    opacity: 0.5;
   }
   /* Zeichen-Knoten: das Zeichen 字 statt eines Symbols, etwa so groß wie die Symbole */
   .glyph {

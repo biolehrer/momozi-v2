@@ -19,6 +19,7 @@ const DEFAULT_SETTINGS: Settings = {
   textSize: DEFAULT_TEXT_SIZE,
   haptics: true,
   cueSounds: true,
+  strokeIntro: true,
   unlockAll: false,
   momoAlways: false,
 }
