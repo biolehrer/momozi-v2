@@ -11,7 +11,6 @@ import {
   examResult,
   examNeeded,
   examTasks,
-  isPicture,
   newExamState,
   pickSets,
   readTime,
@@ -33,20 +32,20 @@ function fixture(n = 2): ExamFile {
   const ids = (p: string) => Array.from({ length: n }, (_, k) => `h1-pt-${p}${k + 1}`)
   return {
     level: 1,
-    hearPicture: ids('hb').map((id) => ({
+    hearWord: ids('hb').map((id) => ({
       id,
-      example: { ask: heard(`${id}-0`), pictures: ['a', 'b', 'c'], answer: 1 },
-      items: five((i) => ({ ask: heard(`${id}-${i}`), pictures: ['a', 'b', 'c'], answer: (i + 1) % 3 })),
+      example: { ask: heard(`${id}-0`), options: three(`${id}-0`), answer: 1 },
+      items: five((i) => ({ ask: heard(`${id}-${i}`), options: three(`${id}-${i}`), answer: (i + 1) % 3 })),
     })),
     hearReply: ids('ha').map((id) => ({
       id,
       example: { ask: heard(`${id}-0`), options: three(`${id}-0`), answer: 0 },
       items: five((i) => ({ ask: heard(`${id}-${i}`), options: three(`${id}-${i}`), answer: i % 3 })),
     })),
-    // Bilder: Beispiel C (2), Aufgaben die übrigen der Reihe nach
+    // Wörter: Beispiel C (2), Aufgaben die übrigen der Reihe nach
     hearMatch: ids('hd').map((id) => ({
       id,
-      pictures: ['a', 'b', 'c', 'd', 'e', 'f'],
+      options: 'abcdef'.split('').map((c) => line(`${id}-${c}`)),
       example: { lines: [heard(`${id}-0-1`), heard(`${id}-0-2`, 'm')], answer: 2 },
       items: [0, 1, 3, 4, 5].map((answer, i) => ({ lines: [heard(`${id}-${i + 1}-1`), heard(`${id}-${i + 1}-2`, 'm')], answer })),
     })),
@@ -55,10 +54,10 @@ function fixture(n = 2): ExamFile {
       example: { say: heard(`${id}-0`), ask: heard(`${id}-0q`, 'm'), options: three(`${id}-0`), answer: 2 },
       items: five((i) => ({ say: heard(`${id}-${i}`), ask: heard(`${id}-${i}q`, 'm'), options: three(`${id}-${i}`), answer: 1 })),
     })),
-    // Bilder: Beispiel A (0), Aufgaben B–F
-    readPicture: ids('lb').map((id) => ({
+    // Wörter: Beispiel A (0), Aufgaben B–F
+    readMatch: ids('lb').map((id) => ({
       id,
-      pictures: ['a', 'b', 'c', 'd', 'e', 'f'],
+      options: 'abcdef'.split('').map((c) => line(`${id}-${c}`)),
       example: { line: line(`${id}-0`), answer: 0 },
       items: five((i) => ({ line: line(`${id}-${i}`), answer: i })),
     })),
@@ -85,11 +84,11 @@ function fixture(n = 2): ExamFile {
 }
 
 const SETS: ExamSets = {
-  hearPicture: 'h1-pt-hb1',
+  hearWord: 'h1-pt-hb1',
   hearReply: 'h1-pt-ha1',
   hearMatch: 'h1-pt-hd1',
   hearQuestion: 'h1-pt-hf1',
-  readPicture: 'h1-pt-lb1',
+  readMatch: 'h1-pt-lb1',
   readReply: 'h1-pt-la1',
   readGap: 'h1-pt-ll1',
   readText: 'h1-pt-lt1',
@@ -109,7 +108,7 @@ describe('Abschlusstest: Aufbau', () => {
     ])
     const tasks = examTasks()
     expect(tasks).toHaveLength(40)
-    expect(tasks[0]).toEqual({ form: 'hearPicture', item: 0 })
+    expect(tasks[0]).toEqual({ form: 'hearWord', item: 0 })
     expect(tasks[39]).toEqual({ form: 'readText', item: 4 })
   })
 
@@ -168,18 +167,18 @@ describe('Abschlusstest: Lösungen', () => {
     expect(choicesOf(file, SETS, { form: 'readGap', item: 0 })).toEqual(['本|ben3', '喝|he1', '叫|jiao4', '呢|ne5', '太|tai4', '在|zai4'])
   })
 
-  it('Bilder: drei je Aufgabe in Hören 1, sechs gemeinsame in Hören 3 und Lesen 1', () => {
-    expect(choicesOf(file, SETS, { form: 'hearPicture', item: 2 })).toEqual([{ picture: 'a' }, { picture: 'b' }, { picture: 'c' }])
+  it('Wörter statt Bildern: drei je Aufgabe in Hören 1, sechs gemeinsame in Hören 3 und Lesen 1', () => {
+    expect(choicesOf(file, SETS, { form: 'hearWord', item: 2 })).toEqual(three('h1-pt-hb1-3'))
     expect(choicesOf(file, SETS, { form: 'hearMatch', item: 0 })).toHaveLength(6)
-    expect(choicesOf(file, SETS, { form: 'readPicture', item: 4 }).map((c) => isPicture(c))).toEqual(Array(6).fill(true))
-    expect(isPicture('本|ben3')).toBe(false)
-    expect(isPicture(line('x'))).toBe(false)
+    expect(choicesOf(file, SETS, { form: 'readMatch', item: 4 }).map((c) => (typeof c === 'string' ? c : c.id))).toEqual(
+      'abcdef'.split('').map((c) => `h1-pt-lb1-${c}`),
+    )
     expect(examTasks().slice(0, 5).map((t) => solutionOf(file, SETS, t))).toEqual([2, 0, 1, 2, 0])
     expect(examTasks().slice(10, 15).map((t) => solutionOf(file, SETS, t))).toEqual([0, 1, 3, 4, 5])
     expect(examTasks().slice(20, 25).map((t) => solutionOf(file, SETS, t))).toEqual([1, 2, 3, 4, 5])
-    expect(exampleSolution(file, SETS, 'hearPicture')).toBe(1)
+    expect(exampleSolution(file, SETS, 'hearWord')).toBe(1)
     expect(exampleSolution(file, SETS, 'hearMatch')).toBe(2)
-    expect(exampleSolution(file, SETS, 'readPicture')).toBe(0)
+    expect(exampleSolution(file, SETS, 'readMatch')).toBe(0)
   })
 
   it('Lückenwort als Stelle in den Wörtern A–F', () => {
@@ -257,8 +256,14 @@ describe('Abschlusstest: Weitermachen', () => {
   })
 
   it('Versuche aus der Fassung mit 25 Aufgaben (ohne Bildteile) fangen neu an', () => {
-    const { hearPicture: _a, hearMatch: _b, readPicture: _c, ...old } = SETS
+    const { hearWord: _a, hearMatch: _b, readMatch: _c, ...old } = SETS
     expect(resumeExam({ ...state, sets: old, answers: Array(25).fill(null), reached: 12 }, 'h1-l44', file)).toBeNull()
+  })
+
+  it('Versuche aus der Fassung mit Bildern fangen neu an', () => {
+    const { hearWord: _a, readMatch: _b, ...rest } = SETS
+    const sets = { ...rest, hearPicture: 'h1-pt-hb1', readPicture: 'h1-pt-lb1' }
+    expect(resumeExam({ ...state, sets }, 'h1-l44', file)).toBeNull()
   })
 
   it('ältere Versuche ohne „begun“ beginnen mit dem Fenster', () => {

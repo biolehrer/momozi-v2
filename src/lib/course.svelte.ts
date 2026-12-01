@@ -4,7 +4,7 @@
 // Pinyin (content/pinyin.json) sowie die Erklärkarte des Knotens „Aussprache“ (content/aussprache.json) nur mit gültigem
 // Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
 // (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
-// Aufgabensätze des Abschlusstests im HSK-Format (content/hskN/exam.json, lib/exam.ts, Bilder: content/pictures.json) und die geprüften weiteren
+// Aufgabensätze des Abschlusstests im HSK-Format (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren
 // Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum
 // Abschluss jeder Einheit das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json,
 // lib/recap.ts), nur mit Prüfvermerk.
@@ -16,7 +16,6 @@ import {
   practiceByGrammar,
   type ConversationFile,
   type ExamFile,
-  type ExamPicture,
   type ExtraWordsFile,
   type GrammarFile,
   type GrammarPoint,
@@ -24,7 +23,6 @@ import {
   type LessonFile,
   type PathNodeEntry,
   type PathStep,
-  type PictureFile,
   type PodcastFile,
   type RecapFile,
   type ReadingText,
@@ -72,8 +70,6 @@ export interface Course extends CourseIndex {
   texts: ReadonlyMap<string, ReadingText>
   /** Abschlusstest im HSK-Format je Stufe, nur geprüfte Aufgabensätze */
   exam: ReadonlyMap<number, ExamFile>
-  /** Bilder für die Bildteile des Abschlusstests (content/pictures.json), nur mit Prüfvermerk */
-  pictures: ReadonlyMap<string, ExamPicture>
   /** Zerlegung ausgewählter Wörter für die Karte „Neues Wort“ (content/hskN/word-parts.json, nur mit Prüfvermerk) */
   parts: ReadonlyMap<string, readonly WordPart[]>
   /** Abschluss je Einheit (Unit.id): Zeichen und „Das kannst du jetzt“, nur geprüfte */
@@ -136,8 +132,6 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     }
   }
   const tones = await content<ToneFile>('/content/toene.json')
-  const pictureFile = await content<PictureFile>('/content/pictures.json')
-  const pictures = new Map(pictureFile && isReviewed(pictureFile.reviewed) ? pictureFile.pictures.map((p) => [p.id, p]) : [])
   const pinyin = await content<PinyinFile>('/content/pinyin.json')
   const ausspracheFile = await content<AusspracheFile>('/content/aussprache.json')
   const aussprache = ausspracheFile && isReviewed(ausspracheFile.reviewed) ? ausspracheFile : null
@@ -177,11 +171,11 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
       if (ex)
         exam.set(level, {
           level,
-          hearPicture: (ex.hearPicture ?? []).filter((x) => isReviewed(x.reviewed)),
+          hearWord: (ex.hearWord ?? []).filter((x) => isReviewed(x.reviewed)),
           hearReply: ex.hearReply.filter((x) => isReviewed(x.reviewed)),
           hearMatch: (ex.hearMatch ?? []).filter((x) => isReviewed(x.reviewed)),
           hearQuestion: ex.hearQuestion.filter((x) => isReviewed(x.reviewed)),
-          readPicture: (ex.readPicture ?? []).filter((x) => isReviewed(x.reviewed)),
+          readMatch: (ex.readMatch ?? []).filter((x) => isReviewed(x.reviewed)),
           readReply: ex.readReply.filter((x) => isReviewed(x.reviewed)),
           readGap: ex.readGap.filter((x) => isReviewed(x.reviewed)),
           readText: ex.readText.filter((x) => isReviewed(x.reviewed)),
@@ -212,7 +206,6 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     },
     texts,
     exam,
-    pictures,
     parts,
     recaps: recapsOf(recapFiles),
     unitCounts: unitCounts(lessonFiles),

@@ -65,13 +65,6 @@
       <a href="strokes/ARPHICPL.TXT" target="_blank" rel="noopener">Arphic Public License</a>.
     </p>
   </div>
-  <div class="card">
-    <h2>Bilder im Abschlusstest</h2>
-    <p>
-      Bildzeichen aus <a href="https://github.com/googlefonts/noto-emoji" target="_blank" rel="noopener">Noto Emoji</a>, © Google.
-      Lizenz: <a href="pictures/LICENSE.txt" target="_blank" rel="noopener">Apache 2.0</a>.
-    </p>
-  </div>
   {#if index}
     <div class="card">
       <h2>Aussprache</h2>

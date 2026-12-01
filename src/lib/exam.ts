@@ -4,8 +4,8 @@
 //
 // Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, veröffentlicht 12/2025, gültig ab 7/2026):
 // HSK 1 hat 40 Aufgaben, Hören (20, etwa 12 Minuten) und Lesen (20 in 20 Minuten), je vier Teile zu fünf Aufgaben,
-// Pinyin über allen Zeichen. Der Abschlusstest hat alle acht Teile mit 40 Aufgaben (EXAM_PARTS). Drei Teile arbeiten
-// mit Bildern (Hören 1 und 3, Lesen 1); statt der Fotos der Prüfung zeigen sie Bildzeichen (content/pictures.json).
+// Pinyin über allen Zeichen. Der Abschlusstest hat alle acht Teile mit 40 Aufgaben (EXAM_PARTS). Wo die Prüfung Fotos
+// zeigt (Hören 1 und 3, Lesen 1), wählt man hier Wörter in Zeichen.
 //
 // Ablauf wie in der Prüfung: Im Hören läuft jede Aufgabe von selbst (zweimal vorgespielt, dann kurz Zeit zum Antworten,
 // danach die nächste), zurück geht es nicht. Im Lesen läuft eine Uhr für alle Lese-Aufgaben zusammen, so viel Zeit je
@@ -18,7 +18,7 @@
 import type { ExamFile, ExamSet, TextLine } from './content.ts'
 import type { Rng } from './rng.ts'
 
-export type ExamForm = 'hearPicture' | 'hearReply' | 'hearMatch' | 'hearQuestion' | 'readPicture' | 'readReply' | 'readGap' | 'readText'
+export type ExamForm = 'hearWord' | 'hearReply' | 'hearMatch' | 'hearQuestion' | 'readMatch' | 'readReply' | 'readGap' | 'readText'
 export type ExamSection = 'hoeren' | 'lesen'
 
 export interface ExamPart {
@@ -36,11 +36,11 @@ export interface ExamPart {
 /** die Teile des Abschlusstests in Prüfungsreihenfolge */
 export const EXAM_PARTS: readonly ExamPart[] = [
   {
-    form: 'hearPicture',
+    form: 'hearWord',
     section: 'hoeren',
     number: 1,
-    name: 'Was passt zum Bild?',
-    info: 'Du hörst ein Wort oder eine kurze Wendung und wählst das passende Bild.',
+    name: 'Was hörst du?',
+    info: 'Du hörst ein Wort oder eine kurze Wendung und wählst, was dazu passt.',
     choices: 3,
   },
   {
@@ -56,7 +56,7 @@ export const EXAM_PARTS: readonly ExamPart[] = [
     section: 'hoeren',
     number: 3,
     name: 'Kurze Gespräche',
-    info: 'Du hörst ein kurzes Gespräch. Welches Bild von A bis F passt dazu? Jedes Bild passt nur einmal, eines gehört zum Beispiel.',
+    info: 'Du hörst ein kurzes Gespräch. Welches Wort von A bis F passt dazu? Jedes Wort passt nur einmal, eines gehört zum Beispiel.',
     choices: 6,
   },
   {
@@ -68,11 +68,11 @@ export const EXAM_PARTS: readonly ExamPart[] = [
     choices: 3,
   },
   {
-    form: 'readPicture',
+    form: 'readMatch',
     section: 'lesen',
     number: 1,
-    name: 'Satz und Bild',
-    info: 'Welches Bild von A bis F passt zu dem Satz? Jedes Bild passt nur einmal, eines gehört zum Beispiel.',
+    name: 'Satz und Wort',
+    info: 'Welches Wort von A bis F passt zu dem Satz? Jedes Wort passt nur einmal, eines gehört zum Beispiel.',
     choices: 6,
   },
   {
@@ -194,25 +194,18 @@ export function setById<F extends ExamForm>(file: ExamFile, form: F, id: string)
   return (file[form] as ExamFile[F][number][]).find((s) => s.id === id)
 }
 
-/** Wahlmöglichkeit, die ein Bild ist (Bild-ID aus content/pictures.json) */
-export interface PictureChoice {
-  picture: string
-}
-/** Wahlmöglichkeit: eine Zeile, ein Wortschlüssel (Lesen Teil 3) oder ein Bild (Hören 1 und 3, Lesen 1) */
-export type ExamChoice = TextLine | string | PictureChoice
+/** Wahlmöglichkeit: eine Zeile oder ein Wortschlüssel (Lesen Teil 3) */
+export type ExamChoice = TextLine | string
 
-export const isPicture = (c: ExamChoice): c is PictureChoice => typeof c === 'object' && 'picture' in c
-const pictures = (ids: readonly string[] | undefined): PictureChoice[] => (ids ?? []).map((picture) => ({ picture }))
-
-/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …: Zeilen, Wortschlüssel (Lesen Teil 3) oder Bilder */
+/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …: Zeilen oder Wortschlüssel (Lesen Teil 3) */
 export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): ExamChoice[] {
   switch (t.form) {
-    case 'hearPicture':
-      return pictures(setById(file, 'hearPicture', sets.hearPicture)?.items[t.item]?.pictures)
+    case 'hearWord':
+      return setById(file, 'hearWord', sets.hearWord)?.items[t.item]?.options ?? []
     case 'hearMatch':
-      return pictures(setById(file, 'hearMatch', sets.hearMatch)?.pictures)
-    case 'readPicture':
-      return pictures(setById(file, 'readPicture', sets.readPicture)?.pictures)
+      return setById(file, 'hearMatch', sets.hearMatch)?.options ?? []
+    case 'readMatch':
+      return setById(file, 'readMatch', sets.readMatch)?.options ?? []
     case 'hearReply':
       return setById(file, 'hearReply', sets.hearReply)?.items[t.item]?.options ?? []
     case 'hearQuestion':
@@ -229,12 +222,12 @@ export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): ExamChoi
 /** richtige Wahl einer Aufgabe (Stelle in choicesOf); -1, wenn es die Aufgabe nicht (mehr) gibt */
 export function solutionOf(file: ExamFile, sets: ExamSets, t: ExamTask): number {
   switch (t.form) {
-    case 'hearPicture':
-      return setById(file, 'hearPicture', sets.hearPicture)?.items[t.item]?.answer ?? -1
+    case 'hearWord':
+      return setById(file, 'hearWord', sets.hearWord)?.items[t.item]?.answer ?? -1
     case 'hearMatch':
       return setById(file, 'hearMatch', sets.hearMatch)?.items[t.item]?.answer ?? -1
-    case 'readPicture':
-      return setById(file, 'readPicture', sets.readPicture)?.items[t.item]?.answer ?? -1
+    case 'readMatch':
+      return setById(file, 'readMatch', sets.readMatch)?.items[t.item]?.answer ?? -1
     case 'hearReply':
       return setById(file, 'hearReply', sets.hearReply)?.items[t.item]?.answer ?? -1
     case 'hearQuestion':

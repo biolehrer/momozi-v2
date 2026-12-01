@@ -1,6 +1,6 @@
 {
   "level": 1,
-  "hearPicture": [
+  "hearWord": [
     {
       "id": "h1-pt-hb1",
       "reviewed": {
@@ -20,10 +20,38 @@
           "de": "drei Äpfel",
           "voice": "f"
         },
-        "pictures": [
-          "buecher-2",
-          "telefon",
-          "aepfel-3"
+        "options": [
+          {
+            "id": "h1-pt-hb1-0a",
+            "zh": "两本书",
+            "words": [
+              "两|liang3",
+              "本|ben3",
+              "书|shu1"
+            ],
+            "spoken": "liang2/ben3/shu1",
+            "de": "zwei Bücher"
+          },
+          {
+            "id": "h1-pt-hb1-0b",
+            "zh": "电话",
+            "words": [
+              "电话|dian4 hua4"
+            ],
+            "spoken": "dian4 hua4",
+            "de": "Telefon"
+          },
+          {
+            "id": "h1-pt-hb1-0c",
+            "zh": "三个苹果",
+            "words": [
+              "三|san1",
+              "个|ge4",
+              "苹果|ping2 guo3"
+            ],
+            "spoken": "san1/ge5/ping2 guo3",
+            "de": "drei Äpfel"
+          }
         ],
         "answer": 2
       },
@@ -40,10 +68,34 @@
             "de": "Tee trinken",
             "voice": "m"
           },
-          "pictures": [
-            "tee",
-            "milch",
-            "reis"
+          "options": [
+            {
+              "id": "h1-pt-hb1-1a",
+              "zh": "茶",
+              "words": [
+                "茶|cha2"
+              ],
+              "spoken": "cha2",
+              "de": "Tee"
+            },
+            {
+              "id": "h1-pt-hb1-1b",
+              "zh": "牛奶",
+              "words": [
+                "牛奶|niu2 nai3"
+              ],
+              "spoken": "niu2 nai3",
+              "de": "Milch"
+            },
+            {
+              "id": "h1-pt-hb1-1c",
+              "zh": "米饭",
+              "words": [
+                "米饭|mi3 fan4"
+              ],
+              "spoken": "mi3 fan4",
+              "de": "Reis"
+            }
           ],
           "answer": 0
         },
@@ -59,10 +111,37 @@
             "de": "Es regnet.",
             "voice": "f"
           },
-          "pictures": [
-            "sonne",
-            "schnee",
-            "regen"
+          "options": [
+            {
+              "id": "h1-pt-hb1-2a",
+              "zh": "天气很好",
+              "words": [
+                "天气|tian1 qi4",
+                "很|hen3",
+                "好|hao3"
+              ],
+              "spoken": "tian1 qi4/hen2/hao3",
+              "de": "schönes Wetter"
+            },
+            {
+              "id": "h1-pt-hb1-2b",
+              "zh": "下雪",
+              "words": [
+                "下|xia4",
+                "雪|xue3"
+              ],
+              "spoken": "xia4/xue3",
+              "de": "Schnee"
+            },
+            {
+              "id": "h1-pt-hb1-2c",
+              "zh": "下雨",
+              "words": [
+                "下雨|xia4 yu3"
+              ],
+              "spoken": "xia4 yu3",
+              "de": "Regen"
+            }
           ],
           "answer": 2
         },
@@ -78,10 +157,34 @@
             "de": "mit dem Taxi fahren",
             "voice": "m"
           },
-          "pictures": [
-            "taxi",
-            "zug",
-            "flugzeug"
+          "options": [
+            {
+              "id": "h1-pt-hb1-3a",
+              "zh": "出租车",
+              "words": [
+                "出租车|chu1 zu1 che1"
+              ],
+              "spoken": "chu1 zu1 che1",
+              "de": "Taxi"
+            },
+            {
+              "id": "h1-pt-hb1-3b",
+              "zh": "火车",
+              "words": [
+                "火车|huo3 che1"
+              ],
+              "spoken": "huo3 che1",
+              "de": "Zug"
+            },
+            {
+              "id": "h1-pt-hb1-3c",
+              "zh": "飞机",
+              "words": [
+                "飞机|fei1 ji1"
+              ],
+              "spoken": "fei1 ji1",
+              "de": "Flugzeug"
+            }
           ],
           "answer": 0
         },
@@ -98,10 +201,40 @@
             "de": "zwei Katzen",
             "voice": "f"
           },
-          "pictures": [
-            "katze",
-            "hunde-2",
-            "katzen-2"
+          "options": [
+            {
+              "id": "h1-pt-hb1-4a",
+              "zh": "一只猫",
+              "words": [
+                "一|yi1",
+                "只|zhi1",
+                "猫|mao1"
+              ],
+              "spoken": "yi4/zhi1/mao1",
+              "de": "eine Katze"
+            },
+            {
+              "id": "h1-pt-hb1-4b",
+              "zh": "两只狗",
+              "words": [
+                "两|liang3",
+                "只|zhi1",
+                "狗|gou3"
+              ],
+              "spoken": "liang3/zhi1/gou3",
+              "de": "zwei Hunde"
+            },
+            {
+              "id": "h1-pt-hb1-4c",
+              "zh": "两只猫",
+              "words": [
+                "两|liang3",
+                "只|zhi1",
+                "猫|mao1"
+              ],
+              "spoken": "liang3/zhi1/mao1",
+              "de": "zwei Katzen"
+            }
           ],
           "answer": 2
         },
@@ -117,10 +250,34 @@
             "de": "fernsehen",
             "voice": "m"
           },
-          "pictures": [
-            "laptop",
-            "fernseher",
-            "handy"
+          "options": [
+            {
+              "id": "h1-pt-hb1-5a",
+              "zh": "电脑",
+              "words": [
+                "电脑|dian4 nao3"
+              ],
+              "spoken": "dian4 nao3",
+              "de": "Computer"
+            },
+            {
+              "id": "h1-pt-hb1-5b",
+              "zh": "电视",
+              "words": [
+                "电视|dian4 shi4"
+              ],
+              "spoken": "dian4 shi4",
+              "de": "Fernseher"
+            },
+            {
+              "id": "h1-pt-hb1-5c",
+              "zh": "手机",
+              "words": [
+                "手机|shou3 ji1"
+              ],
+              "spoken": "shou3 ji1",
+              "de": "Handy"
+            }
           ],
           "answer": 1
         }
@@ -143,10 +300,36 @@
           "de": "schlafen",
           "voice": "m"
         },
-        "pictures": [
-          "essen",
-          "schlafen",
-          "schreiben"
+        "options": [
+          {
+            "id": "h1-pt-hb2-0a",
+            "zh": "吃饭",
+            "words": [
+              "吃|chi1",
+              "饭|fan4"
+            ],
+            "spoken": "chi1/fan4",
+            "de": "essen"
+          },
+          {
+            "id": "h1-pt-hb2-0b",
+            "zh": "睡觉",
+            "words": [
+              "睡觉|shui4 jiao4"
+            ],
+            "spoken": "shui4 jiao4",
+            "de": "schlafen"
+          },
+          {
+            "id": "h1-pt-hb2-0c",
+            "zh": "写字",
+            "words": [
+              "写|xie3",
+              "字|zi4"
+            ],
+            "spoken": "xie3/zi4",
+            "de": "schreiben"
+          }
         ],
         "answer": 1
       },
@@ -163,10 +346,37 @@
             "de": "acht Uhr",
             "voice": "f"
           },
-          "pictures": [
-            "uhr-8",
-            "uhr-3",
-            "uhr-5"
+          "options": [
+            {
+              "id": "h1-pt-hb2-1a",
+              "zh": "八点",
+              "words": [
+                "八|ba1",
+                "点|dian3"
+              ],
+              "spoken": "ba1/dian3",
+              "de": "acht Uhr"
+            },
+            {
+              "id": "h1-pt-hb2-1b",
+              "zh": "三点",
+              "words": [
+                "三|san1",
+                "点|dian3"
+              ],
+              "spoken": "san1/dian3",
+              "de": "drei Uhr"
+            },
+            {
+              "id": "h1-pt-hb2-1c",
+              "zh": "五点",
+              "words": [
+                "五|wu3",
+                "点|dian3"
+              ],
+              "spoken": "wu2/dian3",
+              "de": "fünf Uhr"
+            }
           ],
           "answer": 0
         },
@@ -181,10 +391,34 @@
             "de": "Ärztin oder Arzt",
             "voice": "m"
           },
-          "pictures": [
-            "lehrer",
-            "koch",
-            "arzt"
+          "options": [
+            {
+              "id": "h1-pt-hb2-2a",
+              "zh": "老师",
+              "words": [
+                "老师|lao3 shi1"
+              ],
+              "spoken": "lao3 shi1",
+              "de": "Lehrerin oder Lehrer"
+            },
+            {
+              "id": "h1-pt-hb2-2b",
+              "zh": "学生",
+              "words": [
+                "学生|xue2 sheng1"
+              ],
+              "spoken": "xue2 sheng1",
+              "de": "Schülerin oder Schüler"
+            },
+            {
+              "id": "h1-pt-hb2-2c",
+              "zh": "医生",
+              "words": [
+                "医生|yi1 sheng1"
+              ],
+              "spoken": "yi1 sheng1",
+              "de": "Ärztin oder Arzt"
+            }
           ],
           "answer": 2
         },
@@ -200,10 +434,34 @@
             "de": "Reis essen",
             "voice": "f"
           },
-          "pictures": [
-            "nudeln",
-            "reis",
-            "jiaozi"
+          "options": [
+            {
+              "id": "h1-pt-hb2-3a",
+              "zh": "面条儿",
+              "words": [
+                "面条儿|mian4 tiao2 r5"
+              ],
+              "spoken": "mian4 tiao2 r5",
+              "de": "Nudeln"
+            },
+            {
+              "id": "h1-pt-hb2-3b",
+              "zh": "米饭",
+              "words": [
+                "米饭|mi3 fan4"
+              ],
+              "spoken": "mi3 fan4",
+              "de": "Reis"
+            },
+            {
+              "id": "h1-pt-hb2-3c",
+              "zh": "饺子",
+              "words": [
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "jiao3 zi5",
+              "de": "Jiaozi"
+            }
           ],
           "answer": 1
         },
@@ -220,10 +478,34 @@
             "de": "mein Handy",
             "voice": "m"
           },
-          "pictures": [
-            "handy",
-            "laptop",
-            "fernseher"
+          "options": [
+            {
+              "id": "h1-pt-hb2-4a",
+              "zh": "手机",
+              "words": [
+                "手机|shou3 ji1"
+              ],
+              "spoken": "shou3 ji1",
+              "de": "Handy"
+            },
+            {
+              "id": "h1-pt-hb2-4b",
+              "zh": "电脑",
+              "words": [
+                "电脑|dian4 nao3"
+              ],
+              "spoken": "dian4 nao3",
+              "de": "Computer"
+            },
+            {
+              "id": "h1-pt-hb2-4c",
+              "zh": "电视",
+              "words": [
+                "电视|dian4 shi4"
+              ],
+              "spoken": "dian4 shi4",
+              "de": "Fernseher"
+            }
           ],
           "answer": 0
         },
@@ -239,10 +521,34 @@
             "de": "sehr kalt",
             "voice": "f"
           },
-          "pictures": [
-            "heiss",
-            "krank",
-            "kalt"
+          "options": [
+            {
+              "id": "h1-pt-hb2-5a",
+              "zh": "热",
+              "words": [
+                "热|re4"
+              ],
+              "spoken": "re4",
+              "de": "heiß"
+            },
+            {
+              "id": "h1-pt-hb2-5b",
+              "zh": "生病",
+              "words": [
+                "生病|sheng1 bing4"
+              ],
+              "spoken": "sheng1 bing4",
+              "de": "krank sein"
+            },
+            {
+              "id": "h1-pt-hb2-5c",
+              "zh": "冷",
+              "words": [
+                "冷|leng3"
+              ],
+              "spoken": "leng3",
+              "de": "kalt"
+            }
           ],
           "answer": 2
         }
@@ -267,10 +573,34 @@
           "de": "ein Glas Milch",
           "voice": "f"
         },
-        "pictures": [
-          "tee",
-          "milch",
-          "obst"
+        "options": [
+          {
+            "id": "h1-pt-hb3-0a",
+            "zh": "茶",
+            "words": [
+              "茶|cha2"
+            ],
+            "spoken": "cha2",
+            "de": "Tee"
+          },
+          {
+            "id": "h1-pt-hb3-0b",
+            "zh": "牛奶",
+            "words": [
+              "牛奶|niu2 nai3"
+            ],
+            "spoken": "niu2 nai3",
+            "de": "Milch"
+          },
+          {
+            "id": "h1-pt-hb3-0c",
+            "zh": "水果",
+            "words": [
+              "水果|shui3 guo3"
+            ],
+            "spoken": "shui2 guo3",
+            "de": "Obst"
+          }
         ],
         "answer": 1
       },
@@ -287,10 +617,34 @@
             "de": "mit dem Flugzeug fliegen",
             "voice": "m"
           },
-          "pictures": [
-            "flugzeug",
-            "auto",
-            "zug"
+          "options": [
+            {
+              "id": "h1-pt-hb3-1a",
+              "zh": "飞机",
+              "words": [
+                "飞机|fei1 ji1"
+              ],
+              "spoken": "fei1 ji1",
+              "de": "Flugzeug"
+            },
+            {
+              "id": "h1-pt-hb3-1b",
+              "zh": "出租车",
+              "words": [
+                "出租车|chu1 zu1 che1"
+              ],
+              "spoken": "chu1 zu1 che1",
+              "de": "Taxi"
+            },
+            {
+              "id": "h1-pt-hb3-1c",
+              "zh": "火车",
+              "words": [
+                "火车|huo3 che1"
+              ],
+              "spoken": "huo3 che1",
+              "de": "Zug"
+            }
           ],
           "answer": 0
         },
@@ -307,10 +661,37 @@
             "de": "Es schneit.",
             "voice": "f"
           },
-          "pictures": [
-            "regen",
-            "sonne",
-            "schnee"
+          "options": [
+            {
+              "id": "h1-pt-hb3-2a",
+              "zh": "下雨",
+              "words": [
+                "下雨|xia4 yu3"
+              ],
+              "spoken": "xia4 yu3",
+              "de": "Regen"
+            },
+            {
+              "id": "h1-pt-hb3-2b",
+              "zh": "天气很好",
+              "words": [
+                "天气|tian1 qi4",
+                "很|hen3",
+                "好|hao3"
+              ],
+              "spoken": "tian1 qi4/hen2/hao3",
+              "de": "schönes Wetter"
+            },
+            {
+              "id": "h1-pt-hb3-2c",
+              "zh": "下雪",
+              "words": [
+                "下|xia4",
+                "雪|xue3"
+              ],
+              "spoken": "xia4/xue3",
+              "de": "Schnee"
+            }
           ],
           "answer": 2
         },
@@ -327,10 +708,40 @@
             "de": "zwei Bücher",
             "voice": "m"
           },
-          "pictures": [
-            "buecher-3",
-            "buecher-2",
-            "buch-1"
+          "options": [
+            {
+              "id": "h1-pt-hb3-3a",
+              "zh": "三本书",
+              "words": [
+                "三|san1",
+                "本|ben3",
+                "书|shu1"
+              ],
+              "spoken": "san1/ben3/shu1",
+              "de": "drei Bücher"
+            },
+            {
+              "id": "h1-pt-hb3-3b",
+              "zh": "两本书",
+              "words": [
+                "两|liang3",
+                "本|ben3",
+                "书|shu1"
+              ],
+              "spoken": "liang2/ben3/shu1",
+              "de": "zwei Bücher"
+            },
+            {
+              "id": "h1-pt-hb3-3c",
+              "zh": "一本书",
+              "words": [
+                "一|yi1",
+                "本|ben3",
+                "书|shu1"
+              ],
+              "spoken": "yi4/ben3/shu1",
+              "de": "ein Buch"
+            }
           ],
           "answer": 1
         },
@@ -346,10 +757,34 @@
             "de": "ins Krankenhaus gehen",
             "voice": "f"
           },
-          "pictures": [
-            "schule",
-            "laden",
-            "krankenhaus"
+          "options": [
+            {
+              "id": "h1-pt-hb3-4a",
+              "zh": "学校",
+              "words": [
+                "学校|xue2 xiao4"
+              ],
+              "spoken": "xue2 xiao4",
+              "de": "Schule"
+            },
+            {
+              "id": "h1-pt-hb3-4b",
+              "zh": "商店",
+              "words": [
+                "商店|shang1 dian4"
+              ],
+              "spoken": "shang1 dian4",
+              "de": "Laden"
+            },
+            {
+              "id": "h1-pt-hb3-4c",
+              "zh": "医院",
+              "words": [
+                "医院|yi1 yuan4"
+              ],
+              "spoken": "yi1 yuan4",
+              "de": "Krankenhaus"
+            }
           ],
           "answer": 2
         },
@@ -365,10 +800,37 @@
             "de": "Schriftzeichen schreiben",
             "voice": "m"
           },
-          "pictures": [
-            "schreiben",
-            "buch-offen",
-            "singen"
+          "options": [
+            {
+              "id": "h1-pt-hb3-5a",
+              "zh": "写字",
+              "words": [
+                "写|xie3",
+                "字|zi4"
+              ],
+              "spoken": "xie3/zi4",
+              "de": "schreiben"
+            },
+            {
+              "id": "h1-pt-hb3-5b",
+              "zh": "看书",
+              "words": [
+                "看|kan4",
+                "书|shu1"
+              ],
+              "spoken": "kan4/shu1",
+              "de": "lesen"
+            },
+            {
+              "id": "h1-pt-hb3-5c",
+              "zh": "唱歌",
+              "words": [
+                "唱|chang4",
+                "歌|ge1"
+              ],
+              "spoken": "chang4/ge1",
+              "de": "singen"
+            }
           ],
           "answer": 0
         }
@@ -1303,13 +1765,61 @@
         "by": "Claude",
         "date": "2026-12-01"
       },
-      "pictures": [
-        "regen",
-        "taxi",
-        "haende",
-        "tee",
-        "krank",
-        "buecherstapel"
+      "options": [
+        {
+          "id": "h1-pt-hd1-a",
+          "zh": "下雨",
+          "words": [
+            "下雨|xia4 yu3"
+          ],
+          "spoken": "xia4 yu3",
+          "de": "Regen"
+        },
+        {
+          "id": "h1-pt-hd1-b",
+          "zh": "出租车",
+          "words": [
+            "出租车|chu1 zu1 che1"
+          ],
+          "spoken": "chu1 zu1 che1",
+          "de": "Taxi"
+        },
+        {
+          "id": "h1-pt-hd1-c",
+          "zh": "认识",
+          "words": [
+            "认识|ren4 shi5"
+          ],
+          "spoken": "ren4 shi5",
+          "de": "kennenlernen"
+        },
+        {
+          "id": "h1-pt-hd1-d",
+          "zh": "茶",
+          "words": [
+            "茶|cha2"
+          ],
+          "spoken": "cha2",
+          "de": "Tee"
+        },
+        {
+          "id": "h1-pt-hd1-e",
+          "zh": "生病",
+          "words": [
+            "生病|sheng1 bing4"
+          ],
+          "spoken": "sheng1 bing4",
+          "de": "krank sein"
+        },
+        {
+          "id": "h1-pt-hd1-f",
+          "zh": "书",
+          "words": [
+            "书|shu1"
+          ],
+          "spoken": "shu1",
+          "de": "Bücher"
+        }
       ],
       "example": {
         "lines": [
@@ -1508,13 +2018,62 @@
         "by": "Claude",
         "date": "2026-12-01"
       },
-      "pictures": [
-        "film",
-        "katzen-2",
-        "kleid",
-        "uhr-7",
-        "telefon",
-        "jiaozi"
+      "options": [
+        {
+          "id": "h1-pt-hd2-a",
+          "zh": "电影",
+          "words": [
+            "电影|dian4 ying3"
+          ],
+          "spoken": "dian4 ying3",
+          "de": "Film"
+        },
+        {
+          "id": "h1-pt-hd2-b",
+          "zh": "猫",
+          "words": [
+            "猫|mao1"
+          ],
+          "spoken": "mao1",
+          "de": "Katzen"
+        },
+        {
+          "id": "h1-pt-hd2-c",
+          "zh": "衣服",
+          "words": [
+            "衣服|yi1 fu5"
+          ],
+          "spoken": "yi1 fu5",
+          "de": "Kleidung"
+        },
+        {
+          "id": "h1-pt-hd2-d",
+          "zh": "七点",
+          "words": [
+            "七|qi1",
+            "点|dian3"
+          ],
+          "spoken": "qi1/dian3",
+          "de": "sieben Uhr"
+        },
+        {
+          "id": "h1-pt-hd2-e",
+          "zh": "打电话",
+          "words": [
+            "打电话|da3 dian4 hua4"
+          ],
+          "spoken": "da3 dian4 hua4",
+          "de": "telefonieren"
+        },
+        {
+          "id": "h1-pt-hd2-f",
+          "zh": "饺子",
+          "words": [
+            "饺子|jiao3 zi5"
+          ],
+          "spoken": "jiao3 zi5",
+          "de": "Jiaozi"
+        }
       ],
       "example": {
         "lines": [
@@ -1730,13 +2289,64 @@
         "by": "Claude",
         "date": "2026-12-01"
       },
-      "pictures": [
-        "zug",
-        "schnee",
-        "kochen",
-        "familie",
-        "schlafen",
-        "laptop"
+      "options": [
+        {
+          "id": "h1-pt-hd3-a",
+          "zh": "火车",
+          "words": [
+            "火车|huo3 che1"
+          ],
+          "spoken": "huo3 che1",
+          "de": "Zug"
+        },
+        {
+          "id": "h1-pt-hd3-b",
+          "zh": "下雪",
+          "words": [
+            "下|xia4",
+            "雪|xue3"
+          ],
+          "spoken": "xia4/xue3",
+          "de": "Schnee"
+        },
+        {
+          "id": "h1-pt-hd3-c",
+          "zh": "做饭",
+          "words": [
+            "做饭|zuo4 fan4"
+          ],
+          "spoken": "zuo4 fan4",
+          "de": "kochen"
+        },
+        {
+          "id": "h1-pt-hd3-d",
+          "zh": "四口人",
+          "words": [
+            "四|si4",
+            "口|kou3",
+            "人|ren2"
+          ],
+          "spoken": "si4/kou3/ren2",
+          "de": "vier Personen"
+        },
+        {
+          "id": "h1-pt-hd3-e",
+          "zh": "睡觉",
+          "words": [
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "shui4 jiao4",
+          "de": "schlafen"
+        },
+        {
+          "id": "h1-pt-hd3-f",
+          "zh": "电脑",
+          "words": [
+            "电脑|dian4 nao3"
+          ],
+          "spoken": "dian4 nao3",
+          "de": "Computer"
+        }
       ],
       "example": {
         "lines": [
@@ -3173,20 +3783,69 @@
       ]
     }
   ],
-  "readPicture": [
+  "readMatch": [
     {
       "id": "h1-pt-lb1",
       "reviewed": {
         "by": "Claude",
         "date": "2026-12-01"
       },
-      "pictures": [
-        "hund",
-        "einkaufen",
-        "zug",
-        "lehrer",
-        "buch-offen",
-        "krank"
+      "options": [
+        {
+          "id": "h1-pt-lb1-a",
+          "zh": "狗",
+          "words": [
+            "狗|gou3"
+          ],
+          "spoken": "gou3",
+          "de": "Hund"
+        },
+        {
+          "id": "h1-pt-lb1-b",
+          "zh": "买东西",
+          "words": [
+            "买|mai3",
+            "东西|dong1 xi5"
+          ],
+          "spoken": "mai3/dong1 xi5",
+          "de": "einkaufen"
+        },
+        {
+          "id": "h1-pt-lb1-c",
+          "zh": "火车",
+          "words": [
+            "火车|huo3 che1"
+          ],
+          "spoken": "huo3 che1",
+          "de": "Zug"
+        },
+        {
+          "id": "h1-pt-lb1-d",
+          "zh": "老师",
+          "words": [
+            "老师|lao3 shi1"
+          ],
+          "spoken": "lao3 shi1",
+          "de": "Lehrerin oder Lehrer"
+        },
+        {
+          "id": "h1-pt-lb1-e",
+          "zh": "书",
+          "words": [
+            "书|shu1"
+          ],
+          "spoken": "shu1",
+          "de": "Buch"
+        },
+        {
+          "id": "h1-pt-lb1-f",
+          "zh": "生病",
+          "words": [
+            "生病|sheng1 bing4"
+          ],
+          "spoken": "sheng1 bing4",
+          "de": "krank sein"
+        }
       ],
       "example": {
         "line": {
@@ -3301,13 +3960,63 @@
         "by": "Claude",
         "date": "2026-12-01"
       },
-      "pictures": [
-        "auto",
-        "tee",
-        "kleid",
-        "sonne",
-        "katze",
-        "telefon"
+      "options": [
+        {
+          "id": "h1-pt-lb2-a",
+          "zh": "开车",
+          "words": [
+            "开车|kai1 che1"
+          ],
+          "spoken": "kai1 che1",
+          "de": "Auto fahren"
+        },
+        {
+          "id": "h1-pt-lb2-b",
+          "zh": "茶",
+          "words": [
+            "茶|cha2"
+          ],
+          "spoken": "cha2",
+          "de": "Tee"
+        },
+        {
+          "id": "h1-pt-lb2-c",
+          "zh": "衣服",
+          "words": [
+            "衣服|yi1 fu5"
+          ],
+          "spoken": "yi1 fu5",
+          "de": "Kleidung"
+        },
+        {
+          "id": "h1-pt-lb2-d",
+          "zh": "天气很好",
+          "words": [
+            "天气|tian1 qi4",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "tian1 qi4/hen2/hao3",
+          "de": "schönes Wetter"
+        },
+        {
+          "id": "h1-pt-lb2-e",
+          "zh": "猫",
+          "words": [
+            "猫|mao1"
+          ],
+          "spoken": "mao1",
+          "de": "Katze"
+        },
+        {
+          "id": "h1-pt-lb2-f",
+          "zh": "打电话",
+          "words": [
+            "打电话|da3 dian4 hua4"
+          ],
+          "spoken": "da3 dian4 hua4",
+          "de": "telefonieren"
+        }
       ],
       "example": {
         "line": {
@@ -3420,13 +4129,63 @@
         "by": "Claude",
         "date": "2026-12-01"
       },
-      "pictures": [
-        "wecker",
-        "flugzeug",
-        "jiaozi",
-        "singen",
-        "regen",
-        "schreiben"
+      "options": [
+        {
+          "id": "h1-pt-lb3-a",
+          "zh": "起床",
+          "words": [
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "qi3 chuang2",
+          "de": "aufstehen"
+        },
+        {
+          "id": "h1-pt-lb3-b",
+          "zh": "飞机",
+          "words": [
+            "飞机|fei1 ji1"
+          ],
+          "spoken": "fei1 ji1",
+          "de": "Flugzeug"
+        },
+        {
+          "id": "h1-pt-lb3-c",
+          "zh": "饺子",
+          "words": [
+            "饺子|jiao3 zi5"
+          ],
+          "spoken": "jiao3 zi5",
+          "de": "Jiaozi"
+        },
+        {
+          "id": "h1-pt-lb3-d",
+          "zh": "唱歌",
+          "words": [
+            "唱|chang4",
+            "歌|ge1"
+          ],
+          "spoken": "chang4/ge1",
+          "de": "singen"
+        },
+        {
+          "id": "h1-pt-lb3-e",
+          "zh": "下雨",
+          "words": [
+            "下雨|xia4 yu3"
+          ],
+          "spoken": "xia4 yu3",
+          "de": "Regen"
+        },
+        {
+          "id": "h1-pt-lb3-f",
+          "zh": "写字",
+          "words": [
+            "写|xie3",
+            "字|zi4"
+          ],
+          "spoken": "xie3/zi4",
+          "de": "schreiben"
+        }
       ],
       "example": {
         "line": {

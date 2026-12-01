@@ -14,16 +14,16 @@ const three = (id: string) => ['a', 'b', 'c'].map((c) => line(`${id}${c}`))
 const five = <T>(make: (n: number) => T) => Array.from({ length: 5 }, (_, i) => make(i + 1))
 const GAP = ['本|ben3', '喝|he1', '叫|jiao4', '呢|ne5', '太|tai4', '在|zai4']
 
-const PICS = ['a', 'b', 'c', 'd', 'e', 'f']
+const six = (id: string) => 'abcdef'.split('').map((c) => line(`${id}-${c}`))
 
 function valid() {
   return {
     level: 1,
-    hearPicture: [
+    hearWord: [
       {
         id: 'h1-pt-hb1',
-        example: { ask: heard('h1-pt-hb1-0'), pictures: ['a', 'b', 'c'], answer: 2 },
-        items: five((i) => ({ ask: heard(`h1-pt-hb1-${i}`), pictures: ['d', 'e', 'f'], answer: i % 3 })),
+        example: { ask: heard('h1-pt-hb1-0'), options: three('h1-pt-hb1-0'), answer: 2 },
+        items: five((i) => ({ ask: heard(`h1-pt-hb1-${i}`), options: three(`h1-pt-hb1-${i}`), answer: i % 3 })),
         reviewed: R,
       },
     ],
@@ -38,7 +38,7 @@ function valid() {
     hearMatch: [
       {
         id: 'h1-pt-hd1',
-        pictures: [...PICS],
+        options: six('h1-pt-hd1'),
         example: { lines: [heard('h1-pt-hd1-0-1'), heard('h1-pt-hd1-0-2', 'm')], answer: 0 },
         items: five((i) => ({ lines: [heard(`h1-pt-hd1-${i}-1`, 'm'), heard(`h1-pt-hd1-${i}-2`)], answer: i })),
         reviewed: R,
@@ -52,10 +52,10 @@ function valid() {
         reviewed: R,
       },
     ],
-    readPicture: [
+    readMatch: [
       {
         id: 'h1-pt-lb1',
-        pictures: [...PICS],
+        options: six('h1-pt-lb1'),
         example: { line: line('h1-pt-lb1-0'), answer: 3 },
         items: [0, 1, 2, 4, 5].map((answer, i) => ({ line: line(`h1-pt-lb1-${i + 1}`), answer })),
         reviewed: R,
@@ -95,7 +95,6 @@ const ctx: ExamRulesContext = {
   words,
   allowed: (k) => k !== '没|mei2',
   takenBy: (id) => (id === 'h1-l01-s01' ? 'content/hsk1/sentences.json' : undefined),
-  pictures: new Set([...PICS, 'g']),
   today: TODAY,
 }
 const check = (d: unknown) => checkExamFile(d, 1, ctx)
@@ -112,7 +111,8 @@ describe('Abschlusstest: Prüfregeln', () => {
     expect(r.problems).toEqual([])
     expect(r.notes).toEqual([])
     expect(r.sets).toBe(8)
-    expect([...r.pictures].sort()).toEqual(PICS)
+    expect(r.lineIds).toContain('h1-pt-hb1-3c')
+    expect(r.lineIds).toContain('h1-pt-lb1-f')
     expect(r.lineIds).toContain('h1-pt-hd1-5-2')
     expect(r.lineIds).toContain('h1-pt-hf1-3q')
     expect(r.lineIds).toContain('h1-pt-la1-f')
@@ -156,31 +156,33 @@ describe('Abschlusstest: Prüfregeln', () => {
     expect(changed((d) => (d.hearQuestion[0].items[0].answer = 3)).some((p) => p.includes('answer muss'))).toBe(true)
   })
 
-  it('Hören 1: drei verschiedene, bekannte Bilder je Aufgabe und eine gültige Lösung', () => {
-    expect(changed((d) => d.hearPicture[0].items[0].pictures.pop())).toContain('hearPicture h1-pt-hb1 items[0]: genau 3 Bilder (pictures) als Bild-IDs')
-    expect(changed((d) => (d.hearPicture[0].items[0].pictures[1] = 'd'))).toContain('hearPicture h1-pt-hb1 items[0]: ein Bild steht zweimal in pictures')
-    expect(changed((d) => (d.hearPicture[0].example.pictures[0] = 'x'))).toContain(
-      'hearPicture h1-pt-hb1 example: Bild „x“ steht nicht (geprüft) in content/pictures.json',
+  it('Hören 1: drei verschiedene Wörter je Aufgabe, nur gelernte, und eine gültige Lösung', () => {
+    expect(changed((d) => d.hearWord[0].items[0].options.pop())).toContain('hearWord h1-pt-hb1 items[0]: genau 3 Antworten (options), nicht 2')
+    expect(changed((d) => (d.hearWord[0].items[0].options[1].zh = d.hearWord[0].items[0].options[0].zh))).toContain(
+      'hearWord h1-pt-hb1 items[0]: zwei Antworten lauten gleich',
     )
-    expect(changed((d) => (d.hearPicture[0].items[4].answer = 3)).some((p) => p.includes('answer muss die Stelle des richtigen Bilds'))).toBe(true)
-    expect(changed((d) => delete (d.hearPicture[0].items[0].ask as { voice?: string }).voice).some((p) => p.includes('voice fehlt'))).toBe(true)
+    expect(changed((d) => (d.hearWord[0].example.options[0].words = ['没|mei2'])).some((p) => p.includes('„没|mei2“ ist bis zum Abschlusstest nicht gelernt'))).toBe(true)
+    expect(changed((d) => (d.hearWord[0].items[4].answer = 3)).some((p) => p.includes('answer muss die Stelle der richtigen Antwort'))).toBe(true)
+    expect(changed((d) => delete (d.hearWord[0].items[0].ask as { voice?: string }).voice).some((p) => p.includes('voice fehlt'))).toBe(true)
+    expect(changed((d) => ((d.hearWord[0].items[0].options[0] as Record<string, unknown>).voice = 'f')).some((p) => p.includes('Feld voice'))).toBe(true)
   })
 
-  it('Hören 3: Gespräche aus zwei Zeilen in zwei Stimmen, jedes der sechs Bilder passt einmal', () => {
+  it('Hören 3: Gespräche aus zwei Zeilen in zwei Stimmen, jedes der sechs Wörter passt einmal', () => {
     expect(changed((d) => d.hearMatch[0].items[1].lines.pop())).toContain('hearMatch h1-pt-hd1 items[1]: ein Gespräch hat 2 Zeilen (lines), nicht 1')
     expect(changed((d) => (d.hearMatch[0].items[1].lines[1].voice = 'm'))).toContain(
       'hearMatch h1-pt-hd1 items[1]: Die zwei Zeilen eines Gesprächs sprechen verschiedene Stimmen',
     )
     expect(changed((d) => (d.hearMatch[0].items[0].answer = 0)).some((p) => p.includes('passt zu genau einer Aufgabe'))).toBe(true)
     expect(changed((d) => (d.hearMatch[0].items[0].answer = 6)).some((p) => p.includes('(0 bis 5)'))).toBe(true)
-    expect(changed((d) => (d.hearMatch[0].pictures = ['a', 'b', 'c', 'd', 'e', 'g']))).toEqual([])
-    expect(changed((d) => d.hearMatch[0].pictures.pop())).toContain('hearMatch h1-pt-hd1: genau 6 Bilder (pictures) als Bild-IDs')
+    expect(changed((d) => d.hearMatch[0].options.pop())).toContain('hearMatch h1-pt-hd1: genau 6 Wörter (options, A–F), nicht 5')
+    expect(changed((d) => (d.hearMatch[0].options[2].zh = d.hearMatch[0].options[0].zh))).toContain('hearMatch h1-pt-hd1: zwei Wörter lauten gleich')
   })
 
-  it('Lesen 1: Satz ohne Stimme, jedes der sechs Bilder passt einmal', () => {
-    expect(changed((d) => (d.readPicture[0].items[2].answer = 3)).some((p) => p.includes('passt zu genau einer Aufgabe'))).toBe(true)
-    expect(changed((d) => ((d.readPicture[0].example.line as Record<string, unknown>).voice = 'f')).some((p) => p.includes('Feld voice'))).toBe(true)
-    expect(changed((d) => (d.readPicture[0].pictures[5] = 'a')).some((p) => p.includes('zweimal in pictures'))).toBe(true)
+  it('Lesen 1: Satz ohne Stimme, jedes der sechs Wörter passt einmal', () => {
+    expect(changed((d) => (d.readMatch[0].items[2].answer = 3)).some((p) => p.includes('passt zu genau einer Aufgabe'))).toBe(true)
+    expect(changed((d) => ((d.readMatch[0].example.line as Record<string, unknown>).voice = 'f')).some((p) => p.includes('Feld voice'))).toBe(true)
+    expect(changed((d) => (d.readMatch[0].options[5].zh = d.readMatch[0].options[0].zh)).some((p) => p.includes('zwei Wörter lauten gleich'))).toBe(true)
+    expect(changed((d) => (d.readMatch[0].options[1].id = 'h1-l01-s01')).some((p) => p.includes('id schon vergeben'))).toBe(true)
   })
 
   it('Lesen Teil 2: jede der sechs Antworten passt zu genau einer Aufgabe', () => {
