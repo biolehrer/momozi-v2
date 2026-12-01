@@ -215,7 +215,7 @@
       <span class="spacer">
         <span>Momo jedes Mal zeigen</span>
         <span class="muted small block"
-          >Zum Ausprobieren: Momo erklärt bei jedem Anlass, nicht nur beim ersten Mal (höchstens einmal je Runde).</span
+          >Zum Ausprobieren: Momo erklärt bei jedem Anlass, nicht nur beim ersten Mal (in Lektionen jeden Hinweis einmal je Runde).</span
         >
       </span>
       <input type="checkbox" class="switch" checked={app.settings.momoAlways} onchange={(e) => toggle('momoAlways', e)} />
