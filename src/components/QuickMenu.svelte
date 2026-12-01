@@ -2,20 +2,23 @@
   // Zahnrad oben rechts in Lektionen, Geschichten und Gesprächen: ein kleines Fenster für Einstellungen, die man mitten
   // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
   // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tone-colors.ts).
-  // Weitere Punkte kommen als eigene Zeile dazu. In Lektionen gibt es „Gerade nicht hören“ (lib/hearing.svelte.ts): Es
+  // Weitere Punkte kommen als eigene Zeile dazu: die Stimme der Wörter (Frau oder Mann, lib/audio-voice.ts), sobald die
+  // Audiodatenbank eine Männerstimme anbietet. In Lektionen gibt es „Gerade nicht hören“ (lib/hearing.svelte.ts): Es
   // gilt nur für die laufende Runde, eine kleine Zeile sagt, dass es eher ein Notbehelf ist, und solange es an ist,
   // (in Gesprächen gilt es nur für das Gespräch und hält das automatische Abspielen der Zeilen an)
   // trägt das Zahnrad einen durchgestrichenen Lautsprecher. Sprechübungen haben bewusst keinen Schalter, nur „Ich kann
   // gerade nicht sprechen“ in der Übung selbst. Im Abschlusstest ist Pinyin vor dem Start für den ganzen Versuch gewählt
   // (fixedPinyin): Statt des Umschalters steht dort nur, was gilt.
   // Eine Wahl wirkt sofort, das Fenster bleibt offen, damit man sieht, was sich ändert; es schließt mit dem Zahnrad,
-  // mit Escape, mit Antippen außerhalb oder wenn der Fokus es verlässt. Pfeiltasten wählen die Pinyin-Stufe wie bei
-  // Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
+  // mit Escape, mit Antippen außerhalb oder wenn der Fokus es verlässt. Pfeiltasten wählen in Pinyin-Stufe und Stimme
+  // wie bei Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
   import { tick } from 'svelte'
   import Icon from './Icon.svelte'
+  import { audio, offersVoice } from '../lib/audio.svelte'
+  import type { WordVoice } from '../lib/audio-voice'
   import { PINYIN_MODES, type PinyinMode } from '../lib/pinyin-mode'
   import { currentAutoStatusShort, setPinyinMode } from '../lib/pinyin-mode.svelte'
-  import { app, saveSettings } from '../lib/state.svelte'
+  import { app, saveSettings, setVoice } from '../lib/state.svelte'
 
   let {
     open = $bindable(false),
@@ -36,6 +39,12 @@
   } = $props()
 
   const LABEL: Record<PinyinMode, string> = { immer: 'Immer', automatisch: 'Automatisch', aus: 'Aus' }
+  const VOICES: { id: WordVoice; label: string }[] = [
+    { id: 'f', label: 'Frau' },
+    { id: 'm', label: 'Mann' },
+  ]
+  /** Umschalter nur, wenn die Audiodatenbank die Männerstimme anbietet */
+  const voiceChoice = $derived(audio.ready && offersVoice('m'))
 
   let root = $state<HTMLElement | null>(null)
   let button = $state<HTMLButtonElement | null>(null)
@@ -72,13 +81,17 @@
       return hide()
     }
     const step = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0
-    const list = radios()
-    const i = list.indexOf(document.activeElement as HTMLElement)
-    if (!step || i < 0) return
+    // Pfeiltasten bleiben in der Gruppe (Pinyin-Stufe oder Stimme), in der der Fokus steht
+    const active = document.activeElement as HTMLElement | null
+    const group = active?.closest('[role="radiogroup"]')
+    if (!step || !active || !group) return
+    const list = [...group.querySelectorAll<HTMLElement>('[role="radio"]')]
+    const i = list.indexOf(active)
+    if (i < 0) return
     e.preventDefault()
-    const k = (i + step + list.length) % list.length
-    list[k].focus()
-    void choose(PINYIN_MODES[k])
+    const next = list[(i + step + list.length) % list.length]
+    next.focus()
+    next.click()
   }
 
   function onpointerdown(e: PointerEvent) {
@@ -131,6 +144,17 @@
         </span>
         <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => setToneColors(e.currentTarget.checked)} />
       </label>
+      {#if voiceChoice}
+        <div class="row stacked">
+          <span class="label" id="quick-voice">Stimme der Wörter</span>
+          <div class="seg" role="radiogroup" aria-labelledby="quick-voice">
+            {#each VOICES as v (v.id)}
+              {@const on = app.settings.voice === v.id}
+              <button role="radio" aria-checked={on} tabindex={on ? 0 : -1} onclick={() => setVoice(v.id)}>{v.label}</button>
+            {/each}
+          </div>
+        </div>
+      {/if}
       {#if onhearing}
         <label class="row">
           <span class="row-text">
@@ -251,6 +275,13 @@
     padding-top: 12px;
     border-top: 1px solid var(--line);
     cursor: pointer;
+  }
+  /* Stimme: Bezeichnung über dem Umschalter, wie die Pinyin-Stufe oben */
+  .row.stacked {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    cursor: default;
   }
   .row-text {
     flex: 1;
