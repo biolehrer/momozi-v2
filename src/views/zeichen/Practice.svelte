@@ -382,11 +382,12 @@
               <div><strong><CountUp to={session.stats.good} /></strong><span>gewusst</span></div>
               <div><strong><CountUp to={session.stats.again} /></strong><span>nochmal</span></div>
             </div>
-            {#if streak.days > 0}
-              <div class="streak-row rise" class:ignite={!todayBefore && streak.today} style:--d="0.8s">
+            <!-- die Serie nur, wenn sie mit dieser Runde gewachsen ist (erste Übung des Tages) -->
+            {#if !todayBefore && streak.today}
+              <div class="streak-row rise ignite" style:--d="0.8s">
                 <span class="flame"><Icon name="flame" size={20} /></span>
                 <span><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</span>
-                {#if !todayBefore && streak.today}<span class="plus">+1</span>{/if}
+                <span class="plus">+1</span>
               </div>
             {/if}
           {/if}
