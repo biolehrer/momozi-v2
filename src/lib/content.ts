@@ -102,9 +102,10 @@ export const NODE_KINDS: readonly NodeKind[] = ['training', 'geschichte', 'gespr
 export type TextKind = Exclude<NodeKind, 'training'>
 /**
  * Knoten, die der Pfad selbst einfügt und die nicht in lessons.json stehen. zeichen: ein paar Zeichen aus den Lektionen
- * davor mit Strichfolge schreiben (zeichenNodes)
+ * davor mit Strichfolge schreiben (zeichenNodes); aussprache: freiwilliger Einstieg in Pinyin und Töne vor Lektion 1
+ * (withAussprache)
  */
-export type PathOnlyKind = 'zeichen'
+export type PathOnlyKind = 'zeichen' | 'aussprache'
 /** Art eines weiteren Knotens im Pfad: aus lessons.json oder vom Pfad eingefügt */
 export type StepNodeKind = NodeKind | PathOnlyKind
 
@@ -447,13 +448,15 @@ export interface PathNodeEntry extends Omit<PathNode, 'kind'> {
   write?: string[]
   /** Zeichen-Knoten: die Lektionen, aus denen sie stammen (ids, in Pfad-Reihenfolge) */
   covers?: string[]
+  /** freiwillig (Aussprache): sperrt nichts, ist nie als Nächstes dran und zählt weder zur Einheit noch zu den XP */
+  optional?: boolean
 }
 
 /** Schritt im Pfad: Lektion oder weiterer Knoten (an `kind` zu unterscheiden, isNodeStep) */
 export type PathStep = PathLesson | PathNodeEntry
 
 export function isNodeStep(step: PathStep): step is PathNodeEntry {
-  return step.kind === 'zeichen' || (NODE_KINDS as readonly string[]).includes(step.kind)
+  return step.kind === 'zeichen' || step.kind === 'aussprache' || (NODE_KINDS as readonly string[]).includes(step.kind)
 }
 
 /** Symbol und Lernziel einer Einheit für ihre Schritte im Pfad (nur, was sie hat) */
@@ -629,6 +632,36 @@ export function withoutWriting(nodes: readonly PathNodeEntry[]): PathNodeEntry[]
   return nodes.filter((n) => n.kind !== 'zeichen')
 }
 
+/** id des Knotens „Aussprache“ vor Lektion 1 von HSK 1 */
+export const AUSSPRACHE_ID = 'h1-aussprache'
+
+/**
+ * Freiwilliger Startknoten „Aussprache“: steht vor der ersten Lektion von HSK 1 und führt zu „Pinyin lernen“ und „Töne“
+ * unter „Üben“. Er sperrt nichts (optional), ist nie „Als Nächstes“ dran und bringt keine XP; sein Stand ist der von
+ * „Pinyin lernen“ (Path.svelte). Ohne HSK-1-Lektion im Pfad bleiben die Knoten, wie sie sind.
+ */
+export function withAussprache(path: readonly PathLesson[], nodes: readonly PathNodeEntry[]): PathNodeEntry[] {
+  const first = path.find((l) => l.level === 1)
+  if (!first) return [...nodes]
+  const { level, unitId, unitTitle, unitNumber, unitIcon, unitGoal } = first
+  const node: PathNodeEntry = {
+    id: AUSSPRACHE_ID,
+    kind: 'aussprache',
+    title: 'Aussprache',
+    level,
+    unitId,
+    unitTitle,
+    unitNumber,
+    ...(unitIcon ? { unitIcon } : {}),
+    ...(unitGoal ? { unitGoal } : {}),
+    at: first.index,
+    optional: true,
+  }
+  // vor allen anderen Knoten an dieser Stelle
+  const i = nodes.findIndex((n) => n.at >= first.index)
+  return i < 0 ? [...nodes, node] : [...nodes.slice(0, i), node, ...nodes.slice(i)]
+}
+
 /** Welche Lektionen etwa ein Training übt: „Lektion 7“, „Lektion 4 und 5“, „Lektion 1 bis 3“ (leer: „“) */
 export function lessonRange(lessons: readonly Pick<PathLesson, 'number'>[]): string {
   const first = lessons[0]
@@ -641,7 +674,8 @@ export function lessonRange(lessons: readonly Pick<PathLesson, 'number'>[]): str
 /**
  * Adresse eines Schritts in der App: Lektion und Training laufen als Übungsrunde (#/lektion), Geschichte und Gespräch
  * haben ihre eigene Seite zum Lesen (#/geschichte, #/gespraech), der Abschlusstest seine Prüfungsseite (#/pruefung),
- * ein Zeichen-Knoten eine Runde unter „Zeichen üben“ (#/zeichen/pfad)
+ * ein Zeichen-Knoten eine Runde unter „Zeichen üben“ (#/zeichen/pfad), der Knoten „Aussprache“ „Pinyin lernen“
+ * (#/pinyin)
  */
 export function stepPath(step: Pick<PathStep, 'id' | 'kind'>): string {
   const page =
@@ -652,6 +686,7 @@ export function stepPath(step: Pick<PathStep, 'id' | 'kind'>): string {
         : step.kind === 'zeichen'
           ? 'zeichen/pfad'
           : 'lektion'
+  if (step.kind === 'aussprache') return '/pinyin'
   return `/${page}?id=${encodeURIComponent(step.id)}`
 }
 
@@ -668,11 +703,11 @@ export function nextStepLabel(step: Pick<PathStep, 'kind'>): string {
   return NEXT_LABEL[step.kind] ?? 'Nächste Lektion'
 }
 
-/** Der nächste Schritt nach `id`, den man schon machen kann (übersprungen: Podcasts ohne Aufnahme) */
+/** Der nächste Schritt nach `id`, den man schon machen kann (übersprungen: Podcasts ohne Aufnahme, freiwillige Knoten) */
 export function stepAfter(steps: readonly PathStep[], id: string): PathStep | undefined {
   const i = steps.findIndex((s) => s.id === id)
   if (i < 0) return undefined
-  return steps.slice(i + 1).find((s) => !(isNodeStep(s) && s.soon))
+  return steps.slice(i + 1).find((s) => !(isNodeStep(s) && (s.soon || s.optional)))
 }
 
 /** Einheit im Pfad mit ihren Lektionen und Knoten */

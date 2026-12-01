@@ -23,6 +23,8 @@ export const LESSON_XP: Readonly<Record<LessonKind | StepNodeKind, number>> = {
   gespraech: 10,
   podcast: 10,
   zeichen: 10,
+  // freiwillig, ohne XP (zählt nicht zum Stand der Stufe)
+  aussprache: 0,
 }
 /** XP für eine freie Wiederholung im Pfad */
 export const REVIEW_XP = 5
@@ -105,17 +107,25 @@ export function lessonStates(path: readonly PathLesson[], done: ReadonlySet<stri
  * dem letzten geschafften; davor Ausgelassenes bleibt frei (etwa ein Training, das es beim Lernen noch nicht gab).
  * Ebenso nach einem Sprung (`start`: Stelle des ersten Schritts der Einheit, zu der man vorgesprungen ist,
  * placement.ts): Alles davor bleibt frei, dran ist der erste offene Schritt ab dort. Alles danach ist gesperrt, außer im
- * Testmodus (`unlockAll`). Knoten, die es noch nicht gibt (`soon`), halten nichts auf.
+ * Testmodus (`unlockAll`). Knoten, die es noch nicht gibt (`soon`), halten nichts auf, freiwillige (`optional`,
+ * „Aussprache“) sind immer offen oder geschafft und nie als Nächstes dran.
  */
-export function stepStates(steps: readonly { id: string; soon?: boolean }[], done: ReadonlySet<string>, unlockAll = false, start = -1): StepState[] {
+export function stepStates(
+  steps: readonly { id: string; soon?: boolean; optional?: boolean }[],
+  done: ReadonlySet<string>,
+  unlockAll = false,
+  start = -1,
+): StepState[] {
   let last = start - 1
   steps.forEach((s, i) => {
-    if (done.has(s.id)) last = Math.max(last, i)
+    if (done.has(s.id) && !s.optional) last = Math.max(last, i)
   })
-  const current = steps.findIndex((s, i) => i > last && !s.soon && !done.has(s.id))
+  const current = steps.findIndex((s, i) => i > last && !s.soon && !s.optional && !done.has(s.id))
   return steps.map((s, i) => {
     if (s.soon) return 'soon'
     if (done.has(s.id)) return 'done'
+    // freiwillig: immer offen, nie als Nächstes dran
+    if (s.optional) return 'open'
     if (i === current) return 'current'
     return i <= last || unlockAll ? 'open' : 'locked'
   })
@@ -135,7 +145,7 @@ export interface LevelSummary {
 
 /**
  * Stand je HSK-Stufe aus dem Lernstand je Lektion und Knoten; Stufen ohne Lektionen erscheinen mit 0 Lektionen.
- * Knoten, die es noch nicht gibt (`soon`), zählen nicht.
+ * Knoten, die es noch nicht gibt (`soon`), und freiwillige (`optional`) zählen nicht.
  */
 export function levelSummaries(
   path: readonly PathLesson[],
@@ -146,7 +156,7 @@ export function levelSummaries(
   return levels.map((level) => {
     const inLevel = path.filter((l) => l.level === level)
     const done = (l: PathLesson) => partsDone(records.get(l.id), partCount(l))
-    const nodesIn = nodes.filter((n) => n.level === level && !n.soon)
+    const nodesIn = nodes.filter((n) => n.level === level && !n.soon && !n.optional)
     const nodeDone = (n: PathNodeEntry) => records.get(n.id)?.doneAt !== undefined
     return {
       level,
@@ -162,10 +172,10 @@ export function levelSummaries(
  * Stelle der nächsten offenen Lektion im Pfad (ab `from`, nach einem Sprung die erste Lektion der Zieleinheit); alle
  * geschafft: Länge des Pfads
  */
-/** so viele neue Lektionen lang steht oben im Lernpfad die Karte „Neu im Chinesischen?“ */
+/** so viele neue Lektionen lang stellt Momo sich beim ersten Öffnen noch vor (Hinweis `hallo`) */
 export const BEGINNER_LESSONS = 3
 
-/** Anfangszeit: noch keine BEGINNER_LESSONS neuen Lektionen geschafft (Karte „Neu im Chinesischen?“) */
+/** Anfangszeit: noch keine BEGINNER_LESSONS neuen Lektionen geschafft (Momo stellt sich vor) */
 export function beginnerPhase(path: readonly Pick<PathLesson, 'id' | 'kind'>[], done: ReadonlySet<string>): boolean {
   let n = 0
   for (const l of path) if (l.kind === 'neu' && done.has(l.id)) n++
@@ -191,17 +201,26 @@ export interface UnitDone {
 
 /**
  * Ist mit dem gerade erstmals ganz geschafften Schritt `id` seine Einheit fertig (alle Schritte außer „kommt später“
- * geschafft)? Dann die Einheit, sonst null. Weil der Schritt vorher offen war, war es die Einheit auch: Der Abschluss
+ * und freiwilligen geschafft)? Dann die Einheit, sonst null. Weil der Schritt vorher offen war, war es die Einheit auch: Der Abschluss
  * der Einheit kommt so genau einmal.
  */
 export function unitJustDone(
-  steps: readonly { id: string; unitId: string; level: number; unitNumber: number; unitTitle: string; unitIcon?: string; soon?: boolean }[],
+  steps: readonly {
+    id: string
+    unitId: string
+    level: number
+    unitNumber: number
+    unitTitle: string
+    unitIcon?: string
+    soon?: boolean
+    optional?: boolean
+  }[],
   done: ReadonlySet<string>,
   id: string,
 ): UnitDone | null {
   const step = steps.find((s) => s.id === id)
   if (!step || !done.has(id)) return null
-  const unit = steps.filter((s) => s.level === step.level && s.unitId === step.unitId && !s.soon)
+  const unit = steps.filter((s) => s.level === step.level && s.unitId === step.unitId && !s.soon && !s.optional)
   if (!unit.every((s) => done.has(s.id))) return null
   return { number: step.unitNumber, title: step.unitTitle, ...(step.unitIcon ? { icon: step.unitIcon } : {}) }
 }

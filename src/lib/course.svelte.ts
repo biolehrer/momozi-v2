@@ -27,6 +27,7 @@ import {
   type StoryFile,
   type WordPart,
   type WordPartsFile,
+  withAussprache,
   withoutWriting,
   zeichenNodes,
 } from './content'
@@ -160,7 +161,9 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     .map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
   // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte); ist „Zeichen
   // schreiben im Lernpfad“ aus (Optionen), läuft der Pfad ohne sie. Beide Fassungen stehen fest, der Schalter wählt
-  const nodes = zeichenNodes(path, fromFiles)
+  // vorn in HSK 1 der freiwillige Knoten „Aussprache“, wenn es „Pinyin lernen“ gibt
+  const withStart = pinyin && isReviewed(pinyin.reviewed) ? withAussprache(path, fromFiles) : fromFiles
+  const nodes = zeichenNodes(path, withStart)
   const withWriting = { nodes, steps: pathSteps(path, nodes) }
   const plain = withoutWriting(nodes)
   const without = { nodes: plain, steps: pathSteps(path, plain) }

@@ -45,6 +45,7 @@
   import { audio, audioIndex } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import {
+    AUSSPRACHE_ID,
     isNodeStep,
     lessonRange,
     partCount,
@@ -65,7 +66,9 @@
   import { dueSummary, tooMuchDue } from '../lib/memory'
   import { go, route } from '../lib/router.svelte'
   import { greetDue } from '../lib/momo/hints'
-  import { momo, queueMomo, showMomo } from '../lib/momo/momo.svelte'
+  import { momo, queueMomo } from '../lib/momo/momo.svelte'
+  import { allStages, doneCount } from '../lib/pinyin-course'
+  import { loadPinyinProgress, pinyinProgress } from '../lib/pinyin-progress.svelte'
   import { app } from '../lib/state.svelte'
   import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
@@ -78,15 +81,21 @@
     void progress.lessons
     return doneLessons()
   })
+  // Knoten „Aussprache“ (freiwillig, vor Lektion 1): sein Stand ist der von „Pinyin lernen“
+  void loadPinyinProgress()
+  const pinyinTotal = data.pinyin ? allStages(data.pinyin).length : 0
+  const pinyinDone = $derived(data.pinyin ? doneCount(data.pinyin, pinyinProgress.value) : 0)
+  /** geschafft: Lektionen und Knoten, dazu „Aussprache“, sobald alle Etappen von „Pinyin lernen“ geschafft sind */
+  const doneSteps = $derived(pinyinTotal && pinyinDone >= pinyinTotal ? new Set([...done, AUSSPRACHE_ID]) : done)
   /** nach einem Sprung: Stelle der Einheit, zu der man gesprungen ist (davor bleibt alles offen) */
-  const states = $derived(stepStates(data.steps, done, app.settings.unlockAll, unitStart(data.steps, progress.jump)))
+  const states = $derived(stepStates(data.steps, doneSteps, app.settings.unlockAll, unitStart(data.steps, progress.jump)))
   /** Zustand je Schritt (nach id) */
   const stateOf = $derived(new Map(data.steps.map((s, i) => [s.id, states[i]])))
   const summaries = $derived(levelSummaries(data.path, progress.lessons, data.levels, data.nodes))
   /** Teile eines Schritts: Lektionen haben meist mehrere, die anderen Knoten einen */
-  const totalOf = (s: PathStep) => (isNodeStep(s) ? 1 : partCount(s))
-  /** geschaffte Teile eines Schritts */
-  const partsOf = (s: PathStep) => partsDone(progress.lessons.get(s.id), totalOf(s))
+  const totalOf = (s: PathStep) => (s.kind === 'aussprache' ? pinyinTotal : isNodeStep(s) ? 1 : partCount(s))
+  /** geschaffte Teile eines Schritts („Aussprache“: Etappen von „Pinyin lernen“) */
+  const partsOf = (s: PathStep) => (s.kind === 'aussprache' ? Math.min(pinyinDone, pinyinTotal) : partsDone(progress.lessons.get(s.id), totalOf(s)))
   const level = $derived(currentLevel(data.path, done, Math.max(0, unitStart(data.path, progress.jump))))
   /** Stelle des nächsten Schritts (-1: alles geschafft) */
   const current = $derived(states.indexOf('current'))
@@ -150,13 +159,8 @@
 
   let picker = $state(false)
   /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe in der Kopfzeile) */
-  /** Karte „Neu im Chinesischen?“ oben, bis die ersten Lektionen geschafft sind */
+  /** Anfangszeit, bis die ersten Lektionen geschafft sind: Nur dann stellt Momo sich beim ersten Öffnen vor */
   const beginner = $derived(beginnerPhase(data.path, done))
-  /** Momo erklärt kurz Zeichen, Pinyin und Töne; auf der zweiten Seite bleibt der Tab „Üben“ scharf. Ohne seinen Text: Töne */
-  function explainBasics() {
-    const shown = showMomo(['einstieg'], { spot: (_, page) => (page === 1 ? document.querySelector('.tabbar [data-tab="/ueben"]') : null) })
-    if (!shown) go('/toene')
-  }
   let streakOpen = $state(false)
   // Tagesserie oben: Ist sie gewachsen, seit die Anzeige sie zuletzt zeigte (etwa nach der ersten Lektion des Tages),
   // zählt die Zahl beim Zurückkommen einmal sichtbar weiter und die Anzeige leuchtet kurz auf
@@ -254,7 +258,7 @@
    * Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts. Zeichen-Knoten
    * tragen statt eines Symbols das Zeichen 字, wie die Kachel „Zeichen üben“ unter „Üben“.
    */
-  const KIND_ICONS: Readonly<Record<Exclude<PathStep['kind'], 'zeichen'>, IconName>> = {
+  const KIND_ICONS: Readonly<Record<Exclude<PathStep['kind'], 'zeichen' | 'aussprache'>, IconName>> = {
     neu: 'pencil',
     wiederholung: 'clipboardCheck',
     test: 'trophy',
@@ -284,6 +288,8 @@
         return { title: 'Training', sub: trainingLabel(s) }
       case 'zeichen':
         return { title: s.title, sub: zeichenLabel(s) }
+      case 'aussprache':
+        return { title: s.title, sub: 'Pinyin und Töne · freiwillig' }
       case 'geschichte':
         return { title: s.title, sub: 'Geschichte' }
       case 'gespraech':
@@ -298,10 +304,11 @@
     if (s.kind === 'test') return s.title
     if (!isNodeStep(s)) return `Lektion ${s.number} · ${s.title}`
     if (s.kind === 'zeichen') return `${s.title} · ${zeichenLabel(s)}`
+    if (s.kind === 'aussprache') return `${s.title} · Pinyin und Töne`
     return `${KIND_NAMES[s.kind]} · ${s.kind === 'training' ? trainingLabel(s) : s.title}`
   }
 
-  const KIND_NAMES: Readonly<Record<Exclude<PathNodeEntry['kind'], 'zeichen'>, string>> = {
+  const KIND_NAMES: Readonly<Record<Exclude<PathNodeEntry['kind'], 'zeichen' | 'aussprache'>, string>> = {
     training: 'Training',
     geschichte: 'Geschichte',
     gespraech: 'Gespräch',
@@ -379,16 +386,6 @@
 
 <div class="page no-dock">
   <div class="main" bind:this={way}>
-    {#if data.tones && beginner}
-      <button class="card tones-hint" aria-haspopup="dialog" onclick={explainBasics}>
-        <span class="hint-marks" aria-hidden="true"><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span>
-        <span class="hint-text">
-          <strong>Neu im Chinesischen?</strong>
-          <span class="muted small">Kurz erklärt: Zeichen, Pinyin und Töne.</span>
-        </span>
-        <Icon name="chevron" />
-      </button>
-    {/if}
     {#each shownUnits as u (u.id)}
       {@const shape = shapes.get(u.id)}
       <section class="unit tint {unitHue(u.number)}" aria-labelledby="unit-{u.id}">
@@ -440,7 +437,9 @@
                     {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={84} stroke={5} />{/if}
                     <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
                     <span class="dot" class:ringed={ring}
-                      >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else}<Icon
+                      >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else if s.kind === 'aussprache'}<span class="glyph latin"
+                          >ā</span
+                        >{:else}<Icon
                           name={KIND_ICONS[s.kind]}
                           size={30}
                         />{/if}</span
@@ -568,6 +567,9 @@
           >
         </p>
       {/if}
+      {#if l.kind === 'aussprache'}
+        {@render aussprache(n, total)}
+      {:else}
       {#if l.goal}<p class="goal">{l.goal}</p>{/if}
       {#if l.kind === 'zeichen'}
         <p class="goal">Ein paar Zeichen aus den Lektionen davor: erst die Strichfolge ansehen und nachzeichnen, dann aus dem Kopf schreiben.</p>
@@ -612,9 +614,37 @@
         {/if}
         <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
       {/if}
+      {/if}
     </div>
   </Popup>
 {/if}
+
+<!-- Fenster des Knotens „Aussprache“: kurz erklärt, Stand von „Pinyin lernen“, dorthin und zu den Tönen; freiwillig (zu: Kreuz oder Wischen) -->
+{#snippet aussprache(n: number, total: number)}
+  <p class="goal">
+    Chinesisch schreibt man mit Zeichen, jedes steht für eine Silbe. Wie ein Zeichen klingt, zeigt das Pinyin darüber, eine
+    Umschrift in lateinischen Buchstaben. Viele Buchstaben spricht man darin anders aus als im Deutschen, etwa x, q oder zh.
+    Lern Pinyin deshalb am besten zuerst, sonst prägt sich eine falsche Aussprache ein.
+  </p>
+  <p class="goal">
+    Dazu kommen vier Töne, sie ändern die Bedeutung: <span class="tone1">ā</span> bleibt hoch, <span class="tone2">á</span> steigt,
+    <span class="tone3">ǎ</span> sinkt und steigt wieder, <span class="tone4">à</span> fällt. So heißt <span class="nowrap">mā Mama</span>,
+    <span class="nowrap">mǎ dagegen Pferd.</span>
+  </p>
+  <div class="pop-parts">
+    <span class="segments" aria-hidden="true">
+      {#each Array.from({ length: total }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
+    </span>
+    <span class="small muted"
+      >{n >= total ? `Pinyin: alle ${total} Etappen geschafft` : n ? `Pinyin: ${n} von ${total} Etappen geschafft` : `Pinyin: ${total} kurze Etappen`}</span
+    >
+  </div>
+  <button class="btn primary block start" onclick={() => go('/pinyin')}
+    >{n >= total ? 'Pinyin wiederholen' : n ? 'Weiter mit Pinyin' : 'Pinyin lernen'}</button
+  >
+  {#if data.tones}<button class="btn block tones-btn" onclick={() => go('/toene')}>Töne hören</button>{/if}
+  <p class="optional-hint small muted">Freiwillig: Du kannst auch gleich mit Lektion 1 anfangen. Beides findest du jederzeit unter „Üben“.</p>
+{/snippet}
 
 <!-- gesperrt: antippbar, damit es eine Rückmeldung gibt (kurz rot, das Schloss wackelt); öffnet nichts -->
 {#snippet lockButton()}
@@ -680,40 +710,6 @@
 {/if}
 
 <style>
-  .tones-hint {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    width: 100%;
-    text-align: left;
-    color: var(--ink);
-    font: inherit;
-    cursor: pointer;
-  }
-  .tones-hint :global(svg:last-child) {
-    color: var(--muted);
-    flex-shrink: 0;
-  }
-  .hint-marks {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    width: 44px;
-    flex-shrink: 0;
-    font-size: 1.15rem;
-    font-weight: 700;
-    line-height: 1.15;
-    text-align: center;
-  }
-  .hint-text {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-  }
-  /* Hinweis für Anfänger über dem Weg */
-  .main > .tones-hint {
-    margin-bottom: 16px;
-  }
   /* Kopfzeile: Stufe, Tagesserie, XP als kleine Knöpfe */
   .status {
     display: flex;
@@ -1212,6 +1208,13 @@
     font-size: 30px;
     line-height: 1;
   }
+  /* Knoten „Aussprache“: ā wie auf der Kachel „Töne“, etwas tiefer gesetzt, damit es optisch mittig sitzt */
+  .glyph.latin {
+    font-family: inherit;
+    font-size: 32px;
+    font-weight: 700;
+    transform: translateY(-2px);
+  }
   /* Podcast ohne Aufnahme: gestrichelter Rand, Symbol blass */
   .stop.soon .dot {
     border-style: dashed;
@@ -1380,6 +1383,17 @@
   }
   .due-btn + .start {
     margin-top: 10px;
+  }
+  /* Fenster „Aussprache“: Töne als zweiter Weg (umrandet), darunter leise, dass alles freiwillig ist */
+  .tones-btn {
+    margin-top: 10px;
+    background: transparent;
+    border: 1.5px solid var(--u);
+    color: var(--u);
+  }
+  .optional-hint {
+    margin: 14px 0 0;
+    line-height: 1.45;
   }
   /* Fenster „Zu Einheit N springen?“: Ziel, was übersprungen wird, zwei Wege als große Knöpfe */
   .jump-target {
