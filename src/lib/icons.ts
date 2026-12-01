@@ -67,6 +67,8 @@ export const ICONS = {
   kite: 'M12 2.5 18 9l-6 8.5L6 9l6-6.5ZM6 9h12M12 2.5v15M12 17.5c-1.5 1.2 1.5 2.3 0 3.5',
   camera:
     'M4.5 7.5h3L9 5h6l1.5 2.5h3A1.5 1.5 0 0 1 21 9v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18V9a1.5 1.5 0 0 1 1.5-1.5ZM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z',
+  // Teeschale mit Dampf: Kultur-Karten (GrammarText.svelte), Hintergrund zum Lesen statt Lernstoff
+  teacup: 'M8.5 3.5c-1 1.2 1 2.3 0 3.5M12.5 3.5c-1 1.2 1 2.3 0 3.5M4.5 10.5h12V13a6 6 0 0 1-12 0v-2.5ZM16.5 11.5h1.25a2.25 2.25 0 0 1 0 4.5H16M3 21h15',
   // Drei Bausteine: Grammatik unter „Üben“ (Regeln nachlesen und mit Sätzen aus Bausteinen üben)
   blocks: 'M3.5 13.5h7v6.5h-7zM13.5 13.5h7v6.5h-7zM8.5 4.5h7v6.5h-7z',
   // Bildschirm mit Abspielzeichen: Bereich mit echten Clips (lib/clips.ts, ruht)

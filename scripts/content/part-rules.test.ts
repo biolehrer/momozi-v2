@@ -54,6 +54,16 @@ describe('checkParts', () => {
     expect(check(good.slice(0, 3))).toEqual(['Teil 3: führt eine Regel ein, danach fehlt ein Teil zum Üben ohne neue Regel'])
   })
 
+  it('Kultur-Karten zum Lesen zählen nicht als Regel', () => {
+    const parts = structuredClone(good)
+    parts[1].grammar = ['k1']
+    parts[3].grammar = ['k2']
+    const isRule = (g: string) => !g.startsWith('k')
+    expect(checkParts(lesson(parts), parts, wordsOf, examplesOf, isRule)).toEqual([])
+    parts[0].grammar = ['g1', 'k1']
+    expect(checkParts(lesson(parts), parts, wordsOf, examplesOf, isRule)).toEqual([])
+  })
+
   it('verlangt genug, aber nicht zu viele eigene Sätze; Wiederholungen zählen nicht', () => {
     const few = structuredClone(good)
     few[3].practice = ['c', 'd']

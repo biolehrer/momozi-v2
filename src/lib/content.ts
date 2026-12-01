@@ -667,6 +667,15 @@ export function insertKind(title: string): { label: 'Grammatik' | 'Kultur'; titl
   return m ? { label: 'Kultur', title: m[1] } : { label: 'Grammatik', title }
 }
 
+/**
+ * Kultur-Karte zum Lesen: ein Kultur-Einschub ohne Beispielsätze (`examples` leer). Die Lektion zeigt sie an ihrer Stelle
+ * im Teil, danach wird nichts dazu gebaut und nichts abgefragt. Sie zählt nicht als neue Regel des Teils und hat keine
+ * Runde unter „Üben“ → Grammatik; nachlesen lässt sie sich dort und im Lehrplan.
+ */
+export function isReadingCard(point: Pick<GrammarPoint, 'title' | 'examples'>): boolean {
+  return insertKind(point.title).label === 'Kultur' && !point.examples.length
+}
+
 /** Alle neuen Wörter einer Lektion (oder eines Teils): HSK-Wörter und Zusatzwörter */
 export function newWordsOf(lesson: { readonly words: readonly string[]; readonly extra?: readonly string[] }): string[] {
   return [...lesson.words, ...(lesson.extra ?? [])]

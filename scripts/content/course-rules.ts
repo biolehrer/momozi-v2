@@ -18,12 +18,16 @@
 //   - weitere Knoten (Training, Geschichte, Podcast): ohne eigene Listen; Training nur nach neuem Stoff; Geschichten
 //     und Podcasts stehen genau einmal im Pfad, ihre Zeilen sind geformt wie Sätze und nutzen nur bis dahin gelernte
 //     Wörter, Fragen haben 2 bis 4 Antworten
+//   - Kultur-Karten zum Lesen (Kultur-Einschub ohne Beispielsätze, isReadingCard in src/lib/content.ts): brauchen keine
+//     Lernsätze, zählen nicht als neue Regel eines Teils und bleiben kurz (höchstens READING_EXPLAIN_MAX Absätze)
 //   - Pinyin über den chinesischen Stellen der Grammatiktexte (src/lib/zh-text.ts): Pinyin in Klammern passt zu den
 //     Zeichen; jede Stelle hat eindeutiges Pinyin, außer 儿 allein (gemeint ist das Zeichen als Endung)
 import {
   EXTRA_KINDS,
   GRAMMAR_OWN_SENTENCES_MIN,
+  insertKind,
   introducedSentencesOf,
+  isReadingCard,
   newWordsOf,
   NODE_KINDS,
   PART_LISTS,
@@ -97,6 +101,8 @@ export interface CourseReport {
 
 type Obj = Record<string, unknown>
 const isObj = (v: unknown): v is Obj => !!v && typeof v === 'object' && !Array.isArray(v)
+/** Kultur-Karte zum Lesen (isReadingCard), auch bei unvollständigen Daten */
+const readingCard = (g: GrammarPoint): boolean => typeof g.title === 'string' && Array.isArray(g.examples) && isReadingCard(g)
 
 /** Satzzeichen, die in Sätzen vorkommen dürfen (gelesen werden nur die in PUNCT_SPOKEN, sentence.ts) */
 const ZH_PUNCT = new Set([...'，、。？！：；“”‘’…'])
@@ -282,6 +288,11 @@ export function isPermutationOf(plain: string, pieces: readonly string[]): boole
 }
 
 const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'alt']
+/**
+ * Höchstzahl der Absätze einer Kultur-Karte zum Lesen: Sie ist ein kurzer Einschub zwischen den Übungen, kein Text zum
+ * Durcharbeiten (Wunsch des Nutzers: Kultur kurz und knapp)
+ */
+export const READING_EXPLAIN_MAX = 3
 const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'patterns', 'examples', 'pitfalls', 'reviewed']
 /**
  * Höchstlänge der Szene einer Lektion: ein kurzer Satz, damit die Anzeige dezent bleibt. Ausführliche Beschreibungen
@@ -371,7 +382,11 @@ function checkGrammarForm(o: Obj, level: number, today: string): Problems {
     })
   const ex = stringList(o, 'examples', true)
   p.push(...ex.problems)
-  if (!ex.list.length && !ex.problems.length) p.push('examples: mindestens ein Beispielsatz')
+  // Ein Kultur-Einschub ohne Beispielsätze ist eine Karte zum Lesen (isReadingCard): kurz, danach wird nichts gebaut
+  const culture = typeof o.title === 'string' && insertKind(o.title).label === 'Kultur'
+  if (!ex.list.length && !ex.problems.length && !culture) p.push('examples: mindestens ein Beispielsatz')
+  if (culture && !ex.list.length && explain.list.length > READING_EXPLAIN_MAX)
+    p.push(`explain: ${explain.list.length} Absätze, eine Kultur-Karte zum Lesen hat höchstens ${READING_EXPLAIN_MAX}`)
   const pit = stringList(o, 'pitfalls', false)
   p.push(...pit.problems)
   pit.list.forEach((t, i) => p.push(...checkGermanText(`pitfalls[${i}]`, t)))
@@ -1142,7 +1157,8 @@ export function checkCourse(input: CourseInput): CourseReport {
       partsOf(L).forEach((part, i) => {
         const unit = L.parts ? 'dieses Teils' : 'dieser Lektion'
         for (const { grammar: g, sentences: own } of sentencesByGrammar(part, examplesOf).groups) {
-          if (grammar.has(g) && own.length < GRAMMAR_OWN_SENTENCES_MIN)
+          const entry = grammar.get(g)
+          if (entry && !readingCard(entry.g) && own.length < GRAMMAR_OWN_SENTENCES_MIN)
             c.one(
               where,
               `${L.parts ? `Teil ${i + 1}: ` : ''}Grammatikpunkt „${g}“ hat ${own.length} eigene Lernsätze, nötig sind ${GRAMMAR_OWN_SENTENCES_MIN}: Lernsätze ${unit} unter seinen examples eintragen (ein Satz zählt beim letzten Grammatikpunkt ${L.parts ? 'des Teils' : 'der Lektion'}, der ihn nennt)`,
@@ -1160,7 +1176,11 @@ export function checkCourse(input: CourseInput): CourseReport {
         const sw = sentences.get(id)?.s.words
         return Array.isArray(sw) ? sw : undefined
       }
-      c.add(where, checkParts(L, partsOf(L), wordsOf, examplesOf))
+      const isRule = (g: string) => {
+        const entry = grammar.get(g)
+        return !entry || !readingCard(entry.g)
+      }
+      c.add(where, checkParts(L, partsOf(L), wordsOf, examplesOf, isRule))
     }
     if (L.parts && !partLists.length) {
       const parts = partsOf(L)
