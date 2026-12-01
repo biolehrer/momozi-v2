@@ -1,12 +1,14 @@
-// Stimme der einzelnen Wörter (Optionen → Aussprache, Zahnrad in Lektionen): die Hauptstimme der Audiodatenbank
+// Gewählte Stimme der Aussprache (Optionen → Aussprache, Zahnrad in Lektionen): die Hauptstimme der Audiodatenbank
 // (Frauenstimme) oder eine Variante, die die Datenbank in `variants` anbietet (bisher „m“, die Männerstimme). Eine
-// Variante hat einen eigenen Index (etwa index-m.json) mit denselben Wortschlüsseln wie index.json; die App lädt ihn nur,
-// wenn die Variante gewählt ist. Fehlt ein Wort in der Variante, spricht die Hauptstimme. Sätze, Gespräche und die
-// Silbentabelle behalten ihre Stimmen, ebenso Sätze, die die App vorläufig aus Wörtern zusammensetzt.
+// Variante hat einen eigenen Index (etwa index-m.json) mit denselben Schlüsseln wie index.json; die App lädt ihn nur,
+// wenn die Variante gewählt ist. Ihr `scope` nennt, was sie abdeckt: Wörter, dazu Lernsätze und die Silben der
+// Silbentabelle, sobald die Datenbank sie in dieser Stimme hat. Was die Variante nicht abdeckt, darin fehlt oder (bei
+// Sätzen) nicht mehr zum Satz passt, spricht die Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten immer
+// die Stimmen ihrer Rollen.
 // Reine Rechenlogik ohne Svelte-Zustand und ohne Browser-Abhängigkeiten (types.ts nutzt WordVoice auch in den Skripten);
 // angewandt in audio.svelte.ts.
 
-/** Stimme der Wörter: „f“ Hauptstimme (Frau), „m“ Männerstimme */
+/** gewählte Stimme: „f“ Hauptstimme (Frau), „m“ Männerstimme (der Name stammt aus der Zeit, als sie nur für Wörter galt) */
 export type WordVoice = 'f' | 'm'
 
 /** gespeicherte Einstellung lesen: Unbekanntes gilt als Hauptstimme */
@@ -22,9 +24,15 @@ export interface VoiceVariant {
   voice: string
   /** Stand des Index der Variante */
   version: string
-  /** was die Variante abdeckt, bisher nur „words“ */
+  /**
+   * was die Variante abdeckt, Bereiche (VariantArea) durch Komma oder Leerzeichen getrennt („words sentences“); ohne
+   * Angabe nur Wörter
+   */
   scope?: string
 }
+
+/** Bereiche, die eine Variante abdecken kann: Wörter, Sätze (Satz-IDs wie in index.json) und Silben der Silbentabelle */
+export type VariantArea = 'words' | 'sentences' | 'syllables'
 
 /** Stimme mit Modell und Lizenz (wie `Voice` in audio.svelte.ts) */
 export interface VariantVoice {
@@ -41,6 +49,21 @@ export interface VariantWord {
   d?: number
 }
 
+/** Aufnahme eines Satzes (wie `SentenceAudio` in audio.svelte.ts): `p` ist das gesprochene Pinyin, `t` die Wortzeiten */
+export interface VariantSentence {
+  f: string
+  p: string
+  d?: number
+  t?: [number, number][]
+  v?: string
+}
+
+/** Aufnahme einer Silbe mit Ton (wie `SyllableAudio` in audio.svelte.ts) */
+export interface VariantSyllable extends VariantWord {
+  w?: string
+  q?: 'ton' | 'silbe' | 'nur_tonmass'
+}
+
 /**
  * Hörprobe einer Stimme (`sample` in index.json und im Index einer Variante): ein kurzer Satz, den Optionen →
  * Aussprache beim Umschalten spielt. `zh` und `p` (gesprochenes Pinyin) nennen den Satz für die Durchsicht.
@@ -52,13 +75,17 @@ export interface VoiceSample {
   p?: string
 }
 
-/** Index einer Variante: Wörter mit denselben Schlüsseln und Einträgen wie in index.json */
+/** Index einer Variante: Wörter, Sätze und Silben mit denselben Schlüsseln und Einträgen wie in index.json */
 export interface VariantIndex {
   version: string
   voice: VariantVoice
   /** Ausweichstimmen einzelner Wörter (`v` im Eintrag) */
   voices?: Record<string, VariantVoice>
   words: Record<string, VariantWord>
+  /** Lernsätze in dieser Stimme; gilt nur, wenn `scope` „sentences“ nennt */
+  sentences?: Record<string, VariantSentence>
+  /** Silben der Silbentabelle in dieser Stimme; gilt nur, wenn `scope` „syllables“ nennt */
+  syllables?: Record<string, VariantSyllable>
   /** Hörprobe in dieser Stimme */
   sample?: VoiceSample
 }
@@ -68,13 +95,13 @@ export function wordVariant(variants: Readonly<Record<string, VoiceVariant>> | u
   if (voice === 'f') return undefined
   const v = variants?.[voice]
   if (!v || typeof v.index !== 'string' || !v.index || /^[a-z]+:|^\/|\.\./i.test(v.index)) return undefined
-  return coversWords(v.scope) ? v : undefined
+  return covers(v.scope, 'words') ? v : undefined
 }
 
-/** `scope` nennt die Bereiche durch Komma oder Leerzeichen getrennt; ohne Angabe gilt die Variante für Wörter */
-function coversWords(scope: string | undefined): boolean {
-  if (scope === undefined) return true
-  return scope.split(/[\s,]+/).includes('words')
+/** Deckt eine Variante mit diesem `scope` den Bereich ab? Ohne Angabe gilt sie nur für Wörter */
+export function covers(scope: string | undefined, area: VariantArea): boolean {
+  if (scope === undefined) return area === 'words'
+  return scope.split(/[\s,]+/).includes(area)
 }
 
 /** Ist der geladene Index der Variante (Datei und Stand) der, den index.json gerade nennt? */
@@ -82,9 +109,34 @@ export function variantCurrent(wanted: VoiceVariant, loaded: { file: string; ver
   return !!loaded && loaded.file === wanted.index && loaded.version === wanted.version
 }
 
-/** Eintrag eines Wortes: aus der Variante, sonst aus der Hauptstimme */
-export function pickWordEntry<E>(key: string, main: Readonly<Record<string, E>> | undefined, variant: Readonly<Record<string, E>> | undefined): E | undefined {
+/** Eintrag eines Wortes oder einer Silbe: aus der Variante, sonst aus der Hauptstimme */
+export function pickEntry<E>(key: string, main: Readonly<Record<string, E>> | undefined, variant: Readonly<Record<string, E>> | undefined): E | undefined {
   return variant?.[key] ?? main?.[key]
+}
+
+/**
+ * Aufnahme eines Satzes: aus der Variante, solange sie zum Satz passt (`p` = `spoken`), sonst aus der Hauptstimme,
+ * ebenso nur passend. Zeilen mit Sprecher (`who`: Gespräche, Podcasts) nehmen nie die Variante, sie behalten die
+ * Stimmen ihrer Rollen.
+ */
+export function pickSentenceEntry<E extends { p: string }>(
+  s: { id: string; spoken: string; who?: string },
+  main: Readonly<Record<string, E>> | undefined,
+  variant: Readonly<Record<string, E>> | undefined,
+): E | undefined {
+  const v = s.who === undefined ? variant?.[s.id] : undefined
+  if (v && v.p === s.spoken) return v
+  const m = main?.[s.id]
+  return m && m.p === s.spoken ? m : undefined
+}
+
+/**
+ * Setzt die App einen Satz ohne eigene Aufnahme aus Wort-Aufnahmen zusammen, dann in der gewählten Stimme, wenn die
+ * Variante alle seine Wörter hat (`variantWords`: ihre Wörter, nur wenn sie gewählt ist); sonst ganz in der
+ * Hauptstimme, damit ein Satz nie zwei Stimmen mischt. Zeilen mit Sprecher bleiben bei der Hauptstimme.
+ */
+export function composeInVariant(s: { words: readonly string[]; who?: string }, variantWords: Readonly<Record<string, unknown>> | undefined): boolean {
+  return !!variantWords && s.who === undefined && s.words.length > 0 && s.words.every((k) => !!variantWords[k])
 }
 
 /**

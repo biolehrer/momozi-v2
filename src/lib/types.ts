@@ -54,8 +54,9 @@ export interface Settings {
   /** Aussprache automatisch abspielen */
   autoplay: boolean
   /**
-   * Stimme der einzelnen Wörter: Frauenstimme (Hauptstimme der Audiodatenbank) oder Männerstimme, wenn die Datenbank
-   * sie anbietet (lib/audio-voice.ts). Sätze, Gespräche und die Silbentabelle behalten ihre Stimmen.
+   * Stimme der Aussprache: Frauenstimme (Hauptstimme der Audiodatenbank) oder Männerstimme, wenn die Datenbank sie
+   * anbietet (lib/audio-voice.ts). Gilt für Wörter, Lernsätze und die Silbentabelle, soweit die Datenbank sie in dieser
+   * Stimme hat; Zeilen in Gesprächen und Podcasts behalten die Stimmen ihrer Rollen.
    */
   voice: WordVoice
   /** Pinyin nach Ton einfärben */

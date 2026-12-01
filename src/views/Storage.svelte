@@ -217,8 +217,9 @@
     <div class="card stack">
       <span class="muted small"
         >Lädt alles einer Stufe auf einmal, damit Lektionen und „Zeichen üben“ ohne Internet gehen. Was schon auf dem Gerät
-        liegt, lädt die App nicht noch einmal.{#if audio.ready && offersVoice('m')}{' '}Die Wörter kommen in der gewählten
-          Stimme ({app.settings.voice === 'm' ? 'Männerstimme' : 'Frauenstimme'}, umstellbar unter Optionen → Aussprache).{/if}</span
+        liegt, lädt die App nicht noch einmal.{#if audio.ready && offersVoice('m')}{' '}Wörter, Sätze und Silben kommen in der
+          gewählten Stimme, soweit es sie darin schon gibt ({app.settings.voice === 'm' ? 'Männerstimme' : 'Frauenstimme'},
+          umstellbar unter Optionen → Aussprache).{/if}</span
       >
       {#if !online}<span class="small offline-note">Ohne Internet lässt sich gerade nichts laden.</span>{/if}
       {#if !audio.ready || !course.data}

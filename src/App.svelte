@@ -87,7 +87,7 @@
   })
 
   // Offline-Vorrat: Aussprache der aktuellen und der nächsten Lektion vorladen (nach Start und nach jeder Lektion,
-  // auch nach dem Wechsel der Stimme der Wörter, sobald ihre Aufnahmen bekannt sind)
+  // auch nach dem Wechsel der Stimme, sobald ihre Aufnahmen bekannt sind)
   $effect(() => {
     if (!app.ready || !audio.ready) return
     void progress.lessons

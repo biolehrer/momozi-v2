@@ -2,7 +2,7 @@
   // Zahnrad oben rechts in Lektionen, Geschichten und Gesprächen: ein kleines Fenster für Einstellungen, die man mitten
   // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
   // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tone-colors.ts).
-  // Weitere Punkte kommen als eigene Zeile dazu: die Stimme der Wörter (Frau oder Mann, lib/audio-voice.ts), sobald die
+  // Weitere Punkte kommen als eigene Zeile dazu: die Stimme (Frau oder Mann, lib/audio-voice.ts), sobald die
   // Audiodatenbank eine Männerstimme anbietet. In Lektionen gibt es „Gerade nicht hören“ (lib/hearing.svelte.ts): Es
   // gilt nur für die laufende Runde, eine kleine Zeile sagt, dass es eher ein Notbehelf ist, und solange es an ist,
   // (in Gesprächen gilt es nur für das Gespräch und hält das automatische Abspielen der Zeilen an)
@@ -146,7 +146,7 @@
       </label>
       {#if voiceChoice}
         <div class="row stacked">
-          <span class="label" id="quick-voice">Stimme der Wörter</span>
+          <span class="label" id="quick-voice">Stimme</span>
           <div class="seg" role="radiogroup" aria-labelledby="quick-voice">
             {#each VOICES as v (v.id)}
               {@const on = app.settings.voice === v.id}

@@ -44,8 +44,8 @@ export async function initApp() {
     textSize: textSizeOf(rest.textSize),
     voice: wordVoiceOf(rest.voice),
   }
-  // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten. Die Stimme der Wörter steht
-  // vorher fest, damit der Index der Männerstimme gleich mitkommt
+  // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten. Die Stimme steht vorher fest,
+  // damit der Index der Männerstimme gleich mitkommt
   void setWordVoice(app.settings.voice)
   void loadAudioIndex()
   ;[app.wordLists] = await Promise.all([loadWordIndex(), refreshStreak(), loadProgress(), loadMomo()])
@@ -63,8 +63,8 @@ export async function saveSettings() {
 }
 
 /**
- * Stimme der Wörter wählen (Optionen → Aussprache, Zahnrad in Lektionen). Gilt sofort; das Versprechen endet, wenn die
- * Aufnahmen der Stimme bereitstehen (bei der Männerstimme nach dem Laden ihres Index).
+ * Stimme der Aussprache wählen (Optionen → Aussprache, Zahnrad in Lektionen). Gilt sofort; das Versprechen endet,
+ * wenn die Aufnahmen der Stimme bereitstehen (bei der Männerstimme nach dem Laden ihres Index).
  */
 export async function setVoice(voice: WordVoice) {
   app.settings.voice = voice
