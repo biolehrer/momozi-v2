@@ -6,7 +6,7 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import type { Sentence } from '../src/lib/content.ts'
+import type { LessonFile, Sentence } from '../src/lib/content.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
@@ -18,6 +18,7 @@ import { checkGrammarPractice } from './content/practice-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
+import { checkZeichenNodes } from './content/zeichen-rules.ts'
 import {
   buildReadings,
   checkDictFormat,
@@ -227,6 +228,13 @@ section('Strichdaten (Zeichen üben)', () => {
         if (Array.isArray(l.write)) write.push({ where: `${f} ${l.id ?? '?'}`, keys: l.write.map(String) })
   }
   return checkStrokes({ write, words: courseWords().keys(), has: (c) => fs.existsSync(path.join(STROKE_DIR, `${c}.json`)) })
+})
+
+// Zeichen-Knoten im Lernpfad (Regeln: scripts/content/zeichen-rules.ts): Jedes Wort aus `write` der Lektionen kommt in
+// einem Knoten dran, der Test einer Einheit nennt nur Wörter ihrer Lektionen
+section('Zeichen-Knoten im Lernpfad', () => {
+  const lessons = files.filter((f) => /^content\/hsk\d+\/lessons\.json$/.test(f)).map((f) => readJson<LessonFile>(f))
+  return lessons.length ? checkZeichenNodes(lessons) : { summary: 'noch keine Lektionen', problems: [] }
 })
 
 // Freigabe: Prüfvermerke nur von Claude sind Entwürfe (docs/lerninhalte.md). Kein Fehler, aber jeder Lauf zeigt, was noch
