@@ -1,6 +1,8 @@
 <script lang="ts">
   // Hörübung Töne (#/toene-ueben), Vollbild wie eine Lektion: Ein Wort erklingt, man wählt seinen Ton.
   // Wörter aus content/toene.json (practice), nur mit Aufnahme, die vier Töne gleich oft (lib/tones.ts toneRound).
+  // Tonpaare (#/toene-ueben?art=paare): Ein zweisilbiges Wort erklingt, man wählt die gehörte Tonfolge aus vier
+  // (lib/tone-pairs.ts). Nur Wörter, deren Aufnahme in der gewählten Stimme (sonst der Hauptstimme) geprüft ist (pairs).
   // Falsch erkannte Wörter kommen am Ende der Runde noch einmal. Keine XP, die Übung zählt für die Tagesserie.
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
@@ -11,13 +13,13 @@
   import Pinyin from '../components/Pinyin.svelte'
   import SpeakButton from '../components/SpeakButton.svelte'
   import ToneContour from '../components/tones/ToneContour.svelte'
-  import { audio, hasWordAudio, playKey, preloadKeys, stopAudio } from '../lib/audio.svelte'
+  import { audio, hasWordAudio, playKey, preloadKeys, stopAudio, wordAudioFile } from '../lib/audio.svelte'
   import { course } from '../lib/course.svelte'
   import { haptic } from '../lib/haptics'
   import { shortMeaning } from '../lib/lesson/distractors'
   import { numSyllableToMarked } from '../lib/pinyin'
   import { makeRng, seedFrom } from '../lib/rng'
-  import { back } from '../lib/router.svelte'
+  import { back, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { learnedNow, streak, streakStep } from '../lib/streak.svelte'
   import {
@@ -32,10 +34,29 @@
     type ToneDrill,
     type ToneNumber,
   } from '../lib/tones'
+  import {
+    levelWeight,
+    pairLong,
+    pairBare,
+    pairNotes,
+    pairOptions,
+    pairPinyin,
+    pairRound,
+    pairShort,
+    pairTones,
+    pickPairAudio,
+    type NearTones,
+    type PairTones,
+  } from '../lib/tone-pairs'
 
   const ROUND = 10
   const CHOICES = [1, 2, 3, 4] as const
+  /** Töne im Ergebnis: bei Tonpaaren auch die leichte Silbe */
+  const SCORED: readonly ToneNumber[] = [1, 2, 3, 4, 5]
   const data = course.data!
+  /** Tonpaare statt einzelner Silben */
+  const pairs = route.query.get('art') === 'paare'
+  let rng = makeRng(seedFrom(`toene:${Date.now()}`))
 
   let drill = $state.raw<ToneDrill | null>(null)
   /** das Wort, das gerade zu hören ist (bleibt bei der Rückmeldung stehen, während die Runde schon weiterzählt) */
@@ -45,6 +66,11 @@
   let chosenAt = 0
   let finished = $state(false)
   let streakStarted = $state(false)
+  // Tonpaare: geprüfte Aufnahme je Wort (Hauptstimme oder gewählte, Töne ohne klaren Unterschied), Möglichkeiten der
+  // aktuellen Aufgabe und die gewählte
+  let pairAudio = new Map<string, { main: boolean; near: NearTones }>()
+  let options = $state.raw<PairTones[]>([])
+  let picked = $state<number | null>(null)
   // erste Übung des Tages: Die Serie zählt sichtbar weiter, die Anzeige leuchtet kurz auf
   const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
   const streakDays = $derived(streakRise?.to ?? streak.days)
@@ -62,25 +88,46 @@
   onDestroy(stopAudio)
 
   function newRound() {
-    const pool = data.tones?.practice ?? []
-    const keys = audio.ready ? toneRound(pool, ROUND, makeRng(seedFrom(`toene:${Date.now()}`)), hasWordAudio) : []
+    rng = makeRng(seedFrom(`toene:${Date.now()}`))
+    let keys: string[] = []
+    if (pairs) {
+      pairAudio = new Map()
+      for (const p of audio.ready ? (data.tones?.pairs ?? []) : []) {
+        const a = pickPairAudio(p, wordAudioFile(p.w), wordAudioFile(p.w, true))
+        if (a) pairAudio.set(p.w, a)
+      }
+      keys = pairRound([...pairAudio.keys()], ROUND, rng, undefined, (k) => levelWeight(data.wordLevel.get(k)))
+    } else keys = audio.ready ? toneRound(data.tones?.practice ?? [], ROUND, rng, hasWordAudio) : []
     drill = startDrill(keys)
     finished = false
     chosen = null
+    picked = null
     current = drillKey(drill) ?? null
     step++
     present()
   }
 
+  /** Wort abspielen: bei Tonpaaren die geprüfte Aufnahme (gewählte Stimme oder Hauptstimme) */
+  const play = (key: string) => playKey(key, pairs && !!pairAudio.get(key)?.main)
+
   /** aktuelles Wort abspielen und die nächsten vorab laden */
   function present() {
     if (!drill || !current) return
-    if (app.settings.autoplay) playKey(current)
-    preloadKeys(drill.queue.slice(drill.pos + 1, drill.pos + 3))
+    if (pairs) {
+      const t = pairTones(current)
+      options = t ? pairOptions(t, pairAudio.get(current)?.near, rng) : []
+    }
+    if (app.settings.autoplay) play(current)
+    for (const k of drill.queue.slice(drill.pos + 1, drill.pos + 3)) preloadKeys([k], pairs && !!pairAudio.get(k)?.main)
   }
 
   const word = $derived(current ? data.words.get(current) : undefined)
-  const tone = $derived(current ? singleTone(current) : null)
+  const tone = $derived(current && !pairs ? singleTone(current) : null)
+  const answer = $derived(current && pairs ? pairTones(current) : null)
+  /** Silben mit Ton, wie sie gesprochen werden (für die Auflösung) */
+  const spokenSyllables = $derived(current && answer ? pairPinyin(current, answer).split(' ') : [])
+  const same = (a: PairTones, b: PairTones) => a[0] === b[0] && a[1] === b[1]
+  const answered = $derived(pairs ? picked !== null : !!chosen)
   /** Silbe ohne Ton in Zahlenschreibweise ("mai", "nv") */
   const bare = $derived(current ? (syllablesOfKey(current)[0] ?? '').replace(/[1-5]$/, '') : '')
   const withTone = (t: number) => numSyllableToMarked(`${bare}${t}`)
@@ -95,9 +142,25 @@
     if (t !== tone && current && app.settings.autoplay) playKey(current)
   }
 
+  /** Tonpaare: Möglichkeit i gewählt */
+  function pick(i: number) {
+    if (picked !== null || !drill || !answer || !options[i]) return
+    const o = options[i]
+    const ok = same(o, answer)
+    picked = i
+    chosenAt = performance.now()
+    haptic(ok ? 'good' : 'bad')
+    drill = answerDrill(drill, ok, [
+      { tone: answer[0], right: o[0] === answer[0] },
+      { tone: answer[1], right: o[1] === answer[1] },
+    ])
+    if (!ok && current && app.settings.autoplay) play(current)
+  }
+
   function next() {
     if (!drill) return
     chosen = null
+    picked = null
     if (drillFinished(drill)) {
       void finish()
       return
@@ -129,20 +192,26 @@
       return
     }
     const n = Number(e.key)
-    if (!chosen && n >= 1 && n <= 4) choose(n as ToneNumber)
+    if (!answered && n >= 1 && n <= 4) {
+      if (pairs) pick(n - 1)
+      else choose(n as ToneNumber)
+    }
     // kurz warten, damit dieselbe Taste nicht gleich die Rückmeldung überspringt
-    else if (chosen && e.key === 'Enter' && !e.repeat && performance.now() - chosenAt > 150) {
+    else if (answered && e.key === 'Enter' && !e.repeat && performance.now() - chosenAt > 150) {
       e.preventDefault()
       next()
     }
   }
 
-  const correct = $derived(chosen !== null && chosen === tone)
+  const correct = $derived(pairs ? picked !== null && !!answer && same(options[picked], answer) : chosen !== null && chosen === tone)
+  const notes = $derived(
+    pairs && current && word && answer && picked !== null ? pairNotes(current, word, answer, options[picked] ?? null) : [],
+  )
 </script>
 
 <svelte:window {onkeydown} />
 
-<svelte:head><title>Töne üben – Momozì 2</title></svelte:head>
+<svelte:head><title>{pairs ? 'Tonpaare üben' : 'Töne üben'} – Momozì 2</title></svelte:head>
 
 <div class="drill">
   <div class="top">
@@ -170,12 +239,12 @@
         <h1>Runde geschafft!</h1>
         <p class="muted">Beim ersten Versuch richtig: {drill.firstRight} von {drill.total}</p>
         <div class="scores">
-          {#each CHOICES as t (t)}
+          {#each SCORED as t (t)}
             {@const s = drill.score[t]}
             {#if s.total}
               <div class="score" class:perfect={s.right === s.total}>
                 <ToneContour tone={t} size={36} />
-                <span class="grow">{t}. Ton</span>
+                <span class="grow">{t === 5 ? 'leichter Ton' : `${t}. Ton`}</span>
                 <span><strong>{s.right}</strong> von {s.total}</span>
               </div>
             {/if}
@@ -195,16 +264,56 @@
           <button class="btn primary" onclick={newRound}>Noch eine Runde <kbd class="key">↵</kbd></button>
         </div>
       </div>
-    {:else if !current || !word || !tone}
+    {:else if !current || !word || (pairs ? !answer : !tone)}
       <div class="empty">
         <p>
-          {data.tones
-            ? 'Die Aussprache konnte nicht geladen werden. Ohne Ton geht die Hörübung nicht. Mit Internetverbindung noch einmal versuchen.'
-            : 'Die Hörübung ist noch nicht verfügbar.'}
+          {!data.tones || (pairs && !data.tones.pairs?.length)
+            ? 'Die Hörübung ist noch nicht verfügbar.'
+            : !audio.ready || !drill.total
+              ? 'Die Aussprache konnte nicht geladen werden. Ohne Ton geht die Hörübung nicht. Mit Internetverbindung noch einmal versuchen.'
+              : 'Die Hörübung ist noch nicht verfügbar.'}
         </p>
         <button class="btn primary" onclick={leave}>Zurück</button>
       </div>
-    {:else}
+    {:else if pairs && answer}
+      {#key step}
+        <div class="ex card-in">
+          <p class="ex-label">Welche Töne hörst du?</p>
+          <div class="prompt">
+            <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => play(current!)} active={audio.playing === current} />
+            <p class="syllable" class:revealed={answered}>
+              {#if answered}
+                {#each spokenSyllables as syl, i (i)}{#if i}{' '}{/if}<span class="tone{answer[i]}">{syl}</span>{/each}
+              {:else}{pairBare(current)}{/if}
+            </p>
+          </div>
+          <div class="choices">
+            {#each options as o, i (o.join('+'))}
+              {@const good = same(o, answer)}
+              <button
+                class="option choice"
+                class:good={answered && good}
+                class:bad={picked === i && !good}
+                class:dim={answered && !good && picked !== i}
+                class:picked={picked === i}
+                disabled={answered}
+                aria-label="{pairPinyin(current, o)}, {pairLong(o)}"
+                onclick={() => pick(i)}
+              >
+                <kbd class="key">{i + 1}</kbd>
+                <span class="pair-contours" aria-hidden="true">
+                  <ToneContour tone={o[0]} half={o[0] === 3} size={38} />
+                  <ToneContour tone={o[1]} size={38} />
+                </span>
+                <span class="choice-py pair-py">{pairPinyin(current, o)}</span>
+                <span class="muted small">{pairShort(o)}</span>
+                <OptionMark mark={!answered ? null : good ? 'good' : picked === i ? 'bad' : null} />
+              </button>
+            {/each}
+          </div>
+        </div>
+      {/key}
+    {:else if tone}
       {#key step}
         <div class="ex card-in">
           <p class="ex-label">Welchen Ton hörst du?</p>
@@ -238,13 +347,18 @@
     {/if}
   </div>
 
-  {#if chosen && word && tone && !finished}
-    <FeedbackSheet tone={correct ? 'good' : 'bad'} title={correct ? 'Richtig!' : `Das war der ${tone}. Ton.`} onnext={next}>
+  {#if answered && word && (tone || answer) && !finished}
+    <FeedbackSheet
+      tone={correct ? 'good' : 'bad'}
+      title={correct ? 'Richtig!' : answer ? `Das war ${pairLong(answer)}.` : `Das war der ${tone}. Ton.`}
+      onnext={next}
+    >
       <div class="fb-word">
         <span class="zh" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
         <span class="muted"><Pinyin n={word.n} /></span>
         <span>{shortMeaning(word.m)}</span>
       </div>
+      {#each notes as note, i (i)}<p class="fb-note">{note}</p>{/each}
     </FeedbackSheet>
   {/if}
 </div>
@@ -332,6 +446,20 @@
   .choice-py {
     font-size: 1.5rem;
     font-weight: 600;
+  }
+  /* Tonpaare: zwei Tonkurven nebeneinander, das Pinyin zweier Silben etwas kleiner */
+  .pair-contours {
+    display: inline-flex;
+    gap: 2px;
+  }
+  .pair-py {
+    font-size: 1.25rem;
+    white-space: nowrap;
+  }
+  .fb-note {
+    margin: 8px 0 0;
+    font-size: 0.92rem;
+    line-height: 1.4;
   }
   @media (min-width: 700px) {
     .choices {

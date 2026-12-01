@@ -4,10 +4,16 @@
   // run: Ein Beispiel dieses Tons spielt gerade (audio.span): Ein Punkt läuft die Kurve entlang, solange die Stimme
   // klingt (lib/tones.ts, contourMotion); beim neutralen Ton tippt der Punkt einmal kurz an, wenn die leichte zweite
   // Silbe kommt. Bei „Bewegung reduzieren“ bleibt alles still.
+  // half: der halbe 3. Ton auf der ersten Silbe eines Worts (tief, ohne Anstieg; Tonpaare).
   import { contourMotion, contourPath, type ToneNumber } from '../../lib/tones'
 
-  let { tone, size = 48, run = null }: { tone: ToneNumber; size?: number; run?: { delay: number; dur: number } | null } = $props()
-  const d = $derived(contourPath(tone))
+  let {
+    tone,
+    size = 48,
+    run = null,
+    half = false,
+  }: { tone: ToneNumber; size?: number; run?: { delay: number; dur: number } | null; half?: boolean } = $props()
+  const d = $derived(contourPath(tone, half))
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches
   const motion = $derived(run && d && !still() ? contourMotion(run.delay, run.dur) : null)
 

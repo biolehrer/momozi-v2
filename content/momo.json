@@ -3,13 +3,13 @@
   "hints": [
     {
       "id": "hallo",
-      "where": "Allererstes Öffnen der App, oben im Lernpfad, solange Momo noch keinen Hinweis gezeigt hat. Er stellt sich kurz vor und winkt; die Wahl der HSK-Stufe oben bleibt scharf. Keine Einführungstour.",
+      "where": "Allererstes Öffnen der App, oben im Lernpfad, solange Momo noch keinen Hinweis gezeigt hat. Er stellt sich kurz vor, winkt und nennt den freiwilligen Knoten „Aussprache“ am Anfang des Pfads; die Wahl der HSK-Stufe oben bleibt scharf. Keine Einführungstour.",
       "pose": "erklaert",
       "wave": true,
       "pages": [
         {
           "title": "Hallo, ich bin Momo!",
-          "text": "Ich melde mich nur, wenn etwas zum ersten Mal drankommt. Kannst du schon etwas Chinesisch? Hier oben wechselst du die HSK-Stufe."
+          "text": "Ich melde mich nur, wenn etwas zum ersten Mal drankommt. Ganz neu im Chinesischen? Dann schau dir zuerst den Knoten „Aussprache“ an, er erklärt Pinyin und Töne. Kannst du schon etwas Chinesisch? Hier oben wechselst du die HSK-Stufe."
         }
       ]
     },
@@ -133,23 +133,6 @@
         {
           "title": "Wörter aus dem Wörterbuch",
           "text": "Jetzt suchst du auch im freien Wörterbuch HanDeDict. Seine Treffer stehen mit „ungeprüft“ unter den geprüften Wörtern: Bedeutung und Pinyin hat dort niemand von Hand geprüft, im Zweifel lieber gegenprüfen. Eine Aussprache gibt es für sie nicht, darum fehlt der Lautsprecher. Schreiben üben kannst du sie trotzdem in einem eigenen Deck. Die HSK-Wörter und die Zusatzwörter aus den Lektionen sind geprüft und vertont."
-        }
-      ]
-    },
-    {
-      "id": "einstieg",
-      "where": "Auf Wunsch: Tipp auf die Karte „Neu im Chinesischen?“ oben im Lernpfad, bei jedem Tipp. Die Karte steht dort, bis 3 neue Lektionen geschafft sind. Auf der zweiten Seite bleibt der Tab „Üben“ scharf.",
-      "pose": "erklaert",
-      "wave": true,
-      "pages": [
-        {
-          "title": "Neu im Chinesischen?",
-          "text": "Chinesisch schreibt man mit Zeichen, jedes steht für eine Silbe. Wie ein Zeichen klingt, zeigt das Pinyin darüber, eine Umschrift in lateinischen Buchstaben. Die spricht man aber oft anders aus als im Deutschen, etwa x, q oder zh. Lern Pinyin deshalb zuerst, sonst merkst du dir eine falsche Aussprache."
-        },
-        {
-          "title": "Vier Töne",
-          "text": "Chinesisch ist eine Tonsprache: Wie die Stimme sich bewegt, ändert die Bedeutung. Die Striche über dem Pinyin zeigen es: ā bleibt hoch, á steigt, ǎ sinkt tief und steigt wieder, à fällt. So heißt mā Mama, mǎ dagegen Pferd. Pinyin und Töne übst du unter „Üben“.",
-          "pose": "freut"
         }
       ]
     }

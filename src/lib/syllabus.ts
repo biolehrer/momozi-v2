@@ -159,7 +159,7 @@ export function unitOverview(
   words: ReadonlyMap<string, unknown>,
   grammar: GrammarTitles,
 ): UnitOverview {
-  const real = steps.filter((s) => !(isNodeStep(s) && s.soon))
+  const real = steps.filter((s) => !(isNodeStep(s) && (s.soon || s.optional)))
   const lessons = real.filter((s): s is PathLesson => s.kind === 'neu')
   const facts = scopeOf(
     lessons.map((l) => lessonEntry(l, words, grammar)),

@@ -190,6 +190,15 @@ describe('Schritte im Pfad: Lektionen und Knoten', () => {
     // ohne gültiges Ziel (Einheit gibt es nicht mehr): wie ohne Sprung
     expect(stepStates(steps, new Set(), false, -1)).toEqual(stepStates(steps, new Set()))
   })
+
+  it('ein freiwilliger Knoten (Aussprache) ist immer offen oder geschafft, nie dran, und sperrt nichts', () => {
+    const withStart = [{ id: 'a', optional: true }, ...steps]
+    expect(stepStates(withStart, new Set())).toEqual(['open', 'current', 'locked', 'locked', 'soon', 'locked', 'locked'])
+    expect(stepStates(withStart, new Set(['a']))).toEqual(['done', 'current', 'locked', 'locked', 'soon', 'locked', 'locked'])
+    expect(stepStates(withStart, new Set(['l1']))).toEqual(['open', 'done', 'current', 'locked', 'soon', 'locked', 'locked'])
+    // auch nach einem Sprung bleibt er offen
+    expect(stepStates(withStart, new Set(), false, 5)).toEqual(['open', 'open', 'open', 'open', 'soon', 'current', 'locked'])
+  })
 })
 
 describe('XP für Knoten', () => {
@@ -222,6 +231,11 @@ describe('XP für Knoten', () => {
     expect(levelSummaries(path, new Map([done('l1')]), [1])[0]).toEqual({ level: 1, lessons: 1, done: 1, xp: 10, maxXp: 10 })
   })
 
+  it('ein freiwilliger Knoten zählt nicht zur Stufe', () => {
+    const start: PathNodeEntry = { ...nodes[0], id: 'h1-aussprache', kind: 'aussprache', title: 'Aussprache', at: 0, optional: true }
+    expect(levelSummaries(path, new Map([done('h1-aussprache')]), [1], [start, ...nodes])[0]).toEqual(levelSummaries(path, new Map(), [1], nodes)[0])
+  })
+
   it('ein Knoten ist ein Teil: beim ersten Mal volle XP, danach halbe', () => {
     const cv = nodes.find((n) => n.id === 'cv1')!
     const first = finishPart(undefined, cv, 0, 100)
@@ -231,7 +245,7 @@ describe('XP für Knoten', () => {
   })
 })
 
-describe('Anfangszeit (Karte „Neu im Chinesischen?“)', () => {
+describe('Anfangszeit (Momo stellt sich vor)', () => {
   const path = [
     { id: 'l1', kind: 'neu' as const },
     { id: 't1', kind: 'wiederholung' as const },
@@ -259,6 +273,11 @@ describe('unitJustDone', () => {
 
   it('meldet die Einheit, wenn ihr letzter offener Schritt geschafft ist (ohne „kommt später“)', () => {
     expect(unitJustDone(steps, new Set(['a', 'b']), 'b')).toEqual({ number: 1, title: 'Begrüßen', icon: 'card' })
+  })
+
+  it('wartet nicht auf freiwillige Schritte (Aussprache)', () => {
+    const withStart = [{ ...step('ap', 'u1'), optional: true }, ...steps]
+    expect(unitJustDone(withStart, new Set(['a', 'b']), 'b')).toEqual({ number: 1, title: 'Begrüßen', icon: 'card' })
   })
 
   it('schweigt, solange noch ein Schritt der Einheit offen ist', () => {
