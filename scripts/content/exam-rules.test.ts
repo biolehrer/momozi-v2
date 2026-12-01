@@ -95,7 +95,6 @@ const ctx: ExamRulesContext = {
   words,
   allowed: (k) => k !== '没|mei2',
   takenBy: (id) => (id === 'h1-l01-s01' ? 'content/hsk1/sentences.json' : undefined),
-  pictures: new Set([...PICS, 'g']),
   today: TODAY,
 }
 const check = (d: unknown) => checkExamFile(d, 1, ctx)

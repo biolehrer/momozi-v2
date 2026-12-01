@@ -381,22 +381,6 @@ export interface ExamFile {
   readText: ExamSet<ExamReadText>[]
 }
 
-/**
- * Bild für die Bildteile des Abschlusstests (content/pictures.json): ein bis drei Bildzeichen aus Noto Emoji
- * nebeneinander (`show`: Namen der Zeichen, Dateien public/pictures/<name>.svg), dazu was es zeigt (`de`, für die
- * Auswertung und als Beschreibung für Bildschirmleser; nennt kein Chinesisch).
- */
-export interface ExamPicture {
-  id: string
-  show: string[]
-  de: string
-}
-
-export interface PictureFile {
-  pictures: ExamPicture[]
-  reviewed?: Reviewed
-}
-
 export interface Sentence {
   id: string
   /** Zeichen mit chinesischen Satzzeichen */

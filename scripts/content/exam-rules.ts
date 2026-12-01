@@ -35,8 +35,6 @@ export interface ExamRulesContext {
   allowed: (key: string) => boolean
   /** Datei, in der eine Zeilen- oder Satz-ID schon vergeben ist */
   takenBy: (id: string) => string | undefined
-  /** Bild-IDs aus content/pictures.json (nur mit gültigem Prüfvermerk) */
-  pictures: ReadonlySet<string>
   today: string
 }
 
@@ -47,8 +45,6 @@ export interface ExamReport {
   lineIds: string[]
   /** alle Wörter der Zeilen und Wortwahlen (etwa für den Prüfvermerk der Zusatzwörter) */
   words: string[]
-  /** alle genannten Bild-IDs */
-  pictures: string[]
   sets: number
 }
 
@@ -90,7 +86,6 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
   const notes: string[] = []
   const lineIds: string[] = []
   const used = new Set<string>()
-  const usedPictures = new Set<string>()
   const seen = new Map<string, string>()
   let sets = 0
   if (!isObj(data)) return { problems: [`erwartet { level, ${EXAM_PARTS.map((p) => p.form).join(', ')} }`], notes, lineIds, words: [], sets }
@@ -256,5 +251,5 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       }
     })
   }
-  return { problems, notes, lineIds, words: [...used], pictures: [...usedPictures], sets }
+  return { problems, notes, lineIds, words: [...used], sets }
 }

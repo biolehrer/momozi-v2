@@ -11,7 +11,6 @@ import {
   examResult,
   examNeeded,
   examTasks,
-  isPicture,
   newExamState,
   pickSets,
   readTime,
