@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildPath, type GrammarPoint, type LessonFile, type Sentence } from './content'
+import { buildPath, practiceByGrammar, type GrammarPoint, type LessonFile, type Sentence } from './content'
 import { cardExample, learnedContent, learnedUpTo, ruleHad, rulesByUnit, ruleSentences, ruleSources, type PartsDone } from './grammar'
 import { isListening, itemsOf } from './lesson/exercises'
 import type { Exercise } from './lesson/exercises'
@@ -140,6 +140,22 @@ describe('Grammatik nachschlagen', () => {
     expect(ruleSentences(grammar.get('g2')!, learnedContent(path, done({ l1: 1, l2: 2, l3: 1 })), buildable)).toEqual(['s4', 's5', 's6', 's7'])
     expect(ruleSentences(grammar.get('g0')!, learnedContent(path, done({ l1: 1 })), buildable)).toEqual([])
   })
+
+  it('nimmt weitere Übungssätze dazu, sobald man ihre Lektion hatte', () => {
+    const buildable = (id: string) => (sentences.get(id)?.words.length ?? 0) >= 2
+    // s6 (他是学生吗？) übt auch 是, kommt aber erst in l3; s2 ist schon Beispiel
+    const more = ['s6', 's2']
+    expect(ruleSentences(grammar.get('g1')!, learnedContent(path, done({ l1: 1, l2: 2 })), buildable, more)).toEqual(['s2', 's3'])
+    expect(ruleSentences(grammar.get('g1')!, learnedContent(path, done({ l1: 1, l2: 2, l3: 1 })), buildable, more)).toEqual(['s2', 's3', 's6'])
+  })
+
+  it('liest weitere Übungssätze nur mit Prüfvermerk', () => {
+    const map = practiceByGrammar([
+      { level: 1, practice: [{ grammar: 'g1', sentences: ['s6'], reviewed: R }, { grammar: 'g2', sentences: ['s7'] }] },
+      undefined,
+    ])
+    expect([...map]).toEqual([['g1', ['s6']]])
+  })
 })
 
 describe('Grammatik gezielt üben', () => {
@@ -190,6 +206,13 @@ describe('Grammatik gezielt üben', () => {
     const all = { words: learned.words, sentences: new Set([...learned.sentences, ...examples]) }
     const ids = new Set(planForGrammar(c, 'g1', all, audio, 1).flatMap(itemsOf))
     expect(ids.size).toBe(GRAMMAR_SENTENCES)
+  })
+
+  it('weitere Übungssätze kommen erst dazu, wenn man ihre Lektion hatte', () => {
+    const c: CourseIndex = { ...course, practice: new Map([['g1', ['s6']]]) }
+    const ids = (l: ReturnType<typeof learnedContent>) => new Set(Array.from({ length: 10 }, (_, i) => planForGrammar(c, 'g1', l, audio, i + 1)).flat().flatMap(itemsOf))
+    expect([...ids(learnedContent(path, done({ l1: 1, l2: 2 })))].sort()).toEqual(['s:s2', 's:s3'])
+    expect([...ids(learned)].sort()).toEqual(['s:s2', 's:s3', 's:s6'])
   })
 
   it('nichts gelernt, unbekannte Regel oder nur Ein-Wort-Sätze: keine Übungen', () => {

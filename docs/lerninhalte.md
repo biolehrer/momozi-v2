@@ -9,6 +9,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/lessons.json` | Einheiten und Lektionen einer HSK-Stufe in Pfad-Reihenfolge |
 | `content/hsk<N>/sentences.json` | alle Sätze der Stufe |
 | `content/hsk<N>/grammar.json` | Grammatikpunkte der Stufe, auf Deutsch erklärt |
+| `content/hsk<N>/grammar-practice.json` | weitere Übungssätze je Grammatikpunkt aus späteren Teilen und Lektionen für „Üben“ → Grammatik, siehe „grammar-practice.json“ |
 | `content/hsk<N>/stories.json` | Geschichten der Stufe: kurze erzählte Lesetexte mit Verständnisfragen, siehe „Training, Geschichte, Gespräch und Podcast“ |
 | `content/hsk<N>/conversations.json` | Gespräche der Stufe: Rollenspiele in Alltagssituationen (nach dem Weg fragen, bestellen …) mit Verständnisfragen |
 | `content/hsk<N>/podcasts.json` | Podcast-Skripte der Stufe: wenige Hörtexte für zwei Stimmen mit Verständnisfragen, Aufnahmen kommen später |
@@ -223,7 +224,7 @@ Nach jeder Erklärung baut man in der App gleich Sätze mit genau dieser Regel, 
 
 Kultur-Einschübe (etwa wie chinesische Namen aufgebaut sind) stehen in derselben Form in `grammar.json`, mit einem Titel, der mit „Kultur:“ beginnt. Die App zeigt sie mit der Überschrift „Kultur“ statt „Grammatik“ und den Titel ohne die Vorsilbe.
 
-Nachschlagen und gezielt üben (`src/lib/grammar.ts`): Unter „Üben“ → Grammatik stehen alle Grammatikpunkte und Kultur-Einschübe, die man im Lernpfad schon hatte (der Teil, der sie erklärt, ist geschafft), nach Einheiten in der Reihenfolge des Pfads; im Lehrplan lässt sich jeder Punkt antippen. Beide öffnen die ganze Karte im Fenster, mit demselben Beispiel wie in der Lektion und der Lektion, aus der der Punkt stammt. Von dort startet eine Runde zu diesem Punkt (`#/grammatik/ueben?id=…`, `planForGrammar` in `setup.ts`, `planGrammar` in `plan.ts`): seine `examples`, soweit man sie im Lernpfad schon hatte und sie aus mindestens zwei Wörtern bestehen, je Runde höchstens sechs in neuer Auswahl und Reihenfolge, dazu die Lücken (`drills`) dieser Sätze. Jeder Satz wird einmal verstanden und nach der Übersetzung gebaut; solange Zeit ist (etwa vier Minuten), kommen nach dem Gehörten bauen, auf die andere Art verstehen und Lücken dazu. Keine Wortabfragen und keine Sprechübungen. Bilden kommt höchstens doppelt so oft wie Verstehen und nie mehr als zweimal am Stück (`interleave`); beim Verstehen stehen zuerst die anderen Sätze desselben Punkts zur Wahl, man muss also genau lesen. Die Runde zählt wie eine freie Wiederholung (XP, Tagesserie, Lernkartei). Im Testmodus „Alle Lektionen freischalten“ stehen alle Punkte bereit. Die Inhaltsprüfung plant für jeden Punkt die Runde gleich nach dem Teil, der ihn erklärt (`scripts/content/plan-rules.ts`): Sie darf nicht leer sein und hält die Regeln für Satzbau in den Runden ein.
+Nachschlagen und gezielt üben (`src/lib/grammar.ts`): Unter „Üben“ → Grammatik stehen alle Grammatikpunkte und Kultur-Einschübe, die man im Lernpfad schon hatte (der Teil, der sie erklärt, ist geschafft), nach Einheiten in der Reihenfolge des Pfads; im Lehrplan lässt sich jeder Punkt antippen. Beide öffnen die ganze Karte im Fenster, mit demselben Beispiel wie in der Lektion und der Lektion, aus der der Punkt stammt. Von dort startet eine Runde zu diesem Punkt (`#/grammatik/ueben?id=…`, `planForGrammar` in `setup.ts`, `planGrammar` in `plan.ts`): seine `examples` und seine weiteren Übungssätze aus `grammar-practice.json`, soweit man sie im Lernpfad schon hatte und sie aus mindestens zwei Wörtern bestehen, je Runde höchstens sechs in neuer Auswahl und Reihenfolge, dazu die Lücken (`drills`) dieser Sätze. Jeder Satz wird einmal verstanden und nach der Übersetzung gebaut; solange Zeit ist (etwa vier Minuten), kommen nach dem Gehörten bauen, auf die andere Art verstehen und Lücken dazu. Keine Wortabfragen und keine Sprechübungen. Bilden kommt höchstens doppelt so oft wie Verstehen und nie mehr als zweimal am Stück (`interleave`); beim Verstehen stehen zuerst die anderen Sätze desselben Punkts zur Wahl, man muss also genau lesen. Die Runde zählt wie eine freie Wiederholung (XP, Tagesserie, Lernkartei). Im Testmodus „Alle Lektionen freischalten“ stehen alle Punkte bereit. Die Inhaltsprüfung plant für jeden Punkt die Runde gleich nach dem Teil, der ihn erklärt, und für Punkte mit weiteren Übungssätzen noch einmal mit dem ganzen Pfad geschafft (`scripts/content/plan-rules.ts`): Sie darf nicht leer sein und hält die Regeln für Satzbau in den Runden ein.
 
 **Pinyin in den Texten.** Mit eingeschalteter Pinyin-Anzeige steht über dem Chinesischen in Titel, Kurzfassung, Erklärung, Mustern und Stolperfallen Pinyin, wie überall in der App über den Zeichen (`src/lib/zh-text.ts`). Es kommt der Reihe nach aus:
 
@@ -232,6 +233,23 @@ Nachschlagen und gezielt üben (`src/lib/grammar.ts`): Unter „Üben“ → Gra
 3. Wörter der geprüften Listen: möglichst wenige Wörter, bei Gleichstand Wörter des Kurses (HSK-Listen bis zur Stufe des Punkts und Zusatzwörter), sonst die übrigen HSK-Listen. Wie bei Sätzen mit den gesprochenen Tönen von 一 und 不 und dem leichten 个, ohne 3.-Ton-Sandhi.
 
 Lässt sich das Pinyin nicht eindeutig bestimmen (ein Zeichen steht in keiner Liste, ein Wort hat mehrere Lesungen, bei 一点 hängt der Ton von der Bedeutung ab), ist das ein Fehler der Inhaltsprüfung; Abhilfe ist Pinyin in Klammern dahinter. Ausgenommen ist 儿 allein: Gemeint ist das Zeichen als Endung (Erhua), es bleibt ohne Pinyin. Ein Wort bricht dabei nicht über zwei Zeilen, und alle Zeilen haben denselben Abstand, ob mit Pinyin oder ohne.
+
+## grammar-practice.json
+
+Weitere Übungssätze je Grammatikpunkt für die Runde unter „Üben“ → Grammatik. Die `examples` in `grammar.json` stammen aus dem Teil, der den Punkt erklärt, und reichen für ein paar Runden; später im Pfad kommen viele Lern- und Übungssätze, die denselben Punkt wieder nutzen. Diese Datei ordnet sie den Punkten zu (Typen `GrammarPracticeFile` in `src/lib/content.ts`):
+
+```json
+{
+  "level": 1,
+  "practice": [
+    { "grammar": "h1-g05", "sentences": ["h1-l03-s09", "h1-l03-s10"], "reviewed": { "by": "Claude", "date": "2026-12-01" } }
+  ]
+}
+```
+
+- Jeder Eintrag nennt einen Grammatikpunkt und seine weiteren Sätze, jeder Punkt höchstens einmal. Der Satz muss den Punkt wirklich üben (bei 呢 etwa „und du?“ oder „wo ist …?“ oder „gerade“, bei 了 Änderung oder Abschluss); Zweifelsfälle bleiben weg. Das ist eine sprachliche Entscheidung und steht im Prüfvermerk des Eintrags, ohne Vermerk erscheint er nicht.
+- Die Sätze kommen nicht vor dem Teil, der den Punkt erklärt (sonst nutzten sie ihn, bevor er erklärt ist), stehen nicht schon unter seinen `examples` und bestehen aus mindestens zwei Wörtern.
+- In eine Runde kommen nur Sätze aus Teilen, die man schon geschafft hat (`learnedContent` in `src/lib/grammar.ts`). Ein Satz aus Lektion 20 übt den Punkt also erst, wenn man dort war, und bringt keine unbekannten Wörter mit. Zuerst stehen die `examples`, dann die weiteren Sätze; die Runde wählt daraus wie gewohnt höchstens sechs.
 
 ## word-parts.json
 
@@ -358,8 +376,9 @@ Auf Wunsch erklärt Momo den Einstieg (`einstieg`): Bis 3 neue Lektionen geschaf
 - Grammatik-Texte: Pinyin in Klammern hinter einer chinesischen Stelle muss zu den Zeichen passen (wie `spoken` bei Sätzen). Jede Stelle hat eindeutiges Pinyin, außer 儿 allein (Abschnitt grammar.json).
 - Prüfvermerke: Eine geprüfte Lektion braucht geprüfte Grammatik und, wenn sie Zusatzwörter nutzt, eine geprüfte `extra-words.json`; ebenso ein geprüfter Text, und ein geprüfter Knoten braucht einen geprüften Text. Lektionen, Knoten und Texte ohne Vermerk ergeben einen Hinweis; ungenutzte Sätze, Grammatikpunkte und Texte (Geschichten, Gespräche, Podcasts) sind Fehler.
 - Satzbau in den Runden (`scripts/content/plan-rules.ts`): Die Prüfung plant jeden Teil jeder Lektion, die gemischte Runde jeder Lektion mit Teilen und jedes Training so, wie die App es tut, mit und ohne Aufnahmen und mit sechs Startwerten. Jede Runde mit Sätzen aus mindestens zwei Wörtern enthält Satzbau, den ersten spätestens zur Hälfte ihrer geschätzten Dauer (`SECONDS` in `src/lib/lesson/plan.ts`; Sprechübungen zählen nicht mit). Sonst hätte, wer eine Runde nur halb schafft, nichts gebaut. Außerdem kommt Bilden (bauen, Lücken) in keiner Runde öfter als zweimal am Stück (`MAX_PRODUCE_RUN`), auch nicht in der Einführung. Den Abschlusstest jeder Stufe plant die Prüfung ebenfalls mit sechs Startwerten (mit Aufnahmen): Jeder Aufgabentyp muss voll werden.
+- Grammatik üben (`scripts/content/practice-rules.ts`): die Regeln aus dem Abschnitt „grammar-practice.json“. Jeder Eintrag gehört zu einem geprüften Grammatikpunkt der Stufe, den der Lernpfad einführt; jeder Satz existiert, lässt sich bauen, wird im Pfad eingeführt, kommt nicht vor dem Teil der Regel und steht nicht schon unter ihren `examples`.
 
-Die Tests dazu stehen in `scripts/content/course-rules.test.ts`, für die Grenzen der Übungsteile in `scripts/content/part-rules.test.ts`, für den Satzbau in den Runden in `scripts/content/plan-rules.test.ts`, für Momos Hinweise in `scripts/content/momo-rules.test.ts`.
+Die Tests dazu stehen in `scripts/content/course-rules.test.ts`, für die Grenzen der Übungsteile in `scripts/content/part-rules.test.ts`, für den Satzbau in den Runden in `scripts/content/plan-rules.test.ts`, für Momos Hinweise in `scripts/content/momo-rules.test.ts`, für die weiteren Übungssätze je Grammatikpunkt in `scripts/content/practice-rules.test.ts`.
 
 ## Übungsteile: wie viel Neues ein Teil bringt
 

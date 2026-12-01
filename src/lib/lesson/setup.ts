@@ -48,6 +48,8 @@ export interface CourseIndex {
   levelWords: ReadonlyMap<number, readonly string[]>
   /** Personennamen (Zusatzwörter mit `k: "name"`): werden vorgestellt, aber nie als Wort abgefragt, nur in Sätzen */
   names?: ReadonlySet<string>
+  /** weitere Übungssätze je Grammatikregel (content/hskN/grammar-practice.json, nur mit Prüfvermerk) */
+  practice?: ReadonlyMap<string, readonly string[]>
 }
 
 /** Welche Aufnahmen es gibt (lib/audio.svelte.ts) */
@@ -248,11 +250,12 @@ export function planForReview(c: CourseIndex, reached: number, items: readonly M
 }
 
 /**
- * Eine Grammatikregel gezielt üben (Üben → Grammatik, lib/grammar.ts): ihre Sätze, die man im Lernpfad schon hatte
- * (`learned`), jedes Mal eine andere Auswahl in anderer Reihenfolge, dazu Lücken aus den drills der Lektionen, die in
- * diesen Sätzen liegen. Bekannt (Bausteine, Ablenker) ist alles vor der Lektion der Regel und alles Gelernte; Ablenker
- * zuerst aus der Lektion der Regel. Beim Verstehen stehen zuerst die anderen Sätze der Regel zur Wahl: Sie sehen
- * ähnlich aus, man muss also genau lesen. Keine Regel oder nichts gelernt: keine Übungen.
+ * Eine Grammatikregel gezielt üben (Üben → Grammatik, lib/grammar.ts): ihre Sätze (Beispiele und weitere Übungssätze aus
+ * `c.practice`), die man im Lernpfad schon hatte (`learned`), jedes Mal eine andere Auswahl in anderer Reihenfolge, dazu
+ * Lücken aus den drills der Lektionen, die in diesen Sätzen liegen. Bekannt (Bausteine, Ablenker) ist alles vor der
+ * Lektion der Regel und alles Gelernte; Ablenker zuerst aus der Lektion der Regel. Beim Verstehen stehen zuerst die
+ * anderen Sätze der Regel zur Wahl: Sie sehen ähnlich aus, man muss also genau lesen. Keine Regel oder nichts gelernt:
+ * keine Übungen.
  */
 export function planForGrammar(c: CourseIndex, id: string, learned: Learned, audio: AudioCheck, seed: number): Exercise[] {
   const point = c.grammar.get(id)
@@ -260,10 +263,15 @@ export function planForGrammar(c: CourseIndex, id: string, learned: Learned, aud
   if (!point || !src) return []
   const rng = makeRng(seed)
   const own = shuffle(
-    ruleSentences(point, learned, (x) => {
-      const s = c.sentences.get(x)
-      return !!s && canBuild(s)
-    }),
+    ruleSentences(
+      point,
+      learned,
+      (x) => {
+        const s = c.sentences.get(x)
+        return !!s && canBuild(s)
+      },
+      c.practice?.get(id),
+    ),
     rng,
   )
   if (!own.length) return []

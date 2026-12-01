@@ -2,8 +2,9 @@
 // (views/Syllabus.svelte), beide mit der Grammatikkarte im Fenster (components/GrammarPopup.svelte).
 // Eine Regel „hatte“ man, sobald der Teil ihrer Lektion geschafft ist, in dem sie erklärt wird (ruleHad). Erst dann
 // steht sie unter „Üben“ und lässt sich üben; nachlesen lässt sich jede Regel auch im Lehrplan. Geübt wird mit den
-// Sätzen, die die Regel zeigen (ihre Beispiele, `examples` in grammar.json), soweit man sie im Lernpfad schon hatte
-// (learnedContent); die Runde selbst stellt lib/lesson/setup.ts zusammen (planForGrammar).
+// Sätzen, die die Regel zeigen (ihre Beispiele, `examples` in grammar.json, und weitere Übungssätze aus späteren Teilen
+// und Lektionen in grammar-practice.json), soweit man sie im Lernpfad schon hatte (learnedContent); die Runde selbst
+// stellt lib/lesson/setup.ts zusammen (planForGrammar).
 // Kultur-Einschübe haben dieselbe Form wie Grammatikpunkte und laufen hier mit (insertKind in content.ts).
 // Reine Rechenlogik ohne Svelte-Zustand.
 import {
@@ -129,9 +130,16 @@ export function cardExample(
 }
 
 /**
- * Sätze, mit denen sich die Regel üben lässt: ihre Beispiele, die man im Lernpfad schon hatte und aus Bausteinen bauen
- * kann (`buildable`), in der Reihenfolge der Beispiele
+ * Sätze, mit denen sich die Regel üben lässt: ihre Beispiele und weitere Übungssätze (`more`, aus grammar-practice.json),
+ * soweit man sie im Lernpfad schon hatte und aus Bausteinen bauen kann (`buildable`), erst die Beispiele, dann die
+ * übrigen in ihrer Reihenfolge. Übungssätze aus späteren Lektionen kommen so erst dazu, wenn man dort war, und
+ * bringen keine unbekannten Wörter mit.
  */
-export function ruleSentences(point: Pick<GrammarPoint, 'examples'>, learned: Learned, buildable: (sentenceId: string) => boolean): string[] {
-  return [...new Set(point.examples)].filter((id) => learned.sentences.has(id) && buildable(id))
+export function ruleSentences(
+  point: Pick<GrammarPoint, 'examples'>,
+  learned: Learned,
+  buildable: (sentenceId: string) => boolean,
+  more: readonly string[] = [],
+): string[] {
+  return [...new Set([...point.examples, ...more])].filter((id) => learned.sentences.has(id) && buildable(id))
 }
