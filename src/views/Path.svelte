@@ -62,6 +62,7 @@
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
+  import { dueSummary, tooMuchDue } from '../lib/memory'
   import { go, route } from '../lib/router.svelte'
   import { greetDue } from '../lib/momo/hints'
   import { momo, queueMomo, showMomo } from '../lib/momo/momo.svelte'
@@ -174,6 +175,8 @@
 
   let open = $state.raw<PathStep | null>(null)
   const openState = $derived<StepState>(open ? (stateOf.get(open.id) ?? 'locked') : 'locked')
+  /** Fälliges in der Lernkartei, wenn ein Fenster offen ist: Bei sehr viel rät eine neue Lektion zum Wiederholen */
+  const due = $derived(open ? dueSummary(progress.items.values(), Date.now()) : null)
 
   /** Einheit, zu der man vorspringen kann: ihr erster Schritt ist noch gesperrt (kommt erst nach dem nächsten) */
   const canJump = (unitId: string) => {
@@ -598,6 +601,14 @@
       {:else}
         {#if l.kind === 'neu' && total > 1 && again(l, openState)}
           <p class="again">Die Wiederholung fragt Sätze und Wörter aus allen Teilen gemischt ab, jedes Mal eine andere Auswahl.</p>
+        {/if}
+        {#if l.kind === 'neu' && !again(l, openState) && due && tooMuchDue(due)}
+          <!-- sehr viel fällig (DUE_NUDGE): ein Rat, kein Hindernis; die Lektion lässt sich trotzdem starten -->
+          <p class="due-nudge">
+            <span class="due-icon" aria-hidden="true"><Icon name="replay" size={18} stroke={2.25} /></span>
+            <span><strong>Erst wiederholen?</strong> {due.words + due.sentences} Wörter und Sätze sind fällig. Eine Runde Wiederholen festigt sie, bevor Neues dazukommt.</span>
+          </p>
+          <button class="btn block due-btn" onclick={() => go('/wiederholen')}>Erst wiederholen</button>
         {/if}
         <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
       {/if}
@@ -1342,6 +1353,33 @@
   }
   .again + .start {
     margin-top: 12px;
+  }
+  /* sehr viel fällig: Rat zum Wiederholen über dem Start-Knopf, ruhig, der Knopf dazu nur umrandet */
+  .due-nudge {
+    display: flex;
+    gap: 10px;
+    margin: 14px 0 0;
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+  .due-icon {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--u-soft);
+    color: var(--u);
+  }
+  .due-btn {
+    margin-top: 12px;
+    background: transparent;
+    border: 1.5px solid var(--u);
+    color: var(--u);
+  }
+  .due-btn + .start {
+    margin-top: 10px;
   }
   /* Fenster „Zu Einheit N springen?“: Ziel, was übersprungen wird, zwei Wege als große Knöpfe */
   .jump-target {

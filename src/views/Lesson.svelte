@@ -37,7 +37,7 @@
   import { course } from '../lib/course.svelte'
   import { insertKind, lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
   import { autoplayOn, hearing } from '../lib/hearing.svelte'
-  import { shownExercise, type Exercise } from '../lib/lesson/exercises'
+  import { dueOf, shownExercise, type Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, noteSpoken, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { SPEAK_FORM, wordItem } from '../lib/memory'
   import { learnedContent, learnedUpTo, ruleSources } from '../lib/grammar'
@@ -536,7 +536,16 @@
     {:else}
       {#key `${step}:${swap}`}
         {@const ex = current}
+        {@const due = dueOf(ex)}
         <div class="card-in">
+          <!-- Fälliges aus der Lernkartei (planLesson): als Wiederholung gekennzeichnet, mit dem Grund -->
+          {#if due}
+            <p class="due-tag">
+              <Icon name="replay" size={15} stroke={2.25} /><span
+                ><strong>Wiederholung</strong> · {due === 'shaky' ? 'hat zuletzt gewackelt' : 'von früher'}</span
+              >
+            </p>
+          {/if}
           {#if ex.kind === 'word-intro'}
             <WordIntro key={ex.key} lessonLevel={lesson?.level} onnext={seen} />
           {:else if ex.kind === 'word-choice'}
@@ -719,6 +728,20 @@
     display: flex;
     flex-direction: column;
     animation: card-in 0.2s ease-out;
+  }
+  /* kleines Schild über einer Übung mit Fälligem, in der Farbe der Einheit */
+  .due-tag {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 8px;
+    padding: 3px 10px 3px 8px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.82rem;
+    line-height: 1.3;
   }
   .loading {
     padding-top: 30vh;
