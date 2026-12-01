@@ -20,6 +20,7 @@ const DEFAULT_SETTINGS: Settings = {
   haptics: true,
   cueSounds: true,
   strokeIntro: true,
+  zeichenInPath: true,
   unlockAll: false,
   momoAlways: false,
 }

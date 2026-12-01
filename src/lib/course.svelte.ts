@@ -27,9 +27,12 @@ import {
   type StoryFile,
   type WordPart,
   type WordPartsFile,
+  withoutWriting,
   zeichenNodes,
 } from './content'
 import { loadWordList } from './data'
+// Kreis mit state.svelte.ts (lädt den Kurs): `app` wird erst in den Gettern unten gelesen, nach dem Laden aller Module
+import { app } from './state.svelte'
 import type { CourseIndex } from './lesson/setup'
 import type { PinyinFile } from './pinyin-course'
 import type { ToneFile } from './tones'
@@ -49,10 +52,10 @@ export interface Course extends CourseIndex {
   tones: ToneFile | null
   /** Bereich „Pinyin üben“ (content/pinyin.json), nur mit Prüfvermerk */
   pinyin: PinyinFile | null
-  /** Training, Geschichte, Gespräch, Podcast und Zeichen-Knoten im Pfad */
-  nodes: PathNodeEntry[]
-  /** Lektionen und Knoten in Pfad-Reihenfolge */
-  steps: PathStep[]
+  /** Training, Geschichte, Gespräch, Podcast und Zeichen-Knoten im Pfad (ohne Zeichen-Knoten, wenn der Schalter aus ist) */
+  readonly nodes: PathNodeEntry[]
+  /** Lektionen und Knoten in Pfad-Reihenfolge, ebenso */
+  readonly steps: PathStep[]
   /** geprüfte Geschichten, Gespräche und Podcasts nach id */
   texts: ReadonlyMap<string, ReadingText>
   /** geprüfte Lesetexte für den Abschlusstest je Stufe */
@@ -155,12 +158,21 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     .filter((n) => n.kind === 'training' || texts.has(n.id))
     // Podcasts: noch keine Aufnahmen
     .map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
-  // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte)
+  // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte); ist „Zeichen
+  // schreiben im Lernpfad“ aus (Optionen), läuft der Pfad ohne sie. Beide Fassungen stehen fest, der Schalter wählt
   const nodes = zeichenNodes(path, fromFiles)
+  const withWriting = { nodes, steps: pathSteps(path, nodes) }
+  const plain = withoutWriting(nodes)
+  const without = { nodes: plain, steps: pathSteps(path, plain) }
+  const shown = () => (app.settings.zeichenInPath === false ? without : withWriting)
   data = {
     path,
-    nodes,
-    steps: pathSteps(path, nodes),
+    get nodes() {
+      return shown().nodes
+    },
+    get steps() {
+      return shown().steps
+    },
     texts,
     readings,
     parts,
