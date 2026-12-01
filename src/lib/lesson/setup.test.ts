@@ -158,6 +158,32 @@ describe('Übungsrunde zusammenstellen', () => {
     expect([...ids].every((id) => !id.includes('老师'))).toBe(true)
   })
 
+  it('Wiederholung fragt in der Form ab, in der etwas zuletzt schwerfiel', () => {
+    const items: MemoryItem[] = [
+      { ...item('w:你|ni3', NOW - 1, 0), weak: { 'audio-zh': 2, 'de-zh': 1 } },
+      { ...item('s:s2', NOW - 1, 0), weak: { H: 1 } },
+    ]
+    for (const seed of [1, 2, 3, 4]) {
+      const plan = planForReview(course, 2, items, NOW, audio, seed)
+      const ni = plan.filter((e) => e.kind === 'word-choice' && e.key === '你|ni3')
+      expect(ni.length).toBeGreaterThan(0)
+      for (const e of ni) expect(e.kind === 'word-choice' && e.mode).toBe('audio-zh')
+      const s2 = plan.filter((e) => (e.kind === 'translate' || e.kind === 'build') && e.id === 's2')
+      expect(s2).toEqual([expect.objectContaining({ kind: 'translate', prompt: 'audio' })])
+    }
+  })
+
+  it('Wiederholung nimmt Wörter mit, die zuletzt beim Nachsprechen schwerfielen', () => {
+    // alles andere fällig, 猫 nicht: ohne Schwäche fällt es hinten heraus
+    const due = [...words.keys()].filter((k) => k !== '猫|mao1').map((k) => item(`w:${k}`, NOW - 1, 0))
+    const all = [...due, ...['s1', 's2', 's3', 's4'].map((s) => item(`s:${s}`, NOW - 1, 0))]
+    const cat = item('w:猫|mao1', NOW + 1e9, 3)
+    const has = (plan: Exercise[]) => plan.some((e) => e.kind === 'word-choice' && e.key === '猫|mao1')
+    expect(has(planForReview(course, 5, [...all, cat], NOW, audio, 1))).toBe(false)
+    expect(has(planForReview(course, 5, [...all, { ...cat, weak: { speak: 0.5 } }], NOW, audio, 1))).toBe(false)
+    for (const seed of [1, 2, 3]) expect(has(planForReview(course, 5, [...all, { ...cat, weak: { speak: 1 } }], NOW, audio, seed))).toBe(true)
+  })
+
   describe('Lektionen mit Teilen', () => {
     const [l1, l2, l3] = files[0].units[0].lessons as Lesson[]
     const parted: LessonFile[] = [
@@ -330,6 +356,15 @@ describe('Training', () => {
 
   it('ohne Lektionen: nichts zu üben', () => {
     expect(planForTraining(course, [], audio, 1)).toEqual([])
+  })
+
+  it('fragt Wörter in der Form ab, in der sie zuletzt schwerfielen', () => {
+    const weak: MemoryItem[] = [{ ...item('w:你|ni3', NOW + 1e9, 3), weak: { 'de-zh': 1 } }]
+    for (const seed of [1, 2, 3]) {
+      const ni = planForTraining(course, course.path.slice(0, 2), audio, seed, weak).filter((e) => e.kind === 'word-choice' && e.key === '你|ni3')
+      expect(ni.length).toBeGreaterThan(0)
+      for (const e of ni) expect(e.kind === 'word-choice' && e.mode).toBe('de-zh')
+    }
   })
 })
 

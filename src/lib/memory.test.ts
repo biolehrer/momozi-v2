@@ -1,5 +1,22 @@
 import { describe, expect, it } from 'vitest'
-import { daysUntilDue, dueSummary, isDue, isSecure, MAX_BOX, pickForReview, rememberResult, runOf, type MemoryItem } from './memory'
+import {
+  daysUntilDue,
+  dueSummary,
+  formResultKey,
+  isDue,
+  isSecure,
+  MAX_BOX,
+  noteForm,
+  pickForReview,
+  rememberResult,
+  rememberRound,
+  runOf,
+  SPEAK_FORM,
+  SPEAK_WEIGHT,
+  WEAK_MAX,
+  weakestForm,
+  type MemoryItem,
+} from './memory'
 
 // Zeitzone Europe/Berlin (vitest.config.ts)
 const at = (d: number, h = 20) => new Date(2026, 10, d, h, 0).getTime()
@@ -113,5 +130,50 @@ describe('dueSummary', () => {
     const items = [item('w:你好', now - 1), item('w:好', now), item('s:h1-001', at(2)), item('w:明天', tomorrow), item('s:x', inFour)]
     expect(dueSummary(items, now)).toEqual({ words: 2, sentences: 1, nextInDays: 1 })
     expect(dueSummary(items.slice(4), now)).toEqual({ words: 0, sentences: 0, nextInDays: 4 })
+  })
+})
+
+describe('Schwächen je Übungsform', () => {
+  it('daneben wächst die Schwäche, gelungen schrumpft sie; Nachsprechen zählt halb, höchstens WEAK_MAX', () => {
+    let w = noteForm(undefined, 'audio-zh', false)
+    expect(w).toEqual({ 'audio-zh': 1 })
+    w = noteForm(w, SPEAK_FORM, false)
+    expect(w).toEqual({ 'audio-zh': 1, speak: SPEAK_WEIGHT })
+    for (let i = 0; i < 5; i++) w = noteForm(w, 'audio-zh', false)
+    expect(w?.['audio-zh']).toBe(WEAK_MAX)
+    w = noteForm(w, SPEAK_FORM, true)
+    expect(w).toEqual({ 'audio-zh': WEAK_MAX })
+    for (let i = 0; i < WEAK_MAX; i++) w = noteForm(w, 'audio-zh', true)
+    expect(w).toBeUndefined()
+    expect(noteForm(undefined, 'zh-de', true)).toBeUndefined()
+  })
+
+  it('rememberRound: Fach und Schwächen zusammen, Schwächen bleiben über Runden erhalten', () => {
+    const id = 'w:好|hao3'
+    const prev = new Map<string, MemoryItem>()
+    const get = (x: string) => prev.get(x)
+    let round = rememberRound(
+      get,
+      { [id]: false },
+      { [formResultKey(id, 'audio-zh')]: false, [formResultKey(id, 'zh-de')]: true, [formResultKey(id, SPEAK_FORM)]: false },
+      at(1),
+    )
+    expect(round).toHaveLength(1)
+    expect(round[0]).toMatchObject({ id, box: 0, wrong: 1, weak: { 'audio-zh': 1, speak: SPEAK_WEIGHT } })
+    prev.set(id, round[0])
+    // nächste Runde nur gelesen: die Schwäche beim Hören bleibt
+    round = rememberRound(get, { [id]: true }, { [formResultKey(id, 'zh-de')]: true }, at(2))
+    expect(round[0]).toMatchObject({ box: 1, weak: { 'audio-zh': 1, speak: SPEAK_WEIGHT } })
+    prev.set(id, round[0])
+    // Nachsprechen allein ändert nur die Schwäche, nicht Fach und Fälligkeit; Unbekanntes kommt nicht in die Kartei
+    round = rememberRound(get, {}, { [formResultKey(id, SPEAK_FORM)]: true, [formResultKey('w:猫|mao1', SPEAK_FORM)]: false }, at(3))
+    expect(round).toEqual([{ ...prev.get(id), weak: { 'audio-zh': 1 } }])
+  })
+
+  it('weakestForm: die größte Schwäche unter den möglichen Formen', () => {
+    const item = { ...rememberResult(undefined, 'w:x', true, at(1)), weak: { 'audio-zh': 1, 'de-zh': 2, speak: 3 } }
+    expect(weakestForm(item, ['zh-de', 'audio-zh', 'de-zh'])).toBe('de-zh')
+    expect(weakestForm(item, ['zh-de'])).toBeUndefined()
+    expect(weakestForm(undefined, ['zh-de'])).toBeUndefined()
   })
 })

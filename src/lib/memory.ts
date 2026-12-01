@@ -1,6 +1,8 @@
 // Gedächtnis für den Lernpfad: Wie sicher sitzt ein Wort, ein Satz? Einfache Lernkartei (Leitner-System) mit
 // wachsenden Abständen. Nach jeder Lektion oder Wiederholung wird jedes geübte Element einmal bewertet: ohne Fehler
 // eine Stufe hoch, mit Fehler zwei Stufen zurück. Die Wiederholung holt fällige und schwache Elemente zuerst.
+// Dazu merkt sich die Kartei je Element, in welcher Übungsform es zuletzt schwerfiel (`weak`: Hören, Lesen, ins
+// Chinesische, Nachsprechen …), damit die Wiederholung es genau so abfragt.
 // Reine Rechenlogik ohne Speicher, damit sie sich testen lässt (gespeichert wird in lib/progress.svelte.ts).
 
 /** Element-IDs: "w:<Wortschlüssel>", "s:<Satz-ID>" */
@@ -23,7 +25,20 @@ export interface MemoryItem {
   last: number
   /** richtige Runden in Folge seit dem letzten Fehler (fehlt bei Einträgen von vor diesem Feld: runOf) */
   run?: number
+  /**
+   * Schwächen je Übungsform (fehlt: keine bekannt): Geht der erste Versuch einer Runde in dieser Form daneben, wächst
+   * der Wert, gelingt er, schrumpft er (noteForm). Formen wie formOf in lib/lesson/exercises.ts: Wörter 'zh-de',
+   * 'audio-zh', 'de-zh', Sätze 'R', 'H', 'B', 'D', dazu 'speak' fürs Nachsprechen eines Worts.
+   */
+  weak?: Record<string, number>
 }
+
+/** so weit wächst eine Schwäche höchstens: Nach drei gelungenen Versuchen ist sie wieder weg */
+export const WEAK_MAX = 3
+/** Nachsprechen zählt nur halb: Die Prüfung ohne KI lehnt auch richtig Gesprochenes manchmal ab */
+export const SPEAK_WEIGHT = 0.5
+/** Form fürs Nachsprechen */
+export const SPEAK_FORM = 'speak'
 
 /** Abstand je Fach in Tagen: Fach 1 morgen wieder, Fach 2 in zwei Tagen … */
 export const INTERVAL_DAYS = [0, 1, 2, 4, 8, 16, 32, 64] as const
@@ -50,7 +65,60 @@ export function rememberResult(prev: MemoryItem | undefined, id: ItemId, correct
     wrong: (prev?.wrong ?? 0) + (correct ? 0 : 1),
     last: now,
     run: correct ? (prev ? runOf(prev) : 0) + 1 : 0,
+    ...(prev?.weak ? { weak: prev.weak } : {}),
   }
+}
+
+/** Ersten Versuch einer Runde in einer Übungsform eintragen: daneben wächst die Schwäche, gelungen schrumpft sie */
+export function noteForm(weak: Readonly<Record<string, number>> | undefined, form: string, correct: boolean): Record<string, number> | undefined {
+  const out = { ...weak }
+  const step = correct ? -1 : form === SPEAK_FORM ? SPEAK_WEIGHT : 1
+  const v = Math.min(WEAK_MAX, Math.max(0, (out[form] ?? 0) + step))
+  if (v > 0) out[form] = v
+  else delete out[form]
+  return Object.keys(out).length ? out : undefined
+}
+
+/** Schlüssel für den ersten Versuch je Element und Form in einer Runde (Session.forms) */
+export const formResultKey = (id: ItemId, form: string) => `${id}|${form}`
+
+/**
+ * Ergebnis einer Runde für die Lernkartei: `first` je Element (Fach, Fälligkeit), `forms` je Element und Form
+ * (formResultKey; Schwächen). Formen ohne Eintrag in `first` (Nachsprechen) ändern nur die Schwächen eines Elements,
+ * das schon in der Kartei steht.
+ */
+export function rememberRound(
+  prev: (id: ItemId) => MemoryItem | undefined,
+  first: Readonly<Record<ItemId, boolean>>,
+  forms: Readonly<Record<string, boolean>>,
+  now: number,
+): MemoryItem[] {
+  const out = new Map<ItemId, MemoryItem>()
+  for (const [id, ok] of Object.entries(first)) out.set(id, rememberResult(prev(id), id, ok, now))
+  for (const [k, ok] of Object.entries(forms)) {
+    const cut = k.lastIndexOf('|')
+    const id = k.slice(0, cut)
+    const item = out.get(id) ?? prev(id)
+    if (!item) continue
+    const next: MemoryItem = { ...item, weak: noteForm(item.weak, k.slice(cut + 1), ok) }
+    if (!next.weak) delete next.weak
+    out.set(id, next)
+  }
+  return [...out.values()]
+}
+
+/** Form, in der ein Element zuletzt am schwersten fiel, unter den möglichen `forms`; ohne bekannte Schwäche undefined */
+export function weakestForm<F extends string>(item: MemoryItem | undefined, forms: readonly F[]): F | undefined {
+  let best: F | undefined
+  let max = 0
+  for (const f of forms) {
+    const v = item?.weak?.[f] ?? 0
+    if (v > max) {
+      max = v
+      best = f
+    }
+  }
+  return best
 }
 
 /** Richtige Runden in Folge; Einträge von vor diesem Feld zählen so viele, wie ihr Fach hoch ist (bestmögliche Schätzung) */

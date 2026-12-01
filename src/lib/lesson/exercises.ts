@@ -20,7 +20,7 @@ export type Exercise =
   | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[]; silent?: Exercise }
   /** Lücke füllen (feste Ablenker aus den Lerninhalten) */
   | { kind: 'gap'; id: string; gap: number; options: string[] }
-  /** Wort nachsprechen (lib/lesson/speak.ts): überspringbar, ohne Wertung und ohne Eintrag in die Lernkartei */
+  /** Wort nachsprechen (lib/lesson/speak.ts): überspringbar, ohne Wertung; nur still als Schwäche in der Lernkartei */
   | { kind: 'speak'; key: string }
 
 export type ExerciseKind = Exercise['kind']
@@ -43,6 +43,24 @@ export function isIntro(e: Exercise): boolean {
 /** Übungen, die als Antwort zählen (Trefferquote, Wiederholen nach Fehlern): alles außer Vorstellen, Erklären, Sprechen */
 export function isGraded(e: Exercise): boolean {
   return !isIntro(e) && e.kind !== 'speak'
+}
+
+/**
+ * Übungsform einer Abfrage für die Schwächen in der Lernkartei (MemoryItem.weak in lib/memory.ts): bei Wörtern die
+ * Abfrageart, bei Sätzen R (Übersetzung zum Satz), H (zum Gehörten), B (bauen nach dem Deutschen), D (nach dem Gehörten).
+ * Paare und Lücken haben keine eigene Form.
+ */
+export function formOf(e: Exercise): string | undefined {
+  switch (e.kind) {
+    case 'word-choice':
+      return e.mode
+    case 'translate':
+      return e.prompt === 'zh' ? 'R' : 'H'
+    case 'build':
+      return e.prompt === 'de' ? 'B' : 'D'
+    default:
+      return undefined
+  }
 }
 
 /** Was eine Übung abfragt – dafür wird das Ergebnis in der Lernkartei eingetragen */

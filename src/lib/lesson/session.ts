@@ -2,11 +2,12 @@
 // paar Übungen später noch einmal, höchstens MAX_RETRIES-mal, mit neu gemischten Antworten (remixed). Der
 // Fortschrittsbalken hat ein festes Ziel: Er zählt die Übungen der ursprünglichen Folge, eine Wiederholung nach einem
 // Fehler bewegt ihn nicht.
-// Für die Lernkartei zählt je Wort oder Satz nur der erste Versuch der Runde.
+// Für die Lernkartei zählt je Wort oder Satz nur der erste Versuch der Runde, für seine Schwächen der erste Versuch
+// je Übungsform (Hören, Lesen, Bauen …, auch Nachsprechen).
 // Reine Rechenlogik ohne Svelte-Zustand, damit sie sich testen lässt.
-import type { ItemId } from '../memory.ts'
+import { formResultKey, SPEAK_FORM, wordItem, type ItemId } from '../memory.ts'
 import type { Rng } from '../rng.ts'
-import { isGraded, itemsOf, remixed, type Exercise } from './exercises.ts'
+import { formOf, isGraded, itemsOf, remixed, type Exercise } from './exercises.ts'
 
 export const MAX_RETRIES = 2
 /** so viele Übungen später kommt eine falsch beantwortete wieder */
@@ -26,6 +27,8 @@ export interface Session {
   done: number
   /** erster Versuch je Wort oder Satz (für die Lernkartei) */
   first: Record<ItemId, boolean>
+  /** erster Versuch je Wort oder Satz und Übungsform (formResultKey; für die Schwächen in der Lernkartei) */
+  forms?: Record<string, boolean>
   /** Abfragen beim ersten Versuch: richtig und insgesamt (Vorstellen und Erklären zählen nicht) */
   correct: number
   answered: number
@@ -54,18 +57,22 @@ export function progressOf(s: Session): number {
  * Antwort auf die aktuelle Übung eintragen. Vorstellungen, Erklärungen und Sprechübungen mit `correct = true`
  * weiterschalten; sie zählen nicht als Antwort.
  * `wrongItems`: bei Übungen mit mehreren Elementen (Paare) die, bei denen ein Fehler passiert ist.
+ * `shown`: die Übung, wie sie angezeigt wurde (bei „Gerade nicht hören“ die stille Fassung); ihre Form zählt.
  * Kommt eine Übung nach einem Fehler wieder, stehen ihre Antworten an anderen Stellen (`rng` mischt sie).
  */
-export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId[] = [], rng: Rng = Math.random): Session {
+export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId[] = [], rng: Rng = Math.random, shown?: Exercise): Session {
   const [head, ...rest] = s.queue
   if (!head) return s
   const first = { ...s.first }
+  const forms = { ...s.forms }
+  const form = formOf(shown ?? head.ex)
   let { done, answered } = s
   let right = s.correct
   const quiz = isGraded(head.ex)
   if (quiz) {
     for (const id of itemsOf(head.ex)) {
       if (!(id in first)) first[id] = head.ex.kind === 'pairs' ? !wrongItems.includes(id) : correct
+      if (form && !(formResultKey(id, form) in forms)) forms[formResultKey(id, form)] = correct
     }
     if (head.tries === 0) {
       answered++
@@ -77,7 +84,17 @@ export function answer(s: Session, correct: boolean, wrongItems: readonly ItemId
   const queue = [...rest]
   if (retry) queue.splice(Math.min(RETRY_GAP, queue.length), 0, { ex: remixed(head.ex, rng), tries: head.tries + 1 })
   else done++
-  return { ...s, queue, first, done, answered, correct: right }
+  return { ...s, queue, first, forms, done, answered, correct: right }
+}
+
+/**
+ * Ergebnis einer Sprechübung für die Schwächen eintragen (nur der erste Ausgang je Wort und Runde): `ok`, wenn das Wort
+ * irgendwann gelang, sonst daneben. Zählt nicht als Antwort; weiter geht es wie nach dem Vorstellen mit answer(s, true).
+ */
+export function noteSpoken(s: Session, key: string, ok: boolean): Session {
+  const k = formResultKey(wordItem(key), SPEAK_FORM)
+  if (s.forms && k in s.forms) return s
+  return { ...s, forms: { ...s.forms, [k]: ok } }
 }
 
 /**

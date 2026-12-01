@@ -27,6 +27,13 @@ describe('Sprechübungen einstreuen', () => {
     }
   })
 
+  it('Wörter, die zuletzt beim Nachsprechen schwerfielen, zuerst', () => {
+    for (let seed = 1; seed < 30; seed++) {
+      const out = addSpeaking(plan, () => true, makeRng(seed), undefined, (k) => (k === '茶|cha2' ? 1 : k === '老师|lao3 shi1' ? 0.5 : 0))
+      expect(out.filter((e) => e.kind === 'speak').map((e) => (e as { key: string }).key)).toContain('茶|cha2')
+    }
+  })
+
   it('nur erlaubte Wörter, jedes höchstens einmal', () => {
     const out = addSpeaking([q('好|hao3'), build, q('好|hao3'), build], () => true, makeRng(3))
     expect(out.filter((e) => e.kind === 'speak')).toEqual([{ kind: 'speak', key: '好|hao3' }])

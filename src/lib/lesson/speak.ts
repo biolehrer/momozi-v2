@@ -1,5 +1,6 @@
 // Sprechübungen in Lektionen: ab und zu ein einzelnes Wort nachsprechen, verstreut zwischen den übrigen Übungen. Keine
-// eigene Sprech-Einheit, nichts davon zählt als Fehler: Sprechen darf man so oft man will, nach zwei Fehlversuchen kommt
+// eigene Sprech-Einheit, nichts davon zählt als Fehler (nur still als Schwäche in der Lernkartei, damit die Wiederholung
+// schwierige Wörter wieder nachsprechen lässt): Sprechen darf man so oft man will, nach zwei Fehlversuchen kommt
 // als Ausweg „Trotzdem weiter“ dazu, und „Gerade nicht“ („Ich kann gerade nicht sprechen“) blendet Sprechübungen eine
 // Weile aus (Bus, Bahn, Büro). Einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht.
 // Geprüft wird auf dem Gerät (lib/speech/word-check.ts, Urteil lessonOk). Reine Rechenlogik ohne Svelte-Zustand.
@@ -24,8 +25,16 @@ export function speakable(key: string): boolean {
  * Sprechübungen einstreuen: Die Runde wird in `max` gleich lange Abschnitte geteilt, in jedem kommt höchstens eine
  * Sprechübung dazu, direkt nach einer Wortabfrage, deren Wort `canSpeak` erlaubt. So hat man das Wort gerade gesehen
  * und meist auch gehört. Jedes Wort höchstens einmal je Runde. Ohne passende Wortabfrage bleibt die Runde, wie sie ist.
+ * `need`: wie schwer ein Wort zuletzt beim Nachsprechen fiel (Lernkartei, MemoryItem.weak); im Abschnitt kommt das
+ * Wort mit dem größten Wert dran, ohne bekannte Schwäche ein zufälliges.
  */
-export function addSpeaking(plan: readonly Exercise[], canSpeak: (key: string) => boolean, rng: Rng, max = SPEAK_PER_ROUND): Exercise[] {
+export function addSpeaking(
+  plan: readonly Exercise[],
+  canSpeak: (key: string) => boolean,
+  rng: Rng,
+  max = SPEAK_PER_ROUND,
+  need: (key: string) => number = () => 0,
+): Exercise[] {
   const candidates: { at: number; key: string }[] = []
   plan.forEach((e, at) => {
     if (e.kind === 'word-choice' && canSpeak(e.key)) candidates.push({ at, key: e.key })
@@ -35,7 +44,9 @@ export function addSpeaking(plan: readonly Exercise[], canSpeak: (key: string) =
     const from = Math.floor((plan.length * k) / max)
     const to = Math.floor((plan.length * (k + 1)) / max)
     const here = candidates.filter((c) => c.at >= from && c.at < to && !chosen.some((x) => x.key === c.key))
-    if (here.length) chosen.push(here[Math.floor(rng() * here.length)])
+    const most = Math.max(0, ...here.map((c) => need(c.key)))
+    const pick = most > 0 ? here.filter((c) => need(c.key) === most) : here
+    if (pick.length) chosen.push(pick[Math.floor(rng() * pick.length)])
   }
   const out = [...plan]
   for (const c of chosen.sort((a, b) => b.at - a.at)) out.splice(c.at + 1, 0, { kind: 'speak', key: c.key })

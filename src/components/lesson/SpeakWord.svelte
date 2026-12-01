@@ -28,7 +28,7 @@
   import { targetCurve, type Tone } from '../../lib/speech/tone-check'
   import { borderline, checkWord, lessonOk, tonesOfKey, type WordCheck } from '../../lib/speech/word-check'
 
-  let { key, pinyin, onnext, onpause }: { key: string; pinyin: PinyinShow; onnext: () => void; onpause: () => void } = $props()
+  let { key, pinyin, onnext, onpause }: { key: string; pinyin: PinyinShow; onnext: (ok: boolean) => void; onpause: () => void } = $props()
 
   const data = course.data!
   const w = $derived(data.words.get(key)!)
@@ -117,7 +117,7 @@
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Enter' && !e.repeat && finished) {
       e.preventDefault()
-      onnext()
+      onnext(ok)
     }
   }
 </script>
@@ -200,9 +200,9 @@
     <!-- geschafft: kräftig mit Häkchen; nach zwei Fehlversuchen: grau „Trotzdem weiter“, damit Weitergehen nicht nach
          Erfolg aussieht; vorher ohne Funktion -->
     {#if finished && ok}
-      <button class="btn good" onclick={onnext}><Icon name="check" size={20} stroke={3} /> Weiter <kbd class="key">↵</kbd></button>
+      <button class="btn good" onclick={() => onnext(true)}><Icon name="check" size={20} stroke={3} /> Weiter <kbd class="key">↵</kbd></button>
     {:else if finished}
-      <button class="btn later" onclick={onnext}>Trotzdem weiter <kbd class="key">↵</kbd></button>
+      <button class="btn later" onclick={() => onnext(false)}>Trotzdem weiter <kbd class="key">↵</kbd></button>
     {:else}
       <button class="btn" disabled>Weiter</button>
     {/if}
