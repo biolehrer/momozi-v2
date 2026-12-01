@@ -12,7 +12,7 @@
   // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind.
   // „Gerade nicht hören“ im Zahnrad (lib/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
   // stille Fassung (withSilent in lib/lesson/plan.ts), auch die, die gerade dasteht, solange sie unbeantwortet ist.
-  import { onDestroy, onMount, untrack } from 'svelte'
+  import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
@@ -39,8 +39,8 @@
   import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
-  import { roundHints } from '../lib/momo/hints'
-  import { momoWants, momoWord, queueMomo } from '../lib/momo/momo.svelte'
+  import { lessonHints, type MomoHintId } from '../lib/momo/hints'
+  import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
   import { missedWords, showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
@@ -373,28 +373,27 @@
 
   /**
    * Momo erklärt Neues, wenn es zum ersten Mal drankommt (lib/momo/hints.ts): die erste Grammatikkarte, Lena, die erste
-   * Sprechübung, das erste fehlende Pinyin. Er kommt, wenn eine Übung erscheint, höchstens einmal je Runde und nicht im
-   * Einstufungstest; bei Lena bleibt ihre Karte scharf.
+   * Sprechübung, das erste fehlende Pinyin. Jeder Hinweis kommt bei seinem ersten Anlass, wenn die Übung erscheint, in
+   * einer Runde also auch mehrere nacheinander; nicht im Einstufungstest. Bei Lena bleibt ihre Karte scharf. Mit „Momo
+   * jedes Mal zeigen“ kommt jeder Hinweis einmal je Runde (`momoInRound`).
    */
-  let momoShown = false
+  const momoInRound = new Set<MomoHintId>()
   $effect(() => {
     const ex = current
-    if (!ex || feedback || finished || placed || isPlacement || momoShown) return
-    const later = untrack(() => session?.queue.slice(1).map((e) => e.ex) ?? [])
-    const ids = roundHints(
+    if (!ex || feedback || finished || placed || isPlacement) return
+    const ids = lessonHints(
       ex,
-      later,
       {
         culture: (id) => insertKind(data.grammar.get(id)?.title ?? '').label === 'Kultur',
         lenaWord: momoWord('lena'),
         pinyinMissing: (keys) => app.settings.pinyin === 'automatisch' && keys.some((k) => !showsPinyin(pinyin, k)),
         sentenceWords: (id) => data.sentences.get(id)?.words,
       },
-      momoWants,
+      momoInRound,
     )
     return queueMomo(ids, {
       spot: (id) => (id === 'lena' ? document.querySelector('.card-in .prompt') : null),
-      onshow: () => (momoShown = true),
+      onshow: (id) => momoInRound.add(id),
     })
   })
 
