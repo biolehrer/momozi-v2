@@ -100,9 +100,12 @@ export function checkBuild(
   return false
 }
 
-/** „Auch richtig“ beim Satzbau: welche Art und welche Wörter des Kurssatzes anders stehen (für die Rückmeldung) */
+/**
+ * „Auch richtig“ beim Satzbau: welche Art und welche Wörter des Kurssatzes anders stehen (für die Rückmeldung). `zeit`:
+ * eine weitere Wortstellung (`alt`), in der Zeitangabe und Subjekt die Plätze tauschen (lesson/time-order.ts)
+ */
 export interface AlsoRight {
-  note: 'alt' | 'anrede'
+  note: 'alt' | 'anrede' | 'zeit'
   /** Stellen in `words` des Satzes */
   marks: number[]
 }

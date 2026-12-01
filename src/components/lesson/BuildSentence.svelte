@@ -28,6 +28,7 @@
   import { addressCheck, answerLayout, checkBuild, differingParts, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { dropIndex, moved } from '../../lib/lesson/reorder'
+  import { isTimeOrder } from '../../lib/lesson/time-order'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
 
   type Build = Extract<Exercise, { kind: 'build' }>
@@ -55,6 +56,8 @@
   /** Stellen im Antwortfeld, die bei „auch richtig“ anders stehen als im Kurs */
   let marked = $state<number[]>([])
   const isAddress = addressCheck(data.names)
+  /** Personennamen (Zeichen): Subjekt, vor oder nach dem die Zeitangabe stehen darf (isTimeOrder) */
+  const nameHanzi = new Set([...(data.names ?? [])].map((k) => k.split('|')[0]))
   /** Antwortfeld: gewählte Bausteine mit den Satzzeichen des Satzes an ihrer Stelle */
   const layout = $derived(answerLayout(s.zh, chosen.map((id) => tiles[id].w.s)))
 
@@ -201,7 +204,8 @@
     if (res === 'alt' || res === 'anrede') {
       const diff = differingParts(s, words, res, isAddress)
       marked = diff.answer
-      onresult?.(true, { note: res, marks: diff.course })
+      const note = res === 'alt' && isTimeOrder(s, words.map((w) => w.s).join(''), (h) => nameHanzi.has(h)) ? 'zeit' : res
+      onresult?.(true, { note, marks: diff.course })
     } else onresult?.(res !== false)
   }
 
