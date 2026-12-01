@@ -5,15 +5,19 @@
   // (`kicker` aus) und unter dem Titel steht, aus welcher Lektion die Regel stammt (`from`).
   // Mit Pinyin-Anzeige steht über den chinesischen Stellen im Text Pinyin (RichText, zh-text.ts); der Zeilenabstand
   // ist dann überall gleich groß, damit Zeilen mit und ohne Pinyin nicht springen.
-  // Kultur-Einschübe (Titel „Kultur: …“) haben dieselbe Form und heißen in der Überschrift „Kultur“.
+  // Kultur-Einschübe (Titel „Kultur: …“) haben dieselbe Form, sehen aber auf einen Blick anders aus als Lernstoff
+  // (Wunsch des Nutzers vom 1.12.2026: Kultur klar erkennbar und unterscheidbar): Kopf mit Teeschale und „Kultur · Gut zu
+  // wissen“, alles in Tusche statt in der Farbe der Einheit, die Muster heißen „Wörter dazu“, die Stolperfallen „Tipp“.
+  // Eine Kultur-Karte zum Lesen (isReadingCard: ohne Beispielsätze) sagt unten, dass nichts davon abgefragt wird.
   // Der Kopf (Art und Titel) ist durch Abstand und eine feine Linie vom Inhalt abgesetzt; darunter steht die Kurzfassung
   // als eigener Kasten, dann die Erklärung (Rückmeldung des Nutzers vom 29.11.2026: Kopf, Kurzfassung und Erklärung
   // waren kaum zu unterscheiden).
+  import Icon from './Icon.svelte'
   import RichText from './RichText.svelte'
   import SentenceText from './SentenceText.svelte'
   import SpeakButton from './SpeakButton.svelte'
   import { audio, canPlaySentence, playSentence } from '../lib/audio.svelte'
-  import { insertKind } from '../lib/content'
+  import { insertKind, isReadingCard } from '../lib/content'
   import { course, zhReaderFor } from '../lib/course.svelte'
 
   let {
@@ -38,11 +42,14 @@
   const reader = $derived(zhReaderFor(g.level))
   const shown = $derived(data.sentences.get(example ?? '') ?? g.examples.map((x) => data.sentences.get(x)).find((s) => !!s))
   const kind = $derived(insertKind(g.title))
+  const culture = $derived(kind.label === 'Kultur')
 </script>
 
-<div class="grammar" class:py={pinyin}>
+<div class="grammar" class:py={pinyin} class:culture>
   <header class="g-head">
-    {#if kicker}<p class="kicker">{kind.label}</p>{/if}
+    {#if kicker && culture}
+      <p class="tag"><span class="pill"><Icon name="teacup" size={17} />Kultur</span><span class="aside">Gut zu wissen</span></p>
+    {:else if kicker}<p class="kicker">{kind.label}</p>{/if}
     <h2><RichText text={kind.title} {reader} {pinyin} /></h2>
     {#if from}<p class="from"><RichText text={from} /></p>{/if}
   </header>
@@ -51,6 +58,7 @@
     {#each g.explain as p, i (i)}<p><RichText text={p} {reader} {pinyin} /></p>{/each}
   </div>
 
+  {#if culture}<p class="section-title words-title">Wörter dazu</p>{/if}
   <div class="patterns">
     {#each g.patterns as pt, i (i)}
       <div class="pattern">
@@ -78,12 +86,14 @@
 
   {#if g.pitfalls?.length}
     <div class="pitfalls">
-      <strong>Achtung</strong>
+      <strong>{culture ? 'Tipp' : 'Achtung'}</strong>
       <ul>
         {#each g.pitfalls as p, i (i)}<li><RichText text={p} {reader} {pinyin} /></li>{/each}
       </ul>
     </div>
   {/if}
+
+  {#if isReadingCard(g)}<p class="read-only">Zum Lesen. Wird nicht abgefragt.</p>{/if}
 </div>
 
 <style>
@@ -207,5 +217,56 @@
   }
   .section-title {
     margin: 12px 4px 0 !important;
+  }
+
+  /* Kultur: Tusche statt Einheitsfarbe, Kopf mit Teeschale. Bewusst ohne Farbe, damit sich die Karte in jeder Einheit
+     gleich vom (farbigen) Lernstoff abhebt */
+  .tag {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 4px !important;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px 5px 10px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--bg);
+    font-size: 0.8rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .aside {
+    color: var(--muted);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .culture .summary {
+    background: var(--surface-2);
+    border-style: dashed;
+    border-color: var(--trail-on);
+  }
+  .culture .pattern {
+    border-left-color: var(--ink);
+  }
+  .culture .form {
+    font-weight: 600;
+  }
+  .culture .pitfalls {
+    background: var(--surface-2);
+  }
+  .words-title {
+    margin-bottom: -6px !important;
+  }
+  .read-only {
+    color: var(--muted);
+    font-size: 0.875rem;
+    text-align: center;
+    margin-top: 4px !important;
   }
 </style>

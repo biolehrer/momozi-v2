@@ -67,7 +67,7 @@
   ]
   const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
 
-  type Switch = 'strokeIntro' | 'toneColors' | 'autoplay' | 'cueSounds' | 'haptics' | 'unlockAll' | 'momoAlways'
+  type Switch = 'strokeIntro' | 'zeichenInPath' | 'toneColors' | 'autoplay' | 'cueSounds' | 'haptics' | 'unlockAll' | 'momoAlways'
   async function toggle(key: Switch, e: Event & { currentTarget: HTMLInputElement }) {
     ;(app.settings as Settings)[key] = e.currentTarget.checked
     await saveSettings()
@@ -140,6 +140,18 @@
         >
       </span>
       <input type="checkbox" class="switch" checked={app.settings.strokeIntro} onchange={(e) => toggle('strokeIntro', e)} />
+    </label>
+    <!-- Zeichen-Knoten im Lernpfad (course.svelte.ts): bewusst mit Empfehlung, ihn an zu lassen -->
+    <label class="list-item">
+      <span class="grow">
+        <span class="label">Zeichen schreiben im Lernpfad</span>
+        <span class="muted small block"
+          >Ab und zu kommt im Lernpfad ein Schritt, in dem du Zeichen Strich für Strich schreibst. Am besten lässt du ihn an: Wer
+          Zeichen selbst schreibt, erkennt und behält sie leichter. Ausschalten ist für alle gedacht, die vor allem sprechen
+          und hören lernen wollen. „Zeichen üben“ bleibt in jedem Fall da.</span
+        >
+      </span>
+      <input type="checkbox" class="switch" checked={app.settings.zeichenInPath} onchange={(e) => toggle('zeichenInPath', e)} />
     </label>
   </div>
   <p class="foot muted small">

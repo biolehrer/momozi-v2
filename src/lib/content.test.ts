@@ -4,6 +4,7 @@ import {
   buildPath,
   insertKind,
   isNode,
+  isReadingCard,
   isNodeStep,
   lessonRange,
   nextStepLabel,
@@ -19,6 +20,7 @@ import {
   ZEICHEN_CHARS,
   ZEICHEN_LONG_UNIT,
   ZEICHEN_WORDS,
+  withoutWriting,
   zeichenNodes,
   zeichenWords,
   type Lesson,
@@ -26,6 +28,7 @@ import {
   type PathNode,
   type PathNodeEntry,
 } from './content'
+import { stepStates } from './progress'
 
 describe('Einschübe: Grammatik oder Kultur', () => {
   it('Titel mit „Kultur:“ ist ein Kultur-Einschub, die Vorsilbe fällt weg', () => {
@@ -35,6 +38,17 @@ describe('Einschübe: Grammatik oder Kultur', () => {
   it('alles andere ist Grammatik und bleibt unverändert', () => {
     expect(insertKind('Fragen mit Fragewort: 什么, 谁, 哪')).toEqual({ label: 'Grammatik', title: 'Fragen mit Fragewort: 什么, 谁, 哪' })
     expect(insertKind('Kultur:')).toEqual({ label: 'Grammatik', title: 'Kultur:' })
+  })
+})
+
+describe('isReadingCard', () => {
+  it('Kultur-Einschub ohne Beispielsätze ist eine Karte zum Lesen', () => {
+    expect(isReadingCard({ title: 'Kultur: Glückszahlen', examples: [] })).toBe(true)
+  })
+
+  it('mit Beispielsätzen oder als Grammatik nicht', () => {
+    expect(isReadingCard({ title: 'Kultur: So funktionieren chinesische Namen', examples: ['h1-l05-s02'] })).toBe(false)
+    expect(isReadingCard({ title: 'Begrüßen und verabschieden', examples: [] })).toBe(false)
   })
 })
 
@@ -356,6 +370,23 @@ describe('Zeichen-Knoten im Pfad', () => {
     ])
     expect(ids(steps)).toEqual(['a1', 't1', 'a2', 's1', 'u1-zeichen', 'w1', 'a3', 't2', 'a4', 'w2'])
     expect(nodes.find((n) => n.id === 'u1-zeichen')?.covers).toEqual(['a1', 'a2'])
+  })
+
+  it('Schalter „Zeichen schreiben im Lernpfad“ aus: dieselben Schritte ohne Zeichen-Knoten, nichts wird gesperrt', () => {
+    const { path, nodes, steps } = build([
+      {
+        id: 'u1',
+        title: 'Eins',
+        lessons: [lesson('a1', [w('你')]), lesson('a2', [w('好')]), node('t1', 'training'), lesson('a3', [w('我')]), node('g1', 'gespraech'), lesson('a4'), lesson('w1', [], 'wiederholung')],
+      },
+    ])
+    expect(ids(steps)).toContain('t1-zeichen')
+    const plain = pathSteps(path, withoutWriting(nodes))
+    expect(ids(plain)).toEqual(ids(steps).filter((id) => id !== 't1-zeichen'))
+    // nach dem Gespräch ist gleich die nächste Lektion dran, der Zeichen-Knoten dazwischen fehlt
+    const done = new Set(['a1', 'a2', 't1', 'a3', 'g1'])
+    expect(stepStates(plain, done)[ids(plain).indexOf('a4')]).toBe('current')
+    expect(stepStates(steps, done)[ids(steps).indexOf('a4')]).toBe('locked')
   })
 
   it('stört die Trainings nicht: ein Training übt weiter die Lektionen seit dem letzten Training', () => {
