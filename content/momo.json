@@ -1,5 +1,5 @@
 {
-  "reviewed": { "by": "Claude", "date": "2026-11-30" },
+  "reviewed": { "by": "Claude", "date": "2026-12-01" },
   "hints": [
     {
       "id": "hallo",
@@ -81,6 +81,21 @@
         {
           "title": "Sprich mit!",
           "text": "Sprich das Wort nach, die App prüft dann auf deinem Gerät, ob Ton und Laut ungefähr passen. Nichts davon zählt als Fehler, und die Aufnahme verlässt dein Gerät nicht. Passt es gerade nicht, tippe auf „Gerade nicht“, dann pausieren die Sprechübungen {sprechpause} Minuten."
+        }
+      ]
+    },
+    {
+      "id": "tippen",
+      "where": "Erstes „Zeichen tippen“ in einer Wiederholung oder einem Training. Zwei Seiten: wie man tippt, und warum die App eine eigene Tastatur hat.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Tippen wie in China",
+          "text": "So schreibt man in China auf dem Handy: Pinyin ohne Töne tippen und das richtige Zeichen aus der Leiste wählen. Für ü tippst du v, also nv für 女. Viele Zeichen klingen gleich, du musst also wissen, welches gemeint ist. Weißt du es nicht, tippe auf „Weiß ich nicht“."
+        },
+        {
+          "title": "Warum eine eigene Tastatur?",
+          "text": "Eine echte chinesische Tastatur schlägt das häufigste Zeichen zuerst vor und ergänzt ganze Wörter schon nach wenigen Buchstaben. Diese hier zeigt nur Zeichen aus den HSK-Listen, Gelerntes zuerst und gemischt, damit das Richtige nicht immer vorn steht. Beim Hören steht nichts zur Wahl, was genau gleich klingt: Dann entscheidet der Ton. So bleibt es fair, und du übst wirklich."
         }
       ]
     },

@@ -9,6 +9,8 @@
 //   pruefung      Startseite des ersten Abschlusstests (zwei Seiten)
 //   pinyin        Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt
 //   sprechen      erste Sprechübung
+//   tippen        erstes „Zeichen tippen“ (zwei Seiten): wie man tippt, und warum die App eine eigene Tastatur hat
+//                 (fair: Sie bestimmt, was in der Leiste steht)
 //   zeichen       erster Zeichen-Knoten im Lernpfad, erste Karte (zwei Seiten): wie Schreiben geht, und dass man
 //                 unter „Zeichen üben“ selbst weiterübt
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut
@@ -43,6 +45,7 @@ export const MOMO_HINTS = [
   'pruefung',
   'pinyin',
   'sprechen',
+  'tippen',
   'zeichen',
   'zeichenueben',
   'woerterbuch',
@@ -156,13 +159,15 @@ export interface ExerciseContext {
 
 /**
  * Hinweise, die zu einer Übung passen, wichtigster zuerst: die Grammatikkarte (keine Kultur-Karte), Lenas Vorstellung,
- * die Sprechübung, fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste fällige.
+ * die Sprechübung, Zeichen tippen, fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste
+ * fällige.
  */
 export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId[] {
   if (ex.kind === 'grammar') return ctx.culture(ex.id) ? [] : ['grammatik']
   if (ex.kind === 'word-intro') return ctx.lenaWord && ex.key === ctx.lenaWord ? ['lena'] : []
   const out: MomoHintId[] = []
   if (ex.kind === 'speak') out.push('sprechen')
+  if (ex.kind === 'type') out.push('tippen')
   if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push('pinyin')
   return out
 }

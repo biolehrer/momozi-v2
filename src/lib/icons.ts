@@ -33,6 +33,8 @@ export const ICONS = {
   // Lautsprecher durchgestrichen: „Gerade nicht hören“ ist an (Zahnrad in der Lektion)
   speakerOff: 'M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5ZM16 9.5l5 5M21 9.5l-5 5',
   undo: 'M9 14 4.5 9.5 9 5M4.5 9.5H15a5 5 0 0 1 0 10h-3',
+  // Löschtaste der Tastatur beim Zeichen tippen
+  backspace: 'M9 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6-7 6-7ZM12.5 9.5l5 5M17.5 9.5l-5 5',
   flag: 'M6 21V4M6 4.5h11.5l-2.5 4.25 2.5 4.25H6',
   // Doktorhut (Tab „Üben“): Brett als Raute, Kappe mit runder Unterkante, Quaste an der rechten Ecke
   cap: 'M12 4 21.5 8.75 12 13.5 2.5 8.75ZM6.5 10.75v5.75c0 1.5 2.5 2.75 5.5 2.75s5.5-1.25 5.5-2.75v-5.75M21.5 8.75V15',

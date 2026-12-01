@@ -117,6 +117,12 @@ describe('hintsForExercise', () => {
     expect(hintsForExercise({ kind: 'translate', id: 's1', prompt: 'zh', options: [] }, missing)).toEqual(['pinyin'])
     expect(hintsForExercise({ kind: 'translate', id: 's1', prompt: 'audio', options: [] }, missing)).toEqual([])
   })
+
+  it('erklärt das erste Zeichen tippen; dort fehlt Pinyin mit Absicht', () => {
+    const missing = ctx({ pinyinMissing: (keys) => keys.length > 0 })
+    expect(hintsForExercise({ kind: 'type', key: '茶|cha2', prompt: 'de', seed: 1 }, missing)).toEqual(['tippen'])
+    expect(hintsForExercise({ kind: 'type', key: '茶|cha2', prompt: 'audio', seed: 1 }, ctx())).toEqual(['tippen'])
+  })
 })
 
 describe('lessonHints', () => {

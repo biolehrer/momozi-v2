@@ -35,6 +35,11 @@ describe('was gerade am schwersten fällt', () => {
     expect(weakestAreas(items).map((a) => a.area)).toEqual(['bauen'])
   })
 
+  it('Tippen zählt nach dem Gehörten zum Hören, nach der Bedeutung zum Finden', () => {
+    expect(weakestAreas([...words(10), ...words(3, { 'type-audio': 1 }, 100)]).map((a) => a.area)).toEqual(['hoeren'])
+    expect(weakestAreas([...words(10), ...words(3, { 'type-de': 1 }, 100)]).map((a) => a.area)).toEqual(['finden'])
+  })
+
   it('ein zweiter Bereich, wenn er fast genauso schwer fällt', () => {
     const items = [...words(20), ...sentences(10), ...sentences(5, { B: 1 }, 100), ...sentences(4, { R: 2 }, 200)]
     // Bauen 5 von 19 Sätzen, Lesen 4 von 39 Wörtern und Sätzen: weit auseinander
@@ -51,6 +56,6 @@ describe('was gerade am schwersten fällt', () => {
 
   it('jede Form außer Sprechen gehört zu genau einem Bereich', () => {
     const forms = Object.values(SKILL_AREAS).flatMap((a) => [...a.words, ...a.sentences])
-    expect(forms.sort()).toEqual(['B', 'D', 'H', 'R', 'audio-zh', 'de-zh', 'zh-de'])
+    expect(forms.sort()).toEqual(['B', 'D', 'H', 'R', 'audio-zh', 'de-zh', 'type-audio', 'type-de', 'zh-de'])
   })
 })
