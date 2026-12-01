@@ -11,7 +11,8 @@ import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkWordParts } from './content/parts-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
-import { checkPlans, type CourseFiles } from './content/plan-rules.ts'
+import { checkPlans, courseIndex, type CourseFiles } from './content/plan-rules.ts'
+import { checkGrammarPractice } from './content/practice-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
@@ -129,11 +130,28 @@ section('Satzbau in den Runden', () => {
     if (!m) continue
     const dir = `content/hsk${m[1]}`
     const opt = <T>(name: string) => (files.includes(`${dir}/${name}.json`) ? readJson<T>(`${dir}/${name}.json`) : undefined)
-    levels.push({ lessons: readJson(f), sentences: opt('sentences'), grammar: opt('grammar') })
+    levels.push({ lessons: readJson(f), sentences: opt('sentences'), grammar: opt('grammar'), practice: opt('grammar-practice') })
   }
   if (!levels.length) return { summary: 'noch keine Lektionen', problems: [] }
   return checkPlans({ hsk, extra: files.includes(EXTRA) ? readJson(EXTRA) : undefined, levels })
 })
+
+// Weitere Übungssätze je Grammatikregel für „Üben“ → Grammatik (Typen: GrammarPracticeFile in src/lib/content.ts,
+// Regeln: scripts/content/practice-rules.ts), gegen den Lernpfad, wie die App ihn lädt
+for (const f of files.filter((f) => /^content\/hsk\d+\/grammar-practice\.json$/.test(f)))
+  section(`Grammatik üben: weitere Sätze ${f.split('/')[1].toUpperCase()}`, () => {
+    const lessons = files.filter((x) => /^content\/hsk\d+\/lessons\.json$/.test(x))
+    const opt = <T>(name: string) => (files.includes(name) ? readJson<T>(name) : undefined)
+    const c = courseIndex({
+      hsk,
+      extra: opt(EXTRA),
+      levels: lessons.map((l) => {
+        const dir = path.dirname(l)
+        return { lessons: readJson(l), sentences: opt(`${dir}/sentences.json`), grammar: opt(`${dir}/grammar.json`) }
+      }),
+    })
+    return checkGrammarPractice(f, readJson(f), { level: Number(f.match(/hsk(\d+)/)![1]), path: c.path, sentences: c.sentences, grammar: c.grammar, today })
+  })
 
 /** Wörter der HSK-Listen und Zusatzwörter; ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad */
 function courseWords(): Map<string, Word> {
@@ -213,7 +231,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|stories|conversations|podcasts|exam|word-parts)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,

@@ -3,6 +3,7 @@ import { buildPath, type GrammarPoint, type Lesson, type LessonFile, type Readin
 import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
 import { isListening, itemsOf, type Exercise } from './exercises'
+import { learnedContent } from '../grammar'
 import { planForExam, planForLesson, planForPlacement, planForReview, planForTraining, splitItems, type CourseIndex } from './setup'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
@@ -214,6 +215,85 @@ describe('Übungsrunde zusammenstellen', () => {
 
     it('ohne Teile: die gemischte Runde ist die Lektion noch einmal', () => {
       expect(planForLesson(c, 0, [], NOW, audio, 5, 'mix')).toEqual(planForLesson(c, 0, [], NOW, audio, 5, 0))
+    })
+  })
+
+  describe('Sätze zu Grammatikregeln aus anderen Lektionen', () => {
+    // g1 (是) erklärt Lektion 2 in Teil 1; weitere Übungssätze dazu in Teil 2 (s3) und in Lektion 4 (s4, s6).
+    // g9 ist ein Kultur-Einschub und zählt nicht.
+    const [l1, l2, l3] = files[0].units[0].lessons as Lesson[]
+    const [l4, ...rest] = files[0].units[1].lessons as Lesson[]
+    const point = (id: string, title: string, examples: string[]) => ({ id, level: 1, title, summary: '', explain: [], patterns: [], examples }) as GrammarPoint
+    const c: CourseIndex = {
+      ...course,
+      path: buildPath([
+        {
+          level: 1,
+          units: [
+            {
+              ...files[0].units[0],
+              lessons: [
+                l1,
+                {
+                  ...l2,
+                  grammar: ['g1', 'g9'],
+                  parts: [
+                    { words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], grammar: ['g1', 'g9'], sentences: ['s2'] },
+                    { words: ['学生|xue2 sheng1'], practice: ['s3'], review: ['s1'] },
+                  ],
+                },
+                l3,
+              ],
+            },
+            { ...files[0].units[1], lessons: [{ ...l4, practice: ['s6'] }, ...rest] },
+          ],
+        },
+      ]),
+      sentences: new Map([...sentences, S('s6', '你是学生。', ['你|ni3', '是|shi4', '学生|xue2 sheng1'], 'ni3/shi4/xue2 sheng1 .', 'Du bist Schüler.')]),
+      grammar: new Map([
+        ['g1', point('g1', 'Sätze mit 是', ['s2'])],
+        ['g9', point('g9', 'Kultur: Lehrer', ['s3'])],
+      ]),
+      practice: new Map([['g1', ['s3', 's4', 's6']]]),
+    }
+    const seeds = Array.from({ length: 10 }, (_, i) => i + 1)
+    const sentencesOf = (plan: Exercise[]) => new Set(plan.flatMap(itemsOf).filter((id) => id.startsWith('s:')))
+
+    it('ein Teil einer neuen Lektion bringt einen Satz zu jeder früheren Regel mit, nur aus Lektionen davor', () => {
+      for (const seed of seeds) {
+        const inPlan = sentencesOf(planForLesson(c, 3, [], NOW, audio, seed))
+        // eigene Sätze von l4 und genau ein Satz zu g1 (s2 oder s3), nichts zum Kultur-Einschub allein
+        const other = [...inPlan].filter((id) => !['s:s4', 's:s6'].includes(id))
+        expect(other).toHaveLength(1)
+        expect(['s:s2', 's:s3']).toContain(other[0])
+      }
+      // beide Sätze von g1 kommen vor, je nach Durchgang
+      const seen = new Set(seeds.flatMap((seed) => [...sentencesOf(planForLesson(c, 3, [], NOW, audio, seed))]))
+      expect(seen.has('s:s2') && seen.has('s:s3')).toBe(true)
+    })
+
+    it('die Lektion, die eine Regel erklärt, bekommt keine Sätze zu ihr aus anderen Lektionen', () => {
+      for (const seed of seeds) for (const round of [0, 1]) {
+        const inPlan = sentencesOf(planForLesson(c, 1, [], NOW, audio, seed, round))
+        expect(inPlan.has('s:s4') || inPlan.has('s:s6')).toBe(false)
+      }
+    })
+
+    it('gemischte Runde: Sätze zu ihren Regeln aus anderen Lektionen, sobald man sie hatte', () => {
+      const all = learnedContent(c.path, () => Infinity)
+      const upToL2 = learnedContent(c.path, (l) => (l.index <= 1 ? Infinity : 0))
+      const seen = new Set<string>()
+      for (const seed of seeds) {
+        // ohne Lernstand oder nur bis Lektion 2: nur die eigenen Sätze
+        for (const learned of [undefined, upToL2]) expect([...sentencesOf(planForLesson(c, 1, [], NOW, audio, seed, 'mix', learned))].sort()).toEqual(['s:s2', 's:s3'])
+        // nach Lektion 4: dazu genau ein Satz zu g1 aus Lektion 4
+        const inPlan = sentencesOf(planForLesson(c, 1, [], NOW, audio, seed, 'mix', all))
+        const other = [...inPlan].filter((id) => !['s:s2', 's:s3'].includes(id))
+        expect(other).toHaveLength(1)
+        expect(['s:s4', 's:s6']).toContain(other[0])
+        other.forEach((id) => seen.add(id))
+      }
+      expect(seen.size).toBe(2)
     })
   })
 

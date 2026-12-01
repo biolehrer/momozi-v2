@@ -6,6 +6,7 @@
 //                                    und Podcast
 //   content/hsk1/sentences.json      Sätze
 //   content/hsk1/grammar.json        Grammatikpunkte
+//   content/hsk1/grammar-practice.json  weitere Übungssätze je Grammatikpunkt für „Üben“ → Grammatik, optional
 //   content/hsk1/stories.json        Geschichten (Erzähltexte mit Fragen), optional
 //   content/hsk1/conversations.json  Gespräche (Rollenspiele im Alltag mit Fragen), optional
 //   content/hsk1/podcasts.json       Podcasts (Dialoge zum Hören mit Fragen, Aufnahme folgt), optional
@@ -297,6 +298,31 @@ export interface GrammarPoint {
 export interface GrammarFile {
   level: number
   grammar: GrammarPoint[]
+}
+
+/**
+ * Weitere Übungssätze zu einer Grammatikregel für „Üben“ → Grammatik: Lern- und Übungssätze späterer Teile und
+ * Lektionen, die genau diese Regel üben. Sie kommen in eine Runde, sobald man sie im Lernpfad hatte (lib/grammar.ts).
+ */
+export interface GrammarPractice {
+  /** ID des Grammatikpunkts */
+  grammar: string
+  /** Satz-IDs, nicht vor dem Teil eingeführt, der die Regel erklärt, und nicht schon unter ihren `examples` */
+  sentences: string[]
+  reviewed?: Reviewed
+}
+
+/** content/hskN/grammar-practice.json: weitere Übungssätze je Grammatikregel der Stufe */
+export interface GrammarPracticeFile {
+  level: number
+  practice: GrammarPractice[]
+}
+
+/** Weitere Übungssätze je Regel aus den Dateien, nur Einträge mit Prüfvermerk */
+export function practiceByGrammar(files: readonly (GrammarPracticeFile | undefined)[]): Map<string, readonly string[]> {
+  const out = new Map<string, readonly string[]>()
+  for (const f of files) for (const p of f?.practice ?? []) if (isReviewed(p.reviewed)) out.set(p.grammar, p.sentences)
+  return out
 }
 
 /**

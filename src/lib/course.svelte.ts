@@ -3,17 +3,20 @@
 // In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und die Bereiche Töne (content/toene.json) und
 // Pinyin (content/pinyin.json) nur mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
 // (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
-// Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts).
+// Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren Übungssätze je
+// Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts).
 import {
   buildNodes,
   buildPath,
   isReviewed,
   pathSteps,
+  practiceByGrammar,
   type ConversationFile,
   type ExamFile,
   type ExtraWordsFile,
   type GrammarFile,
   type GrammarPoint,
+  type GrammarPracticeFile,
   type LessonFile,
   type PathNodeEntry,
   type PathStep,
@@ -121,9 +124,10 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const texts = new Map<string, ReadingText>()
   const readings = new Map<number, ReadingText[]>()
   const parts = new Map<string, readonly WordPart[]>()
+  const practice = new Map<string, readonly string[]>()
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex, wp] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp, gp] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -132,7 +136,9 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<PodcastFile>(`/content/hsk${level}/podcasts.json`),
         content<ExamFile>(`/content/hsk${level}/exam.json`),
         content<WordPartsFile>(`/content/hsk${level}/word-parts.json`),
+        content<GrammarPracticeFile>(`/content/hsk${level}/grammar-practice.json`),
       ])
+      for (const [k, v] of practiceByGrammar([gp])) practice.set(k, v)
       if (wp && isReviewed(wp.reviewed)) for (const [k, v] of Object.entries(wp.words)) parts.set(k, v)
       if (l) lessonFiles.push(l)
       for (const x of s?.sentences ?? []) sentences.set(x.id, x)
@@ -161,6 +167,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     words,
     sentences,
     grammar,
+    practice,
     levelWords,
     names,
     wordLevel,
