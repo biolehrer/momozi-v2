@@ -202,30 +202,35 @@ export interface UnitDone {
   icon?: string
 }
 
+/** Schritt im Pfad, so weit es für den Abschluss seiner Einheit zählt */
+interface UnitStep {
+  id: string
+  kind: string
+  unitId: string
+  level: number
+  unitNumber: number
+  unitTitle: string
+  unitIcon?: string
+  soon?: boolean
+  optional?: boolean
+}
+
 /**
- * Ist mit dem gerade erstmals ganz geschafften Schritt `id` seine Einheit fertig (alle Schritte außer „kommt später“
- * und freiwilligen geschafft)? Dann die Einheit, sonst null. Weil der Schritt vorher offen war, war es die Einheit auch: Der
- * Abschluss der Einheit kommt so genau einmal. Der Abschlusstest der Stufe steht zwar in ihrer letzten Einheit, zählt
- * aber nicht mit: Er hat seinen eigenen Abschluss, und die Einheit ist mit ihrer letzten Lektion geschafft.
+ * Zählt der Schritt dafür, dass seine Einheit geschafft ist? Nicht: „kommt später“, freiwillige Schritte (Aussprache)
+ * und der Abschlusstest der Stufe. Er steht zwar in ihrer letzten Einheit, hat aber seinen eigenen Abschluss; die
+ * Einheit ist mit ihrer letzten Lektion geschafft.
  */
-export function unitJustDone(
-  steps: readonly {
-    id: string
-    kind: string
-    unitId: string
-    level: number
-    unitNumber: number
-    unitTitle: string
-    unitIcon?: string
-    soon?: boolean
-    optional?: boolean
-  }[],
-  done: ReadonlySet<string>,
-  id: string,
-): UnitDone | null {
+const countsForUnit = (s: UnitStep) => !s.soon && !s.optional && s.kind !== 'test'
+
+/**
+ * Ist mit dem gerade erstmals ganz geschafften Schritt `id` seine Einheit fertig (alle Schritte geschafft, die dafür
+ * zählen)? Dann die Einheit, sonst null. Weil der Schritt vorher offen war, war es die Einheit auch: Der Abschluss
+ * der Einheit kommt so genau einmal.
+ */
+export function unitJustDone(steps: readonly UnitStep[], done: ReadonlySet<string>, id: string): UnitDone | null {
   const step = steps.find((s) => s.id === id)
-  if (!step || step.kind === 'test' || !done.has(id)) return null
-  const unit = steps.filter((s) => s.level === step.level && s.unitId === step.unitId && !s.soon && !s.optional && s.kind !== 'test')
+  if (!step || !countsForUnit(step) || !done.has(id)) return null
+  const unit = steps.filter((s) => s.level === step.level && s.unitId === step.unitId && countsForUnit(s))
   if (!unit.every((s) => done.has(s.id))) return null
   return {
     id: step.unitId,
@@ -234,4 +239,16 @@ export function unitJustDone(
     title: step.unitTitle,
     ...(step.unitIcon ? { icon: step.unitIcon } : {}),
   }
+}
+
+/** Geschaffte Einheiten (Unit.id): alle Schritte geschafft, die dafür zählen (wie bei unitJustDone) – ihre Siegel */
+export function unitsDone(steps: readonly UnitStep[], done: ReadonlySet<string>): Set<string> {
+  const open = new Set<string>()
+  const seen = new Set<string>()
+  for (const s of steps) {
+    if (!countsForUnit(s)) continue
+    seen.add(s.unitId)
+    if (!done.has(s.id)) open.add(s.unitId)
+  }
+  return new Set([...seen].filter((u) => !open.has(u)))
 }

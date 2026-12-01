@@ -12,6 +12,7 @@ import {
   partsDone,
   stepStates,
   unitJustDone,
+  unitsDone,
 } from './progress'
 import type { LessonProgress } from './types'
 
@@ -301,5 +302,33 @@ describe('unitJustDone', () => {
   it('zählt den Abschlusstest nicht mit: die letzte Einheit ist mit ihrer letzten Lektion geschafft', () => {
     expect(unitJustDone(steps, new Set(['c']), 'c')).toMatchObject({ id: 'u2', number: 2 })
     expect(unitJustDone(steps, new Set(['c', 't']), 't')).toBeNull()
+  })
+})
+
+describe('unitsDone', () => {
+  const step = (id: string, unitId: string, extra: { kind?: string; soon?: boolean; optional?: boolean } = {}) => ({
+    id,
+    kind: 'neu',
+    unitId,
+    level: 1,
+    unitNumber: 1,
+    unitTitle: unitId,
+    ...extra,
+  })
+  const steps = [
+    step('ap', 'u1', { kind: 'aussprache', optional: true }),
+    step('a', 'u1'),
+    step('p', 'u1', { kind: 'podcast', soon: true }),
+    step('b', 'u1'),
+    step('c', 'u2'),
+    step('t', 'u2', { kind: 'test' }),
+  ]
+
+  it('nur Einheiten, deren zählende Schritte alle geschafft sind', () => {
+    expect(unitsDone(steps, new Set())).toEqual(new Set())
+    expect(unitsDone(steps, new Set(['a']))).toEqual(new Set())
+    expect(unitsDone(steps, new Set(['a', 'b']))).toEqual(new Set(['u1']))
+    // Abschlusstest, freiwillige und spätere Schritte zählen nicht
+    expect(unitsDone(steps, new Set(['a', 'b', 'c']))).toEqual(new Set(['u1', 'u2']))
   })
 })

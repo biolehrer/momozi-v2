@@ -300,6 +300,8 @@ Auf der Karte „Neues Wort“ gibt es jedes Zeichen nur einmal: Es schreibt sic
 
 Wer die letzte Lektion einer Einheit schafft (der Abschlusstest der Stufe zählt dabei nicht mit), sieht statt des Konfettis Momo: Er hüpft vom Rand neben ein Blatt mit Hilfslinien (田字格), schnippt mit seinem Pinselschwanz Strich für Strich das Zeichen der Einheit aufs Blatt und hüpft dann auf den Rand, wo er das Siegel der Einheit (ihre Farbe, ihr Symbol) daneben stempelt. Das dauert gut drei Sekunden, ein Tipp springt ans Ende, bei „Bewegung reduzieren“ steht gleich das fertige Bild da (`src/lib/momo/brush.ts`, `components/momo/UnitBrush.svelte`). Unter dem Blatt stehen Lesung und Bedeutung des Zeichens. „Weiter“ führt zur Seite „Das kannst du jetzt“: 3–4 Dinge, die man nach der Einheit kann, jedes mit einem Satz aus der Einheit zum Anhören, darunter klein, wie viele Wörter und Zeichen die Einheit neu gebracht hat (Wörter der Lektionen samt Zusatzwörtern, Zeichen darin, die vorher noch nicht vorkamen; `src/lib/recap.ts`).
 
+Im Fenster der HSK-Stufe (Tipp auf „HSK 1“ oben auf der Lernen-Seite) stehen die Siegel aller Einheiten der Stufe: geschaffte mit dem Zeichen, das Momo geschrieben hat, offene als grauer Umriss mit ihrem Symbol (`unitsDone` in `src/lib/progress.ts`). Bewusst still, ohne Belohnung oder Vergleich mit anderen.
+
 ```json
 { "level": 1, "reviewed": { "by": "Claude", "date": "2026-12-01" },
   "units": [
