@@ -79,6 +79,8 @@ export interface PartOptions {
   keepAll?: boolean
   /** Sätze und Wörter aus früheren Teilen der Lektion, bevorzugte zuerst: festigen, solange Zeit ist */
   earlier?: ReviewSet
+  /** Sätze zu Grammatikregeln früherer Lektionen (setup.ts): für Abwechslung, im Wechsel mit `earlier`, solange Zeit ist */
+  grammar?: readonly string[]
 }
 
 /** Geschätzte Sekunden je Übungsart bei gemütlichem Tempo: lesen, hören, antworten, Rückmeldung lesen */
@@ -558,12 +560,22 @@ function reviewBlock(set: ReviewSet, ctx: PlanContext, offset = 0): Exercise[] {
   return block
 }
 
+/** Beide Listen im Wechsel, mit der ersten beginnend; was übrig bleibt, hinten an */
+function takeTurns<T>(a: readonly T[], b: readonly T[]): T[] {
+  const out: T[] = []
+  for (let i = 0; i < Math.max(a.length, b.length); i++) {
+    if (i < a.length) out.push(a[i])
+    if (i < b.length) out.push(b[i])
+  }
+  return out
+}
+
 /**
  * Ein Teil einer neuen Lektion (oder eine Lektion ohne Teile): vorstellen, erklären, üben, wiederholen. `review`:
  * fällige Wörter und Sätze aus der Lernkartei, kommen nur dran, wenn noch Zeit ist.
  */
 export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet = NONE, opts: PartOptions = {}): Exercise[] {
-  const { seconds = LESSON_SECONDS, keepAll = false, earlier = NONE } = opts
+  const { seconds = LESSON_SECONDS, keepAll = false, earlier = NONE, grammar = [] } = opts
   const intro: Exercise[] = []
   const words = newWordsOf(part).filter((k) => ctx.word(k))
 
@@ -642,7 +654,8 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
       slots.push(...formSlots(s, [understand, 'D'], [1, 2], ctx))
     }
   })
-  // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion, aus der Lernkartei
+  // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion im Wechsel mit Sätzen zu
+  // Regeln früherer Lektionen, aus der Lernkartei
   const once = (ids: readonly string[], rank: number, max: number, offset: number) => {
     let n = 0
     for (const id of ids) {
@@ -654,7 +667,7 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     }
   }
   once(part.review, 2, Infinity, 1)
-  once(earlier.sentences, 3, EARLIER_SENTENCES, 0)
+  once(takeTurns(earlier.sentences, grammar), 3, EARLIER_SENTENCES + grammar.length, 0)
   once(review.sentences, 4, Infinity, 2)
   const quizzed = new Set(quizWords)
   const wordsOnce = (keys: readonly string[], rank: number, offset: number) =>
