@@ -4,12 +4,15 @@
 // Wörter erlaubt sind.
 //
 // Geprüft wird:
-//   - Aufbau: die fünf Formen, jede mit mindestens einem Satz; ein Satz hat eine id „h<N>-pt-…“, ein Beispiel und genau
+//   - Aufbau: die acht Formen, jede mit mindestens einem Satz; ein Satz hat eine id „h<N>-pt-…“, ein Beispiel und genau
 //     EXAM_ITEMS Aufgaben; Prüfvermerk (fehlt er, ein Hinweis: der Satz erscheint nicht)
 //   - Zeilen: Form wie ein Satz; nur erlaubte Wörter (`allowed`: bis zum Test gelernt, dazu Namen, Orte und Sprachen);
 //     IDs eindeutig, auch gegenüber Sätzen und Texten
 //   - Hören: jede Zeile zum Hören hat eine Stimme (voice f oder m), sonst keine; in Teil 4 beginnt die Frage mit „问：“
-//     und spricht die andere Stimme als die Aussage
+//     und spricht die andere Stimme als die Aussage; in Teil 3 ist ein Gespräch zwei Zeilen in zwei Stimmen
+//   - Bilder (Hören 1 und 3, Lesen 1): nur Bild-IDs aus content/pictures.json (geprüft, `pictures`), in einer Aufgabe
+//     bzw. einem Satz jedes Bild nur einmal; Hören 1 hat drei je Aufgabe, Hören 3 und Lesen 1 sechs je Satz (A–F), und
+//     jedes passt zu genau einer Aufgabe (eine davon das Beispiel)
 //   - drei Antworten (A–C) mit verschiedenen Zeichen, answer zeigt auf eine davon
 //   - Lesen Teil 2 und 3: sechs Antworten bzw. Wörter (A–F), jede passt zu genau einer Aufgabe (eine davon das
 //     Beispiel); in Teil 3 steht das Lückenwort im Satz nur einmal
@@ -35,6 +38,8 @@ export interface ExamRulesContext {
   allowed: (key: string) => boolean
   /** Datei, in der eine Zeilen- oder Satz-ID schon vergeben ist */
   takenBy: (id: string) => string | undefined
+  /** Bild-IDs aus content/pictures.json (nur mit gültigem Prüfvermerk) */
+  pictures: ReadonlySet<string>
   today: string
 }
 
@@ -45,19 +50,33 @@ export interface ExamReport {
   lineIds: string[]
   /** alle Wörter der Zeilen und Wortwahlen (etwa für den Prüfvermerk der Zusatzwörter) */
   words: string[]
+  /** alle genannten Bild-IDs */
+  pictures: string[]
   sets: number
 }
 
+/** Bilder je Aufgabe in Hören 1 und je Satz in Hören 3 und Lesen 1 */
+export const EXAM_PICTURES_PER_ITEM = 3
+export const EXAM_PICTURES_PER_SET = 6
+/** Zeilen eines Gesprächs in Hören 3 */
+export const EXAM_DIALOG_LINES = 2
+
 const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
+  hearPicture: ['id', 'example', 'items', 'reviewed'],
   hearReply: ['id', 'example', 'items', 'reviewed'],
+  hearMatch: ['id', 'pictures', 'example', 'items', 'reviewed'],
   hearQuestion: ['id', 'example', 'items', 'reviewed'],
+  readPicture: ['id', 'pictures', 'example', 'items', 'reviewed'],
   readReply: ['id', 'options', 'example', 'items', 'reviewed'],
   readGap: ['id', 'options', 'example', 'items', 'reviewed'],
   readText: ['id', 'example', 'items', 'reviewed'],
 }
 const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
+  hearPicture: ['ask', 'pictures', 'answer'],
   hearReply: ['ask', 'options', 'answer'],
+  hearMatch: ['lines', 'answer'],
   hearQuestion: ['say', 'ask', 'options', 'answer'],
+  readPicture: ['line', 'answer'],
   readReply: ['line', 'answer'],
   readGap: ['line', 'gap'],
   readText: ['text', 'ask', 'options', 'answer'],
@@ -75,10 +94,10 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
   const notes: string[] = []
   const lineIds: string[] = []
   const used = new Set<string>()
+  const usedPictures = new Set<string>()
   const seen = new Map<string, string>()
   let sets = 0
-  if (!isObj(data))
-    return { problems: ['erwartet { level, hearReply, hearQuestion, readReply, readGap, readText }'], notes, lineIds, words: [], sets }
+  if (!isObj(data)) return { problems: [`erwartet { level, ${EXAM_PARTS.map((p) => p.form).join(', ')} }`], notes, lineIds, words: [], pictures: [], sets }
   problems.push(...unknownFields(data, ['level', ...EXAM_PARTS.map((p) => p.form)]))
   if (data.level !== level) problems.push(`level ${String(data.level)} passt nicht zum Ordner (HSK ${level})`)
   const prefix = `h${level}-pt-`
@@ -119,6 +138,32 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       problems.push(`${where}: answer muss die Stelle der richtigen Antwort in options sein (ab 0)`)
   }
 
+  /** Bild-IDs: genau `n`, verschieden, jede in content/pictures.json */
+  function pictureList(list: unknown, n: number, where: string): string[] {
+    const ids = Array.isArray(list) ? list : []
+    if (ids.length !== n || ids.some((x) => typeof x !== 'string')) problems.push(`${where}: genau ${n} Bilder (pictures) als Bild-IDs`)
+    const strs = ids.filter((x): x is string => typeof x === 'string')
+    if (new Set(strs).size !== strs.length) problems.push(`${where}: ein Bild steht zweimal in pictures`)
+    for (const id of strs) {
+      usedPictures.add(id)
+      if (!ctx.pictures.has(id)) problems.push(`${where}: Bild „${id}“ steht nicht (geprüft) in content/pictures.json`)
+    }
+    return strs
+  }
+
+  /** Stelle der Lösung in einer Liste der Länge n (ab 0) */
+  function answerIn(it: Obj, n: number, where: string, what: string) {
+    if (!Number.isInteger(it.answer) || (it.answer as number) < 0 || (it.answer as number) >= n)
+      problems.push(`${where}: answer muss die Stelle ${what} sein (0 bis ${n - 1})`)
+  }
+
+  /** Hören 3, Lesen 1, Lesen 2: Jede der sechs Wahlen (A–F) passt zu genau einer Aufgabe, eine davon das Beispiel */
+  function eachOnce(picks: (number | undefined)[], n: number, where: string, what: string) {
+    if (picks.some((a) => a === undefined || a < 0 || a >= n)) problems.push(`${where}: answer muss die Stelle ${what} sein (0 bis ${n - 1})`)
+    else if (new Set(picks).size !== picks.length || picks.length !== n)
+      problems.push(`${where}: Jede der ${n} Wahlen (A–F) passt zu genau einer Aufgabe (eine davon das Beispiel)`)
+  }
+
   function item(form: ExamForm, it: unknown, where: string): number | undefined {
     if (!isObj(it)) {
       problems.push(`${where}: keine Aufgabe`)
@@ -126,10 +171,26 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     }
     problems.push(...unknownFields(it, ITEM_FIELDS[form]).map((x) => `${where}: ${x}`))
     switch (form) {
+      case 'hearPicture':
+        line(it.ask, `${where} ask`, true)
+        pictureList(it.pictures, EXAM_PICTURES_PER_ITEM, where)
+        answerIn(it, EXAM_PICTURES_PER_ITEM, where, 'des richtigen Bilds in pictures')
+        return undefined
       case 'hearReply':
         line(it.ask, `${where} ask`, true)
         threeOptions(it, where)
         return undefined
+      case 'hearMatch': {
+        const lines = Array.isArray(it.lines) ? it.lines : []
+        if (lines.length !== EXAM_DIALOG_LINES) problems.push(`${where}: ein Gespräch hat ${EXAM_DIALOG_LINES} Zeilen (lines), nicht ${lines.length}`)
+        const heard = lines.map((l, j) => line(l, `${where} lines[${j}]`, true))
+        const voices = heard.map((l) => l?.voice)
+        if (voices.length === 2 && voices[0] && voices[0] === voices[1]) problems.push(`${where}: Die zwei Zeilen eines Gesprächs sprechen verschiedene Stimmen`)
+        return Number.isInteger(it.answer) ? (it.answer as number) : -1
+      }
+      case 'readPicture':
+        line(it.line, `${where} line`, false)
+        return Number.isInteger(it.answer) ? (it.answer as number) : -1
       case 'hearQuestion': {
         const say = line(it.say, `${where} say`, true)
         const ask = line(it.ask, `${where} ask`, true)
@@ -186,15 +247,16 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       const all = [s.example, ...items]
       const picks = all.map((it, j) => item(form, it, `${where} ${j ? `items[${j - 1}]` : 'example'}`))
 
+      if (form === 'hearMatch' || form === 'readPicture') {
+        pictureList(s.pictures, EXAM_PICTURES_PER_SET, where)
+        eachOnce(picks, EXAM_PICTURES_PER_SET, where, 'des passenden Bilds in pictures')
+      }
       if (form === 'readReply') {
         const opts = Array.isArray(s.options) ? s.options : []
         if (opts.length !== 6) problems.push(`${where}: genau 6 Antworten (options, A–F), nicht ${opts.length}`)
         const zh = opts.map((o, j) => line(o, `${where} options[${j}]`, false)?.zh)
         if (new Set(zh).size !== zh.length) problems.push(`${where}: zwei Antworten lauten gleich`)
-        if (picks.some((a) => a === undefined || a < 0 || a >= opts.length))
-          problems.push(`${where}: answer muss die Stelle der passenden Antwort in options sein (0 bis 5)`)
-        else if (new Set(picks).size !== picks.length || picks.length !== opts.length)
-          problems.push(`${where}: Jede der 6 Antworten passt zu genau einer Aufgabe (eine davon das Beispiel)`)
+        eachOnce(picks, 6, where, 'der passenden Antwort in options')
       }
       if (form === 'readGap') {
         const opts = Array.isArray(s.options) ? s.options : []
@@ -218,5 +280,5 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       }
     })
   }
-  return { problems, notes, lineIds, words: [...used], sets }
+  return { problems, notes, lineIds, words: [...used], pictures: [...usedPictures], sets }
 }

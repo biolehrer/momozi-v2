@@ -11,6 +11,7 @@ import {
   examResult,
   examNeeded,
   examTasks,
+  isPicture,
   newExamState,
   pickSets,
   readTime,
@@ -32,15 +33,34 @@ function fixture(n = 2): ExamFile {
   const ids = (p: string) => Array.from({ length: n }, (_, k) => `h1-pt-${p}${k + 1}`)
   return {
     level: 1,
+    hearPicture: ids('hb').map((id) => ({
+      id,
+      example: { ask: heard(`${id}-0`), pictures: ['a', 'b', 'c'], answer: 1 },
+      items: five((i) => ({ ask: heard(`${id}-${i}`), pictures: ['a', 'b', 'c'], answer: (i + 1) % 3 })),
+    })),
     hearReply: ids('ha').map((id) => ({
       id,
       example: { ask: heard(`${id}-0`), options: three(`${id}-0`), answer: 0 },
       items: five((i) => ({ ask: heard(`${id}-${i}`), options: three(`${id}-${i}`), answer: i % 3 })),
     })),
+    // Bilder: Beispiel C (2), Aufgaben die übrigen der Reihe nach
+    hearMatch: ids('hd').map((id) => ({
+      id,
+      pictures: ['a', 'b', 'c', 'd', 'e', 'f'],
+      example: { lines: [heard(`${id}-0-1`), heard(`${id}-0-2`, 'm')], answer: 2 },
+      items: [0, 1, 3, 4, 5].map((answer, i) => ({ lines: [heard(`${id}-${i + 1}-1`), heard(`${id}-${i + 1}-2`, 'm')], answer })),
+    })),
     hearQuestion: ids('hf').map((id) => ({
       id,
       example: { say: heard(`${id}-0`), ask: heard(`${id}-0q`, 'm'), options: three(`${id}-0`), answer: 2 },
       items: five((i) => ({ say: heard(`${id}-${i}`), ask: heard(`${id}-${i}q`, 'm'), options: three(`${id}-${i}`), answer: 1 })),
+    })),
+    // Bilder: Beispiel A (0), Aufgaben B–F
+    readPicture: ids('lb').map((id) => ({
+      id,
+      pictures: ['a', 'b', 'c', 'd', 'e', 'f'],
+      example: { line: line(`${id}-0`), answer: 0 },
+      items: five((i) => ({ line: line(`${id}-${i}`), answer: i })),
     })),
     // Antworten: Beispiel F (5), Aufgaben A–E
     readReply: ids('la').map((id) => ({
@@ -64,27 +84,45 @@ function fixture(n = 2): ExamFile {
   }
 }
 
-const SETS: ExamSets = { hearReply: 'h1-pt-ha1', hearQuestion: 'h1-pt-hf1', readReply: 'h1-pt-la1', readGap: 'h1-pt-ll1', readText: 'h1-pt-lt1' }
+const SETS: ExamSets = {
+  hearPicture: 'h1-pt-hb1',
+  hearReply: 'h1-pt-ha1',
+  hearMatch: 'h1-pt-hd1',
+  hearQuestion: 'h1-pt-hf1',
+  readPicture: 'h1-pt-lb1',
+  readReply: 'h1-pt-la1',
+  readGap: 'h1-pt-ll1',
+  readText: 'h1-pt-lt1',
+}
 
 describe('Abschlusstest: Aufbau', () => {
-  it('fünf Teile ohne Bilder in Prüfungsreihenfolge, je fünf Aufgaben', () => {
-    expect(EXAM_PARTS.map((p) => `${p.section} ${p.number}`)).toEqual(['hoeren 2', 'hoeren 4', 'lesen 2', 'lesen 3', 'lesen 4'])
+  it('alle acht Teile der HSK 1 in Prüfungsreihenfolge, je fünf Aufgaben: 40', () => {
+    expect(EXAM_PARTS.map((p) => `${p.section} ${p.number}`)).toEqual([
+      'hoeren 1',
+      'hoeren 2',
+      'hoeren 3',
+      'hoeren 4',
+      'lesen 1',
+      'lesen 2',
+      'lesen 3',
+      'lesen 4',
+    ])
     const tasks = examTasks()
-    expect(tasks).toHaveLength(25)
-    expect(tasks[0]).toEqual({ form: 'hearReply', item: 0 })
-    expect(tasks[24]).toEqual({ form: 'readText', item: 4 })
+    expect(tasks).toHaveLength(40)
+    expect(tasks[0]).toEqual({ form: 'hearPicture', item: 0 })
+    expect(tasks[39]).toEqual({ form: 'readText', item: 4 })
   })
 
-  it('Hören 10 Aufgaben, Lesen 15 in 15 Minuten', () => {
-    expect(sectionRange('hoeren')).toEqual({ start: 0, end: 10 })
-    expect(sectionRange('lesen')).toEqual({ start: 10, end: 25 })
-    expect(readTime()).toBe(15 * 60_000)
+  it('Hören 20 Aufgaben, Lesen 20 in 20 Minuten wie in der Prüfung', () => {
+    expect(sectionRange('hoeren')).toEqual({ start: 0, end: 20 })
+    expect(sectionRange('lesen')).toEqual({ start: 20, end: 40 })
+    expect(readTime()).toBe(20 * 60_000)
   })
 
   it('ein Teil beginnt alle fünf Aufgaben', () => {
-    expect([0, 5, 10, 15, 20].every(startsPart)).toBe(true)
-    expect([1, 4, 9, 11, 24].some(startsPart)).toBe(false)
-    expect(startsPart(25)).toBe(false)
+    expect([0, 5, 10, 15, 20, 25, 30, 35].every(startsPart)).toBe(true)
+    expect([1, 4, 9, 11, 24, 39].some(startsPart)).toBe(false)
+    expect(startsPart(40)).toBe(false)
   })
 
   it('Uhr in Minuten und Sekunden, aufgerundet', () => {
@@ -109,7 +147,8 @@ describe('Abschlusstest: Sätze wählen', () => {
     const file = fixture(2)
     for (let seed = 0; seed < 20; seed++) {
       const sets = pickSets(file, SETS, makeRng(seed))!
-      expect(sets).toEqual({ hearReply: 'h1-pt-ha2', hearQuestion: 'h1-pt-hf2', readReply: 'h1-pt-la2', readGap: 'h1-pt-ll2', readText: 'h1-pt-lt2' })
+      expect(Object.values(sets).every((id) => id.endsWith('2'))).toBe(true)
+      expect(Object.keys(sets).sort()).toEqual(Object.keys(SETS).sort())
     }
   })
 
@@ -124,12 +163,27 @@ describe('Abschlusstest: Lösungen', () => {
 
   it('drei Antworten je Höraufgabe und Text, sechs gemeinsame in Lesen 2 und 3', () => {
     expect(choicesOf(file, SETS, { form: 'hearReply', item: 0 })).toHaveLength(3)
+    expect(choicesOf(file, SETS, { form: 'hearQuestion', item: 4 })).toHaveLength(3)
     expect(choicesOf(file, SETS, { form: 'readReply', item: 3 })).toHaveLength(6)
     expect(choicesOf(file, SETS, { form: 'readGap', item: 0 })).toEqual(['本|ben3', '喝|he1', '叫|jiao4', '呢|ne5', '太|tai4', '在|zai4'])
   })
 
+  it('Bilder: drei je Aufgabe in Hören 1, sechs gemeinsame in Hören 3 und Lesen 1', () => {
+    expect(choicesOf(file, SETS, { form: 'hearPicture', item: 2 })).toEqual([{ picture: 'a' }, { picture: 'b' }, { picture: 'c' }])
+    expect(choicesOf(file, SETS, { form: 'hearMatch', item: 0 })).toHaveLength(6)
+    expect(choicesOf(file, SETS, { form: 'readPicture', item: 4 }).map((c) => isPicture(c))).toEqual(Array(6).fill(true))
+    expect(isPicture('本|ben3')).toBe(false)
+    expect(isPicture(line('x'))).toBe(false)
+    expect(examTasks().slice(0, 5).map((t) => solutionOf(file, SETS, t))).toEqual([2, 0, 1, 2, 0])
+    expect(examTasks().slice(10, 15).map((t) => solutionOf(file, SETS, t))).toEqual([0, 1, 3, 4, 5])
+    expect(examTasks().slice(20, 25).map((t) => solutionOf(file, SETS, t))).toEqual([1, 2, 3, 4, 5])
+    expect(exampleSolution(file, SETS, 'hearPicture')).toBe(1)
+    expect(exampleSolution(file, SETS, 'hearMatch')).toBe(2)
+    expect(exampleSolution(file, SETS, 'readPicture')).toBe(0)
+  })
+
   it('Lückenwort als Stelle in den Wörtern A–F', () => {
-    expect(examTasks().slice(15, 20).map((t) => solutionOf(file, SETS, t))).toEqual([0, 1, 3, 4, 5])
+    expect(examTasks().slice(30, 35).map((t) => solutionOf(file, SETS, t))).toEqual([0, 1, 3, 4, 5])
     expect(exampleSolution(file, SETS, 'readGap')).toBe(2)
     expect(exampleSolution(file, SETS, 'readReply')).toBe(5)
     expect(exampleSolution(file, SETS, 'hearQuestion')).toBe(2)
@@ -146,16 +200,16 @@ describe('Abschlusstest: Ablauf', () => {
     expect(canVisit(3, 3)).toBe(true)
     expect(canVisit(3, 2)).toBe(false)
     expect(canVisit(3, 4)).toBe(false)
-    expect(canVisit(3, 12)).toBe(false)
-    expect(canVisit(10, 24)).toBe(true)
-    expect(canVisit(17, 10)).toBe(true)
-    expect(canVisit(17, 9)).toBe(false)
-    expect(canVisit(17, 25)).toBe(false)
+    expect(canVisit(13, 22)).toBe(false)
+    expect(canVisit(20, 39)).toBe(true)
+    expect(canVisit(27, 20)).toBe(true)
+    expect(canVisit(27, 19)).toBe(false)
+    expect(canVisit(27, 40)).toBe(false)
   })
 
   it('neuer Versuch: alles offen, volle Lesezeit, Fenster des ersten Teils noch nicht bestätigt', () => {
     const s = newExamState('h1-l44', SETS, true, 1000)
-    expect(s.answers).toEqual(Array(25).fill(null))
+    expect(s.answers).toEqual(Array(40).fill(null))
     expect(s).toMatchObject({ lesson: 'h1-l44', started: 1000, reached: 0, pinyin: true, readLeft: readTime(), begun: false })
   })
 })
@@ -166,21 +220,21 @@ describe('Abschlusstest: Auswertung', () => {
 
   it('alles richtig', () => {
     const r = examResult(file, { sets: SETS, answers: right })
-    expect(r).toMatchObject({ correct: 25, total: 25, percent: 100, wrong: [], needed: 20, passed: true })
+    expect(r).toMatchObject({ correct: 40, total: 40, percent: 100, wrong: [], needed: 32, passed: true })
     expect(r.sections).toEqual([
-      { id: 'hoeren', correct: 10, total: 10 },
-      { id: 'lesen', correct: 15, total: 15 },
+      { id: 'hoeren', correct: 20, total: 20 },
+      { id: 'lesen', correct: 20, total: 20 },
     ])
   })
 
-  it('offene Aufgaben zählen als falsch; bestanden ab 80 Prozent (20 von 25)', () => {
-    const answers = right.map((a, i) => (i < 20 ? a : null))
+  it('offene Aufgaben zählen als falsch; bestanden ab 80 Prozent (32 von 40)', () => {
+    const answers = right.map((a, i) => (i < 32 ? a : null))
     const r = examResult(file, { sets: SETS, answers })
-    expect(r).toMatchObject({ correct: 20, percent: 80, passed: true })
-    expect(r.wrong).toEqual([20, 21, 22, 23, 24])
-    expect(r.parts.map((p) => p.correct)).toEqual([5, 5, 5, 5, 0])
+    expect(r).toMatchObject({ correct: 32, percent: 80, passed: true })
+    expect(r.wrong).toEqual([32, 33, 34, 35, 36, 37, 38, 39])
+    expect(r.parts.map((p) => p.correct)).toEqual([5, 5, 5, 5, 5, 5, 2, 0])
     const less = examResult(file, { sets: SETS, answers: answers.map((a, i) => (i === 0 ? (a! + 1) % 3 : a)) })
-    expect(less).toMatchObject({ correct: 19, percent: 76, passed: false })
+    expect(less).toMatchObject({ correct: 31, percent: 78, passed: false })
     expect(less.wrong[0]).toBe(0)
   })
 
@@ -193,13 +247,18 @@ describe('Abschlusstest: Auswertung', () => {
 
 describe('Abschlusstest: Weitermachen', () => {
   const file = fixture()
-  const state = { ...newExamState('h1-l44', SETS, false, 5), reached: 12, readLeft: 300_000, begun: true }
+  const state = { ...newExamState('h1-l44', SETS, false, 5), reached: 22, readLeft: 300_000, begun: true }
 
   it('ein passender Versuch geht weiter', () => {
     const answers = [...state.answers]
     answers[0] = 2
-    answers[11] = 5
+    answers[21] = 5
     expect(resumeExam({ ...state, answers }, 'h1-l44', file)).toEqual({ ...state, answers })
+  })
+
+  it('Versuche aus der Fassung mit 25 Aufgaben (ohne Bildteile) fangen neu an', () => {
+    const { hearPicture: _a, hearMatch: _b, readPicture: _c, ...old } = SETS
+    expect(resumeExam({ ...state, sets: old, answers: Array(25).fill(null), reached: 12 }, 'h1-l44', file)).toBeNull()
   })
 
   it('ältere Versuche ohne „begun“ beginnen mit dem Fenster', () => {
@@ -215,10 +274,12 @@ describe('Abschlusstest: Weitermachen', () => {
     expect(bad({ sets: { ...SETS, readGap: 'h1-pt-ll9' } })).toBeNull()
     expect(bad({ answers: state.answers.slice(1) })).toBeNull()
     expect(bad({ answers: state.answers.map((a, i) => (i === 0 ? 3 : a)) })).toBeNull()
+    expect(bad({ answers: state.answers.map((a, i) => (i === 25 ? 5 : a)) })).not.toBeNull()
+    expect(bad({ answers: state.answers.map((a, i) => (i === 25 ? 6 : a)) })).toBeNull()
+    expect(bad({ answers: state.answers.map((a, i) => (i === 25 ? 1.5 : a)) })).toBeNull()
     expect(bad({ answers: state.answers.map((a, i) => (i === 10 ? 5 : a)) })).not.toBeNull()
-    expect(bad({ answers: state.answers.map((a, i) => (i === 10 ? 6 : a)) })).toBeNull()
-    expect(bad({ answers: state.answers.map((a, i) => (i === 10 ? 1.5 : a)) })).toBeNull()
-    expect(bad({ reached: 25 })).toBeNull()
+    expect(bad({ answers: state.answers.map((a, i) => (i === 2 ? 3 : a)) })).toBeNull()
+    expect(bad({ reached: 40 })).toBeNull()
     expect(bad({ readLeft: readTime() + 1 })).toBeNull()
     expect(bad({ readLeft: -1 })).toBeNull()
     expect(bad({ pinyin: 'ja' })).toBeNull()

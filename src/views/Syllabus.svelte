@@ -165,7 +165,7 @@
                       mit {examNeeded(examTotal)} von {examTotal} Punkten.
                     </p>
                     <p>
-                      Die Teile mit Bildern kommen später dazu. Den Test kannst du jederzeit mit anderen Aufgaben wiederholen.
+                      Wo die Prüfung Fotos zeigt, siehst du Bildzeichen. Den Test kannst du jederzeit mit anderen Aufgaben wiederholen.
                     </p>
                   {/if}
                   {#if entry.words.length}

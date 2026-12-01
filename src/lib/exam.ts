@@ -4,8 +4,8 @@
 //
 // Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, veröffentlicht 12/2025, gültig ab 7/2026):
 // HSK 1 hat 40 Aufgaben, Hören (20, etwa 12 Minuten) und Lesen (20 in 20 Minuten), je vier Teile zu fünf Aufgaben,
-// Pinyin über allen Zeichen. Drei Teile arbeiten mit Bildern (Hören 1 und 3, Lesen 1); die fehlen vorerst, der
-// Abschlusstest hat die übrigen fünf Teile mit 25 Aufgaben (EXAM_PARTS).
+// Pinyin über allen Zeichen. Der Abschlusstest hat alle acht Teile mit 40 Aufgaben (EXAM_PARTS). Drei Teile arbeiten
+// mit Bildern (Hören 1 und 3, Lesen 1); statt der Fotos der Prüfung zeigen sie Bildzeichen (content/pictures.json).
 //
 // Ablauf wie in der Prüfung: Im Hören läuft jede Aufgabe von selbst (zweimal vorgespielt, dann kurz Zeit zum Antworten,
 // danach die nächste), zurück geht es nicht. Im Lesen läuft eine Uhr für alle Lese-Aufgaben zusammen, so viel Zeit je
@@ -18,7 +18,7 @@
 import type { ExamFile, ExamSet, TextLine } from './content.ts'
 import type { Rng } from './rng.ts'
 
-export type ExamForm = 'hearReply' | 'hearQuestion' | 'readReply' | 'readGap' | 'readText'
+export type ExamForm = 'hearPicture' | 'hearReply' | 'hearMatch' | 'hearQuestion' | 'readPicture' | 'readReply' | 'readGap' | 'readText'
 export type ExamSection = 'hoeren' | 'lesen'
 
 export interface ExamPart {
@@ -36,6 +36,14 @@ export interface ExamPart {
 /** die Teile des Abschlusstests in Prüfungsreihenfolge */
 export const EXAM_PARTS: readonly ExamPart[] = [
   {
+    form: 'hearPicture',
+    section: 'hoeren',
+    number: 1,
+    name: 'Was passt zum Bild?',
+    info: 'Du hörst ein Wort oder eine kurze Wendung und wählst das passende Bild.',
+    choices: 3,
+  },
+  {
     form: 'hearReply',
     section: 'hoeren',
     number: 2,
@@ -44,12 +52,28 @@ export const EXAM_PARTS: readonly ExamPart[] = [
     choices: 3,
   },
   {
+    form: 'hearMatch',
+    section: 'hoeren',
+    number: 3,
+    name: 'Kurze Gespräche',
+    info: 'Du hörst ein kurzes Gespräch. Welches Bild von A bis F passt dazu? Jedes Bild passt nur einmal, eines gehört zum Beispiel.',
+    choices: 6,
+  },
+  {
     form: 'hearQuestion',
     section: 'hoeren',
     number: 4,
     name: 'Aussage und Frage',
     info: 'Du hörst eine kurze Aussage und danach eine Frage dazu. Wähle die richtige Antwort.',
     choices: 3,
+  },
+  {
+    form: 'readPicture',
+    section: 'lesen',
+    number: 1,
+    name: 'Satz und Bild',
+    info: 'Welches Bild von A bis F passt zu dem Satz? Jedes Bild passt nur einmal, eines gehört zum Beispiel.',
+    choices: 6,
   },
   {
     form: 'readReply',
@@ -77,13 +101,6 @@ export const EXAM_PARTS: readonly ExamPart[] = [
   },
 ]
 
-/** Teile der offiziellen HSK 1 mit Bildern, die im Abschlusstest noch fehlen */
-export const EXAM_PICTURE_PARTS: readonly { section: ExamSection; number: number }[] = [
-  { section: 'hoeren', number: 1 },
-  { section: 'hoeren', number: 3 },
-  { section: 'lesen', number: 1 },
-]
-
 export const SECTION_NAMES: Readonly<Record<ExamSection, string>> = { hoeren: 'Hören', lesen: 'Lesen' }
 
 /** Aufgaben je Satz einer Form (wie je Teil in der Prüfung) */
@@ -100,8 +117,8 @@ export const EXAM_ANSWER_TIME = 12_000
 export const EXAM_READ_PER_TASK = 60_000
 /** bestanden ab diesem Anteil richtiger Aufgaben */
 export const EXAM_PASS = 0.8
-/** ungefähre Dauer in Minuten (Hören läuft von selbst, Lesen hat seine Uhr), für Pfad, Startseite und Lehrplan */
-export const EXAM_MINUTES = 20
+/** ungefähre Dauer in Minuten (Hören läuft von selbst, gut 10 Minuten; Lesen hat seine Uhr), für Pfad und Lehrplan */
+export const EXAM_MINUTES = 30
 
 /**
  * Bis zu dieser HSK-Stufe steht in der offiziellen Prüfung Pinyin über den Zeichen (Probeprüfungen HSK 1 und 2:
@@ -177,9 +194,25 @@ export function setById<F extends ExamForm>(file: ExamFile, form: F, id: string)
   return (file[form] as ExamFile[F][number][]).find((s) => s.id === id)
 }
 
-/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …: Zeilen oder (Lesen Teil 3) Wortschlüssel */
-export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): (TextLine | string)[] {
+/** Wahlmöglichkeit, die ein Bild ist (Bild-ID aus content/pictures.json) */
+export interface PictureChoice {
+  picture: string
+}
+/** Wahlmöglichkeit: eine Zeile, ein Wortschlüssel (Lesen Teil 3) oder ein Bild (Hören 1 und 3, Lesen 1) */
+export type ExamChoice = TextLine | string | PictureChoice
+
+export const isPicture = (c: ExamChoice): c is PictureChoice => typeof c === 'object' && 'picture' in c
+const pictures = (ids: readonly string[] | undefined): PictureChoice[] => (ids ?? []).map((picture) => ({ picture }))
+
+/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …: Zeilen, Wortschlüssel (Lesen Teil 3) oder Bilder */
+export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): ExamChoice[] {
   switch (t.form) {
+    case 'hearPicture':
+      return pictures(setById(file, 'hearPicture', sets.hearPicture)?.items[t.item]?.pictures)
+    case 'hearMatch':
+      return pictures(setById(file, 'hearMatch', sets.hearMatch)?.pictures)
+    case 'readPicture':
+      return pictures(setById(file, 'readPicture', sets.readPicture)?.pictures)
     case 'hearReply':
       return setById(file, 'hearReply', sets.hearReply)?.items[t.item]?.options ?? []
     case 'hearQuestion':
@@ -196,6 +229,12 @@ export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): (TextLin
 /** richtige Wahl einer Aufgabe (Stelle in choicesOf); -1, wenn es die Aufgabe nicht (mehr) gibt */
 export function solutionOf(file: ExamFile, sets: ExamSets, t: ExamTask): number {
   switch (t.form) {
+    case 'hearPicture':
+      return setById(file, 'hearPicture', sets.hearPicture)?.items[t.item]?.answer ?? -1
+    case 'hearMatch':
+      return setById(file, 'hearMatch', sets.hearMatch)?.items[t.item]?.answer ?? -1
+    case 'readPicture':
+      return setById(file, 'readPicture', sets.readPicture)?.items[t.item]?.answer ?? -1
     case 'hearReply':
       return setById(file, 'hearReply', sets.hearReply)?.items[t.item]?.answer ?? -1
     case 'hearQuestion':
