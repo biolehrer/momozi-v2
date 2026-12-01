@@ -73,8 +73,21 @@ describe('Lehrplan', () => {
     expect(l4.facts).toEqual(['Abschlusstest', '2 Teile'])
   })
 
-  it('Summen der Stufe: jedes Wort einmal', () => {
-    expect(hsk1).toMatchObject({ lessons: 4, words: 4, grammar: 2, culture: 1 })
+  it('Summen der Stufe: jedes Wort einmal, Lektionen ohne Tests', () => {
+    expect(hsk1).toMatchObject({ lessons: 2, words: 4, grammar: 2, culture: 1 })
+  })
+
+  it('Umfang je Einheit wie im Lernpfad, mit Symbol und Lernziel der Einheit', () => {
+    expect(hsk1.units[0].facts).toEqual(['2 Lektionen', '4 neue Wörter', '2 Grammatikpunkte', '1 Kultur-Einschub'])
+    expect(hsk1.units[1].facts).toEqual(['0 Lektionen'])
+    const [withInfo] = syllabus(
+      buildPath([{ level: 1, units: [{ id: 'u1', title: 'Begrüßen', icon: 'flag', goal: 'Du lernst grüßen.', lessons: [lesson('l1')] }] }]),
+      [1],
+      words,
+      grammar,
+    )
+    expect(withInfo.units[0]).toMatchObject({ icon: 'flag', goal: 'Du lernst grüßen.' })
+    expect(hsk1.units[0]).not.toHaveProperty('icon')
   })
 
   it('Einzahl und Mehrzahl', () => {

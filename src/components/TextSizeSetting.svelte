@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Schriftgröße in den Optionen (lib/text-size.ts): ein Regler mit fünf festen Stufen, darüber eine Vorschau mit einem
+  // Schriftgröße in den Optionen (lib/text-size.ts, eine Zeile in der Liste „Darstellung“): ein Regler mit fünf festen Stufen, darüber eine Vorschau mit einem
   // Satz aus dem Kurs (Zeichen mit Pinyin, darunter die Übersetzung), in „Töne farbig“, wenn das an ist. Beim Ziehen
   // wächst nur die Vorschau; die ganze App übernimmt die Stufe beim Loslassen, mit den Pfeiltasten sofort. Die Vorschau
   // hält den Platz der größten Stufe frei, damit der Regler beim Ziehen nicht unter dem Finger wegrutscht, und beim
@@ -53,9 +53,9 @@
   const valueOf = (e: Event & { currentTarget: HTMLInputElement }) => textSizeAt(Number(e.currentTarget.value))
 </script>
 
-<div class="card stack text-size">
+<div class="stack text-size">
   <div class="head">
-    <span id="text-size-title">Schriftgröße</span>
+    <span class="title" id="text-size-title">Schriftgröße</span>
     <span class="level muted">{textSizeLabel(shown)}</span>
   </div>
   <div class="preview" style:--room={roomScale} aria-hidden="true">
@@ -106,6 +106,10 @@
     align-items: baseline;
     justify-content: space-between;
     gap: 12px;
+  }
+  /* wie die übrigen Zeilen der Optionen, in deren Liste der Regler steht */
+  .title {
+    font-weight: 600;
   }
   .level {
     font-size: 0.875rem;

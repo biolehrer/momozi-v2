@@ -1,8 +1,10 @@
 <script lang="ts">
   // Lehrplan zum Nachlesen, unten in den Optionen: was in welcher Einheit und Lektion drankommt (Ziel, Szene, neue
   // Wörter, Grammatik). Erzeugt aus den Lerninhalten (lib/syllabus.ts), zeigt also immer den aktuellen Stand und nur
-  // geprüfte Inhalte. Die Lektionen sind zugeklappt, damit die Übersicht kurz bleibt. Aus der Übersicht einer Einheit
-  // im Lernpfad (#/lehrplan?einheit=…) steht die Seite gleich bei dieser Einheit.
+  // geprüfte Inhalte. Zwei Ebenen zum Aufklappen, damit die Übersicht kurz bleibt: Zugeklappt steht jede Einheit mit
+  // Symbol und Farbe wie im Lernpfad, Lernziel und Umfang da; aufgeklappt zeigt sie ihre Lektionen, jede wieder
+  // zugeklappt mit Nummer und Umfang. „Alles aufklappen“ öffnet beide Ebenen zum Durchlesen. Aus der Übersicht einer
+  // Einheit im Lernpfad (#/lehrplan?einheit=…) steht die Seite gleich bei dieser Einheit, aufgeklappt.
   // Ein Tipp auf einen Grammatikpunkt öffnet seine ganze Karte im Fenster (components/GrammarPopup.svelte), wie unter
   // „Üben“ → Grammatik; üben lässt er sich von dort, sobald man ihn im Lernpfad hatte.
   // Der Abschlusstest ist keine Lektion: Statt Wörtern und Grammatik stehen dort sein Aufbau (Teile mit Aufgaben) und
@@ -14,11 +16,13 @@
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import RichText from '../components/RichText.svelte'
+  import { unitHue } from '../lib/colors'
   import { insertKind } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { EXAM_MINUTES, EXAM_PASS, examNeeded, examOutline, examTaskCount } from '../lib/exam'
   import { count, syllabus } from '../lib/syllabus'
   import { route } from '../lib/router.svelte'
+  import { isIconName } from '../lib/icons'
   import { levelBadge } from '../lib/words'
 
   const data = course.data!
@@ -29,13 +33,24 @@
   /** Abschlusstest einer Stufe: ohne Lesetext fehlt dieser Teil */
   const withReading = (level: number) => (data.readings.get(level) ?? []).length > 0
 
-  /** alle Lektionen auf- oder zuklappen; danach lässt sich jede weiter einzeln umschalten */
-  let all = $state(false)
+  /** offene Einheiten und Lektionen (nach ID); aus dem Lernpfad ist die gewählte Einheit gleich offen */
+  const unitId = route.query.get('einheit')
+  let unitOpen = $state<Record<string, boolean>>(unitId ? { [unitId]: true } : {})
+  let lessonOpen = $state<Record<string, boolean>>({})
+  const allUnits = shown.flatMap((lv) => lv.units)
+  const allLessons = allUnits.flatMap((u) => u.lessons.map((e) => e.lesson.id))
+  /** alles offen: Einheiten und Lektionen */
+  const everything = $derived(allUnits.every((u) => unitOpen[u.id]) && allLessons.every((id) => lessonOpen[id]))
+  /** beide Ebenen auf- oder zuklappen; danach lässt sich jede Einheit und Lektion weiter einzeln umschalten */
+  function toggleAll() {
+    const open = !everything
+    unitOpen = Object.fromEntries(allUnits.map((u) => [u.id, open]))
+    lessonOpen = Object.fromEntries(allLessons.map((id) => [id, open]))
+  }
   /** Grammatikpunkt, dessen Karte offen ist */
   let openRule = $state<string | null>(null)
 
   // aus dem Lernpfad: gleich zur Einheit, erst im nächsten Bild (nach dem Sprung nach oben beim Seitenwechsel)
-  const unitId = route.query.get('einheit')
   onMount(() => {
     if (!unitId) return
     const frame = requestAnimationFrame(() => document.getElementById(`syl-${unitId}`)?.scrollIntoView({ block: 'start' }))
@@ -43,117 +58,152 @@
   })
 </script>
 
+<!-- Angaben wie „5 Lektionen · 41 neue Wörter“: Umbruch nur zwischen zwei Angaben, nie mitten in einer -->
+{#snippet facts(list: readonly string[])}{#each list as f, i (i)}{#if i}{' '}{/if}<span class="fact">{i ? '· ' : ''}{f}</span>{/each}{/snippet}
+
 <svelte:head><title>Lehrplan – Momozì 2</title></svelte:head>
 
 <Header title="Lehrplan" backTo="/einstellungen" />
 
 <div class="page no-dock">
   <p class="intro">
-    Was in welcher Einheit und Lektion drankommt: Ziel, Szene, neue Wörter und Grammatik. Die Reihenfolge folgt den
-    HSK-Stufen. Tippe einen Grammatikpunkt an, um seine ganze Erklärung zu lesen.
+    Was in welcher Einheit und Lektion drankommt, in der Reihenfolge der HSK-Stufen. Eine Lektion zeigt aufgeklappt Ziel,
+    Szene, neue Wörter und Grammatik; ein Tipp auf einen Grammatikpunkt öffnet seine ganze Erklärung.
   </p>
   <p class="muted small note">
     Prototyp: Der Lehrplan ist noch ein Entwurf und kann sich ändern.{#if data.tones}{' '}Die Grundlagen der Töne stehen nicht
       in den Lektionen, sondern unter „Üben“.{/if}
   </p>
 
-  {#if shown.length}
-    <button class="btn small" onclick={() => (all = !all)}>{all ? 'Alle zuklappen' : 'Alle aufklappen'}</button>
-  {:else}
-    <p class="muted">Noch keine Lektionen.</p>
-  {/if}
+  {#if !shown.length}<p class="muted">Noch keine Lektionen.</p>{/if}
 
-  {#each shown as lv (lv.level)}
+  {#each shown as lv, li (lv.level)}
     <div class="level-head">
       <h2>HSK {lv.level}</h2>
-      <span class="muted small">
-        {count(lv.units.length, 'Einheit', 'Einheiten')} · {count(lv.lessons, 'Lektion', 'Lektionen')} · {count(lv.words, 'neues Wort', 'neue Wörter')}
-        · {count(lv.grammar, 'Grammatikpunkt', 'Grammatikpunkte')}{#if lv.culture}&nbsp;· {count(lv.culture, 'Kultur-Einschub', 'Kultur-Einschübe')}{/if}
-      </span>
+      {#if li === 0}
+        <button class="btn small ghost all" onclick={toggleAll}>{everything ? 'Alles zuklappen' : 'Alles aufklappen'}</button>
+      {/if}
     </div>
-    {#each lv.units as u (u.id)}
-      <p class="section-title unit-title" id="syl-{u.id}">Einheit {u.number} · {u.title}</p>
-      <div class="list">
-        {#each u.lessons as entry (entry.lesson.id)}
-          {@const l = entry.lesson}
-          <details class="lesson" open={all}>
-            <summary>
-              <span class="grow">
-                <span class="title">{l.title}</span>
-                <span class="muted small"
-                  >{#if l.kind === 'test'}Prüfung · {examTaskCount(withReading(l.level))} Aufgaben · etwa {EXAM_MINUTES} Minuten{:else}Lektion
-                    {l.number} · {entry.facts.join(' · ')}{/if}</span
-                >
-              </span>
-              <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>
-            </summary>
-            <div class="body">
-              {#if l.goal}<p>{l.goal}</p>{/if}
-              {#if l.scene}<p class="muted small"><RichText text={l.scene} /></p>{/if}
-              {#if l.kind === 'test'}
-                {@const total = examTaskCount(withReading(l.level))}
-                <p class="label">Aufbau</p>
-                <ul class="grammar">
-                  {#each examOutline(withReading(l.level)) as p (p.id)}
-                    <li>
-                      <span class="g-title"
-                        >{p.name} · {p.id === 'lesetext' ? count(p.tasks, 'Frage', 'Fragen') : count(p.tasks, 'Aufgabe', 'Aufgaben')}</span
-                      >
-                      <span class="muted small">{p.id === 'lesetext' ? 'zu einem kurzen, neuen Text' : p.kinds.join(', ')}</span>
-                    </li>
-                  {/each}
-                </ul>
-                <p class="label">Ablauf</p>
-                <p>
-                  Etwa {EXAM_MINUTES} Minuten, ohne Zeitlimit. Ob deine Antworten richtig sind, siehst du erst am Ende. Bestanden
-                  hast du ab {Math.round(EXAM_PASS * 100)} Prozent, also mit {examNeeded(total)} von {total} Punkten.
-                </p>
-                <p>
-                  Klappt es noch nicht, nennt die Auswertung die Einheiten mit den meisten Fehlern, jeweils mit ihrem Training.
-                  Deine Fehler übst du unter „Üben“ weiter, und den Test kannst du jederzeit mit neuen Aufgaben wiederholen.
-                </p>
-              {/if}
-              {#if entry.words.length}
-                <p class="label">Neue Wörter</p>
-                <table class="words">
-                  <thead class="sr-only"><tr><th>Wort</th><th>Bedeutung</th></tr></thead>
-                  <tbody>
-                    {#each entry.words as k (k)}
-                      {@const w = data.words.get(k)!}
-                      {@const level = data.wordLevel.get(k)}
-                      <tr>
-                        <td class="word"><span class="py"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span></td>
-                        <td class="de">{w.m}{#if level !== l.level}{' '}<span class="badge">{levelBadge(level, l.level)}</span>{/if}</td>
-                      </tr>
-                    {/each}
-                  </tbody>
-                </table>
-              {/if}
-              {#if entry.grammar.length}
-                <p class="label">Grammatik</p>
-                <ul class="grammar">
-                  {#each entry.grammar as id (id)}
-                    {@const g = data.grammar.get(id)!}
-                    {@const kind = insertKind(g.title)}
-                    <li>
-                      <button class="g-item" onclick={() => (openRule = id)}>
-                        <span class="grow">
+    <p class="muted small level-facts">
+      {@render facts([
+        count(lv.units.length, 'Einheit', 'Einheiten'),
+        count(lv.lessons, 'Lektion', 'Lektionen'),
+        count(lv.words, 'neues Wort', 'neue Wörter'),
+        count(lv.grammar, 'Grammatikpunkt', 'Grammatikpunkte'),
+        ...(lv.culture ? [count(lv.culture, 'Kultur-Einschub', 'Kultur-Einschübe')] : []),
+      ])}
+    </p>
+    <div class="units">
+      {#each lv.units as u (u.id)}
+        <details class="unit {unitHue(u.number)}" id="syl-{u.id}" bind:open={unitOpen[u.id]}>
+          <summary class="unit-head">
+            <span class="unit-icon" aria-hidden="true"
+              >{#if isIconName(u.icon)}<Icon name={u.icon} size={22} />{:else}{u.number}{/if}</span
+            >
+            <span class="grow">
+              <span class="kicker">Einheit {u.number}</span>
+              <span class="unit-title">{u.title}</span>
+              <span class="muted small block">{@render facts(u.facts)}</span>
+            </span>
+            <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>
+          </summary>
+          {#if u.goal}<p class="unit-goal">{u.goal}</p>{/if}
+          <div class="lessons">
+            {#each u.lessons as entry (entry.lesson.id)}
+              {@const l = entry.lesson}
+              <details class="lesson" bind:open={lessonOpen[l.id]}>
+                <summary>
+                  <span class="num" aria-hidden="true"
+                    >{#if l.kind === 'test'}<Icon name="trophy" size={16} />{:else if l.kind === 'wiederholung'}<Icon
+                        name="clipboardCheck"
+                        size={16}
+                      />{:else}{l.number}{/if}</span
+                  >
+                  <span class="grow">
+                    <span class="title">{#if l.kind === 'neu'}<span class="sr-only">Lektion {l.number}: </span>{/if}{l.title}</span>
+                    <span class="muted small block"
+                      >{@render facts(
+                        l.kind === 'test'
+                          ? ['Prüfung', `${examTaskCount(withReading(l.level))} Aufgaben`, `etwa ${EXAM_MINUTES} Minuten`]
+                          : entry.facts,
+                      )}</span
+                    >
+                  </span>
+                  <span class="chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
+                </summary>
+                <div class="body">
+                  {#if l.goal}<p>{l.goal}</p>{/if}
+                  {#if l.scene}<p class="muted small"><RichText text={l.scene} /></p>{/if}
+                  {#if l.kind === 'test'}
+                    {@const total = examTaskCount(withReading(l.level))}
+                    <p class="label">Aufbau</p>
+                    <ul class="grammar">
+                      {#each examOutline(withReading(l.level)) as p (p.id)}
+                        <li>
                           <span class="g-title"
-                            >{#if kind.label === 'Kultur'}<span class="badge accent">Kultur</span>&nbsp;{/if}<RichText text={kind.title} /></span
+                            >{p.name} · {p.id === 'lesetext' ? count(p.tasks, 'Frage', 'Fragen') : count(p.tasks, 'Aufgabe', 'Aufgaben')}</span
                           >
-                          <span class="muted small"><RichText text={g.summary} /></span>
-                        </span>
-                        <span class="g-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
-                      </button>
-                    </li>
-                  {/each}
-                </ul>
-              {/if}
-            </div>
-          </details>
-        {/each}
-      </div>
-    {/each}
+                          <span class="muted small">{p.id === 'lesetext' ? 'zu einem kurzen, neuen Text' : p.kinds.join(', ')}</span>
+                        </li>
+                      {/each}
+                    </ul>
+                    <p class="label">Ablauf</p>
+                    <p>
+                      Etwa {EXAM_MINUTES} Minuten, ohne Zeitlimit. Ob deine Antworten richtig sind, siehst du erst am Ende. Bestanden
+                      hast du ab {Math.round(EXAM_PASS * 100)} Prozent, also mit {examNeeded(total)} von {total} Punkten.
+                    </p>
+                    <p>
+                      Klappt es noch nicht, nennt die Auswertung die Einheiten mit den meisten Fehlern, jeweils mit ihrem Training.
+                      Deine Fehler übst du unter „Üben“ weiter, und den Test kannst du jederzeit mit neuen Aufgaben wiederholen.
+                    </p>
+                  {/if}
+                  {#if entry.words.length}
+                    <p class="label">Neue Wörter</p>
+                    <table class="words">
+                      <thead class="sr-only"><tr><th>Wort</th><th>Bedeutung</th></tr></thead>
+                      <tbody>
+                        {#each entry.words as k (k)}
+                          {@const w = data.words.get(k)!}
+                          {@const level = data.wordLevel.get(k)}
+                          <tr>
+                            <td class="word"
+                              ><span class="py"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span></td
+                            >
+                            <td class="de">{w.m}{#if level !== l.level}{' '}<span class="badge">{levelBadge(level, l.level)}</span>{/if}</td>
+                          </tr>
+                        {/each}
+                      </tbody>
+                    </table>
+                  {/if}
+                  {#if entry.grammar.length}
+                    <p class="label">Grammatik</p>
+                    <ul class="grammar">
+                      {#each entry.grammar as id (id)}
+                        {@const g = data.grammar.get(id)!}
+                        {@const kind = insertKind(g.title)}
+                        <li>
+                          <button class="g-item" onclick={() => (openRule = id)}>
+                            <span class="grow">
+                              <span class="g-title"
+                                >{#if kind.label === 'Kultur'}<span class="badge accent">Kultur</span>&nbsp;{/if}<RichText
+                                  text={kind.title}
+                                /></span
+                              >
+                              <span class="muted small"><RichText text={g.summary} /></span>
+                            </span>
+                            <span class="g-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
+                          </button>
+                        </li>
+                      {/each}
+                    </ul>
+                  {/if}
+                </div>
+              </details>
+            {/each}
+          </div>
+        </details>
+      {/each}
+    </div>
   {/each}
 
   {#if openRule}<GrammarPopup id={openRule} onclose={() => (openRule = null)} />{/if}
@@ -166,35 +216,51 @@
 </div>
 
 <style>
-  /* beim Sprung zur Einheit nicht unter der Kopfzeile verschwinden */
-  .unit-title {
-    scroll-margin-top: calc(var(--safe-top) + var(--header-h) + 8px);
-  }
   .intro {
     margin: 4px 4px 6px;
   }
   .note {
-    margin: 0 4px 14px;
+    margin: 0 4px 8px;
   }
   .level-head {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 2px 12px;
-    margin: 24px 4px 0;
+    gap: 12px;
+    margin: 18px 4px 0;
   }
-  .lesson + .lesson {
-    border-top: 1px solid var(--line);
+  /* „Alles aufklappen“ unauffällig neben der Stufe */
+  .all {
+    min-height: 40px;
+    margin-right: -10px;
+    padding: 0 10px;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .level-facts {
+    margin: 2px 4px 12px;
+  }
+  .units {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  /* Einheit: eigene Karte, Symbol in ihrer Farbe wie im Lernpfad (.hue-N setzt --u und --u-soft) */
+  .unit {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    /* beim Sprung zur Einheit nicht unter der Kopfzeile verschwinden */
+    scroll-margin-top: calc(var(--safe-top) + var(--header-h) + 8px);
   }
   summary {
     display: flex;
     align-items: center;
     gap: 12px;
-    min-height: 60px;
-    padding: 10px 14px;
     cursor: pointer;
     list-style: none;
+    -webkit-tap-highlight-color: transparent;
   }
   summary::-webkit-details-marker {
     display: none;
@@ -206,27 +272,100 @@
     outline: 2px solid var(--accent);
     outline-offset: -2px;
   }
+  .unit-head {
+    padding: 14px 14px 14px 14px;
+  }
+  .unit-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--u-soft);
+    color: var(--u);
+    font-weight: 700;
+  }
+  .kicker {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--u);
+  }
+  .unit-title {
+    display: block;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .unit-head .muted {
+    margin-top: 2px;
+  }
+  /* Lernziel der Einheit, aufgeklappt unter ihrem Kopf, eingerückt wie der Titel */
+  .unit-goal {
+    margin: -4px 0 0;
+    padding: 0 16px 14px 70px;
+    font-size: 0.9375rem;
+    line-height: 1.45;
+  }
+  .fact {
+    white-space: nowrap;
+  }
   .grow {
     flex: 1;
     min-width: 0;
+  }
+  .chev {
+    display: inline-flex;
+    flex-shrink: 0;
+    color: var(--muted);
+    transition: transform 0.15s ease;
+  }
+  details[open] > summary > .chev {
+    transform: rotate(90deg);
+  }
+  /* Lektionen der Einheit: Zeilen mit Trennlinie, Nummer im Kreis */
+  .lessons {
+    border-top: 1px solid var(--line);
+  }
+  .lesson + .lesson {
+    border-top: 1px solid var(--line);
+  }
+  .lesson summary {
+    min-height: 56px;
+    padding: 9px 14px 9px 22px;
+  }
+  .num {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .lesson[open] .num {
+    background: var(--u-soft);
+    color: var(--u);
   }
   .title {
     display: block;
     font-weight: 600;
   }
-  .chev {
-    display: inline-flex;
-    color: var(--muted);
-    transition: transform 0.15s ease;
-  }
-  .lesson[open] .chev {
-    transform: rotate(90deg);
-  }
+  /* Inhalt einer Lektion: eingerückt unter ihren Titel */
   .body {
     display: flex;
     flex-direction: column;
     gap: 8px;
-    padding: 0 14px 16px;
+    padding: 0 16px 16px 64px;
   }
   .body p {
     margin: 0;
@@ -326,7 +465,8 @@
     gap: 2px;
   }
   @media (hover: hover) and (pointer: fine) {
-    .g-item:hover {
+    .g-item:hover,
+    summary:hover {
       background: var(--surface-2);
     }
   }

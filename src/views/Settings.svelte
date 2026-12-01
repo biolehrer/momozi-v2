@@ -1,4 +1,9 @@
 <script lang="ts">
+  // Optionen, nach Themen gegliedert: je Abschnitt eine Liste, deren Zeilen durch Linien getrennt sind, Erklärungen
+  // klein darunter. Reihenfolge: was man beim Lernen am häufigsten umstellt, zuerst. Pinyin-Stufe, „Töne farbig“ und
+  // Stimme stehen in derselben Reihenfolge wie im Zahnrad der Lektion (components/QuickMenu.svelte), dort knapp, hier
+  // mit Erklärung. Schalter, die es nur zum Testen des Prototyps gibt, stehen gesammelt unter „Zum Ausprobieren“, der
+  // Lehrplan unauffällig unter „Über“.
   import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
@@ -62,7 +67,8 @@
   ]
   const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
 
-  async function toggle(key: 'unlockAll' | 'momoAlways' | 'strokeIntro', e: Event & { currentTarget: HTMLInputElement }) {
+  type Switch = 'strokeIntro' | 'toneColors' | 'autoplay' | 'cueSounds' | 'haptics' | 'unlockAll' | 'momoAlways'
+  async function toggle(key: Switch, e: Event & { currentTarget: HTMLInputElement }) {
     ;(app.settings as Settings)[key] = e.currentTarget.checked
     await saveSettings()
   }
@@ -101,219 +107,206 @@
 <Header title="Optionen" />
 
 <div class="page no-dock">
-  <p class="section-title">Aussprache</p>
-  <label class="card row">
-    <span class="spacer">
-      <span>Aussprache automatisch abspielen</span>
-      <span class="muted small block">Für Bus und Bahn ausschalten – die Lautsprecher-Taste funktioniert weiter.</span>
-    </span>
-    <input
-      type="checkbox"
-      class="switch"
-      checked={app.settings.autoplay}
-      onchange={async (e) => {
-        app.settings.autoplay = e.currentTarget.checked
-        await saveSettings()
-      }}
-    />
-  </label>
-  {#if voiceChoice}
-    <div class="card stack" style="margin-top: 12px">
-      <span id="voice-title">Stimme</span>
-      <div class="segmented" role="group" aria-labelledby="voice-title">
-        {#each voices as v (v.id)}
-          <button aria-pressed={app.settings.voice === v.id} onclick={() => chooseVoice(v.id)}>{v.label}</button>
+  <p class="section-title">Zeichen und Pinyin</p>
+  <div class="list">
+    <div class="list-item stacked">
+      <span class="label" id="pinyin-title">Pinyin über den Zeichen</span>
+      <div class="segmented" role="group" aria-labelledby="pinyin-title">
+        {#each pinyinModes as m (m.id)}
+          <button aria-pressed={app.settings.pinyin === m.id} onclick={() => setPinyinMode(m.id)}>{m.label}</button>
         {/each}
       </div>
-      <span class="muted small"
-        >Gilt für Wörter, Sätze und die Silbentabelle. In Gesprächen und Podcasts behalten die Rollen ihre Stimmen, die
-        Aufgaben danach kommen in der gewählten. Was es noch nicht in der Männerstimme gibt, spricht die Frauenstimme. In
-        Lektionen auch über das Zahnrad umstellbar.</span
-      >
+      <span class="muted small">{pinyinAbout}</span>
+      {#if app.settings.pinyin === 'automatisch'}<span class="small status">{currentAutoStatus()}</span>{/if}
     </div>
-  {/if}
-
-  <p class="section-title">Rückmeldung</p>
-  <label class="card row">
-    <span class="spacer">
-      <span>Vibration</span>
-      <span class="muted small block"
-        >{vibrates
-          ? 'Kurzes Vibrieren bei richtigen und falschen Antworten und beim Antippen von Bausteinen.'
-          : 'Auf diesem Gerät nicht möglich. Web-Apps dürfen nur auf Android-Handys vibrieren, nicht auf iPhone und iPad.'}</span
-      >
-    </span>
-    <input
-      type="checkbox"
-      class="switch"
-      disabled={!vibrates}
-      checked={vibrates && app.settings.haptics}
-      onchange={async (e) => {
-        app.settings.haptics = e.currentTarget.checked
-        await saveSettings()
-      }}
-    />
-  </label>
-  <label class="card row">
-    <span class="spacer">
-      <span>Klänge bei Antworten</span>
-      <span class="muted small block"
-        >{app.settings.autoplay
-          ? 'Ein kurzer Klang bei richtigen und falschen Antworten, etwas leiser als die Aussprache.'
-          : 'Spielt nur, wenn „Aussprache automatisch abspielen“ an ist.'}</span
-      >
-    </span>
-    <input
-      type="checkbox"
-      class="switch"
-      disabled={!app.settings.autoplay}
-      checked={app.settings.autoplay && app.settings.cueSounds}
-      onchange={async (e) => {
-        app.settings.cueSounds = e.currentTarget.checked
-        await saveSettings()
-      }}
-    />
-  </label>
-
-  <p class="section-title">Lernen</p>
-  <div class="card stack">
-    <span id="pinyin-title">Pinyin über den Zeichen</span>
-    <div class="segmented" role="group" aria-labelledby="pinyin-title">
-      {#each pinyinModes as m (m.id)}
-        <button aria-pressed={app.settings.pinyin === m.id} onclick={() => setPinyinMode(m.id)}>{m.label}</button>
-      {/each}
-    </div>
-    <span class="muted small"
-      >{pinyinAbout}{#if app.settings.pinyin === 'automatisch'}{' '}{currentAutoStatus()}{/if}</span
-    >
-    <span class="muted small"
-      >Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer. Antippen eines Wortes zeigt es kurz an. In Lektionen,
-      Geschichten und Gesprächen lassen sich die Stufe und „Töne farbig“ über das Zahnrad oben rechts umstellen.</span
-    >
-  </div>
-  <label class="card row" style="margin-top: 12px">
-    <span class="spacer">
-      <span>Strichfolge bei neuen Wörtern</span>
-      <span class="muted small block"
-        >Ein neues Wort schreibt sich einmal selbst, Strich für Strich in der offiziellen, richtigen Reihenfolge. Das hilft
-        beim Einprägen. Auch ausgeschaltet zeigt ein Tipp aufs Zeichen oder die Pinsel-Taste die Strichfolge.</span
-      >
-    </span>
-    <input type="checkbox" class="switch" checked={app.settings.strokeIntro} onchange={(e) => toggle('strokeIntro', e)} />
-  </label>
-  <label class="card row" style="margin-top: 12px">
-    <span class="spacer">
-      <span>Alle Lektionen freischalten</span>
-      <span class="muted small block"
-        >Zum Ausprobieren: Jede Lektion lässt sich direkt öffnen, auch ohne die davor, und unter „Üben“ → Grammatik stehen alle
-        Regeln zum Üben bereit.</span
-      >
-    </span>
-    <input type="checkbox" class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
-  </label>
-  <!-- Zum Testen: Momo (lib/momo) bei jedem Anlass statt nur beim ersten Mal, oder seine Hinweise einmal von vorn.
-       Ausschalten lässt er sich nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. -->
-  <div class="card stack" style="margin-top: 12px">
-    <label class="row">
-      <span class="momo-face" aria-hidden="true"><Momo size={40} /></span>
-      <span class="spacer">
-        <span>Momo jedes Mal zeigen</span>
+    <label class="list-item">
+      <span class="grow">
+        <span class="label"
+          >Töne farbig <span class="zh tone-sample" lang="zh-Hans" aria-hidden="true"
+            ><span class="tone1">妈</span> <span class="tone2">麻</span> <span class="tone3">马</span> <span class="tone4">骂</span>
+            <span class="tone5">吗</span></span
+          ></span
+        >
+        <span class="muted small block">Jedes Zeichen in der Farbe seines Tons, das Pinyin bleibt grau.</span>
+      </span>
+      <input type="checkbox" class="switch" checked={app.settings.toneColors} onchange={(e) => toggle('toneColors', e)} />
+    </label>
+    <label class="list-item">
+      <span class="grow">
+        <span class="label">Strichfolge bei neuen Wörtern</span>
         <span class="muted small block"
-          >Zum Ausprobieren: Momo erklärt bei jedem Anlass, nicht nur beim ersten Mal (in Lektionen jeden Hinweis einmal je Runde).</span
+          >Ein neues Wort schreibt sich einmal selbst, Strich für Strich in der offiziellen, richtigen Reihenfolge. Das hilft
+          beim Einprägen. Auch ausgeschaltet zeigt ein Tipp aufs Zeichen oder die Pinsel-Taste die Strichfolge.</span
         >
       </span>
-      <input type="checkbox" class="switch" checked={app.settings.momoAlways} onchange={(e) => toggle('momoAlways', e)} />
+      <input type="checkbox" class="switch" checked={app.settings.strokeIntro} onchange={(e) => toggle('strokeIntro', e)} />
     </label>
-    {#if momo.seen.length}
-      <button class="btn small" onclick={showMomoAgain}>Momos Hinweise zurücksetzen</button>
-    {:else if momoReset}
-      <span class="muted small">Momo zeigt seine Hinweise wieder, sobald die Stellen drankommen.</span>
+  </div>
+  <p class="foot muted small">
+    Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer, und ein Tipp auf ein Wort zeigt es kurz an. In
+    Lektionen, Geschichten und Gesprächen lassen sich Pinyin und „Töne farbig“ auch über das Zahnrad oben rechts umstellen.
+  </p>
+
+  <p class="section-title">Aussprache</p>
+  <div class="list">
+    {#if voiceChoice}
+      <div class="list-item stacked">
+        <span class="label" id="voice-title">Stimme</span>
+        <div class="segmented" role="group" aria-labelledby="voice-title">
+          {#each voices as v (v.id)}
+            <button aria-pressed={app.settings.voice === v.id} onclick={() => chooseVoice(v.id)}>{v.label}</button>
+          {/each}
+        </div>
+        <span class="muted small"
+          >Gilt für Wörter, Sätze und die Silbentabelle. In Gesprächen und Podcasts behalten die Rollen ihre Stimmen, die
+          Aufgaben danach kommen in der gewählten. Was es noch nicht in der Männerstimme gibt, spricht die Frauenstimme. In
+          Lektionen auch über das Zahnrad umstellbar.</span
+        >
+      </div>
     {/if}
+    <label class="list-item">
+      <span class="grow">
+        <span class="label">Aussprache automatisch abspielen</span>
+        <span class="muted small block">Für Bus und Bahn ausschalten – die Lautsprecher-Taste funktioniert weiter.</span>
+      </span>
+      <input type="checkbox" class="switch" checked={app.settings.autoplay} onchange={(e) => toggle('autoplay', e)} />
+    </label>
   </div>
 
-  <!-- Zum Testen: Versuchsseite der Sprechprüfung (views/SpeakTrial.svelte). Sprechübungen gibt es nur verstreut in den
-       Runden; hier lassen sich Urteile bewerten und falsch beurteilte Aufnahmen als WAV-Datei sichern. -->
-  <div class="list" style="margin-top: 12px">
-    <button class="list-item" onclick={() => go('/sprechen')}>
-      <span class="spacer">
-        <span class="block">Sprechprüfung testen</span>
-        <span class="muted small block">Zum Ausprobieren: nachsprechen, Urteile bewerten, Aufnahmen sichern</span>
+  <p class="section-title">Rückmeldung</p>
+  <div class="list">
+    <label class="list-item" class:off={!app.settings.autoplay}>
+      <span class="grow">
+        <span class="label">Klänge bei Antworten</span>
+        <span class="muted small block"
+          >{app.settings.autoplay
+            ? 'Ein kurzer Klang bei richtigen und falschen Antworten, etwas leiser als die Aussprache.'
+            : 'Spielt nur, wenn „Aussprache automatisch abspielen“ an ist.'}</span
+        >
       </span>
-      <Icon name="chevron" size={20} />
-    </button>
+      <input
+        type="checkbox"
+        class="switch"
+        disabled={!app.settings.autoplay}
+        checked={app.settings.autoplay && app.settings.cueSounds}
+        onchange={(e) => toggle('cueSounds', e)}
+      />
+    </label>
+    <label class="list-item" class:off={!vibrates}>
+      <span class="grow">
+        <span class="label">Vibration</span>
+        <span class="muted small block"
+          >{vibrates
+            ? 'Kurzes Vibrieren bei richtigen und falschen Antworten und beim Antippen von Bausteinen.'
+            : 'Auf diesem Gerät nicht möglich. Web-Apps dürfen nur auf Android-Handys vibrieren, nicht auf iPhone und iPad.'}</span
+        >
+      </span>
+      <input
+        type="checkbox"
+        class="switch"
+        disabled={!vibrates}
+        checked={vibrates && app.settings.haptics}
+        onchange={(e) => toggle('haptics', e)}
+      />
+    </label>
   </div>
 
   <p class="section-title">Darstellung</p>
-  <div class="segmented" role="group" aria-label="Farbschema">
-    {#each themes as th (th.id)}
-      <button aria-pressed={app.settings.theme === th.id} onclick={() => setTheme(th.id)}>{th.label}</button>
-    {/each}
+  <div class="list">
+    <div class="list-item stacked">
+      <span class="label" id="theme-title">Farbschema</span>
+      <div class="segmented" role="group" aria-labelledby="theme-title">
+        {#each themes as th (th.id)}
+          <button aria-pressed={app.settings.theme === th.id} onclick={() => setTheme(th.id)}>{th.label}</button>
+        {/each}
+      </div>
+    </div>
+    <div class="list-item stacked"><TextSizeSetting /></div>
   </div>
-  <div style="margin-top: 12px"><TextSizeSetting /></div>
-  <label class="card row" style="margin-top: 12px">
-    <span class="spacer">
-      <span>Töne farbig</span>
-      <span class="muted small block"
-        >Jedes Zeichen in der Farbe seines Tons, das Pinyin bleibt grau: <span class="zh tone-sample" lang="zh-Hans"
-          ><span class="tone1">妈</span> <span class="tone2">麻</span> <span class="tone3">马</span> <span class="tone4">骂</span>
-          <span class="tone5">吗</span></span
-        ></span
-      >
-    </span>
-    <input
-      type="checkbox"
-      class="switch"
-      checked={app.settings.toneColors}
-      onchange={async (e) => {
-        app.settings.toneColors = e.currentTarget.checked
-        await saveSettings()
-      }}
-    />
-  </label>
 
-  <p class="section-title">Speicher</p>
+  <p class="section-title">Daten auf diesem Gerät</p>
   <div class="list">
     <button class="list-item" onclick={() => go('/speicher')}>
-      <span class="spacer">
-        <span class="block">Speicher verwalten</span>
+      <span class="grow">
+        <span class="label block">Speicher verwalten</span>
         <span class="muted small block">Für unterwegs laden, Zwischenspeicher leeren</span>
       </span>
       {#if used !== null}<span class="muted small used">{formatBytes(used)}</span>{/if}
       <Icon name="chevron" size={20} />
     </button>
-  </div>
-
-  <p class="section-title">Lernstand</p>
-  <div class="card stack">
-    <span class="muted small"
-      >Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen nur auf diesem Gerät.
-      Im Prototyp kann der Lernstand bei Updates verloren gehen. Zurücksetzen behält deine eigenen Decks.</span
-    >
     {#if resetDone}
-      <span class="small">Lernstand gelöscht.</span>
+      <div class="list-item"><span class="small">Lernstand gelöscht.</span></div>
     {:else}
-      <button class="btn small" class:bad={confirmReset} onclick={reset}>
-        {confirmReset ? 'Wirklich alles löschen? Noch einmal tippen' : 'Lernstand zurücksetzen'}
+      <button class="list-item danger" class:confirm={confirmReset} onclick={reset}>
+        <span class="grow label">{confirmReset ? 'Wirklich alles löschen? Noch einmal tippen' : 'Lernstand zurücksetzen'}</span>
       </button>
-      {#if confirmReset}<button class="btn small ghost" onclick={() => (confirmReset = false)}>Abbrechen</button>{/if}
+      {#if confirmReset}
+        <button class="list-item" onclick={() => (confirmReset = false)}><span class="grow">Abbrechen</span></button>
+      {/if}
     {/if}
+  </div>
+  <p class="foot muted small">
+    Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen nur auf diesem Gerät.
+    Im Prototyp kann der Lernstand bei Updates verloren gehen. Zurücksetzen behält deine eigenen Decks.
+  </p>
+
+  <!-- Schalter zum Testen des Prototyps. Momo (lib/momo) lässt sich nicht ausschalten: Ein Tipp schließt den Hinweis, und
+       er kommt nicht wieder; hier lässt er sich bei jedem Anlass zeigen oder seine Hinweise einmal von vorn. Die
+       Versuchsseite der Sprechprüfung (views/SpeakTrial.svelte) bewertet Urteile und sichert falsch beurteilte Aufnahmen
+       als WAV-Datei; Sprechübungen selbst gibt es nur verstreut in den Runden. -->
+  <p class="section-title">Zum Ausprobieren</p>
+  <div class="list">
+    <label class="list-item">
+      <span class="grow">
+        <span class="label">Alle Lektionen freischalten</span>
+        <span class="muted small block"
+          >Jede Lektion lässt sich direkt öffnen, auch ohne die davor, und unter „Üben“ → Grammatik stehen alle Regeln zum Üben
+          bereit.</span
+        >
+      </span>
+      <input type="checkbox" class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
+    </label>
+    <div class="list-item stacked momo">
+      <label class="momo-row">
+        <span class="momo-face" aria-hidden="true"><Momo size={36} /></span>
+        <span class="grow">
+          <span class="label">Momo jedes Mal zeigen</span>
+          <span class="muted small block"
+            >Momo erklärt bei jedem Anlass, nicht nur beim ersten Mal (in Lektionen jeden Hinweis einmal je Runde).</span
+          >
+        </span>
+        <input type="checkbox" class="switch" checked={app.settings.momoAlways} onchange={(e) => toggle('momoAlways', e)} />
+      </label>
+      {#if momo.seen.length}
+        <button class="btn small" onclick={showMomoAgain}>Momos Hinweise zurücksetzen</button>
+      {:else if momoReset}
+        <span class="muted small">Momo zeigt seine Hinweise wieder, sobald die Stellen drankommen.</span>
+      {/if}
+    </div>
+    <button class="list-item" onclick={() => go('/sprechen')}>
+      <span class="grow">
+        <span class="label block">Sprechprüfung testen</span>
+        <span class="muted small block">Nachsprechen, Urteile bewerten, Aufnahmen sichern</span>
+      </span>
+      <Icon name="chevron" size={20} />
+    </button>
   </div>
 
   <p class="section-title">Über</p>
   <div class="list">
     <button class="list-item" onclick={() => go('/lehrplan')}>
-      <span class="spacer">
-        <span class="block">Lehrplan</span>
+      <span class="grow">
+        <span class="label block">Lehrplan</span>
         <span class="muted small block">Was in welcher Einheit und Lektion drankommt</span>
       </span>
       <Icon name="chevron" size={20} />
     </button>
     <button class="list-item" onclick={() => go('/lizenzen')}>
-      <span class="spacer">Quellen &amp; Lizenzen</span>
+      <span class="grow label">Quellen &amp; Lizenzen</span>
       <Icon name="chevron" size={20} />
     </button>
   </div>
-  <p class="muted small" style="margin: 16px 4px">
+  <p class="muted small version">
     Version {__APP_VERSION__} vom {built}{#if __BUILD_COMMIT__}&nbsp;({__BUILD_COMMIT__}){/if} · {serviceWorkerActive()
       ? 'offline verfügbar'
       : 'Offline-Modus noch nicht aktiv'}
@@ -321,15 +314,69 @@
 </div>
 
 <style>
-  .momo-face {
-    align-self: flex-start;
-    margin: -2px 0 -4px -2px;
+  /* Zeilen einer Liste: Bezeichnung kräftig, Erklärung klein darunter; Schalter und Pfeil rechts */
+  .list-item {
+    padding: 12px 16px;
+  }
+  .label {
+    font-weight: 600;
+  }
+  .list-item .muted.block {
+    margin-top: 2px;
+  }
+  /* Umschalter (Pinyin, Stimme, Farbschema, Schriftgröße): Bezeichnung über der Auswahl */
+  .list-item.stacked {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding-block: 14px;
+    cursor: default;
+  }
+  .list-item.stacked:active {
+    background: transparent;
+  }
+  /* Stand von „Automatisch“: wie es gerade bei dir aussieht, abgesetzt von der Erklärung */
+  .status {
+    margin-top: -4px;
+  }
+  /* nicht verfügbar (Vibration am iPhone, Klänge ohne Aussprache): Bezeichnung blass wie der Schalter */
+  .off .label {
+    color: var(--muted);
+  }
+  .tone-sample {
+    margin-left: 6px;
+    font-size: 1.15em;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+  /* Erklärung zu einem ganzen Abschnitt, unter seiner Liste */
+  .foot {
+    margin: 8px 16px 0;
+    line-height: 1.4;
   }
   .used {
     white-space: nowrap;
   }
-  .tone-sample {
-    font-size: 1.25em;
-    white-space: nowrap;
+  .danger {
+    color: var(--bad);
+  }
+  .danger.confirm {
+    background: var(--bad-soft);
+  }
+  .momo-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+  }
+  .momo-face {
+    align-self: flex-start;
+    margin: -2px -2px -4px -4px;
+  }
+  .momo .btn {
+    align-self: flex-start;
+  }
+  .version {
+    margin: 20px 4px 8px;
   }
 </style>
