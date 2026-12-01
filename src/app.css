@@ -900,6 +900,10 @@ kbd.key,
   /* seitlicher Abstand: Rand bleibt frei für die Zurück-Geste */
   padding: 4px 24px calc(110px + var(--safe-bottom));
 }
+/* Abschluss (components/lesson/Done.svelte): unten nur Platz für die Knöpfe, damit er ohne Scrollen passt */
+.practice > .body:has(> .done-screen) {
+  padding-bottom: calc(84px + var(--safe-bottom));
+}
 
 /* nächste Aufgabe weich einblenden – nur Deckkraft: eine Verschiebung würde die fest stehenden Tasten unten mitziehen */
 .practice .quiz-layout {
