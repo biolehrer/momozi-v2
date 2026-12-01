@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { MAX_SHIFT, MAX_TURN, MIN_TURN, stampPose } from './stamp'
+import { MAX_SHIFT, MAX_TURN, MIN_TURN, hasStamp, stampPose } from './stamp'
 
 const ids = Array.from({ length: 60 }, (_, i) => `h1-l${String(i + 1).padStart(2, '0')}`)
 
@@ -26,5 +26,13 @@ describe('stampPose', () => {
     // Nachbarn sitzen fast nie gleich
     const same = poses.slice(1).filter((p, i) => p.rot === poses[i].rot).length
     expect(same).toBeLessThan(6)
+  })
+})
+
+describe('hasStamp', () => {
+  it('nur Tests tragen einen Stempel, nicht jede Lektion', () => {
+    expect(hasStamp('wiederholung')).toBe(true)
+    expect(hasStamp('test')).toBe(true)
+    for (const kind of ['neu', 'training', 'geschichte', 'gespraech', 'podcast', 'zeichen']) expect(hasStamp(kind)).toBe(false)
   })
 })
