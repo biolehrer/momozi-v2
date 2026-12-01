@@ -143,6 +143,31 @@ export interface LessonFile {
   units: Unit[]
 }
 
+/**
+ * „Das kannst du jetzt“ am Ende einer Einheit (content/hskN/recap.json, lib/recap.ts): Momo schreibt ihr Zeichen
+ * (components/momo/UnitBrush.svelte), danach stehen 3–4 Dinge, die man jetzt kann, je mit einem Satz der Einheit
+ */
+export interface UnitRecapEntry {
+  /** die Einheit (Unit.id) */
+  unit: string
+  /** das Zeichen, das Momo schreibt: eins, das die Einheit zusammenfasst */
+  hanzi: string
+  /** seine Lesung als Silbe mit Tonzahl, wie in `from` */
+  pinyin: string
+  /** kurze deutsche Bedeutung für die Zeile unter dem Blatt */
+  meaning: string
+  /** gelerntes Wort (Schlüssel „Zeichen|Pinyin“), in dem das Zeichen mit dieser Lesung steckt */
+  from: string
+  /** was man jetzt kann (ohne Punkt, klein weiter nach „Das kannst du jetzt“) und ein Satz aus der Einheit dazu */
+  can: { text: string; sentence: string }[]
+}
+
+export interface RecapFile {
+  level: number
+  reviewed: Reviewed
+  units: UnitRecapEntry[]
+}
+
 /** Sprecher oder Figur eines Texts: chinesischer Name, deutscher Name, Stimme für eine spätere Aufnahme */
 export interface Speaker {
   name: string

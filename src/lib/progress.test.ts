@@ -268,16 +268,25 @@ describe('Anfangszeit (Momo stellt sich vor)', () => {
 })
 
 describe('unitJustDone', () => {
-  const step = (id: string, unitId: string, soon = false) => ({ id, unitId, level: 1, unitNumber: unitId === 'u1' ? 1 : 2, unitTitle: unitId === 'u1' ? 'Begrüßen' : 'Familie', unitIcon: 'card', soon })
-  const steps = [step('a', 'u1'), step('b', 'u1'), step('p', 'u1', true), step('c', 'u2')]
+  const step = (id: string, unitId: string, soon = false, kind = 'neu') => ({
+    id,
+    kind,
+    unitId,
+    level: 1,
+    unitNumber: unitId === 'u1' ? 1 : 2,
+    unitTitle: unitId === 'u1' ? 'Begrüßen' : 'Familie',
+    unitIcon: 'card',
+    soon,
+  })
+  const steps = [step('a', 'u1'), step('b', 'u1'), step('p', 'u1', true), step('c', 'u2'), step('t', 'u2', false, 'test')]
 
   it('meldet die Einheit, wenn ihr letzter offener Schritt geschafft ist (ohne „kommt später“)', () => {
-    expect(unitJustDone(steps, new Set(['a', 'b']), 'b')).toEqual({ number: 1, title: 'Begrüßen', icon: 'card' })
+    expect(unitJustDone(steps, new Set(['a', 'b']), 'b')).toEqual({ id: 'u1', level: 1, number: 1, title: 'Begrüßen', icon: 'card' })
   })
 
   it('wartet nicht auf freiwillige Schritte (Aussprache)', () => {
     const withStart = [{ ...step('ap', 'u1'), optional: true }, ...steps]
-    expect(unitJustDone(withStart, new Set(['a', 'b']), 'b')).toEqual({ number: 1, title: 'Begrüßen', icon: 'card' })
+    expect(unitJustDone(withStart, new Set(['a', 'b']), 'b')).toEqual({ id: 'u1', level: 1, number: 1, title: 'Begrüßen', icon: 'card' })
   })
 
   it('schweigt, solange noch ein Schritt der Einheit offen ist', () => {
@@ -287,5 +296,10 @@ describe('unitJustDone', () => {
   it('schweigt bei Schritten, die nicht geschafft sind oder fehlen', () => {
     expect(unitJustDone(steps, new Set(['a']), 'b')).toBeNull()
     expect(unitJustDone(steps, new Set(['a', 'b']), 'x')).toBeNull()
+  })
+
+  it('zählt den Abschlusstest nicht mit: die letzte Einheit ist mit ihrer letzten Lektion geschafft', () => {
+    expect(unitJustDone(steps, new Set(['c']), 'c')).toMatchObject({ id: 'u2', number: 2 })
+    expect(unitJustDone(steps, new Set(['c', 't']), 't')).toBeNull()
   })
 })

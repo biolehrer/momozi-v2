@@ -15,6 +15,7 @@ import { checkWordParts } from './content/parts-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkPlans, courseIndex, type CourseFiles } from './content/plan-rules.ts'
 import { checkGrammarPractice } from './content/practice-rules.ts'
+import { checkRecap, type RecapLessons } from './content/recap-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
@@ -237,6 +238,28 @@ section('Zeichen-Knoten im Lernpfad', () => {
   return lessons.length ? checkZeichenNodes(lessons) : { summary: 'noch keine Lektionen', problems: [] }
 })
 
+// Abschluss einer Einheit: Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (Typen: RecapFile in src/lib/content.ts,
+// Regeln: scripts/content/recap-rules.ts). Wörter früherer Stufen zählen als gelernt.
+for (const f of files.filter((f) => /^content\/hsk\d+\/recap\.json$/.test(f)))
+  section(`Abschluss der Einheiten ${f.split('/')[1].toUpperCase()}`, () => {
+    const level = Number(f.match(/hsk(\d+)/)![1])
+    const lessonsOf = (n: number) => {
+      const file = `content/hsk${n}/lessons.json`
+      return files.includes(file) ? readJson<RecapLessons>(file) : { units: [] }
+    }
+    const earlier = new Set<string>()
+    for (let n = 1; n < level; n++)
+      for (const u of lessonsOf(n).units ?? [])
+        for (const l of u.lessons ?? []) for (const w of [l.words, l.extra].flat()) if (typeof w === 'string') earlier.add(w)
+    return checkRecap(f, readJson(f), {
+      lessons: lessonsOf(level),
+      earlier,
+      words: courseWords(),
+      hasStrokes: (c) => fs.existsSync(path.join(STROKE_DIR, `${c}.json`)),
+      today,
+    })
+  })
+
 // Freigabe: Prüfvermerke nur von Claude sind Entwürfe (docs/lerninhalte.md). Kein Fehler, aber jeder Lauf zeigt, was noch
 // die Durchsicht des Nutzers bzw. der Kursleitung braucht.
 section('Freigabe', () => {
@@ -256,7 +279,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|recap)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,

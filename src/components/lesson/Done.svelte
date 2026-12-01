@@ -4,12 +4,18 @@
   // „Bewegung reduzieren“ sitzt er gleich da).
   // Ist damit eine ganze Einheit geschafft (unit, lib/progress.ts: unitJustDone), kommt einmal ein eigener Abschluss: das
   // Siegel in der Farbe der Einheit mit ihrem Symbol, „Einheit N geschafft!“ mit ihrem Titel und ein kurzer Regen aus
-  // Papierschnipseln (das einzige Konfetti der App neben dem Ende einer Stufe; ohne Bewegung gar keins). Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
+  // Papierschnipseln (das einzige Konfetti der App neben dem Ende einer Stufe; ohne Bewegung gar keins). Hat die Einheit
+  // einen Abschluss in recap.json (lib/recap.ts), schreibt stattdessen Momo ihr Zeichen und stempelt ihr Siegel
+  // (momo/UnitBrush.svelte), und „Weiter“ führt erst zu „Das kannst du jetzt“ (UnitRecap.svelte), dort dann die
+  // üblichen Knöpfe. Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
   // der Weg zum Nachlesen mit Übersetzung (extra).
   import CountUp from '../CountUp.svelte'
   import Icon from '../Icon.svelte'
   import Momo from '../momo/Momo.svelte'
+  import UnitBrush from '../momo/UnitBrush.svelte'
   import RollNumber from '../RollNumber.svelte'
+  import UnitRecap from './UnitRecap.svelte'
+  import { course } from '../../lib/course.svelte'
   import { isIconName } from '../../lib/icons'
   import type { UnitDone } from '../../lib/progress'
   import { streak, streakStep } from '../../lib/streak.svelte'
@@ -60,6 +66,10 @@
    */
   const go = $derived(next?.go ?? onclose)
 
+  /** Abschluss der Einheit mit Momos Zeichen und „Das kannst du jetzt“ (nur mit geprüftem Eintrag in recap.json) */
+  const recap = $derived(unit ? course.data?.recaps.get(unit.id) : undefined)
+  let showRecap = $state(false)
+
   // erste Übung des Tages: Die Serie zählt sichtbar weiter (alter Wert, dann der neue), die Anzeige leuchtet kurz auf
   const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
   const streakDays = $derived(streakRise?.to ?? streak.days)
@@ -67,66 +77,81 @@
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Enter' && !e.repeat) {
       e.preventDefault()
-      go()
+      if (recap && !showRecap) showRecap = true
+      else go()
     }
   }
 </script>
 
 <svelte:window {onkeydown} />
 
-<div class="done done-screen">
-  <div class="seal-row" aria-hidden="true">
-    {#if unit}
-      <span class="confetti">
-        {#each CONFETTI as c, i (i)}<i class="c{c.k}" style:--x="{c.x}px" style:--y="{c.y}px" style:--r="{c.rot}deg" style:--cd="{c.delay}s"></i>{/each}
-      </span>
-    {/if}
-    <div class="seal" class:unit-seal={!!unit}>
-      {#if unit && isIconName(unit.icon)}<Icon name={unit.icon} size={62} stroke={2} />{:else}<span lang="zh-Hans">好</span>{/if}
-    </div>
-    <span class="momo-hop"><Momo pose="freut" /></span>
+{#if unit && recap && showRecap}
+  <div class="done-screen">
+    <UnitRecap {unit} {recap} />
   </div>
-  {#if unit}
-    <h1 class="rise" style="--d: 0.25s">Einheit {unit.number} geschafft!</h1>
-    <p class="unit-title rise" style="--d: 0.3s">{unit.title}</p>
-  {:else}
-    <h1 class="rise" style="--d: 0.25s">{title}</h1>
-  {/if}
-  {#if parts}
-    <div class="parts rise" style="--d: 0.3s" role="img" aria-label="{parts.done} von {parts.total} Teilen der Lektion geschafft">
-      {#each Array.from({ length: parts.total }, (_, i) => i) as i (i)}<span class:on={i < parts.done}></span>{/each}
-    </div>
-  {/if}
-  <div class="xp rise" style="--d: 0.35s">+<CountUp to={xp} /> XP</div>
-  {#if answered}
-    <p class="muted rise" style="--d: 0.45s">Beim ersten Versuch richtig: {correct} von {answered}</p>
-  {/if}
-  {#if note}<p class="muted small note rise" style="--d: 0.5s">{note}</p>{/if}
-  {#if extra}<button class="btn extra rise" style="--d: 0.5s" onclick={extra.go}>{extra.label}</button>{/if}
-  <!-- die Serie nur, wenn sie mit dieser Übung gewachsen ist (erste des Tages); danach ändert sie sich heute nicht mehr -->
-  {#if streakStarted}
-    <div class="rise" style="--d: 0.55s">
-      <div class="streak ignite streak-pop" style="--pop-delay: 1s">
-        <span class="flame"><Icon name="flame" size={26} /></span>
-        <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={1050} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+{:else}
+  <div class="done done-screen" class:with-brush={!!(unit && recap)}>
+    {#if unit && recap}
+      <div class="brush-box">
+        <UnitBrush hanzi={recap.hanzi} pinyin={recap.pinyin} meaning={recap.meaning} number={unit.number} icon={unit.icon} />
       </div>
-    </div>
-  {/if}
-  {#if level && level.maxXp}
-    <div class="level rise" style="--d: 0.65s">
-      <div class="level-head">
-        <span>HSK {level.level}</span>
-        <span class="muted">{level.xp} von {level.maxXp} XP</span>
+    {:else}
+      <div class="seal-row" aria-hidden="true">
+        {#if unit}
+          <span class="confetti">
+            {#each CONFETTI as c, i (i)}<i class="c{c.k}" style:--x="{c.x}px" style:--y="{c.y}px" style:--r="{c.rot}deg" style:--cd="{c.delay}s"></i>{/each}
+          </span>
+        {/if}
+        <div class="seal" class:unit-seal={!!unit}>
+          {#if unit && isIconName(unit.icon)}<Icon name={unit.icon} size={62} stroke={2} />{:else}<span lang="zh-Hans">好</span>{/if}
+        </div>
+        <span class="momo-hop"><Momo pose="freut" /></span>
       </div>
-      <div class="bar"><span style="width: {(100 * level.xp) / level.maxXp}%"></span></div>
-      <span class="muted small">{level.done} von {level.lessons} Lektionen</span>
-    </div>
-  {/if}
-</div>
+    {/if}
+    {#if unit}
+      <h1 class="rise" style="--d: 0.25s">Einheit {unit.number} geschafft!</h1>
+      <p class="unit-title rise" style="--d: 0.3s">{unit.title}</p>
+    {:else}
+      <h1 class="rise" style="--d: 0.25s">{title}</h1>
+    {/if}
+    {#if parts}
+      <div class="parts rise" style="--d: 0.3s" role="img" aria-label="{parts.done} von {parts.total} Teilen der Lektion geschafft">
+        {#each Array.from({ length: parts.total }, (_, i) => i) as i (i)}<span class:on={i < parts.done}></span>{/each}
+      </div>
+    {/if}
+    <div class="xp rise" style="--d: 0.35s">+<CountUp to={xp} /> XP</div>
+    {#if answered}
+      <p class="muted rise" style="--d: 0.45s">Beim ersten Versuch richtig: {correct} von {answered}</p>
+    {/if}
+    {#if note}<p class="muted small note rise" style="--d: 0.5s">{note}</p>{/if}
+    {#if extra}<button class="btn extra rise" style="--d: 0.5s" onclick={extra.go}>{extra.label}</button>{/if}
+    <!-- die Serie nur, wenn sie mit dieser Übung gewachsen ist (erste des Tages); danach ändert sie sich heute nicht mehr -->
+    {#if streakStarted}
+      <div class="rise" style="--d: 0.55s">
+        <div class="streak ignite streak-pop" style="--pop-delay: 1s">
+          <span class="flame"><Icon name="flame" size={26} /></span>
+          <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={1050} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+        </div>
+      </div>
+    {/if}
+    {#if level && level.maxXp}
+      <div class="level rise" style="--d: 0.65s">
+        <div class="level-head">
+          <span>HSK {level.level}</span>
+          <span class="muted">{level.xp} von {level.maxXp} XP</span>
+        </div>
+        <div class="bar"><span style="width: {(100 * level.xp) / level.maxXp}%"></span></div>
+        <span class="muted small">{level.done} von {level.lessons} Lektionen</span>
+      </div>
+    {/if}
+  </div>
+{/if}
 
 <div class="dock bottom">
   <div class="dock-inner">
-    {#if next}
+    {#if recap && !showRecap}
+      <button class="btn primary" onclick={() => (showRecap = true)}>Weiter <kbd class="key">↵</kbd></button>
+    {:else if next}
       <button class="btn" onclick={onclose}>Zum Lernpfad</button>
       <button class="btn primary" onclick={next.go}>{next.label} <kbd class="key">↵</kbd></button>
     {:else}
@@ -151,6 +176,21 @@
   }
   .done p {
     margin: 0;
+  }
+  /* Abschluss einer Einheit mit Momos Zeichen: Das Blatt bekommt den Platz, den der Rest auf dem Bildschirm übrig lässt
+     (zwischen 150 und 320 px; ohne feste Höhe der Seite, etwa in der Geschichte, nach der Bildschirmhöhe); Momo hüpft
+     dabei vor der Schrift herein */
+  .done.with-brush {
+    height: 100%;
+  }
+  .brush-box {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    flex: 1 1 auto;
+    height: clamp(150px, 42dvh - 40px, 320px);
+    min-height: 150px;
+    max-height: 320px;
   }
   .done h1 {
     font-size: clamp(1.35rem, 3.6dvh, 1.6rem);
