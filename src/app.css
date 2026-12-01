@@ -1151,6 +1151,17 @@ kbd.key,
     opacity 0.15s,
     transform 0.08s;
 }
+/* vier Übersetzungen untereinander: auf sehr niedrigen Bildschirmen (iPhone SE der ersten Generation) etwas flacher,
+   damit alle ohne Scrollen zu sehen sind */
+@media (max-height: 600px) {
+  .options.one {
+    gap: 8px;
+  }
+  .options.one .option {
+    min-height: 48px;
+    padding-block: 8px;
+  }
+}
 .options.zh .option {
   flex-direction: column;
   justify-content: center;
