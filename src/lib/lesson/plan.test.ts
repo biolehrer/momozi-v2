@@ -22,10 +22,12 @@ import {
   sharedWords,
   soundAffinity,
 } from './distractors'
-import { isIntro, isListening, itemsOf, shownExercise, type Exercise } from './exercises'
+import { sentenceItem, wordItem } from '../memory'
+import { dueOf, isIntro, isListening, itemsOf, shownExercise, type Exercise } from './exercises'
 import {
   arrange,
   canBuild,
+  DUE_SECONDS,
   MAX_PRODUCE_RUN,
   mixBlock,
   PART_SECONDS,
@@ -789,11 +791,61 @@ describe('Teile einer Lektion', () => {
     }
   })
 
-  it('reicht die Zeit nicht: Übungssätze und Lücken trotzdem einmal, sonst nichts', () => {
+  it('reicht die Zeit nicht: Übungssätze, Lücken und das freigehaltene Fällige trotzdem einmal, sonst nichts', () => {
     const plan = planLesson(part, ctx(), due, { ...opts, seconds: 0 })
     const block = plan.slice(blockStart(plan, part.sentences))
-    expect(block.map((e) => ('id' in e ? e.id : '')).sort()).toEqual(['s5', 's5', 's6', 's9'])
-    expect(planLesson(part, ctx(), due, { seconds: 0 }).filter((e) => !isIntro(e) && e.kind !== 'build' && e.kind !== 'word-choice' && e.kind !== 'pairs')).toEqual([])
+    expect(block.filter((e) => !dueOf(e)).map((e) => ('id' in e ? e.id : '')).sort()).toEqual(['s5', 's5', 's6', 's9'])
+    expect(block.filter((e) => dueOf(e)).flatMap(itemsOf).sort()).toEqual([sentenceItem('s7'), wordItem('谢谢|xie4 xie5')].sort())
+    const short = planLesson(part, ctx(), due, { seconds: 0 }).filter((e) => !isIntro(e) && e.kind !== 'build' && e.kind !== 'word-choice' && e.kind !== 'pairs')
+    expect(short.filter((e) => !dueOf(e))).toEqual([])
+  })
+
+  describe('Fälliges aus der Lernkartei', () => {
+    const many = { words: ['谢谢|xie4 xie5', '你|ni3', '好|hao3', '再见|zai4 jian4'], sentences: ['s7', 's8', 's4'] }
+    const only = { seconds: PART_SECONDS, keepAll: true }
+    const dueIn = (plan: readonly Exercise[]) => plan.filter((e) => dueOf(e))
+
+    it('so viel, wie in DUE_SECONDS passt, kommt sicher dran: Sätze und Wörter im Wechsel, Sätze zuerst', () => {
+      for (let seed = 1; seed <= 10; seed++) {
+        const sure = dueIn(planLesson(part, ctx(seed), many, { ...only, seconds: 0 }))
+        expect(secondsOf(sure)).toBeLessThanOrEqual(DUE_SECONDS)
+        // im Wechsel: mindestens zwei Sätze und zwei Wörter, die wichtigsten zuerst
+        const items = sure.flatMap(itemsOf)
+        expect(items).toContain(sentenceItem('s7'))
+        expect(items).toContain(sentenceItem('s8'))
+        expect(items).toContain(wordItem('谢谢|xie4 xie5'))
+        expect(items).toContain(wordItem('你|ni3'))
+        expect(items.length).toBeLessThan(many.words.length + many.sentences.length)
+      }
+    })
+
+    it('mit Zeit kommt alles, und der Teil bleibt in der Richtzeit', () => {
+      for (let seed = 1; seed <= 10; seed++) {
+        const plan = planLesson({ ...part, practice: ['s5'], drills: [] }, ctx(seed), many, only)
+        expect(dueIn(plan).flatMap(itemsOf).sort()).toEqual([...many.words.map(wordItem), ...many.sentences.map(sentenceItem)].sort())
+        expect(secondsOf(plan)).toBeLessThanOrEqual(PART_SECONDS)
+      }
+    })
+
+    it('ist der Teil voll, weicht anderes dem Fälligen, nicht umgekehrt', () => {
+      for (let seed = 1; seed <= 10; seed++) {
+        const without = planLesson(part, ctx(seed), undefined, opts)
+        const withDue = planLesson(part, ctx(seed), many, opts)
+        expect(secondsOf(dueIn(withDue))).toBeGreaterThan(DUE_SECONDS / 2)
+        // höchstens um eine Übung länger als ohne Fälliges: die Zeit dafür kommt aus der Richtzeit
+        expect(secondsOf(withDue)).toBeLessThanOrEqual(Math.max(PART_SECONDS, secondsOf(without)) + 20)
+      }
+    })
+
+    it('ohne Fälliges keine Kennzeichnung; was zuletzt danebenging, heißt „hat zuletzt gewackelt“', () => {
+      expect(dueIn(planLesson(part, ctx(), undefined, opts))).toEqual([])
+      const shaky = new Set([sentenceItem('s7'), wordItem('你|ni3')])
+      const plan = planLesson(part, { ...ctx(), shaky: (id) => shaky.has(id) }, many, only)
+      for (const e of dueIn(plan)) expect(dueOf(e)).toBe(itemsOf(e).some((id) => shaky.has(id)) ? 'shaky' : 'older')
+      expect(dueIn(plan).some((e) => dueOf(e) === 'shaky')).toBe(true)
+      // ohne Angabe gilt nichts als gewackelt
+      expect(dueIn(planLesson(part, ctx(), many, only)).every((e) => dueOf(e) === 'older')).toBe(true)
+    })
   })
 
   it('Wiederholungsteil und gemischte Runde: jeder Satz verstehen und bauen, dazu Wörter', () => {
@@ -848,6 +900,21 @@ describe('Gerade nicht hören: stille Fassung jeder Hörübung (withSilent)', ()
         expect(itemsOf(silent!)).toEqual(itemsOf(e))
       }
     }
+  })
+
+  it('Fälliges bleibt auch in der stillen Fassung als Wiederholung gekennzeichnet', () => {
+    const due = { words: ['谢谢|xie4 xie5', '你|ni3', '再见|zai4 jian4'], sentences: ['s7', 's8', 's4'] }
+    let seen = 0
+    for (let seed = 1; seed <= 10; seed++) {
+      const c = ctx(seed)
+      for (const e of withSilent(planLesson(LESSON, c, due), c)) {
+        const silent = 'silent' in e ? e.silent : undefined
+        if (!silent || !dueOf(e)) continue
+        expect(dueOf(silent)).toBe(dueOf(e))
+        seen++
+      }
+    }
+    expect(seen).toBeGreaterThan(0)
   })
 
   it('nimmt eine Form, die die Runde für dieses Wort oder diesen Satz noch nicht hat', () => {
