@@ -225,6 +225,19 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         sixOptions(s, where, 'Wörter')
         eachOnce(picks, EXAM_SET_CHOICES, where, 'des passenden Worts in options')
       }
+      // Lesen 1: Wo die Prüfung ein Foto zeigt, steht hier ein Wort. Stünde es wörtlich im Satz, ließe sich die Aufgabe
+      // durch bloßes Abgleichen der Zeichen lösen; der Satz beschreibt es also, ohne es zu nennen. (Im Hören 3 darf das
+      // Wort fallen: Dort hört man es und muss die Zeichen dazu erkennen.)
+      if (form === 'readMatch') {
+        const opts = Array.isArray(s.options) ? s.options : []
+        all.forEach((it, j) => {
+          const pick = picks[j]
+          const opt = pick === undefined ? undefined : opts[pick]
+          if (!isObj(it) || !isObj(it.line) || typeof it.line.zh !== 'string' || !isObj(opt) || typeof opt.zh !== 'string' || !opt.zh) return
+          if (it.line.zh.includes(opt.zh))
+            problems.push(`${where} ${j ? `items[${j - 1}]` : 'example'}: Das Lösungswort „${opt.zh}“ steht wörtlich im Satz; der Satz soll es beschreiben, nicht nennen`)
+        })
+      }
       if (form === 'readReply') {
         sixOptions(s, where, 'Antworten')
         eachOnce(picks, EXAM_SET_CHOICES, where, 'der passenden Antwort in options')

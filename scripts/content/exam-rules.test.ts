@@ -185,6 +185,13 @@ describe('Abschlusstest: Prüfregeln', () => {
     expect(changed((d) => (d.readMatch[0].options[1].id = 'h1-l01-s01')).some((p) => p.includes('id schon vergeben'))).toBe(true)
   })
 
+  it('Lesen 1: Das Lösungswort steht nicht wörtlich im Satz, sonst genügt bloßes Abgleichen', () => {
+    const named = (d: ReturnType<typeof valid>) => (d.readMatch[0].items[0].line.zh = `我叫${d.readMatch[0].options[0].zh}。`)
+    expect(changed(named).some((p) => p.includes('items[0]: Das Lösungswort „h1-pt-lb1-a“ steht wörtlich im Satz'))).toBe(true)
+    // ein anderes der sechs Wörter im Satz ist erlaubt (eine Falle wie in der Prüfung)
+    expect(changed((d) => (d.readMatch[0].items[0].line.zh = `我叫${d.readMatch[0].options[1].zh}。`))).toEqual([])
+  })
+
   it('Lesen Teil 2: jede der sechs Antworten passt zu genau einer Aufgabe', () => {
     expect(changed((d) => (d.readReply[0].items[0].answer = 5)).some((p) => p.includes('genau einer Aufgabe'))).toBe(true)
     expect(changed((d) => (d.readReply[0].items[0].answer = 6)).some((p) => p.includes('(0 bis 5)'))).toBe(true)

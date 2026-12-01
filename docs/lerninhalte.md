@@ -210,7 +210,7 @@ Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, v
 - `hearReply`: Aufgabe `{ "ask": Zeile zum Hören, "options": [3 Zeilen], "answer": Stelle der richtigen }`.
 - `hearMatch`: am Satz `options` (6 Zeilen, kurze Wörter, A–F), Aufgabe `{ "lines": [2 Zeilen zum Hören in verschiedenen Stimmen], "answer": Stelle in options }`; die sechs `answer` sind verschieden.
 - `hearQuestion`: Aufgabe `{ "say": Zeile zum Hören, "ask": Zeile zum Hören, die mit „问：“ beginnt, "options": [3 Zeilen], "answer": … }`.
-- `readMatch`: am Satz `options` (6 Zeilen, kurze Wörter, A–F), Aufgabe `{ "line": Zeile, "answer": Stelle in options }`; die sechs `answer` sind verschieden.
+- `readMatch`: am Satz `options` (6 Zeilen, kurze Wörter, A–F), Aufgabe `{ "line": Zeile, "answer": Stelle in options }`; die sechs `answer` sind verschieden. Der Satz beschreibt das Lösungswort, ohne es wörtlich zu nennen (sonst genügte bloßes Abgleichen der Zeichen); andere der sechs Wörter dürfen darin stehen. Im Hören 3 darf das Wort dagegen fallen, dort muss man es hören und die Zeichen dazu erkennen.
 - `readReply`: am Satz `options` (6 Zeilen, A–F), Aufgabe `{ "line": Zeile, "answer": Stelle in options }`; die sechs `answer` (Beispiel und Aufgaben) sind verschieden.
 - `readGap`: am Satz `options` (6 Wortschlüssel, A–F), Aufgabe `{ "line": Zeile, "gap": Stelle des Lückenworts in words }`; die sechs Lückenwörter sind genau die sechs Wörter.
 - `readText`: Aufgabe `{ "text": [1 bis 2 Zeilen], "ask": Zeile (die Frage, in der App mit ★), "options": [3 Zeilen], "answer": … }`.

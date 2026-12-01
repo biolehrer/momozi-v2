@@ -3850,17 +3850,18 @@
       "example": {
         "line": {
           "id": "h1-pt-lb1-0",
-          "zh": "我很喜欢这本书。",
+          "zh": "我晚上睡觉前都读一点儿。",
           "words": [
             "我|wo3",
-            "很|hen3",
-            "喜欢|xi3 huan5",
-            "这|zhe4",
-            "本|ben3",
-            "书|shu1"
+            "晚上|wan3 shang5",
+            "睡觉|shui4 jiao4",
+            "前|qian2",
+            "都|dou1",
+            "读|du2",
+            "一点儿|yi4 dian3 r5"
           ],
-          "spoken": "wo2/hen2/xi3 huan5/zhe4/ben3/shu1 .",
-          "de": "Ich mag dieses Buch sehr."
+          "spoken": "wo2/wan3 shang5/shui4 jiao4/qian2/dou1/du2/yi4 dian3 r5 .",
+          "de": "Abends vor dem Schlafen lese ich immer ein bisschen."
         },
         "answer": 4
       },
@@ -3868,87 +3869,108 @@
         {
           "line": {
             "id": "h1-pt-lb1-1",
-            "zh": "我家的小狗很喜欢玩。",
+            "zh": "下午我和它在外边玩了一个小时。",
             "words": [
+              "下午|xia4 wu3",
               "我|wo3",
-              "家|jia1",
-              "的|de5",
-              "小|xiao3",
-              "狗|gou3",
-              "很|hen3",
-              "喜欢|xi3 huan5",
-              "玩|wan2"
+              "和|he2",
+              "它|ta1",
+              "在|zai4",
+              "外边|wai4 bian5",
+              "玩|wan2",
+              "了|le5",
+              "一|yi1",
+              "个|ge4",
+              "小时|xiao3 shi2"
             ],
-            "spoken": "wo3/jia1/de5/xiao2/gou2/hen2/xi3 huan5/wan2 .",
-            "de": "Unser kleiner Hund spielt sehr gern."
+            "spoken": "xia4 wu2/wo3/he2/ta1/zai4/wai4 bian5/wan2/le5/yi2/ge5/xiao3 shi2 .",
+            "de": "Am Nachmittag habe ich eine Stunde lang mit ihm draußen gespielt.",
+            "note": "它 (tā) steht für ein Tier oder eine Sache, nicht für einen Menschen."
           },
           "answer": 0
         },
         {
           "line": {
             "id": "h1-pt-lb1-2",
-            "zh": "我和妈妈在超市买水果。",
+            "zh": "我和妈妈在超市，那儿的水果很便宜。",
             "words": [
               "我|wo3",
               "和|he2",
               "妈妈|ma1 ma5",
               "在|zai4",
               "超市|chao1 shi4",
-              "买|mai3",
-              "水果|shui3 guo3"
+              "那儿|na4 r5",
+              "的|de5",
+              "水果|shui3 guo3",
+              "很|hen3",
+              "便宜|pian2 yi5"
             ],
-            "spoken": "wo3/he2/ma1 ma5/zai4/chao1 shi4/mai2/shui2 guo3 .",
-            "de": "Ich kaufe mit Mama im Supermarkt Obst."
+            "spoken": "wo3/he2/ma1 ma5/zai4/chao1 shi4 , na4 r5/de5/shui2 guo2/hen3/pian2 yi5 .",
+            "de": "Ich bin mit Mama im Supermarkt, das Obst dort ist sehr billig."
           },
           "answer": 1
         },
         {
           "line": {
             "id": "h1-pt-lb1-3",
-            "zh": "他明天坐火车去北京。",
+            "zh": "我们明天去北京，要坐五个小时。",
             "words": [
-              "他|ta1",
+              "我们|wo3 men5",
               "明天|ming2 tian1",
-              "坐|zuo4",
-              "火车|huo3 che1",
               "去|qu4",
-              "北京|bei3 jing1"
+              "北京|bei3 jing1",
+              "要|yao4",
+              "坐|zuo4",
+              "五|wu3",
+              "个|ge4",
+              "小时|xiao3 shi2"
             ],
-            "spoken": "ta1/ming2 tian1/zuo4/huo3 che1/qu4/bei3 jing1 .",
-            "de": "Er fährt morgen mit dem Zug nach Peking."
+            "spoken": "wo3 men5/ming2 tian1/qu4/bei3 jing1 , yao4/zuo4/wu3/ge5/xiao3 shi2 .",
+            "de": "Wir fahren morgen nach Peking, die Fahrt dauert fünf Stunden.",
+            "lit": "wir morgen gehen Peking, müssen sitzen fünf Stunden"
           },
           "answer": 2
         },
         {
           "line": {
             "id": "h1-pt-lb1-4",
-            "zh": "王老师正在上课。",
+            "zh": "她在学校工作，学生们都很喜欢她。",
             "words": [
-              "王|wang2",
-              "老师|lao3 shi1",
-              "正在|zheng4 zai4",
-              "上课|shang4 ke4"
+              "她|ta1",
+              "在|zai4",
+              "学校|xue2 xiao4",
+              "工作|gong1 zuo4",
+              "学生|xue2 sheng1",
+              "们|men5",
+              "都|dou1",
+              "很|hen3",
+              "喜欢|xi3 huan5",
+              "她|ta1"
             ],
-            "spoken": "wang2/lao3 shi1/zheng4 zai4/shang4 ke4 .",
-            "de": "Herr Wang gibt gerade Unterricht."
+            "spoken": "ta1/zai4/xue2 xiao4/gong1 zuo4 , xue2 sheng1/men5/dou1/hen2/xi3 huan5/ta1 .",
+            "de": "Sie arbeitet an einer Schule, die Schüler mögen sie alle sehr."
           },
           "answer": 3
         },
         {
           "line": {
             "id": "h1-pt-lb1-5",
-            "zh": "弟弟生病了，今天没去上学。",
+            "zh": "弟弟今天没去上学，妈妈和他去医院了。",
             "words": [
               "弟弟|di4 di5",
-              "生病|sheng1 bing4",
-              "了|le5",
               "今天|jin1 tian1",
               "没|mei2",
               "去|qu4",
-              "上学|shang4 xue2"
+              "上学|shang4 xue2",
+              "妈妈|ma1 ma5",
+              "和|he2",
+              "他|ta1",
+              "去|qu4",
+              "医院|yi1 yuan4",
+              "了|le5"
             ],
-            "spoken": "di4 di5/sheng1 bing4/le5 , jin1 tian1/mei2/qu4/shang4 xue2 .",
-            "de": "Mein jüngerer Bruder ist krank und heute nicht zur Schule gegangen."
+            "spoken": "di4 di5/jin1 tian1/mei2/qu4/shang4 xue2 , ma1 ma5/he2/ta1/qu4/yi1 yuan4/le5 .",
+            "de": "Mein jüngerer Bruder war heute nicht in der Schule, Mama ist mit ihm ins Krankenhaus gegangen."
           },
           "answer": 5
         }
@@ -3963,12 +3985,12 @@
       "options": [
         {
           "id": "h1-pt-lb2-a",
-          "zh": "开车",
+          "zh": "医生",
           "words": [
-            "开车|kai1 che1"
+            "医生|yi1 sheng1"
           ],
-          "spoken": "kai1 che1",
-          "de": "Auto fahren"
+          "spoken": "yi1 sheng1",
+          "de": "Ärztin oder Arzt"
         },
         {
           "id": "h1-pt-lb2-b",
@@ -4021,17 +4043,20 @@
       "example": {
         "line": {
           "id": "h1-pt-lb2-0",
-          "zh": "我想喝一杯茶。",
+          "zh": "我早上喜欢喝一杯热的。",
           "words": [
             "我|wo3",
-            "想|xiang3",
+            "早上|zao3 shang5",
+            "喜欢|xi3 huan5",
             "喝|he1",
             "一|yi1",
             "杯|bei1",
-            "茶|cha2"
+            "热|re4",
+            "的|de5"
           ],
-          "spoken": "wo2/xiang3/he1/yi4/bei1/cha2 .",
-          "de": "Ich möchte eine Tasse Tee trinken."
+          "spoken": "wo2/zao3 shang5/xi3 huan5/he1/yi4/bei1/re4/de5 .",
+          "de": "Morgens trinke ich gern etwas Heißes.",
+          "lit": "ich morgens mag trinken eine Tasse heißes"
         },
         "answer": 1
       },
@@ -4039,85 +4064,102 @@
         {
           "line": {
             "id": "h1-pt-lb2-1",
-            "zh": "今天天气很好，不冷也不热。",
+            "zh": "今天不冷也不热，我们去外边玩吧。",
             "words": [
               "今天|jin1 tian1",
-              "天气|tian1 qi4",
-              "很|hen3",
-              "好|hao3",
               "不|bu4",
               "冷|leng3",
               "也|ye3",
               "不|bu4",
-              "热|re4"
+              "热|re4",
+              "我们|wo3 men5",
+              "去|qu4",
+              "外边|wai4 bian5",
+              "玩|wan2",
+              "吧|ba5"
             ],
-            "spoken": "jin1 tian1/tian1 qi4/hen2/hao3 , bu4/leng2/ye3/bu2/re4 .",
-            "de": "Heute ist das Wetter schön, weder kalt noch heiß."
+            "spoken": "jin1 tian1/bu4/leng2/ye3/bu2/re4 , wo3 men5/qu4/wai4 bian5/wan2/ba5 .",
+            "de": "Heute ist es weder kalt noch heiß, lass uns draußen spielen."
           },
           "answer": 3
         },
         {
           "line": {
             "id": "h1-pt-lb2-2",
-            "zh": "姐姐在打电话呢。",
+            "zh": "喂，请问王先生在吗？",
             "words": [
-              "姐姐|jie3 jie5",
+              "喂|wei4",
+              "请问|qing3 wen4",
+              "王|wang2",
+              "先生|xian1 sheng5",
               "在|zai4",
-              "打电话|da3 dian4 hua4",
-              "呢|ne5"
+              "吗|ma5"
             ],
-            "spoken": "jie3 jie5/zai4/da3 dian4 hua4/ne5 .",
-            "de": "Meine ältere Schwester telefoniert gerade."
+            "spoken": "wei4 , qing3 wen4/wang2/xian1 sheng5/zai4/ma5 ?",
+            "de": "Hallo, ist Herr Wang da?",
+            "lit": "hallo, darf ich fragen, Herr Wang da?"
           },
           "answer": 5
         },
         {
           "line": {
             "id": "h1-pt-lb2-3",
-            "zh": "这件衣服是我昨天买的。",
+            "zh": "这件是我昨天买的，我明天想穿。",
             "words": [
               "这|zhe4",
               "件|jian4",
-              "衣服|yi1 fu5",
               "是|shi4",
               "我|wo3",
               "昨天|zuo2 tian1",
               "买|mai3",
-              "的|de5"
+              "的|de5",
+              "我|wo3",
+              "明天|ming2 tian1",
+              "想|xiang3",
+              "穿|chuan1"
             ],
-            "spoken": "zhe4/jian4/yi1 fu5/shi4/wo3/zuo2 tian1/mai3/de5 .",
-            "de": "Dieses Kleidungsstück habe ich gestern gekauft."
+            "spoken": "zhe4/jian4/shi4/wo3/zuo2 tian1/mai3/de5 , wo3/ming2 tian1/xiang3/chuan1 .",
+            "de": "Das habe ich gestern gekauft, morgen will ich es anziehen.",
+            "lit": "dieses Stück ist ich gestern gekauft, ich morgen will anziehen"
           },
           "answer": 2
         },
         {
           "line": {
             "id": "h1-pt-lb2-4",
-            "zh": "小猫在椅子上睡觉。",
+            "zh": "它很小，正在椅子上睡觉。",
             "words": [
+              "它|ta1",
+              "很|hen3",
               "小|xiao3",
-              "猫|mao1",
-              "在|zai4",
+              "正在|zheng4 zai4",
               "椅子|yi3 zi5",
               "上|shang4",
               "睡觉|shui4 jiao4"
             ],
-            "spoken": "xiao3/mao1/zai4/yi3 zi5/shang5/shui4 jiao4 .",
-            "de": "Die kleine Katze schläft auf dem Stuhl."
+            "spoken": "ta1/hen2/xiao3 , zheng4 zai4/yi3 zi5/shang5/shui4 jiao4 .",
+            "de": "Es ist klein und schläft gerade auf dem Stuhl.",
+            "note": "它 (tā) steht für ein Tier oder eine Sache, nicht für einen Menschen."
           },
           "answer": 4
         },
         {
           "line": {
             "id": "h1-pt-lb2-5",
-            "zh": "爸爸在开车。",
+            "zh": "我妈妈给人看病，工作很忙。",
             "words": [
-              "爸爸|ba4 ba5",
-              "在|zai4",
-              "开车|kai1 che1"
+              "我|wo3",
+              "妈妈|ma1 ma5",
+              "给|gei3",
+              "人|ren2",
+              "看病|kan4 bing4",
+              "工作|gong1 zuo4",
+              "很|hen3",
+              "忙|mang2"
             ],
-            "spoken": "ba4 ba5/zai4/kai1 che1 .",
-            "de": "Papa fährt gerade Auto."
+            "spoken": "wo3/ma1 ma5/gei3/ren2/kan4 bing4 , gong1 zuo4/hen3/mang2 .",
+            "de": "Meine Mutter behandelt Kranke und hat bei der Arbeit viel zu tun.",
+            "lit": "meine Mutter für Leute Krankheit ansehen, Arbeit sehr beschäftigt"
           },
           "answer": 0
         }
@@ -4159,13 +4201,12 @@
         },
         {
           "id": "h1-pt-lb3-d",
-          "zh": "唱歌",
+          "zh": "学校",
           "words": [
-            "唱|chang4",
-            "歌|ge1"
+            "学校|xue2 xiao4"
           ],
-          "spoken": "chang4/ge1",
-          "de": "singen"
+          "spoken": "xue2 xiao4",
+          "de": "Schule"
         },
         {
           "id": "h1-pt-lb3-e",
@@ -4178,28 +4219,31 @@
         },
         {
           "id": "h1-pt-lb3-f",
-          "zh": "写字",
+          "zh": "睡觉",
           "words": [
-            "写|xie3",
-            "字|zi4"
+            "睡觉|shui4 jiao4"
           ],
-          "spoken": "xie3/zi4",
-          "de": "schreiben"
+          "spoken": "shui4 jiao4",
+          "de": "schlafen"
         }
       ],
       "example": {
         "line": {
           "id": "h1-pt-lb3-0",
-          "zh": "我们中午吃了饺子。",
+          "zh": "我中午吃了二十个，很好吃。",
           "words": [
-            "我们|wo3 men5",
+            "我|wo3",
             "中午|zhong1 wu3",
             "吃|chi1",
             "了|le5",
-            "饺子|jiao3 zi5"
+            "二|er4",
+            "十|shi2",
+            "个|ge4",
+            "很|hen3",
+            "好吃|hao3 chi1"
           ],
-          "spoken": "wo3 men5/zhong1 wu3/chi1/le5/jiao3 zi5 .",
-          "de": "Wir haben mittags Jiaozi gegessen."
+          "spoken": "wo3/zhong1 wu3/chi1/le5/er4/shi2/ge5 , hen2/hao3 chi1 .",
+          "de": "Ich habe mittags zwanzig Stück gegessen, sie waren sehr lecker."
         },
         "answer": 2
       },
@@ -4207,84 +4251,102 @@
         {
           "line": {
             "id": "h1-pt-lb3-1",
-            "zh": "他在写汉字。",
+            "zh": "晚上十一点了，我要休息了。",
             "words": [
-              "他|ta1",
-              "在|zai4",
-              "写|xie3",
-              "汉字|han4 zi4"
+              "晚上|wan3 shang5",
+              "十|shi2",
+              "一|yi1",
+              "点|dian3",
+              "了|le5",
+              "我|wo3",
+              "要|yao4",
+              "休息|xiu1 xi5",
+              "了|le5"
             ],
-            "spoken": "ta1/zai4/xie3/han4 zi4 .",
-            "de": "Er schreibt gerade chinesische Schriftzeichen."
+            "spoken": "wan3 shang5/shi2/yi1/dian3/le5 , wo3/yao4/xiu1 xi5/le5 .",
+            "de": "Es ist elf Uhr abends, ich gehe jetzt ins Bett.",
+            "lit": "abends elf Uhr schon, ich will mich ausruhen"
           },
           "answer": 5
         },
         {
           "line": {
             "id": "h1-pt-lb3-2",
-            "zh": "今天下雨了，有点儿冷。",
+            "zh": "天气不好，我们今天不去外边玩了。",
             "words": [
+              "天气|tian1 qi4",
+              "不|bu4",
+              "好|hao3",
+              "我们|wo3 men5",
               "今天|jin1 tian1",
-              "下雨|xia4 yu3",
-              "了|le5",
-              "有点儿|you3 dian3 r5",
-              "冷|leng3"
+              "不|bu4",
+              "去|qu4",
+              "外边|wai4 bian5",
+              "玩|wan2",
+              "了|le5"
             ],
-            "spoken": "jin1 tian1/xia4 yu3/le5 , you2 dian2 r5/leng3 .",
-            "de": "Heute regnet es, es ist etwas kalt."
+            "spoken": "tian1 qi4/bu4/hao3 , wo3 men5/jin1 tian1/bu2/qu4/wai4 bian5/wan2/le5 .",
+            "de": "Das Wetter ist schlecht, wir gehen heute nicht draußen spielen."
           },
           "answer": 4
         },
         {
           "line": {
             "id": "h1-pt-lb3-3",
-            "zh": "我女儿很喜欢唱歌。",
+            "zh": "孩子们上午八点到这里上课。",
             "words": [
-              "我|wo3",
-              "女儿|nv3 er2",
-              "很|hen3",
-              "喜欢|xi3 huan5",
-              "唱|chang4",
-              "歌|ge1"
+              "孩子|hai2 zi5",
+              "们|men5",
+              "上午|shang4 wu3",
+              "八|ba1",
+              "点|dian3",
+              "到|dao4",
+              "这里|zhe4 li3",
+              "上课|shang4 ke4"
             ],
-            "spoken": "wo2/nv3 er2/hen2/xi3 huan5/chang4/ge1 .",
-            "de": "Meine Tochter singt sehr gern."
+            "spoken": "hai2 zi5/men5/shang4 wu3/ba1/dian3/dao4/zhe4 li3/shang4 ke4 .",
+            "de": "Die Kinder kommen morgens um acht hierher zum Unterricht.",
+            "lit": "Kinder vormittags acht Uhr kommen hierher Unterricht haben"
           },
           "answer": 3
         },
         {
           "line": {
             "id": "h1-pt-lb3-4",
-            "zh": "现在是早上七点，我要起床了。",
+            "zh": "现在是早上六点，妈妈在叫我。",
             "words": [
               "现在|xian4 zai4",
               "是|shi4",
               "早上|zao3 shang5",
-              "七|qi1",
+              "六|liu4",
               "点|dian3",
-              "我|wo3",
-              "要|yao4",
-              "起床|qi3 chuang2",
-              "了|le5"
+              "妈妈|ma1 ma5",
+              "在|zai4",
+              "叫|jiao4",
+              "我|wo3"
             ],
-            "spoken": "xian4 zai4/shi4/zao3 shang5/qi1/dian3 , wo3/yao4/qi3 chuang2/le5 .",
-            "de": "Es ist jetzt sieben Uhr morgens, ich stehe gleich auf."
+            "spoken": "xian4 zai4/shi4/zao3 shang5/liu4/dian3 , ma1 ma5/zai4/jiao4/wo3 .",
+            "de": "Es ist sechs Uhr morgens, Mama ruft mich."
           },
           "answer": 0
         },
         {
           "line": {
             "id": "h1-pt-lb3-5",
-            "zh": "我们坐飞机去中国。",
+            "zh": "我们去中国，要坐十个小时。",
             "words": [
               "我们|wo3 men5",
-              "坐|zuo4",
-              "飞机|fei1 ji1",
               "去|qu4",
-              "中国|zhong1 guo2"
+              "中国|zhong1 guo2",
+              "要|yao4",
+              "坐|zuo4",
+              "十|shi2",
+              "个|ge4",
+              "小时|xiao3 shi2"
             ],
-            "spoken": "wo3 men5/zuo4/fei1 ji1/qu4/zhong1 guo2 .",
-            "de": "Wir fliegen nach China."
+            "spoken": "wo3 men5/qu4/zhong1 guo2 , yao4/zuo4/shi2/ge5/xiao3 shi2 .",
+            "de": "Wir reisen nach China, die Reise dauert zehn Stunden.",
+            "lit": "wir gehen China, müssen sitzen zehn Stunden"
           },
           "answer": 1
         }
