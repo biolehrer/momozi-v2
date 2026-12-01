@@ -859,6 +859,8 @@
         <!-- Rollenspiel: drei Antworten zur Wahl, Pinyin nach der Pinyin-Stufe -->
         <div class="choice" role="group" aria-labelledby="choice-head">
           <span class="choice-head" id="choice-head">Was sagst du?</span>
+          <!-- beginnt man selbst, erinnert die Szene daran, was man will (sonst steht davor die Frage des Gegenübers) -->
+          {#if choosing.id === text.lines[0].id}<p class="choice-scene">{text.scene}</p>{/if}
           {#each deck as o, k (o.key)}
             {@const bad = turn.wrong.includes(o.key)}
             <button
@@ -1415,9 +1417,16 @@
     text-transform: uppercase;
     color: var(--muted);
   }
+  .choice-scene {
+    margin: -4px 0 2px;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
   .option.say {
     min-height: 56px;
-    padding: 8px 40px 8px 14px;
+    /* rechts nur Platz für Häkchen oder Kreuz, damit kurze Sätze in eine Zeile passen */
+    padding: 8px 28px 8px 12px;
     animation: card-in 0.2s ease-out;
   }
   .option.say :global(.sentence) {

@@ -32,7 +32,37 @@
           ],
           "spoken": "qing3 wen4 , zhe4 r5/you3/shu1 dian4/ma5 ?",
           "de": "Entschuldigung, gibt es hier eine Buchhandlung?",
-          "lit": "Darf ich fragen, gibt es hier eine Buchhandlung?"
+          "lit": "Darf ich fragen, gibt es hier eine Buchhandlung?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "请问，你在书店吗？",
+                "words": [
+                  "请问|qing3 wen4",
+                  "你|ni3",
+                  "在|zai4",
+                  "书店|shu1 dian4",
+                  "吗|ma5"
+                ],
+                "spoken": "qing3 wen4 , ni3/zai4/shu1 dian4/ma5 ?",
+                "de": "Entschuldigung, sind Sie in der Buchhandlung?",
+                "why": "Damit fragst du, ob er gerade in einer Buchhandlung ist. Du willst wissen, ob es hier eine gibt."
+              },
+              {
+                "zh": "请问，这儿有医院吗？",
+                "words": [
+                  "请问|qing3 wen4",
+                  "这儿|zhe4 r5",
+                  "有|you3",
+                  "医院|yi1 yuan4",
+                  "吗|ma5"
+                ],
+                "spoken": "qing3 wen4 , zhe4 r5/you3/yi1 yuan4/ma5 ?",
+                "de": "Entschuldigung, gibt es hier ein Krankenhaus?",
+                "why": "Lena sucht eine Buchhandlung, kein Krankenhaus."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv01-02",
@@ -63,7 +93,34 @@
           ],
           "spoken": "yi1 yuan4 ? yi1 yuan4/zai4/na3 r5 ?",
           "de": "Krankenhaus? Wo ist denn das Krankenhaus?",
-          "lit": "Krankenhaus? Wo ist das Krankenhaus?"
+          "lit": "Krankenhaus? Wo ist das Krankenhaus?",
+          "choice": {
+            "also": [
+              {
+                "id": "h1-cv01-03b",
+                "zh": "哪个医院？",
+                "words": [
+                  "哪个|na3 ge5",
+                  "医院|yi1 yuan4"
+                ],
+                "spoken": "na3 ge5/yi1 yuan4 ?",
+                "de": "Welches Krankenhaus?"
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "我在医院。",
+                "words": [
+                  "我|wo3",
+                  "在|zai4",
+                  "医院|yi1 yuan4"
+                ],
+                "spoken": "wo3/zai4/yi1 yuan4 .",
+                "de": "Ich bin im Krankenhaus.",
+                "why": "Damit sagst du, wo du bist. Du willst aber wissen, wo das Krankenhaus ist."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv01-04",
@@ -94,7 +151,34 @@
           ],
           "spoken": "zai4/wo3/hou4/bian5 ? xie4 xie5/nin2 !",
           "de": "Hinter mir? Vielen Dank!",
-          "lit": "Hinter mir? Danke Ihnen!"
+          "lit": "Hinter mir? Danke Ihnen!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "在你后边？谢谢您！",
+                "words": [
+                  "在|zai4",
+                  "你|ni3",
+                  "后|hou4",
+                  "边|bian1",
+                  "谢谢|xie4 xie5",
+                  "您|nin2"
+                ],
+                "spoken": "zai4/ni3/hou4/bian5 ? xie4 xie5/nin2 !",
+                "de": "Hinter Ihnen? Vielen Dank!",
+                "why": "Er meint: hinter dir. Wiederholst du das, wird aus 你 ein 我."
+              },
+              {
+                "zh": "没关系。",
+                "words": [
+                  "没关系|mei2 guan1 xi5"
+                ],
+                "spoken": "mei2 guan1 xi5 .",
+                "de": "Macht nichts.",
+                "why": "Das sagt man, wenn sich jemand entschuldigt (对不起). Hier bedankst du dich."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv01-06",
@@ -382,7 +466,38 @@
           ],
           "spoken": "qing3 wen4 , zhe4/jian4/yi1 fu5/duo1 shao5/qian2 ?",
           "de": "Entschuldigung, was kostet das hier?",
-          "lit": "Darf ich fragen, dieses Kleidungsstück, wie viel Geld?"
+          "lit": "Darf ich fragen, dieses Kleidungsstück, wie viel Geld?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "请问，你有多少钱？",
+                "words": [
+                  "请问|qing3 wen4",
+                  "你|ni3",
+                  "有|you3",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "qing3 wen4 , ni2/you3/duo1 shao5/qian2 ?",
+                "de": "Entschuldigung, wie viel Geld haben Sie?",
+                "why": "Damit fragst du, wie viel Geld der Verkäufer hat. Du willst wissen, was das Teil kostet."
+              },
+              {
+                "zh": "请问，这件衣服在哪儿？",
+                "words": [
+                  "请问|qing3 wen4",
+                  "这|zhe4",
+                  "件|jian4",
+                  "衣服|yi1 fu5",
+                  "在|zai4",
+                  "哪儿|na3 r5"
+                ],
+                "spoken": "qing3 wen4 , zhe4/jian4/yi1 fu5/zai4/na3 r5 ?",
+                "de": "Entschuldigung, wo ist dieses Kleidungsstück?",
+                "why": "Das Teil hast du schon vor dir. Du willst wissen, was es kostet."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv03-02",
@@ -413,7 +528,43 @@
           "spoken": "tai4/gui4/le5 ! yi4/bai3/kuai4 , hao3/ma5 ?",
           "de": "Das ist zu teuer! Hundert, okay?",
           "lit": "Zu teuer! Hundert Yuan, gut?",
-          "note": "In kleinen Läden und auf Märkten wird in China oft gehandelt. In Kaufhäusern und Supermärkten gelten feste Preise."
+          "note": "In kleinen Läden und auf Märkten wird in China oft gehandelt. In Kaufhäusern und Supermärkten gelten feste Preise.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太少了！一百块，好吗？",
+                "words": [
+                  "太|tai4",
+                  "少|shao3",
+                  "了|le5",
+                  "一|yi1",
+                  "百|bai3",
+                  "块|kuai4",
+                  "好|hao3",
+                  "吗|ma5"
+                ],
+                "spoken": "tai4/shao3/le5 ! yi4/bai3/kuai4 , hao3/ma5 ?",
+                "de": "Das ist zu wenig! Hundert, okay?",
+                "why": "300 Yuan sind dir zu viel (太贵了), nicht zu wenig."
+              },
+              {
+                "zh": "太贵了！三百块，好吗？",
+                "words": [
+                  "太|tai4",
+                  "贵|gui4",
+                  "了|le5",
+                  "三|san1",
+                  "百|bai3",
+                  "块|kuai4",
+                  "好|hao3",
+                  "吗|ma5"
+                ],
+                "spoken": "tai4/gui4/le5 ! san1/bai3/kuai4 , hao3/ma5 ?",
+                "de": "Das ist zu teuer! Dreihundert, okay?",
+                "why": "300 Yuan verlangt er ja schon. Ist es dir zu teuer, bietest du weniger."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv03-04",
@@ -447,7 +598,37 @@
             "吗|ma5"
           ],
           "spoken": "yi4/bai2/wu3/shi2/kuai4 , hao3/ma5 ?",
-          "de": "Hundertfünfzig, okay?"
+          "de": "Hundertfünfzig, okay?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "一百块太贵了！",
+                "words": [
+                  "一|yi1",
+                  "百|bai3",
+                  "块|kuai4",
+                  "太|tai4",
+                  "贵|gui4",
+                  "了|le5"
+                ],
+                "spoken": "yi4/bai3/kuai4/tai4/gui4/le5 !",
+                "de": "Hundert ist zu teuer!",
+                "why": "100 Yuan hast du doch selbst geboten."
+              },
+              {
+                "zh": "好，三百块！",
+                "words": [
+                  "好|hao3",
+                  "三|san1",
+                  "百|bai3",
+                  "块|kuai4"
+                ],
+                "spoken": "hao3 , san1/bai3/kuai4 !",
+                "de": "Gut, dreihundert!",
+                "why": "Er will jetzt nur noch 200 Yuan. Mit 300 zahlst du mehr, als er verlangt."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv03-06",
@@ -533,7 +714,33 @@
           ],
           "spoken": "wo3/hui2/xue2 xiao4 .",
           "de": "Zur Uni, bitte.",
-          "lit": "Ich kehre zur Uni zurück."
+          "lit": "Ich kehre zur Uni zurück.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我在学校。",
+                "words": [
+                  "我|wo3",
+                  "在|zai4",
+                  "学校|xue2 xiao4"
+                ],
+                "spoken": "wo3/zai4/xue2 xiao4 .",
+                "de": "Ich bin in der Uni.",
+                "why": "Damit sagst du, wo du bist. Der Fahrer fragt, wohin du willst."
+              },
+              {
+                "zh": "我是学生。",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "学生|xue2 sheng1"
+                ],
+                "spoken": "wo3/shi4/xue2 sheng1 .",
+                "de": "Ich bin Studentin.",
+                "why": "Das antwortet auf eine andere Frage. Der Fahrer will wissen, wohin du fährst."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv04-03",
@@ -561,7 +768,34 @@
             "人|ren2"
           ],
           "spoken": "wo3/shi4/de2 guo2/ren2 .",
-          "de": "Ich bin Deutsche."
+          "de": "Ich bin Deutsche.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我在德国。",
+                "words": [
+                  "我|wo3",
+                  "在|zai4",
+                  "德国|de2 guo2"
+                ],
+                "spoken": "wo3/zai4/de2 guo2 .",
+                "de": "Ich bin in Deutschland.",
+                "why": "Du bist doch in Peking. 哪国人 fragt, woher du kommst."
+              },
+              {
+                "zh": "我是中国人。",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "中国|zhong1 guo2",
+                  "人|ren2"
+                ],
+                "spoken": "wo3/shi4/zhong1 guo2/ren2 .",
+                "de": "Ich bin Chinesin.",
+                "why": "Lena kommt aus Deutschland, nicht aus China."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv04-05",
@@ -600,7 +834,46 @@
             "吗|ma5"
           ],
           "spoken": "wo3/shi4/li4 na4 ! nin2/shi4/hao4 ran2/de5/ba4 ba5/ma5 ?",
-          "de": "Ich bin Lena! Sind Sie Haorans Vater?"
+          "de": "Ich bin Lena! Sind Sie Haorans Vater?",
+          "choice": {
+            "also": [
+              {
+                "id": "h1-cv04-06b",
+                "zh": "我是丽娜！您儿子叫浩然吗？",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "丽娜|li4 na4",
+                  "您|nin2",
+                  "儿子|er2 zi5",
+                  "叫|jiao4",
+                  "浩然|hao4 ran2",
+                  "吗|ma5"
+                ],
+                "spoken": "wo3/shi4/li4 na4 ! nin2/er2 zi5/jiao4/hao4 ran2/ma5 ?",
+                "de": "Ich bin Lena! Heißt Ihr Sohn Haoran?"
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "我是丽娜！您是浩然的儿子吗？",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "丽娜|li4 na4",
+                  "您|nin2",
+                  "是|shi4",
+                  "浩然|hao4 ran2",
+                  "的|de5",
+                  "儿子|er2 zi5",
+                  "吗|ma5"
+                ],
+                "spoken": "wo3/shi4/li4 na4 ! nin2/shi4/hao4 ran2/de5/er2 zi5/ma5 ?",
+                "de": "Ich bin Lena! Sind Sie Haorans Sohn?",
+                "why": "浩然的儿子 heißt „Haorans Sohn“. Der Fahrer spricht aber von seinem eigenen Sohn."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv04-07",
