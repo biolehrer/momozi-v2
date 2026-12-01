@@ -3,11 +3,11 @@
 // Dazu das Sprungziel: die Einheit, zu der man zuletzt vorgesprungen ist (lib/placement.ts), und beim Abschlusstest
 // (lib/exam.ts) der angefangene Versuch und der Lesetext des letzten Versuchs, alles im Speicher „meta“.
 // Prototyp: Der Lernstand darf bei größeren Umbauten verloren gehen.
-import type { PathLesson, PathNodeEntry } from './content'
+import { partCount, type PathLesson, type PathNodeEntry } from './content'
 import { db, getMeta, plain } from './db'
 import type { ExamState } from './exam'
 import { isDue, rememberResult, type ItemId, type MemoryItem } from './memory'
-import { finishPart, REVIEW_XP, type PartResult } from './progress'
+import { finishPart, partsDone, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
 import type { Activity, LessonProgress } from './types'
 import { INTRO_META, SESSION_META } from './zeichen/types'
@@ -45,6 +45,11 @@ export function doneLessons(): Set<string> {
   const done = new Set<string>()
   for (const l of lessons.values()) if (l.doneAt !== undefined) done.add(l.lessonId)
   return done
+}
+
+/** geschaffte Teile einer Lektion (eine abgeschlossene zählt ganz), etwa für lib/grammar.ts */
+export function partsDoneOf(lesson: PathLesson): number {
+  return partsDone(lessons.get(lesson.id), partCount(lesson))
 }
 
 export function dueCount(now = Date.now()): number {

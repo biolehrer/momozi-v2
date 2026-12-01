@@ -6,6 +6,8 @@
 // Bilden (bauen, Lücken) am Stück, auch nicht in der Einführung (Rückmeldung vom 29.11.2026 abends: nach einer
 // Grammatikkarte kamen bis zu fünf Sätze zum Bauen hintereinander). Sprechübungen kommen erst nach der Planung dazu
 // (src/lib/lesson/speak.ts) und zählen hier nicht.
+// Ebenso jede Runde zu einer Grammatikregel unter „Üben“ → Grammatik (planForGrammar), und zwar mit dem wenigsten, was
+// man dann gelernt haben kann: gleich nachdem der Teil mit der Regel geschafft ist.
 // Der Abschlusstest einer Stufe stellt seine Aufgaben selbst zusammen (src/lib/exam.ts, planForExam): Er muss bei jedem
 // Startwert alle Aufgaben bekommen, die EXAM_SLOTS verlangt (mit Aufnahmen; ohne startet ihn die App nicht).
 // Die Daten lädt die App in src/lib/course.svelte.ts; courseIndex baut denselben Stand aus den Dateien nach.
@@ -24,9 +26,10 @@ import {
   type SentenceFile,
 } from '../../src/lib/content.ts'
 import { EXAM_SLOTS, type ExamSlot, type ExamTask } from '../../src/lib/exam.ts'
+import { learnedContent, ruleSources } from '../../src/lib/grammar.ts'
 import type { Exercise } from '../../src/lib/lesson/exercises.ts'
 import { canBuild, MAX_PRODUCE_RUN, secondsOf } from '../../src/lib/lesson/plan.ts'
-import { planForExam, planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
+import { planForExam, planForGrammar, planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
 import type { Problems } from './rules.ts'
 
@@ -142,6 +145,20 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
   const steps = pathSteps(c.path, nodes)
   for (const node of nodes.filter((n) => n.kind === 'training'))
     check(node.id, (audio, seed) => planForTraining(c, trainingLessons(steps, node), audio, seed))
+  // Grammatik üben: gleich nach dem Teil mit der Regel (alles davor geschafft, von ihrer Lektion bis zu diesem Teil)
+  let rules = 0
+  for (const [id, src] of ruleSources(c.path)) {
+    if (!c.grammar.has(id)) continue
+    rules++
+    const learned = learnedContent(c.path, (l) => (l.index < src.lesson.index ? Infinity : l === src.lesson ? src.part + 1 : 0))
+    let empty = false
+    check(`Grammatik üben ${id}`, (audio, seed) => {
+      const plan = planForGrammar(c, id, learned, audio, seed)
+      empty ||= !plan.length
+      return plan
+    })
+    if (empty) problems.push(`Grammatik üben ${id}: keine Sätze zum Üben, sobald man die Regel hatte`)
+  }
   const examLevels = [...new Set(c.path.filter((l) => l.kind === 'test').map((l) => l.level))]
   for (const level of examLevels) {
     for (let seed = 1; seed <= PLAN_SEEDS; seed++) {
@@ -153,5 +170,6 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     }
   }
   const exams = examLevels.length ? `, dazu ${examLevels.length === 1 ? 'ein Abschlusstest' : `${examLevels.length} Abschlusstests`}` : ''
-  return { summary: `${rounds} Runden mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen${exams}`, problems }
+  const grammar = rules ? ` (davon ${rules} zu Grammatikregeln unter „Üben“)` : ''
+  return { summary: `${rounds} Runden${grammar} mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen${exams}`, problems }
 }

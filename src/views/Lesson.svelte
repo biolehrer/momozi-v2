@@ -1,9 +1,11 @@
 <script lang="ts">
   // Ein Teil einer Lektion (#/lektion?id=…), ein Training (#/lektion?id=h1-tr01: gemischte, etwas längere Runde zu den
   // Lektionen davor), das Training einer ganzen Einheit (#/lektion?einheit=…, empfohlen nach einem nicht bestandenen
-  // Abschlusstest; zählt wie eine Wiederholung), die freie Wiederholung (#/wiederholen) oder der Einstufungstest vor
-  // einem Sprung im Pfad (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine
-  // Sprechübungen, am Ende die Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
+  // Abschlusstest; zählt wie eine Wiederholung), die freie Wiederholung (#/wiederholen), eine Runde zu einer
+  // Grammatikregel (#/grammatik/ueben?id=…, unter „Üben“ → Grammatik: ihre Sätze aus Bausteinen bauen, lib/grammar.ts;
+  // zählt wie eine Wiederholung, ohne Sprechübungen) oder der Einstufungstest vor einem Sprung im Pfad
+  // (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine Sprechübungen, am Ende die
+  // Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
   // Dran ist der nächste offene Teil der Lektion (oder der aus teil=…, ab 1, wenn er schon offen ist); ist die Lektion
   // mit allen Teilen geschafft, eine gemischte Runde aus der ganzen Lektion.
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
@@ -37,7 +39,8 @@
   import { autoplayOn, hearing } from '../lib/hearing.svelte'
   import { shownExercise, type Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
-  import { planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
+  import { learnedContent, learnedUpTo, ruleSources } from '../lib/grammar'
+  import { planForGrammar, planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
   import { lessonHints, type MomoHintId } from '../lib/momo/hints'
   import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
@@ -45,7 +48,7 @@
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
   import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
-  import { doneLessons, finishLesson, finishNode, finishPlacement, finishReview, jumpTo, progress } from '../lib/progress.svelte'
+  import { doneLessons, finishLesson, finishNode, finishPlacement, finishReview, jumpTo, partsDoneOf, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom } from '../lib/rng'
   import { pauseSpeaking, speakingNow } from '../lib/speak.svelte'
   import { back, go, route } from '../lib/router.svelte'
@@ -56,12 +59,13 @@
   const data = course.data!
   const isReview = route.path === '/wiederholen'
   const isPlacement = route.path === '/einstufung'
-  const lessonId = isPlacement ? '' : (route.query.get('id') ?? '')
-  const index = isReview || isPlacement ? -1 : data.path.findIndex((l) => l.id === lessonId)
+  const isGrammar = route.path === '/grammatik/ueben'
+  const lessonId = isPlacement || isGrammar ? '' : (route.query.get('id') ?? '')
+  const index = isReview || isPlacement || isGrammar ? -1 : data.path.findIndex((l) => l.id === lessonId)
   const lesson = index >= 0 ? data.path[index] : undefined
   const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
   /** Training einer ganzen Einheit: ihre neuen Lektionen */
-  const unitLessons = isReview || isPlacement || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
+  const unitLessons = isReview || isPlacement || isGrammar || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
   const unitTraining = unitLessons.length ? { number: unitLessons[0].unitNumber, title: unitLessons[0].unitTitle } : undefined
   /** Lektionen, die das Training übt */
   const trained = training ? trainingLessons(data.steps, training) : unitLessons
@@ -71,8 +75,13 @@
   const skipped = goal ? placementUnits(goal.id) : []
   /** Einstufungstest: aus welcher Einheit jedes abgefragte Wort und jeder Satz stammt */
   let unitOf = new Map<string, string>()
+  /** Runde zu einer Grammatikregel: die Regel, wo sie im Pfad erklärt wird, die wievielte Runde in Folge */
+  const ruleId = isGrammar ? (route.query.get('id') ?? '') : ''
+  const rule = isGrammar ? data.grammar.get(ruleId) : undefined
+  const ruleSrc = rule ? ruleSources(data.path).get(ruleId) : undefined
+  const ruleRound = Math.max(1, Number(route.query.get('runde')) || 1)
   /** in der Farbe ihrer Einheit (freie Wiederholung: Grundfarbe) */
-  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number ?? unitTraining?.number
+  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number ?? unitTraining?.number ?? ruleSrc?.lesson.unitNumber
   const tint = unit ? `tint ${unitHue(unit)}` : undefined
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
@@ -102,6 +111,7 @@
     parts?: { done: number; total: number }
     unit?: UnitDone
     next?: { label: string; go: () => void }
+    extra?: { label: string; go: () => void }
   } | null>(null)
   /** Ende des Einstufungstests: Ergebnis und Wahl, wohin es geht */
   let placed = $state.raw<{ result: PlacementResult; xp: number } | null>(null)
@@ -114,6 +124,15 @@
   /** Stelle der nächsten offenen Lektion im Pfad (nach einem Sprung: ab der Einheit, zu der man gesprungen ist) */
   function reached(): number {
     return nextLesson(data.path, doneLessons(), Math.max(0, unitStart(data.path, progress.jump)))
+  }
+
+  /**
+   * Runde zu einer Grammatikregel: was man im Lernpfad schon hatte; im Testmodus („Alle Lektionen freischalten“) dazu
+   * alles bis zur Lektion der Regel, damit sich jede Regel üben lässt
+   */
+  function ruleLearned() {
+    const learned = learnedContent(data.path, partsDoneOf)
+    return app.settings.unlockAll && ruleSrc ? learnedUpTo(data.path, ruleSrc.lesson.index, learned) : learned
   }
 
   /** Was ein Sprung zur Einheit `target` vom nächsten Schritt im Pfad aus überspringt */
@@ -146,10 +165,13 @@
         ? planForTraining(data, trained, check, seed)
         : isReview
           ? planForReview(data, reached(), items, Date.now(), check, seed)
-          : (placement?.plan ?? [])
-    // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest
+          : isGrammar
+            ? planForGrammar(data, ruleId, ruleLearned(), check, seed)
+            : (placement?.plan ?? [])
+    // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest und nicht
+    // beim gezielten Üben einer Grammatikregel
     const plan =
-      speakingNow() && !isPlacement ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
+      speakingNow() && !isPlacement && !isGrammar ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
     // Einstufungstest: Fehler kommen nicht noch einmal, gewertet wird ohnehin nur der erste Versuch
     session = isPlacement ? startSession(plan, 0) : startSession(plan)
     show(currentEntry(session))
@@ -300,6 +322,20 @@
       } else if (isPlacement) {
         const res = await finishPlacement(r)
         placed = { result: placementResult(r.first, unitOf, skipped), xp: res.xp }
+      } else if (isGrammar) {
+        const res = await finishReview(r)
+        finished = {
+          title: rule && insertKind(rule.title).label === 'Kultur' ? 'Gut geübt!' : 'Regel geübt!',
+          xp: res.xp,
+          correct: r.correct,
+          answered: r.answered,
+          streakStarted: !before,
+          // jede Runde eine andere Auswahl und Reihenfolge; die Adresse ändert sich, damit die Seite neu beginnt
+          extra: {
+            label: 'Noch eine Runde',
+            go: () => go(`/grammatik/ueben?id=${encodeURIComponent(ruleId)}&runde=${ruleRound + 1}`, { replace: true }),
+          },
+        }
       } else if (unitTraining) {
         const res = await finishReview(r)
         finished = { title: 'Training geschafft!', xp: res.xp, correct: r.correct, answered: r.answered, streakStarted: !before }
@@ -369,7 +405,9 @@
         ? `Training: Einheit ${unitTraining.number} · ${unitTraining.title}`
         : isPlacement
           ? 'Einstufungstest'
-          : 'Wiederholen'
+          : isGrammar
+            ? `${rule ? insertKind(rule.title).label : 'Grammatik'} üben${rule ? `: ${insertKind(rule.title).title}` : ''}`
+            : 'Wiederholen'
 
   /**
    * Momo erklärt Neues, wenn es zum ersten Mal drankommt (lib/momo/hints.ts): die erste Grammatikkarte, Lena, die erste
@@ -410,7 +448,15 @@
   <div class="top">
     <button
       class="icon-btn"
-      aria-label={training || unitTraining ? 'Training schließen' : isReview ? 'Wiederholung schließen' : isPlacement ? 'Einstufungstest schließen' : 'Lektion schließen'}
+      aria-label={training || unitTraining
+        ? 'Training schließen'
+        : isReview
+          ? 'Wiederholung schließen'
+          : isPlacement
+            ? 'Einstufungstest schließen'
+            : isGrammar
+              ? 'Übung schließen'
+              : 'Lektion schließen'}
       onclick={close}><Icon name="close" /></button
     >
     {#if finished || placed}
@@ -450,13 +496,18 @@
         <p>Diese Einheit gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
-    {:else if !lesson && !training && !unitTraining && !isReview && !isPlacement}
+    {:else if isGrammar && !ruleSrc}
+      <div class="empty">
+        <p>Diese Regel gibt es nicht (mehr).</p>
+        <button class="btn primary" onclick={leave}>Zurück</button>
+      </div>
+    {:else if !lesson && !training && !unitTraining && !isReview && !isPlacement && !isGrammar}
       <div class="empty">
         <p>Diese Lektion gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if !session}
-      <p class="muted center loading">{training || unitTraining ? 'Training' : isPlacement ? 'Einstufungstest' : 'Lektion'} wird vorbereitet …</p>
+      <p class="muted center loading">{training || unitTraining ? 'Training' : isPlacement ? 'Einstufungstest' : isGrammar ? 'Übung' : 'Lektion'} wird vorbereitet …</p>
     {:else if !shown || !current}
       <div class="empty">
         <p>
@@ -466,9 +517,11 @@
               ? 'Hier gibt es nichts abzufragen: Bis dahin ist keine Lektion mehr offen.'
               : training || unitTraining
               ? 'Für dieses Training gibt es noch keine Übungen.'
-              : 'Diese Lektion hat noch keine Übungen.'}
+              : isGrammar
+                ? 'Zu dieser Regel gibt es noch keine Sätze zum Üben. Sie kommen mit ihrer Lektion im Lernpfad.'
+                : 'Diese Lektion hat noch keine Übungen.'}
         </p>
-        <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
+        <button class="btn primary" onclick={leave}>{isGrammar ? 'Zurück' : 'Zum Lernpfad'}</button>
       </div>
     {:else}
       {#key `${step}:${swap}`}
@@ -551,7 +604,15 @@
 
 {#if confirmExit}
   <Popup
-    title={training || unitTraining ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : isPlacement ? 'Test abbrechen?' : 'Lektion verlassen?'}
+    title={training || unitTraining
+      ? 'Training verlassen?'
+      : isReview
+        ? 'Wiederholung verlassen?'
+        : isPlacement
+          ? 'Test abbrechen?'
+          : isGrammar
+            ? 'Übung verlassen?'
+            : 'Lektion verlassen?'}
     onclose={() => (confirmExit = false)}
   >
     <p>
