@@ -74,7 +74,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="done">
+<div class="done done-screen">
   <div class="seal-row" aria-hidden="true">
     {#if unit}
       <span class="confetti">
@@ -84,7 +84,7 @@
     <div class="seal" class:unit-seal={!!unit}>
       {#if unit && isIconName(unit.icon)}<Icon name={unit.icon} size={62} stroke={2} />{:else}<span lang="zh-Hans">好</span>{/if}
     </div>
-    <span class="momo-hop"><Momo pose="freut" size={76} /></span>
+    <span class="momo-hop"><Momo pose="freut" /></span>
   </div>
   {#if unit}
     <h1 class="rise" style="--d: 0.25s">Einheit {unit.number} geschafft!</h1>
@@ -133,17 +133,28 @@
 </div>
 
 <style>
+  /* passt ohne Scrollen auf den Bildschirm, auch am Handy im Browser mit seinen Leisten: Abstände, Siegel und XP werden
+     auf niedrigen Bildschirmen kleiner (dvh: die sichtbare Höhe); die Seiten darum lassen unten nur Platz für die Knöpfe
+     (.done-screen in Lesson, Story, zeichen/Practice) */
   .done {
+    --gap: clamp(6px, 2.4dvh - 6px, 14px);
+    --seal-size: clamp(72px, 18dvh - 30px, 116px);
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 14px;
-    padding-top: 6vh;
+    gap: var(--gap);
+    padding-top: clamp(4px, 10dvh - 46px, 48px);
+  }
+  .done p {
+    margin: 0;
+  }
+  .done h1 {
+    font-size: clamp(1.35rem, 3.6dvh, 1.6rem);
   }
   .seal {
-    width: 116px;
-    height: 116px;
+    width: var(--seal-size);
+    height: var(--seal-size);
     border-radius: 22px;
     background: var(--seal);
     color: var(--seal-ink);
@@ -156,14 +167,18 @@
     transform: rotate(-4deg);
     animation: stamp 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
   }
+  /* unten etwas Platz, damit Momos Füße nicht in die Überschrift ragen */
   .seal-row {
     position: relative;
+    margin-bottom: max(0px, var(--seal-size) * 0.14 - var(--gap) + 2px);
   }
-  /* Momo sitzt rechts unten am Siegel und hüpft nach dem Stempeln herein */
+  /* Momo sitzt rechts unten am Siegel und hüpft nach dem Stempeln herein; wächst und schrumpft mit dem Siegel */
   .momo-hop {
     position: absolute;
-    left: calc(100% - 20px);
-    bottom: -16px;
+    left: calc(100% - var(--seal-size) * 0.17);
+    bottom: calc(var(--seal-size) * -0.14);
+    width: calc(var(--seal-size) * 0.66);
+    height: calc(var(--seal-size) * 0.66);
     transform-origin: 50% 100%;
     animation: hop 0.75s 0.4s cubic-bezier(0.3, 0.7, 0.4, 1) both;
   }
@@ -176,7 +191,7 @@
       0 10px 30px color-mix(in srgb, var(--u, var(--seal)) 35%, transparent);
   }
   .unit-title {
-    margin: -8px 0 0;
+    margin: calc(2px - var(--gap)) 0 0;
     font-size: 1.1rem;
     font-weight: 600;
     color: var(--muted);
@@ -227,7 +242,7 @@
   }
   .seal span {
     font-family: var(--font-zh);
-    font-size: 76px;
+    font-size: calc(var(--seal-size) * 0.66);
     line-height: 1;
   }
   .parts {
@@ -243,15 +258,23 @@
   .parts span.on {
     background: var(--accent);
   }
-  /* dicht unter der Trefferquote (deren Absatz hat unten 1em Rand) */
+  /* dicht unter der Trefferquote */
   .note {
-    margin: -24px 0 0;
+    margin-top: calc(4px - var(--gap));
   }
   .extra {
     min-height: 44px;
   }
+  /* sehr niedrige Bildschirme (kleines iPhone im Browser) */
+  @media (max-height: 600px) {
+    .extra {
+      min-height: 36px;
+      padding-block: 6px;
+    }
+  }
   .xp {
-    font-size: 2.2rem;
+    font-size: clamp(1.8rem, 4.4dvh, 2.2rem);
+    line-height: 1.15;
     font-weight: 800;
     color: var(--accent);
     font-variant-numeric: tabular-nums;
@@ -260,7 +283,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    padding: 10px 16px;
+    padding: clamp(7px, 1.4dvh, 10px) 16px;
     border-radius: 999px;
     background: var(--surface);
     border: 1px solid var(--line);
@@ -278,7 +301,7 @@
     display: flex;
     flex-direction: column;
     gap: 6px;
-    padding: 14px 16px;
+    padding: clamp(9px, 2dvh - 2px, 14px) 16px;
     border-radius: var(--radius);
     background: var(--surface);
     border: 1px solid var(--line);

@@ -809,6 +809,10 @@
     margin: 0 auto;
     padding: 8px 20px calc(48px + var(--safe-bottom));
   }
+  /* Abschluss (components/lesson/Done.svelte): unten Platz für seine Knöpfe, aber nicht mehr, damit er ohne Scrollen passt */
+  .body:has(> :global(.done-screen)) {
+    padding-bottom: calc(84px + var(--safe-bottom));
+  }
   /* Platz für den Knopf unten, damit er nichts verdeckt */
   .body.docked {
     padding-bottom: calc(112px + var(--safe-bottom));

@@ -21,9 +21,12 @@ describe('Klänge für richtig und falsch', () => {
     expect(cueLength(CUE_NOTES.bad)).toBeLessThanOrEqual(CUE_MAX)
   })
 
-  it('sind am Handy gut zu hören, ohne zu übersteuern', () => {
+  it('sind am Handy zu hören, aber leiser als die Aussprache, ohne zu übersteuern', () => {
     for (const notes of [CUE_NOTES.good, CUE_NOTES.bad]) {
-      expect(Math.max(...notes.map((n) => n.gain))).toBeGreaterThanOrEqual(0.25)
+      // 0,09–0,12 waren kaum zu hören, 0,3–0,4 etwa so laut wie die Stimme und zu laut
+      const loudest = Math.max(...notes.map((n) => n.gain))
+      expect(loudest).toBeGreaterThanOrEqual(0.17)
+      expect(loudest).toBeLessThanOrEqual(0.28)
       expect(cueHeadroom(notes)).toBeLessThanOrEqual(0.9)
     }
   })

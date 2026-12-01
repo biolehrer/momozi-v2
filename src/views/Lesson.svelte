@@ -612,6 +612,10 @@
     margin: 0 auto;
     padding: 4px 20px calc(130px + var(--safe-bottom));
   }
+  /* Abschluss (components/lesson/Done.svelte): unten nur Platz für die Knöpfe, damit er ohne Scrollen passt */
+  .body:has(> :global(.done-screen)) {
+    padding-bottom: calc(84px + var(--safe-bottom));
+  }
   .body:has(> .card-in) {
     display: flex;
     flex-direction: column;
