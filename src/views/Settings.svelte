@@ -35,14 +35,14 @@
     await saveSettings()
   }
 
-  /** Stimme der Wörter (lib/audio-voice.ts): nur wählbar, wenn die Audiodatenbank eine Männerstimme anbietet */
+  /** Stimme der Aussprache (lib/audio-voice.ts): nur wählbar, wenn die Audiodatenbank eine Männerstimme anbietet */
   const voices: { id: WordVoice; label: string }[] = [
     { id: 'f', label: 'Frau' },
     { id: 'm', label: 'Mann' },
   ]
   const voiceChoice = $derived(audio.ready && offersVoice('m'))
 
-  /** Stimme wählen und gleich ein Wort darin hören, wenn die Aussprache von selbst spielt */
+  /** Stimme wählen und gleich die Hörprobe darin hören, wenn die Aussprache von selbst spielt */
   async function chooseVoice(v: WordVoice) {
     if (app.settings.voice === v) return
     await setVoice(v)
@@ -119,15 +119,16 @@
   </label>
   {#if voiceChoice}
     <div class="card stack" style="margin-top: 12px">
-      <span id="voice-title">Stimme der Wörter</span>
+      <span id="voice-title">Stimme</span>
       <div class="segmented" role="group" aria-labelledby="voice-title">
         {#each voices as v (v.id)}
           <button aria-pressed={app.settings.voice === v.id} onclick={() => chooseVoice(v.id)}>{v.label}</button>
         {/each}
       </div>
       <span class="muted small"
-        >Gilt für einzelne Wörter. Sätze, Gespräche und die Silbentabelle behalten ihre Stimmen. Wörter, die es noch nicht in der
-        Männerstimme gibt, spricht die Frauenstimme. In Lektionen auch über das Zahnrad umstellbar.</span
+        >Gilt für Wörter, Sätze und die Silbentabelle. In Gesprächen und Podcasts behalten die Rollen ihre Stimmen, die
+        Aufgaben danach kommen in der gewählten. Was es noch nicht in der Männerstimme gibt, spricht die Frauenstimme. In
+        Lektionen auch über das Zahnrad umstellbar.</span
       >
     </div>
   {/if}

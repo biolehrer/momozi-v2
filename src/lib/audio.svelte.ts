@@ -14,13 +14,27 @@
 // den Wort-Aufnahmen zusammen. Beides ist in der Oberfläche als vorläufig gekennzeichnet und fällt weg, sobald die
 // Datenbank die Wörter und Sätze enthält.
 //
-// Stimme der Wörter: Bietet die Datenbank eine Variante an (`variants`, bisher die Männerstimme „m“), spielt die App
-// einzelne Wörter in der gewählten Stimme (Einstellung `voice`, lib/audio-voice.ts). Den Index der Variante lädt sie nur,
-// wenn sie gewählt ist; fehlt ein Wort darin, spricht die Hauptstimme. Sätze, Gespräche und die Silbentabelle bleiben
-// bei ihren Stimmen.
+// Stimme: Bietet die Datenbank eine Variante an (`variants`, bisher die Männerstimme „m“), spielt die App Wörter und,
+// sobald die Variante sie abdeckt, Lernsätze und die Silbentabelle in der gewählten Stimme (Einstellung `voice`,
+// lib/audio-voice.ts). Den Index der Variante lädt sie nur, wenn sie gewählt ist; was darin fehlt, spricht die
+// Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten die Stimmen ihrer Rollen.
 import type { CueNote } from './cue-notes'
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
-import { pickWordEntry, pruneStamp, sampleOf, variantCurrent, wordVariant, type VariantIndex, type VoiceSample, type VoiceVariant, type WordVoice } from './audio-voice'
+import {
+  composeInVariant,
+  covers,
+  pickEntry,
+  pickSentenceEntry,
+  pruneStamp,
+  sampleOf,
+  variantCurrent,
+  wordVariant,
+  type VariantArea,
+  type VariantIndex,
+  type VoiceSample,
+  type VoiceVariant,
+  type WordVoice,
+} from './audio-voice'
 import type { Sentence } from './content'
 import { syllableFilesFromWords } from './pinyin-course'
 import { plainSyllableKey, type SyllableQuality } from './pinyin-table'
@@ -75,7 +89,7 @@ export interface AudioIndex {
    * erkannt wurde.
    */
   syllables?: Record<string, SyllableAudio>
-  /** weitere Stimmen für einzelne Wörter mit eigenem Index, etwa „m“ (Männerstimme; lib/audio-voice.ts) */
+  /** weitere Stimmen mit eigenem Index, etwa „m“ (Männerstimme; lib/audio-voice.ts) */
   variants?: Record<string, VoiceVariant>
   /** Hörprobe der Hauptstimme: ein kurzer Satz beim Umschalten der Stimme (lib/audio-voice.ts) */
   sample?: VoiceSample
@@ -116,9 +130,14 @@ export const audio = $state({
 // große, unveränderliche Daten bewusst außerhalb von $state (keine tiefen Proxys)
 let index: AudioIndex | null = null
 let provisional: ProvisionalIndex | null = null
-/** gewählte Stimme der Wörter (Einstellung `voice`) und der dazu geladene Index der Variante */
+/** gewählte Stimme (Einstellung `voice`) und der dazu geladene Index der Variante mit dem `scope`, der zu ihm gehört */
 let wordVoice: WordVoice = 'f'
-let variant: { file: string; version: string; idx: VariantIndex } | null = null
+let variant: { file: string; version: string; scope?: string; idx: VariantIndex } | null = null
+
+/** Index der gewählten Variante, wenn sie den Bereich abdeckt; mit der Hauptstimme nie */
+function variantFor(area: VariantArea): VariantIndex | undefined {
+  return wordVoice !== 'f' && variant && covers(variant.scope, area) ? variant.idx : undefined
+}
 
 export function audioIndex(): AudioIndex | null {
   void audio.stamp
@@ -272,7 +291,7 @@ function refreshVariant(): Promise<void> {
     const idx = await fetchJson<VariantIndex>(`${AUDIO_BASE}${want.index}`, { cache: 'no-cache' })
     // inzwischen eine andere Stimme gewählt: nicht übernehmen
     if (!idx?.words || wordVariant(index?.variants, wordVoice)?.index !== want.index) return
-    variant = { file: want.index, version: want.version, idx }
+    variant = { file: want.index, version: want.version, scope: want.scope, idx }
     audio.stamp++
   })().finally(() => {
     if (variantJob?.run === run) variantJob = null
@@ -282,8 +301,8 @@ function refreshVariant(): Promise<void> {
 }
 
 /**
- * Stimme der Wörter wählen (beim Start aus den Einstellungen, danach aus Optionen und Zahnrad). Gilt sofort; für eine
- * Variante endet das Versprechen, sobald ihr Index geladen ist (oder das Laden fehlschlug).
+ * Stimme der Aussprache wählen (beim Start aus den Einstellungen, danach aus Optionen und Zahnrad). Gilt sofort; für
+ * eine Variante endet das Versprechen, sobald ihr Index geladen ist (oder das Laden fehlschlug).
  */
 export async function setWordVoice(voice: WordVoice): Promise<void> {
   if (voice !== wordVoice) {
@@ -321,8 +340,8 @@ const PRUNED_KEY = 'm2-audio-pruned'
 
 /**
  * Einmal je neuem Stand der Datenbank (und der gewählten Variante): gespeicherte Aufnahmen entfernen, die der Index
- * nicht mehr nennt. Ist eine Variante gewählt, zählen ihre Wörter mit, und aufgeräumt wird erst, wenn ihr Index geladen
- * ist; sonst gingen ihre gespeicherten Aufnahmen verloren. Zurück bei der Hauptstimme fallen gespeicherte Aufnahmen der
+ * nicht mehr nennt. Ist eine Variante gewählt, zählen ihre Aufnahmen mit, und aufgeräumt wird erst, wenn ihr Index
+ * geladen ist; sonst gingen ihre gespeicherten Aufnahmen verloren. Zurück bei der Hauptstimme fallen gespeicherte Aufnahmen der
  * Variante spätestens beim nächsten neuen Stand weg, meist schon beim nächsten Start (wenn zuletzt mit ihr aufgeräumt
  * wurde, siehe pruneStamp).
  */
@@ -344,6 +363,8 @@ async function pruneAudioCache(idx: AudioIndex) {
       ...Object.values(idx.sentences ?? {}),
       ...Object.values(idx.syllables ?? {}),
       ...Object.values(kept?.idx.words ?? {}),
+      ...Object.values(kept?.idx.sentences ?? {}),
+      ...Object.values(kept?.idx.syllables ?? {}),
       ...[idx.sample, kept?.idx.sample].filter((s): s is VoiceSample => !!s?.f),
     ]
     const current = new Set(files.map((e) => new URL(e.f, base).href))
@@ -358,8 +379,7 @@ async function pruneAudioCache(idx: AudioIndex) {
 
 /** Eintrag eines Wortes in der gewählten Stimme; `main`: immer die Hauptstimme (für zusammengesetzte Sätze) */
 function wordEntry(key: string, main = false): AudioEntry | undefined {
-  const words = !main && wordVoice !== 'f' ? variant?.idx.words : undefined
-  return pickWordEntry(key, index?.words, words)
+  return pickEntry(key, index?.words, main ? undefined : variantFor('words')?.words)
 }
 
 /**
@@ -386,14 +406,21 @@ export function isProvisionalWord(key: string): boolean {
 /** Einsilber je Silbe mit Ton, je Stand des Index einmal gebaut (Ersatz für fehlende Einträge in `syllables`) */
 const singleSyllables = new WeakMap<AudioIndex, Map<string, string>>()
 
+/** Eintrag einer Silbe in `syllables`: in der gewählten Stimme, sobald ihre Variante die Silbentabelle abdeckt */
+function syllableEntry(key: string): SyllableAudio | undefined {
+  return pickEntry(key, index?.syllables, variantFor('syllables')?.syllables)
+}
+
 /**
- * Adresse der Aufnahme einer Silbe mit Ton („ba1“, „lv4“; Pinyin üben): eigener Abschnitt `syllables` der Datenbank,
- * sonst ein Einsilber aus ihren Wörtern. Nur die eigene Datenbank, damit alle Silben mit derselben Stimme klingen.
+ * Adresse der Aufnahme einer Silbe mit Ton („ba1“, „lv4“; Pinyin üben): eigener Abschnitt `syllables` der Datenbank
+ * (in der gewählten Stimme, sobald ihre Variante ihn hat), sonst ein Einsilber aus den Wörtern der Hauptstimme. Nur die
+ * eigene Datenbank, damit alle Silben mit derselben Stimme klingen; aus Einsilbern einer Variante baut die App darum
+ * keine Silben, sonst klänge die Tabelle halb in der einen, halb in der anderen Stimme.
  */
 export function syllableAudioUrl(key: string): string | undefined {
   void audio.stamp
   if (!index) return undefined
-  const e = index.syllables?.[key]
+  const e = syllableEntry(key)
   if (e) return `${AUDIO_BASE}${e.f}`
   let words = singleSyllables.get(index)
   if (!words) singleSyllables.set(index, (words = syllableFilesFromWords(index.words)))
@@ -410,7 +437,7 @@ export const hasSyllableAudio = (key: string) => !!syllableAudioUrl(key)
 export function syllableQuality(key: string): SyllableQuality | undefined {
   void audio.stamp
   if (!index) return undefined
-  const e = index.syllables?.[key]
+  const e = syllableEntry(key)
   if (e) return e.w ? 'wort' : e.q === 'ton' ? 'ton' : e.q === 'nur_tonmass' ? 'tonmass' : 'silbe'
   return hasSyllableAudio(key) ? 'wort' : undefined
 }
@@ -418,30 +445,47 @@ export function syllableQuality(key: string): SyllableQuality | undefined {
 /** die eine Aufnahme, die die Silbentabelle für eine Silbe ohne Ton spielt („ma“ → meist „ma1“) */
 export const plainSyllable = (syllable: string) => plainSyllableKey(syllable, syllableQuality)
 
+/**
+ * Satz oder Zeile eines Texts, wie die Abfragen hier sie brauchen. `who`: Zeile mit Sprecher (Gespräch, Podcast); sie
+ * behält die Stimme ihrer Rolle, auch wenn eine andere Stimme gewählt ist.
+ */
+export type SentenceRef = Pick<Sentence, 'id' | 'spoken'> & { who?: string }
+type SentenceWithWords = SentenceRef & Pick<Sentence, 'words'>
+
 /** eigene Satzaufnahme, solange sie zum aktuellen Satz passt */
-export function sentenceAudioUrl(s: Pick<Sentence, 'id' | 'spoken'>): string | undefined {
+export function sentenceAudioUrl(s: SentenceRef): string | undefined {
   const f = sentenceFile(s)
   return f ? `${AUDIO_BASE}${f.f}` : undefined
 }
 
-function sentenceFile(s: Pick<Sentence, 'id' | 'spoken'>): SentenceAudio | undefined {
+/** Aufnahme des Satzes in der gewählten Stimme, sobald ihre Variante Sätze abdeckt, sonst in der Hauptstimme */
+function sentenceFile(s: SentenceRef): SentenceAudio | undefined {
   void audio.stamp
-  const e = index?.sentences?.[s.id]
-  return e && e.p === s.spoken ? e : undefined
+  return pickSentenceEntry(s, index?.sentences, variantFor('sentences')?.sentences)
+}
+
+/**
+ * Wörter eines Satzes ohne eigene Aufnahme in der Hauptstimme zusammensetzen? Nein nur, wenn die gewählte Stimme alle
+ * hat (composeInVariant, lib/audio-voice.ts).
+ */
+function composeMain(s: SentenceWithWords): boolean {
+  return !composeInVariant(s, variantFor('words')?.words)
 }
 
 /** Lässt sich der Satz vorspielen? Eigene Aufnahme oder alle Wörter einzeln */
-export function canPlaySentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>): boolean {
-  return !!sentenceFile(s) || s.words.every(hasWordAudio)
+export function canPlaySentence(s: SentenceWithWords): boolean {
+  if (sentenceFile(s)) return true
+  const main = composeMain(s)
+  return s.words.every((k) => !!wordAudioUrl(k, main))
 }
 
 /** Satz wird vorläufig aus Wort-Aufnahmen zusammengesetzt */
-export function isProvisionalSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>): boolean {
+export function isProvisionalSentence(s: SentenceWithWords): boolean {
   return !sentenceFile(s) && canPlaySentence(s)
 }
 
 /** Adressen aller Aufnahmen, die für Wörter und Sätze gebraucht werden (Offline-Vorrat) */
-export function audioUrls(keys: Iterable<string>, sentences: Iterable<Pick<Sentence, 'id' | 'spoken'>> = []): string[] {
+export function audioUrls(keys: Iterable<string>, sentences: Iterable<SentenceRef> = []): string[] {
   return audioFiles(keys, sentences).map((f) => f.url)
 }
 
@@ -449,11 +493,7 @@ export function audioUrls(keys: Iterable<string>, sentences: Iterable<Pick<Sente
  * Aufnahmen für Wörter, Sätze und Silben der Pinyin-Tabelle mit geschätzter Größe (lib/storage.ts), jede Adresse
  * einmal: für den Offline-Vorrat und „Für unterwegs laden“ in den Optionen
  */
-export function audioFiles(
-  keys: Iterable<string>,
-  sentences: Iterable<Pick<Sentence, 'id' | 'spoken'>> = [],
-  syllables: Iterable<string> = [],
-): OfflineFile[] {
+export function audioFiles(keys: Iterable<string>, sentences: Iterable<SentenceRef> = [], syllables: Iterable<string> = []): OfflineFile[] {
   void audio.stamp
   const out = new Map<string, number>()
   for (const k of keys) {
@@ -470,7 +510,7 @@ export function audioFiles(
   }
   for (const k of syllables) {
     const u = syllableAudioUrl(k)
-    if (u && !out.has(u)) out.set(u, wordFileBytes(index?.syllables?.[k]?.d))
+    if (u && !out.has(u)) out.set(u, wordFileBytes(syllableEntry(k)?.d))
   }
   return [...out].map(([url, bytes]) => ({ url, bytes }))
 }
@@ -577,9 +617,9 @@ export function preloadSyllables(keys: Iterable<string>) {
   }
 }
 
-export function preloadSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>) {
+export function preloadSentence(s: SentenceWithWords) {
   if (sentenceFile(s)) latest(() => sentenceAudioUrl(s)).catch(() => {})
-  else preloadKeys(s.words, true)
+  else preloadKeys(s.words, composeMain(s))
 }
 
 export function stopAudio() {
@@ -744,10 +784,10 @@ export function playVoiceSample() {
 
 /**
  * Satz abspielen: eigene Aufnahme, wenn sie zum Satz passt – sonst vorläufig aus den Wort-Aufnahmen zusammengesetzt
- * (lückenlos auf der Uhr des AudioContext geplant, mit kurzer, gleichmäßiger Pause), immer in der Hauptstimme, damit
- * ein Satz nicht zwei Stimmen mischt. `audio.activeWord` zeigt das Wort, das gerade zu hören ist.
+ * (lückenlos auf der Uhr des AudioContext geplant, mit kurzer, gleichmäßiger Pause), ganz in einer Stimme, damit ein
+ * Satz nicht zwei Stimmen mischt (composeMain). `audio.activeWord` zeigt das Wort, das gerade zu hören ist.
  */
-export async function playSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>) {
+export async function playSentence(s: SentenceWithWords) {
   if (!canPlaySentence(s)) return
   const c = prepare()
   if (!c) return
@@ -767,7 +807,8 @@ export async function playSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>)
       watch(c, src, t, t + buffer.duration, times?.map(([start]) => t + start / 1000))
       return
     }
-    const loaded = await Promise.all(s.words.map((k) => latest(() => wordAudioUrl(k, true))))
+    const main = composeMain(s)
+    const loaded = await Promise.all(s.words.map((k) => latest(() => wordAudioUrl(k, main))))
     if (!(await running(c))) return
     stopAudio()
     const t0 = startTime(c, 0.05)
