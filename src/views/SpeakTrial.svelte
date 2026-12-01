@@ -361,7 +361,7 @@
 
 <svelte:head><title>Sprechen (Versuch) – Momozì 2</title></svelte:head>
 
-<Header title="Sprechen · Versuch" backTo="/ueben" />
+<Header title="Sprechen · Versuch" backTo="/einstellungen" />
 
 <div class="page no-dock trial">
   <p class="notice small">

@@ -4,8 +4,9 @@
   // Darunter die Grundlagen als Kacheln: Pinyin lernen (kurzer Pfad in Etappen und die Silbentabelle, #/pinyin,
   // views/pinyin/), Töne (Erklärung und Hörübung, #/toene), Zeichen üben (eigener Bereich aus Momozì mit Schreiben,
   // Abfragen, Wortsuche und Decks, #/zeichen, views/zeichen/), Grammatik (die Regeln aus dem Lernpfad nachlesen und mit
-  // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte), Sprechen (Versuch, #/sprechen). Der Bereich mit Clips echter
-  // Sprecher (#/clips, lib/clips.ts) ruht und hat vorerst keine Kachel. Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
+  // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte). Sprechen hat bewusst keine Kachel: Ohne KI klappt
+  // die Prüfung nur ungefähr, deshalb gibt es Sprechübungen nur verstreut in den Runden; die Versuchsseite (#/sprechen)
+  // liegt bei den Test-Schaltern in den Optionen. Der Bereich mit Clips echter Sprecher (#/clips, lib/clips.ts) ruht und hat vorerst keine Kachel. Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
   // Die Übungen dahinter gehören zu keiner Einheit und nehmen die Akzentfarbe Siegelrot (Knöpfe, Balken, Auswahl).
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
@@ -79,12 +80,6 @@
         <span class="tile-icon" aria-hidden="true"><Icon name="blocks" size={26} /></span>
         <span class="tile-title">Grammatik</span>
         <span class="tile-sub">Regeln nachlesen und mit Sätzen üben</span>
-      </button>
-      <button class="tile hue-3" onclick={() => go('/sprechen')}>
-        <span class="tile-icon" aria-hidden="true"><Icon name="mic" size={26} /></span>
-        <span class="tile-title">Sprechen</span>
-        <span class="tile-sub">Nachsprechen und den Ton prüfen lassen</span>
-        <span class="tag">Versuch</span>
       </button>
     </div>
   </div>
