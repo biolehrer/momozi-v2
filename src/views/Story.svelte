@@ -37,6 +37,7 @@
   import FeedbackSheet from '../components/FeedbackSheet.svelte'
   import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
+  import Person from '../components/momo/Person.svelte'
   import { audio, playSentence, preloadSentence, sentenceAudioUrl, stopAudio } from '../lib/audio.svelte'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
@@ -45,6 +46,7 @@
   import { haptic } from '../lib/haptics'
   import { autoplayOn, hearing } from '../lib/hearing.svelte'
   import { momoWants, queueMomo } from '../lib/momo/momo.svelte'
+  import { isPerson } from '../lib/momo/people'
   import { showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { displayPinyin } from '../lib/pinyin'
@@ -644,7 +646,7 @@
             class:pointed={pointed === line.id}
             in:fly={{ x: !!line.who && sides.get(line.who) === 'right' ? 28 : 0, y: !!line.who && sides.get(line.who) === 'right' ? 0 : 8, duration: 220 }}
           >
-            {#if line.who && named.has(line.id)}<span class="who">{speaker(line.who)}</span>{/if}
+            {#if line.who && named.has(line.id)}{@render who(line.who)}{/if}
             <div class="msg">
             <div class="bubble">
               {#if reviewing}
@@ -692,7 +694,7 @@
           <!-- Tipp-Anzeige: das Gegenüber schreibt gleich -->
           {@const right = !!upcoming.who && sides.get(upcoming.who) === 'right'}
           <li class="line typing-line" class:right class:turn={revealed > 0 && text.lines[revealed - 1].who !== upcoming.who}>
-            {#if upcoming.who && named.has(upcoming.id)}<span class="who">{speaker(upcoming.who)}</span>{/if}
+            {#if upcoming.who && named.has(upcoming.id)}{@render who(upcoming.who)}{/if}
             <div class="bubble dots" role="img" aria-label="{upcoming.who ? speaker(upcoming.who) : ''} schreibt …">
               <span></span><span></span><span></span>
             </div>
@@ -762,6 +764,12 @@
   </Popup>
 {/if}
 </div>
+
+<!-- Name über der ersten Sprechblase einer Person; die vier festen Figuren (lib/momo/people.ts) mit kleinem Kopf daneben,
+     zur Mitte hin. Wie der Name nur einmal je Person, damit die Figuren nicht in den Vordergrund rücken. -->
+{#snippet who(key: string)}
+  <span class="who">{#if chat && isPerson(key)}<Person who={key} size={32} />{/if}{speaker(key)}</span>
+{/snippet}
 
 <style>
   .story {
@@ -1044,6 +1052,17 @@
   }
   .chat .who {
     padding: 0 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  /* mit Kopf: der Kopf steht über dem Rand der Sprechblase */
+  .chat .who:has(:global(.person-head)) {
+    padding: 0 4px;
+    margin-top: 2px;
+  }
+  .chat .right .who {
+    flex-direction: row-reverse;
   }
   /* Sprechblase mit Lautsprecher daneben, auf der Seite zur Mitte hin */
   .chat .msg {
