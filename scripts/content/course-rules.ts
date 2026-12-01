@@ -18,6 +18,7 @@
 //   - weitere Knoten (Training, Geschichte, Podcast): ohne eigene Listen; Training nur nach neuem Stoff; Geschichten
 //     und Podcasts stehen genau einmal im Pfad, ihre Zeilen sind geformt wie Sätze und nutzen nur bis dahin gelernte
 //     Wörter, Fragen haben 2 bis 4 Antworten
+//   - Probetest im Prüfungsformat (content/hskN/mock-exam.json): Regeln in mock-rules.ts
 //   - Pinyin über den chinesischen Stellen der Grammatiktexte (src/lib/zh-text.ts): Pinyin in Klammern passt zu den
 //     Zeichen; jede Stelle hat eindeutiges Pinyin, außer 儿 allein (gemeint ist das Zeichen als Endung)
 import {
@@ -47,6 +48,7 @@ import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
 import { checkParts } from './part-rules.ts'
 import { EXAM_QUESTIONS } from '../../src/lib/exam.ts'
+import { checkMockExam } from './mock-rules.ts'
 import { SYLLABLES } from '../../src/lib/syllables.ts'
 
 export interface ContentFile {
@@ -68,6 +70,8 @@ export interface LevelFiles {
   podcasts?: ContentFile
   /** Lesetexte für den Abschlusstest der Stufe (optional) */
   exam?: ContentFile
+  /** Probetest im Prüfungsformat (optional, mock-rules.ts) */
+  mockExam?: ContentFile
 }
 
 export interface CourseInput {
@@ -303,6 +307,8 @@ const TEXT_FIELDS = ['id', 'title', 'scene', 'speakers', 'role', 'lines', 'quest
 const LINE_FIELDS = ['id', 'who', 'zh', 'words', 'spoken', 'de', 'lit', 'note']
 const SPEAKER_FIELDS = ['name', 'de', 'voice']
 const QUESTION_FIELDS = ['at', 'q', 'options', 'answer']
+/** Zusatzwörter, die im Probetest vorkommen dürfen (wie in der Prüfung: Namen, Orte, Sprachen) */
+const MOCK_EXTRA_KINDS: readonly ExtraKind[] = ['name', 'ort', 'sprache']
 /** Antworten je Verständnisfrage einer Geschichte oder eines Podcasts */
 export const OPTIONS_MIN = 2
 /** Zeilen eines Lesetexts im Abschlusstest (content/hskN/exam.json) */
@@ -914,6 +920,27 @@ export function checkCourse(input: CourseInput): CourseReport {
       }
     })
   }
+  // --- Probetest im Prüfungsformat (mock-rules.ts): nur Wörter bis zur Stufe sowie Namen, Orte und Sprachen
+  let mockSets = 0
+  for (const lv of levels) {
+    if (!lv.mockExam) continue
+    const { file, data } = lv.mockExam
+    const report = checkMockExam(data, lv.level, {
+      checkLine: (o, fields) => checkSentenceForm(o, words, fields),
+      words,
+      allowed: (k) => {
+        const l = levelOf.get(k)
+        return (typeof l === 'number' && l <= lv.level) || (l === 'extra' && MOCK_EXTRA_KINDS.includes(kindOf.get(k)!))
+      },
+      takenBy: (id) => (sentences.has(id) ? sentences.get(id)!.file : lineFile.get(id)),
+      today,
+    })
+    c.add(file, report.problems)
+    for (const n of report.notes) notes.push(`${file} ${n}`)
+    for (const id of report.lineIds) lineFile.set(id, file)
+    mockSets += report.sets
+  }
+
   /** Stufen, deren Abschlusstest schon geprüft ist (höchstens einer je Stufe) */
   const examLevels = new Set<number>()
   let unreviewedReadings = 0
@@ -1263,6 +1290,7 @@ export function checkCourse(input: CourseInput): CourseReport {
     counted(textCount('geschichte'), 'Geschichte', 'Geschichten') +
     counted(textCount('gespraech'), 'Gespräch', 'Gespräche') +
     counted(textCount('podcast'), 'Podcast', 'Podcasts') +
-    counted([...examTexts.values()].flat().length, 'Lesetext für den Abschlusstest', 'Lesetexte für den Abschlusstest')
+    counted([...examTexts.values()].flat().length, 'Lesetext für den Abschlusstest', 'Lesetexte für den Abschlusstest') +
+    counted(mockSets, 'Aufgabensatz für den Probetest', 'Aufgabensätze für den Probetest')
   return { problems: c.problems, notes, summary }
 }

@@ -1,0 +1,214 @@
+// Prüfregeln für den Probetest im Prüfungsformat (content/hskN/mock-exam.json, Typen MockExamFile in
+// src/lib/content.ts, Ablauf in src/lib/mock-exam.ts). Ohne Dateizugriff; checkCourse (course-rules.ts) ruft sie auf
+// und gibt die Form einer Zeile (Wortzerlegung, gesprochenes Pinyin, deutsche Texte) als `checkLine` hinein.
+//
+// Geprüft wird:
+//   - Aufbau: die fünf Formen, jede mit mindestens einem Satz; ein Satz hat eine id „h<N>-pt-…“, ein Beispiel und genau
+//     MOCK_ITEMS Aufgaben; Prüfvermerk (fehlt er, ein Hinweis: der Satz erscheint nicht)
+//   - Zeilen: Form wie ein Satz; nur Wörter bis zur Stufe und Namen, Orte und Sprachen aus dem Zusatzwortschatz (wie in
+//     der Prüfung, ohne die vorgezogenen Wörter des Lernpfads); IDs eindeutig, auch gegenüber Sätzen und Texten
+//   - Hören: jede Zeile zum Hören hat eine Stimme (voice f oder m), sonst keine; in Teil 4 beginnt die Frage mit „问：“
+//     und spricht die andere Stimme als die Aussage
+//   - drei Antworten (A–C) mit verschiedenen Zeichen, answer zeigt auf eine davon
+//   - Lesen Teil 2 und 3: sechs Antworten bzw. Wörter (A–F), jede passt zu genau einer Aufgabe (eine davon das
+//     Beispiel); in Teil 3 steht das Lückenwort im Satz nur einmal
+//   - Lesen Teil 4: ein Text aus ein bis MOCK_TEXT_LINES Zeilen
+import type { Word } from '../../src/lib/types.ts'
+import { MOCK_ITEMS, MOCK_PARTS, type MockForm } from '../../src/lib/mock-exam.ts'
+import { checkReviewed, type Problems } from './rules.ts'
+
+type Obj = Record<string, unknown>
+const isObj = (v: unknown): v is Obj => !!v && typeof v === 'object' && !Array.isArray(v)
+
+/** Zeilen je Text in Lesen Teil 4 */
+export const MOCK_TEXT_LINES = 2
+/** Felder einer Zeile (wie TextLine, ohne Sprecher) und einer Zeile zum Hören */
+export const MOCK_LINE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note']
+export const MOCK_HEARD_FIELDS = [...MOCK_LINE_FIELDS, 'voice']
+
+export interface MockContext {
+  /** Form einer Zeile mit diesen erlaubten Feldern (checkSentenceForm in course-rules.ts) */
+  checkLine: (o: Obj, fields: readonly string[]) => Problems
+  words: ReadonlyMap<string, Word>
+  /** Wort darf im Probetest der Stufe vorkommen */
+  allowed: (key: string) => boolean
+  /** Datei, in der eine Zeilen- oder Satz-ID schon vergeben ist */
+  takenBy: (id: string) => string | undefined
+  today: string
+}
+
+export interface MockReport {
+  problems: Problems
+  notes: string[]
+  /** IDs aller Zeilen (für die Eindeutigkeit über die Dateien hinweg) */
+  lineIds: string[]
+  sets: number
+}
+
+const SET_FIELDS: Readonly<Record<MockForm, readonly string[]>> = {
+  hearReply: ['id', 'example', 'items', 'reviewed'],
+  hearQuestion: ['id', 'example', 'items', 'reviewed'],
+  readReply: ['id', 'options', 'example', 'items', 'reviewed'],
+  readGap: ['id', 'options', 'example', 'items', 'reviewed'],
+  readText: ['id', 'example', 'items', 'reviewed'],
+}
+const ITEM_FIELDS: Readonly<Record<MockForm, readonly string[]>> = {
+  hearReply: ['ask', 'options', 'answer'],
+  hearQuestion: ['say', 'ask', 'options', 'answer'],
+  readReply: ['line', 'answer'],
+  readGap: ['line', 'gap'],
+  readText: ['text', 'ask', 'options', 'answer'],
+}
+
+function unknownFields(o: Obj, allowed: readonly string[]): Problems {
+  return Object.keys(o)
+    .filter((k) => !allowed.includes(k))
+    .map((k) => `unbekanntes Feld „${k}“`)
+}
+
+/** Probetest einer Stufe prüfen */
+export function checkMockExam(data: unknown, level: number, ctx: MockContext): MockReport {
+  const problems: Problems = []
+  const notes: string[] = []
+  const lineIds: string[] = []
+  const seen = new Map<string, string>()
+  let sets = 0
+  if (!isObj(data)) return { problems: ['erwartet { level, hearReply, hearQuestion, readReply, readGap, readText }'], notes, lineIds, sets }
+  problems.push(...unknownFields(data, ['level', ...MOCK_PARTS.map((p) => p.form)]))
+  if (data.level !== level) problems.push(`level ${String(data.level)} passt nicht zum Ordner (HSK ${level})`)
+  const prefix = `h${level}-pt-`
+
+  /** eine Zeile: Form, erlaubte Wörter, Stimme, eindeutige ID */
+  function line(o: unknown, where: string, heard: boolean): Obj | undefined {
+    if (!isObj(o)) {
+      problems.push(`${where}: keine Zeile`)
+      return undefined
+    }
+    const w = `${where} ${typeof o.id === 'string' ? o.id : ''}`.trim()
+    for (const p of ctx.checkLine(o, heard ? MOCK_HEARD_FIELDS : MOCK_LINE_FIELDS)) problems.push(`${w}: ${p}`)
+    if (heard && o.voice !== 'f' && o.voice !== 'm') problems.push(`${w}: voice fehlt (f oder m: wer die Zeile spricht)`)
+    if (typeof o.id === 'string') {
+      if (!o.id.startsWith(prefix)) problems.push(`${w}: id beginnt nicht mit „${prefix}“`)
+      const before = seen.get(o.id) ?? ctx.takenBy(o.id)
+      if (before) problems.push(`${w}: id schon vergeben (${before})`)
+      else {
+        seen.set(o.id, where)
+        lineIds.push(o.id)
+      }
+    }
+    for (const k of Array.isArray(o.words) ? o.words : [])
+      if (typeof k === 'string' && ctx.words.has(k) && !ctx.allowed(k))
+        problems.push(`${w}: Wort „${k}“ gehört nicht zum Wortschatz bis HSK ${level} (erlaubt sind dazu nur Namen, Orte und Sprachen)`)
+    return o
+  }
+
+  /** drei Antworten A–C mit verschiedenen Zeichen und die Stelle der richtigen */
+  function threeOptions(it: Obj, where: string) {
+    const opts = Array.isArray(it.options) ? it.options : []
+    if (opts.length !== 3) problems.push(`${where}: genau 3 Antworten (options), nicht ${opts.length}`)
+    const zh = opts.map((o, j) => line(o, `${where} options[${j}]`, false)?.zh)
+    if (new Set(zh).size !== zh.length) problems.push(`${where}: zwei Antworten lauten gleich`)
+    if (!Number.isInteger(it.answer) || (it.answer as number) < 0 || (it.answer as number) >= opts.length)
+      problems.push(`${where}: answer muss die Stelle der richtigen Antwort in options sein (ab 0)`)
+  }
+
+  function item(form: MockForm, it: unknown, where: string): number | undefined {
+    if (!isObj(it)) {
+      problems.push(`${where}: keine Aufgabe`)
+      return undefined
+    }
+    problems.push(...unknownFields(it, ITEM_FIELDS[form]).map((x) => `${where}: ${x}`))
+    switch (form) {
+      case 'hearReply':
+        line(it.ask, `${where} ask`, true)
+        threeOptions(it, where)
+        return undefined
+      case 'hearQuestion': {
+        const say = line(it.say, `${where} say`, true)
+        const ask = line(it.ask, `${where} ask`, true)
+        if (ask && typeof ask.zh === 'string' && !ask.zh.startsWith('问：')) problems.push(`${where}: Die Frage beginnt wie in der Prüfung mit „问：“`)
+        if (say && ask && say.voice && say.voice === ask.voice) problems.push(`${where}: Aussage und Frage sprechen wie in der Prüfung verschiedene Stimmen`)
+        threeOptions(it, where)
+        return undefined
+      }
+      case 'readReply':
+        line(it.line, `${where} line`, false)
+        return Number.isInteger(it.answer) ? (it.answer as number) : -1
+      case 'readGap': {
+        const l = line(it.line, `${where} line`, false)
+        const words = l && Array.isArray(l.words) ? (l.words as unknown[]) : []
+        if (!Number.isInteger(it.gap) || (it.gap as number) < 0 || (it.gap as number) >= words.length) {
+          problems.push(`${where}: gap muss eine Stelle in words sein (ab 0)`)
+          return undefined
+        }
+        const key = words[it.gap as number]
+        if (words.filter((k) => k === key).length > 1) problems.push(`${where}: Das Lückenwort steht mehrmals im Satz`)
+        return undefined
+      }
+      case 'readText': {
+        const text = Array.isArray(it.text) ? it.text : []
+        if (text.length < 1 || text.length > MOCK_TEXT_LINES) problems.push(`${where}: text hat 1 bis ${MOCK_TEXT_LINES} Zeilen, nicht ${text.length}`)
+        text.forEach((t, j) => line(t, `${where} text[${j}]`, false))
+        line(it.ask, `${where} ask`, false)
+        threeOptions(it, where)
+        return undefined
+      }
+    }
+  }
+
+  for (const part of MOCK_PARTS) {
+    const form = part.form
+    const list = data[form]
+    if (!Array.isArray(list) || !list.length) {
+      problems.push(`${form}: mindestens ein Satz (Beispiel und ${MOCK_ITEMS} Aufgaben)`)
+      continue
+    }
+    const ids = new Set<string>()
+    list.forEach((s: unknown, i: number) => {
+      const where = `${form} ${isObj(s) && typeof s.id === 'string' ? s.id : `#${i + 1}`}`
+      if (!isObj(s)) return problems.push(`${where}: kein Satz`)
+      sets++
+      problems.push(...unknownFields(s, SET_FIELDS[form]).map((x) => `${where}: ${x}`))
+      if (typeof s.id !== 'string' || !s.id.startsWith(prefix)) problems.push(`${where}: id fehlt oder beginnt nicht mit „${prefix}“`)
+      else if (ids.has(s.id)) problems.push(`${where}: id doppelt`)
+      else ids.add(s.id)
+      if (s.reviewed === undefined) notes.push(`${where}: ohne Prüfvermerk, erscheint nicht in der App`)
+      else problems.push(...checkReviewed(s.reviewed, ctx.today).map((x) => `${where}: ${x}`))
+      const items = Array.isArray(s.items) ? s.items : []
+      if (items.length !== MOCK_ITEMS) problems.push(`${where}: genau ${MOCK_ITEMS} Aufgaben (items), nicht ${items.length}`)
+      const all = [s.example, ...items]
+      const picks = all.map((it, j) => item(form, it, `${where} ${j ? `items[${j - 1}]` : 'example'}`))
+
+      if (form === 'readReply') {
+        const opts = Array.isArray(s.options) ? s.options : []
+        if (opts.length !== 6) problems.push(`${where}: genau 6 Antworten (options, A–F), nicht ${opts.length}`)
+        const zh = opts.map((o, j) => line(o, `${where} options[${j}]`, false)?.zh)
+        if (new Set(zh).size !== zh.length) problems.push(`${where}: zwei Antworten lauten gleich`)
+        if (picks.some((a) => a === undefined || a < 0 || a >= opts.length))
+          problems.push(`${where}: answer muss die Stelle der passenden Antwort in options sein (0 bis 5)`)
+        else if (new Set(picks).size !== picks.length || picks.length !== opts.length)
+          problems.push(`${where}: Jede der 6 Antworten passt zu genau einer Aufgabe (eine davon das Beispiel)`)
+      }
+      if (form === 'readGap') {
+        const opts = Array.isArray(s.options) ? s.options : []
+        if (opts.length !== 6 || opts.some((k) => typeof k !== 'string')) problems.push(`${where}: genau 6 Wörter (options, A–F) als Wortschlüssel`)
+        for (const k of opts) {
+          if (typeof k !== 'string') continue
+          if (!ctx.words.has(k)) problems.push(`${where}: Wort „${k}“ steht in keiner Wortliste`)
+          else if (!ctx.allowed(k)) problems.push(`${where}: Wort „${k}“ gehört nicht zum Wortschatz bis HSK ${level}`)
+        }
+        if (new Set(opts.map((k) => (typeof k === 'string' ? k.split('|')[0] : k))).size !== opts.length) problems.push(`${where}: zwei Wörter lauten gleich`)
+        // Lückenwörter der Aufgaben: genau die sechs Wörter, jedes einmal
+        const gapWords = all.map((it) => {
+          if (!isObj(it) || !isObj(it.line) || !Array.isArray(it.line.words) || !Number.isInteger(it.gap)) return undefined
+          return it.line.words[it.gap as number] as unknown
+        })
+        if (gapWords.some((k) => typeof k !== 'string' || !opts.includes(k)))
+          problems.push(`${where}: Das Lückenwort jeder Aufgabe muss eines der 6 Wörter in options sein`)
+        else if (new Set(gapWords).size !== gapWords.length || gapWords.length !== opts.length)
+          problems.push(`${where}: Jedes der 6 Wörter füllt genau eine Lücke (eine davon im Beispiel)`)
+      }
+    })
+  }
+  return { problems, notes, lineIds, sets }
+}
