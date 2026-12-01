@@ -85,6 +85,21 @@
       ]
     },
     {
+      "id": "tippen",
+      "where": "Erstes „Zeichen tippen“ in einer Wiederholung oder einem Training. Zwei Seiten: wie man tippt, und warum die App eine eigene Tastatur hat.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Tippen wie in China",
+          "text": "So schreibt man in China auf dem Handy: Pinyin ohne Töne tippen und das richtige Zeichen aus der Leiste wählen. Für ü tippst du v, also nv für 女. Viele Zeichen klingen gleich, du musst also wissen, welches gemeint ist. Weißt du es nicht, tippe auf „Weiß ich nicht“."
+        },
+        {
+          "title": "Warum eine eigene Tastatur?",
+          "text": "Eine echte chinesische Tastatur schlägt das häufigste Zeichen zuerst vor und ergänzt ganze Wörter schon nach wenigen Buchstaben. Diese hier zeigt nur Zeichen aus den HSK-Listen, Gelerntes zuerst und gemischt, damit das Richtige nicht immer vorn steht. Beim Hören steht nichts zur Wahl, was genau gleich klingt: Dann entscheidet der Ton. So bleibt es fair, und du übst wirklich."
+        }
+      ]
+    },
+    {
       "id": "zeichen",
       "where": "Erster Zeichen-Knoten im Lernpfad (Einheit 1, hinter Lektion 4), sobald die erste Karte steht. Zwei Seiten, nichts bleibt scharf.",
       "pose": "erklaert",
