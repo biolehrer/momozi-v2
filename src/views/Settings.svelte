@@ -204,7 +204,10 @@
   <label class="card row" style="margin-top: 12px">
     <span class="spacer">
       <span>Alle Lektionen freischalten</span>
-      <span class="muted small block">Zum Ausprobieren: Jede Lektion lässt sich direkt öffnen, auch ohne die davor.</span>
+      <span class="muted small block"
+        >Zum Ausprobieren: Jede Lektion lässt sich direkt öffnen, auch ohne die davor, und unter „Üben“ → Grammatik stehen alle
+        Regeln zum Üben bereit.</span
+      >
     </span>
     <input type="checkbox" class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
   </label>

@@ -3,7 +3,8 @@
   // daneben oder der Schließen-Taste. Kleine Fenster (sheet, etwa die Lektion im Pfad) sind schmaler, haben eine
   // ruhige Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt (sie liegt dann über
   // dem abgedunkelten Grund, siehe TabBar.svelte). Dort tragen sie oben einen Griff und lassen sich am Griff oder an der
-  // Kopfzeile nach unten wegwischen (lib/sheet-swipe.ts).
+  // Kopfzeile nach unten wegwischen (lib/sheet-swipe.ts). Ein Fuß (`footer`, etwa ein Knopf) bleibt unter dem Inhalt
+  // stehen, während der Inhalt scrollt.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { backdropFade, sheetCloses, sheetOffset } from '../lib/sheet-swipe'
@@ -12,8 +13,9 @@
     title,
     onclose,
     children,
+    footer,
     sheet = false,
-  }: { title: string; onclose: () => void; children: Snippet; sheet?: boolean } = $props()
+  }: { title: string; onclose: () => void; children: Snippet; footer?: Snippet; sheet?: boolean } = $props()
 
   /** gezogen (px) und laufender Zug */
   let dy = $state(0)
@@ -63,6 +65,7 @@
     <button class="icon-btn" aria-label="Schließen" onclick={onclose}><Icon name="close" /></button>
   </div>
   <div class="content">{@render children()}</div>
+  {#if footer}<div class="foot">{@render footer()}</div>{/if}
 </div>
 
 <style>
@@ -110,6 +113,10 @@
     overflow-y: auto;
     padding: 4px 20px 20px;
     overscroll-behavior: contain;
+  }
+  .foot {
+    padding: 12px 20px 16px;
+    border-top: 1px solid var(--line);
   }
   .popup.sheet {
     width: min(420px, calc(100vw - 32px));

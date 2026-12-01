@@ -16,6 +16,7 @@ import {
   type Sentence,
 } from '../content.ts'
 import { balancedPick, EXAM_SLOTS, examQuestions, pickReading, SLOT_ORDER, type ExamSlot, type ExamTask } from '../exam.ts'
+import { ruleSentences, ruleSources, type Learned } from '../grammar.ts'
 import { pickForReview, type ItemId, type MemoryItem } from '../memory.ts'
 import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
@@ -27,6 +28,7 @@ import {
   LESSON_SECONDS,
   PART_SECONDS,
   planExam,
+  planGrammar,
   planLesson,
   planPlacement,
   planPractice,
@@ -243,6 +245,37 @@ export function planForReview(c: CourseIndex, reached: number, items: readonly M
   const level = c.path[Math.min(reached, c.path.length - 1)]?.level ?? 1
   const ctx = context(c, known, set.words, sentences.reverse(), level, audio, rng)
   return withSilent(planPractice(set, ctx, undefined, REVIEW_SIZE), ctx)
+}
+
+/**
+ * Eine Grammatikregel gezielt üben (Üben → Grammatik, lib/grammar.ts): ihre Sätze, die man im Lernpfad schon hatte
+ * (`learned`), jedes Mal eine andere Auswahl in anderer Reihenfolge, dazu Lücken aus den drills der Lektionen, die in
+ * diesen Sätzen liegen. Bekannt (Bausteine, Ablenker) ist alles vor der Lektion der Regel und alles Gelernte; Ablenker
+ * zuerst aus der Lektion der Regel. Beim Verstehen stehen zuerst die anderen Sätze der Regel zur Wahl: Sie sehen
+ * ähnlich aus, man muss also genau lesen. Keine Regel oder nichts gelernt: keine Übungen.
+ */
+export function planForGrammar(c: CourseIndex, id: string, learned: Learned, audio: AudioCheck, seed: number): Exercise[] {
+  const point = c.grammar.get(id)
+  const src = ruleSources(c.path).get(id)
+  if (!point || !src) return []
+  const rng = makeRng(seed)
+  const own = shuffle(
+    ruleSentences(point, learned, (x) => {
+      const s = c.sentences.get(x)
+      return !!s && canBuild(s)
+    }),
+    rng,
+  )
+  if (!own.length) return []
+  const known = new Set([...knownBefore(c.path, src.lesson.index), ...learned.words])
+  const recent = c.path
+    .flatMap(introducedSentencesOf)
+    .filter((x) => learned.sentences.has(x))
+    .reverse()
+  const pool = [...new Set([...own, ...recent, ...[...sentencesBefore(c.path, src.lesson.index)].reverse()])]
+  const ctx = context(c, known, newWordsOf(src.lesson), pool, src.lesson.level, audio, rng)
+  const drills = c.path.flatMap((l) => l.drills ?? [])
+  return withSilent(planGrammar({ sentences: own, drills }, ctx), ctx)
 }
 
 /** Einstufungstest: die Übungen und aus welcher übersprungenen Einheit jedes abgefragte Wort und jeder Satz stammt */

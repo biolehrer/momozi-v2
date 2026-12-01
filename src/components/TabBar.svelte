@@ -16,10 +16,10 @@
 
   function isCurrent(path: string) {
     if (path === '/einstellungen') return ['/einstellungen', '/speicher', '/lizenzen', '/lehrplan'].includes(route.path)
-    // „Zeichen üben“, „Pinyin üben“ und die Clips mit allen Unterseiten (#/zeichen/…, #/pinyin/…, #/clips/…) gehören zu „Üben“
+    // Töne, Sprechen, Grammatik, „Zeichen üben“, „Pinyin üben“ und die Clips mit allen Unterseiten (#/zeichen/…, #/pinyin/…, #/clips/…) gehören zu „Üben“
     if (path === '/ueben')
       return (
-        ['/ueben', '/toene', '/sprechen'].includes(route.path) ||
+        ['/ueben', '/toene', '/sprechen', '/grammatik'].includes(route.path) ||
         ['/zeichen', '/pinyin', '/clips'].some((p) => route.path === p || route.path.startsWith(p + '/'))
       )
     return route.path === path
