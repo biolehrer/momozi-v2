@@ -74,6 +74,11 @@ export interface Settings {
   cueSounds: boolean
   /** neue Wörter: die Zeichen schreiben sich auf der Karte „Neues Wort“ einmal selbst (components/lesson/IntroHanzi.svelte) */
   strokeIntro: boolean
+  /**
+   * Zeichen-Knoten („Zeichen schreiben“) im Lernpfad. Aus: Der Pfad läuft ohne sie (course.svelte.ts, withoutWriting in
+   * lib/content.ts), etwa für alle, die vor allem sprechen und hören lernen wollen; „Zeichen üben“ bleibt. Nicht empfohlen.
+   */
+  zeichenInPath: boolean
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
   /** Testmodus: Momos Hinweise bei jedem Anlass zeigen, nicht nur beim ersten Mal (lib/momo) */

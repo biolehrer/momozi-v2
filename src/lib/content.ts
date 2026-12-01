@@ -570,6 +570,14 @@ function zeichenNode(like: PathStep, id: string, at: number, lessons: readonly P
   }
 }
 
+/**
+ * Knoten ohne die Zeichen-Knoten: für den Pfad, wenn „Zeichen schreiben im Lernpfad“ aus ist. Sie sperren dann nichts,
+ * zählen nicht zur Einheit und nicht zu den XP der Stufe; was man darin schon geschafft hat, bleibt gespeichert.
+ */
+export function withoutWriting(nodes: readonly PathNodeEntry[]): PathNodeEntry[] {
+  return nodes.filter((n) => n.kind !== 'zeichen')
+}
+
 /** Welche Lektionen etwa ein Training übt: „Lektion 7“, „Lektion 4 und 5“, „Lektion 1 bis 3“ (leer: „“) */
 export function lessonRange(lessons: readonly Pick<PathLesson, 'number'>[]): string {
   const first = lessons[0]
