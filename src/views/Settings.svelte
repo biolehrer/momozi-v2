@@ -158,7 +158,7 @@
       <span>Klänge bei Antworten</span>
       <span class="muted small block"
         >{app.settings.autoplay
-          ? 'Ein kurzer Klang bei richtigen und falschen Antworten, etwa so laut wie die Aussprache.'
+          ? 'Ein kurzer Klang bei richtigen und falschen Antworten, etwas leiser als die Aussprache.'
           : 'Spielt nur, wenn „Aussprache automatisch abspielen“ an ist.'}</span
       >
     </span>
