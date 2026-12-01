@@ -292,12 +292,18 @@
 </div>
 
 <style>
+  /* fest auf dem Bildschirm wie eine App (wie Lektionen, views/Lesson.svelte): Die Seite lässt sich nicht verschieben,
+     nur der Inhalt (.body) scrollt, wenn er länger ist als der Platz */
   .stage {
-    min-height: 100dvh;
+    height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
   }
   .top {
-    position: sticky;
-    top: 0;
+    flex: none;
+    width: 100%;
+    position: relative;
     z-index: 6;
     background: var(--bg);
     display: flex;
@@ -322,10 +328,16 @@
     border-radius: 6px;
     transition: width 0.35s ease;
   }
+  /* position: relative hält auch absolut gesetzte Teile (etwa .sr-only) in der Fläche, sonst verlängern sie die Seite */
   .body {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 4px 20px calc(190px + var(--safe-bottom));
+    flex: 1;
+    min-height: 0;
+    position: relative;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    width: 100%;
+    /* Spalte von höchstens 680 px; die Fläche reicht über die ganze Breite */
+    padding: 4px max(20px, calc((100% - 640px) / 2)) calc(190px + var(--safe-bottom));
   }
   .card-in {
     animation: card-in 0.2s ease-out;

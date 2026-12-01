@@ -629,16 +629,20 @@
 </div>
 
 <style>
-  /* von oben bis unten als Spalte: Übungen mit Antworten in Daumennähe (.ex.thumb in app.css) füllen den Platz */
+  /* fest auf dem Bildschirm wie eine App: Die Seite selbst lässt sich nicht verschieben, Kopfzeile und Knöpfe unten
+     stehen still. Nur der Inhalt (.body) scrollt, und nur, wenn er wirklich länger ist als der Platz (lange
+     Grammatikkarte, große Schrift). Von oben bis unten als Spalte: Übungen mit Antworten in Daumennähe (.ex.thumb in
+     app.css) füllen den Platz. */
   .lesson {
-    min-height: 100dvh;
+    height: 100dvh;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
   }
   .top {
+    flex: none;
     width: 100%;
-    position: sticky;
-    top: 0;
+    position: relative;
     z-index: 6;
     background: var(--bg);
     display: flex;
@@ -665,12 +669,26 @@
     border-radius: 6px;
     transition: width 0.35s ease;
   }
+  /* Inhalt in einer Spalte von höchstens 680 px (mit Rand); die Fläche selbst reicht über die ganze Breite, damit sich
+     auch neben der Spalte scrollen lässt. Unten Platz für die Knöpfe (.dock), ohne Knöpfe nur für den Geräterand. */
+  /* position: relative hält auch absolut gesetzte Teile (etwa .sr-only) in der Fläche, sonst verlängern sie die Seite */
   .body {
     flex: 1;
+    min-height: 0;
+    position: relative;
+    overflow-y: auto;
+    overscroll-behavior: contain;
     width: 100%;
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 4px 20px calc(130px + var(--safe-bottom));
+    padding: 4px max(20px, calc((100% - 640px) / 2)) calc(130px + var(--safe-bottom));
+  }
+  /* niedrige Bildschirme (kleines iPhone im Browser): weniger Luft über den Knöpfen */
+  @media (max-height: 600px) {
+    .body {
+      padding-bottom: calc(100px + var(--safe-bottom));
+    }
+  }
+  .body:not(:has(:global(.dock))) {
+    padding-bottom: calc(16px + var(--safe-bottom));
   }
   /* Abschluss (components/lesson/Done.svelte): unten nur Platz für die Knöpfe, damit er ohne Scrollen passt */
   .body:has(> :global(.done-screen)) {
