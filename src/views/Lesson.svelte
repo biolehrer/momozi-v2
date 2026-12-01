@@ -38,7 +38,8 @@
   import { insertKind, lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
   import { autoplayOn, hearing } from '../lib/hearing.svelte'
   import { shownExercise, type Exercise } from '../lib/lesson/exercises'
-  import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
+  import { answer, currentEntry, dropPending, isFinished, noteSpoken, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
+  import { SPEAK_FORM, wordItem } from '../lib/memory'
   import { learnedContent, learnedUpTo, ruleSources } from '../lib/grammar'
   import { planForGrammar, planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
@@ -162,16 +163,19 @@
     const planned = lesson
       ? planForLesson(data, index, items, Date.now(), check, seed, round, round === 'mix' ? learnedContent(data.path, partsDoneOf) : undefined)
       : training || unitTraining
-        ? planForTraining(data, trained, check, seed)
+        ? planForTraining(data, trained, check, seed, items)
         : isReview
           ? planForReview(data, reached(), items, Date.now(), check, seed)
           : isGrammar
             ? planForGrammar(data, ruleId, ruleLearned(), check, seed)
             : (placement?.plan ?? [])
     // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest und nicht
-    // beim gezielten Üben einer Grammatikregel
+    // beim gezielten Üben einer Grammatikregel; Wörter, die zuletzt beim Nachsprechen schwerfielen, zuerst
+    const speakNeed = (k: string) => progress.items.get(wordItem(k))?.weak?.[SPEAK_FORM] ?? 0
     const plan =
-      speakingNow() && !isPlacement && !isGrammar ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
+      speakingNow() && !isPlacement && !isGrammar
+        ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1), undefined, speakNeed)
+        : planned
     // Einstufungstest: Fehler kommen nicht noch einmal, gewertet wird ohnehin nur der erste Versuch
     session = isPlacement ? startSession(plan, 0) : startSession(plan)
     show(currentEntry(session))
@@ -238,6 +242,12 @@
     next()
   }
 
+  /** Sprechübung erledigt: `ok`, wenn das Wort zuletzt gelang (sonst „Trotzdem weiter“); still für die Lernkartei */
+  function spoken(ok: boolean) {
+    if (session && shown?.ex.kind === 'speak') session = noteSpoken(session, shown.ex.key, ok)
+    seen()
+  }
+
   /** Sprechübungen für den Rest der Runde streichen; steht gerade eine da, geht es gleich weiter */
   function dropSpeaking() {
     if (!session) return
@@ -255,7 +265,7 @@
   function result(correct: boolean, detail: { wrongItems?: string[]; note?: string; marks?: number[] } = {}) {
     if (!session || !shown || !current) return
     const ex = current
-    session = answer(session, correct, detail.wrongItems ?? [])
+    session = answer(session, correct, detail.wrongItems ?? [], undefined, ex)
     // Lernsätze werden nicht vorgestellt: wörtliche Übersetzung und Hinweis stehen beim ersten Mal in der Rückmeldung
     const s = 'id' in ex && ex.kind !== 'grammar' ? data.sentences.get(ex.id) : undefined
     const explain = !!s && !!(s.lit || s.note) && !explained.has(s.id)
@@ -283,7 +293,7 @@
     if (!session || saving) return
     saving = true
     const before = streak.today
-    const r = { first: session.first, correct: session.correct, answered: session.answered }
+    const r = { first: session.first, forms: session.forms, correct: session.correct, answered: session.answered }
     try {
       if (lesson) {
         const res = await finishLesson(lesson, round, r)
@@ -542,7 +552,7 @@
           {:else if ex.kind === 'gap'}
             <Gap {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'speak'}
-            <SpeakWord key={ex.key} {pinyin} onnext={seen} onpause={pauseSpeak} />
+            <SpeakWord key={ex.key} {pinyin} onnext={spoken} onpause={pauseSpeak} />
           {/if}
         </div>
       {/key}

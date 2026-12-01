@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Exercise } from './exercises'
 import { makeRng } from '../rng'
-import { answer, currentEntry, dropPending, isFinished, MAX_RETRIES, progressOf, RETRY_GAP, startSession } from './session'
+import { answer, currentEntry, dropPending, isFinished, MAX_RETRIES, noteSpoken, progressOf, RETRY_GAP, startSession } from './session'
 
 const intro: Exercise = { kind: 'word-intro', key: 'a|a1' }
 const q = (key: string): Exercise => ({ kind: 'word-choice', key, mode: 'zh-de', options: [key] })
@@ -103,5 +103,41 @@ describe('Wiederholung nach einem Fehler', () => {
     expect(again?.kind === 'translate' && again.options.indexOf('s1')).not.toBe(0)
     s = answer(s, true)
     expect(isFinished(s)).toBe(true)
+  })
+})
+
+describe('Schwächen je Übungsform', () => {
+  it('erster Versuch je Element und Form; es zählt die angezeigte Form (bei „Gerade nicht hören“ die stille)', () => {
+    const silent: Exercise = { kind: 'word-choice', key: 'a|a1', mode: 'de-zh', options: ['a|a1'] }
+    const listen: Exercise = { kind: 'word-choice', key: 'a|a1', mode: 'audio-zh', options: ['a|a1'], silent }
+    let s = startSession([listen, q('a|a1')])
+    s = answer(s, false, [], makeRng(1), silent) // still angezeigt, falsch: kommt wieder
+    s = answer(s, true) // gelesen
+    expect(currentEntry(s)?.ex.kind).toBe('word-choice')
+    s = answer(s, true) // die Hörübung kommt wieder, jetzt mit Ton
+    expect(isFinished(s)).toBe(true)
+    expect(s.first).toEqual({ 'w:a|a1': false })
+    expect(s.forms).toEqual({ 'w:a|a1|de-zh': false, 'w:a|a1|zh-de': true, 'w:a|a1|audio-zh': true })
+  })
+
+  it('Sätze: verstehen und bauen getrennt, Paare ohne Form', () => {
+    let s = startSession([
+      { kind: 'translate', id: 's1', prompt: 'audio', options: ['s1'] },
+      { kind: 'build', id: 's1', prompt: 'de', tiles: [] },
+      { kind: 'pairs', keys: ['a|a1', 'b|b1'] },
+    ])
+    s = answer(s, true)
+    s = answer(s, false)
+    s = answer(s, true, ['w:b|b1'])
+    expect(s.forms).toEqual({ 's:s1|H': true, 's:s1|B': false })
+  })
+
+  it('Nachsprechen: nur der erste Ausgang je Wort, ohne Antwort', () => {
+    let s = startSession([{ kind: 'speak', key: 'a|a1' }])
+    s = noteSpoken(s, 'a|a1', false)
+    s = noteSpoken(s, 'a|a1', true)
+    expect(s.forms).toEqual({ 'w:a|a1|speak': false })
+    expect(s.first).toEqual({})
+    expect(s.answered).toBe(0)
   })
 })

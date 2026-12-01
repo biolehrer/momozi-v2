@@ -19,7 +19,7 @@ import {
 } from '../content.ts'
 import { balancedPick, EXAM_SLOTS, examQuestions, pickReading, SLOT_ORDER, type ExamSlot, type ExamTask } from '../exam.ts'
 import { ruleSentences, ruleSources, type Learned } from '../grammar.ts'
-import { pickForReview, type ItemId, type MemoryItem } from '../memory.ts'
+import { pickForReview, SPEAK_FORM, weakestForm, type ItemId, type MemoryItem } from '../memory.ts'
 import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
@@ -66,6 +66,12 @@ const LESSON_REVIEW_SENTENCES = 3
 /** freie Wiederholung im Pfad */
 export const REVIEW_ITEMS = 12
 export const REVIEW_SIZE = 16
+/**
+ * so viele Wörter, die zuletzt beim Nachsprechen schwerfielen (Schwäche mindestens SPEAK_WEAK, also zweimal nicht
+ * geschafft), nimmt eine Wiederholung zusätzlich mit; ihre Sprechübung kommt dann bevorzugt (addSpeaking)
+ */
+export const REVIEW_SPEAK_WORDS = 2
+export const SPEAK_WEAK = 1
 const PRACTICE_LESSON_SIZE = 24
 /** gemischte Runde einer geschafften Lektion mit Teilen: so viele Sätze daraus */
 const MIX_SENTENCES = 8
@@ -81,6 +87,13 @@ const MIX_GRAMMAR_SENTENCES = 2
 export type LessonRound = number | 'mix'
 
 const isWord = (id: string) => id.startsWith('w:')
+
+/** Schwächen der Lernkartei für die Planung (PlanContext.weakForm): die Form, in der ein Element zuletzt schwerfiel */
+function weakForms(items: readonly MemoryItem[]): PlanContext['weakForm'] {
+  const byId = new Map(items.filter((i) => i.weak).map((i) => [i.id, i]))
+  if (!byId.size) return undefined
+  return (id, forms) => weakestForm(byId.get(id), forms)
+}
 const isSentence = (id: string) => id.startsWith('s:')
 
 /** Sätze des Kurses, einmal je Kurs aufbereitet (für die Ablenker beim Satzbau) */
@@ -206,6 +219,7 @@ export function planForLesson(
   ]
   const later = new Set(parts.slice(at + 1).flatMap(newWordsOf))
   const ctx = context(c, known, fresh, [...new Set(sentencePool)], lesson.level, audio, rng, later)
+  ctx.weakForm = weakForms(items)
   // Wiederholung: Wörter aus den bisherigen Lektionen der Einheit, Test: aus der ganzen Stufe (Namen fragt der Plan
   // nicht ab)
   const scopeWords = () => {
@@ -274,7 +288,7 @@ export function planForLesson(
  * Training zu den Lektionen `lessons` (trainingLessons in content.ts): ihre Grammatik, Wörter und Sätze gemischt.
  * Bekannt ist alles bis einschließlich der letzten dieser Lektionen; Ablenker zuerst aus ihnen.
  */
-export function planForTraining(c: CourseIndex, lessons: readonly PathLesson[], audio: AudioCheck, seed: number): Exercise[] {
+export function planForTraining(c: CourseIndex, lessons: readonly PathLesson[], audio: AudioCheck, seed: number, items: readonly MemoryItem[] = []): Exercise[] {
   const last = lessons[lessons.length - 1]
   if (!last) return []
   const rng = makeRng(seed)
@@ -283,13 +297,16 @@ export function planForTraining(c: CourseIndex, lessons: readonly PathLesson[], 
   const sentences = lessons.flatMap(introducedSentencesOf)
   const pool = [...new Set([...sentences, ...[...sentencesBefore(c.path, reached)].reverse()])]
   const ctx = context(c, knownBefore(c.path, reached), words, pool, last.level, audio, rng)
+  ctx.weakForm = weakForms(items)
   const grammar = lessons.flatMap((l) => sentencesByGrammar(l, (id) => c.grammar.get(id)?.examples).groups.map((g) => g.sentences))
   return withSilent(planTraining({ grammar: grammar.filter((g) => g.length), sentences, words }, ctx), ctx)
 }
 
 /**
  * Freie Wiederholung: die fälligsten und schwächsten Wörter und Sätze aus der Lernkartei (aufgefüllt mit den
- * schwächsten, wenn wenig fällig ist). `reached`: Pfad-Stelle der nächsten offenen Lektion (alles davor gilt als gelernt).
+ * schwächsten, wenn wenig fällig ist), jedes in der Form, in der es zuletzt schwerfiel (Hören, Lesen, Bauen …), dazu bis
+ * zu REVIEW_SPEAK_WORDS Wörter, die beim Nachsprechen schwerfielen. `reached`: Pfad-Stelle der nächsten offenen Lektion
+ * (alles davor gilt als gelernt).
  */
 export function planForReview(c: CourseIndex, reached: number, items: readonly MemoryItem[], now: number, audio: AudioCheck, seed: number): Exercise[] {
   const rng = makeRng(seed)
@@ -299,7 +316,14 @@ export function planForReview(c: CourseIndex, reached: number, items: readonly M
   const sentences = [...new Set([...sentencesBefore(c.path, reached), ...usable.filter((i) => isSentence(i.id)).map((i) => i.id.slice(2))])]
   const level = c.path[Math.min(reached, c.path.length - 1)]?.level ?? 1
   const ctx = context(c, known, set.words, sentences.reverse(), level, audio, rng)
-  return withSilent(planPractice(set, ctx, undefined, REVIEW_SIZE), ctx)
+  ctx.weakForm = weakForms(usable)
+  // Wörter, die zuletzt beim Nachsprechen schwerfielen, kommen dazu (vorn, damit sie sicher drankommen)
+  const speakWeak = usable
+    .filter((i) => isWord(i.id) && (i.weak?.[SPEAK_FORM] ?? 0) >= SPEAK_WEAK)
+    .sort((a, b) => (b.weak?.[SPEAK_FORM] ?? 0) - (a.weak?.[SPEAK_FORM] ?? 0) || a.last - b.last)
+    .slice(0, REVIEW_SPEAK_WORDS)
+    .map((i) => i.id.slice(2))
+  return withSilent(planPractice(set, ctx, { words: speakWeak, sentences: [] }, REVIEW_SIZE), ctx)
 }
 
 /**

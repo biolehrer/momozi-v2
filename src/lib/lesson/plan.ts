@@ -28,6 +28,7 @@
 // Ablenker beim Satzbau: drei, nach dem Gehörten zwei (TILE_DISTRACTORS), Regeln in distractors.ts.
 // Namen (Zusatzwörter mit k: "name") werden nur vorgestellt und kommen dann in Sätzen vor: keine Wortabfrage, keine
 // Paare, keine Ablenker.
+import { sentenceItem, wordItem, type ItemId } from '../memory.ts'
 import { BUILD_WORDS_MIN, newWordsOf, sentencesByGrammar, type Drill, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
 import { shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
@@ -57,6 +58,12 @@ export interface PlanContext {
   splitTiles?: () => boolean
   /** alle Sätze des Kurses: Ablenker dürfen keinen gleichwertigen anderen Satz ergeben, verwandte Wörter zuerst */
   course?: CourseSentences
+  /**
+   * Schwächen aus der Lernkartei (MemoryItem.weak): die Form, in der ein Wort oder Satz zuletzt schwerfiel, unter den
+   * möglichen `forms`. Wiederholungen (Lernkartei, frühere Sätze, gemischte Runde, Training) fragen es dann so ab.
+   * Fehlt es oder ist nichts bekannt, wechseln die Formen wie sonst.
+   */
+  weakForm?: <F extends string>(id: ItemId, forms: readonly F[]) => F | undefined
   rng: Rng
 }
 
@@ -187,13 +194,35 @@ function sentenceForm(s: Sentence, f: Form, ctx: PlanContext): Exercise {
   }
 }
 
-/** Satzübung im Wechsel der Formen; `i` wählt die Form */
+/** Satzübung im Wechsel der Formen; `i` wählt die Form, außer der Satz fiel zuletzt in einer Form schwer */
 const ROTATION: readonly Form[] = ['B', 'R', 'H', 'D']
 function sentenceExercise(s: Sentence, i: number, ctx: PlanContext): Exercise {
-  return sentenceForm(s, formFor(s, ROTATION[i % ROTATION.length], ctx), ctx)
+  return sentenceForm(s, formFor(s, weakOr(s, ROTATION[i % ROTATION.length], ctx), ctx), ctx)
+}
+
+const FORMS: readonly Form[] = ['R', 'H', 'B', 'D']
+/** Form zum Wiederholen eines Satzes: die, in der er zuletzt schwerfiel (Lernkartei), sonst `f` */
+function weakOr(s: Sentence, f: Form, ctx: PlanContext): Form {
+  return ctx.weakForm?.(sentenceItem(s.id), FORMS) ?? f
+}
+
+/**
+ * Verstehen und Bauen eines Satzes in einer Wiederholung: Fiel er zuletzt in einer Form schwer, tritt sie an die Stelle
+ * der Form derselben Art (R und H verstehen, B und D bauen).
+ */
+function weakPair(s: Sentence, pair: readonly [Form, Form], ctx: PlanContext): [Form, Form] {
+  const w = ctx.weakForm?.(sentenceItem(s.id), FORMS)
+  if (!w) return [...pair]
+  return w === 'R' || w === 'H' ? [w, pair[1]] : [pair[0], w]
 }
 
 const WORD_MODES = ['zh-de', 'audio-zh', 'de-zh'] as const
+type WordMode = (typeof WORD_MODES)[number]
+
+/** Abfrageart zum Wiederholen eines Worts: die, in der es zuletzt schwerfiel (Lernkartei), sonst die `mode`-te im Wechsel */
+function wordMode(key: string, mode: number, ctx: PlanContext): WordMode {
+  return ctx.weakForm?.(wordItem(key), WORD_MODES) ?? WORD_MODES[mode % WORD_MODES.length]
+}
 
 /** Form einer Übung zu einem Wort oder Satz (Wort und Abfrageart, Satz und R/H/B/D), um doppelte zu erkennen */
 function formKey(e: Exercise): string | undefined {
@@ -520,8 +549,10 @@ function formSlots(s: Sentence, forms: readonly Form[], ranks: readonly number[]
   return out.slice(0, ranks.length).map((f, i) => formSlot(s, f, ranks[i], ctx))
 }
 
-function wordSlot(key: string, mode: number, rank: number, ctx: PlanContext): Slot {
-  return { kind: 'word-choice', phase: 0, rank, make: () => wordChoice(key, WORD_MODES[mode % WORD_MODES.length], ctx) }
+/** Wortabfrage; `weak`: beim Wiederholen in der Abfrageart, in der das Wort zuletzt schwerfiel (wordMode) */
+function wordSlot(key: string, mode: number, rank: number, ctx: PlanContext, weak = false): Slot {
+  const m = weak ? wordMode(key, mode, ctx) : WORD_MODES[mode % WORD_MODES.length]
+  return { kind: 'word-choice', phase: 0, rank, make: () => wordChoice(key, m, ctx) }
 }
 
 /**
@@ -552,7 +583,7 @@ function reviewBlock(set: ReviewSet, ctx: PlanContext, offset = 0): Exercise[] {
   const block: Exercise[] = []
   set.words
     .filter((k) => ctx.word(k) && !ctx.isName(k))
-    .forEach((k, i) => block.push(wordChoice(k, WORD_MODES[(i + offset) % WORD_MODES.length], ctx)))
+    .forEach((k, i) => block.push(wordChoice(k, wordMode(k, i + offset, ctx), ctx)))
   set.sentences.forEach((id, i) => {
     const s = ctx.sentence(id)
     if (s) block.push(sentenceExercise(s, i + offset, ctx))
@@ -655,14 +686,14 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     }
   })
   // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion im Wechsel mit Sätzen zu
-  // Regeln früherer Lektionen, aus der Lernkartei
+  // Regeln früherer Lektionen, aus der Lernkartei; in der Form, in der ein Satz zuletzt schwerfiel (weakOr), sonst im Wechsel
   const once = (ids: readonly string[], rank: number, max: number, offset: number) => {
     let n = 0
     for (const id of ids) {
       const s = ctx.sentence(id)
       if (n >= max || !s || used.has(id)) continue
       used.add(id)
-      slots.push(formSlot(s, ROTATION[(n + offset) % ROTATION.length], rank, ctx))
+      slots.push(formSlot(s, weakOr(s, ROTATION[(n + offset) % ROTATION.length], ctx), rank, ctx))
       n++
     }
   }
@@ -675,7 +706,7 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
       .filter((k) => ctx.word(k) && !ctx.isName(k) && !quizzed.has(k))
       .forEach((k, i) => {
         quizzed.add(k)
-        slots.push(wordSlot(k, i + offset, rank, ctx))
+        slots.push(wordSlot(k, i + offset, rank, ctx, true))
       })
   wordsOnce(review.words, 4, 1)
   wordsOnce(earlier.words, 5, 2)
@@ -693,11 +724,11 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
 export function planReview(set: ReviewSet, ctx: PlanContext, seconds = PART_SECONDS): Exercise[] {
   const slots: Slot[] = []
   const sentences = [...new Set(set.sentences)].map(ctx.sentence).filter((s): s is Sentence => !!s)
-  sentences.forEach((s, i) => slots.push(...formSlots(s, i % 2 ? ['H', 'B'] : ['R', 'D'], [0, 1], ctx)))
+  sentences.forEach((s, i) => slots.push(...formSlots(s, weakPair(s, i % 2 ? ['H', 'B'] : ['R', 'D'], ctx), [0, 1], ctx)))
   const words = [...new Set(set.words)].filter((k) => ctx.word(k) && !ctx.isName(k))
   const pairs = words.length >= 4 ? pairsOf(shuffle(words, ctx.rng), ctx) : null
   if (pairs) slots.push({ kind: 'pairs', phase: 0, rank: 2, make: () => pairs })
-  words.slice(0, REVIEW_WORDS).forEach((k, i) => slots.push(wordSlot(k, i, 2, ctx)))
+  words.slice(0, REVIEW_WORDS).forEach((k, i) => slots.push(wordSlot(k, i, 2, ctx, true)))
   return fill(slots, seconds, true, ctx.rng)
 }
 
@@ -731,14 +762,14 @@ export function planTraining(set: TrainingSet, ctx: PlanContext, seconds = TRAIN
   const words = [...new Set(set.words)].filter((k) => ctx.word(k) && !ctx.isName(k))
   const pairs = words.length >= 4 ? pairsOf(shuffle(words, ctx.rng), ctx) : null
   if (pairs) slots.push({ kind: 'pairs', phase: 0, rank: 1, make: () => pairs })
-  shuffle(words, ctx.rng).forEach((k, i) => slots.push(wordSlot(k, i, 1, ctx)))
+  shuffle(words, ctx.rng).forEach((k, i) => slots.push(wordSlot(k, i, 1, ctx, true)))
   shuffle(
     [...new Set(set.sentences)].filter((id) => !used.has(id)),
     ctx.rng,
   )
     .map(ctx.sentence)
     .filter((x): x is Sentence => !!x)
-    .forEach((x, i) => slots.push(formSlot(x, ROTATION[i % ROTATION.length], 2, ctx)))
+    .forEach((x, i) => slots.push(formSlot(x, weakOr(x, ROTATION[i % ROTATION.length], ctx), 2, ctx)))
   return fill(slots, seconds, true, ctx.rng)
 }
 

@@ -242,18 +242,6 @@
     line-height: 1.35;
     color: var(--muted);
   }
-  .tag {
-    position: absolute;
-    top: 14px;
-    right: 12px;
-    padding: 2px 8px;
-    border-radius: 999px;
-    background: var(--surface-2);
-    color: var(--muted);
-    font-size: 0.72rem;
-    font-weight: 700;
-    white-space: nowrap;
-  }
   @media (hover: hover) and (pointer: fine) {
     .review:not(:disabled):hover {
       filter: brightness(1.05);

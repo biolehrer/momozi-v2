@@ -6,7 +6,7 @@
 import { partCount, type PathLesson, type PathNodeEntry } from './content'
 import { db, getMeta, plain } from './db'
 import type { ExamState } from './exam'
-import { isDue, rememberResult, type ItemId, type MemoryItem } from './memory'
+import { isDue, rememberRound, type ItemId, type MemoryItem } from './memory'
 import { finishPart, partsDone, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
 import type { Activity, LessonProgress } from './types'
@@ -71,13 +71,15 @@ export async function loadProgress() {
 export interface RoundResult {
   /** erster Versuch je Wort oder Satz */
   first: Record<ItemId, boolean>
+  /** erster Versuch je Wort oder Satz und Übungsform (Session.forms; Schwächen in der Lernkartei) */
+  forms?: Record<string, boolean>
   correct: number
   answered: number
 }
 
 async function save(r: RoundResult, activity: Omit<Activity, 'at' | 'correct' | 'total'>, lesson?: LessonProgress) {
   const now = Date.now()
-  const changed = remembered(r.first, now)
+  const changed = remembered(r.first, now, r.forms)
   const next = new Map(items)
   for (const item of changed) next.set(item.id, item)
   const d = await db()
@@ -126,9 +128,9 @@ export async function finishReview(r: RoundResult): Promise<{ xp: number }> {
   return { xp: REVIEW_XP }
 }
 
-/** erster Versuch je Wort oder Satz als Einträge der Lernkartei */
-function remembered(first: Readonly<Record<ItemId, boolean>>, now: number): MemoryItem[] {
-  return Object.entries(first).map(([id, ok]) => rememberResult(items.get(id), id, ok, now))
+/** erster Versuch je Wort oder Satz (und je Übungsform) als Einträge der Lernkartei */
+function remembered(first: Readonly<Record<ItemId, boolean>>, now: number, forms: Readonly<Record<string, boolean>> = {}): MemoryItem[] {
+  return rememberRound((id) => items.get(id), first, forms, now)
 }
 
 /**
@@ -164,7 +166,7 @@ export async function jumpTo(unitId: string, answers: Readonly<Record<ItemId, bo
  * erst, wenn man danach springt (jumpTo); sonst kommt der Stoff mit den Lektionen.
  */
 export async function finishPlacement(r: RoundResult): Promise<{ xp: number }> {
-  await save({ ...r, first: {} }, { kind: 'einstufung', xp: REVIEW_XP })
+  await save({ ...r, first: {}, forms: {} }, { kind: 'einstufung', xp: REVIEW_XP })
   return { xp: REVIEW_XP }
 }
 
