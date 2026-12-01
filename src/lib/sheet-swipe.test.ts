@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { CLOSE_DISTANCE, FLICK_MIN, backdropFade, sheetCloses, sheetOffset } from './sheet-swipe'
+import { CLOSE_DISTANCE, FLICK_MIN, backdropFade, dragStarts, sheetCloses, sheetOffset } from './sheet-swipe'
 
 describe('sheetOffset', () => {
   it('folgt dem Finger nach unten, nicht nach oben', () => {
@@ -32,5 +32,22 @@ describe('backdropFade', () => {
     expect(backdropFade(0)).toBe(1)
     expect(backdropFade(CLOSE_DISTANCE)).toBeCloseTo(2 / 3)
     expect(backdropFade(10_000)).toBe(0)
+  })
+})
+
+describe('dragStarts', () => {
+  it('zieht nach unten an der Kopfzeile, auch wenn der Inhalt gescrollt ist', () => {
+    expect(dragStarts(0, 3, true, false)).toBe(true)
+  })
+
+  it('zieht im Inhalt nur, wenn er ganz oben steht', () => {
+    expect(dragStarts(1, 4, false, true)).toBe(true)
+    expect(dragStarts(1, 4, false, false)).toBe(false)
+  })
+
+  it('nach oben oder eher seitlich scrollt bzw. wischt man, statt zu ziehen', () => {
+    expect(dragStarts(0, -4, false, true)).toBe(false)
+    expect(dragStarts(0, 0, true, true)).toBe(false)
+    expect(dragStarts(6, 3, true, true)).toBe(false)
   })
 })

@@ -2,12 +2,14 @@
   // Schwebendes Fenster mit Rand ringsum (auch auf dem Handy) statt einer neuen Seite. Schließt mit Esc, Tippen
   // daneben oder der Schließen-Taste. Kleine Fenster (sheet, etwa die Lektion im Pfad) sind schmaler, haben eine
   // ruhige Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt (sie liegt dann über
-  // dem abgedunkelten Grund, siehe TabBar.svelte). Dort tragen sie oben einen Griff und lassen sich am Griff oder an der
-  // Kopfzeile nach unten wegwischen (lib/sheet-swipe.ts). Ein Fuß (`footer`, etwa ein Knopf) bleibt unter dem Inhalt
-  // stehen, während der Inhalt scrollt.
+  // dem abgedunkelten Grund, siehe TabBar.svelte). Dort tragen sie oben einen Griff und lassen sich nach unten
+  // wegwischen (lib/sheet-swipe.ts): am Griff, an der Kopfzeile und überall sonst, solange der Inhalt ganz oben steht.
+  // Mit dem Finger über Touch-Ereignisse (nicht passiv, damit das Ziehen das Scrollen anhalten kann; iOS), mit der Maus
+  // an der Kopfzeile über Pointer-Ereignisse. Ein Fuß (`footer`, etwa ein Knopf) bleibt unter dem Inhalt stehen, während
+  // der Inhalt scrollt.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
-  import { backdropFade, sheetCloses, sheetOffset } from '../lib/sheet-swipe'
+  import { backdropFade, dragStarts, sheetCloses, sheetOffset } from '../lib/sheet-swipe'
 
   let {
     title,
@@ -21,8 +23,21 @@
   let dy = $state(0)
   let drag: { id: number; y: number; t: number } | null = $state(null)
 
+  /** am Handy: Fenster unten, das sich wegwischen lässt */
+  const swipeable = () => sheet && matchMedia('(max-width: 699px)').matches
+
+  /** Zug loslassen: weit oder schnell genug nach unten schließt, sonst gleitet das Fenster zurück */
+  function release(t: number, cancelled: boolean) {
+    if (!drag) return
+    const closes = !cancelled && sheetCloses(dy, t - drag.t)
+    drag = null
+    if (closes) onclose()
+    else dy = 0
+  }
+
+  // Maus (und Stift): an der Kopfzeile ziehen
   function down(e: PointerEvent) {
-    if (!sheet || !matchMedia('(max-width: 699px)').matches) return
+    if (e.pointerType === 'touch' || !swipeable()) return
     if (e.button !== 0 || (e.target as HTMLElement).closest('button')) return
     drag = { id: e.pointerId, y: e.clientY, t: e.timeStamp }
     ;(e.currentTarget as HTMLElement).setPointerCapture(e.pointerId)
@@ -31,11 +46,54 @@
     if (drag?.id === e.pointerId) dy = sheetOffset(drag.y, e.clientY)
   }
   function up(e: PointerEvent) {
-    if (drag?.id !== e.pointerId) return
-    const closes = e.type === 'pointerup' && sheetCloses(dy, e.timeStamp - drag.t)
-    drag = null
-    if (closes) onclose()
-    else dy = 0
+    if (drag?.id === e.pointerId) release(e.timeStamp, e.type !== 'pointerup')
+  }
+
+  /** Finger: überall im Fenster ziehen, im Inhalt nur, wenn er ganz oben steht (lib/sheet-swipe.ts: dragStarts) */
+  function fingerSwipe(popup: HTMLElement) {
+    let start: { x: number; y: number; t: number; inHead: boolean; atTop: boolean } | null = null
+    let decided = false
+    const begin = (e: TouchEvent) => {
+      if (e.touches.length !== 1 || !swipeable()) return (start = null)
+      const target = e.target as HTMLElement
+      const content = popup.querySelector('.content')
+      const t = e.touches[0]
+      start = {
+        x: t.clientX,
+        y: t.clientY,
+        t: e.timeStamp,
+        inHead: !!target.closest('.head'),
+        atTop: !content?.contains(target) || content.scrollTop <= 0,
+      }
+      decided = false
+    }
+    const follow = (e: TouchEvent) => {
+      if (!start || e.touches.length !== 1) return
+      const t = e.touches[0]
+      if (!decided) {
+        decided = true
+        if (!dragStarts(t.clientX - start.x, t.clientY - start.y, start.inHead, start.atTop)) return (start = null)
+        drag = { id: -1, y: start.y, t: start.t }
+      }
+      if (!drag) return
+      // das Fenster zieht, nichts scrollt mit
+      if (e.cancelable) e.preventDefault()
+      dy = sheetOffset(drag.y, t.clientY)
+    }
+    const end = (e: TouchEvent) => {
+      if (start && drag) release(e.timeStamp, e.type === 'touchcancel')
+      start = null
+    }
+    popup.addEventListener('touchstart', begin, { passive: true })
+    popup.addEventListener('touchmove', follow, { passive: false })
+    popup.addEventListener('touchend', end)
+    popup.addEventListener('touchcancel', end)
+    return () => {
+      popup.removeEventListener('touchstart', begin)
+      popup.removeEventListener('touchmove', follow)
+      popup.removeEventListener('touchend', end)
+      popup.removeEventListener('touchcancel', end)
+    }
   }
 
   function onkeydown(e: KeyboardEvent) {
@@ -57,8 +115,9 @@
   aria-modal="true"
   aria-label={title}
   style:--drag={dy ? `${dy}px` : undefined}
+  {@attach fingerSwipe}
 >
-  <!-- Griff und Kopfzeile: zum Wegwischen (nur am Handy, siehe down) -->
+  <!-- Griff und Kopfzeile: mit der Maus zum Wegwischen (nur am Handy-Format, siehe down); der Finger zieht überall -->
   <div class="head" role="presentation" onpointerdown={down} onpointermove={move} onpointerup={up} onpointercancel={up}>
     {#if sheet}<span class="grip" aria-hidden="true"></span>{/if}
     <h2>{title}</h2>
