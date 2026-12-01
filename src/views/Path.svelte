@@ -42,6 +42,7 @@
   import RollNumber from '../components/RollNumber.svelte'
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
+  import UnitSeal from '../components/momo/UnitSeal.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import {
@@ -59,7 +60,7 @@
   import { course } from '../lib/course.svelte'
   import { EXAM_MINUTES, examTaskCount } from '../lib/exam'
   import { isIconName, type IconName } from '../lib/icons'
-  import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
+  import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, unitsDone, type StepState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
@@ -158,6 +159,12 @@
   const later = levels.filter((l) => !l.units.length).map((l) => l.level)
 
   let picker = $state(false)
+  /**
+   * Siegel im Fenster der Stufe: je Einheit der angezeigten Stufe ihr Siegel mit dem Zeichen, das Momo zum Abschluss
+   * geschrieben hat (lib/recap.ts); offene Einheiten als grauer Umriss mit ihrem Symbol. Bewusst still, ohne Zähler oder
+   * Belohnung: nur zum Nachsehen, wie weit man ist
+   */
+  const sealed = $derived(unitsDone(data.steps, doneSteps))
   /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe in der Kopfzeile) */
   /** Anfangszeit, bis die ersten Lektionen geschafft sind: Nur dann stellt Momo sich beim ersten Öffnen vor */
   const beginner = $derived(beginnerPhase(data.path, done))
@@ -507,6 +514,27 @@
     {#if later.length}
       <p class="muted small later">HSK {later[0]}{#if later.length > 1}&nbsp;bis {later[later.length - 1]}{/if}: Lektionen folgen.</p>
     {/if}
+    {#if shownUnits.some((u) => data.recaps.has(u.id))}
+      {@const count = shownUnits.filter((u) => sealed.has(u.id)).length}
+      <section class="seals" aria-labelledby="seals-title">
+        <div class="seals-head">
+          <h3 id="seals-title">Siegel in HSK {shown}</h3>
+          <span class="muted small">{count} von {shownUnits.length} Einheiten</span>
+        </div>
+        <ul>
+          {#each shownUnits as u (u.id)}
+            {@const on = sealed.has(u.id)}
+            {@const hanzi = data.recaps.get(u.id)?.hanzi}
+            <li class={unitHue(u.number)} class:off={!on} aria-label="Einheit {u.number}, {u.title}: {on ? `geschafft${hanzi ? `, Zeichen ${hanzi}` : ''}` : 'noch offen'}">
+              <span class="sq" aria-hidden="true">
+                {#if on}<UnitSeal number={u.number} icon={u.icon} />{:else if isIconName(u.icon)}<Icon name={u.icon} size={22} />{/if}
+              </span>
+              <span class="zc" lang="zh-Hans" aria-hidden="true">{on && hanzi ? hanzi : ''}</span>
+            </li>
+          {/each}
+        </ul>
+      </section>
+    {/if}
   </Popup>
 {/if}
 
@@ -826,6 +854,55 @@
   }
   .later {
     margin: 12px 2px 0;
+  }
+  /* Siegel der Einheiten: vier je Zeile, offene als gestrichelter Umriss */
+  .seals {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+  }
+  .seals-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .seals h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+  .seals ul {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px 10px;
+  }
+  .seals li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  .sq {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    transform: rotate(-4deg);
+  }
+  .off .sq {
+    transform: none;
+    border-radius: 12px;
+    border: 2px dashed var(--line);
+    color: var(--outline);
+  }
+  .zc {
+    font-family: var(--font-zh);
+    font-size: 1.15rem;
+    line-height: 1;
+    min-height: 1em;
   }
   /* Fenster zu Tagesserie und XP */
   .big {
