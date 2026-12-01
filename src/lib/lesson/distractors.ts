@@ -109,10 +109,20 @@ export type ChoiceMode = 'zh-de' | 'de-zh' | 'audio-zh'
 /**
  * Antwortmöglichkeiten für eine Wortabfrage: das gesuchte Wort und bis zu n − 1 Ablenker aus `pool` (in dessen
  * Reihenfolge bevorzugt: erst Wörter der Lektion, dann bekannte, dann weitere der Stufe), gemischt. Vor der Reihenfolge
- * zählt, wie gut ein Ablenker passt: bei Bedeutungen dieselbe Art (meaningClass), beim Hören ähnlicher Klang
- * (soundAffinity); gleich klingende Wörter fallen beim Hören heraus, sonst wären zwei Antworten richtig.
+ * zählt, ob man einen Ablenker schon gelernt hat (`known`): Ein ungelerntes Wort wie 狗 „Hund“ neben dem gerade
+ * gelernten 你好 lässt sich ohne Wissen ausschließen, ein gelerntes nicht. Danach zählt, wie gut ein Ablenker passt:
+ * bei Bedeutungen dieselbe Art (meaningClass), beim Hören ähnlicher Klang (soundAffinity); gleich klingende Wörter
+ * fallen beim Hören heraus, sonst wären zwei Antworten richtig.
  */
-export function wordOptions(target: string, pool: readonly string[], word: Lookup, n: number, rng: Rng, mode: ChoiceMode = 'zh-de'): string[] {
+export function wordOptions(
+  target: string,
+  pool: readonly string[],
+  word: Lookup,
+  n: number,
+  rng: Rng,
+  mode: ChoiceMode = 'zh-de',
+  known?: (key: string) => boolean,
+): string[] {
   const t = word(target)
   if (!t) return [target]
   const picked: Word[] = []
@@ -123,8 +133,10 @@ export function wordOptions(target: string, pool: readonly string[], word: Looku
   const ordered = [...shuffle(candidates.slice(0, headSize), rng), ...candidates.slice(headSize)]
   const tClass = meaningClass(t.m)
   const affinity = (w: Word | undefined) => (!w ? 0 : mode === 'audio-zh' ? soundAffinity(t, w) : meaningClass(w.m) === tClass ? 1 : 0)
-  // nach Passung, bei gleicher Passung in der Reihenfolge des Vorrats (sort ist stabil)
-  const scored = ordered.map((k) => ({ k, a: affinity(word(k)) })).sort((p, q) => q.a - p.a)
+  // Gelerntes vor Ungelerntem, dann nach Passung (höchstens 2), bei Gleichstand in der Reihenfolge des Vorrats (sort ist
+  // stabil)
+  const score = (k: string) => (known?.(k) ? 10 : 0) + affinity(word(k))
+  const scored = ordered.map((k) => ({ k, a: score(k) })).sort((p, q) => q.a - p.a)
   for (const { k } of scored) {
     if (keys.length >= n - 1) break
     const w = word(k)
@@ -431,10 +443,58 @@ export function buildTiles(s: Sentence, pool: readonly string[], word: Lookup, w
   return shuffle([...pieces, ...distractors], rng)
 }
 
+/** Zeichen der Wörter eines Satzes, in Satzfolge */
+const hanziOfWords = (s: Pick<Sentence, 'words'>) => s.words.map((k) => k.split('|')[0])
+
+/** Wörter (Zeichen), die in `a` öfter vorkommen als in `b` */
+function without(a: readonly string[], b: readonly string[]): string[] {
+  const rest = [...b]
+  return a.filter((w) => {
+    const i = rest.indexOf(w)
+    if (i < 0) return true
+    rest.splice(i, 1)
+    return false
+  })
+}
+
+/**
+ * Könnte `b` dasselbe sagen wie `a`? Ja, wenn sich die Sätze nur in Wörtern unterscheiden, die man oft weglassen oder
+ * dazunehmen kann, ohne dass sich die Übersetzung ändert: NO_DISTRACTOR (很, 了, 是 …), OPTIONAL_WITH (今天很冷 und
+ * 今天天气很冷), Pronomen, wenn einem der Sätze eins fehlt (明天见 und 我们明天见), und Wörter, die einander ersetzen
+ * können (INTERCHANGEABLE: 我想喝茶 und 我要喝茶). Dann taugt `b` nicht als falsche Übersetzung zu `a`, auch wenn sein
+ * deutscher Text anders lautet. Dieselben Wörter in anderer Folge sagen etwas anderes (他们都不是老师 „Keiner von ihnen
+ * ist Lehrer“, 他们不都是老师 „Nicht alle …“); gleichwertige Wortstellungen stehen nicht als eigene Sätze im Kurs,
+ * sondern unter `alt`.
+ */
+export function mightMeanSame(a: Pick<Sentence, 'words'>, b: Pick<Sentence, 'words'>): boolean {
+  const x = hanziOfWords(a)
+  const y = hanziOfWords(b)
+  const diff = [...without(x, y), ...without(y, x)]
+  if (!diff.length) return false
+  const has = (w: string) => x.includes(w) || y.includes(w)
+  const optional = new Set([...NO_DISTRACTOR, ...OPTIONAL_WITH.filter((o) => o.with.some(has)).flatMap((o) => o.words)])
+  const pronounMissing = !x.some((w) => PRONOUNS.has(w)) || !y.some((w) => PRONOUNS.has(w))
+  const replaces = (w: string) => INTERCHANGEABLE.some((g) => g.includes(w) && diff.some((v) => v !== w && g.includes(v)))
+  return diff.every((w) => optional.has(w) || (pronounMissing && PRONOUNS.has(w)) || replaces(w))
+}
+
+/**
+ * Wie viele Inhaltswörter haben zwei Sätze gemeinsam? Ohne NO_DISTRACTOR und Pronomen, die fast überall stehen.
+ * 我早上喝茶 und 我晚上喝茶 teilen 喝 und 茶.
+ */
+export function sharedWords(a: Pick<Sentence, 'words'>, b: Pick<Sentence, 'words'>): number {
+  const content = (s: Pick<Sentence, 'words'>) => hanziOfWords(s).filter((w) => !NO_DISTRACTOR.has(w) && !PRONOUNS.has(w))
+  const x = content(a)
+  return x.length - without(x, content(b)).length
+}
+
 /**
  * Antwortmöglichkeiten für „Übersetzung wählen“: der Satz und bis zu n − 1 andere mit anders lautender Übersetzung.
- * Übersetzungen, die sich nur im Hinweis in Klammern unterscheiden („Guten Tag! (höflich)“ und „Guten Tag! (zur
- * Lehrkraft)“), gelten als gleich: Beim Hören ließe sich zwischen ihnen nur raten.
+ * Bis zu n − 2 davon teilen Wörter mit dem Satz (sharedWords, die mit den meisten zuerst): 我早上喝茶 mit „Abends
+ * trinke ich Tee.“ als Ablenker lässt sich nur lösen, wenn man 早上 wirklich liest. Die übrigen kommen wie bisher aus dem
+ * Vorrat (Sätze des Teils zuerst), damit nicht alle Antworten fast gleich lauten. Übersetzungen, die sich nur im Hinweis
+ * in Klammern unterscheiden („Guten Tag! (höflich)“ und „Guten Tag! (zur Lehrkraft)“), gelten als gleich: Beim Hören
+ * ließe sich zwischen ihnen nur raten. Kein Ablenker darf dasselbe sagen können wie der Satz (mightMeanSame).
  */
 export function translationOptions(
   target: Sentence,
@@ -446,15 +506,31 @@ export function translationOptions(
   const seen = new Set([coreDe(target.de)])
   const out: string[] = []
   const candidates = pool.filter((id) => id !== target.id)
-  const head = shuffle(candidates.slice(0, Math.max(8, n * 3)), rng)
-  for (const id of [...head, ...candidates.slice(Math.max(8, n * 3))]) {
-    if (out.length >= n - 1) break
+  const headSize = Math.max(8, n * 3)
+  const order = [...shuffle(candidates.slice(0, headSize), rng), ...candidates.slice(headSize)]
+  const take = (id: string): boolean => {
     const s = sentence(id)
-    if (!s) continue
+    if (!s || out.includes(id)) return false
     const d = coreDe(s.de)
-    if (seen.has(d)) continue
+    if (seen.has(d) || mightMeanSame(target, s)) return false
     seen.add(d)
     out.push(id)
+    return true
+  }
+  const near = order
+    .map((id) => {
+      const s = sentence(id)
+      return { id, shared: s ? Math.min(2, sharedWords(target, s)) : 0 }
+    })
+    .filter((x) => x.shared > 0)
+    .sort((p, q) => q.shared - p.shared)
+  for (const { id } of near) {
+    if (out.length >= Math.max(1, n - 2)) break
+    take(id)
+  }
+  for (const id of order) {
+    if (out.length >= n - 1) break
+    take(id)
   }
   return shuffle([target.id, ...out], rng)
 }

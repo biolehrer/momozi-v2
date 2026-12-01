@@ -18,6 +18,8 @@ import {
   translationOptions,
   wordOptions,
   meaningClass,
+  mightMeanSame,
+  sharedWords,
   soundAffinity,
 } from './distractors'
 import { isIntro, isListening, itemsOf, shownExercise, type Exercise } from './exercises'
@@ -195,6 +197,46 @@ describe('Ablenker', () => {
     expect(opts).toHaveLength(3)
     expect(opts).toContain('s2')
     expect(new Set(opts.map((id) => SENTENCES.get(id)!.de)).size).toBe(3)
+  })
+  it('Wortabfrage: gelernte Wörter vor ungelernten, auch wenn ein ungelerntes besser passt', () => {
+    // gelernt: 你好, 谢谢, 老师; 猫 und 狗 noch nicht (wie „Hund“ neben 你好 in der ersten Lektion)
+    const known = new Set(['你好|ni3 hao3', '谢谢|xie4 xie5', '老师|lao3 shi1', '再见|zai4 jian4'])
+    const pool = ['你好|ni3 hao3', '谢谢|xie4 xie5', '猫|mao1', '狗|gou3', '老师|lao3 shi1', '再见|zai4 jian4']
+    for (let seed = 1; seed < 20; seed++) {
+      const opts = wordOptions('你好|ni3 hao3', pool, (k) => WORDS.get(k), 4, makeRng(seed), 'de-zh', (k) => known.has(k))
+      expect(new Set(opts)).toEqual(known)
+    }
+    // reicht Gelerntes nicht, füllen ungelernte Wörter auf
+    const few = wordOptions('你好|ni3 hao3', pool, (k) => WORDS.get(k), 4, makeRng(1), 'de-zh', (k) => k === '你好|ni3 hao3' || k === '谢谢|xie4 xie5')
+    expect(few).toHaveLength(4)
+    expect(few).toContain('谢谢|xie4 xie5')
+  })
+  it('Übersetzungen: zuerst Sätze mit denselben Wörtern, aber keiner, der dasselbe sagen könnte', () => {
+    const S = (id: string, zh: string, words: string[], de: string): [string, Sentence] => [id, { id, zh, words, spoken: '', de }]
+    const more = new Map<string, Sentence>([
+      S('t', '我早上喝茶。', ['我|wo3', '早上|zao3 shang5', '喝|he1', '茶|cha2'], 'Morgens trinke ich Tee.'),
+      S('near', '我晚上喝茶。', ['我|wo3', '晚上|wan3 shang5', '喝|he1', '茶|cha2'], 'Abends trinke ich Tee.'),
+      S('same', '我早上很喜欢喝茶。', ['我|wo3', '早上|zao3 shang5', '很|hen3', '喜欢|xi3 huan5', '喝|he1', '茶|cha2'], 'Morgens trinke ich gern Tee.'),
+      ...['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i'].map((x, i) => S(x, '谢谢！', ['谢谢|xie4 xie5'], `Satz ${i}`)),
+    ])
+    for (let seed = 1; seed < 20; seed++) {
+      const opts = translationOptions(more.get('t')!, [...more.keys()].filter((k) => k !== 't').reverse(), (id) => more.get(id), 4, makeRng(seed))
+      expect(opts).toHaveLength(4)
+      expect(opts).toContain('t')
+      expect(opts).toContain('near')
+    }
+  })
+  it('Übersetzungen: Sätze, die sich nur in Füllwörtern unterscheiden, könnten dasselbe sagen', () => {
+    const s = (...words: string[]) => ({ words: words.map((w) => `${w}|x`) })
+    expect(mightMeanSame(s('今天', '冷'), s('今天', '很', '冷'))).toBe(true) // 很
+    expect(mightMeanSame(s('今天', '很', '冷'), s('今天', '天气', '很', '冷'))).toBe(true) // OPTIONAL_WITH
+    expect(mightMeanSame(s('明天', '见'), s('我们', '明天', '见'))).toBe(true) // Pronomen ergänzt
+    expect(mightMeanSame(s('我', '想', '喝', '茶'), s('我', '要', '喝', '茶'))).toBe(true) // INTERCHANGEABLE
+    expect(mightMeanSame(s('我', '早上', '喝', '茶'), s('我', '晚上', '喝', '茶'))).toBe(false)
+    expect(mightMeanSame(s('他', '是', '老师'), s('她', '是', '老师'))).toBe(false) // beide mit Pronomen
+    expect(mightMeanSame(s('他们', '都', '不', '是', '老师'), s('他们', '不', '都', '是', '老师'))).toBe(false)
+    expect(sharedWords(s('我', '早上', '喝', '茶'), s('我', '晚上', '喝', '茶'))).toBe(2)
+    expect(sharedWords(s('我', '是', '老师'), s('你', '是', '学生'))).toBe(0)
   })
   it('Übersetzungen: keine, die sich nur in der Klammer unterscheiden', () => {
     const more = new Map<string, Sentence>([

@@ -141,6 +141,7 @@ function context(
       return !!s && audio.sentence(s)
     },
     wordPool: [...first.filter((k) => !isName(k)), ...shuffle(knownList.filter((k) => !first.includes(k)), rng), ...shuffle(rest, rng)],
+    isKnown: (k) => known.has(k),
     tilePool: [...first.filter((k) => known.has(k) && !isName(k)), ...knownList.filter((k) => !first.includes(k)).reverse()],
     sentencePool: sentences,
     splitTiles: () => (split = !split),

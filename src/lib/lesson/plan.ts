@@ -47,6 +47,8 @@ export interface PlanContext {
   sentenceAudio: (id: string) => boolean
   /** Wörter für Ablenker in Abfragen, bevorzugte zuerst (Lektion, bekannte, weitere der Stufe); ohne Namen */
   wordPool: string[]
+  /** Hat man das Wort schon gelernt? Gelernte Wörter sind bessere Ablenker (wordOptions); ohne: alle gleich */
+  isKnown?: (key: string) => boolean
   /** bekannte Wörter für Satzbausteine (nur Gelerntes, damit Ablenker lesbar sind), kürzlich gelernte zuerst; ohne Namen */
   tilePool: string[]
   /** bekannte Sätze für Übersetzungs-Ablenker, bevorzugte zuerst */
@@ -114,7 +116,8 @@ const EARLIER_SENTENCES = 4
 const REVIEW_WORDS = 12
 
 const WORD_OPTIONS = 4
-const TRANSLATE_OPTIONS = 3
+/** Antworten bei „Übersetzung wählen“: vier, damit Raten nur selten trifft */
+const TRANSLATE_OPTIONS = 4
 /** Ablenker beim Satzbau nach der Übersetzung bzw. nach dem Gehörten (höchstens; distractors.ts begrenzt die Bausteine) */
 export const TILE_DISTRACTORS = { de: 3, audio: 2 } as const
 const GROUP = 3
@@ -133,7 +136,7 @@ export function canBuild(s: Pick<Sentence, 'words'>): boolean {
 
 function wordChoice(key: string, mode: 'zh-de' | 'de-zh' | 'audio-zh', ctx: PlanContext): Exercise {
   const m = mode === 'audio-zh' && !ctx.wordAudio(key) ? 'de-zh' : mode
-  return { kind: 'word-choice', key, mode: m, options: wordOptions(key, ctx.wordPool, ctx.word, WORD_OPTIONS, ctx.rng, m) }
+  return { kind: 'word-choice', key, mode: m, options: wordOptions(key, ctx.wordPool, ctx.word, WORD_OPTIONS, ctx.rng, m, ctx.isKnown) }
 }
 
 /** Paare: bis zu PAIRS_MAX Wörter ohne gemeinsame Bedeutung (sonst wären zwei Zuordnungen richtig) */
