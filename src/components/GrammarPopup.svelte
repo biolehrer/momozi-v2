@@ -4,10 +4,11 @@
   // (cardExample in lib/grammar.ts), in der Farbe der Einheit, aus der die Regel stammt, und mit ihrer Lektion unter dem
   // Titel. Unten „Diese Regel üben“ (#/grammatik/ueben?id=…: Sätze mit der Regel aus Bausteinen bauen), sobald man die
   // Regel im Lernpfad hatte (ruleHad; im Testmodus „Alle Lektionen freischalten“ immer), sonst ein Satz, ab wann das geht.
+  // Eine Kultur-Karte zum Lesen (isReadingCard) hat nichts zum Üben und deshalb unten nichts.
   import GrammarText from './GrammarText.svelte'
   import Popup from './Popup.svelte'
   import { unitHue } from '../lib/colors'
-  import { insertKind } from '../lib/content'
+  import { insertKind, isReadingCard } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { cardExample, ruleHad, ruleSources } from '../lib/grammar'
   import { partsDoneOf } from '../lib/progress.svelte'
@@ -23,6 +24,7 @@
   const example = $derived(src ? cardExample(id, src, (g) => data.grammar.get(g)?.examples, (s) => data.sentences.has(s)) : undefined)
   const from = $derived(src ? `Lektion ${src.lesson.number} · ${src.lesson.title}` : undefined)
   const canPractice = $derived(!!src && (app.settings.unlockAll || ruleHad(src, partsDoneOf)))
+  const reading = $derived(!!point && isReadingCard(point))
   /** Pinyin über den chinesischen Stellen wie auf der Karte in der Lektion: außer bei „Aus“ */
   const pinyin = $derived(app.settings.pinyin !== 'aus')
 
@@ -34,17 +36,18 @@
   }
 </script>
 
+{#snippet practice_footer()}
+  {#if canPractice}
+    <button class="btn primary block" onclick={practice}>{kind.label === 'Kultur' ? 'Sätze dazu üben' : 'Diese Regel üben'}</button>
+  {:else}
+    <p class="muted small later">Üben kannst du sie unter „Üben“ → Grammatik, sobald sie im Lernpfad drankam.</p>
+  {/if}
+{/snippet}
+
 {#if point}
   <div class="tint {unitHue(src?.lesson.unitNumber ?? 1)}" style:display="contents">
-    <Popup title={kind.label} {onclose}>
+    <Popup title={kind.label} {onclose} footer={reading ? undefined : practice_footer}>
       <GrammarText {id} {example} {pinyin} kicker={false} {from} />
-      {#snippet footer()}
-        {#if canPractice}
-          <button class="btn primary block" onclick={practice}>{kind.label === 'Kultur' ? 'Sätze dazu üben' : 'Diese Regel üben'}</button>
-        {:else}
-          <p class="muted small later">Üben kannst du sie unter „Üben“ → Grammatik, sobald sie im Lernpfad drankam.</p>
-        {/if}
-      {/snippet}
     </Popup>
   </div>
 {/if}

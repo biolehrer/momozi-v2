@@ -525,6 +525,40 @@
       }
     },
     {
+      "id": "h1-g83",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Wie man Menschen anredet",
+      "summary": "Oft redet man Menschen mit Familienname und Beruf an: 王老师, 李医生 (lǐ yīshēng).",
+      "explain": [
+        "先生 und 女士 sind höflich, klingen im Alltag aber förmlich. Im Krankenhaus heißen Paul und Frau Li meist 韦医生 (wéi yīshēng) und 李医生 (lǐ yīshēng), „Doktor Wei“ und „Doktor Li“.",
+        "你 ist alltäglicher als „du“: Unter Gleichaltrigen sagt man 你, auch wenn man sich nicht kennt. 您 zeigt Respekt vor Älteren; in Peking hört man es besonders oft.",
+        "Die Eltern von Freunden nennt man 叔叔 (shūshu) „Onkel“ und 阿姨 (āyí) „Tante“. So spricht Lena später auch Xinyis Eltern an."
+      ],
+      "patterns": [
+        {
+          "form": "王老师, 李医生 (lǐ yīshēng)",
+          "de": "Familienname + Beruf"
+        },
+        {
+          "form": "叔叔 (shūshu), 阿姨 (āyí)",
+          "de": "„Onkel“, „Tante“: für Ältere, die man gut kennt"
+        },
+        {
+          "form": "老王 (lǎo wáng), 小王 (xiǎo wáng)",
+          "de": "„alter Wang“, „kleiner Wang“: unter Kollegen"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Eine Kellnerin besser nicht mit 小姐 (xiǎojiě) rufen, das kann zweideutig klingen. Üblich ist 服务员 (fúwùyuán) „Bedienung“."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      }
+    },
+    {
       "id": "h1-g81",
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Länder",
       "title": "Länder, Nationalitäten und Kontinente",
@@ -634,6 +668,43 @@
       "reviewed": {
         "by": "Claude",
         "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g84",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Glückszahlen",
+      "summary": "Manche Zahlen klingen nach Glück, andere nach Unglück: Die 8 ist beliebt, die 4 wird gemieden.",
+      "explain": [
+        "Es geht um den Klang. 八 erinnert an 发 (fā) „reich werden“, 四 an 死 (sǐ) „sterben“. Die Olympischen Spiele in Peking wurden deshalb am 8. 8. 2008 abends um acht eröffnet.",
+        "Preise in chinesischer Werbung enden oft auf 8, kaum auf 4 (in einer Studie fast 40 gegen gut 1 Prozent). Eine Telefonnummer mit acht Achten ging 2003 für über zwei Millionen Yuan weg."
+      ],
+      "patterns": [
+        {
+          "form": "八 – 发 (fā)",
+          "de": "„reich werden“: Glückszahl"
+        },
+        {
+          "form": "四 – 死 (sǐ)",
+          "de": "„sterben“: wird gemieden"
+        },
+        {
+          "form": "六 – 溜 (liū)",
+          "de": "„glatt“: alles läuft gut"
+        },
+        {
+          "form": "九 – 久 (jiǔ)",
+          "de": "„lange“: beliebt bei Hochzeiten"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Nicht alle glauben daran, aber die Zahlen begegnen dir oft: in Preisen wie 88 Yuan, in Telefon- und Hausnummern."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
       }
     },
     {
@@ -1597,6 +1668,39 @@
       }
     },
     {
+      "id": "h1-g85",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Gemeinsam essen",
+      "summary": "Im Restaurant bestellt man Gerichte für den ganzen Tisch, und alle teilen.",
+      "explain": [
+        "Die Gerichte stehen in der Mitte, jeder hat eine kleine Schale und nimmt sich mit den Stäbchen. Man bestellt etwa ein Gericht pro Person; an großen runden Tischen dreht sich die Mitte, damit alle an alles kommen.",
+        "Wer einlädt, bezahlt für alle, und oft streitet man freundlich darum, wer das sein darf. Unter jungen Leuten wird die Rechnung inzwischen auch geteilt."
+      ],
+      "patterns": [
+        {
+          "form": "菜",
+          "de": "Gericht (auch: Gemüse)"
+        },
+        {
+          "form": "请吃菜！",
+          "de": "Greift zu! (Gastgeber zu den Gästen)"
+        },
+        {
+          "form": "我请客 (wǒ qǐngkè)。",
+          "de": "Ich lade ein."
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Stäbchen nie senkrecht in den Reis stecken: Das erinnert an Räucherstäbchen bei einer Beerdigung."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      }
+    },
+    {
       "id": "h1-g43",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 70, 14, 44",
       "title": "Die Uhrzeit: 现在八点半",
@@ -2037,6 +2141,37 @@
       "reviewed": {
         "by": "Claude",
         "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "h1-g86",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Bezahlen mit dem Handy",
+      "summary": "In China bezahlt man meist mit dem Handy: Man scannt einen QR-Code.",
+      "explain": [
+        "Fast überall hängt ein QR-Code, auch am Obststand oder im Taxi. Man scannt ihn mit 微信 (wēixìn) oder 支付宝 (zhīfùbǎo), bei uns als WeChat und Alipay bekannt. Oder die Kasse scannt den Code im eigenen Handy.",
+        "Bargeld bleibt gültig, Geschäfte dürfen es nicht ablehnen. Seit 2023 kann man in beiden Apps auch eine ausländische Kreditkarte hinterlegen.",
+        "Sogar den roten Umschlag mit Geld zum Neujahrsfest, 红包 (hóngbāo), verschickt man heute oft im Chat."
+      ],
+      "patterns": [
+        {
+          "form": "手机 (shǒujī)",
+          "de": "Handy"
+        },
+        {
+          "form": "扫码 (sǎomǎ)",
+          "de": "den Code scannen"
+        },
+        {
+          "form": "现金 (xiànjīn)",
+          "de": "Bargeld"
+        }
+      ],
+      "examples": [],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
       }
     },
     {

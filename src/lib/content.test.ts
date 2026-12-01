@@ -4,6 +4,7 @@ import {
   buildPath,
   insertKind,
   isNode,
+  isReadingCard,
   isNodeStep,
   lessonRange,
   nextStepLabel,
@@ -37,6 +38,17 @@ describe('Einschübe: Grammatik oder Kultur', () => {
   it('alles andere ist Grammatik und bleibt unverändert', () => {
     expect(insertKind('Fragen mit Fragewort: 什么, 谁, 哪')).toEqual({ label: 'Grammatik', title: 'Fragen mit Fragewort: 什么, 谁, 哪' })
     expect(insertKind('Kultur:')).toEqual({ label: 'Grammatik', title: 'Kultur:' })
+  })
+})
+
+describe('isReadingCard', () => {
+  it('Kultur-Einschub ohne Beispielsätze ist eine Karte zum Lesen', () => {
+    expect(isReadingCard({ title: 'Kultur: Glückszahlen', examples: [] })).toBe(true)
+  })
+
+  it('mit Beispielsätzen oder als Grammatik nicht', () => {
+    expect(isReadingCard({ title: 'Kultur: So funktionieren chinesische Namen', examples: ['h1-l05-s02'] })).toBe(false)
+    expect(isReadingCard({ title: 'Begrüßen und verabschieden', examples: [] })).toBe(false)
   })
 })
 

@@ -362,6 +362,18 @@ describe('checkCourse', () => {
     expectProblem(c, 'Beispielsatz „s4“ ist in h1-l01 noch nicht eingeführt')
   })
 
+  it('Kultur-Karte zum Lesen: ohne Beispielsätze erlaubt, höchstens drei Absätze; Grammatik braucht Beispiele', () => {
+    let c = course()
+    c.grammar.grammar.push({ ...c.grammar.grammar[0], id: 'h1-g02', title: 'Kultur: Gemeinsam essen', examples: [] })
+    lesson(c, 0).grammar = ['h1-g01', 'h1-g02']
+    expect(run(c).problems).toEqual([])
+    c.grammar.grammar[1].explain = ['Eins.', 'Zwei.', 'Drei.', 'Vier.']
+    expectProblem(c, 'explain: 4 Absätze, eine Kultur-Karte zum Lesen hat höchstens 3')
+    c = course()
+    c.grammar.grammar[0].examples = []
+    expectProblem(c, 'examples: mindestens ein Beispielsatz')
+  })
+
   it('Grammatik: mindestens zwei eigene Lernsätze je Punkt, ein Satz zählt beim letzten Punkt', () => {
     let c = course()
     c.grammar.grammar[0].examples = ['s2']
