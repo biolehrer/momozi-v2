@@ -1,6 +1,6 @@
 // Lehrplan zum Nachlesen (Optionen → Lehrplan): was in welcher Einheit und Lektion drankommt, mit Ziel, Szene, neuen
-// Wörtern und Grammatik. Erzeugt aus dem Lernpfad, damit die Übersicht nicht veraltet. Sie zeigt nur, was die App
-// auch sonst zeigt: geprüfte Lektionen (buildPath), geprüfte Grammatikpunkte und Wörter aus den geprüften Listen.
+// Wörtern und Grammatik, je Einheit mit Symbol, Lernziel und Umfang. Erzeugt aus dem Lernpfad, damit die Übersicht
+// nicht veraltet. Sie zeigt nur, was die App auch sonst zeigt: geprüfte Lektionen (buildPath), geprüfte Grammatikpunkte und Wörter aus den geprüften Listen.
 // Dazu die Kurzübersicht einer Einheit (unitOverview) für das kleine Fenster beim Tipp auf ihren Kopf im Lernpfad.
 // Reine Rechenlogik ohne Svelte-Zustand.
 import { insertKind, isNodeStep, newWordsOf, partCount, unitsOf, type GrammarPoint, type PathLesson, type PathStep } from './content.ts'
@@ -20,6 +20,12 @@ export interface SyllabusUnit {
   title: string
   /** Nummer der Einheit innerhalb der Stufe (ab 1) */
   number: number
+  /** Symbol der Einheit wie im Lernpfad (Unit.icon) */
+  icon?: string
+  /** was man in der Einheit lernt (Unit.goal), wie in der Übersicht beim Tipp auf ihren Kopf im Lernpfad */
+  goal?: string
+  /** Umfang für die zugeklappte Einheit, wie im Lernpfad: „5 Lektionen“, „41 neue Wörter“, „4 Grammatikpunkte“ */
+  facts: string[]
   lessons: SyllabusLesson[]
 }
 
@@ -27,6 +33,7 @@ export interface SyllabusLevel {
   level: number
   /** leer, solange die Stufe noch keine Lektionen hat */
   units: SyllabusUnit[]
+  /** neue Lektionen (ohne Tests und Abschlusstest), wie „Lektionen“ an den Einheiten */
   lessons: number
   /** neue Wörter der Stufe: HSK- und Zusatzwörter */
   words: number
@@ -59,6 +66,22 @@ function lessonEntry(l: PathLesson, words: ReadonlyMap<string, unknown>, grammar
 }
 
 /**
+ * Umfang der neuen Lektionen (Tests zählen nicht mit): „5 Lektionen“, „41 neue Wörter“ (jedes Wort einmal),
+ * „4 Grammatikpunkte“, „1 Kultur-Einschub“; was fehlt, entfällt
+ */
+function scopeOf(entries: readonly SyllabusLesson[], grammar: GrammarTitles): string[] {
+  const fresh = entries.filter((e) => e.lesson.kind === 'neu')
+  const ws = new Set(fresh.flatMap((e) => e.words)).size
+  const ids = fresh.flatMap((e) => e.grammar)
+  const culture = ids.filter((id) => isCulture(grammar, id)).length
+  const facts = [count(fresh.length, 'Lektion', 'Lektionen')]
+  if (ws) facts.push(count(ws, 'neues Wort', 'neue Wörter'))
+  if (ids.length > culture) facts.push(count(ids.length - culture, 'Grammatikpunkt', 'Grammatikpunkte'))
+  if (culture) facts.push(count(culture, 'Kultur-Einschub', 'Kultur-Einschübe'))
+  return facts
+}
+
+/**
  * Der Lehrplan je HSK-Stufe der App: Einheiten mit ihren Lektionen, dazu die Summen der Stufe. Wörter und
  * Grammatikpunkte, die die App nicht kennt (etwa ohne gültigen Prüfvermerk), fehlen auch hier.
  */
@@ -72,14 +95,26 @@ export function syllabus(
   return levels.map((level) => {
     const own: SyllabusUnit[] = units
       .filter((u) => u.level === level)
-      .map((u) => ({ id: u.id, title: u.title, number: u.number, lessons: u.lessons.map((l) => lessonEntry(l, words, grammar)) }))
+      .map((u) => {
+        const entries = u.lessons.map((l) => lessonEntry(l, words, grammar))
+        const { unitIcon: icon, unitGoal: goal } = u.lessons[0]
+        return {
+          id: u.id,
+          title: u.title,
+          number: u.number,
+          ...(icon ? { icon } : {}),
+          ...(goal ? { goal } : {}),
+          facts: scopeOf(entries, grammar),
+          lessons: entries,
+        }
+      })
     const lessons = own.flatMap((u) => u.lessons)
     const ids = lessons.flatMap((l) => l.grammar)
     const culture = ids.filter((id) => isCulture(grammar, id)).length
     return {
       level,
       units: own,
-      lessons: lessons.length,
+      lessons: lessons.filter((l) => l.lesson.kind === 'neu').length,
       words: new Set(lessons.flatMap((l) => l.words)).size,
       grammar: ids.length - culture,
       culture,
@@ -126,14 +161,10 @@ export function unitOverview(
 ): UnitOverview {
   const real = steps.filter((s) => !(isNodeStep(s) && s.soon))
   const lessons = real.filter((s): s is PathLesson => s.kind === 'neu')
-  const entries = lessons.map((l) => lessonEntry(l, words, grammar))
-  const ws = new Set(entries.flatMap((e) => e.words)).size
-  const ids = entries.flatMap((e) => e.grammar)
-  const culture = ids.filter((id) => isCulture(grammar, id)).length
-  const facts = [count(lessons.length, 'Lektion', 'Lektionen')]
-  if (ws) facts.push(count(ws, 'neues Wort', 'neue Wörter'))
-  if (ids.length > culture) facts.push(count(ids.length - culture, 'Grammatikpunkt', 'Grammatikpunkte'))
-  if (culture) facts.push(count(culture, 'Kultur-Einschub', 'Kultur-Einschübe'))
+  const facts = scopeOf(
+    lessons.map((l) => lessonEntry(l, words, grammar)),
+    grammar,
+  )
   const extras = EXTRAS.flatMap(([kind, one, many]) => {
     const n = real.filter((s) => s.kind === kind).length
     return n ? [count(n, one, many)] : []
