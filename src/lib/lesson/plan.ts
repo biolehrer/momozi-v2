@@ -17,6 +17,8 @@
 //   Mal auch die wörtliche Übersetzung und den Hinweis.
 //   5. Übungsblock: jeder Satz des Teils in zwei bis drei Formen, dazu Sätze aus früheren Teilen der Lektion,
 //      Wiederholungssätze und Fälliges aus der Lernkartei, so viel in die Richtzeit passt, Wichtiges zuerst (fill).
+//      Für Fälliges hält jeder Teil etwa eine Minute frei (DUE_SECONDS): So viel davon kommt sicher dran, gekennzeichnet
+//      als Wiederholung (DueMark), damit wer nur dem Pfad folgt, keinen Berg vor sich herschiebt.
 //      Jeder Übungssatz und jede Lücke des Teils kommt mindestens einmal vor. Angeordnet nach einer festen Logik,
 //      aber gemischt statt in Abschnitten je Übungsart (arrange): leicht beginnen, einen Satz erst verstehen
 //      (übersetzen, hören) und ein, zwei Übungen später selbst bilden (bauen, Lücken), Wörter dazwischen verteilt. So
@@ -33,7 +35,7 @@ import { BUILD_WORDS_MIN, newWordsOf, sentencesByGrammar, type Drill, type Gramm
 import { shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import { buildTiles, canSplit, sameMeaning, translationOptions, wordOptions, type CourseSentences } from './distractors.ts'
-import { isListening, type Exercise, type ExerciseKind } from './exercises.ts'
+import { dueOf, isListening, itemsOf, type Exercise, type ExerciseKind } from './exercises.ts'
 
 export interface PlanContext {
   word: (key: string) => Word | undefined
@@ -66,6 +68,8 @@ export interface PlanContext {
    * Fehlt es oder ist nichts bekannt, wechseln die Formen wie sonst.
    */
   weakForm?: <F extends string>(id: ItemId, forms: readonly F[]) => F | undefined
+  /** Ging das Element beim letzten Mal daneben (wasShaky in lib/memory.ts)? Für die Kennzeichnung von Fälligem; fehlt: nie */
+  shaky?: (id: ItemId) => boolean
   rng: Rng
 }
 
@@ -110,6 +114,11 @@ export const PART_SECONDS = 360
 export const LESSON_SECONDS = 600
 /** Richtzeit eines Trainings: anderthalb Teile, etwa 9 Minuten */
 export const TRAINING_SECONDS = Math.round(PART_SECONDS * 1.5)
+/**
+ * So viele Sekunden hält ein Teil einer neuen Lektion für Fälliges aus der Lernkartei frei, etwa eine Minute: so viel
+ * davon kommt sicher dran, auch wenn der Teil sonst voll wäre. Ohne Fälliges bekommt der Teil die Zeit für anderes.
+ */
+export const DUE_SECONDS = 60
 /** Sätze aus früheren Teilen der Lektion, die ein Teil noch einmal übt */
 const EARLIER_SENTENCES = 4
 /** Wortabfragen in einer Wiederholungsrunde (planReview) höchstens, auch wenn noch Zeit wäre */
@@ -268,8 +277,17 @@ export function withSilent(plan: readonly Exercise[], ctx: PlanContext): Exercis
     if (!forms.length) return e
     const form = forms.find((f) => !used.has(f.key)) ?? forms[0]
     used.add(form.key)
-    return { ...e, silent: form.make() }
+    // Fälliges bleibt auch in der stillen Fassung als Wiederholung gekennzeichnet
+    const silent = form.make()
+    const due = dueOf(e)
+    return { ...e, silent: due ? ({ ...silent, due } as Exercise) : silent }
   })
+}
+
+/** Fälliges als Wiederholung kennzeichnen: „hat zuletzt gewackelt“, wenn es beim letzten Mal danebenging */
+function markDue(e: Exercise, ctx: PlanContext): Exercise {
+  const item = itemsOf(e)[0]
+  return { ...e, due: item && ctx.shaky?.(item) ? 'shaky' : 'older' } as Exercise
 }
 
 /**
@@ -531,7 +549,7 @@ interface Slot {
   kind: ExerciseKind
   /** 0: verstehen (Wörter, übersetzen, hören), 1: bilden (bauen, Lücken); im Block angeordnet von arrange */
   phase: 0 | 1
-  /** Vorrang: 0 kommt immer (mit keepAll), sonst kleinere zuerst, solange Zeit ist */
+  /** Vorrang: unter 0 kommt immer (Fälliges im freigehaltenen Rahmen), 0 auch (mit keepAll), sonst kleinere zuerst, solange Zeit ist */
   rank: number
   make: () => Exercise
 }
@@ -567,7 +585,7 @@ function fill(slots: readonly Slot[], seconds: number, keepAll: boolean, rng: Rn
   const chosen: Slot[] = []
   for (const s of [...slots].sort((a, b) => a.rank - b.rank)) {
     const cost = SECONDS[s.kind]
-    if (cost > left && !(keepAll && s.rank === 0)) continue
+    if (cost > left && s.rank >= 0 && !(keepAll && s.rank === 0)) continue
     chosen.push(s)
     left -= cost
   }
@@ -606,7 +624,8 @@ function takeTurns<T>(a: readonly T[], b: readonly T[]): T[] {
 
 /**
  * Ein Teil einer neuen Lektion (oder eine Lektion ohne Teile): vorstellen, erklären, üben, wiederholen. `review`:
- * fällige Wörter und Sätze aus der Lernkartei, kommen nur dran, wenn noch Zeit ist.
+ * fällige Wörter und Sätze aus der Lernkartei, wichtigste zuerst. Sätze und Wörter im Wechsel, so viele, wie in
+ * DUE_SECONDS passen, kommen sicher dran, die übrigen nur, wenn noch Zeit ist; alle gekennzeichnet (DueMark).
  */
 export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet = NONE, opts: PartOptions = {}): Exercise[] {
   const { seconds = LESSON_SECONDS, keepAll = false, earlier = NONE, grammar = [] } = opts
@@ -690,28 +709,37 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
   })
   // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion im Wechsel mit Sätzen zu
   // Regeln früherer Lektionen, aus der Lernkartei; in der Form, in der ein Satz zuletzt schwerfiel (weakOr), sonst im Wechsel
-  const once = (ids: readonly string[], rank: number, max: number, offset: number) => {
+  const once = (ids: readonly string[], rank: number, max: number, offset: number, into = slots) => {
     let n = 0
     for (const id of ids) {
       const s = ctx.sentence(id)
       if (n >= max || !s || used.has(id)) continue
       used.add(id)
-      slots.push(formSlot(s, weakOr(s, ROTATION[(n + offset) % ROTATION.length], ctx), rank, ctx))
+      into.push(formSlot(s, weakOr(s, ROTATION[(n + offset) % ROTATION.length], ctx), rank, ctx))
       n++
     }
   }
   once(part.review, 2, Infinity, 1)
   once(takeTurns(earlier.sentences, grammar), 3, EARLIER_SENTENCES + grammar.length, 0)
-  once(review.sentences, 4, Infinity, 2)
+  const dueSentences: Slot[] = []
+  once(review.sentences, 4, Infinity, 2, dueSentences)
   const quizzed = new Set(quizWords)
-  const wordsOnce = (keys: readonly string[], rank: number, offset: number) =>
+  const wordsOnce = (keys: readonly string[], rank: number, offset: number, into = slots) =>
     keys
       .filter((k) => ctx.word(k) && !ctx.isName(k) && !quizzed.has(k))
       .forEach((k, i) => {
         quizzed.add(k)
-        slots.push(wordSlot(k, i + offset, rank, ctx, true))
+        into.push(wordSlot(k, i + offset, rank, ctx, true))
       })
-  wordsOnce(review.words, 4, 1)
+  const dueWords: Slot[] = []
+  wordsOnce(review.words, 4, 1, dueWords)
+  // Fälliges: Sätze und Wörter im Wechsel; was in DUE_SECONDS passt, kommt sicher dran (Vorrang unter 0)
+  let reserve = DUE_SECONDS
+  for (const slot of takeTurns(dueSentences, dueWords)) {
+    const sure = SECONDS[slot.kind] <= reserve
+    if (sure) reserve -= SECONDS[slot.kind]
+    slots.push({ ...slot, rank: sure ? -1 : slot.rank, make: () => markDue(slot.make(), ctx) })
+  }
   wordsOnce(earlier.words, 5, 2)
   // neue Wörter des Teils noch einmal in anderer Form, wenn dann noch Zeit ist
   quizWords.forEach((k) => slots.push(wordSlot(k, (modeOf.get(k) ?? 0) + 1, 6, ctx)))
