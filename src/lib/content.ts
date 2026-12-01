@@ -163,6 +163,40 @@ export interface TextLine {
   de: string
   lit?: string
   note?: string
+  /** nur im Gespräch, an Zeilen der eigenen Rolle: Die Lernenden wählen, was ihre Figur sagt (Rollenspiel) */
+  choice?: TextChoice
+}
+
+/**
+ * Rollenspiel im Gespräch: An einer Zeile der eigenen Rolle stehen drei Antworten zur Wahl, die Zeile selbst und die
+ * Antworten aus `also` und `wrong`. Was passt, führt das Gespräch gleich weiter; ins Gespräch kommt die gewählte
+ * Antwort. Was nicht passt, erklärt `why`, und man wählt noch einmal.
+ */
+export interface TextChoice {
+  /** passt auch (andere Worte oder eine andere eigene Wahl): Form wie eine Zeile, mit eigener ID für die Aufnahme */
+  also?: TextAlt[]
+  /** passt nicht: auf etwas anderes geantwortet, passt nicht zur Szene oder ist falsch gebaut */
+  wrong: TextMiss[]
+}
+
+/** Antwort im Rollenspiel, die auch passt: wie eine Zeile, aber ohne Sprecher (sie gehört zur Zeile mit `choice`) */
+export interface TextAlt {
+  id: string
+  zh: string
+  words: string[]
+  spoken: string
+  de: string
+  lit?: string
+  note?: string
+}
+
+/** Antwort im Rollenspiel, die nicht passt: Satz, Übersetzung und warum er hier nicht passt */
+export interface TextMiss {
+  zh: string
+  words: string[]
+  spoken: string
+  de: string
+  why: string
 }
 
 /**

@@ -1,7 +1,21 @@
 import { describe, expect, it } from 'vitest'
 import type { TextLine } from './content'
 import { makeRng } from './rng'
-import { chatSides, gapChoices, namedLines, nextLineHelp, orderDeck, orderPick, readingResult, readingShare, WORD_HELPS, wordTap } from './story'
+import {
+  chatSides,
+  choiceDeck,
+  gapChoices,
+  namedLines,
+  nextLineHelp,
+  orderDeck,
+  orderPick,
+  otherFitting,
+  readingResult,
+  readingShare,
+  shownLine,
+  WORD_HELPS,
+  wordTap,
+} from './story'
 
 const line = (id: string, who?: string): TextLine => ({ id, ...(who ? { who } : {}), zh: '好。', words: ['好|hao3'], spoken: 'hao3 .', de: 'Gut.' })
 
@@ -80,6 +94,54 @@ describe('readingShare', () => {
 
   it('ohne Fragen ist der gelesene Text alles', () => {
     expect(readingShare(true, 0, 0)).toBe(1)
+  })
+})
+
+describe('Rollenspiel', () => {
+  const asked: TextLine = {
+    ...line('cv-04', 'lena'),
+    zh: '两个。',
+    words: ['两|liang3', '个|ge4'],
+    spoken: 'liang3/ge5 .',
+    de: 'Zwei.',
+    choice: {
+      also: [{ id: 'cv-04b', zh: '我要两个。', words: ['我|wo3', '要|yao4', '两|liang3', '个|ge4'], spoken: 'wo3/yao4/liang3/ge5 .', de: 'Ich nehme zwei.' }],
+      wrong: [{ zh: '我两岁。', words: ['我|wo3', '两|liang3', '岁|sui4'], spoken: 'wo2/liang3/sui4 .', de: 'Ich bin zwei Jahre alt.', why: 'Das ist das Alter.' }],
+    },
+  }
+
+  it('drei Antworten gemischt: die Zeile und was auch passt mit ihrer ID und dem Sprecher, was nicht passt mit Begründung', () => {
+    const deck = choiceDeck(asked, makeRng(3))
+    expect(deck.map((o) => o.key).sort()).toEqual(['cv-04', 'cv-04:0', 'cv-04b'])
+    const alt = deck.find((o) => o.key === 'cv-04b')!
+    expect(alt.fits).toBe(true)
+    expect(alt.line).toMatchObject({ id: 'cv-04b', who: 'lena', zh: '我要两个。' })
+    expect(alt.line).not.toHaveProperty('choice')
+    const miss = deck.find((o) => o.key === 'cv-04:0')!
+    expect(miss).toMatchObject({ fits: false, why: 'Das ist das Alter.', de: 'Ich bin zwei Jahre alt.' })
+    expect(miss.line).toBeUndefined()
+    // die richtige steht nicht immer vorn
+    const firsts = new Set(Array.from({ length: 30 }, (_, seed) => choiceDeck(asked, makeRng(seed + 1))[0].key))
+    expect(firsts.size).toBeGreaterThan(1)
+    expect(choiceDeck(line('x', 'lena'), makeRng(1))).toEqual([])
+  })
+
+  it('im Gespräch steht die gewählte Antwort, vor der Wahl die Zeile selbst; daneben, was auch gepasst hätte', () => {
+    expect(shownLine(asked).zh).toBe('两个。')
+    expect(shownLine(asked)).not.toHaveProperty('choice')
+    expect(shownLine(asked, 'cv-04b')).toMatchObject({ id: 'cv-04b', who: 'lena', zh: '我要两个。' })
+    expect(shownLine(asked, 'cv-04').zh).toBe('两个。')
+    expect(otherFitting(asked, 'cv-04').map((l) => l.zh)).toEqual(['我要两个。'])
+    expect(otherFitting(asked, 'cv-04b').map((l) => l.zh)).toEqual(['两个。'])
+    // passt nur die Zeile selbst, gibt es nichts weiter
+    expect(otherFitting({ ...asked, choice: { wrong: asked.choice!.wrong } }, 'cv-04')).toEqual([])
+    expect(otherFitting(line('x', 'lena'), 'x')).toEqual([])
+  })
+
+  it('jede beantwortete Zeile der eigenen Rolle ist ein Schritt im Fortschritt', () => {
+    expect(readingShare(false, 0, 2, 0, 3)).toBe(0)
+    expect(readingShare(false, 0, 2, 3, 3)).toBeCloseTo(3 / 6)
+    expect(readingShare(true, 2, 2, 3, 3)).toBe(1)
   })
 })
 
