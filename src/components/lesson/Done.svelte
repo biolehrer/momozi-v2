@@ -1,6 +1,6 @@
 <script lang="ts">
   // Abschluss eines Lektionsteils oder einer Wiederholung: Siegel, XP, geschaffte Teile der Lektion, Trefferquote,
-  // Tagesserie, Stand der HSK-Stufe. Nach dem Siegel hüpft Momo klein daneben und freut sich mit (ohne Sprechblase; bei
+  // Tagesserie (nur bei der ersten Übung des Tages, wenn sie wächst), Stand der HSK-Stufe. Nach dem Siegel hüpft Momo klein daneben und freut sich mit (ohne Sprechblase; bei
   // „Bewegung reduzieren“ sitzt er gleich da).
   // Ist damit eine ganze Einheit geschafft (unit, lib/progress.ts: unitJustDone), kommt einmal ein eigener Abschluss: das
   // Siegel in der Farbe der Einheit mit ihrem Symbol, „Einheit N geschafft!“ mit ihrem Titel und ein kurzer Regen aus
@@ -103,12 +103,15 @@
   {/if}
   {#if note}<p class="muted small note rise" style="--d: 0.5s">{note}</p>{/if}
   {#if extra}<button class="btn extra rise" style="--d: 0.5s" onclick={extra.go}>{extra.label}</button>{/if}
-  <div class="rise" style="--d: 0.55s">
-    <div class="streak" class:ignite={streakStarted} class:streak-pop={streakStarted} style="--pop-delay: 1s">
-      <span class="flame"><Icon name="flame" size={26} /></span>
-      <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={1050} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+  <!-- die Serie nur, wenn sie mit dieser Übung gewachsen ist (erste des Tages); danach ändert sie sich heute nicht mehr -->
+  {#if streakStarted}
+    <div class="rise" style="--d: 0.55s">
+      <div class="streak ignite streak-pop" style="--pop-delay: 1s">
+        <span class="flame"><Icon name="flame" size={26} /></span>
+        <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={1050} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+      </div>
     </div>
-  </div>
+  {/if}
   {#if level && level.maxXp}
     <div class="level rise" style="--d: 0.65s">
       <div class="level-head">

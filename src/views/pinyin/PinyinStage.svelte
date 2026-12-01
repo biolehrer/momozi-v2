@@ -233,10 +233,13 @@
         <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
         <h1>Etappe geschafft!</h1>
         <p class="muted">Beim ersten Versuch richtig: {run.firstRight} von {run.total}</p>
-        <div class="streak" class:ignite={streakStarted} class:streak-pop={streakStarted} style="--pop-delay: 0.45s">
-          <span class="flame"><Icon name="flame" size={24} /></span>
-          <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={500} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
-        </div>
+        <!-- die Serie nur, wenn sie mit dieser Runde gewachsen ist (erste Übung des Tages) -->
+        {#if streakStarted}
+          <div class="streak ignite streak-pop" style="--pop-delay: 0.45s">
+            <span class="flame"><Icon name="flame" size={24} /></span>
+            <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={500} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+          </div>
+        {/if}
       </div>
       <div class="dock bottom">
         <div class="dock-inner">
