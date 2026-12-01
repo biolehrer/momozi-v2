@@ -65,6 +65,8 @@ export interface Settings {
   haptics: boolean
   /** kurzer Klang bei richtigen und falschen Antworten (lib/cues.ts; nur, wenn die Aussprache von selbst spielt) */
   cueSounds: boolean
+  /** neue Wörter: die Zeichen schreiben sich auf der Karte „Neues Wort“ einmal selbst (components/lesson/IntroHanzi.svelte) */
+  strokeIntro: boolean
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
   /** Testmodus: Momos Hinweise bei jedem Anlass zeigen, nicht nur beim ersten Mal (lib/momo) */

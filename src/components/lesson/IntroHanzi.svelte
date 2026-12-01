@@ -4,8 +4,8 @@
   // Druckschrift über, die man überall sonst sieht. Das geschriebene Zeichen liegt dabei genau auf dem gedruckten
   // (Tintenrahmen beider Fassungen gemessen, lib/ink-fit.ts), damit nichts springt. Ein Tipp auf ein Zeichen schreibt
   // es ruhig noch einmal (REPLAY), replayAll() (Pinsel-Taste in WordIntro) das ganze Wort. Mit „Töne farbig“ schreibt
-  // jedes Zeichen in der Farbe seines Tons. Bei „Bewegung reduzieren“ steht gleich die Druckschrift da; die
-  // Strichfolge kommt dann nur auf Tipp.
+  // jedes Zeichen in der Farbe seines Tons. Ist in den Optionen „Strichfolge bei neuen Wörtern“ aus oder „Bewegung
+  // reduzieren“ an, steht gleich die Druckschrift da; die Strichfolge kommt dann nur auf Tipp oder über die Pinsel-Taste.
   // Hanzi Writer lädt erst hier (eigener Teil des Codes), die Strichdaten wie unter „Zeichen üben“ (lib/zeichen/strokes.ts,
   // offline aus dem Zwischenspeicher, Lesson.svelte lädt sie für die nächsten Karten vor). Dauert das zu lange oder
   // fehlen sie, steht gleich die Druckschrift da.
@@ -60,9 +60,11 @@
   const tones = $derived(app.settings.toneColors ? coloredChars(s, n)?.filter((c) => isHan(c.ch)) : null)
 
   const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  /** schreibt sich das Wort beim Erscheinen von selbst? */
+  const autoWrite = () => app.settings.strokeIntro && !still()
 
   /** je Zeichen: steht die geschriebene Fassung (sonst die Druckschrift)? Anfangs verdeckt, wenn es sich schreiben soll */
-  let inked = $state<boolean[]>(untrack(() => chars.map(() => !still())))
+  let inked = $state<boolean[]>(untrack(() => chars.map(() => autoWrite())))
   /** je Zeichen: Strichdaten da? */
   let usable = $state<boolean[]>(untrack(() => chars.map(() => false)))
   /** je Zeichen: Lage des geschriebenen Zeichens über dem gedruckten (CSS transform) */
@@ -180,7 +182,7 @@
   }
 
   onMount(() => {
-    const animate = !still()
+    const animate = autoWrite()
     let ready = false
     // lädt es zu lange, steht gleich die Druckschrift da
     const timer = animate ? setTimeout(() => !ready && (run++, (inked = chars.map(() => false))), WAIT_MS) : 0

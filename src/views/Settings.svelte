@@ -46,7 +46,7 @@
   ]
   const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
 
-  async function toggle(key: 'unlockAll' | 'momoAlways', e: Event & { currentTarget: HTMLInputElement }) {
+  async function toggle(key: 'unlockAll' | 'momoAlways' | 'strokeIntro', e: Event & { currentTarget: HTMLInputElement }) {
     ;(app.settings as Settings)[key] = e.currentTarget.checked
     await saveSettings()
   }
@@ -128,7 +128,7 @@
       <span>Klänge bei Antworten</span>
       <span class="muted small block"
         >{app.settings.autoplay
-          ? 'Ein kurzer, leiser Klang bei richtigen und falschen Antworten.'
+          ? 'Ein kurzer Klang bei richtigen und falschen Antworten, etwa so laut wie die Aussprache.'
           : 'Spielt nur, wenn „Aussprache automatisch abspielen“ an ist.'}</span
       >
     </span>
@@ -160,6 +160,16 @@
       Geschichten und Gesprächen lassen sich die Stufe und „Töne farbig“ über das Zahnrad oben rechts umstellen.</span
     >
   </div>
+  <label class="card row" style="margin-top: 12px">
+    <span class="spacer">
+      <span>Strichfolge bei neuen Wörtern</span>
+      <span class="muted small block"
+        >Ein neues Wort schreibt sich einmal selbst, Strich für Strich in der offiziellen, richtigen Reihenfolge. Das hilft
+        beim Einprägen. Auch ausgeschaltet zeigt ein Tipp aufs Zeichen oder die Pinsel-Taste die Strichfolge.</span
+      >
+    </span>
+    <input type="checkbox" class="switch" checked={app.settings.strokeIntro} onchange={(e) => toggle('strokeIntro', e)} />
+  </label>
   <label class="card row" style="margin-top: 12px">
     <span class="spacer">
       <span>Alle Lektionen freischalten</span>
