@@ -2228,7 +2228,10 @@
       ],
       "spoken": "ni3/jin1 nian2/duo1/da4 ?",
       "de": "Wie alt bist du?",
-      "lit": "Du dieses Jahr wie groß?"
+      "lit": "Du dieses Jahr wie groß?",
+      "alt": [
+        "今年你多大？"
+      ]
     },
     {
       "id": "h1-l09-s02",
@@ -2242,7 +2245,10 @@
       ],
       "spoken": "wo3/jin1 nian2/er4/shi2/sui4 .",
       "de": "Ich bin dieses Jahr zwanzig.",
-      "lit": "Ich dieses Jahr zwanzig Jahre."
+      "lit": "Ich dieses Jahr zwanzig Jahre.",
+      "alt": [
+        "今年我二十岁。"
+      ]
     },
     {
       "id": "h1-l09-s03",
@@ -2283,7 +2289,10 @@
       ],
       "spoken": "wo3/mei4 mei5/jin1 nian2/shi2/liu4/sui4 .",
       "de": "Meine jüngere Schwester ist dieses Jahr sechzehn.",
-      "note": "Beim Alter steht im Chinesischen gern 今年; im Deutschen lässt man „dieses Jahr“ meist weg."
+      "note": "Beim Alter steht im Chinesischen gern 今年; im Deutschen lässt man „dieses Jahr“ meist weg.",
+      "alt": [
+        "今年我妹妹十六岁。"
+      ]
     },
     {
       "id": "h1-l09-s06",
@@ -2348,7 +2357,10 @@
         "岁|sui4"
       ],
       "spoken": "wo2/jie3 jie5/jin1 nian2/san1/shi2/sui4 .",
-      "de": "Meine ältere Schwester ist dieses Jahr dreißig."
+      "de": "Meine ältere Schwester ist dieses Jahr dreißig.",
+      "alt": [
+        "今年我姐姐三十岁。"
+      ]
     },
     {
       "id": "h1-l09-s09",
@@ -2379,7 +2391,10 @@
         "大|da4"
       ],
       "spoken": "ta1/jin1 nian2/duo1/da4 ?",
-      "de": "Wie alt ist er?"
+      "de": "Wie alt ist er?",
+      "alt": [
+        "今年他多大？"
+      ]
     },
     {
       "id": "h1-l09-s11",
@@ -2461,7 +2476,10 @@
         "大|da4"
       ],
       "spoken": "ni3/ge1 ge5/jin1 nian2/duo1/da4 ?",
-      "de": "Wie alt ist dein älterer Bruder dieses Jahr?"
+      "de": "Wie alt ist dein älterer Bruder dieses Jahr?",
+      "alt": [
+        "今年你哥哥多大？"
+      ]
     },
     {
       "id": "h1-l09-s19",
@@ -2475,7 +2493,10 @@
         "岁|sui4"
       ],
       "spoken": "ta1/jin1 nian2/er4/shi2/wu3/sui4 .",
-      "de": "Er ist dieses Jahr fünfundzwanzig."
+      "de": "Er ist dieses Jahr fünfundzwanzig.",
+      "alt": [
+        "今年他二十五岁。"
+      ]
     },
     {
       "id": "h1-l10-s01",
@@ -5331,7 +5352,10 @@
         "什么|shen2 me5"
       ],
       "spoken": "ni2/zao3 shang5/chi1/shen2 me5 ?",
-      "de": "Was isst du morgens?"
+      "de": "Was isst du morgens?",
+      "alt": [
+        "早上你吃什么？"
+      ]
     },
     {
       "id": "h1-l22-s02",
@@ -5345,7 +5369,10 @@
         "牛奶|niu2 nai3"
       ],
       "spoken": "wo2/zao3 shang5/chi1/mian4 bao1 , he1/niu2 nai3 .",
-      "de": "Morgens esse ich Brot und trinke Milch."
+      "de": "Morgens esse ich Brot und trinke Milch.",
+      "alt": [
+        "早上我吃面包，喝牛奶。"
+      ]
     },
     {
       "id": "h1-l22-s03",
@@ -5359,7 +5386,10 @@
         "饭|fan4"
       ],
       "spoken": "wo3 men5/zhong1 wu3/zai4/xue2 xiao4/chi1/fan4 .",
-      "de": "Mittags essen wir an der Uni."
+      "de": "Mittags essen wir an der Uni.",
+      "alt": [
+        "中午我们在学校吃饭。"
+      ]
     },
     {
       "id": "h1-l22-s04",
@@ -5371,7 +5401,10 @@
         "做饭|zuo4 fan4"
       ],
       "spoken": "wan3 shang5/wo3/ma1 ma5/zuo4 fan4 .",
-      "de": "Abends kocht meine Mutter."
+      "de": "Abends kocht meine Mutter.",
+      "alt": [
+        "我妈妈晚上做饭。"
+      ]
     },
     {
       "id": "h1-l22-s05",
@@ -5452,7 +5485,10 @@
         "茶|cha2"
       ],
       "spoken": "zao3 shang5/wo3/he1/yi4/bei1/cha2 .",
-      "de": "Morgens trinke ich eine Tasse Tee."
+      "de": "Morgens trinke ich eine Tasse Tee.",
+      "alt": [
+        "我早上喝一杯茶。"
+      ]
     },
     {
       "id": "h1-l22-s11",
@@ -5466,7 +5502,10 @@
         "饭|fan4"
       ],
       "spoken": "wo3/zhong1 wu3/zai4/jia1/chi1/fan4 .",
-      "de": "Mittags esse ich zu Hause."
+      "de": "Mittags esse ich zu Hause.",
+      "alt": [
+        "中午我在家吃饭。"
+      ]
     },
     {
       "id": "h1-l22-s12",
@@ -5502,7 +5541,10 @@
         "什么|shen2 me5"
       ],
       "spoken": "wan3 shang5/ni3/zuo4/shen2 me5 ?",
-      "de": "Was machst du abends?"
+      "de": "Was machst du abends?",
+      "alt": [
+        "你晚上做什么？"
+      ]
     },
     {
       "id": "h1-l22-s15",
@@ -5541,7 +5583,10 @@
         "饭|fan4"
       ],
       "spoken": "ta1/wan3 shang5/bu4/chi1/fan4 .",
-      "de": "Abends isst er nichts."
+      "de": "Abends isst er nichts.",
+      "alt": [
+        "晚上他不吃饭。"
+      ]
     },
     {
       "id": "h1-l22-s18",
@@ -5554,7 +5599,10 @@
         "什么|shen2 me5"
       ],
       "spoken": "zhong1 wu3/ni2/xiang3/chi1/shen2 me5 ?",
-      "de": "Was möchtest du mittags essen?"
+      "de": "Was möchtest du mittags essen?",
+      "alt": [
+        "你中午想吃什么？"
+      ]
     },
     {
       "id": "h1-l22-s19",
@@ -5585,7 +5633,10 @@
         "面包|mian4 bao1"
       ],
       "spoken": "wo2/zao3 shang5/chi1/ji1 dan4/he2/mian4 bao1 .",
-      "de": "Morgens esse ich Eier und Brot."
+      "de": "Morgens esse ich Eier und Brot.",
+      "alt": [
+        "早上我吃鸡蛋和面包。"
+      ]
     },
     {
       "id": "h1-l22-s21",
@@ -6017,7 +6068,11 @@
         "起床|qi3 chuang2"
       ],
       "spoken": "wo2/zao3 shang5/qi1/dian2/qi3 chuang2 .",
-      "de": "Ich stehe morgens um sieben auf."
+      "de": "Ich stehe morgens um sieben auf.",
+      "alt": [
+        "早上我七点起床。",
+        "早上七点我起床。"
+      ]
     },
     {
       "id": "h1-l25-s07",
@@ -6030,7 +6085,10 @@
         "睡觉|shui4 jiao4"
       ],
       "spoken": "ni2/wan3 shang5/ji2/dian3/shui4 jiao4 ?",
-      "de": "Um wie viel Uhr gehst du abends schlafen?"
+      "de": "Um wie viel Uhr gehst du abends schlafen?",
+      "alt": [
+        "晚上你几点睡觉？"
+      ]
     },
     {
       "id": "h1-l25-s08",
@@ -6044,7 +6102,11 @@
         "睡觉|shui4 jiao4"
       ],
       "spoken": "wo2/wan3 shang5/shi2/yi1/dian3/shui4 jiao4 .",
-      "de": "Ich gehe um elf Uhr abends schlafen."
+      "de": "Ich gehe um elf Uhr abends schlafen.",
+      "alt": [
+        "晚上我十一点睡觉。",
+        "晚上十一点我睡觉。"
+      ]
     },
     {
       "id": "h1-l25-s09",
@@ -6058,7 +6120,11 @@
         "家|jia1"
       ],
       "spoken": "wo3/xia4 wu3/san1/dian3/zai4/jia1 .",
-      "de": "Um drei Uhr nachmittags bin ich zu Hause."
+      "de": "Um drei Uhr nachmittags bin ich zu Hause.",
+      "alt": [
+        "下午我三点在家。",
+        "下午三点我在家。"
+      ]
     },
     {
       "id": "h1-l25-s10",
@@ -6070,7 +6136,10 @@
         "学校|xue2 xiao4"
       ],
       "spoken": "wo3/shang4 wu3/zai4/xue2 xiao4 .",
-      "de": "Vormittags bin ich an der Uni."
+      "de": "Vormittags bin ich an der Uni.",
+      "alt": [
+        "上午我在学校。"
+      ]
     },
     {
       "id": "h1-l25-s11",
@@ -6095,7 +6164,10 @@
         "起床|qi3 chuang2"
       ],
       "spoken": "wo3/liu4/dian3/ban4/qi3 chuang2 .",
-      "de": "Ich stehe um halb sieben auf."
+      "de": "Ich stehe um halb sieben auf.",
+      "alt": [
+        "六点半我起床。"
+      ]
     },
     {
       "id": "h1-l25-s13",
@@ -6108,7 +6180,10 @@
         "睡觉|shui4 jiao4"
       ],
       "spoken": "wo3/di4 di5/jiu2/dian3/shui4 jiao4 .",
-      "de": "Mein jüngerer Bruder geht um neun schlafen."
+      "de": "Mein jüngerer Bruder geht um neun schlafen.",
+      "alt": [
+        "九点我弟弟睡觉。"
+      ]
     },
     {
       "id": "h1-l25-s14",
@@ -6160,7 +6235,10 @@
         "哪儿|na3 r5"
       ],
       "spoken": "ni3/xia4 wu3/zai4/na3 r5 ?",
-      "de": "Wo bist du am Nachmittag?"
+      "de": "Wo bist du am Nachmittag?",
+      "alt": [
+        "下午你在哪儿？"
+      ]
     },
     {
       "id": "h1-l25-s18",
@@ -6174,7 +6252,11 @@
         "超市|chao1 shi4"
       ],
       "spoken": "wo3 men5/xia4 wu3/si4/dian3/qu4/chao1 shi4 .",
-      "de": "Wir gehen um vier Uhr nachmittags in den Supermarkt."
+      "de": "Wir gehen um vier Uhr nachmittags in den Supermarkt.",
+      "alt": [
+        "下午我们四点去超市。",
+        "下午四点我们去超市。"
+      ]
     },
     {
       "id": "h1-l25-s19",
@@ -6201,7 +6283,10 @@
         "工作|gong1 zuo4"
       ],
       "spoken": "wo3/ma1 ma5/shang4 wu3/zai4/da4 xue2/gong1 zuo4 .",
-      "de": "Meine Mutter arbeitet vormittags an der Uni."
+      "de": "Meine Mutter arbeitet vormittags an der Uni.",
+      "alt": [
+        "上午我妈妈在大学工作。"
+      ]
     },
     {
       "id": "h1-l25-s21",
@@ -6398,7 +6483,10 @@
         "吗|ma5"
       ],
       "spoken": "ming2 tian1/ni3/qu4/xue2 xiao4/ma5 ?",
-      "de": "Gehst du morgen zur Uni?"
+      "de": "Gehst du morgen zur Uni?",
+      "alt": [
+        "你明天去学校吗？"
+      ]
     },
     {
       "id": "h1-l26-s11",
@@ -6438,7 +6526,10 @@
         "学校|xue2 xiao4"
       ],
       "spoken": "xing1 qi1 tian1/wo3/bu2/qu4/xue2 xiao4 .",
-      "de": "Sonntags gehe ich nicht zur Uni."
+      "de": "Sonntags gehe ich nicht zur Uni.",
+      "alt": [
+        "我星期天不去学校。"
+      ]
     },
     {
       "id": "h1-l26-s14",
@@ -6452,7 +6543,10 @@
         "吗|ma5"
       ],
       "spoken": "xing1 qi1/yi1/ni3/zai4/xue2 xiao4/ma5 ?",
-      "de": "Bist du am Montag an der Uni?"
+      "de": "Bist du am Montag an der Uni?",
+      "alt": [
+        "你星期一在学校吗？"
+      ]
     },
     {
       "id": "h1-l26-s15",
@@ -6491,7 +6585,10 @@
         "电影院|dian4 ying3 yuan4"
       ],
       "spoken": "wo3 men5/xing1 qi1 tian1/qu4/dian4 ying3 yuan4 .",
-      "de": "Am Sonntag gehen wir ins Kino."
+      "de": "Am Sonntag gehen wir ins Kino.",
+      "alt": [
+        "星期天我们去电影院。"
+      ]
     },
     {
       "id": "h1-l26-s18",
@@ -6520,7 +6617,10 @@
         "吗|ma5"
       ],
       "spoken": "xing1 qi1 ri4/ni3/zai4/jia1/ma5 ?",
-      "de": "Bist du am Sonntag zu Hause?"
+      "de": "Bist du am Sonntag zu Hause?",
+      "alt": [
+        "你星期日在家吗？"
+      ]
     },
     {
       "id": "h1-l26-s20",
@@ -6578,7 +6678,10 @@
         "中国|zhong1 guo2"
       ],
       "spoken": "ta1/ming2 nian2/lai2/zhong1 guo2 .",
-      "de": "Er kommt nächstes Jahr nach China."
+      "de": "Er kommt nächstes Jahr nach China.",
+      "alt": [
+        "明年他来中国。"
+      ]
     },
     {
       "id": "h1-l27-s03",
@@ -6602,7 +6705,10 @@
         "时间|shi2 jian1"
       ],
       "spoken": "wo3/jin1 tian1/mei2 you3/shi2 jian1 .",
-      "de": "Ich habe heute keine Zeit."
+      "de": "Ich habe heute keine Zeit.",
+      "alt": [
+        "今天我没有时间。"
+      ]
     },
     {
       "id": "h1-l27-s05",
@@ -6618,7 +6724,10 @@
         "中学|zhong1 xue2"
       ],
       "spoken": "wo3/er2 zi5/qu4 nian2/zai4/xiao3 xue2 , jin1 nian2/zai4/zhong1 xue2 .",
-      "de": "Mein Sohn war letztes Jahr in der Grundschule, dieses Jahr ist er auf der weiterführenden Schule."
+      "de": "Mein Sohn war letztes Jahr in der Grundschule, dieses Jahr ist er auf der weiterführenden Schule.",
+      "alt": [
+        "去年我儿子在小学，今年在中学。"
+      ]
     },
     {
       "id": "h1-l27-s06",
@@ -6663,7 +6772,12 @@
         "汉语|han4 yu3"
       ],
       "spoken": "bai2 tian1/wo3/gong1 zuo4 , wan3 shang5/wo3/xue2/han4 yu3 .",
-      "de": "Tagsüber arbeite ich, abends lerne ich Chinesisch."
+      "de": "Tagsüber arbeite ich, abends lerne ich Chinesisch.",
+      "alt": [
+        "白天我工作，我晚上学汉语。",
+        "我白天工作，晚上我学汉语。",
+        "我白天工作，我晚上学汉语。"
+      ]
     },
     {
       "id": "h1-l27-s09",
@@ -6779,7 +6893,10 @@
         "学习|xue2 xi2"
       ],
       "spoken": "ming2 nian2/wo3/hai2/zai4/zhong1 guo2/xue2 xi2 .",
-      "de": "Nächstes Jahr studiere ich noch in China."
+      "de": "Nächstes Jahr studiere ich noch in China.",
+      "alt": [
+        "我明年还在中国学习。"
+      ]
     },
     {
       "id": "h1-l27-s18",
@@ -6794,7 +6911,10 @@
         "吗|ma5"
       ],
       "spoken": "ming2 nian2/ni3/hai2/zai4/bei3 jing1/gong1 zuo4/ma5 ?",
-      "de": "Arbeitest du nächstes Jahr noch in Peking?"
+      "de": "Arbeitest du nächstes Jahr noch in Peking?",
+      "alt": [
+        "你明年还在北京工作吗？"
+      ]
     },
     {
       "id": "h1-l27-s19",
@@ -6818,7 +6938,10 @@
         "家|jia1"
       ],
       "spoken": "wo3/bai2 tian1/bu2/zai4/jia1 .",
-      "de": "Tagsüber bin ich nicht zu Hause."
+      "de": "Tagsüber bin ich nicht zu Hause.",
+      "alt": [
+        "白天我不在家。"
+      ]
     },
     {
       "id": "h1-l27-s21",
@@ -6833,7 +6956,10 @@
         "中国|zhong1 guo2"
       ],
       "spoken": "ming2 nian2/wo3/ba4 ba5/ma1 ma5/ye3/lai2/zhong1 guo2 .",
-      "de": "Nächstes Jahr kommen auch meine Eltern nach China."
+      "de": "Nächstes Jahr kommen auch meine Eltern nach China.",
+      "alt": [
+        "我爸爸妈妈明年也来中国。"
+      ]
     },
     {
       "id": "h1-l27-s22",
@@ -6846,7 +6972,10 @@
         "北京|bei3 jing1"
       ],
       "spoken": "qu4 nian2/wo3/bu2/zai4/bei3 jing1 .",
-      "de": "Letztes Jahr war ich nicht in Peking."
+      "de": "Letztes Jahr war ich nicht in Peking.",
+      "alt": [
+        "我去年不在北京。"
+      ]
     },
     {
       "id": "h1-l27-s23",
@@ -6899,7 +7028,10 @@
         "下班|xia4 ban1"
       ],
       "spoken": "wo3/ba1/dian3/shang4 ban1 , wu2/dian3/xia4 ban1 .",
-      "de": "Ich gehe um acht zur Arbeit und habe um fünf Feierabend."
+      "de": "Ich gehe um acht zur Arbeit und habe um fünf Feierabend.",
+      "alt": [
+        "八点我上班，五点下班。"
+      ]
     },
     {
       "id": "h1-l28-s03",
@@ -6912,7 +7044,10 @@
       ],
       "spoken": "wo3 men5/jiu2/dian3/shang4 ke4 .",
       "de": "Unser Unterricht beginnt um neun.",
-      "lit": "Wir neun Uhr gehen in den Unterricht."
+      "lit": "Wir neun Uhr gehen in den Unterricht.",
+      "alt": [
+        "九点我们上课。"
+      ]
     },
     {
       "id": "h1-l28-s04",
@@ -6925,7 +7060,10 @@
         "课|ke4"
       ],
       "spoken": "jin1 tian1/wo3/shang4/zhong1 wen2/ke4 .",
-      "de": "Heute habe ich Chinesischunterricht."
+      "de": "Heute habe ich Chinesischunterricht.",
+      "alt": [
+        "我今天上中文课。"
+      ]
     },
     {
       "id": "h1-l28-s05",
@@ -6938,7 +7076,11 @@
         "下课|xia4 ke4"
       ],
       "spoken": "wo3/xia4 wu3/san1/dian3/xia4 ke4 .",
-      "de": "Mein Unterricht ist um drei Uhr nachmittags aus."
+      "de": "Mein Unterricht ist um drei Uhr nachmittags aus.",
+      "alt": [
+        "下午我三点下课。",
+        "下午三点我下课。"
+      ]
     },
     {
       "id": "h1-l28-s06",
@@ -7001,7 +7143,10 @@
         "忙|mang2"
       ],
       "spoken": "wo3/jin1 tian1/hen3/mang2 .",
-      "de": "Ich bin heute sehr beschäftigt."
+      "de": "Ich bin heute sehr beschäftigt.",
+      "alt": [
+        "今天我很忙。"
+      ]
     },
     {
       "id": "h1-l28-s11",
@@ -7041,7 +7186,10 @@
         "公司|gong1 si1"
       ],
       "spoken": "wo3/qi1/dian3/ban4/dao4/gong1 si1 .",
-      "de": "Ich komme um halb acht in der Firma an."
+      "de": "Ich komme um halb acht in der Firma an.",
+      "alt": [
+        "七点半我到公司。"
+      ]
     },
     {
       "id": "h1-l28-s31",
@@ -7056,7 +7204,11 @@
       ],
       "spoken": "wo2/mei3/tian1/ba1/dian3/shang4 ban1 .",
       "de": "Ich gehe jeden Tag um acht zur Arbeit.",
-      "note": "每 (měi) heißt „jeder, jede, jedes“: 每天 jeden Tag."
+      "note": "每 (měi) heißt „jeder, jede, jedes“: 每天 jeden Tag.",
+      "alt": [
+        "每天我八点上班。",
+        "每天八点我上班。"
+      ]
     },
     {
       "id": "h1-l28-s14",
@@ -7069,7 +7221,10 @@
         "上学|shang4 xue2"
       ],
       "spoken": "wo3/di4 di5/qi1/dian3/shang4 xue2 .",
-      "de": "Mein jüngerer Bruder geht um sieben zur Schule."
+      "de": "Mein jüngerer Bruder geht um sieben zur Schule.",
+      "alt": [
+        "七点我弟弟上学。"
+      ]
     },
     {
       "id": "h1-l28-s15",
@@ -7080,7 +7235,10 @@
         "休息|xiu1 xi5"
       ],
       "spoken": "xing1 qi1 tian1/wo3/xiu1 xi5 .",
-      "de": "Sonntags habe ich frei."
+      "de": "Sonntags habe ich frei.",
+      "alt": [
+        "我星期天休息。"
+      ]
     },
     {
       "id": "h1-l28-s16",
@@ -7106,7 +7264,10 @@
         "饭|fan4"
       ],
       "spoken": "wo3/zhong1 wu3/hui2/jia1/chi1/fan4 .",
-      "de": "Mittags gehe ich zum Essen nach Hause."
+      "de": "Mittags gehe ich zum Essen nach Hause.",
+      "alt": [
+        "中午我回家吃饭。"
+      ]
     },
     {
       "id": "h1-l28-s18",
@@ -7130,7 +7291,10 @@
         "课|ke4"
       ],
       "spoken": "wo3 men5/jin1 tian1/mei2 you3/ke4 .",
-      "de": "Wir haben heute keinen Unterricht."
+      "de": "Wir haben heute keinen Unterricht.",
+      "alt": [
+        "今天我们没有课。"
+      ]
     },
     {
       "id": "h1-l28-s20",
@@ -7143,7 +7307,10 @@
         "忙|mang2"
       ],
       "spoken": "ni3/ming2 tian1/mang2/bu5/mang2 ?",
-      "de": "Bist du morgen beschäftigt?"
+      "de": "Bist du morgen beschäftigt?",
+      "alt": [
+        "明天你忙不忙？"
+      ]
     },
     {
       "id": "h1-l28-s21",
@@ -7170,7 +7337,10 @@
         "吗|ma5"
       ],
       "spoken": "ni3/jin1 tian1/bu2/shang4 ban1/ma5 ?",
-      "de": "Gehst du heute nicht zur Arbeit?"
+      "de": "Gehst du heute nicht zur Arbeit?",
+      "alt": [
+        "今天你不上班吗？"
+      ]
     },
     {
       "id": "h1-l28-s23",
@@ -7210,7 +7380,10 @@
         "上课|shang4 ke4"
       ],
       "spoken": "wo3/qi1/dian3/dao4/xue2 xiao4 , ba1/dian3/shang4 ke4 .",
-      "de": "Ich komme um sieben an der Uni an, um acht beginnt der Unterricht."
+      "de": "Ich komme um sieben an der Uni an, um acht beginnt der Unterricht.",
+      "alt": [
+        "七点我到学校，八点上课。"
+      ]
     },
     {
       "id": "h1-l28-s26",
@@ -7222,7 +7395,10 @@
         "课|ke4"
       ],
       "spoken": "wo3/xia4 wu3/mei2 you3/ke4 .",
-      "de": "Ich habe nachmittags keine Vorlesungen."
+      "de": "Ich habe nachmittags keine Vorlesungen.",
+      "alt": [
+        "下午我没有课。"
+      ]
     },
     {
       "id": "h1-l28-s27",
@@ -7235,7 +7411,10 @@
         "忙|mang2"
       ],
       "spoken": "wo3 men5/jin1 tian1/dou1/hen3/mang2 .",
-      "de": "Wir haben heute alle viel zu tun."
+      "de": "Wir haben heute alle viel zu tun.",
+      "alt": [
+        "今天我们都很忙。"
+      ]
     },
     {
       "id": "h1-l28-s28",
@@ -7248,7 +7427,10 @@
         "忙|mang2"
       ],
       "spoken": "mei2 guan1 xi5 , wo3/jin1 tian1/bu4/mang2 .",
-      "de": "Macht nichts, ich habe heute nicht viel zu tun."
+      "de": "Macht nichts, ich habe heute nicht viel zu tun.",
+      "alt": [
+        "没关系，今天我不忙。"
+      ]
     },
     {
       "id": "h1-l28-s29",
@@ -7288,7 +7470,11 @@
         "起床|qi3 chuang2"
       ],
       "spoken": "wo2/mei3/tian1/qi1/dian2/qi3 chuang2 .",
-      "de": "Ich stehe jeden Tag um sieben auf."
+      "de": "Ich stehe jeden Tag um sieben auf.",
+      "alt": [
+        "每天我七点起床。",
+        "每天七点我起床。"
+      ]
     },
     {
       "id": "h1-l30-s01",
@@ -8346,7 +8532,10 @@
         "电视|dian4 shi4"
       ],
       "spoken": "wan3 shang5/wo3/kan4/dian4 shi4 .",
-      "de": "Abends sehe ich fern."
+      "de": "Abends sehe ich fern.",
+      "alt": [
+        "我晚上看电视。"
+      ]
     },
     {
       "id": "h1-l34-s04",
@@ -8569,7 +8758,10 @@
         "歌|ge1"
       ],
       "spoken": "wo2/zao3 shang5/ting1/zhong1 wen2/ge1 .",
-      "de": "Morgens höre ich chinesische Lieder."
+      "de": "Morgens höre ich chinesische Lieder.",
+      "alt": [
+        "早上我听中文歌。"
+      ]
     },
     {
       "id": "h1-l34-s21",
@@ -8671,7 +8863,10 @@
         "吗|ma5"
       ],
       "spoken": "ni3/ming2 tian1/neng2/lai2/ma5 ?",
-      "de": "Kannst du morgen kommen?"
+      "de": "Kannst du morgen kommen?",
+      "alt": [
+        "明天你能来吗？"
+      ]
     },
     {
       "id": "h1-l35-s06",
@@ -8686,7 +8881,10 @@
         "来|lai2"
       ],
       "spoken": "wo3/ming2 tian1/you3/shi4 , bu4/neng2/lai2 .",
-      "de": "Ich habe morgen etwas vor und kann nicht kommen."
+      "de": "Ich habe morgen etwas vor und kann nicht kommen.",
+      "alt": [
+        "明天我有事，不能来。"
+      ]
     },
     {
       "id": "h1-l35-s07",
@@ -8811,7 +9009,10 @@
       ],
       "spoken": "wo3/ming2 tian1/wen4/wang2/lao3 shi1/zhe4 ge5/wen4 ti2 .",
       "de": "Ich frage morgen Herrn Wang danach.",
-      "lit": "Ich frage morgen Herrn Wang diese Frage."
+      "lit": "Ich frage morgen Herrn Wang diese Frage.",
+      "alt": [
+        "明天我问王老师这个问题。"
+      ]
     },
     {
       "id": "h1-l35-s13",
@@ -8854,7 +9055,10 @@
         "上课|shang4 ke4"
       ],
       "spoken": "wang2/lao3 shi1/jin1 tian1/bu4/neng2/shang4 ke4 .",
-      "de": "Herr Wang kann heute keinen Unterricht halten."
+      "de": "Herr Wang kann heute keinen Unterricht halten.",
+      "alt": [
+        "今天王老师不能上课。"
+      ]
     },
     {
       "id": "h1-l35-s16",
@@ -9317,7 +9521,10 @@
         "学校|xue2 xiao4"
       ],
       "spoken": "wo2/wan3 shang5/zuo4/chu1 zu1 che1/hui2/xue2 xiao4 .",
-      "de": "Am Abend fahre ich mit dem Taxi zur Uni zurück."
+      "de": "Am Abend fahre ich mit dem Taxi zur Uni zurück.",
+      "alt": [
+        "晚上我坐出租车回学校。"
+      ]
     },
     {
       "id": "h1-l36-s05",
@@ -10189,7 +10396,10 @@
         "了|le5"
       ],
       "spoken": "zuo2 tian1/wo3/qu4/chao1 shi4/le5 .",
-      "de": "Gestern war ich im Supermarkt."
+      "de": "Gestern war ich im Supermarkt.",
+      "alt": [
+        "我昨天去超市了。"
+      ]
     },
     {
       "id": "h1-l39-s20",
@@ -10203,7 +10413,10 @@
         "吗|ma5"
       ],
       "spoken": "zuo2 tian1/ni3/kan4/dian4 shi4/le5/ma5 ?",
-      "de": "Hast du gestern ferngesehen?"
+      "de": "Hast du gestern ferngesehen?",
+      "alt": [
+        "你昨天看电视了吗？"
+      ]
     },
     {
       "id": "h1-l39-s21",
@@ -10756,7 +10969,10 @@
         "吧|ba5"
       ],
       "spoken": "wo3 men5/ming2 tian1/zai4/shuo1/ba5 .",
-      "de": "Lass uns morgen weiter darüber reden."
+      "de": "Lass uns morgen weiter darüber reden.",
+      "alt": [
+        "明天我们再说吧。"
+      ]
     },
     {
       "id": "h1-l41-s08",
@@ -10906,7 +11122,10 @@
         "上课|shang4 ke4"
       ],
       "spoken": "ni3/ming2 tian1/bu2 yao4/qu4/shang4 ke4 .",
-      "de": "Geh morgen nicht zum Unterricht."
+      "de": "Geh morgen nicht zum Unterricht.",
+      "alt": [
+        "明天你不要去上课。"
+      ]
     },
     {
       "id": "h1-l41-s18",
@@ -10976,7 +11195,10 @@
       ],
       "spoken": "wo3 men5/xing1 qi1/liu4/qu4/wan2/ba5 !",
       "de": "Lass uns am Samstag einen Ausflug machen!",
-      "lit": "Wir gehen Samstag spielen!"
+      "lit": "Wir gehen Samstag spielen!",
+      "alt": [
+        "星期六我们去玩吧！"
+      ]
     },
     {
       "id": "h1-l41-s23",
@@ -11044,7 +11266,10 @@
         "吧|ba5"
       ],
       "spoken": "mei2 guan1 xi5 , wo3 men5/xing1 qi1 tian1/zai4/qu4/ba5 .",
-      "de": "Macht nichts, dann gehen wir eben am Sonntag."
+      "de": "Macht nichts, dann gehen wir eben am Sonntag.",
+      "alt": [
+        "没关系，星期天我们再去吧。"
+      ]
     },
     {
       "id": "h1-l41-s28",

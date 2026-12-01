@@ -6,9 +6,11 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
+import type { Sentence } from '../src/lib/content.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
+import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
 import { checkWordParts } from './content/parts-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkPlans, courseIndex, type CourseFiles } from './content/plan-rules.ts'
@@ -120,6 +122,21 @@ section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
     : undefined
   if (!levels.size && !extra) return { summary: 'noch keine Lerninhalte', problems: [] }
   return checkCourse({ levels: [...levels.values()], extra, extraExceptions, hsk, readings, exceptions, today })
+})
+
+// Wortstellung beim Satzbau (Regeln: scripts/content/order-rules.ts): Wo Zeitangabe und Subjekt die Plätze tauschen
+// können, stehen beide Stellungen unter `alt`, oder order-exceptions.json begründet, warum nicht
+const ORDER_EXCEPTIONS = 'scripts/content/order-exceptions.json'
+section('Satzbau: Zeitangabe vor oder nach dem Subjekt', () => {
+  const sentences = files
+    .filter((f) => /^content\/hsk\d+\/sentences\.json$/.test(f))
+    .flatMap((f) => readJson<{ sentences?: Sentence[] }>(f).sentences ?? [])
+  const extra = files.includes(EXTRA) ? (readJson<{ words?: { s?: string; k?: string }[] }>(EXTRA).words ?? []) : []
+  const names = new Set(extra.filter((w) => w.k === 'name').map((w) => w.s))
+  const exceptions = fs.existsSync(path.join(ROOT, ORDER_EXCEPTIONS)) ? readJson<OrderExceptions>(ORDER_EXCEPTIONS) : {}
+  const problems = checkTimeOrders(sentences, (h) => names.has(h), exceptions)
+  const withAlt = sentences.filter((s) => s.alt?.length).length
+  return { summary: `${sentences.length} Sätze, ${withAlt} mit weiterer Wortstellung`, problems }
 })
 
 // Satzbau in jeder Runde (Regeln: scripts/content/plan-rules.ts): die Planung der App mit den echten Lerninhalten

@@ -586,11 +586,17 @@
         {@const front = feedback.marks?.[0] === 0}
         <p class="fb-why">
           <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
-          <span>{feedback.note === 'anrede' ? 'Die Anrede kann vorn oder hinten stehen.' : 'Deine Wortstellung geht auch.'}</span>
+          <span
+            >{feedback.note === 'anrede'
+              ? 'Die Anrede kann vorn oder hinten stehen.'
+              : feedback.note === 'zeit'
+                ? 'Die Zeitangabe darf vor oder nach dem Subjekt stehen.'
+                : 'Deine Wortstellung geht auch.'}</span
+          >
         </p>
         <div class="fb-sentence fb-model">
           <p class="fb-model-label">
-            {feedback.note === 'anrede' ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:` : 'Meistens sagt man es so:'}
+            {feedback.note === 'anrede' ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:` : feedback.note === 'zeit' ? 'Im Kurs steht es so:' : 'Meistens sagt man es so:'}
           </p>
           <SentenceText {s} size="sm" pinyin marks={feedback.marks} />
           <p class="fb-text">{s.de}</p>
