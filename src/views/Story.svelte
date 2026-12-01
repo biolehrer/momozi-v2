@@ -64,6 +64,7 @@
   import {
     chatSides,
     choiceDeck,
+    fittingLines,
     gapChoices,
     otherFitting,
     namedLines,
@@ -149,6 +150,8 @@
   })
   /** Gespräch: Zeile mit eigener Aufnahme (Stimme ihres Sprechers); Geschichten bleiben ohne Vorlesen */
   const voiced = (line: TextLine) => chat && !!sentenceAudioUrl(line)
+  /** Ton einer Zeile vorab laden, im Rollenspiel auch den der zweiten passenden Antwort */
+  const preloadLine = (line: TextLine) => fittingLines(line).forEach((l) => voiced(l) && preloadSentence(l))
   /** „Gerade nicht hören“ an oder aus (Zahnrad); an hält auch, was gerade spielt */
   function setHearingPaused(paused: boolean) {
     hearing.paused = paused
@@ -272,7 +275,7 @@
     await tick()
     window.scrollTo({ top: 0 })
     if (playing && !revealed) {
-      text?.lines.slice(0, 2).forEach((l) => voiced(l) && preloadSentence(l))
+      text?.lines.slice(0, 2).forEach(preloadLine)
       revealNext()
     }
   }
@@ -302,7 +305,7 @@
     // die neue Nachricht spielt von selbst (wenn sie darf), die übernächste lädt schon
     if (autoplayOn() && voiced(said)) void playSentence(said)
     const after = text.lines[revealed]
-    if (after && voiced(after)) preloadSentence(after)
+    if (after) preloadLine(after)
     await tick()
     // steht unten gleich die Wahl der Antwort, rückt das Gespräch darüber (siehe $effect unten)
     if (choosing) return
