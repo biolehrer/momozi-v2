@@ -4,7 +4,8 @@
   // Darunter die Grundlagen als Kacheln: Pinyin lernen (kurzer Pfad in Etappen und die Silbentabelle, #/pinyin,
   // views/pinyin/), Töne (Erklärung und Hörübung, #/toene), Zeichen üben (eigener Bereich aus Momozì mit Schreiben,
   // Abfragen, Wortsuche und Decks, #/zeichen, views/zeichen/), Grammatik (die Regeln aus dem Lernpfad nachlesen und mit
-  // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte). Sprechen hat bewusst keine Kachel: Ohne KI klappt
+  // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte), je Stufe ein Probetest im Format der echten
+  // HSK-Prüfung mit Uhr (#/probetest?stufe=N, views/MockExam.svelte). Sprechen hat bewusst keine Kachel: Ohne KI klappt
   // die Prüfung nur ungefähr, deshalb gibt es Sprechübungen nur verstreut in den Runden; die Versuchsseite (#/sprechen)
   // liegt bei den Test-Schaltern in den Optionen. Der Bereich mit Clips echter Sprecher (#/clips, lib/clips.ts) ruht und hat vorerst keine Kachel. Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
   // Die Übungen dahinter gehören zu keiner Einheit und nehmen die Akzentfarbe Siegelrot (Knöpfe, Balken, Auswahl).
@@ -12,6 +13,7 @@
   import Icon from '../components/Icon.svelte'
   import { course } from '../lib/course.svelte'
   import { dueSummary } from '../lib/memory'
+  import { mockReady } from '../lib/mock-exam'
   import { progress } from '../lib/progress.svelte'
   import { go } from '../lib/router.svelte'
 
@@ -20,6 +22,8 @@
   const summary = $derived(dueSummary(progress.items.values(), Date.now()))
   const due = $derived(summary.words + summary.sentences)
   const hasItems = $derived(progress.items.size > 0)
+  /** Stufen mit Probetest (alle Teile ohne Bilder haben geprüfte Aufgaben) */
+  const mockLevels = [...data.mock].flatMap(([lv, f]) => (mockReady(f) ? [lv] : []))
 
   const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
 
@@ -81,6 +85,13 @@
         <span class="tile-title">Grammatik</span>
         <span class="tile-sub">Regeln nachlesen und mit Sätzen üben</span>
       </button>
+      {#each mockLevels as lv (lv)}
+        <button class="tile hue-3" onclick={() => go(`/probetest?stufe=${lv}`)}>
+          <span class="tile-icon" aria-hidden="true"><Icon name="clock" size={26} /></span>
+          <span class="tile-title">Probetest HSK {lv}</span>
+          <span class="tile-sub">Aufgaben wie in der echten Prüfung, mit Uhr</span>
+        </button>
+      {/each}
     </div>
   </div>
 </div>

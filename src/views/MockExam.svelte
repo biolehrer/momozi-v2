@@ -1,0 +1,1720 @@
+<script lang="ts">
+  // Probetest im Format der offiziellen HSK-Prüfung (#/probetest?stufe=N, lib/mock-exam.ts) als Vollbild ohne
+  // Tab-Leiste. Anders als der Abschlusstest (views/Exam.svelte) übt er die Aufgabenformen und den Zeitdruck der echten
+  // Prüfung, mit eigenen Aufgaben (content/hskN/mock-exam.json). Ablauf: Startseite, kleine Frage nach Pinyin (in der
+  // Prüfung für HSK 1 und 2 steht es über allen Zeichen, darum ist „Mit Pinyin“ vorgewählt), dann die Teile in
+  // Prüfungsreihenfolge, jeder mit einem Fenster davor (worum es geht und das Beispiel, wie es im Prüfungsheft steht).
+  // Hören läuft von selbst: Jede Aufgabe kommt zweimal (Zeilen in der Stimme ihrer Rolle), danach läuft die Antwortzeit
+  // als Balken ab und es geht weiter; zurück geht es nicht. Im Lesen läuft oben eine Uhr für alle Lese-Aufgaben
+  // zusammen; man springt über die Leiste unten frei zwischen ihnen. Ist die Zeit um, wird abgegeben. Rückmeldung erst
+  // am Ende: Punkte, Hören und Lesen, die Teile, die Grenze der bisherigen HSK 1 als Anhalt und jede Aufgabe mit Text,
+  // Übersetzung und Lösung (Höraufgaben zum Nachhören).
+  // Jede Antwort ist sofort gespeichert (progress.svelte.ts saveMock). Unterbricht man (Schließen, App im Hintergrund),
+  // beginnt eine Höraufgabe beim Weitermachen von vorn; die Uhr im Lesen hält an.
+  import { onDestroy, onMount, tick } from 'svelte'
+  import Hanzi from '../components/Hanzi.svelte'
+  import Icon from '../components/Icon.svelte'
+  import Pinyin from '../components/Pinyin.svelte'
+  import Popup from '../components/Popup.svelte'
+  import QuickMenu from '../components/QuickMenu.svelte'
+  import SentenceText from '../components/SentenceText.svelte'
+  import CountUp from '../components/CountUp.svelte'
+  import { audio, canPlaySentence, playSentence, preloadSentence, stopAudio } from '../lib/audio.svelte'
+  import type { HeardLine, MockExamFile, TextLine } from '../lib/content'
+  import { course } from '../lib/course.svelte'
+  import { haptic } from '../lib/haptics'
+  import {
+    LETTERS,
+    MOCK_ANSWER_TIME,
+    MOCK_HEAR_PAUSE,
+    MOCK_HEAR_PLAYS,
+    MOCK_PARTS,
+    MOCK_PICTURE_PARTS,
+    MOCK_QUESTION_PAUSE,
+    OLD_HSK_PASS,
+    SECTION_NAMES,
+    canVisit,
+    choicesOf,
+    clock,
+    exampleSolution,
+    mockReady,
+    mockResult,
+    mockTasks,
+    newMockState,
+    partOf,
+    pickSets,
+    readTime,
+    resumeMock,
+    sectionRange,
+    setById,
+    solutionOf,
+    startsPart,
+    type MockForm,
+    type MockResult,
+    type MockSets,
+    type MockState,
+    type MockTask,
+  } from '../lib/mock-exam'
+  import { finishMock, loadMock, saveMock } from '../lib/progress.svelte'
+  import { makeRng, seedFrom } from '../lib/rng'
+  import { back, route } from '../lib/router.svelte'
+
+  const data = course.data!
+  const level = Number(route.query.get('stufe') ?? '1')
+  const EMPTY: MockExamFile = { level, hearReply: [], hearQuestion: [], readReply: [], readGap: [], readText: [] }
+  const file: MockExamFile = data.mock.get(level) ?? EMPTY
+  const exists = mockReady(file)
+  const tasks = mockTasks()
+  const hoeren = sectionRange('hoeren')
+  const lesen = sectionRange('lesen')
+  const readMinutes = Math.round(readTime() / 60_000)
+  const inHoeren = (i: number) => i < hoeren.end
+  const NUMBERS = ['null', 'ein', 'zwei', 'drei', 'vier', 'fünf']
+
+  /** Zeilen, die eine Höraufgabe vorspielt: die Frage, in Teil 4 erst die Aussage und dann die Frage */
+  function heardLines(form: MockForm, set: string, item: number | 'example'): HeardLine[] {
+    if (form === 'hearReply') {
+      const s = setById(file, 'hearReply', set)
+      const it = item === 'example' ? s?.example : s?.items[item]
+      return it ? [it.ask] : []
+    }
+    if (form === 'hearQuestion') {
+      const s = setById(file, 'hearQuestion', set)
+      const it = item === 'example' ? s?.example : s?.items[item]
+      return it ? [it.say, it.ask] : []
+    }
+    return []
+  }
+  /** Zeile mit ihrer Rolle abspielen: Sie behält die Stimme, auch wenn eine andere gewählt ist (lib/audio-voice.ts) */
+  const voiced = (l: HeardLine) => ({ ...l, who: l.voice })
+  /** alle Zeilen eines Hör-Satzes lassen sich abspielen (eigene Aufnahme oder aus Wort-Aufnahmen) */
+  function playable(form: 'hearReply' | 'hearQuestion', id: string): boolean {
+    const s = setById(file, form, id)
+    if (!s) return false
+    const items = ['example' as const, ...s.items.keys()]
+    return items.every((it) => heardLines(form, id, it).every((l) => canPlaySentence(voiced(l))))
+  }
+  /** was sich gerade starten lässt: nur Hör-Sätze, die sich vollständig abspielen lassen */
+  const usable = $derived.by((): MockExamFile => {
+    void audio.stamp
+    if (!audio.ready) return EMPTY
+    return {
+      ...file,
+      hearReply: file.hearReply.filter((s) => playable('hearReply', s.id)),
+      hearQuestion: file.hearQuestion.filter((s) => playable('hearQuestion', s.id)),
+    }
+  })
+  const audioOk = $derived(mockReady(usable))
+
+  let phase = $state<'loading' | 'start' | 'run' | 'result'>('loading')
+  let saved = $state.raw<MockState | null>(null)
+  let last: Partial<MockSets> | undefined
+  let attempt = $state.raw<MockState | null>(null)
+  /** verbleibende Lesezeit (ms); gespeichert wird sie mit dem Versuch */
+  let left = $state(readTime())
+  /** Aufgabe, die zu sehen ist (oder vor der das Fenster steht) */
+  let at = $state(0)
+  /** Fenster statt einer Aufgabe: vor einem Teil, Pause im Hören, vor der Abgabe */
+  let panel = $state.raw<{ kind: 'intro'; form: MockForm } | { kind: 'pause' } | { kind: 'submit' } | null>(null)
+  /** laufende Höraufgabe: wievielter Durchgang, was gerade geschieht, Ende der Antwortzeit */
+  let hear = $state.raw<{ pass: number; stage: 'play' | 'pause' | 'answer'; ends: number } | null>(null)
+  let now = $state(Date.now())
+  let done = $state.raw<{ result: MockResult; xp: number; timeUp: boolean } | null>(null)
+  let visible = $state(true)
+  let saving = $state(false)
+  let confirmExit = $state(false)
+  let menuOpen = $state(false)
+  let askPinyin = $state(false)
+  /** Beispiel eines Lese-Teils noch einmal ansehen */
+  let showExample = $state(false)
+  let withButton = $state<HTMLButtonElement | null>(null)
+  let panelButton = $state<HTMLButtonElement | null>(null)
+  let error = $state('')
+
+  const task = $derived<MockTask | undefined>(tasks[at])
+  const part = $derived(task ? partOf(task.form) : undefined)
+  const pinyin = $derived(attempt?.pinyin ?? true)
+  const choices = $derived(attempt && task ? choicesOf(file, attempt.sets, task) : [])
+  const answerAt = $derived(attempt?.answers[at] ?? null)
+  /** Lesen hat begonnen: Die Uhr läuft (solange die App offen ist und kein Fenster zum Unterbrechen fragt) */
+  const reading = $derived(!!attempt && (attempt.reached > lesen.start || (attempt.reached === lesen.start && !!attempt.begun)))
+  const clockRuns = $derived(phase === 'run' && reading && visible && !confirmExit && !saving)
+  const filledOf = (form: MockForm) => tasks.filter((t, i) => t.form === form && attempt?.answers[i] != null).length
+
+  async function waitForAudio(ms: number) {
+    const until = Date.now() + ms
+    while (!audio.ready && Date.now() < until) await new Promise((r) => setTimeout(r, 50))
+  }
+
+  onMount(async () => {
+    visible = document.visibilityState === 'visible'
+    if (!exists) {
+      phase = 'start'
+      return
+    }
+    await waitForAudio(4000)
+    try {
+      const stored = await loadMock(level)
+      last = stored.last
+      saved = resumeMock(stored.state, level, file)
+    } catch (e) {
+      error = e instanceof Error ? e.message : String(e)
+    }
+    phase = 'start'
+  })
+
+  onDestroy(() => {
+    hearRun++
+    reviewRun++
+    stopAudio()
+  })
+
+  $effect(() => {
+    if (askPinyin) void tick().then(() => withButton?.focus())
+  })
+
+  // Uhr im Lesen: zählt herunter, speichert alle paar Sekunden, gibt bei 0 ab
+  $effect(() => {
+    if (!clockRuns) return
+    let prev = performance.now()
+    let sinceSave = 0
+    const step = () => {
+      const t = performance.now()
+      const d = t - prev
+      prev = t
+      left = Math.max(0, left - d)
+      sinceSave += d
+      if (left <= 0) {
+        clearInterval(id)
+        submit(true)
+      } else if (sinceSave >= 5000 && attempt) {
+        sinceSave = 0
+        void persist(attempt)
+      }
+    }
+    const id = setInterval(step, 250)
+    return () => {
+      clearInterval(id)
+      left = Math.max(0, left - (performance.now() - prev))
+    }
+  })
+
+  /** Versuch speichern; die Lesezeit kommt aus `left` */
+  async function persist(state: MockState) {
+    attempt = state
+    try {
+      await saveMock({ ...state, readLeft: Math.round(left) })
+      error = ''
+    } catch (e) {
+      error = e instanceof Error ? e.message : String(e)
+    }
+  }
+
+  function begin(withPinyin: boolean) {
+    askPinyin = false
+    if (!audioOk) return
+    const sets = pickSets(usable, last, makeRng(seedFrom(`probetest:${level}:${Date.now()}`)))
+    if (!sets) return
+    const state = newMockState(level, sets, withPinyin, Date.now())
+    left = state.readLeft
+    // ersetzt einen angefangenen Versuch („Neu anfangen“)
+    void persist(state)
+    enter(state)
+  }
+
+  /** Versuch öffnen: am Anfang eines Teils sein Fenster, mitten im Hören eine Pause (die Aufgabe beginnt von vorn) */
+  function enter(state: MockState) {
+    attempt = state
+    left = state.readLeft
+    saved = null
+    phase = 'run'
+    const i = state.reached
+    if (!state.begun) openIntro(i)
+    else if (inHoeren(i)) openPanel({ kind: 'pause' }, i)
+    else showTask(i)
+  }
+
+  function openPanel(p: NonNullable<typeof panel>, i: number) {
+    stopHear()
+    at = i
+    panel = p
+    window.scrollTo(0, 0)
+    void tick().then(() => panelButton?.focus())
+  }
+
+  function openIntro(i: number) {
+    openPanel({ kind: 'intro', form: tasks[i].form }, i)
+  }
+
+  /** Aufgabe `i` zeigen; im Hören beginnt sie zu laufen */
+  function showTask(i: number) {
+    stopHear()
+    panel = null
+    showExample = false
+    at = i
+    window.scrollTo(0, 0)
+    if (inHoeren(i)) void runHear(i)
+  }
+
+  /** Hauptknopf im Fenster */
+  function confirmPanel() {
+    if (!attempt || !panel) return
+    if (panel.kind === 'submit') return submit(false)
+    if (panel.kind === 'pause') return showTask(at)
+    void persist({ ...attempt, begun: true })
+    showTask(at)
+  }
+
+  // ---------- Hören: läuft von selbst ----------
+
+  /** erhöht, um eine laufende Höraufgabe abzubrechen */
+  let hearRun = 0
+  const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms))
+
+  /** eine Zeile abspielen und warten, bis sie zu Ende ist (oder abgebrochen); ließ sie sich nicht starten, kurz warten */
+  async function playLine(l: HeardLine, alive: () => boolean) {
+    await playSentence(voiced(l))
+    const id = `s:${l.id}`
+    if (audio.playing !== id) return wait(800)
+    while (alive() && audio.playing === id) await wait(60)
+  }
+
+  async function runHear(i: number) {
+    if (!attempt) return
+    const my = ++hearRun
+    const alive = () => my === hearRun
+    const t = tasks[i]
+    const lines = heardLines(t.form, attempt.sets[t.form], t.item)
+    for (const l of lines) preloadSentence(voiced(l))
+    // die nächste Aufgabe schon laden
+    const n = tasks[i + 1]
+    if (n && inHoeren(i + 1)) for (const l of heardLines(n.form, attempt.sets[n.form], n.item)) preloadSentence(voiced(l))
+    hear = { pass: 1, stage: 'pause', ends: 0 }
+    await wait(700)
+    for (let pass = 1; pass <= MOCK_HEAR_PLAYS; pass++) {
+      if (!alive()) return
+      hear = { pass, stage: 'play', ends: 0 }
+      for (let k = 0; k < lines.length; k++) {
+        if (k > 0) await wait(MOCK_QUESTION_PAUSE)
+        if (!alive()) return
+        await playLine(lines[k], alive)
+      }
+      if (!alive()) return
+      if (pass < MOCK_HEAR_PLAYS) {
+        hear = { pass, stage: 'pause', ends: 0 }
+        await wait(MOCK_HEAR_PAUSE)
+      }
+    }
+    if (!alive()) return
+    const ends = Date.now() + MOCK_ANSWER_TIME
+    hear = { pass: MOCK_HEAR_PLAYS, stage: 'answer', ends }
+    while (alive() && Date.now() < ends) {
+      now = Date.now()
+      await wait(200)
+    }
+    if (alive()) afterHear(i)
+  }
+
+  function stopHear() {
+    if (hear) stopAudio()
+    hearRun++
+    hear = null
+  }
+
+  /** Höraufgabe vorbei: die nächste, am Anfang eines Teils (auch des Lesens) erst sein Fenster */
+  function afterHear(i: number) {
+    if (!attempt) return
+    stopHear()
+    const n = i + 1
+    const fresh = startsPart(n)
+    void persist({ ...attempt, reached: n, begun: !fresh })
+    if (fresh) openIntro(n)
+    else showTask(n)
+  }
+
+  // ---------- Antworten und Lesen ----------
+
+  function choose(c: number) {
+    if (!attempt || panel || !task || c < 0 || c >= choices.length) return
+    if (inHoeren(at) && !hear) return
+    haptic('tap')
+    const answers = [...attempt.answers]
+    answers[at] = c
+    void persist({ ...attempt, answers })
+  }
+
+  /** im Lesen zu Aufgabe `i`; kommt man dabei zum ersten Mal in einen Teil, erst sein Fenster */
+  function visit(i: number) {
+    if (!attempt || saving || i === at || !canVisit(attempt.reached, i)) return
+    const firstTime = i > attempt.reached && tasks.findIndex((t) => t.form === tasks[i].form) > attempt.reached
+    if (firstTime) {
+      void persist({ ...attempt, reached: i, begun: false })
+      openIntro(i)
+    } else {
+      if (i > attempt.reached) void persist({ ...attempt, reached: i })
+      showTask(i)
+    }
+  }
+
+  function nextInReading() {
+    if (at + 1 < lesen.end) visit(at + 1)
+    else openPanel({ kind: 'submit' }, at)
+  }
+
+  function submit(timeUp: boolean) {
+    if (!attempt || saving) return
+    stopHear()
+    const state: MockState = { ...attempt, readLeft: Math.round(left) }
+    saving = true
+    void (async () => {
+      try {
+        const result = mockResult(file, state)
+        const res = await finishMock(state, result.correct, result.total)
+        panel = null
+        done = { result, xp: res.xp, timeUp }
+        phase = 'result'
+        window.scrollTo(0, 0)
+        error = ''
+      } catch (e) {
+        error = e instanceof Error ? e.message : String(e)
+      } finally {
+        saving = false
+      }
+    })()
+  }
+
+  // ---------- Unterbrechen ----------
+
+  /** im Hören lief eine Aufgabe, als das Fenster zum Unterbrechen kam: Sie beginnt danach von vorn */
+  let hearWasRunning = false
+
+  function close() {
+    if (phase !== 'run') return leave()
+    hearWasRunning = !panel && inHoeren(at)
+    stopHear()
+    confirmExit = true
+  }
+
+  function stay() {
+    confirmExit = false
+    if (hearWasRunning) showTask(at)
+  }
+
+  function leave() {
+    if (phase === 'run' && attempt) void persist(attempt)
+    stopHear()
+    stopAudio()
+    back('/ueben')
+  }
+
+  function onvisibility() {
+    visible = document.visibilityState === 'visible'
+    if (visible || phase !== 'run' || !attempt) return
+    // im Hintergrund: Höraufgabe anhalten (sie beginnt danach von vorn), Stand mit der Lesezeit speichern
+    if (!panel && inHoeren(at) && !confirmExit) openPanel({ kind: 'pause' }, at)
+    void persist(attempt)
+  }
+
+  // ---------- Beispiel und Nachhören ----------
+
+  /** erhöht, um das Abspielen eines Beispiels oder einer Aufgabe in der Auswertung abzubrechen */
+  let reviewRun = 0
+  let reviewing = $state<string | null>(null)
+
+  async function playLines(key: string, lines: HeardLine[]) {
+    const my = ++reviewRun
+    if (reviewing === key) {
+      reviewing = null
+      stopAudio()
+      return
+    }
+    reviewing = key
+    const alive = () => my === reviewRun
+    for (let k = 0; k < lines.length && alive(); k++) {
+      if (k > 0) await wait(MOCK_QUESTION_PAUSE)
+      if (alive()) await playLine(lines[k], alive)
+    }
+    if (alive()) reviewing = null
+  }
+
+  function onkeydown(e: KeyboardEvent) {
+    if (confirmExit || menuOpen || askPinyin || showExample) return
+    if (e.key === 'Escape') return close()
+    if (e.key === 'Enter' && !e.repeat) {
+      if (phase === 'start' && exists) {
+        e.preventDefault()
+        if (saved) enter(saved)
+        else if (audioOk) askPinyin = true
+      } else if (phase === 'run' && panel) {
+        e.preventDefault()
+        confirmPanel()
+      } else if (phase === 'run' && task && !inHoeren(at)) {
+        e.preventDefault()
+        nextInReading()
+      } else if (phase === 'run' && hear?.stage === 'answer' && answerAt != null) {
+        e.preventDefault()
+        afterHear(at)
+      }
+      return
+    }
+    if (phase !== 'run' || panel || !task) return
+    if (!inHoeren(at) && e.key === 'ArrowRight') return nextInReading()
+    if (!inHoeren(at) && e.key === 'ArrowLeft' && at > lesen.start) return visit(at - 1)
+    const n = Number(e.key)
+    if (n >= 1 && n <= choices.length) return choose(n - 1)
+    const l = LETTERS.indexOf(e.key.toUpperCase())
+    if (e.key.length === 1 && l >= 0 && l < choices.length) choose(l)
+  }
+
+  /** Aufgaben eines Teils, die einen Buchstaben gewählt haben (nur Lesen Teil 2 und 3: Dort passt jeder nur einmal) */
+  function takenBy(c: number): number[] {
+    if (!attempt || !task || (task.form !== 'readReply' && task.form !== 'readGap')) return []
+    return tasks.flatMap((t, i) => (t.form === task.form && i !== at && attempt!.answers[i] === c ? [i + 1] : []))
+  }
+
+  const word = (k: string) => data.words.get(k)
+  const sectionOf = (form: MockForm) => SECTION_NAMES[partOf(form).section]
+  const pictureParts = MOCK_PICTURE_PARTS.map((p) => `${SECTION_NAMES[p.section]} ${p.number}`)
+  const join = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} und ${xs[xs.length - 1]}`)
+  const hearCount = hoeren.end - hoeren.start
+  const readCount = lesen.end - lesen.start
+</script>
+
+<svelte:window {onkeydown} />
+<svelte:document onvisibilitychange={onvisibility} />
+
+<svelte:head><title>Probetest HSK {level} – Momozì 2</title></svelte:head>
+
+{#snippet choiceView(c: TextLine | string)}
+  {#if typeof c === 'string'}
+    {@const w = word(c)}
+    {#if w}
+      {#if pinyin}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+      <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
+    {/if}
+  {:else}
+    <span class="opt-line"><SentenceText s={c} {pinyin} size="sm" tappable={false} /></span>
+  {/if}
+{/snippet}
+
+<!-- Wahlmöglichkeiten mit Buchstaben; `mark`: richtige Wahl kennzeichnen (Beispiel), `onpick`: antippbar -->
+{#snippet choiceList(list: (TextLine | string)[], opts: { selected?: number | null; mark?: number; onpick?: (c: number) => void; used?: number; compact?: boolean })}
+  {@const words = list.length > 0 && typeof list[0] === 'string'}
+  <div class="options mock" class:words class:one={!words} class:compact={opts.compact}>
+    {#each list as c, k (k)}
+      {@const taken = opts.onpick ? takenBy(k) : []}
+      <button
+        class="option"
+        class:selected={opts.selected === k}
+        class:good={opts.mark === k}
+        class:example-used={opts.used === k}
+        disabled={!opts.onpick}
+        aria-pressed={opts.onpick ? opts.selected === k : undefined}
+        onclick={() => opts.onpick?.(k)}
+      >
+        <span class="letter" aria-hidden="true">{LETTERS[k]}</span>
+        <span class="sr-only">{LETTERS[k]}:</span>
+        {@render choiceView(c)}
+        {#if opts.used === k}
+          <span class="taken">Beispiel</span>
+        {:else if taken.length}
+          <span class="taken">bei {taken.join(', ')}</span>
+        {/if}
+      </button>
+    {/each}
+  </div>
+{/snippet}
+
+<!-- Beispiel eines Teils, wie es im Prüfungsheft steht: mit der Lösung -->
+{#snippet example(form: MockForm)}
+  {@const sets = attempt!.sets}
+  {@const sol = exampleSolution(file, sets, form)}
+  <div class="example">
+    <p class="ex-head">Beispiel</p>
+    {#if form === 'hearReply' || form === 'hearQuestion'}
+      {@const lines = heardLines(form, sets[form], 'example')}
+      {@const key = `ex:${form}`}
+      <button class="btn small listen" onclick={() => void playLines(key, lines)}>
+        <Icon name={reviewing === key ? 'stop' : 'speaker'} size={18} />{reviewing === key ? 'Anhalten' : 'Beispiel anhören'}
+      </button>
+      {@render choiceList(setById(file, form, sets[form])?.example.options ?? [], { mark: sol })}
+    {:else if form === 'readReply'}
+      {@const s = setById(file, 'readReply', sets.readReply)}
+      {#if s}
+        <div class="sentence-left"><SentenceText s={s.example.line} {pinyin} size="sm" tappable={false} /></div>
+        <p class="ex-answer">
+          <span class="letter good" aria-hidden="true">{LETTERS[sol]}</span>
+          <span class="opt-line"><SentenceText s={s.options[sol]} {pinyin} size="sm" tappable={false} /></span>
+        </p>
+      {/if}
+    {:else if form === 'readGap'}
+      {@const s = setById(file, 'readGap', sets.readGap)}
+      {#if s}
+        <div class="sentence-left">
+          <SentenceText s={s.example.line} {pinyin} size="sm" tappable={false} gap={s.example.gap} fill={s.options[sol]} fillState="good" />
+        </div>
+        <p class="ex-answer"><span class="letter good" aria-hidden="true">{LETTERS[sol]}</span>{@render choiceView(s.options[sol])}</p>
+      {/if}
+    {:else}
+      {@const s = setById(file, 'readText', sets.readText)}
+      {#if s}
+        {#each s.example.text as l (l.id)}
+          <div class="sentence-left"><SentenceText s={l} {pinyin} size="sm" tappable={false} /></div>
+        {/each}
+        <div class="sentence-left star"><span aria-hidden="true">★</span><SentenceText s={s.example.ask} {pinyin} size="sm" tappable={false} /></div>
+        {@render choiceList(s.example.options, { mark: sol })}
+      {/if}
+    {/if}
+  </div>
+{/snippet}
+
+<!-- Aufgabe in der Auswertung: Text mit Übersetzung, Lösung, eigene Antwort -->
+{#snippet review(i: number)}
+  {@const t = tasks[i]}
+  {@const sets = attempt!.sets}
+  {@const list = choicesOf(file, sets, t)}
+  {@const sol = solutionOf(file, sets, t)}
+  {@const given = attempt!.answers[i]}
+  {@const p = partOf(t.form)}
+  <li class="miss" class:ok={given === sol}>
+    <span class="miss-kind">Aufgabe {i + 1} · {SECTION_NAMES[p.section]} {p.number}</span>
+    {#if t.form === 'hearReply' || t.form === 'hearQuestion'}
+      {@const lines = heardLines(t.form, sets[t.form], t.item)}
+      {@const key = `r:${i}`}
+      <div class="heard">
+        <button class="icon-btn play" aria-label={reviewing === key ? 'Anhalten' : 'Anhören'} onclick={() => void playLines(key, lines)}>
+          <Icon name={reviewing === key ? 'stop' : 'speaker'} size={20} />
+        </button>
+        <div class="heard-lines">
+          {#each lines as l (l.id)}
+            <div class="sentence-left"><SentenceText s={l} size="sm" pinyin /></div>
+            <p class="de">{l.de}</p>
+          {/each}
+        </div>
+      </div>
+    {:else if t.form === 'readReply'}
+      {@const s = setById(file, 'readReply', sets.readReply)?.items[t.item]}
+      {#if s}
+        <div class="sentence-left"><SentenceText s={s.line} size="sm" pinyin /></div>
+        <p class="de">{s.line.de}</p>
+      {/if}
+    {:else if t.form === 'readGap'}
+      {@const s = setById(file, 'readGap', sets.readGap)?.items[t.item]}
+      {#if s}
+        <div class="sentence-left"><SentenceText s={s.line} size="sm" pinyin gap={s.gap} fill={s.line.words[s.gap]} fillState="good" /></div>
+        <p class="de">{s.line.de}</p>
+      {/if}
+    {:else}
+      {@const s = setById(file, 'readText', sets.readText)?.items[t.item]}
+      {#if s}
+        {#each s.text as l (l.id)}
+          <div class="sentence-left"><SentenceText s={l} size="sm" pinyin /></div>
+          <p class="de">{l.de}</p>
+        {/each}
+        <div class="sentence-left star"><span aria-hidden="true">★</span><SentenceText s={s.ask} size="sm" pinyin /></div>
+        <p class="de">{s.ask.de}</p>
+      {/if}
+    {/if}
+    {#if sol >= 0}
+      {@const right = list[sol]}
+      <p class="right">
+        <span class="letter good" aria-hidden="true">{LETTERS[sol]}</span>
+        {#if typeof right === 'string'}
+          {@const w = word(right)}
+          <span><span lang="zh-Hans" class="zh-given">{w?.s}</span> <span class="ans-de">{w?.m}</span></span>
+        {:else}
+          <span><span lang="zh-Hans" class="zh-given">{right.zh}</span> <span class="ans-de">{right.de}</span></span>
+        {/if}
+      </p>
+    {/if}
+    {#if given !== sol}
+      <p class="yours">
+        <Icon name="close" size={16} stroke={2.75} />
+        {#if given == null}
+          Keine Antwort
+        {:else}
+          {@const g = list[given]}
+          <span>
+            Deine Antwort: {LETTERS[given]}
+            <span lang="zh-Hans" class="zh-given">{typeof g === 'string' ? word(g)?.s : g.zh}</span>
+            <span class="ans-de">{typeof g === 'string' ? word(g)?.m : g.de}</span>
+          </span>
+        {/if}
+      </p>
+    {/if}
+  </li>
+{/snippet}
+
+<div class="mock-exam">
+  <div class="top">
+    <button class="icon-btn" aria-label={phase === 'run' ? 'Probetest unterbrechen' : 'Schließen'} onclick={close}><Icon name="close" /></button>
+    {#if phase === 'run' && attempt}
+      <!-- ein Stück je Teil, gefüllt mit den beantworteten Aufgaben -->
+      <div
+        class="progress"
+        role="progressbar"
+        aria-label="Fortschritt"
+        aria-valuemin={0}
+        aria-valuemax={tasks.length}
+        aria-valuenow={attempt.answers.filter((a) => a != null).length}
+      >
+        {#each MOCK_PARTS as p (p.form)}
+          <span class="seg"><span style:width="{(100 * filledOf(p.form)) / 5}%"></span></span>
+        {/each}
+      </div>
+      {#if reading}
+        <span class="clock" class:urgent={left < 60_000} role="timer" aria-label="Lesezeit übrig: {clock(left)}">
+          <Icon name="clock" size={18} />{clock(left)}
+        </span>
+      {:else}
+        <span class="clock quiet"><Icon name="headphones" size={18} />Hören</span>
+      {/if}
+      <QuickMenu bind:open={menuOpen} fixedPinyin={attempt.pinyin} />
+    {:else}
+      <div class="grow"></div>
+    {/if}
+  </div>
+
+  <div class="body">
+    {#if error}
+      <p class="notice" role="alert">Das hat nicht geklappt: {error}</p>
+    {/if}
+    {#if !exists}
+      <div class="empty">
+        <p>Für HSK {level} gibt es noch keinen Probetest.</p>
+        <button class="btn primary" onclick={leave}>Zurück</button>
+      </div>
+    {:else if phase === 'loading'}
+      <p class="muted center loading">Probetest wird vorbereitet …</p>
+    {:else if phase === 'start'}
+      <section class="start-page">
+        <span class="badge-icon" aria-hidden="true"><Icon name="clock" size={36} /></span>
+        <h1>Probetest HSK {level}</h1>
+        <p class="lead">
+          So läuft die echte HSK-Prüfung ab: Aufgabenformen, Reihenfolge und Zeit wie im Original. Den Stoff aus deinem Lernpfad
+          prüft der Abschlusstest.
+        </p>
+        <ul class="facts">
+          <li>
+            {tasks.length} Aufgaben in {NUMBERS[MOCK_PARTS.length]} Teilen, je Teil {NUMBERS[5]}. Die Teile mit Bildern ({join(pictureParts)})
+            kommen später dazu.
+          </li>
+          <li>
+            <strong>Hören, {hearCount} Aufgaben:</strong> Jede hörst du {MOCK_HEAR_PLAYS === 2 ? 'zweimal' : `${MOCK_HEAR_PLAYS}-mal`}, danach
+            bleiben dir {MOCK_ANSWER_TIME / 1000} Sekunden. Es geht von selbst weiter, zurück geht es nicht.
+          </li>
+          <li>
+            <strong>Lesen, {readCount} Aufgaben in {readMinutes} Minuten:</strong> Eine Uhr läuft für alle zusammen. Du kannst zwischen den
+            Aufgaben springen und Antworten ändern.
+          </li>
+          <li>Ob deine Antworten richtig sind, siehst du erst am Ende.</li>
+          <li>Am besten mit Kopfhörern und am Stück. Unterbrichst du, beginnt eine Höraufgabe von vorn und die Uhr hält an.</li>
+        </ul>
+        {#if !audioOk}
+          <p class="notice">Für das Hören fehlt gerade die Aussprache. Sie lädt, sobald du online bist; dann kannst du starten.</p>
+        {:else if saved}
+          <p class="notice">
+            Du hast schon angefangen ({saved.pinyin ? 'mit' : 'ohne'} Pinyin): {saved.answers.filter((a) => a != null).length} von
+            {tasks.length} Aufgaben beantwortet. Du kannst dort weitermachen oder neu anfangen, mit anderen Aufgaben.
+          </p>
+        {/if}
+      </section>
+    {:else if phase === 'result' && done && attempt}
+      {@const r = done.result}
+      <div class="done">
+        <div class="score rise" style="--d: 0.05s" class:passed={r.aboveOldPass}>
+          <strong>{r.correct}</strong><span>von {r.total}</span>
+        </div>
+        <h1 class="rise" style="--d: 0.15s">{r.correct} von {r.total} richtig ({r.percent} %)</h1>
+        <p class="mode rise" style="--d: 0.18s">{attempt.pinyin ? 'Mit Pinyin' : 'Ohne Pinyin'}</p>
+        {#if done.timeUp}
+          <p class="time-up rise" style="--d: 0.2s">Die Lesezeit war um, darum wurde abgegeben.</p>
+        {/if}
+        <p class="verdict rise" style="--d: 0.2s">
+          {#if r.aboveOldPass}
+            Gemessen an der bisherigen HSK 1 (bestanden ab {Math.round(OLD_HSK_PASS * 100)} Prozent) hättest du bestanden.
+          {:else}
+            Gemessen an der bisherigen HSK 1 (bestanden ab {Math.round(OLD_HSK_PASS * 100)} Prozent) reicht es noch nicht ganz.
+          {/if}
+        </p>
+        <p class="muted small rise" style="--d: 0.22s">
+          Für die neue Prüfung ist noch keine Grenze veröffentlicht, und die Teile mit Bildern fehlen hier noch. Nimm das Ergebnis
+          als Anhalt.
+        </p>
+        <p class="xp rise" style="--d: 0.3s">+<CountUp to={done.xp} /> XP</p>
+
+        <ul class="parts rise" style="--d: 0.35s" aria-label="Punkte je Teil">
+          {#each r.sections as s (s.id)}
+            <li class="section">
+              <span class="name">
+                <span class="title">{SECTION_NAMES[s.id]}</span>
+                <span class="bar" aria-hidden="true"><span style="width: {(100 * s.correct) / s.total}%"></span></span>
+              </span>
+              <span class="count">{s.correct}/{s.total}</span>
+            </li>
+            {#each r.parts.filter((p) => partOf(p.form).section === s.id) as p (p.form)}
+              {@const info = partOf(p.form)}
+              <li class="sub">
+                <span class="name">
+                  <span class="title">Teil {info.number} · {info.name}</span>
+                  <span class="bar" aria-hidden="true"><span style="width: {(100 * p.correct) / p.total}%"></span></span>
+                </span>
+                <span class="count">{p.correct}/{p.total}</span>
+              </li>
+            {/each}
+          {/each}
+        </ul>
+
+        {#if r.wrong.length}
+          <section class="misses" aria-labelledby="misses-head">
+            <h2 id="misses-head">{r.wrong.length === 1 ? 'Dein Fehler' : `Deine ${r.wrong.length} Fehler`}</h2>
+            <ol>
+              {#each r.wrong as i (i)}
+                {@render review(i)}
+              {/each}
+            </ol>
+          </section>
+        {/if}
+        {#if r.correct > 0}
+          <details class="all">
+            <summary>{r.wrong.length ? 'Die richtig gelösten Aufgaben' : 'Alle Aufgaben'} mit Übersetzung</summary>
+            <ol>
+              {#each tasks as _, i (i)}
+                {#if !r.wrong.includes(i)}
+                  {@render review(i)}
+                {/if}
+              {/each}
+            </ol>
+          </details>
+        {/if}
+      </div>
+    {:else if phase === 'run' && attempt && panel}
+      <section class="part-window card-in" aria-labelledby="window-head">
+        {#if panel.kind === 'submit'}
+          {@const open = tasks.filter((_, i) => i >= lesen.start && attempt!.answers[i] == null).length}
+          <h1 id="window-head">Probetest abgeben?</h1>
+          <p class="warn">Danach kannst du nichts mehr ändern und siehst deine Auswertung.</p>
+          <p>Du hast noch {clock(left)} Minuten Zeit.</p>
+          {#if open}
+            <p class="open">
+              {open === 1 ? 'Eine Aufgabe ist noch offen, sie zählt' : `${open} Aufgaben sind noch offen, sie zählen`} als falsch.
+            </p>
+          {/if}
+        {:else if panel.kind === 'pause'}
+          <h1 id="window-head">Pause</h1>
+          <p>Weiter geht es mit Aufgabe {at + 1}. Du hörst sie noch einmal von vorn.</p>
+        {:else}
+          {@const p = partOf(panel.form)}
+          {#if startsPart(at) && tasks.findIndex((t) => partOf(t.form).section === p.section) === at}
+            <div class="section-info">
+              {#if p.section === 'hoeren'}
+                <p class="kicker">Abschnitt 1 von 2</p>
+                <h2>Hören</h2>
+                <p>
+                  Jede Aufgabe hörst du zweimal, danach bleiben dir ein paar Sekunden für die Antwort. Dann geht es von selbst weiter,
+                  zurück geht es nicht.
+                </p>
+              {:else}
+                <p class="kicker">Abschnitt 2 von 2</p>
+                <h2>Lesen</h2>
+                <p>
+                  {readCount} Aufgaben in {readMinutes} Minuten. Die Uhr beginnt mit dem ersten Teil und läuft für alle zusammen. Unten kannst
+                  du zwischen den Aufgaben springen.
+                </p>
+              {/if}
+            </div>
+          {/if}
+          <p class="kicker">{sectionOf(panel.form)} · Teil {p.number}</p>
+          <h1 id="window-head">{p.name}</h1>
+          <p>{p.info}</p>
+          {@render example(panel.form)}
+        {/if}
+      </section>
+    {:else if phase === 'run' && attempt && task && part}
+      <p class="where">
+        <span class="part">{SECTION_NAMES[part.section]} · Teil {part.number}</span>
+        {#if !inHoeren(at)}
+          <button class="link" onclick={() => (showExample = true)}>Beispiel</button>
+        {/if}
+        <span class="muted">Aufgabe {at + 1} von {tasks.length}</span>
+      </p>
+      {#key at}
+        <div class="card-in task ex thumb">
+          {#if inHoeren(at)}
+            <!-- nichts zu lesen außer den Antworten, wie im Prüfungsheft -->
+            <div class="listening" aria-live="polite">
+              <span class="ear" class:on={hear?.stage === 'play'} aria-hidden="true"><Icon name="headphones" size={30} /></span>
+              <span class="listening-text">
+                {#if !hear}
+                  …
+                {:else if hear.stage === 'answer'}
+                  Zeit zum Antworten
+                {:else}
+                  {hear.pass === 1 ? 'Erstes' : 'Zweites'} Hören
+                {/if}
+              </span>
+              {#if hear?.stage === 'answer'}
+                {#key hear.ends}
+                  <span class="answer-bar" aria-hidden="true"><span style:animation-duration="{MOCK_ANSWER_TIME}ms"></span></span>
+                {/key}
+                <span class="muted small">noch {Math.max(0, Math.ceil((hear.ends - now) / 1000))} s</span>
+              {/if}
+            </div>
+            {@render choiceList(choices, { selected: answerAt, onpick: choose })}
+          {:else if task.form === 'readReply'}
+            {@const s = setById(file, 'readReply', attempt.sets.readReply)}
+            {#if s}
+              <div class="prompt"><SentenceText s={s.items[task.item].line} {pinyin} tappable={false} /></div>
+              {@render choiceList(choices, { selected: answerAt, onpick: choose, used: s.example.answer, compact: true })}
+            {/if}
+          {:else if task.form === 'readGap'}
+            {@const s = setById(file, 'readGap', attempt.sets.readGap)}
+            {#if s}
+              {@const it = s.items[task.item]}
+              <div class="prompt">
+                <SentenceText
+                  s={it.line}
+                  {pinyin}
+                  tappable={false}
+                  gap={it.gap}
+                  fill={answerAt != null ? (s.options[answerAt] ?? null) : null}
+                />
+              </div>
+              {@render choiceList(choices, { selected: answerAt, onpick: choose, used: exampleSolution(file, attempt.sets, 'readGap') })}
+            {/if}
+          {:else}
+            {@const it = setById(file, 'readText', attempt.sets.readText)?.items[task.item]}
+            {#if it}
+              <div class="text-block">
+                {#each it.text as l (l.id)}
+                  <div class="sentence-left"><SentenceText s={l} {pinyin} size="sm" tappable={false} /></div>
+                {/each}
+                <div class="sentence-left star"><span aria-hidden="true">★</span><SentenceText s={it.ask} {pinyin} size="sm" tappable={false} /></div>
+              </div>
+              {@render choiceList(choices, { selected: answerAt, onpick: choose, compact: true })}
+            {/if}
+          {/if}
+        </div>
+      {/key}
+    {/if}
+  </div>
+
+  {#if exists && phase === 'start'}
+    <div class="dock bottom">
+      <div class="dock-inner">
+        {#if saved && audioOk}
+          <button class="btn" onclick={() => (askPinyin = true)}>Neu anfangen</button>
+          <button class="btn primary" onclick={() => saved && enter(saved)}>Weitermachen <kbd class="key">↵</kbd></button>
+        {:else}
+          <button class="btn primary" disabled={!audioOk} onclick={() => (askPinyin = true)}>Probetest starten <kbd class="key">↵</kbd></button>
+        {/if}
+      </div>
+    </div>
+  {:else if phase === 'run' && attempt && panel}
+    <div class="dock bottom">
+      <div class="dock-inner">
+        {#if panel.kind === 'submit'}
+          <button class="btn" disabled={saving} onclick={() => showTask(at)}>Zurück</button>
+        {/if}
+        <button class="btn primary" disabled={saving} bind:this={panelButton} onclick={confirmPanel}>
+          {panel.kind === 'submit' ? 'Abgeben' : panel.kind === 'pause' ? 'Weiter' : 'Los geht’s'} <kbd class="key">↵</kbd>
+        </button>
+      </div>
+    </div>
+  {:else if phase === 'run' && attempt && task}
+    <div class="dock bottom">
+      {#if !inHoeren(at)}
+        <!-- Lesen: alle Lese-Aufgaben, nach Teilen gruppiert; man springt frei -->
+        <nav class="task-bar" aria-label="Aufgaben im Lesen">
+          {#each MOCK_PARTS.filter((p) => p.section === 'lesen') as p (p.form)}
+            <span class="chip-group">
+              {#each tasks as t, i (i)}
+                {#if t.form === p.form}
+                  <button
+                    class="task-chip"
+                    class:current={i === at}
+                    class:answered={attempt.answers[i] != null}
+                    disabled={saving}
+                    aria-current={i === at ? 'step' : undefined}
+                    aria-label="Aufgabe {i + 1}{attempt.answers[i] != null ? ', beantwortet' : ''}"
+                    onclick={() => visit(i)}>{i + 1}</button
+                  >
+                {/if}
+              {/each}
+            </span>
+          {/each}
+        </nav>
+      {/if}
+      <div class="dock-inner">
+        {#if inHoeren(at)}
+          <button class="btn primary" disabled={hear?.stage !== 'answer' || answerAt == null} onclick={() => afterHear(at)}>
+            Weiter <kbd class="key">↵</kbd>
+          </button>
+        {:else}
+          <button class="btn" disabled={at <= lesen.start || saving} onclick={() => visit(at - 1)}>Zurück</button>
+          <button class="btn primary" disabled={saving} onclick={nextInReading}>
+            {at + 1 < lesen.end ? 'Weiter' : 'Abgeben'} <kbd class="key">↵</kbd>
+          </button>
+        {/if}
+      </div>
+    </div>
+  {:else if phase === 'result'}
+    <div class="dock bottom">
+      <div class="dock-inner">
+        <button class="btn primary" onclick={leave}>Fertig <kbd class="key">↵</kbd></button>
+      </div>
+    </div>
+  {/if}
+</div>
+
+{#if askPinyin}
+  <Popup title="Mit oder ohne Pinyin?" onclose={() => (askPinyin = false)}>
+    <p class="ask">In der neuen HSK-Prüfung steht bei HSK 1 und 2 Pinyin über allen Zeichen.</p>
+    <div class="choices">
+      <button class="btn primary choice" bind:this={withButton} onclick={() => begin(true)}>
+        <span class="choice-title">Mit Pinyin</span>
+        <span class="choice-note">Wie in der Prüfung</span>
+      </button>
+      <button class="btn choice" onclick={() => begin(false)}>
+        <span class="choice-title">Ohne Pinyin</span>
+        <span class="choice-note">Nur Zeichen, die größere Herausforderung</span>
+      </button>
+    </div>
+  </Popup>
+{/if}
+
+{#if showExample && attempt && task}
+  <Popup title="{sectionOf(task.form)} · Teil {partOf(task.form).number}" onclose={() => (showExample = false)}>
+    <p class="ask">{partOf(task.form).info}</p>
+    {@render example(task.form)}
+  </Popup>
+{/if}
+
+{#if confirmExit}
+  <Popup title="Probetest unterbrechen?" onclose={stay}>
+    <p>
+      Deine Antworten sind gespeichert. Beim nächsten Öffnen machst du an derselben Stelle weiter{reading
+        ? ', die Uhr hält so lange an'
+        : '; die laufende Höraufgabe beginnt dann von vorn'}.
+    </p>
+    <div class="actions">
+      <button class="btn" onclick={leave}>Unterbrechen</button>
+      <button class="btn primary" onclick={stay}>Weitermachen</button>
+    </div>
+  </Popup>
+{/if}
+
+<style>
+  .mock-exam {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+  .top {
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 6;
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: calc(var(--safe-top) + 6px) 6px 6px;
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .grow {
+    flex: 1;
+  }
+  .progress {
+    flex: 1;
+    display: flex;
+    gap: 4px;
+    height: 12px;
+  }
+  .progress .seg {
+    flex: 1 1 0;
+    min-width: 0;
+    border-radius: 6px;
+    background: var(--surface-2);
+    overflow: hidden;
+  }
+  .progress .seg span {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+    border-radius: 6px;
+    transition: width 0.35s ease;
+  }
+  /* Uhr im Lesen, im Hören nur ein ruhiges Schild */
+  .clock {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    font-weight: 750;
+    font-size: 0.95rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .clock.quiet {
+    font-weight: 650;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .clock.urgent {
+    background: var(--bad-soft);
+    color: var(--bad);
+  }
+  .body {
+    flex: 1;
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 4px 20px calc(190px + var(--safe-bottom));
+  }
+  .body:has(> .task) {
+    display: flex;
+    flex-direction: column;
+  }
+  .task {
+    flex: 1;
+  }
+  .card-in {
+    animation: card-in 0.2s ease-out;
+  }
+  .loading {
+    padding-top: 30vh;
+  }
+  .empty {
+    padding-top: 20vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+  }
+  .start-page {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 3vh;
+  }
+  .badge-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .start-page h1 {
+    margin: 4px 0 0;
+    font-size: 1.6rem;
+    line-height: 1.2;
+  }
+  .lead {
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.45;
+    font-weight: 600;
+  }
+  .facts {
+    margin: 0;
+    padding-left: 1.2em;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    line-height: 1.45;
+  }
+  .where {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 12px;
+    margin: 6px 0 4px;
+    font-size: 0.85rem;
+  }
+  .where .muted {
+    margin-left: auto;
+  }
+  .part {
+    font-size: 0.78rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .link {
+    border: 0;
+    padding: 0;
+    background: none;
+    color: var(--ink);
+    font: inherit;
+    font-weight: 650;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+  /* Hören: was gerade geschieht */
+  .listening {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 4vh 0 2vh;
+    text-align: center;
+  }
+  .ear {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-2);
+    color: var(--muted);
+    transition:
+      background 0.2s,
+      color 0.2s;
+  }
+  .ear.on {
+    background: var(--accent-soft);
+    color: var(--accent);
+    animation: ear 1.4s ease-in-out infinite;
+  }
+  @keyframes ear {
+    50% {
+      transform: scale(1.06);
+    }
+  }
+  .listening-text {
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+  .answer-bar {
+    width: min(240px, 70%);
+    height: 6px;
+    border-radius: 3px;
+    background: var(--surface-2);
+    overflow: hidden;
+  }
+  .answer-bar span {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+    transform-origin: left;
+    animation: answer-time linear forwards;
+  }
+  @keyframes answer-time {
+    from {
+      transform: scaleX(1);
+    }
+    to {
+      transform: scaleX(0);
+    }
+  }
+  .prompt {
+    display: flex;
+    justify-content: center;
+    padding: 3vh 0 1vh;
+  }
+  .text-block {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 2vh 0 1vh;
+  }
+  .sentence-left :global(.sentence) {
+    justify-content: flex-start;
+  }
+  .star {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+  }
+  .star > span {
+    color: var(--accent);
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+  /* Wahlmöglichkeiten mit Buchstaben wie im Prüfungsheft */
+  .options.mock .option {
+    min-height: 52px;
+    padding: 8px 14px;
+    gap: 12px;
+  }
+  .options.mock.words {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .options.mock.words .option {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    min-height: 92px;
+    padding: 30px 8px 8px;
+  }
+  /* sechs Sätze (Lesen 2) und die Antworten zum Text (Lesen 4): kleiner, damit alles auf den Bildschirm passt */
+  .options.mock.compact {
+    gap: 8px;
+  }
+  .options.mock.compact .option {
+    min-height: 46px;
+    padding: 5px 12px;
+    border-bottom-width: 3px;
+  }
+  .options.mock.compact .opt-line :global(.sentence) {
+    --hz: 1.2rem;
+    row-gap: 2px;
+  }
+  .options.mock.words .letter {
+    position: absolute;
+    top: 6px;
+    left: 8px;
+  }
+  .options.mock.words .opt-hz {
+    font-family: var(--font-zh);
+    font-size: 1.9rem;
+    line-height: 1.15;
+  }
+  .options.mock.words .opt-py {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .option:disabled {
+    opacity: 1;
+  }
+  .option.example-used {
+    opacity: 0.55;
+  }
+  .opt-line {
+    min-width: 0;
+  }
+  .opt-line :global(.sentence) {
+    justify-content: flex-start;
+  }
+  .letter {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-2);
+    font-weight: 800;
+    font-size: 0.85rem;
+  }
+  .option.selected .letter {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+  .letter.good,
+  .option.good .letter {
+    background: var(--good);
+    color: var(--surface);
+  }
+  .taken {
+    margin-left: auto;
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 650;
+    color: var(--muted);
+  }
+  .options.mock.words .taken {
+    position: absolute;
+    top: 10px;
+    right: 8px;
+    font-size: 0.66rem;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  /* Fenster vor einem Teil, Pause, Abgabe */
+  .part-window {
+    margin: 4vh auto 0;
+    max-width: 480px;
+    padding: 22px 22px 20px;
+    border-radius: 22px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    box-shadow: 0 10px 34px rgb(0 0 0 / 0.08);
+  }
+  .part-window h1 {
+    margin: 0;
+    font-size: 1.45rem;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  .part-window h2 {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+  .part-window p {
+    margin: 8px 0 0;
+    line-height: 1.45;
+  }
+  .part-window .warn {
+    font-weight: 600;
+  }
+  .part-window .open {
+    color: var(--bad);
+    font-size: 0.92rem;
+  }
+  .section-info {
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .kicker {
+    font-size: 0.78rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .part-window .kicker {
+    margin: 0 0 4px;
+  }
+  .example {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 16px;
+    background: var(--surface-2);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .example .options.mock .option {
+    background: var(--surface);
+  }
+  .example .option:not(.good) {
+    opacity: 0.7;
+  }
+  .ex-head {
+    margin: 0 !important;
+    font-size: 0.78rem;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .ex-answer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 !important;
+  }
+  .ex-answer .opt-hz {
+    font-family: var(--font-zh);
+    font-size: 1.5rem;
+  }
+  .ex-answer .opt-py {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .listen {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  /* Leiste unten im Lesen: alle Lese-Aufgaben, nach Teilen gruppiert */
+  .task-bar {
+    max-width: 600px;
+    margin: 0 auto 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  .chip-group {
+    display: flex;
+    gap: 3px;
+    min-width: 0;
+    flex: 0 1 auto;
+  }
+  .task-chip {
+    flex: 0 1 30px;
+    min-width: 0;
+    width: 30px;
+    height: 28px;
+    padding: 0;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.72rem;
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .task-chip.answered {
+    border-color: transparent;
+    background: var(--surface-2);
+  }
+  .task-chip.current {
+    border: 2px solid var(--ink);
+    color: var(--ink);
+  }
+  .task-chip:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+  .ask {
+    margin: 0 0 14px;
+    line-height: 1.45;
+  }
+  .choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .choice {
+    min-height: 64px;
+    padding: 10px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2px;
+    text-align: left;
+  }
+  .choice-title {
+    font-size: 1.05rem;
+  }
+  .choice-note {
+    font-size: 0.85rem;
+    font-weight: 500;
+    opacity: 0.85;
+  }
+  .actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .actions > * {
+    flex: 1;
+  }
+  /* Auswertung */
+  .done {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding-top: 3vh;
+  }
+  .score {
+    width: 124px;
+    height: 124px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 8px solid var(--surface-2);
+    font-variant-numeric: tabular-nums;
+  }
+  .score.passed {
+    border-color: var(--good);
+  }
+  .score strong {
+    font-size: 2.6rem;
+    line-height: 1;
+    font-weight: 800;
+  }
+  .score span {
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .done h1 {
+    margin: 4px 0 0;
+    font-size: 1.35rem;
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  .done > p {
+    margin: 0;
+    max-width: 34rem;
+    line-height: 1.5;
+  }
+  .mode {
+    margin: -4px 0 0 !important;
+    padding: 3px 12px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-weight: 650;
+  }
+  .time-up {
+    color: var(--bad);
+    font-weight: 650;
+  }
+  .xp {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--accent);
+  }
+  .parts {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+    width: min(440px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: left;
+  }
+  .parts li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .parts li.section {
+    margin-top: 6px;
+  }
+  .parts li.sub {
+    margin-left: 18px;
+    padding-block: 8px;
+    font-size: 0.92rem;
+  }
+  .parts .name {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .parts .title {
+    font-weight: 650;
+  }
+  .bar {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--surface-2);
+    overflow: hidden;
+  }
+  .bar span {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+  }
+  .count {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+  }
+  .misses,
+  .all {
+    width: 100%;
+    margin-top: 12px;
+    text-align: left;
+  }
+  .misses h2 {
+    font-size: 1.1rem;
+    margin: 0 0 10px;
+  }
+  .all summary {
+    cursor: pointer;
+    font-weight: 650;
+    padding: 8px 0;
+  }
+  .misses ol,
+  .all ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .miss {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .miss-kind {
+    font-size: 0.78rem;
+    font-weight: 650;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .miss p {
+    margin: 0;
+  }
+  .miss .de {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .heard {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+  }
+  .heard .play {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--surface-2);
+  }
+  .heard-lines {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .right {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: var(--good);
+    font-weight: 650;
+  }
+  .right .letter {
+    margin-top: 3px;
+    width: 22px;
+    height: 22px;
+    font-size: 0.78rem;
+  }
+  .yours {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--bad);
+    font-size: 0.92rem;
+  }
+  .ans-de {
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .yours .ans-de {
+    color: var(--muted);
+  }
+  .zh-given {
+    font-family: var(--font-zh);
+    font-size: 1.1em;
+  }
+</style>

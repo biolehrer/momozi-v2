@@ -6,6 +6,7 @@
 import { partCount, type PathLesson, type PathNodeEntry } from './content'
 import { db, getMeta, plain } from './db'
 import type { ExamState } from './exam'
+import { MOCK_XP, type MockSets, type MockState } from './mock-exam'
 import { isDue, rememberRound, type ItemId, type MemoryItem } from './memory'
 import { finishPart, partsDone, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
@@ -212,8 +213,36 @@ export async function finishExam(lesson: PathLesson, passed: boolean, r: RoundRe
   return { xp, fresh: !!res?.fresh }
 }
 
+/** Schlüssel im Speicher „meta“: angefangener Probetest einer Stufe und die Aufgabensätze seines letzten Versuchs */
+const MOCK_KEY = 'mock:'
+const MOCK_LAST_KEY = 'mock-last:'
+
+/** Probetest der Stufe `level`: der gespeicherte Versuch (ungeprüft, lib/mock-exam.ts resumeMock) und die letzten Sätze */
+export async function loadMock(level: number): Promise<{ state: unknown; last?: Partial<MockSets> }> {
+  const [state, last] = await Promise.all([getMeta<unknown>(MOCK_KEY + level), getMeta<unknown>(MOCK_LAST_KEY + level)])
+  return { state, ...(last && typeof last === 'object' ? { last: last as Partial<MockSets> } : {}) }
+}
+
+/** angefangenen Probetest speichern (nach jeder Antwort, jedem Schritt und beim Unterbrechen) */
+export async function saveMock(state: MockState) {
+  await (await db()).put('meta', plain(state), MOCK_KEY + state.level)
+}
+
 /**
- * Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie, Sprung, Abschlusstests, unter „Zeichen üben“ die
+ * Probetest abgegeben: XP und Tagesserie wie eine Runde (MOCK_XP), im Protokoll als „probetest“. Die Aufgaben sind
+ * eigene Sätze, nicht die des Lernpfads, und kommen darum nicht in die Lernkartei. Der Versuch wird gelöscht, seine
+ * Aufgabensätze gemerkt (beim nächsten Versuch kommen nach Möglichkeit andere).
+ */
+export async function finishMock(state: MockState, correct: number, total: number): Promise<{ xp: number }> {
+  await save({ first: {}, forms: {}, correct, answered: total }, { kind: 'probetest', xp: MOCK_XP })
+  const d = await db()
+  const tx = d.transaction('meta', 'readwrite')
+  await Promise.all([tx.store.delete(MOCK_KEY + state.level), tx.store.put(plain(state.sets), MOCK_LAST_KEY + state.level), tx.done])
+  return { xp: MOCK_XP }
+}
+
+/**
+ * Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie, Sprung, Abschlusstests, Probetests, unter „Zeichen üben“ die
  * Karten und die offene Runde); Einstellungen, eigene Decks und Markierungen bleiben
  */
 export async function resetProgress() {
@@ -231,6 +260,8 @@ export async function resetProgress() {
     tx.objectStore('meta').delete(INTRO_META),
     tx.objectStore('meta').delete(startingWith(EXAM_KEY)),
     tx.objectStore('meta').delete(startingWith(EXAM_LAST_KEY)),
+    tx.objectStore('meta').delete(startingWith(MOCK_KEY)),
+    tx.objectStore('meta').delete(startingWith(MOCK_LAST_KEY)),
     tx.done,
   ])
   lessons = new Map()

@@ -13,6 +13,7 @@
   import type { ReadingText } from '../../lib/content'
   import { course } from '../../lib/course.svelte'
   import { EXAM_SLOTS, type ExamAnswer, type ExamResult, type ExamTask } from '../../lib/exam'
+  import { mockReady } from '../../lib/mock-exam'
 
   interface UnitRef {
     id: string
@@ -74,8 +75,9 @@
   <p class="mode rise" style="--d: 0.18s">{pinyin ? 'Mit Pinyin' : 'Ohne Pinyin'}</p>
   <p class="verdict rise" style="--d: 0.2s">
     {#if result.passed}
-      Du bist bereit für die offizielle HSK-{level}-Prüfung. Mach vorher noch einen offiziellen Probetest, damit dich die
-      Aufgabenformen dort nicht überraschen.
+      Du bist bereit für die offizielle HSK-{level}-Prüfung. Mach vorher noch {mockReady(data.mock.get(level))
+        ? 'den Probetest unter „Üben“'
+        : 'einen offiziellen Probetest'}, damit dich die Aufgabenformen dort nicht überraschen.
     {:else}
       Übe noch etwas mehr, bevor du dich zur offiziellen Prüfung anmeldest.
       {#if weakest.length}Am meisten bringen dir jetzt diese Einheiten:{/if}

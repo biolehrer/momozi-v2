@@ -38,9 +38,9 @@ export const EXAM_PART_INFO: Readonly<Record<ExamPartId, string>> = {
 }
 
 /**
- * Bis zu dieser HSK-Stufe steht in der offiziellen Prüfung bisher Pinyin über den Zeichen (Probeprüfungen HSK 1 und 2:
- * „试卷上的试题都加拼音“, alle Aufgaben mit Pinyin). Für höhere Stufen und für das neue Prüfungsformat ist das nicht
- * belegt; die Frage vor dem Start nennt dann keine Regel, sondern fragt nur.
+ * Bis zu dieser HSK-Stufe steht in der offiziellen Prüfung Pinyin über den Zeichen (Probeprüfungen HSK 1 und 2:
+ * „试卷上的试题都加拼音“, alle Aufgaben mit Pinyin; im Musterheft der neuen Prüfung von 12/2025 ebenso bei HSK 1 und 2).
+ * Für höhere Stufen ist das nicht belegt; die Frage vor dem Start nennt dann keine Regel, sondern fragt nur.
  */
 export const OFFICIAL_PINYIN_MAX_LEVEL = 2
 

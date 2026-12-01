@@ -100,11 +100,11 @@ export interface LessonProgress {
   count: number
 }
 
-/** Eintrag im Lernprotokoll: jede abgeschlossene Lektion, Wiederholung, jeder Einstufungstest und Abschlusstest */
+/** Eintrag im Lernprotokoll: jede abgeschlossene Lektion, Wiederholung, jeder Einstufungstest, Abschlusstest und Probetest */
 export interface Activity {
   id?: number
   at: number
-  kind: 'lektion' | 'wiederholung' | 'einstufung' | 'pruefung'
+  kind: 'lektion' | 'wiederholung' | 'einstufung' | 'pruefung' | 'probetest'
   lessonId?: string
   xp: number
   /** Abfragen beim ersten Versuch richtig / insgesamt */
