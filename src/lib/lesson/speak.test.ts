@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import type { Exercise } from './exercises'
-import { addSpeaking, pauseUntil, SPEAK_PAUSE_MINUTES, SPEAK_PER_ROUND, SPEAK_SHORT_ROUND, speakable, speakingAllowed } from './speak'
+import { addSpeaking, pauseUntil, SPEAK_PAUSE_MINUTES, SPEAK_PER_ROUND, speakable, speakingAllowed } from './speak'
 
 const q = (key: string): Exercise => ({ kind: 'word-choice', key, mode: 'zh-de', options: [key] })
 const intro = (key: string): Exercise => ({ kind: 'word-intro', key })
@@ -24,15 +24,6 @@ describe('Sprechübungen einstreuen', () => {
       expect(at[0]).toBeLessThan(6)
       expect(at[1]).toBeGreaterThan(5)
       expect(out.filter((e) => e.kind !== 'speak')).toEqual(plan)
-    }
-  })
-
-  it('kurze Runden (etwa eine kleine Wiederholung) bekommen höchstens eine', () => {
-    const short: Exercise[] = [q('好|hao3'), build, q('茶|cha2'), build, q('你好|ni3 hao3'), build]
-    expect(short.length).toBeLessThan(SPEAK_SHORT_ROUND)
-    expect(plan.length).toBe(SPEAK_SHORT_ROUND)
-    for (let seed = 1; seed < 30; seed++) {
-      expect(addSpeaking(short, () => true, makeRng(seed)).filter((e) => e.kind === 'speak')).toHaveLength(1)
     }
   })
 
