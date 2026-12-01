@@ -4,7 +4,8 @@
 // Pinyin (content/pinyin.json) nur mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
 // (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
 // Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren Übungssätze je
-// Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts).
+// Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum Abschluss jeder Einheit
+// das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json, lib/recap.ts), nur mit Prüfvermerk.
 import {
   buildNodes,
   buildPath,
@@ -21,10 +22,12 @@ import {
   type PathNodeEntry,
   type PathStep,
   type PodcastFile,
+  type RecapFile,
   type ReadingText,
   type Sentence,
   type SentenceFile,
   type StoryFile,
+  type UnitRecapEntry,
   type WordPart,
   type WordPartsFile,
   withAussprache,
@@ -32,6 +35,7 @@ import {
   zeichenNodes,
 } from './content'
 import { loadWordList } from './data'
+import { recapsOf, unitCounts, type UnitCount } from './recap'
 // Kreis mit state.svelte.ts (lädt den Kurs): `app` wird erst in den Gettern unten gelesen, nach dem Laden aller Module
 import { app } from './state.svelte'
 import type { CourseIndex } from './lesson/setup'
@@ -63,6 +67,10 @@ export interface Course extends CourseIndex {
   readings: ReadonlyMap<number, readonly ReadingText[]>
   /** Zerlegung ausgewählter Wörter für die Karte „Neues Wort“ (content/hskN/word-parts.json, nur mit Prüfvermerk) */
   parts: ReadonlyMap<string, readonly WordPart[]>
+  /** Abschluss je Einheit (Unit.id): Zeichen und „Das kannst du jetzt“, nur geprüfte */
+  recaps: ReadonlyMap<string, UnitRecapEntry>
+  /** neue Wörter und Zeichen je Einheit (Unit.id) */
+  unitCounts: ReadonlyMap<string, UnitCount>
 }
 
 let data = $state.raw<Course | null>(null)
@@ -129,9 +137,10 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const readings = new Map<number, ReadingText[]>()
   const parts = new Map<string, readonly WordPart[]>()
   const practice = new Map<string, readonly string[]>()
+  const recapFiles: (RecapFile | undefined)[] = []
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex, wp, gp] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp, gp, rc] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -141,7 +150,9 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<ExamFile>(`/content/hsk${level}/exam.json`),
         content<WordPartsFile>(`/content/hsk${level}/word-parts.json`),
         content<GrammarPracticeFile>(`/content/hsk${level}/grammar-practice.json`),
+        content<RecapFile>(`/content/hsk${level}/recap.json`),
       ])
+      recapFiles.push(rc)
       for (const [k, v] of practiceByGrammar([gp])) practice.set(k, v)
       if (wp && isReviewed(wp.reviewed)) for (const [k, v] of Object.entries(wp.words)) parts.set(k, v)
       if (l) lessonFiles.push(l)
@@ -179,6 +190,8 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     texts,
     readings,
     parts,
+    recaps: recapsOf(recapFiles),
+    unitCounts: unitCounts(lessonFiles),
     words,
     sentences,
     grammar,

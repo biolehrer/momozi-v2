@@ -194,6 +194,9 @@ export function currentLevel(path: readonly PathLesson[], done: ReadonlySet<stri
 
 /** Einheit für den eigenen Abschluss-Bildschirm */
 export interface UnitDone {
+  /** Unit.id, etwa für „Das kannst du jetzt“ (lib/recap.ts) */
+  id: string
+  level: number
   number: number
   title: string
   icon?: string
@@ -201,12 +204,14 @@ export interface UnitDone {
 
 /**
  * Ist mit dem gerade erstmals ganz geschafften Schritt `id` seine Einheit fertig (alle Schritte außer „kommt später“
- * und freiwilligen geschafft)? Dann die Einheit, sonst null. Weil der Schritt vorher offen war, war es die Einheit auch: Der Abschluss
- * der Einheit kommt so genau einmal.
+ * und freiwilligen geschafft)? Dann die Einheit, sonst null. Weil der Schritt vorher offen war, war es die Einheit auch: Der
+ * Abschluss der Einheit kommt so genau einmal. Der Abschlusstest der Stufe steht zwar in ihrer letzten Einheit, zählt
+ * aber nicht mit: Er hat seinen eigenen Abschluss, und die Einheit ist mit ihrer letzten Lektion geschafft.
  */
 export function unitJustDone(
   steps: readonly {
     id: string
+    kind: string
     unitId: string
     level: number
     unitNumber: number
@@ -219,8 +224,14 @@ export function unitJustDone(
   id: string,
 ): UnitDone | null {
   const step = steps.find((s) => s.id === id)
-  if (!step || !done.has(id)) return null
-  const unit = steps.filter((s) => s.level === step.level && s.unitId === step.unitId && !s.soon && !s.optional)
+  if (!step || step.kind === 'test' || !done.has(id)) return null
+  const unit = steps.filter((s) => s.level === step.level && s.unitId === step.unitId && !s.soon && !s.optional && s.kind !== 'test')
   if (!unit.every((s) => done.has(s.id))) return null
-  return { number: step.unitNumber, title: step.unitTitle, ...(step.unitIcon ? { icon: step.unitIcon } : {}) }
+  return {
+    id: step.unitId,
+    level: step.level,
+    number: step.unitNumber,
+    title: step.unitTitle,
+    ...(step.unitIcon ? { icon: step.unitIcon } : {}),
+  }
 }

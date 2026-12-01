@@ -15,6 +15,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/podcasts.json` | Podcast-Skripte der Stufe: wenige Hörtexte für zwei Stimmen mit Verständnisfragen, Aufnahmen kommen später |
 | `content/hsk<N>/exam.json` | Lesetexte für den Abschlusstest der Stufe, siehe „Abschlusstest“ |
 | `content/hsk<N>/word-parts.json` | Zerlegung von Wörtern aus mehreren Zeichen für die Karte „Neues Wort“ (你好 → 你 du + 好 gut), siehe „word-parts.json“ |
+| `content/hsk<N>/recap.json` | Abschluss jeder Einheit: das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ mit Beispielsätzen, siehe „recap.json“ |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter), siehe „Zusatzwortschatz“ |
 | `content/toene.json` | Seite „Töne“ im Tab „Üben“: Erklärung der Töne, Wortpaare, Tonänderungen, Wörter für die Hörübungen (einzelne Töne und Tonpaare) |
 | `content/pinyin.json` | Bereich „Pinyin üben“ im Tab „Üben“: Etappen mit Aussprachehilfen und Hörübungen, siehe „pinyin.json“ |
@@ -295,6 +296,25 @@ Auf der Karte „Neues Wort“ gibt es jedes Zeichen nur einmal: Es schreibt sic
 - Nur Wörter, bei denen die Zerlegung hilft und nicht in die Irre führt. Undurchsichtige Wörter (对不起, 什么, 知道) und Verdopplungen (哥哥, 妈妈) bleiben ohne Eintrag; ihre Karte zeigt nur die Strichfolge.
 - `npm run check:content` prüft: Wort aus den HSK-Listen oder Zusatzwörtern mit mehreren Zeichen, mindestens zwei Teile, Teile ergeben das Wort, Bedeutungen kurz und deutsch, Prüfvermerk (`scripts/content/parts-rules.ts`). Ob eine Bedeutung stimmt, prüft der Mensch.
 
+## recap.json
+
+Wer die letzte Lektion einer Einheit schafft (der Abschlusstest der Stufe zählt dabei nicht mit), sieht statt des Konfettis Momo: Er hüpft vom Rand neben ein Blatt mit Hilfslinien (田字格), schnippt mit seinem Pinselschwanz Strich für Strich das Zeichen der Einheit aufs Blatt und hüpft dann auf den Rand, wo er das Siegel der Einheit (ihre Farbe, ihr Symbol) daneben stempelt. Das dauert gut drei Sekunden, ein Tipp springt ans Ende, bei „Bewegung reduzieren“ steht gleich das fertige Bild da (`src/lib/momo/brush.ts`, `components/momo/UnitBrush.svelte`). Unter dem Blatt stehen Lesung und Bedeutung des Zeichens. „Weiter“ führt zur Seite „Das kannst du jetzt“: 3–4 Dinge, die man nach der Einheit kann, jedes mit einem Satz aus der Einheit zum Anhören, darunter klein, wie viele Wörter und Zeichen die Einheit neu gebracht hat (Wörter der Lektionen samt Zusatzwörtern, Zeichen darin, die vorher noch nicht vorkamen; `src/lib/recap.ts`).
+
+```json
+{ "level": 1, "reviewed": { "by": "Claude", "date": "2026-12-01" },
+  "units": [
+    { "unit": "h1-u05", "hanzi": "时", "pinyin": "shi2", "meaning": "Zeit", "from": "时间|shi2 jian1",
+      "can": [
+        { "text": "die Uhrzeit sagen", "sentence": "h1-l25-s03" },
+        { "text": "nach Datum und Wochentag fragen", "sentence": "h1-l26-s01" },
+        { "text": "fragen, wann jemand Zeit hat", "sentence": "h1-l27-s12" } ] } ] }
+```
+
+- `hanzi`: ein Zeichen, das die Einheit zusammenfasst, mit Strichdaten (`hanzi-writer-data`). Es muss kein eigenes Wort sein (时 steckt in 时间, 时候, 小时), aber in `from` stecken: einem Wort, das bis zum Ende der Einheit eingeführt ist. `pinyin` ist die Silbe dieses Zeichens in `from` (Zahlenton), `meaning` eine kurze deutsche Bedeutung (höchstens 32 Zeichen) ohne chinesische Zeichen.
+- `can`: 3 bis 4 Punkte. `text` setzt „Das kannst du jetzt“ fort, kurz (höchstens 60 Zeichen), ohne Satzzeichen am Ende und ohne chinesische Zeichen; `sentence` ist ein Lern- oder Übungssatz (`sentences` oder `practice`) einer Lektion dieser Einheit, jeder Satz nur einmal. Damit sind die Beispiele geprüft und vertont.
+- Einheiten ohne Eintrag zeigen nach ihrer letzten Lektion weiter die bisherige Abschlussseite; die Inhaltsprüfung nennt sie als Hinweis.
+- `npm run check:content` prüft das alles samt Prüfvermerk (`scripts/content/recap-rules.ts`). Ob Zeichen und Punkte die Einheit gut zusammenfassen, prüft der Mensch.
+
 ## extra-words.json
 
 ```json
@@ -429,7 +449,7 @@ Beim allerersten Öffnen stellt Momo sich kurz vor (`hallo`), damit er nicht üb
 - Satzbau in den Runden (`scripts/content/plan-rules.ts`): Die Prüfung plant jeden Teil jeder Lektion, die gemischte Runde jeder Lektion mit Teilen (bei neuen Lektionen auch mit dem ganzen Pfad geschafft, also mit Sätzen zu ihren Regeln aus anderen Lektionen) und jedes Training so, wie die App es tut, mit und ohne Aufnahmen und mit sechs Startwerten. Jede Runde mit Sätzen aus mindestens zwei Wörtern enthält Satzbau, den ersten spätestens zur Hälfte ihrer geschätzten Dauer (`SECONDS` in `src/lib/lesson/plan.ts`; Sprechübungen zählen nicht mit). Sonst hätte, wer eine Runde nur halb schafft, nichts gebaut. Außerdem kommt Bilden (bauen, Lücken) in keiner Runde öfter als zweimal am Stück (`MAX_PRODUCE_RUN`), auch nicht in der Einführung. Den Abschlusstest jeder Stufe plant die Prüfung ebenfalls mit sechs Startwerten (mit Aufnahmen): Jeder Aufgabentyp muss voll werden.
 - Grammatik üben (`scripts/content/practice-rules.ts`): die Regeln aus dem Abschnitt „grammar-practice.json“. Jeder Eintrag gehört zu einem geprüften Grammatikpunkt der Stufe, den der Lernpfad einführt; jeder Satz existiert, lässt sich bauen, wird im Pfad eingeführt, kommt nicht vor dem Teil der Regel und steht nicht schon unter ihren `examples`.
 
-Die Tests dazu stehen in `scripts/content/course-rules.test.ts`, für die Grenzen der Übungsteile in `scripts/content/part-rules.test.ts`, für den Satzbau in den Runden in `scripts/content/plan-rules.test.ts`, für Momos Hinweise in `scripts/content/momo-rules.test.ts`, für die weiteren Übungssätze je Grammatikpunkt in `scripts/content/practice-rules.test.ts`, für die Wortstellung in `scripts/content/order-rules.test.ts` und `src/lib/lesson/time-order.test.ts`.
+Die Tests dazu stehen in `scripts/content/course-rules.test.ts`, für die Grenzen der Übungsteile in `scripts/content/part-rules.test.ts`, für den Satzbau in den Runden in `scripts/content/plan-rules.test.ts`, für Momos Hinweise in `scripts/content/momo-rules.test.ts`, für die weiteren Übungssätze je Grammatikpunkt in `scripts/content/practice-rules.test.ts`, für den Abschluss der Einheiten in `scripts/content/recap-rules.test.ts`, für die Wortstellung in `scripts/content/order-rules.test.ts` und `src/lib/lesson/time-order.test.ts`.
 
 ## Übungsteile: wie viel Neues ein Teil bringt
 
