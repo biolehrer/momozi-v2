@@ -9,6 +9,8 @@ import type { Exercise } from './exercises.ts'
 
 /** höchstens so viele Sprechübungen je Runde (Teil einer Lektion, Training, Wiederholung) */
 export const SPEAK_PER_ROUND = 2
+/** Runden mit weniger Übungen (etwa eine kurze Wiederholung) bekommen höchstens eine, damit Sprechen nicht zu viel Raum nimmt */
+export const SPEAK_SHORT_ROUND = 10
 /** nach so vielen Fehlversuchen gibt es „Trotzdem weiter“ (das Mikrofon bleibt frei) */
 export const SPEAK_TRIES = 2
 /** „Ich kann gerade nicht sprechen“: so lange (Minuten) keine Sprechübungen */
@@ -24,8 +26,14 @@ export function speakable(key: string): boolean {
  * Sprechübungen einstreuen: Die Runde wird in `max` gleich lange Abschnitte geteilt, in jedem kommt höchstens eine
  * Sprechübung dazu, direkt nach einer Wortabfrage, deren Wort `canSpeak` erlaubt. So hat man das Wort gerade gesehen
  * und meist auch gehört. Jedes Wort höchstens einmal je Runde. Ohne passende Wortabfrage bleibt die Runde, wie sie ist.
+ * Kurze Runden (unter `SPEAK_SHORT_ROUND` Übungen) bekommen höchstens eine.
  */
-export function addSpeaking(plan: readonly Exercise[], canSpeak: (key: string) => boolean, rng: Rng, max = SPEAK_PER_ROUND): Exercise[] {
+export function addSpeaking(
+  plan: readonly Exercise[],
+  canSpeak: (key: string) => boolean,
+  rng: Rng,
+  max = plan.length < SPEAK_SHORT_ROUND ? 1 : SPEAK_PER_ROUND,
+): Exercise[] {
   const candidates: { at: number; key: string }[] = []
   plan.forEach((e, at) => {
     if (e.kind === 'word-choice' && canSpeak(e.key)) candidates.push({ at, key: e.key })
