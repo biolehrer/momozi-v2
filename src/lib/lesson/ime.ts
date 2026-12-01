@@ -1,0 +1,246 @@
+// Nachgebaute Pinyin-Eingabe für die Übung „Zeichen tippen“: Man tippt Pinyin ohne Töne (ü als v, ' trennt Silben)
+// und wählt die Zeichen aus einer Leiste, wie auf einer chinesischen Handytastatur. Hier steckt nur die Rechenlogik:
+// Getipptes in Silben zerlegen, die Leiste füllen, ein Stück übernehmen, die Antwort bewerten. Reine Funktionen ohne
+// Svelte-Zustand, damit sie sich testen lassen.
+//
+// Die Leiste (imeCandidates) zeigt wie eine echte Tastatur zuerst Wörter für die längste getippte Silbenfolge, dann für
+// kürzere, zuletzt einzelne Zeichen der ersten Silbe; ein gewähltes Stück verbraucht seine Silben, der Rest bleibt
+// getippt. Anders als eine echte Tastatur, damit die Übung fair bleibt:
+// - nur Einträge aus dem Index, und den baut die App aus den geprüften HSK-Listen, nie aus dem Wörterbuch (dict.json),
+// - erst bei ganzen Silben und ohne Abkürzungen (py → 朋友 wäre zu leicht),
+// - nicht nach Häufigkeit sortiert, sonst stünde das Richtige fast immer vorn: Gelerntes zuerst, dann niedrige
+//   HSK-Stufen, je Gruppe gemischt (fester Startwert je Silbenfolge, damit beim Tippen nichts springt),
+// - das erwartete nächste Stück steht immer darin, solange das bisher Gewählte stimmt,
+// - beim Hören (audio) nichts, was genau so klingt wie das erwartete Stück (他 / 她 / 它): Dann entscheidet der Ton,
+// - `exclude` nimmt weitere heraus, bei deutscher Vorgabe alles, was dasselbe bedeutet.
+import { makeRng, seedFrom, shuffle } from '../rng.ts'
+import { SYLLABLES } from '../syllables.ts'
+
+/** Ausrufe-Silben (嗯 ng, 呣 m …): Tastaturen führen sie unter anderen Buchstaben, getippt werden sie hier nicht */
+const INTERJECTIONS: ReadonlySet<string> = new Set(['m', 'n', 'ng', 'hm', 'hng'])
+/** Erhua (哪儿 na3 r5): r hängt an der Silbe davor; getippt als „nar“ oder „naer“ */
+const ERHUA = 'r'
+
+/** Silben, die man tippen kann: alle Silben ohne Ausrufe, dazu das r der Erhua (nur nach einer Silbe) */
+export const IME_SYLLABLES: ReadonlySet<string> = new Set([...[...SYLLABLES].filter((s) => !INTERJECTIONS.has(s)), ERHUA])
+
+/** höchstens so viele Wörter je Silbenfolge, Zeichen je Silbe und Einträge in der ganzen Leiste */
+export const WORD_GROUP_MAX = 4
+export const CHAR_GROUP_MAX = 6
+export const BAR_MAX = 9
+
+/** Silben ohne Ton, klein: "Zhong1 guo2" → ["zhong", "guo"], "na3 r5" → ["na", "r"] */
+export function plainSyllables(n: string): string[] {
+  return n
+    .toLowerCase()
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((s) => s.replace(/[1-5]$/, ''))
+}
+
+/** Was man für ein Wort tippt: Silben ohne Ton aneinander ("zhidao", "nv", "nar") */
+export function typedPinyin(n: string): string {
+  return plainSyllables(n).join('')
+}
+
+/** Lässt sich das Wort so tippen? Nicht bei Ausrufe-Silben (嗯) und wenn Zeichen und Silben nicht zusammenpassen */
+export function canType(w: { s: string; n: string }): boolean {
+  const syl = plainSyllables(w.n)
+  return syl.length === [...w.s].length && syl.every((s, i) => IME_SYLLABLES.has(s) && (s !== ERHUA || i > 0))
+}
+
+/** Eintrag der Leiste: Wort oder einzelnes Zeichen mit seinen Lesungen (Zahlenschreibweise, klein) und HSK-Stufe */
+export interface ImeEntry {
+  text: string
+  reads: string[]
+  level: number
+}
+
+export interface ImeIndex {
+  /** Wörter aus mindestens zwei Silben je Silbenfolge ohne Töne ("zhi dao"; Erhua auch mit "er") */
+  words: Map<string, ImeEntry[]>
+  /** einzelne Zeichen je Silbe ohne Ton ("zhi"), aus allen Wörtern zusammengetragen */
+  chars: Map<string, Map<string, ImeEntry>>
+}
+
+/** Index aus Wörtern mit ihrer HSK-Stufe; `a` sind weitere richtige Lesungen (Word.a) */
+export function buildImeIndex(words: Iterable<{ s: string; n: string; a?: readonly string[]; level: number }>): ImeIndex {
+  const index: ImeIndex = { words: new Map(), chars: new Map() }
+  for (const w of words) {
+    for (const n of [w.n, ...(w.a ?? [])]) {
+      if (!canType({ s: w.s, n })) continue
+      const read = n.toLowerCase()
+      const syl = plainSyllables(n)
+      const chars = [...w.s]
+      if (syl.length > 1) {
+        const keys = [syl.join(' ')]
+        if (syl.includes(ERHUA)) keys.push(syl.map((s) => (s === ERHUA ? 'er' : s)).join(' '))
+        for (const key of keys) addEntry(index.words, key, w.s, read, w.level)
+      }
+      const reads = read.split(/\s+/)
+      chars.forEach((c, i) => {
+        if (syl[i] === ERHUA) return
+        let byChar = index.chars.get(syl[i])
+        if (!byChar) index.chars.set(syl[i], (byChar = new Map()))
+        const e = byChar.get(c)
+        if (!e) byChar.set(c, { text: c, reads: [reads[i]], level: w.level })
+        else {
+          if (!e.reads.includes(reads[i])) e.reads.push(reads[i])
+          e.level = Math.min(e.level, w.level)
+        }
+      })
+    }
+  }
+  return index
+}
+
+function addEntry(map: Map<string, ImeEntry[]>, key: string, text: string, read: string, level: number) {
+  let list = map.get(key)
+  if (!list) map.set(key, (list = []))
+  const e = list.find((x) => x.text === text)
+  if (!e) list.push({ text, reads: [read], level })
+  else {
+    if (!e.reads.includes(read)) e.reads.push(read)
+    e.level = Math.min(e.level, level)
+  }
+}
+
+/** eine getippte Silbe und wo sie im Getippten endet */
+export interface Segment {
+  syl: string
+  end: number
+}
+
+/**
+ * Getipptes in ganze Silben zerlegen: der längste Anfang, der sich ganz in Silben zerlegen lässt, bei Gleichstand mit
+ * den wenigsten Silben ("xian" = xian, "xi'an" = xi + an). Was danach kommt (eine angefangene Silbe), bleibt übrig.
+ */
+export function segmentPinyin(buf: string): Segment[] {
+  const n = buf.length
+  const best: (Segment[] | null)[] = Array.from({ length: n + 1 }, () => null)
+  best[0] = []
+  for (let i = 0; i < n; i++) {
+    const here = best[i]
+    if (!here) continue
+    if (buf[i] === "'") {
+      if (!best[i + 1] || best[i + 1]!.length > here.length) best[i + 1] = here
+      continue
+    }
+    for (let len = 6; len >= 1; len--) {
+      const s = buf.slice(i, i + len)
+      if (s.length < len || s.includes("'") || !IME_SYLLABLES.has(s) || (s === ERHUA && here.length === 0)) continue
+      const next = [...here, { syl: s, end: i + len }]
+      if (!best[i + len] || best[i + len]!.length > next.length) best[i + len] = next
+    }
+  }
+  for (let i = n; i > 0; i--) if (best[i]?.length) return best[i]!
+  return []
+}
+
+/** Was getippt werden soll: Zeichen, ihre Lesungen (klein, mit Ton) und wo die Wörter enden (gezählt in Zeichen) */
+export interface ImeTarget {
+  chars: string[]
+  reads: string[]
+  ends: number[]
+}
+
+/** Ziel aus einem Wort oder den Wörtern eines Satzes (ohne Satzzeichen; die stehen in der Übung fest) */
+export function imeTarget(words: readonly { s: string; n: string }[]): ImeTarget {
+  const t: ImeTarget = { chars: [], reads: [], ends: [] }
+  for (const w of words) {
+    t.chars.push(...w.s)
+    t.reads.push(...w.n.toLowerCase().split(/\s+/).filter(Boolean))
+    t.ends.push(t.chars.length)
+  }
+  return t
+}
+
+export interface CandidateOptions {
+  /** Was getippt werden soll: Sein nächstes Stück steht immer in der Leiste, solange `committed` dazu passt */
+  target?: ImeTarget
+  /** schon gewählte Zeichen */
+  committed?: string
+  /** Hörübung: nichts, was genau so klingt wie das erwartete Stück */
+  audio?: boolean
+  /** weitere Einträge, die nicht in die Leiste dürfen (bei deutscher Vorgabe: was dasselbe bedeutet) */
+  exclude?: (text: string) => boolean
+  /** gelernt? Gelerntes kommt zuerst in die Leiste */
+  known?: (text: string) => boolean
+  /** Startwert fürs Mischen (z. B. je Aufgabe), damit nicht immer dieselbe Reihenfolge kommt */
+  seed?: number
+}
+
+/** Eintrag der Leiste und bis wohin er das Getippte verbraucht */
+export interface Candidate {
+  text: string
+  end: number
+}
+
+/** Das erwartete nächste Stück zu `k` Silben, wenn das bisher Gewählte stimmt: ein Zeichen oder der Rest des Worts */
+function expected(target: ImeTarget | undefined, committed: string, key: string, k: number): { text: string; read: string } | null {
+  if (!target) return null
+  const done = [...committed]
+  if (done.length > target.chars.length || done.some((c, i) => c !== target.chars[i])) return null
+  const at = done.length
+  const nextEnd = target.ends.find((e) => e > at)
+  if (nextEnd === undefined || at + k > target.chars.length || (k > 1 && at + k !== nextEnd)) return null
+  const reads = target.reads.slice(at, at + k)
+  if (reads.map((r) => r.replace(/[1-5]$/, '')).join(' ') !== key) return null
+  return { text: target.chars.slice(at, at + k).join(''), read: reads.join(' ') }
+}
+
+/** Leiste zum Getippten: Wörter für die längste Silbenfolge zuerst, zuletzt Zeichen der ersten Silbe */
+export function imeCandidates(buf: string, index: ImeIndex, opts: CandidateOptions = {}): Candidate[] {
+  const segs = segmentPinyin(buf)
+  const out: Candidate[] = []
+  for (let k = segs.length; k >= 1 && out.length < BAR_MAX; k--) {
+    const key = segs
+      .slice(0, k)
+      .map((s) => s.syl)
+      .join(' ')
+    const group: ImeEntry[] = k > 1 ? (index.words.get(key) ?? []) : [...(index.chars.get(key)?.values() ?? [])]
+    const want = expected(opts.target, opts.committed ?? '', key, k)
+    const allowed = group.filter(
+      (e) => e.text !== want?.text && !(opts.audio && want && e.reads.includes(want.read)) && !opts.exclude?.(e.text),
+    )
+    const rng = makeRng(seedFrom(`${opts.seed ?? 0}|${key}`))
+    const known = shuffle(
+      allowed.filter((e) => opts.known?.(e.text)),
+      rng,
+    )
+    const levels = [...new Set(allowed.map((e) => e.level))].sort((a, b) => a - b)
+    const rest = levels.flatMap((l) =>
+      shuffle(
+        allowed.filter((e) => e.level === l && !opts.known?.(e.text)),
+        rng,
+      ),
+    )
+    const cap = Math.min(k > 1 ? WORD_GROUP_MAX : CHAR_GROUP_MAX, BAR_MAX - out.length)
+    const picked = [...(want ? [want.text] : []), ...[...known, ...rest].map((e) => e.text)]
+      .filter((t) => !out.some((c) => c.text === t))
+      .slice(0, cap)
+    for (const text of shuffle(picked, rng)) out.push({ text, end: segs[k - 1].end })
+  }
+  return out
+}
+
+/** Stück aus der Leiste übernehmen: hängt es an das Gewählte an und nimmt seine Silben aus dem Getippten */
+export function takeCandidate(state: { committed: string; buf: string }, c: Candidate): { committed: string; buf: string } {
+  return { committed: state.committed + c.text, buf: state.buf.slice(c.end).replace(/^'+/, '') }
+}
+
+/** Löschtaste: erst Getipptes, dann das zuletzt gewählte Zeichen */
+export function backspace(state: { committed: string; buf: string }): { committed: string; buf: string } {
+  if (state.buf) return { committed: state.committed, buf: state.buf.slice(0, -1) }
+  return { committed: [...state.committed].slice(0, -1).join(''), buf: '' }
+}
+
+/** Bewertung: genau das Ziel, eine erlaubte Alternative (gelerntes Wort mit derselben Bedeutung) oder falsch */
+export type TypedResult = 'right' | 'alt' | 'wrong'
+
+export function judgeTyped(answer: string, target: string, alternatives: readonly string[] = []): TypedResult {
+  const clean = (s: string) => s.replace(/[\s，。！？、,.!?]/g, '')
+  const a = clean(answer)
+  if (a === clean(target)) return 'right'
+  return a && alternatives.some((x) => clean(x) === a) ? 'alt' : 'wrong'
+}
