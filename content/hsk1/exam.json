@@ -1,568 +1,4306 @@
 {
   "level": 1,
-  "readings": [
+  "hearReply": [
     {
-      "id": "h1-pr01",
-      "title": "Besuch aus Deutschland",
-      "scene": "Lenas Familie plant eine Reise nach Peking. Wer kommt mit, und wer spricht welche Sprache?",
-      "speakers": {},
-      "lines": [
-        {
-          "id": "h1-pr01-01",
-          "zh": "丽娜在北京学习汉语，明年也在这儿。",
-          "words": [
-            "丽娜|li4 na4",
-            "在|zai4",
-            "北京|bei3 jing1",
-            "学习|xue2 xi2",
-            "汉语|han4 yu3",
-            "明年|ming2 nian2",
-            "也|ye3",
-            "在|zai4",
-            "这儿|zhe4 r5"
-          ],
-          "spoken": "li4 na4/zai4/bei3 jing1/xue2 xi2/han4 yu3 , ming2 nian2/ye3/zai4/zhe4 r5 .",
-          "de": "Lena lernt in Peking Chinesisch und bleibt auch nächstes Jahr hier.",
-          "lit": "Lena lernt in Peking Chinesisch, nächstes Jahr ist sie auch hier."
-        },
-        {
-          "id": "h1-pr01-02",
-          "zh": "她的爸爸、妈妈和哥哥想来北京看她。",
-          "words": [
-            "她|ta1",
-            "的|de5",
-            "爸爸|ba4 ba5",
-            "妈妈|ma1 ma5",
-            "和|he2",
-            "哥哥|ge1 ge5",
-            "想|xiang3",
-            "来|lai2",
-            "北京|bei3 jing1",
-            "看|kan4",
-            "她|ta1"
-          ],
-          "spoken": "ta1/de5/ba4 ba5 , ma1 ma5/he2/ge1 ge5/xiang3/lai2/bei3 jing1/kan4/ta1 .",
-          "de": "Ihr Vater, ihre Mutter und ihr großer Bruder wollen sie in Peking besuchen.",
-          "lit": "Ihr Vater, ihre Mutter und ihr großer Bruder wollen nach Peking kommen und sie sehen."
-        },
-        {
-          "id": "h1-pr01-03",
-          "zh": "爸爸妈妈坐火车去法兰克福，在那儿坐飞机来北京。",
-          "words": [
-            "爸爸|ba4 ba5",
-            "妈妈|ma1 ma5",
-            "坐|zuo4",
-            "火车|huo3 che1",
-            "去|qu4",
-            "法兰克福|fa3 lan2 ke4 fu2",
-            "在|zai4",
-            "那儿|na4 r5",
-            "坐|zuo4",
-            "飞机|fei1 ji1",
-            "来|lai2",
-            "北京|bei3 jing1"
-          ],
-          "spoken": "ba4 ba5/ma1 ma5/zuo4/huo3 che1/qu4/fa3 lan2 ke4 fu2 , zai4/na4 r5/zuo4/fei1 ji1/lai2/bei3 jing1 .",
-          "de": "Die Eltern fahren mit dem Zug nach Frankfurt und fliegen von dort nach Peking.",
-          "lit": "Vater und Mutter nehmen den Zug nach Frankfurt und dort das Flugzeug nach Peking."
-        },
-        {
-          "id": "h1-pr01-04",
-          "zh": "丽娜的妹妹不来，她在汉堡上学。",
-          "words": [
-            "丽娜|li4 na4",
-            "的|de5",
-            "妹妹|mei4 mei5",
-            "不|bu4",
-            "来|lai2",
-            "她|ta1",
-            "在|zai4",
-            "汉堡|han4 bao3",
-            "上学|shang4 xue2"
-          ],
-          "spoken": "li4 na4/de5/mei4 mei5/bu4/lai2 , ta1/zai4/han4 bao3/shang4 xue2 .",
-          "de": "Lenas kleine Schwester kommt nicht mit, sie geht in Hamburg zur Schule."
-        },
-        {
-          "id": "h1-pr01-05",
-          "zh": "爸爸妈妈不会说汉语，哥哥会说一点儿。",
-          "words": [
-            "爸爸|ba4 ba5",
-            "妈妈|ma1 ma5",
-            "不|bu4",
-            "会|hui4",
-            "说|shuo1",
-            "汉语|han4 yu3",
-            "哥哥|ge1 ge5",
-            "会|hui4",
-            "说|shuo1",
-            "一点儿|yi4 dian3 r5"
-          ],
-          "spoken": "ba4 ba5/ma1 ma5/bu2/hui4/shuo1/han4 yu3 , ge1 ge5/hui4/shuo1/yi4 dian3 r5 .",
-          "de": "Die Eltern sprechen kein Chinesisch, der Bruder ein bisschen.",
-          "lit": "Vater und Mutter können nicht Chinesisch sprechen, der große Bruder kann ein bisschen."
-        },
-        {
-          "id": "h1-pr01-06",
-          "zh": "欣怡会说一点儿德语，她想和丽娜的爸爸妈妈说德语。",
-          "words": [
-            "欣怡|xin1 yi2",
-            "会|hui4",
-            "说|shuo1",
-            "一点儿|yi4 dian3 r5",
-            "德语|de2 yu3",
-            "她|ta1",
-            "想|xiang3",
-            "和|he2",
-            "丽娜|li4 na4",
-            "的|de5",
-            "爸爸|ba4 ba5",
-            "妈妈|ma1 ma5",
-            "说|shuo1",
-            "德语|de2 yu3"
-          ],
-          "spoken": "xin1 yi2/hui4/shuo1/yi4 dian3 r5/de2 yu3 , ta1/xiang3/he2/li4 na4/de5/ba4 ba5/ma1 ma5/shuo1/de2 yu3 .",
-          "de": "Xinyi spricht ein bisschen Deutsch und möchte mit Lenas Eltern Deutsch sprechen.",
-          "lit": "Xinyi kann ein bisschen Deutsch sprechen, sie möchte mit Lenas Vater und Mutter Deutsch sprechen."
-        },
-        {
-          "id": "h1-pr01-07",
-          "zh": "丽娜呢？她想和哥哥说汉语！",
-          "words": [
-            "丽娜|li4 na4",
-            "呢|ne5",
-            "她|ta1",
-            "想|xiang3",
-            "和|he2",
-            "哥哥|ge1 ge5",
-            "说|shuo1",
-            "汉语|han4 yu3"
-          ],
-          "spoken": "li4 na4/ne5 ? ta1/xiang3/he2/ge1 ge5/shuo1/han4 yu3 !",
-          "de": "Und Lena? Sie möchte mit ihrem Bruder Chinesisch sprechen!"
-        }
-      ],
-      "questions": [
-        {
-          "q": "Wer möchte Lena nächstes Jahr besuchen?",
-          "options": [
-            "ihre Eltern und ihr großer Bruder",
-            "nur ihre Eltern",
-            "ihre Eltern und ihre kleine Schwester"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Wie reisen Lenas Eltern nach Peking?",
-          "options": [
-            "mit dem Zug nach Frankfurt, dann mit dem Flugzeug",
-            "nur mit dem Flugzeug, ab Hamburg",
-            "mit dem Auto nach Frankfurt, dann mit dem Zug"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Wer in Lenas Familie spricht ein bisschen Chinesisch?",
-          "options": [
-            "ihr Bruder",
-            "ihre Mutter",
-            "niemand"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Was möchte Lena?",
-          "options": [
-            "mit ihrem Bruder Chinesisch sprechen",
-            "mit Xinyi Deutsch sprechen",
-            "mit ihren Eltern nach Hamburg fliegen"
-          ],
-          "answer": 0
-        }
-      ],
+      "id": "h1-pt-ha1",
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-29"
-      }
+        "date": "2026-12-01"
+      },
+      "example": {
+        "ask": {
+          "id": "h1-pt-ha1-0",
+          "zh": "你去哪儿？",
+          "words": [
+            "你|ni3",
+            "去|qu4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "ni3/qu4/na3 r5 ?",
+          "de": "Wohin gehst du?",
+          "voice": "f"
+        },
+        "options": [
+          {
+            "id": "h1-pt-ha1-0a",
+            "zh": "去商店",
+            "words": [
+              "去|qu4",
+              "商店|shang1 dian4"
+            ],
+            "spoken": "qu4/shang1 dian4",
+            "de": "In den Laden."
+          },
+          {
+            "id": "h1-pt-ha1-0b",
+            "zh": "很便宜",
+            "words": [
+              "很|hen3",
+              "便宜|pian2 yi5"
+            ],
+            "spoken": "hen3/pian2 yi5",
+            "de": "Sehr billig."
+          },
+          {
+            "id": "h1-pt-ha1-0c",
+            "zh": "三点",
+            "words": [
+              "三|san1",
+              "点|dian3"
+            ],
+            "spoken": "san1/dian3",
+            "de": "Um drei."
+          }
+        ],
+        "answer": 0
+      },
+      "items": [
+        {
+          "ask": {
+            "id": "h1-pt-ha1-1",
+            "zh": "你明天几点起床？",
+            "words": [
+              "你|ni3",
+              "明天|ming2 tian1",
+              "几|ji3",
+              "点|dian3",
+              "起床|qi3 chuang2"
+            ],
+            "spoken": "ni3/ming2 tian1/ji2/dian2/qi3 chuang2 ?",
+            "de": "Wann stehst du morgen auf?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha1-1a",
+              "zh": "在家里",
+              "words": [
+                "在|zai4",
+                "家|jia1",
+                "里|li3"
+              ],
+              "spoken": "zai4/jia1/li5",
+              "de": "Zu Hause."
+            },
+            {
+              "id": "h1-pt-ha1-1b",
+              "zh": "七点半",
+              "words": [
+                "七|qi1",
+                "点|dian3",
+                "半|ban4"
+              ],
+              "spoken": "qi1/dian3/ban4",
+              "de": "Um halb acht."
+            },
+            {
+              "id": "h1-pt-ha1-1c",
+              "zh": "很高兴",
+              "words": [
+                "很|hen3",
+                "高兴|gao1 xing4"
+              ],
+              "spoken": "hen3/gao1 xing4",
+              "de": "Sehr froh."
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "ask": {
+            "id": "h1-pt-ha1-2",
+            "zh": "这件衣服多少钱？",
+            "words": [
+              "这|zhe4",
+              "件|jian4",
+              "衣服|yi1 fu5",
+              "多少|duo1 shao5",
+              "钱|qian2"
+            ],
+            "spoken": "zhe4/jian4/yi1 fu5/duo1 shao5/qian2 ?",
+            "de": "Wie viel kostet dieses Kleidungsstück?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha1-2a",
+              "zh": "星期六",
+              "words": [
+                "星期|xing1 qi1",
+                "六|liu4"
+              ],
+              "spoken": "xing1 qi1/liu4",
+              "de": "Am Samstag."
+            },
+            {
+              "id": "h1-pt-ha1-2b",
+              "zh": "我妈妈",
+              "words": [
+                "我|wo3",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "wo3/ma1 ma5",
+              "de": "Meine Mutter."
+            },
+            {
+              "id": "h1-pt-ha1-2c",
+              "zh": "两百块",
+              "words": [
+                "两|liang3",
+                "百|bai3",
+                "块|kuai4"
+              ],
+              "spoken": "liang2/bai3/kuai4",
+              "de": "Zweihundert Yuan."
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "ask": {
+            "id": "h1-pt-ha1-3",
+            "zh": "你家有几口人？",
+            "words": [
+              "你|ni3",
+              "家|jia1",
+              "有|you3",
+              "几|ji3",
+              "口|kou3",
+              "人|ren2"
+            ],
+            "spoken": "ni3/jia1/you2/ji2/kou3/ren2 ?",
+            "de": "Wie viele Personen seid ihr in deiner Familie?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha1-3a",
+              "zh": "五口人",
+              "words": [
+                "五|wu3",
+                "口|kou3",
+                "人|ren2"
+              ],
+              "spoken": "wu2/kou3/ren2",
+              "de": "Fünf Personen."
+            },
+            {
+              "id": "h1-pt-ha1-3b",
+              "zh": "在学校",
+              "words": [
+                "在|zai4",
+                "学校|xue2 xiao4"
+              ],
+              "spoken": "zai4/xue2 xiao4",
+              "de": "In der Schule."
+            },
+            {
+              "id": "h1-pt-ha1-3c",
+              "zh": "很喜欢",
+              "words": [
+                "很|hen3",
+                "喜欢|xi3 huan5"
+              ],
+              "spoken": "hen2/xi3 huan5",
+              "de": "Sehr gern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "ask": {
+            "id": "h1-pt-ha1-4",
+            "zh": "你想喝什么？",
+            "words": [
+              "你|ni3",
+              "想|xiang3",
+              "喝|he1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ni2/xiang3/he1/shen2 me5 ?",
+            "de": "Was möchtest du trinken?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha1-4a",
+              "zh": "是我的",
+              "words": [
+                "是|shi4",
+                "我|wo3",
+                "的|de5"
+              ],
+              "spoken": "shi4/wo3/de5",
+              "de": "Das ist meins."
+            },
+            {
+              "id": "h1-pt-ha1-4b",
+              "zh": "去医院",
+              "words": [
+                "去|qu4",
+                "医院|yi1 yuan4"
+              ],
+              "spoken": "qu4/yi1 yuan4",
+              "de": "Ins Krankenhaus."
+            },
+            {
+              "id": "h1-pt-ha1-4c",
+              "zh": "我想喝水",
+              "words": [
+                "我|wo3",
+                "想|xiang3",
+                "喝|he1",
+                "水|shui3"
+              ],
+              "spoken": "wo2/xiang3/he1/shui3",
+              "de": "Ich möchte Wasser trinken."
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "ask": {
+            "id": "h1-pt-ha1-5",
+            "zh": "你什么时候去中国？",
+            "words": [
+              "你|ni3",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "去|qu4",
+              "中国|zhong1 guo2"
+            ],
+            "spoken": "ni3/shen2 me5/shi2 hou5/qu4/zhong1 guo2 ?",
+            "de": "Wann fährst du nach China?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha1-5a",
+              "zh": "坐飞机",
+              "words": [
+                "坐|zuo4",
+                "飞机|fei1 ji1"
+              ],
+              "spoken": "zuo4/fei1 ji1",
+              "de": "Mit dem Flugzeug."
+            },
+            {
+              "id": "h1-pt-ha1-5b",
+              "zh": "明年",
+              "words": [
+                "明年|ming2 nian2"
+              ],
+              "spoken": "ming2 nian2",
+              "de": "Nächstes Jahr."
+            },
+            {
+              "id": "h1-pt-ha1-5c",
+              "zh": "和朋友",
+              "words": [
+                "和|he2",
+                "朋友|peng2 you5"
+              ],
+              "spoken": "he2/peng2 you5",
+              "de": "Mit einem Freund."
+            }
+          ],
+          "answer": 1
+        }
+      ]
     },
     {
-      "id": "h1-pr02",
-      "title": "Pauls langer Tag",
-      "scene": "Ein ganz normaler Tag bei Paul und seinen Kindern, vom Morgen bis zum Abend.",
-      "speakers": {},
-      "lines": [
-        {
-          "id": "h1-pr02-01",
-          "zh": "保罗是医生，他在北京的一家医院工作。",
+      "id": "h1-pt-ha2",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "example": {
+        "ask": {
+          "id": "h1-pt-ha2-0",
+          "zh": "你是老师吗？",
           "words": [
-            "保罗|bao3 luo2",
+            "你|ni3",
             "是|shi4",
-            "医生|yi1 sheng1",
-            "他|ta1",
-            "在|zai4",
-            "北京|bei3 jing1",
-            "的|de5",
-            "一|yi1",
-            "家|jia1",
-            "医院|yi1 yuan4",
-            "工作|gong1 zuo4"
+            "老师|lao3 shi1",
+            "吗|ma5"
           ],
-          "spoken": "bao3 luo2/shi4/yi1 sheng1 , ta1/zai4/bei3 jing1/de5/yi4/jia1/yi1 yuan4/gong1 zuo4 .",
-          "de": "Paul ist Arzt, er arbeitet in einem Krankenhaus in Peking."
+          "spoken": "ni3/shi4/lao3 shi1/ma5 ?",
+          "de": "Bist du Lehrer?",
+          "voice": "f"
+        },
+        "options": [
+          {
+            "id": "h1-pt-ha2-0a",
+            "zh": "不是，我是学生",
+            "words": [
+              "不|bu4",
+              "是|shi4",
+              "我|wo3",
+              "是|shi4",
+              "学生|xue2 sheng1"
+            ],
+            "spoken": "bu2/shi4 , wo3/shi4/xue2 sheng1",
+            "de": "Nein, ich bin Student."
+          },
+          {
+            "id": "h1-pt-ha2-0b",
+            "zh": "去学校",
+            "words": [
+              "去|qu4",
+              "学校|xue2 xiao4"
+            ],
+            "spoken": "qu4/xue2 xiao4",
+            "de": "In die Schule."
+          },
+          {
+            "id": "h1-pt-ha2-0c",
+            "zh": "八点",
+            "words": [
+              "八|ba1",
+              "点|dian3"
+            ],
+            "spoken": "ba1/dian3",
+            "de": "Um acht."
+          }
+        ],
+        "answer": 0
+      },
+      "items": [
+        {
+          "ask": {
+            "id": "h1-pt-ha2-1",
+            "zh": "你的手机在哪儿？",
+            "words": [
+              "你|ni3",
+              "的|de5",
+              "手机|shou3 ji1",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "ni3/de5/shou3 ji1/zai4/na3 r5 ?",
+            "de": "Wo ist dein Handy?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha2-1a",
+              "zh": "很贵",
+              "words": [
+                "很|hen3",
+                "贵|gui4"
+              ],
+              "spoken": "hen3/gui4",
+              "de": "Sehr teuer."
+            },
+            {
+              "id": "h1-pt-ha2-1b",
+              "zh": "在桌子上",
+              "words": [
+                "在|zai4",
+                "桌子|zhuo1 zi5",
+                "上|shang4"
+              ],
+              "spoken": "zai4/zhuo1 zi5/shang5",
+              "de": "Auf dem Tisch."
+            },
+            {
+              "id": "h1-pt-ha2-1c",
+              "zh": "是新的",
+              "words": [
+                "是|shi4",
+                "新|xin1",
+                "的|de5"
+              ],
+              "spoken": "shi4/xin1/de5",
+              "de": "Es ist neu."
+            }
+          ],
+          "answer": 1
         },
         {
-          "id": "h1-pr02-02",
-          "zh": "早上七点半，他的儿子和女儿坐他的车去学校。",
-          "words": [
-            "早上|zao3 shang5",
-            "七|qi1",
-            "点|dian3",
-            "半|ban4",
-            "他|ta1",
-            "的|de5",
-            "儿子|er2 zi5",
-            "和|he2",
-            "女儿|nv3 er2",
-            "坐|zuo4",
-            "他|ta1",
-            "的|de5",
-            "车|che1",
-            "去|qu4",
-            "学校|xue2 xiao4"
+          "ask": {
+            "id": "h1-pt-ha2-2",
+            "zh": "你女儿几岁了？",
+            "words": [
+              "你|ni3",
+              "女儿|nv3 er2",
+              "几|ji3",
+              "岁|sui4",
+              "了|le5"
+            ],
+            "spoken": "ni2/nv3 er2/ji3/sui4/le5 ?",
+            "de": "Wie alt ist deine Tochter?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha2-2a",
+              "zh": "很漂亮",
+              "words": [
+                "很|hen3",
+                "漂亮|piao4 liang5"
+              ],
+              "spoken": "hen3/piao4 liang5",
+              "de": "Sehr hübsch."
+            },
+            {
+              "id": "h1-pt-ha2-2b",
+              "zh": "在小学",
+              "words": [
+                "在|zai4",
+                "小学|xiao3 xue2"
+              ],
+              "spoken": "zai4/xiao3 xue2",
+              "de": "In der Grundschule."
+            },
+            {
+              "id": "h1-pt-ha2-2c",
+              "zh": "六岁了",
+              "words": [
+                "六|liu4",
+                "岁|sui4",
+                "了|le5"
+              ],
+              "spoken": "liu4/sui4/le5",
+              "de": "Sechs Jahre."
+            }
           ],
-          "spoken": "zao3 shang5/qi1/dian3/ban4 , ta1/de5/er2 zi5/he2/nv3 er2/zuo4/ta1/de5/che1/qu4/xue2 xiao4 .",
-          "de": "Um halb acht bringt er seinen Sohn und seine Tochter mit dem Auto zur Schule.",
-          "lit": "Morgens um halb acht fahren sein Sohn und seine Tochter in seinem Auto zur Schule."
+          "answer": 2
         },
         {
-          "id": "h1-pr02-03",
-          "zh": "他开车去医院要二十分钟。",
-          "words": [
-            "他|ta1",
-            "开车|kai1 che1",
-            "去|qu4",
-            "医院|yi1 yuan4",
-            "要|yao4",
-            "二|er4",
-            "十|shi2",
-            "分钟|fen1 zhong1"
+          "ask": {
+            "id": "h1-pt-ha2-3",
+            "zh": "明天天气怎么样？",
+            "words": [
+              "明天|ming2 tian1",
+              "天气|tian1 qi4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "ming2 tian1/tian1 qi4/zen3 me5 yang4 ?",
+            "de": "Wie wird das Wetter morgen?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha2-3a",
+              "zh": "有点儿冷",
+              "words": [
+                "有点儿|you3 dian3 r5",
+                "冷|leng3"
+              ],
+              "spoken": "you2 dian2 r5/leng3",
+              "de": "Etwas kalt."
+            },
+            {
+              "id": "h1-pt-ha2-3b",
+              "zh": "星期天",
+              "words": [
+                "星期天|xing1 qi1 tian1"
+              ],
+              "spoken": "xing1 qi1 tian1",
+              "de": "Sonntag."
+            },
+            {
+              "id": "h1-pt-ha2-3c",
+              "zh": "在外边",
+              "words": [
+                "在|zai4",
+                "外边|wai4 bian5"
+              ],
+              "spoken": "zai4/wai4 bian5",
+              "de": "Draußen."
+            }
           ],
-          "spoken": "ta1/kai1 che1/qu4/yi1 yuan4/yao4/er4/shi2/fen1 zhong1 .",
-          "de": "Zum Krankenhaus fährt er zwanzig Minuten.",
-          "lit": "Er fährt mit dem Auto ins Krankenhaus, das dauert zwanzig Minuten."
+          "answer": 0
         },
         {
-          "id": "h1-pr02-04",
-          "zh": "白天他非常忙，没有时间吃午饭。",
+          "ask": {
+            "id": "h1-pt-ha2-4",
+            "zh": "你怎么去医院？",
+            "words": [
+              "你|ni3",
+              "怎么|zen3 me5",
+              "去|qu4",
+              "医院|yi1 yuan4"
+            ],
+            "spoken": "ni2/zen3 me5/qu4/yi1 yuan4 ?",
+            "de": "Wie kommst du zum Krankenhaus?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha2-4a",
+              "zh": "下午去",
+              "words": [
+                "下午|xia4 wu3",
+                "去|qu4"
+              ],
+              "spoken": "xia4 wu3/qu4",
+              "de": "Am Nachmittag."
+            },
+            {
+              "id": "h1-pt-ha2-4b",
+              "zh": "和妈妈",
+              "words": [
+                "和|he2",
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "he2/ma1 ma5",
+              "de": "Mit meiner Mutter."
+            },
+            {
+              "id": "h1-pt-ha2-4c",
+              "zh": "坐出租车",
+              "words": [
+                "坐|zuo4",
+                "出租车|chu1 zu1 che1"
+              ],
+              "spoken": "zuo4/chu1 zu1 che1",
+              "de": "Mit dem Taxi."
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "ask": {
+            "id": "h1-pt-ha2-5",
+            "zh": "你在做什么呢？",
+            "words": [
+              "你|ni3",
+              "在|zai4",
+              "做|zuo4",
+              "什么|shen2 me5",
+              "呢|ne5"
+            ],
+            "spoken": "ni3/zai4/zuo4/shen2 me5/ne5 ?",
+            "de": "Was machst du gerade?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha2-5a",
+              "zh": "我在看书",
+              "words": [
+                "我|wo3",
+                "在|zai4",
+                "看|kan4",
+                "书|shu1"
+              ],
+              "spoken": "wo3/zai4/kan4/shu1",
+              "de": "Ich lese gerade."
+            },
+            {
+              "id": "h1-pt-ha2-5b",
+              "zh": "很好吃",
+              "words": [
+                "很|hen3",
+                "好吃|hao3 chi1"
+              ],
+              "spoken": "hen2/hao3 chi1",
+              "de": "Sehr lecker."
+            },
+            {
+              "id": "h1-pt-ha2-5c",
+              "zh": "是我哥哥",
+              "words": [
+                "是|shi4",
+                "我|wo3",
+                "哥哥|ge1 ge5"
+              ],
+              "spoken": "shi4/wo3/ge1 ge5",
+              "de": "Das ist mein älterer Bruder."
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "h1-pt-ha3",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "example": {
+        "ask": {
+          "id": "h1-pt-ha3-0",
+          "zh": "你喜欢吃什么？",
           "words": [
-            "白天|bai2 tian1",
-            "他|ta1",
-            "非常|fei1 chang2",
-            "忙|mang2",
-            "没有|mei2 you3",
-            "时间|shi2 jian1",
+            "你|ni3",
+            "喜欢|xi3 huan5",
             "吃|chi1",
-            "午饭|wu3 fan4"
+            "什么|shen2 me5"
           ],
-          "spoken": "bai2 tian1/ta1/fei1 chang2/mang2 , mei2 you3/shi2 jian1/chi1/wu3 fan4 .",
-          "de": "Tagsüber hat er viel zu tun und keine Zeit zum Mittagessen.",
-          "lit": "Tagsüber ist er sehr beschäftigt, hat keine Zeit, zu Mittag zu essen."
+          "spoken": "ni2/xi3 huan5/chi1/shen2 me5 ?",
+          "de": "Was isst du gern?",
+          "voice": "m"
+        },
+        "options": [
+          {
+            "id": "h1-pt-ha3-0a",
+            "zh": "在中国",
+            "words": [
+              "在|zai4",
+              "中国|zhong1 guo2"
+            ],
+            "spoken": "zai4/zhong1 guo2",
+            "de": "In China."
+          },
+          {
+            "id": "h1-pt-ha3-0b",
+            "zh": "饺子",
+            "words": [
+              "饺子|jiao3 zi5"
+            ],
+            "spoken": "jiao3 zi5",
+            "de": "Jiaozi."
+          },
+          {
+            "id": "h1-pt-ha3-0c",
+            "zh": "九点",
+            "words": [
+              "九|jiu3",
+              "点|dian3"
+            ],
+            "spoken": "jiu2/dian3",
+            "de": "Um neun."
+          }
+        ],
+        "answer": 1
+      },
+      "items": [
+        {
+          "ask": {
+            "id": "h1-pt-ha3-1",
+            "zh": "这是谁的书？",
+            "words": [
+              "这|zhe4",
+              "是|shi4",
+              "谁|shei2",
+              "的|de5",
+              "书|shu1"
+            ],
+            "spoken": "zhe4/shi4/shei2/de5/shu1 ?",
+            "de": "Wessen Buch ist das?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha3-1a",
+              "zh": "是我同学的",
+              "words": [
+                "是|shi4",
+                "我|wo3",
+                "同学|tong2 xue2",
+                "的|de5"
+              ],
+              "spoken": "shi4/wo3/tong2 xue2/de5",
+              "de": "Es gehört einer Mitstudentin von mir."
+            },
+            {
+              "id": "h1-pt-ha3-1b",
+              "zh": "在书店",
+              "words": [
+                "在|zai4",
+                "书店|shu1 dian4"
+              ],
+              "spoken": "zai4/shu1 dian4",
+              "de": "In der Buchhandlung."
+            },
+            {
+              "id": "h1-pt-ha3-1c",
+              "zh": "一百块",
+              "words": [
+                "一|yi1",
+                "百|bai3",
+                "块|kuai4"
+              ],
+              "spoken": "yi4/bai3/kuai4",
+              "de": "Hundert Yuan."
+            }
+          ],
+          "answer": 0
         },
         {
-          "id": "h1-pr02-05",
-          "zh": "晚上，他回家做饭，和孩子们吃晚饭。",
+          "ask": {
+            "id": "h1-pt-ha3-2",
+            "zh": "你昨天去哪儿了？",
+            "words": [
+              "你|ni3",
+              "昨天|zuo2 tian1",
+              "去|qu4",
+              "哪儿|na3 r5",
+              "了|le5"
+            ],
+            "spoken": "ni3/zuo2 tian1/qu4/na3 r5/le5 ?",
+            "de": "Wo warst du gestern?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha3-2a",
+              "zh": "很忙",
+              "words": [
+                "很|hen3",
+                "忙|mang2"
+              ],
+              "spoken": "hen3/mang2",
+              "de": "Sehr beschäftigt."
+            },
+            {
+              "id": "h1-pt-ha3-2b",
+              "zh": "去电影院了",
+              "words": [
+                "去|qu4",
+                "电影院|dian4 ying3 yuan4",
+                "了|le5"
+              ],
+              "spoken": "qu4/dian4 ying3 yuan4/le5",
+              "de": "Ich war im Kino."
+            },
+            {
+              "id": "h1-pt-ha3-2c",
+              "zh": "两个小时",
+              "words": [
+                "两|liang3",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "liang3/ge5/xiao3 shi2",
+              "de": "Zwei Stunden."
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "ask": {
+            "id": "h1-pt-ha3-3",
+            "zh": "你会说汉语吗？",
+            "words": [
+              "你|ni3",
+              "会|hui4",
+              "说|shuo1",
+              "汉语|han4 yu3",
+              "吗|ma5"
+            ],
+            "spoken": "ni3/hui4/shuo1/han4 yu3/ma5 ?",
+            "de": "Kannst du Chinesisch?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha3-3a",
+              "zh": "不客气",
+              "words": [
+                "不客气|bu2 ke4 qi5"
+              ],
+              "spoken": "bu2 ke4 qi5",
+              "de": "Gern geschehen."
+            },
+            {
+              "id": "h1-pt-ha3-3b",
+              "zh": "在学校",
+              "words": [
+                "在|zai4",
+                "学校|xue2 xiao4"
+              ],
+              "spoken": "zai4/xue2 xiao4",
+              "de": "In der Schule."
+            },
+            {
+              "id": "h1-pt-ha3-3c",
+              "zh": "会说一点儿",
+              "words": [
+                "会|hui4",
+                "说|shuo1",
+                "一点儿|yi4 dian3 r5"
+              ],
+              "spoken": "hui4/shuo1/yi4 dian3 r5",
+              "de": "Ein bisschen."
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "ask": {
+            "id": "h1-pt-ha3-4",
+            "zh": "你们几点上课？",
+            "words": [
+              "你们|ni3 men5",
+              "几|ji3",
+              "点|dian3",
+              "上课|shang4 ke4"
+            ],
+            "spoken": "ni3 men5/ji2/dian3/shang4 ke4 ?",
+            "de": "Um wie viel Uhr habt ihr Unterricht?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha3-4a",
+              "zh": "八点",
+              "words": [
+                "八|ba1",
+                "点|dian3"
+              ],
+              "spoken": "ba1/dian3",
+              "de": "Um acht."
+            },
+            {
+              "id": "h1-pt-ha3-4b",
+              "zh": "很好看",
+              "words": [
+                "很|hen3",
+                "好看|hao3 kan4"
+              ],
+              "spoken": "hen2/hao3 kan4",
+              "de": "Sehr schön."
+            },
+            {
+              "id": "h1-pt-ha3-4c",
+              "zh": "在大学",
+              "words": [
+                "在|zai4",
+                "大学|da4 xue2"
+              ],
+              "spoken": "zai4/da4 xue2",
+              "de": "An der Uni."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "ask": {
+            "id": "h1-pt-ha3-5",
+            "zh": "喂，你现在在哪儿？",
+            "words": [
+              "喂|wei4",
+              "你|ni3",
+              "现在|xian4 zai4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "wei4 , ni3/xian4 zai4/zai4/na3 r5 ?",
+            "de": "Hallo, wo bist du gerade?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-ha3-5a",
+              "zh": "是我",
+              "words": [
+                "是|shi4",
+                "我|wo3"
+              ],
+              "spoken": "shi4/wo3",
+              "de": "Ich bin’s."
+            },
+            {
+              "id": "h1-pt-ha3-5b",
+              "zh": "打电话",
+              "words": [
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "da3 dian4 hua4",
+              "de": "Telefonieren."
+            },
+            {
+              "id": "h1-pt-ha3-5c",
+              "zh": "我在医院",
+              "words": [
+                "我|wo3",
+                "在|zai4",
+                "医院|yi1 yuan4"
+              ],
+              "spoken": "wo3/zai4/yi1 yuan4",
+              "de": "Ich bin im Krankenhaus."
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "hearQuestion": [
+    {
+      "id": "h1-pt-hf1",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "example": {
+        "say": {
+          "id": "h1-pt-hf1-0",
+          "zh": "我明天上午去医院看病。",
           "words": [
-            "晚上|wan3 shang5",
-            "他|ta1",
-            "回|hui2",
-            "家|jia1",
-            "做饭|zuo4 fan4",
-            "和|he2",
-            "孩子|hai2 zi5",
-            "们|men5",
-            "吃|chi1",
-            "晚饭|wan3 fan4"
+            "我|wo3",
+            "明天|ming2 tian1",
+            "上午|shang4 wu3",
+            "去|qu4",
+            "医院|yi1 yuan4",
+            "看病|kan4 bing4"
           ],
-          "spoken": "wan3 shang5 , ta1/hui2/jia1/zuo4 fan4 , he2/hai2 zi5/men5/chi1/wan3 fan4 .",
-          "de": "Abends fährt er nach Hause, kocht und isst mit den Kindern.",
-          "lit": "Abends kehrt er nach Hause zurück, kocht, isst mit den Kindern zu Abend."
+          "spoken": "wo3/ming2 tian1/shang4 wu3/qu4/yi1 yuan4/kan4 bing4 .",
+          "de": "Ich gehe morgen Vormittag zum Arzt ins Krankenhaus.",
+          "voice": "f"
         },
-        {
-          "id": "h1-pr02-06",
-          "zh": "九点孩子们睡觉了，保罗学习汉语。",
+        "ask": {
+          "id": "h1-pt-hf1-0q",
+          "zh": "问：说话的人明天上午去哪儿？",
           "words": [
-            "九|jiu3",
-            "点|dian3",
-            "孩子|hai2 zi5",
-            "们|men5",
-            "睡觉|shui4 jiao4",
-            "了|le5",
-            "保罗|bao3 luo2",
-            "学习|xue2 xi2",
-            "汉语|han4 yu3"
+            "问|wen4",
+            "说话|shuo1 hua4",
+            "的|de5",
+            "人|ren2",
+            "明天|ming2 tian1",
+            "上午|shang4 wu3",
+            "去|qu4",
+            "哪儿|na3 r5"
           ],
-          "spoken": "jiu2/dian3/hai2 zi5/men5/shui4 jiao4/le5 , bao3 luo2/xue2 xi2/han4 yu3 .",
-          "de": "Um neun gehen die Kinder schlafen, und Paul lernt Chinesisch.",
-          "lit": "Um neun Uhr schlafen die Kinder (jetzt), Paul lernt Chinesisch."
+          "spoken": "wen4 : shuo1 hua4/de5/ren2/ming2 tian1/shang4 wu3/qu4/na3 r5 ?",
+          "de": "Frage: Wohin geht die Sprecherin morgen Vormittag?",
+          "voice": "m"
+        },
+        "options": [
+          {
+            "id": "h1-pt-hf1-0a",
+            "zh": "医院",
+            "words": [
+              "医院|yi1 yuan4"
+            ],
+            "spoken": "yi1 yuan4",
+            "de": "ins Krankenhaus"
+          },
+          {
+            "id": "h1-pt-hf1-0b",
+            "zh": "商店",
+            "words": [
+              "商店|shang1 dian4"
+            ],
+            "spoken": "shang1 dian4",
+            "de": "in den Laden"
+          },
+          {
+            "id": "h1-pt-hf1-0c",
+            "zh": "学校",
+            "words": [
+              "学校|xue2 xiao4"
+            ],
+            "spoken": "xue2 xiao4",
+            "de": "in die Schule"
+          }
+        ],
+        "answer": 0
+      },
+      "items": [
+        {
+          "say": {
+            "id": "h1-pt-hf1-1",
+            "zh": "我是中学生，我姐姐是大学生。",
+            "words": [
+              "我|wo3",
+              "是|shi4",
+              "中学生|zhong1 xue2 sheng1",
+              "我|wo3",
+              "姐姐|jie3 jie5",
+              "是|shi4",
+              "大学生|da4 xue2 sheng1"
+            ],
+            "spoken": "wo3/shi4/zhong1 xue2 sheng1 , wo2/jie3 jie5/shi4/da4 xue2 sheng1 .",
+            "de": "Ich gehe auf die weiterführende Schule, meine ältere Schwester studiert.",
+            "voice": "m"
+          },
+          "ask": {
+            "id": "h1-pt-hf1-1q",
+            "zh": "问：说话的人在哪儿上学？",
+            "words": [
+              "问|wen4",
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "上学|shang4 xue2"
+            ],
+            "spoken": "wen4 : shuo1 hua4/de5/ren2/zai4/na3 r5/shang4 xue2 ?",
+            "de": "Frage: Wo geht der Sprecher zur Schule?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf1-1a",
+              "zh": "小学",
+              "words": [
+                "小学|xiao3 xue2"
+              ],
+              "spoken": "xiao3 xue2",
+              "de": "Grundschule"
+            },
+            {
+              "id": "h1-pt-hf1-1b",
+              "zh": "大学",
+              "words": [
+                "大学|da4 xue2"
+              ],
+              "spoken": "da4 xue2",
+              "de": "Universität"
+            },
+            {
+              "id": "h1-pt-hf1-1c",
+              "zh": "中学",
+              "words": [
+                "中学|zhong1 xue2"
+              ],
+              "spoken": "zhong1 xue2",
+              "de": "weiterführende Schule"
+            }
+          ],
+          "answer": 2
         },
         {
-          "id": "h1-pr02-07",
-          "zh": "今天他的女儿不想睡觉。",
+          "say": {
+            "id": "h1-pt-hf1-2",
+            "zh": "我们家有一只猫和两只狗。",
+            "words": [
+              "我们|wo3 men5",
+              "家|jia1",
+              "有|you3",
+              "一|yi1",
+              "只|zhi1",
+              "猫|mao1",
+              "和|he2",
+              "两|liang3",
+              "只|zhi1",
+              "狗|gou3"
+            ],
+            "spoken": "wo3 men5/jia1/you3/yi4/zhi1/mao1/he2/liang3/zhi1/gou3 .",
+            "de": "Wir haben zu Hause eine Katze und zwei Hunde.",
+            "voice": "f"
+          },
+          "ask": {
+            "id": "h1-pt-hf1-2q",
+            "zh": "问：他们家有几只狗？",
+            "words": [
+              "问|wen4",
+              "他们|ta1 men5",
+              "家|jia1",
+              "有|you3",
+              "几|ji3",
+              "只|zhi1",
+              "狗|gou3"
+            ],
+            "spoken": "wen4 : ta1 men5/jia1/you2/ji3/zhi1/gou3 ?",
+            "de": "Frage: Wie viele Hunde hat die Familie?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf1-2a",
+              "zh": "一只",
+              "words": [
+                "一|yi1",
+                "只|zhi1"
+              ],
+              "spoken": "yi4/zhi1",
+              "de": "einen"
+            },
+            {
+              "id": "h1-pt-hf1-2b",
+              "zh": "两只",
+              "words": [
+                "两|liang3",
+                "只|zhi1"
+              ],
+              "spoken": "liang3/zhi1",
+              "de": "zwei"
+            },
+            {
+              "id": "h1-pt-hf1-2c",
+              "zh": "三只",
+              "words": [
+                "三|san1",
+                "只|zhi1"
+              ],
+              "spoken": "san1/zhi1",
+              "de": "drei"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "say": {
+            "id": "h1-pt-hf1-3",
+            "zh": "这家饭店的菜很好吃，也不贵。",
+            "words": [
+              "这|zhe4",
+              "家|jia1",
+              "饭店|fan4 dian4",
+              "的|de5",
+              "菜|cai4",
+              "很|hen3",
+              "好吃|hao3 chi1",
+              "也|ye3",
+              "不|bu4",
+              "贵|gui4"
+            ],
+            "spoken": "zhe4/jia1/fan4 dian4/de5/cai4/hen2/hao3 chi1 , ye3/bu2/gui4 .",
+            "de": "Das Essen in diesem Restaurant ist sehr lecker und auch nicht teuer.",
+            "voice": "m"
+          },
+          "ask": {
+            "id": "h1-pt-hf1-3q",
+            "zh": "问：这家饭店的菜怎么样？",
+            "words": [
+              "问|wen4",
+              "这|zhe4",
+              "家|jia1",
+              "饭店|fan4 dian4",
+              "的|de5",
+              "菜|cai4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "wen4 : zhe4/jia1/fan4 dian4/de5/cai4/zen3 me5 yang4 ?",
+            "de": "Frage: Wie ist das Essen in diesem Restaurant?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf1-3a",
+              "zh": "很好吃",
+              "words": [
+                "很|hen3",
+                "好吃|hao3 chi1"
+              ],
+              "spoken": "hen2/hao3 chi1",
+              "de": "sehr lecker"
+            },
+            {
+              "id": "h1-pt-hf1-3b",
+              "zh": "很贵",
+              "words": [
+                "很|hen3",
+                "贵|gui4"
+              ],
+              "spoken": "hen3/gui4",
+              "de": "sehr teuer"
+            },
+            {
+              "id": "h1-pt-hf1-3c",
+              "zh": "不好吃",
+              "words": [
+                "不|bu4",
+                "好吃|hao3 chi1"
+              ],
+              "spoken": "bu4/hao3 chi1",
+              "de": "nicht lecker"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "say": {
+            "id": "h1-pt-hf1-4",
+            "zh": "我晚上十一点睡觉，早上六点起床。",
+            "words": [
+              "我|wo3",
+              "晚上|wan3 shang5",
+              "十|shi2",
+              "一|yi1",
+              "点|dian3",
+              "睡觉|shui4 jiao4",
+              "早上|zao3 shang5",
+              "六|liu4",
+              "点|dian3",
+              "起床|qi3 chuang2"
+            ],
+            "spoken": "wo2/wan3 shang5/shi2/yi1/dian3/shui4 jiao4 , zao3 shang5/liu4/dian2/qi3 chuang2 .",
+            "de": "Ich gehe abends um elf schlafen und stehe morgens um sechs auf.",
+            "voice": "f"
+          },
+          "ask": {
+            "id": "h1-pt-hf1-4q",
+            "zh": "问：说话的人早上几点起床？",
+            "words": [
+              "问|wen4",
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "早上|zao3 shang5",
+              "几|ji3",
+              "点|dian3",
+              "起床|qi3 chuang2"
+            ],
+            "spoken": "wen4 : shuo1 hua4/de5/ren2/zao3 shang5/ji2/dian2/qi3 chuang2 ?",
+            "de": "Frage: Um wie viel Uhr steht die Sprecherin morgens auf?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf1-4a",
+              "zh": "六点",
+              "words": [
+                "六|liu4",
+                "点|dian3"
+              ],
+              "spoken": "liu4/dian3",
+              "de": "um sechs"
+            },
+            {
+              "id": "h1-pt-hf1-4b",
+              "zh": "七点",
+              "words": [
+                "七|qi1",
+                "点|dian3"
+              ],
+              "spoken": "qi1/dian3",
+              "de": "um sieben"
+            },
+            {
+              "id": "h1-pt-hf1-4c",
+              "zh": "十一点",
+              "words": [
+                "十|shi2",
+                "一|yi1",
+                "点|dian3"
+              ],
+              "spoken": "shi2/yi1/dian3",
+              "de": "um elf"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "say": {
+            "id": "h1-pt-hf1-5",
+            "zh": "我在学校工作，我的学生都很喜欢我。",
+            "words": [
+              "我|wo3",
+              "在|zai4",
+              "学校|xue2 xiao4",
+              "工作|gong1 zuo4",
+              "我|wo3",
+              "的|de5",
+              "学生|xue2 sheng1",
+              "都|dou1",
+              "很|hen3",
+              "喜欢|xi3 huan5",
+              "我|wo3"
+            ],
+            "spoken": "wo3/zai4/xue2 xiao4/gong1 zuo4 , wo3/de5/xue2 sheng1/dou1/hen2/xi3 huan5/wo3 .",
+            "de": "Ich arbeite an einer Schule, meine Schüler mögen mich alle sehr.",
+            "voice": "m"
+          },
+          "ask": {
+            "id": "h1-pt-hf1-5q",
+            "zh": "问：说话的人做什么工作？",
+            "words": [
+              "问|wen4",
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "做|zuo4",
+              "什么|shen2 me5",
+              "工作|gong1 zuo4"
+            ],
+            "spoken": "wen4 : shuo1 hua4/de5/ren2/zuo4/shen2 me5/gong1 zuo4 ?",
+            "de": "Frage: Was ist der Sprecher von Beruf?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf1-5a",
+              "zh": "老师",
+              "words": [
+                "老师|lao3 shi1"
+              ],
+              "spoken": "lao3 shi1",
+              "de": "Lehrer"
+            },
+            {
+              "id": "h1-pt-hf1-5b",
+              "zh": "医生",
+              "words": [
+                "医生|yi1 sheng1"
+              ],
+              "spoken": "yi1 sheng1",
+              "de": "Arzt"
+            },
+            {
+              "id": "h1-pt-hf1-5c",
+              "zh": "学生",
+              "words": [
+                "学生|xue2 sheng1"
+              ],
+              "spoken": "xue2 sheng1",
+              "de": "Schüler"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "h1-pt-hf2",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "example": {
+        "say": {
+          "id": "h1-pt-hf2-0",
+          "zh": "今天星期六，我不上班。",
           "words": [
             "今天|jin1 tian1",
-            "他|ta1",
-            "的|de5",
-            "女儿|nv3 er2",
-            "不|bu4",
-            "想|xiang3",
-            "睡觉|shui4 jiao4"
-          ],
-          "spoken": "jin1 tian1/ta1/de5/nv3 er2/bu4/xiang3/shui4 jiao4 .",
-          "de": "Heute will seine Tochter nicht schlafen."
-        },
-        {
-          "id": "h1-pr02-08",
-          "zh": "她也想写汉字！",
-          "words": [
-            "她|ta1",
-            "也|ye3",
-            "想|xiang3",
-            "写|xie3",
-            "汉字|han4 zi4"
-          ],
-          "spoken": "ta1/ye2/xiang2/xie3/han4 zi4 !",
-          "de": "Sie will auch Zeichen schreiben!"
-        }
-      ],
-      "questions": [
-        {
-          "q": "Wie kommen Pauls Kinder zur Schule?",
-          "options": [
-            "mit Pauls Auto",
-            "mit dem Taxi",
-            "mit dem Zug"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Wie lange fährt Paul zum Krankenhaus?",
-          "options": [
-            "zwanzig Minuten",
-            "zehn Minuten",
-            "zwei Stunden"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Was macht Paul, wenn die Kinder schlafen?",
-          "options": [
-            "Er lernt Chinesisch.",
-            "Er arbeitet im Krankenhaus.",
-            "Er sieht fern."
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Was möchte Pauls Tochter heute?",
-          "options": [
-            "Zeichen schreiben",
-            "früh schlafen gehen",
-            "fernsehen"
-          ],
-          "answer": 0
-        }
-      ],
-      "reviewed": {
-        "by": "Claude",
-        "date": "2026-11-29"
-      }
-    },
-    {
-      "id": "h1-pr03",
-      "title": "Ein Samstag in der Stadt",
-      "scene": "Lena und Xinyi haben am Samstag frei und fahren in die Stadt.",
-      "speakers": {},
-      "lines": [
-        {
-          "id": "h1-pr03-01",
-          "zh": "星期六上午，丽娜和欣怡坐出租车去买东西。",
-          "words": [
             "星期|xing1 qi1",
             "六|liu4",
-            "上午|shang4 wu3",
-            "丽娜|li4 na4",
-            "和|he2",
-            "欣怡|xin1 yi2",
-            "坐|zuo4",
-            "出租车|chu1 zu1 che1",
-            "去|qu4",
-            "买|mai3",
-            "东西|dong1 xi5"
+            "我|wo3",
+            "不|bu4",
+            "上班|shang4 ban1"
           ],
-          "spoken": "xing1 qi1/liu4/shang4 wu3 , li4 na4/he2/xin1 yi2/zuo4/chu1 zu1 che1/qu4/mai3/dong1 xi5 .",
-          "de": "Am Samstagvormittag fahren Lena und Xinyi mit dem Taxi zum Einkaufen.",
-          "lit": "Samstagvormittag nehmen Lena und Xinyi ein Taxi und gehen Sachen kaufen."
+          "spoken": "jin1 tian1/xing1 qi1/liu4 , wo3/bu2/shang4 ban1 .",
+          "de": "Heute ist Samstag, ich arbeite nicht.",
+          "voice": "m"
+        },
+        "ask": {
+          "id": "h1-pt-hf2-0q",
+          "zh": "问：今天星期几？",
+          "words": [
+            "问|wen4",
+            "今天|jin1 tian1",
+            "星期|xing1 qi1",
+            "几|ji3"
+          ],
+          "spoken": "wen4 : jin1 tian1/xing1 qi1/ji3 ?",
+          "de": "Frage: Welcher Wochentag ist heute?",
+          "voice": "f"
+        },
+        "options": [
+          {
+            "id": "h1-pt-hf2-0a",
+            "zh": "星期五",
+            "words": [
+              "星期|xing1 qi1",
+              "五|wu3"
+            ],
+            "spoken": "xing1 qi1/wu3",
+            "de": "Freitag"
+          },
+          {
+            "id": "h1-pt-hf2-0b",
+            "zh": "星期六",
+            "words": [
+              "星期|xing1 qi1",
+              "六|liu4"
+            ],
+            "spoken": "xing1 qi1/liu4",
+            "de": "Samstag"
+          },
+          {
+            "id": "h1-pt-hf2-0c",
+            "zh": "星期日",
+            "words": [
+              "星期日|xing1 qi1 ri4"
+            ],
+            "spoken": "xing1 qi1 ri4",
+            "de": "Sonntag"
+          }
+        ],
+        "answer": 1
+      },
+      "items": [
+        {
+          "say": {
+            "id": "h1-pt-hf2-1",
+            "zh": "这个苹果三块钱，那个苹果五块钱。",
+            "words": [
+              "这个|zhe4 ge5",
+              "苹果|ping2 guo3",
+              "三|san1",
+              "块|kuai4",
+              "钱|qian2",
+              "那个|na4 ge5",
+              "苹果|ping2 guo3",
+              "五|wu3",
+              "块|kuai4",
+              "钱|qian2"
+            ],
+            "spoken": "zhe4 ge5/ping2 guo3/san1/kuai4/qian2 , na4 ge5/ping2 guo2/wu3/kuai4/qian2 .",
+            "de": "Dieser Apfel kostet drei Yuan, der dort fünf Yuan.",
+            "voice": "f"
+          },
+          "ask": {
+            "id": "h1-pt-hf2-1q",
+            "zh": "问：那个苹果多少钱？",
+            "words": [
+              "问|wen4",
+              "那个|na4 ge5",
+              "苹果|ping2 guo3",
+              "多少|duo1 shao5",
+              "钱|qian2"
+            ],
+            "spoken": "wen4 : na4 ge5/ping2 guo3/duo1 shao5/qian2 ?",
+            "de": "Frage: Wie viel kostet der Apfel dort?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf2-1a",
+              "zh": "三块",
+              "words": [
+                "三|san1",
+                "块|kuai4"
+              ],
+              "spoken": "san1/kuai4",
+              "de": "drei Yuan"
+            },
+            {
+              "id": "h1-pt-hf2-1b",
+              "zh": "八块",
+              "words": [
+                "八|ba1",
+                "块|kuai4"
+              ],
+              "spoken": "ba1/kuai4",
+              "de": "acht Yuan"
+            },
+            {
+              "id": "h1-pt-hf2-1c",
+              "zh": "五块",
+              "words": [
+                "五|wu3",
+                "块|kuai4"
+              ],
+              "spoken": "wu3/kuai4",
+              "de": "fünf Yuan"
+            }
+          ],
+          "answer": 2
         },
         {
-          "id": "h1-pr03-02",
-          "zh": "欣怡想买新衣服，丽娜想买汉语书。",
-          "words": [
-            "欣怡|xin1 yi2",
-            "想|xiang3",
-            "买|mai3",
-            "新|xin1",
-            "衣服|yi1 fu5",
-            "丽娜|li4 na4",
-            "想|xiang3",
-            "买|mai3",
-            "汉语|han4 yu3",
-            "书|shu1"
+          "say": {
+            "id": "h1-pt-hf2-2",
+            "zh": "我妈妈是医生，我爸爸是老师。",
+            "words": [
+              "我|wo3",
+              "妈妈|ma1 ma5",
+              "是|shi4",
+              "医生|yi1 sheng1",
+              "我|wo3",
+              "爸爸|ba4 ba5",
+              "是|shi4",
+              "老师|lao3 shi1"
+            ],
+            "spoken": "wo3/ma1 ma5/shi4/yi1 sheng1 , wo3/ba4 ba5/shi4/lao3 shi1 .",
+            "de": "Meine Mutter ist Ärztin, mein Vater ist Lehrer.",
+            "voice": "m"
+          },
+          "ask": {
+            "id": "h1-pt-hf2-2q",
+            "zh": "问：谁是老师？",
+            "words": [
+              "问|wen4",
+              "谁|shei2",
+              "是|shi4",
+              "老师|lao3 shi1"
+            ],
+            "spoken": "wen4 : shei2/shi4/lao3 shi1 ?",
+            "de": "Frage: Wer ist Lehrer?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf2-2a",
+              "zh": "爸爸",
+              "words": [
+                "爸爸|ba4 ba5"
+              ],
+              "spoken": "ba4 ba5",
+              "de": "der Vater"
+            },
+            {
+              "id": "h1-pt-hf2-2b",
+              "zh": "妈妈",
+              "words": [
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "ma1 ma5",
+              "de": "die Mutter"
+            },
+            {
+              "id": "h1-pt-hf2-2c",
+              "zh": "哥哥",
+              "words": [
+                "哥哥|ge1 ge5"
+              ],
+              "spoken": "ge1 ge5",
+              "de": "der ältere Bruder"
+            }
           ],
-          "spoken": "xin1 yi2/xiang2/mai3/xin1/yi1 fu5 , li4 na4/xiang2/mai3/han4 yu3/shu1 .",
-          "de": "Xinyi möchte neue Kleidung kaufen, Lena chinesische Bücher.",
-          "lit": "Xinyi möchte neue Kleidung kaufen, Lena möchte Chinesischbücher kaufen."
+          "answer": 0
         },
         {
-          "id": "h1-pr03-03",
-          "zh": "书店里有很多汉语书，丽娜买了两本。",
-          "words": [
-            "书店|shu1 dian4",
-            "里|li3",
-            "有|you3",
-            "很|hen3",
-            "多|duo1",
-            "汉语|han4 yu3",
-            "书|shu1",
-            "丽娜|li4 na4",
-            "买|mai3",
-            "了|le5",
-            "两|liang3",
-            "本|ben3"
+          "say": {
+            "id": "h1-pt-hf2-3",
+            "zh": "我想明年去中国学习汉语。",
+            "words": [
+              "我|wo3",
+              "想|xiang3",
+              "明年|ming2 nian2",
+              "去|qu4",
+              "中国|zhong1 guo2",
+              "学习|xue2 xi2",
+              "汉语|han4 yu3"
+            ],
+            "spoken": "wo2/xiang3/ming2 nian2/qu4/zhong1 guo2/xue2 xi2/han4 yu3 .",
+            "de": "Ich möchte nächstes Jahr nach China gehen und Chinesisch lernen.",
+            "voice": "f"
+          },
+          "ask": {
+            "id": "h1-pt-hf2-3q",
+            "zh": "问：说话的人什么时候去中国？",
+            "words": [
+              "问|wen4",
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "去|qu4",
+              "中国|zhong1 guo2"
+            ],
+            "spoken": "wen4 : shuo1 hua4/de5/ren2/shen2 me5/shi2 hou5/qu4/zhong1 guo2 ?",
+            "de": "Frage: Wann geht die Sprecherin nach China?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf2-3a",
+              "zh": "今天",
+              "words": [
+                "今天|jin1 tian1"
+              ],
+              "spoken": "jin1 tian1",
+              "de": "heute"
+            },
+            {
+              "id": "h1-pt-hf2-3b",
+              "zh": "明年",
+              "words": [
+                "明年|ming2 nian2"
+              ],
+              "spoken": "ming2 nian2",
+              "de": "nächstes Jahr"
+            },
+            {
+              "id": "h1-pt-hf2-3c",
+              "zh": "明天",
+              "words": [
+                "明天|ming2 tian1"
+              ],
+              "spoken": "ming2 tian1",
+              "de": "morgen"
+            }
           ],
-          "spoken": "shu1 dian4/li5/you2/hen3/duo1/han4 yu3/shu1 , li4 na4/mai3/le5/liang2/ben3 .",
-          "de": "In der Buchhandlung gibt es viele chinesische Bücher, Lena kauft zwei."
+          "answer": 1
         },
         {
-          "id": "h1-pr03-04",
-          "zh": "欣怡买了一件很漂亮的衣服。",
+          "say": {
+            "id": "h1-pt-hf2-4",
+            "zh": "外边下雨了，我们坐出租车去吧。",
+            "words": [
+              "外边|wai4 bian5",
+              "下雨|xia4 yu3",
+              "了|le5",
+              "我们|wo3 men5",
+              "坐|zuo4",
+              "出租车|chu1 zu1 che1",
+              "去|qu4",
+              "吧|ba5"
+            ],
+            "spoken": "wai4 bian5/xia4 yu3/le5 , wo3 men5/zuo4/chu1 zu1 che1/qu4/ba5 .",
+            "de": "Draußen regnet es, lass uns mit dem Taxi fahren.",
+            "voice": "m"
+          },
+          "ask": {
+            "id": "h1-pt-hf2-4q",
+            "zh": "问：他们怎么去？",
+            "words": [
+              "问|wen4",
+              "他们|ta1 men5",
+              "怎么|zen3 me5",
+              "去|qu4"
+            ],
+            "spoken": "wen4 : ta1 men5/zen3 me5/qu4 ?",
+            "de": "Frage: Wie fahren sie hin?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf2-4a",
+              "zh": "开车",
+              "words": [
+                "开车|kai1 che1"
+              ],
+              "spoken": "kai1 che1",
+              "de": "selbst mit dem Auto"
+            },
+            {
+              "id": "h1-pt-hf2-4b",
+              "zh": "坐火车",
+              "words": [
+                "坐|zuo4",
+                "火车|huo3 che1"
+              ],
+              "spoken": "zuo4/huo3 che1",
+              "de": "mit dem Zug"
+            },
+            {
+              "id": "h1-pt-hf2-4c",
+              "zh": "坐出租车",
+              "words": [
+                "坐|zuo4",
+                "出租车|chu1 zu1 che1"
+              ],
+              "spoken": "zuo4/chu1 zu1 che1",
+              "de": "mit dem Taxi"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "say": {
+            "id": "h1-pt-hf2-5",
+            "zh": "我有一个女儿，她今年八岁了。",
+            "words": [
+              "我|wo3",
+              "有|you3",
+              "一|yi1",
+              "个|ge4",
+              "女儿|nv3 er2",
+              "她|ta1",
+              "今年|jin1 nian2",
+              "八|ba1",
+              "岁|sui4",
+              "了|le5"
+            ],
+            "spoken": "wo2/you3/yi2/ge5/nv3 er2 , ta1/jin1 nian2/ba1/sui4/le5 .",
+            "de": "Ich habe eine Tochter, sie ist dieses Jahr acht geworden.",
+            "voice": "f"
+          },
+          "ask": {
+            "id": "h1-pt-hf2-5q",
+            "zh": "问：她女儿今年几岁？",
+            "words": [
+              "问|wen4",
+              "她|ta1",
+              "女儿|nv3 er2",
+              "今年|jin1 nian2",
+              "几|ji3",
+              "岁|sui4"
+            ],
+            "spoken": "wen4 : ta1/nv3 er2/jin1 nian2/ji3/sui4 ?",
+            "de": "Frage: Wie alt ist ihre Tochter dieses Jahr?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf2-5a",
+              "zh": "六岁",
+              "words": [
+                "六|liu4",
+                "岁|sui4"
+              ],
+              "spoken": "liu4/sui4",
+              "de": "sechs"
+            },
+            {
+              "id": "h1-pt-hf2-5b",
+              "zh": "八岁",
+              "words": [
+                "八|ba1",
+                "岁|sui4"
+              ],
+              "spoken": "ba1/sui4",
+              "de": "acht"
+            },
+            {
+              "id": "h1-pt-hf2-5c",
+              "zh": "十岁",
+              "words": [
+                "十|shi2",
+                "岁|sui4"
+              ],
+              "spoken": "shi2/sui4",
+              "de": "zehn"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "h1-pt-hf3",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "example": {
+        "say": {
+          "id": "h1-pt-hf3-0",
+          "zh": "我在商店买了一件衣服。",
           "words": [
-            "欣怡|xin1 yi2",
+            "我|wo3",
+            "在|zai4",
+            "商店|shang1 dian4",
             "买|mai3",
             "了|le5",
             "一|yi1",
             "件|jian4",
-            "很|hen3",
-            "漂亮|piao4 liang5",
-            "的|de5",
             "衣服|yi1 fu5"
           ],
-          "spoken": "xin1 yi2/mai3/le5/yi2/jian4/hen3/piao4 liang5/de5/yi1 fu5 .",
-          "de": "Xinyi kauft etwas sehr Schönes zum Anziehen.",
-          "lit": "Xinyi kauft ein sehr schönes Kleidungsstück."
+          "spoken": "wo3/zai4/shang1 dian4/mai3/le5/yi2/jian4/yi1 fu5 .",
+          "de": "Ich habe im Laden ein Kleidungsstück gekauft.",
+          "voice": "f"
         },
-        {
-          "id": "h1-pr03-05",
-          "zh": "中午她们在饭店吃面条儿。",
+        "ask": {
+          "id": "h1-pt-hf3-0q",
+          "zh": "问：说话的人买了什么？",
           "words": [
-            "中午|zhong1 wu3",
-            "她们|ta1 men5",
-            "在|zai4",
-            "饭店|fan4 dian4",
-            "吃|chi1",
-            "面条儿|mian4 tiao2 r5"
-          ],
-          "spoken": "zhong1 wu3/ta1 men5/zai4/fan4 dian4/chi1/mian4 tiao2 r5 .",
-          "de": "Mittags essen sie in einem Restaurant Nudeln."
-        },
-        {
-          "id": "h1-pr03-06",
-          "zh": "下午下雨了，她们坐出租车回学校。",
-          "words": [
-            "下午|xia4 wu3",
-            "下雨|xia4 yu3",
-            "了|le5",
-            "她们|ta1 men5",
-            "坐|zuo4",
-            "出租车|chu1 zu1 che1",
-            "回|hui2",
-            "学校|xue2 xiao4"
-          ],
-          "spoken": "xia4 wu3/xia4 yu3/le5 , ta1 men5/zuo4/chu1 zu1 che1/hui2/xue2 xiao4 .",
-          "de": "Am Nachmittag fängt es an zu regnen, und sie fahren mit dem Taxi zurück zur Uni.",
-          "lit": "Nachmittags regnet es (jetzt), sie nehmen ein Taxi zurück zur Uni."
-        },
-        {
-          "id": "h1-pr03-07",
-          "zh": "到学校了，丽娜的书呢？",
-          "words": [
-            "到|dao4",
-            "学校|xue2 xiao4",
-            "了|le5",
-            "丽娜|li4 na4",
+            "问|wen4",
+            "说话|shuo1 hua4",
             "的|de5",
-            "书|shu1",
-            "呢|ne5"
+            "人|ren2",
+            "买|mai3",
+            "了|le5",
+            "什么|shen2 me5"
           ],
-          "spoken": "dao4/xue2 xiao4/le5 , li4 na4/de5/shu1/ne5 ?",
-          "de": "An der Uni angekommen: Wo sind Lenas Bücher?",
-          "lit": "Sie sind an der Uni angekommen, und Lenas Bücher?"
+          "spoken": "wen4 : shuo1 hua4/de5/ren2/mai3/le5/shen2 me5 ?",
+          "de": "Frage: Was hat die Sprecherin gekauft?",
+          "voice": "m"
+        },
+        "options": [
+          {
+            "id": "h1-pt-hf3-0a",
+            "zh": "衣服",
+            "words": [
+              "衣服|yi1 fu5"
+            ],
+            "spoken": "yi1 fu5",
+            "de": "Kleidung"
+          },
+          {
+            "id": "h1-pt-hf3-0b",
+            "zh": "水果",
+            "words": [
+              "水果|shui3 guo3"
+            ],
+            "spoken": "shui2 guo3",
+            "de": "Obst"
+          },
+          {
+            "id": "h1-pt-hf3-0c",
+            "zh": "书",
+            "words": [
+              "书|shu1"
+            ],
+            "spoken": "shu1",
+            "de": "ein Buch"
+          }
+        ],
+        "answer": 0
+      },
+      "items": [
+        {
+          "say": {
+            "id": "h1-pt-hf3-1",
+            "zh": "我的电脑在桌子上，手机在椅子上。",
+            "words": [
+              "我|wo3",
+              "的|de5",
+              "电脑|dian4 nao3",
+              "在|zai4",
+              "桌子|zhuo1 zi5",
+              "上|shang4",
+              "手机|shou3 ji1",
+              "在|zai4",
+              "椅子|yi3 zi5",
+              "上|shang4"
+            ],
+            "spoken": "wo3/de5/dian4 nao3/zai4/zhuo1 zi5/shang5 , shou3 ji1/zai4/yi3 zi5/shang5 .",
+            "de": "Mein Computer liegt auf dem Tisch, das Handy auf dem Stuhl.",
+            "voice": "m"
+          },
+          "ask": {
+            "id": "h1-pt-hf3-1q",
+            "zh": "问：手机在哪儿？",
+            "words": [
+              "问|wen4",
+              "手机|shou3 ji1",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "wen4 : shou3 ji1/zai4/na3 r5 ?",
+            "de": "Frage: Wo ist das Handy?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf3-1a",
+              "zh": "桌子上",
+              "words": [
+                "桌子|zhuo1 zi5",
+                "上|shang4"
+              ],
+              "spoken": "zhuo1 zi5/shang5",
+              "de": "auf dem Tisch"
+            },
+            {
+              "id": "h1-pt-hf3-1b",
+              "zh": "电脑上",
+              "words": [
+                "电脑|dian4 nao3",
+                "上|shang4"
+              ],
+              "spoken": "dian4 nao3/shang5",
+              "de": "auf dem Computer"
+            },
+            {
+              "id": "h1-pt-hf3-1c",
+              "zh": "椅子上",
+              "words": [
+                "椅子|yi3 zi5",
+                "上|shang4"
+              ],
+              "spoken": "yi3 zi5/shang5",
+              "de": "auf dem Stuhl"
+            }
+          ],
+          "answer": 2
         },
         {
-          "id": "h1-pr03-08",
-          "zh": "书在出租车上！",
-          "words": [
-            "书|shu1",
-            "在|zai4",
-            "出租车|chu1 zu1 che1",
-            "上|shang4"
+          "say": {
+            "id": "h1-pt-hf3-2",
+            "zh": "现在八点半，我们九点上课。",
+            "words": [
+              "现在|xian4 zai4",
+              "八|ba1",
+              "点|dian3",
+              "半|ban4",
+              "我们|wo3 men5",
+              "九|jiu3",
+              "点|dian3",
+              "上课|shang4 ke4"
+            ],
+            "spoken": "xian4 zai4/ba1/dian3/ban4 , wo3 men5/jiu2/dian3/shang4 ke4 .",
+            "de": "Jetzt ist es halb neun, wir haben um neun Unterricht.",
+            "voice": "f"
+          },
+          "ask": {
+            "id": "h1-pt-hf3-2q",
+            "zh": "问：现在几点？",
+            "words": [
+              "问|wen4",
+              "现在|xian4 zai4",
+              "几|ji3",
+              "点|dian3"
+            ],
+            "spoken": "wen4 : xian4 zai4/ji2/dian3 ?",
+            "de": "Frage: Wie spät ist es jetzt?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf3-2a",
+              "zh": "八点半",
+              "words": [
+                "八|ba1",
+                "点|dian3",
+                "半|ban4"
+              ],
+              "spoken": "ba1/dian3/ban4",
+              "de": "halb neun"
+            },
+            {
+              "id": "h1-pt-hf3-2b",
+              "zh": "八点",
+              "words": [
+                "八|ba1",
+                "点|dian3"
+              ],
+              "spoken": "ba1/dian3",
+              "de": "acht Uhr"
+            },
+            {
+              "id": "h1-pt-hf3-2c",
+              "zh": "九点",
+              "words": [
+                "九|jiu3",
+                "点|dian3"
+              ],
+              "spoken": "jiu2/dian3",
+              "de": "neun Uhr"
+            }
           ],
-          "spoken": "shu1/zai4/chu1 zu1 che1/shang5 !",
-          "de": "Die Bücher liegen im Taxi!",
-          "lit": "Die Bücher sind im Taxi!"
+          "answer": 0
+        },
+        {
+          "say": {
+            "id": "h1-pt-hf3-3",
+            "zh": "我很喜欢看电影，不喜欢看电视。",
+            "words": [
+              "我|wo3",
+              "很|hen3",
+              "喜欢|xi3 huan5",
+              "看|kan4",
+              "电影|dian4 ying3",
+              "不|bu4",
+              "喜欢|xi3 huan5",
+              "看|kan4",
+              "电视|dian4 shi4"
+            ],
+            "spoken": "wo2/hen2/xi3 huan5/kan4/dian4 ying3 , bu4/xi3 huan5/kan4/dian4 shi4 .",
+            "de": "Ich sehe sehr gern Filme, aber nicht gern fern.",
+            "voice": "m"
+          },
+          "ask": {
+            "id": "h1-pt-hf3-3q",
+            "zh": "问：说话的人喜欢做什么？",
+            "words": [
+              "问|wen4",
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "喜欢|xi3 huan5",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wen4 : shuo1 hua4/de5/ren2/xi3 huan5/zuo4/shen2 me5 ?",
+            "de": "Frage: Was macht der Sprecher gern?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf3-3a",
+              "zh": "看电视",
+              "words": [
+                "看|kan4",
+                "电视|dian4 shi4"
+              ],
+              "spoken": "kan4/dian4 shi4",
+              "de": "fernsehen"
+            },
+            {
+              "id": "h1-pt-hf3-3b",
+              "zh": "看电影",
+              "words": [
+                "看|kan4",
+                "电影|dian4 ying3"
+              ],
+              "spoken": "kan4/dian4 ying3",
+              "de": "Filme sehen"
+            },
+            {
+              "id": "h1-pt-hf3-3c",
+              "zh": "看书",
+              "words": [
+                "看|kan4",
+                "书|shu1"
+              ],
+              "spoken": "kan4/shu1",
+              "de": "lesen"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "say": {
+            "id": "h1-pt-hf3-4",
+            "zh": "我生病了，今天不能去上班。",
+            "words": [
+              "我|wo3",
+              "生病|sheng1 bing4",
+              "了|le5",
+              "今天|jin1 tian1",
+              "不|bu4",
+              "能|neng2",
+              "去|qu4",
+              "上班|shang4 ban1"
+            ],
+            "spoken": "wo3/sheng1 bing4/le5 , jin1 tian1/bu4/neng2/qu4/shang4 ban1 .",
+            "de": "Ich bin krank, ich kann heute nicht zur Arbeit gehen.",
+            "voice": "f"
+          },
+          "ask": {
+            "id": "h1-pt-hf3-4q",
+            "zh": "问：说话的人今天去不去上班？",
+            "words": [
+              "问|wen4",
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "今天|jin1 tian1",
+              "去|qu4",
+              "不|bu4",
+              "去|qu4",
+              "上班|shang4 ban1"
+            ],
+            "spoken": "wen4 : shuo1 hua4/de5/ren2/jin1 tian1/qu4/bu5/qu4/shang4 ban1 ?",
+            "de": "Frage: Geht die Sprecherin heute zur Arbeit?",
+            "voice": "m"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf3-4a",
+              "zh": "去",
+              "words": [
+                "去|qu4"
+              ],
+              "spoken": "qu4",
+              "de": "ja"
+            },
+            {
+              "id": "h1-pt-hf3-4b",
+              "zh": "下午去",
+              "words": [
+                "下午|xia4 wu3",
+                "去|qu4"
+              ],
+              "spoken": "xia4 wu3/qu4",
+              "de": "am Nachmittag"
+            },
+            {
+              "id": "h1-pt-hf3-4c",
+              "zh": "不去",
+              "words": [
+                "不|bu4",
+                "去|qu4"
+              ],
+              "spoken": "bu2/qu4",
+              "de": "nein"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "say": {
+            "id": "h1-pt-hf3-5",
+            "zh": "这本书是我同学的，不是我的。",
+            "words": [
+              "这|zhe4",
+              "本|ben3",
+              "书|shu1",
+              "是|shi4",
+              "我|wo3",
+              "同学|tong2 xue2",
+              "的|de5",
+              "不|bu4",
+              "是|shi4",
+              "我|wo3",
+              "的|de5"
+            ],
+            "spoken": "zhe4/ben3/shu1/shi4/wo3/tong2 xue2/de5 , bu2/shi4/wo3/de5 .",
+            "de": "Dieses Buch gehört einem Mitstudenten von mir, nicht mir.",
+            "voice": "m"
+          },
+          "ask": {
+            "id": "h1-pt-hf3-5q",
+            "zh": "问：这本书是谁的？",
+            "words": [
+              "问|wen4",
+              "这|zhe4",
+              "本|ben3",
+              "书|shu1",
+              "是|shi4",
+              "谁|shei2",
+              "的|de5"
+            ],
+            "spoken": "wen4 : zhe4/ben3/shu1/shi4/shei2/de5 ?",
+            "de": "Frage: Wem gehört das Buch?",
+            "voice": "f"
+          },
+          "options": [
+            {
+              "id": "h1-pt-hf3-5a",
+              "zh": "他的",
+              "words": [
+                "他|ta1",
+                "的|de5"
+              ],
+              "spoken": "ta1/de5",
+              "de": "ihm"
+            },
+            {
+              "id": "h1-pt-hf3-5b",
+              "zh": "他同学的",
+              "words": [
+                "他|ta1",
+                "同学|tong2 xue2",
+                "的|de5"
+              ],
+              "spoken": "ta1/tong2 xue2/de5",
+              "de": "seinem Mitstudenten"
+            },
+            {
+              "id": "h1-pt-hf3-5c",
+              "zh": "他老师的",
+              "words": [
+                "他|ta1",
+                "老师|lao3 shi1",
+                "的|de5"
+              ],
+              "spoken": "ta1/lao3 shi1/de5",
+              "de": "seinem Lehrer"
+            }
+          ],
+          "answer": 1
         }
-      ],
-      "questions": [
-        {
-          "q": "Was kauft Xinyi?",
-          "options": [
-            "etwas zum Anziehen",
-            "zwei Bücher",
-            "ein Handy"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Wie viele Bücher kauft Lena?",
-          "options": [
-            "zwei",
-            "eins",
-            "viele"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Wie ist das Wetter am Nachmittag?",
-          "options": [
-            "Es regnet.",
-            "Es schneit.",
-            "Es ist heiß."
-          ],
-          "answer": 0
-        },
-        {
-          "q": "Wo sind Lenas Bücher am Ende?",
-          "options": [
-            "im Taxi",
-            "im Restaurant",
-            "in der Buchhandlung"
-          ],
-          "answer": 0
-        }
-      ],
+      ]
+    }
+  ],
+  "readReply": [
+    {
+      "id": "h1-pt-la1",
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-29"
-      }
+        "date": "2026-12-01"
+      },
+      "options": [
+        {
+          "id": "h1-pt-la1-a",
+          "zh": "在医院。",
+          "words": [
+            "在|zai4",
+            "医院|yi1 yuan4"
+          ],
+          "spoken": "zai4/yi1 yuan4 .",
+          "de": "Im Krankenhaus."
+        },
+        {
+          "id": "h1-pt-la1-b",
+          "zh": "好的，谢谢！",
+          "words": [
+            "好|hao3",
+            "的|de5",
+            "谢谢|xie4 xie5"
+          ],
+          "spoken": "hao3/de5 , xie4 xie5 !",
+          "de": "Gern, danke!"
+        },
+        {
+          "id": "h1-pt-la1-c",
+          "zh": "七点。",
+          "words": [
+            "七|qi1",
+            "点|dian3"
+          ],
+          "spoken": "qi1/dian3 .",
+          "de": "Um sieben."
+        },
+        {
+          "id": "h1-pt-la1-d",
+          "zh": "没关系。",
+          "words": [
+            "没关系|mei2 guan1 xi5"
+          ],
+          "spoken": "mei2 guan1 xi5 .",
+          "de": "Macht nichts."
+        },
+        {
+          "id": "h1-pt-la1-e",
+          "zh": "我是中国人。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "中国|zhong1 guo2",
+            "人|ren2"
+          ],
+          "spoken": "wo3/shi4/zhong1 guo2/ren2 .",
+          "de": "Ich komme aus China."
+        },
+        {
+          "id": "h1-pt-la1-f",
+          "zh": "不客气。",
+          "words": [
+            "不客气|bu2 ke4 qi5"
+          ],
+          "spoken": "bu2 ke4 qi5 .",
+          "de": "Gern geschehen."
+        }
+      ],
+      "example": {
+        "line": {
+          "id": "h1-pt-la1-0",
+          "zh": "你喝茶吗？",
+          "words": [
+            "你|ni3",
+            "喝|he1",
+            "茶|cha2",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/he1/cha2/ma5 ?",
+          "de": "Möchtest du Tee?"
+        },
+        "answer": 1
+      },
+      "items": [
+        {
+          "line": {
+            "id": "h1-pt-la1-1",
+            "zh": "谢谢你！",
+            "words": [
+              "谢谢|xie4 xie5",
+              "你|ni3"
+            ],
+            "spoken": "xie4 xie5/ni3 !",
+            "de": "Danke dir!"
+          },
+          "answer": 5
+        },
+        {
+          "line": {
+            "id": "h1-pt-la1-2",
+            "zh": "你是哪国人？",
+            "words": [
+              "你|ni3",
+              "是|shi4",
+              "哪|na3",
+              "国|guo2",
+              "人|ren2"
+            ],
+            "spoken": "ni3/shi4/na3/guo2/ren2 ?",
+            "de": "Aus welchem Land kommst du?"
+          },
+          "answer": 4
+        },
+        {
+          "line": {
+            "id": "h1-pt-la1-3",
+            "zh": "你早上几点起床？",
+            "words": [
+              "你|ni3",
+              "早上|zao3 shang5",
+              "几|ji3",
+              "点|dian3",
+              "起床|qi3 chuang2"
+            ],
+            "spoken": "ni2/zao3 shang5/ji2/dian2/qi3 chuang2 ?",
+            "de": "Wann stehst du morgens auf?"
+          },
+          "answer": 2
+        },
+        {
+          "line": {
+            "id": "h1-pt-la1-4",
+            "zh": "对不起！",
+            "words": [
+              "对不起|dui4 bu5 qi3"
+            ],
+            "spoken": "dui4 bu5 qi3 !",
+            "de": "Entschuldigung!"
+          },
+          "answer": 3
+        },
+        {
+          "line": {
+            "id": "h1-pt-la1-5",
+            "zh": "你妈妈在哪儿工作？",
+            "words": [
+              "你|ni3",
+              "妈妈|ma1 ma5",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "工作|gong1 zuo4"
+            ],
+            "spoken": "ni3/ma1 ma5/zai4/na3 r5/gong1 zuo4 ?",
+            "de": "Wo arbeitet deine Mutter?"
+          },
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "h1-pt-la2",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "options": [
+        {
+          "id": "h1-pt-la2-a",
+          "zh": "很好吃。",
+          "words": [
+            "很|hen3",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "hen2/hao3 chi1 .",
+          "de": "Sehr lecker."
+        },
+        {
+          "id": "h1-pt-la2-b",
+          "zh": "不是，她是我朋友。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "她|ta1",
+            "是|shi4",
+            "我|wo3",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "bu2/shi4 , ta1/shi4/wo3/peng2 you5 .",
+          "de": "Nein, sie ist eine Freundin von mir."
+        },
+        {
+          "id": "h1-pt-la2-c",
+          "zh": "他是我哥哥。",
+          "words": [
+            "他|ta1",
+            "是|shi4",
+            "我|wo3",
+            "哥哥|ge1 ge5"
+          ],
+          "spoken": "ta1/shi4/wo3/ge1 ge5 .",
+          "de": "Das ist mein älterer Bruder."
+        },
+        {
+          "id": "h1-pt-la2-d",
+          "zh": "我今天很忙，明天去吧。",
+          "words": [
+            "我|wo3",
+            "今天|jin1 tian1",
+            "很|hen3",
+            "忙|mang2",
+            "明天|ming2 tian1",
+            "去|qu4",
+            "吧|ba5"
+          ],
+          "spoken": "wo3/jin1 tian1/hen3/mang2 , ming2 tian1/qu4/ba5 .",
+          "de": "Heute habe ich viel zu tun, lass uns morgen gehen."
+        },
+        {
+          "id": "h1-pt-la2-e",
+          "zh": "我在家里。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "家|jia1",
+            "里|li3"
+          ],
+          "spoken": "wo3/zai4/jia1/li5 .",
+          "de": "Ich bin zu Hause."
+        },
+        {
+          "id": "h1-pt-la2-f",
+          "zh": "三十块。",
+          "words": [
+            "三|san1",
+            "十|shi2",
+            "块|kuai4"
+          ],
+          "spoken": "san1/shi2/kuai4 .",
+          "de": "Dreißig Yuan."
+        }
+      ],
+      "example": {
+        "line": {
+          "id": "h1-pt-la2-0",
+          "zh": "他是谁？",
+          "words": [
+            "他|ta1",
+            "是|shi4",
+            "谁|shei2"
+          ],
+          "spoken": "ta1/shi4/shei2 ?",
+          "de": "Wer ist das?"
+        },
+        "answer": 2
+      },
+      "items": [
+        {
+          "line": {
+            "id": "h1-pt-la2-1",
+            "zh": "喂，你在哪儿？",
+            "words": [
+              "喂|wei4",
+              "你|ni3",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "wei4 , ni3/zai4/na3 r5 ?",
+            "de": "Hallo, wo bist du?"
+          },
+          "answer": 4
+        },
+        {
+          "line": {
+            "id": "h1-pt-la2-2",
+            "zh": "这本书多少钱？",
+            "words": [
+              "这|zhe4",
+              "本|ben3",
+              "书|shu1",
+              "多少|duo1 shao5",
+              "钱|qian2"
+            ],
+            "spoken": "zhe4/ben3/shu1/duo1 shao5/qian2 ?",
+            "de": "Wie viel kostet dieses Buch?"
+          },
+          "answer": 5
+        },
+        {
+          "line": {
+            "id": "h1-pt-la2-3",
+            "zh": "今天下午我们去看电影，好吗？",
+            "words": [
+              "今天|jin1 tian1",
+              "下午|xia4 wu3",
+              "我们|wo3 men5",
+              "去|qu4",
+              "看|kan4",
+              "电影|dian4 ying3",
+              "好|hao3",
+              "吗|ma5"
+            ],
+            "spoken": "jin1 tian1/xia4 wu2/wo3 men5/qu4/kan4/dian4 ying3 , hao3/ma5 ?",
+            "de": "Gehen wir heute Nachmittag ins Kino?"
+          },
+          "answer": 3
+        },
+        {
+          "line": {
+            "id": "h1-pt-la2-4",
+            "zh": "这个菜怎么样？",
+            "words": [
+              "这个|zhe4 ge5",
+              "菜|cai4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "zhe4 ge5/cai4/zen3 me5 yang4 ?",
+            "de": "Wie schmeckt dieses Gericht?"
+          },
+          "answer": 0
+        },
+        {
+          "line": {
+            "id": "h1-pt-la2-5",
+            "zh": "她是你妹妹吗？",
+            "words": [
+              "她|ta1",
+              "是|shi4",
+              "你|ni3",
+              "妹妹|mei4 mei5",
+              "吗|ma5"
+            ],
+            "spoken": "ta1/shi4/ni3/mei4 mei5/ma5 ?",
+            "de": "Ist sie deine jüngere Schwester?"
+          },
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "h1-pt-la3",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "options": [
+        {
+          "id": "h1-pt-la3-a",
+          "zh": "十二点。",
+          "words": [
+            "十|shi2",
+            "二|er4",
+            "点|dian3"
+          ],
+          "spoken": "shi2/er4/dian3 .",
+          "de": "Um zwölf."
+        },
+        {
+          "id": "h1-pt-la3-b",
+          "zh": "我也很高兴。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "wo2/ye2/hen3/gao1 xing4 .",
+          "de": "Ich freue mich auch."
+        },
+        {
+          "id": "h1-pt-la3-c",
+          "zh": "喜欢，太漂亮了！",
+          "words": [
+            "喜欢|xi3 huan5",
+            "太|tai4",
+            "漂亮|piao4 liang5",
+            "了|le5"
+          ],
+          "spoken": "xi3 huan5 , tai4/piao4 liang5/le5 !",
+          "de": "Ja, es ist wunderschön!"
+        },
+        {
+          "id": "h1-pt-la3-d",
+          "zh": "我坐出租车去。",
+          "words": [
+            "我|wo3",
+            "坐|zuo4",
+            "出租车|chu1 zu1 che1",
+            "去|qu4"
+          ],
+          "spoken": "wo3/zuo4/chu1 zu1 che1/qu4 .",
+          "de": "Ich fahre mit dem Taxi."
+        },
+        {
+          "id": "h1-pt-la3-e",
+          "zh": "星期六。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4"
+          ],
+          "spoken": "xing1 qi1/liu4 .",
+          "de": "Am Samstag."
+        },
+        {
+          "id": "h1-pt-la3-f",
+          "zh": "有，在桌子上。",
+          "words": [
+            "有|you3",
+            "在|zai4",
+            "桌子|zhuo1 zi5",
+            "上|shang4"
+          ],
+          "spoken": "you3 , zai4/zhuo1 zi5/shang5 .",
+          "de": "Ja, auf dem Tisch."
+        }
+      ],
+      "example": {
+        "line": {
+          "id": "h1-pt-la3-0",
+          "zh": "认识你很高兴！",
+          "words": [
+            "认识|ren4 shi5",
+            "你|ni3",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "ren4 shi5/ni2/hen3/gao1 xing4 !",
+          "de": "Schön, dich kennenzulernen!"
+        },
+        "answer": 1
+      },
+      "items": [
+        {
+          "line": {
+            "id": "h1-pt-la3-1",
+            "zh": "你明天怎么去公司？",
+            "words": [
+              "你|ni3",
+              "明天|ming2 tian1",
+              "怎么|zen3 me5",
+              "去|qu4",
+              "公司|gong1 si1"
+            ],
+            "spoken": "ni3/ming2 tian1/zen3 me5/qu4/gong1 si1 ?",
+            "de": "Wie kommst du morgen in die Firma?"
+          },
+          "answer": 3
+        },
+        {
+          "line": {
+            "id": "h1-pt-la3-2",
+            "zh": "你哪天休息？",
+            "words": [
+              "你|ni3",
+              "哪|na3",
+              "天|tian1",
+              "休息|xiu1 xi5"
+            ],
+            "spoken": "ni2/na3/tian1/xiu1 xi5 ?",
+            "de": "An welchem Tag hast du frei?"
+          },
+          "answer": 4
+        },
+        {
+          "line": {
+            "id": "h1-pt-la3-3",
+            "zh": "家里有水果吗？",
+            "words": [
+              "家|jia1",
+              "里|li3",
+              "有|you3",
+              "水果|shui3 guo3",
+              "吗|ma5"
+            ],
+            "spoken": "jia1/li5/you2/shui2 guo3/ma5 ?",
+            "de": "Haben wir Obst zu Hause?"
+          },
+          "answer": 5
+        },
+        {
+          "line": {
+            "id": "h1-pt-la3-4",
+            "zh": "你喜欢这件衣服吗？",
+            "words": [
+              "你|ni3",
+              "喜欢|xi3 huan5",
+              "这|zhe4",
+              "件|jian4",
+              "衣服|yi1 fu5",
+              "吗|ma5"
+            ],
+            "spoken": "ni2/xi3 huan5/zhe4/jian4/yi1 fu5/ma5 ?",
+            "de": "Gefällt dir dieses Kleidungsstück?"
+          },
+          "answer": 2
+        },
+        {
+          "line": {
+            "id": "h1-pt-la3-5",
+            "zh": "你们几点下课？",
+            "words": [
+              "你们|ni3 men5",
+              "几|ji3",
+              "点|dian3",
+              "下课|xia4 ke4"
+            ],
+            "spoken": "ni3 men5/ji2/dian3/xia4 ke4 ?",
+            "de": "Wann ist euer Unterricht aus?"
+          },
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "readGap": [
+    {
+      "id": "h1-pt-ll1",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "options": [
+        "本|ben3",
+        "喝|he1",
+        "叫|jiao4",
+        "呢|ne5",
+        "太|tai4",
+        "在|zai4"
+      ],
+      "example": {
+        "line": {
+          "id": "h1-pt-ll1-0",
+          "zh": "她叫什么名字？",
+          "words": [
+            "她|ta1",
+            "叫|jiao4",
+            "什么|shen2 me5",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "ta1/jiao4/shen2 me5/ming2 zi5 ?",
+          "de": "Wie heißt sie?"
+        },
+        "gap": 1
+      },
+      "items": [
+        {
+          "line": {
+            "id": "h1-pt-ll1-1",
+            "zh": "我有三本汉语书。",
+            "words": [
+              "我|wo3",
+              "有|you3",
+              "三|san1",
+              "本|ben3",
+              "汉语|han4 yu3",
+              "书|shu1"
+            ],
+            "spoken": "wo2/you3/san1/ben3/han4 yu3/shu1 .",
+            "de": "Ich habe drei Chinesischbücher."
+          },
+          "gap": 3
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll1-2",
+            "zh": "我哥哥在医院工作。",
+            "words": [
+              "我|wo3",
+              "哥哥|ge1 ge5",
+              "在|zai4",
+              "医院|yi1 yuan4",
+              "工作|gong1 zuo4"
+            ],
+            "spoken": "wo3/ge1 ge5/zai4/yi1 yuan4/gong1 zuo4 .",
+            "de": "Mein älterer Bruder arbeitet im Krankenhaus."
+          },
+          "gap": 2
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll1-3",
+            "zh": "你想喝茶吗？",
+            "words": [
+              "你|ni3",
+              "想|xiang3",
+              "喝|he1",
+              "茶|cha2",
+              "吗|ma5"
+            ],
+            "spoken": "ni2/xiang3/he1/cha2/ma5 ?",
+            "de": "Möchtest du Tee trinken?"
+          },
+          "gap": 2
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll1-4",
+            "zh": "这件衣服太贵了！",
+            "words": [
+              "这|zhe4",
+              "件|jian4",
+              "衣服|yi1 fu5",
+              "太|tai4",
+              "贵|gui4",
+              "了|le5"
+            ],
+            "spoken": "zhe4/jian4/yi1 fu5/tai4/gui4/le5 !",
+            "de": "Dieses Kleidungsstück ist zu teuer!"
+          },
+          "gap": 3
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll1-5",
+            "zh": "我很好，你呢？",
+            "words": [
+              "我|wo3",
+              "很|hen3",
+              "好|hao3",
+              "你|ni3",
+              "呢|ne5"
+            ],
+            "spoken": "wo2/hen2/hao3 , ni3/ne5 ?",
+            "de": "Mir geht es gut, und dir?"
+          },
+          "gap": 4
+        }
+      ]
+    },
+    {
+      "id": "h1-pt-ll2",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "options": [
+        "和|he2",
+        "吗|ma5",
+        "是|shi4",
+        "都|dou1",
+        "个|ge4",
+        "去|qu4"
+      ],
+      "example": {
+        "line": {
+          "id": "h1-pt-ll2-0",
+          "zh": "我朋友是中国人。",
+          "words": [
+            "我|wo3",
+            "朋友|peng2 you5",
+            "是|shi4",
+            "中国|zhong1 guo2",
+            "人|ren2"
+          ],
+          "spoken": "wo3/peng2 you5/shi4/zhong1 guo2/ren2 .",
+          "de": "Ein Freund von mir ist Chinese."
+        },
+        "gap": 2
+      },
+      "items": [
+        {
+          "line": {
+            "id": "h1-pt-ll2-1",
+            "zh": "我家有两个孩子。",
+            "words": [
+              "我|wo3",
+              "家|jia1",
+              "有|you3",
+              "两|liang3",
+              "个|ge4",
+              "孩子|hai2 zi5"
+            ],
+            "spoken": "wo3/jia1/you2/liang3/ge5/hai2 zi5 .",
+            "de": "Wir haben zwei Kinder."
+          },
+          "gap": 4
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll2-2",
+            "zh": "我爸爸妈妈都是老师。",
+            "words": [
+              "我|wo3",
+              "爸爸|ba4 ba5",
+              "妈妈|ma1 ma5",
+              "都|dou1",
+              "是|shi4",
+              "老师|lao3 shi1"
+            ],
+            "spoken": "wo3/ba4 ba5/ma1 ma5/dou1/shi4/lao3 shi1 .",
+            "de": "Mein Vater und meine Mutter sind beide Lehrer."
+          },
+          "gap": 3
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll2-3",
+            "zh": "明天我想去商店买东西。",
+            "words": [
+              "明天|ming2 tian1",
+              "我|wo3",
+              "想|xiang3",
+              "去|qu4",
+              "商店|shang1 dian4",
+              "买|mai3",
+              "东西|dong1 xi5"
+            ],
+            "spoken": "ming2 tian1/wo2/xiang3/qu4/shang1 dian4/mai3/dong1 xi5 .",
+            "de": "Morgen möchte ich in den Laden gehen und einkaufen."
+          },
+          "gap": 3
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll2-4",
+            "zh": "我和姐姐都喜欢猫。",
+            "words": [
+              "我|wo3",
+              "和|he2",
+              "姐姐|jie3 jie5",
+              "都|dou1",
+              "喜欢|xi3 huan5",
+              "猫|mao1"
+            ],
+            "spoken": "wo3/he2/jie3 jie5/dou1/xi3 huan5/mao1 .",
+            "de": "Meine ältere Schwester und ich mögen beide Katzen."
+          },
+          "gap": 1
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll2-5",
+            "zh": "你是大学生吗？",
+            "words": [
+              "你|ni3",
+              "是|shi4",
+              "大学生|da4 xue2 sheng1",
+              "吗|ma5"
+            ],
+            "spoken": "ni3/shi4/da4 xue2 sheng1/ma5 ?",
+            "de": "Bist du Student?"
+          },
+          "gap": 3
+        }
+      ]
+    },
+    {
+      "id": "h1-pt-ll3",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "options": [
+        "的|de5",
+        "坐|zuo4",
+        "没有|mei2 you3",
+        "了|le5",
+        "很|hen3",
+        "几|ji3"
+      ],
+      "example": {
+        "line": {
+          "id": "h1-pt-ll3-0",
+          "zh": "你今年几岁？",
+          "words": [
+            "你|ni3",
+            "今年|jin1 nian2",
+            "几|ji3",
+            "岁|sui4"
+          ],
+          "spoken": "ni3/jin1 nian2/ji3/sui4 ?",
+          "de": "Wie alt bist du dieses Jahr?"
+        },
+        "gap": 2
+      },
+      "items": [
+        {
+          "line": {
+            "id": "h1-pt-ll3-1",
+            "zh": "这家饭店的菜很好吃。",
+            "words": [
+              "这|zhe4",
+              "家|jia1",
+              "饭店|fan4 dian4",
+              "的|de5",
+              "菜|cai4",
+              "很|hen3",
+              "好吃|hao3 chi1"
+            ],
+            "spoken": "zhe4/jia1/fan4 dian4/de5/cai4/hen2/hao3 chi1 .",
+            "de": "Das Essen in diesem Restaurant ist sehr lecker."
+          },
+          "gap": 5
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll3-2",
+            "zh": "我们坐火车去北京。",
+            "words": [
+              "我们|wo3 men5",
+              "坐|zuo4",
+              "火车|huo3 che1",
+              "去|qu4",
+              "北京|bei3 jing1"
+            ],
+            "spoken": "wo3 men5/zuo4/huo3 che1/qu4/bei3 jing1 .",
+            "de": "Wir fahren mit dem Zug nach Peking."
+          },
+          "gap": 1
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll3-3",
+            "zh": "外边下雨了。",
+            "words": [
+              "外边|wai4 bian5",
+              "下雨|xia4 yu3",
+              "了|le5"
+            ],
+            "spoken": "wai4 bian5/xia4 yu3/le5 .",
+            "de": "Draußen regnet es."
+          },
+          "gap": 2
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll3-4",
+            "zh": "这是我的手机。",
+            "words": [
+              "这|zhe4",
+              "是|shi4",
+              "我|wo3",
+              "的|de5",
+              "手机|shou3 ji1"
+            ],
+            "spoken": "zhe4/shi4/wo3/de5/shou3 ji1 .",
+            "de": "Das ist mein Handy."
+          },
+          "gap": 3
+        },
+        {
+          "line": {
+            "id": "h1-pt-ll3-5",
+            "zh": "我没有弟弟。",
+            "words": [
+              "我|wo3",
+              "没有|mei2 you3",
+              "弟弟|di4 di5"
+            ],
+            "spoken": "wo3/mei2 you3/di4 di5 .",
+            "de": "Ich habe keinen jüngeren Bruder."
+          },
+          "gap": 1
+        }
+      ]
+    }
+  ],
+  "readText": [
+    {
+      "id": "h1-pt-lt1",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "example": {
+        "text": [
+          {
+            "id": "h1-pt-lt1-0",
+            "zh": "请问，你们这儿有面条儿吗？",
+            "words": [
+              "请问|qing3 wen4",
+              "你们|ni3 men5",
+              "这儿|zhe4 r5",
+              "有|you3",
+              "面条儿|mian4 tiao2 r5",
+              "吗|ma5"
+            ],
+            "spoken": "qing3 wen4 , ni3 men5/zhe4 r5/you3/mian4 tiao2 r5/ma5 ?",
+            "de": "Entschuldigung, gibt es bei Ihnen Nudeln?"
+          }
+        ],
+        "ask": {
+          "id": "h1-pt-lt1-0q",
+          "zh": "说话的人想吃什么？",
+          "words": [
+            "说话|shuo1 hua4",
+            "的|de5",
+            "人|ren2",
+            "想|xiang3",
+            "吃|chi1",
+            "什么|shen2 me5"
+          ],
+          "spoken": "shuo1 hua4/de5/ren2/xiang3/chi1/shen2 me5 ?",
+          "de": "Was möchte die Person essen?"
+        },
+        "options": [
+          {
+            "id": "h1-pt-lt1-0a",
+            "zh": "面条儿",
+            "words": [
+              "面条儿|mian4 tiao2 r5"
+            ],
+            "spoken": "mian4 tiao2 r5",
+            "de": "Nudeln"
+          },
+          {
+            "id": "h1-pt-lt1-0b",
+            "zh": "米饭",
+            "words": [
+              "米饭|mi3 fan4"
+            ],
+            "spoken": "mi3 fan4",
+            "de": "Reis"
+          },
+          {
+            "id": "h1-pt-lt1-0c",
+            "zh": "饺子",
+            "words": [
+              "饺子|jiao3 zi5"
+            ],
+            "spoken": "jiao3 zi5",
+            "de": "Jiaozi"
+          }
+        ],
+        "answer": 0
+      },
+      "items": [
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt1-1",
+              "zh": "我昨天在商店买了一个新手机，非常好看。",
+              "words": [
+                "我|wo3",
+                "昨天|zuo2 tian1",
+                "在|zai4",
+                "商店|shang1 dian4",
+                "买|mai3",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "新|xin1",
+                "手机|shou3 ji1",
+                "非常|fei1 chang2",
+                "好看|hao3 kan4"
+              ],
+              "spoken": "wo3/zuo2 tian1/zai4/shang1 dian4/mai3/le5/yi2/ge5/xin1/shou3 ji1 , fei1 chang2/hao3 kan4 .",
+              "de": "Ich habe gestern im Laden ein neues Handy gekauft, es sieht sehr schön aus."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt1-1q",
+            "zh": "说话的人昨天买了什么？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "昨天|zuo2 tian1",
+              "买|mai3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/zuo2 tian1/mai3/le5/shen2 me5 ?",
+            "de": "Was hat die Person gestern gekauft?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt1-1a",
+              "zh": "衣服",
+              "words": [
+                "衣服|yi1 fu5"
+              ],
+              "spoken": "yi1 fu5",
+              "de": "Kleidung"
+            },
+            {
+              "id": "h1-pt-lt1-1b",
+              "zh": "电脑",
+              "words": [
+                "电脑|dian4 nao3"
+              ],
+              "spoken": "dian4 nao3",
+              "de": "einen Computer"
+            },
+            {
+              "id": "h1-pt-lt1-1c",
+              "zh": "手机",
+              "words": [
+                "手机|shou3 ji1"
+              ],
+              "spoken": "shou3 ji1",
+              "de": "ein Handy"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt1-2",
+              "zh": "我家在学校后边，我和弟弟都在这个学校上学。",
+              "words": [
+                "我|wo3",
+                "家|jia1",
+                "在|zai4",
+                "学校|xue2 xiao4",
+                "后|hou4",
+                "边|bian1",
+                "我|wo3",
+                "和|he2",
+                "弟弟|di4 di5",
+                "都|dou1",
+                "在|zai4",
+                "这个|zhe4 ge5",
+                "学校|xue2 xiao4",
+                "上学|shang4 xue2"
+              ],
+              "spoken": "wo3/jia1/zai4/xue2 xiao4/hou4/bian5 , wo3/he2/di4 di5/dou1/zai4/zhe4 ge5/xue2 xiao4/shang4 xue2 .",
+              "de": "Wir wohnen hinter der Schule, mein jüngerer Bruder und ich gehen beide auf diese Schule."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt1-2q",
+            "zh": "说话的人住在哪儿？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "住|zhu4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/zhu4/zai4/na3 r5 ?",
+            "de": "Wo wohnt die Person?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt1-2a",
+              "zh": "学校前边",
+              "words": [
+                "学校|xue2 xiao4",
+                "前|qian2",
+                "边|bian1"
+              ],
+              "spoken": "xue2 xiao4/qian2/bian5",
+              "de": "vor der Schule"
+            },
+            {
+              "id": "h1-pt-lt1-2b",
+              "zh": "学校后边",
+              "words": [
+                "学校|xue2 xiao4",
+                "后|hou4",
+                "边|bian1"
+              ],
+              "spoken": "xue2 xiao4/hou4/bian5",
+              "de": "hinter der Schule"
+            },
+            {
+              "id": "h1-pt-lt1-2c",
+              "zh": "学校里",
+              "words": [
+                "学校|xue2 xiao4",
+                "里|li3"
+              ],
+              "spoken": "xue2 xiao4/li5",
+              "de": "in der Schule"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt1-3",
+              "zh": "你好，我想找王老师，他在吗？",
+              "words": [
+                "你好|ni3 hao3",
+                "我|wo3",
+                "想|xiang3",
+                "找|zhao3",
+                "王|wang2",
+                "老师|lao3 shi1",
+                "他|ta1",
+                "在|zai4",
+                "吗|ma5"
+              ],
+              "spoken": "ni2 hao3 , wo2/xiang2/zhao3/wang2/lao3 shi1 , ta1/zai4/ma5 ?",
+              "de": "Hallo, ich suche Herrn Wang, den Lehrer. Ist er da?"
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt1-3q",
+            "zh": "说话的人想找谁？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "想|xiang3",
+              "找|zhao3",
+              "谁|shei2"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/xiang2/zhao3/shei2 ?",
+            "de": "Wen sucht die Person?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt1-3a",
+              "zh": "王老师",
+              "words": [
+                "王|wang2",
+                "老师|lao3 shi1"
+              ],
+              "spoken": "wang2/lao3 shi1",
+              "de": "Lehrer Wang"
+            },
+            {
+              "id": "h1-pt-lt1-3b",
+              "zh": "王先生",
+              "words": [
+                "王|wang2",
+                "先生|xian1 sheng5"
+              ],
+              "spoken": "wang2/xian1 sheng5",
+              "de": "Herrn Wang"
+            },
+            {
+              "id": "h1-pt-lt1-3c",
+              "zh": "王医生",
+              "words": [
+                "王|wang2",
+                "医生|yi1 sheng1"
+              ],
+              "spoken": "wang2/yi1 sheng1",
+              "de": "Doktor Wang"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt1-4",
+              "zh": "今天太冷了，我们在家里看电视吧。",
+              "words": [
+                "今天|jin1 tian1",
+                "太|tai4",
+                "冷|leng3",
+                "了|le5",
+                "我们|wo3 men5",
+                "在|zai4",
+                "家|jia1",
+                "里|li3",
+                "看|kan4",
+                "电视|dian4 shi4",
+                "吧|ba5"
+              ],
+              "spoken": "jin1 tian1/tai4/leng3/le5 , wo3 men5/zai4/jia1/li5/kan4/dian4 shi4/ba5 .",
+              "de": "Heute ist es zu kalt, lass uns zu Hause fernsehen."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt1-4q",
+            "zh": "今天天气怎么样？",
+            "words": [
+              "今天|jin1 tian1",
+              "天气|tian1 qi4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "jin1 tian1/tian1 qi4/zen3 me5 yang4 ?",
+            "de": "Wie ist das Wetter heute?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt1-4a",
+              "zh": "很热",
+              "words": [
+                "很|hen3",
+                "热|re4"
+              ],
+              "spoken": "hen3/re4",
+              "de": "sehr heiß"
+            },
+            {
+              "id": "h1-pt-lt1-4b",
+              "zh": "下雨了",
+              "words": [
+                "下雨|xia4 yu3",
+                "了|le5"
+              ],
+              "spoken": "xia4 yu3/le5",
+              "de": "es regnet"
+            },
+            {
+              "id": "h1-pt-lt1-4c",
+              "zh": "很冷",
+              "words": [
+                "很|hen3",
+                "冷|leng3"
+              ],
+              "spoken": "hen2/leng3",
+              "de": "sehr kalt"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt1-5-1",
+              "zh": "我是德国人，现在在中国工作。",
+              "words": [
+                "我|wo3",
+                "是|shi4",
+                "德国|de2 guo2",
+                "人|ren2",
+                "现在|xian4 zai4",
+                "在|zai4",
+                "中国|zhong1 guo2",
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "wo3/shi4/de2 guo2/ren2 , xian4 zai4/zai4/zhong1 guo2/gong1 zuo4 .",
+              "de": "Ich komme aus Deutschland und arbeite jetzt in China."
+            },
+            {
+              "id": "h1-pt-lt1-5-2",
+              "zh": "我会说汉语，也会写汉字。",
+              "words": [
+                "我|wo3",
+                "会|hui4",
+                "说|shuo1",
+                "汉语|han4 yu3",
+                "也|ye3",
+                "会|hui4",
+                "写|xie3",
+                "汉字|han4 zi4"
+              ],
+              "spoken": "wo3/hui4/shuo1/han4 yu3 , ye3/hui4/xie3/han4 zi4 .",
+              "de": "Ich kann Chinesisch sprechen und auch Schriftzeichen schreiben."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt1-5q",
+            "zh": "说话的人会做什么？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "会|hui4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/hui4/zuo4/shen2 me5 ?",
+            "de": "Was kann die Person?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt1-5a",
+              "zh": "开车",
+              "words": [
+                "开车|kai1 che1"
+              ],
+              "spoken": "kai1 che1",
+              "de": "Auto fahren"
+            },
+            {
+              "id": "h1-pt-lt1-5b",
+              "zh": "说汉语",
+              "words": [
+                "说|shuo1",
+                "汉语|han4 yu3"
+              ],
+              "spoken": "shuo1/han4 yu3",
+              "de": "Chinesisch sprechen"
+            },
+            {
+              "id": "h1-pt-lt1-5c",
+              "zh": "唱歌",
+              "words": [
+                "唱|chang4",
+                "歌|ge1"
+              ],
+              "spoken": "chang4/ge1",
+              "de": "singen"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "h1-pt-lt2",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "example": {
+        "text": [
+          {
+            "id": "h1-pt-lt2-0",
+            "zh": "这件衣服太贵了，我们去那家店看一下吧。",
+            "words": [
+              "这|zhe4",
+              "件|jian4",
+              "衣服|yi1 fu5",
+              "太|tai4",
+              "贵|gui4",
+              "了|le5",
+              "我们|wo3 men5",
+              "去|qu4",
+              "那|na4",
+              "家|jia1",
+              "店|dian4",
+              "看|kan4",
+              "一下|yi2 xia4",
+              "吧|ba5"
+            ],
+            "spoken": "zhe4/jian4/yi1 fu5/tai4/gui4/le5 , wo3 men5/qu4/na4/jia1/dian4/kan4/yi2 xia4/ba5 .",
+            "de": "Dieses Kleidungsstück ist zu teuer, lass uns mal in dem Laden dort schauen."
+          }
+        ],
+        "ask": {
+          "id": "h1-pt-lt2-0q",
+          "zh": "说话的人觉得这件衣服怎么样？",
+          "words": [
+            "说话|shuo1 hua4",
+            "的|de5",
+            "人|ren2",
+            "觉得|jue2 de5",
+            "这|zhe4",
+            "件|jian4",
+            "衣服|yi1 fu5",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "shuo1 hua4/de5/ren2/jue2 de5/zhe4/jian4/yi1 fu5/zen3 me5 yang4 ?",
+          "de": "Wie findet die Person das Kleidungsstück?"
+        },
+        "options": [
+          {
+            "id": "h1-pt-lt2-0a",
+            "zh": "太贵了",
+            "words": [
+              "太|tai4",
+              "贵|gui4",
+              "了|le5"
+            ],
+            "spoken": "tai4/gui4/le5",
+            "de": "zu teuer"
+          },
+          {
+            "id": "h1-pt-lt2-0b",
+            "zh": "太小了",
+            "words": [
+              "太|tai4",
+              "小|xiao3",
+              "了|le5"
+            ],
+            "spoken": "tai4/xiao3/le5",
+            "de": "zu klein"
+          },
+          {
+            "id": "h1-pt-lt2-0c",
+            "zh": "很便宜",
+            "words": [
+              "很|hen3",
+              "便宜|pian2 yi5"
+            ],
+            "spoken": "hen3/pian2 yi5",
+            "de": "sehr billig"
+          }
+        ],
+        "answer": 0
+      },
+      "items": [
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt2-1-1",
+              "zh": "喂，是李先生吗？",
+              "words": [
+                "喂|wei4",
+                "是|shi4",
+                "李|li3",
+                "先生|xian1 sheng5",
+                "吗|ma5"
+              ],
+              "spoken": "wei4 , shi4/li3/xian1 sheng5/ma5 ?",
+              "de": "Hallo, spreche ich mit Herrn Li?"
+            },
+            {
+              "id": "h1-pt-lt2-1-2",
+              "zh": "我是王医生，您下午三点来医院吧。",
+              "words": [
+                "我|wo3",
+                "是|shi4",
+                "王|wang2",
+                "医生|yi1 sheng1",
+                "您|nin2",
+                "下午|xia4 wu3",
+                "三|san1",
+                "点|dian3",
+                "来|lai2",
+                "医院|yi1 yuan4",
+                "吧|ba5"
+              ],
+              "spoken": "wo3/shi4/wang2/yi1 sheng1 , nin2/xia4 wu3/san1/dian3/lai2/yi1 yuan4/ba5 .",
+              "de": "Hier ist Doktor Wang, kommen Sie bitte um drei Uhr nachmittags ins Krankenhaus."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt2-1q",
+            "zh": "李先生几点去医院？",
+            "words": [
+              "李|li3",
+              "先生|xian1 sheng5",
+              "几|ji3",
+              "点|dian3",
+              "去|qu4",
+              "医院|yi1 yuan4"
+            ],
+            "spoken": "li3/xian1 sheng5/ji2/dian3/qu4/yi1 yuan4 ?",
+            "de": "Um wie viel Uhr geht Herr Li ins Krankenhaus?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt2-1a",
+              "zh": "两点",
+              "words": [
+                "两|liang3",
+                "点|dian3"
+              ],
+              "spoken": "liang2/dian3",
+              "de": "um zwei"
+            },
+            {
+              "id": "h1-pt-lt2-1b",
+              "zh": "三点",
+              "words": [
+                "三|san1",
+                "点|dian3"
+              ],
+              "spoken": "san1/dian3",
+              "de": "um drei"
+            },
+            {
+              "id": "h1-pt-lt2-1c",
+              "zh": "四点",
+              "words": [
+                "四|si4",
+                "点|dian3"
+              ],
+              "spoken": "si4/dian3",
+              "de": "um vier"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt2-2",
+              "zh": "我女儿很喜欢狗，我们家有两只狗。",
+              "words": [
+                "我|wo3",
+                "女儿|nv3 er2",
+                "很|hen3",
+                "喜欢|xi3 huan5",
+                "狗|gou3",
+                "我们|wo3 men5",
+                "家|jia1",
+                "有|you3",
+                "两|liang3",
+                "只|zhi1",
+                "狗|gou3"
+              ],
+              "spoken": "wo2/nv3 er2/hen2/xi3 huan5/gou3 , wo3 men5/jia1/you2/liang3/zhi1/gou3 .",
+              "de": "Meine Tochter mag Hunde sehr, wir haben zwei Hunde."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt2-2q",
+            "zh": "他们家有什么？",
+            "words": [
+              "他们|ta1 men5",
+              "家|jia1",
+              "有|you3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ta1 men5/jia1/you3/shen2 me5 ?",
+            "de": "Was hat die Familie zu Hause?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt2-2a",
+              "zh": "一只猫",
+              "words": [
+                "一|yi1",
+                "只|zhi1",
+                "猫|mao1"
+              ],
+              "spoken": "yi4/zhi1/mao1",
+              "de": "eine Katze"
+            },
+            {
+              "id": "h1-pt-lt2-2b",
+              "zh": "两只狗",
+              "words": [
+                "两|liang3",
+                "只|zhi1",
+                "狗|gou3"
+              ],
+              "spoken": "liang3/zhi1/gou3",
+              "de": "zwei Hunde"
+            },
+            {
+              "id": "h1-pt-lt2-2c",
+              "zh": "两只猫",
+              "words": [
+                "两|liang3",
+                "只|zhi1",
+                "猫|mao1"
+              ],
+              "spoken": "liang3/zhi1/mao1",
+              "de": "zwei Katzen"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt2-3",
+              "zh": "明天是星期天，我不上班，想在家休息。",
+              "words": [
+                "明天|ming2 tian1",
+                "是|shi4",
+                "星期天|xing1 qi1 tian1",
+                "我|wo3",
+                "不|bu4",
+                "上班|shang4 ban1",
+                "想|xiang3",
+                "在|zai4",
+                "家|jia1",
+                "休息|xiu1 xi5"
+              ],
+              "spoken": "ming2 tian1/shi4/xing1 qi1 tian1 , wo3/bu2/shang4 ban1 , xiang3/zai4/jia1/xiu1 xi5 .",
+              "de": "Morgen ist Sonntag, ich arbeite nicht und möchte mich zu Hause ausruhen."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt2-3q",
+            "zh": "说话的人明天想做什么？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "明天|ming2 tian1",
+              "想|xiang3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/ming2 tian1/xiang3/zuo4/shen2 me5 ?",
+            "de": "Was möchte die Person morgen tun?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt2-3a",
+              "zh": "上班",
+              "words": [
+                "上班|shang4 ban1"
+              ],
+              "spoken": "shang4 ban1",
+              "de": "arbeiten"
+            },
+            {
+              "id": "h1-pt-lt2-3b",
+              "zh": "上课",
+              "words": [
+                "上课|shang4 ke4"
+              ],
+              "spoken": "shang4 ke4",
+              "de": "zum Unterricht gehen"
+            },
+            {
+              "id": "h1-pt-lt2-3c",
+              "zh": "休息",
+              "words": [
+                "休息|xiu1 xi5"
+              ],
+              "spoken": "xiu1 xi5",
+              "de": "sich ausruhen"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt2-4",
+              "zh": "我上午有课，下午没有课，我们下午见吧。",
+              "words": [
+                "我|wo3",
+                "上午|shang4 wu3",
+                "有|you3",
+                "课|ke4",
+                "下午|xia4 wu3",
+                "没有|mei2 you3",
+                "课|ke4",
+                "我们|wo3 men5",
+                "下午|xia4 wu3",
+                "见|jian4",
+                "吧|ba5"
+              ],
+              "spoken": "wo3/shang4 wu2/you3/ke4 , xia4 wu3/mei2 you3/ke4 , wo3 men5/xia4 wu3/jian4/ba5 .",
+              "de": "Vormittags habe ich Unterricht, nachmittags nicht. Treffen wir uns am Nachmittag."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt2-4q",
+            "zh": "他们什么时候见？",
+            "words": [
+              "他们|ta1 men5",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "见|jian4"
+            ],
+            "spoken": "ta1 men5/shen2 me5/shi2 hou5/jian4 ?",
+            "de": "Wann treffen sie sich?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt2-4a",
+              "zh": "下午",
+              "words": [
+                "下午|xia4 wu3"
+              ],
+              "spoken": "xia4 wu3",
+              "de": "am Nachmittag"
+            },
+            {
+              "id": "h1-pt-lt2-4b",
+              "zh": "上午",
+              "words": [
+                "上午|shang4 wu3"
+              ],
+              "spoken": "shang4 wu3",
+              "de": "am Vormittag"
+            },
+            {
+              "id": "h1-pt-lt2-4c",
+              "zh": "中午",
+              "words": [
+                "中午|zhong1 wu3"
+              ],
+              "spoken": "zhong1 wu3",
+              "de": "mittags"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt2-5",
+              "zh": "大家好！我是你们的新汉语老师，认识你们很高兴。",
+              "words": [
+                "大家|da4 jia1",
+                "好|hao3",
+                "我|wo3",
+                "是|shi4",
+                "你们|ni3 men5",
+                "的|de5",
+                "新|xin1",
+                "汉语|han4 yu3",
+                "老师|lao3 shi1",
+                "认识|ren4 shi5",
+                "你们|ni3 men5",
+                "很|hen3",
+                "高兴|gao1 xing4"
+              ],
+              "spoken": "da4 jia1/hao3 ! wo3/shi4/ni3 men5/de5/xin1/han4 yu2/lao3 shi1 , ren4 shi5/ni3 men5/hen3/gao1 xing4 .",
+              "de": "Hallo zusammen! Ich bin eure neue Chinesischlehrerin. Schön, euch kennenzulernen."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt2-5q",
+            "zh": "说话的人是谁？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "是|shi4",
+              "谁|shei2"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/shi4/shei2 ?",
+            "de": "Wer spricht hier?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt2-5a",
+              "zh": "学生",
+              "words": [
+                "学生|xue2 sheng1"
+              ],
+              "spoken": "xue2 sheng1",
+              "de": "eine Studentin"
+            },
+            {
+              "id": "h1-pt-lt2-5b",
+              "zh": "老师",
+              "words": [
+                "老师|lao3 shi1"
+              ],
+              "spoken": "lao3 shi1",
+              "de": "eine Lehrerin"
+            },
+            {
+              "id": "h1-pt-lt2-5c",
+              "zh": "医生",
+              "words": [
+                "医生|yi1 sheng1"
+              ],
+              "spoken": "yi1 sheng1",
+              "de": "eine Ärztin"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "h1-pt-lt3",
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-01"
+      },
+      "example": {
+        "text": [
+          {
+            "id": "h1-pt-lt3-0",
+            "zh": "请问，电影院在哪儿？",
+            "words": [
+              "请问|qing3 wen4",
+              "电影院|dian4 ying3 yuan4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "qing3 wen4 , dian4 ying3 yuan4/zai4/na3 r5 ?",
+            "de": "Entschuldigung, wo ist das Kino?"
+          }
+        ],
+        "ask": {
+          "id": "h1-pt-lt3-0q",
+          "zh": "说话的人想去哪儿？",
+          "words": [
+            "说话|shuo1 hua4",
+            "的|de5",
+            "人|ren2",
+            "想|xiang3",
+            "去|qu4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "shuo1 hua4/de5/ren2/xiang3/qu4/na3 r5 ?",
+          "de": "Wohin möchte die Person?"
+        },
+        "options": [
+          {
+            "id": "h1-pt-lt3-0a",
+            "zh": "饭店",
+            "words": [
+              "饭店|fan4 dian4"
+            ],
+            "spoken": "fan4 dian4",
+            "de": "ins Restaurant"
+          },
+          {
+            "id": "h1-pt-lt3-0b",
+            "zh": "电影院",
+            "words": [
+              "电影院|dian4 ying3 yuan4"
+            ],
+            "spoken": "dian4 ying3 yuan4",
+            "de": "ins Kino"
+          },
+          {
+            "id": "h1-pt-lt3-0c",
+            "zh": "医院",
+            "words": [
+              "医院|yi1 yuan4"
+            ],
+            "spoken": "yi1 yuan4",
+            "de": "ins Krankenhaus"
+          }
+        ],
+        "answer": 1
+      },
+      "items": [
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt3-1",
+              "zh": "我今天有点儿忙，晚上不能和你吃饭了。",
+              "words": [
+                "我|wo3",
+                "今天|jin1 tian1",
+                "有点儿|you3 dian3 r5",
+                "忙|mang2",
+                "晚上|wan3 shang5",
+                "不|bu4",
+                "能|neng2",
+                "和|he2",
+                "你|ni3",
+                "吃|chi1",
+                "饭|fan4",
+                "了|le5"
+              ],
+              "spoken": "wo3/jin1 tian1/you2 dian3 r5/mang2 , wan3 shang5/bu4/neng2/he2/ni3/chi1/fan4/le5 .",
+              "de": "Ich habe heute etwas viel zu tun, ich kann heute Abend doch nicht mit dir essen."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt3-1q",
+            "zh": "说话的人今天怎么样？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "今天|jin1 tian1",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/jin1 tian1/zen3 me5 yang4 ?",
+            "de": "Wie geht es der Person heute?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt3-1a",
+              "zh": "生病了",
+              "words": [
+                "生病|sheng1 bing4",
+                "了|le5"
+              ],
+              "spoken": "sheng1 bing4/le5",
+              "de": "sie ist krank"
+            },
+            {
+              "id": "h1-pt-lt3-1b",
+              "zh": "很高兴",
+              "words": [
+                "很|hen3",
+                "高兴|gao1 xing4"
+              ],
+              "spoken": "hen3/gao1 xing4",
+              "de": "sie ist sehr froh"
+            },
+            {
+              "id": "h1-pt-lt3-1c",
+              "zh": "有点儿忙",
+              "words": [
+                "有点儿|you3 dian3 r5",
+                "忙|mang2"
+              ],
+              "spoken": "you2 dian3 r5/mang2",
+              "de": "sie hat etwas viel zu tun"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt3-2",
+              "zh": "我不喜欢吃米饭，我喜欢吃面条儿和饺子。",
+              "words": [
+                "我|wo3",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "米饭|mi3 fan4",
+                "我|wo3",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "面条儿|mian4 tiao2 r5",
+                "和|he2",
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "wo3/bu4/xi3 huan5/chi1/mi3 fan4 , wo2/xi3 huan5/chi1/mian4 tiao2 r5/he2/jiao3 zi5 .",
+              "de": "Ich esse nicht gern Reis, ich esse gern Nudeln und Jiaozi."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt3-2q",
+            "zh": "说话的人不喜欢吃什么？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "不|bu4",
+              "喜欢|xi3 huan5",
+              "吃|chi1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/bu4/xi3 huan5/chi1/shen2 me5 ?",
+            "de": "Was isst die Person nicht gern?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt3-2a",
+              "zh": "米饭",
+              "words": [
+                "米饭|mi3 fan4"
+              ],
+              "spoken": "mi3 fan4",
+              "de": "Reis"
+            },
+            {
+              "id": "h1-pt-lt3-2b",
+              "zh": "面条儿",
+              "words": [
+                "面条儿|mian4 tiao2 r5"
+              ],
+              "spoken": "mian4 tiao2 r5",
+              "de": "Nudeln"
+            },
+            {
+              "id": "h1-pt-lt3-2c",
+              "zh": "饺子",
+              "words": [
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "jiao3 zi5",
+              "de": "Jiaozi"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt3-3",
+              "zh": "下午我要去医院看我朋友，她生病了。",
+              "words": [
+                "下午|xia4 wu3",
+                "我|wo3",
+                "要|yao4",
+                "去|qu4",
+                "医院|yi1 yuan4",
+                "看|kan4",
+                "我|wo3",
+                "朋友|peng2 you5",
+                "她|ta1",
+                "生病|sheng1 bing4",
+                "了|le5"
+              ],
+              "spoken": "xia4 wu2/wo3/yao4/qu4/yi1 yuan4/kan4/wo3/peng2 you5 , ta1/sheng1 bing4/le5 .",
+              "de": "Heute Nachmittag gehe ich ins Krankenhaus und besuche eine Freundin, sie ist krank."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt3-3q",
+            "zh": "说话的人下午去医院做什么？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "下午|xia4 wu3",
+              "去|qu4",
+              "医院|yi1 yuan4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/xia4 wu3/qu4/yi1 yuan4/zuo4/shen2 me5 ?",
+            "de": "Was macht die Person am Nachmittag im Krankenhaus?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt3-3a",
+              "zh": "看病",
+              "words": [
+                "看病|kan4 bing4"
+              ],
+              "spoken": "kan4 bing4",
+              "de": "zum Arzt gehen"
+            },
+            {
+              "id": "h1-pt-lt3-3b",
+              "zh": "工作",
+              "words": [
+                "工作|gong1 zuo4"
+              ],
+              "spoken": "gong1 zuo4",
+              "de": "arbeiten"
+            },
+            {
+              "id": "h1-pt-lt3-3c",
+              "zh": "看朋友",
+              "words": [
+                "看|kan4",
+                "朋友|peng2 you5"
+              ],
+              "spoken": "kan4/peng2 you5",
+              "de": "eine Freundin besuchen"
+            }
+          ],
+          "answer": 2
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt3-4",
+              "zh": "我爸爸今年五十岁，我妈妈四十八岁，我哥哥二十五岁。",
+              "words": [
+                "我|wo3",
+                "爸爸|ba4 ba5",
+                "今年|jin1 nian2",
+                "五|wu3",
+                "十|shi2",
+                "岁|sui4",
+                "我|wo3",
+                "妈妈|ma1 ma5",
+                "四|si4",
+                "十|shi2",
+                "八|ba1",
+                "岁|sui4",
+                "我|wo3",
+                "哥哥|ge1 ge5",
+                "二|er4",
+                "十|shi2",
+                "五|wu3",
+                "岁|sui4"
+              ],
+              "spoken": "wo3/ba4 ba5/jin1 nian2/wu3/shi2/sui4 , wo3/ma1 ma5/si4/shi2/ba1/sui4 , wo3/ge1 ge5/er4/shi2/wu3/sui4 .",
+              "de": "Mein Vater ist dieses Jahr fünfzig, meine Mutter achtundvierzig und mein älterer Bruder fünfundzwanzig."
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt3-4q",
+            "zh": "谁今年五十岁？",
+            "words": [
+              "谁|shei2",
+              "今年|jin1 nian2",
+              "五|wu3",
+              "十|shi2",
+              "岁|sui4"
+            ],
+            "spoken": "shei2/jin1 nian2/wu3/shi2/sui4 ?",
+            "de": "Wer ist dieses Jahr fünfzig?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt3-4a",
+              "zh": "妈妈",
+              "words": [
+                "妈妈|ma1 ma5"
+              ],
+              "spoken": "ma1 ma5",
+              "de": "die Mutter"
+            },
+            {
+              "id": "h1-pt-lt3-4b",
+              "zh": "爸爸",
+              "words": [
+                "爸爸|ba4 ba5"
+              ],
+              "spoken": "ba4 ba5",
+              "de": "der Vater"
+            },
+            {
+              "id": "h1-pt-lt3-4c",
+              "zh": "哥哥",
+              "words": [
+                "哥哥|ge1 ge5"
+              ],
+              "spoken": "ge1 ge5",
+              "de": "der ältere Bruder"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "text": [
+            {
+              "id": "h1-pt-lt3-5",
+              "zh": "你好，我想买两个苹果，多少钱？",
+              "words": [
+                "你好|ni3 hao3",
+                "我|wo3",
+                "想|xiang3",
+                "买|mai3",
+                "两|liang3",
+                "个|ge4",
+                "苹果|ping2 guo3",
+                "多少|duo1 shao5",
+                "钱|qian2"
+              ],
+              "spoken": "ni2 hao3 , wo2/xiang2/mai2/liang3/ge5/ping2 guo3 , duo1 shao5/qian2 ?",
+              "de": "Hallo, ich möchte zwei Äpfel kaufen. Was macht das?"
+            }
+          ],
+          "ask": {
+            "id": "h1-pt-lt3-5q",
+            "zh": "说话的人在哪儿？",
+            "words": [
+              "说话|shuo1 hua4",
+              "的|de5",
+              "人|ren2",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "shuo1 hua4/de5/ren2/zai4/na3 r5 ?",
+            "de": "Wo ist die Person?"
+          },
+          "options": [
+            {
+              "id": "h1-pt-lt3-5a",
+              "zh": "超市",
+              "words": [
+                "超市|chao1 shi4"
+              ],
+              "spoken": "chao1 shi4",
+              "de": "im Supermarkt"
+            },
+            {
+              "id": "h1-pt-lt3-5b",
+              "zh": "学校",
+              "words": [
+                "学校|xue2 xiao4"
+              ],
+              "spoken": "xue2 xiao4",
+              "de": "in der Schule"
+            },
+            {
+              "id": "h1-pt-lt3-5c",
+              "zh": "医院",
+              "words": [
+                "医院|yi1 yuan4"
+              ],
+              "spoken": "yi1 yuan4",
+              "de": "im Krankenhaus"
+            }
+          ],
+          "answer": 0
+        }
+      ]
     }
   ]
 }

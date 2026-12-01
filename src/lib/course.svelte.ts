@@ -3,9 +3,8 @@
 // In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und die Bereiche Töne (content/toene.json) und
 // Pinyin (content/pinyin.json) nur mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
 // (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
-// Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren Übungssätze je
-// Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts) und die geprüften
-// Aufgabensätze des Probetests im Prüfungsformat (content/hskN/mock-exam.json, lib/mock-exam.ts).
+// Aufgabensätze des Abschlusstests im HSK-Format (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren
+// Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts).
 import {
   buildNodes,
   buildPath,
@@ -19,7 +18,6 @@ import {
   type GrammarPoint,
   type GrammarPracticeFile,
   type LessonFile,
-  type MockExamFile,
   type PathNodeEntry,
   type PathStep,
   type PodcastFile,
@@ -57,10 +55,8 @@ export interface Course extends CourseIndex {
   steps: PathStep[]
   /** geprüfte Geschichten, Gespräche und Podcasts nach id */
   texts: ReadonlyMap<string, ReadingText>
-  /** geprüfte Lesetexte für den Abschlusstest je Stufe */
-  readings: ReadonlyMap<number, readonly ReadingText[]>
-  /** Probetest im Prüfungsformat je Stufe, nur geprüfte Aufgabensätze */
-  mock: ReadonlyMap<number, MockExamFile>
+  /** Abschlusstest im HSK-Format je Stufe, nur geprüfte Aufgabensätze */
+  exam: ReadonlyMap<number, ExamFile>
   /** Zerlegung ausgewählter Wörter für die Karte „Neues Wort“ (content/hskN/word-parts.json, nur mit Prüfvermerk) */
   parts: ReadonlyMap<string, readonly WordPart[]>
 }
@@ -126,13 +122,12 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const levelSentences = new Map<number, string[]>()
   const grammar = new Map<string, GrammarPoint>()
   const texts = new Map<string, ReadingText>()
-  const readings = new Map<number, ReadingText[]>()
-  const mock = new Map<number, MockExamFile>()
+  const exam = new Map<number, ExamFile>()
   const parts = new Map<string, readonly WordPart[]>()
   const practice = new Map<string, readonly string[]>()
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex, wp, gp, mx] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp, gp] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -142,7 +137,6 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<ExamFile>(`/content/hsk${level}/exam.json`),
         content<WordPartsFile>(`/content/hsk${level}/word-parts.json`),
         content<GrammarPracticeFile>(`/content/hsk${level}/grammar-practice.json`),
-        content<MockExamFile>(`/content/hsk${level}/mock-exam.json`),
       ])
       for (const [k, v] of practiceByGrammar([gp])) practice.set(k, v)
       if (wp && isReviewed(wp.reviewed)) for (const [k, v] of Object.entries(wp.words)) parts.set(k, v)
@@ -152,16 +146,14 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
       for (const x of g?.grammar ?? []) if (isReviewed(x.reviewed)) grammar.set(x.id, x)
       for (const x of [...(st?.stories ?? []), ...(cv?.conversations ?? []), ...(pc?.podcasts ?? [])])
         if (isReviewed(x.reviewed)) texts.set(x.id, x)
-      const own = (ex?.readings ?? []).filter((x) => isReviewed(x.reviewed))
-      if (own.length) readings.set(level, own)
-      if (mx)
-        mock.set(level, {
+      if (ex)
+        exam.set(level, {
           level,
-          hearReply: mx.hearReply.filter((x) => isReviewed(x.reviewed)),
-          hearQuestion: mx.hearQuestion.filter((x) => isReviewed(x.reviewed)),
-          readReply: mx.readReply.filter((x) => isReviewed(x.reviewed)),
-          readGap: mx.readGap.filter((x) => isReviewed(x.reviewed)),
-          readText: mx.readText.filter((x) => isReviewed(x.reviewed)),
+          hearReply: ex.hearReply.filter((x) => isReviewed(x.reviewed)),
+          hearQuestion: ex.hearQuestion.filter((x) => isReviewed(x.reviewed)),
+          readReply: ex.readReply.filter((x) => isReviewed(x.reviewed)),
+          readGap: ex.readGap.filter((x) => isReviewed(x.reviewed)),
+          readText: ex.readText.filter((x) => isReviewed(x.reviewed)),
         })
     }),
   )
@@ -177,8 +169,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     nodes,
     steps: pathSteps(path, nodes),
     texts,
-    readings,
-    mock,
+    exam,
     parts,
     words,
     sentences,

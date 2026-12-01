@@ -7,8 +7,8 @@
   // Einheit im Lernpfad (#/lehrplan?einheit=…) steht die Seite gleich bei dieser Einheit, aufgeklappt.
   // Ein Tipp auf einen Grammatikpunkt öffnet seine ganze Karte im Fenster (components/GrammarPopup.svelte), wie unter
   // „Üben“ → Grammatik; üben lässt er sich von dort, sobald man ihn im Lernpfad hatte.
-  // Der Abschlusstest ist keine Lektion: Statt Wörtern und Grammatik stehen dort sein Aufbau (Teile mit Aufgaben) und
-  // der Ablauf (Dauer, Wertung, was nach „nicht bestanden“ kommt), mit denselben Zahlen wie der Test selbst (lib/exam.ts).
+  // Der Abschlusstest ist keine Lektion: Statt Wörtern und Grammatik stehen dort sein Aufbau (Hören und Lesen mit ihren
+  // Teilen wie in der HSK-Prüfung) und der Ablauf (Zeit, Wertung), mit denselben Zahlen wie der Test selbst (lib/exam.ts).
   import { onMount } from 'svelte'
   import GrammarPopup from '../components/GrammarPopup.svelte'
   import Header from '../components/Header.svelte'
@@ -19,7 +19,19 @@
   import { unitHue } from '../lib/colors'
   import { insertKind } from '../lib/content'
   import { course } from '../lib/course.svelte'
-  import { EXAM_MINUTES, EXAM_PASS, examNeeded, examOutline, examTaskCount } from '../lib/exam'
+  import {
+    EXAM_ANSWER_TIME,
+    EXAM_HEAR_PLAYS,
+    EXAM_ITEMS,
+    EXAM_MINUTES,
+    EXAM_PARTS,
+    EXAM_PASS,
+    SECTION_NAMES,
+    examNeeded,
+    examTasks,
+    readTime,
+    type ExamSection,
+  } from '../lib/exam'
   import { count, syllabus } from '../lib/syllabus'
   import { route } from '../lib/router.svelte'
   import { isIconName } from '../lib/icons'
@@ -30,8 +42,9 @@
   const shown = levels.filter((l) => l.units.length)
   /** Stufen ohne Lektionen */
   const later = levels.filter((l) => !l.units.length).map((l) => l.level)
-  /** Abschlusstest einer Stufe: ohne Lesetext fehlt dieser Teil */
-  const withReading = (level: number) => (data.readings.get(level) ?? []).length > 0
+  /** Abschlusstest: so viele Aufgaben, Hören und Lesen mit ihren Teilen */
+  const examTotal = examTasks().length
+  const examSections = (['hoeren', 'lesen'] as ExamSection[]).map((id) => ({ id, parts: EXAM_PARTS.filter((p) => p.section === id) }))
 
   /** offene Einheiten und Lektionen (nach ID); aus dem Lernpfad ist die gewählte Einheit gleich offen */
   const unitId = route.query.get('einheit')
@@ -124,7 +137,7 @@
                     <span class="muted small block"
                       >{@render facts(
                         l.kind === 'test'
-                          ? ['Prüfung', `${examTaskCount(withReading(l.level))} Aufgaben`, `etwa ${EXAM_MINUTES} Minuten`]
+                          ? ['Prüfung', `${examTotal} Aufgaben`, `etwa ${EXAM_MINUTES} Minuten`]
                           : entry.facts,
                       )}</span
                     >
@@ -135,26 +148,24 @@
                   {#if l.goal}<p>{l.goal}</p>{/if}
                   {#if l.scene}<p class="muted small"><RichText text={l.scene} /></p>{/if}
                   {#if l.kind === 'test'}
-                    {@const total = examTaskCount(withReading(l.level))}
-                    <p class="label">Aufbau</p>
+                    <p class="label">Aufbau wie in der HSK-Prüfung</p>
                     <ul class="grammar">
-                      {#each examOutline(withReading(l.level)) as p (p.id)}
+                      {#each examSections as sec (sec.id)}
                         <li>
-                          <span class="g-title"
-                            >{p.name} · {p.id === 'lesetext' ? count(p.tasks, 'Frage', 'Fragen') : count(p.tasks, 'Aufgabe', 'Aufgaben')}</span
-                          >
-                          <span class="muted small">{p.id === 'lesetext' ? 'zu einem kurzen, neuen Text' : p.kinds.join(', ')}</span>
+                          <span class="g-title">{SECTION_NAMES[sec.id]} · {count(sec.parts.length * EXAM_ITEMS, 'Aufgabe', 'Aufgaben')}</span>
+                          <span class="muted small">{sec.parts.map((p) => `Teil ${p.number}: ${p.name}`).join(', ')}</span>
                         </li>
                       {/each}
                     </ul>
                     <p class="label">Ablauf</p>
                     <p>
-                      Etwa {EXAM_MINUTES} Minuten, ohne Zeitlimit. Ob deine Antworten richtig sind, siehst du erst am Ende. Bestanden
-                      hast du ab {Math.round(EXAM_PASS * 100)} Prozent, also mit {examNeeded(total)} von {total} Punkten.
+                      Im Hören kommt jede Aufgabe {EXAM_HEAR_PLAYS === 2 ? 'zweimal' : `${EXAM_HEAR_PLAYS}-mal`}, danach bleiben
+                      {EXAM_ANSWER_TIME / 1000} Sekunden für die Antwort. Fürs Lesen hast du {Math.round(readTime() / 60_000)} Minuten. Ob
+                      deine Antworten richtig sind, siehst du erst am Ende. Bestanden hast du ab {Math.round(EXAM_PASS * 100)} Prozent, also
+                      mit {examNeeded(examTotal)} von {examTotal} Punkten.
                     </p>
                     <p>
-                      Klappt es noch nicht, nennt die Auswertung die Einheiten mit den meisten Fehlern, jeweils mit ihrem Training.
-                      Deine Fehler übst du unter „Üben“ weiter, und den Test kannst du jederzeit mit neuen Aufgaben wiederholen.
+                      Die Teile mit Bildern kommen später dazu. Den Test kannst du jederzeit mit anderen Aufgaben wiederholen.
                     </p>
                   {/if}
                   {#if entry.words.length}

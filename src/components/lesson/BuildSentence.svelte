@@ -10,10 +10,6 @@
   // 200 ms); die übrigen rücken weich nach. Im Antwortfeld lassen sich Bausteine ziehen: an eine andere Stelle
   // (eine Marke zeigt, wo sie landen, lib/lesson/reorder.ts) oder aus dem Feld heraus, dann sind sie wieder in der
   // Auswahl. Ziehen gibt es nur im Antwortfeld: In der Auswahl soll Wischen weiter die Seite bewegen.
-  // Im Abschlusstest (onpick, views/Exam.svelte) gibt es kein „Prüfen“: Jede Änderung meldet die Antwort, wie sie gerade
-  // steht (gewertet wie sonst, aber ohne Rückmeldung); weiter geht es mit dem Knopf der Prüfungsseite. Antippen spielt
-  // dort nichts (sonst wäre die Aussprache eine Hilfe, wo Pinyin fehlt), und geht man zur Aufgabe zurück, stehen die
-  // gewählten Bausteine wieder im Antwortfeld (initial).
   import { onDestroy, onMount, tick } from 'svelte'
   import { flip } from 'svelte/animate'
   import Hanzi from '../Hanzi.svelte'
@@ -24,7 +20,6 @@
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
-  import type { ExamAnswer } from '../../lib/exam'
   import { addressCheck, answerLayout, checkBuild, differingParts, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { dropIndex, moved } from '../../lib/lesson/reorder'
@@ -36,22 +31,16 @@
     ex,
     pinyin,
     onresult,
-    onpick,
-    initial,
   }: {
     ex: Build
     pinyin: PinyinShow
     onresult?: (correct: boolean, also?: AlsoRight) => void
-    /** Abschlusstest: die Antwort nach jeder Änderung (null: nichts gewählt) */
-    onpick?: (pick: ExamAnswer | null) => void
-    /** Abschlusstest: schon gewählte Bausteine der Reihe nach (Stellen in `tiles`) */
-    initial?: readonly number[]
   } = $props()
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
   const tiles = $derived(ex.tiles.map((key, id) => ({ id, key, w: data.words.get(key)! })))
-  let chosen = $state<number[]>(firstTiles())
+  let chosen = $state<number[]>([])
   let checked = $state<boolean | null>(null)
   /** Stellen im Antwortfeld, die bei „auch richtig“ anders stehen als im Kurs */
   let marked = $state<number[]>([])
@@ -64,11 +53,6 @@
   onMount(() => {
     if (ex.prompt === 'audio' && autoplayOn()) playSentence(s)
   })
-
-  /** Abschlusstest: Bausteine, die schon im Antwortfeld standen (gültige Stellen, jede einmal) */
-  function firstTiles(): number[] {
-    return (initial ?? []).filter((id, i, all) => Number.isInteger(id) && id >= 0 && id < ex.tiles.length && all.indexOf(id) === i)
-  }
 
   let line = $state<HTMLElement | null>(null)
   let bank = $state<HTMLElement | null>(null)
@@ -100,9 +84,8 @@
     if (inLine) chosen = chosen.filter((x) => x !== id)
     else {
       chosen = [...chosen, id]
-      if (tapSounds() && !onpick) playKey(tiles[id].key)
+      if (tapSounds()) playKey(tiles[id].key)
     }
-    picked()
     await tick()
     glide(tileEl(inLine ? 'bank' : 'line', id), from)
   }
@@ -172,7 +155,6 @@
     if (pos < 0) return
     haptic('tap')
     chosen = d.at === null ? chosen.filter((x) => x !== d.id) : moved(chosen, pos, d.at)
-    picked()
     await tick()
     glide(tileEl(d.at === null ? 'bank' : 'line', d.id), from)
   }
@@ -184,19 +166,8 @@
     drag = null
   }
 
-  /** Abschlusstest: die Antwort, wie sie gerade steht, mit Satzzeichen wie im Antwortfeld */
-  function picked() {
-    if (!onpick) return
-    if (!chosen.length) return onpick(null)
-    const words = chosen.map((id) => tiles[id].w)
-    const given = answerLayout(s.zh, words.map((w) => w.s))
-      .map((part) => words[part.tile].s + part.marks)
-      .join('')
-    onpick({ correct: checkBuild(s, words, isAddress) !== false, given, choice: [...chosen] })
-  }
-
   function check() {
-    if (!chosen.length || checked !== null || onpick) return
+    if (!chosen.length || checked !== null) return
     const words = chosen.map((id) => tiles[id].w)
     const res = checkBuild(s, words, isAddress)
     checked = res !== false
@@ -212,15 +183,12 @@
   function onkeydown(e: KeyboardEvent) {
     if (checked !== null) return
     if (e.key === 'Enter' && !e.repeat) {
-      // im Abschlusstest geht Enter an die Prüfungsseite (weiter)
-      if (onpick) return
       e.preventDefault()
       check()
     } else if (e.key === 'Backspace' && chosen.length) {
       e.preventDefault()
       chosen = chosen.slice(0, -1)
-      picked()
-    } else {
+      } else {
       const n = Number(e.key)
       const free = tiles.filter((t) => !chosen.includes(t.id))
       if (n >= 1 && n <= free.length) tap(free[n - 1].id)
@@ -283,13 +251,11 @@
   </div>
 </div>
 
-{#if !onpick}
-  <div class="dock bottom">
-    <div class="dock-inner">
-      <button class="btn primary" disabled={!chosen.length || checked !== null} onclick={check}>Prüfen <kbd class="key">↵</kbd></button>
-    </div>
+<div class="dock bottom">
+  <div class="dock-inner">
+    <button class="btn primary" disabled={!chosen.length || checked !== null} onclick={check}>Prüfen <kbd class="key">↵</kbd></button>
   </div>
-{/if}
+</div>
 
 <style>
   .answer-line {

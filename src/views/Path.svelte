@@ -56,7 +56,7 @@
     type PathUnitSteps,
   } from '../lib/content'
   import { course } from '../lib/course.svelte'
-  import { EXAM_MINUTES, examTaskCount } from '../lib/exam'
+  import { EXAM_MINUTES, examTasks } from '../lib/exam'
   import { isIconName, type IconName } from '../lib/icons'
   import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
@@ -564,7 +564,7 @@
         <!-- klar als längere Prüfung erkennbar, nicht als schnelle Lektion (Startseite: views/Exam.svelte) -->
         <p class="exam-facts">
           <Icon name="trophy" size={18} /><span
-            >{@render dotted(['Prüfung', `${examTaskCount((data.readings.get(l.level) ?? []).length > 0)} Aufgaben`, `etwa ${EXAM_MINUTES} Minuten`])}</span
+            >{@render dotted(['Prüfung', `${examTasks().length} Aufgaben`, `etwa ${EXAM_MINUTES} Minuten`])}</span
           >
         </p>
       {/if}

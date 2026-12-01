@@ -19,7 +19,6 @@
   import ClipExample from './views/clips/ClipExample.svelte'
   import ClipsHome from './views/clips/ClipsHome.svelte'
   import Exam from './views/Exam.svelte'
-  import MockExam from './views/MockExam.svelte'
   import GrammarList from './views/GrammarList.svelte'
   import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
@@ -43,7 +42,7 @@
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/speicher', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
   /**
-   * Lektion, Training, Wiederholung, Runde zu einer Grammatikregel, Einstufungstest, Abschlusstest, Probetest, Geschichte,
+   * Lektion, Training, Wiederholung, Runde zu einer Grammatikregel, Einstufungstest, Abschlusstest, Geschichte,
    * Gespräch, Hörübung Töne, eine Etappe unter „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines
    * Zeichen-Knotens im Pfad) und freies Zeichnen, ein Clip mit echten Sprechern: Vollbild ohne Tab-Leiste
    */
@@ -54,7 +53,6 @@
       '/grammatik/ueben',
       '/einstufung',
       '/pruefung',
-      '/probetest',
       '/toene-ueben',
       '/pinyin/etappe',
       '/geschichte',
@@ -129,8 +127,6 @@
         <Story />
       {:else if route.path === '/pruefung'}
         <Exam />
-      {:else if route.path === '/probetest'}
-        <MockExam />
       {:else if route.path === '/clips/beispiel'}
         <ClipExample />
       {:else if zeichenArea}

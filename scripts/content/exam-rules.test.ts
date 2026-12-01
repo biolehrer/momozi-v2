@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Word } from '../../src/lib/types'
-import { checkMockExam, type MockContext } from './mock-rules'
+import { checkExamFile, type ExamRulesContext } from './exam-rules'
 
 const TODAY = '2026-12-01'
 const R = { by: 'Claude', date: TODAY }
@@ -62,23 +62,23 @@ function valid() {
   }
 }
 
-const ctx: MockContext = {
+const ctx: ExamRulesContext = {
   checkLine: (o, fields) => Object.keys(o).filter((k) => !fields.includes(k)).map((k) => `Feld ${k}`),
   words,
   allowed: (k) => k !== '没|mei2',
   takenBy: (id) => (id === 'h1-l01-s01' ? 'content/hsk1/sentences.json' : undefined),
   today: TODAY,
 }
-const check = (d: unknown) => checkMockExam(d, 1, ctx)
-/** gültigen Probetest ändern und prüfen */
+const check = (d: unknown) => checkExamFile(d, 1, ctx)
+/** gültigen Abschlusstest ändern und prüfen */
 const changed = (edit: (d: ReturnType<typeof valid>) => void) => {
   const d = valid()
   edit(d)
   return check(d).problems
 }
 
-describe('Probetest: Prüfregeln', () => {
-  it('ein gültiger Probetest besteht, mit allen Zeilen-IDs', () => {
+describe('Abschlusstest: Prüfregeln', () => {
+  it('ein gültiger Abschlusstest besteht, mit allen Zeilen-IDs und Wörtern', () => {
     const r = check(valid())
     expect(r.problems).toEqual([])
     expect(r.notes).toEqual([])
@@ -86,11 +86,12 @@ describe('Probetest: Prüfregeln', () => {
     expect(r.lineIds).toContain('h1-pt-hf1-3q')
     expect(r.lineIds).toContain('h1-pt-la1-f')
     expect(new Set(r.lineIds).size).toBe(r.lineIds.length)
+    expect([...r.words].sort()).toEqual(['好|hao3', '我|wo3', ...GAP].sort())
   })
 
   it('Aufbau: Stufe, alle Formen, fünf Aufgaben, Prüfvermerk', () => {
     expect(check([]).problems).toHaveLength(1)
-    expect(checkMockExam(valid(), 2, ctx).problems.some((p) => p.includes('level 1 passt nicht'))).toBe(true)
+    expect(checkExamFile(valid(), 2, ctx).problems.some((p) => p.includes('level 1 passt nicht'))).toBe(true)
     expect(changed((d) => (d.readGap = []))).toEqual(['readGap: mindestens ein Satz (Beispiel und 5 Aufgaben)'])
     expect(changed((d) => d.readText[0].items.pop())).toContain('readText h1-pt-lt1: genau 5 Aufgaben (items), nicht 4')
     const d = valid()
@@ -105,9 +106,9 @@ describe('Probetest: Prüfregeln', () => {
     expect(changed((d) => (d.hearReply[0].items[0].ask.id = 'h1-l01-s01')).some((p) => p.includes('schon vergeben (content/hsk1/sentences.json)'))).toBe(true)
   })
 
-  it('Wortschatz: nur bis zur Stufe (dazu Namen, Orte, Sprachen)', () => {
+  it('Wortschatz: nur erlaubte Wörter (bis zum Test gelernt, dazu Namen, Orte, Sprachen)', () => {
     const p = changed((d) => (d.readText[0].items[0].ask.words = ['没|mei2']))
-    expect(p).toEqual(['readText h1-pt-lt1 items[0] ask h1-pt-lt1-1q: Wort „没|mei2“ gehört nicht zum Wortschatz bis HSK 1 (erlaubt sind dazu nur Namen, Orte und Sprachen)'])
+    expect(p).toEqual(['readText h1-pt-lt1 items[0] ask h1-pt-lt1-1q: Wort „没|mei2“ ist bis zum Abschlusstest nicht gelernt (erlaubt sind dazu nur Namen, Orte und Sprachen)'])
   })
 
   it('Hören: Stimme je Zeile, in Teil 4 „问：“ und eine andere Stimme für die Frage', () => {
@@ -138,7 +139,7 @@ describe('Probetest: Prüfregeln', () => {
     )
     expect(changed((d) => (d.readGap[0].items[0].line.words = ['本|ben3', '本|ben3'])).some((p) => p.includes('mehrmals im Satz'))).toBe(true)
     expect(changed((d) => (d.readGap[0].items[0].gap = 2)).some((p) => p.includes('gap muss'))).toBe(true)
-    expect(changed((d) => (d.readGap[0].options[5] = '没|mei2')).some((p) => p.includes('Wort „没|mei2“ gehört nicht'))).toBe(true)
+    expect(changed((d) => (d.readGap[0].options[5] = '没|mei2')).some((p) => p.includes('Wort „没|mei2“ ist bis zum Abschlusstest nicht gelernt'))).toBe(true)
     expect(changed((d) => (d.readGap[0].options[5] = '猫|mao1')).some((p) => p.includes('in keiner Wortliste'))).toBe(true)
   })
 

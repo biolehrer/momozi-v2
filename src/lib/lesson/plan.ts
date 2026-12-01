@@ -945,41 +945,6 @@ export function planPlacement(groups: readonly ReviewSet[], ctx: PlanContext): E
   })
 }
 
-/** Für den Abschlusstest ausgewählt (lib/exam.ts, setup.ts planForExam): je Aufgabenart Wörter, Sätze oder Lücken */
-export interface ExamSelection {
-  hearWord: readonly string[]
-  hearSentence: readonly string[]
-  readSentence: readonly string[]
-  gap: readonly Drill[]
-  buildDe: readonly string[]
-  buildAudio: readonly string[]
-}
-
-/**
- * Abschlusstest (lib/exam.ts): die Übung zu jedem ausgewählten Wort, Satz und jeder Lücke, je Aufgabenart in derselben
- * Reihenfolge wie die Auswahl (fehlt etwas im Kurs, steht dort null). Wort nach dem Gehörten erkennen, Satz nach dem
- * Gehörten und gelesen verstehen, Lücke mit den festen Ablenkern der drills, Satz nach der deutschen Vorgabe und nach dem
- * Gehörten bauen (Wörter ganz, wie in der Einführung).
- */
-export function planExam(sel: ExamSelection, ctx: PlanContext): { [K in keyof ExamSelection]: (Exercise | null)[] } {
-  const each = (ids: readonly string[], make: (s: Sentence) => Exercise) =>
-    ids.map((id) => {
-      const s = ctx.sentence(id)
-      return s ? make(s) : null
-    })
-  return {
-    hearWord: sel.hearWord.map((k) => (ctx.word(k) ? wordChoice(k, 'audio-zh', ctx) : null)),
-    hearSentence: each(sel.hearSentence, (s) => translate(s, 'audio', ctx)),
-    readSentence: each(sel.readSentence, (s) => translate(s, 'zh', ctx)),
-    gap: sel.gap.map((d) => {
-      const right = ctx.sentence(d.s)?.words[d.gap]
-      return right ? { kind: 'gap', id: d.s, gap: d.gap, options: shuffle([right, ...d.wrong.filter((k) => ctx.word(k))], ctx.rng) } : null
-    }),
-    buildDe: each(sel.buildDe, (s) => build(s, 'de', ctx)),
-    buildAudio: each(sel.buildAudio, (s) => build(s, 'audio', ctx)),
-  }
-}
-
 /**
  * Übungen ohne neue Inhalte: Wiederholungs- und Testlektionen ohne Teile, freie Wiederholung im Pfad. `extra` sind
  * zusätzlich ausgewählte Elemente (Lernkartei); `size` begrenzt die Zahl der Übungen.

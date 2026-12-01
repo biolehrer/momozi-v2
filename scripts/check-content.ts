@@ -105,16 +105,15 @@ const EXTRA = 'content/extra-words.json'
 const EXTRA_EXCEPTIONS = 'scripts/content/extra-exceptions.json'
 
 // Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts), mit Geschichten, Gesprächen,
-// Podcasts, den Lesetexten des Abschlusstests und dem Probetest im Prüfungsformat (scripts/content/mock-rules.ts)
+// Podcasts und den Aufgaben des Abschlusstests im HSK-Format (scripts/content/exam-rules.ts)
 section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
   const levels = new Map<number, LevelFiles>()
   for (const f of files) {
-    const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar|stories|conversations|podcasts|exam|mock-exam)\.json$/)
+    const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar|stories|conversations|podcasts|exam)\.json$/)
     if (!m) continue
     const level = Number(m[1])
     const entry = levels.get(level) ?? { level }
-    const key = m[2] === 'mock-exam' ? 'mockExam' : m[2]
-    entry[key as 'lessons' | 'sentences' | 'grammar' | 'stories' | 'conversations' | 'podcasts' | 'exam' | 'mockExam'] = { file: f, data: readJson(f) }
+    entry[m[2] as 'lessons' | 'sentences' | 'grammar' | 'stories' | 'conversations' | 'podcasts' | 'exam'] = { file: f, data: readJson(f) }
     levels.set(level, entry)
   }
   const extra = files.includes(EXTRA) ? { file: EXTRA, data: readJson(EXTRA) } : undefined
@@ -249,7 +248,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|mock-exam|word-parts)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,
