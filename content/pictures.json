@@ -1,0 +1,375 @@
+{
+  "pictures": [
+    {
+      "id": "aepfel-3",
+      "show": [
+        "red-apple",
+        "red-apple",
+        "red-apple"
+      ],
+      "de": "drei Äpfel"
+    },
+    {
+      "id": "arzt",
+      "show": [
+        "health-worker"
+      ],
+      "de": "Ärztin oder Arzt"
+    },
+    {
+      "id": "auto",
+      "show": [
+        "automobile"
+      ],
+      "de": "ein Auto"
+    },
+    {
+      "id": "buch-1",
+      "show": [
+        "blue-book"
+      ],
+      "de": "ein Buch"
+    },
+    {
+      "id": "buch-offen",
+      "show": [
+        "open-book"
+      ],
+      "de": "ein aufgeschlagenes Buch"
+    },
+    {
+      "id": "buecher-2",
+      "show": [
+        "blue-book",
+        "green-book"
+      ],
+      "de": "zwei Bücher"
+    },
+    {
+      "id": "buecher-3",
+      "show": [
+        "blue-book",
+        "green-book",
+        "orange-book"
+      ],
+      "de": "drei Bücher"
+    },
+    {
+      "id": "buecherstapel",
+      "show": [
+        "books"
+      ],
+      "de": "ein Stapel Bücher"
+    },
+    {
+      "id": "einkaufen",
+      "show": [
+        "shopping-cart"
+      ],
+      "de": "ein Einkaufswagen"
+    },
+    {
+      "id": "essen",
+      "show": [
+        "fork-and-knife-with-plate"
+      ],
+      "de": "Teller mit Messer und Gabel"
+    },
+    {
+      "id": "familie",
+      "show": [
+        "family-man-woman-girl-boy"
+      ],
+      "de": "eine Familie mit zwei Kindern"
+    },
+    {
+      "id": "fernseher",
+      "show": [
+        "television"
+      ],
+      "de": "ein Fernseher"
+    },
+    {
+      "id": "film",
+      "show": [
+        "clapper-board",
+        "popcorn"
+      ],
+      "de": "Filmklappe und Popcorn"
+    },
+    {
+      "id": "flugzeug",
+      "show": [
+        "airplane"
+      ],
+      "de": "ein Flugzeug"
+    },
+    {
+      "id": "haende",
+      "show": [
+        "handshake"
+      ],
+      "de": "zwei Hände beim Händeschütteln"
+    },
+    {
+      "id": "handy",
+      "show": [
+        "mobile-phone"
+      ],
+      "de": "ein Handy"
+    },
+    {
+      "id": "heiss",
+      "show": [
+        "hot-face"
+      ],
+      "de": "jemand schwitzt"
+    },
+    {
+      "id": "hund",
+      "show": [
+        "dog"
+      ],
+      "de": "ein Hund"
+    },
+    {
+      "id": "hunde-2",
+      "show": [
+        "dog",
+        "dog"
+      ],
+      "de": "zwei Hunde"
+    },
+    {
+      "id": "jiaozi",
+      "show": [
+        "dumpling"
+      ],
+      "de": "Jiaozi"
+    },
+    {
+      "id": "kalt",
+      "show": [
+        "cold-face"
+      ],
+      "de": "jemand friert"
+    },
+    {
+      "id": "katze",
+      "show": [
+        "cat"
+      ],
+      "de": "eine Katze"
+    },
+    {
+      "id": "katzen-2",
+      "show": [
+        "cat",
+        "cat"
+      ],
+      "de": "zwei Katzen"
+    },
+    {
+      "id": "kleid",
+      "show": [
+        "dress"
+      ],
+      "de": "ein Kleid"
+    },
+    {
+      "id": "koch",
+      "show": [
+        "cook"
+      ],
+      "de": "Köchin oder Koch"
+    },
+    {
+      "id": "kochen",
+      "show": [
+        "cooking"
+      ],
+      "de": "Pfanne mit Spiegelei"
+    },
+    {
+      "id": "krank",
+      "show": [
+        "face-with-thermometer"
+      ],
+      "de": "jemand mit Fieberthermometer"
+    },
+    {
+      "id": "krankenhaus",
+      "show": [
+        "hospital"
+      ],
+      "de": "ein Krankenhaus"
+    },
+    {
+      "id": "laden",
+      "show": [
+        "convenience-store"
+      ],
+      "de": "ein Laden"
+    },
+    {
+      "id": "laptop",
+      "show": [
+        "laptop"
+      ],
+      "de": "ein Laptop"
+    },
+    {
+      "id": "lehrer",
+      "show": [
+        "teacher"
+      ],
+      "de": "Lehrerin oder Lehrer"
+    },
+    {
+      "id": "milch",
+      "show": [
+        "glass-of-milk"
+      ],
+      "de": "ein Glas Milch"
+    },
+    {
+      "id": "nudeln",
+      "show": [
+        "steaming-bowl"
+      ],
+      "de": "eine Schale Nudeln"
+    },
+    {
+      "id": "obst",
+      "show": [
+        "red-apple",
+        "banana",
+        "grapes"
+      ],
+      "de": "Obst"
+    },
+    {
+      "id": "regen",
+      "show": [
+        "cloud-with-rain"
+      ],
+      "de": "Regen"
+    },
+    {
+      "id": "reis",
+      "show": [
+        "cooked-rice"
+      ],
+      "de": "eine Schale Reis"
+    },
+    {
+      "id": "schlafen",
+      "show": [
+        "person-in-bed"
+      ],
+      "de": "jemand schläft im Bett"
+    },
+    {
+      "id": "schnee",
+      "show": [
+        "cloud-with-snow"
+      ],
+      "de": "Schnee"
+    },
+    {
+      "id": "schreiben",
+      "show": [
+        "writing-hand"
+      ],
+      "de": "eine schreibende Hand"
+    },
+    {
+      "id": "schule",
+      "show": [
+        "school"
+      ],
+      "de": "eine Schule"
+    },
+    {
+      "id": "singen",
+      "show": [
+        "microphone"
+      ],
+      "de": "ein Mikrofon"
+    },
+    {
+      "id": "sonne",
+      "show": [
+        "sun"
+      ],
+      "de": "Sonne"
+    },
+    {
+      "id": "taxi",
+      "show": [
+        "taxi"
+      ],
+      "de": "ein Taxi"
+    },
+    {
+      "id": "tee",
+      "show": [
+        "teacup-without-handle"
+      ],
+      "de": "eine Tasse Tee"
+    },
+    {
+      "id": "telefon",
+      "show": [
+        "telephone"
+      ],
+      "de": "ein Telefon"
+    },
+    {
+      "id": "uhr-3",
+      "show": [
+        "three-oclock"
+      ],
+      "de": "eine Uhr: drei Uhr"
+    },
+    {
+      "id": "uhr-5",
+      "show": [
+        "five-oclock"
+      ],
+      "de": "eine Uhr: fünf Uhr"
+    },
+    {
+      "id": "uhr-7",
+      "show": [
+        "seven-oclock"
+      ],
+      "de": "eine Uhr: sieben Uhr"
+    },
+    {
+      "id": "uhr-8",
+      "show": [
+        "eight-oclock"
+      ],
+      "de": "eine Uhr: acht Uhr"
+    },
+    {
+      "id": "wecker",
+      "show": [
+        "alarm-clock"
+      ],
+      "de": "ein Wecker"
+    },
+    {
+      "id": "zug",
+      "show": [
+        "high-speed-train"
+      ],
+      "de": "ein Zug"
+    }
+  ],
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-01"
+  }
+}

@@ -227,6 +227,7 @@ function inputOf(c: Course, today = TODAY, extraExceptions?: unknown, partRules 
     hsk,
     readings,
     today,
+    pictures: new Set(EXAM_PICTURES),
     // Der Mini-Kurs ist für die Grenzen der Übungsteile zu klein; sie testet part-rules.test.ts
     skipPartRules: !partRules,
   }
@@ -1093,6 +1094,8 @@ const examAsk = (id: string, key: string) => {
   const [s, n] = key.split('|')
   return { id, zh: `问：${s}？`, words: ['问|wen4', key], spoken: `wen4 : ${n} ?`, de: 'Frage: wer?', voice: 'm' }
 }
+/** Bild-IDs, die content/pictures.json (geprüft) hat */
+const EXAM_PICTURES = ['a', 'b', 'c', 'd', 'e', 'f']
 /** sechs Wörter, die bis zum Abschlusstest gelernt sind */
 const EXAM_WORDS = ['我|wo3', '是|shi4', '不|bu4', '很|hen3', '老师|lao3 shi1', '学生|xue2 sheng1']
 function withExam(c = course()): Course {

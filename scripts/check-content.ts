@@ -13,6 +13,7 @@ import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
 import { checkWordParts } from './content/parts-rules.ts'
+import { checkPictures, picturesIn } from './content/picture-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkPlans, courseIndex, type CourseFiles } from './content/plan-rules.ts'
 import { checkGrammarPractice } from './content/practice-rules.ts'
@@ -107,6 +108,19 @@ const EXTRA = 'content/extra-words.json'
 /** Ausnahmen von der Grenze für Zusatzwörter je Lektion (nur mit Freigabe des Nutzers) */
 const EXTRA_EXCEPTIONS = 'scripts/content/extra-exceptions.json'
 
+// Bilder für die Bildteile des Abschlusstests (Regeln: scripts/content/picture-rules.ts): content/pictures.json und die
+// Bildzeichen in public/pictures; die geprüften Bild-IDs gehen an die Prüfung der Abschlusstests
+const PICTURES = 'content/pictures.json'
+let pictureIds = new Set<string>()
+section('Bilder für den Abschlusstest', () => {
+  if (!files.includes(PICTURES)) return { summary: 'keine', problems: [] }
+  const used = new Set(files.filter((f) => /^content\/hsk\d+\/exam\.json$/.test(f)).flatMap((f) => [...picturesIn(readJson(f))]))
+  const pictureFiles = listFiles('public/pictures').map((f) => f.slice('public/pictures/'.length))
+  const r = checkPictures(readJson(PICTURES), { files: pictureFiles, used, today })
+  pictureIds = r.ids
+  return { summary: `${r.count} Bilder aus ${pictureFiles.length - 1} Bildzeichen`, problems: r.problems, notes: r.notes }
+})
+
 // Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts), mit Geschichten, Gesprächen,
 // Podcasts und den Aufgaben des Abschlusstests im HSK-Format (scripts/content/exam-rules.ts)
 section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
@@ -124,7 +138,7 @@ section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
     ? { file: EXTRA_EXCEPTIONS, data: readJson(EXTRA_EXCEPTIONS) }
     : undefined
   if (!levels.size && !extra) return { summary: 'noch keine Lerninhalte', problems: [] }
-  return checkCourse({ levels: [...levels.values()], extra, extraExceptions, hsk, readings, exceptions, today })
+  return checkCourse({ levels: [...levels.values()], extra, extraExceptions, hsk, readings, exceptions, today, pictures: pictureIds })
 })
 
 // Wortstellung beim Satzbau (Regeln: scripts/content/order-rules.ts): Wo Zeitangabe und Subjekt die Plätze tauschen
@@ -291,6 +305,7 @@ section('Abdeckung', () => ({
     /^content\/pinyin\.json$/,
     /^content\/aussprache\.json$/,
     /^content\/momo\.json$/,
+    /^content\/pictures\.json$/,
     /^public\/data\/speech\/silben\.json$/,
   ]),
 }))

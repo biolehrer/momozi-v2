@@ -87,6 +87,8 @@ export interface CourseInput {
   exceptions?: ReadonlySet<string>
   /** heutiges Datum JJJJ-MM-TT (für Prüfvermerke) */
   today: string
+  /** Bild-IDs aus content/pictures.json mit gültigem Prüfvermerk (für die Bildteile des Abschlusstests) */
+  pictures?: ReadonlySet<string>
   /**
    * Grenzen der Übungsteile (part-rules.ts) nicht prüfen. Nur für die Mini-Kurse in course-rules.test.ts, die für diese
    * Grenzen zu klein sind; die Grenzen selbst testet part-rules.test.ts. Die Inhaltsprüfung prüft sie immer.
@@ -1078,6 +1080,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       words,
       allowed: (k) => knownNow(k) || (levelOf.get(k) === 'extra' && EXAM_EXTRA_KINDS.includes(kindOf.get(k)!)),
       takenBy: (id) => (sentences.has(id) ? sentences.get(id)!.file : lineFile.get(id)),
+      pictures: input.pictures ?? new Set(),
       today,
     })
     c.add(file, report.problems)

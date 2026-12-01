@@ -20,6 +20,7 @@
   import QuickMenu from '../components/QuickMenu.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import CountUp from '../components/CountUp.svelte'
+  import ExamPicture from '../components/ExamPicture.svelte'
   import { audio, canPlaySentence, playSentence, preloadSentence, stopAudio } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import type { HeardLine, ExamFile, TextLine } from '../lib/content'
@@ -44,6 +45,7 @@
     examNeeded,
     examResult,
     examTasks,
+    isPicture,
     newExamState,
     partOf,
     pickSets,
@@ -132,12 +134,15 @@
   const usable = $derived.by((): ExamFile => {
     void audio.stamp
     if (!audio.ready) return EMPTY
+    // Bildteile nur mit allen ihren Bildern (content/pictures.json mit Prüfvermerk)
+    const seen = (ids: readonly string[]) => ids.every((id) => data.pictures.has(id))
     return {
       ...file,
       hearWord: file.hearWord.filter((s) => playable('hearWord', s.id)),
       hearReply: file.hearReply.filter((s) => playable('hearReply', s.id)),
       hearMatch: file.hearMatch.filter((s) => playable('hearMatch', s.id)),
       hearQuestion: file.hearQuestion.filter((s) => playable('hearQuestion', s.id)),
+      readPicture: file.readPicture.filter((s) => seen(s.pictures)),
     }
   })
   const audioOk = $derived(examReady(usable))
@@ -551,6 +556,8 @@
       {#if pinyin}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
       <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
     {/if}
+  {:else if isPicture(c)}
+    <span class="opt-pic"><ExamPicture id={c.picture} /></span>
   {:else}
     <span class="opt-line"><SentenceText s={c} {pinyin} size="sm" tappable={false} /></span>
   {/if}

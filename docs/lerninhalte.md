@@ -217,6 +217,8 @@ Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, v
 
 Wortschatz: nur Wörter, die bis zum Abschlusstest gelernt sind, dazu wie in der Prüfung Namen, Orte und Sprachen aus dem Zusatzwortschatz. Grammatik nur aus der Stufe.
 
+Bilder (`content/pictures.json`, Typ `PictureFile`, Regeln `scripts/content/picture-rules.ts`): `{ "pictures": [{ "id": "aepfel-3", "show": ["red-apple", "red-apple", "red-apple"], "de": "drei Äpfel" }, …], "reviewed": … }`. Ein Bild sind ein bis drei Bildzeichen aus Noto Emoji nebeneinander (© Google, Apache 2.0); `de` beschreibt, was zu sehen ist (Auswertung, Bildschirmleser), ohne Chinesisch. Die Dateien liegen unter `public/pictures/<name>.svg`; `npm run import-pictures` holt genau die genannten aus dem Paket `@iconify-json/noto` und räumt nicht mehr genannte weg. Ohne Prüfvermerk erscheint kein Bild, und ein Satz mit Bildern lässt sich nur starten, wenn alle seine Bilder da sind.
+
 ## sentences.json
 
 ```json
