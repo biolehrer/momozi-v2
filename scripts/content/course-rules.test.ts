@@ -119,8 +119,11 @@ interface Course {
 type ExamLine = Record<string, unknown> & { id: string }
 interface ExamFixture {
   level: number
+  hearPicture: Record<string, unknown>[]
   hearReply: Record<string, unknown>[]
+  hearMatch: Record<string, unknown>[]
   hearQuestion: Record<string, unknown>[]
+  readPicture: (Record<string, unknown> & { pictures?: string[] })[]
   readReply: { items: { line: ExamLine }[] }[]
   readGap: { items: unknown[] }[]
   readText: { items: { ask: ExamLine }[] }[]
@@ -224,6 +227,7 @@ function inputOf(c: Course, today = TODAY, extraExceptions?: unknown, partRules 
     hsk,
     readings,
     today,
+    pictures: new Set(EXAM_PICTURES),
     // Der Mini-Kurs ist für die Grenzen der Übungsteile zu klein; sie testet part-rules.test.ts
     skipPartRules: !partRules,
   }
@@ -1090,6 +1094,8 @@ const examAsk = (id: string, key: string) => {
   const [s, n] = key.split('|')
   return { id, zh: `问：${s}？`, words: ['问|wen4', key], spoken: `wen4 : ${n} ?`, de: 'Frage: wer?', voice: 'm' }
 }
+/** Bild-IDs, die content/pictures.json (geprüft) hat */
+const EXAM_PICTURES = ['a', 'b', 'c', 'd', 'e', 'f']
 /** sechs Wörter, die bis zum Abschlusstest gelernt sind */
 const EXAM_WORDS = ['我|wo3', '是|shi4', '不|bu4', '很|hen3', '老师|lao3 shi1', '学生|xue2 sheng1']
 function withExam(c = course()): Course {
@@ -1114,6 +1120,19 @@ function withExam(c = course()): Course {
   const set = <T>(id: string, list: T[], more = {}) => ({ id, ...more, example: list[0], items: list.slice(1), reviewed: R })
   c.exam = {
     level: 1,
+    hearPicture: [
+      set('h1-pt-hb1', items((i) => ({ ask: examLine(`h1-pt-hb1-${i}`, EXAM_WORDS[i], 'f'), pictures: ['a', 'b', 'c'], answer: i % 3 }))),
+    ],
+    hearMatch: [
+      set(
+        'h1-pt-hd1',
+        items((i) => ({ lines: [examLine(`h1-pt-hd1-${i}-1`, EXAM_WORDS[i], 'f'), examLine(`h1-pt-hd1-${i}-2`, EXAM_WORDS[5 - i], 'm')], answer: i })),
+        { pictures: [...EXAM_PICTURES] },
+      ),
+    ],
+    readPicture: [
+      set('h1-pt-lb1', items((i) => ({ line: examLine(`h1-pt-lb1-${i}`, EXAM_WORDS[i]), answer: 5 - i })), { pictures: [...EXAM_PICTURES] }),
+    ],
     hearReply: [set('h1-pt-ha1', items((i) => ({ ask: examLine(`h1-pt-ha1-${i}`, EXAM_WORDS[i], 'f'), options: three(`h1-pt-ha1-${i}`), answer: i % 3 })))],
     hearQuestion: [
       set(
@@ -1143,7 +1162,7 @@ describe('Abschlusstest', () => {
   it('ein korrekter Kurs mit Abschlusstest besteht', () => {
     const r = run(withExam())
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('4 Lektionen in 1 Einheiten, 5 Sätze, 1 Grammatikpunkte, 6 Zusatzwörter, 5 Aufgabensätze für den Abschlusstest')
+    expect(r.summary).toBe('4 Lektionen in 1 Einheiten, 5 Sätze, 1 Grammatikpunkte, 6 Zusatzwörter, 8 Aufgabensätze für den Abschlusstest')
     expect(r.notes.join(' ')).not.toContain('Abschlusstest ohne Aufgaben')
   })
 
@@ -1167,6 +1186,13 @@ describe('Abschlusstest', () => {
     expect(run(c).notes).toContain(
       'content/hsk1/exam.json: HSK 1 hat keinen Abschlusstest (Lektion mit kind „test“), die Aufgaben erscheinen nirgends',
     )
+  })
+
+  it('Bildteile: nur Bilder aus content/pictures.json mit Prüfvermerk', () => {
+    const c = withExam()
+    c.exam!.readPicture[0].pictures![5] = 'g'
+    expectProblem(c, 'content/hsk1/exam.json: readPicture h1-pt-lb1: Bild „g“ steht nicht (geprüft) in content/pictures.json')
+    expect(checkCourse({ ...inputOf(withExam()), pictures: undefined }).problems.join('\n')).toContain('Bild „a“ steht nicht (geprüft)')
   })
 
   it('Aufgaben: Form wie in exam-rules.ts, Zeilen-IDs eindeutig neben Sätzen', () => {

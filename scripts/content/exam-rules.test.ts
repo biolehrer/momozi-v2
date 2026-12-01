@@ -14,9 +14,19 @@ const three = (id: string) => ['a', 'b', 'c'].map((c) => line(`${id}${c}`))
 const five = <T>(make: (n: number) => T) => Array.from({ length: 5 }, (_, i) => make(i + 1))
 const GAP = ['本|ben3', '喝|he1', '叫|jiao4', '呢|ne5', '太|tai4', '在|zai4']
 
+const PICS = ['a', 'b', 'c', 'd', 'e', 'f']
+
 function valid() {
   return {
     level: 1,
+    hearPicture: [
+      {
+        id: 'h1-pt-hb1',
+        example: { ask: heard('h1-pt-hb1-0'), pictures: ['a', 'b', 'c'], answer: 2 },
+        items: five((i) => ({ ask: heard(`h1-pt-hb1-${i}`), pictures: ['d', 'e', 'f'], answer: i % 3 })),
+        reviewed: R,
+      },
+    ],
     hearReply: [
       {
         id: 'h1-pt-ha1',
@@ -25,11 +35,29 @@ function valid() {
         reviewed: R,
       },
     ],
+    hearMatch: [
+      {
+        id: 'h1-pt-hd1',
+        pictures: [...PICS],
+        example: { lines: [heard('h1-pt-hd1-0-1'), heard('h1-pt-hd1-0-2', 'm')], answer: 0 },
+        items: five((i) => ({ lines: [heard(`h1-pt-hd1-${i}-1`, 'm'), heard(`h1-pt-hd1-${i}-2`)], answer: i })),
+        reviewed: R,
+      },
+    ],
     hearQuestion: [
       {
         id: 'h1-pt-hf1',
         example: { say: heard('h1-pt-hf1-0'), ask: heard('h1-pt-hf1-0q', 'm', '问：好吗？'), options: three('h1-pt-hf1-0'), answer: 2 },
         items: five((i) => ({ say: heard(`h1-pt-hf1-${i}`), ask: heard(`h1-pt-hf1-${i}q`, 'm', '问：好吗？'), options: three(`h1-pt-hf1-${i}`), answer: 0 })),
+        reviewed: R,
+      },
+    ],
+    readPicture: [
+      {
+        id: 'h1-pt-lb1',
+        pictures: [...PICS],
+        example: { line: line('h1-pt-lb1-0'), answer: 3 },
+        items: [0, 1, 2, 4, 5].map((answer, i) => ({ line: line(`h1-pt-lb1-${i + 1}`), answer })),
         reviewed: R,
       },
     ],
@@ -67,6 +95,7 @@ const ctx: ExamRulesContext = {
   words,
   allowed: (k) => k !== '没|mei2',
   takenBy: (id) => (id === 'h1-l01-s01' ? 'content/hsk1/sentences.json' : undefined),
+  pictures: new Set([...PICS, 'g']),
   today: TODAY,
 }
 const check = (d: unknown) => checkExamFile(d, 1, ctx)
@@ -82,7 +111,9 @@ describe('Abschlusstest: Prüfregeln', () => {
     const r = check(valid())
     expect(r.problems).toEqual([])
     expect(r.notes).toEqual([])
-    expect(r.sets).toBe(5)
+    expect(r.sets).toBe(8)
+    expect([...r.pictures].sort()).toEqual(PICS)
+    expect(r.lineIds).toContain('h1-pt-hd1-5-2')
     expect(r.lineIds).toContain('h1-pt-hf1-3q')
     expect(r.lineIds).toContain('h1-pt-la1-f')
     expect(new Set(r.lineIds).size).toBe(r.lineIds.length)
@@ -93,6 +124,7 @@ describe('Abschlusstest: Prüfregeln', () => {
     expect(check([]).problems).toHaveLength(1)
     expect(checkExamFile(valid(), 2, ctx).problems.some((p) => p.includes('level 1 passt nicht'))).toBe(true)
     expect(changed((d) => (d.readGap = []))).toEqual(['readGap: mindestens ein Satz (Beispiel und 5 Aufgaben)'])
+    expect(changed((d) => delete (d as Partial<typeof d>).hearMatch)).toEqual(['hearMatch: mindestens ein Satz (Beispiel und 5 Aufgaben)'])
     expect(changed((d) => d.readText[0].items.pop())).toContain('readText h1-pt-lt1: genau 5 Aufgaben (items), nicht 4')
     const d = valid()
     delete (d.hearReply[0] as { reviewed?: unknown }).reviewed
@@ -122,6 +154,33 @@ describe('Abschlusstest: Prüfregeln', () => {
     expect(changed((d) => d.hearReply[0].items[0].options.pop()).some((p) => p.includes('genau 3 Antworten'))).toBe(true)
     expect(changed((d) => (d.readText[0].items[0].options[1].zh = d.readText[0].items[0].options[0].zh)).some((p) => p.includes('zwei Antworten lauten gleich'))).toBe(true)
     expect(changed((d) => (d.hearQuestion[0].items[0].answer = 3)).some((p) => p.includes('answer muss'))).toBe(true)
+  })
+
+  it('Hören 1: drei verschiedene, bekannte Bilder je Aufgabe und eine gültige Lösung', () => {
+    expect(changed((d) => d.hearPicture[0].items[0].pictures.pop())).toContain('hearPicture h1-pt-hb1 items[0]: genau 3 Bilder (pictures) als Bild-IDs')
+    expect(changed((d) => (d.hearPicture[0].items[0].pictures[1] = 'd'))).toContain('hearPicture h1-pt-hb1 items[0]: ein Bild steht zweimal in pictures')
+    expect(changed((d) => (d.hearPicture[0].example.pictures[0] = 'x'))).toContain(
+      'hearPicture h1-pt-hb1 example: Bild „x“ steht nicht (geprüft) in content/pictures.json',
+    )
+    expect(changed((d) => (d.hearPicture[0].items[4].answer = 3)).some((p) => p.includes('answer muss die Stelle des richtigen Bilds'))).toBe(true)
+    expect(changed((d) => delete (d.hearPicture[0].items[0].ask as { voice?: string }).voice).some((p) => p.includes('voice fehlt'))).toBe(true)
+  })
+
+  it('Hören 3: Gespräche aus zwei Zeilen in zwei Stimmen, jedes der sechs Bilder passt einmal', () => {
+    expect(changed((d) => d.hearMatch[0].items[1].lines.pop())).toContain('hearMatch h1-pt-hd1 items[1]: ein Gespräch hat 2 Zeilen (lines), nicht 1')
+    expect(changed((d) => (d.hearMatch[0].items[1].lines[1].voice = 'm'))).toContain(
+      'hearMatch h1-pt-hd1 items[1]: Die zwei Zeilen eines Gesprächs sprechen verschiedene Stimmen',
+    )
+    expect(changed((d) => (d.hearMatch[0].items[0].answer = 0)).some((p) => p.includes('passt zu genau einer Aufgabe'))).toBe(true)
+    expect(changed((d) => (d.hearMatch[0].items[0].answer = 6)).some((p) => p.includes('(0 bis 5)'))).toBe(true)
+    expect(changed((d) => (d.hearMatch[0].pictures = ['a', 'b', 'c', 'd', 'e', 'g']))).toEqual([])
+    expect(changed((d) => d.hearMatch[0].pictures.pop())).toContain('hearMatch h1-pt-hd1: genau 6 Bilder (pictures) als Bild-IDs')
+  })
+
+  it('Lesen 1: Satz ohne Stimme, jedes der sechs Bilder passt einmal', () => {
+    expect(changed((d) => (d.readPicture[0].items[2].answer = 3)).some((p) => p.includes('passt zu genau einer Aufgabe'))).toBe(true)
+    expect(changed((d) => ((d.readPicture[0].example.line as Record<string, unknown>).voice = 'f')).some((p) => p.includes('Feld voice'))).toBe(true)
+    expect(changed((d) => (d.readPicture[0].pictures[5] = 'a')).some((p) => p.includes('zweimal in pictures'))).toBe(true)
   })
 
   it('Lesen Teil 2: jede der sechs Antworten passt zu genau einer Aufgabe', () => {

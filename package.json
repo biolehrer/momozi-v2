@@ -14,7 +14,8 @@
     "check:content": "node scripts/check-content.ts",
     "check:privacy": "node scripts/check-privacy.ts",
     "verify": "npm run check && npm test && npm run check:content && npm run check:privacy && npm run build",
-    "import-words": "node scripts/import-momozi.mjs"
+    "import-words": "node scripts/import-momozi.mjs",
+    "import-pictures": "node scripts/import-pictures.ts"
   },
   "dependencies": {
     "hanzi-writer": "^3.7.3",
@@ -23,6 +24,7 @@
     "ts-fsrs": "^6.0.0"
   },
   "devDependencies": {
+    "@iconify-json/noto": "1.2.10",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "@tsconfig/svelte": "^5.0.9",
     "@types/node": "^24.19.4",

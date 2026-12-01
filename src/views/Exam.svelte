@@ -20,6 +20,7 @@
   import QuickMenu from '../components/QuickMenu.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import CountUp from '../components/CountUp.svelte'
+  import ExamPicture from '../components/ExamPicture.svelte'
   import { audio, canPlaySentence, playSentence, preloadSentence, stopAudio } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import type { HeardLine, ExamFile, TextLine } from '../lib/content'
@@ -31,7 +32,6 @@
     EXAM_HEAR_PAUSE,
     EXAM_HEAR_PLAYS,
     EXAM_PARTS,
-    EXAM_PICTURE_PARTS,
     EXAM_PASS,
     EXAM_QUESTION_PAUSE,
     OFFICIAL_PINYIN_MAX_LEVEL,
@@ -44,6 +44,7 @@
     examNeeded,
     examResult,
     examTasks,
+    isPicture,
     newExamState,
     partOf,
     pickSets,
@@ -53,6 +54,7 @@
     setById,
     solutionOf,
     startsPart,
+    type ExamChoice,
     type ExamForm,
     type ExamResult,
     type ExamSets,
@@ -67,7 +69,17 @@
   const data = course.data!
   const lesson = data.path.find((l) => l.id === route.query.get('id') && l.kind === 'test')
   const level = lesson?.level ?? 0
-  const EMPTY: ExamFile = { level, hearReply: [], hearQuestion: [], readReply: [], readGap: [], readText: [] }
+  const EMPTY: ExamFile = {
+    level,
+    hearPicture: [],
+    hearReply: [],
+    hearMatch: [],
+    hearQuestion: [],
+    readPicture: [],
+    readReply: [],
+    readGap: [],
+    readText: [],
+  }
   const file: ExamFile = data.exam.get(level) ?? EMPTY
   const exists = !!lesson && examReady(file)
   const tint = lesson ? `tint ${unitHue(lesson.unitNumber)}` : undefined
@@ -76,10 +88,26 @@
   const lesen = sectionRange('lesen')
   const readMinutes = Math.round(readTime() / 60_000)
   const inHoeren = (i: number) => i < hoeren.end
-  const NUMBERS = ['null', 'ein', 'zwei', 'drei', 'vier', 'fünf']
+  const NUMBERS = ['null', 'ein', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht']
+  const HEAR_FORMS = ['hearPicture', 'hearReply', 'hearMatch', 'hearQuestion'] as const
+  type HearForm = (typeof HEAR_FORMS)[number]
+  const isHearForm = (f: ExamForm): f is HearForm => (HEAR_FORMS as readonly string[]).includes(f)
 
-  /** Zeilen, die eine Höraufgabe vorspielt: die Frage, in Teil 4 erst die Aussage und dann die Frage */
+  /**
+   * Zeilen, die eine Höraufgabe vorspielt: die Wendung (Teil 1), die Frage (Teil 2), die zwei Zeilen des Gesprächs
+   * (Teil 3), in Teil 4 erst die Aussage und dann die Frage
+   */
   function heardLines(form: ExamForm, set: string, item: number | 'example'): HeardLine[] {
+    if (form === 'hearPicture') {
+      const s = setById(file, 'hearPicture', set)
+      const it = item === 'example' ? s?.example : s?.items[item]
+      return it ? [it.ask] : []
+    }
+    if (form === 'hearMatch') {
+      const s = setById(file, 'hearMatch', set)
+      const it = item === 'example' ? s?.example : s?.items[item]
+      return it ? it.lines : []
+    }
     if (form === 'hearReply') {
       const s = setById(file, 'hearReply', set)
       const it = item === 'example' ? s?.example : s?.items[item]
@@ -95,7 +123,7 @@
   /** Zeile mit ihrer Rolle abspielen: Sie behält die Stimme, auch wenn eine andere gewählt ist (lib/audio-voice.ts) */
   const voiced = (l: HeardLine) => ({ ...l, who: l.voice })
   /** alle Zeilen eines Hör-Satzes lassen sich abspielen (eigene Aufnahme oder aus Wort-Aufnahmen) */
-  function playable(form: 'hearReply' | 'hearQuestion', id: string): boolean {
+  function playable(form: HearForm, id: string): boolean {
     const s = setById(file, form, id)
     if (!s) return false
     const items = ['example' as const, ...s.items.keys()]
@@ -105,10 +133,17 @@
   const usable = $derived.by((): ExamFile => {
     void audio.stamp
     if (!audio.ready) return EMPTY
+    // Bildteile nur mit allen ihren Bildern (content/pictures.json mit Prüfvermerk)
+    const seen = (ids: readonly string[]) => ids.every((id) => data.pictures.has(id))
     return {
       ...file,
+      hearPicture: file.hearPicture.filter(
+        (s) => playable('hearPicture', s.id) && [s.example, ...s.items].every((it) => seen(it.pictures)),
+      ),
       hearReply: file.hearReply.filter((s) => playable('hearReply', s.id)),
+      hearMatch: file.hearMatch.filter((s) => playable('hearMatch', s.id) && seen(s.pictures)),
       hearQuestion: file.hearQuestion.filter((s) => playable('hearQuestion', s.id)),
+      readPicture: file.readPicture.filter((s) => seen(s.pictures)),
     }
   })
   const audioOk = $derived(examReady(usable))
@@ -479,16 +514,31 @@
     if (e.key.length === 1 && l >= 0 && l < choices.length) choose(l)
   }
 
-  /** Aufgaben eines Teils, die einen Buchstaben gewählt haben (nur Lesen Teil 2 und 3: Dort passt jeder nur einmal) */
+  /** Wahlmöglichkeiten beim Beispiel eines Hörteils (wie im Prüfungsheft, die Lösung gekennzeichnet) */
+  function exampleChoices(form: HearForm): ExamChoice[] {
+    const id = attempt!.sets[form]
+    if (form === 'hearPicture') return (setById(file, 'hearPicture', id)?.example.pictures ?? []).map((picture) => ({ picture }))
+    if (form === 'hearMatch') return (setById(file, 'hearMatch', id)?.pictures ?? []).map((picture) => ({ picture }))
+    return setById(file, form, id)?.example.options ?? []
+  }
+
+  /** Teile mit sechs gemeinsamen Wahlen (A–F): Dort passt jede nur einmal */
+  const shared = (f: ExamForm) => partOf(f).choices === 6
+
+  /** Aufgaben eines Teils, die einen Buchstaben gewählt haben (nur in Teilen, in denen jeder nur einmal passt) */
   function takenBy(c: number): number[] {
-    if (!attempt || !task || (task.form !== 'readReply' && task.form !== 'readGap')) return []
+    if (!attempt || !task || !shared(task.form)) return []
     return tasks.flatMap((t, i) => (t.form === task.form && i !== at && attempt!.answers[i] === c ? [i + 1] : []))
   }
 
   const word = (k: string) => data.words.get(k)
   const sectionOf = (form: ExamForm) => SECTION_NAMES[partOf(form).section]
-  const pictureParts = EXAM_PICTURE_PARTS.map((p) => `${SECTION_NAMES[p.section]} ${p.number}`)
-  const join = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} und ${xs[xs.length - 1]}`)
+  /** Zeichen und Deutsch einer Wahl für die Auswertung (bei einem Bild nur, was es zeigt) */
+  function choiceText(c: ExamChoice): { zh: string; de: string } {
+    if (typeof c === 'string') return { zh: word(c)?.s ?? '', de: word(c)?.m ?? '' }
+    if (isPicture(c)) return { zh: '', de: data.pictures.get(c.picture)?.de ?? '' }
+    return { zh: c.zh, de: c.de }
+  }
   const hearCount = hoeren.end - hoeren.start
   const readCount = lesen.end - lesen.start
 </script>
@@ -498,22 +548,25 @@
 
 <svelte:head><title>{lesson ? lesson.title : 'Abschlusstest'} – Momozì 2</title></svelte:head>
 
-{#snippet choiceView(c: TextLine | string)}
+{#snippet choiceView(c: ExamChoice)}
   {#if typeof c === 'string'}
     {@const w = word(c)}
     {#if w}
       {#if pinyin}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
       <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
     {/if}
+  {:else if isPicture(c)}
+    <span class="opt-pic"><ExamPicture id={c.picture} /></span>
   {:else}
     <span class="opt-line"><SentenceText s={c} {pinyin} size="sm" tappable={false} /></span>
   {/if}
 {/snippet}
 
 <!-- Wahlmöglichkeiten mit Buchstaben; `mark`: richtige Wahl kennzeichnen (Beispiel), `onpick`: antippbar -->
-{#snippet choiceList(list: (TextLine | string)[], opts: { selected?: number | null; mark?: number; onpick?: (c: number) => void; used?: number; compact?: boolean })}
+{#snippet choiceList(list: ExamChoice[], opts: { selected?: number | null; mark?: number; onpick?: (c: number) => void; used?: number; compact?: boolean })}
   {@const words = list.length > 0 && typeof list[0] === 'string'}
-  <div class="options hsk" class:words class:one={!words} class:compact={opts.compact}>
+  {@const pics = list.length > 0 && isPicture(list[0])}
+  <div class="options hsk" class:words class:pics class:one={!words && !pics} class:compact={opts.compact}>
     {#each list as c, k (k)}
       {@const taken = opts.onpick ? takenBy(k) : []}
       <button
@@ -544,13 +597,22 @@
   {@const sol = exampleSolution(file, sets, form)}
   <div class="example">
     <p class="ex-head">Beispiel</p>
-    {#if form === 'hearReply' || form === 'hearQuestion'}
+    {#if isHearForm(form)}
       {@const lines = heardLines(form, sets[form], 'example')}
       {@const key = `ex:${form}`}
       <button class="btn small listen" onclick={() => void playLines(key, lines)}>
         <Icon name={reviewing === key ? 'stop' : 'speaker'} size={18} />{reviewing === key ? 'Anhalten' : 'Beispiel anhören'}
       </button>
-      {@render choiceList(setById(file, form, sets[form])?.example.options ?? [], { mark: sol })}
+      {@render choiceList(exampleChoices(form), { mark: sol })}
+    {:else if form === 'readPicture'}
+      {@const s = setById(file, 'readPicture', sets.readPicture)}
+      {#if s}
+        <div class="sentence-left"><SentenceText s={s.example.line} {pinyin} size="sm" tappable={false} /></div>
+        <p class="ex-answer">
+          <span class="letter good" aria-hidden="true">{LETTERS[sol]}</span>
+          <span class="ex-pic"><ExamPicture id={s.pictures[sol]} /></span>
+        </p>
+      {/if}
     {:else if form === 'readReply'}
       {@const s = setById(file, 'readReply', sets.readReply)}
       {#if s}
@@ -591,7 +653,7 @@
   {@const p = partOf(t.form)}
   <li class="miss" class:ok={given === sol}>
     <span class="miss-kind">Aufgabe {i + 1} · {SECTION_NAMES[p.section]} {p.number}</span>
-    {#if t.form === 'hearReply' || t.form === 'hearQuestion'}
+    {#if isHearForm(t.form)}
       {@const lines = heardLines(t.form, sets[t.form], t.item)}
       {@const key = `r:${i}`}
       <div class="heard">
@@ -605,8 +667,8 @@
           {/each}
         </div>
       </div>
-    {:else if t.form === 'readReply'}
-      {@const s = setById(file, 'readReply', sets.readReply)?.items[t.item]}
+    {:else if t.form === 'readPicture' || t.form === 'readReply'}
+      {@const s = setById(file, t.form, sets[t.form])?.items[t.item]}
       {#if s}
         <div class="sentence-left"><SentenceText s={s.line} size="sm" pinyin /></div>
         <p class="de">{s.line.de}</p>
@@ -630,14 +692,11 @@
     {/if}
     {#if sol >= 0}
       {@const right = list[sol]}
+      {@const rt = choiceText(right)}
       <p class="right">
         <span class="letter good" aria-hidden="true">{LETTERS[sol]}</span>
-        {#if typeof right === 'string'}
-          {@const w = word(right)}
-          <span><span lang="zh-Hans" class="zh-given">{w?.s}</span> <span class="ans-de">{w?.m}</span></span>
-        {:else}
-          <span><span lang="zh-Hans" class="zh-given">{right.zh}</span> <span class="ans-de">{right.de}</span></span>
-        {/if}
+        {#if isPicture(right)}<span class="pic-thumb"><ExamPicture id={right.picture} /></span>{/if}
+        <span>{#if rt.zh}<span lang="zh-Hans" class="zh-given">{rt.zh}</span>{' '}{/if}<span class="ans-de">{rt.de}</span></span>
       </p>
     {/if}
     {#if given !== sol}
@@ -647,10 +706,12 @@
           Keine Antwort
         {:else}
           {@const g = list[given]}
-          <span>
+          {@const gt = choiceText(g)}
+          <span class="yours-text">
             Deine Antwort: {LETTERS[given]}
-            <span lang="zh-Hans" class="zh-given">{typeof g === 'string' ? word(g)?.s : g.zh}</span>
-            <span class="ans-de">{typeof g === 'string' ? word(g)?.m : g.de}</span>
+            {#if isPicture(g)}<span class="pic-thumb"><ExamPicture id={g.picture} /></span>{/if}
+            {#if gt.zh}<span lang="zh-Hans" class="zh-given">{gt.zh}</span>{/if}
+            <span class="ans-de">{gt.de}</span>
           </span>
         {/if}
       </p>
@@ -710,8 +771,8 @@
         </p>
         <ul class="facts">
           <li>
-            {tasks.length} Aufgaben in {NUMBERS[EXAM_PARTS.length]} Teilen, je Teil {NUMBERS[5]}. Die Teile mit Bildern ({join(pictureParts)})
-            kommen später dazu.
+            {tasks.length} Aufgaben in {NUMBERS[EXAM_PARTS.length]} Teilen, je Teil {NUMBERS[5]}, wie in der Prüfung. Wo die Prüfung Fotos
+            zeigt, siehst du hier Bildzeichen.
           </li>
           <li>
             <strong>Hören, {hearCount} Aufgaben:</strong> Jede hörst du {EXAM_HEAR_PLAYS === 2 ? 'zweimal' : `${EXAM_HEAR_PLAYS}-mal`}, danach
@@ -749,8 +810,7 @@
         {/if}
         <p class="verdict rise" style="--d: 0.2s">
           {#if r.passed}
-            Du bist bereit für die offizielle HSK-{level}-Prüfung. Nur die Teile mit Bildern ({join(pictureParts)}) gibt es hier noch
-            nicht; schau sie dir vorher in einem offiziellen Probetest an.
+            Du bist bereit für die offizielle HSK-{level}-Prüfung.
           {:else}
             Übe noch etwas mehr, bevor du dich zur offiziellen Prüfung anmeldest. Den Test kannst du jederzeit wiederholen, mit
             anderen Aufgaben.
@@ -876,7 +936,17 @@
                 <span class="muted small">noch {Math.max(0, Math.ceil((hear.ends - now) / 1000))} s</span>
               {/if}
             </div>
-            {@render choiceList(choices, { selected: answerAt, onpick: choose })}
+            {@render choiceList(choices, {
+              selected: answerAt,
+              onpick: choose,
+              used: shared(task.form) ? exampleSolution(file, attempt.sets, task.form) : undefined,
+            })}
+          {:else if task.form === 'readPicture'}
+            {@const s = setById(file, 'readPicture', attempt.sets.readPicture)}
+            {#if s}
+              <div class="prompt"><SentenceText s={s.items[task.item].line} {pinyin} tappable={false} /></div>
+              {@render choiceList(choices, { selected: answerAt, onpick: choose, used: s.example.answer })}
+            {/if}
           {:else if task.form === 'readReply'}
             {@const s = setById(file, 'readReply', attempt.sets.readReply)}
             {#if s}
@@ -1306,6 +1376,50 @@
     color: var(--muted);
     font-weight: 500;
   }
+  /* Bilder (Hören 1 und 3, Lesen 1): drei je Reihe, der Buchstabe oben links wie im Prüfungsheft */
+  .options.hsk.pics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .options.hsk.pics .option {
+    flex-direction: column;
+    justify-content: center;
+    min-height: 0;
+    padding: 24px 6px 6px;
+    gap: 0;
+  }
+  .options.hsk.pics .letter {
+    position: absolute;
+    top: 5px;
+    left: 6px;
+    width: 22px;
+    height: 22px;
+    font-size: 0.78rem;
+  }
+  .options.hsk.pics .taken {
+    position: absolute;
+    top: 8px;
+    right: 6px;
+    font-size: 0.64rem;
+  }
+  .opt-pic {
+    display: block;
+    width: 100%;
+    max-width: 150px;
+  }
+  .example .options.hsk.pics .opt-pic {
+    max-width: 96px;
+  }
+  .ex-pic {
+    display: block;
+    width: 96px;
+  }
+  .pic-thumb {
+    display: inline-block;
+    width: 48px;
+    flex-shrink: 0;
+    vertical-align: middle;
+  }
   .option:disabled {
     opacity: 1;
   }
@@ -1450,25 +1564,25 @@
     gap: 8px;
   }
   /* Leiste unten im Lesen: alle Lese-Aufgaben, nach Teilen gruppiert */
+  /* 20 Lese-Aufgaben passen am Handy nicht in eine Zeile: dann zwei Teile je Zeile, nie quer durch einen Teil */
   .task-bar {
-    max-width: 600px;
+    max-width: 720px;
     margin: 0 auto 10px;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 10px;
+    gap: 6px 10px;
   }
   .chip-group {
     display: flex;
     gap: 3px;
-    min-width: 0;
-    flex: 0 1 auto;
+    flex: 0 0 auto;
   }
   .task-chip {
-    flex: 0 1 30px;
-    min-width: 0;
-    width: 30px;
+    flex: 0 0 auto;
+    min-width: 30px;
     height: 28px;
-    padding: 0;
+    padding: 0 3px;
     border-radius: 8px;
     border: 1px solid var(--line);
     background: transparent;

@@ -291,15 +291,24 @@ export interface PodcastFile {
   podcasts: ReadingText[]
 }
 
-// Abschlusstest einer Stufe im Format der offiziellen HSK-Prüfung (content/hskN/exam.json, lib/exam.ts). Vorerst die
-// fünf Aufgabenformen der neuen HSK 1 ohne Bilder (Musterheft von 汉考国际, gültig ab Juli 2026): Hören Teil 2 und 4,
-// Lesen Teil 2, 3 und 4. Jede Form hat mehrere Sätze aus einem Beispiel und fünf Aufgaben wie auf einem Prüfungsbogen;
-// je Versuch kommt von jeder Form ein Satz dran. Alle Zeilen sind geformt wie Sätze (Wortzerlegung, gesprochenes Pinyin)
-// und nutzen nur Wörter der Stufe sowie Namen und Orte aus dem Zusatzwortschatz.
+// Abschlusstest einer Stufe im Format der offiziellen HSK-Prüfung (content/hskN/exam.json, lib/exam.ts): die acht
+// Aufgabenformen der neuen HSK 1 (Musterheft von 汉考国际, gültig ab Juli 2026), Hören Teil 1 bis 4 und Lesen Teil 1
+// bis 4. Jede Form hat mehrere Sätze aus einem Beispiel und fünf Aufgaben wie auf einem Prüfungsbogen; je Versuch kommt
+// von jeder Form ein Satz dran. Alle Zeilen sind geformt wie Sätze (Wortzerlegung, gesprochenes Pinyin) und nutzen nur
+// Wörter der Stufe sowie Namen und Orte aus dem Zusatzwortschatz. Drei Formen arbeiten mit Bildern: Sie nennen Bild-IDs
+// aus content/pictures.json (Bildzeichen aus Noto Emoji, public/pictures/).
 
 /** Zeile zum Hören: spricht die Frauen- oder die Männerstimme (Aufnahme in der Audiodatenbank unter ihrer id) */
 export interface HeardLine extends TextLine {
   voice: 'f' | 'm'
+}
+
+/** Hören Teil 1: eine kurze Wendung hören, das passende von drei Bildern wählen (`answer`: Stelle in `pictures`) */
+export interface ExamHearPicture {
+  ask: HeardLine
+  /** drei Bild-IDs (A–C) */
+  pictures: string[]
+  answer: number
 }
 
 /** Hören Teil 2: eine Frage hören, die passende Antwort aus drei wählen (`answer`: Stelle in `options`) */
@@ -309,11 +318,23 @@ export interface ExamHearReply {
   answer: number
 }
 
+/** Hören Teil 3: ein kurzes Gespräch aus zwei Zeilen (zwei Stimmen) hören, das passende der sechs Bilder des Satzes zuordnen */
+export interface ExamHearMatch {
+  lines: HeardLine[]
+  answer: number
+}
+
 /** Hören Teil 4: eine kurze Aussage hören, dann die Frage dazu („问：…“), die Antwort aus drei wählen */
 export interface ExamHearQuestion {
   say: HeardLine
   ask: HeardLine
   options: TextLine[]
+  answer: number
+}
+
+/** Lesen Teil 1: einen Satz lesen, das passende der sechs Bilder des Satzes (A–F) zuordnen */
+export interface ExamReadPicture {
+  line: TextLine
   answer: number
 }
 
@@ -347,13 +368,34 @@ export interface ExamSet<I> {
 
 export interface ExamFile {
   level: number
+  hearPicture: ExamSet<ExamHearPicture>[]
   hearReply: ExamSet<ExamHearReply>[]
+  /** sechs Bild-IDs (A–F); jedes Bild passt zu genau einem Gespräch (eines davon das Beispiel) */
+  hearMatch: (ExamSet<ExamHearMatch> & { pictures: string[] })[]
   hearQuestion: ExamSet<ExamHearQuestion>[]
+  /** sechs Bild-IDs (A–F); jedes Bild passt zu genau einem Satz (einer davon das Beispiel) */
+  readPicture: (ExamSet<ExamReadPicture> & { pictures: string[] })[]
   /** jede der sechs Antworten passt zu genau einer Äußerung (eine davon ist das Beispiel) */
   readReply: (ExamSet<ExamReadReply> & { options: TextLine[] })[]
   /** sechs Wortschlüssel; jedes Wort füllt genau eine Lücke (eine davon im Beispiel) */
   readGap: (ExamSet<ExamReadGap> & { options: string[] })[]
   readText: ExamSet<ExamReadText>[]
+}
+
+/**
+ * Bild für die Bildteile des Abschlusstests (content/pictures.json): ein bis drei Bildzeichen aus Noto Emoji
+ * nebeneinander (`show`: Namen der Zeichen, Dateien public/pictures/<name>.svg), dazu was es zeigt (`de`, für die
+ * Auswertung und als Beschreibung für Bildschirmleser; nennt kein Chinesisch).
+ */
+export interface ExamPicture {
+  id: string
+  show: string[]
+  de: string
+}
+
+export interface PictureFile {
+  pictures: ExamPicture[]
+  reviewed?: Reviewed
 }
 
 export interface Sentence {
