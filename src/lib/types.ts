@@ -2,6 +2,7 @@
 import { normalizeNumeric } from './pinyin.ts'
 import type { PinyinMode } from './pinyin-mode.ts'
 import type { TextSize } from './text-size.ts'
+import type { WordVoice } from './audio-voice.ts'
 
 /**
  * Ein Wort – gleiche Form wie in Momozi, damit sich „Zeichen üben“ (Tab „Üben“) später ohne Umbau übernehmen lässt.
@@ -52,6 +53,11 @@ export interface Settings {
   theme: Theme
   /** Aussprache automatisch abspielen */
   autoplay: boolean
+  /**
+   * Stimme der einzelnen Wörter: Frauenstimme (Hauptstimme der Audiodatenbank) oder Männerstimme, wenn die Datenbank
+   * sie anbietet (lib/audio-voice.ts). Sätze, Gespräche und die Silbentabelle behalten ihre Stimmen.
+   */
+  voice: WordVoice
   /** Pinyin nach Ton einfärben */
   toneColors: boolean
   /**

@@ -86,10 +86,12 @@
     dismissMomo()
   })
 
-  // Offline-Vorrat: Aussprache der aktuellen und der nächsten Lektion vorladen (nach Start und nach jeder Lektion)
+  // Offline-Vorrat: Aussprache der aktuellen und der nächsten Lektion vorladen (nach Start und nach jeder Lektion,
+  // auch nach dem Wechsel der Stimme der Wörter, sobald ihre Aufnahmen bekannt sind)
   $effect(() => {
     if (!app.ready || !audio.ready) return
     void progress.lessons
+    void audio.stamp
     const data = course.data
     if (!data) return
     // nach einem Sprung ab der Einheit, zu der man gesprungen ist

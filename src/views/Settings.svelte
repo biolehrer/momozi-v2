@@ -5,6 +5,8 @@
   import Momo from '../components/momo/Momo.svelte'
   import TextSizeSetting from '../components/TextSizeSetting.svelte'
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
+  import { audio, offersVoice, playKey } from '../lib/audio.svelte'
+  import type { WordVoice } from '../lib/audio-voice'
   import { canVibrate } from '../lib/haptics'
   import { measureStorage } from '../lib/offline.svelte'
   import type { PinyinMode } from '../lib/pinyin-mode'
@@ -12,7 +14,7 @@
   import { resetProgress } from '../lib/progress.svelte'
   import { serviceWorkerActive } from '../lib/pwa.svelte'
   import { go } from '../lib/router.svelte'
-  import { app, saveSettings } from '../lib/state.svelte'
+  import { app, saveSettings, setVoice } from '../lib/state.svelte'
   import { formatBytes } from '../lib/storage'
   import type { Settings, Theme } from '../lib/types'
 
@@ -31,6 +33,20 @@
   async function setTheme(t: Theme) {
     app.settings.theme = t
     await saveSettings()
+  }
+
+  /** Stimme der Wörter (lib/audio-voice.ts): nur wählbar, wenn die Audiodatenbank eine Männerstimme anbietet */
+  const voices: { id: WordVoice; label: string }[] = [
+    { id: 'f', label: 'Frau' },
+    { id: 'm', label: 'Mann' },
+  ]
+  const voiceChoice = $derived(audio.ready && offersVoice('m'))
+
+  /** Stimme wählen und gleich ein Wort darin hören, wenn die Aussprache von selbst spielt */
+  async function chooseVoice(v: WordVoice) {
+    if (app.settings.voice === v) return
+    await setVoice(v)
+    if (app.settings.autoplay && app.settings.voice === v) void playKey('你好|ni3 hao3')
   }
 
   /** Pinyin-Stufen (lib/pinyin-mode.ts) mit Erklärung */
@@ -101,6 +117,20 @@
       }}
     />
   </label>
+  {#if voiceChoice}
+    <div class="card stack" style="margin-top: 12px">
+      <span id="voice-title">Stimme der Wörter</span>
+      <div class="segmented" role="group" aria-labelledby="voice-title">
+        {#each voices as v (v.id)}
+          <button aria-pressed={app.settings.voice === v.id} onclick={() => chooseVoice(v.id)}>{v.label}</button>
+        {/each}
+      </div>
+      <span class="muted small"
+        >Gilt für einzelne Wörter. Sätze, Gespräche und die Silbentabelle behalten ihre Stimmen. Wörter, die es noch nicht in der
+        Männerstimme gibt, spricht die Frauenstimme. In Lektionen auch über das Zahnrad umstellbar.</span
+      >
+    </div>
+  {/if}
 
   <p class="section-title">Rückmeldung</p>
   <label class="card row">

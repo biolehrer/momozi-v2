@@ -6,8 +6,9 @@
   import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
-  import { audio, audioFiles } from '../lib/audio.svelte'
+  import { audio, audioFiles, offersVoice } from '../lib/audio.svelte'
   import { course } from '../lib/course.svelte'
+  import { app } from '../lib/state.svelte'
   import {
     CACHE,
     absoluteUrl,
@@ -216,7 +217,8 @@
     <div class="card stack">
       <span class="muted small"
         >Lädt alles einer Stufe auf einmal, damit Lektionen und „Zeichen üben“ ohne Internet gehen. Was schon auf dem Gerät
-        liegt, lädt die App nicht noch einmal.</span
+        liegt, lädt die App nicht noch einmal.{#if audio.ready && offersVoice('m')}{' '}Die Wörter kommen in der gewählten
+          Stimme ({app.settings.voice === 'm' ? 'Männerstimme' : 'Frauenstimme'}, umstellbar unter Optionen → Aussprache).{/if}</span
       >
       {#if !online}<span class="small offline-note">Ohne Internet lässt sich gerade nichts laden.</span>{/if}
       {#if !audio.ready || !course.data}
