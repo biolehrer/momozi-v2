@@ -16,7 +16,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/exam.json` | Lesetexte für den Abschlusstest der Stufe, siehe „Abschlusstest“ |
 | `content/hsk<N>/word-parts.json` | Zerlegung von Wörtern aus mehreren Zeichen für die Karte „Neues Wort“ (你好 → 你 du + 好 gut), siehe „word-parts.json“ |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter), siehe „Zusatzwortschatz“ |
-| `content/toene.json` | Seite „Töne“ im Tab „Üben“: Erklärung der Töne, Tonpaare, Tonänderungen, Wörter für die Hörübung |
+| `content/toene.json` | Seite „Töne“ im Tab „Üben“: Erklärung der Töne, Wortpaare, Tonänderungen, Wörter für die Hörübungen (einzelne Töne und Tonpaare) |
 | `content/pinyin.json` | Bereich „Pinyin üben“ im Tab „Üben“: Etappen mit Aussprachehilfen und Hörübungen, siehe „pinyin.json“ |
 | `content/momo.json` | Momos Hinweise: kurze Erklärungen, wenn in der App etwas zum ersten Mal drankommt, siehe „momo.json“ |
 
@@ -326,13 +326,37 @@ Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und geübt; daneb
   "pitfalls": ["Die Satzmelodie darf die Töne nicht überdecken. …"],
   "contrasts": [ { "words": ["买|mai3", "卖|mai4"] } ],
   "rules": [ { "title": "Zwei 3. Töne", "text": "… 你好 klingt ní hǎo …", "examples": ["你好|ni3 hao3"] } ],
-  "practice": ["八|ba1", "茶|cha2", "好|hao3", "是|shi4"] }
+  "practice": ["八|ba1", "茶|cha2", "好|hao3", "是|shi4"],
+  "pairs": [
+    { "w": "大学|da4 xue2", "audio": [ { "h": "ee03bb60", "near": [[], [3]] }, { "h": "51f5dd8f" } ] }
+  ] }
 ```
 
 - `tones`: die vier Töne und der neutrale Ton (`tone` 5), jeder genau einmal, mit Beispielwörtern zum Anhören. Spielt ein Beispiel, läuft auf der Tonkurve der Karte ein Punkt mit, solange die Stimme klingt (ohne die Stille am Rand der Aufnahme, `contourMotion` in `src/lib/tones.ts`); beim neutralen Ton tippt der Punkt einmal an, wenn die leichte Silbe kommt. Bei „Bewegung reduzieren“ bleibt die Kurve still.
-- `contrasts`: Wörter, die sich nur im Ton unterscheiden. `rules`: Tonänderungen mit Beispielen, deren Aufnahme die Änderung mitspricht.
+- `contrasts`: Wortpaare, die sich nur im Ton unterscheiden (Abschnitt „Hör den Unterschied“). `rules`: Tonänderungen mit Beispielen, deren Aufnahme die Änderung mitspricht.
 - `marks` und `pitfalls` (optional): wo das Tonzeichen steht, typische Fehler.
 - `practice`: einsilbige Wörter im 1. bis 4. Ton für die Hörübung (`#/toene-ueben`). Eine Runde nimmt 10 Wörter mit Aufnahme, die Töne möglichst gleich oft; falsch erkannte Wörter kommen am Ende der Runde noch einmal. Die Hörübung zählt für die Tagesserie, gibt aber keine XP.
+- `pairs` (optional): zweisilbige Wörter für die Hörübung „Tonpaare“ (`#/toene-ueben?art=paare`, Rechenlogik in `src/lib/tone-pairs.ts`). Ein Wort erklingt, man wählt aus vier Möglichkeiten die gehörte Tonfolge (Tonkurven, Pinyin mit diesen Tönen, „3 + 1“). Ablauf, Ergebnis, Tagesserie und Wiederholung falscher Wörter wie bei den einzelnen Tönen; gezählt wird je Silbe. `audio` nennt die Aufnahmen, deren Töne eindeutig zu hören sind: `h` ist der Inhalts-Hash im Dateinamen (eine neue Aufnahme hat einen neuen Hash und gilt erst nach erneuter Messung), `near` je Silbe Töne, die in dieser Aufnahme fast gleich klingen und deshalb nicht als falsche Möglichkeit kommen. Die Liste schreibt `node scripts/speech/tone-pairs.ts --audio <Audiodatenbank> --write` (siehe unten), nicht die Hand.
+
+### Tonpaare: welche Töne gefragt sind
+
+Gefragt ist, was man hört, nicht was im Wörterbuch steht:
+
+- Zwei 3. Töne: Der erste klingt wie ein 2. Ton (你好 ní hǎo). Die Antwort ist „2 + 3“, „3 + 3“ kommt nie als Möglichkeit, weil man es so nie hört. Der Hinweis nach der Antwort sagt, dass nǐ hǎo geschrieben wird. Hörversuche zeigen, dass dieser Ton auch für Muttersprachler wie ein 2. klingt (Wang und Li 1967).
+- 一 und 不 stehen schon in den Wortlisten mit dem gesprochenen Ton (一起 yìqǐ, 不要 búyào); so werden sie gefragt, mit einem Hinweis zur Regel.
+- Halber 3. Ton: Vor dem 1., 2. und 4. Ton bleibt der 3. Ton tief und steigt nicht mehr (Chao 21 statt 214). Die Antwort heißt trotzdem „3“, die Tonkurve der ersten Silbe zeigt dann nur den tiefen Teil, und ein Hinweis erklärt ihn, wenn man die erste Silbe falsch hatte.
+- Leichter (neutraler) Ton: nur auf der zweiten Silbe. Bei solchen Wörtern kommen auf der zweiten Silbe nur leicht, 2. und 3. Ton als Möglichkeit (die Töne, mit denen ein leichter Ton verwechselt wird); mindestens zwei Möglichkeiten enden leicht, damit die Form allein die Antwort nicht verrät. Bei Wörtern mit zwei vollen Tönen kommt „leicht“ nie vor.
+- Nicht dabei: Wörter mit schwankender Lesung (zweite Lesung in `a`, etwa 知道 zhīdao/zhīdào; der Grundton von 一 und 不 zählt nicht als Schwanken), Erhua-Wörter, Wörter mit leichter erster Silbe sowie 这个, 那个, 哪个 (oft zhèige, nèige, něige) und 一下 (下 meist leicht). Bis zur Klärung mit einer Lehrkraft auch 姐姐, 奶奶 und 耳朵: Die leichte Silbe kommt hier aus einem 3. Ton, und die erste bleibt je nach Wort und Sprecher tief oder steigt wie ein 2. Ton (Wörter auf -子 wie 饺子 betrifft das nicht, -子 hat keinen eigenen Ton).
+
+Falsche Möglichkeiten: je eine mit anderer erster und mit anderer zweiter Silbe, am liebsten mit dem Ton, mit dem der richtige am häufigsten verwechselt wird (2 und 3, 1 und 4), dazu eine zufällige. Eine Runde nimmt die Tonfolgen reihum, damit nicht fünfmal „4 + 4“ kommt; Tonfolgen mit weniger als 3 Wörtern (`MIN_PATTERN_WORDS`) bleiben draußen. Innerhalb einer Tonfolge kommen Wörter aus HSK 1 dreimal und aus HSK 2 doppelt so oft dran wie aus HSK 3.
+
+### Tonpaare: welche Aufnahmen taugen
+
+Die KI-Stimmen sprechen manche Töne im Wort anders, als sie sollen. Gemessen an allen zweisilbigen Wörtern aus HSK 1 bis 3 (Stand 1.12.2026): Am Wortende klingen der 2. und der 3. Ton bei beiden Stimmen fast gleich (tief, dann spät steigend); der halbe 3. Ton der Frauenstimme beginnt oft hoch und fällt wie ein 4.; leichte Silben sind kaum kürzer und steigen am Ende oft; bei der Männerstimme fällt der 1. Ton am Wortende ab. Eine Übung mit solchen Aufnahmen würde falsches Hören einüben.
+
+`scripts/speech/tone-pairs.ts` misst deshalb jede Aufnahme mit dem Ton-Check der App (`src/lib/speech/tone-check.ts`, an echten Aufnahmen geeicht) und trägt nur eindeutige ein: Jeder volle Ton wird als bester erkannt (fast gleich gute andere Töne kommen nach `near`); eine leichte Silbe ist nicht länger als die erste, steigt nicht und liegt richtig (nach dem 3. Ton höher, nach dem 1. und 4. tiefer); es bleiben genug Möglichkeiten. Aufnahmen in einer Ausweichstimme bleiben draußen. Das Skript läuft nicht im CI (braucht ffmpeg und die Audiodatenbank als Ordner); nach neuen Aufnahmen in der Audiodatenbank muss es neu laufen.
+
+Stimme: Mit dem Schalter „Stimme“ auf „Mann“ kommen Wörter mit eindeutiger Männeraufnahme in dieser, die übrigen in der Frauenstimme, wenn deren Aufnahme eindeutig ist. Stand 1.12.2026: 259 von 537 Wörtern, Frauenstimme allein 184. Es fehlen noch Tonfolgen mit leichter zweiter Silbe nach dem 1., 3. und 4. Ton (mit Frauenstimme auch nach dem 2.) sowie „4 + 1“ (mit Frauenstimme auch „3 + 2“); sie kommen dazu, sobald die Audiodatenbank eindeutige Aufnahmen dafür hat.
 
 Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/lib/tones.ts`.
 
@@ -389,7 +413,7 @@ Auf Wunsch erklärt Momo den Einstieg (`einstieg`): Bis 3 neue Lektionen geschaf
 
 ## Inhaltsprüfung
 
-`npm run check:content` prüft alle Dateien unter `content/`. Abschnitt „Töne“ (`scripts/content/tone-rules.ts`): Alle Wörter stehen in einer Wortliste oder in `extra-words.json`; Beispiele eines Tons sind einsilbige Wörter in genau diesem Ton (beim neutralen Ton Wörter mit einer leichten Silbe nach der ersten); Tonpaare klingen bis auf den Ton gleich und haben verschiedene Töne; die Hörübung hat nur einsilbige Wörter im 1. bis 4. Ton, keine doppelten und mindestens 5 je Ton. Abschnitt „Momos Hinweise“ (`scripts/content/momo-rules.ts`): die Regeln aus dem Abschnitt „momo.json“. Abschnitt „Lernpfad“:
+`npm run check:content` prüft alle Dateien unter `content/`. Abschnitt „Töne“ (`scripts/content/tone-rules.ts`): Alle Wörter stehen in einer Wortliste oder in `extra-words.json`; Beispiele eines Tons sind einsilbige Wörter in genau diesem Ton (beim neutralen Ton Wörter mit einer leichten Silbe nach der ersten); Wortpaare (`contrasts`) klingen bis auf den Ton gleich und haben verschiedene Töne; die Hörübung hat nur einsilbige Wörter im 1. bis 4. Ton, keine doppelten und mindestens 5 je Ton. Tonpaare (`pairs`): nur zweisilbige Wörter, die `pairEligible` zulässt, keine doppelten, jedes mit mindestens einer Aufnahme; `h` ist ein Inhalts-Hash aus 8 Hexziffern, `near` hat je Silbe eine Liste anderer Töne und lässt genug Möglichkeiten übrig; mindestens 8 Tonfolgen mit je mindestens 3 Wörtern. Abschnitt „Momos Hinweise“ (`scripts/content/momo-rules.ts`): die Regeln aus dem Abschnitt „momo.json“. Abschnitt „Lernpfad“:
 
 - Form: erlaubte Felder, IDs in Kleinbuchstaben mit Bindestrich, Pflichtfelder, Satzzeichen, Symbole der Einheiten (`icon`) aus `src/lib/icons.ts`, Länge der Lernziele (`goal` einer Lektion höchstens 130, einer Einheit höchstens 160 Zeichen).
 - Sätze: Die Wörter ergeben genau die Zeichen; jedes Wort steht in einer Wortliste. `spoken` passt Silbe für Silbe zu den Wörtern; jeder Ton ist der Grundton, der neutrale Ton, eine belegte Lesung oder eine erlaubte Tonänderung (3.-Ton-Sandhi vor einem 3. Ton oder bei Verdopplung, 一 und 不 vor dem folgenden Ton). Satzzeichen in `spoken` passen zu `zh`. `alt` nutzt dieselben Wörter in anderer Folge.

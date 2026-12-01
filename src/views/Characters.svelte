@@ -1,6 +1,7 @@
 <script lang="ts">
   // „Töne“ (#/toene), Unterseite des Bereichs „Üben“ (PracticeHub.svelte), früher Teil des Tabs „Zeichen“: die vier
-  // Töne und der neutrale Ton zum Anhören, Tonpaare, Tonänderungen und die Hörübung (#/toene-ueben). Inhalte aus
+  // Töne und der neutrale Ton zum Anhören, Wortpaare, Tonänderungen und die Hörübungen (#/toene-ueben: einzelne Töne,
+  // ?art=paare: Tonpaare mit zweisilbigen Wörtern). Inhalte aus
   // content/toene.json; in den Lektionen stehen nur die konkreten Regeln am Beispiel. „Zeichen üben“ hat einen eigenen
   // Bereich (views/zeichen/).
   import Header from '../components/Header.svelte'
@@ -101,12 +102,19 @@
       </div>
     {/if}
 
+    <!-- zwei Hörübungen: einzelne Silben und Tonpaare (zweisilbige Wörter, nur wenn es geprüfte Aufnahmen gibt) -->
     <div class="dock">
       <div class="dock-inner">
-        <button class="btn primary" onclick={() => go('/toene-ueben')}>
+        <button class="btn" class:primary={!tones.pairs?.length} onclick={() => go('/toene-ueben')}>
           <Icon name="speaker" size={20} />
-          Töne üben
+          {tones.pairs?.length ? 'Einzelne Töne' : 'Töne üben'}
         </button>
+        {#if tones.pairs?.length}
+          <button class="btn primary" onclick={() => go('/toene-ueben?art=paare')}>
+            <Icon name="speaker" size={20} />
+            Tonpaare
+          </button>
+        {/if}
       </div>
     </div>
   {:else}
