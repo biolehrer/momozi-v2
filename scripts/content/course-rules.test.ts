@@ -798,6 +798,57 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
     expectProblem(c, 'h1-st01: role gibt es nur im Gespräch')
   })
 
+  it('Rollenspiel: drei Antworten zur Wahl an Zeilen der eigenen Rolle, davon passt mindestens eine nicht', () => {
+    const withChoice = () => {
+      const c = withNodes()
+      conversation(c).lines[1].choice = {
+        also: [{ id: 'h1-cv01-02b', zh: '不是。', words: ['不|bu4', '是|shi4'], spoken: 'bu2/shi4 .', de: 'Nein.' }],
+        wrong: [{ zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!', why: 'Die Lehrerin fragt, ob du Lehrer bist.' }],
+      }
+      return c
+    }
+    const choice = (c: Course) => conversation(c).lines[1].choice as { also?: Record<string, unknown>[]; wrong: Record<string, unknown>[] }
+    expect(run(withChoice()).problems).toEqual([])
+    // nur im Gespräch und nur an Zeilen der eigenen Rolle
+    let c = withChoice()
+    conversation(c).lines[0].choice = choice(c)
+    expectProblem(c, 'Zeile h1-cv01-01: choice nur an Zeilen der eigenen Rolle (role)')
+    c = withChoice()
+    story(c).lines[0].choice = { wrong: [] }
+    expectProblem(c, 'Zeile h1-st01-01: choice gibt es nur im Gespräch')
+    // genau drei Antworten, höchstens eine passt außer der Zeile, mindestens eine nicht
+    c = withChoice()
+    delete choice(c).also
+    expectProblem(c, 'choice: genau 3 Antworten zur Wahl (die Zeile, also und wrong), nicht 2')
+    c = withChoice()
+    choice(c).also!.push({ id: 'h1-cv01-02c', zh: '我不是。', words: ['我|wo3', '不|bu4', '是|shi4'], spoken: 'wo3/bu2/shi4 .', de: 'Bin ich nicht.' })
+    expectProblem(c, 'choice.also: höchstens 1 Antwort, die auch passt')
+    c = withChoice()
+    choice(c).wrong = []
+    expectProblem(c, 'choice.wrong fehlt (mindestens eine Antwort, die nicht passt)')
+    // jede Antwort wie eine Zeile geprüft, die falsche mit Begründung, alle verschieden
+    c = withChoice()
+    delete choice(c).wrong[0].why
+    expectProblem(c, 'choice.wrong[0].why fehlt')
+    c = withChoice()
+    choice(c).wrong[0].spoken = 'ni3 hao4 !'
+    expectProblem(c, 'choice.wrong[0]: ')
+    c = withChoice()
+    choice(c).wrong[0] = { ...choice(c).wrong[0], zh: '我不是老师。', words: ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/bu2/shi4/lao3 shi1 .' }
+    expectProblem(c, 'choice.wrong[0]: „我不是老师。“ steht schon unter den Antworten')
+    // die Antwort, die auch passt, hat eine eigene ID (für ihre Aufnahme), eindeutig über alle Texte und Sätze
+    c = withChoice()
+    choice(c).also![0].id = 'h1-cv01-01'
+    expectProblem(c, 'choice.also[0]: id „h1-cv01-01“ doppelt im Text')
+    c = withChoice()
+    choice(c).also![0].id = 's1'
+    expectProblem(c, 'Zeile s1: id schon vergeben')
+    // nur Wörter, die bis hierhin gelernt sind
+    c = withChoice()
+    choice(c).wrong[0] = { ...choice(c).wrong[0], zh: '谢谢！', words: ['谢谢|xie4 xie5'], spoken: 'xie4 xie5 !' }
+    expectProblem(c, 'Wort „谢谢|xie4 xie5“')
+  })
+
   it('Geschichte: reiner Erzähltext ohne Sprecher und ohne who (Dialoge gehören ins Gespräch)', () => {
     const r = run(withNodes())
     expect(r.problems).toEqual([])

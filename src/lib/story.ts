@@ -2,7 +2,8 @@
 // Reihenfolge der Daten (Verständnisfragen, Lücke, Reihenfolge, Wortpaare); im Gespräch je Sprecher eine Seite für die
 // Sprechblasen. Beim Lesen deckt Antippen eines Wortes erst sein fehlendes Pinyin auf, dann seine Bedeutung: höchstens
 // WORD_HELPS Worthilfen je Text, jede zählt als Fehler. Ganze Sätze übersetzt gibt es erst nach den Aufgaben zum
-// Nachlesen (Antippen einer Zeile). Reine Rechenlogik für views/Story.svelte.
+// Nachlesen (Antippen einer Zeile). Im Rollenspiel wählen die Lernenden an Zeilen ihrer Rolle aus drei Antworten, was
+// sie sagen (choiceDeck, shownLine, otherFitting). Reine Rechenlogik für views/Story.svelte.
 import type { ReadingText, TextGap, TextLine } from './content.ts'
 import { wordItem, type ItemId } from './memory.ts'
 import { shuffle, type Rng } from './rng.ts'
@@ -77,9 +78,51 @@ export function nextLineHelp(help: LineHelp, pinyinMissing: boolean): LineHelp {
   return help === 'pinyin' ? 'übersetzung' : 'keine'
 }
 
-/** Fortschrittsbalken: der Text zählt als ein Schritt (gelesen, sobald man zu den Aufgaben geht), jede gelöste als einer */
-export function readingShare(read: boolean, solved: number, tasks: number): number {
-  return Math.min(1, ((read ? 1 : 0) + solved) / (1 + tasks))
+/**
+ * Fortschrittsbalken: der Text zählt als ein Schritt (gelesen, sobald man zu den Aufgaben geht), jede gelöste Aufgabe
+ * als einer, im Rollenspiel auch jede beantwortete Zeile der eigenen Rolle (`turns` von `turnsTotal`)
+ */
+export function readingShare(read: boolean, solved: number, tasks: number, turns = 0, turnsTotal = 0): number {
+  return Math.min(1, ((read ? 1 : 0) + solved + turns) / (1 + tasks + turnsTotal))
+}
+
+/**
+ * Antwort zur Wahl im Rollenspiel: `key` ist die ID der Zeile oder Antwort, die passt (`line`: so steht sie dann im
+ * Gespräch), bei einer, die nicht passt, `<Zeilen-ID>:<Stelle>` mit `why`
+ */
+export interface ChoiceOption {
+  key: string
+  zh: string
+  words: string[]
+  spoken: string
+  de: string
+  fits: boolean
+  why?: string
+  line?: TextLine
+}
+
+/** Antworten passen, die eine Zeile der eigenen Rolle haben kann: die Zeile selbst und `choice.also` (mit ihrem Sprecher) */
+export function fittingLines(line: TextLine): TextLine[] {
+  const { choice, ...own } = line
+  return [own, ...(choice?.also ?? []).map((alt) => ({ ...alt, who: line.who }))]
+}
+
+/** die drei Antworten einer Zeile mit `choice`, gemischt; ohne `choice` keine */
+export function choiceDeck(line: TextLine, rng: Rng): ChoiceOption[] {
+  if (!line.choice) return []
+  const fitting = fittingLines(line).map((l): ChoiceOption => ({ key: l.id, zh: l.zh, words: l.words, spoken: l.spoken, de: l.de, fits: true, line: l }))
+  const wrong = line.choice.wrong.map((w, i): ChoiceOption => ({ key: `${line.id}:${i}`, zh: w.zh, words: w.words, spoken: w.spoken, de: w.de, fits: false, why: w.why }))
+  return shuffle([...fitting, ...wrong], rng)
+}
+
+/** so steht die Zeile im Gespräch: nach der Wahl die gewählte Antwort (`chosen`: ihre ID), sonst die Zeile selbst */
+export function shownLine(line: TextLine, chosen?: string): TextLine {
+  return fittingLines(line).find((l) => l.id === chosen) ?? fittingLines(line)[0]
+}
+
+/** was nach der Wahl außerdem gepasst hätte („Auch richtig“): die übrigen passenden Antworten */
+export function otherFitting(line: TextLine, chosen: string): TextLine[] {
+  return line.choice ? fittingLines(line).filter((l) => l.id !== chosen) : []
 }
 
 /**

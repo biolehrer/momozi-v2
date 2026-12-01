@@ -176,7 +176,34 @@
           ],
           "spoken": "wo2/xiang3/chi1/bao1 zi5 .",
           "de": "Ich hätte gern Baozi.",
-          "lit": "Ich möchte Baozi essen."
+          "lit": "Ich möchte Baozi essen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我想吃。",
+                "words": [
+                  "我|wo3",
+                  "想|xiang3",
+                  "吃|chi1"
+                ],
+                "spoken": "wo2/xiang3/chi1 .",
+                "de": "Ich möchte essen.",
+                "why": "Damit sagst du nur, dass du essen möchtest. Haoran fragt aber mit 什么, was du essen möchtest."
+              },
+              {
+                "zh": "我想喝茶。",
+                "words": [
+                  "我|wo3",
+                  "想|xiang3",
+                  "喝|he1",
+                  "茶|cha2"
+                ],
+                "spoken": "wo2/xiang3/he1/cha2 .",
+                "de": "Ich möchte Tee trinken.",
+                "why": "Haoran fragt, was du essen möchtest (吃), nicht was du trinken möchtest (喝)."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv02-03",
@@ -200,7 +227,37 @@
             "个|ge4"
           ],
           "spoken": "liang3/ge5 .",
-          "de": "Zwei."
+          "de": "Zwei.",
+          "choice": {
+            "also": [
+              {
+                "id": "h1-cv02-04b",
+                "zh": "我要两个。",
+                "words": [
+                  "我|wo3",
+                  "要|yao4",
+                  "两|liang3",
+                  "个|ge4"
+                ],
+                "spoken": "wo3/yao4/liang3/ge5 .",
+                "de": "Ich nehme zwei.",
+                "lit": "Ich will zwei."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "我两岁。",
+                "words": [
+                  "我|wo3",
+                  "两|liang3",
+                  "岁|sui4"
+                ],
+                "spoken": "wo2/liang3/sui4 .",
+                "de": "Ich bin zwei Jahre alt.",
+                "why": "So sagst du dein Alter. Haoran fragt aber mit 几个, wie viele Baozi du möchtest."
+              }
+            ]
+          }
         },
         {
           "id": "h1-cv02-05",
@@ -232,7 +289,39 @@
           ],
           "spoken": "wo3/bu4/he1/cha2 , wo3/yao4/yi4/bei1/niu2 nai3 .",
           "de": "Nein, keinen Tee. Ich nehme ein Glas Milch.",
-          "lit": "Ich trinke nicht Tee, ich will ein Glas Milch."
+          "lit": "Ich trinke nicht Tee, ich will ein Glas Milch.",
+          "choice": {
+            "also": [
+              {
+                "id": "h1-cv02-06b",
+                "zh": "好，我要一杯茶。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "要|yao4",
+                  "一|yi1",
+                  "杯|bei1",
+                  "茶|cha2"
+                ],
+                "spoken": "hao3 , wo3/yao4/yi4/bei1/cha2 .",
+                "de": "Gern, eine Tasse Tee.",
+                "lit": "Gut, ich will eine Tasse Tee."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "我没有茶。",
+                "words": [
+                  "我|wo3",
+                  "没有|mei2 you3",
+                  "茶|cha2"
+                ],
+                "spoken": "wo3/mei2 you3/cha2 .",
+                "de": "Ich habe keinen Tee.",
+                "why": "Haoran fragt, was du trinken möchtest, nicht ob du Tee hast. Ablehnen geht mit 不 (我不喝茶), nicht mit 没有."
+              }
+            ]
+          }
         }
       ],
       "questions": [
@@ -246,13 +335,14 @@
           "answer": 0
         },
         {
-          "q": "Was möchte Lena trinken?",
+          "q": "Was schlägt Haoran zum Trinken vor?",
           "options": [
-            "Milch",
             "Tee",
+            "Milch",
             "Wasser"
           ],
-          "answer": 0
+          "answer": 0,
+          "at": "h1-cv02-05"
         }
       ],
       "reviewed": {
