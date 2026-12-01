@@ -35,10 +35,11 @@ export const PALETTE: Record<PersonId, Palette> = {
   lena: { skin: '#f7d6bd', hair: '#b77b45', hairHi: '#d49a5f', brow: '#6b4326', top: '#fff8ee', top2: '#34507a', acc: '#f0b93e' },
   // Peking, singt gern: langes schwarzes Haar zum Pferdeschwanz, gerader Pony, roter Haargummi, Pulli in Flieder
   xinyi: { skin: '#f6d5b8', hair: '#2e2523', hairHi: '#5a4842', brow: '#2e2523', top: '#a990c8', top2: '#8a70ad', acc: '#d2463c' },
-  // arbeitet in einer Firma: kurzes schwarzes Haar mit Tolle, hellblaues Hemd mit Kragen
+  // arbeitet in einer Firma: kurzes schwarzes Haar mit Seitenscheitel, hellblaues Hemd mit Kragen
   haoran: { skin: '#f0caa6', hair: '#262020', hairHi: '#4e4240', brow: '#262020', top: '#a9c9e9', top2: '#eef5fc', acc: '#a9c9e9' },
-  // Arzt aus München, 35: dunkelblondes kurzes Haar, kurzer Bart, grüner Pullover über weißem Kragen
-  paul: { skin: '#f5d0b3', hair: '#9a6b3c', hairHi: '#b98950', brow: '#6e4a2a', top: '#4f7d5e', top2: '#fbf7f0', acc: '#4f7d5e' },
+  // Arzt aus München, 35: kurzes dunkelbraunes Haar mit Tolle (deutlich dunkler als Lenas, damit er nicht wie ihr Bruder
+  // aussieht), kurzer Bart, grüner Pullover über weißem Kragen
+  paul: { skin: '#f5d0b3', hair: '#5e3c25', hairHi: '#7f573a', brow: '#4a2e1c', top: '#4f7d5e', top2: '#fbf7f0', acc: '#4f7d5e' },
 }
 
 /** Paletten-Schlüssel als CSS-Variablen (--p-skin, --p-hair, …) */
@@ -148,19 +149,27 @@ const xinyi: Drawing = {
     `<path class="acc o" d="${X_TIE}"/>`,
 }
 
-// ---------- Haoran ----------
-// kurzes Haar mit Tolle vorn, Scheitel links, die Ohren frei
-const H_HAIR =
+// ---------- kurze Haarschnitte (Haoran, Paul) ----------
+// Tolle vorn, Scheitel links, die Ohren frei
+const QUIFF =
   'M31.2 58C28.4 38 39 22.6 55 20.4C57.6 15.4 64.4 13 71.6 15C69.4 16.2 68.4 17.8 68.4 19.8' +
   'C83 22.4 92.6 36 88.8 58C88 52 86.4 47.4 83.6 44.2C78.6 46 72.6 45.6 67.4 42.4' +
   'C62 46.2 53.4 47.6 45.6 46.2C42 47.4 38.6 50 36.6 53.4C35.4 50.4 35 47.6 35.6 45C33 48.4 31.8 52.6 31.2 58Z'
-const H_STRANDS = ['M50 27Q57.4 23 66 24.4', 'M73 27.4Q81 30.6 85 37.6']
+const QUIFF_STRANDS = ['M50 27Q57.4 23 66 24.4', 'M73 27.4Q81 30.6 85 37.6']
+// glatt mit Seitenscheitel rechts
+const SIDE_PART =
+  'M31.2 58C28 37 41 22 60 21.6C79 21.2 92 37 88.8 58C88 52.4 86.6 48.6 84.4 45.6' +
+  'C80.6 43.6 76.4 40.4 73.6 36.6C66.6 42.6 55.2 46.4 43 46.4C39.8 48.6 37.6 51.6 36.4 55C35.6 52.2 35.4 49.4 35.8 46.8C33.6 50 32 53.6 31.2 58Z'
+const SIDE_PART_STRANDS = ['M45 30.6Q55 25.6 66 26.6', 'M78 29.6Q84 33.6 86.6 39.6']
+
+// ---------- Haoran ----------
+// kurzes, glattes Haar mit Seitenscheitel (Nutzer am 1.12.: Haarschnitte von Haoran und Paul getauscht), hellblaues Hemd
 const H_SHIRT_COLLAR = 'M49.8 87.4L60 97.4L70.2 87.4L74.4 92.2L66.6 101.2L60 97.4L53.4 101.2L45.6 92.2Z'
 const H_PLACKET = 'M60 97.4V116.5'
 const H_BUTTONS = [ell(60, 105, 1.3, 1.3), ell(60, 113, 1.3, 1.3)]
 
 const haoran: Drawing = {
-  outline: [...EARS, BODY_M, FACE, H_HAIR],
+  outline: [...EARS, BODY_M, FACE, SIDE_PART],
   fill: () =>
     `<path class="top o" d="${BODY_M}"/>` +
     `<path class="placket" d="${H_PLACKET}"/>` +
@@ -175,16 +184,12 @@ const haoran: Drawing = {
     eyes() +
     NOSE +
     MOUTH +
-    `<path class="hair o" d="${H_HAIR}"/>` +
-    H_STRANDS.map((d) => `<path class="strand" d="${d}"/>`).join(''),
+    `<path class="hair o" d="${SIDE_PART}"/>` +
+    SIDE_PART_STRANDS.map((d) => `<path class="strand" d="${d}"/>`).join(''),
 }
 
 // ---------- Paul ----------
-// kurzes, glattes Haar mit Seitenscheitel rechts; kurzer Bart entlang des Kinns, der Mund bleibt frei
-const P_HAIR =
-  'M31.2 58C28 37 41 22 60 21.6C79 21.2 92 37 88.8 58C88 52.4 86.6 48.6 84.4 45.6' +
-  'C80.6 43.6 76.4 40.4 73.6 36.6C66.6 42.6 55.2 46.4 43 46.4C39.8 48.6 37.6 51.6 36.4 55C35.6 52.2 35.4 49.4 35.8 46.8C33.6 50 32 53.6 31.2 58Z'
-const P_STRANDS = ['M45 30.6Q55 25.6 66 26.6', 'M78 29.6Q84 33.6 86.6 39.6']
+// kurzes braunes Haar mit Tolle; kurzer Bart entlang des Kinns, der Mund bleibt frei
 const P_BEARD =
   'M30.8 62C31.6 77.4 43.6 88.6 60 88.6C76.4 88.6 88.4 77.4 89.2 62' +
   'C87.4 70.4 83.4 76 77.6 78.4C72.6 80.4 67.6 79.4 64 80.6Q60 82.2 56 80.6C52.4 79.4 47.4 80.4 42.4 78.4C36.6 76 32.6 70.4 30.8 62Z'
@@ -192,7 +197,7 @@ const P_SWEATER_NECK = 'M47 88.6Q60 101 73 88.6'
 const P_COLLAR = 'M51.2 89.6L60 98.4L68.8 89.6L72 93.4L66.4 99.6L60 98.4L53.6 99.6L48 93.4Z'
 
 const paul: Drawing = {
-  outline: [...EARS, BODY_M, FACE, P_BEARD, P_HAIR],
+  outline: [...EARS, BODY_M, FACE, P_BEARD, QUIFF],
   fill: () =>
     `<path class="top o" d="${BODY_M}"/>` +
     `<path class="rib" d="${P_SWEATER_NECK}"/>` +
@@ -207,8 +212,8 @@ const paul: Drawing = {
     eyes() +
     NOSE +
     MOUTH +
-    `<path class="hair o" d="${P_HAIR}"/>` +
-    P_STRANDS.map((d) => `<path class="strand" d="${d}"/>`).join(''),
+    `<path class="hair o" d="${QUIFF}"/>` +
+    QUIFF_STRANDS.map((d) => `<path class="strand" d="${d}"/>`).join(''),
 }
 
 const DRAWINGS: Record<PersonId, Drawing> = { lena, xinyi, haoran, paul }
