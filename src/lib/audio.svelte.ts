@@ -397,6 +397,16 @@ export function wordAudioUrl(key: string, main = false): string | undefined {
 
 export const hasWordAudio = (key: string) => !!wordAudioUrl(key)
 
+/**
+ * Datei eines Wortes in der Audiodatenbank (relativ zu AUDIO_BASE), wie wordAudioUrl in der gewählten Stimme oder mit
+ * `main` in der Hauptstimme; ohne die vorläufige Aussprache. Für Übungen, die nur geprüfte Aufnahmen spielen
+ * (Tonpaare, lib/tone-pairs.ts).
+ */
+export function wordAudioFile(key: string, main = false): string | undefined {
+  void audio.stamp
+  return wordEntry(key, main)?.f
+}
+
 /** Stammt die Aufnahme aus der vorläufigen Quelle? */
 export function isProvisionalWord(key: string): boolean {
   void audio.stamp
@@ -692,9 +702,9 @@ function source(c: AudioContext, url: string, buffer: AudioBuffer): AudioBufferS
   return src
 }
 
-/** Ein Wort abspielen (Schlüssel wie wordKey) */
-export function playKey(key: string) {
-  return playOne(key, () => wordAudioUrl(key))
+/** Ein Wort abspielen (Schlüssel wie wordKey); `main`: in der Hauptstimme, auch wenn eine andere gewählt ist */
+export function playKey(key: string, main = false) {
+  return playOne(key, () => wordAudioUrl(key, main))
 }
 
 /** Eine Silbe mit Ton abspielen („ba1“); `audio.playing` ist dabei „p:ba1“ */
