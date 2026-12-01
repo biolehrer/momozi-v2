@@ -160,7 +160,7 @@
     const placement = isPlacement ? planForPlacement(data, skipped, check, seed) : undefined
     if (placement) unitOf = placement.unitOf
     const planned = lesson
-      ? planForLesson(data, index, items, Date.now(), check, seed, round)
+      ? planForLesson(data, index, items, Date.now(), check, seed, round, round === 'mix' ? learnedContent(data.path, partsDoneOf) : undefined)
       : training || unitTraining
         ? planForTraining(data, trained, check, seed)
         : isReview

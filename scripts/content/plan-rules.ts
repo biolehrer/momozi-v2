@@ -1,5 +1,5 @@
-// Satzbau in jeder Runde: plant jeden Teil jeder Lektion, die gemischte Runde einer Lektion mit Teilen und jedes
-// Training so, wie die App es tut (src/lib/lesson/setup.ts), mit und ohne Aufnahmen und mit mehreren Startwerten.
+// Satzbau in jeder Runde: plant jeden Teil jeder Lektion, die gemischte Runde einer Lektion mit Teilen (auch mit dem
+// ganzen Pfad geschafft, dann mit Sätzen zu ihren Regeln aus anderen Lektionen) und jedes Training so, wie die App es tut (src/lib/lesson/setup.ts), mit und ohne Aufnahmen und mit mehreren Startwerten.
 // Jede Runde mit Sätzen, die sich bauen lassen (mindestens zwei Wörter), muss Satzbau enthalten, den ersten spätestens
 // zur Hälfte ihrer geschätzten Dauer (SECONDS in src/lib/lesson/plan.ts): Wer eine Runde nur halb schafft, soll
 // trotzdem Sätze gebaut haben (Rückmeldung des Nutzers vom 29.11.2026). Außerdem nie öfter als MAX_PRODUCE_RUN-mal
@@ -136,6 +136,7 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
       }
     }
   }
+  const all = learnedContent(c.path, () => Infinity)
   c.path.forEach((lesson, index) => {
     // der Abschlusstest stellt seine Aufgaben selbst zusammen (unten)
     if (lesson.kind === 'test') return
@@ -144,6 +145,9 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     if (parts.length > 1) list.push('mix')
     for (const r of list)
       check(`${lesson.id} ${r === 'mix' ? 'gemischte Runde' : `Teil ${r + 1}`}`, (audio, seed) => planForLesson(c, index, [], 0, audio, seed, r))
+    // gemischte Runde einer neuen Lektion, wenn man alles hatte: mit Sätzen zu ihren Regeln aus anderen Lektionen
+    if (parts.length > 1 && lesson.kind === 'neu')
+      check(`${lesson.id} gemischte Runde (ganzer Pfad geschafft)`, (audio, seed) => planForLesson(c, index, [], 0, audio, seed, 'mix', all))
   })
   const nodes = buildNodes(c.lessonFiles, c.path)
   const steps = pathSteps(c.path, nodes)
@@ -151,7 +155,6 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     check(node.id, (audio, seed) => planForTraining(c, trainingLessons(steps, node), audio, seed))
   // Grammatik üben: gleich nach dem Teil mit der Regel (alles davor geschafft, von ihrer Lektion bis zu diesem Teil)
   let rules = 0
-  const all = learnedContent(c.path, () => Infinity)
   for (const [id, src] of ruleSources(c.path)) {
     if (!c.grammar.has(id)) continue
     rules++
