@@ -1,0 +1,25 @@
+{
+  "reviewed": { "by": "Claude", "date": "2026-12-01" },
+  "title": "Pinyin und Töne",
+  "summary": "Pinyin zeigt, wie ein Zeichen klingt. Dazu hat fast jede Silbe einen von vier Tönen, und der gehört zur Bedeutung.",
+  "intro": [
+    "Chinesisch schreibt man mit Zeichen, jedes steht für eine Silbe. Wie ein Zeichen klingt, sieht man ihm meist nicht an. Darum steht in der App Pinyin darüber, die offizielle Umschrift in lateinischen Buchstaben.",
+    "Viele Buchstaben klingen darin anders als im Deutschen. Hör dir diese an:"
+  ],
+  "sounds": [
+    { "form": "x", "text": "wie ch in „ich“, nie „ks“", "listen": "xie4" },
+    { "form": "q", "text": "etwa „tch“ mit dem ch aus „ich“, mit Hauch, nie „kw“", "listen": "qu4" },
+    { "form": "zh", "text": "wie „dsch“ in „Dschungel“, ohne Hauch", "listen": "zhong1" },
+    { "form": "c", "text": "wie z in „Zahn“, mit Hauch, nie k", "listen": "cai4" },
+    { "form": "e", "text": "ein o mit breiten Lippen, kein deutsches e", "listen": "he1" }
+  ],
+  "toneIntro": "Der Ton ist der Verlauf der Stimme auf einer Silbe. Bei ma ergibt jeder Ton ein anderes Wort:",
+  "tones": [
+    { "text": "hoch und gleichbleibend", "listen": "ma1", "de": "Mutter" },
+    { "text": "steigend, wie bei der Rückfrage „Was?“", "listen": "ma2", "de": "Hanf" },
+    { "text": "tief; einzeln gesprochen sinkt er und steigt am Ende wieder etwas", "listen": "ma3", "de": "Pferd" },
+    { "text": "kurz und kräftig fallend, wie ein bestimmtes „Nein!“", "listen": "ma4", "de": "schimpfen" }
+  ],
+  "toneNote": "Das Tonzeichen steht über einem Vokal der Silbe. Silben ohne Zeichen sind kurz und leicht, etwa das zweite ma in māma „Mama“.",
+  "tip": "Gründlich lernst du beides unter „Üben“: „Pinyin lernen“ geht in kurzen Etappen durch alle Laute, „Töne“ übt das Hören. Das ist freiwillig, du kannst auch gleich mit Lektion 1 anfangen."
+}

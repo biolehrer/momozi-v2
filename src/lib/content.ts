@@ -661,9 +661,10 @@ export function withoutWriting(nodes: readonly PathNodeEntry[]): PathNodeEntry[]
 export const AUSSPRACHE_ID = 'h1-aussprache'
 
 /**
- * Freiwilliger Startknoten „Aussprache“: steht vor der ersten Lektion von HSK 1 und führt zu „Pinyin lernen“ und „Töne“
- * unter „Üben“. Er sperrt nichts (optional), ist nie „Als Nächstes“ dran und bringt keine XP; sein Stand ist der von
- * „Pinyin lernen“ (Path.svelte). Ohne HSK-1-Lektion im Pfad bleiben die Knoten, wie sie sind.
+ * Freiwilliger Startknoten „Aussprache“: steht vor der ersten Lektion von HSK 1 und öffnet eine kurze Erklärkarte zu
+ * Pinyin und Tönen (content/aussprache.json, views/Aussprache.svelte), die auf „Pinyin lernen“ und „Töne“ unter „Üben“
+ * verweist. Er sperrt nichts (optional), ist nie „Als Nächstes“ dran und bringt keine XP; gelesen gilt er als
+ * geschafft. Ohne HSK-1-Lektion im Pfad bleiben die Knoten, wie sie sind.
  */
 export function withAussprache(path: readonly PathLesson[], nodes: readonly PathNodeEntry[]): PathNodeEntry[] {
   const first = path.find((l) => l.level === 1)
@@ -699,8 +700,8 @@ export function lessonRange(lessons: readonly Pick<PathLesson, 'number'>[]): str
 /**
  * Adresse eines Schritts in der App: Lektion und Training laufen als Übungsrunde (#/lektion), Geschichte und Gespräch
  * haben ihre eigene Seite zum Lesen (#/geschichte, #/gespraech), der Abschlusstest seine Prüfungsseite (#/pruefung),
- * ein Zeichen-Knoten eine Runde unter „Zeichen üben“ (#/zeichen/pfad), der Knoten „Aussprache“ „Pinyin lernen“
- * (#/pinyin)
+ * ein Zeichen-Knoten eine Runde unter „Zeichen üben“ (#/zeichen/pfad), der Knoten „Aussprache“ seine Erklärkarte
+ * (#/aussprache)
  */
 export function stepPath(step: Pick<PathStep, 'id' | 'kind'>): string {
   const page =
@@ -711,7 +712,7 @@ export function stepPath(step: Pick<PathStep, 'id' | 'kind'>): string {
         : step.kind === 'zeichen'
           ? 'zeichen/pfad'
           : 'lektion'
-  if (step.kind === 'aussprache') return '/pinyin'
+  if (step.kind === 'aussprache') return '/aussprache'
   return `/${page}?id=${encodeURIComponent(step.id)}`
 }
 

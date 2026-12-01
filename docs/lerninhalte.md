@@ -20,6 +20,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/toene.json` | Seite „Töne“ im Tab „Üben“: Erklärung der Töne, Wortpaare, Tonänderungen, Wörter für die Hörübungen (einzelne Töne und Tonpaare) |
 | `content/pinyin.json` | Bereich „Pinyin üben“ im Tab „Üben“: Etappen mit Aussprachehilfen und Hörübungen, siehe „pinyin.json“ |
 | `content/momo.json` | Momos Hinweise: kurze Erklärungen, wenn in der App etwas zum ersten Mal drankommt, siehe „momo.json“ |
+| `content/aussprache.json` | Erklärkarte des freiwilligen Knotens „Aussprache“ vor Lektion 1: Pinyin und Töne kurz erklärt, zum Anhören, siehe „aussprache.json“ |
 
 Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `保罗|bao3 luo2`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
 
@@ -86,7 +87,7 @@ Zwischen den Lektionen stehen in `lessons.json` weitere Knoten. Sie haben nur `i
 - `podcast`: ein Hörtext für zwei Stimmen mit Verständnisfragen. `id` ist die ID des Skripts in `podcasts.json`. Podcasts gibt es nur wenige. Ihre Aufnahmen kommen wie bei den Gesprächen später; bis dahin bleibt der Knoten ein Platzhalter („kommt später“): blass, ohne Start-Knopf, er hält im Pfad nichts auf und zählt nicht zum Stand der Stufe.
 - Die Knoten-IDs teilen sich den Namensraum mit den Lektions-IDs, jede gibt es nur einmal. Jeder Text steht also genau einmal im Pfad.
 - Zeichen-Knoten (`zeichen`, „Zeichen schreiben“) stehen nicht in `lessons.json`, der Pfad fügt sie selbst ein (`zeichenNodes` in `src/lib/content.ts`): hinter jedem Training einer, mit den Lektionen seit dem vorigen Training (beim ersten seit Beginn der Einheit), und einer vor dem Test der Einheit mit den Lektionen nach dem letzten Training. Die meisten Einheiten haben ein Training und damit zwei Zeichen-Knoten, eine mit zwei Trainings drei. Jeder lässt die Wörter aus `write` seiner Lektionen schreiben, reihum aus jeder Lektion, höchstens fünf Wörter mit zusammen acht Zeichen (`zeichenWords`); die Inhaltsprüfung verlangt, dass jedes Wort aus `write` darin Platz findet (`scripts/content/zeichen-rules.ts`). Der Knoten eines Trainings steht erst nach der nächsten Lektion, damit zwei Übungen nicht direkt aufeinanderfolgen, und an derselben Stelle nach Gespräch oder Geschichte; ist diese Lektion die letzte der Einheit, steht er direkt hinter ihr, damit zum Knoten vor dem Test Abstand bleibt (liegt gar nichts dazwischen, wird aus beiden einer). Ohne Test steht der letzte hinter der letzten Lektion. Lektionen ohne `write` geben keinen. Die Runde läuft unter „Zeichen üben“ (`#/zeichen/pfad`, siehe dort), zählt im Pfad wie ein Training (XP, sperrt die Schritte danach) und trägt die id des Trainings bzw. der Einheit mit `-zeichen`. Der Schalter „Zeichen schreiben im Lernpfad“ (Optionen → Zeichen und Pinyin, Einstellung `zeichenInPath`, anfangs an) nimmt sie heraus: Der Pfad läuft dann ohne sie (`withoutWriting` in `src/lib/content.ts`, gewählt in `src/lib/course.svelte.ts`), sie sperren nichts und zählen weder zur Einheit noch zu den XP der Stufe; „Zeichen üben“ bleibt. Der Text am Schalter rät freundlich, ihn an zu lassen (wer Zeichen selbst schreibt, erkennt und behält sie leichter), und nennt als Zweck: für alle, die vor allem sprechen und hören lernen wollen (Wunsch des Nutzers vom 1.12.2026).
-- Der Knoten „Aussprache“ (`aussprache`, id `h1-aussprache`) steht freiwillig ganz vorn in HSK 1, vor allen anderen Schritten von Einheit 1; auch ihn fügt der Pfad selbst ein (`withAussprache` in `src/lib/content.ts`, nur wenn es „Pinyin lernen“ mit Prüfvermerk gibt). Sein Fenster erklärt kurz Zeichen, Pinyin und die vier Töne, zeigt den Stand von „Pinyin lernen“ (ein Abschnitt je Etappe, ebenso der Ring am Knoten) und führt dorthin, dazu zu „Töne“; darunter steht, dass man auch gleich mit Lektion 1 anfangen kann. Er ist `optional`: immer offen, nie „Als Nächstes“, sperrt nichts, bringt keine XP und zählt weder zur Stufe noch zur Einheit; geschafft (gefüllt) ist er, wenn alle Etappen von „Pinyin lernen“ geschafft sind. Er ersetzt die frühere Karte „Neu im Chinesischen?“ über dem Pfad (Entscheidung des Nutzers vom 1.12.2026: eine freiwillige erste Lektion statt eines leicht übersehbaren Hinweises, keine Einführungstour). Das Symbol ist ā.
+- Der Knoten „Aussprache“ (`aussprache`, id `h1-aussprache`) steht freiwillig ganz vorn in HSK 1, vor allen anderen Schritten von Einheit 1; auch ihn fügt der Pfad selbst ein (`withAussprache` in `src/lib/content.ts`, nur wenn `content/aussprache.json` einen Prüfvermerk hat). Ein Tipp darauf öffnet ohne Fenster dazwischen seine Erklärkarte (`#/aussprache`, `src/views/Aussprache.svelte`, siehe „aussprache.json“): eine kurze Karte zum Lesen im Stil der Kultur-Karten, die einmal erklärt, was Pinyin ist, ein paar Laute und die vier Töne zum Anhören vorführt und unten auf „Üben“ verweist. Geübt wird darin nichts. Der Knoten ist `optional`: immer offen, nie „Als Nächstes“, sperrt nichts, bringt keine XP und zählt weder zur Stufe noch zur Einheit. „Gelesen“ (oder „Zu „Üben““) merkt ihn als geschafft (gefüllt), ohne Eintrag für die Tagesserie (`markNodeRead` in `src/lib/progress.svelte.ts`). Er ersetzt die frühere Karte „Neu im Chinesischen?“ über dem Pfad. Entscheidungen des Nutzers vom 1.12.2026: eine freiwillige erste Lektion statt eines leicht übersehbaren Hinweises, keine Einführungstour; dann keine ganzen Übungen im Knoten, sondern einmal alles erklärt, gelernt wird unter „Üben“ (eine erste Fassung führte über zwei Knöpfe zu „Pinyin lernen“ und „Töne“ und zeigte deren Stand). Das Symbol ist ā.
 
 Im Pfad (Reihenfolge: `pathSteps` in `src/lib/content.ts`, Zustand: `stepStates` in `src/lib/progress.ts`):
 
@@ -409,6 +410,29 @@ Eine Etappe zeigt erst ihre Laute, dann eine Runde von höchstens 10 Aufgaben, r
 Die Silbentabelle (`src/lib/pinyin-table.ts`) leitet sich aus der Silbenliste `src/lib/syllables.ts` ab, ohne die silbischen Nasale (m, n, ng, hm, hng) und ohne lo, yo und cei: 410 Silben, Anlaute als Spalten, Auslaute als Zeilen. Eine Silbe antippen spielt sie einmal, normal gesprochen; die vier Töne übt der Bereich „Töne“ (Wunsch des Nutzers vom 30.11.2026). Gespielt wird der gleichbleibende 1. Ton, solange die Aufnahme wenigstens die Silbe sicher trifft, sonst ein anderer Ton mit sicherer Aufnahme (`plainSyllableKey` in `src/lib/pinyin-table.ts`, Güte aus `w` und `q` im Abschnitt `syllables`). Silben ohne Aufnahme stehen blass.
 
 Ohne Prüfvermerk zeigt die App den Bereich nicht. Prüfregeln: `scripts/content/pinyin-rules.ts`.
+
+## aussprache.json
+
+Die Erklärkarte des Knotens „Aussprache“ vor Lektion 1 (`src/views/Aussprache.svelte`, Typen: `src/lib/aussprache.ts`): eine Karte zum Lesen, etwa eine Minute, im Stil der Kultur-Karten (Marke in Tusche „ā Aussprache · Gut zu wissen“, Kurzfassung gestrichelt, „Tipp“ unten, „Zum Lesen. Wird nicht abgefragt.“).
+
+```json
+{ "reviewed": { "by": "Claude", "date": "2026-12-01" },
+  "title": "Pinyin und Töne",
+  "summary": "Pinyin zeigt, wie ein Zeichen klingt. …",
+  "intro": ["Chinesisch schreibt man mit Zeichen, …", "Viele Buchstaben klingen darin anders als im Deutschen. Hör dir diese an:"],
+  "sounds": [ { "form": "x", "text": "wie ch in „ich“, nie „ks“", "listen": "xie4" } ],
+  "toneIntro": "Der Ton ist der Verlauf der Stimme auf einer Silbe. Bei ma ergibt jeder Ton ein anderes Wort:",
+  "tones": [ { "text": "hoch und gleichbleibend", "listen": "ma1", "de": "Mutter" } ],
+  "toneNote": "Das Tonzeichen steht über einem Vokal der Silbe. …",
+  "tip": "Gründlich lernst du beides unter „Üben“: …" }
+```
+
+- `sounds`: drei bis sechs Laute, die anders klingen als im Deutschen. `form` ist der Anlaut oder Auslaut, `text` kurz, wie er klingt (dieselben Hilfen wie in `pinyin.json`), `listen` eine Silbe zum Anhören, die ihn als Anlaut oder Auslaut hat.
+- `tones`: genau die vier Töne in Reihenfolge, alle an derselben Silbe, damit man nur den Ton sich ändern hört; `de` ist die Bedeutung der Silbe in diesem Ton (wie in `toene.json`).
+- Silben zum Anhören stehen wie in `pinyin.json` (Schlüssel der Silbentabelle, Ton 1–4) und klingen aus dem Abschnitt `syllables` der Audiodatenbank. Gewählt sind Silben mit Wortaufnahme oder erkanntem Ton; ob es die Aufnahme gibt, prüft die App beim Abspielen (ohne Aufnahme bleibt der Lautsprecher blass).
+- Zusammen höchstens 1.300 Zeichen Text, Zeilen zu Lauten und Tönen höchstens 70 Zeichen.
+
+Ohne Prüfvermerk fehlt der Knoten im Pfad. Prüfregeln: `scripts/content/aussprache-rules.ts`.
 
 ## momo.json
 

@@ -8,6 +8,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import type { LessonFile, Sentence } from '../src/lib/content.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
+import { checkAussprache } from './content/aussprache-rules.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
@@ -197,6 +198,11 @@ if (files.includes(TONES)) section('Töne', () => checkTones(TONES, readJson(TON
 const PINYIN = 'content/pinyin.json'
 if (files.includes(PINYIN)) section('Pinyin', () => checkPinyin(PINYIN, readJson(PINYIN), today))
 
+// Erklärkarte des Knotens „Aussprache“ vor Lektion 1 (Typen: src/lib/aussprache.ts, Regeln:
+// scripts/content/aussprache-rules.ts): kurz, Silben zum Anhören aus der Silbentabelle, die vier Töne an einer Silbe
+const AUSSPRACHE = 'content/aussprache.json'
+if (files.includes(AUSSPRACHE)) section('Aussprache (Knoten vor Lektion 1)', () => checkAussprache(AUSSPRACHE, readJson(AUSSPRACHE), today))
+
 // Momos Hinweise (Auslöser und Typen: src/lib/momo/hints.ts, Regeln: scripts/content/momo-rules.ts). Chinesisch darin
 // aus den HSK-Listen und Zusatzwörtern; {lektion:…} nur mit Grammatikpunkten, die eine Lektion einführt.
 const MOMO = 'content/momo.json'
@@ -283,6 +289,7 @@ section('Abdeckung', () => ({
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,
+    /^content\/aussprache\.json$/,
     /^content\/momo\.json$/,
     /^public\/data\/speech\/silben\.json$/,
   ]),
