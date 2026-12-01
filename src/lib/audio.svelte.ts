@@ -318,10 +318,11 @@ function latest(resolve: () => string | undefined): Promise<{ url: string; data:
 const PRUNED_KEY = 'm2-audio-pruned'
 
 /**
- * Einmal je neuem Stand der Datenbank: gespeicherte Aufnahmen entfernen, die der Index nicht mehr nennt. Ist eine
- * Variante gewählt, zählen ihre Wörter mit, und aufgeräumt wird erst, wenn ihr Index geladen ist; sonst gingen ihre
- * gespeicherten Aufnahmen verloren. Mit der Hauptstimme fallen gespeicherte Aufnahmen einer Variante beim nächsten
- * neuen Stand weg.
+ * Einmal je neuem Stand der Datenbank (und der gewählten Variante): gespeicherte Aufnahmen entfernen, die der Index
+ * nicht mehr nennt. Ist eine Variante gewählt, zählen ihre Wörter mit, und aufgeräumt wird erst, wenn ihr Index geladen
+ * ist; sonst gingen ihre gespeicherten Aufnahmen verloren. Zurück bei der Hauptstimme fallen gespeicherte Aufnahmen der
+ * Variante spätestens beim nächsten neuen Stand weg, meist schon beim nächsten Start (wenn zuletzt mit ihr aufgeräumt
+ * wurde, siehe pruneStamp).
  */
 async function pruneAudioCache(idx: AudioIndex) {
   if (typeof caches === 'undefined') return
