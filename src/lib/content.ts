@@ -504,49 +504,66 @@ export function zeichenWords(lessons: readonly Pick<Lesson, 'write'>[]): string[
   return out
 }
 
-/** Ab so vielen neuen Lektionen gilt eine Einheit als lang und bekommt zwei Zeichen-Knoten statt einem */
-export const ZEICHEN_LONG_UNIT = 6
-
 /**
- * Zeichen schreiben im Pfad: Jede Einheit mit Wörtern zum Schreiben (Feld `write` ihrer Lektionen) bekommt einen Knoten
- * „zeichen“, eine lange Einheit (ab ZEICHEN_LONG_UNIT neuen Lektionen) zwei. Jeder lässt ein paar Wörter aus den
- * Lektionen davor schreiben (zeichenWords). Er steht hinter dem Training der Einheit (bei zweien hinter den letzten
- * beiden), und zwar erst nach der nächsten Lektion, damit zwei Übungen nicht direkt aufeinanderfolgen; kommt in der
- * Einheit keine Lektion mehr, direkt hinter dem Training. Ein Zeichen-Knoten deckt die Lektionen seit dem vorigen ab.
- * Hat die Einheit kein Training mit Wörtern zum Schreiben davor, steht ein Knoten mit Wörtern aus der ganzen Einheit
- * vor ihrem Test. An derselben Stelle wie andere Knoten kommt er nach ihnen. Die id leitet sich vom Training oder von
- * der Einheit ab, damit der Lernstand am Knoten hängen bleibt. Gibt alle Knoten in Pfad-Reihenfolge zurück.
+ * Zeichen schreiben im Pfad: Jede Einheit bekommt hinter jedem Training einen Knoten „zeichen“ mit Wörtern aus den
+ * Lektionen seit dem vorigen Training (beim ersten: seit Beginn der Einheit), und zwar erst nach der nächsten Lektion,
+ * damit zwei Übungen nicht direkt aufeinanderfolgen; kommt in der Einheit keine Lektion mehr, direkt hinter dem Training.
+ * Dazu kommt einer vor dem Test der Einheit mit den Lektionen nach dem letzten Training (ohne Training: mit der ganzen
+ * Einheit; ohne Test: hinter ihrer letzten Lektion). So schreibt jede Einheit etwa gleich viel, und `write` jeder Lektion
+ * gehört zu genau einem Knoten. Jeder Knoten nimmt ein paar Wörter daraus (zeichenWords); Lektionen ohne Wörter zum
+ * Schreiben geben keinen. An derselben Stelle wie andere Knoten kommt er nach ihnen. Nur wenn die nächste Lektion nach
+ * dem Training die letzte der Einheit ist, steht der Knoten des Trainings direkt hinter ihr (vor Gespräch und Geschichte),
+ * damit er nicht unmittelbar vor dem Knoten am Ende steht; liegt dann gar nichts dazwischen, wird aus beiden einer. Die id
+ * leitet sich vom Training oder von der Einheit ab, damit der Lernstand am Knoten hängen bleibt. Gibt alle Knoten in
+ * Pfad-Reihenfolge zurück.
  */
 export function zeichenNodes(path: readonly PathLesson[], nodes: readonly PathNodeEntry[]): PathNodeEntry[] {
   const added: PathNodeEntry[] = []
+  /** Knoten, die an ihrer Stelle vor den Knoten aus lessons.json stehen */
+  const early = new Set<PathNodeEntry>()
   for (const u of unitStepsOf(pathSteps(path, nodes))) {
     const lessons = u.steps.filter((s): s is PathLesson => s.kind === 'neu')
-    const max = lessons.length >= ZEICHEN_LONG_UNIT ? 2 : 1
-    const trainings = u.steps.filter((s): s is PathNodeEntry => s.kind === 'training').slice(-max)
-    const own: PathNodeEntry[] = []
-    let from = -1
-    for (const t of trainings) {
-      const until = u.steps.indexOf(t)
-      const covered = lessons.filter((l) => {
+    const between = (from: number, until: number) =>
+      lessons.filter((l) => {
         const i = u.steps.indexOf(l)
         return i > from && i < until
       })
+    const lastLesson = lessons[lessons.length - 1]
+    let prev: { training: PathNodeEntry; at: number; covered: PathLesson[]; node: PathNodeEntry } | undefined
+    let from = -1
+    for (const t of u.steps.filter((s): s is PathNodeEntry => s.kind === 'training')) {
+      const until = u.steps.indexOf(t)
+      const covered = between(from, until)
       from = until
       const after = path[t.at]
-      const at = after && after.kind === 'neu' && after.level === t.level && after.unitId === t.unitId ? t.at + 1 : t.at
+      const next = after && after.kind === 'neu' && after.level === t.level && after.unitId === t.unitId ? after : undefined
+      const at = next ? t.at + 1 : t.at
       const node = zeichenNode(t, `${t.id}-zeichen`, at, covered)
-      if (node) own.push(node)
+      prev = undefined
+      if (!node) continue
+      added.push(node)
+      if (next && next === lastLesson) early.add(node)
+      prev = { training: t, at, covered, node }
     }
-    if (!own.length) {
-      const test = u.steps.find((s): s is PathLesson => s.kind === 'wiederholung')
-      const last = lessons[lessons.length - 1]
-      const node = last && zeichenNode(last, `${u.id}-zeichen`, test ? test.index : last.index + 1, lessons)
-      if (node) own.push(node)
+    const rest = between(from, u.steps.length)
+    const last = rest[rest.length - 1]
+    if (!last) continue
+    const test = u.steps.find((s): s is PathLesson => s.kind === 'wiederholung')
+    const at = test ? test.index : last.index + 1
+    const others = nodes.some((n) => n.at === at)
+    if (prev && prev.at === at && !(early.has(prev.node) && others)) {
+      // direkt hintereinander: ein Knoten für beide
+      const merged = zeichenNode(prev.training, prev.node.id, at, [...prev.covered, ...rest])!
+      added[added.indexOf(prev.node)] = merged
+      if (early.delete(prev.node)) early.add(merged)
+      continue
     }
-    added.push(...own)
+    const node = zeichenNode(last, `${u.id}-zeichen`, at, rest)
+    if (node) added.push(node)
   }
-  // stabil sortiert: an derselben Stelle zuerst die Knoten aus lessons.json, dann der Zeichen-Knoten
-  return [...nodes, ...added].sort((a, b) => a.at - b.at)
+  // stabil sortiert: an derselben Stelle zuerst die Knoten aus lessons.json, dann die Zeichen-Knoten (außer early)
+  const rank = (n: PathNodeEntry) => (n.kind !== 'zeichen' ? 1 : early.has(n) ? 0 : 2)
+  return [...nodes, ...added].sort((a, b) => a.at - b.at || rank(a) - rank(b))
 }
 
 /** Zeichen-Knoten an der Stelle `at` mit Wörtern aus `lessons`, Stufe und Einheit wie `like`; ohne Wörter keiner */
