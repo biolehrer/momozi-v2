@@ -1,5 +1,6 @@
 import { getMeta, setMeta } from './db'
-import { loadAudioIndex } from './audio.svelte'
+import { loadAudioIndex, setWordVoice } from './audio.svelte'
+import { wordVoiceOf, type WordVoice } from './audio-voice'
 import { loadCourse } from './course.svelte'
 import { loadWordIndex } from './data'
 import { loadMomo } from './momo/momo.svelte'
@@ -12,6 +13,7 @@ import type { Settings, WordListInfo } from './types'
 const DEFAULT_SETTINGS: Settings = {
   theme: 'auto',
   autoplay: true,
+  voice: 'f',
   toneColors: false,
   pinyin: 'automatisch',
   textSize: DEFAULT_TEXT_SIZE,
@@ -35,8 +37,16 @@ export async function initApp() {
   // nicht ohne Schalter hängen bleibt
   const saved = await getMeta<Partial<Settings> & { showPinyin?: boolean; speak?: boolean; momo?: boolean }>('settings')
   const { showPinyin: _old, speak: _speak, momo: _momo, ...rest } = saved ?? {}
-  app.settings = { ...DEFAULT_SETTINGS, ...rest, pinyin: pinyinModeOf(saved), textSize: textSizeOf(rest.textSize) }
-  // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten
+  app.settings = {
+    ...DEFAULT_SETTINGS,
+    ...rest,
+    pinyin: pinyinModeOf(saved),
+    textSize: textSizeOf(rest.textSize),
+    voice: wordVoiceOf(rest.voice),
+  }
+  // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten. Die Stimme der Wörter steht
+  // vorher fest, damit der Index der Männerstimme gleich mitkommt
+  void setWordVoice(app.settings.voice)
   void loadAudioIndex()
   ;[app.wordLists] = await Promise.all([loadWordIndex(), refreshStreak(), loadProgress(), loadMomo()])
   await loadCourse(app.wordLists)
@@ -50,6 +60,15 @@ export async function initApp() {
 export async function saveSettings() {
   await setMeta('settings', $state.snapshot(app.settings))
   applyTheme()
+}
+
+/**
+ * Stimme der Wörter wählen (Optionen → Aussprache, Zahnrad in Lektionen). Gilt sofort; das Versprechen endet, wenn die
+ * Aufnahmen der Stimme bereitstehen (bei der Männerstimme nach dem Laden ihres Index).
+ */
+export async function setVoice(voice: WordVoice) {
+  app.settings.voice = voice
+  await Promise.all([saveSettings(), setWordVoice(voice)])
 }
 
 /**

@@ -13,8 +13,14 @@
 // (PROVISIONAL_BASE: data/audio.json und audio/<Datei>, gemischte Quellen), Sätze ohne eigene Aufnahme setzt sie aus
 // den Wort-Aufnahmen zusammen. Beides ist in der Oberfläche als vorläufig gekennzeichnet und fällt weg, sobald die
 // Datenbank die Wörter und Sätze enthält.
+//
+// Stimme der Wörter: Bietet die Datenbank eine Variante an (`variants`, bisher die Männerstimme „m“), spielt die App
+// einzelne Wörter in der gewählten Stimme (Einstellung `voice`, lib/audio-voice.ts). Den Index der Variante lädt sie nur,
+// wenn sie gewählt ist; fehlt ein Wort darin, spricht die Hauptstimme. Sätze, Gespräche und die Silbentabelle bleiben
+// bei ihren Stimmen.
 import type { CueNote } from './cue-notes'
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
+import { pickWordEntry, pruneStamp, variantCurrent, wordVariant, type VariantIndex, type VoiceVariant, type WordVoice } from './audio-voice'
 import type { Sentence } from './content'
 import { syllableFilesFromWords } from './pinyin-course'
 import { plainSyllableKey, type SyllableQuality } from './pinyin-table'
@@ -69,6 +75,8 @@ export interface AudioIndex {
    * erkannt wurde.
    */
   syllables?: Record<string, SyllableAudio>
+  /** weitere Stimmen für einzelne Wörter mit eigenem Index, etwa „m“ (Männerstimme; lib/audio-voice.ts) */
+  variants?: Record<string, VoiceVariant>
 }
 
 export interface SyllableAudio extends AudioEntry {
@@ -106,10 +114,26 @@ export const audio = $state({
 // große, unveränderliche Daten bewusst außerhalb von $state (keine tiefen Proxys)
 let index: AudioIndex | null = null
 let provisional: ProvisionalIndex | null = null
+/** gewählte Stimme der Wörter (Einstellung `voice`) und der dazu geladene Index der Variante */
+let wordVoice: WordVoice = 'f'
+let variant: { file: string; version: string; idx: VariantIndex } | null = null
 
 export function audioIndex(): AudioIndex | null {
   void audio.stamp
   return index
+}
+
+/** geladener Index der gewählten Variante (Männerstimme), sonst null */
+export function variantIndex(): VariantIndex | null {
+  void audio.stamp
+  return wordVoice !== 'f' ? (variant?.idx ?? null) : null
+}
+
+/** Bietet die Datenbank die Stimme für Wörter an? Die Hauptstimme gibt es, sobald der Index da ist */
+export function offersVoice(voice: WordVoice): boolean {
+  void audio.stamp
+  if (!index) return false
+  return voice === 'f' || !!wordVariant(index.variants, voice)
 }
 export function provisionalIndex(): ProvisionalIndex | null {
   void audio.stamp
@@ -218,7 +242,53 @@ async function refreshIndex() {
   if (!main) return
   index = main
   audio.stamp++
+  await refreshVariant()
   void pruneAudioCache(main)
+}
+
+/** läuft gerade: Laden des Index einer Variante (Datei und Stand), damit es nicht doppelt startet */
+let variantJob: { key: string; run: Promise<void> } | null = null
+
+/**
+ * Index der gewählten Variante laden, wenn er fehlt oder index.json einen neuen Stand nennt. Mit der Hauptstimme oder
+ * ohne Angebot der Datenbank fällt er weg. Schlägt das Laden fehl (etwa offline beim ersten Mal), bleibt ein älterer
+ * Stand, sonst spricht die Hauptstimme, bis der nächste Index geladen wird.
+ */
+function refreshVariant(): Promise<void> {
+  const want = wordVariant(index?.variants, wordVoice)
+  if (!want) {
+    if (variant) {
+      variant = null
+      audio.stamp++
+    }
+    return Promise.resolve()
+  }
+  if (variantCurrent(want, variant)) return Promise.resolve()
+  const key = `${want.index}@${want.version}`
+  if (variantJob?.key === key) return variantJob.run
+  const run = (async () => {
+    const idx = await fetchJson<VariantIndex>(`${AUDIO_BASE}${want.index}`, { cache: 'no-cache' })
+    // inzwischen eine andere Stimme gewählt: nicht übernehmen
+    if (!idx?.words || wordVariant(index?.variants, wordVoice)?.index !== want.index) return
+    variant = { file: want.index, version: want.version, idx }
+    audio.stamp++
+  })().finally(() => {
+    if (variantJob?.run === run) variantJob = null
+  })
+  variantJob = { key, run }
+  return run
+}
+
+/**
+ * Stimme der Wörter wählen (beim Start aus den Einstellungen, danach aus Optionen und Zahnrad). Gilt sofort; für eine
+ * Variante endet das Versprechen, sobald ihr Index geladen ist (oder das Laden fehlschlug).
+ */
+export async function setWordVoice(voice: WordVoice): Promise<void> {
+  if (voice !== wordVoice) {
+    wordVoice = voice
+    audio.stamp++
+  }
+  if (index) await refreshVariant()
 }
 
 /** Index beim Start nicht bekommen (etwa kurz nicht erreichbar): nach 5, 20 und 60 Sekunden noch einmal versuchen */
@@ -247,31 +317,55 @@ function latest(resolve: () => string | undefined): Promise<{ url: string; data:
 /** Stand der Datenbank, zu dem der Speicher zuletzt aufgeräumt wurde */
 const PRUNED_KEY = 'm2-audio-pruned'
 
-/** Einmal je neuem Stand der Datenbank: gespeicherte Aufnahmen entfernen, die der Index nicht mehr nennt */
+/**
+ * Einmal je neuem Stand der Datenbank (und der gewählten Variante): gespeicherte Aufnahmen entfernen, die der Index
+ * nicht mehr nennt. Ist eine Variante gewählt, zählen ihre Wörter mit, und aufgeräumt wird erst, wenn ihr Index geladen
+ * ist; sonst gingen ihre gespeicherten Aufnahmen verloren. Zurück bei der Hauptstimme fallen gespeicherte Aufnahmen der
+ * Variante spätestens beim nächsten neuen Stand weg, meist schon beim nächsten Start (wenn zuletzt mit ihr aufgeräumt
+ * wurde, siehe pruneStamp).
+ */
 async function pruneAudioCache(idx: AudioIndex) {
   if (typeof caches === 'undefined') return
+  const want = wordVariant(idx.variants, wordVoice)
+  const kept = want && variant?.file === want.index ? variant : null
+  if (want && !kept) return
+  const stamp = pruneStamp(idx.version, kept ?? undefined)
   try {
-    if (localStorage.getItem(PRUNED_KEY) === idx.version) return
+    if (localStorage.getItem(PRUNED_KEY) === stamp) return
   } catch {
     /* ohne localStorage: jedes Mal prüfen */
   }
   try {
     const base = new URL(AUDIO_BASE, location.href).href
-    const files = [...Object.values(idx.words), ...Object.values(idx.sentences ?? {}), ...Object.values(idx.syllables ?? {})]
+    const files = [
+      ...Object.values(idx.words),
+      ...Object.values(idx.sentences ?? {}),
+      ...Object.values(idx.syllables ?? {}),
+      ...Object.values(kept?.idx.words ?? {}),
+    ]
     const current = new Set(files.map((e) => new URL(e.f, base).href))
     const cache = await caches.open(CACHE.audio)
     const cached = (await cache.keys()).map((r) => r.url)
     await Promise.all(staleAudioUrls(cached, base, current).map((u) => cache.delete(u)))
-    localStorage.setItem(PRUNED_KEY, idx.version)
+    localStorage.setItem(PRUNED_KEY, stamp)
   } catch {
     /* Aufräumen ist nur Ordnung: beim nächsten Start noch einmal */
   }
 }
 
-/** Adresse der Aufnahme eines Wortes: eigene Datenbank zuerst, sonst vorläufig aus Momozì */
-export function wordAudioUrl(key: string): string | undefined {
+/** Eintrag eines Wortes in der gewählten Stimme; `main`: immer die Hauptstimme (für zusammengesetzte Sätze) */
+function wordEntry(key: string, main = false): AudioEntry | undefined {
+  const words = !main && wordVoice !== 'f' ? variant?.idx.words : undefined
+  return pickWordEntry(key, index?.words, words)
+}
+
+/**
+ * Adresse der Aufnahme eines Wortes in der gewählten Stimme: eigene Datenbank zuerst, sonst vorläufig aus Momozì.
+ * `main`: in der Hauptstimme, etwa für Sätze, die die App aus Wörtern zusammensetzt.
+ */
+export function wordAudioUrl(key: string, main = false): string | undefined {
   void audio.stamp
-  const e = index?.words[key]
+  const e = wordEntry(key, main)
   if (e) return `${AUDIO_BASE}${e.f}`
   const p = provisional?.words[key]
   if (p) return `${PROVISIONAL_BASE}audio/${p.f}`
@@ -360,7 +454,7 @@ export function audioFiles(
   void audio.stamp
   const out = new Map<string, number>()
   for (const k of keys) {
-    const e = index?.words[k]
+    const e = wordEntry(k)
     if (e) out.set(`${AUDIO_BASE}${e.f}`, wordFileBytes(e.d))
     else {
       const u = wordAudioUrl(k)
@@ -464,10 +558,13 @@ function load(url: string): Promise<AudioBuffer> {
   return p
 }
 
-/** Aufnahmen vorab laden und dekodieren (nächste Übungen), damit sie beim Erscheinen sofort abspielen */
-export function preloadKeys(keys: Iterable<string>) {
+/**
+ * Aufnahmen vorab laden und dekodieren (nächste Übungen), damit sie beim Erscheinen sofort abspielen; `main`: in der
+ * Hauptstimme (Wörter eines zusammengesetzten Satzes)
+ */
+export function preloadKeys(keys: Iterable<string>, main = false) {
   for (const k of keys) {
-    if (wordAudioUrl(k)) latest(() => wordAudioUrl(k)).then(({ url, data }) => gainFor(url, data), () => {})
+    if (wordAudioUrl(k, main)) latest(() => wordAudioUrl(k, main)).then(({ url, data }) => gainFor(url, data), () => {})
   }
 }
 
@@ -479,7 +576,7 @@ export function preloadSyllables(keys: Iterable<string>) {
 
 export function preloadSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>) {
   if (sentenceFile(s)) latest(() => sentenceAudioUrl(s)).catch(() => {})
-  else preloadKeys(s.words)
+  else preloadKeys(s.words, true)
 }
 
 export function stopAudio() {
@@ -630,8 +727,8 @@ export function playWord(w: Word) {
 
 /**
  * Satz abspielen: eigene Aufnahme, wenn sie zum Satz passt – sonst vorläufig aus den Wort-Aufnahmen zusammengesetzt
- * (lückenlos auf der Uhr des AudioContext geplant, mit kurzer, gleichmäßiger Pause). `audio.activeWord` zeigt das
- * Wort, das gerade zu hören ist.
+ * (lückenlos auf der Uhr des AudioContext geplant, mit kurzer, gleichmäßiger Pause), immer in der Hauptstimme, damit
+ * ein Satz nicht zwei Stimmen mischt. `audio.activeWord` zeigt das Wort, das gerade zu hören ist.
  */
 export async function playSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>) {
   if (!canPlaySentence(s)) return
@@ -653,7 +750,7 @@ export async function playSentence(s: Pick<Sentence, 'id' | 'spoken' | 'words'>)
       watch(c, src, t, t + buffer.duration, times?.map(([start]) => t + start / 1000))
       return
     }
-    const loaded = await Promise.all(s.words.map((k) => latest(() => wordAudioUrl(k))))
+    const loaded = await Promise.all(s.words.map((k) => latest(() => wordAudioUrl(k, true))))
     if (!(await running(c))) return
     stopAudio()
     const t0 = startTime(c, 0.05)
