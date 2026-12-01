@@ -1,7 +1,8 @@
 // Lerninhalte laden: Lektionen, Sätze und Grammatik (content/hskN/*.json – beim Build als eigene kleine Dateien
 // gebündelt und vom Service Worker offline gespeichert), dazu die HSK-Wortlisten und die Zusatzwörter.
 // In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und die Bereiche Töne (content/toene.json) und
-// Pinyin (content/pinyin.json) nur mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
+// Pinyin (content/pinyin.json) sowie die Erklärkarte des Knotens „Aussprache“ (content/aussprache.json) nur mit gültigem
+// Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
 // (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
 // Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren Übungssätze je
 // Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum Abschluss jeder Einheit
@@ -39,6 +40,7 @@ import { recapsOf, unitCounts, type UnitCount } from './recap'
 // Kreis mit state.svelte.ts (lädt den Kurs): `app` wird erst in den Gettern unten gelesen, nach dem Laden aller Module
 import { app } from './state.svelte'
 import type { CourseIndex } from './lesson/setup'
+import type { AusspracheFile } from './aussprache'
 import type { PinyinFile } from './pinyin-course'
 import type { ToneFile } from './tones'
 import { wordKey, type Word, type WordListInfo } from './types'
@@ -57,6 +59,8 @@ export interface Course extends CourseIndex {
   tones: ToneFile | null
   /** Bereich „Pinyin üben“ (content/pinyin.json), nur mit Prüfvermerk */
   pinyin: PinyinFile | null
+  /** Erklärkarte des Knotens „Aussprache“ vor Lektion 1 (content/aussprache.json), nur mit Prüfvermerk */
+  aussprache: AusspracheFile | null
   /** Training, Geschichte, Gespräch, Podcast und Zeichen-Knoten im Pfad (ohne Zeichen-Knoten, wenn der Schalter aus ist) */
   readonly nodes: PathNodeEntry[]
   /** Lektionen und Knoten in Pfad-Reihenfolge, ebenso */
@@ -128,6 +132,8 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   }
   const tones = await content<ToneFile>('/content/toene.json')
   const pinyin = await content<PinyinFile>('/content/pinyin.json')
+  const ausspracheFile = await content<AusspracheFile>('/content/aussprache.json')
+  const aussprache = ausspracheFile && isReviewed(ausspracheFile.reviewed) ? ausspracheFile : null
 
   const lessonFiles: LessonFile[] = []
   const sentences = new Map<string, Sentence>()
@@ -172,8 +178,8 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     .map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
   // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte); ist „Zeichen
   // schreiben im Lernpfad“ aus (Optionen), läuft der Pfad ohne sie. Beide Fassungen stehen fest, der Schalter wählt
-  // vorn in HSK 1 der freiwillige Knoten „Aussprache“, wenn es „Pinyin lernen“ gibt
-  const withStart = pinyin && isReviewed(pinyin.reviewed) ? withAussprache(path, fromFiles) : fromFiles
+  // vorn in HSK 1 der freiwillige Knoten „Aussprache“, wenn seine Erklärkarte geprüft ist
+  const withStart = aussprache ? withAussprache(path, fromFiles) : fromFiles
   const nodes = zeichenNodes(path, withStart)
   const withWriting = { nodes, steps: pathSteps(path, nodes) }
   const plain = withoutWriting(nodes)
@@ -203,5 +209,6 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     levels: lists.map((l) => l.level).sort((a, b) => a - b),
     tones: tones && isReviewed(tones.reviewed) ? tones : null,
     pinyin: pinyin && isReviewed(pinyin.reviewed) ? pinyin : null,
+    aussprache,
   }
 }

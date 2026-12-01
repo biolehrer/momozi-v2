@@ -453,9 +453,9 @@ describe('Knoten „Aussprache“ vor Lektion 1', () => {
     expect(ids(steps)).toEqual([AUSSPRACHE_ID, 'g0', 'a1', 't1', 'a2', 't1-zeichen', 'b1'])
   })
 
-  it('führt zu „Pinyin lernen“ und wird als nächster Schritt übersprungen', () => {
+  it('öffnet seine Erklärkarte und wird als nächster Schritt übersprungen', () => {
     const steps = pathSteps(path, withAussprache(path, buildNodes(files, path)))
-    expect(stepPath(steps[0])).toBe('/pinyin')
+    expect(stepPath(steps[0])).toBe('/aussprache')
     expect(stepAfter(steps, AUSSPRACHE_ID)?.id).toBe('g0')
     const before = [{ ...path[0], id: 'x0' }, ...steps]
     expect(stepAfter(before, 'x0')?.id).toBe('g0')

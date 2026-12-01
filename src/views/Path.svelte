@@ -46,7 +46,6 @@
   import { audio, audioIndex } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import {
-    AUSSPRACHE_ID,
     isNodeStep,
     lessonRange,
     partCount,
@@ -68,8 +67,6 @@
   import { go, route } from '../lib/router.svelte'
   import { greetDue } from '../lib/momo/hints'
   import { momo, queueMomo } from '../lib/momo/momo.svelte'
-  import { allStages, doneCount } from '../lib/pinyin-course'
-  import { loadPinyinProgress, pinyinProgress } from '../lib/pinyin-progress.svelte'
   import { app } from '../lib/state.svelte'
   import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
@@ -82,21 +79,15 @@
     void progress.lessons
     return doneLessons()
   })
-  // Knoten „Aussprache“ (freiwillig, vor Lektion 1): sein Stand ist der von „Pinyin lernen“
-  void loadPinyinProgress()
-  const pinyinTotal = data.pinyin ? allStages(data.pinyin).length : 0
-  const pinyinDone = $derived(data.pinyin ? doneCount(data.pinyin, pinyinProgress.value) : 0)
-  /** geschafft: Lektionen und Knoten, dazu „Aussprache“, sobald alle Etappen von „Pinyin lernen“ geschafft sind */
-  const doneSteps = $derived(pinyinTotal && pinyinDone >= pinyinTotal ? new Set([...done, AUSSPRACHE_ID]) : done)
   /** nach einem Sprung: Stelle der Einheit, zu der man gesprungen ist (davor bleibt alles offen) */
-  const states = $derived(stepStates(data.steps, doneSteps, app.settings.unlockAll, unitStart(data.steps, progress.jump)))
+  const states = $derived(stepStates(data.steps, done, app.settings.unlockAll, unitStart(data.steps, progress.jump)))
   /** Zustand je Schritt (nach id) */
   const stateOf = $derived(new Map(data.steps.map((s, i) => [s.id, states[i]])))
   const summaries = $derived(levelSummaries(data.path, progress.lessons, data.levels, data.nodes))
   /** Teile eines Schritts: Lektionen haben meist mehrere, die anderen Knoten einen */
-  const totalOf = (s: PathStep) => (s.kind === 'aussprache' ? pinyinTotal : isNodeStep(s) ? 1 : partCount(s))
-  /** geschaffte Teile eines Schritts („Aussprache“: Etappen von „Pinyin lernen“) */
-  const partsOf = (s: PathStep) => (s.kind === 'aussprache' ? Math.min(pinyinDone, pinyinTotal) : partsDone(progress.lessons.get(s.id), totalOf(s)))
+  const totalOf = (s: PathStep) => (isNodeStep(s) ? 1 : partCount(s))
+  /** geschaffte Teile eines Schritts */
+  const partsOf = (s: PathStep) => partsDone(progress.lessons.get(s.id), totalOf(s))
   const level = $derived(currentLevel(data.path, done, Math.max(0, unitStart(data.path, progress.jump))))
   /** Stelle des nächsten Schritts (-1: alles geschafft) */
   const current = $derived(states.indexOf('current'))
@@ -164,7 +155,7 @@
    * geschrieben hat (lib/recap.ts); offene Einheiten als grauer Umriss mit ihrem Symbol. Bewusst still, ohne Zähler oder
    * Belohnung: nur zum Nachsehen, wie weit man ist
    */
-  const sealed = $derived(unitsDone(data.steps, doneSteps))
+  const sealed = $derived(unitsDone(data.steps, done))
   /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe in der Kopfzeile) */
   /** Anfangszeit, bis die ersten Lektionen geschafft sind: Nur dann stellt Momo sich beim ersten Öffnen vor */
   const beginner = $derived(beginnerPhase(data.path, done))
@@ -439,7 +430,11 @@
                 style:--dx={shape?.x[i] ?? 0}
                 style:--pop-delay={fresh.popped === s.id ? `${timeline.pop}s` : undefined}
               >
-                <button class="node" aria-haspopup="dialog" onclick={() => (jumpHere ? askJump(u.id) : (open = s))}>
+                <button
+                  class="node"
+                  aria-haspopup={s.kind === 'aussprache' ? undefined : 'dialog'}
+                  onclick={() => (jumpHere ? askJump(u.id) : s.kind === 'aussprache' ? go(stepPath(s)) : (open = s))}
+                >
                   <span class="spot" class:ringed={ring} aria-hidden="true">
                     {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={84} stroke={5} />{/if}
                     <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
@@ -595,9 +590,6 @@
           >
         </p>
       {/if}
-      {#if l.kind === 'aussprache'}
-        {@render aussprache(n, total)}
-      {:else}
       {#if l.goal}<p class="goal">{l.goal}</p>{/if}
       {#if l.kind === 'zeichen'}
         <p class="goal">Ein paar Zeichen aus den Lektionen davor: erst die Strichfolge ansehen und nachzeichnen, dann aus dem Kopf schreiben.</p>
@@ -642,37 +634,9 @@
         {/if}
         <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
       {/if}
-      {/if}
     </div>
   </Popup>
 {/if}
-
-<!-- Fenster des Knotens „Aussprache“: kurz erklärt, Stand von „Pinyin lernen“, dorthin und zu den Tönen; freiwillig (zu: Kreuz oder Wischen) -->
-{#snippet aussprache(n: number, total: number)}
-  <p class="goal">
-    Chinesisch schreibt man mit Zeichen, jedes steht für eine Silbe. Wie ein Zeichen klingt, zeigt das Pinyin darüber, eine
-    Umschrift in lateinischen Buchstaben. Viele Buchstaben spricht man darin anders aus als im Deutschen, etwa x, q oder zh.
-    Lern Pinyin deshalb am besten zuerst, sonst prägt sich eine falsche Aussprache ein.
-  </p>
-  <p class="goal">
-    Dazu kommen vier Töne, sie ändern die Bedeutung: <span class="tone1">ā</span> bleibt hoch, <span class="tone2">á</span> steigt,
-    <span class="tone3">ǎ</span> sinkt und steigt wieder, <span class="tone4">à</span> fällt. So heißt <span class="nowrap">mā Mama</span>,
-    <span class="nowrap">mǎ dagegen Pferd.</span>
-  </p>
-  <div class="pop-parts">
-    <span class="segments" aria-hidden="true">
-      {#each Array.from({ length: total }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
-    </span>
-    <span class="small muted"
-      >{n >= total ? `Pinyin: alle ${total} Etappen geschafft` : n ? `Pinyin: ${n} von ${total} Etappen geschafft` : `Pinyin: ${total} kurze Etappen`}</span
-    >
-  </div>
-  <button class="btn primary block start" onclick={() => go('/pinyin')}
-    >{n >= total ? 'Pinyin wiederholen' : n ? 'Weiter mit Pinyin' : 'Pinyin lernen'}</button
-  >
-  {#if data.tones}<button class="btn block tones-btn" onclick={() => go('/toene')}>Töne hören</button>{/if}
-  <p class="optional-hint small muted">Freiwillig: Du kannst auch gleich mit Lektion 1 anfangen. Beides findest du jederzeit unter „Üben“.</p>
-{/snippet}
 
 <!-- gesperrt: antippbar, damit es eine Rückmeldung gibt (kurz rot, das Schloss wackelt); öffnet nichts -->
 {#snippet lockButton()}
@@ -1460,17 +1424,6 @@
   }
   .due-btn + .start {
     margin-top: 10px;
-  }
-  /* Fenster „Aussprache“: Töne als zweiter Weg (umrandet), darunter leise, dass alles freiwillig ist */
-  .tones-btn {
-    margin-top: 10px;
-    background: transparent;
-    border: 1.5px solid var(--u);
-    color: var(--u);
-  }
-  .optional-hint {
-    margin: 14px 0 0;
-    line-height: 1.45;
   }
   /* Fenster „Zu Einheit N springen?“: Ziel, was übersprungen wird, zwei Wege als große Knöpfe */
   .jump-target {

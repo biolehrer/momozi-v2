@@ -15,6 +15,7 @@
   import { applyUpdate, pwa } from './lib/pwa.svelte'
   import { go, route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
+  import Aussprache from './views/Aussprache.svelte'
   import Characters from './views/Characters.svelte'
   import ClipExample from './views/clips/ClipExample.svelte'
   import ClipsHome from './views/clips/ClipsHome.svelte'
@@ -44,7 +45,8 @@
   /**
    * Lektion, Training, Wiederholung, Runde zu einer Grammatikregel, Einstufungstest, Abschlusstest, Geschichte,
    * Gespräch, Hörübung Töne, eine Etappe unter „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines
-   * Zeichen-Knotens im Pfad) und freies Zeichnen, ein Clip mit echten Sprechern: Vollbild ohne Tab-Leiste
+   * Zeichen-Knotens im Pfad) und freies Zeichnen, ein Clip mit echten Sprechern, die Erklärkarte des Knotens
+   * „Aussprache“: Vollbild ohne Tab-Leiste
    */
   const focus = $derived(
     [
@@ -61,6 +63,7 @@
       '/zeichen/pfad',
       '/zeichen/frei',
       '/clips/beispiel',
+      '/aussprache',
     ].includes(route.path),
   )
   const zeichenArea = $derived(route.path === '/zeichen' || route.path.startsWith('/zeichen/'))
@@ -129,6 +132,8 @@
         <Exam />
       {:else if route.path === '/clips/beispiel'}
         <ClipExample />
+      {:else if route.path === '/aussprache'}
+        <Aussprache />
       {:else if zeichenArea}
         {#await loadZeichen() then m}
           <m.default />
