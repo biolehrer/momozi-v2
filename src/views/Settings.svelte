@@ -5,7 +5,7 @@
   import Momo from '../components/momo/Momo.svelte'
   import TextSizeSetting from '../components/TextSizeSetting.svelte'
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
-  import { audio, offersVoice, playKey } from '../lib/audio.svelte'
+  import { audio, offersVoice, playVoiceSample } from '../lib/audio.svelte'
   import type { WordVoice } from '../lib/audio-voice'
   import { canVibrate } from '../lib/haptics'
   import { measureStorage } from '../lib/offline.svelte'
@@ -46,7 +46,7 @@
   async function chooseVoice(v: WordVoice) {
     if (app.settings.voice === v) return
     await setVoice(v)
-    if (app.settings.autoplay && app.settings.voice === v) void playKey('你好|ni3 hao3')
+    if (app.settings.autoplay && app.settings.voice === v) void playVoiceSample()
   }
 
   /** Pinyin-Stufen (lib/pinyin-mode.ts) mit Erklärung */

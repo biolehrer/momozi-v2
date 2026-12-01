@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { pickWordEntry, pruneStamp, variantCurrent, wordVariant, wordVoiceOf, type VoiceVariant } from './audio-voice'
+import { pickWordEntry, pruneStamp, sampleOf, variantCurrent, wordVariant, wordVoiceOf, type VoiceVariant } from './audio-voice'
 
 const m: VoiceVariant = { index: 'index-m.json', voice: 'zm_013', version: '2026-12-01.1', scope: 'words' }
 
@@ -48,6 +48,18 @@ describe('Stimme der Wörter', () => {
     expect(pickWordEntry('你好|ni3 hao3', main, undefined)).toEqual({ f: 'hsk1/w/a.mp3' })
     expect(pickWordEntry('猫|mao1', main, variant)).toBeUndefined()
     expect(pickWordEntry('你好|ni3 hao3', undefined, undefined)).toBeUndefined()
+  })
+
+  it('spielt als Hörprobe nur die Probe der gewählten Stimme', () => {
+    const main = { sample: { f: 'sample/f.1234abcd.mp3', zh: '你好！我会说中文，你呢？' } }
+    const variant = { sample: { f: 'sample/m.5678abcd.mp3' } }
+    expect(sampleOf('f', main, variant)?.f).toBe('sample/f.1234abcd.mp3')
+    expect(sampleOf('m', main, variant)?.f).toBe('sample/m.5678abcd.mp3')
+    // Männerstimme ohne eigene Probe (oder ihr Index fehlt): nicht die Frauen-Probe, die Seite nimmt ein Wort
+    expect(sampleOf('m', main, {})).toBeUndefined()
+    expect(sampleOf('m', main, null)).toBeUndefined()
+    expect(sampleOf('f', {}, variant)).toBeUndefined()
+    expect(sampleOf('f', { sample: { f: '' } }, variant)).toBeUndefined()
   })
 
   it('räumt je Stand des Hauptindex und der gewählten Variante einmal auf', () => {
