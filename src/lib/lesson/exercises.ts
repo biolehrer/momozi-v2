@@ -4,20 +4,26 @@
 import { sentenceItem, wordItem, type ItemId } from '../memory.ts'
 import { shuffle, type Rng } from '../rng.ts'
 
+/**
+ * Fälliges aus der Lernkartei im Übungsblock eines Lektionsteils (planLesson): Die Lektion kennzeichnet es als
+ * Wiederholung, `shaky` mit dem Zusatz „hat zuletzt gewackelt“ (beim letzten Mal ein Fehler), sonst „von früher“
+ */
+export type DueMark = 'shaky' | 'older'
+
 export type Exercise =
   /** neues Wort vorstellen (keine Abfrage) */
   | { kind: 'word-intro'; key: string }
   /** Wort abfragen: Bedeutung zum Zeichen, Zeichen zur Bedeutung oder Zeichen zum Gehörten */
-  | { kind: 'word-choice'; key: string; mode: 'zh-de' | 'de-zh' | 'audio-zh'; options: string[]; silent?: Exercise }
+  | { kind: 'word-choice'; key: string; mode: 'zh-de' | 'de-zh' | 'audio-zh'; options: string[]; silent?: Exercise; due?: DueMark }
   /** Paare finden: Zeichen und Bedeutung zuordnen */
   | { kind: 'pairs'; keys: string[] }
   /** Grammatikpunkt erklären (keine Abfrage) */
   /** Grammatik erklären; `example`: der eine Beispielsatz auf der Karte (die übrigen Lernsätze werden danach gebaut) */
   | { kind: 'grammar'; id: string; example?: string }
   /** Satz aus Wort-Bausteinen bauen (mit Ablenkern) – nach der deutschen Übersetzung oder nach dem Gehörten */
-  | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[]; silent?: Exercise }
+  | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[]; silent?: Exercise; due?: DueMark }
   /** deutsche Übersetzung wählen – zum chinesischen Satz oder zum Gehörten */
-  | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[]; silent?: Exercise }
+  | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[]; silent?: Exercise; due?: DueMark }
   /** Lücke füllen (feste Ablenker aus den Lerninhalten) */
   | { kind: 'gap'; id: string; gap: number; options: string[] }
   /** Wort nachsprechen (lib/lesson/speak.ts): überspringbar, ohne Wertung; nur still als Schwäche in der Lernkartei */
@@ -33,6 +39,11 @@ export function isListening(e: Exercise): boolean {
 /** Was die Lektion zeigt: bei „Gerade nicht hören“ statt einer Hörübung ihre stille Fassung, sonst die Übung selbst */
 export function shownExercise(e: Exercise, hearingPaused: boolean): Exercise {
   return (hearingPaused && 'silent' in e && e.silent) || e
+}
+
+/** Kennzeichnung als Wiederholung von Fälligem (DueMark), sonst undefined */
+export function dueOf(e: Exercise): DueMark | undefined {
+  return 'due' in e ? e.due : undefined
 }
 
 /** Übungen ohne Abfrage: nur Vorstellen und Erklären */

@@ -9,6 +9,8 @@
   // die Prüfung nur ungefähr, deshalb gibt es Sprechübungen nur verstreut in den Runden; die Versuchsseite (#/sprechen)
   // liegt bei den Test-Schaltern in den Optionen. Der Bereich mit Clips echter Sprecher (#/clips, lib/clips.ts) ruht und hat vorerst keine Kachel. Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
   // Die Übungen dahinter gehören zu keiner Einheit und nehmen die Akzentfarbe Siegelrot (Knöpfe, Balken, Auswahl).
+  // Unter „Wiederholen“ steht, sobald sich etwas abzeichnet, welcher Bereich gerade am schwersten fällt
+  // (lib/weak-areas.ts), etwa „Hören“: ein Hinweis, kein Knopf.
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import { course } from '../lib/course.svelte'
@@ -16,6 +18,7 @@
   import { mockReady } from '../lib/mock-exam'
   import { progress } from '../lib/progress.svelte'
   import { go } from '../lib/router.svelte'
+  import { SKILL_AREAS, weakestAreas } from '../lib/weak-areas'
 
   const data = course.data!
 
@@ -26,6 +29,12 @@
   const mockLevels = [...data.mock].flatMap(([lv, f]) => (mockReady(f) ? [lv] : []))
 
   const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
+
+  /** Bereiche, die gerade am schwersten fallen (einer, bei fast gleichem Stand zwei) */
+  const weak = $derived(weakestAreas(progress.items.values()))
+  /** „bei 7 Wörtern und 5 Sätzen“ */
+  const weakItems = (w: number, s: number) =>
+    `bei ${[w ? count(w, 'Wort', 'Wörtern') : '', s ? count(s, 'Satz', 'Sätzen') : ''].filter(Boolean).join(' und ')}`
 
   /** Zeile unter „Wiederholen“: was fällig ist, sonst wann das Nächste kommt */
   const dueLine = $derived.by(() => {
@@ -57,6 +66,22 @@
       </span>
       {#if due}<span class="review-count" aria-hidden="true">{due}</span>{/if}
     </button>
+    {#if weak.length}
+      <p class="weak-line">
+        <span class="weak-icon" aria-hidden="true"><Icon name="bulb" size={18} /></span>
+        {#if weak.length === 1}
+          <span
+            >Gerade am schwersten: <strong>{SKILL_AREAS[weak[0].area].name}</strong> ({weakItems(weak[0].words, weak[0].sentences)}). Die
+            Wiederholung übt sie gezielt so.</span
+          >
+        {:else}
+          <span
+            >Gerade am schwersten: <strong>{SKILL_AREAS[weak[0].area].name}</strong> und <strong>{SKILL_AREAS[weak[1].area].name}</strong>. Die
+            Wiederholung übt das gezielt.</span
+          >
+        {/if}
+      </p>
+    {/if}
 
     <div class="tiles">
       {#if data.pinyin}
@@ -137,6 +162,25 @@
   .tile:focus-visible {
     outline: 3px solid var(--u);
     outline-offset: 3px;
+  }
+  /* was gerade am schwersten fällt: ruhige Zeile unter dem großen Knopf */
+  .weak-line {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    margin: 12px 6px 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+  .weak-line strong {
+    color: var(--ink);
+  }
+  .weak-icon {
+    flex: none;
+    display: inline-flex;
+    margin-top: 1px;
+    color: var(--xp);
   }
   .review-icon {
     width: 58px;
