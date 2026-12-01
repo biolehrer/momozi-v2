@@ -20,7 +20,7 @@
 // bei ihren Stimmen.
 import type { CueNote } from './cue-notes'
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
-import { pickWordEntry, pruneStamp, variantCurrent, wordVariant, type VariantIndex, type VoiceVariant, type WordVoice } from './audio-voice'
+import { pickWordEntry, pruneStamp, sampleOf, variantCurrent, wordVariant, type VariantIndex, type VoiceSample, type VoiceVariant, type WordVoice } from './audio-voice'
 import type { Sentence } from './content'
 import { syllableFilesFromWords } from './pinyin-course'
 import { plainSyllableKey, type SyllableQuality } from './pinyin-table'
@@ -77,6 +77,8 @@ export interface AudioIndex {
   syllables?: Record<string, SyllableAudio>
   /** weitere Stimmen für einzelne Wörter mit eigenem Index, etwa „m“ (Männerstimme; lib/audio-voice.ts) */
   variants?: Record<string, VoiceVariant>
+  /** Hörprobe der Hauptstimme: ein kurzer Satz beim Umschalten der Stimme (lib/audio-voice.ts) */
+  sample?: VoiceSample
 }
 
 export interface SyllableAudio extends AudioEntry {
@@ -342,6 +344,7 @@ async function pruneAudioCache(idx: AudioIndex) {
       ...Object.values(idx.sentences ?? {}),
       ...Object.values(idx.syllables ?? {}),
       ...Object.values(kept?.idx.words ?? {}),
+      ...[idx.sample, kept?.idx.sample].filter((s): s is VoiceSample => !!s?.f),
     ]
     const current = new Set(files.map((e) => new URL(e.f, base).href))
     const cache = await caches.open(CACHE.audio)
@@ -723,6 +726,20 @@ async function playOne(playing: string, resolve: () => string | undefined) {
 
 export function playWord(w: Word) {
   return playKey(wordKey(w))
+}
+
+/** Wort, das als Hörprobe spielt, solange die Datenbank für die gewählte Stimme keinen Satz (`sample`) hat */
+const SAMPLE_WORD = '你好|ni3 hao3'
+
+/**
+ * Hörprobe der gewählten Stimme (Optionen → Aussprache, beim Umschalten): ein kurzer Satz aus ihrem eigenen Index
+ * (`sample`, lib/audio-voice.ts), solange er fehlt das Wort 你好 in dieser Stimme
+ */
+export function playVoiceSample() {
+  return playOne('probe', () => {
+    const s = sampleOf(wordVoice, index, wordVoice === 'f' ? null : variant?.idx)
+    return s ? `${AUDIO_BASE}${s.f}` : wordAudioUrl(SAMPLE_WORD)
+  })
 }
 
 /**

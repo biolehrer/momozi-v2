@@ -41,6 +41,17 @@ export interface VariantWord {
   d?: number
 }
 
+/**
+ * Hörprobe einer Stimme (`sample` in index.json und im Index einer Variante): ein kurzer Satz, den Optionen →
+ * Aussprache beim Umschalten spielt. `zh` und `p` (gesprochenes Pinyin) nennen den Satz für die Durchsicht.
+ */
+export interface VoiceSample {
+  f: string
+  d?: number
+  zh?: string
+  p?: string
+}
+
 /** Index einer Variante: Wörter mit denselben Schlüsseln und Einträgen wie in index.json */
 export interface VariantIndex {
   version: string
@@ -48,6 +59,8 @@ export interface VariantIndex {
   /** Ausweichstimmen einzelner Wörter (`v` im Eintrag) */
   voices?: Record<string, VariantVoice>
   words: Record<string, VariantWord>
+  /** Hörprobe in dieser Stimme */
+  sample?: VoiceSample
 }
 
 /** Variante für die gewählte Stimme, wenn die Datenbank sie anbietet und sie Wörter abdeckt */
@@ -72,6 +85,20 @@ export function variantCurrent(wanted: VoiceVariant, loaded: { file: string; ver
 /** Eintrag eines Wortes: aus der Variante, sonst aus der Hauptstimme */
 export function pickWordEntry<E>(key: string, main: Readonly<Record<string, E>> | undefined, variant: Readonly<Record<string, E>> | undefined): E | undefined {
   return variant?.[key] ?? main?.[key]
+}
+
+/**
+ * Hörprobe der gewählten Stimme, immer aus deren eigenem Index (`variant`: der geladene Index der Variante, die gewählt
+ * ist). Die Probe einer anderen Stimme kommt nie, sonst hörte man beim Umschalten die falsche; ohne Probe spielt die
+ * Seite ein Wort in der gewählten Stimme.
+ */
+export function sampleOf(
+  voice: WordVoice,
+  main: { sample?: VoiceSample } | null | undefined,
+  variant: { sample?: VoiceSample } | null | undefined,
+): VoiceSample | undefined {
+  const s = voice === 'f' ? main?.sample : variant?.sample
+  return s && typeof s.f === 'string' && s.f ? s : undefined
 }
 
 /**
