@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
+  AUSSPRACHE_ID,
   buildNodes,
   buildPath,
   insertKind,
@@ -19,6 +20,7 @@ import {
   unitStepsOf,
   ZEICHEN_CHARS,
   ZEICHEN_WORDS,
+  withAussprache,
   withoutWriting,
   zeichenNodes,
   zeichenWords,
@@ -411,5 +413,58 @@ describe('Zeichen-Knoten im Pfad', () => {
     ])
     const t2 = steps.find((s) => s.id === 't2') as PathNodeEntry
     expect(ids(trainingLessons(steps, t2))).toEqual(['a2', 'a3'])
+  })
+})
+
+describe('Knoten „Aussprache“ vor Lektion 1', () => {
+  const R = { by: 'Claude', date: '2026-12-01' }
+  const lesson = (id: string, write: string[] = []): Lesson => ({
+    id,
+    title: id,
+    kind: 'neu',
+    words: [],
+    grammar: [],
+    sentences: [],
+    practice: [],
+    review: [],
+    write,
+    reviewed: R,
+  })
+  const node = (id: string, kind: PathNode['kind']): PathNode => ({ id, kind, title: id, reviewed: R })
+  const files: LessonFile[] = [
+    { level: 2, units: [{ id: 'h2-u1', title: 'Zwei', lessons: [lesson('b1')] }] },
+    {
+      level: 1,
+      units: [{ id: 'u1', title: 'Eins', icon: 'card', lessons: [node('g0', 'gespraech'), lesson('a1', ['你|ni3']), node('t1', 'training'), lesson('a2')] }],
+    },
+  ]
+  const path = buildPath(files)
+  const ids = (xs: readonly { id: string }[]) => xs.map((x) => x.id)
+
+  it('steht vor allem anderen am Anfang von HSK 1, in Einheit 1, freiwillig', () => {
+    const nodes = withAussprache(path, buildNodes(files, path))
+    const steps = pathSteps(path, nodes)
+    expect(ids(steps)).toEqual([AUSSPRACHE_ID, 'g0', 'a1', 't1', 'a2', 'b1'])
+    expect(steps[0]).toMatchObject({ kind: 'aussprache', title: 'Aussprache', level: 1, unitId: 'u1', unitNumber: 1, unitIcon: 'card', optional: true })
+  })
+
+  it('bleibt vorn, wenn danach die Zeichen-Knoten dazukommen', () => {
+    const steps = pathSteps(path, zeichenNodes(path, withAussprache(path, buildNodes(files, path))))
+    expect(ids(steps)).toEqual([AUSSPRACHE_ID, 'g0', 'a1', 't1', 'a2', 't1-zeichen', 'b1'])
+  })
+
+  it('führt zu „Pinyin lernen“ und wird als nächster Schritt übersprungen', () => {
+    const steps = pathSteps(path, withAussprache(path, buildNodes(files, path)))
+    expect(stepPath(steps[0])).toBe('/pinyin')
+    expect(stepAfter(steps, AUSSPRACHE_ID)?.id).toBe('g0')
+    const before = [{ ...path[0], id: 'x0' }, ...steps]
+    expect(stepAfter(before, 'x0')?.id).toBe('g0')
+    // sperrt nichts: dran ist das Gespräch davor, als hätte es den Knoten nicht gegeben
+    expect(stepStates(steps, new Set()).slice(0, 3)).toEqual(['open', 'current', 'locked'])
+  })
+
+  it('ohne HSK 1 im Pfad kommt kein Knoten dazu', () => {
+    const only2 = buildPath([files[0]])
+    expect(withAussprache(only2, [])).toEqual([])
   })
 })
