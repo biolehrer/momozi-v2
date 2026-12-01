@@ -42,6 +42,7 @@
   import RollNumber from '../components/RollNumber.svelte'
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
+  import UnitSeal from '../components/momo/UnitSeal.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import {
@@ -58,14 +59,14 @@
   import { course } from '../lib/course.svelte'
   import { EXAM_MINUTES, examTasks } from '../lib/exam'
   import { isIconName, type IconName } from '../lib/icons'
-  import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, type StepState } from '../lib/progress'
+  import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, unitsDone, type StepState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { dueSummary, tooMuchDue } from '../lib/memory'
   import { go, route } from '../lib/router.svelte'
   import { greetDue } from '../lib/momo/hints'
-  import { momo, queueMomo, showMomo } from '../lib/momo/momo.svelte'
+  import { momo, queueMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
   import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
@@ -149,14 +150,15 @@
   const later = levels.filter((l) => !l.units.length).map((l) => l.level)
 
   let picker = $state(false)
+  /**
+   * Siegel im Fenster der Stufe: je Einheit der angezeigten Stufe ihr Siegel mit dem Zeichen, das Momo zum Abschluss
+   * geschrieben hat (lib/recap.ts); offene Einheiten als grauer Umriss mit ihrem Symbol. Bewusst still, ohne Zähler oder
+   * Belohnung: nur zum Nachsehen, wie weit man ist
+   */
+  const sealed = $derived(unitsDone(data.steps, done))
   /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe in der Kopfzeile) */
-  /** Karte „Neu im Chinesischen?“ oben, bis die ersten Lektionen geschafft sind */
+  /** Anfangszeit, bis die ersten Lektionen geschafft sind: Nur dann stellt Momo sich beim ersten Öffnen vor */
   const beginner = $derived(beginnerPhase(data.path, done))
-  /** Momo erklärt kurz Zeichen, Pinyin und Töne; auf der zweiten Seite bleibt der Tab „Üben“ scharf. Ohne seinen Text: Töne */
-  function explainBasics() {
-    const shown = showMomo(['einstieg'], { spot: (_, page) => (page === 1 ? document.querySelector('.tabbar [data-tab="/ueben"]') : null) })
-    if (!shown) go('/toene')
-  }
   let streakOpen = $state(false)
   // Tagesserie oben: Ist sie gewachsen, seit die Anzeige sie zuletzt zeigte (etwa nach der ersten Lektion des Tages),
   // zählt die Zahl beim Zurückkommen einmal sichtbar weiter und die Anzeige leuchtet kurz auf
@@ -254,7 +256,7 @@
    * Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts. Zeichen-Knoten
    * tragen statt eines Symbols das Zeichen 字, wie die Kachel „Zeichen üben“ unter „Üben“.
    */
-  const KIND_ICONS: Readonly<Record<Exclude<PathStep['kind'], 'zeichen'>, IconName>> = {
+  const KIND_ICONS: Readonly<Record<Exclude<PathStep['kind'], 'zeichen' | 'aussprache'>, IconName>> = {
     neu: 'pencil',
     wiederholung: 'clipboardCheck',
     test: 'trophy',
@@ -284,6 +286,8 @@
         return { title: 'Training', sub: trainingLabel(s) }
       case 'zeichen':
         return { title: s.title, sub: zeichenLabel(s) }
+      case 'aussprache':
+        return { title: s.title, sub: 'Pinyin und Töne · freiwillig' }
       case 'geschichte':
         return { title: s.title, sub: 'Geschichte' }
       case 'gespraech':
@@ -298,10 +302,11 @@
     if (s.kind === 'test') return s.title
     if (!isNodeStep(s)) return `Lektion ${s.number} · ${s.title}`
     if (s.kind === 'zeichen') return `${s.title} · ${zeichenLabel(s)}`
+    if (s.kind === 'aussprache') return `${s.title} · Pinyin und Töne`
     return `${KIND_NAMES[s.kind]} · ${s.kind === 'training' ? trainingLabel(s) : s.title}`
   }
 
-  const KIND_NAMES: Readonly<Record<Exclude<PathNodeEntry['kind'], 'zeichen'>, string>> = {
+  const KIND_NAMES: Readonly<Record<Exclude<PathNodeEntry['kind'], 'zeichen' | 'aussprache'>, string>> = {
     training: 'Training',
     geschichte: 'Geschichte',
     gespraech: 'Gespräch',
@@ -379,16 +384,6 @@
 
 <div class="page no-dock">
   <div class="main" bind:this={way}>
-    {#if data.tones && beginner}
-      <button class="card tones-hint" aria-haspopup="dialog" onclick={explainBasics}>
-        <span class="hint-marks" aria-hidden="true"><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span>
-        <span class="hint-text">
-          <strong>Neu im Chinesischen?</strong>
-          <span class="muted small">Kurz erklärt: Zeichen, Pinyin und Töne.</span>
-        </span>
-        <Icon name="chevron" />
-      </button>
-    {/if}
     {#each shownUnits as u (u.id)}
       {@const shape = shapes.get(u.id)}
       <section class="unit tint {unitHue(u.number)}" aria-labelledby="unit-{u.id}">
@@ -435,12 +430,18 @@
                 style:--dx={shape?.x[i] ?? 0}
                 style:--pop-delay={fresh.popped === s.id ? `${timeline.pop}s` : undefined}
               >
-                <button class="node" aria-haspopup="dialog" onclick={() => (jumpHere ? askJump(u.id) : (open = s))}>
+                <button
+                  class="node"
+                  aria-haspopup={s.kind === 'aussprache' ? undefined : 'dialog'}
+                  onclick={() => (jumpHere ? askJump(u.id) : s.kind === 'aussprache' ? go(stepPath(s)) : (open = s))}
+                >
                   <span class="spot" class:ringed={ring} aria-hidden="true">
                     {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={84} stroke={5} />{/if}
                     <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
                     <span class="dot" class:ringed={ring}
-                      >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else}<Icon
+                      >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else if s.kind === 'aussprache'}<span class="glyph latin"
+                          >ā</span
+                        >{:else}<Icon
                           name={KIND_ICONS[s.kind]}
                           size={30}
                         />{/if}</span
@@ -507,6 +508,27 @@
     </div>
     {#if later.length}
       <p class="muted small later">HSK {later[0]}{#if later.length > 1}&nbsp;bis {later[later.length - 1]}{/if}: Lektionen folgen.</p>
+    {/if}
+    {#if shownUnits.some((u) => data.recaps.has(u.id))}
+      {@const count = shownUnits.filter((u) => sealed.has(u.id)).length}
+      <section class="seals" aria-labelledby="seals-title">
+        <div class="seals-head">
+          <h3 id="seals-title">Siegel in HSK {shown}</h3>
+          <span class="muted small">{count} von {shownUnits.length} Einheiten</span>
+        </div>
+        <ul>
+          {#each shownUnits as u (u.id)}
+            {@const on = sealed.has(u.id)}
+            {@const hanzi = data.recaps.get(u.id)?.hanzi}
+            <li class={unitHue(u.number)} class:off={!on} aria-label="Einheit {u.number}, {u.title}: {on ? `geschafft${hanzi ? `, Zeichen ${hanzi}` : ''}` : 'noch offen'}">
+              <span class="sq" aria-hidden="true">
+                {#if on}<UnitSeal number={u.number} icon={u.icon} />{:else if isIconName(u.icon)}<Icon name={u.icon} size={22} />{/if}
+              </span>
+              <span class="zc" lang="zh-Hans" aria-hidden="true">{on && hanzi ? hanzi : ''}</span>
+            </li>
+          {/each}
+        </ul>
+      </section>
     {/if}
   </Popup>
 {/if}
@@ -680,40 +702,6 @@
 {/if}
 
 <style>
-  .tones-hint {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    width: 100%;
-    text-align: left;
-    color: var(--ink);
-    font: inherit;
-    cursor: pointer;
-  }
-  .tones-hint :global(svg:last-child) {
-    color: var(--muted);
-    flex-shrink: 0;
-  }
-  .hint-marks {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    width: 44px;
-    flex-shrink: 0;
-    font-size: 1.15rem;
-    font-weight: 700;
-    line-height: 1.15;
-    text-align: center;
-  }
-  .hint-text {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-  }
-  /* Hinweis für Anfänger über dem Weg */
-  .main > .tones-hint {
-    margin-bottom: 16px;
-  }
   /* Kopfzeile: Stufe, Tagesserie, XP als kleine Knöpfe */
   .status {
     display: flex;
@@ -830,6 +818,55 @@
   }
   .later {
     margin: 12px 2px 0;
+  }
+  /* Siegel der Einheiten: vier je Zeile, offene als gestrichelter Umriss */
+  .seals {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+  }
+  .seals-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .seals h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+  .seals ul {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px 10px;
+  }
+  .seals li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  .sq {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    transform: rotate(-4deg);
+  }
+  .off .sq {
+    transform: none;
+    border-radius: 12px;
+    border: 2px dashed var(--line);
+    color: var(--outline);
+  }
+  .zc {
+    font-family: var(--font-zh);
+    font-size: 1.15rem;
+    line-height: 1;
+    min-height: 1em;
   }
   /* Fenster zu Tagesserie und XP */
   .big {
@@ -1211,6 +1248,13 @@
     font-family: var(--font-zh);
     font-size: 30px;
     line-height: 1;
+  }
+  /* Knoten „Aussprache“: ā wie auf der Kachel „Töne“, etwas tiefer gesetzt, damit es optisch mittig sitzt */
+  .glyph.latin {
+    font-family: inherit;
+    font-size: 32px;
+    font-weight: 700;
+    transform: translateY(-2px);
   }
   /* Podcast ohne Aufnahme: gestrichelter Rand, Symbol blass */
   .stop.soon .dot {

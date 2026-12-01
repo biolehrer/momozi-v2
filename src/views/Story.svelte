@@ -24,6 +24,11 @@
   // Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung
   // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts kommen erst
   // mit ihrer Aufnahme.
+  // Rollenspiel: Hat eine Zeile der eigenen Rolle Antworten zur Wahl (`choice`), hält das Gespräch dort an, und unten
+  // stehen drei Antworten („Was sagst du?“, choiceDeck). Eine, die passt, gleitet als eigene Nachricht ins Gespräch und
+  // spielt, wenn es für sie eine Aufnahme gibt; passte noch eine, steht sie klein darunter („Auch richtig“). Eine, die
+  // nicht passt, erklärt das Fenster von unten (Übersetzung und warum), dann wählt man noch einmal. Jede Zeile mit Wahl
+  // zählt wie eine Aufgabe (erster Versuch). „Alles zeigen“ gibt es dann nicht.
   import { onDestroy, onMount, tick } from 'svelte'
   import { fly } from 'svelte/transition'
   import Icon from '../components/Icon.svelte'
@@ -58,15 +63,20 @@
   import { streak } from '../lib/streak.svelte'
   import {
     chatSides,
+    choiceDeck,
+    fittingLines,
     gapChoices,
+    otherFitting,
     namedLines,
     nextLineHelp,
     orderDeck,
     orderPick,
     readingResult,
     readingShare,
+    shownLine,
     WORD_HELPS,
     wordTap,
+    type ChoiceOption,
     type LineHelp,
   } from '../lib/story'
   import type { TextLine } from '../lib/content'
@@ -99,6 +109,19 @@
   const orders = tasks.map((t) => (t.type ? [] : shuffle([...t.options.keys()], rng)))
   const gaps = tasks.map((t) => (t.type === 'gap' && lineById.has(t.line) ? gapChoices(t, lineById.get(t.line)!, rng) : null))
   const decks = tasks.map((t) => (t.type === 'order' ? orderDeck(t.lines, rng) : []))
+  /** Rollenspiel: Zeilen der eigenen Rolle mit Antworten zur Wahl, ihre Antworten je Zeile gemischt */
+  const choiceLines = chat ? (text?.lines ?? []).filter((l) => !!l.choice) : []
+  const choiceDecks = new Map(choiceLines.map((l) => [l.id, choiceDeck(l, rng)]))
+  /** je Zeile mit Wahl: Antworten, die nicht passten, und die gewählte, die passt (ihre ID) */
+  let turns = $state<Record<string, { wrong: string[]; chosen?: string }>>(Object.fromEntries(choiceLines.map((l) => [l.id, { wrong: [] }])))
+  /** eben gewählte Antwort, die nicht passt: ihr Fenster ist offen */
+  let missed = $state<ChoiceOption | null>(null)
+  /** eben gewählte Antwort, die passt: kurz markiert, dann kommt sie ins Gespräch */
+  let landing = $state('')
+  /** Höhe des Bereichs unten (mit den Antworten zur Wahl), damit das Gespräch darüber Platz hat */
+  let dockHeight = $state(0)
+  /** so steht die Zeile im Gespräch: nach der Wahl die gewählte Antwort */
+  const shown = (line: TextLine) => shownLine(line, turns[line.id]?.chosen)
 
   /**
    * je Aufgabe: falsch gewählte Antworten (Frage: Stelle, Lücke: Wort), angetippte Zeilen der Reihenfolge, beim ersten
@@ -127,6 +150,8 @@
   })
   /** Gespräch: Zeile mit eigener Aufnahme (Stimme ihres Sprechers); Geschichten bleiben ohne Vorlesen */
   const voiced = (line: TextLine) => chat && !!sentenceAudioUrl(line)
+  /** Ton einer Zeile vorab laden, im Rollenspiel auch den der zweiten passenden Antwort */
+  const preloadLine = (line: TextLine) => fittingLines(line).forEach((l) => voiced(l) && preloadSentence(l))
   /** „Gerade nicht hören“ an oder aus (Zahnrad); an hält auch, was gerade spielt */
   function setHearingPaused(paused: boolean) {
     hearing.paused = paused
@@ -201,7 +226,11 @@
     chat ? { hearingPaused: hearing.paused, onhearing: setHearingPaused, hearingNote: 'Nur für dieses Gespräch.' } : {},
   )
   /** Gespräch: wen man spielt */
-  const roleNote = chat && text?.role && text.speakers[text.role] ? `Du bist ${speaker(text.role)}, deine Zeilen stehen rechts.` : ''
+  const roleNote = !(chat && text?.role && text.speakers[text.role])
+    ? ''
+    : choiceLines.length
+      ? `Du spielst ${speaker(text.role)}: Wenn du dran bist, wählst du aus drei Antworten, was du sagst.${choiceLines.some((l) => l.choice?.also?.length) ? ' Manchmal passen zwei.' : ''}`
+      : `Du bist ${speaker(text.role)}, deine Zeilen stehen rechts.`
 
   /** Stellen der Zeile, deren Wort zu den Schlüsseln gehört */
   const placesOf = (line: TextLine, keys: readonly string[]) => line.words.flatMap((k, i) => (keys.includes(k) ? [i] : []))
@@ -246,7 +275,7 @@
     await tick()
     window.scrollTo({ top: 0 })
     if (playing && !revealed) {
-      text?.lines.slice(0, 2).forEach((l) => voiced(l) && preloadSentence(l))
+      text?.lines.slice(0, 2).forEach(preloadLine)
       revealNext()
     }
   }
@@ -259,6 +288,8 @@
     if (!text || revealed >= text.lines.length) return
     clearTimeout(typingTimer)
     const line = text.lines[revealed]
+    // Rollenspiel: Hier wählt man erst, was man sagt (unten stehen die Antworten)
+    if (line.choice && chat && !turns[line.id]?.chosen) return
     const own = !!line.who && sides.get(line.who) === 'right'
     if (typing || own || still()) return showNext()
     typing = true
@@ -269,13 +300,42 @@
     typing = false
     if (!text || revealed >= text.lines.length) return
     const line = text.lines[revealed]
+    const said = shown(line)
     revealed++
     // die neue Nachricht spielt von selbst (wenn sie darf), die übernächste lädt schon
-    if (autoplayOn() && voiced(line)) void playSentence(line)
+    if (autoplayOn() && voiced(said)) void playSentence(said)
     const after = text.lines[revealed]
-    if (after && voiced(after)) preloadSentence(after)
+    if (after) preloadLine(after)
     await tick()
+    // steht unten gleich die Wahl der Antwort, rückt das Gespräch darüber (siehe $effect unten)
+    if (choosing) return
     document.getElementById(`line-${line.id}`)?.scrollIntoView({ block: 'nearest', behavior: still() ? 'auto' : 'smooth' })
+  }
+
+  /**
+   * Rollenspiel: Antwort `o` für die Zeile, bei der das Gespräch wartet. Passt sie, ist sie kurz markiert und gleitet dann
+   * als eigene Nachricht ins Gespräch; passt sie nicht, erklärt das Fenster von unten, warum, und man wählt noch einmal.
+   */
+  function pick(o: ChoiceOption) {
+    const line = choosing
+    if (!line || landing || missed) return
+    const turn = turns[line.id]
+    if (turn.wrong.includes(o.key)) return
+    answerCue(o.fits)
+    if (!o.fits) {
+      turn.wrong.push(o.key)
+      missed = o
+      return
+    }
+    landing = o.key
+    setTimeout(
+      () => {
+        turn.chosen = o.key
+        landing = ''
+        void showNext()
+      },
+      still() ? 0 : 450,
+    )
   }
 
   /** „Alles zeigen“: das ganze Gespräch auf einmal */
@@ -360,7 +420,9 @@
     saving = true
     const before = streak.today
     const firstTry = answers.filter((a) => !a.wrong.length && !a.wrongKeys.length && !a.missed).length
-    const result = readingResult(firstTry, tasks.length, helped, missedItems)
+    // Rollenspiel: jede Zeile mit Wahl zählt wie eine Aufgabe, richtig beim ersten Versuch
+    const turnsFirst = choiceLines.filter((l) => !turns[l.id].wrong.length).length
+    const result = readingResult(firstTry + turnsFirst, tasks.length + choiceLines.length, helped, missedItems)
     try {
       const res = await finishNode(node, result)
       const after = stepAfter(data.steps, node.id)
@@ -414,6 +476,21 @@
   const visible = $derived(!text ? [] : chat && !reviewing && current < 0 ? text.lines.slice(0, revealed) : text.lines)
   /** die Nachricht, für die gerade die Tipp-Anzeige steht */
   const upcoming = $derived(typing ? text?.lines[revealed] : undefined)
+  /** Rollenspiel: die Zeile der eigenen Rolle, bei der das Gespräch auf die Wahl der Antwort wartet */
+  const choosing = $derived.by(() => {
+    if (!playing || view !== 'text' || typing || !text) return undefined
+    const line = text.lines[revealed]
+    return line?.choice && !turns[line.id]?.chosen ? line : undefined
+  })
+  // Stehen unten die Antworten zur Wahl, rückt das Gespräch ans Ende über sie: erst wenn ihr Platz bekannt ist (dockHeight
+  // kommt nach dem Zeichnen), sonst verdeckten sie die Frage des Gegenübers
+  $effect(() => {
+    if (!choosing || !dockHeight) return
+    const frame = requestAnimationFrame(() =>
+      window.scrollTo({ top: document.documentElement.scrollHeight, behavior: still() ? 'auto' : 'smooth' }),
+    )
+    return () => cancelAnimationFrame(frame)
+  })
   /** die Aufgabe, bei der man ist, gerade falsch beantwortet (bis zum nächsten Versuch; Reihenfolge: nach dem Wackeln) */
   const wrongNow = $derived.by(() => {
     if (!asking) return false
@@ -421,7 +498,9 @@
     if (a.solved) return false
     return !!(a.wrong.length || a.wrongKeys.length || (tasks[current].type === 'order' && a.missed && (a.shake || !a.picked.length)))
   })
-  const share = $derived(readingShare(current >= 0, solved, tasks.length))
+  const share = $derived(
+    readingShare(current >= 0, solved, tasks.length, choiceLines.filter((l) => turns[l.id].chosen).length, choiceLines.length),
+  )
 
   function onkeydown(e: KeyboardEvent) {
     if (confirmExit || menuOpen || !text) return
@@ -434,7 +513,23 @@
       return
     }
     if (finished) return
+    // Rollenspiel: das Fenster zu einer Antwort, die nicht passt, schließt mit Enter (oder Escape)
+    if (missed) {
+      if (e.key === 'Enter' || e.key === 'Escape') {
+        e.preventDefault()
+        missed = null
+      }
+      return
+    }
     if (e.key === 'Escape') return close()
+    // Tasten 1–3 wählen eine Antwort; Enter wartet, bis eine gewählt ist
+    if (choosing) {
+      const deck = choiceDecks.get(choosing.id) ?? []
+      const n = Number(e.key)
+      if (Number.isInteger(n) && n >= 1 && n <= deck.length) pick(deck[n - 1])
+      if (e.key === 'Enter') e.preventDefault()
+      return
+    }
     if (e.key === 'Enter' && !e.repeat) {
       // im Text gehört Enter auf einem Wort dem Wort; sonst geht es weiter wie mit dem Knopf unten
       if (view === 'intro' && !(e.target instanceof HTMLButtonElement)) {
@@ -480,7 +575,12 @@
     {/if}
   </div>
 
-  <div class="body" class:docked={!!text && (!finished || reviewing) && !error} class:sheet={wrongNow}>
+  <div
+    class="body"
+    class:docked={!!text && (!finished || reviewing) && !error}
+    class:sheet={wrongNow}
+    style:padding-bottom={choosing && dockHeight ? `${dockHeight + 16}px` : undefined}
+  >
     {#if error}
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
     {:else if finished && !reviewing}
@@ -635,25 +735,27 @@
       </header>
 
       <ol class="lines" class:chat aria-live={chat && current < 0 && !reviewing ? 'polite' : undefined}>
-        {#each visible as line, i (line.id)}
-          {@const h = helpOf(line)}
+        {#each visible as row, i (row.id)}
+          <!-- line: wie die Zeile dasteht (im Rollenspiel die gewählte Antwort); ID, Seite und Name bleiben die der Zeile -->
+          {@const line = shown(row)}
+          {@const h = helpOf(row)}
           <!-- turn: jemand anderes spricht als in der Zeile davor (etwas mehr Abstand) -->
           <li
             class="line"
-            id="line-{line.id}"
+            id="line-{row.id}"
             class:right={!!line.who && sides.get(line.who) === 'right'}
             class:turn={i > 0 && text.lines[i - 1].who !== line.who}
-            class:pointed={pointed === line.id}
+            class:pointed={pointed === row.id}
             in:fly={{ x: !!line.who && sides.get(line.who) === 'right' ? 28 : 0, y: !!line.who && sides.get(line.who) === 'right' ? 0 : 8, duration: 220 }}
           >
-            {#if line.who && named.has(line.id)}{@render who(line.who)}{/if}
+            {#if line.who && named.has(row.id)}{@render who(line.who)}{/if}
             <div class="msg">
             <div class="bubble">
               {#if reviewing}
                 <button
                   class="line-btn"
                   aria-expanded={h === 'übersetzung'}
-                  onclick={() => (help[line.id] = nextLineHelp(h, pinyinMissing(line)))}
+                  onclick={() => (help[row.id] = nextLineHelp(h, pinyinMissing(line)))}
                 >
                   <SentenceText s={line} {pinyin} reveal={h !== 'keine'} size="sm" tappable={false} />
                 </button>
@@ -688,6 +790,16 @@
               />
             {/if}
             </div>
+            {#if row.choice && turns[row.id]?.chosen}
+              <!-- Rollenspiel: was außerdem gepasst hätte, klein unter der eigenen Nachricht -->
+              {#each otherFitting(row, turns[row.id].chosen!) as alt (alt.id)}
+                <div class="also">
+                  <span class="also-label">Auch richtig:</span>
+                  <SentenceText s={alt} {pinyin} size="sm" tappable={false} />
+                  {#if reviewing && h === 'übersetzung'}<span class="also-de">{alt.de}</span>{/if}
+                </div>
+              {/each}
+            {/if}
           </li>
         {/each}
         {#if upcoming}
@@ -722,7 +834,16 @@
 
 <!-- Rückmeldung zur Aufgabe als Fenster von unten wie in den Lektionen (components/FeedbackSheet.svelte): gelöst mit
      „Weiter“, nach einer falschen Antwort mit dem Weg zurück zum Text (man versucht es danach noch einmal) -->
-{#if asking && answers[current].solved}
+{#if missed}
+  <!-- Rollenspiel: die gewählte Antwort passt nicht; das Fenster sagt, was sie heißt und warum, dann wählt man noch einmal -->
+  <FeedbackSheet tone="bad" title="Passt hier nicht." label="Noch einmal wählen" onnext={() => (missed = null)}>
+    <div class="missed">
+      <SentenceText s={{ id: missed.key, ...missed }} {pinyin} size="sm" tappable={false} />
+      <p class="fb-text">„{missed.de}“</p>
+      <p class="fb-text">{missed.why}</p>
+    </div>
+  </FeedbackSheet>
+{:else if asking && answers[current].solved}
   <FeedbackSheet tone="good" title="Richtig!" label={current + 1 < tasks.length ? 'Weiter' : 'Fertig'} busy={saving} onnext={next} />
 {:else if asking && wrongNow}
   <FeedbackSheet tone="bad" title="Nicht ganz.">
@@ -733,14 +854,40 @@
   </FeedbackSheet>
 <!-- sonst: Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
 {:else if text && node && (!finished || reviewing) && !error}
-  <div class="dock bottom">
+  <div class="dock bottom" class:choice-dock={!!choosing} bind:clientHeight={dockHeight}>
     <div class="dock-inner">
-      {#if reviewing}
+      {#if choosing}
+        {@const deck = choiceDecks.get(choosing.id) ?? []}
+        {@const turn = turns[choosing.id]}
+        <!-- Rollenspiel: drei Antworten zur Wahl, Pinyin nach der Pinyin-Stufe -->
+        <div class="choice" role="group" aria-labelledby="choice-head">
+          <span class="choice-head" id="choice-head">Was sagst du?</span>
+          <!-- beginnt man selbst, erinnert die Szene daran, was man will (sonst steht davor die Frage des Gegenübers) -->
+          {#if choosing.id === text.lines[0].id}<p class="choice-scene">{text.scene}</p>{/if}
+          {#each deck as o, k (o.key)}
+            {@const bad = turn.wrong.includes(o.key)}
+            <button
+              class="option say"
+              class:bad
+              class:good={landing === o.key}
+              class:picked={landing === o.key}
+              class:dim={!!landing && landing !== o.key}
+              disabled={bad || !!landing}
+              onclick={() => pick(o)}
+            >
+              {#if !landing}<kbd class="key">{k + 1}</kbd>{/if}
+              <SentenceText s={{ id: o.key, ...o }} {pinyin} size="sm" tappable={false} />
+              <OptionMark mark={landing === o.key ? 'good' : bad ? 'bad' : null} />
+            </button>
+          {/each}
+        </div>
+      {:else if reviewing}
         <button class="btn primary" onclick={backToResult}>Zurück zum Ergebnis <kbd class="key">↵</kbd></button>
       {:else if view === 'intro'}
         <button class="btn primary" onclick={showText}>Lesen <kbd class="key">↵</kbd></button>
       {:else if view === 'text' && playing}
-        <button class="btn" onclick={revealAll}>Alles zeigen</button>
+        <!-- im Rollenspiel kein „Alles zeigen“: Es überspränge die eigenen Antworten -->
+        {#if !choiceLines.length}<button class="btn" onclick={revealAll}>Alles zeigen</button>{/if}
         <button class="btn primary" onclick={revealNext}>Weiter <kbd class="key">↵</kbd></button>
       {:else if !asking}
         <button class="btn primary" disabled={saving} onclick={toQuestions}>
@@ -1254,6 +1401,74 @@
     align-items: center;
     justify-content: center;
     gap: 8px;
+  }
+  /* Rollenspiel: die Antworten zur Wahl unten, auf festem Grund, damit das Gespräch darüber nicht durchscheint */
+  .choice-dock {
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+  }
+  .choice {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .choice-head {
+    font-size: 0.78rem;
+    font-weight: 650;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .choice-scene {
+    margin: -4px 0 2px;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+  .option.say {
+    min-height: 56px;
+    /* rechts nur Platz für Häkchen oder Kreuz, damit kurze Sätze in eine Zeile passen */
+    padding: 8px 28px 8px 12px;
+    animation: card-in 0.2s ease-out;
+  }
+  .option.say :global(.sentence) {
+    justify-content: flex-start;
+  }
+  .option.say.dim {
+    opacity: 0.45;
+  }
+  /* was außerdem gepasst hätte: klein unter der eigenen Nachricht */
+  .also {
+    max-width: min(80%, 520px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0;
+    padding: 2px 14px 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .also :global(.sentence) {
+    justify-content: flex-end;
+    opacity: 0.85;
+  }
+  .also-label {
+    font-size: 0.75rem;
+    font-weight: 650;
+  }
+  .also-de {
+    font-size: 0.85rem;
+    text-align: right;
+  }
+  .missed {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 4px;
+  }
+  .missed :global(.sentence) {
+    justify-content: flex-start;
   }
   .actions {
     display: flex;

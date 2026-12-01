@@ -39,6 +39,7 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       },
       { id: 'pinyin', where: 'Pinyin fehlt.', pose: 'erklaert', pages: [page('Wo ist das Pinyin?')] },
       { id: 'sprechen', where: 'Sprechübung.', pose: 'sitzt', pages: [{ title: 'Sprich mit!', text: '{sprechpause} Minuten Pause.' }] },
+      { id: 'tippen', where: 'Zeichen tippen.', pose: 'erklaert', pages: [page('Tippen wie in China'), { text: 'Warum eine eigene Tastatur.' }] },
       {
         id: 'zeichen',
         where: 'Erster Zeichen-Knoten.',
@@ -47,13 +48,6 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       },
       { id: 'zeichenueben', where: 'Zeichen üben.', pose: 'erklaert', pages: [page('Zeichen üben')] },
       { id: 'woerterbuch', where: 'Wörterbuch.', pose: 'erklaert', pages: [page('Wörter aus dem Wörterbuch')] },
-      {
-        id: 'einstieg',
-        where: 'Karte „Neu im Chinesischen?“.',
-        pose: 'erklaert',
-        wave: true,
-        pages: [page('Neu im Chinesischen?'), { title: 'Vier Töne', text: 'So heißt mā Mama, mǎ dagegen Pferd.', pose: 'freut' }],
-      },
       { id: 'hallo', where: 'Erstes Öffnen.', pose: 'erklaert', wave: true, pages: [page('Hallo, ich bin Momo!')] },
     ],
   }

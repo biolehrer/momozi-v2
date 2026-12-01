@@ -29,11 +29,6 @@ describe('hintDue', () => {
     expect(hintDue('pinyin', new Set(['hallo', 'pinyin']))).toBe(false)
   })
 
-  it('zeigt selbst aufgerufene Hinweise (Karte „Neu im Chinesischen?“) bei jedem Tipp, auch vor Momos Vorstellung', () => {
-    expect(hintDue('einstieg', new Set())).toBe(true)
-    expect(hintDue('einstieg', new Set(['einstieg', 'grammatik']))).toBe(true)
-  })
-
   it('zeigt zum Testen jeden Hinweis bei jedem Anlass', () => {
     expect(hintDue('grammatik', new Set(['grammatik']), true)).toBe(true)
     expect(hintDue('sprechen', new Set(), true)).toBe(true)
@@ -47,7 +42,7 @@ describe('greetDue', () => {
     expect(greetDue(new Set(['hallo']))).toBe(false)
     // kennt ihn schon von der ersten Grammatikkarte (vor dem Gruß beim ersten Öffnen)
     expect(greetDue(new Set(['grammatik']))).toBe(false)
-    expect(greetDue(new Set(['einstieg']))).toBe(false)
+    expect(greetDue(new Set(['sprechen']))).toBe(false)
   })
 })
 
@@ -116,6 +111,12 @@ describe('hintsForExercise', () => {
     expect(hintsForExercise(speak, missing)).toEqual(['sprechen', 'pinyin'])
     expect(hintsForExercise({ kind: 'translate', id: 's1', prompt: 'zh', options: [] }, missing)).toEqual(['pinyin'])
     expect(hintsForExercise({ kind: 'translate', id: 's1', prompt: 'audio', options: [] }, missing)).toEqual([])
+  })
+
+  it('erklärt das erste Zeichen tippen; dort fehlt Pinyin mit Absicht', () => {
+    const missing = ctx({ pinyinMissing: (keys) => keys.length > 0 })
+    expect(hintsForExercise({ kind: 'type', key: '茶|cha2', prompt: 'de', seed: 1 }, missing)).toEqual(['tippen'])
+    expect(hintsForExercise({ kind: 'type', key: '茶|cha2', prompt: 'audio', seed: 1 }, ctx())).toEqual(['tippen'])
   })
 })
 

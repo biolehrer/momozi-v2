@@ -28,12 +28,21 @@ export type Exercise =
   | { kind: 'gap'; id: string; gap: number; options: string[] }
   /** Wort nachsprechen (lib/lesson/speak.ts): überspringbar, ohne Wertung; nur still als Schwäche in der Lernkartei */
   | { kind: 'speak'; key: string }
+  /**
+   * Wort tippen wie auf einer chinesischen Handytastatur (lib/lesson/ime.ts, typing.ts): Pinyin ohne Töne, Zeichen aus
+   * der Leiste, nach der deutschen Bedeutung oder nach dem Gehörten. Nur in Wiederholungen und Trainings; `seed` mischt
+   * die Leiste.
+   */
+  | { kind: 'type'; key: string; prompt: 'de' | 'audio'; seed: number; silent?: Exercise; due?: DueMark }
 
 export type ExerciseKind = Exercise['kind']
 
-/** Hörübung: Wort zum Gehörten wählen, Übersetzung zum Gehörten wählen, Satz nach dem Gehörten bauen */
+/** Hörübung: Wort zum Gehörten wählen oder tippen, Übersetzung zum Gehörten wählen, Satz nach dem Gehörten bauen */
 export function isListening(e: Exercise): boolean {
-  return (e.kind === 'word-choice' && e.mode === 'audio-zh') || ((e.kind === 'translate' || e.kind === 'build') && e.prompt === 'audio')
+  return (
+    (e.kind === 'word-choice' && e.mode === 'audio-zh') ||
+    ((e.kind === 'translate' || e.kind === 'build' || e.kind === 'type') && e.prompt === 'audio')
+  )
 }
 
 /** Was die Lektion zeigt: bei „Gerade nicht hören“ statt einer Hörübung ihre stille Fassung, sonst die Übung selbst */
@@ -59,7 +68,7 @@ export function isGraded(e: Exercise): boolean {
 /**
  * Übungsform einer Abfrage für die Schwächen in der Lernkartei (MemoryItem.weak in lib/memory.ts): bei Wörtern die
  * Abfrageart, bei Sätzen R (Übersetzung zum Satz), H (zum Gehörten), B (bauen nach dem Deutschen), D (nach dem Gehörten).
- * Paare und Lücken haben keine eigene Form.
+ * Tippen hat je Vorgabe eine eigene Form (type-de, type-audio). Paare und Lücken haben keine eigene Form.
  */
 export function formOf(e: Exercise): string | undefined {
   switch (e.kind) {
@@ -69,6 +78,8 @@ export function formOf(e: Exercise): string | undefined {
       return e.prompt === 'zh' ? 'R' : 'H'
     case 'build':
       return e.prompt === 'de' ? 'B' : 'D'
+    case 'type':
+      return `type-${e.prompt}`
     default:
       return undefined
   }
@@ -78,6 +89,7 @@ export function formOf(e: Exercise): string | undefined {
 export function itemsOf(e: Exercise): ItemId[] {
   switch (e.kind) {
     case 'word-choice':
+    case 'type':
       return [wordItem(e.key)]
     case 'pairs':
       return e.keys.map(wordItem)
@@ -92,8 +104,9 @@ export function itemsOf(e: Exercise): ItemId[] {
 
 /**
  * Für die Wiederholung nach einem Fehler: Antworten (Wortabfrage, Übersetzung, Lücke) und Bausteine (Satzbau) neu
- * gemischt, so dass keine an ihrer alten Stelle bleibt. Sonst merkt man sich die Stelle statt der Antwort. Die stille
- * Fassung einer Hörübung wird mitgemischt; alles andere bleibt, wie es ist.
+ * gemischt, so dass keine an ihrer alten Stelle bleibt. Sonst merkt man sich die Stelle statt der Antwort. Beim Tippen
+ * mischt ein neuer Startwert die Leiste neu. Die stille Fassung einer Hörübung wird mitgemischt; alles andere bleibt,
+ * wie es ist.
  */
 export function remixed(e: Exercise, rng: Rng): Exercise {
   const silent = 'silent' in e && e.silent ? { silent: remixed(e.silent, rng) } : {}
@@ -104,6 +117,8 @@ export function remixed(e: Exercise, rng: Rng): Exercise {
       return { ...e, options: deranged(e.options, rng), ...silent }
     case 'build':
       return { ...e, tiles: deranged(e.tiles, rng), ...silent }
+    case 'type':
+      return { ...e, seed: e.seed + 1, ...silent }
     default:
       return e
   }

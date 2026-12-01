@@ -28,7 +28,8 @@ export interface MemoryItem {
   /**
    * Schwächen je Übungsform (fehlt: keine bekannt): Geht der erste Versuch einer Runde in dieser Form daneben, wächst
    * der Wert, gelingt er, schrumpft er (noteForm). Formen wie formOf in lib/lesson/exercises.ts: Wörter 'zh-de',
-   * 'audio-zh', 'de-zh', Sätze 'R', 'H', 'B', 'D', dazu 'speak' fürs Nachsprechen eines Worts.
+   * 'audio-zh', 'de-zh', 'type-de', 'type-audio' (tippen), Sätze 'R', 'H', 'B', 'D', dazu 'speak' fürs Nachsprechen
+   * eines Worts.
    */
   weak?: Record<string, number>
 }

@@ -13,6 +13,7 @@
 import {
   buildNodes,
   buildPath,
+  isReadingCard,
   isReviewed,
   partsOf,
   pathSteps,
@@ -126,7 +127,7 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
   }
   const all = learnedContent(c.path, () => Infinity)
   c.path.forEach((lesson, index) => {
-    // der Abschlusstest stellt seine Aufgaben selbst zusammen (unten)
+    // der Abschlusstest hat eigene Aufgaben (content/hskN/exam.json, scripts/content/exam-rules.ts)
     if (lesson.kind === 'test') return
     const parts = partsOf(lesson)
     const list: LessonRound[] = parts.map((_, i) => i)
@@ -144,7 +145,9 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
   // Grammatik üben: gleich nach dem Teil mit der Regel (alles davor geschafft, von ihrer Lektion bis zu diesem Teil)
   let rules = 0
   for (const [id, src] of ruleSources(c.path)) {
-    if (!c.grammar.has(id)) continue
+    // Kultur-Karten zum Lesen haben nichts zum Üben (isReadingCard)
+    const point = c.grammar.get(id)
+    if (!point || isReadingCard(point)) continue
     rules++
     const learned = learnedContent(c.path, (l) => (l.index < src.lesson.index ? Infinity : l === src.lesson ? src.part + 1 : 0))
     let empty = false

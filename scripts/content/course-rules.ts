@@ -20,12 +20,16 @@
 //     Wörter, Fragen haben 2 bis 4 Antworten
 //   - Abschlusstest im HSK-Format (content/hskN/exam.json): Regeln in exam-rules.ts; nur Wörter, die bis zum Test
 //     gelernt sind, dazu Namen, Orte und Sprachen aus dem Zusatzwortschatz; nur mit Abschlusstest (Lektion „test“)
+//   - Kultur-Karten zum Lesen (Kultur-Einschub ohne Beispielsätze, isReadingCard in src/lib/content.ts): brauchen keine
+//     Lernsätze, zählen nicht als neue Regel eines Teils und bleiben kurz (höchstens READING_EXPLAIN_MAX Absätze)
 //   - Pinyin über den chinesischen Stellen der Grammatiktexte (src/lib/zh-text.ts): Pinyin in Klammern passt zu den
 //     Zeichen; jede Stelle hat eindeutiges Pinyin, außer 儿 allein (gemeint ist das Zeichen als Endung)
 import {
   EXTRA_KINDS,
   GRAMMAR_OWN_SENTENCES_MIN,
+  insertKind,
   introducedSentencesOf,
+  isReadingCard,
   newWordsOf,
   NODE_KINDS,
   PART_LISTS,
@@ -99,6 +103,8 @@ export interface CourseReport {
 
 type Obj = Record<string, unknown>
 const isObj = (v: unknown): v is Obj => !!v && typeof v === 'object' && !Array.isArray(v)
+/** Kultur-Karte zum Lesen (isReadingCard), auch bei unvollständigen Daten */
+const readingCard = (g: GrammarPoint): boolean => typeof g.title === 'string' && Array.isArray(g.examples) && isReadingCard(g)
 
 /** Satzzeichen, die in Sätzen vorkommen dürfen (gelesen werden nur die in PUNCT_SPOKEN, sentence.ts) */
 const ZH_PUNCT = new Set([...'，、。？！：；“”‘’…'])
@@ -284,6 +290,11 @@ export function isPermutationOf(plain: string, pieces: readonly string[]): boole
 }
 
 const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'alt']
+/**
+ * Höchstzahl der Absätze einer Kultur-Karte zum Lesen: Sie ist ein kurzer Einschub zwischen den Übungen, kein Text zum
+ * Durcharbeiten (Wunsch des Nutzers: Kultur kurz und knapp)
+ */
+export const READING_EXPLAIN_MAX = 3
 const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'patterns', 'examples', 'pitfalls', 'reviewed']
 /**
  * Höchstlänge der Szene einer Lektion: ein kurzer Satz, damit die Anzeige dezent bleibt. Ausführliche Beschreibungen
@@ -302,7 +313,15 @@ const KINDS = ['neu', 'wiederholung', 'test']
 /** Training, Geschichte und Podcast haben keine eigenen Listen */
 const NODE_FIELDS = ['id', 'title', 'goal', 'kind', 'reviewed']
 const TEXT_FIELDS = ['id', 'title', 'scene', 'speakers', 'role', 'lines', 'questions', 'reviewed']
-const LINE_FIELDS = ['id', 'who', 'zh', 'words', 'spoken', 'de', 'lit', 'note']
+const LINE_FIELDS = ['id', 'who', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'choice']
+/** Rollenspiel im Gespräch (TextChoice in src/lib/content.ts): Antworten, die auch passen, und solche, die nicht passen */
+const CHOICE_FIELDS = ['also', 'wrong']
+const ALT_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note']
+const MISS_FIELDS = ['zh', 'words', 'spoken', 'de', 'why']
+/** Antworten zur Wahl an einer Zeile mit `choice`: die Zeile selbst, `also` und `wrong` zusammen */
+export const CHOICE_OPTIONS = 3
+/** so viele Antworten neben der Zeile selbst dürfen auch passen; mindestens eine passt nicht */
+export const CHOICE_ALSO_MAX = 1
 const SPEAKER_FIELDS = ['name', 'de', 'voice']
 const QUESTION_FIELDS = ['at', 'q', 'options', 'answer']
 /** Zusatzwörter, die im Abschlusstest auch ungelernt vorkommen dürfen (wie in der Prüfung: Namen, Orte, Sprachen) */
@@ -372,7 +391,11 @@ function checkGrammarForm(o: Obj, level: number, today: string): Problems {
     })
   const ex = stringList(o, 'examples', true)
   p.push(...ex.problems)
-  if (!ex.list.length && !ex.problems.length) p.push('examples: mindestens ein Beispielsatz')
+  // Ein Kultur-Einschub ohne Beispielsätze ist eine Karte zum Lesen (isReadingCard): kurz, danach wird nichts gebaut
+  const culture = typeof o.title === 'string' && insertKind(o.title).label === 'Kultur'
+  if (!ex.list.length && !ex.problems.length && !culture) p.push('examples: mindestens ein Beispielsatz')
+  if (culture && !ex.list.length && explain.list.length > READING_EXPLAIN_MAX)
+    p.push(`explain: ${explain.list.length} Absätze, eine Kultur-Karte zum Lesen hat höchstens ${READING_EXPLAIN_MAX}`)
   const pit = stringList(o, 'pitfalls', false)
   p.push(...pit.problems)
   pit.list.forEach((t, i) => p.push(...checkGermanText(`pitfalls[${i}]`, t)))
@@ -425,6 +448,51 @@ const TEXT_KINDS: Readonly<Record<TextKind, { name: string; file: string }>> = {
   geschichte: { name: 'Geschichte', file: 'stories.json' },
   gespraech: { name: 'Gespräch', file: 'conversations.json' },
   podcast: { name: 'Podcast', file: 'podcasts.json' },
+}
+
+/**
+ * Antworten zur Wahl an einer Zeile im Rollenspiel (`choice`): zusammen mit der Zeile genau CHOICE_OPTIONS, davon passen
+ * die Zeile und höchstens CHOICE_ALSO_MAX aus `also` (Form wie eine Zeile ohne Sprecher, mit eigener ID für die
+ * Aufnahme), mindestens eine aus `wrong` passt nicht (Satz wie eine Zeile ohne ID, dazu `why`: warum nicht). Alle drei
+ * lauten verschieden. `ids`: die IDs der Zeilen dieses Texts; neue IDs kommen dazu. Ob die Wörter bis hierhin bekannt
+ * sind, prüft checkCourse.
+ */
+function checkChoice(line: Obj, words: ReadonlyMap<string, Word>, ids: Set<string>): Problems {
+  const c = line.choice
+  if (!isObj(c)) return ['choice ist kein Objekt ({ also, wrong })']
+  const p: Problems = unknownFields(c, CHOICE_FIELDS).map((x) => `choice: ${x}`)
+  const also = c.also === undefined ? [] : Array.isArray(c.also) ? c.also : null
+  const wrong = Array.isArray(c.wrong) ? c.wrong : null
+  if (!also) p.push('choice.also ist keine Liste')
+  if (!wrong || !wrong.length) p.push('choice.wrong fehlt (mindestens eine Antwort, die nicht passt)')
+  if (!also || !wrong) return p
+  if (also.length > CHOICE_ALSO_MAX) p.push(`choice.also: höchstens ${CHOICE_ALSO_MAX} Antwort, die auch passt`)
+  if (1 + also.length + wrong.length !== CHOICE_OPTIONS)
+    p.push(`choice: genau ${CHOICE_OPTIONS} Antworten zur Wahl (die Zeile, also und wrong), nicht ${1 + also.length + wrong.length}`)
+  const said = new Set(typeof line.zh === 'string' ? [plainHanzi(line.zh)] : [])
+  const same = (zh: unknown, w: string) => {
+    if (typeof zh !== 'string') return
+    if (said.has(plainHanzi(zh))) p.push(`${w}: „${zh}“ steht schon unter den Antworten`)
+    said.add(plainHanzi(zh))
+  }
+  also.forEach((a: unknown, i: number) => {
+    const w = `choice.also[${i}]`
+    if (!isObj(a)) return p.push(`${w} ist keine Antwort`)
+    p.push(...checkSentenceForm(a, words, ALT_FIELDS).map((x) => `${w}: ${x}`))
+    if (typeof a.id === 'string') {
+      if (ids.has(a.id)) p.push(`${w}: id „${a.id}“ doppelt im Text`)
+      ids.add(a.id)
+    }
+    same(a.zh, w)
+  })
+  wrong.forEach((m: unknown, i: number) => {
+    const w = `choice.wrong[${i}]`
+    if (!isObj(m)) return p.push(`${w} ist keine Antwort`)
+    p.push(...checkSentenceForm({ ...m, id: 'x' }, words, [...MISS_FIELDS, 'id']).map((x) => `${w}: ${x}`))
+    p.push(...checkGermanText(`${w}.why`, m.why))
+    same(m.zh, w)
+  })
+  return p
 }
 
 /**
@@ -485,6 +553,15 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
     if (kind !== 'gespraech') p.push('role gibt es nur im Gespräch (die Rolle der Lernenden)')
     else if (typeof o.role !== 'string' || !speakers || !Object.hasOwn(speakers, o.role)) p.push(`role „${String(o.role)}“ steht nicht in speakers`)
     else if (!spoken.has(o.role)) p.push(`role „${o.role}“ spricht in keiner Zeile`)
+  }
+  // Rollenspiel: Antworten zur Wahl nur an Zeilen der eigenen Rolle im Gespräch
+  const ids = new Set(lines.keys())
+  for (const line of lines.values()) {
+    if (line.choice === undefined) continue
+    const w = `Zeile ${String(line.id)}`
+    if (kind !== 'gespraech') p.push(`${w}: choice gibt es nur im Gespräch (Rollenspiel)`)
+    else if (o.role === undefined || line.who !== o.role) p.push(`${w}: choice nur an Zeilen der eigenen Rolle (role)`)
+    p.push(...checkChoice(line, words, ids).map((x) => `${w}: ${x}`))
   }
   const lineOrder = new Map([...lines.keys()].map((id, i) => [id, i]))
   if (!Array.isArray(o.questions) || !o.questions.length) p.push('questions fehlt (mindestens eine Verständnisfrage)')
@@ -848,7 +925,11 @@ export function checkCourse(input: CourseInput): CourseReport {
         texts.set(o.id, { t: o as unknown as ReadingText, file, kind, level: lv.level })
         // Zeilen-IDs: eindeutig über alle Texte und Sätze (doppelte im selben Text meldet checkTextForm)
         const own = new Set<string>()
-        for (const line of Array.isArray(o.lines) ? o.lines : []) {
+        // dazu die IDs der Antworten im Rollenspiel, die auch passen (sie bekommen eigene Aufnahmen)
+        const alts = (Array.isArray(o.lines) ? o.lines : []).flatMap((line) =>
+          isObj(line) && isObj(line.choice) && Array.isArray(line.choice.also) ? line.choice.also : [],
+        )
+        for (const line of [...(Array.isArray(o.lines) ? o.lines : []), ...alts]) {
           if (!isObj(line) || typeof line.id !== 'string' || own.has(line.id)) continue
           own.add(line.id)
           const before = sentences.has(line.id) ? sentences.get(line.id)!.file : lineFile.get(line.id)
@@ -960,6 +1041,14 @@ export function checkCourse(input: CourseInput): CourseReport {
     const tWhere = `${text.file} ${n.id}`
     const lines = Array.isArray(text.t.lines) ? text.t.lines.filter(isObj) : []
     for (const line of lines) if (Array.isArray(line.words)) c.add(`${tWhere} ${String(line.id)}`, checkOnlyKnownWords(line.words, known))
+    // Rollenspiel: auch alle Antworten zur Wahl nur aus Wörtern, die bis hierhin gelernt sind
+    for (const line of lines) {
+      if (!isObj(line.choice)) continue
+      const options = [...(Array.isArray(line.choice.also) ? line.choice.also : []), ...(Array.isArray(line.choice.wrong) ? line.choice.wrong : [])]
+      options.forEach((a: unknown) => {
+        if (isObj(a) && Array.isArray(a.words)) c.add(`${tWhere} ${String(line.id)} (Antwort „${String(a.zh)}“)`, checkOnlyKnownWords(a.words, known))
+      })
+    }
     // Lücken: Ablenker nur aus bis hierhin gelernten Wörtern (die übrigen Aufgaben nehmen ihre Wörter aus dem Text)
     ;(Array.isArray(text.t.questions) ? text.t.questions : []).forEach((q: unknown, i) => {
       if (!isObj(q) || q.type !== 'gap' || !Array.isArray(q.wrong)) return
@@ -1102,7 +1191,8 @@ export function checkCourse(input: CourseInput): CourseReport {
       partsOf(L).forEach((part, i) => {
         const unit = L.parts ? 'dieses Teils' : 'dieser Lektion'
         for (const { grammar: g, sentences: own } of sentencesByGrammar(part, examplesOf).groups) {
-          if (grammar.has(g) && own.length < GRAMMAR_OWN_SENTENCES_MIN)
+          const entry = grammar.get(g)
+          if (entry && !readingCard(entry.g) && own.length < GRAMMAR_OWN_SENTENCES_MIN)
             c.one(
               where,
               `${L.parts ? `Teil ${i + 1}: ` : ''}Grammatikpunkt „${g}“ hat ${own.length} eigene Lernsätze, nötig sind ${GRAMMAR_OWN_SENTENCES_MIN}: Lernsätze ${unit} unter seinen examples eintragen (ein Satz zählt beim letzten Grammatikpunkt ${L.parts ? 'des Teils' : 'der Lektion'}, der ihn nennt)`,
@@ -1120,7 +1210,11 @@ export function checkCourse(input: CourseInput): CourseReport {
         const sw = sentences.get(id)?.s.words
         return Array.isArray(sw) ? sw : undefined
       }
-      c.add(where, checkParts(L, partsOf(L), wordsOf, examplesOf))
+      const isRule = (g: string) => {
+        const entry = grammar.get(g)
+        return !entry || !readingCard(entry.g)
+      }
+      c.add(where, checkParts(L, partsOf(L), wordsOf, examplesOf, isRule))
     }
     if (L.parts && !partLists.length) {
       const parts = partsOf(L)

@@ -6,8 +6,9 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import type { Sentence } from '../src/lib/content.ts'
+import type { LessonFile, Sentence } from '../src/lib/content.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
+import { checkAussprache } from './content/aussprache-rules.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
@@ -15,9 +16,11 @@ import { checkWordParts } from './content/parts-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkPlans, courseIndex, type CourseFiles } from './content/plan-rules.ts'
 import { checkGrammarPractice } from './content/practice-rules.ts'
+import { checkRecap, type RecapLessons } from './content/recap-rules.ts'
 import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
+import { checkZeichenNodes } from './content/zeichen-rules.ts'
 import {
   buildReadings,
   checkDictFormat,
@@ -195,6 +198,11 @@ if (files.includes(TONES)) section('Töne', () => checkTones(TONES, readJson(TON
 const PINYIN = 'content/pinyin.json'
 if (files.includes(PINYIN)) section('Pinyin', () => checkPinyin(PINYIN, readJson(PINYIN), today))
 
+// Erklärkarte des Knotens „Aussprache“ vor Lektion 1 (Typen: src/lib/aussprache.ts, Regeln:
+// scripts/content/aussprache-rules.ts): kurz, Silben zum Anhören aus der Silbentabelle, die vier Töne an einer Silbe
+const AUSSPRACHE = 'content/aussprache.json'
+if (files.includes(AUSSPRACHE)) section('Aussprache (Knoten vor Lektion 1)', () => checkAussprache(AUSSPRACHE, readJson(AUSSPRACHE), today))
+
 // Momos Hinweise (Auslöser und Typen: src/lib/momo/hints.ts, Regeln: scripts/content/momo-rules.ts). Chinesisch darin
 // aus den HSK-Listen und Zusatzwörtern; {lektion:…} nur mit Grammatikpunkten, die eine Lektion einführt.
 const MOMO = 'content/momo.json'
@@ -229,6 +237,35 @@ section('Strichdaten (Zeichen üben)', () => {
   return checkStrokes({ write, words: courseWords().keys(), has: (c) => fs.existsSync(path.join(STROKE_DIR, `${c}.json`)) })
 })
 
+// Zeichen-Knoten im Lernpfad (Regeln: scripts/content/zeichen-rules.ts): Jedes Wort aus `write` der Lektionen kommt in
+// einem Knoten dran, der Test einer Einheit nennt nur Wörter ihrer Lektionen
+section('Zeichen-Knoten im Lernpfad', () => {
+  const lessons = files.filter((f) => /^content\/hsk\d+\/lessons\.json$/.test(f)).map((f) => readJson<LessonFile>(f))
+  return lessons.length ? checkZeichenNodes(lessons) : { summary: 'noch keine Lektionen', problems: [] }
+})
+
+// Abschluss einer Einheit: Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (Typen: RecapFile in src/lib/content.ts,
+// Regeln: scripts/content/recap-rules.ts). Wörter früherer Stufen zählen als gelernt.
+for (const f of files.filter((f) => /^content\/hsk\d+\/recap\.json$/.test(f)))
+  section(`Abschluss der Einheiten ${f.split('/')[1].toUpperCase()}`, () => {
+    const level = Number(f.match(/hsk(\d+)/)![1])
+    const lessonsOf = (n: number) => {
+      const file = `content/hsk${n}/lessons.json`
+      return files.includes(file) ? readJson<RecapLessons>(file) : { units: [] }
+    }
+    const earlier = new Set<string>()
+    for (let n = 1; n < level; n++)
+      for (const u of lessonsOf(n).units ?? [])
+        for (const l of u.lessons ?? []) for (const w of [l.words, l.extra].flat()) if (typeof w === 'string') earlier.add(w)
+    return checkRecap(f, readJson(f), {
+      lessons: lessonsOf(level),
+      earlier,
+      words: courseWords(),
+      hasStrokes: (c) => fs.existsSync(path.join(STROKE_DIR, `${c}.json`)),
+      today,
+    })
+  })
+
 // Freigabe: Prüfvermerke nur von Claude sind Entwürfe (docs/lerninhalte.md). Kein Fehler, aber jeder Lauf zeigt, was noch
 // die Durchsicht des Nutzers bzw. der Kursleitung braucht.
 section('Freigabe', () => {
@@ -248,10 +285,11 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|recap)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,
+    /^content\/aussprache\.json$/,
     /^content\/momo\.json$/,
     /^public\/data\/speech\/silben\.json$/,
   ]),

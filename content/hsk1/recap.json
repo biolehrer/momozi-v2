@@ -1,0 +1,110 @@
+{
+  "level": 1,
+  "reviewed": { "by": "Claude", "date": "2026-12-01" },
+  "units": [
+    {
+      "unit": "h1-u01",
+      "hanzi": "好",
+      "pinyin": "hao3",
+      "meaning": "gut",
+      "from": "好|hao3",
+      "can": [
+        { "text": "Menschen begrüßen, dich bedanken und verabschieden", "sentence": "h1-l01-s08" },
+        { "text": "sagen, wer du bist und woher du kommst", "sentence": "h1-l03-s05" },
+        { "text": "andere nach Namen und Herkunft fragen", "sentence": "h1-l05-s07" },
+        { "text": "sagen, dass du dich freust, jemanden kennenzulernen", "sentence": "h1-l06-s01" }
+      ]
+    },
+    {
+      "unit": "h1-u02",
+      "hanzi": "家",
+      "pinyin": "jia1",
+      "meaning": "Familie, Zuhause",
+      "from": "家|jia1",
+      "can": [
+        { "text": "zählen und nach Mengen fragen", "sentence": "h1-l12-s08" },
+        { "text": "nach dem Alter fragen und dein Alter nennen", "sentence": "h1-l09-s01" },
+        { "text": "von deiner Familie erzählen", "sentence": "h1-l10-s02" },
+        { "text": "auf Menschen zeigen und sagen, wer das ist", "sentence": "h1-l11-s01" }
+      ]
+    },
+    {
+      "unit": "h1-u03",
+      "hanzi": "在",
+      "pinyin": "zai4",
+      "meaning": "sein (an einem Ort), in",
+      "from": "在|zai4",
+      "can": [
+        { "text": "sagen, wo jemand ist und wohin jemand geht", "sentence": "h1-l14-s12" },
+        { "text": "erzählen, wo du wohnst, arbeitest und lernst", "sentence": "h1-l15-s10" },
+        { "text": "höflich nach dem Weg fragen", "sentence": "h1-l16-s01" },
+        { "text": "sagen, wo etwas liegt", "sentence": "h1-l17-s01" }
+      ]
+    },
+    {
+      "unit": "h1-u04",
+      "hanzi": "吃",
+      "pinyin": "chi1",
+      "meaning": "essen",
+      "from": "吃|chi1",
+      "can": [
+        { "text": "sagen, was du gern isst und trinkst", "sentence": "h1-l20-s06" },
+        { "text": "Wünsche äußern und bestellen", "sentence": "h1-l21-s02" },
+        { "text": "von deinen Mahlzeiten erzählen", "sentence": "h1-l22-s02" },
+        { "text": "das Essen loben", "sentence": "h1-l23-s02" }
+      ]
+    },
+    {
+      "unit": "h1-u05",
+      "hanzi": "时",
+      "pinyin": "shi2",
+      "meaning": "Zeit",
+      "from": "时间|shi2 jian1",
+      "can": [
+        { "text": "die Uhrzeit sagen", "sentence": "h1-l25-s03" },
+        { "text": "nach Datum und Wochentag fragen", "sentence": "h1-l26-s01" },
+        { "text": "fragen, wann jemand Zeit hat", "sentence": "h1-l27-s12" },
+        { "text": "von deinem Tagesablauf erzählen", "sentence": "h1-l28-s02" }
+      ]
+    },
+    {
+      "unit": "h1-u06",
+      "hanzi": "买",
+      "pinyin": "mai3",
+      "meaning": "kaufen",
+      "from": "买|mai3",
+      "can": [
+        { "text": "nach dem Preis fragen", "sentence": "h1-l30-s03" },
+        { "text": "sagen, was du kaufen möchtest", "sentence": "h1-l31-s04" },
+        { "text": "Kleidung und Dinge beschreiben", "sentence": "h1-l31-s01" },
+        { "text": "von Haustieren und Geräten erzählen", "sentence": "h1-l32-s02" }
+      ]
+    },
+    {
+      "unit": "h1-u07",
+      "hanzi": "看",
+      "pinyin": "kan4",
+      "meaning": "sehen, lesen",
+      "from": "看|kan4",
+      "can": [
+        { "text": "von deinen Hobbys erzählen", "sentence": "h1-l34-s02" },
+        { "text": "sagen, was du kannst", "sentence": "h1-l35-s02" },
+        { "text": "sagen, wie du irgendwo hinkommst", "sentence": "h1-l36-s02" },
+        { "text": "über das Wetter sprechen", "sentence": "h1-l37-s01" }
+      ]
+    },
+    {
+      "unit": "h1-u08",
+      "hanzi": "爱",
+      "pinyin": "ai4",
+      "meaning": "lieben, Liebe",
+      "from": "爱|ai4",
+      "can": [
+        { "text": "erzählen, was du gemacht hast", "sentence": "h1-l39-s05" },
+        { "text": "sagen, was gerade passiert", "sentence": "h1-l40-s05" },
+        { "text": "etwas vorschlagen", "sentence": "h1-l41-s01" },
+        { "text": "über Freunde und Familie sprechen", "sentence": "h1-l42-s16" }
+      ]
+    }
+  ]
+}

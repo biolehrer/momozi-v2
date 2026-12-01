@@ -9,12 +9,13 @@ export type SkillArea = 'hoeren' | 'lesen' | 'finden' | 'bauen'
 
 /** Bereiche mit ihren Formen (formOf in lib/lesson/exercises.ts) und dem Namen in der Zeile */
 export const SKILL_AREAS: Readonly<Record<SkillArea, { name: string; words: readonly string[]; sentences: readonly string[] }>> = {
-  // Wort zum Gehörten, Übersetzung zum Gehörten, Satz nach dem Gehörten bauen
-  hoeren: { name: 'Hören', words: ['audio-zh'], sentences: ['H', 'D'] },
+  // Wort zum Gehörten wählen oder tippen (beim Tippen nach dem Gehörten entscheidet der Ton), Übersetzung zum Gehörten,
+  // Satz nach dem Gehörten bauen
+  hoeren: { name: 'Hören', words: ['audio-zh', 'type-audio'], sentences: ['H', 'D'] },
   // Bedeutung zum Zeichen, Übersetzung zum gelesenen Satz
   lesen: { name: 'Lesen', words: ['zh-de'], sentences: ['R'] },
-  // Zeichen zur deutschen Bedeutung wählen
-  finden: { name: 'Wörter zur Bedeutung finden', words: ['de-zh'], sentences: [] },
+  // Zeichen zur deutschen Bedeutung wählen oder tippen
+  finden: { name: 'Wörter zur Bedeutung finden', words: ['de-zh', 'type-de'], sentences: [] },
   // Satz nach der deutschen Übersetzung bauen
   bauen: { name: 'Sätze bauen', words: [], sentences: ['B'] },
 }

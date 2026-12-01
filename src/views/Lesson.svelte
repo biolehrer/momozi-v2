@@ -11,7 +11,9 @@
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
   // (Fehler kommen später noch einmal, der Balken hat ein festes Ziel), lib/progress.svelte.ts speichert am Ende.
   // Wer mittendrin abbricht, verliert nur diese Runde.
-  // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind.
+  // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind. In
+  // Wiederholungsrunden (freie Wiederholung, Trainings, gemischte Runde, Wiederholungslektion) werden vorher bis zu zwei
+  // Wortabfragen zu „Zeichen tippen“ (lib/lesson/typing.ts), nur bei Wörtern, die schon sitzen.
   // „Gerade nicht hören“ im Zahnrad (lib/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
   // stille Fassung (withSilent in lib/lesson/plan.ts), auch die, die gerade dasteht, solange sie unbeantwortet ist.
   import { onDestroy, onMount } from 'svelte'
@@ -29,6 +31,8 @@
   import Pairs from '../components/lesson/Pairs.svelte'
   import PlacementDone from '../components/lesson/PlacementDone.svelte'
   import SpeakWord from '../components/lesson/SpeakWord.svelte'
+  import SpeakButton from '../components/SpeakButton.svelte'
+  import TypeWord from '../components/lesson/TypeWord.svelte'
   import Translate from '../components/lesson/Translate.svelte'
   import WordChoice from '../components/lesson/WordChoice.svelte'
   import WordIntro from '../components/lesson/WordIntro.svelte'
@@ -43,6 +47,8 @@
   import { learnedContent, learnedUpTo, ruleSources } from '../lib/grammar'
   import { planForGrammar, planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
+  import { typedPinyin } from '../lib/lesson/ime'
+  import { addTyping, TYPE_FORMS, typeable } from '../lib/lesson/typing'
   import { lessonHints, type MomoHintId } from '../lib/momo/hints'
   import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
   import { missedWords, showsPinyin } from '../lib/pinyin-mode'
@@ -56,6 +62,7 @@
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
   import { preloadStrokes } from '../lib/zeichen/strokes'
+  import { wordKey, type Word } from '../lib/types'
 
   const data = course.data!
   const isReview = route.path === '/wiederholen'
@@ -98,7 +105,8 @@
   /** zählt, wenn der Schalter die Übung tauscht, die gerade dasteht (zeichnet sie neu) */
   let swap = $state(0)
   let step = $state(0)
-  let feedback = $state<{ correct: boolean; note?: string; explain?: boolean; marks?: number[] } | null>(null)
+  /** `typed`: beim Zeichen tippen, was getippt wurde (leer bei „Weiß ich nicht“) */
+  let feedback = $state<{ correct: boolean; note?: string; explain?: boolean; marks?: number[]; typed?: string } | null>(null)
   /** Sätze, deren wörtliche Übersetzung und Hinweis schon in einer Rückmeldung standen (je Runde einmal) */
   const explained = new Set<string>()
   let feedbackAt = 0
@@ -169,13 +177,22 @@
           : isGrammar
             ? planForGrammar(data, ruleId, ruleLearned(), check, seed)
             : (placement?.plan ?? [])
+    // Zeichen tippen nur in Wiederholungsrunden, nicht bei Neuem; was zuletzt beim Tippen schwerfiel, zuerst
+    const reviewRound = isReview || !!training || !!unitTraining || (!!lesson && (round === 'mix' || lesson.kind !== 'neu'))
+    const typeNeed = (k: string) => {
+      const weak = progress.items.get(wordItem(k))?.weak
+      return Math.max(0, ...TYPE_FORMS.map((f) => weak?.[f] ?? 0))
+    }
+    const canTypeWord = (k: string) =>
+      typeable(data.words.get(k), data.wordLevel.has(k), !!data.names?.has(k), progress.items.get(wordItem(k))?.box)
+    const withTyping = reviewRound ? addTyping(planned, canTypeWord, makeRng(seed + 2), undefined, typeNeed) : planned
     // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest und nicht
     // beim gezielten Üben einer Grammatikregel; Wörter, die zuletzt beim Nachsprechen schwerfielen, zuerst
     const speakNeed = (k: string) => progress.items.get(wordItem(k))?.weak?.[SPEAK_FORM] ?? 0
     const plan =
       speakingNow() && !isPlacement && !isGrammar
-        ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1), undefined, speakNeed)
-        : planned
+        ? addSpeaking(withTyping, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1), undefined, speakNeed)
+        : withTyping
     // Einstufungstest: Fehler kommen nicht noch einmal, gewertet wird ohnehin nur der erste Versuch
     session = isPlacement ? startSession(plan, 0) : startSession(plan)
     show(currentEntry(session))
@@ -262,7 +279,7 @@
     dropSpeaking()
   }
 
-  function result(correct: boolean, detail: { wrongItems?: string[]; note?: string; marks?: number[] } = {}) {
+  function result(correct: boolean, detail: { wrongItems?: string[]; note?: string; marks?: number[]; typed?: string } = {}) {
     if (!session || !shown || !current) return
     const ex = current
     session = answer(session, correct, detail.wrongItems ?? [], undefined, ex)
@@ -270,14 +287,14 @@
     const s = 'id' in ex && ex.kind !== 'grammar' ? data.sentences.get(ex.id) : undefined
     const explain = !!s && !!(s.lit || s.note) && !explained.has(s.id)
     if (explain && s) explained.add(s.id)
-    feedback = { correct, note: detail.note, explain, marks: detail.marks }
+    feedback = { correct, note: detail.note, explain, marks: detail.marks, typed: detail.typed }
     feedbackAt = performance.now()
     // Lösung anhören: der ganze Satz nach dem Bauen und nach der Lücke, das Wort, wenn es gesucht war
     if (!autoplayOn()) return
     if (ex.kind === 'build' || ex.kind === 'gap') {
       const s = data.sentences.get(ex.id)
       if (s) playSentence(s)
-    } else if (ex.kind === 'word-choice' && ex.mode === 'de-zh') playKey(ex.key)
+    } else if ((ex.kind === 'word-choice' && ex.mode === 'de-zh') || (ex.kind === 'type' && (ex.prompt === 'de' || !correct))) playKey(ex.key)
   }
 
   const DONE_TITLE: Record<LessonKind, string> = { neu: 'Lektion geschafft!', wiederholung: 'Test geschafft!', test: 'Abschlusstest geschafft!' }
@@ -445,7 +462,15 @@
     })
   })
 
-  const asWord = (ex: Exercise) => (ex.kind === 'word-choice' ? data.words.get(ex.key) : undefined)
+  const asWord = (ex: Exercise) => (ex.kind === 'word-choice' || ex.kind === 'type' ? data.words.get(ex.key) : undefined)
+  /** Zeichen tippen, Rückmeldung: das getippte Wort aus den HSK-Listen (niedrigste Stufe zuerst), sonst nichts */
+  function typedWord(text: string): Word | undefined {
+    for (const k of data.wordLevel.keys()) {
+      const x = data.words.get(k)
+      if (x?.s === text) return x
+    }
+    return undefined
+  }
   const asSentence = (ex: Exercise) => (ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' ? data.sentences.get(ex.id) : undefined)
 </script>
 
@@ -562,6 +587,8 @@
             <Gap {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'speak'}
             <SpeakWord key={ex.key} {pinyin} onnext={spoken} onpause={pauseSpeak} />
+          {:else if ex.kind === 'type'}
+            <TypeWord {ex} onresult={(c, d) => result(c, { typed: d.typed, note: d.alt ? 'tippen' : undefined })} />
           {/if}
         </div>
       {/key}
@@ -577,10 +604,50 @@
          ruhiges „Geschafft“ (die Wörter mit Fehler kommen über die Lernkartei bald wieder) -->
     <FeedbackSheet
       tone={feedback.correct ? 'good' : solvedPairs ? 'calm' : 'bad'}
-      title={feedback.correct ? (feedback.note ? 'Auch richtig!' : 'Richtig!') : solvedPairs ? 'Geschafft!' : 'Nicht ganz.'}
+      title={feedback.correct
+        ? feedback.note
+          ? 'Auch richtig!'
+          : 'Richtig!'
+        : solvedPairs
+          ? 'Geschafft!'
+          : feedback.typed === ''
+            ? 'Kein Problem.'
+            : 'Nicht ganz.'}
       onnext={next}
     >
-      {#if w}
+      {#if w && ex.kind === 'type'}
+        <!-- Zeichen tippen: bei „Auch richtig“ das getippte Wort mit derselben Bedeutung, sonst bei Fehlern, was man tippt
+             und was man getippt hat (mit Aussprache zum Vergleich) -->
+        {@const other = feedback.typed ? typedWord(feedback.typed) : undefined}
+        {#if feedback.note === 'tippen'}
+          <p class="fb-why">
+            <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
+            <span><span class="fb-zh" lang="zh-Hans">{feedback.typed}</span> passt auch. Gesucht war:</span>
+          </p>
+        {/if}
+        <div class="fb-word fb-typing">
+          {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
+          <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
+          <span class="muted"><Pinyin n={w.n} /></span>
+          <span>{w.m}</span>
+          {#if hasWordAudio(ex.key)}<SpeakButton size="sm" label="Anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} />{/if}
+        </div>
+        {#if !feedback.correct}
+          <p class="fb-text small">Getippt wird: <strong>{typedPinyin(w.n)}</strong></p>
+          {#if feedback.typed}
+            {@const otherKey = other ? wordKey(other) : ''}
+            <div class="fb-word fb-typing">
+              <span class="small">Du hast:</span>
+              <span class="zh" lang="zh-Hans">{#if other}<Hanzi s={other.s} n={other.n} />{:else}{feedback.typed}{/if}</span>
+              {#if other}
+                <span class="muted"><Pinyin n={other.n} /></span>
+                <span>{other.m}</span>
+                {#if hasWordAudio(otherKey)}<SpeakButton size="sm" label="Anhören" onclick={() => playKey(otherKey)} active={audio.playing === otherKey} />{/if}
+              {/if}
+            </div>
+          {/if}
+        {/if}
+      {:else if w}
         <div class="fb-word">
           {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
           <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
@@ -723,6 +790,11 @@
     display: flex;
     flex-direction: column;
   }
+  /* Zeichen tippen (components/lesson/TypeWord.svelte): Die Tastatur steht unten fest, ihr Platzhalter hält genau so viel
+     frei, wie sie braucht (mit dem Geräterand) */
+  .body:has(:global(.ime-space)) {
+    padding-bottom: 0;
+  }
   .card-in {
     flex: 1;
     display: flex;
@@ -762,6 +834,14 @@
   }
   .fb-word .zh {
     font-size: 1.7rem;
+  }
+  /* Zeichen tippen: Lautsprecher in der Zeile, mittig zu den Zeichen */
+  .fb-typing {
+    align-items: center;
+  }
+  .fb-zh {
+    font-family: var(--font-zh);
+    font-size: 1.25em;
   }
   .fb-text {
     margin: 0;

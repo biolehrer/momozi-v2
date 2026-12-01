@@ -56,6 +56,34 @@ describe('Hörübung: Ablauf einer Runde', () => {
     expect(d.score[4]).toEqual({ right: 0, total: 0 })
   })
 
+  it('Tonpaare: beide Silben zählen einzeln, auch die leichte', () => {
+    let d = startDrill(['老师|lao3 shi1', '谢谢|xie4 xie5'])
+    d = answerDrill(d, false, [
+      { tone: 3, right: false },
+      { tone: 1, right: true },
+    ])
+    d = answerDrill(d, true, [
+      { tone: 4, right: true },
+      { tone: 5, right: true },
+    ])
+    expect(d.score[3]).toEqual({ right: 0, total: 1 })
+    expect(d.score[1]).toEqual({ right: 1, total: 1 })
+    expect(d.score[5]).toEqual({ right: 1, total: 1 })
+    expect(d.firstRight).toBe(1)
+    // 老师 kommt noch einmal, zählt dann aber nicht mehr
+    d = answerDrill(d, true, [
+      { tone: 3, right: true },
+      { tone: 1, right: true },
+    ])
+    expect(drillFinished(d)).toBe(true)
+    expect(d.score[3]).toEqual({ right: 0, total: 1 })
+  })
+
+  it('halber 3. Ton: tief, ohne Anstieg', () => {
+    expect(contourPath(3, true)).not.toBe(contourPath(3))
+    expect(contourPath(1, true)).toBe(contourPath(1))
+  })
+
   it('leere Runde ist sofort fertig', () => {
     const d = startDrill([])
     expect(drillFinished(d)).toBe(true)

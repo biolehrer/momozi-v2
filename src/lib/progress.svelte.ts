@@ -122,6 +122,18 @@ export async function finishNode(node: PathNodeEntry, r: RoundResult): Promise<P
   return res
 }
 
+/**
+ * Freiwilligen Knoten gelesen (Aussprache): nur als geschafft merken. Ohne XP, Lernkartei und Eintrag für die
+ * Tagesserie, denn geübt wird darin nichts.
+ */
+export async function markNodeRead(node: PathNodeEntry): Promise<void> {
+  if (lessons.get(node.id)?.doneAt !== undefined) return
+  const res = finishPart(lessons.get(node.id), node, 0, Date.now())
+  const d = await db()
+  await d.put('lessons', res.record)
+  lessons = new Map(lessons).set(node.id, res.record)
+}
+
 /** freie Wiederholung abgeschlossen */
 export async function finishReview(r: RoundResult): Promise<{ xp: number }> {
   await save(r, { kind: 'wiederholung', xp: REVIEW_XP })

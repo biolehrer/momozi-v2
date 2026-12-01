@@ -33,6 +33,7 @@
     type OfflineFile,
     type OfflineShare,
   } from '../lib/storage'
+  import { fittingLines } from '../lib/story'
   import { strokeUrl } from '../lib/zeichen/strokes'
 
   /** was sich in einem Zug laden lässt */
@@ -66,8 +67,11 @@
     const out: Pack[] = []
     for (const level of d.levels) {
       const c = levelContent(level, d)
-      // Lernsätze und Zeilen der Gespräche (eigene Aufnahmen je Sprecher)
-      const talk = d.nodes.filter((n) => n.level === level && n.kind === 'gespraech').flatMap((n) => d.texts.get(n.id)?.lines ?? [])
+      // Lernsätze und Zeilen der Gespräche (eigene Aufnahmen je Sprecher), im Rollenspiel auch die zweite passende Antwort
+      const talk = d.nodes
+        .filter((n) => n.level === level && n.kind === 'gespraech')
+        .flatMap((n) => d.texts.get(n.id)?.lines ?? [])
+        .flatMap(fittingLines)
       const files = audioFiles(c.words, [...c.sentences.flatMap((id) => d.sentences.get(id) ?? []), ...talk])
       if (!files.length) continue
       out.push({

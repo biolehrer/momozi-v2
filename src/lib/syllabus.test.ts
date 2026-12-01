@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildNodes, buildPath, pathSteps, unitStepsOf, type Lesson, type LessonFile, type PathNode } from './content'
+import { AUSSPRACHE_ID, buildNodes, buildPath, pathSteps, unitStepsOf, withAussprache, type Lesson, type LessonFile, type PathNode } from './content'
 import { count, syllabus, unitOverview } from './syllabus'
 
 const reviewed = { by: 'Claude', date: '2026-11-28' }
@@ -141,6 +141,13 @@ describe('Kurzübersicht einer Einheit', () => {
     expect([lessonsDone.done, lessonsDone.complete]).toEqual([2, false])
     const all = unitOverview(u1.steps, new Set(['l1', 'l2', 't1', 't2', 'st1', 'l3']), words, grammar)
     expect([all.done, all.complete]).toEqual([2, true])
+  })
+
+  it('der freiwillige Knoten „Aussprache“ vorn zählt weder zu den Schritten noch zum Stand', () => {
+    const [start] = unitStepsOf(pathSteps(p, withAussprache(p, nodes)))
+    expect(start.steps[0].id).toBe(AUSSPRACHE_ID)
+    expect(unitOverview(start.steps, new Set(), words, grammar).extras).toEqual(['2 Trainings', '1 Geschichte', '1 Test'])
+    expect(unitOverview(start.steps, new Set(['l1', 'l2', 't1', 't2', 'st1', 'l3']), words, grammar).complete).toBe(true)
   })
 
   it('was fehlt, entfällt: Einheit ohne Grammatik nennt nur Lektionen und Wörter', () => {

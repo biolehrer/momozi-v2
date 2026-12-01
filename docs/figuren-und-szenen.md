@@ -39,6 +39,7 @@ Sprachliches:
 - Die deutschen Übersetzungen nennen Lena und Paul bei ihren deutschen Namen („Lena“, „Paul Weber“, „Herr Weber“), Xinyi und Haoran beim chinesischen („Xinyi“, „Chen Xinyi“).
 - Lena ist eine Frau: Sätze, die sie sagt, heißen auf Deutsch „Ich bin Studentin“, „Ich bin Deutsche“.
 - Beim ersten Treffen reden Lena und Xinyi Paul und Frau Li mit 您 an. Paul duzt die Jüngeren.
+- Lena redet Xinyis Eltern mit 叔叔 und 阿姨 an, wie man die Eltern von Freunden anspricht (Kultur-Karte „Wie man Menschen anredet“, `h1-g83`). Im Krankenhaus heißen Paul und Frau Li 韦医生 und 李医生.
 
 ## Szenen der Lektionen
 

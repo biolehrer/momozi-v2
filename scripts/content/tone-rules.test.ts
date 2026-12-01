@@ -76,7 +76,7 @@ describe('Inhaltsprüfung Töne', () => {
     expect(problems).toContain('你好|ni3 hao3 hat nach der ersten Silbe keine leichte Silbe')
   })
 
-  it('Tonpaare: gleiche Silbe, verschiedene Töne', () => {
+  it('Wortpaare: gleiche Silbe, verschiedene Töne', () => {
     const d = valid()
     d.contrasts = [{ words: ['买|mai3', '是|shi4'] }, { words: ['好|hao3', '你|ni3'] }]
     const problems = checkTones('t', d, words, TODAY).problems.join('\n')
@@ -91,5 +91,45 @@ describe('Inhaltsprüfung Töne', () => {
     expect(problems).toContain('你们|ni3 men5 ist kein einsilbiges Wort')
     expect(problems).toContain('他|ta1 doppelt')
     expect(problems).toContain('nur 0 Wörter im 2. Ton')
+  })
+
+  it('Tonpaare: zweisilbige Wörter ohne schwankende Lesung, Aufnahmen mit Hash, genug Tonfolgen', () => {
+    // 24 Tonfolgen-Wörter: je 3 in 8 Tonfolgen
+    const pw: [string, string][] = [
+      ['飞机', 'fei1 ji1'], ['今天', 'jin1 tian1'], ['公司', 'gong1 si1'],
+      ['中国', 'zhong1 guo2'], ['今年', 'jin1 nian2'], ['非常', 'fei1 chang2'],
+      ['工作', 'gong1 zuo4'], ['商店', 'shang1 dian4'], ['天气', 'tian1 qi4'],
+      ['明天', 'ming2 tian1'], ['昨天', 'zuo2 tian1'], ['时间', 'shi2 jian1'],
+      ['学习', 'xue2 xi2'], ['同学', 'tong2 xue2'], ['明年', 'ming2 nian2'],
+      ['你好', 'ni3 hao3'], ['可以', 'ke3 yi3'], ['苹果', 'ping2 guo3'],
+      ['老师', 'lao3 shi1'], ['好吃', 'hao3 chi1'], ['手机', 'shou3 ji1'],
+      ['电话', 'dian4 hua4'], ['电视', 'dian4 shi4'], ['汉字', 'han4 zi4'],
+    ]
+    const all = new Map(words)
+    for (const [s, n] of pw) all.set(`${s}|${n}`, { s, n, m: 'x' })
+    all.set('知道|zhi1 dao4', { s: '知道', n: 'zhi1 dao4', m: 'x', a: ['zhi1 dao5'] })
+    const d = { ...valid(), pairs: pw.map(([s, n]) => ({ w: `${s}|${n}`, audio: [{ h: '1a2b3c4d' }] })) }
+    expect(checkTones('t', d, all, TODAY).problems).toEqual([])
+    expect(checkTones('t', d, all, TODAY).summary).toContain('24 Wörter für Tonpaare in 8 Tonfolgen')
+
+    const bad = {
+      ...valid(),
+      pairs: [
+        ...d.pairs.slice(3),
+        { w: '知道|zhi1 dao4', audio: [{ h: '1a2b3c4d' }] },
+        { w: '好|hao3', audio: [{ h: '1a2b3c4d' }] },
+        { w: '电话|dian4 hua4', audio: [] },
+        { w: '老师|lao3 shi1', audio: [{ h: 'xyz' }, { h: '1a2b3c4d', near: [[3], []] }, { h: '0000aaaa', near: [[1, 2, 4], []] }] },
+      ],
+    }
+    const problems = checkTones('t', bad, all, TODAY).problems.join('\n')
+    expect(problems).toContain('知道|zhi1 dao4 hat eine schwankende Lesung')
+    expect(problems).toContain('好|hao3 ist kein zweisilbiges Wort')
+    expect(problems).toContain('电话|dian4 hua4 doppelt')
+    expect(problems).toContain('keine geprüfte Aufnahme')
+    expect(problems).toContain('h muss der Inhalts-Hash')
+    expect(problems).toContain('near braucht je Silbe eine Liste anderer Töne')
+    expect(problems).toContain('zu wenige Alternativen')
+    expect(problems).toContain('nur 7 Tonfolgen mit mindestens 3 Wörtern')
   })
 })

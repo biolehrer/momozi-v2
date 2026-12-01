@@ -1,10 +1,13 @@
 // Lerninhalte laden: Lektionen, Sätze und Grammatik (content/hskN/*.json – beim Build als eigene kleine Dateien
 // gebündelt und vom Service Worker offline gespeichert), dazu die HSK-Wortlisten und die Zusatzwörter.
 // In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und die Bereiche Töne (content/toene.json) und
-// Pinyin (content/pinyin.json) nur mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
+// Pinyin (content/pinyin.json) sowie die Erklärkarte des Knotens „Aussprache“ (content/aussprache.json) nur mit gültigem
+// Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
 // (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
 // Aufgabensätze des Abschlusstests im HSK-Format (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren
-// Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts).
+// Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum
+// Abschluss jeder Einheit das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json,
+// lib/recap.ts), nur mit Prüfvermerk.
 import {
   buildNodes,
   buildPath,
@@ -21,16 +24,24 @@ import {
   type PathNodeEntry,
   type PathStep,
   type PodcastFile,
+  type RecapFile,
   type ReadingText,
   type Sentence,
   type SentenceFile,
   type StoryFile,
+  type UnitRecapEntry,
   type WordPart,
   type WordPartsFile,
+  withAussprache,
+  withoutWriting,
   zeichenNodes,
 } from './content'
 import { loadWordList } from './data'
+import { recapsOf, unitCounts, type UnitCount } from './recap'
+// Kreis mit state.svelte.ts (lädt den Kurs): `app` wird erst in den Gettern unten gelesen, nach dem Laden aller Module
+import { app } from './state.svelte'
 import type { CourseIndex } from './lesson/setup'
+import type { AusspracheFile } from './aussprache'
 import type { PinyinFile } from './pinyin-course'
 import type { ToneFile } from './tones'
 import { wordKey, type Word, type WordListInfo } from './types'
@@ -49,16 +60,22 @@ export interface Course extends CourseIndex {
   tones: ToneFile | null
   /** Bereich „Pinyin üben“ (content/pinyin.json), nur mit Prüfvermerk */
   pinyin: PinyinFile | null
-  /** Training, Geschichte, Gespräch, Podcast und Zeichen-Knoten im Pfad */
-  nodes: PathNodeEntry[]
-  /** Lektionen und Knoten in Pfad-Reihenfolge */
-  steps: PathStep[]
+  /** Erklärkarte des Knotens „Aussprache“ vor Lektion 1 (content/aussprache.json), nur mit Prüfvermerk */
+  aussprache: AusspracheFile | null
+  /** Training, Geschichte, Gespräch, Podcast und Zeichen-Knoten im Pfad (ohne Zeichen-Knoten, wenn der Schalter aus ist) */
+  readonly nodes: PathNodeEntry[]
+  /** Lektionen und Knoten in Pfad-Reihenfolge, ebenso */
+  readonly steps: PathStep[]
   /** geprüfte Geschichten, Gespräche und Podcasts nach id */
   texts: ReadonlyMap<string, ReadingText>
   /** Abschlusstest im HSK-Format je Stufe, nur geprüfte Aufgabensätze */
   exam: ReadonlyMap<number, ExamFile>
   /** Zerlegung ausgewählter Wörter für die Karte „Neues Wort“ (content/hskN/word-parts.json, nur mit Prüfvermerk) */
   parts: ReadonlyMap<string, readonly WordPart[]>
+  /** Abschluss je Einheit (Unit.id): Zeichen und „Das kannst du jetzt“, nur geprüfte */
+  recaps: ReadonlyMap<string, UnitRecapEntry>
+  /** neue Wörter und Zeichen je Einheit (Unit.id) */
+  unitCounts: ReadonlyMap<string, UnitCount>
 }
 
 let data = $state.raw<Course | null>(null)
@@ -116,6 +133,8 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   }
   const tones = await content<ToneFile>('/content/toene.json')
   const pinyin = await content<PinyinFile>('/content/pinyin.json')
+  const ausspracheFile = await content<AusspracheFile>('/content/aussprache.json')
+  const aussprache = ausspracheFile && isReviewed(ausspracheFile.reviewed) ? ausspracheFile : null
 
   const lessonFiles: LessonFile[] = []
   const sentences = new Map<string, Sentence>()
@@ -125,9 +144,10 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const exam = new Map<number, ExamFile>()
   const parts = new Map<string, readonly WordPart[]>()
   const practice = new Map<string, readonly string[]>()
+  const recapFiles: (RecapFile | undefined)[] = []
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex, wp, gp] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp, gp, rc] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -137,7 +157,9 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<ExamFile>(`/content/hsk${level}/exam.json`),
         content<WordPartsFile>(`/content/hsk${level}/word-parts.json`),
         content<GrammarPracticeFile>(`/content/hsk${level}/grammar-practice.json`),
+        content<RecapFile>(`/content/hsk${level}/recap.json`),
       ])
+      recapFiles.push(rc)
       for (const [k, v] of practiceByGrammar([gp])) practice.set(k, v)
       if (wp && isReviewed(wp.reviewed)) for (const [k, v] of Object.entries(wp.words)) parts.set(k, v)
       if (l) lessonFiles.push(l)
@@ -162,15 +184,28 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     .filter((n) => n.kind === 'training' || texts.has(n.id))
     // Podcasts: noch keine Aufnahmen
     .map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
-  // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte)
-  const nodes = zeichenNodes(path, fromFiles)
+  // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte); ist „Zeichen
+  // schreiben im Lernpfad“ aus (Optionen), läuft der Pfad ohne sie. Beide Fassungen stehen fest, der Schalter wählt
+  // vorn in HSK 1 der freiwillige Knoten „Aussprache“, wenn seine Erklärkarte geprüft ist
+  const withStart = aussprache ? withAussprache(path, fromFiles) : fromFiles
+  const nodes = zeichenNodes(path, withStart)
+  const withWriting = { nodes, steps: pathSteps(path, nodes) }
+  const plain = withoutWriting(nodes)
+  const without = { nodes: plain, steps: pathSteps(path, plain) }
+  const shown = () => (app.settings.zeichenInPath === false ? without : withWriting)
   data = {
     path,
-    nodes,
-    steps: pathSteps(path, nodes),
+    get nodes() {
+      return shown().nodes
+    },
+    get steps() {
+      return shown().steps
+    },
     texts,
     exam,
     parts,
+    recaps: recapsOf(recapFiles),
+    unitCounts: unitCounts(lessonFiles),
     words,
     sentences,
     grammar,
@@ -182,5 +217,6 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     levels: lists.map((l) => l.level).sort((a, b) => a - b),
     tones: tones && isReviewed(tones.reviewed) ? tones : null,
     pinyin: pinyin && isReviewed(pinyin.reviewed) ? pinyin : null,
+    aussprache,
   }
 }

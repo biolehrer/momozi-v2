@@ -1,22 +1,23 @@
 // Momos Hinweise: wann welcher dran ist (Texte: content/momo.json, Prüfung: scripts/content/momo-rules.ts, Anzeige:
 // components/momo/MomoLayer.svelte, Zustand: lib/momo/momo.svelte.ts). Momo kommt nur, wenn etwas zum ersten Mal
 // drankommt, und zeigt jeden Hinweis einmal:
-//   hallo         allererstes Öffnen, oben im Lernpfad (greetDue): Momo stellt sich kurz vor und winkt, die Wahl der
-//                 HSK-Stufe oben bleibt scharf (für alle, die schon etwas können). Keine Einführungstour.
+//   hallo         allererstes Öffnen, oben im Lernpfad (greetDue): Momo stellt sich kurz vor, winkt und nennt den
+//                 freiwilligen Knoten „Aussprache“; die Wahl der HSK-Stufe oben bleibt scharf (für alle, die schon etwas
+//                 können). Keine Einführungstour. Zeichen, Pinyin und Töne erklärt der Knoten selbst (früher: Hinweis
+//                 `einstieg` auf Wunsch über die Karte „Neu im Chinesischen?“).
 //   grammatik     erste Grammatikkarte (keine Kultur-Karte)
 //   lena          Lena wird zum ersten Mal vorgestellt (Wort `word` des Hinweises); ihre Karte bleibt scharf
 //   lesen         erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf
 //   pruefung      Startseite des ersten Abschlusstests (zwei Seiten)
 //   pinyin        Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt
 //   sprechen      erste Sprechübung
+//   tippen        erstes „Zeichen tippen“ (zwei Seiten): wie man tippt, und warum die App eine eigene Tastatur hat
+//                 (fair: Sie bestimmt, was in der Leiste steht)
 //   zeichen       erster Zeichen-Knoten im Lernpfad, erste Karte (zwei Seiten): wie Schreiben geht, und dass man
 //                 unter „Zeichen üben“ selbst weiterübt
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut
 //   woerterbuch   Suche unter „Zeichen üben“: Schalter „Auch im Wörterbuch suchen“ zum ersten Mal eingeschaltet;
 //                 Treffer aus HanDeDict sind ungeprüft und haben keine Aussprache
-//   einstieg      auf Wunsch: Tipp auf die Karte „Neu im Chinesischen?“ oben im Lernpfad (nur bis 3 Lektionen
-//                 geschafft sind), jedes Mal: Zeichen, Pinyin zuerst lernen, Töne; auf der zweiten Seite bleibt der
-//                 Tab „Üben“ scharf
 // Bei den Hinweisen unter „Zeichen üben“ (zeichen, zeichenueben, woerterbuch) bleibt nichts scharf, der ganze
 // Hintergrund ist unscharf.
 // Jeder Hinweis kommt bei seinem ersten Anlass, in einer Lektionsrunde also auch mehrere (Lesson.svelte), aber nie zwei
@@ -43,10 +44,10 @@ export const MOMO_HINTS = [
   'pruefung',
   'pinyin',
   'sprechen',
+  'tippen',
   'zeichen',
   'zeichenueben',
   'woerterbuch',
-  'einstieg',
 ] as const
 
 export type MomoHintId = (typeof MOMO_HINTS)[number]
@@ -58,9 +59,6 @@ export type MomoHintId = (typeof MOMO_HINTS)[number]
 export function greetDue(seen: ReadonlySet<string>): boolean {
   return seen.size === 0
 }
-
-/** Hinweise, die man selbst aufruft (Karte „Neu im Chinesischen?“): Sie kommen bei jedem Tipp, nicht nur einmal */
-export const ON_DEMAND: ReadonlySet<MomoHintId> = new Set<MomoHintId>(['einstieg'])
 
 /** Platzhalter in den Texten; `lektion` braucht eine Grammatik-ID, `stufe` nennt die Seite, die den Hinweis zeigt */
 export const PLACEHOLDERS = ['lektion', 'sprechpause', 'bestehen', 'stufe'] as const
@@ -93,12 +91,9 @@ export interface MomoFile {
   hints: MomoHint[]
 }
 
-/**
- * Darf der Hinweis jetzt kommen? Wenn er noch nicht gezeigt wurde; zum Testen (`always`) bei jedem Anlass. Selbst
- * aufgerufene Hinweise (ON_DEMAND) kommen immer.
- */
+/** Darf der Hinweis jetzt kommen? Wenn er noch nicht gezeigt wurde; zum Testen (`always`) bei jedem Anlass */
 export function hintDue(id: MomoHintId, seen: ReadonlySet<string>, always = false): boolean {
-  return always || ON_DEMAND.has(id) || !seen.has(id)
+  return always || !seen.has(id)
 }
 
 /**
@@ -156,13 +151,15 @@ export interface ExerciseContext {
 
 /**
  * Hinweise, die zu einer Übung passen, wichtigster zuerst: die Grammatikkarte (keine Kultur-Karte), Lenas Vorstellung,
- * die Sprechübung, fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste fällige.
+ * die Sprechübung, Zeichen tippen, fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste
+ * fällige.
  */
 export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId[] {
   if (ex.kind === 'grammar') return ctx.culture(ex.id) ? [] : ['grammatik']
   if (ex.kind === 'word-intro') return ctx.lenaWord && ex.key === ctx.lenaWord ? ['lena'] : []
   const out: MomoHintId[] = []
   if (ex.kind === 'speak') out.push('sprechen')
+  if (ex.kind === 'type') out.push('tippen')
   if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push('pinyin')
   return out
 }
