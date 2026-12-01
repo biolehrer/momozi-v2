@@ -1,7 +1,7 @@
 {
   "_info": "Stellungen mit der Zeitangabe vor oder nach dem Subjekt (src/lib/lesson/time-order.ts), die beim Satzbau bewusst nicht als richtig gelten. Schlüssel: Satz-ID, darin Stellung → Begründung. Nur mit Freigabe des Nutzers ergänzen; die Regel steht in docs/lerninhalte.md unter „sentences.json“.",
   "h1-l25-s15": {
-    "十二点我睡。": "Vorn stünde die Uhrzeit als bekannter Rahmen; hier ist sie die neue Information (Antwort auf 你几点睡？) und steht nach dem Subjekt. Mit dem bloßen 睡 am Ende klingt die Stellung abgehackt. Offen als Frage an die Kursleiterin."
+    "十二点我睡。": "Vorn stünde die Uhrzeit als bekannter Rahmen; hier ist sie die neue Information (Antwort auf 你几点睡？) und steht nach dem Subjekt. Mit dem bloßen 睡 am Ende klingt die Stellung abgehackt. Noch nicht ganz sicher: Gilt die Stellung als natürlich, kommt sie unter alt."
   },
   "h1-l25-s22": {
     "我妹妹是中学生，十点她睡觉。": "Der zweite Satzteil spricht mit 她 weiter über 我妹妹: Das Thema bleibt vorn, die Zeit folgt (她十点睡觉). Die Uhrzeit vor 她 wirkte wie ein neuer Rahmen mitten im Satz."
