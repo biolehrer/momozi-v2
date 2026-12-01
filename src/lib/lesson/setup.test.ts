@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { buildPath, type GrammarPoint, type Lesson, type LessonFile, type ReadingText, type Sentence } from '../content'
 import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
-import { isListening, itemsOf, type Exercise } from './exercises'
+import { dueOf, isListening, itemsOf, type Exercise } from './exercises'
 import { learnedContent } from '../grammar'
 import { planForExam, planForLesson, planForPlacement, planForReview, planForTraining, splitItems, type CourseIndex } from './setup'
 
@@ -77,6 +77,19 @@ describe('Übungsrunde zusammenstellen', () => {
     const ids = new Set(plan.flatMap(itemsOf))
     expect(ids.has('w:你|ni3')).toBe(true)
     expect(ids.has('w:猫|mao1')).toBe(false)
+  })
+
+  it('Fälliges: Wörter und Sätze, als Wiederholung gekennzeichnet; was zuletzt danebenging, hat gewackelt', () => {
+    // dringende Wörter verdrängen die Sätze nicht: beide Arten werden je für sich ausgewählt
+    const shaky: MemoryItem = { ...item('w:我|wo3', NOW - 1, 0), wrong: 2, run: 0 }
+    const items = [shaky, ...['w:你|ni3', 'w:好|hao3', 'w:是|shi4'].map((id) => ({ ...item(id, NOW - 1, 0), wrong: 1, run: 1 })), item('s:s2', NOW - 1, 3)]
+    for (let seed = 1; seed <= 5; seed++) {
+      const due = planForLesson(course, 3, items, NOW, audio, seed).filter((e) => dueOf(e))
+      const ids = due.flatMap(itemsOf)
+      expect(ids).toContain('s:s2')
+      expect(ids.filter((id) => id.startsWith('w:')).length).toBeGreaterThanOrEqual(2)
+      for (const e of due) expect(dueOf(e)).toBe(itemsOf(e)[0] === shaky.id ? 'shaky' : 'older')
+    }
   })
 
   it('Wiederholungslektion: Wörter der Einheit, Sätze aus review, nichts Neues', () => {

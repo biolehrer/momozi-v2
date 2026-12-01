@@ -13,6 +13,9 @@ import {
   runOf,
   SPEAK_FORM,
   SPEAK_WEIGHT,
+  tooMuchDue,
+  DUE_NUDGE,
+  wasShaky,
   WEAK_MAX,
   weakestForm,
   type MemoryItem,
@@ -130,6 +133,26 @@ describe('dueSummary', () => {
     const items = [item('w:你好', now - 1), item('w:好', now), item('s:h1-001', at(2)), item('w:明天', tomorrow), item('s:x', inFour)]
     expect(dueSummary(items, now)).toEqual({ words: 2, sentences: 1, nextInDays: 1 })
     expect(dueSummary(items.slice(4), now)).toEqual({ words: 0, sentences: 0, nextInDays: 4 })
+  })
+})
+
+describe('Fälliges im Lernpfad', () => {
+  it('„hat zuletzt gewackelt“: Fehler in der letzten Runde', () => {
+    const now = at(10)
+    const wrong = rememberResult(rememberResult(undefined, 'w:好', true, now), 'w:好', false, now)
+    expect(wasShaky(wrong)).toBe(true)
+    expect(wasShaky(rememberResult(wrong, 'w:好', true, now))).toBe(false)
+    expect(wasShaky(rememberResult(undefined, 'w:好', true, now))).toBe(false)
+    // ältere Einträge ohne `run`: Fach 0 nach einem Fehler
+    expect(wasShaky({ id: 'w:好', box: 0, due: now, seen: 2, wrong: 1, last: now })).toBe(true)
+    expect(wasShaky({ id: 'w:好', box: 2, due: now, seen: 3, wrong: 1, last: now })).toBe(false)
+  })
+
+  it('„Erst wiederholen?“ ab DUE_NUDGE fälligen Wörtern und Sätzen zusammen', () => {
+    expect(DUE_NUDGE).toBe(40)
+    expect(tooMuchDue({ words: 20, sentences: 19 })).toBe(false)
+    expect(tooMuchDue({ words: 20, sentences: 20 })).toBe(true)
+    expect(tooMuchDue({ words: 0, sentences: 0 })).toBe(false)
   })
 })
 

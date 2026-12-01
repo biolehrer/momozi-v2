@@ -19,7 +19,7 @@ import {
 } from '../content.ts'
 import { balancedPick, EXAM_SLOTS, examQuestions, pickReading, SLOT_ORDER, type ExamSlot, type ExamTask } from '../exam.ts'
 import { ruleSentences, ruleSources, type Learned } from '../grammar.ts'
-import { pickForReview, SPEAK_FORM, weakestForm, type ItemId, type MemoryItem } from '../memory.ts'
+import { pickForReview, SPEAK_FORM, wasShaky, weakestForm, type ItemId, type MemoryItem } from '../memory.ts'
 import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
@@ -93,6 +93,12 @@ function weakForms(items: readonly MemoryItem[]): PlanContext['weakForm'] {
   const byId = new Map(items.filter((i) => i.weak).map((i) => [i.id, i]))
   if (!byId.size) return undefined
   return (id, forms) => weakestForm(byId.get(id), forms)
+}
+
+/** Was beim letzten Mal danebenging (PlanContext.shaky): für die Kennzeichnung von Fälligem in einem Lektionsteil */
+function shakyItems(items: readonly MemoryItem[]): PlanContext['shaky'] {
+  const ids = new Set(items.filter(wasShaky).map((i) => i.id))
+  return ids.size ? (id) => ids.has(id) : undefined
 }
 const isSentence = (id: string) => id.startsWith('s:')
 
@@ -257,8 +263,22 @@ export function planForLesson(
   }
 
   const earlierSet = new Set(earlier)
-  const due = pickForReview(items, LESSON_REVIEW_WORDS + LESSON_REVIEW_SENTENCES + 6, now, false)
-  const review = splitItems(due, (id) => (isWord(id) ? before.has(id.slice(2)) : earlierSet.has(id.slice(2))))
+  ctx.shaky = shakyItems(items)
+  // Fälliges aus der Lernkartei, nur bis hierher Gelerntes: Wörter und Sätze je für sich, die wichtigsten zuerst. Der
+  // Teil nimmt sie im Wechsel und hält dafür Zeit frei (DUE_SECONDS in plan.ts)
+  const dueWords = pickForReview(
+    items.filter((i) => isWord(i.id) && before.has(i.id.slice(2))),
+    LESSON_REVIEW_WORDS,
+    now,
+    false,
+  )
+  const dueSentences = pickForReview(
+    items.filter((i) => isSentence(i.id) && earlierSet.has(i.id.slice(2))),
+    LESSON_REVIEW_SENTENCES,
+    now,
+    false,
+  )
+  const review = splitItems([...dueWords, ...dueSentences], () => true)
   const previous = parts.slice(0, at)
   // Abwechslung: Sätze zu Regeln früherer Lektionen, aus Lektionen vor dieser (bringen nur Bekanntes mit)
   const sources = ruleSources(c.path)
@@ -273,7 +293,7 @@ export function planForLesson(
   const plan = planLesson(
     part,
     ctx,
-    { words: review.words.slice(0, LESSON_REVIEW_WORDS), sentences: review.sentences.slice(0, LESSON_REVIEW_SENTENCES) },
+    review,
     {
       seconds: multi ? PART_SECONDS : LESSON_SECONDS,
       keepAll: multi,
