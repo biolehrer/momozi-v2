@@ -25,6 +25,7 @@
   import type { HeardLine, ExamFile, TextLine } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { haptic } from '../lib/haptics'
+  import { displayPinyin } from '../lib/pinyin'
   import {
     LETTERS,
     EXAM_ANSWER_TIME,
@@ -555,6 +556,17 @@
   {/if}
 {/snippet}
 
+<!-- kurzes Wort statt eines Bilds (Hören 1 und 3, Lesen 1): Pinyin darüber, die Zeichen so groß, wie die Kachel es
+     erlaubt (`--n`: Zahl der Zeichen), damit auch vier Zeichen in einer Zeile stehen; `--p`: Länge des Pinyins, damit
+     es meist in eine Zeile passt -->
+{#snippet gridWord(c: TextLine)}
+  {@const parts = c.words.map((k) => ({ s: k.split('|')[0], n: k.split('|')[1] ?? '' }))}
+  {#if pinyin}
+    <span class="opt-py" style:--p={parts.map((p) => (p.n ? displayPinyin(p.n) : '')).join(' ').length}>{#each parts as p, j (j)}{j ? ' ' : ''}<Pinyin n={p.n} />{/each}</span>
+  {/if}
+  <span class="opt-hz" lang="zh-Hans" style:--n={[...c.zh].length}>{#each parts as p, j (j)}<Hanzi s={p.s} n={p.n} />{/each}</span>
+{/snippet}
+
 <!-- Wahlmöglichkeiten mit Buchstaben; `mark`: richtige Wahl kennzeichnen (Beispiel), `onpick`: antippbar -->
 {#snippet choiceList(
   list: ExamChoice[],
@@ -575,7 +587,11 @@
       >
         <span class="letter" aria-hidden="true">{LETTERS[k]}</span>
         <span class="sr-only">{LETTERS[k]}:</span>
-        {@render choiceView(c)}
+        {#if opts.grid && typeof c !== 'string'}
+          {@render gridWord(c)}
+        {:else}
+          {@render choiceView(c)}
+        {/if}
         {#if opts.used === k}
           <span class="taken">Beispiel</span>
         {:else if taken.length}
@@ -1271,6 +1287,17 @@
     font-weight: 700;
     font-size: 1.05rem;
   }
+  /* kleine Handys: das Hör-Schild schrumpft, damit die Antworten ohne Scrollen sichtbar bleiben */
+  @media (max-height: 620px) {
+    .listening {
+      gap: 4px;
+      padding: 1vh 0;
+    }
+    .ear {
+      width: 52px;
+      height: 52px;
+    }
+  }
   .answer-bar {
     width: min(240px, 70%);
     height: 6px;
@@ -1367,6 +1394,7 @@
     gap: 8px;
   }
   .options.hsk.grid .option {
+    container-type: inline-size;
     flex-direction: column;
     justify-content: center;
     min-height: 88px;
@@ -1384,9 +1412,18 @@
     right: 8px;
     font-size: 0.66rem;
   }
-  .options.hsk.grid .opt-line :global(.sentence) {
-    --hz: 1.6rem;
-    justify-content: center;
+  .options.hsk.grid .opt-hz {
+    font-family: var(--font-zh);
+    font-size: min(1.9rem, calc(86cqi / var(--n, 1)));
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+  .options.hsk.grid .opt-py {
+    font-size: clamp(0.68rem, calc(160cqi / var(--p, 1)), 0.85rem);
+    line-height: 1.25;
+    color: var(--muted);
+    font-weight: 500;
+    text-align: center;
   }
   .option:disabled {
     opacity: 1;
@@ -1534,6 +1571,11 @@
   /* Leiste unten im Lesen: alle Lese-Aufgaben, nach Teilen gruppiert */
   /* 20 Lese-Aufgaben passen am Handy nicht in eine Zeile: dort zwei Teile je Zeile, nie quer durch einen Teil;
      die Knöpfe werden auf schmalen Geräten etwas schmaler, statt eine dritte Zeile zu öffnen */
+  /* mit der Leiste ist die Aktionsleiste höher: ihr Grund bleibt bis kurz über die Leiste deckend, damit beim Scrollen
+     keine Kachel durch die Aufgabenknöpfe scheint */
+  .dock:has(.task-bar) {
+    background: linear-gradient(to top, var(--bg) calc(100% - 14px), transparent);
+  }
   .task-bar {
     max-width: 360px;
     margin: 0 auto 10px;
