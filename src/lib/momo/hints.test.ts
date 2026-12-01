@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Exercise } from '../lesson/exercises'
-import { fillText, hintDue, hintsForExercise, lessonOfGrammar, roundHints, shownWords, type ExerciseContext } from './hints'
+import { fillText, greetDue, hintDue, hintsForExercise, lessonHints, lessonOfGrammar, shownWords, type ExerciseContext, type MomoHintId } from './hints'
 
 const sentences: Record<string, string[]> = { s1: ['我|wo3', '是|shi4', '学生|xue2 sheng1'] }
 const sentenceWords = (id: string) => sentences[id]
@@ -22,11 +22,11 @@ describe('hintDue', () => {
     expect(hintDue('lena', new Set())).toBe(true)
   })
 
-  it('lässt Pinyin und Sprechen warten, bis Momo sich vorgestellt hat', () => {
-    expect(hintDue('sprechen', new Set())).toBe(false)
-    expect(hintDue('pinyin', new Set(['lena']))).toBe(false)
-    expect(hintDue('sprechen', new Set(['grammatik']))).toBe(true)
-    expect(hintDue('pinyin', new Set(['grammatik', 'pinyin']))).toBe(false)
+  it('erklärt Sprechen und Pinyin beim ersten Anlass, auch ohne Gruß vorher (etwa nach dem Zurücksetzen)', () => {
+    expect(hintDue('sprechen', new Set())).toBe(true)
+    expect(hintDue('pinyin', new Set(['lena']))).toBe(true)
+    expect(hintDue('sprechen', new Set(['hallo']))).toBe(true)
+    expect(hintDue('pinyin', new Set(['hallo', 'pinyin']))).toBe(false)
   })
 
   it('zeigt selbst aufgerufene Hinweise (Karte „Neu im Chinesischen?“) bei jedem Tipp, auch vor Momos Vorstellung', () => {
@@ -38,6 +38,16 @@ describe('hintDue', () => {
     expect(hintDue('grammatik', new Set(['grammatik']), true)).toBe(true)
     expect(hintDue('sprechen', new Set(), true)).toBe(true)
     expect(hintDue('grammatik', new Set(['grammatik']), false)).toBe(false)
+  })
+})
+
+describe('greetDue', () => {
+  it('stellt Momo nur vor, solange er noch keinen Hinweis gezeigt hat', () => {
+    expect(greetDue(new Set())).toBe(true)
+    expect(greetDue(new Set(['hallo']))).toBe(false)
+    // kennt ihn schon von der ersten Grammatikkarte (vor dem Gruß beim ersten Öffnen)
+    expect(greetDue(new Set(['grammatik']))).toBe(false)
+    expect(greetDue(new Set(['einstieg']))).toBe(false)
   })
 })
 
@@ -109,29 +119,59 @@ describe('hintsForExercise', () => {
   })
 })
 
-describe('roundHints', () => {
-  const speak: Exercise = { kind: 'speak', key: '你|ni3' }
+describe('lessonHints', () => {
+  const word = (key: string): Exercise => ({ kind: 'word-choice', key, mode: 'zh-de', options: [] })
+  const speak = (key: string): Exercise => ({ kind: 'speak', key })
+  const grammar: Exercise = { kind: 'grammar', id: 'h1-g01' }
   const lena: Exercise = { kind: 'word-intro', key: '丽娜|li4 na4' }
-  const word: Exercise = { kind: 'word-intro', key: '你|ni3' }
-  const all = () => true
 
-  it('lässt der Sprechübung den Vortritt, wenn in der Runde kein einmaliger Moment mehr kommt', () => {
-    expect(roundHints(speak, [word], ctx(), all)).toEqual(['sprechen'])
-    expect(roundHints(speak, [], ctx(), all)).toEqual(['sprechen'])
+  /** eine Runde so durchgehen wie Lesson.svelte: bei jeder Übung der erste fällige Hinweis, der in der Runde noch fehlt */
+  function walk(round: readonly Exercise[], seen: Set<string>, always = false, c = ctx()): string[] {
+    const shown = new Set<MomoHintId>()
+    const out: string[] = []
+    round.forEach((ex, i) => {
+      const id = lessonHints(ex, c, shown).find((h) => hintDue(h, seen, always))
+      if (!id) return
+      seen.add(id)
+      shown.add(id)
+      out.push(`${i + 1}:${id}`)
+    })
+    return out
+  }
+
+  it('erklärt die erste Sprechübung sofort, auch wenn die erste Grammatikkarte oder Lena in der Runde noch kommt', () => {
+    // so sah Teil 1 von Lektion 1 aus: Sprechübung vor der ersten Grammatikkarte
+    expect(walk([word('你|ni3'), speak('你|ni3'), word('好|hao3'), grammar, speak('好|hao3')], new Set(['hallo']))).toEqual([
+      '2:sprechen',
+      '4:grammatik',
+    ])
+    expect(walk([speak('你|ni3'), lena, speak('好|hao3')], new Set(['hallo', 'grammatik']))).toEqual(['1:sprechen', '2:lena'])
   })
 
-  it('hält Sprechen und Pinyin zurück, wenn Lena oder die erste Grammatikkarte noch kommt', () => {
+  it('wartet nicht auf Momos Gruß (wer schon weiter ist, bekommt keinen)', () => {
+    expect(walk([speak('你|ni3'), grammar], new Set())).toEqual(['1:sprechen', '2:grammatik'])
+  })
+
+  it('erklärt fehlendes Pinyin bei seinem ersten Anlass, auch nach der Sprechübung in derselben Runde', () => {
     const missing = ctx({ pinyinMissing: () => true })
-    expect(roundHints(speak, [word, lena], missing, all)).toEqual([])
-    expect(roundHints(speak, [{ kind: 'grammar', id: 'h1-g01' }], ctx(), all)).toEqual([])
+    expect(walk([speak('你|ni3'), word('好|hao3')], new Set(['hallo']), false, missing)).toEqual(['1:sprechen', '2:pinyin'])
   })
 
-  it('wartet nicht auf Momente, deren Hinweis schon kam, und nicht auf Kultur-Karten', () => {
-    expect(roundHints(speak, [lena], ctx(), (id) => id !== 'lena')).toEqual(['sprechen'])
-    expect(roundHints(speak, [{ kind: 'grammar', id: 'h1-g80' }], ctx(), all)).toEqual(['sprechen'])
+  it('zeigt jeden Hinweis nur einmal, auch über Runden hinweg', () => {
+    const seen = new Set(['hallo'])
+    expect(walk([speak('你|ni3'), speak('好|hao3')], seen)).toEqual(['1:sprechen'])
+    expect(walk([speak('你|ni3'), grammar], seen)).toEqual(['2:grammatik'])
+    expect(walk([speak('你|ni3'), grammar, lena], new Set(['sprechen', 'grammatik', 'lena']))).toEqual([])
   })
 
-  it('zeigt einen einmaligen Moment immer', () => {
-    expect(roundHints(lena, [lena], ctx(), all)).toEqual(['lena'])
+  it('zeigt zum Testen jeden Hinweis einmal je Runde', () => {
+    const seen = new Set(['hallo', 'sprechen', 'grammatik'])
+    const round: Exercise[] = [speak('你|ni3'), grammar, speak('好|hao3'), { kind: 'grammar', id: 'h1-g02' }]
+    expect(walk(round, seen, true)).toEqual(['1:sprechen', '2:grammatik'])
+    expect(walk(round, seen, true)).toEqual(['1:sprechen', '2:grammatik'])
+  })
+
+  it('lässt Kultur-Karten aus', () => {
+    expect(walk([{ kind: 'grammar', id: 'h1-g80' }, grammar], new Set(['hallo']))).toEqual(['2:grammatik'])
   })
 })

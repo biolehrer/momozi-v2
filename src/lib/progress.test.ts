@@ -11,6 +11,7 @@ import {
   nextLesson,
   partsDone,
   stepStates,
+  unitJustDone,
 } from './progress'
 import type { LessonProgress } from './types'
 
@@ -249,5 +250,23 @@ describe('Anfangszeit (Karte „Neu im Chinesischen?“)', () => {
   it('Tests und Knoten zählen nicht mit', () => {
     expect(beginnerPhase(path, new Set(['l1', 't1', 'l2']))).toBe(true)
     expect(beginnerPhase(path, new Set(['l1', 't1', 'l2', 'x9']))).toBe(true)
+  })
+})
+
+describe('unitJustDone', () => {
+  const step = (id: string, unitId: string, soon = false) => ({ id, unitId, level: 1, unitNumber: unitId === 'u1' ? 1 : 2, unitTitle: unitId === 'u1' ? 'Begrüßen' : 'Familie', unitIcon: 'card', soon })
+  const steps = [step('a', 'u1'), step('b', 'u1'), step('p', 'u1', true), step('c', 'u2')]
+
+  it('meldet die Einheit, wenn ihr letzter offener Schritt geschafft ist (ohne „kommt später“)', () => {
+    expect(unitJustDone(steps, new Set(['a', 'b']), 'b')).toEqual({ number: 1, title: 'Begrüßen', icon: 'card' })
+  })
+
+  it('schweigt, solange noch ein Schritt der Einheit offen ist', () => {
+    expect(unitJustDone(steps, new Set(['b']), 'b')).toBeNull()
+  })
+
+  it('schweigt bei Schritten, die nicht geschafft sind oder fehlen', () => {
+    expect(unitJustDone(steps, new Set(['a']), 'b')).toBeNull()
+    expect(unitJustDone(steps, new Set(['a', 'b']), 'x')).toBeNull()
   })
 })

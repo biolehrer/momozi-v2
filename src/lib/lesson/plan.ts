@@ -79,6 +79,8 @@ export interface PartOptions {
   keepAll?: boolean
   /** Sätze und Wörter aus früheren Teilen der Lektion, bevorzugte zuerst: festigen, solange Zeit ist */
   earlier?: ReviewSet
+  /** Sätze zu Grammatikregeln früherer Lektionen (setup.ts): für Abwechslung, im Wechsel mit `earlier`, solange Zeit ist */
+  grammar?: readonly string[]
 }
 
 /** Geschätzte Sekunden je Übungsart bei gemütlichem Tempo: lesen, hören, antworten, Rückmeldung lesen */
@@ -124,7 +126,7 @@ export function canBuild(s: Pick<Sentence, 'words'>): boolean {
 
 function wordChoice(key: string, mode: 'zh-de' | 'de-zh' | 'audio-zh', ctx: PlanContext): Exercise {
   const m = mode === 'audio-zh' && !ctx.wordAudio(key) ? 'de-zh' : mode
-  return { kind: 'word-choice', key, mode: m, options: wordOptions(key, ctx.wordPool, ctx.word, WORD_OPTIONS, ctx.rng) }
+  return { kind: 'word-choice', key, mode: m, options: wordOptions(key, ctx.wordPool, ctx.word, WORD_OPTIONS, ctx.rng, m) }
 }
 
 /** Paare: bis zu PAIRS_MAX Wörter ohne gemeinsame Bedeutung (sonst wären zwei Zuordnungen richtig) */
@@ -558,12 +560,22 @@ function reviewBlock(set: ReviewSet, ctx: PlanContext, offset = 0): Exercise[] {
   return block
 }
 
+/** Beide Listen im Wechsel, mit der ersten beginnend; was übrig bleibt, hinten an */
+function takeTurns<T>(a: readonly T[], b: readonly T[]): T[] {
+  const out: T[] = []
+  for (let i = 0; i < Math.max(a.length, b.length); i++) {
+    if (i < a.length) out.push(a[i])
+    if (i < b.length) out.push(b[i])
+  }
+  return out
+}
+
 /**
  * Ein Teil einer neuen Lektion (oder eine Lektion ohne Teile): vorstellen, erklären, üben, wiederholen. `review`:
  * fällige Wörter und Sätze aus der Lernkartei, kommen nur dran, wenn noch Zeit ist.
  */
 export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet = NONE, opts: PartOptions = {}): Exercise[] {
-  const { seconds = LESSON_SECONDS, keepAll = false, earlier = NONE } = opts
+  const { seconds = LESSON_SECONDS, keepAll = false, earlier = NONE, grammar = [] } = opts
   const intro: Exercise[] = []
   const words = newWordsOf(part).filter((k) => ctx.word(k))
 
@@ -642,7 +654,8 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
       slots.push(...formSlots(s, [understand, 'D'], [1, 2], ctx))
     }
   })
-  // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion, aus der Lernkartei
+  // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion im Wechsel mit Sätzen zu
+  // Regeln früherer Lektionen, aus der Lernkartei
   const once = (ids: readonly string[], rank: number, max: number, offset: number) => {
     let n = 0
     for (const id of ids) {
@@ -654,7 +667,7 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     }
   }
   once(part.review, 2, Infinity, 1)
-  once(earlier.sentences, 3, EARLIER_SENTENCES, 0)
+  once(takeTurns(earlier.sentences, grammar), 3, EARLIER_SENTENCES + grammar.length, 0)
   once(review.sentences, 4, Infinity, 2)
   const quizzed = new Set(quizWords)
   const wordsOnce = (keys: readonly string[], rank: number, offset: number) =>
@@ -727,6 +740,118 @@ export function planTraining(set: TrainingSet, ctx: PlanContext, seconds = TRAIN
     .filter((x): x is Sentence => !!x)
     .forEach((x, i) => slots.push(formSlot(x, ROTATION[i % ROTATION.length], 2, ctx)))
   return fill(slots, seconds, true, ctx.rng)
+}
+
+/** Was eine Runde zu einer Grammatikregel übt: Sätze, die sie zeigen, und Lücken in diesen Sätzen */
+export interface GrammarSet {
+  sentences: readonly string[]
+  drills: readonly Drill[]
+}
+
+/** Richtzeit einer Runde zu einer Grammatikregel: etwa 4 Minuten */
+export const GRAMMAR_SECONDS = 240
+/** so viele Sätze übt eine Runde zu einer Regel höchstens */
+export const GRAMMAR_SENTENCES = 6
+
+/**
+ * Eine Grammatikregel gezielt üben (Üben → Grammatik, lib/grammar.ts): ihre Sätze aus Bausteinen bauen, ohne
+ * Wortabfragen. Jeder Satz wird einmal verstanden (gelesen oder gehört, im Wechsel) und nach der Übersetzung gebaut;
+ * was dann noch in die Richtzeit passt, in dieser Reihenfolge: nach dem Gehörten bauen, auf die andere Art verstehen,
+ * Lücken. Bilden (bauen, Lücken) kommt höchstens doppelt so oft wie Verstehen, damit nie mehr als MAX_PRODUCE_RUN am
+ * Stück kommen müssen; angeordnet von interleave. Sätze aus nur einem Wort fallen weg; `sentences` in der gewünschten
+ * Reihenfolge, höchstens GRAMMAR_SENTENCES davon.
+ */
+export function planGrammar(set: GrammarSet, ctx: PlanContext, seconds = GRAMMAR_SECONDS): Exercise[] {
+  const sentences = [...new Set(set.sentences)]
+    .map(ctx.sentence)
+    .filter((s): s is Sentence => !!s && canBuild(s))
+    .slice(0, GRAMMAR_SENTENCES)
+  const slots: Slot[] = []
+  sentences.forEach((s, i) => {
+    const [first, second]: Form[] = i % 2 ? ['H', 'R'] : ['R', 'H']
+    slots.push(...formSlots(s, [first, 'B'], [0, 0], ctx))
+    if (formFor(s, 'D', ctx) === 'D') slots.push(formSlot(s, 'D', 1, ctx))
+    if (formFor(s, second, ctx) !== formFor(s, first, ctx)) slots.push(formSlot(s, second, 2, ctx))
+  })
+  const chosen = new Set(sentences.map((s) => s.id))
+  const gapped = new Set<string>()
+  for (const d of set.drills) {
+    const s = ctx.sentence(d.s)
+    const right = s?.words[d.gap]
+    if (!s || !right || !chosen.has(s.id) || gapped.has(s.id)) continue
+    gapped.add(s.id)
+    const options = () => shuffle([right, ...d.wrong.filter((k) => ctx.word(k))], ctx.rng)
+    slots.push({ kind: 'gap', phase: 1, rank: 3, make: () => ({ kind: 'gap', id: s.id, gap: d.gap, options: options() }) })
+  }
+  // nach Vorrang, solange Zeit ist (Vorrang 0 immer); Bilden nur, solange es höchstens doppelt so oft wie Verstehen kommt
+  let left = seconds
+  const taken: Slot[] = []
+  const count = (phase: 0 | 1) => taken.filter((t) => t.phase === phase).length
+  for (const slot of [...slots].sort((a, b) => a.rank - b.rank)) {
+    const cost = SECONDS[slot.kind]
+    if (slot.rank > 0 && cost > left) continue
+    if (slot.phase === 1 && count(1) >= MAX_PRODUCE_RUN * count(0)) continue
+    taken.push(slot)
+    left -= cost
+  }
+  const made = taken.map((t) => ({ phase: t.phase, ex: t.make() }))
+  return interleave(
+    made.filter((m) => m.phase === 0).map((m) => m.ex),
+    made.filter((m) => m.phase === 1).map((m) => m.ex),
+  )
+}
+
+/**
+ * Verstehen und Bilden verzahnen (Runde zu einer Grammatikregel): Die Runde beginnt mit Verstehen, danach folgen auf
+ * jedes Verstehen null bis MAX_PRODUCE_RUN-mal Bilden, gleichmäßig verteilt, hinten eher mehr. Verstanden wird in der
+ * gegebenen Reihenfolge, das Leichtere zuerst (gelesen vor gehört). Beim Bilden kommt das Leichtere zuerst (nach der
+ * Übersetzung bauen und Lücken vor nach dem Gehörten bauen, das erst nach dem Bauen nach der Übersetzung desselben
+ * Satzes), unter gleich schweren ein Satz, den man schon verstanden hat, der am längsten wartet; sonst einer, den man
+ * gleich selbst knobelt. Derselbe Satz kommt nicht direkt hintereinander, soweit es geht. Mehr Bilden, als nach dieser
+ * Regel Platz hat, kommt ans Ende.
+ */
+export function interleave(understand: readonly Exercise[], produce: readonly Exercise[]): Exercise[] {
+  const u = [...understand].map((e, i) => ({ e, i })).sort((a, b) => difficulty(a.e) - difficulty(b.e) || a.i - b.i).map((x) => x.e)
+  const p = [...produce]
+  const out: Exercise[] = []
+  const understoodAt = new Map<string, number>()
+  const previous = () => sentenceOf(out[out.length - 1])
+  const pushUnderstand = () => {
+    const j = Math.max(
+      0,
+      u.findIndex((e) => sentenceOf(e) !== previous()),
+    )
+    const [e] = u.splice(j, 1)
+    const id = sentenceOf(e)
+    if (id && !understoodAt.has(id)) understoodAt.set(id, out.length)
+    out.push(e)
+  }
+  const pushProduce = () => {
+    const rank = (e: Exercise) => {
+      const id = sentenceOf(e)
+      const seen = id !== undefined && understoodAt.has(id)
+      // nach dem Gehörten bauen erst, wenn der Satz nach der Übersetzung gebaut ist
+      const early = e.kind === 'build' && e.prompt === 'audio' && p.some((x) => x.kind === 'build' && x.prompt === 'de' && x.id === id)
+      return [id === previous() ? 1 : 0, early ? 1 : 0, difficulty(e), seen ? 0 : 1, seen ? understoodAt.get(id!)! : 0]
+    }
+    let best = 0
+    p.forEach((e, k) => {
+      const a = rank(e)
+      const b = rank(p[best])
+      const i = a.findIndex((x, n) => x !== b[n])
+      if (i >= 0 && a[i] < b[i]) best = k
+    })
+    out.push(p.splice(best, 1)[0])
+  }
+  const n = u.length
+  for (let i = 0; i < n; i++) {
+    pushUnderstand()
+    // gleichmäßig verteilt, hinten eher mehr: nach dem i-ten Verstehen bis zum Anteil (i + 1) / n alles Bilden
+    const due = n ? Math.floor(((i + 1) * produce.length) / n) - Math.floor((i * produce.length) / n) : 0
+    for (let k = 0; k < Math.min(due, MAX_PRODUCE_RUN) && p.length; k++) pushProduce()
+  }
+  while (p.length) pushProduce()
+  return out
 }
 
 /** Wortabfragen im Einstufungstest: Zeichen lesen und Gehörtes erkennen im Wechsel */

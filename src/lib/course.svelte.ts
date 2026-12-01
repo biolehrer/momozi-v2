@@ -3,17 +3,20 @@
 // In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und die Bereiche Töne (content/toene.json) und
 // Pinyin (content/pinyin.json) nur mit gültigem Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
 // (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
-// Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts).
+// Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren Übungssätze je
+// Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts).
 import {
   buildNodes,
   buildPath,
   isReviewed,
   pathSteps,
+  practiceByGrammar,
   type ConversationFile,
   type ExamFile,
   type ExtraWordsFile,
   type GrammarFile,
   type GrammarPoint,
+  type GrammarPracticeFile,
   type LessonFile,
   type PathNodeEntry,
   type PathStep,
@@ -22,6 +25,8 @@ import {
   type Sentence,
   type SentenceFile,
   type StoryFile,
+  type WordPart,
+  type WordPartsFile,
   zeichenNodes,
 } from './content'
 import { loadWordList } from './data'
@@ -52,6 +57,8 @@ export interface Course extends CourseIndex {
   texts: ReadonlyMap<string, ReadingText>
   /** geprüfte Lesetexte für den Abschlusstest je Stufe */
   readings: ReadonlyMap<number, readonly ReadingText[]>
+  /** Zerlegung ausgewählter Wörter für die Karte „Neues Wort“ (content/hskN/word-parts.json, nur mit Prüfvermerk) */
+  parts: ReadonlyMap<string, readonly WordPart[]>
 }
 
 let data = $state.raw<Course | null>(null)
@@ -116,9 +123,11 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const grammar = new Map<string, GrammarPoint>()
   const texts = new Map<string, ReadingText>()
   const readings = new Map<number, ReadingText[]>()
+  const parts = new Map<string, readonly WordPart[]>()
+  const practice = new Map<string, readonly string[]>()
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp, gp] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -126,7 +135,11 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<ConversationFile>(`/content/hsk${level}/conversations.json`),
         content<PodcastFile>(`/content/hsk${level}/podcasts.json`),
         content<ExamFile>(`/content/hsk${level}/exam.json`),
+        content<WordPartsFile>(`/content/hsk${level}/word-parts.json`),
+        content<GrammarPracticeFile>(`/content/hsk${level}/grammar-practice.json`),
       ])
+      for (const [k, v] of practiceByGrammar([gp])) practice.set(k, v)
+      if (wp && isReviewed(wp.reviewed)) for (const [k, v] of Object.entries(wp.words)) parts.set(k, v)
       if (l) lessonFiles.push(l)
       for (const x of s?.sentences ?? []) sentences.set(x.id, x)
       if (s) levelSentences.set(level, s.sentences.map((x) => x.id))
@@ -150,9 +163,11 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     steps: pathSteps(path, nodes),
     texts,
     readings,
+    parts,
     words,
     sentences,
     grammar,
+    practice,
     levelWords,
     names,
     wordLevel,

@@ -1,7 +1,16 @@
 <script lang="ts">
   // Fortschrittsring um einen Lektionsknoten im Lernpfad: ein Abschnitt je Teil der Lektion, geschaffte gefüllt.
-  // Liegt mittig über dem Knoten (die Größe gibt der Knoten vor).
-  let { total, done, size = 60, stroke = 4 }: { total: number; done: number; size?: number; stroke?: number } = $props()
+  // Liegt mittig über dem Knoten (die Größe gibt der Knoten vor). Mit `from` (Teile beim letzten Besuch) füllen sich die
+  // neu geschafften Abschnitte einmal im Uhrzeigersinn über ihrer grauen Spur, nach `delay` Sekunden
+  // (lib/path-return.ts).
+  let {
+    total,
+    done,
+    from,
+    delay = 0,
+    size = 60,
+    stroke = 4,
+  }: { total: number; done: number; from?: number; delay?: number; size?: number; stroke?: number } = $props()
 
   const r = $derived((size - stroke) / 2)
   const c = $derived(2 * Math.PI * r)
@@ -12,16 +21,23 @@
 
 <svg class="ring" width={size} height={size} viewBox="0 0 {size} {size}" aria-hidden="true">
   {#each Array.from({ length: total }, (_, i) => i) as i (i)}
-    <circle
-      cx={size / 2}
-      cy={size / 2}
-      {r}
-      class:on={i < done}
-      stroke-width={stroke}
-      stroke-dasharray="{seg} {c - seg}"
-      stroke-dashoffset={-((i * c) / total + gap / 2)}
-      transform="rotate(-90 {size / 2} {size / 2})"
-    />
+    {@const grow = from !== undefined && i >= from && i < done}
+    <!-- wächst der Abschnitt gerade, liegt die graue Spur darunter -->
+    {#each grow ? [false, true] : [i < done] as on, k (k)}
+      <circle
+        cx={size / 2}
+        cy={size / 2}
+        {r}
+        class:on
+        class:grow={grow && on}
+        style:--c={c}
+        style:--grow-delay="{delay}s"
+        stroke-width={stroke}
+        stroke-dasharray="{seg} {c - seg}"
+        stroke-dashoffset={-((i * c) / total + gap / 2)}
+        transform="rotate(-90 {size / 2} {size / 2})"
+      />
+    {/each}
   {/each}
 </svg>
 
@@ -34,5 +50,14 @@
   }
   circle.on {
     stroke: var(--accent);
+  }
+  /* neu geschaffter Teil: der Abschnitt wächst einmal von seinem Anfang aus */
+  circle.grow {
+    animation: grow 0.6s var(--grow-delay, 0s) ease-out backwards;
+  }
+  @keyframes grow {
+    from {
+      stroke-dasharray: 0 var(--c);
+    }
   }
 </style>

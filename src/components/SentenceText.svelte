@@ -1,12 +1,13 @@
 <script lang="ts">
   // Ein Satz mit Pinyin über jedem Zeichen (Töne wie gesprochen, ohne 3.-Ton-Sandhi – lib/sentence.ts).
-  // Antippen eines Wortes spielt nur dieses Wort; beim Abspielen des ganzen Satzes ist das gesprochene Wort markiert.
+  // Antippen eines Wortes spielt nur dieses Wort; beim Abspielen des ganzen Satzes ist das gesprochene Wort markiert
+  // (grauer Marker mit Unterstrich; Hervorhebungen färben die Zeichen nie um, die Farben gehören den Tönen).
   // pinyin: über allen Wörtern, über keinem oder je Wort (Pinyin-Stufe, lib/pinyin-mode.ts). Steht über einem Wort kein
   // Pinyin, zeigt Antippen es kurz (lib/peek.svelte.ts); reveal deckt es über allen Wörtern auf (Geschichte, Gespräch).
-  // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tone-colors.ts), das Pinyin bleibt grau; eine
-  // bewertete Lücke zeigt stattdessen die Farbe der Bewertung. Aufgedecktes Pinyin steht in der Akzentfarbe. Hat kein
-  // Wort Pinyin, entfällt die Pinyin-Zeile, und aufgedecktes Pinyin erscheint als kleines Schild über dem Zeichen, damit
-  // der Satz nicht springt.
+  // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tone-colors.ts), das Pinyin bleibt grau; auch
+  // eine bewertete Lücke behält sie und zeigt die Bewertung als Marker mit Unterstrich. Aufgedecktes Pinyin steht in der
+  // Akzentfarbe. Hat kein Wort Pinyin, entfällt die Pinyin-Zeile, und aufgedecktes Pinyin erscheint als kleines Schild
+  // über dem Zeichen, damit der Satz nicht springt.
   // gap: dieses Wort ist eine Lücke (Lückenübung); fill füllt sie (nach der Antwort).
   // marks: diese Wörter markiert (Textmarker), etwa was bei „Auch richtig“ anders steht als in der eigenen Antwort.
   // revealed: über diesen Wörtern steht das Pinyin wie kurz aufgedeckt, aber bleibend (Geschichte: aufgedeckte Wörter).
@@ -82,7 +83,7 @@
 <span class="sentence {size}" class:pinyin={rows} lang="zh-Hans">
   {#each groups as g, gi (gi)}<span class="group">{#each g as p, i (i)}
     {#if p.kind === 'punct'}
-      <span class="punct"><span class="py" aria-hidden="true">&nbsp;</span><span class="hz">{p.text}</span></span>
+      <span class="punct">{#each [...p.text] as c, j (j)}<span class="ch"><span class="py" aria-hidden="true">&nbsp;</span><span class="hz">{c}</span></span>{/each}</span>
     {:else if p.index === gap && !fillWord}
       <span class="word gap" aria-label="Lücke">
         {#each p.chars as _c, j (j)}<span class="ch"><span class="py">&nbsp;</span><span class="hz">&#x3000;</span></span>{/each}
@@ -93,7 +94,7 @@
       {@const key = keyAt(p.index, p.key)}
       {@const own = showsPinyin(pinyin, key)}
       {@const peeked = !own && (reveal || revealed.includes(p.index) || peek.has(String(p.index)))}
-      {@const colored = app.settings.toneColors && !(p.index === gap && fillState)}
+      {@const colored = app.settings.toneColors}
       {@const cls = [
         'word',
         p.index === gap && 'filled',
@@ -114,13 +115,28 @@
 </span>
 
 <style>
+  /* Gleichmäßig gesetzt: Jedes Zeichen (auch ein Satzzeichen) steht in einem Kästchen derselben Breite (--cell mal der
+     Zeichengröße), das Pinyin mittig darüber; ist eine Silbe breiter, ragt sie über ihr Kästchen hinaus, statt es zu
+     verbreitern. Zwischen Wörtern bleibt nur ein schmaler Zwischenraum (Innenabstand von .word). Pinyin und Kästchen
+     sind je Größe so bemessen, dass sich die Silben in keinem Satz und keiner Zeile von HSK 1 berühren (gemessen mit
+     der Systemschrift; am knappsten zhōng, chuáng). */
   .sentence {
+    --hz: 1.9rem;
+    --cell: 1.2;
     display: flex;
     flex-wrap: wrap;
     align-items: flex-end;
     justify-content: center;
     row-gap: 6px;
     line-height: 1.1;
+  }
+  .sentence.sm {
+    --hz: 1.45rem;
+    --cell: 1.25;
+  }
+  .sentence.lg {
+    --hz: 2.5rem;
+    --cell: 1.15;
   }
   .group {
     display: inline-flex;
@@ -129,7 +145,7 @@
   .word,
   .punct {
     display: inline-flex;
-    padding: 2px 3px;
+    padding: 2px 1.5px;
     border-radius: 8px;
     border: none;
     background: transparent;
@@ -140,8 +156,9 @@
     cursor: pointer;
     touch-action: manipulation;
   }
-  .ch,
-  .punct {
+  .ch {
+    flex: none;
+    width: calc(var(--hz) * var(--cell));
     display: inline-flex;
     flex-direction: column;
     align-items: center;
@@ -181,33 +198,37 @@
   }
   .hz {
     font-family: var(--font-zh);
-    font-size: 1.9rem;
-  }
-  .sm .hz {
-    font-size: 1.35rem;
+    font-size: var(--hz);
   }
   .sm .py {
-    font-size: 0.72rem;
-  }
-  .lg .hz {
-    font-size: 2.5rem;
+    font-size: 0.66rem;
   }
   .lg .py {
     font-size: 0.95rem;
   }
-  .punct .hz {
-    padding: 0 1px;
+  /* Hervorhebungen färben die Zeichen nie um: Die Farben der Zeichen gehören den Tönen („Töne farbig“: 1 rot, 2 grün,
+     4 lila, wie Einheitenfarben und richtig/falsch). Markiert wird mit Textmarker und Unterstrich. */
+  .word {
+    position: relative;
   }
   .word.mark {
     background: var(--mark);
   }
+  /* gerade gesprochen (Satz läuft oder Wort angetippt): grauer Marker mit Unterstrich, wandert mit der Aufnahme */
   .word.active,
   .word.speaking {
-    background: var(--accent-soft);
+    background: color-mix(in srgb, var(--ink) 8%, transparent);
   }
-  .word.active .hz,
-  .word.speaking .hz {
-    color: var(--accent);
+  .word.active::after,
+  .word.speaking::after {
+    content: '';
+    position: absolute;
+    left: 4px;
+    right: 4px;
+    bottom: 0;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--muted);
   }
   .gap .hz {
     border-bottom: 3px solid var(--accent);
@@ -215,18 +236,17 @@
   .gap {
     padding-bottom: 4px;
   }
+  /* gefüllte Lücke: nach der Antwort grüner oder roter Marker mit Unterstrich, die Zeichen behalten ihre Farbe */
   .word.filled {
     border-bottom: 3px solid var(--line);
     border-radius: 8px 8px 0 0;
   }
-  .word.filled.good,
-  .word.good {
-    color: var(--good);
+  .word.filled.good {
+    background: var(--good-soft);
     border-color: var(--good);
   }
-  .word.filled.bad,
-  .word.bad {
-    color: var(--bad);
+  .word.filled.bad {
+    background: var(--bad-soft);
     border-color: var(--bad);
   }
   button.word:focus-visible {

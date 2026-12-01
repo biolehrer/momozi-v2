@@ -20,8 +20,8 @@
   import { unitHue } from '../../lib/colors'
   import { lessonRange, nextStepLabel, stepAfter, stepPath } from '../../lib/content'
   import { course } from '../../lib/course.svelte'
-  import { levelSummaries } from '../../lib/progress'
-  import { finishNode, progress } from '../../lib/progress.svelte'
+  import { levelSummaries, unitJustDone } from '../../lib/progress'
+  import { doneLessons, finishNode, progress } from '../../lib/progress.svelte'
   import { back, go, route } from '../../lib/router.svelte'
   import { refreshStreak, streak } from '../../lib/streak.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
@@ -161,6 +161,7 @@
         answered,
         streakStarted: !todayBefore,
         level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
+        unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), node.id) ?? undefined) : undefined,
         next: next ? { label: nextStepLabel(next), go: () => go(stepPath(next), { replace: true }) } : undefined,
         note: 'Alle Zeichen deiner Lektionen übst du unter „Üben“ in „Zeichen üben“.',
         extra: { label: 'Zu „Zeichen üben“', go: () => go('/zeichen', { replace: true }) },
@@ -381,11 +382,12 @@
               <div><strong><CountUp to={session.stats.good} /></strong><span>gewusst</span></div>
               <div><strong><CountUp to={session.stats.again} /></strong><span>nochmal</span></div>
             </div>
-            {#if streak.days > 0}
-              <div class="streak-row rise" class:ignite={!todayBefore && streak.today} style:--d="0.8s">
+            <!-- die Serie nur, wenn sie mit dieser Runde gewachsen ist (erste Übung des Tages) -->
+            {#if !todayBefore && streak.today}
+              <div class="streak-row rise ignite" style:--d="0.8s">
                 <span class="flame"><Icon name="flame" size={20} /></span>
                 <span><strong>{streak.days}</strong> {streak.days === 1 ? 'Tag' : 'Tage'} in Folge</span>
-                {#if !todayBefore && streak.today}<span class="plus">+1</span>{/if}
+                <span class="plus">+1</span>
               </div>
             {/if}
           {/if}

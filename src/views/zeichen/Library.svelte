@@ -45,6 +45,7 @@
   import { course } from '../../lib/course.svelte'
   import { loadDict } from '../../lib/data'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
+  import { takeFocus } from '../../lib/focus-bridge'
   import { back, go, route } from '../../lib/router.svelte'
   import { wordKey } from '../../lib/types'
   import { levelBadge, reviewedWords } from '../../lib/words'
@@ -97,7 +98,11 @@
   const targetDeck = $derived(zeichen.decks.find((d) => d.id === target))
   const inDeck = $derived(new Set(targetDeck?.words.map(wordKey) ?? []))
 
+  let searchInput = $state<HTMLInputElement>()
+
   onMount(() => {
+    // über die Lupe gekommen: gleich tippen können
+    takeFocus(searchInput)
     if (withDict && query.trim()) void ensureDict()
     // zurück aus einem geöffneten Wort: an dieselbe Stelle der Liste
     if (prev?.scrollY) void tick().then(() => requestAnimationFrame(() => window.scrollTo(0, prev.scrollY)))
@@ -297,6 +302,7 @@
 <div class="page" class:no-dock={!(select && selected.size)}>
   <div class="stack">
     <input
+      bind:this={searchInput}
       class="input"
       type="search"
       enterkeyhint="search"

@@ -2,12 +2,15 @@
   // Paare finden: Zeichen links, Bedeutung rechts (nur die erste Bedeutung, damit die Kacheln gleich groß bleiben).
   // Ein Fehler zählt für beide beteiligten Wörter; onmistake meldet ihn sofort (Geschichte: bleibt gezählt, auch wenn man
   // zwischendurch im Text nachschlägt). Pinyin je Wort nach der Pinyin-Stufe (lib/pinyin-mode.ts).
+  // Die gewählte Karte hebt sich mit einem Rahmen in der Farbe der Einheit ab, bis die zweite dazukommt.
   import { untrack } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import { playKey } from '../../lib/audio.svelte'
   import { tapSounds } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
+  import { answerCue } from '../../lib/cues'
+  import { haptic } from '../../lib/haptics'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { wordItem } from '../../lib/memory'
   import { shortMeaning } from '../../lib/lesson/distractors'
@@ -43,10 +46,12 @@
     const [l, r] = [selL, selR]
     selL = selR = null
     if (l === r) {
+      answerCue(true)
       matched = [...matched, l]
       justMatched = l
       if (matched.length === ex.keys.length) setTimeout(() => onresult(mistakes.size === 0, [...mistakes].map(wordItem)), 300)
     } else {
+      answerCue(false)
       mistakes.add(l)
       mistakes.add(r)
       onmistake?.([l, r].map(wordItem))
@@ -58,11 +63,13 @@
     if (matched.includes(k)) return
     selL = selL === k ? null : k
     if (selL && tapSounds()) playKey(k)
+    if (!(selL && selR)) haptic('tap')
     check()
   }
   function pickRight(k: string) {
     if (matched.includes(k)) return
     selR = selR === k ? null : k
+    if (!(selL && selR)) haptic('tap')
     check()
   }
 </script>
@@ -130,6 +137,13 @@
   }
   .pair .opt-hz {
     font-size: 1.6rem;
+  }
+  /* gewählte Karte deutlich: Rahmen in der Farbe der Einheit, leicht angehoben */
+  .pair.selected {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgb(0 0 0 / 0.12);
   }
   .pair.good {
     opacity: 0.55;

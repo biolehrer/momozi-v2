@@ -1,9 +1,11 @@
 <script lang="ts">
   // Ein Teil einer Lektion (#/lektion?id=…), ein Training (#/lektion?id=h1-tr01: gemischte, etwas längere Runde zu den
   // Lektionen davor), das Training einer ganzen Einheit (#/lektion?einheit=…, empfohlen nach einem nicht bestandenen
-  // Abschlusstest; zählt wie eine Wiederholung), die freie Wiederholung (#/wiederholen) oder der Einstufungstest vor
-  // einem Sprung im Pfad (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine
-  // Sprechübungen, am Ende die Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
+  // Abschlusstest; zählt wie eine Wiederholung), die freie Wiederholung (#/wiederholen), eine Runde zu einer
+  // Grammatikregel (#/grammatik/ueben?id=…, unter „Üben“ → Grammatik: ihre Sätze aus Bausteinen bauen, lib/grammar.ts;
+  // zählt wie eine Wiederholung, ohne Sprechübungen) oder der Einstufungstest vor einem Sprung im Pfad
+  // (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine Sprechübungen, am Ende die
+  // Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
   // Dran ist der nächste offene Teil der Lektion (oder der aus teil=…, ab 1, wenn er schon offen ist); ist die Lektion
   // mit allen Teilen geschafft, eine gemischte Runde aus der ganzen Lektion.
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
@@ -12,7 +14,7 @@
   // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind.
   // „Gerade nicht hören“ im Zahnrad (lib/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
   // stille Fassung (withSilent in lib/lesson/plan.ts), auch die, die gerade dasteht, solange sie unbeantwortet ist.
-  import { onDestroy, onMount, untrack } from 'svelte'
+  import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
@@ -21,6 +23,7 @@
   import SentenceText from '../components/SentenceText.svelte'
   import BuildSentence from '../components/lesson/BuildSentence.svelte'
   import Done from '../components/lesson/Done.svelte'
+  import FeedbackSheet from '../components/FeedbackSheet.svelte'
   import Gap from '../components/lesson/Gap.svelte'
   import GrammarCard from '../components/lesson/GrammarCard.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
@@ -36,30 +39,33 @@
   import { autoplayOn, hearing } from '../lib/hearing.svelte'
   import { shownExercise, type Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
-  import { planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
+  import { learnedContent, learnedUpTo, ruleSources } from '../lib/grammar'
+  import { planForGrammar, planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
-  import { roundHints } from '../lib/momo/hints'
-  import { momoWants, momoWord, queueMomo } from '../lib/momo/momo.svelte'
+  import { lessonHints, type MomoHintId } from '../lib/momo/hints'
+  import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
   import { missedWords, showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
-  import { levelSummaries, nextLesson, partsDone, stepStates } from '../lib/progress'
-  import { doneLessons, finishLesson, finishNode, finishPlacement, finishReview, jumpTo, progress } from '../lib/progress.svelte'
+  import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
+  import { doneLessons, finishLesson, finishNode, finishPlacement, finishReview, jumpTo, partsDoneOf, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom } from '../lib/rng'
   import { pauseSpeaking, speakingNow } from '../lib/speak.svelte'
   import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
+  import { preloadStrokes } from '../lib/zeichen/strokes'
 
   const data = course.data!
   const isReview = route.path === '/wiederholen'
   const isPlacement = route.path === '/einstufung'
-  const lessonId = isPlacement ? '' : (route.query.get('id') ?? '')
-  const index = isReview || isPlacement ? -1 : data.path.findIndex((l) => l.id === lessonId)
+  const isGrammar = route.path === '/grammatik/ueben'
+  const lessonId = isPlacement || isGrammar ? '' : (route.query.get('id') ?? '')
+  const index = isReview || isPlacement || isGrammar ? -1 : data.path.findIndex((l) => l.id === lessonId)
   const lesson = index >= 0 ? data.path[index] : undefined
   const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
   /** Training einer ganzen Einheit: ihre neuen Lektionen */
-  const unitLessons = isReview || isPlacement || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
+  const unitLessons = isReview || isPlacement || isGrammar || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
   const unitTraining = unitLessons.length ? { number: unitLessons[0].unitNumber, title: unitLessons[0].unitTitle } : undefined
   /** Lektionen, die das Training übt */
   const trained = training ? trainingLessons(data.steps, training) : unitLessons
@@ -69,8 +75,13 @@
   const skipped = goal ? placementUnits(goal.id) : []
   /** Einstufungstest: aus welcher Einheit jedes abgefragte Wort und jeder Satz stammt */
   let unitOf = new Map<string, string>()
+  /** Runde zu einer Grammatikregel: die Regel, wo sie im Pfad erklärt wird, die wievielte Runde in Folge */
+  const ruleId = isGrammar ? (route.query.get('id') ?? '') : ''
+  const rule = isGrammar ? data.grammar.get(ruleId) : undefined
+  const ruleSrc = rule ? ruleSources(data.path).get(ruleId) : undefined
+  const ruleRound = Math.max(1, Number(route.query.get('runde')) || 1)
   /** in der Farbe ihrer Einheit (freie Wiederholung: Grundfarbe) */
-  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number ?? unitTraining?.number
+  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number ?? unitTraining?.number ?? ruleSrc?.lesson.unitNumber
   const tint = unit ? `tint ${unitHue(unit)}` : undefined
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
@@ -98,7 +109,9 @@
     streakStarted: boolean
     level?: { level: number; xp: number; maxXp: number; done: number; lessons: number }
     parts?: { done: number; total: number }
+    unit?: UnitDone
     next?: { label: string; go: () => void }
+    extra?: { label: string; go: () => void }
   } | null>(null)
   /** Ende des Einstufungstests: Ergebnis und Wahl, wohin es geht */
   let placed = $state.raw<{ result: PlacementResult; xp: number } | null>(null)
@@ -111,6 +124,15 @@
   /** Stelle der nächsten offenen Lektion im Pfad (nach einem Sprung: ab der Einheit, zu der man gesprungen ist) */
   function reached(): number {
     return nextLesson(data.path, doneLessons(), Math.max(0, unitStart(data.path, progress.jump)))
+  }
+
+  /**
+   * Runde zu einer Grammatikregel: was man im Lernpfad schon hatte; im Testmodus („Alle Lektionen freischalten“) dazu
+   * alles bis zur Lektion der Regel, damit sich jede Regel üben lässt
+   */
+  function ruleLearned() {
+    const learned = learnedContent(data.path, partsDoneOf)
+    return app.settings.unlockAll && ruleSrc ? learnedUpTo(data.path, ruleSrc.lesson.index, learned) : learned
   }
 
   /** Was ein Sprung zur Einheit `target` vom nächsten Schritt im Pfad aus überspringt */
@@ -138,15 +160,18 @@
     const placement = isPlacement ? planForPlacement(data, skipped, check, seed) : undefined
     if (placement) unitOf = placement.unitOf
     const planned = lesson
-      ? planForLesson(data, index, items, Date.now(), check, seed, round)
+      ? planForLesson(data, index, items, Date.now(), check, seed, round, round === 'mix' ? learnedContent(data.path, partsDoneOf) : undefined)
       : training || unitTraining
         ? planForTraining(data, trained, check, seed)
         : isReview
           ? planForReview(data, reached(), items, Date.now(), check, seed)
-          : (placement?.plan ?? [])
-    // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest
+          : isGrammar
+            ? planForGrammar(data, ruleId, ruleLearned(), check, seed)
+            : (placement?.plan ?? [])
+    // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest und nicht
+    // beim gezielten Üben einer Grammatikregel
     const plan =
-      speakingNow() && !isPlacement ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
+      speakingNow() && !isPlacement && !isGrammar ? addSpeaking(planned, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1)) : planned
     // Einstufungstest: Fehler kommen nicht noch einmal, gewertet wird ohnehin nur der erste Versuch
     session = isPlacement ? startSession(plan, 0) : startSession(plan)
     show(currentEntry(session))
@@ -180,6 +205,12 @@
     if (!session) return
     for (const { ex } of session.queue.slice(0, 3)) {
       if ('key' in ex) preloadKeys([ex.key])
+      // Strichfolge auf der Karte „Neues Wort“: Strichdaten und Hanzi Writer, damit das Zeichen sich gleich schreibt
+      if (ex.kind === 'word-intro') {
+        const w = data.words.get(ex.key)
+        if (w) preloadStrokes(w.s)
+        void import('hanzi-writer').catch(() => {})
+      }
       if (ex.kind === 'pairs') preloadKeys(ex.keys)
       if (ex.kind === 'build') preloadKeys(ex.tiles)
       if ('id' in ex && ex.kind !== 'grammar') {
@@ -271,8 +302,9 @@
           streakStarted: !before,
           level: levelSummaries(data.path, progress.lessons, [lesson.level], data.nodes)[0],
           parts: res.total > 1 ? { done: res.done, total: res.total } : undefined,
+          unit: res.fresh && res.complete ? (unitJustDone(data.steps, doneLessons(), lesson.id) ?? undefined) : undefined,
           next: !res.complete
-            ? { label: `Weiter mit Teil ${res.done + 1}`, go: () => go(`/lektion?id=${id}&teil=${res.done + 1}`, { replace: true }) }
+            ? { label: `Teil ${res.done + 1} starten`, go: () => go(`/lektion?id=${id}&teil=${res.done + 1}`, { replace: true }) }
             : nextStep(lesson.id),
         }
       } else if (training) {
@@ -284,11 +316,26 @@
           answered: r.answered,
           streakStarted: !before,
           level: levelSummaries(data.path, progress.lessons, [training.level], data.nodes)[0],
+          unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), training.id) ?? undefined) : undefined,
           next: nextStep(training.id),
         }
       } else if (isPlacement) {
         const res = await finishPlacement(r)
         placed = { result: placementResult(r.first, unitOf, skipped), xp: res.xp }
+      } else if (isGrammar) {
+        const res = await finishReview(r)
+        finished = {
+          title: rule && insertKind(rule.title).label === 'Kultur' ? 'Gut geübt!' : 'Regel geübt!',
+          xp: res.xp,
+          correct: r.correct,
+          answered: r.answered,
+          streakStarted: !before,
+          // jede Runde eine andere Auswahl und Reihenfolge; die Adresse ändert sich, damit die Seite neu beginnt
+          extra: {
+            label: 'Noch eine Runde',
+            go: () => go(`/grammatik/ueben?id=${encodeURIComponent(ruleId)}&runde=${ruleRound + 1}`, { replace: true }),
+          },
+        }
       } else if (unitTraining) {
         const res = await finishReview(r)
         finished = { title: 'Training geschafft!', xp: res.xp, correct: r.correct, answered: r.answered, streakStarted: !before }
@@ -358,32 +405,33 @@
         ? `Training: Einheit ${unitTraining.number} · ${unitTraining.title}`
         : isPlacement
           ? 'Einstufungstest'
-          : 'Wiederholen'
+          : isGrammar
+            ? `${rule ? insertKind(rule.title).label : 'Grammatik'} üben${rule ? `: ${insertKind(rule.title).title}` : ''}`
+            : 'Wiederholen'
 
   /**
    * Momo erklärt Neues, wenn es zum ersten Mal drankommt (lib/momo/hints.ts): die erste Grammatikkarte, Lena, die erste
-   * Sprechübung, das erste fehlende Pinyin. Er kommt, wenn eine Übung erscheint, höchstens einmal je Runde und nicht im
-   * Einstufungstest; bei Lena bleibt ihre Karte scharf.
+   * Sprechübung, das erste fehlende Pinyin. Jeder Hinweis kommt bei seinem ersten Anlass, wenn die Übung erscheint, in
+   * einer Runde also auch mehrere nacheinander; nicht im Einstufungstest. Bei Lena bleibt ihre Karte scharf. Mit „Momo
+   * jedes Mal zeigen“ kommt jeder Hinweis einmal je Runde (`momoInRound`).
    */
-  let momoShown = false
+  const momoInRound = new Set<MomoHintId>()
   $effect(() => {
     const ex = current
-    if (!ex || feedback || finished || placed || isPlacement || momoShown) return
-    const later = untrack(() => session?.queue.slice(1).map((e) => e.ex) ?? [])
-    const ids = roundHints(
+    if (!ex || feedback || finished || placed || isPlacement) return
+    const ids = lessonHints(
       ex,
-      later,
       {
         culture: (id) => insertKind(data.grammar.get(id)?.title ?? '').label === 'Kultur',
         lenaWord: momoWord('lena'),
         pinyinMissing: (keys) => app.settings.pinyin === 'automatisch' && keys.some((k) => !showsPinyin(pinyin, k)),
         sentenceWords: (id) => data.sentences.get(id)?.words,
       },
-      momoWants,
+      momoInRound,
     )
     return queueMomo(ids, {
       spot: (id) => (id === 'lena' ? document.querySelector('.card-in .prompt') : null),
-      onshow: () => (momoShown = true),
+      onshow: (id) => momoInRound.add(id),
     })
   })
 
@@ -400,7 +448,15 @@
   <div class="top">
     <button
       class="icon-btn"
-      aria-label={training || unitTraining ? 'Training schließen' : isReview ? 'Wiederholung schließen' : isPlacement ? 'Einstufungstest schließen' : 'Lektion schließen'}
+      aria-label={training || unitTraining
+        ? 'Training schließen'
+        : isReview
+          ? 'Wiederholung schließen'
+          : isPlacement
+            ? 'Einstufungstest schließen'
+            : isGrammar
+              ? 'Übung schließen'
+              : 'Lektion schließen'}
       onclick={close}><Icon name="close" /></button
     >
     {#if finished || placed}
@@ -440,13 +496,18 @@
         <p>Diese Einheit gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
-    {:else if !lesson && !training && !unitTraining && !isReview && !isPlacement}
+    {:else if isGrammar && !ruleSrc}
+      <div class="empty">
+        <p>Diese Regel gibt es nicht (mehr).</p>
+        <button class="btn primary" onclick={leave}>Zurück</button>
+      </div>
+    {:else if !lesson && !training && !unitTraining && !isReview && !isPlacement && !isGrammar}
       <div class="empty">
         <p>Diese Lektion gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if !session}
-      <p class="muted center loading">{training || unitTraining ? 'Training' : isPlacement ? 'Einstufungstest' : 'Lektion'} wird vorbereitet …</p>
+      <p class="muted center loading">{training || unitTraining ? 'Training' : isPlacement ? 'Einstufungstest' : isGrammar ? 'Übung' : 'Lektion'} wird vorbereitet …</p>
     {:else if !shown || !current}
       <div class="empty">
         <p>
@@ -456,9 +517,11 @@
               ? 'Hier gibt es nichts abzufragen: Bis dahin ist keine Lektion mehr offen.'
               : training || unitTraining
               ? 'Für dieses Training gibt es noch keine Übungen.'
-              : 'Diese Lektion hat noch keine Übungen.'}
+              : isGrammar
+                ? 'Zu dieser Regel gibt es noch keine Sätze zum Üben. Sie kommen mit ihrer Lektion im Lernpfad.'
+                : 'Diese Lektion hat noch keine Übungen.'}
         </p>
-        <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
+        <button class="btn primary" onclick={leave}>{isGrammar ? 'Zurück' : 'Zum Lernpfad'}</button>
       </div>
     {:else}
       {#key `${step}:${swap}`}
@@ -490,60 +553,66 @@
     {@const ex = current}
     {@const w = asWord(ex)}
     {@const s = asSentence(ex)}
-    <div class="feedback" class:good={feedback.correct} class:bad={!feedback.correct} role="status">
-      <div class="fb-inner">
-        <div class="fb-head">
-          <span class="fb-icon"><Icon name={feedback.correct ? 'check' : 'close'} size={20} stroke={3} /></span>
-          <strong>{feedback.correct ? (feedback.note ? 'Auch richtig!' : 'Richtig!') : 'Nicht ganz.'}</strong>
+    {@const solvedPairs = ex.kind === 'pairs' && !feedback.correct}
+    <!-- Paare werden immer bis zum Ende gelöst: mit Fehlern unterwegs ist das kein „Nicht ganz.“ in Rot, sondern ein
+         ruhiges „Geschafft“ (die Wörter mit Fehler kommen über die Lernkartei bald wieder) -->
+    <FeedbackSheet
+      tone={feedback.correct ? 'good' : solvedPairs ? 'calm' : 'bad'}
+      title={feedback.correct ? (feedback.note ? 'Auch richtig!' : 'Richtig!') : solvedPairs ? 'Geschafft!' : 'Nicht ganz.'}
+      onnext={next}
+    >
+      {#if w}
+        <div class="fb-word">
+          {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
+          <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
+          <span class="muted"><Pinyin n={w.n} /></span>
+          <span>{w.m}</span>
         </div>
-        {#if w}
-          <div class="fb-word">
-            {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
-            <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
-            <span class="muted"><Pinyin n={w.n} /></span>
-            <span>{w.m}</span>
-          </div>
-        {:else if ex.kind === 'pairs'}
-          <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden – die mit Fehler kommen bald wieder.'}</p>
-        {:else if s && feedback.note}
-          <!-- „Auch richtig“ (BuildSentence): Grund in normaler Größe und der Satz des Kurses auf eigener Karte; was anders
-               steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht -->
-          {@const front = feedback.marks?.[0] === 0}
-          <p class="fb-why">
-            <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
-            <span>{feedback.note === 'anrede' ? 'Die Anrede kann vorn oder hinten stehen.' : 'Deine Wortstellung geht auch.'}</span>
+      {:else if ex.kind === 'pairs'}
+        <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden. Die Wörter mit Fehler kommen bald wieder.'}</p>
+      {:else if s && feedback.note}
+        <!-- „Auch richtig“ (BuildSentence): Grund in normaler Größe und der Satz des Kurses auf eigener Karte; was anders
+             steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht -->
+        {@const front = feedback.marks?.[0] === 0}
+        <p class="fb-why">
+          <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
+          <span>{feedback.note === 'anrede' ? 'Die Anrede kann vorn oder hinten stehen.' : 'Deine Wortstellung geht auch.'}</span>
+        </p>
+        <div class="fb-sentence fb-model">
+          <p class="fb-model-label">
+            {feedback.note === 'anrede' ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:` : 'Meistens sagt man es so:'}
           </p>
-          <div class="fb-sentence fb-model">
-            <p class="fb-model-label">
-              {feedback.note === 'anrede' ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:` : 'Meistens sagt man es so:'}
-            </p>
-            <SentenceText {s} size="sm" pinyin marks={feedback.marks} />
-            <p class="fb-text">{s.de}</p>
-            {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
-            {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
-          </div>
-        {:else if s}
-          {#if !feedback.correct}
-            <p class="fb-text small">Richtig ist:</p>
-          {/if}
-          <div class="fb-sentence">
-            <SentenceText {s} size="sm" pinyin />
-            <p class="fb-text">{s.de}</p>
-            {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
-            {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
-          </div>
+          <SentenceText {s} size="sm" pinyin marks={feedback.marks} />
+          <p class="fb-text">{s.de}</p>
+          {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
+          {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
+        </div>
+      {:else if s}
+        {#if !feedback.correct}
+          <p class="fb-text small">Richtig ist:</p>
         {/if}
-        <button class="btn block" class:good={feedback.correct} class:primary={!feedback.correct} onclick={next}>
-          Weiter <kbd class="key">↵</kbd>
-        </button>
-      </div>
-    </div>
+        <div class="fb-sentence">
+          <SentenceText {s} size="sm" pinyin />
+          <p class="fb-text">{s.de}</p>
+          {#if feedback.explain && s.lit}<p class="fb-text small fb-extra">Wörtlich: {s.lit}</p>{/if}
+          {#if feedback.explain && s.note}<p class="fb-text small fb-extra">{s.note}</p>{/if}
+        </div>
+      {/if}
+    </FeedbackSheet>
   {/if}
 </div>
 
 {#if confirmExit}
   <Popup
-    title={training || unitTraining ? 'Training verlassen?' : isReview ? 'Wiederholung verlassen?' : isPlacement ? 'Test abbrechen?' : 'Lektion verlassen?'}
+    title={training || unitTraining
+      ? 'Training verlassen?'
+      : isReview
+        ? 'Wiederholung verlassen?'
+        : isPlacement
+          ? 'Test abbrechen?'
+          : isGrammar
+            ? 'Übung verlassen?'
+            : 'Lektion verlassen?'}
     onclose={() => (confirmExit = false)}
   >
     <p>
@@ -560,12 +629,20 @@
 </div>
 
 <style>
+  /* fest auf dem Bildschirm wie eine App: Die Seite selbst lässt sich nicht verschieben, Kopfzeile und Knöpfe unten
+     stehen still. Nur der Inhalt (.body) scrollt, und nur, wenn er wirklich länger ist als der Platz (lange
+     Grammatikkarte, große Schrift). Von oben bis unten als Spalte: Übungen mit Antworten in Daumennähe (.ex.thumb in
+     app.css) füllen den Platz. */
   .lesson {
-    min-height: 100dvh;
+    height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
   }
   .top {
-    position: sticky;
-    top: 0;
+    flex: none;
+    width: 100%;
+    position: relative;
     z-index: 6;
     background: var(--bg);
     display: flex;
@@ -592,12 +669,39 @@
     border-radius: 6px;
     transition: width 0.35s ease;
   }
+  /* Inhalt in einer Spalte von höchstens 680 px (mit Rand); die Fläche selbst reicht über die ganze Breite, damit sich
+     auch neben der Spalte scrollen lässt. Unten Platz für die Knöpfe (.dock), ohne Knöpfe nur für den Geräterand. */
+  /* position: relative hält auch absolut gesetzte Teile (etwa .sr-only) in der Fläche, sonst verlängern sie die Seite */
   .body {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 4px 20px calc(130px + var(--safe-bottom));
+    flex: 1;
+    min-height: 0;
+    position: relative;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    width: 100%;
+    padding: 4px max(20px, calc((100% - 640px) / 2)) calc(130px + var(--safe-bottom));
+  }
+  /* niedrige Bildschirme (kleines iPhone im Browser): weniger Luft über den Knöpfen */
+  @media (max-height: 600px) {
+    .body {
+      padding-bottom: calc(100px + var(--safe-bottom));
+    }
+  }
+  .body:not(:has(:global(.dock))) {
+    padding-bottom: calc(16px + var(--safe-bottom));
+  }
+  /* Abschluss (components/lesson/Done.svelte): unten nur Platz für die Knöpfe, damit er ohne Scrollen passt */
+  .body:has(> :global(.done-screen)) {
+    padding-bottom: calc(84px + var(--safe-bottom));
+  }
+  .body:has(> .card-in) {
+    display: flex;
+    flex-direction: column;
   }
   .card-in {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
     animation: card-in 0.2s ease-out;
   }
   .loading {
@@ -610,53 +714,6 @@
     align-items: center;
     gap: 16px;
     text-align: center;
-  }
-  .feedback {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 30;
-    padding: 16px 20px calc(16px + var(--safe-bottom));
-    border-top: 1px solid var(--line);
-    animation: slide-up 0.2s ease-out;
-  }
-  .feedback.good {
-    background: var(--good-soft);
-  }
-  .feedback.bad {
-    background: var(--bad-soft);
-  }
-  .fb-inner {
-    max-width: 680px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .fb-head {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 1.2rem;
-  }
-  .good .fb-head {
-    color: var(--good);
-  }
-  .bad .fb-head {
-    color: var(--bad);
-  }
-  .fb-icon {
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: currentColor;
-  }
-  .fb-icon :global(svg) {
-    color: var(--surface);
   }
   .fb-word {
     display: flex;
@@ -712,10 +769,5 @@
   }
   .actions > * {
     flex: 1;
-  }
-  @keyframes slide-up {
-    from {
-      transform: translateY(100%);
-    }
   }
 </style>

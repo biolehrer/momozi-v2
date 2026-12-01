@@ -508,7 +508,7 @@ h2 {
 }
 
 /* größere Schrift (Optionen): Beschriftungen nebeneinanderstehender Knöpfe brechen um, statt über den Knopf zu laufen
-   („Weiter mit Teil 2“ am schmalen Handy) */
+   („Zum Lernpfad“ neben „Teil 2 starten“ am schmalen Handy) */
 :root[data-large-text] .dock .btn {
   padding-block: 6px;
   line-height: 1.2;
@@ -709,6 +709,12 @@ h2 {
   transform: translateX(20px);
 }
 
+/* nicht verfügbar (etwa Vibration am iPhone): blass, nicht antippbar */
+.switch:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
 .switch:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
@@ -865,8 +871,15 @@ kbd.key,
 /* ---------- Übungsansicht (Üben und Zeichnen) ----------
    Kopfzeile .bar und Inhalt .body. Abfragen bestehen aus .q-side (Aufgabe), .q-stage (Zeichenfläche/Zeichen)
    und .q-after (Ergebnis). Handy und Hochformat: einfach untereinander, als wären die Hüllen nicht da. */
+/* fest auf dem Bildschirm wie eine App (wie Lektionen, views/Lesson.svelte): Die Seite lässt sich nicht verschieben,
+   Kopfzeile und Tasten stehen still, nur der Inhalt (.body) scrollt, wenn er länger ist als der Platz. Die Fläche des
+   Inhalts reicht über die ganze Breite, die Spalte entsteht aus dem Rand (--col: größte Breite der Spalte). */
 .practice {
-  min-height: 100dvh;
+  --col: 560px;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 .practice .keys-help {
   display: none;
@@ -877,8 +890,9 @@ kbd.key,
   display: contents;
 }
 .practice > .bar {
-  position: sticky;
-  top: 0;
+  flex: none;
+  width: 100%;
+  position: relative;
   z-index: 6;
   background: var(--bg);
   display: flex;
@@ -889,10 +903,19 @@ kbd.key,
   margin: 0 auto;
 }
 .practice > .body {
-  max-width: 560px;
-  margin: 0 auto;
-  /* seitlicher Abstand: Rand bleibt frei für die Zurück-Geste */
-  padding: 4px 24px calc(110px + var(--safe-bottom));
+  flex: 1;
+  min-height: 0;
+  /* hält auch absolut gesetzte Teile (etwa .sr-only) in der Fläche, sonst verlängern sie die Seite */
+  position: relative;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  width: 100%;
+  /* seitlicher Abstand mindestens 24 px: Rand bleibt frei für die Zurück-Geste */
+  padding: 4px max(24px, calc((100% - var(--col)) / 2 + 24px)) calc(110px + var(--safe-bottom));
+}
+/* Abschluss (components/lesson/Done.svelte): unten nur Platz für die Knöpfe, damit er ohne Scrollen passt */
+.practice > .body:has(> .done-screen) {
+  padding-bottom: calc(84px + var(--safe-bottom));
 }
 
 /* nächste Aufgabe weich einblenden – nur Deckkraft: eine Verschiebung würde die fest stehenden Tasten unten mitziehen */
@@ -907,8 +930,10 @@ kbd.key,
 
 /* Tablet hochkant: etwas breitere Spalte für eine größere Zeichenfläche */
 @media (min-width: 700px) {
-  .practice > .bar,
-  .practice > .body {
+  .practice {
+    --col: 720px;
+  }
+  .practice > .bar {
     max-width: 720px;
   }
 }
@@ -921,16 +946,13 @@ kbd.key,
     --side-w: 360px;
     --wide-pad: 32px;
   }
-  .practice > .bar,
-  .practice > .body {
-    max-width: var(--wide-w);
-  }
   .practice > .bar {
+    max-width: var(--wide-w);
     padding-left: calc(var(--wide-pad) - 10px);
     padding-right: var(--wide-pad);
   }
   .practice > .body {
-    padding: 4px var(--wide-pad) 24px;
+    padding: 4px max(var(--wide-pad), calc((100% - var(--wide-w)) / 2 + var(--wide-pad))) 24px;
   }
   .practice .body .quiz-layout {
     display: grid;
@@ -1025,6 +1047,31 @@ kbd.key,
   flex-direction: column;
   gap: 16px;
   padding-top: 6px;
+}
+/* Antworten in Daumennähe (.thumb): Am Handy füllt die Übung den Platz bis zum unteren Rand der Seite, die Aufgabe
+   bleibt oben, die Antworten (bzw. die Bausteine) rutschen nach unten über den Knopf. Bei Auswahlaufgaben in der Lektion
+   (.sheet-room, ohne Knöpfe unten) bleibt darunter Luft, damit das Fenster der Rückmeldung die gewählte Antwort nicht
+   verdeckt (bei Sätzen mehr, weil die Rückmeldung dort den ganzen Satz zeigt: --sheet-room in
+   components/lesson/Translate.svelte). Die Luft gibt nach: Auf niedrigen Bildschirmen wird sie kleiner, statt die Seite
+   scrollen zu lassen (die Übung darf dafür kürzer werden als ihr Inhalt mit Luft, min-height: 0). Die Seite muss dafür
+   als Spalte bis zum unteren Rand gebaut sein (Lektion, Abschlusstest); sonst bleibt alles oben. Breitere Bildschirme
+   (Tablet, Rechner) lassen die Antworten unter der Aufgabe. */
+@media (max-width: 699px) {
+  .ex.thumb {
+    flex: 1;
+  }
+  .ex.thumb.sheet-room,
+  :has(> .ex.thumb.sheet-room) {
+    min-height: 0;
+  }
+  .ex.thumb.sheet-room::after {
+    content: '';
+    flex: 0 1 calc(var(--sheet-room, 80px) + 98px);
+  }
+  .ex.thumb > .options,
+  .ex.thumb > .bank {
+    margin-top: auto;
+  }
 }
 .ex-label {
   margin: 0;
@@ -1145,6 +1192,55 @@ kbd.key,
 .option.dim {
   opacity: 0.45;
 }
+/* Reaktion auf die gewählte Antwort (150–300 ms, eine Bewegung): richtig ploppt sie kurz auf, falsch wackelt sie
+   waagerecht wie bei den Paaren. Die richtige Antwort neben einer falschen Wahl bleibt still. „Bewegung reduzieren“
+   schaltet beides ab (Regel oben). */
+.option.good.picked {
+  animation: answer-pop 0.18s ease-out;
+}
+.option.bad {
+  animation: answer-shake 0.3s ease-in-out;
+}
+/* richtig und falsch nicht nur an der Farbe: Häkchen oder Kreuz in der Ecke (components/lesson/OptionMark.svelte) */
+.opt-mark {
+  flex-shrink: 0;
+  margin-left: auto;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--surface);
+  animation: fade 0.15s ease-out;
+}
+.opt-mark.good {
+  background: var(--good);
+}
+.opt-mark.bad {
+  background: var(--bad);
+}
+.options.zh .opt-mark,
+.choice .opt-mark {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+@keyframes answer-pop {
+  50% {
+    transform: scale(1.04);
+  }
+}
+@keyframes answer-shake {
+  20%,
+  60% {
+    transform: translateX(-5px);
+  }
+  40%,
+  80% {
+    transform: translateX(5px);
+  }
+}
 .option:disabled {
   cursor: default;
 }
@@ -1178,6 +1274,11 @@ kbd.key,
 }
 .answer-line.bad {
   border-color: var(--bad);
+  animation: answer-shake 0.3s ease-in-out;
+}
+/* richtig gebaut: die Bausteine ploppen kurz auf */
+.answer-line.good .tile {
+  animation: answer-pop 0.18s ease-out;
 }
 .answer-line .placeholder {
   color: var(--muted);
@@ -1253,8 +1354,9 @@ kbd.key,
 .tile.used .t-py {
   color: transparent;
 }
+/* eine gewählte Antwort bleibt unter dem Mauszeiger deutlich gewählt (sonst sähe sie nur etwas heller aus) */
 @media (hover: hover) and (pointer: fine) {
-  .option:not(:disabled):hover,
+  .option:not(:disabled, .selected):hover,
   .tile:not(:disabled):hover {
     border-color: var(--outline);
     background: var(--surface-2);

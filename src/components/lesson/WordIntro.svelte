@@ -1,10 +1,15 @@
 <script lang="ts">
   // Neues Wort vorstellen: Zeichen, Pinyin, Bedeutung, Aussprache (spielt automatisch, wenn eingestellt). Das Abzeichen
   // nennt die HSK-Stufe, bei Wörtern aus einer höheren Stufe als die Lektion mit „vorgezogen“, sonst „Zusatzwort“.
+  // Die großen Zeichen gibt es nur einmal: Sie schreiben sich beim Erscheinen selbst und gehen dann in die Druckschrift
+  // über (IntroHanzi.svelte); bei Wörtern aus mehreren Zeichen steht darunter klein die Zerlegung (你 du + 好 gut,
+  // content/hskN/word-parts.json). Neben dem Lautsprecher schreibt die Pinsel-Taste das Wort noch einmal, ein Tipp auf
+  // ein Zeichen nur dieses. Weitere Bedeutungen sind eingeklappt („Weitere Bedeutungen“): Ihre Beispiele enthalten oft
+  // Zeichen, die man noch nicht kennt.
   import { onMount } from 'svelte'
-  import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
+  import IntroHanzi from './IntroHanzi.svelte'
   import { audio, hasWordAudio, isProvisionalWord, playKey } from '../../lib/audio.svelte'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
@@ -16,6 +21,10 @@
   const w = $derived(data.words.get(key)!)
   const level = $derived(data.wordLevel.get(key))
   const also = $derived(w.x?.split(' / ').slice(0, 2).join(' · '))
+  let alsoOpen = $state(false)
+  let writer = $state<ReturnType<typeof IntroHanzi>>()
+  let playable = $state(false)
+  let writing = $state(false)
 
   onMount(() => {
     if (autoplayOn()) playKey(key)
@@ -35,10 +44,18 @@
   <p class="ex-label">Neues Wort</p>
   <div class="prompt">
     <div class="py-big"><Pinyin n={w.n} /></div>
-    <div class="hz-huge" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></div>
-    <SpeakButton onclick={() => playKey(key)} active={audio.playing === key} disabled={!audio.ready || !hasWordAudio(key)} />
+    {#key key}<IntroHanzi bind:this={writer} bind:playable bind:writing s={w.s} n={w.n} parts={data.parts.get(key)} />{/key}
+    <div class="buttons">
+      <SpeakButton onclick={() => playKey(key)} active={audio.playing === key} disabled={!audio.ready || !hasWordAudio(key)} />
+      <SpeakButton icon="brush" label="Strichfolge abspielen" active={writing} disabled={!playable} onclick={() => writer?.replayAll()} />
+    </div>
     <p class="de-big">{w.m}</p>
-    {#if also}<p class="also-line">auch: {also}</p>{/if}
+    {#if also}
+      <button class="also-toggle" aria-expanded={alsoOpen} onclick={() => (alsoOpen = !alsoOpen)}>
+        Weitere Bedeutungen<span class="caret" class:open={alsoOpen} aria-hidden="true">›</span>
+      </button>
+      {#if alsoOpen}<p class="also-line">{also}</p>{/if}
+    {/if}
     <div class="tags">
       <span class="badge">{levelBadge(level, lessonLevel)}</span>
       {#if audio.ready && isProvisionalWord(key)}<span class="badge">Aussprache vorläufig</span>{/if}
@@ -51,6 +68,35 @@
 </div>
 
 <style>
+  .also-toggle {
+    margin: -4px 0 0;
+    padding: 4px 10px;
+    border: 0;
+    border-radius: 999px;
+    background: none;
+    font: inherit;
+    font-size: 0.8rem;
+    color: var(--muted);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .also-toggle .caret {
+    display: inline-block;
+    transition: transform 0.15s;
+  }
+  .also-toggle .caret.open {
+    transform: rotate(90deg);
+  }
+  .also-line {
+    margin-top: -6px !important;
+  }
+  .buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+  }
   .tags {
     display: flex;
     gap: 6px;

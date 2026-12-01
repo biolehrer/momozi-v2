@@ -19,6 +19,7 @@
   import ClipExample from './views/clips/ClipExample.svelte'
   import ClipsHome from './views/clips/ClipsHome.svelte'
   import Exam from './views/Exam.svelte'
+  import GrammarList from './views/GrammarList.svelte'
   import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
   import Path from './views/Path.svelte'
@@ -27,6 +28,7 @@
   import PracticeHub from './views/PracticeHub.svelte'
   import Settings from './views/Settings.svelte'
   import SpeakTrial from './views/SpeakTrial.svelte'
+  import Storage from './views/Storage.svelte'
   import Story from './views/Story.svelte'
   import Syllabus from './views/Syllabus.svelte'
   import TonePractice from './views/TonePractice.svelte'
@@ -38,16 +40,17 @@
   })
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
-  const narrow = $derived(['/einstellungen', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
+  const narrow = $derived(['/einstellungen', '/speicher', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
   /**
-   * Lektion, Training, Wiederholung, Einstufungstest, Abschlusstest, Geschichte, Gespräch, Hörübung Töne, eine Etappe
-   * unter „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines Zeichen-Knotens im Pfad) und freies
-   * Zeichnen, ein Clip mit echten Sprechern: Vollbild ohne Tab-Leiste
+   * Lektion, Training, Wiederholung, Runde zu einer Grammatikregel, Einstufungstest, Abschlusstest, Geschichte,
+   * Gespräch, Hörübung Töne, eine Etappe unter „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines
+   * Zeichen-Knotens im Pfad) und freies Zeichnen, ein Clip mit echten Sprechern: Vollbild ohne Tab-Leiste
    */
   const focus = $derived(
     [
       '/lektion',
       '/wiederholen',
+      '/grammatik/ueben',
       '/einstufung',
       '/pruefung',
       '/toene-ueben',
@@ -85,10 +88,12 @@
     dismissMomo()
   })
 
-  // Offline-Vorrat: Aussprache der aktuellen und der nächsten Lektion vorladen (nach Start und nach jeder Lektion)
+  // Offline-Vorrat: Aussprache der aktuellen und der nächsten Lektion vorladen (nach Start und nach jeder Lektion,
+  // auch nach dem Wechsel der Stimme, sobald ihre Aufnahmen bekannt sind)
   $effect(() => {
     if (!app.ready || !audio.ready) return
     void progress.lessons
+    void audio.stamp
     const data = course.data
     if (!data) return
     // nach einem Sprung ab der Einheit, zu der man gesprungen ist
@@ -137,6 +142,9 @@
         <Lesson />
       {:else if route.path === '/ueben'}
         <PracticeHub />
+      {:else if route.path === '/grammatik'}
+        <!-- Unterseite von „Üben“: Grammatik nachlesen und üben -->
+        <GrammarList />
       {:else if route.path === '/toene'}
         <!-- Unterseite von „Üben“ -->
         <Characters />
@@ -147,6 +155,8 @@
         <ClipsHome />
       {:else if route.path === '/einstellungen'}
         <Settings />
+      {:else if route.path === '/speicher'}
+        <Storage />
       {:else if route.path === '/lizenzen'}
         <Licenses />
       {:else if route.path === '/lehrplan'}

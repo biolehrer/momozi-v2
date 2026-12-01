@@ -1,20 +1,28 @@
 <script lang="ts">
+  import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Momo from '../components/momo/Momo.svelte'
-  import StorageSetting from '../components/StorageSetting.svelte'
   import TextSizeSetting from '../components/TextSizeSetting.svelte'
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
+  import { audio, offersVoice, playVoiceSample } from '../lib/audio.svelte'
+  import type { WordVoice } from '../lib/audio-voice'
+  import { canVibrate } from '../lib/haptics'
+  import { measureStorage } from '../lib/offline.svelte'
   import type { PinyinMode } from '../lib/pinyin-mode'
   import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
   import { resetProgress } from '../lib/progress.svelte'
   import { serviceWorkerActive } from '../lib/pwa.svelte'
   import { go } from '../lib/router.svelte'
-  import { app, saveSettings } from '../lib/state.svelte'
+  import { app, saveSettings, setVoice } from '../lib/state.svelte'
+  import { formatBytes } from '../lib/storage'
   import type { Settings, Theme } from '../lib/types'
 
   /** Stand der App in Ortszeit, etwa „29.11.2026, 11:47“ */
   const built = new Date(__BUILD_TIME__).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })
+
+  /** Vibration gibt es nur, wo der Browser sie kennt (Android); sonst steht der Schalter ausgegraut mit Grund da */
+  const vibrates = canVibrate()
 
   const themes: { id: Theme; label: string }[] = [
     { id: 'auto', label: 'Automatisch' },
@@ -25,6 +33,20 @@
   async function setTheme(t: Theme) {
     app.settings.theme = t
     await saveSettings()
+  }
+
+  /** Stimme der Aussprache (lib/audio-voice.ts): nur wählbar, wenn die Audiodatenbank eine Männerstimme anbietet */
+  const voices: { id: WordVoice; label: string }[] = [
+    { id: 'f', label: 'Frau' },
+    { id: 'm', label: 'Mann' },
+  ]
+  const voiceChoice = $derived(audio.ready && offersVoice('m'))
+
+  /** Stimme wählen und gleich die Hörprobe darin hören, wenn die Aussprache von selbst spielt */
+  async function chooseVoice(v: WordVoice) {
+    if (app.settings.voice === v) return
+    await setVoice(v)
+    if (app.settings.autoplay && app.settings.voice === v) void playVoiceSample()
   }
 
   /** Pinyin-Stufen (lib/pinyin-mode.ts) mit Erklärung */
@@ -40,7 +62,7 @@
   ]
   const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
 
-  async function toggle(key: 'unlockAll' | 'momoAlways', e: Event & { currentTarget: HTMLInputElement }) {
+  async function toggle(key: 'unlockAll' | 'momoAlways' | 'strokeIntro', e: Event & { currentTarget: HTMLInputElement }) {
     ;(app.settings as Settings)[key] = e.currentTarget.checked
     await saveSettings()
   }
@@ -51,6 +73,14 @@
     await resetMomo()
     momoReset = true
   }
+
+  /** belegter Platz für den Eintrag „Speicher verwalten“ (Seite views/Storage.svelte) */
+  let used = $state<number | null>(null)
+  onMount(() => {
+    measureStorage()
+      .then((u) => (used = u ? u.audio + u.dict + u.strokes + u.app : null))
+      .catch(() => {})
+  })
 
   /** Lernstand löschen: erst nachfragen (zweiter Tipp), dann löschen */
   let confirmReset = $state(false)
@@ -65,6 +95,8 @@
     resetDone = true
   }
 </script>
+
+<svelte:head><title>Optionen – Momozì 2</title></svelte:head>
 
 <Header title="Optionen" />
 
@@ -81,6 +113,63 @@
       checked={app.settings.autoplay}
       onchange={async (e) => {
         app.settings.autoplay = e.currentTarget.checked
+        await saveSettings()
+      }}
+    />
+  </label>
+  {#if voiceChoice}
+    <div class="card stack" style="margin-top: 12px">
+      <span id="voice-title">Stimme</span>
+      <div class="segmented" role="group" aria-labelledby="voice-title">
+        {#each voices as v (v.id)}
+          <button aria-pressed={app.settings.voice === v.id} onclick={() => chooseVoice(v.id)}>{v.label}</button>
+        {/each}
+      </div>
+      <span class="muted small"
+        >Gilt für Wörter, Sätze und die Silbentabelle. In Gesprächen und Podcasts behalten die Rollen ihre Stimmen, die
+        Aufgaben danach kommen in der gewählten. Was es noch nicht in der Männerstimme gibt, spricht die Frauenstimme. In
+        Lektionen auch über das Zahnrad umstellbar.</span
+      >
+    </div>
+  {/if}
+
+  <p class="section-title">Rückmeldung</p>
+  <label class="card row">
+    <span class="spacer">
+      <span>Vibration</span>
+      <span class="muted small block"
+        >{vibrates
+          ? 'Kurzes Vibrieren bei richtigen und falschen Antworten und beim Antippen von Bausteinen.'
+          : 'Auf diesem Gerät nicht möglich. Web-Apps dürfen nur auf Android-Handys vibrieren, nicht auf iPhone und iPad.'}</span
+      >
+    </span>
+    <input
+      type="checkbox"
+      class="switch"
+      disabled={!vibrates}
+      checked={vibrates && app.settings.haptics}
+      onchange={async (e) => {
+        app.settings.haptics = e.currentTarget.checked
+        await saveSettings()
+      }}
+    />
+  </label>
+  <label class="card row">
+    <span class="spacer">
+      <span>Klänge bei Antworten</span>
+      <span class="muted small block"
+        >{app.settings.autoplay
+          ? 'Ein kurzer Klang bei richtigen und falschen Antworten, etwas leiser als die Aussprache.'
+          : 'Spielt nur, wenn „Aussprache automatisch abspielen“ an ist.'}</span
+      >
+    </span>
+    <input
+      type="checkbox"
+      class="switch"
+      disabled={!app.settings.autoplay}
+      checked={app.settings.autoplay && app.settings.cueSounds}
+      onchange={async (e) => {
+        app.settings.cueSounds = e.currentTarget.checked
         await saveSettings()
       }}
     />
@@ -104,8 +193,21 @@
   </div>
   <label class="card row" style="margin-top: 12px">
     <span class="spacer">
+      <span>Strichfolge bei neuen Wörtern</span>
+      <span class="muted small block"
+        >Ein neues Wort schreibt sich einmal selbst, Strich für Strich in der offiziellen, richtigen Reihenfolge. Das hilft
+        beim Einprägen. Auch ausgeschaltet zeigt ein Tipp aufs Zeichen oder die Pinsel-Taste die Strichfolge.</span
+      >
+    </span>
+    <input type="checkbox" class="switch" checked={app.settings.strokeIntro} onchange={(e) => toggle('strokeIntro', e)} />
+  </label>
+  <label class="card row" style="margin-top: 12px">
+    <span class="spacer">
       <span>Alle Lektionen freischalten</span>
-      <span class="muted small block">Zum Ausprobieren: Jede Lektion lässt sich direkt öffnen, auch ohne die davor.</span>
+      <span class="muted small block"
+        >Zum Ausprobieren: Jede Lektion lässt sich direkt öffnen, auch ohne die davor, und unter „Üben“ → Grammatik stehen alle
+        Regeln zum Üben bereit.</span
+      >
     </span>
     <input type="checkbox" class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
   </label>
@@ -117,7 +219,7 @@
       <span class="spacer">
         <span>Momo jedes Mal zeigen</span>
         <span class="muted small block"
-          >Zum Ausprobieren: Momo erklärt bei jedem Anlass, nicht nur beim ersten Mal (höchstens einmal je Runde).</span
+          >Zum Ausprobieren: Momo erklärt bei jedem Anlass, nicht nur beim ersten Mal (in Lektionen jeden Hinweis einmal je Runde).</span
         >
       </span>
       <input type="checkbox" class="switch" checked={app.settings.momoAlways} onchange={(e) => toggle('momoAlways', e)} />
@@ -158,7 +260,16 @@
   </label>
 
   <p class="section-title">Speicher</p>
-  <StorageSetting />
+  <div class="list">
+    <button class="list-item" onclick={() => go('/speicher')}>
+      <span class="spacer">
+        <span class="block">Speicher verwalten</span>
+        <span class="muted small block">Für unterwegs laden, Zwischenspeicher leeren</span>
+      </span>
+      {#if used !== null}<span class="muted small used">{formatBytes(used)}</span>{/if}
+      <Icon name="chevron" size={20} />
+    </button>
+  </div>
 
   <p class="section-title">Lernstand</p>
   <div class="card stack">
@@ -201,6 +312,9 @@
   .momo-face {
     align-self: flex-start;
     margin: -2px 0 -4px -2px;
+  }
+  .used {
+    white-space: nowrap;
   }
   .tone-sample {
     font-size: 1.25em;

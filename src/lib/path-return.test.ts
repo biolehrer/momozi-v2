@@ -1,0 +1,62 @@
+import { describe, expect, it } from 'vitest'
+import { NO_CHANGES, pathChanges, returnTimeline, type PathSnapshot } from './path-return'
+
+const snap = (parts: [string, number][], reached: string[], done: string[]): PathSnapshot => ({
+  parts: new Map(parts),
+  reached: new Set(reached),
+  done: new Set(done),
+})
+
+describe('pathChanges', () => {
+  it('bleibt beim ersten Öffnen still', () => {
+    expect(pathChanges(null, snap([['l1', 1]], ['l1'], []), 'l1')).toBe(NO_CHANGES)
+  })
+
+  it('ein Teil mehr: nur der Ring füllt sich', () => {
+    const c = pathChanges(snap([['l1', 1]], ['l1'], []), snap([['l1', 2]], ['l1'], []), 'l1')
+    expect([...c.ringFrom]).toEqual([['l1', 1]])
+    expect(c.walked.size).toBe(0)
+    expect(c.stamped.size).toBe(0)
+    expect(c.popped).toBeNull()
+  })
+
+  it('Lektion geschafft: Ring, Stempel, Weg bis zum nächsten Knoten, der aufspringt', () => {
+    const c = pathChanges(snap([['l1', 2]], ['l1'], []), snap([['l1', 3]], ['l1', 't1'], ['l1']), 't1')
+    expect([...c.ringFrom]).toEqual([['l1', 2]])
+    expect([...c.stamped]).toEqual(['l1'])
+    expect([...c.walked]).toEqual(['t1'])
+    expect(c.popped).toBe('t1')
+  })
+
+  it('viele neue Abschnitte auf einmal (alles freigeschaltet) bleiben still', () => {
+    const ids = ['a', 'b', 'c', 'd', 'e']
+    const c = pathChanges(snap([], ['a'], []), snap([], ids, []), 'e')
+    expect(c.walked.size).toBe(0)
+    expect(c.popped).toBeNull()
+  })
+
+  it('weniger als vorher (zurückgesetzt) bewegt nichts', () => {
+    const c = pathChanges(snap([['l1', 3]], ['l1', 't1'], ['l1']), snap([['l1', 0]], ['l1'], []), 'l1')
+    expect(c.ringFrom.size).toBe(0)
+    expect(c.walked.size).toBe(0)
+    expect(c.popped).toBeNull()
+  })
+})
+
+describe('returnTimeline', () => {
+  it('Ring, dann Stempel, dann Weg, dann Knoten', () => {
+    const c = pathChanges(snap([['l1', 2]], ['l1'], []), snap([['l1', 3]], ['l1', 't1'], ['l1']), 't1')
+    const t = returnTimeline(c)
+    expect(t.ring).toBeLessThan(t.stamp)
+    expect(t.stamp).toBeLessThan(t.trail)
+    expect(t.trail).toBeLessThan(t.pop)
+  })
+
+  it('ohne Ring beginnt der Weg gleich', () => {
+    // ein Training geschafft: kein Ring, kein Stempel
+    const c = pathChanges(snap([], ['t1'], []), snap([], ['t1', 'l2'], []), 'l2')
+    const t = returnTimeline(c)
+    expect(t.trail).toBeCloseTo(0.3)
+    expect(t.pop).toBeCloseTo(0.9)
+  })
+})

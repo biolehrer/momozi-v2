@@ -6,6 +6,8 @@
   // falschen Schreibweisen daneben. Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal.
   // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab.
   import { onDestroy, onMount } from 'svelte'
+  import FeedbackSheet from '../../components/FeedbackSheet.svelte'
+  import OptionMark from '../../components/lesson/OptionMark.svelte'
   import Icon from '../../components/Icon.svelte'
   import RollNumber from '../../components/RollNumber.svelte'
   import RichText from '../../components/RichText.svelte'
@@ -13,6 +15,7 @@
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
   import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
+  import { haptic } from '../../lib/haptics'
   import {
     allStages,
     answerRun,
@@ -105,6 +108,7 @@
     if (chosen || !run || !item) return
     chosen = option
     chosenAt = performance.now()
+    haptic(option === item.say ? 'good' : 'bad')
     run = answerRun(run, option === item.say)
     // falsch: gleich noch einmal hören, jetzt mit der richtigen Silbe vor Augen
     if (option !== item.say && app.settings.autoplay) playSyllable(item.say)
@@ -229,10 +233,13 @@
         <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
         <h1>Etappe geschafft!</h1>
         <p class="muted">Beim ersten Versuch richtig: {run.firstRight} von {run.total}</p>
-        <div class="streak" class:ignite={streakStarted} class:streak-pop={streakStarted} style="--pop-delay: 0.45s">
-          <span class="flame"><Icon name="flame" size={24} /></span>
-          <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={500} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
-        </div>
+        <!-- die Serie nur, wenn sie mit dieser Runde gewachsen ist (erste Übung des Tages) -->
+        {#if streakStarted}
+          <div class="streak ignite streak-pop" style="--pop-delay: 0.45s">
+            <span class="flame"><Icon name="flame" size={24} /></span>
+            <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={500} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+          </div>
+        {/if}
       </div>
       <div class="dock bottom">
         <div class="dock-inner">
@@ -258,12 +265,14 @@
                 class:good={!!chosen && o === item.say}
                 class:bad={chosen === o && o !== item.say}
                 class:dim={!!chosen && o !== item.say && chosen !== o}
+                class:picked={chosen === o}
                 class:playing={audio.playing === `p:${o}`}
                 aria-disabled={!!chosen}
                 onclick={() => (chosen ? listenTo(o) : choose(o))}
               >
                 <kbd class="key">{i + 1}</kbd>
                 <span class="choice-py">{show(o)}</span>
+                <OptionMark mark={!chosen ? null : o === item.say ? 'good' : chosen === o ? 'bad' : null} />
               </button>
             {/each}
           </div>
@@ -274,27 +283,27 @@
   </div>
 
   {#if phase === 'drill' && chosen && item}
-    <div class="feedback" class:good={correct} class:bad={!correct} role="status">
-      <div class="fb-inner">
-        <div class="fb-head">
-          <span class="fb-icon"><Icon name={correct ? 'check' : 'close'} size={20} stroke={3} /></span>
-          <strong>{correct ? 'Richtig!' : item.kind === 'spell' ? `Richtig geschrieben: ${show(item.say)}` : `Das war ${show(item.say)}.`}</strong>
-        </div>
-        <button class="btn block" class:good={correct} class:primary={!correct} onclick={next}>
-          Weiter <kbd class="key">↵</kbd>
-        </button>
-      </div>
-    </div>
+    <FeedbackSheet
+      tone={correct ? 'good' : 'bad'}
+      title={correct ? 'Richtig!' : item.kind === 'spell' ? `Richtig geschrieben: ${show(item.say)}` : `Das war ${show(item.say)}.`}
+      onnext={next}
+    />
   {/if}
 </div>
 
 <style>
+  /* fest auf dem Bildschirm wie eine App (wie Lektionen, views/Lesson.svelte): Die Seite lässt sich nicht verschieben,
+     nur der Inhalt (.body) scrollt, wenn er länger ist als der Platz */
   .stage {
-    min-height: 100dvh;
+    height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
   }
   .top {
-    position: sticky;
-    top: 0;
+    flex: none;
+    width: 100%;
+    position: relative;
     z-index: 6;
     background: var(--bg);
     display: flex;
@@ -319,10 +328,16 @@
     border-radius: 6px;
     transition: width 0.35s ease;
   }
+  /* position: relative hält auch absolut gesetzte Teile (etwa .sr-only) in der Fläche, sonst verlängern sie die Seite */
   .body {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 4px 20px calc(190px + var(--safe-bottom));
+    flex: 1;
+    min-height: 0;
+    position: relative;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    width: 100%;
+    /* Spalte von höchstens 680 px; die Fläche reicht über die ganze Breite */
+    padding: 4px max(20px, calc((100% - 640px) / 2)) calc(190px + var(--safe-bottom));
   }
   .card-in {
     animation: card-in 0.2s ease-out;
@@ -505,60 +520,6 @@
   /* nach der Antwort nur noch zum Anhören, nicht abgeblendet bedienbar */
   .choice[aria-disabled='true'] {
     cursor: pointer;
-  }
-
-  /* Rückmeldung unten (wie in der Lektion) */
-  .feedback {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 30;
-    padding: 16px 20px calc(16px + var(--safe-bottom));
-    border-top: 1px solid var(--line);
-    animation: slide-up 0.2s ease-out;
-  }
-  .feedback.good {
-    background: var(--good-soft);
-  }
-  .feedback.bad {
-    background: var(--bad-soft);
-  }
-  .fb-inner {
-    max-width: 680px;
-    margin: 0 auto;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .fb-head {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 1.2rem;
-  }
-  .good .fb-head {
-    color: var(--good);
-  }
-  .bad .fb-head {
-    color: var(--bad);
-  }
-  .fb-icon {
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: currentColor;
-  }
-  .fb-icon :global(svg) {
-    color: var(--surface);
-  }
-  @keyframes slide-up {
-    from {
-      transform: translateY(100%);
-    }
   }
 
   /* Abschluss */

@@ -1,10 +1,17 @@
 <script lang="ts">
   // Abschluss eines Lektionsteils oder einer Wiederholung: Siegel, XP, geschaffte Teile der Lektion, Trefferquote,
-  // Tagesserie, Stand der HSK-Stufe. Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
+  // Tagesserie (nur bei der ersten Übung des Tages, wenn sie wächst), Stand der HSK-Stufe. Nach dem Siegel hüpft Momo klein daneben und freut sich mit (ohne Sprechblase; bei
+  // „Bewegung reduzieren“ sitzt er gleich da).
+  // Ist damit eine ganze Einheit geschafft (unit, lib/progress.ts: unitJustDone), kommt einmal ein eigener Abschluss: das
+  // Siegel in der Farbe der Einheit mit ihrem Symbol, „Einheit N geschafft!“ mit ihrem Titel und ein kurzer Regen aus
+  // Papierschnipseln (das einzige Konfetti der App neben dem Ende einer Stufe; ohne Bewegung gar keins). Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
   // der Weg zum Nachlesen mit Übersetzung (extra).
   import CountUp from '../CountUp.svelte'
   import Icon from '../Icon.svelte'
+  import Momo from '../momo/Momo.svelte'
   import RollNumber from '../RollNumber.svelte'
+  import { isIconName } from '../../lib/icons'
+  import type { UnitDone } from '../../lib/progress'
   import { streak, streakStep } from '../../lib/streak.svelte'
 
   let {
@@ -19,6 +26,7 @@
     next,
     note,
     extra,
+    unit,
   }: {
     title: string
     xp: number
@@ -35,7 +43,22 @@
     note?: string
     /** weiterer Knopf unter der Trefferquote */
     extra?: { label: string; go: () => void }
+    /** damit ist diese Einheit ganz geschafft: eigener Abschluss */
+    unit?: UnitDone
   } = $props()
+
+  /** Papierschnipsel beim Abschluss einer Einheit: fächern vom Siegel nach oben aus und fallen dann (feste Werte) */
+  const CONFETTI = Array.from({ length: 18 }, (_, i) => {
+    const a = ((-165 + (150 * i) / 17) * Math.PI) / 180
+    const r = 92 + ((i * 37) % 64)
+    return { x: Math.round(Math.cos(a) * r), y: Math.round(Math.sin(a) * r), rot: ((i * 67) % 360) - 180, delay: 0.32 + (i % 5) * 0.03, k: i % 4 }
+  })
+
+  /**
+   * Knöpfe unten: Gibt es einen nächsten Schritt (nächster Teil, nächste Lektion, Geschichte …), ist er der
+   * hervorgehobene Knopf und Enter führt dorthin; daneben geht es zurück zum Lernpfad. Sonst nur „Weiter“ zum Pfad.
+   */
+  const go = $derived(next?.go ?? onclose)
 
   // erste Übung des Tages: Die Serie zählt sichtbar weiter (alter Wert, dann der neue), die Anzeige leuchtet kurz auf
   const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
@@ -44,16 +67,31 @@
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Enter' && !e.repeat) {
       e.preventDefault()
-      onclose()
+      go()
     }
   }
 </script>
 
 <svelte:window {onkeydown} />
 
-<div class="done">
-  <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
-  <h1 class="rise" style="--d: 0.25s">{title}</h1>
+<div class="done done-screen">
+  <div class="seal-row" aria-hidden="true">
+    {#if unit}
+      <span class="confetti">
+        {#each CONFETTI as c, i (i)}<i class="c{c.k}" style:--x="{c.x}px" style:--y="{c.y}px" style:--r="{c.rot}deg" style:--cd="{c.delay}s"></i>{/each}
+      </span>
+    {/if}
+    <div class="seal" class:unit-seal={!!unit}>
+      {#if unit && isIconName(unit.icon)}<Icon name={unit.icon} size={62} stroke={2} />{:else}<span lang="zh-Hans">好</span>{/if}
+    </div>
+    <span class="momo-hop"><Momo pose="freut" /></span>
+  </div>
+  {#if unit}
+    <h1 class="rise" style="--d: 0.25s">Einheit {unit.number} geschafft!</h1>
+    <p class="unit-title rise" style="--d: 0.3s">{unit.title}</p>
+  {:else}
+    <h1 class="rise" style="--d: 0.25s">{title}</h1>
+  {/if}
   {#if parts}
     <div class="parts rise" style="--d: 0.3s" role="img" aria-label="{parts.done} von {parts.total} Teilen der Lektion geschafft">
       {#each Array.from({ length: parts.total }, (_, i) => i) as i (i)}<span class:on={i < parts.done}></span>{/each}
@@ -65,12 +103,15 @@
   {/if}
   {#if note}<p class="muted small note rise" style="--d: 0.5s">{note}</p>{/if}
   {#if extra}<button class="btn extra rise" style="--d: 0.5s" onclick={extra.go}>{extra.label}</button>{/if}
-  <div class="rise" style="--d: 0.55s">
-    <div class="streak" class:ignite={streakStarted} class:streak-pop={streakStarted} style="--pop-delay: 1s">
-      <span class="flame"><Icon name="flame" size={26} /></span>
-      <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={1050} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+  <!-- die Serie nur, wenn sie mit dieser Übung gewachsen ist (erste des Tages); danach ändert sie sich heute nicht mehr -->
+  {#if streakStarted}
+    <div class="rise" style="--d: 0.55s">
+      <div class="streak ignite streak-pop" style="--pop-delay: 1s">
+        <span class="flame"><Icon name="flame" size={26} /></span>
+        <span><strong><RollNumber from={streakRise?.from} to={streakDays} delay={1050} /></strong> {streakDays === 1 ? 'Tag' : 'Tage'} in Folge</span>
+      </div>
     </div>
-  </div>
+  {/if}
   {#if level && level.maxXp}
     <div class="level rise" style="--d: 0.65s">
       <div class="level-head">
@@ -85,23 +126,38 @@
 
 <div class="dock bottom">
   <div class="dock-inner">
-    {#if next}<button class="btn" onclick={next.go}>{next.label}</button>{/if}
-    <button class="btn primary" onclick={onclose}>Weiter <kbd class="key">↵</kbd></button>
+    {#if next}
+      <button class="btn" onclick={onclose}>Zum Lernpfad</button>
+      <button class="btn primary" onclick={next.go}>{next.label} <kbd class="key">↵</kbd></button>
+    {:else}
+      <button class="btn primary" onclick={onclose}>Weiter <kbd class="key">↵</kbd></button>
+    {/if}
   </div>
 </div>
 
 <style>
+  /* passt ohne Scrollen auf den Bildschirm, auch am Handy im Browser mit seinen Leisten: Abstände, Siegel und XP werden
+     auf niedrigen Bildschirmen kleiner (dvh: die sichtbare Höhe); die Seiten darum lassen unten nur Platz für die Knöpfe
+     (.done-screen in Lesson, Story, zeichen/Practice) */
   .done {
+    --gap: clamp(6px, 2.4dvh - 6px, 14px);
+    --seal-size: clamp(72px, 18dvh - 30px, 116px);
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 14px;
-    padding-top: 6vh;
+    gap: var(--gap);
+    padding-top: clamp(4px, 10dvh - 46px, 48px);
+  }
+  .done p {
+    margin: 0;
+  }
+  .done h1 {
+    font-size: clamp(1.35rem, 3.6dvh, 1.6rem);
   }
   .seal {
-    width: 116px;
-    height: 116px;
+    width: var(--seal-size);
+    height: var(--seal-size);
     border-radius: 22px;
     background: var(--seal);
     color: var(--seal-ink);
@@ -114,9 +170,82 @@
     transform: rotate(-4deg);
     animation: stamp 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
   }
+  /* unten etwas Platz, damit Momos Füße nicht in die Überschrift ragen */
+  .seal-row {
+    position: relative;
+    margin-bottom: max(0px, var(--seal-size) * 0.14 - var(--gap) + 2px);
+  }
+  /* Momo sitzt rechts unten am Siegel und hüpft nach dem Stempeln herein; wächst und schrumpft mit dem Siegel */
+  .momo-hop {
+    position: absolute;
+    left: calc(100% - var(--seal-size) * 0.17);
+    bottom: calc(var(--seal-size) * -0.14);
+    width: calc(var(--seal-size) * 0.66);
+    height: calc(var(--seal-size) * 0.66);
+    transform-origin: 50% 100%;
+    animation: hop 0.75s 0.4s cubic-bezier(0.3, 0.7, 0.4, 1) both;
+  }
+  /* Abschluss einer Einheit: Siegel in ihrer Farbe mit ihrem Symbol */
+  .seal.unit-seal {
+    background: var(--u, var(--seal));
+    color: var(--unit-ink, var(--seal-ink));
+    box-shadow:
+      inset 0 0 0 5px rgb(255 255 255 / 0.2),
+      0 10px 30px color-mix(in srgb, var(--u, var(--seal)) 35%, transparent);
+  }
+  .unit-title {
+    margin: calc(2px - var(--gap)) 0 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .confetti {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+  }
+  /* ohne Bewegung unsichtbar: nur die Animation zeigt die Schnipsel */
+  .confetti i {
+    position: absolute;
+    left: -4px;
+    top: -6px;
+    width: 8px;
+    height: 12px;
+    border-radius: 2px;
+    opacity: 0;
+    animation: confetti 1.5s var(--cd, 0.3s) cubic-bezier(0.2, 0.7, 0.4, 1) both;
+  }
+  .confetti .c0 {
+    background: var(--u, var(--seal));
+  }
+  .confetti .c1 {
+    background: var(--seal);
+  }
+  .confetti .c2 {
+    background: var(--hint);
+  }
+  .confetti .c3 {
+    background: var(--u-soft, var(--surface-2));
+  }
+  @keyframes confetti {
+    0% {
+      opacity: 1;
+      transform: translate(0, 0) rotate(0) scale(0.5);
+    }
+    45% {
+      opacity: 1;
+      transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: translate(calc(var(--x) * 1.15), calc(var(--y) + 90px)) rotate(calc(var(--r) * 2)) scale(0.9);
+    }
+  }
   .seal span {
     font-family: var(--font-zh);
-    font-size: 76px;
+    font-size: calc(var(--seal-size) * 0.66);
     line-height: 1;
   }
   .parts {
@@ -132,15 +261,23 @@
   .parts span.on {
     background: var(--accent);
   }
-  /* dicht unter der Trefferquote (deren Absatz hat unten 1em Rand) */
+  /* dicht unter der Trefferquote */
   .note {
-    margin: -24px 0 0;
+    margin-top: calc(4px - var(--gap));
   }
   .extra {
     min-height: 44px;
   }
+  /* sehr niedrige Bildschirme (kleines iPhone im Browser) */
+  @media (max-height: 600px) {
+    .extra {
+      min-height: 36px;
+      padding-block: 6px;
+    }
+  }
   .xp {
-    font-size: 2.2rem;
+    font-size: clamp(1.8rem, 4.4dvh, 2.2rem);
+    line-height: 1.15;
     font-weight: 800;
     color: var(--accent);
     font-variant-numeric: tabular-nums;
@@ -149,7 +286,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    padding: 10px 16px;
+    padding: clamp(7px, 1.4dvh, 10px) 16px;
     border-radius: 999px;
     background: var(--surface);
     border: 1px solid var(--line);
@@ -167,7 +304,7 @@
     display: flex;
     flex-direction: column;
     gap: 6px;
-    padding: 14px 16px;
+    padding: clamp(9px, 2dvh - 2px, 14px) 16px;
     border-radius: var(--radius);
     background: var(--surface);
     border: 1px solid var(--line);
@@ -201,6 +338,22 @@
     70% {
       opacity: 1;
       transform: scale(0.94) rotate(-3deg);
+    }
+  }
+  @keyframes hop {
+    from {
+      opacity: 0;
+      transform: translate(-14px, 26px) scale(0.7);
+    }
+    45% {
+      opacity: 1;
+      transform: translate(0, -12px) scale(1.02);
+    }
+    72% {
+      transform: translate(0, 0) scale(1.06, 0.92);
+    }
+    86% {
+      transform: translate(0, -2px) scale(0.98, 1.03);
     }
   }
   @keyframes rise {

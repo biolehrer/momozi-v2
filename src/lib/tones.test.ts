@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { makeRng } from './rng'
-import { answerDrill, contourPath, drillFinished, drillKey, drillProgress, singleTone, startDrill, syllablesOfKey, toneless, toneOfSyllable, toneRound } from './tones'
+import { answerDrill, contourMotion, contourPath, drillFinished, drillKey, drillProgress, singleTone, startDrill, syllablesOfKey, toneless, toneOfSyllable, toneRound, MOTION_MIN } from './tones'
 
 const POOL = ['他|ta1', '书|shu1', '喝|he1', '人|ren2', '茶|cha2', '十|shi2', '我|wo3', '好|hao3', '五|wu3', '是|shi4', '去|qu4', '大|da4', '吗|ma5', '你好|ni3 hao3']
 
@@ -61,5 +61,23 @@ describe('Hörübung: Ablauf einer Runde', () => {
     expect(drillFinished(d)).toBe(true)
     expect(drillProgress(d)).toBe(0)
     expect(answerDrill(d, true)).toBe(d)
+  })
+})
+
+describe('contourMotion', () => {
+  it('wartet am Anfang der Kurve, bis die Stimme einsetzt, und läuft dann bis zum Ende', () => {
+    const m = contourMotion(0.1, 0.4)
+    expect(m.dur).toBeCloseTo(0.5)
+    expect(m.keyTimes).toBe('0;0.2;1')
+    expect(m.keyPoints).toBe('0;0;1')
+  })
+
+  it('ohne Wartezeit gleich los', () => {
+    expect(contourMotion(0, 0.5)).toEqual({ dur: 0.5, keyTimes: '0;1', keyPoints: '0;1' })
+    expect(contourMotion(-0.2, 0.5).keyTimes).toBe('0;1')
+  })
+
+  it('auch bei sehr kurzer Stimme sichtbar lange', () => {
+    expect(contourMotion(0, 0.05).dur).toBe(MOTION_MIN)
   })
 })

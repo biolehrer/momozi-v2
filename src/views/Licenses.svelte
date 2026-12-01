@@ -1,12 +1,21 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
-  import { audio, audioIndex, PROVISIONAL_BASE, provisionalIndex } from '../lib/audio.svelte'
+  import { audio, audioIndex, PROVISIONAL_BASE, provisionalIndex, variantIndex, type Voice } from '../lib/audio.svelte'
 
   let sources = $state<{ momoziCommit?: string; handedictDate?: string; imported?: string } | null>(null)
 
   const index = $derived(audio.ready ? audioIndex() : null)
   const prov = $derived(audio.ready ? provisionalIndex() : null)
+  /** weitere Stimmen: Rollen in Gesprächen, Ausweichstimmen einzelner Wörter und die gewählte Männerstimme */
+  const otherVoices = $derived.by(() => {
+    if (!index) return []
+    const v = variantIndex()
+    const all: Voice[] = [...Object.values(index.voices ?? {}), ...(v ? [v.voice, ...Object.values(v.voices ?? {})] : [])]
+    const out = new Map<string, Voice>()
+    for (const x of all) if (x?.name && x.name !== index.voice.name && !out.has(x.name)) out.set(x.name, x)
+    return [...out.values()].sort((a, b) => a.name.localeCompare(b.name))
+  })
   /** Sprecherinnen und Sprecher von Lingua Libre in der vorläufigen Aussprache */
   const llSpeakers = $derived.by(() => {
     const out = new Map<string, number>()
@@ -22,6 +31,8 @@
     }
   })
 </script>
+
+<svelte:head><title>Quellen &amp; Lizenzen – Momozì 2</title></svelte:head>
 
 <Header title="Quellen & Lizenzen" backTo="/einstellungen" />
 
@@ -58,9 +69,9 @@
     <div class="card">
       <h2>Aussprache</h2>
       <p>KI-Stimme {index.voice.name} ({index.voice.model}), Lizenz {index.voice.license}.</p>
-      {#if index.voices && Object.keys(index.voices).length}
+      {#if otherVoices.length}
         <p class="muted small">
-          Einzelne Wörter mit weiteren Stimmen: {Object.values(index.voices)
+          Weitere Stimmen für die Männerstimme, Rollen in Gesprächen und einzelne Wörter: {otherVoices
             .map((v) => `${v.name} (${v.model}, ${v.license})`)
             .join(', ')}.
         </p>

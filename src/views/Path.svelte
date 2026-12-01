@@ -16,6 +16,12 @@
   // Platz. Der Weg ist bis zum nächsten Knoten dunkelgrau (gegangen), danach hellgrau. Jeder Knoten zeigt das Symbol
   // seiner Art, Lektionen alle dasselbe (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den
   // Knoten zeigt, wie viele geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
+  // Der nächste Knoten atmet (ein Lichthof wird langsam größer und kleiner), gesperrte tragen unten rechts ein kleines
+  // Schloss. Einen kleinen Stempel 好 im Siegelrot oben rechts gibt es sparsam, nur am bestandenen Test einer Einheit und
+  // am Abschlusstest, je Knoten etwas anders gedreht und versetzt (lib/stamp.ts). Bei „Bewegung reduzieren“ steht der
+  // Lichthof still.
+  // Zurück im Pfad bewegt sich einmal, was seit dem letzten Besuch geschafft ist (lib/path-return.ts): Ring, Stempel,
+  // der Weg tuscht sich bis zum nächsten Knoten, der kurz aufspringt.
   // Keine Knöpfe über dem Weg: Man tippt auf einen Knoten und startet im kleinen Fenster. Eine geschaffte Lektion
   // bietet dort „Wiederholen“ (gemischte Runde aus allen Teilen).
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
@@ -29,7 +35,8 @@
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
-  import { onMount, tick } from 'svelte'
+  // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“, lib/momo/hints.ts).
+  import { onDestroy, onMount, tick, untrack } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import RollNumber from '../components/RollNumber.svelte'
@@ -56,10 +63,13 @@
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { go, route } from '../lib/router.svelte'
-  import { showMomo } from '../lib/momo/momo.svelte'
+  import { greetDue } from '../lib/momo/hints'
+  import { momo, queueMomo, showMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
+  import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
+  import { WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
 
   const data = course.data!
 
@@ -82,6 +92,22 @@
   const nextStep = $derived<PathStep | undefined>(data.steps[current])
   /** bis hierher ist man gekommen (nächster Knoten oder letzter geschaffter): der Weg dorthin ist gegangen */
   const reached = $derived(new Set(data.steps.slice(0, Math.max(states.indexOf('current'), states.lastIndexOf('done')) + 1).map((s) => s.id)))
+  /** jetziger Stand, für den Vergleich beim nächsten Besuch (lib/path-return.ts) */
+  const snapshot = (): PathSnapshot => ({
+    parts: new Map(data.steps.filter((s) => totalOf(s) > 1).map((s) => [s.id, partsOf(s)])),
+    reached: new Set(reached),
+    done: new Set(data.steps.filter((s) => hasStamp(s.kind) && stateOf.get(s.id) === 'done').map((s) => s.id)),
+  })
+  /**
+   * Zurück im Pfad: Was seit dem letzten Besuch geschafft ist, bewegt sich einmal (Ring füllt sich, Stempel, Weg tuscht
+   * sich bis zum nächsten Knoten, der aufspringt), danach steht alles still
+   */
+  const fresh = untrack(() => pathChanges(lastPath(), snapshot(), nextStep?.id ?? null))
+  const timeline = returnTimeline(fresh)
+  /** Reihenfolge der neu gegangenen Abschnitte: einer nach dem anderen */
+  const walkOrder = new Map([...fresh.walked].map((id, k) => [id, k]))
+  untrack(() => rememberPath(snapshot()))
+  onDestroy(() => rememberPath(snapshot()))
   /** Audiodatenbank erreichbar? Sonst läuft die vorläufige Aussprache aus Momozì */
   const newAudio = $derived(audio.ready && !!audioIndex())
 
@@ -313,14 +339,22 @@
       const h = prev.offsetHeight
       if (over > 0 && over < h) window.scrollBy(0, over <= h / 2 ? over : over - h)
     })
-    return () => cancelAnimationFrame(frame)
+    // Beim allerersten Öffnen stellt Momo sich kurz vor (keine Einführungstour), damit er nicht überraschend mitten in
+    // Lektion 1 auftaucht; scharf bleibt nur die Wahl der HSK-Stufe oben (für alle, die schon etwas können)
+    const greet = beginner && greetDue(new Set(momo.seen)) ? queueMomo(['hallo'], { spot: () => document.querySelector('.level-pill') }) : () => {}
+    return () => {
+      cancelAnimationFrame(frame)
+      greet()
+    }
   })
 </script>
+
+<svelte:head><title>Lernen – Momozì 2</title></svelte:head>
 
 <Header title="Lernen">
   {#snippet actions()}
     <div class="status">
-      <button class="pill" aria-haspopup="dialog" aria-label="HSK {shown}, Stufe wählen" onclick={() => (picker = true)}>
+      <button class="pill level-pill" aria-haspopup="dialog" aria-label="HSK {shown}, Stufe wählen" onclick={() => (picker = true)}>
         HSK {shown}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span>
       </button>
       <button
@@ -376,7 +410,10 @@
             {@const way = ways[u.id]}
             <svg class="way" width={way.w} height={way.h} viewBox="0 0 {way.w} {way.h}" aria-hidden="true">
               {#each way.d as d, i (i)}
-                <path {d} class:walked={reached.has(u.steps[i + 1]?.id ?? '')} />
+                {@const to = u.steps[i + 1]?.id ?? ''}
+                <path {d} class:walked={reached.has(to) && !walkOrder.has(to)} />
+                <!-- neu gegangen: die Tusche läuft einmal am Weg entlang -->
+                {#if walkOrder.has(to)}<path {d} class="ink" pathLength="1" style:animation-delay="{timeline.trail + WALK_S * (walkOrder.get(to) ?? 0)}s" />{/if}
               {/each}
             </svg>
           {/if}
@@ -388,10 +425,16 @@
               {@const lb = label(s)}
               {@const jumpHere = jumpStarts.has(s.id)}
               <!-- Knoten seitlich versetzt (--dx), die Beschriftung auf der Seite mit mehr Platz -->
-              <li class="stop {st}" class:flip={shape?.sides[i] === 'left'} style:--dx={shape?.x[i] ?? 0}>
+              <li
+                class="stop {st}"
+                class:flip={shape?.sides[i] === 'left'}
+                class:popped={fresh.popped === s.id}
+                style:--dx={shape?.x[i] ?? 0}
+                style:--pop-delay={fresh.popped === s.id ? `${timeline.pop}s` : undefined}
+              >
                 <button class="node" aria-haspopup="dialog" onclick={() => (jumpHere ? askJump(u.id) : (open = s))}>
-                  <span class="spot" aria-hidden="true">
-                    {#if ring}<PartRing {total} done={partsOf(s)} size={84} stroke={5} />{/if}
+                  <span class="spot" class:ringed={ring} aria-hidden="true">
+                    {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={84} stroke={5} />{/if}
                     <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
                     <span class="dot" class:ringed={ring}
                       >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else}<Icon
@@ -399,6 +442,19 @@
                           size={30}
                         />{/if}</span
                     >
+                    {#if st === 'locked' && !(isNodeStep(s) && s.soon)}<span class="lock-badge"><Icon name="lock" size={13} stroke={2.5} /></span>{/if}
+                    {#if st === 'done' && hasStamp(s.kind)}
+                      {@const pose = stampPose(s.id)}
+                      <span
+                        class="stamp"
+                        class:fresh={fresh.stamped.has(s.id)}
+                        style:--rot="{pose.rot}deg"
+                        style:--sx="{pose.dx}px"
+                        style:--sy="{pose.dy}px"
+                        style:--stamp-delay="{timeline.stamp}s"
+                        lang="zh-Hans">好</span
+                      >
+                    {/if}
                   </span>
                   <span class="label">
                     <span class="title">{lb.title}</span>
@@ -954,6 +1010,27 @@
   .way path.walked {
     stroke: var(--trail-on);
   }
+  /* neu gegangener Abschnitt: die Tusche läuft einmal am Weg entlang (ohne Bewegung steht er gleich dunkel da) */
+  .way path.ink {
+    stroke: var(--trail-on);
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+    animation: ink 0.6s ease-in-out backwards;
+  }
+  @keyframes ink {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+  /* nächster Knoten, bei dem der Weg gerade angekommen ist: springt einmal auf */
+  .stop.popped .dot {
+    animation: node-pop 0.5s var(--pop-delay, 0s) cubic-bezier(0.3, 0.7, 0.4, 1.4) backwards;
+  }
+  @keyframes node-pop {
+    from {
+      transform: scale(0.7);
+    }
+  }
   .stop {
     position: relative;
   }
@@ -1029,19 +1106,94 @@
     color: var(--unit-ink);
     box-shadow: inset 0 -4px 0 rgb(0 0 0 / 0.16);
   }
-  .stop.current .dot {
-    box-shadow: 0 0 0 6px var(--u-soft);
+  /* der nächste Knoten atmet: ein Lichthof in der Farbe der Einheit, langsam größer und kleiner (bei „Bewegung
+     reduzieren“ steht er still) */
+  .dot {
+    position: relative;
   }
-  .stop.current .dot.ringed {
-    box-shadow: none;
-  }
-  .stop.locked .dot {
+  .stop.current .spot::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
     background: var(--u-soft);
-    border-color: var(--u-soft);
+    animation: breathe 2.8s ease-in-out infinite alternate;
+  }
+  .stop.current .dot:not(.ringed) {
+    box-shadow: 0 0 0 4px var(--bg);
+  }
+  /* mit Ring um den Knoten: der Lichthof liegt außen um den Ring */
+  .stop.current .spot.ringed::before {
+    inset: -7px;
+  }
+  @keyframes breathe {
+    from {
+      transform: scale(0.88);
+      opacity: 0.5;
+    }
+    to {
+      transform: scale(1.04);
+      opacity: 1;
+    }
+  }
+  /* gesperrt: kleines Schloss unten rechts am Knoten, im selben Grau wie der Knoten */
+  .lock-badge {
+    position: absolute;
+    right: calc((var(--spot) - var(--node)) / 2 - 4px);
+    bottom: calc((var(--spot) - var(--node)) / 2 - 4px);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-2);
+    color: var(--muted);
+    box-shadow: 0 0 0 2px var(--bg);
+  }
+  /* bestandener Test: kleiner Stempel 好 oben rechts, je Knoten etwas anders (lib/stamp.ts); bewusst klein und ohne
+     Schatten, damit er nicht vom Weg ablenkt */
+  .stamp {
+    position: absolute;
+    right: calc((var(--spot) - var(--node)) / 2 - 9px);
+    top: calc((var(--spot) - var(--node)) / 2 - 9px);
+    width: 23px;
+    height: 23px;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--seal);
+    color: var(--seal-ink);
+    font-family: var(--font-zh);
+    font-size: 15px;
+    line-height: 1;
+    opacity: 0.92;
+    box-shadow:
+      inset 0 0 0 2px rgb(255 255 255 / 0.2),
+      0 0 0 2px var(--bg);
+    transform: translate(var(--sx), var(--sy)) rotate(var(--rot));
+    pointer-events: none;
+  }
+  /* gerade geschafft: der Stempel wird einmal aufgedrückt */
+  .stamp.fresh {
+    animation: stamp-in 0.4s var(--stamp-delay, 0s) cubic-bezier(0.2, 0.8, 0.3, 1.2) backwards;
+  }
+  @keyframes stamp-in {
+    from {
+      opacity: 0;
+      transform: translate(var(--sx), var(--sy)) rotate(calc(var(--rot) - 14deg)) scale(1.9);
+    }
+  }
+  /* gesperrt: grau statt in der Farbe der Einheit, damit gesperrte Knoten hinter dem nächsten zurücktreten */
+  .stop.locked .dot {
+    background: var(--surface-2);
+    border-color: var(--surface-2);
+    color: var(--muted);
   }
   .stop.locked .dot :global(svg),
   .stop.locked .dot .glyph {
-    opacity: 0.55;
+    opacity: 0.5;
   }
   /* Zeichen-Knoten: das Zeichen 字 statt eines Symbols, etwa so groß wie die Symbole */
   .glyph {

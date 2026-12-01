@@ -7,9 +7,12 @@
   import { onMount } from 'svelte'
   import SentenceText from '../SentenceText.svelte'
   import SpeakButton from '../SpeakButton.svelte'
+  import OptionMark from './OptionMark.svelte'
   import { audio, canPlaySentence, playSentence } from '../../lib/audio.svelte'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
+  import { answerCue } from '../../lib/cues'
+  import { haptic } from '../../lib/haptics'
   import type { ExamAnswer } from '../../lib/exam'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { canBuild } from '../../lib/lesson/plan'
@@ -48,11 +51,13 @@
   function choose(id: string) {
     if (onpick) {
       chosen = id
+      haptic('tap')
       onpick({ correct: id === ex.id, given: data.sentences.get(id)!.de, choice: ex.options.indexOf(id) })
       return
     }
     if (chosen) return
     chosen = id
+    answerCue(id === ex.id)
     onresult?.(id === ex.id)
   }
 
@@ -64,7 +69,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="ex">
+<div class="ex thumb" class:sheet-room={!onpick} style:--sheet-room="110px">
   <p class="ex-label">{ex.prompt === 'audio' ? 'Was hörst du?' : canBuild(s) ? 'Was bedeutet der Satz?' : 'Was bedeutet das?'}</p>
   <div class="prompt">
     {#if ex.prompt === 'zh'}
@@ -84,12 +89,14 @@
         class:good={solved && id === ex.id}
         class:bad={solved && chosen === id && id !== ex.id}
         class:dim={solved && id !== ex.id && chosen !== id}
+        class:picked={solved && chosen === id}
         disabled={solved}
         aria-pressed={onpick ? chosen === id : undefined}
         onclick={() => choose(id)}
       >
         <kbd class="key">{i + 1}</kbd>
         <span>{data.sentences.get(id)!.de}</span>
+        <OptionMark mark={!solved ? null : id === ex.id ? 'good' : chosen === id ? 'bad' : null} />
       </button>
     {/each}
   </div>

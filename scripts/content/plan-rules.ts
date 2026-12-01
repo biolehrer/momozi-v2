@@ -1,11 +1,14 @@
-// Satzbau in jeder Runde: plant jeden Teil jeder Lektion, die gemischte Runde einer Lektion mit Teilen und jedes
-// Training so, wie die App es tut (src/lib/lesson/setup.ts), mit und ohne Aufnahmen und mit mehreren Startwerten.
+// Satzbau in jeder Runde: plant jeden Teil jeder Lektion, die gemischte Runde einer Lektion mit Teilen (auch mit dem
+// ganzen Pfad geschafft, dann mit Sätzen zu ihren Regeln aus anderen Lektionen) und jedes Training so, wie die App es tut (src/lib/lesson/setup.ts), mit und ohne Aufnahmen und mit mehreren Startwerten.
 // Jede Runde mit Sätzen, die sich bauen lassen (mindestens zwei Wörter), muss Satzbau enthalten, den ersten spätestens
 // zur Hälfte ihrer geschätzten Dauer (SECONDS in src/lib/lesson/plan.ts): Wer eine Runde nur halb schafft, soll
 // trotzdem Sätze gebaut haben (Rückmeldung des Nutzers vom 29.11.2026). Außerdem nie öfter als MAX_PRODUCE_RUN-mal
 // Bilden (bauen, Lücken) am Stück, auch nicht in der Einführung (Rückmeldung vom 29.11.2026 abends: nach einer
 // Grammatikkarte kamen bis zu fünf Sätze zum Bauen hintereinander). Sprechübungen kommen erst nach der Planung dazu
 // (src/lib/lesson/speak.ts) und zählen hier nicht.
+// Ebenso jede Runde zu einer Grammatikregel unter „Üben“ → Grammatik (planForGrammar), und zwar mit dem wenigsten, was
+// man dann gelernt haben kann: gleich nachdem der Teil mit der Regel geschafft ist; hat die Regel weitere Übungssätze
+// (grammar-practice.json), auch mit dem meisten: der ganze Pfad geschafft.
 // Der Abschlusstest einer Stufe stellt seine Aufgaben selbst zusammen (src/lib/exam.ts, planForExam): Er muss bei jedem
 // Startwert alle Aufgaben bekommen, die EXAM_SLOTS verlangt (mit Aufnahmen; ohne startet ihn die App nicht).
 // Die Daten lädt die App in src/lib/course.svelte.ts; courseIndex baut denselben Stand aus den Dateien nach.
@@ -15,18 +18,21 @@ import {
   isReviewed,
   partsOf,
   pathSteps,
+  practiceByGrammar,
   trainingLessons,
   type ExtraWordsFile,
   type GrammarFile,
   type GrammarPoint,
+  type GrammarPracticeFile,
   type LessonFile,
   type Sentence,
   type SentenceFile,
 } from '../../src/lib/content.ts'
 import { EXAM_SLOTS, type ExamSlot, type ExamTask } from '../../src/lib/exam.ts'
+import { learnedContent, ruleSources } from '../../src/lib/grammar.ts'
 import type { Exercise } from '../../src/lib/lesson/exercises.ts'
 import { canBuild, MAX_PRODUCE_RUN, secondsOf } from '../../src/lib/lesson/plan.ts'
-import { planForExam, planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
+import { planForExam, planForGrammar, planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
 import type { Problems } from './rules.ts'
 
@@ -45,8 +51,8 @@ export interface CourseFiles {
   hsk: ReadonlyMap<string, { word: Word; level: number }>
   /** content/extra-words.json */
   extra?: ExtraWordsFile
-  /** je Stufe: content/hskN/lessons.json, sentences.json, grammar.json */
-  levels: readonly { lessons?: LessonFile; sentences?: SentenceFile; grammar?: GrammarFile }[]
+  /** je Stufe: content/hskN/lessons.json, sentences.json, grammar.json, grammar-practice.json */
+  levels: readonly { lessons?: LessonFile; sentences?: SentenceFile; grammar?: GrammarFile; practice?: GrammarPracticeFile }[]
 }
 
 /** Lernpfad, wie die App ihn lädt: nur geprüfte Lektionen, Grammatik und Zusatzwörter */
@@ -73,7 +79,8 @@ export function courseIndex(files: CourseFiles): CourseIndex & { lessonFiles: Le
     for (const s of l.sentences?.sentences ?? []) sentences.set(s.id, s)
     for (const g of l.grammar?.grammar ?? []) if (isReviewed(g.reviewed)) grammar.set(g.id, g)
   }
-  return { path: buildPath(lessonFiles), words, sentences, grammar, levelWords, names, lessonFiles }
+  const practice = practiceByGrammar(files.levels.map((l) => l.practice))
+  return { path: buildPath(lessonFiles), words, sentences, grammar, practice, levelWords, names, lessonFiles }
 }
 
 /** Problem einer Runde, sonst null: kein Satzbau oder der erste zu spät */
@@ -129,6 +136,7 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
       }
     }
   }
+  const all = learnedContent(c.path, () => Infinity)
   c.path.forEach((lesson, index) => {
     // der Abschlusstest stellt seine Aufgaben selbst zusammen (unten)
     if (lesson.kind === 'test') return
@@ -137,11 +145,32 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     if (parts.length > 1) list.push('mix')
     for (const r of list)
       check(`${lesson.id} ${r === 'mix' ? 'gemischte Runde' : `Teil ${r + 1}`}`, (audio, seed) => planForLesson(c, index, [], 0, audio, seed, r))
+    // gemischte Runde einer neuen Lektion, wenn man alles hatte: mit Sätzen zu ihren Regeln aus anderen Lektionen
+    if (parts.length > 1 && lesson.kind === 'neu')
+      check(`${lesson.id} gemischte Runde (ganzer Pfad geschafft)`, (audio, seed) => planForLesson(c, index, [], 0, audio, seed, 'mix', all))
   })
   const nodes = buildNodes(c.lessonFiles, c.path)
   const steps = pathSteps(c.path, nodes)
   for (const node of nodes.filter((n) => n.kind === 'training'))
     check(node.id, (audio, seed) => planForTraining(c, trainingLessons(steps, node), audio, seed))
+  // Grammatik üben: gleich nach dem Teil mit der Regel (alles davor geschafft, von ihrer Lektion bis zu diesem Teil)
+  let rules = 0
+  for (const [id, src] of ruleSources(c.path)) {
+    if (!c.grammar.has(id)) continue
+    rules++
+    const learned = learnedContent(c.path, (l) => (l.index < src.lesson.index ? Infinity : l === src.lesson ? src.part + 1 : 0))
+    let empty = false
+    check(`Grammatik üben ${id}`, (audio, seed) => {
+      const plan = planForGrammar(c, id, learned, audio, seed)
+      empty ||= !plan.length
+      return plan
+    })
+    if (empty) problems.push(`Grammatik üben ${id}: keine Sätze zum Üben, sobald man die Regel hatte`)
+    // mit weiteren Übungssätzen (grammar-practice.json) auch mit dem meisten: der ganze Pfad geschafft
+    if (!c.practice?.get(id)?.length) continue
+    rules++
+    check(`Grammatik üben ${id} (ganzer Pfad geschafft)`, (audio, seed) => planForGrammar(c, id, all, audio, seed))
+  }
   const examLevels = [...new Set(c.path.filter((l) => l.kind === 'test').map((l) => l.level))]
   for (const level of examLevels) {
     for (let seed = 1; seed <= PLAN_SEEDS; seed++) {
@@ -153,5 +182,6 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     }
   }
   const exams = examLevels.length ? `, dazu ${examLevels.length === 1 ? 'ein Abschlusstest' : `${examLevels.length} Abschlusstests`}` : ''
-  return { summary: `${rounds} Runden mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen${exams}`, problems }
+  const grammar = rules ? ` (davon ${rules} zu Grammatikregeln unter „Üben“)` : ''
+  return { summary: `${rounds} Runden${grammar} mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen${exams}`, problems }
 }

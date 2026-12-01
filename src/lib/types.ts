@@ -2,6 +2,7 @@
 import { normalizeNumeric } from './pinyin.ts'
 import type { PinyinMode } from './pinyin-mode.ts'
 import type { TextSize } from './text-size.ts'
+import type { WordVoice } from './audio-voice.ts'
 
 /**
  * Ein Wort – gleiche Form wie in Momozi, damit sich „Zeichen üben“ (Tab „Üben“) später ohne Umbau übernehmen lässt.
@@ -52,6 +53,12 @@ export interface Settings {
   theme: Theme
   /** Aussprache automatisch abspielen */
   autoplay: boolean
+  /**
+   * Stimme der Aussprache: Frauenstimme (Hauptstimme der Audiodatenbank) oder Männerstimme, wenn die Datenbank sie
+   * anbietet (lib/audio-voice.ts). Gilt für Wörter, Lernsätze und die Silbentabelle, soweit die Datenbank sie in dieser
+   * Stimme hat; Zeilen in Gesprächen und Podcasts behalten die Stimmen ihrer Rollen.
+   */
+  voice: WordVoice
   /** Pinyin nach Ton einfärben */
   toneColors: boolean
   /**
@@ -61,6 +68,12 @@ export interface Settings {
   pinyin: PinyinMode
   /** Schriftgröße: Grundschrift in px, eine der Stufen aus lib/text-size.ts (Standard 17) */
   textSize: TextSize
+  /** kurz vibrieren bei Antworten und beim Antippen von Bausteinen (lib/haptics.ts; nur wo das Gerät es kann) */
+  haptics: boolean
+  /** kurzer Klang bei richtigen und falschen Antworten (lib/cues.ts; nur, wenn die Aussprache von selbst spielt) */
+  cueSounds: boolean
+  /** neue Wörter: die Zeichen schreiben sich auf der Karte „Neues Wort“ einmal selbst (components/lesson/IntroHanzi.svelte) */
+  strokeIntro: boolean
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
   /** Testmodus: Momos Hinweise bei jedem Anlass zeigen, nicht nur beim ersten Mal (lib/momo) */

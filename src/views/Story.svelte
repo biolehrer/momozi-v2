@@ -6,34 +6,53 @@
   // steht das?“ die Zeile im Text), Lücke in einer Zeile, Zeilen in die richtige Reihenfolge bringen, Wortpaare. Von
   // jeder Aufgabe führt „Zurück zum Text“ zum Nachschlagen und wieder zurück, ohne dass Antworten verloren gehen
   // (lib/story.ts).
-  // Die Geschichte ist Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Vorerst nur zum
-  // Lesen, ohne Aussprache (Aufnahmen je Sprecher kommen später). Pinyin über den Zeichen nach der Pinyin-Stufe wie in
+  // Die Geschichte ist Erzähltext; das Gespräch steht in Sprechblasen, die Rolle der Lernenden rechts. Beim ersten
+  // Lesen läuft das Gespräch wie ein Chat ab: Nachricht für Nachricht, „Weiter“ bringt die nächste, vor einer Nachricht
+  // des Gegenübers zeigt eine Tipp-Anzeige kurz „…“, die eigenen gleiten von rechts herein; „Alles zeigen“ springt ans
+  // Ende. Wer später zum Text zurückkehrt (Nachschlagen, Nachlesen), sieht alles auf einmal. Gespräche sind vertont,
+  // jede Zeile mit der Stimme ihres Sprechers (Audiodatenbank, Abschnitt sentences unter der Zeilen-ID): Neben jeder
+  // Sprechblase spielt ein Lautsprecher die Zeile, und beim ersten Lesen spielt jede neue Nachricht von selbst, wenn
+  // „Aussprache automatisch abspielen“ an ist und im Zahnrad nicht „Gerade nicht hören“ (gilt nur für dieses Gespräch).
+  // Ein „Alles abspielen“ gibt es bewusst nicht: Das erste Lesen spielt das Gespräch ohnehin Zeile für Zeile im eigenen
+  // Tempo vor. Geschichten bleiben ohne Vorlesen. Pinyin über den Zeichen nach der Pinyin-Stufe wie in
   // den Übungen (lib/pinyin-mode.ts, umstellbar über das Zahnrad). Beim Lesen keine Übersetzung ganzer Sätze: Antippen
   // eines Wortes deckt erst sein fehlendes Pinyin auf, dann seine Bedeutung, gesammelt unter dem Text (wordTap).
   // Bedeutungen gibt es höchstens drei je Text (WORD_HELPS, Zähler über dem Text); jede zählt als Fehler und bringt ihr
   // Wort als nicht gewusst in die Lernkartei (readingResult), ebenso die Wörter verfehlter Lücken und falsch
-  // zugeordneter Paare. Weiter geht es, wenn die Aufgabe gelöst ist; ausgewertet wird der erste Versuch. Am Ende XP wie
-  // für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung nachlesen (Antippen
-  // einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts kommen erst mit ihrer Aufnahme.
-  import { tick } from 'svelte'
+  // zugeordneter Paare. Weiter geht es, wenn die Aufgabe gelöst ist; ausgewertet wird der erste Versuch. Die Rückmeldung
+  // kommt wie in den Lektionen als Fenster von unten (FeedbackSheet), nach einer falschen Antwort mit „Zurück zum Text“.
+  // Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung
+  // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts kommen erst
+  // mit ihrer Aufnahme.
+  import { onDestroy, onMount, tick } from 'svelte'
+  import { fly } from 'svelte/transition'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
   import QuickMenu from '../components/QuickMenu.svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import SentenceText from '../components/SentenceText.svelte'
+  import SpeakButton from '../components/SpeakButton.svelte'
   import Done from '../components/lesson/Done.svelte'
+  import FeedbackSheet from '../components/FeedbackSheet.svelte'
+  import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
+  import Person from '../components/momo/Person.svelte'
+  import { audio, playSentence, preloadSentence, sentenceAudioUrl, stopAudio } from '../lib/audio.svelte'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
+  import { answerCue } from '../lib/cues'
+  import { haptic } from '../lib/haptics'
+  import { autoplayOn, hearing } from '../lib/hearing.svelte'
   import { momoWants, queueMomo } from '../lib/momo/momo.svelte'
+  import { isPerson } from '../lib/momo/people'
   import { showsPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { displayPinyin } from '../lib/pinyin'
-  import { levelSummaries } from '../lib/progress'
+  import { levelSummaries, unitJustDone, type UnitDone } from '../lib/progress'
   import { wordItem, type ItemId } from '../lib/memory'
-  import { finishNode, progress } from '../lib/progress.svelte'
+  import { doneLessons, finishNode, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom, shuffle } from '../lib/rng'
   import { back, go, route } from '../lib/router.svelte'
   import { streak } from '../lib/streak.svelte'
@@ -90,6 +109,30 @@
   )
   /** Lernkartei: Wörter verfehlter Lücken und falsch zugeordneter Paare */
   const missedItems: ItemId[] = []
+  /**
+   * Gespräch beim ersten Lesen: so viele Nachrichten sind schon da; typing: die Tipp-Anzeige vor der nächsten.
+   * Danach (Aufgaben, Nachlesen) stehen immer alle da.
+   */
+  let revealed = $state(0)
+  let typing = $state(false)
+  let typingTimer: ReturnType<typeof setTimeout> | undefined
+  // „Gerade nicht hören“ gilt nur für dieses Gespräch
+  onMount(() => {
+    hearing.paused = false
+  })
+  onDestroy(() => {
+    clearTimeout(typingTimer)
+    stopAudio()
+    hearing.paused = false
+  })
+  /** Gespräch: Zeile mit eigener Aufnahme (Stimme ihres Sprechers); Geschichten bleiben ohne Vorlesen */
+  const voiced = (line: TextLine) => chat && !!sentenceAudioUrl(line)
+  /** „Gerade nicht hören“ an oder aus (Zahnrad); an hält auch, was gerade spielt */
+  function setHearingPaused(paused: boolean) {
+    hearing.paused = paused
+    if (paused) stopAudio()
+  }
+  const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
   /** Startkarte, Text oder Aufgabe */
   let view = $state<'intro' | 'text' | 'question'>('intro')
   /** die Aufgabe, bei der man ist, auch während man im Text nachschlägt; -1: beim ersten Lesen */
@@ -106,6 +149,7 @@
   let flash = $state('')
   let flashTimer: ReturnType<typeof setTimeout> | undefined
   const helpsLeft = $derived(WORD_HELPS - helped.length)
+  let helpPulse = $state(false)
   /** nach den Fragen: den Text mit Übersetzung nachlesen */
   let reviewing = $state(false)
   /** Hilfe je Zeile beim Nachlesen: aufgedecktes Pinyin, dazu die Übersetzung */
@@ -122,6 +166,7 @@
     answered: number
     streakStarted: boolean
     level?: { level: number; xp: number; maxXp: number; done: number; lessons: number }
+    unit?: UnitDone
     next?: { label: string; go: () => void }
     note?: string
     extra?: { label: string; go: () => void }
@@ -151,6 +196,10 @@
   const helpOf = (line: TextLine): LineHelp => help[line.id] ?? 'keine'
 
   const speaker = (who: string) => text?.speakers[who]?.de ?? who
+  /** Zahnrad: im Gespräch mit „Gerade nicht hören“ (nur für dieses Gespräch) */
+  const hearingMenu = $derived(
+    chat ? { hearingPaused: hearing.paused, onhearing: setHearingPaused, hearingNote: 'Nur für dieses Gespräch.' } : {},
+  )
   /** Gespräch: wen man spielt */
   const roleNote = chat && text?.role && text.speakers[text.role] ? `Du bist ${speaker(text.role)}, deine Zeilen stehen rechts.` : ''
 
@@ -165,7 +214,13 @@
     const tap = wordTap(key, showsPinyin(pinyin, key) || peeked.includes(key), helped)
     spent = tap === 'aus'
     if (tap === 'pinyin') peeked.push(key)
-    if (tap === 'bedeutung') helped.push(key)
+    if (tap === 'bedeutung') {
+      helped.push(key)
+      // der Zähler der Worthilfen zuckt kurz, damit man sieht, dass eine verbraucht ist
+      helpPulse = false
+      await tick()
+      helpPulse = true
+    }
     if (tap !== 'bedeutung' && tap !== 'wieder') return
     flash = key
     clearTimeout(flashTimer)
@@ -185,11 +240,49 @@
     questionHead?.focus()
   }
 
-  /** zum Text, zum ersten Lesen oder Nachschlagen */
+  /** zum Text, zum ersten Lesen oder Nachschlagen; ein Gespräch beginnt beim ersten Mal mit seiner ersten Nachricht */
   async function showText() {
     view = 'text'
     await tick()
     window.scrollTo({ top: 0 })
+    if (playing && !revealed) {
+      text?.lines.slice(0, 2).forEach((l) => voiced(l) && preloadSentence(l))
+      revealNext()
+    }
+  }
+
+  /**
+   * Nächste Nachricht des Gesprächs: Vor einer des Gegenübers erst die Tipp-Anzeige, je nach Länge 0,5 bis 1 s; ein
+   * Tipp währenddessen zeigt sie gleich. Eigene Nachrichten (und alle bei „Bewegung reduzieren“) kommen sofort.
+   */
+  function revealNext() {
+    if (!text || revealed >= text.lines.length) return
+    clearTimeout(typingTimer)
+    const line = text.lines[revealed]
+    const own = !!line.who && sides.get(line.who) === 'right'
+    if (typing || own || still()) return showNext()
+    typing = true
+    typingTimer = setTimeout(showNext, Math.min(1000, 450 + 60 * line.words.length))
+  }
+
+  async function showNext() {
+    typing = false
+    if (!text || revealed >= text.lines.length) return
+    const line = text.lines[revealed]
+    revealed++
+    // die neue Nachricht spielt von selbst (wenn sie darf), die übernächste lädt schon
+    if (autoplayOn() && voiced(line)) void playSentence(line)
+    const after = text.lines[revealed]
+    if (after && voiced(after)) preloadSentence(after)
+    await tick()
+    document.getElementById(`line-${line.id}`)?.scrollIntoView({ block: 'nearest', behavior: still() ? 'auto' : 'smooth' })
+  }
+
+  /** „Alles zeigen“: das ganze Gespräch auf einmal */
+  function revealAll() {
+    clearTimeout(typingTimer)
+    typing = false
+    revealed = text?.lines.length ?? 0
   }
 
   /** „Wo steht das?“: zum Text, die Zeile mittig und markiert */
@@ -216,6 +309,7 @@
     const t = tasks[current]
     const a = answers[current]
     if (!t || t.type || a.solved || a.wrong.includes(o)) return
+    answerCue(o === t.answer)
     if (o !== t.answer) a.wrong.push(o)
     else solve()
   }
@@ -225,6 +319,7 @@
     const g = gaps[current]
     const a = answers[current]
     if (!g || a.solved || a.wrongKeys.includes(k)) return
+    answerCue(k === g.right)
     if (k === g.right) return solve()
     if (!a.wrongKeys.length) missedItems.push(wordItem(g.right))
     a.wrongKeys.push(k)
@@ -236,8 +331,10 @@
     const a = answers[current]
     if (t?.type !== 'order' || a.solved || a.shake) return
     a.picked = orderPick(a.picked, lineId)
-    if (a.picked.length < t.lines.length) return
-    if (a.picked.every((x, i) => x === t.lines[i])) return solve()
+    if (a.picked.length < t.lines.length) return haptic('tap')
+    const right = a.picked.every((x, i) => x === t.lines[i])
+    haptic(right ? 'good' : 'bad')
+    if (right) return solve()
     a.missed = true
     a.shake = true
     setTimeout(() => {
@@ -274,6 +371,7 @@
         answered: result.answered,
         streakStarted: !before,
         level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
+        unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), node.id) ?? undefined) : undefined,
         next: after ? { label: nextStepLabel(after), go: () => go(stepPath(after), { replace: true }) } : undefined,
         note: helped.length ? `${helped.length === 1 ? 'Eine Worthilfe zählt' : `${helped.length} Worthilfen zählen`} als Fehler.` : undefined,
         extra: { label: 'Text mit Übersetzung lesen', go: review },
@@ -310,6 +408,19 @@
   }
 
   const asking = $derived(view === 'question' && current >= 0 && current < tasks.length)
+  /** Gespräch läuft noch Nachricht für Nachricht ab (erstes Lesen, noch nicht alles da) */
+  const playing = $derived(chat && !!text && !reviewing && current < 0 && revealed < text.lines.length)
+  /** Zeilen, die zu sehen sind */
+  const visible = $derived(!text ? [] : chat && !reviewing && current < 0 ? text.lines.slice(0, revealed) : text.lines)
+  /** die Nachricht, für die gerade die Tipp-Anzeige steht */
+  const upcoming = $derived(typing ? text?.lines[revealed] : undefined)
+  /** die Aufgabe, bei der man ist, gerade falsch beantwortet (bis zum nächsten Versuch; Reihenfolge: nach dem Wackeln) */
+  const wrongNow = $derived.by(() => {
+    if (!asking) return false
+    const a = answers[current]
+    if (a.solved) return false
+    return !!(a.wrong.length || a.wrongKeys.length || (tasks[current].type === 'order' && a.missed && (a.shake || !a.picked.length)))
+  })
   const share = $derived(readingShare(current >= 0, solved, tasks.length))
 
   function onkeydown(e: KeyboardEvent) {
@@ -331,7 +442,8 @@
         showText()
       } else if (view === 'text' && !(e.target instanceof HTMLButtonElement)) {
         e.preventDefault()
-        toQuestions()
+        if (playing) revealNext()
+        else toQuestions()
       } else if (asking && answers[current].solved && performance.now() - solvedAt > 150) {
         e.preventDefault()
         next()
@@ -359,16 +471,16 @@
     <button class="icon-btn" aria-label="{kindName} schließen" onclick={close}><Icon name="close" /></button>
     {#if finished}
       <div class="grow"></div>
-      {#if reviewing}<QuickMenu bind:open={menuOpen} />{/if}
+      {#if reviewing}<QuickMenu bind:open={menuOpen} {...hearingMenu} />{/if}
     {:else}
       <div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(100 * share)}>
         <span style="width: {100 * share}%"></span>
       </div>
-      <QuickMenu bind:open={menuOpen} />
+      <QuickMenu bind:open={menuOpen} {...hearingMenu} />
     {/if}
   </div>
 
-  <div class="body" class:docked={!!text && (!finished || reviewing) && !error}>
+  <div class="body" class:docked={!!text && (!finished || reviewing) && !error} class:sheet={wrongNow}>
     {#if error}
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
     {:else if finished && !reviewing}
@@ -393,11 +505,13 @@
                   class:good={a.solved && o === t.answer}
                   class:bad={a.wrong.includes(o)}
                   class:dim={a.solved && o !== t.answer && !a.wrong.includes(o)}
+                  class:picked={a.solved && o === t.answer}
                   disabled={a.solved || a.wrong.includes(o)}
                   onclick={() => choose(o)}
                 >
                   {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
-                  {t.options[o]}
+                  <span>{t.options[o]}</span>
+                  <OptionMark mark={a.solved && o === t.answer ? 'good' : a.wrong.includes(o) ? 'bad' : null} />
                 </button>
               {/each}
             </div>
@@ -421,6 +535,7 @@
                     class:good={a.solved && k === g.right}
                     class:bad={a.wrongKeys.includes(k)}
                     class:dim={a.solved && k !== g.right && !a.wrongKeys.includes(k)}
+                    class:picked={a.solved && k === g.right}
                     disabled={a.solved || a.wrongKeys.includes(k)}
                     onclick={() => chooseGap(k)}
                   >
@@ -430,6 +545,7 @@
                       {#if showsPinyin(pinyin, g.right) || a.solved}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
                       <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
                     {:else}{k}{/if}
+                    <OptionMark mark={a.solved && k === g.right ? 'good' : a.wrongKeys.includes(k) ? 'bad' : null} />
                   </button>
                 {/each}
               </div>
@@ -476,11 +592,6 @@
               </div>
             {/if}
           {/if}
-          {#if a.solved}
-            <p class="q-result good" role="status"><Icon name="check" size={18} stroke={3} />Richtig!</p>
-          {:else if a.wrong.length || a.wrongKeys.length || (t.type === 'order' && a.missed && (a.shake || !a.picked.length))}
-            <p class="q-result bad" role="status">Nicht ganz. Schau im Text nach und versuch es noch einmal.</p>
-          {/if}
         </section>
       {/key}
     {:else if view === 'intro' && !reviewing}
@@ -510,7 +621,7 @@
           <!-- nur der Titel; Szene und Rolle stehen auf der Startkarte davor -->
           <h1>{text.title}</h1>
           {#if !reviewing}
-            <span class="helps" class:spent={!helpsLeft} role="status">
+            <span class="helps" class:spent={!helpsLeft} class:pulse={helpPulse} role="status" onanimationend={() => (helpPulse = false)}>
               {helpsLeft ? `Noch ${helpsLeft} ${helpsLeft === 1 ? 'Worthilfe' : 'Worthilfen'}` : 'Keine Worthilfe mehr'}
             </span>
           {/if}
@@ -523,8 +634,8 @@
         {/if}
       </header>
 
-      <ol class="lines" class:chat>
-        {#each text.lines as line, i (line.id)}
+      <ol class="lines" class:chat aria-live={chat && current < 0 && !reviewing ? 'polite' : undefined}>
+        {#each visible as line, i (line.id)}
           {@const h = helpOf(line)}
           <!-- turn: jemand anderes spricht als in der Zeile davor (etwas mehr Abstand) -->
           <li
@@ -533,8 +644,10 @@
             class:right={!!line.who && sides.get(line.who) === 'right'}
             class:turn={i > 0 && text.lines[i - 1].who !== line.who}
             class:pointed={pointed === line.id}
+            in:fly={{ x: !!line.who && sides.get(line.who) === 'right' ? 28 : 0, y: !!line.who && sides.get(line.who) === 'right' ? 0 : 8, duration: 220 }}
           >
-            {#if line.who && named.has(line.id)}<span class="who">{speaker(line.who)}</span>{/if}
+            {#if line.who && named.has(line.id)}{@render who(line.who)}{/if}
+            <div class="msg">
             <div class="bubble">
               {#if reviewing}
                 <button
@@ -565,8 +678,28 @@
                 </div>
               {/if}
             </div>
+            {#if voiced(line)}
+              <SpeakButton
+                size="sm"
+                label="Zeile anhören"
+                active={audio.playing === `s:${line.id}`}
+                disabled={!audio.ready}
+                onclick={() => playSentence(line)}
+              />
+            {/if}
+            </div>
           </li>
         {/each}
+        {#if upcoming}
+          <!-- Tipp-Anzeige: das Gegenüber schreibt gleich -->
+          {@const right = !!upcoming.who && sides.get(upcoming.who) === 'right'}
+          <li class="line typing-line" class:right class:turn={revealed > 0 && text.lines[revealed - 1].who !== upcoming.who}>
+            {#if upcoming.who && named.has(upcoming.id)}{@render who(upcoming.who)}{/if}
+            <div class="bubble dots" role="img" aria-label="{upcoming.who ? speaker(upcoming.who) : ''} schreibt …">
+              <span></span><span></span><span></span>
+            </div>
+          </li>
+        {/if}
       </ol>
       {#if !reviewing && (helped.length || spent)}
         <!-- aufgedeckte Bedeutungen gesammelt unter dem Text, damit die Zeilen beieinander bleiben -->
@@ -587,22 +720,32 @@
   </div>
 </div>
 
-<!-- Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
-{#if text && node && (!finished || reviewing) && !error}
+<!-- Rückmeldung zur Aufgabe als Fenster von unten wie in den Lektionen (components/FeedbackSheet.svelte): gelöst mit
+     „Weiter“, nach einer falschen Antwort mit dem Weg zurück zum Text (man versucht es danach noch einmal) -->
+{#if asking && answers[current].solved}
+  <FeedbackSheet tone="good" title="Richtig!" label={current + 1 < tasks.length ? 'Weiter' : 'Fertig'} busy={saving} onnext={next} />
+{:else if asking && wrongNow}
+  <FeedbackSheet tone="bad" title="Nicht ganz.">
+    <p class="fb-text">Schau im Text nach und versuch es noch einmal.</p>
+    {#snippet actions()}
+      <button class="btn block to-text" onclick={showText}><Icon name={chat ? 'chat' : 'book'} size={20} />Zurück zum Text</button>
+    {/snippet}
+  </FeedbackSheet>
+<!-- sonst: Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
+{:else if text && node && (!finished || reviewing) && !error}
   <div class="dock bottom">
     <div class="dock-inner">
       {#if reviewing}
         <button class="btn primary" onclick={backToResult}>Zurück zum Ergebnis <kbd class="key">↵</kbd></button>
       {:else if view === 'intro'}
         <button class="btn primary" onclick={showText}>Lesen <kbd class="key">↵</kbd></button>
+      {:else if view === 'text' && playing}
+        <button class="btn" onclick={revealAll}>Alles zeigen</button>
+        <button class="btn primary" onclick={revealNext}>Weiter <kbd class="key">↵</kbd></button>
       {:else if !asking}
         <button class="btn primary" disabled={saving} onclick={toQuestions}>
           {!tasks.length ? 'Fertig' : current < 0 ? `Weiter zu den ${tasksName}` : `Zurück zu ${taskName} ${current + 1}`}
           <kbd class="key">↵</kbd>
-        </button>
-      {:else if answers[current].solved}
-        <button class="btn good" disabled={saving} onclick={next}>
-          {current + 1 < tasks.length ? 'Weiter' : 'Fertig'} <kbd class="key">↵</kbd>
         </button>
       {:else}
         <button class="btn to-text" onclick={showText}><Icon name={chat ? 'chat' : 'book'} size={20} />Zurück zum Text</button>
@@ -621,6 +764,12 @@
   </Popup>
 {/if}
 </div>
+
+<!-- Name über der ersten Sprechblase einer Person; die vier festen Figuren (lib/momo/people.ts) mit kleinem Kopf daneben,
+     zur Mitte hin. Wie der Name nur einmal je Person, damit die Figuren nicht in den Vordergrund rücken. -->
+{#snippet who(key: string)}
+  <span class="who">{#if chat && isPerson(key)}<Person who={key} size={32} />{/if}{speaker(key)}</span>
+{/snippet}
 
 <style>
   .story {
@@ -660,9 +809,20 @@
     margin: 0 auto;
     padding: 8px 20px calc(48px + var(--safe-bottom));
   }
+  /* Abschluss (components/lesson/Done.svelte): unten Platz für seine Knöpfe, aber nicht mehr, damit er ohne Scrollen passt */
+  .body:has(> :global(.done-screen)) {
+    padding-bottom: calc(84px + var(--safe-bottom));
+  }
   /* Platz für den Knopf unten, damit er nichts verdeckt */
   .body.docked {
     padding-bottom: calc(112px + var(--safe-bottom));
+  }
+  /* Rückmeldung nach einer falschen Antwort: höher als der Knopf, die Antworten bleiben darüber erreichbar */
+  .body.sheet {
+    padding-bottom: calc(190px + var(--safe-bottom));
+  }
+  .fb-text {
+    margin: 0;
   }
   .empty {
     padding-top: 20vh;
@@ -866,6 +1026,14 @@
     color: var(--muted);
     background: var(--surface-2);
   }
+  .helps.pulse {
+    animation: help-pulse 0.4s ease-out;
+  }
+  @keyframes help-pulse {
+    40% {
+      transform: scale(1.12);
+    }
+  }
   .de {
     padding: 2px 10px 8px;
     display: flex;
@@ -888,9 +1056,33 @@
   }
   .chat .who {
     padding: 0 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  /* mit Kopf: der Kopf steht über dem Rand der Sprechblase */
+  .chat .who:has(:global(.person-head)) {
+    padding: 0 4px;
+    margin-top: 2px;
+  }
+  .chat .right .who {
+    flex-direction: row-reverse;
+  }
+  /* Sprechblase mit Lautsprecher daneben, auf der Seite zur Mitte hin */
+  .chat .msg {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    width: 100%;
+  }
+  .chat .right .msg {
+    flex-direction: row-reverse;
+  }
+  .chat .msg :global(.speak) {
+    margin-bottom: 2px;
   }
   .chat .bubble {
-    max-width: min(85%, 520px);
+    max-width: min(80%, 520px);
     border-radius: 18px 18px 18px 6px;
     background: var(--surface-2);
   }
@@ -915,6 +1107,36 @@
   }
   .chat .line-text {
     padding: 8px 14px;
+  }
+  /* neue Nachricht nicht hinter dem Knopf unten */
+  .chat .line {
+    scroll-margin-bottom: calc(130px + var(--safe-bottom));
+  }
+  /* Tipp-Anzeige: drei Punkte, die nacheinander aufleuchten */
+  .chat .dots {
+    display: inline-flex;
+    gap: 5px;
+    padding: 14px 16px;
+  }
+  .dots span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--muted);
+    opacity: 0.35;
+    animation: dot 1s infinite ease-in-out;
+  }
+  .dots span:nth-child(2) {
+    animation-delay: 0.15s;
+  }
+  .dots span:nth-child(3) {
+    animation-delay: 0.3s;
+  }
+  @keyframes dot {
+    30% {
+      opacity: 1;
+      transform: translateY(-2px);
+    }
   }
   /* Frage: ein Bildschirm je Frage */
   .question {
@@ -1026,19 +1248,6 @@
   /* Wortpaare: die Überschrift steht schon über der Aufgabe */
   .pairs-task :global(.ex-label) {
     display: none;
-  }
-  .q-result {
-    margin: 0;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    font-weight: 650;
-  }
-  .q-result.good {
-    color: var(--good);
-  }
-  .q-result.bad {
-    color: var(--bad);
   }
   .to-text {
     display: inline-flex;

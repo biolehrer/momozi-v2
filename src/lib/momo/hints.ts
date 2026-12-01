@@ -1,7 +1,9 @@
 // Momos Hinweise: wann welcher dran ist (Texte: content/momo.json, Prüfung: scripts/content/momo-rules.ts, Anzeige:
 // components/momo/MomoLayer.svelte, Zustand: lib/momo/momo.svelte.ts). Momo kommt nur, wenn etwas zum ersten Mal
 // drankommt, und zeigt jeden Hinweis einmal:
-//   grammatik     erste Grammatikkarte (keine Kultur-Karte): Momo stellt sich vor und winkt
+//   hallo         allererstes Öffnen, oben im Lernpfad (greetDue): Momo stellt sich kurz vor und winkt, die Wahl der
+//                 HSK-Stufe oben bleibt scharf (für alle, die schon etwas können). Keine Einführungstour.
+//   grammatik     erste Grammatikkarte (keine Kultur-Karte)
 //   lena          Lena wird zum ersten Mal vorgestellt (Wort `word` des Hinweises); ihre Karte bleibt scharf
 //   lesen         erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf
 //   pruefung      Startseite des ersten Abschlusstests (zwei Seiten)
@@ -17,11 +19,14 @@
 //                 Tab „Üben“ scharf
 // Bei den Hinweisen unter „Zeichen üben“ (zeichen, zeichenueben, woerterbuch) bleibt nichts scharf, der ganze
 // Hintergrund ist unscharf.
-// pinyin und sprechen kommen immer wieder vor; sie warten, bis Momo sich vorgestellt hat, und lassen den einmaligen
-// Momenten (erste Grammatikkarte, Lena) den Vortritt. Höchstens ein Hinweis auf einmal, in einer Lektionsrunde höchstens
-// einer (Lesson.svelte); er kommt, wenn eine Übung erscheint, nie mitten in einer Antwort.
+// Jeder Hinweis kommt bei seinem ersten Anlass, in einer Lektionsrunde also auch mehrere (Lesson.svelte), aber nie zwei
+// auf einmal und nie mitten in eine Antwort: Er kommt, wenn eine Übung erscheint. Früher kam in einer Runde höchstens
+// einer, und Sprechen und Pinyin ließen der ersten Grammatikkarte und Lena den Vortritt; so rutschte die Erklärung der
+// Sprechübung bis in Teil 3 von Lektion 1, nach vier Sprechübungen ohne Erklärung (Rückmeldung des Nutzers vom
+// 1.12.2026: Sie soll bei der allerersten kommen).
 // Ausschalten lässt Momo sich nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. Zum Testen kommt er mit
-// `always` (Optionen: „Momo jedes Mal zeigen“) bei jedem Anlass, weiter höchstens einmal je Runde.
+// `always` (Optionen: „Momo jedes Mal zeigen“) bei jedem Anlass, in einer Lektionsrunde jeder Hinweis einmal (wie beim
+// ersten Mal).
 // Platzhalter halten Zahlen in den Texten aktuell: {lektion:<Grammatik-ID>} (Nummer der Lektion mit diesem
 // Grammatikpunkt), {sprechpause} (Minuten Pause nach „Gerade nicht“), {bestehen} (Prozent zum Bestehen des
 // Abschlusstests), {stufe} (HSK-Stufe des Abschlusstests, nennt die Seite).
@@ -31,6 +36,7 @@ import type { Exercise } from '../lesson/exercises.ts'
 import type { MomoPose } from './figure.ts'
 
 export const MOMO_HINTS = [
+  'hallo',
   'grammatik',
   'lena',
   'lesen',
@@ -45,14 +51,13 @@ export const MOMO_HINTS = [
 
 export type MomoHintId = (typeof MOMO_HINTS)[number]
 
-/** der Hinweis, mit dem Momo sich vorstellt */
-export const INTRO_HINT: MomoHintId = 'grammatik'
-
 /**
- * Hinweise, deren Anlass immer wieder kommt (Sprechübung, fehlendes Pinyin): Sie warten, bis Momo sich vorgestellt hat,
- * und lassen einem einmaligen Moment in derselben Runde den Vortritt (roundHints).
+ * Stellt Momo sich jetzt vor? Nur, solange er noch gar keinen Hinweis gezeigt hat (auch nach „zurücksetzen“); wer ihn
+ * kennt, seit er sich noch bei der ersten Grammatikkarte vorstellte, bekommt hallo nicht mehr
  */
-export const RECURRING: ReadonlySet<MomoHintId> = new Set<MomoHintId>(['pinyin', 'sprechen'])
+export function greetDue(seen: ReadonlySet<string>): boolean {
+  return seen.size === 0
+}
 
 /** Hinweise, die man selbst aufruft (Karte „Neu im Chinesischen?“): Sie kommen bei jedem Tipp, nicht nur einmal */
 export const ON_DEMAND: ReadonlySet<MomoHintId> = new Set<MomoHintId>(['einstieg'])
@@ -89,11 +94,11 @@ export interface MomoFile {
 }
 
 /**
- * Darf der Hinweis jetzt kommen? Noch nicht gezeigt, und Momo hat sich vorgestellt, wo das nötig ist; zum Testen
- * (`always`) bei jedem Anlass. Selbst aufgerufene Hinweise (ON_DEMAND) kommen immer.
+ * Darf der Hinweis jetzt kommen? Wenn er noch nicht gezeigt wurde; zum Testen (`always`) bei jedem Anlass. Selbst
+ * aufgerufene Hinweise (ON_DEMAND) kommen immer.
  */
 export function hintDue(id: MomoHintId, seen: ReadonlySet<string>, always = false): boolean {
-  return always || ON_DEMAND.has(id) || (!seen.has(id) && (!RECURRING.has(id) || seen.has(INTRO_HINT)))
+  return always || ON_DEMAND.has(id) || !seen.has(id)
 }
 
 /**
@@ -149,19 +154,13 @@ export interface ExerciseContext {
   sentenceWords: (id: string) => readonly string[] | undefined
 }
 
-/** einmaliger Moment einer Übung: die Grammatikkarte (keine Kultur-Karte), Lenas Vorstellung */
-function momentHint(ex: Exercise, ctx: ExerciseContext): MomoHintId | undefined {
-  if (ex.kind === 'grammar') return ctx.culture(ex.id) ? undefined : 'grammatik'
-  if (ex.kind === 'word-intro' && ctx.lenaWord && ex.key === ctx.lenaWord) return 'lena'
-  return undefined
-}
-
-/** Hinweise, die zu einer Übung passen, wichtigster zuerst (ob einer schon kam, entscheidet momo.svelte.ts) */
+/**
+ * Hinweise, die zu einer Übung passen, wichtigster zuerst: die Grammatikkarte (keine Kultur-Karte), Lenas Vorstellung,
+ * die Sprechübung, fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste fällige.
+ */
 export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId[] {
-  if (ex.kind === 'grammar' || ex.kind === 'word-intro') {
-    const id = momentHint(ex, ctx)
-    return id ? [id] : []
-  }
+  if (ex.kind === 'grammar') return ctx.culture(ex.id) ? [] : ['grammatik']
+  if (ex.kind === 'word-intro') return ctx.lenaWord && ex.key === ctx.lenaWord ? ['lena'] : []
   const out: MomoHintId[] = []
   if (ex.kind === 'speak') out.push('sprechen')
   if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push('pinyin')
@@ -169,21 +168,10 @@ export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId
 }
 
 /**
- * Hinweise für die Übung, die gerade erscheint, wenn in der Runde höchstens einer kommen soll: Steht in der Runde
- * (`later`: die Übungen danach) noch ein einmaliger Moment mit fälligem Hinweis an, warten die wiederkehrenden
- * Hinweise auf eine spätere Runde, damit etwa die erste Sprechübung Lenas Vorstellung nicht verdrängt.
+ * Hinweise für die Übung, die in einer Lektionsrunde gerade erscheint: die passenden, die in dieser Runde noch nicht
+ * kamen (`shown`). Ob sie überhaupt noch fällig sind, entscheidet hintDue; zum Testen (`always`) kommt so jeder Hinweis
+ * einmal je Runde, bei seinem ersten Anlass darin.
  */
-export function roundHints(
-  ex: Exercise,
-  later: readonly Exercise[],
-  ctx: ExerciseContext,
-  due: (id: MomoHintId) => boolean,
-): MomoHintId[] {
-  const ids = hintsForExercise(ex, ctx)
-  if (!ids.some((id) => RECURRING.has(id))) return ids
-  const moment = later.some((next) => {
-    const id = momentHint(next, ctx)
-    return id !== undefined && due(id)
-  })
-  return moment ? ids.filter((id) => !RECURRING.has(id)) : ids
+export function lessonHints(ex: Exercise, ctx: ExerciseContext, shown: ReadonlySet<MomoHintId>): MomoHintId[] {
+  return hintsForExercise(ex, ctx).filter((id) => !shown.has(id))
 }

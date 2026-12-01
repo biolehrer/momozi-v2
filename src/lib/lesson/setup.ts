@@ -1,8 +1,10 @@
 // Eine Übungsrunde zusammenstellen: Lektion aus dem Pfad oder freie Wiederholung aus der Lernkartei.
 // Hier entscheidet sich, welche Wörter und Sätze als Ablenker taugen (nur bis dahin Gelerntes zuerst) und was aus
-// der Lernkartei mit in die Lektion kommt. Runden der Lektionsseite tragen zu jeder Hörübung ihre stille Fassung für
+// der Lernkartei mit in die Lektion kommt. Für Abwechslung kommen Sätze zu Grammatikregeln aus anderen Lektionen
+// dazu (grammarSentences), nur solche, die man schon hatte. Runden der Lektionsseite tragen zu jeder Hörübung ihre stille Fassung für
 // „Gerade nicht hören“ (withSilent in plan.ts), der Abschlusstest nicht. Reine Rechenlogik ohne Svelte-Zustand.
 import {
+  insertKind,
   introducedSentencesOf,
   knownBefore,
   newWordsOf,
@@ -16,6 +18,7 @@ import {
   type Sentence,
 } from '../content.ts'
 import { balancedPick, EXAM_SLOTS, examQuestions, pickReading, SLOT_ORDER, type ExamSlot, type ExamTask } from '../exam.ts'
+import { ruleSentences, ruleSources, type Learned } from '../grammar.ts'
 import { pickForReview, type ItemId, type MemoryItem } from '../memory.ts'
 import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
@@ -27,6 +30,7 @@ import {
   LESSON_SECONDS,
   PART_SECONDS,
   planExam,
+  planGrammar,
   planLesson,
   planPlacement,
   planPractice,
@@ -46,6 +50,8 @@ export interface CourseIndex {
   levelWords: ReadonlyMap<number, readonly string[]>
   /** Personennamen (Zusatzwörter mit `k: "name"`): werden vorgestellt, aber nie als Wort abgefragt, nur in Sätzen */
   names?: ReadonlySet<string>
+  /** weitere Übungssätze je Grammatikregel (content/hskN/grammar-practice.json, nur mit Prüfvermerk) */
+  practice?: ReadonlyMap<string, readonly string[]>
 }
 
 /** Welche Aufnahmen es gibt (lib/audio.svelte.ts) */
@@ -63,6 +69,10 @@ export const REVIEW_SIZE = 16
 const PRACTICE_LESSON_SIZE = 24
 /** gemischte Runde einer geschafften Lektion mit Teilen: so viele Sätze daraus */
 const MIX_SENTENCES = 8
+/** in einen Teil einer neuen Lektion: höchstens so viele Sätze zu Grammatikregeln früherer Lektionen */
+const LESSON_GRAMMAR_SENTENCES = 2
+/** in die gemischte Runde: höchstens so viele ihrer Sätze ersetzt durch Sätze zu ihren Regeln aus anderen Lektionen */
+const MIX_GRAMMAR_SENTENCES = 2
 
 /**
  * Was eine Runde zu einer Lektion übt: einen Teil (Index ab 0) oder, wenn die Lektion mit allen Teilen geschafft ist,
@@ -126,6 +136,34 @@ function context(
   }
 }
 
+/**
+ * Sätze zu Grammatikregeln aus `rules` (ihre Beispiele und weiteren Übungssätze, siehe ruleSentences), die man schon
+ * hatte (`learned`), außer `exclude`: je Regel höchstens ein zufälliger Satz, die Regeln in zufälliger Folge, höchstens
+ * `max` Sätze. Kultur-Einschübe zählen nicht als Regel.
+ */
+export function grammarSentences(
+  c: CourseIndex,
+  rules: readonly string[],
+  learned: Learned,
+  exclude: ReadonlySet<string>,
+  max: number,
+  rng: Rng,
+): string[] {
+  const out: string[] = []
+  const buildable = (x: string) => {
+    const s = c.sentences.get(x)
+    return !!s && canBuild(s)
+  }
+  for (const id of shuffle([...new Set(rules)], rng)) {
+    if (out.length >= max) break
+    const point = c.grammar.get(id)
+    if (!point || insertKind(point.title).label === 'Kultur') continue
+    const options = ruleSentences(point, learned, buildable, c.practice?.get(id)).filter((x) => !exclude.has(x) && !out.includes(x))
+    if (options.length) out.push(options[Math.floor(rng() * options.length)])
+  }
+  return out
+}
+
 /** Wörter der Sätze in Satzfolge, ohne doppelte */
 function wordsOfSentences(c: CourseIndex, ids: readonly string[]): string[] {
   return [...new Set(ids.flatMap((id) => c.sentences.get(id)?.words ?? []))]
@@ -133,7 +171,9 @@ function wordsOfSentences(c: CourseIndex, ids: readonly string[]): string[] {
 
 /**
  * Übungen für die Lektion an Stelle `index` des Pfads: einen Teil (`round`, ab 0) oder die gemischte Runde einer
- * geschafften Lektion. Bekannt sind die Wörter und Sätze bis einschließlich dieses Teils.
+ * geschafften Lektion. Bekannt sind die Wörter und Sätze bis einschließlich dieses Teils. Ein Teil einer neuen Lektion
+ * bringt dazu Sätze zu Regeln früherer Lektionen, die gemischte Runde Sätze zu ihren eigenen Regeln aus anderen
+ * Lektionen, die man schon hatte (`learned`, learnedContent in lib/grammar.ts; ohne: keine).
  */
 export function planForLesson(
   c: CourseIndex,
@@ -143,6 +183,7 @@ export function planForLesson(
   audio: AudioCheck,
   seed: number,
   round: LessonRound = 0,
+  learned?: Learned,
 ): Exercise[] {
   const lesson = c.path[index]
   const rng = makeRng(seed)
@@ -173,9 +214,14 @@ export function planForLesson(
   }
 
   if (mix) {
-    // gemischte Runde: eine Auswahl der Sätze der Lektion (jedes Mal eine andere) mit ihren Wörtern
+    // gemischte Runde: eine Auswahl der Sätze der Lektion (jedes Mal eine andere) mit ihren Wörtern; bei einer neuen
+    // Lektion ersetzen Sätze zu ihren Regeln aus anderen Lektionen, die man schon hatte, einige davon
     const pool = lesson.kind === 'neu' ? introducedSentencesOf(lesson) : lesson.review
-    const chosen = shuffle(pool, rng).slice(0, MIX_SENTENCES)
+    let chosen = shuffle(pool, rng).slice(0, MIX_SENTENCES)
+    if (lesson.kind === 'neu' && learned) {
+      const other = grammarSentences(c, lesson.grammar, learned, new Set(pool), MIX_GRAMMAR_SENTENCES, rng)
+      if (other.length) chosen = shuffle([...chosen.slice(0, MIX_SENTENCES - other.length), ...other], rng)
+    }
     const words = lesson.kind === 'neu' ? [...shuffle(newWordsOf(lesson), rng), ...wordsOfSentences(c, chosen)] : [...shuffle(wordsOfSentences(c, chosen), rng), ...shuffle(scopeWords(), rng)]
     return withSilent(planReview({ sentences: chosen, words }, ctx), ctx)
   }
@@ -199,6 +245,16 @@ export function planForLesson(
   const due = pickForReview(items, LESSON_REVIEW_WORDS + LESSON_REVIEW_SENTENCES + 6, now, false)
   const review = splitItems(due, (id) => (isWord(id) ? before.has(id.slice(2)) : earlierSet.has(id.slice(2))))
   const previous = parts.slice(0, at)
+  // Abwechslung: Sätze zu Regeln früherer Lektionen, aus Lektionen vor dieser (bringen nur Bekanntes mit)
+  const sources = ruleSources(c.path)
+  const grammar = grammarSentences(
+    c,
+    [...sources].filter(([, src]) => src.lesson.index < index).map(([id]) => id),
+    { words: before, sentences: earlierSet },
+    new Set([...introducedSentencesOf(part), ...part.review]),
+    LESSON_GRAMMAR_SENTENCES,
+    rng,
+  )
   const plan = planLesson(
     part,
     ctx,
@@ -208,6 +264,7 @@ export function planForLesson(
       keepAll: multi,
       // aus früheren Teilen der Lektion: der letzte Teil zuerst
       earlier: { sentences: [...previous].reverse().flatMap((p) => shuffle(introducedSentencesOf(p), rng)), words: shuffle(previous.flatMap(newWordsOf), rng) },
+      grammar,
     },
   )
   return withSilent(plan, ctx)
@@ -243,6 +300,43 @@ export function planForReview(c: CourseIndex, reached: number, items: readonly M
   const level = c.path[Math.min(reached, c.path.length - 1)]?.level ?? 1
   const ctx = context(c, known, set.words, sentences.reverse(), level, audio, rng)
   return withSilent(planPractice(set, ctx, undefined, REVIEW_SIZE), ctx)
+}
+
+/**
+ * Eine Grammatikregel gezielt üben (Üben → Grammatik, lib/grammar.ts): ihre Sätze (Beispiele und weitere Übungssätze aus
+ * `c.practice`), die man im Lernpfad schon hatte (`learned`), jedes Mal eine andere Auswahl in anderer Reihenfolge, dazu
+ * Lücken aus den drills der Lektionen, die in diesen Sätzen liegen. Bekannt (Bausteine, Ablenker) ist alles vor der
+ * Lektion der Regel und alles Gelernte; Ablenker zuerst aus der Lektion der Regel. Beim Verstehen stehen zuerst die
+ * anderen Sätze der Regel zur Wahl: Sie sehen ähnlich aus, man muss also genau lesen. Keine Regel oder nichts gelernt:
+ * keine Übungen.
+ */
+export function planForGrammar(c: CourseIndex, id: string, learned: Learned, audio: AudioCheck, seed: number): Exercise[] {
+  const point = c.grammar.get(id)
+  const src = ruleSources(c.path).get(id)
+  if (!point || !src) return []
+  const rng = makeRng(seed)
+  const own = shuffle(
+    ruleSentences(
+      point,
+      learned,
+      (x) => {
+        const s = c.sentences.get(x)
+        return !!s && canBuild(s)
+      },
+      c.practice?.get(id),
+    ),
+    rng,
+  )
+  if (!own.length) return []
+  const known = new Set([...knownBefore(c.path, src.lesson.index), ...learned.words])
+  const recent = c.path
+    .flatMap(introducedSentencesOf)
+    .filter((x) => learned.sentences.has(x))
+    .reverse()
+  const pool = [...new Set([...own, ...recent, ...[...sentencesBefore(c.path, src.lesson.index)].reverse()])]
+  const ctx = context(c, known, newWordsOf(src.lesson), pool, src.lesson.level, audio, rng)
+  const drills = c.path.flatMap((l) => l.drills ?? [])
+  return withSilent(planGrammar({ sentences: own, drills }, ctx), ctx)
 }
 
 /** Einstufungstest: die Übungen und aus welcher übersprungenen Einheit jedes abgefragte Wort und jeder Satz stammt */

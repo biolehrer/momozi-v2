@@ -17,6 +17,8 @@ import {
   splitWord,
   translationOptions,
   wordOptions,
+  meaningClass,
+  soundAffinity,
 } from './distractors'
 import { isIntro, isListening, itemsOf, shownExercise, type Exercise } from './exercises'
 import {
@@ -129,6 +131,47 @@ describe('Ablenker', () => {
       expect(new Set(opts).size).toBe(4)
     }
   })
+  it('Art der Bedeutung grob am Deutschen', () => {
+    expect(meaningClass('hallo!; guten Tag!')).toBe('ausruf')
+    expect(meaningClass('wie viel?; wie viele?')).toBe('frage')
+    expect(meaningClass('Zimmer; Raum')).toBe('nomen')
+    expect(meaningClass('Lehrer(in)')).toBe('nomen')
+    expect(meaningClass('lernen; studieren')).toBe('verb')
+    expect(meaningClass('(sich) ausruhen')).toBe('verb')
+    expect(meaningClass('gut; schön')).toBe('rest')
+    expect(meaningClass('ich, mir, mich')).toBe('rest')
+    expect(meaningClass('jüngerer Bruder')).toBe('nomen')
+    expect(meaningClass('Auto fahren')).toBe('verb')
+    expect(meaningClass('acht')).toBe('zahl')
+    expect(meaningClass('Zählwort für Bücher, Hefte')).toBe('funktion')
+    expect(meaningClass('Fragepartikel')).toBe('funktion')
+  })
+  it('Klang: gleiche Silben mit anderem Ton, gleicher Anlaut oder Auslaut', () => {
+    expect(soundAffinity({ n: 'mai3' }, { n: 'mai4' })).toBe(2)
+    expect(soundAffinity({ n: 'hao3' }, { n: 'gao3' })).toBe(1)
+    expect(soundAffinity({ n: 'shi4' }, { n: 'shu1' })).toBe(1)
+    expect(soundAffinity({ n: 'hao3' }, { n: 'bu4' })).toBe(0)
+    expect(soundAffinity({ n: 'ni3 hao3' }, { n: 'hao3' })).toBe(0)
+  })
+  it('Wortabfrage nach Bedeutung: Ablenker gleicher Art zuerst', () => {
+    const pool = [...WORDS.keys()]
+    for (let seed = 1; seed < 20; seed++) {
+      const opts = wordOptions('猫|mao1', pool, (k) => WORDS.get(k), 3, makeRng(seed))
+      // die übrigen Nomen: 狗 Hund, 老师 Lehrer(in), 学生/大学生 (gleiche Bedeutung untereinander, nur eins)
+      for (const k of opts) expect(meaningClass(WORDS.get(k)!.m)).toBe('nomen')
+    }
+  })
+  it('Wortabfrage nach dem Gehörten: kein gleich klingendes Wort, ähnlich klingende zuerst', () => {
+    const pool = [...WORDS.keys()]
+    for (let seed = 1; seed < 20; seed++) {
+      const opts = wordOptions('他|ta1', pool, (k) => WORDS.get(k), 4, makeRng(seed), 'audio-zh')
+      expect(opts).toContain('他|ta1')
+      expect(opts).not.toContain('她|ta1')
+    }
+    const near = wordOptions('好|hao3', pool, (k) => WORDS.get(k), 2, makeRng(1), 'audio-zh')
+    // 好 hǎo: mit einer Silbe und gleichem Auslaut oder Anlaut klingt am ähnlichsten (猫 māo)
+    expect(near).toContain('猫|mao1')
+  })
   it('Satzbausteine: alle Wörter des Satzes, Ablenker passen nicht hinein', () => {
     for (let seed = 1; seed < 30; seed++) {
       const s = SENTENCES.get('s3')!
@@ -152,6 +195,18 @@ describe('Ablenker', () => {
     expect(opts).toHaveLength(3)
     expect(opts).toContain('s2')
     expect(new Set(opts.map((id) => SENTENCES.get(id)!.de)).size).toBe(3)
+  })
+  it('Übersetzungen: keine, die sich nur in der Klammer unterscheiden', () => {
+    const more = new Map<string, Sentence>([
+      ['a', { id: 'a', zh: '您好！', words: ['您好|nin2 hao3'], spoken: 'nin2 hao3 !', de: 'Guten Tag! (höflich)' }],
+      ['b', { id: 'b', zh: '老师好！', words: ['老师|lao3 shi1', '好|hao3'], spoken: 'lao3 shi1 hao3 !', de: 'Guten Tag! (zur Lehrkraft)' }],
+      ['c', { id: 'c', zh: '我是老师。', words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], spoken: 'wo3/shi4/lao3 shi1 .', de: 'Ich bin Lehrer.' }],
+    ])
+    for (let seed = 1; seed < 20; seed++) {
+      const opts = translationOptions(more.get('a')!, [...more.keys()], (id) => more.get(id), 3, makeRng(seed))
+      expect(opts).toContain('a')
+      expect(opts).not.toContain('b')
+    }
   })
 })
 

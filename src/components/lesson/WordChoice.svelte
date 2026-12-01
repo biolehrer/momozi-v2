@@ -1,6 +1,7 @@
 <script lang="ts">
   // Wort abfragen: Bedeutung zum Zeichen (zh-de), Zeichen zur Bedeutung (de-zh) oder Zeichen zum Gehörten (audio-zh).
-  // Antippen prüft sofort. Tasten 1–4 wählen.
+  // Antippen prüft sofort. Tasten 1–4 wählen. Bei „Was bedeutet das?“ stehen die Antworten nur mit ihrer ersten
+  // Bedeutung (shortMeaning, wie bei Paare finden), nicht mit dem ganzen Wörterbucheintrag.
   // Pinyin richtet sich nach dem gefragten Wort (Pinyin-Stufe, lib/pinyin-mode.ts), auch bei den Antworten: Hätten nur
   // manche Antworten Pinyin, verriete das, welche neu sind. Nach der Antwort steht es überall. Steht über dem gefragten
   // Zeichen keins, zeigt Antippen es kurz.
@@ -10,10 +11,14 @@
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
+  import OptionMark from './OptionMark.svelte'
   import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
+  import { answerCue } from '../../lib/cues'
+  import { haptic } from '../../lib/haptics'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import type { ExamAnswer } from '../../lib/exam'
+  import { shortMeaning } from '../../lib/lesson/distractors'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { Peek } from '../../lib/peek.svelte'
   import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
@@ -56,11 +61,13 @@
   function choose(k: string) {
     if (onpick) {
       chosen = k
+      haptic('tap')
       onpick({ correct: k === ex.key, given: data.words.get(k)!.s, choice: ex.options.indexOf(k) })
       return
     }
     if (chosen) return
     chosen = k
+    answerCue(k === ex.key)
     onresult?.(k === ex.key)
   }
 
@@ -72,7 +79,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="ex">
+<div class="ex thumb" class:sheet-room={!onpick}>
   <p class="ex-label">{ex.mode === 'zh-de' ? 'Was bedeutet das?' : ex.mode === 'de-zh' ? 'Welches Wort passt?' : 'Was hörst du?'}</p>
   <div class="prompt">
     {#if ex.mode === 'zh-de'}
@@ -102,6 +109,7 @@
         class:good={solved && k === ex.key}
         class:bad={solved && chosen === k && k !== ex.key}
         class:dim={solved && k !== ex.key && chosen !== k}
+        class:picked={solved && chosen === k}
         disabled={solved}
         aria-pressed={onpick ? chosen === k : undefined}
         onclick={() => choose(k)}
@@ -111,8 +119,9 @@
           {#if own || solved}<span class="opt-py"><Pinyin n={o.n} /></span>{/if}
           <span class="opt-hz" lang="zh-Hans"><Hanzi s={o.s} n={o.n} /></span>
         {:else}
-          <span>{o.m}</span>
+          <span>{shortMeaning(o.m)}</span>
         {/if}
+        <OptionMark mark={!solved ? null : k === ex.key ? 'good' : chosen === k ? 'bad' : null} />
       </button>
     {/each}
   </div>

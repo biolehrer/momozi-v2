@@ -3,9 +3,12 @@
   // Wörter, Grammatik). Erzeugt aus den Lerninhalten (lib/syllabus.ts), zeigt also immer den aktuellen Stand und nur
   // geprüfte Inhalte. Die Lektionen sind zugeklappt, damit die Übersicht kurz bleibt. Aus der Übersicht einer Einheit
   // im Lernpfad (#/lehrplan?einheit=…) steht die Seite gleich bei dieser Einheit.
+  // Ein Tipp auf einen Grammatikpunkt öffnet seine ganze Karte im Fenster (components/GrammarPopup.svelte), wie unter
+  // „Üben“ → Grammatik; üben lässt er sich von dort, sobald man ihn im Lernpfad hatte.
   // Der Abschlusstest ist keine Lektion: Statt Wörtern und Grammatik stehen dort sein Aufbau (Teile mit Aufgaben) und
   // der Ablauf (Dauer, Wertung, was nach „nicht bestanden“ kommt), mit denselben Zahlen wie der Test selbst (lib/exam.ts).
   import { onMount } from 'svelte'
+  import GrammarPopup from '../components/GrammarPopup.svelte'
   import Header from '../components/Header.svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Icon from '../components/Icon.svelte'
@@ -28,6 +31,8 @@
 
   /** alle Lektionen auf- oder zuklappen; danach lässt sich jede weiter einzeln umschalten */
   let all = $state(false)
+  /** Grammatikpunkt, dessen Karte offen ist */
+  let openRule = $state<string | null>(null)
 
   // aus dem Lernpfad: gleich zur Einheit, erst im nächsten Bild (nach dem Sprung nach oben beim Seitenwechsel)
   const unitId = route.query.get('einheit')
@@ -38,12 +43,14 @@
   })
 </script>
 
+<svelte:head><title>Lehrplan – Momozì 2</title></svelte:head>
+
 <Header title="Lehrplan" backTo="/einstellungen" />
 
 <div class="page no-dock">
   <p class="intro">
     Was in welcher Einheit und Lektion drankommt: Ziel, Szene, neue Wörter und Grammatik. Die Reihenfolge folgt den
-    HSK-Stufen.
+    HSK-Stufen. Tippe einen Grammatikpunkt an, um seine ganze Erklärung zu lesen.
   </p>
   <p class="muted small note">
     Prototyp: Der Lehrplan ist noch ein Entwurf und kann sich ändern.{#if data.tones}{' '}Die Grundlagen der Töne stehen nicht
@@ -129,10 +136,15 @@
                     {@const g = data.grammar.get(id)!}
                     {@const kind = insertKind(g.title)}
                     <li>
-                      <span class="g-title"
-                        >{#if kind.label === 'Kultur'}<span class="badge accent">Kultur</span>&nbsp;{/if}<RichText text={kind.title} /></span
-                      >
-                      <span class="muted small"><RichText text={g.summary} /></span>
+                      <button class="g-item" onclick={() => (openRule = id)}>
+                        <span class="grow">
+                          <span class="g-title"
+                            >{#if kind.label === 'Kultur'}<span class="badge accent">Kultur</span>&nbsp;{/if}<RichText text={kind.title} /></span
+                          >
+                          <span class="muted small"><RichText text={g.summary} /></span>
+                        </span>
+                        <span class="g-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
+                      </button>
                     </li>
                   {/each}
                 </ul>
@@ -143,6 +155,8 @@
       </div>
     {/each}
   {/each}
+
+  {#if openRule}<GrammarPopup id={openRule} onclose={() => (openRule = null)} />{/if}
 
   {#if later.length}
     <p class="muted small later">
@@ -270,7 +284,51 @@
     gap: 2px;
   }
   .g-title {
+    display: block;
     font-weight: 600;
+  }
+  /* Grammatikpunkt zum Antippen: ganze Zeile, etwas größer als der Text, damit er sich gut treffen lässt */
+  .g-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: calc(100% + 16px);
+    margin: 0 -8px;
+    padding: 6px 8px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .g-item:active {
+    background: var(--surface-2);
+  }
+  .g-item:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+  }
+  .g-item .muted {
+    display: block;
+    margin-top: 2px;
+  }
+  .g-chev {
+    display: inline-flex;
+    flex-shrink: 0;
+    color: var(--muted);
+  }
+  /* Grammatikpunkte: der Abstand steckt schon im Rand der Knöpfe */
+  .grammar:has(.g-item) {
+    gap: 2px;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .g-item:hover {
+      background: var(--surface-2);
+    }
   }
   .later {
     margin: 20px 4px 0;

@@ -6,6 +6,7 @@
 //                                    und Podcast
 //   content/hsk1/sentences.json      Sätze
 //   content/hsk1/grammar.json        Grammatikpunkte
+//   content/hsk1/grammar-practice.json  weitere Übungssätze je Grammatikpunkt für „Üben“ → Grammatik, optional
 //   content/hsk1/stories.json        Geschichten (Erzähltexte mit Fragen), optional
 //   content/hsk1/conversations.json  Gespräche (Rollenspiele im Alltag mit Fragen), optional
 //   content/hsk1/podcasts.json       Podcasts (Dialoge zum Hören mit Fragen, Aufnahme folgt), optional
@@ -300,6 +301,31 @@ export interface GrammarFile {
 }
 
 /**
+ * Weitere Übungssätze zu einer Grammatikregel für „Üben“ → Grammatik: Lern- und Übungssätze späterer Teile und
+ * Lektionen, die genau diese Regel üben. Sie kommen in eine Runde, sobald man sie im Lernpfad hatte (lib/grammar.ts).
+ */
+export interface GrammarPractice {
+  /** ID des Grammatikpunkts */
+  grammar: string
+  /** Satz-IDs, nicht vor dem Teil eingeführt, der die Regel erklärt, und nicht schon unter ihren `examples` */
+  sentences: string[]
+  reviewed?: Reviewed
+}
+
+/** content/hskN/grammar-practice.json: weitere Übungssätze je Grammatikregel der Stufe */
+export interface GrammarPracticeFile {
+  level: number
+  practice: GrammarPractice[]
+}
+
+/** Weitere Übungssätze je Regel aus den Dateien, nur Einträge mit Prüfvermerk */
+export function practiceByGrammar(files: readonly (GrammarPracticeFile | undefined)[]): Map<string, readonly string[]> {
+  const out = new Map<string, readonly string[]>()
+  for (const f of files) for (const p of f?.practice ?? []) if (isReviewed(p.reviewed)) out.set(p.grammar, p.sentences)
+  return out
+}
+
+/**
  * Art eines Zusatzworts (Feld `k`): Personenname, Ort (Land, Stadt, Kontinent außerhalb der HSK-Listen), Sprache oder
  * sonstiges Wort. Die Art entscheidet, gegen welche Grenze das Wort zählt (docs/lerninhalte.md, „Zusatzwortschatz“).
  */
@@ -311,6 +337,20 @@ export type ExtraWord = Word & { k: ExtraKind }
 export interface ExtraWordsFile {
   reviewed?: Reviewed
   words: ExtraWord[]
+}
+
+/**
+ * Ein Teil eines Wortes für die Zerlegung auf der Karte „Neues Wort“: Zeichen (eins oder ein bekanntes Teilwort) und
+ * kurze deutsche Bedeutung, wie das Zeichen im Wort gemeint ist. Reine Funktion steht in Klammern: „(Mehrzahl)“.
+ */
+export type WordPart = readonly [zh: string, de: string]
+
+/** content/hskN/word-parts.json: Zerlegung ausgewählter Wörter aus mehreren Zeichen (你好 → 你 du + 好 gut) */
+export interface WordPartsFile {
+  level: number
+  reviewed?: Reviewed
+  /** Wortschlüssel → Teile in Wortfolge; zusammen genau die Zeichen des Wortes */
+  words: Record<string, WordPart[]>
 }
 
 /**

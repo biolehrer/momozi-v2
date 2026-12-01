@@ -2,16 +2,99 @@
   // Schwebendes Fenster mit Rand ringsum (auch auf dem Handy) statt einer neuen Seite. Schließt mit Esc, Tippen
   // daneben oder der Schließen-Taste. Kleine Fenster (sheet, etwa die Lektion im Pfad) sind schmaler, haben eine
   // ruhige Kopfzeile und sitzen auf dem Handy unten direkt über der Tab-Leiste, die bedienbar bleibt (sie liegt dann über
-  // dem abgedunkelten Grund, siehe TabBar.svelte).
+  // dem abgedunkelten Grund, siehe TabBar.svelte). Dort tragen sie oben einen Griff und lassen sich nach unten
+  // wegwischen (lib/sheet-swipe.ts): am Griff, an der Kopfzeile und überall sonst, solange der Inhalt ganz oben steht.
+  // Mit dem Finger über Touch-Ereignisse (nicht passiv, damit das Ziehen das Scrollen anhalten kann; iOS), mit der Maus
+  // an der Kopfzeile über Pointer-Ereignisse. Ein Fuß (`footer`, etwa ein Knopf) bleibt unter dem Inhalt stehen, während
+  // der Inhalt scrollt.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
+  import { backdropFade, dragStarts, sheetCloses, sheetOffset } from '../lib/sheet-swipe'
 
   let {
     title,
     onclose,
     children,
+    footer,
     sheet = false,
-  }: { title: string; onclose: () => void; children: Snippet; sheet?: boolean } = $props()
+  }: { title: string; onclose: () => void; children: Snippet; footer?: Snippet; sheet?: boolean } = $props()
+
+  /** gezogen (px) und laufender Zug */
+  let dy = $state(0)
+  let drag: { id: number; y: number; t: number } | null = $state(null)
+
+  /** am Handy: Fenster unten, das sich wegwischen lässt */
+  const swipeable = () => sheet && matchMedia('(max-width: 699px)').matches
+
+  /** Zug loslassen: weit oder schnell genug nach unten schließt, sonst gleitet das Fenster zurück */
+  function release(t: number, cancelled: boolean) {
+    if (!drag) return
+    const closes = !cancelled && sheetCloses(dy, t - drag.t)
+    drag = null
+    if (closes) onclose()
+    else dy = 0
+  }
+
+  // Maus (und Stift): an der Kopfzeile ziehen
+  function down(e: PointerEvent) {
+    if (e.pointerType === 'touch' || !swipeable()) return
+    if (e.button !== 0 || (e.target as HTMLElement).closest('button')) return
+    drag = { id: e.pointerId, y: e.clientY, t: e.timeStamp }
+    ;(e.currentTarget as HTMLElement).setPointerCapture(e.pointerId)
+  }
+  function move(e: PointerEvent) {
+    if (drag?.id === e.pointerId) dy = sheetOffset(drag.y, e.clientY)
+  }
+  function up(e: PointerEvent) {
+    if (drag?.id === e.pointerId) release(e.timeStamp, e.type !== 'pointerup')
+  }
+
+  /** Finger: überall im Fenster ziehen, im Inhalt nur, wenn er ganz oben steht (lib/sheet-swipe.ts: dragStarts) */
+  function fingerSwipe(popup: HTMLElement) {
+    let start: { x: number; y: number; t: number; inHead: boolean; atTop: boolean } | null = null
+    let decided = false
+    const begin = (e: TouchEvent) => {
+      if (e.touches.length !== 1 || !swipeable()) return (start = null)
+      const target = e.target as HTMLElement
+      const content = popup.querySelector('.content')
+      const t = e.touches[0]
+      start = {
+        x: t.clientX,
+        y: t.clientY,
+        t: e.timeStamp,
+        inHead: !!target.closest('.head'),
+        atTop: !content?.contains(target) || content.scrollTop <= 0,
+      }
+      decided = false
+    }
+    const follow = (e: TouchEvent) => {
+      if (!start || e.touches.length !== 1) return
+      const t = e.touches[0]
+      if (!decided) {
+        decided = true
+        if (!dragStarts(t.clientX - start.x, t.clientY - start.y, start.inHead, start.atTop)) return (start = null)
+        drag = { id: -1, y: start.y, t: start.t }
+      }
+      if (!drag) return
+      // das Fenster zieht, nichts scrollt mit
+      if (e.cancelable) e.preventDefault()
+      dy = sheetOffset(drag.y, t.clientY)
+    }
+    const end = (e: TouchEvent) => {
+      if (start && drag) release(e.timeStamp, e.type === 'touchcancel')
+      start = null
+    }
+    popup.addEventListener('touchstart', begin, { passive: true })
+    popup.addEventListener('touchmove', follow, { passive: false })
+    popup.addEventListener('touchend', end)
+    popup.addEventListener('touchcancel', end)
+    return () => {
+      popup.removeEventListener('touchstart', begin)
+      popup.removeEventListener('touchmove', follow)
+      popup.removeEventListener('touchend', end)
+      popup.removeEventListener('touchcancel', end)
+    }
+  }
 
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Escape') {
@@ -23,13 +106,25 @@
 
 <svelte:window {onkeydown} />
 
-<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose}></div>
-<div class="popup" class:sheet role="dialog" aria-modal="true" aria-label={title}>
-  <div class="head">
+<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose} style:opacity={dy ? backdropFade(dy) : undefined}></div>
+<div
+  class="popup"
+  class:sheet
+  class:dragging={!!drag}
+  role="dialog"
+  aria-modal="true"
+  aria-label={title}
+  style:--drag={dy ? `${dy}px` : undefined}
+  {@attach fingerSwipe}
+>
+  <!-- Griff und Kopfzeile: mit der Maus zum Wegwischen (nur am Handy-Format, siehe down); der Finger zieht überall -->
+  <div class="head" role="presentation" onpointerdown={down} onpointermove={move} onpointerup={up} onpointercancel={up}>
+    {#if sheet}<span class="grip" aria-hidden="true"></span>{/if}
     <h2>{title}</h2>
     <button class="icon-btn" aria-label="Schließen" onclick={onclose}><Icon name="close" /></button>
   </div>
   <div class="content">{@render children()}</div>
+  {#if footer}<div class="foot">{@render footer()}</div>{/if}
 </div>
 
 <style>
@@ -70,10 +165,17 @@
     line-height: 1.25;
     overflow-wrap: anywhere;
   }
+  .grip {
+    display: none;
+  }
   .content {
     overflow-y: auto;
     padding: 4px 20px 20px;
     overscroll-behavior: contain;
+  }
+  .foot {
+    padding: 12px 20px 16px;
+    border-top: 1px solid var(--line);
   }
   .popup.sheet {
     width: min(420px, calc(100vw - 32px));
@@ -89,11 +191,33 @@
     .popup.sheet {
       top: auto;
       bottom: calc(var(--tabbar-space) + 8px);
-      transform: translateX(-50%);
+      transform: translate(-50%, var(--drag, 0px));
+      transition: transform 0.2s ease-out;
       /* so breit wie die Tab-Leiste darunter */
       width: calc(100vw - 24px - var(--safe-left) - var(--safe-right));
       max-height: calc(100dvh - var(--tabbar-space) - var(--safe-top) - 24px);
       animation: sheet-in 0.22s cubic-bezier(0.2, 0.9, 0.3, 1);
+    }
+    /* beim Ziehen folgt das Fenster dem Finger ohne Verzögerung; losgelassen gleitet es zurück */
+    .popup.sheet.dragging {
+      transition: none;
+    }
+    .popup.sheet .head {
+      position: relative;
+      padding-top: 18px;
+      touch-action: none;
+      cursor: grab;
+    }
+    .popup.sheet .grip {
+      display: block;
+      position: absolute;
+      top: 7px;
+      left: 50%;
+      width: 36px;
+      height: 5px;
+      margin-left: -18px;
+      border-radius: 3px;
+      background: var(--line);
     }
   }
   @keyframes sheet-in {
