@@ -126,6 +126,14 @@ export function runOf(item: MemoryItem): number {
   return item.run ?? item.box
 }
 
+/**
+ * Ging das Element beim letzten Mal daneben (in der letzten Runde ein Fehler)? Dann kennzeichnet eine Lektion es als
+ * Wiederholung, die „zuletzt gewackelt“ hat (DueMark in lib/lesson/exercises.ts)
+ */
+export function wasShaky(item: MemoryItem): boolean {
+  return item.wrong > 0 && runOf(item) === 0
+}
+
 /** Fach, ab dem ein Element als sicher gilt: in mindestens drei Runden richtig (Fehler werfen zwei Fächer zurück) */
 export const SECURE_BOX = 3
 
@@ -175,6 +183,17 @@ export function dueSummary(items: Iterable<MemoryItem>, now: number): DueSummary
     }
   }
   return { words, sentences, nextInDays: next }
+}
+
+/**
+ * Ab so vielen fälligen Wörtern und Sätzen fragt das Fenster einer neuen Lektion im Lernpfad „Erst wiederholen?“:
+ * etwa drei Runden „Wiederholen“, mehr, als die Lektionsteile nebenbei abtragen
+ */
+export const DUE_NUDGE = 40
+
+/** Ist so viel fällig, dass der Pfad vor einer neuen Lektion zum Wiederholen rät (DUE_NUDGE)? */
+export function tooMuchDue(summary: Pick<DueSummary, 'words' | 'sentences'>): boolean {
+  return summary.words + summary.sentences >= DUE_NUDGE
 }
 
 /** Wie viele Tage bis zur Fälligkeit (0 = heute fällig) – für Anzeigen */
