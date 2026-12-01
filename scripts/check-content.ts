@@ -108,7 +108,7 @@ const EXTRA = 'content/extra-words.json'
 const EXTRA_EXCEPTIONS = 'scripts/content/extra-exceptions.json'
 
 // Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts), mit Geschichten, Gesprächen,
-// Podcasts und den Lesetexten des Abschlusstests
+// Podcasts und den Aufgaben des Abschlusstests im HSK-Format (scripts/content/exam-rules.ts)
 section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
   const levels = new Map<number, LevelFiles>()
   for (const f of files) {

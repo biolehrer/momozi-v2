@@ -43,6 +43,7 @@ const readings = buildReadings([
   ['没', 'mei2', 'nicht'],
   ['茶', 'cha2', 'Tee'],
   ['北京', 'bei3 jing1', 'Peking'],
+  ['问', 'wen4', 'fragen'],
 ])
 const R = { by: 'Claude', date: '2026-11-28' }
 const TODAY = '2026-11-28'
@@ -112,7 +113,17 @@ interface Course {
   stories?: { level: number; stories: Text[] }
   conversations?: { level: number; conversations: Text[] }
   podcasts?: { level: number; podcasts: Text[] }
-  exam?: { level: number; readings: Text[] }
+  exam?: ExamFixture
+}
+/** Abschlusstest im HSK-Format, nur so genau getypt, wie die Tests ihn ändern */
+type ExamLine = Record<string, unknown> & { id: string }
+interface ExamFixture {
+  level: number
+  hearReply: Record<string, unknown>[]
+  hearQuestion: Record<string, unknown>[]
+  readReply: { items: { line: ExamLine }[] }[]
+  readGap: { items: unknown[] }[]
+  readText: { items: { ask: ExamLine }[] }[]
 }
 type Text = Record<string, unknown> & { speakers: Record<string, Record<string, unknown>>; lines: Record<string, unknown>[]; questions: Record<string, unknown>[] }
 function course(): Course {
@@ -1067,8 +1078,25 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
   })
 })
 
-// --- Abschlusstest: Testlektion am Ende der Stufe, Lesetexte in exam.json
+// --- Abschlusstest: Testlektion am Ende der Stufe, Aufgaben im HSK-Format in exam.json (Form: exam-rules.test.ts)
+/** Zeile aus einem Wort: „我。“ */
+function examLine(id: string, key: string, voice?: 'f' | 'm') {
+  const [s, n] = key.split('|')
+  const m = hsk.get(key)?.word.m ?? 'Paul'
+  return { id, zh: `${s}。`, words: [key], spoken: `${n} .`, de: `${m[0].toUpperCase()}${m.slice(1)}.`, ...(voice && { voice }) }
+}
+/** Frage in Hören Teil 4: „问：我？“ */
+const examAsk = (id: string, key: string) => {
+  const [s, n] = key.split('|')
+  return { id, zh: `问：${s}？`, words: ['问|wen4', key], spoken: `wen4 : ${n} ?`, de: 'Frage: wer?', voice: 'm' }
+}
+/** sechs Wörter, die bis zum Abschlusstest gelernt sind */
+const EXAM_WORDS = ['我|wo3', '是|shi4', '不|bu4', '很|hen3', '老师|lao3 shi1', '学生|xue2 sheng1']
 function withExam(c = course()): Course {
+  // dazu gelernt: 很, 学生 und 问 (als Zusatzwort, für die Fragen in Hören Teil 4)
+  lesson(c, 1).words = ['不|bu4', '吗|ma5', '很|hen3', '学生|xue2 sheng1']
+  ;(lesson(c, 1).extra as string[]).push('问|wen4')
+  c.extra.words.push({ s: '问', n: 'wen4', m: 'fragen', k: 'wort' })
   c.lessons.units[0].lessons.push({
     id: 'h1-l04',
     title: 'Abschlusstest: HSK 1',
@@ -1081,88 +1109,85 @@ function withExam(c = course()): Course {
     review: [],
     reviewed: R,
   })
-  const line = (n: number, zh: string, words: string[], spoken: string, de: string) => ({ id: `h1-pr01-0${n}`, zh, words, spoken, de })
+  const three = (id: string, voice?: 'f' | 'm') => EXAM_WORDS.slice(0, 3).map((k, j) => examLine(`${id}${'abc'[j]}`, k, voice && undefined))
+  const items = <T>(make: (n: number) => T) => [0, 1, 2, 3, 4, 5].map(make)
+  const set = <T>(id: string, list: T[], more = {}) => ({ id, ...more, example: list[0], items: list.slice(1), reviewed: R })
   c.exam = {
     level: 1,
-    readings: [
-      {
-        id: 'h1-pr01',
-        title: 'Im Kurs',
-        scene: 'Paul ist neu im Kurs.',
-        speakers: {},
-        lines: [
-          line(1, '你好！', ['你好|ni3 hao3'], 'ni2 hao3 !', 'Hallo!'),
-          line(2, '我是保罗。', ['我|wo3', '是|shi4', '保罗|bao3 luo2'], 'wo3/shi4/bao3 luo2 .', 'Ich bin Paul.'),
-          line(3, '我不是老师。', ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], 'wo3/bu2/shi4/lao3 shi1 .', 'Ich bin kein Lehrer.'),
-          line(4, '你是老师吗？', ['你|ni3', '是|shi4', '老师|lao3 shi1', '吗|ma5'], 'ni3/shi4/lao3 shi1/ma5 ?', 'Bist du Lehrer?'),
-          line(5, '你好吗？', ['你|ni3', '好|hao3', '吗|ma5'], 'ni2/hao3/ma5 ?', 'Wie geht es dir?'),
-          line(6, '我很好。', ['我|wo3', '很|hen3', '好|hao3'], 'wo3/hen2/hao3 .', 'Mir geht es gut.'),
-        ],
-        questions: [
-          { q: 'Wie heißt der Erzähler?', options: ['Paul', 'Lena'], answer: 0 },
-          { q: 'Ist Paul Lehrer?', options: ['Ja', 'Nein'], answer: 1 },
-          { q: 'Wen fragt Paul?', options: ['einen Lehrer', 'einen Freund', 'niemanden'], answer: 0 },
-          { q: 'Wie geht es Paul?', options: ['gut', 'schlecht'], answer: 0 },
-        ],
-        reviewed: R,
-      },
+    hearReply: [set('h1-pt-ha1', items((i) => ({ ask: examLine(`h1-pt-ha1-${i}`, EXAM_WORDS[i], 'f'), options: three(`h1-pt-ha1-${i}`), answer: i % 3 })))],
+    hearQuestion: [
+      set(
+        'h1-pt-hf1',
+        items((i) => ({ say: examLine(`h1-pt-hf1-${i}`, EXAM_WORDS[i], 'f'), ask: examAsk(`h1-pt-hf1-${i}q`, EXAM_WORDS[i]), options: three(`h1-pt-hf1-${i}`), answer: 0 })),
+      ),
+    ],
+    readReply: [
+      set(
+        'h1-pt-la1',
+        items((i) => ({ line: examLine(`h1-pt-la1-${i}`, EXAM_WORDS[i]), answer: (i + 1) % 6 })),
+        { options: EXAM_WORDS.map((k, j) => examLine(`h1-pt-la1-${'abcdef'[j]}`, k)) },
+      ),
+    ],
+    readGap: [set('h1-pt-ll1', items((i) => ({ line: examLine(`h1-pt-ll1-${i}`, EXAM_WORDS[i]), gap: 0 })), { options: EXAM_WORDS })],
+    readText: [
+      set(
+        'h1-pt-lt1',
+        items((i) => ({ text: [examLine(`h1-pt-lt1-${i}`, EXAM_WORDS[i])], ask: examLine(`h1-pt-lt1-${i}q`, '你|ni3'), options: three(`h1-pt-lt1-${i}`), answer: 2 })),
+      ),
     ],
   }
   return c
 }
-const reading = (c: Course) => c.exam!.readings[0]
 
 describe('Abschlusstest', () => {
-  it('ein korrekter Kurs mit Abschlusstest und Lesetext besteht', () => {
-    const c = withExam()
-    lesson(c, 1).words = ['不|bu4', '吗|ma5', '很|hen3']
-    const r = run(c)
+  it('ein korrekter Kurs mit Abschlusstest besteht', () => {
+    const r = run(withExam())
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('4 Lektionen in 1 Einheiten, 5 Sätze, 1 Grammatikpunkte, 5 Zusatzwörter, 1 Lesetext für den Abschlusstest')
-    expect(r.notes.join(' ')).not.toContain('Abschlusstest ohne Lesetext')
+    expect(r.summary).toBe('4 Lektionen in 1 Einheiten, 5 Sätze, 1 Grammatikpunkte, 6 Zusatzwörter, 5 Aufgabensätze für den Abschlusstest')
+    expect(r.notes.join(' ')).not.toContain('Abschlusstest ohne Aufgaben')
   })
 
-  it('Lesetext: nur Wörter, die bis zum Abschlusstest gelernt sind', () => {
-    expectProblem(withExam(), 'h1-pr01 h1-pr01-06: Wort „很|hen3“ wurde bis hierhin noch nicht gelernt')
+  it('Aufgaben: nur Wörter, die bis zum Abschlusstest gelernt sind, dazu Namen, Orte und Sprachen', () => {
+    let c = withExam()
+    c.exam!.readText[0].items[0].ask = examLine('h1-pt-lt1-1q', '高兴|gao1 xing4')
+    expectProblem(c, 'h1-pt-lt1-1q: Wort „高兴|gao1 xing4“ ist bis zum Abschlusstest nicht gelernt')
+    c = withExam()
+    c.exam!.readText[0].items[0].ask = examLine('h1-pt-lt1-1q', '保罗|bao3 luo2')
+    expect(run(c).problems).toEqual([])
   })
 
-  it('ohne Lesetext nur ein Hinweis; Lesetexte ohne Abschlusstest erscheinen nirgends', () => {
+  it('ohne Aufgaben nur ein Hinweis; Aufgaben ohne Abschlusstest erscheinen nirgends', () => {
     let c = withExam()
     delete c.exam
     const r = run(c)
     expect(r.problems).toEqual([])
-    expect(r.notes).toContain('HSK 1: Abschlusstest ohne Lesetext (content/hsk1/exam.json fehlt oder ist leer)')
+    expect(r.notes).toContain('HSK 1: Abschlusstest ohne Aufgaben (content/hsk1/exam.json fehlt)')
     c = withExam()
-    lesson(c, 1).words = ['不|bu4', '吗|ma5', '很|hen3']
     c.lessons.units[0].lessons.pop()
-    expectProblem(c, 'HSK 1 hat keinen Abschlusstest (Lektion mit kind „test“), die Lesetexte erscheinen nirgends')
+    expect(run(c).notes).toContain(
+      'content/hsk1/exam.json: HSK 1 hat keinen Abschlusstest (Lektion mit kind „test“), die Aufgaben erscheinen nirgends',
+    )
   })
 
-  it('Lesetext: 6 bis 8 Zeilen, genau 4 Verständnisfragen ohne type und ohne at', () => {
+  it('Aufgaben: Form wie in exam-rules.ts, Zeilen-IDs eindeutig neben Sätzen', () => {
     let c = withExam()
-    reading(c).lines.pop()
-    expectProblem(c, '6 bis 8 Zeilen, nicht 5')
+    c.exam!.readGap[0].items.pop()
+    expectProblem(c, 'content/hsk1/exam.json: readGap h1-pt-ll1: genau 5 Aufgaben (items), nicht 4')
     c = withExam()
-    reading(c).questions.pop()
-    expectProblem(c, 'genau 4 Verständnisfragen, nicht 3')
-    c = withExam()
-    reading(c).questions[1].at = 'h1-pr01-03'
-    expectProblem(c, 'questions[1]: at gibt es im Abschlusstest nicht')
-    c = withExam()
-    reading(c).questions[3] = { type: 'pairs', words: ['你|ni3', '我|wo3', '是|shi4'] }
-    expectProblem(c, 'questions[3]: im Abschlusstest nur Verständnisfragen (ohne type)')
+    c.exam!.readReply[0].items[0].line.id = 's1'
+    expectProblem(c, 'id schon vergeben (content/hsk1/sentences.json)')
   })
 
-  it('Lesetext: Zeilen-IDs eindeutig neben Sätzen und anderen Texten', () => {
+  it('Aufgaben mit Zusatzwörtern brauchen den Prüfvermerk von extra-words.json', () => {
     const c = withExam()
-    reading(c).lines[0].id = 's1'
-    expectProblem(c, 'Zeile s1: id schon vergeben')
+    delete c.extra.reviewed
+    expectProblem(c, 'content/hsk1/exam.json: nutzt Zusatzwörter, extra-words.json hat aber keinen gültigen Prüfvermerk')
   })
 
   it('Testlektion: ohne eigene Aufgaben, am Ende der Stufe, höchstens eine je Stufe', () => {
     let c = withExam()
     lesson(c, 3).review = ['s1']
-    expectProblem(c, 'test: der Abschlusstest stellt seine Aufgaben selbst zusammen')
+    expectProblem(c, 'test: der Abschlusstest hat eigene Aufgaben')
     c = withExam()
     c.lessons.units[0].lessons.push({ ...lesson(c, 2), id: 'h1-l05' })
     expectProblem(c, 'test: der Abschlusstest steht am Ende von HSK 1')

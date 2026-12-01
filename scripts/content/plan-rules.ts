@@ -9,8 +9,6 @@
 // Ebenso jede Runde zu einer Grammatikregel unter „Üben“ → Grammatik (planForGrammar), und zwar mit dem wenigsten, was
 // man dann gelernt haben kann: gleich nachdem der Teil mit der Regel geschafft ist; hat die Regel weitere Übungssätze
 // (grammar-practice.json), auch mit dem meisten: der ganze Pfad geschafft.
-// Der Abschlusstest einer Stufe stellt seine Aufgaben selbst zusammen (src/lib/exam.ts, planForExam): Er muss bei jedem
-// Startwert alle Aufgaben bekommen, die EXAM_SLOTS verlangt (mit Aufnahmen; ohne startet ihn die App nicht).
 // Die Daten lädt die App in src/lib/course.svelte.ts; courseIndex baut denselben Stand aus den Dateien nach.
 import {
   buildNodes,
@@ -29,11 +27,10 @@ import {
   type Sentence,
   type SentenceFile,
 } from '../../src/lib/content.ts'
-import { EXAM_SLOTS, type ExamSlot, type ExamTask } from '../../src/lib/exam.ts'
 import { learnedContent, ruleSources } from '../../src/lib/grammar.ts'
 import type { Exercise } from '../../src/lib/lesson/exercises.ts'
 import { canBuild, MAX_PRODUCE_RUN, secondsOf } from '../../src/lib/lesson/plan.ts'
-import { planForExam, planForGrammar, planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
+import { planForGrammar, planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
 import type { Problems } from './rules.ts'
 
@@ -109,16 +106,7 @@ export function runProblem(plan: readonly Exercise[]): string | null {
   return `${longest.length}-mal Bilden am Stück (${where}), höchstens ${MAX_PRODUCE_RUN}`
 }
 
-/** Problem eines Abschlusstests, sonst null: eine Aufgabenart hat weniger Aufgaben als EXAM_SLOTS verlangt */
-export function examProblem(tasks: readonly ExamTask[]): string | null {
-  const short = (Object.keys(EXAM_SLOTS) as ExamSlot[]).flatMap((slot) => {
-    const n = tasks.filter((t) => t.part !== 'lesetext' && t.slot === slot).length
-    return n < EXAM_SLOTS[slot].tasks ? [`${EXAM_SLOTS[slot].name} ${n} von ${EXAM_SLOTS[slot].tasks}`] : []
-  })
-  return short.length ? `zu wenig Aufgaben: ${short.join(', ')}` : null
-}
-
-/** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh, und nie zu oft am Stück; dazu die Abschlusstests */
+/** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh, und nie zu oft am Stück */
 export function checkPlans(files: CourseFiles): { summary: string; problems: Problems } {
   const c = courseIndex(files)
   const problems: Problems = []
@@ -139,7 +127,7 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
   }
   const all = learnedContent(c.path, () => Infinity)
   c.path.forEach((lesson, index) => {
-    // der Abschlusstest stellt seine Aufgaben selbst zusammen (unten)
+    // der Abschlusstest hat eigene Aufgaben (content/hskN/exam.json, scripts/content/exam-rules.ts)
     if (lesson.kind === 'test') return
     const parts = partsOf(lesson)
     const list: LessonRound[] = parts.map((_, i) => i)
@@ -174,17 +162,6 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     rules++
     check(`Grammatik üben ${id} (ganzer Pfad geschafft)`, (audio, seed) => planForGrammar(c, id, all, audio, seed))
   }
-  const examLevels = [...new Set(c.path.filter((l) => l.kind === 'test').map((l) => l.level))]
-  for (const level of examLevels) {
-    for (let seed = 1; seed <= PLAN_SEEDS; seed++) {
-      const problem = examProblem(planForExam(c, level, [], undefined, AUDIO['mit Aufnahmen'], seed).tasks)
-      if (problem) {
-        problems.push(`Abschlusstest HSK ${level}: ${problem} (Startwert ${seed})`)
-        break
-      }
-    }
-  }
-  const exams = examLevels.length ? `, dazu ${examLevels.length === 1 ? 'ein Abschlusstest' : `${examLevels.length} Abschlusstests`}` : ''
   const grammar = rules ? ` (davon ${rules} zu Grammatikregeln unter „Üben“)` : ''
-  return { summary: `${rounds} Runden${grammar} mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen${exams}`, problems }
+  return { summary: `${rounds} Runden${grammar} mit je ${PLAN_SEEDS} Startwerten, mit und ohne Aufnahmen`, problems }
 }

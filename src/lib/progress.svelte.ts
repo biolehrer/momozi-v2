@@ -1,11 +1,11 @@
 // Lernstand im Lernpfad: geschaffte Teile und abgeschlossene Lektionen, Lernkartei (wie sicher Wörter und Sätze
 // sitzen) und Lernprotokoll – alles in IndexedDB (lib/db.ts). Die Rechenlogik steht in progress.ts und memory.ts.
 // Dazu das Sprungziel: die Einheit, zu der man zuletzt vorgesprungen ist (lib/placement.ts), und beim Abschlusstest
-// (lib/exam.ts) der angefangene Versuch und der Lesetext des letzten Versuchs, alles im Speicher „meta“.
+// (lib/exam.ts) der angefangene Versuch und die Aufgabensätze des letzten Versuchs, alles im Speicher „meta“.
 // Prototyp: Der Lernstand darf bei größeren Umbauten verloren gehen.
 import { partCount, type PathLesson, type PathNodeEntry } from './content'
 import { db, getMeta, plain } from './db'
-import type { ExamState } from './exam'
+import type { ExamSets, ExamState } from './exam'
 import { isDue, rememberRound, type ItemId, type MemoryItem } from './memory'
 import { finishPart, partsDone, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
@@ -182,19 +182,19 @@ export async function finishPlacement(r: RoundResult): Promise<{ xp: number }> {
   return { xp: REVIEW_XP }
 }
 
-/** Schlüssel im Speicher „meta“: angefangener Versuch eines Abschlusstests und Lesetext seines letzten Versuchs */
+/** Schlüssel im Speicher „meta“: angefangener Versuch eines Abschlusstests und die Aufgabensätze seines letzten Versuchs */
 const EXAM_KEY = 'exam:'
 const EXAM_LAST_KEY = 'exam-last:'
 /** alle Schlüssel, die mit `prefix` beginnen */
 const startingWith = (prefix: string) => IDBKeyRange.bound(prefix, `${prefix}\uffff`)
 
-/** Abschlusstest `lessonId`: der gespeicherte Versuch (ungeprüft, lib/exam.ts resumable) und der letzte Lesetext */
-export async function loadExam(lessonId: string): Promise<{ state: unknown; lastReading?: string }> {
+/** Abschlusstest `lessonId`: der gespeicherte Versuch (ungeprüft, lib/exam.ts resumeExam) und die letzten Aufgabensätze */
+export async function loadExam(lessonId: string): Promise<{ state: unknown; last?: Partial<ExamSets> }> {
   const [state, last] = await Promise.all([getMeta<unknown>(EXAM_KEY + lessonId), getMeta<unknown>(EXAM_LAST_KEY + lessonId)])
-  return { state, ...(typeof last === 'string' ? { lastReading: last } : {}) }
+  return { state, ...(last && typeof last === 'object' ? { last: last as Partial<ExamSets> } : {}) }
 }
 
-/** angefangenen Versuch speichern (nach dem Start und nach jeder Antwort), damit man nach einer Pause weitermacht */
+/** angefangenen Versuch speichern (nach jeder Antwort, jedem Schritt und beim Unterbrechen) */
 export async function saveExam(state: ExamState) {
   await (await db()).put('meta', plain(state), EXAM_KEY + state.lesson)
 }
@@ -206,21 +206,23 @@ export async function dropExam(lessonId: string) {
 
 /**
  * Abschlusstest abgegeben (lib/exam.ts, examResult): Bestanden ist die Testlektion geschafft, beim ersten Mal mit
- * LESSON_XP.test, danach mit der Hälfte; nicht bestanden gibt es XP wie für eine Wiederholung. Die Antworten zu Wörtern
- * und Sätzen (examAnswers) kommen in jedem Fall in die Lernkartei, Fehler also bald zur Wiederholung. Der Versuch wird
- * gelöscht, sein Lesetext gemerkt (beim nächsten Versuch kommt ein anderer).
+ * LESSON_XP.test, danach mit der Hälfte; nicht bestanden gibt es XP wie für eine Wiederholung. Die Aufgaben sind eigene
+ * Sätze im Prüfungsformat, nicht die des Lernpfads, und kommen darum nicht in die Lernkartei. Der Versuch wird
+ * gelöscht, seine Aufgabensätze gemerkt (beim nächsten Versuch kommen nach Möglichkeit andere).
  */
-export async function finishExam(lesson: PathLesson, passed: boolean, r: RoundResult, reading?: string): Promise<{ xp: number; fresh: boolean }> {
+export async function finishExam(
+  lesson: PathLesson,
+  state: ExamState,
+  passed: boolean,
+  correct: number,
+  total: number,
+): Promise<{ xp: number; fresh: boolean }> {
   const res = passed ? finishPart(lessons.get(lesson.id), lesson, 0, Date.now()) : undefined
   const xp = res?.xp ?? REVIEW_XP
-  await save(r, { kind: 'pruefung', lessonId: lesson.id, xp }, res?.record)
+  await save({ first: {}, forms: {}, correct, answered: total }, { kind: 'pruefung', lessonId: lesson.id, xp }, res?.record)
   const d = await db()
   const tx = d.transaction('meta', 'readwrite')
-  await Promise.all([
-    tx.store.delete(EXAM_KEY + lesson.id),
-    ...(reading ? [tx.store.put(reading, EXAM_LAST_KEY + lesson.id)] : []),
-    tx.done,
-  ])
+  await Promise.all([tx.store.delete(EXAM_KEY + lesson.id), tx.store.put(plain(state.sets), EXAM_LAST_KEY + lesson.id), tx.done])
   return { xp, fresh: !!res?.fresh }
 }
 

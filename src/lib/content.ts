@@ -291,13 +291,69 @@ export interface PodcastFile {
   podcasts: ReadingText[]
 }
 
-/**
- * Lesetexte für den Abschlusstest einer Stufe (content/hskN/exam.json, lib/exam.ts): Form wie eine Geschichte, 6 bis 8
- * Zeilen und genau 4 Verständnisfragen; je Versuch kommt einer dran
- */
+// Abschlusstest einer Stufe im Format der offiziellen HSK-Prüfung (content/hskN/exam.json, lib/exam.ts). Vorerst die
+// fünf Aufgabenformen der neuen HSK 1 ohne Bilder (Musterheft von 汉考国际, gültig ab Juli 2026): Hören Teil 2 und 4,
+// Lesen Teil 2, 3 und 4. Jede Form hat mehrere Sätze aus einem Beispiel und fünf Aufgaben wie auf einem Prüfungsbogen;
+// je Versuch kommt von jeder Form ein Satz dran. Alle Zeilen sind geformt wie Sätze (Wortzerlegung, gesprochenes Pinyin)
+// und nutzen nur Wörter der Stufe sowie Namen und Orte aus dem Zusatzwortschatz.
+
+/** Zeile zum Hören: spricht die Frauen- oder die Männerstimme (Aufnahme in der Audiodatenbank unter ihrer id) */
+export interface HeardLine extends TextLine {
+  voice: 'f' | 'm'
+}
+
+/** Hören Teil 2: eine Frage hören, die passende Antwort aus drei wählen (`answer`: Stelle in `options`) */
+export interface ExamHearReply {
+  ask: HeardLine
+  options: TextLine[]
+  answer: number
+}
+
+/** Hören Teil 4: eine kurze Aussage hören, dann die Frage dazu („问：…“), die Antwort aus drei wählen */
+export interface ExamHearQuestion {
+  say: HeardLine
+  ask: HeardLine
+  options: TextLine[]
+  answer: number
+}
+
+/** Lesen Teil 2: eine Äußerung lesen, die passende Antwort aus den sechs des Satzes (A–F) zuordnen */
+export interface ExamReadReply {
+  line: TextLine
+  answer: number
+}
+
+/** Lesen Teil 3: Satz mit Lücke, richtig ist `line.words[gap]`, eines der sechs Wörter des Satzes (A–F) */
+export interface ExamReadGap {
+  line: TextLine
+  gap: number
+}
+
+/** Lesen Teil 4: ein kurzer Text aus einer oder zwei Zeilen, eine Frage dazu (★), die Antwort aus drei wählen */
+export interface ExamReadText {
+  text: TextLine[]
+  ask: TextLine
+  options: TextLine[]
+  answer: number
+}
+
+/** ein Satz einer Aufgabenform: ein Beispiel (vorgelöst wie auf dem Prüfungsbogen) und fünf Aufgaben */
+export interface ExamSet<I> {
+  id: string
+  example: I
+  items: I[]
+  reviewed?: Reviewed
+}
+
 export interface ExamFile {
   level: number
-  readings: ReadingText[]
+  hearReply: ExamSet<ExamHearReply>[]
+  hearQuestion: ExamSet<ExamHearQuestion>[]
+  /** jede der sechs Antworten passt zu genau einer Äußerung (eine davon ist das Beispiel) */
+  readReply: (ExamSet<ExamReadReply> & { options: TextLine[] })[]
+  /** sechs Wortschlüssel; jedes Wort füllt genau eine Lücke (eine davon im Beispiel) */
+  readGap: (ExamSet<ExamReadGap> & { options: string[] })[]
+  readText: ExamSet<ExamReadText>[]
 }
 
 export interface Sentence {

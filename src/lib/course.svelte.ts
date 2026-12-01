@@ -4,9 +4,10 @@
 // Pinyin (content/pinyin.json) sowie die Erklärkarte des Knotens „Aussprache“ (content/aussprache.json) nur mit gültigem
 // Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
 // (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
-// Lesetexte für den Abschlusstest (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren Übungssätze je
-// Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum Abschluss jeder Einheit
-// das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json, lib/recap.ts), nur mit Prüfvermerk.
+// Aufgabensätze des Abschlusstests im HSK-Format (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren
+// Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum
+// Abschluss jeder Einheit das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json,
+// lib/recap.ts), nur mit Prüfvermerk.
 import {
   buildNodes,
   buildPath,
@@ -67,8 +68,8 @@ export interface Course extends CourseIndex {
   readonly steps: PathStep[]
   /** geprüfte Geschichten, Gespräche und Podcasts nach id */
   texts: ReadonlyMap<string, ReadingText>
-  /** geprüfte Lesetexte für den Abschlusstest je Stufe */
-  readings: ReadonlyMap<number, readonly ReadingText[]>
+  /** Abschlusstest im HSK-Format je Stufe, nur geprüfte Aufgabensätze */
+  exam: ReadonlyMap<number, ExamFile>
   /** Zerlegung ausgewählter Wörter für die Karte „Neues Wort“ (content/hskN/word-parts.json, nur mit Prüfvermerk) */
   parts: ReadonlyMap<string, readonly WordPart[]>
   /** Abschluss je Einheit (Unit.id): Zeichen und „Das kannst du jetzt“, nur geprüfte */
@@ -140,7 +141,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const levelSentences = new Map<number, string[]>()
   const grammar = new Map<string, GrammarPoint>()
   const texts = new Map<string, ReadingText>()
-  const readings = new Map<number, ReadingText[]>()
+  const exam = new Map<number, ExamFile>()
   const parts = new Map<string, readonly WordPart[]>()
   const practice = new Map<string, readonly string[]>()
   const recapFiles: (RecapFile | undefined)[] = []
@@ -167,8 +168,15 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
       for (const x of g?.grammar ?? []) if (isReviewed(x.reviewed)) grammar.set(x.id, x)
       for (const x of [...(st?.stories ?? []), ...(cv?.conversations ?? []), ...(pc?.podcasts ?? [])])
         if (isReviewed(x.reviewed)) texts.set(x.id, x)
-      const own = (ex?.readings ?? []).filter((x) => isReviewed(x.reviewed))
-      if (own.length) readings.set(level, own)
+      if (ex)
+        exam.set(level, {
+          level,
+          hearReply: ex.hearReply.filter((x) => isReviewed(x.reviewed)),
+          hearQuestion: ex.hearQuestion.filter((x) => isReviewed(x.reviewed)),
+          readReply: ex.readReply.filter((x) => isReviewed(x.reviewed)),
+          readGap: ex.readGap.filter((x) => isReviewed(x.reviewed)),
+          readText: ex.readText.filter((x) => isReviewed(x.reviewed)),
+        })
     }),
   )
   const path = buildPath(lessonFiles)
@@ -194,7 +202,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
       return shown().steps
     },
     texts,
-    readings,
+    exam,
     parts,
     recaps: recapsOf(recapFiles),
     unitCounts: unitCounts(lessonFiles),
