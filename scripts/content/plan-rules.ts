@@ -7,7 +7,8 @@
 // Grammatikkarte kamen bis zu fünf Sätze zum Bauen hintereinander). Sprechübungen kommen erst nach der Planung dazu
 // (src/lib/lesson/speak.ts) und zählen hier nicht.
 // Ebenso jede Runde zu einer Grammatikregel unter „Üben“ → Grammatik (planForGrammar), und zwar mit dem wenigsten, was
-// man dann gelernt haben kann: gleich nachdem der Teil mit der Regel geschafft ist.
+// man dann gelernt haben kann: gleich nachdem der Teil mit der Regel geschafft ist; hat die Regel weitere Übungssätze
+// (grammar-practice.json), auch mit dem meisten: der ganze Pfad geschafft.
 // Der Abschlusstest einer Stufe stellt seine Aufgaben selbst zusammen (src/lib/exam.ts, planForExam): Er muss bei jedem
 // Startwert alle Aufgaben bekommen, die EXAM_SLOTS verlangt (mit Aufnahmen; ohne startet ihn die App nicht).
 // Die Daten lädt die App in src/lib/course.svelte.ts; courseIndex baut denselben Stand aus den Dateien nach.
@@ -17,10 +18,12 @@ import {
   isReviewed,
   partsOf,
   pathSteps,
+  practiceByGrammar,
   trainingLessons,
   type ExtraWordsFile,
   type GrammarFile,
   type GrammarPoint,
+  type GrammarPracticeFile,
   type LessonFile,
   type Sentence,
   type SentenceFile,
@@ -48,8 +51,8 @@ export interface CourseFiles {
   hsk: ReadonlyMap<string, { word: Word; level: number }>
   /** content/extra-words.json */
   extra?: ExtraWordsFile
-  /** je Stufe: content/hskN/lessons.json, sentences.json, grammar.json */
-  levels: readonly { lessons?: LessonFile; sentences?: SentenceFile; grammar?: GrammarFile }[]
+  /** je Stufe: content/hskN/lessons.json, sentences.json, grammar.json, grammar-practice.json */
+  levels: readonly { lessons?: LessonFile; sentences?: SentenceFile; grammar?: GrammarFile; practice?: GrammarPracticeFile }[]
 }
 
 /** Lernpfad, wie die App ihn lädt: nur geprüfte Lektionen, Grammatik und Zusatzwörter */
@@ -76,7 +79,8 @@ export function courseIndex(files: CourseFiles): CourseIndex & { lessonFiles: Le
     for (const s of l.sentences?.sentences ?? []) sentences.set(s.id, s)
     for (const g of l.grammar?.grammar ?? []) if (isReviewed(g.reviewed)) grammar.set(g.id, g)
   }
-  return { path: buildPath(lessonFiles), words, sentences, grammar, levelWords, names, lessonFiles }
+  const practice = practiceByGrammar(files.levels.map((l) => l.practice))
+  return { path: buildPath(lessonFiles), words, sentences, grammar, practice, levelWords, names, lessonFiles }
 }
 
 /** Problem einer Runde, sonst null: kein Satzbau oder der erste zu spät */
@@ -147,6 +151,7 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     check(node.id, (audio, seed) => planForTraining(c, trainingLessons(steps, node), audio, seed))
   // Grammatik üben: gleich nach dem Teil mit der Regel (alles davor geschafft, von ihrer Lektion bis zu diesem Teil)
   let rules = 0
+  const all = learnedContent(c.path, () => Infinity)
   for (const [id, src] of ruleSources(c.path)) {
     if (!c.grammar.has(id)) continue
     rules++
@@ -158,6 +163,10 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
       return plan
     })
     if (empty) problems.push(`Grammatik üben ${id}: keine Sätze zum Üben, sobald man die Regel hatte`)
+    // mit weiteren Übungssätzen (grammar-practice.json) auch mit dem meisten: der ganze Pfad geschafft
+    if (!c.practice?.get(id)?.length) continue
+    rules++
+    check(`Grammatik üben ${id} (ganzer Pfad geschafft)`, (audio, seed) => planForGrammar(c, id, all, audio, seed))
   }
   const examLevels = [...new Set(c.path.filter((l) => l.kind === 'test').map((l) => l.level))]
   for (const level of examLevels) {
