@@ -231,6 +231,18 @@
     {/if}
   </div>
 
+  <!-- Zum Testen: Versuchsseite der Sprechprüfung (views/SpeakTrial.svelte). Sprechübungen gibt es nur verstreut in den
+       Runden; hier lassen sich Urteile bewerten und falsch beurteilte Aufnahmen als WAV-Datei sichern. -->
+  <div class="list" style="margin-top: 12px">
+    <button class="list-item" onclick={() => go('/sprechen')}>
+      <span class="spacer">
+        <span class="block">Sprechprüfung testen</span>
+        <span class="muted small block">Zum Ausprobieren: nachsprechen, Urteile bewerten, Aufnahmen sichern</span>
+      </span>
+      <Icon name="chevron" size={20} />
+    </button>
+  </div>
+
   <p class="section-title">Darstellung</p>
   <div class="segmented" role="group" aria-label="Farbschema">
     {#each themes as th (th.id)}

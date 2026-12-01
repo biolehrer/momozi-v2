@@ -15,11 +15,12 @@
   ] as const
 
   function isCurrent(path: string) {
-    if (path === '/einstellungen') return ['/einstellungen', '/speicher', '/lizenzen', '/lehrplan'].includes(route.path)
-    // Töne, Sprechen, Grammatik, „Zeichen üben“, „Pinyin üben“ und die Clips mit allen Unterseiten (#/zeichen/…, #/pinyin/…, #/clips/…) gehören zu „Üben“
+    // die Versuchsseite der Sprechprüfung (#/sprechen) liegt bei den Test-Schaltern der Optionen
+    if (path === '/einstellungen') return ['/einstellungen', '/speicher', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path)
+    // Töne, Grammatik, „Zeichen üben“, „Pinyin üben“ und die Clips mit allen Unterseiten (#/zeichen/…, #/pinyin/…, #/clips/…) gehören zu „Üben“
     if (path === '/ueben')
       return (
-        ['/ueben', '/toene', '/sprechen', '/grammatik'].includes(route.path) ||
+        ['/ueben', '/toene', '/grammatik'].includes(route.path) ||
         ['/zeichen', '/pinyin', '/clips'].some((p) => route.path === p || route.path.startsWith(p + '/'))
       )
     return route.path === path
