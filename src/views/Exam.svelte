@@ -1564,25 +1564,33 @@
     gap: 8px;
   }
   /* Leiste unten im Lesen: alle Lese-Aufgaben, nach Teilen gruppiert */
-  /* 20 Lese-Aufgaben passen am Handy nicht in eine Zeile: dann zwei Teile je Zeile, nie quer durch einen Teil */
+  /* 20 Lese-Aufgaben passen am Handy nicht in eine Zeile: dort zwei Teile je Zeile, nie quer durch einen Teil;
+     die Knöpfe werden auf schmalen Geräten etwas schmaler, statt eine dritte Zeile zu öffnen */
   .task-bar {
-    max-width: 720px;
+    max-width: 360px;
     margin: 0 auto 10px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px 10px;
+  }
+  @media (min-width: 760px) {
+    .task-bar {
+      max-width: 720px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
   }
   .chip-group {
     display: flex;
+    justify-content: center;
     gap: 3px;
-    flex: 0 0 auto;
+    min-width: 0;
   }
   .task-chip {
-    flex: 0 0 auto;
-    min-width: 30px;
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 32px;
     height: 28px;
-    padding: 0 3px;
+    padding: 0;
     border-radius: 8px;
     border: 1px solid var(--line);
     background: transparent;
