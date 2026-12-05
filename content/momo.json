@@ -1,5 +1,5 @@
 {
-  "reviewed": { "by": "Claude", "date": "2026-12-01" },
+  "reviewed": { "by": "Claude", "date": "2026-12-05" },
   "hints": [
     {
       "id": "hallo",
@@ -122,6 +122,21 @@
         {
           "title": "Zeichen üben",
           "text": "Hier übst du die Zeichen aller Lektionen, die du abgeschlossen hast. Jeden Tag kommen ein paar neue dazu, und was du bald vergessen würdest, kommt wieder dran. Du schreibst die Zeichen und übst dazu Pinyin, Töne und Bedeutung. Unter „Decks“ übst du auf Wunsch auch HSK-Listen oder eigene Decks."
+        }
+      ]
+    },
+    {
+      "id": "bewerten",
+      "where": "Erste Abfrage einer Runde unter „Zeichen üben“ (nicht im Zeichen-Knoten des Lernpfads), sobald die Karte steht. Zwei Seiten, nichts bleibt scharf.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Wie gut wusstest du es?",
+          "text": "Nach jeder Abfrage bewertest du dich selbst. Bei „Nochmal“ kommt die Karte gleich in dieser Runde noch einmal und bald wieder. „Schwer“ holt sie früher zurück, nach dem halben Abstand. Bei „Gut“ wächst der Abstand, beim ersten Mal auf zwei Tage, bei „Leicht“ wächst er stark, beim ersten Mal auf etwa eine Woche."
+        },
+        {
+          "text": "Jede Abfrageart hat ihren eigenen Plan: Was dir schwerfällt, kommt öfter, was sitzt, immer seltener. Von einem Wort kommt am Tag meist nur eine Abfrage, Schreiben zuerst. Bedeutung, Töne und Pinyin eines neuen Wortes folgen an den nächsten Tagen.",
+          "pose": "freut"
         }
       ]
     },

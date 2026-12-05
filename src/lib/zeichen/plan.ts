@@ -7,7 +7,8 @@ import { tonesOf } from '../pinyin.ts'
 import { seedFrom } from '../rng.ts'
 import { wordKey, type Word } from '../types.ts'
 import { orderPathRound, orderSession, type DueCard, type PathFresh } from './order.ts'
-import { QUIZ_TYPES, type CardRecord, type QuizType, type SessionItem } from './types.ts'
+import { recallAt } from './scheduler.ts'
+import { QUIZ_PRIORITY, QUIZ_TYPES, type CardRecord, type QuizType, type SessionItem } from './types.ts'
 
 export function cardId(key: string, type: QuizType): string {
   return `${key}#${type}`
@@ -112,46 +113,143 @@ function isSecure(cards: readonly (CardRecord | undefined)[]): boolean {
   return cards.length > 0 && cards.every((c) => !!c && c.fsrs.state === State.Review && c.fsrs.stability >= SECURE_DAYS)
 }
 
-/** Fällige Karten und neue Wörter (gemischt, mixNew); ausgeblendete Wörter sind vorher herausgefiltert */
+/**
+ * Ein Wort, eine Abfrage am Tag: Sind mehrere Abfragearten eines Wortes fällig, kommt nur die wackeligste; die übrigen
+ * warten bis morgen, solange man sie dann laut FSRS noch mit mindestens dieser Wahrscheinlichkeit weiß (Ziel beim
+ * Wiederkommen: 90 %). Was nicht warten kann (frisch gelernte, wackelige Karten), kommt trotzdem, dann aber ohne eine
+ * weitere, die warten könnte. Wer täglich übt, sieht so keine Karte später als bei dieser Erinnerung.
+ * Grund: Die zweite Abfrage desselben Wortes am selben Tag ist leichter, weil die erste die Antwort schon gezeigt hat
+ * (Schreiben zeigt das Zeichen, Pinyin und Bedeutung zeigen beide Lösungen). Das verfälscht die Bewertung, und ein
+ * leichtes Wort kam so viermal hintereinander dran.
+ */
+export const WAIT_FLOOR = 0.85
+
+/**
+ * Neue Abfragearten eines Wortes (nach dem Kennenlernen noch nie abgefragt) kommen an Tagen, an denen das Wort sonst
+ * Pause hätte, je Tag eine. Ab so vielen Kalendertagen nach dem Kennenlernen kommt die nächste auch an einem Tag, an dem
+ * das Wort schon dran ist, damit sie bei einem Wort, das ständig fällig ist, nicht ewig wartet.
+ */
+export const NEW_TYPE_MAX_WAIT = 7
+
+const DAY = 24 * 60 * 60 * 1000
+
+/** Beginn des Tages (Gerätezeit) in ms */
+export function startOfDay(now: number): number {
+  const d = new Date(now)
+  d.setHours(0, 0, 0, 0)
+  return d.getTime()
+}
+
+/** Noch nie bewertet: leere Karte vom Kennenlernen oder gar keine (Abfrageart erst später eingeschaltet) */
+function unanswered(c: CardRecord | undefined): boolean {
+  return !c || c.fsrs.state === State.New
+}
+
+/** Heute (Gerätezeit) schon bewertet, hier oder im Zeichen-Knoten des Lernpfads? */
+function ratedSince(c: CardRecord | undefined, start: number): boolean {
+  const last = c?.fsrs.last_review
+  return !!last && new Date(last).getTime() >= start
+}
+
+/** volle Kalendertage (Gerätezeit) von a bis b, Sommer- und Winterzeit herausgerechnet */
+function dayDiff(a: number, b: number): number {
+  return Math.round((startOfDay(b) - startOfDay(a)) / DAY)
+}
+
+/** Abfragearten in der Reihenfolge ihres Vorrangs (QUIZ_PRIORITY: Schreiben, Bedeutung, Töne, Pinyin) */
+export function byPriority<T extends { type: QuizType }>(list: readonly T[]): T[] {
+  return [...list].sort((a, b) => QUIZ_PRIORITY.indexOf(a.type) - QUIZ_PRIORITY.indexOf(b.type))
+}
+
+/**
+ * Was von einem schon eingeführten Wort heute drankommt (ein Wort, eine Abfrage am Tag, siehe WAIT_FLOOR und
+ * NEW_TYPE_MAX_WAIT; Vorrang nach QUIZ_PRIORITY):
+ * 1. Schreiben, wenn es fällig ist: Es ist der Kern und wartet nie;
+ * 2. andere fällige Abfragen, die keinen Tag warten können, alle;
+ * 3. kam bis dahin nichts und war das Wort heute noch nicht dran: die fällige mit der geringsten Erinnerung (die
+ *    wackeligste; bei Gleichstand nach Vorrang, Pinyin zuletzt);
+ * 4. ist gar nichts fällig und war das Wort heute noch nicht dran: die nächste neue Abfrageart nach Vorrang (Schreiben,
+ *    Bedeutung, Töne, Pinyin); ab NEW_TYPE_MAX_WAIT Tagen nach dem Kennenlernen kommt sie auch neben anderen.
+ */
+export function pickForWord(
+  types: readonly QuizType[],
+  existing: readonly (CardRecord | undefined)[],
+  now: number,
+  end = endOfDay(now),
+): { type: QuizType; card: CardRecord | undefined }[] {
+  const free = !existing.some((c) => ratedSince(c, startOfDay(now)))
+  const tomorrow = now + DAY
+  const cards = byPriority(types.map((type, i) => ({ type, card: existing[i] })))
+  const reviews = cards
+    .filter((x): x is { type: QuizType; card: CardRecord } => !unanswered(x.card) && isDue(x.card, now, end))
+    .map((x) => ({
+      ...x,
+      recall: recallAt(x.card.fsrs, now),
+      canWait: x.card.fsrs.state === State.Review && recallAt(x.card.fsrs, tomorrow) >= WAIT_FLOOR,
+    }))
+  const picks: { type: QuizType; card: CardRecord | undefined }[] = reviews.filter((r) => r.type === 'write' || !r.canWait)
+  if (free && !picks.length && reviews.length) {
+    // die wackeligste; bei Gleichstand die erste nach Vorrang
+    picks.push(reviews.reduce((a, b) => (b.recall < a.recall ? b : a)))
+  }
+  const next = cards.find((x) => unanswered(x.card))
+  if (next) {
+    const since = Math.min(...existing.filter((c) => !!c).map((c) => c.createdAt))
+    const waited = Number.isFinite(since) ? dayDiff(since, now) : 0
+    if ((free && !reviews.length) || waited >= NEW_TYPE_MAX_WAIT) picks.push(next)
+  }
+  return picks.map(({ type, card }) => ({ type, card }))
+}
+
+/**
+ * Fällige Karten und neue Wörter (gemischt, mixNew); ausgeblendete Wörter sind vorher herausgefiltert. Wörter, für die
+ * keine eingeschaltete Abfrageart möglich ist (etwa nur „Töne“ an und kein Ton bekannt), kommen gar nicht dran.
+ */
 function collect(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>, o: PlanOptions) {
   const end = endOfDay(o.now)
   const due: DueCard[] = []
   const fresh: Word[] = []
+  let known = 0
   let secure = 0
   for (const w of words) {
     const k = wordKey(w)
     const types = typesFor(w, o.enabled)
+    if (!types.length) continue
     const existing = types.map((t) => cards.get(cardId(k, t)))
     if (existing.every((c) => !c)) {
       fresh.push(w)
       continue
     }
+    known++
     if (isSecure(existing)) secure++
-    types.forEach((type, i) => {
-      const c = existing[i]
-      if (o.everything || isDue(c, o.now, end)) {
-        due.push({ item: { kind: 'quiz', word: w, type }, at: c ? new Date(c.fsrs.due).getTime() : 0 })
-      }
-    })
+    const picks = o.everything ? types.map((type, i) => ({ type, card: existing[i] })) : pickForWord(types, existing, o.now, end)
+    for (const { type, card } of picks) {
+      due.push({ item: { kind: 'quiz', word: w, type }, at: card ? new Date(card.fsrs.due).getTime() : 0 })
+    }
   }
-  return { due, fresh: mixNew(fresh, dayString(new Date(o.now))), secure }
+  return { due, fresh: mixNew(fresh, dayString(new Date(o.now))), known, secure }
 }
 
 /** Überblick: fällige Karten, neue Wörter für heute, gelernte Wörter */
 export function overviewOf(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>, o: PlanOptions): Overview {
-  const { due, fresh, secure } = collect(words, cards, o)
+  const { due, fresh, known, secure } = collect(words, cards, o)
   const newToday = Math.max(0, Math.min(fresh.length, o.newLimit))
   return {
     due: due.length,
     newToday,
-    learned: words.length - fresh.length,
+    learned: known,
     secure,
     total: words.length,
     next: fresh.slice(0, Math.min(newToday, NEXT_SHOWN)),
   }
 }
 
-/** Karten einer Übungsrunde: fällige zuerst nach Fälligkeit, neue Wörter gemischt dazwischen (orderSession) */
+/**
+ * Karten einer Übungsrunde: fällige zuerst nach Fälligkeit, neue Wörter gemischt dazwischen (orderSession). Ein neues
+ * Wort kommt mit seiner Kennenlern-Karte und danach einer Abfrage, der ersten eingeschalteten nach Vorrang (Schreiben,
+ * sonst Bedeutung, Töne, Pinyin); die übrigen Abfragearten kommen an den folgenden Tagen (pickForWord). Das Deck
+ * „Markiert“ (everything) übt alles auf einmal.
+ */
 export function planSession(
   words: readonly Word[],
   cards: ReadonlyMap<string, CardRecord>,
@@ -162,17 +260,22 @@ export function planSession(
   const limit = Math.max(0, o.newLimit)
   return orderSession(
     due,
-    fresh.slice(0, limit).map((word) => ({ word, types: typesFor(word, o.enabled) })),
+    fresh.slice(0, limit).map((word) => {
+      const types = typesFor(word, o.enabled)
+      const first = QUIZ_PRIORITY.find((t) => types.includes(t))
+      return { word, types: o.everything || !first ? types : [first] }
+    }),
     rand,
   )
 }
 
 /**
- * Runde eines Zeichen-Knotens im Lernpfad, mit dem Schwerpunkt Schreiben: Ein neues Wort kommt wie unter „Zeichen üben“
- * (Kennenlernen mit Strichfolge, dann jede eingeschaltete Abfrageart) und wird eine Gruppe später ein zweites Mal aus
- * dem Gedächtnis geschrieben. Ein schon eingeführtes Wort wird einmal geschrieben, dazu kommt, was von ihm sonst fällig
- * ist. Schreiben ist immer dabei, auch wenn es unter „Zeichen üben“ ausgeschaltet ist. Neue Wörter kommen in Gruppen
- * von zwei, höchstens drei, und werden abgefragt, bevor die nächsten kommen (orderPathRound).
+ * Runde eines Zeichen-Knotens im Lernpfad, nur Schreiben: Ein neues Wort lernt man mit der Strichfolge kennen, schreibt
+ * es danach aus dem Gedächtnis und eine Gruppe später ein zweites Mal (`second`); war das erste Schreiben fehlerfrei,
+ * fällt das zweite weg (Practice.svelte, dropSecond in order.ts). Ein schon eingeführtes Wort wird einmal geschrieben.
+ * Pinyin, Töne und Bedeutung übt der Knoten nicht, die kommen unter „Zeichen üben“ an den folgenden Tagen. Schreiben
+ * ist immer dabei, auch wenn es unter „Zeichen üben“ ausgeschaltet ist. Neue Wörter kommen in Gruppen von zwei,
+ * höchstens drei, und werden abgefragt, bevor die nächsten kommen (orderPathRound).
  */
 export function planPathRound(
   words: readonly Word[],
@@ -180,23 +283,17 @@ export function planPathRound(
   o: Pick<PlanOptions, 'enabled' | 'now'>,
   rand: () => number = Math.random,
 ): SessionItem[] {
-  const end = endOfDay(o.now)
   const known: DueCard[] = []
   const fresh: PathFresh[] = []
   for (const w of words) {
     const k = wordKey(w)
-    const others = typesFor(w, o.enabled).filter((t) => t !== 'write')
     const write = cards.get(cardId(k, 'write'))
-    const existing = others.map((t) => cards.get(cardId(k, t)))
-    if (!write && existing.every((c) => !c)) {
-      fresh.push({ word: w, types: ['write', ...others], later: ['write'] })
+    const others = typesFor(w, o.enabled).filter((t) => t !== 'write')
+    if (!write && others.every((t) => !cards.get(cardId(k, t)))) {
+      fresh.push({ word: w, types: ['write'], later: ['write'] })
       continue
     }
     known.push({ item: { kind: 'quiz', word: w, type: 'write' }, at: write ? new Date(write.fsrs.due).getTime() : 0 })
-    others.forEach((type, i) => {
-      const c = existing[i]
-      if (isDue(c, o.now, end)) known.push({ item: { kind: 'quiz', word: w, type }, at: c ? new Date(c.fsrs.due).getTime() : 0 })
-    })
   }
   // bekannte Karten nach Fälligkeit
   const knownItems = known.sort((a, b) => a.at - b.at).map((d) => d.item)

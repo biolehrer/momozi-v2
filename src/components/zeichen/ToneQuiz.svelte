@@ -2,15 +2,18 @@
   // Abfrage „Töne“: Zeichen sehen, Ton jeder Silbe angeben, mit den Tasten unten (oder 1–5 auf der Tastatur).
   // Früher ließ sich der Ton auch als Geste auf die Zeichen wischen; das war zu verwirrend, weil die Fläche wie eine
   // Zeichenfläche aussah (Rückmeldung des Nutzers vom 5.12.2026). Die Zeichen stehen jetzt nur noch zum Ansehen da.
+  // Danach bewertet man wie überall selbst (GradeButtons, ohne Vorauswahl); das Ergebnis der Töne steht darüber.
+  import GradeButtons from './GradeButtons.svelte'
   import WordSpeak from './WordSpeak.svelte'
   import Pinyin from '../Pinyin.svelte'
   import { app } from '../../lib/state.svelte'
-  import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
+  import { consume, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin, markedSyllables, splitNumeric, tonesOf } from '../../lib/pinyin'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
+  import type { Grade4 } from '../../lib/zeichen/scheduler'
   import type { Word } from '../../lib/types'
 
-  let { word, onrate }: { word: Word; onrate: (grade: 1 | 3) => void } = $props()
+  let { word, onrate }: { word: Word; onrate: (grade: Grade4) => void } = $props()
 
   const chars = $derived([...word.s])
   const also = $derived(alsoMeanings(word))
@@ -54,10 +57,8 @@
     if (!finished && /^[0-5]$/.test(k)) {
       consume(e)
       answer(k === '0' ? 5 : Number(k))
-    } else if (finished && isPrimary(k)) {
-      consume(e)
-      onrate(wrongCount === 0 ? 3 : 1)
     }
+    // danach bewertet GradeButtons (1–4)
   }
 </script>
 
@@ -117,9 +118,7 @@
 <div class="dock bottom">
   <div class="dock-inner">
     {#if finished}
-      <button class="btn" class:good={wrongCount === 0} class:primary={wrongCount > 0} onclick={() => onrate(wrongCount === 0 ? 3 : 1)}>
-        Weiter <kbd class="key">↵</kbd>
-      </button>
+      <GradeButtons {onrate} />
     {:else}
       <div class="tones">
         {#each BUTTONS as b (b.tone)}

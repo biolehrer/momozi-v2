@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import type { Word } from '../types'
 import {
+  dropSecond,
   interleave,
   MIN_GAP,
   mixCards,
@@ -10,6 +11,7 @@ import {
   pathGroups,
   requeue,
   requeueNear,
+  schedules,
   type DueCard,
   type PathFresh,
 } from './order'
@@ -232,5 +234,37 @@ describe('requeueNear (Nochmal im Lernpfad)', () => {
   it('am Ende der Runde: hinten anhängen', () => {
     expect(requeueNear(items, items.length - 1).at(-1)).toEqual({ ...items[items.length - 1], repeat: true })
     expect(requeueNear(items, items.length - 2).at(-1)).toEqual({ ...items[items.length - 2], repeat: true })
+  })
+})
+
+describe('dropSecond und schedules (zweites Schreiben, Übung ohne neue Planung)', () => {
+  const a = w('一')
+  const b = w('二')
+  const second = (word: Word): SessionItem => ({ kind: 'quiz', word, type: 'write', second: true })
+  const repeated = (word: Word): SessionItem => ({ kind: 'quiz', word, type: 'write', repeat: true })
+
+  it('erstes Schreiben fehlerfrei: das zweite Schreiben desselben Wortes fällt weg, sonst nichts', () => {
+    const list = [quiz(a, 'write'), quiz(b, 'write'), second(a), second(b)]
+    expect(dropSecond(list, 0)).toEqual([quiz(a, 'write'), quiz(b, 'write'), second(b)])
+    expect(dropSecond([quiz(a, 'write'), quiz(b, 'write')], 0)).toEqual([quiz(a, 'write'), quiz(b, 'write')])
+  })
+
+  it('nimmt nur ein zweites Schreiben nach der Karte weg, nie eine Wiederholung', () => {
+    const list: SessionItem[] = [second(a), quiz(a, 'write'), repeated(a)]
+    expect(dropSecond(list, 1)).toEqual(list)
+  })
+
+  it('„Nochmal“ beim zweiten Schreiben: Die Kopie ist eine Wiederholung, kein zweites Schreiben mehr', () => {
+    const list = [second(a), quiz(b, 'write'), quiz(w('三'), 'write'), quiz(w('四'), 'write'), quiz(w('五'), 'write')]
+    for (const out of [requeueNear(list, 0), requeue(list, 0)]) {
+      expect(out.filter((x, i) => i > 0 && x.word === a)).toEqual([{ kind: 'quiz', word: a, type: 'write', repeat: true }])
+    }
+  })
+
+  it('nur die erste Abfrage plant die Karte; Wiederholung und zweites Schreiben sind Übung', () => {
+    expect(schedules(quiz(a, 'write'))).toBe(true)
+    expect(schedules(repeated(a))).toBe(false)
+    expect(schedules(second(a))).toBe(false)
+    expect(schedules({ kind: 'learn', word: a })).toBe(false)
   })
 })

@@ -3,7 +3,7 @@
 // neue Wörter in kleinen Gruppen, jede gleich abgefragt, bevor die nächste kommt.
 // Nur reine Funktionen ohne App-Zustand (Tests: order.test.ts).
 import type { Word } from '../types.ts'
-import type { QuizType, SessionItem } from './types.ts'
+import { QUIZ_PRIORITY, type QuizType, type SessionItem } from './types.ts'
 
 /**
  * So viele andere Karten liegen mindestens zwischen zwei Karten zum selben Wort –
@@ -83,13 +83,31 @@ export function interleave(queue: SessionItem[], gap = MIN_GAP, recent: SessionI
 
 
 /**
+ * Plant diese Antwort die Karte neu (FSRS)? Nur die erste Abfrage einer Karte in der Runde. Die Kopie nach „Nochmal“
+ * (`repeat`) und das zweite Schreiben im Zeichen-Knoten (`second`) sind Übung: Sie kommen ins Protokoll, die Karte
+ * bleibt, wie die erste Antwort sie geplant hat. Sonst hielte FSRS ein „Gut“ in der Wiederholung für eine bestandene
+ * Wiederholung derselben Karte, und weil es dort für „Gut“ mindestens einen Tag mehr gibt als für „Schwer“, käme ein
+ * gerade vergessenes Wort erst übermorgen wieder statt morgen.
+ */
+export function schedules(it: SessionItem): boolean {
+  return it.kind === 'quiz' && !it.repeat && !it.second
+}
+
+/** Kopie einer Karte nach „Nochmal“: als Wiederholung markiert, nie als geplantes zweites Schreiben (dropSecond) */
+function repeatOf(it: SessionItem): SessionItem {
+  if (it.kind !== 'quiz') return { ...it }
+  const { second: _second, ...rest } = it
+  return { ...rest, repeat: true }
+}
+
+/**
  * „Nochmal“ für die Karte an Stelle `index`: eine Kopie (als Wiederholung markiert, `repeat`) kommt nach etwa `gap`
  * anderen Karten wieder, der Rest der Sitzung wird dafür neu auf Abstand gebracht. Gibt die neue Kartenliste zurück.
  */
 export function requeue(items: SessionItem[], index: number, gap = MIN_GAP): SessionItem[] {
   const rest = items.slice(index + 1)
   const it = items[index]
-  rest.splice(Math.min(rest.length, gap), 0, it.kind === 'quiz' ? { ...it, repeat: true } : { ...it })
+  rest.splice(Math.min(rest.length, gap), 0, repeatOf(it))
   const recent = items.slice(Math.max(0, index + 1 - (gap + 1)), index + 1)
   return [...items.slice(0, index + 1), ...interleave(rest, gap, recent)]
 }
@@ -105,7 +123,7 @@ export const PATH_REQUEUE_GAP = 3
  */
 export function requeueNear(items: SessionItem[], index: number, gap = PATH_REQUEUE_GAP): SessionItem[] {
   const it = items[index]
-  const copy: SessionItem = it.kind === 'quiz' ? { ...it, repeat: true } : { ...it }
+  const copy = repeatOf(it)
   const rest = items.slice(index + 1)
   const k = spreadKey(it)
   // p: so viele Karten kommen vor der Kopie; p = 0 hieße direkt nach der Karte selbst
@@ -180,7 +198,7 @@ export interface PathFresh {
 /**
  * Runde eines Zeichen-Knotens im Lernpfad anordnen. Die neuen Wörter kommen in Gruppen von zwei, höchstens drei
  * (pathGroups): erst ihre Kennenlern-Karten, dann ihre Abfragen gemischt mit den späteren Abfragen der Gruppe davor
- * (`later`, meist ein zweites Schreiben) und einem Teil der schon bekannten Karten (`known`). Erst danach kommen die
+ * (`later`, das zweite Schreiben, markiert als `second`) und einem Teil der schon bekannten Karten (`known`). Erst danach kommen die
  * nächsten neuen Wörter. Zum Schluss die späteren Abfragen der letzten Gruppe und die übrigen bekannten Karten.
  * Gemischt wird mit mixCards: abwechslungsreich, ohne zwei Karten zum selben Wort hintereinander, wo es geht.
  */
@@ -188,7 +206,8 @@ export function orderPathRound(fresh: readonly PathFresh[], known: readonly Sess
   const sizes = pathGroups(fresh.length)
   const out: SessionItem[] = []
   const mix = (items: SessionItem[]) => out.push(...mixCards(items, out[out.length - 1], rand))
-  const quizzes = (f: PathFresh, types: QuizType[]) => types.map((type): SessionItem => ({ kind: 'quiz', word: f.word, type }))
+  const quizzes = (f: PathFresh, types: QuizType[], second = false) =>
+    types.map((type): SessionItem => (second ? { kind: 'quiz', word: f.word, type, second } : { kind: 'quiz', word: f.word, type }))
   let carry: SessionItem[] = []
   let from = 0
   let k = 0
@@ -199,10 +218,24 @@ export function orderPathRound(fresh: readonly PathFresh[], known: readonly Sess
     const upto = Math.round(((g + 1) * known.length) / (sizes.length + 1))
     mix([...group.flatMap((f) => quizzes(f, f.types)), ...carry, ...known.slice(k, upto)])
     k = upto
-    carry = group.flatMap((f) => quizzes(f, f.later))
+    carry = group.flatMap((f) => quizzes(f, f.later, true))
   })
   mix([...carry, ...known.slice(k)])
   return out
+}
+
+/**
+ * Erstes Schreiben eines neuen Wortes im Zeichen-Knoten fehlerfrei: Das geplante zweite Schreiben (`second`) desselben
+ * Wortes fällt weg, wer es kann, muss es nicht gleich noch einmal zeigen. Gibt die Kartenliste ohne diese Karte zurück
+ * (unverändert, wenn keine mehr aussteht).
+ */
+export function dropSecond(items: readonly SessionItem[], index: number): SessionItem[] {
+  const it = items[index]
+  if (!it || it.kind !== 'quiz') return [...items]
+  const at = items.findIndex(
+    (x, i) => i > index && x.kind === 'quiz' && x.second && !x.repeat && x.type === it.type && readingKey(x.word) === readingKey(it.word),
+  )
+  return at < 0 ? [...items] : [...items.slice(0, at), ...items.slice(at + 1)]
 }
 
 /** fällige Karte mit Fälligkeitszeitpunkt (ms) */
@@ -214,7 +247,7 @@ export interface DueCard {
 /**
  * Sitzung anordnen:
  * - Wiederholungen: Wörter nach ihrer am längsten fälligen Karte, die Karten reihum (erst von jedem Wort eine,
- *   dann die nächste) – die Karten eines Wortes werden meist zusammen fällig, weil man sie zusammen beantwortet hat
+ *   dann die nächste); von einem Wort Schreiben zuerst, dann Bedeutung, Töne, Pinyin (QUIZ_PRIORITY)
  * - neue Wörter (Kennenlern-Karte, dann die Abfragen in zufälliger Folge) gleichmäßig dazwischen
  * - zuletzt mit interleave() auf Abstand gebracht
  */
@@ -228,7 +261,10 @@ export function orderSession(
     const k = readingKey(d.item.word)
     byWord.set(k, [...(byWord.get(k) ?? []), d])
   }
-  const groups = [...byWord.values()].map((g) => g.sort((a, b) => a.at - b.at)).sort((a, b) => a[0].at - b[0].at)
+  // je Wort Schreiben zuerst (QUIZ_PRIORITY): Was danach kommt, zeigt das Zeichen schon, das Schreiben bliebe nicht ehrlich
+  const rank = (d: DueCard) => (d.item.kind === 'quiz' ? QUIZ_PRIORITY.indexOf(d.item.type) : -1)
+  const first = (g: DueCard[]) => Math.min(...g.map((d) => d.at))
+  const groups = [...byWord.values()].map((g) => g.sort((a, b) => rank(a) - rank(b) || a.at - b.at)).sort((a, b) => first(a) - first(b))
   const reviews: SessionItem[] = []
   for (let round = 0; groups.some((g) => g.length > round); round++) {
     for (const g of groups) if (round < g.length) reviews.push(g[round].item)

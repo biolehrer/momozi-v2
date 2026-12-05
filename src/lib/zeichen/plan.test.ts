@@ -1,13 +1,31 @@
-import { createEmptyCard, fsrs, Rating, State } from 'ts-fsrs'
+import { createEmptyCard, fsrs, Rating, State, type Card } from 'ts-fsrs'
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import { wordKey, type Word } from '../types'
-import { cardId, dayString, isDue, mixNew, NEXT_SHOWN, overviewOf, planPathRound, planSession, SECURE_DAYS, toneQuizPossible, typesFor, uniteWords } from './plan'
+import {
+  cardId,
+  dayString,
+  isDue,
+  mixNew,
+  NEW_TYPE_MAX_WAIT,
+  NEXT_SHOWN,
+  overviewOf,
+  pickForWord,
+  planPathRound,
+  planSession,
+  SECURE_DAYS,
+  toneQuizPossible,
+  typesFor,
+  uniteWords,
+  WAIT_FLOOR,
+} from './plan'
+import { recallAt } from './scheduler'
 import type { CardRecord, QuizType } from './types'
 
 const ALL: Record<QuizType, boolean> = { write: true, pinyin: true, tone: true, meaning: true }
 const NOW = new Date('2026-11-30T09:00:00+01:00').getTime()
 const DAY = 24 * 60 * 60 * 1000
+const startOf = (t: number) => new Date(t).setHours(0, 0, 0, 0)
 
 const ni: Word = { s: '你', n: 'ni3', m: 'du' }
 const hao: Word = { s: '好', n: 'hao3', m: 'gut' }
@@ -150,14 +168,157 @@ describe('Überblick und Übungsrunde', () => {
     const items = planSession(words, cards, { enabled: ALL, newLimit: 1, now: NOW }, makeRng(3))
     const learn = items.filter((x) => x.kind === 'learn')
     expect(learn.map((x) => x.word)).toEqual([mixed[0]])
-    // 你: nur die fällige Schreib-Karte; das neue Wort: Kennenlernen und jede Abfrage, die es hat
+    // 你: nur die fällige Schreib-Karte; das neue Wort: Kennenlernen und eine Abfrage, Schreiben (die übrigen Arten
+    // kommen an den folgenden Tagen, pickForWord)
     expect(items.filter((x) => x.word.s === '你')).toEqual([{ kind: 'quiz', word: ni, type: 'write' }])
-    expect(items.filter((x) => x.word === mixed[0] && x.kind === 'quiz')).toHaveLength(typesFor(mixed[0], ALL).length)
+    expect(items.filter((x) => x.word === mixed[0] && x.kind === 'quiz')).toEqual([{ kind: 'quiz', word: mixed[0], type: 'write' }])
+    expect(items.findIndex((x) => x.word === mixed[0] && x.kind === 'learn')).toBeLessThan(
+      items.findIndex((x) => x.word === mixed[0] && x.kind === 'quiz'),
+    )
+  })
+
+  it('neues Wort ohne Schreiben: Kennenlernen und die erste eingeschaltete Abfrageart nach Vorrang (Bedeutung)', () => {
+    const items = planSession([hao], new Map(), { enabled: { ...ALL, write: false }, newLimit: 1, now: NOW })
+    expect(items).toEqual([
+      { kind: 'learn', word: hao },
+      { kind: 'quiz', word: hao, type: 'meaning' },
+    ])
+    const tones = planSession([hao], new Map(), { enabled: { ...ALL, write: false, meaning: false }, newLimit: 1, now: NOW })
+    expect(tones.map((x) => (x.kind === 'quiz' ? x.type : 'learn'))).toEqual(['learn', 'tone'])
+  })
+
+  it('„Markiert“ stellt ein neues Wort mit allen Abfragen vor', () => {
+    const items = planSession([hao], new Map(), { enabled: ALL, newLimit: Infinity, everything: true, now: NOW })
+    expect(items.filter((x) => x.kind === 'quiz').map((x) => (x.kind === 'quiz' ? x.type : '')).sort()).toEqual(['meaning', 'pinyin', 'tone', 'write'])
+  })
+
+  it('ein Wort ohne mögliche Abfrageart kommt gar nicht dran, auch nicht als neues', () => {
+    // nur Töne an, 你 ohne Pinyin hat keinen Ton
+    const bare: Word = { s: '你', n: '', m: 'du' }
+    const o = { enabled: { write: false, pinyin: false, tone: true, meaning: false }, newLimit: 5, now: NOW }
+    expect(planSession([bare], new Map(), o)).toEqual([])
+    expect(overviewOf([bare], new Map(), o)).toMatchObject({ due: 0, newToday: 0, learned: 0, total: 1 })
   })
 
   it('Karten ausgeschalteter Abfragearten kommen nicht dran', () => {
     const items = planSession([ni], cards, { enabled: { ...ALL, write: false }, newLimit: 0, now: NOW })
     expect(items).toEqual([])
+  })
+})
+
+describe('pickForWord (ein Wort, eine Abfrage am Tag)', () => {
+  const TYPES: QuizType[] = ['write', 'pinyin', 'tone', 'meaning']
+  const HOUR = 60 * 60 * 1000
+  /** bewertete Karte: Stabilität s Tage, zuletzt vor `ago` Tagen bewertet, fällig in `due` Tagen (negativ: überfällig) */
+  const rated = (type: QuizType, s: number, ago: number, due: number, more: Partial<Card> = {}, createdAt = NOW - 3 * DAY): CardRecord => {
+    const c = record(nihao, type, NOW + due * DAY, State.Review)
+    return { ...c, createdAt, fsrs: { ...c.fsrs, stability: s, difficulty: 5, reps: 1, last_review: new Date(NOW - ago * DAY), ...more } }
+  }
+  /** leere Karte vom Kennenlernen */
+  const empty = (type: QuizType, createdAt = NOW - 3 * DAY): CardRecord => ({
+    id: cardId(wordKey(nihao), type),
+    wordKey: wordKey(nihao),
+    type,
+    fsrs: createEmptyCard(new Date(createdAt)),
+    createdAt,
+  })
+  const pick = (existing: (CardRecord | undefined)[], now = NOW) => pickForWord(TYPES, existing, now).map((p) => p.type)
+  const canWait = (c: CardRecord) => recallAt(c.fsrs, NOW + DAY) >= WAIT_FLOOR
+
+  it('Schreiben kommt immer, wenn es fällig ist, auch wenn es warten könnte; die übrigen warten dann', () => {
+    const write = rated('write', 10, 10, 0)
+    const pinyin = rated('pinyin', 5, 7, -2)
+    expect(recallAt(pinyin.fsrs, NOW)).toBeLessThan(recallAt(write.fsrs, NOW))
+    expect([canWait(write), canWait(pinyin)]).toEqual([true, true])
+    expect(pick([write, pinyin, rated('tone', 20, 5, 15), rated('meaning', 20, 5, 15)])).toEqual(['write'])
+    // auch, wenn das Wort heute schon dran war (etwa im Deck „Markiert“ eine andere Abfrageart)
+    const today = rated('meaning', 2.3, 0, 2, { last_review: new Date(NOW - HOUR) })
+    expect(pick([write, rated('pinyin', 20, 5, 15), rated('tone', 20, 5, 15), today])).toEqual(['write'])
+  })
+
+  it('von mehreren anderen fälligen Abfragen kommt nur die wackeligste, die übrigen warten', () => {
+    const write = rated('write', 20, 5, 15)
+    const meaning = rated('meaning', 5, 7, -2)
+    const pinyin = rated('pinyin', 10, 10, 0)
+    expect(recallAt(meaning.fsrs, NOW)).toBeLessThan(recallAt(pinyin.fsrs, NOW))
+    expect([canWait(meaning), canWait(pinyin)]).toEqual([true, true])
+    expect(pick([write, pinyin, rated('tone', 20, 5, 15), meaning])).toEqual(['meaning'])
+    // andersherum: dann eben Pinyin
+    expect(pick([write, rated('pinyin', 5, 7, -2), rated('tone', 20, 5, 15), rated('meaning', 10, 10, 0)])).toEqual(['pinyin'])
+  })
+
+  it('bei Gleichstand nach Vorrang: Bedeutung vor Tönen vor Pinyin', () => {
+    const same = (t: QuizType) => rated(t, 10, 10, 0)
+    expect(pick([rated('write', 20, 5, 15), same('pinyin'), same('tone'), same('meaning')])).toEqual(['meaning'])
+    expect(pick([rated('write', 20, 5, 15), same('pinyin'), same('tone'), rated('meaning', 20, 5, 15)])).toEqual(['tone'])
+  })
+
+  it('was keinen Tag warten kann, kommt trotzdem, und dann keine weitere, die warten könnte', () => {
+    const pinyin = rated('pinyin', 0.212, 1, 0)
+    const tone = rated('tone', 0.5, 1, 0)
+    const meaning = rated('meaning', 10, 11, -1)
+    expect([canWait(pinyin), canWait(tone), canWait(meaning)]).toEqual([false, false, true])
+    expect(pick([rated('write', 20, 5, 15), pinyin, tone, meaning])).toEqual(['tone', 'pinyin'])
+    // Schreiben fällig und eine andere kann nicht warten: beide
+    expect(pick([rated('write', 10, 10, 0), rated('pinyin', 20, 5, 15), tone, meaning])).toEqual(['write', 'tone'])
+    // die wackeligste kann warten, eine andere nicht: nur die, die nicht warten kann
+    const sure = rated('meaning', 60, 80, -20)
+    expect(recallAt(sure.fsrs, NOW)).toBeLessThan(recallAt(tone.fsrs, NOW) + 0.05)
+    expect(canWait(sure)).toBe(true)
+    expect(pick([rated('write', 20, 5, 15), rated('pinyin', 20, 5, 15), tone, sure])).toEqual(['tone'])
+  })
+
+  it('war das Wort heute schon dran, kommt nur noch, was nicht warten kann', () => {
+    const today = rated('write', 2.3, 0, 2, { last_review: new Date(NOW - HOUR) })
+    expect(pick([today, rated('pinyin', 10, 10, 0), rated('tone', 20, 5, 15), rated('meaning', 20, 5, 15)])).toEqual([])
+    expect(pick([today, rated('pinyin', 0.212, 1, 0), rated('tone', 20, 5, 15), rated('meaning', 20, 5, 15)])).toEqual(['pinyin'])
+    // gestern Abend zählt nicht als heute
+    const yesterday = rated('write', 2.3, 0, 2, { last_review: new Date(startOf(NOW) - HOUR) })
+    expect(pick([yesterday, rated('pinyin', 10, 10, 0), rated('tone', 20, 5, 15), rated('meaning', 20, 5, 15)])).toEqual(['pinyin'])
+  })
+
+  it('neue Abfragearten kommen an freien Tagen, je Tag eine: nach Schreiben Bedeutung, Töne, Pinyin', () => {
+    const write = rated('write', 2.3, 1, 1)
+    expect(pick([write, empty('pinyin'), empty('tone'), empty('meaning')])).toEqual(['meaning'])
+    expect(pick([write, empty('pinyin'), empty('tone'), rated('meaning', 2.3, 1, 1)])).toEqual(['tone'])
+    expect(pick([write, empty('pinyin'), rated('tone', 2.3, 1, 1), rated('meaning', 2.3, 1, 1)])).toEqual(['pinyin'])
+    // Abfrageart erst später eingeschaltet: Karte fehlt ganz
+    expect(pick([write, undefined, undefined, rated('meaning', 2.3, 1, 1)])).toEqual(['tone'])
+    // Schreiben noch offen (etwa erst eingeschaltet, als das Wort schon gelernt war): Schreiben zuerst
+    expect(pick([undefined, rated('pinyin', 2.3, 1, 1), rated('tone', 2.3, 1, 1), rated('meaning', 2.3, 1, 1)])).toEqual(['write'])
+  })
+
+  it('eine neue Abfrageart wartet, solange das Wort sonst dran ist', () => {
+    const due = rated('write', 2.3, 2, 0)
+    expect(pick([due, empty('pinyin'), empty('tone'), empty('meaning')])).toEqual(['write'])
+    const today = rated('write', 2.3, 0, 2, { last_review: new Date(NOW - HOUR) })
+    expect(pick([today, empty('pinyin'), empty('tone'), empty('meaning')])).toEqual([])
+  })
+
+  it('ab NEW_TYPE_MAX_WAIT Kalendertagen nach dem Kennenlernen kommt sie auch neben einer Wiederholung', () => {
+    // vor sieben Kalendertagen spät abends kennengelernt: zählt als sieben Tage, auch wenn es noch keine 7 × 24 Stunden sind
+    const intro = new Date(NOW - NEW_TYPE_MAX_WAIT * DAY)
+    intro.setHours(23, 0, 0, 0)
+    const at = intro.getTime()
+    expect(NOW - at).toBeLessThan(NEW_TYPE_MAX_WAIT * DAY)
+    const due = rated('write', 2.3, 2, 0, {}, at)
+    expect(pick([due, empty('pinyin', at), empty('tone', at), empty('meaning', at)])).toEqual(['write', 'meaning'])
+    // auch an einem Tag, an dem das Wort schon dran war
+    const today = rated('write', 2.3, 0, 2, { last_review: new Date(NOW - HOUR) }, at)
+    expect(pick([today, empty('pinyin', at), empty('tone', at), empty('meaning', at)])).toEqual(['meaning'])
+    // einen Tag früher noch nicht
+    const later = at + DAY
+    expect(pick([rated('write', 2.3, 2, 0, {}, later), empty('pinyin', later), empty('tone', later), empty('meaning', later)])).toEqual(['write'])
+  })
+
+  it('alte Karten in der Lernphase (von vor der Umstellung) warten nie', () => {
+    const learning = (type: QuizType, minutes: number) =>
+      rated(type, 2.3, 0, 0, { state: State.Learning, due: new Date(NOW - minutes * 60 * 1000), last_review: new Date(NOW - 20 * 60 * 1000) })
+    expect(pick([learning('write', 10), learning('pinyin', 5), rated('tone', 20, 5, 15), rated('meaning', 20, 5, 15)])).toEqual(['write', 'pinyin'])
+  })
+
+  it('nichts fällig und alles beantwortet: nichts', () => {
+    expect(pick(TYPES.map((t) => rated(t, 20, 5, 15)))).toEqual([])
   })
 })
 
@@ -172,24 +333,25 @@ describe('planPathRound (Zeichen-Knoten im Lernpfad)', () => {
     expect(items.slice(0, 2).map((x) => x.kind)).toEqual(['learn', 'learn'])
     expect(items[2].kind).toBe('quiz')
     expect(items.filter((x) => x.kind === 'learn').map((x) => x.word.s)).toEqual(['一', '二', '三', '四', '五'])
-    expect(items).toHaveLength(30)
+    // je Wort: kennenlernen, schreiben, zweites Schreiben
+    expect(items).toHaveLength(15)
   })
 
-  it('neues Wort: kennenlernen, jede Abfrageart und ein zweites Mal schreiben, Kennenlernen zuerst', () => {
+  it('neues Wort: kennenlernen, schreiben und ein zweites Mal schreiben (markiert), nur Schreiben', () => {
     const items = planPathRound([ni, hao], new Map(), { enabled: ALL, now: NOW }, rng())
     for (const w of [ni, hao]) {
-      expect(kinds(items, w).sort()).toEqual(['learn', 'meaning', 'pinyin', 'tone', 'write', 'write'])
-      const first = items.findIndex((x) => x.word.s === w.s)
-      expect(items[first].kind).toBe('learn')
+      expect(kinds(items, w)).toEqual(['learn', 'write', 'write'])
+      const quizzes = items.filter((x) => x.word.s === w.s && x.kind === 'quiz')
+      expect(quizzes.map((x) => x.kind === 'quiz' && !!x.second)).toEqual([false, true])
     }
   })
 
   it('schreiben ist immer dabei, auch wenn es unter „Zeichen üben“ aus ist', () => {
     const items = planPathRound([ni], new Map(), { enabled: { ...ALL, write: false, tone: false }, now: NOW }, rng())
-    expect(kinds(items, ni).sort()).toEqual(['learn', 'meaning', 'pinyin', 'write', 'write'])
+    expect(kinds(items, ni)).toEqual(['learn', 'write', 'write'])
   })
 
-  it('schon eingeführtes Wort: einmal schreiben, dazu was sonst fällig ist, ohne Kennenlernen', () => {
+  it('schon eingeführtes Wort: einmal schreiben, ohne Kennenlernen; Fälliges anderer Arten bleibt für „Zeichen üben“', () => {
     const cards = new Map(
       [
         record(ni, 'write', NOW + 5 * DAY, State.Review),
@@ -199,7 +361,8 @@ describe('planPathRound (Zeichen-Knoten im Lernpfad)', () => {
       ].map((c) => [c.id, c]),
     )
     const items = planPathRound([ni], cards, { enabled: ALL, now: NOW }, rng())
-    expect(kinds(items, ni).sort()).toEqual(['pinyin', 'write'])
+    expect(kinds(items, ni)).toEqual(['write'])
+    expect(items[0]).toEqual({ kind: 'quiz', word: ni, type: 'write' })
   })
 
   it('ohne Wörter keine Karten', () => {
