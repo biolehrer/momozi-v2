@@ -35,7 +35,9 @@ import {
   planPractice,
   planReview,
   secondsOf,
+  SENTENCE_EXERCISES_MAX,
   withSilent,
+  type PartInput,
   type PlanContext,
 } from './plan'
 
@@ -73,6 +75,18 @@ const SENTENCES = new Map<string, Sentence>(
     { id: 's9', zh: '你好，我是老师。', words: ['你好|ni3 hao3', '我|wo3', '是|shi4', '老师|lao3 shi1'], spoken: 'ni2 hao3 , wo3/shi4/lao3 shi1 .', de: 'Hallo, ich bin Lehrer.' },
   ].map((s) => [s.id, s]),
 )
+/** Abwandlungen (`of`): gleiches Muster wie ihr Satz, anderer Inhalt, eigene Übersetzung */
+const VARIANTS = new Map<string, Sentence>(
+  [
+    { id: 'v1', zh: '他不是老师。', words: ['他|ta1', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'ta1/bu2/shi4/lao3 shi1 .', de: 'Er ist kein Lehrer.', of: 's5' },
+    { id: 'v2', zh: '她是学生。', words: ['她|ta1', '是|shi4', '学生|xue2 sheng1'], spoken: 'ta1/shi4/xue2 sheng1 .', de: 'Sie ist Schülerin.', of: 's6' },
+    { id: 'v3', zh: '你好，我是学生。', words: ['你好|ni3 hao3', '我|wo3', '是|shi4', '学生|xue2 sheng1'], spoken: 'ni2 hao3 , wo3/shi4/xue2 sheng1 .', de: 'Hallo, ich bin Schüler.', of: 's9' },
+    { id: 'v4', zh: '我是学生。', words: ['我|wo3', '是|shi4', '学生|xue2 sheng1'], spoken: 'wo3/shi4/xue2 sheng1 .', de: 'Ich bin Schüler.', of: 's2' },
+  ].map((s) => [s.id, s]),
+)
+/** Kontext, der auch die Abwandlungen kennt */
+const withVariants = (c: PlanContext): PlanContext => ({ ...c, sentence: (id) => VARIANTS.get(id) ?? SENTENCES.get(id) })
+
 const GRAMMAR = new Map<string, GrammarPoint>([
   [
     'g1',
@@ -757,16 +771,88 @@ describe('Teile einer Lektion', () => {
   const opts = { seconds: PART_SECONDS, keepAll: true, earlier: { sentences: ['s3', 's4'], words: ['他|ta1', '学生|xue2 sheng1'] } }
   const due = { words: ['谢谢|xie4 xie5'], sentences: ['s7'] }
 
-  it('jeder Übungssatz in mehreren Formen, jede Lücke, frühere Teile; in der Richtzeit', () => {
+  it('jeder Übungssatz in zwei Formen (mit Lücke: verstehen und Lücke), Abwandlungen, frühere Teile; in der Richtzeit', () => {
+    const variants = ['v1', 'v2', 'v3', 'v4']
     for (let seed = 1; seed <= 10; seed++) {
-      const plan = planLesson(part, alternating(ctx(seed)), due, opts)
+      const plan = planLesson({ ...part, variants }, withVariants(alternating(ctx(seed))), due, opts)
       const count = (id: string) => plan.filter((e) => !isIntro(e) && 'id' in e && e.id === id).length
-      for (const id of part.practice) expect(count(id)).toBeGreaterThanOrEqual(2)
+      for (const id of part.practice) expect(count(id)).toBe(SENTENCE_EXERCISES_MAX)
       expect(plan.some((e) => e.kind === 'gap' && e.id === 's5')).toBe(true)
+      expect(plan.some((e) => e.kind === 'build' && e.id === 's5')).toBe(false)
+      for (const id of variants) expect(count(id)).toBe(1)
       expect(count('s3') + count('s4')).toBeGreaterThan(0)
       expect(secondsOf(plan)).toBeLessThanOrEqual(PART_SECONDS)
       expect(secondsOf(plan)).toBeGreaterThan(PART_SECONDS - 25)
     }
+  })
+
+  it('kein Satz öfter als zweimal im Teil, der ihn einführt (Lernsätze: bauen und verstehen)', () => {
+    const lessons: PartInput[] = [part, LESSON, { ...LESSON, drills: [] }, { ...part, variants: ['v1', 'v2'] }, { ...LESSON, sentences: ['s2', 's3', 's8', 's9'] }]
+    for (const lesson of lessons)
+      for (let seed = 1; seed <= 20; seed++) {
+        const plan = planLesson(lesson, withVariants(alternating(ctx(seed))), due, { ...opts, seconds: PART_SECONDS * 2 })
+        const counts = new Map<string, number>()
+        for (const e of plan) if (!isIntro(e) && 'id' in e) counts.set(e.id, (counts.get(e.id) ?? 0) + 1)
+        for (const [, n] of counts) expect(n).toBeLessThanOrEqual(SENTENCE_EXERCISES_MAX)
+        // Lernsätze: in der Einführung oder im Block gebaut, dazu verstanden oder die Lücke
+        for (const id of lesson.sentences) expect(counts.get(id)).toBe(SENTENCE_EXERCISES_MAX)
+      }
+  })
+
+  it('Abwandlungen zählen in der Lernkartei für ihren Satz, auch in der stillen Fassung', () => {
+    const c = withVariants(ctx(5))
+    const plan = withSilent(planLesson({ ...part, variants: ['v1', 'v2', 'v3'] }, c, undefined, opts), c)
+    const shown = plan.filter((e) => 'id' in e && VARIANTS.has(e.id))
+    expect(shown).toHaveLength(3)
+    for (const e of shown) {
+      const base = VARIANTS.get((e as { id: string }).id)!.of!
+      expect(itemsOf(e)).toEqual([sentenceItem(base)])
+      const silent = 'silent' in e ? e.silent : undefined
+      if (silent) expect(itemsOf(silent)).toEqual([sentenceItem(base)])
+    }
+    // nie nach dem Gehörten bauen: Eine Abwandlung ist neu
+    expect(shown.some((e) => e.kind === 'build' && e.prompt === 'audio')).toBe(false)
+  })
+
+  it('beim Wiederholen im Wechsel mit Abwandlungen (ctx.rotate), nie zweimal dieselbe', () => {
+    const rotate = (id: string, used: ReadonlySet<string>) => {
+      const options = [id, ...[...VARIANTS.values()].filter((v) => v.of === id).map((v) => v.id)]
+      return options.find((x) => x !== id && !used.has(x)) ?? id
+    }
+    for (let seed = 1; seed <= 10; seed++) {
+      const c = { ...withVariants(ctx(seed)), rotate }
+      const review = planReview({ sentences: ['s2', 's6', 's3'], words: [] }, c)
+      const ids = new Set(review.flatMap((e) => ('id' in e ? [e.id] : [])))
+      expect([...ids].sort()).toEqual(['s3', 'v2', 'v4'])
+      expect(review.filter((e) => 'id' in e && e.id === 'v4').flatMap(itemsOf)).toContain(sentenceItem('s2'))
+      const practice = planPractice({ sentences: ['s6', 's6'], words: [] }, c)
+      expect(practice.filter((e) => 'id' in e).map((e) => (e as { id: string }).id)).toEqual(['v2'])
+      // frühere Teile und Fälliges im Lektionsteil: dieselbe Abwandlung nur einmal
+      const plan = planLesson({ ...part, variants: ['v1'] }, c, { words: [], sentences: ['s2'] }, { ...opts, earlier: { sentences: ['s5', 's6'], words: [] } })
+      const counts = new Map<string, number>()
+      for (const e of plan) if (!isIntro(e) && 'id' in e) counts.set(e.id, (counts.get(e.id) ?? 0) + 1)
+      expect(counts.get('v1')).toBe(1)
+    }
+  })
+
+  it('ein Satz und seine Abwandlungen sind nie falsche Übersetzung füreinander', () => {
+    const family = (id: string) => {
+      const root = VARIANTS.get(id)?.of ?? id
+      return new Set([root, ...[...VARIANTS.values()].filter((v) => v.of === root).map((v) => v.id)])
+    }
+    let checked = 0
+    for (let seed = 1; seed <= 20; seed++) {
+      // auch wenn der Vorrat Abwandlungen enthielte
+      const c = { ...withVariants(ctx(seed)), sentencePool: [...SENTENCES.keys(), ...VARIANTS.keys()] }
+      const plan = planReview({ sentences: ['s2', 'v4', 's5', 'v1', 's6', 'v2'], words: [] }, c)
+      for (const e of plan) {
+        if (e.kind !== 'translate') continue
+        const others = [...family(e.id)].filter((id) => id !== e.id)
+        expect(e.options.filter((o) => others.includes(o))).toEqual([])
+        checked++
+      }
+    }
+    expect(checked).toBeGreaterThan(20)
   })
 
   it('Übungsblock: Bilden über den ganzen Block verteilt, denselben Satz erst verstehen', () => {

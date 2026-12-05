@@ -70,6 +70,11 @@ export interface PlanContext {
   weakForm?: <F extends string>(id: ItemId, forms: readonly F[]) => F | undefined
   /** Ging das Element beim letzten Mal daneben (wasShaky in lib/memory.ts)? Für die Kennzeichnung von Fälligem; fehlt: nie */
   shaky?: (id: ItemId) => boolean
+  /**
+   * Beim Wiederholen eines Satzes: welcher Satz drankommt, er selbst oder eine seiner Abwandlungen, die man schon erreicht
+   * hat, im Wechsel (setup.ts); nie einer aus `used` (schon in der Runde). Fehlt: immer der Satz selbst.
+   */
+  rotate?: (id: string, used: ReadonlySet<string>) => string
   rng: Rng
 }
 
@@ -83,6 +88,8 @@ export interface ReviewSet {
 export type PartInput = Pick<Lesson, 'words' | 'grammar' | 'sentences' | 'practice' | 'review'> & {
   extra?: readonly string[]
   drills?: readonly Drill[]
+  /** Abwandlungen, die im Teil je einmal drankommen (Sätze mit `of`) */
+  variants?: readonly string[]
 }
 
 export interface PartOptions {
@@ -123,6 +130,14 @@ export const TRAINING_SECONDS = Math.round(PART_SECONDS * 1.5)
 export const DUE_SECONDS = 60
 /** Sätze aus früheren Teilen der Lektion, die ein Teil noch einmal übt */
 const EARLIER_SENTENCES = 4
+/**
+ * So viele Übungen bekommt ein Satz in dem Teil, der ihn einführt, höchstens (Lernsätze: bauen und verstehen, Übungssätze:
+ * verstehen und bauen, mit Lücke die Lücke statt der zweiten): Ein drittes Mal fühlte sich wie Dauerschleife an
+ * (Rückmeldung des Nutzers vom 5.12.2026). Abwechslung bringen stattdessen Abwandlungen (variants).
+ */
+export const SENTENCE_EXERCISES_MAX = 2
+/** Formen für Abwandlungen im Wechsel: bauen nach der Übersetzung, verstehen nach Gehörtem, verstehen nach Gelesenem */
+const VARIANT_FORMS = ['B', 'H', 'R'] as const
 /** Wortabfragen in einer Wiederholungsrunde (planReview) höchstens, auch wenn noch Zeit wäre */
 const REVIEW_WORDS = 12
 
@@ -164,9 +179,21 @@ function pairsOf(keys: readonly string[], ctx: PlanContext): Exercise | null {
   return out.length >= 3 ? { kind: 'pairs', keys: out } : null
 }
 
+/** Abwandlung: `of` an der Übung, damit sie in der Lernkartei für ihren Satz zählt (itemsOf) */
+const variantOf = (s: Sentence) => (s.of ? { of: s.of } : {})
+
+/**
+ * Ein Satz und seine Abwandlungen sagen oft fast dasselbe (我叫李明 und 我是李明): Keiner von ihnen taugt als falsche
+ * Übersetzung zu einem anderen der Familie
+ */
+function poolWithoutFamily(s: Sentence, ctx: PlanContext): readonly string[] {
+  const root = s.of ?? s.id
+  return ctx.sentencePool.filter((id) => id !== root && ctx.sentence(id)?.of !== root)
+}
+
 function translate(s: Sentence, prompt: 'zh' | 'audio', ctx: PlanContext): Exercise {
   const p = prompt === 'audio' && !ctx.sentenceAudio(s.id) ? 'zh' : prompt
-  return { kind: 'translate', id: s.id, prompt: p, options: translationOptions(s, ctx.sentencePool, ctx.sentence, TRANSLATE_OPTIONS, ctx.rng) }
+  return { kind: 'translate', id: s.id, prompt: p, options: translationOptions(s, poolWithoutFamily(s, ctx), ctx.sentence, TRANSLATE_OPTIONS, ctx.rng), ...variantOf(s) }
 }
 
 /**
@@ -178,7 +205,7 @@ function build(s: Sentence, prompt: 'de' | 'audio', ctx: PlanContext, alternate 
   const p = prompt === 'audio' && !ctx.sentenceAudio(s.id) ? 'de' : prompt
   const split = alternate && !!ctx.splitTiles && canSplit(s, ctx.tilePool, ctx.word) && ctx.splitTiles()
   const tiles = buildTiles(s, ctx.tilePool, ctx.word, TILE_DISTRACTORS[p], ctx.rng, { split, audio: p === 'audio', course: ctx.course })
-  return { kind: 'build', id: s.id, prompt: p, tiles }
+  return { kind: 'build', id: s.id, prompt: p, tiles, ...variantOf(s) }
 }
 
 /**
@@ -215,9 +242,12 @@ function sentenceExercise(s: Sentence, i: number, ctx: PlanContext): Exercise {
 }
 
 const FORMS: readonly Form[] = ['R', 'H', 'B', 'D']
+/** Eintrag in der Lernkartei: bei einer Abwandlung der ihres Satzes */
+const itemOf = (s: Sentence) => sentenceItem(s.of ?? s.id)
+
 /** Form zum Wiederholen eines Satzes: die, in der er zuletzt schwerfiel (Lernkartei), sonst `f` */
 function weakOr(s: Sentence, f: Form, ctx: PlanContext): Form {
-  return ctx.weakForm?.(sentenceItem(s.id), FORMS) ?? f
+  return ctx.weakForm?.(itemOf(s), FORMS) ?? f
 }
 
 /**
@@ -225,7 +255,7 @@ function weakOr(s: Sentence, f: Form, ctx: PlanContext): Form {
  * der Form derselben Art (R und H verstehen, B und D bauen).
  */
 function weakPair(s: Sentence, pair: readonly [Form, Form], ctx: PlanContext): [Form, Form] {
-  const w = ctx.weakForm?.(sentenceItem(s.id), FORMS)
+  const w = ctx.weakForm?.(itemOf(s), FORMS)
   if (!w) return [...pair]
   return w === 'R' || w === 'H' ? [w, pair[1]] : [pair[0], w]
 }
@@ -367,6 +397,23 @@ function ramp(list: readonly Exercise[]): { e: Exercise; at: number }[] {
   return out.sort((a, b) => a.at - b.at)
 }
 
+/** Lücken nach dem Bauen desselben Satzes (zum Sortieren): Die Lücke zeigt den Satz fast ganz, gebaut wird er vorher */
+const gapLast = (e: Exercise) => (e.kind === 'gap' ? 1 : 0)
+
+/** Stellen (ramp) so tauschen, dass zum selben Satz das Bauen vor der Lücke kommt */
+function buildBeforeGap(list: { e: Exercise; at: number }[]): { e: Exercise; at: number }[] {
+  const bySentence = new Map<string, { e: Exercise; at: number }[]>()
+  for (const x of list) {
+    const id = sentenceOf(x.e)
+    if (id) bySentence.set(id, [...(bySentence.get(id) ?? []), x])
+  }
+  for (const same of bySentence.values()) {
+    const at = same.map((x) => x.at).sort((a, b) => a - b)
+    ;[...same].sort((a, b) => gapLast(a.e) - gapLast(b.e)).forEach((x, i) => (x.at = at[i]))
+  }
+  return list.sort((a, b) => a.at - b.at)
+}
+
 /** Listen nach ihren Stellen (0 bis 1) zu einer Folge verzahnen */
 function merge(...lists: { e: Exercise; at: number }[][]): Exercise[] {
   return lists
@@ -403,8 +450,8 @@ export function arrange(understand: readonly Exercise[], produce: readonly Exerc
   )
   /** Sätze, die man im Block erst versteht und danach bildet */
   const toUnderstand = new Set(base.map(sentenceOf).filter((id) => id !== undefined && !built.has(id)))
-  // zum selben Satz das Leichtere zuerst: nach der Übersetzung bauen vor nach dem Gehörten
-  const bound = produce.filter((e) => toUnderstand.has(sentenceOf(e)!)).sort((a, b) => difficulty(a) - difficulty(b))
+  // zum selben Satz das Leichtere zuerst: nach der Übersetzung bauen vor nach dem Gehörten, bauen vor der Lücke
+  const bound = produce.filter((e) => toUnderstand.has(sentenceOf(e)!)).sort((a, b) => difficulty(a) - difficulty(b) || gapLast(a) - gapLast(b))
   // Hat ein Satz etwas zu bilden, kommt sein erstes Verstehen so früh, dass danach noch Platz dafür ist (mit Abstand)
   for (const id of new Set(bound.map(sentenceOf))) {
     const i = base.findIndex((e) => sentenceOf(e) === id)
@@ -423,7 +470,7 @@ export function arrange(understand: readonly Exercise[], produce: readonly Exerc
   /** zu bilden, mit der Stelle, ab der die Übung dran sein darf */
   const todo = [
     ...bound.map((e) => ({ e, ready: () => (understoodAt.get(sentenceOf(e)!) ?? Infinity) + SAME_SENTENCE_APART })),
-    ...ramp(produce.filter((e) => !toUnderstand.has(sentenceOf(e)!))).map(({ e, at }) => ({ e, ready: () => Math.floor(at * n) })),
+    ...buildBeforeGap(ramp(produce.filter((e) => !toUnderstand.has(sentenceOf(e)!)))).map(({ e, at }) => ({ e, ready: () => Math.floor(at * n) })),
   ]
   const apart = (e: Exercise) => {
     const id = sentenceOf(e)
@@ -579,18 +626,48 @@ function wordSlot(key: string, mode: number, rank: number, ctx: PlanContext, wea
 }
 
 /**
+ * Bilden (bauen, Lücken) höchstens doppelt so oft wie Verstehen, sonst ließe es sich nicht so verteilen, dass nie mehr
+ * als zweimal Bilden am Stück kommt (arrange). Seit jeder Satz in seinem Teil höchstens zweimal drankommt
+ * (SENTENCE_EXERCISES_MAX), haben Teile mit vielen Lücken weniger zum Verstehen: Dann kommt weiteres Verstehen dazu, das
+ * nicht in die Richtzeit passte, nach Vorrang (meist Wörter in anderer Form, kurz); reicht auch das nicht, fällt Bilden
+ * weg, das nicht sicher kommen muss (Vorrang über 0), das zuletzt gewählte zuerst. `chosen` und `rest` nach Vorrang
+ * geordnet.
+ */
+function balance(chosen: Slot[], rest: readonly Slot[]): void {
+  let understand = chosen.filter((s) => s.phase === 0).length
+  let produce = chosen.length - understand
+  const spare = rest.filter((s) => s.phase === 0)
+  while (produce > 2 * understand && spare.length) {
+    chosen.push(spare.shift()!)
+    understand++
+  }
+  for (let i = chosen.length - 1; i >= 0 && produce > 2 * understand; i--) {
+    const s = chosen[i]
+    if (s.phase === 1 && s.rank > 0) {
+      chosen.splice(i, 1)
+      produce--
+    }
+  }
+}
+
+/**
  * Was in `seconds` passt, nach Vorrang; Gleichrangiges in der gegebenen Reihenfolge. Dann je Phase gemischt und
  * angeordnet (arrange): Bilden kurz nach dem Verstehen seines Satzes, über den ganzen Block verteilt.
  */
 function fill(slots: readonly Slot[], seconds: number, keepAll: boolean, rng: Rng, before: readonly Exercise[] = []): Exercise[] {
   let left = seconds
   const chosen: Slot[] = []
+  const rest: Slot[] = []
   for (const s of [...slots].sort((a, b) => a.rank - b.rank)) {
     const cost = SECONDS[s.kind]
-    if (cost > left && s.rank >= 0 && !(keepAll && s.rank === 0)) continue
+    if (cost > left && s.rank >= 0 && !(keepAll && s.rank === 0)) {
+      rest.push(s)
+      continue
+    }
     chosen.push(s)
     left -= cost
   }
+  balance(chosen, rest)
   const made = chosen.map((s) => ({ phase: s.phase, ex: s.make() }))
   const [understand, produce] = ([0, 1] as const).map((phase) =>
     mixBlock(
@@ -601,16 +678,30 @@ function fill(slots: readonly Slot[], seconds: number, keepAll: boolean, rng: Rn
   return arrange(understand, produce, before)
 }
 
+/**
+ * Sätze zum Wiederholen, jeder als er selbst oder im Wechsel als eine seiner Abwandlungen (ctx.rotate), ohne doppelte;
+ * `used`: schon in der Runde
+ */
+function rotated(ids: readonly string[], ctx: PlanContext, used: Set<string> = new Set()): Sentence[] {
+  const out: Sentence[] = []
+  for (const id of ids) {
+    if (used.has(id)) continue
+    const s = ctx.sentence(ctx.rotate?.(id, used) ?? id)
+    used.add(id)
+    if (!s) continue
+    used.add(s.id)
+    out.push(s)
+  }
+  return out
+}
+
 /** Übungen für Wiederholungen: Wörter abfragen, Paare, Sätze in wechselnder Form */
 function reviewBlock(set: ReviewSet, ctx: PlanContext, offset = 0): Exercise[] {
   const block: Exercise[] = []
   set.words
     .filter((k) => ctx.word(k) && !ctx.isName(k))
     .forEach((k, i) => block.push(wordChoice(k, wordMode(k, i + offset, ctx), ctx)))
-  set.sentences.forEach((id, i) => {
-    const s = ctx.sentence(id)
-    if (s) block.push(sentenceExercise(s, i + offset, ctx))
-  })
+  rotated(set.sentences, ctx).forEach((s, i) => block.push(sentenceExercise(s, i + offset, ctx)))
   return block
 }
 
@@ -682,13 +773,17 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
   // 4. übrige Lernsätze, ebenso
   rest.forEach(learnSentence)
 
-  // 5. Übungsblock: Kandidaten mit Vorrang, dann so viel, wie in die Richtzeit passt
+  // 5. Übungsblock: Kandidaten mit Vorrang, dann so viel, wie in die Richtzeit passt. Jeder Satz kommt im Teil
+  //    höchstens zweimal dran (SENTENCE_EXERCISES_MAX); statt eines dritten Mals kommen Abwandlungen (variants)
   const slots: Slot[] = []
   const used = new Set([...part.sentences, ...part.practice])
-  // Übungssätze sind neu: erst verstehen (kommt immer), dann bauen, dann auf die andere Art verstehen
+  /** Sätze mit Lücke: Die Lücke ist ihre zweite Übung */
+  const gapped = new Set((part.drills ?? []).map((d) => d.s))
+  // Übungssätze sind neu: erst verstehen (kommt immer), dann bauen oder die Lücke
   part.practice.forEach((id, i) => {
     const s = ctx.sentence(id)
-    if (s) slots.push(...formSlots(s, i % 2 ? ['H', 'B', 'R'] : ['R', 'D', 'H'], [0, 1, 3], ctx))
+    const understand: Form = i % 2 ? 'H' : 'R'
+    if (s) slots.push(...formSlots(s, gapped.has(id) ? [understand] : [understand, i % 2 ? 'B' : 'D'], [0, 1], ctx))
   })
   for (const d of part.drills ?? []) {
     const s = ctx.sentence(d.s)
@@ -697,26 +792,37 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
     const options = () => shuffle([right, ...d.wrong.filter((k) => ctx.word(k))], ctx.rng)
     slots.push({ kind: 'gap', phase: 1, rank: 0, make: () => ({ kind: 'gap', id: s.id, gap: d.gap, options: options() }) })
   }
-  // Lernsätze sind schon gebaut: noch einmal verstehen, dann nach dem Gehörten bauen. Beispiele der Grammatikkarten
-  // standen nur auf der Karte: jetzt sicher selbst bauen, dann verstehen, wenn Zeit ist. Zurückgestellte Lernsätze
-  // (siehe 3.) bauen sicher wie das Beispiel, dazu wie die übrigen Lernsätze verstehen und nach dem Gehörten bauen
+  // Lernsätze sind schon gebaut: noch einmal verstehen (oder die Lücke). Beispiele der Grammatikkarten standen nur auf
+  // der Karte: jetzt sicher selbst bauen, dann verstehen, wenn Zeit ist. Zurückgestellte Lernsätze (siehe 3.) bauen
+  // sicher wie das Beispiel, dazu wie die übrigen Lernsätze verstehen
   learn.forEach((s, i) => {
     const understand: Form = i % 2 ? 'R' : 'H'
-    if (shown.has(s.id)) slots.push(...formSlots(s, ['B', understand], [0, 2], ctx))
+    if (shown.has(s.id)) slots.push(...formSlots(s, gapped.has(s.id) ? ['B'] : ['B', understand], [0, 2], ctx))
     else {
       // zurückgestellt: hier zum ersten Mal gebaut, die Wörter ganz wie in der Einführung
       if (deferred.has(s.id)) slots.push({ kind: 'build', phase: 1, rank: 0, make: () => build(s, 'de', ctx) })
-      slots.push(...formSlots(s, [understand, 'D'], [1, 2], ctx))
+      if (!gapped.has(s.id)) slots.push(...formSlots(s, [understand], [1], ctx))
     }
+  })
+  // Abwandlungen des Teils: je einmal, wo früher ein Satz zum dritten Mal kam; nach dem Muster ihres Satzes, aber neu,
+  // also nicht nach dem Gehörten bauen (das schwerste ohne Vorlage)
+  ;(part.variants ?? []).forEach((id, i) => {
+    const s = ctx.sentence(id)
+    if (!s || used.has(id)) return
+    used.add(id)
+    slots.push(formSlot(s, VARIANT_FORMS[i % VARIANT_FORMS.length], 2, ctx))
   })
   // Wiederholung, je eine Form: Sätze des Teils (review), aus früheren Teilen der Lektion im Wechsel mit Sätzen zu
   // Regeln früherer Lektionen, aus der Lernkartei; in der Form, in der ein Satz zuletzt schwerfiel (weakOr), sonst im Wechsel
   const once = (ids: readonly string[], rank: number, max: number, offset: number, into = slots) => {
     let n = 0
     for (const id of ids) {
-      const s = ctx.sentence(id)
-      if (n >= max || !s || used.has(id)) continue
+      if (n >= max || used.has(id)) continue
+      // der Satz selbst oder im Wechsel eine seiner Abwandlungen (ctx.rotate)
+      const s = ctx.sentence(ctx.rotate?.(id, used) ?? id)
+      if (!s) continue
       used.add(id)
+      used.add(s.id)
       into.push(formSlot(s, weakOr(s, ROTATION[(n + offset) % ROTATION.length], ctx), rank, ctx))
       n++
     }
@@ -756,7 +862,7 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
  */
 export function planReview(set: ReviewSet, ctx: PlanContext, seconds = PART_SECONDS): Exercise[] {
   const slots: Slot[] = []
-  const sentences = [...new Set(set.sentences)].map(ctx.sentence).filter((s): s is Sentence => !!s)
+  const sentences = rotated([...new Set(set.sentences)], ctx)
   sentences.forEach((s, i) => slots.push(...formSlots(s, weakPair(s, i % 2 ? ['H', 'B'] : ['R', 'D'], ctx), [0, 1], ctx)))
   const words = [...new Set(set.words)].filter((k) => ctx.word(k) && !ctx.isName(k))
   const pairs = words.length >= 4 ? pairsOf(shuffle(words, ctx.rng), ctx) : null
@@ -796,13 +902,9 @@ export function planTraining(set: TrainingSet, ctx: PlanContext, seconds = TRAIN
   const pairs = words.length >= 4 ? pairsOf(shuffle(words, ctx.rng), ctx) : null
   if (pairs) slots.push({ kind: 'pairs', phase: 0, rank: 1, make: () => pairs })
   shuffle(words, ctx.rng).forEach((k, i) => slots.push(wordSlot(k, i, 1, ctx, true)))
-  shuffle(
-    [...new Set(set.sentences)].filter((id) => !used.has(id)),
-    ctx.rng,
+  rotated(shuffle([...new Set(set.sentences)], ctx.rng), ctx, used).forEach((x, i) =>
+    slots.push(formSlot(x, weakOr(x, ROTATION[i % ROTATION.length], ctx), 2, ctx)),
   )
-    .map(ctx.sentence)
-    .filter((x): x is Sentence => !!x)
-    .forEach((x, i) => slots.push(formSlot(x, weakOr(x, ROTATION[i % ROTATION.length], ctx), 2, ctx)))
   return fill(slots, seconds, true, ctx.rng)
 }
 

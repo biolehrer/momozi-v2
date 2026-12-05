@@ -577,6 +577,105 @@ describe('checkCourse', () => {
     })
   })
 
+  describe('Abwandlungen (variants)', () => {
+    /** h1-l01 mit einer Abwandlung von s2: 保罗是老师。 */
+    const varied = () => {
+      const c = course()
+      c.sentences.sentences.push({
+        id: 'v1',
+        zh: '保罗是老师。',
+        words: ['保罗|bao3 luo2', '是|shi4', '老师|lao3 shi1'],
+        spoken: 'bao3 luo2/shi4/lao3 shi1 .',
+        de: 'Paul ist Lehrer.',
+        of: 's2',
+      })
+      lesson(c, 0).variants = ['v1']
+      return c
+    }
+    const v1 = (c: Course) => sentence(c, 'v1')
+
+    it('richtig eingetragen besteht, auch in Teilen', () => {
+      expect(run(varied()).problems).toEqual([])
+      const c = varied()
+      lesson(c, 0).parts = [
+        { words: ['你好|ni3 hao3', '你|ni3', '好|hao3'], sentences: ['s1'] },
+        { words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], grammar: ['h1-g01'], sentences: ['s2', 's5'] },
+        { extra: ['保罗|bao3 luo2'], practice: ['s3'], variants: ['v1'] },
+      ]
+      expect(run(c).problems).toEqual([])
+    })
+
+    it('gehört zu einem Lern- oder Übungssatz derselben Lektion (of), ohne Ketten', () => {
+      let c = varied()
+      delete v1(c).of
+      expectProblem(c, 'h1-l01 v1: Abwandlung ohne of')
+      c = varied()
+      v1(c).of = 's4'
+      expectProblem(c, 'h1-l01 v1: of „s4“ ist kein Lern- oder Übungssatz dieser Lektion')
+      c = varied()
+      v1(c).of = 'v1'
+      expectProblem(c, 'v1: of nennt den Satz selbst')
+      c = varied()
+      v1(c).of = 3
+      expectProblem(c, 'v1: of ist keine Satz-ID')
+      c = varied()
+      sentence(c, 's2').of = 's5'
+      expectProblem(c, 'h1-l01 s2: Lern- und Übungssätze haben kein of („s5“)')
+    })
+
+    it('steht genau einmal unter variants, sonst nirgends in Lektionen', () => {
+      let c = varied()
+      lesson(c, 0).variants = []
+      expectProblem(c, 'v1: Abwandlung steht in keiner Lektion unter variants (in der Lektion von „s2“ eintragen)')
+      c = varied()
+      lesson(c, 0).sentences = ['s1', 's2', 's5', 'v1']
+      expectProblem(c, 'h1-l01: „v1“ steht unter variants und zugleich unter sentences, practice oder review')
+      c = varied()
+      lesson(c, 1).variants = ['v1']
+      expectProblem(c, 'h1-l02: Abwandlung „v1“ steht schon in h1-l01')
+      c = varied()
+      lesson(c, 0).variants = ['v9']
+      expectProblem(c, 'h1-l01: Abwandlung „v9“ gibt es nicht')
+    })
+
+    it('nur gelernte Wörter, ein Satz zum Bauen, eigene Übersetzung', () => {
+      let c = varied()
+      Object.assign(v1(c), { zh: '保罗不是老师。', words: ['保罗|bao3 luo2', '不|bu4', '是|shi4', '老师|lao3 shi1'], spoken: 'bao3 luo2/bu2/shi4/lao3 shi1 .', de: 'Paul ist kein Lehrer.' })
+      expectProblem(c, 'h1-l01 v1: Wort „不|bu4“ wurde bis hierhin noch nicht gelernt')
+      c = varied()
+      Object.assign(v1(c), { zh: '老师！', words: ['老师|lao3 shi1'], spoken: 'lao3 shi1 !', de: 'Herr Lehrer!' })
+      expectProblem(c, 'h1-l01 v1: Abwandlung hat weniger als 2 Wörter')
+      c = varied()
+      v1(c).de = 'Ich bin Lehrer.'
+      expectProblem(c, 'v1: gleiche Übersetzung wie s2')
+    })
+
+    it('in Teilen: nicht vor ihrem Satz, nur Wörter bis zu ihrem Teil', () => {
+      const c = varied()
+      lesson(c, 0).parts = [
+        { words: ['你好|ni3 hao3', '你|ni3', '好|hao3'], sentences: ['s1'], variants: ['v1'] },
+        { words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], grammar: ['h1-g01'], sentences: ['s2', 's5'] },
+        { extra: ['保罗|bao3 luo2'], practice: ['s3'] },
+      ]
+      expectProblem(c, 'h1-l01 Teil 1: Abwandlung „v1“ kommt vor ihrem Satz „s2“ (Teil 2)')
+      expectProblem(c, 'h1-l01 Teil 1: Abwandlung „v1“ nutzt „保罗|bao3 luo2“, das erst in Teil 3 eingeführt wird')
+      ;(lesson(c, 0).parts as Record<string, string[]>[])[0].variants = []
+      expectProblem(c, 'parts: variants „v1“ steht in keinem Teil')
+    })
+
+    it('kein Beispiel einer Regel, kein Satz für review oder Lücken: Sie kommt mit ihrem Satz', () => {
+      let c = varied()
+      c.grammar.grammar[0].examples = ['s2', 's5', 'v1']
+      expectProblem(c, 'h1-g01: Beispielsatz „v1“ ist eine Abwandlung: Beispiele sind Lernsätze')
+      c = varied()
+      lesson(c, 1).review = ['s2', 'v1']
+      expectProblem(c, 'h1-l02: review: „v1“ ist eine Abwandlung – sie kommt mit ihrem Satz „s2“ von selbst wieder')
+      c = varied()
+      lesson(c, 0).drills = [{ s: 'v1', gap: 1, wrong: ['你|ni3'] }]
+      expectProblem(c, 'h1-l01 drills[0]: „v1“ ist eine Abwandlung: Lücken nur in Lern-, Übungs- und Wiederholungssätzen')
+    })
+  })
+
   it('Grammatiktexte: Pinyin in Klammern passt zu den Zeichen, jede Stelle hat eindeutiges Pinyin (außer 儿 allein)', () => {
     let c = course()
     c.grammar.grammar[0].explain = ['国 (guó) heißt „Land“.']

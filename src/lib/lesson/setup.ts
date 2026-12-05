@@ -11,14 +11,17 @@ import {
   partsOf,
   sentencesBefore,
   sentencesByGrammar,
+  variantIndex,
+  variantsReached,
   type Drill,
   type GrammarPoint,
   type PathLesson,
   type ReadingText,
   type Sentence,
+  type VariantRef,
 } from '../content.ts'
 import { ruleSentences, ruleSources, type Learned } from '../grammar.ts'
-import { pickForReview, SPEAK_FORM, wasShaky, weakestForm, type ItemId, type MemoryItem } from '../memory.ts'
+import { pickForReview, sentenceItem, SPEAK_FORM, wasShaky, weakestForm, type ItemId, type MemoryItem } from '../memory.ts'
 import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
@@ -106,6 +109,35 @@ function courseSentences(c: CourseIndex): CourseSentences {
   let index = indexes.get(c.sentences)
   if (!index) indexes.set(c.sentences, (index = sentenceIndex(c.sentences.values())))
   return index
+}
+
+/** Abwandlungen je Satz, einmal je Pfad aufbereitet (variantIndex) */
+const variantIndexes = new WeakMap<readonly PathLesson[], Map<string, VariantRef[]>>()
+function variantsOfCourse(c: CourseIndex): Map<string, VariantRef[]> {
+  let index = variantIndexes.get(c.path)
+  if (!index) variantIndexes.set(c.path, (index = variantIndex(c.path, (id) => c.sentences.get(id))))
+  return index
+}
+
+/**
+ * Abwandlungen im Wechsel mit ihrem Satz (PlanContext.rotate): Wird ein Satz wiederholt, kommt der Reihe nach er selbst
+ * oder eine seiner Abwandlungen, die man bis zum Teil `part` der Lektion an Stelle `lesson` erreicht hat. Weiter
+ * rückt der Wechsel mit jeder Runde, in der man den Satz geübt hat (MemoryItem.seen; eine Abwandlung zählt für ihren
+ * Satz). Ohne Abwandlungen im Kurs: keiner.
+ */
+export function variantRotation(c: CourseIndex, items: readonly MemoryItem[], lesson: number, part = Infinity): PlanContext['rotate'] {
+  const index = variantsOfCourse(c)
+  if (!index.size) return undefined
+  const seen = new Map(items.map((i) => [i.id, i.seen]))
+  return (id, used) => {
+    const options = [id, ...variantsReached(index.get(id), lesson, part)].filter((x) => c.sentences.has(x))
+    const start = (seen.get(sentenceItem(id)) ?? 0) % options.length
+    for (let k = 0; k < options.length; k++) {
+      const x = options[(start + k) % options.length]
+      if (!used.has(x)) return x
+    }
+    return id
+  }
 }
 
 /** Fällige Elemente in Wörter und Sätze aufteilen; nur was `allowed` erlaubt (bis dahin gelernt) */
@@ -225,6 +257,9 @@ export function planForLesson(
   const later = new Set(parts.slice(at + 1).flatMap(newWordsOf))
   const ctx = context(c, known, fresh, [...new Set(sentencePool)], lesson.level, audio, rng, later)
   ctx.weakForm = weakForms(items)
+  // Wiederholte Sätze im Wechsel mit ihren Abwandlungen: in der gemischten Runde alle der Lektion, in einem Teil bis zu
+  // diesem, in Wiederholungen und Tests die aus früheren Lektionen
+  ctx.rotate = variantRotation(c, items, index, lesson.kind === 'neu' ? at : -1)
   // Wiederholung: Wörter aus den bisherigen Lektionen der Einheit, Test: aus der ganzen Stufe (Namen fragt der Plan
   // nicht ab)
   const scopeWords = () => {
@@ -317,6 +352,7 @@ export function planForTraining(c: CourseIndex, lessons: readonly PathLesson[], 
   const pool = [...new Set([...sentences, ...[...sentencesBefore(c.path, reached)].reverse()])]
   const ctx = context(c, knownBefore(c.path, reached), words, pool, last.level, audio, rng)
   ctx.weakForm = weakForms(items)
+  ctx.rotate = variantRotation(c, items, reached)
   const grammar = lessons.flatMap((l) => sentencesByGrammar(l, (id) => c.grammar.get(id)?.examples).groups.map((g) => g.sentences))
   return withSilent(planTraining({ grammar: grammar.filter((g) => g.length), sentences, words }, ctx), ctx)
 }
@@ -336,6 +372,7 @@ export function planForReview(c: CourseIndex, reached: number, items: readonly M
   const level = c.path[Math.min(reached, c.path.length - 1)]?.level ?? 1
   const ctx = context(c, known, set.words, sentences.reverse(), level, audio, rng)
   ctx.weakForm = weakForms(usable)
+  ctx.rotate = variantRotation(c, usable, reached)
   // Wörter, die zuletzt beim Nachsprechen schwerfielen, kommen dazu (vorn, damit sie sicher drankommen)
   const speakWeak = usable
     .filter((i) => isWord(i.id) && (i.weak?.[SPEAK_FORM] ?? 0) >= SPEAK_WEAK)

@@ -20,6 +20,8 @@ import {
   trainingLessons,
   unitsOf,
   unitStepsOf,
+  variantIndex,
+  variantsReached,
   ZEICHEN_CHARS,
   ZEICHEN_WORDS,
   withAussprache,
@@ -30,6 +32,7 @@ import {
   type LessonFile,
   type PathNode,
   type PathNodeEntry,
+  type Sentence,
 } from './content'
 import { stepStates } from './progress'
 
@@ -115,6 +118,7 @@ describe('Teile einer Lektion', () => {
         sentences: ['s1', 's2'],
         practice: ['s3'],
         review: ['s0'],
+        variants: [],
         drills: lesson.drills,
       },
     ])
@@ -131,6 +135,36 @@ describe('Teile einer Lektion', () => {
     expect(parts.map((p) => p.extra)).toEqual([[], ['x|x1'], []])
     expect(parts.map((p) => p.drills.map((d) => d.s))).toEqual([['s1'], ['s3'], ['s0']])
     expect(parts[2]).toMatchObject({ grammar: [], sentences: [], practice: [] })
+  })
+
+  it('Abwandlungen: je Satz, wo sie stehen, und welche man bis zu einem Teil erreicht hat', () => {
+    const files: LessonFile[] = [
+      {
+        level: 1,
+        units: [
+          {
+            id: 'u1',
+            title: 'Eins',
+            lessons: [
+              { ...lesson, id: 'l1', reviewed: { by: 'Claude', date: '2026-11-28' }, variants: ['v1', 'v2'], parts: [{ sentences: ['s1', 's2'], variants: ['v1'] }, { practice: ['s3'], review: ['s0'], variants: ['v2'] }] },
+              { ...lesson, id: 'l2', sentences: [], practice: [], review: [], drills: [], reviewed: { by: 'Claude', date: '2026-11-28' }, variants: ['v3'] },
+            ],
+          },
+        ],
+      },
+    ]
+    const of: Record<string, string> = { v1: 's1', v2: 's1', v3: 's3' }
+    const index = variantIndex(buildPath(files), (id) => (of[id] ? ({ id, of: of[id] } as Sentence) : undefined))
+    expect(index.get('s1')).toEqual([
+      { id: 'v1', lesson: 0, part: 0 },
+      { id: 'v2', lesson: 0, part: 1 },
+    ])
+    expect(index.get('s3')).toEqual([{ id: 'v3', lesson: 1, part: 0 }])
+    expect(variantsReached(index.get('s1'), 0, 0)).toEqual(['v1'])
+    expect(variantsReached(index.get('s1'), 0)).toEqual(['v1', 'v2'])
+    expect(variantsReached(index.get('s1'), 1, -1)).toEqual(['v1', 'v2'])
+    expect(variantsReached(index.get('s3'), 1, -1)).toEqual([])
+    expect(variantsReached(undefined, 3)).toEqual([])
   })
 
   it('eine leere Liste von Teilen zählt wie keine', () => {

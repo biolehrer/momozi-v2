@@ -106,7 +106,8 @@
     scheduleWarmUp(() =>
       audioUrls(
         next.flatMap(newWordsOf),
-        next.flatMap(introducedSentencesOf).flatMap((id) => data.sentences.get(id) ?? []),
+        // mit den Abwandlungen, die in den Teilen je einmal drankommen
+        next.flatMap((l) => [...introducedSentencesOf(l), ...(l.variants ?? [])]).flatMap((id) => data.sentences.get(id) ?? []),
       ),
     )
   })

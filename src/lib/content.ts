@@ -60,6 +60,11 @@ export interface Lesson {
   practice: string[]
   /** früher eingeführte Sätze, die hier wiederholt werden */
   review: string[]
+  /**
+   * Abwandlungen (Sätze mit `of`): kommen im Teil, in dem sie stehen, je einmal dran, statt dass ein Satz ein drittes Mal
+   * geübt wird; danach wechseln sie sich beim Wiederholen mit ihrem Satz ab (variantIndex). Optional, fehlt: keine.
+   */
+  variants?: string[]
   /** Wörter, deren Zeichen in dieser Lektion geschrieben werden (Schreibübung folgt) */
   write?: string[]
   /** Lückenübungen; jede gehört zum Teil, der ihren Satz enthält */
@@ -81,10 +86,11 @@ export interface LessonPart {
   sentences?: string[]
   practice?: string[]
   review?: string[]
+  variants?: string[]
 }
 
 /** Listen, die die Teile einer Lektion unter sich aufteilen (in dieser Reihenfolge geprüft und angezeigt) */
-export const PART_LISTS = ['words', 'extra', 'grammar', 'sentences', 'practice', 'review'] as const
+export const PART_LISTS = ['words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'variants'] as const
 
 /** Teil einer Lektion mit allen Listen und seinen Lückenübungen */
 export type Part = Required<LessonPart> & { drills: Drill[] }
@@ -423,6 +429,12 @@ export interface Sentence {
    * Anfang oder Ende gilt ohnehin an beiden Enden (answer.ts).
    */
   alt?: string[]
+  /**
+   * Abwandlung eines Lern- oder Übungssatzes derselben Lektion (seine ID): gleiches Muster, anderer Inhalt oder anders
+   * gebaut, mit eigener deutscher Übersetzung. Steht unter `variants` der Lektion und zählt in der Lernkartei für diesen
+   * Satz (itemsOf in lib/lesson/exercises.ts), damit Abwechslung den Berg Fälliges nicht wachsen lässt.
+   */
+  of?: string
 }
 
 export interface SentenceFile {
@@ -933,6 +945,7 @@ export function partsOf(lesson: Pick<Lesson, (typeof PART_LISTS)[number] | 'dril
     sentences: p.sentences ?? [],
     practice: p.practice ?? [],
     review: p.review ?? [],
+    variants: p.variants ?? [],
     drills: [],
   }))
   for (const d of lesson.drills ?? []) {
@@ -941,9 +954,37 @@ export function partsOf(lesson: Pick<Lesson, (typeof PART_LISTS)[number] | 'dril
   return parts
 }
 
-/** Alle Sätze, die eine Lektion einführt */
+/** Alle Sätze, die eine Lektion einführt (Abwandlungen nicht: variantIndex) */
 export function introducedSentencesOf(lesson: Pick<Lesson, 'sentences' | 'practice'>): string[] {
   return [...lesson.sentences, ...lesson.practice]
+}
+
+/** Abwandlung im Pfad: ihre Satz-ID und wo sie steht (Lektion im Pfad, Teil ab 0) */
+export interface VariantRef {
+  id: string
+  lesson: number
+  part: number
+}
+
+/**
+ * Abwandlungen je Satz (`of`), in Pfad-Reihenfolge: für jeden Lern- und Übungssatz, wo seine Abwandlungen stehen.
+ * Beim Wiederholen wechseln sie sich mit ihm ab, aber nur die, deren Teil man schon erreicht hat (variantsReached).
+ */
+export function variantIndex(path: readonly PathLesson[], sentence: (id: string) => Sentence | undefined): Map<string, VariantRef[]> {
+  const out = new Map<string, VariantRef[]>()
+  for (const lesson of path)
+    partsOf(lesson).forEach((p, part) => {
+      for (const id of p.variants) {
+        const base = sentence(id)?.of
+        if (base) out.set(base, [...(out.get(base) ?? []), { id, lesson: lesson.index, part }])
+      }
+    })
+  return out
+}
+
+/** Abwandlungen, die man bis zum Teil `part` der Lektion an Stelle `lesson` erreicht hat (einschließlich) */
+export function variantsReached(refs: readonly VariantRef[] | undefined, lesson: number, part = Infinity): string[] {
+  return (refs ?? []).filter((r) => r.lesson < lesson || (r.lesson === lesson && r.part <= part)).map((r) => r.id)
 }
 
 /** Mindestzahl eigener Lernsätze je Grammatikpunkt einer Lektion (geprüft in scripts/content/course-rules.ts) */

@@ -5,7 +5,9 @@
 // trotzdem Sätze gebaut haben (Rückmeldung des Nutzers vom 29.11.2026). Außerdem nie öfter als MAX_PRODUCE_RUN-mal
 // Bilden (bauen, Lücken) am Stück, auch nicht in der Einführung (Rückmeldung vom 29.11.2026 abends: nach einer
 // Grammatikkarte kamen bis zu fünf Sätze zum Bauen hintereinander). Sprechübungen kommen erst nach der Planung dazu
-// (src/lib/lesson/speak.ts) und zählen hier nicht.
+// (src/lib/lesson/speak.ts) und zählen hier nicht. Jede Abwandlung (variants) kommt in ihrem Teil dran: Wo die Richtzeit
+// nicht reicht, gehört sie in einen späteren Teil (Satzwiederholungen sollen gerade durch sie abwechslungsreicher werden,
+// Rückmeldung des Nutzers vom 5.12.2026).
 // Ebenso jede Runde zu einer Grammatikregel unter „Üben“ → Grammatik (planForGrammar), und zwar mit dem wenigsten, was
 // man dann gelernt haben kann: gleich nachdem der Teil mit der Regel geschafft ist; hat die Regel weitere Übungssätze
 // (grammar-practice.json), auch mit dem meisten: der ganze Pfad geschafft.
@@ -106,18 +108,27 @@ export function runProblem(plan: readonly Exercise[]): string | null {
   return `${longest.length}-mal Bilden am Stück (${where}), höchstens ${MAX_PRODUCE_RUN}`
 }
 
+/** Problem eines Teils, sonst null: Abwandlungen des Teils, die in der Runde nicht drankommen (die Richtzeit reicht nicht) */
+export function variantProblem(plan: readonly Exercise[], variants: readonly string[]): string | null {
+  const shown = new Set(plan.flatMap((e) => (e.kind === 'build' || e.kind === 'translate' ? [e.id] : [])))
+  const missing = variants.filter((id) => !shown.has(id))
+  if (!missing.length) return null
+  const list = missing.map((id) => `„${id}“`).join(', ')
+  return `${missing.length === 1 ? `Abwandlung ${list} kommt` : `Abwandlungen ${list} kommen`} nicht dran, die Richtzeit des Teils reicht nicht: weniger Abwandlungen oder in einen späteren Teil`
+}
+
 /** Jede Runde des Pfads und jedes Training: Satzbau, und zwar früh, und nie zu oft am Stück */
 export function checkPlans(files: CourseFiles): { summary: string; problems: Problems } {
   const c = courseIndex(files)
   const problems: Problems = []
   const sentence = (id: string) => c.sentences.get(id)
   let rounds = 0
-  const check = (where: string, plan: (audio: AudioCheck, seed: number) => Exercise[]) => {
+  const check = (where: string, plan: (audio: AudioCheck, seed: number) => Exercise[], variants: readonly string[] = []) => {
     rounds++
     for (const [label, audio] of Object.entries(AUDIO)) {
       for (let seed = 1; seed <= PLAN_SEEDS; seed++) {
         const planned = plan(audio, seed)
-        const problem = buildProblem(planned, sentence) ?? runProblem(planned)
+        const problem = buildProblem(planned, sentence) ?? runProblem(planned) ?? variantProblem(planned, variants)
         if (problem) {
           problems.push(`${where}: ${problem} (Startwert ${seed}, ${label})`)
           return
@@ -133,7 +144,11 @@ export function checkPlans(files: CourseFiles): { summary: string; problems: Pro
     const list: LessonRound[] = parts.map((_, i) => i)
     if (parts.length > 1) list.push('mix')
     for (const r of list)
-      check(`${lesson.id} ${r === 'mix' ? 'gemischte Runde' : `Teil ${r + 1}`}`, (audio, seed) => planForLesson(c, index, [], 0, audio, seed, r))
+      check(
+        `${lesson.id} ${r === 'mix' ? 'gemischte Runde' : `Teil ${r + 1}`}`,
+        (audio, seed) => planForLesson(c, index, [], 0, audio, seed, r),
+        r === 'mix' || lesson.kind !== 'neu' ? [] : parts[r].variants,
+      )
     // gemischte Runde einer neuen Lektion, wenn man alles hatte: mit Sätzen zu ihren Regeln aus anderen Lektionen
     if (parts.length > 1 && lesson.kind === 'neu')
       check(`${lesson.id} gemischte Runde (ganzer Pfad geschafft)`, (audio, seed) => planForLesson(c, index, [], 0, audio, seed, 'mix', all))
