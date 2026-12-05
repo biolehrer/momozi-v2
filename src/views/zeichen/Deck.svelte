@@ -8,6 +8,7 @@
   import KeyboardSheet from '../../components/KeyboardSheet.svelte'
   import Pinyin from '../../components/Pinyin.svelte'
   import Popup from '../../components/Popup.svelte'
+  import SearchField from '../../components/SearchField.svelte'
   import { searchKey } from '../../lib/pinyin'
   import { back, go, route } from '../../lib/router.svelte'
   import { wordKey, type Word } from '../../lib/types'
@@ -110,8 +111,8 @@
     <div class="card stack">
       {#if id === LESSONS}
         <div class="muted small">
-          Die Zeichen zum Schreiben aus deinen abgeschlossenen Lektionen, in der Reihenfolge des Lernpfads. Mit jeder Lektion kommen
-          neue dazu.
+          Alle neuen Wörter aus deinen abgeschlossenen Lektionen, in der Reihenfolge des Lernpfads. Mit jeder Lektion kommen neue
+          dazu. Namen wie 丽娜 übst du in den Lektionen.
         </div>
       {:else if id === FLAGGED}
         <div class="muted small">
@@ -147,7 +148,9 @@
     </div>
 
     {#if (words?.length ?? 0) > 12}
-      <input class="input filter" type="search" placeholder="Filtern: Zeichen, Pinyin, Deutsch" bind:value={filter} aria-label="Wörter filtern" />
+      <div class="filter">
+        <SearchField placeholder="Filtern: Zeichen, Pinyin, Deutsch" bind:value={filter} aria-label="Wörter filtern" />
+      </div>
     {/if}
 
     {#if words === null}
