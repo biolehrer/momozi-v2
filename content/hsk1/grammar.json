@@ -516,12 +516,12 @@
       ],
       "pitfalls": [
         "Kein 是 vor dem Eigenschaftswort: 我很好, nicht 我是好 oder 我是很好.",
-        "你好吗？ ist eine Lehrbuchfrage. Im Alltag fragt man so eher Bekannte, die man länger nicht gesehen hat."
+        "你好吗？ ist eine Lehrbuchfrage. Im Alltag fragt man so eher Bekannte, die man länger nicht gesehen hat; sonst eher 你忙吗？ „Viel zu tun?“ oder 最近怎么样 (zuìjìn zěnmeyàng)？ „Wie läuft's?“"
       ],
       "level": 1,
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-28"
+        "date": "2026-12-05"
       }
     },
     {
@@ -1517,7 +1517,7 @@
       "title": "Zeitangaben stehen vorn: 我早上喝茶",
       "summary": "Wann etwas geschieht, steht vor dem Verb: am Satzanfang oder direkt nach dem Subjekt, nie am Satzende.",
       "explain": [
-        "Zeitwörter wie 早上 morgens, 中午 mittags und 晚上 abends stehen vor dem Verb: 我早上喝茶。 oder 早上我喝茶。 Morgens trinke ich Tee. Beides ist richtig; am Satzanfang wird die Zeit etwas betont.",
+        "Zeitwörter wie 早上 morgens, 中午 mittags und 晚上 abends stehen vor dem Verb: 我早上喝茶。 oder 早上我喝茶。 Morgens trinke ich Tee. Beides ist richtig. Üblich ist die Zeit nach dem Subjekt; am Satzanfang wird sie betont, etwa wenn man Zeiten gegenüberstellt: 早上我喝茶，晚上我喝水。",
         "Kommt ein Ort dazu, steht die Zeit meist vor dem Ort: 我们中午在学校吃饭。 Mittags essen wir an der Uni.",
         "Die Mahlzeiten heißen 早饭 Frühstück, 午饭 Mittagessen und 晚饭 Abendessen. Man „isst“ sie: 吃早饭 frühstücken, 吃午饭 zu Mittag essen.",
         "做饭 heißt „kochen, Essen machen“. Wie bei 吃饭 steckt 饭 „Essen“ darin."
@@ -1551,7 +1551,7 @@
       "level": 1,
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-28"
+        "date": "2026-12-05"
       }
     },
     {
@@ -1674,7 +1674,8 @@
       "summary": "Im Restaurant bestellt man Gerichte für den ganzen Tisch, und alle teilen.",
       "explain": [
         "Die Gerichte stehen in der Mitte, jeder hat eine kleine Schale und nimmt sich mit den Stäbchen. Man bestellt etwa ein Gericht pro Person; an großen runden Tischen dreht sich die Mitte, damit alle an alles kommen.",
-        "Wer einlädt, bezahlt für alle, und oft streitet man freundlich darum, wer das sein darf. Unter jungen Leuten wird die Rechnung inzwischen auch geteilt."
+        "Wer einlädt, bezahlt für alle, und oft streitet man freundlich darum, wer das sein darf. Eingeladen wird vor allem zu einem Anlass, vom Gastgeber oder von Älteren; unter Freunden gern abwechselnd: diesmal ich, nächstes Mal du.",
+        "Unter jungen Leuten, etwa Studierenden und Kollegen, ist es heute üblich, die Rechnung zu teilen, meist per Handy."
       ],
       "patterns": [
         {
@@ -1688,6 +1689,10 @@
         {
           "form": "我请客 (wǒ qǐngkè)。",
           "de": "Ich lade ein."
+        },
+        {
+          "form": "AA制 (zhì)",
+          "de": "Jeder zahlt seinen Teil."
         }
       ],
       "examples": [],
@@ -1697,7 +1702,7 @@
       "level": 1,
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-01"
+        "date": "2026-12-05"
       }
     },
     {
@@ -1709,7 +1714,7 @@
         "Nach der Uhrzeit fragt man mit 现在几点？ Wie spät ist es? Die Antwort: 现在八点。 Es ist acht Uhr. Wie beim Alter steht kein 是; man kann es aber einfügen: 现在是八点。",
         "Minuten hängt man mit 分 an: 八点十分 8:10, 九点二十分 9:20. Ab zehn Minuten kann 分 wegfallen: 九点二十. Unter zehn Minuten steht 零 davor: 七点零五分 7:05.",
         "半 heißt „halb“ und steht hinter der Stunde: 八点半 ist 8:30, also „halb neun“. Das Chinesische zählt von der vollen Stunde aus weiter.",
-        "Zwei Uhr heißt 两点, nicht 二点. Zwölf Uhr heißt 十二点."
+        "Zwei Uhr heißt 两点, nicht 二点. Zwölf Uhr heißt 十二点. Ein Uhr heißt 一点 (yī diǎn), meist mit gleichbleibendem 1. Ton; so unterscheidet es sich von 一点儿 (yìdiǎnr) „ein bisschen“."
       ],
       "patterns": [
         {
@@ -1742,7 +1747,7 @@
       "level": 1,
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-28"
+        "date": "2026-12-05"
       }
     },
     {
@@ -1751,8 +1756,8 @@
       "title": "Wann? Uhrzeit vor dem Verb: 我七点起床",
       "summary": "Die Uhrzeit steht wie jede Zeitangabe vor dem Verb. Bei mehreren Zeitangaben kommt das Größere zuerst: 早上七点.",
       "explain": [
-        "Wann man etwas tut, steht vor dem Verb: 我七点起床。 Ich stehe um sieben auf. Ein Wort für „um“ gibt es nicht.",
-        "Gefragt wird mit 几点 an derselben Stelle: 你几点起床？ Um wie viel Uhr stehst du auf?",
+        "Wann man etwas tut, steht vor dem Verb: 我七点起床。 Ich stehe um sieben auf. Ein Wort für „um“ gibt es nicht. Vor dem Subjekt (七点我起床) klingt die Uhrzeit betont, etwa wenn man einen Tagesablauf aufzählt; üblich ist sie nach dem Subjekt.",
+        "Gefragt wird mit 几点 an derselben Stelle, nach dem Subjekt: 你几点起床？ Um wie viel Uhr stehst du auf?",
         "Kommen Tageszeit und Uhrzeit zusammen, steht das Größere vorn: 早上七点 sieben Uhr morgens, 晚上十一点 elf Uhr abends, 下午三点 drei Uhr nachmittags.",
         "睡觉 und 睡 heißen beide „schlafen, schlafen gehen“: 我十一点睡觉。 我十一点睡。 Im Gespräch ist 睡 allein sehr häufig."
       ],
@@ -1783,7 +1788,7 @@
       "level": 1,
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-28"
+        "date": "2026-12-05"
       }
     },
     {
@@ -1951,9 +1956,10 @@
       "id": "h1-g49",
       "ref": "HSK-Lehrplan 2025, Stufe 1: Nr. 40",
       "title": "很早, 很晚: Adjektive vor dem Verb",
-      "summary": "Manche Adjektive können mit 很 vor dem Verb stehen und sagen dann, wie man etwas tut: 我很早起床。 Ich stehe sehr früh auf.",
+      "summary": "Manche Adjektive können mit 很 vor dem Verb stehen und sagen dann, wie man etwas tut: 我很早起床，很晚睡觉。 Ich stehe sehr früh auf und gehe sehr spät schlafen.",
       "explain": [
-        "早 heißt „früh“, 晚 „spät“. Mit 很 davor können sie vor dem Verb stehen: 我很早起床。 Ich stehe sehr früh auf. 我很晚睡觉。 Ich gehe sehr spät schlafen.",
+        "早 heißt „früh“, 晚 „spät“. Mit 很 davor können sie vor dem Verb stehen: 我很早起床，很晚睡觉。 Ich stehe sehr früh auf und gehe sehr spät schlafen.",
+        "Allein klingt 我很早起床。 etwas unfertig. Meist sagt man dazu, wann oder im Vergleich wozu: 你明天要很早起床吗？ Musst du morgen sehr früh aufstehen?",
         "Als Ausruf: 太晚了！ Es ist zu spät! 太早了！ Es ist zu früh!",
         "早 ist auch ein kurzer Morgengruß, allein oder nach dem Namen: 保罗，早！ Guten Morgen, Paul! Schülerinnen und Schüler in China begrüßen ihre Lehrkräfte jeden Morgen mit 老师早！"
       ],
@@ -1973,12 +1979,12 @@
         "h1-l27-s11"
       ],
       "pitfalls": [
-        "„Er steht früh auf“ heißt 他很早起床; 早 steht vor dem Verb."
+        "Im Deutschen steht „früh“ hinter dem Verb, im Chinesischen 很早 davor: 他很早起床，很晚睡觉。"
       ],
       "level": 1,
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-28"
+        "date": "2026-12-05"
       }
     },
     {
