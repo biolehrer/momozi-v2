@@ -59,6 +59,7 @@
       '/pinyin/etappe',
       '/geschichte',
       '/gespraech',
+      '/podcast',
       '/zeichen/ueben',
       '/zeichen/pfad',
       '/zeichen/frei',
@@ -126,7 +127,7 @@
         <TonePractice />
       {:else if route.path === '/pinyin/etappe'}
         <PinyinStage />
-      {:else if route.path === '/geschichte' || route.path === '/gespraech'}
+      {:else if route.path === '/geschichte' || route.path === '/gespraech' || route.path === '/podcast'}
         <Story />
       {:else if route.path === '/pruefung'}
         <Exam />

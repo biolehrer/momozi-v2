@@ -13,6 +13,8 @@ export const ICONS = {
   plus: 'M12 5v14M5 12h14',
   check: 'M5 12.5 9.5 17 19 7',
   play: 'M8 5.5v13l10.5-6.5L8 5.5Z',
+  // Pause beim Podcast: zwei Balken
+  pause: 'M8.5 5.5v13M15.5 5.5v13',
   trash: 'M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13',
   edit: 'M4 20h4L19 9l-4-4L4 16v4ZM13 7l4 4',
   eye: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12ZM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z',

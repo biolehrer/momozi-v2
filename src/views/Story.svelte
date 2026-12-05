@@ -22,8 +22,13 @@
   // zugeordneter Paare. Weiter geht es, wenn die Aufgabe gelöst ist; ausgewertet wird der erste Versuch. Die Rückmeldung
   // kommt wie in den Lektionen als Fenster von unten (FeedbackSheet), nach einer falschen Antwort mit „Zurück zum Text“.
   // Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung
-  // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp). Podcasts kommen erst
-  // mit ihrer Aufnahme.
+  // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp).
+  // Podcast (#/podcast?id=…, erst wenn jede Zeile eine Aufnahme hat): Hörtext für zwei Stimmen mit Fragen. Statt des
+  // Texts steht ein Abspieler: die Sprecher mit Kopf (wer spricht, leuchtet in der Farbe der Einheit), ein großer Knopf
+  // zum Anhören und Anhalten (Leertaste), ein Balken mit einem Abschnitt je Satz. Die Zeilen laufen am Stück mit kurzer
+  // Pause (playLines); nach dem Anhalten beginnt der Satz, der lief, von vorn. „Anhören“ auf der Startkarte spielt gleich
+  // los. Den Text gibt es erst nach den Fragen (Nachlesen mit Übersetzung); eine falsche Antwort führt zu „Noch einmal
+  // hören“ (von vorn). Mit „Gerade nicht hören“ (nur für diesen Podcast) liest man ihn stattdessen wie ein Gespräch.
   // Rollenspiel: Hat eine Zeile der eigenen Rolle Antworten zur Wahl (`choice`), hält das Gespräch dort an, und unten
   // stehen drei Antworten („Was sagst du?“, choiceDeck). Eine, die passt, gleitet als eigene Nachricht ins Gespräch und
   // spielt, wenn es für sie eine Aufnahme gibt; passte noch eine, steht sie klein darunter („Auch richtig“). Eine, die
@@ -43,7 +48,7 @@
   import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
   import Person from '../components/momo/Person.svelte'
-  import { audio, playSentence, preloadSentence, sentenceAudioUrl, stopAudio } from '../lib/audio.svelte'
+  import { audio, playLines, playSentence, preloadSentence, sentenceAudioUrl, stopAudio } from '../lib/audio.svelte'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
@@ -83,14 +88,17 @@
 
   const data = course.data!
   const id = route.query.get('id') ?? ''
-  const node = data.nodes.find((n) => n.id === id && (n.kind === 'geschichte' || n.kind === 'gespraech'))
+  const node = data.nodes.find((n) => n.id === id && (n.kind === 'geschichte' || n.kind === 'gespraech' || n.kind === 'podcast'))
   /** in der Farbe ihrer Einheit */
   const tint = node ? `tint ${unitHue(node.unitNumber)}` : undefined
-  /** Podcast ohne Aufnahme: gibt es noch nicht */
-  const soon = data.nodes.some((n) => n.id === id && n.soon)
-  /** Gespräch: Zeilen als Sprechblasen */
-  const chat = node ? node.kind === 'gespraech' : route.path === '/gespraech'
-  const kindName = chat ? 'Gespräch' : 'Geschichte'
+  /** Podcast ohne Aufnahme: gibt es noch nicht (so lange auch, bis der Index der Audiodatenbank geladen ist) */
+  const soon = $derived(data.nodes.some((n) => n.id === id && n.soon))
+  /** Podcast: erst nur hören, dann die Fragen; den Text gibt es erst danach (oder bei „Gerade nicht hören“) */
+  const pod = node ? node.kind === 'podcast' : route.path === '/podcast'
+  /** Gespräch und Podcast: Zeilen als Sprechblasen */
+  const chat = node ? node.kind === 'gespraech' || pod : route.path === '/gespraech' || pod
+  const kindName = pod ? 'Podcast' : chat ? 'Gespräch' : 'Geschichte'
+  const kindIcon = pod ? 'headphones' : chat ? 'chat' : 'book'
   const text = node ? data.texts.get(node.id) : undefined
   /** Seite der Sprechblasen je Sprecher */
   const sides = text && chat ? chatSides(text) : new Map<string, 'left' | 'right'>()
@@ -152,10 +160,67 @@
   const voiced = (line: TextLine) => chat && !!sentenceAudioUrl(line)
   /** Ton einer Zeile vorab laden, im Rollenspiel auch den der zweiten passenden Antwort */
   const preloadLine = (line: TextLine) => fittingLines(line).forEach((l) => voiced(l) && preloadSentence(l))
+  /**
+   * Podcast: Die Zeilen spielen am Stück (playLines), ohne Text. queue: IDs der Zeilen, die gerade gespielt werden;
+   * resumeAt: ab dieser Zeile geht es nach einer Pause weiter; heard: einmal bis zum Ende gehört.
+   */
+  let queue = $state<string[]>([])
+  let resumeAt = $state(0)
+  let heard = $state(false)
+  let pausedByHand = false
+  const podPlaying = $derived(pod && audio.playing === `pod:${id}`)
+  /** die Zeile, die gerade zu hören ist (Stelle im Text, -1: keine) */
+  const nowAt = $derived.by(() => {
+    if (!podPlaying || !text) return -1
+    const lineId = queue[audio.activeWord]
+    return lineId ? text.lines.findIndex((l) => l.id === lineId) : -1
+  })
+  /** zuletzt gehörte Zeile: Dort geht es nach einer Pause weiter, nach der letzten ist der Podcast ganz gehört */
+  let lastAt = -1
+  $effect(() => {
+    if (nowAt >= 0) lastAt = nowAt
+  })
+  let wasPlaying = false
+  $effect(() => {
+    const now = podPlaying
+    if (wasPlaying && !now && !pausedByHand && text) {
+      if (lastAt >= text.lines.length - 1) heard = true
+      resumeAt = lastAt >= text.lines.length - 1 ? 0 : Math.max(lastAt, 0)
+    }
+    wasPlaying = now
+  })
+  /** Podcast ab Zeile `from` abspielen (nur Zeilen mit eigener Aufnahme) */
+  function listen(from = resumeAt) {
+    if (!text) return
+    const lines = text.lines.slice(from).filter((l) => !!sentenceAudioUrl(l))
+    pausedByHand = false
+    lastAt = -1
+    queue = lines.map((l) => l.id)
+    void playLines(id, lines)
+  }
+  /** Pause: Beim Weiterhören beginnt die Zeile, die gerade lief, von vorn */
+  function pauseListening() {
+    if (!podPlaying) return
+    pausedByHand = true
+    resumeAt = Math.max(nowAt, 0)
+    stopAudio()
+  }
+  const toggleListening = () => (podPlaying ? pauseListening() : listen())
+  /** „Noch einmal hören“ (aus einer Frage): zum Hören, von vorn */
+  async function listenAgain() {
+    resumeAt = 0
+    await showText()
+    listen(0)
+  }
+
   /** „Gerade nicht hören“ an oder aus (Zahnrad); an hält auch, was gerade spielt */
   function setHearingPaused(paused: boolean) {
     hearing.paused = paused
-    if (paused) stopAudio()
+    if (paused) {
+      pausedByHand = true
+      if (podPlaying) resumeAt = Math.max(nowAt, 0)
+      stopAudio()
+    }
   }
   const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
   /** Startkarte, Text oder Aufgabe */
@@ -223,7 +288,13 @@
   const speaker = (who: string) => text?.speakers[who]?.de ?? who
   /** Zahnrad: im Gespräch mit „Gerade nicht hören“ (nur für dieses Gespräch) */
   const hearingMenu = $derived(
-    chat ? { hearingPaused: hearing.paused, onhearing: setHearingPaused, hearingNote: 'Nur für dieses Gespräch.' } : {},
+    chat
+      ? {
+          hearingPaused: hearing.paused,
+          onhearing: setHearingPaused,
+          hearingNote: pod ? 'Nur für diesen Podcast: Du liest ihn dann als Text.' : 'Nur für dieses Gespräch.',
+        }
+      : {},
   )
   /** Gespräch: wen man spielt */
   const roleNote = !(chat && text?.role && text.speakers[text.role])
@@ -355,6 +426,7 @@
 
   /** aus dem Text weiter: zur Aufgabe, bei der man war, beim ersten Mal zur ersten */
   function toQuestions() {
+    pauseListening()
     if (!tasks.length) return finish()
     showQuestion(Math.max(current, 0))
   }
@@ -427,7 +499,7 @@
       const res = await finishNode(node, result)
       const after = stepAfter(data.steps, node.id)
       finished = {
-        title: res.fresh ? `${kindName} gelesen!` : 'Noch einmal gelesen!',
+        title: pod && !hearing.paused ? (res.fresh ? 'Podcast gehört!' : 'Noch einmal gehört!') : res.fresh ? `${kindName} gelesen!` : 'Noch einmal gelesen!',
         xp: res.xp,
         correct: result.correct,
         answered: result.answered,
@@ -469,11 +541,14 @@
     back('/')
   }
 
-  const asking = $derived(view === 'question' && current >= 0 && current < tasks.length)
+  /** bei einer Aufgabe (nicht mehr nach dem Abschluss: sonst bliebe das Fenster „Richtig!“ über dem Ergebnis stehen) */
+  const asking = $derived(!finished && view === 'question' && current >= 0 && current < tasks.length)
   /** Gespräch läuft noch Nachricht für Nachricht ab (erstes Lesen, noch nicht alles da) */
-  const playing = $derived(chat && !!text && !reviewing && current < 0 && revealed < text.lines.length)
+  const playing = $derived(chat && !pod && !!text && !reviewing && current < 0 && revealed < text.lines.length)
+  /** Podcast zum Hören statt zum Lesen: ohne Text, bis die Fragen geschafft sind (nicht bei „Gerade nicht hören“) */
+  const listening = $derived(pod && !reviewing && !hearing.paused)
   /** Zeilen, die zu sehen sind */
-  const visible = $derived(!text ? [] : chat && !reviewing && current < 0 ? text.lines.slice(0, revealed) : text.lines)
+  const visible = $derived(!text ? [] : chat && !pod && !reviewing && current < 0 ? text.lines.slice(0, revealed) : text.lines)
   /** die Nachricht, für die gerade die Tipp-Anzeige steht */
   const upcoming = $derived(typing ? text?.lines[revealed] : undefined)
   /** Rollenspiel: die Zeile der eigenen Rolle, bei der das Gespräch auf die Wahl der Antwort wartet */
@@ -503,7 +578,7 @@
   )
 
   function onkeydown(e: KeyboardEvent) {
-    if (confirmExit || menuOpen || !text) return
+    if (confirmExit || menuOpen || !text || soon) return
     if (reviewing) {
       // Enter auf einer Zeile toggelt deren Übersetzung; sonst geht es zurück zum Ergebnis
       if (e.key === 'Escape' || (e.key === 'Enter' && !e.repeat && !(e.target instanceof HTMLButtonElement))) {
@@ -522,6 +597,11 @@
       return
     }
     if (e.key === 'Escape') return close()
+    // Podcast: Leertaste hält an und spielt weiter
+    if (view === 'text' && listening && e.key === ' ' && !(e.target instanceof HTMLButtonElement)) {
+      e.preventDefault()
+      return toggleListening()
+    }
     // Tasten 1–3 wählen eine Antwort; Enter wartet, bis eine gewählt ist
     if (choosing) {
       const deck = choiceDecks.get(choosing.id) ?? []
@@ -534,7 +614,8 @@
       // im Text gehört Enter auf einem Wort dem Wort; sonst geht es weiter wie mit dem Knopf unten
       if (view === 'intro' && !(e.target instanceof HTMLButtonElement)) {
         e.preventDefault()
-        showText()
+        if (listening) listenAgain()
+        else showText()
       } else if (view === 'text' && !(e.target instanceof HTMLButtonElement)) {
         e.preventDefault()
         if (playing) revealNext()
@@ -577,7 +658,7 @@
 
   <div
     class="body"
-    class:docked={!!text && (!finished || reviewing) && !error}
+    class:docked={!!text && !soon && (!finished || reviewing) && !error}
     class:sheet={wrongNow}
     style:padding-bottom={choosing && dockHeight ? `${dockHeight + 16}px` : undefined}
   >
@@ -585,9 +666,15 @@
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
     {:else if finished && !reviewing}
       <Done {...finished} onclose={leave} />
-    {:else if !node || !text}
+    {:else if !node || !text || soon}
       <div class="empty">
-        <p>{soon ? 'Dieser Podcast kommt später: Die Aufnahme fehlt noch.' : `${chat ? 'Dieses Gespräch' : 'Diese Geschichte'} gibt es nicht (mehr).`}</p>
+        <p>
+          {soon
+            ? audio.ready
+              ? 'Dieser Podcast kommt später: Die Aufnahme fehlt noch.'
+              : 'Die Aufnahmen werden geladen …'
+            : `${pod ? 'Diesen Podcast' : chat ? 'Dieses Gespräch' : 'Diese Geschichte'} gibt es nicht (mehr).`}
+        </p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if asking}
@@ -652,7 +739,7 @@
             {/if}
           {:else if t.type === 'order'}
             <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>
-              In welcher Reihenfolge stehen die Sätze {chat ? 'im Gespräch' : 'in der Geschichte'}?
+              In welcher Reihenfolge stehen die Sätze {pod ? 'im Podcast' : chat ? 'im Gespräch' : 'in der Geschichte'}?
             </h2>
             <p class="muted small hint">Tippe sie der Reihe nach an. Nochmal antippen nimmt die Nummer zurück.</p>
             <ol class="deck">
@@ -682,7 +769,7 @@
             </ol>
           {:else}
             <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>
-              Finde die Paare aus {chat ? 'dem Gespräch' : 'der Geschichte'}.
+              Finde die Paare aus {pod ? 'dem Podcast' : chat ? 'dem Gespräch' : 'der Geschichte'}.
             </h2>
             {#if a.solved}
               <p class="muted small">Alle Paare gefunden.</p>
@@ -697,13 +784,15 @@
     {:else if view === 'intro' && !reviewing}
       <!-- Startkarte: worum es geht und wie die Worthilfe funktioniert, damit über dem Text nur der Text steht -->
       <section class="intro" aria-labelledby="intro-head">
-        <span class="kicker"><Icon name={chat ? 'chat' : 'book'} size={18} />{kindName}</span>
+        <span class="kicker"><Icon name={kindIcon} size={18} />{kindName}</span>
         <h1 id="intro-head">{text.title}</h1>
         <p class="meta">{text.lines.length} {text.lines.length === 1 ? 'Satz' : 'Sätze'} · {tasks.length} {tasks.length === 1 ? taskName : tasksName}</p>
         <p class="scene">{text.scene}</p>
         {#if roleNote}<p class="muted">{roleNote}</p>{/if}
         <ul class="facts">
-          {#if !momoReading}
+          {#if listening}
+            <li><Icon name="headphones" size={20} /><span>Erst nur hören, ohne Text. Du kannst anhalten und so oft hören, wie du willst.</span></li>
+          {:else if !momoReading}
             <li>
               <Icon name="search" size={20} />
               <span>
@@ -712,8 +801,43 @@
               </span>
             </li>
           {/if}
-          <li><Icon name="eye" size={20} /><span>Ganze Sätze übersetzt siehst du nach den {tasksName}.</span></li>
+          <li>
+            <Icon name="eye" size={20} /><span>{listening ? 'Den Text mit Übersetzung' : 'Ganze Sätze übersetzt'} siehst du nach den {tasksName}.</span>
+          </li>
         </ul>
+      </section>
+    {:else if listening}
+      <!-- Podcast: nur hören. Wer spricht, leuchtet auf; der Balken zeigt die Sätze, der Knopf hält an und spielt weiter -->
+      <section class="listen" aria-labelledby="listen-head">
+        <h1 id="listen-head">{text.title}</h1>
+        <p class="muted listen-hint">
+          {current < 0 ? `Hör gut zu. Danach kommen ${tasks.length === 1 ? 'eine Frage' : `${tasks.length} ${tasksName}`}.` : `Hör noch einmal hin, dann zurück zu ${taskName} ${current + 1}.`}
+        </p>
+        <div class="voices">
+          {#each Object.entries(text.speakers) as [key, sp] (key)}
+            {@const talking = nowAt >= 0 && text.lines[nowAt].who === key}
+            <div class="voice" class:talking>
+              <span class="face">{#if isPerson(key)}<Person who={key} size={56} />{:else}<Icon name="chat" size={30} />{/if}</span>
+              <span class="voice-name">{sp.de}</span>
+            </div>
+          {/each}
+        </div>
+        <button class="play-big" class:on={podPlaying} aria-label={podPlaying ? 'Anhalten' : resumeAt ? 'Weiter hören' : heard ? 'Noch einmal hören' : 'Anhören'} disabled={!audio.ready} onclick={toggleListening}>
+          <Icon name={podPlaying ? 'pause' : 'play'} size={40} stroke={2.5} />
+        </button>
+        <div class="track" aria-hidden="true">
+          {#each text.lines as l, i (l.id)}<span class:on={nowAt >= 0 ? i <= nowAt : i < resumeAt} class:now={i === nowAt}></span>{/each}
+        </div>
+        <p class="small muted" role="status">
+          {nowAt >= 0
+            ? `Satz ${nowAt + 1} von ${text.lines.length}`
+            : resumeAt
+              ? `Angehalten bei Satz ${resumeAt + 1} von ${text.lines.length}`
+              : heard
+                ? 'Ganz gehört. Du kannst noch einmal hören.'
+                : `${text.lines.length} Sätze`}
+        </p>
+        {#if resumeAt && !podPlaying}<button class="btn small-btn" onclick={() => listen(0)}><Icon name="replay" size={18} />Von vorn</button>{/if}
       </section>
     {:else}
       <header class="head">
@@ -734,7 +858,7 @@
         {/if}
       </header>
 
-      <ol class="lines" class:chat aria-live={chat && current < 0 && !reviewing ? 'polite' : undefined}>
+      <ol class="lines" class:chat aria-live={chat && !pod && current < 0 && !reviewing ? 'polite' : undefined}>
         {#each visible as row, i (row.id)}
           <!-- line: wie die Zeile dasteht (im Rollenspiel die gewählte Antwort); ID, Seite und Name bleiben die der Zeile -->
           {@const line = shown(row)}
@@ -847,13 +971,17 @@
   <FeedbackSheet tone="good" title="Richtig!" label={current + 1 < tasks.length ? 'Weiter' : 'Fertig'} busy={saving} onnext={next} />
 {:else if asking && wrongNow}
   <FeedbackSheet tone="bad" title="Nicht ganz.">
-    <p class="fb-text">Schau im Text nach und versuch es noch einmal.</p>
+    <p class="fb-text">{listening ? 'Hör noch einmal hin und versuch es dann noch einmal.' : 'Schau im Text nach und versuch es noch einmal.'}</p>
     {#snippet actions()}
-      <button class="btn block to-text" onclick={showText}><Icon name={chat ? 'chat' : 'book'} size={20} />Zurück zum Text</button>
+      {#if listening}
+        <button class="btn block to-text" onclick={listenAgain}><Icon name="headphones" size={20} />Noch einmal hören</button>
+      {:else}
+        <button class="btn block to-text" onclick={showText}><Icon name={kindIcon} size={20} />Zurück zum Text</button>
+      {/if}
     {/snippet}
   </FeedbackSheet>
 <!-- sonst: Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
-{:else if text && node && (!finished || reviewing) && !error}
+{:else if text && node && !soon && (!finished || reviewing) && !error}
   <div class="dock bottom" class:choice-dock={!!choosing} bind:clientHeight={dockHeight}>
     <div class="dock-inner">
       {#if choosing}
@@ -884,7 +1012,7 @@
       {:else if reviewing}
         <button class="btn primary" onclick={backToResult}>Zurück zum Ergebnis <kbd class="key">↵</kbd></button>
       {:else if view === 'intro'}
-        <button class="btn primary" onclick={showText}>Lesen <kbd class="key">↵</kbd></button>
+        <button class="btn primary" onclick={listening ? listenAgain : showText}>{listening ? 'Anhören' : 'Lesen'} <kbd class="key">↵</kbd></button>
       {:else if view === 'text' && playing}
         <!-- im Rollenspiel kein „Alles zeigen“: Es überspränge die eigenen Antworten -->
         {#if !choiceLines.length}<button class="btn" onclick={revealAll}>Alles zeigen</button>{/if}
@@ -894,8 +1022,10 @@
           {!tasks.length ? 'Fertig' : current < 0 ? `Weiter zu den ${tasksName}` : `Zurück zu ${taskName} ${current + 1}`}
           <kbd class="key">↵</kbd>
         </button>
+      {:else if listening}
+        <button class="btn to-text" onclick={listenAgain}><Icon name="headphones" size={20} />Noch einmal hören</button>
       {:else}
-        <button class="btn to-text" onclick={showText}><Icon name={chat ? 'chat' : 'book'} size={20} />Zurück zum Text</button>
+        <button class="btn to-text" onclick={showText}><Icon name={kindIcon} size={20} />Zurück zum Text</button>
       {/if}
     </div>
   </div>
@@ -1477,5 +1607,124 @@
   }
   .actions > * {
     flex: 1;
+  }
+  /* Podcast: nur hören. Die Sprecher stehen nebeneinander, wer spricht, hebt sich in der Farbe der Einheit ab */
+  .listen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding-top: 6vh;
+    text-align: center;
+  }
+  .listen h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  .listen p {
+    margin: 0;
+  }
+  .listen-hint {
+    max-width: 30ch;
+    line-height: 1.45;
+  }
+  .voices {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin: 10px 0 4px;
+  }
+  .voice {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  .face {
+    display: grid;
+    place-items: center;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background: var(--surface-2);
+    outline: 3px solid transparent;
+    outline-offset: 2px;
+    transition:
+      transform 0.2s ease,
+      outline-color 0.2s ease,
+      background 0.2s ease;
+  }
+  .voice.talking {
+    color: var(--ink);
+  }
+  .voice.talking .face {
+    background: var(--accent-soft);
+    outline-color: var(--accent);
+    transform: scale(1.06);
+  }
+  .play-big {
+    display: grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    margin-top: 8px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--accent-ink);
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgb(0 0 0 / 0.14);
+  }
+  .play-big:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+  .play-big:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+  }
+  /* das Dreieck sitzt optisch mittig etwas weiter rechts */
+  .play-big:not(.on) :global(svg) {
+    margin-left: 5px;
+  }
+  .track {
+    display: flex;
+    gap: 4px;
+    width: min(100%, 320px);
+    margin-top: 6px;
+  }
+  .track span {
+    flex: 1;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--surface-2);
+    transition: background 0.2s ease;
+  }
+  .track span.on {
+    background: var(--accent);
+  }
+  .track span.now {
+    background: var(--accent);
+    opacity: 0.6;
+  }
+  .small-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.95rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .face,
+    .track span {
+      transition: none;
+    }
+    .voice.talking .face {
+      transform: none;
+    }
   }
 </style>

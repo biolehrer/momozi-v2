@@ -67,9 +67,10 @@
     const out: Pack[] = []
     for (const level of d.levels) {
       const c = levelContent(level, d)
-      // Lernsätze und Zeilen der Gespräche (eigene Aufnahmen je Sprecher), im Rollenspiel auch die zweite passende Antwort
+      // Lernsätze und Zeilen der Gespräche und Podcasts (eigene Aufnahmen je Sprecher), im Rollenspiel auch die zweite
+      // passende Antwort
       const talk = d.nodes
-        .filter((n) => n.level === level && n.kind === 'gespraech')
+        .filter((n) => n.level === level && (n.kind === 'gespraech' || n.kind === 'podcast'))
         .flatMap((n) => d.texts.get(n.id)?.lines ?? [])
         .flatMap(fittingLines)
       const files = audioFiles(c.words, [...c.sentences.flatMap((id) => d.sentences.get(id) ?? []), ...talk])
@@ -77,7 +78,7 @@
       out.push({
         id: `hsk${level}`,
         title: `HSK ${level}`,
-        about: c.lessons ? 'Ton der Wörter, Sätze und Gespräche, Strichfolgen der Zeichen' : 'Ton der Wörter und Strichfolgen für „Zeichen üben“',
+        about: c.lessons ? 'Ton der Wörter, Sätze, Gespräche und Podcasts, Strichfolgen der Zeichen' : 'Ton der Wörter und Strichfolgen für „Zeichen üben“',
         more: !c.lessons,
         audio: absolute(files),
         strokes: hanziOfWords(c.words).map((ch) => ({ url: absoluteUrl(strokeUrl(ch)), bytes: STROKE_FILE_AVG })),
