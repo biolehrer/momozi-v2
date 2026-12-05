@@ -28,7 +28,7 @@
   // mit dem Pegel seiner Aufnahme, speechLevel und lib/voice-level.ts), darunter eine Zeitleiste mit einem Abschnitt je
   // Satz in der Farbe des Sprechers (der laufende füllt sich, schon gehörte bleiben gefüllt; Antippen spielt ab diesem
   // Satz), Satz zurück, Anhören und Anhalten (Leertaste), Satz vor, und die Wahl „Am Stück“ oder „Satz für Satz“ (hält
-  // nach jedem Satz an). Die Zeilen laufen am Stück mit kurzer Pause (playLines); nach dem Anhalten beginnt der Satz, der
+  // nach jedem Satz an). Die Zeilen laufen am Stück mit Pausen wie im Gespräch (playLines); nach dem Anhalten beginnt der Satz, der
   // lief, von vorn. „Anhören“ auf der Startkarte spielt gleich los. Den Text gibt es erst nach den Aufgaben (Nachlesen mit
   // Übersetzung); eine falsche Antwort führt zu „Noch einmal hören“ (von vorn). Mit „Gerade nicht hören“ (nur für diesen
   // Podcast) liest man ihn stattdessen wie ein Gespräch.
