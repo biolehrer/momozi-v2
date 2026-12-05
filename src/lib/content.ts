@@ -9,7 +9,7 @@
 //   content/hsk1/grammar-practice.json  weitere Übungssätze je Grammatikpunkt für „Üben“ → Grammatik, optional
 //   content/hsk1/stories.json        Geschichten (Erzähltexte mit Fragen), optional
 //   content/hsk1/conversations.json  Gespräche (Rollenspiele im Alltag mit Fragen), optional
-//   content/hsk1/podcasts.json       Podcasts (Dialoge zum Hören mit Fragen, Aufnahme folgt), optional
+//   content/hsk1/podcasts.json       Podcasts (Dialoge zum Hören mit Fragen; ohne Aufnahme „kommt später“), optional
 //   content/extra-words.json     Wörter außerhalb der HSK-Listen (Namen, Länder …), Form wie HSK-Wörter plus Art (k)
 // Wörter werden überall mit ihrem Schlüssel angegeben (wordKey in types.ts: "你好|ni3 hao3").
 // Kurzfassung mit Beispielen: README, Abschnitt „Lerninhalte“.
@@ -93,7 +93,7 @@ export type Part = Required<LessonPart> & { drills: Drill[] }
  * Weitere Knoten im Pfad, ohne eigene Listen. training: übt den Stoff seit dem letzten Training oder Test, die App
  * stellt die Übungen zusammen. geschichte: Erzähltext mit Fragen, ohne Sprecher (stories.json). gespraech:
  * Rollenspiel im Alltag, zwei oder mehr Sprecher, mit Fragen (conversations.json; vorerst zum Lesen, später mit
- * Aufnahme je Sprecher). podcast: Dialog zum Hören mit Fragen (podcasts.json; bis zur Aufnahme nur als Platzhalter).
+ * Aufnahme je Sprecher). podcast: Dialog zum Hören mit Fragen (podcasts.json; ohne Aufnahme jeder Zeile nur als Platzhalter, markSoonPodcasts).
  * Geschichte, Gespräch und Podcast tragen die id ihres Texts.
  */
 export type NodeKind = 'training' | 'geschichte' | 'gespraech' | 'podcast'
@@ -738,6 +738,19 @@ export function withoutWriting(nodes: readonly PathNodeEntry[]): PathNodeEntry[]
   return nodes.filter((n) => n.kind !== 'zeichen')
 }
 
+/**
+ * Podcasts ohne Aufnahme als „kommt später“ (`soon`): Ein Podcast ist erst da, wenn jede seiner Zeilen eine eigene
+ * Aufnahme hat (`voiced`, Audiodatenbank). Alle anderen Knoten bleiben, wie sie sind.
+ */
+export function markSoonPodcasts(nodes: readonly PathNodeEntry[], voiced: ReadonlySet<string>): PathNodeEntry[] {
+  return nodes.map((n) => (n.kind === 'podcast' && !voiced.has(n.id) ? { ...n, soon: true } : n))
+}
+
+/** Hat jede Zeile des Texts eine eigene Aufnahme? Ein Text ohne Zeilen hat keine */
+export function allLinesVoiced(text: Pick<ReadingText, 'lines'>, hasAudio: (line: TextLine) => boolean): boolean {
+  return text.lines.length > 0 && text.lines.every(hasAudio)
+}
+
 /** id des Knotens „Aussprache“ vor Lektion 1 von HSK 1 */
 export const AUSSPRACHE_ID = 'h1-aussprache'
 
@@ -786,7 +799,7 @@ export function lessonRange(lessons: readonly Pick<PathLesson, 'number'>[]): str
  */
 export function stepPath(step: Pick<PathStep, 'id' | 'kind'>): string {
   const page =
-    step.kind === 'geschichte' || step.kind === 'gespraech'
+    step.kind === 'geschichte' || step.kind === 'gespraech' || step.kind === 'podcast'
       ? step.kind
       : step.kind === 'test'
         ? 'pruefung'
@@ -802,6 +815,7 @@ const NEXT_LABEL: Partial<Record<PathStep['kind'], string>> = {
   zeichen: 'Zu den Zeichen',
   geschichte: 'Zur Geschichte',
   gespraech: 'Zum Gespräch',
+  podcast: 'Zum Podcast',
   test: 'Zum Abschlusstest',
 }
 

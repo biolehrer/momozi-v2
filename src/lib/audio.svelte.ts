@@ -838,3 +838,38 @@ export async function playSentence(s: SentenceWithWords) {
     audio.playing = null
   }
 }
+
+/** Pause zwischen zwei Zeilen eines Podcasts (s) */
+const LINE_GAP = 0.6
+
+/**
+ * Zeilen eines Hörtexts (Podcast) am Stück abspielen, jede mit ihrer eigenen Aufnahme in der Stimme ihres Sprechers,
+ * lückenlos auf der Uhr des AudioContext geplant mit kurzer Pause dazwischen. Zeilen ohne eigene Aufnahme fallen weg
+ * (zusammengesetzt wird hier nichts, damit die Stimmen zu den Sprechern passen). Solange es läuft, steht `pod:<name>` in
+ * `audio.playing` und `audio.activeWord` zeigt, die wievielte der gespielten Zeilen gerade zu hören ist.
+ */
+export async function playLines(name: string, lines: readonly SentenceRef[]) {
+  const voiced = lines.filter((l) => sentenceFile(l))
+  if (!voiced.length) return
+  const c = prepare()
+  if (!c) return
+  try {
+    const loaded = await Promise.all(voiced.map((l) => latest(() => sentenceAudioUrl(l))))
+    if (!(await running(c))) return
+    stopAudio()
+    const t0 = startTime(c, 0.05)
+    let t = t0
+    const starts: number[] = []
+    for (const { url, data: buffer } of loaded) {
+      const src = source(c, url, buffer)
+      src.start(t)
+      starts.push(t)
+      sources.push(src)
+      t += buffer.duration + LINE_GAP
+    }
+    audio.playing = `pod:${name}`
+    watch(c, sources[sources.length - 1], t0, t - LINE_GAP, starts)
+  } catch {
+    audio.playing = null
+  }
+}
