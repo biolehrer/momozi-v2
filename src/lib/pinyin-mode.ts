@@ -41,6 +41,15 @@ export function pinyinShow(s: PinyinState): PinyinShow {
   return (key) => !!s.missed?.has(key) || !isSecure(s.item(wordItem(key)))
 }
 
+/**
+ * Pinyin in der Abfrage „Schreiben“ unter „Zeichen üben“ (Bedeutung sehen, Zeichen schreiben), wo es neben der Bedeutung
+ * als Hilfe steht: nach der Pinyin-Stufe, aber immer, wenn das Wort keine eigene Aufnahme hat – dann ist das Pinyin der
+ * einzige Hinweis auf den Klang (sonst bliebe bei „Aus“ etwa für 二 und 两 nur „zwei“).
+ */
+export function writePromptPinyin(p: PinyinShow, key: string, hasAudio: boolean): boolean {
+  return !hasAudio || showsPinyin(p, key)
+}
+
 /** Wörter, die in einer Runde beim ersten Versuch falsch waren (Session.first, Einträge „w:<Schlüssel>“) */
 export function missedWords(first: Readonly<Record<string, boolean>>): Set<string> {
   const out = new Set<string>()

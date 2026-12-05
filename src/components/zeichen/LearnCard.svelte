@@ -1,5 +1,6 @@
 <script lang="ts">
-  // Neues Wort kennenlernen: Wort, Pinyin, Bedeutung; je Zeichen Strichfolge ansehen und nachzeichnen.
+  // Neues Wort kennenlernen: Wort, Pinyin, Bedeutung; je Zeichen Strichfolge ansehen und nachzeichnen. Die Aussprache
+  // spielt beim Erscheinen und noch einmal, wenn das letzte Zeichen nachgezeichnet ist (replayWord).
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -7,6 +8,7 @@
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin } from '../../lib/pinyin'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
+  import { replayWord } from '../../lib/zeichen/speech'
   import type { Word } from '../../lib/types'
 
   let { word, ondone }: { word: Word; ondone: () => void } = $props()
@@ -24,7 +26,7 @@
         idx++
         traced = false
       }, 700)
-    }
+    } else replayWord(word)
   }
 
   const last = $derived(idx === chars.length - 1)
@@ -54,12 +56,16 @@
     <span class="badge accent">Neues Wort</span>
     <div class="head">
       <div class="word zh" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></div>
+      <!-- Lautsprecher neben dem Pinyin statt als eigenes Stück: bricht sonst bei längerer Bedeutung in eine eigene
+           Zeile um und nimmt der Zeichenfläche am kleinen Handy den Platz -->
       <div class="info">
-        {#if word.n}<div class="pinyin"><Pinyin n={word.n} /></div>{/if}
+        <div class="sound">
+          {#if word.n}<span class="pinyin"><Pinyin n={word.n} /></span>{/if}
+          <WordSpeak {word} auto size="sm" />
+        </div>
         {#if word.a?.length}<div class="muted small">{alsoPinyin(word.a)}</div>{/if}
         <div class="meaning">{word.m}</div>
       </div>
-      <WordSpeak {word} auto />
     </div>
     {#if also}<p class="also-line">{also}</p>{/if}
 
@@ -70,7 +76,7 @@
 
   <div class="q-stage">
     {#key `${idx}-${run}`}
-      <WritingPad char={chars[idx]} mode="learn" reserve={360} oncomplete={charDone} onerror={() => (traced = true)} />
+      <WritingPad char={chars[idx]} mode="learn" fit oncomplete={charDone} onerror={() => (traced = true)} />
     {/key}
   </div>
   <div class="q-after">
@@ -101,7 +107,9 @@
     gap: 10px;
     text-align: center;
   }
+  /* volle Breite (sonst schrumpft die Zeile auf ihr breitestes Stück und bricht immer um), Wort und Angaben mittig */
   .head {
+    align-self: stretch;
     display: flex;
     align-items: center;
     gap: 16px;
@@ -112,8 +120,17 @@
     font-size: 3.2rem;
     line-height: 1.1;
   }
+  /* neben dem Wort, solange dort gut 9em frei sind (kurze Wörter), sonst darunter: spart am Handy eine Zeile */
   .info {
+    flex: 1 1 9em;
+    min-width: 0;
+    max-width: max-content;
     text-align: left;
+  }
+  .sound {
+    display: flex;
+    align-items: center;
+    gap: 8px;
   }
   .pinyin {
     font-size: 1.25rem;
@@ -121,7 +138,6 @@
   }
   .meaning {
     color: var(--muted);
-    max-width: 16em;
   }
   .step,
   .hint {
@@ -137,7 +153,12 @@
       font-size: 5rem;
     }
     .info {
+      flex: none;
+      max-width: none;
       text-align: center;
+    }
+    .sound {
+      justify-content: center;
     }
     .pinyin {
       font-size: 1.5rem;

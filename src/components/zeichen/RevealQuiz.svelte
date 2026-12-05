@@ -134,6 +134,27 @@
   .placeholder {
     color: var(--muted);
   }
+  /* niedriger Bildschirm (kleines Handy mit Browserleisten): Zeichen und Abstände etwas kleiner, damit auch eine lange
+     Antwort ohne Scrollen passt */
+  @media (max-height: 620px) {
+    .quiz {
+      gap: 10px;
+      padding-top: 4px;
+    }
+    .chars.l {
+      font-size: clamp(4rem, 20vw, 5.5rem);
+    }
+    .chars.m {
+      font-size: clamp(2.8rem, 13vw, 4rem);
+    }
+    .answer {
+      min-height: 100px;
+      padding: 12px;
+    }
+    .main {
+      font-size: 1.4rem;
+    }
+  }
   /* Querformat: Zeichen groß auf einer eigenen Fläche rechts */
   @media (min-width: 900px) and (min-height: 560px) and (orientation: landscape) {
     .q-stage {

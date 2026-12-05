@@ -161,7 +161,7 @@
       {#if word.a?.length}<div class="muted small">{alsoPinyin(word.a)}</div>{/if}
       <div class="meaning">{word.m}</div>
       {#if !reviewed}
-        <p class="dict-note small"><span class="badge dict">ungeprüft</span> Aus dem Wörterbuch (HanDeDict), Bedeutung nicht von Hand geprüft</p>
+        <p class="dict-note small"><span class="badge dict">ungeprüft</span> Aus dem Wörterbuch (HanDeDict), Bedeutung nicht von Hand geprüft. Eine Aussprache fehlt mit Absicht: Vertont sind nur geprüfte Wörter.</p>
       {/if}
     </div>
 

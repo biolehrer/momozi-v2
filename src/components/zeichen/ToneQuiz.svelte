@@ -1,6 +1,7 @@
 <script lang="ts">
-  // Abfrage „Töne“: Zeichen sehen, Ton jeder Silbe angeben – per Taste oder Wischgeste
-  // (waagerecht = 1, nach oben = 2, Haken ˇ = 3, nach unten = 4, Tippen = neutral).
+  // Abfrage „Töne“: Zeichen sehen, Ton jeder Silbe angeben, mit den Tasten unten (oder 1–5 auf der Tastatur).
+  // Früher ließ sich der Ton auch als Geste auf die Zeichen wischen; das war zu verwirrend, weil die Fläche wie eine
+  // Zeichenfläche aussah (Rückmeldung des Nutzers vom 5.12.2026). Die Zeichen stehen jetzt nur noch zum Ansehen da.
   import WordSpeak from './WordSpeak.svelte'
   import Pinyin from '../Pinyin.svelte'
   import { app } from '../../lib/state.svelte'
@@ -58,46 +59,6 @@
       onrate(wrongCount === 0 ? 3 : 1)
     }
   }
-
-  // ---------- Wischgeste ----------
-  let area: HTMLDivElement
-  let pts = $state<{ x: number; y: number }[]>([])
-
-  function local(e: PointerEvent) {
-    const r = area.getBoundingClientRect()
-    return { x: e.clientX - r.left, y: e.clientY - r.top }
-  }
-  function down(e: PointerEvent) {
-    if (finished) return
-    area.setPointerCapture(e.pointerId)
-    pts = [local(e)]
-  }
-  function move(e: PointerEvent) {
-    if (pts.length) pts.push(local(e))
-  }
-  function up() {
-    if (!pts.length) return
-    const t = classify(pts)
-    pts = []
-    if (t) answer(t)
-  }
-  function classify(p: { x: number; y: number }[]): number | null {
-    const a = p[0]
-    const b = p[p.length - 1]
-    const xs = p.map((q) => q.x)
-    const ys = p.map((q) => q.y)
-    const spanX = Math.max(...xs) - Math.min(...xs)
-    const spanY = Math.max(...ys) - Math.min(...ys)
-    if (spanX < 14 && spanY < 14) return 5
-    const dip = Math.max(...ys) - Math.max(a.y, b.y)
-    if (dip > 16 && spanX > 16) return 3
-    const dx = b.x - a.x
-    const dy = b.y - a.y
-    const angle = (Math.atan2(-dy, Math.abs(dx)) * 180) / Math.PI
-    if (Math.abs(angle) < 20) return 1
-    return angle > 0 ? 2 : 4
-  }
-  const pathD = $derived(pts.length > 1 ? 'M' + pts.map((q) => `${q.x.toFixed(1)} ${q.y.toFixed(1)}`).join(' L') : '')
 </script>
 
 <svelte:window onkeydown={onKey} />
@@ -108,16 +69,7 @@
   </div>
 
   <div class="q-stage">
-    <div
-      class="area"
-      bind:this={area}
-      onpointerdown={down}
-      onpointermove={move}
-      onpointerup={up}
-      onpointercancel={() => (pts = [])}
-      role="application"
-      aria-label="Fläche für Tonzeichen-Geste"
-    >
+    <div class="area">
       <div class="chars" lang="zh-Hans">
         {#each chars as c, i (i)}
           {@const answered = answers[i] != null}
@@ -137,9 +89,6 @@
           </div>
         {/each}
       </div>
-      {#if pathD}
-        <svg class="trail" aria-hidden="true"><path d={pathD} /></svg>
-      {/if}
     </div>
   </div>
 
@@ -159,7 +108,7 @@
       </div>
     {:else}
       <p class="muted small hint">
-        Ton auf das Zeichen wischen oder unten tippen<span class="fine-only"> – oder Taste 1–5</span>.<br />Töne wie im Pinyin (3. Ton ohne Tonsandhi). Bei 一, 不 und wahlweise neutralen Silben zählen beide Formen.
+        Ton unten antippen<span class="fine-only"> oder Taste 1–5</span>.<br />Töne wie im Pinyin (3. Ton ohne Tonsandhi). Bei 一, 不 und wahlweise neutralen Silben zählen beide Formen.
       </p>
     {/if}
   </div>
@@ -201,20 +150,14 @@
     text-transform: uppercase;
     color: var(--muted);
   }
+  /* nur zum Ansehen: ohne Rahmen und Grund, damit nichts nach Zeichenfläche aussieht */
   .area {
-    position: relative;
     width: 100%;
-    min-height: 220px;
-    border-radius: var(--radius);
-    background: var(--surface);
-    border: 1px solid var(--line);
+    min-height: 180px;
     display: flex;
     align-items: center;
     justify-content: center;
-    touch-action: none;
-    -webkit-user-select: none;
-    user-select: none;
-    padding: 12px;
+    padding: 12px 0;
   }
   .chars {
     display: flex;
@@ -249,22 +192,6 @@
   .char {
     font-size: clamp(3rem, 16vw, 4.5rem);
     line-height: 1.1;
-  }
-  .trail {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    overflow: visible;
-  }
-  .trail path {
-    fill: none;
-    stroke: var(--accent);
-    stroke-width: 6;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    opacity: 0.7;
   }
   .hint {
     margin: 0;
@@ -315,7 +242,18 @@
     font-size: 0.75rem;
     color: var(--muted);
   }
-  /* Querformat: große Wischfläche rechts */
+  /* niedriger Bildschirm (kleines Handy mit Browserleisten): weniger Luft um die Zeichen, damit die Auflösung passt */
+  @media (max-height: 620px) {
+    .quiz {
+      gap: 10px;
+      padding-top: 0;
+    }
+    .area {
+      min-height: 150px;
+      padding: 4px 0;
+    }
+  }
+  /* Querformat: Zeichen groß rechts */
   @media (min-width: 900px) and (min-height: 560px) and (orientation: landscape) {
     .q-stage {
       width: 100%;

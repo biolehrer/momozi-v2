@@ -46,7 +46,9 @@ describe('Tonpaare: gesprochene Töne', () => {
     expect(pairEligible('一起|yi4 qi3', { s: '一起', a: ['yi1 qi3'] })).toBe(true)
     expect(pairEligible('不错|bu2 cuo4', { s: '不错', a: ['bu4 cuo4'] })).toBe(true)
     expect(pairEligible('这个|zhe4 ge5', { s: '这个' })).toBe(false)
-    expect(pairEligible('姐姐|jie3 jie5', { s: '姐姐' })).toBe(false)
+    // leichte Silbe aus einem 3. Ton, erste Silbe bleibt tief: „3 + leicht“
+    expect(pairEligible('姐姐|jie3 jie5', { s: '姐姐' })).toBe(true)
+    expect(pairTones('姐姐|jie3 jie5')).toEqual([3, 5])
     expect(pairEligible('饺子|jiao3 zi5', { s: '饺子' })).toBe(true)
     expect(pairEligible('好|hao3', { s: '好' })).toBe(false)
   })

@@ -910,8 +910,9 @@ kbd.key,
   overflow-y: auto;
   overscroll-behavior: contain;
   width: 100%;
-  /* seitlicher Abstand mindestens 24 px: Rand bleibt frei für die Zurück-Geste */
-  padding: 4px max(24px, calc((100% - var(--col)) / 2 + 24px)) calc(110px + var(--safe-bottom));
+  /* seitlicher Abstand mindestens 24 px: Rand bleibt frei für die Zurück-Geste. Unten Platz für die Tasten (80 px mit
+     ihrem Rand) und gut 20 px Luft darüber, damit am kleinen Handy die Zeichenfläche groß bleibt */
+  padding: 4px max(24px, calc((100% - var(--col)) / 2 + 24px)) calc(92px + var(--safe-bottom));
 }
 /* Abschluss (components/lesson/Done.svelte): unten nur Platz für die Knöpfe, damit er ohne Scrollen passt */
 .practice > .body:has(> .done-screen) {

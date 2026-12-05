@@ -29,7 +29,9 @@
 <script lang="ts">
   // Wortsuche (Lupe oben, #/zeichen/woerter) und „Wörter hinzufügen“ eines Decks (#/zeichen/auswahl?deck=…), aus der
   // Suche von Momozì. Durchsucht die geprüften Wörter (HSK 1–6 und Zusatzwörter) nach Zeichen, Pinyin oder Deutsch, auf Wunsch
-  // auch das Wörterbuch (HanDeDict): dessen Treffer stehen getrennt darunter und sind als „ungeprüft“ gekennzeichnet.
+  // auch das Wörterbuch (HanDeDict): dessen Treffer stehen getrennt darunter und sind als „ungeprüft“ gekennzeichnet;
+  // dabei steht auch in Worten, dass sie mit Absicht keine Aussprache haben (sonst hält man das für einen Fehler).
+  // Das x im Suchfeld leert es (SearchField.svelte).
   // Schaltet man das Wörterbuch zum ersten Mal ein, erklärt Momo, was das heißt (ungeprüft, keine Aussprache).
   // Antippen öffnet das Wort. Mit „Auswählen“ mehrere ankreuzen und in ein eigenes Deck legen, oder eine Vokabelliste
   // einfügen: Die App sucht die Wörter heraus und kreuzt sie an. Suche und Zerlegung: lib/zeichen/search.ts.
@@ -40,6 +42,7 @@
   import Icon from '../../components/Icon.svelte'
   import KeyboardSheet from '../../components/KeyboardSheet.svelte'
   import Pinyin from '../../components/Pinyin.svelte'
+  import SearchField from '../../components/SearchField.svelte'
   import WordSpeak from '../../components/zeichen/WordSpeak.svelte'
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
   import { course } from '../../lib/course.svelte'
@@ -164,6 +167,13 @@
       limit = PAGE
     }, 160)
     if (query.trim() && withDict) void ensureDict()
+  }
+
+  /** x im Suchfeld: gleich leer, ohne auf die verzögerte Suche zu warten */
+  function clearQuery() {
+    clearTimeout(timer)
+    q = ''
+    limit = PAGE
   }
 
   function setFilter(f: string) {
@@ -301,17 +311,16 @@
 
 <div class="page" class:no-dock={!(select && selected.size)}>
   <div class="stack">
-    <input
-      bind:this={searchInput}
-      class="input"
-      type="search"
+    <SearchField
+      bind:input={searchInput}
+      bind:value={query}
       enterkeyhint="search"
       placeholder="Zeichen, Pinyin oder Deutsch"
       autocomplete="off"
       autocapitalize="none"
       spellcheck="false"
-      bind:value={query}
       oninput={onInput}
+      onclear={clearQuery}
       aria-label="Wörter suchen"
     />
 
@@ -339,7 +348,7 @@
       <label class="dict-switch">
         <span class="grow">
           <span class="block">Auch im Wörterbuch suchen</span>
-          <span class="muted small block">rund 160.000 weitere Wörter, nicht von Hand geprüft</span>
+          <span class="muted small block">rund 160.000 weitere Wörter, nicht von Hand geprüft und ohne Aussprache</span>
         </span>
         <input type="checkbox" class="switch" checked={withDict} onchange={(e) => setWithDict(e.currentTarget.checked)} />
       </label>
@@ -418,8 +427,9 @@
         <span class="badge dict">Wörterbuch</span>
         <span>
           {found.main.length
-            ? 'Weitere Treffer, Bedeutungen nicht von Hand geprüft'
-            : 'Kein geprüftes Wort gefunden. Bedeutungen hier nicht von Hand geprüft'}
+            ? 'Weitere Treffer, Bedeutungen nicht von Hand geprüft.'
+            : 'Kein geprüftes Wort gefunden. Bedeutungen hier nicht von Hand geprüft.'}
+          Eine Aussprache fehlt mit Absicht: Vertont sind nur geprüfte Wörter.
         </span>
       </p>
       <div class="list results cols dict-list">
