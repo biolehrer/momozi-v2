@@ -106,8 +106,10 @@ export interface RatingUndo {
  * Bewertung speichern: 1 Nochmal, 2 Schwer, 3 Gut, 4 Leicht (scheduler.ts). Zählt für die Tagesserie. `practice`: nur
  * ins Protokoll, die Karte bleibt, wie sie ist (Wiederholung nach „Nochmal“, zweites Schreiben im Zeichen-Knoten;
  * schedules in order.ts). Gibt es die Karte noch nicht oder wurde sie nie bewertet, zählt die Antwort trotzdem.
+ * `flawless`: Schreiben ohne Fehler, Tipp und Lösung (WriteQuiz). Mit Gut oder Leicht kommen dann Töne und Pinyin des
+ * Wortes später (`clean`, plan.ts).
  */
-export async function rateCard(word: Word, type: QuizType, grade: Grade4, practice = false): Promise<RatingUndo> {
+export async function rateCard(word: Word, type: QuizType, grade: Grade4, practice = false, flawless = true): Promise<RatingUndo> {
   const k = wordKey(word)
   const id = cardId(k, type)
   const d = await db()
@@ -119,7 +121,9 @@ export async function rateCard(word: Word, type: QuizType, grade: Grade4, practi
   const writes: Promise<unknown>[] = [tx.objectStore('cardLog').add(log)]
   if (!keep) {
     const fsrsCard = nextCard(existing?.fsrs, now, grade)
-    writes.push(tx.objectStore('cards').put({ id, wordKey: k, type, fsrs: fsrsCard, createdAt: existing?.createdAt ?? now.getTime() }))
+    const record: CardRecord = { id, wordKey: k, type, fsrs: fsrsCard, createdAt: existing?.createdAt ?? now.getTime(), grade }
+    if (type === 'write') record.clean = grade >= 3 && flawless
+    writes.push(tx.objectStore('cards').put(record))
   }
   const [logKey] = await Promise.all([...writes, tx.done])
   await learnedNow()

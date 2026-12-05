@@ -58,6 +58,16 @@ export function recall(days: number, stability: number): number {
   return Math.pow(1 + (FACTOR * Math.max(0, days)) / stability, DECAY)
 }
 
+/**
+ * Abstand in Tagen, nach dem man eine Karte mit Stabilität `stability` nur noch mit der Wahrscheinlichkeit `retention`
+ * weiß: dieselbe Formel, mit der FSRS plant (ts-fsrs next_interval), mindestens ein Tag, höchstens MAX_INTERVAL_DAYS,
+ * ohne Streuung
+ */
+export function intervalAt(stability: number, retention: number): number {
+  const days = Math.round((stability / FACTOR) * (Math.pow(retention, 1 / DECAY) - 1))
+  return Math.min(MAX_INTERVAL_DAYS, Math.max(1, days))
+}
+
 /** Kalendertage zwischen zwei Zeitpunkten, wie ts-fsrs sie für eine Bewertung zählt (nach UTC-Datum) */
 export function calendarDays(from: number, to: number): number {
   const a = new Date(from)

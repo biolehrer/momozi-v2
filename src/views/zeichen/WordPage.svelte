@@ -18,7 +18,7 @@
   import { wordKey, type Word } from '../../lib/types'
   import { isFlagged, isHidden, marks, setMark } from '../../lib/zeichen/marks.svelte'
   import { SENSE_SEP } from '../../lib/zeichen/meaning'
-  import { typesFor } from '../../lib/zeichen/plan'
+  import { dueOf, typesFor } from '../../lib/zeichen/plan'
   import { wordProgress } from '../../lib/zeichen/srs'
   import { createDeck, isReviewedWord, saveDeck, zeichen } from '../../lib/zeichen/state.svelte'
   import { QUIZ_LABEL, QUIZ_TYPES, type CardRecord, type QuizType } from '../../lib/zeichen/types'
@@ -73,11 +73,12 @@
   const cardWidth = window.innerWidth >= 700 ? 680 : Math.min(window.innerWidth, 560)
   const padSize = Math.max(72, Math.min(window.innerWidth >= 700 ? 220 : 170, Math.floor((cardWidth - 72) / Math.max(1, chars.length)) - 8))
 
-  /** Lernstand einer Abfrageart in Worten */
+  /** Lernstand einer Abfrageart in Worten (Töne und Pinyin kommen nach fehlerfreiem Schreiben später, dueOf) */
   function status(t: QuizType): string {
     const c = progress.get(t)
     if (!c || c.fsrs.reps === 0) return 'neu'
-    const days = Math.round((new Date(c.fsrs.due).getTime() - Date.now()) / 86400000)
+    const write = zeichen.settings.types.write ? progress.get('write') : undefined
+    const days = Math.round((dueOf(c, write) - Date.now()) / 86400000)
     if (days <= 0) return 'fällig'
     if (days === 1) return 'morgen'
     if (days < 31) return `in ${days} Tagen`

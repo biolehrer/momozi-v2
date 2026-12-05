@@ -1,7 +1,7 @@
-import { createEmptyCard, State, type Card } from 'ts-fsrs'
+import { createEmptyCard, fsrs, Rating, State, type Card } from 'ts-fsrs'
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
-import { calendarDays, GRADES, MAX_INTERVAL_DAYS, nextCard, recall, recallAt, scheduler, type Grade4 } from './scheduler'
+import { calendarDays, GRADES, intervalAt, MAX_INTERVAL_DAYS, nextCard, recall, recallAt, RETENTION, scheduler, type Grade4 } from './scheduler'
 
 const NOW = new Date('2026-12-05T10:00:00+01:00').getTime()
 const MIN = 60 * 1000
@@ -133,6 +133,30 @@ describe('Erinnerung (Vergessenskurve)', () => {
     expect(recall(10, 10)).toBeCloseTo(0.9, 6)
     expect(recall(0, 3)).toBe(1)
     expect(recallAt(createEmptyCard(new Date(NOW)), NOW)).toBe(0)
+  })
+
+  it('Abstand für eine Zielerinnerung: bei 90 % so viele Tage wie die Stabilität, bei 80 % gut dreimal so viele', () => {
+    for (const s of [2.3, 8.3, 11, 46]) {
+      expect(intervalAt(s, RETENTION)).toBe(Math.round(s))
+      expect(recall(intervalAt(s, 0.8), s)).toBeCloseTo(0.8, 1)
+      expect(intervalAt(s, 0.8) / s).toBeGreaterThan(3)
+      expect(intervalAt(s, 0.8) / s).toBeLessThan(3.6)
+    }
+    expect(intervalAt(0.1, 0.8)).toBe(1)
+    expect(intervalAt(200, 0.8)).toBe(MAX_INTERVAL_DAYS)
+  })
+
+  it('Abstand für eine Zielerinnerung wie ts-fsrs ihn plant', () => {
+    for (const retention of [0.9, 0.8]) {
+      const f = fsrs({ request_retention: retention, enable_fuzz: false, learning_steps: [], relearning_steps: [], maximum_interval: MAX_INTERVAL_DAYS })
+      let card = f.next(createEmptyCard(new Date(NOW)), new Date(NOW), Rating.Good).card
+      expect(card.scheduled_days).toBe(intervalAt(card.stability, retention))
+      for (let i = 0; i < 3; i++) {
+        const at = new Date(card.due)
+        card = f.next(card, at, Rating.Good).card
+        expect(card.scheduled_days).toBe(intervalAt(card.stability, retention))
+      }
+    }
   })
 
   it('zählt Kalendertage wie ts-fsrs', () => {

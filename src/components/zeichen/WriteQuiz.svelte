@@ -42,7 +42,8 @@
     showPinyin?: boolean
     /** nur „Nochmal“ und „Gewusst“ (Zeichen-Knoten im Lernpfad) */
     simple?: boolean
-    onrate?: (grade: Grade4) => void
+    /** `flawless`: erster Durchgang ohne Fehler, Tipp und Lösung (ohne Strichdaten nicht messbar: true) */
+    onrate?: (grade: Grade4, flawless: boolean) => void
     onnext?: () => void
     /** ein Durchgang ist fertig geschrieben (auch nach „Neu zeichnen“) */
     onfinish?: () => void
@@ -262,7 +263,7 @@
     {:else if free}
       <button class="btn primary" onclick={() => onnext?.()}>Weiter <kbd class="key">↵</kbd></button>
     {:else}
-      <GradeButtons {simple} {measured} {pass} onrate={(g) => onrate?.(g)} />
+      <GradeButtons {simple} {measured} {pass} onrate={(g) => onrate?.(g, measured === 3)} />
     {/if}
   </div>
 </div>

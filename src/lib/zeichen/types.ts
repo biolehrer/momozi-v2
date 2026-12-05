@@ -2,6 +2,7 @@
 // eigene Karte mit eigener Planung (FSRS, lib/zeichen/srs.ts). Der Lernstand hängt am Wort (wordKey), nicht am Deck.
 import type { Card } from 'ts-fsrs'
 import type { Word } from '../types.ts'
+import type { Grade4 } from './scheduler.ts'
 
 export type QuizType = 'write' | 'pinyin' | 'tone' | 'meaning'
 export const QUIZ_TYPES: QuizType[] = ['write', 'pinyin', 'tone', 'meaning']
@@ -46,6 +47,13 @@ export interface CardRecord {
   type: QuizType
   fsrs: Card
   createdAt: number
+  /** letzte Bewertung, die die Karte geplant hat (fehlt bei Karten, die seit dem 5.12.2026 nicht bewertet wurden) */
+  grade?: Grade4
+  /**
+   * nur Schreiben: zuletzt fehlerfrei geschrieben und mit Gut oder Leicht bewertet. Dann kommen Töne und Pinyin des
+   * Wortes später (plan.ts, CREDIT_RETENTION).
+   */
+  clean?: boolean
 }
 
 export interface CardLogRecord {

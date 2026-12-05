@@ -222,8 +222,8 @@
     return queueMomo(['zeichen'], { onshow: () => (momoShown = true) })
   })
 
-  // Erste Abfrage einer Runde unter „Zeichen üben“: Momo erklärt die vier Tasten und „ein Wort am Tag“ (bewerten), sobald
-  // die Karte steht; im Zeichen-Knoten nicht, dort gibt es nur zwei Tasten
+  // Erste Abfrage einer Runde unter „Zeichen üben“: Momo erklärt die vier Tasten und wie oft ein Wort am Tag kommt
+  // (bewerten), sobald die Karte steht; im Zeichen-Knoten nicht, dort gibt es nur zwei Tasten
   let gradesShown = false
   $effect(() => {
     if (pathMode || !item || item.kind !== 'quiz' || gradesShown || !momoWants('bewerten')) return
@@ -244,13 +244,13 @@
     } else await persist()
   }
 
-  async function rate(grade: Grade4) {
+  async function rate(grade: Grade4, flawless = true) {
     if (busy || !session || !item || item.kind !== 'quiz') return
     busy = true
     try {
       const before = $state.snapshot(session) as Session
       // nur die erste Antwort plant die Karte, Wiederholung und zweites Schreiben sind Übung (schedules in order.ts)
-      const undo = await rateCard(item.word, item.type, grade, !schedules(item))
+      const undo = await rateCard(item.word, item.type, grade, !schedules(item), flawless)
       const key = wordKey(item.word)
       const missedKey = grade === 1 && !missed.has(key) ? key : undefined
       if (missedKey) missed.add(missedKey)

@@ -7,7 +7,7 @@ import { tonesOf } from '../pinyin.ts'
 import { seedFrom } from '../rng.ts'
 import { wordKey, type Word } from '../types.ts'
 import { orderPathRound, orderSession, type DueCard, type PathFresh } from './order.ts'
-import { recallAt } from './scheduler.ts'
+import { intervalAt, recallAt, RETENTION } from './scheduler.ts'
 import { QUIZ_PRIORITY, QUIZ_TYPES, type CardRecord, type QuizType, type SessionItem } from './types.ts'
 
 export function cardId(key: string, type: QuizType): string {
@@ -34,12 +34,15 @@ export function endOfDay(now: number): number {
 
 /**
  * Fällig? Wiederholungen (Tagesabstände) zählen ab ihrem Fälligkeitstag, Karten in der Lernphase (Minutenabstände)
- * erst ab ihrer genauen Zeit – sonst zählte eine Karte „in 10 Minuten“ den ganzen Tag als fällig.
+ * erst ab ihrer genauen Zeit – sonst zählte eine Karte „in 10 Minuten“ den ganzen Tag als fällig. Eine heute schon
+ * bewertete Wiederholung ist heute nicht mehr fällig, auch wenn die Zeitumstellung ihren Termin auf heute legt (im
+ * Herbst kurz nach Mitternacht bewertet: 24 Stunden später ist noch derselbe Tag). `write`: die Schreib-Karte des
+ * Wortes, wenn Schreiben eingeschaltet ist (für Töne und Pinyin, dueOf).
  */
-export function isDue(c: CardRecord | undefined, now: number, end = endOfDay(now)): boolean {
+export function isDue(c: CardRecord | undefined, now: number, end = endOfDay(now), write?: CardRecord): boolean {
   if (!c) return true
-  const due = new Date(c.fsrs.due).getTime()
-  return c.fsrs.state === State.Review ? due <= end : due <= now
+  const due = dueOf(c, write)
+  return c.fsrs.state === State.Review ? due <= end && !ratedSince(c, startOfDay(now)) : due <= now
 }
 
 /** Ton-Abfrage nur, wenn jede Silbe zu einem Zeichen gehört und mindestens ein Ton bekannt ist */
@@ -114,24 +117,54 @@ function isSecure(cards: readonly (CardRecord | undefined)[]): boolean {
 }
 
 /**
- * Ein Wort, eine Abfrage am Tag: Sind mehrere Abfragearten eines Wortes fällig, kommt nur die wackeligste; die übrigen
- * warten bis morgen, solange man sie dann laut FSRS noch mit mindestens dieser Wahrscheinlichkeit weiß (Ziel beim
- * Wiederkommen: 90 %). Was nicht warten kann (frisch gelernte, wackelige Karten), kommt trotzdem, dann aber ohne eine
- * weitere, die warten könnte. Wer täglich übt, sieht so keine Karte später als bei dieser Erinnerung.
+ * Schreiben plus eine weitere (Entscheidung des Nutzers vom 5.12.2026): Von einem Wort kommt am Tag Schreiben, wenn es
+ * fällig ist, und höchstens eine weitere Abfrageart, die wackeligste (pickForWord). Die übrigen fälligen warten bis
+ * morgen, solange man sie dann laut FSRS noch mit ihrer Zielerinnerung (targetOf, meist 90 %) minus diesem Spielraum
+ * weiß, meist also mit 85 %. Was nicht warten kann (frisch vergessene, wackelige Karten), kommt trotzdem dazu. Wer
+ * täglich übt, sieht so keine Karte später als bei dieser Erinnerung.
  * Grund: Die zweite Abfrage desselben Wortes am selben Tag ist leichter, weil die erste die Antwort schon gezeigt hat
  * (Schreiben zeigt das Zeichen, Pinyin und Bedeutung zeigen beide Lösungen). Das verfälscht die Bewertung, und ein
- * leichtes Wort kam so viermal hintereinander dran.
+ * leichtes Wort kam so viermal hintereinander dran. Schreiben ist der Kern von „Zeichen üben“ und wartet nie.
  */
-export const WAIT_FLOOR = 0.85
+export const WAIT_MARGIN = 0.05
 
 /**
- * Neue Abfragearten eines Wortes (nach dem Kennenlernen noch nie abgefragt) kommen an Tagen, an denen das Wort sonst
- * Pause hätte, je Tag eine. Ab so vielen Kalendertagen nach dem Kennenlernen kommt die nächste auch an einem Tag, an dem
- * das Wort schon dran ist, damit sie bei einem Wort, das ständig fällig ist, nicht ewig wartet.
+ * Fehlerfreies Zeichnen zählt für Töne und Pinyin desselben Wortes mit (Wunsch des Nutzers vom 5.12.2026: Zeichnen hat
+ * Vorrang). Wurde das Wort zuletzt fehlerfrei und mit Gut oder Leicht geschrieben, kommen seine Töne und sein Pinyin erst,
+ * wenn man sie laut FSRS nur noch mit dieser Wahrscheinlichkeit weiß statt mit 90 % (RETENTION). Das streckt ihre
+ * Abstände gut aufs Dreifache: aus 11 Tagen werden 36, aus 46 Tagen 153.
+ * Beim Schreiben sieht man das Pinyin und hört das Wort, eine Abfrage der Töne ist es aber nicht. Darum bleiben
+ * Stabilität und Schwierigkeit dieser Karten, wie FSRS sie aus ihren eigenen Antworten rechnet; nur ihr Termin rückt
+ * nach hinten, wie bei einer niedrigeren Zielerinnerung. Nach „Nochmal“ oder „Schwer“ bei Tönen oder Pinyin gilt das
+ * nicht: Dann kommen sie wie geplant, bis man sie wieder mit Gut oder Leicht wusste. Die Bedeutung bleibt eigenständig.
+ */
+export const CREDIT_RETENTION = 0.8
+
+/**
+ * Neue Abfragearten eines Wortes (nach dem Kennenlernen noch nie abgefragt) kommen ab dem Tag nach dem Kennenlernen auf
+ * dem freien Platz neben dem Schreiben, je Tag eine. Ab so vielen Kalendertagen nach dem Kennenlernen kommt die nächste
+ * auch, wenn der Platz besetzt ist, damit sie bei einem Wort, das ständig fällig ist, nicht ewig wartet.
  */
 export const NEW_TYPE_MAX_WAIT = 7
 
 const DAY = 24 * 60 * 60 * 1000
+
+/** Töne oder Pinyin, zuletzt mit Gut oder Leicht bewertet, und das Wort zuletzt fehlerfrei geschrieben (CREDIT_RETENTION) */
+function credited(c: CardRecord, write: CardRecord | undefined): boolean {
+  return (c.type === 'tone' || c.type === 'pinyin') && c.fsrs.state === State.Review && (c.grade ?? 0) >= 3 && !!write?.clean
+}
+
+/** Zielerinnerung einer Karte: 90 % (RETENTION), Töne und Pinyin nach fehlerfreiem Schreiben CREDIT_RETENTION */
+export function targetOf(c: CardRecord, write?: CardRecord): number {
+  return credited(c, write) ? CREDIT_RETENTION : RETENTION
+}
+
+/** Termin einer Karte in ms: wie FSRS ihn geplant hat, Töne und Pinyin nach fehlerfreiem Schreiben später (CREDIT_RETENTION) */
+export function dueOf(c: CardRecord, write?: CardRecord): number {
+  const due = new Date(c.fsrs.due).getTime()
+  if (!credited(c, write) || !c.fsrs.last_review) return due
+  return Math.max(due, new Date(c.fsrs.last_review).getTime() + intervalAt(c.fsrs.stability, CREDIT_RETENTION) * DAY)
+}
 
 /** Beginn des Tages (Gerätezeit) in ms */
 export function startOfDay(now: number): number {
@@ -162,14 +195,16 @@ export function byPriority<T extends { type: QuizType }>(list: readonly T[]): T[
 }
 
 /**
- * Was von einem schon eingeführten Wort heute drankommt (ein Wort, eine Abfrage am Tag, siehe WAIT_FLOOR und
- * NEW_TYPE_MAX_WAIT; Vorrang nach QUIZ_PRIORITY):
- * 1. Schreiben, wenn es fällig ist: Es ist der Kern und wartet nie;
+ * Was von einem schon eingeführten Wort heute drankommt: Schreiben plus eine weitere (siehe WAIT_MARGIN,
+ * CREDIT_RETENTION und NEW_TYPE_MAX_WAIT; Vorrang nach QUIZ_PRIORITY):
+ * 1. Schreiben, wenn es fällig ist oder noch nie abgefragt wurde: Es ist der Kern und wartet nie;
  * 2. andere fällige Abfragen, die keinen Tag warten können, alle;
- * 3. kam bis dahin nichts und war das Wort heute noch nicht dran: die fällige mit der geringsten Erinnerung (die
- *    wackeligste; bei Gleichstand nach Vorrang, Pinyin zuletzt);
- * 4. ist gar nichts fällig und war das Wort heute noch nicht dran: die nächste neue Abfrageart nach Vorrang (Schreiben,
- *    Bedeutung, Töne, Pinyin); ab NEW_TYPE_MAX_WAIT Tagen nach dem Kennenlernen kommt sie auch neben anderen.
+ * 3. kam keine davon und war heute noch keine andere Abfrageart als Schreiben dran: die fällige, die am weitesten unter
+ *    ihrer Zielerinnerung liegt (die wackeligste; bei Gleichstand nach Vorrang, Pinyin zuletzt);
+ * 4. ist dann noch Platz: die nächste neue Abfrageart nach Vorrang (Bedeutung, Töne, Pinyin), aber nicht am Tag des
+ *    Kennenlernens; ab NEW_TYPE_MAX_WAIT Tagen danach kommt sie auch, wenn kein Platz ist.
+ * Wurde beim Kennenlernen noch gar nichts abgefragt (Runde vorher beendet), kommt nur die Abfrage, die dazugehört: die
+ * erste nach Vorrang.
  */
 export function pickForWord(
   types: readonly QuizType[],
@@ -177,26 +212,35 @@ export function pickForWord(
   now: number,
   end = endOfDay(now),
 ): { type: QuizType; card: CardRecord | undefined }[] {
-  const free = !existing.some((c) => ratedSince(c, startOfDay(now)))
-  const tomorrow = now + DAY
   const cards = byPriority(types.map((type, i) => ({ type, card: existing[i] })))
-  const reviews = cards
-    .filter((x): x is { type: QuizType; card: CardRecord } => !unanswered(x.card) && isDue(x.card, now, end))
-    .map((x) => ({
-      ...x,
-      recall: recallAt(x.card.fsrs, now),
-      canWait: x.card.fsrs.state === State.Review && recallAt(x.card.fsrs, tomorrow) >= WAIT_FLOOR,
-    }))
-  const picks: { type: QuizType; card: CardRecord | undefined }[] = reviews.filter((r) => r.type === 'write' || !r.canWait)
-  if (free && !picks.length && reviews.length) {
+  if (cards.every((x) => unanswered(x.card))) return cards.slice(0, 1)
+  const write = cards.find((x) => x.type === 'write')
+  const picks: { type: QuizType; card: CardRecord | undefined }[] = []
+  if (write && (unanswered(write.card) || isDue(write.card, now, end))) picks.push(write)
+  const tomorrow = now + DAY
+  const due = cards
+    .filter((x): x is { type: QuizType; card: CardRecord } => x.type !== 'write' && !unanswered(x.card) && isDue(x.card, now, end, write?.card))
+    .map((x) => {
+      const target = targetOf(x.card, write?.card)
+      return {
+        ...x,
+        need: target - recallAt(x.card.fsrs, now),
+        canWait: x.card.fsrs.state === State.Review && recallAt(x.card.fsrs, tomorrow) >= target - WAIT_MARGIN,
+      }
+    })
+  const urgent = due.filter((x) => !x.canWait)
+  picks.push(...urgent)
+  let room = !urgent.length && !cards.some((x) => x.type !== 'write' && ratedSince(x.card, startOfDay(now)))
+  if (room && due.length) {
     // die wackeligste; bei Gleichstand die erste nach Vorrang
-    picks.push(reviews.reduce((a, b) => (b.recall < a.recall ? b : a)))
+    picks.push(due.reduce((a, b) => (b.need > a.need ? b : a)))
+    room = false
   }
-  const next = cards.find((x) => unanswered(x.card))
+  const next = cards.find((x) => x.type !== 'write' && unanswered(x.card))
   if (next) {
     const since = Math.min(...existing.filter((c) => !!c).map((c) => c.createdAt))
     const waited = Number.isFinite(since) ? dayDiff(since, now) : 0
-    if ((free && !reviews.length) || waited >= NEW_TYPE_MAX_WAIT) picks.push(next)
+    if ((room && waited >= 1) || waited >= NEW_TYPE_MAX_WAIT) picks.push(next)
   }
   return picks.map(({ type, card }) => ({ type, card }))
 }
@@ -247,8 +291,8 @@ export function overviewOf(words: readonly Word[], cards: ReadonlyMap<string, Ca
 /**
  * Karten einer Übungsrunde: fällige zuerst nach Fälligkeit, neue Wörter gemischt dazwischen (orderSession). Ein neues
  * Wort kommt mit seiner Kennenlern-Karte und danach einer Abfrage, der ersten eingeschalteten nach Vorrang (Schreiben,
- * sonst Bedeutung, Töne, Pinyin); die übrigen Abfragearten kommen an den folgenden Tagen (pickForWord). Das Deck
- * „Markiert“ (everything) übt alles auf einmal.
+ * sonst Bedeutung, Töne, Pinyin); die übrigen Abfragearten kommen ab dem nächsten Tag, je Tag eine (pickForWord). Das
+ * Deck „Markiert“ (everything) übt alles auf einmal.
  */
 export function planSession(
   words: readonly Word[],
