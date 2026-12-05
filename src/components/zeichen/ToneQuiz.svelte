@@ -2,7 +2,9 @@
   // Abfrage „Töne“: Zeichen sehen, Ton jeder Silbe angeben, mit den Tasten unten (oder 1–5 auf der Tastatur).
   // Früher ließ sich der Ton auch als Geste auf die Zeichen wischen; das war zu verwirrend, weil die Fläche wie eine
   // Zeichenfläche aussah (Rückmeldung des Nutzers vom 5.12.2026). Die Zeichen stehen jetzt nur noch zum Ansehen da.
-  // Danach bewertet man wie überall selbst (GradeButtons, ohne Vorauswahl); das Ergebnis der Töne steht darüber.
+  // Bewertet wird hier nicht von Hand: Alle Töne richtig zählt als Gut, sonst als Nochmal, und „Weiter“ sagt, wann die
+  // Karte wiederkommt (GradeButtons, one). Erst eine Ton-Taste und dann noch eine Taste für „wie leicht“ war zu viel
+  // (Rückmeldung des Nutzers vom 5.12.2026).
   import GradeButtons from './GradeButtons.svelte'
   import WordSpeak from './WordSpeak.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -10,10 +12,20 @@
   import { consume, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin, markedSyllables, splitNumeric, tonesOf } from '../../lib/pinyin'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
+  import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
   import type { Word } from '../../lib/types'
 
-  let { word, onrate }: { word: Word; onrate: (grade: Grade4) => void } = $props()
+  let {
+    word,
+    comebacks,
+    onrate,
+  }: {
+    word: Word
+    /** wann die Karte nach jeder Bewertung wiederkommt (Practice.svelte) */
+    comebacks?: Partial<Record<Grade4, Comeback>>
+    onrate: (grade: Grade4) => void
+  } = $props()
 
   const chars = $derived([...word.s])
   const also = $derived(alsoMeanings(word))
@@ -58,7 +70,7 @@
       consume(e)
       answer(k === '0' ? 5 : Number(k))
     }
-    // danach bewertet GradeButtons (1–4)
+    // danach „Weiter“ mit der Eingabetaste (GradeButtons)
   }
 </script>
 
@@ -118,7 +130,7 @@
 <div class="dock bottom">
   <div class="dock-inner">
     {#if finished}
-      <GradeButtons {onrate} />
+      <GradeButtons kind="one" only={wrongCount === 0 ? 3 : 1} {comebacks} {onrate} />
     {:else}
       <div class="tones">
         {#each BUTTONS as b (b.tone)}

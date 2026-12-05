@@ -17,8 +17,9 @@
 //                 unter „Zeichen üben“ selbst weiterübt
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut
 //   bewerten      erste Abfrage einer Runde unter „Zeichen üben“ (zwei Seiten, nicht im Zeichen-Knoten): was die vier
-//                 Tasten Nochmal, Schwer, Gut, Leicht bewirken, dass von einem Wort am Tag meist nur Schreiben und eine
-//                 weitere Abfrage kommen und dass fehlerfreies Schreiben Töne und Pinyin seltener macht
+//                 Tasten Nochmal, Schwer, Gut, Leicht bewirken, was die Zeile darunter sagt, was die App selbst
+//                 bewertet (Töne, falsches Schreiben), dass von einem Wort am Tag meist nur Schreiben und eine weitere
+//                 Abfrage kommen und dass fehlerfreies Schreiben Töne und Pinyin seltener macht
 //   woerterbuch   Suche unter „Zeichen üben“: Schalter „Auch im Wörterbuch suchen“ zum ersten Mal eingeschaltet;
 //                 Treffer aus HanDeDict sind ungeprüft und haben keine Aussprache
 // Bei den Hinweisen unter „Zeichen üben“ (zeichen, zeichenueben, bewerten, woerterbuch) bleibt nichts scharf, der ganze

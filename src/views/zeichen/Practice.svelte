@@ -3,15 +3,16 @@
   // Karten abfragen (Schreiben, Pinyin, Töne, Bedeutung), bewertet mit Nochmal, Schwer, Gut oder Leicht (FSRS ohne
   // Lernschritte in Minuten, lib/zeichen/scheduler.ts; was heute dran ist: lib/zeichen/plan.ts). ?deck=… übt ein
   // einzelnes Deck, ?fortsetzen=1 setzt die offene Runde von heute fort. „Nochmal“ hängt die Karte mit Abstand wieder
-  // an, „Rückgängig“ nimmt den letzten Schritt ganz zurück. Zählt für die Tagesserie, gibt aber keine XP: die gehören
-  // zum Lernpfad.
+  // an, „Rückgängig“ nimmt den letzten Schritt ganz zurück. Unter den Bewertungstasten steht, wann die Karte danach
+  // wiederkommt (lib/zeichen/comeback.ts). Zählt für die Tagesserie, gibt aber keine XP: die gehören zum Lernpfad.
   // Dieselbe Seite spielt auch einen Zeichen-Knoten im Lernpfad (#/zeichen/pfad?id=…, lib/content.ts zeichenNodes): ein
   // paar Wörter aus den Lektionen davor, nur Schreiben (planPathRound in lib/zeichen/plan.ts), in der Farbe der Einheit.
   // Dort bleibt es bei „Nochmal“ und „Gewusst“ (der Lernpfad soll einfach bleiben); „Gewusst“ zählt als Gut oder Schwer,
-  // je nachdem, wie fehlerfrei geschrieben wurde. War das erste Schreiben eines neuen Wortes fehlerfrei, fällt sein
-  // zweites weg (dropSecond). Die Bewertungen landen wie sonst im Lernstand von „Zeichen üben“; am Ende zählt der Knoten
-  // im Pfad als geschafft (XP, Abschluss wie nach einem Training). Diese Runde wird nicht gespeichert: Wer abbricht,
-  // macht den Knoten noch einmal, und eine offene Runde unter „Zeichen üben“ bleibt stehen.
+  // je nachdem, wie fehlerfrei geschrieben wurde, und falsch geschrieben gibt es nur „Weiter“ (zählt als Nochmal). War
+  // das erste Schreiben eines neuen Wortes fehlerfrei, fällt sein zweites weg (dropSecond). Die Bewertungen landen wie
+  // sonst im Lernstand von „Zeichen üben“; am Ende zählt der Knoten im Pfad als geschafft (XP, Abschluss wie nach einem
+  // Training). Diese Runde wird nicht gespeichert: Wer abbricht, macht den Knoten noch einmal, und eine offene Runde
+  // unter „Zeichen üben“ bleibt stehen.
   // Oben rechts dasselbe Zahnrad wie in Lektionen (components/QuickMenu.svelte): Pinyin-Stufe, „Töne farbig“, Stimme und
   // „Gerade nicht hören“. Die Pinyin-Stufe wirkt hier nur auf die Abfrage „Schreiben“, wo das Pinyin neben der Bedeutung
   // als Hilfe steht (bei „Automatisch“ fehlt es bei sicheren Wörtern der Lernkartei und kehrt nach „Nochmal“ für den
@@ -42,7 +43,9 @@
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import { isFlagged, setMark } from '../../lib/zeichen/marks.svelte'
+  import { comebacks as comebacksOf, type Comeback } from '../../lib/zeichen/comeback'
   import { dropSecond, requeue, requeueNear, schedules } from '../../lib/zeichen/order'
+  import { dayString } from '../../lib/zeichen/plan'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
   import { hasOwnAudio, preloadWords } from '../../lib/zeichen/speech'
   import {
@@ -56,9 +59,10 @@
     saveSession,
     undoIntroduced,
     undoRating,
+    wordProgress,
     type RatingUndo,
   } from '../../lib/zeichen/srs'
-  import { deckName, FLAGGED, isReviewedWord } from '../../lib/zeichen/state.svelte'
+  import { deckName, FLAGGED, isReviewedWord, zeichen } from '../../lib/zeichen/state.svelte'
   import { preloadStrokes } from '../../lib/zeichen/strokes'
   import type { Session, SessionItem } from '../../lib/zeichen/types'
   import { wordKey, type Word } from '../../lib/types'
@@ -143,6 +147,30 @@
       .forEach((it) => preloadStrokes(it.word.s))
     preloadWords(upcoming.slice(0, 4).map((it) => it.word))
   })
+  // Zeile unter den Bewertungstasten: wann die Karte nach jeder Bewertung wiederkommt (lib/zeichen/comeback.ts).
+  // Gerechnet wird zu dem Zeitpunkt, an dem die Karte erscheint, und zu genau diesem Zeitpunkt wird sie auch bewertet
+  // (rate): Die Streuung von FSRS hängt am Zeitpunkt, mit einem anderen käme manchmal ein Tag mehr oder weniger heraus,
+  // als die Taste zeigt. Im Lernpfad keine Zeile, der soll einfach bleiben.
+  let itemAt = Date.now()
+  let comebacks = $state<Record<Grade4, Comeback> | undefined>()
+  $effect(() => {
+    const it = item
+    comebacks = undefined
+    itemAt = Date.now()
+    if (pathMode || !it || it.kind !== 'quiz') return
+    const at = itemAt
+    const practice = !schedules(it)
+    const withWrite = zeichen.settings.types.write
+    let live = true
+    void wordProgress(it.word).then((cards) => {
+      if (!live) return
+      comebacks = comebacksOf({ card: cards.get(it.type), type: it.type, at, practice, write: withWrite ? cards.get('write') : undefined })
+    })
+    return () => {
+      live = false
+    }
+  })
+
   const total = $derived(session?.items.length ?? 0)
   // Fester Fortschritt: jede Aufgabe zählt einmal und ist erst ohne „Nochmal“ (bzw. nach dem Kennenlernen) erledigt.
   // Jedes „Nochmal“ hängt eine Kopie an, ohne sie bleibt die Zahl der Aufgaben gleich.
@@ -249,8 +277,10 @@
     busy = true
     try {
       const before = $state.snapshot(session) as Session
-      // nur die erste Antwort plant die Karte, Wiederholung und zweites Schreiben sind Übung (schedules in order.ts)
-      const undo = await rateCard(item.word, item.type, grade, !schedules(item), flawless)
+      // nur die erste Antwort plant die Karte, Wiederholung und zweites Schreiben sind Übung (schedules in order.ts);
+      // bewertet zum Zeitpunkt, für den die Zeile unter den Tasten gerechnet ist (über Mitternacht offen: jetzt)
+      const at = dayString(new Date(itemAt)) === dayString() ? new Date(itemAt) : new Date()
+      const undo = await rateCard(item.word, item.type, grade, !schedules(item), flawless, at)
       const key = wordKey(item.word)
       const missedKey = grade === 1 && !missed.has(key) ? key : undefined
       if (missedKey) missed.add(missedKey)
@@ -473,13 +503,15 @@
             startChar={session.charIndex}
             showPinyin={writePinyin(item.word)}
             simple={pathMode}
+            repeat={!schedules(item)}
+            {comebacks}
             onrate={rate}
             onprogress={charProgress}
           />
         {:else if item.type === 'tone'}
-          <ToneQuiz word={item.word} onrate={rate} />
+          <ToneQuiz word={item.word} {comebacks} onrate={rate} />
         {:else}
-          <RevealQuiz word={item.word} type={item.type} onrate={rate} />
+          <RevealQuiz word={item.word} type={item.type} repeat={!schedules(item)} {comebacks} onrate={rate} />
         {/if}
       {/key}
     {/if}

@@ -1,6 +1,7 @@
 // Tastenkürzel unter „Zeichen üben“ (aus Momozì; PC/Mac, iPad mit Tastatur):
-//   Leertaste/Enter  Hauptaktion (Aufdecken, Lösung zeigen, Weiter, vorgeschlagene Bewertung)
-//   1–4              Nochmal / Schwer / Gut / Leicht (im Zeichen-Knoten des Lernpfads 1 / 2: Nochmal / Gewusst)
+//   Leertaste/Enter  Hauptaktion (Aufdecken, Lösung zeigen, Weiter, im Lernpfad die gemessene Bewertung)
+//   1–4              Nochmal / Schwer / Gut / Leicht (im Zeichen-Knoten des Lernpfads und in der Wiederholung nach
+//                    „Nochmal“ 1 / 2: Nochmal / Gewusst)
 //   1–5              Töne (5 oder 0 = neutral), solange die Töne noch nicht alle angegeben sind
 //   T                Tipp beim Schreiben (nächster Strich)
 //   N                Neu zeichnen (noch einmal aus dem Kopf, zählt nicht für die Bewertung)

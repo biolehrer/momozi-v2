@@ -185,7 +185,7 @@ function ratedSince(c: CardRecord | undefined, start: number): boolean {
 }
 
 /** volle Kalendertage (Gerätezeit) von a bis b, Sommer- und Winterzeit herausgerechnet */
-function dayDiff(a: number, b: number): number {
+export function dayDiff(a: number, b: number): number {
   return Math.round((startOfDay(b) - startOfDay(a)) / DAY)
 }
 

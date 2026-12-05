@@ -1,6 +1,7 @@
 <script lang="ts">
   // Abfragen „Pinyin“ und „Bedeutung“: Zeichen sehen, Antwort erinnern, aufdecken, selbst bewerten (Nochmal, Schwer,
-  // Gut, Leicht; GradeButtons, ohne Vorauswahl).
+  // Gut, Leicht; GradeButtons, ohne Vorauswahl). In der Wiederholung nach „Nochmal“ nur Nochmal und Gewusst: Die Karte
+  // bleibt dort ohnehin, wie die erste Antwort sie geplant hat.
   import GradeButtons from './GradeButtons.svelte'
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
@@ -8,10 +9,25 @@
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin } from '../../lib/pinyin'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
+  import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
   import type { Word } from '../../lib/types'
 
-  let { word, type, onrate }: { word: Word; type: 'pinyin' | 'meaning'; onrate: (grade: Grade4) => void } = $props()
+  let {
+    word,
+    type,
+    repeat = false,
+    comebacks,
+    onrate,
+  }: {
+    word: Word
+    type: 'pinyin' | 'meaning'
+    /** Wiederholung nach „Nochmal“ (plant nicht neu): nur Nochmal und Gewusst */
+    repeat?: boolean
+    /** wann die Karte nach jeder Bewertung wiederkommt (Practice.svelte) */
+    comebacks?: Partial<Record<Grade4, Comeback>>
+    onrate: (grade: Grade4) => void
+  } = $props()
 
   let shown = $state(false)
   const size = $derived([...word.s].length > 3 ? 'm' : 'l')
@@ -24,7 +40,7 @@
       consume(e)
       shown = true
     }
-    // nach dem Aufdecken bewertet GradeButtons (1–4)
+    // nach dem Aufdecken bewertet GradeButtons (1–4, in der Wiederholung 1–2)
   }
 </script>
 
@@ -72,7 +88,7 @@
     {#if !shown}
       <button class="btn primary" onclick={() => (shown = true)}>Aufdecken <kbd class="key">↵</kbd></button>
     {:else}
-      <GradeButtons {onrate} />
+      <GradeButtons kind={repeat ? 'two' : 'four'} {comebacks} {onrate} />
     {/if}
   </div>
 </div>
