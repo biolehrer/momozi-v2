@@ -1,11 +1,11 @@
 // Einstellungen von „Zeichen üben“ als reine Rechenlogik ohne Svelte-Zustand (Tests: settings.test.ts); den Zustand
 // hält lib/zeichen/state.svelte.ts.
 //
-// „Üben starten“ übt entweder die Schreibwörter der abgeschlossenen Lektionen (anfangs gewählt) oder „Meine Decks“:
-// die Decks, die man selbst eingeschaltet hat, um gezielt zu lernen. Von sich aus ist nichts weiter eingeschaltet.
+// „Üben starten“ übt entweder die Wörter der abgeschlossenen Lektionen (anfangs gewählt) oder „Meine Decks“: die Decks,
+// die man selbst eingeschaltet hat, um gezielt zu lernen. Von sich aus ist nichts weiter eingeschaltet.
 import { QUIZ_TYPES, type CustomDeck, type PracticeSource, type QuizType, type ZeichenSettings } from './types.ts'
 
-/** automatisches Deck: Schreibwörter der abgeschlossenen Lektionen */
+/** automatisches Deck: alle neuen Wörter der abgeschlossenen Lektionen (lessonDeckKeys) */
 export const LESSONS = 'lektionen'
 /** automatisches Deck: alle markierten Wörter */
 export const FLAGGED = 'markiert'
@@ -53,4 +53,28 @@ export function practiceDeckIds(s: Pick<ZeichenSettings, 'source' | 'activeDecks
 /** Gehört eine offene Runde zur gewählten Quelle? Runden der ersten Fassung (ohne Quelle) gelten für beide. */
 export function sessionMatches(session: { deckId?: string; source?: PracticeSource }, source: PracticeSource): boolean {
   return !!session.deckId || !session.source || session.source === source
+}
+
+/** was lessonDeckKeys von einer Lektion des Pfads braucht (Listen wie in content/hskN/lessons.json) */
+export interface DeckLesson {
+  id: string
+  words?: readonly string[]
+  extra?: readonly string[]
+  write?: readonly string[]
+}
+
+/**
+ * Wörter des Decks „Aus deinen Lektionen“ (Schlüssel): alles, was die abgeschlossenen Lektionen neu einführen (`words`,
+ * `extra`) samt den Wörtern aus `write`, in der Reihenfolge des Lernpfads und ohne Doppelte. Namen (`k: name` in
+ * extra-words.json) bleiben draußen: Die Lektionen fragen sie nie als eigenes Wort ab, und hier wären sie es.
+ * Früher stand hier nur `write` (die paar Wörter, die ein Zeichen-Knoten im Pfad schreiben lässt): Nach Lektion 1 kam
+ * so nur 你好 ins Deck, nicht 您, 老师 und die anderen (Rückmeldung des Nutzers vom 5.12.2026).
+ */
+export function lessonDeckKeys(path: readonly DeckLesson[], done: ReadonlySet<string>, names: ReadonlySet<string>): string[] {
+  const out = new Set<string>()
+  for (const l of path) {
+    if (!done.has(l.id)) continue
+    for (const k of [...(l.words ?? []), ...(l.extra ?? []), ...(l.write ?? [])]) if (!names.has(k)) out.add(k)
+  }
+  return [...out]
 }

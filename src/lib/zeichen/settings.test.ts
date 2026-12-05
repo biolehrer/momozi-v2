@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { DEFAULT_ZEICHEN, FLAGGED, LESSONS, practiceDeckIds, readSettings, sessionMatches } from './settings.ts'
+import { DEFAULT_ZEICHEN, FLAGGED, LESSONS, lessonDeckKeys, practiceDeckIds, readSettings, sessionMatches } from './settings.ts'
 
 describe('readSettings', () => {
   it('nimmt ohne Gespeichertes die Vorgaben: nur die Lektionen, kein Deck eingeschaltet', () => {
@@ -67,5 +67,42 @@ describe('sessionMatches', () => {
   it('zeigt Runden eines einzelnen Decks und der ersten Fassung immer', () => {
     expect(sessionMatches({ deckId: 'hsk1' }, 'lessons')).toBe(true)
     expect(sessionMatches({}, 'own')).toBe(true)
+  })
+})
+
+describe('lessonDeckKeys', () => {
+  // wie HSK 1, Lektion 1 und 2: write nennt nur ein Wort, eingeführt werden mehr, dazu Namen der Figuren
+  const path = [
+    {
+      id: 'l1',
+      words: ['你好|ni3 hao3', '好|hao3', '您|nin2', '老师|lao3 shi1'],
+      extra: ['丽娜|li4 na4'],
+      write: ['你好|ni3 hao3'],
+    },
+    { id: 'tr1' },
+    { id: 'l2', words: ['谢谢|xie4 xie5', '我|wo3'], extra: ['不好意思|bu4 hao3 yi4 si5'], write: ['我|wo3'] },
+    { id: 'test1', write: ['你好|ni3 hao3', '我|wo3'] },
+  ]
+  const names = new Set(['丽娜|li4 na4'])
+
+  it('nimmt alle neuen Wörter einer abgeschlossenen Lektion, nicht nur die aus write', () => {
+    expect(lessonDeckKeys(path, new Set(['l1']), names)).toEqual(['你好|ni3 hao3', '好|hao3', '您|nin2', '老师|lao3 shi1'])
+  })
+
+  it('lässt Namen weg, behält aber andere Zusatzwörter', () => {
+    const keys = lessonDeckKeys(path, new Set(['l1', 'l2']), names)
+    expect(keys).not.toContain('丽娜|li4 na4')
+    expect(keys).toContain('不好意思|bu4 hao3 yi4 si5')
+  })
+
+  it('folgt dem Pfad, ohne Doppelte, und übergeht offene Lektionen', () => {
+    expect(lessonDeckKeys(path, new Set(['l2', 'tr1', 'test1']), names)).toEqual([
+      '谢谢|xie4 xie5',
+      '我|wo3',
+      '不好意思|bu4 hao3 yi4 si5',
+      '你好|ni3 hao3',
+    ])
+    expect(lessonDeckKeys(path, new Set(['l1', 'l2', 'test1']), names)).toHaveLength(7)
+    expect(lessonDeckKeys(path, new Set(), names)).toEqual([])
   })
 })

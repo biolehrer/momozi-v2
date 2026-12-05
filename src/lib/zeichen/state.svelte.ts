@@ -3,8 +3,8 @@
 // wartet. Die Regeln für die Einstellungen stehen in settings.ts.
 //
 // Decks:
-//  - „Aus deinen Lektionen“ (LESSONS): die Wörter, deren Zeichen eine abgeschlossene Lektion schreiben lässt
-//    (Feld `write` in content/hskN/lessons.json), in der Reihenfolge des Lernpfads; anfangs das, was „Üben starten“ übt
+//  - „Aus deinen Lektionen“ (LESSONS): alle neuen Wörter der abgeschlossenen Lektionen ohne Namen (lessonDeckKeys in
+//    settings.ts), in der Reihenfolge des Lernpfads; anfangs das, was „Üben starten“ übt
 //  - HSK 1 bis 6: die geprüften Wortlisten (public/data/words/)
 //  - „Markiert“ (FLAGGED): alle Wörter mit ⚑, übt alle Karten auf einmal, nur einzeln zu üben
 //  - eigene Decks: Wörter aus der Suche (Lupe oben) oder einer eingefügten Vokabelliste; Wörter aus dem Wörterbuch
@@ -18,7 +18,7 @@ import { app } from '../state.svelte'
 import { wordKey, type Word } from '../types'
 import { flaggedWords, loadMarks } from './marks.svelte'
 import { uniteWords } from './plan'
-import { DEFAULT_ZEICHEN, FLAGGED, LESSONS, practiceDeckIds, readSettings } from './settings'
+import { DEFAULT_ZEICHEN, FLAGGED, LESSONS, lessonDeckKeys, practiceDeckIds, readSettings } from './settings'
 import { QUIZ_TYPES, type CustomDeck, type PracticeSource, type QuizType, type ZeichenSettings } from './types'
 
 export { FLAGGED, LESSONS }
@@ -141,24 +141,12 @@ export function deckName(id: string): string {
   return zeichen.decks.find((d) => d.id === id)?.name ?? hskSets().find((s) => s.id === id)?.name ?? 'Deck'
 }
 
-/** Schreibwörter der abgeschlossenen Lektionen, in der Reihenfolge des Lernpfads */
+/** Wörter des Decks „Aus deinen Lektionen“: alle neuen Wörter der abgeschlossenen Lektionen, in der Reihenfolge des Pfads */
 export function lessonWords(): Word[] {
   void progress.lessons
   const data = course.data
   if (!data) return []
-  const done = doneLessons()
-  const out: Word[] = []
-  const seen = new Set<string>()
-  for (const l of data.path) {
-    if (!done.has(l.id)) continue
-    for (const k of l.write ?? []) {
-      const w = data.words.get(k)
-      if (!w || seen.has(k)) continue
-      seen.add(k)
-      out.push(w)
-    }
-  }
-  return out
+  return lessonDeckKeys(data.path, doneLessons(), data.names ?? new Set()).flatMap((k) => data.words.get(k) ?? [])
 }
 
 /**

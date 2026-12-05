@@ -30,7 +30,7 @@
 
   const details = $derived<Record<PracticeSource, string>>({
     lessons: fromLessons
-      ? `${count(fromLessons)} zum Schreiben aus abgeschlossenen Lektionen`
+      ? `${count(fromLessons)} aus abgeschlossenen Lektionen`
       : 'Kommen mit deiner ersten abgeschlossenen Lektion',
     own: zeichen.settings.activeDecks.length
       ? zeichen.settings.activeDecks.map(deckName).join(', ')
