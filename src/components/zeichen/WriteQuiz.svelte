@@ -3,8 +3,13 @@
   // Auch für den Zeichenmodus (free): ohne Bewertung, mit „Weiter“, wahlweise mit Umriss zum Nachzeichnen.
   // Die Aussprache spielt beim Erscheinen und noch einmal, sobald das Wort fertig geschrieben ist (replayWord), auch
   // nach „Neu zeichnen“. showPinyin={false}: das Pinyin erst mit der Lösung (Pinyin-Stufe im Zahnrad, Practice.svelte).
+  // Bewertung (GradeButtons): unter „Zeichen üben“ wählt man selbst aus vier Tasten, daneben steht, was der erste
+  // Durchgang gemessen hat („fehlerfrei“, „1 Fehler“, „mit Hilfe“). Im Lernpfad (simple) gibt es nur „Nochmal“ und
+  // „Gewusst“; die gemessene Wahl ist farbig (fehlerfrei und ein Fehler oder Tipp: Gewusst, mehr oder „Lösung zeigen“:
+  // Nochmal), und „Gewusst“ zählt fehlerfrei als Gut, sonst als Schwer.
   import { onDestroy } from 'svelte'
   import Icon from '../Icon.svelte'
+  import GradeButtons from './GradeButtons.svelte'
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
   import { alsoMeanings, maskWord } from '../../lib/zeichen/meaning'
@@ -12,6 +17,7 @@
   import WritingPad from './WritingPad.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { replayWord } from '../../lib/zeichen/speech'
+  import type { Grade4 } from '../../lib/zeichen/scheduler'
   import type { Word } from '../../lib/types'
 
   let {
@@ -20,6 +26,7 @@
     free = false,
     outline = false,
     showPinyin = true,
+    simple = false,
     onrate,
     onnext,
     onfinish,
@@ -33,7 +40,10 @@
     outline?: boolean
     /** Pinyin schon in der Aufgabe zeigen (sonst erst mit dem Wort, wenn es geschrieben oder aufgedeckt ist) */
     showPinyin?: boolean
-    onrate?: (grade: 1 | 3) => void
+    /** nur „Nochmal“ und „Gewusst“ (Zeichen-Knoten im Lernpfad) */
+    simple?: boolean
+    /** `flawless`: erster Durchgang ohne Fehler, Tipp und Lösung (ohne Strichdaten nicht messbar: true) */
+    onrate?: (grade: Grade4, flawless: boolean) => void
     onnext?: () => void
     /** ein Durchgang ist fertig geschrieben (auch nach „Neu zeichnen“) */
     onfinish?: () => void
@@ -70,7 +80,10 @@
   onDestroy(() => (gone = true))
 
   const rated = $derived(first ?? cur)
-  const suggested = $derived<1 | 3>(!rated.hinted && rated.mistakes + rated.tips <= 1 ? 3 : 1)
+  /** im Lernpfad: gemessene Wahl aus dem ersten Durchgang; auf Papier geschrieben (keine Strichdaten) gibt es nichts zu messen: Gut */
+  const measured = $derived<Grade4>(noData ? 3 : measureGrade(rated))
+  /** „Gewusst“ im Lernpfad: fehlerfrei Gut, sonst Schwer */
+  const pass = $derived<Exclude<Grade4, 1>>(measured === 3 ? 3 : 2)
   // Druckschrift vor dem Pinyin erst, wenn das ganze Wort bekannt ist – vorher würde man es nur abschreiben.
   // Mit Umriss ist das Zeichen ohnehin zu sehen.
   const showWord = $derived(outline || finished || paperRevealed || revealedAt === chars.length - 1)
@@ -79,6 +92,12 @@
   const alsoShown = $derived(finished || paperRevealed)
   // Die Bedeutung ist hier die Frage: Beispiele darin verraten das Wort erst, wenn es ohnehin zu sehen ist
   const prompt = $derived(showWord ? word.m : maskWord(word.m, word.s))
+
+  function measureGrade(r: Result): Grade4 {
+    if (r.hinted) return 1
+    const slips = r.mistakes + r.tips
+    return slips === 0 ? 3 : slips === 1 ? 2 : 1
+  }
 
   function resultLabel(r: Result): string {
     if (r.hinted) return 'mit Hilfe'
@@ -158,13 +177,8 @@
         consume(e)
         onnext?.()
       }
-    } else if (k === '1' || k === '2') {
-      consume(e)
-      onrate?.(k === '1' ? 1 : 3)
-    } else if (finished && isPrimary(k)) {
-      consume(e)
-      onrate?.(suggested)
     }
+    // Bewerten übernimmt GradeButtons (1–4; im Lernpfad 1–2 und Eingabe)
   }
 </script>
 
@@ -249,8 +263,7 @@
     {:else if free}
       <button class="btn primary" onclick={() => onnext?.()}>Weiter <kbd class="key">↵</kbd></button>
     {:else}
-      <button class="btn" class:bad={finished && suggested === 1} onclick={() => onrate?.(1)}>Nochmal <kbd class="key">1</kbd></button>
-      <button class="btn" class:good={!finished || suggested === 3} onclick={() => onrate?.(3)}>Gewusst <kbd class="key">2</kbd></button>
+      <GradeButtons {simple} {measured} {pass} onrate={(g) => onrate?.(g, measured === 3)} />
     {/if}
   </div>
 </div>

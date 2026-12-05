@@ -1,14 +1,17 @@
 <script lang="ts">
   // Übungsrunde unter „Zeichen üben“ (#/zeichen/ueben, Vollbild), aus Momozì: neue Wörter kennenlernen und fällige
-  // Karten abfragen (Schreiben, Pinyin, Töne, Bedeutung), bewertet mit „Nochmal“ oder „Gewusst“ (FSRS,
-  // lib/zeichen/srs.ts). ?deck=… übt ein einzelnes Deck, ?fortsetzen=1 setzt die offene Runde von heute fort.
-  // „Nochmal“ hängt die Karte mit Abstand wieder an, „Rückgängig“ nimmt den letzten Schritt ganz zurück. Zählt für die
-  // Tagesserie, gibt aber keine XP: die gehören zum Lernpfad.
+  // Karten abfragen (Schreiben, Pinyin, Töne, Bedeutung), bewertet mit Nochmal, Schwer, Gut oder Leicht (FSRS ohne
+  // Lernschritte in Minuten, lib/zeichen/scheduler.ts; was heute dran ist: lib/zeichen/plan.ts). ?deck=… übt ein
+  // einzelnes Deck, ?fortsetzen=1 setzt die offene Runde von heute fort. „Nochmal“ hängt die Karte mit Abstand wieder
+  // an, „Rückgängig“ nimmt den letzten Schritt ganz zurück. Zählt für die Tagesserie, gibt aber keine XP: die gehören
+  // zum Lernpfad.
   // Dieselbe Seite spielt auch einen Zeichen-Knoten im Lernpfad (#/zeichen/pfad?id=…, lib/content.ts zeichenNodes): ein
-  // paar Wörter aus den Lektionen davor, mit Schwerpunkt Schreiben (planPathRound in lib/zeichen/plan.ts), in der Farbe
-  // der Einheit. Die Bewertungen landen wie sonst im Lernstand von „Zeichen üben“; am Ende zählt der Knoten im Pfad als
-  // geschafft (XP, Abschluss wie nach einem Training). Diese Runde wird nicht gespeichert: Wer abbricht, macht den
-  // Knoten noch einmal, und eine offene Runde unter „Zeichen üben“ bleibt stehen.
+  // paar Wörter aus den Lektionen davor, nur Schreiben (planPathRound in lib/zeichen/plan.ts), in der Farbe der Einheit.
+  // Dort bleibt es bei „Nochmal“ und „Gewusst“ (der Lernpfad soll einfach bleiben); „Gewusst“ zählt als Gut oder Schwer,
+  // je nachdem, wie fehlerfrei geschrieben wurde. War das erste Schreiben eines neuen Wortes fehlerfrei, fällt sein
+  // zweites weg (dropSecond). Die Bewertungen landen wie sonst im Lernstand von „Zeichen üben“; am Ende zählt der Knoten
+  // im Pfad als geschafft (XP, Abschluss wie nach einem Training). Diese Runde wird nicht gespeichert: Wer abbricht,
+  // macht den Knoten noch einmal, und eine offene Runde unter „Zeichen üben“ bleibt stehen.
   // Oben rechts dasselbe Zahnrad wie in Lektionen (components/QuickMenu.svelte): Pinyin-Stufe, „Töne farbig“, Stimme und
   // „Gerade nicht hören“. Die Pinyin-Stufe wirkt hier nur auf die Abfrage „Schreiben“, wo das Pinyin neben der Bedeutung
   // als Hilfe steht (bei „Automatisch“ fehlt es bei sicheren Wörtern der Lernkartei und kehrt nach „Nochmal“ für den
@@ -39,7 +42,8 @@
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import { isFlagged, setMark } from '../../lib/zeichen/marks.svelte'
-  import { requeue, requeueNear } from '../../lib/zeichen/order'
+  import { dropSecond, requeue, requeueNear, schedules } from '../../lib/zeichen/order'
+  import type { Grade4 } from '../../lib/zeichen/scheduler'
   import { hasOwnAudio, preloadWords } from '../../lib/zeichen/speech'
   import {
     buildPathSession,
@@ -140,7 +144,7 @@
     preloadWords(upcoming.slice(0, 4).map((it) => it.word))
   })
   const total = $derived(session?.items.length ?? 0)
-  // Fester Fortschritt: jede Aufgabe zählt einmal und ist erst mit „Gewusst“ (bzw. nach dem Kennenlernen) erledigt.
+  // Fester Fortschritt: jede Aufgabe zählt einmal und ist erst ohne „Nochmal“ (bzw. nach dem Kennenlernen) erledigt.
   // Jedes „Nochmal“ hängt eine Kopie an, ohne sie bleibt die Zahl der Aufgaben gleich.
   const goal = $derived(session ? session.items.length - session.stats.again : 0)
   const done = $derived(session ? session.stats.good + session.stats.learned : 0)
@@ -218,6 +222,14 @@
     return queueMomo(['zeichen'], { onshow: () => (momoShown = true) })
   })
 
+  // Erste Abfrage einer Runde unter „Zeichen üben“: Momo erklärt die vier Tasten und wie oft ein Wort am Tag kommt
+  // (bewerten), sobald die Karte steht; im Zeichen-Knoten nicht, dort gibt es nur zwei Tasten
+  let gradesShown = false
+  $effect(() => {
+    if (pathMode || !item || item.kind !== 'quiz' || gradesShown || !momoWants('bewerten')) return
+    return queueMomo(['bewerten'], { onshow: () => (gradesShown = true) })
+  })
+
   async function persist() {
     // die Runde eines Zeichen-Knotens wird nicht gespeichert
     if (session && !pathMode) await saveSession($state.snapshot(session) as Session)
@@ -232,12 +244,13 @@
     } else await persist()
   }
 
-  async function rate(grade: 1 | 3) {
+  async function rate(grade: Grade4, flawless = true) {
     if (busy || !session || !item || item.kind !== 'quiz') return
     busy = true
     try {
       const before = $state.snapshot(session) as Session
-      const undo = await rateCard(item.word, item.type, grade)
+      // nur die erste Antwort plant die Karte, Wiederholung und zweites Schreiben sind Übung (schedules in order.ts)
+      const undo = await rateCard(item.word, item.type, grade, !schedules(item), flawless)
       const key = wordKey(item.word)
       const missedKey = grade === 1 && !missed.has(key) ? key : undefined
       if (missedKey) missed.add(missedKey)
@@ -252,6 +265,10 @@
         session.items = pathMode ? requeueNear(items, session.index) : requeue(items, session.index)
       } else {
         session.stats.good++
+        // Zeichen-Knoten: erstes Schreiben eines neuen Wortes fehlerfrei, das zweite fällt weg
+        if (pathMode && grade >= 3 && !item.repeat && !item.second) {
+          session.items = dropSecond($state.snapshot(session.items) as SessionItem[], session.index)
+        }
       }
       await advance()
     } finally {
@@ -455,6 +472,7 @@
             word={item.word}
             startChar={session.charIndex}
             showPinyin={writePinyin(item.word)}
+            simple={pathMode}
             onrate={rate}
             onprogress={charProgress}
           />
@@ -468,7 +486,7 @@
   </main>
   {#if item}
     <p class="keys-help small muted" aria-hidden="true">
-      <kbd>↵</kbd> weiter · <kbd>1</kbd> <kbd>2</kbd> bewerten · <kbd>1</kbd>–<kbd>5</kbd> Töne · <kbd>T</kbd> Tipp · <kbd>N</kbd> neu zeichnen ·
+      <kbd>↵</kbd> weiter · {#if pathMode}<kbd>1</kbd> <kbd>2</kbd>{:else}<kbd>1</kbd>–<kbd>4</kbd>{/if} bewerten · <kbd>1</kbd>–<kbd>5</kbd> Töne · <kbd>T</kbd> Tipp · <kbd>N</kbd> neu zeichnen ·
       <kbd>M</kbd> markieren · <kbd>Z</kbd> rückgängig · <kbd>P</kbd> anhören · <kbd>Esc</kbd> beenden
     </p>
   {/if}

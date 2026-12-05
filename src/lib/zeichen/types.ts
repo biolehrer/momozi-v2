@@ -2,9 +2,16 @@
 // eigene Karte mit eigener Planung (FSRS, lib/zeichen/srs.ts). Der Lernstand hängt am Wort (wordKey), nicht am Deck.
 import type { Card } from 'ts-fsrs'
 import type { Word } from '../types.ts'
+import type { Grade4 } from './scheduler.ts'
 
 export type QuizType = 'write' | 'pinyin' | 'tone' | 'meaning'
 export const QUIZ_TYPES: QuizType[] = ['write', 'pinyin', 'tone', 'meaning']
+/**
+ * Vorrang der Abfragearten eines Wortes beim Planen (plan.ts) und in der Runde (order.ts): Schreiben ist der Kern von
+ * „Zeichen üben“ und wartet nie, Aussprache (Pinyin) weicht als Erstes (Wunsch des Nutzers vom 5.12.2026). In dieser
+ * Reihenfolge kommen auch die Abfragearten eines neuen Wortes an den Tagen nach dem Kennenlernen.
+ */
+export const QUIZ_PRIORITY: QuizType[] = ['write', 'meaning', 'tone', 'pinyin']
 export const QUIZ_LABEL: Record<QuizType, string> = {
   write: 'Schreiben',
   pinyin: 'Pinyin',
@@ -40,14 +47,23 @@ export interface CardRecord {
   type: QuizType
   fsrs: Card
   createdAt: number
+  /** letzte Bewertung, die die Karte geplant hat (fehlt bei Karten, die seit dem 5.12.2026 nicht bewertet wurden) */
+  grade?: Grade4
+  /**
+   * nur Schreiben: zuletzt fehlerfrei geschrieben und mit Gut oder Leicht bewertet. Dann kommen Töne und Pinyin des
+   * Wortes später (plan.ts, CREDIT_RETENTION).
+   */
+  clean?: boolean
 }
 
 export interface CardLogRecord {
   cardId: string
   type: QuizType
-  /** 1 = nochmal, 3 = gewusst */
+  /** 1 Nochmal, 2 Schwer, 3 Gut, 4 Leicht (scheduler.ts; Einträge von vor dem 5.12.2026 kennen nur 1 und 3) */
   rating: number
   at: number
+  /** Übung, die die Karte nicht neu geplant hat: Wiederholung nach „Nochmal“, zweites Schreiben im Zeichen-Knoten (order.ts, schedules) */
+  practice?: true
 }
 
 /**
@@ -67,8 +83,11 @@ export interface ZeichenSettings {
   activeDecks: string[]
 }
 
-/** `repeat`: Kopie nach „Nochmal“ (order.ts, requeue), zählt nicht als erster Versuch */
-export type SessionItem = { kind: 'learn'; word: Word } | { kind: 'quiz'; word: Word; type: QuizType; repeat?: boolean }
+/**
+ * `repeat`: Kopie nach „Nochmal“ (order.ts, requeue), zählt nicht als erster Versuch. `second`: das zweite Schreiben
+ * eines neuen Wortes im Zeichen-Knoten des Lernpfads, fällt weg, wenn das erste fehlerfrei war (order.ts, dropSecond)
+ */
+export type SessionItem = { kind: 'learn'; word: Word } | { kind: 'quiz'; word: Word; type: QuizType; repeat?: boolean; second?: boolean }
 
 export interface Session {
   date: string

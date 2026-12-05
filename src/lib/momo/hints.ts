@@ -16,9 +16,12 @@
 //   zeichen       erster Zeichen-Knoten im Lernpfad, erste Karte (zwei Seiten): wie Schreiben geht, und dass man
 //                 unter „Zeichen üben“ selbst weiterübt
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut
+//   bewerten      erste Abfrage einer Runde unter „Zeichen üben“ (zwei Seiten, nicht im Zeichen-Knoten): was die vier
+//                 Tasten Nochmal, Schwer, Gut, Leicht bewirken, dass von einem Wort am Tag meist nur Schreiben und eine
+//                 weitere Abfrage kommen und dass fehlerfreies Schreiben Töne und Pinyin seltener macht
 //   woerterbuch   Suche unter „Zeichen üben“: Schalter „Auch im Wörterbuch suchen“ zum ersten Mal eingeschaltet;
 //                 Treffer aus HanDeDict sind ungeprüft und haben keine Aussprache
-// Bei den Hinweisen unter „Zeichen üben“ (zeichen, zeichenueben, woerterbuch) bleibt nichts scharf, der ganze
+// Bei den Hinweisen unter „Zeichen üben“ (zeichen, zeichenueben, bewerten, woerterbuch) bleibt nichts scharf, der ganze
 // Hintergrund ist unscharf.
 // Jeder Hinweis kommt bei seinem ersten Anlass, in einer Lektionsrunde also auch mehrere (Lesson.svelte), aber nie zwei
 // auf einmal und nie mitten in eine Antwort: Er kommt, wenn eine Übung erscheint. Früher kam in einer Runde höchstens
@@ -47,6 +50,7 @@ export const MOMO_HINTS = [
   'tippen',
   'zeichen',
   'zeichenueben',
+  'bewerten',
   'woerterbuch',
 ] as const
 

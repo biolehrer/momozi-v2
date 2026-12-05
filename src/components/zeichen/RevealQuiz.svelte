@@ -1,14 +1,17 @@
 <script lang="ts">
-  // Abfragen „Pinyin“ und „Bedeutung“: Zeichen sehen, Antwort erinnern, aufdecken, selbst bewerten.
+  // Abfragen „Pinyin“ und „Bedeutung“: Zeichen sehen, Antwort erinnern, aufdecken, selbst bewerten (Nochmal, Schwer,
+  // Gut, Leicht; GradeButtons, ohne Vorauswahl).
+  import GradeButtons from './GradeButtons.svelte'
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin } from '../../lib/pinyin'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
+  import type { Grade4 } from '../../lib/zeichen/scheduler'
   import type { Word } from '../../lib/types'
 
-  let { word, type, onrate }: { word: Word; type: 'pinyin' | 'meaning'; onrate: (grade: 1 | 3) => void } = $props()
+  let { word, type, onrate }: { word: Word; type: 'pinyin' | 'meaning'; onrate: (grade: Grade4) => void } = $props()
 
   let shown = $state(false)
   const size = $derived([...word.s].length > 3 ? 'm' : 'l')
@@ -20,10 +23,8 @@
     if (!shown && isPrimary(k)) {
       consume(e)
       shown = true
-    } else if (shown && (k === '1' || k === '2')) {
-      consume(e)
-      onrate(k === '1' ? 1 : 3)
     }
+    // nach dem Aufdecken bewertet GradeButtons (1–4)
   }
 </script>
 
@@ -71,8 +72,7 @@
     {#if !shown}
       <button class="btn primary" onclick={() => (shown = true)}>Aufdecken <kbd class="key">↵</kbd></button>
     {:else}
-      <button class="btn bad" onclick={() => onrate(1)}>Nochmal <kbd class="key">1</kbd></button>
-      <button class="btn good" onclick={() => onrate(3)}>Gewusst <kbd class="key">2</kbd></button>
+      <GradeButtons {onrate} />
     {/if}
   </div>
 </div>
