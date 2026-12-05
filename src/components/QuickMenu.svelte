@@ -1,5 +1,6 @@
 <script lang="ts">
-  // Zahnrad oben rechts in Lektionen, Geschichten und Gesprächen: ein kleines Fenster für Einstellungen, die man mitten
+  // Zahnrad oben rechts in Lektionen, Geschichten, Gesprächen und den Runden unter „Zeichen üben“ (dort mit „Gerade nicht
+  // hören“ für die Runde, views/zeichen/Practice.svelte und Sketch.svelte): ein kleines Fenster für Einstellungen, die man mitten
   // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
   // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tone-colors.ts).
   // Weitere Punkte kommen als eigene Zeile dazu: die Stimme (Frau oder Mann, lib/audio-voice.ts), sobald die

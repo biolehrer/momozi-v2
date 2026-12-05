@@ -2,15 +2,22 @@
   // Frei zeichnen (#/zeichen/frei, Vollbild), aus dem Zeichenmodus von Momozì: gelernte Wörter schreiben, so oft man
   // mag, ohne Bewertung. Der Lernstand bleibt unberührt. Welche Wörter: alle oder ein Deck (sketchGroups in
   // lib/zeichen/srs.ts); Wörter, die man bald vergessen würde, kommen öfter dran (lib/zeichen/sketch.ts).
-  import { onMount } from 'svelte'
+  // Oben rechts dasselbe Zahnrad wie in der Übungsrunde (Practice.svelte): Pinyin-Stufe (wirkt auf das Pinyin in der
+  // Aufgabe), „Töne farbig“, Stimme und „Gerade nicht hören“ (nur solange man hier zeichnet).
+  import { onDestroy, onMount } from 'svelte'
   import Icon from '../../components/Icon.svelte'
+  import QuickMenu from '../../components/QuickMenu.svelte'
   import WriteQuiz from '../../components/zeichen/WriteQuiz.svelte'
+  import { stopAudio } from '../../lib/audio.svelte'
+  import { hearing } from '../../lib/hearing.svelte'
+  import { writePromptPinyin } from '../../lib/pinyin-mode'
+  import { currentPinyin } from '../../lib/pinyin-mode.svelte'
   import { back } from '../../lib/router.svelte'
   import { wordKey, type Word } from '../../lib/types'
   import { consume, shortcut } from '../../lib/zeichen/keys'
   import { uniteWords } from '../../lib/zeichen/plan'
   import { pickNext, SKETCH_PREFS, type SketchGroup } from '../../lib/zeichen/sketch'
-  import { preloadWords } from '../../lib/zeichen/speech'
+  import { hasOwnAudio, preloadWords } from '../../lib/zeichen/speech'
   import { sketchGroups, writeWeights } from '../../lib/zeichen/srs'
   import { preloadStrokes } from '../../lib/zeichen/strokes'
 
@@ -47,7 +54,22 @@
     }
   }
 
+  /** Zahnrad-Fenster offen: Tasten gehören ihm */
+  let menuOpen = $state(false)
+
+  /** „Gerade nicht hören“ an oder aus: gilt nur, solange man hier zeichnet */
+  function setHearingPaused(paused: boolean) {
+    hearing.paused = paused
+    if (paused) stopAudio()
+  }
+
+  onDestroy(() => {
+    stopAudio()
+    hearing.paused = false
+  })
+
   onMount(async () => {
+    hearing.paused = false
     loadPrefs()
     const g = await sketchGroups()
     if (source !== ALL && !g.some((x) => x.id === source)) source = ALL
@@ -92,6 +114,7 @@
   }
 
   function onKey(e: KeyboardEvent) {
+    if (menuOpen) return
     const k = shortcut(e)
     if (!k) return
     if (k === 'Escape') {
@@ -148,6 +171,12 @@
           }}
         />
       </label>
+      <QuickMenu
+        bind:open={menuOpen}
+        hearingPaused={hearing.paused}
+        onhearing={setHearingPaused}
+        hearingNote="Nur solange du hier zeichnest: Nichts spielt von selbst."
+      />
     {:else}
       <span class="title">Frei zeichnen</span>
     {/if}
@@ -174,7 +203,14 @@
       </div>
     {:else}
       {#key turn}
-        <WriteQuiz {word} free {outline} onnext={next} onfinish={() => drawn++} />
+        <WriteQuiz
+          {word}
+          free
+          {outline}
+          showPinyin={writePromptPinyin(currentPinyin(), wordKey(word), hasOwnAudio(wordKey(word)))}
+          onnext={next}
+          onfinish={() => drawn++}
+        />
       {/key}
     {/if}
   </main>

@@ -1,6 +1,9 @@
 <script lang="ts">
   // Abfrage „Schreiben“: Bedeutung + Pinyin sehen, Zeichen für Zeichen aus dem Gedächtnis schreiben.
   // Auch für den Zeichenmodus (free): ohne Bewertung, mit „Weiter“, wahlweise mit Umriss zum Nachzeichnen.
+  // Die Aussprache spielt beim Erscheinen und noch einmal, sobald das Wort fertig geschrieben ist (replayWord), auch
+  // nach „Neu zeichnen“. showPinyin={false}: das Pinyin erst mit der Lösung (Pinyin-Stufe im Zahnrad, Practice.svelte).
+  import { onDestroy } from 'svelte'
   import Icon from '../Icon.svelte'
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
@@ -8,6 +11,7 @@
   import Pinyin from '../Pinyin.svelte'
   import WritingPad from './WritingPad.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
+  import { replayWord } from '../../lib/zeichen/speech'
   import type { Word } from '../../lib/types'
 
   let {
@@ -15,6 +19,7 @@
     startChar = 0,
     free = false,
     outline = false,
+    showPinyin = true,
     onrate,
     onnext,
     onfinish,
@@ -26,6 +31,8 @@
     free?: boolean
     /** Umriss zeigen – nachzeichnen statt aus dem Kopf schreiben */
     outline?: boolean
+    /** Pinyin schon in der Aufgabe zeigen (sonst erst mit dem Wort, wenn es geschrieben oder aufgedeckt ist) */
+    showPinyin?: boolean
     onrate?: (grade: 1 | 3) => void
     onnext?: () => void
     /** ein Durchgang ist fertig geschrieben (auch nach „Neu zeichnen“) */
@@ -58,6 +65,9 @@
   /** Zeichen, bei dem „Lösung zeigen“ gedrückt wurde */
   let revealedAt = $state(-1)
   let pad: WritingPad | undefined = $state()
+  /** Karte schon weg (etwa „Überspringen“ kurz nach dem letzten Strich): dann nichts mehr abspielen */
+  let gone = false
+  onDestroy(() => (gone = true))
 
   const rated = $derived(first ?? cur)
   const suggested = $derived<1 | 3>(!rated.hinted && rated.mistakes + rated.tips <= 1 ? 3 : 1)
@@ -65,7 +75,8 @@
   // Mit Umriss ist das Zeichen ohnehin zu sehen.
   const showWord = $derived(outline || finished || paperRevealed || revealedAt === chars.length - 1)
   /** weitere Bedeutungen erst nach dem Schreiben – vorher wären es zusätzliche Hinweise */
-  const also = $derived(finished || paperRevealed ? alsoMeanings(word) : '')
+  const also = $derived(alsoMeanings(word))
+  const alsoShown = $derived(finished || paperRevealed)
   // Die Bedeutung ist hier die Frage: Beispiele darin verraten das Wort erst, wenn es ohnehin zu sehen ist
   const prompt = $derived(showWord ? word.m : maskWord(word.m, word.s))
 
@@ -90,6 +101,7 @@
         finished = true
         if (attempt === 0) first = $state.snapshot(cur)
         onfinish?.()
+        if (!gone) replayWord(word)
       }, 450)
     }
   }
@@ -98,6 +110,12 @@
     cur.hinted = true
     revealedAt = idx
     pad?.reveal()
+  }
+
+  /** ohne Strichdaten: auf Papier geschrieben, jetzt aufdecken (zählt wie fertig geschrieben) */
+  function revealPaper() {
+    paperRevealed = true
+    replayWord(word)
   }
 
   function tip() {
@@ -122,7 +140,7 @@
     } else if (noData && !paperRevealed) {
       if (isPrimary(k)) {
         consume(e)
-        paperRevealed = true
+        revealPaper()
       }
     } else if (!finished && !noData) {
       if (isPrimary(k)) {
@@ -159,7 +177,7 @@
       <div class="meaning">{prompt}</div>
       <div class="pinyin-row">
         {#if showWord}<span class="hanzi zh fade-in" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>{/if}
-        {#if word.n}<span class="pinyin"><Pinyin n={word.n} /></span>{/if}
+        {#if word.n && (showPinyin || showWord)}<span class="pinyin" class:fade-in={!showPinyin}><Pinyin n={word.n} /></span>{/if}
         <WordSpeak {word} auto />
       </div>
     </div>
@@ -186,13 +204,14 @@
       </div>
     {:else}
       {#key `${attempt}-${idx}`}
-        <WritingPad bind:this={pad} char={chars[idx]} mode="test" {outline} oncomplete={charDone} onerror={() => (noData = true)} />
+        <WritingPad bind:this={pad} char={chars[idx]} mode="test" fit {outline} oncomplete={charDone} onerror={() => (noData = true)} />
       {/key}
     {/if}
   </div>
 
   <div class="q-after">
-    {#if also}<p class="also-line fade-in">{also}</p>{/if}
+    <!-- vorher unsichtbar, aber mit seinem Platz: Die Zeichenfläche ist darauf eingepasst und springt nicht -->
+    {#if also}<p class="also-line" class:fade-in={alsoShown} class:pending={!alsoShown} aria-hidden={!alsoShown}>{also}</p>{/if}
     {#if finished}
       <div class="result fade-in">
         {#if free || !first}
@@ -211,6 +230,9 @@
       <div class="result">
         <button class="btn ghost small" onclick={() => onnext?.()}>Überspringen <kbd class="key">→</kbd></button>
       </div>
+    {:else}
+      <!-- Platz für das Ergebnis schon vorher: Die Zeichenfläche ist darauf eingepasst und springt beim Fertigwerden nicht -->
+      <div class="result" aria-hidden="true"></div>
     {/if}
   </div>
 </div>
@@ -218,7 +240,7 @@
 <div class="dock bottom">
   <div class="dock-inner">
     {#if noData && !paperRevealed}
-      <button class="btn primary" onclick={() => (paperRevealed = true)}>Aufdecken <kbd class="key">↵</kbd></button>
+      <button class="btn primary" onclick={revealPaper}>Aufdecken <kbd class="key">↵</kbd></button>
     {:else if !finished && !noData}
       <button class="btn tip" onclick={tip} aria-label="Tipp: nächsten Strich zeigen" title="Nächsten Strich zeigen (T)">
         <Icon name="bulb" size={22} /> Tipp <kbd class="key">T</kbd>
@@ -313,6 +335,23 @@
   }
   .redo {
     min-height: 40px;
+  }
+  .pending {
+    visibility: hidden;
+  }
+  /* niedriger Bildschirm (kleines Handy mit Browserleisten): etwas enger, damit die Zeichenfläche groß bleibt */
+  @media (max-height: 620px) {
+    .quiz {
+      gap: 8px;
+    }
+    .slot {
+      width: 38px;
+      height: 38px;
+      font-size: 1.55rem;
+    }
+    .meaning {
+      font-size: 1.2rem;
+    }
   }
   /* Querformat: linke Spalte mit größerer Schrift */
   @media (min-width: 900px) and (min-height: 560px) and (orientation: landscape) {

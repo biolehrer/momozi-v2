@@ -9,18 +9,30 @@
   // der Einheit. Die Bewertungen landen wie sonst im Lernstand von „Zeichen üben“; am Ende zählt der Knoten im Pfad als
   // geschafft (XP, Abschluss wie nach einem Training). Diese Runde wird nicht gespeichert: Wer abbricht, macht den
   // Knoten noch einmal, und eine offene Runde unter „Zeichen üben“ bleibt stehen.
-  import { onMount, untrack, type ComponentProps } from 'svelte'
+  // Oben rechts dasselbe Zahnrad wie in Lektionen (components/QuickMenu.svelte): Pinyin-Stufe, „Töne farbig“, Stimme und
+  // „Gerade nicht hören“. Die Pinyin-Stufe wirkt hier nur auf die Abfrage „Schreiben“, wo das Pinyin neben der Bedeutung
+  // als Hilfe steht (bei „Automatisch“ fehlt es bei sicheren Wörtern der Lernkartei und kehrt nach „Nochmal“ für den
+  // Rest der Runde zurück); sonst ist es die gesuchte Antwort oder die Lösung, und neue Wörter zeigen es immer. Wörter
+  // ohne eigene Aufnahme behalten es, weil es dann der einzige Hinweis auf den Klang ist. „Gerade nicht hören“ gilt nur
+  // für diese Runde: Nichts spielt von selbst, die Lautsprecher-Tasten spielen weiter.
+  import { onDestroy, onMount, untrack, type ComponentProps } from 'svelte'
+  import { SvelteSet } from 'svelte/reactivity'
   import CountUp from '../../components/CountUp.svelte'
   import Icon from '../../components/Icon.svelte'
+  import QuickMenu from '../../components/QuickMenu.svelte'
   import Done from '../../components/lesson/Done.svelte'
   import LearnCard from '../../components/zeichen/LearnCard.svelte'
   import RevealQuiz from '../../components/zeichen/RevealQuiz.svelte'
   import ToneQuiz from '../../components/zeichen/ToneQuiz.svelte'
   import WriteQuiz from '../../components/zeichen/WriteQuiz.svelte'
+  import { stopAudio } from '../../lib/audio.svelte'
   import { unitHue } from '../../lib/colors'
   import { lessonRange, nextStepLabel, stepAfter, stepPath } from '../../lib/content'
   import { course } from '../../lib/course.svelte'
   import { levelSummaries, unitJustDone } from '../../lib/progress'
+  import { hearing } from '../../lib/hearing.svelte'
+  import { writePromptPinyin } from '../../lib/pinyin-mode'
+  import { currentPinyin } from '../../lib/pinyin-mode.svelte'
   import { doneLessons, finishNode, progress } from '../../lib/progress.svelte'
   import { back, go, route } from '../../lib/router.svelte'
   import { refreshStreak, streak } from '../../lib/streak.svelte'
@@ -28,7 +40,7 @@
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import { isFlagged, setMark } from '../../lib/zeichen/marks.svelte'
   import { requeue, requeueNear } from '../../lib/zeichen/order'
-  import { preloadWords } from '../../lib/zeichen/speech'
+  import { hasOwnAudio, preloadWords } from '../../lib/zeichen/speech'
   import {
     buildPathSession,
     buildSession,
@@ -45,6 +57,7 @@
   import { deckName, FLAGGED, isReviewedWord } from '../../lib/zeichen/state.svelte'
   import { preloadStrokes } from '../../lib/zeichen/strokes'
   import type { Session, SessionItem } from '../../lib/zeichen/types'
+  import { wordKey, type Word } from '../../lib/types'
 
   /** Zeichen-Knoten im Lernpfad (#/zeichen/pfad?id=…), sonst eine Runde unter „Zeichen üben“ */
   const pathMode = route.path === '/zeichen/pfad'
@@ -58,8 +71,26 @@
   let session = $state<Session | null>(null)
   let busy = false
 
+  /** Zahnrad-Fenster offen: Tasten gehören ihm */
+  let menuOpen = $state(false)
+
+  /** Wörter mit „Nochmal“ in dieser Runde: Bei „Automatisch“ steht ihr Pinyin danach wieder in der Aufgabe */
+  const missed = new SvelteSet<string>()
+
+  /** Pinyin in der Abfrage „Schreiben“ nach der Pinyin-Stufe; ohne eigene Aufnahme immer */
+  function writePinyin(w: Word): boolean {
+    const k = wordKey(w)
+    return writePromptPinyin(currentPinyin(missed), k, hasOwnAudio(k))
+  }
+
+  /** „Gerade nicht hören“ an oder aus: gilt nur für diese Runde, eine laufende Aussprache hört gleich auf */
+  function setHearingPaused(paused: boolean) {
+    hearing.paused = paused
+    if (paused) stopAudio()
+  }
+
   /** Rückgängig: je Schritt der Stand der Runde davor und was in der Datenbank zurückzunehmen ist */
-  type Step = { before: Session } & ({ kind: 'rate'; undo: RatingUndo } | { kind: 'learn'; created: string[] })
+  type Step = { before: Session; missedKey?: string } & ({ kind: 'rate'; undo: RatingUndo } | { kind: 'learn'; created: string[] })
   const steps: Step[] = []
   let canUndo = $state(false)
 
@@ -79,6 +110,7 @@
   const leaveTo = $derived(pathMode ? '/' : session?.deckId ? `/zeichen/deck?id=${encodeURIComponent(session.deckId)}` : '/zeichen')
 
   onMount(async () => {
+    hearing.paused = false
     if (pathMode) {
       if (nodeWords.length) session = await buildPathSession(nodeWords)
       return
@@ -87,6 +119,11 @@
     s ??= await buildSession(route.query.get('deck') ?? undefined)
     session = s
     if (s.items.length) await persist()
+  })
+
+  onDestroy(() => {
+    stopAudio()
+    hearing.paused = false
   })
 
   const item = $derived(session && session.index < session.items.length ? session.items[session.index] : null)
@@ -201,7 +238,10 @@
     try {
       const before = $state.snapshot(session) as Session
       const undo = await rateCard(item.word, item.type, grade)
-      steps.push({ before, kind: 'rate', undo })
+      const key = wordKey(item.word)
+      const missedKey = grade === 1 && !missed.has(key) ? key : undefined
+      if (missedKey) missed.add(missedKey)
+      steps.push({ before, kind: 'rate', undo, missedKey })
       canUndo = true
       if (grade === 1) {
         session.stats.again++
@@ -247,6 +287,7 @@
       const step = steps.pop()!
       if (step.kind === 'rate') await undoRating(step.undo)
       else await undoIntroduced(step.created)
+      if (step.missedKey) missed.delete(step.missedKey)
       session = step.before
       await persist()
       canUndo = steps.length > 0
@@ -262,6 +303,7 @@
 
   // Kürzel für die ganze Übung; die einzelnen Abfragen haben ihre eigenen (lib/zeichen/keys.ts)
   function onKey(e: KeyboardEvent) {
+    if (menuOpen) return
     const k = shortcut(e)
     if (!k) return
     if (k === 'Escape') {
@@ -330,12 +372,18 @@
     <button class="icon-btn small-icon" disabled={!canUndo} onclick={undo} aria-label="Rückgängig" title="Letzten Schritt rückgängig machen (Z)">
       <Icon name="undo" size={22} />
     </button>
+    <QuickMenu
+      bind:open={menuOpen}
+      hearingPaused={hearing.paused}
+      onhearing={setHearingPaused}
+      hearingNote="Nur für diese Runde: Nichts spielt von selbst."
+    />
   </header>
   {#if (node && !pathDone) || session?.deckId || (item && !isReviewedWord(item.word))}
     <p class="deck-label small muted">
       {#if node}Zeichen schreiben{#if nodeRange}{' · '}{nodeRange}{/if}{/if}
       {#if session?.deckId}{deckName(session.deckId)}{/if}
-      {#if item && !isReviewedWord(item.word)}<span class="badge dict" title="Aus dem Wörterbuch, Bedeutung nicht von Hand geprüft">ungeprüft</span>{/if}
+      {#if item && !isReviewedWord(item.word)}<span class="badge dict" title="Aus dem Wörterbuch: Bedeutung nicht von Hand geprüft, mit Absicht ohne Aussprache">ungeprüft</span>{/if}
     </p>
   {/if}
 
@@ -403,7 +451,13 @@
         {#if item.kind === 'learn'}
           <LearnCard word={item.word} ondone={learned} />
         {:else if item.type === 'write'}
-          <WriteQuiz word={item.word} startChar={session.charIndex} onrate={rate} onprogress={charProgress} />
+          <WriteQuiz
+            word={item.word}
+            startChar={session.charIndex}
+            showPinyin={writePinyin(item.word)}
+            onrate={rate}
+            onprogress={charProgress}
+          />
         {:else if item.type === 'tone'}
           <ToneQuiz word={item.word} onrate={rate} />
         {:else}
