@@ -2,9 +2,10 @@
 // Hintergrund in denselben Zwischenspeicher gelegt, den auch der Service Worker nutzt (vite.config.ts,
 // runtimeCaching). Im Lernpfad sind das die aktuelle und die nächste Lektion (App.svelte).
 // Dazu die Seite „Speicher“ (views/Storage.svelte, Optionen → Speicher verwalten): belegten Platz je
-// Zwischenspeicher messen, auf Wunsch alles einer HSK-Stufe für unterwegs laden (Ton und Strichfolgen) und die
-// Zwischenspeicher leeren. Rechenlogik dazu in lib/storage.ts.
+// Zwischenspeicher messen, auf Wunsch alles einer HSK-Stufe für unterwegs laden (Ton und Strichfolgen), nur die Sätze
+// einer Stufe wieder löschen und die Zwischenspeicher leeren. Rechenlogik dazu in lib/storage.ts.
 import { DICT_URL } from './data'
+import { isSentenceFileOf } from './storage'
 
 /** Namen wie in vite.config.ts */
 export const CACHE = { audio: 'm2-audio', audioIndex: 'm2-audio-index', dict: 'm2-dict', strokes: 'm2-strokes' } as const
@@ -190,6 +191,35 @@ export async function measureStorage(): Promise<StorageUse | null> {
     strokeFiles: strokes.files,
     app: app.reduce((sum, c) => sum + c.bytes, 0),
   }
+}
+
+/** Satzaufnahmen mit diesen IDs im Zwischenspeicher (jede Stimme, jede Fassung): Platz und Zahl der Dateien */
+export async function sentenceAudioUse(ids: ReadonlySet<string>): Promise<{ bytes: number; files: number }> {
+  if (!supported() || !ids.size || !(await caches.has(CACHE.audio))) return { bytes: 0, files: 0 }
+  const cache = await caches.open(CACHE.audio)
+  let bytes = 0
+  let files = 0
+  for (const req of await cache.keys()) {
+    if (!isSentenceFileOf(req.url, ids)) continue
+    const r = await cache.match(req)
+    if (r) bytes += await responseBytes(r)
+    files++
+  }
+  return { bytes, files }
+}
+
+/**
+ * Satzaufnahmen mit diesen IDs löschen (Sätze, Gespräche und Podcasts einer Stufe), Wörter und alles andere bleiben;
+ * ein laufendes Laden hält vorher an. Liefert die Zahl der gelöschten Dateien.
+ */
+export async function removeSentenceAudio(ids: ReadonlySet<string>): Promise<number> {
+  if (!supported() || !ids.size || !(await caches.has(CACHE.audio))) return 0
+  stopLoading()
+  if (current) await current
+  const cache = await caches.open(CACHE.audio)
+  let n = 0
+  for (const req of await cache.keys()) if (isSentenceFileOf(req.url, ids) && (await cache.delete(req))) n++
+  return n
 }
 
 /** Speichert der Browser dauerhaft (räumt bei knappem Platz nichts)? null: weiß er nicht zu sagen */
