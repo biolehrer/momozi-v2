@@ -1,6 +1,17 @@
 import { describe, expect, it } from 'vitest'
 import type { MemoryItem } from './memory'
-import { AUTO_AFTER_LESSONS, autoStatus, autoStatusShort, missedWords, pinyinModeOf, pinyinShow, secureWordCount, showsPinyin, type PinyinState } from './pinyin-mode'
+import {
+  AUTO_AFTER_LESSONS,
+  autoStatus,
+  autoStatusShort,
+  missedWords,
+  pinyinModeOf,
+  pinyinShow,
+  secureWordCount,
+  showsPinyin,
+  writePromptPinyin,
+  type PinyinState,
+} from './pinyin-mode'
 
 const item = (key: string, box: number, run = box): MemoryItem => ({ id: `w:${key}`, box, due: 0, seen: box, wrong: 0, last: 0, run })
 const items = new Map([item('你好|ni3 hao3', 4), item('老师|lao3 shi1', 2), item('再见|zai4 jian4', 5, 0)].map((i) => [i.id, i]))
@@ -76,5 +87,19 @@ describe('pinyinModeOf', () => {
     expect(pinyinModeOf({ showPinyin: false })).toBe('aus')
     expect(pinyinModeOf(undefined)).toBe('automatisch')
     expect(pinyinModeOf({ pinyin: 'bunt' })).toBe('automatisch')
+  })
+})
+
+describe('writePromptPinyin', () => {
+  const secure = (key: string) => key !== '你好|ni3 hao3'
+  it('folgt der Pinyin-Stufe, wenn das Wort eine Aufnahme hat', () => {
+    expect(writePromptPinyin(true, '好|hao3', true)).toBe(true)
+    expect(writePromptPinyin(false, '好|hao3', true)).toBe(false)
+    expect(writePromptPinyin((k) => !secure(k), '你好|ni3 hao3', true)).toBe(true)
+    expect(writePromptPinyin((k) => !secure(k), '好|hao3', true)).toBe(false)
+  })
+
+  it('zeigt es ohne eigene Aufnahme immer, auch bei „Aus“', () => {
+    expect(writePromptPinyin(false, '龙卷风|long2 juan3 feng1', false)).toBe(true)
   })
 })

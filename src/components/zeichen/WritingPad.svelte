@@ -8,6 +8,9 @@
   //  mode "learn": Strichfolge wird vorgeführt, danach mit Umriss nachzeichnen (Hinweis nach 1 Fehler)
   //  mode "test":  leeres Kästchen, aus dem Gedächtnis schreiben (Hinweis nach 3 Fehlern oder per Tipp, siehe hint())
   //  mode "view":  Zeichen anzeigen, Animation auf Wunsch
+  // fit: in einer Übungsseite (.practice, app.css) so groß, wie der Inhalt Platz lässt, ohne dass er scrollt – gemessen
+  // an der Scrollfläche .body und dem übrigen Inhalt der Karte (.quiz-layout), neu bei jeder Größenänderung von beidem
+  // (Rückmeldung des Nutzers vom 5.12.2026: Die Karten beim Zeichenlernen ließen sich noch scrollen).
   import HanziWriter from 'hanzi-writer'
   import { onMount } from 'svelte'
   import { isTablet, isWidePractice } from '../../lib/zeichen/layout'
@@ -21,6 +24,7 @@
     outline = false,
     maxSize = 320,
     reserve = 330,
+    fit = false,
     fixedSize,
     oncomplete,
     onerror,
@@ -32,8 +36,10 @@
     maxSize?: number
     /** feste Kantenlänge in px (z. B. mehrere Zeichen nebeneinander) */
     fixedSize?: number
-    /** Platz in px, der vertikal für den Rest der Ansicht frei bleiben soll */
+    /** Platz in px, der vertikal für den Rest der Ansicht frei bleiben soll (ohne fit) */
     reserve?: number
+    /** in die Übungsseite einpassen: so groß, wie neben dem übrigen Inhalt der Karte Platz ist (statt reserve) */
+    fit?: boolean
     oncomplete?: (r: { mistakes: number; hinted: boolean; tips: number }) => void
     onerror?: () => void
   } = $props()
@@ -247,6 +253,9 @@
     if (writer && status === 'ready') void writer.showCharacter({ duration: 0 })
   }
 
+  /** kleinste Fläche, wenn sie eingepasst wird: darunter lässt sich nicht mehr gut zeichnen, dann scrollt lieber der Inhalt */
+  const FIT_MIN = 150
+
   /** Kantenlänge: so groß wie möglich, ohne dass die Ansicht scrollen muss */
   function computeSize(): number {
     if (fixedSize !== undefined) return fixedSize
@@ -255,7 +264,27 @@
       return Math.round(Math.max(240, Math.min(680, wrap.clientWidth, window.innerHeight - 150)))
     }
     const max = isTablet() ? Math.max(maxSize, 600) : maxSize
+    const room = fit ? fitRoom() : null
+    if (room !== null) return Math.round(Math.max(FIT_MIN, Math.min(max, wrap.clientWidth, room)))
     return Math.round(Math.max(200, Math.min(max, wrap.clientWidth, window.innerHeight - reserve)))
+  }
+
+  /** Scrollfläche der Übungsseite und die Karte darin (fit) */
+  function fitParts(): { body: HTMLElement; card: HTMLElement } | null {
+    const body = wrap.closest<HTMLElement>('.practice > .body')
+    const card = wrap.closest<HTMLElement>('.quiz-layout')
+    return body && card ? { body, card } : null
+  }
+
+  /** Höhe, die neben dem übrigen Inhalt der Karte für die Fläche frei ist (null: nicht in einer Übungsseite) */
+  function fitRoom(): number | null {
+    const parts = fitParts()
+    if (!parts) return null
+    const cs = getComputedStyle(parts.body)
+    const inner = parts.body.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom)
+    // alles außer der Fläche selbst: Aufgabe, Abstände, Ergebnis darunter
+    const rest = parts.card.getBoundingClientRect().height - padEl.getBoundingClientRect().height
+    return inner - rest
   }
 
   // Drehen des Tablets / Fenstergröße ändern: Fläche mitwachsen lassen
@@ -265,7 +294,8 @@
     frame = requestAnimationFrame(() => {
       if (!writer || destroyed || fixedSize !== undefined) return
       const next = computeSize()
-      if (Math.abs(next - size) < 4) return
+      // kleiner wird die Fläche schon um 1 px (sonst bliebe ein Rest zum Scrollen), größer erst ab 4 px
+      if (next === size || (next > size && next - size < 4)) return
       size = next
       writer.updateDimensions({ width: next, height: next, padding: Math.round(next * 0.07) })
     })
@@ -273,6 +303,14 @@
 
   onMount(() => {
     size = computeSize()
+    // eingepasst: neu messen, wenn sich die Scrollfläche (Drehen, Fenstergröße) oder die Karte ändert (etwa weitere
+    // Bedeutungen nach dem Schreiben). Wächst die Karte nur um die Fläche selbst, bleibt das Ergebnis gleich.
+    const parts = fit ? fitParts() : null
+    const observer = parts && typeof ResizeObserver === 'function' ? new ResizeObserver(onResize) : null
+    if (parts) {
+      observer?.observe(parts.body)
+      observer?.observe(parts.card)
+    }
     writer = HanziWriter.create(host, char, {
       width: size,
       height: size,
@@ -301,6 +339,7 @@
     const touchTypes = mode === 'view' ? [] : (['touchstart', 'touchmove', 'touchend', 'touchcancel'] as const)
     for (const t of touchTypes) window.addEventListener(t, onTouch, touchOpts)
     return () => {
+      observer?.disconnect()
       for (const t of touchTypes) window.removeEventListener(t, onTouch, touchOpts)
       destroyed = true
       cancelAnimationFrame(frame)
