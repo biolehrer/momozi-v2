@@ -4,7 +4,7 @@ import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
 import { dueOf, isListening, itemsOf, type Exercise } from './exercises'
 import { learnedContent } from '../grammar'
-import { planForLesson, planForPlacement, planForReview, planForTraining, splitItems, type CourseIndex } from './setup'
+import { planForLesson, planForPlacement, planForReview, planForTraining, splitItems, variantRotation, type CourseIndex } from './setup'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
@@ -440,5 +440,72 @@ describe('Gerade nicht hören', () => {
     ]
     for (const plan of rounds) for (const e of plan) expect('silent' in e && !!e.silent).toBe(isListening(e))
     expect(rounds[0].some(isListening)).toBe(true)
+  })
+})
+
+describe('Abwandlungen', () => {
+  // l2 bekommt Abwandlungen: v1 zu s2 im ersten Teil, v2 zu s2 und v3 zu s3 im zweiten
+  const withVariants: Sentence[] = [
+    { id: 'v1', zh: '你是老师。', words: ['你|ni3', '是|shi4', '老师|lao3 shi1'], spoken: 'ni3/shi4/lao3 shi1 .', de: 'Du bist Lehrer.', of: 's2' },
+    { id: 'v2', zh: '你好，我是老师。', words: ['你好|ni3 hao3', '我|wo3', '是|shi4', '老师|lao3 shi1'], spoken: 'ni2 hao3 , wo3/shi4/lao3 shi1 .', de: 'Hallo, ich bin Lehrer.', of: 's2' },
+    { id: 'v3', zh: '你是学生。', words: ['你|ni3', '是|shi4', '学生|xue2 sheng1'], spoken: 'ni3/shi4/xue2 sheng1 .', de: 'Du bist Schüler.', of: 's3' },
+  ]
+  const varFiles: LessonFile[] = [
+    {
+      ...files[0],
+      units: [
+        {
+          ...files[0].units[0],
+          lessons: files[0].units[0].lessons.map((l) =>
+            l.id === 'l2'
+              ? { ...l, variants: ['v1', 'v2', 'v3'], parts: [{ words: ['我|wo3', '是|shi4', '老师|lao3 shi1'], sentences: ['s2'], variants: ['v1'] }, { words: ['学生|xue2 sheng1'], practice: ['s3'], review: ['s1'], variants: ['v2', 'v3'] }] }
+              : l,
+          ),
+        },
+        files[0].units[1],
+      ],
+    },
+  ]
+  const varCourse: CourseIndex = { ...course, path: buildPath(varFiles), sentences: new Map([...sentences, ...withVariants.map((s): [string, Sentence] => [s.id, s])]) }
+  const seen = (id: string, n: number): MemoryItem => ({ ...item(id, NOW - 1), seen: n })
+
+  it('kommen im Teil, in dem sie stehen, einmal dran und zählen für ihren Satz', () => {
+    for (let seed = 1; seed <= 10; seed++) {
+      const plan = planForLesson(varCourse, 1, [], NOW, audio, seed, 1)
+      for (const id of ['v2', 'v3']) {
+        const ex = plan.filter((e) => 'id' in e && e.id === id)
+        expect(ex).toHaveLength(1)
+        expect(itemsOf(ex[0])).toEqual([`s:${withVariants.find((v) => v.id === id)!.of}`])
+      }
+    }
+    // s2 aus dem ersten Teil kommt im zweiten wieder, nach einer Runde mit ihm als Abwandlung
+    const shown = (seed: number) =>
+      planForLesson(varCourse, 1, [seen('s:s2', 1)], NOW, audio, seed, 1).flatMap((e) => ('id' in e && ['s2', 'v1'].includes(e.id) ? [e.id] : []))
+    for (let seed = 1; seed <= 10; seed++) expect(shown(seed)).not.toContain('s2')
+    expect([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].some((seed) => shown(seed).includes('v1'))).toBe(true)
+  })
+
+  it('wechseln sich beim Wiederholen mit ihrem Satz ab, je Runde, in der man ihn geübt hat; nur erreichte', () => {
+    const rotate = (items: MemoryItem[], lesson: number, part?: number) => variantRotation(varCourse, items, lesson, part)!
+    // vor Lektion l2 kennt man keine Abwandlung, im ersten Teil nur v1
+    expect(rotate([seen('s:s2', 1)], 1, -1)('s2', new Set())).toBe('s2')
+    expect(rotate([seen('s:s2', 1)], 1, 0)('s2', new Set())).toBe('v1')
+    // danach der Reihe nach: s2, v1, v2, s2 …
+    expect([0, 1, 2, 3].map((n) => rotate([seen('s:s2', n)], 3)('s2', new Set()))).toEqual(['s2', 'v1', 'v2', 's2'])
+    // nie eine, die schon in der Runde ist
+    expect(rotate([seen('s:s2', 1)], 3)('s2', new Set(['v1']))).toBe('v2')
+    expect(rotate([seen('s:s2', 1)], 3)('s2', new Set(['v1', 'v2']))).toBe('s2')
+    // Sätze ohne Abwandlung bleiben, wie sie sind; ein Kurs ohne Abwandlungen braucht keinen Wechsel
+    expect(rotate([], 3)('s1', new Set())).toBe('s1')
+    expect(variantRotation(course, [], 3)).toBeUndefined()
+  })
+
+  it('freie Wiederholung zeigt eine fällige Abwandlung, eingetragen wird ihr Satz', () => {
+    const items = [seen('s:s3', 1)]
+    const plan = planForReview(varCourse, 3, items, NOW, audio, 1)
+    const shown = plan.filter((e) => 'id' in e && (e.id === 's3' || e.id === 'v3'))
+    expect(shown.length).toBeGreaterThan(0)
+    expect(shown.every((e) => 'id' in e && e.id === 'v3')).toBe(true)
+    expect(shown.flatMap(itemsOf).every((id) => id === 's:s3')).toBe(true)
   })
 })

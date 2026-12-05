@@ -25,6 +25,7 @@
 //   - Pinyin über den chinesischen Stellen der Grammatiktexte (src/lib/zh-text.ts): Pinyin in Klammern passt zu den
 //     Zeichen; jede Stelle hat eindeutiges Pinyin, außer 儿 allein (gemeint ist das Zeichen als Endung)
 import {
+  BUILD_WORDS_MIN,
   EXTRA_KINDS,
   GRAMMAR_OWN_SENTENCES_MIN,
   insertKind,
@@ -289,7 +290,8 @@ export function isPermutationOf(plain: string, pieces: readonly string[]): boole
   return go(0)
 }
 
-const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'alt']
+/** `of` nur bei Abwandlungen (variants einer Lektion): der Lern- oder Übungssatz, zu dem sie gehört */
+const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'alt', 'of']
 /**
  * Höchstzahl der Absätze einer Kultur-Karte zum Lesen: Sie ist ein kurzer Einschub zwischen den Übungen, kein Text zum
  * Durcharbeiten (Wunsch des Nutzers: Kultur kurz und knapp)
@@ -308,7 +310,7 @@ const SCENE_MAX = 100
 const GOAL_MAX = 130
 /** Lernziel einer Einheit (Unit.goal): ein, zwei Sätze */
 const UNIT_GOAL_MAX = 160
-const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'write', 'drills', 'parts', 'reviewed']
+const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra', 'grammar', 'sentences', 'practice', 'review', 'variants', 'write', 'drills', 'parts', 'reviewed']
 const KINDS = ['neu', 'wiederholung', 'test']
 /** Training, Geschichte und Podcast haben keine eigenen Listen */
 const NODE_FIELDS = ['id', 'title', 'goal', 'kind', 'reviewed']
@@ -365,6 +367,8 @@ function checkSentenceForm(o: Obj, words: ReadonlyMap<string, Word>, fields: rea
   p.push(...checkGermanText('note', o.note, false))
   const alt = stringList(o, 'alt', false)
   p.push(...alt.problems)
+  if (o.of !== undefined && (typeof o.of !== 'string' || !o.of.trim())) p.push('of ist keine Satz-ID')
+  else if (o.of === o.id) p.push('of nennt den Satz selbst')
   if (!wl.list.length || p.some((x) => x.startsWith('zh') || x.startsWith('spoken'))) return p
   p.push(...checkBreakdown(zh, wl.list, words))
   if (typeof o.spoken === 'string') p.push(...checkSpoken({ zh, words: wl.list, spoken: o.spoken }, words))
@@ -417,7 +421,7 @@ function checkLessonForm(o: Obj, today: string): Problems {
   if (typeof o.scene === 'string' && [...o.scene].length > SCENE_MAX) p.push(`scene ist länger als ${SCENE_MAX} Zeichen`)
   if (!KINDS.includes(o.kind as string)) p.push(`kind muss neu, wiederholung, test, ${NODE_KINDS.join(', ')} sein`)
   for (const key of ['words', 'grammar', 'sentences', 'practice', 'review']) p.push(...stringList(o, key, true).problems)
-  for (const key of ['extra', 'write']) p.push(...stringList(o, key, false).problems)
+  for (const key of ['extra', 'variants', 'write']) p.push(...stringList(o, key, false).problems)
   if (o.drills !== undefined) {
     if (!Array.isArray(o.drills)) p.push('drills ist keine Liste')
     else
@@ -1061,6 +1065,8 @@ export function checkCourse(input: CourseInput): CourseReport {
   const known = new Set<string>()
   const wordIntro = new Map<string, string>()
   const sentenceIntro = new Map<string, number>()
+  /** Abwandlungen (variants): in welcher Lektion sie stehen */
+  const variantIntro = new Map<string, number>()
   const grammarIntro = new Map<string, number>()
   let unreviewed = 0
   let firstUnreviewed = ''
@@ -1211,6 +1217,31 @@ export function checkCourse(input: CourseInput): CourseReport {
       if (before !== undefined) c.one(where, `Satz „${id}“ wird schon in ${path[before].lesson.id} eingeführt`)
       else sentenceIntro.set(id, idx)
       if (Array.isArray(entry.s.words)) c.add(`${where} ${id}`, checkOnlyKnownWords(entry.s.words, known))
+      if (entry.s.of !== undefined) c.one(`${where} ${id}`, `Lern- und Übungssätze haben kein of („${String(entry.s.of)}“): of nur bei Abwandlungen (variants)`)
+    }
+    // Abwandlungen (variants): je eine an einem Lern- oder Übungssatz dieser Lektion (of), dessen Muster sie mit anderen
+    // Wörtern oder anders gebaut wiederholt. Sie kommt in ihrem Teil einmal dran und danach im Wechsel mit ihrem Satz
+    // (src/lib/lesson/setup.ts, variantRotation); in der Lernkartei zählt sie für ihn. Darum: nur gelernte Wörter, ein
+    // echter Satz zum Bauen, eigene deutsche Übersetzung (gilt für alle Sätze, siehe oben)
+    const own = new Set(introducedSentencesOf(L))
+    for (const id of L.variants ?? []) {
+      const entry = sentences.get(id)
+      if (!entry) {
+        c.one(where, `Abwandlung „${id}“ gibt es nicht`)
+        continue
+      }
+      const vw = `${where} ${id}`
+      if (own.has(id) || L.review.includes(id)) c.one(where, `„${id}“ steht unter variants und zugleich unter sentences, practice oder review`)
+      const before = variantIntro.get(id)
+      if (before !== undefined) c.one(where, `Abwandlung „${id}“ steht schon in ${path[before].lesson.id}`)
+      else variantIntro.set(id, idx)
+      const base = entry.s.of
+      if (base === undefined) c.one(vw, 'Abwandlung ohne of: Zu welchem Lern- oder Übungssatz dieser Lektion gehört sie?')
+      else if (typeof base === 'string' && !own.has(base)) c.one(vw, `of „${base}“ ist kein Lern- oder Übungssatz dieser Lektion (sentences oder practice)`)
+      if (Array.isArray(entry.s.words)) {
+        c.add(vw, checkOnlyKnownWords(entry.s.words, known))
+        if (entry.s.words.length < BUILD_WORDS_MIN) c.one(vw, `Abwandlung hat weniger als ${BUILD_WORDS_MIN} Wörter – beim Satzbau gäbe es nichts zu bauen`)
+      }
     }
     // Grammatik
     for (const g of L.grammar) {
@@ -1225,6 +1256,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       for (const ex of Array.isArray(entry.g.examples) ? entry.g.examples : []) {
         const at = sentenceIntro.get(ex)
         if (!sentences.has(ex)) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ gibt es nicht`)
+        else if (sentences.get(ex)!.s.of !== undefined) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ ist eine Abwandlung: Beispiele sind Lernsätze`)
         else if (at === undefined || at > idx) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ ist in ${L.id} noch nicht eingeführt`)
       }
     }
@@ -1267,9 +1299,11 @@ export function checkCourse(input: CourseInput): CourseReport {
       const parts = partsOf(L)
       const wordPart = new Map<string, number>()
       const grammarPart = new Map<string, number>()
+      const sentencePart = new Map<string, number>()
       parts.forEach((part, i) => {
         for (const k of newWordsOf(part)) wordPart.set(k, i)
         for (const g of part.grammar) grammarPart.set(g, i)
+        for (const id of introducedSentencesOf(part)) sentencePart.set(id, i)
       })
       const partKnown = new Set(knownBeforeLesson)
       parts.forEach((part, i) => {
@@ -1285,11 +1319,21 @@ export function checkCourse(input: CourseInput): CourseReport {
         }
         for (const d of part.drills)
           for (const k of d.wrong) if (later(k)) c.one(pw, `Lücke in „${d.s}“: Ablenker „${k}“ wird erst in Teil ${wordPart.get(k)! + 1} eingeführt`)
+        // Abwandlungen: nur Wörter bis zu ihrem Teil, und erst ab dem Teil ihres Satzes (sie wandeln ihn ab)
+        for (const id of part.variants) {
+          const s = sentences.get(id)?.s
+          for (const k of new Set(Array.isArray(s?.words) ? s.words : []))
+            if (later(k)) c.one(pw, `Abwandlung „${id}“ nutzt „${k}“, das erst in Teil ${wordPart.get(k)! + 1} eingeführt wird`)
+          const at = typeof s?.of === 'string' ? sentencePart.get(s.of) : undefined
+          if (at !== undefined && at > i) c.one(pw, `Abwandlung „${id}“ kommt vor ihrem Satz „${s!.of}“ (Teil ${at + 1})`)
+        }
       })
     }
     // Wiederholung: nur früher Eingeführtes
     for (const id of L.review) {
       if (!sentences.has(id)) c.one(where, `review: Satz „${id}“ gibt es nicht`)
+      else if (sentences.get(id)!.s.of !== undefined)
+        c.one(where, `review: „${id}“ ist eine Abwandlung – sie kommt mit ihrem Satz „${String(sentences.get(id)!.s.of)}“ von selbst wieder, review nennt den Satz`)
       else {
         const at = sentenceIntro.get(id)
         if (at === undefined || at >= idx) c.one(where, `review: Satz „${id}“ wird erst später eingeführt`)
@@ -1301,6 +1345,7 @@ export function checkCourse(input: CourseInput): CourseReport {
     ;(L.drills ?? []).forEach((d: Drill, i) => {
       const dw = `${where} drills[${i}]`
       const s = sentences.get(d.s)?.s
+      if (s?.of !== undefined) return c.one(dw, `„${d.s}“ ist eine Abwandlung: Lücken nur in Lern-, Übungs- und Wiederholungssätzen`)
       if (!usable.has(d.s) || !s) return c.one(dw, `Satz „${d.s}“ gehört nicht zu dieser Lektion (sentences, practice oder review)`)
       const right = Array.isArray(s.words) ? s.words[d.gap] : undefined
       if (!right) return c.one(dw, `gap ${d.gap} liegt außerhalb des Satzes`)
@@ -1341,7 +1386,11 @@ export function checkCourse(input: CourseInput): CourseReport {
     notes.push(`${n} ${n === 1 ? 'Training, Geschichte, Gespräch oder Podcast' : 'Trainings, Geschichten, Gespräche oder Podcasts'} ohne Prüfvermerk: ${ids}`)
   }
 
-  for (const [id, { file }] of sentences) if (!sentenceIntro.has(id)) c.one(`${file} ${id}`, 'Satz wird in keiner Lektion eingeführt (sentences oder practice)')
+  for (const [id, { file, s }] of sentences) {
+    if (sentenceIntro.has(id) || variantIntro.has(id)) continue
+    if (s.of !== undefined) c.one(`${file} ${id}`, `Abwandlung steht in keiner Lektion unter variants (in der Lektion von „${String(s.of)}“ eintragen)`)
+    else c.one(`${file} ${id}`, 'Satz wird in keiner Lektion eingeführt (sentences oder practice)')
+  }
   for (const [id, { file }] of grammar) if (!grammarIntro.has(id)) c.one(`${file} ${id}`, 'Grammatikpunkt wird in keiner Lektion eingeführt')
 
   if (unreviewed) notes.push(`${unreviewed} Lektion${unreviewed === 1 ? '' : 'en'} ohne Prüfvermerk, ab ${firstUnreviewed} erscheint nichts in der App`)

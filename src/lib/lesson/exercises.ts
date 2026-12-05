@@ -20,10 +20,13 @@ export type Exercise =
   /** Grammatikpunkt erklären (keine Abfrage) */
   /** Grammatik erklären; `example`: der eine Beispielsatz auf der Karte (die übrigen Lernsätze werden danach gebaut) */
   | { kind: 'grammar'; id: string; example?: string }
-  /** Satz aus Wort-Bausteinen bauen (mit Ablenkern) – nach der deutschen Übersetzung oder nach dem Gehörten */
-  | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[]; silent?: Exercise; due?: DueMark }
+  /**
+   * Satz aus Wort-Bausteinen bauen (mit Ablenkern) – nach der deutschen Übersetzung oder nach dem Gehörten. `of` (wie
+   * bei translate): der Satz ist eine Abwandlung dieses Satzes und zählt in der Lernkartei für ihn (itemsOf)
+   */
+  | { kind: 'build'; id: string; prompt: 'de' | 'audio'; tiles: string[]; of?: string; silent?: Exercise; due?: DueMark }
   /** deutsche Übersetzung wählen – zum chinesischen Satz oder zum Gehörten */
-  | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[]; silent?: Exercise; due?: DueMark }
+  | { kind: 'translate'; id: string; prompt: 'zh' | 'audio'; options: string[]; of?: string; silent?: Exercise; due?: DueMark }
   /** Lücke füllen (feste Ablenker aus den Lerninhalten) */
   | { kind: 'gap'; id: string; gap: number; options: string[] }
   /** Wort nachsprechen (lib/lesson/speak.ts): überspringbar, ohne Wertung; nur still als Schwäche in der Lernkartei */
@@ -85,7 +88,10 @@ export function formOf(e: Exercise): string | undefined {
   }
 }
 
-/** Was eine Übung abfragt – dafür wird das Ergebnis in der Lernkartei eingetragen */
+/**
+ * Was eine Übung abfragt – dafür wird das Ergebnis in der Lernkartei eingetragen. Eine Abwandlung (`of`) zählt für ihren
+ * Satz: Sie bringt Abwechslung, aber keinen eigenen Eintrag, der fällig würde.
+ */
 export function itemsOf(e: Exercise): ItemId[] {
   switch (e.kind) {
     case 'word-choice':
@@ -95,6 +101,7 @@ export function itemsOf(e: Exercise): ItemId[] {
       return e.keys.map(wordItem)
     case 'build':
     case 'translate':
+      return [sentenceItem(e.of ?? e.id)]
     case 'gap':
       return [sentenceItem(e.id)]
     default:

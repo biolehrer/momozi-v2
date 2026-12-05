@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Sentence } from '../../src/lib/content.ts'
 import type { Exercise } from '../../src/lib/lesson/exercises.ts'
-import { buildProblem, runProblem } from './plan-rules.ts'
+import { buildProblem, runProblem, variantProblem } from './plan-rules.ts'
 
 const SENTENCES = new Map<string, Pick<Sentence, 'id' | 'words'>>([
   ['s1', { id: 's1', words: ['你好|ni3 hao3'] }],
@@ -40,5 +40,16 @@ describe('Bilden am Stück', () => {
     expect(runProblem([t('s2'), b('s2'), b('s3'), g('s1'), t('s1'), b('s1'), b('s2'), b('s3'), b('s4')])).toBe(
       '4-mal Bilden am Stück (Übung 6 bis 9 von 9), höchstens 2',
     )
+  })
+})
+
+describe('Abwandlungen im Teil', () => {
+  it('jede Abwandlung des Teils kommt dran, in welcher Form auch immer; sonst werden die fehlenden genannt', () => {
+    expect(variantProblem([t('s2'), b('v1'), t('v2')], ['v1', 'v2'])).toBeNull()
+    expect(variantProblem([t('s2'), g('v1')], [])).toBeNull()
+    expect(variantProblem([t('s2'), b('v1')], ['v1', 'v2'])).toBe(
+      'Abwandlung „v2“ kommt nicht dran, die Richtzeit des Teils reicht nicht: weniger Abwandlungen oder in einen späteren Teil',
+    )
+    expect(variantProblem([t('s2'), g('v1')], ['v1', 'v2'])).toMatch(/^Abwandlungen „v1“, „v2“ kommen nicht dran/)
   })
 })
