@@ -17,6 +17,7 @@
   import { progress } from '../lib/progress.svelte'
   import { go } from '../lib/router.svelte'
   import { SKILL_AREAS, weakestAreas } from '../lib/weak-areas'
+  import { MediaQuery } from 'svelte/reactivity'
 
   const data = course.data!
 
@@ -28,6 +29,14 @@
 
   /** Bereiche, die gerade am schwersten fallen (einer, bei fast gleichem Stand zwei) */
   const weak = $derived(weakestAreas(progress.items.values()))
+  /**
+   * Flachere Kacheln, damit die Seite ohne Scrollen über die Tab-Leiste passt: am kleinen Handy (iPhone SE im Browser,
+   * 375 × 548) immer, am iPhone im Browser (390 × 664), sobald der Hinweis darunter steht, was am schwersten fällt
+   */
+  const small = new MediaQuery('max-height: 620px')
+  const short = new MediaQuery('max-height: 700px')
+  const compact = $derived(small.current || (short.current && weak.length > 0))
+
   /** „bei 7 Wörtern und 5 Sätzen“ */
   const weakItems = (w: number, s: number) =>
     `bei ${[w ? count(w, 'Wort', 'Wörtern') : '', s ? count(s, 'Satz', 'Sätzen') : ''].filter(Boolean).join(' und ')}`
@@ -51,7 +60,7 @@
 
 <Header title="Üben" />
 
-<div class="page no-dock">
+<div class="page no-dock hub-page" class:compact>
   <div class="hub">
     <!-- großer Knopf: Wiederholung der Lernkartei; ohne Fälliges ruhiger, ohne Einträge gesperrt -->
     <button class="review tint hue-5" class:quiet={!due} disabled={!hasItems} onclick={() => go('/wiederholen')}>
@@ -67,13 +76,15 @@
         <span class="weak-icon" aria-hidden="true"><Icon name="bulb" size={18} /></span>
         {#if weak.length === 1}
           <span
-            >Gerade am schwersten: <strong>{SKILL_AREAS[weak[0].area].name}</strong> ({weakItems(weak[0].words, weak[0].sentences)}). Die
-            Wiederholung übt sie gezielt so.</span
+            >Gerade am schwersten: <strong>{SKILL_AREAS[weak[0].area].name}</strong> ({weakItems(weak[0].words, weak[0].sentences)}).<span
+              class="weak-more"> Die Wiederholung übt sie gezielt so.</span
+            ></span
           >
         {:else}
           <span
-            >Gerade am schwersten: <strong>{SKILL_AREAS[weak[0].area].name}</strong> und <strong>{SKILL_AREAS[weak[1].area].name}</strong>. Die
-            Wiederholung übt das gezielt.</span
+            >Gerade am schwersten: <strong>{SKILL_AREAS[weak[0].area].name}</strong> und <strong>{SKILL_AREAS[weak[1].area].name}</strong>.<span
+              class="weak-more"> Die Wiederholung übt das gezielt.</span
+            ></span
           >
         {/if}
       </p>
@@ -111,6 +122,11 @@
 </div>
 
 <style>
+  /* Die Seite passt ohne Scrollen auf den Bildschirm wie eine App: unten nur Platz für die Tab-Leiste und etwas Luft;
+     an kleinen Handys werden Knopf und Kacheln flacher (siehe unten) */
+  .hub-page {
+    padding-bottom: calc(var(--tabbar-space) + 12px);
+  }
   .hub {
     max-width: 560px;
     margin: 0 auto;
@@ -286,6 +302,69 @@
     line-height: 1.35;
     color: var(--muted);
   }
+  /* flach (compact, siehe oben): Symbol neben dem Titel, weniger Rand, der Nachsatz des Hinweises fällt weg */
+  .compact {
+    padding-top: 6px;
+    padding-bottom: calc(var(--tabbar-space) + 6px);
+  }
+  .compact .review {
+    min-height: 0;
+    gap: 12px;
+    padding: 12px 14px 14px 14px;
+  }
+  .compact .review-icon {
+    width: 46px;
+    height: 46px;
+  }
+  .compact .review-title {
+    font-size: 1.2rem;
+  }
+  .compact .review-sub {
+    font-size: 0.88rem;
+  }
+  .compact .weak-line {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    line-height: 1.35;
+  }
+  /* der Nachsatz fällt hier weg, der Hinweis bleibt bei höchstens zwei Zeilen */
+  .compact .weak-more {
+    display: none;
+  }
+  .compact .tiles {
+    gap: 8px;
+    margin-top: 8px;
+  }
+  /* Symbol neben dem Titel statt darüber, die Beschreibung darunter über die ganze Breite */
+  .compact .tile {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 6px 8px;
+    min-height: 0;
+    padding: 12px;
+  }
+  .compact .tile-icon {
+    width: 38px;
+    height: 38px;
+    margin-bottom: 0;
+  }
+  .compact .tile-sub {
+    grid-column: 1 / -1;
+    align-self: start;
+  }
+  .compact .marks {
+    padding: 0 6px;
+    font-size: 0.85rem;
+  }
+  .compact .hanzi {
+    font-size: 1.35rem;
+  }
+  .compact .tile-sub {
+    font-size: 0.8rem;
+    line-height: 1.3;
+  }
+
   @media (hover: hover) and (pointer: fine) {
     .review:not(:disabled):hover {
       filter: brightness(1.05);

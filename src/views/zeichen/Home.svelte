@@ -183,12 +183,13 @@
 </div>
 
 <style>
+  /* Die Seite passt ohne Scrollen auf den Bildschirm wie eine App: unten genau Platz für das Dock (12 + „Frei zeichnen“ 40
+     + 6 + Knopf 56 + 12) und etwas Luft; an kleinen Handys rückt der Lernstand enger zusammen (siehe unten) */
   .home {
     display: flex;
     flex-direction: column;
     gap: 14px;
-    /* Platz für „Frei zeichnen“ über dem Knopf unten */
-    padding-bottom: calc(var(--tabbar-space) + 160px);
+    padding-bottom: calc(var(--tabbar-space) + 138px);
   }
   .stand {
     display: flex;
@@ -275,15 +276,28 @@
     flex: 1;
     min-width: 0;
   }
+  /* eine Zeile, was nicht passt, läuft weich aus: so bleibt die Höhe der Karte gleich, egal wie lang die Wörter sind */
   .next {
     flex: 1;
     min-width: 0;
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: baseline;
-    gap: 2px 12px;
+    gap: 12px;
+    overflow: hidden;
+    white-space: nowrap;
     font-size: 1.55rem;
     line-height: 1.2;
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+  }
+  .w,
+  .more {
+    flex: none;
+  }
+  .decks {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
   .more {
     font-size: 1rem;
@@ -348,6 +362,49 @@
   @media (hover: hover) and (pointer: fine) {
     .sketch:hover {
       color: var(--ink);
+    }
+  }
+
+  /* kleine Handys (iPhone SE im Browser, 375 × 548): alles enger, damit nichts unter dem Dock verschwindet */
+  @media (max-height: 620px) {
+    .home {
+      padding-top: 6px;
+      padding-bottom: calc(var(--tabbar-space) + 122px);
+    }
+    .stand {
+      padding: 10px 14px 12px;
+    }
+    .figure {
+      margin-top: 8px;
+    }
+    .big {
+      font-size: 2.6rem;
+    }
+    .split {
+      margin-top: 10px;
+      height: 8px;
+    }
+    .legend {
+      margin-top: 8px;
+      gap: 4px 12px;
+    }
+    .rows {
+      margin-top: 10px;
+    }
+    .line {
+      padding-top: 8px;
+    }
+    .next {
+      font-size: 1.35rem;
+    }
+    .tall :global(.dock-inner) {
+      gap: 2px;
+    }
+    .tall {
+      padding-top: 6px;
+    }
+    .sketch {
+      min-height: 36px;
     }
   }
 </style>

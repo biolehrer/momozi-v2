@@ -4,6 +4,7 @@
 // auf.
 import { State } from 'ts-fsrs'
 import { tonesOf } from '../pinyin.ts'
+import { seedFrom } from '../rng.ts'
 import { wordKey, type Word } from '../types.ts'
 import { orderPathRound, orderSession, type DueCard, type PathFresh } from './order.ts'
 import { QUIZ_TYPES, type CardRecord, type QuizType, type SessionItem } from './types.ts'
@@ -72,6 +73,17 @@ export function uniteWords(lists: Iterable<readonly Word[]>): Word[] {
   return out
 }
 
+/**
+ * Neue Wörter gemischt statt in Listenreihenfolge (sonst kämen in HSK 1 erst 爱, 八, 爸爸 … und in eigenen Decks alles
+ * von oben nach unten). Jedes Wort bekommt aus Tag und Schlüssel einen festen Platz: Der Überblick („Als Nächstes“)
+ * und die Runde zeigen am selben Tag dieselben Wörter in derselben Reihenfolge, und ein gelerntes Wort verschiebt die
+ * übrigen nicht. Am nächsten Tag ist neu gemischt.
+ */
+export function mixNew(words: readonly Word[], day: string): Word[] {
+  const rank = new Map(words.map((w) => [w, seedFrom(`${day}|${wordKey(w)}`)]))
+  return [...words].sort((a, b) => rank.get(a)! - rank.get(b)! || (wordKey(a) < wordKey(b) ? -1 : 1))
+}
+
 export interface PlanOptions {
   enabled: Record<QuizType, boolean>
   /** so viele neue Wörter kommen dazu (Tageslimit abzüglich der heute schon eingeführten; Infinity für ein Deck) */
@@ -100,7 +112,7 @@ function isSecure(cards: readonly (CardRecord | undefined)[]): boolean {
   return cards.length > 0 && cards.every((c) => !!c && c.fsrs.state === State.Review && c.fsrs.stability >= SECURE_DAYS)
 }
 
-/** Fällige Karten und neue Wörter; ausgeblendete Wörter sind vorher herausgefiltert */
+/** Fällige Karten und neue Wörter (gemischt, mixNew); ausgeblendete Wörter sind vorher herausgefiltert */
 function collect(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>, o: PlanOptions) {
   const end = endOfDay(o.now)
   const due: DueCard[] = []
@@ -122,7 +134,7 @@ function collect(words: readonly Word[], cards: ReadonlyMap<string, CardRecord>,
       }
     })
   }
-  return { due, fresh, secure }
+  return { due, fresh: mixNew(fresh, dayString(new Date(o.now))), secure }
 }
 
 /** Überblick: fällige Karten, neue Wörter für heute, gelernte Wörter */
@@ -139,7 +151,7 @@ export function overviewOf(words: readonly Word[], cards: ReadonlyMap<string, Ca
   }
 }
 
-/** Karten einer Übungsrunde: fällige zuerst nach Fälligkeit, neue Wörter dazwischen (orderSession) */
+/** Karten einer Übungsrunde: fällige zuerst nach Fälligkeit, neue Wörter gemischt dazwischen (orderSession) */
 export function planSession(
   words: readonly Word[],
   cards: ReadonlyMap<string, CardRecord>,
