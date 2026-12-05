@@ -1,5 +1,6 @@
 // Geschichte und Gespräch lesen (später auch hören): erst der Text für sich, dann jede Aufgabe einzeln, in der
-// Reihenfolge der Daten (Verständnisfragen, Lücke, Reihenfolge, Wortpaare); im Gespräch je Sprecher eine Seite für die
+// Reihenfolge der Daten (Verständnisfragen, Lücke, Reihenfolge, Wortpaare, im Gespräch und im Podcast auch „Was hörst du?“
+// und „Wer sagt das?“); im Gespräch je Sprecher eine Seite für die
 // Sprechblasen. Beim Lesen deckt Antippen eines Wortes erst sein fehlendes Pinyin auf, dann seine Bedeutung: höchstens
 // WORD_HELPS Worthilfen je Text, jede zählt als Fehler. Ganze Sätze übersetzt gibt es erst nach den Aufgaben zum
 // Nachlesen (Antippen einer Zeile). Im Rollenspiel wählen die Lernenden an Zeilen ihrer Rolle aus drei Antworten, was
@@ -12,6 +13,18 @@ import { shuffle, type Rng } from './rng.ts'
 export function gapChoices(task: Pick<TextGap, 'gap' | 'wrong'>, line: Pick<TextLine, 'words'>, rng: Rng): { right: string; options: string[] } {
   const right = line.words[task.gap]
   return { right, options: shuffle([right, ...task.wrong], rng) }
+}
+
+/** so viele Übersetzungen stehen bei „Was hörst du?“ zur Wahl */
+export const HEAR_OPTIONS = 3
+
+/**
+ * Was hörst du?: aus den Zeilen der Aufgabe eine, die gespielt wird (bei jedem Durchgang zufällig), dazu die Zeilen, deren
+ * Übersetzungen zur Wahl stehen: die gespielte und zwei andere aus der Aufgabe, gemischt
+ */
+export function hearChoices(lines: readonly string[], rng: Rng): { line: string; options: string[] } {
+  const [line, ...rest] = shuffle(lines, rng)
+  return { line, options: shuffle([line, ...rest.slice(0, HEAR_OPTIONS - 1)], rng) }
 }
 
 /** Reihenfolge: die Zeilen gemischt, aber nie schon in der richtigen Reihenfolge (sonst um eins verschoben) */

@@ -23,12 +23,19 @@
   // kommt wie in den Lektionen als Fenster von unten (FeedbackSheet), nach einer falschen Antwort mit „Zurück zum Text“.
   // Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung
   // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp).
-  // Podcast (#/podcast?id=…, erst wenn jede Zeile eine Aufnahme hat): Hörtext für zwei Stimmen mit Fragen. Statt des
-  // Texts steht ein Abspieler: die Sprecher mit Kopf (wer spricht, leuchtet in der Farbe der Einheit), ein großer Knopf
-  // zum Anhören und Anhalten (Leertaste), ein Balken mit einem Abschnitt je Satz. Die Zeilen laufen am Stück mit kurzer
-  // Pause (playLines); nach dem Anhalten beginnt der Satz, der lief, von vorn. „Anhören“ auf der Startkarte spielt gleich
-  // los. Den Text gibt es erst nach den Fragen (Nachlesen mit Übersetzung); eine falsche Antwort führt zu „Noch einmal
-  // hören“ (von vorn). Mit „Gerade nicht hören“ (nur für diesen Podcast) liest man ihn stattdessen wie ein Gespräch.
+  // Podcast (#/podcast?id=…, erst wenn jede Zeile eine Aufnahme hat): Hörtext für zwei Stimmen mit Aufgaben. Statt des
+  // Texts steht ein Abspieler: ein Studio mit den Sprechern (um den Kopf, wer spricht, atmet ein Lichthof in seiner Farbe
+  // mit dem Pegel seiner Aufnahme, speechLevel und lib/voice-level.ts), darunter eine Zeitleiste mit einem Abschnitt je
+  // Satz in der Farbe des Sprechers (der laufende füllt sich, schon gehörte bleiben gefüllt; Antippen spielt ab diesem
+  // Satz), Satz zurück, Anhören und Anhalten (Leertaste), Satz vor, und die Wahl „Am Stück“ oder „Satz für Satz“ (hält
+  // nach jedem Satz an). Die Zeilen laufen am Stück mit kurzer Pause (playLines); nach dem Anhalten beginnt der Satz, der
+  // lief, von vorn. „Anhören“ auf der Startkarte spielt gleich los. Den Text gibt es erst nach den Aufgaben (Nachlesen mit
+  // Übersetzung); eine falsche Antwort führt zu „Noch einmal hören“ (von vorn). Mit „Gerade nicht hören“ (nur für diesen
+  // Podcast) liest man ihn stattdessen wie ein Gespräch.
+  // Aufgaben nur im Gespräch und im Podcast: „Was hörst du?“ spielt eine Zeile (jedes Mal eine andere, hearChoices) und
+  // fragt nach ihrer Übersetzung, „Wer sagt das?“ zeigt eine Zeile und die Sprecher mit Kopf zur Wahl. Im Podcast spielt
+  // die Lücke ihre Zeile (Hördiktat). Ohne Aufnahme oder bei „Gerade nicht hören“ steht die Zeile in Zeichen da.
+  // Die Seite steht fest wie eine Lektion (oben Schließen, Balken, Zahnrad), nur der Inhalt darunter scrollt.
   // Rollenspiel: Hat eine Zeile der eigenen Rolle Antworten zur Wahl (`choice`), hält das Gespräch dort an, und unten
   // stehen drei Antworten („Was sagst du?“, choiceDeck). Eine, die passt, gleitet als eigene Nachricht ins Gespräch und
   // spielt, wenn es für sie eine Aufnahme gibt; passte noch eine, steht sie klein darunter („Auch richtig“). Eine, die
@@ -48,7 +55,8 @@
   import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
   import Person from '../components/momo/Person.svelte'
-  import { audio, playLines, playSentence, preloadSentence, sentenceAudioUrl, stopAudio } from '../lib/audio.svelte'
+  import { audio, playLines, playSentence, preloadSentence, sentenceAudioUrl, speechLevel, stopAudio } from '../lib/audio.svelte'
+  import { follow } from '../lib/voice-level'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
@@ -71,6 +79,7 @@
     choiceDeck,
     fittingLines,
     gapChoices,
+    hearChoices,
     otherFitting,
     namedLines,
     nextLineHelp,
@@ -117,6 +126,14 @@
   const orders = tasks.map((t) => (t.type ? [] : shuffle([...t.options.keys()], rng)))
   const gaps = tasks.map((t) => (t.type === 'gap' && lineById.has(t.line) ? gapChoices(t, lineById.get(t.line)!, rng) : null))
   const decks = tasks.map((t) => (t.type === 'order' ? orderDeck(t.lines, rng) : []))
+  /** Was hörst du?: je Aufgabe die gespielte Zeile und die Zeilen, deren Übersetzungen zur Wahl stehen */
+  const hears = tasks.map((t) => (t.type === 'hear' ? hearChoices(t.lines.filter((l) => lineById.has(l)), rng) : null))
+  /** die Sprecher (Abspieler, „Wer sagt das?“), links zuerst wie im Gespräch */
+  const voices = Object.entries(text?.speakers ?? {})
+    .map(([key, sp]) => ({ key, name: sp.de, side: sides.get(key) ?? 'left' }))
+    .sort((a, b) => (a.side === b.side ? 0 : a.side === 'left' ? -1 : 1))
+  /** Seite eines Sprechers (Farbe in der Zeitleiste, Sprechblase im Studio) */
+  const sideOf = (who?: string) => (who ? (sides.get(who) ?? 'left') : 'left')
   /** Rollenspiel: Zeilen der eigenen Rolle mit Antworten zur Wahl, ihre Antworten je Zeile gemischt */
   const choiceLines = chat ? (text?.lines ?? []).filter((l) => !!l.choice) : []
   const choiceDecks = new Map(choiceLines.map((l) => [l.id, choiceDeck(l, rng)]))
@@ -136,6 +153,7 @@
    * Versuch verfehlt (Reihenfolge, Paare), Wackeln nach falscher Reihenfolge, gelöst
    */
   let answers = $state(
+    // wrongKeys: Lücke Wörter, „Was hörst du?“ Zeilen, „Wer sagt das?“ Sprecher
     tasks.map(() => ({ wrong: [] as number[], wrongKeys: [] as string[], picked: [] as string[], missed: false, shake: false, solved: false })),
   )
   /** Lernkartei: Wörter verfehlter Lücken und falsch zugeordneter Paare */
@@ -168,6 +186,10 @@
   let resumeAt = $state(0)
   let heard = $state(false)
   let pausedByHand = false
+  /** Satz für Satz: nach jedem Satz anhalten, der nächste kommt mit dem Knopf */
+  let oneByOne = $state(false)
+  /** Zeilen, die schon einmal zu hören waren (Zeitleiste) */
+  let reached = $state<boolean[]>([])
   const podPlaying = $derived(pod && audio.playing === `pod:${id}`)
   /** die Zeile, die gerade zu hören ist (Stelle im Text, -1: keine) */
   const nowAt = $derived.by(() => {
@@ -178,21 +200,57 @@
   /** zuletzt gehörte Zeile: Dort geht es nach einer Pause weiter, nach der letzten ist der Podcast ganz gehört */
   let lastAt = -1
   $effect(() => {
-    if (nowAt >= 0) lastAt = nowAt
+    if (nowAt < 0) return
+    lastAt = nowAt
+    if (!reached[nowAt]) reached[nowAt] = true
   })
+  /** wer gerade spricht (Schlüssel aus speakers) */
+  const speakingNow = $derived(nowAt >= 0 ? text?.lines[nowAt].who : undefined)
+  /**
+   * Stimme um den Kopf: der Pegel der Aufnahme, die gerade läuft, geglättet. `voice` folgt der Stimme schnell (innerer
+   * Lichthof), `swell` langsam (äußerer Hof). Bei „Bewegung reduzieren“ bleibt beides still, der Hof steht dann fest.
+   */
+  let voice = $state(0)
+  let swell = $state(0)
+  $effect(() => {
+    if (!speakingNow || still()) {
+      voice = swell = 0
+      return
+    }
+    let raf = 0
+    let last = performance.now()
+    let v = 0
+    let w = 0
+    const tick = (t: number) => {
+      const dt = Math.min(0.1, (t - last) / 1000)
+      last = t
+      v = follow(v, speechLevel(), dt)
+      w = follow(w, v, dt, 0.18, 0.45)
+      voice = Math.round(v * 200) / 200
+      swell = Math.round(w * 200) / 200
+      raf = requestAnimationFrame(tick)
+    }
+    raf = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(raf)
+  })
+  /** wie lange der Satz dauert, der gerade läuft (s): So lange füllt sich sein Abschnitt in der Zeitleiste */
+  const nowDur = $derived(podPlaying && audio.lines ? (audio.lines[audio.activeWord] ?? 0) : 0)
   let wasPlaying = false
   $effect(() => {
     const now = podPlaying
-    if (wasPlaying && !now && !pausedByHand && text) {
+    // zu Ende gespielt (nicht angehalten): nach dem letzten Satz ganz gehört, sonst (Satz für Satz) weiter beim nächsten
+    if (wasPlaying && !now && !pausedByHand && text && lastAt >= 0) {
       if (lastAt >= text.lines.length - 1) heard = true
-      resumeAt = lastAt >= text.lines.length - 1 ? 0 : Math.max(lastAt, 0)
+      resumeAt = lastAt >= text.lines.length - 1 ? 0 : lastAt + 1
     }
     wasPlaying = now
   })
-  /** Podcast ab Zeile `from` abspielen (nur Zeilen mit eigener Aufnahme) */
+  /** Podcast ab Zeile `from` abspielen (nur Zeilen mit eigener Aufnahme), Satz für Satz nur diese eine */
   function listen(from = resumeAt) {
     if (!text) return
-    const lines = text.lines.slice(from).filter((l) => !!sentenceAudioUrl(l))
+    const rest = text.lines.slice(from).filter((l) => !!sentenceAudioUrl(l))
+    const lines = oneByOne ? rest.slice(0, 1) : rest
+    resumeAt = from
     pausedByHand = false
     lastAt = -1
     queue = lines.map((l) => l.id)
@@ -206,6 +264,15 @@
     stopAudio()
   }
   const toggleListening = () => (podPlaying ? pauseListening() : listen())
+  /** der Satz, bei dem der Abspieler steht: der laufende, sonst der, mit dem es weitergeht */
+  const atLine = $derived(nowAt >= 0 ? nowAt : resumeAt)
+  /** Satz zurück und Satz vor: spielt ab dort */
+  const stepBack = () => listen(Math.max(atLine - 1, 0))
+  const stepNext = () => text && atLine + 1 < text.lines.length && listen(atLine + 1)
+  /** Am Stück oder Satz für Satz; läuft es gerade, gilt die Wahl ab dem nächsten Anhören */
+  function setOneByOne(on: boolean) {
+    oneByOne = on
+  }
   /** „Noch einmal hören“ (aus einer Frage): zum Hören, von vorn */
   async function listenAgain() {
     resumeAt = 0
@@ -248,6 +315,9 @@
   let solvedAt = 0
   /** Überschrift der Frage, bekommt beim Wechsel den Fokus (Tastatur, Bildschirmleser) */
   let questionHead = $state<HTMLElement | null>(null)
+  /** der Inhalt unter der festen Kopfzeile: nur er scrollt */
+  let bodyEl = $state<HTMLElement | null>(null)
+  const toTop = () => bodyEl?.scrollTo({ top: 0 })
 
   let finished = $state<{
     title: string
@@ -330,21 +400,35 @@
     document.getElementById(`gloss-${helped.indexOf(key)}`)?.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' })
   }
 
-  /** Aufgabe `i` (ab 0) zeigen, von oben */
+  /**
+   * die Zeile, die zu Aufgabe `i` zu hören ist: bei „Was hörst du?“ die gespielte, im Podcast die Zeile der Lücke
+   * (Hördiktat); keine bei „Gerade nicht hören“ oder ohne Aufnahme (dann steht die Zeile in Zeichen da)
+   */
+  function taskLine(i: number): TextLine | undefined {
+    const t = tasks[i]
+    if (!t || hearing.paused) return undefined
+    const id = t.type === 'hear' ? hears[i]?.line : t.type === 'gap' && pod ? t.line : undefined
+    const line = id ? lineById.get(id) : undefined
+    return line && voiced(line) ? line : undefined
+  }
+
+  /** Aufgabe `i` (ab 0) zeigen, von oben; ihre Zeile zum Hören spielt gleich (wenn sie darf) */
   async function showQuestion(i: number) {
     current = i
     view = 'question'
     pointed = ''
     await tick()
-    window.scrollTo({ top: 0 })
+    toTop()
     questionHead?.focus()
+    const line = taskLine(i)
+    if (line && autoplayOn()) void playSentence(line)
   }
 
   /** zum Text, zum ersten Lesen oder Nachschlagen; ein Gespräch beginnt beim ersten Mal mit seiner ersten Nachricht */
   async function showText() {
     view = 'text'
     await tick()
-    window.scrollTo({ top: 0 })
+    toTop()
     if (playing && !revealed) {
       text?.lines.slice(0, 2).forEach(preloadLine)
       revealNext()
@@ -457,6 +541,15 @@
     a.wrongKeys.push(k)
   }
 
+  /** Was hörst du? (Zeile `k`) und Wer sagt das? (Sprecher `k`): `right` ist die richtige Antwort */
+  function chooseKey(k: string, right: string) {
+    const a = answers[current]
+    if (a.solved || a.wrongKeys.includes(k)) return
+    answerCue(k === right)
+    if (k === right) return solve()
+    a.wrongKeys.push(k)
+  }
+
   /** Zeile antippen (Reihenfolge): nächste Nummer; sind alle nummeriert, wird geprüft, falsch fängt es neu an */
   function pickLine(lineId: string) {
     const t = tasks[current]
@@ -510,7 +603,7 @@
         note: helped.length ? `${helped.length === 1 ? 'Eine Worthilfe zählt' : `${helped.length} Worthilfen zählen`} als Fehler.` : undefined,
         extra: { label: 'Text mit Übersetzung lesen', go: review },
       }
-      window.scrollTo({ top: 0 })
+      toTop()
     } catch (e) {
       error = e instanceof Error ? e.message : String(e)
     } finally {
@@ -523,13 +616,13 @@
     reviewing = true
     view = 'text'
     await tick()
-    window.scrollTo({ top: 0 })
+    toTop()
   }
 
   async function backToResult() {
     reviewing = false
     await tick()
-    window.scrollTo({ top: 0 })
+    toTop()
   }
 
   function close() {
@@ -562,7 +655,7 @@
   $effect(() => {
     if (!choosing || !dockHeight) return
     const frame = requestAnimationFrame(() =>
-      window.scrollTo({ top: document.documentElement.scrollHeight, behavior: still() ? 'auto' : 'smooth' }),
+      bodyEl?.scrollTo({ top: bodyEl.scrollHeight, behavior: still() ? 'auto' : 'smooth' }),
     )
     return () => cancelAnimationFrame(frame)
   })
@@ -631,9 +724,12 @@
     if (!asking || !Number.isInteger(n) || n < 1) return
     const t = tasks[current]
     const g = gaps[current]
+    const h = hears[current]
     if (!t.type && n <= orders[current].length) choose(orders[current][n - 1])
     else if (t.type === 'gap' && g && n <= g.options.length) chooseGap(g.options[n - 1])
     else if (t.type === 'order' && n <= decks[current].length) pickLine(decks[current][n - 1])
+    else if (t.type === 'hear' && h && n <= h.options.length) chooseKey(h.options[n - 1], h.line)
+    else if (t.type === 'who' && n <= voices.length) chooseKey(voices[n - 1].key, lineById.get(t.line)?.who ?? '')
   }
 </script>
 
@@ -658,6 +754,7 @@
 
   <div
     class="body"
+    bind:this={bodyEl}
     class:docked={!!text && !soon && (!finished || reviewing) && !error}
     class:sheet={wrongNow}
     style:padding-bottom={choosing && dockHeight ? `${dockHeight + 16}px` : undefined}
@@ -709,10 +806,15 @@
           {:else if t.type === 'gap'}
             {@const line = lineById.get(t.line)}
             {@const g = gaps[current]}
-            <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>Welches Wort fehlt?</h2>
+            <!-- im Podcast ein Hördiktat: Die Zeile spielt, man wählt, welches Wort man gehört hat -->
+            {@const byEar = pod && line && !hearing.paused && voiced(line)}
+            <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>{byEar ? 'Hör zu: Welches Wort fehlt?' : 'Welches Wort fehlt?'}</h2>
             {#if line && g}
-              <div class="gap-line">
+              <div class="gap-line" class:with-speak={byEar}>
                 <SentenceText s={line} {pinyin} size="lg" gap={t.gap} fill={a.solved ? g.right : null} fillState={a.solved ? 'good' : null} />
+                {#if byEar}
+                  <SpeakButton size="md" label="Satz noch einmal anhören" active={audio.playing === `s:${line.id}`} disabled={!audio.ready} onclick={() => playSentence(line)} />
+                {/if}
               </div>
               <div class="options zh">
                 {#each g.options as k, i (k)}
@@ -739,7 +841,7 @@
             {/if}
           {:else if t.type === 'order'}
             <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>
-              In welcher Reihenfolge stehen die Sätze {pod ? 'im Podcast' : chat ? 'im Gespräch' : 'in der Geschichte'}?
+              {pod && !hearing.paused ? 'In welcher Reihenfolge hast du die Sätze gehört?' : `In welcher Reihenfolge stehen die Sätze ${pod ? 'im Podcast' : chat ? 'im Gespräch' : 'in der Geschichte'}?`}
             </h2>
             <p class="muted small hint">Tippe sie der Reihe nach an. Nochmal antippen nimmt die Nummer zurück.</p>
             <ol class="deck">
@@ -767,6 +869,66 @@
                 {/if}
               {/each}
             </ol>
+          {:else if t.type === 'hear'}
+            <!-- Was hörst du?: eine Zeile hören, ihre Übersetzung wählen; ohne Ton steht sie in Zeichen da -->
+            {@const h = hears[current]}
+            {@const line = h ? lineById.get(h.line) : undefined}
+            {@const byEar = !!line && !hearing.paused && voiced(line)}
+            <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>{byEar ? 'Was hörst du?' : 'Was bedeutet der Satz?'}</h2>
+            {#if h && line}
+              <div class="hear-prompt">
+                {#if byEar}
+                  <SpeakButton size="lg" label="Noch einmal anhören" active={audio.playing === `s:${line.id}`} disabled={!audio.ready} onclick={() => playSentence(line)} />
+                {:else}
+                  <SentenceText s={line} {pinyin} size="lg" />
+                {/if}
+              </div>
+              <div class="options one">
+                {#each h.options as id, k (id)}
+                  <button
+                    class="option"
+                    class:good={a.solved && id === h.line}
+                    class:bad={a.wrongKeys.includes(id)}
+                    class:dim={a.solved && id !== h.line && !a.wrongKeys.includes(id)}
+                    class:picked={a.solved && id === h.line}
+                    disabled={a.solved || a.wrongKeys.includes(id)}
+                    onclick={() => chooseKey(id, h.line)}
+                  >
+                    {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
+                    <span>{lineById.get(id)?.de}</span>
+                    <OptionMark mark={a.solved && id === h.line ? 'good' : a.wrongKeys.includes(id) ? 'bad' : null} />
+                  </button>
+                {/each}
+              </div>
+            {/if}
+          {:else if t.type === 'who'}
+            <!-- Wer sagt das?: die Zeile in Zeichen (die Stimme verriete den Sprecher), darunter die Sprecher mit Kopf -->
+            {@const line = lineById.get(t.line)}
+            <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>Wer sagt das?</h2>
+            {#if line}
+              <div class="who-line">
+                <SentenceText s={line} {pinyin} size="lg" />
+              </div>
+              <div class="who-picks">
+                {#each voices as v, k (v.key)}
+                  {@const right = v.key === line.who}
+                  <button
+                    class="option who-pick"
+                    class:good={a.solved && right}
+                    class:bad={a.wrongKeys.includes(v.key)}
+                    class:dim={a.solved && !right && !a.wrongKeys.includes(v.key)}
+                    class:picked={a.solved && right}
+                    disabled={a.solved || a.wrongKeys.includes(v.key)}
+                    onclick={() => chooseKey(v.key, line.who ?? '')}
+                  >
+                    {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
+                    <span class="pick-face">{#if isPerson(v.key)}<Person who={v.key} size={60} />{:else}<Icon name="chat" size={30} />{/if}</span>
+                    <span class="pick-name">{v.name}{text.role === v.key ? ' (du)' : ''}</span>
+                    <OptionMark mark={a.solved && right ? 'good' : a.wrongKeys.includes(v.key) ? 'bad' : null} />
+                  </button>
+                {/each}
+              </div>
+            {/if}
           {:else}
             <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>
               Finde die Paare aus {pod ? 'dem Podcast' : chat ? 'dem Gespräch' : 'der Geschichte'}.
@@ -807,37 +969,73 @@
         </ul>
       </section>
     {:else if listening}
-      <!-- Podcast: nur hören. Wer spricht, leuchtet auf; der Balken zeigt die Sätze, der Knopf hält an und spielt weiter -->
+      <!-- Podcast: nur hören. Im Studio atmet um den Kopf, wer spricht, ein Lichthof in seiner Farbe mit dem Pegel seiner
+           Stimme; die Zeitleiste hat einen Abschnitt je Satz in der Farbe des Sprechers -->
       <section class="listen" aria-labelledby="listen-head">
-        <h1 id="listen-head">{text.title}</h1>
-        <p class="muted listen-hint">
-          {current < 0 ? `Hör gut zu. Danach kommen ${tasks.length === 1 ? 'eine Frage' : `${tasks.length} ${tasksName}`}.` : `Hör noch einmal hin, dann zurück zu ${taskName} ${current + 1}.`}
-        </p>
-        <div class="voices">
-          {#each Object.entries(text.speakers) as [key, sp] (key)}
-            {@const talking = nowAt >= 0 && text.lines[nowAt].who === key}
-            <div class="voice" class:talking>
-              <span class="face">{#if isPerson(key)}<Person who={key} size={56} />{:else}<Icon name="chat" size={30} />{/if}</span>
-              <span class="voice-name">{sp.de}</span>
-            </div>
+        <header class="listen-head">
+          <span class="kicker"><Icon name="headphones" size={18} />Podcast</span>
+          <h1 id="listen-head">{text.title}</h1>
+        </header>
+        <div class="studio" class:live={podPlaying}>
+          <div class="voices">
+            {#each voices as v (v.key)}
+              {@const talking = speakingNow === v.key}
+              <div class="voice {v.side}" class:talking class:quiet={podPlaying && !talking}>
+                <span class="face" style:--lvl={talking ? voice : 0} style:--swell={talking ? swell : 0}>
+                  {#if isPerson(v.key)}<Person who={v.key} size={58} />{:else}<Icon name="chat" size={30} />{/if}
+                </span>
+                <span class="voice-name">{v.name}</span>
+              </div>
+            {/each}
+          </div>
+          <p class="studio-note">
+            {current >= 0
+              ? `Hör noch einmal hin, dann zurück zu ${taskName} ${current + 1}.`
+              : heard
+                ? 'Ganz gehört. Tippe auf einen Abschnitt unten, um einen Satz noch einmal zu hören.'
+                : `Hör gut zu. Danach kommen ${tasks.length === 1 ? `eine ${taskName}` : `${tasks.length} ${tasksName}`}.`}
+          </p>
+        </div>
+        <div class="timeline" role="group" aria-label="Sätze">
+          {#each text.lines as l, i (l.id)}
+            <button
+              class="seg {sideOf(l.who)}"
+              class:done={reached[i] && i !== nowAt}
+              class:now={i === nowAt}
+              class:next={nowAt < 0 && i === resumeAt && (resumeAt > 0 || reached[0])}
+              aria-label="Ab Satz {i + 1} hören ({speaker(l.who ?? '')})"
+              disabled={!audio.ready}
+              onclick={() => listen(i)}
+            >
+              <span class="bar">{#if i === nowAt && nowDur}<i class="fill" style:animation-duration="{nowDur}s"></i>{/if}</span>
+            </button>
           {/each}
         </div>
-        <button class="play-big" class:on={podPlaying} aria-label={podPlaying ? 'Anhalten' : resumeAt ? 'Weiter hören' : heard ? 'Noch einmal hören' : 'Anhören'} disabled={!audio.ready} onclick={toggleListening}>
-          <Icon name={podPlaying ? 'pause' : 'play'} size={40} stroke={2.5} />
-        </button>
-        <div class="track" aria-hidden="true">
-          {#each text.lines as l, i (l.id)}<span class:on={nowAt >= 0 ? i <= nowAt : i < resumeAt} class:now={i === nowAt}></span>{/each}
-        </div>
-        <p class="small muted" role="status">
+        <p class="small muted where-now" role="status">
           {nowAt >= 0
             ? `Satz ${nowAt + 1} von ${text.lines.length}`
             : resumeAt
-              ? `Angehalten bei Satz ${resumeAt + 1} von ${text.lines.length}`
-              : heard
-                ? 'Ganz gehört. Du kannst noch einmal hören.'
-                : `${text.lines.length} Sätze`}
+              ? `${oneByOne ? 'Weiter mit' : 'Angehalten bei'} Satz ${resumeAt + 1} von ${text.lines.length}`
+              : `${text.lines.length} Sätze`}
+          {#if resumeAt && !podPlaying}
+            · <button class="link-btn" onclick={() => listen(0)}>Von vorn</button>
+          {/if}
         </p>
-        {#if resumeAt && !podPlaying}<button class="btn small-btn" onclick={() => listen(0)}><Icon name="replay" size={18} />Von vorn</button>{/if}
+        <div class="controls">
+          <button class="icon-btn step" aria-label="Satz zurück" disabled={!audio.ready || (atLine === 0 && !podPlaying)} onclick={stepBack}>
+            <Icon name="prev" size={26} />
+          </button>
+          <button class="play-big" class:on={podPlaying} aria-label={podPlaying ? 'Anhalten' : resumeAt ? 'Weiter hören' : heard ? 'Noch einmal hören' : 'Anhören'} disabled={!audio.ready} onclick={toggleListening}>
+            <Icon name={podPlaying ? 'pause' : 'play'} size={36} stroke={2.5} />
+          </button>
+          <button class="icon-btn step" aria-label="Satz vor" disabled={!audio.ready || atLine + 1 >= text.lines.length} onclick={stepNext}>
+            <Icon name="next" size={26} />
+          </button>
+        </div>
+        <div class="segmented modes" role="group" aria-label="Wie du hörst">
+          <button aria-pressed={!oneByOne} onclick={() => setOneByOne(false)}>Am Stück</button>
+          <button aria-pressed={oneByOne} onclick={() => setOneByOne(true)}>Satz für Satz</button>
+        </div>
       </section>
     {:else}
       <header class="head">
@@ -1049,12 +1247,17 @@
 {/snippet}
 
 <style>
+  /* feste Seite wie eine Lektion: oben Schließen, Balken und Zahnrad, darunter scrollt nur der Inhalt */
   .story {
-    min-height: 100dvh;
+    height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
   }
   .top {
-    position: sticky;
-    top: 0;
+    flex: none;
+    width: 100%;
+    position: relative;
     z-index: 6;
     background: var(--bg);
     display: flex;
@@ -1082,9 +1285,14 @@
     transition: width 0.35s ease;
   }
   .body {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 8px 20px calc(48px + var(--safe-bottom));
+    flex: 1;
+    min-height: 0;
+    position: relative;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    width: 100%;
+    /* Spalte höchstens 680 px breit, seitlich mindestens 20 px frei (Zurück-Geste am Rand) */
+    padding: 8px max(20px, calc((100% - 640px) / 2)) calc(48px + var(--safe-bottom));
   }
   /* Abschluss (components/lesson/Done.svelte): unten Platz für seine Knöpfe, aber nicht mehr, damit er ohne Scrollen passt */
   .body:has(> :global(.done-screen)) {
@@ -1608,77 +1816,234 @@
   .actions > * {
     flex: 1;
   }
-  /* Podcast: nur hören. Die Sprecher stehen nebeneinander, wer spricht, hebt sich in der Farbe der Einheit ab */
+  /* Podcast: nur hören. Jeder Sprecher hat eine Farbe: wer links steht, die der Einheit, der andere ein warmes Grau */
+  .left {
+    --spk: var(--accent);
+    --spk-soft: var(--accent-soft);
+  }
+  .right {
+    --spk: var(--trail-on);
+    --spk-soft: var(--surface-2);
+  }
   .listen {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 14px;
-    padding-top: 6vh;
+    gap: 10px;
+    padding-top: 1vh;
     text-align: center;
-  }
-  .listen h1 {
-    margin: 0;
-    font-size: 1.5rem;
-    line-height: 1.2;
-    text-wrap: balance;
   }
   .listen p {
     margin: 0;
   }
-  .listen-hint {
-    max-width: 30ch;
-    line-height: 1.45;
-  }
-  .voices {
+  .listen-head {
     display: flex;
-    justify-content: center;
-    gap: 28px;
-    margin: 10px 0 4px;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+  .listen h1 {
+    margin: 0;
+    font-size: 1.4rem;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  /* Studio: die Sprecher nebeneinander, darunter ein Satz dazu, was als Nächstes kommt */
+  .studio {
+    width: 100%;
+    max-width: 400px;
+    padding: 14px 12px 12px;
+    border-radius: 24px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  /* Luft über den Köpfen für den Lichthof */
+  .voices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 6px;
   }
   .voice {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 6px;
+    gap: 12px;
     color: var(--muted);
-    font-weight: 600;
+    font-weight: 650;
     font-size: 0.95rem;
+    transition: opacity 0.25s ease;
+    /* die Lichthöfe liegen hinter dem Kopf, aber vor dem Hintergrund des Studios */
+    isolation: isolate;
   }
   .face {
+    position: relative;
     display: grid;
     place-items: center;
-    width: 76px;
-    height: 76px;
+    width: 72px;
+    height: 72px;
     border-radius: 50%;
     background: var(--surface-2);
     outline: 3px solid transparent;
     outline-offset: 2px;
     transition:
-      transform 0.2s ease,
       outline-color 0.2s ease,
       background 0.2s ease;
+  }
+  /*
+   * Wer spricht, atmet mit seiner Stimme wie der nächste Knoten im Lernpfad: ein Lichthof in seiner Farbe hinter dem
+   * Ring, innen dem Pegel der Aufnahme folgend (--lvl, 0 bis 1), außen ein blasserer, der langsam nachschwillt (--swell)
+   */
+  .face::before,
+  .face::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+  }
+  .face::before {
+    background: color-mix(in srgb, var(--spk) 30%, transparent);
+    transform: scale(calc(1.16 + var(--lvl, 0) * 0.22));
+  }
+  .face::after {
+    background: color-mix(in srgb, var(--spk) 13%, transparent);
+    transform: scale(calc(1.2 + var(--swell, 0) * 0.36));
   }
   .voice.talking {
     color: var(--ink);
   }
+  /* ohne transform: Er machte den Kopf zu einer eigenen Ebene, und die Lichthöfe lägen auf seinem Hintergrund */
   .voice.talking .face {
-    background: var(--accent-soft);
-    outline-color: var(--accent);
-    transform: scale(1.06);
+    background: var(--spk-soft);
+    outline-color: var(--spk);
+  }
+  .voice.talking .face::before,
+  .voice.talking .face::after {
+    opacity: 1;
+  }
+  /* wer gerade nicht spricht, tritt etwas zurück */
+  .voice.quiet {
+    opacity: 0.5;
+  }
+  .studio-note {
+    min-height: 2.8em;
+    display: grid;
+    place-items: center;
+    color: var(--muted);
+    line-height: 1.4;
+    font-size: 0.95rem;
+    padding: 0 8px;
+    text-wrap: balance;
+  }
+  /* Zeitleiste: ein Abschnitt je Satz in der Farbe des Sprechers; blass, bis er einmal zu hören war */
+  .timeline {
+    display: flex;
+    gap: 3px;
+    width: min(100%, 400px);
+  }
+  .seg {
+    flex: 1;
+    min-width: 0;
+    height: 30px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    display: grid;
+    align-items: center;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .bar {
+    position: relative;
+    display: block;
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .bar::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--spk);
+    opacity: 0.2;
+    transition: opacity 0.2s ease;
+  }
+  .seg.done .bar::before {
+    opacity: 1;
+  }
+  /* hier geht es nach dem Anhalten weiter */
+  .seg.next .bar {
+    box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--spk);
+  }
+  .fill {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 100%;
+    background: var(--spk);
+    transform-origin: left;
+    animation: fill linear both;
+  }
+  @keyframes fill {
+    from {
+      transform: scaleX(0);
+    }
+  }
+  .seg:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  .where-now {
+    margin-top: -6px !important;
+  }
+  .link-btn {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--link);
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+  }
+  .step {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+  }
+  .step:disabled {
+    opacity: 0.3;
+    cursor: default;
   }
   .play-big {
     display: grid;
     place-items: center;
-    width: 84px;
-    height: 84px;
-    margin-top: 8px;
+    width: 72px;
+    height: 72px;
     border: 0;
     border-radius: 50%;
     background: var(--accent);
     color: var(--accent-ink);
     cursor: pointer;
     box-shadow: 0 6px 18px rgb(0 0 0 / 0.14);
+    touch-action: manipulation;
+    transition: transform 0.1s ease;
+  }
+  .play-big:active {
+    transform: scale(0.95);
   }
   .play-big:disabled {
     opacity: 0.5;
@@ -1690,41 +2055,115 @@
   }
   /* das Dreieck sitzt optisch mittig etwas weiter rechts */
   .play-big:not(.on) :global(svg) {
-    margin-left: 5px;
+    margin-left: 4px;
   }
-  .track {
-    display: flex;
-    gap: 4px;
+  .modes {
     width: min(100%, 320px);
-    margin-top: 6px;
   }
-  .track span {
-    flex: 1;
-    height: 6px;
-    border-radius: 3px;
-    background: var(--surface-2);
-    transition: background 0.2s ease;
+  .modes button {
+    min-height: 38px;
+    font-size: 0.92rem;
   }
-  .track span.on {
-    background: var(--accent);
+  /* niedrige Bildschirme: Studio und Knöpfe kleiner, damit alles ohne Scrollen passt */
+  @media (max-height: 640px) {
+    .listen {
+      gap: 8px;
+      padding-top: 0;
+    }
+    .intro {
+      padding-top: 3vh;
+    }
+    .listen .kicker {
+      display: none;
+    }
+    .listen h1 {
+      font-size: 1.2rem;
+    }
+    .studio {
+      padding: 10px 10px 8px;
+      gap: 4px;
+    }
+    .voices {
+      padding-top: 4px;
+    }
+    .voice {
+      gap: 10px;
+    }
+    .studio-note {
+      font-size: 0.9rem;
+    }
+    .face {
+      width: 58px;
+      height: 58px;
+    }
+    .face :global(.person-head) {
+      width: 48px !important;
+      height: 48px !important;
+    }
+    .play-big {
+      width: 60px;
+      height: 60px;
+    }
+    .modes button {
+      min-height: 32px;
+    }
   }
-  .track span.now {
-    background: var(--accent);
-    opacity: 0.6;
+  /* Was hörst du?: großer Lautsprecher über den Übersetzungen */
+  .hear-prompt {
+    display: flex;
+    justify-content: center;
+    padding: 4px 0 10px;
   }
-  .small-btn {
-    display: inline-flex;
+  .hear-prompt :global(.sentence) {
+    justify-content: center;
+  }
+  /* Hördiktat: Lautsprecher neben der Zeile mit Lücke */
+  .gap-line.with-speak {
+    display: flex;
     align-items: center;
+    gap: 12px;
+  }
+  .gap-line.with-speak :global(.sentence) {
+    flex: 1;
+    min-width: 0;
+  }
+  /* Wer sagt das?: die Zeile, darunter die Sprecher mit Kopf nebeneinander */
+  .who-line {
+    padding: 8px 0 6px;
+  }
+  .who-picks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .option.who-pick {
+    flex-direction: column;
+    justify-content: center;
     gap: 6px;
-    font-size: 0.95rem;
+    min-height: 132px;
+    text-align: center;
+  }
+  .pick-face {
+    display: grid;
+    place-items: center;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: var(--surface-2);
+  }
+  .pick-name {
+    font-weight: 650;
   }
   @media (prefers-reduced-motion: reduce) {
     .face,
-    .track span {
+    .face::before,
+    .face::after,
+    .voice,
+    .bar::before {
       transition: none;
     }
-    .voice.talking .face {
-      transform: none;
+    .fill {
+      animation: none;
     }
   }
 </style>

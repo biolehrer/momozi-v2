@@ -5,6 +5,8 @@ import {
   chatSides,
   choiceDeck,
   gapChoices,
+  HEAR_OPTIONS,
+  hearChoices,
   namedLines,
   nextLineHelp,
   orderDeck,
@@ -25,6 +27,28 @@ describe('gapChoices', () => {
     const { right, options } = gapChoices({ gap: 1, wrong: ['有|you3', '是|shi4'] }, line, makeRng(1))
     expect(right).toBe('在|zai4')
     expect([...options].sort()).toEqual(['在|zai4', '是|shi4', '有|you3'].sort())
+  })
+})
+
+describe('hearChoices', () => {
+  it('eine Zeile zum Hören, ihre Übersetzung und zwei andere aus der Aufgabe zur Wahl', () => {
+    const lines = ['a', 'b', 'c', 'd', 'e']
+    const played = new Set<string>()
+    for (let seed = 1; seed <= 40; seed++) {
+      const { line, options } = hearChoices(lines, makeRng(seed))
+      expect(options).toHaveLength(HEAR_OPTIONS)
+      expect(new Set(options).size).toBe(HEAR_OPTIONS)
+      expect(options).toContain(line)
+      expect(options.every((o) => lines.includes(o))).toBe(true)
+      played.add(line)
+    }
+    // bei jedem Durchgang eine andere Zeile: über viele Durchgänge kommt jede einmal dran
+    expect([...played].sort()).toEqual(lines)
+  })
+
+  it('mit genau drei Zeilen stehen alle zur Wahl', () => {
+    const { options } = hearChoices(['a', 'b', 'c'], makeRng(7))
+    expect([...options].sort()).toEqual(['a', 'b', 'c'])
   })
 })
 

@@ -334,6 +334,8 @@ const TASK_FIELDS = {
   gap: ['type', 'line', 'gap', 'wrong'],
   order: ['type', 'lines'],
   pairs: ['type', 'words'],
+  hear: ['type', 'lines'],
+  who: ['type', 'line'],
 } as const
 type TaskType = keyof typeof TASK_FIELDS
 const isTaskType = (t: unknown): t is TaskType => typeof t === 'string' && Object.hasOwn(TASK_FIELDS, t)
@@ -342,6 +344,9 @@ export const GAP_WRONG = 2
 /** Zeilen je Reihenfolge-Aufgabe */
 export const ORDER_MIN = 3
 export const ORDER_MAX = 4
+/** Zeilen je „Was hörst du?“: eine wird gespielt, drei Übersetzungen daraus stehen zur Wahl */
+export const HEAR_MIN = 3
+export const HEAR_MAX = 6
 /** Wörter je Paare-Aufgabe */
 export const PAIRS_MIN = 3
 export const PAIRS_MAX = 5
@@ -573,7 +578,7 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
       const w = `questions[${i}]`
       if (!isObj(q)) return p.push(`${w} ist keine Aufgabe`)
       if (q.type !== undefined) {
-        if (isTaskType(q.type)) p.push(...checkTask(q, q.type, lines, words).map((x) => `${w}: ${x}`))
+        if (isTaskType(q.type)) p.push(...checkTask(q, q.type, lines, words, kind).map((x) => `${w}: ${x}`))
         else p.push(`${w}: type „${String(q.type)}“ gibt es nicht (${Object.keys(TASK_FIELDS).join(', ')}; ohne type eine Verständnisfrage)`)
         return
       }
@@ -611,12 +616,54 @@ const hanziOf = (key: string) => key.split('|')[0]
  *   gleich lautend.
  * - Paare (`pairs`): 3 bis 5 Wörter, die im Text vorkommen, mit verschiedenen Zeichen und ohne gemeinsame Bedeutung
  *   (sameMeaning; die App zeigt die erste Bedeutung, shortMeaning).
+ * - Was hörst du? (`hear`, nur Gespräch und Podcast, deren Zeilen vertont sind): 3 bis 6 verschiedene Zeilen dieses
+ *   Texts mit verschiedenen Zeichen und verschiedener Übersetzung (sie stehen als Antworten zur Wahl).
+ * - Wer sagt das? (`who`, nur Gespräch und Podcast): eine Zeile dieses Texts.
+ * Keine Aufgabe zeigt eine Zeile, an der im Rollenspiel noch eine andere Antwort passt (`choice.also`): Was dort im
+ * Gespräch stand, hängt von der eigenen Wahl ab.
  */
-function checkTask(q: Obj, type: TaskType, lines: ReadonlyMap<string, Obj>, words: ReadonlyMap<string, Word>): Problems {
+function checkTask(q: Obj, type: TaskType, lines: ReadonlyMap<string, Obj>, words: ReadonlyMap<string, Word>, kind: TextKind): Problems {
   const p = unknownFields(q, TASK_FIELDS[type])
-  if (type === 'gap') {
+  /** Zeile mit `choice.also`: Im Gespräch steht dort, was man gewählt hat */
+  const byChoice = (id: string) => {
+    const c = lines.get(id)?.choice
+    return isObj(c) && Array.isArray(c.also) && c.also.length > 0
+  }
+  const varying = (id: string) =>
+    byChoice(id) ? [`Zeile „${id}“ hat im Rollenspiel eine zweite passende Antwort (choice.also): Was dort stand, hängt von der Wahl ab`] : []
+  if ((type === 'hear' || type === 'who') && kind === 'geschichte')
+    p.push(`${type === 'hear' ? 'Was hörst du?' : 'Wer sagt das?'} gibt es nur im Gespräch und im Podcast`)
+  if (type === 'who') {
+    if (typeof q.line !== 'string' || !lines.has(q.line)) p.push(`line „${String(q.line)}“ ist keine Zeile dieses Texts`)
+    else p.push(...varying(q.line))
+  } else if (type === 'hear') {
+    const ids = stringList(q, 'lines', true)
+    p.push(...ids.problems)
+    if (ids.problems.length) return p
+    const n = ids.list.length
+    if (n < HEAR_MIN || n > HEAR_MAX) p.push(`${HEAR_MIN} bis ${HEAR_MAX} Zeilen (lines), nicht ${n}`)
+    const zh = new Map<string, string>()
+    const de = new Map<string, string>()
+    for (const id of ids.list) {
+      const line = lines.get(id)
+      if (!line) {
+        p.push(`lines: „${id}“ ist keine Zeile dieses Texts`)
+        continue
+      }
+      p.push(...varying(id))
+      const same = (seen: Map<string, string>, text: unknown, what: string) => {
+        if (typeof text !== 'string') return
+        const twin = seen.get(text)
+        if (twin !== undefined) p.push(`lines: „${twin}“ und „${id}“ ${what}`)
+        else seen.set(text, id)
+      }
+      same(zh, typeof line.zh === 'string' ? plainHanzi(line.zh) : undefined, 'lauten gleich')
+      same(de, typeof line.de === 'string' ? line.de.trim() : undefined, 'haben dieselbe Übersetzung, die Antworten wären nicht eindeutig')
+    }
+  } else if (type === 'gap') {
     const line = typeof q.line === 'string' ? lines.get(q.line) : undefined
     if (!line) p.push(`line „${String(q.line)}“ ist keine Zeile dieses Texts`)
+    else p.push(...varying(q.line as string))
     const keys = line && Array.isArray(line.words) ? line.words.filter((k): k is string => typeof k === 'string') : []
     let right: string | undefined
     if (!Number.isInteger(q.gap) || (q.gap as number) < 0) p.push('gap muss eine Zahl ab 0 sein')
@@ -650,7 +697,7 @@ function checkTask(q: Obj, type: TaskType, lines: ReadonlyMap<string, Obj>, word
     const n = ids.list.length
     if (n < ORDER_MIN || n > ORDER_MAX) p.push(`${ORDER_MIN} bis ${ORDER_MAX} Zeilen (lines), nicht ${n}`)
     const own = ids.list.filter((id) => lines.has(id))
-    for (const id of ids.list) if (!lines.has(id)) p.push(`lines: „${id}“ ist keine Zeile dieses Texts`)
+    for (const id of ids.list) p.push(...(lines.has(id) ? varying(id) : [`lines: „${id}“ ist keine Zeile dieses Texts`]))
     const order = [...lines.keys()]
     if (own.some((id, i) => i > 0 && order.indexOf(id) < order.indexOf(own[i - 1])))
       p.push('lines: in der Reihenfolge des Texts angeben (die App mischt sie)')

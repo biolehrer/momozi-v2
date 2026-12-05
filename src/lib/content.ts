@@ -257,8 +257,27 @@ export interface TextPairs {
   words: string[]
 }
 
-/** Aufgabe zu einem Text, in der Reihenfolge der Daten: Verständnisfrage (ohne `type`), Lücke, Reihenfolge, Wortpaare */
-export type TextTask = TextQuestion | TextGap | TextOrder | TextPairs
+/**
+ * Was hörst du? (nur Gespräch und Podcast, deren Zeilen vertont sind): 3 bis 6 Zeilen des Texts. Die App spielt bei jedem
+ * Durchgang eine andere davon und bietet die deutschen Übersetzungen von drei dieser Zeilen zur Wahl (lib/story.ts,
+ * hearChoices); bei „Gerade nicht hören“ oder ohne Aufnahme steht die Zeile in Zeichen da
+ */
+export interface TextHear {
+  type: 'hear'
+  lines: string[]
+}
+
+/** Wer sagt das? (nur Gespräch und Podcast): eine Zeile des Texts, man wählt unter den Sprechern, wer sie sagt */
+export interface TextWho {
+  type: 'who'
+  line: string
+}
+
+/**
+ * Aufgabe zu einem Text, in der Reihenfolge der Daten: Verständnisfrage (ohne `type`), Lücke, Reihenfolge, Wortpaare,
+ * im Gespräch und im Podcast auch „Was hörst du?“ und „Wer sagt das?“
+ */
+export type TextTask = TextQuestion | TextGap | TextOrder | TextPairs | TextHear | TextWho
 
 /** Geschichte, Gespräch oder Podcast */
 export interface ReadingText {
