@@ -3,15 +3,18 @@
 // In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und die Bereiche Töne (content/toene.json) und
 // Pinyin (content/pinyin.json) sowie die Erklärkarte des Knotens „Aussprache“ (content/aussprache.json) nur mit gültigem
 // Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
-// (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen bis zu ihrer Aufnahme als „kommt später“ im Pfad. Dazu je Stufe die geprüften
+// (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen als „kommt später“ im Pfad, bis jede Zeile
+// eine eigene Aufnahme hat (markSoonPodcasts). Dazu je Stufe die geprüften
 // Aufgabensätze des Abschlusstests im HSK-Format (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren
 // Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum
 // Abschluss jeder Einheit das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json,
 // lib/recap.ts), nur mit Prüfvermerk.
 import {
+  allLinesVoiced,
   buildNodes,
   buildPath,
   isReviewed,
+  markSoonPodcasts,
   pathSteps,
   practiceByGrammar,
   type ConversationFile,
@@ -36,6 +39,7 @@ import {
   withoutWriting,
   zeichenNodes,
 } from './content'
+import { sentenceAudioUrl } from './audio.svelte'
 import { loadWordList } from './data'
 import { recapsOf, unitCounts, type UnitCount } from './recap'
 // Kreis mit state.svelte.ts (lädt den Kurs): `app` wird erst in den Gettern unten gelesen, nach dem Laden aller Module
@@ -183,19 +187,34 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     }),
   )
   const path = buildPath(lessonFiles)
-  const fromFiles = buildNodes(lessonFiles, path)
-    .filter((n) => n.kind === 'training' || texts.has(n.id))
-    // Podcasts: noch keine Aufnahmen
-    .map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
+  const fromFiles = buildNodes(lessonFiles, path).filter((n) => n.kind === 'training' || texts.has(n.id))
   // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte); ist „Zeichen
   // schreiben im Lernpfad“ aus (Optionen), läuft der Pfad ohne sie. Beide Fassungen stehen fest, der Schalter wählt
   // vorn in HSK 1 der freiwillige Knoten „Aussprache“, wenn seine Erklärkarte geprüft ist
   const withStart = aussprache ? withAussprache(path, fromFiles) : fromFiles
   const nodes = zeichenNodes(path, withStart)
-  const withWriting = { nodes, steps: pathSteps(path, nodes) }
   const plain = withoutWriting(nodes)
-  const without = { nodes: plain, steps: pathSteps(path, plain) }
-  const shown = () => (app.settings.zeichenInPath === false ? without : withWriting)
+  // Podcasts stehen als „kommt später“ im Pfad, bis jede Zeile eine eigene Aufnahme hat (Audiodatenbank; solange ihr
+  // Index nicht geladen ist, gilt keine als da). Je Fassung (mit oder ohne Zeichen-Knoten) und Stand der Aufnahmen
+  // einmal gerechnet
+  const podcasts = nodes.filter((n) => n.kind === 'podcast').map((n) => n.id)
+  const voiced = (id: string) => {
+    const t = texts.get(id)
+    return !!t && allLinesVoiced(t, (l) => !!sentenceAudioUrl(l))
+  }
+  const variants = new Map<string, { nodes: PathNodeEntry[]; steps: PathStep[] }>()
+  const shown = () => {
+    const writing = app.settings.zeichenInPath !== false
+    const ready = podcasts.filter(voiced)
+    const key = `${writing}|${ready.join(',')}`
+    let v = variants.get(key)
+    if (!v) {
+      const marked = markSoonPodcasts(writing ? nodes : plain, new Set(ready))
+      v = { nodes: marked, steps: pathSteps(path, marked) }
+      variants.set(key, v)
+    }
+    return v
+  }
   data = {
     path,
     get nodes() {

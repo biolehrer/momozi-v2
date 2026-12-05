@@ -6,7 +6,7 @@
 <script lang="ts">
   // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen, dazwischen Training (gemischte Übung zu den
   // Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag, vorerst zum Lesen) und
-  // Podcast (zum Hören; kommt später). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie. Bewusst keine
+  // Podcast (zum Hören, mit Fragen; ohne Aufnahme „kommt später“). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie. Bewusst keine
   // weitere Spielmechanik. Die freie Wiederholung der Lernkartei steht im Tab „Üben“ (PracticeHub.svelte).
   // Aussehen: ein scrollbarer Weg statt einer Liste. Jede Einheit ist ein Abschnitt mit farbigem Kopf (Nummer, Titel,
   // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Der Kopf bleibt beim
@@ -293,7 +293,7 @@
       case 'gespraech':
         return { title: s.title, sub: 'Gespräch' }
       case 'podcast':
-        return { title: s.title, sub: 'Podcast · kommt später' }
+        return { title: s.title, sub: s.soon ? 'Podcast · kommt später' : 'Podcast' }
     }
   }
 
@@ -322,6 +322,7 @@
     const n = partsOf(s)
     if (s.kind === 'test') return st === 'done' ? 'Noch einmal ablegen' : 'Zur Prüfung'
     if (s.kind === 'geschichte' || s.kind === 'gespraech') return again(s, st) ? 'Noch einmal lesen' : 'Lesen'
+    if (s.kind === 'podcast') return again(s, st) ? 'Noch einmal hören' : 'Anhören'
     if (again(s, st)) return s.kind === 'neu' ? 'Wiederholen' : 'Noch einmal üben'
     if (total === 1) return 'Starten'
     return n ? `Weiter mit Teil ${n + 1} von ${total}` : `Teil 1 von ${total} starten`

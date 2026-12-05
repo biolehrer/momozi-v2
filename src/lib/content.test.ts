@@ -8,6 +8,8 @@ import {
   isReadingCard,
   isNodeStep,
   lessonRange,
+  markSoonPodcasts,
+  allLinesVoiced,
   nextStepLabel,
   partCount,
   partsOf,
@@ -256,6 +258,7 @@ describe('Weitere Knoten im Pfad', () => {
     expect(stepPath(nodeOf('t1'))).toBe('/lektion?id=t1')
     expect(stepPath(nodeOf('st1'))).toBe('/geschichte?id=st1')
     expect(stepPath(nodeOf('cv1'))).toBe('/gespraech?id=cv1')
+    expect(stepPath(nodeOf('pc1'))).toBe('/podcast?id=pc1')
     expect(stepPath({ id: 'a b', kind: 'neu' })).toBe('/lektion?id=a%20b')
     expect(stepPath({ id: 'h1-l44', kind: 'test' })).toBe('/pruefung?id=h1-l44')
     expect([path[0], nodeOf('t1'), nodeOf('st1'), nodeOf('cv1'), path[3]].map(nextStepLabel)).toEqual([
@@ -266,6 +269,20 @@ describe('Weitere Knoten im Pfad', () => {
       'Nächste Lektion',
     ])
     expect(nextStepLabel({ kind: 'test' })).toBe('Zum Abschlusstest')
+    expect(nextStepLabel(nodeOf('pc1'))).toBe('Zum Podcast')
+  })
+
+  it('ein Podcast kommt später, bis jede seiner Zeilen eine Aufnahme hat', () => {
+    const marked = markSoonPodcasts(nodes, new Set())
+    expect(marked.filter((n) => n.soon).map((n) => n.id)).toEqual(['pc1'])
+    expect(markSoonPodcasts(nodes, new Set(['pc1'])).some((n) => n.soon)).toBe(false)
+    // nur Podcasts: eine fehlende Aufnahme im Gespräch macht es nicht zu „kommt später“
+    expect(marked.find((n) => n.id === 'cv1')!.soon).toBeUndefined()
+    const line = (id: string) => ({ id, zh: '好', words: ['好|hao3'], spoken: 'hao3 .', de: 'gut' })
+    const text = { lines: [line('pc1-01'), line('pc1-02')] }
+    expect(allLinesVoiced(text, () => true)).toBe(true)
+    expect(allLinesVoiced(text, (l) => l.id === 'pc1-01')).toBe(false)
+    expect(allLinesVoiced({ lines: [] }, () => true)).toBe(false)
   })
 
   it('der nächste Schritt überspringt, was es noch nicht gibt', () => {
