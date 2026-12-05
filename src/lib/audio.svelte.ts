@@ -18,7 +18,8 @@
 // sobald die Variante sie abdeckt, Lernsätze und die Silbentabelle in der gewählten Stimme (Einstellung `voice`,
 // lib/audio-voice.ts). Den Index der Variante lädt sie nur, wenn sie gewählt ist; was darin fehlt, spricht die
 // Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten die Stimmen ihrer Rollen.
-import { envelope, levelAt, type LevelTrack } from './voice-level'
+import { envelope, LEVEL_RATE, levelAt, type LevelTrack } from './voice-level'
+import { lineGap, loudness, speechSpan } from './dialogue-audio'
 import type { CueNote } from './cue-notes'
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import {
@@ -173,6 +174,9 @@ let raf = 0
 const buffers = new Map<string, Promise<AudioBuffer>>()
 const MAX_BUFFERS = 60
 const gains = new Map<string, number>()
+/** Satzaufnahmen: Bereich, in dem gesprochen wird, und Verstärkung nach Lautheit (lib/dialogue-audio.ts) */
+const spans = new WeakMap<AudioBuffer, [number, number]>()
+const lineGains = new Map<string, number>()
 /** Pegel je Aufnahme für die Anzeige, wer spricht (lib/voice-level.ts); einmal berechnet, solange die Aufnahme lebt */
 const levels = new WeakMap<AudioBuffer, Float32Array>()
 /** beim Hörtext: die geplanten Zeilen mit ihrem Pegel, für speechLevel */
@@ -182,6 +186,11 @@ const trims = new Map<string, [number, number]>()
 /** Lautheit angleichen: Aufnahmen verschiedener Quellen sind unterschiedlich laut */
 const TARGET_RMS = 0.09
 const PEAK_LIMIT = 0.95
+/**
+ * Satzaufnahmen gleichen wir nach der Lautheit an, wie das Ohr sie hört (LUFS), nicht nach dem Mittelwert: Sonst klingt
+ * die Männerstimme neben der Frauenstimme leiser. -20 LUFS entspricht im Mittel der früheren Angleichung.
+ */
+const TARGET_LUFS = -20
 /** Pause zwischen Wörtern, wenn ein Satz aus Wort-Aufnahmen zusammengesetzt wird */
 const WORD_GAP = 0.07
 
@@ -202,6 +211,30 @@ function gainFor(url: string, buffer: AudioBuffer): number {
     const rms = Math.sqrt(sum / Math.max(1, d.length)) || 1
     g = Math.min(TARGET_RMS / rms, PEAK_LIMIT / (peak || 1))
     gains.set(url, g)
+  }
+  return g
+}
+
+/** Bereich einer Satzaufnahme, in dem gesprochen wird (s), ohne die Stille am Ende der Datei */
+function spanOf(buffer: AudioBuffer): [number, number] {
+  let span = spans.get(buffer)
+  if (!span) {
+    span = speechSpan(buffer.getChannelData(0), buffer.sampleRate)
+    spans.set(buffer, span)
+  }
+  return span
+}
+
+/** Verstärkung einer Satzaufnahme: Gesprochenes auf TARGET_LUFS, Spitzen höchstens PEAK_LIMIT */
+function lineGainFor(url: string, buffer: AudioBuffer): number {
+  let g = lineGains.get(url)
+  if (g === undefined) {
+    const d = buffer.getChannelData(0)
+    const l = loudness(d, buffer.sampleRate, ...spanOf(buffer))
+    let peak = 0
+    for (let i = 0; i < d.length; i++) peak = Math.max(peak, Math.abs(d[i]))
+    g = Number.isFinite(l) ? Math.min(10 ** ((TARGET_LUFS - l) / 20), PEAK_LIMIT / (peak || 1)) : gainFor(url, buffer)
+    lineGains.set(url, g)
   }
   return g
 }
@@ -635,7 +668,7 @@ export function preloadSyllables(keys: Iterable<string>) {
 }
 
 export function preloadSentence(s: SentenceWithWords) {
-  if (sentenceFile(s)) latest(() => sentenceAudioUrl(s)).catch(() => {})
+  if (sentenceFile(s)) latest(() => sentenceAudioUrl(s)).then(({ url, data }) => lineGainFor(url, data), () => {})
   else preloadKeys(s.words, composeMain(s))
 }
 
@@ -704,11 +737,11 @@ function watch(c: AudioContext, last: AudioBufferSourceNode, startAt: number, en
   )
 }
 
-function source(c: AudioContext, url: string, buffer: AudioBuffer): AudioBufferSourceNode {
+function source(c: AudioContext, url: string, buffer: AudioBuffer, level = gainFor(url, buffer)): AudioBufferSourceNode {
   const src = c.createBufferSource()
   src.buffer = buffer
   const gain = c.createGain()
-  gain.gain.value = gainFor(url, buffer)
+  gain.gain.value = level
   src.connect(gain).connect(c.destination)
   return src
 }
@@ -820,12 +853,14 @@ export async function playSentence(s: SentenceWithWords) {
       const times = sentenceAudioUrl(s) === url ? sentenceFile(s)?.t : undefined
       if (!(await running(c))) return
       stopAudio()
-      const src = source(c, url, buffer)
+      const src = source(c, url, buffer, lineGainFor(url, buffer))
       const t = startTime(c, 0.02)
+      // ab dem Anfang der Datei (die Wortzeiten zählen von dort), aber ohne die Stille am Ende
+      const end = spanOf(buffer)[1]
       sources = [src]
       audio.playing = playing
-      src.start(t)
-      watch(c, src, t, t + buffer.duration, times?.map(([start]) => t + start / 1000))
+      src.start(t, 0, end)
+      watch(c, src, t, t + end, times?.map(([start]) => t + start / 1000))
       return
     }
     const main = composeMain(s)
@@ -850,9 +885,6 @@ export async function playSentence(s: SentenceWithWords) {
   }
 }
 
-/** Pause zwischen zwei Zeilen eines Podcasts (s) */
-const LINE_GAP = 0.6
-
 function levelOf(buffer: AudioBuffer): Float32Array {
   let env = levels.get(buffer)
   if (!env) {
@@ -874,7 +906,8 @@ export function speechLevel(): number {
 
 /**
  * Zeilen eines Hörtexts (Podcast) am Stück abspielen, jede mit ihrer eigenen Aufnahme in der Stimme ihres Sprechers,
- * lückenlos auf der Uhr des AudioContext geplant mit kurzer Pause dazwischen. Zeilen ohne eigene Aufnahme fallen weg
+ * lückenlos auf der Uhr des AudioContext geplant: nur das Gesprochene jeder Aufnahme, dazwischen eine Pause wie im
+ * Gespräch (lineGap: beim Sprecherwechsel etwas länger), alle Stimmen gleich laut (lineGainFor). Zeilen ohne eigene Aufnahme fallen weg
  * (zusammengesetzt wird hier nichts, damit die Stimmen zu den Sprechern passen). Solange es läuft, steht `pod:<name>` in
  * `audio.playing` und `audio.activeWord` zeigt, die wievielte der gespielten Zeilen gerade zu hören ist.
  */
@@ -890,19 +923,24 @@ export async function playLines(name: string, lines: readonly SentenceRef[]) {
     const t0 = startTime(c, 0.05)
     let t = t0
     const starts: number[] = []
+    const durations: number[] = []
     const lines: LevelTrack[] = []
-    for (const { url, data: buffer } of loaded) {
-      const src = source(c, url, buffer)
-      src.start(t)
+    loaded.forEach(({ url, data: buffer }, i) => {
+      if (i) t += lineGap(voiced[i - 1].who, voiced[i].who)
+      const [from, to] = spanOf(buffer)
+      const src = source(c, url, buffer, lineGainFor(url, buffer))
+      src.start(t, from, to - from)
       starts.push(t)
+      durations.push(to - from)
       sources.push(src)
-      lines.push({ start: t, env: levelOf(buffer) })
-      t += buffer.duration + LINE_GAP
-    }
+      const env = levelOf(buffer)
+      lines.push({ start: t, env: env.subarray(Math.floor(from * LEVEL_RATE), Math.ceil(to * LEVEL_RATE)) })
+      t += to - from
+    })
     audio.playing = `pod:${name}`
-    audio.lines = loaded.map((l) => l.data.duration)
+    audio.lines = durations
     track = { c, lines }
-    watch(c, sources[sources.length - 1], t0, t - LINE_GAP, starts)
+    watch(c, sources[sources.length - 1], t0, t, starts)
   } catch {
     audio.playing = null
   }
