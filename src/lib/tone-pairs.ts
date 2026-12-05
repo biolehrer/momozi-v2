@@ -44,12 +44,8 @@ export const PAIR_EXCLUDED: ReadonlySet<string> = new Set([
   '哪个|na3 ge5',
   // meist als Ergänzung nach dem Verb mit leichtem 下 (看一下 kàn yíxia)
   '一下|yi2 xia4',
-  // 3. Ton vor einer leichten Silbe, die selbst aus einem 3. Ton kommt: Die erste Silbe bleibt tief (jiějie) oder
-  // steigt wie ein 2. Ton (jiéjie), je nach Wort und Sprecher. Bis zur Klärung mit einer Lehrkraft nicht dabei.
-  // (-子 ist eine Endung ohne eigenen Ton: 饺子, 椅子 und 本子 bleiben dabei.)
-  '姐姐|jie3 jie5',
-  '奶奶|nai3 nai5',
-  '耳朵|er3 duo5',
+  // Nicht ausgeschlossen: 姐姐, 奶奶, 耳朵. Ihre leichte Silbe kommt aus einem 3. Ton, die erste bleibt trotzdem tief
+  // (halber 3. Ton, „3 + leicht“), anders als in 小姐 xiáojie oder 想想; Belege in docs/lerninhalte.md.
 ])
 
 /**

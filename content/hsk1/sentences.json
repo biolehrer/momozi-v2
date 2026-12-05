@@ -6781,15 +6781,18 @@
     },
     {
       "id": "h1-l27-s09",
-      "zh": "我很早起床。",
+      "zh": "我很早起床，很晚睡觉。",
       "words": [
         "我|wo3",
         "很|hen3",
         "早|zao3",
-        "起床|qi3 chuang2"
+        "起床|qi3 chuang2",
+        "很|hen3",
+        "晚|wan3",
+        "睡觉|shui4 jiao4"
       ],
-      "spoken": "wo2/hen2/zao2/qi3 chuang2 .",
-      "de": "Ich stehe sehr früh auf."
+      "spoken": "wo2/hen2/zao2/qi3 chuang2 , hen2/wan3/shui4 jiao4 .",
+      "de": "Ich stehe sehr früh auf und gehe sehr spät schlafen."
     },
     {
       "id": "h1-l27-s10",
@@ -6859,15 +6862,22 @@
     },
     {
       "id": "h1-l27-s15",
-      "zh": "我很晚睡觉。",
+      "zh": "你明天要很早起床吗？",
       "words": [
-        "我|wo3",
+        "你|ni3",
+        "明天|ming2 tian1",
+        "要|yao4",
         "很|hen3",
-        "晚|wan3",
-        "睡觉|shui4 jiao4"
+        "早|zao3",
+        "起床|qi3 chuang2",
+        "吗|ma5"
       ],
-      "spoken": "wo2/hen2/wan3/shui4 jiao4 .",
-      "de": "Ich gehe sehr spät schlafen."
+      "spoken": "ni3/ming2 tian1/yao4/hen2/zao2/qi3 chuang2/ma5 ?",
+      "de": "Musst du morgen sehr früh aufstehen?",
+      "note": "要 heißt hier „müssen“.",
+      "alt": [
+        "明天你要很早起床吗？"
+      ]
     },
     {
       "id": "h1-l27-s16",
@@ -6992,16 +7002,22 @@
     },
     {
       "id": "h1-l27-s24",
-      "zh": "保罗很早去医院。",
+      "zh": "保罗明天要很早去医院。",
       "words": [
         "保罗|bao3 luo2",
+        "明天|ming2 tian1",
+        "要|yao4",
         "很|hen3",
         "早|zao3",
         "去|qu4",
         "医院|yi1 yuan4"
       ],
-      "spoken": "bao3 luo2/hen2/zao3/qu4/yi1 yuan4 .",
-      "de": "Paul fährt sehr früh ins Krankenhaus."
+      "spoken": "bao3 luo2/ming2 tian1/yao4/hen2/zao3/qu4/yi1 yuan4 .",
+      "de": "Paul muss morgen sehr früh ins Krankenhaus.",
+      "note": "要 heißt hier „müssen“.",
+      "alt": [
+        "明天保罗要很早去医院。"
+      ]
     },
     {
       "id": "h1-l28-s01",
@@ -7163,16 +7179,16 @@
     },
     {
       "id": "h1-l28-s12",
-      "zh": "你有什么事？",
+      "zh": "有事吗？",
       "words": [
-        "你|ni3",
         "有|you3",
-        "什么|shen2 me5",
-        "事|shi4"
+        "事|shi4",
+        "吗|ma5"
       ],
-      "spoken": "ni2/you3/shen2 me5/shi4 ?",
-      "de": "Worum geht es?",
-      "lit": "Du hast was für eine Sache?"
+      "spoken": "you3/shi4/ma5 ?",
+      "de": "Was gibt's?",
+      "lit": "Gibt es eine Sache?",
+      "note": "Freundliche Frage, wenn jemand anruft oder vorbeikommt. 你有什么事？ kann je nach Ton schroff klingen."
     },
     {
       "id": "h1-l28-s13",
@@ -7562,7 +7578,8 @@
         "便宜|pian2 yi5"
       ],
       "spoken": "zhe4 ge5/hen3/pian2 yi5 .",
-      "de": "Das ist billig."
+      "de": "Das ist billig.",
+      "note": "In 便宜 liest man 便 pián. Sonst heißt es meist biàn „bequem“, etwa in 方便 (fāngbiàn) „praktisch“."
     },
     {
       "id": "h1-l30-s08",
@@ -9249,7 +9266,7 @@
       "spoken": "qing3/kan4/di4/wu3/ye4 .",
       "de": "Schaut bitte auf Seite fünf.",
       "lit": "Bitte seht fünfte Seite.",
-      "note": "页 (yè) ist die Seite."
+      "note": "页 (yè) ist die Seite. Lehrkräfte sagen auch 翻到第五页 (fān dào dì wǔ yè) „blättert auf Seite fünf“."
     },
     {
       "id": "h1-l35a-s03",
@@ -9561,7 +9578,8 @@
       ],
       "spoken": "zhe4 ge5/han4 yu2/zen3 me5/shuo1 ?",
       "de": "Wie sagt man das auf Chinesisch?",
-      "lit": "Das Chinesisch wie sagen?"
+      "lit": "Das Chinesisch wie sagen?",
+      "note": "Ebenso richtig und im Alltag noch häufiger: 这个中文怎么说？"
     },
     {
       "id": "h1-l36-s08",
