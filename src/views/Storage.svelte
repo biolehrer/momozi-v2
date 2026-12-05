@@ -1,7 +1,8 @@
 <script lang="ts">
   // Seite „Speicher“ (Optionen → Speicher verwalten): wie viel die App auf dem Gerät belegt und wofür, je HSK-Stufe
   // alles für unterwegs laden (Ton der Wörter, Sätze und Gespräche, Strichfolgen der Zeichen; dazu die Silben unter
-  // „Pinyin üben“) und die Zwischenspeicher leeren. Stufen ohne Lektionen (nur Wörter für „Zeichen üben“) stehen
+  // „Pinyin üben“), den Ton der Sätze einer Stufe wieder löschen (Wörter bleiben, spätere Stufen brauchen sie) und die
+  // Zwischenspeicher leeren. Stufen ohne Lektionen (nur Wörter für „Zeichen üben“) stehen
   // eingeklappt unter „Weitere Stufen“. Laden und Messen in lib/offline.svelte.ts, Rechenlogik in lib/storage.ts.
   import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
@@ -17,6 +18,8 @@
     loadForOffline,
     measureStorage,
     offline,
+    removeSentenceAudio,
+    sentenceAudioUse,
     stopLoading,
     storagePersisted,
     type StorageUse,
@@ -28,6 +31,7 @@
     formatBytes,
     hanziOfWords,
     levelContent,
+    levelRecordingIds,
     offlineShare,
     sharePercent,
     type OfflineFile,
@@ -58,6 +62,10 @@
   let showMore = $state(false)
   let confirmClear = $state(false)
   let cleared = $state(false)
+  /** Satzaufnahmen je Stufe auf dem Gerät */
+  let sentenceUse = $state.raw<ReadonlyMap<number, { bytes: number; files: number }>>(new Map())
+  let confirmLevel = $state<number | null>(null)
+  let removedLevel = $state<number | null>(null)
 
   const absolute = (files: OfflineFile[]) => files.map((f) => ({ url: absoluteUrl(f.url), bytes: f.bytes }))
 
@@ -102,6 +110,21 @@
     }
     return out
   })
+  /** je Stufe mit Lektionen: IDs ihrer Satzaufnahmen (Sätze mit Abwandlungen, Gespräche, Podcasts, Abschlusstest) */
+  const recordings = $derived.by(() => {
+    const d = course.data
+    const out = new Map<number, Set<string>>()
+    if (!d) return out
+    for (const level of d.levels) {
+      const c = levelContent(level, d)
+      if (!c.lessons) continue
+      const texts = d.nodes.filter((n) => n.level === level).flatMap((n) => d.texts.get(n.id) ?? [])
+      out.set(level, levelRecordingIds(c.sentences, texts, d.exam.get(level)))
+    }
+    return out
+  })
+  /** Stufen, deren Sätze gerade Platz belegen */
+  const removable = $derived([...sentenceUse].filter(([, u]) => u.files > 0).map(([level, u]) => ({ level, ...u })))
   const shown = $derived(packs.filter((p) => showMore || !p.more))
   const hidden = $derived(packs.filter((p) => p.more))
   /** Stand je Zeile; rechnet nur neu, wenn sich der Zwischenspeicher ändert, nicht bei jeder geladenen Datei */
@@ -120,10 +143,38 @@
     use = u
     persisted = p
     measured = true
+    await measureSentences()
   }
+
+  async function measureSentences() {
+    if (!supported) return
+    const entries = await Promise.all([...recordings].map(async ([level, ids]) => [level, await sentenceAudioUse(ids)] as const))
+    sentenceUse = new Map(entries)
+  }
+
+  /** Ton der Sätze einer Stufe löschen, erst nach einem zweiten Tipp */
+  async function removeLevel(level: number) {
+    if (confirmLevel !== level) {
+      confirmLevel = level
+      return
+    }
+    confirmLevel = null
+    const ids = recordings.get(level)
+    if (!ids) return
+    await removeSentenceAudio(ids)
+    offline.last = null
+    removedLevel = level
+    await refresh()
+  }
+
+  // sobald die Lerninhalte da sind (beim Öffnen der Seite noch nicht immer), messen, was ihre Sätze belegen
+  $effect(() => {
+    if (recordings.size) void measureSentences()
+  })
 
   function load(p: Pack) {
     cleared = false
+    removedLevel = null
     void loadForOffline(p.id, [
       { cache: CACHE.audio, urls: offlineShare(p.audio, cached).missing },
       { cache: CACHE.strokes, urls: offlineShare(p.strokes, cached).missing },
@@ -281,6 +332,34 @@
         {/if}
       {/if}
     </div>
+
+    {#if removable.length || removedLevel !== null}
+      <p class="section-title">Sätze einer Stufe löschen</p>
+      <div class="card stack">
+        <span class="muted small"
+          >Etwa wenn du eine Stufe abgeschlossen hast: Löscht den Ton ihrer Sätze, Gespräche und Podcasts. Die Wörter bleiben,
+          weil spätere Stufen sie brauchen, ebenso dein Lernstand. Kommen die Sätze beim Wiederholen wieder dran, lädt die App
+          sie bei Bedarf neu, sobald Internet da ist.</span
+        >
+        {#if removedLevel !== null}<span class="small">HSK {removedLevel}: Ton der Sätze gelöscht.</span>{/if}
+        {#if removable.length}
+          <div class="packs">
+            {#each removable as l (l.level)}
+              <div class="pack">
+                <div class="pack-text">
+                  <span class="pack-title">HSK {l.level}</span>
+                  <span class="muted small">{count(l.files)}{NBSP}{l.files === 1 ? 'Aufnahme' : 'Aufnahmen'}{NBSP}· etwa{NBSP}{formatBytes(l.bytes)}</span>
+                </div>
+                <button class="btn small" class:bad={confirmLevel === l.level} disabled={offline.job !== null} onclick={() => removeLevel(l.level)}>
+                  {confirmLevel === l.level ? 'Wirklich löschen?' : 'Löschen'}
+                </button>
+              </div>
+            {/each}
+          </div>
+          {#if confirmLevel !== null}<button class="btn small ghost" onclick={() => (confirmLevel = null)}>Abbrechen</button>{/if}
+        {/if}
+      </div>
+    {/if}
 
     <p class="section-title">Zwischenspeicher leeren</p>
     <div class="card stack">

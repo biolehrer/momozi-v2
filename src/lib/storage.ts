@@ -81,6 +81,38 @@ export function levelContent(
   return { words: [...words], sentences: [...(course.levelSentences.get(level) ?? [])], lessons: lessons.length > 0 }
 }
 
+/**
+ * Gehört die Adresse zu einer Satzaufnahme mit einer dieser IDs (Lernsätze, Zeilen von Gesprächen und Podcasts)?
+ * Satzaufnahmen heißen in der Audiodatenbank `<Ordner>/<ID>.<Hash>.mp3`, in jeder Stimme (hsk1/s, hsk1/sm) und jeder
+ * Fassung; so trifft es auch ältere Fassungen, die nach einer neuen Aufnahme noch im Zwischenspeicher liegen.
+ * Wort- und Silbenaufnahmen beginnen mit Zeichencodes (4e00_yi1…), nie mit einer Satz-ID.
+ */
+export function isSentenceFileOf(url: string, ids: ReadonlySet<string>): boolean {
+  const name = url.slice(url.lastIndexOf('/') + 1)
+  const dot = name.indexOf('.')
+  return dot > 0 && ids.has(name.slice(0, dot))
+}
+
+/**
+ * IDs mit eigener Satzaufnahme in einer Stufe: ihre Sätze (mit Abwandlungen), die Zeilen ihrer Texte (auch die zweite
+ * passende Antwort im Rollenspiel) und die Zeilen ihres Abschlusstests, also alles mit `id` und `spoken`. Das nimmt
+ * „Sätze einer Stufe löschen“ auf der Seite „Speicher“ vom Gerät; Wörter bleiben, spätere Stufen brauchen sie.
+ */
+export function levelRecordingIds(sentences: readonly string[], texts: readonly unknown[], exam: unknown): Set<string> {
+  const out = new Set(sentences)
+  const walk = (x: unknown) => {
+    if (Array.isArray(x)) x.forEach(walk)
+    else if (x && typeof x === 'object') {
+      const o = x as Record<string, unknown>
+      if (typeof o.id === 'string' && typeof o.spoken === 'string') out.add(o.id)
+      Object.values(o).forEach(walk)
+    }
+  }
+  walk(texts)
+  walk(exam)
+  return out
+}
+
 /** eine Datei zum Laden: Adresse (absolut, wie Request.url im Zwischenspeicher) und geschätzte Größe */
 export interface OfflineFile {
   url: string

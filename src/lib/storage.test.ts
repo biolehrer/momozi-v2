@@ -5,7 +5,9 @@ import {
   WORD_FILE_AVG,
   formatBytes,
   hanziOfWords,
+  isSentenceFileOf,
   levelContent,
+  levelRecordingIds,
   offlineShare,
   sentenceFileBytes,
   sharePercent,
@@ -89,6 +91,31 @@ describe('Speicher', () => {
     expect(all.share).toBe(1)
     // nichts zu laden: gilt als vollständig
     expect(offlineShare([], new Set()).share).toBe(1)
+  })
+
+  it('erkennt die Satzaufnahmen einer Stufe in jeder Stimme und Fassung, nicht die Wörter', () => {
+    const ids = new Set(['h1-l01-s01', 'h1-cv01-03b'])
+    const base = 'https://example.org/momozi-audio/'
+    expect(isSentenceFileOf(`${base}hsk1/s/h1-l01-s01.7e7ac61f.mp3`, ids)).toBe(true)
+    expect(isSentenceFileOf(`${base}hsk1/sm/h1-l01-s01.cb068f51.mp3`, ids)).toBe(true)
+    expect(isSentenceFileOf(`${base}hsk1/s/h1-cv01-03b.02101554.mp3`, ids)).toBe(true)
+    // andere Sätze, Wörter und Silben bleiben
+    expect(isSentenceFileOf(`${base}hsk1/s/h1-l01-s010.7e7ac61f.mp3`, ids)).toBe(false)
+    expect(isSentenceFileOf(`${base}hsk2/s/h2-l01-s01.7e7ac61f.mp3`, ids)).toBe(false)
+    expect(isSentenceFileOf(`${base}hsk1/w/4e00_yi1.4749da28.mp3`, ids)).toBe(false)
+    expect(isSentenceFileOf(`${base}index.json`, ids)).toBe(false)
+  })
+
+  it('sammelt die IDs mit Satzaufnahme einer Stufe: Sätze, Textzeilen samt zweiter Antwort, Abschlusstest', () => {
+    const line = (id: string, extra = {}) => ({ id, zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!', ...extra })
+    const texts = [
+      { id: 'h1-cv01', lines: [line('h1-cv01-01'), line('h1-cv01-02', { choice: { also: [line('h1-cv01-02b')], wrong: [{ zh: '再见！', words: [], spoken: 'zai4 jian4 !', de: 'Tschüss!' }] } })] },
+    ]
+    const exam = { level: 1, hearWord: [{ id: 'h1-pt-hw01', example: { line: line('h1-pt-hw01-0') }, items: [{ line: line('h1-pt-hw01-1') }] }] }
+    expect([...levelRecordingIds(['h1-l01-s01', 'h1-l01-v01'], texts, exam)].sort()).toEqual(
+      ['h1-cv01-01', 'h1-cv01-02', 'h1-cv01-02b', 'h1-l01-s01', 'h1-l01-v01', 'h1-pt-hw01-0', 'h1-pt-hw01-1'].sort(),
+    )
+    expect([...levelRecordingIds([], [], undefined)]).toEqual([])
   })
 
   it('zeigt den Anteil in ganzen Prozent', () => {
