@@ -1212,6 +1212,16 @@
           }
         },
         {
+          "id": "h1-pc03",
+          "title": "Und wer bist du?",
+          "goal": "Du hörst, wie sich Xinyi und Haoran vorstellen, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
+          }
+        },
+        {
           "id": "h1-l06",
           "title": "Freut mich!",
           "goal": "Du kannst sagen, dass du dich freust, jemanden kennenzulernen, und Menschen höflich anreden.",
@@ -1446,6 +1456,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-cv05",
+          "title": "Der Sitznachbar",
+          "goal": "Du spielst Lena und lernst im neuen Kurs deinen Sitznachbarn kennen.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
           }
         },
         {
@@ -2543,7 +2563,7 @@
         {
           "id": "h1-pc01",
           "title": "Große Schwester, kleiner Bruder",
-          "goal": "Du hörst Xinyi und Haoran zu und beantwortest zwei Fragen dazu.",
+          "goal": "Du hörst Xinyi und Haoran zu und löst sechs Aufgaben dazu.",
           "kind": "podcast",
           "reviewed": {
             "by": "Claude",
@@ -2961,6 +2981,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-cv06",
+          "title": "Chinesische Freunde",
+          "goal": "Du spielst Lena und erzählst Xinyis Vater von deinen chinesischen Freunden.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
           }
         },
         {
@@ -3815,6 +3845,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-29"
+          }
+        },
+        {
+          "id": "h1-pc04",
+          "title": "Bei den Eltern wohnen",
+          "goal": "Du hörst, wo Xinyi und Haoran wohnen und was ihre Mütter dazu sagen, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
           }
         },
         {
@@ -4987,6 +5027,16 @@
           }
         },
         {
+          "id": "h1-pc05",
+          "title": "Immer Baozi?",
+          "goal": "Du hörst, was Haoran morgens, mittags und abends isst, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
+          }
+        },
+        {
           "id": "h1-l23",
           "title": "Lecker!",
           "goal": "Du kannst Essen loben, sagen, dass etwas zu teuer ist, und Gästen etwas anbieten.",
@@ -5838,6 +5888,16 @@
           }
         },
         {
+          "id": "h1-pc06",
+          "title": "Sieben Stunden",
+          "goal": "Du hörst, wie spät es in Peking und in Deutschland ist, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
+          }
+        },
+        {
           "id": "h1-l27",
           "title": "Wann?",
           "goal": "Du kannst fragen und sagen, wann etwas geschieht und wie lange etwas dauert.",
@@ -6110,6 +6170,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
+          }
+        },
+        {
+          "id": "h1-cv07",
+          "title": "Viel zu früh!",
+          "goal": "Du spielst Lena und suchst mit Paul eine Uhrzeit, die euch beiden passt.",
+          "kind": "gespraech",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-05"
@@ -6945,6 +7015,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-29"
+          }
+        },
+        {
+          "id": "h1-pc07",
+          "title": "Fünfhundert Yuan",
+          "goal": "Du hörst, was Haorans neue Kleidung gekostet hat und was Xinyi dazu sagt, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
           }
         },
         {
@@ -8032,6 +8112,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-29"
+          }
+        },
+        {
+          "id": "h1-pc08",
+          "title": "Wer schreibt schöner?",
+          "goal": "Du hörst, wer schöner chinesische Zeichen schreibt, Haoran oder Paul, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
           }
         },
         {
@@ -9206,7 +9296,7 @@
         {
           "id": "h1-pc02",
           "title": "Wie war dein Wochenende?",
-          "goal": "Du hörst Xinyi und Haoran zu und beantwortest zwei Fragen dazu.",
+          "goal": "Du hörst Xinyi und Haoran zu und löst sechs Aufgaben dazu.",
           "kind": "podcast",
           "reviewed": {
             "by": "Claude",
@@ -9892,6 +9982,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-11-28"
+          }
+        },
+        {
+          "id": "h1-cv08",
+          "title": "Ein neugieriger Herr",
+          "goal": "Du spielst Lena und antwortest einem neugierigen Herrn im Park.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-05"
           }
         },
         {

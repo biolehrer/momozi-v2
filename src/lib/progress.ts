@@ -6,8 +6,6 @@ import type { LessonProgress } from './types.ts'
 
 /** done: abgeschlossen · current: als Nächstes dran · open: frei (Testmodus) · locked: noch gesperrt */
 export type LessonState = 'done' | 'current' | 'open' | 'locked'
-/** wie LessonState; soon: Knoten, den es noch nicht gibt (Podcast ohne Aufnahme) */
-export type StepState = LessonState | 'soon'
 
 /**
  * XP, wenn ein Teil einer Lektion zum ersten Mal geschafft ist (eine Lektion ohne Teile ist ein Teil), ebenso für
@@ -107,22 +105,21 @@ export function lessonStates(path: readonly PathLesson[], done: ReadonlySet<stri
  * dem letzten geschafften; davor Ausgelassenes bleibt frei (etwa ein Training, das es beim Lernen noch nicht gab).
  * Ebenso nach einem Sprung (`start`: Stelle des ersten Schritts der Einheit, zu der man vorgesprungen ist,
  * placement.ts): Alles davor bleibt frei, dran ist der erste offene Schritt ab dort. Alles danach ist gesperrt, außer im
- * Testmodus (`unlockAll`). Knoten, die es noch nicht gibt (`soon`), halten nichts auf, freiwillige (`optional`,
- * „Aussprache“) sind immer offen oder geschafft und nie als Nächstes dran.
+ * Testmodus (`unlockAll`). Freiwillige Knoten (`optional`, „Aussprache“) sind immer offen oder geschafft und nie als
+ * Nächstes dran.
  */
 export function stepStates(
-  steps: readonly { id: string; soon?: boolean; optional?: boolean }[],
+  steps: readonly { id: string; optional?: boolean }[],
   done: ReadonlySet<string>,
   unlockAll = false,
   start = -1,
-): StepState[] {
+): LessonState[] {
   let last = start - 1
   steps.forEach((s, i) => {
     if (done.has(s.id) && !s.optional) last = Math.max(last, i)
   })
-  const current = steps.findIndex((s, i) => i > last && !s.soon && !s.optional && !done.has(s.id))
+  const current = steps.findIndex((s, i) => i > last && !s.optional && !done.has(s.id))
   return steps.map((s, i) => {
-    if (s.soon) return 'soon'
     if (done.has(s.id)) return 'done'
     // freiwillig: immer offen, nie als Nächstes dran
     if (s.optional) return 'open'
@@ -145,7 +142,7 @@ export interface LevelSummary {
 
 /**
  * Stand je HSK-Stufe aus dem Lernstand je Lektion und Knoten; Stufen ohne Lektionen erscheinen mit 0 Lektionen.
- * Knoten, die es noch nicht gibt (`soon`), und freiwillige (`optional`) zählen nicht.
+ * Freiwillige Knoten (`optional`) zählen nicht.
  */
 export function levelSummaries(
   path: readonly PathLesson[],
@@ -156,7 +153,7 @@ export function levelSummaries(
   return levels.map((level) => {
     const inLevel = path.filter((l) => l.level === level)
     const done = (l: PathLesson) => partsDone(records.get(l.id), partCount(l))
-    const nodesIn = nodes.filter((n) => n.level === level && !n.soon && !n.optional)
+    const nodesIn = nodes.filter((n) => n.level === level && !n.optional)
     const nodeDone = (n: PathNodeEntry) => records.get(n.id)?.doneAt !== undefined
     return {
       level,
@@ -211,16 +208,15 @@ interface UnitStep {
   unitNumber: number
   unitTitle: string
   unitIcon?: string
-  soon?: boolean
   optional?: boolean
 }
 
 /**
- * Zählt der Schritt dafür, dass seine Einheit geschafft ist? Nicht: „kommt später“, freiwillige Schritte (Aussprache)
+ * Zählt der Schritt dafür, dass seine Einheit geschafft ist? Nicht: freiwillige Schritte (Aussprache)
  * und der Abschlusstest der Stufe. Er steht zwar in ihrer letzten Einheit, hat aber seinen eigenen Abschluss; die
  * Einheit ist mit ihrer letzten Lektion geschafft.
  */
-const countsForUnit = (s: UnitStep) => !s.soon && !s.optional && s.kind !== 'test'
+const countsForUnit = (s: UnitStep) => !s.optional && s.kind !== 'test'
 
 /**
  * Ist mit dem gerade erstmals ganz geschafften Schritt `id` seine Einheit fertig (alle Schritte geschafft, die dafür

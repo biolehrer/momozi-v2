@@ -151,7 +151,7 @@ const EXTRAS: readonly [PathStep['kind'], string, string][] = [
 
 /**
  * Kurzübersicht einer Einheit aus ihren Schritten im Pfad (unitStepsOf). Gezählt wird nur, was die App kennt (wie im
- * Lehrplan); Podcasts ohne Aufnahme (`soon`) fehlen, wie sie auch nichts aufhalten.
+ * Lehrplan); freiwillige Knoten wie „Aussprache“ fehlen, wie sie auch nichts aufhalten.
  */
 export function unitOverview(
   steps: readonly PathStep[],
@@ -159,7 +159,7 @@ export function unitOverview(
   words: ReadonlyMap<string, unknown>,
   grammar: GrammarTitles,
 ): UnitOverview {
-  const real = steps.filter((s) => !(isNodeStep(s) && (s.soon || s.optional)))
+  const real = steps.filter((s) => !(isNodeStep(s) && s.optional))
   const lessons = real.filter((s): s is PathLesson => s.kind === 'neu')
   const facts = scopeOf(
     lessons.map((l) => lessonEntry(l, words, grammar)),

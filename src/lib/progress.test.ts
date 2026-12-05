@@ -162,43 +162,44 @@ describe('Teile einer Lektion', () => {
 })
 
 describe('Schritte im Pfad: Lektionen und Knoten', () => {
-  const steps = [{ id: 'l1' }, { id: 'l2' }, { id: 't1' }, { id: 'pc1', soon: true }, { id: 'l3' }, { id: 'l4' }]
+  // ein Podcast ohne Aufnahme (pc1) ist ein Schritt wie jeder andere: Man liest ihn
+  const steps = [{ id: 'l1' }, { id: 'l2' }, { id: 't1' }, { id: 'pc1' }, { id: 'l3' }, { id: 'l4' }]
 
-  it('dran ist der erste offene Schritt hinter dem letzten geschafften, Knoten ohne Inhalt halten nichts auf', () => {
-    expect(stepStates(steps, new Set())).toEqual(['current', 'locked', 'locked', 'soon', 'locked', 'locked'])
-    expect(stepStates(steps, new Set(['l1', 'l2', 't1']))).toEqual(['done', 'done', 'done', 'soon', 'current', 'locked'])
+  it('dran ist der erste offene Schritt hinter dem letzten geschafften', () => {
+    expect(stepStates(steps, new Set())).toEqual(['current', 'locked', 'locked', 'locked', 'locked', 'locked'])
+    expect(stepStates(steps, new Set(['l1', 'l2', 't1']))).toEqual(['done', 'done', 'done', 'current', 'locked', 'locked'])
   })
 
   it('davor Ausgelassenes bleibt frei (etwa ein Training, das es beim Lernen noch nicht gab)', () => {
-    expect(stepStates(steps, new Set(['l1', 'l2', 'l3']))).toEqual(['done', 'done', 'open', 'soon', 'done', 'current'])
+    expect(stepStates(steps, new Set(['l1', 'l2', 'l3']))).toEqual(['done', 'done', 'open', 'open', 'done', 'current'])
   })
 
   it('Testmodus: alles frei, was es gibt', () => {
-    expect(stepStates(steps, new Set(['l1']), true)).toEqual(['done', 'current', 'open', 'soon', 'open', 'open'])
+    expect(stepStates(steps, new Set(['l1']), true)).toEqual(['done', 'current', 'open', 'open', 'open', 'open'])
   })
 
   it('alles geschafft: nichts mehr dran', () => {
-    expect(stepStates(steps, new Set(['l1', 'l2', 't1', 'l3', 'l4']))).not.toContain('current')
+    expect(stepStates(steps, new Set(['l1', 'l2', 't1', 'pc1', 'l3', 'l4']))).not.toContain('current')
   })
 
   it('nach einem Sprung: dran ist das Sprungziel, alles davor bleibt frei', () => {
-    expect(stepStates(steps, new Set(), false, 4)).toEqual(['open', 'open', 'open', 'soon', 'current', 'locked'])
-    expect(stepStates(steps, new Set(['l1']), false, 4)).toEqual(['done', 'open', 'open', 'soon', 'current', 'locked'])
+    expect(stepStates(steps, new Set(), false, 4)).toEqual(['open', 'open', 'open', 'open', 'current', 'locked'])
+    expect(stepStates(steps, new Set(['l1']), false, 4)).toEqual(['done', 'open', 'open', 'open', 'current', 'locked'])
     // schon weiter als das Sprungziel: wie ohne Sprung
-    expect(stepStates(steps, new Set(['l1', 'l2', 't1', 'l3']), false, 1)).toEqual(['done', 'done', 'done', 'soon', 'done', 'current'])
+    expect(stepStates(steps, new Set(['l1', 'l2', 't1', 'pc1', 'l3']), false, 1)).toEqual(['done', 'done', 'done', 'done', 'done', 'current'])
     // Sprungziel schon geschafft: der nächste offene Schritt danach
-    expect(stepStates(steps, new Set(['l3']), false, 4)).toEqual(['open', 'open', 'open', 'soon', 'done', 'current'])
+    expect(stepStates(steps, new Set(['l3']), false, 4)).toEqual(['open', 'open', 'open', 'open', 'done', 'current'])
     // ohne gültiges Ziel (Einheit gibt es nicht mehr): wie ohne Sprung
     expect(stepStates(steps, new Set(), false, -1)).toEqual(stepStates(steps, new Set()))
   })
 
   it('ein freiwilliger Knoten (Aussprache) ist immer offen oder geschafft, nie dran, und sperrt nichts', () => {
     const withStart = [{ id: 'a', optional: true }, ...steps]
-    expect(stepStates(withStart, new Set())).toEqual(['open', 'current', 'locked', 'locked', 'soon', 'locked', 'locked'])
-    expect(stepStates(withStart, new Set(['a']))).toEqual(['done', 'current', 'locked', 'locked', 'soon', 'locked', 'locked'])
-    expect(stepStates(withStart, new Set(['l1']))).toEqual(['open', 'done', 'current', 'locked', 'soon', 'locked', 'locked'])
+    expect(stepStates(withStart, new Set())).toEqual(['open', 'current', 'locked', 'locked', 'locked', 'locked', 'locked'])
+    expect(stepStates(withStart, new Set(['a']))).toEqual(['done', 'current', 'locked', 'locked', 'locked', 'locked', 'locked'])
+    expect(stepStates(withStart, new Set(['l1']))).toEqual(['open', 'done', 'current', 'locked', 'locked', 'locked', 'locked'])
     // auch nach einem Sprung bleibt er offen
-    expect(stepStates(withStart, new Set(), false, 5)).toEqual(['open', 'open', 'open', 'open', 'soon', 'current', 'locked'])
+    expect(stepStates(withStart, new Set(), false, 5)).toEqual(['open', 'open', 'open', 'open', 'open', 'current', 'locked'])
   })
 })
 
@@ -222,12 +223,14 @@ describe('XP für Knoten', () => {
     },
   ]
   const path = buildPath(files)
-  const nodes: PathNodeEntry[] = buildNodes(files, path).map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
+  // ein Podcast ohne Aufnahme zählt wie einer mit: Man liest ihn
+  const nodes: PathNodeEntry[] = buildNodes(files, path).map((n) => (n.kind === 'podcast' ? { ...n, unvoiced: true } : n))
   const done = (id: string): [string, LessonProgress] => [id, { lessonId: id, level: 1, xp: 10, doneAt: 1, lastAt: 1, count: 1 }]
 
-  it('Training, Geschichte und Gespräch zählen zur Stufe, ein Podcast ohne Aufnahme nicht', () => {
-    expect(levelSummaries(path, new Map(), [1], nodes)[0]).toEqual({ level: 1, lessons: 1, done: 0, xp: 0, maxXp: 40 })
-    expect(levelSummaries(path, new Map([done('l1'), done('st1'), done('cv1')]), [1], nodes)[0]).toEqual({ level: 1, lessons: 1, done: 1, xp: 30, maxXp: 40 })
+  it('Training, Geschichte, Gespräch und Podcast (auch ohne Aufnahme) zählen zur Stufe', () => {
+    expect(levelSummaries(path, new Map(), [1], nodes)[0]).toEqual({ level: 1, lessons: 1, done: 0, xp: 0, maxXp: 50 })
+    expect(levelSummaries(path, new Map([done('l1'), done('st1'), done('cv1')]), [1], nodes)[0]).toEqual({ level: 1, lessons: 1, done: 1, xp: 30, maxXp: 50 })
+    expect(levelSummaries(path, new Map([done('l1'), done('st1'), done('cv1'), done('pc1')]), [1], nodes)[0]).toMatchObject({ xp: 40 })
     // ohne Knoten wie bisher
     expect(levelSummaries(path, new Map([done('l1')]), [1])[0]).toEqual({ level: 1, lessons: 1, done: 1, xp: 10, maxXp: 10 })
   })
@@ -269,7 +272,7 @@ describe('Anfangszeit (Momo stellt sich vor)', () => {
 })
 
 describe('unitJustDone', () => {
-  const step = (id: string, unitId: string, soon = false, kind = 'neu') => ({
+  const step = (id: string, unitId: string, kind = 'neu') => ({
     id,
     kind,
     unitId,
@@ -277,17 +280,17 @@ describe('unitJustDone', () => {
     unitNumber: unitId === 'u1' ? 1 : 2,
     unitTitle: unitId === 'u1' ? 'Begrüßen' : 'Familie',
     unitIcon: 'card',
-    soon,
   })
-  const steps = [step('a', 'u1'), step('b', 'u1'), step('p', 'u1', true), step('c', 'u2'), step('t', 'u2', false, 'test')]
+  const steps = [step('a', 'u1'), step('b', 'u1'), step('p', 'u1', 'podcast'), step('c', 'u2'), step('t', 'u2', 'test')]
 
-  it('meldet die Einheit, wenn ihr letzter offener Schritt geschafft ist (ohne „kommt später“)', () => {
-    expect(unitJustDone(steps, new Set(['a', 'b']), 'b')).toEqual({ id: 'u1', level: 1, number: 1, title: 'Begrüßen', icon: 'card' })
+  it('meldet die Einheit, wenn ihr letzter offener Schritt geschafft ist (auch ein Podcast)', () => {
+    expect(unitJustDone(steps, new Set(['a', 'b', 'p']), 'p')).toEqual({ id: 'u1', level: 1, number: 1, title: 'Begrüßen', icon: 'card' })
+    expect(unitJustDone(steps, new Set(['a', 'b']), 'b')).toBeNull()
   })
 
   it('wartet nicht auf freiwillige Schritte (Aussprache)', () => {
     const withStart = [{ ...step('ap', 'u1'), optional: true }, ...steps]
-    expect(unitJustDone(withStart, new Set(['a', 'b']), 'b')).toEqual({ id: 'u1', level: 1, number: 1, title: 'Begrüßen', icon: 'card' })
+    expect(unitJustDone(withStart, new Set(['a', 'b', 'p']), 'p')).toEqual({ id: 'u1', level: 1, number: 1, title: 'Begrüßen', icon: 'card' })
   })
 
   it('schweigt, solange noch ein Schritt der Einheit offen ist', () => {
@@ -306,7 +309,7 @@ describe('unitJustDone', () => {
 })
 
 describe('unitsDone', () => {
-  const step = (id: string, unitId: string, extra: { kind?: string; soon?: boolean; optional?: boolean } = {}) => ({
+  const step = (id: string, unitId: string, extra: { kind?: string; optional?: boolean } = {}) => ({
     id,
     kind: 'neu',
     unitId,
@@ -318,7 +321,7 @@ describe('unitsDone', () => {
   const steps = [
     step('ap', 'u1', { kind: 'aussprache', optional: true }),
     step('a', 'u1'),
-    step('p', 'u1', { kind: 'podcast', soon: true }),
+    step('p', 'u1', { kind: 'podcast' }),
     step('b', 'u1'),
     step('c', 'u2'),
     step('t', 'u2', { kind: 'test' }),
@@ -327,8 +330,9 @@ describe('unitsDone', () => {
   it('nur Einheiten, deren zählende Schritte alle geschafft sind', () => {
     expect(unitsDone(steps, new Set())).toEqual(new Set())
     expect(unitsDone(steps, new Set(['a']))).toEqual(new Set())
-    expect(unitsDone(steps, new Set(['a', 'b']))).toEqual(new Set(['u1']))
-    // Abschlusstest, freiwillige und spätere Schritte zählen nicht
-    expect(unitsDone(steps, new Set(['a', 'b', 'c']))).toEqual(new Set(['u1', 'u2']))
+    expect(unitsDone(steps, new Set(['a', 'b']))).toEqual(new Set())
+    expect(unitsDone(steps, new Set(['a', 'b', 'p']))).toEqual(new Set(['u1']))
+    // Abschlusstest und freiwillige Schritte zählen nicht
+    expect(unitsDone(steps, new Set(['a', 'b', 'p', 'c']))).toEqual(new Set(['u1', 'u2']))
   })
 })
