@@ -928,7 +928,7 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
     expectProblem(c, 'questions[1]: at „h1-pc01-01“ steht im Text vor „h1-pc01-02“, der Zeile einer früheren Frage')
   })
 
-  describe('Aufgaben zum Text: Lücke, Reihenfolge, Paare', () => {
+  describe('Aufgaben zum Text: Lücke, Reihenfolge, Paare, Was hörst du?, Wer sagt das?', () => {
     const gap = (extra: Record<string, unknown> = {}) => ({ type: 'gap', line: 'h1-st01-03', gap: 3, wrong: ['吗|ma5', '好|hao3'], ...extra })
     const order = (lines = ['h1-st01-01', 'h1-st01-02', 'h1-st01-03']) => ({ type: 'order', lines })
     const pairs = (words = ['我|wo3', '老师|lao3 shi1', '保罗|bao3 luo2']) => ({ type: 'pairs', words })
@@ -953,7 +953,7 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
     })
 
     it('unbekannte Art, unbekannte Felder, mindestens eine Verständnisfrage', () => {
-      expectProblem(withTasks({ ...gap(), type: 'luecke' }), 'questions[1]: type „luecke“ gibt es nicht (gap, order, pairs; ohne type eine Verständnisfrage)')
+      expectProblem(withTasks({ ...gap(), type: 'luecke' }), 'questions[1]: type „luecke“ gibt es nicht (gap, order, pairs, hear, who; ohne type eine Verständnisfrage)')
       expectProblem(withTasks(gap({ q: 'Welches Wort fehlt?' })), 'questions[1]: unbekanntes Feld „q“')
       expectProblem(withTasks(order(), { ...pairs(), lines: [] }), 'questions[2]: unbekanntes Feld „lines“')
       const c = withTasks(gap())
@@ -1032,6 +1032,53 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
       expect(problemsWith(c, W('是', 'shi4', 'sein; ich'))).toContain('words: „我|wo3“ und „是|shi4“ teilen eine Bedeutung, die Paare wären nicht eindeutig')
       c = withTasks(pairs(['不|bu4', '老师|lao3 shi1', '是|shi4']))
       expect(problemsWith(c, W('不', 'bu4', '(Partikel)'), W('是', 'shi4', '(Partikel)'))).toContain('words: „不|bu4“ und „是|shi4“ teilen eine Bedeutung')
+    })
+    /** Podcast mit einer dritten Zeile, damit „Was hörst du?“ genug Zeilen hat */
+    function podcastWith(...tasks: Record<string, unknown>[]) {
+      const c = withNodes()
+      podcast(c).lines.push({ id: 'h1-pc01-03', who: 'a', zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!' })
+      podcast(c).questions.push(...tasks)
+      return c
+    }
+    const hear = (lines = ['h1-pc01-01', 'h1-pc01-02', 'h1-pc01-03']) => ({ type: 'hear', lines })
+
+    it('Was hörst du? und Wer sagt das?: korrekt im Podcast und im Gespräch, nicht in der Geschichte', () => {
+      expect(run(podcastWith(hear(), { type: 'who', line: 'h1-pc01-02' })).problems).toEqual([])
+      const c = withNodes()
+      conversation(c).lines.push({ id: 'h1-cv01-03', who: 'a', zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!' })
+      conversation(c).questions.push({ type: 'hear', lines: ['h1-cv01-01', 'h1-cv01-02', 'h1-cv01-03'] }, { type: 'who', line: 'h1-cv01-01' })
+      expect(run(c).problems).toEqual([])
+      expectProblem(withTasks({ type: 'who', line: 'h1-st01-01' }), 'questions[1]: Wer sagt das? gibt es nur im Gespräch und im Podcast')
+      expectProblem(withTasks(hear(['h1-st01-01', 'h1-st01-02', 'h1-st01-03'])), 'questions[1]: Was hörst du? gibt es nur im Gespräch und im Podcast')
+    })
+
+    it('Was hörst du?: 3 bis 6 Zeilen dieses Texts, verschieden im Wortlaut und in der Übersetzung', () => {
+      expectProblem(podcastWith(hear(['h1-pc01-01', 'h1-pc01-02'])), 'questions[2]: 3 bis 6 Zeilen (lines), nicht 2')
+      expectProblem(podcastWith(hear(['h1-pc01-01', 'h1-pc01-02', 'h1-st01-01'])), 'questions[2]: lines: „h1-st01-01“ ist keine Zeile dieses Texts')
+      expectProblem(podcastWith(hear(['h1-pc01-01', 'h1-pc01-01', 'h1-pc01-02'])), 'questions[2]: lines: doppelt: h1-pc01-01')
+      let c = podcastWith(hear())
+      podcast(c).lines[2].de = 'Ich bin kein Lehrer.'
+      expectProblem(c, 'questions[2]: lines: „h1-pc01-02“ und „h1-pc01-03“ haben dieselbe Übersetzung')
+      c = podcastWith(hear())
+      podcast(c).lines[2] = { ...podcast(c).lines[0], id: 'h1-pc01-03', de: 'Sind Sie Lehrer?' }
+      expectProblem(c, 'questions[2]: lines: „h1-pc01-01“ und „h1-pc01-03“ lauten gleich')
+    })
+
+    it('Wer sagt das?: eine Zeile dieses Texts', () => {
+      expectProblem(podcastWith({ type: 'who', line: 'h1-cv01-01' }), 'questions[2]: line „h1-cv01-01“ ist keine Zeile dieses Texts')
+      expectProblem(podcastWith({ type: 'who' }), 'questions[2]: line „undefined“ ist keine Zeile dieses Texts')
+    })
+
+    it('keine Aufgabe an einer Zeile, an der im Rollenspiel eine zweite Antwort passt', () => {
+      const c = withNodes()
+      conversation(c).lines[1].choice = {
+        also: [{ id: 'h1-cv01-02b', zh: '不是。', words: ['不|bu4', '是|shi4'], spoken: 'bu2/shi4 .', de: 'Nein.' }],
+        wrong: [{ zh: '你好！', words: ['你好|ni3 hao3'], spoken: 'ni2 hao3 !', de: 'Hallo!', why: 'Die Lehrerin fragt, ob du Lehrer bist.' }],
+      }
+      conversation(c).questions.push({ type: 'gap', line: 'h1-cv01-02', gap: 2, wrong: ['好|hao3', '你|ni3'] }, { type: 'who', line: 'h1-cv01-02' })
+      const problems = run(c).problems.join('\n')
+      expect(problems).toContain('questions[1]: Zeile „h1-cv01-02“ hat im Rollenspiel eine zweite passende Antwort (choice.also)')
+      expect(problems).toContain('questions[2]: Zeile „h1-cv01-02“ hat im Rollenspiel eine zweite passende Antwort')
     })
   })
 

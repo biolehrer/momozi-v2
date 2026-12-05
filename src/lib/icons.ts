@@ -19,6 +19,9 @@ export const ICONS = {
   edit: 'M4 20h4L19 9l-4-4L4 16v4ZM13 7l4 4',
   eye: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12ZM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z',
   replay: 'M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5V9H9',
+  // Satz zurück und Satz vor (Podcast)
+  prev: 'M6.5 6v12M18 6.5v11L9.5 12 18 6.5Z',
+  next: 'M17.5 6v12M6 6.5v11l8.5-5.5L6 6.5Z',
   // Tuschpinsel („Zeichen schreiben“ unter „Üben“): Stiel, Zwinge, bauchige Spitze; bewusst anders als der Bleistift
   // der Lektionen
   brush: 'M15.97 8.03 20.5 3.5M14.49 6.54 17.46 9.51M13.36 7.68C11.45 7.89 8.12 11.63 4.94 19.06C12.37 15.88 16.11 12.55 16.32 10.64Z',

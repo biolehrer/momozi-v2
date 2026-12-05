@@ -202,6 +202,15 @@
           "answer": 0
         },
         {
+          "type": "gap",
+          "line": "h1-cv01-02",
+          "gap": 6,
+          "wrong": [
+            "口|kou3",
+            "岁|sui4"
+          ]
+        },
+        {
           "q": "Wo ist das Krankenhaus?",
           "options": [
             "direkt hinter Lena",
@@ -209,6 +218,34 @@
             "vor Lena"
           ],
           "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-cv01-01",
+            "h1-cv01-02",
+            "h1-cv01-04",
+            "h1-cv01-05",
+            "h1-cv01-06"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-cv01-01",
+            "h1-cv01-02",
+            "h1-cv01-04",
+            "h1-cv01-06"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "请问|qing3 wen4",
+            "书店|shu1 dian4",
+            "医院|yi1 yuan4",
+            "不客气|bu2 ke4 qi5"
+          ]
         }
       ],
       "reviewed": {
@@ -419,6 +456,15 @@
           "answer": 0
         },
         {
+          "type": "gap",
+          "line": "h1-cv02-03",
+          "gap": 1,
+          "wrong": [
+            "什么|shen2 me5",
+            "谁|shei2"
+          ]
+        },
+        {
           "q": "Was schlägt Haoran zum Trinken vor?",
           "options": [
             "Tee",
@@ -427,6 +473,32 @@
           ],
           "answer": 0,
           "at": "h1-cv02-05"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-cv02-01",
+            "h1-cv02-02",
+            "h1-cv02-03",
+            "h1-cv02-05"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-cv02-01",
+            "h1-cv02-02",
+            "h1-cv02-03"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "吃|chi1",
+            "喝|he1",
+            "包子|bao1 zi5",
+            "茶|cha2"
+          ]
         }
       ],
       "reviewed": {
@@ -659,6 +731,15 @@
           "answer": 0
         },
         {
+          "type": "gap",
+          "line": "h1-cv03-01",
+          "gap": 2,
+          "wrong": [
+            "本|ben3",
+            "杯|bei1"
+          ]
+        },
+        {
           "q": "Für wie viel kauft Lena das Teil?",
           "options": [
             "150 Yuan",
@@ -666,6 +747,33 @@
             "200 Yuan"
           ],
           "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-cv03-02",
+            "h1-cv03-03",
+            "h1-cv03-04",
+            "h1-cv03-06"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-cv03-02",
+            "h1-cv03-03",
+            "h1-cv03-04",
+            "h1-cv03-06"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "衣服|yi1 fu5",
+            "钱|qian2",
+            "贵|gui4",
+            "少|shao3"
+          ]
         }
       ],
       "reviewed": {
@@ -904,6 +1012,15 @@
           "answer": 0
         },
         {
+          "type": "gap",
+          "line": "h1-cv04-03",
+          "gap": 2,
+          "wrong": [
+            "几|ji3",
+            "谁|shei2"
+          ]
+        },
+        {
           "q": "Wer ist der Taxifahrer?",
           "options": [
             "Haorans Vater",
@@ -911,6 +1028,34 @@
             "Xinyis Vater"
           ],
           "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-cv04-01",
+            "h1-cv04-02",
+            "h1-cv04-03",
+            "h1-cv04-04",
+            "h1-cv04-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-cv04-01",
+            "h1-cv04-03",
+            "h1-cv04-05",
+            "h1-cv04-07"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "学校|xue2 xiao4",
+            "德国|de2 guo2",
+            "儿子|er2 zi5",
+            "朋友|peng2 you5"
+          ]
         }
       ],
       "reviewed": {

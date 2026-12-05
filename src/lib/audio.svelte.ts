@@ -120,6 +120,8 @@ export const audio = $state({
    * Punkt auf der Tonkurve, components/tones/ToneContour.svelte). Jedes Abspielen bringt ein neues Objekt.
    */
   span: null as { delay: number; dur: number } | null,
+  /** beim Hörtext (playLines): wie lange jede gespielte Zeile dauert (s), in derselben Reihenfolge wie activeWord */
+  lines: null as number[] | null,
   /**
    * zählt hoch, sobald ein Index (neu) geladen ist: Anzeigen, die von ihm abhängen (graue Knöpfe), rechnen dann neu.
    * Die Abfragen unten lesen ihn mit; automatisches Abspielen darum nicht in einem $effect, sondern in onMount.
@@ -647,6 +649,7 @@ export function stopAudio() {
   audio.playing = null
   audio.activeWord = -1
   audio.span = null
+  audio.lines = null
 }
 
 /** Kontext bereit machen; auf iOS nach dem Entsperren kurz warten – sonst nicht so tun, als liefe es */
@@ -670,6 +673,7 @@ function watch(c: AudioContext, last: AudioBufferSourceNode, startAt: number, en
     audio.playing = null
     audio.activeWord = -1
     audio.span = null
+    audio.lines = null
   }
   last.onended = finish
   if (starts) {
@@ -868,6 +872,7 @@ export async function playLines(name: string, lines: readonly SentenceRef[]) {
       t += buffer.duration + LINE_GAP
     }
     audio.playing = `pod:${name}`
+    audio.lines = loaded.map((l) => l.data.duration)
     watch(c, sources[sources.length - 1], t0, t - LINE_GAP, starts)
   } catch {
     audio.playing = null

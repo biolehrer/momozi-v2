@@ -172,6 +172,29 @@
           "answer": 0
         },
         {
+          "type": "who",
+          "line": "h1-pc01-07"
+        },
+        {
+          "type": "gap",
+          "line": "h1-pc01-04",
+          "gap": 6,
+          "wrong": [
+            "也|ye3",
+            "很|hen3"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-pc01-03",
+            "h1-pc01-04",
+            "h1-pc01-05",
+            "h1-pc01-06",
+            "h1-pc01-07"
+          ]
+        },
+        {
           "q": "Wie alt ist Haorans große Schwester?",
           "options": [
             "30",
@@ -179,6 +202,15 @@
             "3"
           ],
           "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-pc01-03",
+            "h1-pc01-05",
+            "h1-pc01-06",
+            "h1-pc01-07"
+          ]
         }
       ],
       "reviewed": {
@@ -362,6 +394,29 @@
           "answer": 0
         },
         {
+          "type": "who",
+          "line": "h1-pc02-06"
+        },
+        {
+          "type": "gap",
+          "line": "h1-pc02-04",
+          "gap": 3,
+          "wrong": [
+            "是|shi4",
+            "有|you3"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-pc02-03",
+            "h1-pc02-05",
+            "h1-pc02-06",
+            "h1-pc02-07",
+            "h1-pc02-08"
+          ]
+        },
+        {
           "q": "Was haben Xinyi und Lena am Samstag gemacht?",
           "options": [
             "Sie waren im Kino.",
@@ -369,6 +424,15 @@
             "Sie haben zu Hause geschlafen."
           ],
           "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-pc02-05",
+            "h1-pc02-06",
+            "h1-pc02-07",
+            "h1-pc02-08"
+          ]
         }
       ],
       "reviewed": {
