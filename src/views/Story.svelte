@@ -24,8 +24,8 @@
   // Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung
   // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp).
   // Podcast (#/podcast?id=…, erst wenn jede Zeile eine Aufnahme hat): Hörtext für zwei Stimmen mit Aufgaben. Statt des
-  // Texts steht ein Abspieler: ein Studio mit den Sprechern (wer spricht, leuchtet in der Farbe der Einheit, wippt leicht,
-  // und eine Sprechblase ohne Text zeigt Schallwellen auf seiner Seite), darunter eine Zeitleiste mit einem Abschnitt je
+  // Texts steht ein Abspieler: ein Studio mit den Sprechern (um den Kopf, wer spricht, atmet ein Lichthof in seiner Farbe
+  // mit dem Pegel seiner Aufnahme, speechLevel und lib/voice-level.ts), darunter eine Zeitleiste mit einem Abschnitt je
   // Satz in der Farbe des Sprechers (der laufende füllt sich, schon gehörte bleiben gefüllt; Antippen spielt ab diesem
   // Satz), Satz zurück, Anhören und Anhalten (Leertaste), Satz vor, und die Wahl „Am Stück“ oder „Satz für Satz“ (hält
   // nach jedem Satz an). Die Zeilen laufen am Stück mit kurzer Pause (playLines); nach dem Anhalten beginnt der Satz, der
@@ -55,7 +55,8 @@
   import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
   import Person from '../components/momo/Person.svelte'
-  import { audio, playLines, playSentence, preloadSentence, sentenceAudioUrl, stopAudio } from '../lib/audio.svelte'
+  import { audio, playLines, playSentence, preloadSentence, sentenceAudioUrl, speechLevel, stopAudio } from '../lib/audio.svelte'
+  import { follow } from '../lib/voice-level'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
@@ -205,6 +206,33 @@
   })
   /** wer gerade spricht (Schlüssel aus speakers) */
   const speakingNow = $derived(nowAt >= 0 ? text?.lines[nowAt].who : undefined)
+  /**
+   * Stimme um den Kopf: der Pegel der Aufnahme, die gerade läuft, geglättet. `voice` folgt der Stimme schnell (innerer
+   * Lichthof), `swell` langsam (äußerer Hof). Bei „Bewegung reduzieren“ bleibt beides still, der Hof steht dann fest.
+   */
+  let voice = $state(0)
+  let swell = $state(0)
+  $effect(() => {
+    if (!speakingNow || still()) {
+      voice = swell = 0
+      return
+    }
+    let raf = 0
+    let last = performance.now()
+    let v = 0
+    let w = 0
+    const tick = (t: number) => {
+      const dt = Math.min(0.1, (t - last) / 1000)
+      last = t
+      v = follow(v, speechLevel(), dt)
+      w = follow(w, v, dt, 0.18, 0.45)
+      voice = Math.round(v * 200) / 200
+      swell = Math.round(w * 200) / 200
+      raf = requestAnimationFrame(tick)
+    }
+    raf = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(raf)
+  })
   /** wie lange der Satz dauert, der gerade läuft (s): So lange füllt sich sein Abschnitt in der Zeitleiste */
   const nowDur = $derived(podPlaying && audio.lines ? (audio.lines[audio.activeWord] ?? 0) : 0)
   let wasPlaying = false
@@ -941,8 +969,8 @@
         </ul>
       </section>
     {:else if listening}
-      <!-- Podcast: nur hören. Im Studio leuchtet, wer spricht, und eine Sprechblase ohne Text zeigt Schallwellen auf seiner
-           Seite; die Zeitleiste hat einen Abschnitt je Satz in der Farbe des Sprechers -->
+      <!-- Podcast: nur hören. Im Studio atmet um den Kopf, wer spricht, ein Lichthof in seiner Farbe mit dem Pegel seiner
+           Stimme; die Zeitleiste hat einen Abschnitt je Satz in der Farbe des Sprechers -->
       <section class="listen" aria-labelledby="listen-head">
         <header class="listen-head">
           <span class="kicker"><Icon name="headphones" size={18} />Podcast</span>
@@ -953,28 +981,20 @@
             {#each voices as v (v.key)}
               {@const talking = speakingNow === v.key}
               <div class="voice {v.side}" class:talking class:quiet={podPlaying && !talking}>
-                <span class="face">{#if isPerson(v.key)}<Person who={v.key} size={58} />{:else}<Icon name="chat" size={30} />{/if}</span>
+                <span class="face" style:--lvl={talking ? voice : 0} style:--swell={talking ? swell : 0}>
+                  {#if isPerson(v.key)}<Person who={v.key} size={58} />{:else}<Icon name="chat" size={30} />{/if}
+                </span>
                 <span class="voice-name">{v.name}</span>
               </div>
             {/each}
           </div>
-          <div class="air" aria-hidden={!!speakingNow}>
-            {#if speakingNow}
-              {#key nowAt}
-                <div class="wave {sideOf(speakingNow)}" in:fly={{ y: 6, duration: still() ? 0 : 180 }}>
-                  {#each { length: 11 } as _, i (i)}<i style:--i={i}></i>{/each}
-                </div>
-              {/key}
-            {:else}
-              <p class="air-note">
-                {current >= 0
-                  ? `Hör noch einmal hin, dann zurück zu ${taskName} ${current + 1}.`
-                  : heard
-                    ? 'Ganz gehört. Tippe auf einen Abschnitt unten, um einen Satz noch einmal zu hören.'
-                    : `Hör gut zu. Danach kommen ${tasks.length === 1 ? `eine ${taskName}` : `${tasks.length} ${tasksName}`}.`}
-              </p>
-            {/if}
-          </div>
+          <p class="studio-note">
+            {current >= 0
+              ? `Hör noch einmal hin, dann zurück zu ${taskName} ${current + 1}.`
+              : heard
+                ? 'Ganz gehört. Tippe auf einen Abschnitt unten, um einen Satz noch einmal zu hören.'
+                : `Hör gut zu. Danach kommen ${tasks.length === 1 ? `eine ${taskName}` : `${tasks.length} ${tasksName}`}.`}
+          </p>
         </div>
         <div class="timeline" role="group" aria-label="Sätze">
           {#each text.lines as l, i (l.id)}
@@ -1828,7 +1848,7 @@
     line-height: 1.2;
     text-wrap: balance;
   }
-  /* Studio: die Sprecher nebeneinander, darunter Platz für die Sprechblase mit Schallwellen */
+  /* Studio: die Sprecher nebeneinander, darunter ein Satz dazu, was als Nächstes kommt */
   .studio {
     width: 100%;
     max-width: 400px;
@@ -1838,24 +1858,28 @@
     border: 1px solid var(--line);
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 6px;
   }
-  .voices,
-  .air {
+  /* Luft über den Köpfen für den Lichthof */
+  .voices {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    padding-top: 6px;
   }
   .voice {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 6px;
+    gap: 12px;
     color: var(--muted);
     font-weight: 650;
     font-size: 0.95rem;
     transition: opacity 0.25s ease;
+    /* die Lichthöfe liegen hinter dem Kopf, aber vor dem Hintergrund des Studios */
+    isolation: isolate;
   }
   .face {
+    position: relative;
     display: grid;
     place-items: center;
     width: 72px;
@@ -1865,82 +1889,57 @@
     outline: 3px solid transparent;
     outline-offset: 2px;
     transition:
-      transform 0.2s ease,
       outline-color 0.2s ease,
       background 0.2s ease;
+  }
+  /*
+   * Wer spricht, atmet mit seiner Stimme wie der nächste Knoten im Lernpfad: ein Lichthof in seiner Farbe hinter dem
+   * Ring, innen dem Pegel der Aufnahme folgend (--lvl, 0 bis 1), außen ein blasserer, der langsam nachschwillt (--swell)
+   */
+  .face::before,
+  .face::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+  }
+  .face::before {
+    background: color-mix(in srgb, var(--spk) 30%, transparent);
+    transform: scale(calc(1.16 + var(--lvl, 0) * 0.22));
+  }
+  .face::after {
+    background: color-mix(in srgb, var(--spk) 13%, transparent);
+    transform: scale(calc(1.2 + var(--swell, 0) * 0.36));
   }
   .voice.talking {
     color: var(--ink);
   }
+  /* ohne transform: Er machte den Kopf zu einer eigenen Ebene, und die Lichthöfe lägen auf seinem Hintergrund */
   .voice.talking .face {
     background: var(--spk-soft);
     outline-color: var(--spk);
-    animation: bob 0.5s ease-in-out infinite alternate;
+  }
+  .voice.talking .face::before,
+  .voice.talking .face::after {
+    opacity: 1;
   }
   /* wer gerade nicht spricht, tritt etwas zurück */
   .voice.quiet {
     opacity: 0.5;
   }
-  @keyframes bob {
-    from {
-      transform: scale(1.05) translateY(0);
-    }
-    to {
-      transform: scale(1.05) translateY(-3px);
-    }
-  }
-  .air {
-    min-height: 48px;
-    align-items: center;
-  }
-  .air-note {
-    grid-column: 1 / -1;
+  .studio-note {
+    min-height: 2.8em;
+    display: grid;
+    place-items: center;
     color: var(--muted);
     line-height: 1.4;
     font-size: 0.95rem;
     padding: 0 8px;
     text-wrap: balance;
-  }
-  /* Sprechblase ohne Text unter dem Kopf, wer spricht: Schallwellen in seiner Farbe */
-  .wave {
-    justify-self: center;
-    display: flex;
-    align-items: center;
-    gap: 3px;
-    height: 44px;
-    padding: 0 16px;
-    background: var(--spk-soft);
-  }
-  .wave.left {
-    grid-column: 1;
-    border-radius: 6px 20px 20px 20px;
-  }
-  .wave.right {
-    grid-column: 2;
-    border-radius: 20px 6px 20px 20px;
-  }
-  .wave i {
-    width: 4px;
-    height: 22px;
-    border-radius: 2px;
-    background: var(--spk);
-    transform-origin: center;
-    animation: wave 0.85s ease-in-out infinite alternate;
-    animation-delay: calc(var(--i) * -0.17s);
-  }
-  .wave i:nth-child(3n) {
-    height: 14px;
-  }
-  .wave i:nth-child(4n + 1) {
-    height: 26px;
-  }
-  @keyframes wave {
-    from {
-      transform: scaleY(0.25);
-    }
-    to {
-      transform: scaleY(1);
-    }
   }
   /* Zeitleiste: ein Abschnitt je Satz in der Farbe des Sprechers; blass, bis er einmal zu hören war */
   .timeline {
@@ -2082,7 +2081,16 @@
     }
     .studio {
       padding: 10px 10px 8px;
-      gap: 6px;
+      gap: 4px;
+    }
+    .voices {
+      padding-top: 4px;
+    }
+    .voice {
+      gap: 10px;
+    }
+    .studio-note {
+      font-size: 0.9rem;
     }
     .face {
       width: 58px;
@@ -2092,18 +2100,12 @@
       width: 48px !important;
       height: 48px !important;
     }
-    .air {
-      min-height: 40px;
-    }
-    .wave {
-      height: 36px;
-    }
     .play-big {
-      width: 64px;
-      height: 64px;
+      width: 60px;
+      height: 60px;
     }
     .modes button {
-      min-height: 34px;
+      min-height: 32px;
     }
   }
   /* Was hörst du?: großer Lautsprecher über den Übersetzungen */
@@ -2154,17 +2156,14 @@
   }
   @media (prefers-reduced-motion: reduce) {
     .face,
+    .face::before,
+    .face::after,
     .voice,
     .bar::before {
       transition: none;
     }
-    .voice.talking .face,
-    .wave i,
     .fill {
       animation: none;
-    }
-    .voice.talking .face {
-      transform: none;
     }
   }
 </style>

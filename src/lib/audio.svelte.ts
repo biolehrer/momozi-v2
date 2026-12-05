@@ -18,6 +18,7 @@
 // sobald die Variante sie abdeckt, Lernsätze und die Silbentabelle in der gewählten Stimme (Einstellung `voice`,
 // lib/audio-voice.ts). Den Index der Variante lädt sie nur, wenn sie gewählt ist; was darin fehlt, spricht die
 // Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten die Stimmen ihrer Rollen.
+import { envelope, levelAt, type LevelTrack } from './voice-level'
 import type { CueNote } from './cue-notes'
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import {
@@ -172,6 +173,10 @@ let raf = 0
 const buffers = new Map<string, Promise<AudioBuffer>>()
 const MAX_BUFFERS = 60
 const gains = new Map<string, number>()
+/** Pegel je Aufnahme für die Anzeige, wer spricht (lib/voice-level.ts); einmal berechnet, solange die Aufnahme lebt */
+const levels = new WeakMap<AudioBuffer, Float32Array>()
+/** beim Hörtext: die geplanten Zeilen mit ihrem Pegel, für speechLevel */
+let track: { c: AudioContext; lines: LevelTrack[] } | null = null
 const trims = new Map<string, [number, number]>()
 
 /** Lautheit angleichen: Aufnahmen verschiedener Quellen sind unterschiedlich laut */
@@ -650,6 +655,7 @@ export function stopAudio() {
   audio.activeWord = -1
   audio.span = null
   audio.lines = null
+  track = null
 }
 
 /** Kontext bereit machen; auf iOS nach dem Entsperren kurz warten – sonst nicht so tun, als liefe es */
@@ -674,6 +680,7 @@ function watch(c: AudioContext, last: AudioBufferSourceNode, startAt: number, en
     audio.activeWord = -1
     audio.span = null
     audio.lines = null
+    track = null
   }
   last.onended = finish
   if (starts) {
@@ -846,6 +853,25 @@ export async function playSentence(s: SentenceWithWords) {
 /** Pause zwischen zwei Zeilen eines Podcasts (s) */
 const LINE_GAP = 0.6
 
+function levelOf(buffer: AudioBuffer): Float32Array {
+  let env = levels.get(buffer)
+  if (!env) {
+    env = envelope(buffer.getChannelData(0), buffer.sampleRate)
+    levels.set(buffer, env)
+  }
+  return env
+}
+
+/**
+ * Wie laut der Hörtext gerade ist (0 still bis 1 laut), für den Ring um den Kopf, wer spricht. Zum Ablesen in jedem
+ * Bild (requestAnimationFrame), kein Zustand: Die Uhr des Kontexts läuft der Ausgabe um ihre Verzögerung voraus.
+ */
+export function speechLevel(): number {
+  if (!track || track.c !== ctx) return 0
+  const c = track.c
+  return levelAt(track.lines, c.currentTime - (c.outputLatency || 0))
+}
+
 /**
  * Zeilen eines Hörtexts (Podcast) am Stück abspielen, jede mit ihrer eigenen Aufnahme in der Stimme ihres Sprechers,
  * lückenlos auf der Uhr des AudioContext geplant mit kurzer Pause dazwischen. Zeilen ohne eigene Aufnahme fallen weg
@@ -864,15 +890,18 @@ export async function playLines(name: string, lines: readonly SentenceRef[]) {
     const t0 = startTime(c, 0.05)
     let t = t0
     const starts: number[] = []
+    const lines: LevelTrack[] = []
     for (const { url, data: buffer } of loaded) {
       const src = source(c, url, buffer)
       src.start(t)
       starts.push(t)
       sources.push(src)
+      lines.push({ start: t, env: levelOf(buffer) })
       t += buffer.duration + LINE_GAP
     }
     audio.playing = `pod:${name}`
     audio.lines = loaded.map((l) => l.data.duration)
+    track = { c, lines }
     watch(c, sources[sources.length - 1], t0, t - LINE_GAP, starts)
   } catch {
     audio.playing = null
