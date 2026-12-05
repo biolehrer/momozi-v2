@@ -2,14 +2,15 @@
 // Karte. Hier liegt alles, was die Datenbank braucht; die Rechenlogik steht in scheduler.ts (Bewertung, nächster
 // Termin), plan.ts (was heute dran ist) und order.ts (Reihenfolge). Die Übung zählt für die Tagesserie, gibt aber
 // keine XP.
-import { createEmptyCard, State } from 'ts-fsrs'
+import { createEmptyCard } from 'ts-fsrs'
 import { db, getMeta, setMeta } from '../db'
 import { loadWordList } from '../data'
 import { learnedNow } from '../streak.svelte'
 import { wordKey, type Word } from '../types'
 import { flaggedWords, isHidden } from './marks.svelte'
 import { cardId, dayString, overviewOf, planPathRound, planSession, typesFor, type Overview } from './plan'
-import { nextCard, scheduler, type Grade4 } from './scheduler'
+import { rated } from './comeback'
+import { scheduler, type Grade4 } from './scheduler'
 import { writeWeight, type SketchGroup } from './sketch'
 import { current, FLAGGED, hskSets, lessonWords, LESSONS, practiceDecks, wordsOfDecks, zeichen } from './state.svelte'
 import { INTRO_META, SESSION_META, type CardLogRecord, type CardRecord, type QuizType, type Session } from './types'
@@ -103,28 +104,31 @@ export interface RatingUndo {
 }
 
 /**
- * Bewertung speichern: 1 Nochmal, 2 Schwer, 3 Gut, 4 Leicht (scheduler.ts). Zählt für die Tagesserie. `practice`: nur
- * ins Protokoll, die Karte bleibt, wie sie ist (Wiederholung nach „Nochmal“, zweites Schreiben im Zeichen-Knoten;
- * schedules in order.ts). Gibt es die Karte noch nicht oder wurde sie nie bewertet, zählt die Antwort trotzdem.
- * `flawless`: Schreiben ohne Fehler, Tipp und Lösung (WriteQuiz). Mit Gut oder Leicht kommen dann Töne und Pinyin des
- * Wortes später (`clean`, plan.ts).
+ * Bewertung speichern: 1 Nochmal, 2 Schwer, 3 Gut, 4 Leicht (scheduler.ts; die Karte danach: rated in comeback.ts). Zählt für
+ * die Tagesserie. `practice`: nur ins Protokoll, die Karte bleibt, wie sie ist (Wiederholung nach „Nochmal“, zweites
+ * Schreiben im Zeichen-Knoten; schedules in order.ts). Gibt es die Karte noch nicht oder wurde sie nie bewertet, zählt
+ * die Antwort trotzdem. `flawless`: Schreiben ohne Fehler, Tipp und Lösung (WriteQuiz). Mit Gut oder Leicht kommen
+ * dann Töne und Pinyin des Wortes später (`clean`, plan.ts). `at`: Zeitpunkt der Bewertung; die Runde gibt den
+ * Zeitpunkt mit, zu dem sie die Zeile unter den Tasten berechnet hat (comeback.ts), damit die Karte genau dann
+ * wiederkommt.
  */
-export async function rateCard(word: Word, type: QuizType, grade: Grade4, practice = false, flawless = true): Promise<RatingUndo> {
+export async function rateCard(
+  word: Word,
+  type: QuizType,
+  grade: Grade4,
+  practice = false,
+  flawless = true,
+  at = new Date(),
+): Promise<RatingUndo> {
   const k = wordKey(word)
   const id = cardId(k, type)
   const d = await db()
   const existing = await d.get('cards', id)
-  const now = new Date()
-  const keep = practice && !!existing && existing.fsrs.state !== State.New
+  const record = rated({ existing, id, wordKey: k, type, grade, at, practice, flawless })
   const tx = d.transaction(['cards', 'cardLog'], 'readwrite')
-  const log: CardLogRecord = { cardId: id, type, rating: grade, at: now.getTime(), ...(keep ? { practice: true } : {}) }
+  const log: CardLogRecord = { cardId: id, type, rating: grade, at: at.getTime(), ...(record ? {} : { practice: true }) }
   const writes: Promise<unknown>[] = [tx.objectStore('cardLog').add(log)]
-  if (!keep) {
-    const fsrsCard = nextCard(existing?.fsrs, now, grade)
-    const record: CardRecord = { id, wordKey: k, type, fsrs: fsrsCard, createdAt: existing?.createdAt ?? now.getTime(), grade }
-    if (type === 'write') record.clean = grade >= 3 && flawless
-    writes.push(tx.objectStore('cards').put(record))
-  }
+  if (record) writes.push(tx.objectStore('cards').put(record))
   const [logKey] = await Promise.all([...writes, tx.done])
   await learnedNow()
   return { id, prev: existing, logKey: logKey as number }

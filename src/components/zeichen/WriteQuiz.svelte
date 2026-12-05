@@ -3,10 +3,12 @@
   // Auch für den Zeichenmodus (free): ohne Bewertung, mit „Weiter“, wahlweise mit Umriss zum Nachzeichnen.
   // Die Aussprache spielt beim Erscheinen und noch einmal, sobald das Wort fertig geschrieben ist (replayWord), auch
   // nach „Neu zeichnen“. showPinyin={false}: das Pinyin erst mit der Lösung (Pinyin-Stufe im Zahnrad, Practice.svelte).
-  // Bewertung (GradeButtons): unter „Zeichen üben“ wählt man selbst aus vier Tasten, daneben steht, was der erste
-  // Durchgang gemessen hat („fehlerfrei“, „1 Fehler“, „mit Hilfe“). Im Lernpfad (simple) gibt es nur „Nochmal“ und
-  // „Gewusst“; die gemessene Wahl ist farbig (fehlerfrei und ein Fehler oder Tipp: Gewusst, mehr oder „Lösung zeigen“:
-  // Nochmal), und „Gewusst“ zählt fehlerfrei als Gut, sonst als Schwer.
+  // Bewertung (GradeButtons): War der erste Durchgang falsch (Lösung gezeigt, zwei Fehler oder Tipps oder mehr), gibt
+  // es nur „Weiter“, und das zählt als Nochmal: Wie leicht es war, muss man dann nicht mehr sagen (Wunsch des Nutzers
+  // vom 5.12.2026). Sonst wählt man unter „Zeichen üben“ selbst aus vier Tasten (in der Wiederholung nach „Nochmal“ aus
+  // Nochmal und Gewusst), daneben steht, was der erste Durchgang gemessen hat („fehlerfrei“, „1 Fehler“, „1 Tipp“). Im
+  // Lernpfad (simple) gibt es nur „Nochmal“ und „Gewusst“; Gewusst ist als gemessene Wahl kräftig grün und zählt
+  // fehlerfrei als Gut, sonst als Schwer.
   import { onDestroy } from 'svelte'
   import Icon from '../Icon.svelte'
   import GradeButtons from './GradeButtons.svelte'
@@ -17,6 +19,7 @@
   import WritingPad from './WritingPad.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { replayWord } from '../../lib/zeichen/speech'
+  import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
   import type { Word } from '../../lib/types'
 
@@ -27,6 +30,8 @@
     outline = false,
     showPinyin = true,
     simple = false,
+    repeat = false,
+    comebacks,
     onrate,
     onnext,
     onfinish,
@@ -42,6 +47,10 @@
     showPinyin?: boolean
     /** nur „Nochmal“ und „Gewusst“ (Zeichen-Knoten im Lernpfad) */
     simple?: boolean
+    /** Wiederholung nach „Nochmal“ (plant nicht neu): nur Nochmal und Gewusst */
+    repeat?: boolean
+    /** wann die Karte nach jeder Bewertung wiederkommt (Practice.svelte; im Lernpfad keine Zeile) */
+    comebacks?: Partial<Record<Grade4, Comeback>>
     /** `flawless`: erster Durchgang ohne Fehler, Tipp und Lösung (ohne Strichdaten nicht messbar: true) */
     onrate?: (grade: Grade4, flawless: boolean) => void
     onnext?: () => void
@@ -80,9 +89,12 @@
   onDestroy(() => (gone = true))
 
   const rated = $derived(first ?? cur)
-  /** im Lernpfad: gemessene Wahl aus dem ersten Durchgang; auf Papier geschrieben (keine Strichdaten) gibt es nichts zu messen: Gut */
+  /**
+   * gemessen am ersten Durchgang: 1 falsch (zählt ohne Wahl als Nochmal), 2 ein Fehler oder Tipp, 3 fehlerfrei; auf
+   * Papier geschrieben (keine Strichdaten) gibt es nichts zu messen: 3, man bewertet selbst
+   */
   const measured = $derived<Grade4>(noData ? 3 : measureGrade(rated))
-  /** „Gewusst“ im Lernpfad: fehlerfrei Gut, sonst Schwer */
+  /** „Gewusst“ (Lernpfad, Wiederholung nach „Nochmal“): fehlerfrei Gut, sonst Schwer */
   const pass = $derived<Exclude<Grade4, 1>>(measured === 3 ? 3 : 2)
   // Druckschrift vor dem Pinyin erst, wenn das ganze Wort bekannt ist – vorher würde man es nur abschreiben.
   // Mit Umriss ist das Zeichen ohnehin zu sehen.
@@ -104,7 +116,8 @@
     const parts = [r.mistakes && `${r.mistakes} Fehler`, r.tips && `${r.tips} ${r.tips === 1 ? 'Tipp' : 'Tipps'}`]
     return parts.filter(Boolean).join(' · ') || 'fehlerfrei'
   }
-  const resultClass = (r: Result) => (r.hinted ? 'accent' : !r.mistakes && !r.tips ? 'good' : '')
+  /** falsch (zählt als Nochmal): in der Akzentfarbe wie „Weiter“ darunter; fehlerfrei grün */
+  const resultClass = (r: Result) => (measureGrade(r) === 1 ? 'accent' : !r.mistakes && !r.tips ? 'good' : '')
 
   function charDone(r: Result) {
     cur.mistakes += r.mistakes
@@ -178,7 +191,7 @@
         onnext?.()
       }
     }
-    // Bewerten übernimmt GradeButtons (1–4; im Lernpfad 1–2 und Eingabe)
+    // Bewerten übernimmt GradeButtons (1–4; im Lernpfad und in der Wiederholung 1–2; falsch: Eingabe für „Weiter“)
   }
 </script>
 
@@ -262,8 +275,10 @@
       <button class="btn" onclick={showSolution}>Lösung zeigen <kbd class="key">↵</kbd></button>
     {:else if free}
       <button class="btn primary" onclick={() => onnext?.()}>Weiter <kbd class="key">↵</kbd></button>
+    {:else if measured === 1}
+      <GradeButtons kind="one" only={1} {comebacks} onrate={(g) => onrate?.(g, false)} />
     {:else}
-      <GradeButtons {simple} {measured} {pass} onrate={(g) => onrate?.(g, measured === 3)} />
+      <GradeButtons kind={simple || repeat ? 'two' : 'four'} marked={simple} {pass} {comebacks} onrate={(g) => onrate?.(g, measured === 3)} />
     {/if}
   </div>
 </div>
