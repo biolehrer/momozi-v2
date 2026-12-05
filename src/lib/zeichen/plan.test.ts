@@ -2,7 +2,7 @@ import { createEmptyCard, fsrs, Rating, State } from 'ts-fsrs'
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
 import { wordKey, type Word } from '../types'
-import { cardId, isDue, NEXT_SHOWN, overviewOf, planPathRound, planSession, SECURE_DAYS, toneQuizPossible, typesFor, uniteWords } from './plan'
+import { cardId, dayString, isDue, mixNew, NEXT_SHOWN, overviewOf, planPathRound, planSession, SECURE_DAYS, toneQuizPossible, typesFor, uniteWords } from './plan'
 import type { CardRecord, QuizType } from './types'
 
 const ALL: Record<QuizType, boolean> = { write: true, pinyin: true, tone: true, meaning: true }
@@ -71,6 +71,31 @@ describe('uniteWords', () => {
   })
 })
 
+describe('mixNew (neue Wörter gemischt)', () => {
+  const list = Array.from({ length: 40 }, (_, i): Word => ({ s: String.fromCodePoint(0x4e00 + i), n: 'yi1', m: String(i) }))
+
+  it('mischt die Liste, behält jedes Wort genau einmal', () => {
+    const out = mixNew(list, '2026-12-05')
+    expect(out).not.toEqual(list)
+    expect([...out].sort((a, b) => Number(a.m) - Number(b.m))).toEqual(list)
+  })
+
+  it('ist am selben Tag gleich, am nächsten Tag anders', () => {
+    expect(mixNew(list, '2026-12-05')).toEqual(mixNew([...list].reverse(), '2026-12-05'))
+    expect(mixNew(list, '2026-12-06')).not.toEqual(mixNew(list, '2026-12-05'))
+  })
+
+  it('ein gelerntes Wort verschiebt die übrigen nicht', () => {
+    const out = mixNew(list, '2026-12-05')
+    expect(mixNew(list.filter((w) => w !== out[0]), '2026-12-05')).toEqual(out.slice(1))
+  })
+
+  it('beginnt nicht mit einem Block aus dem Listenanfang', () => {
+    const first = mixNew(list, '2026-12-05').slice(0, 8).map((w) => list.indexOf(w))
+    expect(first.filter((i) => i < 8).length).toBeLessThan(5)
+  })
+})
+
 describe('Überblick und Übungsrunde', () => {
   const cards = new Map<string, CardRecord>()
   for (const t of ['write', 'pinyin', 'tone', 'meaning'] as QuizType[]) {
@@ -78,16 +103,18 @@ describe('Überblick und Übungsrunde', () => {
     cards.set(c.id, c)
   }
   const words = [ni, hao, nihao]
+  // die neuen Wörter 好 und 你好 in der gemischten Reihenfolge dieses Tages
+  const mixed = mixNew([hao, nihao], dayString(new Date(NOW)))
 
   it('zählt fällige Karten, neue Wörter und gelernte Wörter', () => {
     const ov = overviewOf(words, cards, { enabled: ALL, newLimit: 1, now: NOW })
-    expect(ov).toEqual({ due: 1, newToday: 1, learned: 1, secure: 0, total: 3, next: [hao] })
+    expect(ov).toEqual({ due: 1, newToday: 1, learned: 1, secure: 0, total: 3, next: [mixed[0]] })
     expect(overviewOf(words, cards, { enabled: ALL, newLimit: 0, now: NOW }).newToday).toBe(0)
     expect(overviewOf(words, cards, { enabled: ALL, newLimit: Infinity, now: NOW }).newToday).toBe(2)
   })
 
   it('zeigt als Nächstes die neuen Wörter von heute in ihrer Reihenfolge, höchstens NEXT_SHOWN', () => {
-    expect(overviewOf(words, cards, { enabled: ALL, newLimit: 2, now: NOW }).next).toEqual([hao, nihao])
+    expect(overviewOf(words, cards, { enabled: ALL, newLimit: 2, now: NOW }).next).toEqual(mixed)
     expect(overviewOf(words, cards, { enabled: ALL, newLimit: 0, now: NOW }).next).toEqual([])
     const many = Array.from({ length: 20 }, (_, i): Word => ({ s: String.fromCodePoint(0x4e00 + i), n: 'yi1', m: String(i) }))
     expect(overviewOf(many, cards, { enabled: ALL, newLimit: Infinity, now: NOW }).next).toHaveLength(NEXT_SHOWN)
@@ -122,10 +149,10 @@ describe('Überblick und Übungsrunde', () => {
   it('plant fällige Karten und so viele neue Wörter, wie das Limit erlaubt', () => {
     const items = planSession(words, cards, { enabled: ALL, newLimit: 1, now: NOW }, makeRng(3))
     const learn = items.filter((x) => x.kind === 'learn')
-    expect(learn.map((x) => x.word.s)).toEqual(['好'])
-    // 你: nur die fällige Schreib-Karte; 好: Kennenlernen und vier Abfragen
+    expect(learn.map((x) => x.word)).toEqual([mixed[0]])
+    // 你: nur die fällige Schreib-Karte; das neue Wort: Kennenlernen und jede Abfrage, die es hat
     expect(items.filter((x) => x.word.s === '你')).toEqual([{ kind: 'quiz', word: ni, type: 'write' }])
-    expect(items.filter((x) => x.word.s === '好' && x.kind === 'quiz')).toHaveLength(4)
+    expect(items.filter((x) => x.word === mixed[0] && x.kind === 'quiz')).toHaveLength(typesFor(mixed[0], ALL).length)
   })
 
   it('Karten ausgeschalteter Abfragearten kommen nicht dran', () => {
