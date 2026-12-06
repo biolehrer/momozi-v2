@@ -37,6 +37,8 @@
     completesPath,
     contrastSounds,
     checkDictation,
+    compareDictation,
+    splitTyped,
     DICTATE_PER_ROUND,
     dictationNote,
     drillItems,
@@ -266,6 +268,9 @@
   const missed = $derived(phase === 'done' && run ? missedSyllables(run).slice(0, 6) : [])
   /** kleine Mundskizzen neben dem Hinweis in der Runde */
   const drillSketches = $derived(file && stage ? stageSketches(file, stage).slice(0, 2) : [])
+  /** Diktat: Getipptes in Anlaut und Auslaut; die Schreibmarke steht im Anlaut-Feld, solange er offen ist */
+  const parts = $derived(splitTyped(typed))
+  const inInitial = $derived(!typed || (!parts.final && parts.open))
   /** getippt, mit ü statt v */
   const shownTyped = (t: string) => t.replace(/v/g, 'ü')
 </script>
@@ -393,10 +398,24 @@
             </div>
             <div class:ex-stage={item.kind !== 'dictate'}>
               {#if item.kind === 'dictate'}
-                <div class="typed" class:good={!!chosen && correct} class:bad={!!chosen && !correct} aria-live="polite">
-                  {#if typed}<span class="t-py">{shownTyped(typed)}</span>{/if}
-                  {#if !chosen}<span class="caret" aria-hidden="true"></span>{/if}
-                  {#if !typed && !chosen}<span class="placeholder">Pinyin tippen</span>{/if}
+                <!-- zwei Felder wie in den Etappen gelehrt: Anlaut und Auslaut, in den Farben der Silbentafel; die
+                     Schreibmarke gleitet ins Auslaut-Feld, sobald der Anlaut steht -->
+                <div class="fields" class:good={!!chosen && correct} class:bad={!!chosen && !correct} aria-live="polite">
+                  <span class="sr-only">{shownTyped(typed)}</span>
+                  <div class="field ini" class:active={!chosen && inInitial} aria-hidden="true">
+                    <span class="f-label">Anlaut</span>
+                    <span class="f-val"
+                      >{#if parts.initial}<span class="t-py">{parts.initial}</span>{:else if parts.final}<span class="none">–</span>{/if}{#if !chosen && inInitial}<span
+                          class="caret"
+                        ></span>{/if}</span
+                    >
+                  </div>
+                  <div class="field fin" class:active={!chosen && !inInitial} aria-hidden="true">
+                    <span class="f-label">Auslaut</span>
+                    <span class="f-val"
+                      >{#if parts.final}<span class="t-py">{shownTyped(parts.final)}</span>{/if}{#if !chosen && !inInitial}<span class="caret"></span>{/if}</span
+                    >
+                  </div>
                 </div>
                 <div class="kb-space" aria-hidden="true"></div>
               {:else}
@@ -445,7 +464,17 @@
       onnext={next}
     >
       {#if item.kind === 'dictate' && !correct}
-        <p class="fb-note">Du hast {shownTyped(chosen)} geschrieben.{note ? ` ${note}` : ''}</p>
+        {@const cmp = compareDictation(chosen, item.say)}
+        <p class="fb-diff" aria-label="Du hast {shownTyped(chosen)} geschrieben.">
+          <span class="d-part"
+            ><span class="d-label">Anlaut</span>{#each cmp.initial as piece, i (i)}<span class="d-{piece.kind}">{piece.text}</span>{:else}<span class="d-ok">–</span>{/each}</span
+          >
+          <span class="d-part"
+            ><span class="d-label">Auslaut</span>{#each cmp.final as piece, i (i)}<span class="d-{piece.kind}">{piece.text}</span>{/each}</span
+          >
+        </p>
+        <p class="fb-note small-note">Grün stimmt, durchgestrichen war zu viel, unterstrichen fehlte.</p>
+        {#if note}<p class="fb-note">{note}</p>{/if}
       {/if}
       {#if item.kind === 'listen' && !correct}
         <div class="fb-compare">
@@ -744,25 +773,100 @@
   }
 
   /* Runde */
-  /* Diktat: Eingabezeile wie bei „Zeichen tippen“, die Tastatur steht unten fest */
-  .typed {
-    min-height: 64px;
+  /* Diktat: zwei Felder (Anlaut, Auslaut) in den Farben der Silbentafel, die Tastatur steht unten fest */
+  .fields {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 10px;
+    width: min(100%, 340px);
+    margin: 8px auto 0;
+  }
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 6px 10px 8px;
+    border-radius: 14px;
+    border: 2px solid var(--line);
+    background: var(--surface);
+    transition:
+      border-color 0.15s,
+      background 0.15s;
+  }
+  .field.ini {
+    --c: var(--initial-c);
+  }
+  .field.fin {
+    --c: var(--final-c);
+  }
+  .field.active {
+    border-color: var(--c);
+    background: color-mix(in srgb, var(--c) 8%, var(--surface));
+  }
+  .f-label {
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.04em;
+    color: var(--c);
+  }
+  .f-val {
+    min-height: 2.6rem;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 4px;
-    margin: 8px auto 0;
-    width: min(100%, 320px);
-    padding: 6px 2px 8px;
-    border-bottom: 2px solid var(--line);
-    transition: border-color 0.15s;
+    gap: 2px;
   }
-  .typed.good {
+  .field .t-py {
+    color: var(--c);
+  }
+  .none {
+    color: var(--muted);
+    font-size: 1.6rem;
+  }
+  .fields.good .field {
     border-color: var(--good);
   }
-  .typed.bad {
+  .fields.bad .field {
     border-color: var(--bad);
+  }
+  .fields.bad {
     animation: answer-shake 0.3s ease-in-out;
+  }
+  /* Rückmeldung: Buchstabe für Buchstabe */
+  .fb-diff {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin: 6px 0 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  .d-part {
+    display: inline-flex;
+    align-items: baseline;
+  }
+  .d-label {
+    margin-right: 8px;
+    font-size: 0.75rem;
+    font-weight: 750;
+    color: var(--muted);
+  }
+  .d-ok {
+    color: var(--good);
+  }
+  .d-missing {
+    color: var(--ink);
+    text-decoration: underline 3px var(--hint);
+    text-underline-offset: 4px;
+  }
+  .d-extra {
+    color: var(--bad);
+    text-decoration: line-through 2px;
+    opacity: 0.8;
+  }
+  .small-note {
+    font-size: 0.8rem !important;
+    color: var(--muted);
   }
   .t-py {
     font-size: 2rem;
@@ -773,7 +877,7 @@
   .caret {
     width: 2px;
     height: 1.8rem;
-    background: var(--accent);
+    background: var(--c, var(--accent));
     animation: caret 1s steps(1) infinite;
   }
   @keyframes caret {
@@ -809,7 +913,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     .caret,
-    .typed.bad {
+    .fields.bad {
       animation: none;
     }
   }
