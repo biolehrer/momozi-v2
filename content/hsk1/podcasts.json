@@ -136,29 +136,59 @@
         {
           "id": "h1-pc01-08",
           "who": "haoran",
-          "zh": "你们呢？你们家有几口人？",
+          "zh": "我姐姐也有一个弟弟：我！",
           "words": [
-            "你们|ni3 men5",
-            "呢|ne5",
-            "你们|ni3 men5",
-            "家|jia1",
+            "我|wo3",
+            "姐姐|jie3 jie5",
+            "也|ye3",
             "有|you3",
-            "几|ji3",
-            "口|kou3",
-            "人|ren2"
+            "一|yi1",
+            "个|ge4",
+            "弟弟|di4 di5",
+            "我|wo3"
           ],
-          "spoken": "ni3 men5/ne5 ? ni3 men5/jia1/you2/ji2/kou3/ren2 ?",
-          "de": "Und ihr? Wie viele seid ihr in eurer Familie?"
+          "spoken": "wo2/jie3 jie5/ye2/you3/yi2/ge5/di4 di5 : wo3 !",
+          "de": "Meine Schwester hat auch einen kleinen Bruder: mich!",
+          "lit": "Meine große Schwester hat auch einen kleinen Bruder: ich!"
         },
         {
           "id": "h1-pc01-09",
           "who": "xinyi",
-          "zh": "再见！",
+          "zh": "你也八岁吗？",
           "words": [
+            "你|ni3",
+            "也|ye3",
+            "八|ba1",
+            "岁|sui4",
+            "吗|ma5"
+          ],
+          "spoken": "ni2/ye3/ba1/sui4/ma5 ?",
+          "de": "Bist du auch acht?"
+        },
+        {
+          "id": "h1-pc01-10",
+          "who": "haoran",
+          "zh": "不是！",
+          "words": [
+            "不|bu4",
+            "是|shi4"
+          ],
+          "spoken": "bu2/shi4 !",
+          "de": "Nein!",
+          "lit": "Bin ich nicht!"
+        },
+        {
+          "id": "h1-pc01-11",
+          "who": "xinyi",
+          "zh": "好，大家再见！",
+          "words": [
+            "好|hao3",
+            "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "zai4 jian4 !",
-          "de": "Tschüss!"
+          "spoken": "hao3 , da4 jia1/zai4 jian4 !",
+          "de": "Na gut. Tschüss, alle zusammen!",
+          "lit": "Gut, alle, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -215,7 +245,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-29"
+        "date": "2026-12-06"
       }
     },
     {
@@ -356,31 +386,33 @@
         {
           "id": "h1-pc02-09",
           "who": "xinyi",
-          "zh": "很好看！你们呢？星期六你们做什么了？",
+          "zh": "很好看！好，我是欣怡。",
           "words": [
             "很|hen3",
             "好看|hao3 kan4",
-            "你们|ni3 men5",
-            "呢|ne5",
-            "星期|xing1 qi1",
-            "六|liu4",
-            "你们|ni3 men5",
-            "做|zuo4",
-            "什么|shen2 me5",
-            "了|le5"
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
           ],
-          "spoken": "hen2/hao3 kan4 ! ni3 men5/ne5 ? xing1 qi1/liu4/ni3 men5/zuo4/shen2 me5/le5 ?",
-          "de": "Sehr gut! Und ihr? Was habt ihr am Samstag gemacht?"
+          "spoken": "hen2/hao3 kan4 ! hao3 , wo3/shi4/xin1 yi2 .",
+          "de": "Sehr gut! So, das war’s – ich bin Xinyi.",
+          "lit": "Sehr schön! Gut, ich bin Xinyi."
         },
         {
           "id": "h1-pc02-10",
           "who": "haoran",
-          "zh": "再见！",
+          "zh": "我是浩然。大家再见！",
           "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "zai4 jian4 !",
-          "de": "Tschüss!"
+          "spoken": "wo3/shi4/hao4 ran2 . da4 jia1/zai4 jian4 !",
+          "de": "Und ich bin Haoran. Tschüss, alle zusammen!",
+          "lit": "Ich bin Haoran. Alle, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -437,7 +469,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-29"
+        "date": "2026-12-06"
       }
     },
     {
@@ -569,29 +601,34 @@
         {
           "id": "h1-pc03-08",
           "who": "haoran",
-          "zh": "我是浩然！你们呢？你们叫什么名字？是哪国人？",
+          "zh": "我是浩然！",
           "words": [
             "我|wo3",
             "是|shi4",
-            "浩然|hao4 ran2",
-            "你们|ni3 men5",
-            "呢|ne5",
-            "你们|ni3 men5",
-            "叫|jiao4",
-            "什么|shen2 me5",
-            "名字|ming2 zi5",
-            "是|shi4",
-            "哪|na3",
-            "国|guo2",
-            "人|ren2"
+            "浩然|hao4 ran2"
           ],
-          "spoken": "wo3/shi4/hao4 ran2 ! ni3 men5/ne5 ? ni3 men5/jiao4/shen2 me5/ming2 zi5 ? shi4/na3/guo2/ren2 ?",
-          "de": "Ich bin Haoran! Und ihr? Wie heißt ihr, und woher kommt ihr?",
-          "lit": "Ich bin Haoran! Und ihr? Ihr heißt wie? Seid Menschen aus welchem Land?"
+          "spoken": "wo3/shi4/hao4 ran2 !",
+          "de": "Ich bin Haoran!"
         },
         {
           "id": "h1-pc03-09",
           "who": "xinyi",
+          "zh": "好，谢谢浩然，也谢谢大家！",
+          "words": [
+            "好|hao3",
+            "谢谢|xie4 xie5",
+            "浩然|hao4 ran2",
+            "也|ye3",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1"
+          ],
+          "spoken": "hao3 , xie4 xie5/hao4 ran2 , ye3/xie4 xie5/da4 jia1 !",
+          "de": "Na gut. Danke, Haoran, und danke euch allen!",
+          "lit": "Gut, danke Haoran, auch danke allen!"
+        },
+        {
+          "id": "h1-pc03-10",
+          "who": "haoran",
           "zh": "再见！",
           "words": [
             "再见|zai4 jian4"
@@ -654,7 +691,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -802,27 +839,59 @@
         {
           "id": "h1-pc04-09",
           "who": "haoran",
-          "zh": "你们呢？你们住在哪儿？",
+          "zh": "你不高兴？你住在学校，好吗？",
           "words": [
-            "你们|ni3 men5",
-            "呢|ne5",
-            "你们|ni3 men5",
+            "你|ni3",
+            "不|bu4",
+            "高兴|gao1 xing4",
+            "你|ni3",
             "住|zhu4",
             "在|zai4",
-            "哪儿|na3 r5"
+            "学校|xue2 xiao4",
+            "好|hao3",
+            "吗|ma5"
           ],
-          "spoken": "ni3 men5/ne5 ? ni3 men5/zhu4/zai4/na3 r5 ?",
-          "de": "Und ihr? Wo wohnt ihr?"
+          "spoken": "ni3/bu4/gao1 xing4 ? ni3/zhu4/zai4/xue2 xiao4 , hao3/ma5 ?",
+          "de": "Du bist nicht froh? Dann wohn doch an der Uni!",
+          "lit": "Du bist nicht froh? Du wohnst in der Uni, gut?"
         },
         {
           "id": "h1-pc04-10",
           "who": "xinyi",
-          "zh": "再见！",
+          "zh": "我妈妈不高兴！",
           "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "不|bu4",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "wo3/ma1 ma5/bu4/gao1 xing4 !",
+          "de": "Dann ist meine Mutter nicht froh!",
+          "lit": "Meine Mutter ist nicht froh!"
+        },
+        {
+          "id": "h1-pc04-11",
+          "who": "haoran",
+          "zh": "好，好……",
+          "words": [
+            "好|hao3",
+            "好|hao3"
+          ],
+          "spoken": "hao3 , hao3",
+          "de": "Okay, okay …"
+        },
+        {
+          "id": "h1-pc04-12",
+          "who": "xinyi",
+          "zh": "谢谢大家，再见！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "zai4 jian4 !",
-          "de": "Tschüss!"
+          "spoken": "xie4 xie5/da4 jia1 , zai4 jian4 !",
+          "de": "Danke euch, tschüss!",
+          "lit": "Danke allen, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -879,7 +948,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -1020,30 +1089,38 @@
         {
           "id": "h1-pc05-09",
           "who": "haoran",
-          "zh": "不做。你们呢？你们早饭吃什么？",
+          "zh": "不做。我喜欢吃，不喜欢做！",
           "words": [
             "不|bu4",
             "做|zuo4",
-            "你们|ni3 men5",
-            "呢|ne5",
-            "你们|ni3 men5",
-            "早饭|zao3 fan4",
+            "我|wo3",
+            "喜欢|xi3 huan5",
             "吃|chi1",
-            "什么|shen2 me5"
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "做|zuo4"
           ],
-          "spoken": "bu2/zuo4 . ni3 men5/ne5 ? ni3 men5/zao3 fan4/chi1/shen2 me5 ?",
-          "de": "Nein. Und ihr? Was esst ihr zum Frühstück?",
-          "lit": "Mache ich nicht. Und ihr? Ihr esst zum Frühstück was?"
+          "spoken": "bu2/zuo4 . wo2/xi3 huan5/chi1 , bu4/xi3 huan5/zuo4 !",
+          "de": "Nein. Essen ja, kochen nein!",
+          "lit": "Mache ich nicht. Ich esse gern, mache nicht gern!"
         },
         {
           "id": "h1-pc05-10",
           "who": "xinyi",
-          "zh": "再见！",
+          "zh": "好，我也想吃包子！大家再见！",
           "words": [
+            "好|hao3",
+            "我|wo3",
+            "也|ye3",
+            "想|xiang3",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "zai4 jian4 !",
-          "de": "Tschüss!"
+          "spoken": "hao3 , wo2/ye2/xiang3/chi1/bao1 zi5 ! da4 jia1/zai4 jian4 !",
+          "de": "Okay, jetzt will ich auch Baozi! Tschüss, alle zusammen!",
+          "lit": "Gut, ich möchte auch Baozi essen! Alle, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -1100,7 +1177,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -1252,27 +1329,28 @@
         {
           "id": "h1-pc06-09",
           "who": "xinyi",
-          "zh": "你们那儿现在几点？",
+          "zh": "好，浩然想睡觉。大家再见！",
           "words": [
-            "你们|ni3 men5",
-            "那儿|na4 r5",
-            "现在|xian4 zai4",
-            "几|ji3",
-            "点|dian3"
+            "好|hao3",
+            "浩然|hao4 ran2",
+            "想|xiang3",
+            "睡觉|shui4 jiao4",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
           ],
-          "spoken": "ni3 men5/na4 r5/xian4 zai4/ji2/dian3 ?",
-          "de": "Wie spät ist es gerade bei euch?",
-          "lit": "Bei euch dort jetzt wie viel Uhr?"
+          "spoken": "hao3 , hao4 ran2/xiang3/shui4 jiao4 . da4 jia1/zai4 jian4 !",
+          "de": "Okay, Haoran will schlafen. Tschüss, alle zusammen!",
+          "lit": "Gut, Haoran möchte schlafen. Alle, auf Wiedersehen!"
         },
         {
           "id": "h1-pc06-10",
           "who": "haoran",
-          "zh": "再见！",
+          "zh": "再见……",
           "words": [
             "再见|zai4 jian4"
           ],
-          "spoken": "zai4 jian4 !",
-          "de": "Tschüss!"
+          "spoken": "zai4 jian4",
+          "de": "Tschüss …"
         }
       ],
       "questions": [
@@ -1329,7 +1407,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -1475,37 +1553,41 @@
         {
           "id": "h1-pc07-09",
           "who": "xinyi",
-          "zh": "学校后边的小商店。你们呢？你们喜欢在哪儿买衣服？",
+          "zh": "学校后边的小商店。",
           "words": [
             "学校|xue2 xiao4",
             "后|hou4",
             "边|bian1",
             "的|de5",
             "小|xiao3",
-            "商店|shang1 dian4",
-            "你们|ni3 men5",
-            "呢|ne5",
-            "你们|ni3 men5",
-            "喜欢|xi3 huan5",
-            "在|zai4",
-            "哪儿|na3 r5",
-            "买|mai3",
-            "衣服|yi1 fu5"
+            "商店|shang1 dian4"
           ],
-          "spoken": "xue2 xiao4/hou4/bian5/de5/xiao3/shang1 dian4 . ni3 men5/ne5 ? ni3 men5/xi3 huan5/zai4/na2 r5/mai3/yi1 fu5 ?",
-          "de": "In dem kleinen Laden hinter der Uni. Und ihr? Wo kauft ihr gern Kleidung?",
-          "lit": "Der kleine Laden hinter der Uni. Und ihr? Ihr kauft gern wo Kleidung?",
+          "spoken": "xue2 xiao4/hou4/bian5/de5/xiao3/shang1 dian4 .",
+          "de": "In dem kleinen Laden hinter der Uni.",
+          "lit": "Der kleine Laden hinter der Uni.",
           "note": "Kleine Läden sind oft viel billiger als große Geschäfte, und oft kann man dort auch handeln."
         },
         {
           "id": "h1-pc07-10",
           "who": "haoran",
-          "zh": "再见！",
+          "zh": "学校后边？好，我明天也去那儿买！大家再见！",
           "words": [
+            "学校|xue2 xiao4",
+            "后|hou4",
+            "边|bian1",
+            "好|hao3",
+            "我|wo3",
+            "明天|ming2 tian1",
+            "也|ye3",
+            "去|qu4",
+            "那儿|na4 r5",
+            "买|mai3",
+            "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "zai4 jian4 !",
-          "de": "Tschüss!"
+          "spoken": "xue2 xiao4/hou4/bian5 ? hao3 , wo3/ming2 tian1/ye3/qu4/na4 r5/mai3 ! da4 jia1/zai4 jian4 !",
+          "de": "Hinter der Uni? Gut, da gehe ich morgen auch hin! Tschüss, alle zusammen!",
+          "lit": "Hinter der Uni? Gut, ich gehe morgen auch dorthin kaufen! Alle, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -1562,7 +1644,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -1711,28 +1793,40 @@
         {
           "id": "h1-pc08-09",
           "who": "xinyi",
-          "zh": "你们呢？你们会写汉字吗？",
+          "zh": "朋友们，你们也每天写汉字，好吗？",
           "words": [
+            "朋友|peng2 you5",
+            "们|men5",
             "你们|ni3 men5",
-            "呢|ne5",
-            "你们|ni3 men5",
-            "会|hui4",
+            "也|ye3",
+            "每|mei3",
+            "天|tian1",
             "写|xie3",
             "汉字|han4 zi4",
+            "好|hao3",
             "吗|ma5"
           ],
-          "spoken": "ni3 men5/ne5 ? ni3 men5/hui4/xie3/han4 zi4/ma5 ?",
-          "de": "Und ihr? Könnt ihr chinesische Zeichen schreiben?"
+          "spoken": "peng2 you5/men5 , ni3 men5/ye2/mei3/tian1/xie3/han4 zi4 , hao3/ma5 ?",
+          "de": "Und ihr, liebe Freunde: Schreibt doch auch jeden Tag Zeichen, ja?",
+          "lit": "Freunde, ihr schreibt auch jeden Tag Zeichen, gut?"
         },
         {
           "id": "h1-pc08-10",
           "who": "haoran",
-          "zh": "再见！",
+          "zh": "我也写，在电脑上！大家再见！",
           "words": [
+            "我|wo3",
+            "也|ye3",
+            "写|xie3",
+            "在|zai4",
+            "电脑|dian4 nao3",
+            "上|shang4",
+            "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "zai4 jian4 !",
-          "de": "Tschüss!"
+          "spoken": "wo2/ye2/xie3 , zai4/dian4 nao3/shang5 ! da4 jia1/zai4 jian4 !",
+          "de": "Ich auch – am Computer! Tschüss, alle zusammen!",
+          "lit": "Ich schreibe auch, auf dem Computer! Alle, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -1789,7 +1883,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     }
   ]

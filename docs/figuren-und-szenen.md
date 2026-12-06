@@ -131,7 +131,7 @@ Zwischen den Lektionen stehen drei Arten kurzer Texte mit den festen Figuren. Si
 
 - Geschichten: kurze Erzähltexte nur zum Lesen, ohne Sprecherrollen und ohne wörtliche Rede, 3 bis 6 kurze Sätze, danach 2 Verständnisfragen und 3 Aufgaben am Text (Lücke, Reihenfolge oder zweite Lücke, Wortpaare). Je eine steht direkt vor dem Test jeder Einheit.
 - Gespräche: Rollenspiele in Alltagsszenen. Die Lernenden spielen Lena und wählen ihre Antworten selbst, das Gegenüber ist ein Mann, damit eine Frauen- und eine Männerstimme sprechen. 5 bis 8 Zeilen, Lena spricht mindestens zwei davon, danach 6 Aufgaben. Je Einheit eines, hinter der Lektion, mit der die Wörter seiner Szene vollständig sind.
-- Podcasts: Xinyi und Haoran im Gespräch, 6 bis 10 Zeilen, danach 6 Aufgaben vor allem zum Hören. Je Einheit einer, nach einem Training oder hinter der Lektion, mit der seine Wörter vollständig sind.
+- Podcasts: Xinyi und Haoran im Gespräch, 6 bis 12 Zeilen, danach 6 Aufgaben vor allem zum Hören. Je Einheit einer, nach einem Training oder hinter der Lektion, mit der seine Wörter vollständig sind.
 
 Gespräche und Podcasts sind mit einer Frauen- und einer Männerstimme vertont. Ein neuer Text kommt schon vor seiner Vertonung in den Pfad: Ein Gespräch ohne Aufnahmen liest man ohne Lautsprecher, einen Podcast ohne Aufnahmen als Text.
 
@@ -140,10 +140,10 @@ Gespräche und Podcasts sind mit einer Frauen- und einer Männerstimme vertont. 
 | 5 Wie heißt du? | Podcast „Und wer bist du?“ | Xinyi und Haoran stellen sich vor. Haoran ist kein Student und kein Lehrer, er ist einfach Haoran. |
 | 6 Freut mich! | Gespräch „Der Sitznachbar“ | Lena hält ihren Sitznachbarn im neuen Kurs für einen Studenten, doch er ist der Lehrer, Herr Li. |
 | 7 Länder | Geschichte „Zweimal Wang“ | Lenas Lehrer heißt Wang, und ein Mitstudent aus den USA auch. |
-| 11 Meine Familie | Podcast „Große Schwester, kleiner Bruder“ | Xinyi und Haoran erzählen von ihren Familien. |
+| 11 Meine Familie | Podcast „Große Schwester, kleiner Bruder“ | Xinyi und Haoran erzählen von ihren Familien. Xinyi ist eine große Schwester, Haoran ein kleiner Bruder. |
 | 13 Wie viele? | Gespräch „Chinesische Freunde“ | Beim Abendessen fragt Xinyis Vater Lena nach ihren chinesischen Freunden, und er wird der dritte. |
 | 13 Wie viele? | Geschichte „Zwei große Schwestern“ | Xinyis kleiner Bruder, seine große Schule und seine „deutsche große Schwester“ Lena. |
-| 17 In der Stadt | Podcast „Bei den Eltern wohnen“ | Haoran wohnt bei seiner Firma, das gefällt seiner Mutter nicht. Xinyi wohnt bei ihren Eltern, das gefällt ihrer Mutter, ihr selbst nicht. |
+| 17 In der Stadt | Podcast „Bei den Eltern wohnen“ | Haoran wohnt bei seiner Firma, das gefällt seiner Mutter nicht. Xinyi wohnt bei ihren Eltern, das gefällt ihrer Mutter, ihr selbst nicht. An der Uni wohnen will sie trotzdem nicht, das gefiele ihrer Mutter nicht. |
 | 18 Vorne und hinten | Gespräch „Nach dem Weg fragen“ | Lena fragt einen Passanten nach einer Buchhandlung vor dem Krankenhaus, und das Krankenhaus steht direkt hinter ihr. |
 | 19 Im Zimmer | Geschichte „Vorne oder hinten?“ | Lena und Xinyi warten aufeinander, jede in einer anderen Buchhandlung an der Uni. |
 | 22 Ich möchte … | Gespräch „Frühstück bestellen“ | Haoran holt das Frühstück und fragt Lena, was sie möchte. |
@@ -152,7 +152,7 @@ Gespräche und Podcasts sind mit einer Frauen- und einer Männerstimme vertont. 
 | 27 Welcher Tag ist heute? | Podcast „Sieben Stunden“ | Abends um acht in Peking ist es in Deutschland 13 Uhr. Wenn Haoran am Montag um sechs aufsteht, ist dort noch Sonntagabend. |
 | 28 Wann? | Gespräch „Viel zu früh!“ | Paul will sich um halb sieben mit Lena treffen, Lena lieber um neun, da ist Paul schon im Krankenhaus. Sie treffen sich um halb acht. |
 | 29 Mein Alltag | Geschichte „Niemand da“ | Lena kommt pünktlich zum Unterricht, aber es ist Samstag. |
-| 32 Kleidung | Podcast „Fünfhundert Yuan“ | Haoran hat für seine neue Kleidung 500 Yuan bezahlt. Xinyi hat dasselbe Teil für 100 Yuan aus dem kleinen Laden hinter der Uni. |
+| 32 Kleidung | Podcast „Fünfhundert Yuan“ | Haoran hat für seine neue Kleidung 500 Yuan bezahlt. Xinyi hat dasselbe Teil für 100 Yuan aus dem kleinen Laden hinter der Uni, da will Haoran jetzt auch hin. |
 | 33 Dinge und Tiere | Gespräch „Handeln im Kleiderladen“ | Lena handelt einen Verkäufer von 300 auf 150 Yuan herunter. |
 | 33 Dinge und Tiere | Geschichte „Hund, Katze, Bruder“ | Wer welches Tier hat; Xinyi hat keins, dafür einen kleinen Bruder. |
 | 37 Im Unterricht | Podcast „Wer schreibt schöner?“ | Haoran kann als Chinese natürlich Zeichen schreiben, aber Paul schreibt schöner: Er schreibt jeden Tag mit der Hand, Haoran am Computer. |
@@ -166,7 +166,7 @@ Die Podcasts stehen nach dem Training, das auf die genannte Lektion folgt, nur �
 
 Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
 
-- Xinyi und Haoran machen zusammen einen kleinen Podcast für Chinesischlernende. Sie begrüßen mit 大家好 und fragen am Ende die Hörer, wie es bei ihnen ist.
+- Xinyi und Haoran machen zusammen einen kleinen Podcast für Chinesischlernende. Sie begrüßen mit 大家好. Zum Schluss kommt noch ein letzter Gedanke oder Witz aus dem Gespräch, dann leitet einer den Abschied ein (mit 好 oder einem Dank), und sie verabschieden sich mit 再见 oder 大家再见. Die Hörer sprechen sie nur an, wo es zum Thema passt, nicht als feste Frage am Ende.
 - Kinder sprechen junge Frauen wie Lena mit 姐姐 an; für Xinyis kleinen Bruder ist Lena seine „deutsche große Schwester“.
 - Xinyis kleiner Bruder geht auf eine große Grundschule mit 800 Kindern.
 - Lena hat freitags um acht Uhr Unterricht.
