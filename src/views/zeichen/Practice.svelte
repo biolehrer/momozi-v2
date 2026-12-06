@@ -31,7 +31,7 @@
   import WriteQuiz from '../../components/zeichen/WriteQuiz.svelte'
   import { stopAudio } from '../../lib/audio.svelte'
   import { unitHue } from '../../lib/colors'
-  import { lessonRange, nextStepLabel, stepAfter, stepPath } from '../../lib/content'
+  import { lessonRange } from '../../lib/content'
   import { course } from '../../lib/course.svelte'
   import { levelSummaries, unitJustDone } from '../../lib/progress'
   import { hearing } from '../../lib/hearing.svelte'
@@ -223,7 +223,6 @@
       const res = await finishNode(node, { first: {}, correct, answered })
       steps.length = 0
       canUndo = false
-      const next = stepAfter(data.steps, node.id)
       pathDone = {
         title: res.fresh ? 'Zeichen geschafft!' : 'Noch einmal geübt!',
         xp: res.xp,
@@ -232,7 +231,6 @@
         streakStarted: !todayBefore,
         level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
         unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), node.id) ?? undefined) : undefined,
-        next: next ? { label: nextStepLabel(next), go: () => go(stepPath(next), { replace: true }) } : undefined,
         note: 'Alle Zeichen deiner Lektionen übst du unter „Üben“ in „Zeichen üben“.',
         extra: { label: 'Zu „Zeichen üben“', go: () => go('/zeichen', { replace: true }) },
       }

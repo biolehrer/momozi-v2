@@ -845,27 +845,6 @@ export function stepPath(step: Pick<PathStep, 'id' | 'kind'>): string {
   return `/${page}?id=${encodeURIComponent(step.id)}`
 }
 
-const NEXT_LABEL: Partial<Record<PathStep['kind'], string>> = {
-  training: 'Zum Training',
-  zeichen: 'Zu den Zeichen',
-  geschichte: 'Zur Geschichte',
-  gespraech: 'Zum Gespräch',
-  podcast: 'Zum Podcast',
-  test: 'Zum Abschlusstest',
-}
-
-/** Beschriftung des Knopfs zum nächsten Schritt am Ende einer Runde */
-export function nextStepLabel(step: Pick<PathStep, 'kind'>): string {
-  return NEXT_LABEL[step.kind] ?? 'Nächste Lektion'
-}
-
-/** Der nächste Schritt nach `id`, den man schon machen kann (übersprungen: freiwillige Knoten wie „Aussprache“) */
-export function stepAfter(steps: readonly PathStep[], id: string): PathStep | undefined {
-  const i = steps.findIndex((s) => s.id === id)
-  if (i < 0) return undefined
-  return steps.slice(i + 1).find((s) => !(isNodeStep(s) && s.optional))
-}
-
 /** Einheit im Pfad mit ihren Lektionen und Knoten */
 export interface PathUnitSteps {
   level: number

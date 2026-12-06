@@ -61,8 +61,9 @@
   })
 
   /**
-   * Knöpfe unten: Gibt es einen nächsten Schritt (nächster Teil, nächste Lektion, Geschichte …), ist er der
-   * hervorgehobene Knopf und Enter führt dorthin; daneben geht es zurück zum Lernpfad. Sonst nur „Weiter“ zum Pfad.
+   * Knöpfe unten: Gibt es einen nächsten Schritt (nur der nächste Teil derselben Lektion; eine neue Station beginnt
+   * immer im Lernpfad), ist er der hervorgehobene Knopf und Enter führt dorthin; daneben geht es zurück zum Lernpfad.
+   * Sonst nur „Weiter“ zum Pfad.
    */
   const go = $derived(next?.go ?? onclose)
 

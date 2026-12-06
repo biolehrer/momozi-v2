@@ -26,6 +26,11 @@
   // Zurück im Pfad bewegt sich einmal, was seit dem letzten Besuch geschafft ist (lib/path-return.ts): Ring, Stempel,
   // der Weg tuscht sich bis zum nächsten Knoten, und Momo springt hinüber. Ist eine Einheit neu geschafft, stempelt das
   // Siegel am Ende ihrer Rolle, sie rollt sich ein, und die nächste rollt sich auf.
+  // Station ganz geschafft (Wunsch des Nutzers vom 6.12.2026, vorher sprang der Pfad gleich zur nächsten): Zurück im Pfad
+  // steht man bei ihr, sie ist gewählt, und Momo sitzt noch auf ihr. Ihr Ring wächst bis zum Ende, schließt sich zum
+  // vollen Kreis, pulsiert einmal leicht und fällt in den Knoten, der sich dabei ganz in der Farbe der Einheit füllt. Dann
+  // tuscht sich der Weg, Momo hüpft zur nächsten Station, und das Fenster geht mit. Von einer geschafften Lektion geht es
+  // deshalb nicht mehr direkt in die nächste (nur von Teil zu Teil derselben Lektion), sondern immer erst hierher zurück.
   // Die Seite steht fest wie eine App: Nur die Rolle lässt sich verschieben, am Rechner auch mit Mausrad und Ziehen.
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe und den Siegeln),
   // die Tagesserie (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne
@@ -130,6 +135,7 @@
     done: new Set(data.steps.filter((s) => hasStamp(s.kind) && stateOf.get(s.id) === 'done').map((s) => s.id)),
     sealed: new Set(sealed),
     mastered: new Set(mastered),
+    finished: new Set(data.steps.filter((s) => stateOf.get(s.id) === 'done').map((s) => s.id)),
   })
   /**
    * Zurück im Pfad: Was seit dem letzten Besuch geschafft ist, bewegt sich einmal (Ring füllt sich, Stempel, Weg tuscht
@@ -210,6 +216,13 @@
   let selId = $state<string | null>(
     untrack(() => (returnTo && returnTo.unit === viewId && nextStep?.unitId !== returnTo.unit ? returnTo.step : null)),
   )
+  /** gerade ganz geschaffte Station dieser Rolle: Ihr Ring schließt sich und fällt in den Knoten (ohne Bewegung: nicht) */
+  const closeId = untrack(() =>
+    fresh.closed && !reduce() && shownUnits.find((u) => u.id === viewId)?.steps.some((s) => s.id === fresh.closed) ? fresh.closed : null,
+  )
+  /** solange sich die Station schließt (danach sieht sie aus wie jede geschaffte) */
+  let closing = $state<string | null>(closeId)
+  if (closeId) selId = closeId
   returnTo = undefined
   const view = $derived(shownUnits.find((u) => u.id === viewId) ?? null)
   // andere Stufe gewählt: deren Rolle zeigen
@@ -329,7 +342,9 @@
 
   // ---------- Bewegung ----------
 
-  const reduce = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  function reduce() {
+    return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  }
   /** läuft gerade ein Auf- oder Einrollen: Antippen wartet */
   let busy = $state(false)
   /** Siegel am Ende gerade aufgedrückt */
@@ -742,6 +757,31 @@
   })
   function place() {
     if (!strip || !view || !layout) return
+    // gerade ganz geschaffte Station: erst bei ihr stehen, bis sie sich geschlossen hat; dann hüpft Momo weiter (oder die
+    // Einheit ist geschafft, dann folgt ihr Abschluss)
+    const ci = closing ? view.steps.findIndex((s) => s.id === closing) : -1
+    const at = ci >= 0 ? layout.pts[ci] : undefined
+    if (at) {
+      momoFrom = at
+      strip.scrollLeft = centerOn(at.x, strip.clientWidth, OFF)
+      setTimeout(() => (closing = null), (timeline.filled + 0.4) * 1000)
+      if (finaleUnit) {
+        setTimeout(() => void finale(), (timeline.stamp + 0.35) * 1000)
+        return
+      }
+      setTimeout(
+        () => {
+          momoFrom = null
+          // hat man inzwischen eine andere Station gewählt, bleibt sie gewählt
+          if (selId !== closeId) return void setTimeout(hopMomo, 650)
+          selId = null
+          void tick().then(() => strip?.scrollTo({ left: centerOn(focusX(sel), strip.clientWidth, OFF), behavior: 'smooth' }))
+          setTimeout(hopMomo, 650)
+        },
+        (timeline.trail + WALK_S * 0.5) * 1000,
+      )
+      return
+    }
     if (finaleUnit) return void finale()
     const steps = view.steps
     const from = inkFrom >= 0 && curIndex > 0 && fresh.popped === steps[curIndex]?.id ? layout.pts[Math.max(0, inkFrom - 1)] : null
@@ -980,6 +1020,10 @@
                 class="nd {st}"
                 class:ringed={ring}
                 class:popped={fresh.popped === s.id}
+                class:closing={closing === s.id}
+                style:--fall-delay={closing === s.id ? `${timeline.fall}s` : undefined}
+                style:--s0={closing === s.id ? (total > 1 ? 1.04 : 56 / 46) : undefined}
+                style:--b0={closing === s.id ? (total > 1 ? '0px' : '4px') : undefined}
                 style:left="{p.x}px"
                 style:top="{p.y}px"
                 style:--pop-delay={fresh.popped === s.id ? `${timeline.pop}s` : undefined}
@@ -994,7 +1038,21 @@
                 data-step={s.id}
                 onclick={() => choose(s)}
               >
-                {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={big ? 72 : 60} stroke={4} />{/if}
+                {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={big ? 72 : 60} stroke={4} />
+                {:else if closing === s.id}
+                  <!-- gerade ganz geschafft: Ring wächst zu Ende, schließt sich, pulsiert und fällt in den Knoten -->
+                  <span class="close-ring" style:--pulse-delay="{timeline.pulse}s" style:--fall-delay="{timeline.fall}s"
+                    ><PartRing
+                      {total}
+                      done={total}
+                      from={fresh.ringFrom.get(s.id) ?? (total === 1 ? 0 : undefined)}
+                      delay={timeline.ring}
+                      join={timeline.join}
+                      size={72}
+                      stroke={4}
+                    /></span
+                  >
+                {/if}
                 <span class="dot"
                   >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else if s.kind === 'aussprache'}<span class="glyph latin">ā</span
                     >{:else}<Icon name={KIND_ICONS[s.kind]} size={big ? 26 : 22} />{/if}</span
@@ -1038,7 +1096,7 @@
               >
             {/if}
             {#if momoAt && !momoHidden && !(painting && view.id === paintUnit)}
-              <span class="momo-on" class:hop={momoHop} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
+              <span class="momo-on" class:hop={momoHop} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (momoFrom ? (closing ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
                 ><LiveMomo size={momoSize} /></span
               >
             {/if}
@@ -2089,6 +2147,60 @@
   .nd.locked .dot > :global(svg),
   .nd.locked .glyph {
     opacity: 0.6;
+  }
+  /* gerade ganz geschafft (lib/path-return.ts): Der volle Ring pulsiert einmal leicht und fällt dann in den Knoten, der
+     sich dabei von außen nach innen in der Farbe der Einheit füllt und kurz nachfedert */
+  .close-ring {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 72px;
+    height: 72px;
+    translate: -50% -50%;
+    pointer-events: none;
+    animation:
+      ring-pulse 0.45s var(--pulse-delay, 0s) ease-in-out,
+      ring-fall 0.45s var(--fall-delay, 0s) cubic-bezier(0.55, 0, 0.8, 0.4) forwards;
+  }
+  @keyframes ring-pulse {
+    50% {
+      scale: 1.12;
+    }
+  }
+  @keyframes ring-fall {
+    to {
+      scale: 0.6;
+      opacity: 0;
+    }
+  }
+  .nd.closing .dot {
+    animation: dot-fill 0.45s var(--fall-delay, 0s) ease-in backwards;
+  }
+  @keyframes dot-fill {
+    from {
+      scale: var(--s0, 1);
+      background: var(--surface);
+      color: var(--u);
+      box-shadow:
+        inset 0 0 0 var(--b0, 0px) var(--u),
+        0 0 0 4px var(--paper);
+    }
+    80% {
+      scale: 1.08;
+      background: var(--surface);
+      color: var(--unit-ink);
+      box-shadow:
+        inset 0 0 0 32px var(--u),
+        0 0 0 4px var(--paper);
+    }
+    to {
+      scale: 1;
+      background: var(--u);
+      color: var(--unit-ink);
+      box-shadow:
+        inset 0 0 0 32px var(--u),
+        0 3px 0 rgb(0 0 0 / 0.2);
+    }
   }
   /* gerade angekommen: springt einmal auf */
   .nd.popped .dot {

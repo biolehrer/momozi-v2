@@ -1,7 +1,9 @@
 // Rückkehr in den Lernpfad: Was hat sich seit dem letzten Besuch getan? Der Pfad merkt sich beim Verlassen, wie weit
 // man war (nur im Speicher, nicht gespeichert), und vergleicht beim nächsten Öffnen. Neu geschaffte Teile füllen ihren
 // Abschnitt im Ring, ein neu bestandener Test bekommt seinen Stempel (lib/stamp.ts), dann tuscht sich der Weg bis zum
-// nächsten Knoten, und der springt kurz auf (views/Path.svelte). Ist eine Einheit neu geschafft, bekommt ihre Rolle das
+// nächsten Knoten, und der springt kurz auf (views/Path.svelte). Ist eine Station neu ganz geschafft (Wunsch des Nutzers
+// vom 6.12.2026), steht man zuerst bei ihr: Ihr Ring schließt sich zum vollen Kreis, pulsiert einmal leicht und fällt in
+// den Knoten, der sich damit ganz füllt; erst dann hüpft Momo weiter. Ist eine Einheit neu geschafft, bekommt ihre Rolle das
 // Siegel, wird eingerollt, und die nächste rollt sich auf (lib/roll.ts). Ist eine Rolle neu gemeistert (lib/mastery.ts),
 // malt sie sich in Farbe. Beim ersten Öffnen nach dem Start der App gibt es
 // nichts zu vergleichen, da bleibt alles still. Reine Rechenlogik, dazu die Merkstelle.
@@ -17,6 +19,8 @@ export interface PathSnapshot {
   sealed?: ReadonlySet<string>
   /** gemeisterte Einheiten (lib/mastery.ts) */
   mastered?: ReadonlySet<string>
+  /** alle geschafften Schritte */
+  finished?: ReadonlySet<string>
 }
 
 export interface PathChanges {
@@ -32,6 +36,8 @@ export interface PathChanges {
   sealed: ReadonlySet<string>
   /** neu gemeisterte Einheiten: ihre Rolle malt sich in Farbe */
   mastered: ReadonlySet<string>
+  /** die eine Station, die seit dem letzten Besuch ganz geschafft ist: ihr Ring schließt sich und fällt in den Knoten */
+  closed: string | null
 }
 
 export const NO_CHANGES: PathChanges = {
@@ -41,6 +47,7 @@ export const NO_CHANGES: PathChanges = {
   popped: null,
   sealed: new Set(),
   mastered: new Set(),
+  closed: null,
 }
 
 /** so viele Abschnitte tuscht der Weg höchstens nacheinander; mehr (etwa nach „Alles freischalten“) bleiben still */
@@ -64,23 +71,49 @@ export function pathChanges(prev: PathSnapshot | null, now: PathSnapshot, curren
   const sealed = new Set(before ? [...(now.sealed ?? [])].filter((id) => !before.has(id)) : [])
   const was = prev.mastered
   const mastered = new Set(was ? [...(now.mastered ?? [])].filter((id) => !was.has(id)) : [])
-  return { ringFrom, walked, stamped, popped: current && walked.has(current) ? current : null, sealed, mastered }
+  // nur genau eine neu geschaffte Station schließt sich sichtbar (mehrere auf einmal, etwa nach einem Sprung, bleiben still)
+  const had = prev.finished
+  const newly = had ? [...(now.finished ?? [])].filter((id) => !had.has(id)) : []
+  const closed = newly.length === 1 ? newly[0] : null
+  return { ringFrom, walked, stamped, popped: current && walked.has(current) ? current : null, sealed, mastered, closed }
 }
 
 /** Zeitplan der Bewegungen beim Zurückkommen (Sekunden ab dem Öffnen) */
 export interface ReturnTimeline {
+  /** neue Abschnitte im Ring wachsen (0,6 s) */
   ring: number
+  /** der Ring der geschafften Station schließt sich zum vollen Kreis (JOIN_S) */
+  join: number
+  /** er pulsiert einmal leicht (PULSE_S) */
+  pulse: number
+  /** er fällt in den Knoten, der sich füllt (FALL_S) */
+  fall: number
+  /** Knoten ganz gefüllt */
+  filled: number
   stamp: number
   trail: number
   pop: number
 }
 
-/** erst der Ring (falls einer sich füllt), dann der Stempel, dann der Weg, zuletzt springt der nächste Knoten auf */
+/** Dauer der Schritte beim Schließen einer Station (s) */
+export const JOIN_S = 0.3
+export const PULSE_S = 0.45
+export const FALL_S = 0.45
+
+/**
+ * erst der Ring (falls einer sich füllt), dann schließt sich die geschaffte Station (voller Kreis, Pulsieren, in den
+ * Knoten fallen), dann der Stempel, dann der Weg, zuletzt springt der nächste Knoten auf
+ */
 export function returnTimeline(c: PathChanges): ReturnTimeline {
   const ring = 0.3
-  const stamp = c.ringFrom.size ? ring + 0.6 : ring
+  const grown = c.ringFrom.size || c.closed ? ring + 0.6 : ring
+  const join = grown
+  const pulse = c.closed ? join + JOIN_S : join
+  const fall = c.closed ? pulse + PULSE_S : pulse
+  const filled = c.closed ? fall + FALL_S : fall
+  const stamp = c.closed ? filled + 0.1 : grown
   const trail = stamp + (c.stamped.size ? 0.25 : 0)
-  return { ring, stamp, trail, pop: trail + WALK_S * c.walked.size }
+  return { ring, join, pulse, fall, filled, stamp, trail, pop: trail + WALK_S * c.walked.size }
 }
 
 let memo: PathSnapshot | null = null

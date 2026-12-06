@@ -58,7 +58,6 @@
   import Person from '../components/momo/Person.svelte'
   import { audio, playKey, playLines, playSentence, preloadSentence, sentenceAudioUrl, speechLevel, stopAudio } from '../lib/audio.svelte'
   import { follow } from '../lib/voice-level'
-  import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
   import { answerCue } from '../lib/cues'
@@ -601,7 +600,6 @@
     const result = readingResult(firstTry + turnsFirst, tasks.length + choiceLines.length, helped, missedItems)
     try {
       const res = await finishNode(node, result)
-      const after = stepAfter(data.steps, node.id)
       finished = {
         title: podByEar ? (res.fresh ? 'Podcast gehört!' : 'Noch einmal gehört!') : res.fresh ? `${kindName} gelesen!` : 'Noch einmal gelesen!',
         xp: res.xp,
@@ -610,7 +608,6 @@
         streakStarted: !before,
         level: levelSummaries(data.path, progress.lessons, [node.level], data.nodes)[0],
         unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), node.id) ?? undefined) : undefined,
-        next: after ? { label: nextStepLabel(after), go: () => go(stepPath(after), { replace: true }) } : undefined,
         note: helped.length ? `${helped.length === 1 ? 'Eine Worthilfe zählt' : `${helped.length} Worthilfen zählen`} als Fehler.` : undefined,
         extra: { label: 'Text mit Übersetzung lesen', go: review },
       }
