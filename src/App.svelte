@@ -38,6 +38,23 @@
 
   onMount(() => {
     initApp().catch((e) => (error = e instanceof Error ? e.message : String(e)))
+    // Tastenkürzel-Hinweise (kbd.key in app.css) auch auf Geräten zeigen, die sich nicht als Maus melden, sobald
+    // wirklich eine Taste gedrückt wird (iPad mit Tastatur); eine Berührung blendet sie wieder aus
+    const root = document.documentElement
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return
+      if (e.target instanceof HTMLElement && e.target.closest('input, textarea, [contenteditable]')) return
+      root.classList.add('keys-used')
+    }
+    const onPointer = (e: PointerEvent) => {
+      if (e.pointerType === 'touch') root.classList.remove('keys-used')
+    }
+    window.addEventListener('keydown', onKey, true)
+    window.addEventListener('pointerdown', onPointer, true)
+    return () => {
+      window.removeEventListener('keydown', onKey, true)
+      window.removeEventListener('pointerdown', onPointer, true)
+    }
   })
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
