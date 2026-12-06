@@ -6,6 +6,7 @@
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
   import StagePath from '../../components/StagePath.svelte'
+  import { PATH_SEALS } from '../../lib/pinyin-course'
   import { go } from '../../lib/router.svelte'
   import ToneContour from '../../components/tones/ToneContour.svelte'
   import { topConfusion } from '../../lib/tone-confusions'
@@ -18,7 +19,7 @@
   const confused = $derived(topConfusion(toneConfusions.value))
 </script>
 
-<StagePath units={units} progress={toneProgress.value} load={loadToneProgress} href={(id) => `/toene/etappe?id=${id}`} introTitle="Was sind Töne?">
+<StagePath units={units} progress={toneProgress.value} load={loadToneProgress} href={(id) => `/toene/etappe?id=${id}`} introTitle="Was sind Töne?" seal={PATH_SEALS.tones}>
   {#snippet intro()}
     {#each paragraphs as p, i (i)}<p><RichText text={p} /></p>{/each}
   {/snippet}
