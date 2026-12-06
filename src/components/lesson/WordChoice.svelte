@@ -62,6 +62,7 @@
 <svelte:window {onkeydown} />
 
 <div class="ex thumb sheet-room">
+  <div class="ex-side">
   <p class="ex-label">{ex.mode === 'zh-de' ? 'Was bedeutet das?' : ex.mode === 'de-zh' ? 'Welches Wort passt?' : 'Was hörst du?'}</p>
   <div class="prompt">
     {#if ex.mode === 'zh-de'}
@@ -82,6 +83,8 @@
       <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} disabled={!mayListen(ex.key)} />
     {/if}
   </div>
+  </div>
+  <div class="ex-stage">
   <div class="options" class:zh={zhOptions}>
     {#each ex.options as k, i (k)}
       {@const o = data.words.get(k)!}
@@ -104,6 +107,7 @@
         <OptionMark mark={!solved ? null : k === ex.key ? 'good' : chosen === k ? 'bad' : null} />
       </button>
     {/each}
+  </div>
   </div>
 </div>
 

@@ -267,6 +267,13 @@
     font-family: var(--font-zh);
     font-size: clamp(4.5rem, 20vw, 7rem);
   }
+  /* Lektion im Querformat: wächst mit der Höhe (app.css, „Lektion im Querformat“) */
+  @media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+    :global(.ex-page) .word {
+      font-size: clamp(4.5rem, 16vh, 9rem);
+      justify-content: flex-start;
+    }
+  }
   .part {
     display: flex;
     flex-direction: column;

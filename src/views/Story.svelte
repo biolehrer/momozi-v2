@@ -514,7 +514,7 @@
   /** „Wo steht das?“: zum Text, die Zeile mittig und markiert */
   async function showLine(lineId: string) {
     pointed = lineId
-    view = 'text'
+    if (!besideText) view = 'text'
     await tick()
     document.getElementById(`line-${lineId}`)?.scrollIntoView({ block: 'center' })
   }
@@ -647,10 +647,25 @@
 
   /** bei einer Aufgabe (nicht mehr nach dem Abschluss: sonst bliebe das Fenster „Richtig!“ über dem Ergebnis stehen) */
   const asking = $derived(!finished && view === 'question' && current >= 0 && current < tasks.length)
+
   /** Gespräch läuft noch Nachricht für Nachricht ab (erstes Lesen, noch nicht alles da) */
   const playing = $derived(chat && !pod && !!text && !reviewing && current < 0 && revealed < text.lines.length)
   /** Podcast zum Hören statt zum Lesen: ohne Text, bis die Fragen geschafft sind (nicht bei „Gerade nicht hören“) */
   const listening = $derived(podByEar && !reviewing)
+  /**
+   * Querformat (iPad quer, PC): Text links neben der Aufgabe, solange man ihn liest (nicht beim Podcast zum Hören).
+   * Gleiche Bedingung wie die Lektion im Querformat (app.css), dazu genug Breite für zwei Lesespalten.
+   */
+  const WIDE_READING = '(orientation: landscape) and (min-width: 900px) and (min-height: 500px)'
+  let wideScreen = $state(typeof matchMedia === 'function' && matchMedia(WIDE_READING).matches)
+  $effect(() => {
+    if (typeof matchMedia !== 'function') return
+    const mq = matchMedia(WIDE_READING)
+    const on = () => (wideScreen = mq.matches)
+    mq.addEventListener('change', on)
+    return () => mq.removeEventListener('change', on)
+  })
+  const besideText = $derived(wideScreen && asking && !listening && !!text)
   /** Zeilen, die zu sehen sind */
   const visible = $derived(!text ? [] : chat && !pod && !reviewing && current < 0 ? text.lines.slice(0, revealed) : text.lines)
   /** die Nachricht, für die gerade die Tipp-Anzeige steht */
@@ -749,7 +764,7 @@
 <svelte:head><title>{text ? `${text.title} – ` : ''}Momozì 2</title></svelte:head>
 
 <div class={tint} style:display="contents">
-<div class="story">
+<div class="story" class:ex-page={wideScreen} class:beside={besideText}>
   <div class="top">
     <button class="icon-btn" aria-label="{kindName} schließen" onclick={close}><Icon name="close" /></button>
     {#if finished}
@@ -784,6 +799,8 @@
     {:else if asking}
       {@const t = tasks[current]}
       {@const a = answers[current]}
+      <!-- Querformat: der Text bleibt links stehen, die Aufgabe steht rechts (kein „Zurück zum Text“ nötig) -->
+      {#if besideText}<aside class="side-text" aria-label="Text">{@render textBlock()}</aside>{/if}
       {#key current}
         <section class="question" aria-labelledby="question-head">
           <span class="q-label">{taskName} {current + 1} von {tasks.length}</span>
@@ -1048,118 +1065,7 @@
         </div>
       </section>
     {:else}
-      <header class="head">
-        <div class="title-row">
-          <!-- nur der Titel; Szene und Rolle stehen auf der Startkarte davor -->
-          <h1>{text.title}</h1>
-          {#if !reviewing}
-            <span class="helps" class:spent={!helpsLeft} class:pulse={helpPulse} role="status" onanimationend={() => (helpPulse = false)}>
-              {helpsLeft ? `Noch ${helpsLeft} ${helpsLeft === 1 ? 'Worthilfe' : 'Worthilfen'}` : 'Keine Worthilfe mehr'}
-            </span>
-          {/if}
-        </div>
-        {#if reviewing}
-          <p class="muted small">
-            Tippe auf {chat ? 'eine Sprechblase' : 'eine Zeile'},
-            {anyMissing ? 'um das fehlende Pinyin zu sehen, und noch einmal für die Übersetzung.' : 'um die Übersetzung zu sehen.'}
-          </p>
-        {/if}
-      </header>
-
-      <ol class="lines" class:chat aria-live={chat && !pod && current < 0 && !reviewing ? 'polite' : undefined}>
-        {#each visible as row, i (row.id)}
-          <!-- line: wie die Zeile dasteht (im Rollenspiel die gewählte Antwort); ID, Seite und Name bleiben die der Zeile -->
-          {@const line = shown(row)}
-          {@const h = helpOf(row)}
-          <!-- turn: jemand anderes spricht als in der Zeile davor (etwas mehr Abstand) -->
-          <li
-            class="line"
-            id="line-{row.id}"
-            class:right={!!line.who && sides.get(line.who) === 'right'}
-            class:turn={i > 0 && text.lines[i - 1].who !== line.who}
-            class:pointed={pointed === row.id}
-            in:fly={{ x: !!line.who && sides.get(line.who) === 'right' ? 28 : 0, y: !!line.who && sides.get(line.who) === 'right' ? 0 : 8, duration: 220 }}
-          >
-            {#if line.who && named.has(row.id)}{@render who(line.who)}{/if}
-            <div class="msg">
-            <div class="bubble">
-              {#if reviewing}
-                <button
-                  class="line-btn"
-                  aria-expanded={h === 'übersetzung'}
-                  onclick={() => (help[row.id] = nextLineHelp(h, pinyinMissing(line)))}
-                >
-                  <SentenceText s={line} {pinyin} reveal={h !== 'keine'} size="sm" tappable={false} />
-                </button>
-                {#if h === 'übersetzung'}
-                  <div class="de">
-                    <p>{line.de}</p>
-                    {#if line.lit}<p class="small muted">Wörtlich: {line.lit}</p>{/if}
-                    {#if line.note}<p class="small muted">{line.note}</p>{/if}
-                  </div>
-                {/if}
-              {:else}
-                <!-- jedes Wort ein Knopf: erst fehlendes Pinyin, dann die Bedeutung (markiert, erklärt unter dem Text) -->
-                <div class="line-text">
-                  <SentenceText
-                    s={line}
-                    {pinyin}
-                    size="sm"
-                    revealed={placesOf(line, [...peeked, ...helped])}
-                    marks={placesOf(line, helped)}
-                    ontap={(_, key) => tapWord(key)}
-                  />
-                </div>
-              {/if}
-            </div>
-            {#if voiced(line)}
-              <SpeakButton
-                size="sm"
-                label="Zeile anhören"
-                active={audio.playing === `s:${line.id}`}
-                disabled={!audio.ready}
-                onclick={() => playSentence(line)}
-              />
-            {/if}
-            </div>
-            {#if row.choice && turns[row.id]?.chosen}
-              <!-- Rollenspiel: was außerdem gepasst hätte, klein unter der eigenen Nachricht -->
-              {#each otherFitting(row, turns[row.id].chosen!) as alt (alt.id)}
-                <div class="also">
-                  <span class="also-label">Auch richtig:</span>
-                  <SentenceText s={alt} {pinyin} size="sm" tappable={false} />
-                  {#if reviewing && h === 'übersetzung'}<span class="also-de">{alt.de}</span>{/if}
-                </div>
-              {/each}
-            {/if}
-          </li>
-        {/each}
-        {#if upcoming}
-          <!-- Tipp-Anzeige: das Gegenüber schreibt gleich -->
-          {@const right = !!upcoming.who && sides.get(upcoming.who) === 'right'}
-          <li class="line typing-line" class:right class:turn={revealed > 0 && text.lines[revealed - 1].who !== upcoming.who}>
-            {#if upcoming.who && named.has(upcoming.id)}{@render who(upcoming.who)}{/if}
-            <div class="bubble dots" role="img" aria-label="{upcoming.who ? speaker(upcoming.who) : ''} schreibt …">
-              <span></span><span></span><span></span>
-            </div>
-          </li>
-        {/if}
-      </ol>
-      {#if !reviewing && (helped.length || spent)}
-        <!-- aufgedeckte Bedeutungen gesammelt unter dem Text, damit die Zeilen beieinander bleiben -->
-        <section class="lookup" aria-label="Nachgeschlagen" aria-live="polite">
-          <span class="lookup-head" aria-hidden="true">Nachgeschlagen</span>
-          {#each helped as k, i (k)}
-            {@const w = data.words.get(k)}
-            {#if w}
-              <p class="gloss" class:flash={flash === k} id="gloss-{i}">
-                <span class="g-zh" lang="zh-Hans">{w.s}</span> <span class="g-py">{displayPinyin(w.n)}</span> <span class="g-de">{w.m}</span>
-              </p>
-            {/if}
-          {/each}
-          {#if spent}<p class="gloss spent">Keine Worthilfe mehr übrig. Nach den {tasksName} kannst du alles nachlesen.</p>{/if}
-        </section>
-      {/if}
+      {@render textBlock()}
     {/if}
   </div>
 </div>
@@ -1179,10 +1085,14 @@
   <FeedbackSheet tone="good" title="Richtig!" label={current + 1 < tasks.length ? 'Weiter' : 'Fertig'} busy={saving} onnext={next} />
 {:else if asking && wrongNow}
   <FeedbackSheet tone="bad" title="Nicht ganz.">
-    <p class="fb-text">{listening ? 'Hör noch einmal hin und versuch es dann noch einmal.' : 'Schau im Text nach und versuch es noch einmal.'}</p>
+    <p class="fb-text">
+      {listening ? 'Hör noch einmal hin und versuch es dann noch einmal.' : besideText ? 'Schau links im Text nach und versuch es noch einmal.' : 'Schau im Text nach und versuch es noch einmal.'}
+    </p>
     {#snippet actions()}
       {#if listening}
         <button class="btn block to-text" onclick={listenAgain}><Icon name="headphones" size={20} />Noch einmal hören</button>
+      {:else if besideText}
+        <!-- der Text steht links daneben: kein Knopf nötig, man wählt gleich noch einmal -->
       {:else}
         <button class="btn block to-text" onclick={showText}><Icon name={kindIcon} size={20} />Zurück zum Text</button>
       {/if}
@@ -1232,7 +1142,7 @@
         </button>
       {:else if listening}
         <button class="btn to-text" onclick={listenAgain}><Icon name="headphones" size={20} />Noch einmal hören</button>
-      {:else}
+      {:else if !besideText}
         <button class="btn to-text" onclick={showText}><Icon name={kindIcon} size={20} />Zurück zum Text</button>
       {/if}
     </div>
@@ -1252,6 +1162,124 @@
 
 <!-- Name über der ersten Sprechblase einer Person; die vier festen Figuren (lib/momo/people.ts) mit kleinem Kopf daneben,
      zur Mitte hin. Wie der Name nur einmal je Person, damit die Figuren nicht in den Vordergrund rücken. -->
+<!-- der Text: Titel, Zeilen (Worthilfen antippen), Nachgeschlagenes; im Querformat steht er neben der Aufgabe -->
+{#snippet textBlock()}
+{#if text}
+  <header class="head">
+    <div class="title-row">
+      <!-- nur der Titel; Szene und Rolle stehen auf der Startkarte davor -->
+      <h1>{text.title}</h1>
+      {#if !reviewing}
+        <span class="helps" class:spent={!helpsLeft} class:pulse={helpPulse} role="status" onanimationend={() => (helpPulse = false)}>
+          {helpsLeft ? `Noch ${helpsLeft} ${helpsLeft === 1 ? 'Worthilfe' : 'Worthilfen'}` : 'Keine Worthilfe mehr'}
+        </span>
+      {/if}
+    </div>
+    {#if reviewing}
+      <p class="muted small">
+        Tippe auf {chat ? 'eine Sprechblase' : 'eine Zeile'},
+        {anyMissing ? 'um das fehlende Pinyin zu sehen, und noch einmal für die Übersetzung.' : 'um die Übersetzung zu sehen.'}
+      </p>
+    {/if}
+  </header>
+
+  <ol class="lines" class:chat aria-live={chat && !pod && current < 0 && !reviewing ? 'polite' : undefined}>
+    {#each visible as row, i (row.id)}
+      <!-- line: wie die Zeile dasteht (im Rollenspiel die gewählte Antwort); ID, Seite und Name bleiben die der Zeile -->
+      {@const line = shown(row)}
+      {@const h = helpOf(row)}
+      <!-- turn: jemand anderes spricht als in der Zeile davor (etwas mehr Abstand) -->
+      <li
+        class="line"
+        id="line-{row.id}"
+        class:right={!!line.who && sides.get(line.who) === 'right'}
+        class:turn={i > 0 && text.lines[i - 1].who !== line.who}
+        class:pointed={pointed === row.id}
+        in:fly={{ x: !!line.who && sides.get(line.who) === 'right' ? 28 : 0, y: !!line.who && sides.get(line.who) === 'right' ? 0 : 8, duration: 220 }}
+      >
+        {#if line.who && named.has(row.id)}{@render who(line.who)}{/if}
+        <div class="msg">
+        <div class="bubble">
+          {#if reviewing}
+            <button
+              class="line-btn"
+              aria-expanded={h === 'übersetzung'}
+              onclick={() => (help[row.id] = nextLineHelp(h, pinyinMissing(line)))}
+            >
+              <SentenceText s={line} {pinyin} reveal={h !== 'keine'} size="sm" tappable={false} />
+            </button>
+            {#if h === 'übersetzung'}
+              <div class="de">
+                <p>{line.de}</p>
+                {#if line.lit}<p class="small muted">Wörtlich: {line.lit}</p>{/if}
+                {#if line.note}<p class="small muted">{line.note}</p>{/if}
+              </div>
+            {/if}
+          {:else}
+            <!-- jedes Wort ein Knopf: erst fehlendes Pinyin, dann die Bedeutung (markiert, erklärt unter dem Text) -->
+            <div class="line-text">
+              <SentenceText
+                s={line}
+                {pinyin}
+                size="sm"
+                revealed={placesOf(line, [...peeked, ...helped])}
+                marks={placesOf(line, helped)}
+                ontap={(_, key) => tapWord(key)}
+              />
+            </div>
+          {/if}
+        </div>
+        {#if voiced(line)}
+          <SpeakButton
+            size="sm"
+            label="Zeile anhören"
+            active={audio.playing === `s:${line.id}`}
+            disabled={!audio.ready}
+            onclick={() => playSentence(line)}
+          />
+        {/if}
+        </div>
+        {#if row.choice && turns[row.id]?.chosen}
+          <!-- Rollenspiel: was außerdem gepasst hätte, klein unter der eigenen Nachricht -->
+          {#each otherFitting(row, turns[row.id].chosen!) as alt (alt.id)}
+            <div class="also">
+              <span class="also-label">Auch richtig:</span>
+              <SentenceText s={alt} {pinyin} size="sm" tappable={false} />
+              {#if reviewing && h === 'übersetzung'}<span class="also-de">{alt.de}</span>{/if}
+            </div>
+          {/each}
+        {/if}
+      </li>
+    {/each}
+    {#if upcoming}
+      <!-- Tipp-Anzeige: das Gegenüber schreibt gleich -->
+      {@const right = !!upcoming.who && sides.get(upcoming.who) === 'right'}
+      <li class="line typing-line" class:right class:turn={revealed > 0 && text.lines[revealed - 1].who !== upcoming.who}>
+        {#if upcoming.who && named.has(upcoming.id)}{@render who(upcoming.who)}{/if}
+        <div class="bubble dots" role="img" aria-label="{upcoming.who ? speaker(upcoming.who) : ''} schreibt …">
+          <span></span><span></span><span></span>
+        </div>
+      </li>
+    {/if}
+  </ol>
+  {#if !reviewing && (helped.length || spent)}
+    <!-- aufgedeckte Bedeutungen gesammelt unter dem Text, damit die Zeilen beieinander bleiben -->
+    <section class="lookup" aria-label="Nachgeschlagen" aria-live="polite">
+      <span class="lookup-head" aria-hidden="true">Nachgeschlagen</span>
+      {#each helped as k, i (k)}
+        {@const w = data.words.get(k)}
+        {#if w}
+          <p class="gloss" class:flash={flash === k} id="gloss-{i}">
+            <span class="g-zh" lang="zh-Hans">{w.s}</span> <span class="g-py">{displayPinyin(w.n)}</span> <span class="g-de">{w.m}</span>
+          </p>
+        {/if}
+      {/each}
+      {#if spent}<p class="gloss spent">Keine Worthilfe mehr übrig. Nach den {tasksName} kannst du alles nachlesen.</p>{/if}
+    </section>
+  {/if}
+{/if}
+{/snippet}
+
 {#snippet who(key: string)}
   <span class="who">{#if chat && isPerson(key)}<Person who={key} size={32} />{/if}{speaker(key)}</span>
 {/snippet}
@@ -1318,6 +1346,32 @@
   }
   .fb-text {
     margin: 0;
+  }
+  /* Querformat (iPad quer, PC): breitere Fläche; bei den Aufgaben steht der Text links und bleibt beim Scrollen stehen,
+     die Aufgabe rechts (besideText) */
+  @media (orientation: landscape) and (min-width: 900px) and (min-height: 500px) {
+    .top {
+      max-width: 1120px;
+    }
+    .story.beside .body {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(320px, 1fr);
+      column-gap: 48px;
+      align-items: start;
+      padding-inline: max(32px, calc((100% - 1120px) / 2 + 32px));
+    }
+    .side-text {
+      position: sticky;
+      top: 0;
+      max-height: calc(100dvh - var(--safe-top) - 96px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 4px 16px 24px 4px;
+      border-right: 1px solid var(--line);
+    }
+    .story.beside .question {
+      padding-top: 20px;
+    }
   }
   .empty {
     padding-top: 20vh;

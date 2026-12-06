@@ -200,6 +200,7 @@
 <svelte:window {onkeydown} />
 
 <div class="ex thumb">
+  <div class="ex-side">
   <p class="ex-label">{ex.prompt === 'de' ? 'Übersetze ins Chinesische' : 'Was hörst du? Bilde den Satz'}</p>
   <div class="prompt">
     {#if ex.prompt === 'de'}
@@ -208,7 +209,9 @@
       <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} disabled={!mayListen(`s:${s.id}`)} />
     {/if}
   </div>
+  </div>
 
+  <div class="ex-stage">
   <div class="answer-line" class:good={checked === true} class:bad={checked === false} aria-label="Deine Antwort" bind:this={line}>
     {#each layout as part (chosen[part.tile])}
       {@const id = chosen[part.tile]}
@@ -249,6 +252,7 @@
         <span class="t-hz" lang="zh-Hans"><Hanzi s={t.w.s} n={t.w.n} color={!chosen.includes(t.id)} /></span>
       </button>
     {/each}
+  </div>
   </div>
 </div>
 

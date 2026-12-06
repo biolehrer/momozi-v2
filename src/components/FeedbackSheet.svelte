@@ -62,6 +62,53 @@
   .feedback.calm {
     background: var(--surface-2);
   }
+  /* Lektion im Querformat (app.css „Lektion im Querformat“): eine Karte statt eines Bands über die ganze Breite; bei
+     Übungen mit Aufgabe links und Bühne rechts unten in der linken Spalte (die gewählte Antwort ist rechts markiert),
+     sonst (Paare) mittig */
+  @media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+    :global(.ex-page) .feedback,
+    :global(.ex-page) ~ .feedback {
+      left: 50%;
+      right: auto;
+      bottom: calc(var(--safe-bottom) + 16px);
+      width: min(560px, calc(100vw - 48px));
+      translate: -50% 0;
+      max-height: calc(100dvh - var(--safe-top) - 96px);
+      overflow-y: auto;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 8px 28px rgb(0 0 0 / 0.14);
+      animation-name: card-rise;
+    }
+    /* Geschichte und Gespräch mit dem Text links: unter der Aufgabe rechts (das Fenster steht dort neben .story, nicht darin) */
+    :global(.ex-page.beside) ~ .feedback {
+      left: auto;
+      right: max(24px, calc((100vw - 1120px) / 2 + 24px));
+      translate: none;
+      width: min(480px, 44vw);
+    }
+    :global(.ex-page:has(.ex-side)) .feedback {
+      left: calc(max(0px, (100vw - var(--ex-wide)) / 2) + var(--ex-pad) - 8px);
+      translate: none;
+      right: auto;
+      bottom: calc(var(--safe-bottom) + 16px);
+      width: calc(var(--ex-side) + 16px);
+      max-height: calc(100dvh - var(--safe-top) - 96px);
+      overflow-y: auto;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 8px 28px rgb(0 0 0 / 0.14);
+      animation-name: card-rise;
+    }
+  }
+  @keyframes card-rise {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+  }
   .fb-inner {
     max-width: 680px;
     margin: 0 auto;

@@ -128,6 +128,7 @@
      „Weiter“ im Daumenbereich). Die Übung füllt den Bildschirm: ohne Grafik steht das Wort groß in der Mitte, mit
      Grafik rückt es nach oben und die Grafik füllt die Mitte. -->
 <div class="ex say" class:with-chart={showChart}>
+  <div class="ex-side">
   <p class="ex-label">Sprich nach</p>
   <div class="prompt">
     {#if own || check}
@@ -143,6 +144,8 @@
     {/if}
     <p class="muted meaning">{shortMeaning(w.m)}</p>
   </div>
+  </div>
+  <div class="ex-stage">
 
   <div class="result">
     {#if mic.phase === 'starting'}
@@ -189,6 +192,7 @@
     </button>
     <!-- Platzhalter in Breite der Anhören-Taste, damit das Mikrofon mittig steht -->
     <span class="balance" aria-hidden="true"></span>
+  </div>
   </div>
 </div>
 
@@ -373,6 +377,16 @@
   .mic:disabled {
     opacity: 0.35;
     cursor: default;
+  }
+  /* Lektion im Querformat: Wort links, Aufnahme und Ergebnis rechts als Bühne (app.css, „Lektion im Querformat“) */
+  @media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+    .say {
+      min-height: 0;
+      margin-bottom: 0;
+    }
+    .hz-word {
+      font-size: clamp(4.4rem, 15vh, 8rem);
+    }
   }
   /* Pegel als Ring um die Aufnahmetaste */
   .mic.recording {

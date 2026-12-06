@@ -1086,9 +1086,22 @@ kbd.key {
     flex: 0 1 calc(var(--sheet-room, 80px) + 98px);
   }
   .ex.thumb > .options,
-  .ex.thumb > .bank {
+  .ex.thumb > .bank,
+  .ex.thumb > .ex-stage > .options,
+  .ex.thumb > .ex-stage > .bank {
     margin-top: auto;
   }
+}
+/* Hüllen einer Übung: .ex-side (Aufgabe) und .ex-stage (Antworten, Bühne). Im Hochformat wirken sie nicht, als wären
+   sie nicht da; im Querformat stehen sie nebeneinander (unten, „Lektion im Querformat“) */
+.ex-side,
+.ex-stage {
+  display: contents;
+}
+/* Neues Wort: Bedeutung direkt unter den Tasten (gleicher Abstand wie vorher in einer Spalte) */
+.ex .prompt.intro-more {
+  padding-top: 0;
+  margin-top: -8px;
 }
 .ex-label {
   margin: 0;
@@ -1519,5 +1532,116 @@ kbd.key {
     box-shadow:
       0 0 0 12px color-mix(in srgb, var(--hint) 0%, transparent),
       0 0 24px 6px color-mix(in srgb, var(--hint) 0%, transparent);
+  }
+}
+
+/* ---------- Lektion im Querformat (views/Lesson.svelte, .ex-page) ----------
+   Wie „Zeichen üben“ (.practice oben): links die Aufgabe (.ex-side), rechts die Bühne mit den Antworten (.ex-stage).
+   Bedingung nach Ausrichtung und Höhe, nicht nur nach der Breite: quer ab 700 × 340 px (iPad quer, PC, auch Handy
+   quer). Knöpfe stehen unten in der linken Spalte, die Rückmeldung als Karte darüber (components/FeedbackSheet.svelte).
+   Lektionen sind Vollbild ohne Navigation, deshalb entspricht die Fläche dem Fenster (auch in iPad Split View). Die
+   Neues-Wort-Karte, Sätze, Paare und Sprechen nutzen dieselben Hüllen; „Zeichen tippen“ (.typing) und die
+   Grammatikkarte bleiben eine Spalte. Größen wachsen mit der Höhe (clamp mit vh). */
+@media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+  .ex-page {
+    --ex-wide: 1120px;
+    --ex-side: clamp(250px, 32vw, 380px);
+    --ex-pad: 32px;
+  }
+  .ex-page .ex:has(> .ex-side) {
+    flex: 1;
+    display: grid;
+    grid-template-columns: var(--ex-side) minmax(0, 1fr);
+    column-gap: clamp(28px, 5vw, 64px);
+    align-items: center;
+    min-height: 0;
+  }
+  .ex-page .ex > .ex-side,
+  .ex-page .ex > .ex-stage {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+  }
+  /* Aufgabe und Bühne senkrecht mittig */
+  .ex-page .ex > .ex-side {
+    align-self: center;
+  }
+  .ex-page .ex > .ex-side .prompt {
+    align-items: flex-start;
+    text-align: left;
+  }
+  .ex-page .ex > .ex-stage {
+    align-self: center;
+  }
+  .ex-page .ex .prompt.intro-more {
+    margin-top: 0;
+    align-items: flex-start;
+    text-align: left;
+  }
+  /* Hanzi, Pinyin und Antworten wachsen mit der Höhe */
+  .ex-page .hz-big {
+    font-size: clamp(3.2rem, 11vh, 7rem);
+  }
+  .ex-page .py-big {
+    font-size: clamp(1.25rem, 2.6vh, 1.8rem);
+  }
+  .ex-page .de-big {
+    font-size: clamp(1.3rem, 3vh, 1.9rem);
+  }
+  .ex-page .intro-more .de-big {
+    font-size: clamp(1.5rem, 4.4vh, 2.5rem);
+  }
+  /* Bedeutungen als 2 × 2 große Karten; Sätze bleiben untereinander, Zeichen wie bisher zweispaltig */
+  .ex-page .ex-stage .options:not(.one) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ex-page .ex-stage .option {
+    min-height: clamp(60px, 11vh, 108px);
+  }
+  .ex-page .ex-stage .options.zh .option .opt-hz {
+    font-size: min(clamp(1.8rem, 5vh, 3rem), 31cqi);
+  }
+  .ex-page .ex-stage .options.one .option {
+    min-height: clamp(56px, 8vh, 84px);
+  }
+  /* Paare (eine Spalte, mittig): feste Höhe, größeres Hanzi, höchstens 640 px breit statt flach über die ganze Breite */
+  .ex-page .pairs {
+    width: 100%;
+    max-width: 640px;
+    margin-inline: auto;
+  }
+  .ex-page .card-in > .ex:has(.pairs) {
+    justify-content: center;
+    flex: 1;
+  }
+  /* Satzbau: Antwortfeld und Bausteine füllen die Bühne */
+  .ex-page .ex-stage .answer-line {
+    min-height: clamp(84px, 16vh, 140px);
+  }
+  /* Grammatikkarte und Abschluss: mittig in Lesebreite */
+  .ex-page .card-in > .ex:not(:has(> .ex-side)) {
+    width: 100%;
+    max-width: 680px;
+    margin-inline: auto;
+  }
+}
+
+/* Querformat: Knöpfe unten in der linken Spalte statt über die ganze Breite (wie in „Zeichen üben“) */
+@media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+  .ex-page .ex > .ex-side {
+    /* Platz für die Knöpfe und die Karte der Rückmeldung unten in der Spalte */
+    padding-bottom: 96px;
+  }
+  .ex-page .card-in:has(.ex-side) .dock.bottom {
+    left: calc(max(0px, (100vw - var(--ex-wide)) / 2) + var(--ex-pad));
+    right: auto;
+    width: var(--ex-side);
+    bottom: calc(var(--safe-bottom) + 24px);
+    padding: 0;
+    background: none;
+  }
+  .ex-page .card-in:has(.ex-side) .dock.bottom .dock-inner {
+    max-width: none;
   }
 }
