@@ -4,6 +4,7 @@ import {
   answerRun,
   checkDictation,
   completesPath,
+  compareDictation,
   contrastSounds,
   dictationAnswer,
   dictationNote,
@@ -18,6 +19,7 @@ import {
   runFinished,
   runItem,
   runProgress,
+  splitTyped,
   stageAfter,
   sketchBigUrls,
   stageSketches,
@@ -292,5 +294,34 @@ describe('Stand auf der Kachel', () => {
     let all = emptyProgress()
     for (const s of allStages(file)) all = markStage(all, s.id, 1, 1)
     expect(pathLine(file, all)).toBe('Alle 4 Etappen geschafft')
+  })
+})
+
+describe('Diktat in zwei Feldern', () => {
+  it('teilt Getipptes in Anlaut und Auslaut', () => {
+    expect(splitTyped('zhang')).toEqual({ initial: 'zh', final: 'ang', open: false })
+    expect(splitTyped('z')).toEqual({ initial: 'z', final: '', open: true })
+    expect(splitTyped('yue')).toEqual({ initial: '', final: 'yue', open: false })
+    expect(splitTyped('lü')).toEqual({ initial: 'l', final: 'v', open: false })
+  })
+  it('vergleicht Buchstabe für Buchstabe', () => {
+    expect(compareDictation('bu', 'ben1')).toEqual({
+      initial: [{ text: 'b', kind: 'ok' }],
+      final: [
+        { text: 'en', kind: 'missing' },
+        { text: 'u', kind: 'extra' },
+      ],
+    })
+    expect(compareDictation('zan', 'zhan4')).toEqual({
+      initial: [
+        { text: 'z', kind: 'ok' },
+        { text: 'h', kind: 'missing' },
+      ],
+      final: [{ text: 'an', kind: 'ok' }],
+    })
+    expect(compareDictation('lu', 'lv4').final).toEqual([
+      { text: 'ü', kind: 'missing' },
+      { text: 'u', kind: 'extra' },
+    ])
   })
 })
