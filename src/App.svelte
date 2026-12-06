@@ -43,7 +43,7 @@
   const viewKey = $derived(route.path + '?' + route.query.toString())
   const narrow = $derived(['/einstellungen', '/speicher', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
   /**
-   * Lektion, Training, Wiederholung, Runde zu einer Grammatikregel, Einstufungstest, Abschlusstest, Geschichte,
+   * Lektion, Training, Wiederholung, Runde zu einer Grammatikregel, Einstufungstest, Meisterprüfung, Abschlusstest, Geschichte,
    * Gespräch, Hörübung Töne, eine Etappe unter „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines
    * Zeichen-Knotens im Pfad) und freies Zeichnen, ein Clip mit echten Sprechern, die Erklärkarte des Knotens
    * „Aussprache“: Vollbild ohne Tab-Leiste
@@ -54,6 +54,7 @@
       '/wiederholen',
       '/grammatik/ueben',
       '/einstufung',
+      '/meistern',
       '/pruefung',
       '/toene-ueben',
       '/pinyin/etappe',

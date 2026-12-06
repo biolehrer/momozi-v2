@@ -44,6 +44,15 @@ describe('pathChanges', () => {
     expect(pathChanges(snap([], ['t1'], []), after, 'l9').sealed.size).toBe(0)
   })
 
+  it('Rolle gemeistert: sie malt sich in Farbe, schon gemeisterte nicht noch einmal', () => {
+    const before = { ...snap([], ['t1'], []), mastered: new Set(['u1']) }
+    const after = { ...snap([], ['t1'], []), mastered: new Set(['u1', 'u3']) }
+    expect([...pathChanges(before, after, 't1').mastered]).toEqual(['u3'])
+    expect(pathChanges(after, after, 't1').mastered.size).toBe(0)
+    // ältere Merkstelle ohne gemeisterte Rollen: nichts zu vergleichen
+    expect(pathChanges(snap([], ['t1'], []), after, 't1').mastered.size).toBe(0)
+  })
+
   it('weniger als vorher (zurückgesetzt) bewegt nichts', () => {
     const c = pathChanges(snap([['l1', 3]], ['l1', 't1'], ['l1']), snap([['l1', 0]], ['l1'], []), 'l1')
     expect(c.ringFrom.size).toBe(0)

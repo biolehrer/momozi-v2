@@ -5,7 +5,10 @@
   // Grammatikregel (#/grammatik/ueben?id=…, unter „Üben“ → Grammatik: ihre Sätze aus Bausteinen bauen, lib/grammar.ts;
   // zählt wie eine Wiederholung, ohne Sprechübungen) oder der Einstufungstest vor einem Sprung im Pfad
   // (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine Sprechübungen, am Ende die
-  // Wahl, wohin es geht) als Vollbild ohne Tab-Leiste.
+  // Wahl, wohin es geht) oder die Meisterprüfung einer Rolle (#/meistern?einheit=…, lib/mastery.ts: freiwillig nach dem
+  // Test der Einheit, ohne Pinyin, Momo und Sprechübungen, jede Aufnahme höchstens zweimal, Fehler kommen nicht noch
+  // einmal, mit dem vierten ist sie vorbei; vorher und nachher components/lesson/MasteryScreen.svelte) als Vollbild ohne
+  // Tab-Leiste.
   // Dran ist der nächste offene Teil der Lektion (oder der aus teil=…, ab 1, wenn er schon offen ist); ist die Lektion
   // mit allen Teilen geschafft, eine gemischte Runde aus der ganzen Lektion.
   // Ablauf: lib/lesson/setup.ts stellt die Übungen zusammen, lib/lesson/session.ts führt durch die Runde
@@ -32,6 +35,7 @@
   import Gap from '../components/lesson/Gap.svelte'
   import GrammarCard from '../components/lesson/GrammarCard.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
+  import MasteryScreen from '../components/lesson/MasteryScreen.svelte'
   import PlacementDone from '../components/lesson/PlacementDone.svelte'
   import SpeakWord from '../components/lesson/SpeakWord.svelte'
   import SpeakButton from '../components/SpeakButton.svelte'
@@ -48,7 +52,9 @@
   import { answer, currentEntry, dropPending, isFinished, noteSpoken, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { sentenceItem, SPEAK_FORM, wordItem } from '../lib/memory'
   import { learnedContent, learnedUpTo, ruleSources } from '../lib/grammar'
-  import { planForGrammar, planForLesson, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
+  import { planForGrammar, planForLesson, planForMastery, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
+  import { setListenLimit } from '../lib/listen-limit.svelte'
+  import { MASTERY_LISTENS, MASTERY_MAX_ERRORS, MASTERY_TYPING, masteryErrors, masteryFailed } from '../lib/mastery'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
   import { typedPinyin } from '../lib/lesson/ime'
   import { addTyping, sentenceTypeable, TYPE_FORMS, typeable, typingStage } from '../lib/lesson/typing'
@@ -59,7 +65,7 @@
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
   import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
-  import { doneLessons, finishLesson, finishNode, finishPlacement, finishReview, jumpTo, partsDoneOf, progress } from '../lib/progress.svelte'
+  import { doneLessons, finishLesson, finishMastery, finishNode, finishPlacement, finishReview, jumpTo, partsDoneOf, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom } from '../lib/rng'
   import { pauseSpeaking, speakingNow } from '../lib/speak.svelte'
   import { back, go, route } from '../lib/router.svelte'
@@ -74,12 +80,13 @@
   const isReview = route.path === '/wiederholen'
   const isPlacement = route.path === '/einstufung'
   const isGrammar = route.path === '/grammatik/ueben'
-  const lessonId = isPlacement || isGrammar ? '' : (route.query.get('id') ?? '')
-  const index = isReview || isPlacement || isGrammar ? -1 : data.path.findIndex((l) => l.id === lessonId)
+  const isMastery = route.path === '/meistern'
+  const lessonId = isPlacement || isGrammar || isMastery ? '' : (route.query.get('id') ?? '')
+  const index = isReview || isPlacement || isGrammar || isMastery ? -1 : data.path.findIndex((l) => l.id === lessonId)
   const lesson = index >= 0 ? data.path[index] : undefined
   const training = isReview || lesson ? undefined : data.nodes.find((n) => n.id === lessonId && n.kind === 'training')
   /** Training einer ganzen Einheit: ihre neuen Lektionen */
-  const unitLessons = isReview || isPlacement || isGrammar || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
+  const unitLessons = isReview || isPlacement || isGrammar || isMastery || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
   const unitTraining = unitLessons.length ? { number: unitLessons[0].unitNumber, title: unitLessons[0].unitTitle } : undefined
   /** Lektionen, die das Training übt */
   const trained = training ? trainingLessons(data.steps, training) : unitLessons
@@ -87,6 +94,13 @@
   const goalStep = isPlacement ? data.steps.find((s) => s.unitId === route.query.get('ziel')) : undefined
   const goal = goalStep ? { id: goalStep.unitId, number: goalStep.unitNumber, title: goalStep.unitTitle } : undefined
   const skipped = goal ? placementUnits(goal.id) : []
+  /** Meisterprüfung: die Einheit, deren Rolle gemeistert werden soll, und ihre Lektionen */
+  const masteryStep = isMastery ? data.steps.find((s) => s.unitId === route.query.get('einheit')) : undefined
+  const masteryUnit = masteryStep ? { id: masteryStep.unitId, number: masteryStep.unitNumber, title: masteryStep.unitTitle } : undefined
+  /** Meisterprüfung: Regeln gelesen, es geht los */
+  let masteryStarted = $state(false)
+  /** Meisterprüfung zu Ende: bestanden oder nicht, Fehler, beantwortete Aufgaben, XP */
+  let masteryEnd = $state.raw<{ passed: boolean; errors: number; answered: number; xp: number } | null>(null)
   /** Einstufungstest: aus welcher Einheit jedes abgefragte Wort und jeder Satz stammt */
   let unitOf = new Map<string, string>()
   /** Runde zu einer Grammatikregel: die Regel, wo sie im Pfad erklärt wird, die wievielte Runde in Folge */
@@ -95,7 +109,7 @@
   const ruleSrc = rule ? ruleSources(data.path).get(ruleId) : undefined
   const ruleRound = Math.max(1, Number(route.query.get('runde')) || 1)
   /** in der Farbe ihrer Einheit (freie Wiederholung: Grundfarbe) */
-  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number ?? unitTraining?.number ?? ruleSrc?.lesson.unitNumber
+  const unit = lesson?.unitNumber ?? training?.unitNumber ?? goal?.number ?? unitTraining?.number ?? ruleSrc?.lesson.unitNumber ?? masteryUnit?.number
   const tint = unit ? `tint ${unitHue(unit)}` : undefined
   const totalParts = lesson ? partCount(lesson) : 1
   const doneBefore = lesson ? partsDone(progress.lessons.get(lesson.id), totalParts) : 0
@@ -192,11 +206,22 @@
           ? planForReview(data, reached(), items, Date.now(), check, seed)
           : isGrammar
             ? planForGrammar(data, ruleId, ruleLearned(), check, seed)
-            : (placement?.plan ?? [])
+            : masteryUnit
+              ? planForMastery(data, masteryUnit.id, items, check, seed)
+              : (placement?.plan ?? [])
     // Zeichen tippen je nach Stelle im Pfad (typingStage): in HSK 1 erst gegen Ende von Einheit 1, ab Einheit 3 auch ein
     // Satz; maßgeblich ist die Lektion, bei Trainings die letzte geübte, in der freien Wiederholung die nächste offene.
     // Nicht im Einstufungstest und nicht beim Üben einer Grammatikregel. Was zuletzt beim Tippen schwerfiel, zuerst
-    const at = lesson ? index : trained.length ? Math.max(...trained.map((l) => l.index)) : isReview ? reached() : -1
+    const masteryAt = masteryUnit ? data.path.filter((l) => l.unitId === masteryUnit.id).map((l) => l.index) : []
+    const at = lesson
+      ? index
+      : trained.length
+        ? Math.max(...trained.map((l) => l.index))
+        : isReview
+          ? reached()
+          : masteryAt.length
+            ? Math.max(...masteryAt)
+            : -1
     const stage = at >= 0 ? typingStage(data.path, at) : 'none'
     const typeNeed = (k: string) => {
       const weak = progress.items.get(wordItem(k))?.weak
@@ -211,7 +236,7 @@
     const withTyping =
       stage === 'none'
         ? planned
-        : addTyping(planned, canTypeWord, makeRng(seed + 2), undefined, typeNeed, stage === 'sentences' ? canTypeSentence : undefined)
+        : addTyping(planned, canTypeWord, makeRng(seed + 2), isMastery ? MASTERY_TYPING : undefined, typeNeed, stage === 'sentences' ? canTypeSentence : undefined)
     // Zeichen schreiben: Wörter der Runde, die man schon einmal geschrieben hat; nicht im Einstufungstest, nicht beim
     // Üben einer Grammatikregel und nicht, wenn „Zeichen schreiben im Lernpfad“ aus ist. Fälliges zuerst
     if (app.settings.zeichenInPath && !isPlacement && !isGrammar) {
@@ -238,11 +263,11 @@
     // beim gezielten Üben einer Grammatikregel; Wörter, die zuletzt beim Nachsprechen schwerfielen, zuerst
     const speakNeed = (k: string) => progress.items.get(wordItem(k))?.weak?.[SPEAK_FORM] ?? 0
     const plan =
-      speakingNow() && !isPlacement && !isGrammar
+      speakingNow() && !isPlacement && !isGrammar && !isMastery
         ? addSpeaking(withWriting, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1), undefined, speakNeed)
         : withWriting
-    // Einstufungstest: Fehler kommen nicht noch einmal, gewertet wird ohnehin nur der erste Versuch
-    session = isPlacement ? startSession(plan, 0) : startSession(plan)
+    // Einstufungstest und Meisterprüfung: Fehler kommen nicht noch einmal, gewertet wird nur der erste Versuch
+    session = isPlacement || isMastery ? startSession(plan, 0) : startSession(plan)
     show(currentEntry(session))
     preloadAhead()
   })
@@ -250,12 +275,22 @@
   onDestroy(() => {
     stopAudio()
     hearing.paused = false
+    setListenLimit(null)
   })
 
-  /** die nächste Übung zeigen */
+  /** Aufnahme, die eine Hörübung abspielt (wie audio.playing), sonst null */
+  function listenTarget(ex: Exercise | null): string | null {
+    if (!ex) return null
+    if ((ex.kind === 'word-choice' && ex.mode === 'audio-zh') || (ex.kind === 'type' && ex.prompt === 'audio')) return ex.key
+    if ((ex.kind === 'translate' || ex.kind === 'build') && ex.prompt === 'audio') return `s:${ex.id}`
+    return null
+  }
+
+  /** die nächste Übung zeigen; in der Meisterprüfung lässt sich ihre Aufnahme nur MASTERY_LISTENS-mal hören */
   function show(entry: SessionEntry | undefined) {
     shown = entry ?? null
     current = entry ? shownExercise(entry.ex, hearing.paused) : null
+    setListenLimit(isMastery ? listenTarget(current) : null, MASTERY_LISTENS)
   }
 
   /** „Gerade nicht hören“ an oder aus; die Übung, die gerade dasteht, wechselt mit, solange sie unbeantwortet ist */
@@ -293,7 +328,7 @@
   function next() {
     feedback = null
     if (!session) return
-    if (isFinished(session)) {
+    if (isFinished(session) || (isMastery && masteryFailed(session))) {
       void finish()
       return
     }
@@ -348,6 +383,8 @@
   function result(correct: boolean, detail: { wrongItems?: string[]; note?: string; marks?: number[]; typed?: string } = {}) {
     if (!session || !shown || !current) return
     const ex = current
+    // zur Rückmeldung darf die Lösung wieder klingen
+    setListenLimit(null)
     session = answer(session, correct, detail.wrongItems ?? [], undefined, ex)
     // Lernsätze werden nicht vorgestellt: wörtliche Übersetzung und Hinweis stehen beim ersten Mal in der Rückmeldung
     const s = 'id' in ex && ex.kind !== 'grammar' ? data.sentences.get(ex.id) : undefined
@@ -412,6 +449,10 @@
           unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), training.id) ?? undefined) : undefined,
           next: nextStep(training.id),
         }
+      } else if (masteryUnit) {
+        const passed = isFinished(session) && !masteryFailed(session)
+        const res = await finishMastery(masteryUnit.id, r, passed)
+        masteryEnd = { passed, errors: masteryErrors(session), answered: session.answered, xp: res.xp }
       } else if (isPlacement) {
         const res = await finishPlacement(r)
         placed = { result: placementResult(r.first, unitOf, skipped), xp: res.xp }
@@ -444,7 +485,7 @@
   }
 
   function close() {
-    if (finished || placed || !session || session.done === 0) leave()
+    if (finished || placed || masteryEnd || !session || session.done === 0) leave()
     else confirmExit = true
   }
 
@@ -474,7 +515,7 @@
   }
 
   function onkeydown(e: KeyboardEvent) {
-    if (confirmExit || menuOpen) return
+    if (confirmExit || menuOpen || (isMastery && (!masteryStarted || masteryEnd))) return
     if (e.key === 'Escape') close()
     // kurz warten, damit dieselbe Enter-Taste nicht gleich die Rückmeldung überspringt
     // bei „Auch richtig“ etwas länger, damit ein schnelles zweites Enter den Hinweis nicht überspringt
@@ -488,7 +529,7 @@
    * Pinyin in den Übungen nach der Pinyin-Stufe (lib/pinyin-mode.ts); ein Wort, das in dieser Runde falsch war, zeigt es
    * gleich wieder. Grammatikkarten erklären Neues und zeigen es außer bei „Aus“ überall.
    */
-  const pinyin = $derived(currentPinyin(missedWords(session?.first ?? {})))
+  const pinyin = $derived(isMastery ? false : currentPinyin(missedWords(session?.first ?? {})))
   const explainPinyin = $derived(app.settings.pinyin !== 'aus')
   const title = lesson
     ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 ? (round === 'mix' ? ' · Wiederholung' : ` · Teil ${round + 1} von ${totalParts}`) : ''}`
@@ -498,7 +539,9 @@
         ? `Training: Einheit ${unitTraining.number} · ${unitTraining.title}`
         : isPlacement
           ? 'Einstufungstest'
-          : isGrammar
+          : masteryUnit
+            ? `Meisterprüfung: Einheit ${masteryUnit.number} · ${masteryUnit.title}`
+            : isGrammar
             ? `${rule ? insertKind(rule.title).label : 'Grammatik'} üben${rule ? `: ${insertKind(rule.title).title}` : ''}`
             : 'Wiederholen'
 
@@ -511,7 +554,7 @@
   const momoInRound = new Set<MomoHintId>()
   $effect(() => {
     const ex = current
-    if (!ex || feedback || finished || placed || isPlacement) return
+    if (!ex || feedback || finished || placed || isPlacement || isMastery) return
     const ids = lessonHints(
       ex,
       {
@@ -556,12 +599,14 @@
           ? 'Wiederholung schließen'
           : isPlacement
             ? 'Einstufungstest schließen'
+            : isMastery
+              ? 'Meisterprüfung schließen'
             : isGrammar
               ? 'Übung schließen'
               : 'Lektion schließen'}
       onclick={close}><Icon name="close" /></button
     >
-    {#if finished || placed}
+    {#if finished || placed || masteryEnd || (isMastery && !masteryStarted)}
       <div class="grow"></div>
     {:else}
       <div
@@ -574,7 +619,19 @@
       >
         <span style="width: {100 * (session ? progressOf(session) : 0)}%"></span>
       </div>
-      <QuickMenu bind:open={menuOpen} hearingPaused={hearing.paused} onhearing={setHearingPaused} />
+      {#if isMastery && session}
+        <!-- erlaubte Fehler: ein Punkt je Fehler, der vierte beendet die Prüfung -->
+        {@const errs = masteryErrors(session)}
+        <span class="errors" role="img" aria-label="{errs} von {MASTERY_MAX_ERRORS} erlaubten Fehlern">
+          {#each { length: MASTERY_MAX_ERRORS } as _, i (i)}<i class:on={i < errs}></i>{/each}
+        </span>
+      {/if}
+      <QuickMenu
+        bind:open={menuOpen}
+        hearingPaused={hearing.paused}
+        onhearing={isMastery ? undefined : setHearingPaused}
+        fixedPinyin={isMastery ? false : undefined}
+      />
     {/if}
   </div>
 
@@ -583,6 +640,24 @@
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
     {:else if finished}
       <Done {...finished} onclose={leave} />
+    {:else if isMastery && !masteryUnit}
+      <div class="empty">
+        <p>Diese Rolle gibt es nicht (mehr).</p>
+        <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
+      </div>
+    {:else if masteryUnit && (masteryEnd || !masteryStarted)}
+      <MasteryScreen
+        phase={masteryEnd ? (masteryEnd.passed ? 'passed' : 'failed') : 'start'}
+        unit={masteryUnit}
+        tasks={session?.total ?? 0}
+        answered={masteryEnd?.answered}
+        errors={masteryEnd?.errors}
+        xp={masteryEnd?.xp}
+        busy={saving || !session}
+        onstart={() => (masteryStarted = true)}
+        onagain={() => go(`/meistern?einheit=${encodeURIComponent(masteryUnit.id)}&runde=${Date.now()}`, { replace: true })}
+        onclose={leave}
+      />
     {:else if placed && goal}
       <PlacementDone
         result={placed.result}
@@ -603,13 +678,15 @@
         <p>Diese Regel gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zurück</button>
       </div>
-    {:else if !lesson && !training && !unitTraining && !isReview && !isPlacement && !isGrammar}
+    {:else if !lesson && !training && !unitTraining && !isReview && !isPlacement && !isGrammar && !isMastery}
       <div class="empty">
         <p>Diese Lektion gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if !session}
-      <p class="muted center loading">{training || unitTraining ? 'Training' : isPlacement ? 'Einstufungstest' : isGrammar ? 'Übung' : 'Lektion'} wird vorbereitet …</p>
+      <p class="muted center loading">
+        {training || unitTraining ? 'Training' : isPlacement ? 'Einstufungstest' : isGrammar ? 'Übung' : isMastery ? 'Meisterprüfung' : 'Lektion'} wird vorbereitet …
+      </p>
     {:else if !shown || !current}
       <div class="empty">
         <p>
@@ -617,6 +694,8 @@
             ? 'Gerade gibt es nichts zu wiederholen. Mach zuerst eine Lektion.'
             : isPlacement
               ? 'Hier gibt es nichts abzufragen: Bis dahin ist keine Lektion mehr offen.'
+              : isMastery
+                ? 'Für diese Rolle gibt es noch keine Aufgaben.'
               : training || unitTraining
               ? 'Für dieses Training gibt es noch keine Übungen.'
               : isGrammar
@@ -831,6 +910,22 @@
   }
   .grow {
     flex: 1;
+  }
+  /* Meisterprüfung: erlaubte Fehler als drei kleine Punkte, ein Fehler färbt einen */
+  .errors {
+    display: inline-flex;
+    gap: 5px;
+    flex: none;
+  }
+  .errors i {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid var(--line);
+  }
+  .errors i.on {
+    border-color: var(--bad);
+    background: var(--bad);
   }
   .progress {
     flex: 1;

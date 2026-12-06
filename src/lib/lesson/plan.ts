@@ -1052,6 +1052,30 @@ export function planPlacement(groups: readonly ReviewSet[], ctx: PlanContext): E
   })
 }
 
+/** Meisterprüfung (lib/mastery.ts): Wörter zum Gehörten und zur Bedeutung wählen, nie nur das Zeichen lesen */
+const MASTERY_WORD_MODES = ['audio-zh', 'de-zh'] as const
+/** Sätze: vor allem selbst bauen (nach der Übersetzung, nach dem Gehörten), dazu Gehörtes verstehen; nie nur lesen */
+const MASTERY_FORMS: readonly Form[] = ['B', 'D', 'B', 'H']
+
+/**
+ * Meisterprüfung einer Einheit (lib/mastery.ts): bis zu `size` Aufgaben, davon bis zu `nWords` zu Wörtern, der Rest zu
+ * Sätzen, jedes Wort und jeder Satz höchstens einmal (Sätze im Wechsel mit ihren Abwandlungen, ctx.rotate). Nur
+ * schwere Formen: Wörter zum Gehörten oder zur Bedeutung wählen, Sätze nach der Übersetzung oder dem Gehörten bauen
+ * und Gehörtes übersetzen; Sätze, die sich bauen lassen, kommen zuerst dran. Keine Vorstellungen, keine Paare. Fehlt
+ * eins, füllt das andere auf. Gemischt wie eine Wiederholung (mixBlock).
+ */
+export function planMastery(set: ReviewSet, ctx: PlanContext, size: number, nWords: number): Exercise[] {
+  const words = set.words.filter((k) => ctx.word(k) && !ctx.isName(k))
+  const all = set.sentences.filter((id) => ctx.sentence(id))
+  const sentences = [...all.filter((id) => canBuild(ctx.sentence(id)!)), ...all.filter((id) => !canBuild(ctx.sentence(id)!))]
+  const takeWords = Math.min(words.length, Math.max(nWords, size - sentences.length))
+  const block: Exercise[] = words.slice(0, takeWords).map((k, i) => wordChoice(k, MASTERY_WORD_MODES[i % MASTERY_WORD_MODES.length], ctx))
+  rotated(sentences.slice(0, Math.max(0, size - block.length)), ctx).forEach((s, i) =>
+    block.push(sentenceForm(s, formFor(s, MASTERY_FORMS[i % MASTERY_FORMS.length], ctx), ctx)),
+  )
+  return mixBlock(block, ctx.rng).slice(0, size)
+}
+
 /**
  * Übungen ohne neue Inhalte: Wiederholungs- und Testlektionen ohne Teile, freie Wiederholung im Pfad. `extra` sind
  * zusätzlich ausgewählte Elemente (Lernkartei); `size` begrenzt die Zahl der Übungen.

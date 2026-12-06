@@ -6,6 +6,7 @@
   import SpeakButton from '../SpeakButton.svelte'
   import OptionMark from './OptionMark.svelte'
   import { audio, canPlaySentence, playSentence } from '../../lib/audio.svelte'
+  import { mayListen } from '../../lib/listen-limit.svelte'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
@@ -56,7 +57,7 @@
       <SentenceText {s} size="lg" {pinyin} />
       <SpeakButton size="sm" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} disabled={!audio.ready || !canPlaySentence(s)} />
     {:else}
-      <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} />
+      <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} disabled={!mayListen(`s:${s.id}`)} />
     {/if}
   </div>
   <div class="options one">

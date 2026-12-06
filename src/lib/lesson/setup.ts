@@ -22,6 +22,7 @@ import {
 } from '../content.ts'
 import { ruleSentences, ruleSources, type Learned } from '../grammar.ts'
 import { pickForReview, sentenceItem, SPEAK_FORM, wasShaky, weakestForm, type ItemId, type MemoryItem } from '../memory.ts'
+import { MASTERY_SIZE, MASTERY_WORDS } from '../mastery.ts'
 import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
@@ -33,6 +34,7 @@ import {
   PART_SECONDS,
   planGrammar,
   planLesson,
+  planMastery,
   planPlacement,
   planPractice,
   planReview,
@@ -417,6 +419,24 @@ export function planForGrammar(c: CourseIndex, id: string, learned: Learned, aud
   const ctx = context(c, known, newWordsOf(src.lesson), pool, src.lesson.level, audio, rng)
   const drills = c.path.flatMap((l) => l.drills ?? [])
   return withSilent(planGrammar({ sentences: own, drills }, ctx), ctx)
+}
+
+/**
+ * Meisterprüfung der Einheit `unitId` (lib/mastery.ts): Wörter und Sätze ihrer neuen Lektionen, jedes Mal eine andere
+ * Auswahl in anderer Reihenfolge (planMastery). Bekannt (Ablenker, Bausteine) ist alles bis zum Ende der Einheit,
+ * Ablenker zuerst aus ihren Wörtern; Namen werden nie als Wort abgefragt. Gibt es die Einheit nicht: keine Übungen.
+ */
+export function planForMastery(c: CourseIndex, unitId: string, items: readonly MemoryItem[], audio: AudioCheck, seed: number): Exercise[] {
+  const lessons = c.path.filter((l) => l.unitId === unitId && l.kind === 'neu')
+  if (!lessons.length) return []
+  const rng = makeRng(seed)
+  const end = Math.max(...c.path.filter((l) => l.unitId === unitId).map((l) => l.index)) + 1
+  const words = shuffle([...new Set(lessons.flatMap(newWordsOf))], rng)
+  const sentences = shuffle([...new Set(lessons.flatMap(introducedSentencesOf))], rng)
+  const pool = [...new Set([...sentences, ...[...sentencesBefore(c.path, end)].reverse()])]
+  const ctx = context(c, knownBefore(c.path, end), words, pool, lessons[0].level, audio, rng)
+  ctx.rotate = variantRotation(c, items, end)
+  return planMastery({ words, sentences }, ctx, MASTERY_SIZE, MASTERY_WORDS)
 }
 
 /** Einstufungstest: die Übungen und aus welcher übersprungenen Einheit jedes abgefragte Wort und jeder Satz stammt */

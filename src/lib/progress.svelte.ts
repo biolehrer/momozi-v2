@@ -6,6 +6,7 @@
 import { partCount, type PathLesson, type PathNodeEntry } from './content'
 import { db, getMeta, plain } from './db'
 import type { ExamSets, ExamState } from './exam'
+import { MASTERY_XP, readMastered } from './mastery'
 import { isDue, rememberRound, type ItemId, type MemoryItem } from './memory'
 import { finishPart, partsDone, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
@@ -16,6 +17,9 @@ let lessons = $state.raw(new Map<string, LessonProgress>())
 let items = $state.raw(new Map<string, MemoryItem>())
 let totalXp = $state(0)
 let jump = $state<string | undefined>()
+/** gemeisterte Rollen (lib/mastery.ts): Einheit → Zeitpunkt, im Speicher „meta“ unter MASTERED_META */
+let mastered = $state.raw(new Map<string, number>())
+const MASTERED_META = 'mastered'
 
 /** Sprung im Pfad, wie er gespeichert wird */
 interface Jump {
@@ -37,6 +41,10 @@ export const progress = {
   /** Einheit, zu der man zuletzt vorgesprungen ist (fehlt: nie gesprungen); davor Übersprungenes bleibt offen */
   get jump(): string | undefined {
     return jump
+  },
+  /** gemeisterte Rollen (Meisterprüfung bestanden): Einheit → Zeitpunkt */
+  get mastered(): ReadonlyMap<string, number> {
+    return mastered
   },
 }
 
@@ -60,11 +68,18 @@ export function dueCount(now = Date.now()): number {
 
 export async function loadProgress() {
   const d = await db()
-  const [ls, its, acts, j] = await Promise.all([d.getAll('lessons'), d.getAll('items'), d.getAll('activity'), getMeta<Jump>('jump')])
+  const [ls, its, acts, j, m] = await Promise.all([
+    d.getAll('lessons'),
+    d.getAll('items'),
+    d.getAll('activity'),
+    getMeta<Jump>('jump'),
+    getMeta<unknown>(MASTERED_META),
+  ])
   lessons = new Map(ls.map((l) => [l.lessonId, l]))
   items = new Map(its.map((i) => [i.id, i]))
   totalXp = acts.reduce((n, a) => n + a.xp, 0)
   jump = typeof j?.unit === 'string' ? j.unit : undefined
+  mastered = readMastered(m)
 }
 
 /** Ergebnis einer Übungsrunde (lib/lesson/session.ts) */
@@ -182,6 +197,23 @@ export async function finishPlacement(r: RoundResult): Promise<{ xp: number }> {
   return { xp: REVIEW_XP }
 }
 
+/**
+ * Meisterprüfung der Einheit `unitId` beendet (lib/mastery.ts): Antworten in die Lernkartei wie bei jeder Runde, was
+ * danebenging, kommt also bald wieder. Bestanden ist die Rolle gemeistert (beim ersten Mal MASTERY_XP), sonst XP wie
+ * für eine Wiederholung.
+ */
+export async function finishMastery(unitId: string, r: RoundResult, passed: boolean): Promise<{ xp: number; fresh: boolean }> {
+  const fresh = passed && !mastered.has(unitId)
+  const xp = fresh ? MASTERY_XP : REVIEW_XP
+  await save(r, { kind: 'meisterung', xp })
+  if (fresh) {
+    const next = new Map(mastered).set(unitId, Date.now())
+    await (await db()).put('meta', Object.fromEntries(next), MASTERED_META)
+    mastered = next
+  }
+  return { xp, fresh }
+}
+
 /** Schlüssel im Speicher „meta“: angefangener Versuch eines Abschlusstests und die Aufgabensätze seines letzten Versuchs */
 const EXAM_KEY = 'exam:'
 const EXAM_LAST_KEY = 'exam-last:'
@@ -227,7 +259,7 @@ export async function finishExam(
 }
 
 /**
- * Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie, Sprung, Abschlusstests, unter „Zeichen üben“ die
+ * Lernstand löschen (Lektionen, Lernkartei, Protokoll, Tagesserie, Sprung, gemeisterte Rollen, Abschlusstests, unter „Zeichen üben“ die
  * Karten und die offene Runde); Einstellungen, eigene Decks und Markierungen bleiben
  */
 export async function resetProgress() {
@@ -241,6 +273,7 @@ export async function resetProgress() {
     tx.objectStore('cards').clear(),
     tx.objectStore('cardLog').clear(),
     tx.objectStore('meta').delete('jump'),
+    tx.objectStore('meta').delete(MASTERED_META),
     tx.objectStore('meta').delete(SESSION_META),
     tx.objectStore('meta').delete(INTRO_META),
     tx.objectStore('meta').delete(startingWith(EXAM_KEY)),
@@ -251,5 +284,6 @@ export async function resetProgress() {
   items = new Map()
   totalXp = 0
   jump = undefined
+  mastered = new Map()
   await refreshStreak()
 }
