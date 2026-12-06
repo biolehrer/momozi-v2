@@ -1062,6 +1062,1185 @@
         "by": "Claude",
         "date": "2026-11-29"
       }
+    },
+    {
+      "id": "h1-cv05",
+      "title": "Der Sitznachbar",
+      "scene": "Ein neuer Kurs beginnt. Lena setzt sich neben einen jungen Mann und spricht ihn an.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiansheng": {
+          "name": "先生",
+          "de": "Sitznachbar",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-cv05-01",
+          "who": "lena",
+          "zh": "你好！你也是学生吗？",
+          "words": [
+            "你好|ni3 hao3",
+            "你|ni3",
+            "也|ye3",
+            "是|shi4",
+            "学生|xue2 sheng1",
+            "吗|ma5"
+          ],
+          "spoken": "ni2 hao3 ! ni2/ye3/shi4/xue2 sheng1/ma5 ?",
+          "de": "Hallo! Bist du auch Student?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "你好！你也是老师吗？",
+                "words": [
+                  "你好|ni3 hao3",
+                  "你|ni3",
+                  "也|ye3",
+                  "是|shi4",
+                  "老师|lao3 shi1",
+                  "吗|ma5"
+                ],
+                "spoken": "ni2 hao3 ! ni2/ye3/shi4/lao3 shi1/ma5 ?",
+                "de": "Hallo! Bist du auch Lehrer?",
+                "why": "Mit 也 („auch“) sagst du, dass du selbst Lehrerin bist. Du bist aber Studentin und hältst ihn für einen Mitstudenten."
+              },
+              {
+                "zh": "再见！你也是学生吗？",
+                "words": [
+                  "再见|zai4 jian4",
+                  "你|ni3",
+                  "也|ye3",
+                  "是|shi4",
+                  "学生|xue2 sheng1",
+                  "吗|ma5"
+                ],
+                "spoken": "zai4 jian4 ! ni2/ye3/shi4/xue2 sheng1/ma5 ?",
+                "de": "Tschüss! Bist du auch Student?",
+                "why": "再见 sagt man zum Abschied. Du setzt dich gerade erst hin und begrüßt ihn."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv05-02",
+          "who": "xiansheng",
+          "zh": "不是，我是你们的老师。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "是|shi4",
+            "你们|ni3 men5",
+            "的|de5",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "bu2/shi4 , wo3/shi4/ni3 men5/de5/lao3 shi1 .",
+          "de": "Nein, ich bin euer Lehrer."
+        },
+        {
+          "id": "h1-cv05-03",
+          "who": "lena",
+          "zh": "对不起，老师！您贵姓？",
+          "words": [
+            "对不起|dui4 bu5 qi3",
+            "老师|lao3 shi1",
+            "您|nin2",
+            "贵|gui4",
+            "姓|xing4"
+          ],
+          "spoken": "dui4 bu5 qi3 , lao3 shi1 ! nin2/gui4/xing4 ?",
+          "de": "Oh, Entschuldigung! Wie heißen Sie?",
+          "lit": "Entschuldigung, Lehrer! Ihr werter Familienname?",
+          "note": "Lehrer redet man höflich mit 您 an und nennt sie einfach 老师 („Lehrer“). Mit 您贵姓 fragt man höflich nach dem Familiennamen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没关系，老师！您贵姓？",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "老师|lao3 shi1",
+                  "您|nin2",
+                  "贵|gui4",
+                  "姓|xing4"
+                ],
+                "spoken": "mei2 guan1 xi5 , lao3 shi1 ! nin2/gui4/xing4 ?",
+                "de": "Macht nichts! Wie heißen Sie?",
+                "why": "没关系 („macht nichts“) antwortet auf eine Entschuldigung. Hier entschuldigst du dich selbst, mit 对不起."
+              },
+              {
+                "zh": "对不起，老师！你是学生吗？",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "老师|lao3 shi1",
+                  "你|ni3",
+                  "是|shi4",
+                  "学生|xue2 sheng1",
+                  "吗|ma5"
+                ],
+                "spoken": "dui4 bu5 qi3 , lao3 shi1 ! ni3/shi4/xue2 sheng1/ma5 ?",
+                "de": "Entschuldigung! Bist du Student?",
+                "why": "Er hat gerade gesagt, dass er euer Lehrer ist. Und den Lehrer redest du mit 您 an, nicht mit 你."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv05-04",
+          "who": "xiansheng",
+          "zh": "没关系。我姓李。你叫什么名字？",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "我|wo3",
+            "姓|xing4",
+            "李|li3",
+            "你|ni3",
+            "叫|jiao4",
+            "什么|shen2 me5",
+            "名字|ming2 zi5"
+          ],
+          "spoken": "mei2 guan1 xi5 . wo3/xing4/li3 . ni3/jiao4/shen2 me5/ming2 zi5 ?",
+          "de": "Macht nichts. Ich heiße Li. Und wie heißt du?",
+          "lit": "Macht nichts. Mein Familienname ist Li. Wie heißt du?"
+        },
+        {
+          "id": "h1-cv05-05",
+          "who": "lena",
+          "zh": "我叫舒丽娜。认识您很高兴！",
+          "words": [
+            "我|wo3",
+            "叫|jiao4",
+            "舒|shu1",
+            "丽娜|li4 na4",
+            "认识|ren4 shi5",
+            "您|nin2",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "wo3/jiao4/shu1/li4 na4 . ren4 shi5/nin2/hen3/gao1 xing4 !",
+          "de": "Ich heiße Lena Schulz. Freut mich, Sie kennenzulernen!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我姓李。认识您很高兴！",
+                "words": [
+                  "我|wo3",
+                  "姓|xing4",
+                  "李|li3",
+                  "认识|ren4 shi5",
+                  "您|nin2",
+                  "很|hen3",
+                  "高兴|gao1 xing4"
+                ],
+                "spoken": "wo3/xing4/li3 . ren4 shi5/nin2/hen3/gao1 xing4 !",
+                "de": "Ich heiße Li. Freut mich, Sie kennenzulernen!",
+                "why": "Li ist der Familienname des Lehrers. Lenas chinesischer Familienname ist 舒."
+              },
+              {
+                "zh": "我叫舒丽娜。我也很高兴！",
+                "words": [
+                  "我|wo3",
+                  "叫|jiao4",
+                  "舒|shu1",
+                  "丽娜|li4 na4",
+                  "我|wo3",
+                  "也|ye3",
+                  "很|hen3",
+                  "高兴|gao1 xing4"
+                ],
+                "spoken": "wo3/jiao4/shu1/li4 na4 . wo2/ye2/hen3/gao1 xing4 !",
+                "de": "Ich heiße Lena Schulz. Ich freue mich auch!",
+                "why": "Mit 也 („auch“) antwortest du auf „Freut mich“. Das hat Herr Li aber noch gar nicht gesagt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv05-06",
+          "who": "xiansheng",
+          "zh": "我也很高兴。同学们好！",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "同学|tong2 xue2",
+            "们|men5",
+            "好|hao3"
+          ],
+          "spoken": "wo2/ye2/hen3/gao1 xing4 . tong2 xue2/men5/hao3 !",
+          "de": "Mich auch. – Hallo zusammen!",
+          "lit": "Ich freue mich auch. Studierende, hallo!",
+          "note": "同学们好！ So begrüßt eine Lehrkraft die ganze Klasse. Die Klasse antwortet: 老师好！"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer ist der junge Mann?",
+          "options": [
+            "der neue Lehrer",
+            "ein Mitstudent",
+            "ein Freund von Xinyi"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-cv05-04",
+          "gap": 6,
+          "wrong": [
+            "谁|shei2",
+            "哪|na3"
+          ]
+        },
+        {
+          "q": "Wie ist der Familienname des Lehrers?",
+          "options": [
+            "Li",
+            "Wang",
+            "Shu"
+          ],
+          "answer": 0,
+          "at": "h1-cv05-04"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-cv05-01",
+            "h1-cv05-02",
+            "h1-cv05-04",
+            "h1-cv05-06"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-cv05-02",
+            "h1-cv05-03",
+            "h1-cv05-04",
+            "h1-cv05-05"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "老师|lao3 shi1",
+            "学生|xue2 sheng1",
+            "名字|ming2 zi5",
+            "高兴|gao1 xing4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-05"
+      }
+    },
+    {
+      "id": "h1-cv06",
+      "title": "Chinesische Freunde",
+      "scene": "Abendessen bei Xinyis Familie: Xinyis Vater fragt Lena, wen sie in China schon kennt.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "baba": {
+          "name": "欣怡的爸爸",
+          "de": "Xinyis Vater",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-cv06-01",
+          "who": "baba",
+          "zh": "丽娜，你有多少中国朋友？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "有|you3",
+            "多少|duo1 shao5",
+            "中国|zhong1 guo2",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "li4 na4 , ni2/you3/duo1 shao5/zhong1 guo2/peng2 you5 ?",
+          "de": "Lena, wie viele chinesische Freunde hast du?"
+        },
+        {
+          "id": "h1-cv06-02",
+          "who": "lena",
+          "zh": "两个：欣怡和浩然。",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "liang3/ge5 : xin1 yi2/he2/hao4 ran2 .",
+          "de": "Zwei: Xinyi und Haoran.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "三个：欣怡、浩然和保罗。",
+                "words": [
+                  "三|san1",
+                  "个|ge4",
+                  "欣怡|xin1 yi2",
+                  "浩然|hao4 ran2",
+                  "和|he2",
+                  "保罗|bao3 luo2"
+                ],
+                "spoken": "san1/ge5 : xin1 yi2 , hao4 ran2/he2/bao3 luo2 .",
+                "de": "Drei: Xinyi, Haoran und Paul.",
+                "why": "Paul ist kein Chinese. Er ist Deutscher wie Lena."
+              },
+              {
+                "zh": "我有一个哥哥和一个妹妹。",
+                "words": [
+                  "我|wo3",
+                  "有|you3",
+                  "一|yi1",
+                  "个|ge4",
+                  "哥哥|ge1 ge5",
+                  "和|he2",
+                  "一|yi1",
+                  "个|ge4",
+                  "妹妹|mei4 mei5"
+                ],
+                "spoken": "wo2/you3/yi2/ge5/ge1 ge5/he2/yi2/ge5/mei4 mei5 .",
+                "de": "Ich habe einen älteren Bruder und eine jüngere Schwester.",
+                "why": "Er fragt nach deinen chinesischen Freunden, nicht nach deinen Geschwistern."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv06-03",
+          "who": "baba",
+          "zh": "你的第一个中国朋友是谁？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "个|ge4",
+            "中国|zhong1 guo2",
+            "朋友|peng2 you5",
+            "是|shi4",
+            "谁|shei2"
+          ],
+          "spoken": "ni3/de5/di4/yi1/ge5/zhong1 guo2/peng2 you5/shi4/shei2 ?",
+          "de": "Und wer war dein erster chinesischer Freund?",
+          "lit": "Dein erster chinesischer Freund ist wer?"
+        },
+        {
+          "id": "h1-cv06-04",
+          "who": "lena",
+          "zh": "是欣怡。",
+          "words": [
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "shi4/xin1 yi2 .",
+          "de": "Das war Xinyi.",
+          "lit": "Ist Xinyi.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "是浩然。",
+                "words": [
+                  "是|shi4",
+                  "浩然|hao4 ran2"
+                ],
+                "spoken": "shi4/hao4 ran2 .",
+                "de": "Das war Haoran.",
+                "why": "Haoran hat Lena erst über Xinyi kennengelernt: Xinyi hat ihn ihr vorgestellt."
+              },
+              {
+                "zh": "是王老师。",
+                "words": [
+                  "是|shi4",
+                  "王|wang2",
+                  "老师|lao3 shi1"
+                ],
+                "spoken": "shi4/wang2/lao3 shi1 .",
+                "de": "Das war Herr Wang.",
+                "why": "Herr Wang ist Lenas Lehrer, nicht ihr Freund."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv06-05",
+          "who": "baba",
+          "zh": "我呢？",
+          "words": [
+            "我|wo3",
+            "呢|ne5"
+          ],
+          "spoken": "wo3/ne5 ?",
+          "de": "Und ich?"
+        },
+        {
+          "id": "h1-cv06-06",
+          "who": "lena",
+          "zh": "您是第三个！",
+          "words": [
+            "您|nin2",
+            "是|shi4",
+            "第|di4",
+            "三|san1",
+            "个|ge4"
+          ],
+          "spoken": "nin2/shi4/di4/san1/ge5 !",
+          "de": "Sie sind der dritte!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您是第一个！",
+                "words": [
+                  "您|nin2",
+                  "是|shi4",
+                  "第|di4",
+                  "一|yi1",
+                  "个|ge4"
+                ],
+                "spoken": "nin2/shi4/di4/yi1/ge5 !",
+                "de": "Sie sind der erste!",
+                "why": "Die Erste war Xinyi, das hast du gerade gesagt."
+              },
+              {
+                "zh": "您是第二个！",
+                "words": [
+                  "您|nin2",
+                  "是|shi4",
+                  "第|di4",
+                  "二|er4",
+                  "个|ge4"
+                ],
+                "spoken": "nin2/shi4/di4/er4/ge5 !",
+                "de": "Sie sind der zweite!",
+                "why": "Du hast schon zwei chinesische Freunde, Xinyi und Haoran. Er wäre also der dritte."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv06-07",
+          "who": "baba",
+          "zh": "好！我是丽娜的第三个中国朋友！",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "第|di4",
+            "三|san1",
+            "个|ge4",
+            "中国|zhong1 guo2",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "hao3 ! wo3/shi4/li4 na4/de5/di4/san1/ge5/zhong1 guo2/peng2 you5 !",
+          "de": "Sehr schön! Ich bin Lenas dritter chinesischer Freund!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer war Lenas erste chinesische Freundin?",
+          "options": [
+            "Xinyi",
+            "Haoran",
+            "Xinyis Mutter"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-cv06-03",
+          "gap": 8,
+          "wrong": [
+            "哪|na3",
+            "几|ji3"
+          ]
+        },
+        {
+          "q": "Was möchte Xinyis Vater zuerst wissen?",
+          "options": [
+            "wie viele chinesische Freunde Lena hat",
+            "wie alt Lena ist",
+            "wie viele Geschwister Lena hat"
+          ],
+          "answer": 0,
+          "at": "h1-cv06-01"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-cv06-01",
+            "h1-cv06-03",
+            "h1-cv06-05",
+            "h1-cv06-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-cv06-03",
+            "h1-cv06-04",
+            "h1-cv06-05",
+            "h1-cv06-06"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "朋友|peng2 you5",
+            "中国|zhong1 guo2",
+            "两|liang3",
+            "谁|shei2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-05"
+      }
+    },
+    {
+      "id": "h1-cv07",
+      "title": "Viel zu früh!",
+      "scene": "Paul möchte sich morgen vor der Arbeit mit Lena im Café treffen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-cv07-01",
+          "who": "paul",
+          "zh": "丽娜，你明天早上有时间吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "有|you3",
+            "时间|shi2 jian1",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4 , ni3/ming2 tian1/zao3 shang5/you3/shi2 jian1/ma5 ?",
+          "de": "Lena, hast du morgen früh Zeit?"
+        },
+        {
+          "id": "h1-cv07-02",
+          "who": "lena",
+          "zh": "有。几点？",
+          "words": [
+            "有|you3",
+            "几|ji3",
+            "点|dian3"
+          ],
+          "spoken": "you3 . ji2/dian3 ?",
+          "de": "Ja. Um wie viel Uhr?",
+          "lit": "Habe ich. Wie viel Uhr?",
+          "choice": {
+            "also": [
+              {
+                "id": "h1-cv07-02b",
+                "zh": "有时间。几点？",
+                "words": [
+                  "有|you3",
+                  "时间|shi2 jian1",
+                  "几|ji3",
+                  "点|dian3"
+                ],
+                "spoken": "you3/shi2 jian1 . ji2/dian3 ?",
+                "de": "Ja, habe ich. Um wie viel Uhr?",
+                "lit": "Habe Zeit. Wie viel Uhr?"
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "现在九点半。",
+                "words": [
+                  "现在|xian4 zai4",
+                  "九|jiu3",
+                  "点|dian3",
+                  "半|ban4"
+                ],
+                "spoken": "xian4 zai4/jiu2/dian3/ban4 .",
+                "de": "Es ist jetzt halb zehn.",
+                "why": "Paul fragt, ob du morgen früh Zeit hast, nicht wie spät es jetzt ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv07-03",
+          "who": "paul",
+          "zh": "六点半，好吗？",
+          "words": [
+            "六|liu4",
+            "点|dian3",
+            "半|ban4",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "liu4/dian3/ban4 , hao3/ma5 ?",
+          "de": "Um halb sieben, okay?"
+        },
+        {
+          "id": "h1-cv07-04",
+          "who": "lena",
+          "zh": "六点半？太早了！",
+          "words": [
+            "六|liu4",
+            "点|dian3",
+            "半|ban4",
+            "太|tai4",
+            "早|zao3",
+            "了|le5"
+          ],
+          "spoken": "liu4/dian3/ban4 ? tai4/zao3/le5 !",
+          "de": "Halb sieben? Das ist ja viel zu früh!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "六点半？太晚了！",
+                "words": [
+                  "六|liu4",
+                  "点|dian3",
+                  "半|ban4",
+                  "太|tai4",
+                  "晚|wan3",
+                  "了|le5"
+                ],
+                "spoken": "liu4/dian3/ban4 ? tai4/wan3/le5 !",
+                "de": "Halb sieben? Das ist zu spät!",
+                "why": "Halb sieben am Morgen ist nicht spät, sondern sehr früh."
+              },
+              {
+                "zh": "六点半？太贵了！",
+                "words": [
+                  "六|liu4",
+                  "点|dian3",
+                  "半|ban4",
+                  "太|tai4",
+                  "贵|gui4",
+                  "了|le5"
+                ],
+                "spoken": "liu4/dian3/ban4 ? tai4/gui4/le5 !",
+                "de": "Halb sieben? Das ist zu teuer!",
+                "why": "贵 heißt „teuer“, das passt nicht zu einer Uhrzeit. „Zu früh“ heißt 太早了."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv07-05",
+          "who": "paul",
+          "zh": "早？我五点起床！",
+          "words": [
+            "早|zao3",
+            "我|wo3",
+            "五|wu3",
+            "点|dian3",
+            "起床|qi3 chuang2"
+          ],
+          "spoken": "zao3 ? wo2/wu2/dian2/qi3 chuang2 !",
+          "de": "Früh? Ich stehe um fünf auf!"
+        },
+        {
+          "id": "h1-cv07-06",
+          "who": "lena",
+          "zh": "我七点起床。九点，好吗？",
+          "words": [
+            "我|wo3",
+            "七|qi1",
+            "点|dian3",
+            "起床|qi3 chuang2",
+            "九|jiu3",
+            "点|dian3",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/qi1/dian2/qi3 chuang2 . jiu2/dian3 , hao3/ma5 ?",
+          "de": "Ich stehe um sieben auf. Wie wäre es mit neun?",
+          "lit": "Ich stehe um sieben auf. Neun Uhr, okay?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我七点起床。六点，好吗？",
+                "words": [
+                  "我|wo3",
+                  "七|qi1",
+                  "点|dian3",
+                  "起床|qi3 chuang2",
+                  "六|liu4",
+                  "点|dian3",
+                  "好|hao3",
+                  "吗|ma5"
+                ],
+                "spoken": "wo3/qi1/dian2/qi3 chuang2 . liu4/dian3 , hao3/ma5 ?",
+                "de": "Ich stehe um sieben auf. Um sechs, okay?",
+                "why": "Um sechs schläfst du noch: Du stehst ja erst um sieben auf."
+              },
+              {
+                "zh": "我五点起床。九点，好吗？",
+                "words": [
+                  "我|wo3",
+                  "五|wu3",
+                  "点|dian3",
+                  "起床|qi3 chuang2",
+                  "九|jiu3",
+                  "点|dian3",
+                  "好|hao3",
+                  "吗|ma5"
+                ],
+                "spoken": "wo2/wu2/dian2/qi3 chuang2 . jiu2/dian3 , hao3/ma5 ?",
+                "de": "Ich stehe um fünf auf. Um neun, okay?",
+                "why": "Um fünf steht Paul auf, nicht du. Sonst wäre dir halb sieben auch nicht zu früh."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv07-07",
+          "who": "paul",
+          "zh": "九点？我在医院！七点半，好吗？",
+          "words": [
+            "九|jiu3",
+            "点|dian3",
+            "我|wo3",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "七|qi1",
+            "点|dian3",
+            "半|ban4",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "jiu2/dian3 ? wo3/zai4/yi1 yuan4 ! qi1/dian3/ban4 , hao3/ma5 ?",
+          "de": "Um neun? Da bin ich schon im Krankenhaus! Halb acht, okay?",
+          "lit": "Neun Uhr? Ich bin im Krankenhaus! Halb acht, okay?"
+        },
+        {
+          "id": "h1-cv07-08",
+          "who": "lena",
+          "zh": "好，七点半。",
+          "words": [
+            "好|hao3",
+            "七|qi1",
+            "点|dian3",
+            "半|ban4"
+          ],
+          "spoken": "hao3 , qi1/dian3/ban4 .",
+          "de": "Gut, halb acht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，九点半。",
+                "words": [
+                  "好|hao3",
+                  "九|jiu3",
+                  "点|dian3",
+                  "半|ban4"
+                ],
+                "spoken": "hao3 , jiu2/dian3/ban4 .",
+                "de": "Gut, halb zehn.",
+                "why": "Um neun ist Paul schon im Krankenhaus. Halb zehn ist noch später."
+              },
+              {
+                "zh": "好，六点半。",
+                "words": [
+                  "好|hao3",
+                  "六|liu4",
+                  "点|dian3",
+                  "半|ban4"
+                ],
+                "spoken": "hao3 , liu4/dian3/ban4 .",
+                "de": "Gut, halb sieben.",
+                "why": "Halb sieben war dir zu früh. Paul schlägt jetzt halb acht vor."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann steht Paul auf?",
+          "options": [
+            "um fünf",
+            "um sieben",
+            "um halb sieben"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-cv07-07",
+          "gap": 3,
+          "wrong": [
+            "是|shi4",
+            "有|you3"
+          ]
+        },
+        {
+          "q": "Warum geht neun Uhr nicht?",
+          "options": [
+            "Paul ist dann schon im Krankenhaus.",
+            "Lena hat dann Unterricht.",
+            "Lena schläft dann noch."
+          ],
+          "answer": 0,
+          "at": "h1-cv07-07"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-cv07-01",
+            "h1-cv07-03",
+            "h1-cv07-05",
+            "h1-cv07-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-cv07-03",
+            "h1-cv07-04",
+            "h1-cv07-05",
+            "h1-cv07-06"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "早|zao3",
+            "起床|qi3 chuang2",
+            "医院|yi1 yuan4",
+            "时间|shi2 jian1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-05"
+      }
+    },
+    {
+      "id": "h1-cv08",
+      "title": "Ein neugieriger Herr",
+      "scene": "Beim Ausflug in den Park sitzt Lena kurz allein auf einer Bank. Ein älterer Herr spricht sie an.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiansheng": {
+          "name": "先生",
+          "de": "älterer Herr",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h1-cv08-01",
+          "who": "xiansheng",
+          "zh": "你好！你是哪国人？",
+          "words": [
+            "你好|ni3 hao3",
+            "你|ni3",
+            "是|shi4",
+            "哪|na3",
+            "国|guo2",
+            "人|ren2"
+          ],
+          "spoken": "ni2 hao3 ! ni3/shi4/na3/guo2/ren2 ?",
+          "de": "Hallo! Woher kommen Sie?"
+        },
+        {
+          "id": "h1-cv08-02",
+          "who": "lena",
+          "zh": "我是德国人。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "德国|de2 guo2",
+            "人|ren2"
+          ],
+          "spoken": "wo3/shi4/de2 guo2/ren2 .",
+          "de": "Ich bin Deutsche.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我在德国。",
+                "words": [
+                  "我|wo3",
+                  "在|zai4",
+                  "德国|de2 guo2"
+                ],
+                "spoken": "wo3/zai4/de2 guo2 .",
+                "de": "Ich bin in Deutschland.",
+                "why": "Du bist gerade in Peking im Park. Er fragt mit 哪国人, aus welchem Land du kommst."
+              },
+              {
+                "zh": "我叫丽娜。",
+                "words": [
+                  "我|wo3",
+                  "叫|jiao4",
+                  "丽娜|li4 na4"
+                ],
+                "spoken": "wo3/jiao4/li4 na4 .",
+                "de": "Ich heiße Lena.",
+                "why": "Er fragt nicht nach deinem Namen, sondern woher du kommst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv08-03",
+          "who": "xiansheng",
+          "zh": "德国人？你的中文很好！你有男朋友吗？",
+          "words": [
+            "德国|de2 guo2",
+            "人|ren2",
+            "你|ni3",
+            "的|de5",
+            "中文|zhong1 wen2",
+            "很|hen3",
+            "好|hao3",
+            "你|ni3",
+            "有|you3",
+            "男朋友|nan2 peng2 you5",
+            "吗|ma5"
+          ],
+          "spoken": "de2 guo2/ren2 ? ni3/de5/zhong1 wen2/hen2/hao3 ! ni2/you3/nan2 peng2 you5/ma5 ?",
+          "de": "Deutsche? Ihr Chinesisch ist sehr gut! Haben Sie einen Freund?",
+          "lit": "Deutsche? Dein Chinesisch ist sehr gut! Hast du einen festen Freund?"
+        },
+        {
+          "id": "h1-cv08-04",
+          "who": "lena",
+          "zh": "谢谢！没有。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "没有|mei2 you3"
+          ],
+          "spoken": "xie4 xie5 ! mei2 you3 .",
+          "de": "Danke! Nein.",
+          "lit": "Danke! Habe ich nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢！我没有女朋友。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "我|wo3",
+                  "没有|mei2 you3",
+                  "女朋友|nv3 peng2 you5"
+                ],
+                "spoken": "xie4 xie5 ! wo3/mei2 you2/nv3 peng2 you5 .",
+                "de": "Danke! Ich habe keine Freundin.",
+                "why": "女朋友 ist eine feste Freundin. Er fragt nach einem festen Freund, 男朋友."
+              },
+              {
+                "zh": "谢谢！有，他叫保罗。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "有|you3",
+                  "他|ta1",
+                  "叫|jiao4",
+                  "保罗|bao3 luo2"
+                ],
+                "spoken": "xie4 xie5 ! you3 , ta1/jiao4/bao3 luo2 .",
+                "de": "Danke! Ja, er heißt Paul.",
+                "why": "Paul ist ein guter Freund von Lena, aber nicht ihr fester Freund."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv08-05",
+          "who": "xiansheng",
+          "zh": "太好了！我儿子也没有女朋友！他是医生，今年三十岁。",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "儿子|er2 zi5",
+            "也|ye3",
+            "没有|mei2 you3",
+            "女朋友|nv3 peng2 you5",
+            "他|ta1",
+            "是|shi4",
+            "医生|yi1 sheng1",
+            "今年|jin1 nian2",
+            "三|san1",
+            "十|shi2",
+            "岁|sui4"
+          ],
+          "spoken": "tai4/hao3/le5 ! wo3/er2 zi5/ye3/mei2 you2/nv3 peng2 you5 ! ta1/shi4/yi1 sheng1 , jin1 nian2/san1/shi2/sui4 .",
+          "de": "Wunderbar! Mein Sohn hat auch keine Freundin! Er ist Arzt und dreißig Jahre alt.",
+          "note": "In manchen großen Parks in China, etwa in Peking und Shanghai, suchen Eltern am Wochenende Partner für ihre erwachsenen Kinder."
+        },
+        {
+          "id": "h1-cv08-06",
+          "who": "lena",
+          "zh": "对不起，我的朋友们在那边等我！",
+          "words": [
+            "对不起|dui4 bu5 qi3",
+            "我|wo3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "们|men5",
+            "在|zai4",
+            "那边|na4 bian1",
+            "等|deng3",
+            "我|wo3"
+          ],
+          "spoken": "dui4 bu5 qi3 , wo3/de5/peng2 you5/men5/zai4/na4 bian1/deng2/wo3 !",
+          "de": "Entschuldigung, meine Freunde warten da drüben auf mich!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对不起，我的朋友们在医院等我！",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "的|de5",
+                  "朋友|peng2 you5",
+                  "们|men5",
+                  "在|zai4",
+                  "医院|yi1 yuan4",
+                  "等|deng3",
+                  "我|wo3"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3/de5/peng2 you5/men5/zai4/yi1 yuan4/deng2/wo3 !",
+                "de": "Entschuldigung, meine Freunde warten im Krankenhaus auf mich!",
+                "why": "Deine Freunde sind mit dir im Park, nicht im Krankenhaus."
+              },
+              {
+                "zh": "对不起，我儿子在那边等我！",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "儿子|er2 zi5",
+                  "在|zai4",
+                  "那边|na4 bian1",
+                  "等|deng3",
+                  "我|wo3"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3/er2 zi5/zai4/na4 bian1/deng2/wo3 !",
+                "de": "Entschuldigung, mein Sohn wartet da drüben auf mich!",
+                "why": "Lena hat keinen Sohn. Da drüben warten ihre Freunde."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv08-07",
+          "who": "xiansheng",
+          "zh": "好，好！我每天都在这儿！",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "在|zai4",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "hao3 , hao3 ! wo2/mei3/tian1/dou1/zai4/zhe4 r5 !",
+          "de": "Schon gut! Ich bin jeden Tag hier!",
+          "lit": "Gut, gut! Ich bin jeden Tag hier!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist der Sohn des Herrn von Beruf?",
+          "options": [
+            "Arzt",
+            "Lehrer",
+            "Taxifahrer"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h1-cv08-05",
+          "gap": 14,
+          "wrong": [
+            "点|dian3",
+            "块|kuai4"
+          ]
+        },
+        {
+          "q": "Warum fragt der Herr Lena, ob sie einen Freund hat?",
+          "options": [
+            "Er sucht eine Freundin für seinen Sohn.",
+            "Er sucht einen Freund für seine Tochter.",
+            "Er möchte Lenas Freunde kennenlernen."
+          ],
+          "answer": 0,
+          "at": "h1-cv08-05"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h1-cv08-01",
+            "h1-cv08-03",
+            "h1-cv08-05",
+            "h1-cv08-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h1-cv08-01",
+            "h1-cv08-02",
+            "h1-cv08-03",
+            "h1-cv08-04"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "男朋友|nan2 peng2 you5",
+            "儿子|er2 zi5",
+            "医生|yi1 sheng1",
+            "中文|zhong1 wen2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-05"
+      }
     }
   ]
 }

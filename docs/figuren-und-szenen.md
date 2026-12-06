@@ -31,6 +31,7 @@ Weitere Personen:
 
 - 王老师 (Wáng lǎoshī): Lenas Chinesischlehrer, ein Mann.
 - 李女士 (Lǐ nǚshì): Frau Li, Pauls Kollegin im Krankenhaus.
+- 李老师 (Lǐ lǎoshī): ein junger Lehrer, bei dem Lena außer dem Kurs bei Herrn Wang noch einen Kurs hat. Am ersten Tag hielt sie ihn für einen Mitstudenten (Gespräch „Der Sitznachbar“).
 - Mitstudierende in Lenas Kurs kommen aus verschiedenen Ländern in Europa, Asien und Amerika (Lektion „Länder“) und bleiben ohne Namen. Einzige Ausnahme ist ein Mitstudent aus den USA, der mit Familiennamen auch Wang heißt (Geschichte „Zweimal Wang“).
 
 Sprachliches:
@@ -129,33 +130,43 @@ Die Tests am Ende der Einheiten (Lektionen 8, 14, 20, 25, 30, 34, 40, 45), die T
 Zwischen den Lektionen stehen drei Arten kurzer Texte mit den festen Figuren. Sie spielen in derselben Welt wie die Lektionen davor und sind bewusst kurz und einfach. Format und Regeln: `docs/lerninhalte.md`, Abschnitt „Training, Geschichte, Gespräch und Podcast“.
 
 - Geschichten: kurze Erzähltexte nur zum Lesen, ohne Sprecherrollen und ohne wörtliche Rede, 3 bis 6 kurze Sätze, danach 2 Verständnisfragen und 3 Aufgaben am Text (Lücke, Reihenfolge oder zweite Lücke, Wortpaare). Je eine steht direkt vor dem Test jeder Einheit.
-- Gespräche: Rollenspiele in Alltagsszenen. Die Lernenden spielen Lena, das Gegenüber ist ein Mann, damit später eine Frauen- und eine Männerstimme sprechen. 5 bis 8 Zeilen, Lena spricht mindestens zwei davon, dazu 2 Fragen. Ein Gespräch steht hinter der Lektion, mit der die Wörter seiner Szene vollständig sind.
-- Podcasts: Xinyi und Haoran im Gespräch, höchstens 10 Zeilen und 2 Fragen, nur wenige je Stufe. Sie stehen nach einem Training.
+- Gespräche: Rollenspiele in Alltagsszenen. Die Lernenden spielen Lena und wählen ihre Antworten selbst, das Gegenüber ist ein Mann, damit eine Frauen- und eine Männerstimme sprechen. 5 bis 8 Zeilen, Lena spricht mindestens zwei davon, danach 6 Aufgaben. Je Einheit eines, hinter der Lektion, mit der die Wörter seiner Szene vollständig sind.
+- Podcasts: Xinyi und Haoran im Gespräch, 6 bis 12 Zeilen, danach 6 Aufgaben vor allem zum Hören. Je Einheit einer, nach einem Training oder hinter der Lektion, mit der seine Wörter vollständig sind.
 
-Gespräche und Podcasts werden vertont, sobald die Hauptstimme steht und die Männerstimme im selben Stil gebaut ist. Bis dahin sind die Gespräche nur zum Lesen da, und die Podcasts stehen als „kommt später“ im Pfad.
+Gespräche und Podcasts sind mit einer Frauen- und einer Männerstimme vertont. Ein neuer Text kommt schon vor seiner Vertonung in den Pfad: Ein Gespräch ohne Aufnahmen liest man ohne Lautsprecher, einen Podcast ohne Aufnahmen als Text.
 
 | Nach Lektion | Text | Worum es geht |
 | --- | --- | --- |
+| 5 Wie heißt du? | Podcast „Und wer bist du?“ | Xinyi und Haoran stellen sich vor. Haoran ist kein Student und kein Lehrer, er ist einfach Haoran. |
+| 6 Freut mich! | Gespräch „Der Sitznachbar“ | Lena hält ihren Sitznachbarn im neuen Kurs für einen Studenten, doch er ist der Lehrer, Herr Li. |
 | 7 Länder | Geschichte „Zweimal Wang“ | Lenas Lehrer heißt Wang, und ein Mitstudent aus den USA auch. |
-| 11 Meine Familie | Podcast „Große Schwester, kleiner Bruder“ | Xinyi und Haoran erzählen von ihren Familien. |
+| 11 Meine Familie | Podcast „Große Schwester, kleiner Bruder“ | Xinyi und Haoran erzählen von ihren Familien. Xinyi ist eine große Schwester, Haoran ein kleiner Bruder. |
+| 13 Wie viele? | Gespräch „Chinesische Freunde“ | Beim Abendessen fragt Xinyis Vater Lena nach ihren chinesischen Freunden, und er wird der dritte. |
 | 13 Wie viele? | Geschichte „Zwei große Schwestern“ | Xinyis kleiner Bruder, seine große Schule und seine „deutsche große Schwester“ Lena. |
+| 17 In der Stadt | Podcast „Bei den Eltern wohnen“ | Haoran wohnt bei seiner Firma, das gefällt seiner Mutter nicht. Xinyi wohnt bei ihren Eltern, das gefällt ihrer Mutter, ihr selbst nicht. An der Uni wohnen will sie trotzdem nicht, das gefiele ihrer Mutter nicht. |
 | 18 Vorne und hinten | Gespräch „Nach dem Weg fragen“ | Lena fragt einen Passanten nach einer Buchhandlung vor dem Krankenhaus, und das Krankenhaus steht direkt hinter ihr. |
 | 19 Im Zimmer | Geschichte „Vorne oder hinten?“ | Lena und Xinyi warten aufeinander, jede in einer anderen Buchhandlung an der Uni. |
 | 22 Ich möchte … | Gespräch „Frühstück bestellen“ | Haoran holt das Frühstück und fragt Lena, was sie möchte. |
+| 23 Mahlzeiten | Podcast „Immer Baozi?“ | Haoran isst morgens und mittags Baozi, abends Jiaozi, und kocht nie selbst. |
 | 24 Lecker! | Geschichte „Jiaozi statt Hamburger“ | Lena kommt aus Hamburg, isst aber lieber Jiaozi, am liebsten bei Xinyis Mutter. |
+| 27 Welcher Tag ist heute? | Podcast „Sieben Stunden“ | Abends um acht in Peking ist es in Deutschland 13 Uhr. Wenn Haoran am Montag um sechs aufsteht, ist dort noch Sonntagabend. |
+| 28 Wann? | Gespräch „Viel zu früh!“ | Paul will sich um halb sieben mit Lena treffen, Lena lieber um neun, da ist Paul schon im Krankenhaus. Sie treffen sich um halb acht. |
 | 29 Mein Alltag | Geschichte „Niemand da“ | Lena kommt pünktlich zum Unterricht, aber es ist Samstag. |
+| 32 Kleidung | Podcast „Fünfhundert Yuan“ | Haoran hat für seine neue Kleidung 500 Yuan bezahlt. Xinyi hat dasselbe Teil für 100 Yuan aus dem kleinen Laden hinter der Uni, da will Haoran jetzt auch hin. |
 | 33 Dinge und Tiere | Gespräch „Handeln im Kleiderladen“ | Lena handelt einen Verkäufer von 300 auf 150 Yuan herunter. |
 | 33 Dinge und Tiere | Geschichte „Hund, Katze, Bruder“ | Wer welches Tier hat; Xinyi hat keins, dafür einen kleinen Bruder. |
+| 37 Im Unterricht | Podcast „Wer schreibt schöner?“ | Haoran kann als Chinese natürlich Zeichen schreiben, aber Paul schreibt schöner: Er schreibt jeden Tag mit der Hand, Haoran am Computer. |
 | 38 Unterwegs | Gespräch „Mit dem Taxi“ | Der Taxifahrer erzählt, dass sein Sohn mit einer Deutschen befreundet ist, und ist Haorans Vater. |
 | 39 Das Wetter | Geschichte „Ein Lied für Regentage“ | Regen statt Kino: Xinyi singt, und Lena lernt mitzusingen. |
 | 42 Gerade jetzt | Podcast „Wie war dein Wochenende?“ | Haoran war krank, Xinyi war mit Lena im Kino. |
+| 44 Freunde und Familie | Gespräch „Ein neugieriger Herr“ | Ein älterer Herr im Park lobt Lenas Chinesisch und möchte sie mit seinem Sohn bekannt machen, einem dreißigjährigen Arzt. Lena entkommt zu ihren Freunden. |
 | 44 Freunde und Familie | Geschichte „Ein Sonntag bei Paul“ | Lena sucht bei Paul ihr Handy, und Pauls Tochter spielt gerade damit. |
 
-Die Podcasts stehen nach dem Training, das auf die genannte Lektion folgt; das Gespräch nach Lektion 22 ebenso.
+Die Podcasts stehen nach dem Training, das auf die genannte Lektion folgt, nur „Immer Baozi?“ direkt hinter Lektion 23, mit der die Wörter für die Mahlzeiten da sind. Das Gespräch nach Lektion 22 steht ebenfalls nach dem Training.
 
 Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
 
-- Xinyi und Haoran machen zusammen einen kleinen Podcast für Chinesischlernende. Sie begrüßen mit 大家好 und fragen am Ende die Hörer, wie es bei ihnen ist.
+- Xinyi und Haoran machen zusammen einen kleinen Podcast für Chinesischlernende. Sie begrüßen mit 大家好. Zum Schluss kommt noch ein letzter Gedanke oder Witz aus dem Gespräch, dann leitet einer den Abschied ein (mit 好 oder einem Dank), und sie verabschieden sich mit 再见 oder 大家再见. Die Hörer sprechen sie nur an, wo es zum Thema passt, nicht als feste Frage am Ende.
 - Kinder sprechen junge Frauen wie Lena mit 姐姐 an; für Xinyis kleinen Bruder ist Lena seine „deutsche große Schwester“.
 - Xinyis kleiner Bruder geht auf eine große Grundschule mit 800 Kindern.
 - Lena hat freitags um acht Uhr Unterricht.
@@ -163,3 +174,9 @@ Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
 - Xinyi hat kein Haustier.
 - Haorans Vater weiß von Lena, Haoran hat ihm von ihr erzählt.
 - Lena verlegt öfter ihr Handy (Lektion 41 und Geschichte „Ein Sonntag bei Paul“).
+- Lenas erste chinesische Freunde sind Xinyi (die erste) und Haoran. Xinyis Vater nennt sich seitdem im Scherz ihren dritten chinesischen Freund.
+- Haoran wohnt nicht bei seinen Eltern, das gefällt seiner Mutter nicht. Xinyi wohnt bei ihren Eltern und wäre lieber selbstständig.
+- Haoran isst am liebsten Baozi, auch mehrmals am Tag, und kocht nicht.
+- Lena steht um sieben auf, Paul um fünf; um neun ist Paul im Krankenhaus.
+- Paul schreibt jeden Tag Zeichen von Hand und schreibt schöner als Haoran, der meist am Computer schreibt.
+- Lena hat keinen festen Freund.

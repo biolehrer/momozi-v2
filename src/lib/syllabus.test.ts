@@ -121,8 +121,8 @@ describe('Kurzübersicht einer Einheit', () => {
     },
   ]
   const p = buildPath(withNodes)
-  // Podcasts ohne Aufnahme stehen als „kommt später“ im Pfad (course.svelte.ts)
-  const nodes = buildNodes(withNodes, p).map((n) => (n.kind === 'podcast' ? { ...n, soon: true } : n))
+  // Podcasts ohne Aufnahme liest man (course.svelte.ts): Sie zählen wie alle Schritte
+  const nodes = buildNodes(withNodes, p).map((n) => (n.kind === 'podcast' ? { ...n, unvoiced: true } : n))
   const [u1, u2] = unitStepsOf(pathSteps(p, nodes))
 
   it('Umfang der neuen Lektionen: jedes Wort einmal, Kultur extra', () => {
@@ -131,23 +131,25 @@ describe('Kurzübersicht einer Einheit', () => {
     expect(o.lessons).toBe(2)
   })
 
-  it('weitere Schritte nach Art gezählt, Podcast ohne Aufnahme nicht', () => {
-    expect(unitOverview(u1.steps, new Set(), words, grammar).extras).toEqual(['2 Trainings', '1 Geschichte', '1 Test'])
+  it('weitere Schritte nach Art gezählt, auch ein Podcast ohne Aufnahme', () => {
+    expect(unitOverview(u1.steps, new Set(), words, grammar).extras).toEqual(['2 Trainings', '1 Geschichte', '1 Podcast', '1 Test'])
     expect(unitOverview(u2.steps, new Set(), words, grammar).extras).toEqual(['1 Abschlusstest'])
   })
 
-  it('Stand: geschaffte neue Lektionen; ganz geschafft erst mit allen Schritten außer dem Podcast ohne Aufnahme', () => {
+  it('Stand: geschaffte neue Lektionen; ganz geschafft erst mit allen Schritten, auch dem Podcast', () => {
     const lessonsDone = unitOverview(u1.steps, new Set(['l1', 'l2']), words, grammar)
     expect([lessonsDone.done, lessonsDone.complete]).toEqual([2, false])
-    const all = unitOverview(u1.steps, new Set(['l1', 'l2', 't1', 't2', 'st1', 'l3']), words, grammar)
+    const noPodcast = unitOverview(u1.steps, new Set(['l1', 'l2', 't1', 't2', 'st1', 'l3']), words, grammar)
+    expect([noPodcast.done, noPodcast.complete]).toEqual([2, false])
+    const all = unitOverview(u1.steps, new Set(['l1', 'l2', 't1', 't2', 'st1', 'pc1', 'l3']), words, grammar)
     expect([all.done, all.complete]).toEqual([2, true])
   })
 
   it('der freiwillige Knoten „Aussprache“ vorn zählt weder zu den Schritten noch zum Stand', () => {
     const [start] = unitStepsOf(pathSteps(p, withAussprache(p, nodes)))
     expect(start.steps[0].id).toBe(AUSSPRACHE_ID)
-    expect(unitOverview(start.steps, new Set(), words, grammar).extras).toEqual(['2 Trainings', '1 Geschichte', '1 Test'])
-    expect(unitOverview(start.steps, new Set(['l1', 'l2', 't1', 't2', 'st1', 'l3']), words, grammar).complete).toBe(true)
+    expect(unitOverview(start.steps, new Set(), words, grammar).extras).toEqual(['2 Trainings', '1 Geschichte', '1 Podcast', '1 Test'])
+    expect(unitOverview(start.steps, new Set(['l1', 'l2', 't1', 't2', 'st1', 'pc1', 'l3']), words, grammar).complete).toBe(true)
   })
 
   it('was fehlt, entfällt: Einheit ohne Grammatik nennt nur Lektionen und Wörter', () => {

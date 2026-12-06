@@ -8,7 +8,7 @@ import {
   isReadingCard,
   isNodeStep,
   lessonRange,
-  markSoonPodcasts,
+  markUnvoicedPodcasts,
   allLinesVoiced,
   nextStepLabel,
   partCount,
@@ -306,12 +306,12 @@ describe('Weitere Knoten im Pfad', () => {
     expect(nextStepLabel(nodeOf('pc1'))).toBe('Zum Podcast')
   })
 
-  it('ein Podcast kommt später, bis jede seiner Zeilen eine Aufnahme hat', () => {
-    const marked = markSoonPodcasts(nodes, new Set())
-    expect(marked.filter((n) => n.soon).map((n) => n.id)).toEqual(['pc1'])
-    expect(markSoonPodcasts(nodes, new Set(['pc1'])).some((n) => n.soon)).toBe(false)
-    // nur Podcasts: eine fehlende Aufnahme im Gespräch macht es nicht zu „kommt später“
-    expect(marked.find((n) => n.id === 'cv1')!.soon).toBeUndefined()
+  it('ein Podcast ist zum Lesen, bis jede seiner Zeilen eine Aufnahme hat', () => {
+    const marked = markUnvoicedPodcasts(nodes, new Set())
+    expect(marked.filter((n) => n.unvoiced).map((n) => n.id)).toEqual(['pc1'])
+    expect(markUnvoicedPodcasts(nodes, new Set(['pc1'])).some((n) => n.unvoiced)).toBe(false)
+    // nur Podcasts: Ein Gespräch ohne Aufnahme liest man ohnehin
+    expect(marked.find((n) => n.id === 'cv1')!.unvoiced).toBeUndefined()
     const line = (id: string) => ({ id, zh: '好', words: ['好|hao3'], spoken: 'hao3 .', de: 'gut' })
     const text = { lines: [line('pc1-01'), line('pc1-02')] }
     expect(allLinesVoiced(text, () => true)).toBe(true)
@@ -319,12 +319,13 @@ describe('Weitere Knoten im Pfad', () => {
     expect(allLinesVoiced({ lines: [] }, () => true)).toBe(false)
   })
 
-  it('der nächste Schritt überspringt, was es noch nicht gibt', () => {
-    const withSoon = steps.map((s) => (s.id === 'pc1' ? ({ ...s, soon: true } as PathNodeEntry) : s))
-    expect(stepAfter(withSoon, 'a4')?.id).toBe('a5')
-    expect(stepAfter(withSoon, 'st1')?.id).toBe('a3')
-    expect(stepAfter(withSoon, 't2')).toBeUndefined()
-    expect(stepAfter(withSoon, 'gibt-es-nicht')).toBeUndefined()
+  it('der nächste Schritt: auch ein Podcast ohne Aufnahme (man liest ihn)', () => {
+    const unvoiced = steps.map((s) => (s.id === 'pc1' ? ({ ...s, unvoiced: true } as PathNodeEntry) : s))
+    expect(stepAfter(unvoiced, 'a4')?.id).toBe('pc1')
+    expect(stepAfter(unvoiced, 'pc1')?.id).toBe('a5')
+    expect(stepAfter(unvoiced, 'st1')?.id).toBe('a3')
+    expect(stepAfter(unvoiced, 't2')).toBeUndefined()
+    expect(stepAfter(unvoiced, 'gibt-es-nicht')).toBeUndefined()
   })
 })
 

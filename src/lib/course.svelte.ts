@@ -3,8 +3,8 @@
 // In den Pfad kommen nur geprüfte Lektionen (buildPath), Zusatzwörter und die Bereiche Töne (content/toene.json) und
 // Pinyin (content/pinyin.json) sowie die Erklärkarte des Knotens „Aussprache“ (content/aussprache.json) nur mit gültigem
 // Prüfvermerk. Ebenso Training, Geschichte, Gespräch und Podcast
-// (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts stehen als „kommt später“ im Pfad, bis jede Zeile
-// eine eigene Aufnahme hat (markSoonPodcasts). Dazu je Stufe die geprüften
+// (buildNodes), die drei mit Text nur mit geprüftem Text. Podcasts liest man als Text, bis jede Zeile eine eigene
+// Aufnahme hat (markUnvoicedPodcasts). Dazu je Stufe die geprüften
 // Aufgabensätze des Abschlusstests im HSK-Format (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren
 // Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum
 // Abschluss jeder Einheit das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json,
@@ -14,7 +14,7 @@ import {
   buildNodes,
   buildPath,
   isReviewed,
-  markSoonPodcasts,
+  markUnvoicedPodcasts,
   pathSteps,
   practiceByGrammar,
   type ConversationFile,
@@ -194,9 +194,8 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const withStart = aussprache ? withAussprache(path, fromFiles) : fromFiles
   const nodes = zeichenNodes(path, withStart)
   const plain = withoutWriting(nodes)
-  // Podcasts stehen als „kommt später“ im Pfad, bis jede Zeile eine eigene Aufnahme hat (Audiodatenbank; solange ihr
-  // Index nicht geladen ist, gilt keine als da). Je Fassung (mit oder ohne Zeichen-Knoten) und Stand der Aufnahmen
-  // einmal gerechnet
+  // Podcasts liest man als Text, bis jede Zeile eine eigene Aufnahme hat (Audiodatenbank; solange ihr Index nicht
+  // geladen ist, gilt keine als da). Je Fassung (mit oder ohne Zeichen-Knoten) und Stand der Aufnahmen einmal gerechnet
   const podcasts = nodes.filter((n) => n.kind === 'podcast').map((n) => n.id)
   const voiced = (id: string) => {
     const t = texts.get(id)
@@ -209,7 +208,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     const key = `${writing}|${ready.join(',')}`
     let v = variants.get(key)
     if (!v) {
-      const marked = markSoonPodcasts(writing ? nodes : plain, new Set(ready))
+      const marked = markUnvoicedPodcasts(writing ? nodes : plain, new Set(ready))
       v = { nodes: marked, steps: pathSteps(path, marked) }
       variants.set(key, v)
     }

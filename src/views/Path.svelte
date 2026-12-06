@@ -6,7 +6,7 @@
 <script lang="ts">
   // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen, dazwischen Training (gemischte Übung zu den
   // Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag, vorerst zum Lesen) und
-  // Podcast (zum Hören, mit Fragen; ohne Aufnahme „kommt später“). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie. Bewusst keine
+  // Podcast (zum Hören, mit Fragen; ohne Aufnahme zum Lesen). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie. Bewusst keine
   // weitere Spielmechanik. Die freie Wiederholung der Lernkartei steht im Tab „Üben“ (PracticeHub.svelte).
   // Aussehen: ein scrollbarer Weg statt einer Liste. Jede Einheit ist ein Abschnitt mit farbigem Kopf (Nummer, Titel,
   // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Der Kopf bleibt beim
@@ -59,7 +59,7 @@
   import { course } from '../lib/course.svelte'
   import { EXAM_MINUTES, examTasks } from '../lib/exam'
   import { isIconName, type IconName } from '../lib/icons'
-  import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, unitsDone, type StepState } from '../lib/progress'
+  import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
@@ -176,13 +176,13 @@
   }
 
   let open = $state.raw<PathStep | null>(null)
-  const openState = $derived<StepState>(open ? (stateOf.get(open.id) ?? 'locked') : 'locked')
+  const openState = $derived<LessonState>(open ? (stateOf.get(open.id) ?? 'locked') : 'locked')
   /** Fälliges in der Lernkartei, wenn ein Fenster offen ist: Bei sehr viel rät eine neue Lektion zum Wiederholen */
   const due = $derived(open ? dueSummary(progress.items.values(), Date.now()) : null)
 
   /** Einheit, zu der man vorspringen kann: ihr erster Schritt ist noch gesperrt (kommt erst nach dem nächsten) */
   const canJump = (unitId: string) => {
-    const first = data.steps.find((s) => s.unitId === unitId && !(isNodeStep(s) && s.soon))
+    const first = data.steps.find((s) => s.unitId === unitId)
     return !!first && stateOf.get(first.id) === 'locked'
   }
   /**
@@ -192,7 +192,7 @@
   const jumpStarts = $derived(
     new Set(
       units.flatMap((u) => {
-        const first = u.steps.find((s) => !(isNodeStep(s) && s.soon))
+        const first = u.steps[0]
         return first && stateOf.get(first.id) === 'locked' ? [first.id] : []
       }),
     ),
@@ -293,7 +293,7 @@
       case 'gespraech':
         return { title: s.title, sub: 'Gespräch' }
       case 'podcast':
-        return { title: s.title, sub: s.soon ? 'Podcast · kommt später' : 'Podcast' }
+        return { title: s.title, sub: s.unvoiced ? 'Podcast · zum Lesen' : 'Podcast' }
     }
   }
 
@@ -314,14 +314,16 @@
   }
 
   /** schon ganz geschafft: Starten bringt eine Wiederholung (Lektion mit Teilen: gemischte Runde aus allen Teilen) */
-  const again = (s: PathStep, st: StepState) => st === 'done' || partsOf(s) >= totalOf(s)
+  const again = (s: PathStep, st: LessonState) => st === 'done' || partsOf(s) >= totalOf(s)
 
   /** Beschriftung zum Starten: welcher Teil dran ist */
-  function startLabel(s: PathStep, st: StepState): string {
+  function startLabel(s: PathStep, st: LessonState): string {
     const total = totalOf(s)
     const n = partsOf(s)
     if (s.kind === 'test') return st === 'done' ? 'Noch einmal ablegen' : 'Zur Prüfung'
-    if (s.kind === 'geschichte' || s.kind === 'gespraech') return again(s, st) ? 'Noch einmal lesen' : 'Lesen'
+    // ein Podcast ohne Aufnahme (unvoiced) wird gelesen
+    const read = s.kind === 'geschichte' || s.kind === 'gespraech' || (s.kind === 'podcast' && s.unvoiced)
+    if (read) return again(s, st) ? 'Noch einmal lesen' : 'Lesen'
     if (s.kind === 'podcast') return again(s, st) ? 'Noch einmal hören' : 'Anhören'
     if (again(s, st)) return s.kind === 'neu' ? 'Wiederholen' : 'Noch einmal üben'
     if (total === 1) return 'Starten'
@@ -447,7 +449,7 @@
                           size={30}
                         />{/if}</span
                     >
-                    {#if st === 'locked' && !(isNodeStep(s) && s.soon)}<span class="lock-badge"><Icon name="lock" size={13} stroke={2.5} /></span>{/if}
+                    {#if st === 'locked'}<span class="lock-badge"><Icon name="lock" size={13} stroke={2.5} /></span>{/if}
                     {#if st === 'done' && hasStamp(s.kind)}
                       {@const pose = stampPose(s.id)}
                       <span
@@ -608,9 +610,10 @@
           >
         </div>
       {/if}
-      {#if openState === 'soon'}
-        <p class="notice">Kommt später: Für den Podcast fehlt noch die Aufnahme.</p>
-      {:else if openState === 'locked' && canJump(l.unitId)}
+      {#if l.kind === 'podcast' && l.unvoiced && openState !== 'locked'}
+        <p class="notice">Die Aufnahmen kommen noch. Bis dahin liest du den Podcast als Text.</p>
+      {/if}
+      {#if openState === 'locked' && canJump(l.unitId)}
         <!-- statt des Start-Knopfs zwei gleich große Knöpfe: der Ausweg zurückhaltend, rechts das Schloss -->
         <div class="start lock-row">
           <button class="btn jump-btn" onclick={() => askJump(l.unitId)} aria-label="Zu Einheit {l.unitNumber} springen"
@@ -1257,12 +1260,6 @@
     font-weight: 700;
     transform: translateY(-2px);
   }
-  /* Podcast ohne Aufnahme: gestrichelter Rand, Symbol blass */
-  .stop.soon .dot {
-    border-style: dashed;
-    border-color: var(--u-line);
-    color: var(--muted);
-  }
   .label {
     grid-column: 3;
     grid-row: 1;
@@ -1298,8 +1295,7 @@
     line-height: 1.3;
     color: var(--muted);
   }
-  .stop.locked .title,
-  .stop.soon .title {
+  .stop.locked .title {
     color: var(--muted);
   }
   .next-badge {

@@ -100,10 +100,17 @@
   const node = data.nodes.find((n) => n.id === id && (n.kind === 'geschichte' || n.kind === 'gespraech' || n.kind === 'podcast'))
   /** in der Farbe ihrer Einheit */
   const tint = node ? `tint ${unitHue(node.unitNumber)}` : undefined
-  /** Podcast ohne Aufnahme: gibt es noch nicht (so lange auch, bis der Index der Audiodatenbank geladen ist) */
-  const soon = $derived(data.nodes.some((n) => n.id === id && n.soon))
   /** Podcast: erst nur hören, dann die Fragen; den Text gibt es erst danach (oder bei „Gerade nicht hören“) */
   const pod = node ? node.kind === 'podcast' : route.path === '/podcast'
+  /**
+   * Podcast, bei dem noch nicht jede Zeile eine Aufnahme hat: Man liest ihn als Text wie bei „Gerade nicht hören“.
+   * Solange der Index der Audiodatenbank nicht geladen ist, wartet der Podcast (waiting), damit er nicht erst als Text
+   * erscheint und dann zum Hören wird.
+   */
+  const unvoiced = $derived(data.nodes.some((n) => n.id === id && n.unvoiced))
+  const waiting = $derived(pod && !audio.ready)
+  /** Podcast zum Hören (mit Aufnahmen und nicht „Gerade nicht hören“) */
+  const podByEar = $derived(pod && !unvoiced && !hearing.paused)
   /** Gespräch und Podcast: Zeilen als Sprechblasen */
   const chat = node ? node.kind === 'gespraech' || pod : route.path === '/gespraech' || pod
   const kindName = pod ? 'Podcast' : chat ? 'Gespräch' : 'Geschichte'
@@ -356,9 +363,9 @@
   const helpOf = (line: TextLine): LineHelp => help[line.id] ?? 'keine'
 
   const speaker = (who: string) => text?.speakers[who]?.de ?? who
-  /** Zahnrad: im Gespräch mit „Gerade nicht hören“ (nur für dieses Gespräch) */
+  /** Zahnrad: im Gespräch mit „Gerade nicht hören“ (nur für dieses Gespräch; nicht im Podcast ohne Aufnahmen) */
   const hearingMenu = $derived(
-    chat
+    chat && !unvoiced
       ? {
           hearingPaused: hearing.paused,
           onhearing: setHearingPaused,
@@ -406,7 +413,7 @@
    */
   function taskLine(i: number): TextLine | undefined {
     const t = tasks[i]
-    if (!t || hearing.paused) return undefined
+    if (!t || hearing.paused || unvoiced) return undefined
     const id = t.type === 'hear' ? hears[i]?.line : t.type === 'gap' && pod ? t.line : undefined
     const line = id ? lineById.get(id) : undefined
     return line && voiced(line) ? line : undefined
@@ -592,7 +599,7 @@
       const res = await finishNode(node, result)
       const after = stepAfter(data.steps, node.id)
       finished = {
-        title: pod && !hearing.paused ? (res.fresh ? 'Podcast gehört!' : 'Noch einmal gehört!') : res.fresh ? `${kindName} gelesen!` : 'Noch einmal gelesen!',
+        title: podByEar ? (res.fresh ? 'Podcast gehört!' : 'Noch einmal gehört!') : res.fresh ? `${kindName} gelesen!` : 'Noch einmal gelesen!',
         xp: res.xp,
         correct: result.correct,
         answered: result.answered,
@@ -639,7 +646,7 @@
   /** Gespräch läuft noch Nachricht für Nachricht ab (erstes Lesen, noch nicht alles da) */
   const playing = $derived(chat && !pod && !!text && !reviewing && current < 0 && revealed < text.lines.length)
   /** Podcast zum Hören statt zum Lesen: ohne Text, bis die Fragen geschafft sind (nicht bei „Gerade nicht hören“) */
-  const listening = $derived(pod && !reviewing && !hearing.paused)
+  const listening = $derived(podByEar && !reviewing)
   /** Zeilen, die zu sehen sind */
   const visible = $derived(!text ? [] : chat && !pod && !reviewing && current < 0 ? text.lines.slice(0, revealed) : text.lines)
   /** die Nachricht, für die gerade die Tipp-Anzeige steht */
@@ -671,7 +678,7 @@
   )
 
   function onkeydown(e: KeyboardEvent) {
-    if (confirmExit || menuOpen || !text || soon) return
+    if (confirmExit || menuOpen || !text || waiting) return
     if (reviewing) {
       // Enter auf einer Zeile toggelt deren Übersetzung; sonst geht es zurück zum Ergebnis
       if (e.key === 'Escape' || (e.key === 'Enter' && !e.repeat && !(e.target instanceof HTMLButtonElement))) {
@@ -755,7 +762,7 @@
   <div
     class="body"
     bind:this={bodyEl}
-    class:docked={!!text && !soon && (!finished || reviewing) && !error}
+    class:docked={!!text && !waiting && (!finished || reviewing) && !error}
     class:sheet={wrongNow}
     style:padding-bottom={choosing && dockHeight ? `${dockHeight + 16}px` : undefined}
   >
@@ -763,15 +770,11 @@
       <div class="notice">Das Speichern hat nicht geklappt: {error}</div>
     {:else if finished && !reviewing}
       <Done {...finished} onclose={leave} />
-    {:else if !node || !text || soon}
+    {:else if node && text && waiting}
+      <div class="empty"><p>Die Aufnahmen werden geladen …</p></div>
+    {:else if !node || !text}
       <div class="empty">
-        <p>
-          {soon
-            ? audio.ready
-              ? 'Dieser Podcast kommt später: Die Aufnahme fehlt noch.'
-              : 'Die Aufnahmen werden geladen …'
-            : `${pod ? 'Diesen Podcast' : chat ? 'Dieses Gespräch' : 'Diese Geschichte'} gibt es nicht (mehr).`}
-        </p>
+        <p>{`${pod ? 'Diesen Podcast' : chat ? 'Dieses Gespräch' : 'Diese Geschichte'} gibt es nicht (mehr).`}</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
       </div>
     {:else if asking}
@@ -807,7 +810,7 @@
             {@const line = lineById.get(t.line)}
             {@const g = gaps[current]}
             <!-- im Podcast ein Hördiktat: Die Zeile spielt, man wählt, welches Wort man gehört hat -->
-            {@const byEar = pod && line && !hearing.paused && voiced(line)}
+            {@const byEar = podByEar && line && voiced(line)}
             <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>{byEar ? 'Hör zu: Welches Wort fehlt?' : 'Welches Wort fehlt?'}</h2>
             {#if line && g}
               <div class="gap-line" class:with-speak={byEar}>
@@ -841,7 +844,7 @@
             {/if}
           {:else if t.type === 'order'}
             <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>
-              {pod && !hearing.paused ? 'In welcher Reihenfolge hast du die Sätze gehört?' : `In welcher Reihenfolge stehen die Sätze ${pod ? 'im Podcast' : chat ? 'im Gespräch' : 'in der Geschichte'}?`}
+              {podByEar ? 'In welcher Reihenfolge hast du die Sätze gehört?' : `In welcher Reihenfolge stehen die Sätze ${pod ? 'im Podcast' : chat ? 'im Gespräch' : 'in der Geschichte'}?`}
             </h2>
             <p class="muted small hint">Tippe sie der Reihe nach an. Nochmal antippen nimmt die Nummer zurück.</p>
             <ol class="deck">
@@ -873,7 +876,7 @@
             <!-- Was hörst du?: eine Zeile hören, ihre Übersetzung wählen; ohne Ton steht sie in Zeichen da -->
             {@const h = hears[current]}
             {@const line = h ? lineById.get(h.line) : undefined}
-            {@const byEar = !!line && !hearing.paused && voiced(line)}
+            {@const byEar = !!line && !hearing.paused && !unvoiced && voiced(line)}
             <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>{byEar ? 'Was hörst du?' : 'Was bedeutet der Satz?'}</h2>
             {#if h && line}
               <div class="hear-prompt">
@@ -952,6 +955,9 @@
         <p class="scene">{text.scene}</p>
         {#if roleNote}<p class="muted">{roleNote}</p>{/if}
         <ul class="facts">
+          {#if pod && unvoiced}
+            <li><Icon name="headphones" size={20} /><span>Die Aufnahmen kommen noch. Bis dahin liest du den Podcast als Text.</span></li>
+          {/if}
           {#if listening}
             <li><Icon name="headphones" size={20} /><span>Erst nur hören, ohne Text. Du kannst anhalten und so oft hören, wie du willst.</span></li>
           {:else if !momoReading}
@@ -1179,7 +1185,7 @@
     {/snippet}
   </FeedbackSheet>
 <!-- sonst: Knopf unten im Daumenbereich, ohne Scrollen erreichbar -->
-{:else if text && node && !soon && (!finished || reviewing) && !error}
+{:else if text && node && !waiting && (!finished || reviewing) && !error}
   <div class="dock bottom" class:choice-dock={!!choosing} bind:clientHeight={dockHeight}>
     <div class="dock-inner">
       {#if choosing}

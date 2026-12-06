@@ -9,7 +9,7 @@
 //   content/hsk1/grammar-practice.json  weitere Übungssätze je Grammatikpunkt für „Üben“ → Grammatik, optional
 //   content/hsk1/stories.json        Geschichten (Erzähltexte mit Fragen), optional
 //   content/hsk1/conversations.json  Gespräche (Rollenspiele im Alltag mit Fragen), optional
-//   content/hsk1/podcasts.json       Podcasts (Dialoge zum Hören mit Fragen; ohne Aufnahme „kommt später“), optional
+//   content/hsk1/podcasts.json       Podcasts (Dialoge zum Hören mit Fragen; ohne Aufnahme zum Lesen), optional
 //   content/extra-words.json     Wörter außerhalb der HSK-Listen (Namen, Länder …), Form wie HSK-Wörter plus Art (k)
 // Wörter werden überall mit ihrem Schlüssel angegeben (wordKey in types.ts: "你好|ni3 hao3").
 // Kurzfassung mit Beispielen: README, Abschnitt „Lerninhalte“.
@@ -99,7 +99,8 @@ export type Part = Required<LessonPart> & { drills: Drill[] }
  * Weitere Knoten im Pfad, ohne eigene Listen. training: übt den Stoff seit dem letzten Training oder Test, die App
  * stellt die Übungen zusammen. geschichte: Erzähltext mit Fragen, ohne Sprecher (stories.json). gespraech:
  * Rollenspiel im Alltag, zwei oder mehr Sprecher, mit Fragen (conversations.json; vorerst zum Lesen, später mit
- * Aufnahme je Sprecher). podcast: Dialog zum Hören mit Fragen (podcasts.json; ohne Aufnahme jeder Zeile nur als Platzhalter, markSoonPodcasts).
+ * Aufnahme je Sprecher). podcast: Dialog zum Hören mit Fragen (podcasts.json; solange nicht jede Zeile eine Aufnahme hat,
+ * liest man ihn als Text, markUnvoicedPodcasts).
  * Geschichte, Gespräch und Podcast tragen die id ihres Texts.
  */
 export type NodeKind = 'training' | 'geschichte' | 'gespraech' | 'podcast'
@@ -579,8 +580,11 @@ export interface PathNodeEntry extends Omit<PathNode, 'kind'> {
   unitGoal?: string
   /** Lektionen davor im Pfad: Der Knoten steht zwischen path[at - 1] und path[at] */
   at: number
-  /** gibt es noch nicht (Podcast ohne Aufnahme): steht im Pfad, hält aber nichts auf */
-  soon?: boolean
+  /**
+   * Podcast, bei dem noch nicht jede Zeile eine eigene Aufnahme hat: Er steht wie jeder Knoten im Pfad, man liest ihn
+   * aber als Text mit Worthilfen (wie bei „Gerade nicht hören“), bis die Aufnahmen da sind
+   */
+  unvoiced?: boolean
   /** Zeichen-Knoten: die Wörter, deren Zeichen er schreiben lässt (Schlüssel, aus `write` der Lektionen) */
   write?: string[]
   /** Zeichen-Knoten: die Lektionen, aus denen sie stammen (ids, in Pfad-Reihenfolge) */
@@ -770,11 +774,11 @@ export function withoutWriting(nodes: readonly PathNodeEntry[]): PathNodeEntry[]
 }
 
 /**
- * Podcasts ohne Aufnahme als „kommt später“ (`soon`): Ein Podcast ist erst da, wenn jede seiner Zeilen eine eigene
- * Aufnahme hat (`voiced`, Audiodatenbank). Alle anderen Knoten bleiben, wie sie sind.
+ * Podcasts ohne Aufnahme zum Lesen (`unvoiced`): Zum Hören ist ein Podcast erst, wenn jede seiner Zeilen eine eigene
+ * Aufnahme hat (`voiced`, Audiodatenbank); bis dahin liest man ihn als Text. Alle anderen Knoten bleiben, wie sie sind.
  */
-export function markSoonPodcasts(nodes: readonly PathNodeEntry[], voiced: ReadonlySet<string>): PathNodeEntry[] {
-  return nodes.map((n) => (n.kind === 'podcast' && !voiced.has(n.id) ? { ...n, soon: true } : n))
+export function markUnvoicedPodcasts(nodes: readonly PathNodeEntry[], voiced: ReadonlySet<string>): PathNodeEntry[] {
+  return nodes.map((n) => (n.kind === 'podcast' && !voiced.has(n.id) ? { ...n, unvoiced: true } : n))
 }
 
 /** Hat jede Zeile des Texts eine eigene Aufnahme? Ein Text ohne Zeilen hat keine */
@@ -855,11 +859,11 @@ export function nextStepLabel(step: Pick<PathStep, 'kind'>): string {
   return NEXT_LABEL[step.kind] ?? 'Nächste Lektion'
 }
 
-/** Der nächste Schritt nach `id`, den man schon machen kann (übersprungen: Podcasts ohne Aufnahme, freiwillige Knoten) */
+/** Der nächste Schritt nach `id`, den man schon machen kann (übersprungen: freiwillige Knoten wie „Aussprache“) */
 export function stepAfter(steps: readonly PathStep[], id: string): PathStep | undefined {
   const i = steps.findIndex((s) => s.id === id)
   if (i < 0) return undefined
-  return steps.slice(i + 1).find((s) => !(isNodeStep(s) && (s.soon || s.optional)))
+  return steps.slice(i + 1).find((s) => !(isNodeStep(s) && s.optional))
 }
 
 /** Einheit im Pfad mit ihren Lektionen und Knoten */
