@@ -2616,6 +2616,12 @@
       justify-content: center;
     }
   }
+  /* ganz flach (kleine Android-Handys quer, 360 px hoch): die Rolle darf etwas niedriger werden, damit das Fenster passt */
+  @media (max-height: 380px) {
+    .learn.wide .wrap {
+      min-height: 160px;
+    }
+  }
 
   /* ---------- Alle Rollen ---------- */
   .shelf-sub {
@@ -2920,6 +2926,22 @@
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 10px;
       margin: 0;
+    }
+    /* Kacheln einer Reihe gleich hoch; „Meistern“ unten links in der Kachel statt neben dem Bild wie in der Liste */
+    .row-wrap {
+      display: flex;
+    }
+    .row-wrap .row {
+      flex: 1;
+      justify-content: flex-start;
+    }
+    .row-wrap.offer .row {
+      align-items: stretch;
+      padding-bottom: calc(12px + 2.2rem);
+    }
+    .master-chip {
+      left: 12px;
+      bottom: 12px;
     }
     .row {
       flex-direction: column;

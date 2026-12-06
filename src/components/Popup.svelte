@@ -25,7 +25,7 @@
   let drag: { id: number; y: number; t: number } | null = $state(null)
 
   /** am Handy: Fenster unten, das sich wegwischen lässt */
-  const swipeable = () => sheet && matchMedia('(max-width: 699px)').matches
+  const swipeable = () => sheet && matchMedia('(max-width: 699px) and (orientation: portrait), (max-width: 559px), (max-width: 699px) and (min-height: 501px)').matches
 
   /** Zug loslassen: weit oder schnell genug nach unten schließt, sonst gleitet das Fenster zurück */
   function release(t: number, cancelled: boolean) {
@@ -194,7 +194,7 @@
     line-height: 1.3;
   }
   /* Handy: unten über der schwebenden Tab-Leiste (Breiten wie in TabBar.svelte) */
-  @media (max-width: 699px) {
+  @media (max-width: 699px) and (orientation: portrait), (max-width: 559px), (max-width: 699px) and (min-height: 501px) {
     .popup.sheet {
       top: auto;
       bottom: calc(var(--tabbar-space) + 8px);

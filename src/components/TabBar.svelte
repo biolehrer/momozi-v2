@@ -109,7 +109,8 @@
     outline: 2px solid var(--accent);
     outline-offset: -2px;
   }
-  @media (max-width: 699px) {
+  /* Handy (Gegenstück zur Rail-Bedingung unten, siehe app.css „Bildschirmgrößen“) */
+  @media (max-width: 699px) and (orientation: portrait), (max-width: 559px), (max-width: 699px) and (min-height: 501px) {
     .tabbar {
       left: calc(12px + var(--safe-left));
       right: calc(12px + var(--safe-right));
@@ -136,7 +137,7 @@
     }
   }
   /* ---------- Rail: schmale Leiste links ---------- */
-  @media (min-width: 700px) {
+  @media (min-width: 700px), (orientation: landscape) and (min-width: 560px) and (max-height: 500px) {
     .tabbar {
       top: 0;
       bottom: 0;
