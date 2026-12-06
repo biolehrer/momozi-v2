@@ -10,9 +10,22 @@
     from,
     delay = 0,
     join,
+    growS = 0.6,
+    joinS = 0.3,
     size = 60,
     stroke = 4,
-  }: { total: number; done: number; from?: number; delay?: number; join?: number; size?: number; stroke?: number } = $props()
+  }: {
+    total: number
+    done: number
+    from?: number
+    delay?: number
+    join?: number
+    /** Dauer des Wachsens und des Schließens (s) */
+    growS?: number
+    joinS?: number
+    size?: number
+    stroke?: number
+  } = $props()
 
   const r = $derived((size - stroke) / 2)
   const c = $derived(2 * Math.PI * r)
@@ -38,6 +51,8 @@
         style:--off="{-((i * c) / total)}px"
         style:--join-delay={join !== undefined ? `${join}s` : undefined}
         style:--grow-delay="{delay}s"
+        style:--grow-s="{growS}s"
+        style:--join-s="{joinS}s"
         stroke-width={stroke}
         stroke-dasharray="{seg} {c - seg}"
         stroke-dashoffset={-((i * c) / total + gap / 2)}
@@ -59,7 +74,7 @@
   }
   /* neu geschaffter Teil: der Abschnitt wächst einmal von seinem Anfang aus */
   circle.grow {
-    animation: grow 0.6s var(--grow-delay, 0s) ease-out backwards;
+    animation: grow var(--grow-s, 0.6s) var(--grow-delay, 0s) ease-out backwards;
   }
   @keyframes grow {
     from {
@@ -68,12 +83,12 @@
   }
   /* die Lücken schließen sich: jeder Abschnitt wächst nach beiden Seiten, bis er an seine Nachbarn stößt */
   circle.join {
-    animation: join 0.3s var(--join-delay, 0s) ease-in-out forwards;
+    animation: join var(--join-s, 0.3s) var(--join-delay, 0s) ease-in-out forwards;
   }
   circle.grow.join {
     animation:
-      grow 0.6s var(--grow-delay, 0s) ease-out backwards,
-      join 0.3s var(--join-delay, 0s) ease-in-out forwards;
+      grow var(--grow-s, 0.6s) var(--grow-delay, 0s) ease-out backwards,
+      join var(--join-s, 0.3s) var(--join-delay, 0s) ease-in-out forwards;
   }
   @keyframes join {
     to {

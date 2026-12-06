@@ -80,7 +80,7 @@ export function pathChanges(prev: PathSnapshot | null, now: PathSnapshot, curren
 
 /** Zeitplan der Bewegungen beim Zurückkommen (Sekunden ab dem Öffnen) */
 export interface ReturnTimeline {
-  /** neue Abschnitte im Ring wachsen (0,6 s) */
+  /** neue Abschnitte im Ring wachsen (0,6 s, beim Schließen einer Station GROW_S) */
   ring: number
   /** die Lücken im Ring der geschafften Station schließen sich, er wird ein voller Kreis (JOIN_S) */
   join: number
@@ -96,24 +96,27 @@ export interface ReturnTimeline {
 }
 
 /** Dauer der Schritte beim Schließen einer Station (s); sie gehen ineinander über, damit es eine Bewegung bleibt */
-export const JOIN_S = 0.3
-export const SINK_S = 0.8
-export const FILL_S = 0.4
+export const GROW_S = 0.4
+export const JOIN_S = 0.2
+export const SINK_S = 0.55
+export const FILL_S = 0.32
 
 /**
  * erst der Ring (falls einer sich füllt), dann schließt sich die geschaffte Station (Lücken zu, leicht heben, in den
  * Knoten sinken, Knoten füllt sich), dann der Stempel, dann der Weg, zuletzt springt der nächste Knoten auf
  */
 export function returnTimeline(c: PathChanges): ReturnTimeline {
-  const ring = 0.3
-  const grown = c.ringFrom.size || c.closed ? ring + 0.6 : ring
   if (!c.closed) {
+    const ring = 0.3
+    const grown = c.ringFrom.size ? ring + 0.6 : ring
     const trail = grown + (c.stamped.size ? 0.25 : 0)
     return { ring, join: grown, pulse: grown, fall: grown, filled: grown, stamp: grown, trail, pop: trail + WALK_S * c.walked.size }
   }
-  const join = grown - 0.1
-  const pulse = join + JOIN_S - 0.05
-  const fall = pulse + 0.5
+  // geschaffte Station: rascher, ein kräftiger Impuls (Wunsch des Nutzers vom 6.12.2026)
+  const ring = 0.2
+  const join = ring + GROW_S - 0.08
+  const pulse = join + JOIN_S - 0.04
+  const fall = pulse + SINK_S * 0.55
   const filled = fall + FILL_S
   const trail = filled + (c.stamped.size ? 0.25 : 0)
   return { ring, join, pulse, fall, filled, stamp: filled, trail, pop: trail + WALK_S * c.walked.size }

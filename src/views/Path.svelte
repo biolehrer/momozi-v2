@@ -100,7 +100,7 @@
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/scenery'
   import { centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/roll'
-  import { WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
+  import { GROW_S, JOIN_S, WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
 
   const data = course.data!
 
@@ -340,8 +340,16 @@
   const momoAt = $derived(momoFrom ?? momoTarget)
   /** auf sehr niedrigen Rollen etwas kleiner, damit er nicht über den Rand ragt */
   const momoSize = $derived(paperH < 150 ? 40 : 50)
-  /** so lange springt Momo von einer Station zur nächsten (.momo-on) */
-  const MOMO_JUMP_MS = 700
+  /** so lange springt Momo von einer Station zur nächsten (.momo-on.jump) */
+  const MOMO_JUMP_MS = 560
+  /** Momo springt gerade in einem Bogen zur nächsten Station */
+  let momoJump = $state(false)
+  /** von der Station, auf der er sitzt (momoFrom), zur nächsten springen: in die Knie, Bogen, landen und nachfedern */
+  function jumpMomo() {
+    momoJump = true
+    momoFrom = null
+    setTimeout(() => (momoJump = false), MOMO_JUMP_MS + 260)
+  }
   function hopMomo() {
     momoHop = false
     requestAnimationFrame(() => (momoHop = true))
@@ -779,10 +787,8 @@
       }
       setTimeout(
         () => {
-          // Momo springt los, während sich der Weg tuscht, und das Bild läuft im selben Takt mit (so lange wie sein
-          // Sprung, .momo-on); gelandet hüpft er
-          momoFrom = null
-          setTimeout(hopMomo, 650)
+          // Momo springt in einem Bogen hinüber, während sich der Weg tuscht, und das Bild läuft im selben Takt mit
+          jumpMomo()
           // hat man inzwischen eine andere Station gewählt, bleibt sie gewählt
           if (selId !== closeId) return
           selId = null
@@ -806,9 +812,12 @@
       strip.scrollLeft = centerOn(from.x, strip.clientWidth, OFF)
       setTimeout(
         () => {
-          momoFrom = null
-          strip?.scrollTo({ left: centerOn(focusX(sel), strip.clientWidth, OFF), behavior: 'smooth' })
-          setTimeout(hopMomo, 650)
+          jumpMomo()
+          const s = strip
+          if (!s) return
+          const a = s.scrollLeft
+          const b = centerOn(focusX(sel), s.clientWidth, OFF)
+          void play(MOMO_JUMP_MS, (t) => (s.scrollLeft = a + (b - a) * t))
         },
         (timeline.trail + WALK_S * 0.5) * 1000,
       )
@@ -1064,6 +1073,8 @@
                       from={fresh.ringFrom.get(s.id) ?? (total === 1 ? 0 : undefined)}
                       delay={timeline.ring}
                       join={timeline.join}
+                      growS={GROW_S}
+                      joinS={JOIN_S}
                       size={72}
                       stroke={4}
                     /></span
@@ -1112,8 +1123,8 @@
               >
             {/if}
             {#if momoAt && !momoHidden && !(painting && view.id === paintUnit)}
-              <span class="momo-on" class:hop={momoHop} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (momoFrom ? (closing && !sunk ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
-                ><LiveMomo size={momoSize} /></span
+              <span class="momo-on" class:hop={momoHop} class:jump={momoJump} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (momoFrom ? (closing && !sunk ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
+                ><span class="momo-arc"><LiveMomo size={momoSize} /></span></span
               >
             {/if}
           </div>
@@ -2179,7 +2190,7 @@
     height: 72px;
     translate: -50% -50%;
     pointer-events: none;
-    animation: ring-sink 0.8s var(--pulse-delay, 0s) forwards;
+    animation: ring-sink 0.55s var(--pulse-delay, 0s) forwards;
   }
   @keyframes ring-sink {
     0% {
@@ -2187,8 +2198,8 @@
       opacity: 1;
       animation-timing-function: cubic-bezier(0.33, 0, 0.4, 1);
     }
-    32% {
-      scale: 1.08;
+    30% {
+      scale: 1.2;
       opacity: 1;
       animation-timing-function: cubic-bezier(0.6, 0, 0.85, 0.5);
     }
@@ -2201,7 +2212,7 @@
     }
   }
   .nd.closing .dot {
-    animation: dot-fill 0.4s var(--fall-delay, 0s) linear backwards;
+    animation: dot-fill 0.32s var(--fall-delay, 0s) linear backwards;
   }
   @keyframes dot-fill {
     0% {
@@ -2223,7 +2234,7 @@
       animation-timing-function: cubic-bezier(0.2, 0.6, 0.35, 1);
     }
     80% {
-      scale: 1.06;
+      scale: 1.12;
       background: var(--u);
       box-shadow:
         inset 0 0 0 32px var(--u),
@@ -2354,6 +2365,47 @@
   }
   .momo-on.hop {
     animation: hop 0.5s 2;
+  }
+  /* Sprung zur nächsten Station: Er geht kurz in die Knie, fliegt in einem Bogen (waagrecht gleichmäßig, senkrecht
+     erst steigend, dann fallend) und federt beim Landen nach; 0,56 s plus Landung (MOMO_JUMP_MS) */
+  .momo-on.jump {
+    transition:
+      left 0.56s cubic-bezier(0.45, 0, 0.55, 1) 0.08s,
+      top 0.56s cubic-bezier(0.45, 0, 0.55, 1) 0.08s;
+  }
+  .momo-arc {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform-origin: 50% 100%;
+  }
+  .momo-on.jump .momo-arc {
+    animation: momo-arc 0.82s linear;
+  }
+  @keyframes momo-arc {
+    0% {
+      transform: translateY(0) scale(1, 1);
+      animation-timing-function: ease-out;
+    }
+    10% {
+      transform: translateY(0) scale(1.1, 0.86);
+      animation-timing-function: cubic-bezier(0.2, 0.7, 0.4, 1);
+    }
+    44% {
+      transform: translateY(-58px) scale(0.95, 1.07);
+      animation-timing-function: cubic-bezier(0.6, 0, 0.8, 0.35);
+    }
+    78% {
+      transform: translateY(0) scale(1.12, 0.84);
+      animation-timing-function: ease-out;
+    }
+    89% {
+      transform: translateY(-6px) scale(0.98, 1.03);
+      animation-timing-function: ease-in;
+    }
+    100% {
+      transform: translateY(0) scale(1, 1);
+    }
   }
   @keyframes hop {
     0%,
