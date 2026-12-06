@@ -1,15 +1,23 @@
 import { describe, expect, it } from 'vitest'
 import {
+  allStages,
   answerRun,
+  checkDictation,
+  completesPath,
+  dictationAnswer,
+  dictationNote,
   doneCount,
   drillItems,
   emptyProgress,
   markStage,
+  mimicSyllables,
   nextStage,
   runFinished,
   runItem,
   runProgress,
   stageAfter,
+  sketchBigUrls,
+  stageSketches,
   startRun,
   syllableFilesFromWords,
   unitOf,
@@ -74,6 +82,41 @@ describe('drillItems', () => {
   it('liefert nichts ohne Aufnahmen', () => {
     expect(drillItems(stage, 8, makeRng(3), () => false)).toEqual([])
   })
+  it('mischt Diktate unter, ohne die Runde zu verlängern', () => {
+    for (const seed of [1, 2, 3]) {
+      const items = drillItems(stage, 6, makeRng(seed), () => true, 2)
+      expect(items).toHaveLength(6)
+      const d = items.filter((i) => i.kind === 'dictate')
+      expect(d).toHaveLength(2)
+      for (const i of d) expect(i.options).toEqual([])
+      for (let i = 1; i < items.length; i++) expect(items[i].say).not.toBe(items[i - 1].say)
+    }
+    // nur Silben mit Aufnahme
+    const only = drillItems(stage, 6, makeRng(4), (k) => k.startsWith('b'), 2).filter((i) => i.kind === 'dictate')
+    for (const i of only) expect(i.say.startsWith('b')).toBe(true)
+  })
+})
+
+describe('Diktat', () => {
+  it('erwartet die Silbe ohne Ton, ü als v nur mit Punkten', () => {
+    expect(dictationAnswer('lv3')).toBe('lv')
+    expect(dictationAnswer('ju2')).toBe('ju')
+    expect(checkDictation('lü', 'lv3')).toBe(true)
+    expect(checkDictation('LV ', 'lv3')).toBe(true)
+    expect(checkDictation('ju', 'ju2')).toBe(true)
+    expect(checkDictation('jv', 'ju2')).toBe(false)
+    expect(checkDictation('bai', 'pai2')).toBe(false)
+  })
+  it('erklärt typische Schreibfehler', () => {
+    expect(dictationNote('jü', 'ju2')).toBe('Nach j schreibt man ü ohne Punkte: ju.')
+    expect(dictationNote('yve', 'yue4')).toBe('Nach y schreibt man ü ohne Punkte: yue.')
+    expect(dictationNote('lu', 'lv3')).toBe('Nach l braucht ü seine Punkte, sonst wäre es u: lü.')
+    expect(dictationNote('guei', 'gui4')).toBe('Geschrieben wird die Kurzform: gui.')
+    expect(dictationNote('liou', 'liu2')).toBe('Geschrieben wird die Kurzform: liu.')
+    expect(dictationNote('duen', 'dun4')).toBe('Geschrieben wird die Kurzform: dun.')
+    expect(dictationNote('pai', 'bai2')).toBeNull()
+    expect(dictationNote('bai', 'bai2')).toBeNull()
+  })
 })
 
 describe('Ablauf einer Runde', () => {
@@ -112,6 +155,71 @@ describe('Lernstand', () => {
     expect(doneCount(file, p)).toBe(1)
     expect(unitOf(file, 'ai')?.id).toBe('f')
     expect(unitOf(file, 'alt')).toBeUndefined()
+  })
+
+  it('erkennt die Etappe, die den Pfad abschließt', () => {
+    const ids = allStages(file).map((s) => s.id)
+    const last = ids[ids.length - 1]
+    let p = emptyProgress()
+    for (const id of ids.slice(0, -1)) p = markStage(p, id, 1, 1)
+    expect(completesPath(file, p, last)).toBe(true)
+    // eine andere, schon geschaffte Etappe wiederholen schließt nichts ab
+    expect(completesPath(file, p, ids[0])).toBe(false)
+    // eine Lücke irgendwo: noch nicht fertig, gleich in welcher Reihenfolge
+    const gap = markStage(emptyProgress(), last, 1, 1)
+    expect(completesPath(file, gap, ids[0])).toBe(false)
+    // schon fertig: nicht noch einmal
+    expect(completesPath(file, markStage(p, last, 1, 2), last)).toBe(false)
+    expect(completesPath(file, p, 'gibt-es-nicht')).toBe(false)
+  })
+})
+
+describe('Mundskizzen', () => {
+  it('nimmt die Skizzen einer Etappe in ihrer Reihenfolge, unbekannte fallen weg', () => {
+    const sketches = [
+      { id: 'zh', title: '{zh}', text: 'a' },
+      { id: 'zcs', title: '{z}', text: 'b' },
+    ] as const
+    expect(stageSketches({ sketches: [...sketches] }, { sketches: ['zcs', 'gibtsnicht', 'zh'] }).map((k) => k.id)).toEqual(['zcs', 'zh'])
+    expect(stageSketches({}, { sketches: ['zh'] })).toEqual([])
+    expect(stageSketches({ sketches: [...sketches] }, {})).toEqual([])
+  })
+
+  it('zeigt Streifen groß Laut für Laut, andere Skizzen ganz', () => {
+    expect(sketchBigUrls('jqx', '/b/')).toEqual(['/b/pinyin/mund/jqx-1.svg', '/b/pinyin/mund/jqx-2.svg', '/b/pinyin/mund/jqx-3.svg'])
+    expect(sketchBigUrls('bp')).toEqual(['/pinyin/mund/bp.svg'])
+  })
+})
+
+describe('Nachsprechen', () => {
+  const stage = (over: Partial<PinyinStage>): PinyinStage => ({
+    id: 'x',
+    title: 'X',
+    glyph: 'x',
+    goal: 'Ziel.',
+    listen: [],
+    sounds: [
+      { sound: 'zh', text: 'a', examples: ['zhi1', 'zhong1'] },
+      { sound: 'z', text: 'b', examples: ['zi4', 'zhi1'] },
+      { sound: 'r', text: 'c', examples: ['ri4'] },
+    ],
+    ...over,
+  })
+
+  it('nimmt je Laut die erste brauchbare Beispielsilbe, keine doppelt', () => {
+    const usable = (k: string) => k !== 'zhi1' && k !== 'ri4'
+    expect(mimicSyllables(stage({}), usable)).toEqual([
+      { sound: 'zh', key: 'zhong1' },
+      { sound: 'z', key: 'zi4' },
+    ])
+    const all = () => true
+    expect(mimicSyllables(stage({ sounds: [stage({}).sounds[0], { sound: 'zh2', text: 'd', examples: ['zhi1'] }] }), all)).toEqual([
+      { sound: 'zh', key: 'zhi1' },
+    ])
+  })
+
+  it('lässt die Schreib-Etappen aus', () => {
+    expect(mimicSyllables(stage({ spell: [{ say: 'zi4', wrong: ['zii4'] }] }), () => true)).toEqual([])
   })
 })
 

@@ -37,6 +37,8 @@ export interface PinyinStage {
   /** Erklärung vor den Lauten, optional */
   intro?: string
   sounds: PinyinSound[]
+  /** Mundskizzen zu dieser Etappe (ids aus `sketches` der Datei), über den Lauten */
+  sketches?: string[]
   /** Hinweis am Ende, optional */
   tip?: string
   /** Gruppen ähnlicher Silben im selben Ton: eine erklingt, man wählt, welche */
@@ -55,7 +57,41 @@ export interface PinyinUnit {
 export interface PinyinFile {
   reviewed?: Reviewed
   intro: string[]
+  /** Mundskizzen (Bilder: public/pinyin/mund/<id>.svg), in den Etappen über `sketches` gezeigt */
+  sketches?: MouthSketch[]
   units: PinyinUnit[]
+}
+
+/**
+ * Mundskizze: Kopf im Schnitt (Zunge, Luft) oder Lippen von vorn, gezeichnet von scripts/pinyin/mundskizzen.py.
+ * Titel und Text ausgezeichnet wie die Aussprachehilfen (lib/sound-hint.ts).
+ */
+export interface MouthSketch {
+  id: MouthSketchId
+  title: string
+  text: string
+}
+
+/** die Skizzen, die es als Bild gibt */
+export const MOUTH_SKETCHES = ['bp', 'jqx', 'zh', 'zcs', 'iue'] as const
+export type MouthSketchId = (typeof MOUTH_SKETCHES)[number]
+
+/** Skizzen mit einem Bild je Laut (drei nebeneinander); groß zeigt die App sie einzeln untereinander */
+export const SKETCH_PANELS: Readonly<Partial<Record<MouthSketchId, number>>> = { jqx: 3, zh: 3, zcs: 3 }
+
+/** Adresse des Bilds einer Mundskizze, mit `panel` (1, 2, …) das Bild eines einzelnen Lauts */
+export const sketchUrl = (id: string, base = '/', panel?: number) => `${base}pinyin/mund/${id}${panel ? `-${panel}` : ''}.svg`
+
+/** Bilder, die groß erscheinen: die einzelnen Laute, sonst das ganze Bild */
+export function sketchBigUrls(id: MouthSketchId, base = '/'): string[] {
+  const n = SKETCH_PANELS[id] ?? 0
+  return n ? Array.from({ length: n }, (_, i) => sketchUrl(id, base, i + 1)) : [sketchUrl(id, base)]
+}
+
+/** Skizzen einer Etappe in ihrer Reihenfolge (unbekannte ids fallen weg) */
+export function stageSketches(file: Pick<PinyinFile, 'sketches'>, stage: Pick<PinyinStage, 'sketches'>): MouthSketch[] {
+  const all = file.sketches ?? []
+  return (stage.sketches ?? []).flatMap((id) => all.filter((k) => k.id === id))
 }
 
 /** eine Aufgabe der Runde */
@@ -64,7 +100,39 @@ export interface DrillItem {
   say: string
   /** zur Wahl, darunter `say` */
   options: string[]
-  kind: 'listen' | 'spell'
+  /** listen: ähnliche Silben zur Wahl; spell: Schreibweisen zur Wahl; dictate: selbst tippen (ohne Ton, `options` leer) */
+  kind: 'listen' | 'spell' | 'dictate'
+}
+
+/** so viele Diktat-Aufgaben mischt eine Runde unter die übrigen */
+export const DICTATE_PER_ROUND = 2
+
+/** was man beim Diktat tippt: die Silbe ohne Ton, ü als v nur dort, wo Punkte geschrieben werden (lv, nve, aber ju) */
+export function dictationAnswer(key: string): string {
+  return key.replace(/[1-5]$/, '')
+}
+
+/** Eingabe vereinheitlichen: klein, ü als v, ohne Leerzeichen und Apostroph */
+export function normalizeTyped(typed: string): string {
+  return typed.toLowerCase().replace(/ü/g, 'v').replace(/[\s']/g, '')
+}
+
+export const checkDictation = (typed: string, key: string): boolean => normalizeTyped(typed) === dictationAnswer(key)
+
+/**
+ * Hinweis zu typischen Schreibfehlern beim Diktat (nur wenn der Laut stimmte, die Schreibweise aber nicht): ü mit
+ * Punkten nach j, q, x, y; ü ohne Punkte nach l und n; die volle statt der kurzen Form (guei statt gui). null: kein
+ * solcher Fehler.
+ */
+export function dictationNote(typed: string, key: string): string | null {
+  const t = normalizeTyped(typed)
+  const a = dictationAnswer(key)
+  if (!t || t === a) return null
+  if (/^[jqxy]/.test(a) && t === a.replace(/^([jqxy])u/, '$1v')) return `Nach ${a[0]} schreibt man ü ohne Punkte: ${a.replace('v', 'ü')}.`
+  if (/^[ln]v/.test(a) && t === a.replace('v', 'u')) return `Nach ${a[0]} braucht ü seine Punkte, sonst wäre es u: ${a.replace('v', 'ü')}.`
+  const long = a.replace(/ui$/, 'uei').replace(/iu$/, 'iou').replace(/un$/, 'uen')
+  if (long !== a && t === long) return `Geschrieben wird die Kurzform: ${a}.`
+  return null
 }
 
 /** so viele Aufgaben hat eine Runde höchstens */
@@ -76,9 +144,9 @@ export const MIN_ROUND = 3
  * Aufgaben einer Runde: bis zu n, reihum aus den Hörgruppen und Schreibaufgaben gezogen, damit möglichst viele
  * verschiedene Gegensätze drankommen. Nur Silben, die `usable` zulässt (eine Aufnahme haben), können erklingen; die
  * anderen stehen trotzdem zur Wahl. Dieselbe Silbe kommt erst wieder, wenn alle anderen dran waren, und nie zweimal
- * hintereinander.
+ * hintereinander. `dictate`: so viele Aufgaben davon sind ein Diktat (Silbe hören, selbst tippen).
  */
-export function drillItems(stage: PinyinStage, n: number, rng: Rng, usable: (key: string) => boolean): DrillItem[] {
+export function drillItems(stage: PinyinStage, n: number, rng: Rng, usable: (key: string) => boolean, dictate = 0): DrillItem[] {
   const pools: DrillItem[][] = []
   for (const group of stage.listen) {
     const items = group.filter(usable).map((say) => ({ say, options: group, kind: 'listen' as const }))
@@ -102,6 +170,13 @@ export function drillItems(stage: PinyinStage, n: number, rng: Rng, usable: (key
     }
     order = shuffle(order, rng)
   }
+  // Diktat: Silben der Etappe selbst tippen, am liebsten welche, die in der Runde noch nicht erklingen; sie ersetzen
+  // die letzten gezogenen Aufgaben, damit die Runde nicht länger wird
+  const candidates = [...new Set([...stage.listen.flat(), ...(stage.spell ?? []).map((sp) => sp.say)])].filter(usable)
+  const fresh = shuffle(candidates.filter((k) => !used.has(k)), rng)
+  const picks = [...fresh, ...shuffle(candidates.filter((k) => used.has(k)), rng)].slice(0, Math.min(dictate, n))
+  if (picks.length) out.splice(Math.max(0, Math.min(out.length, n - picks.length)))
+  for (const say of picks) out.push({ say, options: [], kind: 'dictate' })
   return spreadRepeats(shuffle(out, rng))
 }
 
@@ -199,6 +274,39 @@ export function doneCount(file: StageFile<{ id: string }>, p: PinyinProgress): n
 /** erste Etappe, die noch nicht geschafft ist (undefined: alle geschafft) */
 export function nextStage<S extends { id: string } = PinyinStage>(file: StageFile<S>, p: PinyinProgress): S | undefined {
   return allStages(file).find((s) => !p.stages[s.id])
+}
+
+/**
+ * Schließt `id` den Pfad ab? Wahr, wenn die Etappe vorher noch offen war und alle anderen schon geschafft sind: Dann
+ * kommt am Ende der Runde das Siegel des Pfads (components/StagePath.svelte, `seal`). Eine Wiederholung zählt nicht.
+ */
+export function completesPath(file: StageFile<{ id: string }>, before: PinyinProgress, id: string): boolean {
+  const all = allStages(file)
+  return !before.stages[id] && all.some((s) => s.id === id) && all.every((s) => s.id === id || !!before.stages[s.id])
+}
+
+/** Siegel am Ende der kurzen Pfade: ein Zeichen aus dem chinesischen Wort für den Bereich (拼音 pīnyīn, 声调 shēngdiào) */
+export const PATH_SEALS = {
+  pinyin: { hanzi: '拼', name: 'Pinyin' },
+  tones: { hanzi: '声', name: 'Töne' },
+} as const
+
+/**
+ * Silben zum Nachsprechen in einer Etappe (components/pinyin/SyllableMimic.svelte): je Laut die erste Beispielsilbe,
+ * deren Aufnahme taugt (`usable`), in der Reihenfolge der Laute. Die Schreib-Etappen (mit `spell`) haben keine: Dort
+ * geht es um die Schrift, nicht um den Klang.
+ */
+export function mimicSyllables(stage: PinyinStage, usable: (key: string) => boolean): { sound: string; key: string }[] {
+  if (stage.spell?.length) return []
+  const out: { sound: string; key: string }[] = []
+  const seen = new Set<string>()
+  for (const s of stage.sounds) {
+    const key = s.examples.find((k) => usable(k) && !seen.has(k))
+    if (!key) continue
+    seen.add(key)
+    out.push({ sound: s.sound, key })
+  }
+  return out
 }
 
 /** Etappe nach `id` im Pfad */

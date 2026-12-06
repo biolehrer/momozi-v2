@@ -96,6 +96,9 @@
   import { greetDue, type MomoHintId } from '../lib/momo/hints'
   import { momo, queueMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
+  import { playSfx } from '../lib/audio.svelte'
+  import { cuesOn, stampCue } from '../lib/cues'
+  import { rollSfx } from '../lib/sounds'
   import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/scenery'
@@ -372,13 +375,18 @@
   }
   function play(ms: number, step: (t: number) => void): Promise<void> {
     skipping = false
-    return new Promise((done) => {
+    // Klang der Rolle (lib/sounds.ts, Seide); übersprungen: rasch ausblenden
+    const sound = cuesOn() ? playSfx(rollSfx(ms / 1000)) : null
+    return new Promise<void>((done) => {
       const t0 = performance.now()
       const f = (now: number) => {
         const t = skipping ? 1 : Math.min(1, (now - t0) / ms)
         step(easeInOut(t))
         if (t < 1) frame = requestAnimationFrame(f)
-        else done()
+        else {
+          if (skipping) sound?.stop()
+          done()
+        }
       }
       frame = requestAnimationFrame(f)
     })
@@ -445,6 +453,8 @@
     busy = true
     strip.scrollLeft = strip.scrollWidth
     stampSeal = true
+    // Stempel, wenn das Siegel aufkommt (RollSeal: 60 % von 0,7 s)
+    stampCue(reduce() ? 0 : 0.42)
     // Momo springt vom Test hinüber zum Siegel
     const l = layout
     if (l && !reduce()) {

@@ -14,9 +14,9 @@
   // gleich getippten Abwandlungen). Gewertet wird wie beim Satzbau (checkBuild): Andere richtige Wortstellungen zählen als
   // „Auch richtig“. Satzzeichen tippt man nicht; das am Ende steht blass hinter der Antwort.
   // Am Rechner tippt man direkt: Buchstaben, ü, ', Löschtaste, Leertaste, 1–9 (Zeichen der Leiste), Enter (prüfen). Die Tastatur steht unten fest; ein Platzhalter
-  // gleicher Höhe hält den Inhalt darüber frei. Die Löschtaste wiederholt, solange man sie hält.
-  import { onDestroy, onMount } from 'svelte'
-  import Icon from '../Icon.svelte'
+  // gleicher Höhe hält den Inhalt darüber frei. Die Tastatur selbst ist components/LetterKeys.svelte (auch im Pinyin-Diktat).
+  import { onMount } from 'svelte'
+  import LetterKeys from '../LetterKeys.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey } from '../../lib/audio.svelte'
   import { mayListen } from '../../lib/listen-limit.svelte'
@@ -31,7 +31,6 @@
     imeCandidates,
     imeTarget,
     judgeTyped,
-    KEYBOARD_ROWS,
     takeAllFirst,
     segmentPinyin,
     takeCandidate,
@@ -42,7 +41,6 @@
   import { isTimeOrder } from '../../lib/lesson/time-order'
   import { meaningRules, splitIntoWords, typingIndex } from '../../lib/lesson/typing'
   import { progress } from '../../lib/progress.svelte'
-  import { app } from '../../lib/state.svelte'
   import type { Word } from '../../lib/types'
 
   type TypeEx = Extract<Exercise, { kind: 'type' | 'type-sentence' }>
@@ -57,8 +55,6 @@
      */
     onresult: (correct: boolean, detail: { typed: string; alt?: boolean; note?: string; marks?: number[] }) => void
   } = $props()
-
-  const ROWS = $derived(KEYBOARD_ROWS[app.settings.keyboard] ?? KEYBOARD_ROWS.qwertz)
 
   const data = course.data!
   const index = typingIndex(data.words, data.wordLevel)
@@ -164,7 +160,7 @@
   }
 
   function finish(answer: string) {
-    stopRepeat()
+    keys?.stopRepeat()
     if (s) return finishSentence(s, answer)
     result = judgeTyped(answer, w!.s, rules?.alternatives)
     const ok = result !== 'wrong'
@@ -184,26 +180,8 @@
     onresult(true, { typed: answer, note, marks })
   }
 
-  // Löschtaste halten: nach einer kurzen Pause wiederholt sie
-  let repeat: ReturnType<typeof setTimeout> | undefined
-  function startRepeat(e: PointerEvent) {
-    e.preventDefault()
-    erase()
-    stopRepeat()
-    const again = (ms: number) => {
-      repeat = setTimeout(() => {
-        if (!buf && !committed) return stopRepeat()
-        erase()
-        again(70)
-      }, ms)
-    }
-    again(450)
-  }
-  function stopRepeat() {
-    clearTimeout(repeat)
-    repeat = undefined
-  }
-  onDestroy(stopRepeat)
+  /** die Tastatur (hält das Weiterlöschen an, sobald die Antwort steht) */
+  let keys = $state<LetterKeys>()
 
   function onkeydown(e: KeyboardEvent) {
     if (result || e.ctrlKey || e.metaKey || e.altKey) return
@@ -264,40 +242,15 @@
         <span class="hint">{hint}</span>
       {/each}
     </div>
-    <div class="kb" role="group" aria-label="Tastatur">
-      {#each ROWS as row, r (row)}
-        <div class="row" class:mid={r === 1}>
-          {#each row as k (k)}
-            <button class="k" disabled={!!result} aria-label={k === 'v' ? 'v (für ü)' : k} onmousedown={noFocus} onclick={() => press(k)}>
-              {k}{#if k === 'v'}<small aria-hidden="true">ü</small>{/if}
-            </button>
-          {/each}
-          {#if r === 2}
-            <button
-              class="k fn"
-              aria-label="Löschen"
-              disabled={!!result}
-              onpointerdown={startRepeat}
-              onpointerup={stopRepeat}
-              onpointerleave={stopRepeat}
-              onpointercancel={stopRepeat}
-              oncontextmenu={(e) => e.preventDefault()}
-              onclick={(e) => {
-                // nur Tastatur (Enter/Leertaste auf der fokussierten Taste); Finger und Maus löschen schon beim Drücken
-                if (e.detail === 0) erase()
-              }}><Icon name="backspace" size={22} stroke={1.8} /></button
-            >
-          {/if}
-        </div>
-      {/each}
-      <div class="row">
+    <LetterKeys bind:this={keys} disabled={!!result} onkey={press} onerase={erase} canErase={() => !!buf || !!committed}>
+      {#snippet bottom()}
         <button class="k fn" aria-label="Silben trennen" disabled={!!result} onmousedown={noFocus} onclick={() => press("'")}>'</button>
         <button class="k space" aria-label="Leertaste: ersten Vorschlag nehmen" disabled={!!result} onmousedown={noFocus} onclick={space}
           >Leertaste</button
         >
         <button class="k go" aria-disabled={!canCheck} disabled={!!result} onmousedown={noFocus} onclick={check}>Prüfen</button>
-      </div>
-    </div>
+      {/snippet}
+    </LetterKeys>
   </div>
 </div>
 
@@ -468,81 +421,10 @@
     font-size: 0.9rem;
     color: var(--muted);
   }
-  .kb {
-    display: grid;
-    gap: 8px;
-    padding: 8px 4px calc(8px + var(--safe-bottom));
-  }
-  .row {
-    display: flex;
-    justify-content: center;
-    gap: 5px;
-  }
-  .row.mid {
-    padding: 0 5%;
-  }
-  .k {
-    flex: 1;
-    min-width: 0;
-    height: 44px;
-    position: relative;
-    padding: 0;
-    border: none;
-    border-radius: 7px;
-    background: var(--surface);
-    color: var(--ink);
-    box-shadow: 0 1px 0 var(--line);
-    font: 400 1.3rem/1 var(--font);
-    cursor: pointer;
-    touch-action: manipulation;
-  }
-  .k:active:not(:disabled) {
-    background: var(--line);
-  }
-  .k:disabled {
-    color: var(--ink);
-    cursor: default;
-  }
-  .k small {
-    position: absolute;
-    top: 3px;
-    right: 5px;
-    font-size: 0.7rem;
-    color: var(--muted);
-  }
-  .k.fn {
-    flex: 1.5;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--line);
-  }
-  .k.space {
-    flex: 4;
-    font-size: 0.95rem;
-    color: var(--muted);
-  }
-  .k.go {
-    flex: 2.5;
-    background: var(--accent);
-    color: var(--accent-ink);
-    font-weight: 700;
-    font-size: 1.05rem;
-  }
-  .k.go[aria-disabled='true'] {
-    opacity: 0.45;
-  }
   /* niedrige Bildschirme (kleines iPhone im Browser): flachere Tasten */
   @media (max-height: 640px) {
     .cands {
       height: 44px;
-    }
-    .kb {
-      gap: 6px;
-      padding-top: 6px;
-    }
-    .k {
-      height: 38px;
     }
     .typed {
       min-height: 56px;

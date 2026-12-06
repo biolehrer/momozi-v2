@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { MOUTH_SKETCHES, sketchBigUrls, sketchUrl } from '../../src/lib/pinyin-course'
 import { checkPinyin } from './pinyin-rules'
 
 const TODAY = '2026-12-06'
@@ -16,6 +17,16 @@ function problemsAfter(change: (d: ReturnType<typeof real>) => void): string[] {
 describe('checkPinyin', () => {
   it('lässt die echte Datei durch', () => {
     expect(checkPinyin('pinyin.json', real(), TODAY).problems).toEqual([])
+  })
+
+  it('lässt nur gezeichnete Mundskizzen zu, jede in einer Etappe, mit Bild', () => {
+    expect(problemsAfter((d) => (d.sketches[0].id = 'xyz')).join()).toMatch(/eine der Skizzen/)
+    expect(problemsAfter((d) => d.sketches.push({ ...d.sketches[0] })).join()).toMatch(/doppelt/)
+    expect(problemsAfter((d) => (d.units[0].stages[0].sketches = ['gibtsnicht'])).join()).toMatch(/steht nicht unter/)
+    expect(problemsAfter((d) => delete d.units[0].stages[0].sketches).join()).toMatch(/kommt in keiner Etappe vor/)
+    expect(problemsAfter((d) => (d.sketches[0].text = 'Bei b bleibt es ruhig.')).join()).toMatch(/nicht ausgezeichnet: b/)
+    const pub = path.resolve(import.meta.dirname, '../../public')
+    for (const id of MOUTH_SKETCHES) for (const url of [sketchUrl(id), ...sketchBigUrls(id)]) expect(fs.existsSync(pub + url), url).toBe(true)
   })
 
   it('verlangt einen Prüfvermerk', () => {

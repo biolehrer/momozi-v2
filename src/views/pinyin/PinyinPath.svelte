@@ -5,7 +5,7 @@
   import Icon from '../../components/Icon.svelte'
   import SoundHint from '../../components/SoundHint.svelte'
   import StagePath from '../../components/StagePath.svelte'
-  import type { PinyinFile } from '../../lib/pinyin-course'
+  import { PATH_SEALS, type PinyinFile } from '../../lib/pinyin-course'
   import { loadPinyinProgress, pinyinProgress } from '../../lib/pinyin-progress.svelte'
   import { go } from '../../lib/router.svelte'
 
@@ -18,6 +18,7 @@
   load={loadPinyinProgress}
   href={(id) => `/pinyin/etappe?id=${id}`}
   introTitle="Was ist Pinyin?"
+  seal={PATH_SEALS.pinyin}
 >
   {#snippet intro()}
     {#each file.intro as p, i (i)}<p><SoundHint text={p} /></p>{/each}

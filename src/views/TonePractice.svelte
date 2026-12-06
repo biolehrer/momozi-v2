@@ -8,6 +8,9 @@
   // Tonpaare (auch nur ein Teil davon, etwa Wörter mit 不 und 一), „Hör den Unterschied“ (ein Wort aus einem Wortpaar
   // wie 买/卖 erklingt, man wählt es) oder „Wo steht das Tonzeichen?“ (Silbe und Ton gegeben, die richtige Schreibweise
   // wählen; geht auch ohne Ton). Am Ende hakt sie die Etappe ab und führt zur nächsten.
+  // Verwechslungen (lib/tone-confusions.ts): Jede Runde meldet ihre Antworten (einzelne Töne, beide Silben der Tonpaare,
+  // Wortpaare); hält jemand zwei Töne oft füreinander, bietet der Abschluss eine gezielte Runde nur mit diesen beiden an
+  // (#/toene-ueben?verwechslung=2-3). Nach einem falschen Ton sagt ein Satz, woran man die beiden unterscheidet.
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import FeedbackSheet from '../components/FeedbackSheet.svelte'
@@ -23,7 +26,7 @@
   import { shortMeaning } from '../lib/lesson/distractors'
   import { numSyllableToMarked } from '../lib/pinyin'
   import { makeRng, seedFrom } from '../lib/rng'
-  import { allStages, stageAfter } from '../lib/pinyin-course'
+  import { allStages, completesPath, PATH_SEALS, stageAfter } from '../lib/pinyin-course'
   import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { learnedNow, streak, streakStep } from '../lib/streak.svelte'
@@ -53,7 +56,10 @@
     type NearTones,
     type PairTones,
   } from '../lib/tone-pairs'
-  import { finishToneStage } from '../lib/tone-progress.svelte'
+  import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions, toneProgress } from '../lib/tone-progress.svelte'
+  import RollSeal from '../components/RollSeal.svelte'
+  import { stampCue } from '../lib/cues'
+  import { confusionRound, parsePair, topConfusion, type ToneAnswer } from '../lib/tone-confusions'
   import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tone-stages'
   import { shuffle } from '../lib/rng'
 
@@ -66,7 +72,15 @@
   /** Etappe unter „Töne“, deren Runde das ist (sonst die freie Übung aus der Übersicht) */
   const stage = allStages({ units }).find((s) => s.id === route.query.get('etappe'))
   const after = stage ? stageAfter({ units }, stage.id) : undefined
-  const kind: ToneDrillKind = stage?.drill ?? (route.query.get('art') === 'paare' ? 'pairs' : 'tones')
+  /** gezielte Runde zu zwei oft verwechselten Tönen (#/toene-ueben?verwechslung=2-3): nur Einsilber dieser Töne, nur sie zur Wahl */
+  const confusion = stage ? null : parsePair(route.query.get('verwechslung'))
+  const kind: ToneDrillKind = stage?.drill ?? (route.query.get('art') === 'paare' && !confusion ? 'pairs' : 'tones')
+  /** Töne zur Wahl bei einzelnen Silben */
+  const toneChoices: readonly ToneNumber[] = confusion ?? CHOICES
+  /** Antworten der Runde für die Verwechslungen (gespeichert am Ende, lib/tone-confusions.ts) */
+  let answers: ToneAnswer[] = []
+  /** auffälligstes Paar nach dieser Runde (Angebot im Abschluss) */
+  let confusedAfter = $state.raw<readonly [ToneNumber, ToneNumber] | null>(null)
   /** Tonpaare statt einzelner Silben */
   const pairs = kind === 'pairs'
   /** Wahl zwischen Wörtern (Wortpaar) oder Schreibweisen (Tonzeichen) statt zwischen Tönen */
@@ -80,6 +94,8 @@
   let chosen = $state<ToneNumber | null>(null)
   let chosenAt = 0
   let finished = $state(false)
+  /** diese Runde hat die letzte offene Etappe unter „Töne“ geschafft: Siegel des Pfads im Abschluss */
+  let pathSealed = $state(false)
   let streakStarted = $state(false)
   // Tonpaare: geprüfte Aufnahme je Wort (Hauptstimme oder gewählte, Töne ohne klaren Unterschied), Möglichkeiten der
   // aktuellen Aufgabe und die gewählte
@@ -118,7 +134,10 @@
       keys = pairRound(pool, ROUND, rng, undefined, (k) => levelWeight(data.wordLevel.get(k)), stage?.pool ? 1 : undefined)
     } else if (kind === 'contrast') keys = audio.ready ? contrastRound(data.tones?.contrasts ?? [], ROUND, rng, hasWordAudio) : []
     else if (kind === 'marks') keys = markRound(data.tones?.practice ?? [], ROUND, rng)
+    else if (confusion) keys = audio.ready ? confusionRound(data.tones?.practice ?? [], confusion, ROUND, rng, hasWordAudio) : []
     else keys = audio.ready ? toneRound(data.tones?.practice ?? [], ROUND, rng, hasWordAudio) : []
+    answers = []
+    confusedAfter = null
     drill = startDrill(keys)
     finished = false
     chosen = null
@@ -165,6 +184,7 @@
     chosenAt = performance.now()
     haptic(t === tone ? 'good' : 'bad')
     drill = answerDrill(drill, t === tone)
+    answers.push({ target: tone, picked: t })
     // Falsch: das Wort gleich noch einmal hören, jetzt mit dem richtigen Ton vor Augen
     if (t !== tone && current && app.settings.autoplay) playKey(current)
   }
@@ -181,6 +201,7 @@
       { tone: answer[0], right: o[0] === answer[0] },
       { tone: answer[1], right: o[1] === answer[1] },
     ])
+    answers.push({ target: answer[0], picked: o[0] }, { target: answer[1], picked: o[1] })
     if (!ok && current && app.settings.autoplay) play(current)
   }
 
@@ -192,6 +213,9 @@
     chosenAt = performance.now()
     haptic(ok ? 'good' : 'bad')
     drill = answerDrill(drill, ok, kind === 'marks' ? [] : undefined)
+    // Wortpaar: Die beiden Wörter unterscheiden sich nur im Ton, also zählt die Wahl wie eine Wahl zwischen Tönen
+    const [target, chosenTone] = [singleTone(current), singleTone(choiceList[i])]
+    if (kind === 'contrast' && target && chosenTone) answers.push({ target, picked: chosenTone })
     if (!ok && app.settings.autoplay && hasWordAudio(current)) play(current)
   }
 
@@ -211,9 +235,16 @@
   async function finish() {
     stopAudio()
     streakStarted = !streak.today
+    if (stage) {
+      await loadToneProgress().catch(() => {})
+      pathSealed = completesPath({ units }, toneProgress.value, stage.id)
+      // Stempel, wenn das Siegel aufkommt (RollSeal: 60 % von 0,7 s)
+      if (pathSealed) stampCue(0.42)
+    }
     finished = true
     const score = drill?.total ? drill.firstRight / drill.total : 0
-    await Promise.all([learnedNow(), stage ? finishToneStage(stage.id, score) : null]).catch(() => {})
+    await Promise.all([learnedNow(), stage ? finishToneStage(stage.id, score) : null, recordToneAnswers(answers)]).catch(() => {})
+    confusedAfter = topConfusion(toneConfusions.value)
   }
 
   function leave() {
@@ -234,7 +265,7 @@
     if (!answered && n >= 1 && n <= 4) {
       if (pairs) pick(n - 1)
       else if (listChoice) pickChoice(n - 1)
-      else choose(n as ToneNumber)
+      else if (toneChoices.includes(n as ToneNumber)) choose(n as ToneNumber)
     }
     // kurz warten, damit dieselbe Taste nicht gleich die Rückmeldung überspringt
     else if (answered && e.key === 'Enter' && !e.repeat && performance.now() - chosenAt > 150) {
@@ -251,6 +282,11 @@
         : chosen !== null && chosen === tone,
   )
   const choiceWord = (k: string) => data.words.get(k)
+  /** Hinweis, woran man zwei Töne unterscheidet (content/toene.json, confusions) */
+  const confusionText = (a: ToneNumber, b: ToneNumber) =>
+    data.tones?.confusions?.find((c) => c.tones[0] === Math.min(a, b) && c.tones[1] === Math.max(a, b))?.text
+  /** einzelne Silbe falsch: woran man den gewählten vom richtigen Ton unterscheidet */
+  const toneHint = $derived(chosen && tone && chosen !== tone && tone !== 5 && chosen !== 5 ? confusionText(tone, chosen) : undefined)
   const notes = $derived(
     pairs && current && word && answer && picked !== null ? pairNotes(current, word, answer, options[picked] ?? null) : [],
   )
@@ -258,7 +294,7 @@
 
 <svelte:window {onkeydown} />
 
-<svelte:head><title>{stage ? `${stage.title} – Töne` : pairs ? 'Tonpaare üben' : 'Töne üben'} – Momozì 2</title></svelte:head>
+<svelte:head><title>{stage ? `${stage.title} – Töne` : confusion ? `${confusion[0]}. und ${confusion[1]}. Ton – Töne` : pairs ? 'Tonpaare üben' : 'Töne üben'} – Momozì 2</title></svelte:head>
 
 <div class="drill">
   <div class="top">
@@ -282,8 +318,14 @@
       <p class="muted center loading">Übung wird vorbereitet …</p>
     {:else if finished}
       <div class="done">
-        <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
-        <h1>{stage ? 'Etappe geschafft!' : 'Runde geschafft!'}</h1>
+        {#if pathSealed}
+          <span class="path-seal"><RollSeal hanzi={PATH_SEALS.tones.hanzi} sealed fresh /></span>
+          <h1>Töne geschafft!</h1>
+          <p class="muted">Alle Etappen sind abgehakt. Das Siegel steht jetzt am Ende des Pfads.</p>
+        {:else}
+          <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
+          <h1>{stage ? 'Etappe geschafft!' : 'Runde geschafft!'}</h1>
+        {/if}
         <p class="muted">Beim ersten Versuch richtig: {drill.firstRight} von {drill.total}</p>
         <div class="scores">
           {#each SCORED as t (t)}
@@ -297,6 +339,19 @@
             {/if}
           {/each}
         </div>
+        <!-- oft verwechselte Töne: gezielte Runde anbieten (nach einer gezielten Runde nur ein anderes Paar; dasselbe
+             bringt „Noch eine Runde“) -->
+        {#if confusedAfter && !(confusion && confusion[0] === confusedAfter[0] && confusion[1] === confusedAfter[1])}
+          {@const [a, b] = confusedAfter}
+          <button class="confused" onclick={() => go(`/toene-ueben?verwechslung=${a}-${b}`, { replace: true })}>
+            <span class="curves" aria-hidden="true"><ToneContour tone={a} size={34} /><ToneContour tone={b} size={34} /></span>
+            <span class="c-text">
+              <span class="c-title">Oft verwechselt: {a}. und {b}. Ton</span>
+              <span class="muted small">{confusionText(a, b) ?? 'Eine kurze Runde nur mit diesen beiden'}</span>
+            </span>
+            <Icon name="chevron" size={18} />
+          </button>
+        {/if}
         <!-- die Serie nur, wenn sie mit dieser Runde gewachsen ist (erste Übung des Tages) -->
         {#if streakStarted}
           <div class="streak ignite streak-pop" style="--pop-delay: 0.45s">
@@ -423,15 +478,15 @@
     {:else if tone}
       {#key step}
         <div class="ex card-in">
-          <p class="ex-label">Welchen Ton hörst du?</p>
+          <p class="ex-label">{confusion ? `${confusion[0]}. oder ${confusion[1]}. Ton?` : 'Welchen Ton hörst du?'}</p>
           <div class="prompt">
             <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(current!)} active={audio.playing === current} />
             <p class="syllable" class:revealed={!!chosen}>
               {#if chosen}<span class="tone{tone}">{withTone(tone)}</span>{:else}{withTone(5)}{/if}
             </p>
           </div>
-          <div class="choices">
-            {#each CHOICES as t (t)}
+          <div class="choices" class:two={toneChoices.length === 2}>
+            {#each toneChoices as t (t)}
               <button
                 class="option choice"
                 class:good={!!chosen && t === tone}
@@ -475,6 +530,7 @@
       </div>
       {#each notes as note, i (i)}<p class="fb-note">{note}</p>{/each}
       {#if kind === 'marks' && current}<p class="fb-note">{markRule(syllablesOfKey(current)[0] ?? '')}</p>{/if}
+      {#if toneHint}<p class="fb-note">{toneHint}</p>{/if}
     </FeedbackSheet>
   {/if}
 </div>
@@ -573,6 +629,36 @@
     white-space: nowrap;
   }
   /* Wortpaar: Zeichen groß, darunter Pinyin und Bedeutung; Tonzeichen: Silbe ohne Ton und der Ton */
+  .confused {
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 14px;
+    background: var(--surface);
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .confused .curves {
+    display: inline-flex;
+    gap: 2px;
+  }
+  .confused .c-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .confused .c-title {
+    font-weight: 700;
+  }
   .choices.two {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -642,6 +728,10 @@
     margin: 0;
   }
   /* Siegel wie am Ende einer Lektion (components/lesson/Done.svelte) */
+  .path-seal {
+    width: 124px;
+    height: 124px;
+  }
   .seal {
     width: 116px;
     height: 116px;

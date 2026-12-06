@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { makeRng } from './rng.ts'
-import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool } from './tone-stages.ts'
+import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, speakWords } from './tone-stages.ts'
 import { pairOptions } from './tone-pairs.ts'
 
 const PAIRS = [
@@ -95,5 +95,20 @@ describe('firstTonesFor', () => {
       expect(opts).toHaveLength(4)
       for (const o of opts) expect([2, 4]).toContain(o[0])
     }
+  })
+})
+
+describe('speakWords', () => {
+  const keys = ['他|ta1', '书|shu1', '今天|jin1 tian1', '人|ren2', '我|wo3', '你|ni3', '吗|ma5']
+  it('nimmt nur Einsilber der Töne der Etappe, abwechselnd nach Ton', () => {
+    const out = speakWords([1, 2, 3, 5], keys, makeRng(3))
+    expect(out).toHaveLength(5)
+    expect(out.slice(0, 3).map((k) => k.slice(-1))).toEqual(['1', '2', '3'])
+    expect(new Set(out)).toEqual(new Set(['他|ta1', '书|shu1', '人|ren2', '我|wo3', '你|ni3']))
+  })
+  it('nur die Töne der Etappe; ohne Töne nichts', () => {
+    expect(new Set(speakWords([3], keys, makeRng(1)))).toEqual(new Set(['我|wo3', '你|ni3']))
+    expect(speakWords(undefined, keys, makeRng(1))).toEqual([])
+    expect(speakWords([4], keys, makeRng(1))).toEqual([])
   })
 })

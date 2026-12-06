@@ -49,6 +49,8 @@ export interface ToneStage {
   marks?: boolean
   /** typische Fehler zeigen (pitfalls) */
   pitfalls?: boolean
+  /** unter den Tonkarten selbst nachsprechen, mit eigener Tonkurve (nur Töne 1–4, nur Einsilber) */
+  speak?: boolean
   drill: ToneDrillKind
   pool?: PairPool
 }
@@ -58,6 +60,18 @@ export interface ToneUnit {
   title: string
   text: string
   stages: ToneStage[]
+}
+
+/**
+ * Wörter zum Nachsprechen in einer Etappe mit `speak`: aus `speak` in content/toene.json (Einsilber, deren Aufnahme der
+ * Ton-Check sicher erkennt) die Töne 1–4 der Etappe, je Ton gemischt und dann abwechselnd (1, 2, 3, 4, 1, 2 …), damit
+ * „Nächstes“ gleich einen anderen Ton bringt. Der leichte Ton hat keine eigene Kurve und fällt weg.
+ */
+export function speakWords(stageTones: readonly number[] | undefined, keys: readonly string[], rng: Rng): string[] {
+  const lists = (stageTones ?? []).filter((t) => t >= 1 && t <= 4).map((t) => shuffle(keys.filter((k) => singleTone(k) === t), rng))
+  const out: string[] = []
+  for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) out.push(l[i])
+  return out
 }
 
 /** geschriebene Töne eines Wortschlüssels („水果|shui3 guo3“ → [3, 3]) */
