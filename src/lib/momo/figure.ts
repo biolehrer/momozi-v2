@@ -6,9 +6,15 @@
 // Haltung der Pose. Clip-Pfade tragen die ID der Figur, damit mehrere Figuren auf einer Seite sich nicht stören.
 // Reine Rechenlogik ohne DOM.
 
+/** Haltungen für Hinweise (content/momo.json) */
 export type MomoPose = 'sitzt' | 'erklaert' | 'freut'
 
 export const MOMO_POSES: readonly MomoPose[] = ['sitzt', 'erklaert', 'freut']
+
+/** alle Haltungen der Zeichnung; `winkt` (rechter Arm hoch, lacht) nur als Reaktion beim Antippen (lib/momo/alive.ts) */
+export type FigurePose = MomoPose | 'winkt'
+
+export const FIGURE_POSES: readonly FigurePose[] = [...MOMO_POSES, 'winkt']
 
 type Pt = readonly [number, number]
 type Seg = readonly [Pt, Pt, Pt]
@@ -137,7 +143,7 @@ interface Group {
   parts: Part[]
 }
 
-function build(pose: MomoPose): Group[] {
+function build(pose: FigurePose): Group[] {
   const tail: Group = {
     name: 'tail',
     t: pose === 'erklaert' ? FLIP : undefined,
@@ -154,7 +160,7 @@ function build(pose: MomoPose): Group[] {
       { d: NECK, c: 'neck', clip: 'body' },
     ],
   }
-  const down = pose === 'sitzt' ? [ARM_L, mirror(ARM_L)] : pose === 'erklaert' ? [ARM_L] : []
+  const down = pose === 'sitzt' ? [ARM_L, mirror(ARM_L)] : pose === 'freut' ? [] : [ARM_L]
   const arms: Group = { name: 'arms', parts: down.map((d) => ({ d, c: 'dk', o: true })) }
   const feet: Group = {
     name: 'feet',
@@ -165,9 +171,9 @@ function build(pose: MomoPose): Group[] {
       ...PADS_L.map((d): Part => ({ d: mirror(d), c: 'pad' })),
     ],
   }
-  const eyes = pose === 'freut' ? EYES_HAPPY : pose === 'erklaert' ? eyesGlanz(0.4, -0.3) : eyesGlanz(0, 0)
+  const eyes = pose === 'freut' ? EYES_HAPPY : pose === 'erklaert' ? eyesGlanz(0.4, -0.3) : pose === 'winkt' ? eyesGlanz(-0.3, -0.4) : eyesGlanz(0, 0)
   const mouth =
-    pose === 'freut'
+    pose === 'freut' || pose === 'winkt'
       ? `<path class="mouth-in" d="${MOUTH_OPEN}"/><path class="tongue" d="${TONGUE_OPEN}"/>`
       : pose === 'erklaert'
         ? `<path class="mouth-in" d="${MOUTH_TALK}"/><path class="tongue" d="${TONGUE_TALK}"/>`
@@ -175,7 +181,7 @@ function build(pose: MomoPose): Group[] {
   const brows = `<g class="brows"${pose === 'sitzt' ? '' : ' transform="translate(0 -1.4)"'}><path class="cream" d="${BROW_L}"/><path class="cream" d="${BROW_R}"/></g>`
   const head: Group = {
     name: 'head',
-    t: pose === 'erklaert' ? 'rotate(5 60 74)' : pose === 'freut' ? 'rotate(-3 60 74)' : undefined,
+    t: pose === 'erklaert' ? 'rotate(5 60 74)' : pose === 'freut' || pose === 'winkt' ? 'rotate(-3 60 74)' : undefined,
     parts: [
       { d: TUFT, c: 'fur', o: true, g: 'tuft' },
       { d: mirror(EAR_R), c: 'cream', o: true, g: 'ear-l' },
@@ -193,7 +199,7 @@ function build(pose: MomoPose): Group[] {
     ],
   }
   const groups = [tail, body, arms, feet, head]
-  if (pose === 'erklaert') groups.push({ name: 'wave', parts: [{ d: ARM_R_UP, c: 'dk', o: true }, { d: PAD_R_UP, c: 'pad' }] })
+  if (pose === 'erklaert' || pose === 'winkt') groups.push({ name: 'wave', parts: [{ d: ARM_R_UP, c: 'dk', o: true }, { d: PAD_R_UP, c: 'pad' }] })
   if (pose === 'freut')
     groups.push({
       name: 'arms-up',
@@ -237,7 +243,7 @@ function pass(groups: readonly Group[], mode: 'rim' | 'sil' | 'fill', uid: strin
 }
 
 /** Momo als SVG-Text; `uid`: eindeutige ID der Figur auf der Seite (Buchstaben, Ziffern, Bindestrich) */
-export function momoSvg(pose: MomoPose, uid: string): string {
+export function momoSvg(pose: FigurePose, uid: string): string {
   const groups = build(pose)
   const clip = (name: string, d: string) => `<clipPath id="${uid}-${name}"><path d="${d}"/></clipPath>`
   return (

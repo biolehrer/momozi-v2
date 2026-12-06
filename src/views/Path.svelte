@@ -55,6 +55,7 @@
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
   import Momo from '../components/momo/Momo.svelte'
+  import LiveMomo from '../components/momo/LiveMomo.svelte'
   import UnitSeal from '../components/momo/UnitSeal.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
@@ -920,7 +921,7 @@
             {/if}
             {#if momoAt && !momoHidden && !(painting && view.id === paintUnit)}
               <span class="momo-on" class:hop={momoHop} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
-                ><Momo size={momoSize} /></span
+                ><LiveMomo size={momoSize} /></span
               >
             {/if}
           </div>
