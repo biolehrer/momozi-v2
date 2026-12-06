@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { MOMO_POSES, OUTLINE, ell, mirror, momoSvg } from './figure'
+import { FIGURE_POSES, OUTLINE, ell, mirror, momoSvg } from './figure'
 
 const ids = (svg: string) => [...svg.matchAll(/ id="([^"]+)"/g)].map((m) => m[1])
 const refs = (svg: string) => [...svg.matchAll(/url\(#([^)]+)\)/g)].map((m) => m[1])
@@ -7,7 +7,7 @@ const numbers = (d: string) => d.match(/-?\d+(\.\d+)?/g)!.map(Number)
 
 describe('momoSvg', () => {
   it('zeichnet jede Pose ohne Lücken in den Daten', () => {
-    for (const pose of MOMO_POSES) {
+    for (const pose of FIGURE_POSES) {
       const svg = momoSvg(pose, 'm2-a')
       expect(svg).toMatch(/^<svg class="m2 pose-[a-z]+" viewBox="0 0 120 120"/)
       expect(svg).not.toMatch(/NaN|undefined|null/)
@@ -19,12 +19,13 @@ describe('momoSvg', () => {
   })
 
   it('hat die Gruppen für die kleinen Gesten', () => {
-    for (const pose of MOMO_POSES) {
+    for (const pose of FIGURE_POSES) {
       const svg = momoSvg(pose, 'm2-a')
       for (const g of ['g-tail', 'g-head', 'ear-l', 'ear-r', 'tuft', 'eyes']) expect(svg).toContain(`class="${g}"`)
     }
-    // winken kann er nur beim Erklären, beide Arme hoch nur beim Freuen
+    // winken kann er beim Erklären und Winken, beide Arme hoch nur beim Freuen
     expect(momoSvg('erklaert', 'x')).toContain('class="g-wave"')
+    expect(momoSvg('winkt', 'x')).toContain('class="g-wave"')
     expect(momoSvg('sitzt', 'x')).not.toContain('g-wave')
     expect(momoSvg('freut', 'x')).toContain('class="g-arms-up"')
     expect(momoSvg('freut', 'x')).not.toContain('g-wave')
@@ -42,6 +43,8 @@ describe('momoSvg', () => {
     expect(momoSvg('freut', 'x')).toContain('class="lid"')
     expect(momoSvg('sitzt', 'x')).toContain('class="hi"')
     expect(momoSvg('sitzt', 'x')).not.toContain('class="lid"')
+    expect(momoSvg('winkt', 'x')).toContain('class="hi"')
+    expect(momoSvg('winkt', 'x')).toContain('class="tongue"')
   })
 
   it('dreht beim Erklären den Schwanz auf die andere Seite und den Kopf etwas zur Seite', () => {

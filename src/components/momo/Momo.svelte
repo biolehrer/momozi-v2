@@ -1,9 +1,9 @@
 <script lang="ts">
   // Momo als Bild (Zeichnung: lib/momo/figure.ts). Füllt das umgebende Element oder hat die Größe `size` in Pixeln.
   // Farben gleich in beiden Farbschemata (--m2-* in app.css); im dunklen Schema bekommt Momo einen hellen Rand.
-  import { momoSvg, type MomoPose } from '../../lib/momo/figure'
+  import { momoSvg, type FigurePose } from '../../lib/momo/figure'
 
-  let { pose = 'sitzt', size }: { pose?: MomoPose; size?: number } = $props()
+  let { pose = 'sitzt', size }: { pose?: FigurePose; size?: number } = $props()
 
   /** eigene IDs für die Clip-Pfade, damit mehrere Momos auf einer Seite sich nicht stören */
   const id = $props.id()
