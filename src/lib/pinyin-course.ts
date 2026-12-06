@@ -64,7 +64,39 @@ export interface DrillItem {
   say: string
   /** zur Wahl, darunter `say` */
   options: string[]
-  kind: 'listen' | 'spell'
+  /** listen: ähnliche Silben zur Wahl; spell: Schreibweisen zur Wahl; dictate: selbst tippen (ohne Ton, `options` leer) */
+  kind: 'listen' | 'spell' | 'dictate'
+}
+
+/** so viele Diktat-Aufgaben mischt eine Runde unter die übrigen */
+export const DICTATE_PER_ROUND = 2
+
+/** was man beim Diktat tippt: die Silbe ohne Ton, ü als v nur dort, wo Punkte geschrieben werden (lv, nve, aber ju) */
+export function dictationAnswer(key: string): string {
+  return key.replace(/[1-5]$/, '')
+}
+
+/** Eingabe vereinheitlichen: klein, ü als v, ohne Leerzeichen und Apostroph */
+export function normalizeTyped(typed: string): string {
+  return typed.toLowerCase().replace(/ü/g, 'v').replace(/[\s']/g, '')
+}
+
+export const checkDictation = (typed: string, key: string): boolean => normalizeTyped(typed) === dictationAnswer(key)
+
+/**
+ * Hinweis zu typischen Schreibfehlern beim Diktat (nur wenn der Laut stimmte, die Schreibweise aber nicht): ü mit
+ * Punkten nach j, q, x, y; ü ohne Punkte nach l und n; die volle statt der kurzen Form (guei statt gui). null: kein
+ * solcher Fehler.
+ */
+export function dictationNote(typed: string, key: string): string | null {
+  const t = normalizeTyped(typed)
+  const a = dictationAnswer(key)
+  if (!t || t === a) return null
+  if (/^[jqxy]/.test(a) && t === a.replace(/^([jqxy])u/, '$1v')) return `Nach ${a[0]} schreibt man ü ohne Punkte: ${a.replace('v', 'ü')}.`
+  if (/^[ln]v/.test(a) && t === a.replace('v', 'u')) return `Nach ${a[0]} braucht ü seine Punkte, sonst wäre es u: ${a.replace('v', 'ü')}.`
+  const long = a.replace(/ui$/, 'uei').replace(/iu$/, 'iou').replace(/un$/, 'uen')
+  if (long !== a && t === long) return `Geschrieben wird die Kurzform: ${a}.`
+  return null
 }
 
 /** so viele Aufgaben hat eine Runde höchstens */
@@ -76,9 +108,9 @@ export const MIN_ROUND = 3
  * Aufgaben einer Runde: bis zu n, reihum aus den Hörgruppen und Schreibaufgaben gezogen, damit möglichst viele
  * verschiedene Gegensätze drankommen. Nur Silben, die `usable` zulässt (eine Aufnahme haben), können erklingen; die
  * anderen stehen trotzdem zur Wahl. Dieselbe Silbe kommt erst wieder, wenn alle anderen dran waren, und nie zweimal
- * hintereinander.
+ * hintereinander. `dictate`: so viele Aufgaben davon sind ein Diktat (Silbe hören, selbst tippen).
  */
-export function drillItems(stage: PinyinStage, n: number, rng: Rng, usable: (key: string) => boolean): DrillItem[] {
+export function drillItems(stage: PinyinStage, n: number, rng: Rng, usable: (key: string) => boolean, dictate = 0): DrillItem[] {
   const pools: DrillItem[][] = []
   for (const group of stage.listen) {
     const items = group.filter(usable).map((say) => ({ say, options: group, kind: 'listen' as const }))
@@ -102,6 +134,13 @@ export function drillItems(stage: PinyinStage, n: number, rng: Rng, usable: (key
     }
     order = shuffle(order, rng)
   }
+  // Diktat: Silben der Etappe selbst tippen, am liebsten welche, die in der Runde noch nicht erklingen; sie ersetzen
+  // die letzten gezogenen Aufgaben, damit die Runde nicht länger wird
+  const candidates = [...new Set([...stage.listen.flat(), ...(stage.spell ?? []).map((sp) => sp.say)])].filter(usable)
+  const fresh = shuffle(candidates.filter((k) => !used.has(k)), rng)
+  const picks = [...fresh, ...shuffle(candidates.filter((k) => used.has(k)), rng)].slice(0, Math.min(dictate, n))
+  if (picks.length) out.splice(Math.max(0, Math.min(out.length, n - picks.length)))
+  for (const say of picks) out.push({ say, options: [], kind: 'dictate' })
   return spreadRepeats(shuffle(out, rng))
 }
 
