@@ -5,6 +5,8 @@
 //                 freiwilligen Knoten „Aussprache“; die Wahl der HSK-Stufe oben bleibt scharf (für alle, die schon etwas
 //                 können). Keine Einführungstour. Zeichen, Pinyin und Töne erklärt der Knoten selbst (früher: Hinweis
 //                 `einstieg` auf Wunsch über die Karte „Neu im Chinesischen?“).
+//   rolle         erstes Öffnen des Lernpfads als Handrolle (nach hallo): jede Einheit eine Rolle, zur Seite wischen,
+//                 eine Station antippen, geschafft gibt es das Siegel; die Rolle bleibt scharf
 //   grammatik     erste Grammatikkarte (keine Kultur-Karte)
 //   lena          Lena wird zum ersten Mal vorgestellt (Wort `word` des Hinweises); ihre Karte bleibt scharf
 //   lesen         erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf
@@ -43,6 +45,7 @@ import type { MomoPose } from './figure.ts'
 
 export const MOMO_HINTS = [
   'hallo',
+  'rolle',
   'grammatik',
   'lena',
   'lesen',

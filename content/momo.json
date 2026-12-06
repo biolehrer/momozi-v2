@@ -1,5 +1,5 @@
 {
-  "reviewed": { "by": "Claude", "date": "2026-12-05" },
+  "reviewed": { "by": "Claude", "date": "2026-12-06" },
   "hints": [
     {
       "id": "hallo",
@@ -10,6 +10,17 @@
         {
           "title": "Hallo, ich bin Momo!",
           "text": "Ich melde mich nur, wenn etwas zum ersten Mal drankommt. Ganz neu im Chinesischen? Dann schau dir zuerst den Knoten „Aussprache“ an, er erklärt Pinyin und Töne. Kannst du schon etwas Chinesisch? Hier oben wechselst du die HSK-Stufe."
+        }
+      ]
+    },
+    {
+      "id": "rolle",
+      "where": "Erstes Öffnen des Lernpfads als Handrolle, bei Neuen nach „hallo“ beim nächsten Öffnen. Die Rolle bleibt scharf.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Jede Einheit ist eine Rolle",
+          "text": "Wisch die Rolle zur Seite, dann siehst du alle Stationen. Tippst du eine an, steht unten, was dort drankommt. Am Ende wartet das Siegel der Einheit. Hast du alles geschafft, rollst du die nächste Rolle auf."
         }
       ]
     },

@@ -20,7 +20,7 @@ export interface SyllabusUnit {
   title: string
   /** Nummer der Einheit innerhalb der Stufe (ab 1) */
   number: number
-  /** Symbol der Einheit wie im Lernpfad (Unit.icon) */
+  /** Symbol der Einheit wie in der Siegel-Sammlung (Unit.icon) */
   icon?: string
   /** was man in der Einheit lernt (Unit.goal), wie in der Übersicht beim Tipp auf ihren Kopf im Lernpfad */
   goal?: string

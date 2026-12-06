@@ -1,47 +1,51 @@
 <script module lang="ts">
   /** zuletzt oben gezeigte Tagesserie (bleibt erhalten, während man eine Lektion oder Übung macht) */
   let headerDays: number | undefined
+  /** Rolle und Station, von der aus zuletzt etwas gestartet wurde: Zurück im Pfad steht man wieder dort */
+  let returnTo: { unit: string; step: string } | undefined
 </script>
 
 <script lang="ts">
-  // Lernpfad: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen, dazwischen Training (gemischte Übung zu den
-  // Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag, vorerst zum Lesen) und
-  // Podcast (zum Hören, mit Fragen; ohne Aufnahme zum Lesen). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie. Bewusst keine
-  // weitere Spielmechanik. Die freie Wiederholung der Lernkartei steht im Tab „Üben“ (PracticeHub.svelte).
-  // Aussehen: ein scrollbarer Weg statt einer Liste. Jede Einheit ist ein Abschnitt mit farbigem Kopf (Nummer, Titel,
-  // Symbol der Einheit) und eigener Farbe (--unit-N in app.css, ab Einheit 9 wieder von vorn). Der Kopf bleibt beim
-  // Scrollen unter der Kopfzeile stehen, bis der Kopf der nächsten Einheit ihn hinausschiebt. Darunter schlängelt sich
-  // ein Weg durch die großen Knoten, in jeder Einheit anders (lib/trail.ts: Bögen verschiedener Weite, Stationen wie
-  // Training und Geschichte außen am Scheitel, der Test in der Mitte); die Beschriftung steht auf der Seite mit mehr
-  // Platz. Der Weg ist bis zum nächsten Knoten dunkelgrau (gegangen), danach hellgrau. Jeder Knoten zeigt das Symbol
-  // seiner Art, Lektionen alle dasselbe (ein Bleistift). Eine Lektion hat meist mehrere kurze Teile; ein Ring um den
-  // Knoten zeigt, wie viele geschafft sind. Beim Öffnen steht der nächste Knoten etwa in der Mitte des Bildschirms.
-  // Der nächste Knoten atmet (ein Lichthof wird langsam größer und kleiner), gesperrte tragen unten rechts ein kleines
-  // Schloss. Einen kleinen Stempel 好 im Siegelrot oben rechts gibt es sparsam, nur am bestandenen Test einer Einheit und
-  // am Abschlusstest, je Knoten etwas anders gedreht und versetzt (lib/stamp.ts). Bei „Bewegung reduzieren“ steht der
-  // Lichthof still.
+  // Lernpfad als Handrolle: Lektionen je HSK-Stufe in Einheiten, eine nach der anderen, dazwischen Training (gemischte
+  // Übung zu den Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag) und Podcast (zum
+  // Hören, mit Fragen; ohne Aufnahme zum Lesen). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie. Bewusst
+  // keine weitere Spielmechanik. Die freie Wiederholung der Lernkartei steht im Tab „Üben“ (PracticeHub.svelte).
+  // Aussehen (Entscheidung des Nutzers vom 6.12.2026, weg vom Schlangenpfad nach unten): Jede Einheit ist eine quer
+  // liegende Rolle mit einer Tuschlandschaft in einem Hauch ihrer Farbe (lib/roll.ts). Man sieht immer nur eine Rolle und
+  // wischt sie zur Seite; die Stationen liegen auf einem Weg, der bis zum nächsten Knoten dunkel ist und danach
+  // gepunktet. Momo sitzt auf dem nächsten Knoten, der atmet (ein Lichthof wird langsam größer und kleiner). Am Ende der
+  // Rolle wartet das Siegel der Einheit: das Zeichen, das Momo zum Abschluss schreibt (components/RollSeal.svelte);
+  // ein Tipp darauf zeigt die Kurzübersicht der Einheit (lib/syllabus.ts, unitOverview). Den bestandenen Test einer
+  // Einheit und den Abschlusstest markiert ein kleiner Stempel 好 (lib/stamp.ts).
+  // Oben der Kopf der Rolle: links und rechts Pfeile zur vorigen und nächsten Rolle (eine gesperrte trägt ein Schloss;
+  // Antippen bietet das Vorspringen an), dazwischen Siegel, „Einheit N · Rolle N von 8“, Titel und Stand. Ein Tipp darauf
+  // öffnet „Alle Rollen“: geschaffte liegen ganz offen mit Siegel, die laufende so weit offen, wie man darin ist,
+  // gesperrte sind zusammengerollt. Beim Wechsel rollt sich die neue Rolle von links auf (der Stab fährt nach rechts).
+  // Darunter das Fenster der gewählten Station mit einem Zeiger auf sie: Art, Titel, Lernziel, Teile, Start-Knopf. Es
+  // hat immer dieselbe Höhe, damit die Rolle beim Antippen nicht springt. Ein Tipp auf eine Station wählt sie.
   // Zurück im Pfad bewegt sich einmal, was seit dem letzten Besuch geschafft ist (lib/path-return.ts): Ring, Stempel,
-  // der Weg tuscht sich bis zum nächsten Knoten, der kurz aufspringt.
-  // Keine Knöpfe über dem Weg: Man tippt auf einen Knoten und startet im kleinen Fenster. Eine geschaffte Lektion
-  // bietet dort „Wiederholen“ (gemischte Runde aus allen Teilen).
-  // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe), die Tagesserie
-  // (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe die der
-  // nächsten Lektion (#/?hsk=2).
-  // Ein Tipp auf den Kopf einer Einheit zeigt eine kurze Übersicht: Umfang, was man lernt (ein, zwei Sätze, Unit.goal),
-  // was außer den Lektionen kommt, eigener Stand, dazu ein Verweis auf den Lehrplan (lib/syllabus.ts, unitOverview).
-  // Vorspringen: Die erste Lektion einer noch gesperrten Einheit trägt unter ihrer Beschriftung „Springen“ (wo sonst
-  // „Als Nächstes“ steht); Antippen öffnet „Zu Einheit N springen?“, ebenso der Knopf im Fenster jedes anderen
-  // gesperrten Knotens der Einheit (dort neben dem grauen Knopf „Gesperrt“ mit Schloss statt des Start-Knopfs). Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
+  // der Weg tuscht sich bis zum nächsten Knoten, und Momo springt hinüber. Ist eine Einheit neu geschafft, stempelt das
+  // Siegel am Ende ihrer Rolle, sie rollt sich ein, und die nächste rollt sich auf.
+  // Die Seite steht fest wie eine App: Nur die Rolle lässt sich verschieben, am Rechner auch mit Mausrad und Ziehen.
+  // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe und den Siegeln),
+  // die Tagesserie (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne
+  // Angabe die der nächsten Lektion (#/?hsk=2).
+  // Vorspringen: Eine gesperrte Rolle öffnet statt sich aufzurollen „Zu Einheit N springen?“ (aus „Alle Rollen“ oder
+  // über den Pfeil mit Schloss). Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
-  // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“, lib/momo/hints.ts).
+  // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“), danach erklärt er einmal die Rolle („rolle“,
+  // lib/momo/hints.ts). Bei „Bewegung reduzieren“ steht alles still, Rollen wechseln ohne Aufrollen.
+  import { fade } from 'svelte/transition'
   import { onDestroy, onMount, tick, untrack } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import RollNumber from '../components/RollNumber.svelte'
+  import RollSeal from '../components/RollSeal.svelte'
   import PartRing from '../components/PartRing.svelte'
   import Popup from '../components/Popup.svelte'
+  import Momo from '../components/momo/Momo.svelte'
   import UnitSeal from '../components/momo/UnitSeal.svelte'
   import { audio, audioIndex } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
@@ -64,13 +68,14 @@
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { dueSummary, tooMuchDue } from '../lib/memory'
+  import { displayPinyin } from '../lib/pinyin'
   import { go, route } from '../lib/router.svelte'
-  import { greetDue } from '../lib/momo/hints'
+  import { greetDue, type MomoHintId } from '../lib/momo/hints'
   import { momo, queueMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
   import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
-  import { labelSides, trailOffsets, trailSegments, type Point } from '../lib/trail'
+  import { centerOn, easeInOut, inkPath, miniScenery, rollFrame, rollLayout, rollScenery, shelfShare, wayPoints, type Pt } from '../lib/roll'
   import { WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
 
   const data = course.data!
@@ -83,6 +88,7 @@
   const states = $derived(stepStates(data.steps, done, app.settings.unlockAll, unitStart(data.steps, progress.jump)))
   /** Zustand je Schritt (nach id) */
   const stateOf = $derived(new Map(data.steps.map((s, i) => [s.id, states[i]])))
+  const stateIn = (s: PathStep): LessonState => stateOf.get(s.id) ?? 'locked'
   const summaries = $derived(levelSummaries(data.path, progress.lessons, data.levels, data.nodes))
   /** Teile eines Schritts: Lektionen haben meist mehrere, die anderen Knoten einen */
   const totalOf = (s: PathStep) => (isNodeStep(s) ? 1 : partCount(s))
@@ -94,15 +100,18 @@
   const nextStep = $derived<PathStep | undefined>(data.steps[current])
   /** bis hierher ist man gekommen (nächster Knoten oder letzter geschaffter): der Weg dorthin ist gegangen */
   const reached = $derived(new Set(data.steps.slice(0, Math.max(states.indexOf('current'), states.lastIndexOf('done')) + 1).map((s) => s.id)))
+  /** geschaffte Einheiten: ihre Rolle trägt das Siegel */
+  const sealed = $derived(unitsDone(data.steps, done))
   /** jetziger Stand, für den Vergleich beim nächsten Besuch (lib/path-return.ts) */
   const snapshot = (): PathSnapshot => ({
     parts: new Map(data.steps.filter((s) => totalOf(s) > 1).map((s) => [s.id, partsOf(s)])),
     reached: new Set(reached),
     done: new Set(data.steps.filter((s) => hasStamp(s.kind) && stateOf.get(s.id) === 'done').map((s) => s.id)),
+    sealed: new Set(sealed),
   })
   /**
    * Zurück im Pfad: Was seit dem letzten Besuch geschafft ist, bewegt sich einmal (Ring füllt sich, Stempel, Weg tuscht
-   * sich bis zum nächsten Knoten, der aufspringt), danach steht alles still
+   * sich bis zum nächsten Knoten, Momo springt hinüber; eine geschaffte Rolle wird gesiegelt und eingerollt)
    */
   const fresh = untrack(() => pathChanges(lastPath(), snapshot(), nextStep?.id ?? null))
   const timeline = returnTimeline(fresh)
@@ -115,32 +124,6 @@
 
   /** Stufen mit ihren Einheiten (in Pfad-Reihenfolge) */
   const units = unitStepsOf(data.steps)
-  /** Form des Wegs je Einheit (lib/trail.ts): seitliche Lage der Knoten und Seite ihrer Beschriftung */
-  const shapes = new Map(
-    units.map((u) => {
-      const x = trailOffsets(u.steps.map((s) => s.kind), u.number)
-      return [u.id, { x, sides: labelSides(x) }]
-    }),
-  )
-  /** gezeichneter Weg je Einheit: Größe der Fläche und ein Wegstück von Knoten zu Knoten */
-  let ways = $state<Record<string, { w: number; h: number; d: string[] }>>({})
-
-  /** Weg einer Einheit an ihren Knoten messen und zeichnen, neu bei jeder Größenänderung (Breite, Schrift, Umbruch) */
-  function drawWay(id: string) {
-    return (box: HTMLElement) => {
-      const draw = () => {
-        const b = box.getBoundingClientRect()
-        const points: Point[] = [...box.querySelectorAll<HTMLElement>('.spot')].map((spot) => {
-          const r = spot.getBoundingClientRect()
-          return { x: r.left + r.width / 2 - b.left, y: r.top + r.height / 2 - b.top }
-        })
-        ways[id] = { w: b.width, h: b.height, d: trailSegments(points) }
-      }
-      const observer = new ResizeObserver(draw)
-      observer.observe(box)
-      return () => observer.disconnect()
-    }
-  }
   const levels = data.levels.map((lvl) => ({ level: lvl, units: units.filter((u) => u.level === lvl) }))
   /** angezeigte Stufe: aus der Adresse, sonst die Stufe der nächsten Lektion; nur Stufen mit Lektionen */
   const asked = Number(route.query.get('hsk'))
@@ -150,13 +133,6 @@
   const later = levels.filter((l) => !l.units.length).map((l) => l.level)
 
   let picker = $state(false)
-  /**
-   * Siegel im Fenster der Stufe: je Einheit der angezeigten Stufe ihr Siegel mit dem Zeichen, das Momo zum Abschluss
-   * geschrieben hat (lib/recap.ts); offene Einheiten als grauer Umriss mit ihrem Symbol. Bewusst still, ohne Zähler oder
-   * Belohnung: nur zum Nachsehen, wie weit man ist
-   */
-  const sealed = $derived(unitsDone(data.steps, done))
-  /** Fenster zur Tagesserie bzw. zu den XP (Knöpfe in der Kopfzeile) */
   /** Anfangszeit, bis die ersten Lektionen geschafft sind: Nur dann stellt Momo sich beim ersten Öffnen vor */
   const beginner = $derived(beginnerPhase(data.path, done))
   let streakOpen = $state(false)
@@ -175,31 +151,321 @@
     if (lvl !== shown) go(lvl === level ? '/' : `/?hsk=${lvl}`, { replace: true })
   }
 
-  let open = $state.raw<PathStep | null>(null)
-  const openState = $derived<LessonState>(open ? (stateOf.get(open.id) ?? 'locked') : 'locked')
-  /** Fälliges in der Lernkartei, wenn ein Fenster offen ist: Bei sehr viel rät eine neue Lektion zum Wiederholen */
-  const due = $derived(open ? dueSummary(progress.items.values(), Date.now()) : null)
-
-  /** Einheit, zu der man vorspringen kann: ihr erster Schritt ist noch gesperrt (kommt erst nach dem nächsten) */
+  /** zählt als Station der Rolle (der freiwillige Knoten „Aussprache“ nicht) */
+  const counts = (s: PathStep) => !(isNodeStep(s) && s.optional)
+  /** Stand einer Rolle: geschaffte und alle Stationen */
+  const tally = (u: PathUnitSteps) => {
+    const list = u.steps.filter(counts)
+    return { done: list.filter((s) => stateIn(s) === 'done').length, total: list.length }
+  }
+  /** Rolle gesperrt: ihr erster Schritt kommt erst nach dem nächsten (dann lässt sich zu ihr springen) */
   const canJump = (unitId: string) => {
-    const first = data.steps.find((s) => s.unitId === unitId)
+    const first = data.steps.find((s) => s.unitId === unitId && counts(s))
     return !!first && stateOf.get(first.id) === 'locked'
   }
-  /**
-   * erste Schritte noch gesperrter Einheiten: tragen „Springen“, Antippen öffnet gleich das Fenster zum Springen (die
-   * Lektion selbst ist ja noch nicht dran)
-   */
-  const jumpStarts = $derived(
-    new Set(
-      units.flatMap((u) => {
-        const first = u.steps[0]
-        return first && stateOf.get(first.id) === 'locked' ? [first.id] : []
-      }),
-    ),
+  /** Zeichen auf dem Siegel einer Einheit (das Zeichen, das Momo zum Abschluss schreibt) */
+  const hanziOf = (u: PathUnitSteps) => data.recaps.get(u.id)?.hanzi
+
+  // ---------- welche Rolle, welche Station ----------
+
+  /** gerade neu geschaffte Einheit der Stufe: ihre Rolle wird gesiegelt und eingerollt, danach rollt die nächste auf */
+  const finaleUnit = untrack(() => shownUnits.filter((u) => fresh.sealed.has(u.id)).pop())
+  const finaleNext = untrack(() => {
+    if (!finaleUnit) return undefined
+    const next = shownUnits[shownUnits.indexOf(finaleUnit) + 1]
+    return next && !canJump(next.id) ? next : undefined
+  })
+
+  /** Rolle beim Öffnen: die gerade geschaffte, sonst die, von der aus man gestartet ist, sonst die des nächsten Schritts */
+  function defaultView(): string | null {
+    const list = shownUnits
+    if (!list.length) return null
+    if (finaleUnit) return finaleUnit.id
+    if (returnTo && list.some((u) => u.id === returnTo!.unit)) return returnTo.unit
+    if (nextStep && list.some((u) => u.id === nextStep!.unitId)) return nextStep.unitId
+    return (list.find((u) => !sealed.has(u.id) && !canJump(u.id)) ?? list.find((u) => !sealed.has(u.id)) ?? list[list.length - 1]).id
+  }
+  let viewId = $state<string | null>(untrack(defaultView))
+  /** zurück von einer früheren Station: wieder sie wählen; ging es auf der laufenden Rolle weiter, den nächsten Schritt */
+  let selId = $state<string | null>(
+    untrack(() => (returnTo && returnTo.unit === viewId && nextStep?.unitId !== returnTo.unit ? returnTo.step : null)),
   )
+  returnTo = undefined
+  const view = $derived(shownUnits.find((u) => u.id === viewId) ?? null)
+  // andere Stufe gewählt: deren Rolle zeigen
+  $effect(() => {
+    const list = shownUnits
+    untrack(() => {
+      if (!list.some((u) => u.id === viewId)) {
+        viewId = defaultView()
+        selId = null
+      }
+    })
+  })
+
+  /** vorgewählte Station: die nächste, sonst die erste offene, sonst die letzte */
+  function defaultSel(u: PathUnitSteps): PathStep | null {
+    const list = u.steps.filter(counts)
+    return list.find((s) => stateIn(s) === 'current') ?? list.find((s) => stateIn(s) !== 'done') ?? list[list.length - 1] ?? null
+  }
+  const sel = $derived(view ? (view.steps.find((s) => s.id === selId && counts(s)) ?? defaultSel(view)) : null)
+  const selState = $derived<LessonState>(sel ? stateIn(sel) : 'locked')
+  /** Fälliges in der Lernkartei: Bei sehr viel rät eine neue Lektion zum Wiederholen */
+  const due = $derived(sel?.kind === 'neu' ? dueSummary(progress.items.values(), Date.now()) : null)
+
+  const viewIndex = $derived(view ? shownUnits.indexOf(view) : -1)
+  const prevUnit = $derived(viewIndex > 0 ? shownUnits[viewIndex - 1] : undefined)
+  const nextUnit = $derived(viewIndex >= 0 ? shownUnits[viewIndex + 1] : undefined)
+
+  // ---------- Maße der Rolle ----------
+
+  /** Rand der Scrollfläche über und unter dem Papier, Papierkante, Abstand des Papiers vom Anfang der Fläche */
+  const PAD = 16
+  const EDGE = 7
+  const OFF = 18
+  let strip = $state<HTMLElement>()
+  let paper = $state<HTMLElement>()
+  let card = $state<HTMLElement>()
+  let paperH = $state(0)
+  const layout = $derived(view && paperH > 40 ? rollLayout(view.steps.length, paperH, view.number) : null)
+  const scenery = $derived(view && layout ? rollScenery(view.number, layout) : null)
+  const way = $derived(layout ? wayPoints(layout) : [])
+  const isSealed = $derived(!!view && sealed.has(view.id))
+  /** Stelle im Weg (way), bis zu der er dunkel ist */
+  const walkedTo = $derived.by(() => {
+    if (!view || !way.length) return 0
+    if (isSealed) return way.length - 1
+    let last = -1
+    view.steps.forEach((s, i) => {
+      if (reached.has(s.id)) last = i
+    })
+    return last + 1
+  })
+  /** neu gegangen (beim Zurückkommen): ab dieser Stelle tuscht sich der Weg einmal bis walkedTo */
+  const inkFrom = $derived.by(() => {
+    if (!view) return -1
+    const i = view.steps.findIndex((s) => walkOrder.has(s.id))
+    return i < 0 ? -1 : Math.max(0, i)
+  })
+  const pathDone = $derived(way.length ? inkPath(way.slice(0, (inkFrom >= 0 ? Math.min(inkFrom, walkedTo) : walkedTo) + 1)) : '')
+  const pathInk = $derived(inkFrom >= 0 && walkedTo > inkFrom ? inkPath(way.slice(inkFrom, walkedTo + 1)) : '')
+  const pathOpen = $derived(walkedTo < way.length - 1 ? inkPath(way.slice(walkedTo)) : '')
+
+  /** Stelle auf dem Papier, die beim Wählen einer Station in die Mitte kommt (bei geschaffter Rolle mit dem Siegel) */
+  function focusX(s: PathStep | null): number {
+    if (!view || !layout || !s) return 0
+    const i = view.steps.indexOf(s)
+    const p = layout.pts[i]
+    if (!p) return 0
+    return isSealed && i === view.steps.length - 1 ? (p.x + layout.seal.x) / 2 : p.x
+  }
+
+  // ---------- Momo ----------
+
+  const curIndex = $derived(view ? view.steps.findIndex((s) => stateIn(s) === 'current') : -1)
+  const momoTarget = $derived<Pt | null>(layout && curIndex >= 0 ? layout.pts[curIndex] : null)
+  /** beim Zurückkommen: erst auf der Station davor, dann springt er hinüber */
+  let momoFrom = $state<Pt | null>(null)
+  let momoHidden = $state(false)
+  let momoHop = $state(false)
+  const momoAt = $derived(momoFrom ?? momoTarget)
+  /** auf sehr niedrigen Rollen etwas kleiner, damit er nicht über den Rand ragt */
+  const momoSize = $derived(paperH < 150 ? 40 : 50)
+  function hopMomo() {
+    momoHop = false
+    requestAnimationFrame(() => (momoHop = true))
+  }
+
+  // ---------- Bewegung ----------
+
+  const reduce = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  /** läuft gerade ein Auf- oder Einrollen: Antippen wartet */
+  let busy = $state(false)
+  /** Siegel am Ende gerade aufgedrückt */
+  let stampSeal = $state(false)
+  let frame = 0
+  function play(ms: number, step: (t: number) => void): Promise<void> {
+    return new Promise((done) => {
+      const t0 = performance.now()
+      const f = (now: number) => {
+        const t = Math.min(1, (now - t0) / ms)
+        step(easeInOut(t))
+        if (t < 1) frame = requestAnimationFrame(f)
+        else done()
+      }
+      frame = requestAnimationFrame(f)
+    })
+  }
+  const wait = (ms: number) => new Promise((r) => setTimeout(r, ms))
+
+  /** neue Rolle von links aufrollen: Der Stab am Ende fährt nach rechts, das Bild läuft mit */
+  async function unroll(ms: number) {
+    const s = strip
+    const p = paper
+    if (!s || !p || !layout) return
+    const w = layout.width
+    momoHidden = true
+    await play(ms, (t) => {
+      const f = rollFrame(t, w, s.clientWidth, OFF)
+      p.style.clipPath = `inset(0 ${f.hidden}px 0 0)`
+      p.style.setProperty('--rod-x', `${f.rod}px`)
+      s.scrollLeft = f.scroll
+    })
+    p.style.clipPath = ''
+    p.style.removeProperty('--rod-x')
+    s.scrollTo({ left: centerOn(focusX(sel), s.clientWidth, OFF), behavior: 'smooth' })
+    momoHidden = false
+    hopMomo()
+  }
+
+  /** geschaffte Rolle einrollen: Der Stab fährt zurück nach links */
+  async function rollUp(ms: number) {
+    const s = strip
+    const p = paper
+    if (!s || !p || !layout) return
+    const w = layout.width
+    await play(ms, (t) => {
+      const f = rollFrame(1 - t, w, s.clientWidth, OFF, 0.75)
+      p.style.clipPath = `inset(0 ${f.hidden}px 0 0)`
+      p.style.setProperty('--rod-x', `${f.rod}px`)
+      s.scrollLeft = f.scroll
+    })
+  }
+
+  /** andere Rolle zeigen (aufrollen) */
+  async function switchTo(u: PathUnitSteps | undefined) {
+    if (!u || busy || u.id === viewId) return
+    viewId = u.id
+    selId = null
+    momoFrom = null
+    await tick()
+    if (reduce()) {
+      strip?.scrollTo({ left: centerOn(focusX(sel), strip.clientWidth, OFF) })
+      return
+    }
+    busy = true
+    await unroll(1300)
+    busy = false
+  }
+
+  /** gerade geschaffte Einheit: Siegel aufdrücken, einrollen, nächste Rolle aufrollen */
+  async function finale() {
+    if (!finaleUnit || !strip) return
+    busy = true
+    strip.scrollLeft = strip.scrollWidth
+    stampSeal = true
+    // Momo springt vom Test hinüber zum Siegel
+    const l = layout
+    if (l && !reduce()) {
+      momoFrom = l.pts[l.pts.length - 1] ?? null
+      await wait(450)
+      momoFrom = { x: l.seal.x - 62, y: l.seal.y + 49 }
+      await wait(700)
+      hopMomo()
+      await wait(900)
+    } else await wait(1600)
+    if (finaleNext) {
+      momoFrom = null
+      await wait(250)
+      await rollUp(1300)
+      viewId = finaleNext.id
+      selId = null
+      stampSeal = false
+      await tick()
+      await unroll(1700)
+    }
+    busy = false
+  }
+
+  /** Pfeil oder Zeile in „Alle Rollen“: gesperrte Rolle bietet das Vorspringen an, sonst aufrollen */
+  function openRoll(u: PathUnitSteps | undefined) {
+    if (!u) return
+    shelf = false
+    if (canJump(u.id)) askJump(u.id)
+    else void switchTo(u)
+  }
+
+  /** Station wählen und in die Mitte holen; „Aussprache“ öffnet gleich */
+  function choose(s: PathStep) {
+    if (dragged || busy) return
+    if (isNodeStep(s) && s.optional) return go(stepPath(s))
+    selId = s.id
+    if (strip) strip.scrollTo({ left: centerOn(focusX(s), strip.clientWidth, OFF), behavior: reduce() ? 'auto' : 'smooth' })
+  }
+
+  // ---------- Zeiger des Fensters ----------
+
+  let notchX = $state(40)
+  let notchOn = $state(true)
+  let notchFrame = 0
+  function placeNotch() {
+    cancelAnimationFrame(notchFrame)
+    notchFrame = requestAnimationFrame(() => {
+      if (!strip || !card || !layout || !view || !sel) return
+      const p = layout.pts[view.steps.indexOf(sel)]
+      if (!p) return
+      const x = strip.getBoundingClientRect().left + OFF + p.x - strip.scrollLeft - card.getBoundingClientRect().left
+      notchX = Math.min(Math.max(x, 26), card.clientWidth - 26)
+      notchOn = x > -12 && x < card.clientWidth + 12
+    })
+  }
+  $effect(() => {
+    void sel
+    void layout
+    tick().then(placeNotch)
+  })
+
+  // ---------- Ziehen mit der Maus, Mausrad ----------
+
+  let drag: { x: number; s: number; moved: boolean } | null = null
+  let dragged = false
+  function rollInput(el: HTMLElement) {
+    const down = (e: PointerEvent) => {
+      if (e.pointerType !== 'mouse' || e.button !== 0 || busy) return
+      drag = { x: e.clientX, s: el.scrollLeft, moved: false }
+    }
+    const move = (e: PointerEvent) => {
+      if (!drag) return
+      const dx = e.clientX - drag.x
+      if (Math.abs(dx) > 4) drag.moved = true
+      if (drag.moved) el.scrollLeft = drag.s - dx
+    }
+    const up = () => {
+      if (drag?.moved) {
+        dragged = true
+        setTimeout(() => (dragged = false), 60)
+      }
+      drag = null
+    }
+    const wheel = (e: WheelEvent) => {
+      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return
+      el.scrollLeft += e.deltaY
+      e.preventDefault()
+    }
+    const resize = new ResizeObserver(() => {
+      paperH = el.clientHeight - 2 * PAD - 2 * EDGE
+      placeNotch()
+    })
+    resize.observe(el)
+    el.addEventListener('pointerdown', down)
+    el.addEventListener('wheel', wheel, { passive: false })
+    window.addEventListener('pointermove', move)
+    window.addEventListener('pointerup', up)
+    return () => {
+      resize.disconnect()
+      el.removeEventListener('pointerdown', down)
+      el.removeEventListener('wheel', wheel)
+      window.removeEventListener('pointermove', move)
+      window.removeEventListener('pointerup', up)
+    }
+  }
+
+  // ---------- Fenster ----------
+
+  let shelf = $state(false)
   /** Einheit im Fenster „Zu Einheit N springen?“ */
   let jumpUnit = $state.raw<PathUnitSteps | null>(null)
-  /** Einheit, deren Übersicht offen ist (Tipp auf ihren Kopf) */
+  /** Einheit, deren Übersicht offen ist (Tipp auf das Siegel am Ende der Rolle) */
   let overview = $state.raw<PathUnitSteps | null>(null)
   /** was ein Sprung dorthin überspringt: offene Lektionen je Einheit */
   const skipped = $derived(jumpUnit ? skippedUnits(data.steps, done, current, jumpUnit.id) : [])
@@ -212,7 +478,6 @@
   const placementTasks = $derived(skipped.length * tasksPerUnit(skipped.length))
 
   function askJump(unitId: string) {
-    open = null
     jumpUnit = units.find((u) => u.id === unitId) ?? null
   }
 
@@ -231,6 +496,7 @@
   /** aus der Übersicht einer Einheit in den Lehrplan, dort gleich bei dieser Einheit */
   function moreAbout(u: PathUnitSteps) {
     overview = null
+    shelf = false
     go(`/lehrplan?einheit=${encodeURIComponent(u.id)}`)
   }
 
@@ -239,23 +505,20 @@
     go(`/einstufung?ziel=${encodeURIComponent(u.id)}`)
   }
 
-  /** „Ich weiß, was ich tue“: gleich springen und den neuen nächsten Knoten ins Bild holen */
+  /** „Ich weiß, was ich tue“: gleich springen und die Rolle der Einheit aufrollen */
   async function jumpNow(u: PathUnitSteps) {
     jumpUnit = null
     await jumpTo(u.id)
     await tick()
-    way?.querySelector<HTMLElement>('.stop.current .spot')?.scrollIntoView({ block: 'center', behavior: 'smooth' })
+    await switchTo(u)
   }
 
   function start(s: PathStep) {
-    open = null
+    returnTo = { unit: s.unitId, step: s.id }
     go(stepPath(s))
   }
 
-  /**
-   * Symbol je Art; alle Lektionen teilen sich eins, das Symbol der Einheit steht im Kopf ihres Abschnitts. Zeichen-Knoten
-   * tragen statt eines Symbols das Zeichen 字, wie die Kachel „Zeichen üben“ unter „Üben“.
-   */
+  /** Symbol je Art; Zeichen-Knoten tragen statt eines Symbols das Zeichen 字, „Aussprache“ ein ā */
   const KIND_ICONS: Readonly<Record<Exclude<PathStep['kind'], 'zeichen' | 'aussprache'>, IconName>> = {
     neu: 'pencil',
     wiederholung: 'clipboardCheck',
@@ -265,6 +528,12 @@
     gespraech: 'chat',
     podcast: 'headphones',
   }
+  const KIND_NAMES: Readonly<Record<Exclude<PathNodeEntry['kind'], 'zeichen' | 'aussprache'>, string>> = {
+    training: 'Training',
+    geschichte: 'Geschichte',
+    gespraech: 'Gespräch',
+    podcast: 'Podcast',
+  }
 
   /** Lektionen, die ein Training übt: „Lektion 1 bis 3“ */
   const trainingLabel = (t: PathNodeEntry) => lessonRange(trainingLessons(data.steps, t)) || 'Gemischte Übung'
@@ -273,48 +542,55 @@
   /** Wörter eines Zeichen-Knotens zum Anzeigen */
   const zeichenWords = (z: PathNodeEntry) => (z.write ?? []).flatMap((k) => data.words.get(k) ?? [])
 
-  /** Beschriftung neben einem Knoten: kurzer Titel und eine kleine Zeile darunter */
-  function label(s: PathStep): { title: string; sub: string } {
+  /** Beschriftung unter einer Station: kurz */
+  function shortTitle(s: PathStep): string {
+    if (s.kind === 'wiederholung') return 'Test'
+    if (s.kind === 'test') return 'Abschlusstest'
+    return s.title
+  }
+
+  /** kleine Zeile über dem Titel im Fenster: Art der Station */
+  function kicker(s: PathStep): string {
     switch (s.kind) {
       case 'neu':
-        return { title: s.title, sub: `Lektion ${s.number}` }
+        return `Lektion ${s.number}`
       case 'wiederholung':
-        return { title: 'Test', sub: `alles aus Einheit ${s.unitNumber}` }
+        return `Test · alles aus Einheit ${s.unitNumber}`
       case 'test':
-        return { title: 'Abschlusstest', sub: `alles aus HSK ${s.level}` }
+        return `Prüfung · ${examTasks().length} Aufgaben · etwa ${EXAM_MINUTES} Minuten`
       case 'training':
-        return { title: 'Training', sub: trainingLabel(s) }
+        return `Training · ${trainingLabel(s)}`
       case 'zeichen':
-        return { title: s.title, sub: zeichenLabel(s) }
+        return zeichenLabel(s) ? `Zeichen · ${zeichenLabel(s)}` : 'Zeichen'
       case 'aussprache':
-        return { title: s.title, sub: 'Pinyin und Töne · freiwillig' }
-      case 'geschichte':
-        return { title: s.title, sub: 'Geschichte' }
-      case 'gespraech':
-        return { title: s.title, sub: 'Gespräch' }
+        return 'Pinyin und Töne · freiwillig'
       case 'podcast':
-        return { title: s.title, sub: s.unvoiced ? 'Podcast · zum Lesen' : 'Podcast' }
+        return s.unvoiced ? 'Podcast · zum Lesen' : 'Podcast'
+      default:
+        return KIND_NAMES[s.kind]
     }
-  }
-
-  /** Kopfzeile im Fenster eines Knotens */
-  function popupTitle(s: PathStep): string {
-    if (s.kind === 'test') return s.title
-    if (!isNodeStep(s)) return `Lektion ${s.number} · ${s.title}`
-    if (s.kind === 'zeichen') return `${s.title} · ${zeichenLabel(s)}`
-    if (s.kind === 'aussprache') return `${s.title} · Pinyin und Töne`
-    return `${KIND_NAMES[s.kind]} · ${s.kind === 'training' ? trainingLabel(s) : s.title}`
-  }
-
-  const KIND_NAMES: Readonly<Record<Exclude<PathNodeEntry['kind'], 'zeichen' | 'aussprache'>, string>> = {
-    training: 'Training',
-    geschichte: 'Geschichte',
-    gespraech: 'Gespräch',
-    podcast: 'Podcast',
   }
 
   /** schon ganz geschafft: Starten bringt eine Wiederholung (Lektion mit Teilen: gemischte Runde aus allen Teilen) */
   const again = (s: PathStep, st: LessonState) => st === 'done' || partsOf(s) >= totalOf(s)
+  /** sehr viel fällig (DUE_NUDGE): Rat zum Wiederholen vor einer neuen Lektion */
+  const nudge = $derived(!!sel && sel.kind === 'neu' && selState !== 'locked' && !again(sel, selState) && !!due && tooMuchDue(due))
+
+  /** Text im Fenster (höchstens drei Zeilen): Hinweis, wo einer nötig ist, sonst das Lernziel */
+  function cardText(s: PathStep, st: LessonState): string {
+    if (st === 'locked') {
+      const list = view?.steps.filter(counts) ?? []
+      const before = list[list.indexOf(s) - 1]
+      const tail = app.settings.unlockAll ? '' : ' Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.'
+      return before ? `Kommt nach „${shortTitle(before)}“.${tail}` : `Erst die Schritte davor abschließen.${tail}`
+    }
+    if (s.kind === 'podcast' && s.unvoiced) return 'Die Aufnahmen kommen noch. Bis dahin liest du den Podcast als Text.'
+    if (nudge && due)
+      return `Erst wiederholen? ${due.words + due.sentences} Wörter und Sätze sind fällig. Eine Runde Wiederholen festigt sie, bevor Neues dazukommt.`
+    if (s.kind === 'neu' && totalOf(s) > 1 && again(s, st))
+      return 'Die Wiederholung fragt Sätze und Wörter aus allen Teilen gemischt ab, jedes Mal eine andere Auswahl.'
+    return s.goal ?? ''
+  }
 
   /** Beschriftung zum Starten: welcher Teil dran ist */
   function startLabel(s: PathStep, st: LessonState): string {
@@ -330,32 +606,45 @@
     return n ? `Weiter mit Teil ${n + 1} von ${total}` : `Teil 1 von ${total} starten`
   }
 
-  /** der Weg (alle Abschnitte), um den nächsten Knoten ins Bild zu holen */
-  let way: HTMLElement | undefined = $state()
-  // Beim Öffnen der Seite den nächsten Knoten etwa in die Mitte holen, und zwar in die Mitte des freien Bereichs unter
-  // Kopfzeile und Einheitenkopf (scroll-margin am Knoten, siehe .stop.current .spot). Erst im nächsten Bild, nach dem
-  // Sprung nach oben beim Seitenwechsel in App.svelte. Ganz oben im Pfad bleibt die Seite oben stehen.
+  // Beim Öffnen (sobald die Rolle ihre Maße hat) die gewählte Station in die Mitte holen; kommt man zurück und der Weg
+  // geht weiter, steht Momo erst auf der Station davor und springt hinüber, während das Bild mitläuft. Ist gerade eine
+  // Einheit geschafft, läuft stattdessen ihr Abschluss (finale).
+  let placed = false
+  $effect(() => {
+    if (placed || !layout || !strip) return
+    placed = true
+    untrack(() => tick().then(place))
+  })
+  function place() {
+    if (!strip || !view || !layout) return
+    if (finaleUnit) return void finale()
+    const steps = view.steps
+    const from = inkFrom >= 0 && curIndex > 0 && fresh.popped === steps[curIndex]?.id ? layout.pts[Math.max(0, inkFrom - 1)] : null
+    if (from && !reduce()) {
+      momoFrom = from
+      strip.scrollLeft = centerOn(from.x, strip.clientWidth, OFF)
+      setTimeout(
+        () => {
+          momoFrom = null
+          strip?.scrollTo({ left: centerOn(focusX(sel), strip.clientWidth, OFF), behavior: 'smooth' })
+          setTimeout(hopMomo, 650)
+        },
+        (timeline.trail + WALK_S * 0.5) * 1000,
+      )
+    } else strip.scrollLeft = centerOn(focusX(sel), strip.clientWidth, OFF)
+  }
+
   onMount(() => {
-    const frame = requestAnimationFrame(() => {
-      const spot = way?.querySelector<HTMLElement>('.stop.current .spot')
-      if (!spot) return
-      spot.scrollIntoView({ block: 'center' })
-      // nicht mitten im Wechsel zweier Einheitenköpfe stehen bleiben (vom vorigen Kopf nur ein Streifen zu sehen),
-      // sondern auf den näheren sauberen Stand rücken: neuer Kopf genau oben oder der vorige ganz darüber
-      const unit = spot.closest('.unit')
-      const wrap = unit?.querySelector<HTMLElement>('.banner-wrap')
-      const prev = unit?.previousElementSibling?.classList.contains('unit') ? unit.previousElementSibling.querySelector<HTMLElement>('.banner-wrap') : null
-      if (!wrap || !prev) return
-      const over = wrap.getBoundingClientRect().top - parseFloat(getComputedStyle(wrap).top)
-      const h = prev.offsetHeight
-      if (over > 0 && over < h) window.scrollBy(0, over <= h / 2 ? over : over - h)
-    })
-    // Beim allerersten Öffnen stellt Momo sich kurz vor (keine Einführungstour), damit er nicht überraschend mitten in
-    // Lektion 1 auftaucht; scharf bleibt nur die Wahl der HSK-Stufe oben (für alle, die schon etwas können)
-    const greet = beginner && greetDue(new Set(momo.seen)) ? queueMomo(['hallo'], { spot: () => document.querySelector('.level-pill') }) : () => {}
+    // Momo: beim allerersten Öffnen stellt er sich vor (nur für Neue), danach erklärt er einmal die Rolle. Nicht mitten
+    // ins Einrollen einer geschafften Einheit.
+    const ids: MomoHintId[] = beginner && greetDue(new Set(momo.seen)) ? ['hallo', 'rolle'] : ['rolle']
+    const hint = finaleUnit
+      ? () => {}
+      : queueMomo(ids, { spot: (id) => (id === 'hallo' ? document.querySelector('.level-pill') : document.querySelector('.learn .wrap')) })
     return () => {
       cancelAnimationFrame(frame)
-      greet()
+      cancelAnimationFrame(notchFrame)
+      hint()
     }
   })
 </script>
@@ -385,104 +674,252 @@
   {/snippet}
 </Header>
 
-<div class="page no-dock">
-  <div class="main" bind:this={way}>
-    {#each shownUnits as u (u.id)}
-      {@const shape = shapes.get(u.id)}
-      <section class="unit tint {unitHue(u.number)}" aria-labelledby="unit-{u.id}">
-        <!-- bleibt beim Scrollen oben stehen, bis der Kopf der nächsten Einheit kommt -->
-        <div class="banner-wrap">
-          <header class="banner">
-            <span class="banner-text">
-              <span class="kicker">Einheit {u.number}</span>
-              <!-- der ganze Kopf ist die Tippfläche (::after), der Knopf trägt Name und Fokus: Übersicht der Einheit -->
-              <h3 id="unit-{u.id}">
-                <button class="unit-btn" aria-haspopup="dialog" onclick={() => (overview = u)}
-                  >{u.title}<span class="caret" aria-hidden="true"><Icon name="chevron" size={18} stroke={2.75} /></span></button
+<div class="learn">
+  {#if view}
+    {@const t = tally(view)}
+    {@const nextLocked = !!nextUnit && canJump(nextUnit.id)}
+    <!-- Kopf der Rolle: Pfeile zur vorigen und nächsten Rolle, dazwischen der Tipp auf „Alle Rollen“ -->
+    <div class="rhead tint {unitHue(view.number)}">
+      <button class="roll-nav" disabled={!prevUnit} aria-label="Vorige Rolle" onclick={() => openRoll(prevUnit)}><Icon name="back" size={24} /></button>
+      <button class="rtitle" aria-haspopup="dialog" aria-label="Alle Rollen zeigen" onclick={() => (shelf = true)}>
+        <span class="useal"><RollSeal hanzi={hanziOf(view)} sealed={isSealed} /></span>
+        <span class="rtext">
+          <span class="rkicker">Einheit {view.number} · Rolle {viewIndex + 1} von {shownUnits.length}</span>
+          <span class="rname">{view.title}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span></span>
+        </span>
+        <span class="rcount">{t.done} von {t.total}</span>
+      </button>
+      <button
+        class="roll-nav"
+        class:locked={nextLocked}
+        disabled={!nextUnit}
+        aria-label={nextLocked ? `Rolle ${viewIndex + 2} ist noch zusammengerollt` : 'Nächste Rolle'}
+        onclick={() => openRoll(nextUnit)}
+        >{#if nextLocked}<Icon name="lock" size={20} />{:else}<Icon name="chevron" size={24} />{/if}</button
+      >
+    </div>
+
+    <!-- die Rolle: quer zum Wischen, Landschaft, Weg, Stationen, Momo, Siegel am Ende -->
+    <div class="wrap tint {unitHue(view.number)}">
+      <div class="strip" class:busy bind:this={strip} {@attach rollInput} onscroll={placeNotch}>
+        <i class="pad"></i>
+        {#if layout && scenery}
+          {@const L = layout}
+          {@const S = scenery}
+          {@const recap = data.recaps.get(view.id)}
+          <div class="paper" bind:this={paper} style:width="{L.width}px" style:height="{L.height + 2 * EDGE}px">
+            <svg class="scene" width={L.width} height={L.height} viewBox="0 0 {L.width} {L.height}" aria-hidden="true">
+              <defs>
+                <linearGradient id="roll-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far-top" /><stop offset="0.7" class="far-bottom" /></linearGradient>
+                <linearGradient id="roll-mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="mid-top" /><stop offset="0.8" class="mid-bottom" /></linearGradient>
+                <linearGradient id="roll-mist" x1="0" y1="0" x2="0" y2="1"
+                  ><stop offset="0" class="mist" stop-opacity="0" /><stop offset="0.55" class="mist" stop-opacity="0.85" /><stop
+                    offset="1"
+                    class="mist"
+                    stop-opacity="0"
+                  /></linearGradient
                 >
-              </h3>
-            </span>
-            {#if isIconName(u.icon)}<span class="banner-icon" aria-hidden="true"><Icon name={u.icon} size={30} /></span>{/if}
-          </header>
-        </div>
-        <!-- der Weg liegt unter den Knoten: ein Stück je Schritt, dunkel bis zum nächsten Knoten, danach hell -->
-        <div class="trail-box" {@attach drawWay(u.id)}>
-          {#if ways[u.id]}
-            {@const way = ways[u.id]}
-            <svg class="way" width={way.w} height={way.h} viewBox="0 0 {way.w} {way.h}" aria-hidden="true">
-              {#each way.d as d, i (i)}
-                {@const to = u.steps[i + 1]?.id ?? ''}
-                <path {d} class:walked={reached.has(to) && !walkOrder.has(to)} />
-                <!-- neu gegangen: die Tusche läuft einmal am Weg entlang -->
-                {#if walkOrder.has(to)}<path {d} class="ink" pathLength="1" style:animation-delay="{timeline.trail + WALK_S * (walkOrder.get(to) ?? 0)}s" />{/if}
-              {/each}
+              </defs>
+              <circle class="sun" cx={S.sun.x} cy={S.sun.y} r={S.sun.r} />
+              {#each S.clouds as d, i (i)}<path class="cloud" {d} />{/each}
+              {#each S.birds as d, i (i)}<path class="bird" {d} />{/each}
+              <path d={S.far} fill="url(#roll-far)" />
+              {#if S.motif}
+                {@const m = S.motif}
+                <g class="motif">
+                  {#if m.kind === 'haeuser'}
+                    {#each [0, 1, 2] as k (k)}
+                      <rect x={m.x - 40 + k * 28} y={m.y - k * 3} width="20" height="14" />
+                      <path d="M{m.x - 45 + k * 28} {m.y + 1 - k * 3} h30 l-6 -8 h-18 Z" />
+                    {/each}
+                  {:else if m.kind === 'pagode'}
+                    <rect x={m.x - 8} y={m.y - 14} width="16" height="34" />
+                    <path d="M{m.x - 16} {m.y - 12} h32 l-6 -6 h-20 Z M{m.x - 13} {m.y - 28} h26 l-5 -5 h-16 Z M{m.x - 10} {m.y - 42} h20 l-4 -4 h-12 Z" />
+                    <rect x={m.x - 5} y={m.y - 40} width="10" height="28" />
+                  {:else}
+                    <path class="arc" d="M{m.x - 50} {m.y + 14} Q{m.x} {m.y - 18} {m.x + 50} {m.y + 14}" />
+                  {/if}
+                </g>
+              {/if}
+              <rect x="0" y={S.mist.y} width={L.width} height={S.mist.h} fill="url(#roll-mist)" />
+              <path d={S.mid} fill="url(#roll-mid)" />
+              <path class="ground" d={S.ground} />
+              {#each S.trees as d, i (i)}<path class="tree" {d} />{/each}
+              {#if pathDone}<path class="way done" d={pathDone} />{/if}
+              {#if pathInk}<path class="way done ink" d={pathInk} pathLength="1" style:animation-delay="{timeline.trail}s" />{/if}
+              {#if pathOpen}<path class="way open" d={pathOpen} />{/if}
             </svg>
-          {/if}
-          <ol class="trail">
-            {#each u.steps as s, i (s.id)}
-              {@const st = stateOf.get(s.id) ?? 'locked'}
+            <span class="rod" aria-hidden="true"></span>
+            <span class="rod end" aria-hidden="true"></span>
+
+            <!-- Siegel der Einheit am Ende: Tipp zeigt die Kurzübersicht der Einheit -->
+            <button
+              class="seal-spot"
+              style:left="{L.seal.x}px"
+              style:top="{L.seal.y}px"
+              aria-haspopup="dialog"
+              aria-label="Einheit {view.number}: {isSealed ? 'Siegel erhalten' : 'Siegel noch offen'}, Übersicht zeigen"
+              onclick={() => !busy && (overview = view)}
+            >
+              <RollSeal hanzi={hanziOf(view)} sealed={isSealed} faint={!isSealed} fresh={stampSeal} />
+            </button>
+            <span class="cap" style:left="{L.seal.x}px" style:top="{L.seal.y + 48}px">
+              {isSealed ? 'Siegel erhalten' : 'Hier kommt das Siegel hin'}
+              {#if recap}<span class="muted">{displayPinyin(recap.pinyin)} · {recap.meaning}</span>{/if}
+            </span>
+
+            {#each view.steps as s, i (s.id)}
+              {@const p = L.pts[i]}
+              {@const st = stateIn(s)}
               {@const total = totalOf(s)}
-              {@const ring = total > 1 && st !== 'locked'}
-              {@const lb = label(s)}
-              {@const jumpHere = jumpStarts.has(s.id)}
-              <!-- Knoten seitlich versetzt (--dx), die Beschriftung auf der Seite mit mehr Platz -->
-              <li
-                class="stop {st}"
-                class:flip={shape?.sides[i] === 'left'}
+              {@const ring = total > 1 && st !== 'locked' && st !== 'done'}
+              {@const big = st === 'current'}
+              <button
+                class="nd {st}"
+                class:ringed={ring}
                 class:popped={fresh.popped === s.id}
-                style:--dx={shape?.x[i] ?? 0}
+                style:left="{p.x}px"
+                style:top="{p.y}px"
                 style:--pop-delay={fresh.popped === s.id ? `${timeline.pop}s` : undefined}
+                aria-label="{s.kind === 'neu' ? `Lektion ${s.number}: ` : ''}{shortTitle(s)}, {st === 'done'
+                  ? 'geschafft'
+                  : st === 'locked'
+                    ? 'gesperrt'
+                    : st === 'current'
+                      ? 'als Nächstes'
+                      : 'offen'}{ring ? `, ${partsOf(s)} von ${total} Teilen` : ''}"
+                aria-pressed={sel?.id === s.id}
+                onclick={() => choose(s)}
               >
-                <button
-                  class="node"
-                  aria-haspopup={s.kind === 'aussprache' ? undefined : 'dialog'}
-                  onclick={() => (jumpHere ? askJump(u.id) : s.kind === 'aussprache' ? go(stepPath(s)) : (open = s))}
+                {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={big ? 72 : 60} stroke={4} />{/if}
+                <span class="dot"
+                  >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else if s.kind === 'aussprache'}<span class="glyph latin">ā</span
+                    >{:else}<Icon name={KIND_ICONS[s.kind]} size={big ? 26 : 22} />{/if}</span
                 >
-                  <span class="spot" class:ringed={ring} aria-hidden="true">
-                    {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={84} stroke={5} />{/if}
-                    <!-- Symbol bleibt auch geschafft (gefüllte Fläche) und gesperrt (blass) stehen -->
-                    <span class="dot" class:ringed={ring}
-                      >{#if s.kind === 'zeichen'}<span class="glyph" lang="zh-Hans">字</span>{:else if s.kind === 'aussprache'}<span class="glyph latin"
-                          >ā</span
-                        >{:else}<Icon
-                          name={KIND_ICONS[s.kind]}
-                          size={30}
-                        />{/if}</span
-                    >
-                    {#if st === 'locked'}<span class="lock-badge"><Icon name="lock" size={13} stroke={2.5} /></span>{/if}
-                    {#if st === 'done' && hasStamp(s.kind)}
-                      {@const pose = stampPose(s.id)}
-                      <span
-                        class="stamp"
-                        class:fresh={fresh.stamped.has(s.id)}
-                        style:--rot="{pose.rot}deg"
-                        style:--sx="{pose.dx}px"
-                        style:--sy="{pose.dy}px"
-                        style:--stamp-delay="{timeline.stamp}s"
-                        lang="zh-Hans">好</span
-                      >
-                    {/if}
-                  </span>
-                  <span class="label">
-                    <span class="title">{lb.title}</span>
-                    <span class="sub">{lb.sub}</span>
-                    {#if st === 'current'}<span class="next-badge">Als Nächstes</span>{/if}
-                    {#if jumpHere}<span class="jump-badge"><Icon name="jump" size={15} stroke={2.25} />Springen</span>{/if}
-                  </span>
-                  {#if st === 'done' || st === 'locked'}<span class="sr-only">{st === 'done' ? 'geschafft' : 'gesperrt'}</span>{/if}
-                  {#if ring}<span class="sr-only">{partsOf(s)} von {total} Teilen geschafft</span>{/if}
-                </button>
-              </li>
+                {#if st === 'done' && hasStamp(s.kind)}
+                  {@const pose = stampPose(s.id)}
+                  <span
+                    class="stamp"
+                    class:fresh={fresh.stamped.has(s.id)}
+                    style:--rot="{pose.rot}deg"
+                    style:--sx="{pose.dx}px"
+                    style:--sy="{pose.dy}px"
+                    style:--stamp-delay="{timeline.stamp}s"
+                    lang="zh-Hans"
+                    aria-hidden="true">好</span
+                  >
+                {/if}
+              </button>
+              <button
+                class="lb {st}"
+                class:sel={sel?.id === s.id}
+                style:left="{p.x}px"
+                style:top="{p.y + (ring ? (big ? 39 : 33) : big ? 34 : 27)}px"
+                tabindex="-1"
+                aria-hidden="true"
+                onclick={() => choose(s)}>{shortTitle(s)}</button
+              >
             {/each}
-          </ol>
+            {#if momoAt && !momoHidden}
+              <span class="momo-on" class:hop={momoHop} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
+                ><Momo size={momoSize} /></span
+              >
+            {/if}
+          </div>
+        {/if}
+        <i class="pad"></i>
+      </div>
+    </div>
+
+    <!-- Fenster der gewählten Station: Zeiger auf sie, immer gleich hoch -->
+    {#if sel}
+      {@const s = sel}
+      {@const st = selState}
+      {@const total = totalOf(s)}
+      {@const n = partsOf(s)}
+      <section class="card tint {unitHue(view.number)}" bind:this={card} aria-live="polite" aria-label="Gewählte Station">
+        <span class="notch" class:off={!notchOn} style:left="{notchX}px" aria-hidden="true"></span>
+        <p class="kind" class:locked={st === 'locked'}>
+          {#if s.kind === 'zeichen'}<span class="kind-glyph" lang="zh-Hans">字</span>{:else if s.kind !== 'aussprache'}<Icon
+              name={KIND_ICONS[s.kind]}
+              size={16}
+            />{/if}<span class="ellipsis">{kicker(s)}{st === 'done' ? ' · geschafft' : ''}</span>
+        </p>
+        <h2 class="ellipsis">{s.title}</h2>
+        {#if s.kind === 'zeichen' && st !== 'locked'}
+          <p class="text write-words zh" lang="zh-Hans">
+            {#each zeichenWords(s) as w, i (w.s + w.n)}{#if i}<span class="gap"></span>{/if}<span class="nowrap">{w.s}</span>{/each}
+          </p>
+        {:else}
+          <p class="text">{cardText(s, st)}</p>
+        {/if}
+        <div class="parts" class:none={total < 2}>
+          <span class="segments" aria-hidden="true">
+            {#each Array.from({ length: Math.max(total, 1) }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
+          </span>
+          <span class="small muted">{n >= total ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : `${total} Teile`}</span>
         </div>
+        {#if st === 'locked'}
+          <button class="btn block locked" class:denied aria-disabled="true" onclick={deny}
+            ><span class="lock-icon"><Icon name="lock" size={20} /></span>Gesperrt</button
+          >
+        {:else if nudge}
+          <!-- sehr viel fällig: ein Rat, kein Hindernis; die Lektion lässt sich trotzdem starten -->
+          <div class="two">
+            <button class="btn due-btn" onclick={() => go('/wiederholen')}>Erst wiederholen</button>
+            <button class="btn primary" onclick={() => start(s)}>{startLabel(s, st)}</button>
+          </div>
+        {:else}
+          <button class="btn primary block" disabled={busy} onclick={() => start(s)}>{startLabel(s, st)}</button>
+        {/if}
       </section>
-    {:else}
-      <p class="muted">Für HSK {shown} folgen die Lektionen.</p>
-    {/each}
-    {#if !nextStep && shownUnits.length}
-      <p class="card finish">Alle bisherigen Lektionen geschafft. Weitere folgen. Wiederholen kannst du jederzeit unter „Üben“.</p>
     {/if}
+  {:else}
+    <p class="muted empty">Für HSK {shown} folgen die Lektionen.</p>
+  {/if}
+</div>
+
+{#if shelf}
+  <Popup title="Alle Rollen" sheet onclose={() => (shelf = false)}>
+    <p class="muted small shelf-sub">HSK {shown} · {shownUnits.filter((u) => sealed.has(u.id)).length} von {shownUnits.length} fertig</p>
+    <div class="rlist">
+      {#each shownUnits as u (u.id)}
+        {@const t = tally(u)}
+        {@const mini = miniScenery(u.number, 360, 50)}
+        {#if sealed.has(u.id)}
+          <button class="row full" class:here={u.id === viewId} onclick={() => openRoll(u)} aria-label="Rolle {u.number}, {u.title}, geschafft">
+            <span class="sheet"
+              ><svg viewBox="0 0 360 50" preserveAspectRatio="none" aria-hidden="true"><path class="mini-far" d={mini.far} /><path class="mini-near" d={mini.near} /></svg>
+              <span class="row-title">{u.number} · {u.title}</span><span class="row-sub">{t.total} von {t.total}</span>
+              <span class="row-seal"><RollSeal hanzi={hanziOf(u)} sealed={true} /></span></span
+            >
+          </button>
+        {:else if !canJump(u.id)}
+          <button class="row part tint {unitHue(u.number)}" class:here={u.id === viewId} onclick={() => openRoll(u)} aria-label="Rolle {u.number}, {u.title}, {t.done} von {t.total}">
+            <span class="sheet" style:width="{shelfShare(t.done, t.total) * 78}%"
+              ><svg viewBox="0 0 360 50" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><path class="mini-far" d={mini.far} /><path class="mini-near" d={mini.near} /></svg>
+              <span class="row-title nowrap">{u.number} · {u.title}</span><span class="row-sub strong">{t.done} von {t.total}</span></span
+            >
+            <span class="row-rod" aria-hidden="true"></span>
+            <span class="row-rest">noch {t.total - t.done}</span>
+          </button>
+        {:else}
+          <button class="row closed tint {unitHue(u.number)}" onclick={() => openRoll(u)} aria-label="Rolle {u.number}, {u.title}, noch zusammengerollt">
+            <span class="cyl"
+              ><span class="cap-l"></span><span class="silk"
+                ><span class="slip"><span class="slip-zh" lang="zh-Hans">{hanziOf(u) ?? ''}</span><span class="ellipsis">{u.title}</span></span></span
+              ><span class="cap-r"></span></span
+            >
+            <span class="row-steps">{t.total} Schritte</span>
+          </button>
+        {/if}
+      {/each}
+    </div>
+    <p class="muted small shelf-note">Je weiter eine Rolle offen ist, desto weiter bist du darin.</p>
+    {#if !nextStep}
+      <p class="small shelf-note">Alle bisherigen Lektionen geschafft. Weitere folgen. Wiederholen kannst du jederzeit unter „Üben“.</p>
+    {/if}
+    {#if view}<button class="ov-more" onclick={() => moreAbout(view)}>Mehr im Lehrplan<Icon name="chevron" size={18} /></button>{/if}
     <p class="muted small proto">
       Prototyp: Inhalte und Lernstand können sich noch ändern.
       {#if newAudio}
@@ -492,8 +929,8 @@
         zusammengesetzt.
       {/if}
     </p>
-  </div>
-</div>
+  </Popup>
+{/if}
 
 {#if picker}
   <Popup title="HSK-Stufe" sheet onclose={() => (picker = false)}>
@@ -559,14 +996,9 @@
           <strong>HSK {x.level}</strong>
           <span class="small muted">{x.xp} von {x.maxXp} XP</span>
         </div>
-        <span
-          class="bar"
-          role="progressbar"
-          aria-label="XP in HSK {x.level}"
-          aria-valuemin={0}
-          aria-valuemax={x.maxXp}
-          aria-valuenow={x.xp}
-        ><span style="width: {x.maxXp ? (100 * x.xp) / x.maxXp : 0}%"></span></span>
+        <span class="bar" role="progressbar" aria-label="XP in HSK {x.level}" aria-valuemin={0} aria-valuemax={x.maxXp} aria-valuenow={x.xp}
+          ><span style="width: {x.maxXp ? (100 * x.xp) / x.maxXp : 0}%"></span></span
+        >
         <span class="small muted">{x.done} von {x.lessons} Lektionen geschafft</span>
       </div>
     {/if}
@@ -577,77 +1009,6 @@
     </p>
   </Popup>
 {/if}
-
-{#if open}
-  {@const l = open}
-  {@const total = totalOf(l)}
-  {@const n = partsOf(l)}
-  <Popup title={popupTitle(l)} sheet onclose={() => (open = null)}>
-    <!-- Teile und Start-Knopf in der Farbe der Einheit -->
-    <div class="tint {unitHue(l.unitNumber)}">
-      {#if l.kind === 'test'}
-        <!-- klar als längere Prüfung erkennbar, nicht als schnelle Lektion (Startseite: views/Exam.svelte) -->
-        <p class="exam-facts">
-          <Icon name="trophy" size={18} /><span
-            >{@render dotted(['Prüfung', `${examTasks().length} Aufgaben`, `etwa ${EXAM_MINUTES} Minuten`])}</span
-          >
-        </p>
-      {/if}
-      {#if l.goal}<p class="goal">{l.goal}</p>{/if}
-      {#if l.kind === 'zeichen'}
-        <p class="goal">Ein paar Zeichen aus den Lektionen davor: erst die Strichfolge ansehen und nachzeichnen, dann aus dem Kopf schreiben.</p>
-        <p class="write-words zh" lang="zh-Hans">
-          {#each zeichenWords(l) as w, i (w.s + w.n)}{#if i}<span class="gap"></span>{/if}<span class="nowrap">{w.s}</span>{/each}
-        </p>
-      {/if}
-      {#if total > 1}
-        <div class="pop-parts">
-          <span class="segments" aria-hidden="true">
-            {#each Array.from({ length: total }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
-          </span>
-          <span class="small muted"
-            >{n >= total ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : `${total} Teile`}</span
-          >
-        </div>
-      {/if}
-      {#if l.kind === 'podcast' && l.unvoiced && openState !== 'locked'}
-        <p class="notice">Die Aufnahmen kommen noch. Bis dahin liest du den Podcast als Text.</p>
-      {/if}
-      {#if openState === 'locked' && canJump(l.unitId)}
-        <!-- statt des Start-Knopfs zwei gleich große Knöpfe: der Ausweg zurückhaltend, rechts das Schloss -->
-        <div class="start lock-row">
-          <button class="btn jump-btn" onclick={() => askJump(l.unitId)} aria-label="Zu Einheit {l.unitNumber} springen"
-            ><Icon name="jump" size={20} />Springen</button
-          >
-          {@render lockButton()}
-        </div>
-      {:else if openState === 'locked'}
-        <div class="start">{@render lockButton()}</div>
-        <p class="lock-hint">Erst die Schritte davor abschließen. Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.</p>
-      {:else}
-        {#if l.kind === 'neu' && total > 1 && again(l, openState)}
-          <p class="again">Die Wiederholung fragt Sätze und Wörter aus allen Teilen gemischt ab, jedes Mal eine andere Auswahl.</p>
-        {/if}
-        {#if l.kind === 'neu' && !again(l, openState) && due && tooMuchDue(due)}
-          <!-- sehr viel fällig (DUE_NUDGE): ein Rat, kein Hindernis; die Lektion lässt sich trotzdem starten -->
-          <p class="due-nudge">
-            <span class="due-icon" aria-hidden="true"><Icon name="replay" size={18} stroke={2.25} /></span>
-            <span><strong>Erst wiederholen?</strong> {due.words + due.sentences} Wörter und Sätze sind fällig. Eine Runde Wiederholen festigt sie, bevor Neues dazukommt.</span>
-          </p>
-          <button class="btn block due-btn" onclick={() => go('/wiederholen')}>Erst wiederholen</button>
-        {/if}
-        <button class="btn primary block start" onclick={() => start(l)}>{startLabel(l, openState)}</button>
-      {/if}
-    </div>
-  </Popup>
-{/if}
-
-<!-- gesperrt: antippbar, damit es eine Rückmeldung gibt (kurz rot, das Schloss wackelt); öffnet nichts -->
-{#snippet lockButton()}
-  <button class="btn block locked" class:denied aria-disabled="true" onclick={deny}
-    ><span class="lock-icon"><Icon name="lock" size={20} /></span>Gesperrt</button
-  >
-{/snippet}
 
 <!-- Aufzählung mit Mittelpunkten; umbrochen wird nur zwischen den Einträgen -->
 {#snippet dotted(list: readonly string[])}
@@ -665,9 +1026,7 @@
       {#if o.extras.length}<p class="ov-row"><span class="ov-label">Außerdem</span><span>{@render dotted(o.extras)}</span></p>{/if}
       <div class="ov-state">
         <span class="bar" aria-hidden="true"><span style="width: {o.complete ? 100 : o.lessons ? (100 * o.done) / o.lessons : 0}%"></span></span>
-        <span class="small muted"
-          >{o.complete ? 'Alles geschafft' : o.done ? `${o.done} von ${o.lessons} Lektionen geschafft` : 'Noch keine Lektion geschafft'}</span
-        >
+        <span class="small muted">{o.complete ? 'Alles geschafft' : o.done ? `${o.done} von ${o.lessons} Lektionen geschafft` : 'Noch keine Lektion geschafft'}</span>
       </div>
       <button class="ov-more" onclick={() => moreAbout(u)}>Mehr im Lehrplan<Icon name="chevron" size={18} /></button>
     </div>
@@ -680,7 +1039,7 @@
     <div class="tint {unitHue(u.number)}">
       <p class="jump-target">
         <span class="jump-icon" aria-hidden="true"><Icon name="jump" size={26} /></span>
-        <span><strong>{u.title}</strong><br /><span class="muted small">Einheit {u.number} · HSK {u.level}</span></span>
+        <span><strong>{u.title}</strong><br /><span class="muted small">Einheit {u.number} · HSK {u.level} · noch zusammengerollt</span></span>
       </p>
       {#if skipped.length}
         <p class="jump-skip">
@@ -689,10 +1048,7 @@
         </p>
         <button class="choice main" onclick={() => placement(u)}>
           <span class="choice-title">Einstufungstest machen</span>
-          <span class="choice-sub"
-            >Etwa {placementTasks} Fragen zum übersprungenen Stoff, {placementMinutes(placementTasks)} Minuten. Ab 80 % richtig
-            springst du.</span
-          >
+          <span class="choice-sub">Etwa {placementTasks} Fragen zum übersprungenen Stoff, {placementMinutes(placementTasks)} Minuten. Ab 80 % richtig springst du.</span>
         </button>
       {:else}
         <p class="jump-skip">Dazwischen ist nur noch Training oder Lesestoff offen. Das bleibt offen, du kannst es jederzeit nachholen.</p>
@@ -769,7 +1125,967 @@
       transform: scale(1.3);
     }
   }
-  /* Auswahl der Stufe mit ihrem Stand */
+
+  /* ---------- Seite: fest wie eine App, nur die Rolle bewegt sich ---------- */
+  :global(html:has(.learn)) {
+    overflow: hidden;
+  }
+  .learn {
+    /* Farben der Rolle: Papier, Kante, Landschaft (im dunklen Schema unten) */
+    --paper: #fbf6ea;
+    --paper-edge: #e3d5ba;
+    --paper-line: #cdbb98;
+    --far: #e7e0d1;
+    --far-low: #f3ede0;
+    --mid: #d9d0be;
+    --mid-low: #eee7d8;
+    --ground: #ddd3c0;
+    --tree: #6a6256;
+    --motif: #cfc4ae;
+    --rod: linear-gradient(90deg, #3e2414, #8a5a35 45%, #4a2a16);
+    --rod-cap: #2e1a0d;
+    height: calc(100dvh - var(--safe-top) - var(--header-h));
+    max-width: var(--col);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: calc(var(--tabbar-space) + 10px);
+    overflow: hidden;
+  }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .learn {
+      --paper: #1e1b17;
+      --paper-edge: #3a3229;
+      --paper-line: #4a4033;
+      --far: #2e2a24;
+      --far-low: #211e1a;
+      --mid: #37322b;
+      --mid-low: #26231e;
+      --ground: #2c2822;
+      --tree: #a39a8b;
+      --motif: #48413a;
+    }
+  }
+  :global(:root[data-theme='dark']) .learn {
+    --paper: #1e1b17;
+    --paper-edge: #3a3229;
+    --paper-line: #4a4033;
+    --far: #2e2a24;
+    --far-low: #211e1a;
+    --mid: #37322b;
+    --mid-low: #26231e;
+    --ground: #2c2822;
+    --tree: #a39a8b;
+    --motif: #48413a;
+  }
+  .empty {
+    margin: 24px 16px;
+  }
+
+  /* Kopf der Rolle: Pfeile außen, dazwischen Siegel, Einheit, Titel, Stand */
+  .rhead {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding: 2px 4px 0;
+    margin-bottom: 4px;
+  }
+  .roll-nav {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: var(--ink);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+  }
+  .roll-nav:disabled {
+    color: var(--outline);
+    cursor: default;
+  }
+  .roll-nav.locked {
+    color: var(--muted);
+  }
+  .roll-nav:not(:disabled):active {
+    background: var(--surface-2);
+  }
+  .rtitle {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 4px;
+    border: 0;
+    border-radius: 14px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .rtitle:active {
+    background: var(--surface-2);
+  }
+  .useal {
+    flex: none;
+    width: 36px;
+    height: 36px;
+  }
+  .rtext {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .rkicker {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .rname {
+    font-size: 1.1rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  .rname .caret {
+    margin: 0 0 0 3px;
+    vertical-align: -2px;
+  }
+  .rcount {
+    flex: none;
+    font-size: 0.8rem;
+    font-weight: 650;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  /* die Rolle: Papier quer in einer Scrollfläche, die Stäbe ragen oben und unten etwas über */
+  /* Auf hohen Bildschirmen (iPad) wird die Rolle nicht beliebig hoch: Rolle und Fenster stehen dann zusammen mittig */
+  .wrap {
+    position: relative;
+    flex: 1;
+    min-height: 190px;
+    max-height: 520px;
+    margin-top: auto;
+  }
+  .wrap::before,
+  .wrap::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 14px;
+    z-index: 3;
+    pointer-events: none;
+  }
+  .wrap::before {
+    left: 0;
+    background: linear-gradient(90deg, var(--bg), transparent);
+  }
+  .wrap::after {
+    right: 0;
+    background: linear-gradient(270deg, var(--bg), transparent);
+  }
+  .strip {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-start;
+    padding: 16px 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    touch-action: pan-x;
+    cursor: grab;
+  }
+  .strip::-webkit-scrollbar {
+    display: none;
+  }
+  .strip.busy {
+    pointer-events: none;
+  }
+  .pad {
+    flex: none;
+    width: 18px;
+    height: 1px;
+  }
+  .paper {
+    position: relative;
+    flex: none;
+    background: var(--paper);
+    border-block: 7px solid var(--paper-edge);
+    box-shadow:
+      inset 0 1px 0 var(--paper-line),
+      inset 0 -1px 0 var(--paper-line),
+      0 5px 12px rgb(60 40 20 / 0.12);
+  }
+  .scene {
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: block;
+  }
+  .far-top {
+    stop-color: var(--far);
+    stop-color: color-mix(in srgb, var(--u) 16%, var(--far));
+  }
+  .far-bottom {
+    stop-color: var(--far-low);
+  }
+  .mid-top {
+    stop-color: var(--mid);
+    stop-color: color-mix(in srgb, var(--u) 10%, var(--mid));
+  }
+  .mid-bottom {
+    stop-color: var(--mid-low);
+  }
+  .mist {
+    stop-color: var(--paper);
+  }
+  .sun {
+    fill: var(--seal);
+    opacity: 0.75;
+  }
+  .cloud {
+    fill: none;
+    stroke: var(--far);
+    stroke: color-mix(in srgb, var(--u) 16%, var(--far));
+    stroke-width: 4;
+    stroke-linecap: round;
+  }
+  .bird {
+    fill: none;
+    stroke: var(--tree);
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    opacity: 0.55;
+  }
+  .motif {
+    fill: var(--motif);
+    fill: color-mix(in srgb, var(--u) 12%, var(--motif));
+  }
+  .motif .arc {
+    fill: none;
+    stroke: var(--motif);
+    stroke-width: 4;
+  }
+  .ground {
+    fill: var(--ground);
+  }
+  .tree {
+    fill: none;
+    stroke: var(--tree);
+    stroke-width: 2;
+    stroke-linecap: round;
+    opacity: 0.5;
+  }
+  .way {
+    fill: none;
+    stroke-width: 3.2;
+    stroke-linecap: round;
+  }
+  .way.done {
+    stroke: var(--trail-on);
+  }
+  .way.open {
+    stroke: var(--muted);
+    opacity: 0.75;
+    stroke-dasharray: 0.5 8;
+  }
+  /* neu gegangen: die Tusche läuft einmal am Weg entlang */
+  .way.ink {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+    animation: ink 0.9s ease-in-out backwards;
+  }
+  @keyframes ink {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+  .rod {
+    position: absolute;
+    left: 0;
+    top: -20px;
+    bottom: -20px;
+    width: 16px;
+    border-radius: 3px;
+    background: var(--rod);
+    z-index: 2;
+    pointer-events: none;
+  }
+  .rod.end {
+    left: var(--rod-x, calc(100% - 16px));
+  }
+  .rod::before,
+  .rod::after {
+    content: '';
+    position: absolute;
+    left: -3px;
+    width: 22px;
+    height: 9px;
+    border-radius: 3px;
+    background: var(--rod-cap);
+  }
+  .rod::before {
+    top: 0;
+  }
+  .rod::after {
+    bottom: 0;
+  }
+
+  /* Stationen: geschafft gefüllt in der Farbe der Einheit, die nächste größer mit Ring, gesperrte gestrichelt */
+  .nd {
+    position: absolute;
+    z-index: 2;
+    width: 46px;
+    height: 46px;
+    translate: -50% -50%;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: inherit;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .nd :global(.ring) {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
+    pointer-events: none;
+  }
+  .dot {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--u);
+    color: var(--unit-ink);
+    box-shadow: 0 3px 0 rgb(0 0 0 / 0.2);
+    transition: transform 0.1s ease;
+  }
+  .nd:active .dot {
+    transform: scale(0.94);
+  }
+  .nd.current,
+  .nd.open {
+    width: 56px;
+    height: 56px;
+  }
+  .nd.open {
+    width: 50px;
+    height: 50px;
+  }
+  .nd.current .dot,
+  .nd.open .dot {
+    background: var(--surface);
+    color: var(--u);
+    box-shadow:
+      inset 0 0 0 4px var(--u),
+      0 0 0 4px var(--paper);
+  }
+  .nd.open .dot {
+    box-shadow:
+      inset 0 0 0 2.5px var(--u),
+      0 0 0 3px var(--paper);
+  }
+  /* mit Ring (Lektion mit mehreren Teilen): der Ring zeigt die Teile, der Knoten selbst ohne eigenen Rand */
+  .nd.ringed .dot {
+    width: calc(100% - 8px);
+    height: calc(100% - 8px);
+    box-shadow: 0 0 0 3px var(--paper);
+  }
+  /* der nächste Knoten atmet: ein Lichthof in der Farbe der Einheit */
+  .nd.current::before {
+    content: '';
+    position: absolute;
+    inset: -9px;
+    border-radius: 50%;
+    background: var(--u-soft);
+    animation: breathe 2.8s ease-in-out infinite alternate;
+  }
+  .nd.current.ringed::before {
+    inset: -14px;
+  }
+  @keyframes breathe {
+    from {
+      transform: scale(0.88);
+      opacity: 0.5;
+    }
+    to {
+      transform: scale(1.04);
+      opacity: 1;
+    }
+  }
+  .nd.locked .dot {
+    background: var(--paper);
+    color: var(--muted);
+    outline: 2px dashed var(--outline);
+    outline-offset: -2px;
+    box-shadow: none;
+  }
+  .nd.locked .dot > :global(svg),
+  .nd.locked .glyph {
+    opacity: 0.6;
+  }
+  /* gerade angekommen: springt einmal auf */
+  .nd.popped .dot {
+    animation: node-pop 0.5s var(--pop-delay, 0s) cubic-bezier(0.3, 0.7, 0.4, 1.4) backwards;
+  }
+  @keyframes node-pop {
+    from {
+      transform: scale(0.7);
+    }
+  }
+  .nd:focus-visible {
+    outline: none;
+  }
+  .nd:focus-visible .dot {
+    outline: 3px solid var(--u);
+    outline-offset: 4px;
+  }
+  .glyph {
+    font-family: var(--font-zh);
+    font-size: 24px;
+    line-height: 1;
+  }
+  .glyph.latin {
+    font-family: inherit;
+    font-size: 25px;
+    font-weight: 700;
+    transform: translateY(-2px);
+  }
+  /* bestandener Test: kleiner Stempel 好 oben rechts, je Knoten etwas anders (lib/stamp.ts) */
+  .stamp {
+    position: absolute;
+    right: -8px;
+    top: -8px;
+    width: 21px;
+    height: 21px;
+    border-radius: 5px;
+    display: grid;
+    place-items: center;
+    background: var(--seal);
+    color: var(--seal-ink);
+    font-family: var(--font-zh);
+    font-size: 14px;
+    line-height: 1;
+    box-shadow:
+      inset 0 0 0 2px rgb(255 255 255 / 0.2),
+      0 0 0 2px var(--paper);
+    transform: translate(var(--sx), var(--sy)) rotate(var(--rot));
+    pointer-events: none;
+    z-index: 1;
+  }
+  .stamp.fresh {
+    animation: stamp-in 0.4s var(--stamp-delay, 0s) cubic-bezier(0.2, 0.8, 0.3, 1.2) backwards;
+  }
+  @keyframes stamp-in {
+    from {
+      opacity: 0;
+      transform: translate(var(--sx), var(--sy)) rotate(calc(var(--rot) - 14deg)) scale(1.9);
+    }
+  }
+  .lb {
+    position: absolute;
+    z-index: 2;
+    width: 108px;
+    translate: -50% 0;
+    padding: 2px 0 4px;
+    border: 0;
+    background: none;
+    color: var(--ink);
+    opacity: 0.82;
+    font: inherit;
+    font-size: 0.76rem;
+    font-weight: 650;
+    line-height: 1.25;
+    text-align: center;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .lb.locked {
+    color: var(--muted);
+    opacity: 1;
+  }
+  .lb.current {
+    opacity: 1;
+    font-weight: 800;
+    font-size: 0.8rem;
+  }
+  /* gewählte Station: kurzer Strich in der Farbe der Einheit unter der Beschriftung */
+  .lb.sel::after {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 3px;
+    margin: 4px auto 0;
+    border-radius: 2px;
+    background: var(--u);
+  }
+  .momo-on {
+    position: absolute;
+    z-index: 3;
+    width: 50px;
+    height: 50px;
+    translate: -50% -100%;
+    pointer-events: none;
+    transition:
+      left 0.7s cubic-bezier(0.4, 1.3, 0.5, 1),
+      top 0.7s cubic-bezier(0.4, 1.3, 0.5, 1);
+  }
+  .momo-on.hop {
+    animation: hop 0.5s 2;
+  }
+  @keyframes hop {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    40% {
+      transform: translateY(-10px);
+    }
+  }
+  .seal-spot {
+    position: absolute;
+    z-index: 2;
+    width: 76px;
+    height: 76px;
+    translate: -50% -50%;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+  .seal-spot:focus-visible {
+    outline: 3px solid var(--u);
+    outline-offset: 4px;
+    border-radius: 10px;
+  }
+  .cap {
+    position: absolute;
+    z-index: 2;
+    width: 124px;
+    translate: -50% 0;
+    display: flex;
+    flex-direction: column;
+    font-size: 0.74rem;
+    font-weight: 650;
+    line-height: 1.3;
+    text-align: center;
+    color: var(--ink);
+    opacity: 0.85;
+    pointer-events: none;
+  }
+
+  /* ---------- Fenster der gewählten Station ---------- */
+  .card {
+    position: relative;
+    flex: none;
+    width: calc(100% - 32px);
+    max-width: 560px;
+    margin: 12px auto auto;
+    padding: 14px 16px 16px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .notch {
+    position: absolute;
+    top: -8px;
+    width: 14px;
+    height: 14px;
+    background: var(--surface);
+    border-left: 1px solid var(--line);
+    border-top: 1px solid var(--line);
+    transform: translateX(-50%) rotate(45deg);
+    transition: opacity 0.15s;
+  }
+  .notch.off {
+    opacity: 0;
+  }
+  .kind {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--u);
+  }
+  .kind.locked {
+    color: var(--muted);
+  }
+  .kind :global(svg),
+  .kind-glyph {
+    flex: none;
+  }
+  .kind-glyph {
+    font-family: var(--font-zh);
+    font-size: 1rem;
+    line-height: 1;
+  }
+  .card h2 {
+    margin: 0;
+    font-size: 1.12rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+  /* immer drei Zeilen hoch (auf niedrigen Bildschirmen weniger), damit die Rolle beim Wählen nicht springt */
+  .text {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: var(--muted);
+    height: 4.2em;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+  }
+  .write-words {
+    height: auto;
+    min-height: 4.2em;
+    max-height: 4.2em;
+    font-size: 1.5rem;
+    line-height: 1.4;
+    color: var(--ink);
+    display: block;
+  }
+  .write-words .gap {
+    display: inline-block;
+    width: 0.6em;
+  }
+  .parts {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 20px;
+  }
+  .parts.none {
+    visibility: hidden;
+  }
+  .segments {
+    display: inline-flex;
+    gap: 4px;
+  }
+  .segments span {
+    width: 18px;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--surface-2);
+  }
+  .segments span.on {
+    background: var(--accent);
+  }
+  .card .btn {
+    margin-top: 2px;
+  }
+  .two {
+    display: flex;
+    gap: 10px;
+  }
+  .two > .btn {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 10px;
+  }
+  .due-btn {
+    background: transparent;
+    border: 1.5px solid var(--u);
+    color: var(--u);
+  }
+  /* gesperrt: grauer Knopf mit Schloss; antippen: kurz rot, das Schloss wackelt */
+  .btn.locked {
+    background: var(--surface-2);
+    border-color: transparent;
+    color: var(--muted);
+    cursor: default;
+    transition:
+      background-color 0.4s ease-out,
+      border-color 0.4s ease-out,
+      color 0.4s ease-out;
+  }
+  .btn.locked.denied {
+    background: var(--bad-soft);
+    border-color: var(--bad);
+    color: var(--bad);
+    transition-duration: 0.06s;
+  }
+  .lock-icon {
+    display: inline-flex;
+    transform-origin: 50% 15%;
+  }
+  .denied .lock-icon {
+    animation: lock-wiggle 0.45s ease-in-out;
+  }
+  @keyframes lock-wiggle {
+    20% {
+      transform: rotate(-16deg);
+    }
+    40% {
+      transform: rotate(13deg);
+    }
+    60% {
+      transform: rotate(-8deg);
+    }
+    80% {
+      transform: rotate(4deg);
+    }
+  }
+  /* niedrige Bildschirme: das Fenster wird knapper, die Rolle bleibt groß genug */
+  @media (max-height: 760px) {
+    .text {
+      height: 2.8em;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+    }
+    .write-words {
+      min-height: 2.8em;
+      max-height: 2.8em;
+      font-size: 1.3rem;
+    }
+    .card {
+      margin-top: 10px;
+      padding: 12px 14px 14px;
+      gap: 6px;
+    }
+  }
+  @media (max-height: 640px) {
+    .text {
+      height: 1.4em;
+      -webkit-line-clamp: 1;
+      line-clamp: 1;
+    }
+    .write-words {
+      min-height: 1.4em;
+      max-height: 1.4em;
+      font-size: 1.1rem;
+      line-height: 1.3;
+    }
+    .parts {
+      display: none;
+    }
+    .card .btn {
+      min-height: 46px;
+    }
+    .wrap {
+      min-height: 170px;
+    }
+  }
+
+  /* ---------- Alle Rollen ---------- */
+  .shelf-sub {
+    margin: -4px 0 12px;
+    font-weight: 600;
+  }
+  .rlist {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 58px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .row:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .sheet {
+    position: relative;
+    flex: none;
+    height: 58px;
+    width: 100%;
+    overflow: hidden;
+    background: var(--paper, #fbf6ea);
+    border-block: 4px solid var(--paper-edge, #e3d5ba);
+  }
+  .rlist {
+    --paper: #fbf6ea;
+    --paper-edge: #e3d5ba;
+    --far: #e3dccd;
+    --ground: #cfc4ae;
+  }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .rlist {
+      --paper: #1e1b17;
+      --paper-edge: #3a3229;
+      --far: #2e2a24;
+      --ground: #3a342c;
+    }
+  }
+  :global(:root[data-theme='dark']) .rlist {
+    --paper: #1e1b17;
+    --paper-edge: #3a3229;
+    --far: #2e2a24;
+    --ground: #3a342c;
+  }
+  .sheet svg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .mini-far {
+    fill: var(--far);
+  }
+  .mini-near {
+    fill: var(--ground);
+  }
+  .row-title {
+    position: absolute;
+    left: 12px;
+    top: 4px;
+    right: 56px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .row.part .row-title {
+    right: 8px;
+  }
+  .row-sub {
+    position: absolute;
+    left: 12px;
+    top: 24px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .row-sub.strong {
+    color: var(--u);
+    font-weight: 750;
+  }
+  .row-seal {
+    position: absolute;
+    right: 12px;
+    top: 9px;
+    width: 32px;
+    height: 32px;
+  }
+  .row.here .sheet {
+    box-shadow: inset 3px 0 0 var(--ink);
+  }
+  .row-rod {
+    flex: none;
+    width: 9px;
+    height: 64px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #3e2414, #8a5a35 45%, #4a2a16);
+  }
+  .row-rest {
+    flex: 1;
+    height: 48px;
+    margin-left: 6px;
+    border: 1.5px dashed var(--line);
+    border-radius: 4px;
+    display: grid;
+    place-items: center;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .row.closed {
+    gap: 12px;
+  }
+  .cyl {
+    flex: none;
+    width: min(236px, 64%);
+    display: flex;
+    align-items: center;
+    opacity: 0.78;
+  }
+  .cap-l,
+  .cap-r {
+    flex: none;
+    width: 7px;
+    height: 44px;
+    border-radius: 2px;
+    background: #4a3a2c;
+  }
+  .silk {
+    flex: 1;
+    min-width: 0;
+    height: 32px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    background-color: var(--u);
+    background-image: linear-gradient(180deg, rgb(255 255 255 / 0.36), rgb(255 255 255 / 0) 40%, rgb(0 0 0 / 0.2));
+  }
+  .slip {
+    min-width: 0;
+    max-width: 100%;
+    height: 24px;
+    padding: 0 8px;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 0.78rem;
+    font-weight: 700;
+  }
+  .slip-zh {
+    flex: none;
+    font-family: var(--font-zh);
+    font-size: 1rem;
+    color: var(--u);
+  }
+  .row-steps {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .shelf-note {
+    margin: 14px 0 0;
+    text-align: center;
+  }
+  .proto {
+    margin: 10px 2px 0;
+  }
+
+  /* ---------- Stufe, Siegel, Tagesserie, XP ---------- */
   .levels {
     display: flex;
     flex-direction: column;
@@ -823,7 +2139,6 @@
   .later {
     margin: 12px 2px 0;
   }
-  /* Siegel der Einheiten: vier je Zeile, offene als gestrichelter Umriss */
   .seals {
     margin-top: 18px;
     padding-top: 14px;
@@ -872,7 +2187,6 @@
     line-height: 1;
     min-height: 1em;
   }
-  /* Fenster zu Tagesserie und XP */
   .big {
     display: flex;
     align-items: center;
@@ -905,524 +2219,8 @@
     font-size: 0.92rem;
     line-height: 1.45;
   }
-  .proto {
-    margin: 8px 4px 0;
-  }
-  /* Ende des Pfads, wenn alles geschafft ist */
-  .finish {
-    margin: 0 0 16px;
-    line-height: 1.45;
-  }
 
-  /* Weg: Abschnitte je Einheit, schmal und mittig, auch auf großen Bildschirmen */
-  .main {
-    width: 100%;
-    max-width: 560px;
-    margin: 0 auto;
-    /* Höhe des Einheitenkopfs samt Rand darüber, für die Mitte beim Öffnen (der Kopf ist meist einzeilig) */
-    --banner-h: 96px;
-  }
-  .unit {
-    /* Knoten, Ring darum, Abstand zwischen zwei Knoten und wie weit ein Knoten höchstens zur Seite rückt (Anteil der
-       Breite, lib/trail.ts gibt je Knoten -1 bis 1 vor) */
-    --node: 64px;
-    --spot: 84px;
-    --gap: 46px;
-    --swing: min(23%, 110px);
-    --line: var(--u-line);
-  }
-  /* Kopf der Einheit: bleibt unter der Kopfzeile stehen, solange sein Abschnitt zu sehen ist (sticky im Abschnitt).
-     Der Abstand zur nächsten Einheit steht im Abschnitt (unten im Weg), darum schiebt der nächste Kopf ihn genau dann
-     hinaus, wenn er oben ankommt. Der Rand in Seitenfarbe deckt den Weg auch an den runden Ecken ab, der Verlauf
-     darunter lässt die Knoten weich verschwinden. */
-  .banner-wrap {
-    position: sticky;
-    top: calc(var(--safe-top) + var(--header-h));
-    z-index: 3;
-    padding-top: 8px;
-    background: var(--bg);
-  }
-  .banner-wrap::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 100%;
-    height: 14px;
-    background: linear-gradient(var(--bg), transparent);
-    pointer-events: none;
-  }
-  .banner {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 16px 16px 16px 20px;
-    border-radius: 20px;
-    background: var(--u);
-    color: var(--unit-ink);
-  }
-  .banner-text {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-  }
-  .kicker {
-    font-size: 0.78rem;
-    font-weight: 750;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    opacity: 0.9;
-  }
-  .banner h3 {
-    margin: 0;
-    font-size: 1.25rem;
-    line-height: 1.25;
-    font-weight: 800;
-    text-wrap: balance;
-  }
-  /* Titel als Knopf: der ganze Kopf ist die Tippfläche (::after über dem Kopf); der kleine Pfeil zeigt, dass ein Fenster
-     aufgeht (wie bei „HSK 1“ oben) */
-  .banner {
-    position: relative;
-  }
-  .unit-btn {
-    display: inline;
-    padding: 0;
-    border: 0;
-    background: none;
-    color: inherit;
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .unit-btn::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 20px;
-  }
-  .unit-btn:focus-visible {
-    outline: none;
-  }
-  .unit-btn:focus-visible::after {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-  .unit-btn .caret {
-    display: inline-flex;
-    margin: 0 0 0 4px;
-    vertical-align: -2px;
-    color: inherit;
-    opacity: 0.8;
-  }
-  .banner:active {
-    filter: brightness(0.96);
-  }
-  .banner-icon {
-    width: 56px;
-    height: 56px;
-    flex-shrink: 0;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--unit-veil);
-  }
-  /* unten der Abstand zur nächsten Einheit (siehe .banner-wrap) */
-  .trail {
-    position: relative;
-    list-style: none;
-    margin: 0;
-    padding: 30px 0 32px;
-    display: flex;
-    flex-direction: column;
-    gap: var(--gap);
-  }
-  /* Weg unter den Knoten (SVG, gezeichnet in drawWay): breit und rund, gegangen dunkelgrau, noch offen hellgrau */
-  .trail-box {
-    position: relative;
-  }
-  .way {
-    position: absolute;
-    left: 0;
-    top: 0;
-    overflow: visible;
-    pointer-events: none;
-  }
-  .way path {
-    fill: none;
-    stroke: var(--trail-off);
-    stroke-width: 10;
-    stroke-linecap: round;
-    transition: stroke 0.4s ease-out;
-  }
-  .way path.walked {
-    stroke: var(--trail-on);
-  }
-  /* neu gegangener Abschnitt: die Tusche läuft einmal am Weg entlang (ohne Bewegung steht er gleich dunkel da) */
-  .way path.ink {
-    stroke: var(--trail-on);
-    stroke-dasharray: 1;
-    stroke-dashoffset: 0;
-    animation: ink 0.6s ease-in-out backwards;
-  }
-  @keyframes ink {
-    from {
-      stroke-dashoffset: 1;
-    }
-  }
-  /* nächster Knoten, bei dem der Weg gerade angekommen ist: springt einmal auf */
-  .stop.popped .dot {
-    animation: node-pop 0.5s var(--pop-delay, 0s) cubic-bezier(0.3, 0.7, 0.4, 1.4) backwards;
-  }
-  @keyframes node-pop {
-    from {
-      transform: scale(0.7);
-    }
-  }
-  .stop {
-    position: relative;
-  }
-  /* Knoten um --dx versetzt: Spalte 1 reicht bis kurz vor den Knoten, Spalte 3 nimmt den Rest */
-  .node {
-    position: relative;
-    z-index: 1;
-    width: 100%;
-    display: grid;
-    grid-template-columns: calc(50% + var(--dx, 0) * var(--swing) - var(--spot) / 2 - 12px) var(--spot) minmax(0, 1fr);
-    column-gap: 12px;
-    align-items: start;
-    padding: 0;
-    border: 0;
-    background: none;
-    color: inherit;
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-    touch-action: manipulation;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .node:focus-visible {
-    outline: none;
-  }
-  .node:focus-visible .dot {
-    outline: 3px solid var(--u);
-    outline-offset: 4px;
-  }
-  /* Platz für Knoten und Ring; die Fläche in Seitenfarbe lässt die Linie kurz vor dem Ring enden */
-  .spot {
-    grid-column: 2;
-    grid-row: 1;
-    position: relative;
-    width: var(--spot);
-    height: var(--spot);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: var(--bg);
-  }
-  /* Beim Öffnen steht der nächste Knoten in der Mitte des freien Bereichs: unter Kopfzeile und Einheitenkopf, über
-     der Tab-Leiste (scrollIntoView zentriert den Knoten samt diesem Rand) */
-  .stop.current .spot {
-    scroll-margin-top: calc(var(--safe-top) + var(--header-h) + var(--banner-h));
-    scroll-margin-bottom: var(--tabbar-space);
-  }
-  .spot :global(.ring) {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-  }
-  .dot {
-    width: var(--node);
-    height: var(--node);
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: 3px solid var(--u);
-    background: var(--surface);
-    color: var(--u);
-    transition: transform 0.1s ease;
-  }
-  .node:active .dot {
-    transform: scale(0.95);
-  }
-  .stop.done .dot {
-    background: var(--u);
-    color: var(--unit-ink);
-    box-shadow: inset 0 -4px 0 rgb(0 0 0 / 0.16);
-  }
-  /* der nächste Knoten atmet: ein Lichthof in der Farbe der Einheit, langsam größer und kleiner (bei „Bewegung
-     reduzieren“ steht er still) */
-  .dot {
-    position: relative;
-  }
-  .stop.current .spot::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 50%;
-    background: var(--u-soft);
-    animation: breathe 2.8s ease-in-out infinite alternate;
-  }
-  .stop.current .dot:not(.ringed) {
-    box-shadow: 0 0 0 4px var(--bg);
-  }
-  /* mit Ring um den Knoten: der Lichthof liegt außen um den Ring */
-  .stop.current .spot.ringed::before {
-    inset: -7px;
-  }
-  @keyframes breathe {
-    from {
-      transform: scale(0.88);
-      opacity: 0.5;
-    }
-    to {
-      transform: scale(1.04);
-      opacity: 1;
-    }
-  }
-  /* gesperrt: kleines Schloss unten rechts am Knoten, im selben Grau wie der Knoten */
-  .lock-badge {
-    position: absolute;
-    right: calc((var(--spot) - var(--node)) / 2 - 4px);
-    bottom: calc((var(--spot) - var(--node)) / 2 - 4px);
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--surface-2);
-    color: var(--muted);
-    box-shadow: 0 0 0 2px var(--bg);
-  }
-  /* bestandener Test: kleiner Stempel 好 oben rechts, je Knoten etwas anders (lib/stamp.ts); bewusst klein und ohne
-     Schatten, damit er nicht vom Weg ablenkt */
-  .stamp {
-    position: absolute;
-    right: calc((var(--spot) - var(--node)) / 2 - 9px);
-    top: calc((var(--spot) - var(--node)) / 2 - 9px);
-    width: 23px;
-    height: 23px;
-    border-radius: 6px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--seal);
-    color: var(--seal-ink);
-    font-family: var(--font-zh);
-    font-size: 15px;
-    line-height: 1;
-    opacity: 0.92;
-    box-shadow:
-      inset 0 0 0 2px rgb(255 255 255 / 0.2),
-      0 0 0 2px var(--bg);
-    transform: translate(var(--sx), var(--sy)) rotate(var(--rot));
-    pointer-events: none;
-  }
-  /* gerade geschafft: der Stempel wird einmal aufgedrückt */
-  .stamp.fresh {
-    animation: stamp-in 0.4s var(--stamp-delay, 0s) cubic-bezier(0.2, 0.8, 0.3, 1.2) backwards;
-  }
-  @keyframes stamp-in {
-    from {
-      opacity: 0;
-      transform: translate(var(--sx), var(--sy)) rotate(calc(var(--rot) - 14deg)) scale(1.9);
-    }
-  }
-  /* gesperrt: grau statt in der Farbe der Einheit, damit gesperrte Knoten hinter dem nächsten zurücktreten */
-  .stop.locked .dot {
-    background: var(--surface-2);
-    border-color: var(--surface-2);
-    color: var(--muted);
-  }
-  .stop.locked .dot :global(svg),
-  .stop.locked .dot .glyph {
-    opacity: 0.5;
-  }
-  /* Zeichen-Knoten: das Zeichen 字 statt eines Symbols, etwa so groß wie die Symbole */
-  .glyph {
-    font-family: var(--font-zh);
-    font-size: 30px;
-    line-height: 1;
-  }
-  /* Knoten „Aussprache“: ā wie auf der Kachel „Töne“, etwas tiefer gesetzt, damit es optisch mittig sitzt */
-  .glyph.latin {
-    font-family: inherit;
-    font-size: 32px;
-    font-weight: 700;
-    transform: translateY(-2px);
-  }
-  .label {
-    grid-column: 3;
-    grid-row: 1;
-    min-height: var(--spot);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 2px;
-    min-width: 0;
-  }
-  .stop.flip .label {
-    grid-column: 1;
-    align-items: flex-end;
-    text-align: right;
-  }
-  /* etwas kleiner, damit lange Wörter wie „Entschuldigung!“ am Handy ganz in die Spalte passen (ohne Silbentrennung,
-     die Safari auch dort setzt, wo das Wort in die nächste Zeile passt). Bei größerer Schrift (Optionen) passen sie
-     nicht mehr: Dann trennt die Silbentrennung, und wo sie nicht greift, bricht das Wort am Zeilenende um, statt über
-     den Rand zu laufen. */
-  .title {
-    font-size: 0.95rem;
-    font-weight: 700;
-    line-height: 1.25;
-    overflow-wrap: anywhere;
-  }
-  :global(:root[data-large-text]) .title {
-    -webkit-hyphens: auto;
-    hyphens: auto;
-  }
-  .sub {
-    font-size: 0.84rem;
-    line-height: 1.3;
-    color: var(--muted);
-  }
-  .stop.locked .title {
-    color: var(--muted);
-  }
-  .next-badge {
-    margin-top: 4px;
-    padding: 2px 10px;
-    border-radius: 999px;
-    background: var(--u);
-    color: var(--unit-ink);
-    font-size: 0.75rem;
-    font-weight: 750;
-    white-space: nowrap;
-  }
-  /* erste Lektion einer gesperrten Einheit: an der Stelle von „Als Nächstes“, aber nur umrandet */
-  .jump-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    margin-top: 5px;
-    padding: 2px 10px 2px 8px;
-    border: 1.5px solid var(--u);
-    border-radius: 999px;
-    background: var(--surface);
-    color: var(--ink);
-    font-size: 0.75rem;
-    font-weight: 750;
-    white-space: nowrap;
-  }
-  .jump-badge :global(svg) {
-    color: var(--u);
-  }
-  /* nur für Bildschirmleser: der Ring selbst ist ausgeblendet */
-  .sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-  /* Lernziel: was man in der Lektion lernt (Wörter und Grammatik stehen im Lehrplan unter Optionen) */
-  .goal {
-    margin: 2px 0 0;
-    line-height: 1.45;
-  }
-  /* Wörter eines Zeichen-Knotens, groß und mit Abstand */
-  .write-words {
-    margin: 12px 0 0;
-    font-size: 1.7rem;
-    line-height: 1.4;
-  }
-  .write-words .gap {
-    display: inline-block;
-    width: 0.6em;
-  }
-  .exam-facts {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin: 0 0 8px;
-    font-size: 0.95rem;
-    font-weight: 700;
-    color: var(--accent);
-  }
-  .exam-facts :global(svg) {
-    flex: none;
-  }
-  .pop-parts {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin: 14px 0 0;
-  }
-  .segments {
-    display: inline-flex;
-    gap: 4px;
-  }
-  .segments span {
-    width: 18px;
-    height: 6px;
-    border-radius: 3px;
-    background: var(--surface-2);
-  }
-  .segments span.on {
-    background: var(--accent);
-  }
-  .start {
-    margin-top: 16px;
-  }
-  /* geschaffte Lektion: was „Wiederholen“ bringt */
-  .again {
-    margin: 14px 0 0;
-    color: var(--muted);
-    font-size: 0.92rem;
-    line-height: 1.45;
-  }
-  .again + .start {
-    margin-top: 12px;
-  }
-  /* sehr viel fällig: Rat zum Wiederholen über dem Start-Knopf, ruhig, der Knopf dazu nur umrandet */
-  .due-nudge {
-    display: flex;
-    gap: 10px;
-    margin: 14px 0 0;
-    font-size: 0.92rem;
-    line-height: 1.45;
-  }
-  .due-icon {
-    flex: none;
-    display: grid;
-    place-items: center;
-    width: 30px;
-    height: 30px;
-    border-radius: 50%;
-    background: var(--u-soft);
-    color: var(--u);
-  }
-  .due-btn {
-    margin-top: 12px;
-    background: transparent;
-    border: 1.5px solid var(--u);
-    color: var(--u);
-  }
-  .due-btn + .start {
-    margin-top: 10px;
-  }
-  /* Fenster „Zu Einheit N springen?“: Ziel, was übersprungen wird, zwei Wege als große Knöpfe */
+  /* ---------- Springen, Übersicht der Einheit ---------- */
   .jump-target {
     display: flex;
     align-items: center;
@@ -1479,67 +2277,6 @@
     line-height: 1.4;
     opacity: 0.85;
   }
-  /* gesperrter Knoten: grauer Knopf mit Schloss an der Stelle des Start-Knopfs, in einer springbaren Einheit links
-     daneben gleich groß der Sprung, nur umrandet in der Farbe der Einheit */
-  .btn.locked {
-    background: var(--surface-2);
-    border-color: transparent;
-    color: var(--muted);
-    cursor: default;
-    transition:
-      background-color 0.4s ease-out,
-      border-color 0.4s ease-out,
-      color 0.4s ease-out;
-  }
-  /* Rückmeldung beim Antippen: kurz rot, dann zurück; das Schloss wackelt wie beim Rütteln */
-  .btn.locked.denied {
-    background: var(--bad-soft);
-    border-color: var(--bad);
-    color: var(--bad);
-    transition-duration: 0.06s;
-  }
-  .lock-icon {
-    display: inline-flex;
-    transform-origin: 50% 15%;
-  }
-  .denied .lock-icon {
-    animation: lock-wiggle 0.45s ease-in-out;
-  }
-  @keyframes lock-wiggle {
-    20% {
-      transform: rotate(-16deg);
-    }
-    40% {
-      transform: rotate(13deg);
-    }
-    60% {
-      transform: rotate(-8deg);
-    }
-    80% {
-      transform: rotate(4deg);
-    }
-  }
-  .lock-row {
-    display: flex;
-    gap: 10px;
-  }
-  .lock-row > .btn {
-    flex: 1 1 0;
-    min-width: 0;
-    padding: 0 12px;
-  }
-  .jump-btn {
-    background: transparent;
-    border: 1.5px solid var(--u);
-    color: var(--u);
-  }
-  .lock-hint {
-    margin: 10px 0 0;
-    color: var(--muted);
-    font-size: 0.88rem;
-    line-height: 1.45;
-  }
-  /* Übersicht einer Einheit: wenige Zeilen, Beschriftung klein über dem Text */
   .nowrap {
     white-space: nowrap;
   }
@@ -1591,14 +2328,12 @@
     outline: 2px solid var(--accent);
   }
   @media (hover: hover) and (pointer: fine) {
-    .node:hover .dot {
-      transform: scale(1.04);
+    .nd:hover .dot {
+      transform: scale(1.05);
     }
-    .banner:hover {
-      filter: brightness(1.05);
-    }
-    .node:hover .jump-badge {
-      background: var(--u-soft);
+    .rtitle:hover,
+    .roll-nav:not(:disabled):hover {
+      background: var(--surface-2);
     }
     .choice:hover {
       filter: brightness(1.04);
@@ -1607,16 +2342,6 @@
   @media (prefers-reduced-motion: reduce) {
     .dot {
       transition: none;
-    }
-  }
-  /* schmale Handys (bis 380 px): Knoten etwas kleiner, damit die Beschriftung genug Platz hat */
-  @media (max-width: 380px) {
-    .unit {
-      --node: 58px;
-      --spot: 76px;
-    }
-    .node {
-      column-gap: 10px;
     }
   }
 </style>
