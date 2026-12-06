@@ -1,10 +1,114 @@
 {
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-01"
+    "date": "2026-12-06"
   },
   "intro": [
     "Im Chinesischen trägt jede Silbe einen festen Tonhöhenverlauf, den Ton. Er gehört zum Wort wie seine Laute: mā, má, mǎ und mà sind vier verschiedene Silben mit verschiedenen Bedeutungen (妈 Mutter, 麻 Hanf, 马 Pferd, 骂 schimpfen). Im Pinyin steht der Ton als Zeichen über dem Vokal."
+  ],
+  "units": [
+    {
+      "id": "toene",
+      "title": "Die Töne",
+      "text": "Vier Töne und der leichte Ton, einzeln und zu zweit.",
+      "stages": [
+        {
+          "id": "vier-toene",
+          "title": "Die vier Töne",
+          "glyph": "ā á",
+          "goal": "Jede Silbe hat ihren Tonverlauf: hoch, steigend, tief oder fallend.",
+          "tones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "pitfalls": true,
+          "drill": "tones"
+        },
+        {
+          "id": "unterschied",
+          "title": "Hör den Unterschied",
+          "glyph": "买卖",
+          "goal": "Gleiche Silbe, anderer Ton, anderes Wort.",
+          "contrasts": true,
+          "drill": "contrast"
+        },
+        {
+          "id": "leichter-ton",
+          "title": "Der leichte Ton",
+          "glyph": "ma",
+          "goal": "Manche Silben sind kurz und leicht, ohne eigenen Ton.",
+          "tones": [
+            5
+          ],
+          "rules": [
+            "leicht"
+          ],
+          "drill": "pairs",
+          "pool": "neutral"
+        },
+        {
+          "id": "tonpaare",
+          "title": "Tonpaare",
+          "glyph": "1+4",
+          "goal": "Zwei Töne hintereinander sicher hören.",
+          "intro": "In Wörtern mit zwei Silben folgen die Töne direkt aufeinander. Ein 3. Ton vorn bleibt dabei tief und steigt nicht wieder an: 老师 lǎoshī.",
+          "examples": [
+            "老师|lao3 shi1",
+            "明天|ming2 tian1",
+            "再见|zai4 jian4"
+          ],
+          "drill": "pairs"
+        }
+      ]
+    },
+    {
+      "id": "aenderungen",
+      "title": "Tonänderungen",
+      "text": "Geschrieben wird die Grundform, gesprochen klingt es anders.",
+      "stages": [
+        {
+          "id": "dritter-ton",
+          "title": "Zwei 3. Töne",
+          "glyph": "3+3",
+          "goal": "Vor einem 3. Ton klingt ein 3. Ton wie ein 2. Ton.",
+          "rules": [
+            "zwei-dritte",
+            "ketten"
+          ],
+          "drill": "pairs",
+          "pool": "sandhi"
+        },
+        {
+          "id": "bu-yi",
+          "title": "不 und 一",
+          "glyph": "不一",
+          "goal": "不 und 一 wechseln ihren Ton je nach der Silbe danach.",
+          "rules": [
+            "bu",
+            "yi"
+          ],
+          "drill": "pairs",
+          "pool": "bu-yi"
+        }
+      ]
+    },
+    {
+      "id": "schrift",
+      "title": "Schreibweise",
+      "text": "Wo das Tonzeichen im Pinyin steht.",
+      "stages": [
+        {
+          "id": "tonzeichen",
+          "title": "Wo das Tonzeichen steht",
+          "glyph": "ǎ",
+          "goal": "Das Tonzeichen steht immer auf einem bestimmten Vokal der Silbe.",
+          "marks": true,
+          "drill": "marks"
+        }
+      ]
+    }
   ],
   "tones": [
     {
@@ -123,8 +227,10 @@
   ],
   "rules": [
     {
+      "id": "zwei-dritte",
       "title": "Zwei 3. Töne",
       "text": "Stehen zwei 3. Töne direkt hintereinander, spricht man den ersten wie einen 2. Ton: 你好 klingt ní hǎo, nicht zweimal tief. Geschrieben wird weiter nǐ hǎo. Steht ein leichter Ton dazwischen, ändert sich nichts: 你们好 bleibt nǐmen hǎo.",
+      "changes": [{ "from": [3, 3], "to": [2, 3] }],
       "examples": [
         "你好|ni3 hao3",
         "可以|ke3 yi3",
@@ -132,10 +238,13 @@
       ]
     },
     {
+      "id": "ketten",
       "title": "Ketten von 3. Tönen",
-      "text": "In 我很好 folgen drei 3. Töne aufeinander. In flüssiger Rede gehen die ersten beiden nach oben wie ein 2. Ton: wó hén hǎo. Langsam und betont hört man auch wǒ hén hǎo."
+      "text": "In 我很好 folgen drei 3. Töne aufeinander. In flüssiger Rede gehen die ersten beiden nach oben wie ein 2. Ton: wó hén hǎo. Langsam und betont hört man auch wǒ hén hǎo.",
+      "changes": [{ "from": [3, 3, 3], "to": [2, 2, 3] }]
     },
     {
+      "id": "leicht",
       "title": "Leichte Silben",
       "text": "Manche Silben werden im neutralen Ton gesprochen, kurz und leicht: die zweite Silbe von 谢谢 xièxie und 客气 kèqi, das 不 in 对不起 duìbuqǐ.",
       "examples": [
@@ -144,16 +253,23 @@
       ]
     },
     {
+      "id": "bu",
       "title": "不 vor dem 4. Ton",
       "text": "Vor einer Silbe im 4. Ton spricht man 不 im 2. Ton: 不是 bú shì, 不客气 bú kèqi. Vor allen anderen Tönen bleibt es bù. Die App zeigt den gesprochenen Ton an.",
+      "changes": [{ "from": [4, 4], "to": [2, 4] }],
       "examples": [
         "不客气|bu2 ke4 qi5",
         "不要|bu2 yao4"
       ]
     },
     {
+      "id": "yi",
       "title": "Der Tonwechsel von 一",
       "text": "Allein, beim Zählen, am Ende einer Zahl und in Ordnungszahlen bleibt 一 yī: 一, 十一, 第一. Vor einem 4. Ton wird es yí, auch vor 个: 一个 yí ge. Vor dem 1., 2. und 3. Ton wird es yì: 一百 yìbǎi, 一千 yìqiān.",
+      "changes": [
+        { "from": [1, 4], "to": [2, 4] },
+        { "from": [1, 1], "to": [4, 1] }
+      ],
       "examples": [
         "一下|yi2 xia4",
         "一些|yi4 xie1",

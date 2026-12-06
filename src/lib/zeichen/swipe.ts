@@ -1,5 +1,5 @@
-// Wischen zwischen den Reitern von „Zeichen üben“ (Zeichnen ↔ Decks) und „Pinyin üben“ (Lernen ↔ Tabelle), ohne
-// Svelte-Zustand (Tests: swipe.test.ts). Ein Wisch zählt nur, wenn er deutlich waagerecht und zügig ist; senkrechtes
+// Wischen zwischen den Reitern von „Zeichen üben“ (Zeichnen ↔ Decks), „Pinyin üben“ (Lernen ↔ Tabelle) und „Töne“
+// (Lernen ↔ Übersicht), ohne Svelte-Zustand (Tests: swipe.test.ts). Ein Wisch zählt nur, wenn er deutlich waagerecht und zügig ist; senkrechtes
 // Scrollen bleibt unberührt. Gewechselt wird nur innerhalb eines Bereichs.
 
 /** Reiter in ihrer Reihenfolge von links nach rechts (wie in ZeichenNav.svelte) */
@@ -7,7 +7,10 @@ export const SWIPE_TABS = ['/zeichen', '/zeichen/decks'] as const
 /** Reiter von „Pinyin üben“ (wie in views/pinyin/PinyinNav.svelte) */
 export const PINYIN_TABS = ['/pinyin', '/pinyin/tabelle'] as const
 
-const GROUPS: readonly (readonly string[])[] = [SWIPE_TABS, PINYIN_TABS]
+/** Reiter von „Töne“ (views/tones/ToneArea.svelte) */
+export const TONE_TABS = ['/toene', '/toene/uebersicht'] as const
+
+const GROUPS: readonly (readonly string[])[] = [SWIPE_TABS, PINYIN_TABS, TONE_TABS]
 
 /** Reiter des Bereichs, zu dem `path` gehört */
 export function tabGroup(path: string): readonly string[] | undefined {

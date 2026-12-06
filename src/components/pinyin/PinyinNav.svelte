@@ -2,14 +2,17 @@
   // Kopfzeile im Bereich „Pinyin üben“ wie unter „Zeichen üben“: Zurück zu „Üben“, in der Mitte die Reiter als schlichte
   // Schrift mit einem kleinen Punkt dazwischen (Lernen · Tabelle), gewählter Reiter im Akzentrot. Die Tab-Leiste unten
   // bleibt sichtbar. Ein Wechsel ersetzt den Eintrag im Verlauf, damit „Zurück“ direkt zu „Üben“ führt.
+  // Auch für „Töne“ (Lernen · Übersicht, views/tones/ToneArea.svelte): andere Reiter über `tabs` und `label`.
   import Icon from '../Icon.svelte'
   import { back, route } from '../../lib/router.svelte'
   import { switchTab } from '../../lib/zeichen/slide'
 
-  const TABS = [
+  const PINYIN_TABS = [
     { path: '/pinyin', label: 'Lernen' },
     { path: '/pinyin/tabelle', label: 'Tabelle' },
   ] as const
+
+  let { tabs = PINYIN_TABS, label = 'Pinyin üben' }: { tabs?: readonly { path: string; label: string }[]; label?: string } = $props()
 </script>
 
 <header class="header pinyin-head">
@@ -19,8 +22,8 @@
         <Icon name="back" />
       </button>
     </div>
-    <nav class="tabs" aria-label="Pinyin üben">
-      {#each TABS as t, i (t.path)}
+    <nav class="tabs" aria-label={label}>
+      {#each tabs as t, i (t.path)}
         {#if i > 0}<span class="sep" aria-hidden="true"></span>{/if}
         <button
           class="tab"

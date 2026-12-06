@@ -176,28 +176,33 @@ export function markStage(p: PinyinProgress, id: string, score: number, now: num
   return { stages: { ...p.stages, [id]: { at: now, best: Math.max(score, old?.best ?? 0) } } }
 }
 
+/** Pfad aus Gruppen mit Etappen (auch der Pfad unter „Töne“, lib/tone-stages.ts) */
+interface StageFile<S extends { id: string }> {
+  units: readonly { stages: readonly S[] }[]
+}
+
 /** alle Etappen in Pfad-Reihenfolge */
-export function allStages(file: Pick<PinyinFile, 'units'>): PinyinStage[] {
-  return file.units.flatMap((u) => u.stages)
+export function allStages<S extends { id: string } = PinyinStage>(file: StageFile<S>): S[] {
+  return file.units.flatMap((u) => [...u.stages])
 }
 
 /** Gruppe, zu der eine Etappe gehört */
-export function unitOf(file: Pick<PinyinFile, 'units'>, id: string): PinyinUnit | undefined {
+export function unitOf<U extends { stages: readonly { id: string }[] } = PinyinUnit>(file: { units: readonly U[] }, id: string): U | undefined {
   return file.units.find((u) => u.stages.some((s) => s.id === id))
 }
 
 /** Zahl der geschafften Etappen; Einträge zu Etappen, die es nicht mehr gibt, zählen nicht */
-export function doneCount(file: Pick<PinyinFile, 'units'>, p: PinyinProgress): number {
+export function doneCount(file: StageFile<{ id: string }>, p: PinyinProgress): number {
   return allStages(file).filter((s) => p.stages[s.id]).length
 }
 
 /** erste Etappe, die noch nicht geschafft ist (undefined: alle geschafft) */
-export function nextStage(file: Pick<PinyinFile, 'units'>, p: PinyinProgress): PinyinStage | undefined {
+export function nextStage<S extends { id: string } = PinyinStage>(file: StageFile<S>, p: PinyinProgress): S | undefined {
   return allStages(file).find((s) => !p.stages[s.id])
 }
 
 /** Etappe nach `id` im Pfad */
-export function stageAfter(file: Pick<PinyinFile, 'units'>, id: string): PinyinStage | undefined {
+export function stageAfter<S extends { id: string } = PinyinStage>(file: StageFile<S>, id: string): S | undefined {
   const all = allStages(file)
   const i = all.findIndex((s) => s.id === id)
   return i < 0 ? undefined : all[i + 1]

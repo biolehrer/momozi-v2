@@ -1,17 +1,17 @@
 <script lang="ts">
-  // „Töne“ (#/toene), Unterseite des Bereichs „Üben“ (PracticeHub.svelte), früher Teil des Tabs „Zeichen“: die vier
-  // Töne und der neutrale Ton zum Anhören, Wortpaare, Tonänderungen und die Hörübungen (#/toene-ueben: einzelne Töne,
-  // ?art=paare: Tonpaare mit zweisilbigen Wörtern). Inhalte aus
-  // content/toene.json; in den Lektionen stehen nur die konkreten Regeln am Beispiel. „Zeichen üben“ hat einen eigenen
-  // Bereich (views/zeichen/).
-  import Header from '../components/Header.svelte'
-  import Icon from '../components/Icon.svelte'
-  import RichText from '../components/RichText.svelte'
-  import ToneContour from '../components/tones/ToneContour.svelte'
-  import WordChip from '../components/tones/WordChip.svelte'
-  import { audio, preloadKeys } from '../lib/audio.svelte'
-  import { course } from '../lib/course.svelte'
-  import { go } from '../lib/router.svelte'
+  // Reiter „Übersicht“ unter „Töne“ (#/toene/uebersicht, views/tones/ToneArea.svelte): alles auf einer Seite zum
+  // Nachschlagen, die vier Töne und der neutrale Ton zum Anhören, Wortpaare, Tonänderungen und die freien Hörübungen
+  // (#/toene-ueben: einzelne Töne, ?art=paare: Tonpaare mit zweisilbigen Wörtern). Gelernt wird im Reiter „Lernen“ in
+  // kurzen Etappen (TonePath.svelte). Inhalte aus content/toene.json; in den Lektionen stehen nur die konkreten Regeln am
+  // Beispiel.
+  import Icon from '../../components/Icon.svelte'
+  import RichText from '../../components/RichText.svelte'
+  import ToneChange from '../../components/tones/ToneChange.svelte'
+  import ToneContour from '../../components/tones/ToneContour.svelte'
+  import WordChip from '../../components/tones/WordChip.svelte'
+  import { audio, preloadKeys } from '../../lib/audio.svelte'
+  import { course } from '../../lib/course.svelte'
+  import { go } from '../../lib/router.svelte'
 
   const data = course.data!
   const tones = data.tones
@@ -28,8 +28,6 @@
 </script>
 
 <svelte:head><title>Töne – Momozì 2</title></svelte:head>
-
-<Header title="Töne" backTo="/ueben" />
 
 <div class="page stack" class:no-dock={!tones}>
   {#if tones}
@@ -71,6 +69,7 @@
       {#each tones.rules as r, i (i)}
         <section class="card rule">
           <h3><RichText text={r.title} /></h3>
+          {#each r.changes ?? [] as c, j (j)}<ToneChange from={c.from} to={c.to} />{/each}
           <p><RichText text={r.text} /></p>
           {#if r.examples?.length}
             <div class="chips">

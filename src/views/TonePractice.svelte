@@ -4,6 +4,10 @@
   // Tonpaare (#/toene-ueben?art=paare): Ein zweisilbiges Wort erklingt, man wählt die gehörte Tonfolge aus vier
   // (lib/tone-pairs.ts). Nur Wörter, deren Aufnahme in der gewählten Stimme (sonst der Hauptstimme) geprüft ist (pairs).
   // Falsch erkannte Wörter kommen am Ende der Runde noch einmal. Keine XP, die Übung zählt für die Tagesserie.
+  // Runde einer Etappe unter „Töne“ (#/toene-ueben?etappe=…, lib/tone-stages.ts): je nach Etappe einzelne Töne,
+  // Tonpaare (auch nur ein Teil davon, etwa Wörter mit 不 und 一), „Hör den Unterschied“ (ein Wort aus einem Wortpaar
+  // wie 买/卖 erklingt, man wählt es) oder „Wo steht das Tonzeichen?“ (Silbe und Ton gegeben, die richtige Schreibweise
+  // wählen; geht auch ohne Ton). Am Ende hakt sie die Etappe ab und führt zur nächsten.
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import FeedbackSheet from '../components/FeedbackSheet.svelte'
@@ -19,7 +23,8 @@
   import { shortMeaning } from '../lib/lesson/distractors'
   import { numSyllableToMarked } from '../lib/pinyin'
   import { makeRng, seedFrom } from '../lib/rng'
-  import { back, route } from '../lib/router.svelte'
+  import { allStages, stageAfter } from '../lib/pinyin-course'
+  import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { learnedNow, streak, streakStep } from '../lib/streak.svelte'
   import {
@@ -48,14 +53,24 @@
     type NearTones,
     type PairTones,
   } from '../lib/tone-pairs'
+  import { finishToneStage } from '../lib/tone-progress.svelte'
+  import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tone-stages'
+  import { shuffle } from '../lib/rng'
 
   const ROUND = 10
   const CHOICES = [1, 2, 3, 4] as const
   /** Töne im Ergebnis: bei Tonpaaren auch die leichte Silbe */
   const SCORED: readonly ToneNumber[] = [1, 2, 3, 4, 5]
   const data = course.data!
+  const units = data.tones?.units ?? []
+  /** Etappe unter „Töne“, deren Runde das ist (sonst die freie Übung aus der Übersicht) */
+  const stage = allStages({ units }).find((s) => s.id === route.query.get('etappe'))
+  const after = stage ? stageAfter({ units }, stage.id) : undefined
+  const kind: ToneDrillKind = stage?.drill ?? (route.query.get('art') === 'paare' ? 'pairs' : 'tones')
   /** Tonpaare statt einzelner Silben */
-  const pairs = route.query.get('art') === 'paare'
+  const pairs = kind === 'pairs'
+  /** Wahl zwischen Wörtern (Wortpaar) oder Schreibweisen (Tonzeichen) statt zwischen Tönen */
+  const listChoice = kind === 'contrast' || kind === 'marks'
   let rng = makeRng(seedFrom(`toene:${Date.now()}`))
 
   let drill = $state.raw<ToneDrill | null>(null)
@@ -71,6 +86,9 @@
   let pairAudio = new Map<string, { main: boolean; near: NearTones }>()
   let options = $state.raw<PairTones[]>([])
   let picked = $state<number | null>(null)
+  // Wortpaar: die Wörter des Paars; Tonzeichen: die Schreibweisen, `right` die richtige
+  let choiceList = $state.raw<string[]>([])
+  let right = $state('')
   // erste Übung des Tages: Die Serie zählt sichtbar weiter, die Anzeige leuchtet kurz auf
   const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
   const streakDays = $derived(streakRise?.to ?? streak.days)
@@ -96,8 +114,11 @@
         const a = pickPairAudio(p, wordAudioFile(p.w), wordAudioFile(p.w, true))
         if (a) pairAudio.set(p.w, a)
       }
-      keys = pairRound([...pairAudio.keys()], ROUND, rng, undefined, (k) => levelWeight(data.wordLevel.get(k)))
-    } else keys = audio.ready ? toneRound(data.tones?.practice ?? [], ROUND, rng, hasWordAudio) : []
+      const pool = stage ? pairStagePool([...pairAudio.keys()], stage.pool, rng) : [...pairAudio.keys()]
+      keys = pairRound(pool, ROUND, rng, undefined, (k) => levelWeight(data.wordLevel.get(k)), stage?.pool ? 1 : undefined)
+    } else if (kind === 'contrast') keys = audio.ready ? contrastRound(data.tones?.contrasts ?? [], ROUND, rng, hasWordAudio) : []
+    else if (kind === 'marks') keys = markRound(data.tones?.practice ?? [], ROUND, rng)
+    else keys = audio.ready ? toneRound(data.tones?.practice ?? [], ROUND, rng, hasWordAudio) : []
     drill = startDrill(keys)
     finished = false
     chosen = null
@@ -115,9 +136,15 @@
     if (!drill || !current) return
     if (pairs) {
       const t = pairTones(current)
-      options = t ? pairOptions(t, pairAudio.get(current)?.near, rng) : []
+      options = t ? pairOptions(t, pairAudio.get(current)?.near, rng, stage?.pool === 'bu-yi' ? firstTonesFor(current) : undefined) : []
     }
-    if (app.settings.autoplay) play(current)
+    if (kind === 'contrast') choiceList = contrastOf(data.tones?.contrasts ?? [], current) ?? []
+    if (kind === 'marks') {
+      const c = markChoices(syllablesOfKey(current)[0] ?? '')
+      right = c?.right ?? ''
+      choiceList = c ? shuffle([c.right, ...c.wrong.slice(0, 2)], rng) : []
+    }
+    if (app.settings.autoplay && (kind !== 'marks' || hasWordAudio(current))) play(current)
     for (const k of drill.queue.slice(drill.pos + 1, drill.pos + 3)) preloadKeys([k], pairs && !!pairAudio.get(k)?.main)
   }
 
@@ -127,7 +154,7 @@
   /** Silben mit Ton, wie sie gesprochen werden (für die Auflösung) */
   const spokenSyllables = $derived(current && answer ? pairPinyin(current, answer).split(' ') : [])
   const same = (a: PairTones, b: PairTones) => a[0] === b[0] && a[1] === b[1]
-  const answered = $derived(pairs ? picked !== null : !!chosen)
+  const answered = $derived(pairs || listChoice ? picked !== null : !!chosen)
   /** Silbe ohne Ton in Zahlenschreibweise ("mai", "nv") */
   const bare = $derived(current ? (syllablesOfKey(current)[0] ?? '').replace(/[1-5]$/, '') : '')
   const withTone = (t: number) => numSyllableToMarked(`${bare}${t}`)
@@ -157,6 +184,17 @@
     if (!ok && current && app.settings.autoplay) play(current)
   }
 
+  /** Wortpaar oder Tonzeichen: Möglichkeit i gewählt */
+  function pickChoice(i: number) {
+    if (picked !== null || !drill || !current || !choiceList[i]) return
+    const ok = kind === 'contrast' ? choiceList[i] === current : choiceList[i] === right
+    picked = i
+    chosenAt = performance.now()
+    haptic(ok ? 'good' : 'bad')
+    drill = answerDrill(drill, ok, kind === 'marks' ? [] : undefined)
+    if (!ok && app.settings.autoplay && hasWordAudio(current)) play(current)
+  }
+
   function next() {
     if (!drill) return
     chosen = null
@@ -174,7 +212,8 @@
     stopAudio()
     streakStarted = !streak.today
     finished = true
-    await learnedNow().catch(() => {})
+    const score = drill?.total ? drill.firstRight / drill.total : 0
+    await Promise.all([learnedNow(), stage ? finishToneStage(stage.id, score) : null]).catch(() => {})
   }
 
   function leave() {
@@ -194,6 +233,7 @@
     const n = Number(e.key)
     if (!answered && n >= 1 && n <= 4) {
       if (pairs) pick(n - 1)
+      else if (listChoice) pickChoice(n - 1)
       else choose(n as ToneNumber)
     }
     // kurz warten, damit dieselbe Taste nicht gleich die Rückmeldung überspringt
@@ -203,7 +243,14 @@
     }
   }
 
-  const correct = $derived(pairs ? picked !== null && !!answer && same(options[picked], answer) : chosen !== null && chosen === tone)
+  const correct = $derived(
+    pairs
+      ? picked !== null && !!answer && same(options[picked], answer)
+      : listChoice
+        ? picked !== null && choiceList[picked] === (kind === 'contrast' ? current : right)
+        : chosen !== null && chosen === tone,
+  )
+  const choiceWord = (k: string) => data.words.get(k)
   const notes = $derived(
     pairs && current && word && answer && picked !== null ? pairNotes(current, word, answer, options[picked] ?? null) : [],
   )
@@ -211,7 +258,7 @@
 
 <svelte:window {onkeydown} />
 
-<svelte:head><title>{pairs ? 'Tonpaare üben' : 'Töne üben'} – Momozì 2</title></svelte:head>
+<svelte:head><title>{stage ? `${stage.title} – Töne` : pairs ? 'Tonpaare üben' : 'Töne üben'} – Momozì 2</title></svelte:head>
 
 <div class="drill">
   <div class="top">
@@ -236,7 +283,7 @@
     {:else if finished}
       <div class="done">
         <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
-        <h1>Runde geschafft!</h1>
+        <h1>{stage ? 'Etappe geschafft!' : 'Runde geschafft!'}</h1>
         <p class="muted">Beim ersten Versuch richtig: {drill.firstRight} von {drill.total}</p>
         <div class="scores">
           {#each SCORED as t (t)}
@@ -260,11 +307,20 @@
       </div>
       <div class="dock bottom">
         <div class="dock-inner">
-          <button class="btn" onclick={leave}>Fertig</button>
-          <button class="btn primary" onclick={newRound}>Noch eine Runde <kbd class="key">↵</kbd></button>
+          {#if stage}
+            <button class="btn" onclick={newRound}>Noch eine Runde</button>
+            {#if after}
+              <button class="btn primary" onclick={() => go(`/toene/etappe?id=${after.id}`, { replace: true })}>Nächste Etappe</button>
+            {:else}
+              <button class="btn primary" onclick={leave}>Fertig</button>
+            {/if}
+          {:else}
+            <button class="btn" onclick={leave}>Fertig</button>
+            <button class="btn primary" onclick={newRound}>Noch eine Runde <kbd class="key">↵</kbd></button>
+          {/if}
         </div>
       </div>
-    {:else if !current || !word || (pairs ? !answer : !tone)}
+    {:else if !current || !word || (pairs ? !answer : listChoice ? !choiceList.length : !tone)}
       <div class="empty">
         <p>
           {!data.tones || (pairs && !data.tones.pairs?.length)
@@ -275,6 +331,57 @@
         </p>
         <button class="btn primary" onclick={leave}>Zurück</button>
       </div>
+    {:else if listChoice}
+      {#key step}
+        <div class="ex card-in">
+          {#if kind === 'contrast'}
+            <p class="ex-label">Welches Wort hörst du?</p>
+            <div class="prompt">
+              <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => play(current!)} active={audio.playing === current} />
+            </div>
+          {:else}
+            {@const syl = syllablesOfKey(current)[0] ?? ''}
+            <p class="ex-label">Wo steht das Tonzeichen?</p>
+            <div class="prompt mark-prompt">
+              <span class="zh mark-hz" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
+              <span class="mark-ask">
+                <span class="mark-bare">{syl.replace(/[1-5]$/, '').replace(/v/g, 'ü')}</span>
+                <span class="muted">+</span>
+                <ToneContour tone={singleTone(current) ?? 1} size={34} />
+                <span class="muted">{singleTone(current)}. Ton</span>
+              </span>
+              {#if audio.ready && hasWordAudio(current)}
+                <SpeakButton size="sm" label="Anhören" onclick={() => play(current!)} active={audio.playing === current} />
+              {/if}
+            </div>
+          {/if}
+          <div class="choices" class:two={choiceList.length === 2} class:three={choiceList.length === 3}>
+            {#each choiceList as c, i (c)}
+              {@const good = kind === 'contrast' ? c === current : c === right}
+              {@const w = kind === 'contrast' ? choiceWord(c) : undefined}
+              <button
+                class="option choice"
+                class:good={answered && good}
+                class:bad={picked === i && !good}
+                class:dim={answered && !good && picked !== i}
+                class:picked={picked === i}
+                disabled={answered}
+                onclick={() => pickChoice(i)}
+              >
+                <kbd class="key">{i + 1}</kbd>
+                {#if w}
+                  <span class="zh choice-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
+                  <span class="choice-py small-py"><Pinyin n={w.n} /></span>
+                  <span class="muted small">{shortMeaning(w.m)}</span>
+                {:else}
+                  <span class="choice-py">{c}</span>
+                {/if}
+                <OptionMark mark={!answered ? null : good ? 'good' : picked === i ? 'bad' : null} />
+              </button>
+            {/each}
+          </div>
+        </div>
+      {/key}
     {:else if pairs && answer}
       {#key step}
         <div class="ex card-in">
@@ -347,10 +454,18 @@
     {/if}
   </div>
 
-  {#if answered && word && (tone || answer) && !finished}
+  {#if answered && word && (tone || answer || listChoice) && !finished}
     <FeedbackSheet
       tone={correct ? 'good' : 'bad'}
-      title={correct ? 'Richtig!' : answer ? `Das war ${pairLong(answer)}.` : `Das war der ${tone}. Ton.`}
+      title={correct
+        ? 'Richtig!'
+        : kind === 'marks'
+          ? `Richtig geschrieben: ${right}`
+          : kind === 'contrast'
+            ? 'Das war das andere Wort.'
+            : answer
+              ? `Das war ${pairLong(answer)}.`
+              : `Das war der ${tone}. Ton.`}
       onnext={next}
     >
       <div class="fb-word">
@@ -359,6 +474,7 @@
         <span>{shortMeaning(word.m)}</span>
       </div>
       {#each notes as note, i (i)}<p class="fb-note">{note}</p>{/each}
+      {#if kind === 'marks' && current}<p class="fb-note">{markRule(syllablesOfKey(current)[0] ?? '')}</p>{/if}
     </FeedbackSheet>
   {/if}
 </div>
@@ -456,13 +572,45 @@
     font-size: 1.25rem;
     white-space: nowrap;
   }
+  /* Wortpaar: Zeichen groß, darunter Pinyin und Bedeutung; Tonzeichen: Silbe ohne Ton und der Ton */
+  .choices.two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .choices.three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .choice-hz {
+    font-size: 2.4rem;
+    line-height: 1.1;
+  }
+  .small-py {
+    font-size: 1.1rem;
+  }
+  .mark-prompt {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .mark-hz {
+    font-size: 3rem;
+    line-height: 1.1;
+  }
+  .mark-ask {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.15rem;
+  }
+  .mark-bare {
+    font-size: 1.8rem;
+    font-weight: 600;
+  }
   .fb-note {
     margin: 8px 0 0;
     font-size: 0.92rem;
     line-height: 1.4;
   }
   @media (min-width: 700px) {
-    .choices {
+    .choices:not(.two):not(.three) {
       grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
