@@ -43,7 +43,7 @@
   {#snippet foot()}
     <button class="foot-link" onclick={() => go('/pinyin')}>
       <span class="py" aria-hidden="true">pīn</span>
-      <span>Pinyin lernen</span>
+      <span>Pinyin</span>
       <Icon name="chevron" size={16} />
     </button>
   {/snippet}

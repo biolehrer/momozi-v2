@@ -1,8 +1,8 @@
 <script lang="ts">
   // Bereich „Üben“ (Tab neben „Lernen“): alles, was zum Lernpfad dazukommt. Oben groß „Wiederholen“, die freie
   // Wiederholung der Lernkartei (#/wiederholen), mit den fälligen Wörtern und Sätzen (dueSummary in lib/memory.ts).
-  // Darunter die Grundlagen als Kacheln: Pinyin lernen (kurzer Pfad in Etappen und die Silbentabelle, #/pinyin,
-  // views/pinyin/), Töne (Erklärung und Hörübung, #/toene), Zeichen üben (eigener Bereich aus Momozì mit Schreiben,
+  // Darunter die Grundlagen als Kacheln: Pinyin (kurzer Pfad in Etappen und die Silbentabelle, #/pinyin,
+  // views/pinyin/), Töne (Erklärung und Hörübung, #/toene); begonnene Pfade zeigen auf ihrer Kachel den Stand und die nächste Etappe, Zeichen üben (eigener Bereich aus Momozì mit Schreiben,
   // Abfragen, Wortsuche und Decks, #/zeichen, views/zeichen/), Grammatik (die Regeln aus dem Lernpfad nachlesen und mit
   // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte). Sprechen hat bewusst keine Kachel: Ohne KI klappt
   // die Prüfung nur ungefähr, deshalb gibt es Sprechübungen nur verstreut in den Runden; die Versuchsseite (#/sprechen)
@@ -21,8 +21,17 @@
   import { go } from '../lib/router.svelte'
   import { SKILL_AREAS, weakestAreas } from '../lib/weak-areas'
   import { MediaQuery } from 'svelte/reactivity'
+  import { pathLine } from '../lib/pinyin-course'
+  import { loadPinyinProgress, pinyinProgress } from '../lib/pinyin-progress.svelte'
+  import { loadToneProgress, toneProgress } from '../lib/tone-progress.svelte'
 
   const data = course.data!
+
+  // Stand der kurzen Pfade auf ihren Kacheln (UI-Bericht vom 6.12.2026): „3 von 9 · Nächste: …“
+  void loadPinyinProgress().catch(() => {})
+  void loadToneProgress().catch(() => {})
+  const pinyinLine = $derived(data.pinyin ? pathLine(data.pinyin, pinyinProgress.value) : null)
+  const toneLine = $derived(data.tones?.units?.length ? pathLine({ units: data.tones.units }, toneProgress.value) : null)
 
   const summary = $derived(dueSummary(progress.items.values(), Date.now()))
   const due = $derived(summary.words + summary.sentences)
@@ -102,8 +111,8 @@
       {#if data.pinyin}
         <button class="tile hue-2" onclick={() => go('/pinyin')}>
           <span class="tile-icon glyph" aria-hidden="true">pīn</span>
-          <span class="tile-title">Pinyin lernen</span>
-          <span class="tile-sub">Laute, Schreibweise und die große Silbentabelle</span>
+          <span class="tile-title">Pinyin</span>
+          <span class="tile-sub" class:on={!!pinyinLine}>{pinyinLine ?? 'Laute, Schreibweise und die große Silbentabelle'}</span>
         </button>
       {/if}
       {#if data.tones}
@@ -112,7 +121,7 @@
             ><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span
           >
           <span class="tile-title">Töne</span>
-          <span class="tile-sub">{data.tones.units?.length ? 'Kurze Etappen mit Tonkurven und Hörübungen' : 'Erklärung und Hörübung'}</span>
+          <span class="tile-sub" class:on={!!toneLine}>{toneLine ?? (data.tones.units?.length ? 'Kurze Etappen mit Tonkurven und Hörübungen' : 'Erklärung und Hörübung')}</span>
         </button>
       {/if}
       <button class="tile hue-8" onclick={() => go('/zeichen')}>
@@ -309,6 +318,11 @@
     font-size: 0.86rem;
     line-height: 1.35;
     color: var(--muted);
+  }
+  /* Stand eines begonnenen Pfads */
+  .tile-sub.on {
+    color: var(--ink);
+    font-weight: 600;
   }
   /* flach (compact, siehe oben): Symbol neben dem Titel, weniger Rand, der Nachsatz des Hinweises fällt weg */
   .compact {

@@ -342,6 +342,18 @@ export function contrastSounds(stage: Pick<PinyinStage, 'sounds'>, focus: Pinyin
   return out
 }
 
+/**
+ * Stand eines kurzen Pfads auf seiner Kachel unter „Üben“: null, solange nichts geschafft ist (dann steht dort, was
+ * der Bereich bietet), sonst „3 von 9 · Nächste: n und ng“ bzw. „Alle 9 Etappen geschafft“.
+ */
+export function pathLine(file: StageFile<{ id: string; title: string }>, p: PinyinProgress): string | null {
+  const done = doneCount(file, p)
+  if (!done) return null
+  const total = allStages(file).length
+  const next = nextStage(file, p)
+  return next ? `${done} von ${total} · Nächste: ${next.title}` : `Alle ${total} Etappen geschafft`
+}
+
 /** Etappe nach `id` im Pfad */
 export function stageAfter<S extends { id: string } = PinyinStage>(file: StageFile<S>, id: string): S | undefined {
   const all = allStages(file)

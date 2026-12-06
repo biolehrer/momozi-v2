@@ -37,7 +37,7 @@
       <span class="marks" aria-hidden="true"
         ><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span
       >
-      <span>Töne üben</span>
+      <span>Töne</span>
       <Icon name="chevron" size={16} />
     </button>
   {/snippet}

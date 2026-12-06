@@ -59,7 +59,7 @@
   }
 </script>
 
-<svelte:head><title>Pinyin üben – Momozì 2</title></svelte:head>
+<svelte:head><title>Pinyin – Momozì 2</title></svelte:head>
 
 <svelte:window ontouchstart={onTouchStart} ontouchend={onTouchEnd} ontouchcancel={() => (start = null)} />
 
@@ -67,7 +67,7 @@
   <PinyinNav />
   {#if !file}
     <div class="page">
-      <p class="muted">„Pinyin üben“ ist noch nicht verfügbar.</p>
+      <p class="muted">„Pinyin“ ist noch nicht verfügbar.</p>
     </div>
   {:else if route.path === '/pinyin/tabelle'}
     <PinyinTable />

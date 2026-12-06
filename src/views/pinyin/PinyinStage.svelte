@@ -272,7 +272,7 @@
 
 <svelte:window {onkeydown} />
 
-<svelte:head><title>{stage ? `${stage.title} – Pinyin üben` : 'Pinyin üben'} – Momozì 2</title></svelte:head>
+<svelte:head><title>{stage ? `${stage.title} – Pinyin` : 'Pinyin'} – Momozì 2</title></svelte:head>
 
 <div class="stage" class:ex-page={phase === 'drill'}>
   <div class="top">
