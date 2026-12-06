@@ -3,7 +3,8 @@
   // Nachschlagen, die vier Töne und der neutrale Ton zum Anhören, Wortpaare, Tonänderungen und die freien Hörübungen
   // (#/toene-ueben: einzelne Töne, ?art=paare: Tonpaare mit zweisilbigen Wörtern). Gelernt wird im Reiter „Lernen“ in
   // kurzen Etappen (TonePath.svelte). Inhalte aus content/toene.json; in den Lektionen stehen nur die konkreten Regeln am
-  // Beispiel.
+  // Beispiel. Kompakt zum Nachschlagen (UI-Bericht vom 6.12.2026): oben Sprungmarken zu den Abschnitten, die Regel zum
+  // Tonzeichen zusätzlich als Buchstaben-Leiste, die beiden Hörübungen als Karten am Ende statt schwebender Knöpfe.
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
   import ToneChange from '../../components/tones/ToneChange.svelte'
@@ -15,6 +16,11 @@
 
   const data = course.data!
   const tones = data.tones
+
+  /** Sprungmarken: Abschnitt in die Mitte holen */
+  function jump(id: string) {
+    document.getElementById(id)?.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+  }
 
   // Beispiele vorab laden, damit schon das erste Antippen sofort klingt
   $effect(() => {
@@ -29,17 +35,29 @@
 
 <svelte:head><title>Töne – Momozì 2</title></svelte:head>
 
-<div class="page stack" class:no-dock={!tones}>
+<div class="page stack no-dock">
   {#if tones}
     <div class="intro">
       {#each tones.intro as p, i (i)}<p><RichText text={p} /></p>{/each}
       <p class="muted small">Tipp: Wörter antippen zum Anhören.</p>
     </div>
 
+    <nav class="jumps" aria-label="Abschnitte">
+      {#each tones.tones as t (t.tone)}
+        <button class="jump" onclick={() => jump(`ton-${t.tone}`)} aria-label={t.title}
+          ><ToneContour tone={t.tone} size={30} /><span>{t.tone === 5 ? 'leicht' : t.tone}</span></button
+        >
+      {/each}
+      <button class="jump" onclick={() => jump('t-unterschied')}>Wortpaare</button>
+      <button class="jump" onclick={() => jump('t-wechsel')}>Tonänderungen</button>
+      {#if tones.marks?.length}<button class="jump" onclick={() => jump('t-zeichen')}>Tonzeichen</button>{/if}
+      <button class="jump" onclick={() => jump('t-ueben')}>Üben</button>
+    </nav>
+
     <h2 class="section-title">Die vier Töne und der neutrale Ton</h2>
     <div class="grid tones">
       {#each tones.tones as t (t.tone)}
-        <section class="card tone" class:neutral={t.tone === 5}>
+        <section class="card tone" class:neutral={t.tone === 5} id="ton-{t.tone}">
           <div class="tone-head">
             <ToneContour tone={t.tone} run={t.examples.includes(audio.playing ?? '') ? audio.span : null} />
             <h3>{t.title}</h3>
@@ -53,7 +71,7 @@
       {/each}
     </div>
 
-    <h2 class="section-title">Hör den Unterschied</h2>
+    <h2 class="section-title" id="t-unterschied">Hör den Unterschied</h2>
     <p class="hint muted small">Gleiche Silbe, anderer Ton, anderes Wort.</p>
     <div class="grid pairs">
       {#each tones.contrasts as c, i (i)}
@@ -63,7 +81,7 @@
       {/each}
     </div>
 
-    <h2 class="section-title">Tonänderungen</h2>
+    <h2 class="section-title" id="t-wechsel">Tonänderungen</h2>
     <p class="hint muted small">Geschrieben wird die Grundform, gesprochen wird so. Die Lektionen erklären jede Regel noch einmal an den Wörtern, die du gerade lernst.</p>
     <div class="grid rules">
       {#each tones.rules as r, i (i)}
@@ -83,8 +101,14 @@
     {#if tones.marks?.length || tones.pitfalls?.length}
       <div class="grid notes">
         {#if tones.marks?.length}
-          <section class="card">
+          <section class="card" id="t-zeichen">
             <h3>Wo das Tonzeichen steht</h3>
+            <!-- die Reihenfolge der Regel auf einen Blick -->
+            <p class="mark-bar" aria-hidden="true">
+              <span class="v">a</span><span class="gt">›</span><span class="v">e</span><span class="gt">›</span><span class="v">o<small> in ou</small></span><span class="gt"
+                >›</span
+              ><span class="v last">letzter Vokal</span>
+            </p>
             <ul>
               {#each tones.marks as m, i (i)}<li>{m}</li>{/each}
             </ul>
@@ -101,20 +125,21 @@
       </div>
     {/if}
 
-    <!-- zwei Hörübungen: einzelne Silben und Tonpaare (zweisilbige Wörter, nur wenn es geprüfte Aufnahmen gibt) -->
-    <div class="dock">
-      <div class="dock-inner">
-        <button class="btn" class:primary={!tones.pairs?.length} onclick={() => go('/toene-ueben')}>
-          <Icon name="speaker" size={20} />
-          {tones.pairs?.length ? 'Einzelne Töne' : 'Töne üben'}
+    <!-- zwei Hörübungen als Karten am Ende: einzelne Silben und Tonpaare (zweisilbige Wörter, nur mit geprüften Aufnahmen) -->
+    <h2 class="section-title" id="t-ueben">Frei üben</h2>
+    <div class="grid drills">
+      <button class="card drill-card" onclick={() => go('/toene-ueben')}>
+        <span class="d-curves" aria-hidden="true"><ToneContour tone={1} size={30} /><ToneContour tone={2} size={30} /><ToneContour tone={3} size={30} /><ToneContour tone={4} size={30} /></span>
+        <span class="d-text"><span class="d-title">Einzelne Töne</span><span class="muted small">Ein Wort hören, seinen Ton wählen</span></span>
+        <Icon name="chevron" size={18} />
+      </button>
+      {#if tones.pairs?.length}
+        <button class="card drill-card" onclick={() => go('/toene-ueben?art=paare')}>
+          <span class="d-curves" aria-hidden="true"><ToneContour tone={3} half size={30} /><ToneContour tone={4} size={30} /></span>
+          <span class="d-text"><span class="d-title">Tonpaare</span><span class="muted small">Zwei Silben, zwei Töne hören</span></span>
+          <Icon name="chevron" size={18} />
         </button>
-        {#if tones.pairs?.length}
-          <button class="btn primary" onclick={() => go('/toene-ueben?art=paare')}>
-            <Icon name="speaker" size={20} />
-            Tonpaare
-          </button>
-        {/if}
-      </div>
+      {/if}
     </div>
   {:else}
     <p class="muted">Die Töne sind noch nicht verfügbar.</p>
@@ -122,10 +147,103 @@
 </div>
 
 <style>
+  /* Einführung im Kasten wie unter „Etappen“ (components/StagePath.svelte) */
+  .intro {
+    padding: 12px 16px;
+    border-radius: 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
   .intro p {
     margin: 0 0 8px;
     line-height: 1.5;
     max-width: 40em;
+  }
+  .intro p:last-child {
+    margin-bottom: 0;
+  }
+  .jumps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .jump {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 40px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 650;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  /* Abschnitte nicht unter die Kopfzeile springen */
+  #ton-1,
+  #ton-2,
+  #ton-3,
+  #ton-4,
+  #ton-5,
+  #t-unterschied,
+  #t-wechsel,
+  #t-zeichen,
+  #t-ueben {
+    scroll-margin-top: calc(var(--header-h) + var(--safe-top) + 12px);
+  }
+  .mark-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px;
+    margin: 8px 0 0;
+  }
+  .mark-bar .v {
+    padding: 2px 10px;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 750;
+    font-size: 1.15rem;
+  }
+  .mark-bar .v small {
+    margin-left: 3px;
+    font-size: 0.75rem;
+    font-weight: 650;
+  }
+  .mark-bar .v.last {
+    font-size: 0.9rem;
+  }
+  .mark-bar .gt {
+    color: var(--muted);
+  }
+  .drill-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .d-curves {
+    display: inline-flex;
+    gap: 2px;
+  }
+  .d-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .d-title {
+    font-weight: 700;
   }
   h2.section-title {
     margin-bottom: 0;
@@ -213,7 +331,8 @@
   @media (min-width: 700px) {
     .tones,
     .rules,
-    .notes {
+    .notes,
+    .drills {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     /* der neutrale Ton und eine einzelne letzte Regel über die ganze Breite, damit kein Loch bleibt */
