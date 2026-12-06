@@ -86,7 +86,7 @@
     },
     {
       "id": "tippen",
-      "where": "Erstes „Zeichen tippen“ in einer Wiederholung oder einem Training. Zwei Seiten: wie man tippt, und warum die App eine eigene Tastatur hat.",
+      "where": "Erstes „Zeichen tippen“ (gegen Ende von Einheit 1, danach in Lektionsrunden, Wiederholungen und Trainings). Zwei Seiten: wie man tippt, und warum die App eine eigene Tastatur hat.",
       "pose": "erklaert",
       "pages": [
         {
@@ -96,6 +96,17 @@
         {
           "title": "Warum eine eigene Tastatur?",
           "text": "Eine echte chinesische Tastatur schlägt das häufigste Zeichen zuerst vor und ergänzt ganze Wörter schon nach wenigen Buchstaben. Diese hier zeigt nur Zeichen aus den HSK-Listen, Gelerntes zuerst und gemischt, damit das Richtige nicht immer vorn steht. Beim Hören steht nichts zur Wahl, was genau gleich klingt: Dann entscheidet der Ton. So bleibt es fair, und du übst wirklich."
+        }
+      ]
+    },
+    {
+      "id": "tippensatz",
+      "where": "Erster Satz zum Tippen (ab Einheit 3, statt ihn aus Bausteinen zu bauen). Eine Seite: Wort für Wort oder am Stück, Wortgruppen in der Leiste.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Ganze Sätze tippen",
+          "text": "Diesmal tippst du einen ganzen Satz. Du kannst Wort für Wort tippen und wählen oder mehrere Wörter am Stück: Dann schlägt die Leiste auch Wortgruppen vor. Die Leertaste nimmt den ersten Vorschlag, aber schau hin, vorn steht nicht immer das Richtige. Satzzeichen tippst du nicht."
         }
       ]
     },

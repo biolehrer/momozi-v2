@@ -56,6 +56,6 @@ describe('was gerade am schwersten fällt', () => {
 
   it('jede Form außer Sprechen gehört zu genau einem Bereich', () => {
     const forms = Object.values(SKILL_AREAS).flatMap((a) => [...a.words, ...a.sentences])
-    expect(forms.sort()).toEqual(['B', 'D', 'H', 'R', 'audio-zh', 'de-zh', 'type-audio', 'type-de', 'zh-de'])
+    expect(forms.sort()).toEqual(['B', 'D', 'H', 'R', 'T', 'audio-zh', 'de-zh', 'type-audio', 'type-de', 'zh-de'])
   })
 })

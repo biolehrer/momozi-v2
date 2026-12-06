@@ -9,6 +9,10 @@
   // Tastatur QWERTZ oder QWERTY (Optionen). Die Leertaste nimmt wie auf einer echten Pinyin-Tastatur den ersten Eintrag
   // der Leiste, und zwar so lange, bis kein Pinyin mehr übrig ist (woaini + Leertaste → 我爱你, wenn jedes Stück vorn
   // steht; takeAllFirst in ime.ts). Weil die Leiste gemischt ist, steht das Richtige nicht immer vorn: Man muss hinsehen.
+  // Ab Einheit 3 auch ab und zu ein kurzer Satz nach der deutschen Übersetzung (`type-sentence`, statt ihn aus Bausteinen
+  // zu bauen): Wort für Wort oder mehrere Wörter am Stück, dann stehen auch Wortgruppen in der Leiste (ime.ts, nur mit
+  // gleich getippten Abwandlungen). Gewertet wird wie beim Satzbau (checkBuild): Andere richtige Wortstellungen zählen als
+  // „Auch richtig“. Satzzeichen tippt man nicht; das am Ende steht blass hinter der Antwort.
   // Am Rechner tippt man direkt: Buchstaben, ü, ', Löschtaste, Leertaste, 1–9 (Zeichen der Leiste), Enter (prüfen). Die Tastatur steht unten fest; ein Platzhalter
   // gleicher Höhe hält den Inhalt darüber frei. Die Löschtaste wiederholt, solange man sie hält.
   import { onDestroy, onMount } from 'svelte'
@@ -18,6 +22,7 @@
   import { answerCue } from '../../lib/cues'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
+  import type { Sentence } from '../../lib/content'
   import type { Exercise } from '../../lib/lesson/exercises'
   import {
     backspace,
@@ -32,29 +37,43 @@
     type Candidate,
     type TypedResult,
   } from '../../lib/lesson/ime'
-  import { meaningRules, typingIndex } from '../../lib/lesson/typing'
+  import { addressCheck, checkBuild, differingParts } from '../../lib/lesson/answer'
+  import { isTimeOrder } from '../../lib/lesson/time-order'
+  import { meaningRules, splitIntoWords, typingIndex } from '../../lib/lesson/typing'
   import { progress } from '../../lib/progress.svelte'
   import { app } from '../../lib/state.svelte'
   import type { Word } from '../../lib/types'
 
-  type TypeEx = Extract<Exercise, { kind: 'type' }>
+  type TypeEx = Extract<Exercise, { kind: 'type' | 'type-sentence' }>
   let {
     ex,
     onresult,
   }: {
     ex: TypeEx
-    /** `typed`: was getippt wurde (leer bei „Weiß ich nicht“), `alt`: gelerntes Wort mit derselben Bedeutung */
-    onresult: (correct: boolean, detail: { typed: string; alt: boolean }) => void
+    /**
+     * `typed`: was getippt wurde (leer bei „Weiß ich nicht“), `alt`: gelerntes Wort mit derselben Bedeutung; beim Satz
+     * `note` und `marks` wie beim Satzbau (andere richtige Wortstellung, Stellen im Satz des Kurses)
+     */
+    onresult: (correct: boolean, detail: { typed: string; alt?: boolean; note?: string; marks?: number[] }) => void
   } = $props()
 
   const ROWS = $derived(KEYBOARD_ROWS[app.settings.keyboard] ?? KEYBOARD_ROWS.qwertz)
-  /** so viele Buchstaben höchstens (ein Wort hat selten mehr als vier Silben) */
-  const MAX_BUF = 30
 
   const data = course.data!
   const index = typingIndex(data.words, data.wordLevel)
-  const w = $derived(data.words.get(ex.key)!)
-  const target = $derived(imeTarget([w]))
+  /** Satz zum Tippen, sonst ein Wort */
+  const s = $derived(ex.kind === 'type-sentence' ? data.sentences.get(ex.id)! : undefined)
+  const w = $derived(ex.kind === 'type' ? data.words.get(ex.key)! : undefined)
+  const audioPrompt = $derived(ex.kind === 'type' && ex.prompt === 'audio')
+  /** die gesuchten Wörter: das Wort oder die des Satzes */
+  const parts = $derived(s ? s.words.map((k) => data.words.get(k)!) : [w!])
+  const target = $derived(imeTarget(parts))
+  /** so viele Buchstaben höchstens (ein Wort hat selten mehr als vier Silben, ein kurzer Satz selten mehr als zehn) */
+  const MAX_BUF = $derived(s ? 60 : 30)
+  /** Satzzeichen am Ende des Satzes: steht blass hinter der Antwort */
+  const endMark = $derived(s ? (s.zh.match(/[。？！…]+$/u)?.[0] ?? '') : '')
+  const isAddress = addressCheck(data.names)
+  const nameHanzi = new Set([...(data.names ?? [])].map((k) => k.split('|')[0]))
   /** gelernte Wörter (in der Lernkartei); ihre Zeichen kommen in der Leiste zuerst */
   const learned = new Set<Word>()
   for (const id of progress.items.keys()) {
@@ -63,7 +82,7 @@
   }
   const learnedText = new Set([...learned].flatMap((x) => [x.s, ...x.s]))
   const rules = $derived(
-    ex.prompt === 'de'
+    w && ex.kind === 'type' && ex.prompt === 'de'
       ? meaningRules(
           w,
           [...data.wordLevel.keys()].flatMap((k) => data.words.get(k) ?? []),
@@ -84,7 +103,8 @@
     imeCandidates(s.buf, index, {
       target,
       committed: s.committed,
-      audio: ex.prompt === 'audio',
+      audio: audioPrompt,
+      phrases: !!s,
       exclude: rules?.exclude,
       known: (t) => learnedText.has(t),
       seed: ex.seed,
@@ -101,7 +121,7 @@
   const canCheck = $derived(!!committed && !buf)
 
   onMount(() => {
-    if (ex.prompt === 'audio' && autoplayOn()) playKey(ex.key)
+    if (ex.kind === 'type' && ex.prompt === 'audio' && autoplayOn()) playKey(ex.key)
   })
 
   function press(k: string) {
@@ -144,10 +164,23 @@
 
   function finish(answer: string) {
     stopRepeat()
-    result = judgeTyped(answer, w.s, rules?.alternatives)
+    if (s) return finishSentence(s, answer)
+    result = judgeTyped(answer, w!.s, rules?.alternatives)
     const ok = result !== 'wrong'
     answerCue(ok)
     onresult(ok, { typed: answer, alt: result === 'alt' })
+  }
+
+  /** Satz: wie beim Satzbau gewertet; bei einer anderen richtigen Wortstellung mit Grund und Markierung */
+  function finishSentence(s: Sentence, answer: string) {
+    const res = answer ? checkBuild(s, [{ s: answer }], isAddress) : false
+    result = res === false ? 'wrong' : res === 'exact' ? 'right' : 'alt'
+    answerCue(res !== false)
+    if (res !== 'alt' && res !== 'anrede') return onresult(res !== false, { typed: answer })
+    const split = splitIntoWords(answer, parts)
+    const marks = split ? differingParts(s, split, res, isAddress).course : undefined
+    const note = res === 'alt' && isTimeOrder(s, answer, (h) => nameHanzi.has(h)) ? 'zeit' : res
+    onresult(true, { typed: answer, note, marks })
   }
 
   // Löschtaste halten: nach einer kurzen Pause wiederholt sie
@@ -194,12 +227,14 @@
 <svelte:window {onkeydown} />
 
 <div class="ex thumb typing">
-  <p class="ex-label">{ex.prompt === 'de' ? 'Tippe das Wort auf Chinesisch' : 'Was hörst du? Tippe das Wort'}</p>
+  <p class="ex-label">{s ? 'Tippe den Satz auf Chinesisch' : audioPrompt ? 'Was hörst du? Tippe das Wort' : 'Tippe das Wort auf Chinesisch'}</p>
   <div class="prompt">
-    {#if ex.prompt === 'de'}
-      <p class="de-big">{w.m}</p>
-    {:else}
+    {#if s}
+      <p class="de-big">{s.de}</p>
+    {:else if ex.kind === 'type' && ex.prompt === 'audio'}
       <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} />
+    {:else if w}
+      <p class="de-big">{w.m}</p>
     {/if}
   </div>
 
@@ -209,6 +244,7 @@
       {#if buf}<span class="t-py">{buf}</span>{/if}
       {#if !result}<span class="caret" aria-hidden="true"></span>{/if}
       {#if !committed && !buf && !result}<span class="placeholder">Pinyin tippen, dann Zeichen wählen</span>{/if}
+      {#if endMark && (committed || result)}<span class="t-hz t-mark" lang="zh-Hans" aria-hidden="true">{endMark}</span>{/if}
     </div>
     <button class="idk" style:visibility={result ? 'hidden' : undefined} onclick={dontKnow}>Weiß ich nicht</button>
   </div>
@@ -301,6 +337,9 @@
     font-family: var(--font-zh);
     font-size: 2.3rem;
     line-height: 1.15;
+  }
+  .t-mark {
+    color: var(--muted);
   }
   .t-py {
     font-size: 1.3rem;

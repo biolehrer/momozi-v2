@@ -16,8 +16,8 @@ export const SKILL_AREAS: Readonly<Record<SkillArea, { name: string; words: read
   lesen: { name: 'Lesen', words: ['zh-de'], sentences: ['R'] },
   // Zeichen zur deutschen Bedeutung wählen oder tippen
   finden: { name: 'Wörter zur Bedeutung finden', words: ['de-zh', 'type-de'], sentences: [] },
-  // Satz nach der deutschen Übersetzung bauen
-  bauen: { name: 'Sätze bauen', words: [], sentences: ['B'] },
+  // Satz nach der deutschen Übersetzung bauen oder tippen
+  bauen: { name: 'Sätze bauen', words: [], sentences: ['B', 'T'] },
 }
 
 /** so viele Wörter und Sätze müssen in einem Bereich haken, damit die Zeile ihn nennt */

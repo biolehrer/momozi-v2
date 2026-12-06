@@ -117,6 +117,7 @@ describe('hintsForExercise', () => {
     const missing = ctx({ pinyinMissing: (keys) => keys.length > 0 })
     expect(hintsForExercise({ kind: 'type', key: '茶|cha2', prompt: 'de', seed: 1 }, missing)).toEqual(['tippen'])
     expect(hintsForExercise({ kind: 'type', key: '茶|cha2', prompt: 'audio', seed: 1 }, ctx())).toEqual(['tippen'])
+    expect(hintsForExercise({ kind: 'type-sentence', id: 's1', seed: 1 }, ctx())).toEqual(['tippensatz'])
   })
 })
 
