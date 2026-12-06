@@ -41,11 +41,13 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       { id: 'sprechen', where: 'Sprechübung.', pose: 'sitzt', pages: [{ title: 'Sprich mit!', text: '{sprechpause} Minuten Pause.' }] },
       { id: 'tippen', where: 'Zeichen tippen.', pose: 'erklaert', pages: [page('Tippen wie in China'), { text: 'Warum eine eigene Tastatur.' }] },
       { id: 'tippensatz', where: 'Satz tippen.', pose: 'erklaert', pages: [page('Ganze Sätze tippen')] },
+      { id: 'ueben', where: 'Tab Üben.', pose: 'erklaert', pages: [page('Hier übst du extra')] },
+      { id: 'schreiben', where: 'Erste Zeichenfläche.', pose: 'erklaert', pages: [page('Strich für Strich')] },
       {
         id: 'zeichen',
         where: 'Erster Zeichen-Knoten.',
         pose: 'erklaert',
-        pages: [page('Zeichen schreiben'), { text: 'Übe selbst unter „Zeichen üben“.', pose: 'freut' }],
+        pages: [page('Zeichen im Lernpfad'), { text: 'Übe selbst unter „Zeichen üben“.', pose: 'freut' }],
       },
       { id: 'zeichenueben', where: 'Zeichen üben.', pose: 'erklaert', pages: [page('Zeichen üben')] },
       { id: 'bewerten', where: 'Erste Abfrage.', pose: 'erklaert', pages: [page('Wie gut wusstest du es?'), { text: 'Ein Wort am Tag.', pose: 'freut' }] },
@@ -60,7 +62,7 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('14 Hinweise, 18 Seiten')
+    expect(r.summary).toBe('16 Hinweise, 20 Seiten')
   })
 
   it('verlangt einen Prüfvermerk', () => {

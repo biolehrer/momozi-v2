@@ -1,5 +1,8 @@
 {
-  "reviewed": { "by": "Claude", "date": "2026-12-06" },
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-06"
+  },
   "hints": [
     {
       "id": "hallo",
@@ -20,7 +23,7 @@
       "pages": [
         {
           "title": "Jede Einheit ist eine Rolle",
-          "text": "Wisch die Rolle zur Seite, dann siehst du alle Stationen. Tippst du eine an, steht unten, was dort drankommt. Am Ende wartet das Siegel der Einheit. Hast du alles geschafft, rollst du die nächste Rolle auf."
+          "text": "Wisch die Rolle zur Seite, dann siehst du alle Stationen. Tippst du eine an, steht unten, was dort drankommt. Am Ende wartet das Siegel der Einheit, und ist alles geschafft, rollt sich die nächste Rolle auf. Ein Tipp oben auf den Titel zeigt dir alle Rollen auf einen Blick."
         }
       ]
     },
@@ -31,7 +34,7 @@
       "pages": [
         {
           "title": "Deine erste Grammatik",
-          "text": "Grammatik ist im Chinesischen zum Glück viel einfacher als im Deutschen: kein der, die, das, keine Fälle, und Verben werden nicht gebeugt. Lies die Regel in Ruhe durch, danach übst du sie."
+          "text": "Vieles, was Deutsch schwer macht, gibt es im Chinesischen nicht: kein der, die, das, keine Fälle, und Verben werden nicht gebeugt. Dafür kommt es stark auf die Reihenfolge der Wörter an. Lies die Regel in Ruhe durch, danach übst du sie. Später findest du jede Regel unter „Üben“ bei „Grammatik“ wieder."
         }
       ]
     },
@@ -91,7 +94,7 @@
       "pages": [
         {
           "title": "Sprich mit!",
-          "text": "Sprich das Wort nach, die App prüft dann auf deinem Gerät, ob Ton und Laut ungefähr passen. Nichts davon zählt als Fehler, und die Aufnahme verlässt dein Gerät nicht. Passt es gerade nicht, tippe auf „Gerade nicht“, dann pausieren die Sprechübungen {sprechpause} Minuten."
+          "text": "Sprich das Wort nach, die App prüft dann auf deinem Gerät, ob Ton und Laut ungefähr passen. Die Aufnahme verlässt dein Gerät nicht. Klappt es nicht, ist das kein Fehler. Hakt ein Wort öfter, kommt es in der Wiederholung noch einmal zum Nachsprechen. Kannst du gerade nicht sprechen, tippe auf „Gerade nicht“, dann pausieren die Sprechübungen {sprechpause} Minuten."
         }
       ]
     },
@@ -122,16 +125,35 @@
       ]
     },
     {
-      "id": "zeichen",
-      "where": "Erster Zeichen-Knoten im Lernpfad (Einheit 1, hinter Lektion 4), sobald die erste Karte steht. Zwei Seiten, nichts bleibt scharf.",
+      "id": "ueben",
+      "where": "Erstes Öffnen des Tabs „Üben“, sobald es etwas zu wiederholen gibt (nach der ersten Lektion). Der Knopf „Wiederholen“ bleibt scharf.",
       "pose": "erklaert",
       "pages": [
         {
-          "title": "Zeichen schreiben",
-          "text": "Hier schreibst du ein paar Zeichen aus deinen letzten Lektionen. Bei einem neuen Wort zeigt dir die App erst die Strichfolge, und du zeichnest sie nach. Danach schreibst du das Zeichen aus dem Gedächtnis, Strich für Strich. Hängst du fest, zeigt dir „Tipp“ den nächsten Strich."
-        },
+          "title": "Hier übst du extra",
+          "text": "Bei „Wiederholen“ kommen Wörter und Sätze aus deinen Lektionen in wachsenden Abständen zurück, und was dir schwerfällt, öfter. Etwas davon bringt dir auch jede Lektion, hier übst du zusätzlich. Darunter liegen Pinyin, Töne, Grammatik und „Zeichen üben“: Dort schreibst du die Zeichen, mit einem eigenen Plan."
+        }
+      ]
+    },
+    {
+      "id": "schreiben",
+      "where": "Erste Karte mit Zeichenfläche (Kennenlernen oder Schreiben), unter „Zeichen üben“ oder im ersten Zeichen-Knoten des Lernpfads, sobald die Karte steht. Nichts bleibt scharf.",
+      "pose": "erklaert",
+      "pages": [
         {
-          "text": "Im Lernpfad kommen die Zeichen nur ab und zu dran. Willst du besser lesen und schreiben, übe sie selbst unter „Üben“ bei „Zeichen üben“. Dort kommen alle Zeichen deiner Lektionen dran, jedes genau dann, wenn du es sonst bald vergessen würdest. Ein paar Minuten am Tag reichen.",
+          "title": "Strich für Strich",
+          "text": "Bei einem neuen Wort zeigt dir die App erst die Strichfolge, und du zeichnest sie nach. Danach schreibst du es aus dem Gedächtnis. Die App achtet auf Reihenfolge und Richtung jedes Strichs, ein falscher Strich zählt als Fehler. Hängst du fest, zeigt „Tipp“ den nächsten Strich."
+        }
+      ]
+    },
+    {
+      "id": "zeichen",
+      "where": "Erster Zeichen-Knoten im Lernpfad (Einheit 1, hinter Lektion 4), sobald die erste Karte steht, als zweite Seite direkt nach „schreiben“ (kam „schreiben“ schon unter „Zeichen üben“, allein). Nichts bleibt scharf.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Zeichen im Lernpfad",
+          "text": "Im Lernpfad kommen die Zeichen nur ab und zu dran. Willst du besser lesen und schreiben, übe sie selbst unter „Üben“ bei „Zeichen üben“. Dort kommen alle Zeichen deiner Lektionen dran, jedes wieder, kurz bevor du es vergessen würdest. Ein paar Minuten am Tag reichen.",
           "pose": "freut"
         }
       ]
@@ -143,7 +165,7 @@
       "pages": [
         {
           "title": "Zeichen üben",
-          "text": "Hier übst du die Zeichen aller Lektionen, die du abgeschlossen hast. Jeden Tag kommen ein paar neue dazu, und was du bald vergessen würdest, kommt wieder dran. Du schreibst die Zeichen und übst dazu Pinyin, Töne und Bedeutung. Unter „Decks“ übst du auf Wunsch auch HSK-Listen oder eigene Decks."
+          "text": "Hier übst du die Zeichen aller Lektionen, die du abgeschlossen hast: schreiben, dazu Pinyin, Töne und Bedeutung. Jeden Tag kommen ein paar neue dazu (wie viele, stellst du am Zahnrad ein), und was du bald vergessen würdest, kommt wieder. Unter „Decks“ übst du auch HSK-Listen oder eigene Decks, und mit der Lupe oben suchst du Wörter."
         }
       ]
     },

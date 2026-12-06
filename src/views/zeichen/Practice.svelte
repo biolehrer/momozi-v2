@@ -41,7 +41,8 @@
   import { back, go, route } from '../../lib/router.svelte'
   import { refreshStreak, streak } from '../../lib/streak.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
-  import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
+  import { queueMomo } from '../../lib/momo/momo.svelte'
+  import type { MomoHintId } from '../../lib/momo/hints'
   import { isFlagged, setMark } from '../../lib/zeichen/marks.svelte'
   import { comebacks as comebacksOf, type Comeback } from '../../lib/zeichen/comeback'
   import { dropSecond, requeue, requeueNear, schedules } from '../../lib/zeichen/order'
@@ -240,22 +241,27 @@
     }
   }
 
-  // Erster Zeichen-Knoten: Sobald die erste Karte steht, erklärt Momo, wie Schreiben geht und dass man die Zeichen unter
-  // „Zeichen üben“ selbst weiterübt (lib/momo/hints.ts). Nichts bleibt scharf, der ganze Hintergrund ist unscharf
-  // (Wunsch des Nutzers für den Zeichen-Bereich). Tippt man vorher schon, kommt er bei der nächsten Karte; höchstens
-  // einmal je Runde (auch mit „Momo jedes Mal zeigen“).
-  let momoShown = false
+  // Momo, sobald eine Karte steht (lib/momo/hints.ts). Nichts bleibt scharf, der ganze Hintergrund ist unscharf (Wunsch
+  // des Nutzers für den Zeichen-Bereich). Tippt man vorher schon, kommt er bei der nächsten passenden Karte; jeder
+  // Hinweis höchstens einmal je Runde (auch mit „Momo jedes Mal zeigen“).
+  //  - schreiben: erste Karte mit Zeichenfläche (Kennenlernen oder Schreiben), hier wie im Zeichen-Knoten
+  //  - zeichen: im ersten Zeichen-Knoten gleich danach im selben Auftritt (chain): Zeichen kommen im Pfad nur ab und
+  //    zu, weiterüben unter „Zeichen üben“. Kam schreiben schon unter „Zeichen üben“, steht zeichen allein da.
+  //  - bewerten: erste Abfrage unter „Zeichen üben“, was die vier Tasten bewirken; im Zeichen-Knoten nicht, dort gibt
+  //    es nur zwei Tasten
+  const momoInRound = new Set<MomoHintId>()
   $effect(() => {
-    if (!pathMode || !item || momoShown || !momoWants('zeichen')) return
-    return queueMomo(['zeichen'], { onshow: () => (momoShown = true) })
-  })
-
-  // Erste Abfrage einer Runde unter „Zeichen üben“: Momo erklärt die vier Tasten und wie oft ein Wort am Tag kommt
-  // (bewerten), sobald die Karte steht; im Zeichen-Knoten nicht, dort gibt es nur zwei Tasten
-  let gradesShown = false
-  $effect(() => {
-    if (pathMode || !item || item.kind !== 'quiz' || gradesShown || !momoWants('bewerten')) return
-    return queueMomo(['bewerten'], { onshow: () => (gradesShown = true) })
+    if (!item) return
+    const pad = item.kind === 'learn' || item.type === 'write'
+    const ids = (
+      [
+        ...(pad ? (['schreiben'] as const) : []),
+        ...(pathMode ? (['zeichen'] as const) : []),
+        ...(!pathMode && item.kind === 'quiz' ? (['bewerten'] as const) : []),
+      ] satisfies MomoHintId[]
+    ).filter((id) => !momoInRound.has(id))
+    if (!ids.length) return
+    return queueMomo(ids, { chain: pathMode, onshow: (id) => momoInRound.add(id) })
   })
 
   async function persist() {
