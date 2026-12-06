@@ -148,13 +148,13 @@ describe('pathMode', () => {
   it('Handy und Tablet hochkant: Fenster unter der Rolle', () => {
     expect(pathMode(390, 700)).toBe('stack')
     expect(pathMode(732, 1100)).toBe('stack')
-    expect(pathMode(600, 400)).toBe('stack')
+    expect(pathMode(540, 400)).toBe('stack')
+    expect(pathMode(660, 600)).toBe('stack')
   })
-  it('quer mit wenig Höhe: Fenster daneben', () => {
-    expect(pathMode(756, 320)).toBe('side')
-    expect(pathMode(1032, 570)).toBe('side')
-  })
-  it('quer, breit und hoch genug: zweispaltiges Fenster darunter', () => {
+  it('quer: zweispaltiges Fenster darunter, auch bei wenig Höhe (nie daneben)', () => {
+    expect(pathMode(756, 320)).toBe('wide')
+    expect(pathMode(620, 300)).toBe('wide')
+    expect(pathMode(1032, 570)).toBe('wide')
     expect(pathMode(1032, 730)).toBe('wide')
     expect(pathMode(1192, 830)).toBe('wide')
   })

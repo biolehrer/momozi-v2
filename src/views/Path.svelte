@@ -456,7 +456,6 @@
   // ---------- Zeiger des Fensters ----------
 
   let notchX = $state(40)
-  let notchY = $state(40)
   let notchOn = $state(true)
   /** gewählte Station aus dem Bild gewischt: auf welcher Seite sie liegt (Chip „zurück zur Station“) */
   let selAway = $state<'left' | 'right' | null>(null)
@@ -477,13 +476,6 @@
       selAway = sx < 8 ? 'left' : sx > strip.clientWidth - 8 ? 'right' : null
       const sr = strip.getBoundingClientRect()
       const cr = card.getBoundingClientRect()
-      if (mode === 'side') {
-        // Fenster rechts neben der Rolle: Zeiger links, auf der Höhe der Station
-        const y = sr.top + PAD + EDGE + p.y - cr.top
-        notchY = Math.min(Math.max(y, 26), card.clientHeight - 26)
-        notchOn = !selAway
-        return
-      }
       const x = sr.left + sx - cr.left
       notchX = Math.min(Math.max(x, 26), card.clientWidth - 26)
       notchOn = x > -12 && x < card.clientWidth + 12
@@ -499,10 +491,9 @@
   /**
    * Anordnung von Rolle und Fenster nach der Fläche, die die Seite hat (nicht nach dem Gerät, damit auch iPad Split View
    * und schmale Fenster am Rechner passen): 'stack' Fenster unter der Rolle (Handy, Tablet hochkant), 'wide' breit und
-   * hoch genug (iPad quer, PC): Fenster unter der Rolle, zweispaltig, 'side' quer mit wenig Höhe (Handy quer, flache
-   * Fenster am Rechner): Fenster als Karte rechts neben der Rolle, die die volle Höhe bekommt
+   * quer (iPad, PC, Handy quer): Fenster unter der Rolle, zweispaltig; das Fenster steht immer unter der Rolle, nie daneben
    */
-  let mode = $state<'stack' | 'wide' | 'side'>('stack')
+  let mode = $state<'stack' | 'wide'>('stack')
   function learnArea(el: HTMLElement) {
     // Breite ohne die Begrenzung der Spalte (im Querformat läuft die Rolle über die ganze Fläche neben der Navigation)
     const host = el.parentElement ?? el
@@ -1080,8 +1071,7 @@
         <span
           class="notch"
           class:off={!notchOn}
-          style:left={mode === 'side' ? undefined : `${notchX}px`}
-          style:top={mode === 'side' ? `${notchY}px` : undefined}
+          style:left={`${notchX}px`}
           aria-hidden="true"
         ></span>
         <div class="c-main">
@@ -1587,8 +1577,7 @@
     /* am Handy zwei Reihen unter „x von n“, damit der Titel daneben Platz behält; quer in einer Reihe */
     max-width: 60px;
   }
-  .learn.wide .sdots,
-  .learn.side .sdots {
+  .learn.wide .sdots {
     max-width: 150px;
   }
   .sd {
@@ -2504,7 +2493,7 @@
     outline-offset: 2px;
   }
 
-  /* Fenster: Hauptteil und Seite; untereinander (Handy, Tablet hochkant, daneben) wirken die Hüllen nicht */
+  /* Fenster: Hauptteil und Seite; untereinander (Handy, Tablet hochkant) wirken die Hüllen nicht */
   .c-main,
   .c-side {
     display: contents;
@@ -2516,12 +2505,10 @@
   /* ---------- Querformat (pathMode in lib/roll.ts) ---------- */
   /* breit und hoch genug (iPad quer, PC): Die Rolle läuft über die ganze Breite neben der Navigation, Kopf und Fenster
      bleiben in der Mitte; das Fenster wird zweispaltig: links Art, Titel, Lernziel, rechts die Teile und der Knopf */
-  .learn.wide,
-  .learn.side {
+  .learn.wide {
     max-width: none;
   }
-  .learn.wide .rhead,
-  .learn.side .rhead {
+  .learn.wide .rhead {
     width: 100%;
     max-width: var(--col);
     margin-inline: auto;
@@ -2604,37 +2591,30 @@
     font-family: var(--font-zh);
     font-size: 1rem;
   }
-  /* quer mit wenig Höhe (Handy quer, flache Fenster am Rechner): Das Fenster steht als Karte rechts neben der Rolle, der
-     Zeiger zeigt nach links auf die Station; die Rolle bekommt die ganze Höhe */
-  .learn.side {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) min(320px, 42%);
-    grid-template-rows: auto minmax(0, 1fr);
-    column-gap: 4px;
-  }
-  .learn.side .rhead {
-    grid-column: 1 / -1;
-  }
-  .learn.side .wrap {
-    grid-column: 1;
-    grid-row: 2;
-    max-height: none;
-    margin: 0;
-    min-height: 0;
-  }
-  .learn.side .card {
-    grid-column: 2;
-    grid-row: 2;
-    align-self: center;
-    width: auto;
-    margin: 0 16px 0 10px;
-  }
-  .learn.side .notch {
-    top: 50%;
-    left: -8px;
-    border-top: 0;
-    border-bottom: 1px solid var(--line);
-    transform: translateY(-50%) rotate(45deg);
+  /* quer mit wenig Höhe (Handy quer, flache Fenster): Das Fenster bleibt unter der Rolle, wird aber knapp: links Art,
+     Titel und Teile, rechts der Knopf; Lernziel und Teile-Liste stehen im Fenster erst bei mehr Höhe */
+  @media (max-height: 520px) {
+    .learn.wide .wrap {
+      max-height: 46vh;
+    }
+    .learn.wide .card {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+      align-items: center;
+      padding: 10px 16px 12px;
+    }
+    .learn.wide .c-main {
+      gap: 3px;
+    }
+    .learn.wide .c-main .text,
+    .learn.wide .part-list {
+      display: none;
+    }
+    .learn.wide .parts .segments {
+      display: flex;
+    }
+    .learn.wide .c-side {
+      justify-content: center;
+    }
   }
 
   /* ---------- Alle Rollen ---------- */
