@@ -1,9 +1,11 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 const playNotes = vi.fn()
-vi.mock('./audio.svelte', () => ({ playNotes }))
+const playSfx = vi.fn()
+vi.mock('./audio.svelte', () => ({ playNotes, playSfx }))
 
-const { answerCue, cuesOn } = await import('./cues')
+const { answerCue, cuesOn, stampCue } = await import('./cues')
+const { STAMP } = await import('./sounds')
 const { CUE_MAX, CUE_NOTES, cueHeadroom, cueLength } = await import('./cue-notes')
 const { hearing } = await import('./hearing.svelte')
 const { app } = await import('./state.svelte')
@@ -11,6 +13,7 @@ const { app } = await import('./state.svelte')
 describe('Klänge für richtig und falsch', () => {
   afterEach(() => {
     playNotes.mockClear()
+    playSfx.mockClear()
     app.settings.cueSounds = true
     app.settings.autoplay = true
     hearing.paused = false
@@ -57,5 +60,13 @@ describe('Klänge für richtig und falsch', () => {
     expect(cuesOn()).toBe(false)
     answerCue(false)
     expect(playNotes).not.toHaveBeenCalled()
+  })
+
+  it('Siegel: Stempel zur Zeit, wenn es aufkommt, mit demselben Schalter', () => {
+    stampCue(0.42)
+    expect(playSfx.mock.calls).toEqual([[STAMP, 0.42]])
+    app.settings.cueSounds = false
+    stampCue()
+    expect(playSfx).toHaveBeenCalledTimes(1)
   })
 })

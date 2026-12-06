@@ -21,6 +21,7 @@
 import { envelope, LEVEL_RATE, levelAt, type LevelTrack } from './voice-level'
 import { lineGap, loudness, speechSpan } from './dialogue-audio'
 import type { CueNote } from './cue-notes'
+import { renderSfx, type Playing, type Sfx } from './sfx'
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import {
   composeInVariant,
@@ -757,8 +758,27 @@ export function playSyllable(key: string) {
   return playOne(`p:${key}`, () => syllableAudioUrl(key))
 }
 
-/** Ende des letzten Klangs für richtig oder falsch auf der Uhr seines AudioContext: Die Aussprache danach wartet es ab */
+/** Ende des letzten Klangs (richtig, falsch, lib/sfx.ts mit `hold`) auf der Uhr seines AudioContext: Die Aussprache danach wartet es ab */
 let cue: { c: AudioContext; end: number } | null = null
+
+/**
+ * Klang der App (lib/sfx.ts: richtig, falsch, Schriftrolle, Siegel) sofort abspielen, unabhängig von der laufenden
+ * Aussprache (stopAudio hält ihn nicht an). Eine Aussprache danach beginnt erst nach `hold`, der leise Nachklang läuft
+ * darunter aus. Wirkt nur aus einer Berührung heraus, wie alles hier. Gibt eine Handhabe zum raschen Ausblenden zurück.
+ * `delay` (s): später beginnen, passend zu einer Bewegung (Siegel trifft auf).
+ */
+export function playSfx(sfx: Sfx, delay = 0): Playing | null {
+  const c = prepare()
+  if (!c || c.state === 'closed') return null
+  try {
+    const t0 = c.currentTime + 0.01 + delay
+    const playing = renderSfx(c, c.destination, sfx, t0)
+    if (sfx.hold > 0) cue = { c, end: t0 + sfx.hold }
+    return playing
+  } catch {
+    return null // ohne Klang weiter
+  }
+}
 
 /**
  * Kurzer Klang aus Tönen (lib/cue-notes.ts, Klänge für richtig und falsch): sanft ein- und ausgeblendet, unabhängig von
