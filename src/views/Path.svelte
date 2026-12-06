@@ -2616,6 +2616,12 @@
       justify-content: center;
     }
   }
+  /* ganz flach (kleine Android-Handys quer, 360 px hoch): die Rolle darf etwas niedriger werden, damit das Fenster passt */
+  @media (max-height: 380px) {
+    .learn.wide .wrap {
+      min-height: 160px;
+    }
+  }
 
   /* ---------- Alle Rollen ---------- */
   .shelf-sub {

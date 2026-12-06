@@ -126,7 +126,7 @@ export function centerOn(x: number, view: number, offset: number): number {
  * Das Fenster steht immer unter der Rolle, nie daneben.
  */
 export function pathMode(width: number, height: number): 'stack' | 'wide' {
-  if (width < 560 || width < height * 1.15) return 'stack'
+  if (width < 480 || width < height * 1.15) return 'stack'
   return width >= 720 || height < 560 ? 'wide' : 'stack'
 }
 
