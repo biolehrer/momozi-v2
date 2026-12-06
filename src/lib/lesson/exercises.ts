@@ -21,6 +21,12 @@ export type Exercise =
   /** Grammatik erklären; `example`: der eine Beispielsatz auf der Karte (die übrigen Lernsätze werden danach gebaut) */
   | { kind: 'grammar'; id: string; example?: string }
   /**
+   * Einschub „Unterschied“ (lib/word-usage.ts, compareView): Wörter einer Gruppe mit gleicher deutscher Bedeutung,
+   * kurz gegenübergestellt, dazu Fragen „Was passt besser?“. Kommt nach dem Vorstellen von `key`, wenn man ein früheres
+   * Wort der Gruppe schon kennt; zählt nicht als Antwort.
+   */
+  | { kind: 'usage'; group: string; key: string }
+  /**
    * Satz aus Wort-Bausteinen bauen (mit Ablenkern) – nach der deutschen Übersetzung oder nach dem Gehörten. `of` (wie
    * bei translate): der Satz ist eine Abwandlung dieses Satzes und zählt in der Lernkartei für ihn (itemsOf)
    */
@@ -65,9 +71,9 @@ export function dueOf(e: Exercise): DueMark | undefined {
   return 'due' in e ? e.due : undefined
 }
 
-/** Übungen ohne Abfrage: nur Vorstellen und Erklären */
+/** Übungen ohne Abfrage: nur Vorstellen und Erklären (auch der Einschub „Unterschied“: seine Fragen zählen nicht) */
 export function isIntro(e: Exercise): boolean {
-  return e.kind === 'word-intro' || e.kind === 'grammar'
+  return e.kind === 'word-intro' || e.kind === 'grammar' || e.kind === 'usage'
 }
 
 /** Übungen, die als Antwort zählen (Trefferquote, Wiederholen nach Fehlern): alles außer Vorstellen, Erklären, Sprechen */

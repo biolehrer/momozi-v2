@@ -6,13 +6,14 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import type { LessonFile, Sentence } from '../src/lib/content.ts'
+import { buildPath, type LessonFile, type Sentence } from '../src/lib/content.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { checkAussprache } from './content/aussprache-rules.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
 import { checkWordParts } from './content/parts-rules.ts'
+import { checkWordUsage } from './content/usage-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkPlans, courseIndex, type CourseFiles } from './content/plan-rules.ts'
 import { checkGrammarPractice } from './content/practice-rules.ts'
@@ -21,6 +22,7 @@ import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
 import { checkZeichenNodes } from './content/zeichen-rules.ts'
+import { zhReader } from '../src/lib/zh-text.ts'
 import {
   buildReadings,
   checkDictFormat,
@@ -150,7 +152,7 @@ section('Satzbau in den Runden', () => {
     if (!m) continue
     const dir = `content/hsk${m[1]}`
     const opt = <T>(name: string) => (files.includes(`${dir}/${name}.json`) ? readJson<T>(`${dir}/${name}.json`) : undefined)
-    levels.push({ lessons: readJson(f), sentences: opt('sentences'), grammar: opt('grammar'), practice: opt('grammar-practice') })
+    levels.push({ lessons: readJson(f), sentences: opt('sentences'), grammar: opt('grammar'), practice: opt('grammar-practice'), usage: opt('word-usage') })
   }
   if (!levels.length) return { summary: 'noch keine Lektionen', problems: [] }
   return checkPlans({ hsk, extra: files.includes(EXTRA) ? readJson(EXTRA) : undefined, levels })
@@ -187,6 +189,23 @@ function courseWords(): Map<string, Word> {
 // scripts/content/parts-rules.ts)
 for (const f of files.filter((f) => /^content\/hsk\d+\/word-parts\.json$/.test(f)))
   section(`Zerlegung ${f.split('/')[1].toUpperCase()}`, () => checkWordParts(f, readJson(f), { words: courseWords(), today }))
+
+// Gebrauch von Wörtern und Wortgruppen mit gleicher deutscher Bedeutung für die Karte „Neues Wort“ (Typen und Anzeige:
+// src/lib/word-usage.ts, Regeln: scripts/content/usage-rules.ts), gegen den Lernpfad, wie die App ihn lädt
+for (const f of files.filter((f) => /^content\/hsk\d+\/word-usage\.json$/.test(f)))
+  section(`Gebrauch und Wortgruppen ${f.split('/')[1].toUpperCase()}`, () => {
+    const level = Number(f.match(/hsk(\d+)/)![1])
+    const words = courseWords()
+    const lessons = files.filter((x) => /^content\/hsk\d+\/lessons\.json$/.test(x)).map((x) => readJson<LessonFile>(x))
+    const sentences = files
+      .filter((x) => /^content\/hsk\d+\/sentences\.json$/.test(x))
+      .flatMap((x) => readJson<{ sentences?: Sentence[] }>(x).sentences ?? [])
+    const extra = files.includes(EXTRA) ? (readJson<{ words?: (Word & { k?: string })[] }>(EXTRA).words ?? []) : []
+    const extraKeys = new Set(extra.map((w) => wordKey(w)))
+    const names = new Set(extra.filter((w) => w.k === 'name').map((w) => wordKey(w)))
+    const reader = zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences)
+    return checkWordUsage(f, readJson(f), { words, names, path: buildPath(lessons), reader, today })
+  })
 
 // Bereich „Töne“ (Typen: src/lib/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
 // Zusatzwörtern.
@@ -285,7 +304,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|recap)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|word-usage|recap)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,

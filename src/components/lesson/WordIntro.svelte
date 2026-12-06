@@ -6,13 +6,19 @@
   // content/hskN/word-parts.json). Neben dem Lautsprecher schreibt die Pinsel-Taste das Wort noch einmal, ein Tipp auf
   // ein Zeichen nur dieses. Weitere Bedeutungen sind eingeklappt („Weitere Bedeutungen“): Ihre Beispiele enthalten oft
   // Zeichen, die man noch nicht kennt.
+  // Darunter der Gebrauch (content/hskN/word-usage.json, lib/word-usage.ts): wann und wie man das Wort sagt, nicht nur
+  // was es heißt. Gleicht das Wort auf Deutsch einem bekannten (对不起, jetzt 不好意思), kommt nach den neuen Wörtern
+  // ein Einschub „Unterschied“ (UsageCompare.svelte).
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import IntroHanzi from './IntroHanzi.svelte'
+  import RichText from '../RichText.svelte'
   import { audio, hasWordAudio, isProvisionalWord, playKey } from '../../lib/audio.svelte'
   import { autoplayOn } from '../../lib/hearing.svelte'
-  import { course } from '../../lib/course.svelte'
+  import { course, zhReaderFor } from '../../lib/course.svelte'
+  import { app } from '../../lib/state.svelte'
+  import { usageView } from '../../lib/word-usage'
   import { levelBadge } from '../../lib/words'
 
   let { key, lessonLevel, onnext }: { key: string; lessonLevel?: number; onnext: () => void } = $props()
@@ -22,6 +28,10 @@
   const level = $derived(data.wordLevel.get(key))
   const also = $derived(w.x?.split(' / ').slice(0, 2).join(' · '))
   let alsoOpen = $state(false)
+  const view = $derived(usageView(key, data.usage, data.wordOrder))
+  const reader = $derived(zhReaderFor(level ?? lessonLevel ?? 1))
+  // Pinyin über chinesischen Stellen wie auf den Grammatikkarten
+  const pinyin = $derived(app.settings.pinyin !== 'aus')
   let writer = $state<ReturnType<typeof IntroHanzi>>()
   let playable = $state(false)
   let writing = $state(false)
@@ -62,6 +72,7 @@
       </button>
       {#if alsoOpen}<p class="also-line">{also}</p>{/if}
     {/if}
+    {#each view.own as text, i (i)}<p class="usage"><RichText {text} {reader} {pinyin} /></p>{/each}
     <div class="tags">
       <span class="badge">{levelBadge(level, lessonLevel)}</span>
       {#if audio.ready && isProvisionalWord(key)}<span class="badge">Aussprache vorläufig</span>{/if}
@@ -103,6 +114,11 @@
     display: flex;
     gap: 12px;
     justify-content: center;
+  }
+  .usage {
+    font-size: 0.95rem;
+    max-width: 30em;
+    text-wrap: pretty;
   }
   .tags {
     display: flex;

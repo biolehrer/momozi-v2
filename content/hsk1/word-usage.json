@@ -1,0 +1,640 @@
+{
+  "level": 1,
+  "reviewed": {"by": "Claude", "date": "2026-12-06"},
+  "usage": {
+    "谢谢|xie4 xie5": "„Danke“. Wem man dankt, steht dahinter: 谢谢你, 谢谢老师.",
+    "再见|zai4 jian4": "„Auf Wiedersehen, tschüss“: passt zu allen, auch locker unter Freunden.",
+    "您|nin2": "„Sie“: höflich zu Älteren, Fremden und Lehrkräften: 您好！",
+    "好|hao3": "„Gut“; allein als Antwort auch „okay, einverstanden“: 好！",
+    "对|dui4": "„Richtig“; allein als Antwort „genau, stimmt“: 对！",
+    "早|zao3": "„Früh“; allein auch als Gruß am Morgen: 早！",
+    "啊|a5": "Am Satzende macht es den Satz lebhafter oder freundlicher, etwa 好啊 (hǎo a) „gern!“.",
+    "正在|zheng4 zai4": "Betont „gerade jetzt dabei“: 他正在吃饭。 Ohne Betonung reicht 在 vor dem Verb."
+  },
+  "groups": [
+    {
+      "id": "entschuldigung",
+      "de": "Entschuldigung",
+      "lines": [
+        {"words": ["对不起|dui4 bu5 qi3"], "text": "„Es tut mir leid“: eine echte Entschuldigung, wenn man etwas falsch gemacht oder jemandem geschadet hat."},
+        {"words": ["不好意思|bu4 hao3 yi4 si5"], "text": "Ein leichtes „sorry“: jemanden ansprechen oder kurz stören, sich vorbeidrängeln, ein paar Minuten zu spät; auch „das ist mir peinlich“."},
+        {"words": ["请问|qing3 wen4"], "text": "„Darf ich fragen …?“: steht vor einer Frage an Fremde und ist keine Entschuldigung für etwas."}
+      ],
+      "tip": "Im Zweifel: bei Kleinigkeiten 不好意思, wenn es dir wirklich leidtut 对不起.",
+      "quiz": [
+        {"text": "Du hast den Geburtstag deines besten Freundes vergessen, und er ist traurig.", "answer": "对不起|dui4 bu5 qi3", "wrong": ["不好意思|bu4 hao3 yi4 si5"]},
+        {"text": "Im vollen Bus willst du dich an jemandem vorbeischieben.", "answer": "不好意思|bu4 hao3 yi4 si5", "wrong": ["对不起|dui4 bu5 qi3"]},
+        {"text": "Du willst eine fremde Frau nach dem Weg zum Supermarkt fragen.", "answer": "请问|qing3 wen4", "wrong": ["对不起|dui4 bu5 qi3"]}
+      ]
+    },
+    {
+      "id": "macht-nichts",
+      "de": "macht nichts",
+      "lines": [
+        {"words": ["没关系|mei2 guan1 xi5"], "text": "Wörtlich „keine Beziehung“, also „das hat nichts zu bedeuten“: die übliche Antwort auf 对不起, passt immer."},
+        {"words": ["没事|mei2 shi4"], "text": "Wörtlich „keine Sache“, lockerer: „schon gut“ nach einer Entschuldigung, „kein Problem“ nach einem Dank, „mir geht’s gut“, wenn jemand fragt."}
+      ],
+      "quiz": [
+        {"text": "Ein Freund fragt besorgt, ob dir nach dem Sturz etwas fehlt. „Mir geht’s gut!“", "answer": "没事|mei2 shi4", "wrong": ["没关系|mei2 guan1 xi5"]}
+      ]
+    },
+    {
+      "id": "fragepartikel",
+      "de": "Fragepartikel",
+      "lines": [
+        {"words": ["吗|ma5"], "text": "Macht aus einer Aussage eine Ja-Nein-Frage: 你是老师吗？"},
+        {"words": ["呢|ne5"], "text": "Fragt zurück „und …?“, nach derselben Sache: 我叫丽娜，你呢？ Ohne Satz davor: „Wo ist …?“"}
+      ],
+      "quiz": [
+        {"text": "Lena sagt, wie sie heißt, und fragt Haoran: „Und du?“", "answer": "呢|ne5", "wrong": ["吗|ma5"]},
+        {"text": "Du willst wissen, ob jemand Lehrer ist. Die Antwort ist ja oder nein.", "answer": "吗|ma5", "wrong": ["呢|ne5"]}
+      ]
+    },
+    {
+      "id": "hallo",
+      "de": "hallo",
+      "lines": [
+        {"words": ["你好|ni3 hao3"], "text": "Der Gruß, wenn man jemanden trifft."},
+        {"words": ["喂|wei4"], "text": "„Hallo?“ am Telefon. Sonst ein Zuruf, um jemanden auf sich aufmerksam zu machen; das klingt leicht unhöflich."}
+      ],
+      "quiz": [
+        {"text": "Das Telefon klingelt, und du nimmst ab.", "answer": "喂|wei4", "wrong": ["你好|ni3 hao3"]},
+        {"text": "Du lernst auf einer Feier jemanden kennen.", "answer": "你好|ni3 hao3", "wrong": ["喂|wei4"]}
+      ]
+    },
+    {
+      "id": "bitte",
+      "de": "bitte",
+      "lines": [
+        {"words": ["不客气|bu2 ke4 qi5"], "text": "„Bitte, gern geschehen“ als Antwort auf 谢谢."},
+        {"words": ["请|qing3"], "text": "„Bitte“ als höfliche Aufforderung vor einem Verb: 请喝茶。"}
+      ],
+      "quiz": [
+        {"text": "Xinyi bedankt sich, weil du ihr geholfen hast.", "answer": "不客气|bu2 ke4 qi5", "wrong": ["请|qing3"]},
+        {"text": "Ein Gast kommt herein, und du bietest ihm Tee an: „Trinken Sie doch!“", "answer": "请|qing3", "wrong": ["不客气|bu2 ke4 qi5"]}
+      ]
+    },
+    {
+      "id": "sein",
+      "de": "sein",
+      "lines": [
+        {"words": ["是|shi4"], "text": "„Sein“ im Sinn von „A ist B“: 我是老师。 Vor Eigenschaftswörtern steht es nicht."},
+        {"words": ["在|zai4"], "text": "„Sein“ im Sinn von „sich befinden“, an einem Ort: 我在家。"},
+        {"words": ["做|zuo4"], "text": "„Machen, tun“; mit 做什么工作 fragt man nach dem Beruf. Den Beruf selbst nennt man mit 是."}
+      ],
+      "quiz": [
+        {"text": "„Ich bin zu Hause.“", "answer": "在|zai4", "wrong": ["是|shi4"]},
+        {"text": "„Ich bin Ärztin.“", "answer": "是|shi4", "wrong": ["在|zai4", "做|zuo4"]},
+        {"text": "Du fragst, was jemand beruflich macht.", "answer": "做|zuo4", "wrong": ["是|shi4", "在|zai4"]}
+      ]
+    },
+    {
+      "id": "nicht",
+      "de": "nicht",
+      "lines": [
+        {"words": ["不|bu4"], "text": "Verneint Gegenwart, Zukunft, Gewohnheiten und Eigenschaften: 我不是老师。"},
+        {"words": ["没有|mei2 you3"], "text": "Verneint 有 (nie mit 不) und, vor einem Verb, was nicht geschehen ist: 我没有哥哥。"},
+        {"words": ["没|mei2"], "text": "Kurzform von 没有, vor einem Verb sehr häufig: 我没吃早饭。"},
+        {"words": ["不要|bu2 yao4"], "text": "„Tu das nicht!“: 不要看手机！ Vor einem Nomen auch „will ich nicht“."}
+      ],
+      "quiz": [
+        {"text": "„Ich habe keine Geschwister.“ Verneint wird „haben“.", "answer": "没有|mei2 you3", "wrong": ["不|bu4"]},
+        {"text": "„Ich trinke keinen Kaffee.“ Das ist eine Gewohnheit.", "answer": "不|bu4", "wrong": ["没有|mei2 you3"]},
+        {"text": "„Ich habe heute nicht gefrühstückt.“", "answer": "没|mei2", "wrong": ["不|bu4"]},
+        {"text": "Ein Kind will den heißen Herd anfassen: „Nicht anfassen!“", "answer": "不要|bu2 yao4", "wrong": ["没|mei2"]}
+      ]
+    },
+    {
+      "id": "alle",
+      "de": "alle, jeder",
+      "lines": [
+        {"words": ["大家|da4 jia1"], "text": "„Alle, alle zusammen“: ein Wort für die Leute, wie ein Fürwort: 大家好！"},
+        {"words": ["都|dou1"], "text": "„Alle, beide“ als Adverb, direkt vor dem Verb: 我们都是学生。"},
+        {"words": ["每|mei3"], "text": "„Jeder, jede“ vor einem Zählwort oder Zeitwort, oft mit 都: 我每天都喝茶。"}
+      ],
+      "quiz": [
+        {"text": "Die Lehrerin grüßt die ganze Klasse: „Hallo, alle zusammen!“", "answer": "大家|da4 jia1", "wrong": ["都|dou1"]},
+        {"text": "„Wir sind alle Studenten.“ Das Wort steht direkt vor dem Verb.", "answer": "都|dou1", "wrong": ["大家|da4 jia1"]},
+        {"text": "„Ich trinke jeden Tag Tee.“", "answer": "每|mei3", "wrong": ["大家|da4 jia1"]}
+      ]
+    },
+    {
+      "id": "frau-herr",
+      "de": "Frau, Herr",
+      "lines": [
+        {"words": ["先生|xian1 sheng5"], "text": "„Herr …“ nach dem Familiennamen: 王先生; heißt auch „Ehemann“."},
+        {"words": ["女士|nv3 shi4"], "text": "„Frau …“ als höfliche Anrede nach dem Familiennamen: 王女士."},
+        {"words": ["男|nan2", "女|nv3"], "text": "„Männlich“ und „weiblich“: stehen vor einem Personenwort wie in 男朋友, nicht als Anrede."}
+      ],
+      "quiz": [
+        {"text": "Du sprichst Frau Wang höflich an.", "answer": "女士|nv3 shi4", "wrong": ["女|nv3"]},
+        {"text": "Du willst „Lehrerin“ sagen, also eine weibliche Lehrkraft.", "answer": "女|nv3", "wrong": ["女士|nv3 shi4"]},
+        {"text": "Du sprichst Herrn Li an.", "answer": "先生|xian1 sheng5", "wrong": ["男|nan2"]}
+      ]
+    },
+    {
+      "id": "kennen-wissen",
+      "de": "kennen, wissen",
+      "lines": [
+        {"words": ["认识|ren4 shi5"], "text": "Menschen kennen oder kennenlernen, Zeichen erkennen: 我认识他。"},
+        {"words": ["懂|dong3"], "text": "Verstehen, was jemand sagt oder meint: 我不懂。"},
+        {"words": ["知道|zhi1 dao4"], "text": "Eine Tatsache wissen, Bescheid wissen: 我知道他是谁。 (Ich weiß, wer er ist.)"}
+      ],
+      "quiz": [
+        {"text": "„Ich kenne Haoran, wir sind befreundet.“", "answer": "认识|ren4 shi5", "wrong": ["知道|zhi1 dao4"]},
+        {"text": "„Ich weiß, wo der Supermarkt ist.“", "answer": "知道|zhi1 dao4", "wrong": ["认识|ren4 shi5"]},
+        {"text": "Die Lehrerin hat etwas erklärt, und du hast es nicht verstanden.", "answer": "懂|dong3", "wrong": ["知道|zhi1 dao4"]}
+      ]
+    },
+    {
+      "id": "zwei",
+      "de": "zwei",
+      "lines": [
+        {"words": ["二|er4"], "text": "„Zwei“ beim Zählen und in längeren Zahlen: 十二, 二十."},
+        {"words": ["两|liang3"], "text": "„Zwei“ vor einem Zählwort: 两个人, 两个妹妹."}
+      ],
+      "quiz": [
+        {"text": "„Zwei Personen“", "answer": "两|liang3", "wrong": ["二|er4"]},
+        {"text": "„Zwölf“", "answer": "二|er4", "wrong": ["两|liang3"]}
+      ]
+    },
+    {
+      "id": "wie-viele",
+      "de": "wie viele?",
+      "lines": [
+        {"words": ["几|ji3"], "text": "Wenn man eine kleine Zahl erwartet, unter zehn; immer mit Zählwort."},
+        {"words": ["多少|duo1 shao5"], "text": "Für jede Größe, auch große Zahlen; das Zählwort darf fehlen."}
+      ],
+      "quiz": [
+        {"text": "Du fragst ein kleines Kind, wie alt es ist.", "answer": "几|ji3", "wrong": ["多少|duo1 shao5"]},
+        {"text": "Du fragst, wie viele Studenten eine große Uni hat.", "answer": "多少|duo1 shao5", "wrong": ["几|ji3"]}
+      ]
+    },
+    {
+      "id": "kind",
+      "de": "Kind",
+      "lines": [
+        {"words": ["孩子|hai2 zi5"], "text": "Kind allgemein, auch das eigene, Sohn oder Tochter: 你有孩子吗？"},
+        {"words": ["小朋友|xiao3 peng2 you3"], "text": "Freundliches Wort für kleine Kinder, auch als Anrede: 小朋友，你几岁？"}
+      ],
+      "quiz": [
+        {"text": "Du sprichst ein fremdes kleines Mädchen freundlich an.", "answer": "小朋友|xiao3 peng2 you3", "wrong": ["孩子|hai2 zi5"]},
+        {"text": "Du fragst eine Kollegin, ob sie Kinder hat.", "answer": "孩子|hai2 zi5", "wrong": ["小朋友|xiao3 peng2 you3"]}
+      ]
+    },
+    {
+      "id": "freund",
+      "de": "Freund, Freundin",
+      "lines": [
+        {"words": ["朋友|peng2 you5"], "text": "Freund oder Freundin, ohne Liebesbeziehung: 她是我的朋友。"},
+        {"words": ["女朋友|nv3 peng2 you5", "男朋友|nan2 peng2 you5"], "text": "Feste Freundin, fester Freund. Für eine gute Freundin sagt man 朋友."}
+      ],
+      "quiz": [
+        {"text": "Lena ist für Xinyi eine gute Freundin, mehr nicht.", "answer": "朋友|peng2 you5", "wrong": ["女朋友|nv3 peng2 you5"]},
+        {"text": "Paul stellt die Frau vor, mit der er zusammen ist.", "answer": "女朋友|nv3 peng2 you5", "wrong": ["朋友|peng2 you5"]}
+      ]
+    },
+    {
+      "id": "schueler-student",
+      "de": "Schüler, Student",
+      "lines": [
+        {"words": ["学生|xue2 sheng1"], "text": "Alle, die lernen: Schüler und Studenten."},
+        {"words": ["同学|tong2 xue2"], "text": "Mitschüler, Kommilitone: wer in dieselbe Klasse oder an dieselbe Uni geht."},
+        {"words": ["小学生|xiao3 xue2 sheng1", "中学生|zhong1 xue2 sheng1"], "text": "Grundschüler und Mittelschüler, also Schulkinder."},
+        {"words": ["大学生|da4 xue2 sheng1"], "text": "Nur Studierende an einer Uni oder Hochschule."}
+      ],
+      "quiz": [
+        {"text": "Lena studiert an der Uni in Peking.", "answer": "大学生|da4 xue2 sheng1", "wrong": ["小学生|xiao3 xue2 sheng1"]},
+        {"text": "Der Junge, der in deiner Klasse neben dir sitzt.", "answer": "同学|tong2 xue2", "wrong": ["大学生|da4 xue2 sheng1"]},
+        {"text": "Ein Kind in der ersten Klasse.", "answer": "小学生|xiao3 xue2 sheng1", "wrong": ["大学生|da4 xue2 sheng1"]}
+      ]
+    },
+    {
+      "id": "familie",
+      "de": "Familie",
+      "lines": [
+        {"words": ["家|jia1"], "text": "Familie und Zuhause: 我家, meine Familie oder bei mir zu Hause."},
+        {"words": ["家人|jia1 ren2"], "text": "Die Familienangehörigen, die Menschen selbst: 他们是我的家人。"}
+      ],
+      "quiz": [
+        {"text": "„Bei mir zu Hause“", "answer": "家|jia1", "wrong": ["家人|jia1 ren2"]},
+        {"text": "Du zeigst auf ein Foto: „Das sind meine Familienangehörigen.“", "answer": "家人|jia1 ren2", "wrong": ["家|jia1"]}
+      ]
+    },
+    {
+      "id": "dies-jener",
+      "de": "dies, jener, welcher",
+      "lines": [
+        {"words": ["这|zhe4", "那|na4"], "text": "Allein vor allem vor 是: 这是我妈妈。 Vor einem Nomen kommt meist ein Zählwort dazu."},
+        {"words": ["哪|na3"], "text": "„Welch-“: steht vor einem Zählwort oder Nomen, nie allein."},
+        {"words": ["这个|zhe4 ge5", "那个|na4 ge5", "哪个|na3 ge5"], "text": "Mit Zählwort, vor einem Nomen oder allein: 这个人, 那个学生."},
+        {"words": ["这些|zhe4 xie1", "那些|na4 xie1", "哪些|na3 xie1"], "text": "Für mehrere: 这些人, 那些学生."}
+      ],
+      "quiz": [
+        {"text": "Du zeigst auf mehrere Bücher: „diese Bücher“", "answer": "这些|zhe4 xie1", "wrong": ["这个|zhe4 ge5"]},
+        {"text": "Du fragst nach einem von mehreren Dingen: „Welches?“", "answer": "哪个|na3 ge5", "wrong": ["那个|na4 ge5"]},
+        {"text": "Du zeigst auf ein Foto: „Das ist meine Mama.“", "answer": "这|zhe4", "wrong": ["这些|zhe4 xie1"]}
+      ]
+    },
+    {
+      "id": "hier-dort",
+      "de": "hier, dort, wo?",
+      "lines": [
+        {"words": ["这儿|zhe4 r5", "那儿|na4 r5", "哪儿|na3 r5"], "text": "Mit r-Endung: So spricht man vor allem im Norden, etwa in Peking."},
+        {"words": ["这里|zhe4 li3", "那里|na4 li3", "哪里|na3 li3"], "text": "Dasselbe ohne r-Endung, im Süden und in der Schrift häufiger. 哪里 sagt man auch bescheiden auf ein Lob."},
+        {"words": ["这边|zhe4 bian1", "那边|na4 bian1"], "text": "„Auf dieser Seite, hier drüben“ und „dort drüben“: eher die Richtung."}
+      ]
+    },
+    {
+      "id": "gehen",
+      "de": "gehen",
+      "lines": [
+        {"words": ["去|qu4"], "text": "Irgendwohin gehen oder fahren, mit Ziel: 我去学校。"},
+        {"words": ["走|zou3"], "text": "Zu Fuß gehen, losgehen, weggehen: 我们走吧！"}
+      ],
+      "quiz": [
+        {"text": "„Ich gehe zur Schule.“ Es gibt ein Ziel.", "answer": "去|qu4", "wrong": ["走|zou3"]},
+        {"text": "Es ist spät, und du verabschiedest dich: „Ich gehe jetzt.“", "answer": "走|zou3", "wrong": ["去|qu4"]}
+      ]
+    },
+    {
+      "id": "chinesisch",
+      "de": "Chinesisch",
+      "lines": [
+        {"words": ["中文|zhong1 wen2"], "text": "Chinesisch als Sprache und Schrift; auf Schildern, in Büchern und am Handy steht eher 中文."},
+        {"words": ["汉语|han4 yu3"], "text": "Die chinesische Sprache, wörtlich „Sprache der Han“; im Unterricht und in Prüfungen häufig."}
+      ],
+      "tip": "Im Gespräch sind beide fast immer austauschbar: 我学汉语 oder 我学中文."
+    },
+    {
+      "id": "lernen",
+      "de": "lernen, lesen",
+      "lines": [
+        {"words": ["学|xue2"], "text": "„Lernen“, kurz und fast immer mit Objekt: 学中文; auch für Fertigkeiten, die man übt."},
+        {"words": ["学习|xue2 xi2"], "text": "„Lernen“, etwas ernsthafter, kann auch allein stehen: 他在学习。"},
+        {"words": ["读|du2"], "text": "Laut lesen, vorlesen; still lesen heißt 看书."},
+        {"words": ["读书|du2 shu1"], "text": "Wörtlich „Bücher lesen“; meist „zur Schule gehen, studieren“: 他在大学读书。"}
+      ],
+      "quiz": [
+        {"text": "Die Lehrerin bittet dich, den Text laut vorzulesen.", "answer": "读|du2", "wrong": ["学|xue2"]},
+        {"text": "„Ich lerne Autofahren.“ Eine Fertigkeit, die man übt.", "answer": "学|xue2", "wrong": ["学习|xue2 xi2"]},
+        {"text": "„Mein Bruder studiert in Berlin.“ Er geht dort zur Uni.", "answer": "读书|du2 shu1", "wrong": ["读|du2"]}
+      ]
+    },
+    {
+      "id": "ort-draussen",
+      "de": "draußen",
+      "lines": [
+        {"words": ["外边|wai4 bian5"], "text": "„Draußen“ als Ortswort, steht auch allein: 我在外边。"},
+        {"words": ["外|wai4"], "text": "Kurz für „außen, fremd“; steckt meist in längeren Wörtern wie 外边."}
+      ],
+      "quiz": [
+        {"text": "„Ich bin draußen.“", "answer": "外边|wai4 bian5", "wrong": ["外|wai4"]}
+      ]
+    },
+    {
+      "id": "laden",
+      "de": "Laden, Geschäft",
+      "lines": [
+        {"words": ["商店|shang1 dian4"], "text": "Laden, Geschäft; steht auch allein: 我去商店。"},
+        {"words": ["店|dian4"], "text": "Meist in Wörtern wie 饭店 oder mit Zählwort: 那家店."}
+      ],
+      "quiz": [
+        {"text": "„Ich gehe in den Laden.“ Das Wort steht allein.", "answer": "商店|shang1 dian4", "wrong": ["店|dian4"]}
+      ]
+    },
+    {
+      "id": "tasse",
+      "de": "Tasse, Glas",
+      "lines": [
+        {"words": ["杯子|bei1 zi5"], "text": "Das Gefäß selbst: 我的杯子."},
+        {"words": ["杯|bei1"], "text": "Zählwort für Getränke: 一杯茶, eine Tasse Tee."}
+      ],
+      "quiz": [
+        {"text": "„Meine Tasse ist weg.“", "answer": "杯子|bei1 zi5", "wrong": ["杯|bei1"]},
+        {"text": "„eine Tasse Tee“: Du zählst.", "answer": "杯|bei1", "wrong": ["杯子|bei1 zi5"]}
+      ]
+    },
+    {
+      "id": "reis-essen",
+      "de": "gekochter Reis",
+      "lines": [
+        {"words": ["米饭|mi3 fan4"], "text": "Gekochter Reis, genau dieser."},
+        {"words": ["饭|fan4"], "text": "Essen, Mahlzeit: 吃饭 heißt einfach „essen“."}
+      ],
+      "quiz": [
+        {"text": "„Wir gehen essen.“ Ganz allgemein, egal was es gibt.", "answer": "饭|fan4", "wrong": ["米饭|mi3 fan4"]}
+      ]
+    },
+    {
+      "id": "wollen",
+      "de": "möchten, wollen",
+      "lines": [
+        {"words": ["想|xiang3"], "text": "„Möchte“, ein weicher Wunsch: 我想喝茶。 Verneint: 不想."},
+        {"words": ["要|yao4"], "text": "„Will, nehme“, bestimmter; so bestellt man: 我要水。"}
+      ],
+      "quiz": [
+        {"text": "Du bestellst beim Kellner ganz direkt: „Ich nehme Wasser.“", "answer": "要|yao4", "wrong": ["想|xiang3"]},
+        {"text": "„Ich möchte nichts essen.“ Ein verneinter Wunsch.", "answer": "想|xiang3", "wrong": ["要|yao4"]}
+      ]
+    },
+    {
+      "id": "ein-bisschen",
+      "de": "ein bisschen",
+      "lines": [
+        {"words": ["一点儿|yi4 dian3 r5"], "text": "Vor einem Nomen: 我要一点儿水。 Auch nach einem Adjektiv, wenn man um „etwas mehr“ bittet."},
+        {"words": ["有点儿|you3 dian3 r5"], "text": "Vor einem Adjektiv, meist bei etwas Unangenehmem: 有点儿贵."},
+        {"words": ["一下|yi2 xia4"], "text": "Nach einem Verb: „mal kurz, eben“: 看一下."}
+      ],
+      "quiz": [
+        {"text": "„Das ist leider etwas teuer.“", "answer": "有点儿|you3 dian3 r5", "wrong": ["一点儿|yi4 dian3 r5"]},
+        {"text": "„Ich möchte ein bisschen Wasser.“", "answer": "一点儿|yi4 dian3 r5", "wrong": ["有点儿|you3 dian3 r5"]},
+        {"text": "„Schau mal kurz!“", "answer": "一下|yi2 xia4", "wrong": ["有点儿|you3 dian3 r5"]}
+      ]
+    },
+    {
+      "id": "sehr",
+      "de": "sehr",
+      "lines": [
+        {"words": ["很|hen3"], "text": "Oft nur ein Bindeglied vor dem Adjektiv, kaum betont: 我很好。 Betont heißt es „sehr“."},
+        {"words": ["真|zhen1"], "text": "Ausruf „echt, wirklich“: 真好！"},
+        {"words": ["太|tai4"], "text": "„Zu“ (zu teuer, zu spät), meist mit einer Partikel am Satzende; begeistert auch „so“."},
+        {"words": ["非常|fei1 chang2"], "text": "Wirklich „sehr, außerordentlich“: 非常好吃."}
+      ],
+      "quiz": [
+        {"text": "Ganz neutral: „Mir geht’s gut.“", "answer": "很|hen3", "wrong": ["太|tai4"]},
+        {"text": "Der Preis ist dir zu hoch: „Zu teuer!“", "answer": "太|tai4", "wrong": ["很|hen3"]},
+        {"text": "Du bist begeistert und rufst: „Echt gut!“", "answer": "真|zhen1", "wrong": ["很|hen3"]}
+      ]
+    },
+    {
+      "id": "auch-noch",
+      "de": "auch, noch",
+      "lines": [
+        {"words": ["也|ye3"], "text": "„Auch“: Eine andere Person tut dasselbe: 我也是学生。"},
+        {"words": ["还|hai2"], "text": "„Außerdem, auch noch“: Dieselbe Person tut noch etwas dazu: 我要一杯茶，还要两个包子。"},
+        {"words": ["再|zai4"], "text": "„Noch einmal, wieder“, für etwas, das noch kommt: 我想再喝一杯茶。"}
+      ],
+      "quiz": [
+        {"text": "„Ich trinke Tee, er auch.“", "answer": "也|ye3", "wrong": ["还|hai2"]},
+        {"text": "„Auf Wiedersehen“: Wir sehen uns wieder.", "answer": "再|zai4", "wrong": ["还|hai2"]}
+      ]
+    },
+    {
+      "id": "uhrzeit-dauer",
+      "de": "Uhr, Stunde, Minute",
+      "lines": [
+        {"words": ["点|dian3"], "text": "„Uhr“ bei der Uhrzeit: 八点, acht Uhr."},
+        {"words": ["分|fen1"], "text": "Minuten bei der Uhrzeit: 八点十分, zehn nach acht."},
+        {"words": ["分钟|fen1 zhong1"], "text": "Minuten als Dauer: 十分钟, zehn Minuten lang."},
+        {"words": ["小时|xiao3 shi2"], "text": "Stunde als Dauer: 一个小时, eine Stunde lang."}
+      ],
+      "quiz": [
+        {"text": "„Wir treffen uns um acht Uhr.“", "answer": "点|dian3", "wrong": ["小时|xiao3 shi2"]},
+        {"text": "„Ich habe eine Stunde gewartet.“", "answer": "小时|xiao3 shi2", "wrong": ["点|dian3"]},
+        {"text": "„zehn Minuten lang“", "answer": "分钟|fen1 zhong1", "wrong": ["分|fen1"]}
+      ]
+    },
+    {
+      "id": "schlafen",
+      "de": "schlafen",
+      "lines": [
+        {"words": ["睡觉|shui4 jiao4"], "text": "Das volle Wort für „schlafen (gehen)“: 我十一点睡觉。"},
+        {"words": ["睡|shui4"], "text": "Die kurze Form, im Gespräch oft gleichbedeutend: 我十二点睡。"}
+      ]
+    },
+    {
+      "id": "haelfte",
+      "de": "halb, Hälfte",
+      "lines": [
+        {"words": ["半|ban4"], "text": "„Halb“ nach der Uhrzeit oder vor einem Zählwort: 两点半, halb drei."},
+        {"words": ["一半|yi2 ban4"], "text": "„Die Hälfte“ als Nomen: 我吃了一半。"}
+      ],
+      "quiz": [
+        {"text": "„halb drei“ bei der Uhrzeit", "answer": "半|ban4", "wrong": ["一半|yi2 ban4"]},
+        {"text": "„Ich habe die Hälfte gegessen.“", "answer": "一半|yi2 ban4", "wrong": ["半|ban4"]}
+      ]
+    },
+    {
+      "id": "tag",
+      "de": "Tag",
+      "lines": [
+        {"words": ["号|hao4"], "text": "Tag im Datum, im Gespräch: 一号, der Erste."},
+        {"words": ["天|tian1"], "text": "Tag als Zeitspanne: 三天; steckt in 今天 und 明天."},
+        {"words": ["日|ri4"], "text": "Tag im Datum, eher geschrieben: 五月一日; auch in 星期日."},
+        {"words": ["白天|bai2 tian1"], "text": "„Tagsüber“, im Gegensatz zum Abend."}
+      ],
+      "quiz": [
+        {"text": "„drei Tage lang“", "answer": "天|tian1", "wrong": ["号|hao4"]},
+        {"text": "Im Gespräch: „der Erste“ im Datum", "answer": "号|hao4", "wrong": ["天|tian1"]},
+        {"text": "„Tagsüber arbeite ich.“", "answer": "白天|bai2 tian1", "wrong": ["日|ri4"]}
+      ]
+    },
+    {
+      "id": "sonntag",
+      "de": "Sonntag",
+      "lines": [
+        {"words": ["星期天|xing1 qi1 tian1"], "text": "Im Gespräch das übliche Wort."},
+        {"words": ["星期日|xing1 qi1 ri4"], "text": "Eher geschrieben, etwa im Kalender."}
+      ]
+    },
+    {
+      "id": "zeit",
+      "de": "Zeit",
+      "lines": [
+        {"words": ["时候|shi2 hou5"], "text": "Ein Zeitpunkt: 什么时候, wann; 我吃饭的时候, wenn ich esse."},
+        {"words": ["时间|shi2 jian1"], "text": "Zeit, die man hat oder braucht: 你有时间吗？"}
+      ],
+      "quiz": [
+        {"text": "„Hast du Zeit?“", "answer": "时间|shi2 jian1", "wrong": ["时候|shi2 hou5"]},
+        {"text": "„als ich gegessen habe“: ein Zeitpunkt", "answer": "时候|shi2 hou5", "wrong": ["时间|shi2 jian1"]}
+      ]
+    },
+    {
+      "id": "abend",
+      "de": "Abend",
+      "lines": [
+        {"words": ["晚上|wan3 shang5"], "text": "Abend, abends: 我晚上在家。"},
+        {"words": ["晚|wan3"], "text": "„Spät“: 太晚了！"}
+      ],
+      "quiz": [
+        {"text": "„Es ist schon spät.“", "answer": "晚|wan3", "wrong": ["晚上|wan3 shang5"]},
+        {"text": "„Am Abend bin ich zu Hause.“", "answer": "晚上|wan3 shang5", "wrong": ["晚|wan3"]}
+      ]
+    },
+    {
+      "id": "sache",
+      "de": "Sache",
+      "lines": [
+        {"words": ["事|shi4"], "text": "Angelegenheit, etwas zu erledigen: 我有事, ich habe etwas vor."},
+        {"words": ["东西|dong1 xi5"], "text": "Ding, Gegenstand: 这是什么东西？"}
+      ],
+      "quiz": [
+        {"text": "„Ich habe heute etwas vor.“", "answer": "事|shi4", "wrong": ["东西|dong1 xi5"]},
+        {"text": "„Ich gehe Sachen einkaufen.“", "answer": "东西|dong1 xi5", "wrong": ["事|shi4"]}
+      ]
+    },
+    {
+      "id": "yuan",
+      "de": "Yuan",
+      "lines": [
+        {"words": ["块|kuai4"], "text": "Im Gespräch: 十块钱."},
+        {"words": ["元|yuan2"], "text": "Geschrieben, etwa auf Preisschildern: 十元."}
+      ]
+    },
+    {
+      "id": "einige",
+      "de": "einige, manche",
+      "lines": [
+        {"words": ["一些|yi4 xie1"], "text": "„Ein paar, etwas“ vor einem Nomen: 我买了一些水果。"},
+        {"words": ["些|xie1"], "text": "Steckt in 一些 und weiteren Wörtern; allein steht es selten."},
+        {"words": ["有些|you3 xie1", "有的|you3 de5"], "text": "„Manche“, meist am Satzanfang: 有些东西很贵。 Beide heißen hier dasselbe."}
+      ],
+      "quiz": [
+        {"text": "„Manche Leute mögen Katzen, manche Hunde.“", "answer": "有的|you3 de5", "wrong": ["一些|yi4 xie1"]},
+        {"text": "„Ich habe ein paar Äpfel gekauft.“", "answer": "一些|yi4 xie1", "wrong": ["有的|you3 de5"]}
+      ]
+    },
+    {
+      "id": "schoen",
+      "de": "schön",
+      "lines": [
+        {"words": ["好看|hao3 kan4"], "text": "Schön anzusehen; bei Filmen und Büchern auch „sehenswert, spannend“."},
+        {"words": ["漂亮|piao4 liang5"], "text": "Hübsch, schön: für Menschen, Kleidung und Orte."},
+        {"words": ["好听|hao3 ting1"], "text": "Schön klingend: 这个名字很好听。"}
+      ],
+      "quiz": [
+        {"text": "Ein Lied klingt schön.", "answer": "好听|hao3 ting1", "wrong": ["好看|hao3 kan4"]},
+        {"text": "Ein Film war spannend und sehenswert.", "answer": "好看|hao3 kan4", "wrong": ["漂亮|piao4 liang5"]}
+      ]
+    },
+    {
+      "id": "koennen",
+      "de": "können",
+      "lines": [
+        {"words": ["会|hui4"], "text": "Gelernt haben, beherrschen: 我会做饭。"},
+        {"words": ["能|neng2"], "text": "In der Lage sein, die Umstände erlauben es: 我明天不能来。"},
+        {"words": ["可以|ke3 yi3"], "text": "Dürfen, mit Erlaubnis: 我可以看你的书吗？"}
+      ],
+      "quiz": [
+        {"text": "„Ich kann Auto fahren.“ Ich habe es gelernt.", "answer": "会|hui4", "wrong": ["可以|ke3 yi3"]},
+        {"text": "„Ich kann morgen nicht kommen.“ Ich habe keine Zeit.", "answer": "能|neng2", "wrong": ["会|hui4"]},
+        {"text": "„Darf ich hier sitzen?“", "answer": "可以|ke3 yi3", "wrong": ["会|hui4"]}
+      ]
+    },
+    {
+      "id": "sprechen",
+      "de": "sprechen, sagen",
+      "lines": [
+        {"words": ["说|shuo1"], "text": "Mit Objekt: 说汉语, 他说什么？"},
+        {"words": ["说话|shuo1 hua4"], "text": "Ohne weiteres Objekt, „reden“: 他不说话。"}
+      ],
+      "quiz": [
+        {"text": "„Sprichst du Chinesisch?“ Mit Objekt.", "answer": "说|shuo1", "wrong": ["说话|shuo1 hua4"]},
+        {"text": "„Bitte nicht reden!“ Ohne Objekt.", "answer": "说话|shuo1 hua4", "wrong": ["说|shuo1"]}
+      ]
+    },
+    {
+      "id": "oeffnen",
+      "de": "öffnen, einschalten",
+      "lines": [
+        {"words": ["打开|da3 kai1"], "text": "Öffnen, aufschlagen, einschalten: 打开书, 打开电脑."},
+        {"words": ["开|kai1"], "text": "Öffnen, einschalten wie 打开, nur kürzer; heißt außerdem „fahren“ am Steuer."}
+      ]
+    },
+    {
+      "id": "fahren",
+      "de": "fahren",
+      "lines": [
+        {"words": ["开车|kai1 che1", "开|kai1"], "text": "Selbst fahren, am Steuer: 我会开车。"},
+        {"words": ["坐|zuo4"], "text": "Als Fahrgast fahren, mit Bus, Zug, Taxi oder Flugzeug; heißt auch „sitzen“."}
+      ],
+      "quiz": [
+        {"text": "Du sitzt als Fahrgast im Taxi.", "answer": "坐|zuo4", "wrong": ["开|kai1"]},
+        {"text": "Du sitzt selbst am Steuer.", "answer": "开|kai1", "wrong": ["坐|zuo4"]}
+      ]
+    },
+    {
+      "id": "wie",
+      "de": "wie?",
+      "lines": [
+        {"words": ["多|duo1"], "text": "Vor einem Adjektiv fragt es nach dem Maß, etwa nach dem Alter."},
+        {"words": ["怎么|zen3 me5"], "text": "Vor einem Verb: Wie macht man das? 你们怎么去北京？"},
+        {"words": ["怎么样|zen3 me5 yang4"], "text": "Am Satzende: Wie ist …? Wie wäre es …? 这个菜怎么样？"}
+      ],
+      "quiz": [
+        {"text": "„Wie alt bist du?“", "answer": "多|duo1", "wrong": ["怎么|zen3 me5"]},
+        {"text": "„Wie kommst du nach Peking?“ Auf welche Weise?", "answer": "怎么|zen3 me5", "wrong": ["怎么样|zen3 me5 yang4"]},
+        {"text": "„Wie ist das Wetter?“", "answer": "怎么样|zen3 me5 yang4", "wrong": ["怎么|zen3 me5"]}
+      ]
+    },
+    {
+      "id": "sehen",
+      "de": "sehen",
+      "lines": [
+        {"words": ["看|kan4"], "text": "Hinsehen, sich etwas ansehen: die Handlung."},
+        {"words": ["看见|kan4 jian4"], "text": "Sehen im Sinn von „erblicken, bemerken“: das Ergebnis: 我看见他了。"},
+        {"words": ["见|jian4"], "text": "Jemanden treffen, sich sehen: 明天见！"}
+      ],
+      "quiz": [
+        {"text": "„Hast du mein Handy gesehen?“ Bemerkt, irgendwo.", "answer": "看见|kan4 jian4", "wrong": ["看|kan4"]},
+        {"text": "„Bis morgen!“ Wir sehen uns.", "answer": "见|jian4", "wrong": ["看见|kan4 jian4"]},
+        {"text": "„Ich sehe fern.“", "answer": "看|kan4", "wrong": ["看见|kan4 jian4"]}
+      ]
+    },
+    {
+      "id": "hoeren",
+      "de": "hören",
+      "lines": [
+        {"words": ["听|ting1"], "text": "Zuhören, sich etwas anhören: die Handlung."},
+        {"words": ["听见|ting1 jian4"], "text": "Hören im Sinn von „mitbekommen“: das Ergebnis: 你听见了吗？"}
+      ],
+      "quiz": [
+        {"text": "„Ich höre gern Lieder.“ Zuhören.", "answer": "听|ting1", "wrong": ["听见|ting1 jian4"]},
+        {"text": "„Hast du das gehört?“ Mitbekommen.", "answer": "听见|ting1 jian4", "wrong": ["听|ting1"]}
+      ]
+    },
+    {
+      "id": "meinen",
+      "de": "denken, meinen",
+      "lines": [
+        {"words": ["想|xiang3"], "text": "Denken, nachdenken; 我想 … kann auch „ich glaube“ heißen."},
+        {"words": ["觉得|jue2 de5"], "text": "Finden, meinen: die eigene Einschätzung: 我觉得这个菜很好吃。"}
+      ],
+      "quiz": [
+        {"text": "„Ich finde das Gericht lecker.“ Deine Einschätzung.", "answer": "觉得|jue2 de5", "wrong": ["想|xiang3"]}
+      ]
+    },
+    {
+      "id": "moegen",
+      "de": "mögen, gern",
+      "lines": [
+        {"words": ["喜欢|xi3 huan5"], "text": "Mögen, gern haben, gern tun: 我喜欢喝茶。"},
+        {"words": ["爱|ai4"], "text": "„Lieben“, stärker; vor einem Verb „sehr gern tun“: 他爱吃饺子。"}
+      ],
+      "quiz": [
+        {"text": "„Ich hab dich lieb, Papa!“", "answer": "爱|ai4", "wrong": ["喜欢|xi3 huan5"]}
+      ]
+    }
+  ],
+  "distinct": [
+    {"words": ["您|nin2", "你们|ni3 men5", "他|ta1", "她|ta1", "它|ta1", "他们|ta1 men5", "她们|ta1 men5", "它们|ta1 men5", "贵|gui4"], "why": "Deutsche Fürwörter mit mehreren Bedeutungen (sie, Sie, ihr, ihm). Im Chinesischen verwechselt man sie nicht so; die Fürwörter erklärt die Grammatik."},
+    {"words": ["好|hao3", "很|hen3", "太|tai4", "非常|fei1 chang2", "好看|hao3 kan4", "漂亮|piao4 liang5"], "why": "„Sehr“ und „schön“ sind bei 好 Nebenbedeutungen, die HSK 1 nicht übt; im Kurs heißt 好 „gut“."},
+    {"words": ["个|ge4", "件|jian4"], "why": "Verschiedene Zählwörter; welches zu welchem Nomen gehört, erklären die Grammatikkarten."},
+    {"words": ["这个|zhe4 ge5", "本|ben3"], "why": "„Dieser“ ist bei 本 eine Nebenbedeutung, die HSK 1 nicht übt."},
+    {"words": ["在|zai4", "里|li3"], "why": "Beide gehören oft zusammen, wie in „im Zimmer“; das erklärt die Grammatikkarte zu den Ortswörtern."},
+    {"words": ["后|hou4", "到|dao4"], "why": "Deutsches „nach“ mit zwei Bedeutungen: 后 zeitlich oder „hinter“, 到 als Ziel."},
+    {"words": ["边|bian1", "页|ye4"], "why": "Deutsches „Seite“ mit zwei Bedeutungen: Seite eines Ortes und Buchseite."},
+    {"words": ["吃|chi1", "饭|fan4"], "why": "Verb und Nomen: „essen“ und „das Essen“; zusammen 吃饭."},
+    {"words": ["要|yao4", "会|hui4"], "why": "„Werden“ ist bei beiden eine Nebenbedeutung, die HSK 1 nicht übt."},
+    {"words": ["早上|zao3 shang5", "明天|ming2 tian1"], "why": "Deutsches Wort mit zwei Bedeutungen: „der Morgen“ und „morgen“."},
+    {"words": ["太|tai4", "对|dui4"], "why": "Deutsches „zu“ mit zwei Bedeutungen: „zu sehr“ und „zu jemandem“."},
+    {"words": ["给|gei3", "对|dui4"], "why": "„Für“ ist bei beiden eine Nebenbedeutung, die HSK 1 nicht übt."},
+    {"words": ["天|tian1", "天气|tian1 qi4"], "why": "„Wetter“ ist bei 天 eine Nebenbedeutung; das Wort dafür ist 天气."},
+    {"words": ["读|du2", "上学|shang4 xue2"], "why": "„Zur Schule gehen“ heißt 读 nur in Wendungen wie „in die Grundschule gehen“; sonst heißt es „lesen“."},
+    {"words": ["几|ji3", "一些|yi4 xie1", "些|xie1", "有些|you3 xie1", "有的|you3 de5"], "why": "„Einige“ ist bei 几 eine Nebenbedeutung, die HSK 1 nicht übt; als Fragewort steht es bei 多少."},
+    {"words": ["看|kan4", "觉得|jue2 de5"], "why": "„Meinen“ ist bei 看 eine Nebenbedeutung, die HSK 1 nicht übt."},
+    {"words": ["看|kan4", "读|du2", "读书|du2 shu1"], "why": "„Lesen“ ist bei 看 die stille Form (看书); das sagt die Gebrauchszeile von 读."},
+    {"words": ["在|zai4", "正在|zheng4 zai4"], "why": "Den Unterschied sagt die Gebrauchszeile von 正在."}
+  ]
+}

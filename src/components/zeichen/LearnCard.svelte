@@ -1,6 +1,8 @@
 <script lang="ts">
   // Neues Wort kennenlernen: Wort, Pinyin, Bedeutung; je Zeichen Strichfolge ansehen und nachzeichnen. Die Aussprache
-  // spielt beim Erscheinen und noch einmal, wenn das letzte Zeichen nachgezeichnet ist (replayWord).
+  // spielt beim Erscheinen und noch einmal, wenn das letzte Zeichen nachgezeichnet ist (replayWord). Hat das Wort einen
+  // Gebrauchshinweis oder Wörter mit gleicher deutscher Bedeutung (lib/word-usage.ts), öffnet „Gebrauch“ bzw. „Nicht
+  // verwechseln“ unter der Bedeutung ein Fenster damit; auf der Karte selbst ist dafür kein Platz neben dem Zeichenfeld.
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -9,12 +11,18 @@
   import { alsoPinyin } from '../../lib/pinyin'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import { replayWord } from '../../lib/zeichen/speech'
-  import type { Word } from '../../lib/types'
+  import { wordKey, type Word } from '../../lib/types'
+  import { course } from '../../lib/course.svelte'
+  import { referenceView } from '../../lib/word-usage'
+  import Popup from '../Popup.svelte'
+  import UsageNotes from '../UsageNotes.svelte'
 
   let { word, ondone }: { word: Word; ondone: () => void } = $props()
 
   const chars = $derived([...word.s])
   const also = $derived(alsoMeanings(word))
+  const usage = $derived(course.data ? referenceView(wordKey(word), course.data.usage) : { own: [], confusable: [] })
+  let usageOpen = $state(false)
   let idx = $state(0)
   let traced = $state(false)
   let run = $state(0)
@@ -41,6 +49,7 @@
   }
 
   function onKey(e: KeyboardEvent) {
+    if (usageOpen) return
     const k = shortcut(e)
     if (k && isPrimary(k)) {
       consume(e)
@@ -68,6 +77,9 @@
       </div>
     </div>
     {#if also}<p class="also-line">{also}</p>{/if}
+    {#if usage.own.length || usage.confusable.length}
+      <button class="usage-btn" onclick={() => (usageOpen = true)}>{usage.confusable.length ? 'Nicht verwechseln' : 'Gebrauch'} ›</button>
+    {/if}
 
     {#if chars.length > 1}
       <p class="muted small step">Zeichen {idx + 1} von {chars.length}: <span class="zh">{chars[idx]}</span></p>
@@ -99,7 +111,29 @@
   </div>
 </div>
 
+{#if usageOpen}
+  <Popup title={word.s} sheet onclose={() => (usageOpen = false)}>
+    <div class="usage-pop"><UsageNotes wordKey={wordKey(word)} view={usage} /></div>
+  </Popup>
+{/if}
+
 <style>
+  .usage-btn {
+    border: 1px dashed var(--line);
+    background: var(--surface-2);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .usage-pop {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
   .learn {
     display: flex;
     flex-direction: column;

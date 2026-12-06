@@ -34,6 +34,7 @@ import {
   planLesson,
   planPractice,
   planReview,
+  SECONDS,
   secondsOf,
   SENTENCE_EXERCISES_MAX,
   withSilent,
@@ -415,6 +416,23 @@ describe('Ablenker beim Satzbau', () => {
 
 describe('planLesson', () => {
   const plan = planLesson(LESSON, ctx())
+
+  it('Einschub „Unterschied“ je Gruppe einmal, nach den neuen Wörtern und vor der Grammatik, ohne Richtzeit', () => {
+    // 他 und 她 gleichen sich (nur zum Testen), 学生 und 老师 auch
+    const groups: Record<string, string[]> = { '她|ta1': ['ta'], '学生|xue2 sheng1': ['ta', 'schule'] }
+    const withCompare = planLesson(LESSON, { ...ctx(), compare: (k) => groups[k] ?? [] })
+    const usage = withCompare.filter((e) => e.kind === 'usage')
+    expect(usage).toEqual([
+      { kind: 'usage', group: 'ta', key: '学生|xue2 sheng1' },
+      { kind: 'usage', group: 'schule', key: '学生|xue2 sheng1' },
+    ])
+    const at = withCompare.indexOf(usage[0])
+    const lastWord = Math.max(...withCompare.map((e, i) => (e.kind === 'word-intro' || e.kind === 'pairs' ? i : -1)))
+    expect(at).toBeGreaterThan(lastWord)
+    expect(at).toBeLessThan(withCompare.findIndex((e) => e.kind === 'grammar'))
+    expect(SECONDS.usage).toBe(0)
+    expect(withCompare.filter((e) => e.kind !== 'usage')).toEqual(plan)
+  })
 
   it('jedes neue Wort wird vorgestellt, bevor es abgefragt wird', () => {
     const introduced = new Set<string>()
