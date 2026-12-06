@@ -1150,10 +1150,12 @@
     <div class="rlist">
       {#each shownUnits as u (u.id)}
         {@const t = tally(u)}
-        {@const shape = sealed.has(u.id) ? 'full' : canJump(u.id) ? 'closed' : 'part'}
+        {@const shape = sealed.has(u.id) ? 'full' : canJump(u.id) || (t.done === 0 && u.id !== nextStep?.unitId) ? 'closed' : 'part'}
         {@const mini = miniLandscape(u.number, ART_W, ART_H)}
         {@const won = mastered.has(u.id)}
         {@const offer = !won && canMaster(u.id, sealed, app.settings.unlockAll)}
+        <!-- noch nichts geschafft (außer auf der Rolle, auf der es weitergeht): zusammengerollt, sonst wäre das Bild nur ein
+             leerer Rahmen -->
         <!-- links die Rolle als kleines Bild (wie weit sie offen ist), rechts Titel und Stand: so bleibt beides lesbar,
              auch am schmalen Handy und mit großer Schrift. Gemeistert ist das Bild farbig; lässt sie sich meistern, steht
              darunter klein „Meistern“ -->
@@ -2926,6 +2928,22 @@
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 10px;
       margin: 0;
+    }
+    /* Kacheln einer Reihe gleich hoch; „Meistern“ unten links in der Kachel statt neben dem Bild wie in der Liste */
+    .row-wrap {
+      display: flex;
+    }
+    .row-wrap .row {
+      flex: 1;
+      justify-content: flex-start;
+    }
+    .row-wrap.offer .row {
+      align-items: stretch;
+      padding-bottom: calc(12px + 2.2rem);
+    }
+    .master-chip {
+      left: 12px;
+      bottom: 12px;
     }
     .row {
       flex-direction: column;
