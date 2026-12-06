@@ -100,7 +100,7 @@
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/scenery'
   import { centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/roll'
-  import { GROW_S, JOIN_S, WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
+  import { GROW_S, JOIN_S, SINK_S, WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
 
   const data = course.data!
 
@@ -1075,6 +1075,8 @@
                       join={timeline.join}
                       growS={GROW_S}
                       joinS={JOIN_S}
+                      beat={timeline.pulse}
+                      beatS={SINK_S}
                       size={72}
                       stroke={4}
                     /></span
@@ -2190,36 +2192,36 @@
     height: 72px;
     translate: -50% -50%;
     pointer-events: none;
-    animation: ring-sink 0.44s var(--pulse-delay, 0s) forwards;
+    animation: ring-sink 0.6s var(--pulse-delay, 0s) forwards;
   }
-  /* Puls wie ein schwarzes Loch: schlagartig auf, zweimal kurz flackernd und hell, dann mit wachsendem Sog hinein */
+  /* Puls (Wunsch des Nutzers vom 6.12.2026, Variante C „Gummi“): Der Ring holt kurz Luft (wird kleiner), dehnt sich
+     elastisch und leicht oval auf und wird ohne Halt mit wachsendem Sog in den Knoten gezogen; der Strich atmet mit
+     (PartRing, beat) */
   @keyframes ring-sink {
     0% {
       scale: 1;
       opacity: 1;
-      filter: none;
-      animation-timing-function: cubic-bezier(0.15, 0.9, 0.3, 1);
-    }
-    13% {
-      scale: 1.26;
-      filter: drop-shadow(0 0 5px var(--u)) brightness(1.25);
       animation-timing-function: ease-in-out;
     }
-    20% {
-      scale: 1.15;
-      filter: none;
+    12% {
+      scale: 0.94;
+      animation-timing-function: cubic-bezier(0.2, 0.8, 0.4, 1);
+    }
+    34% {
+      scale: 1.3 1.2;
       animation-timing-function: ease-in-out;
     }
-    27% {
-      scale: 1.22;
+    43% {
+      scale: 1.22 1.28;
       opacity: 1;
-      filter: drop-shadow(0 0 7px var(--u)) brightness(1.3);
-      animation-timing-function: cubic-bezier(0.75, 0, 0.95, 0.4);
+      animation-timing-function: cubic-bezier(0.3, 0.12, 0.8, 0.5);
+    }
+    82% {
+      opacity: 0.85;
     }
     100% {
-      scale: 0.5;
-      opacity: 0.2;
-      filter: drop-shadow(0 0 2px var(--u));
+      scale: 0.45;
+      opacity: 0;
     }
   }
   .nd.closing .dot {

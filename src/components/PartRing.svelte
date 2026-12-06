@@ -3,7 +3,8 @@
   // Liegt mittig über dem Knoten (die Größe gibt der Knoten vor). Mit `from` (Teile beim letzten Besuch) füllen sich die
   // neu geschafften Abschnitte einmal im Uhrzeigersinn über ihrer grauen Spur, nach `delay` Sekunden
   // (lib/path-return.ts). Mit `join` (Sekunden) wachsen danach alle Abschnitte in ihre Lücken, bis der Ring ein voller
-  // Kreis ist (die Station ist ganz geschafft).
+  // Kreis ist (die Station ist ganz geschafft). Mit `beat` (Sekunden) atmet der Strich dazu: beim Ausholen etwas dicker,
+  // beim Aufdehnen kräftig, beim Hineinfallen dünn (gleicher Takt wie der Puls in views/Path.svelte, .close-ring).
   let {
     total,
     done,
@@ -12,6 +13,8 @@
     join,
     growS = 0.6,
     joinS = 0.3,
+    beat,
+    beatS = 0.6,
     size = 60,
     stroke = 4,
   }: {
@@ -23,6 +26,9 @@
     /** Dauer des Wachsens und des Schließens (s) */
     growS?: number
     joinS?: number
+    /** Beginn und Dauer des Pulses (s) */
+    beat?: number
+    beatS?: number
     size?: number
     stroke?: number
   } = $props()
@@ -46,6 +52,9 @@
         class:on
         class:grow={grow && on}
         class:join={join !== undefined && on}
+        class:beat={beat !== undefined}
+        style:--beat-delay={beat !== undefined ? `${beat}s` : undefined}
+        style:--beat-s="{beatS}s"
         style:--c={c}
         style:--whole="{c / total + 0.5}px"
         style:--off="{-((i * c) / total)}px"
@@ -89,6 +98,35 @@
     animation:
       grow var(--grow-s, 0.6s) var(--grow-delay, 0s) ease-out backwards,
       join var(--join-s, 0.3s) var(--join-delay, 0s) ease-in-out forwards;
+  }
+  circle.beat {
+    animation: beat var(--beat-s, 0.6s) var(--beat-delay, 0s) linear forwards;
+  }
+  circle.join.beat {
+    animation:
+      join var(--join-s, 0.3s) var(--join-delay, 0s) ease-in-out forwards,
+      beat var(--beat-s, 0.6s) var(--beat-delay, 0s) linear forwards;
+  }
+  circle.grow.join.beat {
+    animation:
+      grow var(--grow-s, 0.6s) var(--grow-delay, 0s) ease-out backwards,
+      join var(--join-s, 0.3s) var(--join-delay, 0s) ease-in-out forwards,
+      beat var(--beat-s, 0.6s) var(--beat-delay, 0s) linear forwards;
+  }
+  @keyframes beat {
+    0% {
+      stroke-width: 4;
+    }
+    12% {
+      stroke-width: 5;
+    }
+    36% {
+      stroke-width: 7;
+      animation-timing-function: cubic-bezier(0.3, 0.12, 0.8, 0.5);
+    }
+    100% {
+      stroke-width: 1.5;
+    }
   }
   @keyframes join {
     to {
