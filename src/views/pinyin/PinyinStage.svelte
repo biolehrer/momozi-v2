@@ -3,10 +3,13 @@
   // kurzen Aussprachehilfen (Genaueres auf Antippen) und Beispielsilben zum Anhören, dann eine kurze Runde
   // (lib/pinyin-course.ts, drillItems):
   // „Welche Silbe hörst du?“ mit ähnlichen Silben im selben Ton und in den Schreib-Etappen „Wie schreibt man das?“ mit
-  // falschen Schreibweisen daneben. Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal.
+  // falschen Schreibweisen daneben; dazu zwei Diktate: eine Silbe hören und ohne Ton selbst tippen, auf derselben
+  // Tastatur wie bei „Zeichen tippen“ (components/LetterKeys.svelte), mit Hinweis bei typischen Schreibfehlern (lü, ju,
+  // gui). Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal.
   // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab.
   import { onDestroy, onMount } from 'svelte'
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
+  import LetterKeys from '../../components/LetterKeys.svelte'
   import OptionMark from '../../components/lesson/OptionMark.svelte'
   import Icon from '../../components/Icon.svelte'
   import RollNumber from '../../components/RollNumber.svelte'
@@ -20,6 +23,9 @@
   import {
     allStages,
     answerRun,
+    checkDictation,
+    DICTATE_PER_ROUND,
+    dictationNote,
     drillItems,
     MIN_ROUND,
     ROUND_SIZE,
@@ -51,6 +57,9 @@
   let item = $state.raw<DrillItem | null>(null)
   let step = $state(0)
   let chosen = $state<string | null>(null)
+  /** Diktat: was bisher getippt ist (ü als v) */
+  let typed = $state('')
+  const MAX_TYPED = 7
   let chosenAt = 0
   let streakStarted = $state(false)
   // erste Übung des Tages: Die Serie zählt sichtbar weiter, die Anzeige leuchtet kurz auf
@@ -84,7 +93,7 @@
     // Aufnahmen kommen mit dem Index; kurz warten, falls er noch lädt
     const until = Date.now() + 4000
     while (!audio.ready && Date.now() < until) await new Promise((r) => setTimeout(r, 50))
-    const items = drillItems(stage, ROUND_SIZE, makeRng(seedFrom(`pinyin:${stage.id}:${Date.now()}`)), hasSyllableAudio)
+    const items = drillItems(stage, ROUND_SIZE, makeRng(seedFrom(`pinyin:${stage.id}:${Date.now()}`)), hasSyllableAudio, DICTATE_PER_ROUND)
     if (items.length < MIN_ROUND) {
       tooFew = true
       return
@@ -99,6 +108,7 @@
     if (!run) return
     item = runItem(run) ?? null
     chosen = null
+    typed = ''
     step++
     if (!item) return
     if (app.settings.autoplay) playSyllable(item.say)
@@ -113,6 +123,23 @@
     run = answerRun(run, option === item.say)
     // falsch: gleich noch einmal hören, jetzt mit der richtigen Silbe vor Augen
     if (option !== item.say && app.settings.autoplay) playSyllable(item.say)
+  }
+
+  /** Diktat: Eingabe prüfen (leer zählt nicht) */
+  function checkTyped() {
+    if (chosen || !run || !item || !typed) return
+    const ok = checkDictation(typed, item.say)
+    chosen = typed
+    chosenAt = performance.now()
+    haptic(ok ? 'good' : 'bad')
+    run = answerRun(run, ok)
+    if (!ok && app.settings.autoplay) playSyllable(item.say)
+  }
+  function typeKey(k: string) {
+    if (!chosen && typed.length < MAX_TYPED) typed += k
+  }
+  const eraseKey = () => {
+    if (!chosen) typed = typed.slice(0, -1)
   }
 
   /** nach der Antwort: Silben zum Vergleichen anhören */
@@ -157,6 +184,25 @@
       return
     }
     if (!item) return
+    if (item.kind === 'dictate') {
+      if (chosen) {
+        if (e.key === 'Enter' && !e.repeat && performance.now() - chosenAt > 150) {
+          e.preventDefault()
+          void next()
+        }
+        return
+      }
+      if (e.ctrlKey || e.metaKey || e.altKey) return
+      const k = e.key.length === 1 ? e.key.toLowerCase() : e.key
+      if (/^[a-z]$/.test(k)) typeKey(k)
+      else if (k === 'ü') typeKey('v')
+      else if (k === 'Backspace') eraseKey()
+      else if (k === 'Enter') {
+        e.preventDefault()
+        checkTyped()
+      }
+      return
+    }
     const n = Number(e.key)
     if (!chosen && n >= 1 && n <= item.options.length) choose(item.options[n - 1])
     else if (chosen && e.key === 'Enter' && !e.repeat && performance.now() - chosenAt > 150) {
@@ -165,7 +211,10 @@
     }
   }
 
-  const correct = $derived(!!item && chosen === item.say)
+  const correct = $derived(!!item && !!chosen && (item.kind === 'dictate' ? checkDictation(chosen, item.say) : chosen === item.say))
+  const note = $derived(item?.kind === 'dictate' && chosen && !correct ? dictationNote(chosen, item.say) : null)
+  /** getippt, mit ü statt v */
+  const shownTyped = (t: string) => t.replace(/v/g, 'ü')
 </script>
 
 <svelte:window {onkeydown} />
@@ -256,10 +305,20 @@
     {:else if item}
       {#key step}
         <div class="ex card-in">
-          <p class="ex-label">{item.kind === 'spell' ? 'Wie schreibt man, was du hörst?' : 'Welche Silbe hörst du?'}</p>
+          <p class="ex-label">
+            {item.kind === 'dictate' ? 'Schreib, was du hörst (ohne Ton)' : item.kind === 'spell' ? 'Wie schreibt man, was du hörst?' : 'Welche Silbe hörst du?'}
+          </p>
           <div class="prompt">
             <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSyllable(item!.say)} active={audio.playing === `p:${item.say}`} />
           </div>
+          {#if item.kind === 'dictate'}
+            <div class="typed" class:good={!!chosen && correct} class:bad={!!chosen && !correct} aria-live="polite">
+              {#if typed}<span class="t-py">{shownTyped(typed)}</span>{/if}
+              {#if !chosen}<span class="caret" aria-hidden="true"></span>{/if}
+              {#if !typed && !chosen}<span class="placeholder">Pinyin tippen</span>{/if}
+            </div>
+            <div class="kb-space" aria-hidden="true"></div>
+          {:else}
           <div class="choices" class:three={item.options.length === 3}>
             {#each item.options as o, i (o)}
               <button
@@ -278,18 +337,35 @@
               </button>
             {/each}
           </div>
+          {/if}
           {#if chosen && item.kind === 'listen'}<p class="muted small center">Tippe die Silben an, um sie zu vergleichen.</p>{/if}
         </div>
       {/key}
     {/if}
   </div>
 
+  {#if phase === 'drill' && item?.kind === 'dictate' && !chosen}
+    <div class="ime">
+      <div class="ime-inner">
+        <LetterKeys onkey={typeKey} onerase={eraseKey} canErase={() => !!typed}>
+          {#snippet bottom()}
+            <button class="k go" aria-disabled={!typed} onmousedown={(e) => e.preventDefault()} onclick={checkTyped}>Prüfen</button>
+          {/snippet}
+        </LetterKeys>
+      </div>
+    </div>
+  {/if}
+
   {#if phase === 'drill' && chosen && item}
     <FeedbackSheet
       tone={correct ? 'good' : 'bad'}
-      title={correct ? 'Richtig!' : item.kind === 'spell' ? `Richtig geschrieben: ${show(item.say)}` : `Das war ${show(item.say)}.`}
+      title={correct ? 'Richtig!' : item.kind === 'listen' ? `Das war ${show(item.say)}.` : `Richtig geschrieben: ${show(item.say)}`}
       onnext={next}
-    />
+    >
+      {#if item.kind === 'dictate' && !correct}
+        <p class="fb-note">Du hast {shownTyped(chosen)} geschrieben.{note ? ` ${note}` : ''}</p>
+      {/if}
+    </FeedbackSheet>
   {/if}
 </div>
 
@@ -502,6 +578,75 @@
   }
 
   /* Runde */
+  /* Diktat: Eingabezeile wie bei „Zeichen tippen“, die Tastatur steht unten fest */
+  .typed {
+    min-height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    margin: 8px auto 0;
+    width: min(100%, 320px);
+    padding: 6px 2px 8px;
+    border-bottom: 2px solid var(--line);
+    transition: border-color 0.15s;
+  }
+  .typed.good {
+    border-color: var(--good);
+  }
+  .typed.bad {
+    border-color: var(--bad);
+    animation: answer-shake 0.3s ease-in-out;
+  }
+  .t-py {
+    font-size: 2rem;
+    font-weight: 650;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+  }
+  .caret {
+    width: 2px;
+    height: 1.8rem;
+    background: var(--accent);
+    animation: caret 1s steps(1) infinite;
+  }
+  @keyframes caret {
+    50% {
+      opacity: 0;
+    }
+  }
+  .placeholder {
+    color: var(--muted);
+  }
+  /* hält den Platz unter der festen Tastatur frei */
+  .kb-space {
+    height: 230px;
+  }
+  .ime {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 5;
+    background: var(--surface-2);
+    border-top: 1px solid var(--line);
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+  .ime-inner {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .fb-note {
+    margin: 4px 0 0;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .caret,
+    .typed.bad {
+      animation: none;
+    }
+  }
   .choices {
     display: grid;
     gap: 10px;
