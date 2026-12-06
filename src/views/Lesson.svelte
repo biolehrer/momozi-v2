@@ -46,7 +46,7 @@
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
-  import { insertKind, lessonRange, nextStepLabel, partCount, stepAfter, stepPath, trainingLessons, type LessonKind } from '../lib/content'
+  import { insertKind, lessonRange, partCount, trainingLessons, type LessonKind } from '../lib/content'
   import { autoplayOn, hearing } from '../lib/hearing.svelte'
   import { dueOf, shownExercise, type Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, noteSpoken, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
@@ -402,13 +402,6 @@
 
   const DONE_TITLE: Record<LessonKind, string> = { neu: 'Lektion geschafft!', wiederholung: 'Test geschafft!', test: 'Abschlusstest geschafft!' }
 
-  /** Knopf am Ende: weiter zum nächsten Schritt im Pfad (Lektion, Training, Geschichte oder Gespräch) */
-  function nextStep(id: string): { label: string; go: () => void } | undefined {
-    const next = stepAfter(data.steps, id)
-    if (!next) return undefined
-    return { label: nextStepLabel(next), go: () => go(stepPath(next), { replace: true }) }
-  }
-
   async function finish() {
     if (!session || saving) return
     saving = true
@@ -433,9 +426,11 @@
           level: levelSummaries(data.path, progress.lessons, [lesson.level], data.nodes)[0],
           parts: res.total > 1 ? { done: res.done, total: res.total } : undefined,
           unit: res.fresh && res.complete ? (unitJustDone(data.steps, doneLessons(), lesson.id) ?? undefined) : undefined,
+          // weiter geht es direkt nur zum nächsten Teil derselben Lektion; ist sie geschafft (die nächste Station wird
+          // frei), führt der Weg zurück in den Lernpfad, wo sich der Knoten schließt und Momo weiterhüpft
           next: !res.complete
             ? { label: `Teil ${res.done + 1} starten`, go: () => go(`/lektion?id=${id}&teil=${res.done + 1}`, { replace: true }) }
-            : nextStep(lesson.id),
+            : undefined,
         }
       } else if (training) {
         const res = await finishNode(training, r)
@@ -447,7 +442,6 @@
           streakStarted: !before,
           level: levelSummaries(data.path, progress.lessons, [training.level], data.nodes)[0],
           unit: res.fresh ? (unitJustDone(data.steps, doneLessons(), training.id) ?? undefined) : undefined,
-          next: nextStep(training.id),
         }
       } else if (masteryUnit) {
         const passed = isFinished(session) && !masteryFailed(session)

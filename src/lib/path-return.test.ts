@@ -53,6 +53,18 @@ describe('pathChanges', () => {
     expect(pathChanges(snap([], ['t1'], []), after, 't1').mastered.size).toBe(0)
   })
 
+  it('Station ganz geschafft: genau sie schließt sich, mehrere auf einmal nicht', () => {
+    const before = { ...snap([['l1', 2]], ['l1'], []), finished: new Set(['l0']) }
+    const after = { ...snap([['l1', 3]], ['l1', 't1'], []), finished: new Set(['l0', 'l1']) }
+    expect(pathChanges(before, after, 't1').closed).toBe('l1')
+    // ein weiterer Teil, aber noch nicht ganz geschafft: nichts schließt sich
+    expect(pathChanges(before, { ...after, finished: new Set(['l0']) }, 'l1').closed).toBeNull()
+    // zwei auf einmal (etwa nach „Alles freischalten“) bleiben still
+    expect(pathChanges(before, { ...after, finished: new Set(['l0', 'l1', 't1']) }, 'l2').closed).toBeNull()
+    // ältere Merkstelle ohne geschaffte Schritte: nichts zu vergleichen
+    expect(pathChanges(snap([['l1', 2]], ['l1'], []), after, 't1').closed).toBeNull()
+  })
+
   it('weniger als vorher (zurückgesetzt) bewegt nichts', () => {
     const c = pathChanges(snap([['l1', 3]], ['l1', 't1'], ['l1']), snap([['l1', 0]], ['l1'], []), 'l1')
     expect(c.ringFrom.size).toBe(0)
@@ -67,6 +79,19 @@ describe('returnTimeline', () => {
     const c = pathChanges(snap([['l1', 2]], ['l1'], []), snap([['l1', 3]], ['l1', 't1'], ['l1']), 't1')
     const t = returnTimeline(c)
     expect(t.ring).toBeLessThan(t.stamp)
+    expect(t.stamp).toBeLessThan(t.trail)
+    expect(t.trail).toBeLessThan(t.pop)
+  })
+
+  it('Station geschafft: Ring wächst, schließt sich, pulsiert, fällt, dann Stempel, Weg und Momo', () => {
+    const before = { ...snap([['l1', 2]], ['l1'], []), finished: new Set<string>() }
+    const after = { ...snap([['l1', 3]], ['l1', 't1'], ['l1']), finished: new Set(['l1']) }
+    const t = returnTimeline(pathChanges(before, after, 't1'))
+    expect(t.ring).toBeLessThan(t.join)
+    expect(t.join).toBeLessThan(t.pulse)
+    expect(t.pulse).toBeLessThan(t.fall)
+    expect(t.fall).toBeLessThan(t.filled)
+    expect(t.filled).toBeLessThan(t.stamp)
     expect(t.stamp).toBeLessThan(t.trail)
     expect(t.trail).toBeLessThan(t.pop)
   })

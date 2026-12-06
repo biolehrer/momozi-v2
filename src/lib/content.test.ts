@@ -10,12 +10,10 @@ import {
   lessonRange,
   markUnvoicedPodcasts,
   allLinesVoiced,
-  nextStepLabel,
   partCount,
   partsOf,
   pathSteps,
   sentencesByGrammar,
-  stepAfter,
   stepPath,
   trainingLessons,
   unitsOf,
@@ -287,7 +285,7 @@ describe('Weitere Knoten im Pfad', () => {
     expect(lessonRange([{ number: 1 }, { number: 2 }, { number: 3 }])).toBe('Lektion 1 bis 3')
   })
 
-  it('Adresse und Knopf zum nächsten Schritt', () => {
+  it('Adresse eines Schritts', () => {
     expect(stepPath(path[0])).toBe('/lektion?id=a1')
     expect(stepPath(nodeOf('t1'))).toBe('/lektion?id=t1')
     expect(stepPath(nodeOf('st1'))).toBe('/geschichte?id=st1')
@@ -295,15 +293,6 @@ describe('Weitere Knoten im Pfad', () => {
     expect(stepPath(nodeOf('pc1'))).toBe('/podcast?id=pc1')
     expect(stepPath({ id: 'a b', kind: 'neu' })).toBe('/lektion?id=a%20b')
     expect(stepPath({ id: 'h1-l44', kind: 'test' })).toBe('/pruefung?id=h1-l44')
-    expect([path[0], nodeOf('t1'), nodeOf('st1'), nodeOf('cv1'), path[3]].map(nextStepLabel)).toEqual([
-      'Nächste Lektion',
-      'Zum Training',
-      'Zur Geschichte',
-      'Zum Gespräch',
-      'Nächste Lektion',
-    ])
-    expect(nextStepLabel({ kind: 'test' })).toBe('Zum Abschlusstest')
-    expect(nextStepLabel(nodeOf('pc1'))).toBe('Zum Podcast')
   })
 
   it('ein Podcast ist zum Lesen, bis jede seiner Zeilen eine Aufnahme hat', () => {
@@ -317,15 +306,6 @@ describe('Weitere Knoten im Pfad', () => {
     expect(allLinesVoiced(text, () => true)).toBe(true)
     expect(allLinesVoiced(text, (l) => l.id === 'pc1-01')).toBe(false)
     expect(allLinesVoiced({ lines: [] }, () => true)).toBe(false)
-  })
-
-  it('der nächste Schritt: auch ein Podcast ohne Aufnahme (man liest ihn)', () => {
-    const unvoiced = steps.map((s) => (s.id === 'pc1' ? ({ ...s, unvoiced: true } as PathNodeEntry) : s))
-    expect(stepAfter(unvoiced, 'a4')?.id).toBe('pc1')
-    expect(stepAfter(unvoiced, 'pc1')?.id).toBe('a5')
-    expect(stepAfter(unvoiced, 'st1')?.id).toBe('a3')
-    expect(stepAfter(unvoiced, 't2')).toBeUndefined()
-    expect(stepAfter(unvoiced, 'gibt-es-nicht')).toBeUndefined()
   })
 })
 
@@ -381,7 +361,6 @@ describe('Zeichen-Knoten im Pfad', () => {
     expect([end.id, end.write, end.covers]).toEqual(['u1-zeichen', [w('我')], ['a3', 'a4']])
     expect(isNodeStep(z)).toBe(true)
     expect(stepPath(z)).toBe('/zeichen/pfad?id=t1-zeichen')
-    expect(nextStepLabel(z)).toBe('Zu den Zeichen')
   })
 
   it('an derselben Stelle nach den Knoten aus lessons.json; ohne weitere Lektion direkt hinter dem Training', () => {
@@ -505,12 +484,9 @@ describe('Knoten „Aussprache“ vor Lektion 1', () => {
     expect(ids(steps)).toEqual([AUSSPRACHE_ID, 'g0', 'a1', 't1', 'a2', 't1-zeichen', 'b1'])
   })
 
-  it('öffnet seine Erklärkarte und wird als nächster Schritt übersprungen', () => {
+  it('öffnet seine Erklärkarte und sperrt nichts', () => {
     const steps = pathSteps(path, withAussprache(path, buildNodes(files, path)))
     expect(stepPath(steps[0])).toBe('/aussprache')
-    expect(stepAfter(steps, AUSSPRACHE_ID)?.id).toBe('g0')
-    const before = [{ ...path[0], id: 'x0' }, ...steps]
-    expect(stepAfter(before, 'x0')?.id).toBe('g0')
     // sperrt nichts: dran ist das Gespräch davor, als hätte es den Knoten nicht gegeben
     expect(stepStates(steps, new Set()).slice(0, 3)).toEqual(['open', 'current', 'locked'])
   })
