@@ -12,6 +12,7 @@
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
   import { audio, offersVoice, playVoiceSample } from '../lib/audio.svelte'
   import type { WordVoice } from '../lib/audio-voice'
+  import type { KeyboardLayout } from '../lib/lesson/ime'
   import { canVibrate } from '../lib/haptics'
   import { measureStorage } from '../lib/offline.svelte'
   import type { PinyinMode } from '../lib/pinyin-mode'
@@ -66,6 +67,17 @@
     { id: 'aus', label: 'Aus', about: 'Kein Pinyin in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
   ]
   const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
+
+  /** Tastatur beim Zeichen tippen */
+  const keyboards: { id: KeyboardLayout; label: string }[] = [
+    { id: 'qwertz', label: 'QWERTZ' },
+    { id: 'qwerty', label: 'QWERTY' },
+  ]
+  async function chooseKeyboard(k: KeyboardLayout) {
+    if (app.settings.keyboard === k) return
+    app.settings.keyboard = k
+    await saveSettings()
+  }
 
   type Switch = 'strokeIntro' | 'zeichenInPath' | 'toneColors' | 'autoplay' | 'cueSounds' | 'haptics' | 'unlockAll' | 'momoAlways'
   async function toggle(key: Switch, e: Event & { currentTarget: HTMLInputElement }) {
@@ -153,6 +165,19 @@
       </span>
       <input type="checkbox" class="switch" checked={app.settings.zeichenInPath} onchange={(e) => toggle('zeichenInPath', e)} />
     </label>
+    <!-- Tastatur der Übung „Zeichen tippen“ (components/lesson/TypeWord.svelte) -->
+    <div class="list-item stacked">
+      <span class="label" id="keyboard-title">Tastatur beim Zeichen tippen</span>
+      <div class="segmented" role="group" aria-labelledby="keyboard-title">
+        {#each keyboards as k (k.id)}
+          <button aria-pressed={app.settings.keyboard === k.id} onclick={() => chooseKeyboard(k.id)}>{k.label}</button>
+        {/each}
+      </div>
+      <span class="muted small"
+        >QWERTZ wie an deutschen Tastaturen, QWERTY wie auf chinesischen Handys (Y und Z vertauscht). Am Rechner tippst du
+        ohnehin mit deiner eigenen Tastatur.</span
+      >
+    </div>
   </div>
   <p class="foot muted small">
     Neue Wörter und die Lösung nach jeder Antwort zeigen das Pinyin immer, und ein Tipp auf ein Wort zeigt es kurz an. In

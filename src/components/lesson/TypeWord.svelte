@@ -6,8 +6,10 @@
   // beim ersten Mal): nur Zeichen aus den HSK-Listen, Gelerntes zuerst und gemischt, keine Abkürzungen; nach dem
   // Gehörten nichts, was genau so klingt (dann entscheidet der Ton), nach der Bedeutung keine ungelernten Wörter mit
   // derselben Bedeutung, gelernte zählen als „Auch richtig“. Pinyin steht hier nirgends, es wäre die Lösung.
-  // Tastatur QWERTZ wie am deutschen Rechner. Am Rechner tippt man direkt: Buchstaben, ü, ', Löschtaste, Leertaste
-  // (erstes Zeichen der Leiste), 1–9 (Zeichen der Leiste), Enter (prüfen). Die Tastatur steht unten fest; ein Platzhalter
+  // Tastatur QWERTZ oder QWERTY (Optionen). Die Leertaste nimmt wie auf einer echten Pinyin-Tastatur den ersten Eintrag
+  // der Leiste, und zwar so lange, bis kein Pinyin mehr übrig ist (woaini + Leertaste → 我爱你, wenn jedes Stück vorn
+  // steht; takeAllFirst in ime.ts). Weil die Leiste gemischt ist, steht das Richtige nicht immer vorn: Man muss hinsehen.
+  // Am Rechner tippt man direkt: Buchstaben, ü, ', Löschtaste, Leertaste, 1–9 (Zeichen der Leiste), Enter (prüfen). Die Tastatur steht unten fest; ein Platzhalter
   // gleicher Höhe hält den Inhalt darüber frei. Die Löschtaste wiederholt, solange man sie hält.
   import { onDestroy, onMount } from 'svelte'
   import Icon from '../Icon.svelte'
@@ -23,6 +25,8 @@
     imeCandidates,
     imeTarget,
     judgeTyped,
+    KEYBOARD_ROWS,
+    takeAllFirst,
     segmentPinyin,
     takeCandidate,
     type Candidate,
@@ -30,6 +34,7 @@
   } from '../../lib/lesson/ime'
   import { meaningRules, typingIndex } from '../../lib/lesson/typing'
   import { progress } from '../../lib/progress.svelte'
+  import { app } from '../../lib/state.svelte'
   import type { Word } from '../../lib/types'
 
   type TypeEx = Extract<Exercise, { kind: 'type' }>
@@ -42,7 +47,7 @@
     onresult: (correct: boolean, detail: { typed: string; alt: boolean }) => void
   } = $props()
 
-  const ROWS = ['qwertzuiop', 'asdfghjkl', 'yxcvbnm']
+  const ROWS = $derived(KEYBOARD_ROWS[app.settings.keyboard] ?? KEYBOARD_ROWS.qwertz)
   /** so viele Buchstaben höchstens (ein Wort hat selten mehr als vier Silben) */
   const MAX_BUF = 30
 
@@ -74,16 +79,17 @@
   let nudge = $state(false)
   let kbHeight = $state(0)
 
-  const cands = $derived(
-    imeCandidates(buf, index, {
+  /** Leiste zu einem Stand der Eingabe */
+  const barFor = (s: { committed: string; buf: string }) =>
+    imeCandidates(s.buf, index, {
       target,
-      committed,
+      committed: s.committed,
       audio: ex.prompt === 'audio',
       exclude: rules?.exclude,
       known: (t) => learnedText.has(t),
       seed: ex.seed,
-    }),
-  )
+    })
+  const cands = $derived(barFor({ committed, buf }))
   /** Text in der leeren Leiste */
   const hint = $derived.by(() => {
     if (result) return ''
@@ -113,6 +119,12 @@
   function pick(c: Candidate) {
     if (result) return
     ;({ committed, buf } = takeCandidate({ committed, buf }, c))
+  }
+
+  /** Leertaste: erster Eintrag der Leiste, bis kein Pinyin mehr übrig ist */
+  function space() {
+    if (result || !buf) return
+    ;({ committed, buf } = takeAllFirst({ committed, buf }, barFor))
   }
 
   function check() {
@@ -169,7 +181,7 @@
     else if (k === 'Enter') {
       if (e.repeat) return
       check()
-    } else if (k === ' ' && cands[0]) pick(cands[0])
+    } else if (k === ' ') space()
     else if (/^[1-9]$/.test(k) && cands[Number(k) - 1]) pick(cands[Number(k) - 1])
     else return
     e.preventDefault()
@@ -243,6 +255,9 @@
       {/each}
       <div class="row">
         <button class="k fn" aria-label="Silben trennen" disabled={!!result} onmousedown={noFocus} onclick={() => press("'")}>'</button>
+        <button class="k space" aria-label="Leertaste: ersten Vorschlag nehmen" disabled={!!result} onmousedown={noFocus} onclick={space}
+          >Leertaste</button
+        >
         <button class="k go" aria-disabled={!canCheck} disabled={!!result} onmousedown={noFocus} onclick={check}>Prüfen</button>
       </div>
     </div>
@@ -462,8 +477,13 @@
     justify-content: center;
     background: var(--line);
   }
+  .k.space {
+    flex: 4;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
   .k.go {
-    flex: 5;
+    flex: 2.5;
     background: var(--accent);
     color: var(--accent-ink);
     font-weight: 700;

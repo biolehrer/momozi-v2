@@ -3,6 +3,7 @@ import { normalizeNumeric } from './pinyin.ts'
 import type { PinyinMode } from './pinyin-mode.ts'
 import type { TextSize } from './text-size.ts'
 import type { WordVoice } from './audio-voice.ts'
+import type { KeyboardLayout } from './lesson/ime.ts'
 
 /**
  * Ein Wort – gleiche Form wie in Momozi, damit sich „Zeichen üben“ (Tab „Üben“) später ohne Umbau übernehmen lässt.
@@ -79,6 +80,8 @@ export interface Settings {
    * lib/content.ts), etwa für alle, die vor allem sprechen und hören lernen wollen; „Zeichen üben“ bleibt. Nicht empfohlen.
    */
   zeichenInPath: boolean
+  /** Tastatur beim Zeichen tippen (components/lesson/TypeWord.svelte): QWERTZ oder QWERTY */
+  keyboard: KeyboardLayout
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
   /** Testmodus: Momos Hinweise bei jedem Anlass zeigen, nicht nur beim ersten Mal (lib/momo) */

@@ -229,6 +229,38 @@ export function takeCandidate(state: { committed: string; buf: string }, c: Cand
   return { committed: state.committed + c.text, buf: state.buf.slice(c.end).replace(/^'+/, '') }
 }
 
+/**
+ * Leertaste: den ersten Eintrag der Leiste nehmen und so weiter, bis kein Pinyin mehr übrig ist („woaini“ + Leertaste
+ * → 我 + 爱 + 你, wenn sie jeweils vorn stehen). `bar` liefert die Leiste zum Stand. Bleibt eine angefangene Silbe übrig,
+ * zu der es nichts gibt, hört es dort auf.
+ */
+export function takeAllFirst(
+  state: { committed: string; buf: string },
+  bar: (s: { committed: string; buf: string }) => readonly Candidate[],
+): { committed: string; buf: string } {
+  let s = state
+  // jede Runde verbraucht mindestens eine Silbe; mehr Runden als Buchstaben gibt es nicht
+  for (let i = 0; i <= state.buf.length && s.buf; i++) {
+    const first = bar(s)[0]
+    if (!first) break
+    s = takeCandidate(s, first)
+  }
+  return s
+}
+
+/** Tastaturbelegung beim Zeichen tippen (Optionen): QWERTZ wie am deutschen Rechner, QWERTY wie auf chinesischen Handys */
+export type KeyboardLayout = 'qwertz' | 'qwerty'
+
+export const KEYBOARD_ROWS: Readonly<Record<KeyboardLayout, readonly string[]>> = {
+  qwertz: ['qwertzuiop', 'asdfghjkl', 'yxcvbnm'],
+  qwerty: ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'],
+}
+
+/** gespeicherte Belegung; Unbekanntes wird QWERTZ */
+export function keyboardLayoutOf(v: unknown): KeyboardLayout {
+  return v === 'qwerty' ? 'qwerty' : 'qwertz'
+}
+
 /** Löschtaste: erst Getipptes, dann das zuletzt gewählte Zeichen */
 export function backspace(state: { committed: string; buf: string }): { committed: string; buf: string } {
   if (state.buf) return { committed: state.committed, buf: state.buf.slice(0, -1) }
