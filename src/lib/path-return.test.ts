@@ -35,11 +35,21 @@ describe('pathChanges', () => {
     expect(c.popped).toBeNull()
   })
 
+  it('Einheit geschafft: ihre Rolle bekommt das Siegel, schon gesiegelte nicht noch einmal', () => {
+    const before = { ...snap([], ['t1'], []), sealed: new Set(['u1']) }
+    const after = { ...snap([], ['t1', 'l9'], ['t1']), sealed: new Set(['u1', 'u2']) }
+    expect([...pathChanges(before, after, 'l9').sealed]).toEqual(['u2'])
+    expect(pathChanges(after, after, 'l9').sealed.size).toBe(0)
+    // ältere Merkstelle ohne Siegel: nichts zu vergleichen, es rollt nichts
+    expect(pathChanges(snap([], ['t1'], []), after, 'l9').sealed.size).toBe(0)
+  })
+
   it('weniger als vorher (zurückgesetzt) bewegt nichts', () => {
     const c = pathChanges(snap([['l1', 3]], ['l1', 't1'], ['l1']), snap([['l1', 0]], ['l1'], []), 'l1')
     expect(c.ringFrom.size).toBe(0)
     expect(c.walked.size).toBe(0)
     expect(c.popped).toBeNull()
+    expect(c.sealed.size).toBe(0)
   })
 })
 

@@ -134,11 +134,11 @@ export function isNode(entry: Lesson | PathNode): entry is PathNode {
 export interface Unit {
   id: string
   title: string
-  /** Symbol der Einheit im Lernpfad, auf den Knoten ihrer Lektionen (Name aus lib/icons.ts; ohne: Lektionsnummer) */
+  /** Symbol der Einheit in der Siegel-Sammlung (Wahl der HSK-Stufe) und im Lehrplan (Name aus lib/icons.ts) */
   icon?: string
   /**
    * Was man in der Einheit lernt, grob und in ganzen Sätzen („Du lernst …“), höchstens 160 Zeichen. Steht in der
-   * Übersicht beim Tipp auf den Kopf der Einheit im Pfad; ohne: dort nur Umfang und Stand.
+   * Übersicht beim Tipp auf das Siegel am Ende ihrer Rolle im Pfad; ohne: dort nur Umfang und Stand.
    */
   goal?: string
   /** Lektionen und weitere Knoten in Pfad-Reihenfolge */
