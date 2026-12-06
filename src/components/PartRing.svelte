@@ -2,8 +2,8 @@
   // Fortschrittsring um einen Lektionsknoten im Lernpfad: ein Abschnitt je Teil der Lektion, geschaffte gefüllt.
   // Liegt mittig über dem Knoten (die Größe gibt der Knoten vor). Mit `from` (Teile beim letzten Besuch) füllen sich die
   // neu geschafften Abschnitte einmal im Uhrzeigersinn über ihrer grauen Spur, nach `delay` Sekunden
-  // (lib/path-return.ts). Mit `join` (Sekunden) schließen sich danach die Lücken, und der Ring wird ein voller Kreis (die
-  // Station ist ganz geschafft).
+  // (lib/path-return.ts). Mit `join` (Sekunden) wachsen danach alle Abschnitte in ihre Lücken, bis der Ring ein voller
+  // Kreis ist (die Station ist ganz geschafft).
   let {
     total,
     done,
@@ -32,7 +32,11 @@
         {r}
         class:on
         class:grow={grow && on}
+        class:join={join !== undefined && on}
         style:--c={c}
+        style:--whole="{c / total + 0.5}px"
+        style:--off="{-((i * c) / total)}px"
+        style:--join-delay={join !== undefined ? `${join}s` : undefined}
         style:--grow-delay="{delay}s"
         stroke-width={stroke}
         stroke-dasharray="{seg} {c - seg}"
@@ -41,9 +45,6 @@
       />
     {/each}
   {/each}
-  {#if join !== undefined}
-    <circle cx={size / 2} cy={size / 2} {r} class="on join" style:--join-delay="{join}s" stroke-width={stroke} />
-  {/if}
 </svg>
 
 <style>
@@ -65,13 +66,19 @@
       stroke-dasharray: 0 var(--c);
     }
   }
-  /* die Lücken schließen sich: ein voller Kreis legt sich darüber */
+  /* die Lücken schließen sich: jeder Abschnitt wächst nach beiden Seiten, bis er an seine Nachbarn stößt */
   circle.join {
-    animation: join 0.3s var(--join-delay, 0s) ease-out backwards;
+    animation: join 0.3s var(--join-delay, 0s) ease-in-out forwards;
+  }
+  circle.grow.join {
+    animation:
+      grow 0.6s var(--grow-delay, 0s) ease-out backwards,
+      join 0.3s var(--join-delay, 0s) ease-in-out forwards;
   }
   @keyframes join {
-    from {
-      opacity: 0;
+    to {
+      stroke-dasharray: var(--whole) calc(var(--c) * 1px - var(--whole));
+      stroke-dashoffset: var(--off);
     }
   }
 </style>

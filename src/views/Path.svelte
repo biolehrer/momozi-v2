@@ -222,6 +222,8 @@
   )
   /** solange sich die Station schließt (danach sieht sie aus wie jede geschaffte) */
   let closing = $state<string | null>(closeId)
+  /** der Ring ist in den Knoten gesunken: Momo sitzt jetzt auf dem kleineren, gefüllten Knoten */
+  let sunk = $state(false)
   if (closeId) selId = closeId
   returnTo = undefined
   const view = $derived(shownUnits.find((u) => u.id === viewId) ?? null)
@@ -320,6 +322,9 @@
     return isSealed && i === view.steps.length - 1 ? (p.x + layout.seal.x) / 2 : p.x
   }
 
+  /** meiste Teile einer Lektion: so viele Zeilen hat die Liste der Teile im breiten Fenster immer */
+  const maxParts = Math.max(1, ...data.steps.filter((s) => !isNodeStep(s)).map((s) => partCount(s)))
+
   /** kleines Bild einer Rolle in „Alle Rollen“ */
   const ART_W = 112
   const ART_H = 44
@@ -335,6 +340,8 @@
   const momoAt = $derived(momoFrom ?? momoTarget)
   /** auf sehr niedrigen Rollen etwas kleiner, damit er nicht über den Rand ragt */
   const momoSize = $derived(paperH < 150 ? 40 : 50)
+  /** so lange springt Momo von einer Station zur nächsten (.momo-on) */
+  const MOMO_JUMP_MS = 700
   function hopMomo() {
     momoHop = false
     requestAnimationFrame(() => (momoHop = true))
@@ -764,6 +771,7 @@
     if (at) {
       momoFrom = at
       strip.scrollLeft = centerOn(at.x, strip.clientWidth, OFF)
+      setTimeout(() => (sunk = true), timeline.fall * 1000)
       setTimeout(() => (closing = null), (timeline.filled + 0.4) * 1000)
       if (finaleUnit) {
         setTimeout(() => void finale(), (timeline.stamp + 0.35) * 1000)
@@ -771,14 +779,22 @@
       }
       setTimeout(
         () => {
+          // Momo springt los, während sich der Weg tuscht, und das Bild läuft im selben Takt mit (so lange wie sein
+          // Sprung, .momo-on); gelandet hüpft er
           momoFrom = null
-          // hat man inzwischen eine andere Station gewählt, bleibt sie gewählt
-          if (selId !== closeId) return void setTimeout(hopMomo, 650)
-          selId = null
-          void tick().then(() => strip?.scrollTo({ left: centerOn(focusX(sel), strip.clientWidth, OFF), behavior: 'smooth' }))
           setTimeout(hopMomo, 650)
+          // hat man inzwischen eine andere Station gewählt, bleibt sie gewählt
+          if (selId !== closeId) return
+          selId = null
+          void tick().then(() => {
+            const s = strip
+            if (!s) return
+            const a = s.scrollLeft
+            const b = centerOn(focusX(sel), s.clientWidth, OFF)
+            void play(MOMO_JUMP_MS, (t) => (s.scrollLeft = a + (b - a) * t))
+          })
         },
-        (timeline.trail + WALK_S * 0.5) * 1000,
+        timeline.trail * 1000,
       )
       return
     }
@@ -1096,7 +1112,7 @@
               >
             {/if}
             {#if momoAt && !momoHidden && !(painting && view.id === paintUnit)}
-              <span class="momo-on" class:hop={momoHop} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (momoFrom ? (closing ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
+              <span class="momo-on" class:hop={momoHop} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (momoFrom ? (closing && !sunk ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
                 ><LiveMomo size={momoSize} /></span
               >
             {/if}
@@ -1125,7 +1141,7 @@
       {@const total = totalOf(s)}
       {@const n = partsOf(s)}
       {@const words = s.kind === 'neu' ? lessonParts(s).map((p) => newWordsOf(p).flatMap((k) => data.words.get(k)?.s ?? [])) : []}
-      <section class="card tint {unitHue(view.number)}" bind:this={card} aria-live="polite" aria-label="Gewählte Station">
+      <section class="card tint {unitHue(view.number)}" style:--rows={maxParts} bind:this={card} aria-live="polite" aria-label="Gewählte Station">
         <span
           class="notch"
           class:off={!notchOn}
@@ -1172,6 +1188,9 @@
               </li>
             {/each}
           </ol>
+        {:else}
+          <!-- Station ohne Teile: derselbe Platz bleibt frei, damit das Fenster gleich hoch bleibt -->
+          <ol class="part-list" aria-hidden="true"></ol>
         {/if}
         {#if st === 'locked' && viewLocked}
           <!-- gesperrte Rolle: links das Schloss, rechts der Sprung -->
@@ -1350,7 +1369,8 @@
 
 <!-- Aufzählung mit Mittelpunkten; umbrochen wird nur zwischen den Einträgen -->
 {#snippet dotted(list: readonly string[])}
-  {#each list as item, i (i)}<span class="nowrap">{item}</span>{#if i < list.length - 1}{' · '}{/if}{/each}
+  <!-- der Punkt gehört zum folgenden Eintrag: bricht die Zeile um oder fällt eine Zeile weg, bleibt keiner allein stehen -->
+  {#each list as item, i (i)}{#if i}{' '}{/if}<span class="nowrap">{i ? '· ' : ''}{item}</span>{/each}
 {/snippet}
 
 {#if overview}
@@ -2148,8 +2168,9 @@
   .nd.locked .glyph {
     opacity: 0.6;
   }
-  /* gerade ganz geschafft (lib/path-return.ts): Der volle Ring pulsiert einmal leicht und fällt dann in den Knoten, der
-     sich dabei von außen nach innen in der Farbe der Einheit füllt und kurz nachfedert */
+  /* gerade ganz geschafft (lib/path-return.ts): Der volle Ring hebt sich leicht und sinkt in einem Zug in den Knoten;
+     der füllt sich dabei von außen nach innen in der Farbe der Einheit, als liefe der Ring in ihn hinein, und federt beim
+     Landen kurz nach */
   .close-ring {
     position: absolute;
     left: 50%;
@@ -2158,42 +2179,57 @@
     height: 72px;
     translate: -50% -50%;
     pointer-events: none;
-    animation:
-      ring-pulse 0.45s var(--pulse-delay, 0s) ease-in-out,
-      ring-fall 0.45s var(--fall-delay, 0s) cubic-bezier(0.55, 0, 0.8, 0.4) forwards;
+    animation: ring-sink 0.8s var(--pulse-delay, 0s) forwards;
   }
-  @keyframes ring-pulse {
-    50% {
-      scale: 1.12;
+  @keyframes ring-sink {
+    0% {
+      scale: 1;
+      opacity: 1;
+      animation-timing-function: cubic-bezier(0.33, 0, 0.4, 1);
     }
-  }
-  @keyframes ring-fall {
-    to {
-      scale: 0.6;
+    32% {
+      scale: 1.08;
+      opacity: 1;
+      animation-timing-function: cubic-bezier(0.6, 0, 0.85, 0.5);
+    }
+    78% {
+      opacity: 0.9;
+    }
+    100% {
+      scale: 0.62;
       opacity: 0;
     }
   }
   .nd.closing .dot {
-    animation: dot-fill 0.45s var(--fall-delay, 0s) ease-in backwards;
+    animation: dot-fill 0.4s var(--fall-delay, 0s) linear backwards;
   }
   @keyframes dot-fill {
-    from {
+    0% {
       scale: var(--s0, 1);
       background: var(--surface);
       color: var(--u);
       box-shadow:
         inset 0 0 0 var(--b0, 0px) var(--u),
         0 0 0 4px var(--paper);
+      animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
     }
-    80% {
-      scale: 1.08;
+    62% {
+      scale: 1;
       background: var(--surface);
       color: var(--unit-ink);
       box-shadow:
         inset 0 0 0 32px var(--u),
         0 0 0 4px var(--paper);
+      animation-timing-function: cubic-bezier(0.2, 0.6, 0.35, 1);
     }
-    to {
+    80% {
+      scale: 1.06;
+      background: var(--u);
+      box-shadow:
+        inset 0 0 0 32px var(--u),
+        0 3px 0 rgb(0 0 0 / 0.2);
+    }
+    100% {
       scale: 1;
       background: var(--u);
       color: var(--unit-ink);
@@ -2428,12 +2464,12 @@
     line-clamp: 3;
     overflow: hidden;
   }
+  /* die Wörter eines Zeichen-Knotens: genau so hoch wie der Text anderer Stationen (3 × 1,4 × 0,9rem), damit das
+     Fenster beim Wechsel der Station nicht springt und die Rolle ihre Größe behält */
   .write-words {
-    height: auto;
-    min-height: 4.2em;
-    max-height: 4.2em;
-    font-size: 1.5rem;
-    line-height: 1.4;
+    height: 3.78rem;
+    font-size: 1.45rem;
+    line-height: 1.25;
     color: var(--ink);
     display: block;
   }
@@ -2441,11 +2477,18 @@
     display: inline-block;
     width: 0.6em;
   }
+  /* Teile und Umfang: immer zwei Zeilen hoch (bricht der Umfang um, wird das Fenster nicht höher), damit die Rolle beim
+     Wechsel der Station nicht springt; eine dritte Zeile fällt weg */
   .parts {
     display: flex;
     align-items: center;
     gap: 10px;
-    min-height: 20px;
+    height: calc(2 * 1.45 * 0.875rem);
+  }
+  .facts {
+    line-height: 1.45;
+    max-height: 2.9em;
+    overflow: hidden;
   }
   .parts.none {
     visibility: hidden;
@@ -2532,8 +2575,7 @@
       line-clamp: 2;
     }
     .write-words {
-      min-height: 2.8em;
-      max-height: 2.8em;
+      height: 2.52rem;
       font-size: 1.3rem;
     }
     .card {
@@ -2549,10 +2591,8 @@
       line-clamp: 1;
     }
     .write-words {
-      min-height: 1.4em;
-      max-height: 1.4em;
-      font-size: 1.1rem;
-      line-height: 1.3;
+      height: 1.26rem;
+      font-size: 1rem;
     }
     .parts {
       display: none;
@@ -2645,10 +2685,12 @@
   .learn.wide .c-side {
     justify-content: flex-end;
   }
+  /* so hoch wie die Lektion mit den meisten Teilen (maxParts), damit die Rolle beim Wechsel der Station stillsteht */
   .learn.wide .part-list {
     display: flex;
     flex-direction: column;
     gap: 2px;
+    min-height: calc(var(--rows, 1) * 1.7 * 0.85rem + (var(--rows, 1) - 1) * 2px);
     margin: 0 0 6px;
     padding: 0;
     list-style: none;
@@ -2661,6 +2703,7 @@
     align-items: center;
     gap: 8px;
     min-width: 0;
+    height: 1.7em;
     font-size: 0.85rem;
     color: var(--muted);
   }
