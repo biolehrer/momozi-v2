@@ -6,7 +6,7 @@
   // wegwischen (lib/sheet-swipe.ts): am Griff, an der Kopfzeile und überall sonst, solange der Inhalt ganz oben steht.
   // Mit dem Finger über Touch-Ereignisse (nicht passiv, damit das Ziehen das Scrollen anhalten kann; iOS), mit der Maus
   // an der Kopfzeile über Pointer-Ereignisse. Ein Fuß (`footer`, etwa ein Knopf) bleibt unter dem Inhalt stehen, während
-  // der Inhalt scrollt.
+  // der Inhalt scrollt. `wide`: im Querformat (iPad quer, PC) breiter, für ein Raster aus Kacheln (etwa „Alle Rollen“).
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { backdropFade, dragStarts, sheetCloses, sheetOffset } from '../lib/sheet-swipe'
@@ -17,7 +17,8 @@
     children,
     footer,
     sheet = false,
-  }: { title: string; onclose: () => void; children: Snippet; footer?: Snippet; sheet?: boolean } = $props()
+    wide = false,
+  }: { title: string; onclose: () => void; children: Snippet; footer?: Snippet; sheet?: boolean; wide?: boolean } = $props()
 
   /** gezogen (px) und laufender Zug */
   let dy = $state(0)
@@ -110,6 +111,7 @@
 <div
   class="popup"
   class:sheet
+  class:wide
   class:dragging={!!drag}
   role="dialog"
   aria-modal="true"
@@ -179,6 +181,11 @@
   }
   .popup.sheet {
     width: min(420px, calc(100vw - 32px));
+  }
+  @media (min-width: 900px) and (min-height: 500px) and (orientation: landscape) {
+    .popup.sheet.wide {
+      width: min(880px, calc(100vw - var(--nav-w) - 48px));
+    }
   }
   /* ruhige Kopfzeile, oft zweizeilig (etwa „Lektion 8 · Wiederholung: Begrüßen und vorstellen“) */
   .popup.sheet .head h2 {
