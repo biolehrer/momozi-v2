@@ -5,8 +5,8 @@
 // vom 6.12.2026), steht man zuerst bei ihr: Ihr Ring schließt sich zum vollen Kreis, pulsiert einmal leicht und fällt in
 // den Knoten, der sich damit ganz füllt; erst dann hüpft Momo weiter. Ist eine Einheit neu geschafft, bekommt ihre Rolle das
 // Siegel, wird eingerollt, und die nächste rollt sich auf (lib/roll.ts). Ist eine Rolle neu gemeistert (lib/mastery.ts),
-// malt sie sich in Farbe. Beim ersten Öffnen nach dem Start der App gibt es
-// nichts zu vergleichen, da bleibt alles still. Reine Rechenlogik, dazu die Merkstelle.
+// malt sie sich in Farbe. Ohne Merkstelle (allererstes Öffnen, oder sie ist älter als einen Tag) gibt es nichts zu
+// vergleichen, da bleibt alles still. Reine Rechenlogik, dazu die Merkstelle (auch über ein Neuladen hinweg).
 
 export interface PathSnapshot {
   /** geschaffte Teile je Lektion mit mehreren Teilen */
@@ -122,14 +122,76 @@ export function returnTimeline(c: PathChanges): ReturnTimeline {
   return { ring, join, pulse, fall, filled, stamp: filled, trail, pop: trail + WALK_S * c.walked.size }
 }
 
+/** bewegt sich beim Zurückkommen überhaupt etwas? */
+export function hasChanges(c: PathChanges): boolean {
+  return !!(c.ringFrom.size || c.walked.size || c.stamped.size || c.popped || c.sealed.size || c.mastered.size || c.closed)
+}
+
+/** Merkstelle als JSON (Mengen als Listen), mit Zeitpunkt */
+export function encodePath(s: PathSnapshot, at: number): string {
+  return JSON.stringify({
+    at,
+    parts: [...s.parts],
+    reached: [...s.reached],
+    done: [...s.done],
+    sealed: s.sealed ? [...s.sealed] : undefined,
+    mastered: s.mastered ? [...s.mastered] : undefined,
+    finished: s.finished ? [...s.finished] : undefined,
+  })
+}
+
+/** so lange gilt eine gespeicherte Merkstelle (danach bleibt beim Öffnen alles still) */
+export const MEMO_MAX_AGE_MS = 24 * 60 * 60 * 1000
+
+/** Merkstelle aus JSON; null, wenn sie fehlt, kaputt oder älter als MEMO_MAX_AGE_MS ist */
+export function decodePath(raw: string | null, now: number): PathSnapshot | null {
+  if (!raw) return null
+  try {
+    const o = JSON.parse(raw) as Record<string, unknown>
+    if (typeof o.at !== 'number' || now - o.at > MEMO_MAX_AGE_MS || now < o.at) return null
+    const ids = (v: unknown): string[] | undefined => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : undefined)
+    const parts = Array.isArray(o.parts)
+      ? o.parts.filter((p): p is [string, number] => Array.isArray(p) && typeof p[0] === 'string' && typeof p[1] === 'number')
+      : []
+    const opt = (v: unknown) => {
+      const l = ids(v)
+      return l ? new Set(l) : undefined
+    }
+    return {
+      parts: new Map(parts),
+      reached: new Set(ids(o.reached) ?? []),
+      done: new Set(ids(o.done) ?? []),
+      sealed: opt(o.sealed),
+      mastered: opt(o.mastered),
+      finished: opt(o.finished),
+    }
+  } catch {
+    return null
+  }
+}
+
+// Die Merkstelle liegt im Speicher und zusätzlich im localStorage: Lädt die App zwischendurch neu (neue Version,
+// iPhone hat sie im Hintergrund beendet), bewegt sich beim Zurückkommen trotzdem, was man noch nicht gesehen hat
+const MEMO_KEY = 'momozi-path-memo'
 let memo: PathSnapshot | null = null
 
 /** Stand beim Verlassen des Pfads merken */
 export function rememberPath(s: PathSnapshot) {
   memo = s
+  try {
+    localStorage.setItem(MEMO_KEY, encodePath(s, Date.now()))
+  } catch {
+    // ohne Speicher (privates Fenster): nur im Speicher
+  }
 }
 
-/** Stand vom letzten Besuch (null nach dem Start der App) */
+/** Stand vom letzten Besuch (null, wenn es keinen gibt) */
 export function lastPath(): PathSnapshot | null {
+  if (memo) return memo
+  try {
+    memo = decodePath(localStorage.getItem(MEMO_KEY), Date.now())
+  } catch {
+    memo = null
+  }
   return memo
 }
