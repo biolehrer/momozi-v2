@@ -46,7 +46,16 @@ export interface InkShape {
 }
 
 /** Thema einer Rolle; HSK 1 hat acht Einheiten, danach wiederholen sich die Themen mit anderem Startwert */
-export const SCENES = ['ankunft', 'zuhause', 'peking', 'reisfelder', 'tageslauf', 'wasserstadt', 'park', 'mauer'] as const
+export const SCENES = [
+  'ankunft',
+  'zuhause',
+  'peking',
+  'reisfelder',
+  'tageslauf',
+  'wasserstadt',
+  'park',
+  'mauer',
+] as const
 export type SceneKind = (typeof SCENES)[number]
 
 export function sceneOf(unit: number): SceneKind {
@@ -89,13 +98,15 @@ function crestAt(peaks: Peak[], base: number, x: number, style: PeakStyle): numb
  * Bergkette als Fläche bis zum unteren Rand: die Umrisslinie aller Gipfel, alle 5 px abgetastet. `style`: sanft (runde
  * Hügel), steil (Tuschgipfel mit schmaler Spitze) oder Karst (hohe runde Kegel wie am Li-Fluss)
  */
-function skyline(peaks: Peak[], base: number, H: number, style: PeakStyle): string {
+function skyline(peaks: Peak[], base: number, H: number, style: PeakStyle, step = 5): string {
   if (!peaks.length) return ''
   const from = Math.min(...peaks.map((p) => p.x - p.w))
   const to = Math.max(...peaks.map((p) => p.x + p.w))
+  // auf der großen Rolle reichen ganze Pixel, im kleinen Bild der Übersicht braucht es Zehntel
+  const g = step >= 5 ? (v: number) => String(Math.round(v)) : f
   let d = `M${f(from)} ${f(H)}`
-  for (let x = from; x <= to + 4; x += 5) d += ` L${Math.round(x)} ${Math.round(crestAt(peaks, base, x, style) * 2) / 2}`
-  return `${d} L${f(to + 4)} ${f(H)} Z`
+  for (let x = from; x <= to + step; x += step) d += ` L${g(x)} ${g(crestAt(peaks, base, x, style))}`
+  return `${d} L${f(to + step)} ${f(H)} Z`
 }
 
 /** Faltenlinien (皴) an den Hauptgipfeln: zwei kurze Striche vom Gipfel abwärts, der Form folgend */
@@ -120,7 +131,14 @@ function folds(main: Peak[], base: number, style: PeakStyle): string {
 function massifs(
   r: () => number,
   W: number,
-  o: { base: number; top: number; vary: number; wide: [number, number]; gap: [number, number]; shoulders: number },
+  o: {
+    base: number
+    top: number
+    vary: number
+    wide: [number, number]
+    gap: [number, number]
+    shoulders: number
+  },
 ): { peaks: Peak[]; main: Peak[] } {
   const peaks: Peak[] = []
   const main: Peak[] = []
@@ -136,7 +154,11 @@ function massifs(
     const k = 1 + Math.floor(r() * o.shoulders)
     for (let i = 0; i < k; i++) {
       const side = (i + Math.floor(r() * 2)) % 2 ? 1 : -1
-      peaks.push({ x: cx + side * mw * (0.2 + r() * 0.22), y: o.base - rise * (0.4 + r() * 0.35), w: mw * (0.24 + r() * 0.16) })
+      peaks.push({
+        x: cx + side * mw * (0.2 + r() * 0.22),
+        y: o.base - rise * (0.4 + r() * 0.35),
+        w: mw * (0.24 + r() * 0.16),
+      })
     }
     x += mw + o.gap[0] + r() * (o.gap[1] - o.gap[0])
   }
@@ -188,7 +210,10 @@ function pagoda(cx: number, y: number, w: number, n: number): string {
 /** Pavillon (亭): Säulen, doppeltes Dach mit Spitze */
 function pavilion(cx: number, y: number, w: number): string {
   const h = w * 0.5
-  let d = rect(cx - w * 0.36, y - h, w * 0.06, h) + rect(cx + w * 0.3, y - h, w * 0.06, h) + rect(cx - w * 0.03, y - h, w * 0.06, h)
+  let d =
+    rect(cx - w * 0.36, y - h, w * 0.06, h) +
+    rect(cx + w * 0.3, y - h, w * 0.06, h) +
+    rect(cx - w * 0.03, y - h, w * 0.06, h)
   d += rect(cx - w * 0.42, y - 2, w * 0.84, 2.5)
   d += roof(cx, y - h + 1, w * 1.05, w * 0.22)
   d += roof(cx, y - h - w * 0.2, w * 0.62, w * 0.2)
@@ -274,8 +299,12 @@ function gableHouse(x: number, y: number, w: number, h: number): { wall: string;
   const wall =
     `M${f(x)} ${f(y)} V${f(y - h)} H${f(x + w * 0.2)} V${f(y - h - s)} H${f(x + w * 0.38)} V${f(y - h - s * 2)}` +
     ` H${f(x + w * 0.62)} V${f(y - h - s)} H${f(x + w * 0.8)} V${f(y - h)} H${f(x + w)} V${f(y)} Z`
-  const cap = (a: number, b: number, yy: number) => `M${f(a - 3)} ${f(yy)} L${f(a)} ${f(yy - 3)} H${f(b)} L${f(b + 3)} ${f(yy)} Z`
-  let caps = cap(x, x + w * 0.2, y - h) + cap(x + w * 0.2, x + w * 0.38, y - h - s) + cap(x + w * 0.38, x + w * 0.62, y - h - s * 2)
+  const cap = (a: number, b: number, yy: number) =>
+    `M${f(a - 3)} ${f(yy)} L${f(a)} ${f(yy - 3)} H${f(b)} L${f(b + 3)} ${f(yy)} Z`
+  let caps =
+    cap(x, x + w * 0.2, y - h) +
+    cap(x + w * 0.2, x + w * 0.38, y - h - s) +
+    cap(x + w * 0.38, x + w * 0.62, y - h - s * 2)
   caps += cap(x + w * 0.62, x + w * 0.8, y - h - s) + cap(x + w * 0.8, x + w, y - h)
   caps += rect(x + w * 0.42, y - h * 0.5, w * 0.12, h * 0.5) + rect(x + w * 0.14, y - h * 0.72, w * 0.1, h * 0.14)
   caps += rect(x + w * 0.72, y - h * 0.72, w * 0.1, h * 0.14)
@@ -453,7 +482,8 @@ function crescent(x: number, y: number, r: number): string {
   return `M${f(x)} ${f(y - r)} A${f(r)} ${f(r)} 0 1 0 ${f(x)} ${f(y + r)} A${f(r * 0.75)} ${f(r)} 0 1 1 ${f(x)} ${f(y - r)} Z`
 }
 
-const circle = (x: number, y: number, r: number) => `M${f(x - r)} ${f(y)} a${f(r)} ${f(r)} 0 1 0 ${f(2 * r)} 0 a${f(r)} ${f(r)} 0 1 0 ${f(-2 * r)} 0 Z`
+const circle = (x: number, y: number, r: number) =>
+  `M${f(x - r)} ${f(y)} a${f(r)} ${f(r)} 0 1 0 ${f(2 * r)} 0 a${f(r)} ${f(r)} 0 1 0 ${f(-2 * r)} 0 Z`
 
 /** Wolke als zwei, drei weiche Tuschstriche */
 function cloudStroke(x: number, y: number, w: number): string {
@@ -483,18 +513,28 @@ function terraces(cx: number, y: number, w: number, n: number): string {
 }
 
 /** Große Mauer auf einem Kamm: Mauerband mit Zinnen und Wachtürmen */
-function greatWall(peaks: Peak[], base: number, style: PeakStyle, from: number, to: number, drop: number, towersEvery: number): { wall: string; towers: string } {
+function greatWall(
+  peaks: Peak[],
+  base: number,
+  style: PeakStyle,
+  from: number,
+  to: number,
+  drop: number,
+  towersEvery: number,
+  size = 1,
+): { wall: string; towers: string } {
   const pts: Pt[] = []
   for (let x = from; x <= to; x += 6) pts.push({ x, y: crestAt(peaks, base, x, style) + drop })
   let wall = `M${f(pts[0].x)} ${f(pts[0].y)}`
   for (const p of pts.slice(1)) wall += ` L${f(p.x)} ${f(p.y)}`
-  for (const p of [...pts].reverse()) wall += ` L${f(p.x)} ${f(p.y + 4)}`
+  for (const p of [...pts].reverse()) wall += ` L${f(p.x)} ${f(p.y + 4 * size)}`
   wall += ' Z'
-  for (let i = 0; i < pts.length; i += 2) wall += rect(pts[i].x - 1.2, pts[i].y - 2.4, 2.4, 2.6)
+  for (let i = 0; i < pts.length; i += 2)
+    wall += rect(pts[i].x - 1.2 * size, pts[i].y - 2.4 * size, 2.4 * size, 2.6 * size)
   let towers = ''
   for (let x = from + towersEvery * 0.4; x < to - 8; x += towersEvery) {
     const y = crestAt(peaks, base, x, style) + drop
-    towers += rect(x - 5, y - 9, 10, 11) + roof(x, y - 8.5, 14, 4)
+    towers += rect(x - 5 * size, y - 9 * size, 10 * size, 11 * size) + roof(x, y - 8.5 * size, 14 * size, 4 * size)
   }
   return { wall, towers }
 }
@@ -545,7 +585,8 @@ function free(c: Ctx, x: number, m: number): boolean {
 function sky(c: Ctx, sunX: number | null, cloudY = 0.1) {
   const { W, H, r, out } = c
   if (sunX !== null) add(out, 'sun', circle(sunX, H * 0.13, Math.max(13, H * 0.045)))
-  for (let x = 240 + r() * 200; x < W - 120; x += 420 + r() * 300) add(out, 'cloud', cloudStroke(x, H * (cloudY + r() * 0.08), 50 + r() * 50))
+  for (let x = 240 + r() * 200; x < W - 120; x += 420 + r() * 300)
+    add(out, 'cloud', cloudStroke(x, H * (cloudY + r() * 0.08), 50 + r() * 50))
 }
 
 function mist(c: Ctx, y: number, h: number) {
@@ -557,10 +598,25 @@ function mountains(
   c: Ctx,
   layer: 'far' | 'far2',
   style: PeakStyle,
-  o: { base: number; top: number; vary: number; wide: [number, number]; gap: [number, number]; shoulders: number; folds?: boolean },
+  o: {
+    base: number
+    top: number
+    vary: number
+    wide: [number, number]
+    gap: [number, number]
+    shoulders: number
+    folds?: boolean
+  },
 ): Peak[] {
   const { W, H, r, out } = c
-  const m = massifs(r, W, { ...o, base: H * o.base, top: H * o.top, vary: H * o.vary, wide: [H * o.wide[0], H * o.wide[1]], gap: [H * o.gap[0], H * o.gap[1]] })
+  const m = massifs(r, W, {
+    ...o,
+    base: H * o.base,
+    top: H * o.top,
+    vary: H * o.vary,
+    wide: [H * o.wide[0], H * o.wide[1]],
+    gap: [H * o.gap[0], H * o.gap[1]],
+  })
   add(out, layer, skyline(m.peaks, H * o.base, H, style))
   if (o.folds) add(out, 'farline', folds(m.main, H * o.base, style))
   return m.peaks
@@ -601,14 +657,29 @@ function boats(c: Ctx, at: number[], y: number) {
 function ankunft(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, W * 0.12 + 150)
-  mountains(c, 'far2', 'sanft', { base: 0.44, top: 0.14, vary: 0.08, wide: [1.1, 1.8], gap: [-0.3, 0.2], shoulders: 2 })
-  mountains(c, 'far', 'sanft', { base: 0.48, top: 0.22, vary: 0.1, wide: [0.7, 1.2], gap: [0.1, 0.9], shoulders: 2 })
+  mountains(c, 'far2', 'sanft', {
+    base: 0.44,
+    top: 0.14,
+    vary: 0.08,
+    wide: [1.1, 1.8],
+    gap: [-0.3, 0.2],
+    shoulders: 2,
+  })
+  mountains(c, 'far', 'sanft', {
+    base: 0.48,
+    top: 0.22,
+    vary: 0.1,
+    wide: [0.7, 1.2],
+    gap: [0.1, 0.9],
+    shoulders: 2,
+  })
   add(out, 'arch-far', paifang(between(c, W * 0.4), H * 0.46, H * 0.34))
   add(out, 'arch-far', pagoda(between(c, W * 0.76), H * 0.44, H * 0.11, 5))
   mist(c, 0.38, 0.2)
   add(out, 'mid', hills(r, W, H * 0.7, H * 0.04, 170, H))
   waterBand(c, 0.88)
-  for (let x = 30 + r() * 40; x < W - 40; x += 120 + r() * 120) if (free(c, x, 40)) add(out, 'ink', reeds(x, H * 0.9, H * 0.05))
+  for (let x = 30 + r() * 40; x < W - 40; x += 120 + r() * 120)
+    if (free(c, x, 40)) add(out, 'ink', reeds(x, H * 0.9, H * 0.05))
   boats(c, [0.58], 0.95)
   tree(c, 'weide', 14, H * 0.9, H * 0.46)
   tree(c, 'weide', W - 40, H * 0.9, H * 0.5)
@@ -618,31 +689,109 @@ function ankunft(c: Ctx) {
   add(out, 'bird', geese(W * 0.55, H * 0.1, 3))
 }
 
-/** Einheit 2, Zuhause: Hofhäuser mit roten Laternen, alte Kiefer auf dem Hügel, Bambus, runde Hügel */
+/** Hof mit Tor und zwei roten Laternen (Einheit 2) */
+function gateHome(c: Ctx, cx: number, w: number) {
+  const { H, out } = c
+  const x = cx - w / 2
+  const ch = courtyard(x, H * 0.97, w, H * 0.075)
+  add(out, 'arch-far', ch.wall)
+  add(out, 'roof', ch.roofs)
+  add(out, 'accent', ch.door)
+  for (const k of [-1, 1]) {
+    const l = lantern(cx + k * w * 0.1, H * 0.86, H * 0.022)
+    add(out, 'ink', l.cord)
+    add(out, 'accent', l.body)
+  }
+}
+
+/** Hof mit runder Maueröffnung (月亮门), dahinter ein Kakibaum mit Früchten und ein Hallendach (Einheit 2) */
+function moonGateHome(c: Ctx, cx: number, w: number) {
+  const { H, r, out } = c
+  const y = H * 0.97
+  const h = H * 0.1
+  const x = cx - w / 2
+  // Baum hinter der Mauer, links vom Tor
+  const tx = cx - w * 0.24
+  const tr = H * 0.07
+  add(
+    out,
+    'ink',
+    `M${f(tx)} ${f(y - h)} q-2 ${f(-tr * 0.8)} 2 ${f(-tr * 1.3)} M${f(tx)} ${f(y - h - tr * 0.7)} l${f(tr * 0.5)} ${f(-tr * 0.4)}`,
+  )
+  add(
+    out,
+    'leaf',
+    circle(tx - tr * 0.3, y - h - tr * 1.35, tr * 0.75) + circle(tx + tr * 0.45, y - h - tr * 1.2, tr * 0.6),
+  )
+  let fruit = ''
+  for (let k = 0; k < 5; k++) fruit += circle(tx - tr * 0.8 + r() * tr * 1.6, y - h - tr * (0.9 + r() * 0.9), 1.8)
+  add(out, 'accent', fruit)
+  add(out, 'roof', roof(cx + w * 0.18, y - h - 1, w * 0.5, h * 0.55) + rect(x - 2, y - h - 2.5, w + 4, 3))
+  add(out, 'arch-far', rect(x, y - h, w, h))
+  const gr = h * 0.44
+  add(out, 'wall', circle(cx + w * 0.08, y - gr - 1, gr))
+  add(out, 'roof', rect(cx + w * 0.08 - gr, y - 2, gr * 2, 2))
+}
+
+/** kleines Bauernhaus: zwei Häuser, Bambuszaun, Rauch aus dem Schornstein (Einheit 2) */
+function farmHome(c: Ctx, cx: number, w: number) {
+  const { H, out } = c
+  const y = H * 0.97
+  const a = { x: cx - w * 0.38, w: w * 0.38, h: H * 0.06 }
+  const b = { x: cx + w * 0.06, w: w * 0.28, h: H * 0.05 }
+  add(out, 'arch-far', rect(a.x, y - a.h, a.w, a.h) + rect(b.x, y - b.h, b.w, b.h))
+  add(
+    out,
+    'roof',
+    roof(a.x + a.w / 2, y - a.h + 1, a.w * 1.18, H * 0.045) + roof(b.x + b.w / 2, y - b.h + 1, b.w * 1.2, H * 0.04),
+  )
+  add(
+    out,
+    'roof',
+    rect(a.x + a.w * 0.42, y - a.h * 0.75, a.w * 0.16, a.h * 0.75) +
+      rect(b.x + b.w * 0.2, y - b.h * 0.6, b.w * 0.22, b.h * 0.3),
+  )
+  // Schornstein und Rauch
+  const sx = a.x + a.w * 0.78
+  const sy = y - a.h - H * 0.03
+  add(out, 'roof', rect(sx - 2, sy, 4, H * 0.035))
+  add(out, 'ink', `M${f(sx)} ${f(sy - 2)} q-6 -6 0 -12 t0 -12 t-2 -10`)
+  // Zaun aus Bambus rechts
+  let fence = `M${f(b.x + b.w + 4)} ${f(y - H * 0.03)} h${f(w * 0.3)}`
+  for (let x = b.x + b.w + 6; x < b.x + b.w + 4 + w * 0.3; x += 6) fence += ` M${f(x)} ${f(y)} v${f(-H * 0.045)}`
+  add(out, 'ink', fence)
+}
+
+/** Einheit 2, Zuhause: drei verschiedene Höfe, alte Kiefer auf dem Hügel, Bambus, runde Hügel */
 function zuhause(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, 90 + r() * 80)
-  mountains(c, 'far2', 'sanft', { base: 0.46, top: 0.2, vary: 0.06, wide: [1.2, 2], gap: [-0.4, 0.1], shoulders: 1 })
-  const hill = mountains(c, 'far', 'sanft', { base: 0.5, top: 0.26, vary: 0.08, wide: [0.8, 1.3], gap: [0.2, 0.8], shoulders: 2 })
+  mountains(c, 'far2', 'sanft', {
+    base: 0.46,
+    top: 0.2,
+    vary: 0.06,
+    wide: [1.2, 2],
+    gap: [-0.4, 0.1],
+    shoulders: 1,
+  })
+  const hill = mountains(c, 'far', 'sanft', {
+    base: 0.5,
+    top: 0.26,
+    vary: 0.08,
+    wide: [0.8, 1.3],
+    gap: [0.2, 0.8],
+    shoulders: 2,
+  })
   // alte Kiefer auf dem höchsten Hügel in der Mitte
   const mid = hill.filter((p) => p.x > W * 0.3 && p.x < W * 0.7).sort((a, b) => a.y - b.y)[0]
   if (mid) tree(c, 'kiefer', mid.x, crestAt(hill, H * 0.5, mid.x, 'sanft') + 3, H * 0.22, -1, true)
   mist(c, 0.4, 0.2)
   add(out, 'mid', hills(r, W, H * 0.68, H * 0.035, 180, H))
   add(out, 'ground', hills(r, W, H * 0.93, H * 0.01, 220, H))
-  for (const fx of [0.2, 0.5, 0.8]) {
-    const w = H * (0.7 + r() * 0.4)
-    const x = between(c, W * fx, true) - w / 2
-    const ch = courtyard(x, H * 0.97, w, H * 0.075)
-    add(out, 'arch-far', ch.wall)
-    add(out, 'roof', ch.roofs)
-    add(out, 'accent', ch.door)
-    for (const k of [-1, 1]) {
-      const l = lantern(x + w / 2 + k * w * 0.1, H * 0.86, H * 0.022)
-      add(out, 'ink', l.cord)
-      add(out, 'accent', l.body)
-    }
-  }
+  // drei verschiedene Höfe: Tor mit Laternen, Mauer mit Mondtor und Kakibaum, kleines Bauernhaus mit Zaun und Rauch
+  const kinds = [gateHome, moonGateHome, farmHome]
+  const start = Math.floor(r() * 3)
+  ;[0.2, 0.5, 0.8].forEach((fx, i) => kinds[(start + i) % 3](c, between(c, W * fx, true), H * (0.7 + r() * 0.35)))
   tree(c, 'bambus', 6, H * 0.98, H * 0.55)
   tree(c, 'bambus', W - 46, H * 0.98, H * 0.52)
   add(out, 'bird', geese(W * 0.66, H * 0.12, 2))
@@ -652,7 +801,14 @@ function zuhause(c: Ctx) {
 function peking(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, 90 + r() * 60)
-  mountains(c, 'far2', 'sanft', { base: 0.42, top: 0.17, vary: 0.06, wide: [1.0, 1.6], gap: [-0.2, 0.3], shoulders: 2 })
+  mountains(c, 'far2', 'sanft', {
+    base: 0.42,
+    top: 0.17,
+    vary: 0.06,
+    wide: [1.0, 1.6],
+    gap: [-0.2, 0.3],
+    shoulders: 2,
+  })
   // Stadtmauer mit Zinnen über die ganze Breite, ein Torturm
   let crenel = ''
   for (let x = 0; x < W; x += 9) crenel += rect(x, H * 0.43, 4, 3)
@@ -666,7 +822,8 @@ function peking(c: Ctx) {
   add(out, 'arch-far', dagoba(dx, H * 0.385, H * 0.12))
   mist(c, 0.44, 0.16)
   let roofs = ''
-  for (let x = -10 + r() * 20; x < W; x += H * 0.2 + r() * H * 0.08) roofs += roof(x, H * 0.7 + r() * 3, H * 0.16, H * 0.04)
+  for (let x = -10 + r() * 20; x < W; x += H * 0.2 + r() * H * 0.08)
+    roofs += roof(x, H * 0.7 + r() * 3, H * 0.16, H * 0.04)
   add(out, 'mid', roofs + `M-20 ${f(H * 0.7)} H${f(W + 20)} V${f(H)} H-20 Z`)
   add(out, 'ground', hills(r, W, H * 0.92, H * 0.01, 220, H))
   for (let x = 24 + r() * 30; x < W - 30; x += 46 + r() * 40) {
@@ -682,8 +839,23 @@ function peking(c: Ctx) {
 function reisfelder(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, 80 + r() * 80, 0.07)
-  mountains(c, 'far2', 'karst', { base: 0.46, top: 0.1, vary: 0.12, wide: [0.4, 0.6], gap: [-0.25, 0.05], shoulders: 2 })
-  mountains(c, 'far', 'karst', { base: 0.52, top: 0.2, vary: 0.12, wide: [0.42, 0.66], gap: [0, 0.8], shoulders: 2, folds: true })
+  mountains(c, 'far2', 'karst', {
+    base: 0.46,
+    top: 0.1,
+    vary: 0.12,
+    wide: [0.4, 0.6],
+    gap: [-0.25, 0.05],
+    shoulders: 2,
+  })
+  mountains(c, 'far', 'karst', {
+    base: 0.52,
+    top: 0.2,
+    vary: 0.12,
+    wide: [0.42, 0.66],
+    gap: [0, 0.8],
+    shoulders: 2,
+    folds: true,
+  })
   const hx = between(c, W * 0.6)
   add(out, 'arch-far', rect(hx - 14, H * 0.47, 28, 10) + roof(hx, H * 0.475, 40, 9))
   mist(c, 0.38, 0.22)
@@ -706,9 +878,24 @@ function tageslauf(c: Ctx) {
   let stars = ''
   for (let x = W * 0.7; x < W - 20; x += 36 + r() * 50) stars += circle(x, H * (0.05 + r() * 0.22), 1.4)
   add(out, 'star', stars)
-  for (let x = 220 + r() * 200; x < W * 0.6; x += 420 + r() * 300) add(out, 'cloud', cloudStroke(x, H * (0.1 + r() * 0.08), 60 + r() * 40))
-  mountains(c, 'far2', 'sanft', { base: 0.44, top: 0.17, vary: 0.08, wide: [1.0, 1.7], gap: [-0.3, 0.2], shoulders: 2 })
-  mountains(c, 'far', 'sanft', { base: 0.5, top: 0.25, vary: 0.1, wide: [0.7, 1.1], gap: [0.2, 1.0], shoulders: 2 })
+  for (let x = 220 + r() * 200; x < W * 0.6; x += 420 + r() * 300)
+    add(out, 'cloud', cloudStroke(x, H * (0.1 + r() * 0.08), 60 + r() * 40))
+  mountains(c, 'far2', 'sanft', {
+    base: 0.44,
+    top: 0.17,
+    vary: 0.08,
+    wide: [1.0, 1.7],
+    gap: [-0.3, 0.2],
+    shoulders: 2,
+  })
+  mountains(c, 'far', 'sanft', {
+    base: 0.5,
+    top: 0.25,
+    vary: 0.1,
+    wide: [0.7, 1.1],
+    gap: [0.2, 1.0],
+    shoulders: 2,
+  })
   const bell = tower(between(c, W * 0.38), H * 0.47, H * 0.28)
   add(out, 'arch-far', bell.base + bell.hall)
   const drum = tower(between(c, W * 0.6), H * 0.47, H * 0.32)
@@ -716,7 +903,8 @@ function tageslauf(c: Ctx) {
   mist(c, 0.42, 0.18)
   add(out, 'mid', hills(r, W, H * 0.7, H * 0.045, 150, H))
   add(out, 'ground', hills(r, W, H * 0.91, H * 0.015, 200, H))
-  for (let x = 40 + r() * 40; x < W - 40; x += 110 + r() * 110) if (free(c, x, 40)) add(out, 'ink', reeds(x, H * 0.93, H * 0.045))
+  for (let x = 40 + r() * 40; x < W - 40; x += 110 + r() * 110)
+    if (free(c, x, 40)) add(out, 'ink', reeds(x, H * 0.93, H * 0.045))
   tree(c, 'weide', 14, H * 0.92, H * 0.44)
   add(out, 'bird', geese(W * 0.26, H * 0.1, 3))
 }
@@ -725,7 +913,14 @@ function tageslauf(c: Ctx) {
 function wasserstadt(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, 100 + r() * 100)
-  mountains(c, 'far2', 'sanft', { base: 0.48, top: 0.26, vary: 0.06, wide: [1.4, 2.2], gap: [0, 0.6], shoulders: 2 })
+  mountains(c, 'far2', 'sanft', {
+    base: 0.48,
+    top: 0.26,
+    vary: 0.06,
+    wide: [1.4, 2.2],
+    gap: [0, 0.6],
+    shoulders: 2,
+  })
   mist(c, 0.4, 0.2)
   // Häusergruppen am Kanal mit Lücken dazwischen
   const walls: string[] = []
@@ -769,8 +964,22 @@ function park(c: Ctx) {
     add(out, 'accent', k.body)
     add(out, 'ink', k.tail)
   }
-  mountains(c, 'far2', 'sanft', { base: 0.44, top: 0.2, vary: 0.08, wide: [1.0, 1.6], gap: [-0.2, 0.3], shoulders: 2 })
-  mountains(c, 'far', 'sanft', { base: 0.5, top: 0.27, vary: 0.08, wide: [0.7, 1.0], gap: [0.3, 1.1], shoulders: 1 })
+  mountains(c, 'far2', 'sanft', {
+    base: 0.44,
+    top: 0.2,
+    vary: 0.08,
+    wide: [1.0, 1.6],
+    gap: [-0.2, 0.3],
+    shoulders: 2,
+  })
+  mountains(c, 'far', 'sanft', {
+    base: 0.5,
+    top: 0.27,
+    vary: 0.08,
+    wide: [0.7, 1.0],
+    gap: [0.3, 1.1],
+    shoulders: 1,
+  })
   add(out, 'arch-far', pavilion(between(c, W * 0.34), H * 0.49, H * 0.24))
   add(out, 'arch-far', pagoda(between(c, W * 0.64), H * 0.46, H * 0.1, 4))
   mist(c, 0.42, 0.18)
@@ -798,9 +1007,24 @@ function park(c: Ctx) {
 function mauer(c: Ctx) {
   const { W, H, r, out } = c
   sky(c, 90 + r() * 60, 0.07)
-  mountains(c, 'far2', 'steil', { base: 0.42, top: 0.05, vary: 0.12, wide: [0.55, 0.9], gap: [-0.35, 0.05], shoulders: 2 })
+  mountains(c, 'far2', 'steil', {
+    base: 0.42,
+    top: 0.05,
+    vary: 0.12,
+    wide: [0.55, 0.9],
+    gap: [-0.35, 0.05],
+    shoulders: 2,
+  })
   const base = 0.54
-  const front = mountains(c, 'far', 'steil', { base, top: 0.16, vary: 0.1, wide: [0.7, 1.1], gap: [-0.25, 0.15], shoulders: 3, folds: true })
+  const front = mountains(c, 'far', 'steil', {
+    base,
+    top: 0.16,
+    vary: 0.1,
+    wide: [0.7, 1.1],
+    gap: [-0.25, 0.15],
+    shoulders: 3,
+    folds: true,
+  })
   const wall = greatWall(front, H * base, 'steil', -10, W + 10, 5, H * 0.6)
   add(out, 'arch', wall.wall)
   add(out, 'arch', wall.towers)
@@ -819,16 +1043,125 @@ function mauer(c: Ctx) {
   mist(c, 0.44, 0.18)
   add(out, 'mid', hills(r, W, H * 0.74, H * 0.045, 160, H))
   add(out, 'ground', hills(r, W, H * 0.92, H * 0.015, 200, H))
-  for (let x = 40 + r() * 40; x < W - 40; x += 110 + r() * 110) if (free(c, x, 40)) add(out, 'ink', reeds(x, H * 0.94, H * 0.04))
+  for (let x = 40 + r() * 40; x < W - 40; x += 110 + r() * 110)
+    if (free(c, x, 40)) add(out, 'ink', reeds(x, H * 0.94, H * 0.04))
   tree(c, 'kiefer', 10, H * 0.95, H * 0.44, 1)
   add(out, 'bird', geese(W * 0.45, H * 0.05, 5) + geese(W * 0.82, H * 0.09, 3))
 }
 
-const DRAW: Record<SceneKind, (c: Ctx) => void> = { ankunft, zuhause, peking, reisfelder, tageslauf, wasserstadt, park, mauer }
+const DRAW: Record<SceneKind, (c: Ctx) => void> = {
+  ankunft,
+  zuhause,
+  peking,
+  reisfelder,
+  tageslauf,
+  wasserstadt,
+  park,
+  mauer,
+}
 
 /** alle Formen der Landschaft einer Rolle, von hinten nach vorn */
 export function rollLandscape(unit: number, l: RollLayout): InkShape[] {
-  const c: Ctx = { W: l.width, H: l.height, r: rollRng(unit * 7919 + 17), pts: l.pts, seal: l.seal, out: [] }
+  const c: Ctx = {
+    W: l.width,
+    H: l.height,
+    r: rollRng(unit * 7919 + 17),
+    pts: l.pts,
+    seal: l.seal,
+    out: [],
+  }
   DRAW[sceneOf(unit)](c)
   return c.out
+}
+
+/**
+ * Kleines Bild einer Rolle für die Übersicht „Alle Rollen“ (Breite `W`, Höhe `H`, etwa 112 × 44): dieselbe Bergform und
+ * das Kennzeichen der großen Rolle, links und in der Mitte, weil rechts oben das Siegel sitzt
+ */
+export function miniLandscape(unit: number, W: number, H: number): InkShape[] {
+  const out: InkShape[] = []
+  const r = rollRng(unit * 31 + 7)
+  const hills2 = (base: number, style: PeakStyle, top: number, wide: [number, number], gap: [number, number]) => {
+    const m = massifs(r, W, {
+      base: H * base,
+      top: H * top,
+      vary: H * 0.12,
+      wide,
+      gap,
+      shoulders: 1,
+    })
+    add(out, 'far', skyline(m.peaks, H * base, H, style, 1.5))
+    return m.peaks
+  }
+  const ground = (y: number, wet = false) =>
+    add(out, wet ? 'water' : 'ground', `M-2 ${f(H * y)} H${f(W + 2)} V${f(H + 2)} H-2 Z`)
+  switch (sceneOf(unit)) {
+    case 'ankunft':
+      hills2(0.8, 'sanft', 0.32, [40, 64], [-8, 10])
+      add(out, 'arch', paifang(38, H * 0.8, 24))
+      ground(0.8, true)
+      add(out, 'blossom', circle(8, 6, 1.6) + circle(14, 9, 1.6) + circle(20, 5, 1.6))
+      add(out, 'ink', 'M0 3 L10 7 L18 6 L24 9')
+      break
+    case 'zuhause':
+      hills2(0.78, 'sanft', 0.3, [44, 70], [-10, 6])
+      ground(0.86)
+      add(out, 'arch', rect(22, H * 0.86 - 7, 40, 7))
+      add(out, 'roof', roof(42, H * 0.86 - 9, 14, 5) + rect(20, H * 0.86 - 8.5, 44, 1.6))
+      add(
+        out,
+        'accent',
+        circle(36, H * 0.86 - 10, 1.6) + circle(48, H * 0.86 - 10, 1.6) + rect(41, H * 0.86 - 5, 2.4, 5),
+      )
+      break
+    case 'peking': {
+      hills2(0.6, 'sanft', 0.28, [40, 60], [-10, 8])
+      add(out, 'arch', `M-2 ${f(H * 0.62)} H${f(W + 2)} V${f(H * 0.76)} H-2 Z`)
+      const g = cityGate(36, H * 0.76, 28)
+      add(out, 'arch', g.wall + g.tower)
+      ground(0.76)
+      break
+    }
+    case 'reisfelder':
+      hills2(0.84, 'karst', 0.14, [14, 22], [-4, 6])
+      ground(0.82, true)
+      add(out, 'ink', 'M30 39 q6 3 12 0 M33 38 l5 -7')
+      break
+    case 'tageslauf': {
+      hills2(0.8, 'sanft', 0.4, [40, 60], [-8, 8])
+      add(out, 'sun', circle(12, H * 0.28, 4))
+      add(out, 'moon', crescent(66, H * 0.22, 4))
+      const t = tower(38, H * 0.8, 18)
+      add(out, 'arch', t.base + t.hall)
+      ground(0.8)
+      break
+    }
+    case 'wasserstadt': {
+      hills2(0.6, 'sanft', 0.36, [50, 80], [0, 10])
+      const a = gableHouse(14, H * 0.78, 18, 11)
+      const b = gableHouse(34, H * 0.78, 22, 13)
+      add(out, 'wall', a.wall + b.wall)
+      add(out, 'roof', a.caps + b.caps)
+      ground(0.78, true)
+      add(out, 'arch', archBridge(66, H * 0.8, 22))
+      break
+    }
+    case 'park': {
+      hills2(0.8, 'sanft', 0.38, [40, 60], [0, 12])
+      add(out, 'arch', pavilion(38, H * 0.8, 20))
+      const k = kite(66, H * 0.26, 3)
+      add(out, 'accent', k.body)
+      add(out, 'ink', k.tail)
+      ground(0.8, true)
+      break
+    }
+    case 'mauer': {
+      const peaks = hills2(0.86, 'steil', 0.12, [26, 40], [-10, 2])
+      const wall = greatWall(peaks, H * 0.86, 'steil', -4, W + 4, 1, 40, 0.4)
+      add(out, 'arch', wall.wall + wall.towers)
+      ground(0.88)
+      break
+    }
+  }
+  return out
 }

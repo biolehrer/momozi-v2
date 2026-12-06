@@ -75,8 +75,8 @@
   import { app } from '../lib/state.svelte'
   import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
-  import { rollLandscape } from '../lib/scenery'
-  import { centerOn, easeInOut, inkPath, miniScenery, rollFrame, rollLayout, shelfShare, wayPoints, type Pt } from '../lib/roll'
+  import { miniLandscape, rollLandscape } from '../lib/scenery'
+  import { centerOn, easeInOut, inkPath, rollFrame, rollLayout, shelfShare, wayPoints, type Pt } from '../lib/roll'
   import { WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
 
   const data = course.data!
@@ -869,7 +869,7 @@
       {#each shownUnits as u (u.id)}
         {@const t = tally(u)}
         {@const shape = sealed.has(u.id) ? 'full' : canJump(u.id) ? 'closed' : 'part'}
-        {@const mini = miniScenery(u.number, ART_W, ART_H)}
+        {@const mini = miniLandscape(u.number, ART_W, ART_H)}
         <!-- links die Rolle als kleines Bild (wie weit sie offen ist), rechts Titel und Stand: so bleibt beides lesbar,
              auch am schmalen Handy und mit großer Schrift -->
         <button
@@ -882,12 +882,12 @@
           <span class="art" aria-hidden="true">
             {#if shape === 'full'}
               <span class="sheet"
-                ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="none"><path class="mini-far" d={mini.far} /><path class="mini-near" d={mini.near} /></svg>
+                ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="none">{#each mini as sh, i (i)}<path class="mini-{sh.c}" d={sh.d} />{/each}</svg>
                 <span class="row-seal"><RollSeal hanzi={hanziOf(u)} sealed={true} /></span></span
               >
             {:else if shape === 'part'}
               <span class="sheet" style:width="{shelfShare(t.done, t.total) * 78}%"
-                ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="xMinYMid slice"><path class="mini-far" d={mini.far} /><path class="mini-near" d={mini.near} /></svg></span
+                ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="xMinYMid slice">{#each mini as sh, i (i)}<path class="mini-{sh.c}" d={sh.d} />{/each}</svg></span
               >
               <span class="row-rod"></span>
               <span class="row-rest"></span>
@@ -1999,21 +1999,39 @@
     --paper: #fbf6ea;
     --paper-edge: #e3d5ba;
     --far: #e3dccd;
+    --far-ink: #d6ccb8;
     --ground: #cfc4ae;
+    --mid-low: #eee7d8;
+    --roof: #a89c87;
+    --motif: #cfc4ae;
+    --tree: #6a6256;
+    --blossom: #d98a9a;
   }
   @media (prefers-color-scheme: dark) {
     :global(:root:not([data-theme='light'])) .rlist {
       --paper: #2a2620;
       --paper-edge: #4a4034;
       --far: #3a342c;
+      --far-ink: #4a4237;
       --ground: #4a4136;
+      --mid-low: #2e2a24;
+      --roof: #6a6155;
+      --motif: #5a5246;
+      --tree: #a39a8b;
+      --blossom: #c97f8f;
     }
   }
   :global(:root[data-theme='dark']) .rlist {
     --paper: #2a2620;
     --paper-edge: #4a4034;
     --far: #3a342c;
+    --far-ink: #4a4237;
     --ground: #4a4136;
+    --mid-low: #2e2a24;
+    --roof: #6a6155;
+    --motif: #5a5246;
+    --tree: #a39a8b;
+    --blossom: #c97f8f;
   }
   .row {
     display: flex;
@@ -2068,9 +2086,43 @@
   }
   .mini-far {
     fill: var(--far);
+    fill: color-mix(in srgb, var(--u) 14%, var(--far-ink));
   }
-  .mini-near {
+  .mini-ground,
+  .mini-water {
     fill: var(--ground);
+  }
+  .mini-water {
+    fill: color-mix(in srgb, var(--u) 8%, var(--mid-low));
+  }
+  .mini-arch,
+  .mini-roof {
+    fill: var(--roof);
+    opacity: 0.7;
+  }
+  .mini-wall {
+    fill: var(--paper);
+    stroke: var(--motif);
+    stroke-width: 0.8;
+  }
+  .mini-accent,
+  .mini-sun {
+    fill: var(--seal);
+    opacity: 0.75;
+  }
+  .mini-blossom {
+    fill: var(--blossom);
+  }
+  .mini-moon {
+    fill: var(--tree);
+    opacity: 0.6;
+  }
+  .mini-ink {
+    fill: none;
+    stroke: var(--tree);
+    stroke-width: 1;
+    stroke-linecap: round;
+    opacity: 0.6;
   }
   .row-seal {
     position: absolute;
