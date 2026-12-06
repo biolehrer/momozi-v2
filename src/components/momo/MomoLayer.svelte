@@ -1,12 +1,13 @@
 <script lang="ts">
   // Momos Auftritt (Zustand: lib/momo/momo.svelte.ts): Der Bildschirm wird leicht unscharf, Momo springt von unten herein
   // und landet unten links, darüber seine Sprechblase. Beim Landen federn Ohren, Haarbüschel und Schwanz nach, bei
-  // seinem ersten Hinweis winkt er, danach blinzelt er nur noch. Was er erklärt, bleibt scharf (Loch im Schleier mit
+  // seinem ersten Hinweis winkt er; danach blinzelt er und zeigt ab und zu eine kleine Geste, und antippen lässt er sich
+  // auch (components/momo/LiveMomo.svelte, ein Tipp auf ihn blättert nicht weiter). Was er erklärt, bleibt scharf (Loch im Schleier mit
   // hellem Ring, lib/momo/spot.ts; je Seite, siehe measure). Ein Tipp irgendwo blättert weiter (lange Hinweise haben zwei Seiten) oder schließt,
   // ebenso Enter und Leertaste; Esc schließt. Solange er da ist, gehören Tasten und Tipps ihm, nicht der Übung darunter.
   // Mit „Bewegung reduzieren“ erscheint er ohne Sprung und Gesten (app.css schaltet Animationen ab).
   import { onMount, tick } from 'svelte'
-  import Momo from './Momo.svelte'
+  import LiveMomo from './LiveMomo.svelte'
   import { closeMomo, momo, nextMomo } from '../../lib/momo/momo.svelte'
   import { holeClip, spotRect, type Rect } from '../../lib/momo/spot'
 
@@ -97,7 +98,7 @@
         </div>
       </div>
       {#key page.pose}
-        <div class="momo-box" class:hop={open.page > 0}><Momo pose={page.pose} /></div>
+        <div class="momo-box" class:hop={open.page > 0}><LiveMomo pose={page.pose} /></div>
       {/key}
     </div>
   </div>
@@ -253,7 +254,7 @@
   }
 
   /* kleine Gesten: beim Landen federn Ohren, Haarbüschel und Schwanz nach, beim ersten Hinweis winkt er */
-  .momo-layer :global(.m2 :is(.ear-l, .ear-r, .tuft, .g-tail, .g-wave, .eyes)) {
+  .momo-layer :global(.m2 :is(.ear-l, .ear-r, .tuft, .g-tail, .g-wave)) {
     transform-box: view-box;
   }
   .momo-layer :global(.m2 .ear-l) {
@@ -282,10 +283,6 @@
   }
   .momo-layer.wave :global(.m2 .g-wave) {
     animation: wave 1.25s ease-in-out 0.72s both;
-  }
-  .momo-layer :global(.m2:is(.pose-sitzt, .pose-erklaert) .eyes) {
-    transform-origin: 60px 52px;
-    animation: blink 4.2s 1.6s infinite;
   }
 
   @keyframes veil-in {
@@ -407,16 +404,6 @@
     }
     75% {
       transform: rotate(5deg);
-    }
-  }
-  @keyframes blink {
-    0%,
-    94%,
-    100% {
-      transform: none;
-    }
-    96.5% {
-      transform: scaleY(0.12);
     }
   }
 </style>
