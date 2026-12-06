@@ -119,3 +119,32 @@ export function rollFrame(p: number, width: number, view: number, offset: number
 export function centerOn(x: number, view: number, offset: number): number {
   return Math.max(0, Math.round(offset + x - view / 2))
 }
+
+/**
+ * Anordnung von Rolle und Fenster nach der Fläche der Seite (Breite, Höhe in px): 'stack' Fenster unter der Rolle
+ * (Handy, Tablet hochkant), 'wide' quer (iPad, PC, auch Handy quer mit wenig Höhe): Fenster unter der Rolle, zweispaltig.
+ * Das Fenster steht immer unter der Rolle, nie daneben.
+ */
+export function pathMode(width: number, height: number): 'stack' | 'wide' {
+  if (width < 560 || width < height * 1.15) return 'stack'
+  return width >= 720 || height < 560 ? 'wide' : 'stack'
+}
+
+/** Punkt einer Station im Kopf der Rolle: geschafft, als Nächstes, offen oder gesperrt, und ob sie gerade im Bild ist */
+export interface StationDot {
+  state: 'done' | 'current' | 'open' | 'locked'
+  inView: boolean
+}
+
+/**
+ * Stationspunkte im Kopf der Rolle: je Station (`xs`: Mitte auf dem Papier, `states`: Zustand) ein Punkt; im Bild ist,
+ * wessen Mitte im sichtbaren Ausschnitt [from, to] liegt
+ */
+export function stationDots(
+  xs: readonly number[],
+  states: readonly StationDot['state'][],
+  from: number,
+  to: number,
+): StationDot[] {
+  return xs.map((x, i) => ({ state: states[i] ?? 'locked', inView: x >= from && x <= to }))
+}

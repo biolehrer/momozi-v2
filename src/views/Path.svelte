@@ -46,6 +46,12 @@
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“), danach erklärt er einmal die Rolle („rolle“,
   // lib/momo/hints.ts). Bei „Bewegung reduzieren“ steht alles still, Rollen wechseln ohne Aufrollen.
+  // Nach dem UI-Prüfbericht (6.12.2026): Im Kopf stehen unter „x von n“ winzige Stationspunkte (zum Ausprobieren), was im
+  // Bild der Rolle ist, kräftig. Das Aufrollen beim Wechsel von Hand dauert 0,7 s und lässt sich mit Tipp oder Taste
+  // überspringen. Ist die gewählte Station aus dem Bild gewischt, holt ein Chip am Rand sie zurück. Tastatur: ← / →
+  // wählt die Station, Enter startet, Bild auf / Bild ab wechselt die Rolle. Im Querformat (pathMode in lib/roll.ts) läuft
+  // die Rolle über die ganze Breite; mit genug Höhe wird das Fenster zweispaltig (rechts die Teile mit ihren neuen
+  // Wörtern), mit wenig Höhe steht es als Karte rechts neben der Rolle. „Alle Rollen“ ist dort ein Raster aus 4 × 2.
   import { fade } from 'svelte/transition'
   import { onDestroy, onMount, tick, untrack } from 'svelte'
   import Header from '../components/Header.svelte'
@@ -57,12 +63,13 @@
   import Momo from '../components/momo/Momo.svelte'
   import LiveMomo from '../components/momo/LiveMomo.svelte'
   import UnitSeal from '../components/momo/UnitSeal.svelte'
-  import { audio, audioIndex } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
   import {
     isNodeStep,
     lessonRange,
+    newWordsOf,
     partCount,
+    partsOf as lessonParts,
     stepPath,
     trainingLessons,
     unitStepsOf,
@@ -87,7 +94,7 @@
   import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/scenery'
-  import { centerOn, easeInOut, inkPath, rollFrame, rollLayout, shelfShare, wayPoints, type Pt } from '../lib/roll'
+  import { centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/roll'
   import { WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
 
   const data = course.data!
@@ -134,8 +141,6 @@
   const walkOrder = new Map([...fresh.walked].map((id, k) => [id, k]))
   untrack(() => rememberPath(snapshot()))
   onDestroy(() => rememberPath(snapshot()))
-  /** Audiodatenbank erreichbar? Sonst läuft die vorläufige Aussprache aus Momozì */
-  const newAudio = $derived(audio.ready && !!audioIndex())
 
   /** Stufen mit ihren Einheiten (in Pfad-Reihenfolge) */
   const units = unitStepsOf(data.steps)
@@ -330,11 +335,17 @@
   /** Siegel am Ende gerade aufgedrückt */
   let stampSeal = $state(false)
   let frame = 0
+  /** Tipp oder Taste während des Aufrollens: gleich ans Ende springen */
+  let skipping = false
+  function skipRoll() {
+    if (busy) skipping = true
+  }
   function play(ms: number, step: (t: number) => void): Promise<void> {
+    skipping = false
     return new Promise((done) => {
       const t0 = performance.now()
       const f = (now: number) => {
-        const t = Math.min(1, (now - t0) / ms)
+        const t = skipping ? 1 : Math.min(1, (now - t0) / ms)
         step(easeInOut(t))
         if (t < 1) frame = requestAnimationFrame(f)
         else done()
@@ -378,6 +389,9 @@
     })
   }
 
+  /** Dauer des Aufrollens beim Wechsel von Hand (Pfeile, „Alle Rollen“, Bild auf/ab) */
+  const ROLL_SWITCH_MS = 700
+
   /** andere Rolle zeigen (aufrollen) */
   async function switchTo(u: PathUnitSteps | undefined) {
     if (!u || busy || u.id === viewId) return
@@ -390,7 +404,8 @@
       return
     }
     busy = true
-    await unroll(1300)
+    // beim Wechsel von Hand kurz (beim Abschluss einer Einheit länger, finale)
+    await unroll(ROLL_SWITCH_MS)
     busy = false
   }
 
@@ -442,17 +457,54 @@
 
   let notchX = $state(40)
   let notchOn = $state(true)
+  /** gewählte Station aus dem Bild gewischt: auf welcher Seite sie liegt (Chip „zurück zur Station“) */
+  let selAway = $state<'left' | 'right' | null>(null)
+  /** sichtbarer Ausschnitt der Rolle (x auf dem Papier), für die Stationspunkte im Kopf */
+  let seen = $state<{ from: number; to: number }>({ from: 0, to: Infinity })
   let notchFrame = 0
   function placeNotch() {
     cancelAnimationFrame(notchFrame)
     notchFrame = requestAnimationFrame(() => {
-      if (!strip || !card || !layout || !view || !sel) return
+      if (!strip || !layout || !view) return
+      const from = strip.scrollLeft - OFF
+      seen = { from, to: from + strip.clientWidth }
+      if (!sel || !card) return
       const p = layout.pts[view.steps.indexOf(sel)]
       if (!p) return
-      const x = strip.getBoundingClientRect().left + OFF + p.x - strip.scrollLeft - card.getBoundingClientRect().left
+      // Stelle der Station in der Scrollfläche: ganz aus dem Bild, dann zeigt ein Chip am Rand zu ihr zurück
+      const sx = OFF + p.x - strip.scrollLeft
+      selAway = sx < 8 ? 'left' : sx > strip.clientWidth - 8 ? 'right' : null
+      const sr = strip.getBoundingClientRect()
+      const cr = card.getBoundingClientRect()
+      const x = sr.left + sx - cr.left
       notchX = Math.min(Math.max(x, 26), card.clientWidth - 26)
       notchOn = x > -12 && x < card.clientWidth + 12
     })
+  }
+  /** zurück zur gewählten Station (Chip am Rand) */
+  function backToSel() {
+    if (strip && sel) strip.scrollTo({ left: centerOn(focusX(sel), strip.clientWidth, OFF), behavior: reduce() ? 'auto' : 'smooth' })
+  }
+
+  // ---------- Anordnung je Fläche ----------
+
+  /**
+   * Anordnung von Rolle und Fenster nach der Fläche, die die Seite hat (nicht nach dem Gerät, damit auch iPad Split View
+   * und schmale Fenster am Rechner passen): 'stack' Fenster unter der Rolle (Handy, Tablet hochkant), 'wide' breit und
+   * quer (iPad, PC, Handy quer): Fenster unter der Rolle, zweispaltig; das Fenster steht immer unter der Rolle, nie daneben
+   */
+  let mode = $state<'stack' | 'wide'>('stack')
+  function learnArea(el: HTMLElement) {
+    // Breite ohne die Begrenzung der Spalte (im Querformat läuft die Rolle über die ganze Fläche neben der Navigation)
+    const host = el.parentElement ?? el
+    const ro = new ResizeObserver(() => {
+      const w = host.clientWidth - (parseFloat(getComputedStyle(host).paddingLeft) || 0)
+      mode = pathMode(w, el.clientHeight)
+      placeNotch()
+    })
+    ro.observe(el)
+    ro.observe(host)
+    return () => ro.disconnect()
   }
   $effect(() => {
     void sel
@@ -574,6 +626,7 @@
   }
 
   function start(s: PathStep) {
+    skipRoll()
     returnTo = { unit: s.unitId, step: s.id }
     go(stepPath(s))
   }
@@ -653,6 +706,12 @@
     return s.goal ?? ''
   }
 
+  /** Zeile unter dem Lernziel: Teile (wie viele geschafft), neue Wörter, Dauer je Teil (etwa 5 bis 7 Minuten) */
+  function partFacts(total: number, n: number, newWords: number): string[] {
+    const parts = n >= total && total > 1 ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : total > 1 ? `${total} Teile` : ''
+    return [parts, newWords && n < total ? `${newWords} neue Wörter` : '', total > 1 && n < total ? 'je 5–7 Min.' : ''].filter(Boolean)
+  }
+
   /** Beschriftung zum Starten: welcher Teil dran ist */
   function startLabel(s: PathStep, st: LessonState): string {
     const total = totalOf(s)
@@ -700,7 +759,51 @@
     } else strip.scrollLeft = centerOn(focusX(sel), strip.clientWidth, OFF)
   }
 
+  /**
+   * Tastatur (Rechner, iPad mit Tastatur): ← / → wählt die vorige bzw. nächste Station und holt sie ins Bild, Enter
+   * startet die gewählte, Bild auf / Bild ab wechselt die Rolle. Während des Aufrollens springt jede Taste ans Ende.
+   */
+  function onKey(e: KeyboardEvent) {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return
+    if (shelf || picker || streakOpen || xpOpen || overview || jumpUnit || momo.open) return
+    const t = e.target
+    if (t instanceof HTMLElement && t.closest('input, textarea, select, [contenteditable], [role="dialog"]')) return
+    if (busy) {
+      skipRoll()
+      return
+    }
+    if (!view) return
+    if (e.key === 'PageDown' || e.key === 'PageUp') {
+      e.preventDefault()
+      openRoll(e.key === 'PageDown' ? nextUnit : prevUnit)
+      return
+    }
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      const list = view.steps.filter(counts)
+      if (!list.length) return
+      e.preventDefault()
+      const i = sel ? list.indexOf(sel) : -1
+      const next = list[Math.min(list.length - 1, Math.max(0, i + (e.key === 'ArrowRight' ? 1 : -1)))]
+      choose(next)
+      // Fokus auf die Station, damit ihr Fokusring zeigt, wo man ist
+      void tick().then(() => document.querySelector<HTMLElement>(`.learn .nd[data-step="${next.id}"]`)?.focus({ preventScroll: true }))
+      return
+    }
+    if (e.key === 'Enter' && !e.repeat) {
+      // auf anderen Knöpfen gehört Enter dem Knopf; auf der Station oder der Seite startet es die gewählte
+      if (t instanceof HTMLElement && t.closest('button, a')) {
+        const nd = t.closest<HTMLElement>('.nd')
+        // eine andere Station mit Fokus (Tab): Enter wählt sie wie ein Tipp
+        if (!nd || nd.dataset.step !== sel?.id) return
+      }
+      if (!sel || selState === 'locked') return
+      e.preventDefault()
+      start(sel)
+    }
+  }
+
   onMount(() => {
+    window.addEventListener('keydown', onKey)
     // Momo: beim allerersten Öffnen stellt er sich vor (nur für Neue), danach erklärt er einmal die Rolle. Nicht mitten
     // ins Einrollen einer geschafften Einheit.
     const ids: MomoHintId[] = beginner && greetDue(new Set(momo.seen)) ? ['hallo', 'rolle'] : ['rolle']
@@ -708,6 +811,7 @@
       ? () => {}
       : queueMomo(ids, { spot: (id) => (id === 'hallo' ? document.querySelector('.level-pill') : document.querySelector('.learn .wrap')) })
     return () => {
+      window.removeEventListener('keydown', onKey)
       cancelAnimationFrame(frame)
       cancelAnimationFrame(notchFrame)
       hint()
@@ -740,7 +844,7 @@
   {/snippet}
 </Header>
 
-<div class="learn">
+<div class="learn {mode}" {@attach learnArea}>
   {#if view}
     {@const t = tally(view)}
     {@const nextLocked = !!nextUnit && canJump(nextUnit.id)}
@@ -753,7 +857,20 @@
           <span class="rkicker">Einheit {view.number} · Rolle {viewIndex + 1} von {shownUnits.length}</span>
           <span class="rname">{view.title}<span class="caret" aria-hidden="true"><Icon name="chevron" size={16} stroke={2.5} /></span></span>
         </span>
-        <span class="rcount">{t.done} von {t.total}</span>
+        <span class="rcount">
+          <span>{t.done} von {t.total}</span>
+          <!-- Stationspunkte (zum Ausprobieren): je Station ein winziger Punkt, geschaffte gefüllt, die nächste größer;
+               was gerade im Bild der Rolle ist, steht kräftig, der Rest blass -->
+          {#if layout}
+            {@const list = view.steps.map((s, i) => [s, i] as const).filter(([s]) => counts(s))}
+            <span class="sdots" aria-hidden="true">
+              {#each stationDots(list.map(([, i]) => layout.pts[i]?.x ?? 0), list.map(([s]) => stateIn(s)), seen.from, seen.to) as d, k (k)}<i
+                  class="sd {d.state}"
+                  class:in={d.inView}
+                ></i>{/each}
+            </span>
+          {/if}
+        </span>
       </button>
       <button
         class="roll-nav"
@@ -874,6 +991,7 @@
                       ? 'als Nächstes'
                       : 'offen'}{ring ? `, ${partsOf(s)} von ${total} Teilen` : ''}"
                 aria-pressed={sel?.id === s.id}
+                data-step={s.id}
                 onclick={() => choose(s)}
               >
                 {#if ring}<PartRing {total} done={partsOf(s)} from={fresh.ringFrom.get(s.id)} delay={timeline.ring} size={big ? 72 : 60} stroke={4} />{/if}
@@ -928,6 +1046,14 @@
         {/if}
         <i class="pad"></i>
       </div>
+      <!-- gewählte Station aus dem Bild gewischt: ein Chip am Rand holt sie zurück -->
+      {#if sel && selAway && !busy}
+        <button class="back-chip {selAway}" transition:fade={{ duration: 150 }} onclick={backToSel}
+          >{#if selAway === 'left'}<span class="flip"><Icon name="chevron" size={16} stroke={2.5} /></span>{/if}<span class="ellipsis"
+            >{shortTitle(sel)}</span
+          >{#if selAway === 'right'}<Icon name="chevron" size={16} stroke={2.5} />{/if}</button
+        >
+      {/if}
       <!-- gesperrte Rolle: nur ein Schild oben auf dem Bild, kein Fenster; Wischen geht hindurch -->
       {#if viewLocked}
         <span class="locktag" transition:fade={{ duration: 180 }}><Icon name="lock" size={18} />Noch gesperrt</span>
@@ -940,8 +1066,15 @@
       {@const st = selState}
       {@const total = totalOf(s)}
       {@const n = partsOf(s)}
+      {@const words = s.kind === 'neu' ? lessonParts(s).map((p) => newWordsOf(p).flatMap((k) => data.words.get(k)?.s ?? [])) : []}
       <section class="card tint {unitHue(view.number)}" bind:this={card} aria-live="polite" aria-label="Gewählte Station">
-        <span class="notch" class:off={!notchOn} style:left="{notchX}px" aria-hidden="true"></span>
+        <span
+          class="notch"
+          class:off={!notchOn}
+          style:left={`${notchX}px`}
+          aria-hidden="true"
+        ></span>
+        <div class="c-main">
         <p class="kind" class:locked={st === 'locked'}>
           {#if s.kind === 'zeichen'}<span class="kind-glyph" lang="zh-Hans">字</span>{:else if s.kind !== 'aussprache'}<Icon
               name={KIND_ICONS[s.kind]}
@@ -956,12 +1089,32 @@
         {:else}
           <p class="text">{cardText(s, st)}</p>
         {/if}
-        <div class="parts" class:none={total < 2}>
-          <span class="segments" aria-hidden="true">
-            {#each Array.from({ length: Math.max(total, 1) }, (_, i) => i) as i (i)}<span class:on={i < n}></span>{/each}
-          </span>
-          <span class="small muted">{n >= total ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : `${total} Teile`}</span>
+        <!-- Teile: Balken mit einem Abschnitt je Teil (Tippen oder Zeigen nennt seine neuen Wörter), dazu Umfang und Dauer -->
+        <div class="parts" class:none={total < 2 && !words.length}>
+          {#if total > 1}
+            <span class="segments">
+              {#each Array.from({ length: total }, (_, i) => i) as i (i)}<span
+                  class:on={i < n}
+                  title="Teil {i + 1}{words[i]?.length ? `: ${words[i].join(' ')}` : ''}{i < n ? ' (geschafft)' : ''}"
+                ></span>{/each}
+            </span>
+          {/if}
+          <span class="small muted facts">{@render dotted(partFacts(total, n, words.flat().length))}</span>
         </div>
+        </div>
+        <div class="c-side">
+        <!-- breites Fenster (iPad quer, PC): die Teile als Liste mit ihren neuen Wörtern, geschaffte mit Häkchen -->
+        {#if total > 1 && words.length}
+          <ol class="part-list">
+            {#each words as list, i (i)}
+              <li class:done={i < n} class:next={i === n && st !== 'locked'}>
+                <span class="pl-mark" aria-hidden="true">{#if i < n}<Icon name="check" size={14} stroke={3} />{:else}{i + 1}{/if}</span>
+                <span class="pl-name">Teil {i + 1}</span>
+                {#if list.length}<span class="pl-words" lang="zh-Hans">{list.join(' ')}</span>{:else}<span class="pl-none">Sätze üben</span>{/if}
+              </li>
+            {/each}
+          </ol>
+        {/if}
         {#if st === 'locked' && viewLocked}
           <!-- gesperrte Rolle: links das Schloss, rechts der Sprung -->
           <div class="two">
@@ -981,8 +1134,9 @@
             <button class="btn primary" onclick={() => start(s)}>{startLabel(s, st)}</button>
           </div>
         {:else}
-          <button class="btn primary block" disabled={busy} onclick={() => start(s)}>{startLabel(s, st)}</button>
+          <button class="btn primary block" onclick={() => start(s)}>{startLabel(s, st)}</button>
         {/if}
+        </div>
       </section>
     {/if}
   {:else}
@@ -991,7 +1145,7 @@
 </div>
 
 {#if shelf}
-  <Popup title="Alle Rollen" sheet onclose={() => (shelf = false)}>
+  <Popup title="Alle Rollen" sheet wide onclose={() => (shelf = false)}>
     <p class="muted small shelf-sub">HSK {shown} · {shownUnits.filter((u) => sealed.has(u.id)).length} von {shownUnits.length} fertig</p>
     <div class="rlist">
       {#each shownUnits as u (u.id)}
@@ -1055,15 +1209,6 @@
       <p class="small shelf-note">Alle bisherigen Lektionen geschafft. Weitere folgen. Wiederholen kannst du jederzeit unter „Üben“.</p>
     {/if}
     {#if view}<button class="ov-more" onclick={() => moreAbout(view)}>Mehr im Lehrplan<Icon name="chevron" size={18} /></button>{/if}
-    <p class="muted small proto">
-      Prototyp: Inhalte und Lernstand können sich noch ändern.
-      {#if newAudio}
-        Die Aussprache kommt aus der neuen Audiodatenbank (KI-Stimme).
-      {:else}
-        Die Aussprache ist vorläufig aus Momozì übernommen, Sätze werden bis zur neuen Audiodatenbank aus Wort-Aufnahmen
-        zusammengesetzt.
-      {/if}
-    </p>
   </Popup>
 {/if}
 
@@ -1413,10 +1558,50 @@
   }
   .rcount {
     flex: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
     font-size: min(0.8rem, 14px);
     font-weight: 650;
     color: var(--muted);
     white-space: nowrap;
+  }
+  /* Stationspunkte unter „x von n“: winzig, geschaffte gefüllt, die nächste etwas größer; was im Bild ist, kräftig */
+  .sdots {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 2px;
+    /* am Handy zwei Reihen unter „x von n“, damit der Titel daneben Platz behält; quer in einer Reihe */
+    max-width: 60px;
+  }
+  .learn.wide .sdots {
+    max-width: 150px;
+  }
+  .sd {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    border: 1px solid var(--u);
+    opacity: 0.38;
+    transition: opacity 0.2s;
+  }
+  .sd.in {
+    opacity: 1;
+  }
+  .sd.done {
+    background: var(--u);
+  }
+  .sd.current {
+    width: 7px;
+    height: 7px;
+    border-width: 2px;
+  }
+  .sd.locked {
+    border-color: var(--outline);
   }
 
   /* die Rolle: Papier quer in einer Scrollfläche, die Stäbe ragen oben und unten etwas über */
@@ -1963,20 +2148,26 @@
       transform: translate(var(--sx), var(--sy)) rotate(calc(var(--rot) - 14deg)) scale(1.9);
     }
   }
+  /* Beschriftung: über dem Nebel am Rand, mit einem Hof in der Farbe des Papiers, damit sie auf der Landschaft lesbar
+     bleibt */
   .lb {
     position: absolute;
-    z-index: 2;
+    z-index: 4;
     width: 108px;
     translate: -50% 0;
     padding: 2px 0 4px;
     border: 0;
     background: none;
     color: var(--ink);
-    opacity: 0.82;
+    opacity: 0.9;
     font: inherit;
-    font-size: min(0.76rem, 13px);
+    font-size: min(0.82rem, 14px);
     font-weight: 650;
     line-height: 1.25;
+    text-shadow:
+      0 0 2px var(--paper),
+      0 0 4px var(--paper),
+      0 0 7px var(--paper);
     text-align: center;
     cursor: pointer;
     overflow-wrap: break-word;
@@ -1990,7 +2181,7 @@
   .lb.current {
     opacity: 1;
     font-weight: 800;
-    font-size: min(0.8rem, 13.6px);
+    font-size: min(0.86rem, 14.6px);
   }
   /* gewählte Station: kurzer Strich in der Farbe der Einheit unter der Beschriftung */
   .lb.sel::after {
@@ -2259,6 +2450,170 @@
     }
     .wrap {
       min-height: 170px;
+    }
+  }
+
+  /* gewählte Station aus dem Bild: Chip am Rand, der zu ihr zurückholt */
+  .back-chip {
+    position: absolute;
+    z-index: 5;
+    bottom: 26px;
+    max-width: 45%;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    height: 34px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.1);
+    color: var(--u);
+    font: inherit;
+    font-size: min(0.85rem, 15px);
+    font-weight: 750;
+    cursor: pointer;
+  }
+  .back-chip.left {
+    left: 22px;
+    padding-left: 6px;
+  }
+  .back-chip.right {
+    right: 22px;
+    padding-right: 6px;
+  }
+  .back-chip .flip {
+    display: inline-flex;
+    transform: rotate(180deg);
+  }
+  .back-chip:focus-visible {
+    outline: 2px solid var(--u);
+    outline-offset: 2px;
+  }
+
+  /* Fenster: Hauptteil und Seite; untereinander (Handy, Tablet hochkant) wirken die Hüllen nicht */
+  .c-main,
+  .c-side {
+    display: contents;
+  }
+  .part-list {
+    display: none;
+  }
+
+  /* ---------- Querformat (pathMode in lib/roll.ts) ---------- */
+  /* breit und hoch genug (iPad quer, PC): Die Rolle läuft über die ganze Breite neben der Navigation, Kopf und Fenster
+     bleiben in der Mitte; das Fenster wird zweispaltig: links Art, Titel, Lernziel, rechts die Teile und der Knopf */
+  .learn.wide {
+    max-width: none;
+  }
+  .learn.wide .rhead {
+    width: 100%;
+    max-width: var(--col);
+    margin-inline: auto;
+  }
+  .learn.wide .wrap {
+    max-height: min(560px, 58vh);
+  }
+  .learn.wide .card {
+    max-width: 860px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+    column-gap: 28px;
+    padding: 16px 20px 18px;
+  }
+  .learn.wide .c-main,
+  .learn.wide .c-side {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+  }
+  .learn.wide .c-side {
+    justify-content: flex-end;
+  }
+  .learn.wide .part-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0 0 6px;
+    padding: 0;
+    list-style: none;
+  }
+  .learn.wide .parts .segments {
+    display: none;
+  }
+  .part-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .pl-mark {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 1.5px solid var(--line);
+    font-size: 0.7rem;
+    font-weight: 750;
+  }
+  .part-list li.done .pl-mark {
+    background: var(--u);
+    border-color: var(--u);
+    color: var(--unit-ink);
+  }
+  .part-list li.next {
+    color: var(--ink);
+    font-weight: 650;
+  }
+  .part-list li.next .pl-mark {
+    border-color: var(--u);
+    color: var(--u);
+  }
+  .pl-name {
+    flex: none;
+    font-weight: 650;
+  }
+  .pl-none {
+    font-size: 0.8rem;
+  }
+  .pl-words {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: var(--font-zh);
+    font-size: 1rem;
+  }
+  /* quer mit wenig Höhe (Handy quer, flache Fenster): Das Fenster bleibt unter der Rolle, wird aber knapp: links Art,
+     Titel und Teile, rechts der Knopf; Lernziel und Teile-Liste stehen im Fenster erst bei mehr Höhe */
+  @media (max-height: 520px) {
+    .learn.wide .wrap {
+      max-height: 46vh;
+    }
+    .learn.wide .card {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+      align-items: center;
+      padding: 10px 16px 12px;
+    }
+    .learn.wide .c-main {
+      gap: 3px;
+    }
+    .learn.wide .c-main .text,
+    .learn.wide .part-list {
+      display: none;
+    }
+    .learn.wide .parts .segments {
+      display: flex;
+    }
+    .learn.wide .c-side {
+      justify-content: center;
     }
   }
 
@@ -2558,8 +2913,51 @@
     margin: 14px 0 0;
     text-align: center;
   }
-  .proto {
-    margin: 10px 2px 0;
+  /* Querformat (iPad quer, PC; gleiche Bedingung wie Popup wide): Raster aus 4 × 2 Kacheln, oben die Rolle als Bild */
+  @media (min-width: 900px) and (min-height: 500px) and (orientation: landscape) {
+    .rlist {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0;
+    }
+    .row {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+    .row.here {
+      border-color: var(--u);
+      box-shadow: inset 0 0 0 1px var(--u);
+      background: var(--surface);
+    }
+    .art {
+      width: 100%;
+      height: 76px;
+    }
+    .sheet {
+      height: 72px;
+    }
+    .row-rod {
+      height: 78px;
+    }
+    .row-rest {
+      height: 58px;
+    }
+    .cap-l,
+    .cap-r {
+      height: 62px;
+    }
+    .silk {
+      height: 44px;
+    }
+    .row-seal {
+      width: 30px;
+      height: 30px;
+    }
   }
 
   /* ---------- Stufe, Siegel, Tagesserie, XP ---------- */
