@@ -28,9 +28,9 @@ import { measureTwoSyllables } from '../../src/lib/speech/word-check.ts'
 import { audioHash, enoughOptions, pairEligible, pairTones, type NearTones, type PairAudio, type PairTones } from '../../src/lib/tone-pairs.ts'
 import type { ToneNumber } from '../../src/lib/tones.ts'
 import type { Word } from '../../src/lib/types.ts'
+import { readTonesFile, writeTonesFile } from './tones-file.ts'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
-const TONES_FILE = path.join(ROOT, 'content/toene.json')
 const LEVELS = [1, 2, 3]
 const RATE = 48000
 /** Abstand der Punkte (0–1), unter dem ein anderer Ton als „fast gleich gut“ gilt (wie bei clearTone) */
@@ -142,13 +142,8 @@ for (const k of [...stats.keys()].sort()) console.log(`  ${k.padEnd(8)} ${stats.
 console.log(`${entries.length} von ${keys.length} Wörtern mit mindestens einer eindeutigen Aufnahme`)
 
 if (write) {
-  // je Wort eine Zeile, der Rest wie gewohnt eingerückt
-  const file = readJson<Record<string, unknown>>(TONES_FILE)
-  file.pairs = []
-  const text = JSON.stringify(file, null, 2).replace(
-    '"pairs": []',
-    `"pairs": [\n${entries.map((e) => `    ${JSON.stringify(e)}`).join(',\n')}\n  ]`,
-  )
-  fs.writeFileSync(TONES_FILE, text + '\n')
+  const file = readTonesFile()
+  file.pairs = entries
+  writeTonesFile(file)
   console.log(`content/toene.json: ${entries.length} Wörter eingetragen`)
 }

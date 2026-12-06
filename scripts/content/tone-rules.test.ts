@@ -149,6 +149,8 @@ describe('Inhaltsprüfung Töne', () => {
         { ...stage, id: 'b', drill: 'raten' },
         { ...stage, id: 'c', drill: 'contrast', contrasts: true },
         { ...stage, id: 'd', pool: 'neutral' },
+        { ...stage, id: 'e', tones: [5], speak: true },
+        { ...stage, id: 'f', speak: 'ja' },
       ]),
       words,
       TODAY,
@@ -157,6 +159,24 @@ describe('Inhaltsprüfung Töne', () => {
     expect(problems).toContain('Etappe „b“: drill muss')
     expect(problems).toContain('Etappe „c“: weniger als 3 Wortpaare')
     expect(problems).toContain('Etappe „d“: pool nur bei drill „pairs“')
+    expect(problems).toContain('Etappe „e“: speak braucht Töne 1–4')
+    expect(problems).toContain('Etappe „f“.speak: true oder false erwartet')
+    // Nachsprechen: Wörter aus speak, genug je Ton der Etappe
+    const speakStage = withUnits([{ ...stage, tones: [1, 2, 3, 4, 5], speak: true }])
+    const few = checkTones('t', { ...speakStage, speak: [{ w: '他|ta1', audio: [{ h: '1a2b3c4d' }] }] }, words, TODAY).problems.join('\n')
+    expect(few).toContain('nur 1 Wörter zum Nachsprechen im 1. Ton')
+    expect(few).toContain('nur 0 Wörter zum Nachsprechen im 4. Ton')
+    const bad = checkTones(
+      't',
+      { ...speakStage, speak: [{ w: '你们|ni3 men5', audio: [{ h: '1a2b3c4d' }] }, { w: '我|wo3', audio: [{ h: 'xyz' }] }, { w: '他|ta1', audio: [] }] },
+      words,
+      TODAY,
+    ).problems.join('\n')
+    expect(bad).toContain('你们|ni3 men5 ist kein Einsilber im 1. bis 4. Ton')
+    expect(bad).toContain('speak[1].audio[0]: h muss der Inhalts-Hash')
+    expect(bad).toContain('speak[2]: keine geprüfte Aufnahme')
+    const enough = valid().practice.map((w) => ({ w, audio: [{ h: '1a2b3c4d' }] }))
+    expect(checkTones('t', { ...speakStage, speak: enough }, words, TODAY).problems).toEqual([])
     const missing = checkTones('t', withUnits([{ ...stage, tones: [1, 2, 3, 4], rules: [] }]), words, TODAY).problems.join('\n')
     expect(missing).toContain('Der neutrale Ton kommt in keiner Etappe vor')
     expect(missing).toContain('Die Tonänderung „zwei-dritte“ kommt in keiner Etappe vor')
