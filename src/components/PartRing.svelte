@@ -3,8 +3,8 @@
   // Liegt mittig über dem Knoten (die Größe gibt der Knoten vor). Mit `from` (Teile beim letzten Besuch) füllen sich die
   // neu geschafften Abschnitte einmal im Uhrzeigersinn über ihrer grauen Spur, nach `delay` Sekunden
   // (lib/path-return.ts). Mit `join` (Sekunden) wachsen danach alle Abschnitte in ihre Lücken, bis der Ring ein voller
-  // Kreis ist (die Station ist ganz geschafft). Mit `beat` (Sekunden) atmet der Strich dazu: beim Ausholen etwas dicker,
-  // beim Aufdehnen kräftig, beim Hineinfallen dünn (gleicher Takt wie der Puls in views/Path.svelte, .close-ring).
+  // Kreis ist (die Station ist ganz geschafft). Mit `beat` (Sekunden) atmet der Strich dazu: beim Aufdehnen dicker, beim
+  // Hineinfallen dünn (gleicher Takt wie der Puls in views/Path.svelte, .close-ring).
   let {
     total,
     done,
@@ -72,6 +72,10 @@
 </svg>
 
 <style>
+  /* der Strich darf über den Rand der Fläche hinaus (beim Puls wird er dicker und würde sonst abgeschnitten) */
+  .ring {
+    overflow: visible;
+  }
   circle {
     fill: none;
     stroke: var(--line);
@@ -116,16 +120,14 @@
   @keyframes beat {
     0% {
       stroke-width: 4;
+      animation-timing-function: ease-out;
     }
-    12% {
-      stroke-width: 5;
-    }
-    36% {
-      stroke-width: 7;
+    38% {
+      stroke-width: 6.5;
       animation-timing-function: cubic-bezier(0.3, 0.12, 0.8, 0.5);
     }
     100% {
-      stroke-width: 1.5;
+      stroke-width: 2;
     }
   }
   @keyframes join {

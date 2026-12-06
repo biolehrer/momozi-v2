@@ -2192,35 +2192,26 @@
     height: 72px;
     translate: -50% -50%;
     pointer-events: none;
-    animation: ring-sink 0.6s var(--pulse-delay, 0s) forwards;
+    animation: ring-sink 0.5s var(--pulse-delay, 0s) forwards;
   }
-  /* Puls (Wunsch des Nutzers vom 6.12.2026, Variante C „Gummi“): Der Ring holt kurz Luft (wird kleiner), dehnt sich
-     elastisch und leicht oval auf und wird ohne Halt mit wachsendem Sog in den Knoten gezogen; der Strich atmet mit
-     (PartRing, beat) */
+  /* Puls (Wunsch des Nutzers vom 6.12.2026, Variante B „weich“): ein Atemzug, der Ring dehnt sich auf und fällt ohne
+     Halt sofort in den Knoten; der Strich wird beim Aufdehnen dicker und beim Fallen dünn (PartRing, beat) */
   @keyframes ring-sink {
     0% {
       scale: 1;
       opacity: 1;
-      animation-timing-function: ease-in-out;
+      animation-timing-function: cubic-bezier(0.25, 0.75, 0.45, 1);
     }
-    12% {
-      scale: 0.94;
-      animation-timing-function: cubic-bezier(0.2, 0.8, 0.4, 1);
-    }
-    34% {
-      scale: 1.3 1.2;
-      animation-timing-function: ease-in-out;
-    }
-    43% {
-      scale: 1.22 1.28;
+    38% {
+      scale: 1.24;
       opacity: 1;
       animation-timing-function: cubic-bezier(0.3, 0.12, 0.8, 0.5);
     }
-    82% {
+    80% {
       opacity: 0.85;
     }
     100% {
-      scale: 0.45;
+      scale: 0.5;
       opacity: 0;
     }
   }
