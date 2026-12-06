@@ -319,6 +319,12 @@ body {
   min-height: 100dvh;
 }
 
+/* Seite passt auf den Bildschirm (App.svelte, checkFit): nichts zu verschieben, wie in einer App */
+html.fits,
+html.fits body {
+  overflow: hidden;
+}
+
 button,
 input,
 select,

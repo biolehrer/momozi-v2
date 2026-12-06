@@ -36,6 +36,19 @@
 
   let error = $state('')
 
+  /** Größe der Seite beobachten (auch wenn Teile nachladen, etwa „Zeichen üben“) */
+  function observeFit(el: HTMLElement) {
+    const ro = new ResizeObserver(checkFit)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }
+
+  /** passt die Seite auf den Bildschirm (höchstens 1 px darüber, Rundung)? Dann scrollt das Dokument nicht */
+  function checkFit() {
+    const root = document.documentElement
+    root.classList.toggle('fits', root.scrollHeight - window.innerHeight <= 1)
+  }
+
   onMount(() => {
     initApp().catch((e) => (error = e instanceof Error ? e.message : String(e)))
     // Tastenkürzel-Hinweise (kbd.key in app.css) auch auf Geräten zeigen, die sich nicht als Maus melden, sobald
@@ -51,9 +64,13 @@
     }
     window.addEventListener('keydown', onKey, true)
     window.addEventListener('pointerdown', onPointer, true)
+    // Seiten, deren Inhalt auf den Bildschirm passt (Üben, Zeichen …), lassen sich nicht verschieben wie eine Webseite
+    // (html.fits in app.css); wird der Inhalt länger (große Schrift, aufgeklappte Liste), scrollt sie wieder
+    window.addEventListener('resize', checkFit)
     return () => {
       window.removeEventListener('keydown', onKey, true)
       window.removeEventListener('pointerdown', onPointer, true)
+      window.removeEventListener('resize', checkFit)
     }
   })
 
@@ -106,6 +123,9 @@
   $effect(() => {
     void viewKey
     window.scrollTo(0, 0)
+    // neue Seite: erst wieder scrollen lassen, dann nachmessen, sobald sie steht
+    document.documentElement.classList.remove('fits')
+    requestAnimationFrame(() => requestAnimationFrame(checkFit))
     // Momos Hinweis gehört zur Seite, auf der er kam
     dismissMomo()
   })
@@ -140,7 +160,7 @@
 {:else if !app.ready}
   <div class="splash" role="status" aria-label="Lädt"><Logo size={88} /></div>
 {:else}
-  <div class="shell" class:nav={!focus} class:narrow>
+  <div class="shell" class:nav={!focus} class:narrow {@attach observeFit}>
     {#key viewKey}
       {#if route.path === '/toene-ueben'}
         <TonePractice />
