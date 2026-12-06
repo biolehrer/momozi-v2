@@ -154,10 +154,10 @@ export function miniScenery(unit: number, width: number, height: number): { far:
   }
 }
 
-/** Anteil einer Rolle, der in „Alle Rollen“ offen liegt: wie weit man darin ist, aber nie so wenig, dass der Titel fehlt */
+/** Anteil einer Rolle, der in „Alle Rollen“ offen liegt: wie weit man darin ist, aber immer ein Stück, das man sieht */
 export function shelfShare(done: number, total: number): number {
   if (total <= 0) return 1
-  return Math.min(1, Math.max(0.22, done / total))
+  return Math.min(1, Math.max(0.15, done / total))
 }
 
 /** weich anfahren und abbremsen (0 bis 1) */

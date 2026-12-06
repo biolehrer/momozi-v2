@@ -131,9 +131,10 @@ describe('rollRng', () => {
 })
 
 describe('shelfShare', () => {
-  it('zeigt, wie weit man ist, aber immer genug für den Titel', () => {
-    expect(shelfShare(0, 9)).toBe(0.22)
-    expect(shelfShare(1, 9)).toBe(0.22)
+  it('zeigt, wie weit man ist, aber immer ein Stück', () => {
+    expect(shelfShare(0, 9)).toBe(0.15)
+    expect(shelfShare(1, 9)).toBe(0.15)
+    expect(shelfShare(2, 9)).toBeCloseTo(0.222)
     expect(shelfShare(5, 10)).toBe(0.5)
     expect(shelfShare(12, 10)).toBe(1)
     expect(shelfShare(0, 0)).toBe(1)
