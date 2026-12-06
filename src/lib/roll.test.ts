@@ -10,11 +10,9 @@ import {
   centerOn,
   easeInOut,
   inkPath,
-  miniScenery,
   rollFrame,
   rollLayout,
   rollRng,
-  rollScenery,
   shelfShare,
   wayPoints,
 } from './roll'
@@ -79,40 +77,6 @@ describe('wayPoints und inkPath', () => {
     expect(d.endsWith(' 200 0')).toBe(true)
     expect(inkPath([])).toBe('')
     expect(inkPath([{ x: 5, y: 6 }])).toBe('M5 6')
-  })
-})
-
-describe('rollScenery', () => {
-  it('ist für dieselbe Einheit immer gleich, für andere anders', () => {
-    const l = rollLayout(9, 320, 2)
-    expect(rollScenery(2, l)).toEqual(rollScenery(2, l))
-    expect(rollScenery(3, l).far).not.toBe(rollScenery(2, l).far)
-  })
-
-  it('stellt keine Bäume unter Stationen oder das Siegel', () => {
-    for (let unit = 1; unit <= 8; unit++) {
-      const l = rollLayout(9, 320, unit)
-      for (const t of rollScenery(unit, l).trees) {
-        const x = Number(/^M(-?\d+)/.exec(t)![1])
-        for (const p of l.pts) expect(Math.abs(p.x - x)).toBeGreaterThanOrEqual(57)
-        expect(Math.abs(l.seal.x - x)).toBeGreaterThanOrEqual(69)
-      }
-    }
-  })
-
-  it('hat ab der zweiten Einheit ein Motiv zwischen zwei Stationen, die erste keins', () => {
-    expect(rollScenery(4, rollLayout(9, 320, 4)).motif).toBeNull()
-    const l = rollLayout(9, 320, 2)
-    const m = rollScenery(2, l).motif!
-    expect(m.kind).toBe('pagode')
-    expect(m.x).toBeGreaterThan(l.pts[0].x)
-    expect(m.x).toBeLessThan(l.seal.x)
-  })
-
-  it('liefert für die Übersicht zwei Hügelketten', () => {
-    const m = miniScenery(1, 300, 50)
-    expect(m.far).toMatch(/^M/)
-    expect(m.near).toMatch(/Z$/)
   })
 })
 

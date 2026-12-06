@@ -1,9 +1,9 @@
 // Lernpfad als Handrolle (views/Path.svelte): Jede Einheit ist eine quer liegende Rolle mit einer Tuschlandschaft. Man
 // sieht immer nur eine Rolle und wischt sie zur Seite; die Stationen (Lektionen und Knoten) liegen auf einem Weg, der
 // sanft auf und ab läuft, am Ende der Rolle wartet das Siegel der Einheit. Geschafft wird sie eingerollt und die
-// nächste aufgerollt. Hier steht die reine Rechenlogik dazu: Lage der Stationen, Landschaft (fest je Einheit, gleicher
-// Startwert ergibt dieselbe Rolle), Weg als weiche Kurve, Bewegung beim Auf- und Einrollen und der Anteil, den eine
-// Rolle in der Übersicht „Alle Rollen“ offen liegt. Ohne Svelte-Zustand, damit sie sich testen lässt.
+// nächste aufgerollt. Hier steht die reine Rechenlogik dazu: Lage der Stationen, Zufall mit Startwert für die
+// Landschaft (die zeichnet lib/scenery.ts), Weg als weiche Kurve, Bewegung beim Auf- und Einrollen und der Anteil, den
+// eine Rolle in der Übersicht „Alle Rollen“ offen liegt. Ohne Svelte-Zustand, damit sie sich testen lässt.
 
 export interface Pt {
   x: number
@@ -75,83 +75,6 @@ export function rollRng(seed: number): () => number {
   let s = Math.abs(Math.round(seed)) % 2147483647
   if (s === 0) s = 2147483646
   return () => (s = (s * 16807) % 2147483647) / 2147483647
-}
-
-/** Hügelkette als geschlossene Fläche bis zum unteren Rand: Höhe `base` ± `amp`, ein Hügel etwa alle `step` px */
-export function ridge(r: () => number, width: number, base: number, amp: number, step: number, height: number): string {
-  const p: [number, number][] = []
-  for (let x = -step; x <= width + step * 2; x += step) p.push([x, base + (r() - 0.5) * 2 * amp])
-  const n = (v: number) => String(Math.round(v))
-  let d = `M${n(p[0][0])} ${n(height)} L${n(p[0][0])} ${n(p[0][1])}`
-  for (let i = 1; i < p.length; i++) {
-    const [x0, y0] = p[i - 1]
-    const [x1, y1] = p[i]
-    d += ` Q${n(x0)} ${n(y0)} ${n((x0 + x1) / 2)} ${n((y0 + y1) / 2)}`
-  }
-  return `${d} L${n(p[p.length - 1][0])} ${n(height)} Z`
-}
-
-/** kleines Bild im Hintergrund, je nach Einheit: Häuser, Pagode oder Brücke (die erste Einheit hat keins) */
-export type RollMotif = 'haeuser' | 'pagode' | 'bruecke'
-
-export interface RollScenery {
-  sun: Pt & { r: number }
-  clouds: string[]
-  birds: string[]
-  /** ferne Berge, Nebel (Höhe von oben und Stärke), nahe Hügel, Boden */
-  far: string
-  mist: { y: number; h: number }
-  mid: string
-  ground: string
-  trees: string[]
-  motif: { kind: RollMotif; x: number; y: number } | null
-}
-
-/**
- * Tuschlandschaft einer Rolle: Sonne, ein paar Wolkenstriche und Vögel, ferne Berge im Nebel, nahe Hügel, Boden mit
- * kleinen Kiefern. Bäume stehen nie direkt unter einer Station oder dem Siegel, damit die Beschriftung lesbar bleibt.
- */
-export function rollScenery(unit: number, l: RollLayout): RollScenery {
-  const { width: W, height: H, pts, seal } = l
-  const r = rollRng(unit * 7919 + 17)
-  const n = (v: number) => Math.round(v)
-  const sun = { x: n(70 + r() * 200), y: n(H * 0.14), r: 15 }
-  const clouds: string[] = []
-  for (let x = 260 + r() * 200; x < W - 120; x += 380 + r() * 260) {
-    const y = H * (0.1 + r() * 0.12)
-    const w = 50 + r() * 50
-    clouds.push(`M${n(x)} ${n(y)} q${n(w / 2)} -9 ${n(w)} 0 q${n(w * 0.3)} -6 ${n(w * 0.6)} 0`)
-  }
-  const birds: string[] = []
-  for (let k = 0, x = 380 + r() * 300; k < 2 && x < W - 80; k++, x += 520 + r() * 300) {
-    const y = H * (0.12 + r() * 0.1)
-    birds.push(`M${n(x)} ${n(y)} q5 -5 9 0 q4 -5 9 0 M${n(x + 18)} ${n(y + 10)} q4 -4 7 0 q3 -4 7 0`)
-  }
-  const far = ridge(r, W, H * 0.34, H * 0.12, 100, H)
-  const mid = ridge(r, W, H * 0.66, H * 0.07, 140, H)
-  const ground = ridge(r, W, H * 0.9, H * 0.025, 180, H)
-  const trees: string[] = []
-  for (let x = 60 + r() * 60; x < W - 40; x += 110 + r() * 150) {
-    const y = H * 0.9 + r() * 6
-    const h = 10 + r() * 8
-    if (pts.some((p) => Math.abs(p.x - x) < 58) || Math.abs(seal.x - x) < 70) continue
-    trees.push(`M${n(x)} ${n(y)} v${n(-h)} M${n(x - 6)} ${n(y - h + 5)} l6 -4 6 4 M${n(x - 8)} ${n(y - h + 11)} l8 -5 8 5`)
-  }
-  const kinds: (RollMotif | null)[] = [null, 'haeuser', 'pagode', 'bruecke']
-  const kind = kinds[unit % 4] ?? null
-  const k = 2 + (unit % 3)
-  const a = pts[Math.min(k, pts.length - 1)]
-  const b = pts[Math.min(k + 1, pts.length - 1)]
-  const motif = kind && a && b ? { kind, x: n((a.x + b.x) / 2), y: n(H * 0.36) } : null
-  return { sun, clouds, birds, far, mist: { y: n(H * 0.36), h: n(H * 0.2) }, mid, ground, trees, motif }
-}
-
-/** zwei kleine Hügelketten für eine Zeile in „Alle Rollen“ (Breite `width`, Höhe `height`) */
-export function miniScenery(unit: number, width: number, height: number): { far: string; near: string } {
-  return {
-    far: ridge(rollRng(unit * 31 + 7), width, height * 0.52, height * 0.18, 60, height),
-    near: ridge(rollRng(unit * 31 + 12), width, height * 0.8, height * 0.08, 90, height),
-  }
 }
 
 /** Anteil einer Rolle, der in „Alle Rollen“ offen liegt: wie weit man darin ist, aber immer ein Stück, das man sieht */
