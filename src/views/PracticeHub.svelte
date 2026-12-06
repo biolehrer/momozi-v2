@@ -10,11 +10,14 @@
   // Die Übungen dahinter gehören zu keiner Einheit und nehmen die Akzentfarbe Siegelrot (Knöpfe, Balken, Auswahl).
   // Unter „Wiederholen“ steht, sobald sich etwas abzeichnet, welcher Bereich gerade am schwersten fällt
   // (lib/weak-areas.ts), etwa „Hören“: ein Hinweis, kein Knopf.
+  // Beim ersten Öffnen, sobald es etwas zu wiederholen gibt, erklärt Momo kurz „Wiederholen“ und dass „Zeichen üben“
+  // einen eigenen Plan hat (Hinweis „ueben“, lib/momo/hints.ts); der Knopf „Wiederholen“ bleibt scharf.
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import { course } from '../lib/course.svelte'
   import { dueSummary } from '../lib/memory'
   import { progress } from '../lib/progress.svelte'
+  import { queueMomo } from '../lib/momo/momo.svelte'
   import { go } from '../lib/router.svelte'
   import { SKILL_AREAS, weakestAreas } from '../lib/weak-areas'
   import { MediaQuery } from 'svelte/reactivity'
@@ -24,6 +27,11 @@
   const summary = $derived(dueSummary(progress.items.values(), Date.now()))
   const due = $derived(summary.words + summary.sentences)
   const hasItems = $derived(progress.items.size > 0)
+
+  $effect(() => {
+    if (!hasItems) return
+    return queueMomo(['ueben'], { spot: () => document.querySelector('.hub .review') })
+  })
 
   const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
 
