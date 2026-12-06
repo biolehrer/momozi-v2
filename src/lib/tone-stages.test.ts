@@ -1,0 +1,99 @@
+import { describe, expect, it } from 'vitest'
+import { makeRng } from './rng.ts'
+import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool } from './tone-stages.ts'
+import { pairOptions } from './tone-pairs.ts'
+
+const PAIRS = [
+  '水果|shui3 guo3',
+  '所以|suo3 yi3',
+  '老师|lao3 shi1',
+  '好吃|hao3 chi1',
+  '喜欢|xi3 huan5',
+  '朋友|peng2 you5',
+  '谢谢|xie4 xie5',
+  '学生|xue2 sheng5',
+  '中国|zhong1 guo2',
+  '不要|bu2 yao4',
+  '一起|yi4 qi3',
+  '明天|ming2 tian1',
+  '再见|zai4 jian4',
+]
+
+describe('pairStagePool', () => {
+  it('nimmt ohne Teil alle Tonpaare', () => {
+    expect(pairStagePool(PAIRS, undefined, makeRng(1))).toEqual(PAIRS)
+  })
+
+  it('übt 不 und 一 nur mit Wörtern, die damit anfangen', () => {
+    expect(pairStagePool(PAIRS, 'bu-yi', makeRng(1)).sort()).toEqual(['一起|yi4 qi3', '不要|bu2 yao4'].sort())
+  })
+
+  it('mischt geschriebene 3 + 3 mit ebenso vielen anderen Wörtern mit 3. Ton vorn', () => {
+    const pool = pairStagePool(PAIRS, 'sandhi', makeRng(2))
+    expect(pool.slice(0, 2)).toEqual(['水果|shui3 guo3', '所以|suo3 yi3'])
+    expect(pool).toHaveLength(4)
+    for (const k of pool.slice(2)) expect(['老师|lao3 shi1', '好吃|hao3 chi1', '喜欢|xi3 huan5']).toContain(k)
+  })
+
+  it('mischt leichte zweite Silben mit Wörtern, die dort einen vollen Ton haben', () => {
+    const pool = pairStagePool(PAIRS, 'neutral', makeRng(3))
+    const neutral = pool.filter((k) => k.endsWith('5'))
+    expect(neutral).toHaveLength(4)
+    expect(pool).toHaveLength(8)
+  })
+})
+
+describe('Wortpaare', () => {
+  const C = [{ words: ['买|mai3', '卖|mai4'] }, { words: ['十|shi2', '是|shi4'] }]
+  it('findet das Paar eines Worts', () => {
+    expect(contrastOf(C, '卖|mai4')).toEqual(['买|mai3', '卖|mai4'])
+    expect(contrastOf(C, '好|hao3')).toBeUndefined()
+  })
+  it('übt nur Paare, deren Wörter alle zu hören sind', () => {
+    expect(contrastRound(C, 10, makeRng(1), (k) => k !== '是|shi4').sort()).toEqual(['买|mai3', '卖|mai4'])
+  })
+})
+
+describe('markChoices', () => {
+  it('setzt das Zeichen nach den Regeln und bietet die anderen Vokale als falsch an', () => {
+    expect(markChoices('hao3')).toEqual({ right: 'hǎo', wrong: ['haǒ'] })
+    expect(markChoices('xie4')).toEqual({ right: 'xiè', wrong: ['xìe'] })
+    expect(markChoices('you3')).toEqual({ right: 'yǒu', wrong: ['yoǔ'] })
+    expect(markChoices('liu4')).toEqual({ right: 'liù', wrong: ['lìu'] })
+    expect(markChoices('gui4')).toEqual({ right: 'guì', wrong: ['gùi'] })
+    expect(markChoices('jiao1')).toEqual({ right: 'jiāo', wrong: ['jīao', 'jiaō'] })
+    expect(markChoices('lve4')).toEqual({ right: 'lüè', wrong: ['lǜe'] })
+  })
+  it('lässt Silben mit einem Vokal oder ohne Ton aus', () => {
+    expect(markChoices('ma3')).toBeNull()
+    expect(markChoices('nv3')).toBeNull()
+    expect(markChoices('men5')).toBeNull()
+  })
+  it('zieht je Schreibweise nur einen Einsilber', () => {
+    const keys = markRound(['好|hao3', '号|hao4', '马|ma3', '谢|xie4', '你们|ni3 men5'], 10, makeRng(1))
+    expect(keys).toHaveLength(2)
+    expect(keys).toContain('谢|xie4')
+  })
+})
+
+describe('markRule', () => {
+  it('nennt die Regel, die das Zeichen setzt', () => {
+    expect(markRule('hao3')).toBe('In hao steht a: Darauf kommt das Zeichen.')
+    expect(markRule('xie4')).toBe('In xie steht e: Darauf kommt das Zeichen.')
+    expect(markRule('you3')).toBe('Bei ou steht das Zeichen auf dem o.')
+    expect(markRule('gui4')).toBe('Ohne a, e oder ou steht das Zeichen auf dem letzten Vokal.')
+  })
+})
+
+describe('firstTonesFor', () => {
+  it('bietet bei 不 und 一 nur ihre möglichen Töne an', () => {
+    expect(firstTonesFor('不要|bu2 yao4')).toEqual([2, 4])
+    expect(firstTonesFor('一起|yi4 qi3')).toEqual([1, 2, 4])
+    expect(firstTonesFor('老师|lao3 shi1')).toBeUndefined()
+    for (let seed = 1; seed < 20; seed++) {
+      const opts = pairOptions([2, 4], undefined, makeRng(seed), [2, 4])
+      expect(opts).toHaveLength(4)
+      for (const o of opts) expect([2, 4]).toContain(o[0])
+    }
+  })
+})

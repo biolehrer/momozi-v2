@@ -4,6 +4,7 @@
 import type { Reviewed } from './content.ts'
 import { splitNumeric } from './pinyin.ts'
 import type { TonePairWord } from './tone-pairs.ts'
+import type { ToneUnit } from './tone-stages.ts'
 import { shuffle, type Rng } from './rng.ts'
 
 export type ToneNumber = 1 | 2 | 3 | 4 | 5
@@ -25,14 +26,20 @@ export interface ToneContrast {
 
 /** Tonänderung mit Erklärung und Beispielwörtern, deren Aufnahme die Änderung mitspricht */
 export interface ToneRule {
+  /** für die Etappen unter „Töne“ (lib/tone-stages.ts) */
+  id?: string
   title: string
   text: string
+  /** als Bild: geschriebene und gesprochene Töne nebeneinander (你好: 3 + 3 → 2 + 3) */
+  changes?: { from: ToneNumber[]; to: ToneNumber[] }[]
   examples?: string[]
 }
 
 export interface ToneFile {
   reviewed?: Reviewed
   intro: string[]
+  /** kurzer Pfad in Etappen (#/toene, lib/tone-stages.ts) */
+  units?: ToneUnit[]
   tones: ToneInfo[]
   /** wo das Tonzeichen steht */
   marks?: string[]

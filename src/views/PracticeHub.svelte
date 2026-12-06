@@ -112,7 +112,7 @@
             ><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span
           >
           <span class="tile-title">Töne</span>
-          <span class="tile-sub">{data.tones.pairs?.length ? 'Erklärung, Hörübung und Tonpaare' : 'Erklärung und Hörübung'}</span>
+          <span class="tile-sub">{data.tones.units?.length ? 'Kurze Etappen mit Tonkurven und Hörübungen' : 'Erklärung und Hörübung'}</span>
         </button>
       {/if}
       <button class="tile hue-8" onclick={() => go('/zeichen')}>

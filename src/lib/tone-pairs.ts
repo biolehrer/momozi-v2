@@ -139,8 +139,14 @@ export function enoughOptions(answer: PairTones, near?: NearTones): boolean {
  * Silbe (bevorzugt der am häufigsten verwechselte Ton) und eine beliebige. So muss man auf beide Silben hören. Bei einem
  * leichten Ende hat auch eine Alternative ein leichtes Ende, damit „leicht“ die Antwort nicht verrät.
  */
-export function pairOptions(answer: PairTones, near: NearTones | undefined, rng: Rng): PairTones[] {
-  let pool = pairCandidates(answer, near)
+export function pairOptions(
+  answer: PairTones,
+  near: NearTones | undefined,
+  rng: Rng,
+  /** nur diese Töne auf der ersten Silbe anbieten (Etappe „不 und 一“: 不 nur bù/bú, 一 nur yī/yí/yì) */
+  firstTones?: readonly ToneNumber[],
+): PairTones[] {
+  let pool = pairCandidates(answer, near).filter((p) => !firstTones || firstTones.includes(p[0]))
   const take = (list: PairTones[], prefer?: (p: PairTones) => boolean): PairTones | undefined => {
     const preferred = prefer ? list.filter(prefer) : []
     const from = preferred.length ? preferred : list
@@ -194,6 +200,8 @@ export function pairRound(
   rng: Rng,
   usable: (key: string) => boolean = () => true,
   weight: (key: string) => number = () => 1,
+  /** so viele Wörter braucht eine Tonfolge mindestens, um dranzukommen (kleine Etappen unter „Töne“: 1) */
+  minPattern = MIN_PATTERN_WORDS,
 ): string[] {
   const byPattern = new Map<string, string[]>()
   for (const k of new Set(pool)) {
@@ -202,7 +210,7 @@ export function pairRound(
     const id = t.join('+')
     byPattern.set(id, [...(byPattern.get(id) ?? []), k])
   }
-  const queues = shuffle([...byPattern.values()].filter((q) => q.length >= MIN_PATTERN_WORDS), rng).map((q) =>
+  const queues = shuffle([...byPattern.values()].filter((q) => q.length >= minPattern), rng).map((q) =>
     weightedShuffle(q, rng, weight),
   )
   const out: string[] = []

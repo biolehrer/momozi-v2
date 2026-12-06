@@ -41,7 +41,7 @@ function valid() {
       { tone: 5, title: 'Neutraler Ton', mark: 'a', text: 'leicht', examples: ['你们|ni3 men5'] },
     ],
     contrasts: [{ words: ['买|mai3', '卖|mai4'] }],
-    rules: [{ title: 'Zwei 3. Töne', text: '你好 klingt ní hǎo.', examples: ['你好|ni3 hao3'] }],
+    rules: [{ title: 'Zwei 3. Töne', text: '你好 klingt ní hǎo.', examples: ['你好|ni3 hao3'] }] as { id?: string; title: string; text: string; examples: string[] }[],
     practice: [
       '他|ta1', '书|shu1', '喝|he1', '三|san1', '天|tian1',
       '人|ren2', '茶|cha2', '学|xue2', '十|shi2', '和|he2',
@@ -131,5 +131,34 @@ describe('Inhaltsprüfung Töne', () => {
     expect(problems).toContain('near braucht je Silbe eine Liste anderer Töne')
     expect(problems).toContain('zu wenige Alternativen')
     expect(problems).toContain('nur 7 Tonfolgen mit mindestens 3 Wörtern')
+  })
+
+  it('Etappen: gültige Verweise, genug Aufgaben, alle Töne und Tonänderungen kommen vor', () => {
+    const stage = { id: 'vier-toene', title: 'Die Töne', glyph: 'ā á', goal: 'Hören.', tones: [1, 2, 3, 4, 5], rules: ['zwei-dritte'], drill: 'tones' }
+    const withUnits = (stages: object[]) => {
+      const d = valid()
+      d.rules = [{ id: 'zwei-dritte', ...d.rules[0] }]
+      return { ...d, units: [{ id: 'toene', title: 'Töne', text: 'Kurz.', stages }] }
+    }
+    expect(checkTones('t', withUnits([stage]), words, TODAY).problems).toEqual([])
+    expect(checkTones('t', withUnits([stage]), words, TODAY).summary).toContain('1 Etappen')
+    const problems = checkTones(
+      't',
+      withUnits([
+        { ...stage, tones: [1, 2, 3, 4], rules: ['gibt-es-nicht'] },
+        { ...stage, id: 'b', drill: 'raten' },
+        { ...stage, id: 'c', drill: 'contrast', contrasts: true },
+        { ...stage, id: 'd', pool: 'neutral' },
+      ]),
+      words,
+      TODAY,
+    ).problems.join('\n')
+    expect(problems).toContain('keine Tonänderung mit id "gibt-es-nicht"')
+    expect(problems).toContain('Etappe „b“: drill muss')
+    expect(problems).toContain('Etappe „c“: weniger als 3 Wortpaare')
+    expect(problems).toContain('Etappe „d“: pool nur bei drill „pairs“')
+    const missing = checkTones('t', withUnits([{ ...stage, tones: [1, 2, 3, 4], rules: [] }]), words, TODAY).problems.join('\n')
+    expect(missing).toContain('Der neutrale Ton kommt in keiner Etappe vor')
+    expect(missing).toContain('Die Tonänderung „zwei-dritte“ kommt in keiner Etappe vor')
   })
 })

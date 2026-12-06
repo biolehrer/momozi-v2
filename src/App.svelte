@@ -16,7 +16,6 @@
   import { go, route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
   import Aussprache from './views/Aussprache.svelte'
-  import Characters from './views/Characters.svelte'
   import ClipExample from './views/clips/ClipExample.svelte'
   import ClipsHome from './views/clips/ClipsHome.svelte'
   import Exam from './views/Exam.svelte'
@@ -33,6 +32,8 @@
   import Story from './views/Story.svelte'
   import Syllabus from './views/Syllabus.svelte'
   import TonePractice from './views/TonePractice.svelte'
+  import ToneArea from './views/tones/ToneArea.svelte'
+  import ToneStage from './views/tones/ToneStage.svelte'
 
   let error = $state('')
 
@@ -78,7 +79,7 @@
   const narrow = $derived(['/einstellungen', '/speicher', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
   /**
    * Lektion, Training, Wiederholung, Runde zu einer Grammatikregel, Einstufungstest, Meisterprüfung, Abschlusstest, Geschichte,
-   * Gespräch, Hörübung Töne, eine Etappe unter „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines
+   * Gespräch, Hörübung Töne, eine Etappe unter „Töne“ oder „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines
    * Zeichen-Knotens im Pfad) und freies Zeichnen, ein Clip mit echten Sprechern, die Erklärkarte des Knotens
    * „Aussprache“: Vollbild ohne Tab-Leiste
    */
@@ -91,6 +92,7 @@
       '/meistern',
       '/pruefung',
       '/toene-ueben',
+      '/toene/etappe',
       '/pinyin/etappe',
       '/geschichte',
       '/gespraech',
@@ -164,6 +166,8 @@
     {#key viewKey}
       {#if route.path === '/toene-ueben'}
         <TonePractice />
+      {:else if route.path === '/toene/etappe'}
+        <ToneStage />
       {:else if route.path === '/pinyin/etappe'}
         <PinyinStage />
       {:else if route.path === '/geschichte' || route.path === '/gespraech' || route.path === '/podcast'}
@@ -190,9 +194,9 @@
       {:else if route.path === '/grammatik'}
         <!-- Unterseite von „Üben“: Grammatik nachlesen und üben -->
         <GrammarList />
-      {:else if route.path === '/toene'}
+      {:else if route.path === '/toene' || route.path === '/toene/uebersicht'}
         <!-- Unterseite von „Üben“ -->
-        <Characters />
+        <ToneArea />
       {:else if route.path === '/pinyin' || route.path === '/pinyin/tabelle'}
         <PinyinArea />
       {:else if route.path === '/clips'}

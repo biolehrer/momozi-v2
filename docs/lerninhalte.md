@@ -17,7 +17,7 @@ So sind Lektionen, Sätze, Grammatik und Aussprache in Momozì 2 aufgebaut, wie 
 | `content/hsk<N>/word-parts.json` | Zerlegung von Wörtern aus mehreren Zeichen für die Karte „Neues Wort“ (你好 → 你 du + 好 gut), siehe „word-parts.json“ |
 | `content/hsk<N>/recap.json` | Abschluss jeder Einheit: das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ mit Beispielsätzen, siehe „recap.json“ |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter), siehe „Zusatzwortschatz“ |
-| `content/toene.json` | Seite „Töne“ im Tab „Üben“: Erklärung der Töne, Wortpaare, Tonänderungen, Wörter für die Hörübungen (einzelne Töne und Tonpaare) |
+| `content/toene.json` | Bereich „Töne“ im Tab „Üben“: kurzer Pfad in Etappen, Erklärung der Töne, Wortpaare, Tonänderungen, Wörter für die Hörübungen (einzelne Töne und Tonpaare) |
 | `content/pinyin.json` | Bereich „Pinyin üben“ im Tab „Üben“: Etappen mit Aussprachehilfen und Hörübungen, siehe „pinyin.json“ |
 | `content/momo.json` | Momos Hinweise: kurze Erklärungen, wenn in der App etwas zum ersten Mal drankommt, siehe „momo.json“ |
 | `content/aussprache.json` | Erklärkarte des freiwilligen Knotens „Aussprache“ vor Lektion 1: Pinyin und Töne kurz erklärt, zum Anhören, siehe „aussprache.json“ |
@@ -368,16 +368,20 @@ Die HSK-Stufen bestimmen Reihenfolge und Umfang. Manche Szenen brauchen trotzdem
 
 ## toene.json
 
-Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und geübt; daneben steht „Zeichen üben“. In den Lektionen stehen nur die konkreten Regeln am Beispiel der Wörter, die gerade dran sind (etwa warum 你好 ní hǎo klingt).
+Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und geübt (`src/views/tones/`). In den Lektionen stehen nur die konkreten Regeln am Beispiel der Wörter, die gerade dran sind (etwa warum 你好 ní hǎo klingt).
+
+Der Bereich hat zwei Reiter wie „Pinyin üben“ (Wunsch des Nutzers vom 6.12.2026: Töne und Pinyin auf den heutigen Stand bringen, statt einer langen Textseite): **Lernen** (`#/toene`), ein kurzer Pfad in Etappen (`units`, Zeichnung `src/components/StagePath.svelte`, gemeinsam mit „Pinyin üben“), und **Übersicht** (`#/toene/uebersicht`), alles auf einer Seite zum Nachschlagen mit den freien Hörübungen. Eine Etappe (`#/toene/etappe?id=…`) zeigt nur ihren Teil: Töne mit großer Tonkurve auf den fünf Tonhöhen nach Chao (ein Punkt läuft beim Anhören mit), Wortpaare, Tonänderungen mit Bild (geschriebene und gesprochene Töne nebeneinander), wo das Tonzeichen steht, typische Fehler. Danach übt sie in einer Runde (`#/toene-ueben?etappe=…`, Rechenlogik `src/lib/tone-stages.ts`), die die Etappe abhakt (meta `toene-etappen`) und zur nächsten führt. Runden (`drill`): `tones` einzelne Töne, `contrast` ein Wort eines Wortpaars hören und wählen, `pairs` Tonpaare, mit `pool` nur ein Teil (`neutral` leichte zweite Silbe, `sandhi` geschrieben zwei 3. Töne, `bu-yi` Wörter mit 不 oder 一 vorn, dort als Antwort nur deren mögliche Töne), `marks` „Wo steht das Tonzeichen?“ (Silbe und Ton gegeben, die richtige Schreibweise aus zwei oder drei wählen; braucht keinen Ton). Füllwörter mischen sich gleich oft dazu, damit nicht immer dieselbe Antwort richtig ist.
 
 ```json
 { "reviewed": { "by": "Claude", "date": "2026-11-28" },
   "intro": ["Im Chinesischen trägt jede Silbe …"],
+  "units": [ { "id": "aenderungen", "title": "Tonänderungen", "text": "…",
+    "stages": [ { "id": "bu-yi", "title": "不 und 一", "glyph": "不一", "goal": "…", "rules": ["bu", "yi"], "drill": "pairs", "pool": "bu-yi" } ] } ],
   "tones": [ { "tone": 1, "title": "1. Ton", "mark": "ā", "text": "hoch und gleichbleibend …", "examples": ["他|ta1", "书|shu1"] } ],
   "marks": ["Auf a oder e, wenn eines davon in der Silbe ist: hǎo, xiè, mài."],
   "pitfalls": ["Die Satzmelodie darf die Töne nicht überdecken. …"],
   "contrasts": [ { "words": ["买|mai3", "卖|mai4"] } ],
-  "rules": [ { "title": "Zwei 3. Töne", "text": "… 你好 klingt ní hǎo …", "examples": ["你好|ni3 hao3"] } ],
+  "rules": [ { "id": "zwei-dritte", "title": "Zwei 3. Töne", "text": "… 你好 klingt ní hǎo …", "changes": [ { "from": [3, 3], "to": [2, 3] } ], "examples": ["你好|ni3 hao3"] } ],
   "practice": ["八|ba1", "茶|cha2", "好|hao3", "是|shi4"],
   "pairs": [
     { "w": "大学|da4 xue2", "audio": [ { "h": "ee03bb60", "near": [[], [3]] }, { "h": "51f5dd8f" } ] }
@@ -387,6 +391,7 @@ Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und geübt; daneb
 - `tones`: die vier Töne und der neutrale Ton (`tone` 5), jeder genau einmal, mit Beispielwörtern zum Anhören. Spielt ein Beispiel, läuft auf der Tonkurve der Karte ein Punkt mit, solange die Stimme klingt (ohne die Stille am Rand der Aufnahme, `contourMotion` in `src/lib/tones.ts`); beim neutralen Ton tippt der Punkt einmal an, wenn die leichte Silbe kommt. Bei „Bewegung reduzieren“ bleibt die Kurve still.
 - `contrasts`: Wortpaare, die sich nur im Ton unterscheiden (Abschnitt „Hör den Unterschied“). `rules`: Tonänderungen mit Beispielen, deren Aufnahme die Änderung mitspricht.
 - `marks` und `pitfalls` (optional): wo das Tonzeichen steht, typische Fehler.
+- `units` (optional): Teile des Pfads mit Etappen. Eine Etappe hat `id`, `title`, `glyph` (höchstens 5 Zeichen), `goal` (höchstens 90), optional `intro` und `examples`, und zeigt `tones` (Töne 1–5), `contrasts`, `rules` (ids aus `rules`), `marks` oder `pitfalls`; `drill` und `pool` wie oben. Jede Tonänderung in `rules` braucht dafür eine `id`; `changes` (optional) zeichnet sie als Bild, je 2 oder 3 Silben vorher (`from`) und nachher (`to`).
 - `practice`: einsilbige Wörter im 1. bis 4. Ton für die Hörübung (`#/toene-ueben`). Eine Runde nimmt 10 Wörter mit Aufnahme, die Töne möglichst gleich oft; falsch erkannte Wörter kommen am Ende der Runde noch einmal. Die Hörübung zählt für die Tagesserie, gibt aber keine XP.
 - `pairs` (optional): zweisilbige Wörter für die Hörübung „Tonpaare“ (`#/toene-ueben?art=paare`, Rechenlogik in `src/lib/tone-pairs.ts`). Ein Wort erklingt, man wählt aus vier Möglichkeiten die gehörte Tonfolge (Tonkurven, Pinyin mit diesen Tönen, „3 + 1“). Ablauf, Ergebnis, Tagesserie und Wiederholung falscher Wörter wie bei den einzelnen Tönen; gezählt wird je Silbe. `audio` nennt die Aufnahmen, deren Töne eindeutig zu hören sind: `h` ist der Inhalts-Hash im Dateinamen (eine neue Aufnahme hat einen neuen Hash und gilt erst nach erneuter Messung), `near` je Silbe Töne, die in dieser Aufnahme fast gleich klingen und deshalb nicht als falsche Möglichkeit kommen. Die Liste schreibt `node scripts/speech/tone-pairs.ts --audio <Audiodatenbank> --write` (siehe unten), nicht die Hand.
 
@@ -489,7 +494,7 @@ Beim allerersten Öffnen stellt Momo sich kurz vor (`hallo`), damit er nicht üb
 
 ## Inhaltsprüfung
 
-`npm run check:content` prüft alle Dateien unter `content/`. Abschnitt „Töne“ (`scripts/content/tone-rules.ts`): Alle Wörter stehen in einer Wortliste oder in `extra-words.json`; Beispiele eines Tons sind einsilbige Wörter in genau diesem Ton (beim neutralen Ton Wörter mit einer leichten Silbe nach der ersten); Wortpaare (`contrasts`) klingen bis auf den Ton gleich und haben verschiedene Töne; die Hörübung hat nur einsilbige Wörter im 1. bis 4. Ton, keine doppelten und mindestens 5 je Ton. Tonpaare (`pairs`): nur zweisilbige Wörter, die `pairEligible` zulässt, keine doppelten, jedes mit mindestens einer Aufnahme; `h` ist ein Inhalts-Hash aus 8 Hexziffern, `near` hat je Silbe eine Liste anderer Töne und lässt genug Möglichkeiten übrig; mindestens 8 Tonfolgen mit je mindestens 3 Wörtern. Abschnitt „Momos Hinweise“ (`scripts/content/momo-rules.ts`): die Regeln aus dem Abschnitt „momo.json“. Abschnitt „Lernpfad“:
+`npm run check:content` prüft alle Dateien unter `content/`. Abschnitt „Töne“ (`scripts/content/tone-rules.ts`): Alle Wörter stehen in einer Wortliste oder in `extra-words.json`; Beispiele eines Tons sind einsilbige Wörter in genau diesem Ton (beim neutralen Ton Wörter mit einer leichten Silbe nach der ersten); Wortpaare (`contrasts`) klingen bis auf den Ton gleich und haben verschiedene Töne; die Hörübung hat nur einsilbige Wörter im 1. bis 4. Ton, keine doppelten und mindestens 5 je Ton. Tonpaare (`pairs`): nur zweisilbige Wörter, die `pairEligible` zulässt, keine doppelten, jedes mit mindestens einer Aufnahme; `h` ist ein Inhalts-Hash aus 8 Hexziffern, `near` hat je Silbe eine Liste anderer Töne und lässt genug Möglichkeiten übrig; mindestens 8 Tonfolgen mit je mindestens 3 Wörtern. Etappen (`units`): eindeutige ids, nur bekannte Felder, `drill` und `pool` aus den erlaubten Werten, Verweise auf Töne und Tonänderungen, die es gibt, mindestens 6 Aufgaben je Runde (bei „Hör den Unterschied“ mindestens 3 Wortpaare); zusammen kommen alle Töne und alle Tonänderungen vor, und jede Tonänderung hat eine `id`. Abschnitt „Momos Hinweise“ (`scripts/content/momo-rules.ts`): die Regeln aus dem Abschnitt „momo.json“. Abschnitt „Lernpfad“:
 
 - Form: erlaubte Felder, IDs in Kleinbuchstaben mit Bindestrich, Pflichtfelder, Satzzeichen, Symbole der Einheiten (`icon`) aus `src/lib/icons.ts`, Länge der Lernziele (`goal` einer Lektion höchstens 130, einer Einheit höchstens 160 Zeichen).
 - Sätze: Die Wörter ergeben genau die Zeichen; jedes Wort steht in einer Wortliste. `spoken` passt Silbe für Silbe zu den Wörtern; jeder Ton ist der Grundton, der neutrale Ton, eine belegte Lesung oder eine erlaubte Tonänderung (3.-Ton-Sandhi vor einem 3. Ton oder bei Verdopplung, 一 und 不 vor dem folgenden Ton). Satzzeichen in `spoken` passen zu `zh`. `alt` nutzt dieselben Wörter in anderer Folge.

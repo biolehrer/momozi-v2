@@ -5,18 +5,34 @@
 // Tonpaare (pairs): zweisilbige Wörter ohne schwankende Lesung (pairEligible), je Aufnahme ein Inhalts-Hash; Töne, die
 // eine Aufnahme nicht klar unterscheidet (near), dürfen der Übung nicht die Alternativen nehmen (enoughOptions). Ob die
 // Aufnahmen eindeutig sind, misst scripts/speech/tone-pairs.ts (braucht die Audiodatenbank, läuft nicht im CI).
+// Etappen (units, lib/tone-stages.ts): Jede zeigt Töne, Wortpaare, Tonänderungen oder Tonzeichen, die es in der Datei
+// gibt, und übt sie in einer Runde, für die genug Wörter da sind. Zusammen kommen alle Töne und Tonänderungen vor, damit
+// der Pfad nichts auslässt, was die Übersicht erklärt. Kurze Texte wie unter „Pinyin üben“.
 import { enoughOptions, MIN_PATTERN_WORDS, pairEligible, pairTones, type PairTones } from '../../src/lib/tone-pairs.ts'
+import { makeRng } from '../../src/lib/rng.ts'
+import { DRILL_KINDS, markRound, PAIR_POOLS, pairStagePool, type PairPool, type ToneDrillKind } from '../../src/lib/tone-stages.ts'
 import { singleTone, syllablesOfKey, toneless, toneOfSyllable, type ToneNumber } from '../../src/lib/tones.ts'
 import type { Word } from '../../src/lib/types.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
-const FIELDS = new Set(['reviewed', 'intro', 'tones', 'marks', 'pitfalls', 'contrasts', 'rules', 'practice', 'pairs'])
+const FIELDS = new Set(['reviewed', 'intro', 'units', 'tones', 'marks', 'pitfalls', 'contrasts', 'rules', 'practice', 'pairs'])
 const PAIR_FIELDS = new Set(['w', 'audio'])
 const PAIR_AUDIO_FIELDS = new Set(['h', 'near'])
 /** so viele Tonfolgen müssen genug Wörter für die Runden haben (MIN_PATTERN_WORDS), damit die Übung abwechselt */
 const MIN_PAIR_PATTERNS = 8
 const TONE_FIELDS = new Set(['tone', 'title', 'mark', 'text', 'examples'])
-const RULE_FIELDS = new Set(['title', 'text', 'examples'])
+const RULE_FIELDS = new Set(['id', 'title', 'text', 'changes', 'examples'])
+const UNIT_FIELDS = new Set(['id', 'title', 'text', 'stages'])
+const STAGE_FIELDS = new Set(['id', 'title', 'glyph', 'goal', 'intro', 'examples', 'tones', 'contrasts', 'rules', 'marks', 'pitfalls', 'drill', 'pool'])
+/** Längen wie unter „Pinyin üben“ (pinyin-rules.ts) */
+const MAX_GLYPH = 5
+const MAX_GOAL = 90
+const MAX_UNIT_TEXT = 60
+const MAX_STAGE_INTRO = 200
+/** so viele Aufgaben muss eine Etappe mindestens stellen können */
+const MIN_STAGE_ITEMS = 6
+/** so viele Wortpaare braucht die Runde „Hör den Unterschied“ */
+const MIN_STAGE_CONTRASTS = 3
 /** mindestens so viele Übungswörter je Ton */
 const MIN_PRACTICE_PER_TONE = 5
 
@@ -93,13 +109,30 @@ export function checkTones(file: string, data: unknown, words: ReadonlyMap<strin
 
   // Tonänderungen
   const rules = list('rules', data.rules)
+  const ruleIds = new Set<string>()
   rules.forEach((r, i) => {
     const label = `rules[${i}]`
     if (!isObject(r)) return p(`${label}: Objekt erwartet`)
     for (const k of Object.keys(r)) if (!RULE_FIELDS.has(k)) p(`${label}: unbekanntes Feld „${k}“`)
+    if (r.id !== undefined) {
+      if (typeof r.id !== 'string' || !/^[a-z0-9-]+$/.test(r.id)) p(`${label}: id enthält mehr als a–z, 0–9 und -`)
+      else if (ruleIds.has(r.id)) p(`${label}: id „${r.id}“ doppelt`)
+      else ruleIds.add(r.id)
+    }
     checkGermanText(`${label}.title`, r.title).forEach(p)
     checkGermanText(`${label}.text`, r.text).forEach(p)
     if (r.examples !== undefined) for (const k of list(`${label}.examples`, r.examples)) known(label, k)
+    // Bild der Tonänderung: gleich viele Silben (2 oder 3) vorher und nachher, Töne 1–5, und es ändert sich etwas
+    if (r.changes !== undefined)
+      list(`${label}.changes`, r.changes).forEach((c, j) => {
+        const cl = `${label}.changes[${j}]`
+        const tones = (v: unknown) => Array.isArray(v) && v.length >= 2 && v.length <= 3 && v.every((t) => [1, 2, 3, 4, 5].includes(t as number))
+        if (!isObject(c) || !tones(c.from) || !tones(c.to)) return p(`${cl}: from und to brauchen je 2 oder 3 Töne (1–5)`)
+        const from = c.from as number[]
+        const to = c.to as number[]
+        if (from.length !== to.length) p(`${cl}: from und to haben verschieden viele Silben`)
+        else if (from.join() === to.join()) p(`${cl}: from und to sind gleich`)
+      })
   })
 
   // Hörübung
@@ -166,8 +199,80 @@ export function checkTones(file: string, data: unknown, words: ReadonlyMap<strin
     pairSummary = `, ${pairs.length} Wörter für Tonpaare in ${perPattern.size} Tonfolgen`
   }
 
+  // Etappen
+  let stageCount = 0
+  if (data.units !== undefined) {
+    const pairKeys = Array.isArray(data.pairs) ? data.pairs.flatMap((e) => (isObject(e) && typeof e.w === 'string' ? [e.w] : [])) : []
+    const shownTones = new Set<number>()
+    const shownRules = new Set<string>()
+    const stageIds = new Set<string>()
+    const short = (label: string, v: unknown, max: number) => {
+      if (typeof v === 'string' && [...v].length > max) p(`${label}: länger als ${max} Zeichen`)
+    }
+    list('units', data.units).forEach((u, ui) => {
+      const ul = `units[${ui}]`
+      if (!isObject(u)) return p(`${ul}: Objekt erwartet`)
+      for (const k of Object.keys(u)) if (!UNIT_FIELDS.has(k)) p(`${ul}: unbekanntes Feld „${k}“`)
+      if (typeof u.id !== 'string' || !/^[a-z0-9-]+$/.test(u.id)) p(`${ul}: id fehlt oder enthält mehr als a–z, 0–9 und -`)
+      checkGermanText(`${ul}.title`, u.title).forEach(p)
+      checkGermanText(`${ul}.text`, u.text).forEach(p)
+      short(`${ul}.text`, u.text, MAX_UNIT_TEXT)
+      const stages = list(`${ul}.stages`, u.stages)
+      if (!stages.length) p(`${ul}: keine Etappen`)
+      stages.forEach((st, si) => {
+        const sl0 = `${ul}.stages[${si}]`
+        if (!isObject(st)) return p(`${sl0}: Objekt erwartet`)
+        stageCount++
+        for (const k of Object.keys(st)) if (!STAGE_FIELDS.has(k)) p(`${sl0}: unbekanntes Feld „${k}“`)
+        const id = st.id
+        if (typeof id !== 'string' || !/^[a-z0-9-]+$/.test(id)) p(`${sl0}: id fehlt oder enthält mehr als a–z, 0–9 und -`)
+        else if (stageIds.has(id)) p(`${sl0}: id „${id}“ doppelt`)
+        else stageIds.add(id)
+        const sl = typeof id === 'string' ? `Etappe „${id}“` : sl0
+        for (const f of ['title', 'glyph', 'goal']) checkGermanText(`${sl}.${f}`, st[f]).forEach(p)
+        if (st.intro !== undefined) checkGermanText(`${sl}.intro`, st.intro).forEach(p)
+        if (typeof st.glyph === 'string' && [...st.glyph].length > MAX_GLYPH) p(`${sl}: glyph länger als ${MAX_GLYPH} Zeichen`)
+        short(`${sl}.goal`, st.goal, MAX_GOAL)
+        short(`${sl}.intro`, st.intro, MAX_STAGE_INTRO)
+        if (st.examples !== undefined) for (const k of list(`${sl}.examples`, st.examples)) known(`${sl}.examples`, k)
+        if (st.tones !== undefined)
+          for (const t of list(`${sl}.tones`, st.tones)) {
+            if (![1, 2, 3, 4, 5].includes(t as number)) p(`${sl}.tones: ${JSON.stringify(t)} ist kein Ton (1–5)`)
+            else shownTones.add(t as number)
+          }
+        if (st.rules !== undefined)
+          for (const r of list(`${sl}.rules`, st.rules)) {
+            if (typeof r !== 'string' || !ruleIds.has(r)) p(`${sl}.rules: keine Tonänderung mit id ${JSON.stringify(r)}`)
+            else shownRules.add(r)
+          }
+        for (const f of ['contrasts', 'marks', 'pitfalls'])
+          if (st[f] !== undefined && typeof st[f] !== 'boolean') p(`${sl}.${f}: true oder false erwartet`)
+        if (st.marks && !Array.isArray(data.marks)) p(`${sl}: zeigt Tonzeichen, aber marks fehlt`)
+        if (st.pitfalls && !Array.isArray(data.pitfalls)) p(`${sl}: zeigt typische Fehler, aber pitfalls fehlt`)
+        const drill = st.drill as ToneDrillKind
+        if (!DRILL_KINDS.includes(drill)) return p(`${sl}: drill muss ${DRILL_KINDS.join(', ')} sein`)
+        if (st.pool !== undefined && (drill !== 'pairs' || !PAIR_POOLS.includes(st.pool as PairPool)))
+          p(`${sl}: pool nur bei drill „pairs“, und nur ${PAIR_POOLS.join(', ')}`)
+        // genug Aufgaben für eine Runde
+        let items = 0
+        if (drill === 'tones') items = practice.filter((k) => typeof k === 'string' && singleTone(k) && singleTone(k) !== 5).length
+        if (drill === 'contrast') {
+          if (!st.contrasts) p(`${sl}: Die Runde „Hör den Unterschied“ braucht contrasts: true`)
+          if (contrasts.length < MIN_STAGE_CONTRASTS) p(`${sl}: weniger als ${MIN_STAGE_CONTRASTS} Wortpaare`)
+          items = contrasts.length * 2
+        }
+        if (drill === 'pairs') items = pairStagePool(pairKeys, st.pool as PairPool | undefined, makeRng(1)).length
+        if (drill === 'marks') items = markRound(practice.filter((k): k is string => typeof k === 'string'), MIN_STAGE_ITEMS, makeRng(1)).length
+        if (items < MIN_STAGE_ITEMS) p(`${sl}: nur ${items} Aufgaben für die Runde (mindestens ${MIN_STAGE_ITEMS})`)
+      })
+    })
+    for (const t of seen) if (!shownTones.has(t)) p(`units: Der ${t === 5 ? 'neutrale Ton' : `${t}. Ton`} kommt in keiner Etappe vor`)
+    for (const r of ruleIds) if (!shownRules.has(r)) p(`units: Die Tonänderung „${r}“ kommt in keiner Etappe vor`)
+    for (const [i, r] of rules.entries()) if (isObject(r) && r.id === undefined) p(`rules[${i}]: id fehlt (für die Etappen)`)
+  }
+
   return {
-    summary: `${seen.size} Töne, ${contrasts.length} Wortpaare, ${rules.length} Tonänderungen, ${practice.length} Wörter für die Hörübung${pairSummary}`,
+    summary: `${stageCount ? `${stageCount} Etappen, ` : ''}${seen.size} Töne, ${contrasts.length} Wortpaare, ${rules.length} Tonänderungen, ${practice.length} Wörter für die Hörübung${pairSummary}`,
     problems,
   }
 }
