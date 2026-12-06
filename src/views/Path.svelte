@@ -103,7 +103,7 @@
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/scenery'
   import { centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/roll'
-  import { GROW_S, JOIN_S, SINK_S, WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
+  import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
 
   const data = course.data!
 
@@ -148,8 +148,18 @@
   const timeline = returnTimeline(fresh)
   /** Reihenfolge der neu gegangenen Abschnitte: einer nach dem anderen */
   const walkOrder = new Map([...fresh.walked].map((id, k) => [id, k]))
-  untrack(() => rememberPath(snapshot()))
-  onDestroy(() => rememberPath(snapshot()))
+  /**
+   * Gibt es etwas zu bewegen, wartet es, bis der Pfad wirklich zu sehen ist (Wunsch des Nutzers vom 6.12.2026: die
+   * Animation lief sonst schon, bevor man zurück war): Bis dahin stehen alle Bewegungen der Rolle still (.held), und
+   * als gesehen gilt der neue Stand erst, wenn sie losgehen. Verlässt man den Pfad vorher, kommt sie beim nächsten Mal.
+   */
+  const moving = hasChanges(fresh)
+  let held = $state(moving)
+  let played = !moving
+  if (!moving) untrack(() => rememberPath(snapshot()))
+  onDestroy(() => {
+    if (played) rememberPath(snapshot())
+  })
 
   /** Stufen mit ihren Einheiten (in Pfad-Reihenfolge) */
   const units = unitStepsOf(data.steps)
@@ -774,12 +784,65 @@
     if (placed || !layout || !strip) return
     placed = true
     untrack(() =>
-      tick().then(() => {
+      tick().then(async () => {
+        if (held) {
+          // schon an die Stelle, an der es losgeht; bewegt wird erst, wenn man den Pfad sieht
+          prePlace()
+          await pathVisible()
+          if (destroyed) return
+          rememberPath(snapshot())
+          played = true
+          held = false
+        }
         place()
         startPaint()
       }),
     )
   })
+  let destroyed = false
+  onDestroy(() => (destroyed = true))
+
+  /**
+   * Der Pfad ist zu sehen: Seite im Vordergrund, kein Hinweis von Momo darüber, und zwei Bilder sind gezeichnet (nach dem
+   * Zurückkommen aus einer Lektion, nach einem Neuladen der App und auf langsamen Geräten)
+   */
+  function pathVisible(): Promise<void> {
+    return new Promise((done) => {
+      const timer = setInterval(check, 100)
+      function check() {
+        if (destroyed) return finish()
+        if (document.visibilityState !== 'visible' || momo.open) return
+        finish()
+      }
+      function finish() {
+        clearInterval(timer)
+        requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(done, 150)))
+      }
+      check()
+    })
+  }
+
+  /** Stellung vor dem Losgehen: so, wie place() beginnt, aber ohne Zeitgeber */
+  function prePlace() {
+    if (!strip || !view || !layout) return
+    const ci = closing ? view.steps.findIndex((s) => s.id === closing) : -1
+    const at = ci >= 0 ? layout.pts[ci] : undefined
+    if (at) {
+      momoFrom = at
+      strip.scrollLeft = centerOn(at.x, strip.clientWidth, OFF)
+      return
+    }
+    if (finaleUnit) {
+      strip.scrollLeft = strip.scrollWidth
+      return
+    }
+    const steps = view.steps
+    const from = inkFrom >= 0 && curIndex > 0 && fresh.popped === steps[curIndex]?.id ? layout.pts[Math.max(0, inkFrom - 1)] : null
+    if (from && !reduce()) {
+      momoFrom = from
+      strip.scrollLeft = centerOn(from.x, strip.clientWidth, OFF)
+    } else strip.scrollLeft = centerOn(focusX(sel), strip.clientWidth, OFF)
+  }
   function place() {
     if (!strip || !view || !layout) return
     // gerade ganz geschaffte Station: erst bei ihr stehen, bis sie sich geschlossen hat; dann hüpft Momo weiter (oder die
@@ -965,7 +1028,7 @@
           {@const L = layout}
           {@const S = scenery}
           {@const recap = data.recaps.get(view.id)}
-          <div class="paper" bind:this={paper} style:width="{L.width}px" style:height="{L.height + 2 * EDGE}px">
+          <div class="paper" class:held bind:this={paper} style:width="{L.width}px" style:height="{L.height + 2 * EDGE}px">
             <svg class="scene" width={L.width} height={L.height} viewBox="0 0 {L.width} {L.height}" aria-hidden="true">
               <defs>
                 <linearGradient id="roll-far2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far2-top" /><stop offset="0.75" class="far-bottom" /></linearGradient>
@@ -2190,6 +2253,12 @@
   .nd.locked .dot > :global(svg),
   .nd.locked .glyph {
     opacity: 0.6;
+  }
+  /* bis der Pfad zu sehen ist, steht alles still, was sich beim Zurückkommen bewegt (held) */
+  .paper.held :global(*),
+  .paper.held :global(*)::before,
+  .paper.held :global(*)::after {
+    animation-play-state: paused !important;
   }
   /* gerade ganz geschafft (lib/path-return.ts): Der volle Ring hebt sich leicht und sinkt in einem Zug in den Knoten;
      der füllt sich dabei von außen nach innen in der Farbe der Einheit, als liefe der Ring in ihn hinein, und federt beim
