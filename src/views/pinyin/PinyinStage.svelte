@@ -52,6 +52,7 @@
     runProgress,
     stageAfter,
     sketchUrl,
+    soundEntries,
     stageSketches,
     startRun,
     unitOf,
@@ -91,6 +92,13 @@
   let tooFew = $state(false)
   /** Laute, deren genauere Erklärung aufgeklappt ist */
   let opened = $state<string[]>([])
+
+  /** Laute der Etappe zum Lesen; die „wie im Deutschen“ zusammen in einer Zeile */
+  const entries = $derived(stage ? soundEntries(stage.sounds) : [])
+  function jumpTo(i: number) {
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches
+    document.getElementById(`laut-${i}`)?.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' })
+  }
 
   function toggleMore(sound: string) {
     opened = opened.includes(sound) ? opened.filter((x) => x !== sound) : [...opened, sound]
@@ -301,18 +309,25 @@
           {#if unit}<p class="kicker">{unit.title}</p>{/if}
           <h1>{stage.title}</h1>
         </header>
+        {#if entries.length >= 5}
+          <!-- Leiste der Laute zum Springen (bleibt beim Scrollen oben stehen) -->
+          <nav class="sound-bar" aria-label="Laute der Etappe">
+            {#each entries as e, i (i)}<button class="sb" onclick={() => jumpTo(i)}>{e.sounds.join(' ')}</button>{/each}
+          </nav>
+        {/if}
         <p class="summary"><SoundHint text={stage.goal} /></p>
         {#if stage.intro}<p class="intro"><SoundHint text={stage.intro} /></p>{/if}
         <div class="legend"><SoundLegend /></div>
         <MouthSketches sketches={stageSketches(file!, stage)} />
         <ul class="sounds">
-          {#each stage.sounds as s (s.sound)}
-            {@const isOpen = opened.includes(s.sound)}
-            <li class="sound">
-              <div class="sound-head" class:stack={[...s.sound].length > 4}>
-                <span class="sound-name">{s.sound}</span>
+          {#each entries as s, i (s.sounds.join(' '))}
+            {@const name = s.sounds.join(' ')}
+            {@const isOpen = opened.includes(name)}
+            <li class="sound" id="laut-{i}">
+              <div class="sound-head" class:stack={[...name].length > 4}>
+                <span class="sound-name">{name}</span>
                 {#if s.more}
-                  <button class="hint more-btn" aria-expanded={isOpen} onclick={() => toggleMore(s.sound)}>
+                  <button class="hint more-btn" aria-expanded={isOpen} onclick={() => toggleMore(name)}>
                     <span><SoundHint text={s.text} /></span>
                     <span class="chev" class:up={isOpen} aria-hidden="true"><Icon name="chevron" size={16} /></span>
                     <span class="sr-only">{isOpen ? 'Weniger' : 'Genauer'}</span>
@@ -667,6 +682,33 @@
     margin: 0 2px 8px;
   }
   /* alle Laute in einer Liste, getrennt durch feine Linien */
+  .sound-bar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 -4px 10px;
+    padding: 6px 4px 8px;
+    background: var(--bg);
+  }
+  .sb {
+    min-width: 40px;
+    min-height: 36px;
+    padding: 2px 10px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--accent);
+    font: inherit;
+    font-weight: 750;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .sound {
+    scroll-margin-top: 64px;
+  }
   .sounds {
     list-style: none;
     margin: 0 0 14px;

@@ -22,6 +22,7 @@ import {
   splitTyped,
   stageAfter,
   sketchBigUrls,
+  soundEntries,
   stageSketches,
   startRun,
   syllableFilesFromWords,
@@ -323,5 +324,21 @@ describe('Diktat in zwei Feldern', () => {
       { text: 'ü', kind: 'missing' },
       { text: 'u', kind: 'extra' },
     ])
+  })
+})
+
+describe('Lautliste', () => {
+  it('fasst Laute wie im Deutschen in einer Zeile zusammen', () => {
+    const e = soundEntries([
+      { sound: 'b', text: 'Ohne Hauch', examples: ['ba1'] },
+      { sound: 'm', text: 'Wie im Deutschen', examples: ['ma3', 'mai3'] },
+      { sound: 'p', text: 'Mit Hauch', examples: ['pa4'] },
+      { sound: 'f', text: 'Wie im Deutschen', examples: ['fa1'] },
+    ])
+    expect(e.map((x) => x.sounds.join(' '))).toEqual(['b', 'm f', 'p'])
+    expect(e[1].examples).toEqual(['ma3', 'fa1'])
+  })
+  it('lässt einen einzelnen solchen Laut stehen', () => {
+    expect(soundEntries([{ sound: 'm', text: 'Wie im Deutschen', examples: ['ma3'] }])).toHaveLength(1)
   })
 })
