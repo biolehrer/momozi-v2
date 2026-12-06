@@ -9,15 +9,16 @@
 // auf Antippen. Aussprachehilfen sind ausgezeichnet (src/lib/sound-hint.ts, Rückmeldung 6.12.2026: sonst unklar, was
 // Pinyin ist und was das deutsche Wort): Pinyin in { }, deutsche Vergleichswörter als „i[ch]“ mit dem gemeinten Laut in
 // [ ]. Pinyin-Laute ohne Auszeichnung meldet die Prüfung; Längen zählen den Text, wie er zu sehen ist.
-import { allStages, type PinyinFocus } from '../../src/lib/pinyin-course.ts'
+// Mundskizzen (`sketches`) gibt es nur, wo ein Bild gezeichnet ist (MOUTH_SKETCHES); jede steht in einer Etappe.
+import { allStages, MOUTH_SKETCHES, type PinyinFocus } from '../../src/lib/pinyin-course.ts'
 import { cellOf, isTableKey, splitSyllableKey, TABLE_FINALS, TABLE_INITIALS } from '../../src/lib/pinyin-table.ts'
 import { plainSoundHint, soundHintProblems } from '../../src/lib/sound-hint.ts'
 import { SYLLABLES } from '../../src/lib/syllables.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
-const FIELDS = new Set(['reviewed', 'intro', 'units'])
+const FIELDS = new Set(['reviewed', 'intro', 'sketches', 'units'])
 const UNIT_FIELDS = new Set(['id', 'title', 'text', 'focus', 'stages'])
-const STAGE_FIELDS = new Set(['id', 'title', 'glyph', 'goal', 'intro', 'sounds', 'tip', 'listen', 'spell'])
+const STAGE_FIELDS = new Set(['id', 'title', 'glyph', 'goal', 'intro', 'sounds', 'sketches', 'tip', 'listen', 'spell'])
 const SOUND_FIELDS = new Set(['sound', 'text', 'more', 'examples'])
 const FOCUS: readonly PinyinFocus[] = ['initial', 'final', 'spelling']
 /** so lang darf das Kürzel im Knoten sein */
@@ -27,6 +28,8 @@ const MAX_HINT = 45
 const MAX_GOAL = 90
 const MAX_UNIT_TEXT = 60
 const MAX_INTRO = 260
+/** Text unter einer Mundskizze (Zeichen, wie er zu sehen ist) */
+const MAX_SKETCH_TEXT = 120
 /** Beispielsilben je Laut: höchstens so viele, damit sie auf dem Handy in eine Zeile passen */
 const MAX_EXAMPLES = 3
 /** so viele verschiedene Silben müssen in einer Etappe erklingen können, damit eine Runde zustande kommt */
@@ -75,6 +78,23 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
     if (typeof v === 'string' && v.length > max) p(`${label}: länger als ${max} Zeichen (Genaueres gehört in „more“)`)
   }
 
+  // Mundskizzen: nur die gezeichneten (MOUTH_SKETCHES, Bild unter public/pinyin/mund), jede einmal und in einer Etappe
+  const sketchIds = new Set<string>()
+  const usedSketches = new Set<string>()
+  if (data.sketches !== undefined) {
+    list('sketches', data.sketches).forEach((k, ki) => {
+      const kl = `sketches[${ki}]`
+      if (!isObject(k)) return p(`${kl}: Objekt erwartet`)
+      for (const f of Object.keys(k)) if (!['id', 'title', 'text'].includes(f)) p(`${kl}: unbekanntes Feld „${f}“`)
+      if (typeof k.id !== 'string' || !(MOUTH_SKETCHES as readonly string[]).includes(k.id)) p(`${kl}: id muss eine der Skizzen ${MOUTH_SKETCHES.join(', ')} sein`)
+      else if (sketchIds.has(k.id)) p(`${kl}: id „${k.id}“ doppelt`)
+      else sketchIds.add(k.id)
+      hint(`${kl}.title`, k.title)
+      hint(`${kl}.text`, k.text)
+      short(`${kl}.text`, shown(k.text), MAX_SKETCH_TEXT)
+    })
+  }
+
   const ids = new Set<string>()
   const covered: Record<'initial' | 'final', Set<string>> = { initial: new Set(), final: new Set() }
   let stageCount = 0
@@ -109,6 +129,14 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
       if (typeof s.glyph === 'string' && [...s.glyph].length > MAX_GLYPH) p(`${label}: glyph länger als ${MAX_GLYPH} Zeichen`)
       hint(`${label}.intro`, s.intro, false)
       hint(`${label}.tip`, s.tip, false)
+      if (s.sketches !== undefined) {
+        const own = list(`${label}.sketches`, s.sketches)
+        if (new Set(own).size !== own.length) p(`${label}.sketches: Skizze doppelt`)
+        for (const k of own) {
+          if (typeof k === 'string' && sketchIds.has(k)) usedSketches.add(k)
+          else p(`${label}.sketches: ${JSON.stringify(k)} steht nicht unter „sketches“`)
+        }
+      }
 
       const sounds = list(`${label}.sounds`, s.sounds)
       if (!sounds.length) p(`${label}: keine Laute`)
@@ -182,6 +210,8 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
       if (say.size < MIN_SAY) p(`${label}: nur ${say.size} verschiedene Silben zum Hören (mindestens ${MIN_SAY})`)
     })
   })
+
+  for (const k of sketchIds) if (!usedSketches.has(k)) p(`Skizze „${k}“ kommt in keiner Etappe vor`)
 
   // alle Anlaute und Auslaute der Tabelle kommen in einer Etappe vor
   for (const i of TABLE_INITIALS) if (i && !covered.initial.has(i)) p(`Anlaut „${i}“ wird in keiner Anlaut-Etappe erklärt`)

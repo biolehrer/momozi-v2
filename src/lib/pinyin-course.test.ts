@@ -16,6 +16,8 @@ import {
   runItem,
   runProgress,
   stageAfter,
+  sketchBigUrls,
+  stageSketches,
   startRun,
   syllableFilesFromWords,
   unitOf,
@@ -169,6 +171,23 @@ describe('Lernstand', () => {
     // schon fertig: nicht noch einmal
     expect(completesPath(file, markStage(p, last, 1, 2), last)).toBe(false)
     expect(completesPath(file, p, 'gibt-es-nicht')).toBe(false)
+  })
+})
+
+describe('Mundskizzen', () => {
+  it('nimmt die Skizzen einer Etappe in ihrer Reihenfolge, unbekannte fallen weg', () => {
+    const sketches = [
+      { id: 'zh', title: '{zh}', text: 'a' },
+      { id: 'zcs', title: '{z}', text: 'b' },
+    ] as const
+    expect(stageSketches({ sketches: [...sketches] }, { sketches: ['zcs', 'gibtsnicht', 'zh'] }).map((k) => k.id)).toEqual(['zcs', 'zh'])
+    expect(stageSketches({}, { sketches: ['zh'] })).toEqual([])
+    expect(stageSketches({ sketches: [...sketches] }, {})).toEqual([])
+  })
+
+  it('zeigt Streifen groß Laut für Laut, andere Skizzen ganz', () => {
+    expect(sketchBigUrls('jqx', '/b/')).toEqual(['/b/pinyin/mund/jqx-1.svg', '/b/pinyin/mund/jqx-2.svg', '/b/pinyin/mund/jqx-3.svg'])
+    expect(sketchBigUrls('bp')).toEqual(['/pinyin/mund/bp.svg'])
   })
 })
 

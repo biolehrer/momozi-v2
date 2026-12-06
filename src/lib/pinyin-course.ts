@@ -37,6 +37,8 @@ export interface PinyinStage {
   /** Erklärung vor den Lauten, optional */
   intro?: string
   sounds: PinyinSound[]
+  /** Mundskizzen zu dieser Etappe (ids aus `sketches` der Datei), über den Lauten */
+  sketches?: string[]
   /** Hinweis am Ende, optional */
   tip?: string
   /** Gruppen ähnlicher Silben im selben Ton: eine erklingt, man wählt, welche */
@@ -55,7 +57,41 @@ export interface PinyinUnit {
 export interface PinyinFile {
   reviewed?: Reviewed
   intro: string[]
+  /** Mundskizzen (Bilder: public/pinyin/mund/<id>.svg), in den Etappen über `sketches` gezeigt */
+  sketches?: MouthSketch[]
   units: PinyinUnit[]
+}
+
+/**
+ * Mundskizze: Kopf im Schnitt (Zunge, Luft) oder Lippen von vorn, gezeichnet von scripts/pinyin/mundskizzen.py.
+ * Titel und Text ausgezeichnet wie die Aussprachehilfen (lib/sound-hint.ts).
+ */
+export interface MouthSketch {
+  id: MouthSketchId
+  title: string
+  text: string
+}
+
+/** die Skizzen, die es als Bild gibt */
+export const MOUTH_SKETCHES = ['bp', 'jqx', 'zh', 'zcs', 'iue'] as const
+export type MouthSketchId = (typeof MOUTH_SKETCHES)[number]
+
+/** Skizzen mit einem Bild je Laut (drei nebeneinander); groß zeigt die App sie einzeln untereinander */
+export const SKETCH_PANELS: Readonly<Partial<Record<MouthSketchId, number>>> = { jqx: 3, zh: 3, zcs: 3 }
+
+/** Adresse des Bilds einer Mundskizze, mit `panel` (1, 2, …) das Bild eines einzelnen Lauts */
+export const sketchUrl = (id: string, base = '/', panel?: number) => `${base}pinyin/mund/${id}${panel ? `-${panel}` : ''}.svg`
+
+/** Bilder, die groß erscheinen: die einzelnen Laute, sonst das ganze Bild */
+export function sketchBigUrls(id: MouthSketchId, base = '/'): string[] {
+  const n = SKETCH_PANELS[id] ?? 0
+  return n ? Array.from({ length: n }, (_, i) => sketchUrl(id, base, i + 1)) : [sketchUrl(id, base)]
+}
+
+/** Skizzen einer Etappe in ihrer Reihenfolge (unbekannte ids fallen weg) */
+export function stageSketches(file: Pick<PinyinFile, 'sketches'>, stage: Pick<PinyinStage, 'sketches'>): MouthSketch[] {
+  const all = file.sketches ?? []
+  return (stage.sketches ?? []).flatMap((id) => all.filter((k) => k.id === id))
 }
 
 /** eine Aufgabe der Runde */

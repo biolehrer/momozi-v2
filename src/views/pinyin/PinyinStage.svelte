@@ -21,6 +21,7 @@
   import SpeakButton from '../../components/SpeakButton.svelte'
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
   import SyllableMimic from '../../components/pinyin/SyllableMimic.svelte'
+  import MouthSketches from '../../components/pinyin/MouthSketches.svelte'
   import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio, syllableQuality } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import { stampCue } from '../../lib/cues'
@@ -41,6 +42,7 @@
     runItem,
     runProgress,
     stageAfter,
+    stageSketches,
     startRun,
     unitOf,
     type DrillItem,
@@ -263,6 +265,7 @@
         <p class="summary"><SoundHint text={stage.goal} /></p>
         {#if stage.intro}<p class="intro"><SoundHint text={stage.intro} /></p>{/if}
         <div class="legend"><SoundLegend /></div>
+        <MouthSketches sketches={stageSketches(file!, stage)} />
         <ul class="sounds">
           {#each stage.sounds as s (s.sound)}
             {@const isOpen = opened.includes(s.sound)}
