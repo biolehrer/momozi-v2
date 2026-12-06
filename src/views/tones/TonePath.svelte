@@ -8,6 +8,7 @@
   import StagePath from '../../components/StagePath.svelte'
   import { PATH_SEALS } from '../../lib/pinyin-course'
   import { go } from '../../lib/router.svelte'
+  import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import ToneContour from '../../components/tones/ToneContour.svelte'
   import { topConfusion } from '../../lib/tone-confusions'
   import { loadToneConfusions, loadToneProgress, toneConfusions, toneProgress } from '../../lib/tone-progress.svelte'
@@ -17,6 +18,15 @@
 
   void loadToneConfusions()
   const confused = $derived(topConfusion(toneConfusions.value))
+
+  // Erstes Öffnen: Momo erklärt kurz, was der Pfad bringt (lib/momo/hints.ts), sobald der Lernstand steht; nichts
+  // bleibt scharf.
+  let ready = $state(false)
+  void loadToneProgress().then(() => (ready = true))
+  $effect(() => {
+    if (!ready || !momoWants('toenepfad')) return
+    return queueMomo(['toenepfad'])
+  })
 </script>
 
 <StagePath units={units} progress={toneProgress.value} load={loadToneProgress} href={(id) => `/toene/etappe?id=${id}`} introTitle="Was sind Töne?" seal={PATH_SEALS.tones}>
