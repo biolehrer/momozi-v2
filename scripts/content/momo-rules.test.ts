@@ -54,6 +54,7 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       { id: 'woerterbuch', where: 'Wörterbuch.', pose: 'erklaert', pages: [page('Wörter aus dem Wörterbuch')] },
       { id: 'hallo', where: 'Erstes Öffnen.', pose: 'erklaert', wave: true, pages: [page('Hallo, ich bin Momo!')] },
       { id: 'rolle', where: 'Erste Rolle.', pose: 'erklaert', pages: [page('Jede Einheit ist eine Rolle')] },
+      { id: 'meistern', where: 'Alle Rollen.', pose: 'erklaert', pages: [page('Rollen meistern')] },
     ],
   }
 }
@@ -62,7 +63,7 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('16 Hinweise, 20 Seiten')
+    expect(r.summary).toBe('17 Hinweise, 21 Seiten')
   })
 
   it('verlangt einen Prüfvermerk', () => {

@@ -111,7 +111,7 @@ export interface LessonProgress {
 export interface Activity {
   id?: number
   at: number
-  kind: 'lektion' | 'wiederholung' | 'einstufung' | 'pruefung'
+  kind: 'lektion' | 'wiederholung' | 'einstufung' | 'pruefung' | 'meisterung'
   lessonId?: string
   xp: number
   /** Abfragen beim ersten Versuch richtig / insgesamt */

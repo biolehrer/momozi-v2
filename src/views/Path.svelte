@@ -37,6 +37,12 @@
   // was man überspringt
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/placement.ts).
+  // Meisterprüfung (lib/mastery.ts, Wunsch des Nutzers vom 6.12.2026): freiwillig, je Rolle eine, sobald ihr Test
+  // geschafft ist. Sie steht bewusst nicht auf der Rolle und springt nach dem Test nicht auf, damit es mit der nächsten
+  // Rolle weitergeht: Angeboten wird sie nur in „Alle Rollen“, als kleine Zeile „Meistern“ unter einer geschafften Rolle
+  // (Momo erklärt sie dort einmal, Hinweis „meistern“). Gemeistert wird die Rolle farbig (Blau-Grün-Malerei statt
+  // Tusche), im Pfad und als kleines Bild in „Alle Rollen“; zurück aus der bestandenen Prüfung malt sich die Farbe einmal
+  // von links über die Rolle.
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“), danach erklärt er einmal die Rolle („rolle“,
   // lib/momo/hints.ts). Bei „Bewegung reduzieren“ steht alles still, Rollen wechseln ohne Aufrollen.
@@ -65,6 +71,7 @@
   } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { EXAM_MINUTES, examTasks } from '../lib/exam'
+  import { canMaster } from '../lib/mastery'
   import { isIconName, type IconName } from '../lib/icons'
   import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
@@ -106,12 +113,15 @@
   const reached = $derived(new Set(data.steps.slice(0, Math.max(states.indexOf('current'), states.lastIndexOf('done')) + 1).map((s) => s.id)))
   /** geschaffte Einheiten: ihre Rolle trägt das Siegel */
   const sealed = $derived(unitsDone(data.steps, done))
+  /** gemeisterte Einheiten (Meisterprüfung bestanden): ihre Rolle ist farbig */
+  const mastered = $derived(new Set(progress.mastered.keys()))
   /** jetziger Stand, für den Vergleich beim nächsten Besuch (lib/path-return.ts) */
   const snapshot = (): PathSnapshot => ({
     parts: new Map(data.steps.filter((s) => totalOf(s) > 1).map((s) => [s.id, partsOf(s)])),
     reached: new Set(reached),
     done: new Set(data.steps.filter((s) => hasStamp(s.kind) && stateOf.get(s.id) === 'done').map((s) => s.id)),
     sealed: new Set(sealed),
+    mastered: new Set(mastered),
   })
   /**
    * Zurück im Pfad: Was seit dem letzten Besuch geschafft ist, bewegt sich einmal (Ring füllt sich, Stempel, Weg tuscht
@@ -237,6 +247,31 @@
   const scenery = $derived(view && layout ? rollLandscape(view.number, layout) : null)
   const way = $derived(layout ? wayPoints(layout) : [])
   const isSealed = $derived(!!view && sealed.has(view.id))
+  const isMastered = $derived(!!view && mastered.has(view.id))
+  /**
+   * Gerade gemeistert (zurück aus der Prüfung): Über der Tuschrolle liegt dieselbe Landschaft in Farbe, und eine Maske
+   * mit weichem Rand gibt sie von links nach rechts frei; erst über den sichtbaren Teil, dann rasch über den Rest
+   */
+  const paintUnit = untrack(() => (viewId && fresh.mastered.has(viewId) ? viewId : null))
+  let painting = $state(!!paintUnit)
+  let paintGo = $state(false)
+  let paintFrom = $state(0)
+  let paintMid = $state(0)
+  /** Dauer und weicher Rand (px) des Farbstrichs */
+  const PAINT_S = 2.6
+  const PAINT_EDGE = 90
+  function startPaint() {
+    if (!painting) return
+    if (reduce() || !strip || !layout) {
+      painting = false
+      return
+    }
+    paintFrom = strip.scrollLeft - OFF - PAINT_EDGE
+    paintMid = strip.scrollLeft - OFF + strip.clientWidth + PAINT_EDGE
+    paintGo = true
+    hopMomo()
+    setTimeout(() => (painting = false), (PAINT_S + 0.4) * 1000)
+  }
   /** Stelle im Weg (way), bis zu der er dunkel ist */
   const walkedTo = $derived.by(() => {
     if (!view || !way.length) return 0
@@ -502,6 +537,21 @@
     })
   }
 
+  /** Meisterprüfung der Rolle starten (aus „Alle Rollen“); zurück steht man wieder auf dieser Rolle */
+  function startMastery(u: PathUnitSteps) {
+    shelf = false
+    returnTo = { unit: u.id, step: '' }
+    go(`/meistern?einheit=${encodeURIComponent(u.id)}`)
+  }
+
+  // „Alle Rollen“ offen und eine Rolle lässt sich meistern: Momo erklärt die Meisterprüfung einmal (Zeile „Meistern“ scharf)
+  $effect(() => {
+    if (!shelf) return
+    const any = untrack(() => shownUnits.some((u) => canMaster(u.id, sealed, app.settings.unlockAll) && !mastered.has(u.id)))
+    if (!any) return
+    return queueMomo(['meistern'], { spot: () => document.querySelector('.master-chip') })
+  })
+
   /** aus der Übersicht einer Einheit in den Lehrplan, dort gleich bei dieser Einheit */
   function moreAbout(u: PathUnitSteps) {
     overview = null
@@ -623,7 +673,12 @@
   $effect(() => {
     if (placed || !layout || !strip) return
     placed = true
-    untrack(() => tick().then(place))
+    untrack(() =>
+      tick().then(() => {
+        place()
+        startPaint()
+      }),
+    )
   })
   function place() {
     if (!strip || !view || !layout) return
@@ -710,7 +765,7 @@
     </div>
 
     <!-- die Rolle: quer zum Wischen, Landschaft, Weg, Stationen, Momo, Siegel am Ende -->
-    <div class="wrap tint {unitHue(view.number)}">
+    <div class="wrap tint {unitHue(view.number)}" class:mastered={isMastered && !(painting && view.id === paintUnit)}>
       <div class="strip" class:busy bind:this={strip} {@attach rollInput} onscroll={placeNotch}>
         <i class="pad"></i>
         {#if layout && scenery}
@@ -733,6 +788,47 @@
                 <linearGradient id="roll-dusk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dusk-c" stop-opacity="0" /><stop offset="1" class="dusk-c" /></linearGradient>
               </defs>
               {#each S as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} />{/each}
+              {#if painting && view.id === paintUnit}
+                <!-- gerade gemeistert: dieselbe Landschaft in Farbe, eine Maske gibt sie von links nach rechts frei -->
+                {@const RW = L.width + 2 * PAINT_EDGE}
+                <defs>
+                  <linearGradient id="paint-fade" x1="0" y1="0" x2="1" y2="0"
+                    ><stop offset="0" stop-color="#fff" /><stop offset={1 - PAINT_EDGE / RW} stop-color="#fff" /><stop offset="1" stop-color="#000" /></linearGradient
+                  >
+                  <mask id="paint-mask" maskUnits="userSpaceOnUse" x="0" y="0" width={L.width} height={L.height}>
+                    <rect
+                      class="paint-rect"
+                      class:go={paintGo}
+                      x={-RW}
+                      y="0"
+                      width={RW}
+                      height={L.height}
+                      fill="url(#paint-fade)"
+                      style:--from="{paintFrom}px"
+                      style:--mid="{paintMid}px"
+                      style:--to="{L.width + PAINT_EDGE}px"
+                      style:--paint-s="{PAINT_S}s"
+                    />
+                  </mask>
+                </defs>
+                <g class="mastered paint-layer" mask="url(#paint-mask)">
+                  <defs>
+                    <linearGradient id="roll-far2-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far2-top" /><stop offset="0.75" class="far-bottom" /></linearGradient>
+                    <linearGradient id="roll-far-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far-top" /><stop offset="0.75" class="far-bottom" /></linearGradient>
+                    <linearGradient id="roll-mid-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="mid-top" /><stop offset="0.8" class="mid-bottom" /></linearGradient>
+                    <linearGradient id="roll-mist-m" x1="0" y1="0" x2="0" y2="1"
+                      ><stop offset="0" class="mist-c" stop-opacity="0" /><stop offset="0.55" class="mist-c" stop-opacity="0.85" /><stop
+                        offset="1"
+                        class="mist-c"
+                        stop-opacity="0"
+                      /></linearGradient
+                    >
+                    <linearGradient id="roll-dusk-m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dusk-c" stop-opacity="0" /><stop offset="1" class="dusk-c" /></linearGradient>
+                  </defs>
+                  <rect class="paint-paper" x="0" y="0" width={L.width} height={L.height} />
+                  {#each S as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} />{/each}
+                </g>
+              {/if}
               {#if pathDone}<path class="way done" d={pathDone} />{/if}
               {#if pathInk}<path class="way done ink" d={pathInk} pathLength="1" style:animation-delay="{timeline.trail}s" />{/if}
               {#if pathOpen}<path class="way open" d={pathOpen} />{/if}
@@ -808,7 +904,21 @@
                 onclick={() => choose(s)}>{shortTitle(s)}</button
               >
             {/each}
-            {#if momoAt && !momoHidden}
+            {#if painting && paintGo && view.id === paintUnit}
+              <!-- Momo malt: läuft mit dem Rand der Farbe über die Rolle -->
+              <span
+                class="paint-momo"
+                style:width="{momoSize}px"
+                style:height="{momoSize}px"
+                style:top="{Math.round(L.height * 0.18)}px"
+                style:--from="{paintFrom + PAINT_EDGE * 0.4}px"
+                style:--mid="{paintMid + PAINT_EDGE * 0.4}px"
+                style:--to="{L.width + PAINT_EDGE}px"
+                style:--paint-s="{PAINT_S}s"
+                aria-hidden="true"><Momo size={momoSize} pose="freut" /></span
+              >
+            {/if}
+            {#if momoAt && !momoHidden && !(painting && view.id === paintUnit)}
               <span class="momo-on" class:hop={momoHop} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
                 ><Momo size={momoSize} /></span
               >
@@ -887,14 +997,19 @@
         {@const t = tally(u)}
         {@const shape = sealed.has(u.id) ? 'full' : canJump(u.id) ? 'closed' : 'part'}
         {@const mini = miniLandscape(u.number, ART_W, ART_H)}
+        {@const won = mastered.has(u.id)}
+        {@const offer = !won && canMaster(u.id, sealed, app.settings.unlockAll)}
         <!-- links die Rolle als kleines Bild (wie weit sie offen ist), rechts Titel und Stand: so bleibt beides lesbar,
-             auch am schmalen Handy und mit großer Schrift -->
+             auch am schmalen Handy und mit großer Schrift. Gemeistert ist das Bild farbig; lässt sie sich meistern, steht
+             darunter klein „Meistern“ -->
+        <div class="row-wrap" class:offer>
         <button
           class="row {shape} tint {unitHue(u.number)}"
+          class:mastered={won}
           class:here={u.id === viewId}
           aria-current={u.id === viewId ? 'true' : undefined}
           onclick={() => openRoll(u)}
-          aria-label="Rolle {u.number}, {u.title}, {shape === 'full' ? 'geschafft' : shape === 'part' ? `${t.done} von ${t.total}` : 'noch zusammengerollt'}"
+          aria-label="Rolle {u.number}, {u.title}, {won ? 'gemeistert' : shape === 'full' ? 'geschafft' : shape === 'part' ? `${t.done} von ${t.total}` : 'noch zusammengerollt'}"
         >
           <span class="art" aria-hidden="true">
             {#if shape === 'full'}
@@ -919,12 +1034,19 @@
           <span class="row-text">
             <span class="row-title">{u.number} · {u.title}</span>
             <span class="row-sub">
-              {#if shape === 'full'}Geschafft · {t.total} Schritte
+              {#if won}Gemeistert · {t.total} Schritte
+              {:else if shape === 'full'}Geschafft · {t.total} Schritte
               {:else if shape === 'part'}<b>{t.done} von {t.total}</b> · noch {t.total - t.done}
               {:else}{t.total} Schritte{/if}
             </span>
           </span>
         </button>
+        {#if offer}
+          <button class="master-chip tint {unitHue(u.number)}" aria-label="Rolle {u.number} meistern: Meisterprüfung starten" onclick={() => startMastery(u)}
+            ><Icon name="brush" size={16} />Meistern</button
+          >
+        {/if}
+        </div>
       {/each}
     </div>
     <p class="muted small shelf-note">Je weiter eine Rolle offen ist, desto weiter bist du darin.</p>
@@ -1521,6 +1643,110 @@
   .ink-blossom {
     fill: var(--blossom);
     opacity: 0.85;
+  }
+
+  /* Gemeisterte Rolle (lib/mastery.ts): Blau-Grün-Malerei statt Tusche. Ferne Gipfel in Azurit, Hügel in Malachit,
+     Boden grünlicher Ocker, Dächer in Goldocker, Linien in dunklem Grün; Papier und Siegelrot bleiben */
+  .mastered {
+    --far: #c6dbe8;
+    --far-ink: #86afcf;
+    --far-low: #eef4ef;
+    --mid: #9fcbb0;
+    --mid-low: #e2eee4;
+    --ground: #c4d6ad;
+    --roof: #b4864a;
+    --tree: #3d5c4d;
+    --motif: #a3c2b1;
+    --blossom: #e08597;
+  }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .mastered {
+      --far: #22323e;
+      --far-ink: #2e4b61;
+      --far-low: #1b211f;
+      --mid: #2a4537;
+      --mid-low: #1e2822;
+      --ground: #2c3b29;
+      --roof: #8d6c3d;
+      --tree: #9cc1ab;
+      --motif: #3a5446;
+      --blossom: #c97f8f;
+    }
+  }
+  :global(:root[data-theme='dark']) .mastered {
+    --far: #22323e;
+    --far-ink: #2e4b61;
+    --far-low: #1b211f;
+    --mid: #2a4537;
+    --mid-low: #1e2822;
+    --ground: #2c3b29;
+    --roof: #8d6c3d;
+    --tree: #9cc1ab;
+    --motif: #3a5446;
+    --blossom: #c97f8f;
+  }
+  .mastered .ink-water {
+    fill: color-mix(in srgb, #6fa7c4 30%, var(--mid-low));
+  }
+  .mastered .ink-leaf {
+    fill: color-mix(in srgb, #3f8f6a 55%, var(--tree));
+    opacity: 0.6;
+  }
+  .mastered .ink-farline {
+    opacity: 0.4;
+  }
+  /* Farbschicht beim Einmalen: eigene Verläufe (die Ton-Werte gelten in ihr), Papier darunter deckt die Tusche ab */
+  .paint-layer .ink-far2 {
+    fill: url(#roll-far2-m);
+  }
+  .paint-layer .ink-far {
+    fill: url(#roll-far-m);
+  }
+  .paint-layer .ink-mid {
+    fill: url(#roll-mid-m);
+  }
+  .paint-layer .ink-mist {
+    fill: url(#roll-mist-m);
+  }
+  .paint-layer .ink-dusk {
+    fill: url(#roll-dusk-m);
+  }
+  .paint-paper {
+    fill: var(--paper);
+  }
+  .paint-momo {
+    position: absolute;
+    left: 0;
+    z-index: 3;
+    pointer-events: none;
+    margin-left: -25px;
+    animation:
+      paint var(--paint-s) 0.35s ease-in-out both,
+      paint-momo-out var(--paint-s) 0.35s linear both;
+  }
+  @keyframes paint-momo-out {
+    0%,
+    70% {
+      opacity: 1;
+    }
+    82%,
+    100% {
+      opacity: 0;
+    }
+  }
+  .paint-rect.go {
+    animation: paint var(--paint-s) 0.35s ease-in-out both;
+  }
+  @keyframes paint {
+    from {
+      transform: translateX(var(--from));
+    }
+    78% {
+      transform: translateX(var(--mid));
+    }
+    to {
+      transform: translateX(var(--to));
+    }
   }
   .way {
     fill: none;
@@ -2259,6 +2485,73 @@
   }
   .row.closed .row-title {
     color: var(--muted);
+  }
+  /* lässt sich meistern: darunter klein „Meistern“, unter dem Titel, nicht als eigene Zeile der Liste */
+  .row-wrap {
+    position: relative;
+  }
+  .row-wrap.offer .row {
+    padding-bottom: calc(8px + 2.1rem);
+    align-items: flex-start;
+  }
+  .master-chip {
+    position: absolute;
+    left: calc(8px + 112px + 14px);
+    bottom: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 1.85rem;
+    padding: 0 12px 0 10px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--u);
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .master-chip:active {
+    background: var(--surface-2);
+  }
+  .master-chip:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+  /* gemeistert: das kleine Bild leicht farbig (Blau-Grün wie die Rolle, etwas blasser) */
+  .row.mastered {
+    --far: #d3e4ee;
+    --far-ink: #9fc0d9;
+    --ground: #bcd3a9;
+    --mid-low: #e2eee6;
+    --roof: #b78f5a;
+    --motif: #a7c5b4;
+    --tree: #48685a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .row.mastered {
+      --far: #2a3c48;
+      --far-ink: #36566d;
+      --ground: #34462f;
+      --mid-low: #24302a;
+      --roof: #8d6c3d;
+      --motif: #42604f;
+      --tree: #9cc1ab;
+    }
+  }
+  :global(:root[data-theme='dark']) .row.mastered {
+    --far: #2a3c48;
+    --far-ink: #36566d;
+    --ground: #34462f;
+    --mid-low: #24302a;
+    --roof: #8d6c3d;
+    --motif: #42604f;
+    --tree: #9cc1ab;
+  }
+  .row.mastered .mini-water {
+    fill: color-mix(in srgb, #6fa7c4 30%, var(--mid-low));
   }
   .shelf-note {
     margin: 14px 0 0;

@@ -11,6 +11,7 @@
   import SpeakButton from '../SpeakButton.svelte'
   import OptionMark from './OptionMark.svelte'
   import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
+  import { mayListen } from '../../lib/listen-limit.svelte'
   import { answerCue } from '../../lib/cues'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
@@ -78,7 +79,7 @@
     {:else if ex.mode === 'de-zh'}
       <p class="de-big">{w.m}</p>
     {:else}
-      <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} />
+      <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} disabled={!mayListen(ex.key)} />
     {/if}
   </div>
   <div class="options" class:zh={zhOptions}>

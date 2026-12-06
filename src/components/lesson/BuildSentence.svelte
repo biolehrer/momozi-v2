@@ -16,6 +16,7 @@
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey, playSentence } from '../../lib/audio.svelte'
+  import { mayListen } from '../../lib/listen-limit.svelte'
   import { autoplayOn, tapSounds } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
@@ -204,7 +205,7 @@
     {#if ex.prompt === 'de'}
       <p class="de-big">{s.de}</p>
     {:else}
-      <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} />
+      <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} disabled={!mayListen(`s:${s.id}`)} />
     {/if}
   </div>
 

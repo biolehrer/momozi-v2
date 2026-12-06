@@ -43,6 +43,7 @@ import { plainSyllableKey, type SyllableQuality } from './pinyin-table'
 import { sentenceFileBytes, wordFileBytes, type OfflineFile } from './storage'
 import { CACHE } from './offline.svelte'
 import { wordKey, type Word } from './types'
+import { countListen } from './listen-limit.svelte'
 
 export const AUDIO_BASE: string = import.meta.env.VITE_AUDIO_BASE ?? 'https://biolehrer.github.io/momozi-audio/'
 /** leer setzen (VITE_PROVISIONAL_AUDIO_BASE=), um die vorläufige Aussprache abzuschalten */
@@ -798,7 +799,7 @@ const startTime = (c: AudioContext, lead = 0) => Math.max(c.currentTime + lead, 
 
 /** eine einzelne Aufnahme abspielen; `playing` steht solange in audio.playing */
 async function playOne(playing: string, resolve: () => string | undefined) {
-  if (!resolve()) return
+  if (!resolve() || !countListen(playing)) return
   const c = prepare()
   if (!c) return
   try {
@@ -842,7 +843,7 @@ export function playVoiceSample() {
  * Satz nicht zwei Stimmen mischt (composeMain). `audio.activeWord` zeigt das Wort, das gerade zu hören ist.
  */
 export async function playSentence(s: SentenceWithWords) {
-  if (!canPlaySentence(s)) return
+  if (!canPlaySentence(s) || !countListen(`s:${s.id}`)) return
   const c = prepare()
   if (!c) return
   const playing = `s:${s.id}`

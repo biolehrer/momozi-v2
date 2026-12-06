@@ -2,7 +2,8 @@
 // man war (nur im Speicher, nicht gespeichert), und vergleicht beim nächsten Öffnen. Neu geschaffte Teile füllen ihren
 // Abschnitt im Ring, ein neu bestandener Test bekommt seinen Stempel (lib/stamp.ts), dann tuscht sich der Weg bis zum
 // nächsten Knoten, und der springt kurz auf (views/Path.svelte). Ist eine Einheit neu geschafft, bekommt ihre Rolle das
-// Siegel, wird eingerollt, und die nächste rollt sich auf (lib/roll.ts). Beim ersten Öffnen nach dem Start der App gibt es
+// Siegel, wird eingerollt, und die nächste rollt sich auf (lib/roll.ts). Ist eine Rolle neu gemeistert (lib/mastery.ts),
+// malt sie sich in Farbe. Beim ersten Öffnen nach dem Start der App gibt es
 // nichts zu vergleichen, da bleibt alles still. Reine Rechenlogik, dazu die Merkstelle.
 
 export interface PathSnapshot {
@@ -14,6 +15,8 @@ export interface PathSnapshot {
   done: ReadonlySet<string>
   /** geschaffte Einheiten (Unit.id, lib/progress.ts unitsDone) */
   sealed?: ReadonlySet<string>
+  /** gemeisterte Einheiten (lib/mastery.ts) */
+  mastered?: ReadonlySet<string>
 }
 
 export interface PathChanges {
@@ -27,9 +30,18 @@ export interface PathChanges {
   popped: string | null
   /** neu geschaffte Einheiten: ihre Rolle bekommt das Siegel und wird eingerollt */
   sealed: ReadonlySet<string>
+  /** neu gemeisterte Einheiten: ihre Rolle malt sich in Farbe */
+  mastered: ReadonlySet<string>
 }
 
-export const NO_CHANGES: PathChanges = { ringFrom: new Map(), walked: new Set(), stamped: new Set(), popped: null, sealed: new Set() }
+export const NO_CHANGES: PathChanges = {
+  ringFrom: new Map(),
+  walked: new Set(),
+  stamped: new Set(),
+  popped: null,
+  sealed: new Set(),
+  mastered: new Set(),
+}
 
 /** so viele Abschnitte tuscht der Weg höchstens nacheinander; mehr (etwa nach „Alles freischalten“) bleiben still */
 export const MAX_WALK = 3
@@ -50,7 +62,9 @@ export function pathChanges(prev: PathSnapshot | null, now: PathSnapshot, curren
   // ohne Siegel in der Merkstelle (älterer Stand) lässt sich nichts vergleichen: dann rollt nichts
   const before = prev.sealed
   const sealed = new Set(before ? [...(now.sealed ?? [])].filter((id) => !before.has(id)) : [])
-  return { ringFrom, walked, stamped, popped: current && walked.has(current) ? current : null, sealed }
+  const was = prev.mastered
+  const mastered = new Set(was ? [...(now.mastered ?? [])].filter((id) => !was.has(id)) : [])
+  return { ringFrom, walked, stamped, popped: current && walked.has(current) ? current : null, sealed, mastered }
 }
 
 /** Zeitplan der Bewegungen beim Zurückkommen (Sekunden ab dem Öffnen) */

@@ -19,6 +19,7 @@
   import Icon from '../Icon.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import { audio, playKey } from '../../lib/audio.svelte'
+  import { mayListen } from '../../lib/listen-limit.svelte'
   import { answerCue } from '../../lib/cues'
   import { autoplayOn } from '../../lib/hearing.svelte'
   import { course } from '../../lib/course.svelte'
@@ -232,7 +233,7 @@
     {#if s}
       <p class="de-big">{s.de}</p>
     {:else if ex.kind === 'type' && ex.prompt === 'audio'}
-      <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} />
+      <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} disabled={!mayListen(ex.key)} />
     {:else if w}
       <p class="de-big">{w.m}</p>
     {/if}

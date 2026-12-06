@@ -7,6 +7,8 @@
 //                 `einstieg` auf Wunsch über die Karte „Neu im Chinesischen?“).
 //   rolle         erstes Öffnen des Lernpfads als Handrolle (nach hallo): jede Einheit eine Rolle, zur Seite wischen,
 //                 eine Station antippen, geschafft gibt es das Siegel; die Rolle bleibt scharf
+//   meistern      Fenster „Alle Rollen“, sobald sich eine Rolle meistern lässt (lib/mastery.ts): freiwillige, strenge
+//                 Prüfung je Rolle, bestanden wird sie farbig; die Zeile „Meistern“ bleibt scharf
 //   grammatik     erste Grammatikkarte (keine Kultur-Karte)
 //   lena          Lena wird zum ersten Mal vorgestellt (Wort `word` des Hinweises); ihre Karte bleibt scharf
 //   lesen         erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf
@@ -49,6 +51,7 @@ import type { MomoPose } from './figure.ts'
 export const MOMO_HINTS = [
   'hallo',
   'rolle',
+  'meistern',
   'grammatik',
   'lena',
   'lesen',

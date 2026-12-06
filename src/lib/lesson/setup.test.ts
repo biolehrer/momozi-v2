@@ -4,7 +4,7 @@ import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
 import { dueOf, isListening, itemsOf, type Exercise } from './exercises'
 import { learnedContent } from '../grammar'
-import { planForLesson, planForPlacement, planForReview, planForTraining, splitItems, variantRotation, type CourseIndex } from './setup'
+import { planForLesson, planForMastery, planForPlacement, planForReview, planForTraining, splitItems, variantRotation, type CourseIndex } from './setup'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
@@ -507,5 +507,40 @@ describe('Abwandlungen', () => {
     expect(shown.length).toBeGreaterThan(0)
     expect(shown.every((e) => 'id' in e && e.id === 'v3')).toBe(true)
     expect(shown.flatMap(itemsOf).every((id) => id === 's:s3')).toBe(true)
+  })
+})
+
+describe('Meisterprüfung zusammenstellen', () => {
+  it('nur Wörter und Sätze der eigenen Einheit, jedes einmal, nur schwere Formen', () => {
+    for (let seed = 1; seed <= 10; seed++) {
+      const plan = planForMastery(course, 'u1', [], audio, seed)
+      const ids = plan.flatMap(itemsOf)
+      expect(ids.length).toBeGreaterThan(0)
+      expect(new Set(ids).size).toBe(ids.length)
+      expect(ids).not.toContain('w:猫|mao1')
+      expect(ids).not.toContain('s:s4')
+      // alle Wörter und Sätze der Einheit (sie hat weniger als eine volle Prüfung)
+      expect(ids.filter((id) => id.startsWith('w:')).length).toBe(7)
+      expect(ids.filter((id) => id.startsWith('s:')).sort()).toEqual(['s:s1', 's:s2', 's:s3'])
+      for (const e of plan) {
+        expect(['word-choice', 'build', 'translate']).toContain(e.kind)
+        // nie nur das Zeichen lesen oder den Satz lesen
+        if (e.kind === 'word-choice') expect(e.mode).not.toBe('zh-de')
+        if (e.kind === 'translate') expect(e.prompt === 'audio' || e.id === 's1').toBe(true)
+      }
+    }
+  })
+
+  it('Hörformen, wo es Aufnahmen gibt; ohne Aufnahmen still', () => {
+    const plans = Array.from({ length: 10 }, (_, i) => planForMastery(course, 'u1', [], audio, i + 1))
+    expect(plans.some((p) => p.some(isListening))).toBe(true)
+    const silent = planForMastery(course, 'u1', [], { word: () => false, sentence: () => false }, 3)
+    expect(silent.some(isListening)).toBe(false)
+  })
+
+  it('Ablenker aus der ganzen Einheit bis zu ihrem Ende, unbekannte Einheit ohne Aufgaben', () => {
+    const plan = planForMastery(course, 'u2', [], audio, 4)
+    expect(plan.flatMap(itemsOf).sort()).toEqual(['s:s4', 'w:猫|mao1'])
+    expect(planForMastery(course, 'nix', [], audio, 4)).toEqual([])
   })
 })
