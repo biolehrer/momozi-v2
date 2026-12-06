@@ -230,10 +230,10 @@
   <div class="list">
     <label class="list-item" class:off={!app.settings.autoplay}>
       <span class="grow">
-        <span class="label">Klänge bei Antworten</span>
+        <span class="label">Klänge</span>
         <span class="muted small block"
           >{app.settings.autoplay
-            ? 'Ein kurzer Klang bei richtigen und falschen Antworten, etwas leiser als die Aussprache.'
+            ? 'Ein kurzer Klang bei richtigen und falschen Antworten und beim Auf- und Einrollen der Schriftrolle, leiser als die Aussprache.'
             : 'Spielt nur, wenn „Aussprache automatisch abspielen“ an ist.'}</span
         >
       </span>
