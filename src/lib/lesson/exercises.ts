@@ -37,6 +37,8 @@ export type Exercise =
    * die Leiste.
    */
   | { kind: 'type'; key: string; prompt: 'de' | 'audio'; seed: number; silent?: Exercise; due?: DueMark }
+  /** Satz nach der deutschen Übersetzung tippen statt bauen (typing.ts): Wort für Wort oder in Wortgruppen */
+  | { kind: 'type-sentence'; id: string; seed: number; of?: string; due?: DueMark }
 
 export type ExerciseKind = Exercise['kind']
 
@@ -71,7 +73,8 @@ export function isGraded(e: Exercise): boolean {
 /**
  * Übungsform einer Abfrage für die Schwächen in der Lernkartei (MemoryItem.weak in lib/memory.ts): bei Wörtern die
  * Abfrageart, bei Sätzen R (Übersetzung zum Satz), H (zum Gehörten), B (bauen nach dem Deutschen), D (nach dem Gehörten).
- * Tippen hat je Vorgabe eine eigene Form (type-de, type-audio). Paare und Lücken haben keine eigene Form.
+ * Tippen hat je Vorgabe eine eigene Form (type-de, type-audio), einen Satz tippen T. Paare und Lücken haben keine eigene
+ * Form.
  */
 export function formOf(e: Exercise): string | undefined {
   switch (e.kind) {
@@ -83,6 +86,8 @@ export function formOf(e: Exercise): string | undefined {
       return e.prompt === 'de' ? 'B' : 'D'
     case 'type':
       return `type-${e.prompt}`
+    case 'type-sentence':
+      return 'T'
     default:
       return undefined
   }
@@ -101,6 +106,7 @@ export function itemsOf(e: Exercise): ItemId[] {
       return e.keys.map(wordItem)
     case 'build':
     case 'translate':
+    case 'type-sentence':
       return [sentenceItem(e.of ?? e.id)]
     case 'gap':
       return [sentenceItem(e.id)]
@@ -126,6 +132,8 @@ export function remixed(e: Exercise, rng: Rng): Exercise {
       return { ...e, tiles: deranged(e.tiles, rng), ...silent }
     case 'type':
       return { ...e, seed: e.seed + 1, ...silent }
+    case 'type-sentence':
+      return { ...e, seed: e.seed + 1 }
     default:
       return e
   }

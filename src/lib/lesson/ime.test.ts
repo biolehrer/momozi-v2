@@ -5,6 +5,7 @@ import {
   backspace,
   buildImeIndex,
   KEYBOARD_ROWS,
+  PHRASE_MAX,
   keyboardLayoutOf,
   takeAllFirst,
   canType,
@@ -173,6 +174,33 @@ describe('Leiste', () => {
     expect(out).not.toContain('中国人')
     // stimmt das Gewählte nicht, wird nichts erzwungen
     expect(texts('zhongguoren', { target, committed: '她是' })).not.toContain('中国人')
+  })
+
+  it('Satz: Wortgruppen mit Abwandlung vorn, ohne Abwandlung keine', () => {
+    const target = imeTarget([
+      { s: '他', n: 'ta1' },
+      { s: '是', n: 'shi4' },
+      { s: '中国', n: 'Zhong1 guo2' },
+      { s: '人', n: 'ren2' },
+    ])
+    const phrases = (buf: string, committed = '', seed = 1) =>
+      imeCandidates(buf, index, { target, committed, phrases: true, known: isKnown, seed }).filter((c) => [...c.text].length > 2)
+    for (let seed = 0; seed < 10; seed++) {
+      const all = phrases('tashizhongguoren', '', seed).map((c) => c.text)
+      expect(all).toContain('他是中国人')
+      expect(all.length).toBeGreaterThan(1)
+      expect(all.length).toBeLessThanOrEqual(PHRASE_MAX)
+      expect(all.every((t) => [...t].length === 5)).toBe(true)
+    }
+    // ein Teil: nur die ganzen Wörter, die getippt sind
+    const part = imeCandidates('tashi', index, { target, phrases: true, seed: 2 }).map((c) => c.text)
+    expect(part.filter((t) => [...t].length === 2)).toContain('他是')
+    // nach 他是: 中国人 als Gruppe (Abwandlung: 中 → anderes zhong? keins im Ausschnitt; 人 → keins): keine Gruppe
+    expect(phrases('zhongguoren', '他是')).toEqual([])
+    // stimmt das Gewählte nicht, keine Gruppe
+    expect(phrases('shizhongguoren', '她')).toEqual([])
+    // ohne phrases (Wort tippen) bleibt alles wie vorher
+    expect(imeCandidates('tashi', index, { target }).some((c) => c.text === '他是')).toBe(false)
   })
 
   it('gleiche Eingabe, gleiche Reihenfolge; anderer Startwert, andere Mischung möglich', () => {

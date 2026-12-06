@@ -11,8 +11,9 @@
 //   pruefung      Startseite des ersten Abschlusstests (zwei Seiten)
 //   pinyin        Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt
 //   sprechen      erste Sprechübung
-//   tippen        erstes „Zeichen tippen“ (zwei Seiten): wie man tippt, und warum die App eine eigene Tastatur hat
-//                 (fair: Sie bestimmt, was in der Leiste steht)
+//   tippen        erstes „Zeichen tippen“ (zwei Seiten, gegen Ende von Einheit 1): wie man tippt, und warum die App eine
+//                 eigene Tastatur hat (fair: Sie bestimmt, was in der Leiste steht)
+//   tippensatz    erster Satz zum Tippen (ab Einheit 3): Wort für Wort oder am Stück, Wortgruppen in der Leiste
 //   zeichen       erster Zeichen-Knoten im Lernpfad, erste Karte (zwei Seiten): wie Schreiben geht, und dass man
 //                 unter „Zeichen üben“ selbst weiterübt
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut
@@ -49,6 +50,7 @@ export const MOMO_HINTS = [
   'pinyin',
   'sprechen',
   'tippen',
+  'tippensatz',
   'zeichen',
   'zeichenueben',
   'bewerten',
@@ -165,6 +167,7 @@ export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId
   const out: MomoHintId[] = []
   if (ex.kind === 'speak') out.push('sprechen')
   if (ex.kind === 'type') out.push('tippen')
+  if (ex.kind === 'type-sentence') out.push('tippensatz')
   if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push('pinyin')
   return out
 }

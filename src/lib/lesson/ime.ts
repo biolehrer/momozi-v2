@@ -168,6 +168,11 @@ export interface CandidateOptions {
   known?: (text: string) => boolean
   /** Startwert fürs Mischen (z. B. je Aufgabe), damit nicht immer dieselbe Reihenfolge kommt */
   seed?: number
+  /**
+   * Satz tippen: Wortgruppen vorschlagen, wenn das Getippte mehrere Wörter des Ziels ganz enthält (phraseCandidates),
+   * wie eine echte Tastatur, die 他是中国人 auf einmal anbietet
+   */
+  phrases?: boolean
 }
 
 /** Eintrag der Leiste und bis wohin er das Getippte verbraucht */
@@ -189,10 +194,57 @@ function expected(target: ImeTarget | undefined, committed: string, key: string,
   return { text: target.chars.slice(at, at + k).join(''), read: reads.join(' ') }
 }
 
+/** höchstens so viele Wortgruppen in der Leiste (die richtige und Abwandlungen) */
+export const PHRASE_MAX = 3
+
+/**
+ * Wortgruppen für einen Satz: Enthält das Getippte die Silben der nächsten zwei oder mehr Wörter des Ziels (und stimmt
+ * das bisher Gewählte), steht die Gruppe dieser Wörter in der Leiste, dazu Abwandlungen, in denen ein Wort durch ein
+ * gleich getipptes anderes ersetzt ist (他是 / 她是). Ohne Abwandlung keine Gruppe: Sonst verriete sie, dass alles stimmt.
+ */
+export function phraseCandidates(segs: readonly Segment[], index: ImeIndex, opts: CandidateOptions): Candidate[] {
+  const t = opts.target
+  if (!t) return []
+  const done = [...(opts.committed ?? '')]
+  if (done.length > t.chars.length || done.some((c, i) => c !== t.chars[i])) return []
+  const at = done.length
+  if (at > 0 && !t.ends.includes(at)) return []
+  const syl = segs.map((s) => s.syl)
+  const ends = t.ends.filter((e) => e > at)
+  // die meisten ganzen Wörter, deren Silben das Getippte von vorn enthält
+  let m = 0
+  for (let k = ends.length; k >= 2; k--) {
+    const want = t.reads.slice(at, ends[k - 1]).map((r) => r.replace(/[1-5]$/, ''))
+    if (want.length <= syl.length && want.every((w, i) => w === syl[i])) {
+      m = k
+      break
+    }
+  }
+  if (!m) return []
+  const bounds = [at, ...ends.slice(0, m)]
+  const parts = bounds.slice(1).map((e, i) => t.chars.slice(bounds[i], e).join(''))
+  const keys = bounds.slice(1).map((e, i) => t.reads.slice(bounds[i], e).map((r) => r.replace(/[1-5]$/, '')).join(' '))
+  const rng = makeRng(seedFrom(`${opts.seed ?? 0}|phrase|${keys.join('|')}`))
+  const variants: string[] = []
+  parts.forEach((part, i) => {
+    const group = [...part].length > 1 ? (index.words.get(keys[i]) ?? []) : [...(index.chars.get(keys[i])?.values() ?? [])]
+    for (const e of group) {
+      if (e.text === part || opts.exclude?.(e.text)) continue
+      variants.push(parts.map((p, j) => (j === i ? e.text : p)).join(''))
+    }
+  })
+  if (!variants.length) return []
+  const known = (v: string) => (opts.known ? [...v].every((c) => opts.known!(c)) : false)
+  const ordered = [...shuffle(variants.filter(known), rng), ...shuffle(variants.filter((v) => !known(v)), rng)]
+  const picked = [parts.join(''), ...new Set(ordered)].slice(0, PHRASE_MAX)
+  const end = segs[keys.join(' ').split(' ').length - 1].end
+  return shuffle(picked, rng).map((text) => ({ text, end }))
+}
+
 /** Leiste zum Getippten: Wörter für die längste Silbenfolge zuerst, zuletzt Zeichen der ersten Silbe */
 export function imeCandidates(buf: string, index: ImeIndex, opts: CandidateOptions = {}): Candidate[] {
   const segs = segmentPinyin(buf)
-  const out: Candidate[] = []
+  const out: Candidate[] = opts.phrases ? phraseCandidates(segs, index, opts) : []
   for (let k = segs.length; k >= 1 && out.length < BAR_MAX; k--) {
     const key = segs
       .slice(0, k)

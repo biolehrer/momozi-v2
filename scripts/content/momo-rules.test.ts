@@ -40,6 +40,7 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       { id: 'pinyin', where: 'Pinyin fehlt.', pose: 'erklaert', pages: [page('Wo ist das Pinyin?')] },
       { id: 'sprechen', where: 'Sprechübung.', pose: 'sitzt', pages: [{ title: 'Sprich mit!', text: '{sprechpause} Minuten Pause.' }] },
       { id: 'tippen', where: 'Zeichen tippen.', pose: 'erklaert', pages: [page('Tippen wie in China'), { text: 'Warum eine eigene Tastatur.' }] },
+      { id: 'tippensatz', where: 'Satz tippen.', pose: 'erklaert', pages: [page('Ganze Sätze tippen')] },
       {
         id: 'zeichen',
         where: 'Erster Zeichen-Knoten.',
@@ -58,7 +59,7 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('12 Hinweise, 16 Seiten')
+    expect(r.summary).toBe('13 Hinweise, 17 Seiten')
   })
 
   it('verlangt einen Prüfvermerk', () => {
