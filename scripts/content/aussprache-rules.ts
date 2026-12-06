@@ -4,7 +4,10 @@
 // ein Laut wird an einer Silbe vorgeführt, die ihn als Anlaut oder Auslaut hat. Die vier Töne stehen in Reihenfolge an
 // derselben Silbe, damit man nur den Ton hört, der sich ändert. Ob die Aufnahmen da sind, prüft die App beim Abspielen
 // (die Audiodatenbank liegt nicht im Repo); gewählt sind Silben mit Wortaufnahme oder erkanntem Ton.
+// Aussprachehilfen und Texte mit Pinyin sind ausgezeichnet (src/lib/sound-hint.ts): Pinyin in { }, deutsche
+// Vergleichswörter als „i[ch]“. Längen zählen den Text, wie er zu sehen ist.
 import { cellOf, isTableKey, splitSyllableKey } from '../../src/lib/pinyin-table.ts'
+import { plainSoundHint, soundHintProblems } from '../../src/lib/sound-hint.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
 const FIELDS = new Set(['reviewed', 'title', 'summary', 'intro', 'sounds', 'toneIntro', 'tones', 'toneNote', 'tip'])
@@ -34,11 +37,14 @@ export function checkAussprache(file: string, data: unknown, today: string): Aus
   for (const m of checkReviewed(data.reviewed, today)) p(m)
 
   let length = 0
-  const text = (label: string, v: unknown, max?: number) => {
+  /** `hint`: Text mit Auszeichnung für Pinyin und Vergleichswörter (sound-hint.ts) */
+  const text = (label: string, v: unknown, max?: number, hint = false) => {
     checkGermanText(label, v).forEach(p)
     if (typeof v !== 'string') return
-    length += v.length
-    if (max && v.length > max) p(`${label}: länger als ${max} Zeichen`)
+    if (hint) for (const m of soundHintProblems(v)) p(`${label}: ${m}`)
+    const shown = hint ? plainSoundHint(v) : v
+    length += shown.length
+    if (max && shown.length > max) p(`${label}: länger als ${max} Zeichen`)
   }
   const list = (label: string, v: unknown): unknown[] => {
     if (Array.isArray(v)) return v
@@ -65,7 +71,7 @@ export function checkAussprache(file: string, data: unknown, today: string): Aus
     const label = `sounds[${i}]`
     if (!isObject(s)) return p(`${label}: Objekt erwartet`)
     for (const k of Object.keys(s)) if (!SOUND_FIELDS.has(k)) p(`${label}: unbekanntes Feld „${k}“`)
-    text(`${label}.text`, s.text, MAX_ROW)
+    text(`${label}.text`, s.text, MAX_ROW, true)
     if (typeof s.form !== 'string' || !/^[a-zü]+$/.test(s.form)) return p(`${label}.form: Anlaut oder Auslaut in Kleinbuchstaben erwartet`)
     if (forms.has(s.form)) p(`${label}.form: „${s.form}“ steht doppelt`)
     forms.add(s.form)
@@ -76,7 +82,7 @@ export function checkAussprache(file: string, data: unknown, today: string): Aus
       p(`${label}.listen: „${s.listen}“ hat „${s.form}“ weder als Anlaut noch als Auslaut`)
   })
 
-  text('toneIntro', data.toneIntro)
+  text('toneIntro', data.toneIntro, undefined, true)
   const tones = list('tones', data.tones)
   if (tones.length !== 4) p('tones: genau die vier Töne erwartet')
   const bases = new Set<string>()
@@ -84,7 +90,7 @@ export function checkAussprache(file: string, data: unknown, today: string): Aus
     const label = `tones[${i}]`
     if (!isObject(t)) return p(`${label}: Objekt erwartet`)
     for (const k of Object.keys(t)) if (!TONE_FIELDS.has(k)) p(`${label}: unbekanntes Feld „${k}“`)
-    text(`${label}.text`, t.text, MAX_ROW)
+    text(`${label}.text`, t.text, MAX_ROW, true)
     text(`${label}.de`, t.de, MAX_ROW)
     if (!syllable(`${label}.listen`, t.listen)) return
     const s = splitSyllableKey(t.listen)!
@@ -92,7 +98,7 @@ export function checkAussprache(file: string, data: unknown, today: string): Aus
     bases.add(s.syllable)
   })
   if (bases.size > 1) p(`tones: alle vier Töne an derselben Silbe erwartet, nicht an ${[...bases].join(', ')}`)
-  text('toneNote', data.toneNote)
+  text('toneNote', data.toneNote, undefined, true)
   text('tip', data.tip)
 
   if (length > MAX_TEXT) p(`zusammen ${length} Zeichen Text, höchstens ${MAX_TEXT} (etwa eine Minute Lesen)`)

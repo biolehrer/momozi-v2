@@ -5,6 +5,8 @@
   // verweist unten auf „Üben“, wo man Pinyin und Töne richtig lernt. Geübt wird hier nichts (Wunsch des Nutzers vom
   // 1.12.2026). „Gelesen“ merkt den Knoten als geschafft, ohne XP und ohne Eintrag für die Tagesserie.
   import Icon from '../components/Icon.svelte'
+  import SoundHint from '../components/SoundHint.svelte'
+  import SoundLegend from '../components/SoundLegend.svelte'
   import SpeakButton from '../components/SpeakButton.svelte'
   import { audio, hasSyllableAudio, playSyllable, preloadSyllables } from '../lib/audio.svelte'
   import { cardSyllables, shownSyllable, toneOfKey } from '../lib/aussprache'
@@ -75,13 +77,14 @@
         </header>
         <p class="summary">{card.summary}</p>
         {#each card.intro as p, i (i)}<p>{p}</p>{/each}
+        <SoundLegend />
 
         <ul class="rows" aria-label="Laute zum Anhören">
           {#each card.sounds as s (s.form)}
             <li class="row">
-              <span class="form">{s.form}</span>
+              <span class="form sound">{s.form}</span>
               <span class="row-text">
-                <span>{s.text}</span>
+                <span><SoundHint text={s.text} /></span>
                 <span class="say">Beispiel: <strong>{shownSyllable(s.listen)}</strong></span>
               </span>
               {@render listen(s.listen)}
@@ -89,20 +92,20 @@
           {/each}
         </ul>
 
-        <p>{card.toneIntro}</p>
+        <p><SoundHint text={card.toneIntro} /></p>
         <ul class="rows" aria-label="Die vier Töne zum Anhören">
           {#each card.tones as t, i (t.listen)}
             <li class="row">
               <span class="form syllable tone{toneOfKey(t.listen)}">{shownSyllable(t.listen)}</span>
               <span class="row-text">
-                <span><span class="tone-no">{i + 1}. Ton:</span> {t.text}</span>
+                <span><span class="tone-no">{i + 1}. Ton:</span> <SoundHint text={t.text} /></span>
                 <span class="say">„{t.de}“</span>
               </span>
               {@render listen(t.listen)}
             </li>
           {/each}
         </ul>
-        <p>{card.toneNote}</p>
+        <p><SoundHint text={card.toneNote} /></p>
 
         <div class="tip">
           <strong>Tipp</strong>
@@ -239,6 +242,10 @@
     font-size: 1.35rem;
     font-weight: 700;
     line-height: 1.2;
+  }
+  /* Pinyin in der Akzentfarbe wie in den Aussprachehilfen (components/SoundHint.svelte) */
+  .form.sound {
+    color: var(--accent);
   }
   .row-text {
     flex: 1;

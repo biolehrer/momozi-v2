@@ -6,9 +6,12 @@
 // eindeutig. Die Laute der Anlaut- und Auslautgruppen decken alle Anlaute und Auslaute der Tabelle ab.
 // Die Texte bleiben knapp (Rückmeldung des Nutzers vom 30.11.2026: auf den ersten Blick zu viel Text): Die
 // Aussprachehilfe, die immer zu sehen ist, hat höchstens MAX_HINT Zeichen, Genaueres steht in `more` und erscheint erst
-// auf Antippen.
+// auf Antippen. Aussprachehilfen sind ausgezeichnet (src/lib/sound-hint.ts, Rückmeldung 6.12.2026: sonst unklar, was
+// Pinyin ist und was das deutsche Wort): Pinyin in { }, deutsche Vergleichswörter als „i[ch]“ mit dem gemeinten Laut in
+// [ ]. Pinyin-Laute ohne Auszeichnung meldet die Prüfung; Längen zählen den Text, wie er zu sehen ist.
 import { allStages, type PinyinFocus } from '../../src/lib/pinyin-course.ts'
 import { cellOf, isTableKey, splitSyllableKey, TABLE_FINALS, TABLE_INITIALS } from '../../src/lib/pinyin-table.ts'
+import { plainSoundHint, soundHintProblems } from '../../src/lib/sound-hint.ts'
 import { SYLLABLES } from '../../src/lib/syllables.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
@@ -49,6 +52,12 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
     return []
   }
   const text = (label: string, v: unknown, required = true) => checkGermanText(label, v, required).forEach(p)
+  /** Text mit Auszeichnung für Pinyin und Vergleichswörter */
+  const hint = (label: string, v: unknown, required = true) => {
+    text(label, v, required)
+    if (typeof v === 'string') for (const m of soundHintProblems(v)) p(`${label}: ${m}`)
+  }
+  const shown = (v: unknown) => (typeof v === 'string' ? plainSoundHint(v) : v)
   /** Silbe der Tabelle im 1. bis 4. Ton? */
   const syllable = (label: string, key: unknown): key is string => {
     if (typeof key === 'string' && isTableKey(key)) return true
@@ -58,8 +67,8 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
 
   const intro = list('intro', data.intro)
   if (!intro.length) p('intro: fehlt')
-  intro.forEach((t, i) => text(`intro[${i}]`, t))
-  const introLength = intro.reduce((n: number, t) => n + (typeof t === 'string' ? t.length : 0), 0)
+  intro.forEach((t, i) => hint(`intro[${i}]`, t))
+  const introLength = intro.reduce((n: number, t) => n + (typeof t === 'string' ? plainSoundHint(t).length : 0), 0)
   if (introLength > MAX_INTRO) p(`intro: zusammen länger als ${MAX_INTRO} Zeichen`)
   /** Text, der immer zu sehen ist: höchstens `max` Zeichen */
   const short = (label: string, v: unknown, max: number) => {
@@ -94,11 +103,12 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
       else if (ids.has(id)) p(`${sl}: id „${id}“ doppelt`)
       else ids.add(id)
       const label = typeof id === 'string' ? `Etappe „${id}“` : sl
-      for (const f of ['title', 'glyph', 'goal']) text(`${label}.${f}`, s[f])
-      short(`${label}.goal`, s.goal, MAX_GOAL)
+      for (const f of ['title', 'glyph']) text(`${label}.${f}`, s[f])
+      hint(`${label}.goal`, s.goal)
+      short(`${label}.goal`, shown(s.goal), MAX_GOAL)
       if (typeof s.glyph === 'string' && [...s.glyph].length > MAX_GLYPH) p(`${label}: glyph länger als ${MAX_GLYPH} Zeichen`)
-      text(`${label}.intro`, s.intro, false)
-      text(`${label}.tip`, s.tip, false)
+      hint(`${label}.intro`, s.intro, false)
+      hint(`${label}.tip`, s.tip, false)
 
       const sounds = list(`${label}.sounds`, s.sounds)
       if (!sounds.length) p(`${label}: keine Laute`)
@@ -107,9 +117,9 @@ export function checkPinyin(file: string, data: unknown, today: string): PinyinR
         if (!isObject(x)) return p(`${xl}: Objekt erwartet`)
         for (const k of Object.keys(x)) if (!SOUND_FIELDS.has(k)) p(`${xl}: unbekanntes Feld „${k}“`)
         text(`${xl}.sound`, x.sound)
-        text(`${xl}.text`, x.text)
-        short(`${xl}.text`, x.text, MAX_HINT)
-        text(`${xl}.more`, x.more, false)
+        hint(`${xl}.text`, x.text)
+        short(`${xl}.text`, shown(x.text), MAX_HINT)
+        hint(`${xl}.more`, x.more, false)
         const examples = list(`${xl}.examples`, x.examples)
         if (!examples.length) p(`${xl}: Beispiele fehlen`)
         if (examples.length > MAX_EXAMPLES) p(`${xl}: mehr als ${MAX_EXAMPLES} Beispiele`)
