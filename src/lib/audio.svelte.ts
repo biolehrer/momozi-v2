@@ -20,7 +20,6 @@
 // Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten die Stimmen ihrer Rollen.
 import { envelope, LEVEL_RATE, levelAt, type LevelTrack } from './voice-level'
 import { lineGap, loudness, speechSpan } from './dialogue-audio'
-import type { CueNote } from './cue-notes'
 import { renderSfx, type Playing, type Sfx } from './sfx'
 import { loadLatest, MissingAudio, staleAudioUrls, throttled } from './audio-cache'
 import {
@@ -777,40 +776,6 @@ export function playSfx(sfx: Sfx, delay = 0): Playing | null {
     return playing
   } catch {
     return null // ohne Klang weiter
-  }
-}
-
-/**
- * Kurzer Klang aus Tönen (lib/cue-notes.ts, Klänge für richtig und falsch): sanft ein- und ausgeblendet, unabhängig von
- * der laufenden Aussprache (stopAudio hält ihn nicht an). Wirkt nur aus einer Berührung heraus, wie alles hier.
- */
-export function playNotes(notes: readonly CueNote[]) {
-  const c = prepare()
-  if (!c || c.state === 'closed') return
-  try {
-    const t0 = c.currentTime + 0.01
-    let end = t0
-    for (const n of notes) {
-      const a = t0 + n.at
-      const e = a + n.dur
-      const osc = c.createOscillator()
-      osc.type = n.wave
-      osc.frequency.setValueAtTime(n.f, a)
-      if (n.to) osc.frequency.exponentialRampToValueAtTime(n.to, e)
-      const gain = c.createGain()
-      // schnell an, kurz halten und leicht abklingen, am Ende rasch aus (klingt voller als gleich auszuklingen)
-      gain.gain.setValueAtTime(0.0001, a)
-      gain.gain.exponentialRampToValueAtTime(n.gain, a + 0.006)
-      gain.gain.exponentialRampToValueAtTime(n.gain * 0.6, Math.max(a + 0.007, e - 0.03))
-      gain.gain.exponentialRampToValueAtTime(0.0001, e)
-      osc.connect(gain).connect(c.destination)
-      osc.start(a)
-      osc.stop(e + 0.02)
-      end = Math.max(end, e)
-    }
-    cue = { c, end: end + 0.03 }
-  } catch {
-    // ohne Klang weiter
   }
 }
 

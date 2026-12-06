@@ -1,7 +1,8 @@
-// Klänge der App aus lib/sfx.ts, vom Nutzer am 6.12.2026 aus Hörproben gewählt: Seide beim Auf- und Einrollen der
-// Schriftrolle, Gummistempel fürs Siegel. Reine Daten. Leise im Hintergrund (gemessen rund −27 LUFS gegen etwa −17 bei
-// der Stimme; Spitzen höchstens 0,41, beim Rendern mit OfflineAudioContext gemessen). Richtig und falsch spielen noch
-// die Töne aus lib/cue-notes.ts.
+// Klänge der App aus lib/sfx.ts, vom Nutzer am 6.12.2026 aus Hörproben gewählt (die alten Sinustöne klangen „billig, wie
+// ein Levelup in einem Spiel“): Holz für richtig und falsch, Seide beim Auf- und Einrollen der Schriftrolle, Gummistempel
+// fürs Siegel. Reine Daten. Lautstärke beim Rendern mit OfflineAudioContext gemessen: richtig und falsch rund −23,5 LUFS
+// (etwas leiser als die alten Töne; Wunsch vom 1.12.: 20–30 % leiser als die Stimme, die bei etwa −17 liegt), Rolle und
+// Siegel leiser im Hintergrund (rund −27); Spitzen höchstens 0,56.
 import type { Layer, Mode, Noise, Sfx } from './sfx'
 
 // ——— Bausteine ———
@@ -20,12 +21,36 @@ const click = (at: number, f: number, gain: number, dur = 0.012): Layer => ({
   seed: 3,
 })
 
+/** ab hier darf die Aussprache nach richtig oder falsch beginnen (s); länger nicht, sonst wartet sie spürbar */
+export const CUE_MAX = 0.15
+
+/** hohler Holzblock / Bambus */
+const WOOD: Mode[] = [
+  { r: 1, g: 1, t60: 0.16 },
+  { r: 2.71, g: 0.32, t60: 0.06 },
+  { r: 4.63, g: 0.12, t60: 0.035 },
+]
+
 /** dumpfes, gedämpftes Holz */
 const WOOD_DULL: Mode[] = [
   { r: 1, g: 1, t60: 0.11 },
   { r: 2.32, g: 0.22, t60: 0.045 },
   { r: 3.9, g: 0.06, t60: 0.025 },
 ]
+
+const wood = (at: number, f: number, gain: number, modes = WOOD): Layer[] => [
+  { kind: 'strike', at, f, gain, modes },
+  click(at, Math.min(f * 3, 6000), gain * 0.9),
+]
+
+// ——— richtig / falsch ———
+
+export const CUES: Record<'good' | 'bad', Sfx> = {
+  // zwei leichte Holzschläge, eine Quarte aufwärts (A5, D6)
+  good: { gain: 0.375, room: 0.14, hold: 0.12, layers: [...wood(0, 880, 0.55), ...wood(0.075, 1174.66, 0.7)] },
+  // ein dumpfer, tiefer Holzschlag
+  bad: { gain: 0.5, room: 0.12, hold: 0.12, layers: wood(0, 262, 0.9, WOOD_DULL) },
+}
 
 // ——— Schriftrolle ———
 
