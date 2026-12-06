@@ -239,6 +239,11 @@ export function answerRun(r: PinyinRun, correct: boolean): PinyinRun {
   return next
 }
 
+/** Silben, die in dieser Runde beim ersten Versuch falsch waren (für den Abschluss), ohne Doppelte */
+export function missedSyllables(r: PinyinRun): string[] {
+  return [...new Set(r.missed.map((at) => r.queue[at]?.say).filter((k): k is string => !!k))]
+}
+
 /** Lernstand des Bereichs (gespeichert unter meta „pinyin“): je geschaffter Etappe wann und wie gut */
 export interface PinyinProgress {
   stages: Record<string, { at: number; best: number }>

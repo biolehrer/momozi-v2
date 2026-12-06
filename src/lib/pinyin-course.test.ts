@@ -12,6 +12,7 @@ import {
   emptyProgress,
   markStage,
   mimicSyllables,
+  missedSyllables,
   nextStage,
   runFinished,
   runItem,
@@ -266,5 +267,18 @@ describe('Merksatz nach Verwechslung', () => {
   })
   it('gibt in Schreib-Etappen keinen Merksatz', () => {
     expect(contrastSounds({ sounds }, 'spelling', ['bao1', 'pao1'])).toEqual([])
+  })
+})
+
+describe('Abschluss einer Runde', () => {
+  it('nennt die beim ersten Versuch falschen Silben einmal', () => {
+    let r = startRun([
+      { say: 'ba1', options: ['ba1', 'pa1'], kind: 'listen' },
+      { say: 'pa1', options: ['ba1', 'pa1'], kind: 'listen' },
+    ])
+    r = answerRun(r, false)
+    r = answerRun(r, true)
+    r = answerRun(r, false)
+    expect(missedSyllables(r)).toEqual(['ba1'])
   })
 })

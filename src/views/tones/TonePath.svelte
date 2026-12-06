@@ -2,10 +2,12 @@
   // Reiter „Lernen“ unter „Töne“ (#/toene): kurzer Pfad in Etappen (content/toene.json, units), gezeichnet von
   // components/StagePath.svelte wie unter „Pinyin üben“. Antippen öffnet die Etappe (#/toene/etappe?id=…). Der Weg zu
   // „Pinyin üben“ steht klein am Ende. Verwechselt jemand zwei Töne oft (lib/tone-confusions.ts), steht über dem Pfad
-  // ein Hinweis mit der gezielten Runde.
+  // ein Hinweis mit der gezielten Runde. Jeder Teil ist eine Notenzeile, die Etappen sitzen darauf wie Noten
+  // (components/stages/ToneStaff.svelte).
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
   import StagePath from '../../components/StagePath.svelte'
+  import ToneStaff from '../../components/stages/ToneStaff.svelte'
   import { PATH_SEALS } from '../../lib/pinyin-course'
   import { go } from '../../lib/router.svelte'
   import ToneContour from '../../components/tones/ToneContour.svelte'
@@ -20,6 +22,9 @@
 </script>
 
 <StagePath units={units} progress={toneProgress.value} load={loadToneProgress} href={(id) => `/toene/etappe?id=${id}`} introTitle="Was sind Töne?" seal={PATH_SEALS.tones}>
+  {#snippet trail(unit, offset, st)}
+    <ToneStaff {unit} {offset} done={st.done} next={st.next} fresh={st.fresh} href={(id) => `/toene/etappe?id=${id}`} />
+  {/snippet}
   {#snippet intro()}
     {#each paragraphs as p, i (i)}<p><RichText text={p} /></p>{/each}
   {/snippet}
