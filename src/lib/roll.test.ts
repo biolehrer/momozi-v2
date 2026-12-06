@@ -10,10 +10,12 @@ import {
   centerOn,
   easeInOut,
   inkPath,
+  pathMode,
   rollFrame,
   rollLayout,
   rollRng,
   shelfShare,
+  stationDots,
   wayPoints,
 } from './roll'
 
@@ -139,5 +141,32 @@ describe('Auf- und Einrollen', () => {
   it('holt eine Stelle in die Mitte', () => {
     expect(centerOn(600, 400, 18)).toBe(418)
     expect(centerOn(50, 400, 18)).toBe(0)
+  })
+})
+
+describe('pathMode', () => {
+  it('Handy und Tablet hochkant: Fenster unter der Rolle', () => {
+    expect(pathMode(390, 700)).toBe('stack')
+    expect(pathMode(732, 1100)).toBe('stack')
+    expect(pathMode(600, 400)).toBe('stack')
+  })
+  it('quer mit wenig Höhe: Fenster daneben', () => {
+    expect(pathMode(756, 320)).toBe('side')
+    expect(pathMode(1032, 570)).toBe('side')
+  })
+  it('quer, breit und hoch genug: zweispaltiges Fenster darunter', () => {
+    expect(pathMode(1032, 730)).toBe('wide')
+    expect(pathMode(1192, 830)).toBe('wide')
+  })
+  it('fast quadratisch bleibt untereinander', () => {
+    expect(pathMode(800, 760)).toBe('stack')
+  })
+})
+
+describe('stationDots', () => {
+  it('markiert die Stationen im sichtbaren Ausschnitt', () => {
+    const dots = stationDots([104, 228, 352, 476], ['done', 'current', 'open', 'locked'], 150, 400)
+    expect(dots.map((d) => d.inView)).toEqual([false, true, true, false])
+    expect(dots.map((d) => d.state)).toEqual(['done', 'current', 'open', 'locked'])
   })
 })
