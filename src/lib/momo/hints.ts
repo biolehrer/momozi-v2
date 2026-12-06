@@ -36,9 +36,8 @@
 // einer, und Sprechen und Pinyin ließen der ersten Grammatikkarte und Lena den Vortritt; so rutschte die Erklärung der
 // Sprechübung bis in Teil 3 von Lektion 1, nach vier Sprechübungen ohne Erklärung (Rückmeldung des Nutzers vom
 // 1.12.2026: Sie soll bei der allerersten kommen).
-// Ausschalten lässt Momo sich nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. Zum Testen kommt er mit
-// `always` (Optionen: „Momo jedes Mal zeigen“) bei jedem Anlass, in einer Lektionsrunde jeder Hinweis einmal (wie beim
-// ersten Mal).
+// Ausschalten lässt Momo sich nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder (alle von vorn: „Momos
+// Hinweise zurücksetzen“ in den Optionen).
 // Platzhalter halten Zahlen in den Texten aktuell: {lektion:<Grammatik-ID>} (Nummer der Lektion mit diesem
 // Grammatikpunkt), {sprechpause} (Minuten Pause nach „Gerade nicht“), {bestehen} (Prozent zum Bestehen des
 // Abschlusstests), {stufe} (HSK-Stufe des Abschlusstests, nennt die Seite).
@@ -107,9 +106,9 @@ export interface MomoFile {
   hints: MomoHint[]
 }
 
-/** Darf der Hinweis jetzt kommen? Wenn er noch nicht gezeigt wurde; zum Testen (`always`) bei jedem Anlass */
-export function hintDue(id: MomoHintId, seen: ReadonlySet<string>, always = false): boolean {
-  return always || !seen.has(id)
+/** Darf der Hinweis jetzt kommen? Wenn er noch nicht gezeigt wurde */
+export function hintDue(id: MomoHintId, seen: ReadonlySet<string>): boolean {
+  return !seen.has(id)
 }
 
 /**
@@ -183,8 +182,7 @@ export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId
 
 /**
  * Hinweise für die Übung, die in einer Lektionsrunde gerade erscheint: die passenden, die in dieser Runde noch nicht
- * kamen (`shown`). Ob sie überhaupt noch fällig sind, entscheidet hintDue; zum Testen (`always`) kommt so jeder Hinweis
- * einmal je Runde, bei seinem ersten Anlass darin.
+ * kamen (`shown`). Ob sie überhaupt noch fällig sind, entscheidet hintDue.
  */
 export function lessonHints(ex: Exercise, ctx: ExerciseContext, shown: ReadonlySet<MomoHintId>): MomoHintId[] {
   return hintsForExercise(ex, ctx).filter((id) => !shown.has(id))

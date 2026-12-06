@@ -243,7 +243,7 @@
 
   // Momo, sobald eine Karte steht (lib/momo/hints.ts). Nichts bleibt scharf, der ganze Hintergrund ist unscharf (Wunsch
   // des Nutzers für den Zeichen-Bereich). Tippt man vorher schon, kommt er bei der nächsten passenden Karte; jeder
-  // Hinweis höchstens einmal je Runde (auch mit „Momo jedes Mal zeigen“).
+  // Hinweis höchstens einmal je Runde.
   //  - schreiben: erste Karte mit Zeichenfläche (Kennenlernen oder Schreiben), hier wie im Zeichen-Knoten
   //  - zeichen: im ersten Zeichen-Knoten gleich danach im selben Auftritt (chain): Zeichen kommen im Pfad nur ab und
   //    zu, weiterüben unter „Zeichen üben“. Kam schreiben schon unter „Zeichen üben“, steht zeichen allein da.

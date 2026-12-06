@@ -28,12 +28,6 @@ describe('hintDue', () => {
     expect(hintDue('sprechen', new Set(['hallo']))).toBe(true)
     expect(hintDue('pinyin', new Set(['hallo', 'pinyin']))).toBe(false)
   })
-
-  it('zeigt zum Testen jeden Hinweis bei jedem Anlass', () => {
-    expect(hintDue('grammatik', new Set(['grammatik']), true)).toBe(true)
-    expect(hintDue('sprechen', new Set(), true)).toBe(true)
-    expect(hintDue('grammatik', new Set(['grammatik']), false)).toBe(false)
-  })
 })
 
 describe('greetDue', () => {
@@ -128,11 +122,11 @@ describe('lessonHints', () => {
   const lena: Exercise = { kind: 'word-intro', key: '丽娜|li4 na4' }
 
   /** eine Runde so durchgehen wie Lesson.svelte: bei jeder Übung der erste fällige Hinweis, der in der Runde noch fehlt */
-  function walk(round: readonly Exercise[], seen: Set<string>, always = false, c = ctx()): string[] {
+  function walk(round: readonly Exercise[], seen: Set<string>, c = ctx()): string[] {
     const shown = new Set<MomoHintId>()
     const out: string[] = []
     round.forEach((ex, i) => {
-      const id = lessonHints(ex, c, shown).find((h) => hintDue(h, seen, always))
+      const id = lessonHints(ex, c, shown).find((h) => hintDue(h, seen))
       if (!id) return
       seen.add(id)
       shown.add(id)
@@ -156,7 +150,7 @@ describe('lessonHints', () => {
 
   it('erklärt fehlendes Pinyin bei seinem ersten Anlass, auch nach der Sprechübung in derselben Runde', () => {
     const missing = ctx({ pinyinMissing: () => true })
-    expect(walk([speak('你|ni3'), word('好|hao3')], new Set(['hallo']), false, missing)).toEqual(['1:sprechen', '2:pinyin'])
+    expect(walk([speak('你|ni3'), word('好|hao3')], new Set(['hallo']), missing)).toEqual(['1:sprechen', '2:pinyin'])
   })
 
   it('zeigt jeden Hinweis nur einmal, auch über Runden hinweg', () => {
@@ -164,13 +158,6 @@ describe('lessonHints', () => {
     expect(walk([speak('你|ni3'), speak('好|hao3')], seen)).toEqual(['1:sprechen'])
     expect(walk([speak('你|ni3'), grammar], seen)).toEqual(['2:grammatik'])
     expect(walk([speak('你|ni3'), grammar, lena], new Set(['sprechen', 'grammatik', 'lena']))).toEqual([])
-  })
-
-  it('zeigt zum Testen jeden Hinweis einmal je Runde', () => {
-    const seen = new Set(['hallo', 'sprechen', 'grammatik'])
-    const round: Exercise[] = [speak('你|ni3'), grammar, speak('好|hao3'), { kind: 'grammar', id: 'h1-g02' }]
-    expect(walk(round, seen, true)).toEqual(['1:sprechen', '2:grammatik'])
-    expect(walk(round, seen, true)).toEqual(['1:sprechen', '2:grammatik'])
   })
 
   it('lässt Kultur-Karten aus', () => {

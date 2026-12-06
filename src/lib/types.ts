@@ -85,7 +85,6 @@ export interface Settings {
   /** Testmodus: alle Lektionen des Lernpfads freischalten */
   unlockAll: boolean
   /** Testmodus: Momos Hinweise bei jedem Anlass zeigen, nicht nur beim ersten Mal (lib/momo) */
-  momoAlways: boolean
 }
 
 /** Lektion im Lernpfad, die mindestens einmal abgeschlossen wurde */
