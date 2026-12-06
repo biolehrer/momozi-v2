@@ -1397,9 +1397,11 @@ kbd.key {
 .tile.used .t-py {
   color: transparent;
 }
-/* eine gewählte Antwort bleibt unter dem Mauszeiger deutlich gewählt (sonst sähe sie nur etwas heller aus) */
+/* eine gewählte Antwort bleibt unter dem Mauszeiger deutlich gewählt (sonst sähe sie nur etwas heller aus); nach der
+   Antwort bleiben manche Karten zum Anhören antippbar (aria-disabled statt disabled, Pinyin und Töne): dann behalten sie
+   ihr Grün oder Rot auch unter dem Mauszeiger */
 @media (hover: hover) and (pointer: fine) {
-  .option:not(:disabled, .selected):hover,
+  .option:not(:disabled, [aria-disabled='true'], .selected, .good, .bad):hover,
   .tile:not(:disabled):hover {
     border-color: var(--outline);
     background: var(--surface-2);
