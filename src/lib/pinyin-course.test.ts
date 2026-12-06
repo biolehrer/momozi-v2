@@ -4,6 +4,7 @@ import {
   answerRun,
   checkDictation,
   completesPath,
+  contrastSounds,
   dictationAnswer,
   dictationNote,
   doneCount,
@@ -236,5 +237,34 @@ describe('Aufnahmen und Beispiele je Silbe', () => {
     expect(files.get('nv3')).toBe('c.mp3')
     expect(files.has('ba4')).toBe(false)
     expect(files.get('de5')).toBe('e.mp3')
+  })
+})
+
+describe('Merksatz nach Verwechslung', () => {
+  const sounds = [
+    { sound: 'b', text: 'Ohne Hauch', examples: [] },
+    { sound: 'p', text: 'Mit Hauch', examples: [] },
+    { sound: 'm', text: 'Wie im Deutschen', examples: [] },
+    { sound: 'f', text: 'Wie im Deutschen', examples: [] },
+  ]
+  it('nennt die Anlaute, in denen sich die Silben unterscheiden, die richtige zuerst', () => {
+    expect(contrastSounds({ sounds }, 'initial', ['pao1', 'bao1']).map((s) => s.sound)).toEqual(['p', 'b'])
+  })
+  it('schweigt, wenn beide Laute wie im Deutschen klingen oder ein Laut fehlt', () => {
+    expect(contrastSounds({ sounds }, 'initial', ['mei2', 'fei2'])).toEqual([])
+    expect(contrastSounds({ sounds }, 'initial', ['bai2', 'tai2'])).toEqual([])
+  })
+  it('vergleicht in Auslaut-Etappen den Auslaut, auch in Kurz- und ü-Schreibung', () => {
+    const finals = [
+      { sound: 'iu', text: 'Wie „iou“', examples: [] },
+      { sound: 'ü', text: 'Wie „ü“', examples: [] },
+      { sound: 'u', text: 'Lippen rund', examples: [] },
+      { sound: 'ie', text: 'Wie „i-e“', examples: [] },
+    ]
+    expect(contrastSounds({ sounds: finals }, 'final', ['lu4', 'lv4']).map((s) => s.sound)).toEqual(['u', 'ü'])
+    expect(contrastSounds({ sounds: finals }, 'final', ['jiu1', 'jie1']).map((s) => s.sound)).toEqual(['iu', 'ie'])
+  })
+  it('gibt in Schreib-Etappen keinen Merksatz', () => {
+    expect(contrastSounds({ sounds }, 'spelling', ['bao1', 'pao1'])).toEqual([])
   })
 })

@@ -3,6 +3,7 @@
 // Hier steht nur Rechenlogik ohne Svelte-Zustand: welche Aufgaben eine Runde stellt, wie sie abläuft und was als
 // geschafft gilt (Tests: pinyin-course.test.ts). Silben mit Ton als Schlüssel wie in pinyin-table.ts („ba1“, „lv4“).
 import type { Reviewed } from './content.ts'
+import { cellOf, splitSyllableKey, TABLE_FINALS } from './pinyin-table.ts'
 import { shuffle, type Rng } from './rng.ts'
 
 /** Was die Etappen einer Gruppe üben: Anlaute, Auslaute oder Schreibregeln */
@@ -306,6 +307,33 @@ export function mimicSyllables(stage: PinyinStage, usable: (key: string) => bool
     seen.add(key)
     out.push({ sound: s.sound, key })
   }
+  return out
+}
+
+/** Laute, die „wie im Deutschen“ klingen: Ihr Unterschied braucht nach einem Fehler keinen Merksatz */
+const PLAIN_SOUND = /^wie im deutschen$/i
+
+/**
+ * Merksatz nach einer verwechselten Silbe (Runde einer Etappe): die Laute der Etappe, in denen sich die Silben `keys`
+ * unterscheiden, je mit ihrer kurzen Hilfe, in der Reihenfolge von `keys` (die richtige Silbe zuerst übergeben). In
+ * den Anlaut-Etappen zählt der Anlaut, in den Auslaut-Etappen der Auslaut (iu und iou, ü und v sind derselbe). Leer,
+ * wenn ein Laut nicht in der Etappe steht, sich nichts unterscheidet, alle nur „wie im Deutschen“ klingen oder die
+ * Etappe Schreibregeln übt.
+ */
+export function contrastSounds(stage: Pick<PinyinStage, 'sounds'>, focus: PinyinFocus, keys: readonly string[]): PinyinSound[] {
+  if (focus === 'spelling') return []
+  const finalId = (sound: string) => TABLE_FINALS.find((f) => f.label === sound)?.id ?? sound.replace(/ü/g, 'v')
+  const out: PinyinSound[] = []
+  for (const key of keys) {
+    const syl = splitSyllableKey(key)?.syllable
+    if (!syl) return []
+    const cell = cellOf(syl)
+    const part = focus === 'initial' ? cell.initial : cell.final
+    const sound = stage.sounds.find((s) => (focus === 'initial' ? s.sound === part : finalId(s.sound) === part))
+    if (!sound) return []
+    if (!out.includes(sound)) out.push(sound)
+  }
+  if (out.length < 2 || out.every((s) => PLAIN_SOUND.test(s.text.trim()))) return []
   return out
 }
 
