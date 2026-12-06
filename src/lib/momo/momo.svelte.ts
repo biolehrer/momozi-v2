@@ -88,32 +88,51 @@ export interface MomoOptions {
   spot?: (id: MomoHintId, page: number) => Element | null
   /** Werte für Platzhalter, die nur die Seite kennt */
   facts?: Readonly<Record<string, string>>
-  /** wenn der Hinweis erscheint */
+  /** wenn der Hinweis erscheint (bei `chain` für jeden gezeigten) */
   onshow?: (id: MomoHintId) => void
+  /**
+   * alle fälligen Hinweise aus `ids` als ein Auftritt, Seite an Seite (sonst nur der erste): für zwei Hinweise, die
+   * beim ersten Mal zusammen kommen, einzeln aber auch an anderer Stelle (schreiben und zeichen im ersten Zeichen-Knoten)
+   */
+  chain?: boolean
 }
 
-/** Den ersten fälligen Hinweis aus `ids` gleich zeigen; false, wenn keiner dran ist */
+/** Den ersten fälligen Hinweis aus `ids` gleich zeigen (mit `chain` alle fälligen nacheinander); false, wenn keiner dran ist */
 export function showMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): boolean {
   return untrack(() => {
-    const id = ids.find(momoWants)
-    const hint = id && hints.get(id)
-    if (!id || !hint) return false
     const fact = factsFor(opts.facts)
+    const shown: MomoHintId[] = []
     const pages: MomoPageShown[] = []
-    for (const p of hint.pages) {
-      const text = fillText(p.text, fact)
-      const title = p.title === undefined ? undefined : fillText(p.title, fact)
-      if (text === null || title === null) return false
-      pages.push({ title, text, pose: p.pose ?? hint.pose })
+    for (const id of ids) {
+      const hint = momoWants(id) ? hints.get(id) : undefined
+      if (!hint) continue
+      const own: MomoPageShown[] = []
+      for (const p of hint.pages) {
+        const text = fillText(p.text, fact)
+        const title = p.title === undefined ? undefined : fillText(p.title, fact)
+        if (text === null || title === null) {
+          own.length = 0
+          break
+        }
+        own.push({ title, text, pose: p.pose ?? hint.pose })
+      }
+      if (!own.length) continue
+      shown.push(id)
+      pages.push(...own)
+      if (!opts.chain) break
     }
-    if (!momo.seen.includes(id)) {
-      momo.seen = [...momo.seen, id]
+    const id = shown[0]
+    if (!id) return false
+    const hint = hints.get(id)!
+    const fresh = shown.filter((x) => !momo.seen.includes(x))
+    if (fresh.length) {
+      momo.seen = [...momo.seen, ...fresh]
       void setMeta(SEEN_KEY, momo.seen).catch(() => {})
     }
     clearTimeout(leaveTimer)
     momo.closing = false
     momo.open = { id, pages, page: 0, wave: !!hint.wave, spot: opts.spot ? (page) => opts.spot!(id, page) : undefined }
-    opts.onshow?.(id)
+    for (const x of shown) opts.onshow?.(x)
     return true
   })
 }

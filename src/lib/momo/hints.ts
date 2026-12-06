@@ -16,16 +16,20 @@
 //   tippen        erstes „Zeichen tippen“ (zwei Seiten, gegen Ende von Einheit 1): wie man tippt, und warum die App eine
 //                 eigene Tastatur hat (fair: Sie bestimmt, was in der Leiste steht)
 //   tippensatz    erster Satz zum Tippen (ab Einheit 3): Wort für Wort oder am Stück, Wortgruppen in der Leiste
-//   zeichen       erster Zeichen-Knoten im Lernpfad, erste Karte (zwei Seiten): wie Schreiben geht, und dass man
-//                 unter „Zeichen üben“ selbst weiterübt
-//   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut
+//   ueben         erstes Öffnen des Tabs „Üben“, sobald es etwas zu wiederholen gibt: was „Wiederholen“ tut, dass Fälliges
+//                 auch in jeder Lektion steckt, und dass „Zeichen üben“ einen eigenen Plan hat; „Wiederholen“ bleibt scharf
+//   schreiben     erste Karte mit Zeichenfläche (Kennenlernen oder Schreiben), unter „Zeichen üben“ oder im Zeichen-Knoten:
+//                 erst nachzeichnen, dann aus dem Gedächtnis, Reihenfolge und Richtung zählen, „Tipp“
+//   zeichen       erster Zeichen-Knoten im Lernpfad, erste Karte, direkt nach schreiben als zweite Seite desselben
+//                 Auftritts (chain): Im Pfad kommen Zeichen nur ab und zu, selbst weiterüben unter „Zeichen üben“
+//   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut, Decks, Lupe
 //   bewerten      erste Abfrage einer Runde unter „Zeichen üben“ (zwei Seiten, nicht im Zeichen-Knoten): was die vier
 //                 Tasten Nochmal, Schwer, Gut, Leicht bewirken, was die Zeile darunter sagt, was die App selbst
 //                 bewertet (Töne, falsches Schreiben), dass von einem Wort am Tag meist nur Schreiben und eine weitere
 //                 Abfrage kommen und dass fehlerfreies Schreiben Töne und Pinyin seltener macht
 //   woerterbuch   Suche unter „Zeichen üben“: Schalter „Auch im Wörterbuch suchen“ zum ersten Mal eingeschaltet;
 //                 Treffer aus HanDeDict sind ungeprüft und haben keine Aussprache
-// Bei den Hinweisen unter „Zeichen üben“ (zeichen, zeichenueben, bewerten, woerterbuch) bleibt nichts scharf, der ganze
+// Bei den Hinweisen unter „Zeichen üben“ (schreiben, zeichen, zeichenueben, bewerten, woerterbuch) bleibt nichts scharf, der ganze
 // Hintergrund ist unscharf.
 // Jeder Hinweis kommt bei seinem ersten Anlass, in einer Lektionsrunde also auch mehrere (Lesson.svelte), aber nie zwei
 // auf einmal und nie mitten in eine Antwort: Er kommt, wenn eine Übung erscheint. Früher kam in einer Runde höchstens
@@ -53,6 +57,8 @@ export const MOMO_HINTS = [
   'sprechen',
   'tippen',
   'tippensatz',
+  'ueben',
+  'schreiben',
   'zeichen',
   'zeichenueben',
   'bewerten',
