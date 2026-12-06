@@ -46,6 +46,7 @@
 <svelte:window {onkeydown} />
 
 <div class="ex thumb sheet-room">
+  <div class="ex-side">
   <p class="ex-label">Ergänze die Lücke</p>
   <div class="prompt">
     <SentenceText
@@ -58,6 +59,8 @@
     />
     <p class="muted">{s.de}</p>
   </div>
+  </div>
+  <div class="ex-stage">
   <div class="options zh">
     {#each ex.options as k, i (k)}
       {@const w = data.words.get(k)!}
@@ -76,5 +79,6 @@
         <OptionMark mark={!solved ? null : k === right ? 'good' : chosen === k ? 'bad' : null} />
       </button>
     {/each}
+  </div>
   </div>
 </div>

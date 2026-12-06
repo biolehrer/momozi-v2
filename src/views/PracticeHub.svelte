@@ -373,6 +373,24 @@
     line-height: 1.3;
   }
 
+  /* Querformat (Tablet quer, PC): so breit wie die Spalte der Seite (--col, bündig mit dem Titel), die Kacheln als Raster
+     in einer Reihe unter dem großen Knopf */
+  @media (orientation: landscape) and (min-width: 900px) and (min-height: 500px) {
+    .hub {
+      max-width: none;
+    }
+    .tiles {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .tile {
+      justify-content: flex-start;
+      min-height: 180px;
+      padding: 20px;
+    }
+  }
+
   @media (hover: hover) and (pointer: fine) {
     .review:not(:disabled):hover {
       filter: brightness(1.05);

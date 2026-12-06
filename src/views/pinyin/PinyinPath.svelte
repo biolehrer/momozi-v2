@@ -280,6 +280,21 @@
     gap: 2px;
     font-weight: 750;
   }
+  /* Querformat (Tablet quer, PC): die Teile nebeneinander statt untereinander, so passt der ganze Pfad auf einen Blick */
+  @media (orientation: landscape) and (min-width: 1100px) and (min-height: 500px) {
+    .path {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      column-gap: 32px;
+      align-items: start;
+    }
+    .intro,
+    .tally,
+    .foot {
+      grid-column: 1 / -1;
+    }
+  }
+
   @media (hover: hover) and (pointer: fine) {
     .node:hover {
       background: var(--surface-2);

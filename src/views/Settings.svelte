@@ -112,14 +112,29 @@
     confirmReset = false
     resetDone = true
   }
+
+  /** Abschnitte der Seite (Inhaltsverzeichnis im Querformat); Reihenfolge wie die Überschriften unten (id opt-1 …) */
+  const SECTIONS = ['Zeichen und Pinyin', 'Aussprache', 'Rückmeldung', 'Darstellung', 'Daten auf diesem Gerät', 'Experimentell', 'Über']
+  /** zum Abschnitt springen, ohne die Adresse zu ändern (die App nutzt den Hash für ihre Seiten) */
+  function jump(e: MouseEvent, n: number) {
+    e.preventDefault()
+    document.getElementById(`opt-${n}`)?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' })
+  }
 </script>
 
 <svelte:head><title>Optionen – Momozì 2</title></svelte:head>
 
 <Header title="Optionen" />
 
-<div class="page no-dock">
-  <p class="section-title">Zeichen und Pinyin</p>
+<div class="page no-dock opts-page">
+  <!-- Inhaltsverzeichnis: nur auf breiten Bildschirmen (Tablet quer, PC) links neben den Abschnitten, haftet beim Scrollen -->
+  <nav class="toc" aria-label="Abschnitte">
+    {#each SECTIONS as name, i (name)}
+      <a href="#opt-{i + 1}" onclick={(e) => jump(e, i + 1)}>{name}</a>
+    {/each}
+  </nav>
+  <div class="opts-body">
+  <p class="section-title" id="opt-1">Zeichen und Pinyin</p>
   <div class="list">
     <div class="list-item stacked">
       <span class="label" id="pinyin-title">Pinyin über den Zeichen</span>
@@ -185,7 +200,7 @@
     Lektionen, Geschichten und Gesprächen lassen sich Pinyin und „Töne farbig“ auch über das Zahnrad oben rechts umstellen.
   </p>
 
-  <p class="section-title">Aussprache</p>
+  <p class="section-title" id="opt-2">Aussprache</p>
   <div class="list">
     {#if voiceChoice}
       <div class="list-item stacked">
@@ -211,7 +226,7 @@
     </label>
   </div>
 
-  <p class="section-title">Rückmeldung</p>
+  <p class="section-title" id="opt-3">Rückmeldung</p>
   <div class="list">
     <label class="list-item" class:off={!app.settings.autoplay}>
       <span class="grow">
@@ -249,7 +264,7 @@
     </label>
   </div>
 
-  <p class="section-title">Darstellung</p>
+  <p class="section-title" id="opt-4">Darstellung</p>
   <div class="list">
     <div class="list-item stacked">
       <span class="label" id="theme-title">Farbschema</span>
@@ -262,7 +277,7 @@
     <div class="list-item stacked"><TextSizeSetting /></div>
   </div>
 
-  <p class="section-title">Daten auf diesem Gerät</p>
+  <p class="section-title" id="opt-5">Daten auf diesem Gerät</p>
   <div class="list">
     <button class="list-item" onclick={() => go('/speicher')}>
       <span class="grow">
@@ -307,7 +322,7 @@
   <!-- Schalter zum Testen des Prototyps (Wunsch des Nutzers vom 6.12.2026: Abschnitt „Experimentell“, „Momo jedes Mal
        zeigen“ entfällt). Die Versuchsseite der Sprechprüfung (views/SpeakTrial.svelte) bewertet Urteile und sichert falsch
        beurteilte Aufnahmen als WAV-Datei; Sprechübungen selbst gibt es nur verstreut in den Runden. -->
-  <p class="section-title">Experimentell</p>
+  <p class="section-title" id="opt-6">Experimentell</p>
   <div class="list">
     <label class="list-item">
       <span class="grow">
@@ -328,7 +343,7 @@
     </button>
   </div>
 
-  <p class="section-title">Über</p>
+  <p class="section-title" id="opt-7">Über</p>
   <div class="list">
     <button class="list-item" onclick={() => go('/lehrplan')}>
       <span class="grow">
@@ -347,9 +362,53 @@
       ? 'offline verfügbar'
       : 'Offline-Modus noch nicht aktiv'}
   </p>
+  </div>
 </div>
 
 <style>
+  /* Inhaltsverzeichnis (nur breit, siehe unten) */
+  .toc {
+    display: none;
+  }
+  @media (orientation: landscape) and (min-width: 1100px) and (min-height: 500px) {
+    /* Seite und Titel breiter als die schmale Spalte (--col, App.svelte narrow), damit links das Verzeichnis Platz hat */
+    :global(.shell.narrow:has(.opts-page)) {
+      --col: 940px;
+    }
+    .opts-page {
+      display: grid;
+      grid-template-columns: 200px minmax(0, 1fr);
+      column-gap: 40px;
+      align-items: start;
+    }
+    .toc {
+      position: sticky;
+      top: calc(var(--safe-top) + var(--header-h) + 12px);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      /* Schrift bündig mit dem Titel „Optionen“ */
+      margin: 18px 0 0 -12px;
+    }
+    .toc a {
+      padding: 8px 12px;
+      border-radius: 10px;
+      color: var(--muted);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .toc a:hover {
+      background: var(--surface-2);
+      color: var(--ink);
+    }
+    .toc a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+    .section-title {
+      scroll-margin-top: calc(var(--safe-top) + var(--header-h) + 8px);
+    }
+  }
   /* Zeilen einer Liste: Bezeichnung kräftig, Erklärung klein darunter; Schalter und Pfeil rechts */
   .list-item {
     padding: 12px 16px;

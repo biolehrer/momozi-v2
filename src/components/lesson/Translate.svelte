@@ -51,6 +51,7 @@
 <svelte:window {onkeydown} />
 
 <div class="ex thumb sheet-room" style:--sheet-room="110px">
+  <div class="ex-side">
   <p class="ex-label">{ex.prompt === 'audio' ? 'Was hörst du?' : canBuild(s) ? 'Was bedeutet der Satz?' : 'Was bedeutet das?'}</p>
   <div class="prompt">
     {#if ex.prompt === 'zh'}
@@ -60,6 +61,8 @@
       <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} disabled={!mayListen(`s:${s.id}`)} />
     {/if}
   </div>
+  </div>
+  <div class="ex-stage">
   <div class="options one">
     {#each ex.options as id, i (id)}
       <button
@@ -76,5 +79,6 @@
         <OptionMark mark={!solved ? null : id === ex.id ? 'good' : chosen === id ? 'bad' : null} />
       </button>
     {/each}
+  </div>
   </div>
 </div>

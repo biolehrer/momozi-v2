@@ -138,6 +138,15 @@
   .pair .opt-hz {
     font-size: 1.6rem;
   }
+  /* Lektion im Querformat (app.css): Karten etwas höher mit größerem Hanzi, mit der Höhe wachsend */
+  @media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+    :global(.ex-page) .pair {
+      min-height: clamp(60px, 10vh, 88px);
+    }
+    :global(.ex-page) .pair .opt-hz {
+      font-size: clamp(1.6rem, 4vh, 2.3rem);
+    }
+  }
   /* gewählte Karte deutlich: Rahmen in der Farbe der Einheit, leicht angehoben */
   .pair.selected {
     border-color: var(--accent);

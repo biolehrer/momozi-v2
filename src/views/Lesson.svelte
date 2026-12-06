@@ -589,7 +589,7 @@
 <svelte:head><title>{title} – Momozì 2</title></svelte:head>
 
 <div class={tint} style:display="contents">
-<div class="lesson">
+<div class="lesson ex-page">
   <div class="top">
     <button
       class="icon-btn"
@@ -1060,6 +1060,22 @@
     margin: 0;
     font-size: 0.85rem;
     color: var(--muted);
+  }
+  /* Querformat (Raster in app.css, „Lektion im Querformat“): Kopf und Inhalt bis 1120 px breit */
+  @media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+    .top {
+      max-width: 1120px;
+      padding-inline: 22px 32px;
+    }
+    .body {
+      padding-inline: max(32px, calc((100% - 1120px) / 2 + 32px));
+    }
+  }
+  /* iPad quer, PC: Knöpfe und Rückmeldung stehen links in der Spalte, die Bühne rechts darf bis unten reichen */
+  @media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+    .body:has(> .card-in :global(.ex-side)) {
+      padding-bottom: calc(20px + var(--safe-bottom));
+    }
   }
   .actions {
     display: flex;

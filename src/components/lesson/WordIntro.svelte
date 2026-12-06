@@ -40,7 +40,8 @@
 
 <svelte:window {onkeydown} />
 
-<div class="ex">
+<div class="ex intro">
+  <div class="ex-side">
   <p class="ex-label">Neues Wort</p>
   <div class="prompt">
     <div class="py-big"><Pinyin n={w.n} /></div>
@@ -49,6 +50,11 @@
       <SpeakButton onclick={() => playKey(key)} active={audio.playing === key} disabled={!audio.ready || !hasWordAudio(key)} />
       <SpeakButton icon="brush" label="Strichfolge abspielen" active={writing} disabled={!playable} onclick={() => writer?.replayAll()} />
     </div>
+  </div>
+  </div>
+  <!-- Bedeutung: am Handy direkt unter den Tasten, im Querformat rechts -->
+  <div class="ex-stage">
+  <div class="prompt intro-more">
     <p class="de-big">{w.m}</p>
     {#if also}
       <button class="also-toggle" aria-expanded={alsoOpen} onclick={() => (alsoOpen = !alsoOpen)}>
@@ -60,6 +66,7 @@
       <span class="badge">{levelBadge(level, lessonLevel)}</span>
       {#if audio.ready && isProvisionalWord(key)}<span class="badge">Aussprache vorläufig</span>{/if}
     </div>
+  </div>
   </div>
 </div>
 
