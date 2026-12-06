@@ -3,7 +3,7 @@
   // (views/tones/TonePath.svelte): Teile mit Kopf (klein „Teil 1“, Titel, ein Satz), darunter die Etappen als Knoten mit
   // Kürzel und Titel. Alle Etappen sind offen; die erste noch nicht geschaffte trägt „Als Nächstes“, geschaffte sind rot
   // gefüllt. Oben eine kurze Einführung, die zuklappt, sobald eine Etappe geschafft ist; dann öffnet der Pfad bei der
-  // nächsten Etappe. Unten klein der Weg zum Nachbarbereich (`foot`).
+  // nächsten Etappe. Darüber auf Wunsch ein Hinweis (`notice`), unten klein der Weg zum Nachbarbereich (`foot`).
   // Rückmeldung des Nutzers vom 30.11.2026: wenig Text auf den ersten Blick, Köpfe der Teile klar abgesetzt, der Pfad
   // soll nicht wie der Hauptpfad aussehen.
   import { onMount, tick, type Snippet } from 'svelte'
@@ -18,6 +18,7 @@
     href,
     introTitle,
     intro,
+    notice,
     foot,
   }: {
     units: readonly { id: string; title: string; text: string; stages: readonly S[] }[]
@@ -29,6 +30,8 @@
     /** Überschrift der zugeklappten Einführung („Was ist Pinyin?“) */
     introTitle: string
     intro: Snippet
+    /** Hinweis über dem Pfad, etwa eine gezielte Runde unter „Töne“ */
+    notice?: Snippet
     foot?: Snippet
   } = $props()
 
@@ -58,6 +61,7 @@
       {@render intro()}
     </section>
   {/if}
+  {#if notice}<div class="path-notice">{@render notice()}</div>{/if}
 
   {#each units as unit, ui (unit.id)}
     <section class="unit" aria-labelledby="unit-{unit.id}">
@@ -295,6 +299,7 @@
     }
     .intro,
     .tally,
+    .path-notice,
     .foot {
       grid-column: 1 / -1;
     }

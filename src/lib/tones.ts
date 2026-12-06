@@ -24,6 +24,12 @@ export interface ToneContrast {
   words: string[]
 }
 
+/** zwei Töne, die man leicht verwechselt, mit einem Satz, woran man sie unterscheidet */
+export interface ToneConfusion {
+  tones: [ToneNumber, ToneNumber]
+  text: string
+}
+
 /** Tonänderung mit Erklärung und Beispielwörtern, deren Aufnahme die Änderung mitspricht */
 export interface ToneRule {
   /** für die Etappen unter „Töne“ (lib/tone-stages.ts) */
@@ -50,6 +56,8 @@ export interface ToneFile {
   practice: string[]
   /** zweisilbige Wörter für die Tonpaar-Übung mit ihren eindeutigen Aufnahmen (lib/tone-pairs.ts) */
   pairs?: TonePairWord[]
+  /** je zwei Töne, die man leicht verwechselt, und woran man sie unterscheidet (gezielte Runde, lib/tone-confusions.ts) */
+  confusions?: ToneConfusion[]
   /** Einsilber zum Nachsprechen mit Aufnahmen, die der Ton-Check sicher erkennt (scripts/speech/tone-speak.ts) */
   speak?: TonePairWord[]
 }

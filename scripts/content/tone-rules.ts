@@ -10,6 +10,8 @@
 // der Pfad nichts auslässt, was die Übersicht erklärt. Kurze Texte wie unter „Pinyin üben“.
 // Nachsprechen (speak): Einsilber im 1. bis 4. Ton, je Aufnahme ein Inhalts-Hash; welche Aufnahmen der Ton-Check sicher
 // erkennt, misst scripts/speech/tone-speak.ts (braucht die Audiodatenbank, läuft nicht im CI).
+// Verwechslungen (confusions): je zwei Töne 1–4 mit einem kurzen Hinweis, alle sechs Paare, denn die gezielte Runde
+// kann jedes Paar treffen.
 import { enoughOptions, MIN_PATTERN_WORDS, pairEligible, pairTones, type PairTones } from '../../src/lib/tone-pairs.ts'
 import { makeRng } from '../../src/lib/rng.ts'
 import { DRILL_KINDS, markRound, PAIR_POOLS, pairStagePool, speakWords, type PairPool, type ToneDrillKind } from '../../src/lib/tone-stages.ts'
@@ -17,13 +19,15 @@ import { singleTone, syllablesOfKey, toneless, toneOfSyllable, type ToneNumber }
 import type { Word } from '../../src/lib/types.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
-const FIELDS = new Set(['reviewed', 'intro', 'units', 'tones', 'marks', 'pitfalls', 'contrasts', 'rules', 'practice', 'pairs', 'speak'])
+const FIELDS = new Set(['reviewed', 'intro', 'units', 'tones', 'marks', 'pitfalls', 'contrasts', 'rules', 'confusions', 'practice', 'pairs', 'speak'])
 const PAIR_FIELDS = new Set(['w', 'audio'])
 const PAIR_AUDIO_FIELDS = new Set(['h', 'near'])
 /** so viele Tonfolgen müssen genug Wörter für die Runden haben (MIN_PATTERN_WORDS), damit die Übung abwechselt */
 const MIN_PAIR_PATTERNS = 8
 /** so viele Wörter je Ton braucht eine Etappe mit Nachsprechen, damit „Nächstes“ abwechselt */
 const MIN_SPEAK_WORDS = 4
+/** Länge eines Hinweises zu einer Verwechslung (steht nach einer falschen Antwort im Rückmeldefenster) */
+const MAX_CONFUSION_TEXT = 140
 const TONE_FIELDS = new Set(['tone', 'title', 'mark', 'text', 'examples'])
 const RULE_FIELDS = new Set(['id', 'title', 'text', 'changes', 'examples'])
 const UNIT_FIELDS = new Set(['id', 'title', 'text', 'stages'])
@@ -201,6 +205,24 @@ export function checkTones(file: string, data: unknown, words: ReadonlyMap<strin
     if (usable < MIN_PAIR_PATTERNS)
       p(`pairs: nur ${usable} Tonfolgen mit mindestens ${MIN_PATTERN_WORDS} Wörtern (mindestens ${MIN_PAIR_PATTERNS})`)
     pairSummary = `, ${pairs.length} Wörter für Tonpaare in ${perPattern.size} Tonfolgen`
+  }
+
+  // Verwechslungen
+  if (data.confusions !== undefined) {
+    const seenPairs = new Set<string>()
+    list('confusions', data.confusions).forEach((c, i) => {
+      const label = `confusions[${i}]`
+      if (!isObject(c)) return p(`${label}: Objekt erwartet`)
+      for (const k of Object.keys(c)) if (k !== 'tones' && k !== 'text') p(`${label}: unbekanntes Feld „${k}“`)
+      const t = c.tones
+      if (!Array.isArray(t) || t.length !== 2 || !t.every((x) => [1, 2, 3, 4].includes(x as number)) || t[0] >= t[1])
+        p(`${label}.tones: zwei verschiedene Töne 1–4, der kleinere zuerst`)
+      else if (seenPairs.has(t.join('-'))) p(`${label}: ${t.join(' und ')} doppelt`)
+      else seenPairs.add(t.join('-'))
+      checkGermanText(`${label}.text`, c.text).forEach(p)
+      if (typeof c.text === 'string' && [...c.text].length > MAX_CONFUSION_TEXT) p(`${label}.text: länger als ${MAX_CONFUSION_TEXT} Zeichen`)
+    })
+    for (const a of [1, 2, 3, 4]) for (const b of [1, 2, 3, 4]) if (a < b && !seenPairs.has(`${a}-${b}`)) p(`confusions: Hinweis zu ${a}. und ${b}. Ton fehlt`)
   }
 
   // Nachsprechen

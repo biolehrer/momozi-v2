@@ -292,6 +292,32 @@
       ]
     }
   ],
+  "confusions": [
+    {
+      "tones": [1, 2],
+      "text": "Der 1. Ton bleibt von Anfang bis Ende oben. Der 2. beginnt in der Mitte und steigt erst nach oben."
+    },
+    {
+      "tones": [1, 3],
+      "text": "Der 1. Ton liegt hoch und bleibt gerade. Der 3. liegt tief, ganz unten in deiner Stimme."
+    },
+    {
+      "tones": [1, 4],
+      "text": "Beide beginnen oben. Der 1. bleibt oben, der 4. fällt kurz und kräftig nach unten."
+    },
+    {
+      "tones": [2, 3],
+      "text": "Der 2. steigt gleich aus der Mitte nach oben. Der 3. geht erst tief hinunter und steigt höchstens am Ende etwas."
+    },
+    {
+      "tones": [2, 4],
+      "text": "Achte auf die Richtung: Der 2. geht nach oben, der 4. nach unten."
+    },
+    {
+      "tones": [3, 4],
+      "text": "Beide gehen nach unten. Der 4. fällt schnell von ganz oben, der 3. liegt schon tief und bleibt lange unten."
+    }
+  ],
   "practice": [
     "八|ba1",
     "边|bian1",

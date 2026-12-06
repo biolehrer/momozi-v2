@@ -181,4 +181,15 @@ describe('Inhaltsprüfung Töne', () => {
     expect(missing).toContain('Der neutrale Ton kommt in keiner Etappe vor')
     expect(missing).toContain('Die Tonänderung „zwei-dritte“ kommt in keiner Etappe vor')
   })
+
+  it('Verwechslungen: alle sechs Paare, je zwei verschiedene Töne mit Hinweis', () => {
+    const all = [[1, 2], [1, 3], [1, 4], [2, 3], [2, 4], [3, 4]].map((tones) => ({ tones, text: 'Kurz und klar.' }))
+    expect(checkTones('t', { ...valid(), confusions: all }, words, TODAY).problems).toEqual([])
+    const bad = [{ tones: [3, 2], text: 'x' }, { tones: [1, 2], text: 'Kurz.' }, { tones: [1, 2], text: 'Kurz.', extra: 1 }]
+    const problems = checkTones('t', { ...valid(), confusions: bad }, words, TODAY).problems.join('\n')
+    expect(problems).toContain('confusions[0].tones: zwei verschiedene Töne 1–4, der kleinere zuerst')
+    expect(problems).toContain('confusions[2]: 1 und 2 doppelt')
+    expect(problems).toContain('confusions[2]: unbekanntes Feld „extra“')
+    expect(problems).toContain('Hinweis zu 3. und 4. Ton fehlt')
+  })
 })
