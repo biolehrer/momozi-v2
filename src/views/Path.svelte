@@ -260,6 +260,10 @@
     return isSealed && i === view.steps.length - 1 ? (p.x + layout.seal.x) / 2 : p.x
   }
 
+  /** kleines Bild einer Rolle in „Alle Rollen“ */
+  const ART_W = 112
+  const ART_H = 44
+
   // ---------- Momo ----------
 
   const curIndex = $derived(view ? view.steps.findIndex((s) => stateIn(s) === 'current') : -1)
@@ -885,34 +889,46 @@
     <div class="rlist">
       {#each shownUnits as u (u.id)}
         {@const t = tally(u)}
-        {@const mini = miniScenery(u.number, 360, 50)}
-        {#if sealed.has(u.id)}
-          <button class="row full" class:here={u.id === viewId} onclick={() => openRoll(u)} aria-label="Rolle {u.number}, {u.title}, geschafft">
-            <span class="sheet"
-              ><svg viewBox="0 0 360 50" preserveAspectRatio="none" aria-hidden="true"><path class="mini-far" d={mini.far} /><path class="mini-near" d={mini.near} /></svg>
-              <span class="row-title">{u.number} · {u.title}</span><span class="row-sub">{t.total} von {t.total}</span>
-              <span class="row-seal"><RollSeal hanzi={hanziOf(u)} sealed={true} /></span></span
-            >
-          </button>
-        {:else if !canJump(u.id)}
-          <button class="row part tint {unitHue(u.number)}" class:here={u.id === viewId} onclick={() => openRoll(u)} aria-label="Rolle {u.number}, {u.title}, {t.done} von {t.total}">
-            <span class="sheet" style:width="{shelfShare(t.done, t.total) * 78}%"
-              ><svg viewBox="0 0 360 50" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><path class="mini-far" d={mini.far} /><path class="mini-near" d={mini.near} /></svg>
-              <span class="row-title nowrap">{u.number} · {u.title}</span><span class="row-sub strong">{t.done} von {t.total}</span></span
-            >
-            <span class="row-rod" aria-hidden="true"></span>
-            <span class="row-rest">noch {t.total - t.done}</span>
-          </button>
-        {:else}
-          <button class="row closed tint {unitHue(u.number)}" onclick={() => openRoll(u)} aria-label="Rolle {u.number}, {u.title}, noch zusammengerollt">
-            <span class="cyl"
-              ><span class="cap-l"></span><span class="silk"
-                ><span class="slip"><span class="slip-zh" lang="zh-Hans">{hanziOf(u) ?? ''}</span><span class="ellipsis">{u.title}</span></span></span
-              ><span class="cap-r"></span></span
-            >
-            <span class="row-steps">{t.total} Schritte</span>
-          </button>
-        {/if}
+        {@const shape = sealed.has(u.id) ? 'full' : canJump(u.id) ? 'closed' : 'part'}
+        {@const mini = miniScenery(u.number, ART_W, ART_H)}
+        <!-- links die Rolle als kleines Bild (wie weit sie offen ist), rechts Titel und Stand: so bleibt beides lesbar,
+             auch am schmalen Handy und mit großer Schrift -->
+        <button
+          class="row {shape} tint {unitHue(u.number)}"
+          class:here={u.id === viewId}
+          aria-current={u.id === viewId ? 'true' : undefined}
+          onclick={() => openRoll(u)}
+          aria-label="Rolle {u.number}, {u.title}, {shape === 'full' ? 'geschafft' : shape === 'part' ? `${t.done} von ${t.total}` : 'noch zusammengerollt'}"
+        >
+          <span class="art" aria-hidden="true">
+            {#if shape === 'full'}
+              <span class="sheet"
+                ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="none"><path class="mini-far" d={mini.far} /><path class="mini-near" d={mini.near} /></svg>
+                <span class="row-seal"><RollSeal hanzi={hanziOf(u)} sealed={true} /></span></span
+              >
+            {:else if shape === 'part'}
+              <span class="sheet" style:width="{shelfShare(t.done, t.total) * 78}%"
+                ><svg viewBox="0 0 {ART_W} {ART_H}" preserveAspectRatio="xMinYMid slice"><path class="mini-far" d={mini.far} /><path class="mini-near" d={mini.near} /></svg></span
+              >
+              <span class="row-rod"></span>
+              <span class="row-rest"></span>
+            {:else}
+              <span class="cyl"
+                ><span class="cap-l"></span><span class="silk"
+                  ><span class="slip" lang="zh-Hans">{hanziOf(u) ?? u.number}</span></span
+                ><span class="cap-r"></span></span
+              >
+            {/if}
+          </span>
+          <span class="row-text">
+            <span class="row-title">{u.number} · {u.title}</span>
+            <span class="row-sub">
+              {#if shape === 'full'}Geschafft · {t.total} Schritte
+              {:else if shape === 'part'}<b>{t.done} von {t.total}</b> · noch {t.total - t.done}
+              {:else}{t.total} Schritte{/if}
+            </span>
+          </span>
+        </button>
       {/each}
     </div>
     <p class="muted small shelf-note">Je weiter eine Rolle offen ist, desto weiter bist du darin.</p>
@@ -1150,7 +1166,11 @@
     display: flex;
     flex-direction: column;
     padding-bottom: calc(var(--tabbar-space) + 10px);
-    overflow: hidden;
+    /* passt es gar nicht (Handy quer), lässt sich die Seite innen schieben, statt dass das Fenster abgeschnitten wird */
+    overflow: hidden auto;
+    /* Fenster und Rolle richten sich nach der Höhe, die wirklich da ist, gemessen in Schriftgrößen (em): Mit großer
+       Schrift wird das Fenster also früher knapper, und nichts rutscht unter die Tab-Leiste */
+    container: learn / size;
   }
   @media (prefers-color-scheme: dark) {
     :global(:root:not([data-theme='light'])) .learn {
@@ -1242,8 +1262,10 @@
     display: flex;
     flex-direction: column;
   }
+  /* Kopf und Beschriftungen auf der Rolle wachsen mit der Schriftgröße (Optionen) nur ein Stück: Die Rolle selbst ist in
+     Pixeln gebaut, und am Handy soll der Kopf nicht drei Zeilen hoch werden */
   .rkicker {
-    font-size: 0.78rem;
+    font-size: min(0.78rem, 13.5px);
     font-weight: 600;
     color: var(--muted);
     white-space: nowrap;
@@ -1251,7 +1273,7 @@
     text-overflow: ellipsis;
   }
   .rname {
-    font-size: 1.1rem;
+    font-size: min(1.1rem, 20px);
     font-weight: 800;
     letter-spacing: -0.01em;
     line-height: 1.2;
@@ -1263,7 +1285,7 @@
   }
   .rcount {
     flex: none;
-    font-size: 0.8rem;
+    font-size: min(0.8rem, 14px);
     font-weight: 650;
     color: var(--muted);
     white-space: nowrap;
@@ -1615,12 +1637,13 @@
     color: var(--ink);
     opacity: 0.82;
     font: inherit;
-    font-size: 0.76rem;
+    font-size: min(0.76rem, 13px);
     font-weight: 650;
     line-height: 1.25;
     text-align: center;
     cursor: pointer;
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
+    hyphens: auto;
     -webkit-tap-highlight-color: transparent;
   }
   .lb.locked {
@@ -1630,7 +1653,7 @@
   .lb.current {
     opacity: 1;
     font-weight: 800;
-    font-size: 0.8rem;
+    font-size: min(0.8rem, 13.6px);
   }
   /* gewählte Station: kurzer Strich in der Farbe der Einheit unter der Beschriftung */
   .lb.sel::after {
@@ -1688,7 +1711,7 @@
     translate: -50% 0;
     display: flex;
     flex-direction: column;
-    font-size: 0.74rem;
+    font-size: min(0.74rem, 12.6px);
     font-weight: 650;
     line-height: 1.3;
     text-align: center;
@@ -1748,7 +1771,7 @@
   }
   .card h2 {
     margin: 0;
-    font-size: 1.12rem;
+    font-size: min(1.12rem, 22px);
     font-weight: 800;
     letter-spacing: -0.01em;
   }
@@ -1855,8 +1878,8 @@
       transform: rotate(4deg);
     }
   }
-  /* niedrige Bildschirme: das Fenster wird knapper, die Rolle bleibt groß genug */
-  @media (max-height: 760px) {
+  /* wenig Höhe (kleines Handy, große Schrift, Tablet quer): das Fenster wird knapper, die Rolle bleibt groß genug */
+  @container learn (max-height: 36em) {
     .text {
       height: 2.8em;
       -webkit-line-clamp: 2;
@@ -1873,7 +1896,7 @@
       gap: 6px;
     }
   }
-  @media (max-height: 640px) {
+  @container learn (max-height: 29em) {
     .text {
       height: 1.4em;
       -webkit-line-clamp: 1;
@@ -1904,37 +1927,8 @@
   .rlist {
     display: flex;
     flex-direction: column;
-    gap: 10px;
-  }
-  .row {
-    position: relative;
-    display: flex;
-    align-items: center;
-    width: 100%;
-    height: 58px;
-    padding: 0;
-    border: 0;
-    background: none;
-    color: inherit;
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-  }
-  .row:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 3px;
-    border-radius: 6px;
-  }
-  .sheet {
-    position: relative;
-    flex: none;
-    height: 58px;
-    width: 100%;
-    overflow: hidden;
-    background: var(--paper, #fbf6ea);
-    border-block: 4px solid var(--paper-edge, #e3d5ba);
-  }
-  .rlist {
+    gap: 4px;
+    margin: 0 -8px;
     --paper: #fbf6ea;
     --paper-edge: #e3d5ba;
     --far: #e3dccd;
@@ -1942,22 +1936,66 @@
   }
   @media (prefers-color-scheme: dark) {
     :global(:root:not([data-theme='light'])) .rlist {
-      --paper: #1e1b17;
-      --paper-edge: #3a3229;
-      --far: #2e2a24;
-      --ground: #3a342c;
+      --paper: #2a2620;
+      --paper-edge: #4a4034;
+      --far: #3a342c;
+      --ground: #4a4136;
     }
   }
   :global(:root[data-theme='dark']) .rlist {
-    --paper: #1e1b17;
-    --paper-edge: #3a3229;
-    --far: #2e2a24;
-    --ground: #3a342c;
+    --paper: #2a2620;
+    --paper-edge: #4a4034;
+    --far: #3a342c;
+    --ground: #4a4136;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    min-height: 64px;
+    padding: 8px;
+    border: 0;
+    border-radius: 14px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .row.here {
+    background: var(--surface-2);
+  }
+  .row:active {
+    background: var(--surface-2);
+  }
+  .row:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+  /* das kleine Bild der Rolle: immer gleich groß, damit die Titel daneben eine Linie bilden */
+  .art {
+    flex: none;
+    position: relative;
+    width: 112px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+  }
+  .sheet {
+    position: relative;
+    flex: none;
+    height: 44px;
+    width: 100%;
+    overflow: hidden;
+    background: var(--paper);
+    border-block: 3px solid var(--paper-edge);
+    border-radius: 2px;
   }
   .sheet svg {
     position: absolute;
-    left: 0;
-    top: 0;
+    inset: 0;
     width: 100%;
     height: 100%;
   }
@@ -1967,115 +2005,92 @@
   .mini-near {
     fill: var(--ground);
   }
-  .row-title {
-    position: absolute;
-    left: 12px;
-    top: 4px;
-    right: 56px;
-    font-size: 0.82rem;
-    font-weight: 800;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .row.part .row-title {
-    right: 8px;
-  }
-  .row-sub {
-    position: absolute;
-    left: 12px;
-    top: 24px;
-    font-size: 0.76rem;
-    font-weight: 600;
-    color: var(--muted);
-  }
-  .row-sub.strong {
-    color: var(--u);
-    font-weight: 750;
-  }
   .row-seal {
     position: absolute;
-    right: 12px;
-    top: 9px;
-    width: 32px;
-    height: 32px;
-  }
-  .row.here .sheet {
-    box-shadow: inset 3px 0 0 var(--ink);
+    right: 6px;
+    top: 6px;
+    width: 26px;
+    height: 26px;
   }
   .row-rod {
     flex: none;
-    width: 9px;
-    height: 64px;
+    width: 7px;
+    height: 50px;
     border-radius: 3px;
     background: linear-gradient(90deg, #3e2414, #8a5a35 45%, #4a2a16);
   }
   .row-rest {
     flex: 1;
-    height: 48px;
-    margin-left: 6px;
+    align-self: center;
+    height: 36px;
+    margin-left: 4px;
     border: 1.5px dashed var(--line);
     border-radius: 4px;
-    display: grid;
-    place-items: center;
-    font-size: 0.76rem;
-    font-weight: 600;
-    color: var(--muted);
-  }
-  .row.closed {
-    gap: 12px;
   }
   .cyl {
-    flex: none;
-    width: min(236px, 64%);
+    flex: 1;
     display: flex;
     align-items: center;
-    opacity: 0.78;
+    opacity: 0.8;
   }
   .cap-l,
   .cap-r {
     flex: none;
-    width: 7px;
-    height: 44px;
+    width: 6px;
+    height: 40px;
     border-radius: 2px;
     background: #4a3a2c;
   }
   .silk {
     flex: 1;
     min-width: 0;
-    height: 32px;
-    border-radius: 4px;
+    height: 28px;
+    border-radius: 3px;
     display: flex;
     align-items: center;
-    padding: 0 8px;
+    justify-content: center;
     background-color: var(--u);
     background-image: linear-gradient(180deg, rgb(255 255 255 / 0.36), rgb(255 255 255 / 0) 40%, rgb(0 0 0 / 0.2));
   }
   .slip {
-    min-width: 0;
-    max-width: 100%;
-    height: 24px;
-    padding: 0 8px;
+    min-width: 28px;
+    height: 22px;
+    padding: 0 6px;
     border-radius: 2px;
-    display: flex;
-    align-items: center;
-    gap: 6px;
+    display: grid;
+    place-items: center;
     background: var(--paper);
-    color: var(--ink);
-    font-size: 0.78rem;
-    font-weight: 700;
-  }
-  .slip-zh {
-    flex: none;
-    font-family: var(--font-zh);
-    font-size: 1rem;
     color: var(--u);
+    font-family: var(--font-zh);
+    font-size: 15px;
+    line-height: 1;
   }
-  .row-steps {
-    font-size: 0.76rem;
+  .row-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .row-title {
+    font-size: 0.92rem;
+    font-weight: 750;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+  .row-sub {
+    font-size: 0.8rem;
     font-weight: 600;
+    line-height: 1.3;
     color: var(--muted);
-    white-space: nowrap;
+  }
+  .row-sub b {
+    color: var(--u);
+    font-weight: 750;
+  }
+  .row.closed .row-title {
+    color: var(--muted);
   }
   .shelf-note {
     margin: 14px 0 0;
