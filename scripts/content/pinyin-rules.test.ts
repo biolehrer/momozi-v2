@@ -3,7 +3,7 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { checkPinyin } from './pinyin-rules'
 
-const TODAY = '2026-11-30'
+const TODAY = '2026-12-06'
 const real = () => JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../content/pinyin.json'), 'utf8'))
 
 /** Probleme der echten Datei nach einer Änderung */
@@ -63,12 +63,25 @@ describe('checkPinyin', () => {
   })
 
   it('hält die Texte knapp, Genaueres steht in more', () => {
-    const long = 'Stimmlos und ohne Luftstoß, für deutsche Ohren zwischen b und p.'
+    const long = 'Stimmlos und ohne Luftstoß, für deutsche Ohren zwischen „[b]“ und „[p]“.'
     expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].text = long)).join()).toMatch(/länger als 45 Zeichen/)
     expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].more = long))).toEqual([])
     expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].more = 3)).join()).toMatch(/more ist kein Text/)
     expect(problemsAfter((d) => (d.units[0].stages[0].goal = `${long} ${long}`)).join()).toMatch(/länger als 90 Zeichen/)
     expect(problemsAfter((d) => d.intro.push(long, long, long)).join()).toMatch(/intro: zusammen länger/)
     expect(problemsAfter((d) => d.units[0].stages[0].sounds[0].examples.push('bo1')).join()).toMatch(/mehr als 3 Beispiele/)
+    // gezählt wird der Text, wie er zu sehen ist, ohne Auszeichnung
+    const marked = 'Mit Hauch, wie in „[P]ost“, sehr deutlich gesagt'
+    expect(marked.length).toBeGreaterThan(45)
+    expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].text = marked))).toEqual([])
+  })
+
+  it('verlangt eindeutige Aussprachehilfen: Pinyin in { }, deutsche Wörter mit markiertem Laut', () => {
+    const old = problemsAfter((d) => (d.units[0].stages[1].sounds[5].text = 'Wie ch in „ich“, nie „ks“')).join()
+    expect(old).toMatch(/nicht ausgezeichnet: ch/)
+    expect(old).toMatch(/„ich“: den gemeinten Laut markieren/)
+    expect(old).toMatch(/„ks“: als Laut/)
+    expect(problemsAfter((d) => (d.units[0].stages[0].goal = 'Der Hauch unterscheidet b von p.')).join()).toMatch(/goal: nicht ausgezeichnet: b, p/)
+    expect(problemsAfter((d) => (d.units[0].stages[0].sounds[0].more = 'Wie [p] in Spiel')).join()).toMatch(/\[ \] nur in einem deutschen/)
   })
 })

@@ -10,7 +10,8 @@
   import OptionMark from '../../components/lesson/OptionMark.svelte'
   import Icon from '../../components/Icon.svelte'
   import RollNumber from '../../components/RollNumber.svelte'
-  import RichText from '../../components/RichText.svelte'
+  import SoundHint from '../../components/SoundHint.svelte'
+  import SoundLegend from '../../components/SoundLegend.svelte'
   import SpeakButton from '../../components/SpeakButton.svelte'
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
   import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio } from '../../lib/audio.svelte'
@@ -193,8 +194,9 @@
           {#if unit}<p class="kicker">{unit.title}</p>{/if}
           <h1>{stage.title}</h1>
         </header>
-        <p class="summary">{stage.goal}</p>
-        {#if stage.intro}<p class="intro"><RichText text={stage.intro} /></p>{/if}
+        <p class="summary"><SoundHint text={stage.goal} /></p>
+        {#if stage.intro}<p class="intro"><SoundHint text={stage.intro} /></p>{/if}
+        <div class="legend"><SoundLegend /></div>
         <ul class="sounds">
           {#each stage.sounds as s (s.sound)}
             {@const isOpen = opened.includes(s.sound)}
@@ -203,22 +205,22 @@
                 <span class="sound-name">{s.sound}</span>
                 {#if s.more}
                   <button class="hint more-btn" aria-expanded={isOpen} onclick={() => toggleMore(s.sound)}>
-                    <span><RichText text={s.text} /></span>
+                    <span><SoundHint text={s.text} /></span>
                     <span class="chev" class:up={isOpen} aria-hidden="true"><Icon name="chevron" size={16} /></span>
                     <span class="sr-only">{isOpen ? 'Weniger' : 'Genauer'}</span>
                   </button>
                 {:else}
-                  <span class="hint"><RichText text={s.text} /></span>
+                  <span class="hint"><SoundHint text={s.text} /></span>
                 {/if}
               </div>
-              {#if s.more && isOpen}<p class="more"><RichText text={s.more} /></p>{/if}
+              {#if s.more && isOpen}<p class="more"><SoundHint text={s.more} /></p>{/if}
               <div class="chips">
                 {#each s.examples as k (k)}<SyllableChip key={k} />{/each}
               </div>
             </li>
           {/each}
         </ul>
-        {#if stage.tip}<p class="tip"><RichText text={stage.tip} /></p>{/if}
+        {#if stage.tip}<p class="tip"><SoundHint text={stage.tip} /></p>{/if}
         {#if tooFew}
           <p class="notice" role="status">Für diese Etappe fehlen noch Aufnahmen. Die Hörübung kommt, sobald die Töne da sind.</p>
         {/if}
@@ -389,6 +391,9 @@
   .intro {
     margin: 0 0 14px;
     line-height: 1.5;
+  }
+  .legend {
+    margin: 0 2px 8px;
   }
   /* alle Laute in einer Liste, getrennt durch feine Linien */
   .sounds {

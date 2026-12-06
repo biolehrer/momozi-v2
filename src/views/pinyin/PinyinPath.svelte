@@ -8,6 +8,7 @@
   // soll nicht wie der Hauptpfad aussehen.
   import { onMount, tick } from 'svelte'
   import Icon from '../../components/Icon.svelte'
+  import SoundHint from '../../components/SoundHint.svelte'
   import { allStages, doneCount, nextStage, type PinyinFile } from '../../lib/pinyin-course'
   import { loadPinyinProgress, pinyinProgress } from '../../lib/pinyin-progress.svelte'
   import { go } from '../../lib/router.svelte'
@@ -32,12 +33,12 @@
   {#if done}
     <details class="intro">
       <summary>Was ist Pinyin?</summary>
-      {#each file.intro as p, i (i)}<p>{p}</p>{/each}
+      {#each file.intro as p, i (i)}<p><SoundHint text={p} /></p>{/each}
     </details>
     <p class="tally muted small">{done} von {total} Etappen geschafft</p>
   {:else}
     <section class="intro">
-      {#each file.intro as p, i (i)}<p>{p}</p>{/each}
+      {#each file.intro as p, i (i)}<p><SoundHint text={p} /></p>{/each}
     </section>
   {/if}
 

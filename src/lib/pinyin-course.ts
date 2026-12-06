@@ -12,7 +12,7 @@ export type PinyinFocus = 'initial' | 'final' | 'spelling'
 export interface PinyinSound {
   /** wie er geschrieben wird („zh“, „ian“) oder kurz die Regel („ü → yu“) */
   sound: string
-  /** kurze Aussprachehilfe, immer zu sehen („Wie ch in „ich“, nie „ks““) */
+  /** kurze Aussprachehilfe, immer zu sehen, ausgezeichnet wie in lib/sound-hint.ts („Wie in „i[ch]“, nie wie in „Ta[x]i““) */
   text: string
   /** genauere Erklärung, erst auf Antippen, optional */
   more?: string

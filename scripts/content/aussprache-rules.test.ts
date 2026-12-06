@@ -7,11 +7,11 @@ const valid = () => ({
   summary: 'Pinyin zeigt, wie ein Zeichen klingt.',
   intro: ['Chinesisch schreibt man mit Zeichen.', 'Hör dir diese an:'],
   sounds: [
-    { form: 'x', text: 'wie ch in „ich“', listen: 'xie4' },
-    { form: 'zh', text: 'wie „dsch“', listen: 'zhong1' },
-    { form: 'e', text: 'ein o mit breiten Lippen', listen: 'he1' },
+    { form: 'x', text: 'wie in „i[ch]“', listen: 'xie4' },
+    { form: 'zh', text: 'wie „[dsch]“', listen: 'zhong1' },
+    { form: 'e', text: 'wie in „[O]fen“, aber mit breiten Lippen', listen: 'he1' },
   ],
-  toneIntro: 'Bei ma ergibt jeder Ton ein anderes Wort:',
+  toneIntro: 'Bei {ma} ergibt jeder Ton ein anderes Wort:',
   tones: [
     { text: 'hoch', listen: 'ma1', de: 'Mutter' },
     { text: 'steigend', listen: 'ma2', de: 'Hanf' },
@@ -25,6 +25,16 @@ const check = (d: unknown) => checkAussprache('aussprache.json', d, '2026-12-01'
 const text = (d: unknown) => check(d).problems.join(' ')
 
 describe('checkAussprache', () => {
+  it('verlangt eindeutige Aussprachehilfen (Pinyin in { }, Laut im deutschen Wort markiert)', () => {
+    const d = valid()
+    d.sounds[0].text = 'wie ch in „ich“, nie „ks“'
+    expect(text(d)).toMatch(/sounds\[0\]\.text: nicht ausgezeichnet: ch/)
+    expect(text(d)).toContain('„ich“: den gemeinten Laut markieren')
+    const e = valid()
+    e.toneIntro = 'Bei {ma ergibt jeder Ton ein anderes Wort:'
+    expect(text(e)).toContain('toneIntro: { … } nicht geschlossen')
+  })
+
   it('lässt eine gültige Karte durch', () => {
     const r = check(valid())
     expect(r.problems).toEqual([])
@@ -51,7 +61,7 @@ describe('checkAussprache', () => {
     d.sounds[0].listen = 'qu4'
     expect(text(d)).toContain('„qu4“ hat „x“ weder als Anlaut noch als Auslaut')
     const ü = valid()
-    ü.sounds[2] = { form: 'ü', text: 'wie in „über“', listen: 'lv4' }
+    ü.sounds[2] = { form: 'ü', text: 'wie in „[ü]ber“', listen: 'lv4' }
     expect(check(ü).problems).toEqual([])
   })
 
