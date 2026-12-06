@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import {
+  allStages,
   answerRun,
   checkDictation,
+  completesPath,
   dictationAnswer,
   dictationNote,
   doneCount,
@@ -150,6 +152,22 @@ describe('Lernstand', () => {
     expect(doneCount(file, p)).toBe(1)
     expect(unitOf(file, 'ai')?.id).toBe('f')
     expect(unitOf(file, 'alt')).toBeUndefined()
+  })
+
+  it('erkennt die Etappe, die den Pfad abschließt', () => {
+    const ids = allStages(file).map((s) => s.id)
+    const last = ids[ids.length - 1]
+    let p = emptyProgress()
+    for (const id of ids.slice(0, -1)) p = markStage(p, id, 1, 1)
+    expect(completesPath(file, p, last)).toBe(true)
+    // eine andere, schon geschaffte Etappe wiederholen schließt nichts ab
+    expect(completesPath(file, p, ids[0])).toBe(false)
+    // eine Lücke irgendwo: noch nicht fertig, gleich in welcher Reihenfolge
+    const gap = markStage(emptyProgress(), last, 1, 1)
+    expect(completesPath(file, gap, ids[0])).toBe(false)
+    // schon fertig: nicht noch einmal
+    expect(completesPath(file, markStage(p, last, 1, 2), last)).toBe(false)
+    expect(completesPath(file, p, 'gibt-es-nicht')).toBe(false)
   })
 })
 

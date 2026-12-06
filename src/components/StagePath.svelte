@@ -4,10 +4,13 @@
   // Kürzel und Titel. Alle Etappen sind offen; die erste noch nicht geschaffte trägt „Als Nächstes“, geschaffte sind rot
   // gefüllt. Oben eine kurze Einführung, die zuklappt, sobald eine Etappe geschafft ist; dann öffnet der Pfad bei der
   // nächsten Etappe. Darüber auf Wunsch ein Hinweis (`notice`), unten klein der Weg zum Nachbarbereich (`foot`).
+  // Am Ende wartet das Siegel des Pfads (`seal`, wie das Siegel einer Rolle im Lernpfad): blass, bis alle Etappen
+  // geschafft sind, dann rot aufgedrückt. Aufgestempelt wird es am Ende der Runde, die den Pfad abschließt.
   // Rückmeldung des Nutzers vom 30.11.2026: wenig Text auf den ersten Blick, Köpfe der Teile klar abgesetzt, der Pfad
   // soll nicht wie der Hauptpfad aussehen.
   import { onMount, tick, type Snippet } from 'svelte'
   import Icon from './Icon.svelte'
+  import RollSeal from './RollSeal.svelte'
   import { allStages, doneCount, nextStage, type PinyinProgress } from '../lib/pinyin-course'
   import { go } from '../lib/router.svelte'
 
@@ -20,6 +23,7 @@
     intro,
     notice,
     foot,
+    seal,
   }: {
     units: readonly { id: string; title: string; text: string; stages: readonly S[] }[]
     progress: PinyinProgress
@@ -33,6 +37,8 @@
     /** Hinweis über dem Pfad, etwa eine gezielte Runde unter „Töne“ */
     notice?: Snippet
     foot?: Snippet
+    /** Siegel am Ende (lib/pinyin-course.ts, PATH_SEALS) */
+    seal?: { hanzi: string; name: string }
   } = $props()
 
   const file = $derived({ units })
@@ -91,6 +97,17 @@
       </ol>
     </section>
   {/each}
+
+  {#if seal}
+    {@const sealed = total > 0 && done === total}
+    <div class="finale" class:sealed>
+      <span class="f-seal"><RollSeal hanzi={seal.hanzi} {sealed} faint={!sealed} /></span>
+      <span class="label">
+        <span class="title">{sealed ? `${seal.name} geschafft` : `${seal.name}-Siegel`}</span>
+        <span class="muted small">{sealed ? 'Alle Etappen abgehakt' : `Nach allen ${total} Etappen`}</span>
+      </span>
+    </div>
+  {/if}
 
   {#if foot}<div class="foot">{@render foot()}</div>{/if}
 </div>
@@ -250,6 +267,25 @@
     font-weight: 700;
     font-size: 1.05rem;
     line-height: 1.25;
+  }
+  /* Siegel am Ende, unter dem letzten Teil auf der Linie der Knoten */
+  .finale {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 22px;
+    padding: 6px 4px;
+  }
+  .f-seal {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+  }
+  .finale .label {
+    gap: 2px;
+  }
+  .finale:not(.sealed) .title {
+    color: var(--muted);
   }
   .pill {
     padding: 2px 9px;

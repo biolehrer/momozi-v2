@@ -240,6 +240,21 @@ export function nextStage<S extends { id: string } = PinyinStage>(file: StageFil
   return allStages(file).find((s) => !p.stages[s.id])
 }
 
+/**
+ * Schließt `id` den Pfad ab? Wahr, wenn die Etappe vorher noch offen war und alle anderen schon geschafft sind: Dann
+ * kommt am Ende der Runde das Siegel des Pfads (components/StagePath.svelte, `seal`). Eine Wiederholung zählt nicht.
+ */
+export function completesPath(file: StageFile<{ id: string }>, before: PinyinProgress, id: string): boolean {
+  const all = allStages(file)
+  return !before.stages[id] && all.some((s) => s.id === id) && all.every((s) => s.id === id || !!before.stages[s.id])
+}
+
+/** Siegel am Ende der kurzen Pfade: ein Zeichen aus dem chinesischen Wort für den Bereich (拼音 pīnyīn, 声调 shēngdiào) */
+export const PATH_SEALS = {
+  pinyin: { hanzi: '拼', name: 'Pinyin' },
+  tones: { hanzi: '声', name: 'Töne' },
+} as const
+
 /** Etappe nach `id` im Pfad */
 export function stageAfter<S extends { id: string } = PinyinStage>(file: StageFile<S>, id: string): S | undefined {
   const all = allStages(file)

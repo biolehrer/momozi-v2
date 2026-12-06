@@ -6,28 +6,33 @@
   // falschen Schreibweisen daneben; dazu zwei Diktate: eine Silbe hören und ohne Ton selbst tippen, auf derselben
   // Tastatur wie bei „Zeichen tippen“ (components/LetterKeys.svelte), mit Hinweis bei typischen Schreibfehlern (lü, ju,
   // gui). Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal.
-  // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab.
+  // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab. Schließt sie den Pfad ab, drückt der
+  // Abschluss das Siegel des Pfads auf (lib/pinyin-course.ts, completesPath) statt des kleinen 好.
   import { onDestroy, onMount } from 'svelte'
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
   import LetterKeys from '../../components/LetterKeys.svelte'
   import OptionMark from '../../components/lesson/OptionMark.svelte'
   import Icon from '../../components/Icon.svelte'
   import RollNumber from '../../components/RollNumber.svelte'
+  import RollSeal from '../../components/RollSeal.svelte'
   import SoundHint from '../../components/SoundHint.svelte'
   import SoundLegend from '../../components/SoundLegend.svelte'
   import SpeakButton from '../../components/SpeakButton.svelte'
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
   import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
+  import { stampCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
   import {
     allStages,
     answerRun,
+    completesPath,
     checkDictation,
     DICTATE_PER_ROUND,
     dictationNote,
     drillItems,
     MIN_ROUND,
+    PATH_SEALS,
     ROUND_SIZE,
     runFinished,
     runItem,
@@ -52,6 +57,8 @@
 
   type Phase = 'learn' | 'drill' | 'done'
   let phase = $state<Phase>('learn')
+  /** diese Runde hat die letzte offene Etappe geschafft: Siegel des Pfads im Abschluss */
+  let pathSealed = $state(false)
   let run = $state.raw<PinyinRun | null>(null)
   /** Aufgabe, die gerade zu sehen ist (bleibt bei der Rückmeldung stehen, während die Runde schon weiterzählt) */
   let item = $state.raw<DrillItem | null>(null)
@@ -157,9 +164,13 @@
   }
 
   async function finish() {
-    if (!run || !stage) return
+    if (!run || !stage || !file) return
     stopAudio()
     streakStarted = !streak.today
+    await loadPinyinProgress().catch(() => {})
+    pathSealed = completesPath(file, pinyinProgress.value, stage.id)
+    // Stempel, wenn das Siegel aufkommt (RollSeal: 60 % von 0,7 s)
+    if (pathSealed) stampCue(0.42)
     phase = 'done'
     item = null
     await Promise.all([finishStage(stage.id, run.total ? run.firstRight / run.total : 0), learnedNow()]).catch(() => {})
@@ -281,8 +292,14 @@
       </div>
     {:else if phase === 'done' && run}
       <div class="done">
-        <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
-        <h1>Etappe geschafft!</h1>
+        {#if pathSealed}
+          <span class="path-seal"><RollSeal hanzi={PATH_SEALS.pinyin.hanzi} sealed fresh /></span>
+          <h1>Pinyin geschafft!</h1>
+          <p class="muted">Alle Etappen sind abgehakt. Das Siegel steht jetzt am Ende des Pfads.</p>
+        {:else}
+          <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
+          <h1>Etappe geschafft!</h1>
+        {/if}
         <p class="muted">Beim ersten Versuch richtig: {run.firstRight} von {run.total}</p>
         <!-- die Serie nur, wenn sie mit dieser Runde gewachsen ist (erste Übung des Tages) -->
         {#if streakStarted}
@@ -702,6 +719,10 @@
       0 10px 30px rgb(184 67 44 / 0.3);
     transform: rotate(-4deg);
     animation: stamp 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
+  }
+  .path-seal {
+    width: 124px;
+    height: 124px;
   }
   .seal span {
     font-family: var(--font-zh);

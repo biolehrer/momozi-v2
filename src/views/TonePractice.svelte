@@ -26,7 +26,7 @@
   import { shortMeaning } from '../lib/lesson/distractors'
   import { numSyllableToMarked } from '../lib/pinyin'
   import { makeRng, seedFrom } from '../lib/rng'
-  import { allStages, stageAfter } from '../lib/pinyin-course'
+  import { allStages, completesPath, PATH_SEALS, stageAfter } from '../lib/pinyin-course'
   import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { learnedNow, streak, streakStep } from '../lib/streak.svelte'
@@ -56,7 +56,9 @@
     type NearTones,
     type PairTones,
   } from '../lib/tone-pairs'
-  import { finishToneStage, recordToneAnswers, toneConfusions } from '../lib/tone-progress.svelte'
+  import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions, toneProgress } from '../lib/tone-progress.svelte'
+  import RollSeal from '../components/RollSeal.svelte'
+  import { stampCue } from '../lib/cues'
   import { confusionRound, parsePair, topConfusion, type ToneAnswer } from '../lib/tone-confusions'
   import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tone-stages'
   import { shuffle } from '../lib/rng'
@@ -92,6 +94,8 @@
   let chosen = $state<ToneNumber | null>(null)
   let chosenAt = 0
   let finished = $state(false)
+  /** diese Runde hat die letzte offene Etappe unter „Töne“ geschafft: Siegel des Pfads im Abschluss */
+  let pathSealed = $state(false)
   let streakStarted = $state(false)
   // Tonpaare: geprüfte Aufnahme je Wort (Hauptstimme oder gewählte, Töne ohne klaren Unterschied), Möglichkeiten der
   // aktuellen Aufgabe und die gewählte
@@ -231,6 +235,12 @@
   async function finish() {
     stopAudio()
     streakStarted = !streak.today
+    if (stage) {
+      await loadToneProgress().catch(() => {})
+      pathSealed = completesPath({ units }, toneProgress.value, stage.id)
+      // Stempel, wenn das Siegel aufkommt (RollSeal: 60 % von 0,7 s)
+      if (pathSealed) stampCue(0.42)
+    }
     finished = true
     const score = drill?.total ? drill.firstRight / drill.total : 0
     await Promise.all([learnedNow(), stage ? finishToneStage(stage.id, score) : null, recordToneAnswers(answers)]).catch(() => {})
@@ -308,8 +318,14 @@
       <p class="muted center loading">Übung wird vorbereitet …</p>
     {:else if finished}
       <div class="done">
-        <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
-        <h1>{stage ? 'Etappe geschafft!' : 'Runde geschafft!'}</h1>
+        {#if pathSealed}
+          <span class="path-seal"><RollSeal hanzi={PATH_SEALS.tones.hanzi} sealed fresh /></span>
+          <h1>Töne geschafft!</h1>
+          <p class="muted">Alle Etappen sind abgehakt. Das Siegel steht jetzt am Ende des Pfads.</p>
+        {:else}
+          <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
+          <h1>{stage ? 'Etappe geschafft!' : 'Runde geschafft!'}</h1>
+        {/if}
         <p class="muted">Beim ersten Versuch richtig: {drill.firstRight} von {drill.total}</p>
         <div class="scores">
           {#each SCORED as t (t)}
@@ -712,6 +728,10 @@
     margin: 0;
   }
   /* Siegel wie am Ende einer Lektion (components/lesson/Done.svelte) */
+  .path-seal {
+    width: 124px;
+    height: 124px;
+  }
   .seal {
     width: 116px;
     height: 116px;
