@@ -3,8 +3,7 @@
 // components/momo/MomoLayer.svelte (in App.svelte). Die Seiten rufen queueMomo auf, wenn etwas Neues erscheint: Nach
 // einer kurzen Pause, wenn die neue Übung steht, kommt der erste fällige Hinweis, sofern gerade kein anderer offen ist.
 // Tippt man vorher schon etwas an, wartet der Hinweis auf die nächste passende Stelle. Ein Hinweis gilt als gezeigt,
-// sobald er erscheint. Zum Testen (Optionen, bei „Alle Lektionen freischalten“): „Momo jedes Mal zeigen“
-// (app.settings.momoAlways) und „Momos Hinweise zurücksetzen“ (resetMomo).
+// sobald er erscheint. Alle von vorn: „Momos Hinweise zurücksetzen“ in den Optionen (resetMomo).
 import { untrack } from 'svelte'
 import { isReviewed } from '../content'
 import { course } from '../course.svelte'
@@ -68,7 +67,7 @@ export function momoWord(id: MomoHintId): string | undefined {
 
 /** Käme der Hinweis jetzt? (Text da, noch nicht gezeigt oder Testmodus, gerade kein anderer offen) */
 export function momoWants(id: MomoHintId): boolean {
-  return untrack(() => hints.has(id) && !momo.open && hintDue(id, new Set(momo.seen), app.settings.momoAlways))
+  return untrack(() => hints.has(id) && !momo.open && hintDue(id, new Set(momo.seen)))
 }
 
 /** Werte für die Platzhalter (hints.ts); `facts`: was die Seite beisteuert, etwa die Stufe des Abschlusstests */

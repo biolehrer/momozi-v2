@@ -449,8 +449,8 @@
   /**
    * Momo erklärt Neues, wenn es zum ersten Mal drankommt (lib/momo/hints.ts): die erste Grammatikkarte, Lena, die erste
    * Sprechübung, das erste fehlende Pinyin. Jeder Hinweis kommt bei seinem ersten Anlass, wenn die Übung erscheint, in
-   * einer Runde also auch mehrere nacheinander; nicht im Einstufungstest. Bei Lena bleibt ihre Karte scharf. Mit „Momo
-   * jedes Mal zeigen“ kommt jeder Hinweis einmal je Runde (`momoInRound`).
+   * einer Runde also auch mehrere nacheinander, jeder höchstens einmal (`momoInRound`); nicht im Einstufungstest. Bei Lena
+   * bleibt ihre Karte scharf.
    */
   const momoInRound = new Set<MomoHintId>()
   $effect(() => {

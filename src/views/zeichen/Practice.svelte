@@ -243,7 +243,7 @@
   // Erster Zeichen-Knoten: Sobald die erste Karte steht, erklärt Momo, wie Schreiben geht und dass man die Zeichen unter
   // „Zeichen üben“ selbst weiterübt (lib/momo/hints.ts). Nichts bleibt scharf, der ganze Hintergrund ist unscharf
   // (Wunsch des Nutzers für den Zeichen-Bereich). Tippt man vorher schon, kommt er bei der nächsten Karte; höchstens
-  // einmal je Runde (auch mit „Momo jedes Mal zeigen“).
+  // einmal je Runde.
   let momoShown = false
   $effect(() => {
     if (!pathMode || !item || momoShown || !momoWants('zeichen')) return

@@ -2,7 +2,7 @@
   // Optionen, nach Themen gegliedert: je Abschnitt eine Liste, deren Zeilen durch Linien getrennt sind, Erklärungen
   // klein darunter. Reihenfolge: was man beim Lernen am häufigsten umstellt, zuerst. Pinyin-Stufe, „Töne farbig“ und
   // Stimme stehen in derselben Reihenfolge wie im Zahnrad der Lektion (components/QuickMenu.svelte), dort knapp, hier
-  // mit Erklärung. Schalter, die es nur zum Testen des Prototyps gibt, stehen gesammelt unter „Zum Ausprobieren“, der
+  // mit Erklärung. Schalter, die es nur zum Testen des Prototyps gibt, stehen gesammelt unter „Experimentell“, der
   // Lehrplan unauffällig unter „Über“.
   import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
@@ -79,7 +79,7 @@
     await saveSettings()
   }
 
-  type Switch = 'strokeIntro' | 'zeichenInPath' | 'toneColors' | 'autoplay' | 'cueSounds' | 'haptics' | 'unlockAll' | 'momoAlways'
+  type Switch = 'strokeIntro' | 'zeichenInPath' | 'toneColors' | 'autoplay' | 'cueSounds' | 'haptics' | 'unlockAll'
   async function toggle(key: Switch, e: Event & { currentTarget: HTMLInputElement }) {
     ;(app.settings as Settings)[key] = e.currentTarget.checked
     await saveSettings()
@@ -281,45 +281,43 @@
         <button class="list-item" onclick={() => (confirmReset = false)}><span class="grow">Abbrechen</span></button>
       {/if}
     {/if}
+    <!-- Momo (lib/momo) lässt sich nicht ausschalten: Ein Tipp schließt den Hinweis, und er kommt nicht wieder. Hier
+         lassen sich alle seine Hinweise einmal von vorn zeigen. -->
+    {#if momo.seen.length}
+      <button class="list-item momo-row" onclick={showMomoAgain}>
+        <span class="momo-face" aria-hidden="true"><Momo size={32} /></span>
+        <span class="grow">
+          <span class="label block">Momos Hinweise zurücksetzen</span>
+          <span class="muted small block">Momo erklärt alles noch einmal, sobald es wieder drankommt.</span>
+        </span>
+      </button>
+    {:else if momoReset}
+      <div class="list-item momo-row">
+        <span class="momo-face" aria-hidden="true"><Momo size={32} /></span>
+        <span class="grow small">Momo zeigt seine Hinweise wieder, sobald die Stellen drankommen.</span>
+      </div>
+    {/if}
   </div>
   <p class="foot muted small">
     Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen nur auf diesem Gerät.
     Im Prototyp kann der Lernstand bei Updates verloren gehen. Zurücksetzen behält deine eigenen Decks.
   </p>
 
-  <!-- Schalter zum Testen des Prototyps. Momo (lib/momo) lässt sich nicht ausschalten: Ein Tipp schließt den Hinweis, und
-       er kommt nicht wieder; hier lässt er sich bei jedem Anlass zeigen oder seine Hinweise einmal von vorn. Die
-       Versuchsseite der Sprechprüfung (views/SpeakTrial.svelte) bewertet Urteile und sichert falsch beurteilte Aufnahmen
-       als WAV-Datei; Sprechübungen selbst gibt es nur verstreut in den Runden. -->
-  <p class="section-title">Zum Ausprobieren</p>
+  <!-- Schalter zum Testen des Prototyps (Wunsch des Nutzers vom 6.12.2026: Abschnitt „Experimentell“, „Momo jedes Mal
+       zeigen“ entfällt). Die Versuchsseite der Sprechprüfung (views/SpeakTrial.svelte) bewertet Urteile und sichert falsch
+       beurteilte Aufnahmen als WAV-Datei; Sprechübungen selbst gibt es nur verstreut in den Runden. -->
+  <p class="section-title">Experimentell</p>
   <div class="list">
     <label class="list-item">
       <span class="grow">
         <span class="label">Alle Lektionen freischalten</span>
         <span class="muted small block"
           >Jede Lektion lässt sich direkt öffnen, auch ohne die davor, und unter „Üben“ → Grammatik stehen alle Regeln zum Üben
-          bereit.</span
+          bereit. Was du so schaffst, zählt: Danach bleibt alles davor offen.</span
         >
       </span>
       <input type="checkbox" class="switch" checked={app.settings.unlockAll} onchange={(e) => toggle('unlockAll', e)} />
     </label>
-    <div class="list-item stacked momo">
-      <label class="momo-row">
-        <span class="momo-face" aria-hidden="true"><Momo size={36} /></span>
-        <span class="grow">
-          <span class="label">Momo jedes Mal zeigen</span>
-          <span class="muted small block"
-            >Momo erklärt bei jedem Anlass, nicht nur beim ersten Mal (in Lektionen jeden Hinweis einmal je Runde).</span
-          >
-        </span>
-        <input type="checkbox" class="switch" checked={app.settings.momoAlways} onchange={(e) => toggle('momoAlways', e)} />
-      </label>
-      {#if momo.seen.length}
-        <button class="btn small" onclick={showMomoAgain}>Momos Hinweise zurücksetzen</button>
-      {:else if momoReset}
-        <span class="muted small">Momo zeigt seine Hinweise wieder, sobald die Stellen drankommen.</span>
-      {/if}
-    </div>
     <button class="list-item" onclick={() => go('/sprechen')}>
       <span class="grow">
         <span class="label block">Sprechprüfung testen</span>
@@ -401,17 +399,11 @@
     background: var(--bad-soft);
   }
   .momo-row {
-    display: flex;
-    align-items: center;
     gap: 12px;
-    cursor: pointer;
   }
   .momo-face {
-    align-self: flex-start;
-    margin: -2px -2px -4px -4px;
-  }
-  .momo .btn {
-    align-self: flex-start;
+    flex: none;
+    margin: -4px -2px -4px -4px;
   }
   .version {
     margin: 20px 4px 8px;

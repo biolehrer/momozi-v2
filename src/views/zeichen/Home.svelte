@@ -53,7 +53,7 @@
   })
 
   // Erstes Öffnen: Momo erklärt kurz, was man hier tut (lib/momo/hints.ts), sobald der Lernstand steht; nichts bleibt
-  // scharf. Höchstens einmal, solange die Seite offen ist (auch mit „Momo jedes Mal zeigen“).
+  // scharf. Höchstens einmal, solange die Seite offen ist.
   let momoShown = false
   $effect(() => {
     if (!ov || momoShown || !momoWants('zeichenueben')) return

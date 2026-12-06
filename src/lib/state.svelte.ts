@@ -24,7 +24,6 @@ const DEFAULT_SETTINGS: Settings = {
   zeichenInPath: true,
   keyboard: 'qwertz',
   unlockAll: false,
-  momoAlways: false,
 }
 
 export const app = $state({
@@ -36,10 +35,10 @@ export const app = $state({
 
 export async function initApp() {
   // Früher hieß die Pinyin-Einstellung showPinyin (nur an/aus); sie wird zur Stufe (pinyinModeOf). Einen Schalter für
-  // Sprechübungen (speak) und einen für Momo (momo) gab es kurz; sie entfallen, damit ein früher gespeichertes „aus“
-  // nicht ohne Schalter hängen bleibt
-  const saved = await getMeta<Partial<Settings> & { showPinyin?: boolean; speak?: boolean; momo?: boolean }>('settings')
-  const { showPinyin: _old, speak: _speak, momo: _momo, ...rest } = saved ?? {}
+  // Sprechübungen (speak) und einen für Momo (momo) gab es kurz, „Momo jedes Mal zeigen“ (momoAlways) bis 6.12.2026; sie
+  // entfallen, damit ein früher gespeichertes „aus“ oder „an“ nicht ohne Schalter hängen bleibt
+  const saved = await getMeta<Partial<Settings> & { showPinyin?: boolean; speak?: boolean; momo?: boolean; momoAlways?: boolean }>('settings')
+  const { showPinyin: _old, speak: _speak, momo: _momo, momoAlways: _always, ...rest } = saved ?? {}
   app.settings = {
     ...DEFAULT_SETTINGS,
     ...rest,

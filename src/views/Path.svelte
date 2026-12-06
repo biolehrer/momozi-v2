@@ -17,8 +17,8 @@
   // Rolle wartet das Siegel der Einheit: das Zeichen, das Momo zum Abschluss schreibt (components/RollSeal.svelte);
   // ein Tipp darauf zeigt die Kurzübersicht der Einheit (lib/syllabus.ts, unitOverview). Den bestandenen Test einer
   // Einheit und den Abschlusstest markiert ein kleiner Stempel 好 (lib/stamp.ts).
-  // Oben der Kopf der Rolle: links und rechts Pfeile zur vorigen und nächsten Rolle (eine gesperrte trägt ein Schloss;
-  // Antippen bietet das Vorspringen an), dazwischen Siegel, „Einheit N · Rolle N von 8“, Titel und Stand. Ein Tipp darauf
+  // Oben der Kopf der Rolle: links und rechts Pfeile zur vorigen und nächsten Rolle (eine gesperrte trägt ein Schloss),
+  // dazwischen Siegel, „Einheit N · Rolle N von 8“, Titel und Stand. Ein Tipp darauf
   // öffnet „Alle Rollen“: geschaffte liegen ganz offen mit Siegel, die laufende so weit offen, wie man darin ist,
   // gesperrte sind zusammengerollt. Beim Wechsel rollt sich die neue Rolle von links auf (der Stab fährt nach rechts).
   // Darunter das Fenster der gewählten Station mit einem Zeiger auf sie: Art, Titel, Lernziel, Teile, Start-Knopf. Es
@@ -30,8 +30,11 @@
   // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe und den Siegeln),
   // die Tagesserie (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne
   // Angabe die der nächsten Lektion (#/?hsk=2).
-  // Vorspringen: Eine gesperrte Rolle öffnet statt sich aufzurollen „Zu Einheit N springen?“ (aus „Alle Rollen“ oder
-  // über den Pfeil mit Schloss). Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
+  // Gesperrte Rollen (Wunsch des Nutzers vom 6.12.2026): Sie lassen sich aufrollen und ansehen, mit Landschaft,
+  // Stationen und Lernzielen. Über der Rolle liegt dann ein Fenster aus Milchglas mit Schloss, die Rolle dahinter ist
+  // leicht unscharf; „Nur anschauen“ macht es klein, das Fenster unten hat statt des Start-Knopfs „Gesperrt“ und
+  // „Hierher springen“. Beides führt zum Vorspringen „Zu Einheit N springen?“. Zwei Wege: ein freiwilliger
+  // Einstufungstest zu dem, was man überspringt
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/placement.ts).
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
@@ -214,6 +217,10 @@
   /** Fälliges in der Lernkartei: Bei sehr viel rät eine neue Lektion zum Wiederholen */
   const due = $derived(sel?.kind === 'neu' ? dueSummary(progress.items.values(), Date.now()) : null)
 
+  /** angezeigte Rolle noch gesperrt: ansehen ja, starten nein */
+  const viewLocked = $derived(!!view && canJump(view.id))
+  /** Milchglas mit Schloss über einer gesperrten Rolle offen (sonst nur ein kleines Schild) */
+  let lockOpen = $state(true)
   const viewIndex = $derived(view ? shownUnits.indexOf(view) : -1)
   const prevUnit = $derived(viewIndex > 0 ? shownUnits[viewIndex - 1] : undefined)
   const nextUnit = $derived(viewIndex >= 0 ? shownUnits[viewIndex + 1] : undefined)
@@ -343,6 +350,7 @@
     viewId = u.id
     selId = null
     momoFrom = null
+    lockOpen = true
     await tick()
     if (reduce()) {
       strip?.scrollTo({ left: centerOn(focusX(sel), strip.clientWidth, OFF) })
@@ -382,12 +390,20 @@
     busy = false
   }
 
-  /** Pfeil oder Zeile in „Alle Rollen“: gesperrte Rolle bietet das Vorspringen an, sonst aufrollen */
+  /** Pfeil oder Zeile in „Alle Rollen“: Rolle aufrollen, auch eine gesperrte (zum Ansehen) */
   function openRoll(u: PathUnitSteps | undefined) {
     if (!u) return
     shelf = false
-    if (canJump(u.id)) askJump(u.id)
-    else void switchTo(u)
+    void switchTo(u)
+  }
+
+  /** Text im Milchglas einer gesperrten Rolle: welche Rolle man vorher schafft */
+  function lockText(): string {
+    const at = shownUnits.findIndex((u) => u.id === nextStep?.unitId)
+    const tail = ' Kannst du das schon, spring direkt hierher.'
+    if (at < 0 || at >= viewIndex) return `Sie öffnet sich, wenn du die Rollen davor geschafft hast.${tail}`
+    const which = viewIndex - at === 1 ? `Rolle ${at + 1}` : `die Rollen ${at + 1} bis ${viewIndex}`
+    return `Sie öffnet sich, wenn du ${which} geschafft hast.${tail}`
   }
 
   /** Station wählen und in die Mitte holen; „Aussprache“ öffnet gleich */
@@ -583,10 +599,11 @@
 
   /** Text im Fenster (höchstens drei Zeilen): Hinweis, wo einer nötig ist, sonst das Lernziel */
   function cardText(s: PathStep, st: LessonState): string {
-    if (st === 'locked') {
+    // in einer gesperrten Rolle steht das Lernziel als Vorschau da; der Knopf darunter sagt, dass sie noch zu ist
+    if (st === 'locked' && !viewLocked) {
       const list = view?.steps.filter(counts) ?? []
       const before = list[list.indexOf(s) - 1]
-      const tail = app.settings.unlockAll ? '' : ' Zum Ausprobieren lassen sich unter Optionen alle Lektionen freischalten.'
+      const tail = app.settings.unlockAll ? '' : ' Unter Optionen → Experimentell lassen sich alle Lektionen freischalten.'
       return before ? `Kommt nach „${shortTitle(before)}“.${tail}` : `Erst die Schritte davor abschließen.${tail}`
     }
     if (s.kind === 'podcast' && s.unvoiced) return 'Die Aufnahmen kommen noch. Bis dahin liest du den Podcast als Text.'
@@ -698,14 +715,14 @@
         class="roll-nav"
         class:locked={nextLocked}
         disabled={!nextUnit}
-        aria-label={nextLocked ? `Rolle ${viewIndex + 2} ist noch zusammengerollt` : 'Nächste Rolle'}
+        aria-label={nextLocked ? `Rolle ${viewIndex + 2} ansehen, noch gesperrt` : 'Nächste Rolle'}
         onclick={() => openRoll(nextUnit)}
         >{#if nextLocked}<Icon name="lock" size={20} />{:else}<Icon name="chevron" size={24} />{/if}</button
       >
     </div>
 
     <!-- die Rolle: quer zum Wischen, Landschaft, Weg, Stationen, Momo, Siegel am Ende -->
-    <div class="wrap tint {unitHue(view.number)}">
+    <div class="wrap tint {unitHue(view.number)}" class:locked={viewLocked} class:veiled={viewLocked && lockOpen && !busy}>
       <div class="strip" class:busy bind:this={strip} {@attach rollInput} onscroll={placeNotch}>
         <i class="pad"></i>
         {#if layout && scenery}
@@ -812,6 +829,24 @@
         {/if}
         <i class="pad"></i>
       </div>
+      <!-- gesperrte Rolle: Milchglas mit Schloss, klein gemacht nur ein Schild oben -->
+      {#if viewLocked && !busy}
+        {#if lockOpen}
+          <div class="lockpanel" role="group" aria-label="Rolle gesperrt" transition:fade={{ duration: 180 }}>
+            <span class="lock-medal" aria-hidden="true"><Icon name="lock" size={22} /></span>
+            <p class="lock-title">Rolle {viewIndex + 1} ist noch zu</p>
+            <p class="lock-text">{lockText()}</p>
+            <div class="lock-actions">
+              <button class="btn primary" onclick={() => askJump(view.id)}>Hierher springen</button>
+              <button class="btn lock-look" onclick={() => (lockOpen = false)}>Nur anschauen</button>
+            </div>
+          </div>
+        {:else}
+          <button class="lockpill" onclick={() => (lockOpen = true)} transition:fade={{ duration: 180 }}
+            ><Icon name="lock" size={15} />Noch gesperrt</button
+          >
+        {/if}
+      {/if}
     </div>
 
     <!-- Fenster der gewählten Station: Zeiger auf sie, immer gleich hoch -->
@@ -842,7 +877,15 @@
           </span>
           <span class="small muted">{n >= total ? `Alle ${total} Teile geschafft` : n ? `${n} von ${total} Teilen geschafft` : `${total} Teile`}</span>
         </div>
-        {#if st === 'locked'}
+        {#if st === 'locked' && viewLocked}
+          <!-- gesperrte Rolle: links das Schloss, rechts der Sprung -->
+          <div class="two">
+            <button class="btn locked" class:denied aria-disabled="true" onclick={deny}
+              ><span class="lock-icon"><Icon name="lock" size={20} /></span>Gesperrt</button
+            >
+            <button class="btn primary" onclick={() => askJump(view.id)}>Springen</button>
+          </div>
+        {:else if st === 'locked'}
           <button class="btn block locked" class:denied aria-disabled="true" onclick={deny}
             ><span class="lock-icon"><Icon name="lock" size={20} /></span>Gesperrt</button
           >
@@ -1034,7 +1077,7 @@
     <div class="tint {unitHue(u.number)}">
       <p class="jump-target">
         <span class="jump-icon" aria-hidden="true"><Icon name="jump" size={26} /></span>
-        <span><strong>{u.title}</strong><br /><span class="muted small">Einheit {u.number} · HSK {u.level} · noch zusammengerollt</span></span>
+        <span><strong>{u.title}</strong><br /><span class="muted small">Einheit {u.number} · HSK {u.level} · noch gesperrt</span></span>
       </p>
       {#if skipped.length}
         <p class="jump-skip">
@@ -1043,7 +1086,7 @@
         </p>
         <button class="choice main" onclick={() => placement(u)}>
           <span class="choice-title">Einstufungstest machen</span>
-          <span class="choice-sub">Etwa {placementTasks} Fragen zum übersprungenen Stoff, {placementMinutes(placementTasks)} Minuten. Ab 80 % richtig springst du.</span>
+          <span class="choice-sub">Etwa {placementTasks} Fragen zum übersprungenen Stoff, {placementMinutes(placementTasks) === 1 ? 'eine Minute' : `${placementMinutes(placementTasks)} Minuten`}. Ab 80 % richtig springst du.</span>
         </button>
       {:else}
         <p class="jump-skip">Dazwischen ist nur noch Training oder Lesestoff offen. Das bleibt offen, du kannst es jederzeit nachholen.</p>
@@ -1305,6 +1348,97 @@
   .wrap::after {
     right: 0;
     background: linear-gradient(270deg, var(--bg), transparent);
+  }
+  /* gesperrte Rolle: etwas blasser; solange das Milchglas offen ist, auch leicht unscharf */
+  .wrap.locked .paper {
+    filter: saturate(0.6);
+    transition: filter 0.25s;
+  }
+  .wrap.veiled .paper {
+    filter: saturate(0.6) blur(1.5px);
+  }
+  .lockpanel {
+    position: absolute;
+    z-index: 4;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
+    width: min(340px, calc(100% - 32px));
+    padding: 14px 14px 12px;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 12px;
+    row-gap: 3px;
+    align-items: center;
+    background: color-mix(in srgb, var(--surface) 70%, transparent);
+    -webkit-backdrop-filter: blur(14px) saturate(1.3);
+    backdrop-filter: blur(14px) saturate(1.3);
+    border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.16);
+  }
+  .lock-medal {
+    grid-row: span 2;
+    align-self: start;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--surface-2);
+    color: var(--muted);
+  }
+  .lock-title {
+    margin: 0;
+    font-size: min(1rem, 18px);
+    font-weight: 800;
+    line-height: 1.25;
+  }
+  .lock-text {
+    margin: 0;
+    font-size: min(0.82rem, 14.5px);
+    line-height: 1.35;
+    color: var(--muted);
+  }
+  .lock-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 8px;
+    margin-top: 9px;
+  }
+  .lock-actions .btn {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 42px;
+    padding: 0 8px;
+    font-size: min(0.9rem, 15px);
+    white-space: nowrap;
+  }
+  .btn.lock-look {
+    background: transparent;
+    border: 1.5px solid var(--line);
+    color: var(--ink);
+  }
+  .lockpill {
+    position: absolute;
+    z-index: 4;
+    left: 50%;
+    top: 24px;
+    translate: -50% 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px 6px 10px;
+    border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+    background: color-mix(in srgb, var(--surface) 75%, transparent);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    color: var(--muted);
+    font: inherit;
+    font-size: min(0.8rem, 14px);
+    font-weight: 700;
+    cursor: pointer;
   }
   .strip {
     position: absolute;
@@ -1964,6 +2098,9 @@
     }
   }
   @container learn (max-height: 29em) {
+    .lock-text {
+      display: none;
+    }
     .text {
       height: 1.4em;
       -webkit-line-clamp: 1;
