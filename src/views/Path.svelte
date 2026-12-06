@@ -348,7 +348,7 @@
   function jumpMomo() {
     momoJump = true
     momoFrom = null
-    setTimeout(() => (momoJump = false), MOMO_JUMP_MS + 260)
+    setTimeout(() => (momoJump = false), 1250)
   }
   function hopMomo() {
     momoHop = false
@@ -2190,29 +2190,61 @@
     height: 72px;
     translate: -50% -50%;
     pointer-events: none;
-    animation: ring-sink 0.55s var(--pulse-delay, 0s) forwards;
+    animation: ring-sink 0.44s var(--pulse-delay, 0s) forwards;
   }
+  /* Puls wie ein schwarzes Loch: schlagartig auf, zweimal kurz flackernd und hell, dann mit wachsendem Sog hinein */
   @keyframes ring-sink {
     0% {
       scale: 1;
       opacity: 1;
-      animation-timing-function: cubic-bezier(0.33, 0, 0.4, 1);
+      filter: none;
+      animation-timing-function: cubic-bezier(0.15, 0.9, 0.3, 1);
     }
-    30% {
-      scale: 1.2;
+    13% {
+      scale: 1.26;
+      filter: drop-shadow(0 0 5px var(--u)) brightness(1.25);
+      animation-timing-function: ease-in-out;
+    }
+    20% {
+      scale: 1.15;
+      filter: none;
+      animation-timing-function: ease-in-out;
+    }
+    27% {
+      scale: 1.22;
       opacity: 1;
-      animation-timing-function: cubic-bezier(0.6, 0, 0.85, 0.5);
-    }
-    78% {
-      opacity: 0.9;
+      filter: drop-shadow(0 0 7px var(--u)) brightness(1.3);
+      animation-timing-function: cubic-bezier(0.75, 0, 0.95, 0.4);
     }
     100% {
-      scale: 0.62;
-      opacity: 0;
+      scale: 0.5;
+      opacity: 0.2;
+      filter: drop-shadow(0 0 2px var(--u));
     }
   }
   .nd.closing .dot {
-    animation: dot-fill 0.32s var(--fall-delay, 0s) linear backwards;
+    animation: dot-fill 0.26s var(--fall-delay, 0s) linear backwards;
+  }
+  /* gefüllt: ein kurzer Ring schlägt vom Knoten nach außen, wie ein Herzschlag */
+  .nd.closing::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 3px solid var(--u);
+    opacity: 0;
+    pointer-events: none;
+    animation: node-beat 0.4s calc(var(--fall-delay, 0s) + 0.2s) cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+  @keyframes node-beat {
+    from {
+      scale: 0.9;
+      opacity: 0.7;
+    }
+    to {
+      scale: 1.9;
+      opacity: 0;
+    }
   }
   @keyframes dot-fill {
     0% {
@@ -2367,7 +2399,8 @@
     animation: hop 0.5s 2;
   }
   /* Sprung zur nächsten Station: Er geht kurz in die Knie, fliegt in einem Bogen (waagrecht gleichmäßig, senkrecht
-     erst steigend, dann fallend) und federt beim Landen nach; 0,56 s plus Landung (MOMO_JUMP_MS) */
+     erst steigend, dann fallend), federt beim Landen nach und macht drüben noch einen kleinen Hüpfer; der Flug dauert
+     0,56 s (MOMO_JUMP_MS), alles 1,18 s */
   .momo-on.jump {
     transition:
       left 0.56s cubic-bezier(0.45, 0, 0.55, 1) 0.08s,
@@ -2380,28 +2413,37 @@
     transform-origin: 50% 100%;
   }
   .momo-on.jump .momo-arc {
-    animation: momo-arc 0.82s linear;
+    animation: momo-arc 1.18s linear;
   }
   @keyframes momo-arc {
     0% {
       transform: translateY(0) scale(1, 1);
       animation-timing-function: ease-out;
     }
-    10% {
+    7% {
       transform: translateY(0) scale(1.1, 0.86);
       animation-timing-function: cubic-bezier(0.2, 0.7, 0.4, 1);
     }
-    44% {
+    30% {
       transform: translateY(-58px) scale(0.95, 1.07);
       animation-timing-function: cubic-bezier(0.6, 0, 0.8, 0.35);
     }
-    78% {
+    54% {
       transform: translateY(0) scale(1.12, 0.84);
       animation-timing-function: ease-out;
     }
-    89% {
-      transform: translateY(-6px) scale(0.98, 1.03);
-      animation-timing-function: ease-in;
+    62% {
+      transform: translateY(0) scale(1, 1);
+      animation-timing-function: cubic-bezier(0.2, 0.7, 0.4, 1);
+    }
+    /* angekommen: noch ein kleiner Freudenhüpfer */
+    75% {
+      transform: translateY(-17px) scale(0.97, 1.04);
+      animation-timing-function: cubic-bezier(0.6, 0, 0.8, 0.4);
+    }
+    87% {
+      transform: translateY(0) scale(1.06, 0.93);
+      animation-timing-function: ease-out;
     }
     100% {
       transform: translateY(0) scale(1, 1);

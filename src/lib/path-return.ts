@@ -84,7 +84,7 @@ export interface ReturnTimeline {
   ring: number
   /** die Lücken im Ring der geschafften Station schließen sich, er wird ein voller Kreis (JOIN_S) */
   join: number
-  /** er hebt sich leicht und sinkt in den Knoten (SINK_S) */
+  /** er flackert kurz auf und wird in den Knoten gesogen (SINK_S) */
   pulse: number
   /** der Knoten füllt sich, während der Ring in ihm verschwindet (FILL_S) */
   fall: number
@@ -98,8 +98,8 @@ export interface ReturnTimeline {
 /** Dauer der Schritte beim Schließen einer Station (s); sie gehen ineinander über, damit es eine Bewegung bleibt */
 export const GROW_S = 0.4
 export const JOIN_S = 0.2
-export const SINK_S = 0.55
-export const FILL_S = 0.32
+export const SINK_S = 0.44
+export const FILL_S = 0.26
 
 /**
  * erst der Ring (falls einer sich füllt), dann schließt sich die geschaffte Station (Lücken zu, leicht heben, in den
@@ -116,7 +116,7 @@ export function returnTimeline(c: PathChanges): ReturnTimeline {
   const ring = 0.2
   const join = ring + GROW_S - 0.08
   const pulse = join + JOIN_S - 0.04
-  const fall = pulse + SINK_S * 0.55
+  const fall = pulse + SINK_S * 0.72
   const filled = fall + FILL_S
   const trail = filled + (c.stamped.size ? 0.25 : 0)
   return { ring, join, pulse, fall, filled, stamp: filled, trail, pop: trail + WALK_S * c.walked.size }
