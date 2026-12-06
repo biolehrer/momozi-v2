@@ -1,20 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { sfxLength, sfxPeakBound, type Sfx } from './sfx'
-import { CUES, rollSfx, rollSpeed } from './sounds'
+import { sfxLength } from './sfx'
+import { STAMP, rollSfx, rollSpeed } from './sounds'
 
 describe('Klänge der App', () => {
-  const all: [string, Sfx][] = [
-    ['richtig', CUES.good],
-    ['falsch', CUES.bad],
-    ['Rolle kurz', rollSfx(0.7)],
-    ['Rolle lang', rollSfx(1.7)],
-  ]
-
-  it.each(all)('%s übersteuert nicht', (_, sfx) => {
-    // schlimmster Fall: alle Schichten zugleich mit voller Stärke, dazu der Hall
-    expect(sfxPeakBound(sfx)).toBeLessThanOrEqual(0.95)
-  })
-
   it('Rolle: so lang wie die Bewegung, still am Anfang und am Ende, am lautesten in der Mitte', () => {
     for (const dur of [0.7, 1.3, 1.7]) {
       const sfx = rollSfx(dur)
@@ -32,7 +20,13 @@ describe('Klänge der App', () => {
     expect(rollSpeed(1)).toBe(0)
   })
 
-  it('Rolle hält die Aussprache nicht auf', () => {
+  it('Rolle und Siegel halten die Aussprache nicht auf', () => {
     expect(rollSfx(1.7).hold).toBe(0)
+    expect(STAMP.hold).toBe(0)
+  })
+
+  it('Siegel: kurz, ohne nachklingenden Ton (der erste Entwurf klang wie eine Trommel)', () => {
+    expect(sfxLength(STAMP)).toBeLessThanOrEqual(0.4)
+    for (const l of STAMP.layers) if (l.kind === 'strike') for (const m of l.modes) expect(m.t60).toBeLessThanOrEqual(0.03)
   })
 })

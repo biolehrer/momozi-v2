@@ -97,7 +97,7 @@
   import { momo, queueMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
   import { playSfx } from '../lib/audio.svelte'
-  import { cuesOn } from '../lib/cues'
+  import { cuesOn, stampCue } from '../lib/cues'
   import { rollSfx } from '../lib/sounds'
   import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
@@ -438,6 +438,8 @@
     busy = true
     strip.scrollLeft = strip.scrollWidth
     stampSeal = true
+    // Stempel, wenn das Siegel aufkommt (RollSeal: 60 % von 0,7 s)
+    stampCue(reduce() ? 0 : 0.42)
     // Momo springt vom Test hinüber zum Siegel
     const l = layout
     if (l && !reduce()) {

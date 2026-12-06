@@ -4,7 +4,7 @@
   // Füllt die Fläche, die es bekommt (das Blatt wird so groß, wie sie erlaubt). Ein Tipp springt ans Ende; bei
   // „Bewegung reduzieren“ steht gleich das Endbild da. Ohne Strichdaten (offline, nie geladen) steht das Zeichen in
   // Druckschrift auf dem Blatt und Momo sitzt daneben.
-  import { onDestroy } from 'svelte'
+  import { onDestroy, untrack } from 'svelte'
   import Momo from './Momo.svelte'
   import UnitSeal from './UnitSeal.svelte'
   import { displayPinyin } from '../../lib/pinyin'
@@ -20,6 +20,7 @@
     type StrokeData,
   } from '../../lib/momo/brush'
   import { loadStrokes } from '../../lib/zeichen/strokes'
+  import { stampCue } from '../../lib/cues'
 
   let {
     hanzi,
@@ -73,6 +74,14 @@
   const final = $derived(failed || (!!plan && t >= plan.end))
   /** Siegel: 0 noch nicht da, 1 aufgedrückt (fällt beim Stempeln aus etwas größer herab) */
   const seal = $derived(final ? 1 : (frame?.seal ?? 0))
+
+  // Stempel, sobald das Siegel aufgedrückt ist (einmal)
+  let stamped = false
+  $effect(() => {
+    if (seal < 1 || stamped) return
+    stamped = true
+    untrack(() => stampCue())
+  })
 
   // abspielen, sobald Strichdaten und Größe da sind (einmal; ändert sich danach die Größe, läuft es an derselben Stelle weiter)
   $effect(() => {

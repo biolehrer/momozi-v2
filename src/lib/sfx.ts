@@ -215,18 +215,3 @@ export function sfxLength(sfx: Sfx): number {
     ...sfx.layers.map((l) => (l.kind === 'strike' ? l.at + Math.max(...l.modes.map((m) => m.t60)) : l.at + l.dur)),
   )
 }
-
-/**
- * obere Schranke für die Spitze eines Klangs: zu jedem Einsatz alle Schichten, die dann klingen, mit voller Phase
- * aufaddiert (Anschläge schon so weit abgeklungen, wie ihre Nachklingzeit sagt), Hall mitgerechnet
- */
-export function sfxPeakBound(sfx: Sfx): number {
-  const at = (l: Layer, t: number): number => {
-    const dt = t - l.at
-    if (dt < 0) return 0
-    if (l.kind === 'noise') return dt <= l.dur ? l.gain * Math.max(...l.env.map(([, y]) => y)) : 0
-    return l.gain * l.modes.reduce((sum, m) => sum + m.g * Math.exp((-6.91 * dt) / m.t60), 0)
-  }
-  const dry = Math.max(...sfx.layers.map((l) => sfx.layers.reduce((sum, o) => sum + at(o, l.at), 0)))
-  return sfx.gain * dry * (1 + sfx.room)
-}

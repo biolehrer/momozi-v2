@@ -9,12 +9,14 @@
   // (momo/UnitBrush.svelte), und „Weiter“ führt erst zu „Das kannst du jetzt“ (UnitRecap.svelte), dort dann die
   // üblichen Knöpfe. Geschichte und Gespräch: dazu, wie viele Worthilfen als Fehler zählen (note), und
   // der Weg zum Nachlesen mit Übersetzung (extra).
+  import { untrack } from 'svelte'
   import CountUp from '../CountUp.svelte'
   import Icon from '../Icon.svelte'
   import Momo from '../momo/Momo.svelte'
   import UnitBrush from '../momo/UnitBrush.svelte'
   import RollNumber from '../RollNumber.svelte'
   import UnitRecap from './UnitRecap.svelte'
+  import { stampCue } from '../../lib/cues'
   import { course } from '../../lib/course.svelte'
   import { isIconName } from '../../lib/icons'
   import type { UnitDone } from '../../lib/progress'
@@ -52,6 +54,13 @@
     /** damit ist diese Einheit ganz geschafft: eigener Abschluss */
     unit?: UnitDone
   } = $props()
+
+  /** Stempel, wenn das Siegel aufkommt (Animation `stamp`: 70 % von 0,45 s) */
+  function stampOnce() {
+    const still = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
+    // nur einmal beim Erscheinen, nicht erneut, wenn sich ein Schalter ändert
+    untrack(() => stampCue(still ? 0 : 0.31))
+  }
 
   /** Papierschnipsel beim Abschluss einer Einheit: fächern vom Siegel nach oben aus und fallen dann (feste Werte) */
   const CONFETTI = Array.from({ length: 18 }, (_, i) => {
@@ -103,7 +112,7 @@
             {#each CONFETTI as c, i (i)}<i class="c{c.k}" style:--x="{c.x}px" style:--y="{c.y}px" style:--r="{c.rot}deg" style:--cd="{c.delay}s"></i>{/each}
           </span>
         {/if}
-        <div class="seal" class:unit-seal={!!unit}>
+        <div class="seal" class:unit-seal={!!unit} {@attach stampOnce}>
           {#if unit && isIconName(unit.icon)}<Icon name={unit.icon} size={62} stroke={2} />{:else}<span lang="zh-Hans">好</span>{/if}
         </div>
         <span class="momo-hop"><Momo pose="freut" /></span>

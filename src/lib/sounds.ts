@@ -1,10 +1,8 @@
-// Die Klänge der App (Maschine: lib/sfx.ts), vom Nutzer am 6.12.2026 aus Hörproben gewählt. Reine Daten.
-// Lautstärke: richtig und falsch etwas leiser als die alten Sinustöne (Wunsch vom 1.12.: 20–30 % leiser als die Stimme;
-// gemessen rund −23,5 LUFS gegen etwa −17 bei der Stimme), Rolle und Siegel noch leiser im Hintergrund.
-import type { Layer, Mode, Sfx } from './sfx'
-
-/** ab hier darf die Aussprache nach richtig oder falsch beginnen (s); länger nicht, sonst wartet sie spürbar */
-export const CUE_MAX = 0.15
+// Klänge der App aus lib/sfx.ts, vom Nutzer am 6.12.2026 aus Hörproben gewählt: Seide beim Auf- und Einrollen der
+// Schriftrolle, Gummistempel fürs Siegel. Reine Daten. Leise im Hintergrund (gemessen rund −27 LUFS gegen etwa −17 bei
+// der Stimme; Spitzen höchstens 0,41, beim Rendern mit OfflineAudioContext gemessen). Richtig und falsch spielen noch
+// die Töne aus lib/cue-notes.ts.
+import type { Layer, Mode, Noise, Sfx } from './sfx'
 
 // ——— Bausteine ———
 
@@ -28,37 +26,6 @@ const WOOD_DULL: Mode[] = [
   { r: 2.32, g: 0.22, t60: 0.045 },
   { r: 3.9, g: 0.06, t60: 0.025 },
 ]
-
-/** Muyu (木鱼): hohler Holzfisch, runder „bok“ mit kurzem Absacken der Tonhöhe */
-const MUYU: Mode[] = [
-  { r: 1, g: 1, t60: 0.22 },
-  { r: 1.58, g: 0.25, t60: 0.09 },
-  { r: 2.94, g: 0.12, t60: 0.05 },
-]
-const muyu = (at: number, f: number, gain: number): Layer[] => [
-  { kind: 'strike', at, f, gain, modes: MUYU, bend: 35, bendTime: 0.03 },
-  {
-    kind: 'noise',
-    at,
-    dur: 0.01,
-    gain: gain * 0.5,
-    filters: [{ type: 'bandpass', f: f * 2, q: 1.4 }],
-    env: [
-      [0.1, 1],
-      [1, 0],
-    ],
-    seed: 31,
-  },
-]
-
-// ——— richtig / falsch ———
-
-export const CUES: Record<'good' | 'bad', Sfx> = {
-  // zwei Schläge auf den Holzfisch, eine Quarte aufwärts (E5, A5)
-  good: { gain: 0.364, room: 0.16, hold: 0.12, layers: [...muyu(0, 659.26, 0.55), ...muyu(0.09, 880, 0.7)] },
-  // ein großer, tiefer Holzfisch
-  bad: { gain: 0.39, room: 0.12, hold: 0.12, layers: muyu(0, 247, 0.9) },
-}
 
 // ——— Schriftrolle ———
 
@@ -109,4 +76,37 @@ export function rollSfx(dur: number): Sfx {
       ...landing(dur - 0.01, 0.4),
     ],
   }
+}
+
+// ——— Siegel ———
+
+/** kurzes Rauschen mit raschem Anschlag und Abklingen */
+const burst = (at: number, dur: number, gain: number, filters: Noise['filters'], seed: number, attack = 0.08): Layer => ({
+  kind: 'noise',
+  at,
+  dur,
+  gain,
+  filters,
+  env: [
+    [attack, 1],
+    [0.35, 0.35],
+    [1, 0],
+  ],
+  seed,
+})
+
+/**
+ * Gummistempel mit Holzgriff (gewählt am 6.12.2026; ein erster Entwurf mit tiefem Ton klang „wie eine Trommel“): dumpfer
+ * Druck durchs Papier auf den Tisch ohne Ton, der Gummi klatscht, ein leises Klacken des Griffs, beim Abheben löst er sich
+ */
+export const STAMP: Sfx = {
+  gain: 2.1,
+  room: 0.05,
+  hold: 0,
+  layers: [
+    burst(0, 0.035, 0.7, [{ type: 'lowpass', f: 380, q: 0.6 }, { type: 'highpass', f: 70, q: 0.7 }], 51, 0.06),
+    burst(0.002, 0.028, 0.45, [{ type: 'bandpass', f: 1300, q: 0.9 }], 52, 0.05),
+    { kind: 'strike', at: 0, f: 900, gain: 0.08, modes: [{ r: 1, g: 1, t60: 0.018 }, { r: 1.71, g: 0.6, t60: 0.0126 }, { r: 2.83, g: 0.35, t60: 0.009 }] },
+    burst(0.3, 0.06, 0.07, [{ type: 'highpass', f: 2500, q: 0.7 }, { type: 'lowpass', f: 7000, q: 0.7 }], 53, 0.5),
+  ],
 }

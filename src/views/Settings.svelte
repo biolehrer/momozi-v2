@@ -233,7 +233,7 @@
         <span class="label">Klänge</span>
         <span class="muted small block"
           >{app.settings.autoplay
-            ? 'Ein kurzer Klang bei richtigen und falschen Antworten und beim Auf- und Einrollen der Schriftrolle, leiser als die Aussprache.'
+            ? 'Kurze Klänge bei richtigen und falschen Antworten, beim Auf- und Einrollen der Schriftrolle und beim Siegel, leiser als die Aussprache.'
             : 'Spielt nur, wenn „Aussprache automatisch abspielen“ an ist.'}</span
         >
       </span>
