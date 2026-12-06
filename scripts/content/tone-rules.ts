@@ -8,22 +8,26 @@
 // Etappen (units, lib/tone-stages.ts): Jede zeigt Töne, Wortpaare, Tonänderungen oder Tonzeichen, die es in der Datei
 // gibt, und übt sie in einer Runde, für die genug Wörter da sind. Zusammen kommen alle Töne und Tonänderungen vor, damit
 // der Pfad nichts auslässt, was die Übersicht erklärt. Kurze Texte wie unter „Pinyin üben“.
+// Nachsprechen (speak): Einsilber im 1. bis 4. Ton, je Aufnahme ein Inhalts-Hash; welche Aufnahmen der Ton-Check sicher
+// erkennt, misst scripts/speech/tone-speak.ts (braucht die Audiodatenbank, läuft nicht im CI).
 import { enoughOptions, MIN_PATTERN_WORDS, pairEligible, pairTones, type PairTones } from '../../src/lib/tone-pairs.ts'
 import { makeRng } from '../../src/lib/rng.ts'
-import { DRILL_KINDS, markRound, PAIR_POOLS, pairStagePool, type PairPool, type ToneDrillKind } from '../../src/lib/tone-stages.ts'
+import { DRILL_KINDS, markRound, PAIR_POOLS, pairStagePool, speakWords, type PairPool, type ToneDrillKind } from '../../src/lib/tone-stages.ts'
 import { singleTone, syllablesOfKey, toneless, toneOfSyllable, type ToneNumber } from '../../src/lib/tones.ts'
 import type { Word } from '../../src/lib/types.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
-const FIELDS = new Set(['reviewed', 'intro', 'units', 'tones', 'marks', 'pitfalls', 'contrasts', 'rules', 'practice', 'pairs'])
+const FIELDS = new Set(['reviewed', 'intro', 'units', 'tones', 'marks', 'pitfalls', 'contrasts', 'rules', 'practice', 'pairs', 'speak'])
 const PAIR_FIELDS = new Set(['w', 'audio'])
 const PAIR_AUDIO_FIELDS = new Set(['h', 'near'])
 /** so viele Tonfolgen müssen genug Wörter für die Runden haben (MIN_PATTERN_WORDS), damit die Übung abwechselt */
 const MIN_PAIR_PATTERNS = 8
+/** so viele Wörter je Ton braucht eine Etappe mit Nachsprechen, damit „Nächstes“ abwechselt */
+const MIN_SPEAK_WORDS = 4
 const TONE_FIELDS = new Set(['tone', 'title', 'mark', 'text', 'examples'])
 const RULE_FIELDS = new Set(['id', 'title', 'text', 'changes', 'examples'])
 const UNIT_FIELDS = new Set(['id', 'title', 'text', 'stages'])
-const STAGE_FIELDS = new Set(['id', 'title', 'glyph', 'goal', 'intro', 'examples', 'tones', 'contrasts', 'rules', 'marks', 'pitfalls', 'drill', 'pool'])
+const STAGE_FIELDS = new Set(['id', 'title', 'glyph', 'goal', 'intro', 'examples', 'tones', 'contrasts', 'rules', 'marks', 'pitfalls', 'speak', 'drill', 'pool'])
 /** Längen wie unter „Pinyin üben“ (pinyin-rules.ts) */
 const MAX_GLYPH = 5
 const MAX_GOAL = 90
@@ -199,6 +203,31 @@ export function checkTones(file: string, data: unknown, words: ReadonlyMap<strin
     pairSummary = `, ${pairs.length} Wörter für Tonpaare in ${perPattern.size} Tonfolgen`
   }
 
+  // Nachsprechen
+  const speakKeys: string[] = []
+  if (data.speak !== undefined)
+    list('speak', data.speak).forEach((e, i) => {
+      const label = `speak[${i}]`
+      if (!isObject(e)) return p(`${label}: Objekt erwartet`)
+      for (const k of Object.keys(e)) if (!PAIR_FIELDS.has(k)) p(`${label}: unbekanntes Feld „${k}“`)
+      if (!known(label, e.w)) return
+      const t = singleTone(e.w)
+      if (!t || t === 5 || syllablesOfKey(e.w).length !== 1) return p(`${label}: ${e.w} ist kein Einsilber im 1. bis 4. Ton`)
+      if (speakKeys.includes(e.w)) p(`${label}: ${e.w} doppelt`)
+      const audio = list(`${label}.audio`, e.audio)
+      if (!audio.length) p(`${label}: keine geprüfte Aufnahme`)
+      const hashes = new Set<string>()
+      audio.forEach((a, j) => {
+        const al = `${label}.audio[${j}]`
+        if (!isObject(a)) return p(`${al}: Objekt erwartet`)
+        for (const k of Object.keys(a)) if (k !== 'h') p(`${al}: unbekanntes Feld „${k}“`)
+        if (typeof a.h !== 'string' || !/^[0-9a-f]{8}$/.test(a.h)) p(`${al}: h muss der Inhalts-Hash der Datei sein (8 Zeichen 0–9, a–f)`)
+        else if (hashes.has(a.h)) p(`${al}: Aufnahme doppelt`)
+        else hashes.add(a.h)
+      })
+      speakKeys.push(e.w)
+    })
+
   // Etappen
   let stageCount = 0
   if (data.units !== undefined) {
@@ -245,10 +274,19 @@ export function checkTones(file: string, data: unknown, words: ReadonlyMap<strin
             if (typeof r !== 'string' || !ruleIds.has(r)) p(`${sl}.rules: keine Tonänderung mit id ${JSON.stringify(r)}`)
             else shownRules.add(r)
           }
-        for (const f of ['contrasts', 'marks', 'pitfalls'])
+        for (const f of ['contrasts', 'marks', 'pitfalls', 'speak'])
           if (st[f] !== undefined && typeof st[f] !== 'boolean') p(`${sl}.${f}: true oder false erwartet`)
         if (st.marks && !Array.isArray(data.marks)) p(`${sl}: zeigt Tonzeichen, aber marks fehlt`)
         if (st.pitfalls && !Array.isArray(data.pitfalls)) p(`${sl}: zeigt typische Fehler, aber pitfalls fehlt`)
+        if (st.speak === true) {
+          // Nachsprechen: genug Wörter je Ton 1–4 der Etappe in `speak`
+          const own = Array.isArray(st.tones) ? (st.tones as number[]).filter((t) => t >= 1 && t <= 4) : []
+          if (!own.length) p(`${sl}: speak braucht Töne 1–4 in tones`)
+          for (const t of own) {
+            const n = speakWords([t], speakKeys, makeRng(1)).length
+            if (n < MIN_SPEAK_WORDS) p(`${sl}: nur ${n} Wörter zum Nachsprechen im ${t}. Ton (speak, mindestens ${MIN_SPEAK_WORDS})`)
+          }
+        }
         const drill = st.drill as ToneDrillKind
         if (!DRILL_KINDS.includes(drill)) return p(`${sl}: drill muss ${DRILL_KINDS.join(', ')} sein`)
         if (st.pool !== undefined && (drill !== 'pairs' || !PAIR_POOLS.includes(st.pool as PairPool)))
@@ -272,7 +310,7 @@ export function checkTones(file: string, data: unknown, words: ReadonlyMap<strin
   }
 
   return {
-    summary: `${stageCount ? `${stageCount} Etappen, ` : ''}${seen.size} Töne, ${contrasts.length} Wortpaare, ${rules.length} Tonänderungen, ${practice.length} Wörter für die Hörübung${pairSummary}`,
+    summary: `${stageCount ? `${stageCount} Etappen, ` : ''}${seen.size} Töne, ${contrasts.length} Wortpaare, ${rules.length} Tonänderungen, ${practice.length} Wörter für die Hörübung${pairSummary}${speakKeys.length ? `, ${speakKeys.length} zum Nachsprechen` : ''}`,
     problems,
   }
 }

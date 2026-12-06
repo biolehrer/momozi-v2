@@ -50,6 +50,8 @@ export interface ToneFile {
   practice: string[]
   /** zweisilbige Wörter für die Tonpaar-Übung mit ihren eindeutigen Aufnahmen (lib/tone-pairs.ts) */
   pairs?: TonePairWord[]
+  /** Einsilber zum Nachsprechen mit Aufnahmen, die der Ton-Check sicher erkennt (scripts/speech/tone-speak.ts) */
+  speak?: TonePairWord[]
 }
 
 /** Silben eines Wortschlüssels: "你好|ni3 hao3" → ["ni3", "hao3"] */
