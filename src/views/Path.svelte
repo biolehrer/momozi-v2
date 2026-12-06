@@ -75,7 +75,8 @@
   import { app } from '../lib/state.svelte'
   import { hasStamp, stampPose } from '../lib/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
-  import { centerOn, easeInOut, inkPath, miniScenery, rollFrame, rollLayout, rollScenery, shelfShare, wayPoints, type Pt } from '../lib/roll'
+  import { rollLandscape } from '../lib/scenery'
+  import { centerOn, easeInOut, inkPath, miniScenery, rollFrame, rollLayout, shelfShare, wayPoints, type Pt } from '../lib/roll'
   import { WALK_S, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
 
   const data = course.data!
@@ -228,7 +229,7 @@
   let card = $state<HTMLElement>()
   let paperH = $state(0)
   const layout = $derived(view && paperH > 40 ? rollLayout(view.steps.length, paperH, view.number) : null)
-  const scenery = $derived(view && layout ? rollScenery(view.number, layout) : null)
+  const scenery = $derived(view && layout ? rollLandscape(view.number, layout) : null)
   const way = $derived(layout ? wayPoints(layout) : [])
   const isSealed = $derived(!!view && sealed.has(view.id))
   /** Stelle im Weg (way), bis zu der er dunkel ist */
@@ -714,41 +715,19 @@
           <div class="paper" bind:this={paper} style:width="{L.width}px" style:height="{L.height + 2 * EDGE}px">
             <svg class="scene" width={L.width} height={L.height} viewBox="0 0 {L.width} {L.height}" aria-hidden="true">
               <defs>
-                <linearGradient id="roll-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far-top" /><stop offset="0.7" class="far-bottom" /></linearGradient>
+                <linearGradient id="roll-far2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far2-top" /><stop offset="0.75" class="far-bottom" /></linearGradient>
+                <linearGradient id="roll-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="far-top" /><stop offset="0.75" class="far-bottom" /></linearGradient>
                 <linearGradient id="roll-mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="mid-top" /><stop offset="0.8" class="mid-bottom" /></linearGradient>
                 <linearGradient id="roll-mist" x1="0" y1="0" x2="0" y2="1"
-                  ><stop offset="0" class="mist" stop-opacity="0" /><stop offset="0.55" class="mist" stop-opacity="0.85" /><stop
+                  ><stop offset="0" class="mist-c" stop-opacity="0" /><stop offset="0.55" class="mist-c" stop-opacity="0.85" /><stop
                     offset="1"
-                    class="mist"
+                    class="mist-c"
                     stop-opacity="0"
                   /></linearGradient
                 >
+                <linearGradient id="roll-dusk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="dusk-c" stop-opacity="0" /><stop offset="1" class="dusk-c" /></linearGradient>
               </defs>
-              <circle class="sun" cx={S.sun.x} cy={S.sun.y} r={S.sun.r} />
-              {#each S.clouds as d, i (i)}<path class="cloud" {d} />{/each}
-              {#each S.birds as d, i (i)}<path class="bird" {d} />{/each}
-              <path d={S.far} fill="url(#roll-far)" />
-              {#if S.motif}
-                {@const m = S.motif}
-                <g class="motif">
-                  {#if m.kind === 'haeuser'}
-                    {#each [0, 1, 2] as k (k)}
-                      <rect x={m.x - 40 + k * 28} y={m.y - k * 3} width="20" height="14" />
-                      <path d="M{m.x - 45 + k * 28} {m.y + 1 - k * 3} h30 l-6 -8 h-18 Z" />
-                    {/each}
-                  {:else if m.kind === 'pagode'}
-                    <rect x={m.x - 8} y={m.y - 14} width="16" height="34" />
-                    <path d="M{m.x - 16} {m.y - 12} h32 l-6 -6 h-20 Z M{m.x - 13} {m.y - 28} h26 l-5 -5 h-16 Z M{m.x - 10} {m.y - 42} h20 l-4 -4 h-12 Z" />
-                    <rect x={m.x - 5} y={m.y - 40} width="10" height="28" />
-                  {:else}
-                    <path class="arc" d="M{m.x - 50} {m.y + 14} Q{m.x} {m.y - 18} {m.x + 50} {m.y + 14}" />
-                  {/if}
-                </g>
-              {/if}
-              <rect x="0" y={S.mist.y} width={L.width} height={S.mist.h} fill="url(#roll-mist)" />
-              <path d={S.mid} fill="url(#roll-mid)" />
-              <path class="ground" d={S.ground} />
-              {#each S.trees as d, i (i)}<path class="tree" {d} />{/each}
+              {#each S as sh, i (i)}<path class="ink-{sh.c}" d={sh.d} />{/each}
               {#if pathDone}<path class="way done" d={pathDone} />{/if}
               {#if pathInk}<path class="way done ink" d={pathInk} pathLength="1" style:animation-delay="{timeline.trail}s" />{/if}
               {#if pathOpen}<path class="way open" d={pathOpen} />{/if}
@@ -1152,6 +1131,9 @@
     --paper-edge: #e3d5ba;
     --paper-line: #cdbb98;
     --far: #e7e0d1;
+    --far-ink: #d6ccb8;
+    --roof: #a89c87;
+    --blossom: #d98a9a;
     --far-low: #f3ede0;
     --mid: #d9d0be;
     --mid-low: #eee7d8;
@@ -1178,6 +1160,9 @@
       --paper-edge: #3a3229;
       --paper-line: #4a4033;
       --far: #2e2a24;
+      --far-ink: #3d372f;
+      --roof: #5c544a;
+      --blossom: #c97f8f;
       --far-low: #211e1a;
       --mid: #37322b;
       --mid-low: #26231e;
@@ -1191,6 +1176,9 @@
     --paper-edge: #3a3229;
     --paper-line: #4a4033;
     --far: #2e2a24;
+    --far-ink: #3d372f;
+    --roof: #5c544a;
+    --blossom: #c97f8f;
     --far-low: #211e1a;
     --mid: #37322b;
     --mid-low: #26231e;
@@ -1359,8 +1347,12 @@
     display: block;
   }
   .far-top {
+    stop-color: var(--far-ink);
+    stop-color: color-mix(in srgb, var(--u) 18%, var(--far-ink));
+  }
+  .far2-top {
     stop-color: var(--far);
-    stop-color: color-mix(in srgb, var(--u) 16%, var(--far));
+    stop-color: color-mix(in srgb, var(--u) 12%, var(--far));
   }
   .far-bottom {
     stop-color: var(--far-low);
@@ -1372,45 +1364,120 @@
   .mid-bottom {
     stop-color: var(--mid-low);
   }
-  .mist {
+  .mist-c {
     stop-color: var(--paper);
   }
-  .sun {
+  .dusk-c {
+    stop-color: color-mix(in srgb, var(--u) 14%, var(--far));
+  }
+  .ink-far2 {
+    fill: url(#roll-far2);
+  }
+  .ink-far {
+    fill: url(#roll-far);
+  }
+  .ink-mid {
+    fill: url(#roll-mid);
+  }
+  .ink-mist {
+    fill: url(#roll-mist);
+  }
+  .ink-dusk {
+    fill: url(#roll-dusk);
+  }
+  .ink-farline,
+  .ink-midline,
+  .ink-ripple,
+  .ink-cloud,
+  .ink-bird,
+  .ink-rain,
+  .ink-ink {
+    fill: none;
+    stroke-linecap: round;
+  }
+  .ink-farline {
+    stroke: color-mix(in srgb, var(--u) 20%, var(--tree));
+    stroke-width: 1.4;
+    opacity: 0.28;
+  }
+  .ink-midline {
+    stroke: var(--motif);
+    stroke-width: 1.3;
+  }
+  .ink-ripple {
+    stroke: var(--motif);
+    stroke-width: 1.4;
+  }
+  .ink-cloud {
+    stroke: color-mix(in srgb, var(--u) 16%, var(--far-ink));
+    stroke-width: 4;
+  }
+  .ink-bird {
+    stroke: var(--tree);
+    stroke-width: 1.5;
+    opacity: 0.55;
+  }
+  .ink-rain {
+    stroke: var(--tree);
+    stroke-width: 1;
+    opacity: 0.3;
+  }
+  .ink-ink {
+    stroke: var(--tree);
+    stroke-width: 1.6;
+    opacity: 0.55;
+  }
+  .ink-arch-far {
+    fill: color-mix(in srgb, var(--u) 7%, var(--motif));
+  }
+  .ink-water {
+    fill: color-mix(in srgb, var(--u) 6%, var(--mid-low));
+  }
+  .ink-arch {
+    fill: color-mix(in srgb, var(--u) 14%, var(--roof));
+    opacity: 0.75;
+  }
+  .ink-wall {
+    fill: var(--paper);
+    stroke: var(--motif);
+    stroke-width: 1.2;
+  }
+  .ink-roof {
+    fill: color-mix(in srgb, var(--u) 10%, var(--roof));
+    opacity: 0.8;
+  }
+  .ink-ground {
+    fill: var(--ground);
+  }
+  .ink-inkfill {
+    fill: var(--tree);
+    opacity: 0.4;
+  }
+  .ink-leaf {
+    fill: color-mix(in srgb, var(--u) 30%, var(--tree));
+    opacity: 0.45;
+  }
+  .ink-sun {
     fill: var(--seal);
     opacity: 0.75;
   }
-  .cloud {
-    fill: none;
-    stroke: var(--far);
-    stroke: color-mix(in srgb, var(--u) 16%, var(--far));
-    stroke-width: 4;
-    stroke-linecap: round;
-  }
-  .bird {
-    fill: none;
+  .ink-moon {
+    fill: var(--paper);
     stroke: var(--tree);
-    stroke-width: 1.6;
-    stroke-linecap: round;
-    opacity: 0.55;
+    stroke-width: 1;
+    opacity: 0.8;
   }
-  .motif {
-    fill: var(--motif);
-    fill: color-mix(in srgb, var(--u) 12%, var(--motif));
-  }
-  .motif .arc {
-    fill: none;
-    stroke: var(--motif);
-    stroke-width: 4;
-  }
-  .ground {
-    fill: var(--ground);
-  }
-  .tree {
-    fill: none;
-    stroke: var(--tree);
-    stroke-width: 2;
-    stroke-linecap: round;
+  .ink-star {
+    fill: var(--tree);
     opacity: 0.5;
+  }
+  .ink-accent {
+    fill: var(--seal);
+    opacity: 0.7;
+  }
+  .ink-blossom {
+    fill: var(--blossom);
+    opacity: 0.85;
   }
   .way {
     fill: none;
