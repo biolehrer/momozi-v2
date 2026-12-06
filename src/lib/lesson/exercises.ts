@@ -39,6 +39,11 @@ export type Exercise =
   | { kind: 'type'; key: string; prompt: 'de' | 'audio'; seed: number; silent?: Exercise; due?: DueMark }
   /** Satz nach der deutschen Übersetzung tippen statt bauen (typing.ts): Wort für Wort oder in Wortgruppen */
   | { kind: 'type-sentence'; id: string; seed: number; of?: string; due?: DueMark }
+  /**
+   * Wort aus dem Gedächtnis schreiben, Strich für Strich (lib/lesson/writing.ts): nur Wörter, die man schon einmal
+   * geschrieben hat. Zählt als Antwort, aber nicht für die Lernkartei der Wörter, sondern im Lernstand von „Zeichen üben“
+   */
+  | { kind: 'write'; key: string }
 
 export type ExerciseKind = Exercise['kind']
 

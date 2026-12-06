@@ -13,7 +13,10 @@
   // Wer mittendrin abbricht, verliert nur diese Runde.
   // Sprechübungen (lib/lesson/speak.ts) streut die Seite nach der Planung ein, solange sie nicht pausiert sind. Vorher
   // werden bis zu drei Abfragen zu „Zeichen tippen“ (lib/lesson/typing.ts): gegen Ende von Einheit 1 und in Einheit 2
-  // nur Wörter, die schon sitzen, ab Einheit 3 dazu höchstens ein kurzer Satz statt des Satzbaus.
+  // nur Wörter, die schon sitzen, ab Einheit 3 dazu höchstens ein kurzer Satz statt des Satzbaus. Danach kommen bis zu
+  // zwei Schreibübungen dazu (lib/lesson/writing.ts, in einem Lektionsteil eine): Wörter der Runde, die man schon einmal
+  // geschrieben hat, solange „Zeichen schreiben im Lernpfad“ an ist. Sie zeigen die Abfrage „Schreiben“ aus „Zeichen
+  // üben“ (Nochmal oder Gewusst) ohne eigene Rückmeldung; das Ergebnis geht in den Lernstand von „Zeichen üben“.
   // „Gerade nicht hören“ im Zahnrad (lib/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
   // stille Fassung (withSilent in lib/lesson/plan.ts), auch die, die gerade dasteht, solange sie unbeantwortet ist.
   import { onDestroy, onMount } from 'svelte'
@@ -49,9 +52,10 @@
   import { addSpeaking, speakable } from '../lib/lesson/speak'
   import { typedPinyin } from '../lib/lesson/ime'
   import { addTyping, sentenceTypeable, TYPE_FORMS, typeable, typingStage } from '../lib/lesson/typing'
+  import { addWriting, WRITE_PER_PART, WRITE_PER_ROUND, writeable, writeNeed, writeSchedules, type WriteCardState } from '../lib/lesson/writing'
   import { lessonHints, type MomoHintId } from '../lib/momo/hints'
   import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
-  import { missedWords, showsPinyin } from '../lib/pinyin-mode'
+  import { missedWords, showsPinyin, writePromptPinyin } from '../lib/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
   import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
@@ -62,6 +66,8 @@
   import { app } from '../lib/state.svelte'
   import { streak } from '../lib/streak.svelte'
   import { preloadStrokes } from '../lib/zeichen/strokes'
+  import type { Grade4 } from '../lib/zeichen/scheduler'
+  import { hasOwnAudio } from '../lib/zeichen/speech'
   import { wordKey, type Word } from '../lib/types'
 
   const data = course.data!
@@ -129,6 +135,16 @@
   let menuOpen = $state(false)
   let saving = $state(false)
   let error = $state('')
+  /** Karten „Schreiben“ aus „Zeichen üben“ (Wortschlüssel → Stand), für die Schreibübungen der Runde */
+  const writeCards = new Map<string, WriteCardState>()
+  /** Wörter, die in dieser Runde schon geschrieben wurden: nur die erste Antwort kann die Karte planen */
+  const writtenKeys = new Set<string>()
+  /**
+   * Lernstand und Abfrage von „Zeichen üben“ erst laden, wenn sie gebraucht werden (Hanzi Writer und die Zeichen-Logik
+   * sollen nicht ins Hauptpaket der App)
+   */
+  const loadSrs = () => import('../lib/zeichen/srs')
+  const loadWriteQuiz = () => import('../components/zeichen/WriteQuiz.svelte')
 
   /** Stelle der nächsten offenen Lektion im Pfad (nach einem Sprung: ab der Einheit, zu der man gesprungen ist) */
   function reached(): number {
@@ -196,13 +212,35 @@
       stage === 'none'
         ? planned
         : addTyping(planned, canTypeWord, makeRng(seed + 2), undefined, typeNeed, stage === 'sentences' ? canTypeSentence : undefined)
+    // Zeichen schreiben: Wörter der Runde, die man schon einmal geschrieben hat; nicht im Einstufungstest, nicht beim
+    // Üben einer Grammatikregel und nicht, wenn „Zeichen schreiben im Lernpfad“ aus ist. Fälliges zuerst
+    if (app.settings.zeichenInPath && !isPlacement && !isGrammar) {
+      try {
+        const { allCards, retrievability } = await loadSrs()
+        const now = new Date()
+        for (const c of await allCards()) {
+          if (c.type === 'write') writeCards.set(c.wordKey, { due: new Date(c.fsrs.due).getTime(), retrievability: retrievability(c, now) })
+        }
+      } catch {
+        // Lernstand von „Zeichen üben“ nicht lesbar: dann eben ohne Schreiben
+      }
+    }
+    const withWriting = writeCards.size
+      ? addWriting(
+          withTyping,
+          (k) => writeable(writeCards.get(k), !!data.names?.has(k)) && data.words.has(k),
+          makeRng(seed + 3),
+          lesson ? WRITE_PER_PART : WRITE_PER_ROUND,
+          (k) => writeNeed(writeCards.get(k), Date.now()),
+        )
+      : withTyping
     // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest und nicht
     // beim gezielten Üben einer Grammatikregel; Wörter, die zuletzt beim Nachsprechen schwerfielen, zuerst
     const speakNeed = (k: string) => progress.items.get(wordItem(k))?.weak?.[SPEAK_FORM] ?? 0
     const plan =
       speakingNow() && !isPlacement && !isGrammar
-        ? addSpeaking(withTyping, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1), undefined, speakNeed)
-        : withTyping
+        ? addSpeaking(withWriting, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1), undefined, speakNeed)
+        : withWriting
     // Einstufungstest: Fehler kommen nicht noch einmal, gewertet wird ohnehin nur der erste Versuch
     session = isPlacement ? startSession(plan, 0) : startSession(plan)
     show(currentEntry(session))
@@ -237,10 +275,11 @@
     for (const { ex } of session.queue.slice(0, 3)) {
       if ('key' in ex) preloadKeys([ex.key])
       // Strichfolge auf der Karte „Neues Wort“: Strichdaten und Hanzi Writer, damit das Zeichen sich gleich schreibt
-      if (ex.kind === 'word-intro') {
+      if (ex.kind === 'word-intro' || ex.kind === 'write') {
         const w = data.words.get(ex.key)
         if (w) preloadStrokes(w.s)
         void import('hanzi-writer').catch(() => {})
+        if (ex.kind === 'write') void loadWriteQuiz().catch(() => {})
       }
       if (ex.kind === 'pairs') preloadKeys(ex.keys)
       if (ex.kind === 'build') preloadKeys(ex.tiles)
@@ -273,6 +312,23 @@
   function spoken(ok: boolean) {
     if (session && shown?.ex.kind === 'speak') session = noteSpoken(session, shown.ex.key, ok)
     seen()
+  }
+
+  /**
+   * Schreibübung bewertet (Nochmal oder Gewusst, falsch geschrieben nur „Weiter“ = Nochmal): zählt als Antwort, kommt
+   * nach „Nochmal“ später noch einmal und geht in den Lernstand von „Zeichen üben“ (writeSchedules). Keine eigene
+   * Rückmeldung: Die Abfrage hat das Wort schon gezeigt.
+   */
+  function written(grade: Grade4, flawless: boolean) {
+    if (!session || !current || current.kind !== 'write') return
+    const ex = current
+    const w = data.words.get(ex.key)
+    const firstTry = !writtenKeys.has(ex.key)
+    writtenKeys.add(ex.key)
+    const plans = writeSchedules(writeCards.get(ex.key), grade, firstTry, Date.now())
+    if (w) void loadSrs().then(({ rateCard }) => rateCard(w, 'write', grade, !plans, flawless)).catch(() => {})
+    session = answer(session, grade > 1, [], undefined, ex)
+    next()
   }
 
   /** Sprechübungen für den Rest der Runde streichen; steht gerade eine da, geht es gleich weiter */
@@ -602,6 +658,18 @@
             <TypeWord {ex} onresult={(c, d) => result(c, { typed: d.typed, note: d.alt ? 'tippen' : undefined })} />
           {:else if ex.kind === 'type-sentence'}
             <TypeWord {ex} onresult={(c, d) => result(c, { typed: d.typed, note: d.note, marks: d.marks })} />
+          {:else if ex.kind === 'write'}
+            {@const w = data.words.get(ex.key)}
+            {#if w}
+              {#await loadWriteQuiz() then { default: WriteQuiz }}
+                <WriteQuiz word={w} showPinyin={writePromptPinyin(pinyin, ex.key, hasOwnAudio(ex.key))} simple onrate={written} />
+              {:catch}
+                <div class="empty">
+                  <p>Die Schreibübung ließ sich nicht laden.</p>
+                  <button class="btn primary" onclick={() => written(1, false)}>Weiter</button>
+                </div>
+              {/await}
+            {/if}
           {/if}
         </div>
       {/key}

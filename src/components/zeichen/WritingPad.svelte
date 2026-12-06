@@ -10,7 +10,8 @@
   //  mode "view":  Zeichen anzeigen, Animation auf Wunsch
   // fit: in einer Übungsseite (.practice, app.css) so groß, wie der Inhalt Platz lässt, ohne dass er scrollt – gemessen
   // an der Scrollfläche .body und dem übrigen Inhalt der Karte (.quiz-layout), neu bei jeder Größenänderung von beidem
-  // (Rückmeldung des Nutzers vom 5.12.2026: Die Karten beim Zeichenlernen ließen sich noch scrollen).
+  // (Rückmeldung des Nutzers vom 5.12.2026: Die Karten beim Zeichenlernen ließen sich noch scrollen). Ebenso in einer
+  // Runde des Lernpfads (.lesson, views/Lesson.svelte); die bleibt auch im Querformat einspaltig.
   import HanziWriter from 'hanzi-writer'
   import { onMount } from 'svelte'
   import { isTablet, isWidePractice } from '../../lib/zeichen/layout'
@@ -259,7 +260,7 @@
   /** Kantenlänge: so groß wie möglich, ohne dass die Ansicht scrollen muss */
   function computeSize(): number {
     if (fixedSize !== undefined) return fixedSize
-    if (mode !== 'view' && isWidePractice()) {
+    if (mode !== 'view' && isWidePractice() && !wrap.closest('.lesson')) {
       // zweispaltiges Üben (iPad quer, PC): Spalte rechts, volle Höhe abzüglich Kopfzeile
       return Math.round(Math.max(240, Math.min(680, wrap.clientWidth, window.innerHeight - 150)))
     }
@@ -271,7 +272,7 @@
 
   /** Scrollfläche der Übungsseite und die Karte darin (fit) */
   function fitParts(): { body: HTMLElement; card: HTMLElement } | null {
-    const body = wrap.closest<HTMLElement>('.practice > .body')
+    const body = wrap.closest<HTMLElement>('.practice > .body, .lesson > .body')
     const card = wrap.closest<HTMLElement>('.quiz-layout')
     return body && card ? { body, card } : null
   }

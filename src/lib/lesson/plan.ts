@@ -117,6 +117,8 @@ export const SECONDS: Readonly<Record<ExerciseKind, number>> = {
   // ersetzt erst nach der Planung Wortabfragen (typing.ts) und zählt nicht zur Richtzeit
   type: 20,
   'type-sentence': 40,
+  // kommt erst nach der Planung dazu (writing.ts) und zählt nicht zur Richtzeit
+  write: 30,
 }
 /** Richtzeit eines Lektionsteils: etwa 6 Minuten bei gemütlichem Tempo; wer schnell ist, braucht etwa die Hälfte */
 export const PART_SECONDS = 360
