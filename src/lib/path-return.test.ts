@@ -83,7 +83,7 @@ describe('returnTimeline', () => {
     expect(t.trail).toBeLessThan(t.pop)
   })
 
-  it('Station geschafft: Ring wächst, schließt sich, pulsiert, fällt, dann Stempel, Weg und Momo', () => {
+  it('Station geschafft: Ring wächst, schließt sich, sinkt, Knoten füllt sich, dann Stempel, Weg und Momo', () => {
     const before = { ...snap([['l1', 2]], ['l1'], []), finished: new Set<string>() }
     const after = { ...snap([['l1', 3]], ['l1', 't1'], ['l1']), finished: new Set(['l1']) }
     const t = returnTimeline(pathChanges(before, after, 't1'))
@@ -91,7 +91,7 @@ describe('returnTimeline', () => {
     expect(t.join).toBeLessThan(t.pulse)
     expect(t.pulse).toBeLessThan(t.fall)
     expect(t.fall).toBeLessThan(t.filled)
-    expect(t.filled).toBeLessThan(t.stamp)
+    expect(t.filled).toBeLessThanOrEqual(t.stamp)
     expect(t.stamp).toBeLessThan(t.trail)
     expect(t.trail).toBeLessThan(t.pop)
   })
