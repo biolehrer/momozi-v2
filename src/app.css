@@ -870,7 +870,8 @@ kbd.key,
 
 /* ---------- Übungsansicht (Üben und Zeichnen) ----------
    Kopfzeile .bar und Inhalt .body. Abfragen bestehen aus .q-side (Aufgabe), .q-stage (Zeichenfläche/Zeichen)
-   und .q-after (Ergebnis). Handy und Hochformat: einfach untereinander, als wären die Hüllen nicht da. */
+   und .q-after (Ergebnis). Handy und Hochformat: einfach untereinander, als wären die Hüllen nicht da. Die Abfrage
+   „Schreiben“ in einer Runde des Lernpfads (.lesson, lib/lesson/writing.ts) bleibt immer so einspaltig. */
 /* fest auf dem Bildschirm wie eine App (wie Lektionen, views/Lesson.svelte): Die Seite lässt sich nicht verschieben,
    Kopfzeile und Tasten stehen still, nur der Inhalt (.body) scrollt, wenn er länger ist als der Platz. Die Fläche des
    Inhalts reicht über die ganze Breite, die Spalte entsteht aus dem Rand (--col: größte Breite der Spalte). */
@@ -886,7 +887,10 @@ kbd.key,
 }
 .practice .body .q-side,
 .practice .body .q-stage,
-.practice .body .q-after {
+.practice .body .q-after,
+.lesson .body .q-side,
+.lesson .body .q-stage,
+.lesson .body .q-after {
   display: contents;
 }
 .practice > .bar {
