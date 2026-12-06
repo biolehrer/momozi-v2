@@ -10,6 +10,7 @@ import {
   drillItems,
   emptyProgress,
   markStage,
+  mimicSyllables,
   nextStage,
   runFinished,
   runItem,
@@ -168,6 +169,38 @@ describe('Lernstand', () => {
     // schon fertig: nicht noch einmal
     expect(completesPath(file, markStage(p, last, 1, 2), last)).toBe(false)
     expect(completesPath(file, p, 'gibt-es-nicht')).toBe(false)
+  })
+})
+
+describe('Nachsprechen', () => {
+  const stage = (over: Partial<PinyinStage>): PinyinStage => ({
+    id: 'x',
+    title: 'X',
+    glyph: 'x',
+    goal: 'Ziel.',
+    listen: [],
+    sounds: [
+      { sound: 'zh', text: 'a', examples: ['zhi1', 'zhong1'] },
+      { sound: 'z', text: 'b', examples: ['zi4', 'zhi1'] },
+      { sound: 'r', text: 'c', examples: ['ri4'] },
+    ],
+    ...over,
+  })
+
+  it('nimmt je Laut die erste brauchbare Beispielsilbe, keine doppelt', () => {
+    const usable = (k: string) => k !== 'zhi1' && k !== 'ri4'
+    expect(mimicSyllables(stage({}), usable)).toEqual([
+      { sound: 'zh', key: 'zhong1' },
+      { sound: 'z', key: 'zi4' },
+    ])
+    const all = () => true
+    expect(mimicSyllables(stage({ sounds: [stage({}).sounds[0], { sound: 'zh2', text: 'd', examples: ['zhi1'] }] }), all)).toEqual([
+      { sound: 'zh', key: 'zhi1' },
+    ])
+  })
+
+  it('lässt die Schreib-Etappen aus', () => {
+    expect(mimicSyllables(stage({ spell: [{ say: 'zi4', wrong: ['zii4'] }] }), () => true)).toEqual([])
   })
 })
 
