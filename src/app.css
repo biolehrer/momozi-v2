@@ -826,24 +826,30 @@ h2 {
   outline-offset: 2px;
 }
 
-/* Tastenkürzel-Hinweise nur mit Maus/Trackpad zeigen */
+/* Tastenkürzel-Hinweise nur mit Maus/Trackpad zeigen, und sobald eine Taste gedrückt wurde (.keys-used, App.svelte:
+   ein iPad mit Tastatur meldet sich nicht immer als Maus) */
 kbd.key,
 .fine-only {
   display: none;
+}
+kbd.key {
+  align-items: center;
+  justify-content: center;
+  min-width: 1.6em;
+  height: 1.6em;
+  padding: 0 5px;
+  border-radius: 6px;
+  border: 1px solid currentColor;
+  font: 600 0.72rem/1 var(--font);
+  opacity: 0.55;
+}
+:root.keys-used kbd.key {
+  display: inline-flex;
 }
 
 @media (hover: hover) and (pointer: fine) {
   kbd.key {
     display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 1.6em;
-    height: 1.6em;
-    padding: 0 5px;
-    border-radius: 6px;
-    border: 1px solid currentColor;
-    font: 600 0.72rem/1 var(--font);
-    opacity: 0.55;
   }
   .fine-only {
     display: inline;

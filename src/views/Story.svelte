@@ -14,9 +14,10 @@
   // Sprechblase spielt ein Lautsprecher die Zeile, und beim ersten Lesen spielt jede neue Nachricht von selbst, wenn
   // „Aussprache automatisch abspielen“ an ist und im Zahnrad nicht „Gerade nicht hören“ (gilt nur für dieses Gespräch).
   // Ein „Alles abspielen“ gibt es bewusst nicht: Das erste Lesen spielt das Gespräch ohnehin Zeile für Zeile im eigenen
-  // Tempo vor. Geschichten bleiben ohne Vorlesen. Pinyin über den Zeichen nach der Pinyin-Stufe wie in
-  // den Übungen (lib/pinyin-mode.ts, umstellbar über das Zahnrad). Beim Lesen keine Übersetzung ganzer Sätze: Antippen
-  // eines Wortes deckt erst sein fehlendes Pinyin auf, dann seine Bedeutung, gesammelt unter dem Text (wordTap).
+  // Tempo vor. Geschichten bleiben ohne Vorlesen ganzer Zeilen (geübt wird das Lesen); nur eine Worthilfe spielt ihr
+  // Wort. Pinyin über den Zeichen nach der Pinyin-Stufe wie in den Übungen (lib/pinyin-mode.ts, umstellbar über das
+  // Zahnrad). Beim Lesen keine Übersetzung ganzer Sätze: Antippen eines Wortes deckt erst sein fehlendes Pinyin auf,
+  // dann seine Bedeutung, gesammelt unter dem Text (wordTap).
   // Bedeutungen gibt es höchstens drei je Text (WORD_HELPS, Zähler über dem Text); jede zählt als Fehler und bringt ihr
   // Wort als nicht gewusst in die Lernkartei (readingResult), ebenso die Wörter verfehlter Lücken und falsch
   // zugeordneter Paare. Weiter geht es, wenn die Aufgabe gelöst ist; ausgewertet wird der erste Versuch. Die Rückmeldung
@@ -55,7 +56,7 @@
   import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
   import Person from '../components/momo/Person.svelte'
-  import { audio, playLines, playSentence, preloadSentence, sentenceAudioUrl, speechLevel, stopAudio } from '../lib/audio.svelte'
+  import { audio, playKey, playLines, playSentence, preloadSentence, sentenceAudioUrl, speechLevel, stopAudio } from '../lib/audio.svelte'
   import { follow } from '../lib/voice-level'
   import { nextStepLabel, stepAfter, stepPath } from '../lib/content'
   import { unitHue } from '../lib/colors'
@@ -391,6 +392,9 @@
     const tap = wordTap(key, showsPinyin(pinyin, key) || peeked.includes(key), helped)
     spent = tap === 'aus'
     if (tap === 'pinyin') peeked.push(key)
+    // eine Worthilfe deckt mit der Bedeutung auch den Klang des Wortes auf (nur das Wort, nie die Zeile: geübt wird das
+    // Lesen); noch einmal antippen spielt es wieder
+    if ((tap === 'bedeutung' || tap === 'wieder') && !hearing.paused) playKey(key)
     if (tap === 'bedeutung') {
       helped.push(key)
       // der Zähler der Worthilfen zuckt kurz, damit man sieht, dass eine verbraucht ist
@@ -1778,6 +1782,11 @@
   }
   .option.say :global(.sentence) {
     justify-content: flex-start;
+  }
+  /* die Ziffer der Taste steht vor dem Satz statt über seinem Pinyin */
+  .option.say kbd.key {
+    position: static;
+    flex-shrink: 0;
   }
   .option.say.dim {
     opacity: 0.45;
