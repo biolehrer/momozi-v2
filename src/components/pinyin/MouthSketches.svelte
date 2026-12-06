@@ -7,7 +7,7 @@
   // deutlich verschieden.
   import Popup from '../Popup.svelte'
   import SoundHint from '../SoundHint.svelte'
-  import { sketchBigUrls, sketchUrl, type MouthSketch } from '../../lib/pinyin-course'
+  import { SKETCH_PANELS, sketchBigUrls, sketchUrl, type MouthSketch } from '../../lib/pinyin-course'
   import { plainSoundHint } from '../../lib/sound-hint'
 
   let { sketches }: { sketches: readonly MouthSketch[] } = $props()
@@ -31,6 +31,13 @@
   <Popup title={plainSoundHint(k.title)} onclose={() => (open = null)}>
     <figure class="big">
       <figcaption><SoundHint text={k.text} /></figcaption>
+      {#if SKETCH_PANELS[k.id]}
+        <!-- Rückmeldung des Nutzers vom 6.12.2026: klar machen, dass der Hauch nur den Anlaut betrifft -->
+        <p class="air muted small">
+          Ein Pfeil: wenig Luft. Drei Pfeile: kräftiger Hauch. Der Hauch kommt nur am Anfang, wenn sich die Zunge löst. Danach
+          strömt beim Vokal ganz normal Luft weiter.
+        </p>
+      {/if}
       {#each sketchBigUrls(k.id, base) as url, i (url)}
         <img src={url} alt={i ? '' : `Skizze: ${plainSoundHint(k.text)}`} />
       {/each}
@@ -92,5 +99,9 @@
   }
   figcaption {
     line-height: 1.5;
+  }
+  .air {
+    margin: -4px 0 0;
+    line-height: 1.45;
   }
 </style>
