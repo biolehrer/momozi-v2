@@ -4,6 +4,9 @@ import {
   CHAR_GROUP_MAX,
   backspace,
   buildImeIndex,
+  KEYBOARD_ROWS,
+  keyboardLayoutOf,
+  takeAllFirst,
   canType,
   imeCandidates,
   imeTarget,
@@ -185,6 +188,30 @@ describe('Übernehmen und Löschen', () => {
     expect(takeCandidate({ committed: '', buf: 'zhidao' }, zhi)).toEqual({ committed: '知', buf: 'dao' })
     const [xi] = imeCandidates("xi'an", index).filter((c) => c.text === '西')
     expect(takeCandidate({ committed: '', buf: "xi'an" }, xi)).toEqual({ committed: '西', buf: 'an' })
+  })
+
+  it('Leertaste: der erste Eintrag, so lange, bis kein Pinyin mehr übrig ist', () => {
+    const bar = (s: { committed: string; buf: string }) => imeCandidates(s.buf, index, { seed: 4 })
+    const firsts: string[] = []
+    let s = { committed: '他', buf: 'tashi' }
+    while (s.buf) {
+      const c = bar(s)[0]
+      firsts.push(c.text)
+      s = takeCandidate(s, c)
+    }
+    expect(takeAllFirst({ committed: '他', buf: 'tashi' }, bar)).toEqual({ committed: '他' + firsts.join(''), buf: '' })
+    // zu einer angefangenen Silbe gibt es nichts: Sie bleibt stehen
+    const rest = takeAllFirst({ committed: '', buf: 'tashizh' }, bar)
+    expect(rest.buf).toBe('zh')
+    expect([...rest.committed]).toHaveLength(2)
+    expect(takeAllFirst({ committed: '知', buf: '' }, bar)).toEqual({ committed: '知', buf: '' })
+  })
+
+  it('Tastatur: QWERTZ oder QWERTY, jede mit allen 26 Buchstaben', () => {
+    for (const rows of Object.values(KEYBOARD_ROWS)) expect([...rows.join('')].sort().join('')).toBe('abcdefghijklmnopqrstuvwxyz')
+    expect(keyboardLayoutOf('qwerty')).toBe('qwerty')
+    expect(keyboardLayoutOf(undefined)).toBe('qwertz')
+    expect(keyboardLayoutOf('dvorak')).toBe('qwertz')
   })
 
   it('Löschtaste: erst Getipptes, dann das letzte Zeichen', () => {

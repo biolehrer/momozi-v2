@@ -9,6 +9,7 @@ import { loadProgress } from './progress.svelte'
 import { refreshStreak, startStreakClock } from './streak.svelte'
 import { DEFAULT_TEXT_SIZE, isLargeText, rootFontSize, textSizeOf } from './text-size'
 import type { Settings, WordListInfo } from './types'
+import { keyboardLayoutOf } from './lesson/ime'
 
 const DEFAULT_SETTINGS: Settings = {
   theme: 'auto',
@@ -21,6 +22,7 @@ const DEFAULT_SETTINGS: Settings = {
   cueSounds: true,
   strokeIntro: true,
   zeichenInPath: true,
+  keyboard: 'qwertz',
   unlockAll: false,
   momoAlways: false,
 }
@@ -44,6 +46,7 @@ export async function initApp() {
     pinyin: pinyinModeOf(saved),
     textSize: textSizeOf(rest.textSize),
     voice: wordVoiceOf(rest.voice),
+    keyboard: keyboardLayoutOf(rest.keyboard),
   }
   // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten. Die Stimme steht vorher fest,
   // damit der Index der Männerstimme gleich mitkommt
