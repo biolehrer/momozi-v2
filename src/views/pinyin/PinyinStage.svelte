@@ -5,7 +5,8 @@
   // „Welche Silbe hörst du?“ mit ähnlichen Silben im selben Ton und in den Schreib-Etappen „Wie schreibt man das?“ mit
   // falschen Schreibweisen daneben; dazu zwei Diktate: eine Silbe hören und ohne Ton selbst tippen, auf derselben
   // Tastatur wie bei „Zeichen tippen“ (components/LetterKeys.svelte), mit Hinweis bei typischen Schreibfehlern (lü, ju,
-  // gui). Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal.
+  // gui). Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal. In den Laut-Etappen kann man
+  // vor der Runde selbst nachsprechen und sich mit der Vorlage vergleichen (components/pinyin/SyllableMimic.svelte).
   // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab. Schließt sie den Pfad ab, drückt der
   // Abschluss das Siegel des Pfads auf (lib/pinyin-course.ts, completesPath) statt des kleinen 好.
   import { onDestroy, onMount } from 'svelte'
@@ -19,7 +20,8 @@
   import SoundLegend from '../../components/SoundLegend.svelte'
   import SpeakButton from '../../components/SpeakButton.svelte'
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
-  import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio } from '../../lib/audio.svelte'
+  import SyllableMimic from '../../components/pinyin/SyllableMimic.svelte'
+  import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio, syllableQuality } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import { stampCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
@@ -31,6 +33,7 @@
     DICTATE_PER_ROUND,
     dictationNote,
     drillItems,
+    mimicSyllables,
     MIN_ROUND,
     PATH_SEALS,
     ROUND_SIZE,
@@ -80,6 +83,9 @@
   function toggleMore(sound: string) {
     opened = opened.includes(sound) ? opened.filter((x) => x !== sound) : [...opened, sound]
   }
+
+  /** Silben zum Nachsprechen: nur Aufnahmen, deren Silbe sicher stimmt (nicht nur nach Tonmaß ausgewählt) */
+  const mimic = $derived(stage && audio.ready ? mimicSyllables(stage, (k) => hasSyllableAudio(k) && syllableQuality(k) !== 'tonmass') : [])
 
   void loadPinyinProgress()
   const wasDone = $derived(!!stage && !!pinyinProgress.value.stages[stage.id])
@@ -281,6 +287,7 @@
           {/each}
         </ul>
         {#if stage.tip}<p class="tip"><SoundHint text={stage.tip} /></p>{/if}
+        {#if mimic.length}<SyllableMimic items={mimic} />{/if}
         {#if tooFew}
           <p class="notice" role="status">Für diese Etappe fehlen noch Aufnahmen. Die Hörübung kommt, sobald die Töne da sind.</p>
         {/if}

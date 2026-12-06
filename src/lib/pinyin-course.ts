@@ -255,6 +255,24 @@ export const PATH_SEALS = {
   tones: { hanzi: '声', name: 'Töne' },
 } as const
 
+/**
+ * Silben zum Nachsprechen in einer Etappe (components/pinyin/SyllableMimic.svelte): je Laut die erste Beispielsilbe,
+ * deren Aufnahme taugt (`usable`), in der Reihenfolge der Laute. Die Schreib-Etappen (mit `spell`) haben keine: Dort
+ * geht es um die Schrift, nicht um den Klang.
+ */
+export function mimicSyllables(stage: PinyinStage, usable: (key: string) => boolean): { sound: string; key: string }[] {
+  if (stage.spell?.length) return []
+  const out: { sound: string; key: string }[] = []
+  const seen = new Set<string>()
+  for (const s of stage.sounds) {
+    const key = s.examples.find((k) => usable(k) && !seen.has(k))
+    if (!key) continue
+    seen.add(key)
+    out.push({ sound: s.sound, key })
+  }
+  return out
+}
+
 /** Etappe nach `id` im Pfad */
 export function stageAfter<S extends { id: string } = PinyinStage>(file: StageFile<S>, id: string): S | undefined {
   const all = allStages(file)
