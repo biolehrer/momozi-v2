@@ -413,6 +413,32 @@ export function pathLine(file: StageFile<{ id: string; title: string }>, p: Piny
   return next ? `${done} von ${total} · Nächste: ${next.title}` : `Alle ${total} Etappen geschafft`
 }
 
+/** ein Eintrag der Lautliste einer Etappe: ein Laut oder mehrere, die „wie im Deutschen“ klingen */
+export interface SoundEntry {
+  /** Laute (meist einer) */
+  sounds: string[]
+  text: string
+  more?: string
+  examples: string[]
+}
+
+/**
+ * Lautliste einer Etappe zum Lesen (UI-Bericht vom 6.12.2026: kürzer für Anfänger): Laute, die „wie im Deutschen“
+ * klingen, stehen zusammen in einer Zeile an der Stelle des ersten von ihnen, mit je einer Beispielsilbe; alle anderen
+ * einzeln wie in der Datei. Erst ab zwei solchen Lauten.
+ */
+export function soundEntries(sounds: readonly PinyinSound[]): SoundEntry[] {
+  const plain = sounds.filter((s) => /^wie im deutschen\.?$/i.test(s.text.trim()) && !s.more)
+  if (plain.length < 2) return sounds.map((s) => ({ sounds: [s.sound], text: s.text, more: s.more, examples: s.examples }))
+  const out: SoundEntry[] = []
+  for (const s of sounds) {
+    if (!plain.includes(s)) out.push({ sounds: [s.sound], text: s.text, more: s.more, examples: s.examples })
+    else if (s === plain[0])
+      out.push({ sounds: plain.map((p) => p.sound), text: s.text, examples: plain.map((p) => p.examples[0]).filter((k): k is string => !!k) })
+  }
+  return out
+}
+
 /** Etappe nach `id` im Pfad */
 export function stageAfter<S extends { id: string } = PinyinStage>(file: StageFile<S>, id: string): S | undefined {
   const all = allStages(file)
