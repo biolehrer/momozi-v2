@@ -1,0 +1,14 @@
+# Kleiner Dienst für den Abgleich des Lernstands zwischen zwei Geräten (Cloudflare Worker mit Durable Objects).
+# Eingespielt von .github/workflows/sync-dienst.yml; das Zugangswort kommt als Geheimnis SYNC_PASSWORD dazu.
+name = "momozi-sync"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[durable_objects.bindings]]
+name = "SLOTS"
+class_name = "SyncSlot"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["SyncSlot"]
