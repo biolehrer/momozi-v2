@@ -1,8 +1,7 @@
 <script lang="ts">
   // Reiter „Lernen“ unter „Töne“ (#/toene): kurzer Pfad in Etappen (content/toene.json, units), gezeichnet von
-  // components/StagePath.svelte wie unter „Pinyin“. Antippen öffnet die Etappe (#/toene/etappe?id=…). Verwechselt jemand zwei Töne oft (lib/tone-confusions.ts), steht über dem Pfad
-  // ein Hinweis mit der gezielten Runde. Jeder Teil ist eine Notenzeile, die Etappen sitzen darauf wie Noten
-  // (components/stages/ToneStaff.svelte).
+  // components/StagePath.svelte wie unter „Pinyin“. Antippen öffnet die Etappe (#/toene/etappe?id=…). Verwechselt
+  // jemand zwei Töne oft (lib/tone-confusions.ts), steht über dem Pfad ein Hinweis mit der gezielten Runde.
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
   import StagePath from '../../components/StagePath.svelte'

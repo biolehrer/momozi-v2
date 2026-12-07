@@ -1,32 +1,18 @@
-<script module lang="ts">
-  /** geschaffte Etappen beim letzten Blick je Pfad (nur im Speicher: Nach dem Start der App bleibt alles still) */
-  const seen = new Map<string, Set<string>>()
-</script>
-
 <script lang="ts" generics="S extends { id: string; title: string; glyph: string }">
-  // Kurzer Pfad in Etappen, gemeinsam für „Pinyin üben“ (views/pinyin/PinyinPath.svelte) und „Töne“
-  // (views/tones/TonePath.svelte): Teile mit Kopf (klein „Teil 1“, Titel, ein Satz), darunter die Etappen als Knoten mit
-  // Kürzel und Titel. Alle Etappen sind offen; die erste noch nicht geschaffte trägt „Als Nächstes“, geschaffte sind rot
-  // gefüllt. Oben eine kurze Einführung, die zuklappt, sobald eine Etappe geschafft ist; dann öffnet der Pfad bei der
-  // nächsten Etappe. Darüber auf Wunsch ein Hinweis (`notice`). Kein Siegel am Ende und kein Verweis auf den
-  // Nachbarbereich (Wunsch des Nutzers vom 7.12.2026: wirkte überladen und eher ablenkend).
-  // Rückmeldung des Nutzers vom 30.11.2026: wenig Text auf den ersten Blick, Köpfe der Teile klar abgesetzt, der Pfad
-  // soll nicht wie der Hauptpfad aussehen.
-  // Statt der Knotenliste kann der Bereich ein eigenes Bild zeichnen (`board`, UI-Bericht vom 6.12.2026: Töne als
-  // Tonleiter, Pinyin als Silbentafel, components/stages/). Oben steht dann ein Kopf mit Fortschrittsring und der
-  // nächsten Etappe zum Antippen. Neu geschaffte Etappen (seit dem letzten Blick auf diesen Pfad) bekommt das Bild als
-  // `fresh` mit, um sie kurz aufzustempeln.
-  import { onDestroy, onMount, tick, type Snippet } from 'svelte'
+  // Kurzer Pfad in Etappen, gemeinsam für „Pinyin“ (views/pinyin/PinyinPath.svelte) und „Töne“
+  // (views/tones/TonePath.svelte): Teile mit Kopf (klein „Teil 1“, Titel, ein Satz), darunter die Etappen als Knoten an
+  // einem Strang. Alle Etappen sind offen; geschaffte sind rot gefüllt, und der Strang ist bis zu ihnen rot. Die erste
+  // noch nicht geschaffte ist etwas größer, atmet und trägt „Start“ (vor der ersten Etappe) bzw. „Weiter“: So sieht man
+  // sofort, wo es losgeht. Oben eine kurze Einführung, die zuklappt, sobald eine Etappe geschafft ist (`introClosed`:
+  // von Anfang an); dann öffnet der Pfad bei der nächsten Etappe. Darüber auf Wunsch ein Hinweis (`notice`).
+  // Rückmeldungen des Nutzers: wenig Text auf den ersten Blick, Köpfe der Teile klar abgesetzt, nicht wie der Hauptpfad
+  // (30.11.2026); kein Siegel, kein Verweis auf den Nachbarbereich (7.12.2026: wirkte überladen und ablenkend); der
+  // Strang zum Entlanghangeln und ein klarer Startpunkt statt Silbentafel und Tonleiter (7.12.2026: die Bilder aus dem
+  // UI-Bericht wirkten ruhiger, aber nicht intuitiv).
+  import { onMount, tick, type Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { allStages, doneCount, nextStage, type PinyinProgress } from '../lib/pinyin-course'
   import { go } from '../lib/router.svelte'
-  import { newlyDone } from '../lib/stage-art'
-
-  interface BoardState {
-    done: (id: string) => boolean
-    next: string | undefined
-    fresh: ReadonlySet<string>
-  }
 
   let {
     units,
@@ -37,8 +23,6 @@
     introClosed = false,
     intro,
     notice,
-    board,
-    trail,
   }: {
     units: readonly { id: string; title: string; text: string; stages: readonly S[] }[]
     progress: PinyinProgress
@@ -53,77 +37,24 @@
     intro: Snippet
     /** Hinweis über dem Pfad, etwa eine gezielte Runde unter „Töne“ */
     notice?: Snippet
-    /** eigenes Bild statt der Knotenliste (über alle Teile) */
-    board?: Snippet<[BoardState]>
-    /** eigenes Bild je Teil statt seiner Knoten (unter dem Kopf des Teils); `offset`: Etappen davor */
-    trail?: Snippet<[(typeof units)[number], number, BoardState]>
   } = $props()
 
   const file = $derived({ units })
   const next = $derived(nextStage(file, progress))
   const done = $derived(doneCount(file, progress))
   const total = $derived(allStages(file).length)
-  const isDone = (id: string) => !!progress.stages[id]
-  /** eigenes Bild statt der Knotenliste */
-  const drawn = $derived(!!board || !!trail)
-  /** Etappen vor jedem Teil */
-  const offsets = $derived(units.map((_, i) => units.slice(0, i).reduce((n, u) => n + u.stages.length, 0)))
-  /** Lernstand geladen (vorher stünde alles kurz auf „nichts geschafft“) */
-  let loaded = $state(false)
-  const key = $derived(units.map((u) => u.id).join('|'))
-  let fresh = $state.raw<ReadonlySet<string>>(new Set())
-  /** Ring im Kopf: Umfang des Kreises mit Radius 20 */
-  const RING = 2 * Math.PI * 20
 
   // beim Öffnen die nächste Etappe in die Mitte holen, sobald schon etwas geschafft ist
   onMount(async () => {
     await load()
-    const now = Object.keys(progress.stages)
-    fresh = newlyDone(seen.get(key), now)
-    loaded = true
     await tick()
-    if (!doneCount(file, progress) || drawn) return
+    if (!doneCount(file, progress)) return
     document.querySelector('.node.next')?.scrollIntoView({ block: 'center' })
-  })
-  onDestroy(() => {
-    if (loaded) seen.set(key, new Set(Object.keys(progress.stages)))
   })
 </script>
 
 <div class="page path">
-  {#if drawn}
-    {#if done || introClosed}
-      <details class="intro">
-        <summary>{introTitle}</summary>
-        {@render intro()}
-      </details>
-    {:else}
-      <section class="intro">
-        {@render intro()}
-      </section>
-    {/if}
-    {#if loaded}
-      <!-- Kopf: Fortschritt als Ring, daneben die nächste Etappe zum Antippen -->
-      {#if next}
-        <button class="ahead" onclick={() => go(href(next.id))}>
-          {@render ring()}
-          <span class="a-text">
-            <span class="a-kicker">{done ? 'Weiter mit' : 'Los geht’s mit'}</span>
-            <span class="a-title">{next.title}</span>
-          </span>
-          <Icon name="chevron" size={18} />
-        </button>
-      {:else}
-        <div class="ahead all">
-          {@render ring()}
-          <span class="a-text">
-            <span class="a-kicker">Alle {total} Etappen geschafft</span>
-            <span class="a-title">Zum Wiederholen eine Etappe antippen</span>
-          </span>
-        </div>
-      {/if}
-    {/if}
-  {:else if done || introClosed}
+  {#if done || introClosed}
     <details class="intro">
       <summary>{introTitle}</summary>
       {@render intro()}
@@ -136,20 +67,13 @@
   {/if}
   {#if notice}<div class="path-notice">{@render notice()}</div>{/if}
 
-  {#if board}
-    {@render board({ done: isDone, next: next?.id, fresh })}
-  {:else}
   {#each units as unit, ui (unit.id)}
     <section class="unit" aria-labelledby="unit-{unit.id}">
-      <header class="unit-head" class:bare={!!trail}>
-        <!-- mit eigenem Bild nur der Titel: weniger Text auf einen Blick -->
-        {#if !trail}<p class="kicker">Teil {ui + 1}</p>{/if}
+      <header class="unit-head">
+        <p class="kicker">Teil {ui + 1}</p>
         <h2 id="unit-{unit.id}">{unit.title}</h2>
-        {#if !trail}<p class="unit-text">{unit.text}</p>{/if}
+        <p class="unit-text">{unit.text}</p>
       </header>
-      {#if trail}
-        {@render trail(unit, offsets[ui], { done: isDone, next: next?.id, fresh })}
-      {:else}
       <ol class="trail">
         {#each unit.stages as stage (stage.id)}
           {@const isDone = !!progress.stages[stage.id]}
@@ -169,22 +93,9 @@
           </li>
         {/each}
       </ol>
-      {/if}
     </section>
   {/each}
-  {/if}
-
 </div>
-
-{#snippet ring()}
-  <span class="ring" aria-label="{done} von {total} Etappen geschafft">
-    <svg viewBox="0 0 48 48" aria-hidden="true">
-      <circle class="r-off" cx="24" cy="24" r="20" />
-      <circle class="r-on" cx="24" cy="24" r="20" stroke-dasharray="{(RING * done) / Math.max(1, total)} {RING}" />
-    </svg>
-    <span class="r-num">{done}/{total}</span>
-  </span>
-{/snippet}
 
 <style>
   .path {
@@ -213,76 +124,6 @@
   .tally {
     margin: 10px 4px 0;
   }
-  /* Kopf mit Ring und nächster Etappe */
-  .ahead {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-top: 12px;
-    padding: 10px 14px 10px 10px;
-    border-radius: 18px;
-    border: 1px solid var(--line);
-    border-bottom-width: 3px;
-    background: var(--surface);
-    color: var(--ink);
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-    touch-action: manipulation;
-  }
-  .ahead.all {
-    cursor: default;
-  }
-  .a-text {
-    flex: 1;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-  }
-  .a-kicker {
-    font-size: 0.78rem;
-    font-weight: 750;
-    color: var(--accent);
-  }
-  .a-title {
-    font-weight: 700;
-    font-size: 1.05rem;
-    line-height: 1.25;
-  }
-  .ring {
-    position: relative;
-    flex-shrink: 0;
-    width: 52px;
-    height: 52px;
-  }
-  .ring svg {
-    width: 100%;
-    height: 100%;
-    transform: rotate(-90deg);
-  }
-  .ring circle {
-    fill: none;
-    stroke-width: 5;
-  }
-  .r-off {
-    stroke: var(--trail-off);
-  }
-  .r-on {
-    stroke: var(--accent);
-    stroke-linecap: round;
-    transition: stroke-dasharray 0.6s ease-out;
-  }
-  .r-num {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.8rem;
-    font-weight: 750;
-  }
   .unit {
     margin-top: 28px;
   }
@@ -294,12 +135,6 @@
     margin: 0 4px 10px;
     padding-bottom: 12px;
     border-bottom: 1px solid var(--line);
-  }
-  .unit-head.bare {
-    padding-bottom: 6px;
-  }
-  .unit-head.bare h2 {
-    font-size: 1.1rem;
   }
   .kicker {
     margin: 0;
@@ -471,9 +306,7 @@
     }
     .intro,
     .tally,
-    .ahead,
-    .path-notice,
-    .path > :global(.wide) {
+    .path-notice {
       grid-column: 1 / -1;
     }
   }

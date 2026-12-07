@@ -1,8 +1,7 @@
 <script lang="ts">
   // Reiter „Lernen“ unter „Pinyin üben“ (#/pinyin): ein kurzer Pfad in drei Teilen (Anlaute, Auslaute, Schreibweise),
   // gezeichnet von components/StagePath.svelte. Antippen startet die Etappe (#/pinyin/etappe?id=…): erst die Laute mit
-  // kurzen Aussprachehilfen, dann eine Hörrunde. Der Pfad ist als kleine
-  // Silbentafel gezeichnet (components/stages/SyllableBoard.svelte), die sich mit jeder Etappe füllt.
+  // kurzen Aussprachehilfen, dann eine Hörrunde. Die Einführung zeigt mā zerlegt (components/stages/PinyinParts.svelte).
   import SoundHint from '../../components/SoundHint.svelte'
   import StagePath from '../../components/StagePath.svelte'
   import PinyinParts from '../../components/stages/PinyinParts.svelte'
