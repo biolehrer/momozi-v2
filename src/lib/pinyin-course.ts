@@ -3,7 +3,7 @@
 // Hier steht nur Rechenlogik ohne Svelte-Zustand: welche Aufgaben eine Runde stellt, wie sie abläuft und was als
 // geschafft gilt (Tests: pinyin-course.test.ts). Silben mit Ton als Schlüssel wie in pinyin-table.ts („ba1“, „lv4“).
 import type { Reviewed } from './content.ts'
-import { cellOf, splitSyllableKey, TABLE_FINALS } from './pinyin-table.ts'
+import { cellOf, splitSyllableKey, syllableAt, syllableKey, TABLE_FINALS } from './pinyin-table.ts'
 import { shuffle, type Rng } from './rng.ts'
 
 /** Was die Etappen einer Gruppe üben: Anlaute, Auslaute oder Schreibregeln */
@@ -131,98 +131,8 @@ export interface DrillItem {
   say: string
   /** zur Wahl, darunter `say` */
   options: string[]
-  /** listen: ähnliche Silben zur Wahl; spell: Schreibweisen zur Wahl; dictate: selbst tippen (ohne Ton, `options` leer) */
-  kind: 'listen' | 'spell' | 'dictate'
-}
-
-/** so viele Diktat-Aufgaben mischt eine Runde unter die übrigen */
-export const DICTATE_PER_ROUND = 2
-
-/** was man beim Diktat tippt: die Silbe ohne Ton, ü als v nur dort, wo Punkte geschrieben werden (lv, nve, aber ju) */
-export function dictationAnswer(key: string): string {
-  return key.replace(/[1-5]$/, '')
-}
-
-/** Eingabe vereinheitlichen: klein, ü als v, ohne Leerzeichen und Apostroph */
-export function normalizeTyped(typed: string): string {
-  return typed.toLowerCase().replace(/ü/g, 'v').replace(/[\s']/g, '')
-}
-
-export const checkDictation = (typed: string, key: string): boolean => normalizeTyped(typed) === dictationAnswer(key)
-
-/**
- * Hinweis zu typischen Schreibfehlern beim Diktat (nur wenn der Laut stimmte, die Schreibweise aber nicht): ü mit
- * Punkten nach j, q, x, y; ü ohne Punkte nach l und n; die volle statt der kurzen Form (guei statt gui). null: kein
- * solcher Fehler.
- */
-export function dictationNote(typed: string, key: string): string | null {
-  const t = normalizeTyped(typed)
-  const a = dictationAnswer(key)
-  if (!t || t === a) return null
-  if (/^[jqxy]/.test(a) && t === a.replace(/^([jqxy])u/, '$1v')) return `Nach ${a[0]} schreibt man ü ohne Punkte: ${a.replace('v', 'ü')}.`
-  if (/^[ln]v/.test(a) && t === a.replace('v', 'u')) return `Nach ${a[0]} braucht ü seine Punkte, sonst wäre es u: ${a.replace('v', 'ü')}.`
-  const long = a.replace(/ui$/, 'uei').replace(/iu$/, 'iou').replace(/un$/, 'uen')
-  if (long !== a && t === long) return `Geschrieben wird die Kurzform: ${a}.`
-  return null
-}
-
-/** Anlaute, wie man sie tippt (zwei Buchstaben zuerst); y und w gehören zur Schreibweise des Auslauts */
-const TYPED_INITIALS = ['zh', 'ch', 'sh', 'b', 'p', 'm', 'f', 'd', 't', 'n', 'l', 'g', 'k', 'h', 'j', 'q', 'x', 'r', 'z', 'c', 's']
-
-/**
- * Getipptes beim Diktat in Anlaut und Auslaut teilen (zwei Felder): Anlaut ist der Anfang, der ein Anlaut ist (zh vor
- * z), der Rest der Auslaut. `open`: Der Anlaut kann noch weitergehen (z, c, s ohne h dahinter), die Schreibmarke
- * bleibt dann im Anlaut-Feld.
- */
-export function splitTyped(typed: string): { initial: string; final: string; open: boolean } {
-  const t = normalizeTyped(typed)
-  const initial = TYPED_INITIALS.find((i) => t.startsWith(i)) ?? ''
-  const final = t.slice(initial.length)
-  return { initial, final, open: !final && /^[zcs]$/.test(initial) }
-}
-
-/** ein Stück des Vergleichs: richtig, fehlte (stand in der Lösung) oder zu viel (getippt, gehört nicht hinein) */
-export interface DictationPiece {
-  text: string
-  kind: 'ok' | 'missing' | 'extra'
-}
-
-/**
- * Vergleich nach einem Diktat, getrennt nach Anlaut und Auslaut: Buchstaben, die in derselben Reihenfolge in Lösung
- * und Eingabe stehen, sind richtig; die übrigen der Lösung fehlten, die übrigen der Eingabe waren zu viel. Nebeneinander
- * stehende Buchstaben derselben Art sind zusammengefasst. ü steht als ü.
- */
-export function compareDictation(typed: string, key: string): { initial: DictationPiece[]; final: DictationPiece[] } {
-  const t = splitTyped(typed)
-  const a = splitTyped(dictationAnswer(key))
-  return { initial: diffLetters(t.initial, a.initial), final: diffLetters(t.final, a.final) }
-}
-
-function diffLetters(typed: string, answer: string): DictationPiece[] {
-  const n = typed.length
-  const m = answer.length
-  // längste gemeinsame Teilfolge
-  const L = Array.from({ length: n + 1 }, () => new Array<number>(m + 1).fill(0))
-  for (let i = n - 1; i >= 0; i--)
-    for (let j = m - 1; j >= 0; j--) L[i][j] = typed[i] === answer[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1])
-  const out: DictationPiece[] = []
-  const push = (ch: string, kind: DictationPiece['kind']) => {
-    const c = ch === 'v' ? 'ü' : ch
-    const last = out[out.length - 1]
-    if (last?.kind === kind) last.text += c
-    else out.push({ text: c, kind })
-  }
-  let i = 0
-  let j = 0
-  while (i < n || j < m) {
-    if (i < n && j < m && typed[i] === answer[j]) {
-      push(answer[j], 'ok')
-      i++
-      j++
-    } else if (j < m && (i >= n || L[i][j + 1] >= L[i + 1][j])) push(answer[j++], 'missing')
-    else push(typed[i++], 'extra')
-  }
-  return out
+  /** listen: ähnliche Silben zur Wahl; spell: Schreibweisen zur Wahl */
+  kind: 'listen' | 'spell'
 }
 
 /** so viele Aufgaben hat eine Runde höchstens */
@@ -234,9 +144,11 @@ export const MIN_ROUND = 3
  * Aufgaben einer Runde: bis zu n, reihum aus den Hörgruppen und Schreibaufgaben gezogen, damit möglichst viele
  * verschiedene Gegensätze drankommen. Nur Silben, die `usable` zulässt (eine Aufnahme haben), können erklingen; die
  * anderen stehen trotzdem zur Wahl. Dieselbe Silbe kommt erst wieder, wenn alle anderen dran waren, und nie zweimal
- * hintereinander. `dictate`: so viele Aufgaben davon sind ein Diktat (Silbe hören, selbst tippen).
+ * hintereinander. Mit `focus` stehen bei „Welche Silbe hörst du?“ wechselnd zwei bis vier Silben zur Wahl
+ * (widenOptions). Ein Diktat (selbst tippen) gibt es bewusst nicht mehr (Entscheidung des Nutzers vom 7.12.2026: hier geht
+ * es ums Hören und Sprechen der Laute, nicht ums Schreiben; für Anfänger war es viel zu viel).
  */
-export function drillItems(stage: PinyinStage, n: number, rng: Rng, usable: (key: string) => boolean, dictate = 0): DrillItem[] {
+export function drillItems(stage: PinyinStage, n: number, rng: Rng, usable: (key: string) => boolean, focus?: PinyinFocus): DrillItem[] {
   const pools: DrillItem[][] = []
   for (const group of stage.listen) {
     const items = group.filter(usable).map((say) => ({ say, options: group, kind: 'listen' as const }))
@@ -256,18 +168,41 @@ export function drillItems(stage: PinyinStage, n: number, rng: Rng, usable: (key
       const [item] = pool.splice(i, 1)
       if (!item) continue
       used.add(item.say)
-      out.push({ ...item, options: shuffle(item.options, rng) })
+      const options = focus && item.kind === 'listen' ? widenOptions(item.options, stage, focus, usable, rng) : item.options
+      out.push({ ...item, options: shuffle(options, rng) })
     }
     order = shuffle(order, rng)
   }
-  // Diktat: Silben der Etappe selbst tippen, am liebsten welche, die in der Runde noch nicht erklingen; sie ersetzen
-  // die letzten gezogenen Aufgaben, damit die Runde nicht länger wird
-  const candidates = [...new Set([...stage.listen.flat(), ...(stage.spell ?? []).map((sp) => sp.say)])].filter(usable)
-  const fresh = shuffle(candidates.filter((k) => !used.has(k)), rng)
-  const picks = [...fresh, ...shuffle(candidates.filter((k) => used.has(k)), rng)].slice(0, Math.min(dictate, n))
-  if (picks.length) out.splice(Math.max(0, Math.min(out.length, n - picks.length)))
-  for (const say of picks) out.push({ say, options: [], kind: 'dictate' })
   return spreadRepeats(shuffle(out, rng))
+}
+
+/** so viele Silben stehen bei „Welche Silbe hörst du?“ höchstens zur Wahl */
+export const MAX_OPTIONS = 4
+
+/**
+ * Wahl in einer Höraufgabe erweitern, damit nicht immer nur zwei Silben dastehen (Wunsch des Nutzers vom 7.12.2026:
+ * „dynamisch, nicht nur a und b jedes Mal“): Die Zahl wechselt zufällig zwischen der Größe der Gruppe und MAX_OPTIONS.
+ * Dazu kommen Silben im selben Ton, die sich nur im geübten Laut unterscheiden: in Anlaut-Etappen derselbe Auslaut mit
+ * einem anderen Anlaut der Etappe, in Auslaut-Etappen derselbe Anlaut mit einem anderen Auslaut der Etappe. Nur echte
+ * Silben der Tabelle mit Aufnahme (`usable`), damit man sie nach der Antwort anhören kann. Schreib-Etappen bleiben, wie
+ * sie sind.
+ */
+export function widenOptions(group: readonly string[], stage: Pick<PinyinStage, 'sounds'>, focus: PinyinFocus, usable: (key: string) => boolean, rng: Rng): string[] {
+  const first = splitSyllableKey(group[0] ?? '')
+  if (focus === 'spelling' || !first || group.length >= MAX_OPTIONS) return [...group]
+  const target = group.length + Math.floor(rng() * (MAX_OPTIONS - group.length + 1))
+  if (target <= group.length) return [...group]
+  const cell = cellOf(first.syllable)
+  const sounds = stage.sounds.map((x) => x.sound)
+  const candidates = (
+    focus === 'initial'
+      ? sounds.map((ini) => syllableAt(ini, cell.final))
+      : sounds.map((label) => syllableAt(cell.initial, TABLE_FINALS.find((f) => f.label === label)?.id ?? label))
+  )
+    .filter((syl): syl is string => !!syl)
+    .map((syl) => syllableKey(syl, first.tone))
+    .filter((k, i, all) => all.indexOf(k) === i && !group.includes(k) && usable(k))
+  return [...group, ...shuffle(candidates, rng).slice(0, target - group.length)]
 }
 
 /** gleiche Silben nicht direkt hintereinander: bei Bedarf mit einer späteren tauschen */

@@ -14,7 +14,7 @@
   // gleich getippten Abwandlungen). Gewertet wird wie beim Satzbau (checkBuild): Andere richtige Wortstellungen zählen als
   // „Auch richtig“. Satzzeichen tippt man nicht; das am Ende steht blass hinter der Antwort.
   // Am Rechner tippt man direkt: Buchstaben, ü, ', Löschtaste, Leertaste, 1–9 (Zeichen der Leiste), Enter (prüfen). Die Tastatur steht unten fest; ein Platzhalter
-  // gleicher Höhe hält den Inhalt darüber frei. Die Tastatur selbst ist components/LetterKeys.svelte (auch im Pinyin-Diktat).
+  // gleicher Höhe hält den Inhalt darüber frei. Die Tastatur selbst ist components/LetterKeys.svelte.
   import { onMount } from 'svelte'
   import LetterKeys from '../LetterKeys.svelte'
   import SpeakButton from '../SpeakButton.svelte'

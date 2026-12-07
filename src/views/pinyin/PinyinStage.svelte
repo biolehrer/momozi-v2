@@ -3,9 +3,8 @@
   // kurzen Aussprachehilfen (Genaueres auf Antippen) und Beispielsilben zum Anhören, dann eine kurze Runde
   // (lib/pinyin-course.ts, drillItems):
   // „Welche Silbe hörst du?“ mit ähnlichen Silben im selben Ton und in den Schreib-Etappen „Wie schreibt man das?“ mit
-  // falschen Schreibweisen daneben; dazu zwei Diktate: eine Silbe hören und ohne Ton selbst tippen, auf derselben
-  // Tastatur wie bei „Zeichen tippen“ (components/LetterKeys.svelte), mit Hinweis bei typischen Schreibfehlern (lü, ju,
-  // gui). Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal. In den Laut-Etappen kann man
+  // falschen Schreibweisen daneben. Ein Diktat zum selbst Tippen gibt es nicht mehr (Entscheidung des Nutzers vom
+  // 7.12.2026: hier geht es ums Hören und Sprechen, nicht ums Schreiben). Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal. In den Laut-Etappen kann man
   // vor der Runde selbst nachsprechen und sich mit der Vorlage vergleichen (components/pinyin/SyllableMimic.svelte).
   // Die Runde ist gebaut wie eine Lektion (app.css „Lektion“): oben die Hörtaste mit dem Ziel der Etappe als Hinweis,
   // die Antworten unten im Daumenbereich, im Querformat Aufgabe links und Antworten rechts. Nach einer Verwechslung
@@ -15,7 +14,6 @@
   // Häkchen statt Siegel oder Stempel (Wunsch des Nutzers vom 7.12.2026: hier wirkt das eher ablenkend).
   import { onDestroy, onMount } from 'svelte'
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
-  import LetterKeys from '../../components/LetterKeys.svelte'
   import OptionMark from '../../components/lesson/OptionMark.svelte'
   import Icon from '../../components/Icon.svelte'
   import RollNumber from '../../components/RollNumber.svelte'
@@ -31,11 +29,6 @@
     allStages,
     answerRun,
     contrastSounds,
-    checkDictation,
-    compareDictation,
-    splitTyped,
-    DICTATE_PER_ROUND,
-    dictationNote,
     drillItems,
     hintFits,
     mimicSyllables,
@@ -75,9 +68,6 @@
   let item = $state.raw<DrillItem | null>(null)
   let step = $state(0)
   let chosen = $state<string | null>(null)
-  /** Diktat: was bisher getippt ist (ü als v) */
-  let typed = $state('')
-  const MAX_TYPED = 7
   let chosenAt = 0
   let streakStarted = $state(false)
   // erste Übung des Tages: Die Serie zählt sichtbar weiter, die Anzeige leuchtet kurz auf
@@ -95,7 +85,7 @@
   /** so viele Aufgaben hat die Runde (Silben mit Aufnahme), für die Taste „Üben · 10 Aufgaben“ */
   const roundCount = $derived.by(() => {
     if (!stage || !audio.ready) return 0
-    const n = drillItems(stage, ROUND_SIZE, makeRng(1), hasSyllableAudio, DICTATE_PER_ROUND).length
+    const n = drillItems(stage, ROUND_SIZE, makeRng(1), hasSyllableAudio, unit?.focus).length
     return n >= MIN_ROUND ? n : 0
   })
   /** Laute der Etappe zum Lesen; die „wie im Deutschen“ zusammen in einer Zeile */
@@ -131,7 +121,7 @@
     // Aufnahmen kommen mit dem Index; kurz warten, falls er noch lädt
     const until = Date.now() + 4000
     while (!audio.ready && Date.now() < until) await new Promise((r) => setTimeout(r, 50))
-    const items = drillItems(stage, ROUND_SIZE, makeRng(seedFrom(`pinyin:${stage.id}:${Date.now()}`)), hasSyllableAudio, DICTATE_PER_ROUND)
+    const items = drillItems(stage, ROUND_SIZE, makeRng(seedFrom(`pinyin:${stage.id}:${Date.now()}`)), hasSyllableAudio, unit?.focus)
     if (items.length < MIN_ROUND) {
       tooFew = true
       return
@@ -147,7 +137,6 @@
     turn++
     item = runItem(run) ?? null
     chosen = null
-    typed = ''
     step++
     if (!item) return
     if (app.settings.autoplay) playSyllable(item.say)
@@ -178,23 +167,6 @@
       const until = Date.now() + 4000
       while (mine === turn && audio.playing === `p:${k}` && Date.now() < until) await wait(60)
     }
-  }
-
-  /** Diktat: Eingabe prüfen (leer zählt nicht) */
-  function checkTyped() {
-    if (chosen || !run || !item || !typed) return
-    const ok = checkDictation(typed, item.say)
-    chosen = typed
-    chosenAt = performance.now()
-    haptic(ok ? 'good' : 'bad')
-    run = answerRun(run, ok)
-    if (!ok && app.settings.autoplay) playSyllable(item.say)
-  }
-  function typeKey(k: string) {
-    if (!chosen && typed.length < MAX_TYPED) typed += k
-  }
-  const eraseKey = () => {
-    if (!chosen) typed = typed.slice(0, -1)
   }
 
   /** nach der Antwort: Silben zum Vergleichen anhören */
@@ -242,25 +214,6 @@
       return
     }
     if (!item) return
-    if (item.kind === 'dictate') {
-      if (chosen) {
-        if (e.key === 'Enter' && !e.repeat && performance.now() - chosenAt > 150) {
-          e.preventDefault()
-          void next()
-        }
-        return
-      }
-      if (e.ctrlKey || e.metaKey || e.altKey) return
-      const k = e.key.length === 1 ? e.key.toLowerCase() : e.key
-      if (/^[a-z]$/.test(k)) typeKey(k)
-      else if (k === 'ü') typeKey('v')
-      else if (k === 'Backspace') eraseKey()
-      else if (k === 'Enter') {
-        e.preventDefault()
-        checkTyped()
-      }
-      return
-    }
     const n = Number(e.key)
     if (!chosen && n >= 1 && n <= item.options.length) choose(item.options[n - 1])
     else if (chosen && e.key === 'Enter' && !e.repeat && performance.now() - chosenAt > 150) {
@@ -269,8 +222,7 @@
     }
   }
 
-  const correct = $derived(!!item && !!chosen && (item.kind === 'dictate' ? checkDictation(chosen, item.say) : chosen === item.say))
-  const note = $derived(item?.kind === 'dictate' && chosen && !correct ? dictationNote(chosen, item.say) : null)
+  const correct = $derived(!!item && !!chosen && chosen === item.say)
   /** nach einer Verwechslung: die Laute, in denen sich richtige und gewählte Silbe unterscheiden, mit ihren Hilfen */
   const contrast = $derived(
     item?.kind === 'listen' && chosen && !correct && stage && unit ? contrastSounds(stage, unit.focus, [item.say, chosen]) : [],
@@ -278,7 +230,7 @@
   /** im Abschluss: Silben, die beim ersten Versuch falsch waren */
   const missed = $derived(phase === 'done' && run ? missedSyllables(run).slice(0, 6) : [])
   /** Ziel der Etappe als Hinweis unter der Hörtaste: nur, wenn es die Laute der Antworten betrifft (hintFits) */
-  const showHint = $derived(!!stage?.goal && !!item && item.kind !== 'dictate' && !!unit && hintFits(stage.goal, unit.focus, item.options))
+  const showHint = $derived(!!stage?.goal && !!item && !!unit && hintFits(stage.goal, unit.focus, item.options))
   /**
    * nach einer Verwechslung: die Mundskizzen zu den beiden Lauten (nicht schon vor der Antwort, Wunsch des Nutzers vom
    * 7.12.2026: das Bild soll nicht dauernd vorsagen, sondern helfen, wenn man es braucht)
@@ -287,11 +239,6 @@
     item?.kind === 'listen' && chosen && !correct && file && stage && unit ? sketchesFor(stageSketches(file, stage), unit.focus, [item.say, chosen]) : [],
   )
   const missParts = $derived(item?.kind === 'listen' && chosen && unit ? [...(differingParts(unit.focus, [item.say, chosen]) ?? [])] : [])
-  /** Diktat: Getipptes in Anlaut und Auslaut; die Schreibmarke steht im Anlaut-Feld, solange er offen ist */
-  const parts = $derived(splitTyped(typed))
-  const inInitial = $derived(!typed || (!parts.final && parts.open))
-  /** getippt, mit ü statt v */
-  const shownTyped = (t: string) => t.replace(/v/g, 'ü')
 </script>
 
 <svelte:window {onkeydown} />
@@ -411,11 +358,10 @@
     {:else if item}
       {#key step}
         <div class="card-in">
-          <div class="ex" class:thumb={item.kind !== 'dictate'} class:sheet-room={item.kind !== 'dictate'}>
-            <!-- Diktat bleibt eine Spalte (die Tastatur steht unten über die ganze Breite), wie „Zeichen tippen“ -->
-            <div class:ex-side={item.kind !== 'dictate'}>
+          <div class="ex thumb sheet-room">
+            <div class="ex-side">
               <p class="ex-label">
-                {item.kind === 'dictate' ? 'Schreib, was du hörst (ohne Ton)' : item.kind === 'spell' ? 'Wie schreibt man, was du hörst?' : 'Welche Silbe hörst du?'}
+                {item.kind === 'spell' ? 'Wie schreibt man, was du hörst?' : 'Welche Silbe hörst du?'}
               </p>
               <div class="prompt">
                 <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSyllable(item!.say)} active={audio.playing === `p:${item.say}`} />
@@ -424,29 +370,7 @@
                 {/if}
               </div>
             </div>
-            <div class:ex-stage={item.kind !== 'dictate'}>
-              {#if item.kind === 'dictate'}
-                <!-- zwei Felder wie in den Etappen gelehrt: Anlaut und Auslaut, in den Farben der Silbentafel; die
-                     Schreibmarke gleitet ins Auslaut-Feld, sobald der Anlaut steht -->
-                <div class="fields" class:good={!!chosen && correct} class:bad={!!chosen && !correct} aria-live="polite">
-                  <span class="sr-only">{shownTyped(typed)}</span>
-                  <div class="field ini" class:active={!chosen && inInitial} aria-hidden="true">
-                    <span class="f-label">Anlaut</span>
-                    <span class="f-val"
-                      >{#if parts.initial}<span class="t-py">{parts.initial}</span>{:else if parts.final}<span class="none">–</span>{/if}{#if !chosen && inInitial}<span
-                          class="caret"
-                        ></span>{/if}</span
-                    >
-                  </div>
-                  <div class="field fin" class:active={!chosen && !inInitial} aria-hidden="true">
-                    <span class="f-label">Auslaut</span>
-                    <span class="f-val"
-                      >{#if parts.final}<span class="t-py">{shownTyped(parts.final)}</span>{/if}{#if !chosen && !inInitial}<span class="caret"></span>{/if}</span
-                    >
-                  </div>
-                </div>
-                <div class="kb-space" aria-hidden="true"></div>
-              {:else}
+            <div class="ex-stage">
                 <div class="choices" class:three={item.options.length === 3}>
                   {#each item.options as o, i (o)}
                     <button
@@ -455,7 +379,7 @@
                       class:bad={chosen === o && o !== item.say}
                       class:dim={!!chosen && o !== item.say && chosen !== o}
                       class:picked={chosen === o}
-                      class:playing={audio.playing === `p:${o}`}
+                      class:playing={!!chosen && audio.playing === `p:${o}`}
                       aria-disabled={!!chosen}
                       onclick={() => (chosen ? listenTo(o) : choose(o))}
                     >
@@ -465,7 +389,6 @@
                     </button>
                   {/each}
                 </div>
-              {/if}
             </div>
           </div>
         </div>
@@ -473,44 +396,12 @@
     {/if}
   </div>
 
-  {#if phase === 'drill' && item?.kind === 'dictate' && !chosen}
-    <div class="ime">
-      <div class="ime-inner">
-        <LetterKeys onkey={typeKey} onerase={eraseKey} canErase={() => !!typed}>
-          {#snippet bottom()}
-            <button class="k go" aria-disabled={!typed} onmousedown={(e) => e.preventDefault()} onclick={checkTyped}>Prüfen</button>
-          {/snippet}
-        </LetterKeys>
-      </div>
-    </div>
-  {/if}
-
   {#if phase === 'drill' && chosen && item}
     <FeedbackSheet
       tone={correct ? 'good' : 'bad'}
-      title={correct ? 'Richtig!' : item.kind === 'listen' ? `Das war ${show(item.say)}.` : item.kind === 'dictate' ? 'Nicht ganz.' : `Richtig geschrieben: ${show(item.say)}`}
+      title={correct ? 'Richtig!' : item.kind === 'listen' ? `Das war ${show(item.say)}.` : `Richtig geschrieben: ${show(item.say)}`}
       onnext={next}
     >
-      {#if item.kind === 'dictate' && !correct}
-        {@const cmp = compareDictation(chosen, item.say)}
-        {@const pieces = [...cmp.initial, ...cmp.final]}
-        <!-- Gegenüberstellung statt Legende (UI-Plan vom 7.12.2026): was du geschrieben hast, was richtig ist; nur der
-             abweichende Teil ist farbig -->
-        <p class="fb-vs">
-          <span class="vs"
-            ><span class="vs-l">Du</span><span class="vs-py"
-              >{#each pieces as piece, i (i)}{#if piece.kind === 'ok'}{piece.text}{:else if piece.kind === 'extra'}<span class="d-bad">{piece.text}</span>{/if}{/each}</span
-            ></span
-          >
-          <span class="vs-dot" aria-hidden="true">·</span>
-          <span class="vs"
-            ><span class="vs-l">Richtig</span><span class="vs-py"
-              >{#each pieces as piece, i (i)}{#if piece.kind === 'ok'}{piece.text}{:else if piece.kind === 'missing'}<span class="d-good">{piece.text}</span>{/if}{/each}</span
-            ></span
-          >
-        </p>
-        {#if note}<p class="fb-note">{note}</p>{/if}
-      {/if}
       {#if item.kind === 'listen' && !correct}
         <div class="fb-compare">
           <SyllableChip key={item.say} />
@@ -859,142 +750,6 @@
   }
 
   /* Runde */
-  /* Diktat: zwei Felder (Anlaut, Auslaut) in den Farben der Silbentafel, die Tastatur steht unten fest */
-  .fields {
-    display: grid;
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-    gap: 10px;
-    width: min(100%, 340px);
-    margin: 8px auto 0;
-  }
-  .field {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    padding: 6px 10px 8px;
-    border-radius: 14px;
-    border: 2px solid var(--line);
-    background: var(--surface);
-    transition:
-      border-color 0.15s,
-      background 0.15s;
-  }
-  .field.ini {
-    --c: var(--initial-c);
-  }
-  .field.fin {
-    --c: var(--final-c);
-  }
-  .field.active {
-    border-color: var(--c);
-    background: color-mix(in srgb, var(--c) 8%, var(--surface));
-  }
-  .f-label {
-    font-size: 0.72rem;
-    font-weight: 750;
-    letter-spacing: 0.04em;
-    color: var(--c);
-  }
-  .f-val {
-    min-height: 2.6rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 2px;
-  }
-  .field .t-py {
-    color: var(--c);
-  }
-  .none {
-    color: var(--muted);
-    font-size: 1.6rem;
-  }
-  .fields.good .field {
-    border-color: var(--good);
-  }
-  .fields.bad .field {
-    border-color: var(--bad);
-  }
-  .fields.bad {
-    animation: answer-shake 0.3s ease-in-out;
-  }
-  /* Rückmeldung im Diktat: „Du · Richtig“, nur der abweichende Teil farbig */
-  .fb-vs {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 4px 12px;
-    margin: 6px 0 0;
-  }
-  .vs {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 8px;
-  }
-  .vs-l {
-    font-size: 0.85rem;
-    font-weight: 650;
-    color: var(--muted);
-  }
-  .vs-py {
-    font-size: 1.5rem;
-    font-weight: 700;
-  }
-  .vs-dot {
-    color: var(--muted);
-  }
-  .d-bad {
-    color: var(--bad);
-  }
-  .d-good {
-    color: var(--good);
-  }
-  .t-py {
-    font-size: 2rem;
-    font-weight: 650;
-    color: var(--accent);
-    letter-spacing: 0.02em;
-  }
-  .caret {
-    width: 2px;
-    height: 1.8rem;
-    background: var(--c, var(--accent));
-    animation: caret 1s steps(1) infinite;
-  }
-  @keyframes caret {
-    50% {
-      opacity: 0;
-    }
-  }
-  /* hält den Platz unter der festen Tastatur frei */
-  .kb-space {
-    height: 230px;
-  }
-  .ime {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 5;
-    background: var(--surface-2);
-    border-top: 1px solid var(--line);
-    user-select: none;
-    -webkit-user-select: none;
-    -webkit-touch-callout: none;
-  }
-  .ime-inner {
-    max-width: 640px;
-    margin: 0 auto;
-  }
-  .fb-note {
-    margin: 4px 0 0;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .caret,
-    .fields.bad {
-      animation: none;
-    }
-  }
   .choices {
     display: grid;
     gap: 10px;

@@ -2,11 +2,7 @@ import { describe, expect, it } from 'vitest'
 import {
   allStages,
   answerRun,
-  checkDictation,
-  compareDictation,
   contrastSounds,
-  dictationAnswer,
-  dictationNote,
   doneCount,
   drillItems,
   emptyProgress,
@@ -19,10 +15,10 @@ import {
   runFinished,
   runItem,
   runProgress,
-  splitTyped,
   stageAfter,
   sketchBigUrls,
   sketchSlides,
+  widenOptions,
   sketchesFor,
   swipeStep,
   soundEntries,
@@ -88,43 +84,28 @@ describe('drillItems', () => {
     }
   })
 
+  it('stellt wechselnd zwei bis vier Silben zur Wahl, die sich nur im geübten Laut unterscheiden', () => {
+    const anlaute = { sounds: ['b', 'p', 'm', 'f', 'd', 't', 'n', 'l'].map((sound) => ({ sound, text: 'x', examples: [] })) }
+    const sizes = new Set<number>()
+    for (let seed = 0; seed < 40; seed++) {
+      const opts = widenOptions(['dong1', 'tong1'], anlaute, 'initial', () => true, makeRng(seed))
+      sizes.add(opts.length)
+      expect(opts.slice(0, 2)).toEqual(['dong1', 'tong1'])
+      // nur echte Silben mit demselben Auslaut und Ton: nong, long (bong, pong, mong, fong gibt es nicht)
+      for (const o of opts.slice(2)) expect(['nong1', 'long1']).toContain(o)
+    }
+    expect([...sizes].sort()).toEqual([2, 3, 4])
+    const auslaute = { sounds: ['a', 'o', 'e', 'ai', 'ei', 'ao', 'ou'].map((sound) => ({ sound, text: 'x', examples: [] })) }
+    for (let seed = 0; seed < 20; seed++) {
+      const opts = widenOptions(['bai2', 'bei2'], auslaute, 'final', (k) => k !== 'bo2', makeRng(seed))
+      for (const o of opts) expect(['bai2', 'bei2', 'ba2', 'bao2']).toContain(o)
+    }
+    expect(widenOptions(['bu4', 'bv4'], anlaute, 'spelling', () => true, makeRng(1))).toEqual(['bu4', 'bv4'])
+    expect(widenOptions(['a1', 'b1', 'c1', 'd1'], anlaute, 'initial', () => true, makeRng(1))).toHaveLength(4)
+  })
+
   it('liefert nichts ohne Aufnahmen', () => {
     expect(drillItems(stage, 8, makeRng(3), () => false)).toEqual([])
-  })
-  it('mischt Diktate unter, ohne die Runde zu verlängern', () => {
-    for (const seed of [1, 2, 3]) {
-      const items = drillItems(stage, 6, makeRng(seed), () => true, 2)
-      expect(items).toHaveLength(6)
-      const d = items.filter((i) => i.kind === 'dictate')
-      expect(d).toHaveLength(2)
-      for (const i of d) expect(i.options).toEqual([])
-      for (let i = 1; i < items.length; i++) expect(items[i].say).not.toBe(items[i - 1].say)
-    }
-    // nur Silben mit Aufnahme
-    const only = drillItems(stage, 6, makeRng(4), (k) => k.startsWith('b'), 2).filter((i) => i.kind === 'dictate')
-    for (const i of only) expect(i.say.startsWith('b')).toBe(true)
-  })
-})
-
-describe('Diktat', () => {
-  it('erwartet die Silbe ohne Ton, ü als v nur mit Punkten', () => {
-    expect(dictationAnswer('lv3')).toBe('lv')
-    expect(dictationAnswer('ju2')).toBe('ju')
-    expect(checkDictation('lü', 'lv3')).toBe(true)
-    expect(checkDictation('LV ', 'lv3')).toBe(true)
-    expect(checkDictation('ju', 'ju2')).toBe(true)
-    expect(checkDictation('jv', 'ju2')).toBe(false)
-    expect(checkDictation('bai', 'pai2')).toBe(false)
-  })
-  it('erklärt typische Schreibfehler', () => {
-    expect(dictationNote('jü', 'ju2')).toBe('Nach j schreibt man ü ohne Punkte: ju.')
-    expect(dictationNote('yve', 'yue4')).toBe('Nach y schreibt man ü ohne Punkte: yue.')
-    expect(dictationNote('lu', 'lv3')).toBe('Nach l braucht ü seine Punkte, sonst wäre es u: lü.')
-    expect(dictationNote('guei', 'gui4')).toBe('Geschrieben wird die Kurzform: gui.')
-    expect(dictationNote('liou', 'liu2')).toBe('Geschrieben wird die Kurzform: liu.')
-    expect(dictationNote('duen', 'dun4')).toBe('Geschrieben wird die Kurzform: dun.')
-    expect(dictationNote('pai', 'bai2')).toBeNull()
-    expect(dictationNote('bai', 'bai2')).toBeNull()
   })
 })
 
@@ -318,35 +299,6 @@ describe('Stand auf der Kachel', () => {
     let all = emptyProgress()
     for (const s of allStages(file)) all = markStage(all, s.id, 1, 1)
     expect(pathLine(file, all)).toEqual({ text: 'Alle 4 geschafft', share: 1 })
-  })
-})
-
-describe('Diktat in zwei Feldern', () => {
-  it('teilt Getipptes in Anlaut und Auslaut', () => {
-    expect(splitTyped('zhang')).toEqual({ initial: 'zh', final: 'ang', open: false })
-    expect(splitTyped('z')).toEqual({ initial: 'z', final: '', open: true })
-    expect(splitTyped('yue')).toEqual({ initial: '', final: 'yue', open: false })
-    expect(splitTyped('lü')).toEqual({ initial: 'l', final: 'v', open: false })
-  })
-  it('vergleicht Buchstabe für Buchstabe', () => {
-    expect(compareDictation('bu', 'ben1')).toEqual({
-      initial: [{ text: 'b', kind: 'ok' }],
-      final: [
-        { text: 'en', kind: 'missing' },
-        { text: 'u', kind: 'extra' },
-      ],
-    })
-    expect(compareDictation('zan', 'zhan4')).toEqual({
-      initial: [
-        { text: 'z', kind: 'ok' },
-        { text: 'h', kind: 'missing' },
-      ],
-      final: [{ text: 'an', kind: 'ok' }],
-    })
-    expect(compareDictation('lu', 'lv4').final).toEqual([
-      { text: 'ü', kind: 'missing' },
-      { text: 'u', kind: 'extra' },
-    ])
   })
 })
 
