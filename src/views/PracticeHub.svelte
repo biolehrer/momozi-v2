@@ -22,6 +22,9 @@
   import { SKILL_AREAS, weakestAreas } from '../lib/weak-areas'
   import { MediaQuery } from 'svelte/reactivity'
   import { pathLine } from '../lib/pinyin-course'
+  import type { Snippet } from 'svelte'
+
+  type PathLine = ReturnType<typeof pathLine>
   import { loadPinyinProgress, pinyinProgress } from '../lib/pinyin-progress.svelte'
   import { loadToneProgress, toneProgress } from '../lib/tone-progress.svelte'
 
@@ -73,6 +76,22 @@
   })
 </script>
 
+{#snippet pinyinIcon()}<span class="tile-icon glyph" aria-hidden="true">pīn</span>{/snippet}
+{#snippet toneIcon()}<span class="tile-icon marks" aria-hidden="true"
+    ><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span
+  >{/snippet}
+
+<!-- Kachel eines Bereichs mit Etappen: sieht aus wie die anderen Kacheln (Wunsch des Nutzers vom 7.12.2026: alle
+     gleich groß, kein Balken, kein „0 %“ für alle, die den Bereich nicht nutzen). Die graue Zeile beschreibt den
+     Bereich; erst wenn man begonnen hat, steht dort der Stand. -->
+{#snippet tile(hue: string, title: string, to: string, line: PathLine | null, desc: string, icon: Snippet)}
+  <button class="tile {hue}" onclick={() => go(to)}>
+    {@render icon()}
+    <span class="tile-title">{title}</span>
+    <span class="tile-sub">{line && line.share > 0 ? (line.share < 1 ? `${line.text} geschafft` : line.text) : desc}</span>
+  </button>
+{/snippet}
+
 <svelte:head><title>Üben – Momozì 2</title></svelte:head>
 
 <Header title="Üben" />
@@ -109,30 +128,20 @@
 
     <div class="tiles">
       {#if data.pinyin}
-        <button class="tile hue-2" onclick={() => go('/pinyin')}>
-          <span class="tile-icon glyph" aria-hidden="true">pīn</span>
-          <span class="tile-title">Pinyin</span>
-          <span class="tile-sub" class:on={!!pinyinLine}>{pinyinLine ?? 'Laute, Schreibweise und die große Silbentabelle'}</span>
-        </button>
+        {@render tile('hue-2', 'Pinyin', '/pinyin', pinyinLine, 'Laute hören und schreiben', pinyinIcon)}
       {/if}
       {#if data.tones}
-        <button class="tile hue-1" onclick={() => go('/toene')}>
-          <span class="tile-icon marks" aria-hidden="true"
-            ><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span
-          >
-          <span class="tile-title">Töne</span>
-          <span class="tile-sub" class:on={!!toneLine}>{toneLine ?? (data.tones.units?.length ? 'Kurze Etappen mit Tonkurven und Hörübungen' : 'Erklärung und Hörübung')}</span>
-        </button>
+        {@render tile('hue-1', 'Töne', '/toene', toneLine, 'Die vier Töne hören', toneIcon)}
       {/if}
       <button class="tile hue-8" onclick={() => go('/zeichen')}>
         <span class="tile-icon hanzi zh" lang="zh-Hans" aria-hidden="true">字</span>
         <span class="tile-title">Zeichen üben</span>
-        <span class="tile-sub">Schreiben mit Strichfolge, Wörter und Decks</span>
+        <span class="tile-sub">Schreiben mit Strichfolge</span>
       </button>
       <button class="tile hue-7" onclick={() => go('/grammatik')}>
         <span class="tile-icon" aria-hidden="true"><Icon name="blocks" size={26} /></span>
         <span class="tile-title">Grammatik</span>
-        <span class="tile-sub">Regeln nachlesen und mit Sätzen üben</span>
+        <span class="tile-sub">Regeln aus deinen Lektionen</span>
       </button>
     </div>
   </div>
@@ -254,6 +263,7 @@
   .tiles {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
     gap: 12px;
     margin-top: 16px;
   }
@@ -262,6 +272,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    justify-content: flex-start;
     gap: 3px;
     min-height: 150px;
     padding: 16px;
@@ -318,11 +329,6 @@
     font-size: 0.86rem;
     line-height: 1.35;
     color: var(--muted);
-  }
-  /* Stand eines begonnenen Pfads */
-  .tile-sub.on {
-    color: var(--ink);
-    font-weight: 600;
   }
   /* flach (compact, siehe oben): Symbol neben dem Titel, weniger Rand, der Nachsatz des Hinweises fällt weg */
   .compact {

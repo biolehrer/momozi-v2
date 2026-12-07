@@ -1,6 +1,6 @@
 <script lang="ts">
-  // Reiter „Lernen“ unter „Töne“ (#/toene): kurzer Pfad in Etappen (content/toene.json, units), gezeichnet von
-  // components/StagePath.svelte wie unter „Pinyin“. Antippen öffnet die Etappe (#/toene/etappe?id=…). Verwechselt
+  // Reiter „Etappen“ unter „Töne“ (#/toene): kurzer Pfad in Etappen (content/toene.json, units) als Liste wie unter
+  // „Pinyin“ (components/StagePath.svelte), unter jeder Etappe ihr Ziel. Antippen öffnet die Etappe (#/toene/etappe?id=…). Verwechselt
   // jemand zwei Töne oft (lib/tone-confusions.ts), steht über dem Pfad ein Hinweis mit der gezielten Runde.
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
@@ -11,8 +11,12 @@
   import { topConfusion } from '../../lib/tone-confusions'
   import { loadToneConfusions, loadToneProgress, toneConfusions, toneProgress } from '../../lib/tone-progress.svelte'
   import type { ToneUnit } from '../../lib/tone-stages'
+  import { splitLead } from '../../lib/lead'
 
   let { units, paragraphs }: { units: ToneUnit[]; paragraphs: string[] } = $props()
+
+  /** Einführung: ein Satz, der Rest hinter „Mehr dazu“ */
+  const lead = $derived(splitLead(paragraphs[0] ?? ''))
 
   void loadToneConfusions()
   const confused = $derived(topConfusion(toneConfusions.value))
@@ -27,10 +31,15 @@
   })
 </script>
 
-<StagePath units={units} progress={toneProgress.value} load={loadToneProgress} href={(id) => `/toene/etappe?id=${id}`} introTitle="Was sind Töne?" introClosed>
+<StagePath {units} progress={toneProgress.value} load={loadToneProgress} href={(id) => `/toene/etappe?id=${id}`}>
   {#snippet intro()}
-    {#each paragraphs as p, i (i)}<p><RichText text={p} /></p>{/each}
+    <p><RichText text={lead.lead} /></p>
   {/snippet}
+  {#snippet more()}
+    {#if lead.rest}<p><RichText text={lead.rest} /></p>{/if}
+    {#each paragraphs.slice(1) as p, i (i)}<p><RichText text={p} /></p>{/each}
+  {/snippet}
+  {#snippet sub(stage)}<RichText text={stage.goal} />{/snippet}
   {#snippet notice()}
     {#if confused}
       <button class="confused" onclick={() => go(`/toene-ueben?verwechslung=${confused[0]}-${confused[1]}`)}>

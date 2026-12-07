@@ -15,6 +15,7 @@ import {
   missedSyllables,
   nextStage,
   pathLine,
+  hintFits,
   runFinished,
   runItem,
   runProgress,
@@ -271,13 +272,13 @@ describe('Abschluss einer Runde', () => {
 })
 
 describe('Stand auf der Kachel', () => {
-  it('schweigt vor der ersten Etappe, nennt dann Stand und nächste Etappe', () => {
-    expect(pathLine(file, emptyProgress())).toBeNull()
+  it('nennt vorher den Umfang, dann Stand und nächste Etappe', () => {
+    expect(pathLine(file, emptyProgress())).toEqual({ text: '4 Etappen', share: 0 })
     const p = markStage(emptyProgress(), 'bp', 1, 1)
-    expect(pathLine(file, p)).toBe('1 von 4 · Nächste: b p')
+    expect(pathLine(file, p)).toEqual({ text: '1 von 4', share: 0.25, next: 'dt' })
     let all = emptyProgress()
     for (const s of allStages(file)) all = markStage(all, s.id, 1, 1)
-    expect(pathLine(file, all)).toBe('Alle 4 Etappen geschafft')
+    expect(pathLine(file, all)).toEqual({ text: 'Alle 4 geschafft', share: 1 })
   })
 })
 
@@ -323,5 +324,24 @@ describe('Lautliste', () => {
   })
   it('lässt einen einzelnen solchen Laut stehen', () => {
     expect(soundEntries([{ sound: 'm', text: 'Wie im Deutschen', examples: ['ma3'] }])).toHaveLength(1)
+  })
+})
+
+describe('Hinweis in der Runde', () => {
+  const goal = 'Der Hauch unterscheidet {b} von {p} und {d} von {t}.'
+  it('zeigt das Ziel nur, wenn es die Laute der Antworten nennt', () => {
+    expect(hintFits(goal, 'initial', ['ba1', 'pa1'])).toBe(true)
+    expect(hintFits(goal, 'initial', ['man3', 'fan3'])).toBe(false)
+    expect(hintFits(goal, 'initial', ['ba1', 'pa1', 'ma1'])).toBe(false)
+  })
+  it('vergleicht bei Auslauten die Auslaute, {-n} für alle auf -n, ü wie v', () => {
+    const fin = '{-n} endet vorn, {-ng} hinten; Vorsicht bei {ü}.'
+    expect(hintFits(fin, 'final', ['ban1', 'bang1'])).toBe(true)
+    expect(hintFits(fin, 'final', ['ba1', 'bo1'])).toBe(false)
+    expect(hintFits('{an} oder {ang}?', 'final', ['ban1', 'bang1'])).toBe(true)
+    expect(hintFits('{u} oder {ü}?', 'final', ['lu4', 'lv4'])).toBe(true)
+  })
+  it('passt in Schreib-Etappen immer', () => {
+    expect(hintFits('Silben ohne Anlaut bekommen {y} oder {w}.', 'spelling', ['yi1', 'wu1'])).toBe(true)
   })
 })

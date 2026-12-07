@@ -244,13 +244,20 @@
     stopAudio()
     back('/toene')
   }
+  /** nach einer Etappe: zurück zur Liste der Etappen */
+  function toList() {
+    stopAudio()
+    go('/toene', { replace: true })
+  }
 
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Escape') return leave()
     if (finished) {
       if (e.key === 'Enter' && !e.repeat) {
         e.preventDefault()
-        newRound()
+        if (!stage) newRound()
+        else if (after) go(`/toene/etappe?id=${after.id}`, { replace: true })
+        else toList()
       }
       return
     }
@@ -317,14 +324,11 @@
     {:else if finished}
       <div class="done">
         <span class="done-check" aria-hidden="true"><Icon name="check" size={30} stroke={3} /></span>
-        {#if stage}
-          <h1>Etappe geschafft</h1>
-          <p class="stage-title">{stage.title}</p>
-        {:else}
-          <h1>Runde geschafft</h1>
-        {/if}
-        <p class="muted">Beim ersten Versuch richtig: {drill.firstRight} von {drill.total}</p>
-        <div class="scores">
+        <!-- Etappe: Ergebnis in einer Zeile, darunter groß die nächste Etappe und klein „Zur Liste“ (UI-Plan vom
+             7.12.2026); freie Runde: Ergebnis je Ton -->
+        <h1>{stage ? stage.title : 'Runde geschafft'}</h1>
+        <p class="muted">{stage ? 'Geschafft: ' : ''}{drill.firstRight} von {drill.total} beim ersten Mal richtig</p>
+        <div class="scores" class:hidden={!!stage}>
           {#each SCORED as t (t)}
             {@const s = drill.score[t]}
             {#if s.total}
@@ -360,13 +364,13 @@
       <div class="dock bottom">
         <div class="dock-inner">
           {#if stage}
-            <button class="btn" onclick={newRound}>Noch eine Runde</button>
             {#if after}
+              <button class="btn ghost to-list" onclick={toList}>Zur Liste</button>
               <button class="btn primary next-stage" onclick={() => go(`/toene/etappe?id=${after.id}`, { replace: true })}
                 ><span class="ns-kicker">Nächste Etappe</span><span class="ns-title">{after.title}</span></button
               >
             {:else}
-              <button class="btn primary" onclick={leave}>Fertig</button>
+              <button class="btn primary" onclick={toList}>Zur Liste</button>
             {/if}
           {:else}
             <button class="btn" onclick={leave}>Fertig</button>
@@ -792,10 +796,9 @@
   .done h1 {
     margin: 0;
   }
-  .stage-title {
-    margin-top: -8px !important;
-    font-size: 1.1rem;
-    font-weight: 600;
+  /* „Zur Liste“ klein neben der großen Taste zur nächsten Etappe */
+  .to-list {
+    flex: 0 0 auto;
     color: var(--muted);
   }
   /* große Taste zur nächsten Etappe mit ihrem Namen */

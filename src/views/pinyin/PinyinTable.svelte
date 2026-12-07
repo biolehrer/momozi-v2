@@ -79,7 +79,7 @@
   /* eigenes Scrollfeld: so bleiben Kopfzeile und erste Spalte beim Scrollen in beide Richtungen stehen */
   .table-scroll {
     overflow: auto;
-    max-height: calc(100dvh - var(--safe-top) - var(--header-h) - var(--tabbar-space) - 110px);
+    max-height: calc(100dvh - var(--safe-top) - var(--area-head-h) - var(--tabbar-space) - 110px);
     border: 1px solid var(--line);
     border-radius: 16px;
     background: var(--surface);

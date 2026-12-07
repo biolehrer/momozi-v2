@@ -1,9 +1,9 @@
 <script lang="ts">
   // Reiter „Übersicht“ unter „Töne“ (#/toene/uebersicht, views/tones/ToneArea.svelte): alles auf einer Seite zum
   // Nachschlagen, die vier Töne und der neutrale Ton zum Anhören, Wortpaare, Tonänderungen und die freien Hörübungen
-  // (#/toene-ueben: einzelne Töne, ?art=paare: Tonpaare mit zweisilbigen Wörtern). Gelernt wird im Reiter „Lernen“ in
+  // (#/toene-ueben: einzelne Töne, ?art=paare: Tonpaare mit zweisilbigen Wörtern). Gelernt wird im Reiter „Etappen“ in
   // kurzen Etappen (TonePath.svelte). Inhalte aus content/toene.json; in den Lektionen stehen nur die konkreten Regeln am
-  // Beispiel. Kompakt zum Nachschlagen (UI-Bericht vom 6.12.2026): oben Sprungmarken zu den Abschnitten, die Regel zum
+  // Beispiel. Kompakt zum Nachschlagen (UI-Bericht vom 6.12.2026, UI-Plan vom 7.12.2026): oben vier Sprungmarken, keine zweite Einführung, die Regel zum
   // Tonzeichen zusätzlich als Buchstaben-Leiste, die beiden Hörübungen als Karten am Ende statt schwebender Knöpfe.
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
@@ -37,24 +37,16 @@
 
 <div class="page stack no-dock">
   {#if tones}
-    <div class="intro">
-      {#each tones.intro as p, i (i)}<p><RichText text={p} /></p>{/each}
-      <p class="muted small">Tipp: Wörter antippen zum Anhören.</p>
-    </div>
-
+    <!-- die Erklärung steht schon unter „Etappen“; hier nur der Tipp und vier Sprungmarken (UI-Plan vom 7.12.2026) -->
+    <p class="muted small tip">Wörter antippen zum Anhören.</p>
     <nav class="jumps" aria-label="Abschnitte">
-      {#each tones.tones as t (t.tone)}
-        <button class="jump" onclick={() => jump(`ton-${t.tone}`)} aria-label={t.title}
-          ><ToneContour tone={t.tone} size={30} /><span>{t.tone === 5 ? 'leicht' : t.tone}</span></button
-        >
-      {/each}
+      <button class="jump" onclick={() => jump('t-toene')}>Töne</button>
       <button class="jump" onclick={() => jump('t-unterschied')}>Wortpaare</button>
       <button class="jump" onclick={() => jump('t-wechsel')}>Tonänderungen</button>
       {#if tones.marks?.length}<button class="jump" onclick={() => jump('t-zeichen')}>Tonzeichen</button>{/if}
-      <button class="jump" onclick={() => jump('t-ueben')}>Üben</button>
     </nav>
 
-    <h2 class="section-title">Die vier Töne und der neutrale Ton</h2>
+    <h2 class="section-title" id="t-toene">Die vier Töne und der neutrale Ton</h2>
     <div class="grid tones">
       {#each tones.tones as t (t.tone)}
         <section class="card tone" class:neutral={t.tone === 5} id="ton-{t.tone}">
@@ -126,7 +118,7 @@
     {/if}
 
     <!-- zwei Hörübungen als Karten am Ende: einzelne Silben und Tonpaare (zweisilbige Wörter, nur mit geprüften Aufnahmen) -->
-    <h2 class="section-title" id="t-ueben">Frei üben</h2>
+    <h2 class="section-title" id="t-ueben">Hörübungen</h2>
     <div class="grid drills">
       <button class="card drill-card" onclick={() => go('/toene-ueben')}>
         <span class="d-curves" aria-hidden="true"><ToneContour tone={1} size={30} /><ToneContour tone={2} size={30} /><ToneContour tone={3} size={30} /><ToneContour tone={4} size={30} /></span>
@@ -147,29 +139,24 @@
 </div>
 
 <style>
-  /* Einführung im Kasten wie unter „Etappen“ (components/StagePath.svelte) */
-  .intro {
-    padding: 12px 16px;
-    border-radius: 16px;
-    background: var(--surface);
-    border: 1px solid var(--line);
+  .tip {
+    margin: 0 4px;
   }
-  .intro p {
-    margin: 0 0 8px;
-    line-height: 1.5;
-    max-width: 40em;
-  }
-  .intro p:last-child {
-    margin-bottom: 0;
-  }
+  /* vier gleich breite Sprungmarken: am Handy 2 × 2, breit in einer Zeile */
   .jumps {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 6px;
+  }
+  @media (min-width: 560px) {
+    .jumps {
+      grid-template-columns: repeat(4, 1fr);
+    }
   }
   .jump {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 4px;
     min-height: 40px;
     padding: 4px 12px;
@@ -184,16 +171,12 @@
     touch-action: manipulation;
   }
   /* Abschnitte nicht unter die Kopfzeile springen */
-  #ton-1,
-  #ton-2,
-  #ton-3,
-  #ton-4,
-  #ton-5,
+  #t-toene,
   #t-unterschied,
   #t-wechsel,
   #t-zeichen,
   #t-ueben {
-    scroll-margin-top: calc(var(--header-h) + var(--safe-top) + 12px);
+    scroll-margin-top: calc(var(--area-head-h) + var(--safe-top) + 12px);
   }
   .mark-bar {
     display: flex;
