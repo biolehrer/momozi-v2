@@ -10,21 +10,28 @@ const build: Exercise = { kind: 'build', id: 's1', prompt: 'de', tiles: [] }
 describe('Sprechübungen einstreuen', () => {
   const plan: Exercise[] = [intro('好|hao3'), q('好|hao3'), q('你好|ni3 hao3'), build, build, q('茶|cha2'), build, q('老师|lao3 shi1'), build, build]
 
-  it('höchstens zwei, je direkt nach einer Wortabfrage desselben Worts, in beiden Hälften', () => {
+  it('höchstens drei, je direkt nach einer Wortabfrage desselben Worts, eine je Drittel', () => {
     for (let seed = 1; seed < 30; seed++) {
       const out = addSpeaking(plan, () => true, makeRng(seed))
       const at = out.flatMap((e, i) => (e.kind === 'speak' ? [i] : []))
-      expect(at.length).toBe(SPEAK_PER_ROUND)
+      expect(SPEAK_PER_ROUND).toBe(3)
+      expect(at.length).toBe(3)
       for (const i of at) {
         const before = out[i - 1]
         expect(before.kind).toBe('word-choice')
         expect(before.kind === 'word-choice' && before.key).toBe((out[i] as { key: string }).key)
       }
-      // eine in der ersten, eine in der zweiten Hälfte der ursprünglichen Runde
-      expect(at[0]).toBeLessThan(6)
-      expect(at[1]).toBeGreaterThan(5)
+      // je eine im ersten (Übung 0–2), zweiten (3–5) und letzten Drittel (6–9) der ursprünglichen Runde
+      const keys = at.map((i) => (out[i] as { key: string }).key)
+      expect(['好|hao3', '你好|ni3 hao3']).toContain(keys[0])
+      expect(keys.slice(1)).toEqual(['茶|cha2', '老师|lao3 shi1'])
       expect(out.filter((e) => e.kind !== 'speak')).toEqual(plan)
     }
+  })
+
+  it('kurze Runde mit wenigen Wortabfragen: nur so viele, wie es passende gibt', () => {
+    const short: Exercise[] = [q('好|hao3'), build, build, build, build, build]
+    expect(addSpeaking(short, () => true, makeRng(1)).filter((e) => e.kind === 'speak')).toEqual([{ kind: 'speak', key: '好|hao3' }])
   })
 
   it('Wörter, die zuletzt beim Nachsprechen schwerfielen, zuerst', () => {
