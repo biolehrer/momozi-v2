@@ -20,7 +20,6 @@
   import Icon from '../../components/Icon.svelte'
   import RollNumber from '../../components/RollNumber.svelte'
   import SoundHint from '../../components/SoundHint.svelte'
-  import SoundLegend from '../../components/SoundLegend.svelte'
   import SpeakButton from '../../components/SpeakButton.svelte'
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
   import SyllableMimic from '../../components/pinyin/SyllableMimic.svelte'
@@ -38,6 +37,7 @@
     DICTATE_PER_ROUND,
     dictationNote,
     drillItems,
+    hintFits,
     mimicSyllables,
     missedSyllables,
     MIN_ROUND,
@@ -57,6 +57,7 @@
   import { finishStage, loadPinyinProgress, pinyinProgress } from '../../lib/pinyin-progress.svelte'
   import { markSyllable, splitSyllableKey } from '../../lib/pinyin-table'
   import { makeRng, seedFrom } from '../../lib/rng'
+  import { micSupported } from '../../lib/speech/mic.svelte'
   import { back, go, route } from '../../lib/router.svelte'
   import { app } from '../../lib/state.svelte'
   import { learnedNow, streak, streakStep } from '../../lib/streak.svelte'
@@ -86,6 +87,16 @@
   /** Laute, deren genauere Erklärung aufgeklappt ist */
   let opened = $state<string[]>([])
 
+  /** „Selbst sprechen“ aufgeklappt */
+  let mimicOpen = $state(false)
+  /** Titel der Etappe sind schon ihre Laute („b p m f d t n l“): dann steht er nicht noch einmal */
+  const soundTitle = $derived(!!stage && stage.sounds.map((s) => s.sound).join(' ') === stage.title)
+  /** so viele Aufgaben hat die Runde (Silben mit Aufnahme), für die Taste „Üben · 10 Aufgaben“ */
+  const roundCount = $derived.by(() => {
+    if (!stage || !audio.ready) return 0
+    const n = drillItems(stage, ROUND_SIZE, makeRng(1), hasSyllableAudio, DICTATE_PER_ROUND).length
+    return n >= MIN_ROUND ? n : 0
+  })
   /** Laute der Etappe zum Lesen; die „wie im Deutschen“ zusammen in einer Zeile */
   const entries = $derived(stage ? soundEntries(stage.sounds) : [])
   function jumpTo(i: number) {
@@ -224,7 +235,8 @@
     if (phase === 'done') {
       if (e.key === 'Enter' && !e.repeat) {
         e.preventDefault()
-        void startDrill()
+        if (after) go(`/pinyin/etappe?id=${after.id}`, { replace: true })
+        else leave()
       }
       return
     }
@@ -264,6 +276,8 @@
   )
   /** im Abschluss: Silben, die beim ersten Versuch falsch waren */
   const missed = $derived(phase === 'done' && run ? missedSyllables(run).slice(0, 6) : [])
+  /** Ziel der Etappe als Hinweis unter der Hörtaste: nur, wenn es die Laute der Antworten betrifft (hintFits) */
+  const showHint = $derived(!!stage?.goal && !!item && item.kind !== 'dictate' && !!unit && hintFits(stage.goal, unit.focus, item.options))
   /** kleine Mundskizzen neben dem Hinweis in der Runde */
   const drillSketches = $derived(file && stage ? stageSketches(file, stage).slice(0, 2) : [])
   /** Diktat: Getipptes in Anlaut und Auslaut; die Schreibmarke steht im Anlaut-Feld, solange er offen ist */
@@ -295,19 +309,20 @@
       </div>
     {:else if phase === 'learn'}
       <div class="learn card-in">
+        <!-- Kopf: die Laute selbst sind der Titel und springen zu ihrer Erklärung (UI-Plan vom 7.12.2026: keine eigene
+             Leiste mit denselben Buchstaben, keine Legende); in den Schreib-Etappen steht der Titel -->
         <header class="s-head">
-          {#if unit}<p class="kicker">{unit.title}</p>{/if}
-          <h1>{stage.title}</h1>
+          {#if unit}<p class="kicker">{unit.title}{#if !soundTitle && unit.focus !== 'spelling'}{` · ${stage.title}`}{/if}</p>{/if}
+          {#if unit?.focus === 'spelling'}
+            <h1>{stage.title}</h1>
+          {:else}
+            <h1 class="sound-title" aria-label={stage.title}>
+              {#each entries as e, i (i)}<button class="st" onclick={() => jumpTo(i)}>{e.sounds.join(' ')}</button>{/each}
+            </h1>
+          {/if}
         </header>
-        {#if entries.length >= 5}
-          <!-- Leiste der Laute zum Springen (bleibt beim Scrollen oben stehen) -->
-          <nav class="sound-bar" aria-label="Laute der Etappe">
-            {#each entries as e, i (i)}<button class="sb" onclick={() => jumpTo(i)}>{e.sounds.join(' ')}</button>{/each}
-          </nav>
-        {/if}
         <p class="summary"><SoundHint text={stage.goal} /></p>
         {#if stage.intro}<p class="intro"><SoundHint text={stage.intro} /></p>{/if}
-        <div class="legend"><SoundLegend /></div>
         <MouthSketches sketches={stageSketches(file!, stage)} />
         <ul class="sounds">
           {#each entries as s, i (s.sounds.join(' '))}
@@ -334,22 +349,32 @@
           {/each}
         </ul>
         {#if stage.tip}<p class="tip"><SoundHint text={stage.tip} /></p>{/if}
-        {#if mimic.length}<SyllableMimic items={mimic} />{/if}
+        {#if mimic.length && micSupported()}
+          <!-- freiwillig: eine eingeklappte Zeile -->
+          <div class="mimic-row">
+            <button class="mimic-toggle" aria-expanded={mimicOpen} onclick={() => (mimicOpen = !mimicOpen)}>
+              <Icon name="mic" size={20} />
+              <span class="grow">Selbst sprechen <span class="muted small">freiwillig</span></span>
+              <span class="chev" class:up={mimicOpen} aria-hidden="true"><Icon name="chevron" size={16} /></span>
+            </button>
+            {#if mimicOpen}<SyllableMimic items={mimic} heading={false} />{/if}
+          </div>
+        {/if}
         {#if tooFew}
           <p class="notice" role="status">Für diese Etappe fehlen noch Aufnahmen. Die Hörübung kommt, sobald die Töne da sind.</p>
         {/if}
       </div>
       <div class="dock bottom">
         <div class="dock-inner">
-          <button class="btn primary" onclick={startDrill}>{wasDone ? 'Noch einmal üben' : 'Üben'} <kbd class="key">↵</kbd></button>
+          <button class="btn primary" onclick={startDrill}>{wasDone ? 'Noch einmal üben' : 'Üben'}{#if roundCount}{` · ${roundCount} Aufgaben`}{/if} <kbd class="key">↵</kbd></button>
         </div>
       </div>
     {:else if phase === 'done' && run}
       <div class="done">
         <span class="done-check" aria-hidden="true"><Icon name="check" size={30} stroke={3} /></span>
-        <h1>Etappe geschafft</h1>
-        <p class="stage-title">{stage.title}</p>
-        <p class="muted">Beim ersten Versuch richtig: {run.firstRight} von {run.total}</p>
+        <!-- Ergebnis in einer Zeile, darunter groß die nächste Etappe und klein „Zur Liste“ (UI-Plan vom 7.12.2026) -->
+        <h1>{stage.title}</h1>
+        <p class="muted">Geschafft: {run.firstRight} von {run.total} beim ersten Mal richtig</p>
         {#if missed.length}
           <div class="missed">
             <p class="muted small">Noch einmal anhören</p>
@@ -366,13 +391,13 @@
       </div>
       <div class="dock bottom">
         <div class="dock-inner">
-          <button class="btn" onclick={startDrill}>Noch eine Runde</button>
           {#if after}
+            <button class="btn ghost to-list" onclick={leave}>Zur Liste</button>
             <button class="btn primary next-stage" onclick={() => go(`/pinyin/etappe?id=${after.id}`, { replace: true })}
               ><span class="ns-kicker">Nächste Etappe</span><span class="ns-title">{after.title}</span></button
             >
           {:else}
-            <button class="btn primary" onclick={leave}>Fertig</button>
+            <button class="btn primary" onclick={leave}>Zur Liste</button>
           {/if}
         </div>
       </div>
@@ -387,7 +412,7 @@
               </p>
               <div class="prompt">
                 <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSyllable(item!.say)} active={audio.playing === `p:${item.say}`} />
-                {#if stage.goal && item.kind !== 'dictate'}
+                {#if showHint}
                   <p class="ex-hint">
                     {#each drillSketches as k (k.id)}<img src={sketchUrl(k.id, import.meta.env.BASE_URL)} alt="" />{/each}
                     <span><SoundHint text={stage.goal} /></span>
@@ -459,20 +484,27 @@
   {#if phase === 'drill' && chosen && item}
     <FeedbackSheet
       tone={correct ? 'good' : 'bad'}
-      title={correct ? 'Richtig!' : item.kind === 'listen' ? `Das war ${show(item.say)}.` : `Richtig geschrieben: ${show(item.say)}`}
+      title={correct ? 'Richtig!' : item.kind === 'listen' ? `Das war ${show(item.say)}.` : item.kind === 'dictate' ? 'Nicht ganz.' : `Richtig geschrieben: ${show(item.say)}`}
       onnext={next}
     >
       {#if item.kind === 'dictate' && !correct}
         {@const cmp = compareDictation(chosen, item.say)}
-        <p class="fb-diff" aria-label="Du hast {shownTyped(chosen)} geschrieben.">
-          <span class="d-part"
-            ><span class="d-label">Anlaut</span>{#each cmp.initial as piece, i (i)}<span class="d-{piece.kind}">{piece.text}</span>{:else}<span class="d-ok">–</span>{/each}</span
+        {@const pieces = [...cmp.initial, ...cmp.final]}
+        <!-- Gegenüberstellung statt Legende (UI-Plan vom 7.12.2026): was du geschrieben hast, was richtig ist; nur der
+             abweichende Teil ist farbig -->
+        <p class="fb-vs">
+          <span class="vs"
+            ><span class="vs-l">Du</span><span class="vs-py"
+              >{#each pieces as piece, i (i)}{#if piece.kind === 'ok'}{piece.text}{:else if piece.kind === 'extra'}<span class="d-bad">{piece.text}</span>{/if}{/each}</span
+            ></span
           >
-          <span class="d-part"
-            ><span class="d-label">Auslaut</span>{#each cmp.final as piece, i (i)}<span class="d-{piece.kind}">{piece.text}</span>{/each}</span
+          <span class="vs-dot" aria-hidden="true">·</span>
+          <span class="vs"
+            ><span class="vs-l">Richtig</span><span class="vs-py"
+              >{#each pieces as piece, i (i)}{#if piece.kind === 'ok'}{piece.text}{:else if piece.kind === 'missing'}<span class="d-good">{piece.text}</span>{/if}{/each}</span
+            ></span
           >
         </p>
-        <p class="fb-note small-note">Grün stimmt, durchgestrichen war zu viel, unterstrichen fehlte.</p>
         {#if note}<p class="fb-note">{note}</p>{/if}
       {/if}
       {#if item.kind === 'listen' && !correct}
@@ -662,36 +694,66 @@
     margin: 0 0 14px;
     line-height: 1.5;
   }
-  .legend {
-    margin: 0 2px 8px;
-  }
-  /* alle Laute in einer Liste, getrennt durch feine Linien */
-  .sound-bar {
-    position: sticky;
-    top: 0;
-    z-index: 2;
+  /* die Laute als Titel: jeder springt zu seiner Erklärung */
+  .sound-title {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
-    margin: 0 -4px 10px;
-    padding: 6px 4px 8px;
-    background: var(--bg);
+    gap: 2px 10px;
+    margin-left: -8px !important;
   }
-  .sb {
+  .st {
     min-width: 40px;
-    min-height: 36px;
-    padding: 2px 10px;
+    min-height: 44px;
+    padding: 0 8px;
+    border: none;
     border-radius: 10px;
-    border: 1px solid var(--line);
-    background: var(--surface);
-    color: var(--accent);
+    background: none;
+    color: var(--ink);
     font: inherit;
+    font-size: 1.6rem;
     font-weight: 750;
+    word-spacing: 0.12em;
     cursor: pointer;
     touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .st:active {
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  /* „Selbst sprechen“: eine eingeklappte Zeile */
+  .mimic-row {
+    margin-top: 4px;
+    border-radius: 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .mimic-row :global(.mimic) {
+    margin-top: 0;
+    border: none;
+    background: none;
+    padding-top: 0;
+  }
+  .mimic-toggle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 0 14px;
+    border: none;
+    background: none;
+    color: var(--ink);
+    font: inherit;
+    font-weight: 650;
+    text-align: left;
+    cursor: pointer;
+  }
+  .mimic-toggle .grow {
+    flex: 1;
   }
   .sound {
-    scroll-margin-top: 64px;
+    scroll-margin-top: 12px;
   }
   .sounds {
     list-style: none;
@@ -858,41 +920,36 @@
   .fields.bad {
     animation: answer-shake 0.3s ease-in-out;
   }
-  /* Rückmeldung: Buchstabe für Buchstabe */
-  .fb-diff {
+  /* Rückmeldung im Diktat: „Du · Richtig“, nur der abweichende Teil farbig */
+  .fb-vs {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px 18px;
+    align-items: baseline;
+    gap: 4px 12px;
     margin: 6px 0 0;
+  }
+  .vs {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .vs-l {
+    font-size: 0.85rem;
+    font-weight: 650;
+    color: var(--muted);
+  }
+  .vs-py {
     font-size: 1.5rem;
     font-weight: 700;
   }
-  .d-part {
-    display: inline-flex;
-    align-items: baseline;
-  }
-  .d-label {
-    margin-right: 8px;
-    font-size: 0.75rem;
-    font-weight: 750;
+  .vs-dot {
     color: var(--muted);
   }
-  .d-ok {
-    color: var(--good);
-  }
-  .d-missing {
-    color: var(--ink);
-    text-decoration: underline 3px var(--hint);
-    text-underline-offset: 4px;
-  }
-  .d-extra {
+  .d-bad {
     color: var(--bad);
-    text-decoration: line-through 2px;
-    opacity: 0.8;
   }
-  .small-note {
-    font-size: 0.8rem !important;
-    color: var(--muted);
+  .d-good {
+    color: var(--good);
   }
   .t-py {
     font-size: 2rem;
@@ -910,9 +967,6 @@
     50% {
       opacity: 0;
     }
-  }
-  .placeholder {
-    color: var(--muted);
   }
   /* hält den Platz unter der festen Tastatur frei */
   .kb-space {
@@ -980,10 +1034,9 @@
   .done h1 {
     margin: 0;
   }
-  .stage-title {
-    margin-top: -8px !important;
-    font-size: 1.1rem;
-    font-weight: 600;
+  /* „Zur Liste“ klein neben der großen Taste zur nächsten Etappe */
+  .to-list {
+    flex: 0 0 auto;
     color: var(--muted);
   }
   .missed {

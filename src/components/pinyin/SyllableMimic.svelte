@@ -14,7 +14,14 @@
   import { trackPitch } from '../../lib/speech/pitch'
   import { clipAndGain } from '../../lib/speech/trial'
 
-  let { items }: { items: readonly { sound: string; key: string }[] } = $props()
+  let {
+    items,
+    heading = true,
+  }: {
+    items: readonly { sound: string; key: string }[]
+    /** eigene Überschrift „Selbst sprechen“ (aus, wenn eine aufklappbare Zeile sie schon trägt) */
+    heading?: boolean
+  } = $props()
 
   const supported = micSupported()
   let index = $state(0)
@@ -92,7 +99,7 @@
 
 {#if supported && item}
   <section class="mimic">
-    <h2>Selbst sprechen</h2>
+    {#if heading}<h2>Selbst sprechen</h2>{/if}
     <p class="muted small lead">Hör zu und sprich nach. Danach hörst du die Vorlage und dich direkt hintereinander.</p>
 
     <div class="syllable">

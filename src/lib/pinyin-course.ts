@@ -387,6 +387,30 @@ export function contrastSounds(stage: Pick<PinyinStage, 'sounds'>, focus: Pinyin
 }
 
 /**
+ * Passt das Ziel der Etappe (`goal`) als Hinweis zur Aufgabe? Nur, wenn es jeden Laut nennt ({…}), in dem sich die
+ * Silben zur Wahl unterscheiden (UI-Plan vom 7.12.2026: „Der Hauch unterscheidet b von p“ hilft bei mǎn oder fǎn nicht).
+ * In den Anlaut-Etappen zählt der Anlaut, in den Auslaut-Etappen der Auslaut („{-ng}“ nennt alle auf -ng); in den
+ * Schreib-Etappen passt es immer.
+ */
+export function hintFits(goal: string, focus: PinyinFocus, options: readonly string[]): boolean {
+  if (focus === 'spelling') return true
+  const tokens = [...goal.matchAll(/\{([^}]+)\}/g)].map((m) => m[1].replace(/ü/g, 'v'))
+  const named = new Set(tokens.filter((t) => !t.startsWith('-')))
+  /** „{-n}“, „{-ng}“: alle Auslaute mit diesem Ende */
+  const ends = tokens.filter((t) => t.startsWith('-')).map((t) => t.slice(1))
+  const parts = new Set<string>()
+  for (const key of options) {
+    const syl = splitSyllableKey(key)?.syllable
+    if (!syl) return false
+    const cell = cellOf(syl)
+    const part = focus === 'initial' ? cell.initial : (TABLE_FINALS.find((f) => f.id === cell.final)?.label ?? cell.final)
+    parts.add(part.replace(/ü/g, 'v'))
+  }
+  if (parts.size < 2) return false
+  return [...parts].every((x) => named.has(x) || (focus === 'final' && ends.some((e) => x.endsWith(e))))
+}
+
+/**
  * Stand eines kurzen Pfads auf seiner Kachel unter „Üben“, immer im selben Stil (UI-Plan vom 7.12.2026): vor dem Start,
  * was einen erwartet („9 Etappen“), danach der Stand („3 von 9“, „Alle 9 geschafft“). `next` ist die Etappe, zu der
  * „Weiter“ auf der Kachel führt (nur, wenn begonnen und noch nicht fertig); `share` füllt den dünnen Balken.

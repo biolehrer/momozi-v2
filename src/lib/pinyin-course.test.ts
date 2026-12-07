@@ -15,6 +15,7 @@ import {
   missedSyllables,
   nextStage,
   pathLine,
+  hintFits,
   runFinished,
   runItem,
   runProgress,
@@ -323,5 +324,24 @@ describe('Lautliste', () => {
   })
   it('lässt einen einzelnen solchen Laut stehen', () => {
     expect(soundEntries([{ sound: 'm', text: 'Wie im Deutschen', examples: ['ma3'] }])).toHaveLength(1)
+  })
+})
+
+describe('Hinweis in der Runde', () => {
+  const goal = 'Der Hauch unterscheidet {b} von {p} und {d} von {t}.'
+  it('zeigt das Ziel nur, wenn es die Laute der Antworten nennt', () => {
+    expect(hintFits(goal, 'initial', ['ba1', 'pa1'])).toBe(true)
+    expect(hintFits(goal, 'initial', ['man3', 'fan3'])).toBe(false)
+    expect(hintFits(goal, 'initial', ['ba1', 'pa1', 'ma1'])).toBe(false)
+  })
+  it('vergleicht bei Auslauten die Auslaute, {-n} für alle auf -n, ü wie v', () => {
+    const fin = '{-n} endet vorn, {-ng} hinten; Vorsicht bei {ü}.'
+    expect(hintFits(fin, 'final', ['ban1', 'bang1'])).toBe(true)
+    expect(hintFits(fin, 'final', ['ba1', 'bo1'])).toBe(false)
+    expect(hintFits('{an} oder {ang}?', 'final', ['ban1', 'bang1'])).toBe(true)
+    expect(hintFits('{u} oder {ü}?', 'final', ['lu4', 'lv4'])).toBe(true)
+  })
+  it('passt in Schreib-Etappen immer', () => {
+    expect(hintFits('Silben ohne Anlaut bekommen {y} oder {w}.', 'spelling', ['yi1', 'wu1'])).toBe(true)
   })
 })
