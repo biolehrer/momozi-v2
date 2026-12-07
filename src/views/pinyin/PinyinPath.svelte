@@ -11,8 +11,18 @@
   import { PATH_SEALS, type PinyinFile } from '../../lib/pinyin-course'
   import { loadPinyinProgress, pinyinProgress } from '../../lib/pinyin-progress.svelte'
   import { go } from '../../lib/router.svelte'
+  import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
 
   let { file }: { file: PinyinFile } = $props()
+
+  // Erstes Öffnen: Momo erklärt kurz, was der Pfad bringt (lib/momo/hints.ts), sobald der Lernstand steht; nichts
+  // bleibt scharf.
+  let ready = $state(false)
+  void loadPinyinProgress().then(() => (ready = true))
+  $effect(() => {
+    if (!ready || !momoWants('pinyinpfad')) return
+    return queueMomo(['pinyinpfad'])
+  })
 </script>
 
 <StagePath

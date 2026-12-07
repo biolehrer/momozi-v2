@@ -205,6 +205,28 @@
           "text": "Jetzt suchst du auch im freien Wörterbuch HanDeDict. Seine Treffer stehen mit „ungeprüft“ unter den geprüften Wörtern: Bedeutung und Pinyin hat dort niemand von Hand geprüft, im Zweifel lieber gegenprüfen. Eine Aussprache gibt es für sie nicht, darum fehlt der Lautsprecher. Schreiben üben kannst du sie trotzdem in einem eigenen Deck. Die HSK-Wörter und die Zusatzwörter aus den Lektionen sind geprüft und vertont."
         }
       ]
+    },
+    {
+      "id": "pinyinpfad",
+      "where": "Erstes Öffnen von „Pinyin“ (Reiter „Etappen“), sobald der Lernstand geladen ist. Nichts bleibt scharf.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Pinyin in Etappen",
+          "text": "Pinyin ist die Lautschrift für Chinesisch. Hier lernst du in kurzen Etappen, wie Anlaute und Auslaute klingen und wie man sie schreibt: erst lesen und anhören, dann selbst sprechen, dann eine kurze Runde. Unter „Tabelle“ kannst du jede Silbe anhören."
+        }
+      ]
+    },
+    {
+      "id": "toenepfad",
+      "where": "Erstes Öffnen von „Töne“ (Reiter „Etappen“), sobald der Lernstand geladen ist. Nichts bleibt scharf.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Töne in Etappen",
+          "text": "Im Chinesischen hat jede Silbe einen Ton, und er verändert die Bedeutung. Hier lernst du die vier Töne und den leichten Ton Schritt für Schritt: hören, unterscheiden, selbst sprechen. Verwechselst du zwei Töne oft, steht oben eine kurze Runde nur mit diesen beiden."
+        }
+      ]
     }
   ]
 }

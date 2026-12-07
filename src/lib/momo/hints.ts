@@ -31,8 +31,11 @@
 //                 Abfrage kommen und dass fehlerfreies Schreiben Töne und Pinyin seltener macht
 //   woerterbuch   Suche unter „Zeichen üben“: Schalter „Auch im Wörterbuch suchen“ zum ersten Mal eingeschaltet;
 //                 Treffer aus HanDeDict sind ungeprüft und haben keine Aussprache
-// Bei den Hinweisen unter „Zeichen üben“ (schreiben, zeichen, zeichenueben, bewerten, woerterbuch) bleibt nichts scharf, der ganze
-// Hintergrund ist unscharf.
+//   pinyinpfad    erstes Öffnen von „Pinyin üben“ (Reiter „Lernen“): was die Etappen bringen, Tabelle zum Anhören
+//   toenepfad     erstes Öffnen von „Töne“ (Reiter „Lernen“): Ton ändert die Bedeutung, Etappen, gezielte Runde bei
+//                 Verwechslungen
+// Bei den Hinweisen unter „Zeichen üben“ (schreiben, zeichen, zeichenueben, bewerten, woerterbuch) und auf den Pfaden
+// von Pinyin und Tönen (pinyinpfad, toenepfad) bleibt nichts scharf, der ganze Hintergrund ist unscharf.
 // Jeder Hinweis kommt bei seinem ersten Anlass, in einer Lektionsrunde also auch mehrere (Lesson.svelte), aber nie zwei
 // auf einmal und nie mitten in eine Antwort: Er kommt, wenn eine Übung erscheint. Früher kam in einer Runde höchstens
 // einer, und Sprechen und Pinyin ließen der ersten Grammatikkarte und Lena den Vortritt; so rutschte die Erklärung der
@@ -66,6 +69,8 @@ export const MOMO_HINTS = [
   'zeichenueben',
   'bewerten',
   'woerterbuch',
+  'pinyinpfad',
+  'toenepfad',
 ] as const
 
 export type MomoHintId = (typeof MOMO_HINTS)[number]
