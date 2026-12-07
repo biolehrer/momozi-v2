@@ -26,6 +26,7 @@ import { MASTERY_SIZE, MASTERY_WORDS } from '../mastery.ts'
 import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
+import { compareGroups, type UsageIndex } from '../word-usage.ts'
 import { sentenceIndex, type CourseSentences } from './distractors.ts'
 import { itemsOf, type Exercise } from './exercises.ts'
 import {
@@ -55,6 +56,10 @@ export interface CourseIndex {
   names?: ReadonlySet<string>
   /** weitere Übungssätze je Grammatikregel (content/hskN/grammar-practice.json, nur mit Prüfvermerk) */
   practice?: ReadonlyMap<string, readonly string[]>
+  /** Gebrauch und Wortgruppen (content/hskN/word-usage.json): Einschübe „Unterschied“ nach neuen Wörtern */
+  usage?: UsageIndex
+  /** Reihenfolge, in der der Pfad die Wörter vorstellt (introOrder), für die Einschübe */
+  wordOrder?: ReadonlyMap<string, number>
 }
 
 /** Welche Aufnahmen es gibt (lib/audio.svelte.ts) */
@@ -183,6 +188,7 @@ function context(
     tilePool: [...first.filter((k) => known.has(k) && !isName(k)), ...knownList.filter((k) => !first.includes(k)).reverse()],
     sentencePool: sentences,
     splitTiles: () => (split = !split),
+    ...(c.usage && c.wordOrder ? { compare: (k: string) => compareGroups(k, c.usage!, c.wordOrder!) } : {}),
     course: courseSentences(c),
     rng,
   }

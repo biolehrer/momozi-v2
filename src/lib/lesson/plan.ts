@@ -41,6 +41,11 @@ export interface PlanContext {
   word: (key: string) => Word | undefined
   sentence: (id: string) => Sentence | undefined
   grammar: (id: string) => GrammarPoint | undefined
+  /**
+   * Gruppen mit gleicher deutscher Bedeutung, zu denen nach dem Wort ein Einschub „Unterschied“ kommt
+   * (lib/word-usage.ts, compareGroups). Fehlt es, gibt es keine Einschübe.
+   */
+  compare?: (key: string) => string[]
   /** gibt es eine Aufnahme für das Wort? */
   wordAudio: (key: string) => boolean
   /** Personenname? Namen werden nicht als Wort abgefragt */
@@ -109,6 +114,9 @@ export const SECONDS: Readonly<Record<ExerciseKind, number>> = {
   'word-choice': 7,
   pairs: 25,
   grammar: 45,
+  // Einschub „Unterschied“ (etwa eine halbe Minute): zählt nicht zur Richtzeit, damit er den Teil nicht um Abwandlungen
+  // und Wiederholung bringt; ein Teil mit Einschub dauert so etwas länger (HSK 1: 75 Einschübe in 63 Teilen)
+  usage: 0,
   build: 20,
   translate: 12,
   gap: 12,
@@ -745,6 +753,11 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
   const quizWords = words.filter((k) => !ctx.isName(k))
   const pairs = pairsOf([...quizWords, ...shuffle(ctx.tilePool.filter((k) => !words.includes(k)), ctx.rng)], ctx)
   if (pairs && quizWords.length >= 2) intro.push(pairs)
+  // 2a. Einschub „Unterschied“, wenn ein neues Wort einem bekannten auf Deutsch gleicht (对不起, jetzt 不好意思): je
+  //     Gruppe einer, nach ihrem letzten neuen Wort des Teils (er zeigt dann alle bekannten Wörter der Gruppe)
+  const compare = new Map<string, string>()
+  for (const k of words) for (const id of ctx.compare?.(k) ?? []) compare.set(id, k)
+  for (const [group, key] of compare) intro.push({ kind: 'usage', group, key })
 
   // 3. Grammatik: jeder Punkt mit seinen Lernsätzen, gleich selbst gebaut (nach der Übersetzung, Wörter ganz), aber
   //    höchstens MAX_PRODUCE_RUN am Stück: Weitere Lernsätze baut man sicher im Übungsblock, zwischen Übungen zum

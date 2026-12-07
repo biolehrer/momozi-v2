@@ -34,6 +34,7 @@ import type { Exercise } from '../../src/lib/lesson/exercises.ts'
 import { canBuild, MAX_PRODUCE_RUN, secondsOf } from '../../src/lib/lesson/plan.ts'
 import { planForGrammar, planForLesson, planForTraining, type AudioCheck, type CourseIndex, type LessonRound } from '../../src/lib/lesson/setup.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
+import { introOrder, usageIndex, type WordUsageFile } from '../../src/lib/word-usage.ts'
 import type { Problems } from './rules.ts'
 
 /** so viele Startwerte je Runde: Die Planung mischt, Satzbau soll bei jedem früh kommen */
@@ -51,8 +52,8 @@ export interface CourseFiles {
   hsk: ReadonlyMap<string, { word: Word; level: number }>
   /** content/extra-words.json */
   extra?: ExtraWordsFile
-  /** je Stufe: content/hskN/lessons.json, sentences.json, grammar.json, grammar-practice.json */
-  levels: readonly { lessons?: LessonFile; sentences?: SentenceFile; grammar?: GrammarFile; practice?: GrammarPracticeFile }[]
+  /** je Stufe: content/hskN/lessons.json, sentences.json, grammar.json, grammar-practice.json, word-usage.json */
+  levels: readonly { lessons?: LessonFile; sentences?: SentenceFile; grammar?: GrammarFile; practice?: GrammarPracticeFile; usage?: WordUsageFile }[]
 }
 
 /** Lernpfad, wie die App ihn lädt: nur geprüfte Lektionen, Grammatik und Zusatzwörter */
@@ -80,7 +81,10 @@ export function courseIndex(files: CourseFiles): CourseIndex & { lessonFiles: Le
     for (const g of l.grammar?.grammar ?? []) if (isReviewed(g.reviewed)) grammar.set(g.id, g)
   }
   const practice = practiceByGrammar(files.levels.map((l) => l.practice))
-  return { path: buildPath(lessonFiles), words, sentences, grammar, practice, levelWords, names, lessonFiles }
+  const path = buildPath(lessonFiles)
+  // Einschübe „Unterschied“ nach neuen Wörtern, wie die App sie plant (nur geprüfte Dateien)
+  const usage = usageIndex(files.levels.flatMap((l) => (l.usage && isReviewed(l.usage.reviewed) ? [l.usage] : [])))
+  return { path, words, sentences, grammar, practice, levelWords, names, usage, wordOrder: introOrder(path), lessonFiles }
 }
 
 /** Problem einer Runde, sonst null: kein Satzbau oder der erste zu spät */
