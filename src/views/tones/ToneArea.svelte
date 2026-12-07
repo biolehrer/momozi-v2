@@ -22,7 +22,7 @@
   import TonePath from './TonePath.svelte'
 
   const TABS = [
-    { path: '/toene', label: 'Lernen' },
+    { path: '/toene', label: 'Etappen' },
     { path: '/toene/uebersicht', label: 'Übersicht' },
   ]
 

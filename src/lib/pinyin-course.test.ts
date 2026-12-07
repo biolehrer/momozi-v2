@@ -12,7 +12,9 @@ import {
   emptyProgress,
   markStage,
   mimicSyllables,
+  missedSyllables,
   nextStage,
+  pathLine,
   runFinished,
   runItem,
   runProgress,
@@ -266,5 +268,29 @@ describe('Merksatz nach Verwechslung', () => {
   })
   it('gibt in Schreib-Etappen keinen Merksatz', () => {
     expect(contrastSounds({ sounds }, 'spelling', ['bao1', 'pao1'])).toEqual([])
+  })
+})
+
+describe('Abschluss einer Runde', () => {
+  it('nennt die beim ersten Versuch falschen Silben einmal', () => {
+    let r = startRun([
+      { say: 'ba1', options: ['ba1', 'pa1'], kind: 'listen' },
+      { say: 'pa1', options: ['ba1', 'pa1'], kind: 'listen' },
+    ])
+    r = answerRun(r, false)
+    r = answerRun(r, true)
+    r = answerRun(r, false)
+    expect(missedSyllables(r)).toEqual(['ba1'])
+  })
+})
+
+describe('Stand auf der Kachel', () => {
+  it('schweigt vor der ersten Etappe, nennt dann Stand und nächste Etappe', () => {
+    expect(pathLine(file, emptyProgress())).toBeNull()
+    const p = markStage(emptyProgress(), 'bp', 1, 1)
+    expect(pathLine(file, p)).toBe('1 von 4 · Nächste: b p')
+    let all = emptyProgress()
+    for (const s of allStages(file)) all = markStage(all, s.id, 1, 1)
+    expect(pathLine(file, all)).toBe('Alle 4 Etappen geschafft')
   })
 })

@@ -58,6 +58,8 @@
   } from '../lib/tone-pairs'
   import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions, toneProgress } from '../lib/tone-progress.svelte'
   import RollSeal from '../components/RollSeal.svelte'
+  import StageStamp from '../components/stages/StageStamp.svelte'
+  import { staffLevel, staffTone } from '../lib/stage-art'
   import { stampCue } from '../lib/cues'
   import { confusionRound, parsePair, topConfusion, type ToneAnswer } from '../lib/tone-confusions'
   import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tone-stages'
@@ -72,6 +74,8 @@
   /** Etappe unter „Töne“, deren Runde das ist (sonst die freie Übung aus der Übersicht) */
   const stage = allStages({ units }).find((s) => s.id === route.query.get('etappe'))
   const after = stage ? stageAfter({ units }, stage.id) : undefined
+  /** Farbe des Stempels: die Tonfarbe der Etappe auf der Tonleiter (lib/stage-art.ts) */
+  const stampColor = stage ? `var(--tone${staffTone(staffLevel(allStages({ units }).findIndex((s) => s.id === stage.id)))})` : undefined
   /** gezielte Runde zu zwei oft verwechselten Tönen (#/toene-ueben?verwechslung=2-3): nur Einsilber dieser Töne, nur sie zur Wahl */
   const confusion = stage ? null : parsePair(route.query.get('verwechslung'))
   const kind: ToneDrillKind = stage?.drill ?? (route.query.get('art') === 'paare' && !confusion ? 'pairs' : 'tones')
@@ -327,9 +331,13 @@
           <span class="path-seal"><RollSeal hanzi={PATH_SEALS.tones.hanzi} sealed fresh /></span>
           <h1>Töne geschafft!</h1>
           <p class="muted">Alle Etappen sind abgehakt. Das Siegel steht jetzt am Ende des Pfads.</p>
+        {:else if stage}
+          <StageStamp glyph={stage.glyph} color={stampColor} />
+          <h1>Etappe geschafft!</h1>
+          <p class="stage-title">{stage.title}</p>
         {:else}
           <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
-          <h1>{stage ? 'Etappe geschafft!' : 'Runde geschafft!'}</h1>
+          <h1>Runde geschafft!</h1>
         {/if}
         <p class="muted">Beim ersten Versuch richtig: {drill.firstRight} von {drill.total}</p>
         <div class="scores">
@@ -370,7 +378,9 @@
           {#if stage}
             <button class="btn" onclick={newRound}>Noch eine Runde</button>
             {#if after}
-              <button class="btn primary" onclick={() => go(`/toene/etappe?id=${after.id}`, { replace: true })}>Nächste Etappe</button>
+              <button class="btn primary next-stage" onclick={() => go(`/toene/etappe?id=${after.id}`, { replace: true })}
+                ><span class="ns-kicker">Nächste Etappe</span><span class="ns-title">{after.title}</span></button
+              >
             {:else}
               <button class="btn primary" onclick={leave}>Fertig</button>
             {/if}
@@ -797,6 +807,26 @@
   }
   .done h1 {
     margin: 0;
+  }
+  .stage-title {
+    margin-top: -8px !important;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  /* große Taste zur nächsten Etappe mit ihrem Namen */
+  .next-stage {
+    flex-direction: column;
+    gap: 0;
+    line-height: 1.2;
+  }
+  .ns-kicker {
+    font-size: 0.75rem;
+    font-weight: 650;
+    opacity: 0.85;
+  }
+  .ns-title {
+    font-weight: 750;
   }
   .done p {
     margin: 0;

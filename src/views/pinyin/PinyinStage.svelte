@@ -26,6 +26,7 @@
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
   import SyllableMimic from '../../components/pinyin/SyllableMimic.svelte'
   import MouthSketches from '../../components/pinyin/MouthSketches.svelte'
+  import StageStamp from '../../components/stages/StageStamp.svelte'
   import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio, syllableQuality } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import { stampCue } from '../../lib/cues'
@@ -40,6 +41,7 @@
     dictationNote,
     drillItems,
     mimicSyllables,
+    missedSyllables,
     MIN_ROUND,
     PATH_SEALS,
     ROUND_SIZE,
@@ -260,6 +262,8 @@
   const contrast = $derived(
     item?.kind === 'listen' && chosen && !correct && stage && unit ? contrastSounds(stage, unit.focus, [item.say, chosen]) : [],
   )
+  /** im Abschluss: Silben, die beim ersten Versuch falsch waren */
+  const missed = $derived(phase === 'done' && run ? missedSyllables(run).slice(0, 6) : [])
   /** kleine Mundskizzen neben dem Hinweis in der Runde */
   const drillSketches = $derived(file && stage ? stageSketches(file, stage).slice(0, 2) : [])
   /** getippt, mit ü statt v */
@@ -268,7 +272,7 @@
 
 <svelte:window {onkeydown} />
 
-<svelte:head><title>{stage ? `${stage.title} – Pinyin üben` : 'Pinyin üben'} – Momozì 2</title></svelte:head>
+<svelte:head><title>{stage ? `${stage.title} – Pinyin` : 'Pinyin'} – Momozì 2</title></svelte:head>
 
 <div class="stage" class:ex-page={phase === 'drill'}>
   <div class="top">
@@ -337,10 +341,17 @@
           <h1>Pinyin geschafft!</h1>
           <p class="muted">Alle Etappen sind abgehakt. Das Siegel steht jetzt am Ende des Pfads.</p>
         {:else}
-          <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
+          <StageStamp glyph={stage.glyph} color={unit?.focus === 'initial' ? 'var(--initial-c)' : unit?.focus === 'final' ? 'var(--final-c)' : 'var(--seal)'} />
           <h1>Etappe geschafft!</h1>
+          <p class="stage-title">{stage.title}</p>
         {/if}
         <p class="muted">Beim ersten Versuch richtig: {run.firstRight} von {run.total}</p>
+        {#if missed.length}
+          <div class="missed">
+            <p class="muted small">Noch einmal anhören</p>
+            <div class="chips">{#each missed as k (k)}<SyllableChip key={k} />{/each}</div>
+          </div>
+        {/if}
         <!-- die Serie nur, wenn sie mit dieser Runde gewachsen ist (erste Übung des Tages) -->
         {#if streakStarted}
           <div class="streak ignite streak-pop" style="--pop-delay: 0.45s">
@@ -353,7 +364,9 @@
         <div class="dock-inner">
           <button class="btn" onclick={startDrill}>Noch eine Runde</button>
           {#if after}
-            <button class="btn primary" onclick={() => go(`/pinyin/etappe?id=${after.id}`, { replace: true })}>Nächste Etappe</button>
+            <button class="btn primary next-stage" onclick={() => go(`/pinyin/etappe?id=${after.id}`, { replace: true })}
+              ><span class="ns-kicker">Nächste Etappe</span><span class="ns-title">{after.title}</span></button
+            >
           {:else}
             <button class="btn primary" onclick={leave}>Fertig</button>
           {/if}
@@ -837,43 +850,41 @@
   .done h1 {
     margin: 0;
   }
+  .stage-title {
+    margin-top: -8px !important;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .missed {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .missed .chips {
+    justify-content: center;
+  }
+  /* große Taste zur nächsten Etappe mit ihrem Namen */
+  .next-stage {
+    flex-direction: column;
+    gap: 0;
+    line-height: 1.2;
+  }
+  .ns-kicker {
+    font-size: 0.75rem;
+    font-weight: 650;
+    opacity: 0.85;
+  }
+  .ns-title {
+    font-weight: 750;
+  }
   .done p {
     margin: 0;
-  }
-  /* Siegel wie am Ende einer Lektion (components/lesson/Done.svelte) */
-  .seal {
-    width: 116px;
-    height: 116px;
-    border-radius: 22px;
-    background: var(--seal);
-    color: var(--seal-ink);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow:
-      inset 0 0 0 5px rgb(255 255 255 / 0.18),
-      0 10px 30px rgb(184 67 44 / 0.3);
-    transform: rotate(-4deg);
-    animation: stamp 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
   }
   .path-seal {
     width: 124px;
     height: 124px;
-  }
-  .seal span {
-    font-family: var(--font-zh);
-    font-size: 76px;
-    line-height: 1;
-  }
-  @keyframes stamp {
-    from {
-      opacity: 0;
-      transform: scale(1.7) rotate(-14deg);
-    }
-    70% {
-      opacity: 1;
-      transform: scale(0.94) rotate(-3deg);
-    }
   }
   .streak {
     display: flex;

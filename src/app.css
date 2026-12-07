@@ -34,6 +34,9 @@
   --mark: rgb(232 160 40 / 0.3);
   /* Wörterbuch-Treffer (nicht von Hand geprüft) in der Suche */
   --dict: #2f6b8a;
+  /* Anlaut und Auslaut einer Pinyin-Silbe (Silbentafel unter „Pinyin“, components/stages/SyllableBoard.svelte) */
+  --initial-c: #a35f0f;
+  --final-c: #1b6b8f;
   --dict-soft: #e4edf1;
   /* Verweise; XP (Balken, Fortschritt der Stufe) */
   --link: #2f6b8a;
@@ -154,6 +157,10 @@
     --hint: #e8b04f;
     --mark: rgb(232 176 79 / 0.3);
     --dict: #7db3d0;
+  --initial-c: #e6a64c;
+  --final-c: #5cb8e2;
+    --initial-c: #e6a64c;
+    --final-c: #5cb8e2;
     --dict-soft: #172630;
     --link: #7db3d0;
     --xp: #e2a944;

@@ -239,6 +239,11 @@ export function answerRun(r: PinyinRun, correct: boolean): PinyinRun {
   return next
 }
 
+/** Silben, die in dieser Runde beim ersten Versuch falsch waren (für den Abschluss), ohne Doppelte */
+export function missedSyllables(r: PinyinRun): string[] {
+  return [...new Set(r.missed.map((at) => r.queue[at]?.say).filter((k): k is string => !!k))]
+}
+
 /** Lernstand des Bereichs (gespeichert unter meta „pinyin“): je geschaffter Etappe wann und wie gut */
 export interface PinyinProgress {
   stages: Record<string, { at: number; best: number }>
@@ -335,6 +340,18 @@ export function contrastSounds(stage: Pick<PinyinStage, 'sounds'>, focus: Pinyin
   }
   if (out.length < 2 || out.every((s) => PLAIN_SOUND.test(s.text.trim()))) return []
   return out
+}
+
+/**
+ * Stand eines kurzen Pfads auf seiner Kachel unter „Üben“: null, solange nichts geschafft ist (dann steht dort, was
+ * der Bereich bietet), sonst „3 von 9 · Nächste: n und ng“ bzw. „Alle 9 Etappen geschafft“.
+ */
+export function pathLine(file: StageFile<{ id: string; title: string }>, p: PinyinProgress): string | null {
+  const done = doneCount(file, p)
+  if (!done) return null
+  const total = allStages(file).length
+  const next = nextStage(file, p)
+  return next ? `${done} von ${total} · Nächste: ${next.title}` : `Alle ${total} Etappen geschafft`
 }
 
 /** Etappe nach `id` im Pfad */
