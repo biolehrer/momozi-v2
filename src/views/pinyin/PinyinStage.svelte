@@ -455,7 +455,7 @@
                       class:bad={chosen === o && o !== item.say}
                       class:dim={!!chosen && o !== item.say && chosen !== o}
                       class:picked={chosen === o}
-                      class:playing={audio.playing === `p:${o}`}
+                      class:playing={!!chosen && audio.playing === `p:${o}`}
                       aria-disabled={!!chosen}
                       onclick={() => (chosen ? listenTo(o) : choose(o))}
                     >
