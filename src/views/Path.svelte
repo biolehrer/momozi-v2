@@ -13,7 +13,7 @@
   // Aussehen (Entscheidung des Nutzers vom 6.12.2026, weg vom Schlangenpfad nach unten): Jede Einheit ist eine quer
   // liegende Rolle mit einer Tuschlandschaft in einem Hauch ihrer Farbe (lib/roll.ts). Man sieht immer nur eine Rolle und
   // wischt sie zur Seite; die Stationen liegen auf einem Weg, der bis zum nächsten Knoten dunkel ist und danach
-  // gepunktet. Momo sitzt auf dem nächsten Knoten, der atmet (ein Lichthof wird langsam größer und kleiner). Am Ende der
+  // gepunktet. Momo sitzt auf dem nächsten Knoten (dort, wo man zuletzt Neues geschafft hat, momoIndex), der atmet (ein Lichthof wird langsam größer und kleiner). Am Ende der
   // Rolle wartet das Siegel der Einheit: das Zeichen, das Momo zum Abschluss schreibt (components/RollSeal.svelte);
   // ein Tipp darauf zeigt die Kurzübersicht der Einheit (lib/syllabus.ts, unitOverview). Den bestandenen Test einer
   // Einheit und den Abschlusstest markiert ein kleiner Stempel 好 (lib/stamp.ts).
@@ -86,7 +86,7 @@
   import { EXAM_MINUTES, examTasks } from '../lib/exam'
   import { canMaster } from '../lib/mastery'
   import { isIconName, type IconName } from '../lib/icons'
-  import { beginnerPhase, currentLevel, levelSummaries, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
+  import { beginnerPhase, currentLevel, frontIndex, levelSummaries, momoIndex, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
   import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
@@ -112,7 +112,17 @@
     return doneLessons()
   })
   /** nach einem Sprung: Stelle der Einheit, zu der man gesprungen ist (davor bleibt alles offen) */
-  const states = $derived(stepStates(data.steps, done, app.settings.unlockAll, unitStart(data.steps, progress.jump)))
+  const jumpStart = $derived(unitStart(data.steps, progress.jump))
+  /** erster offener Schritt hinter dem letzten geschafften: bis hierher ist der Pfad frei und der Weg gegangen */
+  const front = $derived(frontIndex(data.steps, done, jumpStart))
+  /**
+   * Momos Station: dort, wo man zuletzt Neues geschafft hat (auch in Übersprungenem, das man nachholt), nach einem
+   * Sprung in der Einheit, zu der man gesprungen ist; Wiederholungen bewegen ihn nicht (Wunsch des Nutzers vom 7.12.2026)
+   */
+  const momoStation = $derived(
+    momoIndex(data.steps, progress.lessons, done, progress.jumpAt !== undefined ? { start: jumpStart, at: progress.jumpAt } : undefined),
+  )
+  const states = $derived(stepStates(data.steps, done, app.settings.unlockAll, jumpStart, momoStation))
   /** Zustand je Schritt (nach id) */
   const stateOf = $derived(new Map(data.steps.map((s, i) => [s.id, states[i]])))
   const stateIn = (s: PathStep): LessonState => stateOf.get(s.id) ?? 'locked'
@@ -121,12 +131,12 @@
   const totalOf = (s: PathStep) => (isNodeStep(s) ? 1 : partCount(s))
   /** geschaffte Teile eines Schritts */
   const partsOf = (s: PathStep) => partsDone(progress.lessons.get(s.id), totalOf(s))
-  const level = $derived(currentLevel(data.path, done, Math.max(0, unitStart(data.path, progress.jump))))
-  /** Stelle des nächsten Schritts (-1: alles geschafft) */
-  const current = $derived(states.indexOf('current'))
-  const nextStep = $derived<PathStep | undefined>(data.steps[current])
-  /** bis hierher ist man gekommen (nächster Knoten oder letzter geschaffter): der Weg dorthin ist gegangen */
-  const reached = $derived(new Set(data.steps.slice(0, Math.max(states.indexOf('current'), states.lastIndexOf('done')) + 1).map((s) => s.id)))
+  /** nächster Schritt: Momos Station (fehlt: alles geschafft) */
+  const nextStep = $derived<PathStep | undefined>(data.steps[states.indexOf('current')])
+  /** Stufe, in der man gerade lernt: die von Momos Station (sonst die der nächsten Lektion bzw. der letzten) */
+  const level = $derived(nextStep?.level ?? currentLevel(data.path, done, Math.max(0, unitStart(data.path, progress.jump))))
+  /** bis hierher ist man gekommen (erster offener Knoten oder letzter geschaffter): der Weg dorthin ist gegangen */
+  const reached = $derived(new Set(data.steps.slice(0, Math.max(front, states.lastIndexOf('done')) + 1).map((s) => s.id)))
   /** geschaffte Einheiten: ihre Rolle trägt das Siegel */
   const sealed = $derived(unitsDone(data.steps, done))
   /** gemeisterte Einheiten (Meisterprüfung bestanden): ihre Rolle ist farbig */
@@ -211,6 +221,9 @@
   const finaleUnit = untrack(() => shownUnits.filter((u) => fresh.sealed.has(u.id)).pop())
   const finaleNext = untrack(() => {
     if (!finaleUnit) return undefined
+    // Momo sitzt jetzt auf einer späteren Rolle (nachgeholte Lücke geschafft, vorn ging es schon weiter): zu ihm
+    const momoRoll = nextStep && nextStep.unitId !== finaleUnit.id ? shownUnits.find((u) => u.id === nextStep!.unitId) : undefined
+    if (momoRoll && shownUnits.indexOf(momoRoll) > shownUnits.indexOf(finaleUnit)) return momoRoll
     const next = shownUnits[shownUnits.indexOf(finaleUnit) + 1]
     return next && !canJump(next.id) ? next : undefined
   })
@@ -623,7 +636,7 @@
   /** Einheit, deren Übersicht offen ist (Tipp auf das Siegel am Ende der Rolle) */
   let overview = $state.raw<PathUnitSteps | null>(null)
   /** was ein Sprung dorthin überspringt: offene Lektionen je Einheit */
-  const skipped = $derived(jumpUnit ? skippedUnits(data.steps, done, current, jumpUnit.id) : [])
+  const skipped = $derived(jumpUnit ? skippedUnits(data.steps, done, front, jumpUnit.id) : [])
   const skippedLessons = $derived(skipped.reduce((n, u) => n + u.lessons.length, 0))
   /** „Einheit 1“, „Einheit 1 und 2“, „Einheit 1 bis 4“ */
   const skippedRange = $derived.by(() => {

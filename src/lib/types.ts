@@ -101,6 +101,8 @@ export interface LessonProgress {
   parts?: number
   /** Abschluss aller Teile; fehlt, solange erst ein Teil geschafft ist */
   doneAt?: number
+  /** zuletzt ein Teil zum ersten Mal geschafft (keine Wiederholung): Momos Station, progress.ts momoIndex */
+  freshAt?: number
   /** letzte Runde */
   lastAt: number
   /** wie viele Runden (Teile und Wiederholungen) */

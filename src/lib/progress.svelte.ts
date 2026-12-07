@@ -17,6 +17,8 @@ let lessons = $state.raw(new Map<string, LessonProgress>())
 let items = $state.raw(new Map<string, MemoryItem>())
 let totalXp = $state(0)
 let jump = $state<string | undefined>()
+/** Zeitpunkt des letzten Sprungs (Momos Station, progress.ts momoIndex) */
+let jumpAt = $state<number | undefined>()
 /** gemeisterte Rollen (lib/mastery.ts): Einheit → Zeitpunkt, im Speicher „meta“ unter MASTERED_META */
 let mastered = $state.raw(new Map<string, number>())
 const MASTERED_META = 'mastered'
@@ -41,6 +43,10 @@ export const progress = {
   /** Einheit, zu der man zuletzt vorgesprungen ist (fehlt: nie gesprungen); davor Übersprungenes bleibt offen */
   get jump(): string | undefined {
     return jump
+  },
+  /** wann man zuletzt vorgesprungen ist (fehlt: nie) */
+  get jumpAt(): number | undefined {
+    return jumpAt
   },
   /** gemeisterte Rollen (Meisterprüfung bestanden): Einheit → Zeitpunkt */
   get mastered(): ReadonlyMap<string, number> {
@@ -79,6 +85,7 @@ export async function loadProgress() {
   items = new Map(its.map((i) => [i.id, i]))
   totalXp = acts.reduce((n, a) => n + a.xp, 0)
   jump = typeof j?.unit === 'string' ? j.unit : undefined
+  jumpAt = jump && typeof j?.at === 'number' ? j.at : undefined
   mastered = readMastered(m)
 }
 
@@ -167,13 +174,14 @@ function remembered(first: Readonly<Record<ItemId, boolean>>, now: number, forms
  * Wiederholung.
  */
 export async function jumpTo(unitId: string, answers: Readonly<Record<ItemId, boolean>> = {}) {
-  const changed = remembered(answers, Date.now())
+  const now = Date.now()
+  const changed = remembered(answers, now)
   const d = await db()
   const tx = d.transaction(['items', 'meta'], 'readwrite')
   try {
     await Promise.all([
       ...changed.map((i) => tx.objectStore('items').put(i)),
-      tx.objectStore('meta').put({ unit: unitId, at: Date.now() } satisfies Jump, 'jump'),
+      tx.objectStore('meta').put({ unit: unitId, at: now } satisfies Jump, 'jump'),
       tx.done,
     ])
   } catch (e) {
@@ -186,6 +194,7 @@ export async function jumpTo(unitId: string, answers: Readonly<Record<ItemId, bo
   }
   if (changed.length) items = new Map([...items, ...changed.map((i) => [i.id, i] as const)])
   jump = unitId
+  jumpAt = now
 }
 
 /**
@@ -284,6 +293,7 @@ export async function resetProgress() {
   items = new Map()
   totalXp = 0
   jump = undefined
+  jumpAt = undefined
   mastered = new Map()
   await refreshStreak()
 }
