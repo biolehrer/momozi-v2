@@ -994,9 +994,16 @@
   {#if view}
     {@const t = tally(view)}
     {@const nextLocked = !!nextUnit && canJump(nextUnit.id)}
+    {@const prevLocked = !!prevUnit && canJump(prevUnit.id)}
     <!-- Kopf der Rolle: Pfeile zur vorigen und nächsten Rolle, dazwischen der Tipp auf „Alle Rollen“ -->
     <div class="rhead tint {unitHue(view.number)}">
-      <button class="roll-nav" disabled={!prevUnit} aria-label="Vorige Rolle" onclick={() => openRoll(prevUnit)}><Icon name="back" size={24} /></button>
+      <button
+        class="roll-nav"
+        class:locked={prevLocked}
+        disabled={!prevUnit}
+        aria-label={prevLocked ? `Rolle ${viewIndex} ansehen, noch gesperrt` : 'Vorige Rolle'}
+        onclick={() => openRoll(prevUnit)}><Icon name="back" size={24} /></button
+      >
       <button class="rtitle" aria-haspopup="dialog" aria-label="Alle Rollen zeigen" onclick={() => (shelf = true)}>
         <span class="useal"><RollSeal hanzi={hanziOf(view)} sealed={isSealed} /></span>
         <span class="rtext">
@@ -1673,8 +1680,9 @@
     color: var(--outline);
     cursor: default;
   }
-  /* nächste Rolle noch gesperrt: derselbe Pfeil, so grau wie der Zurück-Pfeil auf der ersten Rolle (kein Schloss,
-     Wunsch des Nutzers vom 7.12.2026); antippen zeigt die Rolle trotzdem zum Anschauen */
+  /* Rolle in dieser Richtung noch gesperrt (auch die vorige, wenn man eine spätere gesperrte ansieht): derselbe Pfeil,
+     so grau wie der Zurück-Pfeil auf der ersten Rolle (kein Schloss, Wunsch des Nutzers vom 7.12.2026); antippen zeigt
+     die Rolle trotzdem zum Anschauen */
   .roll-nav.locked {
     color: var(--outline);
   }
