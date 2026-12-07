@@ -1,4 +1,4 @@
-// Lokale Datenbank (IndexedDB). Alles bleibt auf dem Gerät – kein Konto, kein Sync.
+// Lokale Datenbank (IndexedDB). Alles bleibt auf dem Gerät, kein Konto; übertragen lässt es sich als Datei (lib/sync).
 // Eigener Datenbankname: Momozi und Momozi 2 kommen sich auf derselben Seite nicht in die Quere.
 // Prototyp-Phase: Der Lernstand darf bei größeren Umbauten verloren gehen (siehe README).
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'

@@ -38,6 +38,8 @@ export interface CustomDeck {
   name: string
   words: Word[]
   createdAt: number
+  /** zuletzt geändert (fehlt bei Decks, die seit dem 7.12.2026 nicht geändert wurden); beim Zusammenführen gilt das neuere */
+  updatedAt?: number
 }
 
 export interface CardRecord {

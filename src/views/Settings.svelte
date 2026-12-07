@@ -22,6 +22,10 @@
   import { go } from '../lib/router.svelte'
   import { app, saveSettings, setVoice } from '../lib/state.svelte'
   import { formatBytes } from '../lib/storage'
+  import { LernstandError } from '../lib/sync/lernstand'
+  import { summaryText } from '../lib/sync/merge'
+  import { shareLernstand } from '../lib/sync/share'
+  import { importLernstand, lernstandText } from '../lib/sync/store'
   import type { Settings, Theme } from '../lib/types'
 
   /** Stand der App in Ortszeit, etwa „29.11.2026, 11:47“ */
@@ -100,6 +104,47 @@
       .catch(() => {})
   })
 
+  /**
+   * Lernstand teilen (lib/sync): Die Datei liegt schon bereit, wenn man tippt, denn Safari teilt nur direkt aus einem
+   * Tippen heraus
+   */
+  let lernstand = $state<string | null>(null)
+  onMount(() => {
+    lernstandText()
+      .then((t) => (lernstand = t))
+      .catch(() => {})
+  })
+  let shareNote = $state('')
+  async function share() {
+    if (!lernstand) return
+    const r = await shareLernstand(lernstand)
+    shareNote = r === 'downloaded' ? 'Die Datei liegt bei deinen Downloads.' : ''
+  }
+
+  /** Lernstand einlesen: Datei wählen, mit dem Stand hier zusammenführen, danach die App neu laden */
+  let fileInput = $state<HTMLInputElement>()
+  let importing = $state(false)
+  let importNote = $state<{ text: string; changed: boolean; error?: boolean } | null>(null)
+  async function readFile(e: Event & { currentTarget: HTMLInputElement }) {
+    const file = e.currentTarget.files?.[0]
+    e.currentTarget.value = ''
+    if (!file) return
+    importing = true
+    importNote = null
+    try {
+      const { summary, changed } = await importLernstand(await file.text())
+      importNote = { text: summaryText(summary), changed }
+    } catch (err) {
+      importNote = {
+        text: err instanceof LernstandError ? err.message : 'Das Einlesen hat nicht geklappt. Der Lernstand hier ist unverändert.',
+        changed: false,
+        error: true,
+      }
+    } finally {
+      importing = false
+    }
+  }
+
   /** Lernstand löschen: erst nachfragen (zweiter Tipp), dann löschen */
   let confirmReset = $state(false)
   let resetDone = $state(false)
@@ -111,6 +156,7 @@
     await resetProgress()
     confirmReset = false
     resetDone = true
+    lernstand = await lernstandText().catch(() => null)
   }
 
   /** Abschnitte der Seite (Inhaltsverzeichnis im Querformat); Reihenfolge wie die Überschriften unten (id opt-1 …) */
@@ -287,6 +333,27 @@
       {#if used !== null}<span class="muted small used">{formatBytes(used)}</span>{/if}
       <Icon name="chevron" size={20} />
     </button>
+    <button class="list-item" disabled={!lernstand} onclick={share}>
+      <span class="grow">
+        <span class="label block">Lernstand teilen</span>
+        <span class="muted small block">{shareNote || 'Als Datei, etwa für ein anderes Gerät oder als Sicherung'}</span>
+      </span>
+      <Icon name="share" size={20} />
+    </button>
+    <button class="list-item" disabled={importing} onclick={() => fileInput?.click()}>
+      <span class="grow">
+        <span class="label block">Lernstand einlesen</span>
+        <span class="muted small block">Datei von einem anderen Gerät. Beide Stände werden zusammengeführt, nichts geht verloren.</span>
+      </span>
+      <Icon name="download" size={20} />
+    </button>
+    <input type="file" accept=".json,.txt,application/json,text/plain" hidden bind:this={fileInput} onchange={readFile} />
+    {#if importNote}
+      <div class="list-item" role="status">
+        <span class="grow small" class:bad={importNote.error}>{importNote.text}</span>
+        {#if importNote.changed}<button class="btn small" onclick={() => location.reload()}>Weiter</button>{/if}
+      </div>
+    {/if}
     {#if resetDone}
       <div class="list-item"><span class="small">Lernstand gelöscht.</span></div>
     {:else}
@@ -316,7 +383,9 @@
   </div>
   <p class="foot muted small">
     Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen nur auf diesem Gerät.
-    Im Prototyp kann der Lernstand bei Updates verloren gehen. Zurücksetzen behält deine eigenen Decks.
+    Mit „Lernstand teilen“ und „Lernstand einlesen“ bringst du sie auf ein anderes Gerät. Farbschema, Schriftgröße,
+    Klänge, Vibration und Tastatur bleiben je Gerät. Im Prototyp kann der Lernstand bei Updates verloren gehen. Zurücksetzen
+    behält deine eigenen Decks.
   </p>
 
   <!-- Schalter zum Testen des Prototyps (Wunsch des Nutzers vom 6.12.2026: Abschnitt „Experimentell“, „Momo jedes Mal
@@ -451,6 +520,9 @@
   }
   .used {
     white-space: nowrap;
+  }
+  .bad {
+    color: var(--bad);
   }
   .danger {
     color: var(--bad);

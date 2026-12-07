@@ -14,7 +14,8 @@ export interface Mark {
   word: Word
 }
 
-const KEY = 'zeichen:marks'
+export const MARKS_META = 'zeichen:marks'
+const KEY = MARKS_META
 
 export const marks = $state({ map: {} as Record<string, Mark> })
 

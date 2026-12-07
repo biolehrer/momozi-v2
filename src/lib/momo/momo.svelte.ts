@@ -14,7 +14,7 @@ import { app } from '../state.svelte'
 import type { MomoPose } from './figure'
 import { fillText, hintDue, lessonOfGrammar, type MomoFile, type MomoHint, type MomoHintId } from './hints'
 
-const SEEN_KEY = 'momo-seen'
+export const SEEN_KEY = 'momo-seen'
 /** so lange wartet Momo, bis die neue Übung steht */
 const DELAY_MS = 450
 /** so lange dauert sein Abgang (MomoLayer.svelte) */

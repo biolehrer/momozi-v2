@@ -5,7 +5,8 @@ import { getMeta, setMeta } from './db'
 import { emptyProgress, markStage, type PinyinProgress } from './pinyin-course'
 import { noteAnswers, type ConfusionStats, type ToneAnswer } from './tone-confusions'
 
-const KEY = 'toene-etappen'
+export const TONE_STAGES_META = 'toene-etappen'
+const KEY = TONE_STAGES_META
 
 let state = $state.raw<PinyinProgress>(emptyProgress())
 let loading: Promise<void> | null = null
@@ -37,7 +38,7 @@ export async function finishToneStage(id: string, score: number) {
 
 // Verwechslungen (meta „toene-verwechslungen“, Rechenlogik in tone-confusions.ts): Zählstand je Tonpaar, nach jeder
 // Hörrunde einmal gespeichert.
-const CONFUSIONS_KEY = 'toene-verwechslungen'
+export const CONFUSIONS_KEY = 'toene-verwechslungen'
 let confusions = $state.raw<ConfusionStats>({})
 let loadingConfusions: Promise<void> | null = null
 
