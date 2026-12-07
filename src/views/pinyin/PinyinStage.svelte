@@ -11,30 +11,26 @@
   // die Antworten unten im Daumenbereich, im Querformat Aufgabe links und Antworten rechts. Nach einer Verwechslung
   // erklingen beide Silben nacheinander, die Rückmeldung zeigt sie zum Vergleichen mit den Hilfen der beiden Laute
   // (contrastSounds).
-  // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab. Schließt sie den Pfad ab, drückt der
-  // Abschluss das Siegel des Pfads auf (lib/pinyin-course.ts, completesPath) statt des kleinen 好.
+  // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab. Der Abschluss bleibt ruhig, mit einem
+  // Häkchen statt Siegel oder Stempel (Wunsch des Nutzers vom 7.12.2026: hier wirkt das eher ablenkend).
   import { onDestroy, onMount } from 'svelte'
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
   import LetterKeys from '../../components/LetterKeys.svelte'
   import OptionMark from '../../components/lesson/OptionMark.svelte'
   import Icon from '../../components/Icon.svelte'
   import RollNumber from '../../components/RollNumber.svelte'
-  import RollSeal from '../../components/RollSeal.svelte'
   import SoundHint from '../../components/SoundHint.svelte'
   import SoundLegend from '../../components/SoundLegend.svelte'
   import SpeakButton from '../../components/SpeakButton.svelte'
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
   import SyllableMimic from '../../components/pinyin/SyllableMimic.svelte'
   import MouthSketches from '../../components/pinyin/MouthSketches.svelte'
-  import StageStamp from '../../components/stages/StageStamp.svelte'
   import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio, syllableQuality } from '../../lib/audio.svelte'
   import { course } from '../../lib/course.svelte'
-  import { stampCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
   import {
     allStages,
     answerRun,
-    completesPath,
     contrastSounds,
     checkDictation,
     compareDictation,
@@ -45,7 +41,6 @@
     mimicSyllables,
     missedSyllables,
     MIN_ROUND,
-    PATH_SEALS,
     ROUND_SIZE,
     runFinished,
     runItem,
@@ -73,8 +68,6 @@
 
   type Phase = 'learn' | 'drill' | 'done'
   let phase = $state<Phase>('learn')
-  /** diese Runde hat die letzte offene Etappe geschafft: Siegel des Pfads im Abschluss */
-  let pathSealed = $state(false)
   let run = $state.raw<PinyinRun | null>(null)
   /** Aufgabe, die gerade zu sehen ist (bleibt bei der Rückmeldung stehen, während die Runde schon weiterzählt) */
   let item = $state.raw<DrillItem | null>(null)
@@ -211,9 +204,6 @@
     stopAudio()
     streakStarted = !streak.today
     await loadPinyinProgress().catch(() => {})
-    pathSealed = completesPath(file, pinyinProgress.value, stage.id)
-    // Stempel, wenn das Siegel aufkommt (RollSeal: 60 % von 0,7 s)
-    if (pathSealed) stampCue(0.42)
     phase = 'done'
     item = null
     await Promise.all([finishStage(stage.id, run.total ? run.firstRight / run.total : 0), learnedNow()]).catch(() => {})
@@ -356,15 +346,9 @@
       </div>
     {:else if phase === 'done' && run}
       <div class="done">
-        {#if pathSealed}
-          <span class="path-seal"><RollSeal hanzi={PATH_SEALS.pinyin.hanzi} sealed fresh /></span>
-          <h1>Pinyin geschafft!</h1>
-          <p class="muted">Alle Etappen sind abgehakt. Das Siegel steht jetzt am Ende des Pfads.</p>
-        {:else}
-          <StageStamp glyph={stage.glyph} color={unit?.focus === 'initial' ? 'var(--initial-c)' : unit?.focus === 'final' ? 'var(--final-c)' : 'var(--seal)'} />
-          <h1>Etappe geschafft!</h1>
-          <p class="stage-title">{stage.title}</p>
-        {/if}
+        <span class="done-check" aria-hidden="true"><Icon name="check" size={30} stroke={3} /></span>
+        <h1>Etappe geschafft</h1>
+        <p class="stage-title">{stage.title}</p>
         <p class="muted">Beim ersten Versuch richtig: {run.firstRight} von {run.total}</p>
         {#if missed.length}
           <div class="missed">
@@ -1028,9 +1012,16 @@
   .done p {
     margin: 0;
   }
-  .path-seal {
-    width: 124px;
-    height: 124px;
+  /* ruhiger Abschluss: ein Häkchen statt Siegel oder Stempel (Wunsch des Nutzers vom 7.12.2026) */
+  .done-check {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent-soft);
+    color: var(--accent);
   }
   .streak {
     display: flex;

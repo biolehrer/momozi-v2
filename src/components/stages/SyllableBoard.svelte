@@ -1,7 +1,8 @@
 <script lang="ts">
   // Pfad unter „Pinyin“ als kleine Silbentafel (lib/stage-art.ts): Die Etappen der Anlaute sind Spalten, die der
   // Auslaute Zeilen, jede Zelle zeigt Silben aus beiden. Eine geschaffte Etappe färbt ihren Kopf und ihren Streifen
-  // (Anlaute in ihrer Farbe, Auslaute in ihrer), sind Spalte und Zeile geschafft, ist die Zelle voll. Die Etappen der
+  // (Anlaute in ihrer Farbe, Auslaute in ihrer), sind Spalte und Zeile geschafft, ist die Zelle voll und zeigt ihre
+  // Silben (vorher bleibt sie leer: Wunsch des Nutzers vom 7.12.2026, die Seite wirkte überladen). Die Etappen der
   // Schreibweise stehen als zwei Kacheln darunter. Die nächste Etappe atmet, neu geschaffte stempeln ihr Häkchen auf.
   import Icon from '../Icon.svelte'
   import { markSyllable } from '../../lib/pinyin-table'
@@ -59,7 +60,7 @@
         {@const a = done(c.id)}
         {@const b = done(r.id)}
         <div class="cell" class:ini={a} class:fin={b} class:full={a && b} aria-hidden="true">
-          {#each boardCell(colParts[ci], rowParts[ri]) as syl (syl)}<span>{markSyllable(syl)}</span>{/each}
+          {#if a && b}{#each boardCell(colParts[ci], rowParts[ri]) as syl (syl)}<span>{markSyllable(syl)}</span>{/each}{/if}
         </div>
       {/each}
     {/each}
@@ -206,7 +207,7 @@
   }
   /* Zellen: Silben blass, bis Spalte oder Zeile geschafft ist; dann ein Streifen in deren Farbe, voll, wenn beide */
   .cell {
-    min-height: 52px;
+    min-height: 40px;
     border-radius: 12px;
     border: 1px dashed var(--outline);
     display: flex;

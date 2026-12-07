@@ -26,7 +26,7 @@
   import { shortMeaning } from '../lib/lesson/distractors'
   import { numSyllableToMarked } from '../lib/pinyin'
   import { makeRng, seedFrom } from '../lib/rng'
-  import { allStages, completesPath, PATH_SEALS, stageAfter } from '../lib/pinyin-course'
+  import { allStages, stageAfter } from '../lib/pinyin-course'
   import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { learnedNow, streak, streakStep } from '../lib/streak.svelte'
@@ -56,11 +56,7 @@
     type NearTones,
     type PairTones,
   } from '../lib/tone-pairs'
-  import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions, toneProgress } from '../lib/tone-progress.svelte'
-  import RollSeal from '../components/RollSeal.svelte'
-  import StageStamp from '../components/stages/StageStamp.svelte'
-  import { staffLevel, staffTone } from '../lib/stage-art'
-  import { stampCue } from '../lib/cues'
+  import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions } from '../lib/tone-progress.svelte'
   import { confusionRound, parsePair, topConfusion, type ToneAnswer } from '../lib/tone-confusions'
   import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tone-stages'
   import { shuffle } from '../lib/rng'
@@ -74,8 +70,6 @@
   /** Etappe unter „Töne“, deren Runde das ist (sonst die freie Übung aus der Übersicht) */
   const stage = allStages({ units }).find((s) => s.id === route.query.get('etappe'))
   const after = stage ? stageAfter({ units }, stage.id) : undefined
-  /** Farbe des Stempels: die Tonfarbe der Etappe auf der Tonleiter (lib/stage-art.ts) */
-  const stampColor = stage ? `var(--tone${staffTone(staffLevel(allStages({ units }).findIndex((s) => s.id === stage.id)))})` : undefined
   /** gezielte Runde zu zwei oft verwechselten Tönen (#/toene-ueben?verwechslung=2-3): nur Einsilber dieser Töne, nur sie zur Wahl */
   const confusion = stage ? null : parsePair(route.query.get('verwechslung'))
   const kind: ToneDrillKind = stage?.drill ?? (route.query.get('art') === 'paare' && !confusion ? 'pairs' : 'tones')
@@ -98,8 +92,6 @@
   let chosen = $state<ToneNumber | null>(null)
   let chosenAt = 0
   let finished = $state(false)
-  /** diese Runde hat die letzte offene Etappe unter „Töne“ geschafft: Siegel des Pfads im Abschluss */
-  let pathSealed = $state(false)
   let streakStarted = $state(false)
   // Tonpaare: geprüfte Aufnahme je Wort (Hauptstimme oder gewählte, Töne ohne klaren Unterschied), Möglichkeiten der
   // aktuellen Aufgabe und die gewählte
@@ -241,9 +233,6 @@
     streakStarted = !streak.today
     if (stage) {
       await loadToneProgress().catch(() => {})
-      pathSealed = completesPath({ units }, toneProgress.value, stage.id)
-      // Stempel, wenn das Siegel aufkommt (RollSeal: 60 % von 0,7 s)
-      if (pathSealed) stampCue(0.42)
     }
     finished = true
     const score = drill?.total ? drill.firstRight / drill.total : 0
@@ -327,17 +316,12 @@
       <p class="muted center loading">Übung wird vorbereitet …</p>
     {:else if finished}
       <div class="done">
-        {#if pathSealed}
-          <span class="path-seal"><RollSeal hanzi={PATH_SEALS.tones.hanzi} sealed fresh /></span>
-          <h1>Töne geschafft!</h1>
-          <p class="muted">Alle Etappen sind abgehakt. Das Siegel steht jetzt am Ende des Pfads.</p>
-        {:else if stage}
-          <StageStamp glyph={stage.glyph} color={stampColor} />
-          <h1>Etappe geschafft!</h1>
+        <span class="done-check" aria-hidden="true"><Icon name="check" size={30} stroke={3} /></span>
+        {#if stage}
+          <h1>Etappe geschafft</h1>
           <p class="stage-title">{stage.title}</p>
         {:else}
-          <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
-          <h1>Runde geschafft!</h1>
+          <h1>Runde geschafft</h1>
         {/if}
         <p class="muted">Beim ersten Versuch richtig: {drill.firstRight} von {drill.total}</p>
         <div class="scores">
@@ -831,40 +815,16 @@
   .done p {
     margin: 0;
   }
-  /* Siegel wie am Ende einer Lektion (components/lesson/Done.svelte) */
-  .path-seal {
-    width: 124px;
-    height: 124px;
-  }
-  .seal {
-    width: 116px;
-    height: 116px;
-    border-radius: 22px;
-    background: var(--seal);
-    color: var(--seal-ink);
-    display: flex;
+  /* ruhiger Abschluss: ein Häkchen statt Siegel oder Stempel (Wunsch des Nutzers vom 7.12.2026) */
+  .done-check {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    box-shadow:
-      inset 0 0 0 5px rgb(255 255 255 / 0.18),
-      0 10px 30px rgb(184 67 44 / 0.3);
-    transform: rotate(-4deg);
-    animation: stamp 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
-  }
-  .seal span {
-    font-family: var(--font-zh);
-    font-size: 76px;
-    line-height: 1;
-  }
-  @keyframes stamp {
-    from {
-      opacity: 0;
-      transform: scale(1.7) rotate(-14deg);
-    }
-    70% {
-      opacity: 1;
-      transform: scale(0.94) rotate(-3deg);
-    }
+    background: var(--accent-soft);
+    color: var(--accent);
   }
   .scores {
     width: 100%;
