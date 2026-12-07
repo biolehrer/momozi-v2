@@ -4,6 +4,7 @@ import {
   answerRun,
   checkDictation,
   completesPath,
+  compareDictation,
   contrastSounds,
   dictationAnswer,
   dictationNote,
@@ -18,8 +19,10 @@ import {
   runFinished,
   runItem,
   runProgress,
+  splitTyped,
   stageAfter,
   sketchBigUrls,
+  soundEntries,
   stageSketches,
   startRun,
   syllableFilesFromWords,
@@ -292,5 +295,50 @@ describe('Stand auf der Kachel', () => {
     let all = emptyProgress()
     for (const s of allStages(file)) all = markStage(all, s.id, 1, 1)
     expect(pathLine(file, all)).toBe('Alle 4 Etappen geschafft')
+  })
+})
+
+describe('Diktat in zwei Feldern', () => {
+  it('teilt Getipptes in Anlaut und Auslaut', () => {
+    expect(splitTyped('zhang')).toEqual({ initial: 'zh', final: 'ang', open: false })
+    expect(splitTyped('z')).toEqual({ initial: 'z', final: '', open: true })
+    expect(splitTyped('yue')).toEqual({ initial: '', final: 'yue', open: false })
+    expect(splitTyped('lü')).toEqual({ initial: 'l', final: 'v', open: false })
+  })
+  it('vergleicht Buchstabe für Buchstabe', () => {
+    expect(compareDictation('bu', 'ben1')).toEqual({
+      initial: [{ text: 'b', kind: 'ok' }],
+      final: [
+        { text: 'en', kind: 'missing' },
+        { text: 'u', kind: 'extra' },
+      ],
+    })
+    expect(compareDictation('zan', 'zhan4')).toEqual({
+      initial: [
+        { text: 'z', kind: 'ok' },
+        { text: 'h', kind: 'missing' },
+      ],
+      final: [{ text: 'an', kind: 'ok' }],
+    })
+    expect(compareDictation('lu', 'lv4').final).toEqual([
+      { text: 'ü', kind: 'missing' },
+      { text: 'u', kind: 'extra' },
+    ])
+  })
+})
+
+describe('Lautliste', () => {
+  it('fasst Laute wie im Deutschen in einer Zeile zusammen', () => {
+    const e = soundEntries([
+      { sound: 'b', text: 'Ohne Hauch', examples: ['ba1'] },
+      { sound: 'm', text: 'Wie im Deutschen', examples: ['ma3', 'mai3'] },
+      { sound: 'p', text: 'Mit Hauch', examples: ['pa4'] },
+      { sound: 'f', text: 'Wie im Deutschen', examples: ['fa1'] },
+    ])
+    expect(e.map((x) => x.sounds.join(' '))).toEqual(['b', 'm f', 'p'])
+    expect(e[1].examples).toEqual(['ma3', 'fa1'])
+  })
+  it('lässt einen einzelnen solchen Laut stehen', () => {
+    expect(soundEntries([{ sound: 'm', text: 'Wie im Deutschen', examples: ['ma3'] }])).toHaveLength(1)
   })
 })

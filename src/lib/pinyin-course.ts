@@ -136,6 +136,65 @@ export function dictationNote(typed: string, key: string): string | null {
   return null
 }
 
+/** Anlaute, wie man sie tippt (zwei Buchstaben zuerst); y und w gehören zur Schreibweise des Auslauts */
+const TYPED_INITIALS = ['zh', 'ch', 'sh', 'b', 'p', 'm', 'f', 'd', 't', 'n', 'l', 'g', 'k', 'h', 'j', 'q', 'x', 'r', 'z', 'c', 's']
+
+/**
+ * Getipptes beim Diktat in Anlaut und Auslaut teilen (zwei Felder): Anlaut ist der Anfang, der ein Anlaut ist (zh vor
+ * z), der Rest der Auslaut. `open`: Der Anlaut kann noch weitergehen (z, c, s ohne h dahinter), die Schreibmarke
+ * bleibt dann im Anlaut-Feld.
+ */
+export function splitTyped(typed: string): { initial: string; final: string; open: boolean } {
+  const t = normalizeTyped(typed)
+  const initial = TYPED_INITIALS.find((i) => t.startsWith(i)) ?? ''
+  const final = t.slice(initial.length)
+  return { initial, final, open: !final && /^[zcs]$/.test(initial) }
+}
+
+/** ein Stück des Vergleichs: richtig, fehlte (stand in der Lösung) oder zu viel (getippt, gehört nicht hinein) */
+export interface DictationPiece {
+  text: string
+  kind: 'ok' | 'missing' | 'extra'
+}
+
+/**
+ * Vergleich nach einem Diktat, getrennt nach Anlaut und Auslaut: Buchstaben, die in derselben Reihenfolge in Lösung
+ * und Eingabe stehen, sind richtig; die übrigen der Lösung fehlten, die übrigen der Eingabe waren zu viel. Nebeneinander
+ * stehende Buchstaben derselben Art sind zusammengefasst. ü steht als ü.
+ */
+export function compareDictation(typed: string, key: string): { initial: DictationPiece[]; final: DictationPiece[] } {
+  const t = splitTyped(typed)
+  const a = splitTyped(dictationAnswer(key))
+  return { initial: diffLetters(t.initial, a.initial), final: diffLetters(t.final, a.final) }
+}
+
+function diffLetters(typed: string, answer: string): DictationPiece[] {
+  const n = typed.length
+  const m = answer.length
+  // längste gemeinsame Teilfolge
+  const L = Array.from({ length: n + 1 }, () => new Array<number>(m + 1).fill(0))
+  for (let i = n - 1; i >= 0; i--)
+    for (let j = m - 1; j >= 0; j--) L[i][j] = typed[i] === answer[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1])
+  const out: DictationPiece[] = []
+  const push = (ch: string, kind: DictationPiece['kind']) => {
+    const c = ch === 'v' ? 'ü' : ch
+    const last = out[out.length - 1]
+    if (last?.kind === kind) last.text += c
+    else out.push({ text: c, kind })
+  }
+  let i = 0
+  let j = 0
+  while (i < n || j < m) {
+    if (i < n && j < m && typed[i] === answer[j]) {
+      push(answer[j], 'ok')
+      i++
+      j++
+    } else if (j < m && (i >= n || L[i][j + 1] >= L[i + 1][j])) push(answer[j++], 'missing')
+    else push(typed[i++], 'extra')
+  }
+  return out
+}
+
 /** so viele Aufgaben hat eine Runde höchstens */
 export const ROUND_SIZE = 10
 /** mit weniger Aufgaben (zu wenig Aufnahmen) gibt es keine Runde */
@@ -352,6 +411,32 @@ export function pathLine(file: StageFile<{ id: string; title: string }>, p: Piny
   const total = allStages(file).length
   const next = nextStage(file, p)
   return next ? `${done} von ${total} · Nächste: ${next.title}` : `Alle ${total} Etappen geschafft`
+}
+
+/** ein Eintrag der Lautliste einer Etappe: ein Laut oder mehrere, die „wie im Deutschen“ klingen */
+export interface SoundEntry {
+  /** Laute (meist einer) */
+  sounds: string[]
+  text: string
+  more?: string
+  examples: string[]
+}
+
+/**
+ * Lautliste einer Etappe zum Lesen (UI-Bericht vom 6.12.2026: kürzer für Anfänger): Laute, die „wie im Deutschen“
+ * klingen, stehen zusammen in einer Zeile an der Stelle des ersten von ihnen, mit je einer Beispielsilbe; alle anderen
+ * einzeln wie in der Datei. Erst ab zwei solchen Lauten.
+ */
+export function soundEntries(sounds: readonly PinyinSound[]): SoundEntry[] {
+  const plain = sounds.filter((s) => /^wie im deutschen\.?$/i.test(s.text.trim()) && !s.more)
+  if (plain.length < 2) return sounds.map((s) => ({ sounds: [s.sound], text: s.text, more: s.more, examples: s.examples }))
+  const out: SoundEntry[] = []
+  for (const s of sounds) {
+    if (!plain.includes(s)) out.push({ sounds: [s.sound], text: s.text, more: s.more, examples: s.examples })
+    else if (s === plain[0])
+      out.push({ sounds: plain.map((p) => p.sound), text: s.text, examples: plain.map((p) => p.examples[0]).filter((k): k is string => !!k) })
+  }
+  return out
 }
 
 /** Etappe nach `id` im Pfad */

@@ -93,7 +93,7 @@
 
         {#if tones.length}
           <div class="tones" class:single={tones.length === 1}>
-            {#each tones as t (t.tone)}
+            {#each tones as t, ti (t.tone)}
               <section class="card tone">
                 <div class="tone-head">
                   <h2>{t.title}</h2>
@@ -101,7 +101,8 @@
                 </div>
                 <div class="tone-main">
                   <div class="chart">
-                    <ToneContour tone={t.tone} grid size={132} run={t.examples.includes(audio.playing ?? '') ? audio.span : null} />
+                    <!-- beim Öffnen zeichnen sich die Kurven nacheinander (0,4 s je Ton) -->
+                    <ToneContour tone={t.tone} grid size={132} draw drawDelay={0.2 + ti * 0.4} run={t.examples.includes(audio.playing ?? '') ? audio.span : null} />
                   </div>
                   <p class="text">{t.text}</p>
                 </div>

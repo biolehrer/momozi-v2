@@ -37,6 +37,8 @@
     completesPath,
     contrastSounds,
     checkDictation,
+    compareDictation,
+    splitTyped,
     DICTATE_PER_ROUND,
     dictationNote,
     drillItems,
@@ -50,6 +52,7 @@
     runProgress,
     stageAfter,
     sketchUrl,
+    soundEntries,
     stageSketches,
     startRun,
     unitOf,
@@ -89,6 +92,13 @@
   let tooFew = $state(false)
   /** Laute, deren genauere Erklärung aufgeklappt ist */
   let opened = $state<string[]>([])
+
+  /** Laute der Etappe zum Lesen; die „wie im Deutschen“ zusammen in einer Zeile */
+  const entries = $derived(stage ? soundEntries(stage.sounds) : [])
+  function jumpTo(i: number) {
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches
+    document.getElementById(`laut-${i}`)?.scrollIntoView({ block: 'start', behavior: still ? 'auto' : 'smooth' })
+  }
 
   function toggleMore(sound: string) {
     opened = opened.includes(sound) ? opened.filter((x) => x !== sound) : [...opened, sound]
@@ -266,6 +276,9 @@
   const missed = $derived(phase === 'done' && run ? missedSyllables(run).slice(0, 6) : [])
   /** kleine Mundskizzen neben dem Hinweis in der Runde */
   const drillSketches = $derived(file && stage ? stageSketches(file, stage).slice(0, 2) : [])
+  /** Diktat: Getipptes in Anlaut und Auslaut; die Schreibmarke steht im Anlaut-Feld, solange er offen ist */
+  const parts = $derived(splitTyped(typed))
+  const inInitial = $derived(!typed || (!parts.final && parts.open))
   /** getippt, mit ü statt v */
   const shownTyped = (t: string) => t.replace(/v/g, 'ü')
 </script>
@@ -296,18 +309,25 @@
           {#if unit}<p class="kicker">{unit.title}</p>{/if}
           <h1>{stage.title}</h1>
         </header>
+        {#if entries.length >= 5}
+          <!-- Leiste der Laute zum Springen (bleibt beim Scrollen oben stehen) -->
+          <nav class="sound-bar" aria-label="Laute der Etappe">
+            {#each entries as e, i (i)}<button class="sb" onclick={() => jumpTo(i)}>{e.sounds.join(' ')}</button>{/each}
+          </nav>
+        {/if}
         <p class="summary"><SoundHint text={stage.goal} /></p>
         {#if stage.intro}<p class="intro"><SoundHint text={stage.intro} /></p>{/if}
         <div class="legend"><SoundLegend /></div>
         <MouthSketches sketches={stageSketches(file!, stage)} />
         <ul class="sounds">
-          {#each stage.sounds as s (s.sound)}
-            {@const isOpen = opened.includes(s.sound)}
-            <li class="sound">
-              <div class="sound-head" class:stack={[...s.sound].length > 4}>
-                <span class="sound-name">{s.sound}</span>
+          {#each entries as s, i (s.sounds.join(' '))}
+            {@const name = s.sounds.join(' ')}
+            {@const isOpen = opened.includes(name)}
+            <li class="sound" id="laut-{i}">
+              <div class="sound-head" class:stack={[...name].length > 4}>
+                <span class="sound-name">{name}</span>
                 {#if s.more}
-                  <button class="hint more-btn" aria-expanded={isOpen} onclick={() => toggleMore(s.sound)}>
+                  <button class="hint more-btn" aria-expanded={isOpen} onclick={() => toggleMore(name)}>
                     <span><SoundHint text={s.text} /></span>
                     <span class="chev" class:up={isOpen} aria-hidden="true"><Icon name="chevron" size={16} /></span>
                     <span class="sr-only">{isOpen ? 'Weniger' : 'Genauer'}</span>
@@ -393,10 +413,24 @@
             </div>
             <div class:ex-stage={item.kind !== 'dictate'}>
               {#if item.kind === 'dictate'}
-                <div class="typed" class:good={!!chosen && correct} class:bad={!!chosen && !correct} aria-live="polite">
-                  {#if typed}<span class="t-py">{shownTyped(typed)}</span>{/if}
-                  {#if !chosen}<span class="caret" aria-hidden="true"></span>{/if}
-                  {#if !typed && !chosen}<span class="placeholder">Pinyin tippen</span>{/if}
+                <!-- zwei Felder wie in den Etappen gelehrt: Anlaut und Auslaut, in den Farben der Silbentafel; die
+                     Schreibmarke gleitet ins Auslaut-Feld, sobald der Anlaut steht -->
+                <div class="fields" class:good={!!chosen && correct} class:bad={!!chosen && !correct} aria-live="polite">
+                  <span class="sr-only">{shownTyped(typed)}</span>
+                  <div class="field ini" class:active={!chosen && inInitial} aria-hidden="true">
+                    <span class="f-label">Anlaut</span>
+                    <span class="f-val"
+                      >{#if parts.initial}<span class="t-py">{parts.initial}</span>{:else if parts.final}<span class="none">–</span>{/if}{#if !chosen && inInitial}<span
+                          class="caret"
+                        ></span>{/if}</span
+                    >
+                  </div>
+                  <div class="field fin" class:active={!chosen && !inInitial} aria-hidden="true">
+                    <span class="f-label">Auslaut</span>
+                    <span class="f-val"
+                      >{#if parts.final}<span class="t-py">{shownTyped(parts.final)}</span>{/if}{#if !chosen && !inInitial}<span class="caret"></span>{/if}</span
+                    >
+                  </div>
                 </div>
                 <div class="kb-space" aria-hidden="true"></div>
               {:else}
@@ -445,7 +479,17 @@
       onnext={next}
     >
       {#if item.kind === 'dictate' && !correct}
-        <p class="fb-note">Du hast {shownTyped(chosen)} geschrieben.{note ? ` ${note}` : ''}</p>
+        {@const cmp = compareDictation(chosen, item.say)}
+        <p class="fb-diff" aria-label="Du hast {shownTyped(chosen)} geschrieben.">
+          <span class="d-part"
+            ><span class="d-label">Anlaut</span>{#each cmp.initial as piece, i (i)}<span class="d-{piece.kind}">{piece.text}</span>{:else}<span class="d-ok">–</span>{/each}</span
+          >
+          <span class="d-part"
+            ><span class="d-label">Auslaut</span>{#each cmp.final as piece, i (i)}<span class="d-{piece.kind}">{piece.text}</span>{/each}</span
+          >
+        </p>
+        <p class="fb-note small-note">Grün stimmt, durchgestrichen war zu viel, unterstrichen fehlte.</p>
+        {#if note}<p class="fb-note">{note}</p>{/if}
       {/if}
       {#if item.kind === 'listen' && !correct}
         <div class="fb-compare">
@@ -638,6 +682,33 @@
     margin: 0 2px 8px;
   }
   /* alle Laute in einer Liste, getrennt durch feine Linien */
+  .sound-bar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 -4px 10px;
+    padding: 6px 4px 8px;
+    background: var(--bg);
+  }
+  .sb {
+    min-width: 40px;
+    min-height: 36px;
+    padding: 2px 10px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--accent);
+    font: inherit;
+    font-weight: 750;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .sound {
+    scroll-margin-top: 64px;
+  }
   .sounds {
     list-style: none;
     margin: 0 0 14px;
@@ -744,25 +815,100 @@
   }
 
   /* Runde */
-  /* Diktat: Eingabezeile wie bei „Zeichen tippen“, die Tastatur steht unten fest */
-  .typed {
-    min-height: 64px;
+  /* Diktat: zwei Felder (Anlaut, Auslaut) in den Farben der Silbentafel, die Tastatur steht unten fest */
+  .fields {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 10px;
+    width: min(100%, 340px);
+    margin: 8px auto 0;
+  }
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 6px 10px 8px;
+    border-radius: 14px;
+    border: 2px solid var(--line);
+    background: var(--surface);
+    transition:
+      border-color 0.15s,
+      background 0.15s;
+  }
+  .field.ini {
+    --c: var(--initial-c);
+  }
+  .field.fin {
+    --c: var(--final-c);
+  }
+  .field.active {
+    border-color: var(--c);
+    background: color-mix(in srgb, var(--c) 8%, var(--surface));
+  }
+  .f-label {
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.04em;
+    color: var(--c);
+  }
+  .f-val {
+    min-height: 2.6rem;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 4px;
-    margin: 8px auto 0;
-    width: min(100%, 320px);
-    padding: 6px 2px 8px;
-    border-bottom: 2px solid var(--line);
-    transition: border-color 0.15s;
+    gap: 2px;
   }
-  .typed.good {
+  .field .t-py {
+    color: var(--c);
+  }
+  .none {
+    color: var(--muted);
+    font-size: 1.6rem;
+  }
+  .fields.good .field {
     border-color: var(--good);
   }
-  .typed.bad {
+  .fields.bad .field {
     border-color: var(--bad);
+  }
+  .fields.bad {
     animation: answer-shake 0.3s ease-in-out;
+  }
+  /* Rückmeldung: Buchstabe für Buchstabe */
+  .fb-diff {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin: 6px 0 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  .d-part {
+    display: inline-flex;
+    align-items: baseline;
+  }
+  .d-label {
+    margin-right: 8px;
+    font-size: 0.75rem;
+    font-weight: 750;
+    color: var(--muted);
+  }
+  .d-ok {
+    color: var(--good);
+  }
+  .d-missing {
+    color: var(--ink);
+    text-decoration: underline 3px var(--hint);
+    text-underline-offset: 4px;
+  }
+  .d-extra {
+    color: var(--bad);
+    text-decoration: line-through 2px;
+    opacity: 0.8;
+  }
+  .small-note {
+    font-size: 0.8rem !important;
+    color: var(--muted);
   }
   .t-py {
     font-size: 2rem;
@@ -773,7 +919,7 @@
   .caret {
     width: 2px;
     height: 1.8rem;
-    background: var(--accent);
+    background: var(--c, var(--accent));
     animation: caret 1s steps(1) infinite;
   }
   @keyframes caret {
@@ -809,7 +955,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     .caret,
-    .typed.bad {
+    .fields.bad {
       animation: none;
     }
   }
