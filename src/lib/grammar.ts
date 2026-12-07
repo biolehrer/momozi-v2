@@ -91,7 +91,15 @@ export interface RuleUnit {
   id: string
   number: number
   title: string
+  /** Symbol der Einheit wie im Lernpfad */
+  icon?: string
   rules: RuleEntry[]
+}
+
+/** Regeln einer HSK-Stufe, nach Einheiten */
+export interface RuleLevel {
+  level: number
+  units: RuleUnit[]
 }
 
 /**
@@ -109,10 +117,37 @@ export function rulesByUnit(
     if (!point || !shown(id, src)) continue
     const l = src.lesson
     let unit = units.find((u) => u.level === l.level && u.id === l.unitId)
-    if (!unit) units.push((unit = { level: l.level, id: l.unitId, number: l.unitNumber, title: l.unitTitle, rules: [] }))
+    if (!unit) {
+      unit = { level: l.level, id: l.unitId, number: l.unitNumber, title: l.unitTitle, ...(l.unitIcon ? { icon: l.unitIcon } : {}), rules: [] }
+      units.push(unit)
+    }
     unit.rules.push({ id, src, culture: insertKind(point.title).label === 'Kultur' })
   }
   return units
+}
+
+/** Die Einheiten (aus rulesByUnit) nach HSK-Stufen, Stufen in aufsteigender Reihenfolge; Stufen ohne Regeln fehlen */
+export function rulesByLevel(units: readonly RuleUnit[]): RuleLevel[] {
+  const levels: RuleLevel[] = []
+  for (const u of units) {
+    let lv = levels.find((l) => l.level === u.level)
+    if (!lv) levels.push((lv = { level: u.level, units: [] }))
+    lv.units.push(u)
+  }
+  return levels.sort((a, b) => a.level - b.level)
+}
+
+/** Schlüssel einer Einheit, eindeutig über alle Stufen */
+export const unitKey = (u: Pick<RuleUnit, 'level' | 'id'>): string => `${u.level}:${u.id}`
+
+/**
+ * Was in der Liste anfangs aufgeklappt ist: die Stufe und die Einheit der zuletzt dazugekommenen Regel (die letzte
+ * Einheit der höchsten Stufe), damit das Neueste gleich zu sehen ist und Früheres zugeklappt bleibt
+ */
+export function initiallyOpen(levels: readonly RuleLevel[]): { level?: number; unit?: string } {
+  const lv = levels.at(-1)
+  const u = lv?.units.at(-1)
+  return lv && u ? { level: lv.level, unit: unitKey(u) } : {}
 }
 
 /**
