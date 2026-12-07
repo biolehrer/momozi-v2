@@ -6,7 +6,6 @@
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
   import StagePath from '../../components/StagePath.svelte'
-  import ToneStaff from '../../components/stages/ToneStaff.svelte'
   import { go } from '../../lib/router.svelte'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import ToneContour from '../../components/tones/ToneContour.svelte'
@@ -30,9 +29,6 @@
 </script>
 
 <StagePath units={units} progress={toneProgress.value} load={loadToneProgress} href={(id) => `/toene/etappe?id=${id}`} introTitle="Was sind Töne?" introClosed>
-  {#snippet trail(unit, offset, st)}
-    <ToneStaff {unit} {offset} done={st.done} next={st.next} fresh={st.fresh} href={(id) => `/toene/etappe?id=${id}`} />
-  {/snippet}
   {#snippet intro()}
     {#each paragraphs as p, i (i)}<p><RichText text={p} /></p>{/each}
   {/snippet}

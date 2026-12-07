@@ -5,7 +5,6 @@
   // Silbentafel gezeichnet (components/stages/SyllableBoard.svelte), die sich mit jeder Etappe füllt.
   import SoundHint from '../../components/SoundHint.svelte'
   import StagePath from '../../components/StagePath.svelte'
-  import SyllableBoard from '../../components/stages/SyllableBoard.svelte'
   import PinyinParts from '../../components/stages/PinyinParts.svelte'
   import type { PinyinFile } from '../../lib/pinyin-course'
   import { loadPinyinProgress, pinyinProgress } from '../../lib/pinyin-progress.svelte'
@@ -30,11 +29,6 @@
   href={(id) => `/pinyin/etappe?id=${id}`}
   introTitle="Was ist Pinyin?"
 >
-  {#snippet board(st)}
-    <div class="wide">
-      <SyllableBoard units={file.units} done={st.done} next={st.next} fresh={st.fresh} href={(id) => `/pinyin/etappe?id=${id}`} />
-    </div>
-  {/snippet}
   {#snippet intro()}
     <PinyinParts />
     {#each file.intro as p, i (i)}<p class="intro-text"><SoundHint text={p} /></p>{/each}

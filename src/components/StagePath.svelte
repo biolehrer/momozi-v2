@@ -123,12 +123,12 @@
         </div>
       {/if}
     {/if}
-  {:else if done}
+  {:else if done || introClosed}
     <details class="intro">
       <summary>{introTitle}</summary>
       {@render intro()}
     </details>
-    <p class="tally muted small">{done} von {total} Etappen geschafft</p>
+    {#if done}<p class="tally muted small">{done} von {total} Etappen geschafft</p>{/if}
   {:else}
     <section class="intro">
       {@render intro()}
@@ -154,7 +154,7 @@
         {#each unit.stages as stage (stage.id)}
           {@const isDone = !!progress.stages[stage.id]}
           {@const isNext = next?.id === stage.id}
-          <li>
+          <li class:done={isDone}>
             <button class="node" class:done={isDone} class:next={isNext} onclick={() => go(href(stage.id))}>
               <span class="dot" aria-hidden="true">
                 <span class="glyph">{stage.glyph}</span>
@@ -162,7 +162,7 @@
               </span>
               <span class="label">
                 <span class="title">{stage.title}</span>
-                {#if isNext}<span class="pill">Als Nächstes</span>{/if}
+                {#if isNext}<span class="go">{done ? 'Weiter' : 'Start'} <Icon name="chevron" size={14} stroke={3} /></span>{/if}
               </span>
               <span class="sr-only">{isDone ? '(geschafft)' : ''}</span>
             </button>
@@ -327,15 +327,23 @@
     margin: 0;
     padding: 0;
   }
-  .trail::before {
+  /* der Strang: von jedem Knoten ein Stück zum nächsten, geschafft in Akzentfarbe */
+  .trail > li {
+    position: relative;
+  }
+  .trail > li:not(:last-child)::after {
     content: '';
     position: absolute;
-    left: 33px;
-    top: 34px;
-    bottom: 34px;
+    left: 32px;
+    top: 50%;
+    height: 100%;
     width: 4px;
     border-radius: 2px;
     background: var(--trail-off);
+    z-index: 0;
+  }
+  .trail > li.done:not(:last-child)::after {
+    background: var(--accent);
   }
   .node {
     position: relative;
@@ -360,6 +368,7 @@
   }
   .dot {
     position: relative;
+    z-index: 1;
     flex-shrink: 0;
     width: 60px;
     height: 60px;
@@ -388,9 +397,35 @@
     box-shadow: inset 0 -4px 0 rgb(0 0 0 / 0.16);
   }
   .node.next .dot {
+    width: 68px;
+    height: 68px;
+    margin: 0 -4px;
     border-color: var(--accent);
     color: var(--accent);
-    box-shadow: 0 0 0 5px var(--accent-soft);
+    box-shadow: 0 0 0 6px var(--accent-soft);
+    animation: breathe 2.4s ease-in-out infinite;
+  }
+  @keyframes breathe {
+    50% {
+      box-shadow: 0 0 0 11px var(--accent-soft);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .node.next .dot {
+      animation: none;
+    }
+  }
+  /* „Start“ bzw. „Weiter“ an der nächsten Etappe: hier geht es los */
+  .go {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 5px 10px 5px 14px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-size: 0.85rem;
+    font-weight: 750;
   }
   .check {
     position: absolute;
@@ -417,14 +452,6 @@
     font-weight: 700;
     font-size: 1.05rem;
     line-height: 1.25;
-  }
-  .pill {
-    padding: 2px 9px;
-    border-radius: 999px;
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-size: 0.75rem;
-    font-weight: 750;
   }
   .sr-only {
     position: absolute;
