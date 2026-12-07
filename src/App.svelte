@@ -15,6 +15,7 @@
   import { applyUpdate, pwa } from './lib/pwa.svelte'
   import { go, route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
+  import { initSync } from './lib/sync/auto.svelte'
   import Aussprache from './views/Aussprache.svelte'
   import ClipExample from './views/clips/ClipExample.svelte'
   import ClipsHome from './views/clips/ClipsHome.svelte'
@@ -27,6 +28,7 @@
   import PinyinStage from './views/pinyin/PinyinStage.svelte'
   import PracticeHub from './views/PracticeHub.svelte'
   import Settings from './views/Settings.svelte'
+  import SyncSettings from './views/SyncSettings.svelte'
   import SpeakTrial from './views/SpeakTrial.svelte'
   import Storage from './views/Storage.svelte'
   import Story from './views/Story.svelte'
@@ -51,7 +53,10 @@
   }
 
   onMount(() => {
-    initApp().catch((e) => (error = e instanceof Error ? e.message : String(e)))
+    initApp()
+      // automatischer Abgleich mit dem zweiten Gerät (lib/sync/auto.svelte.ts), erst wenn der Lernstand geladen ist
+      .then(() => initSync().catch((e) => console.warn('Abgleich', e)))
+      .catch((e) => (error = e instanceof Error ? e.message : String(e)))
     // Tastenkürzel-Hinweise (kbd.key in app.css) auch auf Geräten zeigen, die sich nicht als Maus melden, sobald
     // wirklich eine Taste gedrückt wird (iPad mit Tastatur); eine Berührung blendet sie wieder aus
     const root = document.documentElement
@@ -76,7 +81,7 @@
   })
 
   const viewKey = $derived(route.path + '?' + route.query.toString())
-  const narrow = $derived(['/einstellungen', '/speicher', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
+  const narrow = $derived(['/einstellungen', '/abgleich', '/speicher', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path))
   /**
    * Lektion, Training, Wiederholung, Runde zu einer Grammatikregel, Einstufungstest, Meisterprüfung, Abschlusstest, Geschichte,
    * Gespräch, Hörübung Töne, eine Etappe unter „Töne“ oder „Pinyin üben“, unter „Zeichen üben“ Übungsrunde (auch die eines
@@ -204,6 +209,8 @@
         <ClipsHome />
       {:else if route.path === '/einstellungen'}
         <Settings />
+      {:else if route.path === '/abgleich'}
+        <SyncSettings />
       {:else if route.path === '/speicher'}
         <Storage />
       {:else if route.path === '/lizenzen'}

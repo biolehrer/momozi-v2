@@ -33,3 +33,11 @@ export async function finishStage(id: string, score: number) {
   state = markStage(state, id, score, Date.now())
   await setMeta(KEY, state)
 }
+
+/** nach einem Abgleich (lib/sync/auto.svelte.ts): neu lesen, falls schon geladen */
+export async function reloadPinyinProgress() {
+  if (loading) {
+    loading = null
+    await loadPinyinProgress()
+  }
+}

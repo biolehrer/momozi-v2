@@ -38,7 +38,8 @@ export const app = $state({
   wordLists: [] as WordListInfo[],
 })
 
-export async function initApp() {
+/** gespeicherte Einstellungen lesen (beim Start und nach einem Abgleich, lib/sync/auto.svelte.ts) */
+async function readSettings() {
   // Früher hieß die Pinyin-Einstellung showPinyin (nur an/aus); sie wird zur Stufe (pinyinModeOf). Einen Schalter für
   // Sprechübungen (speak) und einen für Momo (momo) gab es kurz, „Momo jedes Mal zeigen“ (momoAlways) bis 6.12.2026; sie
   // entfallen, damit ein früher gespeichertes „aus“ oder „an“ nicht ohne Schalter hängen bleibt
@@ -53,6 +54,18 @@ export async function initApp() {
     keyboard: keyboardLayoutOf(rest.keyboard),
   }
   lastSaved = $state.snapshot(app.settings)
+}
+
+/** nach einem Abgleich: Einstellungen neu lesen, eine andere Stimme gleich laden */
+export async function reloadSettings() {
+  const voice = app.settings.voice
+  await readSettings()
+  if (app.settings.voice !== voice) await setWordVoice(app.settings.voice)
+  applyTheme()
+}
+
+export async function initApp() {
+  await readSettings()
   // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten. Die Stimme steht vorher fest,
   // damit der Index der Männerstimme gleich mitkommt
   void setWordVoice(app.settings.voice)

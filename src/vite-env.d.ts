@@ -13,4 +13,6 @@ interface ImportMetaEnv {
   readonly VITE_AUDIO_BASE?: string
   /** vorläufige Aussprache aus Momozì (mit / am Ende, leer = aus); Standard: die Momozì-Seite */
   readonly VITE_PROVISIONAL_AUDIO_BASE?: string
+  /** Adresse des Abgleich-Dienstes (sync-worker/, ohne / am Ende, leer = kein automatischer Abgleich) */
+  readonly VITE_SYNC_URL?: string
 }

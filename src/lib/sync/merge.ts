@@ -28,7 +28,10 @@ export interface LernstandChanges {
   cardLog: CardLogRecord[]
   decksPut: CustomDeck[]
   decksDelete: string[]
+  /** auf dem anderen Gerät zurückgesetzt: vorher alles Ältere als dieser Zeitpunkt löschen (resetBefore in store.ts) */
+  resetBefore?: number
   meta: {
+    resetAt?: number
     deletedDecks?: Record<string, number>
     jump?: JumpRecord
     mastered?: Record<string, number>
@@ -56,6 +59,8 @@ export interface MergeSummary {
   decks: number
   /** sonst etwas geändert: Lernkartei, Karten, Markierungen, Etappen, Einstellungen … */
   other: boolean
+  /** auf dem anderen Gerät wurde der Lernstand zurückgesetzt */
+  reset?: boolean
 }
 
 export function isEmptyChange(c: LernstandChanges): boolean {
@@ -68,6 +73,7 @@ export function isEmptyChange(c: LernstandChanges): boolean {
     !c.cardLog.length &&
     !c.decksPut.length &&
     !c.decksDelete.length &&
+    c.resetBefore === undefined &&
     !Object.keys(c.meta).length
   )
 }
@@ -77,13 +83,17 @@ export function isEmptyChange(c: LernstandChanges): boolean {
 /** Vergleich unabhängig von der Reihenfolge der Schlüssel */
 export function same(a: unknown, b: unknown): boolean {
   if (a === b) return true
-  if (a instanceof Date || b instanceof Date) return a instanceof Date && b instanceof Date && a.getTime() === b.getTime()
+  if (a instanceof Date || b instanceof Date)
+    return a instanceof Date && b instanceof Date && a.getTime() === b.getTime()
   if (typeof a !== 'object' || typeof b !== 'object' || a === null || b === null) return false
   if (Array.isArray(a) !== Array.isArray(b)) return false
   if (Array.isArray(a) && Array.isArray(b)) return a.length === b.length && a.every((x, i) => same(x, b[i]))
   const ka = Object.keys(a).filter((k) => (a as Record<string, unknown>)[k] !== undefined)
   const kb = Object.keys(b).filter((k) => (b as Record<string, unknown>)[k] !== undefined)
-  return ka.length === kb.length && ka.every((k) => same((a as Record<string, unknown>)[k], (b as Record<string, unknown>)[k]))
+  return (
+    ka.length === kb.length &&
+    ka.every((k) => same((a as Record<string, unknown>)[k], (b as Record<string, unknown>)[k]))
+  )
 }
 
 const byKey = <T>(list: readonly T[], key: (x: T) => string) => new Map(list.map((x) => [key(x), x]))
@@ -113,7 +123,11 @@ function newEntries<T>(local: readonly T[], incoming: readonly T[], key: (x: T) 
  * zusammenzählen; das zusammengeführte Lernprotokoll kennt aber jede Runde, also gilt das Größte aus beiden Ständen und
  * dem Protokoll. Fehlende Teile bedeuten „ganz geschafft“ (Einträge von vor den Teilen).
  */
-export function mergeLesson(a: LessonProgress, b: LessonProgress, fromLog: { xp: number; count: number } = { xp: 0, count: 0 }): LessonProgress {
+export function mergeLesson(
+  a: LessonProgress,
+  b: LessonProgress,
+  fromLog: { xp: number; count: number } = { xp: 0, count: 0 },
+): LessonProgress {
   const parts = a.parts === undefined || b.parts === undefined ? undefined : Math.max(a.parts, b.parts)
   const doneAt = minOf(a.doneAt, b.doneAt)
   const freshAt = maxOf(a.freshAt, b.freshAt)
@@ -174,15 +188,68 @@ export function mergeStamped<T>(local: Stamped<T>, incoming: Stamped<T>, keys: r
 
 const deckStamp = (d: CustomDeck) => d.updatedAt ?? d.createdAt
 
+/** Zeitpunkt einer Zeichenkarte für „Lernstand zurücksetzen“: letzte Bewertung, sonst Anlage */
+export const cardTime = (c: CardRecord) => Math.max(time(c.fsrs.last_review), c.createdAt)
+
+/**
+ * Was „Lernstand zurücksetzen“ zum Zeitpunkt `at` übrig lässt (wie resetProgress in progress.svelte.ts): Lektionen,
+ * Lernkartei, Protokolle, Lerntage, Karten, Sprung und gemeisterte Rollen von davor fallen weg; Decks, Markierungen,
+ * Etappen und Einstellungen bleiben
+ */
+export function afterReset(s: Lernstand, at: number): Lernstand {
+  return {
+    ...s,
+    lessons: s.lessons.filter((l) => l.lastAt >= at),
+    items: s.items.filter((i) => i.last >= at),
+    activity: s.activity.filter((a) => a.at >= at),
+    days: s.days.filter((d) => d.at >= at),
+    cards: s.cards.filter((c) => cardTime(c) >= at),
+    cardLog: s.cardLog.filter((l) => l.at >= at),
+    jump: s.jump && s.jump.at >= at ? s.jump : undefined,
+    mastered: Object.fromEntries(Object.entries(s.mastered).filter(([, t]) => t >= at)),
+  }
+}
+
 // ---------- Zusammenführen ----------
 
 /**
  * Lernstand `incoming` (etwa aus einer Datei) in den lokalen Stand einrechnen. Gibt nur zurück, was sich am lokalen
  * Stand ändert, und was dazukam.
  */
-export function mergeLernstand(local: Lernstand, incoming: Lernstand, keys: { settings: readonly string[]; zeichen: readonly string[] }): { changes: LernstandChanges; summary: MergeSummary } {
-  const changes: LernstandChanges = { lessons: [], items: [], activity: [], days: [], cards: [], cardLog: [], decksPut: [], decksDelete: [], meta: {} }
-  const summary: MergeSummary = { parts: 0, rounds: 0, ratings: 0, days: 0, decks: 0, other: false }
+export function mergeLernstand(
+  local: Lernstand,
+  incoming: Lernstand,
+  keys: { settings: readonly string[]; zeichen: readonly string[] },
+): { changes: LernstandChanges; summary: MergeSummary } {
+  const changes: LernstandChanges = {
+    lessons: [],
+    items: [],
+    activity: [],
+    days: [],
+    cards: [],
+    cardLog: [],
+    decksPut: [],
+    decksDelete: [],
+    meta: {},
+  }
+  const summary: MergeSummary = {
+    parts: 0,
+    rounds: 0,
+    ratings: 0,
+    days: 0,
+    decks: 0,
+    other: false,
+  }
+
+  // zurückgesetzt: Älteres zählt auf keiner Seite mehr; kommt das Zurücksetzen vom anderen Gerät, wird es hier nachgeholt
+  const resetAt = Math.max(local.resetAt ?? 0, incoming.resetAt ?? 0)
+  if (resetAt) incoming = afterReset(incoming, resetAt)
+  if (resetAt > (local.resetAt ?? 0)) {
+    local = afterReset(local, resetAt)
+    changes.resetBefore = resetAt
+    changes.meta.resetAt = resetAt
+    summary.reset = true
+  }
 
   // Protokolle
   changes.activity = newEntries(local.activity, incoming.activity, activityKey)
@@ -250,7 +317,8 @@ export function mergeLernstand(local: Lernstand, incoming: Lernstand, keys: { se
   // ein leeres lokales Deck, das auf dem anderen Gerät gleichnamig mit Wörtern existiert, ist dessen Doppel: weg damit
   for (const o of local.decks) {
     if (o.words.length || incoming.decks.some((d) => d.id === o.id)) continue
-    if (incoming.decks.some((d) => d.name === o.name && d.words.length && !skipped.has(d.id))) deleted[o.id] = Math.max(deleted[o.id] ?? 0, deckStamp(o))
+    if (incoming.decks.some((d) => d.name === o.name && d.words.length && !skipped.has(d.id)))
+      deleted[o.id] = Math.max(deleted[o.id] ?? 0, deckStamp(o))
   }
   for (const o of local.decks) {
     const put = changes.decksPut.find((d) => d.id === o.id)
@@ -263,7 +331,11 @@ export function mergeLernstand(local: Lernstand, incoming: Lernstand, keys: { se
   if (!same(deleted, local.deletedDecks)) changes.meta.deletedDecks = deleted
 
   // Kleinkram in „meta“
-  const jump = !local.jump ? incoming.jump : incoming.jump && incoming.jump.at > local.jump.at ? incoming.jump : local.jump
+  const jump = !local.jump
+    ? incoming.jump
+    : incoming.jump && incoming.jump.at > local.jump.at
+      ? incoming.jump
+      : local.jump
   if (jump && !same(jump, local.jump)) changes.meta.jump = jump
 
   const mastered = { ...local.mastered }
@@ -287,13 +359,24 @@ export function mergeLernstand(local: Lernstand, incoming: Lernstand, keys: { se
   const seen = [...local.momoSeen, ...incoming.momoSeen.filter((x) => !local.momoSeen.includes(x))]
   if (seen.length !== local.momoSeen.length) changes.meta.momoSeen = [...new Set(seen)]
 
-  const settings = mergeStamped(local.settings, incoming.settings, keys.settings as (keyof Lernstand['settings']['values'])[])
+  const settings = mergeStamped(
+    local.settings,
+    incoming.settings,
+    keys.settings as (keyof Lernstand['settings']['values'])[],
+  )
   if (!same(settings, local.settings)) changes.meta.settings = settings
-  const zeichen = mergeStamped(local.zeichenSettings, incoming.zeichenSettings, keys.zeichen as (keyof Lernstand['zeichenSettings']['values'])[])
+  const zeichen = mergeStamped(
+    local.zeichenSettings,
+    incoming.zeichenSettings,
+    keys.zeichen as (keyof Lernstand['zeichenSettings']['values'])[],
+  )
   // eingeschaltete Decks: nur solche, die es nach dem Zusammenführen noch gibt
   if (zeichen.values.activeDecks) {
     const gone = new Set([...skipped, ...changes.decksDelete, ...Object.keys(deleted)])
-    zeichen.values = { ...zeichen.values, activeDecks: zeichen.values.activeDecks.filter((id) => !gone.has(id)) }
+    zeichen.values = {
+      ...zeichen.values,
+      activeDecks: zeichen.values.activeDecks.filter((id) => !gone.has(id)),
+    }
   }
   if (!same(zeichen, local.zeichenSettings)) changes.meta.zeichenSettings = zeichen
 
@@ -310,7 +393,9 @@ export function summaryText(s: MergeSummary): string {
   if (s.ratings) parts.push(n(s.ratings, 'Zeichen-Bewertung', 'Zeichen-Bewertungen'))
   if (s.days) parts.push(n(s.days, 'Lerntag', 'Lerntage'))
   if (s.decks) parts.push(n(s.decks, 'Deck', 'Decks'))
-  if (!parts.length) return s.other ? 'Kleinere Änderungen übernommen.' : 'Hier war schon alles auf dem neuesten Stand.'
+  const reset = s.reset ? 'Auf dem anderen Gerät wurde der Lernstand zurückgesetzt, hier also auch.' : ''
+  if (!parts.length)
+    return reset || (s.other ? 'Kleinere Änderungen übernommen.' : 'Hier war schon alles auf dem neuesten Stand.')
   const list = parts.length === 1 ? parts[0] : `${parts.slice(0, -1).join(', ')} und ${parts[parts.length - 1]}`
-  return `Dazugekommen: ${list}.`
+  return reset ? `${reset} Dazugekommen: ${list}.` : `Dazugekommen: ${list}.`
 }

@@ -6,7 +6,7 @@ import type { MemoryItem } from './memory'
 import type { Activity, LessonProgress } from './types'
 import type { CardLogRecord, CardRecord, CustomDeck } from './zeichen/types'
 
-interface M2Schema extends DBSchema {
+export interface M2Schema extends DBSchema {
   /** abgeschlossene Lektionen */
   lessons: { key: string; value: LessonProgress; indexes: { byLevel: number } }
   /** Lerntage als „JJJJ-M-T“ (Gerätezeit) – daraus wird die Tagesserie berechnet */

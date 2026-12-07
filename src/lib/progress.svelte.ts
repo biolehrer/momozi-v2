@@ -11,6 +11,7 @@ import { isDue, rememberRound, type ItemId, type MemoryItem } from './memory'
 import { finishPart, partsDone, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
 import type { Activity, LessonProgress } from './types'
+import { RESET_META } from './sync/stamps'
 import { INTRO_META, SESSION_META } from './zeichen/types'
 
 let lessons = $state.raw(new Map<string, LessonProgress>())
@@ -289,6 +290,8 @@ export async function resetProgress() {
     tx.objectStore('meta').delete(INTRO_META),
     tx.objectStore('meta').delete(startingWith(EXAM_KEY)),
     tx.objectStore('meta').delete(startingWith(EXAM_LAST_KEY)),
+    // für den Abgleich: Älteres gilt auch auf dem anderen Gerät als gelöscht (lib/sync/merge.ts, afterReset)
+    tx.objectStore('meta').put(Date.now(), RESET_META),
     tx.done,
   ])
   lessons = new Map()

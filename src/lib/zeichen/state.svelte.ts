@@ -68,6 +68,11 @@ async function load() {
   zeichen.ready = true
 }
 
+/** nach einem Abgleich (lib/sync/auto.svelte.ts): Einstellungen, Decks und Markierungen neu lesen, wenn der Bereich schon geladen ist */
+export async function reloadZeichen() {
+  if (zeichen.ready) await load()
+}
+
 export async function saveZeichenSettings() {
   const next = $state.snapshot(zeichen.settings) as ZeichenSettings
   const changed = changedKeys(lastSaved, next, SYNCED_ZEICHEN)
