@@ -42,6 +42,7 @@
   import TypeWord from '../components/lesson/TypeWord.svelte'
   import Translate from '../components/lesson/Translate.svelte'
   import WordChoice from '../components/lesson/WordChoice.svelte'
+  import UsageCompare from '../components/lesson/UsageCompare.svelte'
   import WordIntro from '../components/lesson/WordIntro.svelte'
   import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
   import { unitHue } from '../lib/colors'
@@ -717,6 +718,8 @@
             <WordChoice {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'pairs'}
             <Pairs {ex} {pinyin} onresult={(c, wrongItems) => result(c, { wrongItems })} />
+          {:else if ex.kind === 'usage'}
+            <UsageCompare group={ex.group} wordKey={ex.key} level={lesson?.level} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'grammar'}
             <GrammarCard id={ex.id} example={ex.example} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'build'}

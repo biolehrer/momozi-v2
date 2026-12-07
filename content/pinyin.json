@@ -6,6 +6,33 @@
   "intro": [
     "Jede Pinyin-Silbe hat einen Anlaut, einen Auslaut und einen Ton, etwa {mā}: Anlaut {m}, Auslaut {a}, 1. Ton. Viele Buchstaben klingen anders als im Deutschen."
   ],
+  "sketches": [
+    {
+      "id": "bp",
+      "title": "{b} und {p}",
+      "text": "Halte ein Blatt Papier vor den Mund: Bei {b} bleibt es ruhig, bei {p} bewegt es der kurze Hauch am Anfang."
+    },
+    {
+      "id": "jqx",
+      "title": "{j} {q} {x}",
+      "text": "Die Spitze bleibt unten hinter den Zähnen, der Zungenrücken wölbt sich hoch an den Gaumen. Bei {x} bleibt ein Spalt."
+    },
+    {
+      "id": "zh",
+      "title": "{zh} {ch} {sh}",
+      "text": "Die Spitze biegt sich hoch hinter den Zahndamm, darunter bleibt Platz. {r} klingt wie ein weiches {sh} mit Stimme."
+    },
+    {
+      "id": "zcs",
+      "title": "{z} {c} {s}",
+      "text": "Die Spitze liegt vorn an den oberen Zähnen und am Zahndamm. Bei {s} bleibt ein Spalt, durch den die Luft zischt."
+    },
+    {
+      "id": "iue",
+      "title": "{i} und {ü}",
+      "text": "Die Zunge bleibt gleich. Bei {i} sind die Lippen breit, bei {ü} rund und vorgeschoben."
+    }
+  ],
   "units": [
     {
       "id": "anlaute",
@@ -18,6 +45,7 @@
           "title": "b p m f d t n l",
           "glyph": "b p",
           "goal": "Der Hauch unterscheidet {b} von {p} und {d} von {t}.",
+          "sketches": ["bp"],
           "sounds": [
             {
               "sound": "b",
@@ -88,6 +116,7 @@
           "title": "g k h j q x",
           "glyph": "j q x",
           "goal": "Hinten im Mund {g}, {k} und {h}, mit flacher Zunge {j}, {q} und {x}.",
+          "sketches": ["jqx"],
           "sounds": [
             {
               "sound": "g",
@@ -147,6 +176,7 @@
           "title": "zh ch sh r z c s",
           "glyph": "zh z",
           "goal": "Bei {zh}, {ch}, {sh} und {r} biegt sich die Zunge nach hinten, bei {z}, {c} und {s} bleibt sie vorn.",
+          "sketches": ["zh", "zcs"],
           "sounds": [
             {
               "sound": "zh",
@@ -225,6 +255,7 @@
           "title": "Vokale",
           "glyph": "a e",
           "goal": "Einzelne Vokale und {ai}, {ei}, {ao}, {ou}. Vorsicht bei {e} und {ei}.",
+          "sketches": ["iue"],
           "sounds": [
             {
               "sound": "a",
@@ -431,6 +462,7 @@
           "title": "u- und ü-Reihe",
           "glyph": "u ü",
           "goal": "Das {u} oder {ü} gleitet ohne Pause in den nächsten Laut.",
+          "sketches": ["iue"],
           "sounds": [
             {
               "sound": "ua",

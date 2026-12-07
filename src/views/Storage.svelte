@@ -101,7 +101,7 @@
         out.splice(at < 0 ? out.length : at, 0, {
           id: 'silben',
           title: 'Silbentabelle',
-          about: 'Ton aller Silben unter „Pinyin üben“',
+          about: 'Ton aller Silben unter „Pinyin“',
           more: false,
           audio: absolute(files),
           strokes: [],

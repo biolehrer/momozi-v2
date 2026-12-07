@@ -7,6 +7,7 @@
   // half: der halbe 3. Ton auf der ersten Silbe eines Worts (tief, ohne Anstieg; Tonpaare).
   // grid: groß in den Etappen unter „Töne“: fünf feine Linien für die Tonhöhen 1 (tief) bis 5 (hoch), wie die Tonziffern
   // nach Chao (55, 35, 214, 51), links klein beschriftet.
+  // draw: Die Linie zeichnet sich beim Erscheinen einmal von links nach rechts (nach einer Antwort; `drawDelay` in s).
   import { contourMotion, contourPath, type ToneNumber } from '../../lib/tones'
 
   let {
@@ -15,7 +16,17 @@
     run = null,
     half = false,
     grid = false,
-  }: { tone: ToneNumber; size?: number; run?: { delay: number; dur: number } | null; half?: boolean; grid?: boolean } = $props()
+    draw = false,
+    drawDelay = 0,
+  }: {
+    tone: ToneNumber
+    size?: number
+    run?: { delay: number; dur: number } | null
+    half?: boolean
+    grid?: boolean
+    draw?: boolean
+    drawDelay?: number
+  } = $props()
   /** Tonhöhe 5 bis 1 im Feld 48 × 32 (wie contourPath in lib/tones.ts) */
   const LEVELS = [5, 4, 3, 2, 1].map((n) => ({ n, y: 6 + (5 - n) * 5.5 }))
   const d = $derived(contourPath(tone, half))
@@ -39,7 +50,7 @@
     <line class="guide" x1="2" y1="28" x2="46" y2="28" />
   {/if}
   {#if d}
-    <path {d} />
+    <path {d} class:draw pathLength={draw ? 1 : undefined} style:--draw-delay={draw ? `${drawDelay}s` : undefined} />
     {#if motion}
       {#key run}
         <circle class="bead" r="4.5">
@@ -117,6 +128,23 @@
     fill: var(--surface);
     stroke: var(--c);
     stroke-width: 2.5;
+  }
+  .draw {
+    stroke-dasharray: 1;
+    animation: draw 0.45s var(--draw-delay, 0s) ease-out both;
+  }
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .draw {
+      animation: none;
+    }
   }
   .dot.beat {
     animation: beat 0.3s var(--beat-delay, 0s) ease-out;

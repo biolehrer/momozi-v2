@@ -3,6 +3,7 @@
   // Übung, bewertet nichts), Aussprache, Bedeutungen, zu einem eigenen Deck hinzufügen, markieren oder ausblenden und der
   // Lernstand je Abfrageart. Geöffnet aus der Wortsuche (dann mit ?ziel=Deck), aus „Wörter hinzufügen“ eines Decks
   // (?deck=…&from=auswahl) oder aus einem Deck (?deck=…). Wörter aus dem Wörterbuch bringen sich selbst mit (?w=…).
+  // Unter „Gebrauch“ steht, wie man das Wort sagt, und „Nicht verwechseln“ mit Wörtern gleicher deutscher Bedeutung.
   import { onMount } from 'svelte'
   import Hanzi from '../../components/Hanzi.svelte'
   import Header from '../../components/Header.svelte'
@@ -12,10 +13,12 @@
   import DrawSheet from '../../components/zeichen/DrawSheet.svelte'
   import WordSpeak from '../../components/zeichen/WordSpeak.svelte'
   import WritingPad from '../../components/zeichen/WritingPad.svelte'
+  import UsageNotes from '../../components/UsageNotes.svelte'
   import { course } from '../../lib/course.svelte'
   import { alsoPinyin } from '../../lib/pinyin'
   import { back, route } from '../../lib/router.svelte'
   import { wordKey, type Word } from '../../lib/types'
+  import { referenceView } from '../../lib/word-usage'
   import { isFlagged, isHidden, marks, setMark } from '../../lib/zeichen/marks.svelte'
   import { SENSE_SEP } from '../../lib/zeichen/meaning'
   import { dueOf, typesFor } from '../../lib/zeichen/plan'
@@ -57,6 +60,8 @@
   }
 
   const word = findWord()
+  /** wie man das Wort gebraucht, und Wörter mit gleicher deutscher Bedeutung (lib/word-usage.ts) */
+  const usage = word && course.data ? referenceView(wordKey(word), course.data.usage) : { own: [], confusable: [] }
   const reviewed = !!word && isReviewedWord(word)
   let progress = $state(new Map<QuizType, CardRecord>())
   let pads: (WritingPad | undefined)[] = $state([])
@@ -197,6 +202,11 @@
           <li>{sense}</li>
         {/each}
       </ul>
+    {/if}
+
+    {#if usage.own.length || usage.confusable.length}
+      <p class="section-title">Gebrauch</p>
+      <div class="card stack usage"><UsageNotes wordKey={wordKey(word)} view={usage} /></div>
     {/if}
 
     <p class="section-title">Lernstand</p>

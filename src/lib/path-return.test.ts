@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { NO_CHANGES, pathChanges, returnTimeline, type PathSnapshot } from './path-return'
+import { MEMO_MAX_AGE_MS, NO_CHANGES, decodePath, encodePath, hasChanges, pathChanges, returnTimeline, type PathSnapshot } from './path-return'
 
 const snap = (parts: [string, number][], reached: string[], done: string[]): PathSnapshot => ({
   parts: new Map(parts),
@@ -83,7 +83,7 @@ describe('returnTimeline', () => {
     expect(t.trail).toBeLessThan(t.pop)
   })
 
-  it('Station geschafft: Ring wächst, schließt sich, pulsiert, fällt, dann Stempel, Weg und Momo', () => {
+  it('Station geschafft: Ring wächst, schließt sich, sinkt, Knoten füllt sich, dann Stempel, Weg und Momo', () => {
     const before = { ...snap([['l1', 2]], ['l1'], []), finished: new Set<string>() }
     const after = { ...snap([['l1', 3]], ['l1', 't1'], ['l1']), finished: new Set(['l1']) }
     const t = returnTimeline(pathChanges(before, after, 't1'))
@@ -91,7 +91,7 @@ describe('returnTimeline', () => {
     expect(t.join).toBeLessThan(t.pulse)
     expect(t.pulse).toBeLessThan(t.fall)
     expect(t.fall).toBeLessThan(t.filled)
-    expect(t.filled).toBeLessThan(t.stamp)
+    expect(t.filled).toBeLessThanOrEqual(t.stamp)
     expect(t.stamp).toBeLessThan(t.trail)
     expect(t.trail).toBeLessThan(t.pop)
   })
@@ -102,5 +102,35 @@ describe('returnTimeline', () => {
     const t = returnTimeline(c)
     expect(t.trail).toBeCloseTo(0.3)
     expect(t.pop).toBeCloseTo(0.9)
+  })
+})
+
+describe('Merkstelle über ein Neuladen hinweg', () => {
+  const s: PathSnapshot = {
+    parts: new Map([['l1', 2]]),
+    reached: new Set(['l1']),
+    done: new Set<string>(),
+    sealed: new Set(['u1']),
+    finished: new Set(['l0']),
+  }
+
+  it('übersteht JSON und vergleicht danach wie vorher', () => {
+    const back = decodePath(encodePath(s, 1000), 2000)!
+    expect([...back.parts]).toEqual([['l1', 2]])
+    expect([...back.finished!]).toEqual(['l0'])
+    expect(back.mastered).toBeUndefined()
+    const now = { ...s, parts: new Map([['l1', 3]]), reached: new Set(['l1', 't1']), finished: new Set(['l0', 'l1']) }
+    expect(pathChanges(back, now, 't1').closed).toBe('l1')
+  })
+
+  it('zu alt, kaputt oder fehlend: nichts zu vergleichen', () => {
+    expect(decodePath(encodePath(s, 0), MEMO_MAX_AGE_MS + 1)).toBeNull()
+    expect(decodePath('{kaputt', 0)).toBeNull()
+    expect(decodePath(null, 0)).toBeNull()
+  })
+
+  it('weiß, ob sich etwas bewegt', () => {
+    expect(hasChanges(NO_CHANGES)).toBe(false)
+    expect(hasChanges({ ...NO_CHANGES, closed: 'l1' })).toBe(true)
   })
 })

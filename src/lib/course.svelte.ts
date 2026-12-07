@@ -8,7 +8,8 @@
 // Aufgabensätze des Abschlusstests im HSK-Format (content/hskN/exam.json, lib/exam.ts) und die geprüften weiteren
 // Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum
 // Abschluss jeder Einheit das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json,
-// lib/recap.ts), nur mit Prüfvermerk.
+// lib/recap.ts), nur mit Prüfvermerk. Für die Karte „Neues Wort“ der Gebrauch von Wörtern und Wortgruppen mit gleicher
+// deutscher Bedeutung (content/hskN/word-usage.json, lib/word-usage.ts), nur mit Prüfvermerk.
 import {
   allLinesVoiced,
   buildNodes,
@@ -50,6 +51,7 @@ import type { PinyinFile } from './pinyin-course'
 import type { ToneFile } from './tones'
 import { wordKey, type Word, type WordListInfo } from './types'
 import { zhReader, type ZhReader } from './zh-text'
+import { introOrder, usageIndex, type UsageIndex, type WordUsageFile } from './word-usage'
 
 const modules = import.meta.glob('/content/**/*.json', { import: 'default' })
 
@@ -76,6 +78,10 @@ export interface Course extends CourseIndex {
   exam: ReadonlyMap<number, ExamFile>
   /** Zerlegung ausgewählter Wörter für die Karte „Neues Wort“ (content/hskN/word-parts.json, nur mit Prüfvermerk) */
   parts: ReadonlyMap<string, readonly WordPart[]>
+  /** Gebrauchszeilen und Wortgruppen für die Karte „Neues Wort“ (content/hskN/word-usage.json, nur mit Prüfvermerk) */
+  usage: UsageIndex
+  /** Reihenfolge, in der der Pfad die Wörter vorstellt (introOrder): mit welchen Wörtern man ein neues verwechseln kann */
+  wordOrder: ReadonlyMap<string, number>
   /** Abschluss je Einheit (Unit.id): Zeichen und „Das kannst du jetzt“, nur geprüfte */
   recaps: ReadonlyMap<string, UnitRecapEntry>
   /** neue Wörter und Zeichen je Einheit (Unit.id) */
@@ -149,9 +155,10 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const parts = new Map<string, readonly WordPart[]>()
   const practice = new Map<string, readonly string[]>()
   const recapFiles: (RecapFile | undefined)[] = []
+  const usageFiles: WordUsageFile[] = []
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex, wp, gp, rc] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp, gp, rc, wu] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -162,8 +169,10 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<WordPartsFile>(`/content/hsk${level}/word-parts.json`),
         content<GrammarPracticeFile>(`/content/hsk${level}/grammar-practice.json`),
         content<RecapFile>(`/content/hsk${level}/recap.json`),
+        content<WordUsageFile>(`/content/hsk${level}/word-usage.json`),
       ])
       recapFiles.push(rc)
+      if (wu && isReviewed(wu.reviewed)) usageFiles.push(wu)
       for (const [k, v] of practiceByGrammar([gp])) practice.set(k, v)
       if (wp && isReviewed(wp.reviewed)) for (const [k, v] of Object.entries(wp.words)) parts.set(k, v)
       if (l) lessonFiles.push(l)
@@ -225,6 +234,8 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     texts,
     exam,
     parts,
+    usage: usageIndex(usageFiles),
+    wordOrder: introOrder(path),
     recaps: recapsOf(recapFiles),
     unitCounts: unitCounts(lessonFiles),
     words,

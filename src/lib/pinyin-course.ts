@@ -3,6 +3,7 @@
 // Hier steht nur Rechenlogik ohne Svelte-Zustand: welche Aufgaben eine Runde stellt, wie sie abläuft und was als
 // geschafft gilt (Tests: pinyin-course.test.ts). Silben mit Ton als Schlüssel wie in pinyin-table.ts („ba1“, „lv4“).
 import type { Reviewed } from './content.ts'
+import { cellOf, splitSyllableKey, TABLE_FINALS } from './pinyin-table.ts'
 import { shuffle, type Rng } from './rng.ts'
 
 /** Was die Etappen einer Gruppe üben: Anlaute, Auslaute oder Schreibregeln */
@@ -37,6 +38,8 @@ export interface PinyinStage {
   /** Erklärung vor den Lauten, optional */
   intro?: string
   sounds: PinyinSound[]
+  /** Mundskizzen zu dieser Etappe (ids aus `sketches` der Datei), über den Lauten */
+  sketches?: string[]
   /** Hinweis am Ende, optional */
   tip?: string
   /** Gruppen ähnlicher Silben im selben Ton: eine erklingt, man wählt, welche */
@@ -55,7 +58,41 @@ export interface PinyinUnit {
 export interface PinyinFile {
   reviewed?: Reviewed
   intro: string[]
+  /** Mundskizzen (Bilder: public/pinyin/mund/<id>.svg), in den Etappen über `sketches` gezeigt */
+  sketches?: MouthSketch[]
   units: PinyinUnit[]
+}
+
+/**
+ * Mundskizze: Kopf im Schnitt (Zunge, Luft) oder Lippen von vorn, gezeichnet von scripts/pinyin/mundskizzen.py.
+ * Titel und Text ausgezeichnet wie die Aussprachehilfen (lib/sound-hint.ts).
+ */
+export interface MouthSketch {
+  id: MouthSketchId
+  title: string
+  text: string
+}
+
+/** die Skizzen, die es als Bild gibt */
+export const MOUTH_SKETCHES = ['bp', 'jqx', 'zh', 'zcs', 'iue'] as const
+export type MouthSketchId = (typeof MOUTH_SKETCHES)[number]
+
+/** Skizzen mit einem Bild je Laut (drei nebeneinander); groß zeigt die App sie einzeln untereinander */
+export const SKETCH_PANELS: Readonly<Partial<Record<MouthSketchId, number>>> = { jqx: 3, zh: 3, zcs: 3 }
+
+/** Adresse des Bilds einer Mundskizze, mit `panel` (1, 2, …) das Bild eines einzelnen Lauts */
+export const sketchUrl = (id: string, base = '/', panel?: number) => `${base}pinyin/mund/${id}${panel ? `-${panel}` : ''}.svg`
+
+/** Bilder, die groß erscheinen: die einzelnen Laute, sonst das ganze Bild */
+export function sketchBigUrls(id: MouthSketchId, base = '/'): string[] {
+  const n = SKETCH_PANELS[id] ?? 0
+  return n ? Array.from({ length: n }, (_, i) => sketchUrl(id, base, i + 1)) : [sketchUrl(id, base)]
+}
+
+/** Skizzen einer Etappe in ihrer Reihenfolge (unbekannte ids fallen weg) */
+export function stageSketches(file: Pick<PinyinFile, 'sketches'>, stage: Pick<PinyinStage, 'sketches'>): MouthSketch[] {
+  const all = file.sketches ?? []
+  return (stage.sketches ?? []).flatMap((id) => all.filter((k) => k.id === id))
 }
 
 /** eine Aufgabe der Runde */
@@ -202,6 +239,11 @@ export function answerRun(r: PinyinRun, correct: boolean): PinyinRun {
   return next
 }
 
+/** Silben, die in dieser Runde beim ersten Versuch falsch waren (für den Abschluss), ohne Doppelte */
+export function missedSyllables(r: PinyinRun): string[] {
+  return [...new Set(r.missed.map((at) => r.queue[at]?.say).filter((k): k is string => !!k))]
+}
+
 /** Lernstand des Bereichs (gespeichert unter meta „pinyin“): je geschaffter Etappe wann und wie gut */
 export interface PinyinProgress {
   stages: Record<string, { at: number; best: number }>
@@ -254,6 +296,63 @@ export const PATH_SEALS = {
   pinyin: { hanzi: '拼', name: 'Pinyin' },
   tones: { hanzi: '声', name: 'Töne' },
 } as const
+
+/**
+ * Silben zum Nachsprechen in einer Etappe (components/pinyin/SyllableMimic.svelte): je Laut die erste Beispielsilbe,
+ * deren Aufnahme taugt (`usable`), in der Reihenfolge der Laute. Die Schreib-Etappen (mit `spell`) haben keine: Dort
+ * geht es um die Schrift, nicht um den Klang.
+ */
+export function mimicSyllables(stage: PinyinStage, usable: (key: string) => boolean): { sound: string; key: string }[] {
+  if (stage.spell?.length) return []
+  const out: { sound: string; key: string }[] = []
+  const seen = new Set<string>()
+  for (const s of stage.sounds) {
+    const key = s.examples.find((k) => usable(k) && !seen.has(k))
+    if (!key) continue
+    seen.add(key)
+    out.push({ sound: s.sound, key })
+  }
+  return out
+}
+
+/** Laute, die „wie im Deutschen“ klingen: Ihr Unterschied braucht nach einem Fehler keinen Merksatz */
+const PLAIN_SOUND = /^wie im deutschen$/i
+
+/**
+ * Merksatz nach einer verwechselten Silbe (Runde einer Etappe): die Laute der Etappe, in denen sich die Silben `keys`
+ * unterscheiden, je mit ihrer kurzen Hilfe, in der Reihenfolge von `keys` (die richtige Silbe zuerst übergeben). In
+ * den Anlaut-Etappen zählt der Anlaut, in den Auslaut-Etappen der Auslaut (iu und iou, ü und v sind derselbe). Leer,
+ * wenn ein Laut nicht in der Etappe steht, sich nichts unterscheidet, alle nur „wie im Deutschen“ klingen oder die
+ * Etappe Schreibregeln übt.
+ */
+export function contrastSounds(stage: Pick<PinyinStage, 'sounds'>, focus: PinyinFocus, keys: readonly string[]): PinyinSound[] {
+  if (focus === 'spelling') return []
+  const finalId = (sound: string) => TABLE_FINALS.find((f) => f.label === sound)?.id ?? sound.replace(/ü/g, 'v')
+  const out: PinyinSound[] = []
+  for (const key of keys) {
+    const syl = splitSyllableKey(key)?.syllable
+    if (!syl) return []
+    const cell = cellOf(syl)
+    const part = focus === 'initial' ? cell.initial : cell.final
+    const sound = stage.sounds.find((s) => (focus === 'initial' ? s.sound === part : finalId(s.sound) === part))
+    if (!sound) return []
+    if (!out.includes(sound)) out.push(sound)
+  }
+  if (out.length < 2 || out.every((s) => PLAIN_SOUND.test(s.text.trim()))) return []
+  return out
+}
+
+/**
+ * Stand eines kurzen Pfads auf seiner Kachel unter „Üben“: null, solange nichts geschafft ist (dann steht dort, was
+ * der Bereich bietet), sonst „3 von 9 · Nächste: n und ng“ bzw. „Alle 9 Etappen geschafft“.
+ */
+export function pathLine(file: StageFile<{ id: string; title: string }>, p: PinyinProgress): string | null {
+  const done = doneCount(file, p)
+  if (!done) return null
+  const total = allStages(file).length
+  const next = nextStage(file, p)
+  return next ? `${done} von ${total} · Nächste: ${next.title}` : `Alle ${total} Etappen geschafft`
+}
 
 /** Etappe nach `id` im Pfad */
 export function stageAfter<S extends { id: string } = PinyinStage>(file: StageFile<S>, id: string): S | undefined {

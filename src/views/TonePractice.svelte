@@ -58,6 +58,8 @@
   } from '../lib/tone-pairs'
   import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions, toneProgress } from '../lib/tone-progress.svelte'
   import RollSeal from '../components/RollSeal.svelte'
+  import StageStamp from '../components/stages/StageStamp.svelte'
+  import { staffLevel, staffTone } from '../lib/stage-art'
   import { stampCue } from '../lib/cues'
   import { confusionRound, parsePair, topConfusion, type ToneAnswer } from '../lib/tone-confusions'
   import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tone-stages'
@@ -72,6 +74,8 @@
   /** Etappe unter „Töne“, deren Runde das ist (sonst die freie Übung aus der Übersicht) */
   const stage = allStages({ units }).find((s) => s.id === route.query.get('etappe'))
   const after = stage ? stageAfter({ units }, stage.id) : undefined
+  /** Farbe des Stempels: die Tonfarbe der Etappe auf der Tonleiter (lib/stage-art.ts) */
+  const stampColor = stage ? `var(--tone${staffTone(staffLevel(allStages({ units }).findIndex((s) => s.id === stage.id)))})` : undefined
   /** gezielte Runde zu zwei oft verwechselten Tönen (#/toene-ueben?verwechslung=2-3): nur Einsilber dieser Töne, nur sie zur Wahl */
   const confusion = stage ? null : parsePair(route.query.get('verwechslung'))
   const kind: ToneDrillKind = stage?.drill ?? (route.query.get('art') === 'paare' && !confusion ? 'pairs' : 'tones')
@@ -294,9 +298,14 @@
 
 <svelte:window {onkeydown} />
 
+<!-- Ziel der Etappe klein unter der Hörtaste (bleibt nach der Antwort stehen, damit die Karten nicht springen) -->
+{#snippet hint()}
+  {#if stage?.goal}<p class="ex-hint">{stage.goal}</p>{/if}
+{/snippet}
+
 <svelte:head><title>{stage ? `${stage.title} – Töne` : confusion ? `${confusion[0]}. und ${confusion[1]}. Ton – Töne` : pairs ? 'Tonpaare üben' : 'Töne üben'} – Momozì 2</title></svelte:head>
 
-<div class="drill">
+<div class="drill ex-page">
   <div class="top">
     <button class="icon-btn" aria-label="Übung schließen" onclick={leave}><Icon name="close" /></button>
     {#if !finished}
@@ -322,9 +331,13 @@
           <span class="path-seal"><RollSeal hanzi={PATH_SEALS.tones.hanzi} sealed fresh /></span>
           <h1>Töne geschafft!</h1>
           <p class="muted">Alle Etappen sind abgehakt. Das Siegel steht jetzt am Ende des Pfads.</p>
+        {:else if stage}
+          <StageStamp glyph={stage.glyph} color={stampColor} />
+          <h1>Etappe geschafft!</h1>
+          <p class="stage-title">{stage.title}</p>
         {:else}
           <div class="seal" aria-hidden="true"><span lang="zh-Hans">好</span></div>
-          <h1>{stage ? 'Etappe geschafft!' : 'Runde geschafft!'}</h1>
+          <h1>Runde geschafft!</h1>
         {/if}
         <p class="muted">Beim ersten Versuch richtig: {drill.firstRight} von {drill.total}</p>
         <div class="scores">
@@ -365,7 +378,9 @@
           {#if stage}
             <button class="btn" onclick={newRound}>Noch eine Runde</button>
             {#if after}
-              <button class="btn primary" onclick={() => go(`/toene/etappe?id=${after.id}`, { replace: true })}>Nächste Etappe</button>
+              <button class="btn primary next-stage" onclick={() => go(`/toene/etappe?id=${after.id}`, { replace: true })}
+                ><span class="ns-kicker">Nächste Etappe</span><span class="ns-title">{after.title}</span></button
+              >
             {:else}
               <button class="btn primary" onclick={leave}>Fertig</button>
             {/if}
@@ -388,11 +403,14 @@
       </div>
     {:else if listChoice}
       {#key step}
-        <div class="ex card-in">
+        <div class="card-in">
+        <div class="ex thumb sheet-room">
+          <div class="ex-side">
           {#if kind === 'contrast'}
             <p class="ex-label">Welches Wort hörst du?</p>
             <div class="prompt">
               <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => play(current!)} active={audio.playing === current} />
+              {@render hint()}
             </div>
           {:else}
             {@const syl = syllablesOfKey(current)[0] ?? ''}
@@ -410,6 +428,8 @@
               {/if}
             </div>
           {/if}
+          </div>
+          <div class="ex-stage">
           <div class="choices" class:two={choiceList.length === 2} class:three={choiceList.length === 3}>
             {#each choiceList as c, i (c)}
               {@const good = kind === 'contrast' ? c === current : c === right}
@@ -435,11 +455,15 @@
               </button>
             {/each}
           </div>
+          </div>
+        </div>
         </div>
       {/key}
     {:else if pairs && answer}
       {#key step}
-        <div class="ex card-in">
+        <div class="card-in">
+        <div class="ex thumb sheet-room">
+          <div class="ex-side">
           <p class="ex-label">Welche Töne hörst du?</p>
           <div class="prompt">
             <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => play(current!)} active={audio.playing === current} />
@@ -448,7 +472,10 @@
                 {#each spokenSyllables as syl, i (i)}{#if i}{' '}{/if}<span class="tone{answer[i]}">{syl}</span>{/each}
               {:else}{pairBare(current)}{/if}
             </p>
+            {@render hint()}
           </div>
+          </div>
+          <div class="ex-stage">
           <div class="choices">
             {#each options as o, i (o.join('+'))}
               {@const good = same(o, answer)}
@@ -464,8 +491,8 @@
               >
                 <kbd class="key">{i + 1}</kbd>
                 <span class="pair-contours" aria-hidden="true">
-                  <ToneContour tone={o[0]} half={o[0] === 3} size={38} />
-                  <ToneContour tone={o[1]} size={38} />
+                  <ToneContour tone={o[0]} half={o[0] === 3} size={52} />
+                  <ToneContour tone={o[1]} size={52} />
                 </span>
                 <span class="choice-py pair-py">{pairPinyin(current, o)}</span>
                 <span class="muted small">{pairShort(o)}</span>
@@ -473,18 +500,26 @@
               </button>
             {/each}
           </div>
+          </div>
+        </div>
         </div>
       {/key}
     {:else if tone}
       {#key step}
-        <div class="ex card-in">
+        <div class="card-in">
+        <div class="ex thumb sheet-room">
+          <div class="ex-side">
           <p class="ex-label">{confusion ? `${confusion[0]}. oder ${confusion[1]}. Ton?` : 'Welchen Ton hörst du?'}</p>
           <div class="prompt">
             <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(current!)} active={audio.playing === current} />
             <p class="syllable" class:revealed={!!chosen}>
               {#if chosen}<span class="tone{tone}">{withTone(tone)}</span>{:else}{withTone(5)}{/if}
+              {#if chosen}<span class="heard" aria-hidden="true"><ToneContour {tone} size={60} draw /></span>{/if}
             </p>
+            {@render hint()}
           </div>
+          </div>
+          <div class="ex-stage">
           <div class="choices" class:two={toneChoices.length === 2}>
             {#each toneChoices as t (t)}
               <button
@@ -497,13 +532,15 @@
                 onclick={() => choose(t)}
               >
                 <kbd class="key">{t}</kbd>
-                <ToneContour tone={t} size={44} />
+                <ToneContour tone={t} size={56} />
                 <span class="choice-py">{withTone(t)}</span>
                 <span class="muted small">{t}. Ton</span>
                 <OptionMark mark={!chosen ? null : t === tone ? 'good' : chosen === t ? 'bad' : null} />
               </button>
             {/each}
           </div>
+          </div>
+        </div>
         </div>
       {/key}
     {/if}
@@ -585,6 +622,53 @@
   }
   .card-in {
     animation: card-in 0.2s ease-out;
+  }
+  /* Runde wie eine Lektion (app.css „Lektion“): Die Übung füllt die Fläche bis unten, die Antworten rutschen in den
+     Daumenbereich (.thumb); darunter bleibt Platz für das Fenster der Rückmeldung (.sheet-room) */
+  .body:has(> .card-in > .ex) {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: calc(16px + var(--safe-bottom));
+  }
+  @media (max-width: 699px) {
+    .ex.thumb > .ex-stage > .choices {
+      margin-top: auto;
+    }
+    /* vier Karten passen mit dem Fenster der Rückmeldung darunter auf den Bildschirm */
+    .choice {
+      min-height: 100px;
+    }
+  }
+  .card-in:has(> .ex) {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    --sheet-room: 130px;
+  }
+  .ex-hint {
+    max-width: 30rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+  /* nach der Antwort: die gehörte Tonkurve zeichnet sich neben der Silbe */
+  .heard {
+    display: inline-flex;
+    vertical-align: middle;
+    margin-left: 10px;
+  }
+  /* Querformat (app.css „Lektion im Querformat“): Kopf und Inhalt bis 1120 px breit, Aufgabe links, Antworten rechts */
+  @media (orientation: landscape) and (min-width: 700px) and (min-height: 340px) {
+    .drill:has(.ex) .top {
+      max-width: 1120px;
+      padding-inline: 22px 32px;
+    }
+    .body:has(> .card-in > .ex) {
+      padding-inline: max(32px, calc((100% - 1120px) / 2 + 32px));
+    }
+    .ex-stage .choice {
+      min-height: clamp(110px, 20vh, 180px);
+    }
   }
   .loading {
     padding-top: 30vh;
@@ -723,6 +807,26 @@
   }
   .done h1 {
     margin: 0;
+  }
+  .stage-title {
+    margin-top: -8px !important;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  /* große Taste zur nächsten Etappe mit ihrem Namen */
+  .next-stage {
+    flex-direction: column;
+    gap: 0;
+    line-height: 1.2;
+  }
+  .ns-kicker {
+    font-size: 0.75rem;
+    font-weight: 650;
+    opacity: 0.85;
+  }
+  .ns-title {
+    font-weight: 750;
   }
   .done p {
     margin: 0;

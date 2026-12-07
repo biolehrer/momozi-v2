@@ -1,0 +1,119 @@
+import { describe, expect, it } from 'vitest'
+import type { Word } from '../../src/lib/types'
+import { zhReader } from '../../src/lib/zh-text'
+import { checkWordUsage } from './usage-rules'
+
+const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
+const words = new Map<string, Word>([
+  W('我', 'wo3', 'ich'),
+  W('对不起', 'dui4 bu5 qi3', 'Entschuldigung!; es tut mir leid'),
+  W('不好意思', 'bu4 hao3 yi4 si5', 'Entschuldigung!; verlegen sein'),
+  W('谢谢', 'xie4 xie5', 'danke'),
+  W('老师', 'lao3 shi1', 'Lehrer(in)'),
+  W('好', 'hao3', 'gut'),
+])
+const TODAY = '2026-12-06'
+const FILE = 'content/hsk1/word-usage.json'
+const lesson = (ws: string[]) => ({ level: 1, words: ws, grammar: [], sentences: [], practice: [], review: [] })
+const path = [lesson(['我|wo3', '谢谢|xie4 xie5', '对不起|dui4 bu5 qi3']), lesson(['老师|lao3 shi1', '不好意思|bu4 hao3 yi4 si5', '好|hao3'])]
+const ctx = { words, names: new Set<string>(), path, reader: zhReader(words, () => true, []), today: TODAY }
+
+function valid(): Record<string, unknown> {
+  return {
+    level: 1,
+    reviewed: { by: 'Claude', date: TODAY },
+    usage: { '谢谢|xie4 xie5': 'Wem man dankt, steht dahinter: 谢谢我.' },
+    groups: [
+      {
+        id: 'entschuldigung',
+        de: 'Entschuldigung',
+        lines: [
+          { words: ['对不起|dui4 bu5 qi3'], text: 'Echte Entschuldigung.' },
+          { words: ['不好意思|bu4 hao3 yi4 si5'], text: 'Leichtes sorry, auch zu 老师.' },
+        ],
+        tip: 'Im Zweifel 不好意思.',
+      },
+    ],
+  }
+}
+
+describe('checkWordUsage', () => {
+  it('lässt eine gültige Datei durch', () => {
+    const r = checkWordUsage(FILE, valid(), ctx)
+    expect(r.problems).toEqual([])
+    expect(r.summary).toBe('1 Gebrauchszeilen, 1 Wortgruppen mit 2 Zeilen und 0 Fragen, 1 Paare mit gleicher Bedeutung geprüft')
+  })
+
+  it('verlangt eine Gruppe oder Begründung für Wörter mit gleicher Bedeutung', () => {
+    const d = valid()
+    delete d.groups
+    expect(checkWordUsage(FILE, d, ctx).problems).toEqual([
+      `${FILE}: 对不起 und 不好意思 teilen sich eine deutsche Bedeutung: in eine Gruppe aufnehmen (mit Gebrauch) oder unter distinct begründen`,
+    ])
+    d.distinct = [{ words: ['对不起|dui4 bu5 qi3', '不好意思|bu4 hao3 yi4 si5'], why: 'Nur zum Testen.' }]
+    expect(checkWordUsage(FILE, d, ctx).problems).toEqual([])
+  })
+
+  it('meldet überflüssige Einträge unter distinct', () => {
+    const d = { ...valid(), distinct: [{ words: ['我|wo3', '老师|lao3 shi1'], why: 'Grund.' }] }
+    expect(checkWordUsage(FILE, d, ctx).problems).toHaveLength(2)
+  })
+
+  it('erlaubt im Text nur Wörter, die man dort schon kennt', () => {
+    const d = valid()
+    // 老师 kommt erst in Lektion 2; die Zeile von 对不起 steht schon auf seiner Karte in Lektion 1
+    ;(d.groups as { lines: { text: string }[] }[])[0].lines[0].text = 'Echte Entschuldigung, auch zu 老师.'
+    expect(checkWordUsage(FILE, d, ctx).problems).toEqual([
+      `${FILE}: Karte 对不起: „老师“ in „Echte Entschuldigung, auch zu …“ nutzt Wörter, die dort noch nicht gelernt sind`,
+    ])
+  })
+
+  it('prüft Form, Wörter und Längen', () => {
+    const d = valid()
+    d.level = 2
+    d.extra = 1
+    d.usage = { '对不起|dui4 bu5 qi3': 'Doppelt.', '水|shui3': 'Wasser.' }
+    ;(d.groups as Record<string, unknown>[])[0].id = 'Groß'
+    ;(d.groups as Record<string, unknown>[])[0].de = 'x'.repeat(40)
+    ;(d.groups as { lines: unknown[] }[])[0].lines.push({ words: ['我|wo3'], text: 'x'.repeat(200) })
+    const problems = checkWordUsage(FILE, d, ctx).problems.join('\n')
+    expect(problems).toContain('level muss 1 sein')
+    expect(problems).toContain('unbekanntes Feld „extra“')
+    expect(problems).toContain('„水|shui3“ ist kein Wort')
+    expect(problems).toContain('对不起 hat schon eine einzelne Gebrauchszeile')
+    expect(problems).toContain('id in Kleinbuchstaben')
+    expect(problems).toContain('de: 40 Zeichen')
+    expect(problems).toContain('200 Zeichen, höchstens 150')
+  })
+
+  it('verlangt Wörter, die der Lernpfad einführt', () => {
+    const d = valid()
+    const other = new Map(words)
+    other.set('水|shui3', { s: '水', n: 'shui3', m: 'Wasser' })
+    d.usage = { '水|shui3': 'Wasser.' }
+    expect(checkWordUsage(FILE, d, { ...ctx, words: other }).problems).toEqual([`${FILE}: usage 水|shui3: 水 wird im Lernpfad bis HSK 1 nicht eingeführt`])
+  })
+
+  it('prüft die Fragen „Was passt besser?“', () => {
+    const d = valid()
+    const g = (d.groups as Record<string, unknown>[])[0]
+    g.quiz = [{ text: 'Du hast etwas Schlimmes getan.', answer: '对不起|dui4 bu5 qi3', wrong: ['不好意思|bu4 hao3 yi4 si5'] }]
+    expect(checkWordUsage(FILE, d, ctx).problems).toEqual([])
+    g.quiz = [
+      { text: 'Lage', answer: '我|wo3', wrong: [] },
+      { text: 'Lage', answer: '对不起|dui4 bu5 qi3', wrong: ['对不起|dui4 bu5 qi3'], extra: 1 },
+    ]
+    const problems = checkWordUsage(FILE, d, ctx).problems.join('\n')
+    expect(problems).toContain('Frage 1: answer „我|wo3“ ist kein Wort der Gruppe')
+    expect(problems).toContain('Frage 1: wrong braucht mindestens ein Wort')
+    expect(problems).toContain('Frage 2: Antworten doppelt')
+    expect(problems).toContain('Frage 2: unbekanntes Feld „extra“')
+  })
+
+  it('meldet Fragen, die in keinem Einschub drankommen', () => {
+    const d = valid()
+    const q = { text: 'Lage', answer: '对不起|dui4 bu5 qi3', wrong: ['不好意思|bu4 hao3 yi4 si5'] }
+    ;(d.groups as Record<string, unknown>[])[0].quiz = [q, q, q, { ...q, text: 'Vierte Lage' }]
+    expect(checkWordUsage(FILE, d, ctx).problems).toEqual([`${FILE}: Gruppe entschuldigung Frage 4: kommt in keinem Einschub dran (je Einschub höchstens drei, die mit dem neuen Wort zuerst)`])
+  })
+})

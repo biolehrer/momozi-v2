@@ -1,0 +1,246 @@
+// Prüfregeln für den Gebrauch von Wörtern (content/hskN/word-usage.json; Typen und Anzeige-Logik: src/lib/word-usage.ts,
+// Anzeige: components/lesson/WordIntro.svelte auf der Karte „Neues Wort“).
+//
+// - Form: bekannte Felder, Prüfvermerk, Gebrauchszeilen und Gruppen mit Wörtern aus den Listen, die der Lernpfad
+//   einführt; kurze deutsche Texte. Ein Wort hat seine Gebrauchszeile entweder einzeln (`usage`) oder in Gruppen.
+// - Fragen „Was passt besser?“ (quiz): Lage auf Deutsch, Antwort und falsche Wörter aus der Gruppe; jede kommt in
+//   mindestens einem Einschub „Unterschied“ dran.
+// - Chinesisch in den Texten: eindeutiges Pinyin wie in den Grammatiktexten (src/lib/zh-text.ts), und nur Wörter,
+//   die man an der Stelle kennt, an der der Text erscheint (auf der Karte des Wortes selbst, im Einschub nach einem
+//   späteren Wort seiner Gruppe).
+// - Vollständigkeit: Zwei Wörter des Pfads dieser Stufe, die sich eine deutsche Bedeutung teilen (sameMeaning, wie
+//   bei den Ablenkern), stehen in derselben Gruppe oder zusammen unter `distinct` mit Begründung. So rutscht beim Bau
+//   einer neuen Stufe kein Paar wie 对不起/不好意思 ohne Hinweis durch.
+import { sameMeaning } from '../../src/lib/lesson/distractors.ts'
+import type { Word } from '../../src/lib/types.ts'
+import { compareGroups, compareView, introOrder, usageIndex, usageView, type UsageQuiz, type WordUsageFile } from '../../src/lib/word-usage.ts'
+import { zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
+import { partsOf } from '../../src/lib/content.ts'
+import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
+
+const FIELDS = new Set(['level', 'reviewed', 'usage', 'groups', 'distinct'])
+const GROUP_FIELDS = new Set(['id', 'de', 'lines', 'tip', 'quiz'])
+const QUIZ_FIELDS = new Set(['text', 'answer', 'wrong'])
+const LINE_FIELDS = new Set(['words', 'text'])
+const DISTINCT_FIELDS = new Set(['words', 'why'])
+/** eine Gebrauchszeile: höchstens drei Zeilen am schmalen Handy */
+export const MAX_LINE = 150
+/** gemeinsame deutsche Bedeutung einer Gruppe, steht in der Kopfzeile des Kastens */
+export const MAX_DE = 28
+/** Zeilen einer Gruppe: mehr passt nicht unter die Karte */
+export const MAX_LINES = 4
+/** eine Lage im Einschub „Unterschied“ */
+export const MAX_QUIZ_TEXT = 120
+
+type PathLesson = Parameters<typeof partsOf>[0] & { level: number }
+
+export interface UsageContext {
+  /** Wörter der HSK-Listen und Zusatzwörter */
+  words: ReadonlyMap<string, Word>
+  /** Namen (Zusatzwörter der Art name): fragt die App nie als Wort ab, gehören nicht zur Vollständigkeit */
+  names: ReadonlySet<string>
+  /** Lektionen aller Stufen in Pfad-Reihenfolge (nur Lektionen der Art „neu“ führen Wörter ein) */
+  path: readonly PathLesson[]
+  /** Pinyin über den chinesischen Stellen, wie die App es für diese Stufe zeigt */
+  reader: ZhReader
+  today: string
+}
+
+const isObject = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v)
+const isHan = (ch: string) => /\p{Script=Han}/u.test(ch)
+
+/** Lässt sich eine Zeichenfolge ganz in bekannte Wörter zerlegen? */
+function splitsInto(run: string, known: ReadonlySet<string>, maxLen: number): boolean {
+  const chars = [...run]
+  const ok: boolean[] = [true]
+  for (let i = 1; i <= chars.length; i++) {
+    ok[i] = false
+    for (let len = 1; len <= Math.min(maxLen, i) && !ok[i]; len++) if (ok[i - len] && known.has(chars.slice(i - len, i).join(''))) ok[i] = true
+  }
+  return ok[chars.length]
+}
+
+export function checkWordUsage(file: string, data: unknown, ctx: UsageContext): { summary: string; problems: Problems } {
+  const problems: Problems = []
+  const p = (msg: string) => problems.push(`${file}: ${msg}`)
+  if (!isObject(data)) return { summary: '', problems: [`${file}: Objekt erwartet`] }
+  for (const k of Object.keys(data)) if (!FIELDS.has(k)) p(`unbekanntes Feld „${k}“`)
+  const level = Number(file.match(/hsk(\d+)\//)?.[1])
+  if (data.level !== level) p(`level muss ${level} sein (wie der Ordner)`)
+  for (const m of checkReviewed(data.reviewed, ctx.today)) p(m)
+
+  const order = introOrder(ctx.path)
+  const wordsUpTo = (filter: (l: PathLesson) => boolean) => new Set(ctx.path.filter(filter).flatMap((l) => partsOf(l).flatMap((x) => [...x.words, ...x.extra])))
+  /** Wörter, die der Pfad dieser Stufe einführt, und alle bis dahin */
+  const levelWords = wordsUpTo((l) => l.level === level)
+  const introduced = wordsUpTo((l) => l.level <= level)
+  const label = (k: string) => ctx.words.get(k)?.s ?? k
+  /** Wort aus den Listen, das der Pfad dieser Stufe einführt */
+  const checkKey = (where: string, k: unknown): k is string => {
+    if (typeof k !== 'string' || !ctx.words.has(k)) {
+      p(`${where}: „${String(k)}“ ist kein Wort aus den HSK-Listen oder Zusatzwörtern`)
+      return false
+    }
+    if (!introduced.has(k)) {
+      p(`${where}: ${label(k)} wird im Lernpfad bis HSK ${level} nicht eingeführt`)
+      return false
+    }
+    return true
+  }
+  const checkText = (where: string, text: unknown, max: number, required = true): boolean => {
+    const errors = checkGermanText(where, text, required)
+    errors.forEach(p)
+    if (errors.length || typeof text !== 'string') return false
+    if (text.length > max) p(`${where}: ${text.length} Zeichen, höchstens ${max}`)
+    return true
+  }
+
+  // --- einzelne Gebrauchszeilen
+  const usage: Record<string, string> = {}
+  if (data.usage !== undefined && !isObject(data.usage)) p('usage: Objekt erwartet (Wortschlüssel → Text)')
+  else
+    for (const [k, text] of Object.entries(data.usage ?? {})) {
+      if (!checkKey(`usage ${k}`, k)) continue
+      if (checkText(`usage ${label(k)}`, text, MAX_LINE)) usage[k] = text as string
+    }
+
+  // --- Gruppen
+  const groups: NonNullable<WordUsageFile['groups']> = []
+  const ids = new Set<string>()
+  if (data.groups !== undefined && !Array.isArray(data.groups)) p('groups: Liste erwartet')
+  for (const [i, g] of (Array.isArray(data.groups) ? data.groups : []).entries()) {
+    if (!isObject(g)) {
+      p(`groups[${i}]: Objekt erwartet`)
+      continue
+    }
+    const id = typeof g.id === 'string' ? g.id : ''
+    const where = `Gruppe ${id || i}`
+    for (const k of Object.keys(g)) if (!GROUP_FIELDS.has(k)) p(`${where}: unbekanntes Feld „${k}“`)
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id)) p(`${where}: id in Kleinbuchstaben mit Bindestrich`)
+    if (ids.has(id)) p(`${where}: id doppelt`)
+    ids.add(id)
+    checkText(`${where}: de`, g.de, MAX_DE)
+    if (typeof g.de === 'string' && [...g.de].some(isHan)) p(`${where}: de ohne chinesische Zeichen`)
+    if (g.tip !== undefined) checkText(`${where}: tip`, g.tip, MAX_LINE)
+    if (!Array.isArray(g.lines) || g.lines.length < 2 || g.lines.length > MAX_LINES) {
+      p(`${where}: lines braucht 2 bis ${MAX_LINES} Zeilen`)
+      continue
+    }
+    const seen = new Set<string>()
+    const lines: { words: string[]; text: string }[] = []
+    for (const [j, l] of g.lines.entries()) {
+      const at = `${where} Zeile ${j + 1}`
+      if (!isObject(l)) {
+        p(`${at}: Objekt erwartet`)
+        continue
+      }
+      for (const k of Object.keys(l)) if (!LINE_FIELDS.has(k)) p(`${at}: unbekanntes Feld „${k}“`)
+      const words = Array.isArray(l.words) ? l.words : []
+      if (!words.length) p(`${at}: words braucht mindestens ein Wort`)
+      const good: string[] = []
+      for (const k of words) {
+        if (!checkKey(at, k)) continue
+        if (seen.has(k)) p(`${at}: ${label(k)} steht in der Gruppe doppelt`)
+        seen.add(k)
+        if (k in usage) p(`${at}: ${label(k)} hat schon eine einzelne Gebrauchszeile (usage); ein Wort steht entweder dort oder in Gruppen`)
+        good.push(k)
+      }
+      if (checkText(`${at}: text`, l.text, MAX_LINE) && good.length) lines.push({ words: good, text: l.text as string })
+    }
+    // Fragen „Was passt besser?“: Lage auf Deutsch, eine Antwort und mindestens ein Wort, das nicht passt, alle aus der Gruppe
+    const quiz: UsageQuiz[] = []
+    if (g.quiz !== undefined && !Array.isArray(g.quiz)) p(`${where}: quiz: Liste erwartet`)
+    for (const [j, q] of (Array.isArray(g.quiz) ? g.quiz : []).entries()) {
+      const at = `${where} Frage ${j + 1}`
+      if (!isObject(q)) {
+        p(`${at}: Objekt erwartet`)
+        continue
+      }
+      for (const k of Object.keys(q)) if (!QUIZ_FIELDS.has(k)) p(`${at}: unbekanntes Feld „${k}“`)
+      const ok = checkText(`${at}: text`, q.text, MAX_QUIZ_TEXT)
+      const answer = typeof q.answer === 'string' ? q.answer : ''
+      const wrong = Array.isArray(q.wrong) ? q.wrong.filter((w): w is string => typeof w === 'string') : []
+      if (!seen.has(answer)) p(`${at}: answer „${answer}“ ist kein Wort der Gruppe`)
+      if (!wrong.length) p(`${at}: wrong braucht mindestens ein Wort, das nicht passt`)
+      for (const w of wrong) if (!seen.has(w)) p(`${at}: wrong „${w}“ ist kein Wort der Gruppe`)
+      if (wrong.includes(answer) || new Set(wrong).size !== wrong.length) p(`${at}: Antworten doppelt`)
+      if (ok && seen.has(answer) && wrong.length && wrong.every((w) => seen.has(w))) quiz.push({ text: q.text as string, answer, wrong })
+    }
+    if (lines.length === g.lines.length)
+      groups.push({ id, de: String(g.de), lines, ...(typeof g.tip === 'string' ? { tip: g.tip } : {}), ...(quiz.length ? { quiz } : {}) })
+  }
+
+  // --- Chinesisch: eindeutiges Pinyin, nur Wörter, die man dort kennt, wo der Text erscheint
+  const index = usageIndex([{ level, usage, groups }])
+  const maxLen = Math.max(1, ...[...ctx.words.values()].map((w) => [...w.s].length))
+  const keyed = [...new Set([...Object.keys(usage), ...groups.flatMap((g) => g.lines.flatMap((l) => l.words))])]
+  const reported = new Set<string>()
+  const asked = new Set<UsageQuiz>()
+  for (const k of keyed) {
+    const at = order.get(k)
+    if (at === undefined) continue
+    const known = new Set<string>()
+    for (const [w, i] of order) if (i <= at) known.add(ctx.words.get(w)?.s ?? '')
+    // auf der Karte des Wortes seine eigenen Zeilen, im Einschub danach die Zeilen, die Faustregel und die Fragen
+    const views = compareGroups(k, index, order).map((id) => compareView(id, k, index, order)!)
+    for (const v of views) for (const q of v.quiz) asked.add(q)
+    const texts = [...usageView(k, index, order).own, ...views.flatMap((v) => [...v.lines.map((l) => l.text), ...(v.tip ? [v.tip] : []), ...v.quiz.map((q) => q.text)])]
+    for (const text of texts) {
+      for (const part of zhTextParts(text, ctx.reader)) {
+        if (part.kind !== 'zh') continue
+        const msg = part.problem ? `kein eindeutiges Pinyin für „${part.text}“ (${part.problem}); Abhilfe: Pinyin in Klammern dahinter` : ''
+        if (msg && !reported.has(text + msg)) {
+          reported.add(text + msg)
+          p(`„${text.slice(0, 30)}…“: ${msg}`)
+        }
+        for (const run of part.text.split(/[，。？！、：；…]+/).filter(Boolean))
+          if (!splitsInto(run, known, maxLen)) p(`Karte ${label(k)}: „${run}“ in „${text.slice(0, 30)}…“ nutzt Wörter, die dort noch nicht gelernt sind`)
+      }
+    }
+  }
+
+  for (const g of groups)
+    for (const [j, q] of (g.quiz ?? []).entries())
+      if (!asked.has(q)) p(`Gruppe ${g.id} Frage ${j + 1}: kommt in keinem Einschub dran (je Einschub höchstens drei, die mit dem neuen Wort zuerst)`)
+
+  // --- Wörter, die sich eine deutsche Bedeutung teilen, ohne dass man sie verwechselt
+  const distinct: string[][] = []
+  if (data.distinct !== undefined && !Array.isArray(data.distinct)) p('distinct: Liste erwartet')
+  for (const [i, e] of (Array.isArray(data.distinct) ? data.distinct : []).entries()) {
+    const where = `distinct[${i}]`
+    if (!isObject(e)) {
+      p(`${where}: Objekt erwartet`)
+      continue
+    }
+    for (const k of Object.keys(e)) if (!DISTINCT_FIELDS.has(k)) p(`${where}: unbekanntes Feld „${k}“`)
+    checkText(`${where}: why`, e.why, 200)
+    const words = (Array.isArray(e.words) ? e.words : []).filter((k) => checkKey(where, k)) as string[]
+    if (words.length < 2) p(`${where}: words braucht mindestens zwei Wörter`)
+    for (const k of words)
+      if (!words.some((o) => o !== k && sameMeaning(ctx.words.get(k)!, ctx.words.get(o)!)))
+        p(`${where}: ${label(k)} teilt mit keinem anderen Wort des Eintrags eine Bedeutung (überflüssig)`)
+    distinct.push(words)
+  }
+
+  // --- Vollständigkeit
+  const together = (a: string, b: string) =>
+    groups.some((g) => g.lines.some((l) => l.words.includes(a)) && g.lines.some((l) => l.words.includes(b))) ||
+    distinct.some((d) => d.includes(a) && d.includes(b))
+  const pool = [...levelWords].filter((k) => ctx.words.has(k) && !ctx.names.has(k))
+  const earlier = [...introduced].filter((k) => !levelWords.has(k) && ctx.words.has(k) && !ctx.names.has(k))
+  let pairs = 0
+  for (const [i, a] of pool.entries())
+    for (const b of [...pool.slice(i + 1), ...earlier]) {
+      if (!sameMeaning(ctx.words.get(a)!, ctx.words.get(b)!)) continue
+      pairs++
+      if (!together(a, b))
+        p(`${label(a)} und ${label(b)} teilen sich eine deutsche Bedeutung: in eine Gruppe aufnehmen (mit Gebrauch) oder unter distinct begründen`)
+    }
+
+  const lines = groups.reduce((n, g) => n + g.lines.length, 0)
+  const quizzes = groups.reduce((n, g) => n + (g.quiz?.length ?? 0), 0)
+  return {
+    summary: `${Object.keys(usage).length} Gebrauchszeilen, ${groups.length} Wortgruppen mit ${lines} Zeilen und ${quizzes} Fragen, ${pairs} Paare mit gleicher Bedeutung geprüft`,
+    problems,
+  }
+}

@@ -1,0 +1,129 @@
+import { describe, expect, it } from 'vitest'
+import { compareGroups, compareView, introOrder, referenceView, usageIndex, usageView, type WordUsageFile } from './word-usage'
+
+const lesson = (words: string[], extra: string[] = [], parts?: { words?: string[]; extra?: string[] }[]) => ({
+  words,
+  extra,
+  grammar: [],
+  sentences: [],
+  practice: [],
+  review: [],
+  ...(parts ? { parts } : {}),
+})
+
+const file: WordUsageFile = {
+  level: 1,
+  usage: { '谢谢|xie4 xie5': '„Danke“.' },
+  groups: [
+    {
+      id: 'entschuldigung',
+      de: 'Entschuldigung',
+      lines: [
+        { words: ['对不起|dui4 bu5 qi3'], text: 'echte Entschuldigung' },
+        { words: ['不好意思|bu4 hao3 yi4 si5'], text: 'leichtes sorry' },
+        { words: ['请问|qing3 wen4'], text: 'vor einer Frage' },
+      ],
+      tip: 'Faustregel',
+    },
+  ],
+}
+const index = usageIndex([file])
+
+describe('introOrder', () => {
+  it('folgt Lektionen, Teilen und darin erst HSK-Wörtern, dann Zusatzwörtern', () => {
+    const order = introOrder([
+      lesson(['a', 'b'], ['x'], [{ words: ['a'], extra: ['x'] }, { words: ['b'] }]),
+      lesson(['c']),
+    ])
+    expect([...order.keys()]).toEqual(['a', 'x', 'b', 'c'])
+  })
+})
+
+describe('usageView', () => {
+  const order = new Map([
+    ['谢谢|xie4 xie5', 0],
+    ['对不起|dui4 bu5 qi3', 1],
+    ['不好意思|bu4 hao3 yi4 si5', 2],
+    ['请问|qing3 wen4', 3],
+  ])
+
+  it('zeigt die einzelne Gebrauchszeile', () => {
+    expect(usageView('谢谢|xie4 xie5', index, order)).toEqual({ own: ['„Danke“.'], confusable: [] })
+  })
+
+  it('zeigt beim ersten Wort einer Gruppe nur seine eigene Zeile', () => {
+    expect(usageView('对不起|dui4 bu5 qi3', index, order)).toEqual({ own: ['echte Entschuldigung'], confusable: [] })
+  })
+
+  it('zeigt beim späteren Wort die Zeilen der Wörter, die schon drankamen, mit Faustregel', () => {
+    const v = usageView('不好意思|bu4 hao3 yi4 si5', index, order)
+    expect(v.own).toEqual(['leichtes sorry'])
+    expect(v.confusable).toEqual([
+      { id: 'entschuldigung', de: 'Entschuldigung', lines: [file.groups![0].lines[0]], tip: 'Faustregel' },
+    ])
+    expect(usageView('请问|qing3 wen4', index, order).confusable[0].lines.map((l) => l.text)).toEqual(['echte Entschuldigung', 'leichtes sorry'])
+  })
+
+  it('zeigt bei Wörtern außerhalb des Pfads nur die eigene Zeile', () => {
+    expect(usageView('请问|qing3 wen4', index, new Map()).confusable).toEqual([])
+  })
+
+  it('ohne Gebrauch nichts', () => {
+    expect(usageView('好|hao3', index, order)).toEqual({ own: [], confusable: [] })
+  })
+})
+
+describe('compareView', () => {
+  const quizFile: WordUsageFile = {
+    level: 1,
+    groups: [
+      {
+        ...file.groups![0],
+        quiz: [
+          { text: 'A', answer: '对不起|dui4 bu5 qi3', wrong: ['不好意思|bu4 hao3 yi4 si5'] },
+          { text: 'B', answer: '请问|qing3 wen4', wrong: ['对不起|dui4 bu5 qi3'] },
+          { text: 'C', answer: '不好意思|bu4 hao3 yi4 si5', wrong: ['对不起|dui4 bu5 qi3'] },
+          { text: 'D', answer: '对不起|dui4 bu5 qi3', wrong: ['请问|qing3 wen4'] },
+          { text: 'E', answer: '不好意思|bu4 hao3 yi4 si5', wrong: ['请问|qing3 wen4'] },
+        ],
+      },
+    ],
+  }
+  const idx = usageIndex([quizFile])
+  const order = new Map([
+    ['对不起|dui4 bu5 qi3', 0],
+    ['不好意思|bu4 hao3 yi4 si5', 1],
+    ['请问|qing3 wen4', 2],
+  ])
+
+  it('kommt nach einem Wort, dessen Gruppe man schon kennt', () => {
+    expect(compareGroups('对不起|dui4 bu5 qi3', idx, order)).toEqual([])
+    expect(compareGroups('不好意思|bu4 hao3 yi4 si5', idx, order)).toEqual(['entschuldigung'])
+  })
+
+  it('zeigt nur bekannte Wörter und Fragen, deren Wörter alle schon drankamen', () => {
+    const v = compareView('entschuldigung', '不好意思|bu4 hao3 yi4 si5', idx, order)!
+    expect(v.lines.map((l) => l.text)).toEqual(['echte Entschuldigung', 'leichtes sorry'])
+    expect(v.quiz.map((q) => q.text)).toEqual(['A', 'C'])
+    expect(v.tip).toBe('Faustregel')
+  })
+
+  it('nimmt höchstens drei Fragen, die mit dem neuen Wort zuerst', () => {
+    const v = compareView('entschuldigung', '请问|qing3 wen4', idx, order)!
+    expect(v.lines).toHaveLength(3)
+    expect(v.quiz.map((q) => q.text)).toEqual(['B', 'D', 'E'])
+  })
+
+  it('ohne Gruppe oder Wort im Pfad nichts', () => {
+    expect(compareView('gibt-es-nicht', '请问|qing3 wen4', idx, order)).toBeUndefined()
+    expect(compareView('entschuldigung', '好|hao3', idx, order)).toBeUndefined()
+  })
+})
+
+describe('referenceView', () => {
+  it('zeigt zum Nachschlagen alle anderen Wörter der Gruppe', () => {
+    const v = referenceView('对不起|dui4 bu5 qi3', index)
+    expect(v.own).toEqual(['echte Entschuldigung'])
+    expect(v.confusable[0].lines.map((l) => l.text)).toEqual(['leichtes sorry', 'vor einer Frage'])
+  })
+})

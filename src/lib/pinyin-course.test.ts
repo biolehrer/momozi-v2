@@ -4,17 +4,23 @@ import {
   answerRun,
   checkDictation,
   completesPath,
+  contrastSounds,
   dictationAnswer,
   dictationNote,
   doneCount,
   drillItems,
   emptyProgress,
   markStage,
+  mimicSyllables,
+  missedSyllables,
   nextStage,
+  pathLine,
   runFinished,
   runItem,
   runProgress,
   stageAfter,
+  sketchBigUrls,
+  stageSketches,
   startRun,
   syllableFilesFromWords,
   unitOf,
@@ -171,6 +177,55 @@ describe('Lernstand', () => {
   })
 })
 
+describe('Mundskizzen', () => {
+  it('nimmt die Skizzen einer Etappe in ihrer Reihenfolge, unbekannte fallen weg', () => {
+    const sketches = [
+      { id: 'zh', title: '{zh}', text: 'a' },
+      { id: 'zcs', title: '{z}', text: 'b' },
+    ] as const
+    expect(stageSketches({ sketches: [...sketches] }, { sketches: ['zcs', 'gibtsnicht', 'zh'] }).map((k) => k.id)).toEqual(['zcs', 'zh'])
+    expect(stageSketches({}, { sketches: ['zh'] })).toEqual([])
+    expect(stageSketches({ sketches: [...sketches] }, {})).toEqual([])
+  })
+
+  it('zeigt Streifen groß Laut für Laut, andere Skizzen ganz', () => {
+    expect(sketchBigUrls('jqx', '/b/')).toEqual(['/b/pinyin/mund/jqx-1.svg', '/b/pinyin/mund/jqx-2.svg', '/b/pinyin/mund/jqx-3.svg'])
+    expect(sketchBigUrls('bp')).toEqual(['/pinyin/mund/bp.svg'])
+  })
+})
+
+describe('Nachsprechen', () => {
+  const stage = (over: Partial<PinyinStage>): PinyinStage => ({
+    id: 'x',
+    title: 'X',
+    glyph: 'x',
+    goal: 'Ziel.',
+    listen: [],
+    sounds: [
+      { sound: 'zh', text: 'a', examples: ['zhi1', 'zhong1'] },
+      { sound: 'z', text: 'b', examples: ['zi4', 'zhi1'] },
+      { sound: 'r', text: 'c', examples: ['ri4'] },
+    ],
+    ...over,
+  })
+
+  it('nimmt je Laut die erste brauchbare Beispielsilbe, keine doppelt', () => {
+    const usable = (k: string) => k !== 'zhi1' && k !== 'ri4'
+    expect(mimicSyllables(stage({}), usable)).toEqual([
+      { sound: 'zh', key: 'zhong1' },
+      { sound: 'z', key: 'zi4' },
+    ])
+    const all = () => true
+    expect(mimicSyllables(stage({ sounds: [stage({}).sounds[0], { sound: 'zh2', text: 'd', examples: ['zhi1'] }] }), all)).toEqual([
+      { sound: 'zh', key: 'zhi1' },
+    ])
+  })
+
+  it('lässt die Schreib-Etappen aus', () => {
+    expect(mimicSyllables(stage({ spell: [{ say: 'zi4', wrong: ['zii4'] }] }), () => true)).toEqual([])
+  })
+})
+
 describe('Aufnahmen und Beispiele je Silbe', () => {
   it('nimmt Einsilber aus den Wort-Aufnahmen, das erste je Silbe', () => {
     const files = syllableFilesFromWords({
@@ -184,5 +239,58 @@ describe('Aufnahmen und Beispiele je Silbe', () => {
     expect(files.get('nv3')).toBe('c.mp3')
     expect(files.has('ba4')).toBe(false)
     expect(files.get('de5')).toBe('e.mp3')
+  })
+})
+
+describe('Merksatz nach Verwechslung', () => {
+  const sounds = [
+    { sound: 'b', text: 'Ohne Hauch', examples: [] },
+    { sound: 'p', text: 'Mit Hauch', examples: [] },
+    { sound: 'm', text: 'Wie im Deutschen', examples: [] },
+    { sound: 'f', text: 'Wie im Deutschen', examples: [] },
+  ]
+  it('nennt die Anlaute, in denen sich die Silben unterscheiden, die richtige zuerst', () => {
+    expect(contrastSounds({ sounds }, 'initial', ['pao1', 'bao1']).map((s) => s.sound)).toEqual(['p', 'b'])
+  })
+  it('schweigt, wenn beide Laute wie im Deutschen klingen oder ein Laut fehlt', () => {
+    expect(contrastSounds({ sounds }, 'initial', ['mei2', 'fei2'])).toEqual([])
+    expect(contrastSounds({ sounds }, 'initial', ['bai2', 'tai2'])).toEqual([])
+  })
+  it('vergleicht in Auslaut-Etappen den Auslaut, auch in Kurz- und ü-Schreibung', () => {
+    const finals = [
+      { sound: 'iu', text: 'Wie „iou“', examples: [] },
+      { sound: 'ü', text: 'Wie „ü“', examples: [] },
+      { sound: 'u', text: 'Lippen rund', examples: [] },
+      { sound: 'ie', text: 'Wie „i-e“', examples: [] },
+    ]
+    expect(contrastSounds({ sounds: finals }, 'final', ['lu4', 'lv4']).map((s) => s.sound)).toEqual(['u', 'ü'])
+    expect(contrastSounds({ sounds: finals }, 'final', ['jiu1', 'jie1']).map((s) => s.sound)).toEqual(['iu', 'ie'])
+  })
+  it('gibt in Schreib-Etappen keinen Merksatz', () => {
+    expect(contrastSounds({ sounds }, 'spelling', ['bao1', 'pao1'])).toEqual([])
+  })
+})
+
+describe('Abschluss einer Runde', () => {
+  it('nennt die beim ersten Versuch falschen Silben einmal', () => {
+    let r = startRun([
+      { say: 'ba1', options: ['ba1', 'pa1'], kind: 'listen' },
+      { say: 'pa1', options: ['ba1', 'pa1'], kind: 'listen' },
+    ])
+    r = answerRun(r, false)
+    r = answerRun(r, true)
+    r = answerRun(r, false)
+    expect(missedSyllables(r)).toEqual(['ba1'])
+  })
+})
+
+describe('Stand auf der Kachel', () => {
+  it('schweigt vor der ersten Etappe, nennt dann Stand und nächste Etappe', () => {
+    expect(pathLine(file, emptyProgress())).toBeNull()
+    const p = markStage(emptyProgress(), 'bp', 1, 1)
+    expect(pathLine(file, p)).toBe('1 von 4 · Nächste: b p')
+    let all = emptyProgress()
+    for (const s of allStages(file)) all = markStage(all, s.id, 1, 1)
+    expect(pathLine(file, all)).toBe('Alle 4 Etappen geschafft')
   })
 })
