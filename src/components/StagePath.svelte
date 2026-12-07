@@ -8,9 +8,8 @@
   // (views/tones/TonePath.svelte): Teile mit Kopf (klein „Teil 1“, Titel, ein Satz), darunter die Etappen als Knoten mit
   // Kürzel und Titel. Alle Etappen sind offen; die erste noch nicht geschaffte trägt „Als Nächstes“, geschaffte sind rot
   // gefüllt. Oben eine kurze Einführung, die zuklappt, sobald eine Etappe geschafft ist; dann öffnet der Pfad bei der
-  // nächsten Etappe. Darüber auf Wunsch ein Hinweis (`notice`), unten klein der Weg zum Nachbarbereich (`foot`).
-  // Am Ende wartet das Siegel des Pfads (`seal`, wie das Siegel einer Rolle im Lernpfad): blass, bis alle Etappen
-  // geschafft sind, dann rot aufgedrückt. Aufgestempelt wird es am Ende der Runde, die den Pfad abschließt.
+  // nächsten Etappe. Darüber auf Wunsch ein Hinweis (`notice`). Kein Siegel am Ende und kein Verweis auf den
+  // Nachbarbereich (Wunsch des Nutzers vom 7.12.2026: wirkte überladen und eher ablenkend).
   // Rückmeldung des Nutzers vom 30.11.2026: wenig Text auf den ersten Blick, Köpfe der Teile klar abgesetzt, der Pfad
   // soll nicht wie der Hauptpfad aussehen.
   // Statt der Knotenliste kann der Bereich ein eigenes Bild zeichnen (`board`, UI-Bericht vom 6.12.2026: Töne als
@@ -19,7 +18,6 @@
   // `fresh` mit, um sie kurz aufzustempeln.
   import { onDestroy, onMount, tick, type Snippet } from 'svelte'
   import Icon from './Icon.svelte'
-  import RollSeal from './RollSeal.svelte'
   import { allStages, doneCount, nextStage, type PinyinProgress } from '../lib/pinyin-course'
   import { go } from '../lib/router.svelte'
   import { newlyDone } from '../lib/stage-art'
@@ -36,10 +34,9 @@
     load,
     href,
     introTitle,
+    introClosed = false,
     intro,
     notice,
-    foot,
-    seal,
     board,
     trail,
   }: {
@@ -51,12 +48,11 @@
     href: (id: string) => string
     /** Überschrift der zugeklappten Einführung („Was ist Pinyin?“) */
     introTitle: string
+    /** Einführung von Anfang an zugeklappt (lange Texte; Momo erklärt den Pfad beim ersten Öffnen) */
+    introClosed?: boolean
     intro: Snippet
     /** Hinweis über dem Pfad, etwa eine gezielte Runde unter „Töne“ */
     notice?: Snippet
-    foot?: Snippet
-    /** Siegel am Ende (lib/pinyin-course.ts, PATH_SEALS) */
-    seal?: { hanzi: string; name: string }
     /** eigenes Bild statt der Knotenliste (über alle Teile) */
     board?: Snippet<[BoardState]>
     /** eigenes Bild je Teil statt seiner Knoten (unter dem Kopf des Teils); `offset`: Etappen davor */
@@ -96,7 +92,7 @@
 
 <div class="page path">
   {#if drawn}
-    {#if done}
+    {#if done || introClosed}
       <details class="intro">
         <summary>{introTitle}</summary>
         {@render intro()}
@@ -145,10 +141,11 @@
   {:else}
   {#each units as unit, ui (unit.id)}
     <section class="unit" aria-labelledby="unit-{unit.id}">
-      <header class="unit-head">
-        <p class="kicker">Teil {ui + 1}</p>
+      <header class="unit-head" class:bare={!!trail}>
+        <!-- mit eigenem Bild nur der Titel: weniger Text auf einen Blick -->
+        {#if !trail}<p class="kicker">Teil {ui + 1}</p>{/if}
         <h2 id="unit-{unit.id}">{unit.title}</h2>
-        <p class="unit-text">{unit.text}</p>
+        {#if !trail}<p class="unit-text">{unit.text}</p>{/if}
       </header>
       {#if trail}
         {@render trail(unit, offsets[ui], { done: isDone, next: next?.id, fresh })}
@@ -177,18 +174,6 @@
   {/each}
   {/if}
 
-  {#if seal}
-    {@const sealed = total > 0 && done === total}
-    <div class="finale" class:sealed>
-      <span class="f-seal"><RollSeal hanzi={seal.hanzi} {sealed} faint={!sealed} /></span>
-      <span class="label">
-        <span class="title">{sealed ? `${seal.name} geschafft` : `${seal.name}-Siegel`}</span>
-        <span class="muted small">{sealed ? 'Alle Etappen abgehakt' : `Nach allen ${total} Etappen`}</span>
-      </span>
-    </div>
-  {/if}
-
-  {#if foot}<div class="foot">{@render foot()}</div>{/if}
 </div>
 
 {#snippet ring()}
@@ -310,6 +295,12 @@
     padding-bottom: 12px;
     border-bottom: 1px solid var(--line);
   }
+  .unit-head.bare {
+    padding-bottom: 6px;
+  }
+  .unit-head.bare h2 {
+    font-size: 1.1rem;
+  }
   .kicker {
     margin: 0;
     font-size: 0.75rem;
@@ -427,25 +418,6 @@
     font-size: 1.05rem;
     line-height: 1.25;
   }
-  /* Siegel am Ende, unter dem letzten Teil auf der Linie der Knoten */
-  .finale {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    margin-top: 22px;
-    padding: 6px 4px;
-  }
-  .f-seal {
-    flex-shrink: 0;
-    width: 60px;
-    height: 60px;
-  }
-  .finale .label {
-    gap: 2px;
-  }
-  .finale:not(.sealed) .title {
-    color: var(--muted);
-  }
   .pill {
     padding: 2px 9px;
     border-radius: 999px;
@@ -462,28 +434,6 @@
     clip: rect(0 0 0 0);
     white-space: nowrap;
   }
-  /* Weg zum Nachbarbereich: klein am Ende des Pfads */
-  .foot {
-    display: flex;
-    justify-content: center;
-    margin-top: 28px;
-  }
-  .foot :global(.foot-link) {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    min-height: 40px;
-    padding: 4px 12px 4px 14px;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--surface);
-    color: var(--muted);
-    font: inherit;
-    font-size: 0.9rem;
-    font-weight: 650;
-    cursor: pointer;
-    touch-action: manipulation;
-  }
   /* Querformat (Tablet quer, PC): die Teile nebeneinander statt untereinander, so passt der ganze Pfad auf einen Blick */
   @media (orientation: landscape) and (min-width: 1100px) and (min-height: 500px) {
     .path {
@@ -496,7 +446,6 @@
     .tally,
     .ahead,
     .path-notice,
-    .foot,
     .path > :global(.wide) {
       grid-column: 1 / -1;
     }
@@ -505,10 +454,6 @@
   @media (hover: hover) and (pointer: fine) {
     .node:hover {
       background: var(--surface-2);
-    }
-    .foot :global(.foot-link:hover) {
-      background: var(--surface-2);
-      color: var(--ink);
     }
   }
 </style>
