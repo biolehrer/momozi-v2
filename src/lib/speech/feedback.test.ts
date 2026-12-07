@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { lessonLines, sandhiNote, soundFeedback, soundLine, toneHead, toneHint, toneLine } from './feedback'
+import { EXTRA_LINE, lessonLines, sandhiNote, soundFeedback, soundLine, toneHead, toneHint, toneLine } from './feedback'
 import { SOUND_SURE, TONE_SURE, type SyllableVerdict, type WordCheck } from './word-check'
 
 const syl = (s: Partial<SyllableVerdict>): SyllableVerdict => ({ target: 3, region: [0, 10], contour: [], ...s })
@@ -57,6 +57,11 @@ describe('Zeilen in Lektionen', () => {
     expect(lessonLines(check(syl({ target: 3, ok: true, heard: 1, fit: TONE_SURE - 0.1 }), knapp))).toEqual(['Ton unklar, eher wie der 1.\u00a0Ton', 'Laut klang eher anders'])
     expect(lessonLines(check(syl({ target: 3, ok: true, heard: 3, fit: TONE_SURE - 0.1 }), knapp))).toEqual(['Ton nicht deutlich', 'Laut klang eher anders'])
     expect(lessonLines({ status: 'silent', syllables: [], ok: false })).toEqual([])
+  })
+
+  it('mehr als eine Silbe gehört: nur diese Zeile', () => {
+    const w: WordCheck = { status: 'ok', syllables: [syl({ ok: false, heard: 1 })], extraSyllables: true, ok: false, sound: { verdict: 'wrong', margin: 9, stage: 'whole' } }
+    expect(lessonLines(w)).toEqual([EXTRA_LINE])
   })
 
   it('Zweisilber: nennt das Zeichen der ersten Silbe', () => {

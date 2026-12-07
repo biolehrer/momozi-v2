@@ -166,17 +166,19 @@ const sig = (x: number) => 1 / (1 + Math.exp(-x))
 
 /**
  * Wie gut passt die Kurve zu jedem Ton (je 0–1, unabhängig voneinander). `creak`: Die Stimme endet im Knarren –
- * spricht für einen Fall am Ende (4. Ton), gegen den 1. Ton.
+ * spricht für einen Fall am Ende (4. Ton), gegen den 1. Ton. `scale`: Faktor für alle Schwellen in Halbtönen (im
+ * Wort kleiner, siehe WORD_SCALE).
  */
-export function toneScores(c: readonly number[], creak = false): Record<Tone, number> {
+export function toneScores(c: readonly number[], creak = false, scale = 1): Record<Tone, number> {
   const { minPos, fall, rise, range, change } = toneFeatures(c)
   // Knarren am Ende: Die Stimme fällt weiter, als die Kurve zeigt
   const drop = -change + (creak ? 2.5 : 0)
+  const k = scale
   return {
-    1: sig((2.5 - range) * 2) * (creak ? 0.5 : 1),
-    2: sig((rise - 3) * 1.5) * sig(rise - 1.5 * fall) * sig((0.7 - minPos) * 10),
-    3: sig((Math.min(fall, rise) - 2) * 2) * sig((minPos - 0.2) * 12) * sig((0.9 - minPos) * 12) * sig(rise - 0.4 * fall),
-    4: sig((drop - 3) * 1.5) * sig((1.5 - rise) * 2),
+    1: sig((2.5 * k - range) * 2) * (creak ? 0.5 : 1),
+    2: sig((rise - 3 * k) * 1.5) * sig(rise - 1.5 * fall) * sig((0.7 - minPos) * 10),
+    3: sig((Math.min(fall, rise) - 2 * k) * 2) * sig((minPos - 0.2) * 12) * sig((0.9 - minPos) * 12) * sig(rise - 0.4 * fall),
+    4: sig((drop - 3 * k) * 1.5) * sig((1.5 * k - rise) * 2),
   }
 }
 
@@ -282,10 +284,23 @@ const WORD_GAP = 30
 const MIN_VOICED_IN_WORD = 5
 /** Anteil, der für die Form an jedem Silbenrand wegfällt */
 const TRIM = 0.2
-/** am Wortende darf der 4. Ton so viel tiefer beginnen als der höchste Punkt der ersten Silbe (Halbtöne) */
+/**
+ * Im Wort bewegt sich die Stimme weniger als bei einer einzeln gesprochenen Silbe, bei vielen Sprechern (vor allem
+ * tiefen Männerstimmen) deutlich weniger als bei Yue Tan, deren Aufnahmen die Schwellen geprägt haben. Darum gelten
+ * im Wort alle Schwellen in Halbtönen mal diesem Faktor. Gemessen mit scripts/speech/eval-tones.ts an echten
+ * Zweisilbern: Bei Männerstimmen von Lingua Libre wird die erste Silbe in 86 % statt 81 % der Fälle angenommen, bei
+ * Tan mit auf 60 % gestauchtem Tonumfang in 97 % statt 93 %; bei Tan selbst bleibt es bei 98 %, und ein falscher Ton
+ * auf der ersten Silbe fällt so oft auf wie vorher (92 %).
+ */
+export const WORD_SCALE = 0.7
+/** am Wortende darf der 4. Ton so viel tiefer beginnen als der höchste Punkt der ersten Silbe (Halbtöne, vor WORD_SCALE) */
 const T4_END = 5
-/** ab diesem Fall (Halbtöne) ist die erste Silbe eines Worts eher ein 4. Ton als ein halber 3. */
-const BIG_FALL = 6
+/**
+ * ab diesem Fall (Halbtöne, vor WORD_SCALE) ist die erste Silbe eines Worts eher ein 4. Ton als ein halber 3. Nur eine
+ * Sicherung für sehr große Fälle: Gemessen (eval-tones.ts, Tan, Lingua Libre, gestauchter Tonumfang) brachte die
+ * Regel bei kleineren Werten nichts, ab 4,2 Halbtönen kostete sie richtig gesprochene halbe 3. Töne.
+ */
+const BIG_FALL = 9
 
 export interface WordSyllable {
   region: [number, number]
@@ -381,7 +396,8 @@ export function checkTwoSyllables(track: PitchTrack, at?: number): WordCheck {
   const starts = rel.map((c) => mean(c.slice(0, 4)))
   const creak = creakAfter(track, region[1]) >= CREAK_TAIL
   const syllables = parts.map((p, i): WordSyllable => {
-    const scores = toneScores(shapes[i], i === 1 && creak)
+    const k = WORD_SCALE
+    const scores = toneScores(shapes[i], i === 1 && creak, k)
     const o = 1 - i
     const { rise, change } = toneFeatures(shapes[i])
     const fallSize = -change
@@ -391,17 +407,17 @@ export function checkTwoSyllables(track: PitchTrack, at?: number): WordCheck {
     const deeper = bottoms[o] - bottoms[i]
     // 3. Ton im Wort: bleibt tief unter der anderen Silbe und steigt kaum („halber“ 3. Ton) …
     // (ein großer Fall ist kein halber 3. Ton, sondern ein 4.)
-    const half = i === 0 ? sig((below - 2) * 1.5) * sig((2 - rise) * 2) * sig((BIG_FALL - fallSize) * 1.5) : 0
+    const half = i === 0 ? sig((below - 2 * k) * 1.5) * sig((2 * k - rise) * 2) * sig((BIG_FALL * k - fallSize) * 1.5) : 0
     // … oder steigt am Wortende aus einer Tiefe, die die andere Silbe nicht erreicht
-    const dip = i === 1 ? sig((rise - 2) * 1.5) * sig((deeper - 3.5) * 1.5) : 0
+    const dip = i === 1 ? sig((rise - 2 * k) * 1.5) * sig((deeper - 3.5 * k) * 1.5) : 0
     scores[3] = Math.max(scores[3], half, dip)
     if (dip > 0.5) scores[2] *= 1 - dip
     // 4. Ton am Wortanfang beginnt oben – ein Fall von tief unten ist eher der halbe 3. Ton
     // (am Wortende liegt alles etwas tiefer: Die Stimme sinkt über das Wort)
     // Fällt die erste Silbe groß, zählt sie trotzdem als 4. Ton (z. B. wenn die zweite Silbe stark betont ist)
-    scores[4] *= Math.max(sig(((i === 0 ? 2.5 : T4_END) - (tops[o] - starts[i])) * 1.5), i === 0 ? sig((fallSize - BIG_FALL) * 1.5) : 0)
+    scores[4] *= Math.max(sig(((i === 0 ? 2.5 : T4_END) * k - (tops[o] - starts[i])) * 1.5), i === 0 ? sig((fallSize - BIG_FALL * k) * 1.5) : 0)
     // 1. Ton liegt oben – deutlich unter der anderen Silbe spricht dagegen
-    scores[1] *= sig((3 - (tops[o] - levels[i])) * 1.5)
+    scores[1] *= sig((3 * k - (tops[o] - levels[i])) * 1.5)
     return { region: p, contour: contours[i], level: levels[i], scores, best: bestTone(scores) }
   })
   return { status: 'ok', region, syllables }

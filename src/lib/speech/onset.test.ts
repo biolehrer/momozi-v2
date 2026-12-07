@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { checkAspiration, unvoicedLead } from './onset'
+import { aspirationTail, checkAspiration, highBand, unvoicedLead } from './onset'
+import { makeRng } from '../rng'
 
 /** Lautstärke je Messpunkt aus dB-Werten (Grundrauschen −60 dB) */
 function level(parts: [db: number, count: number][]): { level: Float32Array } {
@@ -48,5 +49,41 @@ describe('checkAspiration', () => {
     expect(checkAspiration(take(3), 23, 'dian')).toBeUndefined()
     expect(checkAspiration(take(3), 23, 'ai')).toBeUndefined()
     expect(checkAspiration(take(3), 23, 'shu')).toBeUndefined()
+  })
+})
+
+describe('Hauch nach der Reibung (q, ch)', () => {
+  const take = (lead: number) => level([[-60, 20], [-30, lead], [-10, 30], [-60, 10]])
+  /** Hochton-Pegel: höchster Punkt `tail` Messpunkte vor dem Einsatz der Stimme bei Punkt `start` */
+  const high = (start: number, tail: number) => Float32Array.from({ length: start + 40 }, (_, i) => (i === start - tail ? 1 : i < start ? 0.3 : 0.01))
+
+  it('misst vom lautesten Punkt der Reibung bis zum Einsatz der Stimme', () => {
+    expect(aspirationTail(high(32, 7), 32, 12)).toBe(7)
+    expect(aspirationTail(high(32, 1), 32, 12)).toBe(1)
+    expect(aspirationTail(high(32, 1), 32, 0)).toBe(0)
+  })
+
+  it('j statt q: langer Vorlauf, aber die Stimme setzt gleich nach der Reibung ein', () => {
+    // 12 Punkte Vorlauf allein gälten als behaucht; mit dem kurzen Hauch danach nicht mehr
+    expect(checkAspiration(take(12), 32, 'qian')).toBe('ok')
+    expect(checkAspiration(take(12), 32, 'qian', high(32, 2))).toBe('weak')
+    expect(checkAspiration(take(12), 32, 'qian', high(32, 7))).toBe('ok')
+    expect(checkAspiration(take(12), 32, 'chi', high(32, 2))).toBe('weak')
+    // c: bleibt beim Vorlauf allein
+    expect(checkAspiration(take(12), 32, 'cai', high(32, 2))).toBe('ok')
+  })
+
+  it('Hochton-Pegel: Rauschen über 3 kHz zählt, ein tiefer Ton kaum', () => {
+    const rate = 16000
+    const rng = makeRng(5)
+    const x = new Float32Array(rate)
+    for (let i = 0; i < rate / 2; i++) x[i] = (rng() * 2 - 1) * 0.1
+    for (let i = rate / 2; i < rate; i++) x[i] = 0.3 * Math.sin((2 * Math.PI * 200 * i) / rate)
+    const h = highBand(x, rate, [0.25, 0.75])
+    expect(h[0]).toBeGreaterThan(0.03)
+    expect(h[1]).toBeLessThan(0.001)
+    // zu tiefe Abtastrate: keine Messung, es zählt der Vorlauf allein
+    expect(highBand(new Float32Array(4000), 4000, [0.1])).toHaveLength(0)
+    expect(checkAspiration(take(12), 32, 'qian', new Float32Array(0))).toBe('ok')
   })
 })

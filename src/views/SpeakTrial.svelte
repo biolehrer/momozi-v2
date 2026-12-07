@@ -16,7 +16,7 @@
   import { sentenceParts } from '../lib/sentence'
   import { trackPitch } from '../lib/speech/pitch'
   import { mic, micSupported, playClips, loadBuffer, record, releaseAudio, stopRecording, toBuffer, type Clip } from '../lib/speech/mic.svelte'
-  import { NEUTRAL_HINT, sandhiNote, soundFeedback, toneHead, toneHint } from '../lib/speech/feedback'
+  import { EXTRA_HINT, EXTRA_LINE, NEUTRAL_HINT, sandhiNote, soundFeedback, toneHead, toneHint } from '../lib/speech/feedback'
   import { soundFeatures, type Features, type SoundCheck, type Template } from '../lib/speech/sound'
   import { loadTemplates } from '../lib/speech/templates'
   import { targetCurve, type Tone } from '../lib/speech/tone-check'
@@ -221,11 +221,12 @@
     if (a.status === 'silent') return { kind: 'none' as const, text: 'Keine Stimme erkannt. Etwas lauter oder näher ans Mikrofon.' }
     if (a.status === 'short') return { kind: 'none' as const, text: 'Zu kurz, um den Ton zu erkennen. Das Wort etwas gedehnter sprechen.' }
     if (a.status !== 'ok') return null
-    return { kind: a.ok ? ('good' as const) : ('bad' as const), syllables: a.syllables, sound: soundFeedback(a, item.id), neutral: a.neutralTooLong }
+    return { kind: a.ok ? ('good' as const) : ('bad' as const), syllables: a.syllables, sound: soundFeedback(a, item.id), neutral: a.neutralTooLong, extra: !!a.extraSyllables }
   })
   /** Farbe eines Zeichens: Ton der Silbe, beim ersten Zeichen auch der Laut (Anfang des Worts) */
   function charState(i: number): 'good' | 'bad' | null {
     if (!verdict || verdict.kind === 'none') return null
+    if (verdict.extra) return 'bad'
     const s = verdict.syllables[i]
     if (s?.ok === false || (i === 0 && verdict.sound?.ok === false)) return 'bad'
     return s?.ok ? 'good' : null
@@ -464,6 +465,9 @@
         <div class="verdict {verdict.kind}">
           {#if verdict.kind === 'none'}
             <p>{verdict.text}</p>
+          {:else if verdict.extra}
+            <p class="head no"><Icon name="close" size={20} stroke={3} /> {EXTRA_LINE}</p>
+            <p class="small">{EXTRA_HINT}</p>
           {:else if item.kind === 'one'}
             {@const s = verdict.syllables[0]}
             <p class="head" class:ok={s.ok} class:no={!s.ok}>

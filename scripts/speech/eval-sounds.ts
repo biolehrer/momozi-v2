@@ -6,8 +6,8 @@
 //   (syllable.ts), dazu zwei Anlautfehler: Verschlusslaut vor dem Vokal (bai statt ai) und statt m/n (bai statt mai),
 // - bei der Behauchung: wie oft p/t/k/q/c/ch als zu schwach gelten und wie oft b/d/g/j/z/zh dort durchgehen würden.
 // Ziel: kaum Richtiges ablehnen, grob Falsches meist erkennen.
-// Läuft nicht im CI (braucht ffmpeg und lokale Aufnahmen); damit wurden SOUND_THRESHOLD, ONSET_THRESHOLD und
-// UNASPIRATED_MAX gewählt.
+// Läuft nicht im CI (braucht ffmpeg und lokale Aufnahmen); damit wurden SOUND_THRESHOLD, ONSET_THRESHOLD,
+// UNASPIRATED_MAX und AFFRICATE_MAX gewählt. Die Behauchung wird je Paar ausgegeben (p/b, t/d, …).
 //
 //   node scripts/speech/eval-sounds.ts --index ../momozi/public/data/audio.json --base ../momozi/public/audio --source tan
 //   … --filter "highpass=f=180,equalizer=f=3000:t=q:w=1:g=6"   (Handy-Klang)
@@ -18,7 +18,7 @@
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
-import { checkAspiration, UNASPIRATED_MAX } from '../../src/lib/speech/onset.ts'
+import { checkAspiration, highBand, UNASPIRATED_MAX } from '../../src/lib/speech/onset.ts'
 import { trackPitch } from '../../src/lib/speech/pitch.ts'
 import { decodeTemplates, marginsFor, ONSET_THRESHOLD, SOUND_THRESHOLD, soundVerdict, syllableOfKey, templateDistances, type TemplateFile } from '../../src/lib/speech/sound.ts'
 import { parseSyllable, soundTier } from '../../src/lib/speech/syllable.ts'
@@ -59,8 +59,9 @@ const wrong = thresholds.map(
       stattNasal: { n: 0, passed: 0 },
     }) as Record<string, { n: number; passed: number }>,
 )
-const aspirated = { n: 0, weak: 0 }
-const unaspirated = { n: 0, caught: 0 }
+/** je behauchtem Anlaut: richtig gesprochen (n, davon als zu schwach abgelehnt) und Partner statt seiner (n, davon erkannt) */
+const pairs: Record<string, { n: number; weak: number; partner: number; caught: number }> = {}
+for (const k of Object.keys(PARTNER)) pairs[k] = { n: 0, weak: 0, partner: 0, caught: 0 }
 const passedGross = new Set<string>()
 let silent = 0
 const started = performance.now()
@@ -75,14 +76,15 @@ for (const [key, e] of items) {
   if (syl.status === 'ok') {
     const start = syl.region![0]
     const ini = parseSyllable(said).initial
-    if (UNASPIRATED_MAX[ini] !== undefined) {
-      aspirated.n++
-      if (checkAspiration(track, start, said) === 'weak') aspirated.weak++
+    const high = highBand(samples, RATE, track.times)
+    if (UNASPIRATED_MAX[ini] !== undefined && pairs[ini]) {
+      pairs[ini].n++
+      if (checkAspiration(track, start, said, high) === 'weak') pairs[ini].weak++
     }
     const asTarget = Object.keys(PARTNER).find((k) => PARTNER[k] === ini)
     if (asTarget) {
-      unaspirated.n++
-      if (checkAspiration(track, start, asTarget + parseSyllable(said).final) === 'weak') unaspirated.caught++
+      pairs[asTarget].partner++
+      if (checkAspiration(track, start, asTarget + parseSyllable(said).final, high) === 'weak') pairs[asTarget].caught++
     }
   }
   const d = templateDistances(samples, RATE, templates)
@@ -122,6 +124,9 @@ thresholds.forEach((th, k) => {
   console.log(`  Schwelle ${String(th).padEnd(5)} richtig abgelehnt ${pct(right[k].rejected, right[k].n)} | falsch durch: grob ${pct(w.grob.passed, w.grob.n)}  mittel ${pct(w.mittel.passed, w.mittel.n)}  fein ${pct(w.fein.passed, w.fein.n)}`)
   console.log(`  ${''.padEnd(15)} Anlaut (Stufe ${onsetThreshold}): b/d/g/p/t/k vor dem Vokal durch ${pct(w.vorVokal.passed, w.vorVokal.n)}, statt m/n durch ${pct(w.stattNasal.passed, w.stattNasal.n)}`)
 })
-console.log(`  Behauchung: p/t/k/q/c/ch als zu schwach abgelehnt ${pct(aspirated.weak, aspirated.n)} (${aspirated.n}) | b/d/g/j/z/zh statt behaucht erkannt ${pct(unaspirated.caught, unaspirated.n)} (${unaspirated.n})`)
+const sum = Object.values(pairs).reduce((a, p) => ({ n: a.n + p.n, weak: a.weak + p.weak, partner: a.partner + p.partner, caught: a.caught + p.caught }), { n: 0, weak: 0, partner: 0, caught: 0 })
+console.log(`  Behauchung: p/t/k/q/c/ch als zu schwach abgelehnt ${pct(sum.weak, sum.n)} (${sum.n}) | b/d/g/j/z/zh statt behaucht erkannt ${pct(sum.caught, sum.partner)} (${sum.partner})`)
+for (const [k, p] of Object.entries(pairs))
+  console.log(`    ${k.padEnd(2)}: richtig abgelehnt ${pct(p.weak, p.n)} (${p.n}) | ${PARTNER[k].padEnd(2)} statt ${k.padEnd(2)} erkannt ${pct(p.caught, p.partner)} (${p.partner})`)
 console.log(`  Beispiele grob durchgerutscht bei Schwelle ${thresholds[0]} (gesagt→verlangt): ${[...passedGross].slice(0, 15).join(', ')}`)
 console.log(`  ${((performance.now() - started) / 1000).toFixed(0)} s`)

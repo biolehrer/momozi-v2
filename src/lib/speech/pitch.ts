@@ -35,6 +35,12 @@ export interface PitchOptions {
   lowpass: number
   /** Energietor = so viel mal das Grundrauschen */
   gateFactor: number
+  /** Stimmlage (zweiter Durchgang): Kosten je Oktave, die ein Kandidat weiter als `registerMargin` von der Stimmlage liegt; 0 = aus */
+  registerCost: number
+  /** so weit (Oktaven) darf ein Kandidat ohne Kosten über der Stimmlage liegen */
+  registerUp: number
+  /** … und so weit darunter (der 3. Ton und das Ende des 4. sinken tief, oft ins Knarren) */
+  registerDown: number
 }
 
 /** Werte gemessen mit scripts/speech/eval-tones.ts (sauber, Rauschen, Hall, tiefere Stimme) */
@@ -46,6 +52,9 @@ export const PITCH_DEFAULTS: PitchOptions = {
   candidateMax: 0.7,
   lowpass: 1000,
   gateFactor: 1.8,
+  registerCost: 1,
+  registerUp: 0.6,
+  registerDown: 1.2,
 }
 const MAX_CANDIDATES = 4
 /** YIN-Schwelle: erstes Minimum darunter ist die wahrscheinlichste Periode */
@@ -234,14 +243,43 @@ export function trackPitch(samples: Float32Array, sampleRate: number, options: P
   const gate = Math.max(noise * o.gateFactor, peak * 0.05, 1e-4)
   const levelGate = Math.max(quantile(level, 0.1) * o.gateFactor, quantile(level, 0.99) * 0.05, 1e-4)
 
-  const f0 = viterbi(candidates, rms, gate, o)
+  let f0 = viterbi(candidates, rms, gate, o)
+  // Zweiter Durchgang mit der Stimmlage: Bei tiefen Stimmen springt die Pfadsuche sonst gern auf einen Oberton (2-, 3-
+  // oder 4-fache Frequenz), vor allem im Knarren und wenn ein Oberton nahe am ersten Formanten das gefilterte Signal
+  // beherrscht. Die Stimmlage ist der nach Energie gewichtete Median des ersten Durchgangs: Die lauten Stellen der
+  // Vokale treffen fast immer die richtige Frequenz.
+  const ref = o.registerCost ? register(f0, rms) : 0
+  if (ref) f0 = viterbi(candidates, rms, gate, o, ref)
   smooth(f0)
   dropShortRuns(f0, 4)
   return { times, f0, rms, gate, level, levelGate, duration: samples.length / sampleRate }
 }
 
-/** glattester Verlauf durch die Kandidaten (Zustand 0 = stimmlos, k > 0 = Kandidat k-1) */
-function viterbi(candidates: Candidate[][], rms: Float32Array, gate: number, o: PitchOptions): Float32Array {
+/** Stimmlage: Median der stimmhaften Messpunkte, gewichtet mit der Energie (0 ohne Stimme) */
+export function register(f0: ArrayLike<number>, rms: ArrayLike<number>): number {
+  const v: [number, number][] = []
+  let total = 0
+  for (let i = 0; i < f0.length; i++) {
+    if (!f0[i]) continue
+    const w = rms[i] * rms[i]
+    v.push([f0[i], w])
+    total += w
+  }
+  if (!v.length || !total) return 0
+  v.sort((a, b) => a[0] - b[0])
+  let acc = 0
+  for (const [f, w] of v) {
+    acc += w
+    if (acc >= total / 2) return f
+  }
+  return v[v.length - 1][0]
+}
+
+/**
+ * glattester Verlauf durch die Kandidaten (Zustand 0 = stimmlos, k > 0 = Kandidat k-1). `ref`: Stimmlage (Hz) –
+ * Kandidaten weit davon kosten extra.
+ */
+function viterbi(candidates: Candidate[][], rms: Float32Array, gate: number, o: PitchOptions, ref = 0): Float32Array {
   const n = candidates.length
   const out = new Float32Array(n)
   if (!n) return out
@@ -249,7 +287,9 @@ function viterbi(candidates: Candidate[][], rms: Float32Array, gate: number, o: 
     if (k === 0) return rms[fi] < gate ? 0 : o.unvoicedCost
     if (rms[fi] < gate) return Infinity
     const c = candidates[fi][k - 1]
-    return c.d - o.octaveCost * Math.log2(c.f / F0_MIN)
+    const oct = ref ? Math.log2(c.f / ref) : 0
+    const away = Math.max(0, oct - o.registerUp, -oct - o.registerDown)
+    return c.d - o.octaveCost * Math.log2(c.f / F0_MIN) + o.registerCost * away
   }
   const states = (fi: number) => candidates[fi].length + 1
   let cost = new Float64Array(states(0))

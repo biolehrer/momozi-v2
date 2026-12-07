@@ -12,6 +12,7 @@ import {
   targetCurve,
   toContour,
   toneScores,
+  WORD_SCALE,
   type Tone,
 } from './tone-check'
 import { concat, syllable, toneF0 } from './synth.test-helper'
@@ -50,6 +51,14 @@ describe('toneScores', () => {
     expect(best(contour((t) => -2 + 6 * t * t))).toBe(2)
     expect(best(contour((t) => 3 * (2 * t - 1) ** 2 - 1.5))).toBe(3)
     expect(best(contour((t) => 4 - 8 * t))).toBe(4)
+  })
+
+  it('im Wort (kleinere Schwellen): kleiner Anstieg zählt als 2. Ton, gerade Stimme bleibt 1. Ton', () => {
+    const small = contour((t) => -1 + 2.2 * t)
+    expect(acceptTone(toneScores(small), 2)).toBe(false)
+    expect(acceptTone(toneScores(small, false, WORD_SCALE), 2)).toBe(true)
+    expect(acceptTone(toneScores(contour(() => 0.2), false, WORD_SCALE), 2)).toBe(false)
+    expect(acceptTone(toneScores(contour(() => 0.2), false, WORD_SCALE), 1)).toBe(true)
   })
 
   it('Knarren am Ende spricht gegen den 1. Ton', () => {

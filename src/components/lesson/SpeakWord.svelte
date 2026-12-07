@@ -52,7 +52,7 @@
   /** kurze Rückmeldung: Ton der ersten Silbe, Laut */
   const lines = $derived(check ? lessonLines(check, w.s) : [])
   /** Ton der ersten Silbe falsch: Grafik zeigen */
-  const toneWrong = $derived(check?.status === 'ok' && check.syllables[0]?.ok === false)
+  const toneWrong = $derived(check?.status === 'ok' && !check.extraSyllables && check.syllables[0]?.ok === false)
   /** Tonhöhen-Grafik erst nach einem Versuch mit falschem oder unklarem Ton (als Hilfe), danach bleibt sie */
   let showChart = $state(false)
 
@@ -111,7 +111,7 @@
     }
     check = c
     tries++
-    if (c.syllables[0]?.ok === false || borderline(c)) showChart = true
+    if (!c.extraSyllables && (c.syllables[0]?.ok === false || borderline(c))) showChart = true
   }
 
   function onkeydown(e: KeyboardEvent) {

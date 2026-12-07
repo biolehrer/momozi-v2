@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
+import { makeRng } from '../rng'
 import { trackPitch } from './pitch'
-import { formantSyllable, syllable, toneF0 } from './synth.test-helper'
+import { concat, formantSyllable, syllable, toneF0 } from './synth.test-helper'
 import { acceptTone, checkTwoSyllables } from './tone-check'
-import { borderline, checkWord, lessonOk, SOUND_SURE, syllablesOfKey, TONE_SURE, tonesOfKey, type SyllableVerdict, type WordCheck } from './word-check'
+import { borderline, checkWord, extraSyllables, lessonOk, SOUND_SURE, syllablesOfKey, TONE_SURE, tonesOfKey, type SyllableVerdict, type WordCheck } from './word-check'
 
 const A: [number, number, number] = [750, 1250, 2700]
 
@@ -27,6 +28,15 @@ describe('checkWord', () => {
     expect(checkWord(samples, 48000, '是|shi4').sound).toBeUndefined()
     expect(checkWord(samples, 48000, '电视机|dian4 shi4 ji1').status).toBe('unsupported')
     expect(checkWord(new Float32Array(48000), 48000, '是|shi4')).toMatchObject({ status: 'silent', ok: false })
+  })
+
+  it('Einsilber verlangt, zwei Silben gesprochen: fällt durch, ohne Urteil über Ton und Laut', () => {
+    const two = twoSyllables()
+    const c = checkWord(two, 48000, '好|hao3')
+    expect(c).toMatchObject({ status: 'ok', extraSyllables: true, ok: false })
+    expect(lessonOk(c)).toBe(false)
+    // als Zweisilber gefragt: kein Hinweis auf zu viele Silben
+    expect(checkWord(two, 48000, '你好|ni3 hao3').extraSyllables).toBeUndefined()
   })
 
   it('erkennt zu wenig Hauch bei t am Wortanfang', () => {
@@ -117,5 +127,34 @@ describe('Urteil in Lektionen', () => {
     expect(lessonOk(word([knapp]))).toBe(true)
     expect(lessonOk(word([knapp], { sound: { verdict: 'noisy', margin: 0 } }))).toBe(true)
     expect(borderline(word([knapp, syl(1, true)], lautKnapp))).toBe(false)
+  })
+})
+
+/** zwei Silben wie gesprochen: 80 ms stimmlose Lücke dazwischen */
+function twoSyllables(): Float32Array {
+  const pad = 0.2 * 48000
+  const a = syllable({ f0: toneF0(3, 200), duration: 0.3, pad: 0.2 })
+  const b = syllable({ f0: toneF0(3, 200), duration: 0.35, pad: 0.2 })
+  return concat(a.slice(0, a.length - pad), new Float32Array(0.08 * 48000), b.slice(pad))
+}
+
+describe('extraSyllables', () => {
+  it('eine Silbe, auch mit kurzem Aussetzer der Stimme (Knarren): keine zweite', () => {
+    expect(extraSyllables(trackPitch(syllable({ f0: toneF0(3, 160), duration: 0.5 }), 48000))).toBe(false)
+    // Aussetzer mitten in der Silbe, der Pegel bleibt hoch (Knarren: laut, aber ohne messbare Tonhöhe)
+    const rng = makeRng(9)
+    const one = syllable({ f0: () => 150, duration: 0.5, pad: 0.2 })
+    const [a, b] = [0.42 * 48000, 0.5 * 48000]
+    one.fill(0, a, b)
+    // einzelne, unregelmäßige Stimmlippenschläge (gedämpfte Schwingung) im Abstand von 15–35 ms
+    for (let p = a; p < b; p += Math.round((0.015 + 0.02 * rng()) * 48000))
+      for (let i = 0; i < 0.012 * 48000 && p + i < b; i++) one[p + i] += 0.3 * Math.exp(-i / 150) * Math.sin((2 * Math.PI * 600 * i) / 48000)
+    const t = trackPitch(one, 48000)
+    expect(t.f0.some(f => f === 0) && t.f0.filter(f => f > 0).length > 20).toBe(true)
+    expect(extraSyllables(t)).toBe(false)
+  })
+
+  it('zwei Silben mit kurzer stimmloser Lücke: erkannt', () => {
+    expect(extraSyllables(trackPitch(twoSyllables(), 48000))).toBe(true)
   })
 })
