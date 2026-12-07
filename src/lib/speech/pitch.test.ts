@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng'
-import { decimate, medianF0, speechRange, trackPitch, voicedRuns } from './pitch'
+import { decimate, medianF0, register, speechRange, trackPitch, voicedRuns } from './pitch'
 import { syllable } from './synth.test-helper'
 
 const voiced = (f0: Float32Array) => Array.from(f0).filter((v) => v > 0)
@@ -55,6 +55,33 @@ describe('trackPitch', () => {
     const track = trackPitch(syllable({ f0: () => 240, snr: 15 }), 48000)
     expect(voiced(track.f0).length).toBeGreaterThan(30)
     expect(Math.abs(medianF0(track) - 240)).toBeLessThan(5)
+  })
+
+  it('tiefe Stimme: bleibt auf der Grundfrequenz, auch wenn ein Oberton das Signal beherrscht', () => {
+    // 110 → 90 Hz; in der zweiten Hälfte liegt fast alle Energie beim 3. Oberton (wie bei einem Formanten um 300 Hz)
+    const rate = 48000
+    const n = Math.round(0.6 * rate)
+    const pad = Math.round(0.3 * rate)
+    const x = new Float32Array(n + 2 * pad)
+    let phase = 0
+    for (let i = 0; i < n; i++) {
+      const t = i / (n - 1)
+      const f = 110 - 20 * t
+      phase += (2 * Math.PI * f) / rate
+      let v = 0
+      for (let k = 1; k <= 20; k++) v += (t > 0.5 ? (k === 3 ? 1 : k === 1 ? 0.1 : 0.15 / k) : 1 / k) * Math.sin(k * phase)
+      x[pad + i] = 0.1 * v * Math.min(1, i / 1440, (n - 1 - i) / 1440)
+    }
+    const v = voiced(trackPitch(x, rate).f0)
+    expect(v.length).toBeGreaterThan(50)
+    expect(v.filter((f) => f > 150)).toHaveLength(0)
+    // ohne Stimmlage im zweiten Durchgang springt die Messung auf den Oberton
+    expect(voiced(trackPitch(x, rate, { registerCost: 0 }).f0).filter((f) => f > 150).length).toBeGreaterThan(20)
+  })
+
+  it('Stimmlage: Median nach Energie, laute Stellen zählen mehr', () => {
+    expect(register([100, 100, 300, 300, 300, 0], [1, 1, 0.1, 0.1, 0.1, 1])).toBe(100)
+    expect(register([0, 0], [1, 1])).toBe(0)
   })
 
   it('Sprechbereich und stimmhafte Abschnitte', () => {

@@ -13,13 +13,17 @@
 // --filter   ffmpeg-Audiofilter zum Verfremden, z. B. "rubberband=pitch=0.56" (tiefere Stimme), "aecho=0.8:0.6:30|55:0.4|0.3"
 // --snr      weißes Rauschen mit diesem Abstand in dB dazumischen
 // --limit    höchstens so viele Dateien
+// --compress Tonumfang um die Stimmlage zusammendrücken, z. B. 0.6 (wer die Töne nur angedeutet spricht)
+//
+// Dazu: wie oft ein Einsilber nach mehr als einer Silbe klingt (Fehlalarm, word-check.ts extraSyllables) bzw. wie
+// oft ein Zweisilber auffiele, wenn ein Einsilber verlangt wäre.
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { makeRng } from '../../src/lib/rng.ts'
-import { trackPitch } from '../../src/lib/speech/pitch.ts'
+import { register, trackPitch } from '../../src/lib/speech/pitch.ts'
 import { acceptTone, checkSyllable, checkTwoSyllables, spokenTones, TONES, type Tone } from '../../src/lib/speech/tone-check.ts'
-import { measureTwoSyllables } from '../../src/lib/speech/word-check.ts'
+import { extraSyllables, measureTwoSyllables } from '../../src/lib/speech/word-check.ts'
 
 const args = new Map<string, string>()
 for (let i = 2; i < process.argv.length; i += 2) args.set(process.argv[i].replace(/^--/, ''), process.argv[i + 1] ?? '')
@@ -34,6 +38,7 @@ const source = args.get('source')
 const filter = args.get('filter')
 const snr = args.has('snr') ? Number(args.get('snr')) : undefined
 const limit = Number(args.get('limit') ?? Infinity)
+const compress = Number(args.get('compress') ?? 1)
 const RATE = 48000
 
 const index = JSON.parse(fs.readFileSync(indexFile, 'utf8')) as { words: Record<string, { f: string; s?: string }> }
@@ -82,10 +87,19 @@ let altWordsOk = 0
 let altFirstOk = 0
 let altWrongFirst = 0
 let altWrongFirstCaught = 0
+// Silbenzahl: als mehrsilbig gehört
+let counted = 0
+let extra = 0
 const started = performance.now()
 
 for (const [key, entry] of items) {
   const track = trackPitch(decode(path.join(base, entry.f)), RATE)
+  if (compress !== 1) {
+    const ref = register(track.f0, track.rms)
+    for (let i = 0; i < track.f0.length; i++) if (track.f0[i]) track.f0[i] = ref * (track.f0[i] / ref) ** compress
+  }
+  counted++
+  if (extraSyllables(track)) extra++
   const tones = spokenTones(key.split('|')[1])
   const results =
     syllables === 1
@@ -136,11 +150,12 @@ for (const [key, entry] of items) {
   }
 }
 
-console.log(`${items.length} Dateien${filter ? `, Filter ${filter}` : ''}${snr !== undefined ? `, Rauschen ${snr} dB` : ''}`)
+console.log(`${items.length} Dateien${filter ? `, Filter ${filter}` : ''}${snr !== undefined ? `, Rauschen ${snr} dB` : ''}${compress !== 1 ? `, Tonumfang ×${compress}` : ''}`)
 console.log(`  ohne auswertbare Stimme   ${none}`)
 console.log(`  Ton erkannt               ${pct(right, rated)}`)
 console.log(`  richtiger Ton angenommen  ${pct(takenRight, rated)}${syllables > 1 ? `  (ganze Wörter: ${pct(wordsOk, wordsAll)})` : ''}`)
 console.log(`  falscher Ton angenommen   ${pct(takenWrong, others)}`)
+console.log(`  ${syllables === 1 ? 'als mehrsilbig gehört (Fehlalarm)' : 'als Einsilber verlangt: zweite Silbe bemerkt'} ${pct(extra, counted)}`)
 if (syllables === 2) {
   console.log(`  mit Ausweichgrenzen (word-check.ts): ganze Wörter angenommen ${pct(altWordsOk, altWords)}, erste Silbe ${pct(altFirstOk, altWords)}`)
   console.log(`    falscher Ton auf der ersten Silbe erkannt ${pct(altWrongFirstCaught, altWrongFirst)}`)

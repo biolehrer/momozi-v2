@@ -57,6 +57,11 @@ export function toneLine(s: SyllableVerdict | undefined, first?: string): string
   return s.heard && s.heard !== s.target ? `${head}, eher wie der ${s.heard}.\u00a0Ton` : head
 }
 
+/** Zeile, wenn bei einem Einsilber mehr als eine Silbe zu hören war (WordCheck.extraSyllables) */
+export const EXTRA_LINE = 'Klang nach mehr als einer Silbe'
+/** Erklärung dazu für die Versuchsseite */
+export const EXTRA_HINT = 'Sprich nur dieses eine Wort, ohne etwas davor oder danach.'
+
 /** Kurzfassung zum Laut für Sprechübungen in Lektionen (eine Zeile). null: Laut passt oder wurde nicht geprüft. */
 export function soundLine(check: Pick<WordCheck, 'sound' | 'aspiration'>): string | null {
   if (check.sound?.verdict === 'wrong') return check.sound.stage === 'onset' ? 'Anfang klang anders' : 'Laut ganz anders'
@@ -71,6 +76,8 @@ export function soundLine(check: Pick<WordCheck, 'sound' | 'aspiration'>): strin
  */
 export function lessonLines(check: WordCheck, word = ''): string[] {
   if (check.status !== 'ok') return []
+  // Ton und Laut eines anderen, längeren Worts zu bewerten, ergäbe nichts Sinnvolles
+  if (check.extraSyllables) return [EXTRA_LINE]
   const s = check.syllables[0]
   const first = check.syllables.length > 1 ? [...word][0] : undefined
   const lines = [toneLine(s, first), soundLine(check)].filter((l): l is string => !!l)

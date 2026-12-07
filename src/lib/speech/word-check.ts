@@ -4,14 +4,16 @@
 //
 // Grundsatz: lieber durchlassen als frustrieren. Jede Prüfung urteilt nur, wo sie an echten Aufnahmen kaum richtige
 // Aussprache ablehnt (Messungen: scripts/speech/eval-tones.ts, eval-sounds.ts).
-import { checkAspiration } from './onset.ts'
+import { AFFRICATE_MAX, checkAspiration, highBand } from './onset.ts'
 import { trackPitch, type PitchTrack } from './pitch.ts'
 import { checkSound, type Features, type SoundCheck, type Template } from './sound.ts'
+import { parseSyllable } from './syllable.ts'
 import {
   acceptTone,
   checkSyllable,
   checkTwoSyllables,
   clearTone,
+  mainRegion,
   movement,
   spokenTones,
   type Movement,
@@ -49,6 +51,8 @@ export interface WordCheck {
   aspiration?: 'ok' | 'weak'
   /** neutrale zweite Silbe deutlich länger als die erste – nur ein Hinweis, kein Fehler */
   neutralTooLong?: boolean
+  /** Einsilber: Es waren deutlich mehr Silben zu hören (ein anderes, längeres Wort) */
+  extraSyllables?: boolean
   /** Gesamturteil: Ton jeder bewerteten Silbe passt, der Laut ist nicht grob falsch, der Hauch nicht zu schwach */
   ok: boolean
 }
@@ -86,6 +90,78 @@ export function measureTwoSyllables(track: PitchTrack, tones: readonly (Tone | 5
     if (f > score) [best, score] = [alt, f]
   }
   return best
+}
+
+/**
+ * Silbenkerne zählen, nur so weit es ohne KI sicher geht: Zwei Kerne zählen nur, wenn zwischen zwei stimmhaften
+ * Stücken die Stimme aussetzt und der Pegel tief fällt (Konsonant wie h, sh, t zwischen zwei Silben) und der Pegel
+ * zwei deutliche Gipfel hat. Das Knarren im 3. Ton hält den Pegel oben und zählt nicht. Gemessen (eval-tones.ts):
+ * Kein einzeln gesprochener Einsilber (Yue Tan, auch tiefer gestellt; männliche KI-Stimme) gilt als mehrsilbig;
+ * ein Zweisilber statt eines Einsilbers fällt in 70 % (Tan), 66 % (KI-Männerstimme) und 52 % (Lingua Libre, schnell
+ * gesprochen) der Fälle auf. Die Gegenrichtung (eine Silbe statt zwei) lässt sich so nicht sicher erkennen: Schnell
+ * gesprochene Zweisilber ohne Lücke (中文, 老人) sähen genauso aus.
+ */
+export const NUCLEUS_DIP = 9
+/** so tief (dB unter dem lautesten Punkt) fällt der Pegel in einer Lücke zwischen zwei Silben */
+export const GAP_DEPTH = 20
+
+/** Mehr als eine Silbe zu hören? (nur sichere Fälle, siehe NUCLEUS_DIP) */
+export function extraSyllables(track: Pick<PitchTrack, 'f0' | 'rms'>): boolean {
+  const reg = mainRegion(track.f0, 0, track.f0.length, 30)
+  if (!reg) return false
+  const [s, e] = reg
+  const db = (x: number) => 20 * Math.log10(x + 1e-9)
+  let peak = -Infinity
+  for (let i = s; i < e; i++) peak = Math.max(peak, db(track.rms[i]))
+  // stimmhafte Stücke (mindestens 5 Messpunkte) und Lücken mit tiefem Pegel dazwischen
+  const runs: [number, number][] = []
+  for (let i = s; i < e; ) {
+    if (!track.f0[i]) {
+      i++
+      continue
+    }
+    let j = i
+    while (j < e && track.f0[j]) j++
+    if (j - i >= 5) runs.push([i, j])
+    i = j
+  }
+  let deep = false
+  for (let k = 1; k < runs.length && !deep; k++) {
+    let low = Infinity
+    for (let i = runs[k - 1][1]; i < runs[k][0]; i++) low = Math.min(low, db(track.rms[i]))
+    deep = runs[k][0] - runs[k - 1][1] >= 3 && peak - low >= GAP_DEPTH
+  }
+  if (!deep) return false
+  // Gipfel im geglätteten Pegel (über 7 Messpunkte): abwechselnd Gipfel und Tal, je mindestens NUCLEUS_DIP dB
+  let peaks = 0
+  let hi = -Infinity
+  let lo = Infinity
+  let rising = true
+  for (let i = s; i < e; i++) {
+    let acc = 0
+    let c = 0
+    for (let j = Math.max(s, i - 3); j <= Math.min(e - 1, i + 3); j++) {
+      acc += db(track.rms[j])
+      c++
+    }
+    const v = acc / c
+    if (rising) {
+      if (v > hi) hi = v
+      if (hi - v >= NUCLEUS_DIP && hi >= peak - GAP_DEPTH) {
+        peaks++
+        rising = false
+        lo = v
+      }
+    } else {
+      if (v < lo) lo = v
+      if (v - lo >= NUCLEUS_DIP) {
+        rising = true
+        hi = v
+      }
+    }
+  }
+  if (rising && hi >= peak - GAP_DEPTH) peaks++
+  return peaks >= 2
 }
 
 /** gesprochene Töne eines Wortschlüssels ("好|hao3", "你好|ni3 hao3"; 你好 → 2, 3) */
@@ -150,14 +226,16 @@ export function checkWord(samples: Float32Array, sampleRate: number, key: string
     })
   }
   const sound = tones.length === 1 && options.templates?.length ? checkSound(samples, sampleRate, sylls[0], options.templates, options.reference) : undefined
-  const aspiration = checkAspiration(track, syllables[0].region[0], sylls[0])
+  const high = parseSyllable(sylls[0]).initial in AFFRICATE_MAX ? highBand(samples, sampleRate, track.times) : null
+  const aspiration = checkAspiration(track, syllables[0].region[0], sylls[0], high)
   let neutralTooLong: boolean | undefined
   if (tones.length === 2 && tones[1] === 5) {
     const [[a1, b1], [a2, b2]] = syllables.map((s) => s.region)
     neutralTooLong = (b2 - a2) / Math.max(1, b1 - a1) > NEUTRAL_MAX_RATIO
   }
-  const ok = syllables.every((s) => s.ok !== false) && sound?.verdict !== 'wrong' && aspiration !== 'weak'
-  return { status: 'ok', syllables, sound, aspiration, neutralTooLong, ok }
+  const extra = tones.length === 1 && extraSyllables(track) ? true : undefined
+  const ok = !extra && syllables.every((s) => s.ok !== false) && sound?.verdict !== 'wrong' && aspiration !== 'weak'
+  return { status: 'ok', syllables, sound, aspiration, neutralTooLong, extraSyllables: extra, ok }
 }
 
 /**
@@ -184,6 +262,6 @@ export function borderline(c: WordCheck): boolean {
  * `ok`. Bei Einsilbern fällt zusätzlich der Grenzfall durch (`borderline`).
  */
 export function lessonOk(c: WordCheck): boolean {
-  if (c.status !== 'ok') return false
+  if (c.status !== 'ok' || c.extraSyllables) return false
   return c.syllables[0]?.ok !== false && c.sound?.verdict !== 'wrong' && c.aspiration !== 'weak' && !borderline(c)
 }
