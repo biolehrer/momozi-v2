@@ -9,7 +9,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "svelte-check --tsconfig ./tsconfig.json && tsc -p scripts/tsconfig.json",
+    "check": "svelte-check --tsconfig ./tsconfig.json && tsc -p scripts/tsconfig.json && tsc -p sync-worker/tsconfig.json",
     "test": "vitest run",
     "check:content": "node scripts/check-content.ts",
     "check:privacy": "node scripts/check-privacy.ts",

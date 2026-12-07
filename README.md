@@ -72,3 +72,7 @@ Fehlablehnungen und durchgelassene Fehler bei Laut und Behauchung misst `scripts
 ## Lizenz
 
 Code: MIT (`LICENSE`). Daten: siehe `LICENSES.md` – die Wortdaten stehen wegen HanDeDict unter CC BY-SA.
+
+## Abgleich-Dienst
+
+`sync-worker/` ist ein kleiner Cloudflare Worker für den automatischen Abgleich des Lernstands zwischen zwei Geräten: je Kopplung ein Fach (Durable Object) mit Version und verschlüsseltem Block; den Schlüssel kennen nur die Geräte. Ohne Zugangswort (Geheimnis `SYNC_PASSWORD`) weist er jede Anfrage ab. Eingespielt wird er von `.github/workflows/sync-dienst.yml` mit den Repository-Secrets `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` und `SYNC_PASSWORD`. Die Logik steht ohne Cloudflare-Eigenheiten in `sync-worker/src/handle.ts` und wird mit den übrigen Tests geprüft.
