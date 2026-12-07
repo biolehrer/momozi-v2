@@ -97,13 +97,19 @@ export interface SketchSlide {
   panel: number
 }
 
-/** alle Bilder der Skizzen hintereinander, Streifen Laut für Laut (zum Blättern im Fenster) */
-export function sketchSlides(sketches: readonly MouthSketch[], base = '/'): SketchSlide[] {
+/**
+ * alle Bilder der Skizzen hintereinander, Streifen Laut für Laut (zum Blättern im Fenster). Mit `only` (Laute, ü als v)
+ * bleiben von einem Streifen nur die Bilder dieser Laute; die Laute eines Streifens stehen in seinem Titel in derselben
+ * Reihenfolge wie die Bilder („{j} {q} {x}“).
+ */
+export function sketchSlides(sketches: readonly MouthSketch[], base = '/', only?: readonly string[]): SketchSlide[] {
   return sketches.flatMap((sketch) => {
     const n = SKETCH_PANELS[sketch.id] ?? 0
-    return n
-      ? Array.from({ length: n }, (_, i) => ({ sketch, url: sketchUrl(sketch.id, base, i + 1), panel: i + 1 }))
-      : [{ sketch, url: sketchUrl(sketch.id, base), panel: 0 }]
+    if (!n) return [{ sketch, url: sketchUrl(sketch.id, base), panel: 0 }]
+    const sounds = soundTokens(sketch.title)
+    return Array.from({ length: n }, (_, i) => ({ sketch, url: sketchUrl(sketch.id, base, i + 1), panel: i + 1 })).filter(
+      (sl) => !only || only.includes(sounds[sl.panel - 1]),
+    )
   })
 }
 
@@ -431,7 +437,7 @@ export function hintFits(goal: string, focus: PinyinFocus, options: readonly str
 const soundTokens = (text: string) => [...text.matchAll(/\{([^}]+)\}/g)].map((m) => m[1].replace(/ü/g, 'v'))
 
 /** Anlaute bzw. Auslaute (ü als v) der Antworten einer Aufgabe; null, wenn eine keine Silbe der Tabelle ist */
-function differingParts(focus: PinyinFocus, options: readonly string[]): Set<string> | null {
+export function differingParts(focus: PinyinFocus, options: readonly string[]): Set<string> | null {
   const parts = new Set<string>()
   for (const key of options) {
     const syl = splitSyllableKey(key)?.syllable

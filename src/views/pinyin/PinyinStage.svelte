@@ -49,6 +49,7 @@
     soundEntries,
     stageSketches,
     sketchesFor,
+    differingParts,
     startRun,
     unitOf,
     type DrillItem,
@@ -278,8 +279,14 @@
   const missed = $derived(phase === 'done' && run ? missedSyllables(run).slice(0, 6) : [])
   /** Ziel der Etappe als Hinweis unter der Hörtaste: nur, wenn es die Laute der Antworten betrifft (hintFits) */
   const showHint = $derived(!!stage?.goal && !!item && item.kind !== 'dictate' && !!unit && hintFits(stage.goal, unit.focus, item.options))
-  /** kleine Mundskizzen neben dem Hinweis in der Runde */
-  const drillSketches = $derived(file && stage && unit && item ? sketchesFor(stageSketches(file, stage), unit.focus, item.options).slice(0, 2) : [])
+  /**
+   * nach einer Verwechslung: die Mundskizzen zu den beiden Lauten (nicht schon vor der Antwort, Wunsch des Nutzers vom
+   * 7.12.2026: das Bild soll nicht dauernd vorsagen, sondern helfen, wenn man es braucht)
+   */
+  const missSketches = $derived(
+    item?.kind === 'listen' && chosen && !correct && file && stage && unit ? sketchesFor(stageSketches(file, stage), unit.focus, [item.say, chosen]) : [],
+  )
+  const missParts = $derived(item?.kind === 'listen' && chosen && unit ? [...(differingParts(unit.focus, [item.say, chosen]) ?? [])] : [])
   /** Diktat: Getipptes in Anlaut und Auslaut; die Schreibmarke steht im Anlaut-Feld, solange er offen ist */
   const parts = $derived(splitTyped(typed))
   const inInitial = $derived(!typed || (!parts.final && parts.open))
@@ -413,11 +420,7 @@
               <div class="prompt">
                 <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSyllable(item!.say)} active={audio.playing === `p:${item.say}`} />
                 {#if showHint}
-                  <!-- Skizzen groß genug zum Erkennen, Antippen öffnet sie wie auf der Lernseite (Wunsch des Nutzers vom 7.12.2026) -->
-                  <div class="ex-hint">
-                    {#if drillSketches.length}<MouthSketches sketches={drillSketches} small />{/if}
-                    <p><SoundHint text={stage.goal} /></p>
-                  </div>
+                  <p class="ex-hint"><SoundHint text={stage.goal} /></p>
                 {/if}
               </div>
             </div>
@@ -520,6 +523,7 @@
         {#each contrast as c (c.sound)}
           <p class="fb-sound"><strong class="py">{c.sound}</strong> <SoundHint text={c.text} /></p>
         {/each}
+        {#if missSketches.length}<div class="fb-sketch"><MouthSketches sketches={missSketches} only={missParts} small /></div>{/if}
       {/if}
     </FeedbackSheet>
   {/if}
@@ -596,19 +600,15 @@
     --sheet-room: 150px;
   }
   .ex-hint {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-    width: 100%;
     max-width: 30rem;
+    margin: 0;
     color: var(--muted);
     font-size: 0.95rem;
     line-height: 1.4;
-  }
-  .ex-hint p {
-    margin: 0;
     text-align: center;
+  }
+  .fb-sketch {
+    margin-top: 10px;
   }
   .fb-compare {
     display: flex;

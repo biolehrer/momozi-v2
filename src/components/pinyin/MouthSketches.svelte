@@ -2,8 +2,8 @@
   // Mundskizzen einer Etappe unter „Pinyin“ (content/pinyin.json, `sketches`; Bilder public/pinyin/mund/<id>.svg,
   // gezeichnet von scripts/pinyin/mundskizzen.py). Jedes Bild steht einzeln da, Streifen mit drei Lauten also als drei
   // Bilder nebeneinander; Antippen öffnet genau dieses Bild groß im Fenster (SketchViewer), dort blättert man weiter.
-  // `small`: als Vorschau in der Runde, kleiner, aber groß genug zum Erkennen und ebenso antippbar (Wunsch des Nutzers
-  // vom 7.12.2026: das winzige Bild in der Runde half niemandem).
+  // `small`: in der Rückmeldung nach einer Verwechslung, kleiner, aber groß genug zum Erkennen und ebenso antippbar
+  // (Wunsch des Nutzers vom 7.12.2026: das winzige Bild in der Runde half niemandem); `only`: nur die Bilder dieser Laute.
   // Rückmeldungen des Nutzers vom 6.12.2026 zu den Entwürfen: farbig mit rosa Zunge, Luft als hellblaue wellige Pfeile,
   // gedämpfte Farben, runde Formen, schmale Lippen; je Laut ein Bild, Luftstärke als Zahl der Pfeile, Zungenstellungen
   // deutlich verschieden.
@@ -11,10 +11,10 @@
   import { sketchSlides, type MouthSketch } from '../../lib/pinyin-course'
   import { plainSoundHint } from '../../lib/sound-hint'
 
-  let { sketches, small = false }: { sketches: readonly MouthSketch[]; small?: boolean } = $props()
+  let { sketches, small = false, only }: { sketches: readonly MouthSketch[]; small?: boolean; only?: readonly string[] } = $props()
 
   const base = import.meta.env.BASE_URL
-  const slides = $derived(sketchSlides(sketches, base))
+  const slides = $derived(sketchSlides(sketches, base, only))
   let open = $state<number | null>(null)
 </script>
 

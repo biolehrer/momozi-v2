@@ -194,6 +194,11 @@ describe('Mundskizzen', () => {
       ['jqx', 3, '/b/pinyin/mund/jqx-3.svg'],
     ])
     expect(sketchSlides([])).toEqual([])
+    expect(sketchSlides([bp, jqx], '/', ['j', 'q']).map((s) => [s.sketch.id, s.panel])).toEqual([
+      ['bp', 0],
+      ['jqx', 1],
+      ['jqx', 2],
+    ])
   })
 
   it('zeigt in der Runde nur Skizzen zu den Lauten, in denen sich die Antworten unterscheiden', () => {
