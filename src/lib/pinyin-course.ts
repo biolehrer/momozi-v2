@@ -89,6 +89,36 @@ export function sketchBigUrls(id: MouthSketchId, base = '/'): string[] {
   return n ? Array.from({ length: n }, (_, i) => sketchUrl(id, base, i + 1)) : [sketchUrl(id, base)]
 }
 
+/** ein Bild im Fenster der Mundskizzen: ein Laut eines Streifens oder ein ganzes Bild */
+export interface SketchSlide {
+  sketch: MouthSketch
+  url: string
+  /** Laut im Streifen (1, 2, …), 0 bei einem ganzen Bild */
+  panel: number
+}
+
+/**
+ * alle Bilder der Skizzen hintereinander, Streifen Laut für Laut (zum Blättern im Fenster). Mit `only` (Laute, ü als v)
+ * bleiben von einem Streifen nur die Bilder dieser Laute; die Laute eines Streifens stehen in seinem Titel in derselben
+ * Reihenfolge wie die Bilder („{j} {q} {x}“).
+ */
+export function sketchSlides(sketches: readonly MouthSketch[], base = '/', only?: readonly string[]): SketchSlide[] {
+  return sketches.flatMap((sketch) => {
+    const n = SKETCH_PANELS[sketch.id] ?? 0
+    if (!n) return [{ sketch, url: sketchUrl(sketch.id, base), panel: 0 }]
+    const sounds = soundTokens(sketch.title)
+    return Array.from({ length: n }, (_, i) => ({ sketch, url: sketchUrl(sketch.id, base, i + 1), panel: i + 1 })).filter(
+      (sl) => !only || only.includes(sounds[sl.panel - 1]),
+    )
+  })
+}
+
+/** Wischen im Fenster: genug waagerecht gezogen blättert (nach links gezogen → nächstes Bild), sonst nichts */
+export function swipeStep(dx: number, dy: number, min = 48): -1 | 0 | 1 {
+  if (Math.abs(dx) < min || Math.abs(dx) < Math.abs(dy) * 1.2) return 0
+  return dx < 0 ? 1 : -1
+}
+
 /** Skizzen einer Etappe in ihrer Reihenfolge (unbekannte ids fallen weg) */
 export function stageSketches(file: Pick<PinyinFile, 'sketches'>, stage: Pick<PinyinStage, 'sketches'>): MouthSketch[] {
   const all = file.sketches ?? []
@@ -394,20 +424,40 @@ export function contrastSounds(stage: Pick<PinyinStage, 'sounds'>, focus: Pinyin
  */
 export function hintFits(goal: string, focus: PinyinFocus, options: readonly string[]): boolean {
   if (focus === 'spelling') return true
-  const tokens = [...goal.matchAll(/\{([^}]+)\}/g)].map((m) => m[1].replace(/ü/g, 'v'))
+  const tokens = soundTokens(goal)
   const named = new Set(tokens.filter((t) => !t.startsWith('-')))
   /** „{-n}“, „{-ng}“: alle Auslaute mit diesem Ende */
   const ends = tokens.filter((t) => t.startsWith('-')).map((t) => t.slice(1))
+  const parts = differingParts(focus, options)
+  if (!parts || parts.size < 2) return false
+  return [...parts].every((x) => named.has(x) || (focus === 'final' && ends.some((e) => x.endsWith(e))))
+}
+
+/** Pinyin-Laute in `{ }` eines Texts, ü als v */
+const soundTokens = (text: string) => [...text.matchAll(/\{([^}]+)\}/g)].map((m) => m[1].replace(/ü/g, 'v'))
+
+/** Anlaute bzw. Auslaute (ü als v) der Antworten einer Aufgabe; null, wenn eine keine Silbe der Tabelle ist */
+export function differingParts(focus: PinyinFocus, options: readonly string[]): Set<string> | null {
   const parts = new Set<string>()
   for (const key of options) {
     const syl = splitSyllableKey(key)?.syllable
-    if (!syl) return false
+    if (!syl) return null
     const cell = cellOf(syl)
     const part = focus === 'initial' ? cell.initial : (TABLE_FINALS.find((f) => f.id === cell.final)?.label ?? cell.final)
     parts.add(part.replace(/ü/g, 'v'))
   }
-  if (parts.size < 2) return false
-  return [...parts].every((x) => named.has(x) || (focus === 'final' && ends.some((e) => x.endsWith(e))))
+  return parts
+}
+
+/**
+ * Mundskizzen, die zu einer Aufgabe passen: nur die, deren Titel einen der Laute nennt, in denen sich die Antworten
+ * unterscheiden (die Skizze zu j, q, x hilft nicht bei gāi oder kāi). In Schreib-Etappen alle.
+ */
+export function sketchesFor<K extends Pick<MouthSketch, 'title'>>(sketches: readonly K[], focus: PinyinFocus, options: readonly string[]): K[] {
+  if (focus === 'spelling') return [...sketches]
+  const parts = differingParts(focus, options)
+  if (!parts || parts.size < 2) return []
+  return sketches.filter((k) => soundTokens(k.title).some((t) => parts.has(t)))
 }
 
 /**

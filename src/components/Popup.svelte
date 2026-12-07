@@ -151,6 +151,8 @@
     border: 1px solid var(--line);
     border-radius: 22px;
     box-shadow: 0 18px 60px rgb(0 0 0 / 0.25);
+    /* steht das Fenster in einer zentrierten Übung, erbt es sonst deren Ausrichtung */
+    text-align: left;
     animation: pop-in 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.1);
   }
   .head {

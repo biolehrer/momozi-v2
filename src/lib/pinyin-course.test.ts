@@ -22,6 +22,9 @@ import {
   splitTyped,
   stageAfter,
   sketchBigUrls,
+  sketchSlides,
+  sketchesFor,
+  swipeStep,
   soundEntries,
   stageSketches,
   startRun,
@@ -178,6 +181,42 @@ describe('Mundskizzen', () => {
   it('zeigt Streifen groß Laut für Laut, andere Skizzen ganz', () => {
     expect(sketchBigUrls('jqx', '/b/')).toEqual(['/b/pinyin/mund/jqx-1.svg', '/b/pinyin/mund/jqx-2.svg', '/b/pinyin/mund/jqx-3.svg'])
     expect(sketchBigUrls('bp')).toEqual(['/pinyin/mund/bp.svg'])
+  })
+
+  it('reiht die Bilder der Skizzen zum Blättern auf, Streifen Laut für Laut', () => {
+    const bp = { id: 'bp' as const, title: '{b} und {p}', text: 'x' }
+    const jqx = { id: 'jqx' as const, title: '{j} {q} {x}', text: 'y' }
+    const slides = sketchSlides([bp, jqx], '/b/')
+    expect(slides.map((s) => [s.sketch.id, s.panel, s.url])).toEqual([
+      ['bp', 0, '/b/pinyin/mund/bp.svg'],
+      ['jqx', 1, '/b/pinyin/mund/jqx-1.svg'],
+      ['jqx', 2, '/b/pinyin/mund/jqx-2.svg'],
+      ['jqx', 3, '/b/pinyin/mund/jqx-3.svg'],
+    ])
+    expect(sketchSlides([])).toEqual([])
+    expect(sketchSlides([bp, jqx], '/', ['j', 'q']).map((s) => [s.sketch.id, s.panel])).toEqual([
+      ['bp', 0],
+      ['jqx', 1],
+      ['jqx', 2],
+    ])
+  })
+
+  it('zeigt in der Runde nur Skizzen zu den Lauten, in denen sich die Antworten unterscheiden', () => {
+    const jqx = { title: '{j} {q} {x}' }
+    const iue = { title: '{i} und {ü}' }
+    expect(sketchesFor([jqx], 'initial', ['gai1', 'kai1'])).toEqual([])
+    expect(sketchesFor([jqx], 'initial', ['ji1', 'qi1', 'xi1'])).toEqual([jqx])
+    expect(sketchesFor([jqx], 'initial', ['ji1', 'ji1'])).toEqual([])
+    expect(sketchesFor([iue], 'final', ['nv3', 'ni3'])).toEqual([iue])
+    expect(sketchesFor([iue], 'final', ['na3', 'nai3'])).toEqual([])
+    expect(sketchesFor([iue, jqx], 'spelling', ['ju2'])).toEqual([iue, jqx])
+  })
+
+  it('blättert nur bei deutlichem waagerechtem Wischen', () => {
+    expect(swipeStep(-80, 10)).toBe(1)
+    expect(swipeStep(80, 10)).toBe(-1)
+    expect(swipeStep(-30, 0)).toBe(0)
+    expect(swipeStep(-60, 70)).toBe(0)
   })
 })
 
