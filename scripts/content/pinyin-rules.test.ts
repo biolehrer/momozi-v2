@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { MOUTH_SKETCHES, sketchBigUrls, sketchUrl } from '../../src/lib/pinyin-course'
 import { checkPinyin } from './pinyin-rules'
 
-const TODAY = '2026-12-06'
+const TODAY = '2026-12-07'
 const real = () => JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../content/pinyin.json'), 'utf8'))
 
 /** Probleme der echten Datei nach einer Änderung */

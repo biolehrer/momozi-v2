@@ -6,7 +6,7 @@
 
 <p class="legend">
   <span><SoundHint text={'{x}'} /> = Pinyin</span>
-  <span><SoundHint text="„i[ch]“" /> = deutsches Wort, markiert ist der Laut</span>
+  <span><SoundHint text="„i[ch]“" /> = Vergleichswort, markiert ist der Laut</span>
 </p>
 
 <style>
