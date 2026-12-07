@@ -34,7 +34,7 @@
   --mark: rgb(232 160 40 / 0.3);
   /* Wörterbuch-Treffer (nicht von Hand geprüft) in der Suche */
   --dict: #2f6b8a;
-  /* Anlaut und Auslaut einer Pinyin-Silbe (Silbentafel unter „Pinyin“, components/stages/SyllableBoard.svelte) */
+  /* Anlaut und Auslaut einer Pinyin-Silbe (mā zerlegt in der Einführung, Diktat in zwei Feldern) */
   --initial-c: #a35f0f;
   --final-c: #1b6b8f;
   --dict-soft: #e4edf1;
