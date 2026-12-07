@@ -9,7 +9,7 @@ import { tonesOfKey } from '../speech/word-check.ts'
 import type { Exercise } from './exercises.ts'
 
 /** höchstens so viele Sprechübungen je Runde (Teil einer Lektion, Training, Wiederholung) */
-export const SPEAK_PER_ROUND = 2
+export const SPEAK_PER_ROUND = 3
 /** nach so vielen Fehlversuchen gibt es „Trotzdem weiter“ (das Mikrofon bleibt frei) */
 export const SPEAK_TRIES = 2
 /** „Ich kann gerade nicht sprechen“: so lange (Minuten) keine Sprechübungen */
