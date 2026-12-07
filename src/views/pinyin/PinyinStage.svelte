@@ -82,10 +82,12 @@
   let mimicOpen = $state(false)
   /** Titel der Etappe sind schon ihre Laute („b p m f d t n l“): dann steht er nicht noch einmal */
   const soundTitle = $derived(!!stage && stage.sounds.map((s) => s.sound).join(' ') === stage.title)
+  /** Silbe mit diesem Ton gibt es wirklich (Aufnahme aus einem Wort): nur solche kommen zusätzlich zur Wahl dazu */
+  const realSyllable = (k: string) => hasSyllableAudio(k) && syllableQuality(k) === 'wort'
   /** so viele Aufgaben hat die Runde (Silben mit Aufnahme), für die Taste „Üben · 10 Aufgaben“ */
   const roundCount = $derived.by(() => {
     if (!stage || !audio.ready) return 0
-    const n = drillItems(stage, ROUND_SIZE, makeRng(1), hasSyllableAudio, unit?.focus).length
+    const n = drillItems(stage, ROUND_SIZE, makeRng(1), hasSyllableAudio, unit?.focus, realSyllable).length
     return n >= MIN_ROUND ? n : 0
   })
   /** Laute der Etappe zum Lesen; die „wie im Deutschen“ zusammen in einer Zeile */
@@ -121,7 +123,7 @@
     // Aufnahmen kommen mit dem Index; kurz warten, falls er noch lädt
     const until = Date.now() + 4000
     while (!audio.ready && Date.now() < until) await new Promise((r) => setTimeout(r, 50))
-    const items = drillItems(stage, ROUND_SIZE, makeRng(seedFrom(`pinyin:${stage.id}:${Date.now()}`)), hasSyllableAudio, unit?.focus)
+    const items = drillItems(stage, ROUND_SIZE, makeRng(seedFrom(`pinyin:${stage.id}:${Date.now()}`)), hasSyllableAudio, unit?.focus, realSyllable)
     if (items.length < MIN_ROUND) {
       tooFew = true
       return
@@ -358,7 +360,7 @@
     {:else if item}
       {#key step}
         <div class="card-in">
-          <div class="ex thumb sheet-room">
+          <div class="ex thumb">
             <div class="ex-side">
               <p class="ex-label">
                 {item.kind === 'spell' ? 'Wie schreibt man, was du hörst?' : 'Welche Silbe hörst du?'}
@@ -371,7 +373,7 @@
               </div>
             </div>
             <div class="ex-stage">
-                <div class="choices" class:three={item.options.length === 3}>
+                <div class="choices" class:three={item.options.length === 3} class:four={item.options.length === 4}>
                   {#each item.options as o, i (o)}
                     <button
                       class="option choice"
@@ -479,16 +481,22 @@
     flex-direction: column;
     padding-bottom: calc(16px + var(--safe-bottom));
   }
+  /* Am Handy: Frage oben, Hörtaste mit Hinweis mittig im freien Raum, Antworten unten im Daumenbereich. Kein Platz
+     unter den Antworten fürs Fenster der Rückmeldung: Es zeigt beide Silben selbst zum Vergleichen (Rückmeldung des
+     Nutzers vom 7.12.2026: zu viel ungenutzter Platz) */
   @media (max-width: 699px) {
-    .ex.thumb > .ex-stage > .choices {
-      margin-top: auto;
+    .ex.thumb .prompt {
+      margin-block: auto;
+    }
+    .ex.thumb .prompt :global(.speak.lg) {
+      width: 124px;
+      height: 124px;
     }
   }
   .card-in:has(> .ex) {
     flex: 1;
     display: flex;
     flex-direction: column;
-    --sheet-room: 150px;
   }
   .ex-hint {
     max-width: 30rem;
@@ -532,7 +540,7 @@
     }
     /* größer als die Karten der Lektion (app.css .ex-page .ex-stage .option): hier steht nur eine Silbe darauf */
     .ex-stage .choice {
-      min-height: clamp(96px, 18vh, 160px);
+      min-height: clamp(62px, 13vh, 110px);
     }
     .choice-py {
       font-size: clamp(1.7rem, 4.4vh, 2.4rem);
@@ -749,23 +757,37 @@
     margin-top: 12px;
   }
 
-  /* Runde */
+  /* Runde: Antworten als ruhige, volle Zeilen untereinander, gleich hoch bei zwei, drei oder vier Silben */
   .choices {
     display: grid;
     gap: 10px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .choices.three {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
   }
   .choice {
     justify-content: center;
     text-align: center;
-    min-height: 96px;
+    min-height: 62px;
+    padding-block: 8px;
+    border-width: 1.5px;
+    border-bottom-width: 3px;
+    border-radius: 16px;
+  }
+  .choice :global(kbd.key) {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .choice :global(.opt-mark) {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    margin: -11px 0 0;
   }
   .choice-py {
-    font-size: 1.7rem;
+    font-size: 1.55rem;
     font-weight: 600;
+    letter-spacing: 0.01em;
   }
   .choice.playing {
     box-shadow: 0 0 0 3px var(--accent-soft);
