@@ -1,6 +1,6 @@
 <script lang="ts">
   // Nachgebaute Buchstabentastatur (QWERTZ oder QWERTY nach den Optionen, lib/lesson/ime.ts KEYBOARD_ROWS) für „Zeichen
-  // tippen“ (TypeWord) und das Pinyin-Diktat: drei Reihen Buchstaben, v trägt klein ein ü, rechts in der letzten Reihe
+  // tippen“ (TypeWord): drei Reihen Buchstaben, v trägt klein ein ü, rechts in der letzten Reihe
   // die Löschtaste (gehalten löscht sie nach einer kurzen Pause weiter). Die unterste Reihe (Leertaste, Prüfen …) gibt
   // die Übung mit. Die Tasten nehmen nie den Fokus, damit die Eingabe dort bleibt, wo sie ist.
   import { onDestroy, type Snippet } from 'svelte'
