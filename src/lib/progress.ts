@@ -81,6 +81,8 @@ export function finishPart(
     xp: (prev?.xp ?? 0) + xp,
     parts: done,
     ...(doneAt !== undefined ? { doneAt } : {}),
+    // zuletzt Neues geschafft (Momos Station, momoIndex); eine Wiederholung lässt es, wie es war
+    ...(fresh ? { freshAt: now } : prev?.freshAt !== undefined ? { freshAt: prev.freshAt } : {}),
     lastAt: now,
     count: (prev?.count ?? 0) + 1,
   }
@@ -101,31 +103,75 @@ export function lessonStates(path: readonly PathLesson[], done: ReadonlySet<stri
 }
 
 /**
- * Zustand jedes Schritts im Pfad (Lektionen und Knoten in Pfad-Reihenfolge). Dran ist der erste offene Schritt hinter
- * dem letzten geschafften; davor Ausgelassenes bleibt frei (etwa ein Training, das es beim Lernen noch nicht gab).
- * Ebenso nach einem Sprung (`start`: Stelle des ersten Schritts der Einheit, zu der man vorgesprungen ist,
- * placement.ts): Alles davor bleibt frei, dran ist der erste offene Schritt ab dort. Alles danach ist gesperrt, außer im
- * Testmodus (`unlockAll`). Freiwillige Knoten (`optional`, „Aussprache“) sind immer offen oder geschafft und nie als
- * Nächstes dran.
+ * Stelle des ersten offenen Schritts hinter dem letzten geschafften (nach einem Sprung: ab `start`, der Stelle des
+ * ersten Schritts der Einheit, zu der man vorgesprungen ist, placement.ts). Bis hierher ist der Pfad frei, alles danach
+ * gesperrt (außer im Testmodus). Freiwillige Knoten zählen nicht. -1: alles geschafft.
+ */
+export function frontIndex(steps: readonly { id: string; optional?: boolean }[], done: ReadonlySet<string>, start = -1): number {
+  let last = start - 1
+  steps.forEach((s, i) => {
+    if (done.has(s.id) && !s.optional) last = Math.max(last, i)
+  })
+  return steps.findIndex((s, i) => i > last && !s.optional && !done.has(s.id))
+}
+
+/**
+ * Zustand jedes Schritts im Pfad (Lektionen und Knoten in Pfad-Reihenfolge). Frei ist alles bis zum ersten offenen
+ * Schritt hinter dem letzten geschafften (frontIndex); davor Ausgelassenes bleibt frei (etwa ein Training, das es beim
+ * Lernen noch nicht gab, oder nach einem Sprung alles Übersprungene). Alles danach ist gesperrt, außer im Testmodus
+ * (`unlockAll`). Als Nächstes dran (`current`, dort sitzt Momo) ist dieser erste offene Schritt, außer `momo` nennt
+ * einen anderen offenen Schritt (momoIndex: dort, wo man zuletzt Neues geschafft hat). Freiwillige Knoten
+ * (`optional`, „Aussprache“) sind immer offen oder geschafft und nie als Nächstes dran.
  */
 export function stepStates(
   steps: readonly { id: string; optional?: boolean }[],
   done: ReadonlySet<string>,
   unlockAll = false,
   start = -1,
+  momo = -1,
 ): LessonState[] {
-  let last = start - 1
-  steps.forEach((s, i) => {
-    if (done.has(s.id) && !s.optional) last = Math.max(last, i)
-  })
-  const current = steps.findIndex((s, i) => i > last && !s.optional && !done.has(s.id))
+  const front = frontIndex(steps, done, start)
+  const free = front < 0 ? steps.length : front
+  // Momos Station, wenn sie offen ist (hinter dem ersten offenen Schritt nur im Testmodus, etwa nach dem Ausschalten)
+  const at = steps[momo]
+  const current = at && !at.optional && !done.has(at.id) && (momo <= free || unlockAll) ? momo : front
   return steps.map((s, i) => {
     if (done.has(s.id)) return 'done'
     // freiwillig: immer offen, nie als Nächstes dran
     if (s.optional) return 'open'
     if (i === current) return 'current'
-    return i <= last || unlockAll ? 'open' : 'locked'
+    return i <= free || unlockAll ? 'open' : 'locked'
   })
+}
+
+/**
+ * Momos Station (Wunsch des Nutzers vom 7.12.2026): Momo sitzt dort, wo man zuletzt Neues geschafft hat, auf dem
+ * nächsten offenen Schritt ab dort. Springt man vor, sitzt er in der Einheit, zu der man gesprungen ist; holt man danach
+ * Übersprungenes nach, sitzt er dort; macht man dort weiter, hüpft er mit. Eine Wiederholung von Geschafftem bewegt ihn
+ * nicht (sie setzt kein `freshAt`). Zuletzt Neues: der Schritt mit dem spätesten `freshAt` (ältere Einträge ohne:
+ * `doneAt`). Liegt der letzte Sprung (`jump.at`) später, zählt die Einheit, zu der man gesprungen ist (`jump.start`).
+ * -1: nichts davon bekannt oder ab dort alles geschafft; dann sitzt Momo auf dem ersten offenen Schritt (frontIndex).
+ */
+export function momoIndex(
+  steps: readonly { id: string; optional?: boolean }[],
+  records: ReadonlyMap<string, Pick<LessonProgress, 'freshAt' | 'doneAt'>>,
+  done: ReadonlySet<string>,
+  jump?: { start: number; at: number },
+): number {
+  let from = -1
+  let latest = -Infinity
+  steps.forEach((s, i) => {
+    if (s.optional) return
+    const r = records.get(s.id)
+    const t = r?.freshAt ?? r?.doneAt
+    if (t !== undefined && t >= latest) {
+      latest = t
+      from = i
+    }
+  })
+  if (jump && jump.start >= 0 && jump.at >= latest) from = jump.start
+  if (from < 0) return -1
+  return steps.findIndex((s, i) => i >= from && !s.optional && !done.has(s.id))
 }
 
 export interface LevelSummary {

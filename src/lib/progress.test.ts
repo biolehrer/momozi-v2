@@ -5,9 +5,11 @@ import {
   beginnerPhase,
   currentLevel,
   finishPart,
+  frontIndex,
   lessonStates,
   lessonXp,
   levelSummaries,
+  momoIndex,
   nextLesson,
   partsDone,
   stepStates,
@@ -137,7 +139,7 @@ describe('Teile einer Lektion', () => {
   it('der nächste offene Teil bringt volle XP, erst der letzte schließt die Lektion ab', () => {
     const a = finishPart(undefined, L, 0, 100)
     expect(a).toMatchObject({ xp: 10, fresh: true, done: 1, total: 3, complete: false })
-    expect(a.record).toEqual({ lessonId: 'l1', level: 1, xp: 10, parts: 1, lastAt: 100, count: 1 })
+    expect(a.record).toEqual({ lessonId: 'l1', level: 1, xp: 10, parts: 1, freshAt: 100, lastAt: 100, count: 1 })
     const b = finishPart(a.record, L, 1, 200)
     const c = finishPart(b.record, L, 2, 300)
     expect(c).toMatchObject({ xp: 10, fresh: true, done: 3, complete: true })
@@ -334,5 +336,91 @@ describe('unitsDone', () => {
     expect(unitsDone(steps, new Set(['a', 'b', 'p']))).toEqual(new Set(['u1']))
     // Abschlusstest und freiwillige Schritte zählen nicht
     expect(unitsDone(steps, new Set(['a', 'b', 'p', 'c']))).toEqual(new Set(['u1', 'u2']))
+  })
+})
+
+describe('Momos Station: dort, wo man zuletzt Neues geschafft hat', () => {
+  // Einheit 1: a1 a2 a3, Einheit 2: b1 b2, Einheit 3: c1 c2 c3
+  const steps = [{ id: 'a1' }, { id: 'a2' }, { id: 'a3' }, { id: 'b1' }, { id: 'b2' }, { id: 'c1' }, { id: 'c2' }, { id: 'c3' }]
+  const rec = (list: [string, Partial<LessonProgress>][]) => new Map(list.map(([id, r]) => [id, r]))
+  const states = (done: Set<string>, records: ReturnType<typeof rec>, jump?: { start: number; at: number }) =>
+    stepStates(steps, done, false, jump?.start ?? -1, momoIndex(steps, records, done, jump))
+
+  it('ohne Sprung: der nächste Schritt, wie bisher', () => {
+    const done = new Set(['a1'])
+    expect(momoIndex(steps, rec([['a1', { freshAt: 10, doneAt: 10 }]]), done)).toBe(1)
+    expect(states(done, rec([['a1', { freshAt: 10, doneAt: 10 }]]))).toEqual(stepStates(steps, done))
+    // noch nichts geschafft: nichts bekannt, Momo sitzt auf dem ersten offenen Schritt
+    expect(momoIndex(steps, new Map(), new Set())).toBe(-1)
+  })
+
+  it('nach einem Sprung von Einheit 1 zu 3: Momo sitzt in Einheit 3, auch nachdem man dort weitergemacht hat', () => {
+    const jump = { start: 5, at: 20 }
+    const a1 = ['a1', { freshAt: 10, doneAt: 10 }] as [string, Partial<LessonProgress>]
+    expect(states(new Set(['a1']), rec([a1]), jump)).toEqual(['done', 'open', 'open', 'open', 'open', 'current', 'locked', 'locked'])
+    const done = new Set(['a1', 'c1'])
+    expect(states(done, rec([a1, ['c1', { freshAt: 30, doneAt: 30 }]]), jump)).toEqual([
+      'done', 'open', 'open', 'open', 'open', 'done', 'current', 'locked',
+    ])
+  })
+
+  it('zurück in Einheit 1 und dort Neues geschafft: Momo sitzt dort, der Weg vorn bleibt frei', () => {
+    const jump = { start: 5, at: 20 }
+    const done = new Set(['a1', 'c1', 'a2'])
+    const records = rec([
+      ['a1', { freshAt: 10, doneAt: 10 }],
+      ['c1', { freshAt: 30, doneAt: 30 }],
+      ['a2', { freshAt: 40, doneAt: 40 }],
+    ])
+    expect(states(done, records, jump)).toEqual(['done', 'done', 'current', 'open', 'open', 'done', 'open', 'locked'])
+    // erst ein Teil einer Lektion geschafft: Momo bleibt auf ihr
+    const part = rec([...records, ['a3', { freshAt: 50, parts: 1 }]])
+    expect(momoIndex(steps, part, done, jump)).toBe(2)
+    // Einheit 1 fertig: weiter zur nächsten Lücke (Einheit 2)
+    const more = new Set([...done, 'a3'])
+    expect(momoIndex(steps, rec([...records, ['a3', { freshAt: 50, doneAt: 50 }]]), more, jump)).toBe(3)
+    // alle Lücken geschafft: wieder vorn
+    const all = new Set([...more, 'b1', 'b2'])
+    expect(momoIndex(steps, rec([...records, ['b2', { freshAt: 60, doneAt: 60 }]]), all, jump)).toBe(6)
+  })
+
+  it('eine Wiederholung bewegt Momo nicht', () => {
+    const jump = { start: 5, at: 20 }
+    const done = new Set(['a1', 'c1'])
+    // a1 wiederholt: lastAt neu, freshAt bleibt
+    const records = rec([
+      ['a1', { freshAt: 10, doneAt: 10, lastAt: 90 }],
+      ['c1', { freshAt: 30, doneAt: 30 }],
+    ])
+    expect(momoIndex(steps, records, done, jump)).toBe(6)
+    const lesson = { id: 'a1', level: 1, kind: 'neu' as const }
+    const first = finishPart(undefined, lesson, 0, 10).record
+    expect(first.freshAt).toBe(10)
+    expect(finishPart(first, lesson, 'mix', 90).record.freshAt).toBe(10)
+  })
+
+  it('ein neuer Sprung nach dem Nachholen: Momo geht zum neuen Ziel', () => {
+    const done = new Set(['a1', 'a2'])
+    const records = rec([
+      ['a1', { freshAt: 10, doneAt: 10 }],
+      ['a2', { freshAt: 40, doneAt: 40 }],
+    ])
+    expect(momoIndex(steps, records, done, { start: 5, at: 50 })).toBe(5)
+  })
+
+  it('ältere Einträge ohne freshAt zählen mit ihrem Abschluss', () => {
+    const done = new Set(['a1', 'c1'])
+    expect(momoIndex(steps, rec([['a1', { doneAt: 10 }], ['c1', { doneAt: 30 }]]), done, { start: 5, at: 20 })).toBe(6)
+  })
+
+  it('Momos Station hinter dem ersten offenen Schritt gilt nur im Testmodus', () => {
+    const done = new Set(['a1', 'b1'])
+    const momo = momoIndex(steps, rec([['b1', { freshAt: 10, doneAt: 10 }]]), done)
+    expect(momo).toBe(4)
+    expect(frontIndex(steps, new Set(['a1']))).toBe(1)
+    // b1 geschafft (Testmodus), Testmodus aus: frei bis b2 (hinter dem letzten geschafften), Momo dort
+    expect(stepStates(steps, done, false, -1, momo)).toEqual(['done', 'open', 'open', 'done', 'current', 'locked', 'locked', 'locked'])
+    // Momo auf einem gesperrten Schritt: zurück zum ersten offenen
+    expect(stepStates(steps, new Set(['a1']), false, -1, 6)).toEqual(stepStates(steps, new Set(['a1'])))
   })
 })
