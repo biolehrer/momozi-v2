@@ -46,9 +46,9 @@
     runItem,
     runProgress,
     stageAfter,
-    sketchUrl,
     soundEntries,
     stageSketches,
+    sketchesFor,
     startRun,
     unitOf,
     type DrillItem,
@@ -279,7 +279,7 @@
   /** Ziel der Etappe als Hinweis unter der Hörtaste: nur, wenn es die Laute der Antworten betrifft (hintFits) */
   const showHint = $derived(!!stage?.goal && !!item && item.kind !== 'dictate' && !!unit && hintFits(stage.goal, unit.focus, item.options))
   /** kleine Mundskizzen neben dem Hinweis in der Runde */
-  const drillSketches = $derived(file && stage ? stageSketches(file, stage).slice(0, 2) : [])
+  const drillSketches = $derived(file && stage && unit && item ? sketchesFor(stageSketches(file, stage), unit.focus, item.options).slice(0, 2) : [])
   /** Diktat: Getipptes in Anlaut und Auslaut; die Schreibmarke steht im Anlaut-Feld, solange er offen ist */
   const parts = $derived(splitTyped(typed))
   const inInitial = $derived(!typed || (!parts.final && parts.open))
@@ -413,10 +413,11 @@
               <div class="prompt">
                 <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSyllable(item!.say)} active={audio.playing === `p:${item.say}`} />
                 {#if showHint}
-                  <p class="ex-hint">
-                    {#each drillSketches as k (k.id)}<img src={sketchUrl(k.id, import.meta.env.BASE_URL)} alt="" />{/each}
-                    <span><SoundHint text={stage.goal} /></span>
-                  </p>
+                  <!-- Skizzen groß genug zum Erkennen, Antippen öffnet sie wie auf der Lernseite (Wunsch des Nutzers vom 7.12.2026) -->
+                  <div class="ex-hint">
+                    {#if drillSketches.length}<MouthSketches sketches={drillSketches} small />{/if}
+                    <p><SoundHint text={stage.goal} /></p>
+                  </div>
                 {/if}
               </div>
             </div>
@@ -596,21 +597,18 @@
   }
   .ex-hint {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
+    width: 100%;
     max-width: 30rem;
     color: var(--muted);
     font-size: 0.95rem;
     line-height: 1.4;
-    text-align: left;
   }
-  .ex-hint img {
-    flex-shrink: 0;
-    width: auto;
-    height: 60px;
-    border-radius: 10px;
-    background: var(--surface);
-    border: 1px solid var(--line);
+  .ex-hint p {
+    margin: 0;
+    text-align: center;
   }
   .fb-compare {
     display: flex;
