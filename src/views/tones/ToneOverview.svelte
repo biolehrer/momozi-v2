@@ -193,7 +193,7 @@
   #t-wechsel,
   #t-zeichen,
   #t-ueben {
-    scroll-margin-top: calc(var(--header-h) + var(--safe-top) + 12px);
+    scroll-margin-top: calc(var(--area-head-h) + var(--safe-top) + 12px);
   }
   .mark-bar {
     display: flex;

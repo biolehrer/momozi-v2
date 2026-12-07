@@ -17,11 +17,12 @@
   function isCurrent(path: string) {
     // die Versuchsseite der Sprechprüfung (#/sprechen) liegt bei den Test-Schaltern der Optionen
     if (path === '/einstellungen') return ['/einstellungen', '/speicher', '/lizenzen', '/lehrplan', '/sprechen'].includes(route.path)
-    // Töne, Grammatik, „Zeichen üben“, „Pinyin üben“ und die Clips mit allen Unterseiten (#/zeichen/…, #/pinyin/…, #/clips/…) gehören zu „Üben“
+    // Töne, Grammatik, „Zeichen üben“, „Pinyin“ und die Clips mit allen Unterseiten (#/toene/…, #/zeichen/…, #/pinyin/…,
+    // #/clips/…) gehören zu „Üben“
     if (path === '/ueben')
       return (
-        ['/ueben', '/toene', '/grammatik'].includes(route.path) ||
-        ['/zeichen', '/pinyin', '/clips'].some((p) => route.path === p || route.path.startsWith(p + '/'))
+        ['/ueben', '/grammatik', '/toene-ueben'].includes(route.path) ||
+        ['/zeichen', '/pinyin', '/toene', '/clips'].some((p) => route.path === p || route.path.startsWith(p + '/'))
       )
     return route.path === path
   }

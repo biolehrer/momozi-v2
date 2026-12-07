@@ -11,7 +11,7 @@
   // nicht (nachlesen lassen sie sich im Lehrplan); im Testmodus „Alle Lektionen freischalten“ stehen alle da.
   import { untrack } from 'svelte'
   import GrammarPopup from '../components/GrammarPopup.svelte'
-  import Header from '../components/Header.svelte'
+  import AreaHeader from '../components/AreaHeader.svelte'
   import Icon from '../components/Icon.svelte'
   import RichText from '../components/RichText.svelte'
   import { unitHue } from '../lib/colors'
@@ -97,7 +97,7 @@
 
 <svelte:head><title>Grammatik – Momozì 2</title></svelte:head>
 
-<Header title="Grammatik" backTo="/ueben" />
+<AreaHeader title="Grammatik" />
 
 <div class="page no-dock">
   {#if shown}
