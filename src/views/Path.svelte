@@ -345,6 +345,8 @@
   // ---------- Momo ----------
 
   const curIndex = $derived(view ? view.steps.findIndex((s) => stateIn(s) === 'current') : -1)
+  /** Station, auf der Momo sitzt (die nächste), wenn sie auf dieser Rolle liegt */
+  const momoStep = $derived<PathStep | null>(view && curIndex >= 0 ? (view.steps[curIndex] ?? null) : null)
   const momoTarget = $derived<Pt | null>(layout && curIndex >= 0 ? layout.pts[curIndex] : null)
   /** beim Zurückkommen: erst auf der Station davor, dann springt er hinüber */
   let momoFrom = $state<Pt | null>(null)
@@ -507,8 +509,12 @@
 
   let notchX = $state(40)
   let notchOn = $state(true)
-  /** gewählte Station aus dem Bild gewischt: auf welcher Seite sie liegt (Chip „zurück zur Station“) */
-  let selAway = $state<'left' | 'right' | null>(null)
+  /**
+   * Momos Station (die nächste) aus dem Bild gewischt: auf welcher Seite sie liegt. Dann holt ein Chip am Rand sie zurück
+   * (Wunsch des Nutzers vom 7.12.2026: nur für Momos Station, nicht für jede gewählte; in gesperrten und fertigen Rollen
+   * sitzt Momo nicht, dort gibt es keinen Chip)
+   */
+  let momoAway = $state<'left' | 'right' | null>(null)
   /** sichtbarer Ausschnitt der Rolle (x auf dem Papier), für die Stationspunkte im Kopf */
   let seen = $state<{ from: number; to: number }>({ from: 0, to: Infinity })
   let notchFrame = 0
@@ -518,12 +524,14 @@
       if (!strip || !layout || !view) return
       const from = strip.scrollLeft - OFF
       seen = { from, to: from + strip.clientWidth }
+      // Momos Station ganz aus dem Bild: ein Chip am Rand zeigt zu ihr zurück
+      const m = momoStep ? layout.pts[view.steps.indexOf(momoStep)] : undefined
+      const mx = m ? OFF + m.x - strip.scrollLeft : 0
+      momoAway = !m ? null : mx < 8 ? 'left' : mx > strip.clientWidth - 8 ? 'right' : null
       if (!sel || !card) return
       const p = layout.pts[view.steps.indexOf(sel)]
       if (!p) return
-      // Stelle der Station in der Scrollfläche: ganz aus dem Bild, dann zeigt ein Chip am Rand zu ihr zurück
       const sx = OFF + p.x - strip.scrollLeft
-      selAway = sx < 8 ? 'left' : sx > strip.clientWidth - 8 ? 'right' : null
       const sr = strip.getBoundingClientRect()
       const cr = card.getBoundingClientRect()
       const x = sr.left + sx - cr.left
@@ -531,9 +539,9 @@
       notchOn = x > -12 && x < card.clientWidth + 12
     })
   }
-  /** zurück zur gewählten Station (Chip am Rand) */
-  function backToSel() {
-    if (strip && sel) strip.scrollTo({ left: centerOn(focusX(sel), strip.clientWidth, OFF), behavior: reduce() ? 'auto' : 'smooth' })
+  /** zurück zu Momos Station (Chip am Rand): wählen und in die Mitte holen */
+  function backToMomo() {
+    if (momoStep) choose(momoStep)
   }
 
   // ---------- Anordnung je Fläche ----------
@@ -1016,7 +1024,7 @@
         disabled={!nextUnit}
         aria-label={nextLocked ? `Rolle ${viewIndex + 2} ansehen, noch gesperrt` : 'Nächste Rolle'}
         onclick={() => openRoll(nextUnit)}
-        >{#if nextLocked}<Icon name="lock" size={20} />{:else}<Icon name="chevron" size={24} />{/if}</button
+        ><Icon name="chevron" size={24} /></button
       >
     </div>
 
@@ -1206,12 +1214,13 @@
         {/if}
         <i class="pad"></i>
       </div>
-      <!-- gewählte Station aus dem Bild gewischt: ein Chip am Rand holt sie zurück -->
-      {#if sel && selAway && !busy}
-        <button class="back-chip {selAway}" transition:fade={{ duration: 150 }} onclick={backToSel}
-          >{#if selAway === 'left'}<span class="flip"><Icon name="chevron" size={16} stroke={2.5} /></span>{/if}<span class="ellipsis"
-            >{shortTitle(sel)}</span
-          >{#if selAway === 'right'}<Icon name="chevron" size={16} stroke={2.5} />{/if}</button
+      <!-- Momos Station aus dem Bild gewischt: ein Chip am Rand (mit Momo) holt sie zurück -->
+      {#if momoStep && momoAway && !busy}
+        <button class="back-chip {momoAway}" transition:fade={{ duration: 150 }} onclick={backToMomo} aria-label="Zurück zu Momo: {shortTitle(momoStep)}"
+          >{#if momoAway === 'left'}<span class="flip"><Icon name="chevron" size={16} stroke={2.5} /></span>{/if}<span class="chip-momo"
+            ><Momo size={22} /></span
+          ><span class="ellipsis">{shortTitle(momoStep)}</span
+          >{#if momoAway === 'right'}<Icon name="chevron" size={16} stroke={2.5} />{/if}</button
         >
       {/if}
       <!-- gesperrte Rolle: nur ein Schild oben auf dem Bild, kein Fenster; Wischen geht hindurch -->
@@ -1664,8 +1673,10 @@
     color: var(--outline);
     cursor: default;
   }
+  /* nächste Rolle noch gesperrt: derselbe Pfeil, so grau wie der Zurück-Pfeil auf der ersten Rolle (kein Schloss,
+     Wunsch des Nutzers vom 7.12.2026); antippen zeigt die Rolle trotzdem zum Anschauen */
   .roll-nav.locked {
-    color: var(--muted);
+    color: var(--outline);
   }
   .roll-nav:not(:disabled):active {
     background: var(--surface-2);
@@ -2801,6 +2812,11 @@
   .back-chip.right {
     right: 22px;
     padding-right: 6px;
+  }
+  .chip-momo {
+    display: inline-flex;
+    margin: 0 4px 0 2px;
+    flex: none;
   }
   .back-chip .flip {
     display: inline-flex;
