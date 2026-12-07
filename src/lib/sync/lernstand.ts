@@ -10,17 +10,34 @@ import type { MemoryItem } from '../memory'
 import type { PinyinProgress } from '../pinyin-course'
 import type { Activity, LessonProgress, Settings } from '../types'
 import type { Mark } from '../zeichen/marks.svelte'
-import { QUIZ_TYPES, type CardLogRecord, type CardRecord, type CustomDeck, type ZeichenSettings } from '../zeichen/types'
+import {
+  QUIZ_TYPES,
+  type CardLogRecord,
+  type CardRecord,
+  type CustomDeck,
+  type ZeichenSettings,
+} from '../zeichen/types'
 
 export const LERNSTAND_APP = 'momozi2'
 export const LERNSTAND_VERSION = 1
 
 /** Einstellungen, die mit dem Lernstand wandern; Farbschema, Schriftgröße, Klänge, Vibration, Tastatur und Testschalter bleiben je Gerät */
-export const SYNCED_SETTINGS = ['voice', 'toneColors', 'pinyin', 'strokeIntro', 'zeichenInPath'] as const satisfies readonly (keyof Settings)[]
+export const SYNCED_SETTINGS = [
+  'voice',
+  'toneColors',
+  'pinyin',
+  'strokeIntro',
+  'zeichenInPath',
+] as const satisfies readonly (keyof Settings)[]
 export type SyncedSetting = (typeof SYNCED_SETTINGS)[number]
 
 /** Einstellungen unter „Zeichen üben“: alle wandern mit */
-export const SYNCED_ZEICHEN = ['newPerDay', 'types', 'source', 'activeDecks'] as const satisfies readonly (keyof ZeichenSettings)[]
+export const SYNCED_ZEICHEN = [
+  'newPerDay',
+  'types',
+  'source',
+  'activeDecks',
+] as const satisfies readonly (keyof ZeichenSettings)[]
 export type SyncedZeichen = (typeof SYNCED_ZEICHEN)[number]
 
 /** Werte mit dem Zeitpunkt ihrer letzten Änderung je Schlüssel (fehlt: nie geändert); beim Zusammenführen gilt der neuere */
@@ -65,6 +82,8 @@ export interface Lernstand {
   momoSeen: string[]
   settings: Stamped<Pick<Settings, SyncedSetting>>
   zeichenSettings: Stamped<Pick<ZeichenSettings, SyncedZeichen>>
+  /** zuletzt „Lernstand zurücksetzen“ (fehlt: nie): Älteres gilt dann auf allen Geräten als gelöscht */
+  resetAt?: number
 }
 
 /** leerer Lernstand (etwa ein neues Gerät) */
@@ -102,7 +121,8 @@ const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFin
 const isStr = (v: unknown): v is string => typeof v === 'string'
 const optNum = (v: unknown): number | undefined => (isNum(v) ? v : undefined)
 /** nur gesetzte Felder übernehmen */
-const defined = <T extends object>(o: T): T => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined)) as T
+const defined = <T extends object>(o: T): T =>
+  Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined)) as T
 
 function list<T>(v: unknown, read: (x: Loose) => T | undefined): T[] {
   if (!Array.isArray(v)) return []
@@ -140,7 +160,8 @@ function readLesson(x: Loose): LessonProgress | undefined {
 }
 
 function readItem(x: Loose): MemoryItem | undefined {
-  if (!isStr(x.id) || !isNum(x.box) || !isNum(x.due) || !isNum(x.seen) || !isNum(x.wrong) || !isNum(x.last)) return undefined
+  if (!isStr(x.id) || !isNum(x.box) || !isNum(x.due) || !isNum(x.seen) || !isNum(x.wrong) || !isNum(x.last))
+    return undefined
   const weak = record(x.weak, (v) => (isNum(v) ? v : undefined))
   return defined({
     id: x.id,
@@ -157,7 +178,14 @@ function readItem(x: Loose): MemoryItem | undefined {
 const KINDS: readonly Activity['kind'][] = ['lektion', 'wiederholung', 'einstufung', 'pruefung', 'meisterung']
 
 function readActivity(x: Loose): Activity | undefined {
-  if (!isNum(x.at) || !KINDS.includes(x.kind as Activity['kind']) || !isNum(x.xp) || !isNum(x.correct) || !isNum(x.total)) return undefined
+  if (
+    !isNum(x.at) ||
+    !KINDS.includes(x.kind as Activity['kind']) ||
+    !isNum(x.xp) ||
+    !isNum(x.correct) ||
+    !isNum(x.total)
+  )
+    return undefined
   return defined({
     at: x.at,
     kind: x.kind as Activity['kind'],
@@ -181,7 +209,14 @@ function toDate(v: unknown): Date | undefined {
 }
 
 function readCard(x: Loose): CardRecord | undefined {
-  if (!isStr(x.id) || !isStr(x.wordKey) || !QUIZ_TYPES.includes(x.type as CardRecord['type']) || !isNum(x.createdAt) || !isObj(x.fsrs)) return undefined
+  if (
+    !isStr(x.id) ||
+    !isStr(x.wordKey) ||
+    !QUIZ_TYPES.includes(x.type as CardRecord['type']) ||
+    !isNum(x.createdAt) ||
+    !isObj(x.fsrs)
+  )
+    return undefined
   const f = x.fsrs
   const due = toDate(f.due)
   if (!due) return undefined
@@ -199,14 +234,22 @@ function readCard(x: Loose): CardRecord | undefined {
     type: x.type as CardRecord['type'],
     fsrs,
     createdAt: x.createdAt,
-    grade: x.grade === 1 || x.grade === 2 || x.grade === 3 || x.grade === 4 ? (x.grade as CardRecord['grade']) : undefined,
+    grade:
+      x.grade === 1 || x.grade === 2 || x.grade === 3 || x.grade === 4 ? (x.grade as CardRecord['grade']) : undefined,
     clean: x.clean === true ? true : undefined,
   })
 }
 
 function readCardLog(x: Loose): CardLogRecord | undefined {
-  if (!isStr(x.cardId) || !QUIZ_TYPES.includes(x.type as CardRecord['type']) || !isNum(x.rating) || !isNum(x.at)) return undefined
-  return defined({ cardId: x.cardId, type: x.type as CardRecord['type'], rating: x.rating, at: x.at, practice: x.practice === true ? (true as const) : undefined })
+  if (!isStr(x.cardId) || !QUIZ_TYPES.includes(x.type as CardRecord['type']) || !isNum(x.rating) || !isNum(x.at))
+    return undefined
+  return defined({
+    cardId: x.cardId,
+    type: x.type as CardRecord['type'],
+    rating: x.rating,
+    at: x.at,
+    practice: x.practice === true ? (true as const) : undefined,
+  })
 }
 
 /** ein Wort aus einem Deck oder einer Markierung: nur die bekannten Felder, Längen begrenzt */
@@ -225,18 +268,31 @@ function readWord(v: unknown): CustomDeck['words'][number] | undefined {
 function readDeck(x: Loose): CustomDeck | undefined {
   if (!isStr(x.id) || !isStr(x.name) || !isNum(x.createdAt) || !Array.isArray(x.words)) return undefined
   const words = x.words.map(readWord).filter((w) => w !== undefined)
-  return defined({ id: x.id, name: x.name.slice(0, 60), words, createdAt: x.createdAt, updatedAt: optNum(x.updatedAt) })
+  return defined({
+    id: x.id,
+    name: x.name.slice(0, 60),
+    words,
+    createdAt: x.createdAt,
+    updatedAt: optNum(x.updatedAt),
+  })
 }
 
 function readMark(v: unknown): Mark | undefined {
   if (!isObj(v) || !isNum(v.at)) return undefined
   const word = readWord(v.word)
   if (!word) return undefined
-  return defined({ flag: typeof v.flag === 'boolean' ? v.flag : undefined, hidden: typeof v.hidden === 'boolean' ? v.hidden : undefined, at: v.at, word })
+  return defined({
+    flag: typeof v.flag === 'boolean' ? v.flag : undefined,
+    hidden: typeof v.hidden === 'boolean' ? v.hidden : undefined,
+    at: v.at,
+    word,
+  })
 }
 
 function readStages(v: unknown): PinyinProgress {
-  const stages = isObj(v) ? record(v.stages, (s) => (isObj(s) && isNum(s.at) && isNum(s.best) ? { at: s.at, best: s.best } : undefined)) : {}
+  const stages = isObj(v)
+    ? record(v.stages, (s) => (isObj(s) && isNum(s.at) && isNum(s.best) ? { at: s.at, best: s.best } : undefined))
+    : {}
   return { stages }
 }
 
@@ -254,7 +310,8 @@ export function readStampedSettings(v: unknown): Lernstand['settings'] {
   const values: Lernstand['settings']['values'] = {}
   if (raw.voice === 'f' || raw.voice === 'm') values.voice = raw.voice
   if (raw.pinyin === 'immer' || raw.pinyin === 'automatisch' || raw.pinyin === 'aus') values.pinyin = raw.pinyin
-  for (const k of ['toneColors', 'strokeIntro', 'zeichenInPath'] as const) if (typeof raw[k] === 'boolean') values[k] = raw[k]
+  for (const k of ['toneColors', 'strokeIntro', 'zeichenInPath'] as const)
+    if (typeof raw[k] === 'boolean') values[k] = raw[k]
   return { values, at: readStamps(v.at, SYNCED_SETTINGS) }
 }
 
@@ -284,9 +341,14 @@ export function parseLernstand(text: string): Lernstand {
   } catch {
     throw new LernstandError('Diese Datei lässt sich nicht lesen. Ist es eine Lernstand-Datei von Momozì 2?')
   }
-  if (!isObj(data) || data.app !== LERNSTAND_APP || data.type !== 'lernstand') throw new LernstandError('Das ist keine Lernstand-Datei von Momozì 2.')
-  if (data.version !== LERNSTAND_VERSION) throw new LernstandError('Diese Datei stammt aus einer neueren Fassung der App. Bitte die App erst aktualisieren.')
-  const jump = isObj(data.jump) && isStr(data.jump.unit) && isNum(data.jump.at) ? { unit: data.jump.unit, at: data.jump.at } : undefined
+  if (!isObj(data) || data.app !== LERNSTAND_APP || data.type !== 'lernstand')
+    throw new LernstandError('Das ist keine Lernstand-Datei von Momozì 2.')
+  if (data.version !== LERNSTAND_VERSION)
+    throw new LernstandError('Diese Datei stammt aus einer neueren Fassung der App. Bitte die App erst aktualisieren.')
+  const jump =
+    isObj(data.jump) && isStr(data.jump.unit) && isNum(data.jump.at)
+      ? { unit: data.jump.unit, at: data.jump.at }
+      : undefined
   return defined({
     app: LERNSTAND_APP,
     type: 'lernstand' as const,
@@ -309,6 +371,7 @@ export function parseLernstand(text: string): Lernstand {
     momoSeen: Array.isArray(data.momoSeen) ? data.momoSeen.filter(isStr) : [],
     settings: readStampedSettings(data.settings),
     zeichenSettings: readStampedZeichen(data.zeichenSettings),
+    resetAt: optNum(data.resetAt),
   })
 }
 

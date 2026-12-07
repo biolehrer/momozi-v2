@@ -6,6 +6,8 @@ import { same } from './merge'
 /** Zeitstempel der Einstellungen (state.svelte.ts) und der Einstellungen unter „Zeichen üben“ (zeichen/state.svelte.ts) */
 export const SETTINGS_AT_META = 'settings:at'
 export const ZEICHEN_SETTINGS_AT_META = 'zeichen:settings:at'
+/** zuletzt „Lernstand zurücksetzen“ (progress.svelte.ts, resetProgress): Älteres gilt dann auch auf dem anderen Gerät als gelöscht */
+export const RESET_META = 'reset-at'
 /** gelöschte eigene Decks: ID → Zeitpunkt (zeichen/state.svelte.ts, removeDeck) */
 export const DELETED_DECKS_META = 'zeichen:deleted-decks'
 

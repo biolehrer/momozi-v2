@@ -25,6 +25,8 @@
   import { LernstandError } from '../lib/sync/lernstand'
   import { summaryText } from '../lib/sync/merge'
   import { shareLernstand } from '../lib/sync/share'
+  import { sync } from '../lib/sync/auto.svelte'
+  import { sinceText } from '../lib/sync/since'
   import { importLernstand, lernstandText } from '../lib/sync/store'
   import type { Settings, Theme } from '../lib/types'
 
@@ -120,6 +122,15 @@
     const r = await shareLernstand(lernstand)
     shareNote = r === 'downloaded' ? 'Die Datei liegt bei deinen Downloads.' : ''
   }
+
+  /** Zeile „Geräte abgleichen“: kurz, wie es um den automatischen Abgleich steht (lib/sync/auto.svelte.ts) */
+  const syncNote = $derived.by(() => {
+    if (!sync.configured) return 'Lernstand automatisch zwischen zwei Geräten abgleichen, etwa Handy und iPad'
+    if (sync.status === 'offline') return 'Ohne Netz, gleicht später ab'
+    if (sync.status === 'fehler') return sync.message
+    if (sync.lastAt) return `An, zuletzt abgeglichen ${sinceText(sync.lastAt, Date.now())}`
+    return 'An'
+  })
 
   /** Lernstand einlesen: Datei wählen, mit dem Stand hier zusammenführen, danach die App neu laden */
   let fileInput = $state<HTMLInputElement>()
@@ -333,6 +344,15 @@
       {#if used !== null}<span class="muted small used">{formatBytes(used)}</span>{/if}
       <Icon name="chevron" size={20} />
     </button>
+    {#if sync.available}
+      <button class="list-item" onclick={() => go('/abgleich')}>
+        <span class="grow">
+          <span class="label block">Geräte abgleichen</span>
+          <span class="muted small block">{syncNote}</span>
+        </span>
+        <Icon name="chevron" size={20} />
+      </button>
+    {/if}
     <button class="list-item" disabled={!lernstand} onclick={share}>
       <span class="grow">
         <span class="label block">Lernstand teilen</span>
@@ -383,7 +403,8 @@
   </div>
   <p class="foot muted small">
     Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen nur auf diesem Gerät.
-    Mit „Lernstand teilen“ und „Lernstand einlesen“ bringst du sie auf ein anderes Gerät. Farbschema, Schriftgröße,
+    Mit „Geräte abgleichen“ gleichen sie sich von selbst mit einem zweiten Gerät ab, mit „Lernstand teilen“ und „Lernstand
+    einlesen“ bringst du sie als Datei hinüber. Farbschema, Schriftgröße,
     Klänge, Vibration und Tastatur bleiben je Gerät. Im Prototyp kann der Lernstand bei Updates verloren gehen. Zurücksetzen
     behält deine eigenen Decks.
   </p>

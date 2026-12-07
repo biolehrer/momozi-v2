@@ -66,3 +66,15 @@ export async function recordToneAnswers(answers: readonly ToneAnswer[]) {
   confusions = noteAnswers(confusions, answers)
   await setMeta(CONFUSIONS_KEY, confusions)
 }
+
+/** nach einem Abgleich (lib/sync/auto.svelte.ts): neu lesen, falls schon geladen */
+export async function reloadToneProgress() {
+  if (loading) {
+    loading = null
+    await loadToneProgress()
+  }
+  if (loadingConfusions) {
+    loadingConfusions = null
+    await loadToneConfusions()
+  }
+}
