@@ -1,7 +1,8 @@
 <script lang="ts">
-  // Reiter „Lernen“ unter „Pinyin üben“ (#/pinyin): ein kurzer Pfad in drei Teilen (Anlaute, Auslaute, Schreibweise),
-  // gezeichnet von components/StagePath.svelte. Antippen startet die Etappe (#/pinyin/etappe?id=…): erst die Laute mit
-  // kurzen Aussprachehilfen, dann eine Hörrunde. Die Einführung zeigt mā zerlegt (components/stages/PinyinParts.svelte).
+  // Reiter „Etappen“ unter „Pinyin“ (#/pinyin): ein kurzer Pfad in drei Teilen (Anlaute, Auslaute, Schreibweise) als
+  // Liste (components/StagePath.svelte). Antippen startet die Etappe (#/pinyin/etappe?id=…): erst die Laute mit kurzen
+  // Aussprachehilfen, dann eine Hörrunde. Die Einführung ist das zerlegte mā (components/stages/PinyinParts.svelte), der
+  // Satz dazu steht hinter „Mehr dazu“. Unter jeder Etappe ihre Laute; sind sie schon der Titel, ihr Ziel.
   import SoundHint from '../../components/SoundHint.svelte'
   import StagePath from '../../components/StagePath.svelte'
   import PinyinParts from '../../components/stages/PinyinParts.svelte'
@@ -21,22 +22,15 @@
   })
 </script>
 
-<StagePath
-  units={file.units}
-  progress={pinyinProgress.value}
-  load={loadPinyinProgress}
-  href={(id) => `/pinyin/etappe?id=${id}`}
-  introTitle="Was ist Pinyin?"
->
+<StagePath units={file.units} progress={pinyinProgress.value} load={loadPinyinProgress} href={(id) => `/pinyin/etappe?id=${id}`}>
   {#snippet intro()}
     <PinyinParts />
-    {#each file.intro as p, i (i)}<p class="intro-text"><SoundHint text={p} /></p>{/each}
+  {/snippet}
+  {#snippet more()}
+    {#each file.intro as p, i (i)}<p><SoundHint text={p} /></p>{/each}
+  {/snippet}
+  {#snippet sub(stage)}
+    {@const sounds = stage.sounds.map((s) => s.sound).join(' ')}
+    {#if sounds === stage.title}<SoundHint text={stage.goal} />{:else}{sounds}{/if}
   {/snippet}
 </StagePath>
-
-<style>
-  .intro-text {
-    color: var(--muted);
-    font-size: 0.92rem;
-  }
-</style>

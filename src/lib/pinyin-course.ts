@@ -387,15 +387,19 @@ export function contrastSounds(stage: Pick<PinyinStage, 'sounds'>, focus: Pinyin
 }
 
 /**
- * Stand eines kurzen Pfads auf seiner Kachel unter „Üben“: null, solange nichts geschafft ist (dann steht dort, was
- * der Bereich bietet), sonst „3 von 9 · Nächste: n und ng“ bzw. „Alle 9 Etappen geschafft“.
+ * Stand eines kurzen Pfads auf seiner Kachel unter „Üben“, immer im selben Stil (UI-Plan vom 7.12.2026): vor dem Start,
+ * was einen erwartet („9 Etappen“), danach der Stand („3 von 9“, „Alle 9 geschafft“). `next` ist die Etappe, zu der
+ * „Weiter“ auf der Kachel führt (nur, wenn begonnen und noch nicht fertig); `share` füllt den dünnen Balken.
  */
-export function pathLine(file: StageFile<{ id: string; title: string }>, p: PinyinProgress): string | null {
+export function pathLine(
+  file: StageFile<{ id: string; title: string }>,
+  p: PinyinProgress,
+): { text: string; share: number; next?: string } {
   const done = doneCount(file, p)
-  if (!done) return null
   const total = allStages(file).length
+  if (!done) return { text: `${total} Etappen`, share: 0 }
   const next = nextStage(file, p)
-  return next ? `${done} von ${total} · Nächste: ${next.title}` : `Alle ${total} Etappen geschafft`
+  return next ? { text: `${done} von ${total}`, share: done / total, next: next.id } : { text: `Alle ${total} geschafft`, share: 1 }
 }
 
 /** ein Eintrag der Lautliste einer Etappe: ein Laut oder mehrere, die „wie im Deutschen“ klingen */

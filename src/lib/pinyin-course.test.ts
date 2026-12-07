@@ -271,13 +271,13 @@ describe('Abschluss einer Runde', () => {
 })
 
 describe('Stand auf der Kachel', () => {
-  it('schweigt vor der ersten Etappe, nennt dann Stand und nächste Etappe', () => {
-    expect(pathLine(file, emptyProgress())).toBeNull()
+  it('nennt vorher den Umfang, dann Stand und nächste Etappe', () => {
+    expect(pathLine(file, emptyProgress())).toEqual({ text: '4 Etappen', share: 0 })
     const p = markStage(emptyProgress(), 'bp', 1, 1)
-    expect(pathLine(file, p)).toBe('1 von 4 · Nächste: b p')
+    expect(pathLine(file, p)).toEqual({ text: '1 von 4', share: 0.25, next: 'dt' })
     let all = emptyProgress()
     for (const s of allStages(file)) all = markStage(all, s.id, 1, 1)
-    expect(pathLine(file, all)).toBe('Alle 4 Etappen geschafft')
+    expect(pathLine(file, all)).toEqual({ text: 'Alle 4 geschafft', share: 1 })
   })
 })
 

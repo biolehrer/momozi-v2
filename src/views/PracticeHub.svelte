@@ -22,6 +22,9 @@
   import { SKILL_AREAS, weakestAreas } from '../lib/weak-areas'
   import { MediaQuery } from 'svelte/reactivity'
   import { pathLine } from '../lib/pinyin-course'
+  import type { Snippet } from 'svelte'
+
+  type PathLine = ReturnType<typeof pathLine>
   import { loadPinyinProgress, pinyinProgress } from '../lib/pinyin-progress.svelte'
   import { loadToneProgress, toneProgress } from '../lib/tone-progress.svelte'
 
@@ -73,6 +76,28 @@
   })
 </script>
 
+{#snippet pinyinIcon()}<span class="tile-icon glyph" aria-hidden="true">pīn</span>{/snippet}
+{#snippet toneIcon()}<span class="tile-icon marks" aria-hidden="true"
+    ><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span
+  >{/snippet}
+
+<!-- Kachel eines Bereichs mit Etappen: eine graue Zeile (vorher der Umfang, danach der Stand), begonnen ein dünner
+     Balken und klein „Weiter“ direkt zur nächsten Etappe (UI-Plan vom 7.12.2026: höchstens zwei Tipps bis dorthin) -->
+{#snippet tile(hue: string, title: string, to: string, line: PathLine | null, stageHref: (id: string) => string, icon: Snippet)}
+  <div class="tile-wrap" class:with-go={!!line?.next}>
+    <button class="tile {hue}" onclick={() => go(to)}>
+      {@render icon()}
+      <span class="tile-title">{title}</span>
+      {#if line}<span class="tile-sub">{line.text}</span>{/if}
+      {#if line && line.share > 0}<span class="tile-bar" aria-hidden="true"><span style="width: {100 * line.share}%"></span></span>{/if}
+    </button>
+    {#if line?.next}
+      {@const nextId = line.next}
+      <button class="tile-go" onclick={() => go(stageHref(nextId))}>Weiter <Icon name="chevron" size={14} stroke={3} /></button>
+    {/if}
+  </div>
+{/snippet}
+
 <svelte:head><title>Üben – Momozì 2</title></svelte:head>
 
 <Header title="Üben" />
@@ -109,30 +134,20 @@
 
     <div class="tiles">
       {#if data.pinyin}
-        <button class="tile hue-2" onclick={() => go('/pinyin')}>
-          <span class="tile-icon glyph" aria-hidden="true">pīn</span>
-          <span class="tile-title">Pinyin</span>
-          <span class="tile-sub" class:on={!!pinyinLine}>{pinyinLine ?? 'Laute, Schreibweise und die große Silbentabelle'}</span>
-        </button>
+        {@render tile('hue-2', 'Pinyin', '/pinyin', pinyinLine, (id) => `/pinyin/etappe?id=${id}`, pinyinIcon)}
       {/if}
       {#if data.tones}
-        <button class="tile hue-1" onclick={() => go('/toene')}>
-          <span class="tile-icon marks" aria-hidden="true"
-            ><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span
-          >
-          <span class="tile-title">Töne</span>
-          <span class="tile-sub" class:on={!!toneLine}>{toneLine ?? (data.tones.units?.length ? 'Kurze Etappen mit Tonkurven und Hörübungen' : 'Erklärung und Hörübung')}</span>
-        </button>
+        {@render tile('hue-1', 'Töne', '/toene', toneLine, (id) => `/toene/etappe?id=${id}`, toneIcon)}
       {/if}
       <button class="tile hue-8" onclick={() => go('/zeichen')}>
         <span class="tile-icon hanzi zh" lang="zh-Hans" aria-hidden="true">字</span>
         <span class="tile-title">Zeichen üben</span>
-        <span class="tile-sub">Schreiben mit Strichfolge, Wörter und Decks</span>
+        <span class="tile-sub">Schreiben mit Strichfolge</span>
       </button>
       <button class="tile hue-7" onclick={() => go('/grammatik')}>
         <span class="tile-icon" aria-hidden="true"><Icon name="blocks" size={26} /></span>
         <span class="tile-title">Grammatik</span>
-        <span class="tile-sub">Regeln nachlesen und mit Sätzen üben</span>
+        <span class="tile-sub">Regeln aus deinen Lektionen</span>
       </button>
     </div>
   </div>
@@ -319,10 +334,46 @@
     line-height: 1.35;
     color: var(--muted);
   }
-  /* Stand eines begonnenen Pfads */
-  .tile-sub.on {
-    color: var(--ink);
-    font-weight: 600;
+  .tile-wrap {
+    position: relative;
+    display: grid;
+  }
+  /* dünner Balken: Stand eines begonnenen Pfads */
+  .tile-bar {
+    width: 100%;
+    height: 4px;
+    margin-top: 6px;
+    border-radius: 2px;
+    background: var(--trail-off);
+    overflow: hidden;
+  }
+  .tile-bar span {
+    display: block;
+    height: 100%;
+    background: var(--u);
+  }
+  .with-go .tile {
+    padding-bottom: 52px;
+  }
+  /* klein „Weiter“ unten in der Kachel, führt direkt zur nächsten Etappe */
+  .tile-go {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    min-height: 34px;
+    padding: 0 10px 0 12px;
+    border: none;
+    border-radius: 999px;
+    background: var(--u-soft);
+    color: var(--u);
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 750;
+    cursor: pointer;
+    touch-action: manipulation;
   }
   /* flach (compact, siehe oben): Symbol neben dem Titel, weniger Rand, der Nachsatz des Hinweises fällt weg */
   .compact {
