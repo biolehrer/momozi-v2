@@ -1,6 +1,18 @@
 import { describe, expect, it } from 'vitest'
 import { buildPath, practiceByGrammar, type GrammarPoint, type LessonFile, type Sentence } from './content'
-import { cardExample, learnedContent, learnedUpTo, ruleHad, rulesByUnit, ruleSentences, ruleSources, type PartsDone } from './grammar'
+import {
+  cardExample,
+  initiallyOpen,
+  learnedContent,
+  learnedUpTo,
+  ruleHad,
+  rulesByLevel,
+  rulesByUnit,
+  ruleSentences,
+  ruleSources,
+  type PartsDone,
+  type RuleUnit,
+} from './grammar'
 import { isListening, itemsOf } from './lesson/exercises'
 import type { Exercise } from './lesson/exercises'
 import { GRAMMAR_SENTENCES, interleave, MAX_PRODUCE_RUN } from './lesson/plan'
@@ -47,6 +59,7 @@ const files: LessonFile[] = [
       {
         id: 'u1',
         title: 'Eins',
+        icon: 'card',
         lessons: [
           { id: 'l1', title: 'Hallo', kind: 'neu', words: ['你好|ni3 hao3', '你|ni3', '好|hao3'], grammar: ['g0'], sentences: ['s1'], practice: [], review: [], reviewed: R },
           {
@@ -122,6 +135,23 @@ describe('Grammatik nachschlagen', () => {
     expect(rulesByUnit(path, grammar, () => false)).toEqual([])
     // ungeprüfte Regeln (nicht in grammar) fehlen
     expect(rulesByUnit(path, new Map([...grammar].filter(([id]) => id !== 'g1')))[0].rules.map((r) => r.id)).toEqual(['g0', 'g2'])
+  })
+
+  it('gliedert die Einheiten nach HSK-Stufen und öffnet anfangs nur das Neueste', () => {
+    const unit = (level: number, id: string): RuleUnit => ({ level, id, number: 1, title: id, rules: [] })
+    const units = [unit(1, 'u1'), unit(1, 'u2'), unit(2, 'u1'), unit(2, 'u2'), unit(2, 'u3')]
+    const levels = rulesByLevel(units)
+    expect(levels.map((l) => [l.level, l.units.map((u) => u.id)])).toEqual([
+      [1, ['u1', 'u2']],
+      [2, ['u1', 'u2', 'u3']],
+    ])
+    // gleiche Einheiten-ID in zwei Stufen bleibt getrennt
+    expect(initiallyOpen(levels)).toEqual({ level: 2, unit: '2:u3' })
+    expect(rulesByLevel([unit(2, 'a'), unit(1, 'b')]).map((l) => l.level)).toEqual([1, 2])
+    expect(rulesByLevel([])).toEqual([])
+    expect(initiallyOpen([])).toEqual({})
+    // aus dem Pfad, mit dem Symbol der Einheit
+    expect(rulesByLevel(rulesByUnit(path, grammar)).map((l) => [l.level, l.units.map((u) => [u.id, u.icon])])).toEqual([[1, [['u1', 'card']]]])
   })
 
   it('zeigt auf der Karte dasselbe Beispiel wie die Lektion', () => {
