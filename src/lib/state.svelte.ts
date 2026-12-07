@@ -10,6 +10,8 @@ import { refreshStreak, startStreakClock } from './streak.svelte'
 import { DEFAULT_TEXT_SIZE, isLargeText, rootFontSize, textSizeOf } from './text-size'
 import type { Settings, WordListInfo } from './types'
 import { keyboardLayoutOf } from './lesson/ime'
+import { SYNCED_SETTINGS } from './sync/lernstand'
+import { changedKeys, SETTINGS_AT_META, stampChanges } from './sync/stamps'
 
 const DEFAULT_SETTINGS: Settings = {
   theme: 'auto',
@@ -25,6 +27,9 @@ const DEFAULT_SETTINGS: Settings = {
   keyboard: 'qwertz',
   unlockAll: false,
 }
+
+/** zuletzt gespeicherte Einstellungen: geänderte, die mit dem Lernstand wandern, bekommen einen Zeitstempel (sync/stamps.ts) */
+let lastSaved: Settings | undefined
 
 export const app = $state({
   ready: false,
@@ -47,6 +52,7 @@ export async function initApp() {
     voice: wordVoiceOf(rest.voice),
     keyboard: keyboardLayoutOf(rest.keyboard),
   }
+  lastSaved = $state.snapshot(app.settings)
   // Aussprache lädt im Hintergrund weiter: Ohne Netz soll die App nicht auf sie warten. Die Stimme steht vorher fest,
   // damit der Index der Männerstimme gleich mitkommt
   void setWordVoice(app.settings.voice)
@@ -61,7 +67,11 @@ export async function initApp() {
 }
 
 export async function saveSettings() {
-  await setMeta('settings', $state.snapshot(app.settings))
+  const next = $state.snapshot(app.settings) as Settings
+  const changed = changedKeys(lastSaved, next, SYNCED_SETTINGS)
+  lastSaved = next
+  await setMeta('settings', next)
+  await stampChanges(SETTINGS_AT_META, changed)
   applyTheme()
 }
 

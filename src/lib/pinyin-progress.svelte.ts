@@ -3,7 +3,8 @@
 import { getMeta, setMeta } from './db'
 import { emptyProgress, markStage, type PinyinProgress } from './pinyin-course'
 
-const KEY = 'pinyin'
+export const PINYIN_STAGES_META = 'pinyin'
+const KEY = PINYIN_STAGES_META
 
 let state = $state.raw<PinyinProgress>(emptyProgress())
 let loading: Promise<void> | null = null

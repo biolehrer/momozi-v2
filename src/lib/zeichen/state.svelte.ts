@@ -11,6 +11,8 @@
 //    bleiben dort als „ungeprüft“ gekennzeichnet (isReviewedWord)
 // HSK-Listen und eigene Decks kommen nur dran, wenn man sie selbst unter „Meine Decks“ einschaltet (activeDecks).
 import { db, getMeta, setMeta } from '../db'
+import { SYNCED_ZEICHEN } from '../sync/lernstand'
+import { changedKeys, noteDeletedDeck, stampChanges, ZEICHEN_SETTINGS_AT_META } from '../sync/stamps'
 import { course } from '../course.svelte'
 import { loadWordList } from '../data'
 import { doneLessons, progress } from '../progress.svelte'
@@ -23,7 +25,7 @@ import { QUIZ_TYPES, type CustomDeck, type PracticeSource, type QuizType, type Z
 
 export { FLAGGED, LESSONS }
 
-const SETTINGS_KEY = 'zeichen:settings'
+export const SETTINGS_KEY = 'zeichen:settings'
 const INIT_KEY = 'zeichen:init'
 
 export const zeichen = $state({
@@ -33,6 +35,8 @@ export const zeichen = $state({
 })
 
 let loading: Promise<void> | null = null
+/** zuletzt gespeicherte Einstellungen: geänderte bekommen einen Zeitstempel (sync/stamps.ts) */
+let lastSaved: ZeichenSettings | undefined
 
 /** einmal beim ersten Öffnen des Bereichs */
 export function initZeichen(): Promise<void> {
@@ -47,6 +51,7 @@ async function load() {
   const saved = await getMeta<Partial<ZeichenSettings>>(SETTINGS_KEY)
   let decks = await (await db()).getAll('decks')
   zeichen.settings = readSettings(saved, decks)
+  lastSaved = $state.snapshot(zeichen.settings)
   if (saved && saved.source === undefined) await saveZeichenSettings()
   if (!(await getMeta(INIT_KEY))) {
     // beim allerersten Öffnen ein leeres eigenes Deck, in das die Suche Wörter legen kann (nicht eingeschaltet)
@@ -64,7 +69,11 @@ async function load() {
 }
 
 export async function saveZeichenSettings() {
-  await setMeta(SETTINGS_KEY, $state.snapshot(zeichen.settings))
+  const next = $state.snapshot(zeichen.settings) as ZeichenSettings
+  const changed = changedKeys(lastSaved, next, SYNCED_ZEICHEN)
+  lastSaved = next
+  await setMeta(SETTINGS_KEY, next)
+  await stampChanges(ZEICHEN_SETTINGS_AT_META, changed)
 }
 
 /** Abfrageart an- oder ausschalten; die letzte eingeschaltete bleibt an */
@@ -89,7 +98,7 @@ export function createDeck(name: string): CustomDeck {
 }
 
 export async function saveDeck(deck: CustomDeck) {
-  const snap = $state.snapshot(deck) as CustomDeck
+  const snap = { ...($state.snapshot(deck) as CustomDeck), updatedAt: Date.now() }
   await (await db()).put('decks', snap)
   const i = zeichen.decks.findIndex((d) => d.id === deck.id)
   if (i >= 0) zeichen.decks[i] = snap
@@ -98,6 +107,7 @@ export async function saveDeck(deck: CustomDeck) {
 
 export async function removeDeck(id: string) {
   await (await db()).delete('decks', id)
+  await noteDeletedDeck(id)
   zeichen.decks = zeichen.decks.filter((d) => d.id !== id)
   if (zeichen.settings.activeDecks.includes(id)) {
     zeichen.settings.activeDecks = zeichen.settings.activeDecks.filter((x) => x !== id)

@@ -21,7 +21,9 @@ let jump = $state<string | undefined>()
 let jumpAt = $state<number | undefined>()
 /** gemeisterte Rollen (lib/mastery.ts): Einheit → Zeitpunkt, im Speicher „meta“ unter MASTERED_META */
 let mastered = $state.raw(new Map<string, number>())
-const MASTERED_META = 'mastered'
+export const MASTERED_META = 'mastered'
+/** Sprung im Pfad, im Speicher „meta“ */
+export const JUMP_META = 'jump'
 
 /** Sprung im Pfad, wie er gespeichert wird */
 interface Jump {
@@ -78,7 +80,7 @@ export async function loadProgress() {
     d.getAll('lessons'),
     d.getAll('items'),
     d.getAll('activity'),
-    getMeta<Jump>('jump'),
+    getMeta<Jump>(JUMP_META),
     getMeta<unknown>(MASTERED_META),
   ])
   lessons = new Map(ls.map((l) => [l.lessonId, l]))
@@ -181,7 +183,7 @@ export async function jumpTo(unitId: string, answers: Readonly<Record<ItemId, bo
   try {
     await Promise.all([
       ...changed.map((i) => tx.objectStore('items').put(i)),
-      tx.objectStore('meta').put({ unit: unitId, at: now } satisfies Jump, 'jump'),
+      tx.objectStore('meta').put({ unit: unitId, at: now } satisfies Jump, JUMP_META),
       tx.done,
     ])
   } catch (e) {
@@ -281,7 +283,7 @@ export async function resetProgress() {
     tx.objectStore('days').clear(),
     tx.objectStore('cards').clear(),
     tx.objectStore('cardLog').clear(),
-    tx.objectStore('meta').delete('jump'),
+    tx.objectStore('meta').delete(JUMP_META),
     tx.objectStore('meta').delete(MASTERED_META),
     tx.objectStore('meta').delete(SESSION_META),
     tx.objectStore('meta').delete(INTRO_META),
