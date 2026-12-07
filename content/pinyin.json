@@ -1,7 +1,7 @@
 {
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   "intro": [
     "Jede Pinyin-Silbe hat einen Anlaut, einen Auslaut und einen Ton, etwa {mā}: Anlaut {m}, Auslaut {a}, 1. Ton. Viele Buchstaben klingen anders als im Deutschen."
@@ -49,7 +49,7 @@
           "sounds": [
             {
               "sound": "b",
-              "text": "Ohne Hauch, wie in „S[p]iel“",
+              "text": "Ohne Hauch, wie in „[B]all“, aber stimmlos",
               "more": "Stimmlos und ohne Luftstoß, für deutsche Ohren zwischen „[b]“ und „[p]“. Halte eine Hand vor den Mund: Bei {b} spürst du keinen Luftstoß, bei {p} einen deutlichen.",
               "examples": ["ba1", "bai2", "bu4"]
             },
@@ -71,7 +71,7 @@
             },
             {
               "sound": "d",
-              "text": "Ohne Hauch, wie in „S[t]ein“",
+              "text": "Ohne Hauch, wie in „[D]ach“, aber stimmlos",
               "more": "Stimmlos und ohne Luftstoß, für deutsche Ohren zwischen „[d]“ und „[t]“.",
               "examples": ["da4", "dong1", "dui4"]
             },
@@ -120,7 +120,7 @@
           "sounds": [
             {
               "sound": "g",
-              "text": "Ohne Hauch, wie in „S[k]at“",
+              "text": "Ohne Hauch, wie in „[G]ast“, aber stimmlos",
               "examples": ["ge4", "gao1", "gui4"]
             },
             {
@@ -130,13 +130,13 @@
             },
             {
               "sound": "h",
-              "text": "Wie in „Ba[ch]“, nur leichter",
-              "more": "Nicht wie in „[H]aus“, sondern ein Reibelaut hinten im Mund.",
+              "text": "Rauer als in „[H]aus“, fast wie in „Ba[ch]“",
+              "more": "Ein Reibelaut hinten im Mund, etwas weicher als in „Ba[ch]“.",
               "examples": ["hao3", "he1", "huo3"]
             },
             {
               "sound": "j",
-              "text": "Fast wie „[dj]“, ohne Hauch",
+              "text": "Wie in „[J]eans“, aber mit flacher Zunge",
               "more": "Sprich ein „[t]“ ohne Luftstoß und geh sofort in den Laut aus „i[ch]“ über. Bei {j}, {q} und {x} liegt die Zunge flach, die Spitze unten hinter den Zähnen, und die Lippen sind breit. Danach folgt immer {i} oder {ü}.",
               "examples": ["ji1", "jia1", "jiu3"]
             },
@@ -186,18 +186,18 @@
             },
             {
               "sound": "ch",
-              "text": "Wie in „[tsch]üss“, mit Hauch",
+              "text": "Wie in „[Ch]eck“, mit Hauch",
               "examples": ["chi1", "cha2", "chuan2"]
             },
             {
               "sound": "sh",
-              "text": "Wie in „[Sch]ule“",
+              "text": "Wie in „[Sh]ow“",
               "more": "Mit hochgebogener Zungenspitze.",
               "examples": ["shi4", "shu1", "shui3"]
             },
             {
               "sound": "r",
-              "text": "Ähnlich wie in „Gara[g]e“",
+              "text": "Fast wie im englischen „[r]ed“",
               "more": "Nicht gerollt und nicht im Rachen wie in „[R]ose“. Die Zungenspitze ist nach hinten gebogen wie bei {sh}, dazu klingt die Stimme mit, aber mit weniger Zischen als in „Gara[g]e“: fast wie im englischen „[r]ed“.",
               "examples": ["re4", "ren2", "rou4"]
             },
@@ -209,7 +209,7 @@
             },
             {
               "sound": "c",
-              "text": "Wie in „[Z]ahn“, mit Hauch; nie wie in „[C]afé“",
+              "text": "Wie in „[C]äsar“, mit Hauch; nie wie in „[C]afé“",
               "examples": ["cai4", "cuo4", "cong2"]
             },
             {
@@ -270,7 +270,7 @@
             },
             {
               "sound": "e",
-              "text": "Wie in „[O]fen“, aber mit breiten Lippen",
+              "text": "Kein deutscher Laut: ein „[o]“ mit breiten Lippen",
               "more": "Nicht wie in „S[ee]“: Sprich ein langes „[o]“ und zieh dabei die Lippen breit, statt sie zu runden. So entsteht ein dunkler Laut hinten im Mund.",
               "examples": ["he1", "ge4", "re4"]
             },
@@ -298,22 +298,22 @@
             },
             {
               "sound": "ai",
-              "text": "Wie in „[Ei]s“",
+              "text": "Wie in „M[ai]“",
               "examples": ["ai4", "lai2", "mai3"]
             },
             {
               "sound": "ei",
-              "text": "Wie in „H[ey]“, nicht wie in „[Ei]s“",
+              "text": "Wie im englischen „[ei]ght“, nicht wie „[Ei]s“",
               "examples": ["bei3", "mei3", "gei3"]
             },
             {
               "sound": "ao",
-              "text": "Wie in „H[au]s“",
+              "text": "Wie in „Kak[ao]“",
               "examples": ["hao3", "mao1", "zao3"]
             },
             {
               "sound": "ou",
-              "text": "Wie „[o-u]“ in einem Zug, nicht wie in „T[ou]r“",
+              "text": "Wie im englischen „s[ou]l“, nicht wie „T[ou]r“",
               "examples": ["dou1", "zou3", "shou3"]
             }
           ],
@@ -368,8 +368,8 @@
             },
             {
               "sound": "ong",
-              "text": "Wie in „Z[ung]e“",
-              "more": "Mit leicht gerundeten Lippen. Nicht wie in „G[ong]“.",
+              "text": "Gesprochen wie in „Z[ung]e“, nicht wie „G[ong]“",
+              "more": "Mit leicht gerundeten Lippen.",
               "examples": ["dong1", "hong2", "zhong1"]
             },
             {
@@ -403,7 +403,7 @@
           "id": "i-reihe",
           "title": "i-Reihe",
           "glyph": "ia",
-          "goal": "Das {i} gleitet in den nächsten Laut. Vorsicht bei {ie} und {ian}.",
+          "goal": "Vor einem Vokal klingt {i} wie ein kurzes „[j]“. Vorsicht bei {ie} und {ian}.",
           "sounds": [
             {
               "sound": "ia",
