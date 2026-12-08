@@ -885,6 +885,284 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-pc04",
+      "title": "Heißes Wasser",
+      "scene": "Haoran ist erkältet. Xinyi hat einen Rat für ihn, den er schon kennt.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-pc04-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi."
+        },
+        {
+          "id": "h2-pc04-02",
+          "who": "haoran",
+          "zh": "大家好，我是浩然。我感冒了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "感冒|gan3 mao4",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 , wo3/shi4/hao4 ran2 . wo2/gan3 mao4/le5 .",
+          "de": "Hallo, ich bin Haoran. Ich bin erkältet."
+        },
+        {
+          "id": "h2-pc04-03",
+          "who": "xinyi",
+          "zh": "你哪儿不舒服？",
+          "words": [
+            "你|ni3",
+            "哪儿|na3 r5",
+            "不|bu4",
+            "舒服|shu1 fu5"
+          ],
+          "spoken": "ni2/na3 r5/bu4/shu1 fu5 ?",
+          "de": "Was fehlt dir?",
+          "lit": "Wo fühlst du dich nicht wohl?"
+        },
+        {
+          "id": "h2-pc04-04",
+          "who": "haoran",
+          "zh": "我头疼，眼睛也不舒服。",
+          "words": [
+            "我|wo3",
+            "头|tou2",
+            "疼|teng2",
+            "眼睛|yan3 jing5",
+            "也|ye3",
+            "不|bu4",
+            "舒服|shu1 fu5"
+          ],
+          "spoken": "wo3/tou2/teng2 , yan3 jing5/ye3/bu4/shu1 fu5 .",
+          "de": "Ich habe Kopfschmerzen, und mit meinen Augen stimmt auch etwas nicht."
+        },
+        {
+          "id": "h2-pc04-05",
+          "who": "xinyi",
+          "zh": "多喝热水！",
+          "words": [
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "duo1/he1/re4/shui3 !",
+          "de": "Trink viel heißes Wasser!",
+          "lit": "Trink mehr heißes Wasser!",
+          "note": "多 vor dem Verb heißt „viel, mehr davon“: 多喝 viel trinken."
+        },
+        {
+          "id": "h2-pc04-06",
+          "who": "haoran",
+          "zh": "为什么大家都说“多喝热水”呢？",
+          "words": [
+            "为什么|wei4 shen2 me5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "说|shuo1",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3",
+            "呢|ne5"
+          ],
+          "spoken": "wei4 shen2 me5/da4 jia1/dou1/shuo1/duo1/he1/re4/shui3/ne5 ?",
+          "de": "Warum sagen denn alle „Trink viel heißes Wasser“?",
+          "lit": "Warum sagen alle „Trink mehr heißes Wasser“?",
+          "note": "多喝热水 hört man in China oft als Rat, ob bei Erkältung oder Bauchweh (Kultur-Karte „Viel heißes Wasser“)."
+        },
+        {
+          "id": "h2-pc04-07",
+          "who": "xinyi",
+          "zh": "因为热水对身体好。",
+          "words": [
+            "因为|yin1 wei4",
+            "热|re4",
+            "水|shui3",
+            "对|dui4",
+            "身体|shen1 ti3",
+            "好|hao3"
+          ],
+          "spoken": "yin1 wei4/re4/shui3/dui4/shen1 ti2/hao3 .",
+          "de": "Weil heißes Wasser gut für den Körper ist."
+        },
+        {
+          "id": "h2-pc04-08",
+          "who": "haoran",
+          "zh": "我妈妈说，我爸爸说，我姐姐也说！",
+          "words": [
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "我|wo3",
+            "姐姐|jie3 jie5",
+            "也|ye3",
+            "说|shuo1"
+          ],
+          "spoken": "wo3/ma1 ma5/shuo1 , wo3/ba4 ba5/shuo1 , wo2/jie3 jie5/ye3/shuo1 !",
+          "de": "Meine Mutter sagt das, mein Vater sagt das, und meine Schwester auch!",
+          "lit": "Meine Mutter sagt es, mein Vater sagt es, meine Schwester sagt es auch!"
+        },
+        {
+          "id": "h2-pc04-09",
+          "who": "xinyi",
+          "zh": "你今天喝了多少？",
+          "words": [
+            "你|ni3",
+            "今天|jin1 tian1",
+            "喝|he1",
+            "了|le5",
+            "多少|duo1 shao5"
+          ],
+          "spoken": "ni3/jin1 tian1/he1/le5/duo1 shao5 ?",
+          "de": "Wie viel hast du heute getrunken?"
+        },
+        {
+          "id": "h2-pc04-10",
+          "who": "haoran",
+          "zh": "十杯！但是我的头还很疼。",
+          "words": [
+            "十|shi2",
+            "杯|bei1",
+            "但是|dan4 shi4",
+            "我|wo3",
+            "的|de5",
+            "头|tou2",
+            "还|hai2",
+            "很|hen3",
+            "疼|teng2"
+          ],
+          "spoken": "shi2/bei1 ! dan4 shi4/wo3/de5/tou2/hai2/hen3/teng2 .",
+          "de": "Zehn Gläser! Aber mein Kopf tut immer noch weh.",
+          "lit": "Zehn Gläser! Aber mein Kopf tut noch sehr weh."
+        },
+        {
+          "id": "h2-pc04-11",
+          "who": "xinyi",
+          "zh": "再喝一杯热水吧！",
+          "words": [
+            "再|zai4",
+            "喝|he1",
+            "一|yi1",
+            "杯|bei1",
+            "热|re4",
+            "水|shui3",
+            "吧|ba5"
+          ],
+          "spoken": "zai4/he1/yi4/bei1/re4/shui3/ba5 !",
+          "de": "Trink noch ein Glas heißes Wasser!"
+        },
+        {
+          "id": "h2-pc04-12",
+          "who": "haoran",
+          "zh": "你也这样说！好，我去喝水了。大家再见！",
+          "words": [
+            "你|ni3",
+            "也|ye3",
+            "这样|zhe4 yang4",
+            "说|shuo1",
+            "好|hao3",
+            "我|wo3",
+            "去|qu4",
+            "喝|he1",
+            "水|shui3",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "ni2/ye3/zhe4 yang4/shuo1 ! hao3 , wo3/qu4/he1/shui3/le5 . da4 jia1/zai4 jian4 !",
+          "de": "Du sagst das auch! Gut, ich gehe Wasser trinken. Tschüss, alle zusammen!",
+          "lit": "Du sagst es auch so! Gut, ich gehe Wasser trinken. Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was tut Haoran weh?",
+          "options": [
+            "der Kopf",
+            "der Bauch",
+            "die Hand"
+          ],
+          "answer": 0,
+          "at": "h2-pc04-04"
+        },
+        {
+          "type": "who",
+          "line": "h2-pc04-07"
+        },
+        {
+          "type": "gap",
+          "line": "h2-pc04-06",
+          "gap": 0,
+          "wrong": [
+            "什么|shen2 me5",
+            "怎么样|zen3 me5 yang4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-pc04-02",
+            "h2-pc04-04",
+            "h2-pc04-07",
+            "h2-pc04-09",
+            "h2-pc04-10"
+          ]
+        },
+        {
+          "q": "Wie viel heißes Wasser hat Haoran heute schon getrunken?",
+          "options": [
+            "zehn Gläser",
+            "ein Glas",
+            "gar keins"
+          ],
+          "answer": 0,
+          "at": "h2-pc04-10"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-pc04-05",
+            "h2-pc04-06",
+            "h2-pc04-07"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

@@ -505,6 +505,173 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-st04",
+      "title": "Haoran bleibt im Bett",
+      "scene": "Haoran ist erkältet und bleibt zu Hause. Lena kommt vorbei.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st04-01",
+          "zh": "浩然感冒了，今天在床上休息。",
+          "words": [
+            "浩然|hao4 ran2",
+            "感冒|gan3 mao4",
+            "了|le5",
+            "今天|jin1 tian1",
+            "在|zai4",
+            "床|chuang2",
+            "上|shang4",
+            "休息|xiu1 xi5"
+          ],
+          "spoken": "hao4 ran2/gan3 mao4/le5 , jin1 tian1/zai4/chuang2/shang5/xiu1 xi5 .",
+          "de": "Haoran ist erkältet und bleibt heute im Bett.",
+          "lit": "Haoran ist erkältet, heute ruht er sich im Bett aus."
+        },
+        {
+          "id": "h2-st04-02",
+          "zh": "他的猫也在床上休息。",
+          "words": [
+            "他|ta1",
+            "的|de5",
+            "猫|mao1",
+            "也|ye3",
+            "在|zai4",
+            "床|chuang2",
+            "上|shang4",
+            "休息|xiu1 xi5"
+          ],
+          "spoken": "ta1/de5/mao1/ye3/zai4/chuang2/shang5/xiu1 xi5 .",
+          "de": "Seine Katze ruht sich auch im Bett aus."
+        },
+        {
+          "id": "h2-st04-03",
+          "zh": "丽娜来看他，给他拿了一杯绿茶。",
+          "words": [
+            "丽娜|li4 na4",
+            "来|lai2",
+            "看|kan4",
+            "他|ta1",
+            "给|gei3",
+            "他|ta1",
+            "拿|na2",
+            "了|le5",
+            "一|yi1",
+            "杯|bei1",
+            "绿茶|lv4 cha2"
+          ],
+          "spoken": "li4 na4/lai2/kan4/ta1 , gei3/ta1/na2/le5/yi4/bei1/lv4 cha2 .",
+          "de": "Lena besucht ihn und bringt ihm eine Tasse grünen Tee.",
+          "lit": "Lena kommt ihn besuchen und hat ihm eine Tasse grünen Tee gebracht."
+        },
+        {
+          "id": "h2-st04-04",
+          "zh": "浩然想喝咖啡，丽娜说，还是喝绿茶吧。",
+          "words": [
+            "浩然|hao4 ran2",
+            "想|xiang3",
+            "喝|he1",
+            "咖啡|ka1 fei1",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "还是|hai2 shi5",
+            "喝|he1",
+            "绿茶|lv4 cha2",
+            "吧|ba5"
+          ],
+          "spoken": "hao4 ran2/xiang3/he1/ka1 fei1 , li4 na4/shuo1 , hai2 shi5/he1/lv4 cha2/ba5 .",
+          "de": "Haoran möchte Kaffee trinken. Lena sagt: Trink lieber grünen Tee.",
+          "lit": "Haoran möchte Kaffee trinken, Lena sagt, trink lieber grünen Tee."
+        },
+        {
+          "id": "h2-st04-05",
+          "zh": "浩然还想工作。丽娜说，今天别工作了！",
+          "words": [
+            "浩然|hao4 ran2",
+            "还|hai2",
+            "想|xiang3",
+            "工作|gong1 zuo4",
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "别|bie2",
+            "工作|gong1 zuo4",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/hai2/xiang3/gong1 zuo4 . li4 na4/shuo1 , jin1 tian1/bie2/gong1 zuo4/le5 !",
+          "de": "Haoran will auch noch arbeiten. Lena sagt: Arbeite heute nicht mehr!",
+          "lit": "Haoran möchte auch noch arbeiten. Lena sagt, arbeite heute nicht!"
+        },
+        {
+          "id": "h2-st04-06",
+          "zh": "现在浩然、猫和电脑都在休息。",
+          "words": [
+            "现在|xian4 zai4",
+            "浩然|hao4 ran2",
+            "猫|mao1",
+            "和|he2",
+            "电脑|dian4 nao3",
+            "都|dou1",
+            "在|zai4",
+            "休息|xiu1 xi5"
+          ],
+          "spoken": "xian4 zai4/hao4 ran2 , mao1/he2/dian4 nao3/dou1/zai4/xiu1 xi5 .",
+          "de": "Jetzt ruhen sich Haoran, die Katze und der Computer aus."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum bleibt Haoran im Bett?",
+          "options": [
+            "Er ist erkältet.",
+            "Er ist müde vom Sport.",
+            "Es ist Sonntag."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was bringt Lena ihm?",
+          "options": [
+            "grünen Tee",
+            "Kaffee",
+            "Milchtee"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st04-05",
+          "gap": 7,
+          "wrong": [
+            "很|hen3",
+            "比|bi3"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st04-04",
+          "gap": 6,
+          "wrong": [
+            "为什么|wei4 shen2 me5",
+            "因为|yin1 wei4"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "床|chuang2",
+            "猫|mao1",
+            "绿茶|lv4 cha2",
+            "咖啡|ka1 fei1",
+            "电脑|dian4 nao3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

@@ -196,6 +196,9 @@ Gleiche Regeln wie bei HSK 1. Die Texte stehen hinter der Lektion oder dem Train
 | Training nach „Jeden Morgen laufen“ | Podcast „Haoran und der Sport“ | Haoran spielt ab und zu mit Leuten aus der Firma Basketball, am liebsten isst er aber zu Hause Baozi und schaut Spiele. Xinyi läuft jeden Morgen und will morgen um sechs vor seiner Tür auf ihn warten. |
 | Schneller als ich | Gespräch „Im Schwimmbad“ | Im Schwimmbad der Uni lobt ein Sportlehrer Lena. Lena findet sich zu langsam, Xinyi schwimmt viel schneller als sie. |
 | Tanzen auf dem Platz | Geschichte „Morgens um sechs“ | Paul läuft jeden Morgen um sechs. Am Sonntag läuft Lena mit, ruht sich auf einem Platz aus und tanzt dort mit. Seitdem tanzt sie sonntagmorgens, statt zu laufen. |
+| In der Apotheke | Gespräch „In der Apotheke“ | Lena holt in der Apotheke Medizin für Haoran, der erkältet ist. Er hat jeden Abend um zehn Feierabend; der Apotheker meint, er sei wohl zu müde, und gibt ein Mittel gegen Erkältung für morgens und abends. |
+| Bleib im Bett! | Podcast „Heißes Wasser“ | Haoran ist erkältet. Mutter, Vater und Schwester raten ihm 多喝热水, Xinyi auch. Zehn Gläser hat er heute getrunken, der Kopf tut trotzdem weh. |
+| Bleib im Bett! | Geschichte „Haoran bleibt im Bett“ | Haoran bleibt erkältet im Bett, seine Katze auch. Lena bringt grünen Tee statt Kaffee, und arbeiten soll er heute nicht. |
 
 Was die HSK-2-Texte über die Figuren festlegen:
 
@@ -205,3 +208,4 @@ Was die HSK-2-Texte über die Figuren festlegen:
 - Haoran spielt ab und zu mit Leuten aus der Firma Basketball; am liebsten isst er zu Hause Baozi und schaut Ballspiele.
 - Xinyi läuft jeden Morgen und schwimmt viel schneller als Lena.
 - Paul läuft jeden Morgen um sechs. Lena tanzt sonntagmorgens mit einer Gruppe auf einem Platz.
+- Haoran ist im Winter erkältet und hat jeden Abend um zehn Feierabend. Lena holt ihm Medizin aus der Apotheke und bringt ihm grünen Tee; er hätte lieber Kaffee.
