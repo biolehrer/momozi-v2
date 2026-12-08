@@ -1,6 +1,6 @@
 // Automatischer Abgleich des Lernstands zwischen zwei gekoppelten Geräten über den Abgleich-Dienst (sync-worker/).
 //
-// Einrichten (Seite views/SyncSettings.svelte): Auf dem ersten Gerät einen Kopplungscode erzeugen, auf dem zweiten
+// Einrichten (Seite views/BackupSync.svelte): Auf dem ersten Gerät einen Kopplungscode erzeugen, auf dem zweiten
 // eintippen, auf beiden einmal das Zugangswort. Gemerkt wird das nur auf diesem Gerät (meta CONFIG_META, nicht im
 // Lernstand). Danach gleicht die App still ab: beim Start, wenn sie wieder in den Vordergrund kommt oder in den
 // Hintergrund geht, nach einer Übungsrunde (sobald man wieder auf einer ruhigen Seite ist), wenn das Netz zurückkommt,
@@ -43,6 +43,8 @@ export const sync = $state({
   message: '',
   /** Kopplungscode zum Anzeigen (Vierergruppen) */
   code: '',
+  /** der Dienst hat das gemerkte Zugangswort abgewiesen (etwa weil es geändert wurde) */
+  badPassword: false,
 })
 
 let config: SyncConfig | undefined
@@ -56,7 +58,7 @@ const CALM = new Set([
   '/',
   '/ueben',
   '/einstellungen',
-  '/abgleich',
+  '/sync',
   '/speicher',
   '/lizenzen',
   '/lehrplan',
@@ -116,6 +118,8 @@ export function syncNow(): Promise<void> {
 async function runOnce() {
   const c = config
   if (!c) return
+  // eine Fehlermeldung vom letzten Mal gilt nach einem gelungenen Sync nicht mehr
+  const failedBefore = sync.status === 'fehler' || sync.status === 'offline'
   sync.status = 'laeuft'
   try {
     const [id, key] = await Promise.all([slotId(c.code), pairKey(c.code)])
@@ -137,10 +141,12 @@ async function runOnce() {
     if (r.applied) {
       await reloadAll()
       sync.message = summaryText(r.applied)
-    }
+    } else if (failedBefore) sync.message = ''
     sync.lastAt = c.lastAt
     sync.status = 'ok'
+    sync.badPassword = false
   } catch (e) {
+    sync.badPassword = e instanceof RemoteError && e.kind === 'password'
     sync.status = e instanceof RemoteError && e.kind === 'offline' ? 'offline' : 'fehler'
     sync.message =
       e instanceof RemoteError
@@ -149,8 +155,8 @@ async function runOnce() {
           ? 'Der Stand beim Dienst passt nicht zu diesem Kopplungscode.'
           : e instanceof LernstandError
             ? e.message
-            : 'Der Abgleich hat nicht geklappt.'
-    if (!(e instanceof RemoteError)) console.warn('Abgleich', e)
+            : 'Das Synchronisieren hat nicht geklappt.'
+    if (!(e instanceof RemoteError)) console.warn('Sync', e)
   }
 }
 
@@ -198,13 +204,25 @@ export async function setupSync(password: string, code?: string): Promise<void> 
   const remote = await getSlot(await slotId(c), pw, -1)
   if (code !== undefined && remote.version === 0)
     throw new Error(
-      'Zu diesem Code gibt es noch keinen Stand. Ist er richtig abgetippt, und hat das andere Gerät schon abgeglichen?',
+      'Zu diesem Code gibt es noch keinen Stand. Ist er richtig abgetippt, und hat das andere Gerät schon synchronisiert?',
     )
   config = { code: c, password: pw, memo: { version: 0, hash: '' } }
   await saveConfig()
   sync.configured = true
   sync.code = formatCode(c)
   sync.message = ''
+  await syncNow()
+}
+
+/** neues Zugangswort merken, nachdem der Dienst das alte abgewiesen hat; prüft es gleich beim Dienst */
+export async function changePassword(password: string): Promise<void> {
+  const pw = password.trim()
+  if (!pw) throw new Error('Bitte das Zugangswort eingeben.')
+  if (!config) return
+  await getSlot(await slotId(config.code), pw, -1)
+  config.password = pw
+  await saveConfig()
+  sync.badPassword = false
   await syncNow()
 }
 
@@ -220,4 +238,5 @@ export async function stopSync(wipe = false): Promise<void> {
   sync.code = ''
   sync.message = ''
   sync.lastAt = undefined
+  sync.badPassword = false
 }

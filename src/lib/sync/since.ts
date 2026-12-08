@@ -1,4 +1,4 @@
-// Wann zuletzt abgeglichen, in Worten für die Seite „Geräte abgleichen“
+// Wann zuletzt synchronisiert, in Worten für „Backup & Sync“
 export function sinceText(at: number, now: number): string {
   const min = Math.floor((now - at) / 60_000)
   if (min < 1) return 'gerade eben'

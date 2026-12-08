@@ -89,5 +89,5 @@ export async function syncOnce(memo: SyncMemo, deps: SyncDeps, tries = 3): Promi
       hash: memo.hash,
     }
   }
-  throw new Error('Der Abgleich kam nicht zu Ende, weil sich der Stand beim Dienst ständig änderte.')
+  throw new Error('Das Synchronisieren kam nicht zu Ende, weil sich der Stand beim Dienst ständig änderte.')
 }
