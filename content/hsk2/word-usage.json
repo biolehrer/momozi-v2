@@ -1,0 +1,290 @@
+{
+  "level": 2,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-08"
+  },
+  "usage": {},
+  "groups": [
+    {
+      "id": "station",
+      "de": "Station, Haltestelle",
+      "lines": [
+        {
+          "words": [
+            "车站|che1 zhan4"
+          ],
+          "text": "Der Ort selbst, Bahnhof oder Haltestelle: 这个车站很大。"
+        },
+        {
+          "words": [
+            "站|zhan4"
+          ],
+          "text": "Zählt die Stationen: 还有两站。 Allein heißt 站 auch „stehen“."
+        }
+      ],
+      "tip": "Wo etwas ist, sagt 车站; beim Zählen der Stationen steht 站.",
+      "quiz": [
+        {
+          "text": "In der U-Bahn: „Wie viele Stationen sind es noch?“",
+          "answer": "站|zhan4",
+          "wrong": [
+            "车站|che1 zhan4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "links-rechts",
+      "de": "links, rechts",
+      "lines": [
+        {
+          "words": [
+            "左边|zuo3 bian5",
+            "右边|you4 bian5"
+          ],
+          "text": "Ortswörter, stehen auch allein: 洗手间在左边。"
+        },
+        {
+          "words": [
+            "左|zuo3",
+            "右|you4"
+          ],
+          "text": "Stehen vor allem nach 往: 往左走 „nach links gehen“. Allein kaum."
+        }
+      ],
+      "tip": "Allein und nach 在 immer 左边 und 右边.",
+      "quiz": [
+        {
+          "text": "„Die Toilette ist links.“",
+          "answer": "左边|zuo3 bian5",
+          "wrong": [
+            "左|zuo3"
+          ]
+        },
+        {
+          "text": "„Rechts ist der Supermarkt.“",
+          "answer": "右边|you4 bian5",
+          "wrong": [
+            "右|you4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vorn",
+      "de": "vorn",
+      "lines": [
+        {
+          "words": [
+            "前面|qian2 mian4"
+          ],
+          "text": "Ortswort, steht auch allein: 车站在前面。 Heißt dasselbe wie 前边."
+        },
+        {
+          "words": [
+            "前|qian2"
+          ],
+          "text": "Kurzform für „vor, vorn“, steckt in längeren Ortswörtern; zeitlich heißt es auch „vor“."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Die Station ist vorn.“",
+          "answer": "前面|qian2 mian4",
+          "wrong": [
+            "前|qian2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hinten",
+      "de": "hinten, hinter",
+      "lines": [
+        {
+          "words": [
+            "后面|hou4 mian4"
+          ],
+          "text": "Ortswort, steht auch allein: 你后面有人吗？ Heißt dasselbe wie 后边."
+        },
+        {
+          "words": [
+            "后|hou4"
+          ],
+          "text": "Kurzform für „hinter, hinten“, steckt in längeren Ortswörtern; zeitlich heißt es auch „nach“."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Ist jemand hinter dir?“",
+          "answer": "后面|hou4 mian4",
+          "wrong": [
+            "后|hou4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seite-ort",
+      "de": "Seite",
+      "lines": [
+        {
+          "words": [
+            "边|bian1",
+            "面|mian4"
+          ],
+          "text": "Endungen der Ortswörter, beide heißen dasselbe; allein stehen sie kaum."
+        },
+        {
+          "words": [
+            "旁边|pang2 bian1"
+          ],
+          "text": "„Daneben, neben“: 超市在车站旁边。"
+        }
+      ]
+    },
+    {
+      "id": "richtung",
+      "de": "nach",
+      "lines": [
+        {
+          "words": [
+            "往|wang3"
+          ],
+          "text": "In Richtung, ohne festes Ziel: 往前走 „geradeaus gehen“."
+        },
+        {
+          "words": [
+            "到|dao4"
+          ],
+          "text": "Bis zu einem Ziel; allein heißt es „ankommen“."
+        },
+        {
+          "words": [
+            "后|hou4"
+          ],
+          "text": "Zeitlich „nach“; in Ortswörtern auch „hinter“."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Geh nach links!“",
+          "answer": "往|wang3",
+          "wrong": [
+            "到|dao4",
+            "后|hou4"
+          ]
+        },
+        {
+          "text": "„Von hier bis zur Station ist es nicht weit.“",
+          "answer": "到|dao4",
+          "wrong": [
+            "往|wang3",
+            "后|hou4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restaurant",
+      "de": "Restaurant",
+      "lines": [
+        {
+          "words": [
+            "饭馆|fan4 guan3"
+          ],
+          "text": "Ein Restaurant, oft ein kleineres Lokal in der Nähe."
+        },
+        {
+          "words": [
+            "饭店|fan4 dian4"
+          ],
+          "text": "Auch „Restaurant“, oft ein größeres; viele Hotels heißen ebenfalls 饭店."
+        }
+      ],
+      "tip": "Für das Lokal um die Ecke passt 饭馆 immer.",
+      "quiz": [
+        {
+          "text": "Du suchst ein Hotel für die Nacht.",
+          "answer": "饭店|fan4 dian4",
+          "wrong": [
+            "饭馆|fan4 guan3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuer",
+      "de": "Tür, Eingang",
+      "lines": [
+        {
+          "words": [
+            "门|men2"
+          ],
+          "text": "Die Tür selbst: 我给你开门。"
+        },
+        {
+          "words": [
+            "门口|men2 kou3"
+          ],
+          "text": "Der Platz an oder vor der Tür: 谁在门口？"
+        }
+      ],
+      "tip": "Aufmachen kann man nur 门; warten tut man am 门口.",
+      "quiz": [
+        {
+          "text": "„Mach bitte die Tür auf!“",
+          "answer": "门|men2",
+          "wrong": [
+            "门口|men2 kou3"
+          ]
+        },
+        {
+          "text": "„Der Hund wartet an der Tür.“",
+          "answer": "门口|men2 kou3",
+          "wrong": [
+            "门|men2"
+          ]
+        }
+      ]
+    }
+  ],
+  "distinct": [
+    {
+      "words": [
+        "旁边|pang2 bian1",
+        "页|ye4"
+      ],
+      "why": "Deutsches „Seite“ mit zwei Bedeutungen: Seite eines Ortes und Buchseite."
+    },
+    {
+      "words": [
+        "面|mian4",
+        "页|ye4"
+      ],
+      "why": "Deutsches „Seite“ mit zwei Bedeutungen: Endung der Ortswörter und Buchseite."
+    },
+    {
+      "words": [
+        "面|mian4",
+        "面条儿|mian4 tiao2 r5"
+      ],
+      "why": "面 kommt im Kurs nur als Endung der Ortswörter (前面, 后面); Nudeln heißen hier 面条儿."
+    },
+    {
+      "words": [
+        "就|jiu4",
+        "都|dou1"
+      ],
+      "why": "Deutsches „schon“: 就 übt HSK 2 als „gleich“ und „dann“, 都 heißt im Kurs „alle“; „schon“ kommt bei beiden später."
+    },
+    {
+      "words": [
+        "就|jiu4",
+        "那|na4"
+      ],
+      "why": "Deutsches „dann“: 那 steht am Satzanfang, 就 vor dem Verb; zusammen in 那就 erklärt es eine Grammatikkarte."
+    }
+  ]
+}

@@ -1,0 +1,1878 @@
+{
+  "level": 2,
+  "sentences": [
+    {
+      "id": "h2-l01-s01",
+      "zh": "我们坐地铁去吧。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zuo4/di4 tie3/qu4/ba5 .",
+      "de": "Lass uns mit der U-Bahn fahren."
+    },
+    {
+      "id": "h2-l01-s02",
+      "zh": "你有票吗？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "票|piao4",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/you3/piao4/ma5 ?",
+      "de": "Hast du eine Fahrkarte?"
+    },
+    {
+      "id": "h2-l01-s03",
+      "zh": "我们去买票吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "买|mai3",
+        "票|piao4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/mai3/piao4/ba5 .",
+      "de": "Lass uns Fahrkarten kaufen."
+    },
+    {
+      "id": "h2-l01-s04",
+      "zh": "地铁票很便宜。",
+      "words": [
+        "地铁|di4 tie3",
+        "票|piao4",
+        "很|hen3",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "di4 tie3/piao4/hen3/pian2 yi5 .",
+      "de": "U-Bahn-Fahrkarten sind billig."
+    },
+    {
+      "id": "h2-l01-s05",
+      "zh": "这个车站很大。",
+      "words": [
+        "这个|zhe4 ge5",
+        "车站|che1 zhan4",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "zhe4 ge5/che1 zhan4/hen3/da4 .",
+      "de": "Diese Station ist groß."
+    },
+    {
+      "id": "h2-l01-s06",
+      "zh": "票多少钱？",
+      "words": [
+        "票|piao4",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "piao4/duo1 shao5/qian2 ?",
+      "de": "Was kostet die Fahrkarte?"
+    },
+    {
+      "id": "h2-l01-v01",
+      "zh": "我们坐地铁去学校吧。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "去|qu4",
+        "学校|xue2 xiao4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zuo4/di4 tie3/qu4/xue2 xiao4/ba5 .",
+      "de": "Lass uns mit der U-Bahn zur Uni fahren.",
+      "of": "h2-l01-s01"
+    },
+    {
+      "id": "h2-l01-v02",
+      "zh": "浩然有票吗？",
+      "words": [
+        "浩然|hao4 ran2",
+        "有|you3",
+        "票|piao4",
+        "吗|ma5"
+      ],
+      "spoken": "hao4 ran2/you3/piao4/ma5 ?",
+      "de": "Hat Haoran eine Fahrkarte?",
+      "of": "h2-l01-s02"
+    },
+    {
+      "id": "h2-l01-v03",
+      "zh": "这个车站很小。",
+      "words": [
+        "这个|zhe4 ge5",
+        "车站|che1 zhan4",
+        "很|hen3",
+        "小|xiao3"
+      ],
+      "spoken": "zhe4 ge5/che1 zhan4/hen2/xiao3 .",
+      "de": "Diese Station ist klein.",
+      "of": "h2-l01-s05"
+    },
+    {
+      "id": "h2-l01-s07",
+      "zh": "车站在前面。",
+      "words": [
+        "车站|che1 zhan4",
+        "在|zai4",
+        "前面|qian2 mian4"
+      ],
+      "spoken": "che1 zhan4/zai4/qian2 mian5 .",
+      "de": "Die Station ist vorn."
+    },
+    {
+      "id": "h2-l01-s08",
+      "zh": "洗手间在右边。",
+      "words": [
+        "洗手间|xi3 shou3 jian1",
+        "在|zai4",
+        "右边|you4 bian5"
+      ],
+      "spoken": "xi2 shou3 jian1/zai4/you4 bian5 .",
+      "de": "Die Toilette ist rechts."
+    },
+    {
+      "id": "h2-l01-s09",
+      "zh": "超市在车站旁边。",
+      "words": [
+        "超市|chao1 shi4",
+        "在|zai4",
+        "车站|che1 zhan4",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "chao1 shi4/zai4/che1 zhan4/pang2 bian1 .",
+      "de": "Der Supermarkt ist neben der Station."
+    },
+    {
+      "id": "h2-l01-s10",
+      "zh": "你左边是谁？",
+      "words": [
+        "你|ni3",
+        "左边|zuo3 bian5",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "ni2/zuo3 bian5/shi4/shei2 ?",
+      "de": "Wer ist links von dir?"
+    },
+    {
+      "id": "h2-l01-s11",
+      "zh": "我在右边，你在左边。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "右边|you4 bian5",
+        "你|ni3",
+        "在|zai4",
+        "左边|zuo3 bian5"
+      ],
+      "spoken": "wo3/zai4/you4 bian5 , ni3/zai4/zuo3 bian5 .",
+      "de": "Ich bin rechts, du bist links."
+    },
+    {
+      "id": "h2-l01-s12",
+      "zh": "书店在超市旁边。",
+      "words": [
+        "书店|shu1 dian4",
+        "在|zai4",
+        "超市|chao1 shi4",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "shu1 dian4/zai4/chao1 shi4/pang2 bian1 .",
+      "de": "Die Buchhandlung ist neben dem Supermarkt."
+    },
+    {
+      "id": "h2-l01-v04",
+      "zh": "洗手间在左边。",
+      "words": [
+        "洗手间|xi3 shou3 jian1",
+        "在|zai4",
+        "左边|zuo3 bian5"
+      ],
+      "spoken": "xi2 shou3 jian1/zai4/zuo3 bian5 .",
+      "de": "Die Toilette ist links.",
+      "of": "h2-l01-s08"
+    },
+    {
+      "id": "h2-l01-v05",
+      "zh": "电影院在车站旁边。",
+      "words": [
+        "电影院|dian4 ying3 yuan4",
+        "在|zai4",
+        "车站|che1 zhan4",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "dian4 ying3 yuan4/zai4/che1 zhan4/pang2 bian1 .",
+      "de": "Das Kino ist neben der Station.",
+      "of": "h2-l01-s09"
+    },
+    {
+      "id": "h2-l01-s13",
+      "zh": "书店在电影院后面。",
+      "words": [
+        "书店|shu1 dian4",
+        "在|zai4",
+        "电影院|dian4 ying3 yuan4",
+        "后面|hou4 mian4"
+      ],
+      "spoken": "shu1 dian4/zai4/dian4 ying3 yuan4/hou4 mian5 .",
+      "de": "Die Buchhandlung ist hinter dem Kino."
+    },
+    {
+      "id": "h2-l01-s14",
+      "zh": "我们的学校在车站后面。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "学校|xue2 xiao4",
+        "在|zai4",
+        "车站|che1 zhan4",
+        "后面|hou4 mian4"
+      ],
+      "spoken": "wo3 men5/de5/xue2 xiao4/zai4/che1 zhan4/hou4 mian5 .",
+      "de": "Unsere Uni ist hinter der Station."
+    },
+    {
+      "id": "h2-l01-s15",
+      "zh": "你后面有人吗？",
+      "words": [
+        "你|ni3",
+        "后面|hou4 mian4",
+        "有|you3",
+        "人|ren2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hou4 mian5/you3/ren2/ma5 ?",
+      "de": "Ist jemand hinter dir?"
+    },
+    {
+      "id": "h2-l01-s16",
+      "zh": "左边有一家超市。",
+      "words": [
+        "左边|zuo3 bian5",
+        "有|you3",
+        "一|yi1",
+        "家|jia1",
+        "超市|chao1 shi4"
+      ],
+      "spoken": "zuo3 bian5/you3/yi4/jia1/chao1 shi4 .",
+      "de": "Links gibt es einen Supermarkt."
+    },
+    {
+      "id": "h2-l01-s17",
+      "zh": "前面是什么？",
+      "words": [
+        "前面|qian2 mian4",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "qian2 mian5/shi4/shen2 me5 ?",
+      "de": "Was ist da vorn?"
+    },
+    {
+      "id": "h2-l01-v06",
+      "zh": "超市在电影院后面。",
+      "words": [
+        "超市|chao1 shi4",
+        "在|zai4",
+        "电影院|dian4 ying3 yuan4",
+        "后面|hou4 mian4"
+      ],
+      "spoken": "chao1 shi4/zai4/dian4 ying3 yuan4/hou4 mian5 .",
+      "de": "Der Supermarkt ist hinter dem Kino.",
+      "of": "h2-l01-s13"
+    },
+    {
+      "id": "h2-l01-v07",
+      "zh": "右边有一家书店。",
+      "words": [
+        "右边|you4 bian5",
+        "有|you3",
+        "一|yi1",
+        "家|jia1",
+        "书店|shu1 dian4"
+      ],
+      "spoken": "you4 bian5/you3/yi4/jia1/shu1 dian4 .",
+      "de": "Rechts gibt es eine Buchhandlung.",
+      "of": "h2-l01-s16"
+    },
+    {
+      "id": "h2-l01-v08",
+      "zh": "车站在前面吗？",
+      "words": [
+        "车站|che1 zhan4",
+        "在|zai4",
+        "前面|qian2 mian4",
+        "吗|ma5"
+      ],
+      "spoken": "che1 zhan4/zai4/qian2 mian5/ma5 ?",
+      "de": "Ist die Station vorn?",
+      "of": "h2-l01-s07"
+    },
+    {
+      "id": "h2-l01-s18",
+      "zh": "车站就在前面。",
+      "words": [
+        "车站|che1 zhan4",
+        "就|jiu4",
+        "在|zai4",
+        "前面|qian2 mian4"
+      ],
+      "spoken": "che1 zhan4/jiu4/zai4/qian2 mian5 .",
+      "de": "Die Station ist gleich da vorn."
+    },
+    {
+      "id": "h2-l01-s19",
+      "zh": "洗手间就在左边。",
+      "words": [
+        "洗手间|xi3 shou3 jian1",
+        "就|jiu4",
+        "在|zai4",
+        "左边|zuo3 bian5"
+      ],
+      "spoken": "xi2 shou3 jian1/jiu4/zai4/zuo3 bian5 .",
+      "de": "Die Toilette ist gleich links."
+    },
+    {
+      "id": "h2-l01-s20",
+      "zh": "超市就在学校旁边。",
+      "words": [
+        "超市|chao1 shi4",
+        "就|jiu4",
+        "在|zai4",
+        "学校|xue2 xiao4",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "chao1 shi4/jiu4/zai4/xue2 xiao4/pang2 bian1 .",
+      "de": "Der Supermarkt ist direkt neben der Uni."
+    },
+    {
+      "id": "h2-l01-s21",
+      "zh": "我就在你后面！",
+      "words": [
+        "我|wo3",
+        "就|jiu4",
+        "在|zai4",
+        "你|ni3",
+        "后面|hou4 mian4"
+      ],
+      "spoken": "wo3/jiu4/zai4/ni3/hou4 mian5 !",
+      "de": "Ich bin direkt hinter dir!"
+    },
+    {
+      "id": "h2-l01-s22",
+      "zh": "这就是车站。",
+      "words": [
+        "这|zhe4",
+        "就|jiu4",
+        "是|shi4",
+        "车站|che1 zhan4"
+      ],
+      "spoken": "zhe4/jiu4/shi4/che1 zhan4 .",
+      "de": "Das hier ist die Station."
+    },
+    {
+      "id": "h2-l01-s23",
+      "zh": "电影院就在右边。",
+      "words": [
+        "电影院|dian4 ying3 yuan4",
+        "就|jiu4",
+        "在|zai4",
+        "右边|you4 bian5"
+      ],
+      "spoken": "dian4 ying3 yuan4/jiu4/zai4/you4 bian5 .",
+      "de": "Das Kino ist gleich rechts."
+    },
+    {
+      "id": "h2-l01-v09",
+      "zh": "车站就在后面。",
+      "words": [
+        "车站|che1 zhan4",
+        "就|jiu4",
+        "在|zai4",
+        "后面|hou4 mian4"
+      ],
+      "spoken": "che1 zhan4/jiu4/zai4/hou4 mian5 .",
+      "de": "Die Station ist gleich da hinten.",
+      "of": "h2-l01-s18"
+    },
+    {
+      "id": "h2-l01-v10",
+      "zh": "洗手间就在右边。",
+      "words": [
+        "洗手间|xi3 shou3 jian1",
+        "就|jiu4",
+        "在|zai4",
+        "右边|you4 bian5"
+      ],
+      "spoken": "xi2 shou3 jian1/jiu4/zai4/you4 bian5 .",
+      "de": "Die Toilette ist gleich rechts.",
+      "of": "h2-l01-s19"
+    },
+    {
+      "id": "h2-l01-s24",
+      "zh": "我们去左边吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "左边|zuo3 bian5",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/zuo3 bian5/ba5 .",
+      "de": "Lass uns nach links gehen."
+    },
+    {
+      "id": "h2-l01-s25",
+      "zh": "你的票在哪儿？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "票|piao4",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "ni3/de5/piao4/zai4/na3 r5 ?",
+      "de": "Wo ist deine Fahrkarte?"
+    },
+    {
+      "id": "h2-l01-s26",
+      "zh": "我的票就在这儿。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "票|piao4",
+        "就|jiu4",
+        "在|zai4",
+        "这儿|zhe4 r5"
+      ],
+      "spoken": "wo3/de5/piao4/jiu4/zai4/zhe4 r5 .",
+      "de": "Meine Fahrkarte ist genau hier."
+    },
+    {
+      "id": "h2-l01-s27",
+      "zh": "我们在车站前面等你。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "车站|che1 zhan4",
+        "前面|qian2 mian4",
+        "等|deng3",
+        "你|ni3"
+      ],
+      "spoken": "wo3 men5/zai4/che1 zhan4/qian2 mian5/deng2/ni3 .",
+      "de": "Wir warten vor der Station auf dich."
+    },
+    {
+      "id": "h2-l01-s28",
+      "zh": "左边是超市，右边是书店。",
+      "words": [
+        "左边|zuo3 bian5",
+        "是|shi4",
+        "超市|chao1 shi4",
+        "右边|you4 bian5",
+        "是|shi4",
+        "书店|shu1 dian4"
+      ],
+      "spoken": "zuo3 bian5/shi4/chao1 shi4 , you4 bian5/shi4/shu1 dian4 .",
+      "de": "Links ist der Supermarkt, rechts die Buchhandlung."
+    },
+    {
+      "id": "h2-l01-v11",
+      "zh": "我们去右边吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "右边|you4 bian5",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/you4 bian5/ba5 .",
+      "de": "Lass uns nach rechts gehen.",
+      "of": "h2-l01-s24"
+    },
+    {
+      "id": "h2-l01-v12",
+      "zh": "他的票在哪儿？",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "票|piao4",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "ta1/de5/piao4/zai4/na3 r5 ?",
+      "de": "Wo ist seine Fahrkarte?",
+      "of": "h2-l01-s25"
+    },
+    {
+      "id": "h2-l01-v13",
+      "zh": "我在车站后面等你。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "车站|che1 zhan4",
+        "后面|hou4 mian4",
+        "等|deng3",
+        "你|ni3"
+      ],
+      "spoken": "wo3/zai4/che1 zhan4/hou4 mian5/deng2/ni3 .",
+      "de": "Ich warte hinter der Station auf dich.",
+      "of": "h2-l01-s27"
+    },
+    {
+      "id": "h2-l02-s01",
+      "zh": "饭馆离这儿远吗？",
+      "words": [
+        "饭馆|fan4 guan3",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "远|yuan3",
+        "吗|ma5"
+      ],
+      "spoken": "fan4 guan3/li2/zhe4 r5/yuan3/ma5 ?",
+      "de": "Ist das Restaurant weit von hier?"
+    },
+    {
+      "id": "h2-l02-s02",
+      "zh": "饭馆离车站很近。",
+      "words": [
+        "饭馆|fan4 guan3",
+        "离|li2",
+        "车站|che1 zhan4",
+        "很|hen3",
+        "近|jin4"
+      ],
+      "spoken": "fan4 guan3/li2/che1 zhan4/hen3/jin4 .",
+      "de": "Das Restaurant liegt nah an der Station."
+    },
+    {
+      "id": "h2-l02-s03",
+      "zh": "我家离学校不远。",
+      "words": [
+        "我|wo3",
+        "家|jia1",
+        "离|li2",
+        "学校|xue2 xiao4",
+        "不|bu4",
+        "远|yuan3"
+      ],
+      "spoken": "wo3/jia1/li2/xue2 xiao4/bu4/yuan3 .",
+      "de": "Ich wohne nicht weit von der Uni."
+    },
+    {
+      "id": "h2-l02-s04",
+      "zh": "北京离汉堡很远。",
+      "words": [
+        "北京|bei3 jing1",
+        "离|li2",
+        "汉堡|han4 bao3",
+        "很|hen3",
+        "远|yuan3"
+      ],
+      "spoken": "bei3 jing1/li2/han4 bao3/hen2/yuan3 .",
+      "de": "Peking ist weit weg von Hamburg."
+    },
+    {
+      "id": "h2-l02-s05",
+      "zh": "医院离这儿远不远？",
+      "words": [
+        "医院|yi1 yuan4",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "远|yuan3",
+        "不|bu4",
+        "远|yuan3"
+      ],
+      "spoken": "yi1 yuan4/li2/zhe4 r5/yuan3/bu5/yuan3 ?",
+      "de": "Ist das Krankenhaus weit von hier?"
+    },
+    {
+      "id": "h2-l02-s06",
+      "zh": "超市离我们学校很近。",
+      "words": [
+        "超市|chao1 shi4",
+        "离|li2",
+        "我们|wo3 men5",
+        "学校|xue2 xiao4",
+        "很|hen3",
+        "近|jin4"
+      ],
+      "spoken": "chao1 shi4/li2/wo3 men5/xue2 xiao4/hen3/jin4 .",
+      "de": "Der Supermarkt liegt nah an unserer Uni."
+    },
+    {
+      "id": "h2-l02-v01",
+      "zh": "车站离这儿远吗？",
+      "words": [
+        "车站|che1 zhan4",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "远|yuan3",
+        "吗|ma5"
+      ],
+      "spoken": "che1 zhan4/li2/zhe4 r5/yuan3/ma5 ?",
+      "de": "Ist die Station weit von hier?",
+      "of": "h2-l02-s01"
+    },
+    {
+      "id": "h2-l02-v02",
+      "zh": "书店离车站很近。",
+      "words": [
+        "书店|shu1 dian4",
+        "离|li2",
+        "车站|che1 zhan4",
+        "很|hen3",
+        "近|jin4"
+      ],
+      "spoken": "shu1 dian4/li2/che1 zhan4/hen3/jin4 .",
+      "de": "Die Buchhandlung liegt nah an der Station.",
+      "of": "h2-l02-s02"
+    },
+    {
+      "id": "h2-l02-s07",
+      "zh": "还有几站？",
+      "words": [
+        "还|hai2",
+        "有|you3",
+        "几|ji3",
+        "站|zhan4"
+      ],
+      "spoken": "hai2/you2/ji3/zhan4 ?",
+      "de": "Wie viele Stationen sind es noch?"
+    },
+    {
+      "id": "h2-l02-s08",
+      "zh": "还有两站。",
+      "words": [
+        "还|hai2",
+        "有|you3",
+        "两|liang3",
+        "站|zhan4"
+      ],
+      "spoken": "hai2/you2/liang3/zhan4 .",
+      "de": "Es sind noch zwei Stationen."
+    },
+    {
+      "id": "h2-l02-s09",
+      "zh": "我们走路去吧。",
+      "words": [
+        "我们|wo3 men5",
+        "走路|zou3 lu4",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zou3 lu4/qu4/ba5 .",
+      "de": "Lass uns zu Fuß gehen."
+    },
+    {
+      "id": "h2-l02-s10",
+      "zh": "走路要十分钟。",
+      "words": [
+        "走路|zou3 lu4",
+        "要|yao4",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "zou3 lu4/yao4/shi2/fen1 zhong1 .",
+      "de": "Zu Fuß braucht man zehn Minuten."
+    },
+    {
+      "id": "h2-l02-s11",
+      "zh": "你走路去学校吗？",
+      "words": [
+        "你|ni3",
+        "走路|zou3 lu4",
+        "去|qu4",
+        "学校|xue2 xiao4",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/zou3 lu4/qu4/xue2 xiao4/ma5 ?",
+      "de": "Gehst du zu Fuß zur Uni?"
+    },
+    {
+      "id": "h2-l02-s12",
+      "zh": "饭馆很近，我们走路去吧。",
+      "words": [
+        "饭馆|fan4 guan3",
+        "很|hen3",
+        "近|jin4",
+        "我们|wo3 men5",
+        "走路|zou3 lu4",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "fan4 guan2/hen3/jin4 , wo3 men5/zou3 lu4/qu4/ba5 .",
+      "de": "Das Restaurant ist ganz nah, lass uns zu Fuß hingehen."
+    },
+    {
+      "id": "h2-l02-v03",
+      "zh": "还有三站。",
+      "words": [
+        "还|hai2",
+        "有|you3",
+        "三|san1",
+        "站|zhan4"
+      ],
+      "spoken": "hai2/you3/san1/zhan4 .",
+      "de": "Es sind noch drei Stationen.",
+      "of": "h2-l02-s08"
+    },
+    {
+      "id": "h2-l02-v04",
+      "zh": "我们走路去饭馆吧。",
+      "words": [
+        "我们|wo3 men5",
+        "走路|zou3 lu4",
+        "去|qu4",
+        "饭馆|fan4 guan3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zou3 lu4/qu4/fan4 guan3/ba5 .",
+      "de": "Lass uns zu Fuß zum Restaurant gehen.",
+      "of": "h2-l02-s09"
+    },
+    {
+      "id": "h2-l02-v05",
+      "zh": "欣怡走路去学校。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "走路|zou3 lu4",
+        "去|qu4",
+        "学校|xue2 xiao4"
+      ],
+      "spoken": "xin1 yi2/zou3 lu4/qu4/xue2 xiao4 .",
+      "de": "Xinyi geht zu Fuß zur Uni.",
+      "of": "h2-l02-s11"
+    },
+    {
+      "id": "h2-l02-s13",
+      "zh": "从这儿到饭馆远吗？",
+      "words": [
+        "从|cong2",
+        "这儿|zhe4 r5",
+        "到|dao4",
+        "饭馆|fan4 guan3",
+        "远|yuan3",
+        "吗|ma5"
+      ],
+      "spoken": "cong2/zhe4 r5/dao4/fan4 guan2/yuan3/ma5 ?",
+      "de": "Ist es von hier bis zum Restaurant weit?"
+    },
+    {
+      "id": "h2-l02-s14",
+      "zh": "从车站到学校要十分钟。",
+      "words": [
+        "从|cong2",
+        "车站|che1 zhan4",
+        "到|dao4",
+        "学校|xue2 xiao4",
+        "要|yao4",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "cong2/che1 zhan4/dao4/xue2 xiao4/yao4/shi2/fen1 zhong1 .",
+      "de": "Von der Station bis zur Uni braucht man zehn Minuten."
+    },
+    {
+      "id": "h2-l02-s15",
+      "zh": "我从早上到晚上都在学校。",
+      "words": [
+        "我|wo3",
+        "从|cong2",
+        "早上|zao3 shang5",
+        "到|dao4",
+        "晚上|wan3 shang5",
+        "都|dou1",
+        "在|zai4",
+        "学校|xue2 xiao4"
+      ],
+      "spoken": "wo3/cong2/zao3 shang5/dao4/wan3 shang5/dou1/zai4/xue2 xiao4 .",
+      "de": "Ich bin von morgens bis abends an der Uni."
+    },
+    {
+      "id": "h2-l02-s16",
+      "zh": "从北京到汉堡很远。",
+      "words": [
+        "从|cong2",
+        "北京|bei3 jing1",
+        "到|dao4",
+        "汉堡|han4 bao3",
+        "很|hen3",
+        "远|yuan3"
+      ],
+      "spoken": "cong2/bei3 jing1/dao4/han4 bao3/hen2/yuan3 .",
+      "de": "Von Peking bis Hamburg ist es weit."
+    },
+    {
+      "id": "h2-l02-s17",
+      "zh": "他从医院来。",
+      "words": [
+        "他|ta1",
+        "从|cong2",
+        "医院|yi1 yuan4",
+        "来|lai2"
+      ],
+      "spoken": "ta1/cong2/yi1 yuan4/lai2 .",
+      "de": "Er kommt aus dem Krankenhaus."
+    },
+    {
+      "id": "h2-l02-s18",
+      "zh": "你从学校来吗？",
+      "words": [
+        "你|ni3",
+        "从|cong2",
+        "学校|xue2 xiao4",
+        "来|lai2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/cong2/xue2 xiao4/lai2/ma5 ?",
+      "de": "Kommst du von der Uni?"
+    },
+    {
+      "id": "h2-l02-v06",
+      "zh": "从这儿到车站远吗？",
+      "words": [
+        "从|cong2",
+        "这儿|zhe4 r5",
+        "到|dao4",
+        "车站|che1 zhan4",
+        "远|yuan3",
+        "吗|ma5"
+      ],
+      "spoken": "cong2/zhe4 r5/dao4/che1 zhan4/yuan3/ma5 ?",
+      "de": "Ist es von hier bis zur Station weit?",
+      "of": "h2-l02-s13"
+    },
+    {
+      "id": "h2-l02-v07",
+      "zh": "从车站到饭馆要五分钟。",
+      "words": [
+        "从|cong2",
+        "车站|che1 zhan4",
+        "到|dao4",
+        "饭馆|fan4 guan3",
+        "要|yao4",
+        "五|wu3",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "cong2/che1 zhan4/dao4/fan4 guan3/yao4/wu3/fen1 zhong1 .",
+      "de": "Von der Station bis zum Restaurant braucht man fünf Minuten.",
+      "of": "h2-l02-s14"
+    },
+    {
+      "id": "h2-l02-s19",
+      "zh": "我在路上。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "路上|lu4 shang5"
+      ],
+      "spoken": "wo3/zai4/lu4 shang5 .",
+      "de": "Ich bin unterwegs."
+    },
+    {
+      "id": "h2-l02-s20",
+      "zh": "路上有很多人。",
+      "words": [
+        "路上|lu4 shang5",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2"
+      ],
+      "spoken": "lu4 shang5/you2/hen3/duo1/ren2 .",
+      "de": "Auf der Straße sind viele Leute."
+    },
+    {
+      "id": "h2-l02-s21",
+      "zh": "路上我看见了一家饭馆。",
+      "words": [
+        "路上|lu4 shang5",
+        "我|wo3",
+        "看见|kan4 jian4",
+        "了|le5",
+        "一|yi1",
+        "家|jia1",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "lu4 shang5/wo3/kan4 jian4/le5/yi4/jia1/fan4 guan3 .",
+      "de": "Unterwegs habe ich ein Restaurant gesehen."
+    },
+    {
+      "id": "h2-l02-s22",
+      "zh": "从这儿走路去车站要五分钟。",
+      "words": [
+        "从|cong2",
+        "这儿|zhe4 r5",
+        "走路|zou3 lu4",
+        "去|qu4",
+        "车站|che1 zhan4",
+        "要|yao4",
+        "五|wu3",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "cong2/zhe4 r5/zou3 lu4/qu4/che1 zhan4/yao4/wu3/fen1 zhong1 .",
+      "de": "Von hier zu Fuß bis zur Station sind es fünf Minuten."
+    },
+    {
+      "id": "h2-l02-s23",
+      "zh": "你到了吗？",
+      "words": [
+        "你|ni3",
+        "到|dao4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/dao4/le5/ma5 ?",
+      "de": "Bist du angekommen?"
+    },
+    {
+      "id": "h2-l02-v08",
+      "zh": "我还在路上。",
+      "words": [
+        "我|wo3",
+        "还|hai2",
+        "在|zai4",
+        "路上|lu4 shang5"
+      ],
+      "spoken": "wo3/hai2/zai4/lu4 shang5 .",
+      "de": "Ich bin noch unterwegs.",
+      "of": "h2-l02-s19"
+    },
+    {
+      "id": "h2-l02-v09",
+      "zh": "浩然家离公司不远。",
+      "words": [
+        "浩然|hao4 ran2",
+        "家|jia1",
+        "离|li2",
+        "公司|gong1 si1",
+        "不|bu4",
+        "远|yuan3"
+      ],
+      "spoken": "hao4 ran2/jia1/li2/gong1 si1/bu4/yuan3 .",
+      "de": "Haoran wohnt nicht weit von der Firma.",
+      "of": "h2-l02-s03"
+    },
+    {
+      "id": "h2-l02-v10",
+      "zh": "浩然到了吗？",
+      "words": [
+        "浩然|hao4 ran2",
+        "到|dao4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "hao4 ran2/dao4/le5/ma5 ?",
+      "de": "Ist Haoran angekommen?",
+      "of": "h2-l02-s23"
+    },
+    {
+      "id": "h2-l03-s01",
+      "zh": "往前走。",
+      "words": [
+        "往|wang3",
+        "前|qian2",
+        "走|zou3"
+      ],
+      "spoken": "wang3/qian2/zou3 .",
+      "de": "Geh geradeaus."
+    },
+    {
+      "id": "h2-l03-s02",
+      "zh": "往左走。",
+      "words": [
+        "往|wang3",
+        "左|zuo3",
+        "走|zou3"
+      ],
+      "spoken": "wang2/zuo2/zou3 .",
+      "de": "Geh nach links."
+    },
+    {
+      "id": "h2-l03-s03",
+      "zh": "到了车站，往右走。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "车站|che1 zhan4",
+        "往|wang3",
+        "右|you4",
+        "走|zou3"
+      ],
+      "spoken": "dao4/le5/che1 zhan4 , wang3/you4/zou3 .",
+      "de": "Wenn du an der Haltestelle bist, geh nach rechts."
+    },
+    {
+      "id": "h2-l03-s04",
+      "zh": "我往右走，你往左走。",
+      "words": [
+        "我|wo3",
+        "往|wang3",
+        "右|you4",
+        "走|zou3",
+        "你|ni3",
+        "往|wang3",
+        "左|zuo3",
+        "走|zou3"
+      ],
+      "spoken": "wo2/wang3/you4/zou3 , ni2/wang3/zuo2/zou3 .",
+      "de": "Ich gehe nach rechts, du nach links."
+    },
+    {
+      "id": "h2-l03-s05",
+      "zh": "请往后走。",
+      "words": [
+        "请|qing3",
+        "往|wang3",
+        "后|hou4",
+        "走|zou3"
+      ],
+      "spoken": "qing2/wang3/hou4/zou3 .",
+      "de": "Bitte nach hinten durchgehen."
+    },
+    {
+      "id": "h2-l03-s06",
+      "zh": "车站在前面，往前走。",
+      "words": [
+        "车站|che1 zhan4",
+        "在|zai4",
+        "前面|qian2 mian4",
+        "往|wang3",
+        "前|qian2",
+        "走|zou3"
+      ],
+      "spoken": "che1 zhan4/zai4/qian2 mian5 , wang3/qian2/zou3 .",
+      "de": "Die Station ist vorn, geh geradeaus."
+    },
+    {
+      "id": "h2-l03-v01",
+      "zh": "我们往前走吧。",
+      "words": [
+        "我们|wo3 men5",
+        "往|wang3",
+        "前|qian2",
+        "走|zou3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/wang3/qian2/zou3/ba5 .",
+      "de": "Lass uns geradeaus gehen.",
+      "of": "h2-l03-s01"
+    },
+    {
+      "id": "h2-l03-v02",
+      "zh": "往右走。",
+      "words": [
+        "往|wang3",
+        "右|you4",
+        "走|zou3"
+      ],
+      "spoken": "wang3/you4/zou3 .",
+      "de": "Geh nach rechts.",
+      "of": "h2-l03-s02"
+    },
+    {
+      "id": "h2-l03-v03",
+      "zh": "到了书店，往左走。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "书店|shu1 dian4",
+        "往|wang3",
+        "左|zuo3",
+        "走|zou3"
+      ],
+      "spoken": "dao4/le5/shu1 dian4 , wang2/zuo2/zou3 .",
+      "de": "Wenn du an der Buchhandlung bist, geh nach links.",
+      "of": "h2-l03-s03"
+    },
+    {
+      "id": "h2-l03-s07",
+      "zh": "我坐公交车去保罗家。",
+      "words": [
+        "我|wo3",
+        "坐|zuo4",
+        "公交车|gong1 jiao1 che1",
+        "去|qu4",
+        "保罗|bao3 luo2",
+        "家|jia1"
+      ],
+      "spoken": "wo3/zuo4/gong1 jiao1 che1/qu4/bao3 luo2/jia1 .",
+      "de": "Ich fahre mit dem Bus zu Paul."
+    },
+    {
+      "id": "h2-l03-s08",
+      "zh": "公交车来了！",
+      "words": [
+        "公交车|gong1 jiao1 che1",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "gong1 jiao1 che1/lai2/le5 !",
+      "de": "Der Bus kommt!"
+    },
+    {
+      "id": "h2-l03-s09",
+      "zh": "坐公交车要二十分钟。",
+      "words": [
+        "坐|zuo4",
+        "公交车|gong1 jiao1 che1",
+        "要|yao4",
+        "二|er4",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "zuo4/gong1 jiao1 che1/yao4/er4/shi2/fen1 zhong1 .",
+      "de": "Mit dem Bus braucht man zwanzig Minuten."
+    },
+    {
+      "id": "h2-l03-s10",
+      "zh": "公交车上人很多。",
+      "words": [
+        "公交车|gong1 jiao1 che1",
+        "上|shang4",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "gong1 jiao1 che1/shang5/ren2/hen3/duo1 .",
+      "de": "Im Bus sind viele Leute."
+    },
+    {
+      "id": "h2-l03-s11",
+      "zh": "公交车票很便宜。",
+      "words": [
+        "公交车|gong1 jiao1 che1",
+        "票|piao4",
+        "很|hen3",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "gong1 jiao1 che1/piao4/hen3/pian2 yi5 .",
+      "de": "Busfahrkarten sind billig."
+    },
+    {
+      "id": "h2-l03-s12",
+      "zh": "公交车在车站前面。",
+      "words": [
+        "公交车|gong1 jiao1 che1",
+        "在|zai4",
+        "车站|che1 zhan4",
+        "前面|qian2 mian4"
+      ],
+      "spoken": "gong1 jiao1 che1/zai4/che1 zhan4/qian2 mian5 .",
+      "de": "Der Bus steht vor der Station."
+    },
+    {
+      "id": "h2-l03-v04",
+      "zh": "地铁来了！",
+      "words": [
+        "地铁|di4 tie3",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "di4 tie3/lai2/le5 !",
+      "de": "Die U-Bahn kommt!",
+      "of": "h2-l03-s08"
+    },
+    {
+      "id": "h2-l03-v05",
+      "zh": "我坐地铁去保罗家。",
+      "words": [
+        "我|wo3",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "去|qu4",
+        "保罗|bao3 luo2",
+        "家|jia1"
+      ],
+      "spoken": "wo3/zuo4/di4 tie3/qu4/bao3 luo2/jia1 .",
+      "de": "Ich fahre mit der U-Bahn zu Paul.",
+      "of": "h2-l03-s07"
+    },
+    {
+      "id": "h2-l03-v06",
+      "zh": "坐地铁要十五分钟。",
+      "words": [
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "要|yao4",
+        "十|shi2",
+        "五|wu3",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "zuo4/di4 tie3/yao4/shi2/wu3/fen1 zhong1 .",
+      "de": "Mit der U-Bahn braucht man fünfzehn Minuten.",
+      "of": "h2-l03-s09"
+    },
+    {
+      "id": "h2-l03-s13",
+      "zh": "我坐十四路公交车。",
+      "words": [
+        "我|wo3",
+        "坐|zuo4",
+        "十|shi2",
+        "四|si4",
+        "路|lu4",
+        "公交车|gong1 jiao1 che1"
+      ],
+      "spoken": "wo3/zuo4/shi2/si4/lu4/gong1 jiao1 che1 .",
+      "de": "Ich nehme den Bus der Linie 14."
+    },
+    {
+      "id": "h2-l03-s14",
+      "zh": "你坐几路？",
+      "words": [
+        "你|ni3",
+        "坐|zuo4",
+        "几|ji3",
+        "路|lu4"
+      ],
+      "spoken": "ni3/zuo4/ji3/lu4 ?",
+      "de": "Mit welcher Linie fährst du?"
+    },
+    {
+      "id": "h2-l03-s15",
+      "zh": "保罗家在三楼。",
+      "words": [
+        "保罗|bao3 luo2",
+        "家|jia1",
+        "在|zai4",
+        "三|san1",
+        "楼|lou2"
+      ],
+      "spoken": "bao3 luo2/jia1/zai4/san1/lou2 .",
+      "de": "Paul wohnt im zweiten Stock.",
+      "lit": "Pauls Wohnung ist im 3. Geschoss.",
+      "note": "In China ist das Erdgeschoss 一楼 (yī lóu). 三楼 ist das dritte Geschoss von unten, bei uns der zweite Stock."
+    },
+    {
+      "id": "h2-l03-s16",
+      "zh": "你家在几楼？",
+      "words": [
+        "你|ni3",
+        "家|jia1",
+        "在|zai4",
+        "几|ji3",
+        "楼|lou2"
+      ],
+      "spoken": "ni3/jia1/zai4/ji3/lou2 ?",
+      "de": "In welchem Stock wohnt ihr?"
+    },
+    {
+      "id": "h2-l03-s17",
+      "zh": "洗手间在一楼。",
+      "words": [
+        "洗手间|xi3 shou3 jian1",
+        "在|zai4",
+        "一|yi1",
+        "楼|lou2"
+      ],
+      "spoken": "xi2 shou3 jian1/zai4/yi1/lou2 .",
+      "de": "Die Toilette ist im Erdgeschoss.",
+      "lit": "Die Toilette ist im 1. Geschoss."
+    },
+    {
+      "id": "h2-l03-s18",
+      "zh": "十四路公交车来了。",
+      "words": [
+        "十|shi2",
+        "四|si4",
+        "路|lu4",
+        "公交车|gong1 jiao1 che1",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "shi2/si4/lu4/gong1 jiao1 che1/lai2/le5 .",
+      "de": "Der Bus der Linie 14 kommt."
+    },
+    {
+      "id": "h2-l03-s19",
+      "zh": "我们在五楼。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "五|wu3",
+        "楼|lou2"
+      ],
+      "spoken": "wo3 men5/zai4/wu3/lou2 .",
+      "de": "Wir sind im vierten Stock.",
+      "lit": "Wir sind im 5. Geschoss."
+    },
+    {
+      "id": "h2-l03-v07",
+      "zh": "我坐二十路公交车。",
+      "words": [
+        "我|wo3",
+        "坐|zuo4",
+        "二|er4",
+        "十|shi2",
+        "路|lu4",
+        "公交车|gong1 jiao1 che1"
+      ],
+      "spoken": "wo3/zuo4/er4/shi2/lu4/gong1 jiao1 che1 .",
+      "de": "Ich nehme den Bus der Linie 20.",
+      "of": "h2-l03-s13"
+    },
+    {
+      "id": "h2-l03-v08",
+      "zh": "王老师家在二楼。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "家|jia1",
+        "在|zai4",
+        "二|er4",
+        "楼|lou2"
+      ],
+      "spoken": "wang2/lao3 shi1/jia1/zai4/er4/lou2 .",
+      "de": "Herr Wang wohnt im ersten Stock.",
+      "lit": "Herrn Wangs Wohnung ist im 2. Geschoss.",
+      "of": "h2-l03-s15"
+    },
+    {
+      "id": "h2-l03-s20",
+      "zh": "下了公交车，往左走。",
+      "words": [
+        "下|xia4",
+        "了|le5",
+        "公交车|gong1 jiao1 che1",
+        "往|wang3",
+        "左|zuo3",
+        "走|zou3"
+      ],
+      "spoken": "xia4/le5/gong1 jiao1 che1 , wang2/zuo2/zou3 .",
+      "de": "Wenn du aus dem Bus steigst, geh nach links."
+    },
+    {
+      "id": "h2-l03-s21",
+      "zh": "我在车站等你。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "车站|che1 zhan4",
+        "等|deng3",
+        "你|ni3"
+      ],
+      "spoken": "wo3/zai4/che1 zhan4/deng2/ni3 .",
+      "de": "Ich warte an der Haltestelle auf dich."
+    },
+    {
+      "id": "h2-l03-s22",
+      "zh": "保罗家离车站很近。",
+      "words": [
+        "保罗|bao3 luo2",
+        "家|jia1",
+        "离|li2",
+        "车站|che1 zhan4",
+        "很|hen3",
+        "近|jin4"
+      ],
+      "spoken": "bao3 luo2/jia1/li2/che1 zhan4/hen3/jin4 .",
+      "de": "Paul wohnt nah an der Haltestelle."
+    },
+    {
+      "id": "h2-l03-s23",
+      "zh": "你坐十四路，到了车站往前走。",
+      "words": [
+        "你|ni3",
+        "坐|zuo4",
+        "十|shi2",
+        "四|si4",
+        "路|lu4",
+        "到|dao4",
+        "了|le5",
+        "车站|che1 zhan4",
+        "往|wang3",
+        "前|qian2",
+        "走|zou3"
+      ],
+      "spoken": "ni3/zuo4/shi2/si4/lu4 , dao4/le5/che1 zhan4/wang3/qian2/zou3 .",
+      "de": "Nimm die Linie 14 und geh an der Haltestelle geradeaus."
+    },
+    {
+      "id": "h2-l03-s24",
+      "zh": "保罗，我到车站了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "我|wo3",
+        "到|dao4",
+        "车站|che1 zhan4",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2 , wo3/dao4/che1 zhan4/le5 .",
+      "de": "Paul, ich bin an der Haltestelle."
+    },
+    {
+      "id": "h2-l03-v09",
+      "zh": "下了公交车，往右走。",
+      "words": [
+        "下|xia4",
+        "了|le5",
+        "公交车|gong1 jiao1 che1",
+        "往|wang3",
+        "右|you4",
+        "走|zou3"
+      ],
+      "spoken": "xia4/le5/gong1 jiao1 che1 , wang3/you4/zou3 .",
+      "de": "Wenn du aus dem Bus steigst, geh nach rechts.",
+      "of": "h2-l03-s20"
+    },
+    {
+      "id": "h2-l03-v10",
+      "zh": "欣怡，我到车站了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "我|wo3",
+        "到|dao4",
+        "车站|che1 zhan4",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2 , wo3/dao4/che1 zhan4/le5 .",
+      "de": "Xinyi, ich bin an der Haltestelle.",
+      "of": "h2-l03-s24"
+    },
+    {
+      "id": "h2-l04-s01",
+      "zh": "我给你开门。",
+      "words": [
+        "我|wo3",
+        "给|gei3",
+        "你|ni3",
+        "开|kai1",
+        "门|men2"
+      ],
+      "spoken": "wo2/gei2/ni3/kai1/men2 .",
+      "de": "Ich mache dir die Tür auf."
+    },
+    {
+      "id": "h2-l04-s02",
+      "zh": "到了门口给我打电话。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "门口|men2 kou3",
+        "给|gei3",
+        "我|wo3",
+        "打电话|da3 dian4 hua4"
+      ],
+      "spoken": "dao4/le5/men2 kou3/gei2/wo2/da3 dian4 hua4 .",
+      "de": "Ruf mich an, wenn du vor der Tür bist."
+    },
+    {
+      "id": "h2-l04-s03",
+      "zh": "丽娜给孩子们买了一些水果。",
+      "words": [
+        "丽娜|li4 na4",
+        "给|gei3",
+        "孩子|hai2 zi5",
+        "们|men5",
+        "买|mai3",
+        "了|le5",
+        "一些|yi4 xie1",
+        "水果|shui3 guo3"
+      ],
+      "spoken": "li4 na4/gei3/hai2 zi5/men5/mai3/le5/yi4 xie1/shui2 guo3 .",
+      "de": "Lena hat für die Kinder etwas Obst gekauft."
+    },
+    {
+      "id": "h2-l04-s04",
+      "zh": "保罗给孩子们做饭。",
+      "words": [
+        "保罗|bao3 luo2",
+        "给|gei3",
+        "孩子|hai2 zi5",
+        "们|men5",
+        "做饭|zuo4 fan4"
+      ],
+      "spoken": "bao3 luo2/gei3/hai2 zi5/men5/zuo4 fan4 .",
+      "de": "Paul kocht für die Kinder."
+    },
+    {
+      "id": "h2-l04-s05",
+      "zh": "你给我打电话了吗？",
+      "words": [
+        "你|ni3",
+        "给|gei3",
+        "我|wo3",
+        "打电话|da3 dian4 hua4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/gei2/wo2/da3 dian4 hua4/le5/ma5 ?",
+      "de": "Hast du mich angerufen?"
+    },
+    {
+      "id": "h2-l04-s06",
+      "zh": "谁在门口？",
+      "words": [
+        "谁|shei2",
+        "在|zai4",
+        "门口|men2 kou3"
+      ],
+      "spoken": "shei2/zai4/men2 kou3 ?",
+      "de": "Wer ist an der Tür?"
+    },
+    {
+      "id": "h2-l04-v01",
+      "zh": "爸爸，给丽娜开门！",
+      "words": [
+        "爸爸|ba4 ba5",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "开|kai1",
+        "门|men2"
+      ],
+      "spoken": "ba4 ba5 , gei3/li4 na4/kai1/men2 !",
+      "de": "Papa, mach Lena die Tür auf!",
+      "of": "h2-l04-s01"
+    },
+    {
+      "id": "h2-l04-v02",
+      "zh": "到了车站给我打电话。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "车站|che1 zhan4",
+        "给|gei3",
+        "我|wo3",
+        "打电话|da3 dian4 hua4"
+      ],
+      "spoken": "dao4/le5/che1 zhan4/gei2/wo2/da3 dian4 hua4 .",
+      "de": "Ruf mich an, wenn du an der Haltestelle bist.",
+      "of": "h2-l04-s02"
+    },
+    {
+      "id": "h2-l04-v03",
+      "zh": "保罗给你打电话了吗？",
+      "words": [
+        "保罗|bao3 luo2",
+        "给|gei3",
+        "你|ni3",
+        "打电话|da3 dian4 hua4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "bao3 luo2/gei2/ni2/da3 dian4 hua4/le5/ma5 ?",
+      "de": "Hat Paul dich angerufen?",
+      "of": "h2-l04-s05"
+    },
+    {
+      "id": "h2-l04-s07",
+      "zh": "你什么时候出门？",
+      "words": [
+        "你|ni3",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "出门|chu1 men2"
+      ],
+      "spoken": "ni3/shen2 me5/shi2 hou5/chu1 men2 ?",
+      "de": "Wann gehst du aus dem Haus?"
+    },
+    {
+      "id": "h2-l04-s08",
+      "zh": "我八点出门。",
+      "words": [
+        "我|wo3",
+        "八|ba1",
+        "点|dian3",
+        "出门|chu1 men2"
+      ],
+      "spoken": "wo3/ba1/dian3/chu1 men2 .",
+      "de": "Ich gehe um acht aus dem Haus.",
+      "alt": [
+        "八点我出门。"
+      ]
+    },
+    {
+      "id": "h2-l04-s09",
+      "zh": "保罗的狗在门口等他。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "狗|gou3",
+        "在|zai4",
+        "门口|men2 kou3",
+        "等|deng3",
+        "他|ta1"
+      ],
+      "spoken": "bao3 luo2/de5/gou3/zai4/men2 kou2/deng3/ta1 .",
+      "de": "Pauls Hund wartet an der Tür auf ihn."
+    },
+    {
+      "id": "h2-l04-s10",
+      "zh": "门口有一只狗。",
+      "words": [
+        "门口|men2 kou3",
+        "有|you3",
+        "一|yi1",
+        "只|zhi1",
+        "狗|gou3"
+      ],
+      "spoken": "men2 kou2/you3/yi4/zhi1/gou3 .",
+      "de": "Vor der Tür ist ein Hund."
+    },
+    {
+      "id": "h2-l04-s11",
+      "zh": "你出门了吗？",
+      "words": [
+        "你|ni3",
+        "出门|chu1 men2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/chu1 men2/le5/ma5 ?",
+      "de": "Bist du schon losgegangen?"
+    },
+    {
+      "id": "h2-l04-s12",
+      "zh": "门开了。",
+      "words": [
+        "门|men2",
+        "开|kai1",
+        "了|le5"
+      ],
+      "spoken": "men2/kai1/le5 .",
+      "de": "Die Tür ist aufgegangen."
+    },
+    {
+      "id": "h2-l04-v04",
+      "zh": "他七点出门。",
+      "words": [
+        "他|ta1",
+        "七|qi1",
+        "点|dian3",
+        "出门|chu1 men2"
+      ],
+      "spoken": "ta1/qi1/dian3/chu1 men2 .",
+      "de": "Er geht um sieben aus dem Haus.",
+      "alt": [
+        "七点他出门。"
+      ],
+      "of": "h2-l04-s08"
+    },
+    {
+      "id": "h2-l04-v05",
+      "zh": "保罗什么时候出门？",
+      "words": [
+        "保罗|bao3 luo2",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "出门|chu1 men2"
+      ],
+      "spoken": "bao3 luo2/shen2 me5/shi2 hou5/chu1 men2 ?",
+      "de": "Wann geht Paul aus dem Haus?",
+      "of": "h2-l04-s07"
+    },
+    {
+      "id": "h2-l04-s13",
+      "zh": "丽娜，进来吧！",
+      "words": [
+        "丽娜|li4 na4",
+        "进来|jin4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "li4 na4 , jin4 lai5/ba5 !",
+      "de": "Komm rein, Lena!"
+    },
+    {
+      "id": "h2-l04-s14",
+      "zh": "你出来一下。",
+      "words": [
+        "你|ni3",
+        "出来|chu1 lai2",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "ni3/chu1 lai5/yi2 xia4 .",
+      "de": "Komm mal kurz raus."
+    },
+    {
+      "id": "h2-l04-s15",
+      "zh": "我们出去吃饭吧。",
+      "words": [
+        "我们|wo3 men5",
+        "出去|chu1 qu4",
+        "吃|chi1",
+        "饭|fan4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/chu1 qu5/chi1/fan4/ba5 .",
+      "de": "Lass uns auswärts essen gehen."
+    },
+    {
+      "id": "h2-l04-s16",
+      "zh": "你进去吧，我在外边等你。",
+      "words": [
+        "你|ni3",
+        "进去|jin4 qu4",
+        "吧|ba5",
+        "我|wo3",
+        "在|zai4",
+        "外边|wai4 bian5",
+        "等|deng3",
+        "你|ni3"
+      ],
+      "spoken": "ni3/jin4 qu5/ba5 , wo3/zai4/wai4 bian5/deng2/ni3 .",
+      "de": "Geh du rein, ich warte draußen auf dich."
+    },
+    {
+      "id": "h2-l04-s17",
+      "zh": "我不想出去。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "出去|chu1 qu4"
+      ],
+      "spoken": "wo3/bu4/xiang3/chu1 qu5 .",
+      "de": "Ich möchte nicht rausgehen."
+    },
+    {
+      "id": "h2-l04-s18",
+      "zh": "外边很冷，进来吧！",
+      "words": [
+        "外边|wai4 bian5",
+        "很|hen3",
+        "冷|leng3",
+        "进来|jin4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "wai4 bian5/hen2/leng3 , jin4 lai5/ba5 !",
+      "de": "Draußen ist es kalt, komm rein!"
+    },
+    {
+      "id": "h2-l04-v06",
+      "zh": "浩然，进来吧！",
+      "words": [
+        "浩然|hao4 ran2",
+        "进来|jin4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "hao4 ran2 , jin4 lai5/ba5 !",
+      "de": "Komm rein, Haoran!",
+      "of": "h2-l04-s13"
+    },
+    {
+      "id": "h2-l04-v07",
+      "zh": "我们出去玩吧。",
+      "words": [
+        "我们|wo3 men5",
+        "出去|chu1 qu4",
+        "玩|wan2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/chu1 qu5/wan2/ba5 .",
+      "de": "Lass uns rausgehen und spielen.",
+      "of": "h2-l04-s15"
+    },
+    {
+      "id": "h2-l04-s19",
+      "zh": "门口有人，你出去看一下。",
+      "words": [
+        "门口|men2 kou3",
+        "有|you3",
+        "人|ren2",
+        "你|ni3",
+        "出去|chu1 qu4",
+        "看|kan4",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "men2 kou2/you3/ren2 , ni3/chu1 qu5/kan4/yi2 xia4 .",
+      "de": "An der Tür ist jemand, geh mal nachsehen."
+    },
+    {
+      "id": "h2-l04-s20",
+      "zh": "我给你打电话，你出来吧。",
+      "words": [
+        "我|wo3",
+        "给|gei3",
+        "你|ni3",
+        "打电话|da3 dian4 hua4",
+        "你|ni3",
+        "出来|chu1 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "wo2/gei2/ni2/da3 dian4 hua4 , ni3/chu1 lai5/ba5 .",
+      "de": "Ich rufe dich an, dann komm raus."
+    },
+    {
+      "id": "h2-l04-s21",
+      "zh": "他进去了。",
+      "words": [
+        "他|ta1",
+        "进去|jin4 qu4",
+        "了|le5"
+      ],
+      "spoken": "ta1/jin4 qu5/le5 .",
+      "de": "Er ist hineingegangen."
+    },
+    {
+      "id": "h2-l04-s22",
+      "zh": "她出来了。",
+      "words": [
+        "她|ta1",
+        "出来|chu1 lai2",
+        "了|le5"
+      ],
+      "spoken": "ta1/chu1 lai5/le5 .",
+      "de": "Sie ist herausgekommen."
+    },
+    {
+      "id": "h2-l04-s23",
+      "zh": "我出门了，再见！",
+      "words": [
+        "我|wo3",
+        "出门|chu1 men2",
+        "了|le5",
+        "再见|zai4 jian4"
+      ],
+      "spoken": "wo3/chu1 men2/le5 , zai4 jian4 !",
+      "de": "Ich gehe jetzt aus dem Haus, tschüss!"
+    },
+    {
+      "id": "h2-l04-s24",
+      "zh": "孩子们在门口等丽娜。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "在|zai4",
+        "门口|men2 kou3",
+        "等|deng3",
+        "丽娜|li4 na4"
+      ],
+      "spoken": "hai2 zi5/men5/zai4/men2 kou2/deng3/li4 na4 .",
+      "de": "Die Kinder warten an der Tür auf Lena."
+    },
+    {
+      "id": "h2-l04-v08",
+      "zh": "保罗进去了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "进去|jin4 qu4",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/jin4 qu5/le5 .",
+      "de": "Paul ist hineingegangen.",
+      "of": "h2-l04-s21"
+    },
+    {
+      "id": "h2-l04-v09",
+      "zh": "孩子们在门口等爸爸。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "在|zai4",
+        "门口|men2 kou3",
+        "等|deng3",
+        "爸爸|ba4 ba5"
+      ],
+      "spoken": "hai2 zi5/men5/zai4/men2 kou2/deng3/ba4 ba5 .",
+      "de": "Die Kinder warten an der Tür auf ihren Papa.",
+      "of": "h2-l04-s24"
+    }
+  ]
+}

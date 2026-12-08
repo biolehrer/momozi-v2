@@ -1,0 +1,313 @@
+{
+  "level": 2,
+  "grammar": [
+    {
+      "id": "h2-g01",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 71, 72",
+      "title": "Links, rechts, daneben: 左边, 右边, 旁边",
+      "summary": "左边 links, 右边 rechts, 旁边 daneben. 前面 und 后面 heißen dasselbe wie 前边 und 后边.",
+      "explain": [
+        "左边 (links) und 右边 (rechts) funktionieren wie die Ortswörter aus HSK 1: Sie stehen allein oder hinter dem Bezugsort. 洗手间在右边。 Die Toilette ist rechts.",
+        "旁边 heißt „daneben, neben“. Auch hier steht der Bezugsort vorn: 超市在车站旁边。 Der Supermarkt ist neben der Station.",
+        "Statt 边 hängt man oft 面 an. 前面 heißt dasselbe wie 前边 „vorn“, 后面 dasselbe wie 后边 „hinten“; beide Formen sind richtig. Später kommen ebenso 里面, 外面, 上面 und 下面."
+      ],
+      "patterns": [
+        {
+          "form": "Ort + 在 + 左边 / 右边 / 前面 / 后面",
+          "de": "… ist links / rechts / vorn / hinten"
+        },
+        {
+          "form": "Bezugsort + 旁边",
+          "de": "neben …"
+        },
+        {
+          "form": "前面 = 前边, 后面 = 后边",
+          "de": "vorn, hinten"
+        }
+      ],
+      "examples": [
+        "h2-l01-s07",
+        "h2-l01-s08",
+        "h2-l01-s09"
+      ],
+      "pitfalls": [
+        "„Neben der Station“ heißt 车站旁边, nicht 旁边车站: Der Bezugsort steht vorn.",
+        "左 und 右 ohne 边 stehen nur in festen Verbindungen, etwa „nach links“ (kommt in Lektion {lektion:h2-g05})."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g02",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 90",
+      "title": "Gleich daneben: 就在旁边",
+      "summary": "就 vor 在 oder 是 heißt „gleich, genau“: 车站就在前面。 Die Station ist gleich da vorn.",
+      "explain": [
+        "就 macht eine Angabe nachdrücklich: genau da, gleich hier, nicht weit. 超市就在学校旁边。 Der Supermarkt ist direkt neben der Uni. Ohne 就 stimmt der Satz auch, er klingt nur weniger bestimmt.",
+        "就 steht direkt vor dem Verb, meist vor 在 oder 是: 我就在你后面。 Ich bin direkt hinter dir. 这就是车站。 Das hier ist die Station.",
+        "就 hat noch andere Bedeutungen, etwa „dann“ in Sätzen mit zwei Teilen. Die kommen später."
+      ],
+      "patterns": [
+        {
+          "form": "… + 就在 + Ort",
+          "de": "ist gleich / genau / direkt …"
+        },
+        {
+          "form": "这就是 …",
+          "de": "das hier ist (genau) …"
+        }
+      ],
+      "examples": [
+        "h2-l01-s18",
+        "h2-l01-s19",
+        "h2-l01-s20"
+      ],
+      "pitfalls": [
+        "就 steht vor dem Verb, nicht am Satzanfang: 车站就在前面, nicht 就车站在前面."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g03",
+      "level": 2,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Entfernung mit 离",
+      "title": "Wie weit? 学校离车站很近",
+      "summary": "A 离 B 很近 oder 很远: A liegt nah an B oder weit von B. 离 steht zwischen den beiden Orten.",
+      "explain": [
+        "Für Entfernungen nennt man zuerst den Ort, um den es geht, dann 离 und den Bezugsort, zum Schluss nah oder weit: 饭馆离车站很近。 Das Restaurant liegt nah an der Station.",
+        "离 heißt „entfernt von“. Gefragt wird mit 远吗 oder 远不远: 饭馆离这儿远吗？ Ist das Restaurant weit von hier?",
+        "近 (nah) und 远 (weit) sind Adjektive. Wie andere Adjektive stehen sie mit 很 oder 不: 我家离学校不远。 Ich wohne nicht weit von der Uni."
+      ],
+      "patterns": [
+        {
+          "form": "A + 离 + B + 很近 / 很远",
+          "de": "A liegt nah an / weit von B"
+        },
+        {
+          "form": "A + 离 + B + 远吗？",
+          "de": "Ist A weit von B?"
+        }
+      ],
+      "examples": [
+        "h2-l02-s01",
+        "h2-l02-s02",
+        "h2-l02-s03"
+      ],
+      "pitfalls": [
+        "离 sagt nur, wie weit etwas ist, nicht wohin man geht. „Ich gehe zur Station“ heißt 我去车站."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g04",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 91, 93",
+      "title": "Von … bis: 从 … 到 …",
+      "summary": "从 heißt „von, ab“, 到 „bis“: 从这儿到饭馆 von hier bis zum Restaurant, 从早上到晚上 von morgens bis abends.",
+      "explain": [
+        "从 nennt, wo ein Weg oder eine Zeit beginnt, 到, wo sie endet. Beides steht vor dem Verb oder Adjektiv: 从车站到学校要十分钟。 Von der Station bis zur Uni braucht man zehn Minuten.",
+        "Das geht auch mit der Zeit: 我从早上到晚上都在学校。 Ich bin von morgens bis abends an der Uni. 都 fasst hier die ganze Zeitspanne zusammen.",
+        "从 allein mit 来 sagt, woher jemand kommt: 他从医院来。 Er kommt aus dem Krankenhaus."
+      ],
+      "patterns": [
+        {
+          "form": "从 + Ort / Zeit + 到 + Ort / Zeit",
+          "de": "von … bis …"
+        },
+        {
+          "form": "从 + Ort + 来",
+          "de": "von … kommen"
+        }
+      ],
+      "examples": [
+        "h2-l02-s13",
+        "h2-l02-s14",
+        "h2-l02-s15"
+      ],
+      "pitfalls": [
+        "Die Angabe mit 从 … 到 … steht vor dem Verb: 我从八点到十点上课, nicht 我上课从八点到十点."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g05",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 92",
+      "title": "In Richtung: 往前走, 往左走",
+      "summary": "往 + Richtung vor dem Verb sagt, wohin es geht: 往前走 geradeaus gehen, 往左走 nach links gehen.",
+      "explain": [
+        "往 heißt „in Richtung, nach“. Dahinter steht die Richtung, dann das Verb: 往前走 geradeaus gehen (wörtlich „nach vorn gehen“), 往右走 nach rechts gehen, 往后走 nach hinten gehen.",
+        "Mit 往 sagt man meist kurz 左 und 右 statt 左边 und 右边: 往左走.",
+        "Wegbeschreibungen reiht man einfach aneinander: 到了车站，往右走。 Wenn du an der Haltestelle bist, geh nach rechts. In 往左走 treffen drei 3. Töne zusammen; allein gesprochen klingt es wáng zuó zǒu."
+      ],
+      "patterns": [
+        {
+          "form": "往 + 前 / 后 / 左 / 右 + Verb",
+          "de": "nach vorn / hinten / links / rechts …"
+        }
+      ],
+      "examples": [
+        "h2-l03-s01",
+        "h2-l03-s02",
+        "h2-l03-s03"
+      ],
+      "pitfalls": [
+        "往 steht vor dem Verb: 往左走, nicht 走往左."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g06",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 145",
+      "title": "Linie und Stockwerk: 十四路, 三楼",
+      "summary": "Zahl + 路 ist eine Bus- oder Bahnlinie, Zahl + 楼 ein Stockwerk: 十四路 die Linie 14, 三楼 das dritte Geschoss von unten.",
+      "explain": [
+        "Eine Zahl direkt vor 路 oder 楼 nennt die Nummer: 十四路 ist die Linie 14, 三楼 das Geschoss Nummer drei.",
+        "Achtung beim Stockwerk: In China zählt schon das Erdgeschoss als 一楼 (yī lóu). 三楼 ist also das dritte Geschoss von unten, auf Deutsch der zweite Stock.",
+        "Gefragt wird mit 几: 你坐几路？ Mit welcher Linie fährst du? 你家在几楼？ In welchem Stock wohnt ihr?"
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 路",
+          "de": "Linie …"
+        },
+        {
+          "form": "Zahl + 楼",
+          "de": "Geschoss …; 一楼 (yī lóu) ist das Erdgeschoss"
+        },
+        {
+          "form": "几路？ / 几楼？",
+          "de": "welche Linie? / welcher Stock?"
+        }
+      ],
+      "examples": [
+        "h2-l03-s13",
+        "h2-l03-s14",
+        "h2-l03-s15"
+      ],
+      "pitfalls": [
+        "Für den deutschen Stock eins abziehen: 五楼 ist bei uns der vierte Stock.",
+        "Als Nummer behält 一 seinen 1. Ton: 一楼 (yī lóu), nicht yì lóu."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g07",
+      "level": 2,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Peking denkt in Himmelsrichtungen",
+      "summary": "Wer in Peking nach dem Weg fragt, hört oft 往东走 (wǎng dōng zǒu) „nach Osten gehen“ statt „nach links“.",
+      "explain": [
+        "Die Straßen in Peking sind wie ein Schachbrett angelegt: Fast alle großen Straßen laufen von Norden nach Süden oder von Osten nach Westen. Eine Zeitung schrieb dazu, jede Kreuzung sei ein Kompass. Deshalb beschreiben viele Pekinger Wege lieber mit Himmelsrichtungen als mit links und rechts.",
+        "Die Richtungen stecken auch in Namen: Die U-Bahn hält an 天安门东 (tiān ān mén dōng) und 天安门西 (tiān ān mén xī). Die Ausgänge der U-Bahn tragen Buchstaben, und A liegt oft im Nordwesten.",
+        "Wer sich gar nicht mehr auskennt, sagt scherzhaft 找不着北 (zhǎo bu zháo běi): „Ich finde den Norden nicht.“"
+      ],
+      "patterns": [
+        {
+          "form": "东 (dōng), 南 (nán), 西 (xī), 北 (běi)",
+          "de": "Osten, Süden, Westen, Norden"
+        },
+        {
+          "form": "往东走 (wǎng dōng zǒu)",
+          "de": "nach Osten gehen"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Das 北 kennst du schon: 北京 heißt wörtlich „nördliche Hauptstadt“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g08",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 94",
+      "title": "Für jemanden: 给我打电话",
+      "summary": "给 + Person vor dem Verb sagt, für wen oder an wen etwas geschieht: 给我打电话 ruf mich an, 给你开门 dir die Tür aufmachen.",
+      "explain": [
+        "Bisher war 给 ein Verb: 给我一个苹果 „gib mir einen Apfel“. Vor einem anderen Verb sagt 给 + Person, für wen oder an wen etwas geschieht: 我给你开门。 Ich mache dir die Tür auf.",
+        "Typisch sind 给 … 打电话 „jemanden anrufen“, 给 … 买 „für jemanden kaufen“ und 给 … 做饭 „für jemanden kochen“. Im Deutschen steht dafür oft „für“ oder ein „dir, ihm“.",
+        "给 + Person steht nach dem Subjekt und vor dem Verb: 保罗给孩子们做饭。 Paul kocht für die Kinder."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 给 + Person + Verb (+ Objekt)",
+          "de": "für jemanden / jemandem etwas tun"
+        },
+        {
+          "form": "给 + Person + 打电话",
+          "de": "jemanden anrufen"
+        }
+      ],
+      "examples": [
+        "h2-l04-s01",
+        "h2-l04-s02",
+        "h2-l04-s03"
+      ],
+      "pitfalls": [
+        "„Ich rufe dich an“ heißt 我给你打电话, nicht 我打电话你."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g09",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 119, 104",
+      "title": "Her oder hin: 进来, 出去",
+      "summary": "来 nach dem Verb heißt „her, zum Sprecher“, 去 „hin, weg vom Sprecher“: 进来 hereinkommen, 进去 hineingehen, 出来 herauskommen, 出去 hinausgehen.",
+      "explain": [
+        "Wie bei „herein“ und „hinein“ zählt, wo der Sprecher ist. Wer drinnen ist, ruft: 进来吧！ Komm rein! Wer draußen bleibt, sagt: 你进去吧。 Geh du rein.",
+        "Ebenso 出来 und 出去: Wer draußen wartet, sagt 你出来一下。 Komm mal kurz raus. Wer drinnen sitzt, sagt 我们出去吃饭吧。 Lass uns auswärts essen gehen.",
+        "In diesen Wörtern sind 来 und 去 meist leicht gesprochen: jìnlai, chūqu."
+      ],
+      "patterns": [
+        {
+          "form": "进来 / 出来",
+          "de": "herein- / herauskommen (zum Sprecher hin)"
+        },
+        {
+          "form": "进去 / 出去",
+          "de": "hinein- / hinausgehen (vom Sprecher weg)"
+        }
+      ],
+      "examples": [
+        "h2-l04-s13",
+        "h2-l04-s14",
+        "h2-l04-s15"
+      ],
+      "pitfalls": [
+        "„Komm rein“ ist immer 进来, „Geh rein“ immer 进去: Es kommt darauf an, wo du gerade bist."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}
