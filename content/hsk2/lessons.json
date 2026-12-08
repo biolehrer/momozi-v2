@@ -3366,6 +3366,16 @@
           }
         },
         {
+          "id": "h2-cv04",
+          "title": "In der Apotheke",
+          "goal": "Du spielst Lena und erklärst dem Apotheker, was Haoran fehlt.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l16",
           "title": "Bleib im Bett!",
           "goal": "Du kannst jemandem raten, was er tun und lassen soll.",
@@ -3578,6 +3588,26 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-pc04",
+          "title": "Heißes Wasser",
+          "goal": "Du hörst, was Haoran fehlt und was alle ihm raten, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-st04",
+          "title": "Haoran bleibt im Bett",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"

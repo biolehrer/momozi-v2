@@ -1066,6 +1066,353 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-cv04",
+      "title": "In der Apotheke",
+      "scene": "Haoran ist krank. Lena holt in der Apotheke etwas für ihn. Der Apotheker fragt nach.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiansheng": {
+          "name": "先生",
+          "de": "Apotheker",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv04-01",
+          "who": "xiansheng",
+          "zh": "你好！你要买什么药？",
+          "words": [
+            "你好|ni3 hao3",
+            "你|ni3",
+            "要|yao4",
+            "买|mai3",
+            "什么|shen2 me5",
+            "药|yao4"
+          ],
+          "spoken": "ni2 hao3 ! ni3/yao4/mai3/shen2 me5/yao4 ?",
+          "de": "Guten Tag! Was für ein Medikament möchten Sie?",
+          "lit": "Hallo! Was für eine Medizin willst du kaufen?"
+        },
+        {
+          "id": "h2-cv04-02",
+          "who": "lena",
+          "zh": "我的朋友感冒了，头疼，眼睛也疼。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "朋友|peng2 you5",
+            "感冒|gan3 mao4",
+            "了|le5",
+            "头|tou2",
+            "疼|teng2",
+            "眼睛|yan3 jing5",
+            "也|ye3",
+            "疼|teng2"
+          ],
+          "spoken": "wo3/de5/peng2 you5/gan3 mao4/le5 , tou2/teng2 , yan3 jing5/ye3/teng2 .",
+          "de": "Ein Freund von mir ist erkältet. Er hat Kopfschmerzen, und die Augen tun ihm auch weh.",
+          "lit": "Mein Freund ist erkältet, Kopf tut weh, Augen tun auch weh.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我感冒了，头疼，眼睛也疼。",
+                "words": [
+                  "我|wo3",
+                  "感冒|gan3 mao4",
+                  "了|le5",
+                  "头|tou2",
+                  "疼|teng2",
+                  "眼睛|yan3 jing5",
+                  "也|ye3",
+                  "疼|teng2"
+                ],
+                "spoken": "wo2/gan3 mao4/le5 , tou2/teng2 , yan3 jing5/ye3/teng2 .",
+                "de": "Ich bin erkältet, habe Kopfschmerzen, und die Augen tun mir weh.",
+                "why": "Nicht du bist krank, sondern Haoran: Du holst die Medizin für ihn."
+              },
+              {
+                "zh": "我的朋友感冒了，他想喝热水。",
+                "words": [
+                  "我|wo3",
+                  "的|de5",
+                  "朋友|peng2 you5",
+                  "感冒|gan3 mao4",
+                  "了|le5",
+                  "他|ta1",
+                  "想|xiang3",
+                  "喝|he1",
+                  "热|re4",
+                  "水|shui3"
+                ],
+                "spoken": "wo3/de5/peng2 you5/gan3 mao4/le5 , ta1/xiang3/he1/re4/shui3 .",
+                "de": "Mein Freund ist erkältet, er möchte heißes Wasser trinken.",
+                "why": "Heißes Wasser bekommst du nicht in der Apotheke. Der Apotheker fragt, was du brauchst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv04-03",
+          "who": "xiansheng",
+          "zh": "他已经吃药了吗？",
+          "words": [
+            "他|ta1",
+            "已经|yi3 jing1",
+            "吃|chi1",
+            "药|yao4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "ta1/yi3 jing1/chi1/yao4/le5/ma5 ?",
+          "de": "Hat er schon etwas eingenommen?",
+          "lit": "Hat er schon Medizin gegessen?",
+          "note": "Medikamente „isst“ man auf Chinesisch: 吃药."
+        },
+        {
+          "id": "h2-cv04-04",
+          "who": "lena",
+          "zh": "还没吃呢。",
+          "words": [
+            "还|hai2",
+            "没|mei2",
+            "吃|chi1",
+            "呢|ne5"
+          ],
+          "spoken": "hai2/mei2/chi1/ne5 .",
+          "de": "Nein, noch nicht.",
+          "lit": "Noch nicht gegessen.",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv04-04b",
+                "zh": "没有，还没吃。",
+                "words": [
+                  "没有|mei2 you3",
+                  "还|hai2",
+                  "没|mei2",
+                  "吃|chi1"
+                ],
+                "spoken": "mei2 you3 , hai2/mei2/chi1 .",
+                "de": "Nein, noch nicht.",
+                "lit": "Nein, noch nicht gegessen."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "已经吃饭了。",
+                "words": [
+                  "已经|yi3 jing1",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "了|le5"
+                ],
+                "spoken": "yi3 jing1/chi1/fan4/le5 .",
+                "de": "Er hat schon gegessen.",
+                "why": "Er fragt nach Medizin, nicht nach dem Essen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv04-05",
+          "who": "xiansheng",
+          "zh": "他工作很忙吧？",
+          "words": [
+            "他|ta1",
+            "工作|gong1 zuo4",
+            "很|hen3",
+            "忙|mang2",
+            "吧|ba5"
+          ],
+          "spoken": "ta1/gong1 zuo4/hen3/mang2/ba5 ?",
+          "de": "Er arbeitet sicher viel, oder?",
+          "lit": "Seine Arbeit ist sehr stressig, nicht wahr?"
+        },
+        {
+          "id": "h2-cv04-06",
+          "who": "lena",
+          "zh": "对，他每天晚上十点下班。",
+          "words": [
+            "对|dui4",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "十|shi2",
+            "点|dian3",
+            "下班|xia4 ban1"
+          ],
+          "spoken": "dui4 , ta1/mei3/tian1/wan3 shang5/shi2/dian3/xia4 ban1 .",
+          "de": "Ja, er hat jeden Abend um zehn Feierabend.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，他每天早上六点跑步。",
+                "words": [
+                  "对|dui4",
+                  "他|ta1",
+                  "每|mei3",
+                  "天|tian1",
+                  "早上|zao3 shang5",
+                  "六|liu4",
+                  "点|dian3",
+                  "跑步|pao3 bu4"
+                ],
+                "spoken": "dui4 , ta1/mei3/tian1/zao3 shang5/liu4/dian2/pao3 bu4 .",
+                "de": "Ja, er läuft jeden Morgen um sechs.",
+                "why": "Der Apotheker fragt nach der Arbeit, nicht nach Sport."
+              },
+              {
+                "zh": "不，他不工作。",
+                "words": [
+                  "不|bu4",
+                  "他|ta1",
+                  "不|bu4",
+                  "工作|gong1 zuo4"
+                ],
+                "spoken": "bu4 , ta1/bu4/gong1 zuo4 .",
+                "de": "Nein, er arbeitet nicht.",
+                "why": "Haoran arbeitet in einer Firma."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv04-07",
+          "who": "xiansheng",
+          "zh": "他可能太累了。这是感冒药，早上和晚上都要吃。",
+          "words": [
+            "他|ta1",
+            "可能|ke3 neng2",
+            "太|tai4",
+            "累|lei4",
+            "了|le5",
+            "这|zhe4",
+            "是|shi4",
+            "感冒|gan3 mao4",
+            "药|yao4",
+            "早上|zao3 shang5",
+            "和|he2",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "要|yao4",
+            "吃|chi1"
+          ],
+          "spoken": "ta1/ke3 neng2/tai4/lei4/le5 . zhe4/shi4/gan3 mao4/yao4 , zao3 shang5/he2/wan3 shang5/dou1/yao4/chi1 .",
+          "de": "Vielleicht ist er zu müde. Das ist ein Mittel gegen Erkältung, er muss es morgens und abends nehmen.",
+          "lit": "Er ist vielleicht zu müde. Das ist Erkältungsmedizin, morgens und abends muss (er sie) essen."
+        },
+        {
+          "id": "h2-cv04-08",
+          "who": "lena",
+          "zh": "好，谢谢您！",
+          "words": [
+            "好|hao3",
+            "谢谢|xie4 xie5",
+            "您|nin2"
+          ],
+          "spoken": "hao3 , xie4 xie5/nin2 !",
+          "de": "Gut, vielen Dank!",
+          "lit": "Gut, danke Ihnen!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我早上吃，晚上也吃。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "早上|zao3 shang5",
+                  "吃|chi1",
+                  "晚上|wan3 shang5",
+                  "也|ye3",
+                  "吃|chi1"
+                ],
+                "spoken": "hao3 , wo2/zao3 shang5/chi1 , wan3 shang5/ye3/chi1 .",
+                "de": "Gut, ich nehme es morgens und abends.",
+                "why": "Das Mittel ist für Haoran, nicht für dich."
+              },
+              {
+                "zh": "不客气！",
+                "words": [
+                  "不客气|bu2 ke4 qi5"
+                ],
+                "spoken": "bu2 ke4 qi5 !",
+                "de": "Gern geschehen!",
+                "why": "Er hat dir geholfen: Du bedankst dich, nicht er."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Für wen kauft Lena Medizin?",
+          "options": [
+            "für einen Freund",
+            "für sich selbst",
+            "für ihre Mutter"
+          ],
+          "answer": 0,
+          "at": "h2-cv04-02"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv04-03",
+          "gap": 1,
+          "wrong": [
+            "正在|zheng4 zai4",
+            "经常|jing1 chang2"
+          ]
+        },
+        {
+          "q": "Was meint der Apotheker?",
+          "options": [
+            "Haoran ist vielleicht zu müde.",
+            "Haoran muss ins Krankenhaus.",
+            "Haoran soll mehr Sport machen."
+          ],
+          "answer": 0,
+          "at": "h2-cv04-07"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv04-01",
+            "h2-cv04-03",
+            "h2-cv04-05",
+            "h2-cv04-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv04-05",
+            "h2-cv04-06",
+            "h2-cv04-07"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "药|yao4",
+            "头|tou2",
+            "眼睛|yan3 jing5",
+            "累|lei4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
