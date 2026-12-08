@@ -69,4 +69,8 @@ describe('Pause', () => {
     expect(speakingAllowed({ ...on, pausedUntil: pauseUntil(now) }, now + 60_000)).toBe(false)
     expect(speakingAllowed({ ...on, pausedUntil: pauseUntil(now) }, pauseUntil(now))).toBe(true)
   })
+  it('ging das Mikrofon zuletzt nicht (gesperrt, keins da), kommen keine Sprechübungen', () => {
+    expect(speakingAllowed({ supported: true, pausedUntil: 0, micFailed: true }, now)).toBe(false)
+    expect(speakingAllowed({ supported: true, pausedUntil: 0, micFailed: false }, now)).toBe(true)
+  })
 })

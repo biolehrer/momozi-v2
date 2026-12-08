@@ -2,7 +2,7 @@
 // sitzen) und Lernprotokoll – alles in IndexedDB (lib/db.ts). Die Rechenlogik steht in progress.ts und memory.ts.
 // Dazu das Sprungziel: die Einheit, zu der man zuletzt vorgesprungen ist (lib/path/placement.ts), und beim Abschlusstest
 // (lib/exam.ts) der angefangene Versuch und die Aufgabensätze des letzten Versuchs, alles im Speicher „meta“.
-// Prototyp: Der Lernstand darf bei größeren Umbauten verloren gehen.
+// Der Lernstand hängt an den IDs der Lektionen, Knoten, Wörter und Sätze; sie bleiben darum stabil.
 import { partCount, type PathLesson, type PathNodeEntry } from './content'
 import { db, getMeta, plain } from './db'
 import type { ExamSets, ExamState } from './exam'

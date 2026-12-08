@@ -474,6 +474,44 @@ export interface GrammarFile {
 }
 
 /**
+ * Verweis auf eine Lektion in Lerntexten (Grammatik, Momos Hinweise): {lektion:<Grammatik-ID>} steht für die Nummer der
+ * Lektion, die den Punkt einführt. Feste Nummern würden still falsch, sobald eine Lektion eingeschoben wird.
+ */
+export const LESSON_REF = /\{lektion:([^{}\s]*)\}/g
+
+/** Nummer der Lektion, die den Grammatikpunkt `id` einführt (erste neue Lektion im Pfad mit diesem Punkt) */
+export function lessonOfGrammar(
+  path: readonly { kind: string; number: number; grammar?: readonly string[] }[],
+  id: string,
+): number | undefined {
+  return path.find((l) => l.kind === 'neu' && l.grammar?.includes(id))?.number
+}
+
+/**
+ * Verweise auf Lektionen (LESSON_REF) durch ihre Nummer ersetzen. Steht die Lektion (noch) nicht im Pfad, weil eine
+ * ungeprüfte Lektion davor den Pfad beendet, steht „…“ da; ohne Grammatikpunkt lässt die Inhaltsprüfung nichts durch.
+ */
+export function fillLessonRefs(text: string, path: Parameters<typeof lessonOfGrammar>[0]): string {
+  return text.replace(LESSON_REF, (_, id: string) => String(lessonOfGrammar(path, id) ?? '…'))
+}
+
+/** Grammatikpunkt mit eingesetzten Lektionsnummern in allen Texten (fillLessonRefs) */
+export function withLessonRefs<G extends Pick<GrammarPoint, 'title' | 'summary' | 'explain' | 'patterns' | 'pitfalls'>>(
+  g: G,
+  path: Parameters<typeof lessonOfGrammar>[0],
+): G {
+  const fill = (t: string) => fillLessonRefs(t, path)
+  return {
+    ...g,
+    title: fill(g.title),
+    summary: fill(g.summary),
+    explain: g.explain.map(fill),
+    patterns: g.patterns.map((p) => ({ ...p, form: fill(p.form), de: fill(p.de) })),
+    ...(g.pitfalls ? { pitfalls: g.pitfalls.map(fill) } : {}),
+  }
+}
+
+/**
  * Weitere Übungssätze zu einer Grammatikregel für „Üben“ → Grammatik: Lern- und Übungssätze späterer Teile und
  * Lektionen, die genau diese Regel üben. Sie kommen in eine Runde, sobald man sie im Lernpfad hatte (lib/grammar.ts).
  */

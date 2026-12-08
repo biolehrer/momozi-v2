@@ -344,8 +344,8 @@
   </div>
   <p class="foot muted small">
     Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen auf diesem Gerät.
-    Unter „Backup & Sync“ synchronisierst du sie mit deinen anderen Geräten oder sicherst sie als Datei. Im Prototyp kann der
-    Lernstand bei Updates verloren gehen. Zurücksetzen behält deine eigenen Decks.
+    Unter „Backup & Sync“ synchronisierst du sie mit deinen anderen Geräten oder sicherst sie als Datei. Bei Updates bleibt
+    der Lernstand erhalten. Zurücksetzen behält deine eigenen Decks.
   </p>
 
   <!-- Schalter zum Testen des Prototyps (Abschnitt „Experimentell“). Die Versuchsseite der Sprechprüfung

@@ -13,7 +13,7 @@ Momozì 2 führt deutsche Muttersprachler Schritt für Schritt durch die HSK-Stu
 - **Üben:** Zeichen mit Strichfolge schreiben und mit FSRS wiederholen, eigene Decks (auch als Link teilbar), Wortsuche; kurze Pfade durch Pinyin und Töne mit Silbentabelle; Grammatik nachschlagen und üben.
 - **Sprechen:** Ton und grober Laut werden direkt auf dem Gerät geprüft, ohne KI und ohne Netz.
 - **Aussprache:** eine einheitliche KI-Stimme, wahlweise Frau oder Mann, aus einer eigenen Audiodatenbank.
-- **Lernstand:** bleibt im Browser; auf Wunsch als Datei oder über einen kleinen, Ende-zu-Ende-verschlüsselten Dienst zwischen eigenen Geräten abgeglichen.
+- **Lernstand:** bleibt im Browser und bei Updates erhalten; auf Wunsch als Datei oder über einen kleinen, Ende-zu-Ende-verschlüsselten Dienst zwischen eigenen Geräten abgeglichen.
 - **Momo,** ein kleiner Roter Panda, erklärt Neues, wenn es zum ersten Mal drankommt.
 
 ## Entwickeln
@@ -40,6 +40,8 @@ npm run import-words   # Wortlisten aus Momozì übernehmen
 | `scripts/` | Inhalts- und Datenschutzprüfung, Import der Wortlisten, Messskripte für Sprechen und Töne |
 | `sync-worker/` | Abgleich-Dienst (Cloudflare Worker) |
 | `docs/` | Format der Lerninhalte, Figuren und Szenen |
+
+Der Lernstand liegt in IndexedDB (`src/lib/db.ts`) und bleibt bei Updates erhalten: Ändert sich der Aufbau der Datenbank, steigt `DB_VERSION`, und ein neuer Schritt im `upgrade`-Zweig überführt die vorhandenen Daten. Er hängt an den IDs von Lektionen, Knoten, Wörtern und Sätzen; die bleiben darum stabil.
 
 Schriftgrößen in neuen Stilen in `rem`, damit sie mit der einstellbaren Schriftgröße wachsen (`src/lib/text-size.ts`); `px` nur für Symbole und Zeichen in festen Flächen. Wo es bei großer Schrift eng wird, helfen `min(…rem, …px)` oder `:root[data-large-text]`.
 

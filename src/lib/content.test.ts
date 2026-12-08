@@ -3,6 +3,7 @@ import {
   AUSSPRACHE_ID,
   buildNodes,
   buildPath,
+  fillLessonRefs,
   insertKind,
   isNode,
   isReadingCard,
@@ -23,6 +24,7 @@ import {
   ZEICHEN_CHARS,
   ZEICHEN_WORDS,
   withAussprache,
+  withLessonRefs,
   withoutWriting,
   zeichenNodes,
   zeichenWords,
@@ -494,5 +496,48 @@ describe('Knoten „Aussprache“ vor Lektion 1', () => {
   it('ohne HSK 1 im Pfad kommt kein Knoten dazu', () => {
     const only2 = buildPath([files[0]])
     expect(withAussprache(only2, [])).toEqual([])
+  })
+})
+
+describe('Verweise auf Lektionen in Lerntexten', () => {
+  // Lektion 2 ist eine eingeschobene Länder-Lektion: Danach verschieben sich die Nummern
+  const path = [
+    { kind: 'neu', number: 1, grammar: ['g1'] },
+    { kind: 'neu', number: 2, grammar: [] },
+    { kind: 'neu', number: 3, grammar: ['g2', 'g3'] },
+    { kind: 'wiederholung', number: 4, grammar: ['g4'] },
+  ]
+
+  it('Nummer der Lektion, die den Punkt einführt', () => {
+    expect(fillLessonRefs('Mehr dazu in Lektion {lektion:g2}.', path)).toBe('Mehr dazu in Lektion 3.')
+    expect(fillLessonRefs('Lektion {lektion:g1} und {lektion:g3}', path)).toBe('Lektion 1 und 3')
+  })
+
+  it('ohne neue Lektion mit dem Punkt (Pfad endet vorher): „…“ statt einer falschen Zahl', () => {
+    expect(fillLessonRefs('in Lektion {lektion:g4}', path)).toBe('in Lektion …')
+    expect(fillLessonRefs('in Lektion {lektion:g9}', path)).toBe('in Lektion …')
+  })
+
+  it('Text ohne Verweis bleibt, wie er ist', () => {
+    expect(fillLessonRefs('Längere Ketten wie 我很好.', path)).toBe('Längere Ketten wie 我很好.')
+  })
+
+  it('alle Texte eines Grammatikpunkts', () => {
+    const g = {
+      title: 'T {lektion:g1}',
+      summary: 'S {lektion:g2}',
+      explain: ['E {lektion:g3}', 'ohne'],
+      patterns: [{ form: 'F {lektion:g1}', de: 'D {lektion:g2}' }],
+      pitfalls: ['P {lektion:g3}'],
+    }
+    expect(withLessonRefs(g, path)).toEqual({
+      title: 'T 1',
+      summary: 'S 3',
+      explain: ['E 3', 'ohne'],
+      patterns: [{ form: 'F 1', de: 'D 3' }],
+      pitfalls: ['P 3'],
+    })
+    const { pitfalls: _, ...without } = g
+    expect(withLessonRefs(without, path)).not.toHaveProperty('pitfalls')
   })
 })

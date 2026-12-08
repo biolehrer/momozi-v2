@@ -89,6 +89,8 @@
   /** Training einer ganzen Einheit: ihre neuen Lektionen */
   const unitLessons = isReview || isPlacement || isGrammar || isMastery || lesson || training ? [] : data.path.filter((l) => l.unitId === route.query.get('einheit') && l.kind === 'neu')
   const unitTraining = unitLessons.length ? { number: unitLessons[0].unitNumber, title: unitLessons[0].unitTitle } : undefined
+  /** Lektion oder Training gibt es nicht (mehr), etwa nach einem alten Link */
+  const missing = !lesson && !training && !unitTraining && !isReview && !isPlacement && !isGrammar && !isMastery
   /** Lektionen, die das Training übt */
   const trained = training ? trainingLessons(data.steps, training) : unitLessons
   /** Einstufungstest: Einheit, zu der man springen will, und was der Sprung von hier aus überspringt */
@@ -367,7 +369,10 @@
     next()
   }
 
-  /** Sprechübungen für den Rest der Runde streichen; steht gerade eine da, geht es gleich weiter */
+  /**
+   * Sprechübungen für den Rest der Runde streichen; steht gerade eine da, geht es gleich weiter (auch „Ohne Mikrofon
+   * weiter“: Die Übung zählt dann nicht, auch nicht als Schwäche)
+   */
   function dropSpeaking() {
     if (!session) return
     const speaking = shown?.ex.kind === 'speak'
@@ -525,20 +530,29 @@
    * gleich wieder. Grammatikkarten erklären Neues und zeigen es außer bei „Aus“ überall.
    */
   const pinyin = $derived(isMastery ? false : currentPinyin(missedWords(session?.first ?? {})))
+  /**
+   * Hier gibt es nichts zu üben: Lektion, Einheit, Regel oder Rolle gibt es nicht (mehr), oder die Runde ist leer. Dann
+   * ohne Fortschrittsbalken (eine leere Runde zählt als ganz geschafft) und ohne Zahnrad.
+   */
+  const unavailable = $derived(
+    missing || (isMastery && !masteryUnit) || (isPlacement && !goal) || (isGrammar && !ruleSrc) || (!!session && !shown && !finished && !placed && !masteryEnd),
+  )
   const explainPinyin = $derived(app.settings.pinyin !== 'aus')
-  const title = lesson
-    ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 ? (round === 'mix' ? ' · Wiederholung' : ` · Teil ${round + 1} von ${totalParts}`) : ''}`
-    : training
-      ? `Training: ${lessonRange(trained) || 'gemischt'}`
-      : unitTraining
-        ? `Training: Einheit ${unitTraining.number} · ${unitTraining.title}`
-        : isPlacement
-          ? 'Einstufungstest'
-          : masteryUnit
-            ? `Meisterprüfung: Einheit ${masteryUnit.number} · ${masteryUnit.title}`
-            : isGrammar
-            ? `${rule ? insertKind(rule.title).label : 'Grammatik'} üben${rule ? `: ${insertKind(rule.title).title}` : ''}`
-            : 'Wiederholen'
+  const title = missing
+    ? 'Lektion nicht gefunden'
+    : lesson
+      ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 ? (round === 'mix' ? ' · Wiederholung' : ` · Teil ${round + 1} von ${totalParts}`) : ''}`
+      : training
+        ? `Training: ${lessonRange(trained) || 'gemischt'}`
+        : unitTraining
+          ? `Training: Einheit ${unitTraining.number} · ${unitTraining.title}`
+          : isPlacement
+            ? 'Einstufungstest'
+            : masteryUnit
+              ? `Meisterprüfung: Einheit ${masteryUnit.number} · ${masteryUnit.title}`
+              : isGrammar
+                ? `${rule ? insertKind(rule.title).label : 'Grammatik'} üben${rule ? `: ${insertKind(rule.title).title}` : ''}`
+                : 'Wiederholen'
 
   /**
    * Momo erklärt Neues, wenn es zum ersten Mal drankommt (lib/momo/hints.ts): die erste Grammatikkarte, Lena, die erste
@@ -601,7 +615,7 @@
               : 'Lektion schließen'}
       onclick={close}><Icon name="close" /></button
     >
-    {#if finished || placed || masteryEnd || (isMastery && !masteryStarted)}
+    {#if finished || placed || masteryEnd || (isMastery && !masteryStarted) || unavailable}
       <div class="grow"></div>
     {:else}
       <div
@@ -673,7 +687,7 @@
         <p>Diese Regel gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zurück</button>
       </div>
-    {:else if !lesson && !training && !unitTraining && !isReview && !isPlacement && !isGrammar && !isMastery}
+    {:else if missing}
       <div class="empty">
         <p>Diese Lektion gibt es nicht (mehr).</p>
         <button class="btn primary" onclick={leave}>Zum Lernpfad</button>
@@ -729,7 +743,7 @@
           {:else if ex.kind === 'gap'}
             <Gap {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'speak'}
-            <SpeakWord key={ex.key} {pinyin} onnext={spoken} onpause={pauseSpeak} />
+            <SpeakWord key={ex.key} {pinyin} onnext={spoken} onpause={pauseSpeak} onskip={dropSpeaking} />
           {:else if ex.kind === 'type'}
             <TypeWord {ex} onresult={(c, d) => result(c, { typed: d.typed, note: d.alt ? 'tippen' : undefined })} />
           {:else if ex.kind === 'type-sentence'}
@@ -871,7 +885,9 @@
     <p>
       {isPlacement
         ? 'Der Test wird nicht gewertet, und du bleibst im Lernpfad, wo du bist.'
-        : 'Dein Fortschritt in dieser Runde geht verloren. Bereits abgeschlossene Lektionen bleiben erhalten.'}
+        : lesson && totalParts > 1
+          ? 'Dein Fortschritt in dieser Runde geht verloren. Bereits geschaffte Teile bleiben erhalten.'
+          : 'Dein Fortschritt in dieser Runde geht verloren. Was du vorher geschafft hast, bleibt erhalten.'}
     </p>
     <div class="actions">
       <button class="btn" onclick={leave}>Verlassen</button>

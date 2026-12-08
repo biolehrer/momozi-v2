@@ -47,6 +47,8 @@
 // Abschlusstests), {stufe} (HSK-Stufe des Abschlusstests, nennt die Seite).
 // Reine Rechenlogik ohne Svelte-Zustand.
 import type { Reviewed } from '../content.ts'
+
+export { lessonOfGrammar } from '../content.ts'
 import type { Exercise } from '../lesson/exercises.ts'
 import type { MomoPose } from './figure.ts'
 
@@ -132,13 +134,6 @@ export function fillText(text: string, fact: (name: string, arg?: string) => str
   return ok ? out : null
 }
 
-/** Nummer der Lektion, die den Grammatikpunkt `id` einführt (erste neue Lektion im Pfad mit diesem Punkt) */
-export function lessonOfGrammar(
-  path: readonly { kind: string; number: number; grammar?: readonly string[] }[],
-  id: string,
-): number | undefined {
-  return path.find((l) => l.kind === 'neu' && l.grammar?.includes(id))?.number
-}
 
 /** Wörter, über denen eine Übung Pinyin zeigt, wenn die Pinyin-Stufe es zulässt (Vorstellen und Erklären: immer) */
 export function shownWords(ex: Exercise, sentenceWords: (id: string) => readonly string[] | undefined): string[] {

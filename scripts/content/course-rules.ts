@@ -24,6 +24,7 @@
 //     Lernsätze, zählen nicht als neue Regel eines Teils und bleiben kurz (höchstens READING_EXPLAIN_MAX Absätze)
 //   - Pinyin über den chinesischen Stellen der Grammatiktexte (src/lib/zh-text.ts): Pinyin in Klammern passt zu den
 //     Zeichen; jede Stelle hat eindeutiges Pinyin, außer 儿 allein (gemeint ist das Zeichen als Endung)
+//   - Verweise auf Lektionen in Grammatiktexten nur als {lektion:<Grammatik-ID>}, keine festen Nummern
 import {
   BUILD_WORDS_MIN,
   EXTRA_KINDS,
@@ -31,6 +32,7 @@ import {
   insertKind,
   introducedSentencesOf,
   isReadingCard,
+  LESSON_REF,
   newWordsOf,
   NODE_KINDS,
   PART_LISTS,
@@ -777,6 +779,38 @@ function checkPartLists(L: Lesson): Problems {
 }
 
 /** Alle Lerninhalte des Pfads prüfen */
+/** alle Texte eines Grammatikpunkts mit ihrer Stelle (für Fehlermeldungen) */
+function grammarTexts(g: GrammarPoint): [string, unknown][] {
+  return [
+    ['title', g.title],
+    ['summary', g.summary],
+    ...(Array.isArray(g.explain) ? g.explain : []).map((t, i): [string, unknown] => [`explain[${i}]`, t]),
+    ...(Array.isArray(g.patterns) ? g.patterns : []).flatMap((pt, i): [string, unknown][] =>
+      isObj(pt) ? [[`patterns[${i}].form`, pt.form], [`patterns[${i}].de`, pt.de]] : [],
+    ),
+    ...(Array.isArray(g.pitfalls) ? g.pitfalls : []).map((t, i): [string, unknown] => [`pitfalls[${i}]`, t]),
+  ]
+}
+
+/**
+ * Verweise auf Lektionen: nur als {lektion:<Grammatik-ID>} mit einem Punkt, den eine Lektion einführt (`introduced`),
+ * keine festen Nummern („Lektion 6“) und keine anderen Platzhalter
+ */
+export function checkLessonRefs(texts: readonly [string, unknown][], introduced: (grammarId: string) => boolean): Problems {
+  const problems: Problems = []
+  for (const [label, text] of texts) {
+    if (typeof text !== 'string') continue
+    for (const m of text.matchAll(LESSON_REF))
+      if (!introduced(m[1])) problems.push(`${label}: ${m[0]} nennt keinen Grammatikpunkt, den eine Lektion einführt`)
+    const rest = text.replace(LESSON_REF, '')
+    if (/[{}]/.test(rest)) problems.push(`${label}: geschweifte Klammer ohne gültigen Platzhalter (erlaubt: {lektion:<Grammatik-ID>})`)
+    const fixed = rest.match(/Lektion(?:en)?\s+\d+/)
+    if (fixed)
+      problems.push(`${label}: feste Lektionsnummer „${fixed[0]}“; stattdessen {lektion:<Grammatik-ID>}, damit die Nummer stimmt, wenn Lektionen eingeschoben werden`)
+  }
+  return problems
+}
+
 export function checkCourse(input: CourseInput): CourseReport {
   const c = new Collector()
   const notes: string[] = []
@@ -913,15 +947,7 @@ export function checkCourse(input: CourseInput): CourseReport {
     return r
   }
   for (const [id, { g, file }] of grammar) {
-    const texts: [string, unknown][] = [
-      ['title', g.title],
-      ['summary', g.summary],
-      ...(Array.isArray(g.explain) ? g.explain : []).map((t, i): [string, unknown] => [`explain[${i}]`, t]),
-      ...(Array.isArray(g.patterns) ? g.patterns : []).flatMap((pt, i): [string, unknown][] =>
-        isObj(pt) ? [[`patterns[${i}].form`, pt.form], [`patterns[${i}].de`, pt.de]] : [],
-      ),
-      ...(Array.isArray(g.pitfalls) ? g.pitfalls : []).map((t, i): [string, unknown] => [`pitfalls[${i}]`, t]),
-    ]
+    const texts = grammarTexts(g)
     const reader = readerFor(typeof g.level === 'number' ? g.level : 1)
     for (const [label, text] of texts) {
       if (typeof text !== 'string') continue
@@ -1392,6 +1418,9 @@ export function checkCourse(input: CourseInput): CourseReport {
     else c.one(`${file} ${id}`, 'Satz wird in keiner Lektion eingeführt (sentences oder practice)')
   }
   for (const [id, { file }] of grammar) if (!grammarIntro.has(id)) c.one(`${file} ${id}`, 'Grammatikpunkt wird in keiner Lektion eingeführt')
+  // Verweise auf Lektionen in den Grammatiktexten nur als Platzhalter {lektion:<Grammatik-ID>} (LESSON_REF): Die Nummern
+  // verschieben sich, sobald eine Lektion eingeschoben wird, und feste Zahlen würden still falsch
+  for (const [id, { g, file }] of grammar) c.add(`${file} ${id}`, checkLessonRefs(grammarTexts(g), (x) => grammarIntro.has(x)))
 
   if (unreviewed) notes.push(`${unreviewed} Lektion${unreviewed === 1 ? '' : 'en'} ohne Prüfvermerk, ab ${firstUnreviewed} erscheint nichts in der App`)
   for (const lv of levels) {

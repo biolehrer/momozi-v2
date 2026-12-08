@@ -2,7 +2,8 @@
 // eigene Sprech-Einheit, nichts davon zählt als Fehler (nur still als Schwäche in der Lernkartei, damit die Wiederholung
 // schwierige Wörter wieder nachsprechen lässt): Sprechen darf man so oft man will, nach zwei Fehlversuchen kommt
 // als Ausweg „Trotzdem weiter“ dazu, und „Gerade nicht“ („Ich kann gerade nicht sprechen“) blendet Sprechübungen eine
-// Weile aus (Bus, Bahn, Büro). Einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht.
+// Weile aus (Bus, Bahn, Büro). Einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht. Geht das Mikrofon nicht
+// (gesperrt, keins da), lässt sich die Übung überspringen, und bis zur nächsten gelungenen Aufnahme kommen keine mehr.
 // Geprüft wird auf dem Gerät (lib/speech/word-check.ts, Urteil lessonOk). Reine Rechenlogik ohne Svelte-Zustand.
 import type { Rng } from '../rng.ts'
 import { tonesOfKey } from '../speech/word-check.ts'
@@ -63,9 +64,11 @@ export interface SpeakState {
   supported: boolean
   /** Pause bis (ms seit 1970), 0 ohne Pause */
   pausedUntil: number
+  /** das Mikrofon ging beim letzten Versuch nicht (gesperrt, keins gefunden, Fehler) */
+  micFailed?: boolean
 }
 
 /** Kommen gerade Sprechübungen? */
 export function speakingAllowed(s: SpeakState, now: number): boolean {
-  return s.supported && s.pausedUntil <= now
+  return s.supported && !s.micFailed && s.pausedUntil <= now
 }

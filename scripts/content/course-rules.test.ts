@@ -343,6 +343,21 @@ describe('checkCourse', () => {
     expectProblem(c, '„我“ gesprochen mit Ton 2')
   })
 
+  it('Verweise auf Lektionen in Grammatiktexten nur als Platzhalter', () => {
+    let c = course()
+    c.grammar.grammar[0].explain = ['Mehr dazu in Lektion {lektion:h1-g01}.']
+    expect(run(c).problems.join('\n')).not.toContain('Lektion')
+    c = course()
+    c.grammar.grammar[0].explain = ['Verneint wird in Lektion 2.']
+    expectProblem(c, 'explain[0]: feste Lektionsnummer „Lektion 2“')
+    c = course()
+    c.grammar.grammar[0].summary = 'Siehe Lektion {lektion:h1-g99}.'
+    expectProblem(c, 'summary: {lektion:h1-g99} nennt keinen Grammatikpunkt, den eine Lektion einführt')
+    c = course()
+    c.grammar.grammar[0].summary = 'Siehe {lektion}.'
+    expectProblem(c, 'summary: geschweifte Klammer ohne gültigen Platzhalter')
+  })
+
   it('jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt', () => {
     let c = course()
     lesson(c, 1).practice = ['s3']

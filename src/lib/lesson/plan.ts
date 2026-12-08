@@ -176,6 +176,22 @@ function wordChoice(key: string, mode: 'zh-de' | 'de-zh' | 'audio-zh', ctx: Plan
   return { kind: 'word-choice', key, mode: m, options: wordOptions(key, ctx.wordPool, ctx.word, WORD_OPTIONS, ctx.rng, m, ctx.isKnown) }
 }
 
+/** so viele Antworten hat eine Wortabfrage gleich nach der Vorstellung mindestens (introChoice) */
+const INTRO_OPTIONS_MIN = 3
+
+/**
+ * Wortabfrage gleich nach der Vorstellung (planLesson): Ablenker nur aus Wörtern, die man schon kennt oder in diesem
+ * Teil gerade gesehen hat (`seen`), nie aus Wörtern des Teils, deren Karte erst noch kommt (`ahead`): Sonst sieht man
+ * ein Wort als falsche Antwort, kurz bevor man es lernt. Lieber drei Antworten als vier; erst wenn auch die nicht
+ * zusammenkommen (der allererste Teil), helfen weitere Wörter aus dem Vorrat aus.
+ */
+function introChoice(key: string, mode: 'zh-de' | 'de-zh' | 'audio-zh', ctx: PlanContext, seen: ReadonlySet<string>, ahead: ReadonlySet<string>): Exercise {
+  const pool = ctx.wordPool.filter((k) => !ahead.has(k))
+  const familiar = pool.filter((k) => seen.has(k) || !!ctx.isKnown?.(k))
+  const ex = wordChoice(key, mode, { ...ctx, wordPool: familiar })
+  return ex.kind === 'word-choice' && ex.options.length >= INTRO_OPTIONS_MIN ? ex : wordChoice(key, mode, { ...ctx, wordPool: pool })
+}
+
 /** Paare: bis zu PAIRS_MAX Wörter ohne gemeinsame Bedeutung (sonst wären zwei Zuordnungen richtig) */
 function pairsOf(keys: readonly string[], ctx: PlanContext): Exercise | null {
   const chosen: Word[] = []
@@ -736,17 +752,20 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
   const intro: Exercise[] = []
   const words = newWordsOf(part).filter((k) => ctx.word(k))
 
-  // 1. Wörter in Gruppen: erst vorstellen, dann gleich abfragen (Namen nur vorstellen)
+  // 1. Wörter in Gruppen: erst vorstellen, dann gleich abfragen (Namen nur vorstellen), mit Ablenkern aus Bekanntem
+  //    und schon Gezeigtem (introChoice)
   const modeOf = new Map<string, number>()
   for (let g = 0; g < words.length; g += GROUP) {
     const group = words.slice(g, g + GROUP)
+    const seen = new Set(words.slice(0, g + GROUP))
+    const ahead = new Set(words.slice(g + GROUP))
     for (const k of group) intro.push({ kind: 'word-intro', key: k })
     shuffle(
       group.filter((k) => !ctx.isName(k)),
       ctx.rng,
     ).forEach((k, i) => {
       modeOf.set(k, g + i)
-      intro.push(wordChoice(k, WORD_MODES[(g + i) % WORD_MODES.length], ctx))
+      intro.push(introChoice(k, WORD_MODES[(g + i) % WORD_MODES.length], ctx, seen, ahead))
     })
   }
   // 2. Paare mit den neuen Wörtern (bei wenigen neuen mit bekannten aufgefüllt)
