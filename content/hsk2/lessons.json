@@ -1193,7 +1193,7 @@
             },
             {
               "s": "h2-l06-s19",
-              "gap": 3,
+              "gap": 5,
               "wrong": [
                 "个|ge4",
                 "本|ben3"
@@ -1421,7 +1421,7 @@
             },
             {
               "s": "h2-l07-s23",
-              "gap": 2,
+              "gap": 3,
               "wrong": [
                 "在|zai4",
                 "吗|ma5"
@@ -1887,6 +1887,885 @@
                 "h2-l08-s16",
                 "h2-l08-s26",
                 "h2-l08-s31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h2-u03",
+      "title": "Sport und Hobbys",
+      "icon": "ball",
+      "goal": "Du lernst, von Sport und Hobbys zu erzählen und zu sagen, wie oft du etwas machst und wie gut oder schnell jemand etwas kann.",
+      "lessons": [
+        {
+          "id": "h2-l09",
+          "title": "Was ist dein Hobby?",
+          "goal": "Du kannst von deinen Hobbys erzählen und sagen, was dir am meisten gefällt.",
+          "scene": "Nach Haorans Basketballspiel erzählen seine Kollegen von ihren Hobbys.",
+          "kind": "neu",
+          "words": [
+            "爱好|ai4 hao4",
+            "运动|yun4 dong4",
+            "有意思|you3 yi4 si5",
+            "篮球|lan2 qiu2",
+            "足球|zu2 qiu2",
+            "打|da3",
+            "踢|ti1",
+            "球|qiu2",
+            "最|zui4"
+          ],
+          "grammar": [
+            "h2-g21",
+            "h2-g22"
+          ],
+          "sentences": [
+            "h2-l09-s01",
+            "h2-l09-s02",
+            "h2-l09-s03",
+            "h2-l09-s08",
+            "h2-l09-s09",
+            "h2-l09-s10",
+            "h2-l09-s11",
+            "h2-l09-s15",
+            "h2-l09-s16",
+            "h2-l09-s17",
+            "h2-l09-s20",
+            "h2-l09-s21",
+            "h2-l09-s22",
+            "h2-l09-s23",
+            "h2-l09-s26",
+            "h2-l09-s27"
+          ],
+          "practice": [
+            "h2-l09-s04",
+            "h2-l09-s05",
+            "h2-l09-s06",
+            "h2-l09-s07",
+            "h2-l09-s12",
+            "h2-l09-s13",
+            "h2-l09-s14",
+            "h2-l09-s18",
+            "h2-l09-s19",
+            "h2-l09-s24",
+            "h2-l09-s25",
+            "h2-l09-s28",
+            "h2-l09-s29"
+          ],
+          "review": [],
+          "variants": [
+            "h2-l09-v01",
+            "h2-l09-v02",
+            "h2-l09-v03",
+            "h2-l09-v04",
+            "h2-l09-v05",
+            "h2-l09-v06",
+            "h2-l09-v07",
+            "h2-l09-v08",
+            "h2-l09-v09",
+            "h2-l09-v10"
+          ],
+          "write": [
+            "打|da3",
+            "足球|zu2 qiu2",
+            "踢|ti1"
+          ],
+          "drills": [
+            {
+              "s": "h2-l09-s08",
+              "gap": 2,
+              "wrong": [
+                "踢|ti1",
+                "开|kai1"
+              ]
+            },
+            {
+              "s": "h2-l09-s09",
+              "gap": 2,
+              "wrong": [
+                "开|kai1",
+                "唱|chang4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "爱好|ai4 hao4",
+                "运动|yun4 dong4",
+                "有意思|you3 yi4 si5"
+              ],
+              "sentences": [
+                "h2-l09-s01",
+                "h2-l09-s02",
+                "h2-l09-s03"
+              ],
+              "practice": [
+                "h2-l09-s04",
+                "h2-l09-s05",
+                "h2-l09-s06",
+                "h2-l09-s07"
+              ],
+              "variants": [
+                "h2-l09-v01",
+                "h2-l09-v02",
+                "h2-l09-v03"
+              ]
+            },
+            {
+              "words": [
+                "篮球|lan2 qiu2",
+                "足球|zu2 qiu2",
+                "打|da3",
+                "踢|ti1"
+              ],
+              "grammar": [
+                "h2-g21"
+              ],
+              "sentences": [
+                "h2-l09-s08",
+                "h2-l09-s09",
+                "h2-l09-s10",
+                "h2-l09-s11"
+              ],
+              "practice": [
+                "h2-l09-s12",
+                "h2-l09-s13",
+                "h2-l09-s14"
+              ]
+            },
+            {
+              "words": [
+                "球|qiu2"
+              ],
+              "sentences": [
+                "h2-l09-s15",
+                "h2-l09-s16",
+                "h2-l09-s17"
+              ],
+              "practice": [
+                "h2-l09-s18",
+                "h2-l09-s19"
+              ],
+              "variants": [
+                "h2-l09-v04",
+                "h2-l09-v05",
+                "h2-l09-v06"
+              ]
+            },
+            {
+              "words": [
+                "最|zui4"
+              ],
+              "grammar": [
+                "h2-g22"
+              ],
+              "sentences": [
+                "h2-l09-s20",
+                "h2-l09-s21",
+                "h2-l09-s22",
+                "h2-l09-s23"
+              ],
+              "practice": [
+                "h2-l09-s24",
+                "h2-l09-s25"
+              ],
+              "variants": [
+                "h2-l09-v07",
+                "h2-l09-v08"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l09-s26",
+                "h2-l09-s27"
+              ],
+              "practice": [
+                "h2-l09-s28",
+                "h2-l09-s29"
+              ],
+              "variants": [
+                "h2-l09-v09",
+                "h2-l09-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l10",
+          "title": "Jeden Morgen laufen",
+          "goal": "Du kannst sagen, wie oft du etwas machst und mit wem.",
+          "scene": "Paul läuft jeden Morgen. Lena fragt, ob sie mitkommen darf.",
+          "kind": "neu",
+          "words": [
+            "跑步|pao3 bu4",
+            "跑|pao3",
+            "经常|jing1 chang2",
+            "有时|you3 shi2",
+            "没意思|mei2 yi4 si5",
+            "跟|gen1"
+          ],
+          "grammar": [
+            "h2-g23",
+            "h2-g24"
+          ],
+          "sentences": [
+            "h2-l10-s01",
+            "h2-l10-s02",
+            "h2-l10-s03",
+            "h2-l10-s07",
+            "h2-l10-s08",
+            "h2-l10-s09",
+            "h2-l10-s13",
+            "h2-l10-s14",
+            "h2-l10-s15",
+            "h2-l10-s18",
+            "h2-l10-s19",
+            "h2-l10-s20",
+            "h2-l10-s24",
+            "h2-l10-s25"
+          ],
+          "practice": [
+            "h2-l10-s04",
+            "h2-l10-s05",
+            "h2-l10-s06",
+            "h2-l10-s10",
+            "h2-l10-s11",
+            "h2-l10-s12",
+            "h2-l10-s16",
+            "h2-l10-s17",
+            "h2-l10-s21",
+            "h2-l10-s22",
+            "h2-l10-s23",
+            "h2-l10-s26",
+            "h2-l10-s27"
+          ],
+          "review": [
+            "h2-l09-s20",
+            "h2-l09-s08"
+          ],
+          "variants": [
+            "h2-l10-v01",
+            "h2-l10-v02",
+            "h2-l10-v03",
+            "h2-l10-v04",
+            "h2-l10-v05",
+            "h2-l10-v06",
+            "h2-l10-v07",
+            "h2-l10-v08"
+          ],
+          "write": [
+            "跑|pao3",
+            "跟|gen1"
+          ],
+          "drills": [
+            {
+              "s": "h2-l10-s07",
+              "gap": 1,
+              "wrong": [
+                "很|hen3",
+                "太|tai4"
+              ]
+            },
+            {
+              "s": "h2-l10-s18",
+              "gap": 2,
+              "wrong": [
+                "在|zai4",
+                "是|shi4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "跑步|pao3 bu4",
+                "跑|pao3"
+              ],
+              "sentences": [
+                "h2-l10-s01",
+                "h2-l10-s02",
+                "h2-l10-s03"
+              ],
+              "practice": [
+                "h2-l10-s04",
+                "h2-l10-s05",
+                "h2-l10-s06"
+              ],
+              "variants": [
+                "h2-l10-v01",
+                "h2-l10-v02"
+              ]
+            },
+            {
+              "words": [
+                "经常|jing1 chang2",
+                "有时|you3 shi2"
+              ],
+              "grammar": [
+                "h2-g23"
+              ],
+              "sentences": [
+                "h2-l10-s07",
+                "h2-l10-s08",
+                "h2-l10-s09"
+              ],
+              "practice": [
+                "h2-l10-s10",
+                "h2-l10-s11",
+                "h2-l10-s12"
+              ],
+              "variants": [
+                "h2-l10-v03",
+                "h2-l10-v04"
+              ]
+            },
+            {
+              "words": [
+                "没意思|mei2 yi4 si5"
+              ],
+              "sentences": [
+                "h2-l10-s13",
+                "h2-l10-s14",
+                "h2-l10-s15"
+              ],
+              "practice": [
+                "h2-l10-s16",
+                "h2-l10-s17"
+              ],
+              "variants": [
+                "h2-l10-v05"
+              ]
+            },
+            {
+              "words": [
+                "跟|gen1"
+              ],
+              "grammar": [
+                "h2-g24"
+              ],
+              "sentences": [
+                "h2-l10-s18",
+                "h2-l10-s19",
+                "h2-l10-s20"
+              ],
+              "practice": [
+                "h2-l10-s21",
+                "h2-l10-s22",
+                "h2-l10-s23"
+              ],
+              "variants": [
+                "h2-l10-v06",
+                "h2-l10-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l10-s24",
+                "h2-l10-s25"
+              ],
+              "practice": [
+                "h2-l10-s26",
+                "h2-l10-s27"
+              ],
+              "review": [
+                "h2-l09-s20",
+                "h2-l09-s08"
+              ],
+              "variants": [
+                "h2-l10-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr03",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Was ist dein Hobby?“ und „Jeden Morgen laufen“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l11",
+          "title": "Schneller als ich",
+          "goal": "Du kannst sagen, wie gut oder schnell jemand etwas tut, und Leute vergleichen.",
+          "scene": "Im Schwimmbad der Uni schwimmt Xinyi viel schneller als Lena.",
+          "kind": "neu",
+          "words": [
+            "游泳|you2 yong3",
+            "游|you2",
+            "快|kuai4",
+            "得|de5"
+          ],
+          "grammar": [
+            "h2-g25",
+            "h2-g26"
+          ],
+          "sentences": [
+            "h2-l11-s01",
+            "h2-l11-s02",
+            "h2-l11-s03",
+            "h2-l11-s08",
+            "h2-l11-s09",
+            "h2-l11-s10",
+            "h2-l11-s15",
+            "h2-l11-s16",
+            "h2-l11-s20",
+            "h2-l11-s21",
+            "h2-l11-s22",
+            "h2-l11-s25",
+            "h2-l11-s26"
+          ],
+          "practice": [
+            "h2-l11-s04",
+            "h2-l11-s05",
+            "h2-l11-s06",
+            "h2-l11-s07",
+            "h2-l11-s11",
+            "h2-l11-s12",
+            "h2-l11-s13",
+            "h2-l11-s14",
+            "h2-l11-s17",
+            "h2-l11-s18",
+            "h2-l11-s19",
+            "h2-l11-s23",
+            "h2-l11-s24",
+            "h2-l11-s27",
+            "h2-l11-s28"
+          ],
+          "review": [
+            "h2-l10-s07",
+            "h2-l10-s18"
+          ],
+          "variants": [
+            "h2-l11-v01",
+            "h2-l11-v02",
+            "h2-l11-v03",
+            "h2-l11-v04",
+            "h2-l11-v05",
+            "h2-l11-v06",
+            "h2-l11-v07",
+            "h2-l11-v08"
+          ],
+          "write": [
+            "游泳|you2 yong3",
+            "快|kuai4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l11-s08",
+              "gap": 2,
+              "wrong": [
+                "了|le5",
+                "在|zai4"
+              ]
+            },
+            {
+              "s": "h2-l11-s20",
+              "gap": 3,
+              "wrong": [
+                "跟|gen1",
+                "在|zai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "游泳|you2 yong3",
+                "游|you2",
+                "快|kuai4"
+              ],
+              "sentences": [
+                "h2-l11-s01",
+                "h2-l11-s02",
+                "h2-l11-s03"
+              ],
+              "practice": [
+                "h2-l11-s04",
+                "h2-l11-s05",
+                "h2-l11-s06",
+                "h2-l11-s07"
+              ],
+              "variants": [
+                "h2-l11-v01",
+                "h2-l11-v02"
+              ]
+            },
+            {
+              "words": [
+                "得|de5"
+              ],
+              "grammar": [
+                "h2-g25"
+              ],
+              "sentences": [
+                "h2-l11-s08",
+                "h2-l11-s09",
+                "h2-l11-s10"
+              ],
+              "practice": [
+                "h2-l11-s11",
+                "h2-l11-s12",
+                "h2-l11-s13",
+                "h2-l11-s14"
+              ],
+              "variants": [
+                "h2-l11-v03",
+                "h2-l11-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l11-s15",
+                "h2-l11-s16"
+              ],
+              "practice": [
+                "h2-l11-s17",
+                "h2-l11-s18",
+                "h2-l11-s19"
+              ],
+              "variants": [
+                "h2-l11-v05"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g26"
+              ],
+              "sentences": [
+                "h2-l11-s20",
+                "h2-l11-s21",
+                "h2-l11-s22"
+              ],
+              "practice": [
+                "h2-l11-s23",
+                "h2-l11-s24"
+              ],
+              "variants": [
+                "h2-l11-v06",
+                "h2-l11-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l11-s25",
+                "h2-l11-s26"
+              ],
+              "practice": [
+                "h2-l11-s27",
+                "h2-l11-s28"
+              ],
+              "review": [
+                "h2-l10-s07",
+                "h2-l10-s18"
+              ],
+              "variants": [
+                "h2-l11-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l12",
+          "title": "Tanzen auf dem Platz",
+          "goal": "Du kannst etwas „mal eben“ tun und von Bewegung in der Freizeit erzählen.",
+          "scene": "Abends tanzen ältere Frauen auf einem Platz und laden Lena ein.",
+          "kind": "neu",
+          "words": [
+            "跳舞|tiao4 wu3",
+            "一会儿|yi2 hui4 r5",
+            "动|dong4"
+          ],
+          "extra": [
+            "广场|guang3 chang3"
+          ],
+          "grammar": [
+            "h2-g27",
+            "h2-g28",
+            "h2-g29"
+          ],
+          "sentences": [
+            "h2-l12-s01",
+            "h2-l12-s02",
+            "h2-l12-s03",
+            "h2-l12-s07",
+            "h2-l12-s08",
+            "h2-l12-s09",
+            "h2-l12-s10",
+            "h2-l12-s14",
+            "h2-l12-s15",
+            "h2-l12-s16",
+            "h2-l12-s19",
+            "h2-l12-s20",
+            "h2-l12-s21",
+            "h2-l12-s22",
+            "h2-l12-s25",
+            "h2-l12-s26"
+          ],
+          "practice": [
+            "h2-l12-s04",
+            "h2-l12-s05",
+            "h2-l12-s06",
+            "h2-l12-s11",
+            "h2-l12-s12",
+            "h2-l12-s13",
+            "h2-l12-s17",
+            "h2-l12-s18",
+            "h2-l12-s23",
+            "h2-l12-s24",
+            "h2-l12-s27",
+            "h2-l12-s28",
+            "h2-l12-s29"
+          ],
+          "review": [
+            "h2-l11-s20",
+            "h2-l10-s24"
+          ],
+          "variants": [
+            "h2-l12-v01",
+            "h2-l12-v02",
+            "h2-l12-v03",
+            "h2-l12-v04",
+            "h2-l12-v05",
+            "h2-l12-v06",
+            "h2-l12-v07",
+            "h2-l12-v08"
+          ],
+          "write": [
+            "跳舞|tiao4 wu3",
+            "玩|wan2",
+            "现在|xian4 zai4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l12-s03",
+              "gap": 1,
+              "wrong": [
+                "一下|yi2 xia4",
+                "很|hen3"
+              ]
+            },
+            {
+              "s": "h2-l12-s10",
+              "gap": 0,
+              "wrong": [
+                "一下|yi2 xia4",
+                "一点儿|yi4 dian3 r5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "跳舞|tiao4 wu3"
+              ],
+              "extra": [
+                "广场|guang3 chang3"
+              ],
+              "sentences": [
+                "h2-l12-s01",
+                "h2-l12-s02",
+                "h2-l12-s03"
+              ],
+              "practice": [
+                "h2-l12-s04",
+                "h2-l12-s05",
+                "h2-l12-s06"
+              ],
+              "variants": [
+                "h2-l12-v01",
+                "h2-l12-v02"
+              ]
+            },
+            {
+              "words": [
+                "一会儿|yi2 hui4 r5"
+              ],
+              "grammar": [
+                "h2-g27"
+              ],
+              "sentences": [
+                "h2-l12-s07",
+                "h2-l12-s08",
+                "h2-l12-s09",
+                "h2-l12-s10"
+              ],
+              "practice": [
+                "h2-l12-s11",
+                "h2-l12-s12",
+                "h2-l12-s13"
+              ],
+              "variants": [
+                "h2-l12-v03",
+                "h2-l12-v04"
+              ]
+            },
+            {
+              "words": [
+                "动|dong4"
+              ],
+              "sentences": [
+                "h2-l12-s14",
+                "h2-l12-s15",
+                "h2-l12-s16"
+              ],
+              "practice": [
+                "h2-l12-s17",
+                "h2-l12-s18"
+              ],
+              "variants": [
+                "h2-l12-v05"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g28"
+              ],
+              "sentences": [
+                "h2-l12-s19",
+                "h2-l12-s20",
+                "h2-l12-s21",
+                "h2-l12-s22"
+              ],
+              "practice": [
+                "h2-l12-s23",
+                "h2-l12-s24"
+              ],
+              "variants": [
+                "h2-l12-v06",
+                "h2-l12-v07"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g29"
+              ],
+              "sentences": [
+                "h2-l12-s25",
+                "h2-l12-s26"
+              ],
+              "practice": [
+                "h2-l12-s27",
+                "h2-l12-s28",
+                "h2-l12-s29"
+              ],
+              "review": [
+                "h2-l11-s20",
+                "h2-l10-s24"
+              ],
+              "variants": [
+                "h2-l12-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-t03",
+          "title": "Test: Sport und Hobbys",
+          "goal": "Du zeigst, dass du von Sport und Hobbys erzählen und sagen kannst, wie oft und wie gut jemand etwas macht.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h2-l09-s01",
+            "h2-l09-s08",
+            "h2-l09-s11",
+            "h2-l09-s16",
+            "h2-l09-s20",
+            "h2-l09-s27",
+            "h2-l10-s01",
+            "h2-l10-s08",
+            "h2-l10-s10",
+            "h2-l10-s14",
+            "h2-l10-s19",
+            "h2-l10-s24",
+            "h2-l11-s01",
+            "h2-l11-s08",
+            "h2-l11-s12",
+            "h2-l11-s16",
+            "h2-l11-s21",
+            "h2-l11-s25",
+            "h2-l12-s01",
+            "h2-l12-s07",
+            "h2-l12-s10",
+            "h2-l12-s14",
+            "h2-l12-s22",
+            "h2-l12-s25"
+          ],
+          "write": [
+            "打|da3",
+            "足球|zu2 qiu2",
+            "踢|ti1",
+            "跑|pao3",
+            "跟|gen1",
+            "游泳|you2 yong3",
+            "快|kuai4",
+            "跳舞|tiao4 wu3",
+            "玩|wan2",
+            "现在|xian4 zai4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h2-l09-s01",
+                "h2-l09-s08",
+                "h2-l09-s11",
+                "h2-l09-s16",
+                "h2-l09-s20",
+                "h2-l09-s27",
+                "h2-l10-s01",
+                "h2-l10-s08"
+              ]
+            },
+            {
+              "review": [
+                "h2-l10-s10",
+                "h2-l10-s14",
+                "h2-l10-s19",
+                "h2-l10-s24",
+                "h2-l11-s01",
+                "h2-l11-s08",
+                "h2-l11-s12",
+                "h2-l11-s16"
+              ]
+            },
+            {
+              "review": [
+                "h2-l11-s21",
+                "h2-l11-s25",
+                "h2-l12-s01",
+                "h2-l12-s07",
+                "h2-l12-s10",
+                "h2-l12-s14",
+                "h2-l12-s22",
+                "h2-l12-s25"
               ]
             }
           ],

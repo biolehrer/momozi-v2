@@ -226,16 +226,15 @@
     },
     {
       "id": "h2-l01-s14",
-      "zh": "我们的学校在车站后面。",
+      "zh": "我们学校在车站后面。",
       "words": [
         "我们|wo3 men5",
-        "的|de5",
         "学校|xue2 xiao4",
         "在|zai4",
         "车站|che1 zhan4",
         "后面|hou4 mian4"
       ],
-      "spoken": "wo3 men5/de5/xue2 xiao4/zai4/che1 zhan4/hou4 mian5 .",
+      "spoken": "wo3 men5/xue2 xiao4/zai4/che1 zhan4/hou4 mian5 .",
       "de": "Unsere Uni ist hinter der Station."
     },
     {
@@ -818,7 +817,7 @@
         "来|lai2"
       ],
       "spoken": "ta1/cong2/yi1 yuan4/lai2 .",
-      "de": "Er kommt aus dem Krankenhaus."
+      "de": "Er kommt vom Krankenhaus."
     },
     {
       "id": "h2-l02-s18",
@@ -1786,9 +1785,11 @@
     },
     {
       "id": "h2-l04-s20",
-      "zh": "我给你打电话，你出来吧。",
+      "zh": "我到了给你打电话，你出来吧。",
       "words": [
         "我|wo3",
+        "到|dao4",
+        "了|le5",
         "给|gei3",
         "你|ni3",
         "打电话|da3 dian4 hua4",
@@ -1796,8 +1797,8 @@
         "出来|chu1 lai2",
         "吧|ba5"
       ],
-      "spoken": "wo2/gei2/ni2/da3 dian4 hua4 , ni3/chu1 lai5/ba5 .",
-      "de": "Ich rufe dich an, dann komm raus."
+      "spoken": "wo3/dao4/le5/gei2/ni2/da3 dian4 hua4 , ni3/chu1 lai5/ba5 .",
+      "de": "Wenn ich da bin, rufe ich dich an. Dann komm raus."
     },
     {
       "id": "h2-l04-s21",
@@ -2351,19 +2352,20 @@
     },
     {
       "id": "h2-l05-s27",
-      "zh": "商场里有很多颜色的包。",
+      "zh": "商场里的包有很多颜色。",
       "words": [
         "商场|shang1 chang3",
         "里|li3",
+        "的|de5",
+        "包|bao1",
         "有|you3",
         "很|hen3",
         "多|duo1",
-        "颜色|yan2 se4",
-        "的|de5",
-        "包|bao1"
+        "颜色|yan2 se4"
       ],
-      "spoken": "shang1 chang3/li5/you2/hen3/duo1/yan2 se4/de5/bao1 .",
-      "de": "Im Kaufhaus gibt es Taschen in vielen Farben."
+      "spoken": "shang1 chang3/li5/de5/bao1/you2/hen3/duo1/yan2 se4 .",
+      "de": "Die Taschen im Kaufhaus gibt es in vielen Farben.",
+      "lit": "Die Taschen im Kaufhaus haben viele Farben."
     },
     {
       "id": "h2-l05-s28",
@@ -2528,14 +2530,15 @@
     },
     {
       "id": "h2-l06-v01",
-      "zh": "这个电脑不错。",
+      "zh": "我的电脑不错。",
       "words": [
-        "这个|zhe4 ge5",
+        "我|wo3",
+        "的|de5",
         "电脑|dian4 nao3",
         "不错|bu2 cuo4"
       ],
-      "spoken": "zhe4 ge5/dian4 nao3/bu2 cuo4 .",
-      "de": "Dieser Computer ist ganz gut.",
+      "spoken": "wo3/de5/dian4 nao3/bu2 cuo4 .",
+      "de": "Mein Computer ist ganz gut.",
       "of": "h2-l06-s03"
     },
     {
@@ -2648,16 +2651,18 @@
     },
     {
       "id": "h2-l06-v04",
-      "zh": "这个电脑比那个贵。",
+      "zh": "我的电脑比你的贵。",
       "words": [
-        "这个|zhe4 ge5",
+        "我|wo3",
+        "的|de5",
         "电脑|dian4 nao3",
         "比|bi3",
-        "那个|na4 ge5",
+        "你|ni3",
+        "的|de5",
         "贵|gui4"
       ],
-      "spoken": "zhe4 ge5/dian4 nao2/bi3/na4 ge5/gui4 .",
-      "de": "Dieser Computer ist teurer als der da.",
+      "spoken": "wo3/de5/dian4 nao3/bi2/ni3/de5/gui4 .",
+      "de": "Mein Computer ist teurer als deiner.",
       "of": "h2-l06-s08"
     },
     {
@@ -2813,16 +2818,18 @@
     },
     {
       "id": "h2-l06-s19",
-      "zh": "这个电脑一万块。",
+      "zh": "我的新电脑一万块。",
       "words": [
-        "这个|zhe4 ge5",
+        "我|wo3",
+        "的|de5",
+        "新|xin1",
         "电脑|dian4 nao3",
         "一|yi1",
         "万|wan4",
         "块|kuai4"
       ],
-      "spoken": "zhe4 ge5/dian4 nao3/yi2/wan4/kuai4 .",
-      "de": "Dieser Computer kostet zehntausend Yuan."
+      "spoken": "wo3/de5/xin1/dian4 nao3/yi2/wan4/kuai4 .",
+      "de": "Mein neuer Computer kostet zehntausend Yuan."
     },
     {
       "id": "h2-l06-s20",
@@ -2993,18 +3000,19 @@
     },
     {
       "id": "h2-l06-s29",
-      "zh": "这个手机两千块，不错吧？",
+      "zh": "这个手机两千块，你觉得怎么样？",
       "words": [
         "这个|zhe4 ge5",
         "手机|shou3 ji1",
         "两|liang3",
         "千|qian1",
         "块|kuai4",
-        "不错|bu2 cuo4",
-        "吧|ba5"
+        "你|ni3",
+        "觉得|jue2 de5",
+        "怎么样|zen3 me5 yang4"
       ],
-      "spoken": "zhe4 ge5/shou3 ji1/liang3/qian1/kuai4 , bu2 cuo4/ba5 ?",
-      "de": "Dieses Handy kostet zweitausend Yuan, nicht schlecht, oder?"
+      "spoken": "zhe4 ge5/shou3 ji1/liang3/qian1/kuai4 , ni3/jue2 de5/zen3 me5 yang4 ?",
+      "de": "Dieses Handy kostet zweitausend Yuan. Wie findest du es?"
     },
     {
       "id": "h2-l06-v11",
@@ -3066,17 +3074,17 @@
     },
     {
       "id": "h2-l07-s03",
-      "zh": "她买了一包苹果。",
+      "zh": "她买了一包茶。",
       "words": [
         "她|ta1",
         "买|mai3",
         "了|le5",
         "一|yi1",
         "包|bao1",
-        "苹果|ping2 guo3"
+        "茶|cha2"
       ],
-      "spoken": "ta1/mai3/le5/yi4/bao1/ping2 guo3 .",
-      "de": "Sie hat eine Tüte Äpfel gekauft."
+      "spoken": "ta1/mai3/le5/yi4/bao1/cha2 .",
+      "de": "Sie hat eine Packung Tee gekauft."
     },
     {
       "id": "h2-l07-s04",
@@ -3152,17 +3160,17 @@
     },
     {
       "id": "h2-l07-v03",
-      "zh": "她买了一包水果。",
+      "zh": "她买了两包茶。",
       "words": [
         "她|ta1",
         "买|mai3",
         "了|le5",
-        "一|yi1",
+        "两|liang3",
         "包|bao1",
-        "水果|shui3 guo3"
+        "茶|cha2"
       ],
-      "spoken": "ta1/mai3/le5/yi4/bao1/shui2 guo3 .",
-      "de": "Sie hat eine Tüte Obst gekauft.",
+      "spoken": "ta1/mai3/le5/liang3/bao1/cha2 .",
+      "de": "Sie hat zwei Packungen Tee gekauft.",
       "of": "h2-l07-s03"
     },
     {
@@ -3194,15 +3202,16 @@
     },
     {
       "id": "h2-l07-s09",
-      "zh": "这个电影很长。",
+      "zh": "昨天的电影很长。",
       "words": [
-        "这个|zhe4 ge5",
+        "昨天|zuo2 tian1",
+        "的|de5",
         "电影|dian4 ying3",
         "很|hen3",
         "长|chang2"
       ],
-      "spoken": "zhe4 ge5/dian4 ying2/hen3/chang2 .",
-      "de": "Dieser Film ist lang."
+      "spoken": "zuo2 tian1/de5/dian4 ying2/hen3/chang2 .",
+      "de": "Der Film gestern war lang."
     },
     {
       "id": "h2-l07-s10",
@@ -3254,29 +3263,32 @@
     },
     {
       "id": "h2-l07-v05",
-      "zh": "这个电影不长。",
+      "zh": "今天的电影不长。",
       "words": [
-        "这个|zhe4 ge5",
+        "今天|jin1 tian1",
+        "的|de5",
         "电影|dian4 ying3",
         "不|bu4",
         "长|chang2"
       ],
-      "spoken": "zhe4 ge5/dian4 ying3/bu4/chang2 .",
-      "de": "Dieser Film ist nicht lang.",
+      "spoken": "jin1 tian1/de5/dian4 ying3/bu4/chang2 .",
+      "de": "Der Film heute ist nicht lang.",
       "of": "h2-l07-s09"
     },
     {
       "id": "h2-l07-s12",
-      "zh": "这个手表比那个贵一点儿。",
+      "zh": "这块手表比那块贵一点儿。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "比|bi3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4",
         "一点儿|yi4 dian3 r5"
       ],
-      "spoken": "zhe4 ge5/shou2 biao2/bi3/na4 ge5/gui4/yi4 dian3 r5 .",
+      "spoken": "zhe4/kuai4/shou2 biao2/bi3/na4/kuai4/gui4/yi4 dian3 r5 .",
       "de": "Diese Uhr ist etwas teurer als die da."
     },
     {
@@ -3298,18 +3310,20 @@
     },
     {
       "id": "h2-l07-s14",
-      "zh": "这个手表比那个贵两百块。",
+      "zh": "这块手表比那块贵两百块。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "比|bi3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4",
         "两|liang3",
         "百|bai3",
         "块|kuai4"
       ],
-      "spoken": "zhe4 ge5/shou2 biao2/bi3/na4 ge5/gui4/liang2/bai3/kuai4 .",
+      "spoken": "zhe4/kuai4/shou2 biao2/bi3/na4/kuai4/gui4/liang2/bai3/kuai4 .",
       "de": "Diese Uhr ist zweihundert Yuan teurer als die da."
     },
     {
@@ -3375,18 +3389,20 @@
     },
     {
       "id": "h2-l07-v07",
-      "zh": "这个手表比那个贵三百块。",
+      "zh": "这块手表比那块贵三百块。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "比|bi3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4",
         "三|san1",
         "百|bai3",
         "块|kuai4"
       ],
-      "spoken": "zhe4 ge5/shou2 biao2/bi3/na4 ge5/gui4/san1/bai3/kuai4 .",
+      "spoken": "zhe4/kuai4/shou2 biao2/bi3/na4/kuai4/gui4/san1/bai3/kuai4 .",
       "de": "Diese Uhr ist dreihundert Yuan teurer als die da.",
       "of": "h2-l07-s14"
     },
@@ -3421,17 +3437,15 @@
     },
     {
       "id": "h2-l07-s19",
-      "zh": "你拿的是什么？",
+      "zh": "你拿了什么？",
       "words": [
         "你|ni3",
         "拿|na2",
-        "的|de5",
-        "是|shi4",
+        "了|le5",
         "什么|shen2 me5"
       ],
-      "spoken": "ni3/na2/de5/shi4/shen2 me5 ?",
-      "de": "Was hast du da in der Hand?",
-      "lit": "Das, was du hältst, ist was?"
+      "spoken": "ni3/na2/le5/shen2 me5 ?",
+      "de": "Was hast du genommen?"
     },
     {
       "id": "h2-l07-s20",
@@ -3504,15 +3518,17 @@
     },
     {
       "id": "h2-l07-s23",
-      "zh": "这个手表没有那个贵。",
+      "zh": "这块手表没有那块贵。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "没有|mei2 you3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4"
       ],
-      "spoken": "zhe4 ge5/shou2 biao3/mei2 you3/na4 ge5/gui4 .",
+      "spoken": "zhe4/kuai4/shou2 biao3/mei2 you3/na4/kuai4/gui4 .",
       "de": "Diese Uhr ist nicht so teuer wie die da."
     },
     {
@@ -3529,16 +3545,18 @@
     },
     {
       "id": "h2-l07-s25",
-      "zh": "这个手表有那个贵吗？",
+      "zh": "这块手表有那块贵吗？",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "有|you3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4",
         "吗|ma5"
       ],
-      "spoken": "zhe4 ge5/shou2 biao2/you3/na4 ge5/gui4/ma5 ?",
+      "spoken": "zhe4/kuai4/shou2 biao2/you3/na4/kuai4/gui4/ma5 ?",
       "de": "Ist diese Uhr so teuer wie die da?"
     },
     {
@@ -3616,7 +3634,7 @@
     },
     {
       "id": "h2-l07-s29",
-      "zh": "我给爸爸买了一个手表。",
+      "zh": "我给爸爸买了一块手表。",
       "words": [
         "我|wo3",
         "给|gei3",
@@ -3624,10 +3642,10 @@
         "买|mai3",
         "了|le5",
         "一|yi1",
-        "个|ge4",
+        "块|kuai4",
         "手表|shou3 biao3"
       ],
-      "spoken": "wo2/gei3/ba4 ba5/mai3/le5/yi2/ge5/shou2 biao3 .",
+      "spoken": "wo2/gei3/ba4 ba5/mai3/le5/yi2/kuai4/shou2 biao3 .",
       "de": "Ich habe meinem Vater eine Uhr gekauft."
     },
     {
@@ -3648,16 +3666,17 @@
     },
     {
       "id": "h2-l07-s31",
-      "zh": "这个手表不错，也不贵。",
+      "zh": "这块手表不错，也不贵。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "不错|bu2 cuo4",
         "也|ye3",
         "不|bu4",
         "贵|gui4"
       ],
-      "spoken": "zhe4 ge5/shou2 biao3/bu2 cuo4 , ye3/bu2/gui4 .",
+      "spoken": "zhe4/kuai4/shou2 biao3/bu2 cuo4 , ye3/bu2/gui4 .",
       "de": "Diese Uhr ist gut und nicht teuer."
     },
     {
@@ -3679,18 +3698,19 @@
     },
     {
       "id": "h2-l07-s33",
-      "zh": "你觉得爸爸喜欢这个手表吗？",
+      "zh": "你觉得爸爸喜欢这块手表吗？",
       "words": [
         "你|ni3",
         "觉得|jue2 de5",
         "爸爸|ba4 ba5",
         "喜欢|xi3 huan5",
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "吗|ma5"
       ],
-      "spoken": "ni3/jue2 de5/ba4 ba5/xi3 huan5/zhe4 ge5/shou2 biao3/ma5 ?",
-      "de": "Glaubst du, Papa gefällt diese Uhr?"
+      "spoken": "ni3/jue2 de5/ba4 ba5/xi3 huan5/zhe4/kuai4/shou2 biao3/ma5 ?",
+      "de": "Glaubst du, diese Uhr gefällt Papa?"
     },
     {
       "id": "h2-l07-v13",
@@ -3797,7 +3817,7 @@
     },
     {
       "id": "h2-l08-v01",
-      "zh": "我要送给爸爸一个手表。",
+      "zh": "我要送给爸爸一块手表。",
       "words": [
         "我|wo3",
         "要|yao4",
@@ -3805,10 +3825,10 @@
         "给|gei3",
         "爸爸|ba4 ba5",
         "一|yi1",
-        "个|ge4",
+        "块|kuai4",
         "手表|shou3 biao3"
       ],
-      "spoken": "wo3/yao4/song4/gei3/ba4 ba5/yi2/ge5/shou2 biao3 .",
+      "spoken": "wo3/yao4/song4/gei3/ba4 ba5/yi2/kuai4/shou2 biao3 .",
       "de": "Ich schenke meinem Vater eine Uhr.",
       "of": "h2-l08-s01"
     },
@@ -4007,16 +4027,17 @@
     },
     {
       "id": "h2-l08-s17",
-      "zh": "这个手表是坏的吗？",
+      "zh": "这块手表是坏的吗？",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "是|shi4",
         "坏|huai4",
         "的|de5",
         "吗|ma5"
       ],
-      "spoken": "zhe4 ge5/shou2 biao3/shi4/huai4/de5/ma5 ?",
+      "spoken": "zhe4/kuai4/shou2 biao3/shi4/huai4/de5/ma5 ?",
       "de": "Ist diese Uhr kaputt?"
     },
     {
@@ -4138,16 +4159,17 @@
     },
     {
       "id": "h2-l08-v08",
-      "zh": "这个手表是给爸爸的。",
+      "zh": "这块手表是给爸爸的。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "是|shi4",
         "给|gei3",
         "爸爸|ba4 ba5",
         "的|de5"
       ],
-      "spoken": "zhe4 ge5/shou2 biao3/shi4/gei3/ba4 ba5/de5 .",
+      "spoken": "zhe4/kuai4/shou2 biao3/shi4/gei3/ba4 ba5/de5 .",
       "de": "Diese Uhr ist für Papa.",
       "of": "h2-l08-s21"
     },
@@ -4345,8 +4367,2037 @@
         "礼物|li3 wu4"
       ],
       "spoken": "li4 na4/song4/gei3/xin1 yi2/yi2/ge5/li3 wu4 .",
-      "de": "Lena schenkt Xinyi ein Geschenk.",
+      "de": "Lena macht Xinyi ein Geschenk.",
       "of": "h2-l08-s31"
+    },
+    {
+      "id": "h2-l09-s01",
+      "zh": "你的爱好是什么？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "爱好|ai4 hao4",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/de5/ai4 hao4/shi4/shen2 me5 ?",
+      "de": "Was ist dein Hobby?"
+    },
+    {
+      "id": "h2-l09-s02",
+      "zh": "我喜欢运动。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "wo2/xi3 huan5/yun4 dong4 .",
+      "de": "Ich mache gern Sport."
+    },
+    {
+      "id": "h2-l09-s03",
+      "zh": "运动很有意思。",
+      "words": [
+        "运动|yun4 dong4",
+        "很|hen3",
+        "有意思|you3 yi4 si5"
+      ],
+      "spoken": "yun4 dong4/hen2/you3 yi4 si5 .",
+      "de": "Sport macht Spaß."
+    },
+    {
+      "id": "h2-l09-s04",
+      "zh": "我的爱好是看电影。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "爱好|ai4 hao4",
+        "是|shi4",
+        "看|kan4",
+        "电影|dian4 ying3"
+      ],
+      "spoken": "wo3/de5/ai4 hao4/shi4/kan4/dian4 ying3 .",
+      "de": "Mein Hobby ist Filme schauen."
+    },
+    {
+      "id": "h2-l09-s05",
+      "zh": "你喜欢什么运动？",
+      "words": [
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "什么|shen2 me5",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "ni2/xi3 huan5/shen2 me5/yun4 dong4 ?",
+      "de": "Welchen Sport magst du?"
+    },
+    {
+      "id": "h2-l09-s06",
+      "zh": "那本书很有意思。",
+      "words": [
+        "那|na4",
+        "本|ben3",
+        "书|shu1",
+        "很|hen3",
+        "有意思|you3 yi4 si5"
+      ],
+      "spoken": "na4/ben3/shu1/hen2/you3 yi4 si5 .",
+      "de": "Das Buch da ist spannend."
+    },
+    {
+      "id": "h2-l09-s07",
+      "zh": "保罗很喜欢运动。",
+      "words": [
+        "保罗|bao3 luo2",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "bao3 luo2/hen2/xi3 huan5/yun4 dong4 .",
+      "de": "Paul macht sehr gern Sport."
+    },
+    {
+      "id": "h2-l09-v01",
+      "zh": "欣怡的爱好是什么？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "爱好|ai4 hao4",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "xin1 yi2/de5/ai4 hao4/shi4/shen2 me5 ?",
+      "de": "Was ist Xinyis Hobby?",
+      "of": "h2-l09-s01"
+    },
+    {
+      "id": "h2-l09-v02",
+      "zh": "我的爱好是唱歌。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "爱好|ai4 hao4",
+        "是|shi4",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "wo3/de5/ai4 hao4/shi4/chang4/ge1 .",
+      "de": "Mein Hobby ist Singen.",
+      "of": "h2-l09-s04"
+    },
+    {
+      "id": "h2-l09-v03",
+      "zh": "他的爱好很有意思。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "爱好|ai4 hao4",
+        "很|hen3",
+        "有意思|you3 yi4 si5"
+      ],
+      "spoken": "ta1/de5/ai4 hao4/hen2/you3 yi4 si5 .",
+      "de": "Sein Hobby ist interessant.",
+      "of": "h2-l09-s06"
+    },
+    {
+      "id": "h2-l09-s08",
+      "zh": "我喜欢打篮球。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "打|da3",
+        "篮球|lan2 qiu2"
+      ],
+      "spoken": "wo2/xi3 huan5/da3/lan2 qiu2 .",
+      "de": "Ich spiele gern Basketball."
+    },
+    {
+      "id": "h2-l09-s09",
+      "zh": "他们在踢足球。",
+      "words": [
+        "他们|ta1 men5",
+        "在|zai4",
+        "踢|ti1",
+        "足球|zu2 qiu2"
+      ],
+      "spoken": "ta1 men5/zai4/ti1/zu2 qiu2 .",
+      "de": "Sie spielen gerade Fußball."
+    },
+    {
+      "id": "h2-l09-s10",
+      "zh": "浩然喜欢打篮球、看电影什么的。",
+      "words": [
+        "浩然|hao4 ran2",
+        "喜欢|xi3 huan5",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "看|kan4",
+        "电影|dian4 ying3",
+        "什么|shen2 me5",
+        "的|de5"
+      ],
+      "spoken": "hao4 ran2/xi3 huan5/da3/lan2 qiu2 , kan4/dian4 ying3/shen2 me5/de5 .",
+      "de": "Haoran spielt gern Basketball, schaut Filme und so weiter."
+    },
+    {
+      "id": "h2-l09-s11",
+      "zh": "我的爱好是看书、喝茶什么的。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "爱好|ai4 hao4",
+        "是|shi4",
+        "看|kan4",
+        "书|shu1",
+        "喝|he1",
+        "茶|cha2",
+        "什么|shen2 me5",
+        "的|de5"
+      ],
+      "spoken": "wo3/de5/ai4 hao4/shi4/kan4/shu1 , he1/cha2/shen2 me5/de5 .",
+      "de": "Meine Hobbys sind Lesen, Tee trinken und so weiter."
+    },
+    {
+      "id": "h2-l09-s12",
+      "zh": "你会踢足球吗？",
+      "words": [
+        "你|ni3",
+        "会|hui4",
+        "踢|ti1",
+        "足球|zu2 qiu2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hui4/ti1/zu2 qiu2/ma5 ?",
+      "de": "Kannst du Fußball spielen?"
+    },
+    {
+      "id": "h2-l09-s13",
+      "zh": "我们一起打篮球吧！",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi2/da3/lan2 qiu2/ba5 !",
+      "de": "Lass uns zusammen Basketball spielen!"
+    },
+    {
+      "id": "h2-l09-s14",
+      "zh": "我不喜欢踢足球。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "踢|ti1",
+        "足球|zu2 qiu2"
+      ],
+      "spoken": "wo3/bu4/xi3 huan5/ti1/zu2 qiu2 .",
+      "de": "Ich spiele nicht gern Fußball."
+    },
+    {
+      "id": "h2-l09-s15",
+      "zh": "这是谁的球？",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5",
+        "球|qiu2"
+      ],
+      "spoken": "zhe4/shi4/shei2/de5/qiu2 ?",
+      "de": "Wessen Ball ist das?"
+    },
+    {
+      "id": "h2-l09-s16",
+      "zh": "我们去打球吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "打|da3",
+        "球|qiu2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/da3/qiu2/ba5 .",
+      "de": "Lass uns Ball spielen gehen."
+    },
+    {
+      "id": "h2-l09-s17",
+      "zh": "这个球是新的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "球|qiu2",
+        "是|shi4",
+        "新|xin1",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/qiu2/shi4/xin1/de5 .",
+      "de": "Dieser Ball ist neu."
+    },
+    {
+      "id": "h2-l09-s18",
+      "zh": "浩然星期六去打球。",
+      "words": [
+        "浩然|hao4 ran2",
+        "星期|xing1 qi1",
+        "六|liu4",
+        "去|qu4",
+        "打|da3",
+        "球|qiu2"
+      ],
+      "spoken": "hao4 ran2/xing1 qi1/liu4/qu4/da3/qiu2 .",
+      "de": "Haoran geht am Samstag Ball spielen.",
+      "alt": [
+        "星期六浩然去打球。"
+      ]
+    },
+    {
+      "id": "h2-l09-s19",
+      "zh": "我们的球在哪儿？",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "球|qiu2",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "wo3 men5/de5/qiu2/zai4/na3 r5 ?",
+      "de": "Wo ist unser Ball?"
+    },
+    {
+      "id": "h2-l09-v04",
+      "zh": "孩子们在踢足球。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "在|zai4",
+        "踢|ti1",
+        "足球|zu2 qiu2"
+      ],
+      "spoken": "hai2 zi5/men5/zai4/ti1/zu2 qiu2 .",
+      "de": "Die Kinder spielen gerade Fußball.",
+      "of": "h2-l09-s09"
+    },
+    {
+      "id": "h2-l09-v05",
+      "zh": "那是谁的球？",
+      "words": [
+        "那|na4",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5",
+        "球|qiu2"
+      ],
+      "spoken": "na4/shi4/shei2/de5/qiu2 ?",
+      "de": "Wessen Ball ist das da?",
+      "of": "h2-l09-s15"
+    },
+    {
+      "id": "h2-l09-v06",
+      "zh": "这个球是坏的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "球|qiu2",
+        "是|shi4",
+        "坏|huai4",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/qiu2/shi4/huai4/de5 .",
+      "de": "Dieser Ball ist kaputt.",
+      "of": "h2-l09-s17"
+    },
+    {
+      "id": "h2-l09-s20",
+      "zh": "你最喜欢什么运动？",
+      "words": [
+        "你|ni3",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "什么|shen2 me5",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "ni3/zui4/xi3 huan5/shen2 me5/yun4 dong4 ?",
+      "de": "Welchen Sport magst du am liebsten?"
+    },
+    {
+      "id": "h2-l09-s21",
+      "zh": "这本书多有意思啊！",
+      "words": [
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "多|duo1",
+        "有意思|you3 yi4 si5",
+        "啊|a5"
+      ],
+      "spoken": "zhe4/ben3/shu1/duo1/you3 yi4 si5/a5 !",
+      "de": "Wie spannend dieses Buch ist!"
+    },
+    {
+      "id": "h2-l09-s22",
+      "zh": "今天好冷啊！",
+      "words": [
+        "今天|jin1 tian1",
+        "好|hao3",
+        "冷|leng3",
+        "啊|a5"
+      ],
+      "spoken": "jin1 tian1/hao2/leng3/a5 !",
+      "de": "Heute ist es aber kalt!"
+    },
+    {
+      "id": "h2-l09-s23",
+      "zh": "浩然最喜欢看电影。",
+      "words": [
+        "浩然|hao4 ran2",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "看|kan4",
+        "电影|dian4 ying3"
+      ],
+      "spoken": "hao4 ran2/zui4/xi3 huan5/kan4/dian4 ying3 .",
+      "de": "Haoran schaut am liebsten Filme."
+    },
+    {
+      "id": "h2-l09-s24",
+      "zh": "哪个最便宜？",
+      "words": [
+        "哪个|na3 ge5",
+        "最|zui4",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "na3 ge5/zui4/pian2 yi5 ?",
+      "de": "Welcher ist am billigsten?"
+    },
+    {
+      "id": "h2-l09-s25",
+      "zh": "他的爱好最多。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "爱好|ai4 hao4",
+        "最|zui4",
+        "多|duo1"
+      ],
+      "spoken": "ta1/de5/ai4 hao4/zui4/duo1 .",
+      "de": "Er hat die meisten Hobbys."
+    },
+    {
+      "id": "h2-l09-v07",
+      "zh": "你最喜欢什么颜色？",
+      "words": [
+        "你|ni3",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "什么|shen2 me5",
+        "颜色|yan2 se4"
+      ],
+      "spoken": "ni3/zui4/xi3 huan5/shen2 me5/yan2 se4 ?",
+      "de": "Welche Farbe magst du am liebsten?",
+      "of": "h2-l09-s20"
+    },
+    {
+      "id": "h2-l09-v08",
+      "zh": "外边好冷啊！",
+      "words": [
+        "外边|wai4 bian5",
+        "好|hao3",
+        "冷|leng3",
+        "啊|a5"
+      ],
+      "spoken": "wai4 bian5/hao2/leng3/a5 !",
+      "de": "Draußen ist es aber kalt!",
+      "of": "h2-l09-s22"
+    },
+    {
+      "id": "h2-l09-s26",
+      "zh": "我的爱好是运动，你呢？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "爱好|ai4 hao4",
+        "是|shi4",
+        "运动|yun4 dong4",
+        "你|ni3",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/de5/ai4 hao4/shi4/yun4 dong4 , ni3/ne5 ?",
+      "de": "Mein Hobby ist Sport, und deins?"
+    },
+    {
+      "id": "h2-l09-s27",
+      "zh": "浩然喜欢打篮球，也喜欢看球。",
+      "words": [
+        "浩然|hao4 ran2",
+        "喜欢|xi3 huan5",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "也|ye3",
+        "喜欢|xi3 huan5",
+        "看|kan4",
+        "球|qiu2"
+      ],
+      "spoken": "hao4 ran2/xi3 huan5/da3/lan2 qiu2 , ye2/xi3 huan5/kan4/qiu2 .",
+      "de": "Haoran spielt gern Basketball und schaut auch gern Ballspiele."
+    },
+    {
+      "id": "h2-l09-s28",
+      "zh": "篮球真有意思！",
+      "words": [
+        "篮球|lan2 qiu2",
+        "真|zhen1",
+        "有意思|you3 yi4 si5"
+      ],
+      "spoken": "lan2 qiu2/zhen1/you3 yi4 si5 !",
+      "de": "Basketball macht wirklich Spaß!"
+    },
+    {
+      "id": "h2-l09-s29",
+      "zh": "他们公司的人都喜欢运动。",
+      "words": [
+        "他们|ta1 men5",
+        "公司|gong1 si1",
+        "的|de5",
+        "人|ren2",
+        "都|dou1",
+        "喜欢|xi3 huan5",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "ta1 men5/gong1 si1/de5/ren2/dou1/xi3 huan5/yun4 dong4 .",
+      "de": "In ihrer Firma machen alle gern Sport."
+    },
+    {
+      "id": "h2-l09-v09",
+      "zh": "你会打篮球吗？",
+      "words": [
+        "你|ni3",
+        "会|hui4",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hui4/da3/lan2 qiu2/ma5 ?",
+      "de": "Kannst du Basketball spielen?",
+      "of": "h2-l09-s12"
+    },
+    {
+      "id": "h2-l09-v10",
+      "zh": "浩然喜欢打篮球，也喜欢唱歌。",
+      "words": [
+        "浩然|hao4 ran2",
+        "喜欢|xi3 huan5",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "也|ye3",
+        "喜欢|xi3 huan5",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "hao4 ran2/xi3 huan5/da3/lan2 qiu2 , ye2/xi3 huan5/chang4/ge1 .",
+      "de": "Haoran spielt gern Basketball und singt auch gern.",
+      "of": "h2-l09-s27"
+    },
+    {
+      "id": "h2-l10-s01",
+      "zh": "保罗每天早上跑步。",
+      "words": [
+        "保罗|bao3 luo2",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "bao3 luo2/mei3/tian1/zao3 shang5/pao3 bu4 .",
+      "de": "Paul joggt jeden Morgen.",
+      "alt": [
+        "每天早上保罗跑步。",
+        "每天保罗早上跑步。"
+      ]
+    },
+    {
+      "id": "h2-l10-s02",
+      "zh": "你喜欢跑步吗？",
+      "words": [
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "跑步|pao3 bu4",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xi3 huan5/pao3 bu4/ma5 ?",
+      "de": "Joggst du gern?"
+    },
+    {
+      "id": "h2-l10-s03",
+      "zh": "我们一起去跑步吧！",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "跑步|pao3 bu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi3/qu4/pao3 bu4/ba5 !",
+      "de": "Lass uns zusammen joggen gehen!"
+    },
+    {
+      "id": "h2-l10-s04",
+      "zh": "保罗六点起床跑步。",
+      "words": [
+        "保罗|bao3 luo2",
+        "六|liu4",
+        "点|dian3",
+        "起床|qi3 chuang2",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "bao3 luo2/liu4/dian2/qi3 chuang2/pao3 bu4 .",
+      "de": "Paul steht um sechs auf und joggt.",
+      "alt": [
+        "六点保罗起床跑步。"
+      ]
+    },
+    {
+      "id": "h2-l10-s05",
+      "zh": "孩子们在外边跑。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "在|zai4",
+        "外边|wai4 bian5",
+        "跑|pao3"
+      ],
+      "spoken": "hai2 zi5/men5/zai4/wai4 bian5/pao3 .",
+      "de": "Die Kinder rennen draußen herum."
+    },
+    {
+      "id": "h2-l10-s06",
+      "zh": "我不想跑了。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "跑|pao3",
+        "了|le5"
+      ],
+      "spoken": "wo3/bu4/xiang2/pao3/le5 .",
+      "de": "Ich will nicht mehr laufen."
+    },
+    {
+      "id": "h2-l10-v01",
+      "zh": "欣怡每天早上跑步。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "xin1 yi2/mei3/tian1/zao3 shang5/pao3 bu4 .",
+      "de": "Xinyi joggt jeden Morgen.",
+      "alt": [
+        "每天早上欣怡跑步。",
+        "每天欣怡早上跑步。"
+      ],
+      "of": "h2-l10-s01"
+    },
+    {
+      "id": "h2-l10-v02",
+      "zh": "浩然喜欢跑步吗？",
+      "words": [
+        "浩然|hao4 ran2",
+        "喜欢|xi3 huan5",
+        "跑步|pao3 bu4",
+        "吗|ma5"
+      ],
+      "spoken": "hao4 ran2/xi3 huan5/pao3 bu4/ma5 ?",
+      "de": "Joggt Haoran gern?",
+      "of": "h2-l10-s02"
+    },
+    {
+      "id": "h2-l10-s07",
+      "zh": "保罗经常跑步。",
+      "words": [
+        "保罗|bao3 luo2",
+        "经常|jing1 chang2",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "bao3 luo2/jing1 chang2/pao3 bu4 .",
+      "de": "Paul läuft oft."
+    },
+    {
+      "id": "h2-l10-s08",
+      "zh": "浩然有时打篮球。",
+      "words": [
+        "浩然|hao4 ran2",
+        "有时|you3 shi2",
+        "打|da3",
+        "篮球|lan2 qiu2"
+      ],
+      "spoken": "hao4 ran2/you3 shi2/da3/lan2 qiu2 .",
+      "de": "Haoran spielt ab und zu Basketball."
+    },
+    {
+      "id": "h2-l10-s09",
+      "zh": "你经常来这儿吗？",
+      "words": [
+        "你|ni3",
+        "经常|jing1 chang2",
+        "来|lai2",
+        "这儿|zhe4 r5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/jing1 chang2/lai2/zhe4 r5/ma5 ?",
+      "de": "Kommst du oft hierher?"
+    },
+    {
+      "id": "h2-l10-s10",
+      "zh": "我有时坐地铁，有时坐公交车。",
+      "words": [
+        "我|wo3",
+        "有时|you3 shi2",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "有时|you3 shi2",
+        "坐|zuo4",
+        "公交车|gong1 jiao1 che1"
+      ],
+      "spoken": "wo2/you3 shi2/zuo4/di4 tie3 , you3 shi2/zuo4/gong1 jiao1 che1 .",
+      "de": "Mal fahre ich U-Bahn, mal Bus."
+    },
+    {
+      "id": "h2-l10-s11",
+      "zh": "他不经常运动。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "经常|jing1 chang2",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "ta1/bu4/jing1 chang2/yun4 dong4 .",
+      "de": "Er macht nicht oft Sport."
+    },
+    {
+      "id": "h2-l10-s12",
+      "zh": "我们经常一起吃饭。",
+      "words": [
+        "我们|wo3 men5",
+        "经常|jing1 chang2",
+        "一起|yi4 qi3",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "wo3 men5/jing1 chang2/yi4 qi3/chi1/fan4 .",
+      "de": "Wir essen oft zusammen."
+    },
+    {
+      "id": "h2-l10-v03",
+      "zh": "保罗有时打篮球。",
+      "words": [
+        "保罗|bao3 luo2",
+        "有时|you3 shi2",
+        "打|da3",
+        "篮球|lan2 qiu2"
+      ],
+      "spoken": "bao3 luo2/you3 shi2/da3/lan2 qiu2 .",
+      "de": "Paul spielt ab und zu Basketball.",
+      "of": "h2-l10-s08"
+    },
+    {
+      "id": "h2-l10-v04",
+      "zh": "你经常去那儿吗？",
+      "words": [
+        "你|ni3",
+        "经常|jing1 chang2",
+        "去|qu4",
+        "那儿|na4 r5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/jing1 chang2/qu4/na4 r5/ma5 ?",
+      "de": "Gehst du oft dorthin?",
+      "of": "h2-l10-s09"
+    },
+    {
+      "id": "h2-l10-s13",
+      "zh": "这本书没意思。",
+      "words": [
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "没意思|mei2 yi4 si5"
+      ],
+      "spoken": "zhe4/ben3/shu1/mei2 yi4 si5 .",
+      "de": "Dieses Buch ist langweilig."
+    },
+    {
+      "id": "h2-l10-s14",
+      "zh": "足球没意思，我不想看。",
+      "words": [
+        "足球|zu2 qiu2",
+        "没意思|mei2 yi4 si5",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "看|kan4"
+      ],
+      "spoken": "zu2 qiu2/mei2 yi4 si5 , wo3/bu4/xiang3/kan4 .",
+      "de": "Fußball ist langweilig, ich will nicht zuschauen."
+    },
+    {
+      "id": "h2-l10-s15",
+      "zh": "你觉得足球有意思还是没意思？",
+      "words": [
+        "你|ni3",
+        "觉得|jue2 de5",
+        "足球|zu2 qiu2",
+        "有意思|you3 yi4 si5",
+        "还是|hai2 shi5",
+        "没意思|mei2 yi4 si5"
+      ],
+      "spoken": "ni3/jue2 de5/zu2 qiu2/you3 yi4 si5/hai2 shi5/mei2 yi4 si5 ?",
+      "de": "Findest du Fußball spannend oder langweilig?"
+    },
+    {
+      "id": "h2-l10-s16",
+      "zh": "今天的课没意思。",
+      "words": [
+        "今天|jin1 tian1",
+        "的|de5",
+        "课|ke4",
+        "没意思|mei2 yi4 si5"
+      ],
+      "spoken": "jin1 tian1/de5/ke4/mei2 yi4 si5 .",
+      "de": "Der Unterricht heute ist langweilig."
+    },
+    {
+      "id": "h2-l10-s17",
+      "zh": "家里没意思，我们出去吧。",
+      "words": [
+        "家|jia1",
+        "里|li3",
+        "没意思|mei2 yi4 si5",
+        "我们|wo3 men5",
+        "出去|chu1 qu4",
+        "吧|ba5"
+      ],
+      "spoken": "jia1/li5/mei2 yi4 si5 , wo3 men5/chu1 qu5/ba5 .",
+      "de": "Zu Hause ist es langweilig, lass uns rausgehen."
+    },
+    {
+      "id": "h2-l10-v05",
+      "zh": "昨天的电影没意思。",
+      "words": [
+        "昨天|zuo2 tian1",
+        "的|de5",
+        "电影|dian4 ying3",
+        "没意思|mei2 yi4 si5"
+      ],
+      "spoken": "zuo2 tian1/de5/dian4 ying3/mei2 yi4 si5 .",
+      "de": "Der Film gestern war langweilig.",
+      "of": "h2-l10-s13"
+    },
+    {
+      "id": "h2-l10-s18",
+      "zh": "我可以跟你一起跑步吗？",
+      "words": [
+        "我|wo3",
+        "可以|ke3 yi3",
+        "跟|gen1",
+        "你|ni3",
+        "一起|yi4 qi3",
+        "跑步|pao3 bu4",
+        "吗|ma5"
+      ],
+      "spoken": "wo2/ke2 yi3/gen1/ni3/yi4 qi2/pao3 bu4/ma5 ?",
+      "de": "Darf ich mit dir joggen?"
+    },
+    {
+      "id": "h2-l10-s19",
+      "zh": "我跟朋友一起去看电影。",
+      "words": [
+        "我|wo3",
+        "跟|gen1",
+        "朋友|peng2 you5",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "看|kan4",
+        "电影|dian4 ying3"
+      ],
+      "spoken": "wo3/gen1/peng2 you5/yi4 qi3/qu4/kan4/dian4 ying3 .",
+      "de": "Ich gehe mit Freunden ins Kino."
+    },
+    {
+      "id": "h2-l10-s20",
+      "zh": "我跟欣怡都喜欢运动。",
+      "words": [
+        "我|wo3",
+        "跟|gen1",
+        "欣怡|xin1 yi2",
+        "都|dou1",
+        "喜欢|xi3 huan5",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "wo3/gen1/xin1 yi2/dou1/xi3 huan5/yun4 dong4 .",
+      "de": "Xinyi und ich machen beide gern Sport.",
+      "lit": "Ich und Xinyi machen beide gern Sport."
+    },
+    {
+      "id": "h2-l10-s21",
+      "zh": "你跟谁一起去？",
+      "words": [
+        "你|ni3",
+        "跟|gen1",
+        "谁|shei2",
+        "一起|yi4 qi3",
+        "去|qu4"
+      ],
+      "spoken": "ni3/gen1/shei2/yi4 qi3/qu4 ?",
+      "de": "Mit wem gehst du hin?"
+    },
+    {
+      "id": "h2-l10-s22",
+      "zh": "跟我来！",
+      "words": [
+        "跟|gen1",
+        "我|wo3",
+        "来|lai2"
+      ],
+      "spoken": "gen1/wo3/lai2 !",
+      "de": "Komm mit!",
+      "lit": "Folge mir!"
+    },
+    {
+      "id": "h2-l10-s23",
+      "zh": "我跟你说一件事。",
+      "words": [
+        "我|wo3",
+        "跟|gen1",
+        "你|ni3",
+        "说|shuo1",
+        "一|yi1",
+        "件|jian4",
+        "事|shi4"
+      ],
+      "spoken": "wo3/gen1/ni3/shuo1/yi2/jian4/shi4 .",
+      "de": "Ich muss dir etwas erzählen.",
+      "lit": "Ich sage dir eine Sache."
+    },
+    {
+      "id": "h2-l10-v06",
+      "zh": "我可以跟你们一起跑步吗？",
+      "words": [
+        "我|wo3",
+        "可以|ke3 yi3",
+        "跟|gen1",
+        "你们|ni3 men5",
+        "一起|yi4 qi3",
+        "跑步|pao3 bu4",
+        "吗|ma5"
+      ],
+      "spoken": "wo2/ke2 yi3/gen1/ni3 men5/yi4 qi2/pao3 bu4/ma5 ?",
+      "de": "Darf ich mit euch joggen?",
+      "of": "h2-l10-s18"
+    },
+    {
+      "id": "h2-l10-v07",
+      "zh": "你跟谁一起吃饭？",
+      "words": [
+        "你|ni3",
+        "跟|gen1",
+        "谁|shei2",
+        "一起|yi4 qi3",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "ni3/gen1/shei2/yi4 qi3/chi1/fan4 ?",
+      "de": "Mit wem isst du?",
+      "of": "h2-l10-s21"
+    },
+    {
+      "id": "h2-l10-s24",
+      "zh": "保罗经常跟他的狗一起跑步。",
+      "words": [
+        "保罗|bao3 luo2",
+        "经常|jing1 chang2",
+        "跟|gen1",
+        "他|ta1",
+        "的|de5",
+        "狗|gou3",
+        "一起|yi4 qi3",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "bao3 luo2/jing1 chang2/gen1/ta1/de5/gou3/yi4 qi2/pao3 bu4 .",
+      "de": "Paul läuft oft mit seinem Hund."
+    },
+    {
+      "id": "h2-l10-s25",
+      "zh": "明天早上我跟你一起跑。",
+      "words": [
+        "明天|ming2 tian1",
+        "早上|zao3 shang5",
+        "我|wo3",
+        "跟|gen1",
+        "你|ni3",
+        "一起|yi4 qi3",
+        "跑|pao3"
+      ],
+      "spoken": "ming2 tian1/zao3 shang5/wo3/gen1/ni3/yi4 qi2/pao3 .",
+      "de": "Morgen früh laufe ich mit dir.",
+      "alt": [
+        "我明天早上跟你一起跑。",
+        "明天我早上跟你一起跑。"
+      ]
+    },
+    {
+      "id": "h2-l10-s26",
+      "zh": "足球有意思吗？",
+      "words": [
+        "足球|zu2 qiu2",
+        "有意思|you3 yi4 si5",
+        "吗|ma5"
+      ],
+      "spoken": "zu2 qiu2/you3 yi4 si5/ma5 ?",
+      "de": "Macht Fußball Spaß?"
+    },
+    {
+      "id": "h2-l10-s27",
+      "zh": "我们六点在门口见吧。",
+      "words": [
+        "我们|wo3 men5",
+        "六|liu4",
+        "点|dian3",
+        "在|zai4",
+        "门口|men2 kou3",
+        "见|jian4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/liu4/dian3/zai4/men2 kou3/jian4/ba5 .",
+      "de": "Treffen wir uns um sechs am Eingang.",
+      "alt": [
+        "六点我们在门口见吧。"
+      ]
+    },
+    {
+      "id": "h2-l10-v08",
+      "zh": "篮球有意思吗？",
+      "words": [
+        "篮球|lan2 qiu2",
+        "有意思|you3 yi4 si5",
+        "吗|ma5"
+      ],
+      "spoken": "lan2 qiu2/you3 yi4 si5/ma5 ?",
+      "de": "Macht Basketball Spaß?",
+      "of": "h2-l10-s26"
+    },
+    {
+      "id": "h2-l11-s01",
+      "zh": "我们去游泳吧！",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "游泳|you2 yong3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/you2 yong3/ba5 !",
+      "de": "Lass uns schwimmen gehen!"
+    },
+    {
+      "id": "h2-l11-s02",
+      "zh": "欣怡喜欢游泳。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "喜欢|xi3 huan5",
+        "游泳|you2 yong3"
+      ],
+      "spoken": "xin1 yi2/xi3 huan5/you2 yong3 .",
+      "de": "Xinyi schwimmt gern."
+    },
+    {
+      "id": "h2-l11-s03",
+      "zh": "快来！",
+      "words": [
+        "快|kuai4",
+        "来|lai2"
+      ],
+      "spoken": "kuai4/lai2 !",
+      "de": "Komm schnell!"
+    },
+    {
+      "id": "h2-l11-s04",
+      "zh": "你会游泳吗？",
+      "words": [
+        "你|ni3",
+        "会|hui4",
+        "游泳|you2 yong3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hui4/you2 yong3/ma5 ?",
+      "de": "Kannst du schwimmen?"
+    },
+    {
+      "id": "h2-l11-s05",
+      "zh": "地铁很快。",
+      "words": [
+        "地铁|di4 tie3",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "di4 tie2/hen3/kuai4 .",
+      "de": "Die U-Bahn ist schnell."
+    },
+    {
+      "id": "h2-l11-s06",
+      "zh": "快吃吧！",
+      "words": [
+        "快|kuai4",
+        "吃|chi1",
+        "吧|ba5"
+      ],
+      "spoken": "kuai4/chi1/ba5 !",
+      "de": "Iss schnell!"
+    },
+    {
+      "id": "h2-l11-s07",
+      "zh": "你游吧，我在这儿等你。",
+      "words": [
+        "你|ni3",
+        "游|you2",
+        "吧|ba5",
+        "我|wo3",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "等|deng3",
+        "你|ni3"
+      ],
+      "spoken": "ni3/you2/ba5 , wo3/zai4/zhe4 r5/deng2/ni3 .",
+      "de": "Schwimm du, ich warte hier auf dich."
+    },
+    {
+      "id": "h2-l11-v01",
+      "zh": "丽娜喜欢游泳。",
+      "words": [
+        "丽娜|li4 na4",
+        "喜欢|xi3 huan5",
+        "游泳|you2 yong3"
+      ],
+      "spoken": "li4 na4/xi3 huan5/you2 yong3 .",
+      "de": "Lena schwimmt gern.",
+      "of": "h2-l11-s02"
+    },
+    {
+      "id": "h2-l11-v02",
+      "zh": "浩然会游泳吗？",
+      "words": [
+        "浩然|hao4 ran2",
+        "会|hui4",
+        "游泳|you2 yong3",
+        "吗|ma5"
+      ],
+      "spoken": "hao4 ran2/hui4/you2 yong3/ma5 ?",
+      "de": "Kann Haoran schwimmen?",
+      "of": "h2-l11-s04"
+    },
+    {
+      "id": "h2-l11-s08",
+      "zh": "欣怡游得很快。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "游|you2",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "xin1 yi2/you2/de5/hen3/kuai4 .",
+      "de": "Xinyi schwimmt schnell."
+    },
+    {
+      "id": "h2-l11-s09",
+      "zh": "丽娜汉字写得很好。",
+      "words": [
+        "丽娜|li4 na4",
+        "汉字|han4 zi4",
+        "写|xie3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/han4 zi4/xie3/de5/hen2/hao3 .",
+      "de": "Lena schreibt die Zeichen gut."
+    },
+    {
+      "id": "h2-l11-s10",
+      "zh": "他跑得不快。",
+      "words": [
+        "他|ta1",
+        "跑|pao3",
+        "得|de5",
+        "不|bu4",
+        "快|kuai4"
+      ],
+      "spoken": "ta1/pao3/de5/bu2/kuai4 .",
+      "de": "Er läuft nicht schnell."
+    },
+    {
+      "id": "h2-l11-s11",
+      "zh": "你游得怎么样？",
+      "words": [
+        "你|ni3",
+        "游|you2",
+        "得|de5",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3/you2/de5/zen3 me5 yang4 ?",
+      "de": "Wie gut schwimmst du?"
+    },
+    {
+      "id": "h2-l11-s12",
+      "zh": "保罗跑得很快。",
+      "words": [
+        "保罗|bao3 luo2",
+        "跑|pao3",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "bao3 luo2/pao3/de5/hen3/kuai4 .",
+      "de": "Paul läuft schnell."
+    },
+    {
+      "id": "h2-l11-s13",
+      "zh": "她唱得很好听。",
+      "words": [
+        "她|ta1",
+        "唱|chang4",
+        "得|de5",
+        "很|hen3",
+        "好听|hao3 ting1"
+      ],
+      "spoken": "ta1/chang4/de5/hen2/hao3 ting1 .",
+      "de": "Sie singt schön."
+    },
+    {
+      "id": "h2-l11-s14",
+      "zh": "你今天来得很早。",
+      "words": [
+        "你|ni3",
+        "今天|jin1 tian1",
+        "来|lai2",
+        "得|de5",
+        "很|hen3",
+        "早|zao3"
+      ],
+      "spoken": "ni3/jin1 tian1/lai2/de5/hen2/zao3 .",
+      "de": "Du bist heute früh gekommen.",
+      "alt": [
+        "今天你来得很早。"
+      ]
+    },
+    {
+      "id": "h2-l11-v03",
+      "zh": "浩然游得很快。",
+      "words": [
+        "浩然|hao4 ran2",
+        "游|you2",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "hao4 ran2/you2/de5/hen3/kuai4 .",
+      "de": "Haoran schwimmt schnell.",
+      "of": "h2-l11-s08"
+    },
+    {
+      "id": "h2-l11-v04",
+      "zh": "我跑得不快。",
+      "words": [
+        "我|wo3",
+        "跑|pao3",
+        "得|de5",
+        "不|bu4",
+        "快|kuai4"
+      ],
+      "spoken": "wo2/pao3/de5/bu2/kuai4 .",
+      "de": "Ich laufe nicht schnell.",
+      "of": "h2-l11-s10"
+    },
+    {
+      "id": "h2-l11-s15",
+      "zh": "欣怡歌唱得很好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "歌|ge1",
+        "唱|chang4",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/ge1/chang4/de5/hen2/hao3 .",
+      "de": "Xinyi singt gut."
+    },
+    {
+      "id": "h2-l11-s16",
+      "zh": "浩然篮球打得不错。",
+      "words": [
+        "浩然|hao4 ran2",
+        "篮球|lan2 qiu2",
+        "打|da3",
+        "得|de5",
+        "不错|bu2 cuo4"
+      ],
+      "spoken": "hao4 ran2/lan2 qiu2/da3/de5/bu2 cuo4 .",
+      "de": "Haoran spielt ganz gut Basketball."
+    },
+    {
+      "id": "h2-l11-s17",
+      "zh": "我写得太慢了。",
+      "words": [
+        "我|wo3",
+        "写|xie3",
+        "得|de5",
+        "太|tai4",
+        "慢|man4",
+        "了|le5"
+      ],
+      "spoken": "wo2/xie3/de5/tai4/man4/le5 .",
+      "de": "Ich schreibe zu langsam."
+    },
+    {
+      "id": "h2-l11-s18",
+      "zh": "你说得太快了。",
+      "words": [
+        "你|ni3",
+        "说|shuo1",
+        "得|de5",
+        "太|tai4",
+        "快|kuai4",
+        "了|le5"
+      ],
+      "spoken": "ni3/shuo1/de5/tai4/kuai4/le5 .",
+      "de": "Du sprichst zu schnell."
+    },
+    {
+      "id": "h2-l11-s19",
+      "zh": "保罗的儿子足球踢得很好。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "儿子|er2 zi5",
+        "足球|zu2 qiu2",
+        "踢|ti1",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "bao3 luo2/de5/er2 zi5/zu2 qiu2/ti1/de5/hen2/hao3 .",
+      "de": "Pauls Sohn spielt gut Fußball."
+    },
+    {
+      "id": "h2-l11-v05",
+      "zh": "丽娜足球踢得不错。",
+      "words": [
+        "丽娜|li4 na4",
+        "足球|zu2 qiu2",
+        "踢|ti1",
+        "得|de5",
+        "不错|bu2 cuo4"
+      ],
+      "spoken": "li4 na4/zu2 qiu2/ti1/de5/bu2 cuo4 .",
+      "de": "Lena spielt ganz gut Fußball.",
+      "of": "h2-l11-s16"
+    },
+    {
+      "id": "h2-l11-s20",
+      "zh": "欣怡游得比我快。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "游|you2",
+        "得|de5",
+        "比|bi3",
+        "我|wo3",
+        "快|kuai4"
+      ],
+      "spoken": "xin1 yi2/you2/de5/bi2/wo3/kuai4 .",
+      "de": "Xinyi schwimmt schneller als ich.",
+      "alt": [
+        "欣怡比我游得快。"
+      ]
+    },
+    {
+      "id": "h2-l11-s21",
+      "zh": "保罗比我跑得快。",
+      "words": [
+        "保罗|bao3 luo2",
+        "比|bi3",
+        "我|wo3",
+        "跑|pao3",
+        "得|de5",
+        "快|kuai4"
+      ],
+      "spoken": "bao3 luo2/bi2/wo2/pao3/de5/kuai4 .",
+      "de": "Paul läuft schneller als ich.",
+      "alt": [
+        "保罗跑得比我快。"
+      ]
+    },
+    {
+      "id": "h2-l11-s22",
+      "zh": "欣怡比浩然唱得好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "比|bi3",
+        "浩然|hao4 ran2",
+        "唱|chang4",
+        "得|de5",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/bi3/hao4 ran2/chang4/de5/hao3 .",
+      "de": "Xinyi singt besser als Haoran.",
+      "alt": [
+        "欣怡唱得比浩然好。"
+      ]
+    },
+    {
+      "id": "h2-l11-s23",
+      "zh": "他跑得比我快多了。",
+      "words": [
+        "他|ta1",
+        "跑|pao3",
+        "得|de5",
+        "比|bi3",
+        "我|wo3",
+        "快|kuai4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "ta1/pao3/de5/bi2/wo3/kuai4/duo1/le5 .",
+      "de": "Er läuft viel schneller als ich.",
+      "alt": [
+        "他比我跑得快多了。"
+      ]
+    },
+    {
+      "id": "h2-l11-s24",
+      "zh": "我游得没有她快。",
+      "words": [
+        "我|wo3",
+        "游|you2",
+        "得|de5",
+        "没有|mei2 you3",
+        "她|ta1",
+        "快|kuai4"
+      ],
+      "spoken": "wo3/you2/de5/mei2 you3/ta1/kuai4 .",
+      "de": "Ich schwimme nicht so schnell wie sie.",
+      "alt": [
+        "我没有她游得快。"
+      ]
+    },
+    {
+      "id": "h2-l11-v06",
+      "zh": "欣怡游得比丽娜快。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "游|you2",
+        "得|de5",
+        "比|bi3",
+        "丽娜|li4 na4",
+        "快|kuai4"
+      ],
+      "spoken": "xin1 yi2/you2/de5/bi3/li4 na4/kuai4 .",
+      "de": "Xinyi schwimmt schneller als Lena.",
+      "alt": [
+        "欣怡比丽娜游得快。"
+      ],
+      "of": "h2-l11-s20"
+    },
+    {
+      "id": "h2-l11-v07",
+      "zh": "保罗比浩然跑得快。",
+      "words": [
+        "保罗|bao3 luo2",
+        "比|bi3",
+        "浩然|hao4 ran2",
+        "跑|pao3",
+        "得|de5",
+        "快|kuai4"
+      ],
+      "spoken": "bao3 luo2/bi3/hao4 ran2/pao3/de5/kuai4 .",
+      "de": "Paul läuft schneller als Haoran.",
+      "alt": [
+        "保罗跑得比浩然快。"
+      ],
+      "of": "h2-l11-s21"
+    },
+    {
+      "id": "h2-l11-s25",
+      "zh": "我游得很慢。",
+      "words": [
+        "我|wo3",
+        "游|you2",
+        "得|de5",
+        "很|hen3",
+        "慢|man4"
+      ],
+      "spoken": "wo3/you2/de5/hen3/man4 .",
+      "de": "Ich schwimme langsam."
+    },
+    {
+      "id": "h2-l11-s26",
+      "zh": "你游得真快！",
+      "words": [
+        "你|ni3",
+        "游|you2",
+        "得|de5",
+        "真|zhen1",
+        "快|kuai4"
+      ],
+      "spoken": "ni3/you2/de5/zhen1/kuai4 !",
+      "de": "Du schwimmst wirklich schnell!"
+    },
+    {
+      "id": "h2-l11-s27",
+      "zh": "我想跟你一起游泳。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "跟|gen1",
+        "你|ni3",
+        "一起|yi4 qi3",
+        "游泳|you2 yong3"
+      ],
+      "spoken": "wo2/xiang3/gen1/ni3/yi4 qi3/you2 yong3 .",
+      "de": "Ich möchte mit dir schwimmen."
+    },
+    {
+      "id": "h2-l11-s28",
+      "zh": "你们都游得很快。",
+      "words": [
+        "你们|ni3 men5",
+        "都|dou1",
+        "游|you2",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "ni3 men5/dou1/you2/de5/hen3/kuai4 .",
+      "de": "Ihr schwimmt alle schnell."
+    },
+    {
+      "id": "h2-l11-v08",
+      "zh": "你跑得真快！",
+      "words": [
+        "你|ni3",
+        "跑|pao3",
+        "得|de5",
+        "真|zhen1",
+        "快|kuai4"
+      ],
+      "spoken": "ni2/pao3/de5/zhen1/kuai4 !",
+      "de": "Du läufst wirklich schnell!",
+      "of": "h2-l11-s26"
+    },
+    {
+      "id": "h2-l12-s01",
+      "zh": "晚上很多人在广场上跳舞。",
+      "words": [
+        "晚上|wan3 shang5",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "在|zai4",
+        "广场|guang3 chang3",
+        "上|shang4",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "wan3 shang5/hen3/duo1/ren2/zai4/guang2 chang3/shang5/tiao4 wu3 .",
+      "de": "Abends tanzen viele Leute auf dem Platz.",
+      "alt": [
+        "很多人晚上在广场上跳舞。"
+      ]
+    },
+    {
+      "id": "h2-l12-s02",
+      "zh": "你会跳舞吗？",
+      "words": [
+        "你|ni3",
+        "会|hui4",
+        "跳舞|tiao4 wu3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hui4/tiao4 wu3/ma5 ?",
+      "de": "Kannst du tanzen?"
+    },
+    {
+      "id": "h2-l12-s03",
+      "zh": "我们一起跳舞吧！",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "跳舞|tiao4 wu3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi3/tiao4 wu3/ba5 !",
+      "de": "Lass uns zusammen tanzen!"
+    },
+    {
+      "id": "h2-l12-s04",
+      "zh": "她们每天晚上都来跳舞。",
+      "words": [
+        "她们|ta1 men5",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "都|dou1",
+        "来|lai2",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "ta1 men5/mei3/tian1/wan3 shang5/dou1/lai2/tiao4 wu3 .",
+      "de": "Sie kommen jeden Abend zum Tanzen.",
+      "alt": [
+        "每天晚上她们都来跳舞。",
+        "每天她们晚上都来跳舞。"
+      ]
+    },
+    {
+      "id": "h2-l12-s05",
+      "zh": "现在广场上人很多。",
+      "words": [
+        "现在|xian4 zai4",
+        "广场|guang3 chang3",
+        "上|shang4",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "xian4 zai4/guang2 chang3/shang5/ren2/hen3/duo1 .",
+      "de": "Jetzt sind viele Leute auf dem Platz.",
+      "alt": [
+        "广场上现在人很多。"
+      ]
+    },
+    {
+      "id": "h2-l12-s06",
+      "zh": "我不会跳舞。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "会|hui4",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "wo3/bu2/hui4/tiao4 wu3 .",
+      "de": "Ich kann nicht tanzen."
+    },
+    {
+      "id": "h2-l12-v01",
+      "zh": "你会唱歌吗？",
+      "words": [
+        "你|ni3",
+        "会|hui4",
+        "唱|chang4",
+        "歌|ge1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hui4/chang4/ge1/ma5 ?",
+      "de": "Kannst du singen?",
+      "of": "h2-l12-s02"
+    },
+    {
+      "id": "h2-l12-v02",
+      "zh": "保罗不会跳舞。",
+      "words": [
+        "保罗|bao3 luo2",
+        "不|bu4",
+        "会|hui4",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "bao3 luo2/bu2/hui4/tiao4 wu3 .",
+      "de": "Paul kann nicht tanzen.",
+      "of": "h2-l12-s06"
+    },
+    {
+      "id": "h2-l12-s07",
+      "zh": "你看看这个！",
+      "words": [
+        "你|ni3",
+        "看看|kan4 kan5",
+        "这个|zhe4 ge5"
+      ],
+      "spoken": "ni3/kan4 kan5/zhe4 ge5 !",
+      "de": "Schau dir das hier mal an!"
+    },
+    {
+      "id": "h2-l12-s08",
+      "zh": "我们休息休息吧。",
+      "words": [
+        "我们|wo3 men5",
+        "休息休息|xiu1 xi5 xiu1 xi5",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/xiu1 xi5 xiu1 xi5/ba5 .",
+      "de": "Lass uns ein bisschen ausruhen."
+    },
+    {
+      "id": "h2-l12-s09",
+      "zh": "他看了看手表。",
+      "words": [
+        "他|ta1",
+        "看了看|kan4 le5 kan4",
+        "手表|shou3 biao3"
+      ],
+      "spoken": "ta1/kan4 le5 kan4/shou2 biao3 .",
+      "de": "Er schaute kurz auf die Uhr."
+    },
+    {
+      "id": "h2-l12-s10",
+      "zh": "一会儿见！",
+      "words": [
+        "一会儿|yi2 hui4 r5",
+        "见|jian4"
+      ],
+      "spoken": "yi2 hui4 r5/jian4 !",
+      "de": "Bis gleich!"
+    },
+    {
+      "id": "h2-l12-s11",
+      "zh": "我们一会儿去广场。",
+      "words": [
+        "我们|wo3 men5",
+        "一会儿|yi2 hui4 r5",
+        "去|qu4",
+        "广场|guang3 chang3"
+      ],
+      "spoken": "wo3 men5/yi2 hui4 r5/qu4/guang2 chang3 .",
+      "de": "Wir gehen gleich auf den Platz.",
+      "alt": [
+        "一会儿我们去广场。"
+      ]
+    },
+    {
+      "id": "h2-l12-s12",
+      "zh": "你来看看！",
+      "words": [
+        "你|ni3",
+        "来|lai2",
+        "看看|kan4 kan5"
+      ],
+      "spoken": "ni3/lai2/kan4 kan5 !",
+      "de": "Komm und sieh mal!"
+    },
+    {
+      "id": "h2-l12-s13",
+      "zh": "我们走走吧。",
+      "words": [
+        "我们|wo3 men5",
+        "走走|zou3 zou5",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zou3 zou5/ba5 .",
+      "de": "Lass uns ein bisschen spazieren gehen."
+    },
+    {
+      "id": "h2-l12-v03",
+      "zh": "你听听这个！",
+      "words": [
+        "你|ni3",
+        "听听|ting1 ting5",
+        "这个|zhe4 ge5"
+      ],
+      "spoken": "ni3/ting1 ting5/zhe4 ge5 !",
+      "de": "Hör dir das mal an!",
+      "of": "h2-l12-s07"
+    },
+    {
+      "id": "h2-l12-v04",
+      "zh": "我们一会儿去超市。",
+      "words": [
+        "我们|wo3 men5",
+        "一会儿|yi2 hui4 r5",
+        "去|qu4",
+        "超市|chao1 shi4"
+      ],
+      "spoken": "wo3 men5/yi2 hui4 r5/qu4/chao1 shi4 .",
+      "de": "Wir gehen gleich in den Supermarkt.",
+      "alt": [
+        "一会儿我们去超市。"
+      ],
+      "of": "h2-l12-s11"
+    },
+    {
+      "id": "h2-l12-s14",
+      "zh": "我不想动。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "动|dong4"
+      ],
+      "spoken": "wo3/bu4/xiang3/dong4 .",
+      "de": "Ich will mich nicht bewegen."
+    },
+    {
+      "id": "h2-l12-s15",
+      "zh": "动一动吧！",
+      "words": [
+        "动一动|dong4 yi5 dong4",
+        "吧|ba5"
+      ],
+      "spoken": "dong4 yi5 dong4/ba5 !",
+      "de": "Beweg dich ein bisschen!"
+    },
+    {
+      "id": "h2-l12-s16",
+      "zh": "小狗动了！",
+      "words": [
+        "小|xiao3",
+        "狗|gou3",
+        "动|dong4",
+        "了|le5"
+      ],
+      "spoken": "xiao2/gou3/dong4/le5 !",
+      "de": "Der kleine Hund hat sich bewegt!"
+    },
+    {
+      "id": "h2-l12-s17",
+      "zh": "吃了饭，我们出去动一动吧。",
+      "words": [
+        "吃|chi1",
+        "了|le5",
+        "饭|fan4",
+        "我们|wo3 men5",
+        "出去|chu1 qu4",
+        "动一动|dong4 yi5 dong4",
+        "吧|ba5"
+      ],
+      "spoken": "chi1/le5/fan4 , wo3 men5/chu1 qu5/dong4 yi5 dong4/ba5 .",
+      "de": "Lass uns nach dem Essen rausgehen und uns ein bisschen bewegen."
+    },
+    {
+      "id": "h2-l12-s18",
+      "zh": "孩子们在广场上玩。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "在|zai4",
+        "广场|guang3 chang3",
+        "上|shang4",
+        "玩|wan2"
+      ],
+      "spoken": "hai2 zi5/men5/zai4/guang2 chang3/shang5/wan2 .",
+      "de": "Die Kinder spielen auf dem Platz."
+    },
+    {
+      "id": "h2-l12-v05",
+      "zh": "浩然不想动。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "想|xiang3",
+        "动|dong4"
+      ],
+      "spoken": "hao4 ran2/bu4/xiang3/dong4 .",
+      "de": "Haoran will sich nicht bewegen.",
+      "of": "h2-l12-s14"
+    },
+    {
+      "id": "h2-l12-s19",
+      "zh": "我们去游游泳吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "游游泳|you2 you5 yong3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/you2 you5 yong3/ba5 .",
+      "de": "Lass uns ein bisschen schwimmen gehen."
+    },
+    {
+      "id": "h2-l12-s20",
+      "zh": "欣怡想跟丽娜一起跳跳舞。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "想|xiang3",
+        "跟|gen1",
+        "丽娜|li4 na4",
+        "一起|yi4 qi3",
+        "跳跳舞|tiao4 tiao5 wu3"
+      ],
+      "spoken": "xin1 yi2/xiang3/gen1/li4 na4/yi4 qi3/tiao4 tiao5 wu3 .",
+      "de": "Xinyi möchte ein bisschen mit Lena tanzen."
+    },
+    {
+      "id": "h2-l12-s21",
+      "zh": "我跑了步，想休息休息。",
+      "words": [
+        "我|wo3",
+        "跑|pao3|跑步",
+        "了|le5",
+        "步|bu4|跑步",
+        "想|xiang3",
+        "休息休息|xiu1 xi5 xiu1 xi5"
+      ],
+      "spoken": "wo2/pao3/le5/bu4 , xiang3/xiu1 xi5 xiu1 xi5 .",
+      "de": "Ich bin gelaufen und möchte mich ein bisschen ausruhen."
+    },
+    {
+      "id": "h2-l12-s22",
+      "zh": "她们跳了舞，一起去吃饭。",
+      "words": [
+        "她们|ta1 men5",
+        "跳|tiao4|跳舞",
+        "了|le5",
+        "舞|wu3|跳舞",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "ta1 men5/tiao4/le5/wu3 , yi4 qi3/qu4/chi1/fan4 .",
+      "de": "Nach dem Tanzen gehen sie zusammen essen.",
+      "lit": "Sie haben getanzt und gehen zusammen essen."
+    },
+    {
+      "id": "h2-l12-s23",
+      "zh": "我们去跑跑步吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "跑跑步|pao3 pao5 bu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/pao3 pao5 bu4/ba5 .",
+      "de": "Lass uns ein bisschen joggen gehen."
+    },
+    {
+      "id": "h2-l12-s24",
+      "zh": "保罗游了泳，现在在家休息。",
+      "words": [
+        "保罗|bao3 luo2",
+        "游|you2|游泳",
+        "了|le5",
+        "泳|yong3|游泳",
+        "现在|xian4 zai4",
+        "在|zai4",
+        "家|jia1",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "bao3 luo2/you2/le5/yong3 , xian4 zai4/zai4/jia1/xiu1 xi5 .",
+      "de": "Paul war schwimmen und ruht sich jetzt zu Hause aus."
+    },
+    {
+      "id": "h2-l12-v06",
+      "zh": "我们去跳跳舞吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "跳跳舞|tiao4 tiao5 wu3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/tiao4 tiao5 wu3/ba5 .",
+      "de": "Lass uns ein bisschen tanzen gehen.",
+      "of": "h2-l12-s19"
+    },
+    {
+      "id": "h2-l12-v07",
+      "zh": "欣怡跑了步，想休息休息。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "跑|pao3|跑步",
+        "了|le5",
+        "步|bu4|跑步",
+        "想|xiang3",
+        "休息休息|xiu1 xi5 xiu1 xi5"
+      ],
+      "spoken": "xin1 yi2/pao3/le5/bu4 , xiang3/xiu1 xi5 xiu1 xi5 .",
+      "de": "Xinyi ist gelaufen und möchte sich ein bisschen ausruhen.",
+      "of": "h2-l12-s21"
+    },
+    {
+      "id": "h2-l12-s25",
+      "zh": "你也来跳舞吧！",
+      "words": [
+        "你|ni3",
+        "也|ye3",
+        "来|lai2",
+        "跳舞|tiao4 wu3",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/ye3/lai2/tiao4 wu3/ba5 !",
+      "de": "Komm doch auch tanzen!"
+    },
+    {
+      "id": "h2-l12-s26",
+      "zh": "我也跟她们一起跳舞了。",
+      "words": [
+        "我|wo3",
+        "也|ye3",
+        "跟|gen1",
+        "她们|ta1 men5",
+        "一起|yi4 qi3",
+        "跳舞|tiao4 wu3",
+        "了|le5"
+      ],
+      "spoken": "wo2/ye3/gen1/ta1 men5/yi4 qi3/tiao4 wu3/le5 .",
+      "de": "Ich habe auch mit ihnen getanzt."
+    },
+    {
+      "id": "h2-l12-s27",
+      "zh": "她们都很喜欢跳舞。",
+      "words": [
+        "她们|ta1 men5",
+        "都|dou1",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "ta1 men5/dou1/hen2/xi3 huan5/tiao4 wu3 .",
+      "de": "Sie tanzen alle sehr gern."
+    },
+    {
+      "id": "h2-l12-s28",
+      "zh": "明天晚上我再来。",
+      "words": [
+        "明天|ming2 tian1",
+        "晚上|wan3 shang5",
+        "我|wo3",
+        "再|zai4",
+        "来|lai2"
+      ],
+      "spoken": "ming2 tian1/wan3 shang5/wo3/zai4/lai2 .",
+      "de": "Morgen Abend komme ich wieder.",
+      "alt": [
+        "我明天晚上再来。",
+        "明天我晚上再来。"
+      ]
+    },
+    {
+      "id": "h2-l12-s29",
+      "zh": "现在我们去广场玩吧。",
+      "words": [
+        "现在|xian4 zai4",
+        "我们|wo3 men5",
+        "去|qu4",
+        "广场|guang3 chang3",
+        "玩|wan2",
+        "吧|ba5"
+      ],
+      "spoken": "xian4 zai4/wo3 men5/qu4/guang2 chang3/wan2/ba5 .",
+      "de": "Lass uns jetzt auf dem Platz spielen gehen.",
+      "alt": [
+        "我们现在去广场玩吧。"
+      ]
+    },
+    {
+      "id": "h2-l12-v08",
+      "zh": "你们也来跳舞吧！",
+      "words": [
+        "你们|ni3 men5",
+        "也|ye3",
+        "来|lai2",
+        "跳舞|tiao4 wu3",
+        "吧|ba5"
+      ],
+      "spoken": "ni3 men5/ye3/lai2/tiao4 wu3/ba5 !",
+      "de": "Kommt doch auch tanzen!",
+      "of": "h2-l12-s25"
     }
   ]
 }
