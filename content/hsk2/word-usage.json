@@ -257,6 +257,12 @@
             "那样|na4 yang4"
           ],
           "text": "„So, auf diese Weise“ vor Verben: 这样做. Mit 的 auch vor Nomen: „so ein …, solche …“."
+        },
+        {
+          "words": [
+            "所以|suo3 yi3"
+          ],
+          "text": "„Deshalb, also“: nennt die Folge, oft nach 因为: 我很累，所以不想去。"
         }
       ],
       "quiz": [
@@ -265,6 +271,13 @@
           "answer": "那样|na4 yang4",
           "wrong": [
             "那么|na4 me5"
+          ]
+        },
+        {
+          "text": "„Es regnet, also bleibe ich zu Hause.“",
+          "answer": "所以|suo3 yi3",
+          "wrong": [
+            "这么|zhe4 me5"
           ]
         }
       ]
@@ -412,6 +425,72 @@
           ]
         }
       ]
+    },
+    {
+      "id": "aber",
+      "de": "aber",
+      "lines": [
+        {
+          "words": [
+            "但是|dan4 shi4"
+          ],
+          "text": "„Aber“ am Anfang des zweiten Satzteils: 我很累，但是很高兴。"
+        },
+        {
+          "words": [
+            "但|dan4"
+          ],
+          "text": "Heißt dasselbe, ist nur kürzer: 很好，但太贵了。"
+        }
+      ],
+      "tip": "Wo 但是 steht, passt auch 但."
+    },
+    {
+      "id": "warum",
+      "de": "warum",
+      "lines": [
+        {
+          "words": [
+            "为什么|wei4 shen2 me5"
+          ],
+          "text": "Fragt nach dem Grund: 你为什么不去？"
+        },
+        {
+          "words": [
+            "怎么|zen3 me5"
+          ],
+          "text": "Fragt vor allem „wie“. Verwundert heißt es auch „wieso“: 你怎么不吃？"
+        }
+      ],
+      "tip": "Wer den Grund wissen will, fragt mit 为什么; mit 怎么 klingt die Frage verwundert.",
+      "quiz": [
+        {
+          "text": "„Wie komme ich zum Bahnhof?“",
+          "answer": "怎么|zen3 me5",
+          "wrong": [
+            "为什么|wei4 shen2 me5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lass-das",
+      "de": "nicht (als Bitte)",
+      "lines": [
+        {
+          "words": [
+            "别|bie2"
+          ],
+          "text": "Bittet oder rät, etwas nicht zu tun: 别走！"
+        },
+        {
+          "words": [
+            "不要|bu2 yao4"
+          ],
+          "text": "Bittet ebenfalls, etwas nicht zu tun. Vor einem Nomen heißt es „nicht wollen“: 我不要这个。"
+        }
+      ],
+      "tip": "别走！ und 不要走！ heißen beide „Geh nicht!“. 不 allein verneint nur eine Aussage: 我不走。"
     }
   ],
   "distinct": [
@@ -471,6 +550,22 @@
         "走|zou3"
       ],
       "why": "Deutsches „sich bewegen“: 走 heißt im Kurs „gehen, weggehen“, 动 „sich rühren“ (我不想动)."
+    },
+    {
+      "words": [
+        "别|bie2",
+        "不|bu4",
+        "没|mei2"
+      ],
+      "why": "Deutsches „nicht“: 别 bittet, etwas zu lassen; 不 und 没 verneinen Aussagen, das erklärt die Gruppe „nicht“ in HSK 1."
+    },
+    {
+      "words": [
+        "已经|yi3 jing1",
+        "就|jiu4",
+        "都|dou1"
+      ],
+      "why": "Deutsches „schon“ heißt im Kurs vorerst 已经. 就 übt HSK 2 als „gleich“ und „dann“, 都 als „alle“; 都 … 了 „schon so spät“ kommt später mit eigener Karte."
     }
   ]
 }

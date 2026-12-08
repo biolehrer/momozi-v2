@@ -2715,6 +2715,874 @@
           }
         }
       ]
+    },
+    {
+      "id": "h2-u04",
+      "title": "Gesund bleiben",
+      "icon": "medicine",
+      "goal": "Du lernst zu sagen, was dir wehtut, nach Gründen zu fragen und sie zu nennen und anderen Ratschläge zu geben.",
+      "lessons": [
+        {
+          "id": "h2-l13",
+          "title": "Mir tut alles weh",
+          "goal": "Du kannst sagen, wie es dir geht und was dir wehtut, und nach dem Grund fragen.",
+          "scene": "Haoran kommt müde ins Café. Ihm tun Kopf und Augen weh.",
+          "kind": "neu",
+          "words": [
+            "累|lei4",
+            "舒服|shu1 fu5",
+            "头|tou2",
+            "疼|teng2",
+            "眼睛|yan3 jing5",
+            "身体|shen1 ti3",
+            "为什么|wei4 shen2 me5"
+          ],
+          "extra": [
+            "感冒|gan3 mao4"
+          ],
+          "grammar": [
+            "h2-g30",
+            "h2-g31"
+          ],
+          "sentences": [
+            "h2-l13-s01",
+            "h2-l13-s02",
+            "h2-l13-s03",
+            "h2-l13-s04",
+            "h2-l13-s08",
+            "h2-l13-s09",
+            "h2-l13-s10",
+            "h2-l13-s11",
+            "h2-l13-s15",
+            "h2-l13-s16",
+            "h2-l13-s19",
+            "h2-l13-s20",
+            "h2-l13-s21",
+            "h2-l13-s25",
+            "h2-l13-s26"
+          ],
+          "practice": [
+            "h2-l13-s05",
+            "h2-l13-s06",
+            "h2-l13-s07",
+            "h2-l13-s12",
+            "h2-l13-s13",
+            "h2-l13-s14",
+            "h2-l13-s17",
+            "h2-l13-s18",
+            "h2-l13-s22",
+            "h2-l13-s23",
+            "h2-l13-s24",
+            "h2-l13-s27",
+            "h2-l13-s28"
+          ],
+          "review": [
+            "h2-l12-s07",
+            "h2-l11-s08"
+          ],
+          "variants": [
+            "h2-l13-v01",
+            "h2-l13-v02",
+            "h2-l13-v03",
+            "h2-l13-v04",
+            "h2-l13-v05",
+            "h2-l13-v06",
+            "h2-l13-v07",
+            "h2-l13-v08"
+          ],
+          "write": [
+            "眼睛|yan3 jing5",
+            "看|kan4",
+            "疼|teng2",
+            "为什么|wei4 shen2 me5"
+          ],
+          "drills": [
+            {
+              "s": "h2-l13-s08",
+              "gap": 2,
+              "wrong": [
+                "远|yuan3",
+                "贵|gui4"
+              ]
+            },
+            {
+              "s": "h2-l13-s19",
+              "gap": 1,
+              "wrong": [
+                "什么|shen2 me5",
+                "怎么样|zen3 me5 yang4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "累|lei4",
+                "舒服|shu1 fu5"
+              ],
+              "extra": [
+                "感冒|gan3 mao4"
+              ],
+              "sentences": [
+                "h2-l13-s01",
+                "h2-l13-s02",
+                "h2-l13-s03",
+                "h2-l13-s04"
+              ],
+              "practice": [
+                "h2-l13-s05",
+                "h2-l13-s06",
+                "h2-l13-s07"
+              ],
+              "variants": [
+                "h2-l13-v01",
+                "h2-l13-v02"
+              ]
+            },
+            {
+              "words": [
+                "头|tou2",
+                "疼|teng2",
+                "眼睛|yan3 jing5",
+                "身体|shen1 ti3"
+              ],
+              "grammar": [
+                "h2-g30"
+              ],
+              "sentences": [
+                "h2-l13-s08",
+                "h2-l13-s09",
+                "h2-l13-s10",
+                "h2-l13-s11"
+              ],
+              "practice": [
+                "h2-l13-s12",
+                "h2-l13-s13",
+                "h2-l13-s14"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l13-s15",
+                "h2-l13-s16"
+              ],
+              "practice": [
+                "h2-l13-s17",
+                "h2-l13-s18"
+              ],
+              "variants": [
+                "h2-l13-v03",
+                "h2-l13-v04"
+              ]
+            },
+            {
+              "words": [
+                "为什么|wei4 shen2 me5"
+              ],
+              "grammar": [
+                "h2-g31"
+              ],
+              "sentences": [
+                "h2-l13-s19",
+                "h2-l13-s20",
+                "h2-l13-s21"
+              ],
+              "practice": [
+                "h2-l13-s22",
+                "h2-l13-s23",
+                "h2-l13-s24"
+              ],
+              "variants": [
+                "h2-l13-v05",
+                "h2-l13-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l13-s25",
+                "h2-l13-s26"
+              ],
+              "practice": [
+                "h2-l13-s27",
+                "h2-l13-s28"
+              ],
+              "review": [
+                "h2-l12-s07",
+                "h2-l11-s08"
+              ],
+              "variants": [
+                "h2-l13-v07",
+                "h2-l13-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l14",
+          "title": "Zu viel Arbeit",
+          "goal": "Du kannst Gründe nennen und sagen, was trotzdem gilt.",
+          "scene": "Xinyi fragt Haoran, warum er so müde ist und nicht zum Arzt geht.",
+          "kind": "neu",
+          "words": [
+            "因为|yin1 wei4",
+            "所以|suo3 yi3",
+            "但是|dan4 shi4",
+            "但|dan4"
+          ],
+          "grammar": [
+            "h2-g32",
+            "h2-g33"
+          ],
+          "sentences": [
+            "h2-l14-s01",
+            "h2-l14-s02",
+            "h2-l14-s03",
+            "h2-l14-s07",
+            "h2-l14-s08",
+            "h2-l14-s11",
+            "h2-l14-s12",
+            "h2-l14-s13",
+            "h2-l14-s17",
+            "h2-l14-s18"
+          ],
+          "practice": [
+            "h2-l14-s04",
+            "h2-l14-s05",
+            "h2-l14-s06",
+            "h2-l14-s09",
+            "h2-l14-s10",
+            "h2-l14-s14",
+            "h2-l14-s15",
+            "h2-l14-s16",
+            "h2-l14-s19",
+            "h2-l14-s20"
+          ],
+          "review": [
+            "h2-l13-s08",
+            "h2-l13-s19"
+          ],
+          "variants": [
+            "h2-l14-v01",
+            "h2-l14-v02",
+            "h2-l14-v03",
+            "h2-l14-v04",
+            "h2-l14-v05",
+            "h2-l14-v06"
+          ],
+          "drills": [
+            {
+              "s": "h2-l14-s01",
+              "gap": 4,
+              "wrong": [
+                "还是|hai2 shi5",
+                "也|ye3"
+              ]
+            },
+            {
+              "s": "h2-l14-s11",
+              "gap": 3,
+              "wrong": [
+                "跟|gen1",
+                "最|zui4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "因为|yin1 wei4",
+                "所以|suo3 yi3"
+              ],
+              "grammar": [
+                "h2-g32"
+              ],
+              "sentences": [
+                "h2-l14-s01",
+                "h2-l14-s02",
+                "h2-l14-s03"
+              ],
+              "practice": [
+                "h2-l14-s04",
+                "h2-l14-s05",
+                "h2-l14-s06"
+              ],
+              "variants": [
+                "h2-l14-v01",
+                "h2-l14-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l14-s07",
+                "h2-l14-s08"
+              ],
+              "practice": [
+                "h2-l14-s09",
+                "h2-l14-s10"
+              ],
+              "variants": [
+                "h2-l14-v03"
+              ]
+            },
+            {
+              "words": [
+                "但是|dan4 shi4",
+                "但|dan4"
+              ],
+              "grammar": [
+                "h2-g33"
+              ],
+              "sentences": [
+                "h2-l14-s11",
+                "h2-l14-s12",
+                "h2-l14-s13"
+              ],
+              "practice": [
+                "h2-l14-s14",
+                "h2-l14-s15",
+                "h2-l14-s16"
+              ],
+              "variants": [
+                "h2-l14-v04",
+                "h2-l14-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l14-s17",
+                "h2-l14-s18"
+              ],
+              "practice": [
+                "h2-l14-s19",
+                "h2-l14-s20"
+              ],
+              "review": [
+                "h2-l13-s08",
+                "h2-l13-s19"
+              ],
+              "variants": [
+                "h2-l14-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr04",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Mir tut alles weh“ und „Zu viel Arbeit“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l15",
+          "title": "In der Apotheke",
+          "goal": "Du kannst sagen, was schon geschehen ist und was noch nicht, und Vermutungen äußern.",
+          "scene": "Lena holt Medizin für Haoran. Der Apotheker fragt, was ihm fehlt.",
+          "kind": "neu",
+          "words": [
+            "药|yao4",
+            "药店|yao4 dian4",
+            "已经|yi3 jing1",
+            "手|shou3",
+            "洗|xi3",
+            "可能|ke3 neng2"
+          ],
+          "grammar": [
+            "h2-g34",
+            "h2-g35"
+          ],
+          "sentences": [
+            "h2-l15-s01",
+            "h2-l15-s02",
+            "h2-l15-s03",
+            "h2-l15-s07",
+            "h2-l15-s08",
+            "h2-l15-s09",
+            "h2-l15-s10",
+            "h2-l15-s13",
+            "h2-l15-s14",
+            "h2-l15-s15",
+            "h2-l15-s18",
+            "h2-l15-s19",
+            "h2-l15-s20",
+            "h2-l15-s24",
+            "h2-l15-s25"
+          ],
+          "practice": [
+            "h2-l15-s04",
+            "h2-l15-s05",
+            "h2-l15-s06",
+            "h2-l15-s11",
+            "h2-l15-s12",
+            "h2-l15-s16",
+            "h2-l15-s17",
+            "h2-l15-s21",
+            "h2-l15-s22",
+            "h2-l15-s23",
+            "h2-l15-s26",
+            "h2-l15-s27"
+          ],
+          "review": [
+            "h2-l14-s01",
+            "h2-l14-s11"
+          ],
+          "variants": [
+            "h2-l15-v01",
+            "h2-l15-v02",
+            "h2-l15-v03",
+            "h2-l15-v04",
+            "h2-l15-v05",
+            "h2-l15-v06",
+            "h2-l15-v07",
+            "h2-l15-v08"
+          ],
+          "write": [
+            "药|yao4",
+            "看病|kan4 bing4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l15-s07",
+              "gap": 1,
+              "wrong": [
+                "最|zui4",
+                "跟|gen1"
+              ]
+            },
+            {
+              "s": "h2-l15-s18",
+              "gap": 1,
+              "wrong": [
+                "跟|gen1",
+                "往|wang3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "药|yao4",
+                "药店|yao4 dian4"
+              ],
+              "sentences": [
+                "h2-l15-s01",
+                "h2-l15-s02",
+                "h2-l15-s03"
+              ],
+              "practice": [
+                "h2-l15-s04",
+                "h2-l15-s05",
+                "h2-l15-s06"
+              ],
+              "variants": [
+                "h2-l15-v01",
+                "h2-l15-v02"
+              ]
+            },
+            {
+              "words": [
+                "已经|yi3 jing1"
+              ],
+              "grammar": [
+                "h2-g34"
+              ],
+              "sentences": [
+                "h2-l15-s07",
+                "h2-l15-s08",
+                "h2-l15-s09",
+                "h2-l15-s10"
+              ],
+              "practice": [
+                "h2-l15-s11",
+                "h2-l15-s12"
+              ],
+              "variants": [
+                "h2-l15-v03",
+                "h2-l15-v04"
+              ]
+            },
+            {
+              "words": [
+                "手|shou3",
+                "洗|xi3"
+              ],
+              "sentences": [
+                "h2-l15-s13",
+                "h2-l15-s14",
+                "h2-l15-s15"
+              ],
+              "practice": [
+                "h2-l15-s16",
+                "h2-l15-s17"
+              ],
+              "variants": [
+                "h2-l15-v05"
+              ]
+            },
+            {
+              "words": [
+                "可能|ke3 neng2"
+              ],
+              "grammar": [
+                "h2-g35"
+              ],
+              "sentences": [
+                "h2-l15-s18",
+                "h2-l15-s19",
+                "h2-l15-s20"
+              ],
+              "practice": [
+                "h2-l15-s21",
+                "h2-l15-s22",
+                "h2-l15-s23"
+              ],
+              "variants": [
+                "h2-l15-v06",
+                "h2-l15-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l15-s24",
+                "h2-l15-s25"
+              ],
+              "practice": [
+                "h2-l15-s26",
+                "h2-l15-s27"
+              ],
+              "review": [
+                "h2-l14-s01",
+                "h2-l14-s11"
+              ],
+              "variants": [
+                "h2-l15-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l16",
+          "title": "Bleib im Bett!",
+          "goal": "Du kannst jemandem raten, was er tun und lassen soll.",
+          "scene": "Paul besucht Haoran und gibt ihm Ratschläge.",
+          "kind": "neu",
+          "words": [
+            "别|bie2",
+            "床|chuang2",
+            "咖啡|ka1 fei1",
+            "奶茶|nai3 cha2",
+            "红茶|hong2 cha2",
+            "绿茶|lv4 cha2",
+            "自己|zi4 ji3"
+          ],
+          "grammar": [
+            "h2-g36",
+            "h2-g37",
+            "h2-g38",
+            "h2-g39"
+          ],
+          "sentences": [
+            "h2-l16-s01",
+            "h2-l16-s02",
+            "h2-l16-s03",
+            "h2-l16-s04",
+            "h2-l16-s08",
+            "h2-l16-s09",
+            "h2-l16-s10",
+            "h2-l16-s14",
+            "h2-l16-s15",
+            "h2-l16-s16",
+            "h2-l16-s19",
+            "h2-l16-s20",
+            "h2-l16-s23",
+            "h2-l16-s24",
+            "h2-l16-s25",
+            "h2-l16-s28",
+            "h2-l16-s29"
+          ],
+          "practice": [
+            "h2-l16-s05",
+            "h2-l16-s06",
+            "h2-l16-s07",
+            "h2-l16-s11",
+            "h2-l16-s12",
+            "h2-l16-s13",
+            "h2-l16-s17",
+            "h2-l16-s18",
+            "h2-l16-s21",
+            "h2-l16-s22",
+            "h2-l16-s26",
+            "h2-l16-s27",
+            "h2-l16-s30",
+            "h2-l16-s31"
+          ],
+          "review": [
+            "h2-l15-s07",
+            "h2-l15-s19"
+          ],
+          "variants": [
+            "h2-l16-v01",
+            "h2-l16-v02",
+            "h2-l16-v03",
+            "h2-l16-v04",
+            "h2-l16-v05",
+            "h2-l16-v06",
+            "h2-l16-v07",
+            "h2-l16-v08",
+            "h2-l16-v09"
+          ],
+          "write": [
+            "红茶|hong2 cha2",
+            "绿茶|lv4 cha2",
+            "花|hua1"
+          ],
+          "drills": [
+            {
+              "s": "h2-l16-s02",
+              "gap": 0,
+              "wrong": [
+                "很|hen3",
+                "最|zui4"
+              ]
+            },
+            {
+              "s": "h2-l16-s24",
+              "gap": 3,
+              "wrong": [
+                "一起|yi4 qi3",
+                "经常|jing1 chang2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "别|bie2",
+                "床|chuang2"
+              ],
+              "grammar": [
+                "h2-g36"
+              ],
+              "sentences": [
+                "h2-l16-s01",
+                "h2-l16-s02",
+                "h2-l16-s03",
+                "h2-l16-s04"
+              ],
+              "practice": [
+                "h2-l16-s05",
+                "h2-l16-s06",
+                "h2-l16-s07"
+              ],
+              "variants": [
+                "h2-l16-v01",
+                "h2-l16-v02"
+              ]
+            },
+            {
+              "words": [
+                "咖啡|ka1 fei1",
+                "奶茶|nai3 cha2",
+                "红茶|hong2 cha2",
+                "绿茶|lv4 cha2"
+              ],
+              "sentences": [
+                "h2-l16-s08",
+                "h2-l16-s09",
+                "h2-l16-s10"
+              ],
+              "practice": [
+                "h2-l16-s11",
+                "h2-l16-s12",
+                "h2-l16-s13"
+              ],
+              "variants": [
+                "h2-l16-v03",
+                "h2-l16-v04"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g37"
+              ],
+              "sentences": [
+                "h2-l16-s14",
+                "h2-l16-s15",
+                "h2-l16-s16"
+              ],
+              "practice": [
+                "h2-l16-s17",
+                "h2-l16-s18"
+              ],
+              "variants": [
+                "h2-l16-v05",
+                "h2-l16-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l16-s19",
+                "h2-l16-s20"
+              ],
+              "practice": [
+                "h2-l16-s21",
+                "h2-l16-s22"
+              ],
+              "variants": [
+                "h2-l16-v07"
+              ]
+            },
+            {
+              "words": [
+                "自己|zi4 ji3"
+              ],
+              "grammar": [
+                "h2-g38"
+              ],
+              "sentences": [
+                "h2-l16-s23",
+                "h2-l16-s24",
+                "h2-l16-s25"
+              ],
+              "practice": [
+                "h2-l16-s26",
+                "h2-l16-s27"
+              ],
+              "variants": [
+                "h2-l16-v08"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g39"
+              ],
+              "sentences": [
+                "h2-l16-s28",
+                "h2-l16-s29"
+              ],
+              "practice": [
+                "h2-l16-s30",
+                "h2-l16-s31"
+              ],
+              "review": [
+                "h2-l15-s07",
+                "h2-l15-s19"
+              ],
+              "variants": [
+                "h2-l16-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-t04",
+          "title": "Test: Gesund bleiben",
+          "goal": "Du zeigst, dass du sagen kannst, was dir wehtut, warum etwas so ist und was jemand besser tun sollte.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h2-l13-s02",
+            "h2-l13-s04",
+            "h2-l13-s08",
+            "h2-l13-s11",
+            "h2-l13-s20",
+            "h2-l13-s25",
+            "h2-l14-s01",
+            "h2-l14-s02",
+            "h2-l14-s08",
+            "h2-l14-s11",
+            "h2-l14-s12",
+            "h2-l14-s17",
+            "h2-l15-s01",
+            "h2-l15-s07",
+            "h2-l15-s08",
+            "h2-l15-s13",
+            "h2-l15-s18",
+            "h2-l15-s19",
+            "h2-l16-s02",
+            "h2-l16-s03",
+            "h2-l16-s09",
+            "h2-l16-s14",
+            "h2-l16-s24",
+            "h2-l16-s28"
+          ],
+          "write": [
+            "眼睛|yan3 jing5",
+            "看|kan4",
+            "疼|teng2",
+            "为什么|wei4 shen2 me5",
+            "药|yao4",
+            "看病|kan4 bing4",
+            "红茶|hong2 cha2",
+            "绿茶|lv4 cha2",
+            "花|hua1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h2-l13-s02",
+                "h2-l13-s04",
+                "h2-l13-s08",
+                "h2-l13-s11",
+                "h2-l13-s20",
+                "h2-l13-s25",
+                "h2-l14-s01",
+                "h2-l14-s02"
+              ]
+            },
+            {
+              "review": [
+                "h2-l14-s08",
+                "h2-l14-s11",
+                "h2-l14-s12",
+                "h2-l14-s17",
+                "h2-l15-s01",
+                "h2-l15-s07",
+                "h2-l15-s08",
+                "h2-l15-s13"
+              ]
+            },
+            {
+              "review": [
+                "h2-l15-s18",
+                "h2-l15-s19",
+                "h2-l16-s02",
+                "h2-l16-s03",
+                "h2-l16-s09",
+                "h2-l16-s14",
+                "h2-l16-s24",
+                "h2-l16-s28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
     }
   ]
 }
