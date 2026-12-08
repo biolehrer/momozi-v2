@@ -4601,6 +4601,850 @@
           }
         }
       ]
+    },
+    {
+      "id": "h2-u06",
+      "title": "Das Frühlingsfest",
+      "icon": "lantern",
+      "goal": "Du lernst, Menschen zu beschreiben, ungefähre Zahlen zu nennen und zu sagen, was wo steht, hängt oder gerade geschieht.",
+      "lessons": [
+        {
+          "id": "h2-l21",
+          "title": "Neujahr bei Oma und Opa",
+          "goal": "Du kannst übers Neujahrsfest sprechen und ungefähre Zahlen nennen.",
+          "scene": "Am Neujahrsabend nimmt Xinyi Lena mit zu ihren Großeltern.",
+          "kind": "neu",
+          "words": [
+            "过年|guo4 nian2",
+            "爷爷|ye2 ye5",
+            "奶奶|nai3 nai5",
+            "小孩儿|xiao3 hai2 r5",
+            "男孩儿|nan2 hai2 r5",
+            "女孩儿|nv3 hai2 r5",
+            "鱼|yu2"
+          ],
+          "grammar": [
+            "h2-g49",
+            "h2-g50"
+          ],
+          "sentences": [
+            "h2-l21-s01",
+            "h2-l21-s02",
+            "h2-l21-s03",
+            "h2-l21-s04",
+            "h2-l21-s08",
+            "h2-l21-s09",
+            "h2-l21-s10",
+            "h2-l21-s11",
+            "h2-l21-s12",
+            "h2-l21-s16",
+            "h2-l21-s17",
+            "h2-l21-s20",
+            "h2-l21-s21",
+            "h2-l21-s22"
+          ],
+          "practice": [
+            "h2-l21-s05",
+            "h2-l21-s06",
+            "h2-l21-s07",
+            "h2-l21-s13",
+            "h2-l21-s14",
+            "h2-l21-s15",
+            "h2-l21-s18",
+            "h2-l21-s19",
+            "h2-l21-s23",
+            "h2-l21-s24"
+          ],
+          "review": [
+            "h2-l20-s06",
+            "h2-l19-s21"
+          ],
+          "variants": [
+            "h2-l21-v01",
+            "h2-l21-v02",
+            "h2-l21-v03",
+            "h2-l21-v04",
+            "h2-l21-v05",
+            "h2-l21-v06"
+          ],
+          "write": [
+            "过年|guo4 nian2",
+            "奶奶|nai3 nai5",
+            "鱼|yu2"
+          ],
+          "drills": [
+            {
+              "s": "h2-l21-s09",
+              "gap": 3,
+              "wrong": [
+                "很|hen3",
+                "也|ye3"
+              ]
+            },
+            {
+              "s": "h2-l21-s12",
+              "gap": 3,
+              "wrong": [
+                "都|dou1",
+                "很|hen3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "过年|guo4 nian2",
+                "爷爷|ye2 ye5",
+                "奶奶|nai3 nai5"
+              ],
+              "sentences": [
+                "h2-l21-s01",
+                "h2-l21-s02",
+                "h2-l21-s03",
+                "h2-l21-s04"
+              ],
+              "practice": [
+                "h2-l21-s05",
+                "h2-l21-s06",
+                "h2-l21-s07"
+              ],
+              "variants": [
+                "h2-l21-v01",
+                "h2-l21-v02"
+              ]
+            },
+            {
+              "words": [
+                "小孩儿|xiao3 hai2 r5",
+                "男孩儿|nan2 hai2 r5",
+                "女孩儿|nv3 hai2 r5"
+              ],
+              "grammar": [
+                "h2-g49"
+              ],
+              "sentences": [
+                "h2-l21-s08",
+                "h2-l21-s09",
+                "h2-l21-s10",
+                "h2-l21-s11",
+                "h2-l21-s12"
+              ],
+              "practice": [
+                "h2-l21-s13",
+                "h2-l21-s14",
+                "h2-l21-s15"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l21-s16",
+                "h2-l21-s17"
+              ],
+              "practice": [
+                "h2-l21-s18",
+                "h2-l21-s19"
+              ],
+              "variants": [
+                "h2-l21-v03",
+                "h2-l21-v04",
+                "h2-l21-v05"
+              ]
+            },
+            {
+              "words": [
+                "鱼|yu2"
+              ],
+              "grammar": [
+                "h2-g50"
+              ],
+              "sentences": [
+                "h2-l21-s20",
+                "h2-l21-s21",
+                "h2-l21-s22"
+              ],
+              "practice": [
+                "h2-l21-s23",
+                "h2-l21-s24"
+              ],
+              "review": [
+                "h2-l20-s06",
+                "h2-l19-s21"
+              ],
+              "variants": [
+                "h2-l21-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l22",
+          "title": "Wer ist wer?",
+          "goal": "Du kannst Menschen beschreiben und sagen, wer zu wem gehört.",
+          "scene": "Über zwanzig Verwandte sind da. Xinyi erklärt Lena, wer wer ist.",
+          "kind": "neu",
+          "words": [
+            "丈夫|zhang4 fu5",
+            "妻子|qi1 zi5",
+            "个子|ge4 zi5",
+            "高|gao1",
+            "笑|xiao4"
+          ],
+          "grammar": [
+            "h2-g51",
+            "h2-g52"
+          ],
+          "sentences": [
+            "h2-l22-s01",
+            "h2-l22-s02",
+            "h2-l22-s03",
+            "h2-l22-s04",
+            "h2-l22-s08",
+            "h2-l22-s09",
+            "h2-l22-s10",
+            "h2-l22-s11",
+            "h2-l22-s15",
+            "h2-l22-s16",
+            "h2-l22-s19",
+            "h2-l22-s20",
+            "h2-l22-s21",
+            "h2-l22-s22",
+            "h2-l22-s25",
+            "h2-l22-s26"
+          ],
+          "practice": [
+            "h2-l22-s05",
+            "h2-l22-s06",
+            "h2-l22-s07",
+            "h2-l22-s12",
+            "h2-l22-s13",
+            "h2-l22-s14",
+            "h2-l22-s17",
+            "h2-l22-s18",
+            "h2-l22-s23",
+            "h2-l22-s24",
+            "h2-l22-s27",
+            "h2-l22-s28"
+          ],
+          "review": [
+            "h2-l21-s09",
+            "h2-l21-s12"
+          ],
+          "variants": [
+            "h2-l22-v01",
+            "h2-l22-v02",
+            "h2-l22-v03",
+            "h2-l22-v04",
+            "h2-l22-v05",
+            "h2-l22-v06",
+            "h2-l22-v07",
+            "h2-l22-v08"
+          ],
+          "write": [
+            "高|gao1",
+            "笑|xiao4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l22-s08",
+              "gap": 3,
+              "wrong": [
+                "忘|wang4",
+                "名|ming2"
+              ]
+            },
+            {
+              "s": "h2-l22-s20",
+              "gap": 2,
+              "wrong": [
+                "多|duo1",
+                "很|hen3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "丈夫|zhang4 fu5",
+                "妻子|qi1 zi5"
+              ],
+              "sentences": [
+                "h2-l22-s01",
+                "h2-l22-s02",
+                "h2-l22-s03",
+                "h2-l22-s04"
+              ],
+              "practice": [
+                "h2-l22-s05",
+                "h2-l22-s06",
+                "h2-l22-s07"
+              ],
+              "variants": [
+                "h2-l22-v01",
+                "h2-l22-v02"
+              ]
+            },
+            {
+              "words": [
+                "个子|ge4 zi5",
+                "高|gao1"
+              ],
+              "grammar": [
+                "h2-g51"
+              ],
+              "sentences": [
+                "h2-l22-s08",
+                "h2-l22-s09",
+                "h2-l22-s10",
+                "h2-l22-s11"
+              ],
+              "practice": [
+                "h2-l22-s12",
+                "h2-l22-s13",
+                "h2-l22-s14"
+              ],
+              "variants": [
+                "h2-l22-v03",
+                "h2-l22-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l22-s15",
+                "h2-l22-s16"
+              ],
+              "practice": [
+                "h2-l22-s17",
+                "h2-l22-s18"
+              ],
+              "variants": [
+                "h2-l22-v05"
+              ]
+            },
+            {
+              "words": [
+                "笑|xiao4"
+              ],
+              "grammar": [
+                "h2-g52"
+              ],
+              "sentences": [
+                "h2-l22-s19",
+                "h2-l22-s20",
+                "h2-l22-s21",
+                "h2-l22-s22"
+              ],
+              "practice": [
+                "h2-l22-s23",
+                "h2-l22-s24"
+              ],
+              "variants": [
+                "h2-l22-v06",
+                "h2-l22-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l22-s25",
+                "h2-l22-s26"
+              ],
+              "practice": [
+                "h2-l22-s27",
+                "h2-l22-s28"
+              ],
+              "review": [
+                "h2-l21-s09",
+                "h2-l21-s12"
+              ],
+              "variants": [
+                "h2-l22-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr06",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Neujahr bei Oma und Opa“ und „Wer ist wer?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l23",
+          "title": "Die Tür steht offen",
+          "goal": "Du kannst sagen, wo etwas ist und was wo steht, hängt oder geschrieben ist.",
+          "scene": "Im Hof hängen Bilder an der Tür, drinnen steht schon das Essen.",
+          "kind": "neu",
+          "words": [
+            "上面|shang4 mian4",
+            "下面|xia4 mian4",
+            "里面|li3 mian4",
+            "外面|wai4 mian4",
+            "着|zhe5",
+            "画|hua4",
+            "肉|rou4"
+          ],
+          "grammar": [
+            "h2-g53",
+            "h2-g54"
+          ],
+          "sentences": [
+            "h2-l23-s01",
+            "h2-l23-s02",
+            "h2-l23-s03",
+            "h2-l23-s04",
+            "h2-l23-s08",
+            "h2-l23-s09",
+            "h2-l23-s10",
+            "h2-l23-s11",
+            "h2-l23-s15",
+            "h2-l23-s16",
+            "h2-l23-s17",
+            "h2-l23-s18",
+            "h2-l23-s21",
+            "h2-l23-s22",
+            "h2-l23-s23",
+            "h2-l23-s24",
+            "h2-l23-s27",
+            "h2-l23-s28"
+          ],
+          "practice": [
+            "h2-l23-s05",
+            "h2-l23-s06",
+            "h2-l23-s07",
+            "h2-l23-s12",
+            "h2-l23-s13",
+            "h2-l23-s14",
+            "h2-l23-s19",
+            "h2-l23-s20",
+            "h2-l23-s25",
+            "h2-l23-s26",
+            "h2-l23-s29",
+            "h2-l23-s30"
+          ],
+          "review": [
+            "h2-l22-s09",
+            "h2-l22-s20"
+          ],
+          "variants": [
+            "h2-l23-v01",
+            "h2-l23-v02",
+            "h2-l23-v03",
+            "h2-l23-v04",
+            "h2-l23-v05",
+            "h2-l23-v06",
+            "h2-l23-v07",
+            "h2-l23-v08"
+          ],
+          "write": [
+            "画|hua4",
+            "肉|rou4",
+            "外面|wai4 mian4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l23-s10",
+              "gap": 2,
+              "wrong": [
+                "得|de5",
+                "吗|ma5"
+              ]
+            },
+            {
+              "s": "h2-l23-s21",
+              "gap": 1,
+              "wrong": [
+                "着|zhe5",
+                "了|le5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "上面|shang4 mian4",
+                "下面|xia4 mian4",
+                "里面|li3 mian4",
+                "外面|wai4 mian4"
+              ],
+              "sentences": [
+                "h2-l23-s01",
+                "h2-l23-s02",
+                "h2-l23-s03",
+                "h2-l23-s04"
+              ],
+              "practice": [
+                "h2-l23-s05",
+                "h2-l23-s06",
+                "h2-l23-s07"
+              ],
+              "variants": [
+                "h2-l23-v01",
+                "h2-l23-v02"
+              ]
+            },
+            {
+              "words": [
+                "着|zhe5"
+              ],
+              "grammar": [
+                "h2-g53"
+              ],
+              "sentences": [
+                "h2-l23-s08",
+                "h2-l23-s09",
+                "h2-l23-s10",
+                "h2-l23-s11"
+              ],
+              "practice": [
+                "h2-l23-s12",
+                "h2-l23-s13",
+                "h2-l23-s14"
+              ],
+              "variants": [
+                "h2-l23-v03",
+                "h2-l23-v04"
+              ]
+            },
+            {
+              "words": [
+                "画|hua4",
+                "肉|rou4"
+              ],
+              "sentences": [
+                "h2-l23-s15",
+                "h2-l23-s16",
+                "h2-l23-s17",
+                "h2-l23-s18"
+              ],
+              "practice": [
+                "h2-l23-s19",
+                "h2-l23-s20"
+              ],
+              "variants": [
+                "h2-l23-v05",
+                "h2-l23-v06"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g54"
+              ],
+              "sentences": [
+                "h2-l23-s21",
+                "h2-l23-s22",
+                "h2-l23-s23",
+                "h2-l23-s24"
+              ],
+              "practice": [
+                "h2-l23-s25",
+                "h2-l23-s26"
+              ],
+              "variants": [
+                "h2-l23-v07",
+                "h2-l23-v08"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l23-s27",
+                "h2-l23-s28"
+              ],
+              "practice": [
+                "h2-l23-s29",
+                "h2-l23-s30"
+              ],
+              "review": [
+                "h2-l22-s09",
+                "h2-l22-s20"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l24",
+          "title": "Alle sind fröhlich",
+          "goal": "Du kannst sagen, was gerade nebenher geschieht und wie jemand etwas tut.",
+          "scene": "Beim Essen lachen und erzählen alle. Spät fahren sie zurück.",
+          "kind": "neu",
+          "words": [
+            "回来|hui2 lai2",
+            "回去|hui2 qu4",
+            "开学|kai1 xue2",
+            "地|de5"
+          ],
+          "grammar": [
+            "h2-g55",
+            "h2-g56"
+          ],
+          "sentences": [
+            "h2-l24-s01",
+            "h2-l24-s02",
+            "h2-l24-s03",
+            "h2-l24-s04",
+            "h2-l24-s07",
+            "h2-l24-s08",
+            "h2-l24-s09",
+            "h2-l24-s10",
+            "h2-l24-s13",
+            "h2-l24-s14",
+            "h2-l24-s17",
+            "h2-l24-s18",
+            "h2-l24-s19",
+            "h2-l24-s22",
+            "h2-l24-s23"
+          ],
+          "practice": [
+            "h2-l24-s05",
+            "h2-l24-s06",
+            "h2-l24-s11",
+            "h2-l24-s12",
+            "h2-l24-s15",
+            "h2-l24-s16",
+            "h2-l24-s20",
+            "h2-l24-s21",
+            "h2-l24-s24",
+            "h2-l24-s25"
+          ],
+          "review": [
+            "h2-l23-s21",
+            "h2-l23-s09"
+          ],
+          "variants": [
+            "h2-l24-v01",
+            "h2-l24-v02",
+            "h2-l24-v03",
+            "h2-l24-v04",
+            "h2-l24-v05",
+            "h2-l24-v06",
+            "h2-l24-v07"
+          ],
+          "write": [
+            "回来|hui2 lai2",
+            "开学|kai1 xue2"
+          ],
+          "drills": [
+            {
+              "s": "h2-l24-s07",
+              "gap": 3,
+              "wrong": [
+                "得|de5",
+                "吗|ma5"
+              ]
+            },
+            {
+              "s": "h2-l24-s17",
+              "gap": 2,
+              "wrong": [
+                "得|de5",
+                "着|zhe5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "回来|hui2 lai2",
+                "回去|hui2 qu4"
+              ],
+              "sentences": [
+                "h2-l24-s01",
+                "h2-l24-s02",
+                "h2-l24-s03",
+                "h2-l24-s04"
+              ],
+              "practice": [
+                "h2-l24-s05",
+                "h2-l24-s06"
+              ],
+              "variants": [
+                "h2-l24-v01",
+                "h2-l24-v02"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g55"
+              ],
+              "sentences": [
+                "h2-l24-s07",
+                "h2-l24-s08",
+                "h2-l24-s09",
+                "h2-l24-s10"
+              ],
+              "practice": [
+                "h2-l24-s11",
+                "h2-l24-s12"
+              ],
+              "variants": [
+                "h2-l24-v03",
+                "h2-l24-v04"
+              ]
+            },
+            {
+              "words": [
+                "开学|kai1 xue2"
+              ],
+              "sentences": [
+                "h2-l24-s13",
+                "h2-l24-s14"
+              ],
+              "practice": [
+                "h2-l24-s15",
+                "h2-l24-s16"
+              ],
+              "variants": [
+                "h2-l24-v05"
+              ]
+            },
+            {
+              "words": [
+                "地|de5"
+              ],
+              "grammar": [
+                "h2-g56"
+              ],
+              "sentences": [
+                "h2-l24-s17",
+                "h2-l24-s18",
+                "h2-l24-s19"
+              ],
+              "practice": [
+                "h2-l24-s20",
+                "h2-l24-s21"
+              ],
+              "variants": [
+                "h2-l24-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l24-s22",
+                "h2-l24-s23"
+              ],
+              "practice": [
+                "h2-l24-s24",
+                "h2-l24-s25"
+              ],
+              "review": [
+                "h2-l23-s21",
+                "h2-l23-s09"
+              ],
+              "variants": [
+                "h2-l24-v07"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-t06",
+          "title": "Test: Das Frühlingsfest",
+          "goal": "Du zeigst, dass du Menschen beschreiben, ungefähre Zahlen nennen und sagen kannst, was wo steht und was nebenher geschieht.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h2-l21-s01",
+            "h2-l21-s03",
+            "h2-l21-s08",
+            "h2-l21-s09",
+            "h2-l21-s21",
+            "h2-l21-s22",
+            "h2-l22-s01",
+            "h2-l22-s08",
+            "h2-l22-s09",
+            "h2-l22-s19",
+            "h2-l22-s20",
+            "h2-l22-s26",
+            "h2-l23-s01",
+            "h2-l23-s08",
+            "h2-l23-s09",
+            "h2-l23-s17",
+            "h2-l23-s21",
+            "h2-l23-s23",
+            "h2-l24-s03",
+            "h2-l24-s07",
+            "h2-l24-s08",
+            "h2-l24-s14",
+            "h2-l24-s17",
+            "h2-l24-s19"
+          ],
+          "write": [
+            "过年|guo4 nian2",
+            "奶奶|nai3 nai5",
+            "鱼|yu2",
+            "高|gao1",
+            "笑|xiao4",
+            "画|hua4",
+            "肉|rou4",
+            "外面|wai4 mian4",
+            "回来|hui2 lai2",
+            "开学|kai1 xue2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h2-l21-s01",
+                "h2-l21-s03",
+                "h2-l21-s08",
+                "h2-l21-s09",
+                "h2-l21-s21",
+                "h2-l21-s22",
+                "h2-l22-s01",
+                "h2-l22-s08"
+              ]
+            },
+            {
+              "review": [
+                "h2-l22-s09",
+                "h2-l22-s19",
+                "h2-l22-s20",
+                "h2-l22-s26",
+                "h2-l23-s01",
+                "h2-l23-s08",
+                "h2-l23-s09",
+                "h2-l23-s17"
+              ]
+            },
+            {
+              "review": [
+                "h2-l23-s21",
+                "h2-l23-s23",
+                "h2-l24-s03",
+                "h2-l24-s07",
+                "h2-l24-s08",
+                "h2-l24-s14",
+                "h2-l24-s17",
+                "h2-l24-s19"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
     }
   ]
 }

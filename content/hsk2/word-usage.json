@@ -6,7 +6,10 @@
   },
   "usage": {
     "正|zheng4": "Vor dem Verb „gerade“; betont den Moment und hat meist 呢 am Ende: 我正写汉字呢。 Ohne Betonung reicht 在.",
-    "时|shi2": "Nach einer Handlung kurz für … 的时候, „wenn, während“: 上课时 heißt dasselbe wie 上课的时候."
+    "时|shi2": "Nach einer Handlung kurz für … 的时候, „wenn, während“: 上课时 heißt dasselbe wie 上课的时候.",
+    "小孩儿|xiao3 hai2 r5": "Umgangssprachlich für ein kleines Kind: 那个小孩儿三岁多。 Das eigene Kind, auch erwachsen, heißt 孩子.",
+    "丈夫|zhang4 fu5": "Der Ehemann, neutral gesagt: 她丈夫是医生。 Höflicher klingt 她先生.",
+    "外面|wai4 mian4": "„Draußen“, Ortswort, steht auch allein: 外面很冷。 Heißt dasselbe wie 外边."
   },
   "groups": [
     {
@@ -617,6 +620,113 @@
           ]
         }
       ]
+    },
+    {
+      "id": "gross",
+      "de": "groß",
+      "lines": [
+        {
+          "words": [
+            "大|da4"
+          ],
+          "text": "Groß an Größe, auch beim Alter: 你多大？"
+        },
+        {
+          "words": [
+            "高|gao1"
+          ],
+          "text": "Hoch, und bei Menschen „groß gewachsen“: 他个子很高。"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Er ist sehr groß gewachsen.“",
+          "answer": "高|gao1",
+          "wrong": [
+            "大|da4"
+          ]
+        },
+        {
+          "text": "„Wie alt bist du?“",
+          "answer": "大|da4",
+          "wrong": [
+            "高|gao1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ortswort-kurz",
+      "de": "auf, unter, in",
+      "lines": [
+        {
+          "words": [
+            "上|shang4",
+            "下|xia4",
+            "里|li3"
+          ],
+          "text": "Kurz, direkt nach einem Nomen: 学校里 „in der Schule“."
+        },
+        {
+          "words": [
+            "上面|shang4 mian4",
+            "下面|xia4 mian4",
+            "里面|li3 mian4"
+          ],
+          "text": "Ortswörter, stehen auch allein: 上面有什么？"
+        }
+      ],
+      "tip": "Nach einem Nomen gehen beide: 桌子上 und 桌子上面. Allein steht nur die lange Form.",
+      "quiz": [
+        {
+          "text": "Ohne Nomen davor: „Was ist da drinnen?“",
+          "answer": "里面|li3 mian4",
+          "wrong": [
+            "里|li3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zurueck",
+      "de": "zurück",
+      "lines": [
+        {
+          "words": [
+            "回|hui2"
+          ],
+          "text": "Mit einem Ort dahinter: 回家 „nach Hause gehen“."
+        },
+        {
+          "words": [
+            "回来|hui2 lai2"
+          ],
+          "text": "Ohne Ort: zurückkommen, hierher: 你什么时候回来？"
+        },
+        {
+          "words": [
+            "回去|hui2 qu4"
+          ],
+          "text": "Ohne Ort: zurückgehen, dorthin: 我们回去吧。"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Am Telefon zu Hause: „Wann kommst du zurück?“",
+          "answer": "回来|hui2 lai2",
+          "wrong": [
+            "回去|hui2 qu4"
+          ]
+        },
+        {
+          "text": "Mit 家 dahinter: „Ich gehe nach Hause.“",
+          "answer": "回|hui2",
+          "wrong": [
+            "回来|hui2 lai2",
+            "回去|hui2 qu4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -731,6 +841,29 @@
         "小时|xiao3 shi2"
       ],
       "why": "Deutsches „Zeit“: 时 übt der Kurs nur nach einer Handlung, kurz für … 的时候. „Zeit, die man hat“ heißt 时间, „Stunde“ 小时; das erklärt HSK 1."
+    },
+    {
+      "words": [
+        "小孩儿|xiao3 hai2 r5",
+        "孩子|hai2 zi5",
+        "小朋友|xiao3 peng2 you3"
+      ],
+      "why": "Deutsches „Kind“: 小孩儿 sagt man umgangssprachlich für kleine Kinder; 孩子 und 小朋友 erklärt die Gruppe „Kind“ in HSK 1, die Zeile zu 小孩儿 den Unterschied."
+    },
+    {
+      "words": [
+        "丈夫|zhang4 fu5",
+        "先生|xian1 sheng5"
+      ],
+      "why": "Deutsches „Ehemann“: 丈夫 ist das neutrale Wort. 先生 heißt vor allem „Herr“ (王先生), als „ihr Mann“ klingt es höflicher; so steht es in der Gruppe „Frau, Herr“ in HSK 1."
+    },
+    {
+      "words": [
+        "外面|wai4 mian4",
+        "外边|wai4 bian5",
+        "外|wai4"
+      ],
+      "why": "Deutsches „draußen, außen“: 外面 und 外边 heißen dasselbe, 外 steckt in beiden. Das erklären die Gruppe „draußen“ in HSK 1 und die Zeile zu 外面."
     }
   ]
 }
