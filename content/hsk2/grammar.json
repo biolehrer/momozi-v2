@@ -308,6 +308,384 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-g10",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 105",
+      "title": "Der Rote, der Billige: 红色的, 便宜的",
+      "summary": "Ein Wort mit 的 dahinter steht für ein Ding, das man nicht noch einmal nennt: 红色的 „die rote“, 便宜的 „die billige“.",
+      "explain": [
+        "Wenn klar ist, worum es geht, lässt man das Nomen nach 的 einfach weg. Statt 红色的包 sagt man kurz 红色的: 我要红色的。 Ich nehme die rote.",
+        "Vor 的 kann eine Farbe stehen (白色的, die weiße), ein Adjektiv (便宜的, die billige) oder eine Person (妈妈的, die von Mama).",
+        "Im Deutschen hilft oft „die …“ oder „eine …“: 有绿色的吗？ Gibt es die auch in Grün?"
+      ],
+      "patterns": [
+        {
+          "form": "Farbe / Adjektiv + 的",
+          "de": "der, die, das …e (die rote, die billige)"
+        },
+        {
+          "form": "Person + 的",
+          "de": "der, die, das von …"
+        }
+      ],
+      "examples": [
+        "h2-l05-s08",
+        "h2-l05-s09",
+        "h2-l05-s10"
+      ],
+      "pitfalls": [
+        "Ohne 的 meint man eher die Farbe selbst: 我喜欢红色 „Ich mag Rot“, aber 我喜欢红色的 „Ich mag die rote“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g11",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 99, 126, 138",
+      "title": "Oder? 红色的还是黑色的？",
+      "summary": "还是 verbindet in Fragen zwei Möglichkeiten: 你要红色的还是黑色的？ Möchtest du die rote oder die schwarze?",
+      "explain": [
+        "还是 heißt in Fragen „oder“. Die Frage braucht kein 吗 am Ende, denn die Antwort ist eine der beiden Möglichkeiten: 你喝茶还是喝水？ Trinkst du Tee oder Wasser?",
+        "Vor die erste Möglichkeit kann man noch 是 setzen, das klingt etwas deutlicher: 我们是今天去，还是明天去？ Gehen wir heute oder morgen?",
+        "In Aussagen sagt man für „oder“ ein anderes Wort; das kommt später."
+      ],
+      "patterns": [
+        {
+          "form": "A 还是 B？",
+          "de": "A oder B?"
+        },
+        {
+          "form": "(是) A，还是 B？",
+          "de": "A oder B?"
+        }
+      ],
+      "examples": [
+        "h2-l05-s20",
+        "h2-l05-s21",
+        "h2-l05-s22"
+      ],
+      "pitfalls": [
+        "Kein 吗 in der Frage mit 还是: 你要红色的还是黑色的？, nicht … 黑色的吗？"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g12",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 95, 131",
+      "title": "Vergleichen: 网上比商场便宜",
+      "summary": "A 比 B + Adjektiv: A ist …er als B. 网上比商场便宜。 Im Netz ist es billiger als im Kaufhaus.",
+      "explain": [
+        "Zum Vergleichen steht 比 zwischen den beiden Dingen, das Adjektiv kommt ans Ende: 我哥哥比我大。 Mein Bruder ist älter als ich.",
+        "Das Adjektiv bleibt, wie es ist: Aus „billig“ wird „billiger“ allein durch 比. Ein 很 davor geht nicht: 这个比那个贵, nicht 这个比那个很贵.",
+        "Gefragt wird wie immer mit 吗 am Ende: 北京比汉堡冷吗？ Ist es in Peking kälter als in Hamburg?"
+      ],
+      "patterns": [
+        {
+          "form": "A + 比 + B + Adjektiv",
+          "de": "A ist …er als B"
+        }
+      ],
+      "examples": [
+        "h2-l06-s07",
+        "h2-l06-s08",
+        "h2-l06-s09"
+      ],
+      "pitfalls": [
+        "Kein 很 oder 非常 vor dem Adjektiv im Satz mit 比. Wie viel teurer etwas ist, kommt in Lektion {lektion:h2-g15}."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g13",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 80",
+      "title": "Zehntausend: 万",
+      "summary": "Chinesisch zählt große Zahlen in Zehntausendern: 一万 (yí wàn) ist 10.000, 十万 ist 100.000.",
+      "explain": [
+        "Nach 千 (tausend) kommt eine eigene Stufe: 万 „zehntausend“. 两万 sind 20.000, 三万五千 sind 35.000.",
+        "Größere Zahlen zählt man in 万 weiter: 十万 sind 100.000, 一百万 (yì bǎi wàn) eine Million, 一千万 (yì qiān wàn) zehn Millionen.",
+        "多 nach einer runden Zahl heißt „über, mehr als“: 两千多万 „über zwanzig Millionen“, 二十多岁 „über zwanzig Jahre alt“."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 万",
+          "de": "Zahl mal 10.000"
+        },
+        {
+          "form": "runde Zahl + 多",
+          "de": "über …, mehr als …"
+        }
+      ],
+      "examples": [
+        "h2-l06-s19",
+        "h2-l06-s20",
+        "h2-l06-s21"
+      ],
+      "pitfalls": [
+        "Für 100.000 sagt man 十万, nicht 一百千."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g14",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 81, 82, 108",
+      "title": "Zählwörter: 一条裤子, 一包东西",
+      "summary": "条 zählt lange Dinge wie Hosen, 包 zählt, was in einer Tüte oder Packung steckt.",
+      "explain": [
+        "Zwischen Zahl und Nomen steht immer ein Zählwort. Neben 个 gibt es Zählwörter für bestimmte Dinge: 条 für Langes und Schmales, etwa 一条裤子 „eine Hose“.",
+        "Manche Nomen werden selbst zum Zählwort: 一包苹果 „eine Tüte Äpfel“, 一杯茶 „eine Tasse Tee“. Gezählt wird dann der Behälter.",
+        "Auch nach 这 und 那 steht das Zählwort: 这条裤子 „diese Hose“. Ist klar, worum es geht, fällt das Nomen weg: 我要这条。 Ich nehme diese."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl / 这 / 那 + 条 + Nomen",
+          "de": "für lange Dinge wie Hosen"
+        },
+        {
+          "form": "Zahl + 包 + Nomen",
+          "de": "eine Tüte, eine Packung …"
+        }
+      ],
+      "examples": [
+        "h2-l07-s01",
+        "h2-l07-s02",
+        "h2-l07-s03"
+      ],
+      "pitfalls": [
+        "Hosen zählt man mit 条, nicht mit 件; 件 gilt für Oberteile und Kleidung allgemein: 一件衣服."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g15",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 132, 124",
+      "title": "Wie viel mehr? 贵一点儿, 长多了, 贵两百块",
+      "summary": "Hinter dem Adjektiv im Satz mit 比 steht, wie groß der Unterschied ist: 一点儿 „etwas“, 多了 „viel“ oder eine genaue Menge.",
+      "explain": [
+        "一点儿 hinter dem Adjektiv heißt „etwas, ein bisschen“: 这个手表比那个贵一点儿。 Diese Uhr ist etwas teurer als die da.",
+        "多了 hinter dem Adjektiv heißt „viel“: 这条裤子比那条长多了。 Diese Hose ist viel länger als die da.",
+        "Eine genaue Menge steht ebenfalls hinter dem Adjektiv: 贵两百块 „200 Yuan teurer“, 大六岁 „sechs Jahre älter“."
+      ],
+      "patterns": [
+        {
+          "form": "A 比 B + Adjektiv + 一点儿",
+          "de": "etwas …er"
+        },
+        {
+          "form": "A 比 B + Adjektiv + 多了",
+          "de": "viel …er"
+        },
+        {
+          "form": "A 比 B + Adjektiv + Menge",
+          "de": "um … …er"
+        }
+      ],
+      "examples": [
+        "h2-l07-s12",
+        "h2-l07-s13",
+        "h2-l07-s14"
+      ],
+      "pitfalls": [
+        "Der Unterschied steht hinter dem Adjektiv: 贵两百块, nicht 两百块贵."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g16",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 133, 129",
+      "title": "Nicht so … wie: 没有 … 贵; 有 … 吗？",
+      "summary": "A 没有 B + Adjektiv: A ist nicht so … wie B. Mit 有 … 吗 fragt man, ob A an B heranreicht.",
+      "explain": [
+        "没有 zwischen zwei Dingen sagt, dass das erste nicht an das zweite heranreicht: 这个手表没有那个贵。 Diese Uhr ist nicht so teuer wie die da.",
+        "Gefragt wird mit 有 … 吗: 这个手表有那个贵吗？ Ist diese Uhr so teuer wie die da?",
+        "有 kann auch vor einer Menge stehen und fragen, ob sie erreicht wird: 从这儿到车站有十分钟吗？ Sind es von hier bis zur Station überhaupt zehn Minuten?"
+      ],
+      "patterns": [
+        {
+          "form": "A + 没有 + B + Adjektiv",
+          "de": "A ist nicht so … wie B"
+        },
+        {
+          "form": "A + 有 + B + Adjektiv + 吗？",
+          "de": "Ist A so … wie B?"
+        },
+        {
+          "form": "有 + Menge + 吗？",
+          "de": "Sind es überhaupt …?"
+        }
+      ],
+      "examples": [
+        "h2-l07-s23",
+        "h2-l07-s24",
+        "h2-l07-s25"
+      ],
+      "pitfalls": [
+        "„Nicht so teuer wie“ heißt 没有 … 贵. 不比 … 贵 heißt etwas anderes: „nicht teurer als“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g17",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 137",
+      "title": "Schenken: 送给妈妈一个包",
+      "summary": "送给 + Person + Sache: jemandem etwas schenken. 我要送给妈妈一个包。 Ich schenke Mama eine Tasche.",
+      "explain": [
+        "送 heißt „schenken“. Wer etwas bekommt, steht mit 给 direkt nach dem Verb, danach folgt die Sache: 送给妈妈一个包 „Mama eine Tasche schenken“.",
+        "Ohne 给 geht es auch: 送你一个苹果 „dir einen Apfel schenken“. Mit 给 klingt es deutlicher.",
+        "送 hat noch andere Bedeutungen, etwa „bringen“ oder „begleiten“. Die kommen später."
+      ],
+      "patterns": [
+        {
+          "form": "送给 + Person + Sache",
+          "de": "jemandem etwas schenken"
+        },
+        {
+          "form": "送 + Person + Sache",
+          "de": "ebenso, kürzer"
+        }
+      ],
+      "examples": [
+        "h2-l08-s01",
+        "h2-l08-s02",
+        "h2-l08-s03"
+      ],
+      "pitfalls": [
+        "Erst die Person, dann die Sache: 送给妈妈一个包, nicht 送给一个包妈妈."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g18",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 128",
+      "title": "Neu oder kaputt: 这个手表是新的",
+      "summary": "是 + Adjektiv + 的 sagt, zu welcher Art etwas gehört: 这个书包是新的。 Diese Schultasche ist neu.",
+      "explain": [
+        "Mit 是 … 的 ordnet man etwas einer Art zu: neu oder alt, kaputt, rot oder schwarz. 那个包是红色的。 Die Tasche da ist rot.",
+        "Das ist der Ausdruck mit 的 aus Lektion {lektion:h2-g10}, nur nach 是: 红色的 „eine rote“, 是红色的 „ist eine rote“.",
+        "坏了 mit 了 sagt dagegen, dass etwas kaputtgegangen ist: 我的手机坏了。 Mein Handy ist kaputt."
+      ],
+      "patterns": [
+        {
+          "form": "A + 是 + Adjektiv / Farbe + 的",
+          "de": "A ist (ein) …"
+        },
+        {
+          "form": "A + 坏了",
+          "de": "A ist kaputtgegangen"
+        }
+      ],
+      "examples": [
+        "h2-l08-s13",
+        "h2-l08-s15",
+        "h2-l08-s16"
+      ],
+      "pitfalls": [
+        "Bei Farben braucht der Satz 是 … 的: 那个包是红色的, nicht 那个包红色."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g19",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 78",
+      "title": "So: 这么, 那么, 这样, 那样",
+      "summary": "这么 und 那么 stehen vor Adjektiven („so teuer“), 这样 und 那样 vor Verben („so machen“) und mit 的 vor Nomen („so eine …“).",
+      "explain": [
+        "这么 und 那么 heißen „so“ vor einem Adjektiv: 这个包这么贵！ Diese Tasche ist so teuer! 这 zeigt auf Nahes, 那 auf Entferntes.",
+        "这样 und 那样 sagen, wie man etwas tut: 这个菜这样做。 Dieses Gericht macht man so. Mit 的 beschreiben sie ein Nomen: 那样的衣服 „solche Kleidung“.",
+        "Im Vergleich mit 没有 steht oft 这么 oder 那么: 网上没有商场那么贵。 Im Netz ist es nicht so teuer wie im Kaufhaus."
+      ],
+      "patterns": [
+        {
+          "form": "这么 / 那么 + Adjektiv",
+          "de": "so …"
+        },
+        {
+          "form": "这样 / 那样 + Verb",
+          "de": "so, auf diese Weise …"
+        },
+        {
+          "form": "这样的 / 那样的 + Nomen",
+          "de": "so ein …, solche …"
+        }
+      ],
+      "examples": [
+        "h2-l08-s24",
+        "h2-l08-s26",
+        "h2-l08-s27"
+      ],
+      "pitfalls": [
+        "Vor Adjektiven klingt 这么 natürlicher als 这样: 这么贵."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g20",
+      "level": 2,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Äpfel zu Heiligabend",
+      "summary": "In China schenkt man sich am 24. Dezember Äpfel, denn 苹果 klingt wie der Name des Abends.",
+      "explain": [
+        "Weihnachten ist in China kein Feiertag, aber vor allem junge Leute feiern den Heiligabend gern. Er heißt 平安夜 (píng ān yè), „friedliche Nacht“; so heißt auch das Lied „Stille Nacht“ auf Chinesisch.",
+        "平 (píng) klingt wie die erste Silbe von 苹果. Darum schenkt man sich an diesem Abend Äpfel. Man nennt sie 平安果 (píng ān guǒ), „Friedensäpfel“. Sie sind einzeln in Folie oder in bunte Schachteln verpackt, manchmal steht ein Gruß direkt auf der Schale.",
+        "Freunde und Kollegen schenken sich die Äpfel gegenseitig und wünschen damit 平安 (píng ān): Ruhe und Sicherheit. Am 24. Dezember sind die verpackten Äpfel oft teurer als sonst."
+      ],
+      "patterns": [
+        {
+          "form": "平安夜 (píng ān yè)",
+          "de": "Heiligabend"
+        },
+        {
+          "form": "平安果 (píng ān guǒ)",
+          "de": "Friedensapfel, Geschenk zu Heiligabend"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Wer einen Apfel geschenkt bekommt, sagt einfach 谢谢！"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

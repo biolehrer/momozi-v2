@@ -863,6 +863,979 @@
           }
         }
       ]
+    },
+    {
+      "id": "h2-u02",
+      "title": "Geschenke kaufen",
+      "icon": "gift",
+      "goal": "Du lernst, Farben und Preise zu vergleichen, zwischen zwei Dingen zu wählen und zu sagen, wem du was schenkst.",
+      "lessons": [
+        {
+          "id": "h2-l05",
+          "title": "Rot oder schwarz?",
+          "goal": "Du kannst Farben nennen und fragen, welches von zwei Dingen jemand möchte.",
+          "scene": "Im Kaufhaus sucht Lena mit Xinyi eine Tasche für ihre Mutter.",
+          "kind": "neu",
+          "words": [
+            "商场|shang1 chang3",
+            "颜色|yan2 se4",
+            "包|bao1",
+            "红色|hong2 se4",
+            "黑色|hei1 se4",
+            "白色|bai2 se4",
+            "绿色|lv4 se4",
+            "还是|hai2 shi5"
+          ],
+          "extra": [
+            "礼物|li3 wu4"
+          ],
+          "grammar": [
+            "h2-g10",
+            "h2-g11"
+          ],
+          "sentences": [
+            "h2-l05-s01",
+            "h2-l05-s02",
+            "h2-l05-s03",
+            "h2-l05-s08",
+            "h2-l05-s09",
+            "h2-l05-s10",
+            "h2-l05-s15",
+            "h2-l05-s16",
+            "h2-l05-s20",
+            "h2-l05-s21",
+            "h2-l05-s22",
+            "h2-l05-s26",
+            "h2-l05-s27"
+          ],
+          "practice": [
+            "h2-l05-s04",
+            "h2-l05-s05",
+            "h2-l05-s06",
+            "h2-l05-s07",
+            "h2-l05-s11",
+            "h2-l05-s12",
+            "h2-l05-s13",
+            "h2-l05-s14",
+            "h2-l05-s17",
+            "h2-l05-s18",
+            "h2-l05-s19",
+            "h2-l05-s23",
+            "h2-l05-s24",
+            "h2-l05-s25",
+            "h2-l05-s28",
+            "h2-l05-s29",
+            "h2-l05-s30"
+          ],
+          "review": [],
+          "variants": [
+            "h2-l05-v01",
+            "h2-l05-v02",
+            "h2-l05-v03",
+            "h2-l05-v04",
+            "h2-l05-v05",
+            "h2-l05-v06",
+            "h2-l05-v07",
+            "h2-l05-v08",
+            "h2-l05-v09",
+            "h2-l05-v10",
+            "h2-l05-v11",
+            "h2-l05-v12"
+          ],
+          "write": [
+            "红色|hong2 se4",
+            "绿色|lv4 se4",
+            "钱|qian2"
+          ],
+          "drills": [
+            {
+              "s": "h2-l05-s20",
+              "gap": 4,
+              "wrong": [
+                "吗|ma5",
+                "也|ye3"
+              ]
+            },
+            {
+              "s": "h2-l05-s01",
+              "gap": 2,
+              "wrong": [
+                "在|zai4",
+                "是|shi4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "商场|shang1 chang3",
+                "颜色|yan2 se4",
+                "包|bao1"
+              ],
+              "extra": [
+                "礼物|li3 wu4"
+              ],
+              "sentences": [
+                "h2-l05-s01",
+                "h2-l05-s02",
+                "h2-l05-s03"
+              ],
+              "practice": [
+                "h2-l05-s04",
+                "h2-l05-s05",
+                "h2-l05-s06",
+                "h2-l05-s07"
+              ],
+              "variants": [
+                "h2-l05-v01",
+                "h2-l05-v02",
+                "h2-l05-v03"
+              ]
+            },
+            {
+              "words": [
+                "红色|hong2 se4",
+                "黑色|hei1 se4",
+                "白色|bai2 se4"
+              ],
+              "grammar": [
+                "h2-g10"
+              ],
+              "sentences": [
+                "h2-l05-s08",
+                "h2-l05-s09",
+                "h2-l05-s10"
+              ],
+              "practice": [
+                "h2-l05-s11",
+                "h2-l05-s12",
+                "h2-l05-s13",
+                "h2-l05-s14"
+              ],
+              "variants": [
+                "h2-l05-v04"
+              ]
+            },
+            {
+              "words": [
+                "绿色|lv4 se4"
+              ],
+              "sentences": [
+                "h2-l05-s15",
+                "h2-l05-s16"
+              ],
+              "practice": [
+                "h2-l05-s17",
+                "h2-l05-s18",
+                "h2-l05-s19"
+              ],
+              "variants": [
+                "h2-l05-v05",
+                "h2-l05-v06",
+                "h2-l05-v07"
+              ]
+            },
+            {
+              "words": [
+                "还是|hai2 shi5"
+              ],
+              "grammar": [
+                "h2-g11"
+              ],
+              "sentences": [
+                "h2-l05-s20",
+                "h2-l05-s21",
+                "h2-l05-s22"
+              ],
+              "practice": [
+                "h2-l05-s23",
+                "h2-l05-s24",
+                "h2-l05-s25"
+              ],
+              "variants": [
+                "h2-l05-v08",
+                "h2-l05-v09"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l05-s26",
+                "h2-l05-s27"
+              ],
+              "practice": [
+                "h2-l05-s28",
+                "h2-l05-s29",
+                "h2-l05-s30"
+              ],
+              "variants": [
+                "h2-l05-v10",
+                "h2-l05-v11",
+                "h2-l05-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l06",
+          "title": "Im Netz ist es billiger",
+          "goal": "Du kannst zwei Dinge vergleichen und große Preise nennen.",
+          "scene": "Im Café zeigt Haoran Lena, was es im Internet billiger gibt.",
+          "kind": "neu",
+          "words": [
+            "上网|shang4 wang3",
+            "网上|wang3 shang5",
+            "不错|bu2 cuo4",
+            "比|bi3",
+            "花|hua1",
+            "万|wan4"
+          ],
+          "grammar": [
+            "h2-g12",
+            "h2-g13"
+          ],
+          "sentences": [
+            "h2-l06-s01",
+            "h2-l06-s02",
+            "h2-l06-s03",
+            "h2-l06-s07",
+            "h2-l06-s08",
+            "h2-l06-s09",
+            "h2-l06-s13",
+            "h2-l06-s14",
+            "h2-l06-s15",
+            "h2-l06-s19",
+            "h2-l06-s20",
+            "h2-l06-s21",
+            "h2-l06-s25",
+            "h2-l06-s26"
+          ],
+          "practice": [
+            "h2-l06-s04",
+            "h2-l06-s05",
+            "h2-l06-s06",
+            "h2-l06-s10",
+            "h2-l06-s11",
+            "h2-l06-s12",
+            "h2-l06-s16",
+            "h2-l06-s17",
+            "h2-l06-s18",
+            "h2-l06-s22",
+            "h2-l06-s23",
+            "h2-l06-s24",
+            "h2-l06-s27",
+            "h2-l06-s28",
+            "h2-l06-s29"
+          ],
+          "review": [
+            "h2-l05-s20",
+            "h2-l05-s08"
+          ],
+          "variants": [
+            "h2-l06-v01",
+            "h2-l06-v02",
+            "h2-l06-v03",
+            "h2-l06-v04",
+            "h2-l06-v05",
+            "h2-l06-v06",
+            "h2-l06-v07",
+            "h2-l06-v08",
+            "h2-l06-v09",
+            "h2-l06-v10",
+            "h2-l06-v11",
+            "h2-l06-v12"
+          ],
+          "write": [
+            "比|bi3",
+            "不错|bu2 cuo4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l06-s07",
+              "gap": 1,
+              "wrong": [
+                "在|zai4",
+                "吗|ma5"
+              ]
+            },
+            {
+              "s": "h2-l06-s19",
+              "gap": 3,
+              "wrong": [
+                "个|ge4",
+                "本|ben3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "上网|shang4 wang3",
+                "网上|wang3 shang5",
+                "不错|bu2 cuo4"
+              ],
+              "sentences": [
+                "h2-l06-s01",
+                "h2-l06-s02",
+                "h2-l06-s03"
+              ],
+              "practice": [
+                "h2-l06-s04",
+                "h2-l06-s05",
+                "h2-l06-s06"
+              ],
+              "variants": [
+                "h2-l06-v01",
+                "h2-l06-v02",
+                "h2-l06-v03"
+              ]
+            },
+            {
+              "words": [
+                "比|bi3"
+              ],
+              "grammar": [
+                "h2-g12"
+              ],
+              "sentences": [
+                "h2-l06-s07",
+                "h2-l06-s08",
+                "h2-l06-s09"
+              ],
+              "practice": [
+                "h2-l06-s10",
+                "h2-l06-s11",
+                "h2-l06-s12"
+              ],
+              "variants": [
+                "h2-l06-v04",
+                "h2-l06-v05",
+                "h2-l06-v06"
+              ]
+            },
+            {
+              "words": [
+                "花|hua1"
+              ],
+              "sentences": [
+                "h2-l06-s13",
+                "h2-l06-s14",
+                "h2-l06-s15"
+              ],
+              "practice": [
+                "h2-l06-s16",
+                "h2-l06-s17",
+                "h2-l06-s18"
+              ],
+              "variants": [
+                "h2-l06-v07",
+                "h2-l06-v08"
+              ]
+            },
+            {
+              "words": [
+                "万|wan4"
+              ],
+              "grammar": [
+                "h2-g13"
+              ],
+              "sentences": [
+                "h2-l06-s19",
+                "h2-l06-s20",
+                "h2-l06-s21"
+              ],
+              "practice": [
+                "h2-l06-s22",
+                "h2-l06-s23",
+                "h2-l06-s24"
+              ],
+              "variants": [
+                "h2-l06-v09",
+                "h2-l06-v10"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l06-s25",
+                "h2-l06-s26"
+              ],
+              "practice": [
+                "h2-l06-s27",
+                "h2-l06-s28",
+                "h2-l06-s29"
+              ],
+              "review": [
+                "h2-l05-s20",
+                "h2-l05-s08"
+              ],
+              "variants": [
+                "h2-l06-v11",
+                "h2-l06-v12"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr02",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Rot oder schwarz?“ und „Im Netz ist es billiger“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l07",
+          "title": "Zu lang!",
+          "goal": "Du kannst Kleidung kaufen und sagen, wie viel teurer oder länger etwas ist.",
+          "scene": "Lena kauft eine Hose für ihren Bruder und eine Uhr für ihren Vater.",
+          "kind": "neu",
+          "words": [
+            "裤子|ku4 zi5",
+            "条|tiao2",
+            "长|chang2",
+            "手表|shou3 biao3",
+            "拿|na2"
+          ],
+          "grammar": [
+            "h2-g14",
+            "h2-g15",
+            "h2-g16"
+          ],
+          "sentences": [
+            "h2-l07-s01",
+            "h2-l07-s02",
+            "h2-l07-s03",
+            "h2-l07-s07",
+            "h2-l07-s08",
+            "h2-l07-s09",
+            "h2-l07-s12",
+            "h2-l07-s13",
+            "h2-l07-s14",
+            "h2-l07-s18",
+            "h2-l07-s19",
+            "h2-l07-s20",
+            "h2-l07-s23",
+            "h2-l07-s24",
+            "h2-l07-s25",
+            "h2-l07-s29",
+            "h2-l07-s30"
+          ],
+          "practice": [
+            "h2-l07-s04",
+            "h2-l07-s05",
+            "h2-l07-s06",
+            "h2-l07-s10",
+            "h2-l07-s11",
+            "h2-l07-s15",
+            "h2-l07-s16",
+            "h2-l07-s17",
+            "h2-l07-s21",
+            "h2-l07-s22",
+            "h2-l07-s26",
+            "h2-l07-s27",
+            "h2-l07-s28",
+            "h2-l07-s31",
+            "h2-l07-s32",
+            "h2-l07-s33"
+          ],
+          "review": [
+            "h2-l06-s08",
+            "h2-l05-s26"
+          ],
+          "variants": [
+            "h2-l07-v01",
+            "h2-l07-v02",
+            "h2-l07-v03",
+            "h2-l07-v04",
+            "h2-l07-v05",
+            "h2-l07-v06",
+            "h2-l07-v07",
+            "h2-l07-v08",
+            "h2-l07-v09",
+            "h2-l07-v10",
+            "h2-l07-v11",
+            "h2-l07-v12",
+            "h2-l07-v13"
+          ],
+          "write": [
+            "长|chang2",
+            "商场|shang1 chang3"
+          ],
+          "drills": [
+            {
+              "s": "h2-l07-s01",
+              "gap": 4,
+              "wrong": [
+                "本|ben3",
+                "只|zhi1"
+              ]
+            },
+            {
+              "s": "h2-l07-s23",
+              "gap": 2,
+              "wrong": [
+                "在|zai4",
+                "吗|ma5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "裤子|ku4 zi5",
+                "条|tiao2"
+              ],
+              "grammar": [
+                "h2-g14"
+              ],
+              "sentences": [
+                "h2-l07-s01",
+                "h2-l07-s02",
+                "h2-l07-s03"
+              ],
+              "practice": [
+                "h2-l07-s04",
+                "h2-l07-s05",
+                "h2-l07-s06"
+              ],
+              "variants": [
+                "h2-l07-v01",
+                "h2-l07-v02",
+                "h2-l07-v03"
+              ]
+            },
+            {
+              "words": [
+                "长|chang2"
+              ],
+              "sentences": [
+                "h2-l07-s07",
+                "h2-l07-s08",
+                "h2-l07-s09"
+              ],
+              "practice": [
+                "h2-l07-s10",
+                "h2-l07-s11"
+              ],
+              "variants": [
+                "h2-l07-v04",
+                "h2-l07-v05"
+              ]
+            },
+            {
+              "words": [
+                "手表|shou3 biao3"
+              ],
+              "grammar": [
+                "h2-g15"
+              ],
+              "sentences": [
+                "h2-l07-s12",
+                "h2-l07-s13",
+                "h2-l07-s14"
+              ],
+              "practice": [
+                "h2-l07-s15",
+                "h2-l07-s16",
+                "h2-l07-s17"
+              ],
+              "variants": [
+                "h2-l07-v06",
+                "h2-l07-v07",
+                "h2-l07-v08"
+              ]
+            },
+            {
+              "words": [
+                "拿|na2"
+              ],
+              "sentences": [
+                "h2-l07-s18",
+                "h2-l07-s19",
+                "h2-l07-s20"
+              ],
+              "practice": [
+                "h2-l07-s21",
+                "h2-l07-s22"
+              ],
+              "variants": [
+                "h2-l07-v09",
+                "h2-l07-v10"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g16"
+              ],
+              "sentences": [
+                "h2-l07-s23",
+                "h2-l07-s24",
+                "h2-l07-s25"
+              ],
+              "practice": [
+                "h2-l07-s26",
+                "h2-l07-s27",
+                "h2-l07-s28"
+              ],
+              "variants": [
+                "h2-l07-v11",
+                "h2-l07-v12"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l07-s29",
+                "h2-l07-s30"
+              ],
+              "practice": [
+                "h2-l07-s31",
+                "h2-l07-s32",
+                "h2-l07-s33"
+              ],
+              "review": [
+                "h2-l06-s08",
+                "h2-l05-s26"
+              ],
+              "variants": [
+                "h2-l07-v13"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l08",
+          "title": "Ein Paket für Hamburg",
+          "goal": "Du kannst sagen, wem du was schenkst, und beschreiben, wie Dinge sind.",
+          "scene": "Lena packt die Geschenke für ihre Familie ein. Xinyi bringt ihr einen Apfel.",
+          "kind": "neu",
+          "words": [
+            "送|song4",
+            "书包|shu1 bao1",
+            "坏|huai4",
+            "这么|zhe4 me5",
+            "那么|na4 me5",
+            "这样|zhe4 yang4",
+            "那样|na4 yang4"
+          ],
+          "grammar": [
+            "h2-g17",
+            "h2-g18",
+            "h2-g19",
+            "h2-g20"
+          ],
+          "sentences": [
+            "h2-l08-s01",
+            "h2-l08-s02",
+            "h2-l08-s03",
+            "h2-l08-s07",
+            "h2-l08-s08",
+            "h2-l08-s09",
+            "h2-l08-s13",
+            "h2-l08-s14",
+            "h2-l08-s15",
+            "h2-l08-s16",
+            "h2-l08-s19",
+            "h2-l08-s20",
+            "h2-l08-s24",
+            "h2-l08-s25",
+            "h2-l08-s26",
+            "h2-l08-s27",
+            "h2-l08-s30",
+            "h2-l08-s31"
+          ],
+          "practice": [
+            "h2-l08-s04",
+            "h2-l08-s05",
+            "h2-l08-s06",
+            "h2-l08-s10",
+            "h2-l08-s11",
+            "h2-l08-s12",
+            "h2-l08-s17",
+            "h2-l08-s18",
+            "h2-l08-s21",
+            "h2-l08-s22",
+            "h2-l08-s23",
+            "h2-l08-s28",
+            "h2-l08-s29",
+            "h2-l08-s32",
+            "h2-l08-s33",
+            "h2-l08-s34"
+          ],
+          "review": [
+            "h2-l07-s14",
+            "h2-l06-s07"
+          ],
+          "variants": [
+            "h2-l08-v01",
+            "h2-l08-v02",
+            "h2-l08-v03",
+            "h2-l08-v04",
+            "h2-l08-v05",
+            "h2-l08-v06",
+            "h2-l08-v07",
+            "h2-l08-v08",
+            "h2-l08-v09",
+            "h2-l08-v10",
+            "h2-l08-v11"
+          ],
+          "write": [
+            "坏|huai4",
+            "送|song4",
+            "给|gei3"
+          ],
+          "drills": [
+            {
+              "s": "h2-l08-s01",
+              "gap": 3,
+              "wrong": [
+                "在|zai4",
+                "是|shi4"
+              ]
+            },
+            {
+              "s": "h2-l08-s13",
+              "gap": 2,
+              "wrong": [
+                "在|zai4",
+                "吗|ma5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "送|song4"
+              ],
+              "grammar": [
+                "h2-g17"
+              ],
+              "sentences": [
+                "h2-l08-s01",
+                "h2-l08-s02",
+                "h2-l08-s03"
+              ],
+              "practice": [
+                "h2-l08-s04",
+                "h2-l08-s05",
+                "h2-l08-s06"
+              ],
+              "variants": [
+                "h2-l08-v01",
+                "h2-l08-v02",
+                "h2-l08-v03"
+              ]
+            },
+            {
+              "words": [
+                "书包|shu1 bao1"
+              ],
+              "sentences": [
+                "h2-l08-s07",
+                "h2-l08-s08",
+                "h2-l08-s09"
+              ],
+              "practice": [
+                "h2-l08-s10",
+                "h2-l08-s11",
+                "h2-l08-s12"
+              ],
+              "variants": [
+                "h2-l08-v04",
+                "h2-l08-v05"
+              ]
+            },
+            {
+              "words": [
+                "坏|huai4"
+              ],
+              "grammar": [
+                "h2-g18"
+              ],
+              "sentences": [
+                "h2-l08-s13",
+                "h2-l08-s14",
+                "h2-l08-s15",
+                "h2-l08-s16"
+              ],
+              "practice": [
+                "h2-l08-s17",
+                "h2-l08-s18"
+              ],
+              "variants": [
+                "h2-l08-v06",
+                "h2-l08-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l08-s19",
+                "h2-l08-s20"
+              ],
+              "practice": [
+                "h2-l08-s21",
+                "h2-l08-s22",
+                "h2-l08-s23"
+              ],
+              "variants": [
+                "h2-l08-v08"
+              ]
+            },
+            {
+              "words": [
+                "这么|zhe4 me5",
+                "那么|na4 me5",
+                "这样|zhe4 yang4",
+                "那样|na4 yang4"
+              ],
+              "grammar": [
+                "h2-g19"
+              ],
+              "sentences": [
+                "h2-l08-s24",
+                "h2-l08-s25",
+                "h2-l08-s26",
+                "h2-l08-s27"
+              ],
+              "practice": [
+                "h2-l08-s28",
+                "h2-l08-s29"
+              ],
+              "variants": [
+                "h2-l08-v09",
+                "h2-l08-v10"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g20"
+              ],
+              "sentences": [
+                "h2-l08-s30",
+                "h2-l08-s31"
+              ],
+              "practice": [
+                "h2-l08-s32",
+                "h2-l08-s33",
+                "h2-l08-s34"
+              ],
+              "review": [
+                "h2-l07-s14",
+                "h2-l06-s07"
+              ],
+              "variants": [
+                "h2-l08-v11"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-t02",
+          "title": "Test: Geschenke kaufen",
+          "goal": "Du zeigst, dass du Farben und Preise vergleichen und über Geschenke sprechen kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h2-l05-s01",
+            "h2-l05-s03",
+            "h2-l05-s09",
+            "h2-l05-s16",
+            "h2-l05-s21",
+            "h2-l05-s27",
+            "h2-l06-s02",
+            "h2-l06-s08",
+            "h2-l06-s13",
+            "h2-l06-s15",
+            "h2-l06-s21",
+            "h2-l06-s25",
+            "h2-l07-s02",
+            "h2-l07-s07",
+            "h2-l07-s13",
+            "h2-l07-s18",
+            "h2-l07-s24",
+            "h2-l07-s30",
+            "h2-l08-s02",
+            "h2-l08-s07",
+            "h2-l08-s14",
+            "h2-l08-s16",
+            "h2-l08-s26",
+            "h2-l08-s31"
+          ],
+          "write": [
+            "红色|hong2 se4",
+            "绿色|lv4 se4",
+            "钱|qian2",
+            "比|bi3",
+            "不错|bu2 cuo4",
+            "长|chang2",
+            "商场|shang1 chang3",
+            "坏|huai4",
+            "送|song4",
+            "给|gei3"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h2-l05-s01",
+                "h2-l05-s03",
+                "h2-l05-s09",
+                "h2-l05-s16",
+                "h2-l05-s21",
+                "h2-l05-s27",
+                "h2-l06-s02",
+                "h2-l06-s08"
+              ]
+            },
+            {
+              "review": [
+                "h2-l06-s13",
+                "h2-l06-s15",
+                "h2-l06-s21",
+                "h2-l06-s25",
+                "h2-l07-s02",
+                "h2-l07-s07",
+                "h2-l07-s13",
+                "h2-l07-s18"
+              ]
+            },
+            {
+              "review": [
+                "h2-l07-s24",
+                "h2-l07-s30",
+                "h2-l08-s02",
+                "h2-l08-s07",
+                "h2-l08-s14",
+                "h2-l08-s16",
+                "h2-l08-s26",
+                "h2-l08-s31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
     }
   ]
 }

@@ -248,6 +248,53 @@
           ]
         }
       ]
+    },
+    {
+      "id": "so",
+      "de": "so",
+      "lines": [
+        {
+          "words": [
+            "这么|zhe4 me5",
+            "那么|na4 me5"
+          ],
+          "text": "„So“, meist vor Adjektiven: 这么贵 „so teuer“. Mit 这 zeigt es auf Nahes, mit 那 auf Entferntes."
+        },
+        {
+          "words": [
+            "这样|zhe4 yang4",
+            "那样|na4 yang4"
+          ],
+          "text": "„So, auf diese Weise“ vor Verben: 这样做. Mit 的 auch vor Nomen: „so ein …, solche …“."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Ich mag solche Kleidung nicht.“",
+          "answer": "那样|na4 yang4",
+          "wrong": [
+            "那么|na4 me5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gut",
+      "de": "gut",
+      "lines": [
+        {
+          "words": [
+            "不错|bu2 cuo4"
+          ],
+          "text": "„Nicht schlecht, ganz gut“: ein freundliches Lob, oft als Urteil über etwas: 这个手机不错。"
+        },
+        {
+          "words": [
+            "好|hao3"
+          ],
+          "text": "„Gut“ ganz allgemein, auch als Antwort „okay“."
+        }
+      ]
     }
   ],
   "distinct": [
@@ -282,9 +329,17 @@
     {
       "words": [
         "就|jiu4",
-        "那|na4"
+        "那|na4",
+        "那么|na4 me5"
       ],
-      "why": "Deutsches „dann“: 那 steht am Satzanfang, 就 vor dem Verb; zusammen in 那就 erklärt es eine Grammatikkarte."
+      "why": "Deutsches „dann“: 那 und 那么 stehen am Satzanfang, 就 vor dem Verb; zusammen in 那就 erklärt es eine Grammatikkarte. HSK 2 übt 那么 vor allem als „so“."
+    },
+    {
+      "words": [
+        "手表|shou3 biao3",
+        "点|dian3"
+      ],
+      "why": "Deutsches „Uhr“ mit zwei Bedeutungen: 手表 ist die Armbanduhr, 点 die Uhrzeit (acht Uhr)."
     }
   ]
 }

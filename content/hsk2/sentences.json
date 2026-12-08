@@ -1873,6 +1873,2480 @@
       "spoken": "hai2 zi5/men5/zai4/men2 kou2/deng3/ba4 ba5 .",
       "de": "Die Kinder warten an der Tür auf ihren Papa.",
       "of": "h2-l04-s24"
+    },
+    {
+      "id": "h2-l05-s01",
+      "zh": "我想给妈妈买一个礼物。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "买|mai3",
+        "一|yi1",
+        "个|ge4",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "wo2/xiang2/gei3/ma1 ma5/mai3/yi2/ge5/li3 wu4 .",
+      "de": "Ich möchte meiner Mutter ein Geschenk kaufen."
+    },
+    {
+      "id": "h2-l05-s02",
+      "zh": "这个包很好看。",
+      "words": [
+        "这个|zhe4 ge5",
+        "包|bao1",
+        "很|hen3",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "zhe4 ge5/bao1/hen2/hao3 kan4 .",
+      "de": "Diese Tasche ist schön."
+    },
+    {
+      "id": "h2-l05-s03",
+      "zh": "你妈妈喜欢什么颜色？",
+      "words": [
+        "你|ni3",
+        "妈妈|ma1 ma5",
+        "喜欢|xi3 huan5",
+        "什么|shen2 me5",
+        "颜色|yan2 se4"
+      ],
+      "spoken": "ni3/ma1 ma5/xi3 huan5/shen2 me5/yan2 se4 ?",
+      "de": "Welche Farbe mag deine Mutter?"
+    },
+    {
+      "id": "h2-l05-s04",
+      "zh": "我们去商场吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "商场|shang1 chang3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/shang1 chang3/ba5 .",
+      "de": "Lass uns ins Kaufhaus gehen."
+    },
+    {
+      "id": "h2-l05-s05",
+      "zh": "商场里人很多。",
+      "words": [
+        "商场|shang1 chang3",
+        "里|li3",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "shang1 chang3/li5/ren2/hen3/duo1 .",
+      "de": "Im Kaufhaus sind viele Leute."
+    },
+    {
+      "id": "h2-l05-s06",
+      "zh": "这个包多少钱？",
+      "words": [
+        "这个|zhe4 ge5",
+        "包|bao1",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "zhe4 ge5/bao1/duo1 shao5/qian2 ?",
+      "de": "Was kostet diese Tasche?"
+    },
+    {
+      "id": "h2-l05-s07",
+      "zh": "这个颜色很漂亮。",
+      "words": [
+        "这个|zhe4 ge5",
+        "颜色|yan2 se4",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "zhe4 ge5/yan2 se4/hen3/piao4 liang5 .",
+      "de": "Diese Farbe ist schön."
+    },
+    {
+      "id": "h2-l05-v01",
+      "zh": "我想给爸爸买一个礼物。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "给|gei3",
+        "爸爸|ba4 ba5",
+        "买|mai3",
+        "一|yi1",
+        "个|ge4",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "wo2/xiang2/gei3/ba4 ba5/mai3/yi2/ge5/li3 wu4 .",
+      "de": "Ich möchte meinem Vater ein Geschenk kaufen.",
+      "of": "h2-l05-s01"
+    },
+    {
+      "id": "h2-l05-v02",
+      "zh": "那个包很好看。",
+      "words": [
+        "那个|na4 ge5",
+        "包|bao1",
+        "很|hen3",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "na4 ge5/bao1/hen2/hao3 kan4 .",
+      "de": "Die Tasche da ist schön.",
+      "of": "h2-l05-s02"
+    },
+    {
+      "id": "h2-l05-v03",
+      "zh": "那个包多少钱？",
+      "words": [
+        "那个|na4 ge5",
+        "包|bao1",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "na4 ge5/bao1/duo1 shao5/qian2 ?",
+      "de": "Was kostet die Tasche da?",
+      "of": "h2-l05-s06"
+    },
+    {
+      "id": "h2-l05-s08",
+      "zh": "我要红色的。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "红色|hong2 se4",
+        "的|de5"
+      ],
+      "spoken": "wo3/yao4/hong2 se4/de5 .",
+      "de": "Ich nehme die rote."
+    },
+    {
+      "id": "h2-l05-s09",
+      "zh": "红色的很好看，黑色的也很好看。",
+      "words": [
+        "红色|hong2 se4",
+        "的|de5",
+        "很|hen3",
+        "好看|hao3 kan4",
+        "黑色|hei1 se4",
+        "的|de5",
+        "也|ye3",
+        "很|hen3",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "hong2 se4/de5/hen2/hao3 kan4 , hei1 se4/de5/ye2/hen2/hao3 kan4 .",
+      "de": "Die rote ist schön, die schwarze auch."
+    },
+    {
+      "id": "h2-l05-s10",
+      "zh": "我不要白色的。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "要|yao4",
+        "白色|bai2 se4",
+        "的|de5"
+      ],
+      "spoken": "wo3/bu2/yao4/bai2 se4/de5 .",
+      "de": "Die weiße möchte ich nicht."
+    },
+    {
+      "id": "h2-l05-s11",
+      "zh": "我喜欢便宜的。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "便宜|pian2 yi5",
+        "的|de5"
+      ],
+      "spoken": "wo2/xi3 huan5/pian2 yi5/de5 .",
+      "de": "Ich mag die billigen."
+    },
+    {
+      "id": "h2-l05-s12",
+      "zh": "白色的多少钱？",
+      "words": [
+        "白色|bai2 se4",
+        "的|de5",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "bai2 se4/de5/duo1 shao5/qian2 ?",
+      "de": "Was kostet die weiße?"
+    },
+    {
+      "id": "h2-l05-s13",
+      "zh": "黑色的包很贵。",
+      "words": [
+        "黑色|hei1 se4",
+        "的|de5",
+        "包|bao1",
+        "很|hen3",
+        "贵|gui4"
+      ],
+      "spoken": "hei1 se4/de5/bao1/hen3/gui4 .",
+      "de": "Die schwarze Tasche ist teuer."
+    },
+    {
+      "id": "h2-l05-s14",
+      "zh": "这是妈妈的。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "妈妈|ma1 ma5",
+        "的|de5"
+      ],
+      "spoken": "zhe4/shi4/ma1 ma5/de5 .",
+      "de": "Das gehört Mama."
+    },
+    {
+      "id": "h2-l05-v04",
+      "zh": "我要黑色的。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "黑色|hei1 se4",
+        "的|de5"
+      ],
+      "spoken": "wo3/yao4/hei1 se4/de5 .",
+      "de": "Ich nehme die schwarze.",
+      "of": "h2-l05-s08"
+    },
+    {
+      "id": "h2-l05-s15",
+      "zh": "我妹妹喜欢绿色。",
+      "words": [
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "喜欢|xi3 huan5",
+        "绿色|lv4 se4"
+      ],
+      "spoken": "wo3/mei4 mei5/xi3 huan5/lv4 se4 .",
+      "de": "Meine Schwester mag Grün."
+    },
+    {
+      "id": "h2-l05-s16",
+      "zh": "有绿色的吗？",
+      "words": [
+        "有|you3",
+        "绿色|lv4 se4",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "you3/lv4 se4/de5/ma5 ?",
+      "de": "Gibt es die auch in Grün?",
+      "lit": "Gibt es grüne?"
+    },
+    {
+      "id": "h2-l05-s17",
+      "zh": "绿色的包很漂亮。",
+      "words": [
+        "绿色|lv4 se4",
+        "的|de5",
+        "包|bao1",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "lv4 se4/de5/bao1/hen3/piao4 liang5 .",
+      "de": "Die grüne Tasche ist schön."
+    },
+    {
+      "id": "h2-l05-s18",
+      "zh": "我们买绿色的吧。",
+      "words": [
+        "我们|wo3 men5",
+        "买|mai3",
+        "绿色|lv4 se4",
+        "的|de5",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/mai3/lv4 se4/de5/ba5 .",
+      "de": "Lass uns die grüne nehmen."
+    },
+    {
+      "id": "h2-l05-s19",
+      "zh": "我不喜欢绿色。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "绿色|lv4 se4"
+      ],
+      "spoken": "wo3/bu4/xi3 huan5/lv4 se4 .",
+      "de": "Ich mag kein Grün."
+    },
+    {
+      "id": "h2-l05-v05",
+      "zh": "我妈妈喜欢绿色。",
+      "words": [
+        "我|wo3",
+        "妈妈|ma1 ma5",
+        "喜欢|xi3 huan5",
+        "绿色|lv4 se4"
+      ],
+      "spoken": "wo3/ma1 ma5/xi3 huan5/lv4 se4 .",
+      "de": "Meine Mutter mag Grün.",
+      "of": "h2-l05-s15"
+    },
+    {
+      "id": "h2-l05-v06",
+      "zh": "有白色的吗？",
+      "words": [
+        "有|you3",
+        "白色|bai2 se4",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "you3/bai2 se4/de5/ma5 ?",
+      "de": "Gibt es die auch in Weiß?",
+      "lit": "Gibt es weiße?",
+      "of": "h2-l05-s16"
+    },
+    {
+      "id": "h2-l05-v07",
+      "zh": "我不要红色的。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "要|yao4",
+        "红色|hong2 se4",
+        "的|de5"
+      ],
+      "spoken": "wo3/bu2/yao4/hong2 se4/de5 .",
+      "de": "Die rote möchte ich nicht.",
+      "of": "h2-l05-s10"
+    },
+    {
+      "id": "h2-l05-s20",
+      "zh": "你要红色的还是黑色的？",
+      "words": [
+        "你|ni3",
+        "要|yao4",
+        "红色|hong2 se4",
+        "的|de5",
+        "还是|hai2 shi5",
+        "黑色|hei1 se4",
+        "的|de5"
+      ],
+      "spoken": "ni3/yao4/hong2 se4/de5/hai2 shi5/hei1 se4/de5 ?",
+      "de": "Möchtest du die rote oder die schwarze?"
+    },
+    {
+      "id": "h2-l05-s21",
+      "zh": "你喝茶还是喝水？",
+      "words": [
+        "你|ni3",
+        "喝|he1",
+        "茶|cha2",
+        "还是|hai2 shi5",
+        "喝|he1",
+        "水|shui3"
+      ],
+      "spoken": "ni3/he1/cha2/hai2 shi5/he1/shui3 ?",
+      "de": "Trinkst du Tee oder Wasser?"
+    },
+    {
+      "id": "h2-l05-s22",
+      "zh": "我们是今天去，还是明天去？",
+      "words": [
+        "我们|wo3 men5",
+        "是|shi4",
+        "今天|jin1 tian1",
+        "去|qu4",
+        "还是|hai2 shi5",
+        "明天|ming2 tian1",
+        "去|qu4"
+      ],
+      "spoken": "wo3 men5/shi4/jin1 tian1/qu4 , hai2 shi5/ming2 tian1/qu4 ?",
+      "de": "Gehen wir heute oder morgen?"
+    },
+    {
+      "id": "h2-l05-s23",
+      "zh": "你喜欢白色还是绿色？",
+      "words": [
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "白色|bai2 se4",
+        "还是|hai2 shi5",
+        "绿色|lv4 se4"
+      ],
+      "spoken": "ni2/xi3 huan5/bai2 se4/hai2 shi5/lv4 se4 ?",
+      "de": "Magst du Weiß oder Grün?"
+    },
+    {
+      "id": "h2-l05-s24",
+      "zh": "我们坐地铁去还是坐公交车去？",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "去|qu4",
+        "还是|hai2 shi5",
+        "坐|zuo4",
+        "公交车|gong1 jiao1 che1",
+        "去|qu4"
+      ],
+      "spoken": "wo3 men5/zuo4/di4 tie3/qu4/hai2 shi5/zuo4/gong1 jiao1 che1/qu4 ?",
+      "de": "Fahren wir mit der U-Bahn oder mit dem Bus?"
+    },
+    {
+      "id": "h2-l05-s25",
+      "zh": "这个好看还是那个好看？",
+      "words": [
+        "这个|zhe4 ge5",
+        "好看|hao3 kan4",
+        "还是|hai2 shi5",
+        "那个|na4 ge5",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "zhe4 ge5/hao3 kan4/hai2 shi5/na4 ge5/hao3 kan4 ?",
+      "de": "Welche ist schöner, diese oder die da?",
+      "lit": "Ist diese schön oder die da?"
+    },
+    {
+      "id": "h2-l05-v08",
+      "zh": "你要白色的还是绿色的？",
+      "words": [
+        "你|ni3",
+        "要|yao4",
+        "白色|bai2 se4",
+        "的|de5",
+        "还是|hai2 shi5",
+        "绿色|lv4 se4",
+        "的|de5"
+      ],
+      "spoken": "ni3/yao4/bai2 se4/de5/hai2 shi5/lv4 se4/de5 ?",
+      "de": "Möchtest du die weiße oder die grüne?",
+      "of": "h2-l05-s20"
+    },
+    {
+      "id": "h2-l05-v09",
+      "zh": "你喝茶还是喝牛奶？",
+      "words": [
+        "你|ni3",
+        "喝|he1",
+        "茶|cha2",
+        "还是|hai2 shi5",
+        "喝|he1",
+        "牛奶|niu2 nai3"
+      ],
+      "spoken": "ni3/he1/cha2/hai2 shi5/he1/niu2 nai3 ?",
+      "de": "Trinkst du Tee oder Milch?",
+      "of": "h2-l05-s21"
+    },
+    {
+      "id": "h2-l05-s26",
+      "zh": "我想买一个红色的包。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "买|mai3",
+        "一|yi1",
+        "个|ge4",
+        "红色|hong2 se4",
+        "的|de5",
+        "包|bao1"
+      ],
+      "spoken": "wo2/xiang2/mai3/yi2/ge5/hong2 se4/de5/bao1 .",
+      "de": "Ich möchte eine rote Tasche kaufen."
+    },
+    {
+      "id": "h2-l05-s27",
+      "zh": "商场里有很多颜色的包。",
+      "words": [
+        "商场|shang1 chang3",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "颜色|yan2 se4",
+        "的|de5",
+        "包|bao1"
+      ],
+      "spoken": "shang1 chang3/li5/you2/hen3/duo1/yan2 se4/de5/bao1 .",
+      "de": "Im Kaufhaus gibt es Taschen in vielen Farben."
+    },
+    {
+      "id": "h2-l05-s28",
+      "zh": "我们去商场买礼物吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "商场|shang1 chang3",
+        "买|mai3",
+        "礼物|li3 wu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/shang1 chang2/mai2/li3 wu4/ba5 .",
+      "de": "Lass uns im Kaufhaus Geschenke kaufen."
+    },
+    {
+      "id": "h2-l05-s29",
+      "zh": "欣怡，你觉得哪个好看？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "你|ni3",
+        "觉得|jue2 de5",
+        "哪个|na3 ge5",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "xin1 yi2 , ni3/jue2 de5/na3 ge5/hao3 kan4 ?",
+      "de": "Xinyi, welche findest du schön?"
+    },
+    {
+      "id": "h2-l05-s30",
+      "zh": "红色的太贵了。",
+      "words": [
+        "红色|hong2 se4",
+        "的|de5",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5"
+      ],
+      "spoken": "hong2 se4/de5/tai4/gui4/le5 .",
+      "de": "Die rote ist zu teuer."
+    },
+    {
+      "id": "h2-l05-v10",
+      "zh": "我想买一个黑色的包。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "买|mai3",
+        "一|yi1",
+        "个|ge4",
+        "黑色|hei1 se4",
+        "的|de5",
+        "包|bao1"
+      ],
+      "spoken": "wo2/xiang2/mai3/yi2/ge5/hei1 se4/de5/bao1 .",
+      "de": "Ich möchte eine schwarze Tasche kaufen.",
+      "of": "h2-l05-s26"
+    },
+    {
+      "id": "h2-l05-v11",
+      "zh": "白色的太贵了。",
+      "words": [
+        "白色|bai2 se4",
+        "的|de5",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5"
+      ],
+      "spoken": "bai2 se4/de5/tai4/gui4/le5 .",
+      "de": "Die weiße ist zu teuer.",
+      "of": "h2-l05-s30"
+    },
+    {
+      "id": "h2-l05-v12",
+      "zh": "红色的多少钱？",
+      "words": [
+        "红色|hong2 se4",
+        "的|de5",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "hong2 se4/de5/duo1 shao5/qian2 ?",
+      "de": "Was kostet die rote?",
+      "of": "h2-l05-s12"
+    },
+    {
+      "id": "h2-l06-s01",
+      "zh": "我喜欢上网买东西。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "上网|shang4 wang3",
+        "买|mai3",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "wo2/xi3 huan5/shang4 wang2/mai3/dong1 xi5 .",
+      "de": "Ich kaufe gern im Internet ein."
+    },
+    {
+      "id": "h2-l06-s02",
+      "zh": "网上东西很多。",
+      "words": [
+        "网上|wang3 shang5",
+        "东西|dong1 xi5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "wang3 shang5/dong1 xi5/hen3/duo1 .",
+      "de": "Im Netz gibt es viele Sachen."
+    },
+    {
+      "id": "h2-l06-s03",
+      "zh": "这个手机不错。",
+      "words": [
+        "这个|zhe4 ge5",
+        "手机|shou3 ji1",
+        "不错|bu2 cuo4"
+      ],
+      "spoken": "zhe4 ge5/shou3 ji1/bu2 cuo4 .",
+      "de": "Dieses Handy ist ganz gut."
+    },
+    {
+      "id": "h2-l06-s04",
+      "zh": "你每天上网吗？",
+      "words": [
+        "你|ni3",
+        "每|mei3",
+        "天|tian1",
+        "上网|shang4 wang3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/mei3/tian1/shang4 wang3/ma5 ?",
+      "de": "Bist du jeden Tag im Internet?",
+      "alt": [
+        "每天你上网吗？"
+      ]
+    },
+    {
+      "id": "h2-l06-s05",
+      "zh": "网上的衣服很便宜。",
+      "words": [
+        "网上|wang3 shang5",
+        "的|de5",
+        "衣服|yi1 fu5",
+        "很|hen3",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "wang3 shang5/de5/yi1 fu5/hen3/pian2 yi5 .",
+      "de": "Kleidung im Netz ist billig."
+    },
+    {
+      "id": "h2-l06-s06",
+      "zh": "这家饭馆不错。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "不错|bu2 cuo4"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/bu2 cuo4 .",
+      "de": "Dieses Restaurant ist ganz gut."
+    },
+    {
+      "id": "h2-l06-v01",
+      "zh": "这个电脑不错。",
+      "words": [
+        "这个|zhe4 ge5",
+        "电脑|dian4 nao3",
+        "不错|bu2 cuo4"
+      ],
+      "spoken": "zhe4 ge5/dian4 nao3/bu2 cuo4 .",
+      "de": "Dieser Computer ist ganz gut.",
+      "of": "h2-l06-s03"
+    },
+    {
+      "id": "h2-l06-v02",
+      "zh": "网上的手机很便宜。",
+      "words": [
+        "网上|wang3 shang5",
+        "的|de5",
+        "手机|shou3 ji1",
+        "很|hen3",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "wang3 shang5/de5/shou3 ji1/hen3/pian2 yi5 .",
+      "de": "Handys im Netz sind billig.",
+      "of": "h2-l06-s05"
+    },
+    {
+      "id": "h2-l06-v03",
+      "zh": "浩然喜欢上网买东西。",
+      "words": [
+        "浩然|hao4 ran2",
+        "喜欢|xi3 huan5",
+        "上网|shang4 wang3",
+        "买|mai3",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "hao4 ran2/xi3 huan5/shang4 wang2/mai3/dong1 xi5 .",
+      "de": "Haoran kauft gern im Internet ein.",
+      "of": "h2-l06-s01"
+    },
+    {
+      "id": "h2-l06-s07",
+      "zh": "网上比商场便宜。",
+      "words": [
+        "网上|wang3 shang5",
+        "比|bi3",
+        "商场|shang1 chang3",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "wang3 shang5/bi3/shang1 chang3/pian2 yi5 .",
+      "de": "Im Netz ist es billiger als im Kaufhaus."
+    },
+    {
+      "id": "h2-l06-s08",
+      "zh": "这个手机比那个贵。",
+      "words": [
+        "这个|zhe4 ge5",
+        "手机|shou3 ji1",
+        "比|bi3",
+        "那个|na4 ge5",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4 ge5/shou3 ji1/bi3/na4 ge5/gui4 .",
+      "de": "Dieses Handy ist teurer als das da."
+    },
+    {
+      "id": "h2-l06-s09",
+      "zh": "我哥哥比我大。",
+      "words": [
+        "我|wo3",
+        "哥哥|ge1 ge5",
+        "比|bi3",
+        "我|wo3",
+        "大|da4"
+      ],
+      "spoken": "wo3/ge1 ge5/bi2/wo3/da4 .",
+      "de": "Mein Bruder ist älter als ich."
+    },
+    {
+      "id": "h2-l06-s10",
+      "zh": "北京比汉堡冷吗？",
+      "words": [
+        "北京|bei3 jing1",
+        "比|bi3",
+        "汉堡|han4 bao3",
+        "冷|leng3",
+        "吗|ma5"
+      ],
+      "spoken": "bei3 jing1/bi3/han4 bao2/leng3/ma5 ?",
+      "de": "Ist es in Peking kälter als in Hamburg?"
+    },
+    {
+      "id": "h2-l06-s11",
+      "zh": "我的房间比你的大。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "房间|fang2 jian1",
+        "比|bi3",
+        "你|ni3",
+        "的|de5",
+        "大|da4"
+      ],
+      "spoken": "wo3/de5/fang2 jian1/bi2/ni3/de5/da4 .",
+      "de": "Mein Zimmer ist größer als deins."
+    },
+    {
+      "id": "h2-l06-s12",
+      "zh": "这个包比那个包漂亮。",
+      "words": [
+        "这个|zhe4 ge5",
+        "包|bao1",
+        "比|bi3",
+        "那个|na4 ge5",
+        "包|bao1",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "zhe4 ge5/bao1/bi3/na4 ge5/bao1/piao4 liang5 .",
+      "de": "Diese Tasche ist schöner als die da."
+    },
+    {
+      "id": "h2-l06-v04",
+      "zh": "这个电脑比那个贵。",
+      "words": [
+        "这个|zhe4 ge5",
+        "电脑|dian4 nao3",
+        "比|bi3",
+        "那个|na4 ge5",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4 ge5/dian4 nao2/bi3/na4 ge5/gui4 .",
+      "de": "Dieser Computer ist teurer als der da.",
+      "of": "h2-l06-s08"
+    },
+    {
+      "id": "h2-l06-v05",
+      "zh": "浩然比丽娜大。",
+      "words": [
+        "浩然|hao4 ran2",
+        "比|bi3",
+        "丽娜|li4 na4",
+        "大|da4"
+      ],
+      "spoken": "hao4 ran2/bi3/li4 na4/da4 .",
+      "de": "Haoran ist älter als Lena.",
+      "of": "h2-l06-s09"
+    },
+    {
+      "id": "h2-l06-v06",
+      "zh": "网上比超市便宜。",
+      "words": [
+        "网上|wang3 shang5",
+        "比|bi3",
+        "超市|chao1 shi4",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "wang3 shang5/bi3/chao1 shi4/pian2 yi5 .",
+      "de": "Im Netz ist es billiger als im Supermarkt.",
+      "of": "h2-l06-s07"
+    },
+    {
+      "id": "h2-l06-s13",
+      "zh": "你花了多少钱？",
+      "words": [
+        "你|ni3",
+        "花|hua1",
+        "了|le5",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "ni3/hua1/le5/duo1 shao5/qian2 ?",
+      "de": "Wie viel Geld hast du ausgegeben?"
+    },
+    {
+      "id": "h2-l06-s14",
+      "zh": "我花了两百块。",
+      "words": [
+        "我|wo3",
+        "花|hua1",
+        "了|le5",
+        "两|liang3",
+        "百|bai3",
+        "块|kuai4"
+      ],
+      "spoken": "wo3/hua1/le5/liang2/bai3/kuai4 .",
+      "de": "Ich habe zweihundert Yuan ausgegeben."
+    },
+    {
+      "id": "h2-l06-s15",
+      "zh": "买衣服要花很多钱。",
+      "words": [
+        "买|mai3",
+        "衣服|yi1 fu5",
+        "要|yao4",
+        "花|hua1",
+        "很|hen3",
+        "多|duo1",
+        "钱|qian2"
+      ],
+      "spoken": "mai3/yi1 fu5/yao4/hua1/hen3/duo1/qian2 .",
+      "de": "Kleidung kaufen kostet viel Geld."
+    },
+    {
+      "id": "h2-l06-s16",
+      "zh": "他每个月花很多钱买衣服。",
+      "words": [
+        "他|ta1",
+        "每|mei3",
+        "个|ge4",
+        "月|yue4",
+        "花|hua1",
+        "很|hen3",
+        "多|duo1",
+        "钱|qian2",
+        "买|mai3",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "ta1/mei3/ge5/yue4/hua1/hen3/duo1/qian2/mai3/yi1 fu5 .",
+      "de": "Er gibt jeden Monat viel Geld für Kleidung aus.",
+      "alt": [
+        "每个月他花很多钱买衣服。"
+      ]
+    },
+    {
+      "id": "h2-l06-s17",
+      "zh": "我不想花太多钱。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "花|hua1",
+        "太|tai4",
+        "多|duo1",
+        "钱|qian2"
+      ],
+      "spoken": "wo3/bu4/xiang3/hua1/tai4/duo1/qian2 .",
+      "de": "Ich möchte nicht zu viel Geld ausgeben."
+    },
+    {
+      "id": "h2-l06-s18",
+      "zh": "这个包花了我三百块。",
+      "words": [
+        "这个|zhe4 ge5",
+        "包|bao1",
+        "花|hua1",
+        "了|le5",
+        "我|wo3",
+        "三|san1",
+        "百|bai3",
+        "块|kuai4"
+      ],
+      "spoken": "zhe4 ge5/bao1/hua1/le5/wo3/san1/bai3/kuai4 .",
+      "de": "Diese Tasche hat mich dreihundert Yuan gekostet."
+    },
+    {
+      "id": "h2-l06-v07",
+      "zh": "我花了五百块。",
+      "words": [
+        "我|wo3",
+        "花|hua1",
+        "了|le5",
+        "五|wu3",
+        "百|bai3",
+        "块|kuai4"
+      ],
+      "spoken": "wo3/hua1/le5/wu2/bai3/kuai4 .",
+      "de": "Ich habe fünfhundert Yuan ausgegeben.",
+      "of": "h2-l06-s14"
+    },
+    {
+      "id": "h2-l06-v08",
+      "zh": "浩然不想花太多钱。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "想|xiang3",
+        "花|hua1",
+        "太|tai4",
+        "多|duo1",
+        "钱|qian2"
+      ],
+      "spoken": "hao4 ran2/bu4/xiang3/hua1/tai4/duo1/qian2 .",
+      "de": "Haoran möchte nicht zu viel Geld ausgeben.",
+      "of": "h2-l06-s17"
+    },
+    {
+      "id": "h2-l06-s19",
+      "zh": "这个电脑一万块。",
+      "words": [
+        "这个|zhe4 ge5",
+        "电脑|dian4 nao3",
+        "一|yi1",
+        "万|wan4",
+        "块|kuai4"
+      ],
+      "spoken": "zhe4 ge5/dian4 nao3/yi2/wan4/kuai4 .",
+      "de": "Dieser Computer kostet zehntausend Yuan."
+    },
+    {
+      "id": "h2-l06-s20",
+      "zh": "三万五千块太贵了。",
+      "words": [
+        "三|san1",
+        "万|wan4",
+        "五|wu3",
+        "千|qian1",
+        "块|kuai4",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5"
+      ],
+      "spoken": "san1/wan4/wu3/qian1/kuai4/tai4/gui4/le5 .",
+      "de": "Fünfunddreißigtausend Yuan sind zu teuer."
+    },
+    {
+      "id": "h2-l06-s21",
+      "zh": "北京有两千多万人。",
+      "words": [
+        "北京|bei3 jing1",
+        "有|you3",
+        "两|liang3",
+        "千|qian1",
+        "多|duo1",
+        "万|wan4",
+        "人|ren2"
+      ],
+      "spoken": "bei3 jing1/you2/liang3/qian1/duo1/wan4/ren2 .",
+      "de": "Peking hat über zwanzig Millionen Einwohner.",
+      "lit": "Peking hat über zweitausend Zehntausend Menschen."
+    },
+    {
+      "id": "h2-l06-s22",
+      "zh": "一万块是很多钱。",
+      "words": [
+        "一|yi1",
+        "万|wan4",
+        "块|kuai4",
+        "是|shi4",
+        "很|hen3",
+        "多|duo1",
+        "钱|qian2"
+      ],
+      "spoken": "yi2/wan4/kuai4/shi4/hen3/duo1/qian2 .",
+      "de": "Zehntausend Yuan sind viel Geld."
+    },
+    {
+      "id": "h2-l06-s23",
+      "zh": "你一个月花多少钱？",
+      "words": [
+        "你|ni3",
+        "一|yi1",
+        "个|ge4",
+        "月|yue4",
+        "花|hua1",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "ni3/yi2/ge5/yue4/hua1/duo1 shao5/qian2 ?",
+      "de": "Wie viel Geld gibst du im Monat aus?"
+    },
+    {
+      "id": "h2-l06-s24",
+      "zh": "汉堡有一百八十多万人。",
+      "words": [
+        "汉堡|han4 bao3",
+        "有|you3",
+        "一|yi1",
+        "百|bai3",
+        "八|ba1",
+        "十|shi2",
+        "多|duo1",
+        "万|wan4",
+        "人|ren2"
+      ],
+      "spoken": "han4 bao2/you3/yi4/bai3/ba1/shi2/duo1/wan4/ren2 .",
+      "de": "Hamburg hat über 1,8 Millionen Einwohner.",
+      "lit": "Hamburg hat über hundertachtzig Zehntausend Menschen."
+    },
+    {
+      "id": "h2-l06-v09",
+      "zh": "这个手机一万块。",
+      "words": [
+        "这个|zhe4 ge5",
+        "手机|shou3 ji1",
+        "一|yi1",
+        "万|wan4",
+        "块|kuai4"
+      ],
+      "spoken": "zhe4 ge5/shou3 ji1/yi2/wan4/kuai4 .",
+      "de": "Dieses Handy kostet zehntausend Yuan.",
+      "of": "h2-l06-s19"
+    },
+    {
+      "id": "h2-l06-v10",
+      "zh": "两万块是很多钱。",
+      "words": [
+        "两|liang3",
+        "万|wan4",
+        "块|kuai4",
+        "是|shi4",
+        "很|hen3",
+        "多|duo1",
+        "钱|qian2"
+      ],
+      "spoken": "liang3/wan4/kuai4/shi4/hen3/duo1/qian2 .",
+      "de": "Zwanzigtausend Yuan sind viel Geld.",
+      "of": "h2-l06-s22"
+    },
+    {
+      "id": "h2-l06-s25",
+      "zh": "网上的东西不错，也很便宜。",
+      "words": [
+        "网上|wang3 shang5",
+        "的|de5",
+        "东西|dong1 xi5",
+        "不错|bu2 cuo4",
+        "也|ye3",
+        "很|hen3",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "wang3 shang5/de5/dong1 xi5/bu2 cuo4 , ye2/hen3/pian2 yi5 .",
+      "de": "Die Sachen im Netz sind gut und auch billig."
+    },
+    {
+      "id": "h2-l06-s26",
+      "zh": "你在网上花了多少钱？",
+      "words": [
+        "你|ni3",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "花|hua1",
+        "了|le5",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "ni3/zai4/wang3 shang5/hua1/le5/duo1 shao5/qian2 ?",
+      "de": "Wie viel hast du im Netz ausgegeben?"
+    },
+    {
+      "id": "h2-l06-s27",
+      "zh": "商场的东西比网上贵。",
+      "words": [
+        "商场|shang1 chang3",
+        "的|de5",
+        "东西|dong1 xi5",
+        "比|bi3",
+        "网上|wang3 shang5",
+        "贵|gui4"
+      ],
+      "spoken": "shang1 chang3/de5/dong1 xi5/bi2/wang3 shang5/gui4 .",
+      "de": "Die Sachen im Kaufhaus sind teurer als im Netz."
+    },
+    {
+      "id": "h2-l06-s28",
+      "zh": "我们上网看一下吧。",
+      "words": [
+        "我们|wo3 men5",
+        "上网|shang4 wang3",
+        "看|kan4",
+        "一下|yi2 xia4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/shang4 wang3/kan4/yi2 xia4/ba5 .",
+      "de": "Lass uns kurz im Netz nachsehen."
+    },
+    {
+      "id": "h2-l06-s29",
+      "zh": "这个手机两千块，不错吧？",
+      "words": [
+        "这个|zhe4 ge5",
+        "手机|shou3 ji1",
+        "两|liang3",
+        "千|qian1",
+        "块|kuai4",
+        "不错|bu2 cuo4",
+        "吧|ba5"
+      ],
+      "spoken": "zhe4 ge5/shou3 ji1/liang3/qian1/kuai4 , bu2 cuo4/ba5 ?",
+      "de": "Dieses Handy kostet zweitausend Yuan, nicht schlecht, oder?"
+    },
+    {
+      "id": "h2-l06-v11",
+      "zh": "浩然在网上花了多少钱？",
+      "words": [
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "花|hua1",
+        "了|le5",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "hao4 ran2/zai4/wang3 shang5/hua1/le5/duo1 shao5/qian2 ?",
+      "de": "Wie viel hat Haoran im Netz ausgegeben?",
+      "of": "h2-l06-s26"
+    },
+    {
+      "id": "h2-l06-v12",
+      "zh": "我们去商场看一下吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "商场|shang1 chang3",
+        "看|kan4",
+        "一下|yi2 xia4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/shang1 chang3/kan4/yi2 xia4/ba5 .",
+      "de": "Lass uns kurz im Kaufhaus nachsehen.",
+      "of": "h2-l06-s28"
+    },
+    {
+      "id": "h2-l07-s01",
+      "zh": "我想买一条裤子。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "买|mai3",
+        "一|yi1",
+        "条|tiao2",
+        "裤子|ku4 zi5"
+      ],
+      "spoken": "wo2/xiang2/mai3/yi4/tiao2/ku4 zi5 .",
+      "de": "Ich möchte eine Hose kaufen."
+    },
+    {
+      "id": "h2-l07-s02",
+      "zh": "这条裤子多少钱？",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "zhe4/tiao2/ku4 zi5/duo1 shao5/qian2 ?",
+      "de": "Was kostet diese Hose?"
+    },
+    {
+      "id": "h2-l07-s03",
+      "zh": "她买了一包苹果。",
+      "words": [
+        "她|ta1",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "包|bao1",
+        "苹果|ping2 guo3"
+      ],
+      "spoken": "ta1/mai3/le5/yi4/bao1/ping2 guo3 .",
+      "de": "Sie hat eine Tüte Äpfel gekauft."
+    },
+    {
+      "id": "h2-l07-s04",
+      "zh": "两条裤子三百块。",
+      "words": [
+        "两|liang3",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "三|san1",
+        "百|bai3",
+        "块|kuai4"
+      ],
+      "spoken": "liang3/tiao2/ku4 zi5/san1/bai3/kuai4 .",
+      "de": "Zwei Hosen kosten dreihundert Yuan."
+    },
+    {
+      "id": "h2-l07-s05",
+      "zh": "这条黑色的很好看。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "黑色|hei1 se4",
+        "的|de5",
+        "很|hen3",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "zhe4/tiao2/hei1 se4/de5/hen2/hao3 kan4 .",
+      "de": "Die schwarze hier ist schön."
+    },
+    {
+      "id": "h2-l07-s06",
+      "zh": "我哥哥有很多条裤子。",
+      "words": [
+        "我|wo3",
+        "哥哥|ge1 ge5",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "条|tiao2",
+        "裤子|ku4 zi5"
+      ],
+      "spoken": "wo3/ge1 ge5/you2/hen3/duo1/tiao2/ku4 zi5 .",
+      "de": "Mein Bruder hat viele Hosen."
+    },
+    {
+      "id": "h2-l07-v01",
+      "zh": "那条裤子多少钱？",
+      "words": [
+        "那|na4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "na4/tiao2/ku4 zi5/duo1 shao5/qian2 ?",
+      "de": "Was kostet die Hose da?",
+      "of": "h2-l07-s02"
+    },
+    {
+      "id": "h2-l07-v02",
+      "zh": "我想买两条裤子。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "买|mai3",
+        "两|liang3",
+        "条|tiao2",
+        "裤子|ku4 zi5"
+      ],
+      "spoken": "wo2/xiang3/mai2/liang3/tiao2/ku4 zi5 .",
+      "de": "Ich möchte zwei Hosen kaufen.",
+      "of": "h2-l07-s01"
+    },
+    {
+      "id": "h2-l07-v03",
+      "zh": "她买了一包水果。",
+      "words": [
+        "她|ta1",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "包|bao1",
+        "水果|shui3 guo3"
+      ],
+      "spoken": "ta1/mai3/le5/yi4/bao1/shui2 guo3 .",
+      "de": "Sie hat eine Tüte Obst gekauft.",
+      "of": "h2-l07-s03"
+    },
+    {
+      "id": "h2-l07-s07",
+      "zh": "这条裤子太长了。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "太|tai4",
+        "长|chang2",
+        "了|le5"
+      ],
+      "spoken": "zhe4/tiao2/ku4 zi5/tai4/chang2/le5 .",
+      "de": "Diese Hose ist zu lang."
+    },
+    {
+      "id": "h2-l07-s08",
+      "zh": "这条裤子不长。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "不|bu4",
+        "长|chang2"
+      ],
+      "spoken": "zhe4/tiao2/ku4 zi5/bu4/chang2 .",
+      "de": "Diese Hose ist nicht lang."
+    },
+    {
+      "id": "h2-l07-s09",
+      "zh": "这个电影很长。",
+      "words": [
+        "这个|zhe4 ge5",
+        "电影|dian4 ying3",
+        "很|hen3",
+        "长|chang2"
+      ],
+      "spoken": "zhe4 ge5/dian4 ying2/hen3/chang2 .",
+      "de": "Dieser Film ist lang."
+    },
+    {
+      "id": "h2-l07-s10",
+      "zh": "这条裤子太长了，我不要。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "太|tai4",
+        "长|chang2",
+        "了|le5",
+        "我|wo3",
+        "不|bu4",
+        "要|yao4"
+      ],
+      "spoken": "zhe4/tiao2/ku4 zi5/tai4/chang2/le5 , wo3/bu2/yao4 .",
+      "de": "Diese Hose ist zu lang, die nehme ich nicht."
+    },
+    {
+      "id": "h2-l07-s11",
+      "zh": "两个小时的电影太长了。",
+      "words": [
+        "两|liang3",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "的|de5",
+        "电影|dian4 ying3",
+        "太|tai4",
+        "长|chang2",
+        "了|le5"
+      ],
+      "spoken": "liang3/ge5/xiao3 shi2/de5/dian4 ying3/tai4/chang2/le5 .",
+      "de": "Ein zweistündiger Film ist zu lang."
+    },
+    {
+      "id": "h2-l07-v04",
+      "zh": "那条裤子太长了。",
+      "words": [
+        "那|na4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "太|tai4",
+        "长|chang2",
+        "了|le5"
+      ],
+      "spoken": "na4/tiao2/ku4 zi5/tai4/chang2/le5 .",
+      "de": "Die Hose da ist zu lang.",
+      "of": "h2-l07-s07"
+    },
+    {
+      "id": "h2-l07-v05",
+      "zh": "这个电影不长。",
+      "words": [
+        "这个|zhe4 ge5",
+        "电影|dian4 ying3",
+        "不|bu4",
+        "长|chang2"
+      ],
+      "spoken": "zhe4 ge5/dian4 ying3/bu4/chang2 .",
+      "de": "Dieser Film ist nicht lang.",
+      "of": "h2-l07-s09"
+    },
+    {
+      "id": "h2-l07-s12",
+      "zh": "这个手表比那个贵一点儿。",
+      "words": [
+        "这个|zhe4 ge5",
+        "手表|shou3 biao3",
+        "比|bi3",
+        "那个|na4 ge5",
+        "贵|gui4",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "zhe4 ge5/shou2 biao2/bi3/na4 ge5/gui4/yi4 dian3 r5 .",
+      "de": "Diese Uhr ist etwas teurer als die da."
+    },
+    {
+      "id": "h2-l07-s13",
+      "zh": "这条裤子比那条长多了。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "比|bi3",
+        "那|na4",
+        "条|tiao2",
+        "长|chang2",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "zhe4/tiao2/ku4 zi5/bi3/na4/tiao2/chang2/duo1/le5 .",
+      "de": "Diese Hose ist viel länger als die da."
+    },
+    {
+      "id": "h2-l07-s14",
+      "zh": "这个手表比那个贵两百块。",
+      "words": [
+        "这个|zhe4 ge5",
+        "手表|shou3 biao3",
+        "比|bi3",
+        "那个|na4 ge5",
+        "贵|gui4",
+        "两|liang3",
+        "百|bai3",
+        "块|kuai4"
+      ],
+      "spoken": "zhe4 ge5/shou2 biao2/bi3/na4 ge5/gui4/liang2/bai3/kuai4 .",
+      "de": "Diese Uhr ist zweihundert Yuan teurer als die da."
+    },
+    {
+      "id": "h2-l07-s15",
+      "zh": "我比我妹妹大六岁。",
+      "words": [
+        "我|wo3",
+        "比|bi3",
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "大|da4",
+        "六|liu4",
+        "岁|sui4"
+      ],
+      "spoken": "wo2/bi2/wo3/mei4 mei5/da4/liu4/sui4 .",
+      "de": "Ich bin sechs Jahre älter als meine Schwester."
+    },
+    {
+      "id": "h2-l07-s16",
+      "zh": "网上的手表便宜多了。",
+      "words": [
+        "网上|wang3 shang5",
+        "的|de5",
+        "手表|shou3 biao3",
+        "便宜|pian2 yi5",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "wang3 shang5/de5/shou2 biao3/pian2 yi5/duo1/le5 .",
+      "de": "Die Uhren im Netz sind viel billiger."
+    },
+    {
+      "id": "h2-l07-s17",
+      "zh": "白色的比黑色的贵一点儿。",
+      "words": [
+        "白色|bai2 se4",
+        "的|de5",
+        "比|bi3",
+        "黑色|hei1 se4",
+        "的|de5",
+        "贵|gui4",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "bai2 se4/de5/bi3/hei1 se4/de5/gui4/yi4 dian3 r5 .",
+      "de": "Die weiße ist etwas teurer als die schwarze."
+    },
+    {
+      "id": "h2-l07-v06",
+      "zh": "这条裤子比那条贵一点儿。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "比|bi3",
+        "那|na4",
+        "条|tiao2",
+        "贵|gui4",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "zhe4/tiao2/ku4 zi5/bi3/na4/tiao2/gui4/yi4 dian3 r5 .",
+      "de": "Diese Hose ist etwas teurer als die da.",
+      "of": "h2-l07-s12"
+    },
+    {
+      "id": "h2-l07-v07",
+      "zh": "这个手表比那个贵三百块。",
+      "words": [
+        "这个|zhe4 ge5",
+        "手表|shou3 biao3",
+        "比|bi3",
+        "那个|na4 ge5",
+        "贵|gui4",
+        "三|san1",
+        "百|bai3",
+        "块|kuai4"
+      ],
+      "spoken": "zhe4 ge5/shou2 biao2/bi3/na4 ge5/gui4/san1/bai3/kuai4 .",
+      "de": "Diese Uhr ist dreihundert Yuan teurer als die da.",
+      "of": "h2-l07-s14"
+    },
+    {
+      "id": "h2-l07-v08",
+      "zh": "浩然比丽娜大三岁。",
+      "words": [
+        "浩然|hao4 ran2",
+        "比|bi3",
+        "丽娜|li4 na4",
+        "大|da4",
+        "三|san1",
+        "岁|sui4"
+      ],
+      "spoken": "hao4 ran2/bi3/li4 na4/da4/san1/sui4 .",
+      "de": "Haoran ist drei Jahre älter als Lena.",
+      "of": "h2-l07-s15"
+    },
+    {
+      "id": "h2-l07-s18",
+      "zh": "你拿一下我的包。",
+      "words": [
+        "你|ni3",
+        "拿|na2",
+        "一下|yi2 xia4",
+        "我|wo3",
+        "的|de5",
+        "包|bao1"
+      ],
+      "spoken": "ni3/na2/yi2 xia4/wo3/de5/bao1 .",
+      "de": "Halt mal kurz meine Tasche."
+    },
+    {
+      "id": "h2-l07-s19",
+      "zh": "你拿的是什么？",
+      "words": [
+        "你|ni3",
+        "拿|na2",
+        "的|de5",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/na2/de5/shi4/shen2 me5 ?",
+      "de": "Was hast du da in der Hand?",
+      "lit": "Das, was du hältst, ist was?"
+    },
+    {
+      "id": "h2-l07-s20",
+      "zh": "我去拿一下。",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "拿|na2",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "wo3/qu4/na2/yi2 xia4 .",
+      "de": "Ich hole es kurz."
+    },
+    {
+      "id": "h2-l07-s21",
+      "zh": "请拿一个苹果。",
+      "words": [
+        "请|qing3",
+        "拿|na2",
+        "一|yi1",
+        "个|ge4",
+        "苹果|ping2 guo3"
+      ],
+      "spoken": "qing3/na2/yi2/ge5/ping2 guo3 .",
+      "de": "Nimm dir bitte einen Apfel."
+    },
+    {
+      "id": "h2-l07-s22",
+      "zh": "你拿了我的手机吗？",
+      "words": [
+        "你|ni3",
+        "拿|na2",
+        "了|le5",
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/na2/le5/wo3/de5/shou3 ji1/ma5 ?",
+      "de": "Hast du mein Handy genommen?"
+    },
+    {
+      "id": "h2-l07-v09",
+      "zh": "你拿一下我的手机。",
+      "words": [
+        "你|ni3",
+        "拿|na2",
+        "一下|yi2 xia4",
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "ni3/na2/yi2 xia4/wo3/de5/shou3 ji1 .",
+      "de": "Halt mal kurz mein Handy.",
+      "of": "h2-l07-s18"
+    },
+    {
+      "id": "h2-l07-v10",
+      "zh": "请拿一杯水。",
+      "words": [
+        "请|qing3",
+        "拿|na2",
+        "一|yi1",
+        "杯|bei1",
+        "水|shui3"
+      ],
+      "spoken": "qing3/na2/yi4/bei1/shui3 .",
+      "de": "Nimm dir bitte ein Glas Wasser.",
+      "of": "h2-l07-s21"
+    },
+    {
+      "id": "h2-l07-s23",
+      "zh": "这个手表没有那个贵。",
+      "words": [
+        "这个|zhe4 ge5",
+        "手表|shou3 biao3",
+        "没有|mei2 you3",
+        "那个|na4 ge5",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4 ge5/shou2 biao3/mei2 you3/na4 ge5/gui4 .",
+      "de": "Diese Uhr ist nicht so teuer wie die da."
+    },
+    {
+      "id": "h2-l07-s24",
+      "zh": "网上没有商场贵。",
+      "words": [
+        "网上|wang3 shang5",
+        "没有|mei2 you3",
+        "商场|shang1 chang3",
+        "贵|gui4"
+      ],
+      "spoken": "wang3 shang5/mei2 you3/shang1 chang3/gui4 .",
+      "de": "Im Netz ist es nicht so teuer wie im Kaufhaus."
+    },
+    {
+      "id": "h2-l07-s25",
+      "zh": "这个手表有那个贵吗？",
+      "words": [
+        "这个|zhe4 ge5",
+        "手表|shou3 biao3",
+        "有|you3",
+        "那个|na4 ge5",
+        "贵|gui4",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 ge5/shou2 biao2/you3/na4 ge5/gui4/ma5 ?",
+      "de": "Ist diese Uhr so teuer wie die da?"
+    },
+    {
+      "id": "h2-l07-s26",
+      "zh": "我的手机没有你的新。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "没有|mei2 you3",
+        "你|ni3",
+        "的|de5",
+        "新|xin1"
+      ],
+      "spoken": "wo3/de5/shou3 ji1/mei2 you2/ni3/de5/xin1 .",
+      "de": "Mein Handy ist nicht so neu wie deins."
+    },
+    {
+      "id": "h2-l07-s27",
+      "zh": "从这儿到车站有十分钟吗？",
+      "words": [
+        "从|cong2",
+        "这儿|zhe4 r5",
+        "到|dao4",
+        "车站|che1 zhan4",
+        "有|you3",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "吗|ma5"
+      ],
+      "spoken": "cong2/zhe4 r5/dao4/che1 zhan4/you3/shi2/fen1 zhong1/ma5 ?",
+      "de": "Sind es von hier bis zur Station überhaupt zehn Minuten?"
+    },
+    {
+      "id": "h2-l07-s28",
+      "zh": "今天汉堡没有北京冷。",
+      "words": [
+        "今天|jin1 tian1",
+        "汉堡|han4 bao3",
+        "没有|mei2 you3",
+        "北京|bei3 jing1",
+        "冷|leng3"
+      ],
+      "spoken": "jin1 tian1/han4 bao3/mei2 you2/bei3 jing1/leng3 .",
+      "de": "Heute ist es in Hamburg nicht so kalt wie in Peking."
+    },
+    {
+      "id": "h2-l07-v11",
+      "zh": "这条裤子没有那条贵。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "没有|mei2 you3",
+        "那|na4",
+        "条|tiao2",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4/tiao2/ku4 zi5/mei2 you3/na4/tiao2/gui4 .",
+      "de": "Diese Hose ist nicht so teuer wie die da.",
+      "of": "h2-l07-s23"
+    },
+    {
+      "id": "h2-l07-v12",
+      "zh": "网上没有超市贵。",
+      "words": [
+        "网上|wang3 shang5",
+        "没有|mei2 you3",
+        "超市|chao1 shi4",
+        "贵|gui4"
+      ],
+      "spoken": "wang3 shang5/mei2 you3/chao1 shi4/gui4 .",
+      "de": "Im Netz ist es nicht so teuer wie im Supermarkt.",
+      "of": "h2-l07-s24"
+    },
+    {
+      "id": "h2-l07-s29",
+      "zh": "我给爸爸买了一个手表。",
+      "words": [
+        "我|wo3",
+        "给|gei3",
+        "爸爸|ba4 ba5",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "手表|shou3 biao3"
+      ],
+      "spoken": "wo2/gei3/ba4 ba5/mai3/le5/yi2/ge5/shou2 biao3 .",
+      "de": "Ich habe meinem Vater eine Uhr gekauft."
+    },
+    {
+      "id": "h2-l07-s30",
+      "zh": "我哥哥要一条黑色的裤子。",
+      "words": [
+        "我|wo3",
+        "哥哥|ge1 ge5",
+        "要|yao4",
+        "一|yi1",
+        "条|tiao2",
+        "黑色|hei1 se4",
+        "的|de5",
+        "裤子|ku4 zi5"
+      ],
+      "spoken": "wo3/ge1 ge5/yao4/yi4/tiao2/hei1 se4/de5/ku4 zi5 .",
+      "de": "Mein Bruder möchte eine schwarze Hose."
+    },
+    {
+      "id": "h2-l07-s31",
+      "zh": "这个手表不错，也不贵。",
+      "words": [
+        "这个|zhe4 ge5",
+        "手表|shou3 biao3",
+        "不错|bu2 cuo4",
+        "也|ye3",
+        "不|bu4",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4 ge5/shou2 biao3/bu2 cuo4 , ye3/bu2/gui4 .",
+      "de": "Diese Uhr ist gut und nicht teuer."
+    },
+    {
+      "id": "h2-l07-s32",
+      "zh": "白色的手表比黑色的贵多了。",
+      "words": [
+        "白色|bai2 se4",
+        "的|de5",
+        "手表|shou3 biao3",
+        "比|bi3",
+        "黑色|hei1 se4",
+        "的|de5",
+        "贵|gui4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "bai2 se4/de5/shou2 biao2/bi3/hei1 se4/de5/gui4/duo1/le5 .",
+      "de": "Die weiße Uhr ist viel teurer als die schwarze."
+    },
+    {
+      "id": "h2-l07-s33",
+      "zh": "你觉得爸爸喜欢这个手表吗？",
+      "words": [
+        "你|ni3",
+        "觉得|jue2 de5",
+        "爸爸|ba4 ba5",
+        "喜欢|xi3 huan5",
+        "这个|zhe4 ge5",
+        "手表|shou3 biao3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/jue2 de5/ba4 ba5/xi3 huan5/zhe4 ge5/shou2 biao3/ma5 ?",
+      "de": "Glaubst du, Papa gefällt diese Uhr?"
+    },
+    {
+      "id": "h2-l07-v13",
+      "zh": "我给哥哥买了一条裤子。",
+      "words": [
+        "我|wo3",
+        "给|gei3",
+        "哥哥|ge1 ge5",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "条|tiao2",
+        "裤子|ku4 zi5"
+      ],
+      "spoken": "wo2/gei3/ge1 ge5/mai3/le5/yi4/tiao2/ku4 zi5 .",
+      "de": "Ich habe meinem Bruder eine Hose gekauft.",
+      "of": "h2-l07-s29"
+    },
+    {
+      "id": "h2-l08-s01",
+      "zh": "我要送给妈妈一个包。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "送|song4",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "一|yi1",
+        "个|ge4",
+        "包|bao1"
+      ],
+      "spoken": "wo3/yao4/song4/gei3/ma1 ma5/yi2/ge5/bao1 .",
+      "de": "Ich schenke meiner Mutter eine Tasche."
+    },
+    {
+      "id": "h2-l08-s02",
+      "zh": "你送给他什么？",
+      "words": [
+        "你|ni3",
+        "送|song4",
+        "给|gei3",
+        "他|ta1",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/song4/gei3/ta1/shen2 me5 ?",
+      "de": "Was schenkst du ihm?"
+    },
+    {
+      "id": "h2-l08-s03",
+      "zh": "浩然送给我一本书。",
+      "words": [
+        "浩然|hao4 ran2",
+        "送|song4",
+        "给|gei3",
+        "我|wo3",
+        "一|yi1",
+        "本|ben3",
+        "书|shu1"
+      ],
+      "spoken": "hao4 ran2/song4/gei2/wo3/yi4/ben3/shu1 .",
+      "de": "Haoran schenkt mir ein Buch."
+    },
+    {
+      "id": "h2-l08-s04",
+      "zh": "送你一个苹果！",
+      "words": [
+        "送|song4",
+        "你|ni3",
+        "一|yi1",
+        "个|ge4",
+        "苹果|ping2 guo3"
+      ],
+      "spoken": "song4/ni3/yi2/ge5/ping2 guo3 !",
+      "de": "Ich schenke dir einen Apfel!"
+    },
+    {
+      "id": "h2-l08-s05",
+      "zh": "我想送给哥哥一条裤子。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "送|song4",
+        "给|gei3",
+        "哥哥|ge1 ge5",
+        "一|yi1",
+        "条|tiao2",
+        "裤子|ku4 zi5"
+      ],
+      "spoken": "wo2/xiang3/song4/gei3/ge1 ge5/yi4/tiao2/ku4 zi5 .",
+      "de": "Ich möchte meinem Bruder eine Hose schenken."
+    },
+    {
+      "id": "h2-l08-s06",
+      "zh": "你要送什么礼物？",
+      "words": [
+        "你|ni3",
+        "要|yao4",
+        "送|song4",
+        "什么|shen2 me5",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "ni3/yao4/song4/shen2 me5/li3 wu4 ?",
+      "de": "Was für ein Geschenk willst du machen?"
+    },
+    {
+      "id": "h2-l08-v01",
+      "zh": "我要送给爸爸一个手表。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "送|song4",
+        "给|gei3",
+        "爸爸|ba4 ba5",
+        "一|yi1",
+        "个|ge4",
+        "手表|shou3 biao3"
+      ],
+      "spoken": "wo3/yao4/song4/gei3/ba4 ba5/yi2/ge5/shou2 biao3 .",
+      "de": "Ich schenke meinem Vater eine Uhr.",
+      "of": "h2-l08-s01"
+    },
+    {
+      "id": "h2-l08-v02",
+      "zh": "你送给她什么？",
+      "words": [
+        "你|ni3",
+        "送|song4",
+        "给|gei3",
+        "她|ta1",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/song4/gei3/ta1/shen2 me5 ?",
+      "de": "Was schenkst du ihr?",
+      "of": "h2-l08-s02"
+    },
+    {
+      "id": "h2-l08-v03",
+      "zh": "我想送给妹妹一个包。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "送|song4",
+        "给|gei3",
+        "妹妹|mei4 mei5",
+        "一|yi1",
+        "个|ge4",
+        "包|bao1"
+      ],
+      "spoken": "wo2/xiang3/song4/gei3/mei4 mei5/yi2/ge5/bao1 .",
+      "de": "Ich möchte meiner Schwester eine Tasche schenken.",
+      "of": "h2-l08-s05"
+    },
+    {
+      "id": "h2-l08-s07",
+      "zh": "这是我妹妹的书包。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "的|de5",
+        "书包|shu1 bao1"
+      ],
+      "spoken": "zhe4/shi4/wo3/mei4 mei5/de5/shu1 bao1 .",
+      "de": "Das ist die Schultasche meiner Schwester."
+    },
+    {
+      "id": "h2-l08-s08",
+      "zh": "我想送给妹妹一个书包。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "送|song4",
+        "给|gei3",
+        "妹妹|mei4 mei5",
+        "一|yi1",
+        "个|ge4",
+        "书包|shu1 bao1"
+      ],
+      "spoken": "wo2/xiang3/song4/gei3/mei4 mei5/yi2/ge5/shu1 bao1 .",
+      "de": "Ich möchte meiner Schwester eine Schultasche schenken."
+    },
+    {
+      "id": "h2-l08-s09",
+      "zh": "这个书包很大。",
+      "words": [
+        "这个|zhe4 ge5",
+        "书包|shu1 bao1",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "zhe4 ge5/shu1 bao1/hen3/da4 .",
+      "de": "Diese Schultasche ist groß."
+    },
+    {
+      "id": "h2-l08-s10",
+      "zh": "你的书包在哪儿？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "书包|shu1 bao1",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "ni3/de5/shu1 bao1/zai4/na3 r5 ?",
+      "de": "Wo ist deine Schultasche?"
+    },
+    {
+      "id": "h2-l08-s11",
+      "zh": "书包里有什么？",
+      "words": [
+        "书包|shu1 bao1",
+        "里|li3",
+        "有|you3",
+        "什么|shen2 me5"
+      ],
+      "spoken": "shu1 bao1/li5/you3/shen2 me5 ?",
+      "de": "Was ist in der Schultasche?"
+    },
+    {
+      "id": "h2-l08-s12",
+      "zh": "欣怡的弟弟有一个新书包。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "弟弟|di4 di5",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "新|xin1",
+        "书包|shu1 bao1"
+      ],
+      "spoken": "xin1 yi2/de5/di4 di5/you3/yi2/ge5/xin1/shu1 bao1 .",
+      "de": "Xinyis Bruder hat eine neue Schultasche."
+    },
+    {
+      "id": "h2-l08-v04",
+      "zh": "他的书包在哪儿？",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "书包|shu1 bao1",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "ta1/de5/shu1 bao1/zai4/na3 r5 ?",
+      "de": "Wo ist seine Schultasche?",
+      "of": "h2-l08-s10"
+    },
+    {
+      "id": "h2-l08-v05",
+      "zh": "这个书包很小。",
+      "words": [
+        "这个|zhe4 ge5",
+        "书包|shu1 bao1",
+        "很|hen3",
+        "小|xiao3"
+      ],
+      "spoken": "zhe4 ge5/shu1 bao1/hen2/xiao3 .",
+      "de": "Diese Schultasche ist klein.",
+      "of": "h2-l08-s09"
+    },
+    {
+      "id": "h2-l08-s13",
+      "zh": "这个书包是新的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "书包|shu1 bao1",
+        "是|shi4",
+        "新|xin1",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/shu1 bao1/shi4/xin1/de5 .",
+      "de": "Diese Schultasche ist neu."
+    },
+    {
+      "id": "h2-l08-s14",
+      "zh": "我的手机坏了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/shou3 ji1/huai4/le5 .",
+      "de": "Mein Handy ist kaputt."
+    },
+    {
+      "id": "h2-l08-s15",
+      "zh": "这个苹果是坏的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "苹果|ping2 guo3",
+        "是|shi4",
+        "坏|huai4",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/ping2 guo3/shi4/huai4/de5 .",
+      "de": "Dieser Apfel ist faul."
+    },
+    {
+      "id": "h2-l08-s16",
+      "zh": "那个包是红色的。",
+      "words": [
+        "那个|na4 ge5",
+        "包|bao1",
+        "是|shi4",
+        "红色|hong2 se4",
+        "的|de5"
+      ],
+      "spoken": "na4 ge5/bao1/shi4/hong2 se4/de5 .",
+      "de": "Die Tasche da ist rot."
+    },
+    {
+      "id": "h2-l08-s17",
+      "zh": "这个手表是坏的吗？",
+      "words": [
+        "这个|zhe4 ge5",
+        "手表|shou3 biao3",
+        "是|shi4",
+        "坏|huai4",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 ge5/shou2 biao3/shi4/huai4/de5/ma5 ?",
+      "de": "Ist diese Uhr kaputt?"
+    },
+    {
+      "id": "h2-l08-s18",
+      "zh": "我的电脑坏了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "电脑|dian4 nao3",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/dian4 nao3/huai4/le5 .",
+      "de": "Mein Computer ist kaputt."
+    },
+    {
+      "id": "h2-l08-v06",
+      "zh": "他的手机坏了。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "手机|shou3 ji1",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "ta1/de5/shou3 ji1/huai4/le5 .",
+      "de": "Sein Handy ist kaputt.",
+      "of": "h2-l08-s14"
+    },
+    {
+      "id": "h2-l08-v07",
+      "zh": "那个包是黑色的。",
+      "words": [
+        "那个|na4 ge5",
+        "包|bao1",
+        "是|shi4",
+        "黑色|hei1 se4",
+        "的|de5"
+      ],
+      "spoken": "na4 ge5/bao1/shi4/hei1 se4/de5 .",
+      "de": "Die Tasche da ist schwarz.",
+      "of": "h2-l08-s16"
+    },
+    {
+      "id": "h2-l08-s19",
+      "zh": "我给家人买了很多礼物。",
+      "words": [
+        "我|wo3",
+        "给|gei3",
+        "家人|jia1 ren2",
+        "买|mai3",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "wo2/gei3/jia1 ren2/mai3/le5/hen3/duo1/li3 wu4 .",
+      "de": "Ich habe für meine Familie viele Geschenke gekauft."
+    },
+    {
+      "id": "h2-l08-s20",
+      "zh": "我想送给他们一些中国的东西。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "送|song4",
+        "给|gei3",
+        "他们|ta1 men5",
+        "一些|yi4 xie1",
+        "中国|zhong1 guo2",
+        "的|de5",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "wo2/xiang3/song4/gei3/ta1 men5/yi4 xie1/zhong1 guo2/de5/dong1 xi5 .",
+      "de": "Ich möchte ihnen ein paar Sachen aus China schenken."
+    },
+    {
+      "id": "h2-l08-s21",
+      "zh": "这个包是给妈妈的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "包|bao1",
+        "是|shi4",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/bao1/shi4/gei3/ma1 ma5/de5 .",
+      "de": "Diese Tasche ist für Mama."
+    },
+    {
+      "id": "h2-l08-s22",
+      "zh": "那个书包是给妹妹的。",
+      "words": [
+        "那个|na4 ge5",
+        "书包|shu1 bao1",
+        "是|shi4",
+        "给|gei3",
+        "妹妹|mei4 mei5",
+        "的|de5"
+      ],
+      "spoken": "na4 ge5/shu1 bao1/shi4/gei3/mei4 mei5/de5 .",
+      "de": "Die Schultasche da ist für meine Schwester."
+    },
+    {
+      "id": "h2-l08-s23",
+      "zh": "苹果坏了，不能吃了。",
+      "words": [
+        "苹果|ping2 guo3",
+        "坏|huai4",
+        "了|le5",
+        "不|bu4",
+        "能|neng2",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "ping2 guo3/huai4/le5 , bu4/neng2/chi1/le5 .",
+      "de": "Der Apfel ist schlecht geworden, man kann ihn nicht mehr essen."
+    },
+    {
+      "id": "h2-l08-v08",
+      "zh": "这个手表是给爸爸的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "手表|shou3 biao3",
+        "是|shi4",
+        "给|gei3",
+        "爸爸|ba4 ba5",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/shou2 biao3/shi4/gei3/ba4 ba5/de5 .",
+      "de": "Diese Uhr ist für Papa.",
+      "of": "h2-l08-s21"
+    },
+    {
+      "id": "h2-l08-s24",
+      "zh": "这个包这么贵！",
+      "words": [
+        "这个|zhe4 ge5",
+        "包|bao1",
+        "这么|zhe4 me5",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4 ge5/bao1/zhe4 me5/gui4 !",
+      "de": "Diese Tasche ist so teuer!"
+    },
+    {
+      "id": "h2-l08-s25",
+      "zh": "北京那么冷吗？",
+      "words": [
+        "北京|bei3 jing1",
+        "那么|na4 me5",
+        "冷|leng3",
+        "吗|ma5"
+      ],
+      "spoken": "bei3 jing1/na4 me5/leng3/ma5 ?",
+      "de": "Ist es in Peking so kalt?"
+    },
+    {
+      "id": "h2-l08-s26",
+      "zh": "这个菜这样做。",
+      "words": [
+        "这个|zhe4 ge5",
+        "菜|cai4",
+        "这样|zhe4 yang4",
+        "做|zuo4"
+      ],
+      "spoken": "zhe4 ge5/cai4/zhe4 yang4/zuo4 .",
+      "de": "Dieses Gericht macht man so."
+    },
+    {
+      "id": "h2-l08-s27",
+      "zh": "我不喜欢那样的衣服。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "那样|na4 yang4",
+        "的|de5",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "wo3/bu4/xi3 huan5/na4 yang4/de5/yi1 fu5 .",
+      "de": "Ich mag solche Kleidung nicht."
+    },
+    {
+      "id": "h2-l08-s28",
+      "zh": "你怎么买了这么多东西？",
+      "words": [
+        "你|ni3",
+        "怎么|zen3 me5",
+        "买|mai3",
+        "了|le5",
+        "这么|zhe4 me5",
+        "多|duo1",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "ni2/zen3 me5/mai3/le5/zhe4 me5/duo1/dong1 xi5 ?",
+      "de": "Warum hast du so viele Sachen gekauft?"
+    },
+    {
+      "id": "h2-l08-s29",
+      "zh": "我也想要那样的书包。",
+      "words": [
+        "我|wo3",
+        "也|ye3",
+        "想|xiang3",
+        "要|yao4",
+        "那样|na4 yang4",
+        "的|de5",
+        "书包|shu1 bao1"
+      ],
+      "spoken": "wo2/ye2/xiang3/yao4/na4 yang4/de5/shu1 bao1 .",
+      "de": "Ich möchte auch so eine Schultasche."
+    },
+    {
+      "id": "h2-l08-v09",
+      "zh": "这条裤子这么长！",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裤子|ku4 zi5",
+        "这么|zhe4 me5",
+        "长|chang2"
+      ],
+      "spoken": "zhe4/tiao2/ku4 zi5/zhe4 me5/chang2 !",
+      "de": "Diese Hose ist so lang!",
+      "of": "h2-l08-s24"
+    },
+    {
+      "id": "h2-l08-v10",
+      "zh": "汉堡那么冷吗？",
+      "words": [
+        "汉堡|han4 bao3",
+        "那么|na4 me5",
+        "冷|leng3",
+        "吗|ma5"
+      ],
+      "spoken": "han4 bao3/na4 me5/leng3/ma5 ?",
+      "de": "Ist es in Hamburg so kalt?",
+      "of": "h2-l08-s25"
+    },
+    {
+      "id": "h2-l08-s30",
+      "zh": "这些礼物都是给我家人的。",
+      "words": [
+        "这些|zhe4 xie1",
+        "礼物|li3 wu4",
+        "都|dou1",
+        "是|shi4",
+        "给|gei3",
+        "我|wo3",
+        "家人|jia1 ren2",
+        "的|de5"
+      ],
+      "spoken": "zhe4 xie1/li3 wu4/dou1/shi4/gei2/wo3/jia1 ren2/de5 .",
+      "de": "Diese Geschenke sind alle für meine Familie."
+    },
+    {
+      "id": "h2-l08-s31",
+      "zh": "欣怡送给我一个苹果。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "送|song4",
+        "给|gei3",
+        "我|wo3",
+        "一|yi1",
+        "个|ge4",
+        "苹果|ping2 guo3"
+      ],
+      "spoken": "xin1 yi2/song4/gei2/wo3/yi2/ge5/ping2 guo3 .",
+      "de": "Xinyi schenkt mir einen Apfel."
+    },
+    {
+      "id": "h2-l08-s32",
+      "zh": "这个苹果这么大！",
+      "words": [
+        "这个|zhe4 ge5",
+        "苹果|ping2 guo3",
+        "这么|zhe4 me5",
+        "大|da4"
+      ],
+      "spoken": "zhe4 ge5/ping2 guo3/zhe4 me5/da4 !",
+      "de": "Dieser Apfel ist so groß!"
+    },
+    {
+      "id": "h2-l08-s33",
+      "zh": "一个苹果也是礼物。",
+      "words": [
+        "一|yi1",
+        "个|ge4",
+        "苹果|ping2 guo3",
+        "也|ye3",
+        "是|shi4",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "yi2/ge5/ping2 guo2/ye3/shi4/li3 wu4 .",
+      "de": "Ein Apfel ist auch ein Geschenk."
+    },
+    {
+      "id": "h2-l08-s34",
+      "zh": "我也有一个礼物送给你。",
+      "words": [
+        "我|wo3",
+        "也|ye3",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "礼物|li3 wu4",
+        "送|song4",
+        "给|gei3",
+        "你|ni3"
+      ],
+      "spoken": "wo2/ye2/you3/yi2/ge5/li3 wu4/song4/gei2/ni3 .",
+      "de": "Ich habe auch ein Geschenk für dich."
+    },
+    {
+      "id": "h2-l08-v11",
+      "zh": "丽娜送给欣怡一个礼物。",
+      "words": [
+        "丽娜|li4 na4",
+        "送|song4",
+        "给|gei3",
+        "欣怡|xin1 yi2",
+        "一|yi1",
+        "个|ge4",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "li4 na4/song4/gei3/xin1 yi2/yi2/ge5/li3 wu4 .",
+      "de": "Lena schenkt Xinyi ein Geschenk.",
+      "of": "h2-l08-s31"
     }
   ]
 }
