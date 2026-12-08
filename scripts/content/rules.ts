@@ -9,6 +9,7 @@
 import { normalizeNumeric, splitNumeric } from '../../src/lib/pinyin/pinyin.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../../src/lib/types.ts'
 import { SYLLABLES } from '../../src/lib/pinyin/syllables.ts'
+import { WordsWithForms } from '../../src/lib/word-forms.ts'
 
 export type Problems = string[]
 
@@ -234,7 +235,9 @@ export function checkBreakdown(hanzi: string, keys: readonly string[], words: Re
   let joined = ''
   for (const key of keys) {
     const w = words.get(key)
-    if (!w) problems.push(`Wort „${key}“ steht in keiner Wortliste`)
+    // Verdopplungen und Stücke getrennter Wörter kennt `words` als Formen (src/lib/word-forms.ts)
+    const form = words instanceof WordsWithForms ? words.formProblem(key) : undefined
+    if (!w) problems.push(form ?? `Wort „${key}“ steht in keiner Wortliste`)
     joined += w ? w.s : key.split('|')[0]
   }
   const plain = [...hanzi].filter((ch) => !SILENT.test(ch)).join('')
@@ -242,9 +245,14 @@ export function checkBreakdown(hanzi: string, keys: readonly string[], words: Re
   return problems
 }
 
-/** Sätze einer Lektion dürfen nur Wörter nutzen, die bis dahin gelernt wurden */
-export function checkOnlyKnownWords(keys: readonly string[], known: ReadonlySet<string>): Problems {
-  return [...new Set(keys)].filter((k) => !known.has(k)).map((k) => `Wort „${k}“ wurde bis hierhin noch nicht gelernt`)
+/**
+ * Sätze einer Lektion dürfen nur Wörter nutzen, die bis dahin gelernt wurden. Eine Verdopplung oder ein Stück eines
+ * getrennten Worts (src/lib/word-forms.ts) ist bekannt, wenn ihr Grundwort es ist (`baseOf`).
+ */
+export function checkOnlyKnownWords(keys: readonly string[], known: ReadonlySet<string>, baseOf: (key: string) => string = (k) => k): Problems {
+  return [...new Set(keys)]
+    .filter((k) => !known.has(baseOf(k)))
+    .map((k) => (baseOf(k) === k ? `Wort „${k}“ wurde bis hierhin noch nicht gelernt` : `„${k}“: Grundwort „${baseOf(k)}“ wurde bis hierhin noch nicht gelernt`))
 }
 
 /** Zu jedem Schlüssel (Wort oder Satz) gibt es eine Aufnahme in der Audiodatenbank (index.json) */

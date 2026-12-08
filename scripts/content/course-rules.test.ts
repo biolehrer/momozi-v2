@@ -247,6 +247,29 @@ describe('checkCourse', () => {
     expect(r.notes).toContain('HSK 1: 8 von 20 Wörtern in Lektionen eingeführt')
   })
 
+  it('Verdopplungen und Stücke getrennter Wörter: bekannt, sobald das Grundwort gelernt ist', () => {
+    const c = course()
+    ;(lesson(c, 1).words as string[]).push('想|xiang3', '高兴|gao1 xing4')
+    ;(lesson(c, 1).sentences as string[]).push('s6', 's7')
+    c.sentences.sentences.push(
+      { id: 's6', zh: '我想想。', words: ['我|wo3', '想想|xiang3 xiang5'], spoken: 'wo3/xiang3 xiang5 .', de: 'Ich denke mal nach.' },
+      { id: 's7', zh: '高高兴兴！', words: ['高高兴兴|gao1 gao1 xing4 xing4'], spoken: 'gao1 gao1 xing4 xing4 !', de: 'Ganz fröhlich!' },
+    )
+    expect(run(c).problems).toEqual([])
+    // Grundwort erst später gelernt
+    const early = course()
+    ;(lesson(early, 0).sentences as string[]).push('s6')
+    ;(lesson(early, 1).words as string[]).push('想|xiang3')
+    early.sentences.sentences.push({ id: 's6', zh: '我想想。', words: ['我|wo3', '想想|xiang3 xiang5'], spoken: 'wo3/xiang3 xiang5 .', de: 'Ich denke mal nach.' })
+    expectProblem(early, '„想想|xiang3 xiang5“: Grundwort „想|xiang3“ wurde bis hierhin noch nicht gelernt')
+    // falscher Ton in der Form
+    const tone = course()
+    ;(lesson(tone, 1).words as string[]).push('想|xiang3')
+    ;(lesson(tone, 1).sentences as string[]).push('s6')
+    tone.sentences.sentences.push({ id: 's6', zh: '我想想。', words: ['我|wo3', '想想|xiang3 xiang4'], spoken: 'wo3/xiang3 xiang4 .', de: 'Ich denke mal nach.' })
+    expectProblem(tone, 'kein Wort „想“ mit passender Lesung')
+  })
+
   it('Form: unbekannte Felder, falsche IDs, falsche Stufe, Leerraum im Deutschen', () => {
     let c = course()
     lesson(c, 0).n = 1

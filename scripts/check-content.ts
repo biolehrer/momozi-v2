@@ -23,6 +23,7 @@ import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
 import { checkZeichenNodes } from './content/zeichen-rules.ts'
 import { zhReader } from '../src/lib/zh-text.ts'
+import { WordsWithForms } from '../src/lib/word-forms.ts'
 import {
   buildReadings,
   checkDictFormat,
@@ -175,9 +176,10 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/grammar-practice\.json$/.
     return checkGrammarPractice(f, readJson(f), { level: Number(f.match(/hsk(\d+)/)![1]), path: c.path, sentences: c.sentences, grammar: c.grammar, today })
   })
 
-/** Wörter der HSK-Listen und Zusatzwörter; ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad */
+/** Wörter der HSK-Listen und Zusatzwörter mit ihren Formen (Verdopplungen, Stücke getrennter Wörter); ob die Zusatzwörter selbst stimmen, prüft der Abschnitt Lernpfad */
 function courseWords(): Map<string, Word> {
-  const words = new Map<string, Word>([...hsk].map(([k, { word }]) => [k, word]))
+  const words = new WordsWithForms()
+  for (const [k, { word }] of hsk) words.set(k, word)
   if (files.includes(EXTRA)) {
     const extra = readJson<{ words?: unknown }>(EXTRA).words
     for (const w of Array.isArray(extra) ? (extra as Word[]) : []) if (typeof w?.s === 'string' && typeof w?.n === 'string') words.set(wordKey(w), w)

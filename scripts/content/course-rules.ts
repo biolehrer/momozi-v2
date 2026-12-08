@@ -4,7 +4,8 @@
 // Geprüft wird u. a.:
 //   - Form aller Dateien (Pflichtfelder, keine unbekannten Felder, deutsche Texte sauber); das Symbol einer Einheit
 //     gibt es in src/lib/icons.ts
-//   - Sätze: Wortzerlegung ergibt den Satz, gesprochenes Pinyin passt Silbe für Silbe zur Grundform der Wörter
+//   - Sätze: Wortzerlegung ergibt den Satz (Verdopplungen und Stücke getrennter Wörter als Formen ihres Grundworts,
+//     src/lib/word-forms.ts), gesprochenes Pinyin passt Silbe für Silbe zur Grundform der Wörter
 //     (erlaubt sind nur neutraler Ton, 3.-Ton-Sandhi vor einem 3. Ton und der Tonwechsel von 一/不),
 //     Satzzeichen stimmen überein, weitere Wortstellungen (alt) bestehen aus denselben Wörtern
 //   - Pfad: jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt, Sätze nutzen nur bis dahin gelernte
@@ -57,6 +58,7 @@ import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, chec
 import { checkLessonSize, checkParts } from './part-rules.ts'
 import { checkExamFile } from './exam-rules.ts'
 import { SYLLABLES } from '../../src/lib/pinyin/syllables.ts'
+import { WordsWithForms } from '../../src/lib/word-forms.ts'
 
 export interface ContentFile {
   file: string
@@ -816,8 +818,10 @@ export function checkCourse(input: CourseInput): CourseReport {
   const notes: string[] = []
   const { hsk, readings, exceptions, today } = input
 
-  // --- Wörter: HSK-Listen und Zusatzwörter
-  const words = new Map<string, Word>()
+  // --- Wörter: HSK-Listen und Zusatzwörter, dazu Verdopplungen und Stücke getrennter Wörter als Formen ihres
+  // Grundworts (src/lib/word-forms.ts): bekannt, sobald das Grundwort gelernt ist
+  const words = new WordsWithForms()
+  const formBase = (k: string) => words.baseOf(k)
   const levelOf = new Map<string, number | 'extra'>()
   for (const [k, { word, level }] of hsk) {
     words.set(k, word)
@@ -1119,13 +1123,13 @@ export function checkCourse(input: CourseInput): CourseReport {
     text.usedBy = n.id
     const tWhere = `${text.file} ${n.id}`
     const lines = Array.isArray(text.t.lines) ? text.t.lines.filter(isObj) : []
-    for (const line of lines) if (Array.isArray(line.words)) c.add(`${tWhere} ${String(line.id)}`, checkOnlyKnownWords(line.words, known))
+    for (const line of lines) if (Array.isArray(line.words)) c.add(`${tWhere} ${String(line.id)}`, checkOnlyKnownWords(line.words, known, formBase))
     // Rollenspiel: auch alle Antworten zur Wahl nur aus Wörtern, die bis hierhin gelernt sind
     for (const line of lines) {
       if (!isObj(line.choice)) continue
       const options = [...(Array.isArray(line.choice.also) ? line.choice.also : []), ...(Array.isArray(line.choice.wrong) ? line.choice.wrong : [])]
       options.forEach((a: unknown) => {
-        if (isObj(a) && Array.isArray(a.words)) c.add(`${tWhere} ${String(line.id)} (Antwort „${String(a.zh)}“)`, checkOnlyKnownWords(a.words, known))
+        if (isObj(a) && Array.isArray(a.words)) c.add(`${tWhere} ${String(line.id)} (Antwort „${String(a.zh)}“)`, checkOnlyKnownWords(a.words, known, formBase))
       })
     }
     // Lücken: Ablenker nur aus bis hierhin gelernten Wörtern (die übrigen Aufgaben nehmen ihre Wörter aus dem Text)
@@ -1229,7 +1233,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       else {
         examLevels.add(level)
         const knownNow = new Set(known)
-        checkExam(level, (k) => knownNow.has(k))
+        checkExam(level, (k) => knownNow.has(formBase(k)))
       }
     }
     // eingeführte Sätze: nur gelernte Wörter
@@ -1242,7 +1246,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       const before = sentenceIntro.get(id)
       if (before !== undefined) c.one(where, `Satz „${id}“ wird schon in ${path[before].lesson.id} eingeführt`)
       else sentenceIntro.set(id, idx)
-      if (Array.isArray(entry.s.words)) c.add(`${where} ${id}`, checkOnlyKnownWords(entry.s.words, known))
+      if (Array.isArray(entry.s.words)) c.add(`${where} ${id}`, checkOnlyKnownWords(entry.s.words, known, formBase))
       if (entry.s.of !== undefined) c.one(`${where} ${id}`, `Lern- und Übungssätze haben kein of („${String(entry.s.of)}“): of nur bei Abwandlungen (variants)`)
     }
     // Abwandlungen (variants): je eine an einem Lern- oder Übungssatz dieser Lektion (of), dessen Muster sie mit anderen
@@ -1265,7 +1269,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       if (base === undefined) c.one(vw, 'Abwandlung ohne of: Zu welchem Lern- oder Übungssatz dieser Lektion gehört sie?')
       else if (typeof base === 'string' && !own.has(base)) c.one(vw, `of „${base}“ ist kein Lern- oder Übungssatz dieser Lektion (sentences oder practice)`)
       if (Array.isArray(entry.s.words)) {
-        c.add(vw, checkOnlyKnownWords(entry.s.words, known))
+        c.add(vw, checkOnlyKnownWords(entry.s.words, known, formBase))
         if (entry.s.words.length < BUILD_WORDS_MIN) c.one(vw, `Abwandlung hat weniger als ${BUILD_WORDS_MIN} Wörter – beim Satzbau gäbe es nichts zu bauen`)
       }
     }
@@ -1336,21 +1340,21 @@ export function checkCourse(input: CourseInput): CourseReport {
       parts.forEach((part, i) => {
         const pw = `${where} Teil ${i + 1}`
         for (const k of newWordsOf(part)) partKnown.add(k)
-        const later = (k: string) => !partKnown.has(k) && wordPart.has(k)
+        const later = (k: string) => !partKnown.has(formBase(k)) && wordPart.has(formBase(k))
         for (const id of introducedSentencesOf(part)) {
           const sw = sentences.get(id)?.s.words
           for (const k of new Set(Array.isArray(sw) ? sw : []))
-            if (later(k)) c.one(pw, `Satz „${id}“ nutzt „${k}“, das erst in Teil ${wordPart.get(k)! + 1} eingeführt wird`)
+            if (later(k)) c.one(pw, `Satz „${id}“ nutzt „${k}“, das erst in Teil ${wordPart.get(formBase(k))! + 1} eingeführt wird`)
           for (const [g, at] of grammarPart)
             if (at > i && examplesOf(g)?.includes(id)) c.one(pw, `Satz „${id}“ ist Beispiel für „${g}“, der erst in Teil ${at + 1} erklärt wird`)
         }
         for (const d of part.drills)
-          for (const k of d.wrong) if (later(k)) c.one(pw, `Lücke in „${d.s}“: Ablenker „${k}“ wird erst in Teil ${wordPart.get(k)! + 1} eingeführt`)
+          for (const k of d.wrong) if (later(k)) c.one(pw, `Lücke in „${d.s}“: Ablenker „${k}“ wird erst in Teil ${wordPart.get(formBase(k))! + 1} eingeführt`)
         // Abwandlungen: nur Wörter bis zu ihrem Teil, und erst ab dem Teil ihres Satzes (sie wandeln ihn ab)
         for (const id of part.variants) {
           const s = sentences.get(id)?.s
           for (const k of new Set(Array.isArray(s?.words) ? s.words : []))
-            if (later(k)) c.one(pw, `Abwandlung „${id}“ nutzt „${k}“, das erst in Teil ${wordPart.get(k)! + 1} eingeführt wird`)
+            if (later(k)) c.one(pw, `Abwandlung „${id}“ nutzt „${k}“, das erst in Teil ${wordPart.get(formBase(k))! + 1} eingeführt wird`)
           const at = typeof s?.of === 'string' ? sentencePart.get(s.of) : undefined
           if (at !== undefined && at > i) c.one(pw, `Abwandlung „${id}“ kommt vor ihrem Satz „${s!.of}“ (Teil ${at + 1})`)
         }
