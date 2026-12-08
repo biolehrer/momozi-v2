@@ -105,13 +105,12 @@
             "地铁|di4 tie3"
           ],
           "spoken": "wo3 men5/dou1/bu2/zuo4/di4 tie3 !",
-          "de": "Wir fahren also beide nie U-Bahn!",
-          "lit": "Wir fahren beide nicht U-Bahn!"
+          "de": "Wir fahren beide nicht U-Bahn!"
         },
         {
           "id": "h2-pc01-06",
           "who": "xinyi",
-          "zh": "从星期一到星期五不坐。星期六我坐。",
+          "zh": "从星期一到星期五都不坐，星期六坐。",
           "words": [
             "从|cong2",
             "星期|xing1 qi1",
@@ -119,16 +118,16 @@
             "到|dao4",
             "星期|xing1 qi1",
             "五|wu3",
+            "都|dou1",
             "不|bu4",
             "坐|zuo4",
             "星期|xing1 qi1",
             "六|liu4",
-            "我|wo3",
             "坐|zuo4"
           ],
-          "spoken": "cong2/xing1 qi1/yi1/dao4/xing1 qi1/wu3/bu2/zuo4 . xing1 qi1/liu4/wo3/zuo4 .",
-          "de": "Von Montag bis Freitag nicht. Samstags schon.",
-          "lit": "Von Montag bis Freitag fahre ich nicht. Am Samstag fahre ich."
+          "spoken": "cong2/xing1 qi1/yi1/dao4/xing1 qi1/wu3/dou1/bu2/zuo4 , xing1 qi1/liu4/zuo4 .",
+          "de": "Von Montag bis Freitag nicht, samstags schon.",
+          "lit": "Von Montag bis Freitag fahre ich an keinem Tag, am Samstag fahre ich."
         },
         {
           "id": "h2-pc01-07",
@@ -142,7 +141,7 @@
             "哪儿|na3 r5"
           ],
           "spoken": "xing1 qi1/liu4/ni3/qu4/na3 r5 ?",
-          "de": "Wohin fährst du denn samstags?",
+          "de": "Wohin fährst du samstags?",
           "lit": "Am Samstag gehst du wohin?"
         },
         {
@@ -167,7 +166,7 @@
             "小时|xiao3 shi2"
           ],
           "spoken": "qu4/yi4/jia1/fan4 guan3 . cong2/wo3/jia1/dao4/na4 r5 , zuo4/di4 tie3/yao4/yi2/ge5/xiao3 shi2 .",
-          "de": "Zu einem Restaurant. Von mir aus ist man mit der U-Bahn eine Stunde unterwegs.",
+          "de": "Zu einem Restaurant. Von mir bis dorthin braucht man mit der U-Bahn eine Stunde.",
           "lit": "Zu einem Restaurant. Von meinem Zuhause bis dorthin braucht man mit der U-Bahn eine Stunde."
         },
         {
@@ -191,7 +190,7 @@
             "小时|xiao3 shi2"
           ],
           "spoken": "wo2/ye3/shi4 ! wo3/zuo4/di4 tie3/qu4/chi1/bao1 zi5 , ye3/yao4/yi2/ge5/xiao3 shi2 .",
-          "de": "Ich auch! Für meine Baozi fahre ich auch eine Stunde U-Bahn.",
+          "de": "Ich auch! Ich fahre mit der U-Bahn Baozi essen, auch eine Stunde.",
           "lit": "Ich auch! Ich fahre mit der U-Bahn Baozi essen, das braucht auch eine Stunde."
         },
         {
@@ -207,7 +206,7 @@
             "远|yuan3"
           ],
           "spoken": "hao3 chi1/de5/fan4 guan3/dou1/hen2/yuan3 !",
-          "de": "Die guten Restaurants sind immer weit weg!",
+          "de": "Die guten Restaurants sind alle weit weg!",
           "lit": "Leckere Restaurants sind alle weit weg!"
         },
         {
@@ -243,7 +242,7 @@
             "再见|zai4 jian4"
           ],
           "spoken": "hao3 , wo3 men5/qu4/chi1/fan4/ba5 ! da4 jia1/zai4 jian4 !",
-          "de": "Na gut, dann gehen wir essen! Tschüss, alle zusammen!",
+          "de": "Gut, gehen wir essen! Tschüss, alle zusammen!",
           "lit": "Gut, lass uns essen gehen! Alle, auf Wiedersehen!"
         }
       ],
@@ -377,7 +376,7 @@
             "去|qu4"
           ],
           "spoken": "qu4/shang1 chang3 ! wo2/xi3 huan5/he2/peng2 you5/men5/yi4 qi3/qu4 .",
-          "de": "Im Kaufhaus! Ich gehe gern mit Freundinnen hin.",
+          "de": "Ins Kaufhaus! Ich gehe gern mit Freunden zusammen hin.",
           "lit": "Ins Kaufhaus gehen! Ich gehe gern mit Freunden zusammen hin."
         },
         {
@@ -397,24 +396,22 @@
             "是|shi4"
           ],
           "spoken": "wo2/mai3/dong1 xi5/dou1/zai4/wang3 shang5/mai3 , ping2 guo2/ye3/shi4 !",
-          "de": "Ich kaufe alles im Netz, sogar Äpfel!",
+          "de": "Ich kaufe alles im Netz, Äpfel auch!",
           "lit": "Ich kaufe Sachen immer im Internet, Äpfel auch!"
         },
         {
           "id": "h2-pc02-05",
           "who": "xinyi",
-          "zh": "你也在网上买苹果？",
+          "zh": "你在网上买苹果？",
           "words": [
             "你|ni3",
-            "也|ye3",
             "在|zai4",
             "网上|wang3 shang5",
             "买|mai3",
             "苹果|ping2 guo3"
           ],
-          "spoken": "ni2/ye3/zai4/wang3 shang5/mai3/ping2 guo3 ?",
-          "de": "Du kaufst sogar Äpfel im Netz?",
-          "lit": "Du kaufst auch Äpfel im Internet?"
+          "spoken": "ni3/zai4/wang3 shang5/mai3/ping2 guo3 ?",
+          "de": "Du kaufst Äpfel im Netz?"
         },
         {
           "id": "h2-pc02-06",
@@ -428,13 +425,12 @@
             "便宜|pian2 yi5"
           ],
           "spoken": "dui4 , wang3 shang5/bi3/shang1 chang3/pian2 yi5 !",
-          "de": "Ja, da ist es billiger als im Kaufhaus!",
-          "lit": "Ja, im Internet ist es billiger als im Kaufhaus!"
+          "de": "Ja, im Netz ist es billiger als im Kaufhaus!"
         },
         {
           "id": "h2-pc02-07",
           "who": "xinyi",
-          "zh": "在网上买衣服不好。我买了一件红色的，来了一件黑色的！",
+          "zh": "在网上买衣服不好。我买了一件红色的，他们给了我一件黑色的！",
           "words": [
             "在|zai4",
             "网上|wang3 shang5",
@@ -449,21 +445,23 @@
             "件|jian4",
             "红色|hong2 se4",
             "的|de5",
-            "来|lai2",
+            "他们|ta1 men5",
+            "给|gei3",
             "了|le5",
+            "我|wo3",
             "一|yi1",
             "件|jian4",
             "黑色|hei1 se4",
             "的|de5"
           ],
-          "spoken": "zai4/wang3 shang5/mai3/yi1 fu5/bu4/hao3 . wo2/mai3/le5/yi2/jian4/hong2 se4/de5 , lai2/le5/yi2/jian4/hei1 se4/de5 !",
-          "de": "Kleidung im Netz kaufen ist nichts. Ich habe mal ein rotes Teil bestellt, und gekommen ist ein schwarzes!",
-          "lit": "Im Internet Kleidung kaufen ist nicht gut. Ich habe ein rotes gekauft, gekommen ist ein schwarzes!"
+          "spoken": "zai4/wang3 shang5/mai3/yi1 fu5/bu4/hao3 . wo2/mai3/le5/yi2/jian4/hong2 se4/de5 , ta1 men5/gei3/le5/wo3/yi2/jian4/hei1 se4/de5 !",
+          "de": "Kleidung im Netz zu kaufen ist nicht gut. Ich habe ein rotes Teil bestellt, und sie haben mir ein schwarzes geschickt!",
+          "lit": "Im Internet Kleidung kaufen ist nicht gut. Ich habe ein rotes gekauft, sie haben mir ein schwarzes gegeben!"
         },
         {
           "id": "h2-pc02-08",
           "who": "haoran",
-          "zh": "我买东西不看颜色，我看钱！",
+          "zh": "我买东西不看颜色，看多少钱！",
           "words": [
             "我|wo3",
             "买|mai3",
@@ -471,13 +469,13 @@
             "不|bu4",
             "看|kan4",
             "颜色|yan2 se4",
-            "我|wo3",
             "看|kan4",
+            "多少|duo1 shao5",
             "钱|qian2"
           ],
-          "spoken": "wo2/mai3/dong1 xi5/bu2/kan4/yan2 se4 , wo3/kan4/qian2 !",
-          "de": "Beim Einkaufen achte ich nicht auf die Farbe, sondern aufs Geld!",
-          "lit": "Ich kaufe Sachen, schaue nicht auf die Farbe, ich schaue aufs Geld!"
+          "spoken": "wo2/mai3/dong1 xi5/bu2/kan4/yan2 se4 , kan4/duo1 shao5/qian2 !",
+          "de": "Beim Einkaufen schaue ich nicht auf die Farbe, ich schaue, was es kostet!",
+          "lit": "Ich kaufe Sachen, schaue nicht auf die Farbe, schaue, wie viel Geld!"
         },
         {
           "id": "h2-pc02-09",

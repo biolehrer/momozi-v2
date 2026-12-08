@@ -37,7 +37,7 @@
         {
           "id": "h2-cv01-02",
           "who": "lena",
-          "zh": "我在车站。去你家往哪边走？",
+          "zh": "我在车站。去你家怎么走？",
           "words": [
             "我|wo3",
             "在|zai4",
@@ -45,14 +45,12 @@
             "去|qu4",
             "你|ni3",
             "家|jia1",
-            "往|wang3",
-            "哪|na3",
-            "边|bian1",
+            "怎么|zen3 me5",
             "走|zou3"
           ],
-          "spoken": "wo3/zai4/che1 zhan4 . qu4/ni3/jia1/wang2/na3/bian1/zou3 ?",
+          "spoken": "wo3/zai4/che1 zhan4 . qu4/ni3/jia1/zen3 me5/zou3 ?",
           "de": "Ich bin an der Haltestelle. Wie komme ich zu dir?",
-          "lit": "Ich bin an der Haltestelle. Zu dir nach Hause: in welche Richtung gehen?",
+          "lit": "Ich bin an der Haltestelle. Zu dir nach Hause, wie geht man?",
           "choice": {
             "wrong": [
               {
@@ -101,7 +99,7 @@
             "超市|chao1 shi4"
           ],
           "spoken": "xia4/le5/che1 , wang2/zuo2/zou3 . qian2 mian5/you3/yi4/jia1/chao1 shi4 .",
-          "de": "Wenn du ausgestiegen bist, geh nach links. Da vorne kommt ein Supermarkt.",
+          "de": "Wenn du ausgestiegen bist, geh nach links. Da vorne ist ein Supermarkt.",
           "lit": "Nach dem Aussteigen nach links gehen. Vorne gibt es einen Supermarkt."
         },
         {
@@ -249,7 +247,7 @@
             "了|le5"
           ],
           "spoken": "hao3 , wo2/gei2/ni3/kai1/men2 . hai2 zi5/men5 , li4 na4/lai2/le5 !",
-          "de": "Super, ich mache dir auf. Kinder, Lena ist da!",
+          "de": "Gut, ich mache dir auf. Kinder, Lena ist da!",
           "lit": "Gut, ich öffne dir die Tür. Kinder, Lena ist gekommen!"
         },
         {
@@ -268,8 +266,7 @@
             "水果|shui3 guo3"
           ],
           "spoken": "ni3 men5/hao3 ! wo2/gei2/ni3 men5/mai3/le5/yi4 xie1/shui2 guo3 .",
-          "de": "Hallo, ihr zwei! Ich habe euch Obst mitgebracht.",
-          "lit": "Hallo ihr! Ich habe für euch etwas Obst gekauft.",
+          "de": "Hallo zusammen! Ich habe euch etwas Obst gekauft.",
           "choice": {
             "wrong": [
               {
@@ -295,7 +292,7 @@
                   "门|men2"
                 ],
                 "spoken": "ni3 men5/hao3 ! wo2/gei2/ni3 men5/kai1/men2 .",
-                "de": "Hallo ihr! Ich mache euch die Tür auf.",
+                "de": "Hallo zusammen! Ich mache euch die Tür auf.",
                 "why": "Paul öffnet die Tür, nicht du: Du stehst ja draußen."
               }
             ]
@@ -395,7 +392,7 @@
             "吗|ma5"
           ],
           "spoken": "ni2 hao3 ! ni3/yao4/mai3/ku4 zi5/ma5 ?",
-          "de": "Guten Tag! Suchen Sie eine Hose?",
+          "de": "Guten Tag! Möchten Sie eine Hose kaufen?",
           "lit": "Hallo! Willst du eine Hose kaufen?"
         },
         {
@@ -435,21 +432,22 @@
             ],
             "wrong": [
               {
-                "zh": "对，我想给我哥哥买一个。",
+                "zh": "对，我想给我妈妈买一个包。",
                 "words": [
                   "对|dui4",
                   "我|wo3",
                   "想|xiang3",
                   "给|gei3",
                   "我|wo3",
-                  "哥哥|ge1 ge5",
+                  "妈妈|ma1 ma5",
                   "买|mai3",
                   "一|yi1",
-                  "个|ge4"
+                  "个|ge4",
+                  "包|bao1"
                 ],
-                "spoken": "dui4 , wo2/xiang3/gei2/wo3/ge1 ge5/mai3/yi2/ge5 .",
-                "de": "Ja, ich möchte eine für meinen Bruder kaufen.",
-                "why": "Hosen zählt man mit 条, nicht mit 个: 一条裤子."
+                "spoken": "dui4 , wo2/xiang3/gei2/wo3/ma1 ma5/mai3/yi2/ge5/bao1 .",
+                "de": "Ja, ich möchte meiner Mutter eine Tasche kaufen.",
+                "why": "Du suchst eine Hose für deinen Bruder."
               }
             ]
           }
@@ -504,20 +502,20 @@
                 "why": "Eine Hose, die zu lang ist, nimmst du nicht."
               },
               {
-                "zh": "太贵了！那条白色的呢？",
+                "zh": "太长了！这条黑色的呢？",
                 "words": [
                   "太|tai4",
-                  "贵|gui4",
+                  "长|chang2",
                   "了|le5",
-                  "那|na4",
+                  "这|zhe4",
                   "条|tiao2",
-                  "白色|bai2 se4",
+                  "黑色|hei1 se4",
                   "的|de5",
                   "呢|ne5"
                 ],
-                "spoken": "tai4/gui4/le5 ! na4/tiao2/bai2 se4/de5/ne5 ?",
-                "de": "Zu teuer! Und die weiße da?",
-                "why": "Über den Preis habt ihr noch gar nicht gesprochen."
+                "spoken": "tai4/chang2/le5 ! zhe4/tiao2/hei1 se4/de5/ne5 ?",
+                "de": "Zu lang! Und diese schwarze?",
+                "why": "Die schwarze ist doch die, die du gerade zu lang findest."
               }
             ]
           }
@@ -539,7 +537,7 @@
             "块|kuai4"
           ],
           "spoken": "bai2 se4/de5/mei2 you3/hei1 se4/de5/chang2 , gui4/liang2/bai3/kuai4 .",
-          "de": "Die weiße ist nicht so lang wie die schwarze, kostet aber zweihundert mehr.",
+          "de": "Die weiße ist nicht so lang wie die schwarze. Sie kostet zweihundert Yuan mehr.",
           "lit": "Die weiße ist nicht so lang wie die schwarze, sie ist zweihundert Yuan teurer."
         },
         {
@@ -555,8 +553,7 @@
             "了|le5"
           ],
           "spoken": "liang2/bai3/kuai4 ? tai4/gui4/le5 .",
-          "de": "Zweihundert mehr? Das ist zu teuer.",
-          "lit": "Zweihundert Yuan? Zu teuer.",
+          "de": "Zweihundert Yuan? Das ist zu teuer.",
           "choice": {
             "also": [
               {
@@ -570,8 +567,7 @@
                   "贵|gui4"
                 ],
                 "spoken": "liang2/bai3/kuai4 ? you2 dian3 r5/gui4 .",
-                "de": "Zweihundert mehr? Das ist ein bisschen teuer.",
-                "lit": "Zweihundert Yuan? Etwas teuer."
+                "de": "Zweihundert Yuan? Das ist ein bisschen teuer."
               }
             ],
             "wrong": [
@@ -586,7 +582,7 @@
                   "了|le5"
                 ],
                 "spoken": "liang2/bai3/kuai4 ? tai4/pian2 yi5/le5 !",
-                "de": "Zweihundert mehr? Das ist ja spottbillig!",
+                "de": "Zweihundert Yuan? Das ist ja billig!",
                 "why": "Zweihundert Yuan mehr sind eine Menge Geld. Billig ist das nicht."
               }
             ]
