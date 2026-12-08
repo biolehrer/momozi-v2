@@ -5475,6 +5475,733 @@
           }
         }
       ]
+    },
+    {
+      "id": "h2-u07",
+      "title": "Besuch aus Hamburg",
+      "icon": "plane",
+      "goal": "Du lernst zu erzählen, wann, wie und mit wem etwas geschah, was du schon einmal gemacht hast und wie lange etwas gedauert hat.",
+      "lessons": [
+        {
+          "id": "h2-l25",
+          "title": "Am Flughafen",
+          "goal": "Du kannst sagen, wie lange etwas dauert und was gleich danach geschieht.",
+          "scene": "Lena wartet am Flughafen auf ihre Eltern und ihren Bruder. Das Flugzeug ist spät.",
+          "kind": "neu",
+          "words": [
+            "机场|ji1 chang3",
+            "机票|ji1 piao4",
+            "飞|fei1",
+            "告诉|gao4 su5",
+            "周|zhou1",
+            "晴|qing2",
+            "阴|yin1",
+            "外国|wai4 guo2"
+          ],
+          "grammar": [
+            "h2-g57",
+            "h2-g58"
+          ],
+          "sentences": [
+            "h2-l25-s01",
+            "h2-l25-s02",
+            "h2-l25-s03",
+            "h2-l25-s04",
+            "h2-l25-s08",
+            "h2-l25-s09",
+            "h2-l25-s10",
+            "h2-l25-s11",
+            "h2-l25-s15",
+            "h2-l25-s16",
+            "h2-l25-s17",
+            "h2-l25-s18",
+            "h2-l25-s21",
+            "h2-l25-s22",
+            "h2-l25-s23",
+            "h2-l25-s24",
+            "h2-l25-s28",
+            "h2-l25-s29"
+          ],
+          "practice": [
+            "h2-l25-s05",
+            "h2-l25-s06",
+            "h2-l25-s07",
+            "h2-l25-s12",
+            "h2-l25-s13",
+            "h2-l25-s14",
+            "h2-l25-s19",
+            "h2-l25-s20",
+            "h2-l25-s25",
+            "h2-l25-s26",
+            "h2-l25-s27",
+            "h2-l25-s30",
+            "h2-l25-s31"
+          ],
+          "review": [
+            "h2-l24-s19",
+            "h2-l23-s23"
+          ],
+          "variants": [
+            "h2-l25-v01",
+            "h2-l25-v02",
+            "h2-l25-v03",
+            "h2-l25-v04",
+            "h2-l25-v05",
+            "h2-l25-v06",
+            "h2-l25-v07",
+            "h2-l25-v08"
+          ],
+          "write": [
+            "机场|ji1 chang3",
+            "晴|qing2",
+            "告诉|gao4 su5",
+            "飞|fei1",
+            "周|zhou1"
+          ],
+          "drills": [
+            {
+              "s": "h2-l25-s08",
+              "gap": 2,
+              "wrong": [
+                "得|de5",
+                "地|de5"
+              ]
+            },
+            {
+              "s": "h2-l25-s21",
+              "gap": 4,
+              "wrong": [
+                "再|zai4",
+                "了|le5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "机场|ji1 chang3",
+                "机票|ji1 piao4",
+                "飞|fei1",
+                "告诉|gao4 su5"
+              ],
+              "sentences": [
+                "h2-l25-s01",
+                "h2-l25-s02",
+                "h2-l25-s03",
+                "h2-l25-s04"
+              ],
+              "practice": [
+                "h2-l25-s05",
+                "h2-l25-s06",
+                "h2-l25-s07"
+              ],
+              "variants": [
+                "h2-l25-v01",
+                "h2-l25-v02"
+              ]
+            },
+            {
+              "words": [
+                "周|zhou1"
+              ],
+              "grammar": [
+                "h2-g57"
+              ],
+              "sentences": [
+                "h2-l25-s08",
+                "h2-l25-s09",
+                "h2-l25-s10",
+                "h2-l25-s11"
+              ],
+              "practice": [
+                "h2-l25-s12",
+                "h2-l25-s13",
+                "h2-l25-s14"
+              ],
+              "variants": [
+                "h2-l25-v03",
+                "h2-l25-v04"
+              ]
+            },
+            {
+              "words": [
+                "晴|qing2",
+                "阴|yin1"
+              ],
+              "sentences": [
+                "h2-l25-s15",
+                "h2-l25-s16",
+                "h2-l25-s17",
+                "h2-l25-s18"
+              ],
+              "practice": [
+                "h2-l25-s19",
+                "h2-l25-s20"
+              ],
+              "variants": [
+                "h2-l25-v05"
+              ]
+            },
+            {
+              "words": [
+                "外国|wai4 guo2"
+              ],
+              "grammar": [
+                "h2-g58"
+              ],
+              "sentences": [
+                "h2-l25-s21",
+                "h2-l25-s22",
+                "h2-l25-s23",
+                "h2-l25-s24"
+              ],
+              "practice": [
+                "h2-l25-s25",
+                "h2-l25-s26",
+                "h2-l25-s27"
+              ],
+              "variants": [
+                "h2-l25-v06",
+                "h2-l25-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l25-s28",
+                "h2-l25-s29"
+              ],
+              "practice": [
+                "h2-l25-s30",
+                "h2-l25-s31"
+              ],
+              "review": [
+                "h2-l24-s19",
+                "h2-l23-s23"
+              ],
+              "variants": [
+                "h2-l25-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr07",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Am Flughafen“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l26",
+          "title": "Im Hotel",
+          "goal": "Du kannst erzählen, wann, wie und mit wem etwas geschah, und Menschen höflich vorstellen.",
+          "scene": "Lena übersetzt für ihre Familie im Hotel und stellt ihnen ihre Freunde vor.",
+          "kind": "neu",
+          "words": [
+            "酒店|jiu3 dian4",
+            "打车|da3 che1",
+            "姓名|xing4 ming2",
+            "事情|shi4 qing5",
+            "介绍|jie4 shao4",
+            "位|wei4",
+            "间|jian1"
+          ],
+          "extra": [
+            "护照|hu4 zhao4"
+          ],
+          "grammar": [
+            "h2-g59",
+            "h2-g60"
+          ],
+          "sentences": [
+            "h2-l26-s01",
+            "h2-l26-s02",
+            "h2-l26-s03",
+            "h2-l26-s04",
+            "h2-l26-s08",
+            "h2-l26-s09",
+            "h2-l26-s10",
+            "h2-l26-s11",
+            "h2-l26-s15",
+            "h2-l26-s16",
+            "h2-l26-s17",
+            "h2-l26-s18",
+            "h2-l26-s22",
+            "h2-l26-s23",
+            "h2-l26-s24",
+            "h2-l26-s25",
+            "h2-l26-s30",
+            "h2-l26-s31"
+          ],
+          "practice": [
+            "h2-l26-s05",
+            "h2-l26-s06",
+            "h2-l26-s07",
+            "h2-l26-s12",
+            "h2-l26-s13",
+            "h2-l26-s14",
+            "h2-l26-s19",
+            "h2-l26-s20",
+            "h2-l26-s21",
+            "h2-l26-s26",
+            "h2-l26-s27",
+            "h2-l26-s28",
+            "h2-l26-s29",
+            "h2-l26-s32",
+            "h2-l26-s33"
+          ],
+          "review": [
+            "h2-l25-s08",
+            "h2-l25-s22"
+          ],
+          "variants": [
+            "h2-l26-v01",
+            "h2-l26-v02",
+            "h2-l26-v03",
+            "h2-l26-v04",
+            "h2-l26-v05",
+            "h2-l26-v06",
+            "h2-l26-v07",
+            "h2-l26-v08",
+            "h2-l26-v09"
+          ],
+          "write": [
+            "酒店|jiu3 dian4",
+            "位|wei4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l26-s09",
+              "gap": 5,
+              "wrong": [
+                "了|le5",
+                "着|zhe5"
+              ]
+            },
+            {
+              "s": "h2-l26-s22",
+              "gap": 2,
+              "wrong": [
+                "条|tiao2",
+                "件|jian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "酒店|jiu3 dian4",
+                "打车|da3 che1"
+              ],
+              "extra": [
+                "护照|hu4 zhao4"
+              ],
+              "sentences": [
+                "h2-l26-s01",
+                "h2-l26-s02",
+                "h2-l26-s03",
+                "h2-l26-s04"
+              ],
+              "practice": [
+                "h2-l26-s05",
+                "h2-l26-s06",
+                "h2-l26-s07"
+              ],
+              "variants": [
+                "h2-l26-v01",
+                "h2-l26-v02"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g59"
+              ],
+              "sentences": [
+                "h2-l26-s08",
+                "h2-l26-s09",
+                "h2-l26-s10",
+                "h2-l26-s11"
+              ],
+              "practice": [
+                "h2-l26-s12",
+                "h2-l26-s13",
+                "h2-l26-s14"
+              ],
+              "variants": [
+                "h2-l26-v03",
+                "h2-l26-v04"
+              ]
+            },
+            {
+              "words": [
+                "姓名|xing4 ming2",
+                "事情|shi4 qing5",
+                "介绍|jie4 shao4"
+              ],
+              "sentences": [
+                "h2-l26-s15",
+                "h2-l26-s16",
+                "h2-l26-s17",
+                "h2-l26-s18"
+              ],
+              "practice": [
+                "h2-l26-s19",
+                "h2-l26-s20",
+                "h2-l26-s21"
+              ],
+              "variants": [
+                "h2-l26-v05",
+                "h2-l26-v06"
+              ]
+            },
+            {
+              "words": [
+                "位|wei4",
+                "间|jian1"
+              ],
+              "grammar": [
+                "h2-g60"
+              ],
+              "sentences": [
+                "h2-l26-s22",
+                "h2-l26-s23",
+                "h2-l26-s24",
+                "h2-l26-s25"
+              ],
+              "practice": [
+                "h2-l26-s26",
+                "h2-l26-s27",
+                "h2-l26-s28",
+                "h2-l26-s29"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l26-s30",
+                "h2-l26-s31"
+              ],
+              "practice": [
+                "h2-l26-s32",
+                "h2-l26-s33"
+              ],
+              "review": [
+                "h2-l25-s08",
+                "h2-l25-s22"
+              ],
+              "variants": [
+                "h2-l26-v07",
+                "h2-l26-v08",
+                "h2-l26-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l27",
+          "title": "Auf der Großen Mauer",
+          "goal": "Du kannst sagen, was du schon einmal gemacht hast und wie oft, und von früher erzählen.",
+          "scene": "Lenas Bruder ist zum ersten Mal in China. Auf der Großen Mauer erzählt er, wie Lena als Kind war.",
+          "kind": "neu",
+          "words": [
+            "旅游|lv3 you2",
+            "门票|men2 piao4",
+            "过|guo5",
+            "次|ci4",
+            "出国|chu1 guo2",
+            "小时候|xiao3 shi2 hou5",
+            "从小|cong2 xiao3"
+          ],
+          "extra": [
+            "长城|chang2 cheng2"
+          ],
+          "grammar": [
+            "h2-g61",
+            "h2-g62"
+          ],
+          "sentences": [
+            "h2-l27-s01",
+            "h2-l27-s02",
+            "h2-l27-s03",
+            "h2-l27-s04",
+            "h2-l27-s08",
+            "h2-l27-s09",
+            "h2-l27-s10",
+            "h2-l27-s11",
+            "h2-l27-s15",
+            "h2-l27-s16",
+            "h2-l27-s17",
+            "h2-l27-s20",
+            "h2-l27-s21",
+            "h2-l27-s22",
+            "h2-l27-s23",
+            "h2-l27-s26",
+            "h2-l27-s27"
+          ],
+          "practice": [
+            "h2-l27-s05",
+            "h2-l27-s06",
+            "h2-l27-s07",
+            "h2-l27-s12",
+            "h2-l27-s13",
+            "h2-l27-s14",
+            "h2-l27-s18",
+            "h2-l27-s19",
+            "h2-l27-s24",
+            "h2-l27-s25",
+            "h2-l27-s28",
+            "h2-l27-s29"
+          ],
+          "review": [
+            "h2-l26-s10",
+            "h2-l26-s23"
+          ],
+          "variants": [
+            "h2-l27-v01",
+            "h2-l27-v02",
+            "h2-l27-v03",
+            "h2-l27-v04",
+            "h2-l27-v05",
+            "h2-l27-v06",
+            "h2-l27-v07",
+            "h2-l27-v08"
+          ],
+          "write": [
+            "旅游|lv3 you2",
+            "过|guo5",
+            "次|ci4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l27-s08",
+              "gap": 2,
+              "wrong": [
+                "着|zhe5",
+                "地|de5"
+              ]
+            },
+            {
+              "s": "h2-l27-s09",
+              "gap": 4,
+              "wrong": [
+                "本|ben3",
+                "件|jian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "旅游|lv3 you2",
+                "门票|men2 piao4"
+              ],
+              "extra": [
+                "长城|chang2 cheng2"
+              ],
+              "sentences": [
+                "h2-l27-s01",
+                "h2-l27-s02",
+                "h2-l27-s03",
+                "h2-l27-s04"
+              ],
+              "practice": [
+                "h2-l27-s05",
+                "h2-l27-s06",
+                "h2-l27-s07"
+              ],
+              "variants": [
+                "h2-l27-v01",
+                "h2-l27-v02"
+              ]
+            },
+            {
+              "words": [
+                "过|guo5",
+                "次|ci4"
+              ],
+              "grammar": [
+                "h2-g61"
+              ],
+              "sentences": [
+                "h2-l27-s08",
+                "h2-l27-s09",
+                "h2-l27-s10",
+                "h2-l27-s11"
+              ],
+              "practice": [
+                "h2-l27-s12",
+                "h2-l27-s13",
+                "h2-l27-s14"
+              ],
+              "variants": [
+                "h2-l27-v03",
+                "h2-l27-v04"
+              ]
+            },
+            {
+              "words": [
+                "出国|chu1 guo2"
+              ],
+              "grammar": [
+                "h2-g62"
+              ],
+              "sentences": [
+                "h2-l27-s15",
+                "h2-l27-s16",
+                "h2-l27-s17"
+              ],
+              "practice": [
+                "h2-l27-s18",
+                "h2-l27-s19"
+              ],
+              "variants": [
+                "h2-l27-v05"
+              ]
+            },
+            {
+              "words": [
+                "小时候|xiao3 shi2 hou5",
+                "从小|cong2 xiao3"
+              ],
+              "sentences": [
+                "h2-l27-s20",
+                "h2-l27-s21",
+                "h2-l27-s22",
+                "h2-l27-s23"
+              ],
+              "practice": [
+                "h2-l27-s24",
+                "h2-l27-s25"
+              ],
+              "variants": [
+                "h2-l27-v06",
+                "h2-l27-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l27-s26",
+                "h2-l27-s27"
+              ],
+              "practice": [
+                "h2-l27-s28",
+                "h2-l27-s29"
+              ],
+              "review": [
+                "h2-l26-s10",
+                "h2-l26-s23"
+              ],
+              "variants": [
+                "h2-l27-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-t07",
+          "title": "Test: Besuch aus Hamburg",
+          "goal": "Du zeigst, dass du erzählen kannst, wann und wie etwas geschah, was du schon erlebt hast und wie lange es dauerte.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h2-l25-s01",
+            "h2-l25-s03",
+            "h2-l25-s04",
+            "h2-l25-s08",
+            "h2-l25-s09",
+            "h2-l25-s11",
+            "h2-l25-s17",
+            "h2-l25-s21",
+            "h2-l25-s22",
+            "h2-l25-s28",
+            "h2-l26-s03",
+            "h2-l26-s08",
+            "h2-l26-s10",
+            "h2-l26-s11",
+            "h2-l26-s16",
+            "h2-l26-s22",
+            "h2-l26-s24",
+            "h2-l27-s03",
+            "h2-l27-s08",
+            "h2-l27-s10",
+            "h2-l27-s11",
+            "h2-l27-s16",
+            "h2-l27-s20",
+            "h2-l27-s26"
+          ],
+          "write": [
+            "机场|ji1 chang3",
+            "晴|qing2",
+            "告诉|gao4 su5",
+            "飞|fei1",
+            "周|zhou1",
+            "酒店|jiu3 dian4",
+            "位|wei4",
+            "旅游|lv3 you2",
+            "过|guo5",
+            "次|ci4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h2-l25-s01",
+                "h2-l25-s03",
+                "h2-l25-s04",
+                "h2-l25-s08",
+                "h2-l25-s09",
+                "h2-l25-s11",
+                "h2-l25-s17",
+                "h2-l25-s21"
+              ]
+            },
+            {
+              "review": [
+                "h2-l25-s22",
+                "h2-l25-s28",
+                "h2-l26-s03",
+                "h2-l26-s08",
+                "h2-l26-s10",
+                "h2-l26-s11",
+                "h2-l26-s16",
+                "h2-l26-s22"
+              ]
+            },
+            {
+              "review": [
+                "h2-l26-s24",
+                "h2-l27-s03",
+                "h2-l27-s08",
+                "h2-l27-s10",
+                "h2-l27-s11",
+                "h2-l27-s16",
+                "h2-l27-s20",
+                "h2-l27-s26"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
     }
   ]
 }
