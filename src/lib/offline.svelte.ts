@@ -4,7 +4,6 @@
 // Dazu die Seite „Speicher“ (views/Storage.svelte, Optionen → Speicher verwalten): belegten Platz je
 // Zwischenspeicher messen, auf Wunsch alles einer HSK-Stufe für unterwegs laden (Ton und Strichfolgen), nur die Sätze
 // einer Stufe wieder löschen und die Zwischenspeicher leeren. Rechenlogik dazu in lib/storage.ts.
-import { DICT_URL } from './data'
 import { isSentenceFileOf } from './storage'
 
 /** Namen wie in vite.config.ts */
@@ -129,15 +128,6 @@ let timer: ReturnType<typeof setTimeout> | undefined
 export function scheduleWarmUp(urls: () => string[], delay = 4000) {
   clearTimeout(timer)
   timer = setTimeout(() => void warmUp(urls()), delay)
-}
-
-export async function dictCached(): Promise<boolean> {
-  if (!supported()) return false
-  return !!(await (await caches.open(CACHE.dict)).match(DICT_URL))
-}
-
-export async function cacheDictionary() {
-  await (await caches.open(CACHE.dict)).add(DICT_URL)
 }
 
 /** belegter Platz je Zwischenspeicher in Bytes, dazu die Zahl der Dateien */

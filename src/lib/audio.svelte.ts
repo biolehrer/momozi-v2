@@ -42,7 +42,6 @@ import { syllableFilesFromWords } from './pinyin-course'
 import { plainSyllableKey, type SyllableQuality } from './pinyin-table'
 import { sentenceFileBytes, wordFileBytes, type OfflineFile } from './storage'
 import { CACHE } from './offline.svelte'
-import { wordKey, type Word } from './types'
 import { countListen } from './listen-limit.svelte'
 
 export const AUDIO_BASE: string = import.meta.env.VITE_AUDIO_BASE ?? 'https://biolehrer.github.io/momozi-audio/'
@@ -530,11 +529,6 @@ export function canPlaySentence(s: SentenceWithWords): boolean {
   return s.words.every((k) => !!wordAudioUrl(k, main))
 }
 
-/** Satz wird vorläufig aus Wort-Aufnahmen zusammengesetzt */
-export function isProvisionalSentence(s: SentenceWithWords): boolean {
-  return !sentenceFile(s) && canPlaySentence(s)
-}
-
 /** Adressen aller Aufnahmen, die für Wörter und Sätze gebraucht werden (Offline-Vorrat) */
 export function audioUrls(keys: Iterable<string>, sentences: Iterable<SentenceRef> = []): string[] {
   return audioFiles(keys, sentences).map((f) => f.url)
@@ -802,10 +796,6 @@ async function playOne(playing: string, resolve: () => string | undefined) {
   } catch {
     audio.playing = null
   }
-}
-
-export function playWord(w: Word) {
-  return playKey(wordKey(w))
 }
 
 /** Wort, das als Hörprobe spielt, solange die Datenbank für die gewählte Stimme keinen Satz (`sample`) hat */

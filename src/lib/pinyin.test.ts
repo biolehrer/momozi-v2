@@ -3,7 +3,6 @@ import {
   alsoPinyin,
   displayPinyin,
   inputToNumeric,
-  isToneVariant,
   markedSyllables,
   normalizeNumeric,
   numSyllableToMarked,
@@ -92,18 +91,5 @@ describe('inputToNumeric: Eingaben der Lernenden', () => {
   })
   it('zerlegte Unicode-Zeichen (NFD) werden wie fertige behandelt', () => {
     expect(inputToNumeric('hǎo')).toEqual({ numeric: 'hao3', hasTones: true })
-  })
-})
-
-describe('isToneVariant', () => {
-  it('neutraler Ton und 一/不 bei mehrsilbigen Wörtern', () => {
-    expect(isToneVariant('那边', 'na4 bian1', 'na4 bian5')).toBe(true)
-    expect(isToneVariant('一起', 'yi4 qi3', 'yi1 qi3')).toBe(true)
-    expect(isToneVariant('不要', 'bu2 yao4', 'bu4 yao4')).toBe(true)
-  })
-  it('nicht bei einsilbigen Wörtern oder anderen Silben', () => {
-    expect(isToneVariant('子', 'zi3', 'zi5')).toBe(false)
-    expect(isToneVariant('上课', 'shang4 ke4', 'shang3 ke4')).toBe(false)
-    expect(isToneVariant('你好', 'ni3 hao3', 'ni3 hao3 ma5')).toBe(false)
   })
 })

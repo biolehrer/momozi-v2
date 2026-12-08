@@ -1130,11 +1130,6 @@ kbd.key {
 .ex .prompt p {
   margin: 0;
 }
-.hz-huge {
-  font-family: var(--font-zh);
-  font-size: clamp(4.5rem, 20vw, 7rem);
-  line-height: 1.1;
-}
 .hz-big {
   font-family: var(--font-zh);
   font-size: clamp(3.2rem, 14vw, 4.4rem);

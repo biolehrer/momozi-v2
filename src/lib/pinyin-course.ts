@@ -77,17 +77,11 @@ export interface MouthSketch {
 export const MOUTH_SKETCHES = ['bp', 'jqx', 'zh', 'zcs', 'iue'] as const
 export type MouthSketchId = (typeof MOUTH_SKETCHES)[number]
 
-/** Skizzen mit einem Bild je Laut (drei nebeneinander); groß zeigt die App sie einzeln untereinander */
+/** Skizzen mit einem Bild je Laut (<id>-1.svg, <id>-2.svg, …); die übrigen sind ein Bild (<id>.svg) */
 export const SKETCH_PANELS: Readonly<Partial<Record<MouthSketchId, number>>> = { jqx: 3, zh: 3, zcs: 3 }
 
 /** Adresse des Bilds einer Mundskizze, mit `panel` (1, 2, …) das Bild eines einzelnen Lauts */
 export const sketchUrl = (id: string, base = '/', panel?: number) => `${base}pinyin/mund/${id}${panel ? `-${panel}` : ''}.svg`
-
-/** Bilder, die groß erscheinen: die einzelnen Laute, sonst das ganze Bild */
-export function sketchBigUrls(id: MouthSketchId, base = '/'): string[] {
-  const n = SKETCH_PANELS[id] ?? 0
-  return n ? Array.from({ length: n }, (_, i) => sketchUrl(id, base, i + 1)) : [sketchUrl(id, base)]
-}
 
 /** ein Bild im Fenster der Mundskizzen: ein Laut eines Streifens oder ein ganzes Bild */
 export interface SketchSlide {

@@ -16,7 +16,6 @@ import {
   runItem,
   runProgress,
   stageAfter,
-  sketchBigUrls,
   sketchSlides,
   widenOptions,
   sketchesFor,
@@ -157,11 +156,6 @@ describe('Mundskizzen', () => {
     expect(stageSketches({ sketches: [...sketches] }, { sketches: ['zcs', 'gibtsnicht', 'zh'] }).map((k) => k.id)).toEqual(['zcs', 'zh'])
     expect(stageSketches({}, { sketches: ['zh'] })).toEqual([])
     expect(stageSketches({ sketches: [...sketches] }, {})).toEqual([])
-  })
-
-  it('zeigt Streifen groß Laut für Laut, andere Skizzen ganz', () => {
-    expect(sketchBigUrls('jqx', '/b/')).toEqual(['/b/pinyin/mund/jqx-1.svg', '/b/pinyin/mund/jqx-2.svg', '/b/pinyin/mund/jqx-3.svg'])
-    expect(sketchBigUrls('bp')).toEqual(['/pinyin/mund/bp.svg'])
   })
 
   it('reiht die Bilder der Skizzen zum Blättern auf, Streifen Laut für Laut', () => {

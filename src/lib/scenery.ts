@@ -495,11 +495,6 @@ function reeds(x: number, y: number, h: number): string {
   return `M${f(x)} ${f(y)} q-2 ${f(-h * 0.6)} -5 ${f(-h)} M${f(x + 2)} ${f(y)} q0 ${f(-h * 0.7)} 2 ${f(-h * 1.1)} M${f(x + 4)} ${f(y)} q3 ${f(-h * 0.5)} 7 ${f(-h * 0.8)}`
 }
 
-/** kleiner Uferstein */
-function rock(x: number, y: number, w: number): string {
-  return `M${f(x - w / 2)} ${f(y)} Q${f(x - w * 0.45)} ${f(y - w * 0.55)} ${f(x - w * 0.05)} ${f(y - w * 0.5)} Q${f(x + w * 0.45)} ${f(y - w * 0.45)} ${f(x + w / 2)} ${f(y)} Z`
-}
-
 /** Reisterrassen: Höhenlinien auf einem Hügel um (cx, y), Breite w */
 function terraces(cx: number, y: number, w: number, n: number): string {
   let d = ''

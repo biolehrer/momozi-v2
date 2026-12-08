@@ -25,7 +25,7 @@
   import { haptic } from '../lib/haptics'
   import { shortMeaning } from '../lib/lesson/distractors'
   import { numSyllableToMarked } from '../lib/pinyin'
-  import { makeRng, seedFrom } from '../lib/rng'
+  import { makeRng, seedFrom, shuffle } from '../lib/rng'
   import { allStages, stageAfter } from '../lib/pinyin-course'
   import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
@@ -59,7 +59,6 @@
   import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions } from '../lib/tone-progress.svelte'
   import { confusionRound, parsePair, topConfusion, type ToneAnswer } from '../lib/tone-confusions'
   import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tone-stages'
-  import { shuffle } from '../lib/rng'
 
   const ROUND = 10
   const CHOICES = [1, 2, 3, 4] as const
