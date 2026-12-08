@@ -2,7 +2,7 @@
 
 Endlich eine Chinesisch-Lernapp für Deutschsprachige, die nicht mit Abofallen und schlechter Qualität um sich wirft.
 
-Chinesisch lernen für deutsche Muttersprachler: Lernpfad mit Lektionen, Sätzen, Grammatik und Hören. Erklärungen und Übersetzungen direkt Deutsch ↔ Chinesisch. Unter „Zeichen üben“ im Tab „Üben“ steckt der Funktionsumfang von [Momozì](https://github.com/biolehrer/momozi): Schriftzeichen mit Strichfolge schreiben, Pinyin, Töne und Bedeutung abfragen (FSRS), Wörter suchen und eigene Decks anlegen.
+Chinesisch lernen für deutsche Muttersprachler: Lernpfad mit Lektionen, Sätzen, Grammatik und Hören. Erklärungen und Übersetzungen direkt Deutsch ↔ Chinesisch. Unter „Zeichen üben“ im Tab „Üben“ steckt der Funktionsumfang von [Momozì](https://github.com/biolehrer/momozi): Schriftzeichen mit Strichfolge schreiben, Pinyin, Töne und Bedeutung abfragen (FSRS), Wörter suchen, eigene Decks anlegen und als Link mit Freunden teilen.
 
 Bewusst schlicht: ein Lernpfad aus Lektionen in kurzen Teilen, XP je Teil und HSK-Stufe, Tagesserie. Keine weitere Spielmechanik, kein Konto – der Lernstand bleibt im Browser (IndexedDB). Unter Optionen lässt er sich als Datei teilen und auf einem anderen Gerät einlesen; beide Stände werden Eintrag für Eintrag zusammengeführt (`src/lib/sync/`: Format und Prüfung in `lernstand.ts`, Regeln in `merge.ts`).
 

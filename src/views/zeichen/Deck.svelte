@@ -1,6 +1,8 @@
 <script lang="ts">
   // Ein Deck (#/zeichen/deck?id=…), aus Momozì: seine Wörter, ob es unter „Meine Decks“ dran kommt, es einzeln üben. Eigene
   // Decks lassen sich umbenennen und löschen und bekommen über „Wörter hinzufügen“ neue Wörter (#/zeichen/auswahl).
+  // Teilen (Symbol oben rechts): Das Deck geht als Link über das Teilen-Menü des Geräts an Freunde (lib/zeichen/deck-share.ts);
+  // ohne Teilen-Menü zeigt ein Fenster den Link zum Kopieren.
   // Wörter aus dem Wörterbuch sind auch hier als „ungeprüft“ gekennzeichnet.
   import Hanzi from '../../components/Hanzi.svelte'
   import Header from '../../components/Header.svelte'
@@ -12,6 +14,7 @@
   import { searchKey } from '../../lib/pinyin'
   import { back, go, route } from '../../lib/router.svelte'
   import { wordKey, type Word } from '../../lib/types'
+  import { deckLink, deckText, encodeDeck } from '../../lib/zeichen/deck-share'
   import { isFlagged, isHidden } from '../../lib/zeichen/marks.svelte'
   import type { Overview } from '../../lib/zeichen/plan'
   import { introducedKeys, overview } from '../../lib/zeichen/srs'
@@ -43,6 +46,10 @@
   let renaming = $state(false)
   let newName = $state('')
   let confirmDelete = $state(false)
+  /** Link zum Teilen, vorab gebaut: Safari teilt nur direkt aus dem Tippen heraus */
+  let link = $state('')
+  let linkOpen = $state(false)
+  let copied = $state(false)
 
   // Wörter, Lernstand und Überblick; neu, sobald sich das Deck ändert (eigene Decks, Markierungen, abgeschlossene
   // Lektionen: wordsOfDeck liest sie, bevor es wartet)
@@ -56,6 +63,45 @@
     })
     return () => (stale = true)
   })
+
+  $effect(() => {
+    link = ''
+    if (!custom?.words.length) return
+    let stale = false
+    const text = deckText(custom.name, custom.words, isReviewedWord)
+    void encodeDeck(text).then((d) => {
+      if (!stale) link = deckLink(location.href, d)
+    })
+    return () => (stale = true)
+  })
+
+  async function share() {
+    if (!custom || !link) return
+    const n = custom.words.length
+    if (navigator.share) {
+      try {
+        await navigator.share({
+          title: `Deck „${custom.name}“`,
+          text: `„${custom.name}“: ${n} ${n === 1 ? 'Wort' : 'Wörter'} zum Zeichenüben in Momozì 2. Link öffnen oder in der App unter Zeichen üben → Decks → „Deck einfügen“ einfügen:`,
+          url: link,
+        })
+        return
+      } catch (e) {
+        if ((e as Error).name === 'AbortError') return
+      }
+    }
+    linkOpen = true
+  }
+
+  async function copyLink() {
+    try {
+      await navigator.clipboard.writeText(link)
+      copied = true
+      setTimeout(() => (copied = false), 2000)
+    } catch {
+      /* ohne Zwischenablage: Der Link steht im Feld */
+    }
+  }
 
   const title = $derived(exists ? deckName(id) : 'Deck')
   const shown = $derived.by(() => {
@@ -99,6 +145,7 @@
         }}><Icon name="edit" /></button
       >
       <button class="icon-btn" aria-label="Deck löschen" onclick={() => (confirmDelete = true)}><Icon name="trash" /></button>
+      <button class="icon-btn" aria-label="Deck mit Freunden teilen" disabled={!link} onclick={share}><Icon name="share" /></button>
     {/if}
   {/snippet}
 </Header>
@@ -219,6 +266,18 @@
   </KeyboardSheet>
 {/if}
 
+{#if linkOpen && custom}
+  <Popup title="Deck teilen" onclose={() => (linkOpen = false)}>
+    <p class="confirm">Schick diesen Link an deine Freunde. Wer ihn öffnet, sieht „{custom.name}“ und kann das Deck übernehmen.</p>
+    <!-- svelte-ignore a11y_autofocus -->
+    <input class="input link" readonly value={link} aria-label="Link zum Deck" onfocus={(e) => e.currentTarget.select()} autofocus />
+    <div class="row">
+      <button class="btn" onclick={() => (linkOpen = false)}>Schließen</button>
+      <button class="btn primary spacer" onclick={copyLink}><Icon name="clipboard" size={18} /> {copied ? 'Kopiert' : 'Link kopieren'}</button>
+    </div>
+  </Popup>
+{/if}
+
 {#if confirmDelete && custom}
   <Popup title="Deck löschen?" onclose={() => (confirmDelete = false)}>
     <p class="confirm">„{custom.name}“ wird gelöscht. Der Lernstand der Wörter bleibt erhalten.</p>
@@ -285,5 +344,10 @@
   }
   .confirm {
     margin: 0 0 16px;
+  }
+  .link {
+    width: 100%;
+    margin-bottom: 16px;
+    font-size: 0.85rem;
   }
 </style>
