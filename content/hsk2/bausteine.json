@@ -1,0 +1,153 @@
+{
+  "level": 2,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-08"
+  },
+  "bausteine": [
+    {
+      "part": "辶",
+      "de": "Bewegung",
+      "unit": "h2-u01",
+      "chars": [
+        "近",
+        "远",
+        "进"
+      ],
+      "known": [
+        "这",
+        "还",
+        "边"
+      ]
+    },
+    {
+      "part": "门",
+      "de": "Tür",
+      "unit": "h2-u01",
+      "chars": [
+        "门"
+      ],
+      "known": [
+        "们",
+        "间"
+      ]
+    },
+    {
+      "part": "饣",
+      "de": "Essen",
+      "unit": "h2-u01",
+      "chars": [
+        "饭",
+        "馆"
+      ]
+    },
+    {
+      "part": "纟",
+      "de": "Faden",
+      "unit": "h2-u02",
+      "chars": [
+        "红",
+        "绿",
+        "给"
+      ]
+    },
+    {
+      "part": "土",
+      "de": "Erde",
+      "unit": "h2-u02",
+      "chars": [
+        "场",
+        "坏"
+      ],
+      "known": [
+        "地",
+        "在",
+        "去",
+        "走"
+      ]
+    },
+    {
+      "part": "钅",
+      "de": "Metall",
+      "unit": "h2-u02",
+      "chars": [
+        "钱",
+        "错"
+      ],
+      "known": [
+        "铁"
+      ]
+    },
+    {
+      "part": "⻊",
+      "de": "Fuß",
+      "unit": "h2-u03",
+      "chars": [
+        "足",
+        "跑",
+        "跟",
+        "踢",
+        "跳"
+      ],
+      "known": [
+        "路"
+      ]
+    },
+    {
+      "part": "氵",
+      "de": "Wasser",
+      "unit": "h2-u03",
+      "chars": [
+        "游",
+        "泳"
+      ],
+      "known": [
+        "汉",
+        "没"
+      ]
+    },
+    {
+      "part": "王",
+      "de": "Jade",
+      "unit": "h2-u03",
+      "chars": [
+        "球",
+        "玩"
+      ],
+      "known": [
+        "现"
+      ]
+    },
+    {
+      "part": "目",
+      "de": "Auge",
+      "unit": "h2-u04",
+      "chars": [
+        "眼",
+        "睛",
+        "看"
+      ]
+    },
+    {
+      "part": "疒",
+      "de": "Krankheit",
+      "unit": "h2-u04",
+      "chars": [
+        "疼",
+        "病"
+      ]
+    },
+    {
+      "part": "艹",
+      "de": "Pflanze",
+      "unit": "h2-u04",
+      "chars": [
+        "药",
+        "花"
+      ],
+      "known": [
+        "茶"
+      ]
+    }
+  ]
+}

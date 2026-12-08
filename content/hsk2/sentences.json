@@ -6398,6 +6398,1909 @@
       "spoken": "ni3 men5/ye3/lai2/tiao4 wu3/ba5 !",
       "de": "Kommt doch auch tanzen!",
       "of": "h2-l12-s25"
+    },
+    {
+      "id": "h2-l13-s01",
+      "zh": "你累吗？",
+      "words": [
+        "你|ni3",
+        "累|lei4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/lei4/ma5 ?",
+      "de": "Bist du müde?"
+    },
+    {
+      "id": "h2-l13-s02",
+      "zh": "我今天很累。",
+      "words": [
+        "我|wo3",
+        "今天|jin1 tian1",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "wo3/jin1 tian1/hen3/lei4 .",
+      "de": "Ich bin heute sehr müde.",
+      "alt": [
+        "今天我很累。"
+      ]
+    },
+    {
+      "id": "h2-l13-s03",
+      "zh": "我有点儿不舒服。",
+      "words": [
+        "我|wo3",
+        "有点儿|you3 dian3 r5",
+        "不|bu4",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "wo2/you2 dian3 r5/bu4/shu1 fu5 .",
+      "de": "Mir geht es nicht so gut."
+    },
+    {
+      "id": "h2-l13-s04",
+      "zh": "浩然感冒了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/gan3 mao4/le5 .",
+      "de": "Haoran hat sich erkältet."
+    },
+    {
+      "id": "h2-l13-s05",
+      "zh": "他太累了。",
+      "words": [
+        "他|ta1",
+        "太|tai4",
+        "累|lei4",
+        "了|le5"
+      ],
+      "spoken": "ta1/tai4/lei4/le5 .",
+      "de": "Er ist zu müde."
+    },
+    {
+      "id": "h2-l13-s06",
+      "zh": "你不舒服吗？",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "舒服|shu1 fu5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/bu4/shu1 fu5/ma5 ?",
+      "de": "Geht es dir nicht gut?"
+    },
+    {
+      "id": "h2-l13-s07",
+      "zh": "我感冒了，不想去。",
+      "words": [
+        "我|wo3",
+        "感冒|gan3 mao4",
+        "了|le5",
+        "不|bu4",
+        "想|xiang3",
+        "去|qu4"
+      ],
+      "spoken": "wo2/gan3 mao4/le5 , bu4/xiang3/qu4 .",
+      "de": "Ich bin erkältet und will nicht hingehen."
+    },
+    {
+      "id": "h2-l13-v01",
+      "zh": "你们累吗？",
+      "words": [
+        "你们|ni3 men5",
+        "累|lei4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/lei4/ma5 ?",
+      "de": "Seid ihr müde?",
+      "of": "h2-l13-s01"
+    },
+    {
+      "id": "h2-l13-v02",
+      "zh": "丽娜感冒了。",
+      "words": [
+        "丽娜|li4 na4",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/gan3 mao4/le5 .",
+      "de": "Lena hat sich erkältet.",
+      "of": "h2-l13-s04"
+    },
+    {
+      "id": "h2-l13-s08",
+      "zh": "我头疼。",
+      "words": [
+        "我|wo3",
+        "头|tou2",
+        "疼|teng2"
+      ],
+      "spoken": "wo3/tou2/teng2 .",
+      "de": "Mir tut der Kopf weh."
+    },
+    {
+      "id": "h2-l13-s09",
+      "zh": "浩然眼睛疼。",
+      "words": [
+        "浩然|hao4 ran2",
+        "眼睛|yan3 jing5",
+        "疼|teng2"
+      ],
+      "spoken": "hao4 ran2/yan3 jing5/teng2 .",
+      "de": "Haoran tun die Augen weh."
+    },
+    {
+      "id": "h2-l13-s10",
+      "zh": "我身体很好。",
+      "words": [
+        "我|wo3",
+        "身体|shen1 ti3",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "wo3/shen1 ti3/hen2/hao3 .",
+      "de": "Gesundheitlich geht es mir gut.",
+      "lit": "Mein Körper ist gut."
+    },
+    {
+      "id": "h2-l13-s11",
+      "zh": "你哪儿疼？",
+      "words": [
+        "你|ni3",
+        "哪儿|na3 r5",
+        "疼|teng2"
+      ],
+      "spoken": "ni2/na3 r5/teng2 ?",
+      "de": "Wo tut es dir weh?"
+    },
+    {
+      "id": "h2-l13-s12",
+      "zh": "我头有点儿疼。",
+      "words": [
+        "我|wo3",
+        "头|tou2",
+        "有点儿|you3 dian3 r5",
+        "疼|teng2"
+      ],
+      "spoken": "wo3/tou2/you2 dian3 r5/teng2 .",
+      "de": "Mein Kopf tut ein bisschen weh."
+    },
+    {
+      "id": "h2-l13-s13",
+      "zh": "你身体好吗？",
+      "words": [
+        "你|ni3",
+        "身体|shen1 ti3",
+        "好|hao3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shen1 ti2/hao3/ma5 ?",
+      "de": "Wie geht es dir gesundheitlich?",
+      "lit": "Ist dein Körper gut?"
+    },
+    {
+      "id": "h2-l13-s14",
+      "zh": "他眼睛不舒服。",
+      "words": [
+        "他|ta1",
+        "眼睛|yan3 jing5",
+        "不|bu4",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "ta1/yan3 jing5/bu4/shu1 fu5 .",
+      "de": "Mit seinen Augen stimmt etwas nicht."
+    },
+    {
+      "id": "h2-l13-s15",
+      "zh": "我感冒了，头很疼。",
+      "words": [
+        "我|wo3",
+        "感冒|gan3 mao4",
+        "了|le5",
+        "头|tou2",
+        "很|hen3",
+        "疼|teng2"
+      ],
+      "spoken": "wo2/gan3 mao4/le5 , tou2/hen3/teng2 .",
+      "de": "Ich bin erkältet, mein Kopf tut sehr weh."
+    },
+    {
+      "id": "h2-l13-s16",
+      "zh": "浩然今天很累，眼睛也疼。",
+      "words": [
+        "浩然|hao4 ran2",
+        "今天|jin1 tian1",
+        "很|hen3",
+        "累|lei4",
+        "眼睛|yan3 jing5",
+        "也|ye3",
+        "疼|teng2"
+      ],
+      "spoken": "hao4 ran2/jin1 tian1/hen3/lei4 , yan3 jing5/ye3/teng2 .",
+      "de": "Haoran ist heute sehr müde, und die Augen tun ihm auch weh.",
+      "alt": [
+        "今天浩然很累，眼睛也疼。"
+      ]
+    },
+    {
+      "id": "h2-l13-s17",
+      "zh": "我头不疼了。",
+      "words": [
+        "我|wo3",
+        "头|tou2",
+        "不|bu4",
+        "疼|teng2",
+        "了|le5"
+      ],
+      "spoken": "wo3/tou2/bu4/teng2/le5 .",
+      "de": "Mein Kopf tut nicht mehr weh."
+    },
+    {
+      "id": "h2-l13-s18",
+      "zh": "你身体不舒服吗？",
+      "words": [
+        "你|ni3",
+        "身体|shen1 ti3",
+        "不|bu4",
+        "舒服|shu1 fu5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shen1 ti3/bu4/shu1 fu5/ma5 ?",
+      "de": "Fühlst du dich nicht gut?"
+    },
+    {
+      "id": "h2-l13-v03",
+      "zh": "欣怡感冒了，头很疼。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "感冒|gan3 mao4",
+        "了|le5",
+        "头|tou2",
+        "很|hen3",
+        "疼|teng2"
+      ],
+      "spoken": "xin1 yi2/gan3 mao4/le5 , tou2/hen3/teng2 .",
+      "de": "Xinyi ist erkältet, ihr Kopf tut sehr weh.",
+      "of": "h2-l13-s15"
+    },
+    {
+      "id": "h2-l13-v04",
+      "zh": "保罗头疼。",
+      "words": [
+        "保罗|bao3 luo2",
+        "头|tou2",
+        "疼|teng2"
+      ],
+      "spoken": "bao3 luo2/tou2/teng2 .",
+      "de": "Paul tut der Kopf weh.",
+      "of": "h2-l13-s08"
+    },
+    {
+      "id": "h2-l13-s19",
+      "zh": "你为什么不休息？",
+      "words": [
+        "你|ni3",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "ni3/wei4 shen2 me5/bu4/xiu1 xi5 ?",
+      "de": "Warum ruhst du dich nicht aus?"
+    },
+    {
+      "id": "h2-l13-s20",
+      "zh": "浩然为什么不来呢？",
+      "words": [
+        "浩然|hao4 ran2",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "来|lai2",
+        "呢|ne5"
+      ],
+      "spoken": "hao4 ran2/wei4 shen2 me5/bu4/lai2/ne5 ?",
+      "de": "Warum kommt Haoran denn nicht?"
+    },
+    {
+      "id": "h2-l13-s21",
+      "zh": "你为什么不去医院呢？",
+      "words": [
+        "你|ni3",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "呢|ne5"
+      ],
+      "spoken": "ni3/wei4 shen2 me5/bu2/qu4/yi1 yuan4/ne5 ?",
+      "de": "Warum gehst du denn nicht ins Krankenhaus?"
+    },
+    {
+      "id": "h2-l13-s22",
+      "zh": "他为什么不喝茶？",
+      "words": [
+        "他|ta1",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "喝|he1",
+        "茶|cha2"
+      ],
+      "spoken": "ta1/wei4 shen2 me5/bu4/he1/cha2 ?",
+      "de": "Warum trinkt er keinen Tee?"
+    },
+    {
+      "id": "h2-l13-s23",
+      "zh": "你为什么不高兴？",
+      "words": [
+        "你|ni3",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ni3/wei4 shen2 me5/bu4/gao1 xing4 ?",
+      "de": "Warum bist du nicht gut gelaunt?"
+    },
+    {
+      "id": "h2-l13-s24",
+      "zh": "你为什么不去上班？",
+      "words": [
+        "你|ni3",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "去|qu4",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "ni3/wei4 shen2 me5/bu2/qu4/shang4 ban1 ?",
+      "de": "Warum gehst du nicht zur Arbeit?"
+    },
+    {
+      "id": "h2-l13-v05",
+      "zh": "你为什么不睡觉？",
+      "words": [
+        "你|ni3",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "ni3/wei4 shen2 me5/bu2/shui4 jiao4 ?",
+      "de": "Warum schläfst du nicht?",
+      "of": "h2-l13-s19"
+    },
+    {
+      "id": "h2-l13-v06",
+      "zh": "欣怡为什么不来呢？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "来|lai2",
+        "呢|ne5"
+      ],
+      "spoken": "xin1 yi2/wei4 shen2 me5/bu4/lai2/ne5 ?",
+      "de": "Warum kommt Xinyi denn nicht?",
+      "of": "h2-l13-s20"
+    },
+    {
+      "id": "h2-l13-s25",
+      "zh": "我也不知道为什么。",
+      "words": [
+        "我|wo3",
+        "也|ye3",
+        "不|bu4",
+        "知道|zhi1 dao4",
+        "为什么|wei4 shen2 me5"
+      ],
+      "spoken": "wo2/ye3/bu4/zhi1 dao4/wei4 shen2 me5 .",
+      "de": "Ich weiß auch nicht, warum."
+    },
+    {
+      "id": "h2-l13-s26",
+      "zh": "他为什么不想去医院？",
+      "words": [
+        "他|ta1",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "想|xiang3",
+        "去|qu4",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "ta1/wei4 shen2 me5/bu4/xiang3/qu4/yi1 yuan4 ?",
+      "de": "Warum will er nicht ins Krankenhaus?"
+    },
+    {
+      "id": "h2-l13-s27",
+      "zh": "你今天身体怎么样？",
+      "words": [
+        "你|ni3",
+        "今天|jin1 tian1",
+        "身体|shen1 ti3",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3/jin1 tian1/shen1 ti2/zen3 me5 yang4 ?",
+      "de": "Wie geht es dir heute?",
+      "alt": [
+        "今天你身体怎么样？"
+      ]
+    },
+    {
+      "id": "h2-l13-s28",
+      "zh": "他头疼，不想说话。",
+      "words": [
+        "他|ta1",
+        "头|tou2",
+        "疼|teng2",
+        "不|bu4",
+        "想|xiang3",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "ta1/tou2/teng2 , bu4/xiang3/shuo1 hua4 .",
+      "de": "Er hat Kopfschmerzen und will nicht reden."
+    },
+    {
+      "id": "h2-l13-v07",
+      "zh": "他也不知道为什么。",
+      "words": [
+        "他|ta1",
+        "也|ye3",
+        "不|bu4",
+        "知道|zhi1 dao4",
+        "为什么|wei4 shen2 me5"
+      ],
+      "spoken": "ta1/ye3/bu4/zhi1 dao4/wei4 shen2 me5 .",
+      "de": "Er weiß auch nicht, warum.",
+      "of": "h2-l13-s25"
+    },
+    {
+      "id": "h2-l13-v08",
+      "zh": "欣怡眼睛疼。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "眼睛|yan3 jing5",
+        "疼|teng2"
+      ],
+      "spoken": "xin1 yi2/yan3 jing5/teng2 .",
+      "de": "Xinyi tun die Augen weh.",
+      "of": "h2-l13-s09"
+    },
+    {
+      "id": "h2-l14-s01",
+      "zh": "因为工作太多，所以他很累。",
+      "words": [
+        "因为|yin1 wei4",
+        "工作|gong1 zuo4",
+        "太|tai4",
+        "多|duo1",
+        "所以|suo3 yi3",
+        "他|ta1",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "yin1 wei4/gong1 zuo4/tai4/duo1 , suo2 yi3/ta1/hen3/lei4 .",
+      "de": "Weil er zu viel Arbeit hat, ist er müde."
+    },
+    {
+      "id": "h2-l14-s02",
+      "zh": "我不去了，因为我头疼。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "去|qu4",
+        "了|le5",
+        "因为|yin1 wei4",
+        "我|wo3",
+        "头|tou2",
+        "疼|teng2"
+      ],
+      "spoken": "wo3/bu2/qu4/le5 , yin1 wei4/wo3/tou2/teng2 .",
+      "de": "Ich gehe nicht hin, weil ich Kopfschmerzen habe."
+    },
+    {
+      "id": "h2-l14-s03",
+      "zh": "他感冒了，所以没来。",
+      "words": [
+        "他|ta1",
+        "感冒|gan3 mao4",
+        "了|le5",
+        "所以|suo3 yi3",
+        "没|mei2",
+        "来|lai2"
+      ],
+      "spoken": "ta1/gan3 mao4/le5 , suo2 yi3/mei2/lai2 .",
+      "de": "Er ist erkältet, deshalb ist er nicht gekommen."
+    },
+    {
+      "id": "h2-l14-s04",
+      "zh": "因为工作，他每天都很晚回家。",
+      "words": [
+        "因为|yin1 wei4",
+        "工作|gong1 zuo4",
+        "他|ta1",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "很|hen3",
+        "晚|wan3",
+        "回|hui2",
+        "家|jia1"
+      ],
+      "spoken": "yin1 wei4/gong1 zuo4 , ta1/mei3/tian1/dou1/hen2/wan3/hui2/jia1 .",
+      "de": "Wegen der Arbeit kommt er jeden Tag spät nach Hause.",
+      "alt": [
+        "因为工作，每天他都很晚回家。"
+      ]
+    },
+    {
+      "id": "h2-l14-s05",
+      "zh": "你为什么不去看病？",
+      "words": [
+        "你|ni3",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "去|qu4",
+        "看病|kan4 bing4"
+      ],
+      "spoken": "ni3/wei4 shen2 me5/bu2/qu4/kan4 bing4 ?",
+      "de": "Warum gehst du nicht zum Arzt?"
+    },
+    {
+      "id": "h2-l14-s06",
+      "zh": "因为我没有时间。",
+      "words": [
+        "因为|yin1 wei4",
+        "我|wo3",
+        "没有|mei2 you3",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "yin1 wei4/wo3/mei2 you3/shi2 jian1 .",
+      "de": "Weil ich keine Zeit habe."
+    },
+    {
+      "id": "h2-l14-v01",
+      "zh": "因为工作太多，所以我很累。",
+      "words": [
+        "因为|yin1 wei4",
+        "工作|gong1 zuo4",
+        "太|tai4",
+        "多|duo1",
+        "所以|suo3 yi3",
+        "我|wo3",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "yin1 wei4/gong1 zuo4/tai4/duo1 , suo2 yi3/wo2/hen3/lei4 .",
+      "de": "Weil ich zu viel Arbeit habe, bin ich müde.",
+      "of": "h2-l14-s01"
+    },
+    {
+      "id": "h2-l14-v02",
+      "zh": "他头疼，所以没来。",
+      "words": [
+        "他|ta1",
+        "头|tou2",
+        "疼|teng2",
+        "所以|suo3 yi3",
+        "没|mei2",
+        "来|lai2"
+      ],
+      "spoken": "ta1/tou2/teng2 , suo2 yi3/mei2/lai2 .",
+      "de": "Er hat Kopfschmerzen, deshalb ist er nicht gekommen.",
+      "of": "h2-l14-s03"
+    },
+    {
+      "id": "h2-l14-s07",
+      "zh": "浩然每天晚上十点下班。",
+      "words": [
+        "浩然|hao4 ran2",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "十|shi2",
+        "点|dian3",
+        "下班|xia4 ban1"
+      ],
+      "spoken": "hao4 ran2/mei3/tian1/wan3 shang5/shi2/dian3/xia4 ban1 .",
+      "de": "Haoran hat jeden Abend um zehn Feierabend.",
+      "alt": [
+        "每天晚上浩然十点下班。",
+        "每天浩然晚上十点下班。",
+        "每天晚上十点浩然下班。"
+      ]
+    },
+    {
+      "id": "h2-l14-s08",
+      "zh": "因为他很忙，所以不能去看病。",
+      "words": [
+        "因为|yin1 wei4",
+        "他|ta1",
+        "很|hen3",
+        "忙|mang2",
+        "所以|suo3 yi3",
+        "不|bu4",
+        "能|neng2",
+        "去|qu4",
+        "看病|kan4 bing4"
+      ],
+      "spoken": "yin1 wei4/ta1/hen3/mang2 , suo2 yi3/bu4/neng2/qu4/kan4 bing4 .",
+      "de": "Weil er viel zu tun hat, kann er nicht zum Arzt gehen."
+    },
+    {
+      "id": "h2-l14-s09",
+      "zh": "他太忙了，所以很少休息。",
+      "words": [
+        "他|ta1",
+        "太|tai4",
+        "忙|mang2",
+        "了|le5",
+        "所以|suo3 yi3",
+        "很|hen3",
+        "少|shao3",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "ta1/tai4/mang2/le5 , suo2 yi3/hen2/shao3/xiu1 xi5 .",
+      "de": "Er hat zu viel zu tun, deshalb ruht er sich selten aus."
+    },
+    {
+      "id": "h2-l14-s10",
+      "zh": "你为什么每天都很累呢？",
+      "words": [
+        "你|ni3",
+        "为什么|wei4 shen2 me5",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "很|hen3",
+        "累|lei4",
+        "呢|ne5"
+      ],
+      "spoken": "ni3/wei4 shen2 me5/mei3/tian1/dou1/hen3/lei4/ne5 ?",
+      "de": "Warum bist du denn jeden Tag müde?"
+    },
+    {
+      "id": "h2-l14-v03",
+      "zh": "因为他很忙，所以不能去医院。",
+      "words": [
+        "因为|yin1 wei4",
+        "他|ta1",
+        "很|hen3",
+        "忙|mang2",
+        "所以|suo3 yi3",
+        "不|bu4",
+        "能|neng2",
+        "去|qu4",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "yin1 wei4/ta1/hen3/mang2 , suo2 yi3/bu4/neng2/qu4/yi1 yuan4 .",
+      "de": "Weil er viel zu tun hat, kann er nicht ins Krankenhaus gehen.",
+      "of": "h2-l14-s08"
+    },
+    {
+      "id": "h2-l14-s11",
+      "zh": "我很累，但是我不想休息。",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "累|lei4",
+        "但是|dan4 shi4",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "wo2/hen3/lei4 , dan4 shi4/wo3/bu4/xiang3/xiu1 xi5 .",
+      "de": "Ich bin müde, aber ich will mich nicht ausruhen."
+    },
+    {
+      "id": "h2-l14-s12",
+      "zh": "医院不远，但他不想去。",
+      "words": [
+        "医院|yi1 yuan4",
+        "不|bu4",
+        "远|yuan3",
+        "但|dan4",
+        "他|ta1",
+        "不|bu4",
+        "想|xiang3",
+        "去|qu4"
+      ],
+      "spoken": "yi1 yuan4/bu4/yuan3 , dan4/ta1/bu4/xiang3/qu4 .",
+      "de": "Das Krankenhaus ist nicht weit, aber er will nicht hin."
+    },
+    {
+      "id": "h2-l14-s13",
+      "zh": "工作很多，但是我很喜欢。",
+      "words": [
+        "工作|gong1 zuo4",
+        "很|hen3",
+        "多|duo1",
+        "但是|dan4 shi4",
+        "我|wo3",
+        "很|hen3",
+        "喜欢|xi3 huan5"
+      ],
+      "spoken": "gong1 zuo4/hen3/duo1 , dan4 shi4/wo2/hen2/xi3 huan5 .",
+      "de": "Es ist viel Arbeit, aber ich mag sie sehr."
+    },
+    {
+      "id": "h2-l14-s14",
+      "zh": "他头疼，但是要工作。",
+      "words": [
+        "他|ta1",
+        "头|tou2",
+        "疼|teng2",
+        "但是|dan4 shi4",
+        "要|yao4",
+        "工作|gong1 zuo4"
+      ],
+      "spoken": "ta1/tou2/teng2 , dan4 shi4/yao4/gong1 zuo4 .",
+      "de": "Er hat Kopfschmerzen, aber er muss arbeiten."
+    },
+    {
+      "id": "h2-l14-s15",
+      "zh": "这件衣服很漂亮，但太长了。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "衣服|yi1 fu5",
+        "很|hen3",
+        "漂亮|piao4 liang5",
+        "但|dan4",
+        "太|tai4",
+        "长|chang2",
+        "了|le5"
+      ],
+      "spoken": "zhe4/jian4/yi1 fu5/hen3/piao4 liang5 , dan4/tai4/chang2/le5 .",
+      "de": "Das Kleidungsstück ist schön, aber zu lang."
+    },
+    {
+      "id": "h2-l14-s16",
+      "zh": "我想去，但是没有时间。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "去|qu4",
+        "但是|dan4 shi4",
+        "没有|mei2 you3",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "wo2/xiang3/qu4 , dan4 shi4/mei2 you3/shi2 jian1 .",
+      "de": "Ich möchte hin, aber ich habe keine Zeit."
+    },
+    {
+      "id": "h2-l14-v04",
+      "zh": "我很累，但是我不想睡觉。",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "累|lei4",
+        "但是|dan4 shi4",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "wo2/hen3/lei4 , dan4 shi4/wo3/bu4/xiang3/shui4 jiao4 .",
+      "de": "Ich bin müde, aber ich will nicht schlafen.",
+      "of": "h2-l14-s11"
+    },
+    {
+      "id": "h2-l14-v05",
+      "zh": "医院不远，但浩然不想去。",
+      "words": [
+        "医院|yi1 yuan4",
+        "不|bu4",
+        "远|yuan3",
+        "但|dan4",
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "想|xiang3",
+        "去|qu4"
+      ],
+      "spoken": "yi1 yuan4/bu4/yuan3 , dan4/hao4 ran2/bu4/xiang3/qu4 .",
+      "de": "Das Krankenhaus ist nicht weit, aber Haoran will nicht hin.",
+      "of": "h2-l14-s12"
+    },
+    {
+      "id": "h2-l14-s17",
+      "zh": "我知道你很忙，但是你要休息。",
+      "words": [
+        "我|wo3",
+        "知道|zhi1 dao4",
+        "你|ni3",
+        "很|hen3",
+        "忙|mang2",
+        "但是|dan4 shi4",
+        "你|ni3",
+        "要|yao4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "wo3/zhi1 dao4/ni2/hen3/mang2 , dan4 shi4/ni3/yao4/xiu1 xi5 .",
+      "de": "Ich weiß, dass du viel zu tun hast, aber du musst dich ausruhen."
+    },
+    {
+      "id": "h2-l14-s18",
+      "zh": "你不舒服，为什么不在家休息？",
+      "words": [
+        "你|ni3",
+        "不|bu4",
+        "舒服|shu1 fu5",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "在|zai4",
+        "家|jia1",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "ni3/bu4/shu1 fu5 , wei4 shen2 me5/bu2/zai4/jia1/xiu1 xi5 ?",
+      "de": "Dir geht es nicht gut, warum ruhst du dich nicht zu Hause aus?"
+    },
+    {
+      "id": "h2-l14-s19",
+      "zh": "因为下雨，我们没出去。",
+      "words": [
+        "因为|yin1 wei4",
+        "下|xia4",
+        "雨|yu3",
+        "我们|wo3 men5",
+        "没|mei2",
+        "出去|chu1 qu4"
+      ],
+      "spoken": "yin1 wei4/xia4/yu3 , wo3 men5/mei2/chu1 qu5 .",
+      "de": "Weil es geregnet hat, sind wir nicht rausgegangen."
+    },
+    {
+      "id": "h2-l14-s20",
+      "zh": "他很累，但不想回家。",
+      "words": [
+        "他|ta1",
+        "很|hen3",
+        "累|lei4",
+        "但|dan4",
+        "不|bu4",
+        "想|xiang3",
+        "回|hui2",
+        "家|jia1"
+      ],
+      "spoken": "ta1/hen3/lei4 , dan4/bu4/xiang3/hui2/jia1 .",
+      "de": "Er ist müde, will aber nicht nach Hause."
+    },
+    {
+      "id": "h2-l14-v06",
+      "zh": "你感冒了，为什么不在家休息？",
+      "words": [
+        "你|ni3",
+        "感冒|gan3 mao4",
+        "了|le5",
+        "为什么|wei4 shen2 me5",
+        "不|bu4",
+        "在|zai4",
+        "家|jia1",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "ni2/gan3 mao4/le5 , wei4 shen2 me5/bu2/zai4/jia1/xiu1 xi5 ?",
+      "de": "Du bist erkältet, warum ruhst du dich nicht zu Hause aus?",
+      "of": "h2-l14-s18"
+    },
+    {
+      "id": "h2-l15-s01",
+      "zh": "我去药店买药。",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "药店|yao4 dian4",
+        "买|mai3",
+        "药|yao4"
+      ],
+      "spoken": "wo3/qu4/yao4 dian4/mai3/yao4 .",
+      "de": "Ich gehe in die Apotheke und kaufe Medizin."
+    },
+    {
+      "id": "h2-l15-s02",
+      "zh": "药店在哪儿？",
+      "words": [
+        "药店|yao4 dian4",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "yao4 dian4/zai4/na3 r5 ?",
+      "de": "Wo ist die Apotheke?"
+    },
+    {
+      "id": "h2-l15-s03",
+      "zh": "这儿的药贵吗？",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "药|yao4",
+        "贵|gui4",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 r5/de5/yao4/gui4/ma5 ?",
+      "de": "Ist die Medizin hier teuer?"
+    },
+    {
+      "id": "h2-l15-s04",
+      "zh": "药店就在前面。",
+      "words": [
+        "药店|yao4 dian4",
+        "就|jiu4",
+        "在|zai4",
+        "前面|qian2 mian4"
+      ],
+      "spoken": "yao4 dian4/jiu4/zai4/qian2 mian5 .",
+      "de": "Die Apotheke ist gleich da vorn."
+    },
+    {
+      "id": "h2-l15-s05",
+      "zh": "我想买感冒药。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "买|mai3",
+        "感冒|gan3 mao4",
+        "药|yao4"
+      ],
+      "spoken": "wo2/xiang2/mai2/gan3 mao4/yao4 .",
+      "de": "Ich möchte ein Erkältungsmittel kaufen."
+    },
+    {
+      "id": "h2-l15-s06",
+      "zh": "医生说要吃药。",
+      "words": [
+        "医生|yi1 sheng1",
+        "说|shuo1",
+        "要|yao4",
+        "吃|chi1",
+        "药|yao4"
+      ],
+      "spoken": "yi1 sheng1/shuo1/yao4/chi1/yao4 .",
+      "de": "Der Arzt sagt, man muss Medizin nehmen."
+    },
+    {
+      "id": "h2-l15-v01",
+      "zh": "欣怡去药店买药。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "去|qu4",
+        "药店|yao4 dian4",
+        "买|mai3",
+        "药|yao4"
+      ],
+      "spoken": "xin1 yi2/qu4/yao4 dian4/mai3/yao4 .",
+      "de": "Xinyi geht in die Apotheke und kauft Medizin.",
+      "of": "h2-l15-s01"
+    },
+    {
+      "id": "h2-l15-v02",
+      "zh": "这儿的药便宜吗？",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "药|yao4",
+        "便宜|pian2 yi5",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 r5/de5/yao4/pian2 yi5/ma5 ?",
+      "de": "Ist die Medizin hier billig?",
+      "of": "h2-l15-s03"
+    },
+    {
+      "id": "h2-l15-s07",
+      "zh": "他已经吃药了。",
+      "words": [
+        "他|ta1",
+        "已经|yi3 jing1",
+        "吃|chi1",
+        "药|yao4",
+        "了|le5"
+      ],
+      "spoken": "ta1/yi3 jing1/chi1/yao4/le5 .",
+      "de": "Er hat die Medizin schon genommen."
+    },
+    {
+      "id": "h2-l15-s08",
+      "zh": "我还没吃饭呢。",
+      "words": [
+        "我|wo3",
+        "还|hai2",
+        "没|mei2",
+        "吃|chi1",
+        "饭|fan4",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/hai2/mei2/chi1/fan4/ne5 .",
+      "de": "Ich habe noch nicht gegessen."
+    },
+    {
+      "id": "h2-l15-s09",
+      "zh": "你吃药了吗？",
+      "words": [
+        "你|ni3",
+        "吃|chi1",
+        "药|yao4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/chi1/yao4/le5/ma5 ?",
+      "de": "Hast du die Medizin genommen?"
+    },
+    {
+      "id": "h2-l15-s10",
+      "zh": "浩然已经睡觉了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "已经|yi3 jing1",
+        "睡觉|shui4 jiao4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/yi3 jing1/shui4 jiao4/le5 .",
+      "de": "Haoran schläft schon."
+    },
+    {
+      "id": "h2-l15-s11",
+      "zh": "我已经好了。",
+      "words": [
+        "我|wo3",
+        "已经|yi3 jing1",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "wo2/yi3 jing1/hao3/le5 .",
+      "de": "Mir geht es schon wieder gut."
+    },
+    {
+      "id": "h2-l15-s12",
+      "zh": "他还没去医院呢。",
+      "words": [
+        "他|ta1",
+        "还|hai2",
+        "没|mei2",
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "呢|ne5"
+      ],
+      "spoken": "ta1/hai2/mei2/qu4/yi1 yuan4/ne5 .",
+      "de": "Er war noch nicht im Krankenhaus."
+    },
+    {
+      "id": "h2-l15-v03",
+      "zh": "保罗已经吃饭了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "已经|yi3 jing1",
+        "吃|chi1",
+        "饭|fan4",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/yi3 jing1/chi1/fan4/le5 .",
+      "de": "Paul hat schon gegessen.",
+      "of": "h2-l15-s07"
+    },
+    {
+      "id": "h2-l15-v04",
+      "zh": "浩然还没吃药呢。",
+      "words": [
+        "浩然|hao4 ran2",
+        "还|hai2",
+        "没|mei2",
+        "吃|chi1",
+        "药|yao4",
+        "呢|ne5"
+      ],
+      "spoken": "hao4 ran2/hai2/mei2/chi1/yao4/ne5 .",
+      "de": "Haoran hat die Medizin noch nicht genommen.",
+      "of": "h2-l15-s08"
+    },
+    {
+      "id": "h2-l15-s13",
+      "zh": "你洗手了吗？",
+      "words": [
+        "你|ni3",
+        "洗|xi3",
+        "手|shou3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xi2/shou3/le5/ma5 ?",
+      "de": "Hast du dir die Hände gewaschen?"
+    },
+    {
+      "id": "h2-l15-s14",
+      "zh": "我的手很冷。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "手|shou3",
+        "很|hen3",
+        "冷|leng3"
+      ],
+      "spoken": "wo3/de5/shou2/hen2/leng3 .",
+      "de": "Meine Hände sind sehr kalt."
+    },
+    {
+      "id": "h2-l15-s15",
+      "zh": "吃饭了，去洗手吧。",
+      "words": [
+        "吃|chi1",
+        "饭|fan4",
+        "了|le5",
+        "去|qu4",
+        "洗|xi3",
+        "手|shou3",
+        "吧|ba5"
+      ],
+      "spoken": "chi1/fan4/le5 , qu4/xi2/shou3/ba5 .",
+      "de": "Es gibt Essen, geh dir die Hände waschen."
+    },
+    {
+      "id": "h2-l15-s16",
+      "zh": "我在洗衣服。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "洗|xi3",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "wo3/zai4/xi3/yi1 fu5 .",
+      "de": "Ich wasche gerade Wäsche."
+    },
+    {
+      "id": "h2-l15-s17",
+      "zh": "我已经洗手了。",
+      "words": [
+        "我|wo3",
+        "已经|yi3 jing1",
+        "洗|xi3",
+        "手|shou3",
+        "了|le5"
+      ],
+      "spoken": "wo2/yi3 jing1/xi2/shou3/le5 .",
+      "de": "Ich habe mir die Hände schon gewaschen."
+    },
+    {
+      "id": "h2-l15-v05",
+      "zh": "孩子们洗手了吗？",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "洗|xi3",
+        "手|shou3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "hai2 zi5/men5/xi2/shou3/le5/ma5 ?",
+      "de": "Haben die Kinder sich die Hände gewaschen?",
+      "of": "h2-l15-s13"
+    },
+    {
+      "id": "h2-l15-s18",
+      "zh": "他可能感冒了。",
+      "words": [
+        "他|ta1",
+        "可能|ke3 neng2",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "ta1/ke3 neng2/gan3 mao4/le5 .",
+      "de": "Er hat sich wohl erkältet."
+    },
+    {
+      "id": "h2-l15-s19",
+      "zh": "你很累吧？",
+      "words": [
+        "你|ni3",
+        "很|hen3",
+        "累|lei4",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/hen3/lei4/ba5 ?",
+      "de": "Du bist bestimmt müde, oder?"
+    },
+    {
+      "id": "h2-l15-s20",
+      "zh": "浩然可能在家。",
+      "words": [
+        "浩然|hao4 ran2",
+        "可能|ke3 neng2",
+        "在|zai4",
+        "家|jia1"
+      ],
+      "spoken": "hao4 ran2/ke3 neng2/zai4/jia1 .",
+      "de": "Haoran ist wahrscheinlich zu Hause."
+    },
+    {
+      "id": "h2-l15-s21",
+      "zh": "他可能不来了。",
+      "words": [
+        "他|ta1",
+        "可能|ke3 neng2",
+        "不|bu4",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "ta1/ke3 neng2/bu4/lai2/le5 .",
+      "de": "Er kommt wohl nicht mehr."
+    },
+    {
+      "id": "h2-l15-s22",
+      "zh": "你是丽娜吧？",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "丽娜|li4 na4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/shi4/li4 na4/ba5 ?",
+      "de": "Du bist Lena, oder?"
+    },
+    {
+      "id": "h2-l15-s23",
+      "zh": "药可能有点儿贵。",
+      "words": [
+        "药|yao4",
+        "可能|ke3 neng2",
+        "有点儿|you3 dian3 r5",
+        "贵|gui4"
+      ],
+      "spoken": "yao4/ke3 neng2/you2 dian3 r5/gui4 .",
+      "de": "Die Medizin ist vielleicht ein bisschen teuer."
+    },
+    {
+      "id": "h2-l15-v06",
+      "zh": "欣怡可能感冒了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "可能|ke3 neng2",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/ke3 neng2/gan3 mao4/le5 .",
+      "de": "Xinyi hat sich wohl erkältet.",
+      "of": "h2-l15-s18"
+    },
+    {
+      "id": "h2-l15-v07",
+      "zh": "你们很累吧？",
+      "words": [
+        "你们|ni3 men5",
+        "很|hen3",
+        "累|lei4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3 men5/hen3/lei4/ba5 ?",
+      "de": "Ihr seid bestimmt müde, oder?",
+      "of": "h2-l15-s19"
+    },
+    {
+      "id": "h2-l15-s24",
+      "zh": "他头疼，眼睛也不舒服。",
+      "words": [
+        "他|ta1",
+        "头|tou2",
+        "疼|teng2",
+        "眼睛|yan3 jing5",
+        "也|ye3",
+        "不|bu4",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "ta1/tou2/teng2 , yan3 jing5/ye3/bu4/shu1 fu5 .",
+      "de": "Er hat Kopfschmerzen, und seine Augen fühlen sich auch nicht gut an."
+    },
+    {
+      "id": "h2-l15-s25",
+      "zh": "他可能太累了。",
+      "words": [
+        "他|ta1",
+        "可能|ke3 neng2",
+        "太|tai4",
+        "累|lei4",
+        "了|le5"
+      ],
+      "spoken": "ta1/ke3 neng2/tai4/lei4/le5 .",
+      "de": "Er ist wohl zu müde."
+    },
+    {
+      "id": "h2-l15-s26",
+      "zh": "我给朋友买药。",
+      "words": [
+        "我|wo3",
+        "给|gei3",
+        "朋友|peng2 you5",
+        "买|mai3",
+        "药|yao4"
+      ],
+      "spoken": "wo2/gei3/peng2 you5/mai3/yao4 .",
+      "de": "Ich kaufe Medizin für einen Freund."
+    },
+    {
+      "id": "h2-l15-s27",
+      "zh": "他已经吃了药，但是头还疼。",
+      "words": [
+        "他|ta1",
+        "已经|yi3 jing1",
+        "吃|chi1",
+        "了|le5",
+        "药|yao4",
+        "但是|dan4 shi4",
+        "头|tou2",
+        "还|hai2",
+        "疼|teng2"
+      ],
+      "spoken": "ta1/yi3 jing1/chi1/le5/yao4 , dan4 shi4/tou2/hai2/teng2 .",
+      "de": "Er hat die Medizin schon genommen, aber der Kopf tut immer noch weh."
+    },
+    {
+      "id": "h2-l15-v08",
+      "zh": "丽娜给浩然买药。",
+      "words": [
+        "丽娜|li4 na4",
+        "给|gei3",
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "药|yao4"
+      ],
+      "spoken": "li4 na4/gei3/hao4 ran2/mai3/yao4 .",
+      "de": "Lena kauft Medizin für Haoran.",
+      "of": "h2-l15-s26"
+    },
+    {
+      "id": "h2-l16-s01",
+      "zh": "你别去上班！",
+      "words": [
+        "你|ni3",
+        "别|bie2",
+        "去|qu4",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "ni3/bie2/qu4/shang4 ban1 !",
+      "de": "Geh nicht zur Arbeit!"
+    },
+    {
+      "id": "h2-l16-s02",
+      "zh": "别看手机了！",
+      "words": [
+        "别|bie2",
+        "看|kan4",
+        "手机|shou3 ji1",
+        "了|le5"
+      ],
+      "spoken": "bie2/kan4/shou3 ji1/le5 !",
+      "de": "Hör auf, aufs Handy zu schauen!"
+    },
+    {
+      "id": "h2-l16-s03",
+      "zh": "你很累，那就别工作了。",
+      "words": [
+        "你|ni3",
+        "很|hen3",
+        "累|lei4",
+        "那|na4",
+        "就|jiu4",
+        "别|bie2",
+        "工作|gong1 zuo4",
+        "了|le5"
+      ],
+      "spoken": "ni2/hen3/lei4 , na4/jiu4/bie2/gong1 zuo4/le5 .",
+      "de": "Wenn du müde bist, dann hör auf zu arbeiten."
+    },
+    {
+      "id": "h2-l16-s04",
+      "zh": "浩然在床上。",
+      "words": [
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "床|chuang2",
+        "上|shang4"
+      ],
+      "spoken": "hao4 ran2/zai4/chuang2/shang5 .",
+      "de": "Haoran ist im Bett."
+    },
+    {
+      "id": "h2-l16-s05",
+      "zh": "你别动！",
+      "words": [
+        "你|ni3",
+        "别|bie2",
+        "动|dong4"
+      ],
+      "spoken": "ni3/bie2/dong4 !",
+      "de": "Beweg dich nicht!"
+    },
+    {
+      "id": "h2-l16-s06",
+      "zh": "他不想起床。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "想|xiang3",
+        "起床|qi3 chuang2"
+      ],
+      "spoken": "ta1/bu4/xiang2/qi3 chuang2 .",
+      "de": "Er will nicht aufstehen."
+    },
+    {
+      "id": "h2-l16-s07",
+      "zh": "你在床上休息吧。",
+      "words": [
+        "你|ni3",
+        "在|zai4",
+        "床|chuang2",
+        "上|shang4",
+        "休息|xiu1 xi5",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/zai4/chuang2/shang5/xiu1 xi5/ba5 .",
+      "de": "Ruh dich im Bett aus."
+    },
+    {
+      "id": "h2-l16-v01",
+      "zh": "你别去学校！",
+      "words": [
+        "你|ni3",
+        "别|bie2",
+        "去|qu4",
+        "学校|xue2 xiao4"
+      ],
+      "spoken": "ni3/bie2/qu4/xue2 xiao4 !",
+      "de": "Geh nicht in die Schule!",
+      "of": "h2-l16-s01"
+    },
+    {
+      "id": "h2-l16-v02",
+      "zh": "别看电视了！",
+      "words": [
+        "别|bie2",
+        "看|kan4",
+        "电视|dian4 shi4",
+        "了|le5"
+      ],
+      "spoken": "bie2/kan4/dian4 shi4/le5 !",
+      "de": "Hör auf fernzusehen!",
+      "of": "h2-l16-s02"
+    },
+    {
+      "id": "h2-l16-s08",
+      "zh": "我喜欢喝绿茶。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "喝|he1",
+        "绿茶|lv4 cha2"
+      ],
+      "spoken": "wo2/xi3 huan5/he1/lv4 cha2 .",
+      "de": "Ich trinke gern grünen Tee."
+    },
+    {
+      "id": "h2-l16-s09",
+      "zh": "他每天喝两杯咖啡。",
+      "words": [
+        "他|ta1",
+        "每|mei3",
+        "天|tian1",
+        "喝|he1",
+        "两|liang3",
+        "杯|bei1",
+        "咖啡|ka1 fei1"
+      ],
+      "spoken": "ta1/mei3/tian1/he1/liang3/bei1/ka1 fei1 .",
+      "de": "Er trinkt jeden Tag zwei Tassen Kaffee.",
+      "alt": [
+        "每天他喝两杯咖啡。"
+      ]
+    },
+    {
+      "id": "h2-l16-s10",
+      "zh": "红茶还是绿茶？",
+      "words": [
+        "红茶|hong2 cha2",
+        "还是|hai2 shi5",
+        "绿茶|lv4 cha2"
+      ],
+      "spoken": "hong2 cha2/hai2 shi5/lv4 cha2 ?",
+      "de": "Schwarzen Tee oder grünen Tee?"
+    },
+    {
+      "id": "h2-l16-s11",
+      "zh": "欣怡很喜欢喝奶茶。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "喝|he1",
+        "奶茶|nai3 cha2"
+      ],
+      "spoken": "xin1 yi2/hen2/xi3 huan5/he1/nai3 cha2 .",
+      "de": "Xinyi trinkt sehr gern Milchtee."
+    },
+    {
+      "id": "h2-l16-s12",
+      "zh": "你别喝咖啡了。",
+      "words": [
+        "你|ni3",
+        "别|bie2",
+        "喝|he1",
+        "咖啡|ka1 fei1",
+        "了|le5"
+      ],
+      "spoken": "ni3/bie2/he1/ka1 fei1/le5 .",
+      "de": "Trink keinen Kaffee mehr."
+    },
+    {
+      "id": "h2-l16-s13",
+      "zh": "这儿的奶茶很便宜。",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "奶茶|nai3 cha2",
+        "很|hen3",
+        "便宜|pian2 yi5"
+      ],
+      "spoken": "zhe4 r5/de5/nai3 cha2/hen3/pian2 yi5 .",
+      "de": "Der Milchtee hier ist billig."
+    },
+    {
+      "id": "h2-l16-v03",
+      "zh": "我喜欢喝红茶。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "喝|he1",
+        "红茶|hong2 cha2"
+      ],
+      "spoken": "wo2/xi3 huan5/he1/hong2 cha2 .",
+      "de": "Ich trinke gern Schwarztee.",
+      "of": "h2-l16-s08"
+    },
+    {
+      "id": "h2-l16-v04",
+      "zh": "保罗每天喝两杯咖啡。",
+      "words": [
+        "保罗|bao3 luo2",
+        "每|mei3",
+        "天|tian1",
+        "喝|he1",
+        "两|liang3",
+        "杯|bei1",
+        "咖啡|ka1 fei1"
+      ],
+      "spoken": "bao3 luo2/mei3/tian1/he1/liang3/bei1/ka1 fei1 .",
+      "de": "Paul trinkt jeden Tag zwei Tassen Kaffee.",
+      "alt": [
+        "每天保罗喝两杯咖啡。"
+      ],
+      "of": "h2-l16-s09"
+    },
+    {
+      "id": "h2-l16-s14",
+      "zh": "你还是在家休息吧。",
+      "words": [
+        "你|ni3",
+        "还是|hai2 shi5",
+        "在|zai4",
+        "家|jia1",
+        "休息|xiu1 xi5",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/hai2 shi5/zai4/jia1/xiu1 xi5/ba5 .",
+      "de": "Bleib lieber zu Hause und ruh dich aus."
+    },
+    {
+      "id": "h2-l16-s15",
+      "zh": "我还是喝绿茶吧。",
+      "words": [
+        "我|wo3",
+        "还是|hai2 shi5",
+        "喝|he1",
+        "绿茶|lv4 cha2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3/hai2 shi5/he1/lv4 cha2/ba5 .",
+      "de": "Ich nehme doch lieber grünen Tee."
+    },
+    {
+      "id": "h2-l16-s16",
+      "zh": "我们还是坐出租车吧。",
+      "words": [
+        "我们|wo3 men5",
+        "还是|hai2 shi5",
+        "坐|zuo4",
+        "出租车|chu1 zu1 che1",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/hai2 shi5/zuo4/chu1 zu1 che1/ba5 .",
+      "de": "Lass uns lieber ein Taxi nehmen."
+    },
+    {
+      "id": "h2-l16-s17",
+      "zh": "你头疼，还是去睡觉吧。",
+      "words": [
+        "你|ni3",
+        "头|tou2",
+        "疼|teng2",
+        "还是|hai2 shi5",
+        "去|qu4",
+        "睡觉|shui4 jiao4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/tou2/teng2 , hai2 shi5/qu4/shui4 jiao4/ba5 .",
+      "de": "Du hast Kopfschmerzen, geh lieber schlafen."
+    },
+    {
+      "id": "h2-l16-s18",
+      "zh": "你还是别喝咖啡了吧。",
+      "words": [
+        "你|ni3",
+        "还是|hai2 shi5",
+        "别|bie2",
+        "喝|he1",
+        "咖啡|ka1 fei1",
+        "了|le5",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/hai2 shi5/bie2/he1/ka1 fei1/le5/ba5 .",
+      "de": "Trink lieber keinen Kaffee mehr."
+    },
+    {
+      "id": "h2-l16-v05",
+      "zh": "我还是喝红茶吧。",
+      "words": [
+        "我|wo3",
+        "还是|hai2 shi5",
+        "喝|he1",
+        "红茶|hong2 cha2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3/hai2 shi5/he1/hong2 cha2/ba5 .",
+      "de": "Ich nehme doch lieber Schwarztee.",
+      "of": "h2-l16-s15"
+    },
+    {
+      "id": "h2-l16-v06",
+      "zh": "我们还是坐地铁吧。",
+      "words": [
+        "我们|wo3 men5",
+        "还是|hai2 shi5",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/hai2 shi5/zuo4/di4 tie3/ba5 .",
+      "de": "Lass uns lieber die U-Bahn nehmen.",
+      "of": "h2-l16-s16"
+    },
+    {
+      "id": "h2-l16-s19",
+      "zh": "保罗是医生。",
+      "words": [
+        "保罗|bao3 luo2",
+        "是|shi4",
+        "医生|yi1 sheng1"
+      ],
+      "spoken": "bao3 luo2/shi4/yi1 sheng1 .",
+      "de": "Paul ist Arzt."
+    },
+    {
+      "id": "h2-l16-s20",
+      "zh": "保罗给浩然买了一些红茶。",
+      "words": [
+        "保罗|bao3 luo2",
+        "给|gei3",
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "了|le5",
+        "一些|yi4 xie1",
+        "红茶|hong2 cha2"
+      ],
+      "spoken": "bao3 luo2/gei3/hao4 ran2/mai3/le5/yi4 xie1/hong2 cha2 .",
+      "de": "Paul hat Haoran etwas Schwarztee gekauft."
+    },
+    {
+      "id": "h2-l16-s21",
+      "zh": "浩然的猫也在床上。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "猫|mao1",
+        "也|ye3",
+        "在|zai4",
+        "床|chuang2",
+        "上|shang4"
+      ],
+      "spoken": "hao4 ran2/de5/mao1/ye3/zai4/chuang2/shang5 .",
+      "de": "Haorans Katze ist auch im Bett."
+    },
+    {
+      "id": "h2-l16-s22",
+      "zh": "医生说他要在家休息。",
+      "words": [
+        "医生|yi1 sheng1",
+        "说|shuo1",
+        "他|ta1",
+        "要|yao4",
+        "在|zai4",
+        "家|jia1",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "yi1 sheng1/shuo1/ta1/yao4/zai4/jia1/xiu1 xi5 .",
+      "de": "Der Arzt sagt, er soll zu Hause bleiben und sich ausruhen."
+    },
+    {
+      "id": "h2-l16-v07",
+      "zh": "丽娜给浩然买了一些绿茶。",
+      "words": [
+        "丽娜|li4 na4",
+        "给|gei3",
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "了|le5",
+        "一些|yi4 xie1",
+        "绿茶|lv4 cha2"
+      ],
+      "spoken": "li4 na4/gei3/hao4 ran2/mai3/le5/yi4 xie1/lv4 cha2 .",
+      "de": "Lena hat Haoran etwas grünen Tee gekauft.",
+      "of": "h2-l16-s20"
+    },
+    {
+      "id": "h2-l16-s23",
+      "zh": "你自己看吧。",
+      "words": [
+        "你|ni3",
+        "自己|zi4 ji3",
+        "看|kan4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/zi4 ji3/kan4/ba5 .",
+      "de": "Schau selbst."
+    },
+    {
+      "id": "h2-l16-s24",
+      "zh": "这是我自己的杯子。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "自己|zi4 ji3",
+        "的|de5",
+        "杯子|bei1 zi5"
+      ],
+      "spoken": "zhe4/shi4/wo3/zi4 ji3/de5/bei1 zi5 .",
+      "de": "Das ist meine eigene Tasse."
+    },
+    {
+      "id": "h2-l16-s25",
+      "zh": "你要对自己好一点儿。",
+      "words": [
+        "你|ni3",
+        "要|yao4",
+        "对|dui4",
+        "自己|zi4 ji3",
+        "好|hao3",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "ni3/yao4/dui4/zi4 ji2/hao3/yi4 dian3 r5 .",
+      "de": "Du solltest ein bisschen netter zu dir sein."
+    },
+    {
+      "id": "h2-l16-s26",
+      "zh": "她自己买了一杯奶茶。",
+      "words": [
+        "她|ta1",
+        "自己|zi4 ji3",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "杯|bei1",
+        "奶茶|nai3 cha2"
+      ],
+      "spoken": "ta1/zi4 ji2/mai3/le5/yi4/bei1/nai3 cha2 .",
+      "de": "Sie hat selbst einen Milchtee gekauft."
+    },
+    {
+      "id": "h2-l16-s27",
+      "zh": "我自己做吧。",
+      "words": [
+        "我|wo3",
+        "自己|zi4 ji3",
+        "做|zuo4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3/zi4 ji3/zuo4/ba5 .",
+      "de": "Ich mache es selbst."
+    },
+    {
+      "id": "h2-l16-v08",
+      "zh": "这是他自己的杯子。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "他|ta1",
+        "自己|zi4 ji3",
+        "的|de5",
+        "杯子|bei1 zi5"
+      ],
+      "spoken": "zhe4/shi4/ta1/zi4 ji3/de5/bei1 zi5 .",
+      "de": "Das ist seine eigene Tasse.",
+      "of": "h2-l16-s24"
+    },
+    {
+      "id": "h2-l16-s28",
+      "zh": "你多喝一点儿热水吧。",
+      "words": [
+        "你|ni3",
+        "多|duo1",
+        "喝|he1",
+        "一点儿|yi4 dian3 r5",
+        "热|re4",
+        "水|shui3",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/duo1/he1/yi4 dian3 r5/re4/shui3/ba5 .",
+      "de": "Trink ein bisschen mehr heißes Wasser."
+    },
+    {
+      "id": "h2-l16-s29",
+      "zh": "我今天喝了很多热水。",
+      "words": [
+        "我|wo3",
+        "今天|jin1 tian1",
+        "喝|he1",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "热|re4",
+        "水|shui3"
+      ],
+      "spoken": "wo3/jin1 tian1/he1/le5/hen3/duo1/re4/shui3 .",
+      "de": "Ich habe heute viel heißes Wasser getrunken.",
+      "alt": [
+        "今天我喝了很多热水。"
+      ]
+    },
+    {
+      "id": "h2-l16-s30",
+      "zh": "医生说，水不要太热。",
+      "words": [
+        "医生|yi1 sheng1",
+        "说|shuo1",
+        "水|shui3",
+        "不要|bu2 yao4",
+        "太|tai4",
+        "热|re4"
+      ],
+      "spoken": "yi1 sheng1/shuo1 , shui3/bu2 yao4/tai4/re4 .",
+      "de": "Der Arzt sagt, das Wasser soll nicht zu heiß sein."
+    },
+    {
+      "id": "h2-l16-s31",
+      "zh": "你身体不舒服，还是喝热水吧。",
+      "words": [
+        "你|ni3",
+        "身体|shen1 ti3",
+        "不|bu4",
+        "舒服|shu1 fu5",
+        "还是|hai2 shi5",
+        "喝|he1",
+        "热|re4",
+        "水|shui3",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/shen1 ti3/bu4/shu1 fu5 , hai2 shi5/he1/re4/shui3/ba5 .",
+      "de": "Dir geht es nicht gut, trink lieber heißes Wasser."
+    },
+    {
+      "id": "h2-l16-v09",
+      "zh": "你多喝一点儿水吧。",
+      "words": [
+        "你|ni3",
+        "多|duo1",
+        "喝|he1",
+        "一点儿|yi4 dian3 r5",
+        "水|shui3",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/duo1/he1/yi4 dian2 r5/shui3/ba5 .",
+      "de": "Trink ein bisschen mehr Wasser.",
+      "of": "h2-l16-s28"
     }
   ]
 }

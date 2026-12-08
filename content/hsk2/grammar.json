@@ -1008,6 +1008,353 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-g30",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 125, 110",
+      "title": "Mir tut der Kopf weh: 我头疼",
+      "summary": "Erst die Person, dann der Körperteil, dann wie es ihm geht: 我头疼 „Mir tut der Kopf weh“.",
+      "explain": [
+        "Der Satz hat zwei Subjekte: 我 ist das große Thema, 头 das kleine, und 疼 sagt, wie es dem Kopf geht: 我头疼。 Mir tut der Kopf weh. 浩然眼睛疼。 Haoran tun die Augen weh.",
+        "Genauso mit 身体: 我身体很好。 Mir geht es gut, wörtlich: Mein Körper ist gut.",
+        "Vor dem Adjektiv stehen oft 很, 非常 oder 有点儿: 我很累。 Ich bin sehr müde. 我头有点儿疼。 Mein Kopf tut ein bisschen weh."
+      ],
+      "patterns": [
+        {
+          "form": "Person + Körperteil + 疼",
+          "de": "Mir tut … weh"
+        },
+        {
+          "form": "Person + 很 / 有点儿 + Adjektiv",
+          "de": "sehr / etwas …"
+        }
+      ],
+      "examples": [
+        "h2-l13-s08",
+        "h2-l13-s09",
+        "h2-l13-s10"
+      ],
+      "pitfalls": [
+        "Ohne 是: 我头疼, nicht 我是头疼."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g31",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 76, 103",
+      "title": "Warum denn? 为什么 … 呢？",
+      "summary": "为什么 fragt nach dem Grund. Ein 呢 am Ende macht die Frage weicher, oft auch besorgt: 你为什么不休息呢？",
+      "explain": [
+        "为什么 steht nach dem Subjekt vor dem Verb: 你为什么不休息？ Warum ruhst du dich nicht aus?",
+        "呢 am Ende einer Frage mit Fragewort klingt weicher, oft nachdenklich oder besorgt: 浩然为什么不来呢？ Warum kommt Haoran denn nicht?",
+        "In einer Frage mit 为什么 steht kein 吗. 呢 darf auch fehlen.",
+        "Verwundert fragt man auch mit 怎么 … 呢: 你怎么不吃呢？ Wieso isst du denn nicht?"
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 为什么 + Verb …？",
+          "de": "Warum …?"
+        },
+        {
+          "form": "Frage mit Fragewort + 呢？",
+          "de": "… denn?"
+        }
+      ],
+      "examples": [
+        "h2-l13-s19",
+        "h2-l13-s20",
+        "h2-l13-s21"
+      ],
+      "pitfalls": [
+        "Kein 吗 mit 为什么: 你为什么不去？, nicht 你为什么不去吗？"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g32",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 97, 99, 140",
+      "title": "Weil … deshalb: 因为 … 所以 …",
+      "summary": "因为 nennt den Grund, 所以 die Folge. Oft stehen beide im Satz: 因为工作太多，所以他很累。",
+      "explain": [
+        "因为 (yīn wèi) steht vor dem Grund, 所以 (suǒ yǐ) vor der Folge: 因为工作太多，所以他很累。 Weil er zu viel Arbeit hat, ist er müde.",
+        "Eins von beiden darf fehlen: 我不去了，因为我头疼。 Ich gehe nicht hin, weil ich Kopfschmerzen habe. 他感冒了，所以没来。 Er ist erkältet, deshalb ist er nicht gekommen.",
+        "因为 kann auch allein vor einem Nomen stehen, dann heißt es „wegen“: 因为工作，他每天都很晚回家。 Wegen der Arbeit kommt er jeden Tag spät nach Hause."
+      ],
+      "patterns": [
+        {
+          "form": "因为 + Grund，所以 + Folge",
+          "de": "weil …, deshalb …"
+        },
+        {
+          "form": "因为 + Nomen，…",
+          "de": "wegen …"
+        }
+      ],
+      "examples": [
+        "h2-l14-s01",
+        "h2-l14-s02",
+        "h2-l14-s03"
+      ],
+      "pitfalls": [
+        "所以 steht am Anfang des zweiten Satzteils: 所以他很累, nicht 他所以很累."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g33",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 99",
+      "title": "Aber: 但是, 但",
+      "summary": "但是 und das kürzere 但 heißen „aber“ und stehen am Anfang des zweiten Satzteils.",
+      "explain": [
+        "但是 (dàn shì) leitet einen Gegensatz ein: 我很累，但是我不想休息。 Ich bin müde, aber ich will mich nicht ausruhen.",
+        "但 (dàn) ist die kurze Form und heißt dasselbe: 医院不远，但他不想去。 Das Krankenhaus ist nicht weit, aber er will nicht hin.",
+        "Im Deutschen kann „aber“ auch mitten im Satz stehen („Ich bin aber müde“). 但是 und 但 stehen immer vorn im Satzteil."
+      ],
+      "patterns": [
+        {
+          "form": "…，但是 …",
+          "de": "…, aber …"
+        },
+        {
+          "form": "…，但 …",
+          "de": "…, aber … (kurz)"
+        }
+      ],
+      "examples": [
+        "h2-l14-s11",
+        "h2-l14-s12",
+        "h2-l14-s13"
+      ],
+      "pitfalls": [
+        "但是 steht vorn: 但是我不想休息, nicht 我但是不想休息."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g34",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 86",
+      "title": "Schon und noch nicht: 已经 … 了, 还没 … 呢",
+      "summary": "已经 … 了 heißt „schon“, 还没 … 呢 „noch nicht“.",
+      "explain": [
+        "已经 (yǐ jīng) steht vor dem Verb, 了 am Ende: 他已经吃药了。 Er hat die Medizin schon genommen.",
+        "还没 + Verb sagt „noch nicht“, oft mit 呢 am Ende: 我还没吃饭呢。 Ich habe noch nicht gegessen. Weil 没 verneint, steht hier kein 了.",
+        "Auf die Frage 你吃药了吗？ antwortet man kurz 已经吃了 oder 还没呢.",
+        "还 allein vor einem Verb oder Adjektiv heißt „noch (immer)“: 我头还疼。 Mein Kopf tut noch weh."
+      ],
+      "patterns": [
+        {
+          "form": "已经 + Verb + 了",
+          "de": "schon …"
+        },
+        {
+          "form": "还没 + Verb (+ 呢)",
+          "de": "noch nicht …"
+        },
+        {
+          "form": "还 + Verb / Adjektiv",
+          "de": "noch …"
+        }
+      ],
+      "examples": [
+        "h2-l15-s07",
+        "h2-l15-s08",
+        "h2-l15-s09"
+      ],
+      "pitfalls": [
+        "Mit 还没 kein 了: 我还没吃, nicht 我还没吃了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g35",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 74, 103",
+      "title": "Vielleicht: 可能, … 吧？",
+      "summary": "可能 vor dem Verb heißt „vielleicht, wohl“. 吧 am Ende einer Aussage macht eine Vermutung: „…, oder?“",
+      "explain": [
+        "可能 (kě néng) steht nach dem Subjekt vor dem Verb: 他可能感冒了。 Er hat sich wohl erkältet.",
+        "吧 kennst du aus Vorschlägen (我们走吧). Am Ende einer Aussage macht es eine Vermutung, man erwartet ein Ja: 你很累吧？ Du bist bestimmt müde, oder?",
+        "Beides zusammen klingt noch vorsichtiger: 他可能不在家吧。 Er ist wohl nicht zu Hause."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 可能 + Verb",
+          "de": "vielleicht, wohl …"
+        },
+        {
+          "form": "Aussage + 吧？",
+          "de": "…, oder?"
+        }
+      ],
+      "examples": [
+        "h2-l15-s18",
+        "h2-l15-s19",
+        "h2-l15-s20"
+      ],
+      "pitfalls": [
+        "可能 steht vor dem Verb: 他可能来, nicht 他来可能."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g36",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 88, 127, 99",
+      "title": "Lass das! 别 …, 那就别 … 了",
+      "summary": "别 vor dem Verb heißt „tu das nicht!“. Mit 了 am Ende: „hör auf damit!“ oder „lass es lieber!“",
+      "explain": [
+        "别 (bié) steht vor dem Verb und verbietet oder rät ab: 你别去上班！ Geh nicht zur Arbeit!",
+        "Mit 了 am Ende soll etwas aufhören oder wegen der neuen Lage nicht stattfinden: 别看手机了！ Hör auf, aufs Handy zu schauen! 你感冒了，别去上班了。 Du bist erkältet, geh lieber nicht zur Arbeit.",
+        "那 am Anfang des zweiten Satzteils heißt „dann“, oft mit 就: 你很累，那就别工作了。 Wenn du müde bist, dann hör auf zu arbeiten."
+      ],
+      "patterns": [
+        {
+          "form": "别 + Verb",
+          "de": "tu nicht …!"
+        },
+        {
+          "form": "别 + Verb + 了",
+          "de": "hör auf zu …! / lieber nicht mehr …!"
+        },
+        {
+          "form": "…，那就别 + Verb + 了",
+          "de": "…, dann lieber nicht mehr …"
+        }
+      ],
+      "examples": [
+        "h2-l16-s01",
+        "h2-l16-s02",
+        "h2-l16-s03"
+      ],
+      "pitfalls": [
+        "别 ist schon verneint: 别去！ heißt „Geh nicht!“, ein 不 kommt nicht dazu."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g37",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 90, 112",
+      "title": "Lieber doch: 还是 … 吧",
+      "summary": "还是 vor dem Verb und 吧 am Ende geben einen Rat nach dem Abwägen: „lieber, doch besser“.",
+      "explain": [
+        "还是 kennst du aus Fragen („oder“). Vor einem Verb und mit 吧 am Ende heißt es „lieber, doch besser“: 你还是在家休息吧。 Bleib lieber zu Hause und ruh dich aus.",
+        "Auch für dich selbst: 我还是喝绿茶吧。 Ich nehme doch lieber grünen Tee.",
+        "还是 kann auch vor der Person stehen: 还是你去吧。 Geh lieber du.",
+        "So klingt ein Rat freundlich: Man hat überlegt und schlägt das Bessere vor."
+      ],
+      "patterns": [
+        {
+          "form": "还是 (+ Person) + Verb + 吧",
+          "de": "lieber …, doch besser …"
+        }
+      ],
+      "examples": [
+        "h2-l16-s14",
+        "h2-l16-s15",
+        "h2-l16-s16"
+      ],
+      "pitfalls": [
+        "In einer Frage heißt 还是 „oder“ (红茶还是绿茶？); erst mit 吧 wird es ein Rat."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g38",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 77",
+      "title": "Selbst: 自己",
+      "summary": "自己 heißt „selbst“ und „eigen“: 你自己看吧, 我自己的杯子.",
+      "explain": [
+        "自己 (zì jǐ) nach der Person und vor dem Verb heißt „selbst“: 你自己看吧。 Schau selbst.",
+        "Mit 的 vor einem Nomen heißt es „eigen“: 这是我自己的杯子。 Das ist meine eigene Tasse.",
+        "Nach einer Präposition steht es für „sich“: 你要对自己好一点儿。 Du solltest ein bisschen netter zu dir sein."
+      ],
+      "patterns": [
+        {
+          "form": "Person + 自己 + Verb",
+          "de": "… selbst"
+        },
+        {
+          "form": "自己的 + Nomen",
+          "de": "eigen"
+        },
+        {
+          "form": "对自己 …",
+          "de": "zu sich …"
+        }
+      ],
+      "examples": [
+        "h2-l16-s23",
+        "h2-l16-s24",
+        "h2-l16-s25"
+      ],
+      "pitfalls": [
+        "自己 steht vor dem Verb: 我自己去, nicht 我去自己."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g39",
+      "level": 2,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Viel heißes Wasser",
+      "summary": "Ob Erkältung oder Bauchweh: In China hört man oft den Rat 多喝热水 (duō hē rè shuǐ), „Trink viel heißes Wasser!“",
+      "explain": [
+        "Heißes Wasser gehört in China zum Alltag. In fast jedem Amt und fast jeder Firma steht ein Spender mit heißem Wasser.",
+        "Das hat eine Geschichte: In den 1950er-Jahren, mit der Hygienekampagne ab 1952, begannen Fabriken, Ämter, Schulen und sogar Kantinen auf dem Land, kostenlos abgekochtes Wasser auszugeben.",
+        "Zu heiß soll das Wasser aber nicht sein: Die chinesischen Ernährungsrichtlinien von 2022 nennen 10 bis 40 Grad als passende Temperatur zum Trinken."
+      ],
+      "patterns": [
+        {
+          "form": "多喝热水 (duō hē rè shuǐ)",
+          "de": "Trink viel heißes Wasser!"
+        },
+        {
+          "form": "开水 (kāi shuǐ)",
+          "de": "abgekochtes Wasser"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Als Rat steht 多 vor dem Verb: 多喝水！ Trink mehr Wasser! Für eine Menge steht 很多 vor dem Nomen: 我喝了很多水。 Ich habe viel Wasser getrunken. Nicht: 喝多水."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
