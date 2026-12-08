@@ -9,7 +9,11 @@
     "时|shi2": "Nach einer Handlung kurz für … 的时候, „wenn, während“: 上课时 heißt dasselbe wie 上课的时候.",
     "小孩儿|xiao3 hai2 r5": "Umgangssprachlich für ein kleines Kind: 那个小孩儿三岁多。 Das eigene Kind, auch erwachsen, heißt 孩子.",
     "丈夫|zhang4 fu5": "Der Ehemann, neutral gesagt: 她丈夫是医生。 Höflicher klingt 她先生.",
-    "外面|wai4 mian4": "„Draußen“, Ortswort, steht auch allein: 外面很冷。 Heißt dasselbe wie 外边."
+    "外面|wai4 mian4": "„Draußen“, Ortswort, steht auch allein: 外面很冷。 Heißt dasselbe wie 外边.",
+    "告诉|gao4 su5": "Jemandem etwas sagen; die Person steht direkt dahinter: 妈妈告诉我，机票不便宜。 Mit 说 braucht die Person 跟 davor.",
+    "周|zhou1": "Heißt „Woche“ wie 星期, steht aber ohne 个 nach einer Zahl: 两周 (aber 两个星期), 这周.",
+    "酒店|jiu3 dian4": "Das Hotel, in dem man übernachtet: 酒店离机场远吗？ 饭店 heißt heute meist „Restaurant“.",
+    "事情|shi4 qing5": "Dasselbe wie 事, etwas länger: 这件事情。 Feste Wendungen wie 没事 gehen nur mit 事."
   },
   "groups": [
     {
@@ -727,6 +731,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "personen-zaehlen",
+      "de": "Zählwort für Menschen",
+      "lines": [
+        {
+          "words": [
+            "个|ge4"
+          ],
+          "text": "Passt für Menschen und fast alles andere: 三个人。"
+        },
+        {
+          "words": [
+            "位|wei4"
+          ],
+          "text": "Höflich, für Gäste, Lehrer und Ältere: 你们几位？"
+        }
+      ],
+      "tip": "Für die eigene Gruppe nimmt man 个: 我们三个人。 Nur als kurze Antwort auf 几位？ hört man oft auch 三位.",
+      "quiz": [
+        {
+          "text": "Höflich an der Rezeption: „Wie viele Personen sind Sie?“",
+          "answer": "位|wei4",
+          "wrong": [
+            "个|ge4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -864,6 +896,79 @@
         "外|wai4"
       ],
       "why": "Deutsches „draußen, außen“: 外面 und 外边 heißen dasselbe, 外 steckt in beiden. Das erklären die Gruppe „draußen“ in HSK 1 und die Zeile zu 外面."
+    },
+    {
+      "words": [
+        "票|piao4",
+        "门票|men2 piao4"
+      ],
+      "why": "Deutsches „Karte, Ticket“: 门票 ist das 票 für den Eintritt und erklärt sich aus seinen Teilen; 票 allein ist jede Fahr- oder Eintrittskarte."
+    },
+    {
+      "words": [
+        "游|you2",
+        "旅游|lv3 you2"
+      ],
+      "why": "Deutsches „reisen“: 游 allein heißt im Kurs „schwimmen“ (Gruppe „schwimmen“); „reisen“ heißt 旅游."
+    },
+    {
+      "words": [
+        "位|wei4",
+        "广场|guang3 chang3",
+        "件|jian4"
+      ],
+      "why": "Deutsches „Platz“ und „Zählwort“: 位 zählt Menschen (Gruppe „Zählwort für Menschen“), 件 Kleidung und Sachen, 广场 ist ein großer Platz in der Stadt."
+    },
+    {
+      "words": [
+        "名|ming2",
+        "位|wei4"
+      ],
+      "why": "Beide zählen Menschen: 位 höflich, 名 sachlich in Schule und Firma. Den Unterschied erklärt die Karte zu den Zählwörtern für Menschen und Räume."
+    },
+    {
+      "words": [
+        "告诉|gao4 su5",
+        "说|shuo1",
+        "说话|shuo1 hua4"
+      ],
+      "why": "Deutsches „sagen“: Die Gebrauchszeile von 告诉 erklärt den Unterschied (Person direkt dahinter); 说 und 说话 stehen in der Gruppe „sprechen, sagen“ in HSK 1."
+    },
+    {
+      "words": [
+        "周|zhou1",
+        "星期|xing1 qi1"
+      ],
+      "why": "Deutsches „Woche“: Beide heißen dasselbe. Die Gebrauchszeile von 周 nennt den Unterschied: nach einer Zahl ohne 个 (两周, 两个星期)."
+    },
+    {
+      "words": [
+        "外国|wai4 guo2",
+        "外|wai4"
+      ],
+      "why": "Deutsches „ausländisch“: 外 allein heißt „außen, draußen“ (Gruppe „draußen“ in HSK 1) und steckt in 外国, dem Wort für „Ausland, ausländisch“."
+    },
+    {
+      "words": [
+        "酒店|jiu3 dian4",
+        "饭店|fan4 dian4"
+      ],
+      "why": "Deutsches „Hotel“: 饭店 heißt heute meist „Restaurant“ (Gruppe „Restaurant“); für das Hotel nimmt man 酒店, so steht es in dessen Gebrauchszeile."
+    },
+    {
+      "words": [
+        "事情|shi4 qing5",
+        "事|shi4",
+        "东西|dong1 xi5"
+      ],
+      "why": "Deutsches „Sache“: 事情 und 事 heißen dasselbe (Gebrauchszeile von 事情), 东西 ist ein Ding zum Anfassen (Gruppe „Sache“ in HSK 1)."
+    },
+    {
+      "words": [
+        "次|ci4",
+        "回|hui2"
+      ],
+      "why": "Deutsches „Mal“: 回 heißt vor allem „zurück“ (Gruppe „zurück“); als Zählwort „Mal“ ist es umgangssprachlich, im Kurs steht dafür 次."
     }
   ]
 }
