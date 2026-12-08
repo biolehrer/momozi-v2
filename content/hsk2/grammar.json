@@ -691,6 +691,323 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-g21",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 111",
+      "title": "Und so weiter: 篮球、足球什么的",
+      "summary": "什么的 am Ende einer Aufzählung heißt „und so weiter, und Ähnliches“: 篮球、足球什么的.",
+      "explain": [
+        "Nach zwei oder mehr Beispielen sagt 什么的, dass es noch mehr gibt: 我的爱好是看书、喝茶什么的。 Meine Hobbys sind Lesen, Tee trinken und so weiter.",
+        "Die Beispiele trennt das kleine Aufzählungskomma 、. Es steht nur zwischen gleichartigen Gliedern einer Aufzählung.",
+        "Mit dem Fragewort 什么 hat 什么的 hier nichts zu tun: Es fragt nicht, sondern schließt die Liste ab."
+      ],
+      "patterns": [
+        {
+          "form": "A、B 什么的",
+          "de": "A, B und so weiter"
+        }
+      ],
+      "examples": [
+        "h2-l09-s10",
+        "h2-l09-s11"
+      ],
+      "pitfalls": [
+        "什么的 steht am Ende der Aufzählung: 篮球、足球什么的."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g22",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 84, 103",
+      "title": "Am liebsten, wie toll: 最, 多/好 … 啊",
+      "summary": "最 vor einem Adjektiv oder vor 喜欢 heißt „am …sten, am liebsten“. 多 … 啊 und 好 … 啊 sind Ausrufe: „wie …!“",
+      "explain": [
+        "最 macht aus einem Adjektiv den höchsten Grad: 最便宜 „am billigsten“. Vor 喜欢 heißt es „am liebsten“: 你最喜欢什么运动？ Welchen Sport magst du am liebsten?",
+        "多 oder 好 vor einem Adjektiv und 啊 am Satzende machen einen Ausruf: 这本书多有意思啊！ Wie spannend dieses Buch ist! 外边好冷啊！ Draußen ist es aber kalt!"
+      ],
+      "patterns": [
+        {
+          "form": "最 + Adjektiv / 喜欢",
+          "de": "am …sten, am liebsten"
+        },
+        {
+          "form": "多 / 好 + Adjektiv + 啊！",
+          "de": "wie …!, so …!"
+        }
+      ],
+      "examples": [
+        "h2-l09-s20",
+        "h2-l09-s21",
+        "h2-l09-s22"
+      ],
+      "pitfalls": [
+        "Mit 啊 am Ende ist 多 kein Fragewort: 多冷啊！ heißt „wie kalt!“, keine Frage."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g23",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 87, 86, 109",
+      "title": "Wie oft? 经常, 有时",
+      "summary": "经常 heißt „oft“, 有时 „manchmal, ab und zu“. Beide stehen vor dem Verb.",
+      "explain": [
+        "经常 steht nach dem Subjekt und vor dem Verb: 保罗经常跑步。 Paul läuft oft.",
+        "有时 steht ebenso vor dem Verb oder am Satzanfang: 浩然有时打篮球。 Haoran spielt ab und zu Basketball. Zweimal hintereinander heißt es „mal …, mal …“: 我有时坐地铁，有时坐公交车。",
+        "Statt 有时 hört man oft auch 有时候 (yǒu shí hou); beides heißt dasselbe."
+      ],
+      "patterns": [
+        {
+          "form": "Subjekt + 经常 + Verb",
+          "de": "oft …"
+        },
+        {
+          "form": "Subjekt + 有时 + Verb",
+          "de": "manchmal …"
+        },
+        {
+          "form": "有时 …，有时 …",
+          "de": "mal …, mal …"
+        }
+      ],
+      "examples": [
+        "h2-l10-s07",
+        "h2-l10-s08",
+        "h2-l10-s09"
+      ],
+      "pitfalls": [
+        "„Nicht oft“ heißt 不经常 vor dem Verb: 他不经常运动."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g24",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 96, 98, 85",
+      "title": "Mit jemandem: 跟朋友一起跑步",
+      "summary": "跟 + Person + 一起 + Verb: etwas mit jemandem zusammen tun. 跟 verbindet auch zwei Personen: 我跟欣怡 „Xinyi und ich“.",
+      "explain": [
+        "跟 heißt „mit“. Die Person steht direkt dahinter, oft folgt 一起 „zusammen“, dann das Verb: 我可以跟你一起跑步吗？ Darf ich mit dir joggen?",
+        "跟 verbindet auch zwei Personen wie 和: 我跟欣怡都喜欢运动。 Xinyi und ich machen beide gern Sport.",
+        "Mit 说 sagt 跟, wem man etwas sagt: 我跟你说一件事。 Ich muss dir etwas erzählen."
+      ],
+      "patterns": [
+        {
+          "form": "跟 + Person + 一起 + Verb",
+          "de": "mit … zusammen …"
+        },
+        {
+          "form": "A 跟 B",
+          "de": "A und B"
+        },
+        {
+          "form": "跟 + Person + 说",
+          "de": "jemandem etwas sagen"
+        }
+      ],
+      "examples": [
+        "h2-l10-s18",
+        "h2-l10-s19",
+        "h2-l10-s20"
+      ],
+      "pitfalls": [
+        "跟 + Person steht vor dem Verb: 我跟朋友一起跑步, nicht 我跑步跟朋友."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g25",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 100, 122, 104",
+      "title": "Wie gut? 他跑得很快",
+      "summary": "Verb + 得 + Adjektiv sagt, wie gut, schnell oder schön jemand etwas tut: 欣怡游得很快。 Xinyi schwimmt schnell.",
+      "explain": [
+        "得 (de) steht direkt nach dem Verb, danach folgt die Bewertung, meist mit 很: 保罗跑得很快。 Paul läuft schnell.",
+        "Hat das Verb ein Objekt, steht das Objekt vor dem Verb: 浩然篮球打得不错。 Haoran spielt ganz gut Basketball.",
+        "Verneint wird die Bewertung, nicht das Verb: 他跑得不快。 Er läuft nicht schnell. Gefragt wird mit 怎么样: 你游得怎么样？"
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 得 + (很) Adjektiv",
+          "de": "wie gut, wie schnell …"
+        },
+        {
+          "form": "Objekt + Verb + 得 + Adjektiv",
+          "de": "mit Objekt"
+        },
+        {
+          "form": "Verb + 得 + 怎么样？",
+          "de": "Wie gut …?"
+        }
+      ],
+      "examples": [
+        "h2-l11-s08",
+        "h2-l11-s09",
+        "h2-l11-s10"
+      ],
+      "pitfalls": [
+        "得 hängt direkt am Verb: 游得很快, nicht 游泳得很快."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g26",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 134",
+      "title": "Wer ist schneller? 她游得比我快",
+      "summary": "Vergleiche mit 得: A 比 B + Verb + 得 + Adjektiv oder A + Verb + 得 + 比 B + Adjektiv. Beides heißt dasselbe.",
+      "explain": [
+        "比 kann vor dem Verb stehen oder hinter 得: 保罗比我跑得快 und 保罗跑得比我快 heißen beide „Paul läuft schneller als ich“.",
+        "Wie beim einfachen Vergleich steht kein 很 vor dem Adjektiv. Ein Unterschied kommt dahinter: 他跑得比我快多了。 Er läuft viel schneller als ich.",
+        "Mit 没有 sagt man, dass jemand nicht so gut ist: 我游得没有她快。 Ich schwimme nicht so schnell wie sie."
+      ],
+      "patterns": [
+        {
+          "form": "A 比 B + Verb + 得 + Adjektiv",
+          "de": "A tut es …er als B"
+        },
+        {
+          "form": "A + Verb + 得 + 比 B + Adjektiv",
+          "de": "ebenso"
+        },
+        {
+          "form": "A + Verb + 得 + 没有 B + Adjektiv",
+          "de": "A tut es nicht so … wie B"
+        }
+      ],
+      "examples": [
+        "h2-l11-s20",
+        "h2-l11-s21",
+        "h2-l11-s22"
+      ],
+      "pitfalls": [
+        "Kein 很 im Vergleich: 她游得比我快, nicht 她游得比我很快."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g27",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 73",
+      "title": "Mal eben: 看看, 休息休息",
+      "summary": "Ein verdoppeltes Verb macht die Handlung kurz und locker: 看看 „mal schauen“, 休息休息 „sich ein bisschen ausruhen“.",
+      "explain": [
+        "Einsilbige Verben verdoppelt man: 看看 „mal schauen“, auch mit 一 in der Mitte: 看一看 (kàn yi kàn). Die zweite Silbe ist leicht: kàn kan.",
+        "Zweisilbige Verben verdoppelt man ganz: 休息休息 „ein bisschen ausruhen“. Für Vergangenes steht 了 in der Mitte: 他看了看手表。 Er schaute kurz auf die Uhr.",
+        "Die Verdopplung klingt freundlich und weich, besonders in Bitten: 你看看这个！ Schau dir das mal an! Sie wirkt ähnlich wie 一下."
+      ],
+      "patterns": [
+        {
+          "form": "AA, A一A",
+          "de": "mal kurz … (看看)"
+        },
+        {
+          "form": "ABAB",
+          "de": "ein bisschen … (休息休息)"
+        },
+        {
+          "form": "A了A",
+          "de": "kurz … (Vergangenes: 看了看)"
+        }
+      ],
+      "examples": [
+        "h2-l12-s07",
+        "h2-l12-s08",
+        "h2-l12-s09"
+      ],
+      "pitfalls": [
+        "Nach einem verdoppelten Verb steht kein 一下 mehr: 看看, nicht 看看一下."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g28",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 75",
+      "title": "Getrennte Wörter: 跑跑步, 游游泳",
+      "summary": "Wörter wie 跑步, 游泳 und 跳舞 bestehen aus Verb und Objekt. Dazwischen kann 了 stehen, und verdoppelt wird nur das Verb: 跑跑步.",
+      "explain": [
+        "Solche Wörter bestehen aus einem Verb und seinem Objekt: 跑 + 步 (bù), 游 + 泳 (yǒng), 跳 (tiào) + 舞 (wǔ). Kommt etwas dazu, teilt man sie auf.",
+        "了 steht zwischen den Teilen: 我跑了步，想休息休息。 Ich bin gelaufen und möchte mich ein bisschen ausruhen.",
+        "Verdoppelt wird nur der erste Teil: 跑跑步, 游游泳, 跳跳舞 „ein bisschen laufen, schwimmen, tanzen“."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 了 + Objekt",
+          "de": "跑了步, 游了泳 (yóu le yǒng)"
+        },
+        {
+          "form": "AAB",
+          "de": "跑跑步, 游游泳, 跳跳舞"
+        }
+      ],
+      "examples": [
+        "h2-l12-s19",
+        "h2-l12-s20",
+        "h2-l12-s21",
+        "h2-l12-s22"
+      ],
+      "pitfalls": [
+        "Verdoppelt wird nur das Verb: 游游泳, nicht 游泳游泳."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g29",
+      "level": 2,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Tanzen auf dem Platz",
+      "summary": "Abends tanzen in chinesischen Städten Gruppen auf Plätzen, meist Frauen zwischen 50 und 70. Das heißt 广场舞 (guǎng chǎng wǔ).",
+      "explain": [
+        "Nach dem Abendessen, manche auch früh am Morgen, treffen sich Gruppen auf Plätzen und in Parks und tanzen zusammen zu Musik. Die Tänzerinnen nennt man vertraut 大妈 (dà mā).",
+        "Eine Reportage der Nachrichtenagentur Xinhua schätzte 2025, dass landesweit rund 100 Millionen Menschen mittanzen, die meisten Frauen zwischen 50 und 70. Viele sagen, es mache froh und halte gesund.",
+        "Nicht alle freuen sich: Nachbarn beschweren sich über die laute Musik. 2015 stellten die Behörden zwölf einheitliche Tänze vor und gaben Regeln heraus, auch gegen den Lärm."
+      ],
+      "patterns": [
+        {
+          "form": "广场舞 (guǎng chǎng wǔ)",
+          "de": "Tanz auf dem Platz"
+        },
+        {
+          "form": "大妈 (dà mā)",
+          "de": "ältere Frau, vertraut-freundlich"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "跳舞 kennst du schon: 在广场上跳舞 heißt „auf dem Platz tanzen“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
