@@ -105,7 +105,7 @@
   /** Zeile „Backup & Sync“ und Symbol oben rechts: kurz, wie es um das Synchronisieren steht (lib/sync/auto.svelte.ts) */
   const syncNote = $derived.by(() => {
     if (!sync.available) return 'Lernstand als Datei exportieren und importieren'
-    if (!sync.configured) return 'Lernstand mit einem zweiten Gerät synchronisieren oder als Datei sichern'
+    if (!sync.configured) return 'Lernstand mit deinen anderen Geräten synchronisieren oder als Datei sichern'
     if (sync.status === 'laeuft') return 'Synchronisiert gerade …'
     if (sync.status === 'offline') return 'Ohne Netz, synchronisiert später'
     if (sync.status === 'fehler') return sync.message
@@ -344,7 +344,7 @@
   </div>
   <p class="foot muted small">
     Abgeschlossene Lektionen, XP, Lernkartei, Tagesserie und der Lernstand unter „Zeichen üben“ liegen auf diesem Gerät.
-    Unter „Backup & Sync“ synchronisierst du sie mit einem zweiten Gerät oder sicherst sie als Datei. Im Prototyp kann der
+    Unter „Backup & Sync“ synchronisierst du sie mit deinen anderen Geräten oder sicherst sie als Datei. Im Prototyp kann der
     Lernstand bei Updates verloren gehen. Zurücksetzen behält deine eigenen Decks.
   </p>
 
