@@ -2,9 +2,9 @@
 import type { IDBPTransaction } from 'idb'
 import { db, type M2Schema } from '../db'
 import { SEEN_KEY } from '../momo/momo.svelte'
-import { PINYIN_STAGES_META } from '../pinyin-progress.svelte'
+import { PINYIN_STAGES_META } from '../pinyin/pinyin-progress.svelte'
 import { JUMP_META, MASTERED_META } from '../progress.svelte'
-import { CONFUSIONS_KEY, TONE_STAGES_META } from '../tone-progress.svelte'
+import { CONFUSIONS_KEY, TONE_STAGES_META } from '../tones/tone-progress.svelte'
 import { MARKS_META } from '../zeichen/marks.svelte'
 import { SETTINGS_KEY as ZEICHEN_SETTINGS_META } from '../zeichen/state.svelte'
 import {

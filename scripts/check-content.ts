@@ -207,13 +207,13 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/word-usage\.json$/.test(f
     return checkWordUsage(f, readJson(f), { words, names, path: buildPath(lessons), reader, today })
   })
 
-// Bereich „Töne“ (Typen: src/lib/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
+// Bereich „Töne“ (Typen: src/lib/tones/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
 // Zusatzwörtern.
 const TONES = 'content/toene.json'
 if (files.includes(TONES)) section('Töne', () => checkTones(TONES, readJson(TONES), courseWords(), today))
 
-// Bereich „Pinyin üben“ (Typen: src/lib/pinyin-course.ts, Regeln: scripts/content/pinyin-rules.ts): Etappen mit
-// Aussprachehilfen und Hörübungen; alle Silben aus der Silbentabelle (src/lib/pinyin-table.ts)
+// Bereich „Pinyin üben“ (Typen: src/lib/pinyin/pinyin-course.ts, Regeln: scripts/content/pinyin-rules.ts): Etappen mit
+// Aussprachehilfen und Hörübungen; alle Silben aus der Silbentabelle (src/lib/pinyin/pinyin-table.ts)
 const PINYIN = 'content/pinyin.json'
 if (files.includes(PINYIN)) section('Pinyin', () => checkPinyin(PINYIN, readJson(PINYIN), today))
 

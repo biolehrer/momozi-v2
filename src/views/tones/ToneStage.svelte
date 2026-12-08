@@ -1,6 +1,6 @@
 <script lang="ts">
   // Eine Etappe unter „Töne“ (#/toene/etappe?id=…), Vollbild wie eine Etappe unter „Pinyin üben“: Kopf (Teil, Titel,
-  // Ziel im Kasten), darunter nur, was die Etappe zeigt (lib/tone-stages.ts): Töne mit großer Tonkurve auf fünf
+  // Ziel im Kasten), darunter nur, was die Etappe zeigt (lib/tones/tone-stages.ts): Töne mit großer Tonkurve auf fünf
   // Tonhöhen, auf der beim Anhören ein Punkt mitläuft; bei `speak` selbst nachsprechen mit eigener Tonkurve
   // (ToneMimic); Wortpaare; Tonänderungen; wo das Tonzeichen steht; typische Fehler. „Üben“ startet die Runde der
   // Etappe in der Hörübung (#/toene-ueben?etappe=…), die die Etappe am Ende abhakt.
@@ -10,14 +10,14 @@
   import ToneContour from '../../components/tones/ToneContour.svelte'
   import ToneMimic from '../../components/tones/ToneMimic.svelte'
   import WordChip from '../../components/tones/WordChip.svelte'
-  import { audio, preloadKeys, wordAudioFile } from '../../lib/audio.svelte'
+  import { audio, preloadKeys, wordAudioFile } from '../../lib/audio/audio.svelte'
   import { course } from '../../lib/course.svelte'
-  import { allStages, unitOf } from '../../lib/pinyin-course'
+  import { allStages, unitOf } from '../../lib/pinyin/pinyin-course'
   import { back, go, route } from '../../lib/router.svelte'
-  import { loadToneProgress, toneProgress } from '../../lib/tone-progress.svelte'
+  import { loadToneProgress, toneProgress } from '../../lib/tones/tone-progress.svelte'
   import { makeRng } from '../../lib/rng'
-  import { pickPairAudio } from '../../lib/tone-pairs'
-  import { speakWords, type ToneStage, type ToneUnit } from '../../lib/tone-stages'
+  import { pickPairAudio } from '../../lib/tones/tone-pairs'
+  import { speakWords, type ToneStage, type ToneUnit } from '../../lib/tones/tone-stages'
 
   const file = course.data?.tones ?? null
   const units: ToneUnit[] = file?.units ?? []

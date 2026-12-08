@@ -5,14 +5,14 @@
   import SentenceText from '../SentenceText.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import OptionMark from './OptionMark.svelte'
-  import { audio, canPlaySentence, playSentence } from '../../lib/audio.svelte'
-  import { mayListen } from '../../lib/listen-limit.svelte'
-  import { autoplayOn } from '../../lib/hearing.svelte'
+  import { audio, canPlaySentence, playSentence } from '../../lib/audio/audio.svelte'
+  import { mayListen } from '../../lib/audio/listen-limit.svelte'
+  import { autoplayOn } from '../../lib/audio/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { canBuild } from '../../lib/lesson/plan'
-  import type { PinyinShow } from '../../lib/pinyin-mode'
+  import type { PinyinShow } from '../../lib/pinyin/pinyin-mode'
 
   type Translate = Extract<Exercise, { kind: 'translate' }>
   let {

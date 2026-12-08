@@ -3,7 +3,7 @@
   import Hanzi from '../Hanzi.svelte'
   import Icon from '../Icon.svelte'
   import Pinyin from '../Pinyin.svelte'
-  import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
+  import { audio, hasWordAudio, playKey } from '../../lib/audio/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import { shortMeaning } from '../../lib/lesson/distractors'
 

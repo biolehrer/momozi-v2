@@ -1,14 +1,14 @@
 <script lang="ts">
   // Hörübung Töne (#/toene-ueben), Vollbild wie eine Lektion: Ein Wort erklingt, man wählt seinen Ton.
-  // Wörter aus content/toene.json (practice), nur mit Aufnahme, die vier Töne gleich oft (lib/tones.ts toneRound).
+  // Wörter aus content/toene.json (practice), nur mit Aufnahme, die vier Töne gleich oft (lib/tones/tones.ts toneRound).
   // Tonpaare (#/toene-ueben?art=paare): Ein zweisilbiges Wort erklingt, man wählt die gehörte Tonfolge aus vier
-  // (lib/tone-pairs.ts). Nur Wörter, deren Aufnahme in der gewählten Stimme (sonst der Hauptstimme) geprüft ist (pairs).
+  // (lib/tones/tone-pairs.ts). Nur Wörter, deren Aufnahme in der gewählten Stimme (sonst der Hauptstimme) geprüft ist (pairs).
   // Falsch erkannte Wörter kommen am Ende der Runde noch einmal. Keine XP, die Übung zählt für die Tagesserie.
-  // Runde einer Etappe unter „Töne“ (#/toene-ueben?etappe=…, lib/tone-stages.ts): je nach Etappe einzelne Töne,
+  // Runde einer Etappe unter „Töne“ (#/toene-ueben?etappe=…, lib/tones/tone-stages.ts): je nach Etappe einzelne Töne,
   // Tonpaare (auch nur ein Teil davon, etwa Wörter mit 不 und 一), „Hör den Unterschied“ (ein Wort aus einem Wortpaar
   // wie 买/卖 erklingt, man wählt es) oder „Wo steht das Tonzeichen?“ (Silbe und Ton gegeben, die richtige Schreibweise
   // wählen; geht auch ohne Ton). Am Ende hakt sie die Etappe ab und führt zur nächsten.
-  // Verwechslungen (lib/tone-confusions.ts): Jede Runde meldet ihre Antworten (einzelne Töne, beide Silben der Tonpaare,
+  // Verwechslungen (lib/tones/tone-confusions.ts): Jede Runde meldet ihre Antworten (einzelne Töne, beide Silben der Tonpaare,
   // Wortpaare); hält jemand zwei Töne oft füreinander, bietet der Abschluss eine gezielte Runde nur mit diesen beiden an
   // (#/toene-ueben?verwechslung=2-3). Nach einem falschen Ton sagt ein Satz, woran man die beiden unterscheidet.
   import { onDestroy, onMount } from 'svelte'
@@ -20,13 +20,13 @@
   import Pinyin from '../components/Pinyin.svelte'
   import SpeakButton from '../components/SpeakButton.svelte'
   import ToneContour from '../components/tones/ToneContour.svelte'
-  import { audio, hasWordAudio, playKey, preloadKeys, stopAudio, wordAudioFile } from '../lib/audio.svelte'
+  import { audio, hasWordAudio, playKey, preloadKeys, stopAudio, wordAudioFile } from '../lib/audio/audio.svelte'
   import { course } from '../lib/course.svelte'
   import { haptic } from '../lib/haptics'
   import { shortMeaning } from '../lib/lesson/distractors'
-  import { numSyllableToMarked } from '../lib/pinyin'
+  import { numSyllableToMarked } from '../lib/pinyin/pinyin'
   import { makeRng, seedFrom, shuffle } from '../lib/rng'
-  import { allStages, stageAfter } from '../lib/pinyin-course'
+  import { allStages, stageAfter } from '../lib/pinyin/pinyin-course'
   import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
   import { learnedNow, streak, streakStep } from '../lib/streak.svelte'
@@ -41,7 +41,7 @@
     toneRound,
     type ToneDrill,
     type ToneNumber,
-  } from '../lib/tones'
+  } from '../lib/tones/tones'
   import {
     levelWeight,
     pairLong,
@@ -55,10 +55,10 @@
     pickPairAudio,
     type NearTones,
     type PairTones,
-  } from '../lib/tone-pairs'
-  import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions } from '../lib/tone-progress.svelte'
-  import { confusionRound, parsePair, topConfusion, type ToneAnswer } from '../lib/tone-confusions'
-  import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tone-stages'
+  } from '../lib/tones/tone-pairs'
+  import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions } from '../lib/tones/tone-progress.svelte'
+  import { confusionRound, parsePair, topConfusion, type ToneAnswer } from '../lib/tones/tone-confusions'
+  import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tones/tone-stages'
 
   const ROUND = 10
   const CHOICES = [1, 2, 3, 4] as const
@@ -74,7 +74,7 @@
   const kind: ToneDrillKind = stage?.drill ?? (route.query.get('art') === 'paare' && !confusion ? 'pairs' : 'tones')
   /** Töne zur Wahl bei einzelnen Silben */
   const toneChoices: readonly ToneNumber[] = confusion ?? CHOICES
-  /** Antworten der Runde für die Verwechslungen (gespeichert am Ende, lib/tone-confusions.ts) */
+  /** Antworten der Runde für die Verwechslungen (gespeichert am Ende, lib/tones/tone-confusions.ts) */
   let answers: ToneAnswer[] = []
   /** auffälligstes Paar nach dieser Runde (Angebot im Abschluss) */
   let confusedAfter = $state.raw<readonly [ToneNumber, ToneNumber] | null>(null)

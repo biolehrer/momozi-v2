@@ -11,19 +11,19 @@
   // Hören, mit Fragen; ohne Aufnahme zum Lesen). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie. Bewusst
   // keine weitere Spielmechanik. Die freie Wiederholung der Lernkartei steht im Tab „Üben“ (PracticeHub.svelte).
   // Aussehen (Entscheidung des Nutzers vom 6.12.2026, weg vom Schlangenpfad nach unten): Jede Einheit ist eine quer
-  // liegende Rolle mit einer Tuschlandschaft in einem Hauch ihrer Farbe (lib/roll.ts). Man sieht immer nur eine Rolle und
+  // liegende Rolle mit einer Tuschlandschaft in einem Hauch ihrer Farbe (lib/path/roll.ts). Man sieht immer nur eine Rolle und
   // wischt sie zur Seite; die Stationen liegen auf einem Weg, der bis zum nächsten Knoten dunkel ist und danach
   // gepunktet. Momo sitzt auf dem nächsten Knoten (dort, wo man zuletzt Neues geschafft hat, momoIndex), der atmet (ein Lichthof wird langsam größer und kleiner). Am Ende der
   // Rolle wartet das Siegel der Einheit: das Zeichen, das Momo zum Abschluss schreibt (components/RollSeal.svelte);
   // ein Tipp darauf zeigt die Kurzübersicht der Einheit (lib/syllabus.ts, unitOverview). Den bestandenen Test einer
-  // Einheit und den Abschlusstest markiert ein kleiner Stempel 好 (lib/stamp.ts).
+  // Einheit und den Abschlusstest markiert ein kleiner Stempel 好 (lib/path/stamp.ts).
   // Oben der Kopf der Rolle: links und rechts Pfeile zur vorigen und nächsten Rolle (eine gesperrte trägt ein Schloss),
   // dazwischen Siegel, „Einheit N · Rolle N von 8“, Titel und Stand. Ein Tipp darauf
   // öffnet „Alle Rollen“: geschaffte liegen ganz offen mit Siegel, die laufende so weit offen, wie man darin ist,
   // gesperrte sind zusammengerollt. Beim Wechsel rollt sich die neue Rolle von links auf (der Stab fährt nach rechts).
   // Darunter das Fenster der gewählten Station mit einem Zeiger auf sie: Art, Titel, Lernziel, Teile, Start-Knopf. Es
   // hat immer dieselbe Höhe, damit die Rolle beim Antippen nicht springt. Ein Tipp auf eine Station wählt sie.
-  // Zurück im Pfad bewegt sich einmal, was seit dem letzten Besuch geschafft ist (lib/path-return.ts): Ring, Stempel,
+  // Zurück im Pfad bewegt sich einmal, was seit dem letzten Besuch geschafft ist (lib/path/path-return.ts): Ring, Stempel,
   // der Weg tuscht sich bis zum nächsten Knoten, und Momo springt hinüber. Ist eine Einheit neu geschafft, stempelt das
   // Siegel am Ende ihrer Rolle, sie rollt sich ein, und die nächste rollt sich auf.
   // Station ganz geschafft (Wunsch des Nutzers vom 6.12.2026, vorher sprang der Pfad gleich zur nächsten): Zurück im Pfad
@@ -41,8 +41,8 @@
   // „Springen“ führt zum Vorspringen „Zu Einheit N springen?“. Zwei Wege: ein freiwilliger Einstufungstest zu dem,
   // was man überspringt
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
-  // (lib/placement.ts).
-  // Meisterprüfung (lib/mastery.ts, Wunsch des Nutzers vom 6.12.2026): freiwillig, je Rolle eine, sobald ihr Test
+  // (lib/path/placement.ts).
+  // Meisterprüfung (lib/path/mastery.ts, Wunsch des Nutzers vom 6.12.2026): freiwillig, je Rolle eine, sobald ihr Test
   // geschafft ist. Sie steht bewusst nicht auf der Rolle und springt nach dem Test nicht auf, damit es mit der nächsten
   // Rolle weitergeht: Angeboten wird sie nur in „Alle Rollen“, als kleine Zeile „Meistern“ unter einer geschafften Rolle
   // (Momo erklärt sie dort einmal, Hinweis „meistern“). Gemeistert wird die Rolle farbig (Blau-Grün-Malerei statt
@@ -54,7 +54,7 @@
   // Nach dem UI-Prüfbericht (6.12.2026): Im Kopf stehen unter „x von n“ winzige Stationspunkte (zum Ausprobieren), was im
   // Bild der Rolle ist, kräftig. Das Aufrollen beim Wechsel von Hand dauert 0,7 s und lässt sich mit Tipp oder Taste
   // überspringen. Ist die gewählte Station aus dem Bild gewischt, holt ein Chip am Rand sie zurück. Tastatur: ← / →
-  // wählt die Station, Enter startet, Bild auf / Bild ab wechselt die Rolle. Im Querformat (pathMode in lib/roll.ts) läuft
+  // wählt die Station, Enter startet, Bild auf / Bild ab wechselt die Rolle. Im Querformat (pathMode in lib/path/roll.ts) läuft
   // die Rolle über die ganze Breite; mit genug Höhe wird das Fenster zweispaltig (rechts die Teile mit ihren neuen
   // Wörtern), mit wenig Höhe steht es als Karte rechts neben der Rolle. „Alle Rollen“ ist dort ein Raster aus 4 × 2.
   import { fade } from 'svelte/transition'
@@ -84,26 +84,26 @@
   } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { EXAM_MINUTES, examTasks } from '../lib/exam'
-  import { canMaster } from '../lib/mastery'
+  import { canMaster } from '../lib/path/mastery'
   import { isIconName, type IconName } from '../lib/icons'
   import { beginnerPhase, currentLevel, frontIndex, levelSummaries, momoIndex, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
-  import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/placement'
+  import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/path/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { dueSummary, tooMuchDue } from '../lib/memory'
-  import { displayPinyin } from '../lib/pinyin'
+  import { displayPinyin } from '../lib/pinyin/pinyin'
   import { go, route } from '../lib/router.svelte'
   import { greetDue, type MomoHintId } from '../lib/momo/hints'
   import { momo, queueMomo } from '../lib/momo/momo.svelte'
   import { app } from '../lib/state.svelte'
-  import { playSfx } from '../lib/audio.svelte'
+  import { playSfx } from '../lib/audio/audio.svelte'
   import { cuesOn, stampCue } from '../lib/cues'
-  import { rollSfx } from '../lib/sounds'
-  import { hasStamp, stampPose } from '../lib/stamp'
+  import { rollSfx } from '../lib/audio/sounds'
+  import { hasStamp, stampPose } from '../lib/path/stamp'
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
-  import { miniLandscape, rollLandscape } from '../lib/scenery'
-  import { centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/roll'
-  import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path-return'
+  import { miniLandscape, rollLandscape } from '../lib/path/scenery'
+  import { centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
+  import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
 
   const data = course.data!
 
@@ -141,7 +141,7 @@
   const sealed = $derived(unitsDone(data.steps, done))
   /** gemeisterte Einheiten (Meisterprüfung bestanden): ihre Rolle ist farbig */
   const mastered = $derived(new Set(progress.mastered.keys()))
-  /** jetziger Stand, für den Vergleich beim nächsten Besuch (lib/path-return.ts) */
+  /** jetziger Stand, für den Vergleich beim nächsten Besuch (lib/path/path-return.ts) */
   const snapshot = (): PathSnapshot => ({
     parts: new Map(data.steps.filter((s) => totalOf(s) > 1).map((s) => [s.id, partsOf(s)])),
     reached: new Set(reached),
@@ -400,7 +400,7 @@
   }
   function play(ms: number, step: (t: number) => void): Promise<void> {
     skipping = false
-    // Klang der Rolle (lib/sounds.ts, Seide); übersprungen: rasch ausblenden
+    // Klang der Rolle (lib/audio/sounds.ts, Seide); übersprungen: rasch ausblenden
     const sound = cuesOn() ? playSfx(rollSfx(ms / 1000)) : null
     return new Promise<void>((done) => {
       const t0 = performance.now()
@@ -1827,7 +1827,7 @@
     right: 0;
     background: linear-gradient(270deg, var(--bg), transparent);
   }
-  /* gesperrte Rolle: Schild im Himmel über den Stationen (die liegen tiefer, ROOM_ABOVE in lib/roll.ts) */
+  /* gesperrte Rolle: Schild im Himmel über den Stationen (die liegen tiefer, ROOM_ABOVE in lib/path/roll.ts) */
   .locktag {
     position: absolute;
     z-index: 4;
@@ -2027,7 +2027,7 @@
     opacity: 0.85;
   }
 
-  /* Gemeisterte Rolle (lib/mastery.ts): Blau-Grün-Malerei statt Tusche. Ferne Gipfel in Azurit, Hügel in Malachit,
+  /* Gemeisterte Rolle (lib/path/mastery.ts): Blau-Grün-Malerei statt Tusche. Ferne Gipfel in Azurit, Hügel in Malachit,
      Boden grünlicher Ocker, Dächer in Goldocker, Linien in dunklem Grün; Papier und Siegelrot bleiben */
   .mastered {
     --far: #c6dbe8;
@@ -2292,7 +2292,7 @@
   .paper.held :global(*)::after {
     animation-play-state: paused !important;
   }
-  /* gerade ganz geschafft (lib/path-return.ts): Der volle Ring hebt sich leicht und sinkt in einem Zug in den Knoten;
+  /* gerade ganz geschafft (lib/path/path-return.ts): Der volle Ring hebt sich leicht und sinkt in einem Zug in den Knoten;
      der füllt sich dabei von außen nach innen in der Farbe der Einheit, als liefe der Ring in ihn hinein, und federt beim
      Landen kurz nach */
   .close-ring {
@@ -2412,7 +2412,7 @@
     font-weight: 700;
     transform: translateY(-2px);
   }
-  /* bestandener Test: kleiner Stempel 好 oben rechts, je Knoten etwas anders (lib/stamp.ts) */
+  /* bestandener Test: kleiner Stempel 好 oben rechts, je Knoten etwas anders (lib/path/stamp.ts) */
   .stamp {
     position: absolute;
     right: -8px;
@@ -2857,7 +2857,7 @@
     display: none;
   }
 
-  /* ---------- Querformat (pathMode in lib/roll.ts) ---------- */
+  /* ---------- Querformat (pathMode in lib/path/roll.ts) ---------- */
   /* breit und hoch genug (iPad quer, PC): Die Rolle läuft über die ganze Breite neben der Navigation, Kopf und Fenster
      bleiben in der Mitte; das Fenster wird zweispaltig: links Art, Titel, Lernziel, rechts die Teile und der Knopf */
   .learn.wide {

@@ -20,8 +20,8 @@ import {
 } from '../content.ts'
 import { ruleSentences, ruleSources, type Learned } from '../grammar.ts'
 import { pickForReview, sentenceItem, SPEAK_FORM, wasShaky, weakestForm, type ItemId, type MemoryItem } from '../memory.ts'
-import { MASTERY_SIZE, MASTERY_WORDS } from '../mastery.ts'
-import { tasksPerUnit, type SkippedUnit } from '../placement.ts'
+import { MASTERY_SIZE, MASTERY_WORDS } from '../path/mastery.ts'
+import { tasksPerUnit, type SkippedUnit } from '../path/placement.ts'
 import { makeRng, shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import { compareGroups, type UsageIndex } from '../word-usage.ts'
@@ -60,7 +60,7 @@ export interface CourseIndex {
   wordOrder?: ReadonlyMap<string, number>
 }
 
-/** Welche Aufnahmen es gibt (lib/audio.svelte.ts) */
+/** Welche Aufnahmen es gibt (lib/audio/audio.svelte.ts) */
 export interface AudioCheck {
   word: (key: string) => boolean
   sentence: (s: Sentence) => boolean
@@ -426,7 +426,7 @@ export function planForGrammar(c: CourseIndex, id: string, learned: Learned, aud
 }
 
 /**
- * Meisterprüfung der Einheit `unitId` (lib/mastery.ts): Wörter und Sätze ihrer neuen Lektionen, jedes Mal eine andere
+ * Meisterprüfung der Einheit `unitId` (lib/path/mastery.ts): Wörter und Sätze ihrer neuen Lektionen, jedes Mal eine andere
  * Auswahl in anderer Reihenfolge (planMastery). Bekannt (Ablenker, Bausteine) ist alles bis zum Ende der Einheit,
  * Ablenker zuerst aus ihren Wörtern; Namen werden nie als Wort abgefragt. Gibt es die Einheit nicht: keine Übungen.
  */
@@ -450,7 +450,7 @@ export interface PlacementPlan {
 }
 
 /**
- * Einstufungstest vor einem Sprung im Pfad (lib/placement.ts, skippedUnits): je übersprungener Einheit tasksPerUnit
+ * Einstufungstest vor einem Sprung im Pfad (lib/path/placement.ts, skippedUnits): je übersprungener Einheit tasksPerUnit
  * Aufgaben aus ihren noch offenen Lektionen, etwa zur Hälfte Sätze (nur baubare; eigene Lern- und Übungssätze vor
  * wiederholten) und Wörter, zufällig gewählt; fehlt das eine, füllt das andere auf. Kein Wort und kein Satz zweimal.
  * Bekannt (Ablenker, Bausteine) ist alles bis zum Ende der letzten übersprungenen Lektion, Ablenker zuerst aus den

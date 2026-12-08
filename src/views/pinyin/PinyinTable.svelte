@@ -1,11 +1,11 @@
 <script lang="ts">
   // Reiter „Tabelle“ unter „Pinyin üben“ (#/pinyin/tabelle): alle Silben des Hochchinesischen, Anlaute als Spalten,
-  // Auslaute als Zeilen (lib/pinyin-table.ts). Die Tabelle scrollt in einem eigenen Feld in beide Richtungen, Kopfzeile
+  // Auslaute als Zeilen (lib/pinyin/pinyin-table.ts). Die Tabelle scrollt in einem eigenen Feld in beide Richtungen, Kopfzeile
   // und erste Spalte bleiben stehen. Antippen spielt die Silbe einmal, normal gesprochen (meist im gleichbleibenden
   // 1. Ton, plainSyllableKey); die vier Töne übt der Bereich „Töne“. Wunsch des Nutzers vom 30.11.2026: vier Töne je
   // Silbe waren hier zu viel. Silben ohne Aufnahme stehen blass.
-  import { audio, plainSyllable, preloadSyllables, playSyllable } from '../../lib/audio.svelte'
-  import { syllableAt, TABLE_FINALS, TABLE_INITIALS } from '../../lib/pinyin-table'
+  import { audio, plainSyllable, preloadSyllables, playSyllable } from '../../lib/audio/audio.svelte'
+  import { syllableAt, TABLE_FINALS, TABLE_INITIALS } from '../../lib/pinyin/pinyin-table'
 
   /** Anlautgruppen wie in den Etappen; jede zweite Gruppe leicht getönt */
   const GROUPS = [[''], ['b', 'p', 'm', 'f'], ['d', 't', 'n', 'l'], ['g', 'k', 'h'], ['j', 'q', 'x'], ['zh', 'ch', 'sh', 'r'], ['z', 'c', 's']]

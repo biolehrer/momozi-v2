@@ -4,8 +4,8 @@
   // Abschlusstest; zählt wie eine Wiederholung), die freie Wiederholung (#/wiederholen), eine Runde zu einer
   // Grammatikregel (#/grammatik/ueben?id=…, unter „Üben“ → Grammatik: ihre Sätze aus Bausteinen bauen, lib/grammar.ts;
   // zählt wie eine Wiederholung, ohne Sprechübungen) oder der Einstufungstest vor einem Sprung im Pfad
-  // (#/einstufung?ziel=Einheit, lib/placement.ts: Fehler kommen nicht noch einmal, keine Sprechübungen, am Ende die
-  // Wahl, wohin es geht) oder die Meisterprüfung einer Rolle (#/meistern?einheit=…, lib/mastery.ts: freiwillig nach dem
+  // (#/einstufung?ziel=Einheit, lib/path/placement.ts: Fehler kommen nicht noch einmal, keine Sprechübungen, am Ende die
+  // Wahl, wohin es geht) oder die Meisterprüfung einer Rolle (#/meistern?einheit=…, lib/path/mastery.ts: freiwillig nach dem
   // Test der Einheit, ohne Pinyin, Momo und Sprechübungen, jede Aufnahme höchstens zweimal, Fehler kommen nicht noch
   // einmal, mit dem vierten ist sie vorbei; vorher und nachher components/lesson/MasteryScreen.svelte) als Vollbild ohne
   // Tab-Leiste.
@@ -20,7 +20,7 @@
   // zwei Schreibübungen dazu (lib/lesson/writing.ts, in einem Lektionsteil eine): Wörter der Runde, die man schon einmal
   // geschrieben hat, solange „Zeichen schreiben im Lernpfad“ an ist. Sie zeigen die Abfrage „Schreiben“ aus „Zeichen
   // üben“ (Nochmal oder Gewusst) ohne eigene Rückmeldung; das Ergebnis geht in den Lernstand von „Zeichen üben“.
-  // „Gerade nicht hören“ im Zahnrad (lib/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
+  // „Gerade nicht hören“ im Zahnrad (lib/audio/hearing.svelte.ts) gilt nur für diese Runde: Statt jeder Hörübung kommt ihre
   // stille Fassung (withSilent in lib/lesson/plan.ts), auch die, die gerade dasteht, solange sie unbeantwortet ist.
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../components/Hanzi.svelte'
@@ -44,27 +44,27 @@
   import WordChoice from '../components/lesson/WordChoice.svelte'
   import UsageCompare from '../components/lesson/UsageCompare.svelte'
   import WordIntro from '../components/lesson/WordIntro.svelte'
-  import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio.svelte'
+  import { audio, canPlaySentence, hasWordAudio, playKey, playSentence, preloadKeys, preloadSentence, stopAudio } from '../lib/audio/audio.svelte'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
   import { insertKind, lessonRange, partCount, trainingLessons, type LessonKind } from '../lib/content'
-  import { autoplayOn, hearing } from '../lib/hearing.svelte'
+  import { autoplayOn, hearing } from '../lib/audio/hearing.svelte'
   import { dueOf, shownExercise, type Exercise } from '../lib/lesson/exercises'
   import { answer, currentEntry, dropPending, isFinished, noteSpoken, progressOf, startSession, type Session, type SessionEntry } from '../lib/lesson/session'
   import { sentenceItem, SPEAK_FORM, wordItem } from '../lib/memory'
   import { learnedContent, learnedUpTo, ruleSources } from '../lib/grammar'
   import { planForGrammar, planForLesson, planForMastery, planForPlacement, planForReview, planForTraining, type LessonRound } from '../lib/lesson/setup'
-  import { setListenLimit } from '../lib/listen-limit.svelte'
-  import { MASTERY_LISTENS, MASTERY_MAX_ERRORS, MASTERY_TYPING, masteryErrors, masteryFailed } from '../lib/mastery'
+  import { setListenLimit } from '../lib/audio/listen-limit.svelte'
+  import { MASTERY_LISTENS, MASTERY_MAX_ERRORS, MASTERY_TYPING, masteryErrors, masteryFailed } from '../lib/path/mastery'
   import { addSpeaking, speakable } from '../lib/lesson/speak'
   import { typedPinyin } from '../lib/lesson/ime'
   import { addTyping, sentenceTypeable, TYPE_FORMS, typeable, typingStage } from '../lib/lesson/typing'
   import { addWriting, WRITE_PER_PART, WRITE_PER_ROUND, writeable, writeNeed, writeSchedules, type WriteCardState } from '../lib/lesson/writing'
   import { lessonHints, type MomoHintId } from '../lib/momo/hints'
   import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
-  import { missedWords, showsPinyin, writePromptPinyin } from '../lib/pinyin-mode'
-  import { currentPinyin } from '../lib/pinyin-mode.svelte'
-  import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/placement'
+  import { missedWords, showsPinyin, writePromptPinyin } from '../lib/pinyin/pinyin-mode'
+  import { currentPinyin } from '../lib/pinyin/pinyin-mode.svelte'
+  import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/path/placement'
   import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishMastery, finishNode, finishPlacement, finishReview, jumpTo, partsDoneOf, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom } from '../lib/rng'
@@ -521,7 +521,7 @@
   }
 
   /**
-   * Pinyin in den Übungen nach der Pinyin-Stufe (lib/pinyin-mode.ts); ein Wort, das in dieser Runde falsch war, zeigt es
+   * Pinyin in den Übungen nach der Pinyin-Stufe (lib/pinyin/pinyin-mode.ts); ein Wort, das in dieser Runde falsch war, zeigt es
    * gleich wieder. Grammatikkarten erklären Neues und zeigen es außer bei „Aus“ überall.
    */
   const pinyin = $derived(isMastery ? false : currentPinyin(missedWords(session?.first ?? {})))

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { makeRng } from './rng.ts'
+import { makeRng } from '../rng.ts'
 import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, speakWords } from './tone-stages.ts'
 import { pairOptions } from './tone-pairs.ts'
 

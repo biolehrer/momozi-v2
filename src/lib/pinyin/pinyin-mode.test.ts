@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { MemoryItem } from './memory'
+import type { MemoryItem } from '../memory'
 import {
   AUTO_AFTER_LESSONS,
   autoStatus,

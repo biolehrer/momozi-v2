@@ -47,14 +47,14 @@ import {
 } from '../../src/lib/content.ts'
 import { isIconName } from '../../src/lib/icons.ts'
 import { INTERCHANGEABLE, sameMeaning, shortMeaning } from '../../src/lib/lesson/distractors.ts'
-import { splitNumeric } from '../../src/lib/pinyin.ts'
+import { splitNumeric } from '../../src/lib/pinyin/pinyin.ts'
 import { parseSpoken, plainHanzi, zhPunctuation } from '../../src/lib/sentence.ts'
 import { wordKey, type Word } from '../../src/lib/types.ts'
 import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
 import { checkParts } from './part-rules.ts'
 import { checkExamFile } from './exam-rules.ts'
-import { SYLLABLES } from '../../src/lib/syllables.ts'
+import { SYLLABLES } from '../../src/lib/pinyin/syllables.ts'
 
 export interface ContentFile {
   file: string

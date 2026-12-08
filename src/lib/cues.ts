@@ -1,12 +1,12 @@
 // Rückmeldung auf eine Antwort in Übungen (nicht im Abschlusstest, das verriete die Lösung): kurz vibrieren
-// (lib/haptics.ts) und ein kurzer, leiser Klang für richtig oder falsch (lib/sounds.ts). Der Klang hat einen
+// (lib/haptics.ts) und ein kurzer, leiser Klang für richtig oder falsch (lib/audio/sounds.ts). Der Klang hat einen
 // eigenen Schalter in den Optionen und spielt nur, wenn die Aussprache von selbst spielen darf („Aussprache automatisch
 // abspielen“ an, im Zahnrad nicht „Gerade nicht hören“). Spielt danach die Aussprache, wartet sie den Anschlag ab (`hold`).
 // Derselbe Schalter gilt für die Klänge der Schriftrolle im Lernpfad und den Stempel des Siegels.
-import { playSfx } from './audio.svelte'
+import { playSfx } from './audio/audio.svelte'
 import { haptic } from './haptics'
-import { autoplayOn } from './hearing.svelte'
-import { CUES, STAMP } from './sounds'
+import { autoplayOn } from './audio/hearing.svelte'
+import { CUES, STAMP } from './audio/sounds'
 import { app } from './state.svelte'
 
 /** Darf ein Klang spielen (richtig, falsch, Schriftrolle, Siegel)? */

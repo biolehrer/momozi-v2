@@ -40,15 +40,15 @@ import {
   withoutWriting,
   zeichenNodes,
 } from './content'
-import { sentenceAudioUrl } from './audio.svelte'
+import { sentenceAudioUrl } from './audio/audio.svelte'
 import { loadWordList } from './data'
 import { recapsOf, unitCounts, type UnitCount } from './recap'
 // Kreis mit state.svelte.ts (lädt den Kurs): `app` wird erst in den Gettern unten gelesen, nach dem Laden aller Module
 import { app } from './state.svelte'
 import type { CourseIndex } from './lesson/setup'
 import type { AusspracheFile } from './aussprache'
-import type { PinyinFile } from './pinyin-course'
-import type { ToneFile } from './tones'
+import type { PinyinFile } from './pinyin/pinyin-course'
+import type { ToneFile } from './tones/tones'
 import { wordKey, type Word, type WordListInfo } from './types'
 import { zhReader, type ZhReader } from './zh-text'
 import { introOrder, usageIndex, type UsageIndex, type WordUsageFile } from './word-usage'

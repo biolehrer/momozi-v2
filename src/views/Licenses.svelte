@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
-  import { audio, audioIndex, PROVISIONAL_BASE, provisionalIndex, variantIndex, type Voice } from '../lib/audio.svelte'
+  import { audio, audioIndex, PROVISIONAL_BASE, provisionalIndex, variantIndex, type Voice } from '../lib/audio/audio.svelte'
 
   let sources = $state<{ momoziCommit?: string; handedictDate?: string; imported?: string } | null>(null)
 

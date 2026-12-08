@@ -4,8 +4,8 @@
 // mit den gesprochenen Tönen von 一 und 不 (bú kè qi). Das Erhua-儿 (哪儿 nǎr) ist keine eigene Silbe und steht in der
 // Farbe der Silbe davor.
 // Reine Rechenlogik ohne Svelte-Zustand; angewendet in components/Hanzi.svelte, SentenceText.svelte und RichText.svelte.
-import { isErhua, splitNumeric, tonesOf, type Tone } from './pinyin.ts'
-import { SILENT } from './sentence.ts'
+import { isErhua, splitNumeric, tonesOf, type Tone } from '../pinyin/pinyin.ts'
+import { SILENT } from '../sentence.ts'
 
 /** Farbe je Silbe (Zahlenschreibweise, leer bei Satzzeichen): Ton 1–5, null für ungefärbt */
 export function syllableColors(syls: readonly string[]): Tone[] {

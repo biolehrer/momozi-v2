@@ -1,16 +1,16 @@
 <script lang="ts">
   // Reiter „Etappen“ unter „Töne“ (#/toene): kurzer Pfad in Etappen (content/toene.json, units) als Liste wie unter
   // „Pinyin“ (components/StagePath.svelte), unter jeder Etappe ihr Ziel. Antippen öffnet die Etappe (#/toene/etappe?id=…). Verwechselt
-  // jemand zwei Töne oft (lib/tone-confusions.ts), steht über dem Pfad ein Hinweis mit der gezielten Runde.
+  // jemand zwei Töne oft (lib/tones/tone-confusions.ts), steht über dem Pfad ein Hinweis mit der gezielten Runde.
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
   import StagePath from '../../components/StagePath.svelte'
   import { go } from '../../lib/router.svelte'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import ToneContour from '../../components/tones/ToneContour.svelte'
-  import { topConfusion } from '../../lib/tone-confusions'
-  import { loadToneConfusions, loadToneProgress, toneConfusions, toneProgress } from '../../lib/tone-progress.svelte'
-  import type { ToneUnit } from '../../lib/tone-stages'
+  import { topConfusion } from '../../lib/tones/tone-confusions'
+  import { loadToneConfusions, loadToneProgress, toneConfusions, toneProgress } from '../../lib/tones/tone-progress.svelte'
+  import type { ToneUnit } from '../../lib/tones/tone-stages'
   import { splitLead } from '../../lib/lead'
 
   let { units, paragraphs }: { units: ToneUnit[]; paragraphs: string[] } = $props()

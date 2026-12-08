@@ -1,21 +1,21 @@
-// Prüfregeln für den Bereich „Töne“ (content/toene.json, Typen: src/lib/tones.ts).
+// Prüfregeln für den Bereich „Töne“ (content/toene.json, Typen: src/lib/tones/tones.ts).
 // Alle Beispiele sind Wörter aus den geprüften HSK-Listen oder Zusatzwörtern, damit Pinyin und Aufnahme stimmen.
 // Beispiele für einen Ton haben genau diesen Ton, Wortpaare (contrasts) unterscheiden sich nur im Ton, und die Hörübung
 // nutzt nur einsilbige Wörter im 1. bis 4. Ton (der neutrale Ton lässt sich an einer einzelnen Silbe nicht hören).
 // Tonpaare (pairs): zweisilbige Wörter ohne schwankende Lesung (pairEligible), je Aufnahme ein Inhalts-Hash; Töne, die
 // eine Aufnahme nicht klar unterscheidet (near), dürfen der Übung nicht die Alternativen nehmen (enoughOptions). Ob die
 // Aufnahmen eindeutig sind, misst scripts/speech/tone-pairs.ts (braucht die Audiodatenbank, läuft nicht im CI).
-// Etappen (units, lib/tone-stages.ts): Jede zeigt Töne, Wortpaare, Tonänderungen oder Tonzeichen, die es in der Datei
+// Etappen (units, lib/tones/tone-stages.ts): Jede zeigt Töne, Wortpaare, Tonänderungen oder Tonzeichen, die es in der Datei
 // gibt, und übt sie in einer Runde, für die genug Wörter da sind. Zusammen kommen alle Töne und Tonänderungen vor, damit
 // der Pfad nichts auslässt, was die Übersicht erklärt. Kurze Texte wie unter „Pinyin üben“.
 // Nachsprechen (speak): Einsilber im 1. bis 4. Ton, je Aufnahme ein Inhalts-Hash; welche Aufnahmen der Ton-Check sicher
 // erkennt, misst scripts/speech/tone-speak.ts (braucht die Audiodatenbank, läuft nicht im CI).
 // Verwechslungen (confusions): je zwei Töne 1–4 mit einem kurzen Hinweis, alle sechs Paare, denn die gezielte Runde
 // kann jedes Paar treffen.
-import { enoughOptions, MIN_PATTERN_WORDS, pairEligible, pairTones, type PairTones } from '../../src/lib/tone-pairs.ts'
+import { enoughOptions, MIN_PATTERN_WORDS, pairEligible, pairTones, type PairTones } from '../../src/lib/tones/tone-pairs.ts'
 import { makeRng } from '../../src/lib/rng.ts'
-import { DRILL_KINDS, markRound, PAIR_POOLS, pairStagePool, speakWords, type PairPool, type ToneDrillKind } from '../../src/lib/tone-stages.ts'
-import { singleTone, syllablesOfKey, toneless, toneOfSyllable, type ToneNumber } from '../../src/lib/tones.ts'
+import { DRILL_KINDS, markRound, PAIR_POOLS, pairStagePool, speakWords, type PairPool, type ToneDrillKind } from '../../src/lib/tones/tone-stages.ts'
+import { singleTone, syllablesOfKey, toneless, toneOfSyllable, type ToneNumber } from '../../src/lib/tones/tones.ts'
 import type { Word } from '../../src/lib/types.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 

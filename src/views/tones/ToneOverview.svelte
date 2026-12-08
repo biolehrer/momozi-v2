@@ -10,7 +10,7 @@
   import ToneChange from '../../components/tones/ToneChange.svelte'
   import ToneContour from '../../components/tones/ToneContour.svelte'
   import WordChip from '../../components/tones/WordChip.svelte'
-  import { audio, preloadKeys } from '../../lib/audio.svelte'
+  import { audio, preloadKeys } from '../../lib/audio/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import { go } from '../../lib/router.svelte'
 

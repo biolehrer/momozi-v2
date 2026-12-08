@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { makeRng } from './rng.ts'
+import { makeRng } from '../rng.ts'
 import { confusionRound, noteAnswers, pairKey, parsePair, SHOW_AT, topConfusion } from './tone-confusions.ts'
 import { singleTone } from './tones.ts'
 

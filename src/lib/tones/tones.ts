@@ -1,11 +1,11 @@
 // Bereich „Töne“: die vier Töne und der neutrale Ton zum Anhören, Wortpaare, Tonänderungen und die Hörübung
-// (Einsilber; die Tonpaare mit zweisilbigen Wörtern rechnet lib/tone-pairs.ts).
+// (Einsilber; die Tonpaare mit zweisilbigen Wörtern rechnet lib/tones/tone-pairs.ts).
 // Inhalte in content/toene.json (Prüfung: scripts/content/tone-rules.ts). Reine Rechenlogik ohne Svelte-Zustand.
-import type { Reviewed } from './content.ts'
-import { splitNumeric } from './pinyin.ts'
+import type { Reviewed } from '../content.ts'
+import { splitNumeric } from '../pinyin/pinyin.ts'
 import type { TonePairWord } from './tone-pairs.ts'
 import type { ToneUnit } from './tone-stages.ts'
-import { shuffle, type Rng } from './rng.ts'
+import { shuffle, type Rng } from '../rng.ts'
 
 export type ToneNumber = 1 | 2 | 3 | 4 | 5
 
@@ -32,7 +32,7 @@ export interface ToneConfusion {
 
 /** Tonänderung mit Erklärung und Beispielwörtern, deren Aufnahme die Änderung mitspricht */
 export interface ToneRule {
-  /** für die Etappen unter „Töne“ (lib/tone-stages.ts) */
+  /** für die Etappen unter „Töne“ (lib/tones/tone-stages.ts) */
   id?: string
   title: string
   text: string
@@ -44,7 +44,7 @@ export interface ToneRule {
 export interface ToneFile {
   reviewed?: Reviewed
   intro: string[]
-  /** kurzer Pfad in Etappen (#/toene, lib/tone-stages.ts) */
+  /** kurzer Pfad in Etappen (#/toene, lib/tones/tone-stages.ts) */
   units?: ToneUnit[]
   tones: ToneInfo[]
   /** wo das Tonzeichen steht */
@@ -54,9 +54,9 @@ export interface ToneFile {
   rules: ToneRule[]
   /** einsilbige Wörter im 1. bis 4. Ton für die Hörübung */
   practice: string[]
-  /** zweisilbige Wörter für die Tonpaar-Übung mit ihren eindeutigen Aufnahmen (lib/tone-pairs.ts) */
+  /** zweisilbige Wörter für die Tonpaar-Übung mit ihren eindeutigen Aufnahmen (lib/tones/tone-pairs.ts) */
   pairs?: TonePairWord[]
-  /** je zwei Töne, die man leicht verwechselt, und woran man sie unterscheidet (gezielte Runde, lib/tone-confusions.ts) */
+  /** je zwei Töne, die man leicht verwechselt, und woran man sie unterscheidet (gezielte Runde, lib/tones/tone-confusions.ts) */
   confusions?: ToneConfusion[]
   /** Einsilber zum Nachsprechen mit Aufnahmen, die der Ton-Check sicher erkennt (scripts/speech/tone-speak.ts) */
   speak?: TonePairWord[]

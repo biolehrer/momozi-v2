@@ -10,7 +10,7 @@
   // Nachbarbereich, keine Bilder als Pfad (7.12.2026).
   import { onMount, tick, type Snippet } from 'svelte'
   import Icon from './Icon.svelte'
-  import { allStages, doneCount, nextStage, type PinyinProgress } from '../lib/pinyin-course'
+  import { allStages, doneCount, nextStage, type PinyinProgress } from '../lib/pinyin/pinyin-course'
   import { go } from '../lib/router.svelte'
 
   let {

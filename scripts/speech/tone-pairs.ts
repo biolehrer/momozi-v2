@@ -1,4 +1,4 @@
-// Tonpaare (Bereich „Töne“, Hörübung mit zweisilbigen Wörtern, src/lib/tone-pairs.ts): Welche Aufnahmen tragen ihre
+// Tonpaare (Bereich „Töne“, Hörübung mit zweisilbigen Wörtern, src/lib/tones/tone-pairs.ts): Welche Aufnahmen tragen ihre
 // Töne so deutlich, dass man sie im Hörtest sicher erkennen kann? Die KI-Stimmen sprechen manche Töne im Wort anders,
 // als sie sollen (der 2. und der 3. Ton am Wortende fast gleich, der halbe 3. Ton der Frauenstimme beginnt oben und
 // fällt wie ein 4., leichte Silben kaum kürzer); eine Übung damit würde falsches Hören einüben. Deshalb misst dieses
@@ -25,8 +25,8 @@ import path from 'node:path'
 import { trackPitch } from '../../src/lib/speech/pitch.ts'
 import { toneFeatures, TONES, type Tone } from '../../src/lib/speech/tone-check.ts'
 import { measureTwoSyllables } from '../../src/lib/speech/word-check.ts'
-import { audioHash, enoughOptions, pairEligible, pairTones, type NearTones, type PairAudio, type PairTones } from '../../src/lib/tone-pairs.ts'
-import type { ToneNumber } from '../../src/lib/tones.ts'
+import { audioHash, enoughOptions, pairEligible, pairTones, type NearTones, type PairAudio, type PairTones } from '../../src/lib/tones/tone-pairs.ts'
+import type { ToneNumber } from '../../src/lib/tones/tones.ts'
 import type { Word } from '../../src/lib/types.ts'
 import { readTonesFile, writeTonesFile } from './tones-file.ts'
 

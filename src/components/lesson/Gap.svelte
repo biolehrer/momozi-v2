@@ -9,7 +9,7 @@
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import type { Exercise } from '../../lib/lesson/exercises'
-  import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
+  import { showsPinyin, type PinyinShow } from '../../lib/pinyin/pinyin-mode'
 
   type Gap = Extract<Exercise, { kind: 'gap' }>
   let {

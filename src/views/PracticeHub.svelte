@@ -21,12 +21,12 @@
   import { go } from '../lib/router.svelte'
   import { SKILL_AREAS, weakestAreas } from '../lib/weak-areas'
   import { MediaQuery } from 'svelte/reactivity'
-  import { pathLine } from '../lib/pinyin-course'
+  import { pathLine } from '../lib/pinyin/pinyin-course'
   import type { Snippet } from 'svelte'
 
   type PathLine = ReturnType<typeof pathLine>
-  import { loadPinyinProgress, pinyinProgress } from '../lib/pinyin-progress.svelte'
-  import { loadToneProgress, toneProgress } from '../lib/tone-progress.svelte'
+  import { loadPinyinProgress, pinyinProgress } from '../lib/pinyin/pinyin-progress.svelte'
+  import { loadToneProgress, toneProgress } from '../lib/tones/tone-progress.svelte'
 
   const data = course.data!
 

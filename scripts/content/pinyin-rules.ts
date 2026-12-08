@@ -1,19 +1,19 @@
-// Prüfregeln für den Bereich „Pinyin üben“ (content/pinyin.json, Typen: src/lib/pinyin-course.ts).
-// Alle Silben, die erklingen oder zur Wahl stehen, sind gültige Silben der Silbentabelle (src/lib/pinyin-table.ts) im
+// Prüfregeln für den Bereich „Pinyin üben“ (content/pinyin.json, Typen: src/lib/pinyin/pinyin-course.ts).
+// Alle Silben, die erklingen oder zur Wahl stehen, sind gültige Silben der Silbentabelle (src/lib/pinyin/pinyin-table.ts) im
 // 1. bis 4. Ton, geschrieben wie im Index der Audiodatenbank („ba1“, „lv4“, „ju3“). Hörgruppen unterscheiden sich in
 // genau dem, was die Etappe übt: bei den Anlauten nur im Anlaut, bei den Auslauten nur im Auslaut, immer im selben Ton.
 // Falsche Schreibweisen in „Wie schreibt man das?“ dürfen keine gültigen Silben sein, sonst wäre die Antwort nicht
 // eindeutig. Die Laute der Anlaut- und Auslautgruppen decken alle Anlaute und Auslaute der Tabelle ab.
 // Die Texte bleiben knapp (Rückmeldung des Nutzers vom 30.11.2026: auf den ersten Blick zu viel Text): Die
 // Aussprachehilfe, die immer zu sehen ist, hat höchstens MAX_HINT Zeichen, Genaueres steht in `more` und erscheint erst
-// auf Antippen. Aussprachehilfen sind ausgezeichnet (src/lib/sound-hint.ts, Rückmeldung 6.12.2026: sonst unklar, was
+// auf Antippen. Aussprachehilfen sind ausgezeichnet (src/lib/pinyin/sound-hint.ts, Rückmeldung 6.12.2026: sonst unklar, was
 // Pinyin ist und was das deutsche Wort): Pinyin in { }, deutsche Vergleichswörter als „i[ch]“ mit dem gemeinten Laut in
 // [ ]. Pinyin-Laute ohne Auszeichnung meldet die Prüfung; Längen zählen den Text, wie er zu sehen ist.
 // Mundskizzen (`sketches`) gibt es nur, wo ein Bild gezeichnet ist (MOUTH_SKETCHES); jede steht in einer Etappe.
-import { allStages, MOUTH_SKETCHES, type PinyinFocus } from '../../src/lib/pinyin-course.ts'
-import { cellOf, isTableKey, splitSyllableKey, TABLE_FINALS, TABLE_INITIALS } from '../../src/lib/pinyin-table.ts'
-import { plainSoundHint, soundHintProblems } from '../../src/lib/sound-hint.ts'
-import { SYLLABLES } from '../../src/lib/syllables.ts'
+import { allStages, MOUTH_SKETCHES, type PinyinFocus } from '../../src/lib/pinyin/pinyin-course.ts'
+import { cellOf, isTableKey, splitSyllableKey, TABLE_FINALS, TABLE_INITIALS } from '../../src/lib/pinyin/pinyin-table.ts'
+import { plainSoundHint, soundHintProblems } from '../../src/lib/pinyin/sound-hint.ts'
+import { SYLLABLES } from '../../src/lib/pinyin/syllables.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
 const FIELDS = new Set(['reviewed', 'intro', 'sketches', 'units'])

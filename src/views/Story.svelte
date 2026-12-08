@@ -15,7 +15,7 @@
   // „Aussprache automatisch abspielen“ an ist und im Zahnrad nicht „Gerade nicht hören“ (gilt nur für dieses Gespräch).
   // Ein „Alles abspielen“ gibt es bewusst nicht: Das erste Lesen spielt das Gespräch ohnehin Zeile für Zeile im eigenen
   // Tempo vor. Geschichten bleiben ohne Vorlesen ganzer Zeilen (geübt wird das Lesen); nur eine Worthilfe spielt ihr
-  // Wort. Pinyin über den Zeichen nach der Pinyin-Stufe wie in den Übungen (lib/pinyin-mode.ts, umstellbar über das
+  // Wort. Pinyin über den Zeichen nach der Pinyin-Stufe wie in den Übungen (lib/pinyin/pinyin-mode.ts, umstellbar über das
   // Zahnrad). Beim Lesen keine Übersetzung ganzer Sätze: Antippen eines Wortes deckt erst sein fehlendes Pinyin auf,
   // dann seine Bedeutung, gesammelt unter dem Text (wordTap).
   // Bedeutungen gibt es höchstens drei je Text (WORD_HELPS, Zähler über dem Text); jede zählt als Fehler und bringt ihr
@@ -26,7 +26,7 @@
   // nachlesen (Antippen einer Zeile: erst fehlendes Pinyin, dann die Übersetzung, nextLineHelp).
   // Podcast (#/podcast?id=…, erst wenn jede Zeile eine Aufnahme hat): Hörtext für zwei Stimmen mit Aufgaben. Statt des
   // Texts steht ein Abspieler: ein Studio mit den Sprechern (um den Kopf, wer spricht, atmet ein Lichthof in seiner Farbe
-  // mit dem Pegel seiner Aufnahme, speechLevel und lib/voice-level.ts), darunter eine Zeitleiste mit einem Abschnitt je
+  // mit dem Pegel seiner Aufnahme, speechLevel und lib/audio/voice-level.ts), darunter eine Zeitleiste mit einem Abschnitt je
   // Satz in der Farbe des Sprechers (der laufende füllt sich, schon gehörte bleiben gefüllt; Antippen spielt ab diesem
   // Satz), Satz zurück, Anhören und Anhalten (Leertaste), Satz vor, und die Wahl „Am Stück“ oder „Satz für Satz“ (hält
   // nach jedem Satz an). Die Zeilen laufen am Stück mit Pausen wie im Gespräch (playLines); nach dem Anhalten beginnt der Satz, der
@@ -56,18 +56,18 @@
   import OptionMark from '../components/lesson/OptionMark.svelte'
   import Pairs from '../components/lesson/Pairs.svelte'
   import Person from '../components/momo/Person.svelte'
-  import { audio, playKey, playLines, playSentence, preloadSentence, sentenceAudioUrl, speechLevel, stopAudio } from '../lib/audio.svelte'
-  import { follow } from '../lib/voice-level'
+  import { audio, playKey, playLines, playSentence, preloadSentence, sentenceAudioUrl, speechLevel, stopAudio } from '../lib/audio/audio.svelte'
+  import { follow } from '../lib/audio/voice-level'
   import { unitHue } from '../lib/colors'
   import { course } from '../lib/course.svelte'
   import { answerCue } from '../lib/cues'
   import { haptic } from '../lib/haptics'
-  import { autoplayOn, hearing } from '../lib/hearing.svelte'
+  import { autoplayOn, hearing } from '../lib/audio/hearing.svelte'
   import { momoWants, queueMomo } from '../lib/momo/momo.svelte'
   import { isPerson } from '../lib/momo/people'
-  import { showsPinyin } from '../lib/pinyin-mode'
-  import { currentPinyin } from '../lib/pinyin-mode.svelte'
-  import { displayPinyin } from '../lib/pinyin'
+  import { showsPinyin } from '../lib/pinyin/pinyin-mode'
+  import { currentPinyin } from '../lib/pinyin/pinyin-mode.svelte'
+  import { displayPinyin } from '../lib/pinyin/pinyin'
   import { levelSummaries, unitJustDone, type UnitDone } from '../lib/progress'
   import { wordItem, type ItemId } from '../lib/memory'
   import { doneLessons, finishNode, progress } from '../lib/progress.svelte'

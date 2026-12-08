@@ -1,4 +1,4 @@
-// Klänge der App aus lib/sfx.ts, vom Nutzer am 6.12.2026 aus Hörproben gewählt (die alten Sinustöne klangen „billig, wie
+// Klänge der App aus lib/audio/sfx.ts, vom Nutzer am 6.12.2026 aus Hörproben gewählt (die alten Sinustöne klangen „billig, wie
 // ein Levelup in einem Spiel“): Holz für richtig und falsch, Seide beim Auf- und Einrollen der Schriftrolle, Gummistempel
 // fürs Siegel. Reine Daten. Lautstärke beim Rendern mit OfflineAudioContext gemessen: richtig und falsch rund −23,5 LUFS
 // (etwas leiser als die alten Töne; Wunsch vom 1.12.: 20–30 % leiser als die Stimme, die bei etwa −17 liegt), Rolle und
@@ -54,7 +54,7 @@ export const CUES: Record<'good' | 'bad', Sfx> = {
 
 // ——— Schriftrolle ———
 
-/** Geschwindigkeit der Rolle beim Auf- und Einrollen (Ableitung von easeInOut in lib/roll.ts), 0–1 */
+/** Geschwindigkeit der Rolle beim Auf- und Einrollen (Ableitung von easeInOut in lib/path/roll.ts), 0–1 */
 export function rollSpeed(t: number): number {
   const c = Math.min(1, Math.max(0, t))
   return c < 0.5 ? 4 * c * c : 4 * (1 - c) * (1 - c)

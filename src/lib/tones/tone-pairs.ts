@@ -10,10 +10,10 @@
 // Ton-Check der App als eindeutig misst, je Aufnahme (Inhalts-Hash im Dateinamen); Töne, die in einer Aufnahme fast so
 // gut passen wie der richtige (`near`), bietet die Übung bei diesem Wort nicht als Alternative an. Prüfung:
 // scripts/content/tone-rules.ts. Begründungen: docs/lerninhalte.md, Abschnitt „toene.json“.
-import { numSyllableToMarked } from './pinyin.ts'
-import { shuffle, type Rng } from './rng.ts'
+import { numSyllableToMarked } from '../pinyin/pinyin.ts'
+import { shuffle, type Rng } from '../rng.ts'
 import { syllablesOfKey, toneless, toneOfSyllable, type ToneNumber } from './tones.ts'
-import type { Word } from './types.ts'
+import type { Word } from '../types.ts'
 
 /** gesprochene Töne der beiden Silben (5 = neutraler Ton, nur auf der zweiten Silbe) */
 export type PairTones = readonly [ToneNumber, ToneNumber]

@@ -9,13 +9,13 @@
   //   #/toene             Lernen: kurzer Pfad in Etappen (Töne, Tonänderungen, Schreibweise)
   //   #/toene/uebersicht  alles auf einer Seite zum Nachschlagen, dazu die freien Hörübungen
   // Eine Etappe (#/toene/etappe?id=…) läuft im Vollbild (ToneStage.svelte), ihre Runde in der Hörübung
-  // (#/toene-ueben?etappe=…). Inhalte aus content/toene.json, Rechenlogik in lib/tone-stages.ts. Zwischen den Reitern
+  // (#/toene-ueben?etappe=…). Inhalte aus content/toene.json, Rechenlogik in lib/tones/tone-stages.ts. Zwischen den Reitern
   // wechselt man auch mit einem Wisch (lib/zeichen/swipe.ts, lib/zeichen/slide.ts).
   import { onDestroy } from 'svelte'
   import PinyinNav from '../../components/pinyin/PinyinNav.svelte'
   import { course } from '../../lib/course.svelte'
   import { route } from '../../lib/router.svelte'
-  import { loadToneProgress } from '../../lib/tone-progress.svelte'
+  import { loadToneProgress } from '../../lib/tones/tone-progress.svelte'
   import { sliding, switchTab } from '../../lib/zeichen/slide'
   import { EDGE, swipeTarget, tabIndex } from '../../lib/zeichen/swipe'
   import ToneOverview from './ToneOverview.svelte'

@@ -5,7 +5,7 @@
   // die Anrede am anderen Ende ergibt (lib/lesson/answer.ts). Satzzeichen stehen von selbst im Antwortfeld. Ist die
   // Antwort „auch richtig“, markiert das Antwortfeld, was anders steht als im Kurs, und die Rückmeldung (Lesson.svelte)
   // markiert dasselbe im Satz des Kurses (differingParts).
-  // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin-mode.ts).
+  // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin/pinyin-mode.ts).
   // Ein angetippter Baustein gleitet an seinen Platz im Antwortfeld und beim Zurücknehmen wieder in die Auswahl (FLIP,
   // 200 ms); die übrigen rücken weich nach. Im Antwortfeld lassen sich Bausteine ziehen: an eine andere Stelle
   // (eine Marke zeigt, wo sie landen, lib/lesson/reorder.ts) oder aus dem Feld heraus, dann sind sie wieder in der
@@ -15,9 +15,9 @@
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
-  import { audio, playKey, playSentence } from '../../lib/audio.svelte'
-  import { mayListen } from '../../lib/listen-limit.svelte'
-  import { autoplayOn, tapSounds } from '../../lib/hearing.svelte'
+  import { audio, playKey, playSentence } from '../../lib/audio/audio.svelte'
+  import { mayListen } from '../../lib/audio/listen-limit.svelte'
+  import { autoplayOn, tapSounds } from '../../lib/audio/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
@@ -25,7 +25,7 @@
   import type { Exercise } from '../../lib/lesson/exercises'
   import { dropIndex, moved } from '../../lib/lesson/reorder'
   import { isTimeOrder } from '../../lib/lesson/time-order'
-  import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
+  import { showsPinyin, type PinyinShow } from '../../lib/pinyin/pinyin-mode'
 
   type Build = Extract<Exercise, { kind: 'build' }>
   let {

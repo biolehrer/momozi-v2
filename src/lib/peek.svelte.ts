@@ -1,5 +1,5 @@
 // Kurz aufdecken: Antippen eines Wortes ohne Pinyin zeigt es für ein paar Sekunden (Pinyin-Stufe „Automatisch“ oder
-// „Aus“, lib/pinyin-mode.ts). Erneutes Antippen verlängert. Wer eine Peek-Instanz anlegt, räumt sie mit clear() ab.
+// „Aus“, lib/pinyin/pinyin-mode.ts). Erneutes Antippen verlängert. Wer eine Peek-Instanz anlegt, räumt sie mit clear() ab.
 
 /** so lange bleibt aufgedecktes Pinyin stehen */
 export const PEEK_MS = 3000

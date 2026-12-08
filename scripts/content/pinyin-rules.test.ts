@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { MOUTH_SKETCHES, sketchSlides } from '../../src/lib/pinyin-course'
+import { MOUTH_SKETCHES, sketchSlides } from '../../src/lib/pinyin/pinyin-course'
 import { checkPinyin } from './pinyin-rules'
 
 const TODAY = '2026-12-07'

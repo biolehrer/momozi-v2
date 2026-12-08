@@ -4,8 +4,8 @@
 // deshalb, nach einem Fehler kommt es zurück (in der laufenden Runde sofort), und bis die ersten Lektionen geschafft
 // sind (AUTO_AFTER_LESSONS), steht es überall. Vorstellungen neuer Wörter und die Lösung nach einer Antwort zeigen es
 // immer, Grammatikkarten in jeder Stufe außer „Aus“ (docs/lerninhalte.md, Abschnitt „Wie eine Lektion abläuft“).
-// Reine Rechenlogik ohne Svelte-Zustand; angewendet in lib/pinyin-mode.svelte.ts.
-import { isSecure, wordItem, type MemoryItem } from './memory.ts'
+// Reine Rechenlogik ohne Svelte-Zustand; angewendet in lib/pinyin/pinyin-mode.svelte.ts.
+import { isSecure, wordItem, type MemoryItem } from '../memory.ts'
 
 export type PinyinMode = 'immer' | 'automatisch' | 'aus'
 

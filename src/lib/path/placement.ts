@@ -5,8 +5,8 @@
 // Einheit, ohne Wiederholung nach Fehlern. Bestanden ab PLACEMENT_PASS; sonst empfiehlt er die erste Einheit, in der zu
 // viel fehlte, und man kann trotzdem springen.
 // Reine Rechenlogik ohne Svelte-Zustand (Ablauf: Path.svelte und Lesson.svelte, Speicher: progress.svelte.ts).
-import { isNodeStep, type PathLesson, type PathStep } from './content.ts'
-import type { ItemId } from './memory.ts'
+import { isNodeStep, type PathLesson, type PathStep } from '../content.ts'
+import type { ItemId } from '../memory.ts'
 
 /** Aufgaben im Einstufungstest höchstens (etwa 5 Minuten) */
 export const PLACEMENT_TASKS = 20

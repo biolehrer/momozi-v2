@@ -34,7 +34,7 @@ npm run import-words   # Wortlisten aus Momozì übernehmen
 | Ordner | Inhalt |
 | --- | --- |
 | `src/views/`, `src/components/` | Seiten und Bausteine der Oberfläche |
-| `src/lib/` | Lern- und Rechenlogik, möglichst ohne Svelte-Zustand, mit Tests daneben (`*.test.ts`) |
+| `src/lib/` | Lern- und Rechenlogik, möglichst ohne Svelte-Zustand, mit Tests daneben (`*.test.ts`); nach Bereichen in Ordnern wie `lesson/`, `path/` (Lernpfad), `tones/`, `pinyin/`, `zeichen/`, `audio/`, `speech/` und `sync/` |
 | `content/` | Lerninhalte als JSON: Lektionen, Sätze, Grammatik, Texte, Töne, Pinyin, Momos Hinweise |
 | `public/data/` | Wortlisten, Wörterbuch, Lautvorlagen der Sprechübung |
 | `scripts/` | Inhalts- und Datenschutzprüfung, Import der Wortlisten, Messskripte für Sprechen und Töne |
@@ -67,7 +67,7 @@ Jedes Wort steht mit seiner Lesung nur einmal da, in der niedrigsten Stufe und m
 
 ## Audio
 
-Die Aussprache liegt nicht in diesem Repo, sondern in der Audiodatenbank [momozi-audio](https://github.com/biolehrer/momozi-audio): eine `index.json` und je Wort und Satz eine Datei, die Männerstimme mit eigenem Index (`variants`). Die Adresse setzt `VITE_AUDIO_BASE`; das Format steht in `docs/lerninhalte.md`, der Typ `AudioIndex` in `src/lib/audio.svelte.ts`. Vorläufig nimmt die App Wörter ohne eigene Aufnahme aus Momozì (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab) und setzt Sätze ohne eigene Aufnahme aus Wort-Aufnahmen zusammen; beides ist in der App gekennzeichnet.
+Die Aussprache liegt nicht in diesem Repo, sondern in der Audiodatenbank [momozi-audio](https://github.com/biolehrer/momozi-audio): eine `index.json` und je Wort und Satz eine Datei, die Männerstimme mit eigenem Index (`variants`). Die Adresse setzt `VITE_AUDIO_BASE`; das Format steht in `docs/lerninhalte.md`, der Typ `AudioIndex` in `src/lib/audio/audio.svelte.ts`. Vorläufig nimmt die App Wörter ohne eigene Aufnahme aus Momozì (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab) und setzt Sätze ohne eigene Aufnahme aus Wort-Aufnahmen zusammen; beides ist in der App gekennzeichnet.
 
 Der Service Worker behält abgespielte Dateien, `src/lib/offline.svelte.ts` lädt die nächsten Lektionen im Hintergrund vor, und unter Optionen → Speicher lässt sich eine ganze Stufe für unterwegs laden oder der Speicher leeren.
 

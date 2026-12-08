@@ -16,7 +16,7 @@
 //
 // Stimme: Bietet die Datenbank eine Variante an (`variants`, bisher die Männerstimme „m“), spielt die App Wörter und,
 // sobald die Variante sie abdeckt, Lernsätze und die Silbentabelle in der gewählten Stimme (Einstellung `voice`,
-// lib/audio-voice.ts). Den Index der Variante lädt sie nur, wenn sie gewählt ist; was darin fehlt, spricht die
+// lib/audio/audio-voice.ts). Den Index der Variante lädt sie nur, wenn sie gewählt ist; was darin fehlt, spricht die
 // Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten die Stimmen ihrer Rollen.
 import { envelope, LEVEL_RATE, levelAt, type LevelTrack } from './voice-level'
 import { lineGap, loudness, speechSpan } from './dialogue-audio'
@@ -37,11 +37,11 @@ import {
   type VoiceVariant,
   type WordVoice,
 } from './audio-voice'
-import type { Sentence } from './content'
-import { syllableFilesFromWords } from './pinyin-course'
-import { plainSyllableKey, type SyllableQuality } from './pinyin-table'
-import { sentenceFileBytes, wordFileBytes, type OfflineFile } from './storage'
-import { CACHE } from './offline.svelte'
+import type { Sentence } from '../content'
+import { syllableFilesFromWords } from '../pinyin/pinyin-course'
+import { plainSyllableKey, type SyllableQuality } from '../pinyin/pinyin-table'
+import { sentenceFileBytes, wordFileBytes, type OfflineFile } from '../storage'
+import { CACHE } from '../offline.svelte'
 import { countListen } from './listen-limit.svelte'
 
 export const AUDIO_BASE: string = import.meta.env.VITE_AUDIO_BASE ?? 'https://biolehrer.github.io/momozi-audio/'
@@ -86,14 +86,14 @@ export interface AudioIndex {
   /** Satz-ID -> Datei */
   sentences?: Record<string, SentenceAudio>
   /**
-   * Silben der Pinyin-Tabelle mit Ton („ma1“, „lv3“, „ju2“; lib/pinyin-table.ts) -> Datei. Gibt es die Silbe schon als
+   * Silben der Pinyin-Tabelle mit Ton („ma1“, „lv3“, „ju2“; lib/pinyin/pinyin-table.ts) -> Datei. Gibt es die Silbe schon als
    * Einsilber, zeigt der Eintrag auf dessen Datei und nennt das Wort in `w`; sonst sagt `q`, wie sicher die Aufnahme
    * erkannt wurde.
    */
   syllables?: Record<string, SyllableAudio>
-  /** weitere Stimmen mit eigenem Index, etwa „m“ (Männerstimme; lib/audio-voice.ts) */
+  /** weitere Stimmen mit eigenem Index, etwa „m“ (Männerstimme; lib/audio/audio-voice.ts) */
   variants?: Record<string, VoiceVariant>
-  /** Hörprobe der Hauptstimme: ein kurzer Satz beim Umschalten der Stimme (lib/audio-voice.ts) */
+  /** Hörprobe der Hauptstimme: ein kurzer Satz beim Umschalten der Stimme (lib/audio/audio-voice.ts) */
   sample?: VoiceSample
 }
 
@@ -174,10 +174,10 @@ let raf = 0
 const buffers = new Map<string, Promise<AudioBuffer>>()
 const MAX_BUFFERS = 60
 const gains = new Map<string, number>()
-/** Satzaufnahmen: Bereich, in dem gesprochen wird, und Verstärkung nach Lautheit (lib/dialogue-audio.ts) */
+/** Satzaufnahmen: Bereich, in dem gesprochen wird, und Verstärkung nach Lautheit (lib/audio/dialogue-audio.ts) */
 const spans = new WeakMap<AudioBuffer, [number, number]>()
 const lineGains = new Map<string, number>()
-/** Pegel je Aufnahme für die Anzeige, wer spricht (lib/voice-level.ts); einmal berechnet, solange die Aufnahme lebt */
+/** Pegel je Aufnahme für die Anzeige, wer spricht (lib/audio/voice-level.ts); einmal berechnet, solange die Aufnahme lebt */
 const levels = new WeakMap<AudioBuffer, Float32Array>()
 /** beim Hörtext: die geplanten Zeilen mit ihrem Pegel, für speechLevel */
 let track: { c: AudioContext; lines: LevelTrack[] } | null = null
@@ -440,7 +440,7 @@ export const hasWordAudio = (key: string) => !!wordAudioUrl(key)
 /**
  * Datei eines Wortes in der Audiodatenbank (relativ zu AUDIO_BASE), wie wordAudioUrl in der gewählten Stimme oder mit
  * `main` in der Hauptstimme; ohne die vorläufige Aussprache. Für Übungen, die nur geprüfte Aufnahmen spielen
- * (Tonpaare, lib/tone-pairs.ts).
+ * (Tonpaare, lib/tones/tone-pairs.ts).
  */
 export function wordAudioFile(key: string, main = false): string | undefined {
   void audio.stamp
@@ -481,7 +481,7 @@ export function syllableAudioUrl(key: string): string | undefined {
 export const hasSyllableAudio = (key: string) => !!syllableAudioUrl(key)
 
 /**
- * Wie sicher die Aufnahme einer Silbe mit Ton ist (lib/pinyin-table.ts, SyllableQuality). Neu gebaute Silben ohne
+ * Wie sicher die Aufnahme einer Silbe mit Ton ist (lib/pinyin/pinyin-table.ts, SyllableQuality). Neu gebaute Silben ohne
  * Prüfangabe gelten als „Silbe erkannt“.
  */
 export function syllableQuality(key: string): SyllableQuality | undefined {
@@ -516,7 +516,7 @@ function sentenceFile(s: SentenceRef): SentenceAudio | undefined {
 
 /**
  * Wörter eines Satzes ohne eigene Aufnahme in der Hauptstimme zusammensetzen? Nein nur, wenn die gewählte Stimme alle
- * hat (composeInVariant, lib/audio-voice.ts).
+ * hat (composeInVariant, lib/audio/audio-voice.ts).
  */
 function composeMain(s: SentenceWithWords): boolean {
   return !composeInVariant(s, variantFor('words')?.words)
@@ -751,11 +751,11 @@ export function playSyllable(key: string) {
   return playOne(`p:${key}`, () => syllableAudioUrl(key))
 }
 
-/** Ende des letzten Klangs (richtig, falsch, lib/sfx.ts mit `hold`) auf der Uhr seines AudioContext: Die Aussprache danach wartet es ab */
+/** Ende des letzten Klangs (richtig, falsch, lib/audio/sfx.ts mit `hold`) auf der Uhr seines AudioContext: Die Aussprache danach wartet es ab */
 let cue: { c: AudioContext; end: number } | null = null
 
 /**
- * Klang der App (lib/sfx.ts: richtig, falsch, Schriftrolle, Siegel) sofort abspielen, unabhängig von der laufenden
+ * Klang der App (lib/audio/sfx.ts: richtig, falsch, Schriftrolle, Siegel) sofort abspielen, unabhängig von der laufenden
  * Aussprache (stopAudio hält ihn nicht an). Eine Aussprache danach beginnt erst nach `hold`, der leise Nachklang läuft
  * darunter aus. Wirkt nur aus einer Berührung heraus, wie alles hier. Gibt eine Handhabe zum raschen Ausblenden zurück.
  * `delay` (s): später beginnen, passend zu einer Bewegung (Siegel trifft auf).
@@ -803,7 +803,7 @@ const SAMPLE_WORD = '你好|ni3 hao3'
 
 /**
  * Hörprobe der gewählten Stimme (Optionen → Aussprache, beim Umschalten): ein kurzer Satz aus ihrem eigenen Index
- * (`sample`, lib/audio-voice.ts), solange er fehlt das Wort 你好 in dieser Stimme
+ * (`sample`, lib/audio/audio-voice.ts), solange er fehlt das Wort 你好 in dieser Stimme
  */
 export function playVoiceSample() {
   return playOne('probe', () => {

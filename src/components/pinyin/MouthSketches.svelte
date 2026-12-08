@@ -8,8 +8,8 @@
   // gedämpfte Farben, runde Formen, schmale Lippen; je Laut ein Bild, Luftstärke als Zahl der Pfeile, Zungenstellungen
   // deutlich verschieden.
   import SketchViewer from './SketchViewer.svelte'
-  import { sketchSlides, type MouthSketch } from '../../lib/pinyin-course'
-  import { plainSoundHint } from '../../lib/sound-hint'
+  import { sketchSlides, type MouthSketch } from '../../lib/pinyin/pinyin-course'
+  import { plainSoundHint } from '../../lib/pinyin/sound-hint'
 
   let { sketches, small = false, only }: { sketches: readonly MouthSketch[]; small?: boolean; only?: readonly string[] } = $props()
 

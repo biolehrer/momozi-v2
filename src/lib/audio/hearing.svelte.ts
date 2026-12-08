@@ -3,7 +3,7 @@
 // abspielen“ in den Optionen. Solange es an ist, zeigt die Lektion statt jeder Hörübung ihre stille Fassung
 // (withSilent in lib/lesson/plan.ts), und nichts spielt von selbst: nicht beim Erscheinen einer Übung, nicht nach der
 // Antwort und nicht beim Antippen von Bausteinen, Paaren und Wörtern. Die Lautsprecher-Tasten spielen weiter.
-import { app } from './state.svelte'
+import { app } from '../state.svelte'
 
 export const hearing = $state({ paused: false })
 

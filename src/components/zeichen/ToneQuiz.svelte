@@ -10,7 +10,7 @@
   import Pinyin from '../Pinyin.svelte'
   import { app } from '../../lib/state.svelte'
   import { consume, shortcut } from '../../lib/zeichen/keys'
-  import { alsoPinyin, markedSyllables, splitNumeric, tonesOf } from '../../lib/pinyin'
+  import { alsoPinyin, markedSyllables, splitNumeric, tonesOf } from '../../lib/pinyin/pinyin'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'

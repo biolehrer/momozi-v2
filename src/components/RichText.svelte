@@ -3,11 +3,11 @@
   // Mit `pinyin` und `reader` steht Pinyin über jedem Zeichen (Ruby, wie überall in der App über den Zeichen); woher es
   // kommt, steht in lib/zh-text.ts. Ein Wort bleibt dann auf einer Zeile. Pinyin in Klammern hinter einer Stelle steht dann schon über den Zeichen und
   // entfällt. Stellen ohne eindeutiges Pinyin bleiben ohne (die Inhaltsprüfung meldet sie).
-  // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tone-colors.ts), auch ohne Pinyin-Anzeige; das
+  // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tones/tone-colors.ts), auch ohne Pinyin-Anzeige; das
   // Pinyin bleibt grau.
-  import { numSyllableToMarked } from '../lib/pinyin'
+  import { numSyllableToMarked } from '../lib/pinyin/pinyin'
   import { app } from '../lib/state.svelte'
-  import { syllableColors, toneClass } from '../lib/tone-colors'
+  import { syllableColors, toneClass } from '../lib/tones/tone-colors'
   import { zhTextParts, type ZhReader } from '../lib/zh-text'
 
   let { text, reader, pinyin = false }: { text: string; reader?: ZhReader; pinyin?: boolean } = $props()

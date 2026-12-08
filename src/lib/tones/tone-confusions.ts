@@ -3,7 +3,7 @@
 // richtig erkannter Ton lässt alle Paare mit ihm etwas abklingen. Wird ein Paar auffällig (`SHOW_AT`), bietet die App
 // eine gezielte Runde nur mit diesen beiden Tönen an (#/toene-ueben?verwechslung=2-3). Nur Rechenlogik (Tests:
 // tone-confusions.test.ts); gespeichert wird in tone-progress.svelte.ts.
-import { shuffle, type Rng } from './rng.ts'
+import { shuffle, type Rng } from '../rng.ts'
 import { singleTone, type ToneNumber } from './tones.ts'
 
 /** Zählstand je Tonpaar, Schlüssel „2-3“ (kleinerer Ton zuerst) */

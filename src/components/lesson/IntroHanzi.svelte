@@ -18,7 +18,7 @@
   import type { WordPart } from '../../lib/content'
   import { fitInk, scaleBox, strokeInk, type Box } from '../../lib/ink-fit'
   import { REPLAY, charBudget, strokePace, type StrokePace } from '../../lib/stroke-pace'
-  import { coloredChars, toneClass } from '../../lib/tone-colors'
+  import { coloredChars, toneClass } from '../../lib/tones/tone-colors'
   import { loadStrokes } from '../../lib/zeichen/strokes'
 
   let {

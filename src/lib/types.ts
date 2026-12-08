@@ -1,8 +1,8 @@
 // mit Endung, damit auch Node (scripts/check-content.ts) die Datei direkt laden kann
-import { normalizeNumeric } from './pinyin.ts'
-import type { PinyinMode } from './pinyin-mode.ts'
+import { normalizeNumeric } from './pinyin/pinyin.ts'
+import type { PinyinMode } from './pinyin/pinyin-mode.ts'
 import type { TextSize } from './text-size.ts'
-import type { WordVoice } from './audio-voice.ts'
+import type { WordVoice } from './audio/audio-voice.ts'
 import type { KeyboardLayout } from './lesson/ime.ts'
 
 /**
@@ -56,14 +56,14 @@ export interface Settings {
   autoplay: boolean
   /**
    * Stimme der Aussprache: Frauenstimme (Hauptstimme der Audiodatenbank) oder Männerstimme, wenn die Datenbank sie
-   * anbietet (lib/audio-voice.ts). Gilt für Wörter, Lernsätze und die Silbentabelle, soweit die Datenbank sie in dieser
+   * anbietet (lib/audio/audio-voice.ts). Gilt für Wörter, Lernsätze und die Silbentabelle, soweit die Datenbank sie in dieser
    * Stimme hat; Zeilen in Gesprächen und Podcasts behalten die Stimmen ihrer Rollen.
    */
   voice: WordVoice
   /** Pinyin nach Ton einfärben */
   toneColors: boolean
   /**
-   * Pinyin über den Zeichen in Übungen, Geschichten und Gesprächen (lib/pinyin-mode.ts): immer, automatisch (nicht über
+   * Pinyin über den Zeichen in Übungen, Geschichten und Gesprächen (lib/pinyin/pinyin-mode.ts): immer, automatisch (nicht über
    * sicheren Wörtern) oder aus. Neue Wörter und die Lösung nach einer Antwort zeigen es immer.
    */
   pinyin: PinyinMode

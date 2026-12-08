@@ -5,7 +5,7 @@
 // alles erklären, gelernt wird im Bereich „Üben“).
 // Reine Rechenlogik ohne Svelte-Zustand.
 import type { Reviewed } from './content.ts'
-import { markSyllable, splitSyllableKey } from './pinyin-table.ts'
+import { markSyllable, splitSyllableKey } from './pinyin/pinyin-table.ts'
 
 /** ein Laut, der anders klingt als im Deutschen, mit einer Silbe zum Anhören */
 export interface AusspracheSound {

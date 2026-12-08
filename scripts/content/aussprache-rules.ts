@@ -4,10 +4,10 @@
 // ein Laut wird an einer Silbe vorgeführt, die ihn als Anlaut oder Auslaut hat. Die vier Töne stehen in Reihenfolge an
 // derselben Silbe, damit man nur den Ton hört, der sich ändert. Ob die Aufnahmen da sind, prüft die App beim Abspielen
 // (die Audiodatenbank liegt nicht im Repo); gewählt sind Silben mit Wortaufnahme oder erkanntem Ton.
-// Aussprachehilfen und Texte mit Pinyin sind ausgezeichnet (src/lib/sound-hint.ts): Pinyin in { }, deutsche
+// Aussprachehilfen und Texte mit Pinyin sind ausgezeichnet (src/lib/pinyin/sound-hint.ts): Pinyin in { }, deutsche
 // Vergleichswörter als „i[ch]“. Längen zählen den Text, wie er zu sehen ist.
-import { cellOf, isTableKey, splitSyllableKey } from '../../src/lib/pinyin-table.ts'
-import { plainSoundHint, soundHintProblems } from '../../src/lib/sound-hint.ts'
+import { cellOf, isTableKey, splitSyllableKey } from '../../src/lib/pinyin/pinyin-table.ts'
+import { plainSoundHint, soundHintProblems } from '../../src/lib/pinyin/sound-hint.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
 const FIELDS = new Set(['reviewed', 'title', 'summary', 'intro', 'sounds', 'toneIntro', 'tones', 'toneNote', 'tip'])
