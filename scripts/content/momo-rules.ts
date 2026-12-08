@@ -5,7 +5,7 @@
 // sind Wörter aus den HSK-Listen oder Zusatzwörtern, und Pinyin dahinter passt zu ihnen.
 import { MOMO_POSES } from '../../src/lib/momo/figure.ts'
 import { MOMO_HINTS, PLACEHOLDER, PLACEHOLDERS } from '../../src/lib/momo/hints.ts'
-import { displayPinyin } from '../../src/lib/pinyin/pinyin.ts'
+import { displayPinyin, markedSyllables } from '../../src/lib/pinyin/pinyin.ts'
 import type { Word } from '../../src/lib/types.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
@@ -34,7 +34,13 @@ const isObject = (v: unknown): v is Record<string, unknown> => !!v && typeof v =
 export function checkChinese(label: string, text: string, words: ReadonlyMap<string, Word>): Problems {
   const problems: Problems = []
   const readings = new Map<string, string[]>()
-  for (const w of words.values()) readings.set(w.s, [...(readings.get(w.s) ?? []), displayPinyin(w.n)])
+  /** Silbe für Silbe, Erhua angehängt: „yī diǎnr“ */
+  const spacedOf = new Map<string, string>()
+  for (const w of words.values()) {
+    const py = displayPinyin(w.n)
+    readings.set(w.s, [...(readings.get(w.s) ?? []), py])
+    spacedOf.set(py, markedSyllables(w.n).join(' ').replace(/ r$/, 'r'))
+  }
   for (const m of text.matchAll(/\p{Script=Han}+/gu)) {
     const run = m[0]
     const known = readings.get(run)
@@ -45,8 +51,9 @@ export function checkChinese(label: string, text: string, words: ReadonlyMap<str
     const after = text.slice((m.index ?? 0) + run.length).replace(/^\s+/, '')
     const next = after.match(/^[\p{L}\p{M}]+/u)?.[0] ?? ''
     if (!TONE_MARK.test(next)) continue
+    // zusammengeschrieben wie in der App (Lìnà) oder Silbe für Silbe (Lì nà)
     const fits = known.some((py) =>
-      [py, py.replace(/ /g, '')].some((form) => {
+      [py, py.replace(/’/g, ''), spacedOf.get(py) ?? py].some((form) => {
         const head = after.slice(0, form.length)
         return head.toLowerCase() === form.toLowerCase() && !/^[\p{L}\p{M}]/u.test(after.slice(form.length))
       }),

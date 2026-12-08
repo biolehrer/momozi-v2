@@ -100,14 +100,26 @@ export function markedSyllables(numeric: string): string[] {
   return splitNumeric(numeric).map((s) => (isErhua(s) ? 'r' : numSyllableToMarked(s)))
 }
 
-/** Anzeigeform: "ni3 hao3" -> "nǐ hǎo", Erhua wird angehängt ("yī diǎnr") */
+/**
+ * Silben eines Wortes zusammengeschrieben, wie in Wörterbüchern und nach den amtlichen Schreibregeln (GB/T 16159):
+ * ["lǎo", "shī"] -> "lǎoshī". Beginnt eine Silbe mitten im Wort mit a, o oder e, trennt ein Apostroph sie von der
+ * vorigen, sonst wäre die Grenze unklar: nǚ’ér, fāng’àn (nicht fān gàn).
+ */
+export function joinSyllables(syllables: readonly string[]): string {
+  return syllables.map((s, i) => (i && /^[aoe]/i.test(s.normalize('NFD')) ? '’' + s : s)).join('')
+}
+
+/**
+ * Anzeigeform eines Wortes: "lao3 shi1" -> "lǎoshī", Erhua wird angehängt ("yīdiǎnr"). Über den Zeichen eines Satzes
+ * steht das Pinyin dagegen Silbe für Silbe (markedSyllables).
+ */
 export function displayPinyin(numeric: string): string {
   const out: string[] = []
   for (const s of splitNumeric(numeric)) {
     if (isErhua(s) && out.length) out[out.length - 1] += 'r'
     else out.push(numSyllableToMarked(s))
   }
-  return out.join(' ')
+  return joinSyllables(out)
 }
 
 /** Hinweis auf weitere richtige Lesungen, z. B. "auch tài yang" (leer, wenn es keine gibt) */
