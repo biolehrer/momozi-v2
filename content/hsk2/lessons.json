@@ -6232,6 +6232,637 @@
           }
         }
       ]
+    },
+    {
+      "id": "h2-u08",
+      "title": "Frühling und Geburtstag",
+      "icon": "blossom",
+      "goal": "Du lernst, Menschen und Dinge genauer zu bezeichnen, Bewegungen zu beschreiben und Gegensätze auszudrücken.",
+      "lessons": [
+        {
+          "id": "h2-l28",
+          "title": "Eine Überraschung",
+          "goal": "Du kannst zum Geburtstag gratulieren, um Hilfe bitten und genauer sagen, wen oder was du meinst.",
+          "scene": "Xinyi und Haoran bereiten heimlich Lenas Geburtstag vor.",
+          "kind": "neu",
+          "words": [
+            "生日|sheng1 ri4",
+            "快乐|kuai4 le4",
+            "过|guo4",
+            "帮|bang1",
+            "帮忙|bang1 mang2"
+          ],
+          "extra": [
+            "蛋糕|dan4 gao1"
+          ],
+          "grammar": [
+            "h2-g63"
+          ],
+          "sentences": [
+            "h2-l28-s01",
+            "h2-l28-s02",
+            "h2-l28-s03",
+            "h2-l28-s04",
+            "h2-l28-s09",
+            "h2-l28-s10",
+            "h2-l28-s11",
+            "h2-l28-s12",
+            "h2-l28-s16",
+            "h2-l28-s17",
+            "h2-l28-s18",
+            "h2-l28-s19",
+            "h2-l28-s23",
+            "h2-l28-s24"
+          ],
+          "practice": [
+            "h2-l28-s05",
+            "h2-l28-s06",
+            "h2-l28-s07",
+            "h2-l28-s08",
+            "h2-l28-s13",
+            "h2-l28-s14",
+            "h2-l28-s15",
+            "h2-l28-s20",
+            "h2-l28-s21",
+            "h2-l28-s22",
+            "h2-l28-s25",
+            "h2-l28-s26",
+            "h2-l28-s27"
+          ],
+          "review": [
+            "h2-l27-s11",
+            "h2-l25-s21"
+          ],
+          "variants": [
+            "h2-l28-v01",
+            "h2-l28-v02",
+            "h2-l28-v03",
+            "h2-l28-v04",
+            "h2-l28-v05",
+            "h2-l28-v06"
+          ],
+          "write": [
+            "生日|sheng1 ri4",
+            "快乐|kuai4 le4",
+            "帮忙|bang1 mang2"
+          ],
+          "drills": [
+            {
+              "s": "h2-l28-s02",
+              "gap": 3,
+              "wrong": [
+                "送|song4",
+                "买|mai3"
+              ]
+            },
+            {
+              "s": "h2-l28-s16",
+              "gap": 4,
+              "wrong": [
+                "得|de5",
+                "地|de5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "生日|sheng1 ri4",
+                "快乐|kuai4 le4",
+                "过|guo4"
+              ],
+              "extra": [
+                "蛋糕|dan4 gao1"
+              ],
+              "sentences": [
+                "h2-l28-s01",
+                "h2-l28-s02",
+                "h2-l28-s03",
+                "h2-l28-s04"
+              ],
+              "practice": [
+                "h2-l28-s05",
+                "h2-l28-s06",
+                "h2-l28-s07",
+                "h2-l28-s08"
+              ]
+            },
+            {
+              "words": [
+                "帮|bang1",
+                "帮忙|bang1 mang2"
+              ],
+              "sentences": [
+                "h2-l28-s09",
+                "h2-l28-s10",
+                "h2-l28-s11",
+                "h2-l28-s12"
+              ],
+              "practice": [
+                "h2-l28-s13",
+                "h2-l28-s14",
+                "h2-l28-s15"
+              ],
+              "variants": [
+                "h2-l28-v01",
+                "h2-l28-v02"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g63"
+              ],
+              "sentences": [
+                "h2-l28-s16",
+                "h2-l28-s17",
+                "h2-l28-s18",
+                "h2-l28-s19"
+              ],
+              "practice": [
+                "h2-l28-s20",
+                "h2-l28-s21",
+                "h2-l28-s22"
+              ],
+              "variants": [
+                "h2-l28-v03",
+                "h2-l28-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l28-s23",
+                "h2-l28-s24"
+              ],
+              "practice": [
+                "h2-l28-s25",
+                "h2-l28-s26",
+                "h2-l28-s27"
+              ],
+              "review": [
+                "h2-l27-s11",
+                "h2-l25-s21"
+              ],
+              "variants": [
+                "h2-l28-v05",
+                "h2-l28-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr08",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Eine Überraschung“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l29",
+          "title": "Kommt herein!",
+          "goal": "Du kannst beschreiben, wie sich jemand bewegt: herein, hinauf, herüber und auf.",
+          "scene": "Bei Paul: Lena kommt herein, alle stehen auf und singen.",
+          "kind": "neu",
+          "words": [
+            "进|jin4",
+            "出|chu1",
+            "上来|shang4 lai2",
+            "上去|shang4 qu4",
+            "下来|xia4 lai2",
+            "下去|xia4 qu4",
+            "过来|guo4 lai2",
+            "过去|guo4 qu4",
+            "起来|qi3 lai2"
+          ],
+          "grammar": [
+            "h2-g64",
+            "h2-g65",
+            "h2-g66"
+          ],
+          "sentences": [
+            "h2-l29-s01",
+            "h2-l29-s02",
+            "h2-l29-s03",
+            "h2-l29-s04",
+            "h2-l29-s08",
+            "h2-l29-s09",
+            "h2-l29-s10",
+            "h2-l29-s11",
+            "h2-l29-s15",
+            "h2-l29-s16",
+            "h2-l29-s17",
+            "h2-l29-s18",
+            "h2-l29-s23",
+            "h2-l29-s24",
+            "h2-l29-s25",
+            "h2-l29-s28",
+            "h2-l29-s29"
+          ],
+          "practice": [
+            "h2-l29-s05",
+            "h2-l29-s06",
+            "h2-l29-s07",
+            "h2-l29-s12",
+            "h2-l29-s13",
+            "h2-l29-s14",
+            "h2-l29-s19",
+            "h2-l29-s20",
+            "h2-l29-s21",
+            "h2-l29-s22",
+            "h2-l29-s26",
+            "h2-l29-s27",
+            "h2-l29-s30",
+            "h2-l29-s31"
+          ],
+          "review": [
+            "h2-l28-s16",
+            "h2-l27-s26"
+          ],
+          "variants": [
+            "h2-l29-v01",
+            "h2-l29-v02",
+            "h2-l29-v03",
+            "h2-l29-v04",
+            "h2-l29-v05",
+            "h2-l29-v06",
+            "h2-l29-v07",
+            "h2-l29-v08"
+          ],
+          "write": [
+            "出|chu1",
+            "起来|qi3 lai2"
+          ],
+          "drills": [
+            {
+              "s": "h2-l29-s01",
+              "gap": 2,
+              "wrong": [
+                "得|de5",
+                "着|zhe5"
+              ]
+            },
+            {
+              "s": "h2-l29-s16",
+              "gap": 3,
+              "wrong": [
+                "的|de5",
+                "地|de5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "进|jin4",
+                "出|chu1"
+              ],
+              "grammar": [
+                "h2-g64"
+              ],
+              "sentences": [
+                "h2-l29-s01",
+                "h2-l29-s02",
+                "h2-l29-s03",
+                "h2-l29-s04"
+              ],
+              "practice": [
+                "h2-l29-s05",
+                "h2-l29-s06",
+                "h2-l29-s07"
+              ],
+              "variants": [
+                "h2-l29-v01",
+                "h2-l29-v02"
+              ]
+            },
+            {
+              "words": [
+                "上来|shang4 lai2",
+                "上去|shang4 qu4",
+                "下来|xia4 lai2",
+                "下去|xia4 qu4"
+              ],
+              "sentences": [
+                "h2-l29-s08",
+                "h2-l29-s09",
+                "h2-l29-s10",
+                "h2-l29-s11"
+              ],
+              "practice": [
+                "h2-l29-s12",
+                "h2-l29-s13",
+                "h2-l29-s14"
+              ],
+              "variants": [
+                "h2-l29-v03",
+                "h2-l29-v04"
+              ]
+            },
+            {
+              "words": [
+                "过来|guo4 lai2",
+                "过去|guo4 qu4",
+                "起来|qi3 lai2"
+              ],
+              "grammar": [
+                "h2-g65"
+              ],
+              "sentences": [
+                "h2-l29-s15",
+                "h2-l29-s16",
+                "h2-l29-s17",
+                "h2-l29-s18"
+              ],
+              "practice": [
+                "h2-l29-s19",
+                "h2-l29-s20",
+                "h2-l29-s21",
+                "h2-l29-s22"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g66"
+              ],
+              "sentences": [
+                "h2-l29-s23",
+                "h2-l29-s24",
+                "h2-l29-s25"
+              ],
+              "practice": [
+                "h2-l29-s26",
+                "h2-l29-s27"
+              ],
+              "variants": [
+                "h2-l29-v05",
+                "h2-l29-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l29-s28",
+                "h2-l29-s29"
+              ],
+              "practice": [
+                "h2-l29-s30",
+                "h2-l29-s31"
+              ],
+              "review": [
+                "h2-l28-s16",
+                "h2-l27-s26"
+              ],
+              "variants": [
+                "h2-l29-v07",
+                "h2-l29-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l30",
+          "title": "Frühling im Park",
+          "goal": "Du kannst sagen, was du hoffst, und Gegensätze ausdrücken: zwar …, aber ….",
+          "scene": "Ausflug in den Park: Es ist kühl, aber alle sind froh.",
+          "kind": "neu",
+          "words": [
+            "鸟|niao3",
+            "希望|xi1 wang4",
+            "虽然|sui1 ran2"
+          ],
+          "extra": [
+            "公园|gong1 yuan2",
+            "春天|chun1 tian1"
+          ],
+          "grammar": [
+            "h2-g67"
+          ],
+          "sentences": [
+            "h2-l30-s01",
+            "h2-l30-s02",
+            "h2-l30-s03",
+            "h2-l30-s04",
+            "h2-l30-s08",
+            "h2-l30-s09",
+            "h2-l30-s10",
+            "h2-l30-s11",
+            "h2-l30-s14",
+            "h2-l30-s15"
+          ],
+          "practice": [
+            "h2-l30-s05",
+            "h2-l30-s06",
+            "h2-l30-s07",
+            "h2-l30-s12",
+            "h2-l30-s13",
+            "h2-l30-s16",
+            "h2-l30-s17",
+            "h2-l30-s18"
+          ],
+          "review": [
+            "h2-l29-s16",
+            "h2-l28-s09"
+          ],
+          "variants": [
+            "h2-l30-v01",
+            "h2-l30-v02",
+            "h2-l30-v03",
+            "h2-l30-v04",
+            "h2-l30-v05"
+          ],
+          "write": [
+            "希望|xi1 wang4",
+            "鸟|niao3",
+            "虽然|sui1 ran2"
+          ],
+          "drills": [
+            {
+              "s": "h2-l30-s08",
+              "gap": 1,
+              "wrong": [
+                "因为|yin1 wei4",
+                "所以|suo3 yi3"
+              ]
+            },
+            {
+              "s": "h2-l30-s03",
+              "gap": 1,
+              "wrong": [
+                "让|rang4",
+                "给|gei3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "鸟|niao3",
+                "希望|xi1 wang4"
+              ],
+              "extra": [
+                "公园|gong1 yuan2",
+                "春天|chun1 tian1"
+              ],
+              "sentences": [
+                "h2-l30-s01",
+                "h2-l30-s02",
+                "h2-l30-s03",
+                "h2-l30-s04"
+              ],
+              "practice": [
+                "h2-l30-s05",
+                "h2-l30-s06",
+                "h2-l30-s07"
+              ],
+              "variants": [
+                "h2-l30-v01",
+                "h2-l30-v02"
+              ]
+            },
+            {
+              "words": [
+                "虽然|sui1 ran2"
+              ],
+              "grammar": [
+                "h2-g67"
+              ],
+              "sentences": [
+                "h2-l30-s08",
+                "h2-l30-s09",
+                "h2-l30-s10",
+                "h2-l30-s11"
+              ],
+              "practice": [
+                "h2-l30-s12",
+                "h2-l30-s13"
+              ],
+              "variants": [
+                "h2-l30-v03",
+                "h2-l30-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l30-s14",
+                "h2-l30-s15"
+              ],
+              "practice": [
+                "h2-l30-s16",
+                "h2-l30-s17",
+                "h2-l30-s18"
+              ],
+              "review": [
+                "h2-l29-s16",
+                "h2-l28-s09"
+              ],
+              "variants": [
+                "h2-l30-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-t08",
+          "title": "Test: Frühling und Geburtstag",
+          "goal": "Du zeigst, dass du gratulieren, Bewegungen beschreiben, Dinge genauer bezeichnen und Gegensätze ausdrücken kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h2-l28-s02",
+            "h2-l28-s03",
+            "h2-l28-s04",
+            "h2-l28-s09",
+            "h2-l28-s10",
+            "h2-l28-s16",
+            "h2-l28-s17",
+            "h2-l28-s23",
+            "h2-l29-s01",
+            "h2-l29-s02",
+            "h2-l29-s03",
+            "h2-l29-s08",
+            "h2-l29-s09",
+            "h2-l29-s15",
+            "h2-l29-s16",
+            "h2-l29-s18",
+            "h2-l29-s28",
+            "h2-l30-s01",
+            "h2-l30-s02",
+            "h2-l30-s03",
+            "h2-l30-s08",
+            "h2-l30-s09",
+            "h2-l30-s11",
+            "h2-l30-s14"
+          ],
+          "write": [
+            "生日|sheng1 ri4",
+            "快乐|kuai4 le4",
+            "帮忙|bang1 mang2",
+            "出|chu1",
+            "起来|qi3 lai2",
+            "希望|xi1 wang4",
+            "鸟|niao3",
+            "虽然|sui1 ran2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h2-l28-s02",
+                "h2-l28-s03",
+                "h2-l28-s04",
+                "h2-l28-s09",
+                "h2-l28-s10",
+                "h2-l28-s16",
+                "h2-l28-s17",
+                "h2-l28-s23"
+              ]
+            },
+            {
+              "review": [
+                "h2-l29-s01",
+                "h2-l29-s02",
+                "h2-l29-s03",
+                "h2-l29-s08",
+                "h2-l29-s09",
+                "h2-l29-s15",
+                "h2-l29-s16",
+                "h2-l29-s18"
+              ]
+            },
+            {
+              "review": [
+                "h2-l29-s28",
+                "h2-l30-s01",
+                "h2-l30-s02",
+                "h2-l30-s03",
+                "h2-l30-s08",
+                "h2-l30-s09",
+                "h2-l30-s11",
+                "h2-l30-s14"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
     }
   ]
 }
