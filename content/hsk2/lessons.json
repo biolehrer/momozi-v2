@@ -5908,6 +5908,16 @@
           }
         },
         {
+          "id": "h2-cv07",
+          "title": "An der Rezeption",
+          "goal": "Du spielst Lena und meldest deine Familie an der Hotelrezeption an.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l27",
           "title": "Auf der Großen Mauer",
           "goal": "Du kannst sagen, was du schon einmal gemacht hast und wie oft, und von früher erzählen.",
@@ -6106,6 +6116,26 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-pc07",
+          "title": "Noch nie im Ausland",
+          "goal": "Du hörst, wohin Xinyi und Haoran reisen wollen, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-st07",
+          "title": "Auf der Mauer",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"

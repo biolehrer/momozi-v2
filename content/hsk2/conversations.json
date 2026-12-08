@@ -2090,6 +2090,363 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-cv07",
+      "title": "An der Rezeption",
+      "scene": "Lenas Eltern und ihr Bruder sind gelandet. An der Hotelrezeption übersetzt Lena für sie.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiansheng": {
+          "name": "先生",
+          "de": "Rezeptionist",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv07-01",
+          "who": "xiansheng",
+          "zh": "您好！请问几位？",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "请问|qing3 wen4",
+            "几|ji3",
+            "位|wei4"
+          ],
+          "spoken": "nin2/hao3 ! qing3 wen4/ji3/wei4 ?",
+          "de": "Guten Tag! Wie viele Personen sind Sie?",
+          "lit": "Guten Tag! Darf ich fragen, wie viele Personen?",
+          "note": "位 ist das höfliche Zählwort für Personen. Für sich selbst und die eigene Familie nimmt man 个."
+        },
+        {
+          "id": "h2-cv07-02",
+          "who": "lena",
+          "zh": "三个人：我爸爸妈妈和我哥哥。",
+          "words": [
+            "三|san1",
+            "个|ge4",
+            "人|ren2",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "和|he2",
+            "我|wo3",
+            "哥哥|ge1 ge5"
+          ],
+          "spoken": "san1/ge5/ren2 : wo3/ba4 ba5/ma1 ma5/he2/wo3/ge1 ge5 .",
+          "de": "Drei Personen: meine Eltern und mein Bruder.",
+          "lit": "Drei Personen: mein Papa, meine Mama und mein großer Bruder.",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv07-02b",
+                "zh": "三个人。",
+                "words": [
+                  "三|san1",
+                  "个|ge4",
+                  "人|ren2"
+                ],
+                "spoken": "san1/ge5/ren2 .",
+                "de": "Drei Personen."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "两个人：我爸爸和我妈妈。",
+                "words": [
+                  "两|liang3",
+                  "个|ge4",
+                  "人|ren2",
+                  "我|wo3",
+                  "爸爸|ba4 ba5",
+                  "和|he2",
+                  "我|wo3",
+                  "妈妈|ma1 ma5"
+                ],
+                "spoken": "liang3/ge5/ren2 : wo3/ba4 ba5/he2/wo3/ma1 ma5 .",
+                "de": "Zwei: mein Vater und meine Mutter.",
+                "why": "Dein Bruder ist doch auch mitgekommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv07-03",
+          "who": "xiansheng",
+          "zh": "要几间房间？",
+          "words": [
+            "要|yao4",
+            "几|ji3",
+            "间|jian1",
+            "房间|fang2 jian1"
+          ],
+          "spoken": "yao4/ji3/jian1/fang2 jian1 ?",
+          "de": "Wie viele Zimmer brauchen Sie?",
+          "lit": "Wie viele Zimmer wollen Sie?"
+        },
+        {
+          "id": "h2-cv07-04",
+          "who": "lena",
+          "zh": "两间。我爸爸妈妈要一间，我哥哥要一间。",
+          "words": [
+            "两|liang3",
+            "间|jian1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "要|yao4",
+            "一|yi1",
+            "间|jian1",
+            "我|wo3",
+            "哥哥|ge1 ge5",
+            "要|yao4",
+            "一|yi1",
+            "间|jian1"
+          ],
+          "spoken": "liang3/jian1 . wo3/ba4 ba5/ma1 ma5/yao4/yi4/jian1 , wo3/ge1 ge5/yao4/yi4/jian1 .",
+          "de": "Zwei. Meine Eltern brauchen eins, mein Bruder eins.",
+          "lit": "Zwei Zimmer. Mein Papa und meine Mama wollen eins, mein großer Bruder will eins.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "两间。我爸爸妈妈要一间，我要一间。",
+                "words": [
+                  "两|liang3",
+                  "间|jian1",
+                  "我|wo3",
+                  "爸爸|ba4 ba5",
+                  "妈妈|ma1 ma5",
+                  "要|yao4",
+                  "一|yi1",
+                  "间|jian1",
+                  "我|wo3",
+                  "要|yao4",
+                  "一|yi1",
+                  "间|jian1"
+                ],
+                "spoken": "liang3/jian1 . wo3/ba4 ba5/ma1 ma5/yao4/yi4/jian1 , wo3/yao4/yi4/jian1 .",
+                "de": "Zwei. Meine Eltern brauchen eins, ich eins.",
+                "why": "Du wohnst in Peking und brauchst kein Hotelzimmer. Das zweite Zimmer ist für deinen Bruder."
+              },
+              {
+                "zh": "两个小时。",
+                "words": [
+                  "两|liang3",
+                  "个|ge4",
+                  "小时|xiao3 shi2"
+                ],
+                "spoken": "liang3/ge5/xiao3 shi2 .",
+                "de": "Zwei Stunden.",
+                "why": "Er fragt nach Zimmern, nicht nach der Zeit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv07-05",
+          "who": "xiansheng",
+          "zh": "你们是从哪儿来的？",
+          "words": [
+            "你们|ni3 men5",
+            "是|shi4",
+            "从|cong2",
+            "哪儿|na3 r5",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "ni3 men5/shi4/cong2/na3 r5/lai2/de5 ?",
+          "de": "Woher kommen Sie?",
+          "lit": "Woher sind Sie gekommen?"
+        },
+        {
+          "id": "h2-cv07-06",
+          "who": "lena",
+          "zh": "他们是从德国来的，今天下午到的。",
+          "words": [
+            "他们|ta1 men5",
+            "是|shi4",
+            "从|cong2",
+            "德国|de2 guo2",
+            "来|lai2",
+            "的|de5",
+            "今天|jin1 tian1",
+            "下午|xia4 wu3",
+            "到|dao4",
+            "的|de5"
+          ],
+          "spoken": "ta1 men5/shi4/cong2/de2 guo2/lai2/de5 , jin1 tian1/xia4 wu3/dao4/de5 .",
+          "de": "Sie kommen aus Deutschland und sind heute Nachmittag angekommen.",
+          "lit": "Sie sind aus Deutschland gekommen, heute Nachmittag angekommen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "他们是从美国来的，今天下午到的。",
+                "words": [
+                  "他们|ta1 men5",
+                  "是|shi4",
+                  "从|cong2",
+                  "美国|mei3 guo2",
+                  "来|lai2",
+                  "的|de5",
+                  "今天|jin1 tian1",
+                  "下午|xia4 wu3",
+                  "到|dao4",
+                  "的|de5"
+                ],
+                "spoken": "ta1 men5/shi4/cong2/mei3 guo2/lai2/de5 , jin1 tian1/xia4 wu3/dao4/de5 .",
+                "de": "Sie kommen aus den USA und sind heute Nachmittag angekommen.",
+                "why": "Deine Familie kommt aus Hamburg, also aus Deutschland."
+              },
+              {
+                "zh": "他们是坐飞机来的。",
+                "words": [
+                  "他们|ta1 men5",
+                  "是|shi4",
+                  "坐|zuo4",
+                  "飞机|fei1 ji1",
+                  "来|lai2",
+                  "的|de5"
+                ],
+                "spoken": "ta1 men5/shi4/zuo4/fei1 ji1/lai2/de5 .",
+                "de": "Sie sind mit dem Flugzeug gekommen.",
+                "why": "Er fragt, woher ihr kommt, nicht womit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv07-07",
+          "who": "xiansheng",
+          "zh": "好。我看一下他们的护照，好吗？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "看|kan4",
+            "一下|yi2 xia4",
+            "他们|ta1 men5",
+            "的|de5",
+            "护照|hu4 zhao4",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "hao3 . wo3/kan4/yi2 xia4/ta1 men5/de5/hu4 zhao4 , hao3/ma5 ?",
+          "de": "Gut. Darf ich kurz ihre Pässe sehen?",
+          "lit": "Gut. Ich sehe mir kurz ihre Pässe an, ja?"
+        },
+        {
+          "id": "h2-cv07-08",
+          "who": "lena",
+          "zh": "好，这是他们的护照。",
+          "words": [
+            "好|hao3",
+            "这|zhe4",
+            "是|shi4",
+            "他们|ta1 men5",
+            "的|de5",
+            "护照|hu4 zhao4"
+          ],
+          "spoken": "hao3 , zhe4/shi4/ta1 men5/de5/hu4 zhao4 .",
+          "de": "Gut, hier sind ihre Pässe.",
+          "lit": "Gut, das sind ihre Pässe.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，这是他们的机票。",
+                "words": [
+                  "好|hao3",
+                  "这|zhe4",
+                  "是|shi4",
+                  "他们|ta1 men5",
+                  "的|de5",
+                  "机票|ji1 piao4"
+                ],
+                "spoken": "hao3 , zhe4/shi4/ta1 men5/de5/ji1 piao4 .",
+                "de": "Gut, hier sind ihre Flugtickets.",
+                "why": "Er möchte die Pässe sehen, nicht die Flugtickets."
+              },
+              {
+                "zh": "他们没有护照。",
+                "words": [
+                  "他们|ta1 men5",
+                  "没有|mei2 you3",
+                  "护照|hu4 zhao4"
+                ],
+                "spoken": "ta1 men5/mei2 you3/hu4 zhao4 .",
+                "de": "Sie haben keine Pässe.",
+                "why": "Deine Familie ist aus Deutschland geflogen und hat ihre Pässe dabei."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Zimmer braucht Lenas Familie?",
+          "options": [
+            "zwei",
+            "drei",
+            "eins"
+          ],
+          "answer": 0,
+          "at": "h2-cv07-04"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv07-03",
+          "gap": 2,
+          "wrong": [
+            "位|wei4",
+            "条|tiao2"
+          ]
+        },
+        {
+          "q": "Woher kommt Lenas Familie?",
+          "options": [
+            "aus Deutschland",
+            "aus China",
+            "aus England"
+          ],
+          "answer": 0,
+          "at": "h2-cv07-06"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv07-01",
+            "h2-cv07-03",
+            "h2-cv07-05",
+            "h2-cv07-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv07-05",
+            "h2-cv07-06",
+            "h2-cv07-07"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "房间|fang2 jian1",
+            "护照|hu4 zhao4",
+            "德国|de2 guo2",
+            "下午|xia4 wu3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

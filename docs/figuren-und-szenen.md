@@ -205,6 +205,9 @@ Gleiche Regeln wie bei HSK 1. Die Texte stehen hinter der Lektion oder dem Train
 | Training nach „Wer ist wer?“ | Podcast „Neujahr bei Haoran“ | Zum Frühlingsfest war Haoran bei seiner Familie, diesmal auch der Freund seiner Schwester: groß, lacht gern. Die Mutter fragt nach Haorans Freundin, und er sagt „nächstes Jahr“, wie schon im letzten Jahr. |
 | Die Tür steht offen | Gespräch „Opa fragt“ | Am Neujahrsabend zeigt Xinyis Opa Lena den Fisch an der Tür und fragt, wann man in Deutschland Neujahr feiert. Er lobt ihr Chinesisch, Lena antwortet bescheiden. |
 | Alle sind fröhlich | Geschichte „Der Fisch bleibt“ | Xinyis Oma hat einen großen Fisch gekocht. Lena möchte ihn aufessen, doch Oma sagt lachend, den Fisch isst man nicht auf. Lena isst fröhlich ein Stück Fleisch. |
+| Im Hotel | Gespräch „An der Rezeption“ | Lenas Eltern und ihr Bruder sind gelandet. An der Hotelrezeption übersetzt Lena: drei Personen, zwei Zimmer, eins für die Eltern und eins für den Bruder; sie kommen aus Deutschland und sind am Nachmittag angekommen. |
+| Auf der Großen Mauer | Podcast „Noch nie im Ausland“ | Haoran war noch nie im Ausland, Xinyi einmal in Japan. Haoran schlägt eine Reise nach Hamburg vor, wo Lena zu Hause ist, und fragt nach Baozi. Hamburger schmecken ihm nicht so gut, und gekocht hat er noch nie. |
+| Auf der Großen Mauer | Geschichte „Auf der Mauer“ | Lenas Bruder ist zum ersten Mal in China. Auf der Mauer erzählt er aus Lenas Kindheit: Fisch und Gemüse mochte sie nicht, in China hat sie auch Fisch gegessen. Zwei Stunden reden sie, so lange warten die Eltern unten. |
 
 Was die HSK-2-Texte über die Figuren festlegen:
 
@@ -217,3 +220,4 @@ Was die HSK-2-Texte über die Figuren festlegen:
 - Haoran ist im Winter erkältet und hat jeden Abend um zehn Feierabend. Lena holt ihm Medizin aus der Apotheke und bringt ihm grünen Tee; er hätte lieber Kaffee.
 - Xinyi hat im Januar selbst Prüfungen und geht dann um zwölf schlafen. Haoran ging als Schüler um zwei schlafen. Xinyi war in der Oberstufe Klassenbeste; jetzt lässt sie Lena jeden Abend zehn Schriftzeichen schreiben.
 - Zum Frühlingsfest war der feste Freund von Haorans älterer Schwester bei Haorans Familie; er ist groß und lacht gern. Haorans Mutter fragt Haoran nach einer Freundin, und er sagt schon zum zweiten Mal „nächstes Jahr“. Xinyis Opa lobt Lenas Chinesisch.
+- Lenas Eltern und ihr Bruder besuchen Lena in Peking: Die Eltern teilen sich ein Hotelzimmer, der Bruder hat eins für sich; er ist zum ersten Mal in China. Als Kind mochte Lena keinen Fisch und kein Gemüse. Xinyi war einmal in Japan; Haoran war noch nie im Ausland und hat noch nie gekocht.

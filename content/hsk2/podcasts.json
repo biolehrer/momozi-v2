@@ -1723,6 +1723,274 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-pc07",
+      "title": "Noch nie im Ausland",
+      "scene": "Haoran war noch nie im Ausland, Xinyi einmal. Jetzt schmieden sie Reisepläne.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-pc07-01",
+          "who": "haoran",
+          "zh": "大家好！我是浩然。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/hao4 ran2 .",
+          "de": "Hallo zusammen! Ich bin Haoran."
+        },
+        {
+          "id": "h2-pc07-02",
+          "who": "xinyi",
+          "zh": "我是欣怡。浩然，你出过国吗？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "出|chu1|出国",
+            "过|guo5",
+            "国|guo2|出国",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/shi4/xin1 yi2 . hao4 ran2 , ni3/chu1/guo5/guo2/ma5 ?",
+          "de": "Ich bin Xinyi. Haoran, warst du schon mal im Ausland?"
+        },
+        {
+          "id": "h2-pc07-03",
+          "who": "haoran",
+          "zh": "没有，我没出过国。你呢？",
+          "words": [
+            "没有|mei2 you3",
+            "我|wo3",
+            "没|mei2",
+            "出|chu1|出国",
+            "过|guo5",
+            "国|guo2|出国",
+            "你|ni3",
+            "呢|ne5"
+          ],
+          "spoken": "mei2 you3 , wo3/mei2/chu1/guo5/guo2 . ni3/ne5 ?",
+          "de": "Nein, noch nie. Und du?",
+          "lit": "Nein, ich war noch nie im Ausland. Und du?"
+        },
+        {
+          "id": "h2-pc07-04",
+          "who": "xinyi",
+          "zh": "我去过一次日本。",
+          "words": [
+            "我|wo3",
+            "去|qu4",
+            "过|guo5",
+            "一|yi1",
+            "次|ci4",
+            "日本|ri4 ben3"
+          ],
+          "spoken": "wo3/qu4/guo5/yi2/ci4/ri4 ben3 .",
+          "de": "Ich war einmal in Japan.",
+          "lit": "Ich bin einmal nach Japan gegangen."
+        },
+        {
+          "id": "h2-pc07-05",
+          "who": "haoran",
+          "zh": "我们去汉堡旅游吧！丽娜的家在那儿。",
+          "words": [
+            "我们|wo3 men5",
+            "去|qu4",
+            "汉堡|han4 bao3",
+            "旅游|lv3 you2",
+            "吧|ba5",
+            "丽娜|li4 na4",
+            "的|de5",
+            "家|jia1",
+            "在|zai4",
+            "那儿|na4 r5"
+          ],
+          "spoken": "wo3 men5/qu4/han4 bao2/lv3 you2/ba5 ! li4 na4/de5/jia1/zai4/na4 r5 .",
+          "de": "Lass uns nach Hamburg reisen! Da ist Lena zu Hause.",
+          "lit": "Lass uns nach Hamburg reisen! Lenas Zuhause ist dort."
+        },
+        {
+          "id": "h2-pc07-06",
+          "who": "xinyi",
+          "zh": "好啊！你想在汉堡做什么？",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "你|ni3",
+            "想|xiang3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "做|zuo4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "hao3/a5 ! ni2/xiang3/zai4/han4 bao3/zuo4/shen2 me5 ?",
+          "de": "Gern! Was möchtest du in Hamburg machen?"
+        },
+        {
+          "id": "h2-pc07-07",
+          "who": "haoran",
+          "zh": "吃东西！汉堡有包子吗？",
+          "words": [
+            "吃|chi1",
+            "东西|dong1 xi5",
+            "汉堡|han4 bao3",
+            "有|you3",
+            "包子|bao1 zi5",
+            "吗|ma5"
+          ],
+          "spoken": "chi1/dong1 xi5 ! han4 bao2/you3/bao1 zi5/ma5 ?",
+          "de": "Essen! Gibt es in Hamburg Baozi?",
+          "lit": "Sachen essen! Hat Hamburg Baozi?"
+        },
+        {
+          "id": "h2-pc07-08",
+          "who": "xinyi",
+          "zh": "汉堡有汉堡！",
+          "words": [
+            "汉堡|han4 bao3",
+            "有|you3",
+            "汉堡|han4 bao3"
+          ],
+          "spoken": "han4 bao2/you3/han4 bao3 !",
+          "de": "In Hamburg gibt es Hamburger!",
+          "lit": "Hamburg hat Hamburger!",
+          "note": "汉堡 (Hànbǎo) ist der Name der Stadt Hamburg und zugleich das Wort für Hamburger."
+        },
+        {
+          "id": "h2-pc07-09",
+          "who": "haoran",
+          "zh": "汉堡没有包子好吃！",
+          "words": [
+            "汉堡|han4 bao3",
+            "没有|mei2 you3",
+            "包子|bao1 zi5",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "han4 bao3/mei2 you3/bao1 zi5/hao3 chi1 !",
+          "de": "Hamburger sind nicht so lecker wie Baozi!"
+        },
+        {
+          "id": "h2-pc07-10",
+          "who": "xinyi",
+          "zh": "你可以自己做包子！",
+          "words": [
+            "你|ni3",
+            "可以|ke3 yi3",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "ni2/ke2 yi3/zi4 ji3/zuo4/bao1 zi5 !",
+          "de": "Du kannst selbst Baozi machen!"
+        },
+        {
+          "id": "h2-pc07-11",
+          "who": "haoran",
+          "zh": "我没做过饭！",
+          "words": [
+            "我|wo3",
+            "没|mei2",
+            "做|zuo4",
+            "过|guo5",
+            "饭|fan4"
+          ],
+          "spoken": "wo3/mei2/zuo4/guo5/fan4 !",
+          "de": "Ich habe noch nie gekocht!"
+        },
+        {
+          "id": "h2-pc07-12",
+          "who": "xinyi",
+          "zh": "那你吃汉堡吧！谢谢大家，再见！",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "吃|chi1",
+            "汉堡|han4 bao3",
+            "吧|ba5",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "na4/ni3/chi1/han4 bao3/ba5 ! xie4 xie5/da4 jia1 , zai4 jian4 !",
+          "de": "Dann iss doch Hamburger! Danke euch, tschüss!",
+          "lit": "Dann iss Hamburger! Danke allen, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "War Haoran schon einmal im Ausland?",
+          "options": [
+            "Nein, noch nie.",
+            "Ja, einmal.",
+            "Ja, in Deutschland."
+          ],
+          "answer": 0,
+          "at": "h2-pc07-03"
+        },
+        {
+          "type": "who",
+          "line": "h2-pc07-04"
+        },
+        {
+          "type": "gap",
+          "line": "h2-pc07-04",
+          "gap": 2,
+          "wrong": [
+            "着|zhe5",
+            "得|de5"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-pc07-03",
+            "h2-pc07-04",
+            "h2-pc07-06",
+            "h2-pc07-09",
+            "h2-pc07-11"
+          ]
+        },
+        {
+          "q": "Was hält Haoran von Hamburgern?",
+          "options": [
+            "Baozi schmecken ihm besser.",
+            "Er isst sie jeden Tag.",
+            "Er macht sie selbst."
+          ],
+          "answer": 0,
+          "at": "h2-pc07-09"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-pc07-06",
+            "h2-pc07-07",
+            "h2-pc07-08"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

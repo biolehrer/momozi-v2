@@ -1002,6 +1002,186 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-st07",
+      "title": "Auf der Mauer",
+      "scene": "Lena zeigt ihrem Bruder die Große Mauer. Die Eltern bleiben unten.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st07-01",
+          "zh": "丽娜和哥哥在长城上走，爸爸妈妈在下面等。",
+          "words": [
+            "丽娜|li4 na4",
+            "和|he2",
+            "哥哥|ge1 ge5",
+            "在|zai4",
+            "长城|chang2 cheng2",
+            "上|shang4",
+            "走|zou3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "等|deng3"
+          ],
+          "spoken": "li4 na4/he2/ge1 ge5/zai4/chang2 cheng2/shang5/zou3 , ba4 ba5/ma1 ma5/zai4/xia4 mian5/deng3 .",
+          "de": "Lena und ihr Bruder laufen auf der Großen Mauer, die Eltern warten unten.",
+          "lit": "Lena und ihr großer Bruder gehen auf der Großen Mauer, Papa und Mama warten unten."
+        },
+        {
+          "id": "h2-st07-02",
+          "zh": "这是哥哥第一次来中国。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "哥哥|ge1 ge5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "来|lai2",
+            "中国|zhong1 guo2"
+          ],
+          "spoken": "zhe4/shi4/ge1 ge5/di4/yi1/ci4/lai2/zhong1 guo2 .",
+          "de": "Ihr Bruder ist zum ersten Mal in China.",
+          "lit": "Das ist das erste Mal, dass der große Bruder nach China kommt."
+        },
+        {
+          "id": "h2-st07-03",
+          "zh": "哥哥说了很多丽娜小时候的事情。",
+          "words": [
+            "哥哥|ge1 ge5",
+            "说|shuo1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "丽娜|li4 na4",
+            "小时候|xiao3 shi2 hou5",
+            "的|de5",
+            "事情|shi4 qing5"
+          ],
+          "spoken": "ge1 ge5/shuo1/le5/hen3/duo1/li4 na4/xiao3 shi2 hou5/de5/shi4 qing5 .",
+          "de": "Ihr Bruder erzählt viel aus Lenas Kindheit.",
+          "lit": "Der große Bruder hat viele Dinge aus Lenas Kindheit erzählt."
+        },
+        {
+          "id": "h2-st07-04",
+          "zh": "丽娜小时候不喜欢吃鱼，也不喜欢吃菜。",
+          "words": [
+            "丽娜|li4 na4",
+            "小时候|xiao3 shi2 hou5",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "鱼|yu2",
+            "也|ye3",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "菜|cai4"
+          ],
+          "spoken": "li4 na4/xiao3 shi2 hou5/bu4/xi3 huan5/chi1/yu2 , ye3/bu4/xi3 huan5/chi1/cai4 .",
+          "de": "Als Kind mochte Lena keinen Fisch und kein Gemüse.",
+          "lit": "Als Lena klein war, aß sie nicht gern Fisch und auch nicht gern Gemüse."
+        },
+        {
+          "id": "h2-st07-05",
+          "zh": "她在中国吃过很多东西，鱼也吃过！",
+          "words": [
+            "她|ta1",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "吃|chi1",
+            "过|guo5",
+            "很|hen3",
+            "多|duo1",
+            "东西|dong1 xi5",
+            "鱼|yu2",
+            "也|ye3",
+            "吃|chi1",
+            "过|guo5"
+          ],
+          "spoken": "ta1/zai4/zhong1 guo2/chi1/guo5/hen3/duo1/dong1 xi5 , yu2/ye3/chi1/guo5 !",
+          "de": "In China hat sie schon vieles gegessen, auch Fisch!",
+          "lit": "In China hat sie viele Sachen gegessen, Fisch hat sie auch gegessen!"
+        },
+        {
+          "id": "h2-st07-06",
+          "zh": "他们说了两个小时，爸爸妈妈在下面等了两个小时！",
+          "words": [
+            "他们|ta1 men5",
+            "说|shuo1",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "等|deng3",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "ta1 men5/shuo1/le5/liang3/ge5/xiao3 shi2 , ba4 ba5/ma1 ma5/zai4/xia4 mian5/deng3/le5/liang3/ge5/xiao3 shi2 !",
+          "de": "Sie reden zwei Stunden lang, und die Eltern warten unten zwei Stunden lang!",
+          "lit": "Sie haben zwei Stunden geredet, Papa und Mama haben unten zwei Stunden gewartet!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo warten Lenas Eltern?",
+          "options": [
+            "unten",
+            "oben auf der Mauer",
+            "im Hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was mochte Lena als Kind nicht?",
+          "options": [
+            "Fisch und Gemüse",
+            "Baozi",
+            "Nudeln"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st07-02",
+          "gap": 5,
+          "wrong": [
+            "过|guo5",
+            "着|zhe5"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st07-03",
+          "gap": 6,
+          "wrong": [
+            "时候|shi2 hou5",
+            "小时|xiao3 shi2"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "长城|chang2 cheng2",
+            "鱼|yu2",
+            "下面|xia4 mian4",
+            "哥哥|ge1 ge5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
