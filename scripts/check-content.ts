@@ -22,6 +22,7 @@ import { checkSoundTemplates } from './content/speech-rules.ts'
 import { checkStrokes } from './content/stroke-rules.ts'
 import { checkTones } from './content/tone-rules.ts'
 import { checkZeichenNodes } from './content/zeichen-rules.ts'
+import { Zerlegung } from './content/zerlegung.ts'
 import { zhReader } from '../src/lib/zh-text.ts'
 import { WordsWithForms } from '../src/lib/word-forms.ts'
 import {
@@ -110,16 +111,19 @@ const EXTRA = 'content/extra-words.json'
 /** Ausnahmen von der Grenze für Zusatzwörter je Lektion (nur mit Freigabe des Nutzers) */
 const EXTRA_EXCEPTIONS = 'scripts/content/extra-exceptions.json'
 
+/** Zerlegung der Zeichen in Bausteine (Make Me a Hanzi, neu laden mit `npm run import-zerlegung`) */
+const zerlegung = () => new Zerlegung(readJson<{ chars: Record<string, string> }>('scripts/content/data/zerlegung.json').chars)
+
 // Lernpfad (Datenmodell: src/lib/content.ts, Regeln: scripts/content/course-rules.ts), mit Geschichten, Gesprächen,
 // Podcasts und den Aufgaben des Abschlusstests im HSK-Format (scripts/content/exam-rules.ts)
 section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
   const levels = new Map<number, LevelFiles>()
   for (const f of files) {
-    const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar|stories|conversations|podcasts|exam)\.json$/)
+    const m = f.match(/^content\/hsk(\d+)\/(lessons|sentences|grammar|stories|conversations|podcasts|exam|bausteine)\.json$/)
     if (!m) continue
     const level = Number(m[1])
     const entry = levels.get(level) ?? { level }
-    entry[m[2] as 'lessons' | 'sentences' | 'grammar' | 'stories' | 'conversations' | 'podcasts' | 'exam'] = { file: f, data: readJson(f) }
+    entry[m[2] as Exclude<keyof LevelFiles, 'level'>] = { file: f, data: readJson(f) }
     levels.set(level, entry)
   }
   const extra = files.includes(EXTRA) ? { file: EXTRA, data: readJson(EXTRA) } : undefined
@@ -127,7 +131,7 @@ section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
     ? { file: EXTRA_EXCEPTIONS, data: readJson(EXTRA_EXCEPTIONS) }
     : undefined
   if (!levels.size && !extra) return { summary: 'noch keine Lerninhalte', problems: [] }
-  return checkCourse({ levels: [...levels.values()], extra, extraExceptions, hsk, readings, exceptions, today })
+  return checkCourse({ levels: [...levels.values()], extra, extraExceptions, hsk, readings, exceptions, today, zerlegung: zerlegung() })
 })
 
 // Wortstellung beim Satzbau (Regeln: scripts/content/order-rules.ts): Wo Zeitangabe und Subjekt die Plätze tauschen
@@ -306,7 +310,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|word-usage|recap)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|word-usage|recap|bausteine)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,

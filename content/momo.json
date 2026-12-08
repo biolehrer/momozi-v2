@@ -181,6 +181,17 @@
       ]
     },
     {
+      "id": "baustein",
+      "where": "Erstes Kennenlernen eines Zeichens mit Baustein (ab HSK 2), unter „Zeichen üben“ oder im Zeichen-Knoten, sobald das Zeichen dran ist; nach „schreiben“ und „zeichen“ im selben Auftritt, falls die noch nicht kamen. Die Zeile mit dem Baustein bleibt scharf.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Zeichen aus Bausteinen",
+          "text": "Viele Zeichen sind aus Bausteinen gebaut, die auch in anderen Zeichen stecken. Ein Baustein verrät oft etwas über die Bedeutung: Zeichen mit dem Baustein „Wasser“ haben häufig mit Wasser zu tun. Beim Zeichen steht, welchen Baustein es hat und in welchen Zeichen, die du schon kennst, er auch vorkommt. So merkst du dir neue Zeichen leichter."
+        }
+      ]
+    },
+    {
       "id": "zeichenueben",
       "where": "Erstes Öffnen von „Zeichen üben“ (Üben, Reiter „Schreiben“), sobald der Lernstand geladen ist. Nichts bleibt scharf.",
       "pose": "erklaert",

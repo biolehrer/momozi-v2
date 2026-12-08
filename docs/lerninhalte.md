@@ -17,6 +17,7 @@ Wie Lektionen, Sätze, Grammatik, Texte und Aussprache in Momozì 2 aufgebaut si
 | `content/hsk<N>/word-parts.json` | Zerlegung mehrsilbiger Wörter für die Karte „Neues Wort“ (你好 → 你 du + 好 gut) |
 | `content/hsk<N>/word-usage.json` | Gebrauch von Wörtern und Gruppen mit gleicher deutscher Bedeutung (对不起/不好意思) |
 | `content/hsk<N>/recap.json` | Abschluss jeder Einheit: Zeichen der Einheit und „Das kannst du jetzt“ |
+| `content/hsk<N>/bausteine.json` | Bausteine der Zeichen, die eine Einheit schreiben lässt (ab HSK 2) |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter) |
 | `content/toene.json` | Bereich „Töne“ unter „Üben“ |
 | `content/pinyin.json` | Bereich „Pinyin“ unter „Üben“ |
@@ -239,7 +240,7 @@ Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, v
 - `readGap`: am Satz `options` (6 Wortschlüssel, A–F), Aufgabe `{ "line": Zeile, "gap": Stelle des Lückenworts in words }`; die sechs Lückenwörter sind genau die sechs Wörter.
 - `readText`: Aufgabe `{ "text": [1 bis 2 Zeilen], "ask": Zeile (die Frage, in der App mit ★), "options": [3 Zeilen], "answer": … }`.
 - `hearTalk` (ab HSK 2): Aufgabe `{ "lines": [2 Zeilen zum Hören in verschiedenen Stimmen], "ask": Zeile zum Hören, die mit „问：“ beginnt, "options": [3 Zeilen], "answer": … }`.
-- `writePart` (ab HSK 2): am Satz `options` (6 Bausteine, je ein Zeichen, A–F), Aufgabe `{ "word": Wortschlüssel, "char": Stelle des halben Zeichens im Wort, "shown": der gezeigte Baustein, "place": wo der fehlende sitzt (left, right, top, bottom; Standard right), "answer": Stelle des fehlenden in options }`; die sechs `answer` sind verschieden. Das Zeichen hat man bis zum Test geschrieben (`write` der Lektionen). Ob gezeigter und fehlender Baustein das Zeichen wirklich ergeben, prüft die Inhaltsprüfung erst mit den Zerlegungsdaten der Zeichenbausteine; bis dahin von Hand prüfen.
+- `writePart` (ab HSK 2): am Satz `options` (6 Bausteine, je ein Zeichen, A–F), Aufgabe `{ "word": Wortschlüssel, "char": Stelle des halben Zeichens im Wort, "shown": der gezeigte Baustein, "place": wo der fehlende sitzt (left, right, top, bottom; Standard right), "answer": Stelle des fehlenden in options }`; die sechs `answer` sind verschieden. Das Zeichen hat man bis zum Test geschrieben (`write` der Lektionen). Laut Zerlegungsdaten (Abschnitt „Bausteine“) teilt sich das Zeichen auf oberster Ebene genau in gezeigten und fehlenden Baustein, links und rechts (⿰) oder oben und unten (⿱), der fehlende an der Stelle `place`.
 - `writeChar` (ab HSK 2): Aufgabe `{ "line": Zeile, "gap": Stelle des Worts in words, "char": Stelle des fehlenden Zeichens im Wort (Standard 0) }`. Das Zeichen hat man bis zum Test geschrieben.
 
 Wortschatz: nur Wörter, die bis zum Abschlusstest gelernt sind, dazu wie in der Prüfung Namen, Orte und Sprachen aus dem Zusatzwortschatz. Grammatik nur aus der Stufe.
@@ -566,7 +567,7 @@ Momo, das Maskottchen der App (ein kleiner Roter Panda), erklärt Neues genau da
 - `id`: einer der Hinweise der App (`MOMO_HINTS`), jeder genau einmal:
   - Lernpfad: `hallo` (allererstes Öffnen; Momo stellt sich vor und schickt Neulinge zum Knoten „Aussprache“), `rolle` (erstes Öffnen des Pfads: wischen, Station antippen, Siegel), `meistern` (sobald sich eine Rolle meistern lässt).
   - Lektionen und Texte: `grammatik` (erste Grammatikkarte), `lena` (Lena wird vorgestellt), `lesen` (erste Geschichte), `pinyin` (erstes fehlendes Pinyin bei „Automatisch“), `sprechen` (erste Sprechübung), `tippen` und `tippensatz` (erstes Wort bzw. erster Satz zum Tippen), `pruefung` (Startseite des Abschlusstests).
-  - Üben: `ueben` (erstes Öffnen des Tabs, sobald es etwas zu wiederholen gibt), `schreiben` und `zeichen` (erste Zeichenfläche, erster Zeichen-Knoten), `zeichenueben`, `bewerten` und `woerterbuch` (unter „Zeichen üben“), `pinyinpfad` und `toenepfad` (erstes Öffnen der beiden Bereiche).
+  - Üben: `ueben` (erstes Öffnen des Tabs, sobald es etwas zu wiederholen gibt), `schreiben` und `zeichen` (erste Zeichenfläche, erster Zeichen-Knoten), `baustein` (erstes Zeichen mit Baustein, ab HSK 2), `zeichenueben`, `bewerten` und `woerterbuch` (unter „Zeichen üben“), `pinyinpfad` und `toenepfad` (erstes Öffnen der beiden Bereiche).
 - `where`: wo und wann der Hinweis kommt, für die Durchsicht; erscheint nicht in der App.
 - `pose`: Haltung `sitzt`, `erklaert` oder `freut` (Zeichnung: `src/lib/momo/figure.ts`). `wave`: Momo winkt beim Landen. `word` (nur bei `lena`): das Wort, bei dessen Vorstellung Momo kommt.
 - `pages`: eine oder zwei Seiten, ein Tipp blättert weiter. Die erste hat eine Überschrift `title` (höchstens 40 Zeichen); jeder `text` hat höchstens 420 Zeichen, damit die Sprechblase auf dem Handy Platz hat. Eine Seite kann eine eigene `pose` haben.
@@ -590,6 +591,7 @@ Ein Hinweis kommt bei seinem ersten Anlass, nie zwei auf einmal und nie mitten i
 | Zerlegung | `parts-rules.ts` | `word-parts.json` |
 | Gebrauch und Wortgruppen | `usage-rules.ts` | `word-usage.json` |
 | Abschluss der Einheiten | `recap-rules.ts` | `recap.json` |
+| Lernpfad (Bausteine) | `baustein-rules.ts`, `zerlegung.ts` | `bausteine.json` |
 | Töne, Pinyin, Aussprache | `tone-rules.ts`, `pinyin-rules.ts`, `aussprache-rules.ts` | `toene.json`, `pinyin.json`, `aussprache.json` |
 | Momos Hinweise | `momo-rules.ts` | `momo.json` |
 | Lautvorlagen | `speech-rules.ts` | `public/data/speech/silben.json` für die Sprechübung |
@@ -720,6 +722,19 @@ Vorläufige Aussprache: Wörter ohne eigene Aufnahme nimmt die App aus Momozì (
 Zeichen lernt man in derselben App: im Lernpfad (Zeichen-Knoten und Schreibübungen in den Runden) und unter „Zeichen üben“ im Tab „Üben“.
 
 **Welche Zeichen der Pfad schreiben lässt** (`write` in `lessons.json`). Maßstab ist das offizielle Verzeichnis der Zeichen, die man von Hand schreiben können soll (手写汉字表 im HSK-Prüfungsplan von 2025, als Tabelle in der offenen Datensammlung github.com/ofou/hsk). Für HSK 1 verlangt es noch keine, für HSK 2 sind es 100 Zeichen. Der HSK-1-Pfad lässt alle 94 davon schreiben, die in HSK-1-Wörtern vorkommen (比, 过, 为, 长 kommen erst in HSK 2; 打 und 地 stehen in HSK 1 nur in Wörtern mit weiteren Zeichen), jedes mindestens einmal und nur in Wörtern, deren Zeichen alle auf dem Verzeichnis stehen. Jede Einheit schreibt etwa gleich viel (neun bis zehn Wörter): in den ersten Einheiten die häufigsten Zeichen, die anderen später, oft in einem Wort, in dem ein schon geschriebenes Zeichen wiederkommt (中 → 中午, 汉 → 汉语) und das in den Sätzen der Lektion vorkommt. Ein Wort darf also deutlich später geschrieben werden, als es eingeführt wird. In HSK 2 sind vom Verzeichnis nur 比, 长, 为, 过, 打 und 地 offen; das Verzeichnis für HSK 3 hilft dort nicht, denn keines seiner 150 Zeichen steckt in einem HSK-2-Wort. HSK 2 lässt darum diese sechs und rund 70 häufige Zeichen der Stufe schreiben, nach gemeinsamen Bausteinen geordnet (etwa 10 Wörter je Einheit wie in HSK 1).
+
+**Bausteine** (`content/hsk<N>/bausteine.json`, ab HSK 2, Typ `BausteinFile` in `src/lib/content.ts`). Ein Baustein ist ein sichtbarer Teil, den mehrere Zeichen teilen, mit seiner Bedeutung; nicht immer das Wörterbuch-Radikal. Jede Einheit führt bis zu drei ein, jeden mit zwei bis fünf Zeichen. Lernt man ein Zeichen aus `chars` kennen (Karte „Neues Wort“, im Zeichen-Knoten und unter „Zeichen üben“), steht der Baustein mit Bedeutung und den schon bekannten Zeichen aus `known` darüber; beim ersten Mal erklärt Momo, was ein Baustein ist (Hinweis `baustein`).
+
+```json
+{ "level": 2, "reviewed": { "by": "Claude", "date": "2026-12-08" },
+  "bausteine": [
+    { "part": "辶", "de": "Bewegung", "unit": "h2-u01", "chars": ["近", "远", "进"], "known": ["这", "还"] } ] }
+```
+
+- `part`: ein Zeichen, wie der Baustein im Zeichen aussieht (辶, 氵, ⻊), je Stufe einmal. `de`: kurze deutsche Bedeutung (höchstens 24 Zeichen).
+- `unit`: Einheit der Stufe, höchstens drei Bausteine je Einheit. `chars`: Zeichen, die die Einheit schreiben lässt (`write` ihrer Lektionen). `known`: Zeichen, die schon vor der Einheit geschrieben wurden.
+- Jedes Zeichen in `chars` und `known` enthält den Baustein laut den Zerlegungsdaten, auf irgendeiner Ebene (茶 enthält 木).
+- Zerlegungsdaten: `scripts/content/data/zerlegung.json`, die Zerlegungen (Ideographic Description Sequences) aus Make Me a Hanzi für alle Zeichen der HSK-Listen 1–6 und ihre Bausteine, neu erzeugt mit `npm run import-zerlegung -- <Pfad zu dictionary.txt>`. Lizenz LGPL-3.0 oder später (`zerlegung.LICENSE.md` daneben); die Daten dienen nur der Prüfung und kommen nicht in die App.
 
 **Zeichen-Knoten im Lernpfad** (`#/zeichen/pfad?id=…`, `planPathRound` und `orderPathRound` in `src/lib/zeichen/`): die paar Wörter des Knotens mit Schwerpunkt Schreiben. Ein neues Wort lernt man kennen (Strichfolge ansehen und nachzeichnen) und schreibt es aus dem Kopf; nur nach einem Fehler kommt es eine Gruppe später ein zweites Mal. Pinyin, Töne und Bedeutung fragt der Knoten nicht ab. Bewertet wird nur mit „Nochmal“ und „Gewusst“, damit der Lernpfad einfach bleibt. Die Bewertungen gehen in den Lernstand von „Zeichen üben“.
 
