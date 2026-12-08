@@ -1916,6 +1916,217 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-g57",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 123",
+      "title": "Wie lange? 等了两个小时",
+      "summary": "Wie lange etwas dauert, steht im Chinesischen nach dem Verb: 我等了两个小时 „Ich habe zwei Stunden gewartet“.",
+      "explain": [
+        "Verb + 了 + Dauer: 他们飞了九个多小时。 Sie sind über neun Stunden geflogen. Gefragt wird mit 多长时间: 你等了多长时间？ Wie lange hast du gewartet?",
+        "Ein Ding als Objekt steht hinter der Dauer: 哥哥在柏林学了两年汉语。 Mein Bruder hat in Berlin zwei Jahre Chinesisch gelernt. Eine Person steht davor: 我等了他们两个小时. Zwischen Dauer und Ding kann auch 的 stehen: 他学了两年的汉语。",
+        "Steht 了 auch am Satzende, dauert es noch an: 我已经等了两个多小时了。 Ich warte schon seit über zwei Stunden.",
+        "Ohne 了 für Geplantes und Gewohntes: 他们在北京玩两周。 Sie machen zwei Wochen Urlaub in Peking."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 了 + Dauer (+ Ding)",
+          "de": "hat … lang …"
+        },
+        {
+          "form": "Verb + 了 + Dauer + 了",
+          "de": "schon seit …"
+        },
+        {
+          "form": "多长时间？",
+          "de": "wie lange?"
+        }
+      ],
+      "examples": [
+        "h2-l25-s08",
+        "h2-l25-s09",
+        "h2-l25-s10"
+      ],
+      "pitfalls": [
+        "Die Dauer steht nach dem Verb, nicht davor wie im Deutschen: 我等了两个小时, nicht 我两个小时等了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g58",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 141, 89",
+      "title": "Sobald: 一 … 就 …",
+      "summary": "一 … 就 … verbindet zwei Handlungen: Sobald das eine geschieht, folgt gleich das andere.",
+      "explain": [
+        "一 vor der ersten Handlung, 就 vor der zweiten, beide nach dem Subjekt: 我一看见他们就很高兴。 Sobald ich sie sehe, freue ich mich.",
+        "Sind es zwei Personen, steht die zweite vor 就: 飞机一到，哥哥就给我打电话了。 Kaum war das Flugzeug gelandet, rief mich mein Bruder an.",
+        "就 verbindet auch Grund und Folge: 因为飞机晚了，我就在机场喝了一杯咖啡。 Weil das Flugzeug Verspätung hatte, habe ich dann am Flughafen einen Kaffee getrunken."
+      ],
+      "patterns": [
+        {
+          "form": "一 + Handlung 1 + 就 + Handlung 2",
+          "de": "sobald …, (gleich) …"
+        },
+        {
+          "form": "因为 …，(Person) 就 …",
+          "de": "weil …, (darum) …"
+        }
+      ],
+      "examples": [
+        "h2-l25-s21",
+        "h2-l25-s22",
+        "h2-l25-s23"
+      ],
+      "pitfalls": [
+        "就 steht nach der zweiten Person, nicht davor: 飞机一到，哥哥就给我打电话了, nicht … 就哥哥给我打电话了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g59",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 135, 103, 106",
+      "title": "Wann, wie, mit wem: 是 … 的",
+      "summary": "Bei etwas, das schon geschehen ist, hebt 是 … 的 hervor, wann, wo, wie oder von wem es geschah: 你们是什么时候到的？ „Wann seid ihr angekommen?“",
+      "explain": [
+        "是 steht vor dem, was man betont, 的 am Satzende: 我们是昨天下午到的。 Wir sind gestern Nachmittag angekommen. 他是在柏林学的。 Er hat es in Berlin gelernt. Im Gespräch fällt 是 oft weg: 我们昨天到的。",
+        "Mehrere Verben hintereinander kennst du schon: 我去超市买东西。 Womit man fährt, steht vor dem Verb: 坐火车去, 打车来. 我们是打车来的。 Wir sind mit dem Taxi gekommen.",
+        "Auch wer es getan hat: 机票是哥哥买的。 Die Flugtickets hat mein Bruder gekauft."
+      ],
+      "patterns": [
+        {
+          "form": "是 + wann / wo / womit + Verb + 的",
+          "de": "betont, wann, wo, wie"
+        },
+        {
+          "form": "Ding + 是 + Person + Verb + 的",
+          "de": "betont, wer es getan hat"
+        }
+      ],
+      "examples": [
+        "h2-l26-s08",
+        "h2-l26-s09",
+        "h2-l26-s10"
+      ],
+      "pitfalls": [
+        "Nur für Geschehenes. Für Pläne gibt es kein 是 … 的: 我们明天坐火车去, nicht 我们明天是坐火车去的."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g60",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 81",
+      "title": "Zählwörter für Menschen und Räume: 三位, 一间, 一名",
+      "summary": "位 zählt Menschen höflich, 名 sachlich in einer Gruppe, 间 zählt Räume.",
+      "explain": [
+        "位 ist höflich, für Gäste, Lehrer, Ältere: 你们几位？ Wie viele Personen sind Sie? 这位是我的朋友保罗。 Das ist mein Freund Paul.",
+        "名 klingt sachlich, oft bei Zahlen in Schule oder Firma: 我们班有十五名学生。 Unsere Klasse hat fünfzehn Studierende.",
+        "间 zählt Räume: 我们要两间房间。 Wir brauchen zwei Zimmer."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl / 这 / 那 / 哪 + 位 (+ Person)",
+          "de": "höflich für Menschen"
+        },
+        {
+          "form": "Zahl + 名 + Person",
+          "de": "sachlich, in Gruppen"
+        },
+        {
+          "form": "Zahl / 这 / 那 / 哪 + 间 (+ Raum)",
+          "de": "für Zimmer und Räume"
+        }
+      ],
+      "examples": [
+        "h2-l26-s22",
+        "h2-l26-s23",
+        "h2-l26-s24"
+      ],
+      "pitfalls": [
+        "Für sich selbst nimmt man nicht 位: 我们三个人, nicht 我们三位."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g61",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 101, 144, 83",
+      "title": "Schon einmal: 去过 (qù guo)",
+      "summary": "Ein leises guo nach dem Verb sagt: Das hast du schon einmal erlebt. 你去过长城吗？ „Warst du schon einmal auf der Großen Mauer?“",
+      "explain": [
+        "去过 (qù guo) heißt „schon einmal dort gewesen“, 吃过 (chī guo) „schon einmal gegessen“: 你吃过包子吗？ Hast du schon einmal Baozi gegessen?",
+        "Verneint mit 没: 哥哥没去过长城。 Mein Bruder war noch nie auf der Großen Mauer.",
+        "Wie oft: Zahl + 次 steht nach dem Verb. 我去过两次。 Ich war schon zweimal da. Das geht auch bei Gewohntem: 我一周去一次超市。 Ich gehe einmal pro Woche in den Supermarkt.",
+        "第一次 heißt „zum ersten Mal“: 这是哥哥第一次来中国。 Mein Bruder ist zum ersten Mal in China.",
+        "Bei getrennten Wörtern steht guo in der Mitte: 你出过国吗？ Warst du schon einmal im Ausland?"
+      ],
+      "patterns": [
+        {
+          "form": "Verb + guo, etwa 去过 (qù guo)",
+          "de": "schon einmal …"
+        },
+        {
+          "form": "没 + Verb + guo, etwa 没去过 (méi qù guo)",
+          "de": "noch nie …"
+        },
+        {
+          "form": "Verb + Zahl + 次",
+          "de": "… Mal"
+        }
+      ],
+      "examples": [
+        "h2-l27-s08",
+        "h2-l27-s09",
+        "h2-l27-s10"
+      ],
+      "pitfalls": [
+        "Verneint wird mit 没: 哥哥没去过长城。 Mit 不 geht es nicht."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g62",
+      "level": 2,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Wer nicht auf der Mauer war …",
+      "summary": "Die Große Mauer heißt 长城 (Cháng chéng), „lange Mauer“.",
+      "explain": [
+        "不到长城非好汉 (bú dào Cháng chéng fēi hǎo hàn): „Wer nicht auf der Großen Mauer war, ist kein echter Held.“ Die Zeile stammt aus einem Gedicht, das Mao Zedong im Oktober 1935 auf dem Langen Marsch schrieb. Heute ist sie eine bekannte Redensart.",
+        "Alle Abschnitte aus vielen Dynastien zusammen sind nach einer Erhebung von 2012 gut 21 000 Kilometer lang. Die Mauer der Ming-Zeit allein misst rund 8 850 Kilometer."
+      ],
+      "patterns": [
+        {
+          "form": "长城 (Cháng chéng)",
+          "de": "die Große Mauer"
+        },
+        {
+          "form": "不到长城非好汉 (bú dào Cháng chéng fēi hǎo hàn)",
+          "de": "Wer nicht auf der Mauer war, ist kein echter Held."
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
