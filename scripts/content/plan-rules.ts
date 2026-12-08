@@ -35,6 +35,7 @@ import { planForGrammar, planForLesson, planForTraining, type AudioCheck, type C
 import { wordKey, type Word } from '../../src/lib/types.ts'
 import { introOrder, usageIndex, type WordUsageFile } from '../../src/lib/word-usage.ts'
 import type { Problems } from './rules.ts'
+import { WordsWithForms } from '../../src/lib/word-forms.ts'
 
 /** so viele Startwerte je Runde: Die Planung mischt, Satzbau soll bei jedem früh kommen */
 export const PLAN_SEEDS = 6
@@ -57,7 +58,8 @@ export interface CourseFiles {
 
 /** Lernpfad, wie die App ihn lädt: nur geprüfte Lektionen, Grammatik und Zusatzwörter */
 export function courseIndex(files: CourseFiles): CourseIndex & { lessonFiles: LessonFile[] } {
-  const words = new Map<string, Word>()
+  // wie die App: Verdopplungen und Stücke getrennter Wörter als Formen ihres Grundworts (src/lib/word-forms.ts)
+  const words = new WordsWithForms()
   const levelWords = new Map<number, string[]>()
   for (const [k, { word, level }] of files.hsk) {
     words.set(k, word)

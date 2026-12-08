@@ -52,6 +52,7 @@ import type { PinyinFile } from './pinyin/pinyin-course'
 import type { ToneFile } from './tones/tones'
 import { wordKey, type Word, type WordListInfo } from './types'
 import { zhReader, type ZhReader } from './zh-text'
+import { WordsWithForms } from './word-forms'
 import { introOrder, usageIndex, type UsageIndex, type WordUsageFile } from './word-usage'
 
 const modules = import.meta.glob('/content/**/*.json', { import: 'default' })
@@ -119,7 +120,8 @@ async function content<T>(path: string): Promise<T | undefined> {
 }
 
 export async function loadCourse(lists: readonly WordListInfo[]) {
-  const words = new Map<string, Word>()
+  // dazu Verdopplungen (看看) und Stücke getrennter Wörter (帮个忙) in Sätzen und Texten als Formen ihres Grundworts
+  const words = new WordsWithForms()
   const wordLevel = new Map<string, number>()
   const levelWords = new Map<number, string[]>()
   const wordLists = await Promise.all(lists.map((l) => loadWordList(l.id)))
