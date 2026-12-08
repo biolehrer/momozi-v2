@@ -289,7 +289,7 @@
   let card = $state<HTMLElement>()
   let paperH = $state(0)
   const layout = $derived(view && paperH > 40 ? rollLayout(view.steps.length, paperH, view.number) : null)
-  const scenery = $derived(view && layout ? rollLandscape(view.number, layout) : null)
+  const scenery = $derived(view && layout ? rollLandscape(view.number, layout, view.level) : null)
   const way = $derived(layout ? wayPoints(layout) : [])
   const isSealed = $derived(!!view && sealed.has(view.id))
   const isMastered = $derived(!!view && mastered.has(view.id))
@@ -1348,7 +1348,7 @@
       {#each shownUnits as u (u.id)}
         {@const t = tally(u)}
         {@const shape = sealed.has(u.id) ? 'full' : canJump(u.id) ? 'closed' : 'part'}
-        {@const mini = miniLandscape(u.number, ART_W, ART_H)}
+        {@const mini = miniLandscape(u.number, ART_W, ART_H, u.level)}
         {@const won = mastered.has(u.id)}
         {@const offer = !won && canMaster(u.id, sealed, app.settings.unlockAll)}
         <!-- links die Rolle als kleines Bild (wie weit sie offen ist), rechts Titel und Stand: so bleibt beides lesbar,
@@ -1617,6 +1617,7 @@
     --far-ink: #d6ccb8;
     --roof: #a89c87;
     --blossom: #d98a9a;
+    --glow: #d9a441;
     --far-low: #f3ede0;
     --mid: #d9d0be;
     --mid-low: #eee7d8;
@@ -1646,6 +1647,8 @@
       --far-ink: #3d372f;
       --roof: #5c544a;
       --blossom: #c97f8f;
+    --glow: #c99a4e;
+      --glow: #c99a4e;
       --far-low: #211e1a;
       --mid: #37322b;
       --mid-low: #26231e;
@@ -1662,6 +1665,7 @@
     --far-ink: #3d372f;
     --roof: #5c544a;
     --blossom: #c97f8f;
+    --glow: #c99a4e;
     --far-low: #211e1a;
     --mid: #37322b;
     --mid-low: #26231e;
@@ -2031,6 +2035,34 @@
     fill: var(--blossom);
     opacity: 0.85;
   }
+  .ink-snow {
+    fill: var(--paper);
+    opacity: 0.92;
+  }
+  .ink-flake {
+    fill: var(--tree);
+    opacity: 0.22;
+  }
+  .ink-glow {
+    fill: var(--glow);
+    opacity: 0.75;
+  }
+  .ink-halo {
+    fill: var(--glow);
+    opacity: 0.18;
+  }
+  .ink-spark,
+  .ink-spark-red {
+    fill: none;
+    stroke: var(--glow);
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    opacity: 0.8;
+  }
+  .ink-spark-red {
+    stroke: var(--seal);
+    opacity: 0.6;
+  }
 
   /* Gemeisterte Rolle (lib/path/mastery.ts): Blau-Grün-Malerei statt Tusche. Ferne Gipfel in Azurit, Hügel in Malachit,
      Boden grünlicher Ocker, Dächer in Goldocker, Linien in dunklem Grün; Papier und Siegelrot bleiben */
@@ -2045,6 +2077,7 @@
     --tree: #3d5c4d;
     --motif: #a3c2b1;
     --blossom: #e08597;
+    --glow: #d9a441;
   }
   @media (prefers-color-scheme: dark) {
     :global(:root:not([data-theme='light'])) .mastered {
@@ -2058,6 +2091,8 @@
       --tree: #9cc1ab;
       --motif: #3a5446;
       --blossom: #c97f8f;
+    --glow: #c99a4e;
+      --glow: #c99a4e;
     }
   }
   :global(:root[data-theme='dark']) .mastered {
@@ -2071,6 +2106,7 @@
     --tree: #9cc1ab;
     --motif: #3a5446;
     --blossom: #c97f8f;
+    --glow: #c99a4e;
   }
   .mastered .ink-water {
     fill: color-mix(in srgb, #6fa7c4 30%, var(--mid-low));
@@ -3024,6 +3060,7 @@
     --motif: #cfc4ae;
     --tree: #6a6256;
     --blossom: #d98a9a;
+    --glow: #d9a441;
   }
   @media (prefers-color-scheme: dark) {
     :global(:root:not([data-theme='light'])) .rlist {
@@ -3037,6 +3074,8 @@
       --motif: #5a5246;
       --tree: #a39a8b;
       --blossom: #c97f8f;
+    --glow: #c99a4e;
+      --glow: #c99a4e;
     }
   }
   :global(:root[data-theme='dark']) .rlist {
@@ -3050,6 +3089,7 @@
     --motif: #5a5246;
     --tree: #a39a8b;
     --blossom: #c97f8f;
+    --glow: #c99a4e;
   }
   .row {
     display: flex;
@@ -3130,6 +3170,31 @@
   }
   .mini-blossom {
     fill: var(--blossom);
+  }
+  .mini-snow {
+    fill: var(--paper);
+  }
+  .mini-inkfill,
+  .mini-star {
+    fill: var(--tree);
+    opacity: 0.55;
+  }
+  .mini-mist {
+    fill: var(--paper);
+    opacity: 0.6;
+  }
+  .mini-glow {
+    fill: var(--glow);
+  }
+  .mini-spark,
+  .mini-spark-red {
+    fill: none;
+    stroke: var(--glow);
+    stroke-width: 0.8;
+    stroke-linecap: round;
+  }
+  .mini-spark-red {
+    stroke: var(--seal);
   }
   .mini-moon {
     fill: var(--tree);

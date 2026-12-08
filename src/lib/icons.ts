@@ -65,8 +65,8 @@ export const ICONS = {
   trophy: 'M7.5 4h9v5a4.5 4.5 0 0 1-9 0V4ZM7.5 5.5H5v1a3 3 0 0 0 3 3M16.5 5.5H19v1a3 3 0 0 1-3 3M12 13.5V17M10.5 17h3l1 3.5h-5l1-3.5Z',
   // Vorspringen zu einer späteren Einheit (Lernpfad): ein Bogen mit Pfeil über drei Punkte, die man auslässt
   jump: 'M3.5 14.5C5.5 3.5 17.5 3.5 20 14M21.52 10.96L20 14L17.27 11.97M7.5 19.5h.01M12 19.5h.01M16.5 19.5h.01',
-  // Einheiten im Lernpfad (Feld icon einer Einheit in lessons.json, im farbigen Kopf ihres Abschnitts): Visitenkarte,
-  // Haus mit Tür, Ortsmarke, Schale mit Stäbchen, Uhr, Tasche, Drachen, Kamera
+  // Einheiten im Lernpfad (Feld icon einer Einheit in lessons.json, im farbigen Kopf ihres Abschnitts). HSK 1:
+  // Visitenkarte, Haus mit Tür, Ortsmarke, Schale mit Stäbchen, Uhr, Tasche, Drachen, Kamera
   card: 'M4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9A1.5 1.5 0 0 1 4.5 6ZM8.5 12a1.75 1.75 0 1 0 0-3.5 1.75 1.75 0 0 0 0 3.5ZM5.8 15.5a2.8 2.8 0 0 1 5.4 0M13.5 10h4M13.5 13.5h3',
   house: 'M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5h4v5',
   pin: 'M12 21s6.5-5.8 6.5-11.5a6.5 6.5 0 0 0-13 0C5.5 15.2 12 21 12 21ZM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z',
@@ -76,6 +76,19 @@ export const ICONS = {
   kite: 'M12 2.5 18 9l-6 8.5L6 9l6-6.5ZM6 9h12M12 2.5v15M12 17.5c-1.5 1.2 1.5 2.3 0 3.5',
   camera:
     'M4.5 7.5h3L9 5h6l1.5 2.5h3A1.5 1.5 0 0 1 21 9v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18V9a1.5 1.5 0 0 1 1.5-1.5ZM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z',
+  // Einheiten von HSK 2: U-Bahn-Wagen von vorn, Geschenk, Ball, Arzneifläschchen, Heft mit Stift, Laterne, Flugzeug,
+  // Blütenzweig
+  metro:
+    'M7 3.5h10a2.5 2.5 0 0 1 2.5 2.5v9.5A2.5 2.5 0 0 1 17 18H7a2.5 2.5 0 0 1-2.5-2.5V6A2.5 2.5 0 0 1 7 3.5ZM4.5 11.5h15M8 14.75h.01M16 14.75h.01M8 18l-2 3M16 18l2 3M9.5 6.5h5',
+  gift: 'M4 9.5h16v3.5H4zM5.5 13v7.5h13V13M12 9.5v11M12 9.5C10.5 5.5 6.5 5 7 7.75 7.4 9.6 12 9.5 12 9.5ZM12 9.5c1.5-4 5.5-4.5 5-1.75-.4 1.85-5 1.75-5 1.75Z',
+  ball: 'M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17ZM3.5 12h17M12 3.5v17M6.2 5.8c2.8 2.8 2.8 9.6 0 12.4M17.8 5.8c-2.8 2.8-2.8 9.6 0 12.4',
+  medicine:
+    'M8.5 3.5h7v3h-7zM8 6.5h8A2 2 0 0 1 18 8.5v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-10a2 2 0 0 1 2-2ZM12 10.5v6M9 13.5h6',
+  notebook: 'M4 3.5h9.5A1.5 1.5 0 0 1 15 5v14.5a1.5 1.5 0 0 1-1.5 1.5H4ZM7 3.5V21M9.5 8h3M9.5 11.5h3M18 4.5h2.5V17l-1.25 3-1.25-3ZM18 7.5h2.5',
+  lantern: 'M12 3v3.5M8.5 6.5h7M12 6.5c-5 0-8.5 2.4-8.5 5.5s3.5 5.5 8.5 5.5 8.5-2.4 8.5-5.5-3.5-5.5-8.5-5.5ZM10.5 6.7c-4 1.8-4 9.2 0 10.6M13.5 6.7c4 1.8 4 9.2 0 10.6M8.5 17.5h7M12 17.5v3.5M10.5 21h3',
+  plane: 'M18.72 5.28 18.36 7.33 14.62 11.08 16.6 19.42 15.32 20.7 11.93 13.77 8.61 17.09 9.03 20.34 8.11 21.26 6.13 17.87 2.74 15.89 3.66 14.97 6.91 15.39 10.23 12.07 3.3 8.68 4.58 7.4 12.92 9.38 16.67 5.64Z',
+  blossom:
+    'M3.5 20.5C7 17.5 10.5 14 13.6 10.2M8.2 16.2c1.9.4 3.9.1 5.6-1M14.45 6.34A2 2 0 1 1 17.15 6.34 2 2 0 1 1 17.99 8.91 2 2 0 1 1 15.8 10.5 2 2 0 1 1 13.61 8.91 2 2 0 1 1 14.45 6.34ZM15.8 8.4h.01M18.5 15.5h.01',
   // Teeschale mit Dampf: Kultur-Karten (GrammarText.svelte), Hintergrund zum Lesen statt Lernstoff
   teacup: 'M8.5 3.5c-1 1.2 1 2.3 0 3.5M12.5 3.5c-1 1.2 1 2.3 0 3.5M4.5 10.5h12V13a6 6 0 0 1-12 0v-2.5ZM16.5 11.5h1.25a2.25 2.25 0 0 1 0 4.5H16M3 21h15',
   // Drei Bausteine: Grammatik unter „Üben“ (Regeln nachlesen und mit Sätzen aus Bausteinen üben)
