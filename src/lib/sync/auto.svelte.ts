@@ -188,7 +188,7 @@ export async function initSync() {
 }
 
 /**
- * Abgleich einrichten. Ohne `code`: neue Kopplung (erstes Gerät), sonst diesem Code beitreten. Prüft das Zugangswort
+ * Abgleich einrichten. Ohne `code`: neue Sync-Kette, sonst diesem Code beitreten (Gerät hinzufügen). Prüft das Zugangswort
  * gleich beim Dienst; wirft RemoteError oder Error mit Meldung.
  */
 export async function setupSync(password: string, code?: string): Promise<void> {
@@ -204,7 +204,7 @@ export async function setupSync(password: string, code?: string): Promise<void> 
   const remote = await getSlot(await slotId(c), pw, -1)
   if (code !== undefined && remote.version === 0)
     throw new Error(
-      'Zu diesem Code gibt es noch keinen Stand. Ist er richtig abgetippt, und hat das andere Gerät schon synchronisiert?',
+      'Zu diesem Code gibt es noch keinen Stand. Ist er richtig abgetippt, und hat das Gerät, das ihn zeigt, schon synchronisiert?',
     )
   config = { code: c, password: pw, memo: { version: 0, hash: '' } }
   await saveConfig()

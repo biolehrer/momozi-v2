@@ -162,18 +162,18 @@
       <div class="list">
         <div class="list-item stacked">
           <span class="small">
-            Dein Lernstand gleicht sich dann von selbst zwischen zwei Geräten ab, etwa Handy und iPad: beim Öffnen der App
+            Dein Lernstand gleicht sich dann von selbst zwischen deinen Geräten ab, etwa Handy und iPad: beim Öffnen der App
             und nach jeder Runde. Ohne Netz lernst du normal weiter.
           </span>
-          <div class="segmented" role="group" aria-label="Welches Gerät ist das?">
-            <button aria-pressed={role === 'first'} onclick={() => (role = 'first')}>Erstes Gerät</button>
-            <button aria-pressed={role === 'second'} onclick={() => (role = 'second')}>Zweites Gerät</button>
+          <div class="segmented" role="group" aria-label="Neue Sync-Kette oder Gerät hinzufügen">
+            <button aria-pressed={role === 'first'} onclick={() => (role = 'first')}>Neue Sync-Kette</button>
+            <button aria-pressed={role === 'second'} onclick={() => (role = 'second')}>Gerät hinzufügen</button>
           </div>
           {#if role === 'first'}
-            <span class="muted small">Hier entsteht ein Kopplungscode. Den tippst du danach auf dem zweiten Gerät ein.</span>
+            <span class="muted small">Startet die Sync-Kette mit einem Kopplungscode. Mit ihm fügst du danach deine anderen Geräte hinzu.</span>
             <button class="btn primary" onclick={() => openAsk('setup')}>Kopplungscode erstellen</button>
           {:else}
-            <label class="muted small" for="sync-code">Kopplungscode vom ersten Gerät (Backup & Sync)</label>
+            <label class="muted small" for="sync-code">Kopplungscode von einem Gerät, das schon synchronisiert (Backup & Sync)</label>
             <input
               id="sync-code"
               class="input code-input"
@@ -184,7 +184,7 @@
               bind:value={code}
               onkeydown={(e) => e.key === 'Enter' && code.trim() && openAsk('setup')}
             />
-            <button class="btn primary" disabled={!code.trim()} onclick={() => openAsk('setup')}>Koppeln</button>
+            <button class="btn primary" disabled={!code.trim()} onclick={() => openAsk('setup')}>Hinzufügen</button>
           {/if}
         </div>
       </div>
@@ -208,7 +208,7 @@
           <span class="muted small">Kopplungscode</span>
           <span class="code" aria-label="Kopplungscode">{sync.code}</span>
           <span class="muted small">
-            Auf dem anderen Gerät: Optionen → Backup & Sync → Zweites Gerät. Behalte den Code für dich, er ist zugleich der
+            Weiteres Gerät: dort Optionen → Backup & Sync → Gerät hinzufügen. Behalte den Code für dich, er ist zugleich der
             Schlüssel zu deinem Lernstand.
           </span>
           <span class="row">
@@ -251,13 +251,13 @@
       <button class="list-item danger" class:confirm={confirm === 'stop'} onclick={() => stop(false)}>
         <span class="grow">
           <span class="label block">{confirm === 'stop' ? 'Wirklich beenden? Noch einmal tippen' : 'Auf diesem Gerät beenden'}</span>
-          <span class="muted small block">Der Lernstand hier bleibt. Das andere Gerät synchronisiert weiter mit dem Dienst.</span>
+          <span class="muted small block">Der Lernstand hier bleibt. Deine anderen Geräte synchronisieren weiter.</span>
         </span>
       </button>
       <button class="list-item danger" class:confirm={confirm === 'wipe'} onclick={() => stop(true)}>
         <span class="grow">
           <span class="label block">{confirm === 'wipe' ? 'Wirklich löschen? Noch einmal tippen' : 'Beenden und Stand beim Dienst löschen'}</span>
-          <span class="muted small block">Die Lernstände auf deinen Geräten bleiben. Danach neu koppeln, mit neuem Code.</span>
+          <span class="muted small block">Die Lernstände auf den Geräten bleiben. Beende vorher auf deinen anderen Geräten, sonst legen sie den Stand wieder an.</span>
         </span>
       </button>
       {#if confirm}
@@ -297,7 +297,7 @@
       />
       {#if askError}<p class="bad small" role="alert">{askError}</p>{/if}
       <button class="btn primary" type="submit" disabled={busy || !password.trim()}>
-        {busy ? 'Einen Moment …' : ask === 'change' ? 'Speichern' : role === 'first' ? 'Code erstellen' : 'Koppeln'}
+        {busy ? 'Einen Moment …' : ask === 'change' ? 'Speichern' : role === 'first' ? 'Code erstellen' : 'Hinzufügen'}
       </button>
     </form>
   </Popup>
