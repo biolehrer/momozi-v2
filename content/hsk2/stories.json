@@ -838,6 +838,527 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-st06",
+      "title": "Der Fisch bleibt",
+      "scene": "Zum Neujahrsessen steht ein ganzer Fisch auf dem Tisch. Lena schmeckt er sehr.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st06-01",
+          "zh": "过年的时候，欣怡的奶奶做了一条大鱼。",
+          "words": [
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "奶奶|nai3 nai5",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "条|tiao2",
+            "大|da4",
+            "鱼|yu2"
+          ],
+          "spoken": "guo4 nian2/de5/shi2 hou5 , xin1 yi2/de5/nai3 nai5/zuo4/le5/yi4/tiao2/da4/yu2 .",
+          "de": "Zu Neujahr hat Xinyis Oma einen großen Fisch gekocht.",
+          "lit": "Zu Neujahr hat Xinyis Oma einen großen Fisch gemacht."
+        },
+        {
+          "id": "h2-st06-02",
+          "zh": "大家吃着饭，说着话，都很高兴。",
+          "words": [
+            "大家|da4 jia1",
+            "吃|chi1",
+            "着|zhe5",
+            "饭|fan4",
+            "说|shuo1|说话",
+            "着|zhe5",
+            "话|hua4|说话",
+            "都|dou1",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "da4 jia1/chi1/zhe5/fan4 , shuo1/zhe5/hua4 , dou1/hen3/gao1 xing4 .",
+          "de": "Alle essen, reden und sind fröhlich.",
+          "lit": "Alle essen und reden dabei, alle sind sehr froh."
+        },
+        {
+          "id": "h2-st06-03",
+          "zh": "鱼很好吃，丽娜想吃完。",
+          "words": [
+            "鱼|yu2",
+            "很|hen3",
+            "好吃|hao3 chi1",
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "吃|chi1",
+            "完|wan2"
+          ],
+          "spoken": "yu2/hen2/hao3 chi1 , li4 na4/xiang3/chi1/wan2 .",
+          "de": "Der Fisch ist sehr lecker. Lena möchte ihn aufessen."
+        },
+        {
+          "id": "h2-st06-04",
+          "zh": "奶奶笑着说，鱼不能吃完。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "鱼|yu2",
+            "不|bu4",
+            "能|neng2",
+            "吃|chi1",
+            "完|wan2"
+          ],
+          "spoken": "nai3 nai5/xiao4/zhe5/shuo1 , yu2/bu4/neng2/chi1/wan2 .",
+          "de": "Oma sagt lachend, den Fisch darf man nicht aufessen.",
+          "lit": "Oma sagt lachend, den Fisch kann man nicht aufessen.",
+          "note": "鱼 (yú) klingt wie 余 (yú) „Überfluss“. Darum isst man ihn am Neujahrsabend nicht ganz auf: 年年有余, jedes Jahr mehr als genug (Kultur-Karte „Das Frühlingsfest“)."
+        },
+        {
+          "id": "h2-st06-05",
+          "zh": "丽娜不吃鱼了。",
+          "words": [
+            "丽娜|li4 na4",
+            "不|bu4",
+            "吃|chi1",
+            "鱼|yu2",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/bu4/chi1/yu2/le5 .",
+          "de": "Lena isst keinen Fisch mehr."
+        },
+        {
+          "id": "h2-st06-06",
+          "zh": "她高高兴兴地吃了一块肉。",
+          "words": [
+            "她|ta1",
+            "高高兴兴|gao1 gao1 xing4 xing4",
+            "地|de5",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "块|kuai4",
+            "肉|rou4"
+          ],
+          "spoken": "ta1/gao1 gao1 xing4 xing4/de5/chi1/le5/yi2/kuai4/rou4 .",
+          "de": "Sie isst fröhlich ein Stück Fleisch.",
+          "lit": "Sie hat fröhlich ein Stück Fleisch gegessen.",
+          "note": "块 zählt auch Stücke: 一块肉 ein Stück Fleisch."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Oma gekocht?",
+          "options": [
+            "einen großen Fisch",
+            "einen Kuchen",
+            "Nudeln"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Oma über den Fisch?",
+          "options": [
+            "Man darf ihn nicht aufessen.",
+            "Er ist nicht lecker.",
+            "Er ist zu klein."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st06-06",
+          "gap": 2,
+          "wrong": [
+            "得|de5",
+            "着|zhe5"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st06-04",
+          "gap": 2,
+          "wrong": [
+            "得|de5",
+            "在|zai4"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "鱼|yu2",
+            "肉|rou4",
+            "奶奶|nai3 nai5",
+            "高兴|gao1 xing4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-st07",
+      "title": "Auf der Mauer",
+      "scene": "Lena zeigt ihrem Bruder die Große Mauer. Die Eltern bleiben unten.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st07-01",
+          "zh": "丽娜和哥哥在长城上走，爸爸妈妈在下面等。",
+          "words": [
+            "丽娜|li4 na4",
+            "和|he2",
+            "哥哥|ge1 ge5",
+            "在|zai4",
+            "长城|chang2 cheng2",
+            "上|shang4",
+            "走|zou3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "等|deng3"
+          ],
+          "spoken": "li4 na4/he2/ge1 ge5/zai4/chang2 cheng2/shang5/zou3 , ba4 ba5/ma1 ma5/zai4/xia4 mian5/deng3 .",
+          "de": "Lena und ihr Bruder laufen auf der Großen Mauer, die Eltern warten unten.",
+          "lit": "Lena und ihr großer Bruder gehen auf der Großen Mauer, Papa und Mama warten unten."
+        },
+        {
+          "id": "h2-st07-02",
+          "zh": "这是哥哥第一次来中国。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "哥哥|ge1 ge5",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "来|lai2",
+            "中国|zhong1 guo2"
+          ],
+          "spoken": "zhe4/shi4/ge1 ge5/di4/yi1/ci4/lai2/zhong1 guo2 .",
+          "de": "Ihr Bruder ist zum ersten Mal in China.",
+          "lit": "Das ist das erste Mal, dass der große Bruder nach China kommt."
+        },
+        {
+          "id": "h2-st07-03",
+          "zh": "哥哥说了很多丽娜小时候的事情。",
+          "words": [
+            "哥哥|ge1 ge5",
+            "说|shuo1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "丽娜|li4 na4",
+            "小时候|xiao3 shi2 hou5",
+            "的|de5",
+            "事情|shi4 qing5"
+          ],
+          "spoken": "ge1 ge5/shuo1/le5/hen3/duo1/li4 na4/xiao3 shi2 hou5/de5/shi4 qing5 .",
+          "de": "Ihr Bruder erzählt viel aus Lenas Kindheit.",
+          "lit": "Der große Bruder hat viele Dinge aus Lenas Kindheit erzählt."
+        },
+        {
+          "id": "h2-st07-04",
+          "zh": "丽娜小时候不喜欢吃鱼，也不喜欢吃菜。",
+          "words": [
+            "丽娜|li4 na4",
+            "小时候|xiao3 shi2 hou5",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "鱼|yu2",
+            "也|ye3",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "菜|cai4"
+          ],
+          "spoken": "li4 na4/xiao3 shi2 hou5/bu4/xi3 huan5/chi1/yu2 , ye3/bu4/xi3 huan5/chi1/cai4 .",
+          "de": "Als Kind mochte Lena keinen Fisch und kein Gemüse.",
+          "lit": "Als Lena klein war, aß sie nicht gern Fisch und auch nicht gern Gemüse."
+        },
+        {
+          "id": "h2-st07-05",
+          "zh": "她在中国吃过很多东西，鱼也吃过！",
+          "words": [
+            "她|ta1",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "吃|chi1",
+            "过|guo5",
+            "很|hen3",
+            "多|duo1",
+            "东西|dong1 xi5",
+            "鱼|yu2",
+            "也|ye3",
+            "吃|chi1",
+            "过|guo5"
+          ],
+          "spoken": "ta1/zai4/zhong1 guo2/chi1/guo5/hen3/duo1/dong1 xi5 , yu2/ye3/chi1/guo5 !",
+          "de": "In China hat sie schon vieles gegessen, auch Fisch!",
+          "lit": "In China hat sie viele Sachen gegessen, Fisch hat sie auch gegessen!"
+        },
+        {
+          "id": "h2-st07-06",
+          "zh": "他们说了两个小时，爸爸妈妈在下面等了两个小时！",
+          "words": [
+            "他们|ta1 men5",
+            "说|shuo1",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "等|deng3",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "ta1 men5/shuo1/le5/liang3/ge5/xiao3 shi2 , ba4 ba5/ma1 ma5/zai4/xia4 mian5/deng3/le5/liang3/ge5/xiao3 shi2 !",
+          "de": "Sie reden zwei Stunden lang, und die Eltern warten unten zwei Stunden lang!",
+          "lit": "Sie haben zwei Stunden geredet, Papa und Mama haben unten zwei Stunden gewartet!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo warten Lenas Eltern?",
+          "options": [
+            "unten",
+            "oben auf der Mauer",
+            "im Hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was mochte Lena als Kind nicht?",
+          "options": [
+            "Fisch und Gemüse",
+            "Baozi",
+            "Nudeln"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st07-02",
+          "gap": 5,
+          "wrong": [
+            "过|guo5",
+            "着|zhe5"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st07-03",
+          "gap": 6,
+          "wrong": [
+            "时候|shi2 hou5",
+            "小时|xiao3 shi2"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "长城|chang2 cheng2",
+            "鱼|yu2",
+            "下面|xia4 mian4",
+            "哥哥|ge1 ge5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-st08",
+      "title": "Lange Nudeln",
+      "scene": "Zu Lenas Geburtstag kocht Xinyi ihr eine einzige, sehr lange Nudel.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st08-01",
+          "zh": "丽娜过生日的时候，欣怡给她做了很长的面条儿。",
+          "words": [
+            "丽娜|li4 na4",
+            "过|guo4",
+            "生日|sheng1 ri4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "欣怡|xin1 yi2",
+            "给|gei3",
+            "她|ta1",
+            "做|zuo4",
+            "了|le5",
+            "很|hen3",
+            "长|chang2",
+            "的|de5",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "li4 na4/guo4/sheng1 ri4/de5/shi2 hou5 , xin1 yi2/gei3/ta1/zuo4/le5/hen3/chang2/de5/mian4 tiao2 r5 .",
+          "de": "Zu Lenas Geburtstag kocht Xinyi ihr eine sehr lange Nudel.",
+          "lit": "Als Lena Geburtstag feierte, hat Xinyi ihr sehr lange Nudeln gemacht."
+        },
+        {
+          "id": "h2-st08-02",
+          "zh": "这是丽娜第一次吃这么长的面条儿。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "吃|chi1",
+            "这么|zhe4 me5",
+            "长|chang2",
+            "的|de5",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "zhe4/shi4/li4 na4/di4/yi1/ci4/chi1/zhe4 me5/chang2/de5/mian4 tiao2 r5 .",
+          "de": "Lena isst zum ersten Mal eine so lange Nudel.",
+          "lit": "Das ist das erste Mal, dass Lena so lange Nudeln isst."
+        },
+        {
+          "id": "h2-st08-03",
+          "zh": "欣怡说，中国人过生日喜欢吃长长的面条儿。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "过|guo4",
+            "生日|sheng1 ri4",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "长长|chang2 chang2",
+            "的|de5",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "xin1 yi2/shuo1 , zhong1 guo2/ren2/guo4/sheng1 ri4/xi3 huan5/chi1/chang2 chang2/de5/mian4 tiao2 r5 .",
+          "de": "Xinyi sagt, Chinesen essen zum Geburtstag gern lange Nudeln.",
+          "lit": "Xinyi sagt, Chinesen essen beim Geburtstag gern lang-lange Nudeln.",
+          "note": "Lange Nudeln stehen für ein langes Leben. Oft ist es nur eine einzige Nudel, und man versucht, sie beim Essen nicht zu zerreißen."
+        },
+        {
+          "id": "h2-st08-04",
+          "zh": "面条儿太长了，丽娜站起来吃。",
+          "words": [
+            "面条儿|mian4 tiao2 r5",
+            "太|tai4",
+            "长|chang2",
+            "了|le5",
+            "丽娜|li4 na4",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "吃|chi1"
+          ],
+          "spoken": "mian4 tiao2 r5/tai4/chang2/le5 , li4 na4/zhan4/qi3 lai5/chi1 .",
+          "de": "Die Nudel ist zu lang. Lena steht auf und isst."
+        },
+        {
+          "id": "h2-st08-05",
+          "zh": "她吃完了！大家都笑了。",
+          "words": [
+            "她|ta1",
+            "吃|chi1",
+            "完|wan2",
+            "了|le5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "ta1/chi1/wan2/le5 ! da4 jia1/dou1/xiao4/le5 .",
+          "de": "Sie hat aufgegessen! Alle lachen.",
+          "lit": "Sie hat aufgegessen! Alle haben gelacht."
+        },
+        {
+          "id": "h2-st08-06",
+          "zh": "保罗说，这是他见过的最长的面条儿！",
+          "words": [
+            "保罗|bao3 luo2",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "他|ta1",
+            "见|jian4",
+            "过|guo5",
+            "的|de5",
+            "最|zui4",
+            "长|chang2",
+            "的|de5",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "bao3 luo2/shuo1 , zhe4/shi4/ta1/jian4/guo5/de5/zui4/chang2/de5/mian4 tiao2 r5 !",
+          "de": "Paul sagt, das ist die längste Nudel, die er je gesehen hat!",
+          "lit": "Paul sagt, das ist die längste Nudel, die er gesehen hat!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was kocht Xinyi zu Lenas Geburtstag?",
+          "options": [
+            "eine lange Nudel",
+            "Baozi",
+            "einen Fisch"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum steht Lena beim Essen auf?",
+          "options": [
+            "Die Nudel ist sehr lang.",
+            "Alle singen.",
+            "Paul kommt herein."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st08-04",
+          "gap": 6,
+          "wrong": [
+            "得|de5",
+            "的|de5"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st08-01",
+          "gap": 4,
+          "wrong": [
+            "小时|xiao3 shi2",
+            "点|dian3"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "面条儿|mian4 tiao2 r5",
+            "生日|sheng1 ri4",
+            "长|chang2",
+            "笑|xiao4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

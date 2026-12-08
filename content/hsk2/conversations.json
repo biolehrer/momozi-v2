@@ -1742,6 +1742,1069 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-cv06",
+      "title": "Opa fragt",
+      "scene": "Neujahrsabend bei Xinyis Großeltern. Im Hof ruft Opa Lena herein, drinnen steht schon das Essen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "yeye": {
+          "name": "爷爷",
+          "de": "Xinyis Opa",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv06-01",
+          "who": "yeye",
+          "zh": "丽娜，快进来！你看，门上画着什么？",
+          "words": [
+            "丽娜|li4 na4",
+            "快|kuai4",
+            "进来|jin4 lai2",
+            "你|ni3",
+            "看|kan4",
+            "门|men2",
+            "上|shang4",
+            "画|hua4",
+            "着|zhe5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "li4 na4 , kuai4/jin4 lai5 ! ni3/kan4 , men2/shang5/hua4/zhe5/shen2 me5 ?",
+          "de": "Lena, komm schnell rein! Schau, was ist auf die Tür gemalt?"
+        },
+        {
+          "id": "h2-cv06-02",
+          "who": "lena",
+          "zh": "画着一条鱼，真好看！",
+          "words": [
+            "画|hua4",
+            "着|zhe5",
+            "一|yi1",
+            "条|tiao2",
+            "鱼|yu2",
+            "真|zhen1",
+            "好看|hao3 kan4"
+          ],
+          "spoken": "hua4/zhe5/yi4/tiao2/yu2 , zhen1/hao3 kan4 !",
+          "de": "Da ist ein Fisch gemalt, wirklich schön!",
+          "lit": "Gemalt ist ein Fisch, wirklich schön!",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv06-02b",
+                "zh": "一条鱼！真好看。",
+                "words": [
+                  "一|yi1",
+                  "条|tiao2",
+                  "鱼|yu2",
+                  "真|zhen1",
+                  "好看|hao3 kan4"
+                ],
+                "spoken": "yi4/tiao2/yu2 ! zhen1/hao3 kan4 .",
+                "de": "Ein Fisch! Wirklich schön."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "门开着，真好看！",
+                "words": [
+                  "门|men2",
+                  "开|kai1",
+                  "着|zhe5",
+                  "真|zhen1",
+                  "好看|hao3 kan4"
+                ],
+                "spoken": "men2/kai1/zhe5 , zhen1/hao3 kan4 !",
+                "de": "Die Tür ist offen, wirklich schön!",
+                "why": "Opa fragt, was auf die Tür gemalt ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv06-03",
+          "who": "yeye",
+          "zh": "对，过年的时候我们都吃鱼。德国人也过年吗？",
+          "words": [
+            "对|dui4",
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我们|wo3 men5",
+            "都|dou1",
+            "吃|chi1",
+            "鱼|yu2",
+            "德国|de2 guo2",
+            "人|ren2",
+            "也|ye3",
+            "过年|guo4 nian2",
+            "吗|ma5"
+          ],
+          "spoken": "dui4 , guo4 nian2/de5/shi2 hou5/wo3 men5/dou1/chi1/yu2 . de2 guo2/ren2/ye3/guo4 nian2/ma5 ?",
+          "de": "Genau, zu Neujahr essen wir alle Fisch. Feiern die Deutschen auch Neujahr?",
+          "note": "鱼 (yú) klingt wie 余 (yú) „Überfluss“: 年年有余, jedes Jahr mehr als genug (Kultur-Karte „Das Frühlingsfest“)."
+        },
+        {
+          "id": "h2-cv06-04",
+          "who": "lena",
+          "zh": "我们一月一号过年。",
+          "words": [
+            "我们|wo3 men5",
+            "一|yi1",
+            "月|yue4",
+            "一|yi1",
+            "号|hao4",
+            "过年|guo4 nian2"
+          ],
+          "spoken": "wo3 men5/yi1/yue4/yi1/hao4/guo4 nian2 .",
+          "de": "Wir feiern Neujahr am ersten Januar.",
+          "note": "过年 heißt Neujahr feiern. Ohne Datum meint man in China das Frühlingsfest, hier mit 一月一号 den 1. Januar.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我们十二月二十四号过年。",
+                "words": [
+                  "我们|wo3 men5",
+                  "十|shi2",
+                  "二|er4",
+                  "月|yue4",
+                  "二|er4",
+                  "十|shi2",
+                  "四|si4",
+                  "号|hao4",
+                  "过年|guo4 nian2"
+                ],
+                "spoken": "wo3 men5/shi2/er4/yue4/er4/shi2/si4/hao4/guo4 nian2 .",
+                "de": "Wir feiern Neujahr am 24. Dezember.",
+                "why": "Am 24. Dezember ist Heiligabend. Neujahr feiert man am 1. Januar."
+              },
+              {
+                "zh": "我们二月过年。",
+                "words": [
+                  "我们|wo3 men5",
+                  "二|er4",
+                  "月|yue4",
+                  "过年|guo4 nian2"
+                ],
+                "spoken": "wo3 men5/er4/yue4/guo4 nian2 .",
+                "de": "Wir feiern Neujahr im Februar.",
+                "why": "Im Februar feiert man dieses Jahr in China das Frühlingsfest. In Deutschland feiert man Neujahr am 1. Januar."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv06-05",
+          "who": "yeye",
+          "zh": "你汉语说得真好！",
+          "words": [
+            "你|ni3",
+            "汉语|han4 yu3",
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3"
+          ],
+          "spoken": "ni3/han4 yu3/shuo1/de5/zhen1/hao3 !",
+          "de": "Du sprichst wirklich gut Chinesisch!"
+        },
+        {
+          "id": "h2-cv06-06",
+          "who": "lena",
+          "zh": "哪里哪里！我说得没有欣怡好。",
+          "words": [
+            "哪里|na3 li3",
+            "哪里|na3 li3",
+            "我|wo3",
+            "说|shuo1",
+            "得|de5",
+            "没有|mei2 you3",
+            "欣怡|xin1 yi2",
+            "好|hao3"
+          ],
+          "spoken": "na2 li5/na2 li5 ! wo3/shuo1/de5/mei2 you3/xin1 yi2/hao3 .",
+          "de": "Ach was! Ich spreche nicht so gut wie Xinyi.",
+          "lit": "Wo, wo! Ich spreche nicht so gut wie Xinyi.",
+          "note": "哪里哪里 (wörtlich „wo, wo?“) ist eine bescheidene Antwort auf ein Lob.",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv06-06b",
+                "zh": "谢谢爷爷！",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "爷爷|ye2 ye5"
+                ],
+                "spoken": "xie4 xie5/ye2 ye5 !",
+                "de": "Danke, Opa!"
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "不客气！",
+                "words": [
+                  "不客气|bu2 ke4 qi5"
+                ],
+                "spoken": "bu2 ke4 qi5 !",
+                "de": "Gern geschehen!",
+                "why": "Auf ein Lob antwortet man nicht mit 不客气, sondern mit 谢谢 oder bescheiden mit 哪里哪里."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv06-07",
+          "who": "yeye",
+          "zh": "丽娜，多吃一点儿鱼吧！",
+          "words": [
+            "丽娜|li4 na4",
+            "多|duo1",
+            "吃|chi1",
+            "一点儿|yi4 dian3 r5",
+            "鱼|yu2",
+            "吧|ba5"
+          ],
+          "spoken": "li4 na4 , duo1/chi1/yi4 dian3 r5/yu2/ba5 !",
+          "de": "Lena, iss ein bisschen mehr Fisch!"
+        },
+        {
+          "id": "h2-cv06-08",
+          "who": "lena",
+          "zh": "谢谢爷爷！这条鱼真好吃！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "爷爷|ye2 ye5",
+            "这|zhe4",
+            "条|tiao2",
+            "鱼|yu2",
+            "真|zhen1",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "xie4 xie5/ye2 ye5 ! zhe4/tiao2/yu2/zhen1/hao3 chi1 !",
+          "de": "Danke, Opa! Der Fisch ist wirklich lecker!",
+          "lit": "Danke, Opa! Dieser Fisch ist wirklich lecker!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢爷爷！这条鱼画得真好！",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "爷爷|ye2 ye5",
+                  "这|zhe4",
+                  "条|tiao2",
+                  "鱼|yu2",
+                  "画|hua4",
+                  "得|de5",
+                  "真|zhen1",
+                  "好|hao3"
+                ],
+                "spoken": "xie4 xie5/ye2 ye5 ! zhe4/tiao2/yu2/hua4/de5/zhen1/hao3 !",
+                "de": "Danke, Opa! Der Fisch ist wirklich gut gemalt!",
+                "why": "Opa bietet dir Fisch zum Essen an. Gemalt ist nur der Fisch an der Tür."
+              },
+              {
+                "zh": "谢谢爷爷！德国人不吃鱼。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "爷爷|ye2 ye5",
+                  "德国|de2 guo2",
+                  "人|ren2",
+                  "不|bu4",
+                  "吃|chi1",
+                  "鱼|yu2"
+                ],
+                "spoken": "xie4 xie5/ye2 ye5 ! de2 guo2/ren2/bu4/chi1/yu2 .",
+                "de": "Danke, Opa! Die Deutschen essen keinen Fisch.",
+                "why": "Das stimmt nicht: Auch in Deutschland isst man Fisch. Und Opa bietet ihn dir gerade freundlich an."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist auf die Tür gemalt?",
+          "options": [
+            "ein Fisch",
+            "eine Katze",
+            "ein Haus"
+          ],
+          "answer": 0,
+          "at": "h2-cv06-02"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv06-01",
+          "gap": 8,
+          "wrong": [
+            "得|de5",
+            "在|zai4"
+          ]
+        },
+        {
+          "q": "Wann feiert man in Deutschland Neujahr?",
+          "options": [
+            "am 1. Januar",
+            "am 24. Dezember",
+            "im Februar"
+          ],
+          "answer": 0,
+          "at": "h2-cv06-04"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv06-01",
+            "h2-cv06-03",
+            "h2-cv06-05",
+            "h2-cv06-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv06-03",
+            "h2-cv06-04",
+            "h2-cv06-05"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "鱼|yu2",
+            "门|men2",
+            "爷爷|ye2 ye5",
+            "汉语|han4 yu3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-cv07",
+      "title": "An der Rezeption",
+      "scene": "Lenas Eltern und ihr Bruder sind gelandet. An der Hotelrezeption übersetzt Lena für sie.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiansheng": {
+          "name": "先生",
+          "de": "Rezeptionist",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv07-01",
+          "who": "xiansheng",
+          "zh": "您好！请问几位？",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "请问|qing3 wen4",
+            "几|ji3",
+            "位|wei4"
+          ],
+          "spoken": "nin2/hao3 ! qing3 wen4/ji3/wei4 ?",
+          "de": "Guten Tag! Wie viele Personen sind Sie?",
+          "lit": "Guten Tag! Darf ich fragen, wie viele Personen?",
+          "note": "位 ist das höfliche Zählwort für Personen. Für sich selbst und die eigene Familie nimmt man 个."
+        },
+        {
+          "id": "h2-cv07-02",
+          "who": "lena",
+          "zh": "三个人：我爸爸妈妈和我哥哥。",
+          "words": [
+            "三|san1",
+            "个|ge4",
+            "人|ren2",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "和|he2",
+            "我|wo3",
+            "哥哥|ge1 ge5"
+          ],
+          "spoken": "san1/ge5/ren2 : wo3/ba4 ba5/ma1 ma5/he2/wo3/ge1 ge5 .",
+          "de": "Drei Personen: meine Eltern und mein Bruder.",
+          "lit": "Drei Personen: mein Papa, meine Mama und mein großer Bruder.",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv07-02b",
+                "zh": "三个人。",
+                "words": [
+                  "三|san1",
+                  "个|ge4",
+                  "人|ren2"
+                ],
+                "spoken": "san1/ge5/ren2 .",
+                "de": "Drei Personen."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "两个人：我爸爸和我妈妈。",
+                "words": [
+                  "两|liang3",
+                  "个|ge4",
+                  "人|ren2",
+                  "我|wo3",
+                  "爸爸|ba4 ba5",
+                  "和|he2",
+                  "我|wo3",
+                  "妈妈|ma1 ma5"
+                ],
+                "spoken": "liang3/ge5/ren2 : wo3/ba4 ba5/he2/wo3/ma1 ma5 .",
+                "de": "Zwei: mein Vater und meine Mutter.",
+                "why": "Dein Bruder ist doch auch mitgekommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv07-03",
+          "who": "xiansheng",
+          "zh": "要几间房间？",
+          "words": [
+            "要|yao4",
+            "几|ji3",
+            "间|jian1",
+            "房间|fang2 jian1"
+          ],
+          "spoken": "yao4/ji3/jian1/fang2 jian1 ?",
+          "de": "Wie viele Zimmer brauchen Sie?",
+          "lit": "Wie viele Zimmer wollen Sie?"
+        },
+        {
+          "id": "h2-cv07-04",
+          "who": "lena",
+          "zh": "两间。我爸爸妈妈要一间，我哥哥要一间。",
+          "words": [
+            "两|liang3",
+            "间|jian1",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "要|yao4",
+            "一|yi1",
+            "间|jian1",
+            "我|wo3",
+            "哥哥|ge1 ge5",
+            "要|yao4",
+            "一|yi1",
+            "间|jian1"
+          ],
+          "spoken": "liang3/jian1 . wo3/ba4 ba5/ma1 ma5/yao4/yi4/jian1 , wo3/ge1 ge5/yao4/yi4/jian1 .",
+          "de": "Zwei. Meine Eltern brauchen eins, mein Bruder eins.",
+          "lit": "Zwei Zimmer. Mein Papa und meine Mama wollen eins, mein großer Bruder will eins.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "两间。我爸爸妈妈要一间，我要一间。",
+                "words": [
+                  "两|liang3",
+                  "间|jian1",
+                  "我|wo3",
+                  "爸爸|ba4 ba5",
+                  "妈妈|ma1 ma5",
+                  "要|yao4",
+                  "一|yi1",
+                  "间|jian1",
+                  "我|wo3",
+                  "要|yao4",
+                  "一|yi1",
+                  "间|jian1"
+                ],
+                "spoken": "liang3/jian1 . wo3/ba4 ba5/ma1 ma5/yao4/yi4/jian1 , wo3/yao4/yi4/jian1 .",
+                "de": "Zwei. Meine Eltern brauchen eins, ich eins.",
+                "why": "Du wohnst in Peking und brauchst kein Hotelzimmer. Das zweite Zimmer ist für deinen Bruder."
+              },
+              {
+                "zh": "两个小时。",
+                "words": [
+                  "两|liang3",
+                  "个|ge4",
+                  "小时|xiao3 shi2"
+                ],
+                "spoken": "liang3/ge5/xiao3 shi2 .",
+                "de": "Zwei Stunden.",
+                "why": "Er fragt nach Zimmern, nicht nach der Zeit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv07-05",
+          "who": "xiansheng",
+          "zh": "你们是从哪儿来的？",
+          "words": [
+            "你们|ni3 men5",
+            "是|shi4",
+            "从|cong2",
+            "哪儿|na3 r5",
+            "来|lai2",
+            "的|de5"
+          ],
+          "spoken": "ni3 men5/shi4/cong2/na3 r5/lai2/de5 ?",
+          "de": "Woher kommen Sie?",
+          "lit": "Woher sind Sie gekommen?"
+        },
+        {
+          "id": "h2-cv07-06",
+          "who": "lena",
+          "zh": "他们是从德国来的，今天下午到的。",
+          "words": [
+            "他们|ta1 men5",
+            "是|shi4",
+            "从|cong2",
+            "德国|de2 guo2",
+            "来|lai2",
+            "的|de5",
+            "今天|jin1 tian1",
+            "下午|xia4 wu3",
+            "到|dao4",
+            "的|de5"
+          ],
+          "spoken": "ta1 men5/shi4/cong2/de2 guo2/lai2/de5 , jin1 tian1/xia4 wu3/dao4/de5 .",
+          "de": "Sie kommen aus Deutschland und sind heute Nachmittag angekommen.",
+          "lit": "Sie sind aus Deutschland gekommen, heute Nachmittag angekommen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "他们是从美国来的，今天下午到的。",
+                "words": [
+                  "他们|ta1 men5",
+                  "是|shi4",
+                  "从|cong2",
+                  "美国|mei3 guo2",
+                  "来|lai2",
+                  "的|de5",
+                  "今天|jin1 tian1",
+                  "下午|xia4 wu3",
+                  "到|dao4",
+                  "的|de5"
+                ],
+                "spoken": "ta1 men5/shi4/cong2/mei3 guo2/lai2/de5 , jin1 tian1/xia4 wu3/dao4/de5 .",
+                "de": "Sie kommen aus den USA und sind heute Nachmittag angekommen.",
+                "why": "Deine Familie kommt aus Hamburg, also aus Deutschland."
+              },
+              {
+                "zh": "他们是坐飞机来的。",
+                "words": [
+                  "他们|ta1 men5",
+                  "是|shi4",
+                  "坐|zuo4",
+                  "飞机|fei1 ji1",
+                  "来|lai2",
+                  "的|de5"
+                ],
+                "spoken": "ta1 men5/shi4/zuo4/fei1 ji1/lai2/de5 .",
+                "de": "Sie sind mit dem Flugzeug gekommen.",
+                "why": "Er fragt, woher ihr kommt, nicht womit."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv07-07",
+          "who": "xiansheng",
+          "zh": "好。我看一下他们的护照，好吗？",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "看|kan4",
+            "一下|yi2 xia4",
+            "他们|ta1 men5",
+            "的|de5",
+            "护照|hu4 zhao4",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "hao3 . wo3/kan4/yi2 xia4/ta1 men5/de5/hu4 zhao4 , hao3/ma5 ?",
+          "de": "Gut. Darf ich kurz ihre Pässe sehen?",
+          "lit": "Gut. Ich sehe mir kurz ihre Pässe an, ja?"
+        },
+        {
+          "id": "h2-cv07-08",
+          "who": "lena",
+          "zh": "好，这是他们的护照。",
+          "words": [
+            "好|hao3",
+            "这|zhe4",
+            "是|shi4",
+            "他们|ta1 men5",
+            "的|de5",
+            "护照|hu4 zhao4"
+          ],
+          "spoken": "hao3 , zhe4/shi4/ta1 men5/de5/hu4 zhao4 .",
+          "de": "Gut, hier sind ihre Pässe.",
+          "lit": "Gut, das sind ihre Pässe.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，这是他们的机票。",
+                "words": [
+                  "好|hao3",
+                  "这|zhe4",
+                  "是|shi4",
+                  "他们|ta1 men5",
+                  "的|de5",
+                  "机票|ji1 piao4"
+                ],
+                "spoken": "hao3 , zhe4/shi4/ta1 men5/de5/ji1 piao4 .",
+                "de": "Gut, hier sind ihre Flugtickets.",
+                "why": "Er möchte die Pässe sehen, nicht die Flugtickets."
+              },
+              {
+                "zh": "他们没有护照。",
+                "words": [
+                  "他们|ta1 men5",
+                  "没有|mei2 you3",
+                  "护照|hu4 zhao4"
+                ],
+                "spoken": "ta1 men5/mei2 you3/hu4 zhao4 .",
+                "de": "Sie haben keine Pässe.",
+                "why": "Deine Familie ist aus Deutschland geflogen und hat ihre Pässe dabei."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie viele Zimmer braucht Lenas Familie?",
+          "options": [
+            "zwei",
+            "drei",
+            "eins"
+          ],
+          "answer": 0,
+          "at": "h2-cv07-04"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv07-03",
+          "gap": 2,
+          "wrong": [
+            "位|wei4",
+            "条|tiao2"
+          ]
+        },
+        {
+          "q": "Woher kommt Lenas Familie?",
+          "options": [
+            "aus Deutschland",
+            "aus China",
+            "aus England"
+          ],
+          "answer": 0,
+          "at": "h2-cv07-06"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv07-01",
+            "h2-cv07-03",
+            "h2-cv07-05",
+            "h2-cv07-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv07-05",
+            "h2-cv07-06",
+            "h2-cv07-07"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "房间|fang2 jian1",
+            "护照|hu4 zhao4",
+            "德国|de2 guo2",
+            "下午|xia4 wu3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-cv08",
+      "title": "Alles Gute!",
+      "scene": "Lena ist bei Paul eingeladen. Als er die Tür öffnet, sind schon alle da.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv08-01",
+          "who": "paul",
+          "zh": "丽娜，你来了！快进来！",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "来|lai2",
+            "了|le5",
+            "快|kuai4",
+            "进来|jin4 lai2"
+          ],
+          "spoken": "li4 na4 , ni3/lai2/le5 ! kuai4/jin4 lai5 !",
+          "de": "Lena, da bist du ja! Komm schnell rein!",
+          "lit": "Lena, du bist gekommen! Komm schnell herein!"
+        },
+        {
+          "id": "h2-cv08-02",
+          "who": "lena",
+          "zh": "保罗，你好！你们都在这儿！",
+          "words": [
+            "保罗|bao3 luo2",
+            "你好|ni3 hao3",
+            "你们|ni3 men5",
+            "都|dou1",
+            "在|zai4",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "bao3 luo2 , ni2 hao3 ! ni3 men5/dou1/zai4/zhe4 r5 !",
+          "de": "Hallo, Paul! Ihr seid alle hier!",
+          "lit": "Paul, hallo! Ihr seid alle hier!",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv08-02b",
+                "zh": "保罗，你好！你们都来了！",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "你好|ni3 hao3",
+                  "你们|ni3 men5",
+                  "都|dou1",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "bao3 luo2 , ni2 hao3 ! ni3 men5/dou1/lai2/le5 !",
+                "de": "Hallo, Paul! Ihr seid alle gekommen!"
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "保罗，再见！",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "再见|zai4 jian4"
+                ],
+                "spoken": "bao3 luo2 , zai4 jian4 !",
+                "de": "Tschüss, Paul!",
+                "why": "Du kommst gerade erst an."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv08-03",
+          "who": "paul",
+          "zh": "生日快乐！大家站起来，一起唱生日歌吧！",
+          "words": [
+            "生日|sheng1 ri4",
+            "快乐|kuai4 le4",
+            "大家|da4 jia1",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "一起|yi4 qi3",
+            "唱|chang4",
+            "生日|sheng1 ri4",
+            "歌|ge1",
+            "吧|ba5"
+          ],
+          "spoken": "sheng1 ri4/kuai4 le4 ! da4 jia1/zhan4/qi3 lai5 , yi4 qi3/chang4/sheng1 ri4/ge1/ba5 !",
+          "de": "Alles Gute zum Geburtstag! Alle aufstehen, lasst uns zusammen das Geburtstagslied singen!",
+          "lit": "Geburtstag fröhlich! Alle stehen auf, zusammen singen wir das Geburtstagslied!"
+        },
+        {
+          "id": "h2-cv08-04",
+          "who": "lena",
+          "zh": "谢谢大家！你们怎么知道今天是我的生日？",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "你们|ni3 men5",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "生日|sheng1 ri4"
+          ],
+          "spoken": "xie4 xie5/da4 jia1 ! ni3 men5/zen3 me5/zhi1 dao4/jin1 tian1/shi4/wo3/de5/sheng1 ri4 ?",
+          "de": "Danke euch! Woher wisst ihr, dass ich heute Geburtstag habe?",
+          "lit": "Danke allen! Wie wisst ihr, dass heute mein Geburtstag ist?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢大家！今天不是我的生日。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "大家|da4 jia1",
+                  "今天|jin1 tian1",
+                  "不|bu4",
+                  "是|shi4",
+                  "我|wo3",
+                  "的|de5",
+                  "生日|sheng1 ri4"
+                ],
+                "spoken": "xie4 xie5/da4 jia1 ! jin1 tian1/bu2/shi4/wo3/de5/sheng1 ri4 .",
+                "de": "Danke euch! Heute ist nicht mein Geburtstag.",
+                "why": "Doch: Heute hast du Geburtstag, du wirst 23."
+              },
+              {
+                "zh": "谢谢大家！你们怎么知道我的名字？",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "大家|da4 jia1",
+                  "你们|ni3 men5",
+                  "怎么|zen3 me5",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "的|de5",
+                  "名字|ming2 zi5"
+                ],
+                "spoken": "xie4 xie5/da4 jia1 ! ni3 men5/zen3 me5/zhi1 dao4/wo3/de5/ming2 zi5 ?",
+                "de": "Danke euch! Woher kennt ihr meinen Namen?",
+                "why": "Deine Freunde kennen deinen Namen natürlich. Überraschend ist, dass sie von deinem Geburtstag wissen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv08-05",
+          "who": "paul",
+          "zh": "是欣怡告诉我们的。这是我们送给你的蛋糕。",
+          "words": [
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "告诉|gao4 su5",
+            "我们|wo3 men5",
+            "的|de5",
+            "这|zhe4",
+            "是|shi4",
+            "我们|wo3 men5",
+            "送|song4",
+            "给|gei3",
+            "你|ni3",
+            "的|de5",
+            "蛋糕|dan4 gao1"
+          ],
+          "spoken": "shi4/xin1 yi2/gao4 su5/wo3 men5/de5 . zhe4/shi4/wo3 men5/song4/gei2/ni3/de5/dan4 gao1 .",
+          "de": "Xinyi hat es uns gesagt. Das ist der Kuchen, den wir dir schenken."
+        },
+        {
+          "id": "h2-cv08-06",
+          "who": "lena",
+          "zh": "这么漂亮！是你们自己做的吗？",
+          "words": [
+            "这么|zhe4 me5",
+            "漂亮|piao4 liang5",
+            "是|shi4",
+            "你们|ni3 men5",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "zhe4 me5/piao4 liang5 ! shi4/ni3 men5/zi4 ji3/zuo4/de5/ma5 ?",
+          "de": "So schön! Habt ihr ihn selbst gebacken?",
+          "lit": "So schön! Habt ihr ihn selbst gemacht?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这么漂亮！我给你们做了一个蛋糕。",
+                "words": [
+                  "这么|zhe4 me5",
+                  "漂亮|piao4 liang5",
+                  "我|wo3",
+                  "给|gei3",
+                  "你们|ni3 men5",
+                  "做|zuo4",
+                  "了|le5",
+                  "一|yi1",
+                  "个|ge4",
+                  "蛋糕|dan4 gao1"
+                ],
+                "spoken": "zhe4 me5/piao4 liang5 ! wo2/gei2/ni3 men5/zuo4/le5/yi2/ge5/dan4 gao1 .",
+                "de": "So schön! Ich habe euch einen Kuchen gebacken.",
+                "why": "Heute bekommst du den Kuchen geschenkt, nicht deine Freunde."
+              },
+              {
+                "zh": "这么漂亮！是保罗的生日吗？",
+                "words": [
+                  "这么|zhe4 me5",
+                  "漂亮|piao4 liang5",
+                  "是|shi4",
+                  "保罗|bao3 luo2",
+                  "的|de5",
+                  "生日|sheng1 ri4",
+                  "吗|ma5"
+                ],
+                "spoken": "zhe4 me5/piao4 liang5 ! shi4/bao3 luo2/de5/sheng1 ri4/ma5 ?",
+                "de": "So schön! Hat Paul Geburtstag?",
+                "why": "Nicht Paul hat Geburtstag, sondern du."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv08-07",
+          "who": "paul",
+          "zh": "不是，是浩然在网上买的！",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "的|de5"
+          ],
+          "spoken": "bu2/shi4 , shi4/hao4 ran2/zai4/wang3 shang5/mai3/de5 !",
+          "de": "Nein, Haoran hat ihn im Internet gekauft!"
+        },
+        {
+          "id": "h2-cv08-08",
+          "who": "lena",
+          "zh": "谢谢你，浩然！我很喜欢！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "很|hen3",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "xie4 xie5/ni3 , hao4 ran2 ! wo2/hen2/xi3 huan5 !",
+          "de": "Danke, Haoran! Er gefällt mir sehr!",
+          "lit": "Danke dir, Haoran! Ich mag ihn sehr!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，生日快乐！",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "生日|sheng1 ri4",
+                  "快乐|kuai4 le4"
+                ],
+                "spoken": "hao4 ran2 , sheng1 ri4/kuai4 le4 !",
+                "de": "Alles Gute zum Geburtstag, Haoran!",
+                "why": "Nicht Haoran hat Geburtstag, sondern du."
+              },
+              {
+                "zh": "保罗，谢谢你做的蛋糕！",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "谢谢|xie4 xie5",
+                  "你|ni3",
+                  "做|zuo4",
+                  "的|de5",
+                  "蛋糕|dan4 gao1"
+                ],
+                "spoken": "bao3 luo2 , xie4 xie5/ni3/zuo4/de5/dan4 gao1 !",
+                "de": "Paul, danke für den Kuchen, den du gebacken hast!",
+                "why": "Paul hat gerade gesagt: Haoran hat den Kuchen im Internet gekauft."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer hat verraten, dass Lena Geburtstag hat?",
+          "options": [
+            "Xinyi",
+            "Haoran",
+            "Paul"
+          ],
+          "answer": 0,
+          "at": "h2-cv08-05"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv08-06",
+          "gap": 6,
+          "wrong": [
+            "得|de5",
+            "着|zhe5"
+          ]
+        },
+        {
+          "q": "Wer hat den Kuchen gekauft?",
+          "options": [
+            "Haoran, im Internet",
+            "Paul, im Kaufhaus",
+            "Xinyi, im Supermarkt"
+          ],
+          "answer": 0,
+          "at": "h2-cv08-07"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv08-01",
+            "h2-cv08-03",
+            "h2-cv08-05",
+            "h2-cv08-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv08-05",
+            "h2-cv08-06",
+            "h2-cv08-07"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "蛋糕|dan4 gao1",
+            "生日|sheng1 ri4",
+            "唱|chang4",
+            "网上|wang3 shang5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
