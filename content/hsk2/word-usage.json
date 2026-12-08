@@ -13,7 +13,9 @@
     "告诉|gao4 su5": "Jemandem etwas sagen; die Person steht direkt dahinter: 妈妈告诉我，机票不便宜。 Mit 说 braucht die Person 跟 davor.",
     "周|zhou1": "Heißt „Woche“ wie 星期, steht aber ohne 个 nach einer Zahl: 两周 (aber 两个星期), 这周.",
     "酒店|jiu3 dian4": "Das Hotel, in dem man übernachtet: 酒店离机场远吗？ 饭店 heißt heute meist „Restaurant“.",
-    "事情|shi4 qing5": "Dasselbe wie 事, etwas länger: 这件事情。 Feste Wendungen wie 没事 gehen nur mit 事."
+    "事情|shi4 qing5": "Dasselbe wie 事, etwas länger: 这件事情。 Feste Wendungen wie 没事 gehen nur mit 事.",
+    "过|guo4": "过 (guò) mit 4. Ton heißt „feiern, verbringen“: 过生日 (guò shēng rì), 过年. Leise nach einem Verb heißt es „schon einmal“: 去过 (qù guo).",
+    "快乐|kuai4 le4": "Vor allem in Glückwünschen: 生日快乐！ Sich über etwas freuen heißt 高兴: 很高兴认识你。"
   },
   "groups": [
     {
@@ -759,6 +761,62 @@
           ]
         }
       ]
+    },
+    {
+      "id": "helfen",
+      "de": "helfen",
+      "lines": [
+        {
+          "words": [
+            "帮|bang1"
+          ],
+          "text": "Mit der Person direkt dahinter, oft auch mit dem, wobei man hilft: 浩然帮欣怡买东西。"
+        },
+        {
+          "words": [
+            "帮忙|bang1 mang2"
+          ],
+          "text": "Ohne Person dahinter: 你能来帮忙吗？"
+        }
+      ],
+      "tip": "Nach 帮忙 steht keine Person: 你能帮我吗？, nicht 你能帮忙我吗？",
+      "quiz": [
+        {
+          "text": "Du bittest Xinyi und sagst dazu „mir“: „Kannst du mir helfen?“",
+          "answer": "帮|bang1",
+          "wrong": [
+            "帮忙|bang1 mang2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aufstehen",
+      "de": "aufstehen",
+      "lines": [
+        {
+          "words": [
+            "起床|qi3 chuang2"
+          ],
+          "text": "Aus dem Bett aufstehen, meist morgens: 我七点起床。"
+        },
+        {
+          "words": [
+            "起来|qi3 lai2"
+          ],
+          "text": "Sich erheben, auch vom Stuhl; oft nach einem Verb: 大家都站起来了。"
+        }
+      ],
+      "tip": "起床 heißt nur „aus dem Bett“. Vom Stuhl steht man mit 站起来 auf.",
+      "quiz": [
+        {
+          "text": "Der Lehrer kommt herein, alle erheben sich von den Stühlen: „Alle stehen auf.“",
+          "answer": "起来|qi3 lai2",
+          "wrong": [
+            "起床|qi3 chuang2"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -969,6 +1027,42 @@
         "回|hui2"
       ],
       "why": "Deutsches „Mal“: 回 heißt vor allem „zurück“ (Gruppe „zurück“); als Zählwort „Mal“ ist es umgangssprachlich, im Kurs steht dafür 次."
+    },
+    {
+      "words": [
+        "进|jin4",
+        "进去|jin4 qu4"
+      ],
+      "why": "Deutsches „hineingehen“: 进 nimmt den Ort direkt dahinter (进教室), 进去 sagt „vom Sprecher weg“ und steht ohne Ort. Das erklären die Karten „Her oder hin“ und „Wohin?“."
+    },
+    {
+      "words": [
+        "出|chu1",
+        "出来|chu1 lai2",
+        "出去|chu1 qu4"
+      ],
+      "why": "Deutsches „hinaus, heraus“: 出 nimmt den Ort direkt dahinter (出门), 出来 und 出去 sagen, ob es zum Sprecher hin geht oder weg (Karten „Her oder hin“ und „Wohin?“)."
+    },
+    {
+      "words": [
+        "过|guo4",
+        "过去|guo4 qu4"
+      ],
+      "why": "Deutsches „vorbeigehen“: 过 (guò) heißt im Kurs vor allem „feiern“ (Gebrauchszeile), 过去 ist das Richtungswort „hinüber, vom Sprecher weg“ (Karte „Herein, herauf“). Als Zeitwort heißt 过去 „früher“."
+    },
+    {
+      "words": [
+        "上|shang4",
+        "上去|shang4 qu4"
+      ],
+      "why": "Deutsches „hinaufgehen“: 上 nimmt das Ziel direkt dahinter (上三楼), 上去 sagt „vom Sprecher weg“ und steht ohne Ort (Karten „Wohin?“ und „Herein, herauf“)."
+    },
+    {
+      "words": [
+        "下|xia4",
+        "下去|xia4 qu4"
+      ],
+      "why": "Deutsches „hinuntergehen“: 下 nimmt das Ziel direkt dahinter (下楼), 下去 sagt „vom Sprecher weg“ und steht ohne Ort (Karten „Wohin?“ und „Herein, herauf“)."
     }
   ]
 }

@@ -2127,6 +2127,171 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-g63",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 117",
+      "title": "Genauer gesagt: 浩然买的蛋糕, 打球的人",
+      "summary": "Was ein Nomen genauer bestimmt, steht im Chinesischen davor, mit 的 dazwischen. Das kann auch ein Verb oder ein kleiner Satz sein: 浩然买的蛋糕 „der Kuchen, den Haoran gekauft hat“.",
+      "explain": [
+        "Wo das Deutsche einen Nebensatz mit „der, die, das“ anhängt, steht im Chinesischen alles vor 的 und das Nomen am Ende: 欣怡做的菜很好吃。 Das Essen, das Xinyi kocht, ist sehr lecker.",
+        "Vor 的 steht ein Verb mit Objekt, 打球的人 Leute, die Ball spielen, oder eine Person mit Verb, 我买的书 das Buch, das ich gekauft habe. 这个 und 那个 stehen ganz vorn oder direkt vor dem Nomen: 那个在门口等的人 oder 在门口等的那个人 die Person, die an der Tür wartet.",
+        "Das Nomen kann auch die Zeit oder den Ort nennen: 丽娜下课的时间 die Uhrzeit, zu der Lena Schluss hat, 我们上课的教室 das Zimmer, in dem wir Unterricht haben."
+      ],
+      "patterns": [
+        {
+          "form": "Person + Verb + 的 + Nomen",
+          "de": "der …, den die Person …"
+        },
+        {
+          "form": "Verb + Objekt + 的 + Nomen",
+          "de": "der …, der … tut"
+        }
+      ],
+      "examples": [
+        "h2-l28-s16",
+        "h2-l28-s17",
+        "h2-l28-s18"
+      ],
+      "pitfalls": [
+        "Ohne 的 wird daraus ein ganzer Satz: 浩然买的蛋糕 „der Kuchen, den Haoran gekauft hat“, aber 浩然买蛋糕 „Haoran kauft einen Kuchen“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g64",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 120",
+      "title": "Wohin? 走进, 走上, 拿出",
+      "summary": "进, 出, 上, 下, 过 (guò) und 回 nach einem Verb sagen, wohin die Bewegung geht: 走进 „hineingehen“, 拿出 „herausnehmen“.",
+      "explain": [
+        "Das erste Verb sagt, wie man sich bewegt, das zweite, wohin: 进 hinein, 出 hinaus, 上 hinauf, 下 hinunter, 过 (guò) hinüber, 回 zurück. Der Ort steht dahinter: 走进房间 ins Zimmer gehen, 走上三楼 in den zweiten Stock hinaufgehen, 跑回家 nach Hause laufen.",
+        "Auch Dinge bewegt man so: 拿出手机 das Handy herausholen. 了 steht meist am Satzende: 狗跑出门了。 Der Hund ist zur Tür hinausgelaufen.",
+        "进 und 出 gehen auch allein, mit dem Ort dahinter: 进教室 ins Klassenzimmer gehen. Mit 来 und 去 kennst du sie schon: 进来, 出去."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 进 / 出 / 上 / 下 / 过 (guò) / 回 + Ort",
+          "de": "hinein / hinaus / hinauf / hinunter / hinüber / zurück"
+        },
+        {
+          "form": "拿出 + Ding",
+          "de": "etwas herausnehmen"
+        }
+      ],
+      "examples": [
+        "h2-l29-s01",
+        "h2-l29-s02",
+        "h2-l29-s03"
+      ],
+      "pitfalls": [
+        "进去 und 回去 nehmen keinen Ort dahinter: 进教室, 回家, nicht 进去教室, 回去家."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g65",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 121",
+      "title": "Herein, herauf: 走进来, 拿出来, 站起来",
+      "summary": "Kommt nach 进, 出, 上, 下, 过 (guò) oder 回 noch 来 oder 去, sagt das auch, ob die Bewegung zum Sprecher hin geht oder von ihm weg: 走进来 „hereinkommen“, 走下去 „hinuntergehen“.",
+      "explain": [
+        "Wie bei 进来 und 出去 heißt 来 „zum Sprecher hin“ und 去 „von ihm weg“. Wer oben wartet, ruft: 你们走上来吧！ Wer unten bleibt, sagt: 你们走上去吧。",
+        "起来 heißt „nach oben, auf“: 站起来 aufstehen, 拿起来 hochheben. Ein 起去 gibt es nicht.",
+        "Ein Ort steht zwischen den beiden: 走进教室来, 跑回家去. Ein Ding darf auch hinter 来 stehen: 拿出来一个本子 oder 拿出一个本子来."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 进 / 出 / 上 / 下 / 过 (guò) / 回 + 来 / 去",
+          "de": "her… / hin… (herein, hinauf, herüber …)"
+        },
+        {
+          "form": "Verb + 起来",
+          "de": "auf, hoch"
+        },
+        {
+          "form": "Verb + 进 + Ort + 来 / 去",
+          "de": "in den Ort herein / hinein"
+        }
+      ],
+      "examples": [
+        "h2-l29-s15",
+        "h2-l29-s16",
+        "h2-l29-s17"
+      ],
+      "pitfalls": [
+        "Der Ort steht vor 来 und 去, nicht danach: 走进教室来, nicht 走进来教室."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g66",
+      "level": 2,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Lange Nudeln zum Geburtstag",
+      "summary": "Zum Geburtstag isst man in China gern 长寿面 (cháng shòu miàn), „Nudeln für ein langes Leben“.",
+      "explain": [
+        "Lange Nudeln stehen für ein langes Leben. Oft ist es nur eine einzige, sehr lange Nudel in der Schale, und man versucht, sie beim Essen nicht zu zerreißen.",
+        "Eine Legende erklärt den Brauch mit einem Wortspiel: 面 (miàn) heißt auch „Gesicht“. Ein langes Gesicht sollte ein langes Leben bedeuten, und so wünscht man es sich mit langen Nudeln."
+      ],
+      "patterns": [
+        {
+          "form": "长寿面 (cháng shòu miàn)",
+          "de": "Nudeln für ein langes Leben"
+        },
+        {
+          "form": "生日快乐！",
+          "de": "Alles Gute zum Geburtstag!"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g67",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 139, 99",
+      "title": "Obwohl: 虽然 … 但是 …",
+      "summary": "虽然 … 但是 … heißt „zwar …, aber …“ oder „obwohl …, …“: 虽然是四月，但是还很冷。 Es ist zwar April, aber noch kalt.",
+      "explain": [
+        "虽然 steht im ersten Teil, 但是 oder 但 am Anfang des zweiten. Im Deutschen reicht ein Wort, im Chinesischen stehen meist beide: 虽然有点儿累，但是我很高兴。 Ich bin zwar etwas müde, aber sehr froh.",
+        "虽然 steht vor oder nach dem Subjekt des ersten Teils: 虽然天气不太好 oder 天气虽然不太好. Ist das Subjekt in beiden Teilen gleich, nennt man es nur einmal, meist ganz vorn: 保罗虽然很忙，但是也来了。 Paul hat zwar viel zu tun, ist aber auch gekommen."
+      ],
+      "patterns": [
+        {
+          "form": "虽然 A，但是 B",
+          "de": "zwar A, aber B; obwohl A, B"
+        },
+        {
+          "form": "Subjekt + 虽然 A，但是 B",
+          "de": "dasselbe Subjekt in beiden Teilen"
+        }
+      ],
+      "examples": [
+        "h2-l30-s08",
+        "h2-l30-s09",
+        "h2-l30-s10"
+      ],
+      "pitfalls": [
+        "Im zweiten Teil gehört 但是 oder 但 dazu, auch wo das Deutsche mit „obwohl“ ohne „aber“ auskommt."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
