@@ -601,6 +601,7 @@ Jede neue Lektion ist in Teile gegliedert (`parts`), ein Teil dauert etwa 5 bis 
 | eigene Sätze je Teil (Lern- und Übungssätze) | 4 bis 9 | Genug zum Bauen, Hören und Übersetzen, aber nicht länger als etwa 7 Minuten. Dazu kommen Sätze aus früheren Teilen und Lektionen. |
 | Wörter je Lernsatz | mindestens 2 (`BUILD_WORDS_MIN`) | Lernsätze werden gebaut, und beim Satzbau muss es etwas zu bauen geben. Ausdrücke aus einem Wort wie 你好！ sind Übungssätze. |
 | Beispiele einer Regel | nur Wörter bis zu ihrem Teil | Die Regelkarte zeigt alle Beispiele. |
+| Teile je neuer Lektion, ab HSK 2 | höchstens 6 (`LESSON_PARTS_MAX`) | Eine Lektion soll sich in absehbarer Zeit abschließen lassen, etwa 40 Minuten. Mit dem Teil ohne neue Regel nach jeder Regel passen so höchstens drei Regeln in eine Lektion. HSK 1 behält seine drei Lektionen mit 8 Teilen (5, 10, 41), damit sich die Nummern nicht verschieben. |
 
 Tests einer Einheit führen nichts Neues ein; ihre Teile haben je etwa 8 Wiederholungssätze. Bei Regeln über die Wortstellung (Ort + 有, Verb 不 Verb, Zeit vor dem Verb, mehrere Verben hintereinander) steht nicht jeder passende Satz unter den `examples`; solche Sätze ordnet der Lehrplan beim Schreiben von Hand einem Teil nach der Regel zu.
 
