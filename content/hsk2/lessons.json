@@ -3673,6 +3673,874 @@
           }
         }
       ]
+    },
+    {
+      "id": "h2-u05",
+      "title": "Prüfungszeit",
+      "icon": "notebook",
+      "goal": "Du lernst zu sagen, was bald und was gerade passiert, was fertig, richtig oder falsch ist und wer dich etwas tun lässt.",
+      "lessons": [
+        {
+          "id": "h2-l17",
+          "title": "Bald ist Prüfung",
+          "goal": "Du kannst sagen, wann und wo eine Prüfung ist und was bald passiert.",
+          "scene": "Herr Wang sagt im Unterricht, wann und wo die Prüfung ist.",
+          "kind": "neu",
+          "words": [
+            "考试|kao3 shi4",
+            "班|ban1",
+            "教室|jiao4 shi4",
+            "快要|kuai4 yao4",
+            "开始|kai1 shi3",
+            "考|kao3",
+            "准备|zhun3 bei4"
+          ],
+          "grammar": [
+            "h2-g40",
+            "h2-g41"
+          ],
+          "sentences": [
+            "h2-l17-s01",
+            "h2-l17-s02",
+            "h2-l17-s03",
+            "h2-l17-s04",
+            "h2-l17-s08",
+            "h2-l17-s09",
+            "h2-l17-s10",
+            "h2-l17-s11",
+            "h2-l17-s15",
+            "h2-l17-s16",
+            "h2-l17-s17",
+            "h2-l17-s20",
+            "h2-l17-s21",
+            "h2-l17-s22",
+            "h2-l17-s25",
+            "h2-l17-s26"
+          ],
+          "practice": [
+            "h2-l17-s05",
+            "h2-l17-s06",
+            "h2-l17-s07",
+            "h2-l17-s12",
+            "h2-l17-s13",
+            "h2-l17-s14",
+            "h2-l17-s18",
+            "h2-l17-s19",
+            "h2-l17-s23",
+            "h2-l17-s24",
+            "h2-l17-s27",
+            "h2-l17-s28"
+          ],
+          "review": [
+            "h2-l16-s14",
+            "h2-l15-s07"
+          ],
+          "variants": [
+            "h2-l17-v01",
+            "h2-l17-v02",
+            "h2-l17-v03",
+            "h2-l17-v04",
+            "h2-l17-v05",
+            "h2-l17-v06",
+            "h2-l17-v07",
+            "h2-l17-v08",
+            "h2-l17-v09"
+          ],
+          "write": [
+            "考试|kao3 shi4",
+            "教室|jiao4 shi4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l17-s08",
+              "gap": 1,
+              "wrong": [
+                "最|zui4",
+                "往|wang3"
+              ]
+            },
+            {
+              "s": "h2-l17-s20",
+              "gap": 0,
+              "wrong": [
+                "很|hen3",
+                "往|wang3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "考试|kao3 shi4",
+                "班|ban1",
+                "教室|jiao4 shi4"
+              ],
+              "sentences": [
+                "h2-l17-s01",
+                "h2-l17-s02",
+                "h2-l17-s03",
+                "h2-l17-s04"
+              ],
+              "practice": [
+                "h2-l17-s05",
+                "h2-l17-s06",
+                "h2-l17-s07"
+              ],
+              "variants": [
+                "h2-l17-v01",
+                "h2-l17-v02"
+              ]
+            },
+            {
+              "words": [
+                "快要|kuai4 yao4",
+                "开始|kai1 shi3"
+              ],
+              "grammar": [
+                "h2-g40"
+              ],
+              "sentences": [
+                "h2-l17-s08",
+                "h2-l17-s09",
+                "h2-l17-s10",
+                "h2-l17-s11"
+              ],
+              "practice": [
+                "h2-l17-s12",
+                "h2-l17-s13",
+                "h2-l17-s14"
+              ],
+              "variants": [
+                "h2-l17-v03",
+                "h2-l17-v04"
+              ]
+            },
+            {
+              "words": [
+                "考|kao3",
+                "准备|zhun3 bei4"
+              ],
+              "sentences": [
+                "h2-l17-s15",
+                "h2-l17-s16",
+                "h2-l17-s17"
+              ],
+              "practice": [
+                "h2-l17-s18",
+                "h2-l17-s19"
+              ],
+              "variants": [
+                "h2-l17-v05",
+                "h2-l17-v06"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g41"
+              ],
+              "sentences": [
+                "h2-l17-s20",
+                "h2-l17-s21",
+                "h2-l17-s22"
+              ],
+              "practice": [
+                "h2-l17-s23",
+                "h2-l17-s24"
+              ],
+              "variants": [
+                "h2-l17-v07",
+                "h2-l17-v08"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l17-s25",
+                "h2-l17-s26"
+              ],
+              "practice": [
+                "h2-l17-s27",
+                "h2-l17-s28"
+              ],
+              "review": [
+                "h2-l16-s14",
+                "h2-l15-s07"
+              ],
+              "variants": [
+                "h2-l17-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l18",
+          "title": "Schon wieder vergessen",
+          "goal": "Du kannst sagen, was du verstanden, vergessen oder falsch gemacht hast und was gerade passiert.",
+          "scene": "Lena lernt mit Xinyi für die Prüfung. Viele Wörter vergisst sie.",
+          "kind": "neu",
+          "words": [
+            "词|ci2",
+            "本子|ben3 zi5",
+            "笔|bi3",
+            "错|cuo4",
+            "记得|ji4 de5",
+            "忘|wang4",
+            "正|zheng4"
+          ],
+          "grammar": [
+            "h2-g42",
+            "h2-g43"
+          ],
+          "sentences": [
+            "h2-l18-s01",
+            "h2-l18-s02",
+            "h2-l18-s03",
+            "h2-l18-s04",
+            "h2-l18-s08",
+            "h2-l18-s09",
+            "h2-l18-s10",
+            "h2-l18-s11",
+            "h2-l18-s15",
+            "h2-l18-s16",
+            "h2-l18-s17",
+            "h2-l18-s18",
+            "h2-l18-s21",
+            "h2-l18-s22",
+            "h2-l18-s23",
+            "h2-l18-s24",
+            "h2-l18-s27",
+            "h2-l18-s28"
+          ],
+          "practice": [
+            "h2-l18-s05",
+            "h2-l18-s06",
+            "h2-l18-s07",
+            "h2-l18-s12",
+            "h2-l18-s13",
+            "h2-l18-s14",
+            "h2-l18-s19",
+            "h2-l18-s20",
+            "h2-l18-s25",
+            "h2-l18-s26",
+            "h2-l18-s29",
+            "h2-l18-s30"
+          ],
+          "review": [
+            "h2-l17-s08",
+            "h2-l17-s20"
+          ],
+          "variants": [
+            "h2-l18-v01",
+            "h2-l18-v02",
+            "h2-l18-v03",
+            "h2-l18-v04",
+            "h2-l18-v05",
+            "h2-l18-v06",
+            "h2-l18-v07",
+            "h2-l18-v08",
+            "h2-l18-v09"
+          ],
+          "write": [
+            "词|ci2",
+            "记得|ji4 de5",
+            "忘|wang4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l18-s08",
+              "gap": 2,
+              "wrong": [
+                "远|yuan3",
+                "贵|gui4"
+              ]
+            },
+            {
+              "s": "h2-l18-s21",
+              "gap": 1,
+              "wrong": [
+                "最|zui4",
+                "跟|gen1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "词|ci2",
+                "本子|ben3 zi5",
+                "笔|bi3"
+              ],
+              "sentences": [
+                "h2-l18-s01",
+                "h2-l18-s02",
+                "h2-l18-s03",
+                "h2-l18-s04"
+              ],
+              "practice": [
+                "h2-l18-s05",
+                "h2-l18-s06",
+                "h2-l18-s07"
+              ],
+              "variants": [
+                "h2-l18-v01",
+                "h2-l18-v02"
+              ]
+            },
+            {
+              "words": [
+                "错|cuo4"
+              ],
+              "grammar": [
+                "h2-g42"
+              ],
+              "sentences": [
+                "h2-l18-s08",
+                "h2-l18-s09",
+                "h2-l18-s10",
+                "h2-l18-s11"
+              ],
+              "practice": [
+                "h2-l18-s12",
+                "h2-l18-s13",
+                "h2-l18-s14"
+              ],
+              "variants": [
+                "h2-l18-v03",
+                "h2-l18-v04"
+              ]
+            },
+            {
+              "words": [
+                "记得|ji4 de5",
+                "忘|wang4"
+              ],
+              "sentences": [
+                "h2-l18-s15",
+                "h2-l18-s16",
+                "h2-l18-s17",
+                "h2-l18-s18"
+              ],
+              "practice": [
+                "h2-l18-s19",
+                "h2-l18-s20"
+              ],
+              "variants": [
+                "h2-l18-v05",
+                "h2-l18-v06"
+              ]
+            },
+            {
+              "words": [
+                "正|zheng4"
+              ],
+              "grammar": [
+                "h2-g43"
+              ],
+              "sentences": [
+                "h2-l18-s21",
+                "h2-l18-s22",
+                "h2-l18-s23",
+                "h2-l18-s24"
+              ],
+              "practice": [
+                "h2-l18-s25",
+                "h2-l18-s26"
+              ],
+              "variants": [
+                "h2-l18-v07",
+                "h2-l18-v08"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l18-s27",
+                "h2-l18-s28"
+              ],
+              "practice": [
+                "h2-l18-s29",
+                "h2-l18-s30"
+              ],
+              "review": [
+                "h2-l17-s08",
+                "h2-l17-s20"
+              ],
+              "variants": [
+                "h2-l18-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr05",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Bald ist Prüfung“ und „Schon wieder vergessen“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l19",
+          "title": "Fertig!",
+          "goal": "Du kannst sagen, was fertig ist, was du gelernt hast und was erst danach kommt.",
+          "scene": "Nach der Prüfung vergleichen Lena und die anderen ihre Antworten.",
+          "kind": "neu",
+          "words": [
+            "题|ti2",
+            "完|wan2",
+            "时|shi2"
+          ],
+          "grammar": [
+            "h2-g44",
+            "h2-g45",
+            "h2-g46"
+          ],
+          "sentences": [
+            "h2-l19-s01",
+            "h2-l19-s02",
+            "h2-l19-s03",
+            "h2-l19-s04",
+            "h2-l19-s08",
+            "h2-l19-s09",
+            "h2-l19-s12",
+            "h2-l19-s13",
+            "h2-l19-s14",
+            "h2-l19-s17",
+            "h2-l19-s18",
+            "h2-l19-s21",
+            "h2-l19-s22",
+            "h2-l19-s23",
+            "h2-l19-s26",
+            "h2-l19-s27"
+          ],
+          "practice": [
+            "h2-l19-s05",
+            "h2-l19-s06",
+            "h2-l19-s07",
+            "h2-l19-s10",
+            "h2-l19-s11",
+            "h2-l19-s15",
+            "h2-l19-s16",
+            "h2-l19-s19",
+            "h2-l19-s20",
+            "h2-l19-s24",
+            "h2-l19-s25",
+            "h2-l19-s28",
+            "h2-l19-s29"
+          ],
+          "review": [
+            "h2-l18-s09",
+            "h2-l18-s21"
+          ],
+          "variants": [
+            "h2-l19-v01",
+            "h2-l19-v02",
+            "h2-l19-v03",
+            "h2-l19-v04",
+            "h2-l19-v05",
+            "h2-l19-v06",
+            "h2-l19-v07",
+            "h2-l19-v08",
+            "h2-l19-v09"
+          ],
+          "write": [
+            "完|wan2",
+            "开始|kai1 shi3"
+          ],
+          "drills": [
+            {
+              "s": "h2-l19-s01",
+              "gap": 2,
+              "wrong": [
+                "远|yuan3",
+                "贵|gui4"
+              ]
+            },
+            {
+              "s": "h2-l19-s12",
+              "gap": 3,
+              "wrong": [
+                "很|hen3",
+                "往|wang3"
+              ]
+            },
+            {
+              "s": "h2-l19-s21",
+              "gap": 2,
+              "wrong": [
+                "很|hen3",
+                "最|zui4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "题|ti2",
+                "完|wan2"
+              ],
+              "grammar": [
+                "h2-g44"
+              ],
+              "sentences": [
+                "h2-l19-s01",
+                "h2-l19-s02",
+                "h2-l19-s03",
+                "h2-l19-s04"
+              ],
+              "practice": [
+                "h2-l19-s05",
+                "h2-l19-s06",
+                "h2-l19-s07"
+              ],
+              "variants": [
+                "h2-l19-v01",
+                "h2-l19-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l19-s08",
+                "h2-l19-s09"
+              ],
+              "practice": [
+                "h2-l19-s10",
+                "h2-l19-s11"
+              ],
+              "variants": [
+                "h2-l19-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g45"
+              ],
+              "sentences": [
+                "h2-l19-s12",
+                "h2-l19-s13",
+                "h2-l19-s14"
+              ],
+              "practice": [
+                "h2-l19-s15",
+                "h2-l19-s16"
+              ],
+              "variants": [
+                "h2-l19-v04",
+                "h2-l19-v05"
+              ]
+            },
+            {
+              "words": [
+                "时|shi2"
+              ],
+              "sentences": [
+                "h2-l19-s17",
+                "h2-l19-s18"
+              ],
+              "practice": [
+                "h2-l19-s19",
+                "h2-l19-s20"
+              ],
+              "variants": [
+                "h2-l19-v06"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g46"
+              ],
+              "sentences": [
+                "h2-l19-s21",
+                "h2-l19-s22",
+                "h2-l19-s23"
+              ],
+              "practice": [
+                "h2-l19-s24",
+                "h2-l19-s25"
+              ],
+              "variants": [
+                "h2-l19-v07",
+                "h2-l19-v08"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l19-s26",
+                "h2-l19-s27"
+              ],
+              "practice": [
+                "h2-l19-s28",
+                "h2-l19-s29"
+              ],
+              "review": [
+                "h2-l18-s09",
+                "h2-l18-s21"
+              ],
+              "variants": [
+                "h2-l19-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l20",
+          "title": "Die große Prüfung",
+          "goal": "Du kannst erzählen, wer dich etwas tun lässt, und von Schule und Prüfungen in China sprechen.",
+          "scene": "Xinyi erzählt Lena von der großen Prüfung am Ende der Oberstufe.",
+          "kind": "neu",
+          "words": [
+            "高中|gao1 zhong1",
+            "名|ming2",
+            "教|jiao1",
+            "让|rang4"
+          ],
+          "grammar": [
+            "h2-g47",
+            "h2-g48"
+          ],
+          "sentences": [
+            "h2-l20-s01",
+            "h2-l20-s02",
+            "h2-l20-s03",
+            "h2-l20-s06",
+            "h2-l20-s07",
+            "h2-l20-s08",
+            "h2-l20-s09",
+            "h2-l20-s13",
+            "h2-l20-s14",
+            "h2-l20-s18",
+            "h2-l20-s19"
+          ],
+          "practice": [
+            "h2-l20-s04",
+            "h2-l20-s05",
+            "h2-l20-s10",
+            "h2-l20-s11",
+            "h2-l20-s12",
+            "h2-l20-s15",
+            "h2-l20-s16",
+            "h2-l20-s17",
+            "h2-l20-s20",
+            "h2-l20-s21"
+          ],
+          "review": [
+            "h2-l19-s12",
+            "h2-l19-s21"
+          ],
+          "variants": [
+            "h2-l20-v01",
+            "h2-l20-v02",
+            "h2-l20-v03",
+            "h2-l20-v04",
+            "h2-l20-v05",
+            "h2-l20-v06"
+          ],
+          "write": [
+            "让|rang4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l20-s06",
+              "gap": 1,
+              "wrong": [
+                "最|zui4",
+                "往|wang3"
+              ]
+            },
+            {
+              "s": "h2-l20-s07",
+              "gap": 1,
+              "wrong": [
+                "远|yuan3",
+                "贵|gui4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "高中|gao1 zhong1",
+                "名|ming2"
+              ],
+              "sentences": [
+                "h2-l20-s01",
+                "h2-l20-s02",
+                "h2-l20-s03"
+              ],
+              "practice": [
+                "h2-l20-s04",
+                "h2-l20-s05"
+              ],
+              "variants": [
+                "h2-l20-v01",
+                "h2-l20-v02"
+              ]
+            },
+            {
+              "words": [
+                "教|jiao1",
+                "让|rang4"
+              ],
+              "grammar": [
+                "h2-g47"
+              ],
+              "sentences": [
+                "h2-l20-s06",
+                "h2-l20-s07",
+                "h2-l20-s08",
+                "h2-l20-s09"
+              ],
+              "practice": [
+                "h2-l20-s10",
+                "h2-l20-s11",
+                "h2-l20-s12"
+              ],
+              "variants": [
+                "h2-l20-v03",
+                "h2-l20-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l20-s13",
+                "h2-l20-s14"
+              ],
+              "practice": [
+                "h2-l20-s15",
+                "h2-l20-s16",
+                "h2-l20-s17"
+              ],
+              "variants": [
+                "h2-l20-v05"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g48"
+              ],
+              "sentences": [
+                "h2-l20-s18",
+                "h2-l20-s19"
+              ],
+              "practice": [
+                "h2-l20-s20",
+                "h2-l20-s21"
+              ],
+              "review": [
+                "h2-l19-s12",
+                "h2-l19-s21"
+              ],
+              "variants": [
+                "h2-l20-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-t05",
+          "title": "Test: Prüfungszeit",
+          "goal": "Du zeigst, dass du sagen kannst, was bald und gerade passiert, was fertig, richtig oder falsch ist und wer dich etwas tun lässt.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h2-l17-s01",
+            "h2-l17-s03",
+            "h2-l17-s08",
+            "h2-l17-s10",
+            "h2-l17-s15",
+            "h2-l17-s20",
+            "h2-l18-s01",
+            "h2-l18-s08",
+            "h2-l18-s11",
+            "h2-l18-s15",
+            "h2-l18-s21",
+            "h2-l18-s27",
+            "h2-l19-s01",
+            "h2-l19-s04",
+            "h2-l19-s12",
+            "h2-l19-s17",
+            "h2-l19-s21",
+            "h2-l19-s27",
+            "h2-l20-s02",
+            "h2-l20-s06",
+            "h2-l20-s07",
+            "h2-l20-s09",
+            "h2-l20-s13",
+            "h2-l20-s19"
+          ],
+          "write": [
+            "考试|kao3 shi4",
+            "教室|jiao4 shi4",
+            "词|ci2",
+            "记得|ji4 de5",
+            "忘|wang4",
+            "完|wan2",
+            "开始|kai1 shi3",
+            "让|rang4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h2-l17-s01",
+                "h2-l17-s03",
+                "h2-l17-s08",
+                "h2-l17-s10",
+                "h2-l17-s15",
+                "h2-l17-s20",
+                "h2-l18-s01",
+                "h2-l18-s08"
+              ]
+            },
+            {
+              "review": [
+                "h2-l18-s11",
+                "h2-l18-s15",
+                "h2-l18-s21",
+                "h2-l18-s27",
+                "h2-l19-s01",
+                "h2-l19-s04",
+                "h2-l19-s12",
+                "h2-l19-s17"
+              ]
+            },
+            {
+              "review": [
+                "h2-l19-s21",
+                "h2-l19-s27",
+                "h2-l20-s02",
+                "h2-l20-s06",
+                "h2-l20-s07",
+                "h2-l20-s09",
+                "h2-l20-s13",
+                "h2-l20-s19"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
     }
   ]
 }

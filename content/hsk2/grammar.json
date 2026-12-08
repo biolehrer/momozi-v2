@@ -1355,6 +1355,305 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-g40",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 113, 86",
+      "title": "Gleich ist es so weit: 快要 … 了, 就要 … 了",
+      "summary": "快要 … 了 heißt „bald, gleich“: Etwas passiert in Kürze. Steht eine Zeitangabe davor, sagt man 就要 … 了.",
+      "explain": [
+        "快要 (kuài yào) steht vor dem Verb, 了 am Ende: 考试快要开始了。 Die Prüfung fängt gleich an.",
+        "Kürzer geht es mit 快 … 了 oder 要 … 了: 快下课了。 Gleich ist der Unterricht aus. 要上课了。 Gleich fängt der Unterricht an.",
+        "Mit einer Zeitangabe davor steht 就要 … 了: 星期五就要开始考试了。 Schon am Freitag beginnt die Prüfung."
+      ],
+      "patterns": [
+        {
+          "form": "快要 / 快 / 要 + Verb + 了",
+          "de": "bald, gleich …"
+        },
+        {
+          "form": "Zeitangabe + 就要 + Verb + 了",
+          "de": "schon (am …) …"
+        }
+      ],
+      "examples": [
+        "h2-l17-s08",
+        "h2-l17-s09",
+        "h2-l17-s10"
+      ],
+      "pitfalls": [
+        "Mit einer Zeitangabe nur 就要: 八点就要开始了, nicht 八点快要开始了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g41",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 114, 90",
+      "title": "Schon so spät: 都 … 了",
+      "summary": "都 … 了 heißt „schon“ und klingt überrascht: Es ist schon so spät oder so weit.",
+      "explain": [
+        "都 steht vor einer Uhrzeit, einem Tag oder Monat, 了 am Ende: 都一月了！ Es ist schon Januar!",
+        "Oft folgt, was trotzdem noch nicht geschehen ist: 都八点了，王老师还没来。 Es ist schon acht, und Herr Wang ist noch nicht da. Oder was man jetzt tun sollte: 都九点半了，我们走吧！ Es ist schon halb zehn, lass uns gehen!",
+        "Statt einer Zeitangabe geht auch 这么 + Adjektiv: 都这么晚了！ Es ist schon so spät!",
+        "都 kennst du als „alle“ (我们都是学生). Vor einer Zeitangabe mit 了 heißt es „schon“."
+      ],
+      "patterns": [
+        {
+          "form": "都 + Zeitangabe / 这么 + Adjektiv + 了",
+          "de": "schon …"
+        }
+      ],
+      "examples": [
+        "h2-l17-s20",
+        "h2-l17-s21",
+        "h2-l17-s22"
+      ],
+      "pitfalls": [
+        "Ohne 了 geht es nicht: 都八点了, nicht 都八点."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g42",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 118, 104",
+      "title": "Mit Ergebnis: 听懂, 写错",
+      "summary": "Ein zweites Wort nach dem Verb sagt, was dabei herauskommt: 听懂 „hören und verstehen“, 写错 „falsch schreiben“.",
+      "explain": [
+        "Verb + 错 heißt „falsch …“: 写错, 说错, 看错. 我写错了一个字。 Ich habe ein Zeichen falsch geschrieben.",
+        "Verb + 懂 heißt „… und verstehen“: 听懂, 看懂. 你听懂了吗？ Hast du es verstanden?",
+        "Genauso steht 对 für „richtig“: 你说对了。 Du hast recht.",
+        "Verneint wird mit 没: 我没听懂。 Ich habe es nicht verstanden."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 错 / 对 / 懂 (+ 了)",
+          "de": "falsch / richtig / verstanden"
+        },
+        {
+          "form": "没 + Verb + 懂",
+          "de": "nicht verstanden"
+        }
+      ],
+      "examples": [
+        "h2-l18-s08",
+        "h2-l18-s09",
+        "h2-l18-s11"
+      ],
+      "pitfalls": [
+        "Verneint wird mit 没: 我没听懂, nicht 我不听懂. 懂 allein bleibt 不懂: 我不懂。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g43",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 86",
+      "title": "Gerade dabei: 正 … 呢",
+      "summary": "正 vor dem Verb und 呢 am Ende sagen: Das passiert genau jetzt.",
+      "explain": [
+        "正在 … 呢 kennst du. 正 allein heißt dasselbe und betont „genau in diesem Moment“: 我正写汉字呢。 Ich bin gerade dabei, Schriftzeichen zu schreiben.",
+        "Oft sagt ein Satzteil davor, wann: … 的时候 heißt „als, wenn“. 欣怡来的时候，我正写汉字呢。 Als Xinyi kam, schrieb ich gerade Schriftzeichen.",
+        "正想 … 呢 heißt „wollte gerade“: 我正想给你打电话呢！ Ich wollte dich gerade anrufen!"
+      ],
+      "patterns": [
+        {
+          "form": "正 + Verb + 呢",
+          "de": "gerade …"
+        },
+        {
+          "form": "… 的时候，…",
+          "de": "als …, wenn …"
+        }
+      ],
+      "examples": [
+        "h2-l18-s21",
+        "h2-l18-s22",
+        "h2-l18-s23"
+      ],
+      "pitfalls": [
+        "正 braucht etwas nach dem Verb, meist 呢: 我正吃饭呢, nicht nur 我正吃."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g44",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 118",
+      "title": "Fertig und gekonnt: 做完, 学会, 准备好",
+      "summary": "Auch 完, 会 und 好 können nach dem Verb stehen und sagen, was erreicht ist.",
+      "explain": [
+        "Verb + 完 heißt „fertig, zu Ende“: 我做完了。 Ich bin fertig. 你做完第三题了吗？ Hast du Aufgabe drei fertig?",
+        "Verb + 会 heißt „gelernt, sodass man es kann“: 他学会了打篮球。 Er hat Basketball spielen gelernt.",
+        "Verb + 好 heißt „fertig und gut gemacht, bereit“: 我准备好了。 Ich bin bereit.",
+        "Verneint wird mit 没: 我没做完。 Ich bin nicht fertig geworden."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 完 / 会 / 好 + 了",
+          "de": "fertig / gelernt / bereit"
+        },
+        {
+          "form": "没 + Verb + 完",
+          "de": "nicht fertig"
+        }
+      ],
+      "examples": [
+        "h2-l19-s01",
+        "h2-l19-s03",
+        "h2-l19-s04"
+      ],
+      "pitfalls": [
+        "Das Objekt steht nach 完: 我们吃完饭了, nicht 我们吃饭完了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g45",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 115",
+      "title": "Das Ding zuerst: 这些题我都做完了",
+      "summary": "Ist schon klar, um welches Ding es geht, steht es oft am Satzanfang. Danach folgt, wer was damit gemacht hat.",
+      "explain": [
+        "Das Ding steht vorn als Thema: 这些题我都做完了。 Diese Aufgaben habe ich alle fertig.",
+        "Wer es gemacht hat, kann auch fehlen: 这些题都做完了。 Diese Aufgaben sind alle fertig.",
+        "都 bezieht sich dann auf das Ding vorn: „alle diese“.",
+        "Fragen gehen genauso: 第四题你写了什么？ Was hast du bei Aufgabe vier geschrieben?"
+      ],
+      "patterns": [
+        {
+          "form": "Ding + Person + Verb …",
+          "de": "das Ding hat jemand …"
+        },
+        {
+          "form": "Ding + Person + 都 + Verb …",
+          "de": "alle diese … hat jemand …"
+        }
+      ],
+      "examples": [
+        "h2-l19-s12",
+        "h2-l19-s13",
+        "h2-l19-s14"
+      ],
+      "pitfalls": [
+        "Vorn steht nur ein bestimmtes, schon bekanntes Ding (这些题, 那个词), nicht „ein Wort“ mit 一个."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g46",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 89",
+      "title": "Erst das, dann das: 做完再走",
+      "summary": "再 vor dem zweiten Verb heißt hier „erst dann“: 做完再走 „erst fertig machen, dann gehen“.",
+      "explain": [
+        "再 kennst du als „noch einmal“. Steht davor eine Handlung, oft mit 完, heißt 再 „danach, erst dann“: 做完再走吧。 Mach erst fertig, dann geh.",
+        "Das erste Verb kann ein Objekt haben: 你写完这些词再休息。 Schreib erst diese Wörter fertig, dann ruh dich aus.",
+        "Bei getrennten Wörtern steht 完 in der Mitte: 我们考完试再去玩。 Wir gehen erst nach der Prüfung aus."
+      ],
+      "patterns": [
+        {
+          "form": "Verb (+ 完) (+ Objekt) + 再 + Verb",
+          "de": "erst …, dann …"
+        }
+      ],
+      "examples": [
+        "h2-l19-s21",
+        "h2-l19-s22",
+        "h2-l19-s23"
+      ],
+      "pitfalls": [
+        "再 steht nur bei dem, was noch kommt: 做完再走吧. Für Vergangenes passt es nicht: nicht 我昨天做完再走了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g47",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 107, 136",
+      "title": "Jemanden etwas tun lassen: 让, 叫, 请",
+      "summary": "让, 叫 und 请 stehen vor einer Person. Danach folgt, was die Person tun soll oder darf.",
+      "explain": [
+        "让 heißt „lassen“: jemanden etwas tun lassen, weil man es will oder erlaubt. 妈妈让我在家学习。 Mama lässt mich zu Hause lernen.",
+        "叫 heißt „auffordern“: 王老师叫我们写汉字。 Herr Wang lässt uns Schriftzeichen schreiben.",
+        "请 ist höflich, „bitten“ oder „einladen“: 我想请你吃饭。 Ich möchte dich zum Essen einladen.",
+        "Verneint wird vor 让: 妈妈不让我玩手机。 Mama lässt mich nicht am Handy spielen."
+      ],
+      "patterns": [
+        {
+          "form": "让 / 叫 / 请 + Person + Verb",
+          "de": "jemanden … lassen, bitten"
+        },
+        {
+          "form": "不让 + Person + Verb",
+          "de": "nicht … lassen"
+        }
+      ],
+      "examples": [
+        "h2-l20-s06",
+        "h2-l20-s08",
+        "h2-l20-s09"
+      ],
+      "pitfalls": [
+        "让 braucht eine Person, die etwas tut. „Etwas liegen lassen“ (Ich habe mein Heft zu Hause gelassen) ist kein 让."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g48",
+      "level": 2,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Die große Prüfung",
+      "summary": "Am Ende der Oberstufe (高中) schreiben Schülerinnen und Schüler in China den 高考 (gāo kǎo), die landesweite Aufnahmeprüfung für die Hochschulen.",
+      "explain": [
+        "2026 begann der 高考 am 7. Juni. Je nach Provinz dauerte er zwei bis vier Tage.",
+        "Angemeldet hatten sich 2026 landesweit 12,9 Millionen Menschen, so das Bildungsministerium.",
+        "1977 wurde der 高考 wieder eingeführt. Vom 28. November bis 25. Dezember schrieben rund 5,7 Millionen junge Menschen mit. Die Hochschulen nahmen 273.000 auf, Nachaufnahmen Anfang 1978 eingerechnet."
+      ],
+      "patterns": [
+        {
+          "form": "高考 (gāo kǎo)",
+          "de": "Aufnahmeprüfung für die Hochschulen"
+        },
+        {
+          "form": "考大学 (kǎo dà xué)",
+          "de": "die Aufnahmeprüfung für die Uni machen"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "考 nimmt ein Objekt, 考试 nicht: 考汉语, nicht 考试汉语."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

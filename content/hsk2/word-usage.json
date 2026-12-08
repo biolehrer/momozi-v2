@@ -4,7 +4,10 @@
     "by": "Claude",
     "date": "2026-12-08"
   },
-  "usage": {},
+  "usage": {
+    "正|zheng4": "Vor dem Verb „gerade“; betont den Moment und hat meist 呢 am Ende: 我正写汉字呢。 Ohne Betonung reicht 在.",
+    "时|shi2": "Nach einer Handlung kurz für … 的时候, „wenn, während“: 上课时 heißt dasselbe wie 上课的时候."
+  },
   "groups": [
     {
       "id": "station",
@@ -491,6 +494,129 @@
         }
       ],
       "tip": "别走！ und 不要走！ heißen beide „Geh nicht!“. 不 allein verneint nur eine Aussage: 我不走。"
+    },
+    {
+      "id": "bald",
+      "de": "bald, gleich",
+      "lines": [
+        {
+          "words": [
+            "快|kuai4"
+          ],
+          "text": "Heißt vor allem „schnell“: 快来！"
+        },
+        {
+          "words": [
+            "快要|kuai4 yao4"
+          ],
+          "text": "„Bald, gleich“, mit 了 am Ende: 快要下课了。 Kürzer geht 快 … 了. Mit einer Zeitangabe davor steht 就要 … 了."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Komm schnell!“",
+          "answer": "快|kuai4",
+          "wrong": [
+            "快要|kuai4 yao4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wort",
+      "de": "Wort",
+      "lines": [
+        {
+          "words": [
+            "字|zi4"
+          ],
+          "text": "Ein einzelnes Schriftzeichen: 写字, Zeichen schreiben."
+        },
+        {
+          "words": [
+            "词|ci2"
+          ],
+          "text": "Ein Wort, oft aus zwei Zeichen: 汉字 ist ein 词 aus zwei 字."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Wie schreibt man dieses Zeichen?“",
+          "answer": "字|zi4",
+          "wrong": [
+            "词|ci2"
+          ]
+        },
+        {
+          "text": "„Heute haben wir zehn neue Wörter gelernt.“",
+          "answer": "词|ci2",
+          "wrong": [
+            "字|zi4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frage",
+      "de": "Frage, Aufgabe",
+      "lines": [
+        {
+          "words": [
+            "问题|wen4 ti2"
+          ],
+          "text": "Eine Frage, die man stellt, oder ein Problem: 我有一个问题。"
+        },
+        {
+          "words": [
+            "题|ti2"
+          ],
+          "text": "Eine Aufgabe in der Prüfung oder im Heft: 第三题, Aufgabe drei."
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Ich habe eine Frage.“",
+          "answer": "问题|wen4 ti2",
+          "wrong": [
+            "题|ti2"
+          ]
+        },
+        {
+          "text": "In der Prüfung: „Aufgabe drei habe ich nicht verstanden.“",
+          "answer": "题|ti2",
+          "wrong": [
+            "问题|wen4 ti2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lassen",
+      "de": "lassen",
+      "lines": [
+        {
+          "words": [
+            "叫|jiao4"
+          ],
+          "text": "Heißt vor allem „heißen“ und „rufen“: 我叫丽娜。"
+        },
+        {
+          "words": [
+            "让|rang4"
+          ],
+          "text": "„Lassen, erlauben“ vor einer Person und einem Verb: 妈妈让我在家学习。"
+        }
+      ],
+      "tip": "Vor einer Person heißt auch 叫 „auffordern“: 老师叫我们写汉字。 Für „erlauben“ nimmt man meist 让.",
+      "quiz": [
+        {
+          "text": "„Wie heißt du?“",
+          "answer": "叫|jiao4",
+          "wrong": [
+            "让|rang4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -514,13 +640,6 @@
         "面条儿|mian4 tiao2 r5"
       ],
       "why": "面 kommt im Kurs nur als Endung der Ortswörter (前面, 后面); Nudeln heißen hier 面条儿."
-    },
-    {
-      "words": [
-        "就|jiu4",
-        "都|dou1"
-      ],
-      "why": "Deutsches „schon“: 就 übt HSK 2 als „gleich“ und „dann“, 都 heißt im Kurs „alle“; „schon“ kommt bei beiden später."
     },
     {
       "words": [
@@ -561,11 +680,57 @@
     },
     {
       "words": [
-        "已经|yi3 jing1",
         "就|jiu4",
+        "已经|yi3 jing1",
         "都|dou1"
       ],
-      "why": "Deutsches „schon“ heißt im Kurs vorerst 已经. 就 übt HSK 2 als „gleich“ und „dann“, 都 als „alle“; 都 … 了 „schon so spät“ kommt später mit eigener Karte."
+      "why": "Deutsches „schon“: „bereits“ heißt 已经. 都 … 了 klingt überrascht (都八点了). 就 heißt im Kurs „gleich, genau“ und „dann“, mit Zeitangabe steht es in 就要 … 了."
+    },
+    {
+      "words": [
+        "就|jiu4",
+        "快要|kuai4 yao4"
+      ],
+      "why": "Deutsches „gleich“: 就 heißt im Kurs „gleich, genau“ bei Orten (就在前面) und „dann“; 快要 … 了 heißt „bald, in Kürze“."
+    },
+    {
+      "words": [
+        "名|ming2",
+        "名字|ming2 zi5",
+        "广场|guang3 chang3"
+      ],
+      "why": "Deutsches „Name“ und „Platz“: 名 übt der Kurs als Platz in einer Rangfolge (第一名). Den Namen nennt man mit 名字, einen Platz in der Stadt mit 广场."
+    },
+    {
+      "words": [
+        "头|tou2",
+        "开始|kai1 shi3"
+      ],
+      "why": "Deutsches „Anfang“: 头 übt der Kurs als „Kopf“ (头疼); „anfangen, Anfang“ heißt 开始."
+    },
+    {
+      "words": [
+        "正|zheng4",
+        "在|zai4",
+        "正在|zheng4 zai4"
+      ],
+      "why": "Deutsches „gerade“: 在, 正在 und 正 vor dem Verb heißen alle „gerade dabei“. 正 betont den Moment und hat meist 呢 am Ende; das erklärt die Karte zu 正 … 呢."
+    },
+    {
+      "words": [
+        "正|zheng4",
+        "对|dui4"
+      ],
+      "why": "Deutsches „richtig“: „richtig, stimmt“ heißt 对; 正 übt der Kurs als „gerade (dabei)“."
+    },
+    {
+      "words": [
+        "时|shi2",
+        "时候|shi2 hou5",
+        "时间|shi2 jian1",
+        "小时|xiao3 shi2"
+      ],
+      "why": "Deutsches „Zeit“: 时 übt der Kurs nur nach einer Handlung, kurz für … 的时候. „Zeit, die man hat“ heißt 时间, „Stunde“ 小时; das erklärt HSK 1."
     }
   ]
 }
