@@ -336,6 +336,175 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-st03",
+      "title": "Morgens um sechs",
+      "scene": "Paul läuft jeden Morgen. Am Sonntag läuft Lena einmal mit.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st03-01",
+          "zh": "保罗每天早上六点跑步。",
+          "words": [
+            "保罗|bao3 luo2",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "跑步|pao3 bu4"
+          ],
+          "spoken": "bao3 luo2/mei3/tian1/zao3 shang5/liu4/dian2/pao3 bu4 .",
+          "de": "Paul läuft jeden Morgen um sechs."
+        },
+        {
+          "id": "h2-st03-02",
+          "zh": "星期天，丽娜想跟他一起跑跑步。",
+          "words": [
+            "星期天|xing1 qi1 tian1",
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "跟|gen1",
+            "他|ta1",
+            "一起|yi4 qi3",
+            "跑跑步|pao3 pao5 bu4"
+          ],
+          "spoken": "xing1 qi1 tian1 , li4 na4/xiang3/gen1/ta1/yi4 qi2/pao3 pao5 bu4 .",
+          "de": "Am Sonntag will Lena mal mitlaufen.",
+          "lit": "Am Sonntag möchte Lena mit ihm zusammen ein bisschen laufen."
+        },
+        {
+          "id": "h2-st03-03",
+          "zh": "保罗跑得比丽娜快多了。",
+          "words": [
+            "保罗|bao3 luo2",
+            "跑|pao3",
+            "得|de5",
+            "比|bi3",
+            "丽娜|li4 na4",
+            "快|kuai4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "bao3 luo2/pao3/de5/bi3/li4 na4/kuai4/duo1/le5 .",
+          "de": "Paul läuft viel schneller als Lena."
+        },
+        {
+          "id": "h2-st03-04",
+          "zh": "丽娜在一个广场上休息了一下。",
+          "words": [
+            "丽娜|li4 na4",
+            "在|zai4",
+            "一|yi1",
+            "个|ge4",
+            "广场|guang3 chang3",
+            "上|shang4",
+            "休息|xiu1 xi5",
+            "了|le5",
+            "一下|yi2 xia4"
+          ],
+          "spoken": "li4 na4/zai4/yi2/ge5/guang2 chang3/shang5/xiu1 xi5/le5/yi2 xia4 .",
+          "de": "Lena ruht sich auf einem Platz kurz aus.",
+          "lit": "Lena hat sich auf einem Platz kurz ausgeruht."
+        },
+        {
+          "id": "h2-st03-05",
+          "zh": "广场上有很多人，他们在跳舞。丽娜也跟他们一起跳舞。",
+          "words": [
+            "广场|guang3 chang3",
+            "上|shang4",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "他们|ta1 men5",
+            "在|zai4",
+            "跳舞|tiao4 wu3",
+            "丽娜|li4 na4",
+            "也|ye3",
+            "跟|gen1",
+            "他们|ta1 men5",
+            "一起|yi4 qi3",
+            "跳舞|tiao4 wu3"
+          ],
+          "spoken": "guang2 chang3/shang5/you2/hen3/duo1/ren2 , ta1 men5/zai4/tiao4 wu3 . li4 na4/ye3/gen1/ta1 men5/yi4 qi3/tiao4 wu3 .",
+          "de": "Auf dem Platz sind viele Leute und tanzen. Lena tanzt mit ihnen.",
+          "lit": "Auf dem Platz gibt es viele Leute, sie tanzen gerade. Lena tanzt auch mit ihnen zusammen.",
+          "note": "Solche Gruppen tanzen abends, manche auch früh am Morgen, meist ältere Frauen: 广场舞, siehe die Kultur-Karte „Tanzen auf dem Platz“."
+        },
+        {
+          "id": "h2-st03-06",
+          "zh": "现在丽娜星期天早上不跑步了，她去广场跳舞！",
+          "words": [
+            "现在|xian4 zai4",
+            "丽娜|li4 na4",
+            "星期天|xing1 qi1 tian1",
+            "早上|zao3 shang5",
+            "不|bu4",
+            "跑步|pao3 bu4",
+            "了|le5",
+            "她|ta1",
+            "去|qu4",
+            "广场|guang3 chang3",
+            "跳舞|tiao4 wu3"
+          ],
+          "spoken": "xian4 zai4/li4 na4/xing1 qi1 tian1/zao3 shang5/bu4/pao3 bu4/le5 , ta1/qu4/guang2 chang3/tiao4 wu3 !",
+          "de": "Jetzt läuft Lena sonntagmorgens nicht mehr: Sie geht auf den Platz tanzen!",
+          "lit": "Jetzt läuft Lena am Sonntagmorgen nicht mehr, sie geht auf den Platz tanzen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann läuft Paul?",
+          "options": [
+            "jeden Morgen um sechs",
+            "jeden Abend um sechs",
+            "nur sonntags"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht Lena jetzt am Sonntagmorgen?",
+          "options": [
+            "Sie tanzt auf dem Platz.",
+            "Sie läuft mit Paul.",
+            "Sie schläft lange."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st03-03",
+          "gap": 3,
+          "wrong": [
+            "从|cong2",
+            "跟|gen1"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st03-02",
+          "gap": 3,
+          "wrong": [
+            "离|li2",
+            "比|bi3"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "跑步|pao3 bu4",
+            "跳舞|tiao4 wu3",
+            "广场|guang3 chang3",
+            "早上|zao3 shang5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

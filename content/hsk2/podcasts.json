@@ -609,6 +609,282 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-pc03",
+      "title": "Haoran und der Sport",
+      "scene": "Haoran erzählt von seinen Hobbys. Xinyi fragt nach.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-pc03-01",
+          "who": "haoran",
+          "zh": "大家好！我是浩然。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/hao4 ran2 .",
+          "de": "Hallo zusammen! Ich bin Haoran."
+        },
+        {
+          "id": "h2-pc03-02",
+          "who": "xinyi",
+          "zh": "我是欣怡。浩然，你有什么爱好？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "有|you3",
+            "什么|shen2 me5",
+            "爱好|ai4 hao4"
+          ],
+          "spoken": "wo3/shi4/xin1 yi2 . hao4 ran2 , ni2/you3/shen2 me5/ai4 hao4 ?",
+          "de": "Ich bin Xinyi. Haoran, was für Hobbys hast du?"
+        },
+        {
+          "id": "h2-pc03-03",
+          "who": "haoran",
+          "zh": "我喜欢运动，篮球、足球什么的。",
+          "words": [
+            "我|wo3",
+            "喜欢|xi3 huan5",
+            "运动|yun4 dong4",
+            "篮球|lan2 qiu2",
+            "足球|zu2 qiu2",
+            "什么|shen2 me5",
+            "的|de5"
+          ],
+          "spoken": "wo2/xi3 huan5/yun4 dong4 , lan2 qiu2 , zu2 qiu2/shen2 me5/de5 .",
+          "de": "Ich mag Sport: Basketball, Fußball und so.",
+          "lit": "Ich mag Sport, Basketball, Fußball und so weiter."
+        },
+        {
+          "id": "h2-pc03-04",
+          "who": "xinyi",
+          "zh": "你经常打篮球吗？",
+          "words": [
+            "你|ni3",
+            "经常|jing1 chang2",
+            "打|da3",
+            "篮球|lan2 qiu2",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/jing1 chang2/da3/lan2 qiu2/ma5 ?",
+          "de": "Spielst du oft Basketball?"
+        },
+        {
+          "id": "h2-pc03-05",
+          "who": "haoran",
+          "zh": "不经常，有时跟公司的人一起打。",
+          "words": [
+            "不|bu4",
+            "经常|jing1 chang2",
+            "有时|you3 shi2",
+            "跟|gen1",
+            "公司|gong1 si1",
+            "的|de5",
+            "人|ren2",
+            "一起|yi4 qi3",
+            "打|da3"
+          ],
+          "spoken": "bu4/jing1 chang2 , you3 shi2/gen1/gong1 si1/de5/ren2/yi4 qi2/da3 .",
+          "de": "Nicht oft. Ab und zu mit Leuten aus der Firma.",
+          "lit": "Nicht oft, manchmal spiele ich mit Leuten aus der Firma zusammen."
+        },
+        {
+          "id": "h2-pc03-06",
+          "who": "xinyi",
+          "zh": "你最喜欢什么运动？",
+          "words": [
+            "你|ni3",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "什么|shen2 me5",
+            "运动|yun4 dong4"
+          ],
+          "spoken": "ni3/zui4/xi3 huan5/shen2 me5/yun4 dong4 ?",
+          "de": "Welchen Sport magst du am liebsten?"
+        },
+        {
+          "id": "h2-pc03-07",
+          "who": "haoran",
+          "zh": "我最喜欢在家吃包子，看球！",
+          "words": [
+            "我|wo3",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "在|zai4",
+            "家|jia1",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "看|kan4",
+            "球|qiu2"
+          ],
+          "spoken": "wo3/zui4/xi3 huan5/zai4/jia1/chi1/bao1 zi5 , kan4/qiu2 !",
+          "de": "Am liebsten esse ich zu Hause Baozi und schaue Spiele!",
+          "lit": "Ich mag am meisten: zu Hause Baozi essen, Ballspiele anschauen!"
+        },
+        {
+          "id": "h2-pc03-08",
+          "who": "xinyi",
+          "zh": "那不是运动！",
+          "words": [
+            "那|na4",
+            "不|bu4",
+            "是|shi4",
+            "运动|yun4 dong4"
+          ],
+          "spoken": "na4/bu2/shi4/yun4 dong4 !",
+          "de": "Das ist kein Sport!"
+        },
+        {
+          "id": "h2-pc03-09",
+          "who": "haoran",
+          "zh": "你呢？",
+          "words": [
+            "你|ni3",
+            "呢|ne5"
+          ],
+          "spoken": "ni3/ne5 ?",
+          "de": "Und du?"
+        },
+        {
+          "id": "h2-pc03-10",
+          "who": "xinyi",
+          "zh": "我每天早上跑步。明天你跟我一起跑吧！",
+          "words": [
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "跑步|pao3 bu4",
+            "明天|ming2 tian1",
+            "你|ni3",
+            "跟|gen1",
+            "我|wo3",
+            "一起|yi4 qi3",
+            "跑|pao3",
+            "吧|ba5"
+          ],
+          "spoken": "wo2/mei3/tian1/zao3 shang5/pao3 bu4 . ming2 tian1/ni3/gen1/wo3/yi4 qi2/pao3/ba5 !",
+          "de": "Ich laufe jeden Morgen. Lauf morgen mit mir!",
+          "lit": "Ich laufe jeden Morgen. Lauf morgen mit mir zusammen!"
+        },
+        {
+          "id": "h2-pc03-11",
+          "who": "haoran",
+          "zh": "好啊！你跑步，我吃包子。",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "你|ni3",
+            "跑步|pao3 bu4",
+            "我|wo3",
+            "吃|chi1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "hao3/a5 ! ni2/pao3 bu4 , wo3/chi1/bao1 zi5 .",
+          "de": "Gern! Du läufst, und ich esse Baozi.",
+          "lit": "Gut! Du läufst, ich esse Baozi."
+        },
+        {
+          "id": "h2-pc03-12",
+          "who": "xinyi",
+          "zh": "明天早上六点，我在你家门口等你！大家再见！",
+          "words": [
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "我|wo3",
+            "在|zai4",
+            "你|ni3",
+            "家|jia1",
+            "门口|men2 kou3",
+            "等|deng3",
+            "你|ni3",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "ming2 tian1/zao3 shang5/liu4/dian3 , wo3/zai4/ni3/jia1/men2 kou3/deng2/ni3 ! da4 jia1/zai4 jian4 !",
+          "de": "Morgen früh um sechs warte ich vor deiner Tür! Tschüss, alle zusammen!",
+          "lit": "Morgen früh um sechs warte ich am Eingang deines Hauses auf dich! Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie oft spielt Haoran Basketball?",
+          "options": [
+            "ab und zu",
+            "jeden Tag",
+            "nie"
+          ],
+          "answer": 0,
+          "at": "h2-pc03-05"
+        },
+        {
+          "type": "who",
+          "line": "h2-pc03-08"
+        },
+        {
+          "type": "gap",
+          "line": "h2-pc03-05",
+          "gap": 3,
+          "wrong": [
+            "从|cong2",
+            "离|li2"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-pc03-03",
+            "h2-pc03-05",
+            "h2-pc03-07",
+            "h2-pc03-10",
+            "h2-pc03-11"
+          ]
+        },
+        {
+          "q": "Was macht Xinyi jeden Morgen?",
+          "options": [
+            "Sie läuft.",
+            "Sie spielt Basketball.",
+            "Sie isst Baozi."
+          ],
+          "answer": 0,
+          "at": "h2-pc03-10"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-pc03-06",
+            "h2-pc03-07",
+            "h2-pc03-08"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

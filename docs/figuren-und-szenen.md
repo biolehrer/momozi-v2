@@ -193,9 +193,15 @@ Gleiche Regeln wie bei HSK 1. Die Texte stehen hinter der Lektion oder dem Train
 | Training nach „Im Netz ist es billiger“ | Podcast „Im Netz oder im Laden?“ | Xinyi kauft lieber mit Freunden im Kaufhaus ein, Haoran alles im Netz, auch Äpfel, für 3000 Yuan im Monat. |
 | Zu lang! | Gespräch „Eine Hose für den Bruder“ | Lena kauft eine Hose für ihren Bruder: Die schwarze ist zu lang, die weiße 200 Yuan teurer, die kleinere passt. |
 | Ein Paket für Hamburg | Geschichte „Ein Apfel zu Heiligabend“ | Am 24. Dezember kostet im Kaufhaus ein Apfel 20 Yuan. Xinyi schenkt Lena einen, und Lena mag ihn nicht essen, so teuer war er. |
+| Training nach „Jeden Morgen laufen“ | Podcast „Haoran und der Sport“ | Haoran spielt ab und zu mit Leuten aus der Firma Basketball, am liebsten isst er aber zu Hause Baozi und schaut Spiele. Xinyi läuft jeden Morgen und will morgen um sechs vor seiner Tür auf ihn warten. |
+| Schneller als ich | Gespräch „Im Schwimmbad“ | Im Schwimmbad der Uni lobt ein Sportlehrer Lena. Lena findet sich zu langsam, Xinyi schwimmt viel schneller als sie. |
+| Tanzen auf dem Platz | Geschichte „Morgens um sechs“ | Paul läuft jeden Morgen um sechs. Am Sonntag läuft Lena mit, ruht sich auf einem Platz aus und tanzt dort mit. Seitdem tanzt sie sonntagmorgens, statt zu laufen. |
 
 Was die HSK-2-Texte über die Figuren festlegen:
 
 - Paul wohnt in Haus Nummer 5 (五号楼) im 三楼, auf Deutsch im zweiten Stock. Von der Bushaltestelle geht man nach links und am Supermarkt nach rechts. In Haus 3 wohnt ein Mädchen, das mit Pauls Tochter in eine Klasse geht.
 - Haoran und Xinyi gehen zu Fuß fünf Minuten zur Firma und zur Uni und fahren unter der Woche nicht U-Bahn.
 - Haoran kauft fast alles im Netz, auch Äpfel, und gibt dort etwa 3000 Yuan im Monat aus. Xinyi kauft lieber mit Freunden im Kaufhaus ein, Kleidung aus dem Netz hatte bei ihr schon die falsche Farbe.
+- Haoran spielt ab und zu mit Leuten aus der Firma Basketball; am liebsten isst er zu Hause Baozi und schaut Ballspiele.
+- Xinyi läuft jeden Morgen und schwimmt viel schneller als Lena.
+- Paul läuft jeden Morgen um sechs. Lena tanzt sonntagmorgens mit einer Gruppe auf einem Platz.
