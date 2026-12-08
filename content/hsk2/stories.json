@@ -838,6 +838,170 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-st06",
+      "title": "Der Fisch bleibt",
+      "scene": "Zum Neujahrsessen steht ein ganzer Fisch auf dem Tisch. Lena schmeckt er sehr.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st06-01",
+          "zh": "过年的时候，欣怡的奶奶做了一条大鱼。",
+          "words": [
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "奶奶|nai3 nai5",
+            "做|zuo4",
+            "了|le5",
+            "一|yi1",
+            "条|tiao2",
+            "大|da4",
+            "鱼|yu2"
+          ],
+          "spoken": "guo4 nian2/de5/shi2 hou5 , xin1 yi2/de5/nai3 nai5/zuo4/le5/yi4/tiao2/da4/yu2 .",
+          "de": "Zu Neujahr hat Xinyis Oma einen großen Fisch gekocht.",
+          "lit": "Zu Neujahr hat Xinyis Oma einen großen Fisch gemacht."
+        },
+        {
+          "id": "h2-st06-02",
+          "zh": "大家吃着饭，说着话，都很高兴。",
+          "words": [
+            "大家|da4 jia1",
+            "吃|chi1",
+            "着|zhe5",
+            "饭|fan4",
+            "说|shuo1|说话",
+            "着|zhe5",
+            "话|hua4|说话",
+            "都|dou1",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "da4 jia1/chi1/zhe5/fan4 , shuo1/zhe5/hua4 , dou1/hen3/gao1 xing4 .",
+          "de": "Alle essen, reden und sind fröhlich.",
+          "lit": "Alle essen und reden dabei, alle sind sehr froh."
+        },
+        {
+          "id": "h2-st06-03",
+          "zh": "鱼很好吃，丽娜想吃完。",
+          "words": [
+            "鱼|yu2",
+            "很|hen3",
+            "好吃|hao3 chi1",
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "吃|chi1",
+            "完|wan2"
+          ],
+          "spoken": "yu2/hen2/hao3 chi1 , li4 na4/xiang3/chi1/wan2 .",
+          "de": "Der Fisch ist sehr lecker. Lena möchte ihn aufessen."
+        },
+        {
+          "id": "h2-st06-04",
+          "zh": "奶奶笑着说，鱼不能吃完。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "鱼|yu2",
+            "不|bu4",
+            "能|neng2",
+            "吃|chi1",
+            "完|wan2"
+          ],
+          "spoken": "nai3 nai5/xiao4/zhe5/shuo1 , yu2/bu4/neng2/chi1/wan2 .",
+          "de": "Oma sagt lachend, den Fisch darf man nicht aufessen.",
+          "lit": "Oma sagt lachend, den Fisch kann man nicht aufessen.",
+          "note": "鱼 (yú) klingt wie 余 (yú) „Überfluss“. Darum isst man ihn am Neujahrsabend nicht ganz auf: 年年有余, jedes Jahr mehr als genug (Kultur-Karte „Das Frühlingsfest“)."
+        },
+        {
+          "id": "h2-st06-05",
+          "zh": "丽娜不吃鱼了。",
+          "words": [
+            "丽娜|li4 na4",
+            "不|bu4",
+            "吃|chi1",
+            "鱼|yu2",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/bu4/chi1/yu2/le5 .",
+          "de": "Lena isst keinen Fisch mehr."
+        },
+        {
+          "id": "h2-st06-06",
+          "zh": "她高高兴兴地吃了一块肉。",
+          "words": [
+            "她|ta1",
+            "高高兴兴|gao1 gao1 xing4 xing4",
+            "地|de5",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "块|kuai4",
+            "肉|rou4"
+          ],
+          "spoken": "ta1/gao1 gao1 xing4 xing4/de5/chi1/le5/yi2/kuai4/rou4 .",
+          "de": "Sie isst fröhlich ein Stück Fleisch.",
+          "lit": "Sie hat fröhlich ein Stück Fleisch gegessen.",
+          "note": "块 zählt auch Stücke: 一块肉 ein Stück Fleisch."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Oma gekocht?",
+          "options": [
+            "einen großen Fisch",
+            "einen Kuchen",
+            "Nudeln"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was sagt Oma über den Fisch?",
+          "options": [
+            "Man darf ihn nicht aufessen.",
+            "Er ist nicht lecker.",
+            "Er ist zu klein."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st06-06",
+          "gap": 2,
+          "wrong": [
+            "得|de5",
+            "着|zhe5"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st06-04",
+          "gap": 2,
+          "wrong": [
+            "得|de5",
+            "在|zai4"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "鱼|yu2",
+            "肉|rou4",
+            "奶奶|nai3 nai5",
+            "高兴|gao1 xing4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

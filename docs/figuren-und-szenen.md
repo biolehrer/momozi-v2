@@ -202,6 +202,9 @@ Gleiche Regeln wie bei HSK 1. Die Texte stehen hinter der Lektion oder dem Train
 | Training nach „Schon wieder vergessen“ | Podcast „Die Nacht vor der Prüfung“ | Xinyi hat ab Montag Prüfungen, lernt jeden Abend und geht um zwölf schlafen; gestern rief Haoran genau dann an. Er selbst ging als Schüler um zwei schlafen und war in der Prüfung sehr müde. |
 | Fertig! | Gespräch „Eine Frage zur Prüfung“ | Lena hat in Aufgabe drei 忙 statt 忘 geschrieben, weil sie zu schnell war. Herr Wang rät: erst fertig schreiben, dann noch einmal nachsehen. |
 | Die große Prüfung | Geschichte „Die Beste der Klasse“ | Xinyi war in der Oberstufe Klassenbeste, ihre Mutter ließ sie jeden Abend lernen. Jetzt lässt sie Lena jeden Abend zehn Schriftzeichen schreiben und nicht ins Kino gehen. |
+| Training nach „Wer ist wer?“ | Podcast „Neujahr bei Haoran“ | Zum Frühlingsfest war Haoran bei seiner Familie, diesmal auch der Freund seiner Schwester: groß, lacht gern. Die Mutter fragt nach Haorans Freundin, und er sagt „nächstes Jahr“, wie schon im letzten Jahr. |
+| Die Tür steht offen | Gespräch „Opa fragt“ | Am Neujahrsabend zeigt Xinyis Opa Lena den Fisch an der Tür und fragt, wann man in Deutschland Neujahr feiert. Er lobt ihr Chinesisch, Lena antwortet bescheiden. |
+| Alle sind fröhlich | Geschichte „Der Fisch bleibt“ | Xinyis Oma hat einen großen Fisch gekocht. Lena möchte ihn aufessen, doch Oma sagt lachend, den Fisch isst man nicht auf. Lena isst fröhlich ein Stück Fleisch. |
 
 Was die HSK-2-Texte über die Figuren festlegen:
 
@@ -213,3 +216,4 @@ Was die HSK-2-Texte über die Figuren festlegen:
 - Paul läuft jeden Morgen um sechs. Lena tanzt sonntagmorgens mit einer Gruppe auf einem Platz.
 - Haoran ist im Winter erkältet und hat jeden Abend um zehn Feierabend. Lena holt ihm Medizin aus der Apotheke und bringt ihm grünen Tee; er hätte lieber Kaffee.
 - Xinyi hat im Januar selbst Prüfungen und geht dann um zwölf schlafen. Haoran ging als Schüler um zwei schlafen. Xinyi war in der Oberstufe Klassenbeste; jetzt lässt sie Lena jeden Abend zehn Schriftzeichen schreiben.
+- Zum Frühlingsfest war der feste Freund von Haorans älterer Schwester bei Haorans Familie; er ist groß und lacht gern. Haorans Mutter fragt Haoran nach einer Freundin, und er sagt schon zum zweiten Mal „nächstes Jahr“. Xinyis Opa lobt Lenas Chinesisch.

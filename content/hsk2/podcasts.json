@@ -1460,6 +1460,269 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-pc06",
+      "title": "Neujahr bei Haoran",
+      "scene": "Haoran war über Neujahr bei seinen Eltern. Es gab einen neuen Gast.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-pc06-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi."
+        },
+        {
+          "id": "h2-pc06-02",
+          "who": "haoran",
+          "zh": "我是浩然。大家过年好！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "大家|da4 jia1",
+            "过年|guo4 nian2",
+            "好|hao3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . da4 jia1/guo4 nian2/hao3 !",
+          "de": "Ich bin Haoran. Frohes neues Jahr, alle zusammen!",
+          "note": "过年好 wünscht man sich zum chinesischen Neujahr, dem Frühlingsfest."
+        },
+        {
+          "id": "h2-pc06-03",
+          "who": "xinyi",
+          "zh": "浩然，过年的时候你回家了吗？",
+          "words": [
+            "浩然|hao4 ran2",
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "你|ni3",
+            "回|hui2",
+            "家|jia1",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "hao4 ran2 , guo4 nian2/de5/shi2 hou5/ni3/hui2/jia1/le5/ma5 ?",
+          "de": "Haoran, bist du über Neujahr nach Hause gefahren?"
+        },
+        {
+          "id": "h2-pc06-04",
+          "who": "haoran",
+          "zh": "回了。今年我姐姐的男朋友也来了！",
+          "words": [
+            "回|hui2",
+            "了|le5",
+            "今年|jin1 nian2",
+            "我|wo3",
+            "姐姐|jie3 jie5",
+            "的|de5",
+            "男朋友|nan2 peng2 you5",
+            "也|ye3",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "hui2/le5 . jin1 nian2/wo2/jie3 jie5/de5/nan2 peng2 you5/ye3/lai2/le5 !",
+          "de": "Ja. Dieses Jahr ist auch der Freund meiner Schwester gekommen!",
+          "lit": "Bin zurückgefahren. Dieses Jahr ist der Freund meiner älteren Schwester auch gekommen!"
+        },
+        {
+          "id": "h2-pc06-05",
+          "who": "xinyi",
+          "zh": "他怎么样？",
+          "words": [
+            "他|ta1",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ta1/zen3 me5 yang4 ?",
+          "de": "Wie ist er?"
+        },
+        {
+          "id": "h2-pc06-06",
+          "who": "haoran",
+          "zh": "他个子高高的，很爱笑。",
+          "words": [
+            "他|ta1",
+            "个子|ge4 zi5",
+            "高高|gao1 gao1",
+            "的|de5",
+            "很|hen3",
+            "爱|ai4",
+            "笑|xiao4"
+          ],
+          "spoken": "ta1/ge4 zi5/gao1 gao1/de5 , hen3/ai4/xiao4 .",
+          "de": "Er ist richtig groß und lacht sehr gern.",
+          "lit": "Er: Statur groß-groß, lacht sehr gern."
+        },
+        {
+          "id": "h2-pc06-07",
+          "who": "xinyi",
+          "zh": "你妈妈喜欢他吗？",
+          "words": [
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "喜欢|xi3 huan5",
+            "他|ta1",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/ma1 ma5/xi3 huan5/ta1/ma5 ?",
+          "de": "Mag deine Mutter ihn?"
+        },
+        {
+          "id": "h2-pc06-08",
+          "who": "haoran",
+          "zh": "非常喜欢！她还问我：“浩然，你的女朋友呢？”",
+          "words": [
+            "非常|fei1 chang2",
+            "喜欢|xi3 huan5",
+            "她|ta1",
+            "还|hai2",
+            "问|wen4",
+            "我|wo3",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "的|de5",
+            "女朋友|nv3 peng2 you5",
+            "呢|ne5"
+          ],
+          "spoken": "fei1 chang2/xi3 huan5 ! ta1/hai2/wen4/wo3 : hao4 ran2 , ni3/de5/nv3 peng2 you5/ne5 ?",
+          "de": "Sehr! Sie hat mich auch gefragt: „Haoran, wo ist deine Freundin?“"
+        },
+        {
+          "id": "h2-pc06-09",
+          "who": "xinyi",
+          "zh": "你怎么说？",
+          "words": [
+            "你|ni3",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "ni2/zen3 me5/shuo1 ?",
+          "de": "Was hast du gesagt?",
+          "lit": "Du sagst wie?"
+        },
+        {
+          "id": "h2-pc06-10",
+          "who": "haoran",
+          "zh": "我说：“明年！”",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "明年|ming2 nian2"
+          ],
+          "spoken": "wo3/shuo1 : ming2 nian2 !",
+          "de": "Ich habe gesagt: „Nächstes Jahr!“"
+        },
+        {
+          "id": "h2-pc06-11",
+          "who": "xinyi",
+          "zh": "去年你也说“明年”！",
+          "words": [
+            "去年|qu4 nian2",
+            "你|ni3",
+            "也|ye3",
+            "说|shuo1",
+            "明年|ming2 nian2"
+          ],
+          "spoken": "qu4 nian2/ni2/ye3/shuo1/ming2 nian2 !",
+          "de": "Letztes Jahr hast du auch „nächstes Jahr“ gesagt!"
+        },
+        {
+          "id": "h2-pc06-12",
+          "who": "haoran",
+          "zh": "好，我们不说这个了。大家再见！",
+          "words": [
+            "好|hao3",
+            "我们|wo3 men5",
+            "不|bu4",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3 , wo3 men5/bu4/shuo1/zhe4 ge5/le5 . da4 jia1/zai4 jian4 !",
+          "de": "Gut, lassen wir das. Tschüss, alle zusammen!",
+          "lit": "Gut, darüber reden wir nicht mehr. Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer war dieses Jahr auch bei Haorans Familie?",
+          "options": [
+            "der Freund seiner Schwester",
+            "seine Freundin",
+            "Xinyi"
+          ],
+          "answer": 0,
+          "at": "h2-pc06-04"
+        },
+        {
+          "type": "who",
+          "line": "h2-pc06-11"
+        },
+        {
+          "type": "gap",
+          "line": "h2-pc06-04",
+          "gap": 7,
+          "wrong": [
+            "很|hen3",
+            "太|tai4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-pc06-03",
+            "h2-pc06-04",
+            "h2-pc06-06",
+            "h2-pc06-08",
+            "h2-pc06-10"
+          ]
+        },
+        {
+          "q": "Wonach fragt Haorans Mutter?",
+          "options": [
+            "nach seiner Freundin",
+            "nach seiner Arbeit",
+            "nach dem Essen"
+          ],
+          "answer": 0,
+          "at": "h2-pc06-08"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-pc06-09",
+            "h2-pc06-10",
+            "h2-pc06-11"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

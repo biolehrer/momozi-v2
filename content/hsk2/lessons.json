@@ -4980,6 +4980,16 @@
           }
         },
         {
+          "id": "h2-pc06",
+          "title": "Neujahr bei Haoran",
+          "goal": "Du hörst, wie Haoran Neujahr gefeiert hat, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l23",
           "title": "Die Tür steht offen",
           "goal": "Du kannst sagen, wo etwas ist und was wo steht, hängt oder geschrieben ist.",
@@ -5176,6 +5186,16 @@
           }
         },
         {
+          "id": "h2-cv06",
+          "title": "Opa fragt",
+          "goal": "Du spielst Lena und antwortest Xinyis Opa auf seine Fragen.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l24",
           "title": "Alle sind fröhlich",
           "goal": "Du kannst sagen, was gerade nebenher geschieht und wie jemand etwas tut.",
@@ -5349,6 +5369,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-st06",
+          "title": "Der Fisch bleibt",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"

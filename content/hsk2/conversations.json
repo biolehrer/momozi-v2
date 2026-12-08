@@ -1742,6 +1742,354 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-cv06",
+      "title": "Opa fragt",
+      "scene": "Neujahrsabend bei Xinyis Großeltern. Im Hof ruft Opa Lena herein, drinnen steht schon das Essen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "yeye": {
+          "name": "爷爷",
+          "de": "Xinyis Opa",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv06-01",
+          "who": "yeye",
+          "zh": "丽娜，快进来！你看，门上画着什么？",
+          "words": [
+            "丽娜|li4 na4",
+            "快|kuai4",
+            "进来|jin4 lai2",
+            "你|ni3",
+            "看|kan4",
+            "门|men2",
+            "上|shang4",
+            "画|hua4",
+            "着|zhe5",
+            "什么|shen2 me5"
+          ],
+          "spoken": "li4 na4 , kuai4/jin4 lai5 ! ni3/kan4 , men2/shang5/hua4/zhe5/shen2 me5 ?",
+          "de": "Lena, komm schnell rein! Schau, was ist auf die Tür gemalt?"
+        },
+        {
+          "id": "h2-cv06-02",
+          "who": "lena",
+          "zh": "画着一条鱼，真好看！",
+          "words": [
+            "画|hua4",
+            "着|zhe5",
+            "一|yi1",
+            "条|tiao2",
+            "鱼|yu2",
+            "真|zhen1",
+            "好看|hao3 kan4"
+          ],
+          "spoken": "hua4/zhe5/yi4/tiao2/yu2 , zhen1/hao3 kan4 !",
+          "de": "Da ist ein Fisch gemalt, wirklich schön!",
+          "lit": "Gemalt ist ein Fisch, wirklich schön!",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv06-02b",
+                "zh": "一条鱼！真好看。",
+                "words": [
+                  "一|yi1",
+                  "条|tiao2",
+                  "鱼|yu2",
+                  "真|zhen1",
+                  "好看|hao3 kan4"
+                ],
+                "spoken": "yi4/tiao2/yu2 ! zhen1/hao3 kan4 .",
+                "de": "Ein Fisch! Wirklich schön."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "门开着，真好看！",
+                "words": [
+                  "门|men2",
+                  "开|kai1",
+                  "着|zhe5",
+                  "真|zhen1",
+                  "好看|hao3 kan4"
+                ],
+                "spoken": "men2/kai1/zhe5 , zhen1/hao3 kan4 !",
+                "de": "Die Tür ist offen, wirklich schön!",
+                "why": "Opa fragt, was auf die Tür gemalt ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv06-03",
+          "who": "yeye",
+          "zh": "对，过年的时候我们都吃鱼。德国人也过年吗？",
+          "words": [
+            "对|dui4",
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我们|wo3 men5",
+            "都|dou1",
+            "吃|chi1",
+            "鱼|yu2",
+            "德国|de2 guo2",
+            "人|ren2",
+            "也|ye3",
+            "过年|guo4 nian2",
+            "吗|ma5"
+          ],
+          "spoken": "dui4 , guo4 nian2/de5/shi2 hou5/wo3 men5/dou1/chi1/yu2 . de2 guo2/ren2/ye3/guo4 nian2/ma5 ?",
+          "de": "Genau, zu Neujahr essen wir alle Fisch. Feiern die Deutschen auch Neujahr?",
+          "note": "鱼 (yú) klingt wie 余 (yú) „Überfluss“: 年年有余, jedes Jahr mehr als genug (Kultur-Karte „Das Frühlingsfest“)."
+        },
+        {
+          "id": "h2-cv06-04",
+          "who": "lena",
+          "zh": "我们一月一号过年。",
+          "words": [
+            "我们|wo3 men5",
+            "一|yi1",
+            "月|yue4",
+            "一|yi1",
+            "号|hao4",
+            "过年|guo4 nian2"
+          ],
+          "spoken": "wo3 men5/yi1/yue4/yi1/hao4/guo4 nian2 .",
+          "de": "Wir feiern Neujahr am ersten Januar.",
+          "note": "过年 heißt Neujahr feiern. Ohne Datum meint man in China das Frühlingsfest, hier mit 一月一号 den 1. Januar.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我们十二月二十四号过年。",
+                "words": [
+                  "我们|wo3 men5",
+                  "十|shi2",
+                  "二|er4",
+                  "月|yue4",
+                  "二|er4",
+                  "十|shi2",
+                  "四|si4",
+                  "号|hao4",
+                  "过年|guo4 nian2"
+                ],
+                "spoken": "wo3 men5/shi2/er4/yue4/er4/shi2/si4/hao4/guo4 nian2 .",
+                "de": "Wir feiern Neujahr am 24. Dezember.",
+                "why": "Am 24. Dezember ist Heiligabend. Neujahr feiert man am 1. Januar."
+              },
+              {
+                "zh": "我们二月过年。",
+                "words": [
+                  "我们|wo3 men5",
+                  "二|er4",
+                  "月|yue4",
+                  "过年|guo4 nian2"
+                ],
+                "spoken": "wo3 men5/er4/yue4/guo4 nian2 .",
+                "de": "Wir feiern Neujahr im Februar.",
+                "why": "Im Februar feiert man dieses Jahr in China das Frühlingsfest. In Deutschland feiert man Neujahr am 1. Januar."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv06-05",
+          "who": "yeye",
+          "zh": "你汉语说得真好！",
+          "words": [
+            "你|ni3",
+            "汉语|han4 yu3",
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3"
+          ],
+          "spoken": "ni3/han4 yu3/shuo1/de5/zhen1/hao3 !",
+          "de": "Du sprichst wirklich gut Chinesisch!"
+        },
+        {
+          "id": "h2-cv06-06",
+          "who": "lena",
+          "zh": "哪里哪里！我说得没有欣怡好。",
+          "words": [
+            "哪里|na3 li3",
+            "哪里|na3 li3",
+            "我|wo3",
+            "说|shuo1",
+            "得|de5",
+            "没有|mei2 you3",
+            "欣怡|xin1 yi2",
+            "好|hao3"
+          ],
+          "spoken": "na2 li5/na2 li5 ! wo3/shuo1/de5/mei2 you3/xin1 yi2/hao3 .",
+          "de": "Ach was! Ich spreche nicht so gut wie Xinyi.",
+          "lit": "Wo, wo! Ich spreche nicht so gut wie Xinyi.",
+          "note": "哪里哪里 (wörtlich „wo, wo?“) ist eine bescheidene Antwort auf ein Lob.",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv06-06b",
+                "zh": "谢谢爷爷！",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "爷爷|ye2 ye5"
+                ],
+                "spoken": "xie4 xie5/ye2 ye5 !",
+                "de": "Danke, Opa!"
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "不客气！",
+                "words": [
+                  "不客气|bu2 ke4 qi5"
+                ],
+                "spoken": "bu2 ke4 qi5 !",
+                "de": "Gern geschehen!",
+                "why": "Auf ein Lob antwortet man nicht mit 不客气, sondern mit 谢谢 oder bescheiden mit 哪里哪里."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv06-07",
+          "who": "yeye",
+          "zh": "丽娜，多吃一点儿鱼吧！",
+          "words": [
+            "丽娜|li4 na4",
+            "多|duo1",
+            "吃|chi1",
+            "一点儿|yi4 dian3 r5",
+            "鱼|yu2",
+            "吧|ba5"
+          ],
+          "spoken": "li4 na4 , duo1/chi1/yi4 dian3 r5/yu2/ba5 !",
+          "de": "Lena, iss ein bisschen mehr Fisch!"
+        },
+        {
+          "id": "h2-cv06-08",
+          "who": "lena",
+          "zh": "谢谢爷爷！这条鱼真好吃！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "爷爷|ye2 ye5",
+            "这|zhe4",
+            "条|tiao2",
+            "鱼|yu2",
+            "真|zhen1",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "xie4 xie5/ye2 ye5 ! zhe4/tiao2/yu2/zhen1/hao3 chi1 !",
+          "de": "Danke, Opa! Der Fisch ist wirklich lecker!",
+          "lit": "Danke, Opa! Dieser Fisch ist wirklich lecker!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢爷爷！这条鱼画得真好！",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "爷爷|ye2 ye5",
+                  "这|zhe4",
+                  "条|tiao2",
+                  "鱼|yu2",
+                  "画|hua4",
+                  "得|de5",
+                  "真|zhen1",
+                  "好|hao3"
+                ],
+                "spoken": "xie4 xie5/ye2 ye5 ! zhe4/tiao2/yu2/hua4/de5/zhen1/hao3 !",
+                "de": "Danke, Opa! Der Fisch ist wirklich gut gemalt!",
+                "why": "Opa bietet dir Fisch zum Essen an. Gemalt ist nur der Fisch an der Tür."
+              },
+              {
+                "zh": "谢谢爷爷！德国人不吃鱼。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "爷爷|ye2 ye5",
+                  "德国|de2 guo2",
+                  "人|ren2",
+                  "不|bu4",
+                  "吃|chi1",
+                  "鱼|yu2"
+                ],
+                "spoken": "xie4 xie5/ye2 ye5 ! de2 guo2/ren2/bu4/chi1/yu2 .",
+                "de": "Danke, Opa! Die Deutschen essen keinen Fisch.",
+                "why": "Das stimmt nicht: Auch in Deutschland isst man Fisch. Und Opa bietet ihn dir gerade freundlich an."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was ist auf die Tür gemalt?",
+          "options": [
+            "ein Fisch",
+            "eine Katze",
+            "ein Haus"
+          ],
+          "answer": 0,
+          "at": "h2-cv06-02"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv06-01",
+          "gap": 8,
+          "wrong": [
+            "得|de5",
+            "在|zai4"
+          ]
+        },
+        {
+          "q": "Wann feiert man in Deutschland Neujahr?",
+          "options": [
+            "am 1. Januar",
+            "am 24. Dezember",
+            "im Februar"
+          ],
+          "answer": 0,
+          "at": "h2-cv06-04"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv06-01",
+            "h2-cv06-03",
+            "h2-cv06-05",
+            "h2-cv06-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv06-03",
+            "h2-cv06-04",
+            "h2-cv06-05"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "鱼|yu2",
+            "门|men2",
+            "爷爷|ye2 ye5",
+            "汉语|han4 yu3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
