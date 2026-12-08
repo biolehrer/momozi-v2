@@ -2182,7 +2182,6 @@ export function miniLandscape(unit: number, W: number, H: number, level = 1): In
     }
     case 'kraeuter': {
       hills2(0.62, 'steil', 0.14, [30, 46], [-10, 4])
-      add(out, 'mist', rect(-2, H * 0.5, W + 4, H * 0.16))
       ground(0.84)
       add(out, 'arch', rect(14, H * 0.84 - 10, 26, 10) + roof(27, H * 0.84 - 9, 34, 5))
       const g = gourd(50, H * 0.84 - 10, 3)
@@ -2207,7 +2206,10 @@ export function miniLandscape(unit: number, W: number, H: number, level = 1): In
       add(out, 'spark', fw2.rays)
       add(out, 'arch', rect(4, H * 0.82 - 9, 70, 9))
       add(out, 'roof', roof(20, H * 0.82 - 8, 32, 5) + roof(56, H * 0.82 - 8, 32, 5))
-      add(out, 'accent', lanternString(8, 72, H * 0.5, 2, 6).bodies)
+      let lanterns = ''
+      for (let x = 12; x < 72; x += 10) lanterns += `M${f(x - 1.6)} ${f(H * 0.56)} a1.6 2 0 1 0 3.2 0 a1.6 2 0 1 0 -3.2 0 Z`
+      add(out, 'ink', `M6 ${f(H * 0.5)} Q40 ${f(H * 0.62)} 76 ${f(H * 0.5)}`)
+      add(out, 'accent', lanterns)
       ground(0.82)
       break
     }
