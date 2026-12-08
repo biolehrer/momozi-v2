@@ -11,6 +11,7 @@
   //   #/zeichen/woerter        Suche (Lupe): geprüfte Wörter, auf Wunsch das Wörterbuch, Auswahl, Vokabelliste einfügen
   //   #/zeichen/decks          Decks: aus den Lektionen, markiert, eigene, HSK 1–6
   //   #/zeichen/deck?id=…      ein Deck
+  //   #/zeichen/geteilt?d=…    ein geteiltes Deck (Link von Freunden): Vorschau und übernehmen
   //   #/zeichen/auswahl?deck=… Wörter für ein Deck aussuchen
   //   #/zeichen/wort?k=…       ein Wort
   //   #/zeichen/ueben          Übungsrunde (?deck=…, ?fortsetzen=1)
@@ -29,6 +30,7 @@
   import Home from './Home.svelte'
   import Library from './Library.svelte'
   import Practice from './Practice.svelte'
+  import SharedDeck from './SharedDeck.svelte'
   import Sketch from './Sketch.svelte'
   import WordPage from './WordPage.svelte'
 
@@ -99,6 +101,8 @@
     <Decks />
   {:else if route.path === '/zeichen/deck'}
     <Deck />
+  {:else if route.path === '/zeichen/geteilt'}
+    <SharedDeck />
   {:else if route.path === '/zeichen/wort'}
     <WordPage />
   {:else}
