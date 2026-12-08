@@ -13965,6 +13965,1405 @@
       "spoken": "ma1 ma5/shuo1 , ta1/hai2/xiang3/zai4/lai2/yi2/ci4 .",
       "de": "Mama sagt, sie möchte noch einmal kommen.",
       "of": "h2-l27-s27"
+    },
+    {
+      "id": "h2-l28-s01",
+      "zh": "星期六是丽娜的生日。",
+      "words": [
+        "星期|xing1 qi1",
+        "六|liu4",
+        "是|shi4",
+        "丽娜|li4 na4",
+        "的|de5",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "xing1 qi1/liu4/shi4/li4 na4/de5/sheng1 ri4 .",
+      "de": "Am Samstag hat Lena Geburtstag.",
+      "lit": "Samstag ist Lenas Geburtstag."
+    },
+    {
+      "id": "h2-l28-s02",
+      "zh": "我们给她过生日吧。",
+      "words": [
+        "我们|wo3 men5",
+        "给|gei3",
+        "她|ta1",
+        "过|guo4",
+        "生日|sheng1 ri4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/gei3/ta1/guo4/sheng1 ri4/ba5 .",
+      "de": "Lass uns ihren Geburtstag feiern.",
+      "lit": "Lass uns für sie den Geburtstag feiern."
+    },
+    {
+      "id": "h2-l28-s03",
+      "zh": "浩然在网上买了一个蛋糕。",
+      "words": [
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "蛋糕|dan4 gao1"
+      ],
+      "spoken": "hao4 ran2/zai4/wang3 shang5/mai3/le5/yi2/ge5/dan4 gao1 .",
+      "de": "Haoran hat im Internet einen Kuchen gekauft."
+    },
+    {
+      "id": "h2-l28-s04",
+      "zh": "生日快乐！",
+      "words": [
+        "生日|sheng1 ri4",
+        "快乐|kuai4 le4"
+      ],
+      "spoken": "sheng1 ri4/kuai4 le4 !",
+      "de": "Alles Gute zum Geburtstag!",
+      "lit": "Fröhlichen Geburtstag!"
+    },
+    {
+      "id": "h2-l28-s05",
+      "zh": "你的生日是几月几号？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "生日|sheng1 ri4",
+        "是|shi4",
+        "几|ji3",
+        "月|yue4",
+        "几|ji3",
+        "号|hao4"
+      ],
+      "spoken": "ni3/de5/sheng1 ri4/shi4/ji3/yue4/ji3/hao4 ?",
+      "de": "Wann hast du Geburtstag?",
+      "lit": "Welcher Monat, welcher Tag ist dein Geburtstag?"
+    },
+    {
+      "id": "h2-l28-s06",
+      "zh": "你想怎么过生日？",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "怎么|zen3 me5",
+        "过|guo4",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "ni2/xiang2/zen3 me5/guo4/sheng1 ri4 ?",
+      "de": "Wie möchtest du deinen Geburtstag feiern?"
+    },
+    {
+      "id": "h2-l28-s07",
+      "zh": "我们要给丽娜过一个快乐的生日！",
+      "words": [
+        "我们|wo3 men5",
+        "要|yao4",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "过|guo4",
+        "一|yi1",
+        "个|ge4",
+        "快乐|kuai4 le4",
+        "的|de5",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "wo3 men5/yao4/gei3/li4 na4/guo4/yi2/ge5/kuai4 le4/de5/sheng1 ri4 !",
+      "de": "Wir wollen Lena einen schönen Geburtstag machen!",
+      "lit": "Wir wollen für Lena einen fröhlichen Geburtstag feiern!"
+    },
+    {
+      "id": "h2-l28-s08",
+      "zh": "丽娜喜欢吃蛋糕吗？",
+      "words": [
+        "丽娜|li4 na4",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "蛋糕|dan4 gao1",
+        "吗|ma5"
+      ],
+      "spoken": "li4 na4/xi3 huan5/chi1/dan4 gao1/ma5 ?",
+      "de": "Isst Lena gern Kuchen?"
+    },
+    {
+      "id": "h2-l28-s09",
+      "zh": "你能帮我吗？",
+      "words": [
+        "你|ni3",
+        "能|neng2",
+        "帮|bang1",
+        "我|wo3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/neng2/bang1/wo3/ma5 ?",
+      "de": "Kannst du mir helfen?"
+    },
+    {
+      "id": "h2-l28-s10",
+      "zh": "浩然帮欣怡买东西。",
+      "words": [
+        "浩然|hao4 ran2",
+        "帮|bang1",
+        "欣怡|xin1 yi2",
+        "买|mai3",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "hao4 ran2/bang1/xin1 yi2/mai3/dong1 xi5 .",
+      "de": "Haoran hilft Xinyi beim Einkaufen."
+    },
+    {
+      "id": "h2-l28-s11",
+      "zh": "保罗也来帮忙。",
+      "words": [
+        "保罗|bao3 luo2",
+        "也|ye3",
+        "来|lai2",
+        "帮忙|bang1 mang2"
+      ],
+      "spoken": "bao3 luo2/ye3/lai2/bang1 mang2 .",
+      "de": "Paul hilft auch mit.",
+      "lit": "Paul kommt auch, um zu helfen."
+    },
+    {
+      "id": "h2-l28-s12",
+      "zh": "谢谢你帮我！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "你|ni3",
+        "帮|bang1",
+        "我|wo3"
+      ],
+      "spoken": "xie4 xie5/ni3/bang1/wo3 !",
+      "de": "Danke für deine Hilfe!",
+      "lit": "Danke, dass du mir hilfst!"
+    },
+    {
+      "id": "h2-l28-s13",
+      "zh": "你帮我看看，这样写对不对？",
+      "words": [
+        "你|ni3",
+        "帮|bang1",
+        "我|wo3",
+        "看看|kan4 kan5",
+        "这样|zhe4 yang4",
+        "写|xie3",
+        "对|dui4",
+        "不|bu4",
+        "对|dui4"
+      ],
+      "spoken": "ni3/bang1/wo3/kan4 kan5 , zhe4 yang4/xie3/dui4/bu5/dui4 ?",
+      "de": "Schau doch mal für mich: Ist das so richtig geschrieben?"
+    },
+    {
+      "id": "h2-l28-s14",
+      "zh": "你能来帮忙吗？",
+      "words": [
+        "你|ni3",
+        "能|neng2",
+        "来|lai2",
+        "帮忙|bang1 mang2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/neng2/lai2/bang1 mang2/ma5 ?",
+      "de": "Kannst du kommen und helfen?"
+    },
+    {
+      "id": "h2-l28-s15",
+      "zh": "我帮你吧。",
+      "words": [
+        "我|wo3",
+        "帮|bang1",
+        "你|ni3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3/bang1/ni3/ba5 .",
+      "de": "Ich helfe dir."
+    },
+    {
+      "id": "h2-l28-v01",
+      "zh": "你能帮我们吗？",
+      "words": [
+        "你|ni3",
+        "能|neng2",
+        "帮|bang1",
+        "我们|wo3 men5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/neng2/bang1/wo3 men5/ma5 ?",
+      "de": "Kannst du uns helfen?",
+      "of": "h2-l28-s09"
+    },
+    {
+      "id": "h2-l28-v02",
+      "zh": "浩然也来帮忙。",
+      "words": [
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "来|lai2",
+        "帮忙|bang1 mang2"
+      ],
+      "spoken": "hao4 ran2/ye3/lai2/bang1 mang2 .",
+      "de": "Haoran hilft auch mit.",
+      "lit": "Haoran kommt auch, um zu helfen.",
+      "of": "h2-l28-s11"
+    },
+    {
+      "id": "h2-l28-s16",
+      "zh": "这是浩然买的蛋糕。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "的|de5",
+        "蛋糕|dan4 gao1"
+      ],
+      "spoken": "zhe4/shi4/hao4 ran2/mai3/de5/dan4 gao1 .",
+      "de": "Das ist der Kuchen, den Haoran gekauft hat."
+    },
+    {
+      "id": "h2-l28-s17",
+      "zh": "欣怡做的菜很好吃。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "做|zuo4",
+        "的|de5",
+        "菜|cai4",
+        "很|hen3",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "xin1 yi2/zuo4/de5/cai4/hen2/hao3 chi1 .",
+      "de": "Das Essen, das Xinyi kocht, ist sehr lecker."
+    },
+    {
+      "id": "h2-l28-s18",
+      "zh": "来的人多吗？",
+      "words": [
+        "来|lai2",
+        "的|de5",
+        "人|ren2",
+        "多|duo1",
+        "吗|ma5"
+      ],
+      "spoken": "lai2/de5/ren2/duo1/ma5 ?",
+      "de": "Kommen viele Leute?",
+      "lit": "Sind es viele Leute, die kommen?"
+    },
+    {
+      "id": "h2-l28-s19",
+      "zh": "你知道丽娜下课的时间吗？",
+      "words": [
+        "你|ni3",
+        "知道|zhi1 dao4",
+        "丽娜|li4 na4",
+        "下课|xia4 ke4",
+        "的|de5",
+        "时间|shi2 jian1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/zhi1 dao4/li4 na4/xia4 ke4/de5/shi2 jian1/ma5 ?",
+      "de": "Weißt du, wann Lena Schluss hat?",
+      "lit": "Kennst du die Uhrzeit, zu der Lena Unterrichtsschluss hat?"
+    },
+    {
+      "id": "h2-l28-s20",
+      "zh": "丽娜喜欢的歌，欣怡都会唱。",
+      "words": [
+        "丽娜|li4 na4",
+        "喜欢|xi3 huan5",
+        "的|de5",
+        "歌|ge1",
+        "欣怡|xin1 yi2",
+        "都|dou1",
+        "会|hui4",
+        "唱|chang4"
+      ],
+      "spoken": "li4 na4/xi3 huan5/de5/ge1 , xin1 yi2/dou1/hui4/chang4 .",
+      "de": "Die Lieder, die Lena mag, kann Xinyi alle singen."
+    },
+    {
+      "id": "h2-l28-s21",
+      "zh": "帮忙的人都来了。",
+      "words": [
+        "帮忙|bang1 mang2",
+        "的|de5",
+        "人|ren2",
+        "都|dou1",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "bang1 mang2/de5/ren2/dou1/lai2/le5 .",
+      "de": "Alle Helfer sind da.",
+      "lit": "Die Leute, die helfen, sind alle gekommen."
+    },
+    {
+      "id": "h2-l28-s22",
+      "zh": "这是我们给丽娜买的礼物。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我们|wo3 men5",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "买|mai3",
+        "的|de5",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "zhe4/shi4/wo3 men5/gei3/li4 na4/mai3/de5/li3 wu4 .",
+      "de": "Das ist das Geschenk, das wir für Lena gekauft haben."
+    },
+    {
+      "id": "h2-l28-v03",
+      "zh": "妈妈做的菜很好吃。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "做|zuo4",
+        "的|de5",
+        "菜|cai4",
+        "很|hen3",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "ma1 ma5/zuo4/de5/cai4/hen2/hao3 chi1 .",
+      "de": "Das Essen, das Mama kocht, ist sehr lecker.",
+      "of": "h2-l28-s17"
+    },
+    {
+      "id": "h2-l28-v04",
+      "zh": "这是我买的书。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "买|mai3",
+        "的|de5",
+        "书|shu1"
+      ],
+      "spoken": "zhe4/shi4/wo2/mai3/de5/shu1 .",
+      "de": "Das ist das Buch, das ich gekauft habe.",
+      "of": "h2-l28-s16"
+    },
+    {
+      "id": "h2-l28-s23",
+      "zh": "星期六我们在保罗家给丽娜过生日。",
+      "words": [
+        "星期|xing1 qi1",
+        "六|liu4",
+        "我们|wo3 men5",
+        "在|zai4",
+        "保罗|bao3 luo2",
+        "家|jia1",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "过|guo4",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "xing1 qi1/liu4/wo3 men5/zai4/bao3 luo2/jia1/gei3/li4 na4/guo4/sheng1 ri4 .",
+      "de": "Am Samstag feiern wir Lenas Geburtstag bei Paul.",
+      "alt": [
+        "我们星期六在保罗家给丽娜过生日。"
+      ]
+    },
+    {
+      "id": "h2-l28-s24",
+      "zh": "这件事情别告诉丽娜！",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事情|shi4 qing5",
+        "别|bie2",
+        "告诉|gao4 su5",
+        "丽娜|li4 na4"
+      ],
+      "spoken": "zhe4/jian4/shi4 qing5/bie2/gao4 su5/li4 na4 !",
+      "de": "Sag Lena nichts davon!",
+      "lit": "Diese Sache sag Lena nicht!"
+    },
+    {
+      "id": "h2-l28-s25",
+      "zh": "丽娜不知道我们给她过生日。",
+      "words": [
+        "丽娜|li4 na4",
+        "不|bu4",
+        "知道|zhi1 dao4",
+        "我们|wo3 men5",
+        "给|gei3",
+        "她|ta1",
+        "过|guo4",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "li4 na4/bu4/zhi1 dao4/wo3 men5/gei3/ta1/guo4/sheng1 ri4 .",
+      "de": "Lena weiß nicht, dass wir ihren Geburtstag feiern."
+    },
+    {
+      "id": "h2-l28-s26",
+      "zh": "浩然买的蛋糕很漂亮。",
+      "words": [
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "的|de5",
+        "蛋糕|dan4 gao1",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "hao4 ran2/mai3/de5/dan4 gao1/hen3/piao4 liang5 .",
+      "de": "Der Kuchen, den Haoran gekauft hat, ist sehr schön."
+    },
+    {
+      "id": "h2-l28-s27",
+      "zh": "你能帮我们买一些水果吗？",
+      "words": [
+        "你|ni3",
+        "能|neng2",
+        "帮|bang1",
+        "我们|wo3 men5",
+        "买|mai3",
+        "一些|yi4 xie1",
+        "水果|shui3 guo3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/neng2/bang1/wo3 men5/mai3/yi4 xie1/shui2 guo3/ma5 ?",
+      "de": "Kannst du für uns etwas Obst kaufen?"
+    },
+    {
+      "id": "h2-l28-v05",
+      "zh": "星期天我们在家给妈妈过生日。",
+      "words": [
+        "星期|xing1 qi1",
+        "天|tian1",
+        "我们|wo3 men5",
+        "在|zai4",
+        "家|jia1",
+        "给|gei3",
+        "妈妈|ma1 ma5",
+        "过|guo4",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "xing1 qi1/tian1/wo3 men5/zai4/jia1/gei3/ma1 ma5/guo4/sheng1 ri4 .",
+      "de": "Am Sonntag feiern wir zu Hause Mamas Geburtstag.",
+      "alt": [
+        "我们星期天在家给妈妈过生日。"
+      ],
+      "of": "h2-l28-s23"
+    },
+    {
+      "id": "h2-l28-v06",
+      "zh": "星期天是我妈妈的生日。",
+      "words": [
+        "星期|xing1 qi1",
+        "天|tian1",
+        "是|shi4",
+        "我|wo3",
+        "妈妈|ma1 ma5",
+        "的|de5",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "xing1 qi1/tian1/shi4/wo3/ma1 ma5/de5/sheng1 ri4 .",
+      "de": "Am Sonntag hat meine Mutter Geburtstag.",
+      "lit": "Sonntag ist der Geburtstag meiner Mutter.",
+      "of": "h2-l28-s01"
+    },
+    {
+      "id": "h2-l29-s01",
+      "zh": "丽娜走进保罗家。",
+      "words": [
+        "丽娜|li4 na4",
+        "走|zou3",
+        "进|jin4",
+        "保罗|bao3 luo2",
+        "家|jia1"
+      ],
+      "spoken": "li4 na4/zou3/jin4/bao3 luo2/jia1 .",
+      "de": "Lena geht in Pauls Wohnung.",
+      "lit": "Lena geht in Pauls Zuhause hinein."
+    },
+    {
+      "id": "h2-l29-s02",
+      "zh": "我们走上三楼。",
+      "words": [
+        "我们|wo3 men5",
+        "走|zou3",
+        "上|shang4",
+        "三|san1",
+        "楼|lou2"
+      ],
+      "spoken": "wo3 men5/zou3/shang4/san1/lou2 .",
+      "de": "Wir gehen in den zweiten Stock hinauf."
+    },
+    {
+      "id": "h2-l29-s03",
+      "zh": "狗跑出门了。",
+      "words": [
+        "狗|gou3",
+        "跑|pao3",
+        "出|chu1",
+        "门|men2",
+        "了|le5"
+      ],
+      "spoken": "gou2/pao3/chu1/men2/le5 .",
+      "de": "Der Hund ist zur Tür hinausgelaufen."
+    },
+    {
+      "id": "h2-l29-s04",
+      "zh": "欣怡拿出手机给丽娜打电话。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "拿|na2",
+        "出|chu1",
+        "手机|shou3 ji1",
+        "给|gei3",
+        "丽娜|li4 na4",
+        "打电话|da3 dian4 hua4"
+      ],
+      "spoken": "xin1 yi2/na2/chu1/shou3 ji1/gei3/li4 na4/da3 dian4 hua4 .",
+      "de": "Xinyi holt ihr Handy heraus und ruft Lena an."
+    },
+    {
+      "id": "h2-l29-s05",
+      "zh": "请进！",
+      "words": [
+        "请|qing3",
+        "进|jin4"
+      ],
+      "spoken": "qing3/jin4 !",
+      "de": "Bitte herein!"
+    },
+    {
+      "id": "h2-l29-s06",
+      "zh": "孩子们跑回房间了。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "跑|pao3",
+        "回|hui2",
+        "房间|fang2 jian1",
+        "了|le5"
+      ],
+      "spoken": "hai2 zi5/men5/pao3/hui2/fang2 jian1/le5 .",
+      "de": "Die Kinder sind in ihr Zimmer zurückgelaufen."
+    },
+    {
+      "id": "h2-l29-s07",
+      "zh": "大家都进房间了。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "进|jin4",
+        "房间|fang2 jian1",
+        "了|le5"
+      ],
+      "spoken": "da4 jia1/dou1/jin4/fang2 jian1/le5 .",
+      "de": "Alle sind ins Zimmer gegangen."
+    },
+    {
+      "id": "h2-l29-v01",
+      "zh": "浩然走进保罗家。",
+      "words": [
+        "浩然|hao4 ran2",
+        "走|zou3",
+        "进|jin4",
+        "保罗|bao3 luo2",
+        "家|jia1"
+      ],
+      "spoken": "hao4 ran2/zou3/jin4/bao3 luo2/jia1 .",
+      "de": "Haoran geht in Pauls Wohnung.",
+      "lit": "Haoran geht in Pauls Zuhause hinein.",
+      "of": "h2-l29-s01"
+    },
+    {
+      "id": "h2-l29-v02",
+      "zh": "猫跑出门了。",
+      "words": [
+        "猫|mao1",
+        "跑|pao3",
+        "出|chu1",
+        "门|men2",
+        "了|le5"
+      ],
+      "spoken": "mao1/pao3/chu1/men2/le5 .",
+      "de": "Die Katze ist zur Tür hinausgelaufen.",
+      "of": "h2-l29-s03"
+    },
+    {
+      "id": "h2-l29-s08",
+      "zh": "你们上来吧！",
+      "words": [
+        "你们|ni3 men5",
+        "上来|shang4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "ni3 men5/shang4 lai5/ba5 !",
+      "de": "Kommt doch herauf!"
+    },
+    {
+      "id": "h2-l29-s09",
+      "zh": "我下去等你。",
+      "words": [
+        "我|wo3",
+        "下去|xia4 qu4",
+        "等|deng3",
+        "你|ni3"
+      ],
+      "spoken": "wo3/xia4 qu5/deng2/ni3 .",
+      "de": "Ich gehe runter und warte auf dich."
+    },
+    {
+      "id": "h2-l29-s10",
+      "zh": "保罗下来了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "下来|xia4 lai2",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/xia4 lai5/le5 .",
+      "de": "Paul ist heruntergekommen."
+    },
+    {
+      "id": "h2-l29-s11",
+      "zh": "我们走路上去吧。",
+      "words": [
+        "我们|wo3 men5",
+        "走路|zou3 lu4",
+        "上去|shang4 qu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zou3 lu4/shang4 qu5/ba5 .",
+      "de": "Lass uns zu Fuß hinaufgehen."
+    },
+    {
+      "id": "h2-l29-s12",
+      "zh": "你上来一下！",
+      "words": [
+        "你|ni3",
+        "上来|shang4 lai2",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "ni3/shang4 lai5/yi2 xia4 !",
+      "de": "Komm mal kurz rauf!"
+    },
+    {
+      "id": "h2-l29-s13",
+      "zh": "外面太冷了，我不想下去。",
+      "words": [
+        "外面|wai4 mian4",
+        "太|tai4",
+        "冷|leng3",
+        "了|le5",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "下去|xia4 qu4"
+      ],
+      "spoken": "wai4 mian5/tai4/leng3/le5 , wo3/bu4/xiang3/xia4 qu5 .",
+      "de": "Draußen ist es zu kalt, ich will nicht runtergehen."
+    },
+    {
+      "id": "h2-l29-s14",
+      "zh": "他们上去了。",
+      "words": [
+        "他们|ta1 men5",
+        "上去|shang4 qu4",
+        "了|le5"
+      ],
+      "spoken": "ta1 men5/shang4 qu5/le5 .",
+      "de": "Sie sind hinaufgegangen."
+    },
+    {
+      "id": "h2-l29-v03",
+      "zh": "你上来吧！",
+      "words": [
+        "你|ni3",
+        "上来|shang4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/shang4 lai5/ba5 !",
+      "de": "Komm doch herauf!",
+      "of": "h2-l29-s08"
+    },
+    {
+      "id": "h2-l29-v04",
+      "zh": "我下去等他们。",
+      "words": [
+        "我|wo3",
+        "下去|xia4 qu4",
+        "等|deng3",
+        "他们|ta1 men5"
+      ],
+      "spoken": "wo3/xia4 qu5/deng3/ta1 men5 .",
+      "de": "Ich gehe runter und warte auf sie.",
+      "of": "h2-l29-s09"
+    },
+    {
+      "id": "h2-l29-s15",
+      "zh": "丽娜走进来了。",
+      "words": [
+        "丽娜|li4 na4",
+        "走|zou3",
+        "进来|jin4 lai2",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/zou3/jin4 lai5/le5 .",
+      "de": "Lena ist hereingekommen."
+    },
+    {
+      "id": "h2-l29-s16",
+      "zh": "大家都站起来了。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "站|zhan4",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "da4 jia1/dou1/zhan4/qi3 lai5/le5 .",
+      "de": "Alle sind aufgestanden."
+    },
+    {
+      "id": "h2-l29-s17",
+      "zh": "孩子们跑过来了。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "跑|pao3",
+        "过来|guo4 lai2",
+        "了|le5"
+      ],
+      "spoken": "hai2 zi5/men5/pao3/guo4 lai5/le5 .",
+      "de": "Die Kinder sind herübergelaufen."
+    },
+    {
+      "id": "h2-l29-s18",
+      "zh": "保罗拿出来一个大蛋糕。",
+      "words": [
+        "保罗|bao3 luo2",
+        "拿|na2",
+        "出来|chu1 lai2",
+        "一|yi1",
+        "个|ge4",
+        "大|da4",
+        "蛋糕|dan4 gao1"
+      ],
+      "spoken": "bao3 luo2/na2/chu1 lai5/yi2/ge5/da4/dan4 gao1 .",
+      "de": "Paul holt einen großen Kuchen heraus."
+    },
+    {
+      "id": "h2-l29-s19",
+      "zh": "你们快过来！",
+      "words": [
+        "你们|ni3 men5",
+        "快|kuai4",
+        "过来|guo4 lai2"
+      ],
+      "spoken": "ni3 men5/kuai4/guo4 lai5 !",
+      "de": "Kommt schnell her!"
+    },
+    {
+      "id": "h2-l29-s20",
+      "zh": "我过去看看。",
+      "words": [
+        "我|wo3",
+        "过去|guo4 qu4",
+        "看看|kan4 kan5"
+      ],
+      "spoken": "wo3/guo4 qu5/kan4 kan5 .",
+      "de": "Ich gehe mal rüber und schaue."
+    },
+    {
+      "id": "h2-l29-s21",
+      "zh": "你坐着吧，别站起来。",
+      "words": [
+        "你|ni3",
+        "坐|zuo4",
+        "着|zhe5",
+        "吧|ba5",
+        "别|bie2",
+        "站|zhan4",
+        "起来|qi3 lai2"
+      ],
+      "spoken": "ni3/zuo4/zhe5/ba5 , bie2/zhan4/qi3 lai5 .",
+      "de": "Bleib sitzen, steh nicht auf."
+    },
+    {
+      "id": "h2-l29-s22",
+      "zh": "他们走上来了。",
+      "words": [
+        "他们|ta1 men5",
+        "走|zou3",
+        "上来|shang4 lai2",
+        "了|le5"
+      ],
+      "spoken": "ta1 men5/zou3/shang4 lai5/le5 .",
+      "de": "Sie sind heraufgekommen."
+    },
+    {
+      "id": "h2-l29-s23",
+      "zh": "这是欣怡给你做的面条儿。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "给|gei3",
+        "你|ni3",
+        "做|zuo4",
+        "的|de5",
+        "面条儿|mian4 tiao2 r5"
+      ],
+      "spoken": "zhe4/shi4/xin1 yi2/gei2/ni3/zuo4/de5/mian4 tiao2 r5 .",
+      "de": "Das sind die Nudeln, die Xinyi für dich gekocht hat."
+    },
+    {
+      "id": "h2-l29-s24",
+      "zh": "这么长的面条儿，我第一次吃！",
+      "words": [
+        "这么|zhe4 me5",
+        "长|chang2",
+        "的|de5",
+        "面条儿|mian4 tiao2 r5",
+        "我|wo3",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "吃|chi1"
+      ],
+      "spoken": "zhe4 me5/chang2/de5/mian4 tiao2 r5 , wo3/di4/yi1/ci4/chi1 !",
+      "de": "So lange Nudeln esse ich zum ersten Mal!"
+    },
+    {
+      "id": "h2-l29-s25",
+      "zh": "中国人过生日的时候吃面条儿。",
+      "words": [
+        "中国|zhong1 guo2",
+        "人|ren2",
+        "过|guo4",
+        "生日|sheng1 ri4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "吃|chi1",
+        "面条儿|mian4 tiao2 r5"
+      ],
+      "spoken": "zhong1 guo2/ren2/guo4/sheng1 ri4/de5/shi2 hou5/chi1/mian4 tiao2 r5 .",
+      "de": "In China isst man zum Geburtstag Nudeln.",
+      "lit": "Chinesen essen Nudeln, wenn sie Geburtstag feiern."
+    },
+    {
+      "id": "h2-l29-s26",
+      "zh": "德国人过生日的时候吃蛋糕。",
+      "words": [
+        "德国|de2 guo2",
+        "人|ren2",
+        "过|guo4",
+        "生日|sheng1 ri4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "吃|chi1",
+        "蛋糕|dan4 gao1"
+      ],
+      "spoken": "de2 guo2/ren2/guo4/sheng1 ri4/de5/shi2 hou5/chi1/dan4 gao1 .",
+      "de": "In Deutschland isst man zum Geburtstag Kuchen.",
+      "lit": "Deutsche essen Kuchen, wenn sie Geburtstag feiern."
+    },
+    {
+      "id": "h2-l29-s27",
+      "zh": "欣怡走进房间来了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "走|zou3",
+        "进|jin4",
+        "房间|fang2 jian1",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/zou3/jin4/fang2 jian1/lai5/le5 .",
+      "de": "Xinyi ist ins Zimmer hereingekommen."
+    },
+    {
+      "id": "h2-l29-v05",
+      "zh": "保罗走进来了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "走|zou3",
+        "进来|jin4 lai2",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/zou3/jin4 lai5/le5 .",
+      "de": "Paul ist hereingekommen.",
+      "of": "h2-l29-s15"
+    },
+    {
+      "id": "h2-l29-v06",
+      "zh": "这是妈妈给你做的面条儿。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "妈妈|ma1 ma5",
+        "给|gei3",
+        "你|ni3",
+        "做|zuo4",
+        "的|de5",
+        "面条儿|mian4 tiao2 r5"
+      ],
+      "spoken": "zhe4/shi4/ma1 ma5/gei2/ni3/zuo4/de5/mian4 tiao2 r5 .",
+      "de": "Das sind die Nudeln, die Mama für dich gekocht hat.",
+      "of": "h2-l29-s23"
+    },
+    {
+      "id": "h2-l29-s28",
+      "zh": "丽娜一进来，大家就站起来唱歌。",
+      "words": [
+        "丽娜|li4 na4",
+        "一|yi1",
+        "进来|jin4 lai2",
+        "大家|da4 jia1",
+        "就|jiu4",
+        "站|zhan4",
+        "起来|qi3 lai2",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "li4 na4/yi2/jin4 lai5 , da4 jia1/jiu4/zhan4/qi3 lai5/chang4/ge1 .",
+      "de": "Kaum kommt Lena herein, stehen alle auf und singen."
+    },
+    {
+      "id": "h2-l29-s29",
+      "zh": "孩子们从房间里跑出来了。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "从|cong2",
+        "房间|fang2 jian1",
+        "里|li3",
+        "跑|pao3",
+        "出来|chu1 lai2",
+        "了|le5"
+      ],
+      "spoken": "hai2 zi5/men5/cong2/fang2 jian1/li5/pao3/chu1 lai5/le5 .",
+      "de": "Die Kinder sind aus ihrem Zimmer herausgelaufen."
+    },
+    {
+      "id": "h2-l29-s30",
+      "zh": "丽娜，你坐下吧。",
+      "words": [
+        "丽娜|li4 na4",
+        "你|ni3",
+        "坐|zuo4",
+        "下|xia4",
+        "吧|ba5"
+      ],
+      "spoken": "li4 na4 , ni3/zuo4/xia4/ba5 .",
+      "de": "Lena, setz dich doch."
+    },
+    {
+      "id": "h2-l29-s31",
+      "zh": "保罗的孩子们也唱了生日歌。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "孩子|hai2 zi5",
+        "们|men5",
+        "也|ye3",
+        "唱|chang4",
+        "了|le5",
+        "生日|sheng1 ri4",
+        "歌|ge1"
+      ],
+      "spoken": "bao3 luo2/de5/hai2 zi5/men5/ye3/chang4/le5/sheng1 ri4/ge1 .",
+      "de": "Pauls Kinder haben auch das Geburtstagslied gesungen."
+    },
+    {
+      "id": "h2-l29-v07",
+      "zh": "狗跑过来了。",
+      "words": [
+        "狗|gou3",
+        "跑|pao3",
+        "过来|guo4 lai2",
+        "了|le5"
+      ],
+      "spoken": "gou2/pao3/guo4 lai5/le5 .",
+      "de": "Der Hund ist herübergelaufen.",
+      "of": "h2-l29-s17"
+    },
+    {
+      "id": "h2-l29-v08",
+      "zh": "老师一进来，大家就站起来。",
+      "words": [
+        "老师|lao3 shi1",
+        "一|yi1",
+        "进来|jin4 lai2",
+        "大家|da4 jia1",
+        "就|jiu4",
+        "站|zhan4",
+        "起来|qi3 lai2"
+      ],
+      "spoken": "lao3 shi1/yi2/jin4 lai5 , da4 jia1/jiu4/zhan4/qi3 lai5 .",
+      "de": "Kaum kommt der Lehrer herein, stehen alle auf.",
+      "of": "h2-l29-s28"
+    },
+    {
+      "id": "h2-l30-s01",
+      "zh": "春天来了，我们去公园玩吧。",
+      "words": [
+        "春天|chun1 tian1",
+        "来|lai2",
+        "了|le5",
+        "我们|wo3 men5",
+        "去|qu4",
+        "公园|gong1 yuan2",
+        "玩|wan2",
+        "吧|ba5"
+      ],
+      "spoken": "chun1 tian1/lai2/le5 , wo3 men5/qu4/gong1 yuan2/wan2/ba5 .",
+      "de": "Der Frühling ist da, lass uns in den Park gehen.",
+      "lit": "Der Frühling ist gekommen, lass uns in den Park gehen und uns vergnügen."
+    },
+    {
+      "id": "h2-l30-s02",
+      "zh": "公园里有很多鸟。",
+      "words": [
+        "公园|gong1 yuan2",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "鸟|niao3"
+      ],
+      "spoken": "gong1 yuan2/li5/you2/hen3/duo1/niao3 .",
+      "de": "Im Park gibt es viele Vögel."
+    },
+    {
+      "id": "h2-l30-s03",
+      "zh": "我希望明天是晴天。",
+      "words": [
+        "我|wo3",
+        "希望|xi1 wang4",
+        "明天|ming2 tian1",
+        "是|shi4",
+        "晴|qing2",
+        "天|tian1"
+      ],
+      "spoken": "wo3/xi1 wang4/ming2 tian1/shi4/qing2/tian1 .",
+      "de": "Ich hoffe, morgen ist es sonnig.",
+      "lit": "Ich hoffe, morgen ist ein sonniger Tag."
+    },
+    {
+      "id": "h2-l30-s04",
+      "zh": "你听，鸟在叫！",
+      "words": [
+        "你|ni3",
+        "听|ting1",
+        "鸟|niao3",
+        "在|zai4",
+        "叫|jiao4"
+      ],
+      "spoken": "ni3/ting1 , niao3/zai4/jiao4 !",
+      "de": "Hör mal, die Vögel zwitschern!",
+      "lit": "Hör mal, die Vögel rufen!"
+    },
+    {
+      "id": "h2-l30-s05",
+      "zh": "丽娜希望爸爸妈妈明年再来北京。",
+      "words": [
+        "丽娜|li4 na4",
+        "希望|xi1 wang4",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "明年|ming2 nian2",
+        "再|zai4",
+        "来|lai2",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "li4 na4/xi1 wang4/ba4 ba5/ma1 ma5/ming2 nian2/zai4/lai2/bei3 jing1 .",
+      "de": "Lena hofft, dass ihre Eltern nächstes Jahr wieder nach Peking kommen."
+    },
+    {
+      "id": "h2-l30-s06",
+      "zh": "那只鸟真漂亮！",
+      "words": [
+        "那|na4",
+        "只|zhi1",
+        "鸟|niao3",
+        "真|zhen1",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "na4/zhi1/niao3/zhen1/piao4 liang5 !",
+      "de": "Der Vogel dort ist wirklich schön!"
+    },
+    {
+      "id": "h2-l30-s07",
+      "zh": "我很喜欢北京的春天。",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "北京|bei3 jing1",
+        "的|de5",
+        "春天|chun1 tian1"
+      ],
+      "spoken": "wo2/hen2/xi3 huan5/bei3 jing1/de5/chun1 tian1 .",
+      "de": "Ich mag den Frühling in Peking sehr."
+    },
+    {
+      "id": "h2-l30-v01",
+      "zh": "公园里有很多花。",
+      "words": [
+        "公园|gong1 yuan2",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "花|hua1"
+      ],
+      "spoken": "gong1 yuan2/li5/you2/hen3/duo1/hua1 .",
+      "de": "Im Park gibt es viele Blumen.",
+      "of": "h2-l30-s02"
+    },
+    {
+      "id": "h2-l30-v02",
+      "zh": "我希望星期天是晴天。",
+      "words": [
+        "我|wo3",
+        "希望|xi1 wang4",
+        "星期|xing1 qi1",
+        "天|tian1",
+        "是|shi4",
+        "晴|qing2",
+        "天|tian1"
+      ],
+      "spoken": "wo3/xi1 wang4/xing1 qi1/tian1/shi4/qing2/tian1 .",
+      "de": "Ich hoffe, am Sonntag ist es sonnig.",
+      "lit": "Ich hoffe, Sonntag ist ein sonniger Tag.",
+      "of": "h2-l30-s03"
+    },
+    {
+      "id": "h2-l30-s08",
+      "zh": "天气虽然不太好，但是我们玩得很高兴。",
+      "words": [
+        "天气|tian1 qi4",
+        "虽然|sui1 ran2",
+        "不|bu4",
+        "太|tai4",
+        "好|hao3",
+        "但是|dan4 shi4",
+        "我们|wo3 men5",
+        "玩|wan2",
+        "得|de5",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "tian1 qi4/sui1 ran2/bu2/tai4/hao3 , dan4 shi4/wo3 men5/wan2/de5/hen3/gao1 xing4 .",
+      "de": "Das Wetter ist zwar nicht besonders, aber wir haben viel Spaß.",
+      "lit": "Das Wetter ist zwar nicht sehr gut, aber wir vergnügen uns sehr fröhlich."
+    },
+    {
+      "id": "h2-l30-s09",
+      "zh": "虽然是四月，但是还很冷。",
+      "words": [
+        "虽然|sui1 ran2",
+        "是|shi4",
+        "四|si4",
+        "月|yue4",
+        "但是|dan4 shi4",
+        "还|hai2",
+        "很|hen3",
+        "冷|leng3"
+      ],
+      "spoken": "sui1 ran2/shi4/si4/yue4 , dan4 shi4/hai2/hen2/leng3 .",
+      "de": "Es ist zwar April, aber noch kalt."
+    },
+    {
+      "id": "h2-l30-s10",
+      "zh": "保罗虽然很忙，但是也来了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "虽然|sui1 ran2",
+        "很|hen3",
+        "忙|mang2",
+        "但是|dan4 shi4",
+        "也|ye3",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/sui1 ran2/hen3/mang2 , dan4 shi4/ye3/lai2/le5 .",
+      "de": "Paul hat zwar viel zu tun, ist aber auch gekommen."
+    },
+    {
+      "id": "h2-l30-s11",
+      "zh": "虽然天阴了，但是没下雨。",
+      "words": [
+        "虽然|sui1 ran2",
+        "天|tian1",
+        "阴|yin1",
+        "了|le5",
+        "但是|dan4 shi4",
+        "没|mei2",
+        "下雨|xia4 yu3"
+      ],
+      "spoken": "sui1 ran2/tian1/yin1/le5 , dan4 shi4/mei2/xia4 yu3 .",
+      "de": "Es hat sich zwar bewölkt, aber es hat nicht geregnet."
+    },
+    {
+      "id": "h2-l30-s12",
+      "zh": "公园虽然离学校很远，但是我们都想去。",
+      "words": [
+        "公园|gong1 yuan2",
+        "虽然|sui1 ran2",
+        "离|li2",
+        "学校|xue2 xiao4",
+        "很|hen3",
+        "远|yuan3",
+        "但是|dan4 shi4",
+        "我们|wo3 men5",
+        "都|dou1",
+        "想|xiang3",
+        "去|qu4"
+      ],
+      "spoken": "gong1 yuan2/sui1 ran2/li2/xue2 xiao4/hen2/yuan3 , dan4 shi4/wo3 men5/dou1/xiang3/qu4 .",
+      "de": "Der Park ist zwar weit von der Uni entfernt, aber wir wollen alle hin."
+    },
+    {
+      "id": "h2-l30-s13",
+      "zh": "虽然有点儿累，但是我很高兴。",
+      "words": [
+        "虽然|sui1 ran2",
+        "有点儿|you3 dian3 r5",
+        "累|lei4",
+        "但是|dan4 shi4",
+        "我|wo3",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "sui1 ran2/you2 dian3 r5/lei4 , dan4 shi4/wo2/hen3/gao1 xing4 .",
+      "de": "Ich bin zwar etwas müde, aber sehr froh."
+    },
+    {
+      "id": "h2-l30-v03",
+      "zh": "虽然是三月，但是还很冷。",
+      "words": [
+        "虽然|sui1 ran2",
+        "是|shi4",
+        "三|san1",
+        "月|yue4",
+        "但是|dan4 shi4",
+        "还|hai2",
+        "很|hen3",
+        "冷|leng3"
+      ],
+      "spoken": "sui1 ran2/shi4/san1/yue4 , dan4 shi4/hai2/hen2/leng3 .",
+      "de": "Es ist zwar März, aber noch kalt.",
+      "of": "h2-l30-s09"
+    },
+    {
+      "id": "h2-l30-v04",
+      "zh": "浩然虽然很忙，但是也来了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "虽然|sui1 ran2",
+        "很|hen3",
+        "忙|mang2",
+        "但是|dan4 shi4",
+        "也|ye3",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/sui1 ran2/hen3/mang2 , dan4 shi4/ye3/lai2/le5 .",
+      "de": "Haoran hat zwar viel zu tun, ist aber auch gekommen.",
+      "of": "h2-l30-s10"
+    },
+    {
+      "id": "h2-l30-s14",
+      "zh": "公园里的花都开了。",
+      "words": [
+        "公园|gong1 yuan2",
+        "里|li3",
+        "的|de5",
+        "花|hua1",
+        "都|dou1",
+        "开|kai1",
+        "了|le5"
+      ],
+      "spoken": "gong1 yuan2/li5/de5/hua1/dou1/kai1/le5 .",
+      "de": "Im Park blühen alle Blumen.",
+      "lit": "Die Blumen im Park sind alle aufgegangen."
+    },
+    {
+      "id": "h2-l30-s15",
+      "zh": "一只鸟飞过来了。",
+      "words": [
+        "一|yi1",
+        "只|zhi1",
+        "鸟|niao3",
+        "飞|fei1",
+        "过来|guo4 lai2",
+        "了|le5"
+      ],
+      "spoken": "yi4/zhi1/niao3/fei1/guo4 lai5/le5 .",
+      "de": "Ein Vogel ist herübergeflogen."
+    },
+    {
+      "id": "h2-l30-s16",
+      "zh": "我希望每天都是晴天。",
+      "words": [
+        "我|wo3",
+        "希望|xi1 wang4",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "是|shi4",
+        "晴|qing2",
+        "天|tian1"
+      ],
+      "spoken": "wo3/xi1 wang4/mei3/tian1/dou1/shi4/qing2/tian1 .",
+      "de": "Ich wünschte, es wäre jeden Tag sonnig.",
+      "lit": "Ich hoffe, jeder Tag ist ein sonniger Tag."
+    },
+    {
+      "id": "h2-l30-s17",
+      "zh": "你希望明年在哪儿过生日？",
+      "words": [
+        "你|ni3",
+        "希望|xi1 wang4",
+        "明年|ming2 nian2",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "过|guo4",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "ni3/xi1 wang4/ming2 nian2/zai4/na3 r5/guo4/sheng1 ri4 ?",
+      "de": "Wo möchtest du nächstes Jahr Geburtstag feiern?",
+      "lit": "Wo hoffst du, nächstes Jahr Geburtstag zu feiern?"
+    },
+    {
+      "id": "h2-l30-s18",
+      "zh": "我们在公园里走了两个小时。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "公园|gong1 yuan2",
+        "里|li3",
+        "走|zou3",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "wo3 men5/zai4/gong1 yuan2/li5/zou3/le5/liang3/ge5/xiao3 shi2 .",
+      "de": "Wir sind zwei Stunden im Park spazieren gegangen.",
+      "lit": "Wir sind im Park zwei Stunden gegangen."
+    },
+    {
+      "id": "h2-l30-v05",
+      "zh": "学校里的花都开了。",
+      "words": [
+        "学校|xue2 xiao4",
+        "里|li3",
+        "的|de5",
+        "花|hua1",
+        "都|dou1",
+        "开|kai1",
+        "了|le5"
+      ],
+      "spoken": "xue2 xiao4/li5/de5/hua1/dou1/kai1/le5 .",
+      "de": "An der Uni blühen alle Blumen.",
+      "lit": "Die Blumen in der Uni sind alle aufgegangen.",
+      "of": "h2-l30-s14"
     }
   ]
 }
