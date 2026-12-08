@@ -1413,6 +1413,335 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-cv05",
+      "title": "Eine Frage zur Prüfung",
+      "scene": "Nach der Prüfung bekommt Lena ihr Blatt zurück. Sie fragt Herrn Wang nach einem Fehler.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "wang": {
+          "name": "王老师",
+          "de": "Herr Wang",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv05-01",
+          "who": "lena",
+          "zh": "王老师，第三题我做错了吗？",
+          "words": [
+            "王|wang2",
+            "老师|lao3 shi1",
+            "第|di4",
+            "三|san1",
+            "题|ti2",
+            "我|wo3",
+            "做|zuo4",
+            "错|cuo4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "wang2/lao3 shi1 , di4/san1/ti2/wo3/zuo4/cuo4/le5/ma5 ?",
+          "de": "Herr Wang, habe ich Aufgabe drei falsch gemacht?",
+          "lit": "Lehrer Wang, Aufgabe drei, habe ich sie falsch gemacht?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "王老师，你做错了吗？",
+                "words": [
+                  "王|wang2",
+                  "老师|lao3 shi1",
+                  "你|ni3",
+                  "做|zuo4",
+                  "错|cuo4",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "wang2/lao3 shi1 , ni3/zuo4/cuo4/le5/ma5 ?",
+                "de": "Herr Wang, haben Sie einen Fehler gemacht?",
+                "why": "Nicht Herr Wang hat die Prüfung geschrieben, sondern du."
+              },
+              {
+                "zh": "王老师，第三题我做完了吗？",
+                "words": [
+                  "王|wang2",
+                  "老师|lao3 shi1",
+                  "第|di4",
+                  "三|san1",
+                  "题|ti2",
+                  "我|wo3",
+                  "做|zuo4",
+                  "完|wan2",
+                  "了|le5",
+                  "吗|ma5"
+                ],
+                "spoken": "wang2/lao3 shi1 , di4/san1/ti2/wo3/zuo4/wan2/le5/ma5 ?",
+                "de": "Herr Wang, bin ich mit Aufgabe drei fertig?",
+                "why": "Ob du fertig bist, weißt du selbst. Du willst wissen, ob du sie falsch gemacht hast."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv05-02",
+          "who": "wang",
+          "zh": "对，你写错了一个字。",
+          "words": [
+            "对|dui4",
+            "你|ni3",
+            "写|xie3",
+            "错|cuo4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "dui4 , ni2/xie3/cuo4/le5/yi2/ge5/zi4 .",
+          "de": "Ja, du hast ein Zeichen falsch geschrieben."
+        },
+        {
+          "id": "h2-cv05-03",
+          "who": "lena",
+          "zh": "哪个字？",
+          "words": [
+            "哪个|na3 ge5",
+            "字|zi4"
+          ],
+          "spoken": "na3 ge5/zi4 ?",
+          "de": "Welches Zeichen?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "几个字？",
+                "words": [
+                  "几|ji3",
+                  "个|ge4",
+                  "字|zi4"
+                ],
+                "spoken": "ji3/ge5/zi4 ?",
+                "de": "Wie viele Zeichen?",
+                "why": "Er hat schon gesagt: ein Zeichen (一个字)."
+              },
+              {
+                "zh": "我写对了！",
+                "words": [
+                  "我|wo3",
+                  "写|xie3",
+                  "对|dui4",
+                  "了|le5"
+                ],
+                "spoken": "wo2/xie3/dui4/le5 !",
+                "de": "Ich habe es richtig geschrieben!",
+                "why": "Herr Wang hat gerade gesagt, dass ein Zeichen falsch ist. Frag lieber, welches."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv05-04",
+          "who": "wang",
+          "zh": "“忘”字，你写了一个“忙”。",
+          "words": [
+            "忘|wang4",
+            "字|zi4",
+            "你|ni3",
+            "写|xie3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "忙|mang2"
+          ],
+          "spoken": "wang4/zi4 , ni2/xie3/le5/yi2/ge5/mang2 .",
+          "de": "Bei 忘 (vergessen) hast du 忙 (beschäftigt) geschrieben.",
+          "lit": "Das Zeichen 忘: Du hast ein 忙 geschrieben.",
+          "note": "忘 und 忙 haben dieselben Teile, 亡 und das Herz 心. Bei 忘 steht das Herz unten, bei 忙 steht es schmal als 忄 links."
+        },
+        {
+          "id": "h2-cv05-05",
+          "who": "lena",
+          "zh": "啊，我写得太快了。",
+          "words": [
+            "啊|a5",
+            "我|wo3",
+            "写|xie3",
+            "得|de5",
+            "太|tai4",
+            "快|kuai4",
+            "了|le5"
+          ],
+          "spoken": "a5 , wo2/xie3/de5/tai4/kuai4/le5 .",
+          "de": "Oh, ich habe zu schnell geschrieben.",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv05-05b",
+                "zh": "对不起，我写得太快了。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "写|xie3",
+                  "得|de5",
+                  "太|tai4",
+                  "快|kuai4",
+                  "了|le5"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo2/xie3/de5/tai4/kuai4/le5 .",
+                "de": "Entschuldigung, ich habe zu schnell geschrieben."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "啊，我写对了。",
+                "words": [
+                  "啊|a5",
+                  "我|wo3",
+                  "写|xie3",
+                  "对|dui4",
+                  "了|le5"
+                ],
+                "spoken": "a5 , wo2/xie3/dui4/le5 .",
+                "de": "Ah, ich habe es richtig geschrieben.",
+                "why": "Herr Wang hat gerade gesagt, dass es falsch ist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv05-06",
+          "who": "wang",
+          "zh": "考试时，写完再看一看。",
+          "words": [
+            "考试|kao3 shi4",
+            "时|shi2",
+            "写|xie3",
+            "完|wan2",
+            "再|zai4",
+            "看一看|kan4 yi5 kan4"
+          ],
+          "spoken": "kao3 shi4/shi2 , xie3/wan2/zai4/kan4 yi5 kan4 .",
+          "de": "Schreib in der Prüfung erst fertig und schau dann noch einmal nach.",
+          "lit": "In der Prüfung: fertig schreiben, dann einmal ansehen."
+        },
+        {
+          "id": "h2-cv05-07",
+          "who": "lena",
+          "zh": "好，谢谢王老师，我知道了！",
+          "words": [
+            "好|hao3",
+            "谢谢|xie4 xie5",
+            "王|wang2",
+            "老师|lao3 shi1",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "了|le5"
+          ],
+          "spoken": "hao3 , xie4 xie5/wang2/lao3 shi1 , wo3/zhi1 dao4/le5 !",
+          "de": "Gut, danke, Herr Wang, jetzt weiß ich Bescheid!",
+          "lit": "Gut, danke Lehrer Wang, ich weiß Bescheid!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我不看了。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "不|bu4",
+                  "看|kan4",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , wo3/bu2/kan4/le5 .",
+                "de": "Okay, ich schaue nicht mehr nach.",
+                "why": "Herr Wang sagt gerade, du sollst alles noch einmal ansehen."
+              },
+              {
+                "zh": "好，谢谢王老师，我写得太慢了！",
+                "words": [
+                  "好|hao3",
+                  "谢谢|xie4 xie5",
+                  "王|wang2",
+                  "老师|lao3 shi1",
+                  "我|wo3",
+                  "写|xie3",
+                  "得|de5",
+                  "太|tai4",
+                  "慢|man4",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , xie4 xie5/wang2/lao3 shi1 , wo2/xie3/de5/tai4/man4/le5 !",
+                "de": "Gut, danke, Herr Wang, ich habe zu langsam geschrieben!",
+                "why": "Dein Fehler war, dass du zu schnell geschrieben hast, nicht zu langsam."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Lena falsch gemacht?",
+          "options": [
+            "ein Zeichen falsch geschrieben",
+            "eine Aufgabe nicht fertig gemacht",
+            "ihren Namen vergessen"
+          ],
+          "answer": 0,
+          "at": "h2-cv05-02"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv05-06",
+          "gap": 4,
+          "wrong": [
+            "正|zheng4",
+            "已经|yi3 jing1"
+          ]
+        },
+        {
+          "q": "Was hat Lena statt 忘 geschrieben?",
+          "options": [
+            "忙",
+            "字",
+            "题"
+          ],
+          "answer": 0,
+          "at": "h2-cv05-04"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv05-02",
+            "h2-cv05-04",
+            "h2-cv05-06"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv05-02",
+            "h2-cv05-03",
+            "h2-cv05-04"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "题|ti2",
+            "字|zi4",
+            "错|cuo4",
+            "老师|lao3 shi1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

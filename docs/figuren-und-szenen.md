@@ -199,6 +199,9 @@ Gleiche Regeln wie bei HSK 1. Die Texte stehen hinter der Lektion oder dem Train
 | In der Apotheke | Gespräch „In der Apotheke“ | Lena holt in der Apotheke Medizin für Haoran, der erkältet ist. Er hat jeden Abend um zehn Feierabend; der Apotheker meint, er sei wohl zu müde, und gibt ein Mittel gegen Erkältung für morgens und abends. |
 | Bleib im Bett! | Podcast „Heißes Wasser“ | Haoran ist erkältet. Mutter, Vater und Schwester raten ihm 多喝热水, Xinyi auch. Zehn Gläser hat er heute getrunken, der Kopf tut trotzdem weh. |
 | Bleib im Bett! | Geschichte „Haoran bleibt im Bett“ | Haoran bleibt erkältet im Bett, seine Katze auch. Lena bringt grünen Tee statt Kaffee, und arbeiten soll er heute nicht. |
+| Training nach „Schon wieder vergessen“ | Podcast „Die Nacht vor der Prüfung“ | Xinyi hat ab Montag Prüfungen, lernt jeden Abend und geht um zwölf schlafen; gestern rief Haoran genau dann an. Er selbst ging als Schüler um zwei schlafen und war in der Prüfung sehr müde. |
+| Fertig! | Gespräch „Eine Frage zur Prüfung“ | Lena hat in Aufgabe drei 忙 statt 忘 geschrieben, weil sie zu schnell war. Herr Wang rät: erst fertig schreiben, dann noch einmal nachsehen. |
+| Die große Prüfung | Geschichte „Die Beste der Klasse“ | Xinyi war in der Oberstufe Klassenbeste, ihre Mutter ließ sie jeden Abend lernen. Jetzt lässt sie Lena jeden Abend zehn Schriftzeichen schreiben und nicht ins Kino gehen. |
 
 Was die HSK-2-Texte über die Figuren festlegen:
 
@@ -209,3 +212,4 @@ Was die HSK-2-Texte über die Figuren festlegen:
 - Xinyi läuft jeden Morgen und schwimmt viel schneller als Lena.
 - Paul läuft jeden Morgen um sechs. Lena tanzt sonntagmorgens mit einer Gruppe auf einem Platz.
 - Haoran ist im Winter erkältet und hat jeden Abend um zehn Feierabend. Lena holt ihm Medizin aus der Apotheke und bringt ihm grünen Tee; er hätte lieber Kaffee.
+- Xinyi hat im Januar selbst Prüfungen und geht dann um zwölf schlafen. Haoran ging als Schüler um zwei schlafen. Xinyi war in der Oberstufe Klassenbeste; jetzt lässt sie Lena jeden Abend zehn Schriftzeichen schreiben.
