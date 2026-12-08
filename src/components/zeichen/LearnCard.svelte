@@ -3,6 +3,9 @@
   // spielt beim Erscheinen und noch einmal, wenn das letzte Zeichen nachgezeichnet ist (replayWord). Hat das Wort einen
   // Gebrauchshinweis oder Wörter mit gleicher deutscher Bedeutung (lib/word-usage.ts), öffnet „Gebrauch“ bzw. „Nicht
   // verwechseln“ unter der Bedeutung ein Fenster damit; auf der Karte selbst ist dafür kein Platz neben dem Zeichenfeld.
+  // Führt eine Einheit mit dem gerade gezeigten Zeichen einen Baustein ein (lib/zeichen/bausteine.ts), steht er mit
+  // Bedeutung und den schon bekannten Zeichen, die ihn teilen, über dem Zeichenfeld; `onchar` meldet das Zeichen, damit
+  // Momo beim ersten Baustein erklären kann, was das ist.
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -14,10 +17,11 @@
   import { wordKey, type Word } from '../../lib/types'
   import { course } from '../../lib/course.svelte'
   import { referenceView } from '../../lib/word-usage'
+  import { bausteinLines } from '../../lib/zeichen/bausteine'
   import Popup from '../Popup.svelte'
   import UsageNotes from '../UsageNotes.svelte'
 
-  let { word, ondone }: { word: Word; ondone: () => void } = $props()
+  let { word, ondone, onchar }: { word: Word; ondone: () => void; onchar?: (ch: string) => void } = $props()
 
   const chars = $derived([...word.s])
   const also = $derived(alsoMeanings(word))
@@ -26,6 +30,8 @@
   let idx = $state(0)
   let traced = $state(false)
   let run = $state(0)
+  const bausteine = $derived(course.data ? bausteinLines(chars[idx], course.data.bausteine) : [])
+  $effect(() => onchar?.(chars[idx]))
 
   function charDone() {
     traced = true
@@ -84,6 +90,12 @@
     {#if chars.length > 1}
       <p class="muted small step">Zeichen {idx + 1} von {chars.length}: <span class="zh">{chars[idx]}</span></p>
     {/if}
+    {#each bausteine as b (b.part)}
+      <p class="baustein">
+        <span class="part zh" lang="zh-Hans">{b.part}</span>
+        <span>Baustein „{b.de}“{#if b.also.length}, auch in <span class="zh" lang="zh-Hans">{b.also.join(' ')}</span>{/if}</span>
+      </p>
+    {/each}
   </div>
 
   <div class="q-stage">
@@ -128,6 +140,26 @@
     padding: 4px 12px;
     border-radius: 999px;
     cursor: pointer;
+  }
+  /* Baustein: klein unter dem Wort, der Teil selbst als Zeichen im Kästchen */
+  .baustein {
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .baustein .part {
+    display: inline-grid;
+    place-items: center;
+    width: 1.9em;
+    height: 1.9em;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface-2);
+    color: var(--ink);
+    font-size: 1.05rem;
   }
   .usage-pop {
     display: flex;
