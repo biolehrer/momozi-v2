@@ -1,5 +1,7 @@
 // Kleine Teststufe (scripts/teststufe/hsk2/): zwei Einheiten HSK 2 mit wenigen Lektionen, Grammatik und Abschluss, damit
-// sich der Pfad mit zwei Stufen prüfen lässt, bevor echte HSK-2-Inhalte kommen. Sie kommt nie in die App; nur der
+// sich der Pfad mit zwei Stufen prüfen lässt, bevor echte HSK-2-Inhalte kommen; dazu ein Abschlusstest im Aufbau von
+// HSK 2 (exam.json: je Teil die nötigen Sätze, die Formen aus HSK 1 mit Sätzen aus dessen Abschlusstest, Gespräch und
+// Frage sowie Schreiben neu, nur mit Wörtern und Zeichen aus HSK 1) und zwei Bausteinen (bausteine.json). Sie kommt nie in die App; nur der
 // Entwicklungsserver lädt sie auf Wunsch (`npm run dev -- --mode teststufe`, src/lib/course.svelte.ts).
 // Dieser Test schickt sie zusammen mit dem echten HSK 1 durch dieselben Regeln wie die Inhaltsprüfung.
 import fs from 'node:fs'
@@ -13,6 +15,7 @@ import { checkCourse, type LevelFiles } from '../content/course-rules.ts'
 import { checkRecap, type RecapLessons } from '../content/recap-rules.ts'
 import { buildReadings } from '../content/rules.ts'
 import { checkZeichenNodes } from '../content/zeichen-rules.ts'
+import { Zerlegung } from '../content/zerlegung.ts'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = <T>(file: string): T => JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8')) as T
@@ -30,7 +33,7 @@ for (const w of extra.words) words.set(wordKey(w), w)
 /** Dateien einer Stufe wie in check-content.ts: HSK 1 aus content/, HSK 2 aus der Teststufe */
 function levelFiles(level: number, dir: string): LevelFiles {
   const files: LevelFiles = { level }
-  for (const kind of ['lessons', 'sentences', 'grammar', 'stories', 'conversations', 'podcasts', 'exam'] as const) {
+  for (const kind of ['lessons', 'sentences', 'grammar', 'stories', 'conversations', 'podcasts', 'exam', 'bausteine'] as const) {
     const file = `${dir}/${kind}.json`
     const data = opt(file)
     if (data) files[kind] = { file, data }
@@ -50,8 +53,10 @@ describe('Teststufe HSK 2', () => {
       readings: buildReadings(dict),
       exceptions,
       today: TODAY,
+      zerlegung: new Zerlegung(read<{ chars: Record<string, string> }>('scripts/content/data/zerlegung.json').chars),
     })
     expect(report.problems).toEqual([])
+    expect(report.summary).toContain('2 Bausteine')
   })
 
   // Die Rundenplanung (plan-rules.ts) braucht mit ganz HSK 1 über eine Minute; sie lief beim Bau der Teststufe ohne

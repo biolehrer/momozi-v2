@@ -23,14 +23,14 @@
     EXAM_ANSWER_TIME,
     EXAM_HEAR_PLAYS,
     EXAM_ITEMS,
-    EXAM_MINUTES,
-    EXAM_PARTS,
     EXAM_PASS,
     SECTION_NAMES,
+    examFacts,
+    examLayout,
     examNeeded,
     examTasks,
     readTime,
-    type ExamSection,
+    sectionsOf,
   } from '../lib/exam'
   import { count, syllabus } from '../lib/syllabus'
   import { route } from '../lib/router.svelte'
@@ -42,9 +42,20 @@
   const shown = levels.filter((l) => l.units.length)
   /** Stufen ohne Lektionen */
   const later = levels.filter((l) => !l.units.length).map((l) => l.level)
-  /** Abschlusstest: so viele Aufgaben, Hören und Lesen mit ihren Teilen */
-  const examTotal = examTasks().length
-  const examSections = (['hoeren', 'lesen'] as ExamSection[]).map((id) => ({ id, parts: EXAM_PARTS.filter((p) => p.section === id) }))
+  /** Abschlusstest einer Stufe: so viele Aufgaben, die Abschnitte mit ihren Teilen, Minuten nach dem Hören */
+  function examInfo(level: number) {
+    const layout = examLayout(level)
+    if (!layout) return undefined
+    return {
+      total: examTasks(layout).length,
+      sections: sectionsOf(layout).map((id) => {
+        const parts = layout.parts.filter((p) => p.section === id)
+        return { id, parts, tasks: parts.reduce((n, p) => n + p.blocks * EXAM_ITEMS, 0) }
+      }),
+      minutes: Math.round(readTime(layout) / 60_000),
+      writing: layout.parts.some((p) => p.section === 'schreiben'),
+    }
+  }
 
   /** offene Einheiten und Lektionen (nach ID); aus dem Lernpfad ist die gewählte Einheit gleich offen */
   const unitId = route.query.get('einheit')
@@ -138,7 +149,7 @@
                     <span class="muted small block"
                       >{@render facts(
                         l.kind === 'test'
-                          ? ['Prüfung', `${examTotal} Aufgaben`, `etwa ${EXAM_MINUTES} Minuten`]
+                          ? ['Prüfung', ...examFacts(lv.level)]
                           : entry.facts,
                       )}</span
                     >
@@ -148,12 +159,13 @@
                 <div class="body">
                   {#if l.goal}<p>{l.goal}</p>{/if}
                   {#if l.scene}<p class="muted small"><RichText text={l.scene} /></p>{/if}
-                  {#if l.kind === 'test'}
+                  {#if l.kind === 'test' && examInfo(lv.level)}
+                    {@const ex = examInfo(lv.level)!}
                     <p class="label">Aufbau wie in der HSK-Prüfung</p>
                     <ul class="grammar">
-                      {#each examSections as sec (sec.id)}
+                      {#each ex.sections as sec (sec.id)}
                         <li>
-                          <span class="g-title">{SECTION_NAMES[sec.id]} · {count(sec.parts.length * EXAM_ITEMS, 'Aufgabe', 'Aufgaben')}</span>
+                          <span class="g-title">{SECTION_NAMES[sec.id]} · {count(sec.tasks, 'Aufgabe', 'Aufgaben')}</span>
                           <span class="muted small">{sec.parts.map((p) => `Teil ${p.number}: ${p.name}`).join(', ')}</span>
                         </li>
                       {/each}
@@ -161,9 +173,9 @@
                     <p class="label">Ablauf</p>
                     <p>
                       Im Hören kommt jede Aufgabe {EXAM_HEAR_PLAYS === 2 ? 'zweimal' : `${EXAM_HEAR_PLAYS}-mal`}, danach bleiben
-                      {EXAM_ANSWER_TIME / 1000} Sekunden für die Antwort. Fürs Lesen hast du {Math.round(readTime() / 60_000)} Minuten. Ob
-                      deine Antworten richtig sind, siehst du erst am Ende. Bestanden hast du ab {Math.round(EXAM_PASS * 100)} Prozent, also
-                      mit {examNeeded(examTotal)} von {examTotal} Punkten.
+                      {EXAM_ANSWER_TIME / 1000} Sekunden für die Antwort. {ex.writing ? 'Für Lesen und Schreiben hast du zusammen' : 'Fürs Lesen hast du'}
+                      {ex.minutes} Minuten. Ob deine Antworten richtig sind, siehst du erst am Ende. Bestanden hast du ab
+                      {Math.round(EXAM_PASS * 100)} Prozent, also mit {examNeeded(ex.total)} von {ex.total} Punkten.
                     </p>
                     <p>
                       Wo die Prüfung Fotos zeigt, wählst du Wörter in Zeichen. Den Test kannst du jederzeit mit anderen Aufgaben wiederholen.

@@ -117,7 +117,8 @@
       "explain": [
         "从 nennt, wo ein Weg oder eine Zeit beginnt, 到, wo sie endet. Beides steht vor dem Verb oder Adjektiv: 从车站到学校要十分钟。 Von der Station bis zur Uni braucht man zehn Minuten.",
         "Das geht auch mit der Zeit: 我从早上到晚上都在学校。 Ich bin von morgens bis abends an der Uni. 都 fasst hier die ganze Zeitspanne zusammen.",
-        "从 allein mit 来 sagt, woher jemand kommt: 他从医院来。 Er kommt aus dem Krankenhaus."
+        "从 allein mit 来 sagt, woher jemand kommt: 他从医院来。 Er kommt vom Krankenhaus.",
+        "从 + Ort vor einem Verb wie 走 sagt, wo entlang es geht: 我们从这儿走吧。 Lass uns hier entlanggehen."
       ],
       "patterns": [
         {
@@ -127,6 +128,10 @@
         {
           "form": "从 + Ort + 来",
           "de": "von … kommen"
+        },
+        {
+          "form": "从 + Ort + 走",
+          "de": "durch / über … gehen"
         }
       ],
       "examples": [
@@ -218,7 +223,7 @@
       "title": "Kultur: Peking denkt in Himmelsrichtungen",
       "summary": "Wer in Peking nach dem Weg fragt, hört oft 往东走 (wǎng dōng zǒu) „nach Osten gehen“ statt „nach links“.",
       "explain": [
-        "Die Straßen in Peking sind wie ein Schachbrett angelegt: Fast alle großen Straßen laufen von Norden nach Süden oder von Osten nach Westen. Eine Zeitung schrieb dazu, jede Kreuzung sei ein Kompass. Deshalb beschreiben viele Pekinger Wege lieber mit Himmelsrichtungen als mit links und rechts.",
+        "Die Straßen in Peking sind wie ein Schachbrett angelegt: Fast alle großen Straßen laufen von Norden nach Süden oder von Osten nach Westen. Deshalb beschreiben viele Pekinger Wege lieber mit Himmelsrichtungen als mit links und rechts.",
         "Die Richtungen stecken auch in Namen: Die U-Bahn hält an 天安门东 (tiān ān mén dōng) und 天安门西 (tiān ān mén xī). Die Ausgänge der U-Bahn tragen Buchstaben, und A liegt oft im Nordwesten.",
         "Wer sich gar nicht mehr auskennt, sagt scherzhaft 找不着北 (zhǎo bu zháo běi): „Ich finde den Norden nicht.“"
       ],
@@ -448,8 +453,8 @@
       "title": "Zählwörter: 一条裤子, 一包东西",
       "summary": "条 zählt lange Dinge wie Hosen, 包 zählt, was in einer Tüte oder Packung steckt.",
       "explain": [
-        "Zwischen Zahl und Nomen steht immer ein Zählwort. Neben 个 gibt es Zählwörter für bestimmte Dinge: 条 für Langes und Schmales, etwa 一条裤子 „eine Hose“.",
-        "Manche Nomen werden selbst zum Zählwort: 一包苹果 „eine Tüte Äpfel“, 一杯茶 „eine Tasse Tee“. Gezählt wird dann der Behälter.",
+        "Zwischen Zahl und Nomen steht immer ein Zählwort. Neben 个 gibt es Zählwörter für bestimmte Dinge: 条 für Langes und Schmales, etwa 一条裤子 „eine Hose“. 块, das du vom Geld kennst, zählt auch Uhren: 一块手表 „eine Uhr“.",
+        "Manche Nomen werden selbst zum Zählwort: 一包茶 „eine Packung Tee“, 一杯水 „ein Glas Wasser“. Gezählt wird dann der Behälter.",
         "Auch nach 这 und 那 steht das Zählwort: 这条裤子 „diese Hose“. Ist klar, worum es geht, fällt das Nomen weg: 我要这条。 Ich nehme diese."
       ],
       "patterns": [
@@ -482,7 +487,7 @@
       "title": "Wie viel mehr? 贵一点儿, 长多了, 贵两百块",
       "summary": "Hinter dem Adjektiv im Satz mit 比 steht, wie groß der Unterschied ist: 一点儿 „etwas“, 多了 „viel“ oder eine genaue Menge.",
       "explain": [
-        "一点儿 hinter dem Adjektiv heißt „etwas, ein bisschen“: 这个手表比那个贵一点儿。 Diese Uhr ist etwas teurer als die da.",
+        "一点儿 hinter dem Adjektiv heißt „etwas, ein bisschen“: 这块手表比那块贵一点儿。 Diese Uhr ist etwas teurer als die da.",
         "多了 hinter dem Adjektiv heißt „viel“: 这条裤子比那条长多了。 Diese Hose ist viel länger als die da.",
         "Eine genaue Menge steht ebenfalls hinter dem Adjektiv: 贵两百块 „200 Yuan teurer“, 大六岁 „sechs Jahre älter“."
       ],
@@ -520,8 +525,8 @@
       "title": "Nicht so … wie: 没有 … 贵; 有 … 吗？",
       "summary": "A 没有 B + Adjektiv: A ist nicht so … wie B. Mit 有 … 吗 fragt man, ob A an B heranreicht.",
       "explain": [
-        "没有 zwischen zwei Dingen sagt, dass das erste nicht an das zweite heranreicht: 这个手表没有那个贵。 Diese Uhr ist nicht so teuer wie die da.",
-        "Gefragt wird mit 有 … 吗: 这个手表有那个贵吗？ Ist diese Uhr so teuer wie die da?",
+        "没有 zwischen zwei Dingen sagt, dass das erste nicht an das zweite heranreicht: 这块手表没有那块贵。 Diese Uhr ist nicht so teuer wie die da.",
+        "Gefragt wird mit 有 … 吗: 这块手表有那块贵吗？ Ist diese Uhr so teuer wie die da?",
         "有 kann auch vor einer Menge stehen und fragen, ob sie erreicht wird: 从这儿到车站有十分钟吗？ Sind es von hier bis zur Station überhaupt zehn Minuten?"
       ],
       "patterns": [
@@ -589,7 +594,7 @@
       "id": "h2-g18",
       "level": 2,
       "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 128",
-      "title": "Neu oder kaputt: 这个手表是新的",
+      "title": "Neu oder kaputt: 这块手表是新的",
       "summary": "是 + Adjektiv + 的 sagt, zu welcher Art etwas gehört: 这个书包是新的。 Diese Schultasche ist neu.",
       "explain": [
         "Mit 是 … 的 ordnet man etwas einer Art zu: neu oder alt, kaputt, rot oder schwarz. 那个包是红色的。 Die Tasche da ist rot.",

@@ -8,6 +8,8 @@
   //  mode "learn": Strichfolge wird vorgeführt, danach mit Umriss nachzeichnen (Hinweis nach 1 Fehler)
   //  mode "test":  leeres Kästchen, aus dem Gedächtnis schreiben (Hinweis nach 3 Fehlern oder per Tipp, siehe hint())
   //  mode "view":  Zeichen anzeigen, Animation auf Wunsch
+  //  givenAfter (mode "test", Abschlusstest): keine Hinweise; beim so-vielten Versuch an einem Strich zählt er immer, er
+  //  gilt dann als vorgegeben (oncomplete meldet in `given`, wie viele Striche das waren)
   // fit: in einer Übungsseite (.practice, app.css) so groß, wie der Inhalt Platz lässt, ohne dass er scrollt – gemessen
   // an der Scrollfläche .body und dem übrigen Inhalt der Karte (.quiz-layout), neu bei jeder Größenänderung von beidem
   // (eine Karte soll sich nicht scrollen lassen). Ebenso in einer Runde des Lernpfads (.lesson, views/Lesson.svelte);
@@ -27,6 +29,7 @@
     reserve = 330,
     fit = false,
     fixedSize,
+    givenAfter,
     oncomplete,
     onerror,
   }: {
@@ -41,7 +44,8 @@
     reserve?: number
     /** in die Übungsseite einpassen: so groß, wie neben dem übrigen Inhalt der Karte Platz ist (statt reserve) */
     fit?: boolean
-    oncomplete?: (r: { mistakes: number; hinted: boolean; tips: number }) => void
+    givenAfter?: number
+    oncomplete?: (r: { mistakes: number; hinted: boolean; tips: number; given: number }) => void
     onerror?: () => void
   } = $props()
 
@@ -55,6 +59,8 @@
   let writer: HanziWriter | null = null
   let mistakes = 0
   let hinted = false
+  /** Striche, die erst beim givenAfter-ten Versuch zählten (vorgegeben) */
+  let given = 0
   let destroyed = false
   /** läuft gerade eine Abfrage (nicht während der Vorführung)? */
   let quizzing = false
@@ -184,19 +190,20 @@
     quizzing = true
     writer.quiz({
       leniency: 1.3,
-      showHintAfterMisses: withOutline ? 1 : 3,
-      markStrokeCorrectAfterMisses: withOutline ? 3 : 5,
+      showHintAfterMisses: givenAfter ? false : withOutline ? 1 : 3,
+      markStrokeCorrectAfterMisses: givenAfter ?? (withOutline ? 3 : 5),
       highlightOnComplete: true,
       onMistake: () => {
         if (!voidStroke) mistakes++
       },
       onCorrectStroke: (d) => {
         stroke = d.strokeNum + 1
+        if (givenAfter && d.mistakesOnStroke + 1 >= givenAfter) given++
       },
       onComplete: () => {
         quizzing = false
         solved = true
-        if (!destroyed) oncomplete?.({ mistakes, hinted, tips: tipped.size })
+        if (!destroyed) oncomplete?.({ mistakes, hinted, tips: tipped.size, given })
       },
     })
   }

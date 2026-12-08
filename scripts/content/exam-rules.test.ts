@@ -94,6 +94,7 @@ const ctx: ExamRulesContext = {
   checkLine: (o, fields) => Object.keys(o).filter((k) => !fields.includes(k)).map((k) => `Feld ${k}`),
   words,
   allowed: (k) => k !== '没|mei2',
+  written: (ch) => ch !== '没',
   takenBy: (id) => (id === 'h1-l01-s01' ? 'content/hsk1/sentences.json' : undefined),
   today: TODAY,
 }
@@ -216,5 +217,98 @@ describe('Abschlusstest: Prüfregeln', () => {
     expect(
       changed((d) => d.readText[0].items[0].text.push(line('h1-pt-lt1-1-3'))).some((p) => p.includes('text hat 1 bis 2 Zeilen, nicht 3')),
     ).toBe(true)
+  })
+})
+
+/** HSK 2: aus dem gültigen HSK-1-Test umbenannt, ohne Hören 2 und 4 (gibt es in HSK 2 nicht), dazu die neuen Formen */
+function valid2() {
+  const one = valid()
+  const re = (v: unknown) => JSON.parse(JSON.stringify(v).replaceAll('h1-pt-', 'h2-pt-'))
+  const twice = <T extends { id: string }>(list: T[]): T[] =>
+    re([...list, ...(JSON.parse(JSON.stringify(list).replaceAll(list[0].id, `${list[0].id}x`)) as T[])])
+  const talk = (id: string) => ({
+    id,
+    example: { lines: [heard(`${id}-0l1`), heard(`${id}-0l2`, 'm')], ask: heard(`${id}-0q`, 'f', '问：好吗？'), options: three(`${id}-0`), answer: 0 },
+    items: five((i) => ({
+      lines: [heard(`${id}-${i}l1`), heard(`${id}-${i}l2`, 'm')],
+      ask: heard(`${id}-${i}q`, 'm', '问：好吗？'),
+      options: three(`${id}-${i}`),
+      answer: 1,
+    })),
+    reviewed: R,
+  })
+  return {
+    level: 2,
+    hearWord: re(one.hearWord),
+    hearMatch: twice(one.hearMatch),
+    hearTalk: [talk('h2-pt-hc1'), talk('h2-pt-hc2')],
+    readMatch: re(one.readMatch),
+    readGap: re(one.readGap),
+    readReply: twice(one.readReply),
+    readText: re(one.readText),
+    // Beispiel 十 (E): 什 aus 亻 und 十; die Aufgaben nehmen die übrigen Bausteine (hier nur zum Aufbau)
+    writePart: [
+      {
+        id: 'h2-pt-sa1',
+        options: ['女', '口', '木', '日', '十', '月'],
+        example: { word: '好|hao3', char: 0, shown: '子', place: 'left', answer: 4 },
+        items: [0, 1, 2, 3, 5].map((answer) => ({ word: '我|wo3', char: 0, shown: '手', answer })),
+        reviewed: R,
+      },
+    ],
+    writeChar: [
+      {
+        id: 'h2-pt-sb1',
+        example: { line: line('h2-pt-sb1-0', '我喝', ['我|wo3', '喝|he1']), gap: 1 },
+        items: five((i) => ({ line: line(`h2-pt-sb1-${i}`, '好', ['好|hao3']), gap: 0, char: 0 })),
+        reviewed: R,
+      },
+    ],
+  }
+}
+const changed2 = (edit: (d: ReturnType<typeof valid2>) => void) => {
+  const d = valid2()
+  edit(d)
+  return checkExamFile(d, 2, ctx).problems
+}
+
+describe('Abschlusstest HSK 2: Prüfregeln', () => {
+  it('ein gültiger Test besteht, mit zwei Sätzen für Teile mit zehn Aufgaben', () => {
+    const r = checkExamFile(valid2(), 2, ctx)
+    expect(r.problems).toEqual([])
+    expect(r.sets).toBe(12)
+  })
+
+  it('genau die Formen der Stufe; zwei Sätze, wo der Teil zwei Blöcke hat', () => {
+    expect(changed2((d) => Object.assign(d, { hearReply: [] }))).toContain('Form „hearReply“ gehört nicht zum Abschlusstest von HSK 2')
+    expect(changed2((d) => d.hearTalk.pop()).some((p) => p.startsWith('hearTalk: mindestens 2 Sätze'))).toBe(true)
+    expect(checkExamFile({ ...valid(), writeChar: [] }, 1, ctx).problems).toContain('Form „writeChar“ gehört nicht zum Abschlusstest von HSK 1')
+    expect(checkExamFile(valid2(), 3, ctx).problems[0]).toContain('HSK 3 hat noch keinen Aufbau')
+  })
+
+  it('Gespräch und Frage: zwei Stimmen, Frage mit „问：“, drei Antworten', () => {
+    expect(changed2((d) => (d.hearTalk[0].items[0].ask.zh = '好吗？')).some((p) => p.includes('mit „问：“'))).toBe(true)
+    expect(changed2((d) => (d.hearTalk[0].items[0].lines[1].voice = 'f')).some((p) => p.includes('verschiedene Stimmen'))).toBe(true)
+    expect(changed2((d) => d.hearTalk[0].items[0].options.pop()).some((p) => p.includes('genau 3 Antworten'))).toBe(true)
+  })
+
+  it('Zeichen ergänzen: sechs verschiedene Bausteine, jeder fehlt einmal; geschriebene Zeichen', () => {
+    expect(changed2((d) => (d.writePart[0].items[0].answer = 4)).some((p) => p.includes('genau einer Aufgabe'))).toBe(true)
+    expect(changed2((d) => (d.writePart[0].options[0] = '女女')).some((p) => p.includes('je ein Zeichen'))).toBe(true)
+    expect(changed2((d) => (d.writePart[0].options[0] = '口')).some((p) => p.includes('zwei Bausteine sind gleich'))).toBe(true)
+    expect(changed2((d) => (d.writePart[0].items[0].char = 1)).some((p) => p.includes('char muss'))).toBe(true)
+    expect(changed2((d) => (d.writePart[0].items[0].word = '没|mei2')).some((p) => p.includes('nicht gelernt'))).toBe(true)
+    expect(changed2((d) => (d.writePart[0].items[0].word = '猫|mao1')).some((p) => p.includes('in keiner Wortliste'))).toBe(true)
+    expect(changed2((d) => Object.assign(d.writePart[0].items[0], { place: 'mitte' })).some((p) => p.includes('place ist'))).toBe(true)
+  })
+
+  it('Zeichen schreiben: Lücke auf einem Zeichen, das man bis zum Test geschrieben hat', () => {
+    expect(changed2((d) => (d.writeChar[0].items[0].gap = 1)).some((p) => p.includes('gap muss'))).toBe(true)
+    expect(changed2((d) => (d.writeChar[0].items[0].char = 1)).some((p) => p.includes('char muss'))).toBe(true)
+    const unwritten = changed2((d) => {
+      d.writeChar[0].items[0].line.zh = '没'
+      d.writeChar[0].items[0].line.words = ['没|mei2']
+    })
+    expect(unwritten.some((p) => p.includes('„没“ wird bis zum Abschlusstest nirgends geschrieben'))).toBe(true)
   })
 })

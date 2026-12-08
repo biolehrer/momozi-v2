@@ -246,19 +246,29 @@
   //    zu, weiterüben unter „Zeichen üben“. Kam schreiben schon unter „Zeichen üben“, steht zeichen allein da.
   //  - bewerten: erste Abfrage unter „Zeichen üben“, was die vier Tasten bewirken; im Zeichen-Knoten nicht, dort gibt
   //    es nur zwei Tasten
+  //  - baustein: erstes Kennenlernen eines Zeichens mit Baustein (ab HSK 2), sobald das Zeichen dran ist; die Zeile mit
+  //    dem Baustein bleibt scharf. Mit den Hinweisen davor im selben Auftritt
   const momoInRound = new Set<MomoHintId>()
+  /** Zeichen, das die Karte „Neues Wort“ gerade zeigt (LearnCard) */
+  let learnChar = $state<string | null>(null)
   $effect(() => {
     if (!item) return
     const pad = item.kind === 'learn' || item.type === 'write'
+    const baustein = item.kind === 'learn' && !!learnChar && !!course.data?.bausteine.get(learnChar)?.length
     const ids = (
       [
         ...(pad ? (['schreiben'] as const) : []),
         ...(pathMode ? (['zeichen'] as const) : []),
         ...(!pathMode && item.kind === 'quiz' ? (['bewerten'] as const) : []),
+        ...(baustein ? (['baustein'] as const) : []),
       ] satisfies MomoHintId[]
     ).filter((id) => !momoInRound.has(id))
     if (!ids.length) return
-    return queueMomo(ids, { chain: pathMode, onshow: (id) => momoInRound.add(id) })
+    return queueMomo(ids, {
+      chain: pathMode || baustein,
+      onshow: (id) => momoInRound.add(id),
+      spot: (id) => (id === 'baustein' ? document.querySelector('.learn .baustein') : null),
+    })
   })
 
   async function persist() {
@@ -499,7 +509,7 @@
     {:else}
       {#key session.index}
         {#if item.kind === 'learn'}
-          <LearnCard word={item.word} ondone={learned} />
+          <LearnCard word={item.word} ondone={learned} onchar={(ch) => (learnChar = ch)} />
         {:else if item.type === 'write'}
           <WriteQuiz
             word={item.word}

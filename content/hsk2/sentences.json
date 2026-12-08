@@ -226,16 +226,15 @@
     },
     {
       "id": "h2-l01-s14",
-      "zh": "我们的学校在车站后面。",
+      "zh": "我们学校在车站后面。",
       "words": [
         "我们|wo3 men5",
-        "的|de5",
         "学校|xue2 xiao4",
         "在|zai4",
         "车站|che1 zhan4",
         "后面|hou4 mian4"
       ],
-      "spoken": "wo3 men5/de5/xue2 xiao4/zai4/che1 zhan4/hou4 mian5 .",
+      "spoken": "wo3 men5/xue2 xiao4/zai4/che1 zhan4/hou4 mian5 .",
       "de": "Unsere Uni ist hinter der Station."
     },
     {
@@ -818,7 +817,7 @@
         "来|lai2"
       ],
       "spoken": "ta1/cong2/yi1 yuan4/lai2 .",
-      "de": "Er kommt aus dem Krankenhaus."
+      "de": "Er kommt vom Krankenhaus."
     },
     {
       "id": "h2-l02-s18",
@@ -1786,9 +1785,11 @@
     },
     {
       "id": "h2-l04-s20",
-      "zh": "我给你打电话，你出来吧。",
+      "zh": "我到了给你打电话，你出来吧。",
       "words": [
         "我|wo3",
+        "到|dao4",
+        "了|le5",
         "给|gei3",
         "你|ni3",
         "打电话|da3 dian4 hua4",
@@ -1796,8 +1797,8 @@
         "出来|chu1 lai2",
         "吧|ba5"
       ],
-      "spoken": "wo2/gei2/ni2/da3 dian4 hua4 , ni3/chu1 lai5/ba5 .",
-      "de": "Ich rufe dich an, dann komm raus."
+      "spoken": "wo3/dao4/le5/gei2/ni2/da3 dian4 hua4 , ni3/chu1 lai5/ba5 .",
+      "de": "Wenn ich da bin, rufe ich dich an. Dann komm raus."
     },
     {
       "id": "h2-l04-s21",
@@ -2351,19 +2352,20 @@
     },
     {
       "id": "h2-l05-s27",
-      "zh": "商场里有很多颜色的包。",
+      "zh": "商场里的包有很多颜色。",
       "words": [
         "商场|shang1 chang3",
         "里|li3",
+        "的|de5",
+        "包|bao1",
         "有|you3",
         "很|hen3",
         "多|duo1",
-        "颜色|yan2 se4",
-        "的|de5",
-        "包|bao1"
+        "颜色|yan2 se4"
       ],
-      "spoken": "shang1 chang3/li5/you2/hen3/duo1/yan2 se4/de5/bao1 .",
-      "de": "Im Kaufhaus gibt es Taschen in vielen Farben."
+      "spoken": "shang1 chang3/li5/de5/bao1/you2/hen3/duo1/yan2 se4 .",
+      "de": "Die Taschen im Kaufhaus gibt es in vielen Farben.",
+      "lit": "Die Taschen im Kaufhaus haben viele Farben."
     },
     {
       "id": "h2-l05-s28",
@@ -2528,14 +2530,15 @@
     },
     {
       "id": "h2-l06-v01",
-      "zh": "这个电脑不错。",
+      "zh": "我的电脑不错。",
       "words": [
-        "这个|zhe4 ge5",
+        "我|wo3",
+        "的|de5",
         "电脑|dian4 nao3",
         "不错|bu2 cuo4"
       ],
-      "spoken": "zhe4 ge5/dian4 nao3/bu2 cuo4 .",
-      "de": "Dieser Computer ist ganz gut.",
+      "spoken": "wo3/de5/dian4 nao3/bu2 cuo4 .",
+      "de": "Mein Computer ist ganz gut.",
       "of": "h2-l06-s03"
     },
     {
@@ -2648,16 +2651,18 @@
     },
     {
       "id": "h2-l06-v04",
-      "zh": "这个电脑比那个贵。",
+      "zh": "我的电脑比你的贵。",
       "words": [
-        "这个|zhe4 ge5",
+        "我|wo3",
+        "的|de5",
         "电脑|dian4 nao3",
         "比|bi3",
-        "那个|na4 ge5",
+        "你|ni3",
+        "的|de5",
         "贵|gui4"
       ],
-      "spoken": "zhe4 ge5/dian4 nao2/bi3/na4 ge5/gui4 .",
-      "de": "Dieser Computer ist teurer als der da.",
+      "spoken": "wo3/de5/dian4 nao3/bi2/ni3/de5/gui4 .",
+      "de": "Mein Computer ist teurer als deiner.",
       "of": "h2-l06-s08"
     },
     {
@@ -2813,16 +2818,18 @@
     },
     {
       "id": "h2-l06-s19",
-      "zh": "这个电脑一万块。",
+      "zh": "我的新电脑一万块。",
       "words": [
-        "这个|zhe4 ge5",
+        "我|wo3",
+        "的|de5",
+        "新|xin1",
         "电脑|dian4 nao3",
         "一|yi1",
         "万|wan4",
         "块|kuai4"
       ],
-      "spoken": "zhe4 ge5/dian4 nao3/yi2/wan4/kuai4 .",
-      "de": "Dieser Computer kostet zehntausend Yuan."
+      "spoken": "wo3/de5/xin1/dian4 nao3/yi2/wan4/kuai4 .",
+      "de": "Mein neuer Computer kostet zehntausend Yuan."
     },
     {
       "id": "h2-l06-s20",
@@ -2993,18 +3000,19 @@
     },
     {
       "id": "h2-l06-s29",
-      "zh": "这个手机两千块，不错吧？",
+      "zh": "这个手机两千块，你觉得怎么样？",
       "words": [
         "这个|zhe4 ge5",
         "手机|shou3 ji1",
         "两|liang3",
         "千|qian1",
         "块|kuai4",
-        "不错|bu2 cuo4",
-        "吧|ba5"
+        "你|ni3",
+        "觉得|jue2 de5",
+        "怎么样|zen3 me5 yang4"
       ],
-      "spoken": "zhe4 ge5/shou3 ji1/liang3/qian1/kuai4 , bu2 cuo4/ba5 ?",
-      "de": "Dieses Handy kostet zweitausend Yuan, nicht schlecht, oder?"
+      "spoken": "zhe4 ge5/shou3 ji1/liang3/qian1/kuai4 , ni3/jue2 de5/zen3 me5 yang4 ?",
+      "de": "Dieses Handy kostet zweitausend Yuan. Wie findest du es?"
     },
     {
       "id": "h2-l06-v11",
@@ -3066,17 +3074,17 @@
     },
     {
       "id": "h2-l07-s03",
-      "zh": "她买了一包苹果。",
+      "zh": "她买了一包茶。",
       "words": [
         "她|ta1",
         "买|mai3",
         "了|le5",
         "一|yi1",
         "包|bao1",
-        "苹果|ping2 guo3"
+        "茶|cha2"
       ],
-      "spoken": "ta1/mai3/le5/yi4/bao1/ping2 guo3 .",
-      "de": "Sie hat eine Tüte Äpfel gekauft."
+      "spoken": "ta1/mai3/le5/yi4/bao1/cha2 .",
+      "de": "Sie hat eine Packung Tee gekauft."
     },
     {
       "id": "h2-l07-s04",
@@ -3152,17 +3160,17 @@
     },
     {
       "id": "h2-l07-v03",
-      "zh": "她买了一包水果。",
+      "zh": "她买了两包茶。",
       "words": [
         "她|ta1",
         "买|mai3",
         "了|le5",
-        "一|yi1",
+        "两|liang3",
         "包|bao1",
-        "水果|shui3 guo3"
+        "茶|cha2"
       ],
-      "spoken": "ta1/mai3/le5/yi4/bao1/shui2 guo3 .",
-      "de": "Sie hat eine Tüte Obst gekauft.",
+      "spoken": "ta1/mai3/le5/liang3/bao1/cha2 .",
+      "de": "Sie hat zwei Packungen Tee gekauft.",
       "of": "h2-l07-s03"
     },
     {
@@ -3194,15 +3202,16 @@
     },
     {
       "id": "h2-l07-s09",
-      "zh": "这个电影很长。",
+      "zh": "昨天的电影很长。",
       "words": [
-        "这个|zhe4 ge5",
+        "昨天|zuo2 tian1",
+        "的|de5",
         "电影|dian4 ying3",
         "很|hen3",
         "长|chang2"
       ],
-      "spoken": "zhe4 ge5/dian4 ying2/hen3/chang2 .",
-      "de": "Dieser Film ist lang."
+      "spoken": "zuo2 tian1/de5/dian4 ying2/hen3/chang2 .",
+      "de": "Der Film gestern war lang."
     },
     {
       "id": "h2-l07-s10",
@@ -3254,29 +3263,32 @@
     },
     {
       "id": "h2-l07-v05",
-      "zh": "这个电影不长。",
+      "zh": "今天的电影不长。",
       "words": [
-        "这个|zhe4 ge5",
+        "今天|jin1 tian1",
+        "的|de5",
         "电影|dian4 ying3",
         "不|bu4",
         "长|chang2"
       ],
-      "spoken": "zhe4 ge5/dian4 ying3/bu4/chang2 .",
-      "de": "Dieser Film ist nicht lang.",
+      "spoken": "jin1 tian1/de5/dian4 ying3/bu4/chang2 .",
+      "de": "Der Film heute ist nicht lang.",
       "of": "h2-l07-s09"
     },
     {
       "id": "h2-l07-s12",
-      "zh": "这个手表比那个贵一点儿。",
+      "zh": "这块手表比那块贵一点儿。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "比|bi3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4",
         "一点儿|yi4 dian3 r5"
       ],
-      "spoken": "zhe4 ge5/shou2 biao2/bi3/na4 ge5/gui4/yi4 dian3 r5 .",
+      "spoken": "zhe4/kuai4/shou2 biao2/bi3/na4/kuai4/gui4/yi4 dian3 r5 .",
       "de": "Diese Uhr ist etwas teurer als die da."
     },
     {
@@ -3298,18 +3310,20 @@
     },
     {
       "id": "h2-l07-s14",
-      "zh": "这个手表比那个贵两百块。",
+      "zh": "这块手表比那块贵两百块。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "比|bi3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4",
         "两|liang3",
         "百|bai3",
         "块|kuai4"
       ],
-      "spoken": "zhe4 ge5/shou2 biao2/bi3/na4 ge5/gui4/liang2/bai3/kuai4 .",
+      "spoken": "zhe4/kuai4/shou2 biao2/bi3/na4/kuai4/gui4/liang2/bai3/kuai4 .",
       "de": "Diese Uhr ist zweihundert Yuan teurer als die da."
     },
     {
@@ -3375,18 +3389,20 @@
     },
     {
       "id": "h2-l07-v07",
-      "zh": "这个手表比那个贵三百块。",
+      "zh": "这块手表比那块贵三百块。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "比|bi3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4",
         "三|san1",
         "百|bai3",
         "块|kuai4"
       ],
-      "spoken": "zhe4 ge5/shou2 biao2/bi3/na4 ge5/gui4/san1/bai3/kuai4 .",
+      "spoken": "zhe4/kuai4/shou2 biao2/bi3/na4/kuai4/gui4/san1/bai3/kuai4 .",
       "de": "Diese Uhr ist dreihundert Yuan teurer als die da.",
       "of": "h2-l07-s14"
     },
@@ -3421,17 +3437,15 @@
     },
     {
       "id": "h2-l07-s19",
-      "zh": "你拿的是什么？",
+      "zh": "你拿了什么？",
       "words": [
         "你|ni3",
         "拿|na2",
-        "的|de5",
-        "是|shi4",
+        "了|le5",
         "什么|shen2 me5"
       ],
-      "spoken": "ni3/na2/de5/shi4/shen2 me5 ?",
-      "de": "Was hast du da in der Hand?",
-      "lit": "Das, was du hältst, ist was?"
+      "spoken": "ni3/na2/le5/shen2 me5 ?",
+      "de": "Was hast du genommen?"
     },
     {
       "id": "h2-l07-s20",
@@ -3504,15 +3518,17 @@
     },
     {
       "id": "h2-l07-s23",
-      "zh": "这个手表没有那个贵。",
+      "zh": "这块手表没有那块贵。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "没有|mei2 you3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4"
       ],
-      "spoken": "zhe4 ge5/shou2 biao3/mei2 you3/na4 ge5/gui4 .",
+      "spoken": "zhe4/kuai4/shou2 biao3/mei2 you3/na4/kuai4/gui4 .",
       "de": "Diese Uhr ist nicht so teuer wie die da."
     },
     {
@@ -3529,16 +3545,18 @@
     },
     {
       "id": "h2-l07-s25",
-      "zh": "这个手表有那个贵吗？",
+      "zh": "这块手表有那块贵吗？",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "有|you3",
-        "那个|na4 ge5",
+        "那|na4",
+        "块|kuai4",
         "贵|gui4",
         "吗|ma5"
       ],
-      "spoken": "zhe4 ge5/shou2 biao2/you3/na4 ge5/gui4/ma5 ?",
+      "spoken": "zhe4/kuai4/shou2 biao2/you3/na4/kuai4/gui4/ma5 ?",
       "de": "Ist diese Uhr so teuer wie die da?"
     },
     {
@@ -3616,7 +3634,7 @@
     },
     {
       "id": "h2-l07-s29",
-      "zh": "我给爸爸买了一个手表。",
+      "zh": "我给爸爸买了一块手表。",
       "words": [
         "我|wo3",
         "给|gei3",
@@ -3624,10 +3642,10 @@
         "买|mai3",
         "了|le5",
         "一|yi1",
-        "个|ge4",
+        "块|kuai4",
         "手表|shou3 biao3"
       ],
-      "spoken": "wo2/gei3/ba4 ba5/mai3/le5/yi2/ge5/shou2 biao3 .",
+      "spoken": "wo2/gei3/ba4 ba5/mai3/le5/yi2/kuai4/shou2 biao3 .",
       "de": "Ich habe meinem Vater eine Uhr gekauft."
     },
     {
@@ -3648,16 +3666,17 @@
     },
     {
       "id": "h2-l07-s31",
-      "zh": "这个手表不错，也不贵。",
+      "zh": "这块手表不错，也不贵。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "不错|bu2 cuo4",
         "也|ye3",
         "不|bu4",
         "贵|gui4"
       ],
-      "spoken": "zhe4 ge5/shou2 biao3/bu2 cuo4 , ye3/bu2/gui4 .",
+      "spoken": "zhe4/kuai4/shou2 biao3/bu2 cuo4 , ye3/bu2/gui4 .",
       "de": "Diese Uhr ist gut und nicht teuer."
     },
     {
@@ -3679,18 +3698,19 @@
     },
     {
       "id": "h2-l07-s33",
-      "zh": "你觉得爸爸喜欢这个手表吗？",
+      "zh": "你觉得爸爸喜欢这块手表吗？",
       "words": [
         "你|ni3",
         "觉得|jue2 de5",
         "爸爸|ba4 ba5",
         "喜欢|xi3 huan5",
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "吗|ma5"
       ],
-      "spoken": "ni3/jue2 de5/ba4 ba5/xi3 huan5/zhe4 ge5/shou2 biao3/ma5 ?",
-      "de": "Glaubst du, Papa gefällt diese Uhr?"
+      "spoken": "ni3/jue2 de5/ba4 ba5/xi3 huan5/zhe4/kuai4/shou2 biao3/ma5 ?",
+      "de": "Glaubst du, diese Uhr gefällt Papa?"
     },
     {
       "id": "h2-l07-v13",
@@ -3797,7 +3817,7 @@
     },
     {
       "id": "h2-l08-v01",
-      "zh": "我要送给爸爸一个手表。",
+      "zh": "我要送给爸爸一块手表。",
       "words": [
         "我|wo3",
         "要|yao4",
@@ -3805,10 +3825,10 @@
         "给|gei3",
         "爸爸|ba4 ba5",
         "一|yi1",
-        "个|ge4",
+        "块|kuai4",
         "手表|shou3 biao3"
       ],
-      "spoken": "wo3/yao4/song4/gei3/ba4 ba5/yi2/ge5/shou2 biao3 .",
+      "spoken": "wo3/yao4/song4/gei3/ba4 ba5/yi2/kuai4/shou2 biao3 .",
       "de": "Ich schenke meinem Vater eine Uhr.",
       "of": "h2-l08-s01"
     },
@@ -4007,16 +4027,17 @@
     },
     {
       "id": "h2-l08-s17",
-      "zh": "这个手表是坏的吗？",
+      "zh": "这块手表是坏的吗？",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "是|shi4",
         "坏|huai4",
         "的|de5",
         "吗|ma5"
       ],
-      "spoken": "zhe4 ge5/shou2 biao3/shi4/huai4/de5/ma5 ?",
+      "spoken": "zhe4/kuai4/shou2 biao3/shi4/huai4/de5/ma5 ?",
       "de": "Ist diese Uhr kaputt?"
     },
     {
@@ -4138,16 +4159,17 @@
     },
     {
       "id": "h2-l08-v08",
-      "zh": "这个手表是给爸爸的。",
+      "zh": "这块手表是给爸爸的。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "块|kuai4",
         "手表|shou3 biao3",
         "是|shi4",
         "给|gei3",
         "爸爸|ba4 ba5",
         "的|de5"
       ],
-      "spoken": "zhe4 ge5/shou2 biao3/shi4/gei3/ba4 ba5/de5 .",
+      "spoken": "zhe4/kuai4/shou2 biao3/shi4/gei3/ba4 ba5/de5 .",
       "de": "Diese Uhr ist für Papa.",
       "of": "h2-l08-s21"
     },
@@ -4345,7 +4367,7 @@
         "礼物|li3 wu4"
       ],
       "spoken": "li4 na4/song4/gei3/xin1 yi2/yi2/ge5/li3 wu4 .",
-      "de": "Lena schenkt Xinyi ein Geschenk.",
+      "de": "Lena macht Xinyi ein Geschenk.",
       "of": "h2-l08-s31"
     },
     {

@@ -81,7 +81,7 @@
     type PathUnitSteps,
   } from '../lib/content'
   import { course } from '../lib/course.svelte'
-  import { EXAM_MINUTES, examTasks } from '../lib/exam'
+  import { examFacts } from '../lib/exam'
   import { canMaster } from '../lib/path/mastery'
   import { isIconName, type IconName } from '../lib/icons'
   import { beginnerPhase, currentLevel, frontIndex, levelSummaries, momoIndex, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
@@ -736,7 +736,7 @@
       case 'wiederholung':
         return `Test · alles aus Einheit ${s.unitNumber}`
       case 'test':
-        return `Prüfung · ${examTasks().length} Aufgaben · etwa ${EXAM_MINUTES} Minuten`
+        return ['Prüfung', ...examFacts(s.level)].join(' · ')
       case 'training':
         return `Training · ${trainingLabel(s)}`
       case 'zeichen':

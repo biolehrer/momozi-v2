@@ -317,12 +317,13 @@ export interface PodcastFile {
   podcasts: ReadingText[]
 }
 
-// Abschlusstest einer Stufe im Format der offiziellen HSK-Prüfung (content/hskN/exam.json, lib/exam.ts): die acht
-// Aufgabenformen der neuen HSK 1 (Musterheft von 汉考国际, gültig ab Juli 2026), Hören Teil 1 bis 4 und Lesen Teil 1
-// bis 4. Jede Form hat mehrere Sätze aus einem Beispiel und fünf Aufgaben wie auf einem Prüfungsbogen; je Versuch kommt
-// von jeder Form ein Satz dran. Alle Zeilen sind geformt wie Sätze (Wortzerlegung, gesprochenes Pinyin) und nutzen nur
-// Wörter der Stufe sowie Namen und Orte aus dem Zusatzwortschatz. Wo die Prüfung Fotos zeigt (Hören 1 und 3, Lesen 1),
-// stehen hier Wörter in Zeichen: Wer die Zeichen kennt, hat das Bild vor Augen.
+// Abschlusstest einer Stufe im Format der offiziellen HSK-Prüfung (content/hskN/exam.json, lib/exam.ts, Aufbau je
+// Stufe dort in EXAM_LAYOUTS): die Aufgabenformen der neuen HSK 1 und 2 (Musterheft von 汉考国际, gültig ab Juli 2026).
+// Jede Form hat mehrere Sätze aus einem Beispiel und fünf Aufgaben wie auf einem Prüfungsbogen; je Versuch kommt von
+// jeder Form ein Satz dran, bei Teilen mit zehn Aufgaben zwei. Eine Datei enthält genau die Formen ihrer Stufe. Alle
+// Zeilen sind geformt wie Sätze (Wortzerlegung, gesprochenes Pinyin) und nutzen nur Wörter der Stufe sowie Namen und
+// Orte aus dem Zusatzwortschatz. Wo die Prüfung Fotos zeigt, stehen hier Wörter in Zeichen: Wer die Zeichen kennt, hat
+// das Bild vor Augen.
 
 /** Zeile zum Hören: spricht die Frauen- oder die Männerstimme (Aufnahme in der Audiodatenbank unter ihrer id) */
 export interface HeardLine extends TextLine {
@@ -357,6 +358,14 @@ export interface ExamHearQuestion {
   answer: number
 }
 
+/** Hören Teil 3 in HSK 2: ein kurzes Gespräch aus zwei Zeilen (zwei Stimmen), dann die Frage dazu („问：…“), die Antwort aus drei wählen */
+export interface ExamHearTalk {
+  lines: HeardLine[]
+  ask: HeardLine
+  options: TextLine[]
+  answer: number
+}
+
 /** Lesen Teil 1: einen Satz lesen, das passende der sechs Wörter des Satzes (A–F) zuordnen */
 export interface ExamReadMatch {
   line: TextLine
@@ -383,6 +392,28 @@ export interface ExamReadText {
   answer: number
 }
 
+/**
+ * Schreiben Teil 1 in HSK 2: ein Wort mit Pinyin, von dessen `char`-tem Zeichen (ab 0) nur der Baustein `shown` dasteht;
+ * der fehlende ist einer der sechs Bausteine des Satzes (A–F, `answer`). `place`: wo der fehlende sitzt (Standard rechts)
+ */
+export interface ExamWritePart {
+  word: string
+  char: number
+  shown: string
+  place?: 'left' | 'right' | 'top' | 'bottom'
+  answer: number
+}
+
+/**
+ * Schreiben Teil 2 in HSK 2: ein Satz, in dem ein Zeichen fehlt: das `char`-te (ab 0, Standard 0) des Worts an Stelle
+ * `gap`. Sein Pinyin steht über der Lücke, das Zeichen schreibt man auf die Schreibfläche
+ */
+export interface ExamWriteChar {
+  line: TextLine
+  gap: number
+  char?: number
+}
+
 /** ein Satz einer Aufgabenform: ein Beispiel (vorgelöst wie auf dem Prüfungsbogen) und fünf Aufgaben */
 export interface ExamSet<I> {
   id: string
@@ -405,6 +436,34 @@ export interface ExamFile {
   /** sechs Wortschlüssel; jedes Wort füllt genau eine Lücke (eine davon im Beispiel) */
   readGap: (ExamSet<ExamReadGap> & { options: string[] })[]
   readText: ExamSet<ExamReadText>[]
+  /** ab HSK 2: Gespräch und Frage (Hören 3) */
+  hearTalk?: ExamSet<ExamHearTalk>[]
+  /** ab HSK 2: sechs Bausteine (A–F); jeder fehlt in genau einer Aufgabe (eine davon das Beispiel) */
+  writePart?: (ExamSet<ExamWritePart> & { options: string[] })[]
+  /** ab HSK 2: Zeichen schreiben */
+  writeChar?: ExamSet<ExamWriteChar>[]
+}
+
+/**
+ * Baustein von Zeichen (content/hskN/bausteine.json): ein sichtbarer Teil, den mehrere Zeichen teilen, mit seiner
+ * Bedeutung; nicht immer das Wörterbuch-Radikal. Eine Einheit (Rolle) führt ihn mit ihren Zeichen-Knoten ein: `chars`
+ * sind Zeichen, die sie schreiben lässt, `known` schon früher geschriebene mit demselben Baustein (zum Wiedererkennen).
+ * Die App zeigt ihn beim Kennenlernen der Zeichen aus `chars` (components/zeichen/LearnCard.svelte).
+ */
+export interface Baustein {
+  /** wie er im Zeichen aussieht, etwa 辶 */
+  part: string
+  /** Bedeutung, kurz („Bewegung“) */
+  de: string
+  unit: string
+  chars: string[]
+  known?: string[]
+}
+
+export interface BausteinFile {
+  level: number
+  bausteine: Baustein[]
+  reviewed?: Reviewed
 }
 
 export interface Sentence {

@@ -1,0 +1,8 @@
+{
+  "level": 2,
+  "bausteine": [
+    { "part": "口", "de": "Mund", "unit": "p2-u01", "chars": ["右"], "known": ["叫", "吗", "和", "哥"] },
+    { "part": "立", "de": "stehen", "unit": "p2-u02", "chars": ["站"] }
+  ],
+  "reviewed": { "by": "Claude", "date": "2026-12-08" }
+}
