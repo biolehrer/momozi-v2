@@ -3,6 +3,7 @@ import {
   alsoPinyin,
   displayPinyin,
   inputToNumeric,
+  joinSyllables,
   markedSyllables,
   normalizeNumeric,
   numSyllableToMarked,
@@ -38,9 +39,22 @@ describe('numSyllableToMarked: Tonzeichen an der richtigen Stelle', () => {
 })
 
 describe('Anzeige', () => {
-  it('displayPinyin hängt Erhua an', () => {
-    expect(displayPinyin('ni3 hao3')).toBe('nǐ hǎo')
-    expect(displayPinyin('yi1 dian3 r5')).toBe('yī diǎnr')
+  it('displayPinyin schreibt ein Wort zusammen und hängt Erhua an', () => {
+    expect(displayPinyin('ni3 hao3')).toBe('nǐhǎo')
+    expect(displayPinyin('lao3 shi1')).toBe('lǎoshī')
+    expect(displayPinyin('yi1 dian3 r5')).toBe('yīdiǎnr')
+    expect(displayPinyin('De2 guo2')).toBe('Déguó')
+    expect(displayPinyin('hao3')).toBe('hǎo')
+  })
+  it('joinSyllables trennt a, o, e mitten im Wort mit Apostroph', () => {
+    expect(displayPinyin('nv3 er2')).toBe('nǚ’ér')
+    expect(displayPinyin('fang1 an4')).toBe('fāng’àn')
+    expect(displayPinyin('ou3 er3')).toBe('ǒu’ěr')
+    expect(displayPinyin('Xi1 an1')).toBe('Xī’ān')
+    expect(joinSyllables(['tiān', 'ān', 'mén'])).toBe('tiān’ānmén')
+    // am Wortanfang kein Apostroph, auch nicht vor dem Erhua-r
+    expect(displayPinyin('an1 quan2')).toBe('ānquán')
+    expect(displayPinyin('zhe4 r5')).toBe('zhèr')
   })
   it('markedSyllables: eine Silbe je Zeichen, Erhua als r', () => {
     expect(markedSyllables('yi1 dian3 r5')).toEqual(['yī', 'diǎn', 'r'])
@@ -51,7 +65,7 @@ describe('Anzeige', () => {
     expect(tonesOf('yi1 dian3 r5')).toEqual([1, 3, null])
   })
   it('alsoPinyin nennt weitere Lesungen', () => {
-    expect(alsoPinyin(['tai4 yang5'])).toBe('auch tài yang')
+    expect(alsoPinyin(['tai4 yang5'])).toBe('auch tàiyang')
     expect(alsoPinyin(undefined)).toBe('')
     expect(alsoPinyin([])).toBe('')
   })

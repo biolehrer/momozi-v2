@@ -133,7 +133,7 @@ describe('checkChinese', () => {
 
   it('findet unbekannte Wörter und falsches Pinyin', () => {
     expect(checkChinese('t', 'Momo heißt 墨墨.', words)[0]).toContain('kein Wort aus den HSK-Listen')
-    expect(checkChinese('t', 'Sie heißt 丽娜 Lìná.', words)[0]).toContain('erwartet „lì nà“')
+    expect(checkChinese('t', 'Sie heißt 丽娜 Lìná.', words)[0]).toContain('erwartet „lìnà“')
     expect(checkChinese('t', 'Sie heißt 丽娜 Lìnàa.', words)[0]).toContain('passt nicht')
   })
 })
