@@ -4,11 +4,12 @@
   // zu vielen Fehlern zu lernen (dorthin springen oder hier weiterlernen), trotzdem springen geht auch.
   import Icon from '../Icon.svelte'
   import { unitHue } from '../../lib/colors'
-  import { enough, needed, type PlacementResult } from '../../lib/path/placement'
+  import { enough, needed, unitLabel, type PlacementResult } from '../../lib/path/placement'
 
   interface UnitRef {
     id: string
     number: number
+    level: number
     title: string
   }
 
@@ -34,11 +35,15 @@
     onchoose: (unitId: string | null) => void
   } = $props()
 
+  /** Stufe, in der man gerade lernt (die der ersten übersprungenen Einheit): Einheiten anderer Stufen tragen ihre Stufe im Namen */
+  const level = $derived(result.units[0]?.level ?? target.level)
+  const name = (u: UnitRef) => unitLabel(u, level)
+
   /** Knöpfe unten, der erste ist der empfohlene (Enter) */
   const choices = $derived.by((): { label: string; unit: string | null }[] => {
-    if (result.passed) return [{ label: `Zu Einheit ${target.number} springen`, unit: target.id }, { label: 'Doch nicht springen', unit: null }]
-    if (!suggest || here) return [{ label: 'Hier weiterlernen', unit: null }, { label: `Trotzdem zu Einheit ${target.number}`, unit: target.id }]
-    return [{ label: `Zu Einheit ${suggest.number} springen`, unit: suggest.id }, { label: `Trotzdem zu Einheit ${target.number}`, unit: target.id }]
+    if (result.passed) return [{ label: `Zu ${name(target)} springen`, unit: target.id }, { label: 'Doch nicht springen', unit: null }]
+    if (!suggest || here) return [{ label: 'Hier weiterlernen', unit: null }, { label: `Trotzdem zu ${name(target)}`, unit: target.id }]
+    return [{ label: `Zu ${name(suggest)} springen`, unit: suggest.id }, { label: `Trotzdem zu ${name(target)}`, unit: target.id }]
   })
 
   function onkeydown(e: KeyboardEvent) {
@@ -65,7 +70,7 @@
       <li class="tint {unitHue(u.number)}" class:weak={!ok}>
         <span class="no" aria-hidden="true">{u.number}</span>
         <span class="name">
-          <span class="title">Einheit {u.number} · {u.title}</span>
+          <span class="title">{name(u)} · {u.title}</span>
           <span class="bar" aria-hidden="true"><span style="width: {(100 * u.correct) / u.total}%"></span></span>
         </span>
         <span class="count">{u.correct}/{u.total}</span>

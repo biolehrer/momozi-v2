@@ -25,9 +25,42 @@ export function tasksPerUnit(units: number): number {
 /** Einheit, die ein Sprung überspringt, mit ihren noch offenen Lektionen */
 export interface SkippedUnit {
   id: string
+  /** Nummer der Einheit in ihrer HSK-Stufe */
   number: number
+  level: number
   title: string
   lessons: PathLesson[]
+}
+
+/** Einheit mit Nummer und Stufe, wie sie in Texten zum Sprung steht */
+type UnitName = Pick<SkippedUnit, 'number' | 'level'>
+
+/**
+ * Name einer Einheit in Texten zum Sprung: „Einheit 3“, aus einer anderen Stufe als `here` (der, in der man gerade
+ * lernt) mit Stufe davor, „HSK 2, Einheit 1“. Die Nummern beginnen in jeder Stufe neu.
+ */
+export function unitLabel(u: UnitName, here: number): string {
+  return u.level === here ? `Einheit ${u.number}` : `HSK ${u.level}, Einheit ${u.number}`
+}
+
+/**
+ * Was ein Sprung überspringt, für „Du überspringst … aus …“: „Einheit 1“, „Einheit 1 und 2“, „Einheit 1 bis 4“; über
+ * Stufen hinweg je Stufe mit ihrem Namen, „HSK 1, Einheit 3 bis 8, und HSK 2, Einheit 1“
+ */
+export function skippedRange(units: readonly UnitName[], here: number): string {
+  const groups: UnitName[][] = []
+  for (const u of units) {
+    const last = groups[groups.length - 1]
+    if (last && last[0].level === u.level) last.push(u)
+    else groups.push([u])
+  }
+  const range = (g: UnitName[]) => {
+    const [a, b] = [g[0].number, g[g.length - 1].number]
+    return g.length > 2 ? `Einheit ${a} bis ${b}` : g.length === 2 ? `Einheit ${a} und ${b}` : `Einheit ${a}`
+  }
+  if (groups.length === 1 && groups[0][0].level === here) return range(groups[0])
+  const named = groups.map((g) => `HSK ${g[0].level}, ${range(g)}`)
+  return named.length > 1 ? `${named.slice(0, -1).join(', ')}, und ${named[named.length - 1]}` : named[0] ?? ''
 }
 
 /** Stelle des ersten Schritts einer Einheit im Pfad (-1: gibt es nicht) */
@@ -47,7 +80,7 @@ export function skippedUnits(steps: readonly PathStep[], done: ReadonlySet<strin
     if (isNodeStep(s) || done.has(s.id)) continue
     const last = units[units.length - 1]
     if (last?.id === s.unitId) last.lessons.push(s)
-    else units.push({ id: s.unitId, number: s.unitNumber, title: s.unitTitle, lessons: [s] })
+    else units.push({ id: s.unitId, number: s.unitNumber, level: s.level, title: s.unitTitle, lessons: [s] })
   }
   return units
 }
@@ -65,6 +98,7 @@ export function enough(correct: number, total: number): boolean {
 export interface PlacementUnitResult {
   id: string
   number: number
+  level: number
   title: string
   correct: number
   total: number
@@ -86,9 +120,9 @@ export interface PlacementResult {
 export function placementResult(
   first: Readonly<Record<ItemId, boolean>>,
   unitOf: ReadonlyMap<ItemId, string>,
-  units: readonly Pick<SkippedUnit, 'id' | 'number' | 'title'>[],
+  units: readonly Pick<SkippedUnit, 'id' | 'number' | 'level' | 'title'>[],
 ): PlacementResult {
-  const rows: PlacementUnitResult[] = units.map((u) => ({ id: u.id, number: u.number, title: u.title, correct: 0, total: 0 }))
+  const rows: PlacementUnitResult[] = units.map((u) => ({ id: u.id, number: u.number, level: u.level, title: u.title, correct: 0, total: 0 }))
   for (const [item, unit] of unitOf) {
     const row = rows.find((r) => r.id === unit)
     if (!row) continue

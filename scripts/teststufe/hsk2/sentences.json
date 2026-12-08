@@ -1,0 +1,265 @@
+{
+  "level": 2,
+  "sentences": [
+    {
+      "id": "p2-l01-s01",
+      "zh": "车站在左边。",
+      "words": [
+        "车站|che1 zhan4",
+        "在|zai4",
+        "左边|zuo3 bian5"
+      ],
+      "spoken": "che1 zhan4/zai4/zuo3 bian5 .",
+      "de": "Der Bahnhof ist links."
+    },
+    {
+      "id": "p2-l01-s02",
+      "zh": "书店在右边。",
+      "words": [
+        "书店|shu1 dian4",
+        "在|zai4",
+        "右边|you4 bian5"
+      ],
+      "spoken": "shu1 dian4/zai4/you4 bian5 .",
+      "de": "Die Buchhandlung ist rechts."
+    },
+    {
+      "id": "p2-l01-s03",
+      "zh": "我坐地铁去。",
+      "words": [
+        "我|wo3",
+        "坐|zuo4",
+        "地铁|di4 tie3",
+        "去|qu4"
+      ],
+      "spoken": "wo3/zuo4/di4 tie3/qu4 .",
+      "de": "Ich fahre mit der U-Bahn hin."
+    },
+    {
+      "id": "p2-l01-s04",
+      "zh": "车站在右边吗？",
+      "words": [
+        "车站|che1 zhan4",
+        "在|zai4",
+        "右边|you4 bian5",
+        "吗|ma5"
+      ],
+      "spoken": "che1 zhan4/zai4/you4 bian5/ma5 ?",
+      "de": "Ist der Bahnhof rechts?"
+    },
+    {
+      "id": "p2-l01-s05",
+      "zh": "你看看，学校在左边。",
+      "words": [
+        "你|ni3",
+        "看看|kan4 kan5",
+        "学校|xue2 xiao4",
+        "在|zai4",
+        "左边|zuo3 bian5"
+      ],
+      "spoken": "ni3/kan4 kan5 , xue2 xiao4/zai4/zuo3 bian5 .",
+      "de": "Schau mal, die Schule ist links."
+    },
+    {
+      "id": "p2-l02-s01",
+      "zh": "学校离这儿很远。",
+      "words": [
+        "学校|xue2 xiao4",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "很|hen3",
+        "远|yuan3"
+      ],
+      "spoken": "xue2 xiao4/li2/zhe4 r5/hen2/yuan3 .",
+      "de": "Die Schule ist weit von hier."
+    },
+    {
+      "id": "p2-l02-s02",
+      "zh": "车站离这儿很近。",
+      "words": [
+        "车站|che1 zhan4",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "很|hen3",
+        "近|jin4"
+      ],
+      "spoken": "che1 zhan4/li2/zhe4 r5/hen3/jin4 .",
+      "de": "Der Bahnhof ist ganz in der Nähe."
+    },
+    {
+      "id": "p2-l02-s03",
+      "zh": "我家离学校很近。",
+      "words": [
+        "我|wo3",
+        "家|jia1",
+        "离|li2",
+        "学校|xue2 xiao4",
+        "很|hen3",
+        "近|jin4"
+      ],
+      "spoken": "wo3/jia1/li2/xue2 xiao4/hen3/jin4 .",
+      "de": "Ich wohne nah an der Schule."
+    },
+    {
+      "id": "p2-l02-s04",
+      "zh": "医院离这儿远吗？",
+      "words": [
+        "医院|yi1 yuan4",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "远|yuan3",
+        "吗|ma5"
+      ],
+      "spoken": "yi1 yuan4/li2/zhe4 r5/yuan3/ma5 ?",
+      "de": "Ist das Krankenhaus weit von hier?"
+    },
+    {
+      "id": "p2-l02-s05",
+      "zh": "车站离学校很远。",
+      "words": [
+        "车站|che1 zhan4",
+        "离|li2",
+        "学校|xue2 xiao4",
+        "很|hen3",
+        "远|yuan3"
+      ],
+      "spoken": "che1 zhan4/li2/xue2 xiao4/hen2/yuan3 .",
+      "de": "Der Bahnhof ist weit von der Schule."
+    },
+    {
+      "id": "p2-l02-s06",
+      "zh": "书店离这儿近吗？",
+      "words": [
+        "书店|shu1 dian4",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "近|jin4",
+        "吗|ma5"
+      ],
+      "spoken": "shu1 dian4/li2/zhe4 r5/jin4/ma5 ?",
+      "de": "Ist die Buchhandlung hier in der Nähe?"
+    },
+    {
+      "id": "p2-l02-s07",
+      "zh": "我家离车站不远。",
+      "words": [
+        "我|wo3",
+        "家|jia1",
+        "离|li2",
+        "车站|che1 zhan4",
+        "不|bu4",
+        "远|yuan3"
+      ],
+      "spoken": "wo3/jia1/li2/che1 zhan4/bu4/yuan3 .",
+      "de": "Ich wohne nicht weit vom Bahnhof."
+    },
+    {
+      "id": "p2-l02-s08",
+      "zh": "商店离这儿很近。",
+      "words": [
+        "商店|shang1 dian4",
+        "离|li2",
+        "这儿|zhe4 r5",
+        "很|hen3",
+        "近|jin4"
+      ],
+      "spoken": "shang1 dian4/li2/zhe4 r5/hen3/jin4 .",
+      "de": "Der Laden ist ganz in der Nähe."
+    },
+    {
+      "id": "p2-l04-s01",
+      "zh": "我去买票。",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "买|mai3",
+        "票|piao4"
+      ],
+      "spoken": "wo3/qu4/mai3/piao4 .",
+      "de": "Ich gehe eine Fahrkarte kaufen."
+    },
+    {
+      "id": "p2-l04-s02",
+      "zh": "商店在学校旁边。",
+      "words": [
+        "商店|shang1 dian4",
+        "在|zai4",
+        "学校|xue2 xiao4",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "shang1 dian4/zai4/xue2 xiao4/pang2 bian1 .",
+      "de": "Der Laden ist neben der Schule."
+    },
+    {
+      "id": "p2-l04-s03",
+      "zh": "前面是车站。",
+      "words": [
+        "前面|qian2 mian4",
+        "是|shi4",
+        "车站|che1 zhan4"
+      ],
+      "spoken": "qian2 mian4/shi4/che1 zhan4 .",
+      "de": "Vorne ist der Bahnhof."
+    },
+    {
+      "id": "p2-l04-s04",
+      "zh": "他在我后面。",
+      "words": [
+        "他|ta1",
+        "在|zai4",
+        "我|wo3",
+        "后面|hou4 mian4"
+      ],
+      "spoken": "ta1/zai4/wo3/hou4 mian4 .",
+      "de": "Er ist hinter mir."
+    },
+    {
+      "id": "p2-l05-s01",
+      "zh": "往左边走。",
+      "words": [
+        "往|wang3",
+        "左边|zuo3 bian5",
+        "走|zou3"
+      ],
+      "spoken": "wang2/zuo3 bian5/zou3 .",
+      "de": "Geh nach links."
+    },
+    {
+      "id": "p2-l05-s02",
+      "zh": "往前面走。",
+      "words": [
+        "往|wang3",
+        "前面|qian2 mian4",
+        "走|zou3"
+      ],
+      "spoken": "wang3/qian2 mian4/zou3 .",
+      "de": "Geh nach vorn."
+    },
+    {
+      "id": "p2-l05-s03",
+      "zh": "往右边走，车站在旁边。",
+      "words": [
+        "往|wang3",
+        "右边|you4 bian5",
+        "走|zou3",
+        "车站|che1 zhan4",
+        "在|zai4",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "wang3/you4 bian5/zou3 , che1 zhan4/zai4/pang2 bian1 .",
+      "de": "Geh nach rechts, der Bahnhof ist gleich daneben."
+    },
+    {
+      "id": "p2-l05-s04",
+      "zh": "你往后面看看。",
+      "words": [
+        "你|ni3",
+        "往|wang3",
+        "后面|hou4 mian4",
+        "看看|kan4 kan5"
+      ],
+      "spoken": "ni2/wang3/hou4 mian4/kan4 kan5 .",
+      "de": "Schau mal nach hinten."
+    }
+  ]
+}

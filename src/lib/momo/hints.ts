@@ -8,6 +8,9 @@
 //   rolle         erstes Öffnen des Lernpfads als Handrolle, bei Neuen direkt nach hallo als zweite Seite desselben
 //                 Auftritts (chain): jede Einheit eine Rolle, zur Seite wischen, eine Station antippen, geschafft gibt
 //                 es das Siegel; die Rolle bleibt scharf
+//   stufe         erstes Öffnen des Lernpfads in einer neuen HSK-Stufe (ab HSK 2), wenn dort die nächste Station liegt,
+//                 etwa nach dem Abschlusstest der Stufe davor: neue Rollen, Früheres kommt weiter dran, die Rollen der
+//                 Stufen davor stehen bei der Stufenwahl; die Wahl der HSK-Stufe bleibt scharf
 //   meistern      Fenster „Alle Rollen“, sobald sich eine Rolle meistern lässt (lib/path/mastery.ts): freiwillige, strenge
 //                 Prüfung je Rolle, bestanden wird sie farbig; die Zeile „Meistern“ bleibt scharf
 //   grammatik     erste Grammatikkarte (keine Kultur-Karte)
@@ -56,6 +59,7 @@ import type { MomoPose } from './figure.ts'
 export const MOMO_HINTS = [
   'hallo',
   'rolle',
+  'stufe',
   'meistern',
   'grammatik',
   'lena',

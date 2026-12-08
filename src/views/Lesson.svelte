@@ -95,7 +95,7 @@
   const trained = training ? trainingLessons(data.steps, training) : unitLessons
   /** Einstufungstest: Einheit, zu der man springen will, und was der Sprung von hier aus überspringt */
   const goalStep = isPlacement ? data.steps.find((s) => s.unitId === route.query.get('ziel')) : undefined
-  const goal = goalStep ? { id: goalStep.unitId, number: goalStep.unitNumber, title: goalStep.unitTitle } : undefined
+  const goal = goalStep ? { id: goalStep.unitId, number: goalStep.unitNumber, level: goalStep.level, title: goalStep.unitTitle } : undefined
   const skipped = goal ? placementUnits(goal.id) : []
   /** Meisterprüfung: die Einheit, deren Rolle gemeistert werden soll, und ihre Lektionen */
   const masteryStep = isMastery ? data.steps.find((s) => s.unitId === route.query.get('einheit')) : undefined

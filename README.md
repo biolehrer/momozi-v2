@@ -23,6 +23,7 @@ Svelte 5, TypeScript und Vite; Offline-PWA mit Workbox. Jeder Push auf `main` wi
 ```sh
 npm install
 npm run dev            # Entwicklungsserver
+npm run dev:teststufe  # dazu eine kleine Teststufe HSK 2 (scripts/teststufe/), nur hier, nie im Build
 npm run verify         # alle Prüfungen und Build, wie im CI
 npm run check          # Typprüfung
 npm test               # Tests (Vitest)

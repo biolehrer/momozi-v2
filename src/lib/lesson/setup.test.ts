@@ -383,8 +383,8 @@ describe('Training', () => {
 
 describe('Einstufungstest', () => {
   const units = [
-    { id: 'u1', number: 1, title: 'Eins', lessons: course.path.slice(0, 3) },
-    { id: 'u2', number: 2, title: 'Zwei', lessons: course.path.slice(3, 6) },
+    { id: 'u1', number: 1, level: 1, title: 'Eins', lessons: course.path.slice(0, 3) },
+    { id: 'u2', number: 2, level: 1, title: 'Zwei', lessons: course.path.slice(3, 6) },
   ]
 
   it('fragt Einheit für Einheit Wörter und Sätze aus ihren offenen Lektionen ab und ordnet sie zu', () => {
