@@ -85,7 +85,7 @@
   import { canMaster } from '../lib/path/mastery'
   import { isIconName, type IconName } from '../lib/icons'
   import { beginnerPhase, currentLevel, frontIndex, levelSummaries, momoIndex, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
-  import { placementMinutes, skippedUnits, tasksPerUnit, unitStart } from '../lib/path/placement'
+  import { placementMinutes, skippedRange, skippedUnits, tasksPerUnit, unitLabel, unitStart } from '../lib/path/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { dueSummary, tooMuchDue } from '../lib/memory'
@@ -636,11 +636,8 @@
   /** was ein Sprung dorthin überspringt: offene Lektionen je Einheit */
   const skipped = $derived(jumpUnit ? skippedUnits(data.steps, done, front, jumpUnit.id) : [])
   const skippedLessons = $derived(skipped.reduce((n, u) => n + u.lessons.length, 0))
-  /** „Einheit 1“, „Einheit 1 und 2“, „Einheit 1 bis 4“ */
-  const skippedRange = $derived.by(() => {
-    const [a, b] = [skipped[0]?.number, skipped[skipped.length - 1]?.number]
-    return skipped.length > 2 ? `Einheit ${a} bis ${b}` : skipped.length === 2 ? `Einheit ${a} und ${b}` : `Einheit ${a}`
-  })
+  /** „Einheit 1 bis 4“, über Stufen hinweg „HSK 1, Einheit 3 bis 8, und HSK 2, Einheit 1“ (placement.ts) */
+  const skippedText = $derived(skippedRange(skipped, level))
   const placementTasks = $derived(skipped.length * tasksPerUnit(skipped.length))
 
   function askJump(unitId: string) {
@@ -964,12 +961,14 @@
     // Momo: beim allerersten Öffnen stellt er sich vor (nur für Neue) und erklärt im selben Auftritt gleich die Rolle,
     // noch bevor man sie benutzt; wer ihn schon kennt, bekommt nur die Rolle. Nicht mitten ins Einrollen einer
     // geschafften Einheit.
+    // In einer neuen Stufe (nach dem Abschlusstest der vorigen oder nach einem Sprung dorthin) begrüßt er sie einmal.
     const ids: MomoHintId[] = beginner && greetDue(new Set(momo.seen)) ? ['hallo', 'rolle'] : ['rolle']
+    if (level > 1 && shown === level) ids.push('stufe')
     const hint = finaleUnit
       ? () => {}
       : queueMomo(ids, {
           chain: true,
-          spot: (id) => (id === 'hallo' ? document.querySelector('.level-pill') : document.querySelector('.learn .wrap')),
+          spot: (id) => (id === 'hallo' || id === 'stufe' ? document.querySelector('.level-pill') : document.querySelector('.learn .wrap')),
         })
     return () => {
       window.removeEventListener('keydown', onKey)
@@ -1513,7 +1512,7 @@
 
 {#if jumpUnit}
   {@const u = jumpUnit}
-  <Popup title="Zu Einheit {u.number} springen?" sheet onclose={() => (jumpUnit = null)}>
+  <Popup title="Zu {unitLabel(u, level)} springen?" sheet onclose={() => (jumpUnit = null)}>
     <div class="tint {unitHue(u.number)}">
       <p class="jump-target">
         <span class="jump-icon" aria-hidden="true"><Icon name="jump" size={26} /></span>
@@ -1521,7 +1520,7 @@
       </p>
       {#if skipped.length}
         <p class="jump-skip">
-          Du überspringst {skippedLessons === 1 ? 'eine Lektion' : `${skippedLessons} Lektionen`} aus {skippedRange}. Sie bleiben offen,
+          Du überspringst {skippedLessons === 1 ? 'eine Lektion' : `${skippedLessons} Lektionen`} aus {skippedText}. Sie bleiben offen,
           du kannst sie jederzeit nachholen.
         </p>
         <button class="choice main" onclick={() => placement(u)}>

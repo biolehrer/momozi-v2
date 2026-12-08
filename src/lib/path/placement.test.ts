@@ -1,6 +1,18 @@
 import { describe, expect, it } from 'vitest'
 import type { PathStep } from '../content'
-import { enough, needed, PLACEMENT_TASKS, placementMinutes, placementResult, skippedAnswers, skippedUnits, tasksPerUnit, unitStart } from './placement'
+import {
+  enough,
+  needed,
+  PLACEMENT_TASKS,
+  placementMinutes,
+  placementResult,
+  skippedAnswers,
+  skippedRange,
+  skippedUnits,
+  tasksPerUnit,
+  unitLabel,
+  unitStart,
+} from './placement'
 
 /** kleiner Pfad: Einheit 1 mit zwei Lektionen und Training, Einheit 2 mit Lektion und Test, Einheit 3, Einheit 4 */
 const step = (id: string, unit: number, kind: PathStep['kind'] = 'neu') =>
@@ -59,9 +71,9 @@ describe('Vorspringen', () => {
 
   it('Auswertung: bestanden ab 80 %, sonst Empfehlung der ersten schwachen Einheit', () => {
     const units = [
-      { id: 'u1', number: 1, title: 'Begrüßen' },
-      { id: 'u2', number: 2, title: 'Familie' },
-      { id: 'u3', number: 3, title: 'Essen' },
+      { id: 'u1', number: 1, level: 1, title: 'Begrüßen' },
+      { id: 'u2', number: 2, level: 1, title: 'Familie' },
+      { id: 'u3', number: 3, level: 1, title: 'Essen' },
     ]
     const unitOf = new Map([
       ['w:a', 'u1'],
@@ -107,5 +119,22 @@ describe('Vorspringen', () => {
   it('Dauer grob in Minuten', () => {
     expect(placementMinutes(0)).toBe(1)
     expect(placementMinutes(20)).toBe(4)
+  })
+})
+
+describe('Sprung über Stufen hinweg', () => {
+  it('nennt Einheiten einer anderen Stufe mit ihrer Stufe', () => {
+    expect(unitLabel({ number: 3, level: 1 }, 1)).toBe('Einheit 3')
+    expect(unitLabel({ number: 1, level: 2 }, 1)).toBe('HSK 2, Einheit 1')
+  })
+
+  it('fasst die übersprungenen Einheiten je Stufe zusammen', () => {
+    const u = (level: number, ...numbers: number[]) => numbers.map((number) => ({ number, level }))
+    expect(skippedRange(u(1, 2), 1)).toBe('Einheit 2')
+    expect(skippedRange(u(1, 2, 3), 1)).toBe('Einheit 2 und 3')
+    expect(skippedRange(u(1, 1, 2, 3, 4), 1)).toBe('Einheit 1 bis 4')
+    expect(skippedRange([...u(1, 3, 4, 5, 6, 7, 8), ...u(2, 1)], 1)).toBe('HSK 1, Einheit 3 bis 8, und HSK 2, Einheit 1')
+    expect(skippedRange([...u(1, 8), ...u(2, 1, 2, 3), ...u(3, 1)], 1)).toBe('HSK 1, Einheit 8, HSK 2, Einheit 1 bis 3, und HSK 3, Einheit 1')
+    expect(skippedRange(u(2, 1, 2), 1)).toBe('HSK 2, Einheit 1 und 2')
   })
 })

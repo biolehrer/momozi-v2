@@ -56,6 +56,12 @@ import { WordsWithForms } from './word-forms'
 import { introOrder, usageIndex, type UsageIndex, type WordUsageFile } from './word-usage'
 
 const modules = import.meta.glob('/content/**/*.json', { import: 'default' })
+// Nur im Entwicklungsserver mit `--mode teststufe`: dazu die kleine Teststufe HSK 2 (scripts/teststufe/), als läge sie
+// unter content/. So lässt sich der Pfad mit zwei Stufen ausprobieren, bevor es echte Inhalte gibt. Im Build fällt
+// der Zweig weg (MODE ist dort „production“).
+if (import.meta.env.MODE === 'teststufe')
+  for (const [k, v] of Object.entries(import.meta.glob('/scripts/teststufe/hsk*/*.json', { import: 'default' })))
+    modules[k.replace('/scripts/teststufe/', '/content/')] = v
 
 export interface Course extends CourseIndex {
   /** HSK-Stufen der App (auch ohne Lektionen) */

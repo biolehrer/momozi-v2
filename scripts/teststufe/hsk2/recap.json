@@ -1,0 +1,51 @@
+{
+  "level": 2,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-08"
+  },
+  "units": [
+    {
+      "unit": "p2-u01",
+      "hanzi": "站",
+      "pinyin": "zhan4",
+      "meaning": "Station",
+      "from": "车站|che1 zhan4",
+      "can": [
+        {
+          "text": "sagen, ob etwas links oder rechts ist",
+          "sentence": "p2-l01-s01"
+        },
+        {
+          "text": "sagen, womit du fährst",
+          "sentence": "p2-l01-s03"
+        },
+        {
+          "text": "sagen, ob ein Ort weit weg oder nah ist",
+          "sentence": "p2-l02-s01"
+        }
+      ]
+    },
+    {
+      "unit": "p2-u02",
+      "hanzi": "票",
+      "pinyin": "piao4",
+      "meaning": "Fahrkarte",
+      "from": "票|piao4",
+      "can": [
+        {
+          "text": "eine Fahrkarte kaufen",
+          "sentence": "p2-l04-s01"
+        },
+        {
+          "text": "sagen, was vorne, hinten oder daneben ist",
+          "sentence": "p2-l04-s02"
+        },
+        {
+          "text": "jemandem den Weg zeigen",
+          "sentence": "p2-l05-s03"
+        }
+      ]
+    }
+  ]
+}

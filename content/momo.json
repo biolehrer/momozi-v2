@@ -1,7 +1,7 @@
 {
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-06"
+    "date": "2026-12-08"
   },
   "hints": [
     {
@@ -24,6 +24,17 @@
         {
           "title": "Jede Einheit ist eine Rolle",
           "text": "Wisch die Rolle zur Seite, dann siehst du alle Stationen. Tippst du eine an, steht unten, was dort drankommt. Am Ende wartet das Siegel der Einheit, und ist alles geschafft, rollt sich die nächste Rolle auf. Ein Tipp oben auf den Titel zeigt dir alle Rollen auf einen Blick."
+        }
+      ]
+    },
+    {
+      "id": "stufe",
+      "where": "Erstes Öffnen des Lernpfads in einer neuen HSK-Stufe (ab HSK 2), wenn dort die nächste Station liegt, etwa nach dem Abschlusstest der Stufe davor oder nach einem Sprung dorthin. Die Wahl der HSK-Stufe oben bleibt scharf.",
+      "pose": "freut",
+      "pages": [
+        {
+          "title": "Neue Stufe, neue Rollen",
+          "text": "Du bist in der nächsten HSK-Stufe angekommen. Hier beginnen neue Rollen mit neuen Wörtern und Regeln. Was du schon kannst, kommt in den Lektionen und unter „Üben“ immer wieder dran. Die Rollen der Stufen davor findest du hier oben bei der Stufenwahl."
         }
       ]
     },

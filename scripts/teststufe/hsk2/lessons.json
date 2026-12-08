@@ -1,0 +1,242 @@
+{
+  "level": 2,
+  "units": [
+    {
+      "id": "p2-u01",
+      "title": "Unterwegs (Teststufe)",
+      "icon": "pin",
+      "goal": "Du lernst, nach dem Weg zu fragen und zu sagen, ob etwas nah oder weit ist.",
+      "lessons": [
+        {
+          "id": "p2-l01",
+          "title": "Links und rechts",
+          "goal": "Du kannst sagen, ob etwas links oder rechts ist.",
+          "kind": "neu",
+          "words": [
+            "车站|che1 zhan4",
+            "左边|zuo3 bian5",
+            "右边|you4 bian5",
+            "地铁|di4 tie3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "p2-l01-s01",
+            "p2-l01-s02",
+            "p2-l01-s03",
+            "p2-l01-s04",
+            "p2-l01-s05"
+          ],
+          "practice": [],
+          "review": [],
+          "write": [
+            "左边|zuo3 bian5",
+            "右边|you4 bian5"
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "p2-l02",
+          "title": "Weit oder nah",
+          "goal": "Du kannst sagen, ob ein Ort weit weg oder nah ist.",
+          "kind": "neu",
+          "words": [
+            "离|li2",
+            "远|yuan3",
+            "近|jin4"
+          ],
+          "grammar": [
+            "p2-g01"
+          ],
+          "sentences": [
+            "p2-l02-s01",
+            "p2-l02-s04",
+            "p2-l02-s05",
+            "p2-l02-s07",
+            "p2-l02-s02",
+            "p2-l02-s03",
+            "p2-l02-s06",
+            "p2-l02-s08"
+          ],
+          "practice": [],
+          "review": [],
+          "parts": [
+            {
+              "words": [
+                "离|li2",
+                "远|yuan3"
+              ],
+              "grammar": [
+                "p2-g01"
+              ],
+              "sentences": [
+                "p2-l02-s01",
+                "p2-l02-s04",
+                "p2-l02-s05",
+                "p2-l02-s07"
+              ]
+            },
+            {
+              "words": [
+                "近|jin4"
+              ],
+              "sentences": [
+                "p2-l02-s02",
+                "p2-l02-s03",
+                "p2-l02-s06",
+                "p2-l02-s08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "p2-tr01",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Links und rechts“ und „Weit oder nah“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "p2-l03",
+          "title": "Test: Unterwegs",
+          "goal": "Du zeigst, was du aus der ersten Einheit der Teststufe kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "p2-l01-s01",
+            "p2-l01-s02",
+            "p2-l01-s03",
+            "p2-l01-s05",
+            "p2-l02-s01",
+            "p2-l02-s03",
+            "p2-l02-s04",
+            "p2-l02-s07"
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2-u02",
+      "title": "Am Bahnhof (Teststufe)",
+      "icon": "bag",
+      "goal": "Du lernst, eine Fahrkarte zu kaufen und den Weg zu beschreiben.",
+      "lessons": [
+        {
+          "id": "p2-l04",
+          "title": "Vorne und hinten",
+          "goal": "Du kannst sagen, was vorne, hinten oder daneben ist.",
+          "kind": "neu",
+          "words": [
+            "票|piao4",
+            "旁边|pang2 bian1",
+            "前面|qian2 mian4",
+            "后面|hou4 mian4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "p2-l04-s01",
+            "p2-l04-s02",
+            "p2-l04-s03",
+            "p2-l04-s04"
+          ],
+          "practice": [],
+          "review": [],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "p2-l05",
+          "title": "Den Weg zeigen",
+          "goal": "Du kannst sagen, in welche Richtung jemand gehen soll.",
+          "kind": "neu",
+          "words": [
+            "往|wang3"
+          ],
+          "grammar": [],
+          "sentences": [
+            "p2-l05-s01",
+            "p2-l05-s02",
+            "p2-l05-s03",
+            "p2-l05-s04"
+          ],
+          "practice": [],
+          "review": [],
+          "write": [
+            "车站|che1 zhan4"
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "p2-tr02",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Vorne und hinten“ und „Den Weg zeigen“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "p2-l06",
+          "title": "Test: Am Bahnhof",
+          "goal": "Du zeigst, was du aus der zweiten Einheit der Teststufe kannst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "p2-l04-s01",
+            "p2-l04-s02",
+            "p2-l04-s03",
+            "p2-l04-s04",
+            "p2-l05-s01",
+            "p2-l05-s02",
+            "p2-l05-s03",
+            "p2-l05-s04"
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "p2-l07",
+          "title": "Abschlusstest Teststufe",
+          "goal": "Du zeigst im Format der HSK-Prüfung, was du in der Teststufe gelernt hast.",
+          "kind": "test",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
+    }
+  ]
+}

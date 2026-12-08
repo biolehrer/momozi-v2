@@ -1,0 +1,33 @@
+{
+  "level": 2,
+  "grammar": [
+    {
+      "id": "p2-g01",
+      "level": 2,
+      "title": "Weit und nah mit 离",
+      "summary": "A 离 B 很远 / 很近: A ist weit von B entfernt oder nah an B.",
+      "explain": [
+        "离 nennt den Ort, von dem aus man die Entfernung misst. Danach steht, wie weit es ist: 很远 oder 很近.",
+        "Anders als im Deutschen steht der Ort mit 离 vor dem Adjektiv."
+      ],
+      "patterns": [
+        {
+          "form": "A + 离 + B + 很远",
+          "de": "A ist weit von B entfernt"
+        },
+        {
+          "form": "A + 离 + B + 很近",
+          "de": "A ist nah an B"
+        }
+      ],
+      "examples": [
+        "p2-l02-s01",
+        "p2-l02-s05"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}
