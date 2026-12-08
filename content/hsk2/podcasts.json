@@ -430,14 +430,15 @@
         {
           "id": "h2-pc02-07",
           "who": "xinyi",
-          "zh": "在网上买衣服不好。我买了一件红色的，他们给了我一件黑色的！",
+          "zh": "我不喜欢在网上买衣服。我买了一件红色的，他们给了我一件黑色的！",
           "words": [
+            "我|wo3",
+            "不|bu4",
+            "喜欢|xi3 huan5",
             "在|zai4",
             "网上|wang3 shang5",
             "买|mai3",
             "衣服|yi1 fu5",
-            "不|bu4",
-            "好|hao3",
             "我|wo3",
             "买|mai3",
             "了|le5",
@@ -454,9 +455,9 @@
             "黑色|hei1 se4",
             "的|de5"
           ],
-          "spoken": "zai4/wang3 shang5/mai3/yi1 fu5/bu4/hao3 . wo2/mai3/le5/yi2/jian4/hong2 se4/de5 , ta1 men5/gei3/le5/wo3/yi2/jian4/hei1 se4/de5 !",
-          "de": "Kleidung im Netz zu kaufen ist nicht gut. Ich habe ein rotes Teil bestellt, und sie haben mir ein schwarzes geschickt!",
-          "lit": "Im Internet Kleidung kaufen ist nicht gut. Ich habe ein rotes gekauft, sie haben mir ein schwarzes gegeben!"
+          "spoken": "wo3/bu4/xi3 huan5/zai4/wang3 shang5/mai3/yi1 fu5 . wo2/mai3/le5/yi2/jian4/hong2 se4/de5 , ta1 men5/gei3/le5/wo3/yi2/jian4/hei1 se4/de5 !",
+          "de": "Ich kaufe nicht gern Kleidung im Netz. Ich habe ein rotes Teil bestellt, und sie haben mir ein schwarzes geschickt!",
+          "lit": "Ich mag nicht im Internet Kleidung kaufen. Ich habe ein rotes gekauft, sie haben mir ein schwarzes gegeben!"
         },
         {
           "id": "h2-pc02-08",
