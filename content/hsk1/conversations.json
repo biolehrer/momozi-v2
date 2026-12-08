@@ -135,7 +135,7 @@
           "spoken": "zai4/ni3/hou4/bian5 !",
           "de": "Direkt hinter Ihnen!",
           "lit": "Hinter dir!",
-          "note": "Im Chinesischen ist 你 auch unter Fremden normal. 您 ist besonders höflich, etwa gegenüber Älteren; darum sagt Lena 谢谢您."
+          "note": "Im Chinesischen ist 你 auch unter Fremden normal; auf Deutsch sagt man hier „Sie“. 您 ist besonders höflich, etwa gegenüber Älteren; darum sagt Lena 谢谢您."
         },
         {
           "id": "h1-cv01-05",
@@ -250,7 +250,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -1156,7 +1156,7 @@
             "姓|xing4"
           ],
           "spoken": "dui4 bu5 qi3 , lao3 shi1 ! nin2/gui4/xing4 ?",
-          "de": "Oh, Entschuldigung! Wie heißen Sie?",
+          "de": "Oh, Entschuldigung! Wie ist Ihr Familienname?",
           "lit": "Entschuldigung, Lehrer! Ihr werter Familienname?",
           "note": "Lehrer redet man höflich mit 您 an und nennt sie einfach 老师 („Lehrer“). Mit 您贵姓 fragt man höflich nach dem Familiennamen.",
           "choice": {
@@ -1171,7 +1171,7 @@
                   "姓|xing4"
                 ],
                 "spoken": "mei2 guan1 xi5 , lao3 shi1 ! nin2/gui4/xing4 ?",
-                "de": "Macht nichts! Wie heißen Sie?",
+                "de": "Macht nichts! Wie ist Ihr Familienname?",
                 "why": "没关系 („macht nichts“) antwortet auf eine Entschuldigung. Hier entschuldigst du dich selbst, mit 对不起."
               },
               {
@@ -1206,8 +1206,7 @@
             "名字|ming2 zi5"
           ],
           "spoken": "mei2 guan1 xi5 . wo3/xing4/li3 . ni3/jiao4/shen2 me5/ming2 zi5 ?",
-          "de": "Macht nichts. Ich heiße Li. Und wie heißt du?",
-          "lit": "Macht nichts. Mein Familienname ist Li. Wie heißt du?"
+          "de": "Macht nichts. Mein Familienname ist Li. Und wie heißt du?"
         },
         {
           "id": "h1-cv05-05",
@@ -1239,7 +1238,7 @@
                   "高兴|gao1 xing4"
                 ],
                 "spoken": "wo3/xing4/li3 . ren4 shi5/nin2/hen3/gao1 xing4 !",
-                "de": "Ich heiße Li. Freut mich, Sie kennenzulernen!",
+                "de": "Mein Familienname ist Li. Freut mich, Sie kennenzulernen!",
                 "why": "Li ist der Familienname des Lehrers. Lenas chinesischer Familienname ist 舒."
               },
               {
@@ -1339,7 +1338,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-05"
+        "date": "2026-12-08"
       }
     },
     {

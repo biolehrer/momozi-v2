@@ -3,11 +3,8 @@
   "practice": [
     {
       "grammar": "h1-g01",
-      "sentences": [
-        "h1-l01-s05", "h1-l01-s07", "h1-l01-s12", "h1-l01-s04", "h1-l01-s14", "h1-l01-s09", "h1-l01-s15", "h1-l01-s16",
-        "h1-l02-s12", "h1-l42-s09"
-      ],
-      "reviewed": { "by": "Claude", "date": "2026-12-01" }
+      "sentences": ["h1-l01-s05", "h1-l01-s04", "h1-l01-s14", "h1-l42-s09"],
+      "reviewed": { "by": "Claude", "date": "2026-12-08" }
     },
     {
       "grammar": "h1-g02",
