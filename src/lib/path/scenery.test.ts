@@ -7,7 +7,7 @@ const numbers = (d: string) => (d.match(/-?\d+(\.\d+)?/g) ?? []).map(Number)
 
 describe('sceneOf', () => {
   it('gibt jeder der acht Einheiten von HSK 1 ein eigenes Bild und fängt danach von vorn an', () => {
-    expect(new Set([1, 2, 3, 4, 5, 6, 7, 8].map(sceneOf)).size).toBe(8)
+    expect(new Set([1, 2, 3, 4, 5, 6, 7, 8].map((u) => sceneOf(u))).size).toBe(8)
     expect(sceneOf(1)).toBe('ankunft')
     expect(sceneOf(8)).toBe('mauer')
     expect(sceneOf(9)).toBe('ankunft')
@@ -61,6 +61,54 @@ describe('miniLandscape', () => {
       const shapes = miniLandscape(unit, 112, 44)
       expect(shapes.some((s) => s.c === 'far')).toBe(true)
       for (const s of shapes) expect(s.d).not.toMatch(/NaN|Infinity|undefined/)
+    }
+  })
+})
+
+describe('HSK 2', () => {
+  it('hat acht eigene Themen, keins aus HSK 1', () => {
+    const two = [1, 2, 3, 4, 5, 6, 7, 8].map((u) => sceneOf(u, 2))
+    expect(new Set(two).size).toBe(8)
+    for (const s of two) expect(SCENES).not.toContain(s)
+    expect(sceneOf(1, 2)).toBe('stadt-schnee')
+    expect(sceneOf(8, 2)).toBe('pfirsich')
+    // Stufen ohne eigene Bilder nehmen die von HSK 1
+    expect(sceneOf(3, 5)).toBe(sceneOf(3))
+  })
+
+  for (let unit = 1; unit <= 8; unit++) {
+    it(`zeichnet Einheit ${unit} ohne kaputte Zahlen, auf Handy- und Tablethöhe`, () => {
+      for (const h of [260, 330, 520]) {
+        const shapes = rollLandscape(unit, rollLayout(16, h, unit), 2)
+        expect(shapes.length).toBeGreaterThan(8)
+        for (const s of shapes) {
+          expect(s.d).toMatch(/^M/)
+          expect(s.d).not.toMatch(/NaN|Infinity|undefined/)
+        }
+      }
+      const mini = miniLandscape(unit, 112, 44, 2)
+      expect(mini.length).toBeGreaterThan(2)
+      for (const s of mini) expect(s.d).not.toMatch(/NaN|Infinity|undefined/)
+    })
+  }
+
+  it('lässt die Rollen von HSK 1 unverändert und gibt derselben Nummer auf HSK 2 ein anderes Bild', () => {
+    const l = rollLayout(14, 330, 3)
+    expect(rollLandscape(3, l, 1)).toEqual(rollLandscape(3, l))
+    expect(rollLandscape(3, l, 2)).not.toEqual(rollLandscape(3, l))
+  })
+
+  it('stellt Dinge unten zwischen die Stationen, nicht genau unter eine', () => {
+    for (let unit = 1; unit <= 8; unit++) {
+      const l = rollLayout(16, 330, unit)
+      const low = rollLandscape(unit, l, 2).filter(
+        (x) => (x.c === 'ink' || x.c === 'inkfill' || x.c === 'accent') && x.d.split('M').length < 12,
+      )
+      for (const s of low) {
+        const [x, y] = numbers(s.d)
+        if (y < 330 * 0.9 || x < 60 || x > l.width - 80) continue
+        for (const p of l.pts) expect(Math.abs(p.x - x)).toBeGreaterThanOrEqual(16)
+      }
     }
   })
 })
