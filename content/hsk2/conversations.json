@@ -2447,6 +2447,364 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-cv08",
+      "title": "Alles Gute!",
+      "scene": "Lena ist bei Paul eingeladen. Als er die Tür öffnet, sind schon alle da.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv08-01",
+          "who": "paul",
+          "zh": "丽娜，你来了！快进来！",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "来|lai2",
+            "了|le5",
+            "快|kuai4",
+            "进来|jin4 lai2"
+          ],
+          "spoken": "li4 na4 , ni3/lai2/le5 ! kuai4/jin4 lai5 !",
+          "de": "Lena, da bist du ja! Komm schnell rein!",
+          "lit": "Lena, du bist gekommen! Komm schnell herein!"
+        },
+        {
+          "id": "h2-cv08-02",
+          "who": "lena",
+          "zh": "保罗，你好！你们都在这儿！",
+          "words": [
+            "保罗|bao3 luo2",
+            "你好|ni3 hao3",
+            "你们|ni3 men5",
+            "都|dou1",
+            "在|zai4",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "bao3 luo2 , ni2 hao3 ! ni3 men5/dou1/zai4/zhe4 r5 !",
+          "de": "Hallo, Paul! Ihr seid alle hier!",
+          "lit": "Paul, hallo! Ihr seid alle hier!",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv08-02b",
+                "zh": "保罗，你好！你们都来了！",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "你好|ni3 hao3",
+                  "你们|ni3 men5",
+                  "都|dou1",
+                  "来|lai2",
+                  "了|le5"
+                ],
+                "spoken": "bao3 luo2 , ni2 hao3 ! ni3 men5/dou1/lai2/le5 !",
+                "de": "Hallo, Paul! Ihr seid alle gekommen!"
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "保罗，再见！",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "再见|zai4 jian4"
+                ],
+                "spoken": "bao3 luo2 , zai4 jian4 !",
+                "de": "Tschüss, Paul!",
+                "why": "Du kommst gerade erst an."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv08-03",
+          "who": "paul",
+          "zh": "生日快乐！大家站起来，一起唱生日歌吧！",
+          "words": [
+            "生日|sheng1 ri4",
+            "快乐|kuai4 le4",
+            "大家|da4 jia1",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "一起|yi4 qi3",
+            "唱|chang4",
+            "生日|sheng1 ri4",
+            "歌|ge1",
+            "吧|ba5"
+          ],
+          "spoken": "sheng1 ri4/kuai4 le4 ! da4 jia1/zhan4/qi3 lai5 , yi4 qi3/chang4/sheng1 ri4/ge1/ba5 !",
+          "de": "Alles Gute zum Geburtstag! Alle aufstehen, lasst uns zusammen das Geburtstagslied singen!",
+          "lit": "Geburtstag fröhlich! Alle stehen auf, zusammen singen wir das Geburtstagslied!"
+        },
+        {
+          "id": "h2-cv08-04",
+          "who": "lena",
+          "zh": "谢谢大家！你们怎么知道今天是我的生日？",
+          "words": [
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "你们|ni3 men5",
+            "怎么|zen3 me5",
+            "知道|zhi1 dao4",
+            "今天|jin1 tian1",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "生日|sheng1 ri4"
+          ],
+          "spoken": "xie4 xie5/da4 jia1 ! ni3 men5/zen3 me5/zhi1 dao4/jin1 tian1/shi4/wo3/de5/sheng1 ri4 ?",
+          "de": "Danke euch! Woher wisst ihr, dass ich heute Geburtstag habe?",
+          "lit": "Danke allen! Wie wisst ihr, dass heute mein Geburtstag ist?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢大家！今天不是我的生日。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "大家|da4 jia1",
+                  "今天|jin1 tian1",
+                  "不|bu4",
+                  "是|shi4",
+                  "我|wo3",
+                  "的|de5",
+                  "生日|sheng1 ri4"
+                ],
+                "spoken": "xie4 xie5/da4 jia1 ! jin1 tian1/bu2/shi4/wo3/de5/sheng1 ri4 .",
+                "de": "Danke euch! Heute ist nicht mein Geburtstag.",
+                "why": "Doch: Heute hast du Geburtstag, du wirst 23."
+              },
+              {
+                "zh": "谢谢大家！你们怎么知道我的名字？",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "大家|da4 jia1",
+                  "你们|ni3 men5",
+                  "怎么|zen3 me5",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "的|de5",
+                  "名字|ming2 zi5"
+                ],
+                "spoken": "xie4 xie5/da4 jia1 ! ni3 men5/zen3 me5/zhi1 dao4/wo3/de5/ming2 zi5 ?",
+                "de": "Danke euch! Woher kennt ihr meinen Namen?",
+                "why": "Deine Freunde kennen deinen Namen natürlich. Überraschend ist, dass sie von deinem Geburtstag wissen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv08-05",
+          "who": "paul",
+          "zh": "是欣怡告诉我们的。这是我们送给你的蛋糕。",
+          "words": [
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "告诉|gao4 su5",
+            "我们|wo3 men5",
+            "的|de5",
+            "这|zhe4",
+            "是|shi4",
+            "我们|wo3 men5",
+            "送|song4",
+            "给|gei3",
+            "你|ni3",
+            "的|de5",
+            "蛋糕|dan4 gao1"
+          ],
+          "spoken": "shi4/xin1 yi2/gao4 su5/wo3 men5/de5 . zhe4/shi4/wo3 men5/song4/gei2/ni3/de5/dan4 gao1 .",
+          "de": "Xinyi hat es uns gesagt. Das ist der Kuchen, den wir dir schenken."
+        },
+        {
+          "id": "h2-cv08-06",
+          "who": "lena",
+          "zh": "这么漂亮！是你们自己做的吗？",
+          "words": [
+            "这么|zhe4 me5",
+            "漂亮|piao4 liang5",
+            "是|shi4",
+            "你们|ni3 men5",
+            "自己|zi4 ji3",
+            "做|zuo4",
+            "的|de5",
+            "吗|ma5"
+          ],
+          "spoken": "zhe4 me5/piao4 liang5 ! shi4/ni3 men5/zi4 ji3/zuo4/de5/ma5 ?",
+          "de": "So schön! Habt ihr ihn selbst gebacken?",
+          "lit": "So schön! Habt ihr ihn selbst gemacht?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这么漂亮！我给你们做了一个蛋糕。",
+                "words": [
+                  "这么|zhe4 me5",
+                  "漂亮|piao4 liang5",
+                  "我|wo3",
+                  "给|gei3",
+                  "你们|ni3 men5",
+                  "做|zuo4",
+                  "了|le5",
+                  "一|yi1",
+                  "个|ge4",
+                  "蛋糕|dan4 gao1"
+                ],
+                "spoken": "zhe4 me5/piao4 liang5 ! wo2/gei2/ni3 men5/zuo4/le5/yi2/ge5/dan4 gao1 .",
+                "de": "So schön! Ich habe euch einen Kuchen gebacken.",
+                "why": "Heute bekommst du den Kuchen geschenkt, nicht deine Freunde."
+              },
+              {
+                "zh": "这么漂亮！是保罗的生日吗？",
+                "words": [
+                  "这么|zhe4 me5",
+                  "漂亮|piao4 liang5",
+                  "是|shi4",
+                  "保罗|bao3 luo2",
+                  "的|de5",
+                  "生日|sheng1 ri4",
+                  "吗|ma5"
+                ],
+                "spoken": "zhe4 me5/piao4 liang5 ! shi4/bao3 luo2/de5/sheng1 ri4/ma5 ?",
+                "de": "So schön! Hat Paul Geburtstag?",
+                "why": "Nicht Paul hat Geburtstag, sondern du."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv08-07",
+          "who": "paul",
+          "zh": "不是，是浩然在网上买的！",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "的|de5"
+          ],
+          "spoken": "bu2/shi4 , shi4/hao4 ran2/zai4/wang3 shang5/mai3/de5 !",
+          "de": "Nein, Haoran hat ihn im Internet gekauft!"
+        },
+        {
+          "id": "h2-cv08-08",
+          "who": "lena",
+          "zh": "谢谢你，浩然！我很喜欢！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "你|ni3",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "很|hen3",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "xie4 xie5/ni3 , hao4 ran2 ! wo2/hen2/xi3 huan5 !",
+          "de": "Danke, Haoran! Er gefällt mir sehr!",
+          "lit": "Danke dir, Haoran! Ich mag ihn sehr!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "浩然，生日快乐！",
+                "words": [
+                  "浩然|hao4 ran2",
+                  "生日|sheng1 ri4",
+                  "快乐|kuai4 le4"
+                ],
+                "spoken": "hao4 ran2 , sheng1 ri4/kuai4 le4 !",
+                "de": "Alles Gute zum Geburtstag, Haoran!",
+                "why": "Nicht Haoran hat Geburtstag, sondern du."
+              },
+              {
+                "zh": "保罗，谢谢你做的蛋糕！",
+                "words": [
+                  "保罗|bao3 luo2",
+                  "谢谢|xie4 xie5",
+                  "你|ni3",
+                  "做|zuo4",
+                  "的|de5",
+                  "蛋糕|dan4 gao1"
+                ],
+                "spoken": "bao3 luo2 , xie4 xie5/ni3/zuo4/de5/dan4 gao1 !",
+                "de": "Paul, danke für den Kuchen, den du gebacken hast!",
+                "why": "Paul hat gerade gesagt: Haoran hat den Kuchen im Internet gekauft."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer hat verraten, dass Lena Geburtstag hat?",
+          "options": [
+            "Xinyi",
+            "Haoran",
+            "Paul"
+          ],
+          "answer": 0,
+          "at": "h2-cv08-05"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv08-06",
+          "gap": 6,
+          "wrong": [
+            "得|de5",
+            "着|zhe5"
+          ]
+        },
+        {
+          "q": "Wer hat den Kuchen gekauft?",
+          "options": [
+            "Haoran, im Internet",
+            "Paul, im Kaufhaus",
+            "Xinyi, im Supermarkt"
+          ],
+          "answer": 0,
+          "at": "h2-cv08-07"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv08-01",
+            "h2-cv08-03",
+            "h2-cv08-05",
+            "h2-cv08-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv08-05",
+            "h2-cv08-06",
+            "h2-cv08-07"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "蛋糕|dan4 gao1",
+            "生日|sheng1 ri4",
+            "唱|chang4",
+            "网上|wang3 shang5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

@@ -208,6 +208,9 @@ Gleiche Regeln wie bei HSK 1. Die Texte stehen hinter der Lektion oder dem Train
 | Im Hotel | Gespräch „An der Rezeption“ | Lenas Eltern und ihr Bruder sind gelandet. An der Hotelrezeption übersetzt Lena: drei Personen, zwei Zimmer, eins für die Eltern und eins für den Bruder; sie kommen aus Deutschland und sind am Nachmittag angekommen. |
 | Auf der Großen Mauer | Podcast „Noch nie im Ausland“ | Haoran war noch nie im Ausland, Xinyi einmal in Japan. Haoran schlägt eine Reise nach Hamburg vor, wo Lena zu Hause ist, und fragt nach Baozi. Hamburger schmecken ihm nicht so gut, und gekocht hat er noch nie. |
 | Auf der Großen Mauer | Geschichte „Auf der Mauer“ | Lenas Bruder ist zum ersten Mal in China. Auf der Mauer erzählt er aus Lenas Kindheit: Fisch und Gemüse mochte sie nicht, in China hat sie auch Fisch gegessen. Zwei Stunden reden sie, so lange warten die Eltern unten. |
+| Kommt herein! | Gespräch „Alles Gute!“ | Lena kommt zu Paul, alle sind schon da und singen ihr das Geburtstagslied. Xinyi hat den Geburtstag verraten; den Kuchen hat Haoran im Netz gekauft, und Lena bedankt sich. |
+| Frühling im Park | Podcast „Nach dem Fest“ | Lena ist 23 geworden, gefeiert wurde bei Paul. Haoran hat ihr vorgesungen, nicht gut, aber Lena hat sich gefreut. Am Tag danach waren Xinyi, Haoran und Lena im Park: etwas kalt, schöne Blumen, viele Vögel. Lena hofft, auch nächstes Jahr in Peking Geburtstag zu feiern. |
+| Frühling im Park | Geschichte „Lange Nudeln“ | Zu Lenas Geburtstag kocht Xinyi ihr eine sehr lange Nudel. Lena steht zum Essen auf und schafft sie, alle lachen; eine so lange Nudel hat Paul noch nie gesehen. |
 
 Was die HSK-2-Texte über die Figuren festlegen:
 
@@ -221,3 +224,4 @@ Was die HSK-2-Texte über die Figuren festlegen:
 - Xinyi hat im Januar selbst Prüfungen und geht dann um zwölf schlafen. Haoran ging als Schüler um zwei schlafen. Xinyi war in der Oberstufe Klassenbeste; jetzt lässt sie Lena jeden Abend zehn Schriftzeichen schreiben.
 - Zum Frühlingsfest war der feste Freund von Haorans älterer Schwester bei Haorans Familie; er ist groß und lacht gern. Haorans Mutter fragt Haoran nach einer Freundin, und er sagt schon zum zweiten Mal „nächstes Jahr“. Xinyis Opa lobt Lenas Chinesisch.
 - Lenas Eltern und ihr Bruder besuchen Lena in Peking: Die Eltern teilen sich ein Hotelzimmer, der Bruder hat eins für sich; er ist zum ersten Mal in China. Als Kind mochte Lena keinen Fisch und kein Gemüse. Xinyi war einmal in Japan; Haoran war noch nie im Ausland und hat noch nie gekocht.
+- Lena ist im Frühling 23 geworden. Gefeiert wurde bei Paul: Xinyi hat den anderen den Tag verraten, Haoran hat den Kuchen im Netz gekauft und ihr vorgesungen (nicht gut), Xinyi hat ihr eine lange Nudel gekocht. Lena hofft, auch nächstes Jahr in Peking Geburtstag zu feiern.

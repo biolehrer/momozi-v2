@@ -6629,6 +6629,16 @@
           }
         },
         {
+          "id": "h2-cv08",
+          "title": "Alles Gute!",
+          "goal": "Du spielst Lena an deinem Geburtstag und antwortest auf Glückwünsche und Geschenke.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l30",
           "title": "Frühling im Park",
           "goal": "Du kannst sagen, was du hoffst, und Gegensätze ausdrücken: zwar …, aber ….",
@@ -6769,6 +6779,26 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-pc08",
+          "title": "Nach dem Fest",
+          "goal": "Du hörst, wie Lenas Geburtstag war, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-st08",
+          "title": "Lange Nudeln",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"

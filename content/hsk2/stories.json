@@ -1182,6 +1182,183 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-st08",
+      "title": "Lange Nudeln",
+      "scene": "Zu Lenas Geburtstag kocht Xinyi ihr eine einzige, sehr lange Nudel.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st08-01",
+          "zh": "丽娜过生日的时候，欣怡给她做了很长的面条儿。",
+          "words": [
+            "丽娜|li4 na4",
+            "过|guo4",
+            "生日|sheng1 ri4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "欣怡|xin1 yi2",
+            "给|gei3",
+            "她|ta1",
+            "做|zuo4",
+            "了|le5",
+            "很|hen3",
+            "长|chang2",
+            "的|de5",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "li4 na4/guo4/sheng1 ri4/de5/shi2 hou5 , xin1 yi2/gei3/ta1/zuo4/le5/hen3/chang2/de5/mian4 tiao2 r5 .",
+          "de": "Zu Lenas Geburtstag kocht Xinyi ihr eine sehr lange Nudel.",
+          "lit": "Als Lena Geburtstag feierte, hat Xinyi ihr sehr lange Nudeln gemacht."
+        },
+        {
+          "id": "h2-st08-02",
+          "zh": "这是丽娜第一次吃这么长的面条儿。",
+          "words": [
+            "这|zhe4",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "吃|chi1",
+            "这么|zhe4 me5",
+            "长|chang2",
+            "的|de5",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "zhe4/shi4/li4 na4/di4/yi1/ci4/chi1/zhe4 me5/chang2/de5/mian4 tiao2 r5 .",
+          "de": "Lena isst zum ersten Mal eine so lange Nudel.",
+          "lit": "Das ist das erste Mal, dass Lena so lange Nudeln isst."
+        },
+        {
+          "id": "h2-st08-03",
+          "zh": "欣怡说，中国人过生日喜欢吃长长的面条儿。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "中国|zhong1 guo2",
+            "人|ren2",
+            "过|guo4",
+            "生日|sheng1 ri4",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "长长|chang2 chang2",
+            "的|de5",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "xin1 yi2/shuo1 , zhong1 guo2/ren2/guo4/sheng1 ri4/xi3 huan5/chi1/chang2 chang2/de5/mian4 tiao2 r5 .",
+          "de": "Xinyi sagt, Chinesen essen zum Geburtstag gern lange Nudeln.",
+          "lit": "Xinyi sagt, Chinesen essen beim Geburtstag gern lang-lange Nudeln.",
+          "note": "Lange Nudeln stehen für ein langes Leben. Oft ist es nur eine einzige Nudel, und man versucht, sie beim Essen nicht zu zerreißen."
+        },
+        {
+          "id": "h2-st08-04",
+          "zh": "面条儿太长了，丽娜站起来吃。",
+          "words": [
+            "面条儿|mian4 tiao2 r5",
+            "太|tai4",
+            "长|chang2",
+            "了|le5",
+            "丽娜|li4 na4",
+            "站|zhan4",
+            "起来|qi3 lai2",
+            "吃|chi1"
+          ],
+          "spoken": "mian4 tiao2 r5/tai4/chang2/le5 , li4 na4/zhan4/qi3 lai5/chi1 .",
+          "de": "Die Nudel ist zu lang. Lena steht auf und isst."
+        },
+        {
+          "id": "h2-st08-05",
+          "zh": "她吃完了！大家都笑了。",
+          "words": [
+            "她|ta1",
+            "吃|chi1",
+            "完|wan2",
+            "了|le5",
+            "大家|da4 jia1",
+            "都|dou1",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "ta1/chi1/wan2/le5 ! da4 jia1/dou1/xiao4/le5 .",
+          "de": "Sie hat aufgegessen! Alle lachen.",
+          "lit": "Sie hat aufgegessen! Alle haben gelacht."
+        },
+        {
+          "id": "h2-st08-06",
+          "zh": "保罗说，这是他见过的最长的面条儿！",
+          "words": [
+            "保罗|bao3 luo2",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "他|ta1",
+            "见|jian4",
+            "过|guo5",
+            "的|de5",
+            "最|zui4",
+            "长|chang2",
+            "的|de5",
+            "面条儿|mian4 tiao2 r5"
+          ],
+          "spoken": "bao3 luo2/shuo1 , zhe4/shi4/ta1/jian4/guo5/de5/zui4/chang2/de5/mian4 tiao2 r5 !",
+          "de": "Paul sagt, das ist die längste Nudel, die er je gesehen hat!",
+          "lit": "Paul sagt, das ist die längste Nudel, die er gesehen hat!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was kocht Xinyi zu Lenas Geburtstag?",
+          "options": [
+            "eine lange Nudel",
+            "Baozi",
+            "einen Fisch"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum steht Lena beim Essen auf?",
+          "options": [
+            "Die Nudel ist sehr lang.",
+            "Alle singen.",
+            "Paul kommt herein."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st08-04",
+          "gap": 6,
+          "wrong": [
+            "得|de5",
+            "的|de5"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st08-01",
+          "gap": 4,
+          "wrong": [
+            "小时|xiao3 shi2",
+            "点|dian3"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "面条儿|mian4 tiao2 r5",
+            "生日|sheng1 ri4",
+            "长|chang2",
+            "笑|xiao4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

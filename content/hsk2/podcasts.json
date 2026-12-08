@@ -1991,6 +1991,295 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-pc08",
+      "title": "Nach dem Fest",
+      "scene": "Xinyi und Haoran erzählen von Lenas Geburtstag und dem Ausflug am Tag danach.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-pc08-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi."
+        },
+        {
+          "id": "h2-pc08-02",
+          "who": "haoran",
+          "zh": "我是浩然。昨天是丽娜的生日！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "昨天|zuo2 tian1",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "生日|sheng1 ri4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . zuo2 tian1/shi4/li4 na4/de5/sheng1 ri4 !",
+          "de": "Ich bin Haoran. Gestern hatte Lena Geburtstag!",
+          "lit": "Ich bin Haoran. Gestern war Lenas Geburtstag!"
+        },
+        {
+          "id": "h2-pc08-03",
+          "who": "xinyi",
+          "zh": "对，她二十三岁了。我们是在保罗家给她过生日的。",
+          "words": [
+            "对|dui4",
+            "她|ta1",
+            "二|er4",
+            "十|shi2",
+            "三|san1",
+            "岁|sui4",
+            "了|le5",
+            "我们|wo3 men5",
+            "是|shi4",
+            "在|zai4",
+            "保罗|bao3 luo2",
+            "家|jia1",
+            "给|gei3",
+            "她|ta1",
+            "过|guo4",
+            "生日|sheng1 ri4",
+            "的|de5"
+          ],
+          "spoken": "dui4 , ta1/er4/shi2/san1/sui4/le5 . wo3 men5/shi4/zai4/bao3 luo2/jia1/gei3/ta1/guo4/sheng1 ri4/de5 .",
+          "de": "Genau, sie ist 23 geworden. Wir haben ihren Geburtstag bei Paul gefeiert.",
+          "lit": "Richtig, sie ist 23 Jahre alt geworden. Wir haben bei Paul für sie Geburtstag gefeiert."
+        },
+        {
+          "id": "h2-pc08-04",
+          "who": "haoran",
+          "zh": "我还给她唱歌了！",
+          "words": [
+            "我|wo3",
+            "还|hai2",
+            "给|gei3",
+            "她|ta1",
+            "唱|chang4",
+            "歌|ge1",
+            "了|le5"
+          ],
+          "spoken": "wo3/hai2/gei3/ta1/chang4/ge1/le5 !",
+          "de": "Ich habe ihr auch noch vorgesungen!",
+          "lit": "Ich habe außerdem für sie gesungen!"
+        },
+        {
+          "id": "h2-pc08-05",
+          "who": "xinyi",
+          "zh": "虽然你唱得不好，但是丽娜很高兴！",
+          "words": [
+            "虽然|sui1 ran2",
+            "你|ni3",
+            "唱|chang4",
+            "得|de5",
+            "不|bu4",
+            "好|hao3",
+            "但是|dan4 shi4",
+            "丽娜|li4 na4",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "sui1 ran2/ni3/chang4/de5/bu4/hao3 , dan4 shi4/li4 na4/hen3/gao1 xing4 !",
+          "de": "Du hast zwar nicht gut gesungen, aber Lena hat sich sehr gefreut!",
+          "lit": "Obwohl du nicht gut gesungen hast, war Lena sehr froh!"
+        },
+        {
+          "id": "h2-pc08-06",
+          "who": "haoran",
+          "zh": "今天我们和丽娜去公园了。",
+          "words": [
+            "今天|jin1 tian1",
+            "我们|wo3 men5",
+            "和|he2",
+            "丽娜|li4 na4",
+            "去|qu4",
+            "公园|gong1 yuan2",
+            "了|le5"
+          ],
+          "spoken": "jin1 tian1/wo3 men5/he2/li4 na4/qu4/gong1 yuan2/le5 .",
+          "de": "Heute waren wir mit Lena im Park.",
+          "lit": "Heute sind wir mit Lena in den Park gegangen."
+        },
+        {
+          "id": "h2-pc08-07",
+          "who": "xinyi",
+          "zh": "虽然有点儿冷，但是花真漂亮！",
+          "words": [
+            "虽然|sui1 ran2",
+            "有点儿|you3 dian3 r5",
+            "冷|leng3",
+            "但是|dan4 shi4",
+            "花|hua1",
+            "真|zhen1",
+            "漂亮|piao4 liang5"
+          ],
+          "spoken": "sui1 ran2/you2 dian2 r5/leng3 , dan4 shi4/hua1/zhen1/piao4 liang5 !",
+          "de": "Es war zwar ein bisschen kalt, aber die Blumen waren wirklich schön!"
+        },
+        {
+          "id": "h2-pc08-08",
+          "who": "haoran",
+          "zh": "还有很多鸟。",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "鸟|niao3"
+          ],
+          "spoken": "hai2/you2/hen3/duo1/niao3 .",
+          "de": "Und es gab viele Vögel.",
+          "lit": "Es gab auch viele Vögel."
+        },
+        {
+          "id": "h2-pc08-09",
+          "who": "xinyi",
+          "zh": "丽娜说，她希望明年也在北京过生日。",
+          "words": [
+            "丽娜|li4 na4",
+            "说|shuo1",
+            "她|ta1",
+            "希望|xi1 wang4",
+            "明年|ming2 nian2",
+            "也|ye3",
+            "在|zai4",
+            "北京|bei3 jing1",
+            "过|guo4",
+            "生日|sheng1 ri4"
+          ],
+          "spoken": "li4 na4/shuo1 , ta1/xi1 wang4/ming2 nian2/ye3/zai4/bei3 jing1/guo4/sheng1 ri4 .",
+          "de": "Lena hat gesagt, sie hofft, auch nächstes Jahr in Peking Geburtstag zu feiern.",
+          "lit": "Lena sagt, sie hofft, nächstes Jahr auch in Peking Geburtstag zu feiern."
+        },
+        {
+          "id": "h2-pc08-10",
+          "who": "haoran",
+          "zh": "好啊！明年我再唱！",
+          "words": [
+            "好|hao3",
+            "啊|a5",
+            "明年|ming2 nian2",
+            "我|wo3",
+            "再|zai4",
+            "唱|chang4"
+          ],
+          "spoken": "hao3/a5 ! ming2 nian2/wo3/zai4/chang4 !",
+          "de": "Schön! Nächstes Jahr singe ich wieder!"
+        },
+        {
+          "id": "h2-pc08-11",
+          "who": "xinyi",
+          "zh": "明年我唱，你别唱了！",
+          "words": [
+            "明年|ming2 nian2",
+            "我|wo3",
+            "唱|chang4",
+            "你|ni3",
+            "别|bie2",
+            "唱|chang4",
+            "了|le5"
+          ],
+          "spoken": "ming2 nian2/wo3/chang4 , ni3/bie2/chang4/le5 !",
+          "de": "Nächstes Jahr singe ich, du singst nicht mehr!"
+        },
+        {
+          "id": "h2-pc08-12",
+          "who": "haoran",
+          "zh": "好，好，我不唱了。大家再见！",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "我|wo3",
+            "不|bu4",
+            "唱|chang4",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3 , hao3 , wo3/bu2/chang4/le5 . da4 jia1/zai4 jian4 !",
+          "de": "Gut, gut, ich singe nicht mehr. Tschüss, alle zusammen!",
+          "lit": "Gut, gut, ich singe nicht mehr. Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie alt ist Lena geworden?",
+          "options": [
+            "23",
+            "22",
+            "25"
+          ],
+          "answer": 0,
+          "at": "h2-pc08-03"
+        },
+        {
+          "type": "who",
+          "line": "h2-pc08-05"
+        },
+        {
+          "type": "gap",
+          "line": "h2-pc08-07",
+          "gap": 0,
+          "wrong": [
+            "因为|yin1 wei4",
+            "所以|suo3 yi3"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-pc08-03",
+            "h2-pc08-06",
+            "h2-pc08-07",
+            "h2-pc08-08",
+            "h2-pc08-09"
+          ]
+        },
+        {
+          "q": "Was hofft Lena?",
+          "options": [
+            "auch nächstes Jahr in Peking zu feiern",
+            "bald nach Hamburg zu fahren",
+            "dass Haoran wieder singt"
+          ],
+          "answer": 0,
+          "at": "h2-pc08-09"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-pc08-09",
+            "h2-pc08-10",
+            "h2-pc08-11"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
