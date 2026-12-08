@@ -3,16 +3,16 @@
 //
 // Warum ohne Lernschritte: ts-fsrs plant von sich aus eine neue Karte nach „Gut“ erst in 10 Minuten wieder ein. So kam
 // jede Abfrage eines neuen Wortes in einer zweiten Runde am selben Tag noch einmal, und mit vier Abfragearten und dem
-// Zeichen-Knoten im Lernpfad wurde ein leichtes Wort wie 你好 an einem Tag zehnmal und öfter abgefragt (Rückmeldung
-// des Nutzers vom 5.12.2026). Eine Wiederholung nach ein paar Minuten prüft vor allem das Kurzzeitgedächtnis; fürs
-// Behalten zählt der Abstand von Tagen. Hier plant jede Bewertung mindestens einen Tag. Nur „Nochmal“ holt die Karte in
-// derselben Runde noch einmal, und diese Wiederholung ist Übung, die die Karte nicht neu plant (order.ts, schedules).
+// Zeichen-Knoten im Lernpfad wurde ein leichtes Wort wie 你好 an einem Tag zehnmal und öfter abgefragt. Eine Wiederholung
+// nach ein paar Minuten prüft vor allem das Kurzzeitgedächtnis; fürs Behalten zählt der Abstand von Tagen. Hier plant
+// jede Bewertung mindestens einen Tag. Nur „Nochmal“ holt die Karte in derselben Runde noch einmal, und diese
+// Wiederholung ist Übung, die die Karte nicht neu plant (order.ts, schedules).
 //
 // „Schwer“ holt eine Karte nach vorne: Sie kommt nach dem halben Abstand seit der letzten Bewertung wieder, höchstens so
 // spät, wie FSRS sie für „Schwer“ planen würde. FSRS zählt „Schwer“ als knapp gewusst und verlängert den Abstand
-// trotzdem (nach 163 Tagen Pause auf ein Jahr); der Nutzer wollte, dass ein gekonntes Wort nach „Schwer“ früher
-// wiederkommt (5.12.2026). Stabilität und Schwierigkeit rechnet FSRS wie gewohnt, die Karte kommt nur früher; dass die
-// nächste Wiederholung dann früh kommt, rechnet FSRS bei ihr ein (kleinerer Zuwachs).
+// trotzdem (nach 163 Tagen Pause auf ein Jahr); ein gekonntes Wort soll nach „Schwer“ aber früher wiederkommen.
+// Stabilität und Schwierigkeit rechnet FSRS wie gewohnt, die Karte kommt nur früher; dass die nächste Wiederholung dann
+// früh kommt, rechnet FSRS bei ihr ein (kleinerer Zuwachs).
 import { createEmptyCard, default_w, fsrs, type Card, type Grade } from 'ts-fsrs'
 
 /** 1 Nochmal (nicht gewusst), 2 Schwer (gewusst, mit Mühe), 3 Gut, 4 Leicht (sofort und mühelos) */

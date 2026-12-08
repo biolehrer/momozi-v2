@@ -6,12 +6,11 @@
   // Mit Pinyin-Anzeige steht über den chinesischen Stellen im Text Pinyin (RichText, zh-text.ts); der Zeilenabstand
   // ist dann überall gleich groß, damit Zeilen mit und ohne Pinyin nicht springen.
   // Kultur-Einschübe (Titel „Kultur: …“) haben dieselbe Form, sehen aber auf einen Blick anders aus als Lernstoff
-  // (Wunsch des Nutzers vom 1.12.2026: Kultur klar erkennbar und unterscheidbar): Kopf mit Teeschale und „Kultur · Gut zu
-  // wissen“, alles in Tusche statt in der Farbe der Einheit, die Muster heißen „Wörter dazu“, die Stolperfallen „Tipp“.
-  // Eine Kultur-Karte zum Lesen (isReadingCard: ohne Beispielsätze) sagt unten, dass nichts davon abgefragt wird.
+  // (Kultur soll auf einen Blick als solche erkennbar sein): Kopf mit Teeschale und „Kultur · Gut zu wissen“, alles in
+  // Tusche statt in der Farbe der Einheit, die Muster heißen „Wörter dazu“, die Stolperfallen „Tipp“. Eine Kultur-Karte
+  // zum Lesen (isReadingCard: ohne Beispielsätze) sagt unten, dass nichts davon abgefragt wird.
   // Der Kopf (Art und Titel) ist durch Abstand und eine feine Linie vom Inhalt abgesetzt; darunter steht die Kurzfassung
-  // als eigener Kasten, dann die Erklärung (Rückmeldung des Nutzers vom 29.11.2026: Kopf, Kurzfassung und Erklärung
-  // waren kaum zu unterscheiden).
+  // als eigener Kasten, dann die Erklärung (sonst sind Kopf, Kurzfassung und Erklärung kaum zu unterscheiden).
   import Icon from './Icon.svelte'
   import RichText from './RichText.svelte'
   import SentenceText from './SentenceText.svelte'
@@ -149,7 +148,7 @@
     line-height: 1.7;
   }
   /* Kurzfassung: eigener Kasten, damit sie sich von Titel und Erklärung abhebt; darunter etwas mehr Luft als zwischen
-     den Absätzen der Erklärung (Rückmeldung des Nutzers vom 30.11.2026) */
+     den Absätzen der Erklärung */
   .grammar .summary {
     margin-bottom: 10px;
     padding: 12px 14px;

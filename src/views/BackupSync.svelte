@@ -6,9 +6,9 @@
 <script lang="ts">
   // Seite „Backup & Sync“ (Optionen, auch über das Sync-Symbol oben rechts): Lernstand automatisch mit einem zweiten
   // Gerät synchronisieren (lib/sync/auto.svelte.ts, Dienst in sync-worker/) und als Datei exportieren oder importieren
-  // (lib/sync/share.ts, store.ts). Das Zugangswort zum Dienst ist eine Übergangslösung, solange der Dienst nur für den
-  // Nutzer da ist; es steht deshalb nicht fest auf der Seite, sondern wird in einem Fenster abgefragt, wenn es gebraucht
-  // wird: beim Koppeln und wenn der Dienst das gemerkte Wort abweist.
+  // (lib/sync/share.ts, store.ts). Das Zugangswort zum Dienst ist eine Übergangslösung, solange der Dienst nicht für
+  // alle offen ist; es steht deshalb nicht fest auf der Seite, sondern wird in einem Fenster abgefragt, wenn es
+  // gebraucht wird: beim Koppeln und wenn der Dienst das gemerkte Wort abweist.
   import { onDestroy, onMount, tick } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
@@ -32,8 +32,8 @@
   const message = (e: unknown) => (e instanceof Error ? e.message : String(e))
 
   // ── Koppeln ──────────────────────────────────────────────────────────────
-  // Ein Gerät startet die Sync-Kette und zeigt danach einen QR-Code; weitere Geräte scannen ihn in der App (Wunsch
-  // 8.12.: wie bei anderen Diensten zuerst QR-Code, den Code zum Abtippen nur, wenn das nicht klappt).
+  // Ein Gerät startet die Sync-Kette und zeigt danach einen QR-Code; weitere Geräte scannen ihn in der App (wie bei
+  // anderen Diensten zuerst QR-Code, den Code zum Abtippen nur, wenn das nicht klappt).
   let role = $state<'first' | 'second'>('first')
   let code = $state('')
   let scanning = $state(false)

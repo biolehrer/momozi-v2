@@ -10,8 +10,8 @@
   //  mode "view":  Zeichen anzeigen, Animation auf Wunsch
   // fit: in einer Übungsseite (.practice, app.css) so groß, wie der Inhalt Platz lässt, ohne dass er scrollt – gemessen
   // an der Scrollfläche .body und dem übrigen Inhalt der Karte (.quiz-layout), neu bei jeder Größenänderung von beidem
-  // (Rückmeldung des Nutzers vom 5.12.2026: Die Karten beim Zeichenlernen ließen sich noch scrollen). Ebenso in einer
-  // Runde des Lernpfads (.lesson, views/Lesson.svelte); die bleibt auch im Querformat einspaltig.
+  // (eine Karte soll sich nicht scrollen lassen). Ebenso in einer Runde des Lernpfads (.lesson, views/Lesson.svelte);
+  // die bleibt auch im Querformat einspaltig.
   import HanziWriter from 'hanzi-writer'
   import { onMount } from 'svelte'
   import { isTablet, isWidePractice } from '../../lib/zeichen/layout'

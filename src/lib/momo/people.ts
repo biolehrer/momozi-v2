@@ -1,7 +1,7 @@
 // Die vier festen Figuren (docs/figuren-und-szenen.md) als kleine Köpfe im Aufkleber-Stil von Momo (lib/momo/figure.ts):
 // heller Rand (nur im dunklen Schema zu sehen), kräftiger Umriss, Flächen mit feiner Kontur, große Augen mit zwei
-// Glanzpunkten, Wangenröte. Lena nach dem Entwurf, den der Nutzer am 1.12.2026 gut fand; die anderen drei im selben
-// Stil. Sie erscheinen nur zurückhaltend, in den Gesprächen klein neben dem Namen (views/Story.svelte).
+// Glanzpunkten, Wangenröte. Lena nach dem ersten Entwurf, die anderen drei im selben Stil. Sie erscheinen nur
+// zurückhaltend, in den Gesprächen klein neben dem Namen (views/Story.svelte).
 // Brustbild in viewBox 120 × 120, von vorn, ruhige Miene. Farben je Figur in PALETTE, als CSS-Variablen gesetzt
 // (components/momo/Person.svelte). Reine Rechenlogik ohne DOM.
 import { ell } from './figure'
@@ -165,7 +165,7 @@ const MIDDLE_PART =
 const MIDDLE_PART_STRANDS = ['M56.4 24.8Q48 27.6 42.6 36.4', 'M63.6 24.8Q72 27.6 77.4 36.4']
 
 // ---------- Haoran ----------
-// schwarzes Haar mit Mittelscheitel und Vorhang-Pony (Wunsch des Nutzers am 1.12.), hellblaues Hemd
+// schwarzes Haar mit Mittelscheitel und Vorhang-Pony, hellblaues Hemd
 const H_SHIRT_COLLAR = 'M49.8 87.4L60 97.4L70.2 87.4L74.4 92.2L66.6 101.2L60 97.4L53.4 101.2L45.6 92.2Z'
 const H_PLACKET = 'M60 97.4V116.5'
 const H_BUTTONS = [ell(60, 105, 1.3, 1.3), ell(60, 113, 1.3, 1.3)]

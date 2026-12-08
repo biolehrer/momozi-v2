@@ -30,7 +30,7 @@
 
   const data = course.data!
 
-  // Stand der kurzen Pfade auf ihren Kacheln (UI-Bericht vom 6.12.2026): „3 von 9 · Nächste: …“
+  // Stand der kurzen Pfade auf ihren Kacheln: „3 von 9 · Nächste: …“
   void loadPinyinProgress().catch(() => {})
   void loadToneProgress().catch(() => {})
   const pinyinLine = $derived(data.pinyin ? pathLine(data.pinyin, pinyinProgress.value) : null)
@@ -81,9 +81,9 @@
     ><span class="tone1">ā</span><span class="tone2">á</span><span class="tone3">ǎ</span><span class="tone4">à</span></span
   >{/snippet}
 
-<!-- Kachel eines Bereichs mit Etappen: sieht aus wie die anderen Kacheln (Wunsch des Nutzers vom 7.12.2026: alle
-     gleich groß, kein Balken, kein „0 %“ für alle, die den Bereich nicht nutzen). Die graue Zeile beschreibt den
-     Bereich; erst wenn man begonnen hat, steht dort der Stand. -->
+<!-- Kachel eines Bereichs mit Etappen: sieht aus wie die anderen Kacheln (alle gleich groß, kein Balken, kein „0 %“ für
+     alle, die den Bereich nicht nutzen). Die graue Zeile beschreibt den Bereich; erst wenn man begonnen hat, steht dort
+     der Stand. -->
 {#snippet tile(hue: string, title: string, to: string, line: PathLine | null, desc: string, icon: Snippet)}
   <button class="tile {hue}" onclick={() => go(to)}>
     {@render icon()}

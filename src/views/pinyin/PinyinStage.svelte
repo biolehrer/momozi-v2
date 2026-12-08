@@ -3,15 +3,15 @@
   // kurzen Aussprachehilfen (Genaueres auf Antippen) und Beispielsilben zum Anhören, dann eine kurze Runde
   // (lib/pinyin/pinyin-course.ts, drillItems):
   // „Welche Silbe hörst du?“ mit ähnlichen Silben im selben Ton und in den Schreib-Etappen „Wie schreibt man das?“ mit
-  // falschen Schreibweisen daneben. Ein Diktat zum selbst Tippen gibt es nicht mehr (Entscheidung des Nutzers vom
-  // 7.12.2026: hier geht es ums Hören und Sprechen, nicht ums Schreiben). Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal. In den Laut-Etappen kann man
-  // vor der Runde selbst nachsprechen und sich mit der Vorlage vergleichen (components/pinyin/SyllableMimic.svelte).
-  // Die Runde ist gebaut wie eine Lektion (app.css „Lektion“): oben die Hörtaste mit dem Ziel der Etappe als Hinweis,
-  // die Antworten unten im Daumenbereich, im Querformat Aufgabe links und Antworten rechts. Nach einer Verwechslung
-  // erklingen beide Silben nacheinander, die Rückmeldung zeigt sie zum Vergleichen mit den Hilfen der beiden Laute
-  // (contrastSounds).
+  // falschen Schreibweisen daneben. Ein Diktat zum selbst Tippen gibt es bewusst nicht (hier geht es ums Hören und
+  // Sprechen, nicht ums Schreiben). Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal. In
+  // den Laut-Etappen kann man vor der Runde selbst nachsprechen und sich mit der Vorlage vergleichen
+  // (components/pinyin/SyllableMimic.svelte). Die Runde ist gebaut wie eine Lektion (app.css „Lektion“): oben die
+  // Hörtaste mit dem Ziel der Etappe als Hinweis, die Antworten unten im Daumenbereich, im Querformat Aufgabe links und
+  // Antworten rechts. Nach einer Verwechslung erklingen beide Silben nacheinander, die Rückmeldung zeigt sie zum
+  // Vergleichen mit den Hilfen der beiden Laute (contrastSounds).
   // Keine XP, die Runde zählt für die Tagesserie und hakt die Etappe im Pfad ab. Der Abschluss bleibt ruhig, mit einem
-  // Häkchen statt Siegel oder Stempel (Wunsch des Nutzers vom 7.12.2026: hier wirkt das eher ablenkend).
+  // Häkchen statt Siegel oder Stempel (hier wirkt das eher ablenkend).
   import { onDestroy, onMount } from 'svelte'
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
   import OptionMark from '../../components/lesson/OptionMark.svelte'
@@ -234,8 +234,8 @@
   /** Ziel der Etappe als Hinweis unter der Hörtaste: nur, wenn es die Laute der Antworten betrifft (hintFits) */
   const showHint = $derived(!!stage?.goal && !!item && !!unit && hintFits(stage.goal, unit.focus, item.options))
   /**
-   * nach einer Verwechslung: die Mundskizzen zu den beiden Lauten (nicht schon vor der Antwort, Wunsch des Nutzers vom
-   * 7.12.2026: das Bild soll nicht dauernd vorsagen, sondern helfen, wenn man es braucht)
+   * nach einer Verwechslung: die Mundskizzen zu den beiden Lauten (nicht schon vor der Antwort: das Bild soll nicht
+   * dauernd vorsagen, sondern helfen, wenn man es braucht)
    */
   const missSketches = $derived(
     item?.kind === 'listen' && chosen && !correct && file && stage && unit ? sketchesFor(stageSketches(file, stage), unit.focus, [item.say, chosen]) : [],
@@ -265,8 +265,8 @@
       </div>
     {:else if phase === 'learn'}
       <div class="learn card-in">
-        <!-- Kopf: die Laute selbst sind der Titel und springen zu ihrer Erklärung (UI-Plan vom 7.12.2026: keine eigene
-             Leiste mit denselben Buchstaben, keine Legende); in den Schreib-Etappen steht der Titel -->
+        <!-- Kopf: die Laute selbst sind der Titel und springen zu ihrer Erklärung (keine eigene Leiste mit denselben
+             Buchstaben, keine Legende); in den Schreib-Etappen steht der Titel -->
         <header class="s-head">
           {#if unit}<p class="kicker">{unit.title}{#if !soundTitle && unit.focus !== 'spelling'}{` · ${stage.title}`}{/if}</p>{/if}
           {#if unit?.focus === 'spelling'}
@@ -328,7 +328,7 @@
     {:else if phase === 'done' && run}
       <div class="done">
         <span class="done-check" aria-hidden="true"><Icon name="check" size={30} stroke={3} /></span>
-        <!-- Ergebnis in einer Zeile, darunter groß die nächste Etappe und klein „Zur Liste“ (UI-Plan vom 7.12.2026) -->
+        <!-- Ergebnis in einer Zeile, darunter groß die nächste Etappe und klein „Zur Liste“ -->
         <h1>{stage.title}</h1>
         <p class="muted">Geschafft: {run.firstRight} von {run.total} beim ersten Mal richtig</p>
         {#if missed.length}
@@ -482,8 +482,8 @@
     padding-bottom: calc(16px + var(--safe-bottom));
   }
   /* Am Handy: Frage oben, Hörtaste mit Hinweis mittig im freien Raum, Antworten unten im Daumenbereich. Kein Platz
-     unter den Antworten fürs Fenster der Rückmeldung: Es zeigt beide Silben selbst zum Vergleichen (Rückmeldung des
-     Nutzers vom 7.12.2026: zu viel ungenutzter Platz) */
+     unter den Antworten fürs Fenster der Rückmeldung: Es zeigt beide Silben selbst zum Vergleichen (sonst bliebe zu
+     viel Platz ungenutzt) */
   @media (max-width: 699px) {
     .ex.thumb .prompt {
       margin-block: auto;
@@ -556,7 +556,7 @@
   }
 
   /* Laute der Etappe. Kopf wie bei der Grammatikkarte: Teil klein darüber, Titel, feine Linie, darunter das Ziel als
-     eigener Kasten (Rückmeldung des Nutzers vom 30.11.2026: Köpfe klar absetzen, wenig Text auf den ersten Blick) */
+     eigener Kasten (Köpfe klar absetzen, wenig Text auf den ersten Blick) */
   .s-head {
     display: flex;
     flex-direction: column;
@@ -840,7 +840,7 @@
   .done p {
     margin: 0;
   }
-  /* ruhiger Abschluss: ein Häkchen statt Siegel oder Stempel (Wunsch des Nutzers vom 7.12.2026) */
+  /* ruhiger Abschluss: ein Häkchen statt Siegel oder Stempel */
   .done-check {
     width: 64px;
     height: 64px;

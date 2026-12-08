@@ -3,10 +3,9 @@
   // gezeichnet von scripts/pinyin/mundskizzen.py). Jedes Bild steht einzeln da, Streifen mit drei Lauten also als drei
   // Bilder nebeneinander; Antippen öffnet genau dieses Bild groß im Fenster (SketchViewer), dort blättert man weiter.
   // `small`: in der Rückmeldung nach einer Verwechslung, kleiner, aber groß genug zum Erkennen und ebenso antippbar
-  // (Wunsch des Nutzers vom 7.12.2026: das winzige Bild in der Runde half niemandem); `only`: nur die Bilder dieser Laute.
-  // Rückmeldungen des Nutzers vom 6.12.2026 zu den Entwürfen: farbig mit rosa Zunge, Luft als hellblaue wellige Pfeile,
-  // gedämpfte Farben, runde Formen, schmale Lippen; je Laut ein Bild, Luftstärke als Zahl der Pfeile, Zungenstellungen
-  // deutlich verschieden.
+  // (ein winziges Bild hilft dort niemandem); `only`: nur die Bilder dieser Laute. Gestaltung der Skizzen: farbig mit
+  // rosa Zunge, Luft als hellblaue wellige Pfeile, gedämpfte Farben, runde Formen, schmale Lippen; je Laut ein Bild,
+  // Luftstärke als Zahl der Pfeile, Zungenstellungen deutlich verschieden.
   import SketchViewer from './SketchViewer.svelte'
   import { sketchSlides, type MouthSketch } from '../../lib/pinyin/pinyin-course'
   import { plainSoundHint } from '../../lib/pinyin/sound-hint'

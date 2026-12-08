@@ -3,8 +3,8 @@
   // Nachschlagen, die vier Töne und der neutrale Ton zum Anhören, Wortpaare, Tonänderungen und die freien Hörübungen
   // (#/toene-ueben: einzelne Töne, ?art=paare: Tonpaare mit zweisilbigen Wörtern). Gelernt wird im Reiter „Etappen“ in
   // kurzen Etappen (TonePath.svelte). Inhalte aus content/toene.json; in den Lektionen stehen nur die konkreten Regeln am
-  // Beispiel. Kompakt zum Nachschlagen (UI-Bericht vom 6.12.2026, UI-Plan vom 7.12.2026): oben vier Sprungmarken, keine zweite Einführung, die Regel zum
-  // Tonzeichen zusätzlich als Buchstaben-Leiste, die beiden Hörübungen als Karten am Ende statt schwebender Knöpfe.
+  // Beispiel. Kompakt zum Nachschlagen: oben vier Sprungmarken, keine zweite Einführung, die Regel zum Tonzeichen
+  // zusätzlich als Buchstaben-Leiste, die beiden Hörübungen als Karten am Ende statt schwebender Knöpfe.
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
   import ToneChange from '../../components/tones/ToneChange.svelte'
@@ -37,7 +37,7 @@
 
 <div class="page stack no-dock">
   {#if tones}
-    <!-- die Erklärung steht schon unter „Etappen“; hier nur der Tipp und vier Sprungmarken (UI-Plan vom 7.12.2026) -->
+    <!-- die Erklärung steht schon unter „Etappen“; hier nur der Tipp und vier Sprungmarken -->
     <p class="muted small tip">Wörter antippen zum Anhören.</p>
     <nav class="jumps" aria-label="Abschnitte">
       <button class="jump" onclick={() => jump('t-toene')}>Töne</button>

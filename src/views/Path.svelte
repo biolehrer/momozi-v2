@@ -10,13 +10,13 @@
   // Übung zu den Lektionen davor), Geschichte (Erzähltext mit Fragen), Gespräch (Rollenspiel im Alltag) und Podcast (zum
   // Hören, mit Fragen; ohne Aufnahme zum Lesen). XP je Teil und je Knoten füllen die Stufe, dazu die Tagesserie. Bewusst
   // keine weitere Spielmechanik. Die freie Wiederholung der Lernkartei steht im Tab „Üben“ (PracticeHub.svelte).
-  // Aussehen (Entscheidung des Nutzers vom 6.12.2026, weg vom Schlangenpfad nach unten): Jede Einheit ist eine quer
-  // liegende Rolle mit einer Tuschlandschaft in einem Hauch ihrer Farbe (lib/path/roll.ts). Man sieht immer nur eine Rolle und
-  // wischt sie zur Seite; die Stationen liegen auf einem Weg, der bis zum nächsten Knoten dunkel ist und danach
-  // gepunktet. Momo sitzt auf dem nächsten Knoten (dort, wo man zuletzt Neues geschafft hat, momoIndex), der atmet (ein Lichthof wird langsam größer und kleiner). Am Ende der
-  // Rolle wartet das Siegel der Einheit: das Zeichen, das Momo zum Abschluss schreibt (components/RollSeal.svelte);
-  // ein Tipp darauf zeigt die Kurzübersicht der Einheit (lib/syllabus.ts, unitOverview). Den bestandenen Test einer
-  // Einheit und den Abschlusstest markiert ein kleiner Stempel 好 (lib/path/stamp.ts).
+  // Aussehen (bewusst kein Schlangenpfad nach unten): Jede Einheit ist eine quer liegende Rolle mit einer
+  // Tuschlandschaft in einem Hauch ihrer Farbe (lib/path/roll.ts). Man sieht immer nur eine Rolle und wischt sie zur
+  // Seite; die Stationen liegen auf einem Weg, der bis zum nächsten Knoten dunkel ist und danach gepunktet. Momo sitzt
+  // auf dem nächsten Knoten (dort, wo man zuletzt Neues geschafft hat, momoIndex), der atmet (ein Lichthof wird langsam
+  // größer und kleiner). Am Ende der Rolle wartet das Siegel der Einheit: das Zeichen, das Momo zum Abschluss schreibt
+  // (components/RollSeal.svelte); ein Tipp darauf zeigt die Kurzübersicht der Einheit (lib/syllabus.ts, unitOverview).
+  // Den bestandenen Test einer Einheit und den Abschlusstest markiert ein kleiner Stempel 好 (lib/path/stamp.ts).
   // Oben der Kopf der Rolle: links und rechts Pfeile zur vorigen und nächsten Rolle (eine gesperrte trägt ein Schloss),
   // dazwischen Siegel, „Einheit N · Rolle N von 8“, Titel und Stand. Ein Tipp darauf
   // öffnet „Alle Rollen“: geschaffte liegen ganz offen mit Siegel, die laufende so weit offen, wie man darin ist,
@@ -26,37 +26,35 @@
   // Zurück im Pfad bewegt sich einmal, was seit dem letzten Besuch geschafft ist (lib/path/path-return.ts): Ring, Stempel,
   // der Weg tuscht sich bis zum nächsten Knoten, und Momo springt hinüber. Ist eine Einheit neu geschafft, stempelt das
   // Siegel am Ende ihrer Rolle, sie rollt sich ein, und die nächste rollt sich auf.
-  // Station ganz geschafft (Wunsch des Nutzers vom 6.12.2026, vorher sprang der Pfad gleich zur nächsten): Zurück im Pfad
-  // steht man bei ihr, sie ist gewählt, und Momo sitzt noch auf ihr. Ihr Ring wächst bis zum Ende, schließt sich zum
-  // vollen Kreis, pulsiert einmal leicht und fällt in den Knoten, der sich dabei ganz in der Farbe der Einheit füllt. Dann
-  // tuscht sich der Weg, Momo hüpft zur nächsten Station, und das Fenster geht mit. Von einer geschafften Lektion geht es
-  // deshalb nicht mehr direkt in die nächste (nur von Teil zu Teil derselben Lektion), sondern immer erst hierher zurück.
-  // Die Seite steht fest wie eine App: Nur die Rolle lässt sich verschieben, am Rechner auch mit Mausrad und Ziehen.
-  // Oben in der Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe und den Siegeln),
-  // die Tagesserie (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne
-  // Angabe die der nächsten Lektion (#/?hsk=2).
-  // Gesperrte Rollen (Wunsch des Nutzers vom 6.12.2026): Sie lassen sich frei aufrollen und ansehen, in voller Farbe,
-  // mit Landschaft, Stationen und Lernzielen. Kein Fenster springt dabei auf (wirkte wie Werbung); oben auf der Rolle
-  // steht nur ein Schild „Noch gesperrt“, und das Fenster unten hat statt des Start-Knopfs „Gesperrt“ und „Springen“.
-  // „Springen“ führt zum Vorspringen „Zu Einheit N springen?“. Zwei Wege: ein freiwilliger Einstufungstest zu dem,
-  // was man überspringt
+  // Station ganz geschafft (der Pfad springt nicht sofort zur nächsten): Zurück im Pfad steht man bei ihr, sie ist
+  // gewählt, und Momo sitzt noch auf ihr. Ihr Ring wächst bis zum Ende, schließt sich zum vollen Kreis, pulsiert einmal
+  // leicht und fällt in den Knoten, der sich dabei ganz in der Farbe der Einheit füllt. Dann tuscht sich der Weg, Momo
+  // hüpft zur nächsten Station, und das Fenster geht mit. Von einer geschafften Lektion geht es deshalb nicht mehr
+  // direkt in die nächste (nur von Teil zu Teil derselben Lektion), sondern immer erst hierher zurück. Die Seite steht
+  // fest wie eine App: Nur die Rolle lässt sich verschieben, am Rechner auch mit Mausrad und Ziehen. Oben in der
+  // Kopfzeile: die angezeigte HSK-Stufe (Antippen: Stufe wählen, mit dem Stand je Stufe und den Siegeln), die
+  // Tagesserie (Antippen: was zählt) und die XP (Antippen: XP-Balken der Stufe). Gezeigt wird eine Stufe, ohne Angabe
+  // die der nächsten Lektion (#/?hsk=2).
+  // Gesperrte Rollen: Sie lassen sich frei aufrollen und ansehen, in voller Farbe, mit Landschaft, Stationen und
+  // Lernzielen. Kein Fenster springt dabei auf (wirkte wie Werbung); oben auf der Rolle steht nur ein Schild „Noch
+  // gesperrt“, und das Fenster unten hat statt des Start-Knopfs „Gesperrt“ und „Springen“. „Springen“ führt zum
+  // Vorspringen „Zu Einheit N springen?“. Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/path/placement.ts).
-  // Meisterprüfung (lib/path/mastery.ts, Wunsch des Nutzers vom 6.12.2026): freiwillig, je Rolle eine, sobald ihr Test
-  // geschafft ist. Sie steht bewusst nicht auf der Rolle und springt nach dem Test nicht auf, damit es mit der nächsten
-  // Rolle weitergeht: Angeboten wird sie nur in „Alle Rollen“, als kleine Zeile „Meistern“ unter einer geschafften Rolle
-  // (Momo erklärt sie dort einmal, Hinweis „meistern“). Gemeistert wird die Rolle farbig (Blau-Grün-Malerei statt
-  // Tusche), im Pfad und als kleines Bild in „Alle Rollen“; zurück aus der bestandenen Prüfung malt sich die Farbe einmal
-  // von links über die Rolle.
+  // Meisterprüfung (lib/path/mastery.ts): freiwillig, je Rolle eine, sobald ihr Test geschafft ist. Sie steht bewusst
+  // nicht auf der Rolle und springt nach dem Test nicht auf, damit es mit der nächsten Rolle weitergeht: Angeboten wird
+  // sie nur in „Alle Rollen“, als kleine Zeile „Meistern“ unter einer geschafften Rolle (Momo erklärt sie dort einmal,
+  // Hinweis „meistern“). Gemeistert wird die Rolle farbig (Blau-Grün-Malerei statt Tusche), im Pfad und als kleines
+  // Bild in „Alle Rollen“; zurück aus der bestandenen Prüfung malt sich die Farbe einmal von links über die Rolle.
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
   // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“), danach erklärt er einmal die Rolle („rolle“,
   // lib/momo/hints.ts). Bei „Bewegung reduzieren“ steht alles still, Rollen wechseln ohne Aufrollen.
-  // Nach dem UI-Prüfbericht (6.12.2026): Im Kopf stehen unter „x von n“ winzige Stationspunkte (zum Ausprobieren), was im
-  // Bild der Rolle ist, kräftig. Das Aufrollen beim Wechsel von Hand dauert 0,7 s und lässt sich mit Tipp oder Taste
-  // überspringen. Ist die gewählte Station aus dem Bild gewischt, holt ein Chip am Rand sie zurück. Tastatur: ← / →
-  // wählt die Station, Enter startet, Bild auf / Bild ab wechselt die Rolle. Im Querformat (pathMode in lib/path/roll.ts) läuft
-  // die Rolle über die ganze Breite; mit genug Höhe wird das Fenster zweispaltig (rechts die Teile mit ihren neuen
-  // Wörtern), mit wenig Höhe steht es als Karte rechts neben der Rolle. „Alle Rollen“ ist dort ein Raster aus 4 × 2.
+  // Im Kopf stehen unter „x von n“ winzige Stationspunkte (zum Ausprobieren), was im Bild der Rolle ist, kräftig. Das
+  // Aufrollen beim Wechsel von Hand dauert 0,7 s und lässt sich mit Tipp oder Taste überspringen. Ist die gewählte
+  // Station aus dem Bild gewischt, holt ein Chip am Rand sie zurück. Tastatur: ← / → wählt die Station, Enter startet,
+  // Bild auf / Bild ab wechselt die Rolle. Im Querformat (pathMode in lib/path/roll.ts) läuft die Rolle über die ganze
+  // Breite; mit genug Höhe wird das Fenster zweispaltig (rechts die Teile mit ihren neuen Wörtern), mit wenig Höhe
+  // steht es als Karte rechts neben der Rolle. „Alle Rollen“ ist dort ein Raster aus 4 × 2.
   import { fade } from 'svelte/transition'
   import { onDestroy, onMount, tick, untrack } from 'svelte'
   import Header from '../components/Header.svelte'
@@ -117,7 +115,7 @@
   const front = $derived(frontIndex(data.steps, done, jumpStart))
   /**
    * Momos Station: dort, wo man zuletzt Neues geschafft hat (auch in Übersprungenem, das man nachholt), nach einem
-   * Sprung in der Einheit, zu der man gesprungen ist; Wiederholungen bewegen ihn nicht (Wunsch des Nutzers vom 7.12.2026)
+   * Sprung in der Einheit, zu der man gesprungen ist; Wiederholungen bewegen ihn nicht
    */
   const momoStation = $derived(
     momoIndex(data.steps, progress.lessons, done, progress.jumpAt !== undefined ? { start: jumpStart, at: progress.jumpAt } : undefined),
@@ -159,9 +157,9 @@
   /** Reihenfolge der neu gegangenen Abschnitte: einer nach dem anderen */
   const walkOrder = new Map([...fresh.walked].map((id, k) => [id, k]))
   /**
-   * Gibt es etwas zu bewegen, wartet es, bis der Pfad wirklich zu sehen ist (Wunsch des Nutzers vom 6.12.2026: die
-   * Animation lief sonst schon, bevor man zurück war): Bis dahin stehen alle Bewegungen der Rolle still (.held), und
-   * als gesehen gilt der neue Stand erst, wenn sie losgehen. Verlässt man den Pfad vorher, kommt sie beim nächsten Mal.
+   * Gibt es etwas zu bewegen, wartet es, bis der Pfad wirklich zu sehen ist (sonst liefe die Animation schon, bevor man
+   * zurück ist): Bis dahin stehen alle Bewegungen der Rolle still (.held), und als gesehen gilt der neue Stand erst,
+   * wenn sie losgehen. Verlässt man den Pfad vorher, kommt sie beim nächsten Mal.
    */
   const moving = hasChanges(fresh)
   let held = $state(moving)
@@ -524,8 +522,8 @@
   let notchOn = $state(true)
   /**
    * Momos Station (die nächste) aus dem Bild gewischt: auf welcher Seite sie liegt. Dann holt ein Chip am Rand sie zurück
-   * (Wunsch des Nutzers vom 7.12.2026: nur für Momos Station, nicht für jede gewählte; in gesperrten und fertigen Rollen
-   * sitzt Momo nicht, dort gibt es keinen Chip)
+   * (nur für Momos Station, nicht für jede gewählte; in gesperrten und fertigen Rollen sitzt Momo nicht, dort gibt es
+   * keinen Chip)
    */
   let momoAway = $state<'left' | 'right' | null>(null)
   /** sichtbarer Ausschnitt der Rolle (x auf dem Papier), für die Stationspunkte im Kopf */
@@ -1694,8 +1692,8 @@
     cursor: default;
   }
   /* Rolle in dieser Richtung noch gesperrt (auch die vorige, wenn man eine spätere gesperrte ansieht): derselbe Pfeil,
-     so grau wie der Zurück-Pfeil auf der ersten Rolle (kein Schloss, Wunsch des Nutzers vom 7.12.2026); antippen zeigt
-     die Rolle trotzdem zum Anschauen */
+     so grau wie der Zurück-Pfeil auf der ersten Rolle (bewusst kein Schloss); antippen zeigt die Rolle trotzdem zum
+     Anschauen */
   .roll-nav.locked {
     color: var(--outline);
   }
@@ -2305,8 +2303,8 @@
     pointer-events: none;
     animation: ring-sink 0.5s var(--pulse-delay, 0s) forwards;
   }
-  /* Puls (Wunsch des Nutzers vom 6.12.2026, Variante B „weich“): ein Atemzug, der Ring dehnt sich auf und fällt ohne
-     Halt sofort in den Knoten; der Strich wird beim Aufdehnen dicker und beim Fallen dünn (PartRing, beat) */
+  /* Puls: ein Atemzug, der Ring dehnt sich auf und fällt ohne Halt sofort in den Knoten; der Strich wird beim Aufdehnen
+     dicker und beim Fallen dünn (PartRing, beat) */
   @keyframes ring-sink {
     0% {
       scale: 1;

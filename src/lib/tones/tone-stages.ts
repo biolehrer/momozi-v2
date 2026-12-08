@@ -1,9 +1,8 @@
-// Pfad unter „Töne“ (#/toene): kurze Etappen statt einer langen Seite (Wunsch 6.12.2026: Töne und Pinyin auf den
-// heutigen Stand bringen). Jede Etappe zeigt einen kleinen Teil aus content/toene.json (Töne, Wortpaare, Tonänderungen,
-// Tonzeichen) und übt ihn gleich danach in einer Runde. Hier nur Rechenlogik ohne Svelte-Zustand (Tests:
-// tone-stages.test.ts): welche Wörter eine Etappe übt und welche Schreibweisen bei „Wo steht das Tonzeichen?“ zur Wahl
-// stehen. Lernstand wie unter „Pinyin üben“ (markStage, nextStage … aus pinyin-course.ts), gespeichert in
-// tone-progress.svelte.ts.
+// Pfad unter „Töne“ (#/toene): kurze Etappen statt einer langen Seite. Jede Etappe zeigt einen kleinen Teil aus
+// content/toene.json (Töne, Wortpaare, Tonänderungen, Tonzeichen) und übt ihn gleich danach in einer Runde. Hier nur
+// Rechenlogik ohne Svelte-Zustand (Tests: tone-stages.test.ts): welche Wörter eine Etappe übt und welche Schreibweisen
+// bei „Wo steht das Tonzeichen?“ zur Wahl stehen. Lernstand wie unter „Pinyin üben“ (markStage, nextStage … aus
+// pinyin-course.ts), gespeichert in tone-progress.svelte.ts.
 import { numSyllableToMarked } from '../pinyin/pinyin.ts'
 import { shuffle, type Rng } from '../rng.ts'
 import { pairTones } from './tone-pairs.ts'

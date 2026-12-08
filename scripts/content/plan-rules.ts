@@ -2,12 +2,11 @@
 // ganzen Pfad geschafft, dann mit Sätzen zu ihren Regeln aus anderen Lektionen) und jedes Training so, wie die App es tut (src/lib/lesson/setup.ts), mit und ohne Aufnahmen und mit mehreren Startwerten.
 // Jede Runde mit Sätzen, die sich bauen lassen (mindestens zwei Wörter), muss Satzbau enthalten, den ersten spätestens
 // zur Hälfte ihrer geschätzten Dauer (SECONDS in src/lib/lesson/plan.ts): Wer eine Runde nur halb schafft, soll
-// trotzdem Sätze gebaut haben (Rückmeldung des Nutzers vom 29.11.2026). Außerdem nie öfter als MAX_PRODUCE_RUN-mal
-// Bilden (bauen, Lücken) am Stück, auch nicht in der Einführung (Rückmeldung vom 29.11.2026 abends: nach einer
-// Grammatikkarte kamen bis zu fünf Sätze zum Bauen hintereinander). Sprechübungen kommen erst nach der Planung dazu
-// (src/lib/lesson/speak.ts) und zählen hier nicht. Jede Abwandlung (variants) kommt in ihrem Teil dran: Wo die Richtzeit
-// nicht reicht, gehört sie in einen späteren Teil (Satzwiederholungen sollen gerade durch sie abwechslungsreicher werden,
-// Rückmeldung des Nutzers vom 5.12.2026).
+// trotzdem Sätze gebaut haben. Außerdem nie öfter als MAX_PRODUCE_RUN-mal Bilden (bauen, Lücken) am Stück, auch nicht
+// in der Einführung (sonst kämen nach einer Grammatikkarte bis zu fünf Sätze zum Bauen hintereinander). Sprechübungen
+// kommen erst nach der Planung dazu (src/lib/lesson/speak.ts) und zählen hier nicht. Jede Abwandlung (variants) kommt
+// in ihrem Teil dran: Wo die Richtzeit nicht reicht, gehört sie in einen späteren Teil (Satzwiederholungen sollen
+// gerade durch sie abwechslungsreicher werden).
 // Ebenso jede Runde zu einer Grammatikregel unter „Üben“ → Grammatik (planForGrammar), und zwar mit dem wenigsten, was
 // man dann gelernt haben kann: gleich nachdem der Teil mit der Regel geschafft ist; hat die Regel weitere Übungssätze
 // (grammar-practice.json), auch mit dem meisten: der ganze Pfad geschafft.

@@ -1,6 +1,6 @@
 <script lang="ts">
-  // Einführung unter „Pinyin“ als kleines Bild statt Text (UI-Bericht vom 6.12.2026): mā zerlegt in Anlaut, Auslaut und
-  // Ton, in den Farben der Silbentafel (Anlaut, Auslaut) und des 1. Tons. Antippen spielt die Silbe.
+  // Einführung unter „Pinyin“ als kleines Bild statt Text: mā zerlegt in Anlaut, Auslaut und Ton, in den Farben der
+  // Silbentafel (Anlaut, Auslaut) und des 1. Tons. Antippen spielt die Silbe.
   import Icon from '../Icon.svelte'
   import ToneContour from '../tones/ToneContour.svelte'
   import { audio, hasSyllableAudio, playSyllable } from '../../lib/audio/audio.svelte'

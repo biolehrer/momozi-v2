@@ -1,7 +1,7 @@
 <script lang="ts">
   // Fenster der Mundskizzen: zeigt genau das angetippte Bild groß, darunter den Satz der Skizze. Zu den anderen Bildern
   // der Etappe kommt man mit Wischen nach links oder rechts, mit den kleinen Pfeilen oder den Pfeiltasten.
-  // Wunsch des Nutzers vom 7.12.2026: alle Bilder untereinander wirkten „wie eine billige Notiz“.
+  // Ein Bild nach dem anderen, weil alle Bilder untereinander wie eine flüchtige Notiz wirken.
   import Popup from '../Popup.svelte'
   import SoundHint from '../SoundHint.svelte'
   import Icon from '../Icon.svelte'
@@ -85,7 +85,7 @@
       {/if}
       <p class="caption"><SoundHint text={slide.sketch.text} /></p>
       {#if slide.panel}
-        <!-- Rückmeldung des Nutzers vom 6.12.2026: klar machen, dass der Hauch nur den Anlaut betrifft -->
+        <!-- klar machen, dass der Hauch nur den Anlaut betrifft -->
         <p class="air muted small">
           Ein Pfeil: wenig Luft. Drei Pfeile: kräftiger Hauch. Der Hauch kommt nur am Anfang, wenn sich die Zunge löst. Danach
           strömt beim Vokal ganz normal Luft weiter.

@@ -139,7 +139,7 @@
 
 <Header title="Optionen">
   {#snippet actions()}
-    <!-- Sync-Symbol (Wunsch 8.12.): führt zu „Backup & Sync“, dreht sich beim Synchronisieren, Punkt bei einem Fehler -->
+    <!-- Sync-Symbol: führt zu „Backup & Sync“, dreht sich beim Synchronisieren, Punkt bei einem Fehler -->
     <button class="icon-btn sync-btn" aria-label="Backup & Sync: {syncNote}" title={syncNote} onclick={() => go('/sync')}>
       <span class="sync-icon" class:on={sync.status === 'laeuft'}><Icon name="sync" /></span>
       {#if sync.status === 'fehler'}<span class="sync-dot" aria-hidden="true"></span>{/if}
@@ -348,9 +348,9 @@
     Lernstand bei Updates verloren gehen. Zurücksetzen behält deine eigenen Decks.
   </p>
 
-  <!-- Schalter zum Testen des Prototyps (Wunsch des Nutzers vom 6.12.2026: Abschnitt „Experimentell“, „Momo jedes Mal
-       zeigen“ entfällt). Die Versuchsseite der Sprechprüfung (views/SpeakTrial.svelte) bewertet Urteile und sichert falsch
-       beurteilte Aufnahmen als WAV-Datei; Sprechübungen selbst gibt es nur verstreut in den Runden. -->
+  <!-- Schalter zum Testen des Prototyps (Abschnitt „Experimentell“). Die Versuchsseite der Sprechprüfung
+       (views/SpeakTrial.svelte) bewertet Urteile und sichert falsch beurteilte Aufnahmen als WAV-Datei; Sprechübungen
+       selbst gibt es nur verstreut in den Runden. -->
   <p class="section-title" id="opt-6">Experimentell</p>
   <div class="list">
     <label class="list-item">

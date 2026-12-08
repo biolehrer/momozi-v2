@@ -1,10 +1,9 @@
 <script lang="ts">
   // Abfrage „Töne“: Zeichen sehen, Ton jeder Silbe angeben, mit den Tasten unten (oder 1–5 auf der Tastatur).
   // Früher ließ sich der Ton auch als Geste auf die Zeichen wischen; das war zu verwirrend, weil die Fläche wie eine
-  // Zeichenfläche aussah (Rückmeldung des Nutzers vom 5.12.2026). Die Zeichen stehen jetzt nur noch zum Ansehen da.
-  // Bewertet wird hier nicht von Hand: Alle Töne richtig zählt als Gut, sonst als Nochmal, und „Weiter“ sagt, wann die
-  // Karte wiederkommt (GradeButtons, one). Erst eine Ton-Taste und dann noch eine Taste für „wie leicht“ war zu viel
-  // (Rückmeldung des Nutzers vom 5.12.2026).
+  // Zeichenfläche aussah. Die Zeichen stehen jetzt nur noch zum Ansehen da. Bewertet wird hier nicht von Hand: Alle
+  // Töne richtig zählt als Gut, sonst als Nochmal, und „Weiter“ sagt, wann die Karte wiederkommt (GradeButtons, one).
+  // Erst eine Ton-Taste und dann noch eine Taste für „wie leicht“ wäre zu viel.
   import GradeButtons from './GradeButtons.svelte'
   import WordSpeak from './WordSpeak.svelte'
   import Pinyin from '../Pinyin.svelte'

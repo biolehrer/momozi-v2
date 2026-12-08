@@ -68,7 +68,7 @@ export interface DeckLesson {
  * `extra`) samt den Wörtern aus `write`, in der Reihenfolge des Lernpfads und ohne Doppelte. Namen (`k: name` in
  * extra-words.json) bleiben draußen: Die Lektionen fragen sie nie als eigenes Wort ab, und hier wären sie es.
  * Früher stand hier nur `write` (die paar Wörter, die ein Zeichen-Knoten im Pfad schreiben lässt): Nach Lektion 1 kam
- * so nur 你好 ins Deck, nicht 您, 老师 und die anderen (Rückmeldung des Nutzers vom 5.12.2026).
+ * so nur 你好 ins Deck, nicht 您, 老师 und die anderen.
  */
 export function lessonDeckKeys(path: readonly DeckLesson[], done: ReadonlySet<string>, names: ReadonlySet<string>): string[] {
   const out = new Set<string>()

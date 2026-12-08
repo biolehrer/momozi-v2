@@ -1,6 +1,6 @@
 // Aussprachehilfen für Deutschsprachige („Pinyin üben“, Karte „Aussprache“): Pinyin und deutsche Vergleichswörter sollen
-// sich auf den ersten Blick unterscheiden (Rückmeldung 6.12.2026: Bei „wie ch in „ich“, nie „ks““ war unklar, was Pinyin
-// ist, was das deutsche Wort und welcher Teil gemeint ist). Dafür eine kleine Auszeichnung im Text:
+// sich auf den ersten Blick unterscheiden (bei „wie ch in „ich“, nie „ks““ ist unklar, was Pinyin ist, was das deutsche
+// Wort und welcher Teil gemeint ist). Dafür eine kleine Auszeichnung im Text:
 //   {x}        Pinyin (erscheint wie der Laut am Zeilenanfang, in der Akzentfarbe)
 //   „i[ch]“    deutsches Vergleichswort, der Teil in [ ] ist der gemeinte Laut (Textmarker); die Anführungszeichen
 //              fallen in der Anzeige weg

@@ -1,12 +1,12 @@
 // Rückkehr in den Lernpfad: Was hat sich seit dem letzten Besuch getan? Der Pfad merkt sich beim Verlassen, wie weit
 // man war (nur im Speicher, nicht gespeichert), und vergleicht beim nächsten Öffnen. Neu geschaffte Teile füllen ihren
 // Abschnitt im Ring, ein neu bestandener Test bekommt seinen Stempel (lib/path/stamp.ts), dann tuscht sich der Weg bis zum
-// nächsten Knoten, und der springt kurz auf (views/Path.svelte). Ist eine Station neu ganz geschafft (Wunsch des Nutzers
-// vom 6.12.2026), steht man zuerst bei ihr: Ihr Ring schließt sich zum vollen Kreis, pulsiert einmal leicht und fällt in
-// den Knoten, der sich damit ganz füllt; erst dann hüpft Momo weiter. Ist eine Einheit neu geschafft, bekommt ihre Rolle das
-// Siegel, wird eingerollt, und die nächste rollt sich auf (lib/path/roll.ts). Ist eine Rolle neu gemeistert (lib/path/mastery.ts),
-// malt sie sich in Farbe. Ohne Merkstelle (allererstes Öffnen, oder sie ist älter als einen Tag) gibt es nichts zu
-// vergleichen, da bleibt alles still. Reine Rechenlogik, dazu die Merkstelle (auch über ein Neuladen hinweg).
+// nächsten Knoten, und der springt kurz auf (views/Path.svelte). Ist eine Station neu ganz geschafft, steht man zuerst
+// bei ihr: Ihr Ring schließt sich zum vollen Kreis, pulsiert einmal leicht und fällt in den Knoten, der sich damit ganz
+// füllt; erst dann hüpft Momo weiter. Ist eine Einheit neu geschafft, bekommt ihre Rolle das Siegel, wird eingerollt,
+// und die nächste rollt sich auf (lib/path/roll.ts). Ist eine Rolle neu gemeistert (lib/path/mastery.ts), malt sie sich
+// in Farbe. Ohne Merkstelle (allererstes Öffnen, oder sie ist älter als einen Tag) gibt es nichts zu vergleichen, da
+// bleibt alles still. Reine Rechenlogik, dazu die Merkstelle (auch über ein Neuladen hinweg).
 
 export interface PathSnapshot {
   /** geschaffte Teile je Lektion mit mehreren Teilen */
@@ -112,7 +112,7 @@ export function returnTimeline(c: PathChanges): ReturnTimeline {
     const trail = grown + (c.stamped.size ? 0.25 : 0)
     return { ring, join: grown, pulse: grown, fall: grown, filled: grown, stamp: grown, trail, pop: trail + WALK_S * c.walked.size }
   }
-  // geschaffte Station: rascher, ein kräftiger Impuls (Wunsch des Nutzers vom 6.12.2026)
+  // geschaffte Station: rascher, ein kräftiger Impuls
   const ring = 0.2
   const join = ring + GROW_S - 0.08
   const pulse = join + 0.04

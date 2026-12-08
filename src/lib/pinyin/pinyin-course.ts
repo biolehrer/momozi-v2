@@ -139,8 +139,9 @@ export const MIN_ROUND = 3
  * verschiedene Gegensätze drankommen. Nur Silben, die `usable` zulässt (eine Aufnahme haben), können erklingen; die
  * anderen stehen trotzdem zur Wahl. Dieselbe Silbe kommt erst wieder, wenn alle anderen dran waren, und nie zweimal
  * hintereinander. Mit `focus` stehen bei „Welche Silbe hörst du?“ wechselnd zwei bis vier Silben zur Wahl
- * (widenOptions); dazugenommen werden nur Silben, die `real` zulässt (es sie mit diesem Ton wirklich gibt). Ein Diktat (selbst tippen) gibt es bewusst nicht mehr (Entscheidung des Nutzers vom 7.12.2026: hier geht
- * es ums Hören und Sprechen der Laute, nicht ums Schreiben; für Anfänger war es viel zu viel).
+ * (widenOptions); dazugenommen werden nur Silben, die `real` zulässt (es sie mit diesem Ton wirklich gibt). Ein Diktat
+ * (selbst tippen) gibt es bewusst nicht: Hier geht es ums Hören und Sprechen der Laute, nicht ums Schreiben; für
+ * Anfänger wäre es viel zu viel.
  */
 export function drillItems(
   stage: PinyinStage,
@@ -181,13 +182,12 @@ export function drillItems(
 export const MAX_OPTIONS = 4
 
 /**
- * Wahl in einer Höraufgabe erweitern, damit nicht immer nur zwei Silben dastehen (Wunsch des Nutzers vom 7.12.2026:
- * „dynamisch, nicht nur a und b jedes Mal“): Die Zahl wechselt zufällig zwischen der Größe der Gruppe und MAX_OPTIONS.
- * Dazu kommen Silben im selben Ton, die sich nur im geübten Laut unterscheiden: in Anlaut-Etappen derselbe Auslaut mit
- * einem anderen Anlaut der Etappe, in Auslaut-Etappen derselbe Anlaut mit einem anderen Auslaut der Etappe. Nur Silben
- * der Tabelle, die `usable` zulässt: in der App die, deren Aufnahme aus einem echten Wort stammt, damit keine Silbe in
- * einem Ton dasteht, den es im Chinesischen nicht gibt (diú), und man sie nach der Antwort anhören kann. Schreib-Etappen bleiben, wie
- * sie sind.
+ * Wahl in einer Höraufgabe erweitern, damit nicht immer nur zwei Silben dastehen: Die Zahl wechselt zufällig zwischen
+ * der Größe der Gruppe und MAX_OPTIONS. Dazu kommen Silben im selben Ton, die sich nur im geübten Laut unterscheiden:
+ * in Anlaut-Etappen derselbe Auslaut mit einem anderen Anlaut der Etappe, in Auslaut-Etappen derselbe Anlaut mit einem
+ * anderen Auslaut der Etappe. Nur Silben der Tabelle, die `usable` zulässt: in der App die, deren Aufnahme aus einem
+ * echten Wort stammt, damit keine Silbe in einem Ton dasteht, den es im Chinesischen nicht gibt (diú), und man sie nach
+ * der Antwort anhören kann. Schreib-Etappen bleiben, wie sie sind.
  */
 export function widenOptions(group: readonly string[], stage: Pick<PinyinStage, 'sounds'>, focus: PinyinFocus, usable: (key: string) => boolean, rng: Rng): string[] {
   const first = splitSyllableKey(group[0] ?? '')
@@ -355,9 +355,9 @@ export function contrastSounds(stage: Pick<PinyinStage, 'sounds'>, focus: Pinyin
 
 /**
  * Passt das Ziel der Etappe (`goal`) als Hinweis zur Aufgabe? Nur, wenn es jeden Laut nennt ({…}), in dem sich die
- * Silben zur Wahl unterscheiden (UI-Plan vom 7.12.2026: „Der Hauch unterscheidet b von p“ hilft bei mǎn oder fǎn nicht).
- * In den Anlaut-Etappen zählt der Anlaut, in den Auslaut-Etappen der Auslaut („{-ng}“ nennt alle auf -ng); in den
- * Schreib-Etappen passt es immer.
+ * Silben zur Wahl unterscheiden („Der Hauch unterscheidet b von p“ hilft bei mǎn oder fǎn nicht). In den Anlaut-Etappen
+ * zählt der Anlaut, in den Auslaut-Etappen der Auslaut („{-ng}“ nennt alle auf -ng); in den Schreib-Etappen passt es
+ * immer.
  */
 export function hintFits(goal: string, focus: PinyinFocus, options: readonly string[]): boolean {
   if (focus === 'spelling') return true
@@ -398,9 +398,9 @@ export function sketchesFor<K extends Pick<MouthSketch, 'title'>>(sketches: read
 }
 
 /**
- * Stand eines kurzen Pfads auf seiner Kachel unter „Üben“, immer im selben Stil (UI-Plan vom 7.12.2026): vor dem Start,
- * was einen erwartet („9 Etappen“), danach der Stand („3 von 9“, „Alle 9 geschafft“). `next` ist die Etappe, zu der
- * „Weiter“ auf der Kachel führt (nur, wenn begonnen und noch nicht fertig); `share` füllt den dünnen Balken.
+ * Stand eines kurzen Pfads auf seiner Kachel unter „Üben“, immer im selben Stil: vor dem Start, was einen erwartet („9
+ * Etappen“), danach der Stand („3 von 9“, „Alle 9 geschafft“). `next` ist die Etappe, zu der „Weiter“ auf der Kachel
+ * führt (nur, wenn begonnen und noch nicht fertig); `share` füllt den dünnen Balken.
  */
 export function pathLine(
   file: StageFile<{ id: string; title: string }>,
@@ -423,9 +423,9 @@ export interface SoundEntry {
 }
 
 /**
- * Lautliste einer Etappe zum Lesen (UI-Bericht vom 6.12.2026: kürzer für Anfänger): Laute, die „wie im Deutschen“
- * klingen, stehen zusammen in einer Zeile an der Stelle des ersten von ihnen, mit je einer Beispielsilbe; alle anderen
- * einzeln wie in der Datei. Erst ab zwei solchen Lauten.
+ * Lautliste einer Etappe zum Lesen (kurz für Anfänger): Laute, die „wie im Deutschen“ klingen, stehen zusammen in einer
+ * Zeile an der Stelle des ersten von ihnen, mit je einer Beispielsilbe; alle anderen einzeln wie in der Datei. Erst ab
+ * zwei solchen Lauten.
  */
 export function soundEntries(sounds: readonly PinyinSound[]): SoundEntry[] {
   const plain = sounds.filter((s) => /^wie im deutschen\.?$/i.test(s.text.trim()) && !s.more)

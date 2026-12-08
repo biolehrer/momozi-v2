@@ -1,11 +1,11 @@
 // Übung „Zeichen tippen“ (Anzeige: components/lesson/TypeWord.svelte, Eingabe: ime.ts): Nach der Planung ersetzt eine
 // Runde (Lektionsteil, Wiederholung, Training) bis zu TYPE_PER_ROUND Abfragen durch Tippen, eine je Abschnitt der
-// Runde, wie bei den Sprechübungen. Wann es losgeht (typingStage, Entscheidung des Nutzers vom 6.12.2026): in HSK 1 erst
-// gegen Ende von Einheit 1 und in Einheit 2 nur Wörter, ab Einheit 3 dazu höchstens ein kurzer Satz je Runde (3 bis 5
-// Wörter, statt ihn aus Bausteinen zu bauen). Nur Wörter, die schon sitzen (Fach TYPE_MIN_BOX in der Lernkartei), und
-// Sätze, die man schon einmal richtig hatte: Wer tippt, muss Pinyin und Zeichen kennen, für Neues wäre das zu schwer
-// (Entscheidung vom 1.12.2026). Aus „Zeichen zum Gehörten“ wird Tippen nach dem Gehörten (stille Fassung für „Gerade
-// nicht hören“: nach der Bedeutung), aus den übrigen Wortabfragen Tippen nach der Bedeutung.
+// Runde, wie bei den Sprechübungen. Wann es losgeht (typingStage): in HSK 1 erst gegen Ende von Einheit 1 und in
+// Einheit 2 nur Wörter, ab Einheit 3 dazu höchstens ein kurzer Satz je Runde (3 bis 5 Wörter, statt ihn aus Bausteinen
+// zu bauen). Nur Wörter, die schon sitzen (Fach TYPE_MIN_BOX in der Lernkartei), und Sätze, die man schon einmal
+// richtig hatte: Wer tippt, muss Pinyin und Zeichen kennen, für Neues wäre das zu schwer. Aus „Zeichen zum Gehörten“
+// wird Tippen nach dem Gehörten (stille Fassung für „Gerade nicht hören“: nach der Bedeutung), aus den übrigen
+// Wortabfragen Tippen nach der Bedeutung.
 // Dazu, was beim Tippen nach der Bedeutung auch richtig ist und was deshalb nicht als Falle in die Leiste darf.
 // Reine Rechenlogik ohne Svelte-Zustand.
 import type { Rng } from '../rng.ts'
