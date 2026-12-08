@@ -8,8 +8,8 @@ export type QuizType = 'write' | 'pinyin' | 'tone' | 'meaning'
 export const QUIZ_TYPES: QuizType[] = ['write', 'pinyin', 'tone', 'meaning']
 /**
  * Vorrang der Abfragearten eines Wortes beim Planen (plan.ts) und in der Runde (order.ts): Schreiben ist der Kern von
- * „Zeichen üben“ und wartet nie, Aussprache (Pinyin) weicht als Erstes (Wunsch des Nutzers vom 5.12.2026). In dieser
- * Reihenfolge kommen auch die Abfragearten eines neuen Wortes an den Tagen nach dem Kennenlernen.
+ * „Zeichen üben“ und wartet nie, Aussprache (Pinyin) weicht als Erstes. In dieser Reihenfolge kommen auch die
+ * Abfragearten eines neuen Wortes an den Tagen nach dem Kennenlernen.
  */
 export const QUIZ_PRIORITY: QuizType[] = ['write', 'meaning', 'tone', 'pinyin']
 export const QUIZ_LABEL: Record<QuizType, string> = {

@@ -1,8 +1,8 @@
-// Klänge der App aus lib/audio/sfx.ts, vom Nutzer am 6.12.2026 aus Hörproben gewählt (die alten Sinustöne klangen „billig, wie
-// ein Levelup in einem Spiel“): Holz für richtig und falsch, Seide beim Auf- und Einrollen der Schriftrolle, Gummistempel
-// fürs Siegel. Reine Daten. Lautstärke beim Rendern mit OfflineAudioContext gemessen: richtig und falsch rund −23,5 LUFS
-// (etwas leiser als die alten Töne; Wunsch vom 1.12.: 20–30 % leiser als die Stimme, die bei etwa −17 liegt), Rolle und
-// Siegel leiser im Hintergrund (rund −27); Spitzen höchstens 0,56.
+// Klänge der App aus lib/audio/sfx.ts, aus Hörproben gewählt (schlichte Sinustöne klangen billig, wie ein Levelup in
+// einem Spiel): Holz für richtig und falsch, Seide beim Auf- und Einrollen der Schriftrolle, Gummistempel fürs Siegel.
+// Reine Daten. Lautstärke beim Rendern mit OfflineAudioContext gemessen: richtig und falsch rund −23,5 LUFS (20–30 %
+// leiser als die Stimme, die bei etwa −17 liegt), Rolle und Siegel leiser im Hintergrund (rund −27); Spitzen höchstens
+// 0,56.
 import type { Layer, Mode, Noise, Sfx } from './sfx'
 
 // ——— Bausteine ———
@@ -121,8 +121,8 @@ const burst = (at: number, dur: number, gain: number, filters: Noise['filters'],
 })
 
 /**
- * Gummistempel mit Holzgriff (gewählt am 6.12.2026; ein erster Entwurf mit tiefem Ton klang „wie eine Trommel“): dumpfer
- * Druck durchs Papier auf den Tisch ohne Ton, der Gummi klatscht, ein leises Klacken des Griffs, beim Abheben löst er sich
+ * Gummistempel mit Holzgriff (ein Entwurf mit tiefem Ton klang wie eine Trommel): dumpfer Druck durchs Papier auf den
+ * Tisch ohne Ton, der Gummi klatscht, ein leises Klacken des Griffs, beim Abheben löst er sich
  */
 export const STAMP: Sfx = {
   gain: 2.1,

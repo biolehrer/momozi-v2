@@ -117,11 +117,11 @@ function isSecure(cards: readonly (CardRecord | undefined)[]): boolean {
 }
 
 /**
- * Schreiben plus eine weitere (Entscheidung des Nutzers vom 5.12.2026): Von einem Wort kommt am Tag Schreiben, wenn es
- * fällig ist, und höchstens eine weitere Abfrageart, die wackeligste (pickForWord). Die übrigen fälligen warten bis
- * morgen, solange man sie dann laut FSRS noch mit ihrer Zielerinnerung (targetOf, meist 90 %) minus diesem Spielraum
- * weiß, meist also mit 85 %. Was nicht warten kann (frisch vergessene, wackelige Karten), kommt trotzdem dazu. Wer
- * täglich übt, sieht so keine Karte später als bei dieser Erinnerung.
+ * Schreiben plus eine weitere: Von einem Wort kommt am Tag Schreiben, wenn es fällig ist, und höchstens eine weitere
+ * Abfrageart, die wackeligste (pickForWord). Die übrigen fälligen warten bis morgen, solange man sie dann laut FSRS
+ * noch mit ihrer Zielerinnerung (targetOf, meist 90 %) minus diesem Spielraum weiß, meist also mit 85 %. Was nicht
+ * warten kann (frisch vergessene, wackelige Karten), kommt trotzdem dazu. Wer täglich übt, sieht so keine Karte später
+ * als bei dieser Erinnerung.
  * Grund: Die zweite Abfrage desselben Wortes am selben Tag ist leichter, weil die erste die Antwort schon gezeigt hat
  * (Schreiben zeigt das Zeichen, Pinyin und Bedeutung zeigen beide Lösungen). Das verfälscht die Bewertung, und ein
  * leichtes Wort kam so viermal hintereinander dran. Schreiben ist der Kern von „Zeichen üben“ und wartet nie.
@@ -129,10 +129,10 @@ function isSecure(cards: readonly (CardRecord | undefined)[]): boolean {
 export const WAIT_MARGIN = 0.05
 
 /**
- * Fehlerfreies Zeichnen zählt für Töne und Pinyin desselben Wortes mit (Wunsch des Nutzers vom 5.12.2026: Zeichnen hat
- * Vorrang). Wurde das Wort zuletzt fehlerfrei und mit Gut oder Leicht geschrieben, kommen seine Töne und sein Pinyin erst,
- * wenn man sie laut FSRS nur noch mit dieser Wahrscheinlichkeit weiß statt mit 90 % (RETENTION). Das streckt ihre
- * Abstände gut aufs Dreifache: aus 11 Tagen werden 36, aus 46 Tagen 153.
+ * Fehlerfreies Zeichnen zählt für Töne und Pinyin desselben Wortes mit (Zeichnen hat Vorrang). Wurde das Wort zuletzt
+ * fehlerfrei und mit Gut oder Leicht geschrieben, kommen seine Töne und sein Pinyin erst, wenn man sie laut FSRS nur
+ * noch mit dieser Wahrscheinlichkeit weiß statt mit 90 % (RETENTION). Das streckt ihre Abstände gut aufs Dreifache: aus
+ * 11 Tagen werden 36, aus 46 Tagen 153.
  * Beim Schreiben sieht man das Pinyin und hört das Wort, eine Abfrage der Töne ist es aber nicht. Darum bleiben
  * Stabilität und Schwierigkeit dieser Karten, wie FSRS sie aus ihren eigenen Antworten rechnet; nur ihr Termin rückt
  * nach hinten, wie bei einer niedrigeren Zielerinnerung. Nach „Nochmal“ oder „Schwer“ bei Tönen oder Pinyin gilt das

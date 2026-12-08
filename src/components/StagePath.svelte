@@ -1,13 +1,12 @@
 <script lang="ts" generics="S extends { id: string; title: string; glyph: string }">
   // Kurzer Pfad in Etappen, gemeinsam für „Pinyin“ (views/pinyin/PinyinPath.svelte) und „Töne“
-  // (views/tones/TonePath.svelte), gebaut wie die Liste unter „Grammatik“ (UI-Plan vom 7.12.2026: dieselben Bausteine in
-  // allen Bereichen, ein Ding hat einen Namen, ein roter Knopf je Bildschirm). Oben eine kurze Einführung (`intro`, mit
-  // „Mehr dazu“ für den Rest, `more`), darunter eine Zeile Fortschritt mit dünnem Balken. Die Teile sind kleine
-  // Überschriften, ihre Etappen Zeilen in einer Karte: links der Stand (Häkchen geschafft, Pfeil als Nächstes, leerer
-  // Kreis offen), dann Titel und eine Zeile (`sub`), rechts ein Pfeil. Alle Etappen sind offen; nur die nächste ist
-  // hervorgehoben und trägt den einzigen Knopf, „Start“ bzw. „Weiter“. Keine Dauerbewegung.
-  // Frühere Rückmeldungen des Nutzers: wenig Text auf den ersten Blick (30.11.2026); kein Siegel, kein Verweis auf den
-  // Nachbarbereich, keine Bilder als Pfad (7.12.2026).
+  // (views/tones/TonePath.svelte), gebaut wie die Liste unter „Grammatik“ (dieselben Bausteine in allen Bereichen, ein
+  // Ding hat einen Namen, ein roter Knopf je Bildschirm). Oben eine kurze Einführung (`intro`, mit „Mehr dazu“ für den
+  // Rest, `more`), darunter eine Zeile Fortschritt mit dünnem Balken. Die Teile sind kleine Überschriften, ihre Etappen
+  // Zeilen in einer Karte: links der Stand (Häkchen geschafft, Pfeil als Nächstes, leerer Kreis offen), dann Titel und
+  // eine Zeile (`sub`), rechts ein Pfeil. Alle Etappen sind offen; nur die nächste ist hervorgehoben und trägt den
+  // einzigen Knopf, „Start“ bzw. „Weiter“. Keine Dauerbewegung.
+  // Bewusst: wenig Text auf den ersten Blick; kein Siegel, kein Verweis auf den Nachbarbereich, keine Bilder als Pfad.
   import { onMount, tick, type Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { allStages, doneCount, nextStage, type PinyinProgress } from '../lib/pinyin/pinyin-course'

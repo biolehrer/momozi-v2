@@ -1,6 +1,6 @@
 // Zeichen schreiben in den Runden des Lernpfads (Teil einer Lektion, Training, Wiederholung; Anzeige:
-// components/zeichen/WriteQuiz.svelte in views/Lesson.svelte). Wunsch des Nutzers vom 6.12.2026: Schreiben soll nicht nur
-// in den eigenen Zeichen-Knoten vorkommen, sondern auch gemischt in Trainings und normalen Übungen.
+// components/zeichen/WriteQuiz.svelte in views/Lesson.svelte). Schreiben kommt nicht nur in den eigenen Zeichen-Knoten
+// vor, sondern auch gemischt in Trainings und normalen Übungen.
 // Nur Wörter, die man schon einmal geschrieben hat (ein Zeichen-Knoten im Pfad oder „Zeichen üben“ hat ihre Karte
 // „Schreiben“ angelegt): Aus dem Gedächtnis schreiben kann nur, wer die Striche einmal gelernt hat. Neue Wörter der Runde
 // und Wörter, die in der Runde getippt werden, bleiben außen vor. Die Schreibübung kommt dazu, statt eine Abfrage zu

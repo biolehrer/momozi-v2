@@ -132,10 +132,10 @@ const RANK: Record<SyllableQuality, number> = { wort: 3, ton: 3, silbe: 2, tonma
 const FALLBACK_TONES = [4, 2, 3]
 
 /**
- * Die eine Aufnahme, die die Silbentabelle beim Antippen spielt (Wunsch des Nutzers vom 30.11.2026: eine normale
- * Aussprache je Silbe statt vier Töne; die Töne übt der Bereich „Töne“). Ohne Ton lässt sich eine Silbe nicht sprechen,
- * darum der gleichbleibende 1. Ton, solange wenigstens die Silbe sicher erkannt ist. Sonst ein anderer Ton mit
- * sicherer Aufnahme (der beste, bei Gleichstand 4., 2., 3. Ton), sonst doch der 1. Ton. undefined: keine Aufnahme.
+ * Die eine Aufnahme, die die Silbentabelle beim Antippen spielt (eine normale Aussprache je Silbe statt vier Töne; die
+ * Töne übt der Bereich „Töne“). Ohne Ton lässt sich eine Silbe nicht sprechen, darum der gleichbleibende 1. Ton,
+ * solange wenigstens die Silbe sicher erkannt ist. Sonst ein anderer Ton mit sicherer Aufnahme (der beste, bei
+ * Gleichstand 4., 2., 3. Ton), sonst doch der 1. Ton. undefined: keine Aufnahme.
  */
 export function plainSyllableKey(syllable: string, quality: (key: string) => SyllableQuality | undefined): string | undefined {
   const rank = (tone: number) => {

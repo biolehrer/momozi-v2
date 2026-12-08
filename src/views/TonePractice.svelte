@@ -323,8 +323,8 @@
     {:else if finished}
       <div class="done">
         <span class="done-check" aria-hidden="true"><Icon name="check" size={30} stroke={3} /></span>
-        <!-- Etappe: Ergebnis in einer Zeile, darunter groß die nächste Etappe und klein „Zur Liste“ (UI-Plan vom
-             7.12.2026); freie Runde: Ergebnis je Ton -->
+        <!-- Etappe: Ergebnis in einer Zeile, darunter groß die nächste Etappe und klein „Zur Liste“; freie Runde:
+             Ergebnis je Ton -->
         <h1>{stage ? stage.title : 'Runde geschafft'}</h1>
         <p class="muted">{stage ? 'Geschafft: ' : ''}{drill.firstRight} von {drill.total} beim ersten Mal richtig</p>
         <div class="scores" class:hidden={!!stage}>
@@ -817,7 +817,7 @@
   .done p {
     margin: 0;
   }
-  /* ruhiger Abschluss: ein Häkchen statt Siegel oder Stempel (Wunsch des Nutzers vom 7.12.2026) */
+  /* ruhiger Abschluss: ein Häkchen statt Siegel oder Stempel */
   .done-check {
     width: 64px;
     height: 64px;

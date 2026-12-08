@@ -2,8 +2,8 @@
   // Erklärkarte des Knotens „Aussprache“ vor Lektion 1 (#/aussprache, Inhalt: content/aussprache.json, lib/aussprache.ts):
   // eine kurze Karte zum Lesen im Stil der Kultur-Karten (Tusche, Marke oben, Kurzfassung gestrichelt, „Tipp“ unten).
   // Sie erklärt einmal, was Pinyin ist, führt ein paar Laute und die vier Töne an derselben Silbe zum Anhören vor und
-  // verweist unten auf „Üben“, wo man Pinyin und Töne richtig lernt. Geübt wird hier nichts (Wunsch des Nutzers vom
-  // 1.12.2026). „Gelesen“ merkt den Knoten als geschafft, ohne XP und ohne Eintrag für die Tagesserie.
+  // verweist unten auf „Üben“, wo man Pinyin und Töne richtig lernt. Geübt wird hier nichts. „Gelesen“ merkt den Knoten
+  // als geschafft, ohne XP und ohne Eintrag für die Tagesserie.
   import Icon from '../components/Icon.svelte'
   import SoundHint from '../components/SoundHint.svelte'
   import SoundLegend from '../components/SoundLegend.svelte'

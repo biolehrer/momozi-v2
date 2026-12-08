@@ -1,5 +1,5 @@
-// Momo, das Maskottchen der App: ein Roter Panda im Aufkleber-Stil, mit Pinselschwanz (Entwurf G der zweiten Runde,
-// vom Nutzer am 30.11.2026 gewählt). Die Figur entsteht als SVG-Text: viewBox 120 × 120, Momo sitzt von vorn.
+// Momo, das Maskottchen der App: ein Roter Panda im Aufkleber-Stil, mit Pinselschwanz (Entwurf G der zweiten Runde).
+// Die Figur entsteht als SVG-Text: viewBox 120 × 120, Momo sitzt von vorn.
 // Farben kommen über Klassen (components/momo/Momo.svelte, Farben --m2-* in app.css). Drei Lagen von hinten nach vorn:
 // heller Rand (nur im dunklen Schema zu sehen), kräftiger Umriss, Flächen mit feiner Kontur. Jede Gruppe hat außen eine
 // Klasse für kleine Bewegungen (Ohren, Haarbüschel, Schwanz, winkender Arm; components/momo/MomoLayer.svelte), innen die

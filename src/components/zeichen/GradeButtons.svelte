@@ -1,11 +1,10 @@
 <script lang="ts">
   // Bewertung nach einer Abfrage unter „Zeichen üben“, wie in Anki: Nochmal (nicht gewusst, kommt in dieser Runde
   // wieder), Schwer (mit Mühe, kommt nach dem halben Abstand wieder), Gut, Leicht (sofort und mühelos, kommt erst viel
-  // später wieder). Tasten 1–4. Die App wählt nichts vor, man entscheidet selbst (Wunsch des Nutzers vom 5.12.2026: ein
-  // Vorschlag wäre zu viel); was sie messen kann, zeigt die Abfrage daneben an („1 Fehler“). Planung:
-  // lib/zeichen/scheduler.ts.
+  // später wieder). Tasten 1–4. Die App wählt nichts vor, man entscheidet selbst (ein Vorschlag wäre zu viel); was sie
+  // messen kann, zeigt die Abfrage daneben an („1 Fehler“). Planung: lib/zeichen/scheduler.ts.
   // Die Tasten sind leicht eingefärbt (rot, ocker, grün, blau), darunter steht klein, wann die Karte danach ungefähr
-  // wiederkommt (`comebacks`, lib/zeichen/comeback.ts; beides Wunsch des Nutzers vom 5.12.2026, wie in Anki).
+  // wiederkommt (`comebacks`, lib/zeichen/comeback.ts; beides wie in Anki).
   //
   // Drei Formen (`kind`):
   //   four  Nochmal, Schwer, Gut, Leicht
@@ -15,7 +14,7 @@
   //         Antwort sie geplant hat; schedules in order.ts)
   //   one   nur „Weiter“ (Eingabe), speichert `only`: wo die Antwort schon feststeht. Bei den Tönen bewertet die App
   //         selbst (richtig: Gut, falsch: Nochmal), und eine falsche Antwort beim Schreiben (Lösung gebraucht, zwei
-  //         Fehler oder mehr) ist ein „Nochmal“, da gibt es nichts mehr zu bewerten (Nutzer, 5.12.2026)
+  //         Fehler oder mehr) ist ein „Nochmal“, da gibt es nichts mehr zu bewerten
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { comebackLong, comebackShort, type Comeback } from '../../lib/zeichen/comeback'
   import { GRADE_LABEL, GRADES, type Grade4 } from '../../lib/zeichen/scheduler'

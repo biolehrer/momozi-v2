@@ -1,7 +1,7 @@
 // Kleiner Stempel 好 im Siegelrot im Lernpfad (views/Path.svelte), sparsam: nur am bestandenen Test am Ende einer
-// Einheit und am bestandenen Abschlusstest, also einmal je Einheit. Ein Stempel an jeder geschafften Lektion war dem
-// Nutzer zu viel (1.12.2026). Damit die Stempel nicht wie gedruckt aussehen, sitzt jeder etwas anders: gedreht und um
-// ein paar Pixel versetzt, je Knoten fest (aus seiner id), also bei jedem Öffnen gleich. Reine Rechenlogik.
+// Einheit und am bestandenen Abschlusstest, also einmal je Einheit. Ein Stempel an jeder geschafften Lektion wäre zu
+// viel. Damit die Stempel nicht wie gedruckt aussehen, sitzt jeder etwas anders: gedreht und um ein paar Pixel
+// versetzt, je Knoten fest (aus seiner id), also bei jedem Öffnen gleich. Reine Rechenlogik.
 
 /** Knoten, die geschafft einen Stempel tragen: der Test einer Einheit und der Abschlusstest der Stufe */
 export const STAMP_KINDS = ['wiederholung', 'test'] as const

@@ -39,8 +39,7 @@
 // Jeder Hinweis kommt bei seinem ersten Anlass, in einer Lektionsrunde also auch mehrere (Lesson.svelte), aber nie zwei
 // auf einmal und nie mitten in eine Antwort: Er kommt, wenn eine Übung erscheint. Früher kam in einer Runde höchstens
 // einer, und Sprechen und Pinyin ließen der ersten Grammatikkarte und Lena den Vortritt; so rutschte die Erklärung der
-// Sprechübung bis in Teil 3 von Lektion 1, nach vier Sprechübungen ohne Erklärung (Rückmeldung des Nutzers vom
-// 1.12.2026: Sie soll bei der allerersten kommen).
+// Sprechübung bis in Teil 3 von Lektion 1, nach vier Sprechübungen ohne Erklärung; sie gehört zur allerersten.
 // Ausschalten lässt Momo sich nicht: Ein Tipp schließt den Hinweis, und er kommt nicht wieder (alle von vorn: „Momos
 // Hinweise zurücksetzen“ in den Optionen).
 // Platzhalter halten Zahlen in den Texten aktuell: {lektion:<Grammatik-ID>} (Nummer der Lektion mit diesem

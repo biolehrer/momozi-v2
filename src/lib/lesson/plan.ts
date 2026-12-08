@@ -143,8 +143,8 @@ export const DUE_SECONDS = 60
 const EARLIER_SENTENCES = 4
 /**
  * So viele Übungen bekommt ein Satz in dem Teil, der ihn einführt, höchstens (Lernsätze: bauen und verstehen, Übungssätze:
- * verstehen und bauen, mit Lücke die Lücke statt der zweiten): Ein drittes Mal fühlte sich wie Dauerschleife an
- * (Rückmeldung des Nutzers vom 5.12.2026). Abwechslung bringen stattdessen Abwandlungen (variants).
+ * verstehen und bauen, mit Lücke die Lücke statt der zweiten): Ein drittes Mal fühlt sich wie Dauerschleife an.
+ * Abwechslung bringen stattdessen Abwandlungen (variants).
  */
 export const SENTENCE_EXERCISES_MAX = 2
 /** Formen für Abwandlungen im Wechsel: bauen nach der Übersetzung, verstehen nach Gehörtem, verstehen nach Gelesenem */
@@ -384,8 +384,8 @@ function difficulty(e: Exercise): number {
 const SAME_SENTENCE_APART = 2
 
 /**
- * Höchstens so oft Bilden (bauen, Lücken) direkt hintereinander, in der Einführung wie im Übungsblock (Rückmeldung
- * des Nutzers vom 29.11.2026: mehrere Sätze am Stück zu bauen fühlte sich seltsam an)
+ * Höchstens so oft Bilden (bauen, Lücken) direkt hintereinander, in der Einführung wie im Übungsblock (mehrere Sätze am
+ * Stück zu bauen fühlt sich seltsam an)
  */
 export const MAX_PRODUCE_RUN = 2
 

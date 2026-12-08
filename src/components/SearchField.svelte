@@ -1,7 +1,7 @@
 <script lang="ts">
   // Suchfeld mit einem kleinen x rechts im Feld, sobald etwas drinsteht: leert das Feld und lässt den Fokus darin, damit
-  // man gleich das nächste Wort tippen kann (Wunsch des Nutzers vom 5.12.2026). Das eigene x des Browsers bei
-  // type="search" ist ausgeblendet: Safari am iPhone zeigt keins, Chrome am Rechner sonst zwei.
+  // man gleich das nächste Wort tippen kann. Das eigene x des Browsers bei type="search" ist ausgeblendet: Safari am
+  // iPhone zeigt keins, Chrome am Rechner sonst zwei.
   // Alle übrigen Merkmale (placeholder, oninput, aria-label …) gehen an das Eingabefeld; class an die Hülle.
   import type { HTMLInputAttributes } from 'svelte/elements'
   import Icon from './Icon.svelte'

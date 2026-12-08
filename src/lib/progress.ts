@@ -132,12 +132,12 @@ export function stepStates(
 }
 
 /**
- * Momos Station (Wunsch des Nutzers vom 7.12.2026): Momo sitzt dort, wo man zuletzt Neues geschafft hat, auf dem
- * nächsten offenen Schritt ab dort. Springt man vor, sitzt er in der Einheit, zu der man gesprungen ist; holt man danach
- * Übersprungenes nach, sitzt er dort; macht man dort weiter, hüpft er mit. Eine Wiederholung von Geschafftem bewegt ihn
- * nicht (sie setzt kein `freshAt`). Zuletzt Neues: der Schritt mit dem spätesten `freshAt` (ältere Einträge ohne:
- * `doneAt`). Liegt der letzte Sprung (`jump.at`) später, zählt die Einheit, zu der man gesprungen ist (`jump.start`).
- * -1: nichts davon bekannt oder ab dort alles geschafft; dann sitzt Momo auf dem ersten offenen Schritt (frontIndex).
+ * Momos Station: Momo sitzt dort, wo man zuletzt Neues geschafft hat, auf dem nächsten offenen Schritt ab dort. Springt
+ * man vor, sitzt er in der Einheit, zu der man gesprungen ist; holt man danach Übersprungenes nach, sitzt er dort;
+ * macht man dort weiter, hüpft er mit. Eine Wiederholung von Geschafftem bewegt ihn nicht (sie setzt kein `freshAt`).
+ * Zuletzt Neues: der Schritt mit dem spätesten `freshAt` (ältere Einträge ohne: `doneAt`). Liegt der letzte Sprung
+ * (`jump.at`) später, zählt die Einheit, zu der man gesprungen ist (`jump.start`). -1: nichts davon bekannt oder ab
+ * dort alles geschafft; dann sitzt Momo auf dem ersten offenen Schritt (frontIndex).
  */
 export function momoIndex(
   steps: readonly { id: string; optional?: boolean }[],

@@ -16,7 +16,7 @@ export function preloadWords(words: Iterable<Word>) {
 /**
  * Aussprache ein zweites Mal von selbst, sobald ein Wort fertig gezeichnet ist (Kennenlernen, Schreiben, frei zeichnen;
  * das erste Mal beim Erscheinen der Karte, WordSpeak auto). Wie dort nur mit „Aussprache automatisch abspielen“ und
- * nicht bei „Gerade nicht hören“ (Wunsch des Nutzers vom 5.12.2026).
+ * nicht bei „Gerade nicht hören“.
  */
 export function replayWord(word: Word) {
   const key = wordKey(word)

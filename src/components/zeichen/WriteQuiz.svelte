@@ -4,11 +4,11 @@
   // Die Aussprache spielt beim Erscheinen und noch einmal, sobald das Wort fertig geschrieben ist (replayWord), auch
   // nach „Neu zeichnen“. showPinyin={false}: das Pinyin erst mit der Lösung (Pinyin-Stufe im Zahnrad, Practice.svelte).
   // Bewertung (GradeButtons): War der erste Durchgang falsch (Lösung gezeigt, zwei Fehler oder Tipps oder mehr), gibt
-  // es nur „Weiter“, und das zählt als Nochmal: Wie leicht es war, muss man dann nicht mehr sagen (Wunsch des Nutzers
-  // vom 5.12.2026). Sonst wählt man unter „Zeichen üben“ selbst aus vier Tasten (in der Wiederholung nach „Nochmal“ aus
-  // Nochmal und Gewusst), daneben steht, was der erste Durchgang gemessen hat („fehlerfrei“, „1 Fehler“, „1 Tipp“). Im
-  // Lernpfad (simple) gibt es nur „Nochmal“ und „Gewusst“; Gewusst ist als gemessene Wahl kräftig grün und zählt
-  // fehlerfrei als Gut, sonst als Schwer.
+  // es nur „Weiter“, und das zählt als Nochmal: Wie leicht es war, muss man dann nicht mehr sagen. Sonst wählt man
+  // unter „Zeichen üben“ selbst aus vier Tasten (in der Wiederholung nach „Nochmal“ aus Nochmal und Gewusst), daneben
+  // steht, was der erste Durchgang gemessen hat („fehlerfrei“, „1 Fehler“, „1 Tipp“). Im Lernpfad (simple) gibt es nur
+  // „Nochmal“ und „Gewusst“; Gewusst ist als gemessene Wahl kräftig grün und zählt fehlerfrei als Gut, sonst als
+  // Schwer.
   import { onDestroy } from 'svelte'
   import Icon from '../Icon.svelte'
   import GradeButtons from './GradeButtons.svelte'

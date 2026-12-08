@@ -2,10 +2,10 @@
   // Zeichen tippen wie auf einer chinesischen Handytastatur (lib/lesson/typing.ts, Rechenlogik lib/lesson/ime.ts): Man
   // tippt Pinyin ohne Töne (ü als v, ' trennt Silben) auf der Tastatur der App und wählt die Zeichen aus der Leiste
   // darüber. Nach der deutschen Bedeutung oder nach dem Gehörten. Eine eigene Tastatur statt der des Geräts, damit die
-  // Seite fest steht und die App bestimmt, was zur Wahl steht (Entscheidung des Nutzers vom 1.12.2026; Momo erklärt das
-  // beim ersten Mal): nur Zeichen aus den HSK-Listen, Gelerntes zuerst und gemischt, keine Abkürzungen; nach dem
-  // Gehörten nichts, was genau so klingt (dann entscheidet der Ton), nach der Bedeutung keine ungelernten Wörter mit
-  // derselben Bedeutung, gelernte zählen als „Auch richtig“. Pinyin steht hier nirgends, es wäre die Lösung.
+  // Seite fest steht und die App bestimmt, was zur Wahl steht (Momo erklärt das beim ersten Mal): nur Zeichen aus den
+  // HSK-Listen, Gelerntes zuerst und gemischt, keine Abkürzungen; nach dem Gehörten nichts, was genau so klingt (dann
+  // entscheidet der Ton), nach der Bedeutung keine ungelernten Wörter mit derselben Bedeutung, gelernte zählen als
+  // „Auch richtig“. Pinyin steht hier nirgends, es wäre die Lösung.
   // Tastatur QWERTZ oder QWERTY (Optionen). Die Leertaste nimmt wie auf einer echten Pinyin-Tastatur den ersten Eintrag
   // der Leiste, und zwar so lange, bis kein Pinyin mehr übrig ist (woaini + Leertaste → 我爱你, wenn jedes Stück vorn
   // steht; takeAllFirst in ime.ts). Weil die Leiste gemischt ist, steht das Richtige nicht immer vorn: Man muss hinsehen.

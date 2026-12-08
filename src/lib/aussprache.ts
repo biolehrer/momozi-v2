@@ -1,8 +1,8 @@
 // Erklärkarte des Knotens „Aussprache“ vor Lektion 1 (content/aussprache.json, Prüfung: scripts/content/aussprache-rules.ts,
 // Anzeige: views/Aussprache.svelte). Eine kurze Karte zum Lesen im Stil der Kultur-Karten: was Pinyin ist, ein paar
 // Laute, die anders klingen als im Deutschen, und die vier Töne an derselben Silbe, alles zum Anhören. Geübt wird darin
-// nichts; unten verweist sie auf „Pinyin lernen“ und „Töne“ unter „Üben“ (Wunsch des Nutzers vom 1.12.2026: einmal
-// alles erklären, gelernt wird im Bereich „Üben“).
+// nichts; unten verweist sie auf „Pinyin lernen“ und „Töne“ unter „Üben“ (einmal alles erklären, gelernt wird im
+// Bereich „Üben“).
 // Reine Rechenlogik ohne Svelte-Zustand.
 import type { Reviewed } from './content.ts'
 import { markSyllable, splitSyllableKey } from './pinyin/pinyin-table.ts'

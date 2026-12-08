@@ -5,7 +5,7 @@
   // Sprechübungen der Lektionen). Anders als dort steht die Soll-Kurve hier von Anfang an da, denn um die Kurve geht es
   // in dieser Etappe. Geprüft wird nur der Ton (lib/speech/word-check.ts, ohne Lautvergleich), auf dem Gerät, ohne KI;
   // die Aufnahme bleibt im Arbeitsspeicher. Nichts zählt als Fehler und nichts wird gespeichert: ein freiwilliger Teil
-  // der Etappe, kein eigener Bereich „Sprechen“ (Entscheidung des Nutzers vom 1.12.2026).
+  // der Etappe, bewusst kein eigener Bereich „Sprechen“.
   import { onDestroy } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Icon from '../Icon.svelte'

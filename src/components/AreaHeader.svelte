@@ -1,9 +1,9 @@
 <script lang="ts">
   // Eine Kopfzeile für alle Bereiche unter „Üben“ (Pinyin, Töne, Zeichen üben, Grammatik), damit jeder gleich aussieht
-  // (UI-Plan vom 7.12.2026: wer einen Bereich kennt, kennt alle). Oben Zurück zu „Üben“, der Name des Bereichs groß und
-  // rechts nur, wo nötig, weitere Knöpfe (`actions`, etwa Lupe und Zahnrad unter „Zeichen üben“). Darunter die Reiter,
-  // links bündig unter dem Titel, der gewählte im Akzentrot. Die Höhe beider Zeilen steht in `--area-head-h` (app.css),
-  // für Seiten, die bis an die Tab-Leiste reichen.
+  // (wer einen Bereich kennt, kennt alle). Oben Zurück zu „Üben“, der Name des Bereichs groß und rechts nur, wo nötig,
+  // weitere Knöpfe (`actions`, etwa Lupe und Zahnrad unter „Zeichen üben“). Darunter die Reiter, links bündig unter dem
+  // Titel, der gewählte im Akzentrot. Die Höhe beider Zeilen steht in `--area-head-h` (app.css), für Seiten, die bis an
+  // die Tab-Leiste reichen.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
   import { back, route } from '../lib/router.svelte'

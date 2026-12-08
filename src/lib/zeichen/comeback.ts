@@ -1,6 +1,6 @@
 // Bewertung einer Karte unter „Zeichen üben“ und wann sie danach ungefähr wiederkommt: für die kleine Zeile unter den
-// Bewertungstasten, wie in Anki („gleich“, „morgen“, „3 Tage“, „1,5 Monate“; Wunsch des Nutzers vom 5.12.2026). Reine
-// Rechenlogik ohne Datenbank (Tests: comeback.test.ts); srs.ts speichert mit `rated`.
+// Bewertungstasten, wie in Anki („gleich“, „morgen“, „3 Tage“, „1,5 Monate“). Reine Rechenlogik ohne Datenbank (Tests:
+// comeback.test.ts); srs.ts speichert mit `rated`.
 //
 // Die Zeile stimmt genau, weil sie mit derselben Rechnung entsteht, mit der rateCard die Karte danach speichert
 // (`rated`), und zum selben Zeitpunkt: Die Runde (Practice.svelte) merkt sich, wann die Karte erschien, und bewertet zu

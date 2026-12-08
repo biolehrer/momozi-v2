@@ -47,8 +47,8 @@ export function sandhiNote(key: string, i: number, s: SyllableVerdict): string {
 
 /**
  * Kurzfassung für Sprechübungen in Lektionen: eine Zeile zum Ton der ersten Silbe, ohne Erklärung (die Grafik zeigt,
- * wie der Ton laufen soll). Sie nennt immer den Ton, nach dem es am ehesten klang (der Nutzer will das wissen, auch wenn
- * die Messung nicht eindeutig ist; die Grafik zeigt die Kurve dazu). Bei Zweisilbern steht das Zeichen der ersten Silbe
+ * wie der Ton laufen soll). Sie nennt immer den Ton, nach dem es am ehesten klang (das will man wissen, auch wenn die
+ * Messung nicht eindeutig ist; die Grafik zeigt die Kurve dazu). Bei Zweisilbern steht das Zeichen der ersten Silbe
  * dabei (`first`), weil nur sie zählt. null: Ton passt.
  */
 export function toneLine(s: SyllableVerdict | undefined, first?: string): string | null {

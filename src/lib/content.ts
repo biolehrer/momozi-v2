@@ -12,7 +12,7 @@
 //   content/hsk1/podcasts.json       Podcasts (Dialoge zum Hören mit Fragen; ohne Aufnahme zum Lesen), optional
 //   content/extra-words.json     Wörter außerhalb der HSK-Listen (Namen, Länder …), Form wie HSK-Wörter plus Art (k)
 // Wörter werden überall mit ihrem Schlüssel angegeben (wordKey in types.ts: "你好|ni3 hao3").
-// Kurzfassung mit Beispielen: README, Abschnitt „Lerninhalte“.
+// Format und Regeln mit Beispielen: docs/lerninhalte.md.
 import type { Word } from './types.ts'
 
 /** Prüfvermerk: wer geprüft hat und wann (JJJJ-MM-TT). Inhalte ohne gültigen Vermerk erscheinen nicht in der App. */

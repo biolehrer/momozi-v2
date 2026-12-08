@@ -1,11 +1,11 @@
-// Meisterprüfung einer Rolle (Wunsch des Nutzers vom 6.12.2026): Statt einer Auszeichnung je Lektion gibt es je
-// Einheit eine freiwillige, lange und harte Prüfung über alles, was die Rolle gebracht hat. Sie wird mit dem Test der
-// Einheit frei (die Rolle trägt ihr Siegel) und steht nur unauffällig im Fenster „Alle Rollen“ (views/Path.svelte), damit
-// der Blick auf der nächsten Rolle bleibt. Schwer ist sie, weil die Hilfen fehlen: kein Pinyin, keine Vorstellung, jede
-// Aufnahme höchstens MASTERY_LISTENS-mal, vor allem selbst bauen, schreiben und hören (planMastery in lesson/plan.ts),
-// und Fehler kommen nicht noch einmal. Mit dem (MASTERY_MAX_ERRORS + 1)-ten Fehler ist sie vorbei; durchfallen kostet
-// nichts, die Fehler kommen in die Lernkartei. Bestanden wird die Rolle farbig (Blau-Grün-Malerei statt Tusche), im
-// Pfad und als kleines Bild in „Alle Rollen“. Kein Stempel, keine Rangliste.
+// Meisterprüfung einer Rolle: Statt einer Auszeichnung je Lektion gibt es je Einheit eine freiwillige, lange und harte
+// Prüfung über alles, was die Rolle gebracht hat. Sie wird mit dem Test der Einheit frei (die Rolle trägt ihr Siegel)
+// und steht nur unauffällig im Fenster „Alle Rollen“ (views/Path.svelte), damit der Blick auf der nächsten Rolle
+// bleibt. Schwer ist sie, weil die Hilfen fehlen: kein Pinyin, keine Vorstellung, jede Aufnahme höchstens
+// MASTERY_LISTENS-mal, vor allem selbst bauen, schreiben und hören (planMastery in lesson/plan.ts), und Fehler kommen
+// nicht noch einmal. Mit dem (MASTERY_MAX_ERRORS + 1)-ten Fehler ist sie vorbei; durchfallen kostet nichts, die Fehler
+// kommen in die Lernkartei. Bestanden wird die Rolle farbig (Blau-Grün-Malerei statt Tusche), im Pfad und als kleines
+// Bild in „Alle Rollen“. Kein Stempel, keine Rangliste.
 // Reine Rechenlogik ohne Svelte-Zustand.
 
 /** so viele Aufgaben hat eine Meisterprüfung (weniger, wenn die Einheit nicht so viel hergibt) */

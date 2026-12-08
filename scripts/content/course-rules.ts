@@ -294,7 +294,7 @@ export function isPermutationOf(plain: string, pieces: readonly string[]): boole
 const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'alt', 'of']
 /**
  * Höchstzahl der Absätze einer Kultur-Karte zum Lesen: Sie ist ein kurzer Einschub zwischen den Übungen, kein Text zum
- * Durcharbeiten (Wunsch des Nutzers: Kultur kurz und knapp)
+ * Durcharbeiten (Kultur kurz und knapp)
  */
 export const READING_EXPLAIN_MAX = 3
 const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'patterns', 'examples', 'pitfalls', 'reviewed']

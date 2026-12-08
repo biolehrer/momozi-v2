@@ -2,7 +2,7 @@
 // folgt dem Finger. Lässt man los, schließt es, wenn es weit genug oder schnell genug nach unten gezogen war; sonst
 // gleitet es zurück. Nach oben folgt es nicht. Ziehen geht am Griff, an der Kopfzeile und überall im Fenster, solange
 // sein Inhalt ganz oben steht (sonst scrollt der Finger erst den Inhalt zurück, wie bei Fenstern in iOS). Am iPhone war
-// zuerst nur der schmale Streifen oben ziehbar, das fand man nicht (1.12.2026). Reine Rechenlogik.
+// zuerst nur der schmale Streifen oben ziehbar, das fand man nicht. Reine Rechenlogik.
 
 /** so weit (px) nach unten gezogen, schließt das Fenster auch langsam */
 export const CLOSE_DISTANCE = 90
