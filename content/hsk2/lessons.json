@@ -1,0 +1,868 @@
+{
+  "level": 2,
+  "units": [
+    {
+      "id": "h2-u01",
+      "title": "Unterwegs in der Stadt",
+      "icon": "metro",
+      "goal": "Du lernst, Wege zu beschreiben und zu sagen, wie weit etwas ist. Dazu fährst du U-Bahn und Bus und bittest Gäste herein.",
+      "lessons": [
+        {
+          "id": "h2-l01",
+          "title": "Links und rechts",
+          "goal": "Du kannst sagen, ob etwas links, rechts, vorn, hinten oder daneben ist.",
+          "scene": "An der U-Bahn-Station suchen Lena und Xinyi den richtigen Ausgang.",
+          "kind": "neu",
+          "words": [
+            "地铁|di4 tie3",
+            "车站|che1 zhan4",
+            "票|piao4",
+            "左边|zuo3 bian5",
+            "右边|you4 bian5",
+            "旁边|pang2 bian1",
+            "前面|qian2 mian4",
+            "后面|hou4 mian4",
+            "面|mian4",
+            "就|jiu4"
+          ],
+          "grammar": [
+            "h2-g01",
+            "h2-g02"
+          ],
+          "sentences": [
+            "h2-l01-s01",
+            "h2-l01-s02",
+            "h2-l01-s03",
+            "h2-l01-s07",
+            "h2-l01-s08",
+            "h2-l01-s09",
+            "h2-l01-s13",
+            "h2-l01-s14",
+            "h2-l01-s18",
+            "h2-l01-s19",
+            "h2-l01-s20",
+            "h2-l01-s24",
+            "h2-l01-s25"
+          ],
+          "practice": [
+            "h2-l01-s04",
+            "h2-l01-s05",
+            "h2-l01-s06",
+            "h2-l01-s10",
+            "h2-l01-s11",
+            "h2-l01-s12",
+            "h2-l01-s15",
+            "h2-l01-s16",
+            "h2-l01-s17",
+            "h2-l01-s21",
+            "h2-l01-s22",
+            "h2-l01-s23",
+            "h2-l01-s26",
+            "h2-l01-s27",
+            "h2-l01-s28"
+          ],
+          "review": [],
+          "variants": [
+            "h2-l01-v01",
+            "h2-l01-v02",
+            "h2-l01-v03",
+            "h2-l01-v04",
+            "h2-l01-v05",
+            "h2-l01-v06",
+            "h2-l01-v07",
+            "h2-l01-v08",
+            "h2-l01-v09",
+            "h2-l01-v10",
+            "h2-l01-v11",
+            "h2-l01-v12",
+            "h2-l01-v13"
+          ],
+          "write": [
+            "地铁|di4 tie3",
+            "车站|che1 zhan4"
+          ],
+          "drills": [
+            {
+              "s": "h2-l01-s18",
+              "gap": 1,
+              "wrong": [
+                "很|hen3",
+                "吗|ma5"
+              ]
+            },
+            {
+              "s": "h2-l01-s09",
+              "gap": 1,
+              "wrong": [
+                "有|you3",
+                "和|he2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "地铁|di4 tie3",
+                "车站|che1 zhan4",
+                "票|piao4"
+              ],
+              "sentences": [
+                "h2-l01-s01",
+                "h2-l01-s02",
+                "h2-l01-s03"
+              ],
+              "practice": [
+                "h2-l01-s04",
+                "h2-l01-s05",
+                "h2-l01-s06"
+              ],
+              "variants": [
+                "h2-l01-v01",
+                "h2-l01-v02",
+                "h2-l01-v03"
+              ]
+            },
+            {
+              "words": [
+                "左边|zuo3 bian5",
+                "右边|you4 bian5",
+                "旁边|pang2 bian1",
+                "前面|qian2 mian4"
+              ],
+              "grammar": [
+                "h2-g01"
+              ],
+              "sentences": [
+                "h2-l01-s07",
+                "h2-l01-s08",
+                "h2-l01-s09"
+              ],
+              "practice": [
+                "h2-l01-s10",
+                "h2-l01-s11",
+                "h2-l01-s12"
+              ],
+              "variants": [
+                "h2-l01-v04",
+                "h2-l01-v05"
+              ]
+            },
+            {
+              "words": [
+                "后面|hou4 mian4",
+                "面|mian4"
+              ],
+              "sentences": [
+                "h2-l01-s13",
+                "h2-l01-s14"
+              ],
+              "practice": [
+                "h2-l01-s15",
+                "h2-l01-s16",
+                "h2-l01-s17"
+              ],
+              "variants": [
+                "h2-l01-v06",
+                "h2-l01-v07",
+                "h2-l01-v08"
+              ]
+            },
+            {
+              "words": [
+                "就|jiu4"
+              ],
+              "grammar": [
+                "h2-g02"
+              ],
+              "sentences": [
+                "h2-l01-s18",
+                "h2-l01-s19",
+                "h2-l01-s20"
+              ],
+              "practice": [
+                "h2-l01-s21",
+                "h2-l01-s22",
+                "h2-l01-s23"
+              ],
+              "variants": [
+                "h2-l01-v09",
+                "h2-l01-v10"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l01-s24",
+                "h2-l01-s25"
+              ],
+              "practice": [
+                "h2-l01-s26",
+                "h2-l01-s27",
+                "h2-l01-s28"
+              ],
+              "variants": [
+                "h2-l01-v11",
+                "h2-l01-v12",
+                "h2-l01-v13"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l02",
+          "title": "Wie weit ist es?",
+          "goal": "Du kannst fragen und sagen, wie weit etwas ist und von wo bis wo es geht.",
+          "scene": "In der U-Bahn fragt Lena, wie weit es noch bis zum Restaurant ist.",
+          "kind": "neu",
+          "words": [
+            "离|li2",
+            "近|jin4",
+            "远|yuan3",
+            "饭馆|fan4 guan3",
+            "站|zhan4",
+            "走路|zou3 lu4",
+            "从|cong2",
+            "路上|lu4 shang5"
+          ],
+          "grammar": [
+            "h2-g03",
+            "h2-g04"
+          ],
+          "sentences": [
+            "h2-l02-s01",
+            "h2-l02-s02",
+            "h2-l02-s03",
+            "h2-l02-s07",
+            "h2-l02-s08",
+            "h2-l02-s09",
+            "h2-l02-s13",
+            "h2-l02-s14",
+            "h2-l02-s15",
+            "h2-l02-s19",
+            "h2-l02-s20"
+          ],
+          "practice": [
+            "h2-l02-s04",
+            "h2-l02-s05",
+            "h2-l02-s06",
+            "h2-l02-s10",
+            "h2-l02-s11",
+            "h2-l02-s12",
+            "h2-l02-s16",
+            "h2-l02-s17",
+            "h2-l02-s18",
+            "h2-l02-s21",
+            "h2-l02-s22",
+            "h2-l02-s23"
+          ],
+          "review": [
+            "h2-l01-s07",
+            "h2-l01-s18"
+          ],
+          "variants": [
+            "h2-l02-v01",
+            "h2-l02-v02",
+            "h2-l02-v03",
+            "h2-l02-v04",
+            "h2-l02-v05",
+            "h2-l02-v06",
+            "h2-l02-v07",
+            "h2-l02-v08",
+            "h2-l02-v09",
+            "h2-l02-v10"
+          ],
+          "write": [
+            "近|jin4",
+            "远|yuan3",
+            "饭馆|fan4 guan3"
+          ],
+          "drills": [
+            {
+              "s": "h2-l02-s02",
+              "gap": 1,
+              "wrong": [
+                "是|shi4",
+                "在|zai4"
+              ]
+            },
+            {
+              "s": "h2-l02-s13",
+              "gap": 0,
+              "wrong": [
+                "是|shi4",
+                "和|he2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "离|li2",
+                "近|jin4",
+                "远|yuan3",
+                "饭馆|fan4 guan3"
+              ],
+              "grammar": [
+                "h2-g03"
+              ],
+              "sentences": [
+                "h2-l02-s01",
+                "h2-l02-s02",
+                "h2-l02-s03"
+              ],
+              "practice": [
+                "h2-l02-s04",
+                "h2-l02-s05",
+                "h2-l02-s06"
+              ],
+              "variants": [
+                "h2-l02-v01",
+                "h2-l02-v02"
+              ]
+            },
+            {
+              "words": [
+                "站|zhan4",
+                "走路|zou3 lu4"
+              ],
+              "sentences": [
+                "h2-l02-s07",
+                "h2-l02-s08",
+                "h2-l02-s09"
+              ],
+              "practice": [
+                "h2-l02-s10",
+                "h2-l02-s11",
+                "h2-l02-s12"
+              ],
+              "variants": [
+                "h2-l02-v03",
+                "h2-l02-v04",
+                "h2-l02-v05"
+              ]
+            },
+            {
+              "words": [
+                "从|cong2"
+              ],
+              "grammar": [
+                "h2-g04"
+              ],
+              "sentences": [
+                "h2-l02-s13",
+                "h2-l02-s14",
+                "h2-l02-s15"
+              ],
+              "practice": [
+                "h2-l02-s16",
+                "h2-l02-s17",
+                "h2-l02-s18"
+              ],
+              "variants": [
+                "h2-l02-v06",
+                "h2-l02-v07"
+              ]
+            },
+            {
+              "words": [
+                "路上|lu4 shang5"
+              ],
+              "sentences": [
+                "h2-l02-s19",
+                "h2-l02-s20"
+              ],
+              "practice": [
+                "h2-l02-s21",
+                "h2-l02-s22",
+                "h2-l02-s23"
+              ],
+              "review": [
+                "h2-l01-s07",
+                "h2-l01-s18"
+              ],
+              "variants": [
+                "h2-l02-v08",
+                "h2-l02-v09",
+                "h2-l02-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr01",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Links und rechts“ und „Wie weit ist es?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l03",
+          "title": "Mit dem Bus",
+          "goal": "Du kannst einen Weg beschreiben und sagen, mit welcher Linie du fährst und in welchem Stock jemand wohnt.",
+          "scene": "Lena fährt zum ersten Mal allein mit dem Bus zu Paul. Am Telefon erklärt er den Weg.",
+          "kind": "neu",
+          "words": [
+            "往|wang3",
+            "左|zuo3",
+            "右|you4",
+            "公交车|gong1 jiao1 che1",
+            "路|lu4",
+            "楼|lou2"
+          ],
+          "grammar": [
+            "h2-g05",
+            "h2-g06",
+            "h2-g07"
+          ],
+          "sentences": [
+            "h2-l03-s01",
+            "h2-l03-s02",
+            "h2-l03-s03",
+            "h2-l03-s07",
+            "h2-l03-s08",
+            "h2-l03-s09",
+            "h2-l03-s13",
+            "h2-l03-s14",
+            "h2-l03-s15",
+            "h2-l03-s20",
+            "h2-l03-s21"
+          ],
+          "practice": [
+            "h2-l03-s04",
+            "h2-l03-s05",
+            "h2-l03-s06",
+            "h2-l03-s10",
+            "h2-l03-s11",
+            "h2-l03-s12",
+            "h2-l03-s16",
+            "h2-l03-s17",
+            "h2-l03-s18",
+            "h2-l03-s19",
+            "h2-l03-s22",
+            "h2-l03-s23",
+            "h2-l03-s24"
+          ],
+          "review": [
+            "h2-l02-s14",
+            "h2-l01-s09",
+            "h2-l02-s09"
+          ],
+          "variants": [
+            "h2-l03-v01",
+            "h2-l03-v02",
+            "h2-l03-v03",
+            "h2-l03-v04",
+            "h2-l03-v05",
+            "h2-l03-v06",
+            "h2-l03-v07",
+            "h2-l03-v08",
+            "h2-l03-v09",
+            "h2-l03-v10"
+          ],
+          "write": [
+            "走|zou3",
+            "路|lu4",
+            "左|zuo3"
+          ],
+          "drills": [
+            {
+              "s": "h2-l03-s02",
+              "gap": 0,
+              "wrong": [
+                "在|zai4",
+                "是|shi4"
+              ]
+            },
+            {
+              "s": "h2-l03-s14",
+              "gap": 2,
+              "wrong": [
+                "吗|ma5",
+                "呢|ne5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "往|wang3",
+                "左|zuo3",
+                "右|you4"
+              ],
+              "grammar": [
+                "h2-g05"
+              ],
+              "sentences": [
+                "h2-l03-s01",
+                "h2-l03-s02",
+                "h2-l03-s03"
+              ],
+              "practice": [
+                "h2-l03-s04",
+                "h2-l03-s05",
+                "h2-l03-s06"
+              ],
+              "variants": [
+                "h2-l03-v01",
+                "h2-l03-v02",
+                "h2-l03-v03"
+              ]
+            },
+            {
+              "words": [
+                "公交车|gong1 jiao1 che1"
+              ],
+              "sentences": [
+                "h2-l03-s07",
+                "h2-l03-s08",
+                "h2-l03-s09"
+              ],
+              "practice": [
+                "h2-l03-s10",
+                "h2-l03-s11",
+                "h2-l03-s12"
+              ],
+              "variants": [
+                "h2-l03-v04",
+                "h2-l03-v05",
+                "h2-l03-v06"
+              ]
+            },
+            {
+              "words": [
+                "路|lu4",
+                "楼|lou2"
+              ],
+              "grammar": [
+                "h2-g06"
+              ],
+              "sentences": [
+                "h2-l03-s13",
+                "h2-l03-s14",
+                "h2-l03-s15"
+              ],
+              "practice": [
+                "h2-l03-s16",
+                "h2-l03-s17",
+                "h2-l03-s18",
+                "h2-l03-s19"
+              ],
+              "variants": [
+                "h2-l03-v07",
+                "h2-l03-v08"
+              ]
+            },
+            {
+              "grammar": [
+                "h2-g07"
+              ],
+              "sentences": [
+                "h2-l03-s20",
+                "h2-l03-s21"
+              ],
+              "practice": [
+                "h2-l03-s22",
+                "h2-l03-s23",
+                "h2-l03-s24"
+              ],
+              "review": [
+                "h2-l02-s14",
+                "h2-l01-s09",
+                "h2-l02-s09"
+              ],
+              "variants": [
+                "h2-l03-v09",
+                "h2-l03-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l04",
+          "title": "Komm rein!",
+          "goal": "Du kannst jemanden hereinbitten und sagen, für wen du etwas tust.",
+          "scene": "Lena kommt bei Paul an. Seine Kinder rufen sie herein.",
+          "kind": "neu",
+          "words": [
+            "门|men2",
+            "门口|men2 kou3",
+            "出门|chu1 men2",
+            "进来|jin4 lai2",
+            "进去|jin4 qu4",
+            "出来|chu1 lai2",
+            "出去|chu1 qu4"
+          ],
+          "grammar": [
+            "h2-g08",
+            "h2-g09"
+          ],
+          "sentences": [
+            "h2-l04-s01",
+            "h2-l04-s02",
+            "h2-l04-s03",
+            "h2-l04-s07",
+            "h2-l04-s08",
+            "h2-l04-s09",
+            "h2-l04-s13",
+            "h2-l04-s14",
+            "h2-l04-s15",
+            "h2-l04-s19",
+            "h2-l04-s20"
+          ],
+          "practice": [
+            "h2-l04-s04",
+            "h2-l04-s05",
+            "h2-l04-s06",
+            "h2-l04-s10",
+            "h2-l04-s11",
+            "h2-l04-s12",
+            "h2-l04-s16",
+            "h2-l04-s17",
+            "h2-l04-s18",
+            "h2-l04-s21",
+            "h2-l04-s22",
+            "h2-l04-s23",
+            "h2-l04-s24"
+          ],
+          "review": [
+            "h2-l03-s13",
+            "h2-l03-s05",
+            "h2-l02-s19"
+          ],
+          "variants": [
+            "h2-l04-v01",
+            "h2-l04-v02",
+            "h2-l04-v03",
+            "h2-l04-v04",
+            "h2-l04-v05",
+            "h2-l04-v06",
+            "h2-l04-v07",
+            "h2-l04-v08",
+            "h2-l04-v09"
+          ],
+          "write": [
+            "门|men2",
+            "进来|jin4 lai2"
+          ],
+          "drills": [
+            {
+              "s": "h2-l04-s01",
+              "gap": 1,
+              "wrong": [
+                "在|zai4",
+                "是|shi4"
+              ]
+            },
+            {
+              "s": "h2-l04-s09",
+              "gap": 4,
+              "wrong": [
+                "出门|chu1 men2",
+                "开|kai1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "门|men2",
+                "门口|men2 kou3"
+              ],
+              "grammar": [
+                "h2-g08"
+              ],
+              "sentences": [
+                "h2-l04-s01",
+                "h2-l04-s02",
+                "h2-l04-s03"
+              ],
+              "practice": [
+                "h2-l04-s04",
+                "h2-l04-s05",
+                "h2-l04-s06"
+              ],
+              "variants": [
+                "h2-l04-v01",
+                "h2-l04-v02",
+                "h2-l04-v03"
+              ]
+            },
+            {
+              "words": [
+                "出门|chu1 men2"
+              ],
+              "sentences": [
+                "h2-l04-s07",
+                "h2-l04-s08",
+                "h2-l04-s09"
+              ],
+              "practice": [
+                "h2-l04-s10",
+                "h2-l04-s11",
+                "h2-l04-s12"
+              ],
+              "variants": [
+                "h2-l04-v04",
+                "h2-l04-v05"
+              ]
+            },
+            {
+              "words": [
+                "进来|jin4 lai2",
+                "进去|jin4 qu4",
+                "出来|chu1 lai2",
+                "出去|chu1 qu4"
+              ],
+              "grammar": [
+                "h2-g09"
+              ],
+              "sentences": [
+                "h2-l04-s13",
+                "h2-l04-s14",
+                "h2-l04-s15"
+              ],
+              "practice": [
+                "h2-l04-s16",
+                "h2-l04-s17",
+                "h2-l04-s18"
+              ],
+              "variants": [
+                "h2-l04-v06",
+                "h2-l04-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l04-s19",
+                "h2-l04-s20"
+              ],
+              "practice": [
+                "h2-l04-s21",
+                "h2-l04-s22",
+                "h2-l04-s23",
+                "h2-l04-s24"
+              ],
+              "review": [
+                "h2-l03-s13",
+                "h2-l03-s05",
+                "h2-l02-s19"
+              ],
+              "variants": [
+                "h2-l04-v08",
+                "h2-l04-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-t01",
+          "title": "Test: Unterwegs in der Stadt",
+          "goal": "Du zeigst, dass du Wege beschreiben und sagen kannst, wo etwas ist und wie weit es ist.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h2-l01-s07",
+            "h2-l01-s09",
+            "h2-l01-s14",
+            "h2-l01-s19",
+            "h2-l01-s24",
+            "h2-l01-s27",
+            "h2-l02-s01",
+            "h2-l02-s03",
+            "h2-l02-s07",
+            "h2-l02-s14",
+            "h2-l02-s15",
+            "h2-l02-s20",
+            "h2-l03-s02",
+            "h2-l03-s03",
+            "h2-l03-s09",
+            "h2-l03-s14",
+            "h2-l03-s15",
+            "h2-l03-s20",
+            "h2-l04-s01",
+            "h2-l04-s02",
+            "h2-l04-s08",
+            "h2-l04-s13",
+            "h2-l04-s15",
+            "h2-l04-s16"
+          ],
+          "write": [
+            "地铁|di4 tie3",
+            "车站|che1 zhan4",
+            "近|jin4",
+            "远|yuan3",
+            "饭馆|fan4 guan3",
+            "走|zou3",
+            "路|lu4",
+            "左|zuo3",
+            "门|men2",
+            "进来|jin4 lai2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h2-l01-s07",
+                "h2-l01-s09",
+                "h2-l01-s14",
+                "h2-l01-s19",
+                "h2-l01-s24",
+                "h2-l01-s27",
+                "h2-l02-s01",
+                "h2-l02-s03"
+              ]
+            },
+            {
+              "review": [
+                "h2-l02-s07",
+                "h2-l02-s14",
+                "h2-l02-s15",
+                "h2-l02-s20",
+                "h2-l03-s02",
+                "h2-l03-s03",
+                "h2-l03-s09",
+                "h2-l03-s14"
+              ]
+            },
+            {
+              "review": [
+                "h2-l03-s15",
+                "h2-l03-s20",
+                "h2-l04-s01",
+                "h2-l04-s02",
+                "h2-l04-s08",
+                "h2-l04-s13",
+                "h2-l04-s15",
+                "h2-l04-s16"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        }
+      ]
+    }
+  ]
+}

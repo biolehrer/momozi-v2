@@ -1,0 +1,34 @@
+{
+  "level": 2,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-08"
+  },
+  "units": [
+    {
+      "unit": "h2-u01",
+      "hanzi": "路",
+      "pinyin": "lu4",
+      "meaning": "Weg, Straße",
+      "from": "路|lu4",
+      "can": [
+        {
+          "text": "sagen, ob etwas links, rechts, vorn oder daneben ist",
+          "sentence": "h2-l01-s09"
+        },
+        {
+          "text": "fragen und sagen, wie weit etwas entfernt ist",
+          "sentence": "h2-l02-s01"
+        },
+        {
+          "text": "einen Weg beschreiben",
+          "sentence": "h2-l03-s03"
+        },
+        {
+          "text": "Gäste hereinbitten",
+          "sentence": "h2-l04-s13"
+        }
+      ]
+    }
+  ]
+}
