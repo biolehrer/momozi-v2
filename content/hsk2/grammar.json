@@ -1654,6 +1654,268 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-g49",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 147, 148, 146, 80",
+      "title": "Ungefähr: 二十多个人, 三岁多, 十几个",
+      "summary": "多 nach einer Zahl heißt „über, gut“: 二十多个人 „über zwanzig Leute“. 几 heißt „einige“: 十几个 „gut zehn“.",
+      "explain": [
+        "Nach einer runden Zahl (十, 二十, 一百) steht 多 vor dem Zählwort: 二十多个人 über zwanzig Leute. 爷爷八十多岁了。 Opa ist über achtzig.",
+        "Endet die Zahl auf eins bis neun, steht 多 hinter dem Zählwort: 三岁多 gut drei Jahre alt, 五块多 gut fünf Yuan, 一个多小时 gut eine Stunde.",
+        "Im Aussagesatz heißt 几 „einige, ein paar“: 我有几个中国朋友。 Ich habe ein paar chinesische Freunde. Als Fragewort heißt es wie bisher „wie viele“: 你有几个中国朋友？ 十几个 sind mehr als zehn und weniger als zwanzig, 几百 einige hundert.",
+        "好多 heißt „sehr viele“: 奶奶做了好多菜。 Oma hat sehr viele Gerichte gekocht."
+      ],
+      "patterns": [
+        {
+          "form": "runde Zahl + 多 + Zählwort",
+          "de": "über …"
+        },
+        {
+          "form": "Zahl + Zählwort + 多",
+          "de": "gut …"
+        },
+        {
+          "form": "十几 / 几百 + Zählwort",
+          "de": "gut zehn / einige hundert"
+        },
+        {
+          "form": "好多 + Nomen",
+          "de": "sehr viele …"
+        }
+      ],
+      "examples": [
+        "h2-l21-s08",
+        "h2-l21-s09",
+        "h2-l21-s10",
+        "h2-l21-s11",
+        "h2-l21-s12"
+      ],
+      "pitfalls": [
+        "Bei runden Zahlen steht 多 vor dem Zählwort: 二十多个人, nicht 二十个多人."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g50",
+      "level": 2,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Das Frühlingsfest",
+      "summary": "Das Frühlingsfest, 春节 (chūn jié), ist das chinesische Neujahr nach dem Mondkalender. Das Fest feiern heißt 过年 (guò nián), wörtlich „das Jahr verbringen“.",
+      "explain": [
+        "2027 ist der Neujahrsabend am 5. Februar. Frei ist vom 5. bis zum 13. Februar, neun Tage am Stück; dafür wird an zwei Sonntagen gearbeitet.",
+        "Am Neujahrsabend isst die Familie zusammen. Fisch (鱼, yú) klingt wie 余 (yú) „Überfluss“. Darum isst man ihn an diesem Abend nicht ganz auf: 年年有余 (nián nián yǒu yú), jedes Jahr mehr als genug.",
+        "Kinder bekommen zum Fest Geld von den Erwachsenen, das 压岁钱 (yā suì qián). Den Brauch gab es schon zur Zeit der Han-Dynastie. Damals waren es eigens gemachte Münzen gegen böse Geister, kein Geld zum Bezahlen."
+      ],
+      "patterns": [
+        {
+          "form": "过年好！(guò nián hǎo)",
+          "de": "Frohes neues Jahr!"
+        },
+        {
+          "form": "春节 (chūn jié)",
+          "de": "Frühlingsfest, chinesisches Neujahr"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g51",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 116",
+      "title": "Ohne Verb beschreiben: 爷爷八十多岁",
+      "summary": "Bei Alter, Preis, Herkunft und Aussehen kann das Verb fehlen: 爷爷八十多岁 „Opa ist über achtzig“.",
+      "explain": [
+        "Vom Alter kennst du es: 我二十二岁。 Genauso beim Preis: 这件衣服两百多块。 Dieses Kleidungsstück kostet über zweihundert Yuan.",
+        "Auch beim Aussehen: Eigenschaft + Körperteil steht direkt nach der Person. 她女儿大眼睛。 Ihre Tochter hat große Augen.",
+        "Herkunft und Aussehen gehen auch nacheinander. 高个子 heißt „groß gewachsen“: 她丈夫北京人，高个子。 Ihr Mann ist aus Peking und groß gewachsen.",
+        "Verneint wird mit 不是: 他不是北京人。"
+      ],
+      "patterns": [
+        {
+          "form": "Person + Alter / Herkunft",
+          "de": "ist … alt / ist aus …"
+        },
+        {
+          "form": "Person + Eigenschaft + Körperteil",
+          "de": "hat …"
+        }
+      ],
+      "examples": [
+        "h2-l22-s09",
+        "h2-l22-s10",
+        "h2-l22-s11"
+      ],
+      "pitfalls": [
+        "Mit 不 braucht der Satz 是: 他不是北京人, nicht 他不北京人."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g52",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 79",
+      "title": "Ganz groß: 高高的, 小小的",
+      "summary": "Ein einsilbiges Adjektiv doppelt, mit 的 dahinter, malt ein lebendiges Bild: 高高的 „richtig groß“.",
+      "explain": [
+        "Die Verdopplung steht am Satzende mit 的: 他个子高高的。 Er ist richtig groß. 这条路长长的。 Diese Straße ist richtig lang.",
+        "Oder vor einem Nomen, auch mit 的: 我想买一个小小的包。 Ich möchte eine ganz kleine Tasche kaufen.",
+        "Davor steht kein 很, denn die Verdopplung verstärkt schon."
+      ],
+      "patterns": [
+        {
+          "form": "Adjektiv-Adjektiv + 的",
+          "de": "richtig, ganz …"
+        }
+      ],
+      "examples": [
+        "h2-l22-s20",
+        "h2-l22-s21",
+        "h2-l22-s22"
+      ],
+      "pitfalls": [
+        "Kein 很 vor der Verdopplung: 高高的, nicht 很高高的."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g53",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 102, 142",
+      "title": "Es bleibt so: 开着, 坐着",
+      "summary": "着 (zhe) direkt nach dem Verb sagt: Der Zustand dauert an. 电视开着 „Der Fernseher ist an“.",
+      "explain": [
+        "Nach 开 heißt es „ist offen, ist an“: 电视开着。 Der Fernseher ist an. 门怎么开着？ Warum steht die Tür offen?",
+        "Bei der Haltung: 爷爷坐着，奶奶站着。 Opa sitzt, Oma steht.",
+        "Bei der Kleidung: 她穿着新衣服。 Sie trägt neue Kleidung.",
+        "Als freundliche Aufforderung: 你坐着吧！ Bleib sitzen! 你拿着吧！ Nimm es ruhig!"
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 着",
+          "de": "ist (gerade) so: offen, sitzend, getragen"
+        }
+      ],
+      "examples": [
+        "h2-l23-s08",
+        "h2-l23-s09",
+        "h2-l23-s10"
+      ],
+      "pitfalls": [
+        "着 steht direkt nach dem Verb, vor dem Objekt: 穿着新衣服, nicht 穿新衣服着."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g54",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 130",
+      "title": "Dort steht …: 门上画着一条鱼",
+      "summary": "Zuerst der Ort, dann Verb + 着, dann was oder wer dort ist: 门上画着一条鱼 „Auf die Tür ist ein Fisch gemalt“.",
+      "explain": [
+        "Der Ort steht am Satzanfang, oft mit 上, 里, 上面, 外面: 门上画着一条鱼。 Auf die Tür ist ein Fisch gemalt.",
+        "Das Verb sagt, wie etwas dort ist: 写着 geschrieben, 画着 gemalt, 站着 stehend, 坐着 sitzend. 本子上写着他的名字。 Auf dem Heft steht sein Name.",
+        "Was dort ist, steht am Ende, oft mit Zahl: 外面站着好多人。 Draußen stehen sehr viele Leute."
+      ],
+      "patterns": [
+        {
+          "form": "Ort + Verb + 着 + (Zahl) + Nomen",
+          "de": "dort ist … (gemalt, geschrieben, stehend)"
+        }
+      ],
+      "examples": [
+        "h2-l23-s21",
+        "h2-l23-s22",
+        "h2-l23-s23"
+      ],
+      "pitfalls": [
+        "Der Ort steht vorn ohne 在: 门上画着一条鱼, nicht 在门上画着一条鱼."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g55",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 143, 102",
+      "title": "Dabei: 正看着电视呢, 笑着说",
+      "summary": "着 sagt auch, dass eine Handlung gerade läuft, oft mit 正 … 呢. Und Verb + 着 vor einem zweiten Verb sagt, wie man das zweite tut.",
+      "explain": [
+        "正 + Verb + 着 + 呢: Es läuft gerade. 奶奶正做着鱼呢。 Oma bereitet gerade den Fisch zu.",
+        "Verb + 着 + Verb: Die erste Handlung läuft nebenher. 爷爷坐着看电视。 Opa sitzt und sieht fern. 他们笑着说再见。 Sie verabschieden sich lachend.",
+        "Zwei Handlungen laufen nebeneinander: 他们吃着饭，说着话 (tā men chī zhe fàn shuō zhe huà). Sie essen und reden dabei."
+      ],
+      "patterns": [
+        {
+          "form": "正 + Verb + 着 + Objekt + 呢",
+          "de": "ist gerade dabei …"
+        },
+        {
+          "form": "Verb 1 + 着 + Verb 2",
+          "de": "Verb 2 tun, dabei Verb 1"
+        }
+      ],
+      "examples": [
+        "h2-l24-s07",
+        "h2-l24-s08",
+        "h2-l24-s09"
+      ],
+      "pitfalls": [
+        "着 steht beim ersten Verb: 笑着说, nicht 笑说着."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-g56",
+      "level": 2,
+      "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 100, 79",
+      "title": "Wie man es tut: 慢慢地, 高高兴兴地 (gāo gāo xìng xìng de)",
+      "summary": "地 (de) steht zwischen einer Beschreibung und dem Verb und sagt, wie man etwas tut: 慢慢地吃 „langsam essen“.",
+      "explain": [
+        "Vor 地 steht oft ein Adjektiv mit 很 oder eine Verdopplung: 很快地, 慢慢地. 你慢慢地说，我听着呢。 Sprich langsam, ich höre zu.",
+        "Zweisilbige Adjektive verdoppelt man Silbe für Silbe: 高兴 → 高高兴兴 (gāo gāo xìng xìng). 我们高高兴兴地过年。 Wir feiern fröhlich Neujahr.",
+        "地 und 得 klingen beide „de“: 地 steht vor dem Verb und sagt, wie man es tut. 得 steht nach dem Verb und bewertet: 他说得很快。"
+      ],
+      "patterns": [
+        {
+          "form": "Adjektiv / Verdopplung + 地 + Verb",
+          "de": "auf diese Weise …"
+        }
+      ],
+      "examples": [
+        "h2-l24-s17",
+        "h2-l24-s18",
+        "h2-l24-s19"
+      ],
+      "pitfalls": [
+        "地 vor dem Verb, 得 danach: 很快地吃完了, aber 吃得很快."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }

@@ -10288,6 +10288,1917 @@
       "spoken": "ta1/kao3/de5/hen2/hao3 .",
       "de": "Sie hat in der Prüfung gut abgeschnitten.",
       "of": "h2-l20-s19"
+    },
+    {
+      "id": "h2-l21-s01",
+      "zh": "我们去爷爷奶奶家过年。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "爷爷|ye2 ye5",
+        "奶奶|nai3 nai5",
+        "家|jia1",
+        "过年|guo4 nian2"
+      ],
+      "spoken": "wo3 men5/qu4/ye2 ye5/nai3 nai5/jia1/guo4 nian2 .",
+      "de": "Wir feiern Neujahr bei Opa und Oma.",
+      "lit": "Wir gehen zu Opa und Oma nach Hause und feiern Neujahr."
+    },
+    {
+      "id": "h2-l21-s02",
+      "zh": "你们怎么过年？",
+      "words": [
+        "你们|ni3 men5",
+        "怎么|zen3 me5",
+        "过年|guo4 nian2"
+      ],
+      "spoken": "ni3 men5/zen3 me5/guo4 nian2 ?",
+      "de": "Wie feiert ihr Neujahr?"
+    },
+    {
+      "id": "h2-l21-s03",
+      "zh": "爷爷，奶奶，过年好！",
+      "words": [
+        "爷爷|ye2 ye5",
+        "奶奶|nai3 nai5",
+        "过年|guo4 nian2",
+        "好|hao3"
+      ],
+      "spoken": "ye2 ye5 , nai3 nai5 , guo4 nian2/hao3 !",
+      "de": "Opa, Oma, frohes neues Jahr!"
+    },
+    {
+      "id": "h2-l21-s04",
+      "zh": "奶奶在家等我们。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "在|zai4",
+        "家|jia1",
+        "等|deng3",
+        "我们|wo3 men5"
+      ],
+      "spoken": "nai3 nai5/zai4/jia1/deng2/wo3 men5 .",
+      "de": "Oma wartet zu Hause auf uns."
+    },
+    {
+      "id": "h2-l21-s05",
+      "zh": "我爷爷奶奶住在北京。",
+      "words": [
+        "我|wo3",
+        "爷爷|ye2 ye5",
+        "奶奶|nai3 nai5",
+        "住|zhu4",
+        "在|zai4",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "wo3/ye2 ye5/nai3 nai5/zhu4/zai4/bei3 jing1 .",
+      "de": "Meine Großeltern wohnen in Peking.",
+      "lit": "Mein Opa und meine Oma wohnen in Peking."
+    },
+    {
+      "id": "h2-l21-s06",
+      "zh": "今年你在哪儿过年？",
+      "words": [
+        "今年|jin1 nian2",
+        "你|ni3",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "过年|guo4 nian2"
+      ],
+      "spoken": "jin1 nian2/ni3/zai4/na3 r5/guo4 nian2 ?",
+      "de": "Wo feierst du dieses Jahr Neujahr?",
+      "alt": [
+        "你今年在哪儿过年？"
+      ]
+    },
+    {
+      "id": "h2-l21-s07",
+      "zh": "过年的时候，大家都回家。",
+      "words": [
+        "过年|guo4 nian2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "回|hui2",
+        "家|jia1"
+      ],
+      "spoken": "guo4 nian2/de5/shi2 hou5 , da4 jia1/dou1/hui2/jia1 .",
+      "de": "Zu Neujahr fahren alle nach Hause."
+    },
+    {
+      "id": "h2-l21-v01",
+      "zh": "我们去奶奶家过年。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "奶奶|nai3 nai5",
+        "家|jia1",
+        "过年|guo4 nian2"
+      ],
+      "spoken": "wo3 men5/qu4/nai3 nai5/jia1/guo4 nian2 .",
+      "de": "Wir feiern Neujahr bei Oma.",
+      "of": "h2-l21-s01"
+    },
+    {
+      "id": "h2-l21-v02",
+      "zh": "爷爷在家等我们。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "在|zai4",
+        "家|jia1",
+        "等|deng3",
+        "我们|wo3 men5"
+      ],
+      "spoken": "ye2 ye5/zai4/jia1/deng2/wo3 men5 .",
+      "de": "Opa wartet zu Hause auf uns.",
+      "of": "h2-l21-s04"
+    },
+    {
+      "id": "h2-l21-s08",
+      "zh": "过年的时候，二十多个人在爷爷家吃饭。",
+      "words": [
+        "过年|guo4 nian2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "二|er4",
+        "十|shi2",
+        "多|duo1",
+        "个|ge4",
+        "人|ren2",
+        "在|zai4",
+        "爷爷|ye2 ye5",
+        "家|jia1",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "guo4 nian2/de5/shi2 hou5 , er4/shi2/duo1/ge5/ren2/zai4/ye2 ye5/jia1/chi1/fan4 .",
+      "de": "Zu Neujahr essen über zwanzig Leute bei Opa."
+    },
+    {
+      "id": "h2-l21-s09",
+      "zh": "爷爷八十多岁了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "八|ba1",
+        "十|shi2",
+        "多|duo1",
+        "岁|sui4",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/ba1/shi2/duo1/sui4/le5 .",
+      "de": "Opa ist über achtzig."
+    },
+    {
+      "id": "h2-l21-s10",
+      "zh": "那个男孩儿三岁多。",
+      "words": [
+        "那个|na4 ge5",
+        "男孩儿|nan2 hai2 r5",
+        "三|san1",
+        "岁|sui4",
+        "多|duo1"
+      ],
+      "spoken": "na4 ge5/nan2 hai2 r5/san1/sui4/duo1 .",
+      "de": "Der Junge da ist gut drei Jahre alt."
+    },
+    {
+      "id": "h2-l21-s11",
+      "zh": "奶奶做了好多菜。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "做|zuo4",
+        "了|le5",
+        "好|hao3",
+        "多|duo1",
+        "菜|cai4"
+      ],
+      "spoken": "nai3 nai5/zuo4/le5/hao3/duo1/cai4 .",
+      "de": "Oma hat sehr viele Gerichte gekocht."
+    },
+    {
+      "id": "h2-l21-s12",
+      "zh": "这儿有十几个小孩儿。",
+      "words": [
+        "这儿|zhe4 r5",
+        "有|you3",
+        "十|shi2",
+        "几|ji3",
+        "个|ge4",
+        "小孩儿|xiao3 hai2 r5"
+      ],
+      "spoken": "zhe4 r5/you3/shi2/ji3/ge5/xiao3 hai2 r5 .",
+      "de": "Hier sind gut zehn Kinder.",
+      "lit": "Hier gibt es zehn und einige Kinder."
+    },
+    {
+      "id": "h2-l21-s13",
+      "zh": "那个女孩儿是谁的女儿？",
+      "words": [
+        "那个|na4 ge5",
+        "女孩儿|nv3 hai2 r5",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5",
+        "女儿|nv3 er2"
+      ],
+      "spoken": "na4 ge5/nv3 hai2 r5/shi4/shei2/de5/nv3 er2 ?",
+      "de": "Wessen Tochter ist das Mädchen da?"
+    },
+    {
+      "id": "h2-l21-s14",
+      "zh": "那两个男孩儿在看电视。",
+      "words": [
+        "那|na4",
+        "两|liang3",
+        "个|ge4",
+        "男孩儿|nan2 hai2 r5",
+        "在|zai4",
+        "看|kan4",
+        "电视|dian4 shi4"
+      ],
+      "spoken": "na4/liang3/ge5/nan2 hai2 r5/zai4/kan4/dian4 shi4 .",
+      "de": "Die zwei Jungen da sehen fern."
+    },
+    {
+      "id": "h2-l21-s15",
+      "zh": "这个包一百多块。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "包|bao1",
+        "一|yi1",
+        "百|bai3",
+        "多|duo1",
+        "块|kuai4"
+      ],
+      "spoken": "zhe4/ge5/bao1/yi4/bai3/duo1/kuai4 .",
+      "de": "Diese Tasche kostet über hundert Yuan."
+    },
+    {
+      "id": "h2-l21-s16",
+      "zh": "过年的时候，小孩儿最高兴。",
+      "words": [
+        "过年|guo4 nian2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "小孩儿|xiao3 hai2 r5",
+        "最|zui4",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "guo4 nian2/de5/shi2 hou5 , xiao3 hai2 r5/zui4/gao1 xing4 .",
+      "de": "Zu Neujahr freuen sich die Kinder am meisten."
+    },
+    {
+      "id": "h2-l21-s17",
+      "zh": "坐车要一个多小时。",
+      "words": [
+        "坐|zuo4",
+        "车|che1",
+        "要|yao4",
+        "一|yi1",
+        "个|ge4",
+        "多|duo1",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "zuo4/che1/yao4/yi2/ge5/duo1/xiao3 shi2 .",
+      "de": "Mit dem Auto dauert es über eine Stunde."
+    },
+    {
+      "id": "h2-l21-s18",
+      "zh": "爷爷奶奶身体都很好。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "奶奶|nai3 nai5",
+        "身体|shen1 ti3",
+        "都|dou1",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "ye2 ye5/nai3 nai5/shen1 ti3/dou1/hen2/hao3 .",
+      "de": "Opa und Oma sind beide gesund."
+    },
+    {
+      "id": "h2-l21-s19",
+      "zh": "我有几个中国朋友。",
+      "words": [
+        "我|wo3",
+        "有|you3",
+        "几|ji3",
+        "个|ge4",
+        "中国|zhong1 guo2",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "wo2/you2/ji3/ge5/zhong1 guo2/peng2 you5 .",
+      "de": "Ich habe ein paar chinesische Freunde."
+    },
+    {
+      "id": "h2-l21-v03",
+      "zh": "奶奶七十多岁了。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "七|qi1",
+        "十|shi2",
+        "多|duo1",
+        "岁|sui4",
+        "了|le5"
+      ],
+      "spoken": "nai3 nai5/qi1/shi2/duo1/sui4/le5 .",
+      "de": "Oma ist über siebzig.",
+      "of": "h2-l21-s09"
+    },
+    {
+      "id": "h2-l21-v04",
+      "zh": "那个女孩儿五岁多。",
+      "words": [
+        "那个|na4 ge5",
+        "女孩儿|nv3 hai2 r5",
+        "五|wu3",
+        "岁|sui4",
+        "多|duo1"
+      ],
+      "spoken": "na4 ge5/nv3 hai2 r5/wu3/sui4/duo1 .",
+      "de": "Das Mädchen da ist gut fünf Jahre alt.",
+      "of": "h2-l21-s10"
+    },
+    {
+      "id": "h2-l21-v05",
+      "zh": "过年的时候，爷爷奶奶最高兴。",
+      "words": [
+        "过年|guo4 nian2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "爷爷|ye2 ye5",
+        "奶奶|nai3 nai5",
+        "最|zui4",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "guo4 nian2/de5/shi2 hou5 , ye2 ye5/nai3 nai5/zui4/gao1 xing4 .",
+      "de": "Zu Neujahr freuen sich Opa und Oma am meisten.",
+      "of": "h2-l21-s16"
+    },
+    {
+      "id": "h2-l21-s20",
+      "zh": "很多中国人过年的时候回家。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "中国|zhong1 guo2",
+        "人|ren2",
+        "过年|guo4 nian2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "回|hui2",
+        "家|jia1"
+      ],
+      "spoken": "hen3/duo1/zhong1 guo2/ren2/guo4 nian2/de5/shi2 hou5/hui2/jia1 .",
+      "de": "Viele Chinesen fahren zu Neujahr nach Hause."
+    },
+    {
+      "id": "h2-l21-s21",
+      "zh": "奶奶做了一条鱼。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "做|zuo4",
+        "了|le5",
+        "一|yi1",
+        "条|tiao2",
+        "鱼|yu2"
+      ],
+      "spoken": "nai3 nai5/zuo4/le5/yi4/tiao2/yu2 .",
+      "de": "Oma hat einen Fisch gekocht."
+    },
+    {
+      "id": "h2-l21-s22",
+      "zh": "鱼别吃完！",
+      "words": [
+        "鱼|yu2",
+        "别|bie2",
+        "吃|chi1",
+        "完|wan2"
+      ],
+      "spoken": "yu2/bie2/chi1/wan2 !",
+      "de": "Iss den Fisch nicht ganz auf!"
+    },
+    {
+      "id": "h2-l21-s23",
+      "zh": "我很喜欢吃鱼。",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "鱼|yu2"
+      ],
+      "spoken": "wo2/hen2/xi3 huan5/chi1/yu2 .",
+      "de": "Ich esse sehr gern Fisch."
+    },
+    {
+      "id": "h2-l21-s24",
+      "zh": "过年的时候，爷爷奶奶给小孩儿钱。",
+      "words": [
+        "过年|guo4 nian2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "爷爷|ye2 ye5",
+        "奶奶|nai3 nai5",
+        "给|gei3",
+        "小孩儿|xiao3 hai2 r5",
+        "钱|qian2"
+      ],
+      "spoken": "guo4 nian2/de5/shi2 hou5 , ye2 ye5/nai3 nai5/gei2/xiao3 hai2 r5/qian2 .",
+      "de": "Zu Neujahr geben Opa und Oma den Kindern Geld."
+    },
+    {
+      "id": "h2-l21-v06",
+      "zh": "爷爷买了一条鱼。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "条|tiao2",
+        "鱼|yu2"
+      ],
+      "spoken": "ye2 ye5/mai3/le5/yi4/tiao2/yu2 .",
+      "de": "Opa hat einen Fisch gekauft.",
+      "of": "h2-l21-s21"
+    },
+    {
+      "id": "h2-l22-s01",
+      "zh": "这是我爸爸的姐姐和她丈夫。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "爸爸|ba4 ba5",
+        "的|de5",
+        "姐姐|jie3 jie5",
+        "和|he2",
+        "她|ta1",
+        "丈夫|zhang4 fu5"
+      ],
+      "spoken": "zhe4/shi4/wo3/ba4 ba5/de5/jie3 jie5/he2/ta1/zhang4 fu5 .",
+      "de": "Das sind die ältere Schwester meines Vaters und ihr Mann."
+    },
+    {
+      "id": "h2-l22-s02",
+      "zh": "他妻子是老师。",
+      "words": [
+        "他|ta1",
+        "妻子|qi1 zi5",
+        "是|shi4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "ta1/qi1 zi5/shi4/lao3 shi1 .",
+      "de": "Seine Frau ist Lehrerin."
+    },
+    {
+      "id": "h2-l22-s03",
+      "zh": "你丈夫做什么工作？",
+      "words": [
+        "你|ni3",
+        "丈夫|zhang4 fu5",
+        "做|zuo4",
+        "什么|shen2 me5",
+        "工作|gong1 zuo4"
+      ],
+      "spoken": "ni3/zhang4 fu5/zuo4/shen2 me5/gong1 zuo4 ?",
+      "de": "Was macht dein Mann beruflich?"
+    },
+    {
+      "id": "h2-l22-s04",
+      "zh": "她丈夫是医生。",
+      "words": [
+        "她|ta1",
+        "丈夫|zhang4 fu5",
+        "是|shi4",
+        "医生|yi1 sheng1"
+      ],
+      "spoken": "ta1/zhang4 fu5/shi4/yi1 sheng1 .",
+      "de": "Ihr Mann ist Arzt."
+    },
+    {
+      "id": "h2-l22-s05",
+      "zh": "她丈夫很忙。",
+      "words": [
+        "她|ta1",
+        "丈夫|zhang4 fu5",
+        "很|hen3",
+        "忙|mang2"
+      ],
+      "spoken": "ta1/zhang4 fu5/hen3/mang2 .",
+      "de": "Ihr Mann hat viel zu tun."
+    },
+    {
+      "id": "h2-l22-s06",
+      "zh": "你妻子也来了吗？",
+      "words": [
+        "你|ni3",
+        "妻子|qi1 zi5",
+        "也|ye3",
+        "来|lai2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/qi1 zi5/ye3/lai2/le5/ma5 ?",
+      "de": "Ist deine Frau auch gekommen?"
+    },
+    {
+      "id": "h2-l22-s07",
+      "zh": "他和妻子都在北京工作。",
+      "words": [
+        "他|ta1",
+        "和|he2",
+        "妻子|qi1 zi5",
+        "都|dou1",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "工作|gong1 zuo4"
+      ],
+      "spoken": "ta1/he2/qi1 zi5/dou1/zai4/bei3 jing1/gong1 zuo4 .",
+      "de": "Er und seine Frau arbeiten beide in Peking."
+    },
+    {
+      "id": "h2-l22-v01",
+      "zh": "她丈夫是老师。",
+      "words": [
+        "她|ta1",
+        "丈夫|zhang4 fu5",
+        "是|shi4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "ta1/zhang4 fu5/shi4/lao3 shi1 .",
+      "de": "Ihr Mann ist Lehrer.",
+      "of": "h2-l22-s02"
+    },
+    {
+      "id": "h2-l22-v02",
+      "zh": "你妻子做什么工作？",
+      "words": [
+        "你|ni3",
+        "妻子|qi1 zi5",
+        "做|zuo4",
+        "什么|shen2 me5",
+        "工作|gong1 zuo4"
+      ],
+      "spoken": "ni3/qi1 zi5/zuo4/shen2 me5/gong1 zuo4 ?",
+      "de": "Was macht deine Frau beruflich?",
+      "of": "h2-l22-s03"
+    },
+    {
+      "id": "h2-l22-s08",
+      "zh": "他个子很高。",
+      "words": [
+        "他|ta1",
+        "个子|ge4 zi5",
+        "很|hen3",
+        "高|gao1"
+      ],
+      "spoken": "ta1/ge4 zi5/hen3/gao1 .",
+      "de": "Er ist sehr groß.",
+      "lit": "Seine Statur ist sehr hoch."
+    },
+    {
+      "id": "h2-l22-s09",
+      "zh": "她丈夫北京人，高个子。",
+      "words": [
+        "她|ta1",
+        "丈夫|zhang4 fu5",
+        "北京|bei3 jing1",
+        "人|ren2",
+        "高|gao1",
+        "个子|ge4 zi5"
+      ],
+      "spoken": "ta1/zhang4 fu5/bei3 jing1/ren2 , gao1/ge4 zi5 .",
+      "de": "Ihr Mann ist aus Peking und groß gewachsen."
+    },
+    {
+      "id": "h2-l22-s10",
+      "zh": "她女儿大眼睛。",
+      "words": [
+        "她|ta1",
+        "女儿|nv3 er2",
+        "大|da4",
+        "眼睛|yan3 jing5"
+      ],
+      "spoken": "ta1/nv3 er2/da4/yan3 jing5 .",
+      "de": "Ihre Tochter hat große Augen."
+    },
+    {
+      "id": "h2-l22-s11",
+      "zh": "这件衣服两百多块。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "衣服|yi1 fu5",
+        "两|liang3",
+        "百|bai3",
+        "多|duo1",
+        "块|kuai4"
+      ],
+      "spoken": "zhe4/jian4/yi1 fu5/liang2/bai3/duo1/kuai4 .",
+      "de": "Dieses Kleidungsstück kostet über zweihundert Yuan."
+    },
+    {
+      "id": "h2-l22-s12",
+      "zh": "你个子真高！",
+      "words": [
+        "你|ni3",
+        "个子|ge4 zi5",
+        "真|zhen1",
+        "高|gao1"
+      ],
+      "spoken": "ni3/ge4 zi5/zhen1/gao1 !",
+      "de": "Du bist wirklich groß!"
+    },
+    {
+      "id": "h2-l22-s13",
+      "zh": "我个子不高。",
+      "words": [
+        "我|wo3",
+        "个子|ge4 zi5",
+        "不|bu4",
+        "高|gao1"
+      ],
+      "spoken": "wo3/ge4 zi5/bu4/gao1 .",
+      "de": "Ich bin nicht groß."
+    },
+    {
+      "id": "h2-l22-s14",
+      "zh": "他不是北京人。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "是|shi4",
+        "北京|bei3 jing1",
+        "人|ren2"
+      ],
+      "spoken": "ta1/bu2/shi4/bei3 jing1/ren2 .",
+      "de": "Er ist nicht aus Peking."
+    },
+    {
+      "id": "h2-l22-v03",
+      "zh": "她个子很高。",
+      "words": [
+        "她|ta1",
+        "个子|ge4 zi5",
+        "很|hen3",
+        "高|gao1"
+      ],
+      "spoken": "ta1/ge4 zi5/hen3/gao1 .",
+      "de": "Sie ist sehr groß.",
+      "lit": "Ihre Statur ist sehr hoch.",
+      "of": "h2-l22-s08"
+    },
+    {
+      "id": "h2-l22-v04",
+      "zh": "他儿子大眼睛。",
+      "words": [
+        "他|ta1",
+        "儿子|er2 zi5",
+        "大|da4",
+        "眼睛|yan3 jing5"
+      ],
+      "spoken": "ta1/er2 zi5/da4/yan3 jing5 .",
+      "de": "Sein Sohn hat große Augen.",
+      "of": "h2-l22-s10"
+    },
+    {
+      "id": "h2-l22-s15",
+      "zh": "欣怡，那个女孩儿是谁？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "那个|na4 ge5",
+        "女孩儿|nv3 hai2 r5",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "xin1 yi2 , na4 ge5/nv3 hai2 r5/shi4/shei2 ?",
+      "de": "Xinyi, wer ist das Mädchen da?"
+    },
+    {
+      "id": "h2-l22-s16",
+      "zh": "她是我爸爸姐姐的女儿，今年十八岁。",
+      "words": [
+        "她|ta1",
+        "是|shi4",
+        "我|wo3",
+        "爸爸|ba4 ba5",
+        "姐姐|jie3 jie5",
+        "的|de5",
+        "女儿|nv3 er2",
+        "今年|jin1 nian2",
+        "十|shi2",
+        "八|ba1",
+        "岁|sui4"
+      ],
+      "spoken": "ta1/shi4/wo3/ba4 ba5/jie3 jie5/de5/nv3 er2 , jin1 nian2/shi2/ba1/sui4 .",
+      "de": "Sie ist die Tochter der älteren Schwester meines Vaters und dieses Jahr achtzehn."
+    },
+    {
+      "id": "h2-l22-s17",
+      "zh": "她丈夫个子很高，她个子不高。",
+      "words": [
+        "她|ta1",
+        "丈夫|zhang4 fu5",
+        "个子|ge4 zi5",
+        "很|hen3",
+        "高|gao1",
+        "她|ta1",
+        "个子|ge4 zi5",
+        "不|bu4",
+        "高|gao1"
+      ],
+      "spoken": "ta1/zhang4 fu5/ge4 zi5/hen3/gao1 , ta1/ge4 zi5/bu4/gao1 .",
+      "de": "Ihr Mann ist sehr groß, sie ist nicht groß."
+    },
+    {
+      "id": "h2-l22-s18",
+      "zh": "他妻子二十多岁。",
+      "words": [
+        "他|ta1",
+        "妻子|qi1 zi5",
+        "二|er4",
+        "十|shi2",
+        "多|duo1",
+        "岁|sui4"
+      ],
+      "spoken": "ta1/qi1 zi5/er4/shi2/duo1/sui4 .",
+      "de": "Seine Frau ist über zwanzig."
+    },
+    {
+      "id": "h2-l22-v05",
+      "zh": "他是我爸爸姐姐的儿子，今年十六岁。",
+      "words": [
+        "他|ta1",
+        "是|shi4",
+        "我|wo3",
+        "爸爸|ba4 ba5",
+        "姐姐|jie3 jie5",
+        "的|de5",
+        "儿子|er2 zi5",
+        "今年|jin1 nian2",
+        "十|shi2",
+        "六|liu4",
+        "岁|sui4"
+      ],
+      "spoken": "ta1/shi4/wo3/ba4 ba5/jie3 jie5/de5/er2 zi5 , jin1 nian2/shi2/liu4/sui4 .",
+      "de": "Er ist der Sohn der älteren Schwester meines Vaters und dieses Jahr sechzehn.",
+      "of": "h2-l22-s16"
+    },
+    {
+      "id": "h2-l22-s19",
+      "zh": "你笑什么？",
+      "words": [
+        "你|ni3",
+        "笑|xiao4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/xiao4/shen2 me5 ?",
+      "de": "Worüber lachst du?",
+      "lit": "Was lachst du?"
+    },
+    {
+      "id": "h2-l22-s20",
+      "zh": "他个子高高的。",
+      "words": [
+        "他|ta1",
+        "个子|ge4 zi5",
+        "高高|gao1 gao1",
+        "的|de5"
+      ],
+      "spoken": "ta1/ge4 zi5/gao1 gao1/de5 .",
+      "de": "Er ist richtig groß."
+    },
+    {
+      "id": "h2-l22-s21",
+      "zh": "我想买一个小小的包。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "买|mai3",
+        "一|yi1",
+        "个|ge4",
+        "小小|xiao3 xiao3",
+        "的|de5",
+        "包|bao1"
+      ],
+      "spoken": "wo2/xiang2/mai3/yi2/ge5/xiao2 xiao3/de5/bao1 .",
+      "de": "Ich möchte eine ganz kleine Tasche kaufen."
+    },
+    {
+      "id": "h2-l22-s22",
+      "zh": "这条路长长的。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "路|lu4",
+        "长长|chang2 chang2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/tiao2/lu4/chang2 chang2/de5 .",
+      "de": "Diese Straße ist richtig lang."
+    },
+    {
+      "id": "h2-l22-s23",
+      "zh": "那个男孩儿很爱笑。",
+      "words": [
+        "那个|na4 ge5",
+        "男孩儿|nan2 hai2 r5",
+        "很|hen3",
+        "爱|ai4",
+        "笑|xiao4"
+      ],
+      "spoken": "na4 ge5/nan2 hai2 r5/hen3/ai4/xiao4 .",
+      "de": "Der Junge da lacht gern."
+    },
+    {
+      "id": "h2-l22-s24",
+      "zh": "爷爷笑了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "笑|xiao4",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/xiao4/le5 .",
+      "de": "Opa hat gelacht."
+    },
+    {
+      "id": "h2-l22-v06",
+      "zh": "她个子高高的。",
+      "words": [
+        "她|ta1",
+        "个子|ge4 zi5",
+        "高高|gao1 gao1",
+        "的|de5"
+      ],
+      "spoken": "ta1/ge4 zi5/gao1 gao1/de5 .",
+      "de": "Sie ist richtig groß.",
+      "of": "h2-l22-s20"
+    },
+    {
+      "id": "h2-l22-v07",
+      "zh": "你们笑什么？",
+      "words": [
+        "你们|ni3 men5",
+        "笑|xiao4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3 men5/xiao4/shen2 me5 ?",
+      "de": "Worüber lacht ihr?",
+      "lit": "Was lacht ihr?",
+      "of": "h2-l22-s19"
+    },
+    {
+      "id": "h2-l22-s25",
+      "zh": "那个高高的男孩儿是谁？",
+      "words": [
+        "那个|na4 ge5",
+        "高高|gao1 gao1",
+        "的|de5",
+        "男孩儿|nan2 hai2 r5",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "na4 ge5/gao1 gao1/de5/nan2 hai2 r5/shi4/shei2 ?",
+      "de": "Wer ist der große Junge da?"
+    },
+    {
+      "id": "h2-l22-s26",
+      "zh": "她丈夫爱笑，她不爱笑。",
+      "words": [
+        "她|ta1",
+        "丈夫|zhang4 fu5",
+        "爱|ai4",
+        "笑|xiao4",
+        "她|ta1",
+        "不|bu4",
+        "爱|ai4",
+        "笑|xiao4"
+      ],
+      "spoken": "ta1/zhang4 fu5/ai4/xiao4 , ta1/bu2/ai4/xiao4 .",
+      "de": "Ihr Mann lacht gern, sie nicht.",
+      "lit": "Ihr Mann lacht gern, sie lacht nicht gern."
+    },
+    {
+      "id": "h2-l22-s27",
+      "zh": "她女儿个子小小的。",
+      "words": [
+        "她|ta1",
+        "女儿|nv3 er2",
+        "个子|ge4 zi5",
+        "小小|xiao3 xiao3",
+        "的|de5"
+      ],
+      "spoken": "ta1/nv3 er2/ge4 zi5/xiao2 xiao3/de5 .",
+      "de": "Ihre Tochter ist ganz klein."
+    },
+    {
+      "id": "h2-l22-s28",
+      "zh": "你爷爷个子真高！",
+      "words": [
+        "你|ni3",
+        "爷爷|ye2 ye5",
+        "个子|ge4 zi5",
+        "真|zhen1",
+        "高|gao1"
+      ],
+      "spoken": "ni3/ye2 ye5/ge4 zi5/zhen1/gao1 !",
+      "de": "Dein Opa ist wirklich groß!"
+    },
+    {
+      "id": "h2-l22-v08",
+      "zh": "她爱笑，她丈夫不爱笑。",
+      "words": [
+        "她|ta1",
+        "爱|ai4",
+        "笑|xiao4",
+        "她|ta1",
+        "丈夫|zhang4 fu5",
+        "不|bu4",
+        "爱|ai4",
+        "笑|xiao4"
+      ],
+      "spoken": "ta1/ai4/xiao4 , ta1/zhang4 fu5/bu2/ai4/xiao4 .",
+      "de": "Sie lacht gern, ihr Mann nicht.",
+      "lit": "Sie lacht gern, ihr Mann lacht nicht gern.",
+      "of": "h2-l22-s26"
+    },
+    {
+      "id": "h2-l23-s01",
+      "zh": "外面很冷，快进来吧！",
+      "words": [
+        "外面|wai4 mian4",
+        "很|hen3",
+        "冷|leng3",
+        "快|kuai4",
+        "进来|jin4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "wai4 mian5/hen2/leng3 , kuai4/jin4 lai5/ba5 !",
+      "de": "Draußen ist es kalt, komm schnell rein!"
+    },
+    {
+      "id": "h2-l23-s02",
+      "zh": "里面有很多人。",
+      "words": [
+        "里面|li3 mian4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2"
+      ],
+      "spoken": "li3 mian5/you2/hen3/duo1/ren2 .",
+      "de": "Drinnen sind viele Leute."
+    },
+    {
+      "id": "h2-l23-s03",
+      "zh": "我的手机在桌子上面吗？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "上面|shang4 mian4",
+        "吗|ma5"
+      ],
+      "spoken": "wo3/de5/shou3 ji1/zai4/zhuo1 zi5/shang4 mian5/ma5 ?",
+      "de": "Ist mein Handy auf dem Tisch?"
+    },
+    {
+      "id": "h2-l23-s04",
+      "zh": "小狗在桌子下面。",
+      "words": [
+        "小|xiao3",
+        "狗|gou3",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "下面|xia4 mian4"
+      ],
+      "spoken": "xiao2/gou3/zai4/zhuo1 zi5/xia4 mian5 .",
+      "de": "Der kleine Hund ist unter dem Tisch."
+    },
+    {
+      "id": "h2-l23-s05",
+      "zh": "爷爷在外面。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "在|zai4",
+        "外面|wai4 mian4"
+      ],
+      "spoken": "ye2 ye5/zai4/wai4 mian5 .",
+      "de": "Opa ist draußen."
+    },
+    {
+      "id": "h2-l23-s06",
+      "zh": "我们去里面吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "里面|li3 mian4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/li3 mian5/ba5 .",
+      "de": "Lass uns reingehen."
+    },
+    {
+      "id": "h2-l23-s07",
+      "zh": "你的书包里面有什么？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "书包|shu1 bao1",
+        "里面|li3 mian4",
+        "有|you3",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/de5/shu1 bao1/li3 mian5/you3/shen2 me5 ?",
+      "de": "Was hast du in deiner Schultasche?"
+    },
+    {
+      "id": "h2-l23-v01",
+      "zh": "外面有很多小孩儿。",
+      "words": [
+        "外面|wai4 mian4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "小孩儿|xiao3 hai2 r5"
+      ],
+      "spoken": "wai4 mian5/you2/hen3/duo1/xiao3 hai2 r5 .",
+      "de": "Draußen sind viele Kinder.",
+      "of": "h2-l23-s02"
+    },
+    {
+      "id": "h2-l23-v02",
+      "zh": "小猫在桌子下面。",
+      "words": [
+        "小|xiao3",
+        "猫|mao1",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "下面|xia4 mian4"
+      ],
+      "spoken": "xiao3/mao1/zai4/zhuo1 zi5/xia4 mian5 .",
+      "de": "Die kleine Katze ist unter dem Tisch.",
+      "of": "h2-l23-s04"
+    },
+    {
+      "id": "h2-l23-s08",
+      "zh": "电视开着。",
+      "words": [
+        "电视|dian4 shi4",
+        "开|kai1",
+        "着|zhe5"
+      ],
+      "spoken": "dian4 shi4/kai1/zhe5 .",
+      "de": "Der Fernseher ist an."
+    },
+    {
+      "id": "h2-l23-s09",
+      "zh": "爷爷坐着，奶奶站着。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "坐|zuo4",
+        "着|zhe5",
+        "奶奶|nai3 nai5",
+        "站|zhan4",
+        "着|zhe5"
+      ],
+      "spoken": "ye2 ye5/zuo4/zhe5 , nai3 nai5/zhan4/zhe5 .",
+      "de": "Opa sitzt, Oma steht."
+    },
+    {
+      "id": "h2-l23-s10",
+      "zh": "她穿着新衣服。",
+      "words": [
+        "她|ta1",
+        "穿|chuan1",
+        "着|zhe5",
+        "新|xin1",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "ta1/chuan1/zhe5/xin1/yi1 fu5 .",
+      "de": "Sie trägt neue Kleidung."
+    },
+    {
+      "id": "h2-l23-s11",
+      "zh": "门怎么开着？",
+      "words": [
+        "门|men2",
+        "怎么|zen3 me5",
+        "开|kai1",
+        "着|zhe5"
+      ],
+      "spoken": "men2/zen3 me5/kai1/zhe5 ?",
+      "de": "Warum steht die Tür offen?"
+    },
+    {
+      "id": "h2-l23-s12",
+      "zh": "你拿着吧！",
+      "words": [
+        "你|ni3",
+        "拿|na2",
+        "着|zhe5",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/na2/zhe5/ba5 !",
+      "de": "Nimm es ruhig!"
+    },
+    {
+      "id": "h2-l23-s13",
+      "zh": "小孩儿都穿着新衣服。",
+      "words": [
+        "小孩儿|xiao3 hai2 r5",
+        "都|dou1",
+        "穿|chuan1",
+        "着|zhe5",
+        "新|xin1",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "xiao3 hai2 r5/dou1/chuan1/zhe5/xin1/yi1 fu5 .",
+      "de": "Die Kinder tragen alle neue Kleidung."
+    },
+    {
+      "id": "h2-l23-s14",
+      "zh": "你坐着吧，我去。",
+      "words": [
+        "你|ni3",
+        "坐|zuo4",
+        "着|zhe5",
+        "吧|ba5",
+        "我|wo3",
+        "去|qu4"
+      ],
+      "spoken": "ni3/zuo4/zhe5/ba5 , wo3/qu4 .",
+      "de": "Bleib sitzen, ich gehe."
+    },
+    {
+      "id": "h2-l23-v03",
+      "zh": "奶奶坐着，爷爷站着。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "坐|zuo4",
+        "着|zhe5",
+        "爷爷|ye2 ye5",
+        "站|zhan4",
+        "着|zhe5"
+      ],
+      "spoken": "nai3 nai5/zuo4/zhe5 , ye2 ye5/zhan4/zhe5 .",
+      "de": "Oma sitzt, Opa steht.",
+      "of": "h2-l23-s09"
+    },
+    {
+      "id": "h2-l23-v04",
+      "zh": "他穿着新衣服。",
+      "words": [
+        "他|ta1",
+        "穿|chuan1",
+        "着|zhe5",
+        "新|xin1",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "ta1/chuan1/zhe5/xin1/yi1 fu5 .",
+      "de": "Er trägt neue Kleidung.",
+      "of": "h2-l23-s10"
+    },
+    {
+      "id": "h2-l23-s15",
+      "zh": "门上有画。",
+      "words": [
+        "门|men2",
+        "上|shang4",
+        "有|you3",
+        "画|hua4"
+      ],
+      "spoken": "men2/shang5/you3/hua4 .",
+      "de": "An der Tür sind Bilder."
+    },
+    {
+      "id": "h2-l23-s16",
+      "zh": "我不吃肉。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "吃|chi1",
+        "肉|rou4"
+      ],
+      "spoken": "wo3/bu4/chi1/rou4 .",
+      "de": "Ich esse kein Fleisch."
+    },
+    {
+      "id": "h2-l23-s17",
+      "zh": "桌子上有鱼，也有肉。",
+      "words": [
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "有|you3",
+        "鱼|yu2",
+        "也|ye3",
+        "有|you3",
+        "肉|rou4"
+      ],
+      "spoken": "zhuo1 zi5/shang5/you3/yu2 , ye2/you3/rou4 .",
+      "de": "Auf dem Tisch gibt es Fisch und auch Fleisch."
+    },
+    {
+      "id": "h2-l23-s18",
+      "zh": "你画什么呢？",
+      "words": [
+        "你|ni3",
+        "画|hua4",
+        "什么|shen2 me5",
+        "呢|ne5"
+      ],
+      "spoken": "ni3/hua4/shen2 me5/ne5 ?",
+      "de": "Was malst du da?"
+    },
+    {
+      "id": "h2-l23-s19",
+      "zh": "弟弟在画一条鱼。",
+      "words": [
+        "弟弟|di4 di5",
+        "在|zai4",
+        "画|hua4",
+        "一|yi1",
+        "条|tiao2",
+        "鱼|yu2"
+      ],
+      "spoken": "di4 di5/zai4/hua4/yi4/tiao2/yu2 .",
+      "de": "Der kleine Bruder malt gerade einen Fisch."
+    },
+    {
+      "id": "h2-l23-s20",
+      "zh": "这块肉太大了。",
+      "words": [
+        "这|zhe4",
+        "块|kuai4",
+        "肉|rou4",
+        "太|tai4",
+        "大|da4",
+        "了|le5"
+      ],
+      "spoken": "zhe4/kuai4/rou4/tai4/da4/le5 .",
+      "de": "Dieses Stück Fleisch ist zu groß."
+    },
+    {
+      "id": "h2-l23-v05",
+      "zh": "他不吃肉。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "吃|chi1",
+        "肉|rou4"
+      ],
+      "spoken": "ta1/bu4/chi1/rou4 .",
+      "de": "Er isst kein Fleisch.",
+      "of": "h2-l23-s16"
+    },
+    {
+      "id": "h2-l23-v06",
+      "zh": "你们画什么呢？",
+      "words": [
+        "你们|ni3 men5",
+        "画|hua4",
+        "什么|shen2 me5",
+        "呢|ne5"
+      ],
+      "spoken": "ni3 men5/hua4/shen2 me5/ne5 ?",
+      "de": "Was malt ihr da?",
+      "of": "h2-l23-s18"
+    },
+    {
+      "id": "h2-l23-s21",
+      "zh": "门上画着一条鱼。",
+      "words": [
+        "门|men2",
+        "上|shang4",
+        "画|hua4",
+        "着|zhe5",
+        "一|yi1",
+        "条|tiao2",
+        "鱼|yu2"
+      ],
+      "spoken": "men2/shang5/hua4/zhe5/yi4/tiao2/yu2 .",
+      "de": "Auf die Tür ist ein Fisch gemalt."
+    },
+    {
+      "id": "h2-l23-s22",
+      "zh": "本子上写着他的名字。",
+      "words": [
+        "本子|ben3 zi5",
+        "上|shang4",
+        "写|xie3",
+        "着|zhe5",
+        "他|ta1",
+        "的|de5",
+        "名字|ming2 zi5"
+      ],
+      "spoken": "ben3 zi5/shang5/xie3/zhe5/ta1/de5/ming2 zi5 .",
+      "de": "Auf dem Heft steht sein Name.",
+      "lit": "Auf dem Heft ist sein Name geschrieben."
+    },
+    {
+      "id": "h2-l23-s23",
+      "zh": "外面站着好多人。",
+      "words": [
+        "外面|wai4 mian4",
+        "站|zhan4",
+        "着|zhe5",
+        "好|hao3",
+        "多|duo1",
+        "人|ren2"
+      ],
+      "spoken": "wai4 mian5/zhan4/zhe5/hao3/duo1/ren2 .",
+      "de": "Draußen stehen sehr viele Leute."
+    },
+    {
+      "id": "h2-l23-s24",
+      "zh": "里面坐着谁？",
+      "words": [
+        "里面|li3 mian4",
+        "坐|zuo4",
+        "着|zhe5",
+        "谁|shei2"
+      ],
+      "spoken": "li3 mian5/zuo4/zhe5/shei2 ?",
+      "de": "Wer sitzt da drinnen?"
+    },
+    {
+      "id": "h2-l23-s25",
+      "zh": "门上面画着两个小孩儿。",
+      "words": [
+        "门|men2",
+        "上面|shang4 mian4",
+        "画|hua4",
+        "着|zhe5",
+        "两|liang3",
+        "个|ge4",
+        "小孩儿|xiao3 hai2 r5"
+      ],
+      "spoken": "men2/shang4 mian5/hua4/zhe5/liang3/ge5/xiao3 hai2 r5 .",
+      "de": "Auf die Tür sind zwei Kinder gemalt."
+    },
+    {
+      "id": "h2-l23-s26",
+      "zh": "这儿写着什么？",
+      "words": [
+        "这儿|zhe4 r5",
+        "写|xie3",
+        "着|zhe5",
+        "什么|shen2 me5"
+      ],
+      "spoken": "zhe4 r5/xie3/zhe5/shen2 me5 ?",
+      "de": "Was steht hier?"
+    },
+    {
+      "id": "h2-l23-v07",
+      "zh": "门上画着一个小孩儿。",
+      "words": [
+        "门|men2",
+        "上|shang4",
+        "画|hua4",
+        "着|zhe5",
+        "一|yi1",
+        "个|ge4",
+        "小孩儿|xiao3 hai2 r5"
+      ],
+      "spoken": "men2/shang5/hua4/zhe5/yi2/ge5/xiao3 hai2 r5 .",
+      "de": "Auf die Tür ist ein Kind gemalt.",
+      "of": "h2-l23-s21"
+    },
+    {
+      "id": "h2-l23-v08",
+      "zh": "本子上写着我的名字。",
+      "words": [
+        "本子|ben3 zi5",
+        "上|shang4",
+        "写|xie3",
+        "着|zhe5",
+        "我|wo3",
+        "的|de5",
+        "名字|ming2 zi5"
+      ],
+      "spoken": "ben3 zi5/shang5/xie3/zhe5/wo3/de5/ming2 zi5 .",
+      "de": "Auf dem Heft steht mein Name.",
+      "lit": "Auf dem Heft ist mein Name geschrieben.",
+      "of": "h2-l23-s22"
+    },
+    {
+      "id": "h2-l23-s27",
+      "zh": "外面很冷，里面很热。",
+      "words": [
+        "外面|wai4 mian4",
+        "很|hen3",
+        "冷|leng3",
+        "里面|li3 mian4",
+        "很|hen3",
+        "热|re4"
+      ],
+      "spoken": "wai4 mian5/hen2/leng3 , li3 mian5/hen3/re4 .",
+      "de": "Draußen ist es kalt, drinnen ist es heiß."
+    },
+    {
+      "id": "h2-l23-s28",
+      "zh": "桌子上有鱼，有肉，还有饺子。",
+      "words": [
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "有|you3",
+        "鱼|yu2",
+        "有|you3",
+        "肉|rou4",
+        "还|hai2",
+        "有|you3",
+        "饺子|jiao3 zi5"
+      ],
+      "spoken": "zhuo1 zi5/shang5/you3/yu2 , you3/rou4 , hai2/you2/jiao3 zi5 .",
+      "de": "Auf dem Tisch gibt es Fisch, Fleisch und auch Jiaozi."
+    },
+    {
+      "id": "h2-l23-s29",
+      "zh": "我们进去吧，大家都在里面坐着呢。",
+      "words": [
+        "我们|wo3 men5",
+        "进去|jin4 qu4",
+        "吧|ba5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "在|zai4",
+        "里面|li3 mian4",
+        "坐|zuo4",
+        "着|zhe5",
+        "呢|ne5"
+      ],
+      "spoken": "wo3 men5/jin4 qu5/ba5 , da4 jia1/dou1/zai4/li3 mian5/zuo4/zhe5/ne5 .",
+      "de": "Lass uns reingehen, alle sitzen drinnen."
+    },
+    {
+      "id": "h2-l23-s30",
+      "zh": "门上画着什么？",
+      "words": [
+        "门|men2",
+        "上|shang4",
+        "画|hua4",
+        "着|zhe5",
+        "什么|shen2 me5"
+      ],
+      "spoken": "men2/shang5/hua4/zhe5/shen2 me5 ?",
+      "de": "Was ist auf die Tür gemalt?"
+    },
+    {
+      "id": "h2-l24-s01",
+      "zh": "爸爸还没回来。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "还|hai2",
+        "没|mei2",
+        "回来|hui2 lai2"
+      ],
+      "spoken": "ba4 ba5/hai2/mei2/hui2 lai5 .",
+      "de": "Papa ist noch nicht zurück."
+    },
+    {
+      "id": "h2-l24-s02",
+      "zh": "我们几点回去？",
+      "words": [
+        "我们|wo3 men5",
+        "几|ji3",
+        "点|dian3",
+        "回去|hui2 qu4"
+      ],
+      "spoken": "wo3 men5/ji2/dian3/hui2 qu5 ?",
+      "de": "Um wie viel Uhr fahren wir zurück?"
+    },
+    {
+      "id": "h2-l24-s03",
+      "zh": "太晚了，我们回去吧。",
+      "words": [
+        "太|tai4",
+        "晚|wan3",
+        "了|le5",
+        "我们|wo3 men5",
+        "回去|hui2 qu4",
+        "吧|ba5"
+      ],
+      "spoken": "tai4/wan3/le5 , wo3 men5/hui2 qu5/ba5 .",
+      "de": "Es ist zu spät, lass uns zurückfahren."
+    },
+    {
+      "id": "h2-l24-s04",
+      "zh": "你什么时候回来？",
+      "words": [
+        "你|ni3",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "回来|hui2 lai2"
+      ],
+      "spoken": "ni3/shen2 me5/shi2 hou5/hui2 lai5 ?",
+      "de": "Wann kommst du zurück?"
+    },
+    {
+      "id": "h2-l24-s05",
+      "zh": "欣怡明天回来。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "明天|ming2 tian1",
+        "回来|hui2 lai2"
+      ],
+      "spoken": "xin1 yi2/ming2 tian1/hui2 lai5 .",
+      "de": "Xinyi kommt morgen zurück.",
+      "alt": [
+        "明天欣怡回来。"
+      ]
+    },
+    {
+      "id": "h2-l24-s06",
+      "zh": "我想回去休息。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "回去|hui2 qu4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "wo2/xiang3/hui2 qu5/xiu1 xi5 .",
+      "de": "Ich möchte zurück und mich ausruhen."
+    },
+    {
+      "id": "h2-l24-v01",
+      "zh": "妈妈还没回来。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "还|hai2",
+        "没|mei2",
+        "回来|hui2 lai2"
+      ],
+      "spoken": "ma1 ma5/hai2/mei2/hui2 lai5 .",
+      "de": "Mama ist noch nicht zurück.",
+      "of": "h2-l24-s01"
+    },
+    {
+      "id": "h2-l24-v02",
+      "zh": "太晚了，你回去吧。",
+      "words": [
+        "太|tai4",
+        "晚|wan3",
+        "了|le5",
+        "你|ni3",
+        "回去|hui2 qu4",
+        "吧|ba5"
+      ],
+      "spoken": "tai4/wan3/le5 , ni3/hui2 qu5/ba5 .",
+      "de": "Es ist zu spät, fahr zurück.",
+      "of": "h2-l24-s03"
+    },
+    {
+      "id": "h2-l24-s07",
+      "zh": "奶奶正做着鱼呢。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "正|zheng4",
+        "做|zuo4",
+        "着|zhe5",
+        "鱼|yu2",
+        "呢|ne5"
+      ],
+      "spoken": "nai3 nai5/zheng4/zuo4/zhe5/yu2/ne5 .",
+      "de": "Oma bereitet gerade den Fisch zu."
+    },
+    {
+      "id": "h2-l24-s08",
+      "zh": "爷爷坐着看电视。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "坐|zuo4",
+        "着|zhe5",
+        "看|kan4",
+        "电视|dian4 shi4"
+      ],
+      "spoken": "ye2 ye5/zuo4/zhe5/kan4/dian4 shi4 .",
+      "de": "Opa sitzt und sieht fern."
+    },
+    {
+      "id": "h2-l24-s09",
+      "zh": "他们笑着说再见。",
+      "words": [
+        "他们|ta1 men5",
+        "笑|xiao4",
+        "着|zhe5",
+        "说|shuo1",
+        "再见|zai4 jian4"
+      ],
+      "spoken": "ta1 men5/xiao4/zhe5/shuo1/zai4 jian4 .",
+      "de": "Sie verabschieden sich lachend.",
+      "lit": "Sie sagen lachend auf Wiedersehen."
+    },
+    {
+      "id": "h2-l24-s10",
+      "zh": "他笑着看我。",
+      "words": [
+        "他|ta1",
+        "笑|xiao4",
+        "着|zhe5",
+        "看|kan4",
+        "我|wo3"
+      ],
+      "spoken": "ta1/xiao4/zhe5/kan4/wo3 .",
+      "de": "Er sieht mich lächelnd an."
+    },
+    {
+      "id": "h2-l24-s11",
+      "zh": "我正听着歌呢。",
+      "words": [
+        "我|wo3",
+        "正|zheng4",
+        "听|ting1",
+        "着|zhe5",
+        "歌|ge1",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/zheng4/ting1/zhe5/ge1/ne5 .",
+      "de": "Ich höre gerade Musik.",
+      "lit": "Ich höre gerade Lieder."
+    },
+    {
+      "id": "h2-l24-s12",
+      "zh": "弟弟正看着电视呢。",
+      "words": [
+        "弟弟|di4 di5",
+        "正|zheng4",
+        "看|kan4",
+        "着|zhe5",
+        "电视|dian4 shi4",
+        "呢|ne5"
+      ],
+      "spoken": "di4 di5/zheng4/kan4/zhe5/dian4 shi4/ne5 .",
+      "de": "Der kleine Bruder sieht gerade fern."
+    },
+    {
+      "id": "h2-l24-v03",
+      "zh": "爷爷正喝着茶呢。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "正|zheng4",
+        "喝|he1",
+        "着|zhe5",
+        "茶|cha2",
+        "呢|ne5"
+      ],
+      "spoken": "ye2 ye5/zheng4/he1/zhe5/cha2/ne5 .",
+      "de": "Opa trinkt gerade Tee.",
+      "of": "h2-l24-s07"
+    },
+    {
+      "id": "h2-l24-v04",
+      "zh": "她笑着看我。",
+      "words": [
+        "她|ta1",
+        "笑|xiao4",
+        "着|zhe5",
+        "看|kan4",
+        "我|wo3"
+      ],
+      "spoken": "ta1/xiao4/zhe5/kan4/wo3 .",
+      "de": "Sie sieht mich lächelnd an.",
+      "of": "h2-l24-s10"
+    },
+    {
+      "id": "h2-l24-s13",
+      "zh": "你们什么时候开学？",
+      "words": [
+        "你们|ni3 men5",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "开学|kai1 xue2"
+      ],
+      "spoken": "ni3 men5/shen2 me5/shi2 hou5/kai1 xue2 ?",
+      "de": "Wann fängt bei euch das Semester an?"
+    },
+    {
+      "id": "h2-l24-s14",
+      "zh": "我们三月开学。",
+      "words": [
+        "我们|wo3 men5",
+        "三|san1",
+        "月|yue4",
+        "开学|kai1 xue2"
+      ],
+      "spoken": "wo3 men5/san1/yue4/kai1 xue2 .",
+      "de": "Bei uns fängt das Semester im März an.",
+      "alt": [
+        "三月我们开学。"
+      ]
+    },
+    {
+      "id": "h2-l24-s15",
+      "zh": "快要开学了。",
+      "words": [
+        "快要|kuai4 yao4",
+        "开学|kai1 xue2",
+        "了|le5"
+      ],
+      "spoken": "kuai4 yao4/kai1 xue2/le5 .",
+      "de": "Bald fängt das Semester an."
+    },
+    {
+      "id": "h2-l24-s16",
+      "zh": "开学的时候，大家都很忙。",
+      "words": [
+        "开学|kai1 xue2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "很|hen3",
+        "忙|mang2"
+      ],
+      "spoken": "kai1 xue2/de5/shi2 hou5 , da4 jia1/dou1/hen3/mang2 .",
+      "de": "Wenn das Semester anfängt, haben alle viel zu tun."
+    },
+    {
+      "id": "h2-l24-v05",
+      "zh": "他们二月开学。",
+      "words": [
+        "他们|ta1 men5",
+        "二|er4",
+        "月|yue4",
+        "开学|kai1 xue2"
+      ],
+      "spoken": "ta1 men5/er4/yue4/kai1 xue2 .",
+      "de": "Bei ihnen fängt das Semester im Februar an.",
+      "alt": [
+        "二月他们开学。"
+      ],
+      "of": "h2-l24-s14"
+    },
+    {
+      "id": "h2-l24-s17",
+      "zh": "我们高高兴兴地过年。",
+      "words": [
+        "我们|wo3 men5",
+        "高高兴兴|gao1 gao1 xing4 xing4",
+        "地|de5",
+        "过年|guo4 nian2"
+      ],
+      "spoken": "wo3 men5/gao1 gao1 xing4 xing4/de5/guo4 nian2 .",
+      "de": "Wir feiern fröhlich Neujahr."
+    },
+    {
+      "id": "h2-l24-s18",
+      "zh": "爷爷很高兴地看着小孩儿。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "很|hen3",
+        "高兴|gao1 xing4",
+        "地|de5",
+        "看|kan4",
+        "着|zhe5",
+        "小孩儿|xiao3 hai2 r5"
+      ],
+      "spoken": "ye2 ye5/hen3/gao1 xing4/de5/kan4/zhe5/xiao3 hai2 r5 .",
+      "de": "Opa schaut den Kindern froh zu."
+    },
+    {
+      "id": "h2-l24-s19",
+      "zh": "你慢慢地说，我听着呢。",
+      "words": [
+        "你|ni3",
+        "慢慢|man4 man4",
+        "地|de5",
+        "说|shuo1",
+        "我|wo3",
+        "听|ting1",
+        "着|zhe5",
+        "呢|ne5"
+      ],
+      "spoken": "ni3/man4 man4/de5/shuo1 , wo3/ting1/zhe5/ne5 .",
+      "de": "Sprich langsam, ich höre zu."
+    },
+    {
+      "id": "h2-l24-s20",
+      "zh": "弟弟很快地吃完了。",
+      "words": [
+        "弟弟|di4 di5",
+        "很|hen3",
+        "快|kuai4",
+        "地|de5",
+        "吃|chi1",
+        "完|wan2",
+        "了|le5"
+      ],
+      "spoken": "di4 di5/hen3/kuai4/de5/chi1/wan2/le5 .",
+      "de": "Der kleine Bruder hat schnell aufgegessen."
+    },
+    {
+      "id": "h2-l24-s21",
+      "zh": "爷爷慢慢地喝茶。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "慢慢|man4 man4",
+        "地|de5",
+        "喝|he1",
+        "茶|cha2"
+      ],
+      "spoken": "ye2 ye5/man4 man4/de5/he1/cha2 .",
+      "de": "Opa trinkt langsam Tee."
+    },
+    {
+      "id": "h2-l24-v06",
+      "zh": "你慢慢地写，我看着呢。",
+      "words": [
+        "你|ni3",
+        "慢慢|man4 man4",
+        "地|de5",
+        "写|xie3",
+        "我|wo3",
+        "看|kan4",
+        "着|zhe5",
+        "呢|ne5"
+      ],
+      "spoken": "ni3/man4 man4/de5/xie3 , wo3/kan4/zhe5/ne5 .",
+      "de": "Schreib langsam, ich schaue zu.",
+      "of": "h2-l24-s19"
+    },
+    {
+      "id": "h2-l24-s22",
+      "zh": "爷爷站在外面，笑着说再见。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "站|zhan4",
+        "在|zai4",
+        "外面|wai4 mian4",
+        "笑|xiao4",
+        "着|zhe5",
+        "说|shuo1",
+        "再见|zai4 jian4"
+      ],
+      "spoken": "ye2 ye5/zhan4/zai4/wai4 mian5 , xiao4/zhe5/shuo1/zai4 jian4 .",
+      "de": "Opa steht draußen und verabschiedet sich lachend."
+    },
+    {
+      "id": "h2-l24-s23",
+      "zh": "回去的时候，已经十二点多了。",
+      "words": [
+        "回去|hui2 qu4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "已经|yi3 jing1",
+        "十|shi2",
+        "二|er4",
+        "点|dian3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "hui2 qu5/de5/shi2 hou5 , yi3 jing1/shi2/er4/dian3/duo1/le5 .",
+      "de": "Als wir zurückfuhren, war es schon nach zwölf."
+    },
+    {
+      "id": "h2-l24-s24",
+      "zh": "我很喜欢过年！",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "过年|guo4 nian2"
+      ],
+      "spoken": "wo2/hen2/xi3 huan5/guo4 nian2 !",
+      "de": "Ich feiere sehr gern Neujahr!"
+    },
+    {
+      "id": "h2-l24-s25",
+      "zh": "明年我还想来！",
+      "words": [
+        "明年|ming2 nian2",
+        "我|wo3",
+        "还|hai2",
+        "想|xiang3",
+        "来|lai2"
+      ],
+      "spoken": "ming2 nian2/wo3/hai2/xiang3/lai2 !",
+      "de": "Nächstes Jahr will ich wieder kommen!",
+      "alt": [
+        "我明年还想来！"
+      ]
+    },
+    {
+      "id": "h2-l24-v07",
+      "zh": "回来的时候，已经十一点多了。",
+      "words": [
+        "回来|hui2 lai2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "已经|yi3 jing1",
+        "十|shi2",
+        "一|yi1",
+        "点|dian3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "hui2 lai5/de5/shi2 hou5 , yi3 jing1/shi2/yi1/dian3/duo1/le5 .",
+      "de": "Als wir zurückkamen, war es schon nach elf.",
+      "of": "h2-l24-s23"
     }
   ]
 }
