@@ -7684,7 +7684,7 @@
         "舒服|shu1 fu5"
       ],
       "spoken": "ta1/tou2/teng2 , yan3 jing5/ye3/bu4/shu1 fu5 .",
-      "de": "Er hat Kopfschmerzen, und seine Augen fühlen sich auch nicht gut an."
+      "de": "Er hat Kopfschmerzen, und mit seinen Augen stimmt auch etwas nicht."
     },
     {
       "id": "h2-l15-s25",
@@ -8301,6 +8301,1993 @@
       "spoken": "ni3/duo1/he1/yi4 dian2 r5/shui3/ba5 .",
       "de": "Trink ein bisschen mehr Wasser.",
       "of": "h2-l16-s28"
+    },
+    {
+      "id": "h2-l17-s01",
+      "zh": "我们明天考试。",
+      "words": [
+        "我们|wo3 men5",
+        "明天|ming2 tian1",
+        "考试|kao3 shi4"
+      ],
+      "spoken": "wo3 men5/ming2 tian1/kao3 shi4 .",
+      "de": "Wir haben morgen eine Prüfung.",
+      "alt": [
+        "明天我们考试。"
+      ]
+    },
+    {
+      "id": "h2-l17-s02",
+      "zh": "你是哪个班的？",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "哪个|na3 ge5",
+        "班|ban1",
+        "的|de5"
+      ],
+      "spoken": "ni3/shi4/na3 ge5/ban1/de5 ?",
+      "de": "In welche Klasse gehst du?"
+    },
+    {
+      "id": "h2-l17-s03",
+      "zh": "考试在几号教室？",
+      "words": [
+        "考试|kao3 shi4",
+        "在|zai4",
+        "几|ji3",
+        "号|hao4",
+        "教室|jiao4 shi4"
+      ],
+      "spoken": "kao3 shi4/zai4/ji3/hao4/jiao4 shi4 ?",
+      "de": "In welchem Raum ist die Prüfung?",
+      "lit": "In Klassenzimmer Nummer wie viel ist die Prüfung?"
+    },
+    {
+      "id": "h2-l17-s04",
+      "zh": "我们教室在三楼。",
+      "words": [
+        "我们|wo3 men5",
+        "教室|jiao4 shi4",
+        "在|zai4",
+        "三|san1",
+        "楼|lou2"
+      ],
+      "spoken": "wo3 men5/jiao4 shi4/zai4/san1/lou2 .",
+      "de": "Unser Klassenzimmer ist im zweiten Stock."
+    },
+    {
+      "id": "h2-l17-s05",
+      "zh": "王老师是我们班的老师。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "是|shi4",
+        "我们|wo3 men5",
+        "班|ban1",
+        "的|de5",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "wang2/lao3 shi1/shi4/wo3 men5/ban1/de5/lao3 shi1 .",
+      "de": "Herr Wang ist der Lehrer unserer Klasse."
+    },
+    {
+      "id": "h2-l17-s06",
+      "zh": "明天下午考试。",
+      "words": [
+        "明天|ming2 tian1",
+        "下午|xia4 wu3",
+        "考试|kao3 shi4"
+      ],
+      "spoken": "ming2 tian1/xia4 wu2/kao3 shi4 .",
+      "de": "Morgen Nachmittag ist die Prüfung."
+    },
+    {
+      "id": "h2-l17-s07",
+      "zh": "我们班在二楼上课。",
+      "words": [
+        "我们|wo3 men5",
+        "班|ban1",
+        "在|zai4",
+        "二|er4",
+        "楼|lou2",
+        "上课|shang4 ke4"
+      ],
+      "spoken": "wo3 men5/ban1/zai4/er4/lou2/shang4 ke4 .",
+      "de": "Unsere Klasse hat im ersten Stock Unterricht."
+    },
+    {
+      "id": "h2-l17-v01",
+      "zh": "他们明天考试。",
+      "words": [
+        "他们|ta1 men5",
+        "明天|ming2 tian1",
+        "考试|kao3 shi4"
+      ],
+      "spoken": "ta1 men5/ming2 tian1/kao3 shi4 .",
+      "de": "Sie haben morgen eine Prüfung.",
+      "alt": [
+        "明天他们考试。"
+      ],
+      "of": "h2-l17-s01"
+    },
+    {
+      "id": "h2-l17-v02",
+      "zh": "他们教室在二楼。",
+      "words": [
+        "他们|ta1 men5",
+        "教室|jiao4 shi4",
+        "在|zai4",
+        "二|er4",
+        "楼|lou2"
+      ],
+      "spoken": "ta1 men5/jiao4 shi4/zai4/er4/lou2 .",
+      "de": "Ihr Klassenzimmer ist im ersten Stock.",
+      "of": "h2-l17-s04"
+    },
+    {
+      "id": "h2-l17-s08",
+      "zh": "考试快要开始了。",
+      "words": [
+        "考试|kao3 shi4",
+        "快要|kuai4 yao4",
+        "开始|kai1 shi3",
+        "了|le5"
+      ],
+      "spoken": "kao3 shi4/kuai4 yao4/kai1 shi3/le5 .",
+      "de": "Die Prüfung fängt gleich an."
+    },
+    {
+      "id": "h2-l17-s09",
+      "zh": "我们快要考试了。",
+      "words": [
+        "我们|wo3 men5",
+        "快要|kuai4 yao4",
+        "考试|kao3 shi4",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/kuai4 yao4/kao3 shi4/le5 .",
+      "de": "Bald haben wir Prüfung."
+    },
+    {
+      "id": "h2-l17-s10",
+      "zh": "星期五就要开始考试了。",
+      "words": [
+        "星期|xing1 qi1",
+        "五|wu3",
+        "就|jiu4",
+        "要|yao4",
+        "开始|kai1 shi3",
+        "考试|kao3 shi4",
+        "了|le5"
+      ],
+      "spoken": "xing1 qi1/wu3/jiu4/yao4/kai1 shi2/kao3 shi4/le5 .",
+      "de": "Schon am Freitag beginnt die Prüfung."
+    },
+    {
+      "id": "h2-l17-s11",
+      "zh": "要上课了。",
+      "words": [
+        "要|yao4",
+        "上课|shang4 ke4",
+        "了|le5"
+      ],
+      "spoken": "yao4/shang4 ke4/le5 .",
+      "de": "Gleich fängt der Unterricht an."
+    },
+    {
+      "id": "h2-l17-s12",
+      "zh": "老师快要来了。",
+      "words": [
+        "老师|lao3 shi1",
+        "快要|kuai4 yao4",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "lao3 shi1/kuai4 yao4/lai2/le5 .",
+      "de": "Der Lehrer kommt gleich."
+    },
+    {
+      "id": "h2-l17-s13",
+      "zh": "八点就要开始了。",
+      "words": [
+        "八|ba1",
+        "点|dian3",
+        "就|jiu4",
+        "要|yao4",
+        "开始|kai1 shi3",
+        "了|le5"
+      ],
+      "spoken": "ba1/dian3/jiu4/yao4/kai1 shi3/le5 .",
+      "de": "Um acht geht es schon los."
+    },
+    {
+      "id": "h2-l17-s14",
+      "zh": "快要下课了。",
+      "words": [
+        "快要|kuai4 yao4",
+        "下课|xia4 ke4",
+        "了|le5"
+      ],
+      "spoken": "kuai4 yao4/xia4 ke4/le5 .",
+      "de": "Gleich ist der Unterricht aus."
+    },
+    {
+      "id": "h2-l17-v03",
+      "zh": "我们的课快要开始了。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "课|ke4",
+        "快要|kuai4 yao4",
+        "开始|kai1 shi3",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/de5/ke4/kuai4 yao4/kai1 shi3/le5 .",
+      "de": "Unser Unterricht fängt gleich an.",
+      "of": "h2-l17-s08"
+    },
+    {
+      "id": "h2-l17-v04",
+      "zh": "星期四就要开始考试了。",
+      "words": [
+        "星期|xing1 qi1",
+        "四|si4",
+        "就|jiu4",
+        "要|yao4",
+        "开始|kai1 shi3",
+        "考试|kao3 shi4",
+        "了|le5"
+      ],
+      "spoken": "xing1 qi1/si4/jiu4/yao4/kai1 shi2/kao3 shi4/le5 .",
+      "de": "Schon am Donnerstag beginnt die Prüfung.",
+      "of": "h2-l17-s10"
+    },
+    {
+      "id": "h2-l17-s15",
+      "zh": "我在准备考试。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "准备|zhun3 bei4",
+        "考试|kao3 shi4"
+      ],
+      "spoken": "wo3/zai4/zhun3 bei4/kao3 shi4 .",
+      "de": "Ich bereite mich gerade auf die Prüfung vor."
+    },
+    {
+      "id": "h2-l17-s16",
+      "zh": "明天考汉字。",
+      "words": [
+        "明天|ming2 tian1",
+        "考|kao3",
+        "汉字|han4 zi4"
+      ],
+      "spoken": "ming2 tian1/kao3/han4 zi4 .",
+      "de": "Morgen werden Schriftzeichen abgefragt.",
+      "lit": "Morgen prüft man Schriftzeichen."
+    },
+    {
+      "id": "h2-l17-s17",
+      "zh": "考试考什么？",
+      "words": [
+        "考试|kao3 shi4",
+        "考|kao3",
+        "什么|shen2 me5"
+      ],
+      "spoken": "kao3 shi4/kao3/shen2 me5 ?",
+      "de": "Was kommt in der Prüfung dran?",
+      "lit": "Was prüft die Prüfung?"
+    },
+    {
+      "id": "h2-l17-s18",
+      "zh": "我还没准备呢。",
+      "words": [
+        "我|wo3",
+        "还|hai2",
+        "没|mei2",
+        "准备|zhun3 bei4",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/hai2/mei2/zhun3 bei4/ne5 .",
+      "de": "Ich habe mich noch nicht vorbereitet."
+    },
+    {
+      "id": "h2-l17-s19",
+      "zh": "他们在教室准备考试。",
+      "words": [
+        "他们|ta1 men5",
+        "在|zai4",
+        "教室|jiao4 shi4",
+        "准备|zhun3 bei4",
+        "考试|kao3 shi4"
+      ],
+      "spoken": "ta1 men5/zai4/jiao4 shi4/zhun3 bei4/kao3 shi4 .",
+      "de": "Sie bereiten sich im Klassenzimmer auf die Prüfung vor."
+    },
+    {
+      "id": "h2-l17-v05",
+      "zh": "欣怡在准备考试。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "准备|zhun3 bei4",
+        "考试|kao3 shi4"
+      ],
+      "spoken": "xin1 yi2/zai4/zhun3 bei4/kao3 shi4 .",
+      "de": "Xinyi bereitet sich gerade auf eine Prüfung vor.",
+      "of": "h2-l17-s15"
+    },
+    {
+      "id": "h2-l17-v06",
+      "zh": "明天考汉语。",
+      "words": [
+        "明天|ming2 tian1",
+        "考|kao3",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "ming2 tian1/kao3/han4 yu3 .",
+      "de": "Morgen wird Chinesisch geprüft.",
+      "of": "h2-l17-s16"
+    },
+    {
+      "id": "h2-l17-s20",
+      "zh": "都八点了，王老师还没来。",
+      "words": [
+        "都|dou1",
+        "八|ba1",
+        "点|dian3",
+        "了|le5",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "还|hai2",
+        "没|mei2",
+        "来|lai2"
+      ],
+      "spoken": "dou1/ba1/dian3/le5 , wang2/lao3 shi1/hai2/mei2/lai2 .",
+      "de": "Es ist schon acht, und Herr Wang ist noch nicht da."
+    },
+    {
+      "id": "h2-l17-s21",
+      "zh": "都星期五了，我还没准备呢。",
+      "words": [
+        "都|dou1",
+        "星期|xing1 qi1",
+        "五|wu3",
+        "了|le5",
+        "我|wo3",
+        "还|hai2",
+        "没|mei2",
+        "准备|zhun3 bei4",
+        "呢|ne5"
+      ],
+      "spoken": "dou1/xing1 qi1/wu3/le5 , wo3/hai2/mei2/zhun3 bei4/ne5 .",
+      "de": "Es ist schon Freitag, und ich habe mich noch nicht vorbereitet."
+    },
+    {
+      "id": "h2-l17-s22",
+      "zh": "都一月了！",
+      "words": [
+        "都|dou1",
+        "一|yi1",
+        "月|yue4",
+        "了|le5"
+      ],
+      "spoken": "dou1/yi1/yue4/le5 !",
+      "de": "Es ist schon Januar!"
+    },
+    {
+      "id": "h2-l17-s23",
+      "zh": "都十点了，你还在学习？",
+      "words": [
+        "都|dou1",
+        "十|shi2",
+        "点|dian3",
+        "了|le5",
+        "你|ni3",
+        "还|hai2",
+        "在|zai4",
+        "学习|xue2 xi2"
+      ],
+      "spoken": "dou1/shi2/dian3/le5 , ni3/hai2/zai4/xue2 xi2 ?",
+      "de": "Es ist schon zehn, und du lernst noch?"
+    },
+    {
+      "id": "h2-l17-s24",
+      "zh": "都九点半了，我们走吧！",
+      "words": [
+        "都|dou1",
+        "九|jiu3",
+        "点|dian3",
+        "半|ban4",
+        "了|le5",
+        "我们|wo3 men5",
+        "走|zou3",
+        "吧|ba5"
+      ],
+      "spoken": "dou1/jiu2/dian3/ban4/le5 , wo3 men5/zou3/ba5 !",
+      "de": "Es ist schon halb zehn, lass uns gehen!"
+    },
+    {
+      "id": "h2-l17-v07",
+      "zh": "都九点了，欣怡还没来。",
+      "words": [
+        "都|dou1",
+        "九|jiu3",
+        "点|dian3",
+        "了|le5",
+        "欣怡|xin1 yi2",
+        "还|hai2",
+        "没|mei2",
+        "来|lai2"
+      ],
+      "spoken": "dou1/jiu2/dian3/le5 , xin1 yi2/hai2/mei2/lai2 .",
+      "de": "Es ist schon neun, und Xinyi ist noch nicht da.",
+      "of": "h2-l17-s20"
+    },
+    {
+      "id": "h2-l17-v08",
+      "zh": "都十二月了！",
+      "words": [
+        "都|dou1",
+        "十|shi2",
+        "二|er4",
+        "月|yue4",
+        "了|le5"
+      ],
+      "spoken": "dou1/shi2/er4/yue4/le5 !",
+      "de": "Es ist schon Dezember!",
+      "of": "h2-l17-s22"
+    },
+    {
+      "id": "h2-l17-s25",
+      "zh": "王老师说，考试星期五上午八点开始。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "说|shuo1",
+        "考试|kao3 shi4",
+        "星期|xing1 qi1",
+        "五|wu3",
+        "上午|shang4 wu3",
+        "八|ba1",
+        "点|dian3",
+        "开始|kai1 shi3"
+      ],
+      "spoken": "wang2/lao3 shi1/shuo1 , kao3 shi4/xing1 qi1/wu3/shang4 wu3/ba1/dian3/kai1 shi3 .",
+      "de": "Herr Wang sagt, die Prüfung fängt am Freitag um acht Uhr morgens an.",
+      "alt": [
+        "王老师说，星期五上午八点考试开始。"
+      ]
+    },
+    {
+      "id": "h2-l17-s26",
+      "zh": "考试在二零三教室。",
+      "words": [
+        "考试|kao3 shi4",
+        "在|zai4",
+        "二|er4",
+        "零|ling2",
+        "三|san1",
+        "教室|jiao4 shi4"
+      ],
+      "spoken": "kao3 shi4/zai4/er4/ling2/san1/jiao4 shi4 .",
+      "de": "Die Prüfung ist in Raum 203."
+    },
+    {
+      "id": "h2-l17-s27",
+      "zh": "快要考试了，我们一起准备吧。",
+      "words": [
+        "快要|kuai4 yao4",
+        "考试|kao3 shi4",
+        "了|le5",
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "准备|zhun3 bei4",
+        "吧|ba5"
+      ],
+      "spoken": "kuai4 yao4/kao3 shi4/le5 , wo3 men5/yi4 qi2/zhun3 bei4/ba5 .",
+      "de": "Bald ist Prüfung, bereiten wir uns zusammen vor."
+    },
+    {
+      "id": "h2-l17-s28",
+      "zh": "你们准备得怎么样？",
+      "words": [
+        "你们|ni3 men5",
+        "准备|zhun3 bei4",
+        "得|de5",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3 men5/zhun3 bei4/de5/zen3 me5 yang4 ?",
+      "de": "Wie weit seid ihr mit der Vorbereitung?",
+      "lit": "Wie habt ihr euch vorbereitet?"
+    },
+    {
+      "id": "h2-l17-v09",
+      "zh": "考试在三零二教室。",
+      "words": [
+        "考试|kao3 shi4",
+        "在|zai4",
+        "三|san1",
+        "零|ling2",
+        "二|er4",
+        "教室|jiao4 shi4"
+      ],
+      "spoken": "kao3 shi4/zai4/san1/ling2/er4/jiao4 shi4 .",
+      "de": "Die Prüfung ist in Raum 302.",
+      "of": "h2-l17-s26"
+    },
+    {
+      "id": "h2-l18-s01",
+      "zh": "这个词是什么意思？",
+      "words": [
+        "这个|zhe4 ge5",
+        "词|ci2",
+        "是|shi4",
+        "什么|shen2 me5",
+        "意思|yi4 si5"
+      ],
+      "spoken": "zhe4 ge5/ci2/shi4/shen2 me5/yi4 si5 ?",
+      "de": "Was bedeutet dieses Wort?"
+    },
+    {
+      "id": "h2-l18-s02",
+      "zh": "我的本子在哪儿？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "本子|ben3 zi5",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "wo3/de5/ben3 zi5/zai4/na3 r5 ?",
+      "de": "Wo ist mein Heft?"
+    },
+    {
+      "id": "h2-l18-s03",
+      "zh": "你有笔吗？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "笔|bi3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/you2/bi3/ma5 ?",
+      "de": "Hast du einen Stift?"
+    },
+    {
+      "id": "h2-l18-s04",
+      "zh": "我在本子上写汉字。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "本子|ben3 zi5",
+        "上|shang4",
+        "写|xie3",
+        "汉字|han4 zi4"
+      ],
+      "spoken": "wo3/zai4/ben3 zi5/shang5/xie3/han4 zi4 .",
+      "de": "Ich schreibe Schriftzeichen ins Heft."
+    },
+    {
+      "id": "h2-l18-s05",
+      "zh": "今天有很多新词。",
+      "words": [
+        "今天|jin1 tian1",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "新|xin1",
+        "词|ci2"
+      ],
+      "spoken": "jin1 tian1/you2/hen3/duo1/xin1/ci2 .",
+      "de": "Heute gibt es viele neue Wörter."
+    },
+    {
+      "id": "h2-l18-s06",
+      "zh": "我的笔坏了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "笔|bi3",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/bi3/huai4/le5 .",
+      "de": "Mein Stift ist kaputt."
+    },
+    {
+      "id": "h2-l18-s07",
+      "zh": "这是欣怡的本子。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "本子|ben3 zi5"
+      ],
+      "spoken": "zhe4/shi4/xin1 yi2/de5/ben3 zi5 .",
+      "de": "Das ist Xinyis Heft."
+    },
+    {
+      "id": "h2-l18-v01",
+      "zh": "你有本子吗？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "本子|ben3 zi5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/you2/ben3 zi5/ma5 ?",
+      "de": "Hast du ein Heft?",
+      "of": "h2-l18-s03"
+    },
+    {
+      "id": "h2-l18-v02",
+      "zh": "那个词是什么意思？",
+      "words": [
+        "那个|na4 ge5",
+        "词|ci2",
+        "是|shi4",
+        "什么|shen2 me5",
+        "意思|yi4 si5"
+      ],
+      "spoken": "na4 ge5/ci2/shi4/shen2 me5/yi4 si5 ?",
+      "de": "Was bedeutet das Wort da?",
+      "of": "h2-l18-s01"
+    },
+    {
+      "id": "h2-l18-s08",
+      "zh": "我写错了一个字。",
+      "words": [
+        "我|wo3",
+        "写|xie3",
+        "错|cuo4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "字|zi4"
+      ],
+      "spoken": "wo2/xie3/cuo4/le5/yi2/ge5/zi4 .",
+      "de": "Ich habe ein Zeichen falsch geschrieben."
+    },
+    {
+      "id": "h2-l18-s09",
+      "zh": "你听懂了吗？",
+      "words": [
+        "你|ni3",
+        "听|ting1",
+        "懂|dong3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/ting1/dong3/le5/ma5 ?",
+      "de": "Hast du es verstanden?"
+    },
+    {
+      "id": "h2-l18-s10",
+      "zh": "对不起，我说错了。",
+      "words": [
+        "对不起|dui4 bu5 qi3",
+        "我|wo3",
+        "说|shuo1",
+        "错|cuo4",
+        "了|le5"
+      ],
+      "spoken": "dui4 bu5 qi3 , wo3/shuo1/cuo4/le5 .",
+      "de": "Entschuldigung, ich habe mich versprochen."
+    },
+    {
+      "id": "h2-l18-s11",
+      "zh": "我没听懂。",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "听|ting1",
+        "懂|dong3"
+      ],
+      "spoken": "wo3/mei2/ting1/dong3 .",
+      "de": "Ich habe es nicht verstanden."
+    },
+    {
+      "id": "h2-l18-s12",
+      "zh": "你看错了，考试在星期五。",
+      "words": [
+        "你|ni3",
+        "看|kan4",
+        "错|cuo4",
+        "了|le5",
+        "考试|kao3 shi4",
+        "在|zai4",
+        "星期|xing1 qi1",
+        "五|wu3"
+      ],
+      "spoken": "ni3/kan4/cuo4/le5 , kao3 shi4/zai4/xing1 qi1/wu3 .",
+      "de": "Du hast dich verlesen, die Prüfung ist am Freitag."
+    },
+    {
+      "id": "h2-l18-s13",
+      "zh": "你写错了两个字。",
+      "words": [
+        "你|ni3",
+        "写|xie3",
+        "错|cuo4",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "字|zi4"
+      ],
+      "spoken": "ni2/xie3/cuo4/le5/liang3/ge5/zi4 .",
+      "de": "Du hast zwei Zeichen falsch geschrieben."
+    },
+    {
+      "id": "h2-l18-s14",
+      "zh": "我听懂了，谢谢！",
+      "words": [
+        "我|wo3",
+        "听|ting1",
+        "懂|dong3",
+        "了|le5",
+        "谢谢|xie4 xie5"
+      ],
+      "spoken": "wo3/ting1/dong3/le5 , xie4 xie5 !",
+      "de": "Ich habe es verstanden, danke!"
+    },
+    {
+      "id": "h2-l18-v03",
+      "zh": "他写错了一个字。",
+      "words": [
+        "他|ta1",
+        "写|xie3",
+        "错|cuo4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "字|zi4"
+      ],
+      "spoken": "ta1/xie3/cuo4/le5/yi2/ge5/zi4 .",
+      "de": "Er hat ein Zeichen falsch geschrieben.",
+      "of": "h2-l18-s08"
+    },
+    {
+      "id": "h2-l18-v04",
+      "zh": "丽娜没听懂。",
+      "words": [
+        "丽娜|li4 na4",
+        "没|mei2",
+        "听|ting1",
+        "懂|dong3"
+      ],
+      "spoken": "li4 na4/mei2/ting1/dong3 .",
+      "de": "Lena hat es nicht verstanden.",
+      "of": "h2-l18-s11"
+    },
+    {
+      "id": "h2-l18-s15",
+      "zh": "我忘了这个词。",
+      "words": [
+        "我|wo3",
+        "忘|wang4",
+        "了|le5",
+        "这个|zhe4 ge5",
+        "词|ci2"
+      ],
+      "spoken": "wo3/wang4/le5/zhe4 ge5/ci2 .",
+      "de": "Ich habe dieses Wort vergessen."
+    },
+    {
+      "id": "h2-l18-s16",
+      "zh": "你还记得我吗？",
+      "words": [
+        "你|ni3",
+        "还|hai2",
+        "记得|ji4 de5",
+        "我|wo3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hai2/ji4 de5/wo3/ma5 ?",
+      "de": "Erinnerst du dich noch an mich?"
+    },
+    {
+      "id": "h2-l18-s17",
+      "zh": "我不记得了。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "记得|ji4 de5",
+        "了|le5"
+      ],
+      "spoken": "wo3/bu2/ji4 de5/le5 .",
+      "de": "Ich weiß es nicht mehr."
+    },
+    {
+      "id": "h2-l18-s18",
+      "zh": "别忘了你的本子！",
+      "words": [
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "你|ni3",
+        "的|de5",
+        "本子|ben3 zi5"
+      ],
+      "spoken": "bie2/wang4/le5/ni3/de5/ben3 zi5 !",
+      "de": "Vergiss dein Heft nicht!"
+    },
+    {
+      "id": "h2-l18-s19",
+      "zh": "我忘了他的名字。",
+      "words": [
+        "我|wo3",
+        "忘|wang4",
+        "了|le5",
+        "他|ta1",
+        "的|de5",
+        "名字|ming2 zi5"
+      ],
+      "spoken": "wo3/wang4/le5/ta1/de5/ming2 zi5 .",
+      "de": "Ich habe seinen Namen vergessen."
+    },
+    {
+      "id": "h2-l18-s20",
+      "zh": "你记得考试是几号吗？",
+      "words": [
+        "你|ni3",
+        "记得|ji4 de5",
+        "考试|kao3 shi4",
+        "是|shi4",
+        "几|ji3",
+        "号|hao4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/ji4 de5/kao3 shi4/shi4/ji3/hao4/ma5 ?",
+      "de": "Weißt du noch, an welchem Tag die Prüfung ist?"
+    },
+    {
+      "id": "h2-l18-v05",
+      "zh": "丽娜忘了这个词。",
+      "words": [
+        "丽娜|li4 na4",
+        "忘|wang4",
+        "了|le5",
+        "这个|zhe4 ge5",
+        "词|ci2"
+      ],
+      "spoken": "li4 na4/wang4/le5/zhe4 ge5/ci2 .",
+      "de": "Lena hat dieses Wort vergessen.",
+      "of": "h2-l18-s15"
+    },
+    {
+      "id": "h2-l18-v06",
+      "zh": "别忘了你的笔！",
+      "words": [
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "你|ni3",
+        "的|de5",
+        "笔|bi3"
+      ],
+      "spoken": "bie2/wang4/le5/ni3/de5/bi3 !",
+      "de": "Vergiss deinen Stift nicht!",
+      "of": "h2-l18-s18"
+    },
+    {
+      "id": "h2-l18-s21",
+      "zh": "我正写汉字呢。",
+      "words": [
+        "我|wo3",
+        "正|zheng4",
+        "写|xie3",
+        "汉字|han4 zi4",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/zheng4/xie3/han4 zi4/ne5 .",
+      "de": "Ich bin gerade dabei, Schriftzeichen zu schreiben."
+    },
+    {
+      "id": "h2-l18-s22",
+      "zh": "欣怡来的时候，我正写汉字呢。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "来|lai2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "我|wo3",
+        "正|zheng4",
+        "写|xie3",
+        "汉字|han4 zi4",
+        "呢|ne5"
+      ],
+      "spoken": "xin1 yi2/lai2/de5/shi2 hou5 , wo3/zheng4/xie3/han4 zi4/ne5 .",
+      "de": "Als Xinyi kam, schrieb ich gerade Schriftzeichen."
+    },
+    {
+      "id": "h2-l18-s23",
+      "zh": "我正想给你打电话呢！",
+      "words": [
+        "我|wo3",
+        "正|zheng4",
+        "想|xiang3",
+        "给|gei3",
+        "你|ni3",
+        "打|da3",
+        "电话|dian4 hua4",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/zheng4/xiang2/gei3/ni2/da3/dian4 hua4/ne5 !",
+      "de": "Ich wollte dich gerade anrufen!"
+    },
+    {
+      "id": "h2-l18-s24",
+      "zh": "他们正上课呢。",
+      "words": [
+        "他们|ta1 men5",
+        "正|zheng4",
+        "上课|shang4 ke4",
+        "呢|ne5"
+      ],
+      "spoken": "ta1 men5/zheng4/shang4 ke4/ne5 .",
+      "de": "Sie haben gerade Unterricht."
+    },
+    {
+      "id": "h2-l18-s25",
+      "zh": "妈妈正做饭呢。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "正|zheng4",
+        "做|zuo4",
+        "饭|fan4",
+        "呢|ne5"
+      ],
+      "spoken": "ma1 ma5/zheng4/zuo4/fan4/ne5 .",
+      "de": "Mama kocht gerade."
+    },
+    {
+      "id": "h2-l18-s26",
+      "zh": "欣怡正学德语呢。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "正|zheng4",
+        "学|xue2",
+        "德语|de2 yu3",
+        "呢|ne5"
+      ],
+      "spoken": "xin1 yi2/zheng4/xue2/de2 yu3/ne5 .",
+      "de": "Xinyi lernt gerade Deutsch."
+    },
+    {
+      "id": "h2-l18-v07",
+      "zh": "我们正上课呢。",
+      "words": [
+        "我们|wo3 men5",
+        "正|zheng4",
+        "上课|shang4 ke4",
+        "呢|ne5"
+      ],
+      "spoken": "wo3 men5/zheng4/shang4 ke4/ne5 .",
+      "de": "Wir haben gerade Unterricht.",
+      "of": "h2-l18-s24"
+    },
+    {
+      "id": "h2-l18-v08",
+      "zh": "浩然正吃饭呢。",
+      "words": [
+        "浩然|hao4 ran2",
+        "正|zheng4",
+        "吃|chi1",
+        "饭|fan4",
+        "呢|ne5"
+      ],
+      "spoken": "hao4 ran2/zheng4/chi1/fan4/ne5 .",
+      "de": "Haoran isst gerade.",
+      "of": "h2-l18-s21"
+    },
+    {
+      "id": "h2-l18-s27",
+      "zh": "我记得这个词，但是忘了怎么写。",
+      "words": [
+        "我|wo3",
+        "记得|ji4 de5",
+        "这个|zhe4 ge5",
+        "词|ci2",
+        "但是|dan4 shi4",
+        "忘|wang4",
+        "了|le5",
+        "怎么|zen3 me5",
+        "写|xie3"
+      ],
+      "spoken": "wo3/ji4 de5/zhe4 ge5/ci2 , dan4 shi4/wang4/le5/zen3 me5/xie3 .",
+      "de": "Ich kenne das Wort noch, aber ich habe vergessen, wie man es schreibt."
+    },
+    {
+      "id": "h2-l18-s28",
+      "zh": "你说得对，我写错了。",
+      "words": [
+        "你|ni3",
+        "说|shuo1",
+        "得|de5",
+        "对|dui4",
+        "我|wo3",
+        "写|xie3",
+        "错|cuo4",
+        "了|le5"
+      ],
+      "spoken": "ni3/shuo1/de5/dui4 , wo2/xie3/cuo4/le5 .",
+      "de": "Du hast recht, ich habe es falsch geschrieben."
+    },
+    {
+      "id": "h2-l18-s29",
+      "zh": "我没写错，你看！",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "写|xie3",
+        "错|cuo4",
+        "你|ni3",
+        "看|kan4"
+      ],
+      "spoken": "wo3/mei2/xie3/cuo4 , ni3/kan4 !",
+      "de": "Ich habe es nicht falsch geschrieben, schau!"
+    },
+    {
+      "id": "h2-l18-s30",
+      "zh": "我正想问你这个词呢。",
+      "words": [
+        "我|wo3",
+        "正|zheng4",
+        "想|xiang3",
+        "问|wen4",
+        "你|ni3",
+        "这个|zhe4 ge5",
+        "词|ci2",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/zheng4/xiang3/wen4/ni3/zhe4 ge5/ci2/ne5 .",
+      "de": "Ich wollte dich gerade nach diesem Wort fragen."
+    },
+    {
+      "id": "h2-l18-v09",
+      "zh": "他记得这个字，但是忘了怎么写。",
+      "words": [
+        "他|ta1",
+        "记得|ji4 de5",
+        "这个|zhe4 ge5",
+        "字|zi4",
+        "但是|dan4 shi4",
+        "忘|wang4",
+        "了|le5",
+        "怎么|zen3 me5",
+        "写|xie3"
+      ],
+      "spoken": "ta1/ji4 de5/zhe4 ge5/zi4 , dan4 shi4/wang4/le5/zen3 me5/xie3 .",
+      "de": "Er kennt das Zeichen noch, aber er hat vergessen, wie man es schreibt.",
+      "of": "h2-l18-s27"
+    },
+    {
+      "id": "h2-l19-s01",
+      "zh": "我做完了。",
+      "words": [
+        "我|wo3",
+        "做|zuo4",
+        "完|wan2",
+        "了|le5"
+      ],
+      "spoken": "wo3/zuo4/wan2/le5 .",
+      "de": "Ich bin fertig.",
+      "lit": "Ich habe es fertig gemacht."
+    },
+    {
+      "id": "h2-l19-s02",
+      "zh": "我学会了很多汉字。",
+      "words": [
+        "我|wo3",
+        "学|xue2",
+        "会|hui4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "汉字|han4 zi4"
+      ],
+      "spoken": "wo3/xue2/hui4/le5/hen3/duo1/han4 zi4 .",
+      "de": "Ich habe viele Schriftzeichen gelernt."
+    },
+    {
+      "id": "h2-l19-s03",
+      "zh": "我准备好了。",
+      "words": [
+        "我|wo3",
+        "准备|zhun3 bei4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "wo2/zhun3 bei4/hao3/le5 .",
+      "de": "Ich bin bereit.",
+      "lit": "Ich habe mich fertig vorbereitet."
+    },
+    {
+      "id": "h2-l19-s04",
+      "zh": "你做完第三题了吗？",
+      "words": [
+        "你|ni3",
+        "做|zuo4",
+        "完|wan2",
+        "第|di4",
+        "三|san1",
+        "题|ti2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/zuo4/wan2/di4/san1/ti2/le5/ma5 ?",
+      "de": "Hast du Aufgabe drei fertig?"
+    },
+    {
+      "id": "h2-l19-s05",
+      "zh": "我没做完。",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "做|zuo4",
+        "完|wan2"
+      ],
+      "spoken": "wo3/mei2/zuo4/wan2 .",
+      "de": "Ich bin nicht fertig geworden."
+    },
+    {
+      "id": "h2-l19-s06",
+      "zh": "他学会了打篮球。",
+      "words": [
+        "他|ta1",
+        "学|xue2",
+        "会|hui4",
+        "了|le5",
+        "打|da3",
+        "篮球|lan2 qiu2"
+      ],
+      "spoken": "ta1/xue2/hui4/le5/da3/lan2 qiu2 .",
+      "de": "Er hat Basketball spielen gelernt."
+    },
+    {
+      "id": "h2-l19-s07",
+      "zh": "我们吃完饭了。",
+      "words": [
+        "我们|wo3 men5",
+        "吃|chi1",
+        "完|wan2",
+        "饭|fan4",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/chi1/wan2/fan4/le5 .",
+      "de": "Wir sind mit dem Essen fertig."
+    },
+    {
+      "id": "h2-l19-v01",
+      "zh": "他们做完了。",
+      "words": [
+        "他们|ta1 men5",
+        "做|zuo4",
+        "完|wan2",
+        "了|le5"
+      ],
+      "spoken": "ta1 men5/zuo4/wan2/le5 .",
+      "de": "Sie sind fertig.",
+      "of": "h2-l19-s01"
+    },
+    {
+      "id": "h2-l19-v02",
+      "zh": "你们准备好了吗？",
+      "words": [
+        "你们|ni3 men5",
+        "准备|zhun3 bei4",
+        "好|hao3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/zhun3 bei4/hao3/le5/ma5 ?",
+      "de": "Seid ihr bereit?",
+      "of": "h2-l19-s03"
+    },
+    {
+      "id": "h2-l19-s08",
+      "zh": "考试的题不多。",
+      "words": [
+        "考试|kao3 shi4",
+        "的|de5",
+        "题|ti2",
+        "不|bu4",
+        "多|duo1"
+      ],
+      "spoken": "kao3 shi4/de5/ti2/bu4/duo1 .",
+      "de": "Die Prüfung hat nicht viele Aufgaben.",
+      "lit": "Die Aufgaben der Prüfung sind nicht viele."
+    },
+    {
+      "id": "h2-l19-s09",
+      "zh": "我写完了，你呢？",
+      "words": [
+        "我|wo3",
+        "写|xie3",
+        "完|wan2",
+        "了|le5",
+        "你|ni3",
+        "呢|ne5"
+      ],
+      "spoken": "wo2/xie3/wan2/le5 , ni3/ne5 ?",
+      "de": "Ich bin mit dem Schreiben fertig, und du?"
+    },
+    {
+      "id": "h2-l19-s10",
+      "zh": "第五题是什么意思？",
+      "words": [
+        "第|di4",
+        "五|wu3",
+        "题|ti2",
+        "是|shi4",
+        "什么|shen2 me5",
+        "意思|yi4 si5"
+      ],
+      "spoken": "di4/wu3/ti2/shi4/shen2 me5/yi4 si5 ?",
+      "de": "Was ist bei Aufgabe fünf gemeint?",
+      "lit": "Was bedeutet Aufgabe fünf?"
+    },
+    {
+      "id": "h2-l19-s11",
+      "zh": "你吃完了吗？",
+      "words": [
+        "你|ni3",
+        "吃|chi1",
+        "完|wan2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/chi1/wan2/le5/ma5 ?",
+      "de": "Hast du fertig gegessen?"
+    },
+    {
+      "id": "h2-l19-v03",
+      "zh": "他写完了，你呢？",
+      "words": [
+        "他|ta1",
+        "写|xie3",
+        "完|wan2",
+        "了|le5",
+        "你|ni3",
+        "呢|ne5"
+      ],
+      "spoken": "ta1/xie3/wan2/le5 , ni3/ne5 ?",
+      "de": "Er ist mit dem Schreiben fertig, und du?",
+      "of": "h2-l19-s09"
+    },
+    {
+      "id": "h2-l19-s12",
+      "zh": "这些题我都做完了。",
+      "words": [
+        "这些|zhe4 xie1",
+        "题|ti2",
+        "我|wo3",
+        "都|dou1",
+        "做|zuo4",
+        "完|wan2",
+        "了|le5"
+      ],
+      "spoken": "zhe4 xie1/ti2/wo3/dou1/zuo4/wan2/le5 .",
+      "de": "Diese Aufgaben habe ich alle fertig."
+    },
+    {
+      "id": "h2-l19-s13",
+      "zh": "第四题你写了什么？",
+      "words": [
+        "第|di4",
+        "四|si4",
+        "题|ti2",
+        "你|ni3",
+        "写|xie3",
+        "了|le5",
+        "什么|shen2 me5"
+      ],
+      "spoken": "di4/si4/ti2/ni2/xie3/le5/shen2 me5 ?",
+      "de": "Was hast du bei Aufgabe vier geschrieben?"
+    },
+    {
+      "id": "h2-l19-s14",
+      "zh": "汉字我都写对了。",
+      "words": [
+        "汉字|han4 zi4",
+        "我|wo3",
+        "都|dou1",
+        "写|xie3",
+        "对|dui4",
+        "了|le5"
+      ],
+      "spoken": "han4 zi4/wo3/dou1/xie3/dui4/le5 .",
+      "de": "Die Schriftzeichen habe ich alle richtig geschrieben."
+    },
+    {
+      "id": "h2-l19-s15",
+      "zh": "那个词我忘了。",
+      "words": [
+        "那个|na4 ge5",
+        "词|ci2",
+        "我|wo3",
+        "忘|wang4",
+        "了|le5"
+      ],
+      "spoken": "na4 ge5/ci2/wo3/wang4/le5 .",
+      "de": "Das Wort da habe ich vergessen."
+    },
+    {
+      "id": "h2-l19-s16",
+      "zh": "我的本子你拿了吗？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "本子|ben3 zi5",
+        "你|ni3",
+        "拿|na2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "wo3/de5/ben3 zi5/ni3/na2/le5/ma5 ?",
+      "de": "Hast du mein Heft genommen?"
+    },
+    {
+      "id": "h2-l19-v04",
+      "zh": "这些词我都记得。",
+      "words": [
+        "这些|zhe4 xie1",
+        "词|ci2",
+        "我|wo3",
+        "都|dou1",
+        "记得|ji4 de5"
+      ],
+      "spoken": "zhe4 xie1/ci2/wo3/dou1/ji4 de5 .",
+      "de": "Diese Wörter kenne ich alle noch.",
+      "of": "h2-l19-s12"
+    },
+    {
+      "id": "h2-l19-v05",
+      "zh": "第二题你写了什么？",
+      "words": [
+        "第|di4",
+        "二|er4",
+        "题|ti2",
+        "你|ni3",
+        "写|xie3",
+        "了|le5",
+        "什么|shen2 me5"
+      ],
+      "spoken": "di4/er4/ti2/ni2/xie3/le5/shen2 me5 ?",
+      "de": "Was hast du bei Aufgabe zwei geschrieben?",
+      "of": "h2-l19-s13"
+    },
+    {
+      "id": "h2-l19-s17",
+      "zh": "考试时别说话！",
+      "words": [
+        "考试|kao3 shi4",
+        "时|shi2",
+        "别|bie2",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "kao3 shi4/shi2/bie2/shuo1 hua4 !",
+      "de": "Während der Prüfung nicht reden!"
+    },
+    {
+      "id": "h2-l19-s18",
+      "zh": "上课时，我们都说汉语。",
+      "words": [
+        "上课|shang4 ke4",
+        "时|shi2",
+        "我们|wo3 men5",
+        "都|dou1",
+        "说|shuo1",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "shang4 ke4/shi2 , wo3 men5/dou1/shuo1/han4 yu3 .",
+      "de": "Im Unterricht sprechen wir alle Chinesisch."
+    },
+    {
+      "id": "h2-l19-s19",
+      "zh": "吃饭时别看手机。",
+      "words": [
+        "吃|chi1",
+        "饭|fan4",
+        "时|shi2",
+        "别|bie2",
+        "看|kan4",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "chi1/fan4/shi2/bie2/kan4/shou3 ji1 .",
+      "de": "Beim Essen nicht aufs Handy schauen."
+    },
+    {
+      "id": "h2-l19-s20",
+      "zh": "上课时，你可以问老师。",
+      "words": [
+        "上课|shang4 ke4",
+        "时|shi2",
+        "你|ni3",
+        "可以|ke3 yi3",
+        "问|wen4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "shang4 ke4/shi2 , ni2/ke2 yi3/wen4/lao3 shi1 .",
+      "de": "Im Unterricht kannst du den Lehrer fragen."
+    },
+    {
+      "id": "h2-l19-v06",
+      "zh": "上课时，我们不能说话。",
+      "words": [
+        "上课|shang4 ke4",
+        "时|shi2",
+        "我们|wo3 men5",
+        "不|bu4",
+        "能|neng2",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "shang4 ke4/shi2 , wo3 men5/bu4/neng2/shuo1 hua4 .",
+      "de": "Im Unterricht dürfen wir nicht reden.",
+      "of": "h2-l19-s18"
+    },
+    {
+      "id": "h2-l19-s21",
+      "zh": "做完再走吧。",
+      "words": [
+        "做|zuo4",
+        "完|wan2",
+        "再|zai4",
+        "走|zou3",
+        "吧|ba5"
+      ],
+      "spoken": "zuo4/wan2/zai4/zou3/ba5 .",
+      "de": "Mach erst fertig, dann geh."
+    },
+    {
+      "id": "h2-l19-s22",
+      "zh": "我们考完试再去玩。",
+      "words": [
+        "我们|wo3 men5",
+        "考|kao3|考试",
+        "完|wan2",
+        "试|shi4|考试",
+        "再|zai4",
+        "去|qu4",
+        "玩|wan2"
+      ],
+      "spoken": "wo3 men5/kao3/wan2/shi4/zai4/qu4/wan2 .",
+      "de": "Wir gehen erst nach der Prüfung aus.",
+      "lit": "Wir machen die Prüfung fertig, dann gehen wir spielen."
+    },
+    {
+      "id": "h2-l19-s23",
+      "zh": "你写完这些词再休息。",
+      "words": [
+        "你|ni3",
+        "写|xie3",
+        "完|wan2",
+        "这些|zhe4 xie1",
+        "词|ci2",
+        "再|zai4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "ni2/xie3/wan2/zhe4 xie1/ci2/zai4/xiu1 xi5 .",
+      "de": "Schreib erst diese Wörter fertig, dann ruh dich aus."
+    },
+    {
+      "id": "h2-l19-s24",
+      "zh": "我想看完这本书再睡觉。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "看|kan4",
+        "完|wan2",
+        "这|zhe4",
+        "本|ben3",
+        "书|shu1",
+        "再|zai4",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "wo2/xiang3/kan4/wan2/zhe4/ben3/shu1/zai4/shui4 jiao4 .",
+      "de": "Ich will erst dieses Buch zu Ende lesen und dann schlafen."
+    },
+    {
+      "id": "h2-l19-s25",
+      "zh": "吃完饭再喝茶吧。",
+      "words": [
+        "吃|chi1",
+        "完|wan2",
+        "饭|fan4",
+        "再|zai4",
+        "喝|he1",
+        "茶|cha2",
+        "吧|ba5"
+      ],
+      "spoken": "chi1/wan2/fan4/zai4/he1/cha2/ba5 .",
+      "de": "Lass uns erst fertig essen und dann Tee trinken."
+    },
+    {
+      "id": "h2-l19-v07",
+      "zh": "写完再走吧。",
+      "words": [
+        "写|xie3",
+        "完|wan2",
+        "再|zai4",
+        "走|zou3",
+        "吧|ba5"
+      ],
+      "spoken": "xie3/wan2/zai4/zou3/ba5 .",
+      "de": "Schreib erst fertig, dann geh.",
+      "of": "h2-l19-s21"
+    },
+    {
+      "id": "h2-l19-v08",
+      "zh": "你做完这些题再休息。",
+      "words": [
+        "你|ni3",
+        "做|zuo4",
+        "完|wan2",
+        "这些|zhe4 xie1",
+        "题|ti2",
+        "再|zai4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "ni3/zuo4/wan2/zhe4 xie1/ti2/zai4/xiu1 xi5 .",
+      "de": "Mach erst diese Aufgaben fertig, dann ruh dich aus.",
+      "of": "h2-l19-s23"
+    },
+    {
+      "id": "h2-l19-s26",
+      "zh": "考试时，第三题我没看懂。",
+      "words": [
+        "考试|kao3 shi4",
+        "时|shi2",
+        "第|di4",
+        "三|san1",
+        "题|ti2",
+        "我|wo3",
+        "没|mei2",
+        "看|kan4",
+        "懂|dong3"
+      ],
+      "spoken": "kao3 shi4/shi2 , di4/san1/ti2/wo3/mei2/kan4/dong3 .",
+      "de": "In der Prüfung habe ich Aufgabe drei nicht verstanden."
+    },
+    {
+      "id": "h2-l19-s27",
+      "zh": "我觉得我都做对了！",
+      "words": [
+        "我|wo3",
+        "觉得|jue2 de5",
+        "我|wo3",
+        "都|dou1",
+        "做|zuo4",
+        "对|dui4",
+        "了|le5"
+      ],
+      "spoken": "wo3/jue2 de5/wo3/dou1/zuo4/dui4/le5 !",
+      "de": "Ich glaube, ich habe alles richtig gemacht!"
+    },
+    {
+      "id": "h2-l19-s28",
+      "zh": "你考得怎么样？",
+      "words": [
+        "你|ni3",
+        "考|kao3",
+        "得|de5",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni2/kao3/de5/zen3 me5 yang4 ?",
+      "de": "Wie ist deine Prüfung gelaufen?",
+      "lit": "Wie hast du die Prüfung gemacht?"
+    },
+    {
+      "id": "h2-l19-s29",
+      "zh": "我考得不太好。",
+      "words": [
+        "我|wo3",
+        "考|kao3",
+        "得|de5",
+        "不|bu4",
+        "太|tai4",
+        "好|hao3"
+      ],
+      "spoken": "wo2/kao3/de5/bu2/tai4/hao3 .",
+      "de": "Bei mir lief die Prüfung nicht so gut."
+    },
+    {
+      "id": "h2-l19-v09",
+      "zh": "欣怡考得怎么样？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "考|kao3",
+        "得|de5",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "xin1 yi2/kao3/de5/zen3 me5 yang4 ?",
+      "de": "Wie ist Xinyis Prüfung gelaufen?",
+      "of": "h2-l19-s28"
+    },
+    {
+      "id": "h2-l20-s01",
+      "zh": "我妹妹在上高中。",
+      "words": [
+        "我|wo3",
+        "妹妹|mei4 mei5",
+        "在|zai4",
+        "上|shang4",
+        "高中|gao1 zhong1"
+      ],
+      "spoken": "wo3/mei4 mei5/zai4/shang4/gao1 zhong1 .",
+      "de": "Meine jüngere Schwester ist in der Oberstufe."
+    },
+    {
+      "id": "h2-l20-s02",
+      "zh": "高中的时候，欣怡是班里的第一名。",
+      "words": [
+        "高中|gao1 zhong1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "欣怡|xin1 yi2",
+        "是|shi4",
+        "班|ban1",
+        "里|li3",
+        "的|de5",
+        "第|di4",
+        "一|yi1",
+        "名|ming2"
+      ],
+      "spoken": "gao1 zhong1/de5/shi2 hou5 , xin1 yi2/shi4/ban1/li5/de5/di4/yi1/ming2 .",
+      "de": "In der Oberstufe war Xinyi die Beste ihrer Klasse."
+    },
+    {
+      "id": "h2-l20-s03",
+      "zh": "他考了第二名。",
+      "words": [
+        "他|ta1",
+        "考|kao3",
+        "了|le5",
+        "第|di4",
+        "二|er4",
+        "名|ming2"
+      ],
+      "spoken": "ta1/kao3/le5/di4/er4/ming2 .",
+      "de": "Er ist in der Prüfung Zweiter geworden."
+    },
+    {
+      "id": "h2-l20-s04",
+      "zh": "我是第三名。",
+      "words": [
+        "我|wo3",
+        "是|shi4",
+        "第|di4",
+        "三|san1",
+        "名|ming2"
+      ],
+      "spoken": "wo3/shi4/di4/san1/ming2 .",
+      "de": "Ich bin auf Platz drei."
+    },
+    {
+      "id": "h2-l20-s05",
+      "zh": "高中很累。",
+      "words": [
+        "高中|gao1 zhong1",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "gao1 zhong1/hen3/lei4 .",
+      "de": "Die Oberstufe ist sehr anstrengend."
+    },
+    {
+      "id": "h2-l20-v01",
+      "zh": "她考了第一名。",
+      "words": [
+        "她|ta1",
+        "考|kao3",
+        "了|le5",
+        "第|di4",
+        "一|yi1",
+        "名|ming2"
+      ],
+      "spoken": "ta1/kao3/le5/di4/yi1/ming2 .",
+      "de": "Sie ist in der Prüfung Erste geworden.",
+      "of": "h2-l20-s03"
+    },
+    {
+      "id": "h2-l20-v02",
+      "zh": "保罗的儿子在上中学。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "儿子|er2 zi5",
+        "在|zai4",
+        "上|shang4",
+        "中学|zhong1 xue2"
+      ],
+      "spoken": "bao3 luo2/de5/er2 zi5/zai4/shang4/zhong1 xue2 .",
+      "de": "Pauls Sohn geht in die Mittelschule.",
+      "of": "h2-l20-s01"
+    },
+    {
+      "id": "h2-l20-s06",
+      "zh": "妈妈让我在家学习。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "让|rang4",
+        "我|wo3",
+        "在|zai4",
+        "家|jia1",
+        "学习|xue2 xi2"
+      ],
+      "spoken": "ma1 ma5/rang4/wo3/zai4/jia1/xue2 xi2 .",
+      "de": "Mama lässt mich zu Hause lernen."
+    },
+    {
+      "id": "h2-l20-s07",
+      "zh": "欣怡教我汉语。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "教|jiao1",
+        "我|wo3",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "xin1 yi2/jiao1/wo3/han4 yu3 .",
+      "de": "Xinyi bringt mir Chinesisch bei."
+    },
+    {
+      "id": "h2-l20-s08",
+      "zh": "王老师叫我们写汉字。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "叫|jiao4",
+        "我们|wo3 men5",
+        "写|xie3",
+        "汉字|han4 zi4"
+      ],
+      "spoken": "wang2/lao3 shi1/jiao4/wo3 men5/xie3/han4 zi4 .",
+      "de": "Herr Wang lässt uns Schriftzeichen schreiben."
+    },
+    {
+      "id": "h2-l20-s09",
+      "zh": "我想请你吃饭。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "请|qing3",
+        "你|ni3",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "wo2/xiang3/qing2/ni3/chi1/fan4 .",
+      "de": "Ich möchte dich zum Essen einladen."
+    },
+    {
+      "id": "h2-l20-s10",
+      "zh": "我教欣怡德语。",
+      "words": [
+        "我|wo3",
+        "教|jiao1",
+        "欣怡|xin1 yi2",
+        "德语|de2 yu3"
+      ],
+      "spoken": "wo3/jiao1/xin1 yi2/de2 yu3 .",
+      "de": "Ich bringe Xinyi Deutsch bei."
+    },
+    {
+      "id": "h2-l20-s11",
+      "zh": "妈妈叫我回家吃饭。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "叫|jiao4",
+        "我|wo3",
+        "回|hui2",
+        "家|jia1",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "ma1 ma5/jiao4/wo3/hui2/jia1/chi1/fan4 .",
+      "de": "Mama ruft mich zum Essen nach Hause."
+    },
+    {
+      "id": "h2-l20-s12",
+      "zh": "你让我想想。",
+      "words": [
+        "你|ni3",
+        "让|rang4",
+        "我|wo3",
+        "想想|xiang3 xiang5"
+      ],
+      "spoken": "ni3/rang4/wo2/xiang3 xiang5 .",
+      "de": "Lass mich mal nachdenken."
+    },
+    {
+      "id": "h2-l20-v03",
+      "zh": "王老师教我们汉语。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "教|jiao1",
+        "我们|wo3 men5",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "wang2/lao3 shi1/jiao1/wo3 men5/han4 yu3 .",
+      "de": "Herr Wang bringt uns Chinesisch bei.",
+      "of": "h2-l20-s07"
+    },
+    {
+      "id": "h2-l20-v04",
+      "zh": "王老师叫我们读这些词。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "叫|jiao4",
+        "我们|wo3 men5",
+        "读|du2",
+        "这些|zhe4 xie1",
+        "词|ci2"
+      ],
+      "spoken": "wang2/lao3 shi1/jiao4/wo3 men5/du2/zhe4 xie1/ci2 .",
+      "de": "Herr Wang lässt uns diese Wörter vorlesen.",
+      "of": "h2-l20-s08"
+    },
+    {
+      "id": "h2-l20-s13",
+      "zh": "我妈妈不让我玩手机。",
+      "words": [
+        "我|wo3",
+        "妈妈|ma1 ma5",
+        "不|bu4",
+        "让|rang4",
+        "我|wo3",
+        "玩|wan2",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "wo3/ma1 ma5/bu2/rang4/wo3/wan2/shou3 ji1 .",
+      "de": "Meine Mutter lässt mich nicht am Handy spielen."
+    },
+    {
+      "id": "h2-l20-s14",
+      "zh": "欣怡教得很好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "教|jiao1",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/jiao1/de5/hen2/hao3 .",
+      "de": "Xinyi unterrichtet sehr gut."
+    },
+    {
+      "id": "h2-l20-s15",
+      "zh": "谁教你们汉语？",
+      "words": [
+        "谁|shei2",
+        "教|jiao1",
+        "你们|ni3 men5",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "shei2/jiao1/ni3 men5/han4 yu3 ?",
+      "de": "Wer bringt euch Chinesisch bei?"
+    },
+    {
+      "id": "h2-l20-s16",
+      "zh": "欣怡的妈妈让她每天晚上学习。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "让|rang4",
+        "她|ta1",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "学习|xue2 xi2"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/rang4/ta1/mei3/tian1/wan3 shang5/xue2 xi2 .",
+      "de": "Xinyis Mutter ließ sie jeden Abend lernen."
+    },
+    {
+      "id": "h2-l20-s17",
+      "zh": "你让他进来吧。",
+      "words": [
+        "你|ni3",
+        "让|rang4",
+        "他|ta1",
+        "进来|jin4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/rang4/ta1/jin4 lai5/ba5 .",
+      "de": "Lass ihn herein."
+    },
+    {
+      "id": "h2-l20-v05",
+      "zh": "他妈妈不让他看电视。",
+      "words": [
+        "他|ta1",
+        "妈妈|ma1 ma5",
+        "不|bu4",
+        "让|rang4",
+        "他|ta1",
+        "看|kan4",
+        "电视|dian4 shi4"
+      ],
+      "spoken": "ta1/ma1 ma5/bu2/rang4/ta1/kan4/dian4 shi4 .",
+      "de": "Seine Mutter lässt ihn nicht fernsehen.",
+      "of": "h2-l20-s13"
+    },
+    {
+      "id": "h2-l20-s18",
+      "zh": "他明年要考大学。",
+      "words": [
+        "他|ta1",
+        "明年|ming2 nian2",
+        "要|yao4",
+        "考|kao3",
+        "大学|da4 xue2"
+      ],
+      "spoken": "ta1/ming2 nian2/yao4/kao3/da4 xue2 .",
+      "de": "Er macht nächstes Jahr die Aufnahmeprüfung für die Uni.",
+      "alt": [
+        "明年他要考大学。"
+      ]
+    },
+    {
+      "id": "h2-l20-s19",
+      "zh": "欣怡考得很好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "考|kao3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/kao3/de5/hen2/hao3 .",
+      "de": "Xinyi hat in der Prüfung gut abgeschnitten."
+    },
+    {
+      "id": "h2-l20-s20",
+      "zh": "你想在北京上大学吗？",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "上|shang4",
+        "大学|da4 xue2",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xiang3/zai4/bei3 jing1/shang4/da4 xue2/ma5 ?",
+      "de": "Möchtest du in Peking studieren?"
+    },
+    {
+      "id": "h2-l20-s21",
+      "zh": "考完试，我们都很高兴。",
+      "words": [
+        "考|kao3|考试",
+        "完|wan2",
+        "试|shi4|考试",
+        "我们|wo3 men5",
+        "都|dou1",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "kao3/wan2/shi4 , wo3 men5/dou1/hen3/gao1 xing4 .",
+      "de": "Nach der Prüfung waren wir alle sehr froh."
+    },
+    {
+      "id": "h2-l20-v06",
+      "zh": "她考得很好。",
+      "words": [
+        "她|ta1",
+        "考|kao3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "ta1/kao3/de5/hen2/hao3 .",
+      "de": "Sie hat in der Prüfung gut abgeschnitten.",
+      "of": "h2-l20-s19"
     }
   ]
 }
