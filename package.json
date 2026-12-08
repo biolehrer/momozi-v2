@@ -20,7 +20,9 @@
     "hanzi-writer": "^3.7.3",
     "hanzi-writer-data": "^2.0.1",
     "idb": "^8.0.4",
-    "ts-fsrs": "^6.0.0"
+    "jsqr": "^1.4.0",
+    "ts-fsrs": "^6.0.0",
+    "uqr": "^0.1.3"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.1",

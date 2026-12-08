@@ -1,3 +1,8 @@
+<script lang="ts" module>
+  /** Kopplungscode aus einem geöffneten Link, bis das Gerät hinzugefügt ist */
+  let linkCode: string | null = null
+</script>
+
 <script lang="ts">
   // Seite „Backup & Sync“ (Optionen, auch über das Sync-Symbol oben rechts): Lernstand automatisch mit einem zweiten
   // Gerät synchronisieren (lib/sync/auto.svelte.ts, Dienst in sync-worker/) und als Datei exportieren oder importieren
@@ -8,8 +13,12 @@
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
+  import QrCode from '../components/QrCode.svelte'
+  import QrScanner from '../components/QrScanner.svelte'
+  import { route } from '../lib/router.svelte'
   import { changePassword, setupSync, stopSync, sync, syncNow } from '../lib/sync/auto.svelte'
   import { LernstandError } from '../lib/sync/lernstand'
+  import { codeFromScan, PAIR_PARAM, pairLink } from '../lib/sync/pairlink'
   import { summaryText } from '../lib/sync/merge'
   import { shareLernstand } from '../lib/sync/share'
   import { sinceText } from '../lib/sync/since'
@@ -23,8 +32,40 @@
   const message = (e: unknown) => (e instanceof Error ? e.message : String(e))
 
   // ── Koppeln ──────────────────────────────────────────────────────────────
+  // Ein Gerät startet die Sync-Kette und zeigt danach einen QR-Code; weitere Geräte scannen ihn in der App (Wunsch
+  // 8.12.: wie bei anderen Diensten zuerst QR-Code, den Code zum Abtippen nur, wenn das nicht klappt).
   let role = $state<'first' | 'second'>('first')
   let code = $state('')
+  let scanning = $state(false)
+  /** Eingabefeld für den Code statt Scannen */
+  let typing = $state(false)
+  /** QR-Code zum Hinzufügen offen (gleich nach dem Start der Kette von selbst) */
+  let showQr = $state(false)
+  /** Code als Text statt QR-Code */
+  let showCode = $state(false)
+
+  const link = $derived(sync.code ? pairLink(sync.code.replace(/-/g, ''), location.origin + location.pathname) : '')
+
+  function scanned(text: string) {
+    scanning = false
+    code = codeFromScan(text) ?? ''
+    void openAsk('setup')
+  }
+
+  // Link aus dem QR-Code mit der Kamera-App geöffnet: Code übernehmen und nach dem Zugangswort fragen. Der Code
+  // verschwindet gleich aus der Adresse, damit er nicht im Verlauf bleibt; bis zum Hinzufügen merkt ihn linkCode (die
+  // Seite kann beim Start der App noch einmal neu aufgebaut werden).
+  onMount(() => {
+    if (route.query.has(PAIR_PARAM)) {
+      linkCode = codeFromScan(route.query.get(PAIR_PARAM) ?? '')
+      history.replaceState(history.state, '', '#/sync')
+    }
+    if (linkCode && !sync.configured) {
+      role = 'second'
+      code = linkCode
+      void openAsk('setup')
+    }
+  })
 
   // Fenster für das Zugangswort: beim Koppeln (setup) oder wenn der Dienst das gemerkte abweist (change)
   let ask = $state<'' | 'setup' | 'change'>('')
@@ -47,8 +88,11 @@
     try {
       if (ask === 'change') await changePassword(password)
       else await setupSync(password, role === 'second' ? code : undefined)
+      if (ask === 'setup' && role === 'first') showQr = true
+      linkCode = null
       ask = ''
       code = ''
+      typing = false
     } catch (e) {
       askError = message(e)
     } finally {
@@ -172,8 +216,12 @@
           {#if role === 'first'}
             <span class="muted small">Startet die Sync-Kette mit einem Kopplungscode. Mit ihm fügst du danach deine anderen Geräte hinzu.</span>
             <button class="btn primary" onclick={() => openAsk('setup')}>Kopplungscode erstellen</button>
+          {:else if !typing}
+            <span class="muted small">Scanne den QR-Code, den ein Gerät mit Sync-Kette unter Backup & Sync → Gerät hinzufügen zeigt.</span>
+            <button class="btn primary" onclick={() => (scanning = true)}>QR-Code scannen</button>
+            <button class="link small" onclick={() => (typing = true)}>Klappt nicht? Code abtippen</button>
           {:else}
-            <label class="muted small" for="sync-code">Kopplungscode von einem Gerät, das schon synchronisiert (Backup & Sync)</label>
+            <label class="muted small" for="sync-code">Kopplungscode (das andere Gerät zeigt ihn unter dem QR-Code)</label>
             <input
               id="sync-code"
               class="input code-input"
@@ -185,6 +233,7 @@
               onkeydown={(e) => e.key === 'Enter' && code.trim() && openAsk('setup')}
             />
             <button class="btn primary" disabled={!code.trim()} onclick={() => openAsk('setup')}>Hinzufügen</button>
+            <button class="link small" onclick={() => (typing = false)}>Doch lieber scannen</button>
           {/if}
         </div>
       </div>
@@ -204,18 +253,37 @@
           <span class="grow label">Jetzt synchronisieren</span>
           <span class="spin" class:on={sync.status === 'laeuft'}><Icon name="sync" size={20} /></span>
         </button>
-        <div class="list-item stacked">
-          <span class="muted small">Kopplungscode</span>
-          <span class="code" aria-label="Kopplungscode">{sync.code}</span>
-          <span class="muted small">
-            Weiteres Gerät: dort Optionen → Backup & Sync → Gerät hinzufügen. Behalte den Code für dich, er ist zugleich der
-            Schlüssel zu deinem Lernstand.
-          </span>
-          <span class="row">
-            <button class="btn small" onclick={copyCode}>{copied ? 'Kopiert' : 'Kopieren'}</button>
-            {#if canShare}<button class="btn small" onclick={shareCode}>Teilen</button>{/if}
-          </span>
-        </div>
+      </div>
+
+      <p class="section-title">Gerät hinzufügen</p>
+      <div class="list">
+        {#if !showQr}
+          <button class="list-item" onclick={() => (showQr = true)}>
+            <span class="grow">
+              <span class="label block">QR-Code zeigen</span>
+              <span class="muted small block">Für ein weiteres Gerät, etwa Handy oder iPad</span>
+            </span>
+            <Icon name="plus" size={20} />
+          </button>
+        {:else}
+          <div class="list-item stacked center">
+            <QrCode text={link} label="QR-Code zum Hinzufügen eines Geräts" />
+            <span class="muted small">
+              Auf dem anderen Gerät: Optionen → Backup & Sync → Gerät hinzufügen → QR-Code scannen. Behalte den Code für
+              dich, er ist zugleich der Schlüssel zu deinem Lernstand.
+            </span>
+            {#if showCode}
+              <span class="code" aria-label="Kopplungscode">{sync.code}</span>
+              <span class="row">
+                <button class="btn small" onclick={copyCode}>{copied ? 'Kopiert' : 'Kopieren'}</button>
+                {#if canShare}<button class="btn small" onclick={shareCode}>Teilen</button>{/if}
+              </span>
+            {:else}
+              <button class="link small" onclick={() => (showCode = true)}>Klappt nicht? Code zum Abtippen zeigen</button>
+            {/if}
+            <button class="btn small" onclick={() => ((showQr = false), (showCode = false))}>Fertig</button>
+          </div>
+        {/if}
       </div>
     {/if}
   {/if}
@@ -273,6 +341,18 @@
   </p>
 </div>
 
+{#if scanning}
+  <QrScanner
+    title="QR-Code scannen"
+    hint="Halte die Kamera auf den QR-Code unter Backup & Sync auf deinem anderen Gerät."
+    accept={(t) => codeFromScan(t) !== null}
+    onresult={scanned}
+    onclose={() => (scanning = false)}
+    fallback="Klappt nicht? Code abtippen"
+    onfallback={() => ((scanning = false), (typing = true))}
+  />
+{/if}
+
 {#if ask}
   <Popup title="Zugangswort" sheet onclose={() => !busy && (ask = '')}>
     <form
@@ -327,6 +407,20 @@
   .row {
     display: flex;
     gap: 8px;
+  }
+  .center {
+    align-items: center;
+    text-align: center;
+  }
+  .link {
+    align-self: center;
+    background: none;
+    border: 0;
+    padding: 4px 8px;
+    color: var(--muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
   }
   .ask {
     display: flex;

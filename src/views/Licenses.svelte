@@ -108,6 +108,8 @@
       <li>idb, © Jake Archibald, ISC-Lizenz</li>
       <li>Hanzi Writer, © David Chanin, MIT-Lizenz</li>
       <li>ts-fsrs (Wiederholungsplan FSRS), © Open Spaced Repetition, MIT-Lizenz</li>
+      <li>uqr (QR-Codes zum Koppeln), © Project Nayuki und Anthony Fu, MIT-Lizenz</li>
+      <li>jsQR (QR-Codes scannen), © Cosmo Wolfe, Apache-Lizenz 2.0</li>
       <li>Workbox (Offline-Modus), © Google, MIT-Lizenz</li>
       <li>Vite (nur zum Bauen), MIT-Lizenz</li>
     </ul>
