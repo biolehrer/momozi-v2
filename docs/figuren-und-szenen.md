@@ -180,3 +180,22 @@ Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
 - Lena steht um sieben auf, Paul um fünf; um neun ist Paul im Krankenhaus.
 - Paul schreibt jeden Tag Zeichen von Hand und schreibt schöner als Haoran, der meist am Computer schreibt.
 - Lena hat keinen festen Freund.
+
+### HSK 2
+
+Gleiche Regeln wie bei HSK 1. Die Texte stehen hinter der Lektion oder dem Training, mit dem ihre Wörter und ihre Grammatik vollständig sind; die Geschichte jeder Rolle steht direkt vor dem Test.
+
+| Nach | Text | Worum es geht |
+| --- | --- | --- |
+| Training nach „Wie weit ist es?“ | Podcast „Fünf Minuten zu Fuß“ | Haoran wohnt fünf Minuten von der Firma, Xinyi fünf Minuten von der Uni. Samstags fahren trotzdem beide eine Stunde U-Bahn: Xinyi zu einem Restaurant, Haoran zu seinen Baozi. |
+| Komm rein! | Gespräch „Wo bist du denn?“ | Paul lotst Lena am Telefon von der Haltestelle zu seiner Wohnung: links, am Supermarkt rechts, Haus 5, 三楼. |
+| Komm rein! | Geschichte „Andersherum“ | Xinyi landet in Haus 3 im 五楼 statt in Haus 5 im 三楼. Ein Mädchen, das mit Pauls Tochter in eine Klasse geht, bringt sie hin. |
+| Training nach „Im Netz ist es billiger“ | Podcast „Im Netz oder im Laden?“ | Xinyi kauft lieber mit Freundinnen im Kaufhaus ein, Haoran alles im Netz, sogar Äpfel, für 3000 Yuan im Monat. |
+| Zu lang! | Gespräch „Eine Hose für den Bruder“ | Lena kauft eine Hose für ihren Bruder: Die schwarze ist zu lang, die weiße 200 Yuan teurer, die kleinere passt. |
+| Ein Paket für Hamburg | Geschichte „Ein Apfel zu Heiligabend“ | Am 24. Dezember kostet im Kaufhaus ein Apfel 20 Yuan. Xinyi schenkt Lena einen, und Lena mag ihn nicht essen, so teuer war er. |
+
+Was die HSK-2-Texte über die Figuren festlegen:
+
+- Paul wohnt in Haus Nummer 5 (五号楼) im 三楼, auf Deutsch im zweiten Stock. Von der Bushaltestelle geht man nach links und am Supermarkt nach rechts. In Haus 3 wohnt ein Mädchen, das mit Pauls Tochter in eine Klasse geht.
+- Haoran und Xinyi gehen zu Fuß fünf Minuten zur Firma und zur Uni und fahren unter der Woche nicht U-Bahn.
+- Haoran kauft fast alles im Netz, auch Äpfel, und gibt dort etwa 3000 Yuan im Monat aus. Xinyi kauft lieber mit Freundinnen im Kaufhaus ein, Kleidung aus dem Netz hatte bei ihr schon die falsche Farbe.

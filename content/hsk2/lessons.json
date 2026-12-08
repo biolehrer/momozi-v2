@@ -406,6 +406,16 @@
           }
         },
         {
+          "id": "h2-pc01",
+          "title": "Fünf Minuten zu Fuß",
+          "goal": "Du hörst, wie weit Xinyi und Haoran es haben, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l03",
           "title": "Mit dem Bus",
           "goal": "Du kannst einen Weg beschreiben und sagen, mit welcher Linie du fährst und in welchem Stock jemand wohnt.",
@@ -767,6 +777,26 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-cv01",
+          "title": "Wo bist du denn?",
+          "goal": "Du spielst Lena und findest mit Pauls Hilfe den Weg zu seiner Wohnung.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-st01",
+          "title": "Andersherum",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
@@ -1293,6 +1323,16 @@
           }
         },
         {
+          "id": "h2-pc02",
+          "title": "Im Netz oder im Laden?",
+          "goal": "Du hörst, wo Xinyi und Haoran einkaufen, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l07",
           "title": "Zu lang!",
           "goal": "Du kannst Kleidung kaufen und sagen, wie viel teurer oder länger etwas ist.",
@@ -1510,6 +1550,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-cv02",
+          "title": "Eine Hose für den Bruder",
+          "goal": "Du spielst Lena und kaufst eine Hose, die passt und nicht zu teuer ist.",
+          "kind": "gespraech",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
@@ -1740,6 +1790,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-st02",
+          "title": "Ein Apfel zu Heiligabend",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"

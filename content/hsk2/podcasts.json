@@ -1,0 +1,615 @@
+{
+  "level": 2,
+  "podcasts": [
+    {
+      "id": "h2-pc01",
+      "title": "Fünf Minuten zu Fuß",
+      "scene": "Haoran und Xinyi wohnen beide ganz nah an Firma und Uni. Und samstags?",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-pc01-01",
+          "who": "haoran",
+          "zh": "大家好！我是浩然。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/hao4 ran2 .",
+          "de": "Hallo zusammen! Ich bin Haoran."
+        },
+        {
+          "id": "h2-pc01-02",
+          "who": "xinyi",
+          "zh": "我是欣怡。浩然，你家离公司远吗？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "家|jia1",
+            "离|li2",
+            "公司|gong1 si1",
+            "远|yuan3",
+            "吗|ma5"
+          ],
+          "spoken": "wo3/shi4/xin1 yi2 . hao4 ran2 , ni3/jia1/li2/gong1 si1/yuan3/ma5 ?",
+          "de": "Ich bin Xinyi. Haoran, wohnst du weit weg von deiner Firma?",
+          "lit": "Ich bin Xinyi. Haoran, ist dein Zuhause weit von der Firma entfernt?"
+        },
+        {
+          "id": "h2-pc01-03",
+          "who": "haoran",
+          "zh": "不远，就在公司后面，走路要五分钟。",
+          "words": [
+            "不|bu4",
+            "远|yuan3",
+            "就|jiu4",
+            "在|zai4",
+            "公司|gong1 si1",
+            "后面|hou4 mian4",
+            "走路|zou3 lu4",
+            "要|yao4",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "bu4/yuan3 , jiu4/zai4/gong1 si1/hou4 mian5 , zou3 lu4/yao4/wu3/fen1 zhong1 .",
+          "de": "Nein, gleich hinter der Firma. Zu Fuß sind es fünf Minuten.",
+          "lit": "Nicht weit, gleich hinter der Firma, zu Fuß braucht man fünf Minuten."
+        },
+        {
+          "id": "h2-pc01-04",
+          "who": "xinyi",
+          "zh": "我家就在学校后面，走路也要五分钟。",
+          "words": [
+            "我|wo3",
+            "家|jia1",
+            "就|jiu4",
+            "在|zai4",
+            "学校|xue2 xiao4",
+            "后面|hou4 mian4",
+            "走路|zou3 lu4",
+            "也|ye3",
+            "要|yao4",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "wo3/jia1/jiu4/zai4/xue2 xiao4/hou4 mian5 , zou3 lu4/ye3/yao4/wu3/fen1 zhong1 .",
+          "de": "Ich wohne gleich hinter der Uni, auch fünf Minuten zu Fuß.",
+          "lit": "Mein Zuhause ist gleich hinter der Uni, zu Fuß braucht man auch fünf Minuten."
+        },
+        {
+          "id": "h2-pc01-05",
+          "who": "haoran",
+          "zh": "我们都不坐地铁！",
+          "words": [
+            "我们|wo3 men5",
+            "都|dou1",
+            "不|bu4",
+            "坐|zuo4",
+            "地铁|di4 tie3"
+          ],
+          "spoken": "wo3 men5/dou1/bu2/zuo4/di4 tie3 !",
+          "de": "Wir fahren also beide nie U-Bahn!",
+          "lit": "Wir fahren beide nicht U-Bahn!"
+        },
+        {
+          "id": "h2-pc01-06",
+          "who": "xinyi",
+          "zh": "从星期一到星期五不坐。星期六我坐。",
+          "words": [
+            "从|cong2",
+            "星期|xing1 qi1",
+            "一|yi1",
+            "到|dao4",
+            "星期|xing1 qi1",
+            "五|wu3",
+            "不|bu4",
+            "坐|zuo4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "我|wo3",
+            "坐|zuo4"
+          ],
+          "spoken": "cong2/xing1 qi1/yi1/dao4/xing1 qi1/wu3/bu2/zuo4 . xing1 qi1/liu4/wo3/zuo4 .",
+          "de": "Von Montag bis Freitag nicht. Samstags schon.",
+          "lit": "Von Montag bis Freitag fahre ich nicht. Am Samstag fahre ich."
+        },
+        {
+          "id": "h2-pc01-07",
+          "who": "haoran",
+          "zh": "星期六你去哪儿？",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "你|ni3",
+            "去|qu4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "xing1 qi1/liu4/ni3/qu4/na3 r5 ?",
+          "de": "Wohin fährst du denn samstags?",
+          "lit": "Am Samstag gehst du wohin?"
+        },
+        {
+          "id": "h2-pc01-08",
+          "who": "xinyi",
+          "zh": "去一家饭馆。从我家到那儿，坐地铁要一个小时。",
+          "words": [
+            "去|qu4",
+            "一|yi1",
+            "家|jia1",
+            "饭馆|fan4 guan3",
+            "从|cong2",
+            "我|wo3",
+            "家|jia1",
+            "到|dao4",
+            "那儿|na4 r5",
+            "坐|zuo4",
+            "地铁|di4 tie3",
+            "要|yao4",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "qu4/yi4/jia1/fan4 guan3 . cong2/wo3/jia1/dao4/na4 r5 , zuo4/di4 tie3/yao4/yi2/ge5/xiao3 shi2 .",
+          "de": "Zu einem Restaurant. Von mir aus ist man mit der U-Bahn eine Stunde unterwegs.",
+          "lit": "Zu einem Restaurant. Von meinem Zuhause bis dorthin braucht man mit der U-Bahn eine Stunde."
+        },
+        {
+          "id": "h2-pc01-09",
+          "who": "haoran",
+          "zh": "我也是！我坐地铁去吃包子，也要一个小时。",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "是|shi4",
+            "我|wo3",
+            "坐|zuo4",
+            "地铁|di4 tie3",
+            "去|qu4",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "也|ye3",
+            "要|yao4",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "wo2/ye3/shi4 ! wo3/zuo4/di4 tie3/qu4/chi1/bao1 zi5 , ye3/yao4/yi2/ge5/xiao3 shi2 .",
+          "de": "Ich auch! Für meine Baozi fahre ich auch eine Stunde U-Bahn.",
+          "lit": "Ich auch! Ich fahre mit der U-Bahn Baozi essen, das braucht auch eine Stunde."
+        },
+        {
+          "id": "h2-pc01-10",
+          "who": "xinyi",
+          "zh": "好吃的饭馆都很远！",
+          "words": [
+            "好吃|hao3 chi1",
+            "的|de5",
+            "饭馆|fan4 guan3",
+            "都|dou1",
+            "很|hen3",
+            "远|yuan3"
+          ],
+          "spoken": "hao3 chi1/de5/fan4 guan3/dou1/hen2/yuan3 !",
+          "de": "Die guten Restaurants sind immer weit weg!",
+          "lit": "Leckere Restaurants sind alle weit weg!"
+        },
+        {
+          "id": "h2-pc01-11",
+          "who": "haoran",
+          "zh": "是啊，现在我想吃包子了。",
+          "words": [
+            "是|shi4",
+            "啊|a5",
+            "现在|xian4 zai4",
+            "我|wo3",
+            "想|xiang3",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "了|le5"
+          ],
+          "spoken": "shi4/a5 , xian4 zai4/wo2/xiang3/chi1/bao1 zi5/le5 .",
+          "de": "Stimmt. Jetzt hätte ich Lust auf Baozi.",
+          "lit": "Ja, jetzt möchte ich Baozi essen."
+        },
+        {
+          "id": "h2-pc01-12",
+          "who": "xinyi",
+          "zh": "好，我们去吃饭吧！大家再见！",
+          "words": [
+            "好|hao3",
+            "我们|wo3 men5",
+            "去|qu4",
+            "吃|chi1",
+            "饭|fan4",
+            "吧|ba5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3 , wo3 men5/qu4/chi1/fan4/ba5 ! da4 jia1/zai4 jian4 !",
+          "de": "Na gut, dann gehen wir essen! Tschüss, alle zusammen!",
+          "lit": "Gut, lass uns essen gehen! Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange geht Haoran zu Fuß zur Arbeit?",
+          "options": [
+            "fünf Minuten",
+            "zehn Minuten",
+            "eine Stunde"
+          ],
+          "answer": 0,
+          "at": "h2-pc01-03"
+        },
+        {
+          "type": "who",
+          "line": "h2-pc01-04"
+        },
+        {
+          "type": "gap",
+          "line": "h2-pc01-02",
+          "gap": 6,
+          "wrong": [
+            "从|cong2",
+            "在|zai4"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-pc01-03",
+            "h2-pc01-04",
+            "h2-pc01-06",
+            "h2-pc01-08",
+            "h2-pc01-09"
+          ]
+        },
+        {
+          "q": "Wohin fährt Xinyi samstags mit der U-Bahn?",
+          "options": [
+            "zu einem Restaurant",
+            "zur Uni",
+            "zu Haoran"
+          ],
+          "answer": 0,
+          "at": "h2-pc01-08"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-pc01-06",
+            "h2-pc01-07",
+            "h2-pc01-08",
+            "h2-pc01-09"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-pc02",
+      "title": "Im Netz oder im Laden?",
+      "scene": "Xinyi kauft am liebsten im Kaufhaus, Haoran fast alles im Netz.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-pc02-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi."
+        },
+        {
+          "id": "h2-pc02-02",
+          "who": "haoran",
+          "zh": "我是浩然。欣怡，你喜欢在网上买东西，还是去商场买？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "欣怡|xin1 yi2",
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "还是|hai2 shi5",
+            "去|qu4",
+            "商场|shang1 chang3",
+            "买|mai3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . xin1 yi2 , ni2/xi3 huan5/zai4/wang3 shang5/mai3/dong1 xi5 , hai2 shi5/qu4/shang1 chang2/mai3 ?",
+          "de": "Ich bin Haoran. Xinyi, kaufst du lieber im Netz ein oder im Kaufhaus?",
+          "lit": "Ich bin Haoran. Xinyi, kaufst du gern im Internet Sachen, oder gehst du ins Kaufhaus und kaufst dort?"
+        },
+        {
+          "id": "h2-pc02-03",
+          "who": "xinyi",
+          "zh": "去商场！我喜欢和朋友们一起去。",
+          "words": [
+            "去|qu4",
+            "商场|shang1 chang3",
+            "我|wo3",
+            "喜欢|xi3 huan5",
+            "和|he2",
+            "朋友|peng2 you5",
+            "们|men5",
+            "一起|yi4 qi3",
+            "去|qu4"
+          ],
+          "spoken": "qu4/shang1 chang3 ! wo2/xi3 huan5/he2/peng2 you5/men5/yi4 qi3/qu4 .",
+          "de": "Im Kaufhaus! Ich gehe gern mit Freundinnen hin.",
+          "lit": "Ins Kaufhaus gehen! Ich gehe gern mit Freunden zusammen hin."
+        },
+        {
+          "id": "h2-pc02-04",
+          "who": "haoran",
+          "zh": "我买东西都在网上买，苹果也是！",
+          "words": [
+            "我|wo3",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "都|dou1",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "苹果|ping2 guo3",
+            "也|ye3",
+            "是|shi4"
+          ],
+          "spoken": "wo2/mai3/dong1 xi5/dou1/zai4/wang3 shang5/mai3 , ping2 guo2/ye3/shi4 !",
+          "de": "Ich kaufe alles im Netz, sogar Äpfel!",
+          "lit": "Ich kaufe Sachen immer im Internet, Äpfel auch!"
+        },
+        {
+          "id": "h2-pc02-05",
+          "who": "xinyi",
+          "zh": "你也在网上买苹果？",
+          "words": [
+            "你|ni3",
+            "也|ye3",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "苹果|ping2 guo3"
+          ],
+          "spoken": "ni2/ye3/zai4/wang3 shang5/mai3/ping2 guo3 ?",
+          "de": "Du kaufst sogar Äpfel im Netz?",
+          "lit": "Du kaufst auch Äpfel im Internet?"
+        },
+        {
+          "id": "h2-pc02-06",
+          "who": "haoran",
+          "zh": "对，网上比商场便宜！",
+          "words": [
+            "对|dui4",
+            "网上|wang3 shang5",
+            "比|bi3",
+            "商场|shang1 chang3",
+            "便宜|pian2 yi5"
+          ],
+          "spoken": "dui4 , wang3 shang5/bi3/shang1 chang3/pian2 yi5 !",
+          "de": "Ja, da ist es billiger als im Kaufhaus!",
+          "lit": "Ja, im Internet ist es billiger als im Kaufhaus!"
+        },
+        {
+          "id": "h2-pc02-07",
+          "who": "xinyi",
+          "zh": "在网上买衣服不好。我买了一件红色的，来了一件黑色的！",
+          "words": [
+            "在|zai4",
+            "网上|wang3 shang5",
+            "买|mai3",
+            "衣服|yi1 fu5",
+            "不|bu4",
+            "好|hao3",
+            "我|wo3",
+            "买|mai3",
+            "了|le5",
+            "一|yi1",
+            "件|jian4",
+            "红色|hong2 se4",
+            "的|de5",
+            "来|lai2",
+            "了|le5",
+            "一|yi1",
+            "件|jian4",
+            "黑色|hei1 se4",
+            "的|de5"
+          ],
+          "spoken": "zai4/wang3 shang5/mai3/yi1 fu5/bu4/hao3 . wo2/mai3/le5/yi2/jian4/hong2 se4/de5 , lai2/le5/yi2/jian4/hei1 se4/de5 !",
+          "de": "Kleidung im Netz kaufen ist nichts. Ich habe mal ein rotes Teil bestellt, und gekommen ist ein schwarzes!",
+          "lit": "Im Internet Kleidung kaufen ist nicht gut. Ich habe ein rotes gekauft, gekommen ist ein schwarzes!"
+        },
+        {
+          "id": "h2-pc02-08",
+          "who": "haoran",
+          "zh": "我买东西不看颜色，我看钱！",
+          "words": [
+            "我|wo3",
+            "买|mai3",
+            "东西|dong1 xi5",
+            "不|bu4",
+            "看|kan4",
+            "颜色|yan2 se4",
+            "我|wo3",
+            "看|kan4",
+            "钱|qian2"
+          ],
+          "spoken": "wo2/mai3/dong1 xi5/bu2/kan4/yan2 se4 , wo3/kan4/qian2 !",
+          "de": "Beim Einkaufen achte ich nicht auf die Farbe, sondern aufs Geld!",
+          "lit": "Ich kaufe Sachen, schaue nicht auf die Farbe, ich schaue aufs Geld!"
+        },
+        {
+          "id": "h2-pc02-09",
+          "who": "xinyi",
+          "zh": "你一个月在网上花多少钱？",
+          "words": [
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "在|zai4",
+            "网上|wang3 shang5",
+            "花|hua1",
+            "多少|duo1 shao5",
+            "钱|qian2"
+          ],
+          "spoken": "ni3/yi2/ge5/yue4/zai4/wang3 shang5/hua1/duo1 shao5/qian2 ?",
+          "de": "Wie viel gibst du im Monat im Netz aus?",
+          "lit": "Wie viel Geld gibst du in einem Monat im Internet aus?"
+        },
+        {
+          "id": "h2-pc02-10",
+          "who": "haoran",
+          "zh": "不多，三千块。",
+          "words": [
+            "不|bu4",
+            "多|duo1",
+            "三|san1",
+            "千|qian1",
+            "块|kuai4"
+          ],
+          "spoken": "bu4/duo1 , san1/qian1/kuai4 .",
+          "de": "Nicht viel, dreitausend Yuan."
+        },
+        {
+          "id": "h2-pc02-11",
+          "who": "xinyi",
+          "zh": "三千？一年三万六！",
+          "words": [
+            "三|san1",
+            "千|qian1",
+            "一|yi1",
+            "年|nian2",
+            "三|san1",
+            "万|wan4",
+            "六|liu4"
+          ],
+          "spoken": "san1/qian1 ? yi4/nian2/san1/wan4/liu4 !",
+          "de": "Dreitausend? Das sind 36 000 im Jahr!",
+          "lit": "Dreitausend? Ein Jahr: sechsunddreißigtausend!",
+          "note": "三万六 ist kurz für 三万六千 (36 000). Wie bei 一百五 darf die letzte Stelle wegfallen."
+        },
+        {
+          "id": "h2-pc02-12",
+          "who": "haoran",
+          "zh": "三万六？好，今天我不上网了。谢谢大家，再见！",
+          "words": [
+            "三|san1",
+            "万|wan4",
+            "六|liu4",
+            "好|hao3",
+            "今天|jin1 tian1",
+            "我|wo3",
+            "不|bu4",
+            "上网|shang4 wang3",
+            "了|le5",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "san1/wan4/liu4 ? hao3 , jin1 tian1/wo3/bu2/shang4 wang3/le5 . xie4 xie5/da4 jia1 , zai4 jian4 !",
+          "de": "Sechsunddreißigtausend? Gut, heute bleibe ich offline. Danke euch, tschüss!",
+          "lit": "Sechsunddreißigtausend? Gut, heute gehe ich nicht mehr ins Internet. Danke allen, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo kauft Xinyi am liebsten ein?",
+          "options": [
+            "im Kaufhaus",
+            "im Netz",
+            "im Supermarkt"
+          ],
+          "answer": 0,
+          "at": "h2-pc02-03"
+        },
+        {
+          "type": "who",
+          "line": "h2-pc02-08"
+        },
+        {
+          "type": "gap",
+          "line": "h2-pc02-06",
+          "gap": 2,
+          "wrong": [
+            "从|cong2",
+            "离|li2"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-pc02-03",
+            "h2-pc02-06",
+            "h2-pc02-07",
+            "h2-pc02-10",
+            "h2-pc02-11"
+          ]
+        },
+        {
+          "q": "Wie viel gibt Haoran im Monat im Netz aus?",
+          "options": [
+            "3000 Yuan",
+            "300 Yuan",
+            "36 000 Yuan"
+          ],
+          "answer": 0,
+          "at": "h2-pc02-10"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-pc02-09",
+            "h2-pc02-10",
+            "h2-pc02-11"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}

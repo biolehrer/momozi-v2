@@ -1,0 +1,340 @@
+{
+  "level": 2,
+  "stories": [
+    {
+      "id": "h2-st01",
+      "title": "Andersherum",
+      "scene": "Lena wartet bei Paul auf Xinyi. Aber Xinyi kommt nicht.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st01-01",
+          "zh": "丽娜在保罗家等欣怡。",
+          "words": [
+            "丽娜|li4 na4",
+            "在|zai4",
+            "保罗|bao3 luo2",
+            "家|jia1",
+            "等|deng3",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "li4 na4/zai4/bao3 luo2/jia1/deng3/xin1 yi2 .",
+          "de": "Lena wartet bei Paul auf Xinyi."
+        },
+        {
+          "id": "h2-st01-02",
+          "zh": "保罗家在五号楼三楼，欣怡去了三号楼五楼！",
+          "words": [
+            "保罗|bao3 luo2",
+            "家|jia1",
+            "在|zai4",
+            "五|wu3",
+            "号|hao4",
+            "楼|lou2",
+            "三|san1",
+            "楼|lou2",
+            "欣怡|xin1 yi2",
+            "去|qu4",
+            "了|le5",
+            "三|san1",
+            "号|hao4",
+            "楼|lou2",
+            "五|wu3",
+            "楼|lou2"
+          ],
+          "spoken": "bao3 luo2/jia1/zai4/wu3/hao4/lou2/san1/lou2 , xin1 yi2/qu4/le5/san1/hao4/lou2/wu3/lou2 !",
+          "de": "Paul wohnt in Haus fünf im zweiten Stock, aber Xinyi ist in Haus drei in den vierten Stock gegangen!",
+          "lit": "Pauls Zuhause ist in Gebäude fünf, 3. Etage; Xinyi ist in Gebäude drei, 5. Etage gegangen!"
+        },
+        {
+          "id": "h2-st01-03",
+          "zh": "一个小朋友给她开了门。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "小朋友|xiao3 peng2 you3",
+            "给|gei3",
+            "她|ta1",
+            "开|kai1",
+            "了|le5",
+            "门|men2"
+          ],
+          "spoken": "yi2/ge5/xiao3 peng2 you5/gei3/ta1/kai1/le5/men2 .",
+          "de": "Ein kleines Mädchen macht ihr die Tür auf.",
+          "lit": "Ein Kind hat ihr die Tür geöffnet."
+        },
+        {
+          "id": "h2-st01-04",
+          "zh": "小朋友认识保罗：她是保罗女儿的同学。",
+          "words": [
+            "小朋友|xiao3 peng2 you3",
+            "认识|ren4 shi5",
+            "保罗|bao3 luo2",
+            "她|ta1",
+            "是|shi4",
+            "保罗|bao3 luo2",
+            "女儿|nv3 er2",
+            "的|de5",
+            "同学|tong2 xue2"
+          ],
+          "spoken": "xiao3 peng2 you5/ren4 shi5/bao3 luo2 : ta1/shi4/bao3 luo2/nv3 er2/de5/tong2 xue2 .",
+          "de": "Das Mädchen kennt Paul: Es geht mit Pauls Tochter in eine Klasse.",
+          "lit": "Das Kind kennt Paul: Sie ist eine Mitschülerin von Pauls Tochter."
+        },
+        {
+          "id": "h2-st01-05",
+          "zh": "她和欣怡一起去了五号楼。",
+          "words": [
+            "她|ta1",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "了|le5",
+            "五|wu3",
+            "号|hao4",
+            "楼|lou2"
+          ],
+          "spoken": "ta1/he2/xin1 yi2/yi4 qi3/qu4/le5/wu3/hao4/lou2 .",
+          "de": "Zusammen gehen die beiden zu Haus fünf.",
+          "lit": "Sie ist mit Xinyi zusammen zu Gebäude fünf gegangen."
+        },
+        {
+          "id": "h2-st01-06",
+          "zh": "现在保罗家有三个小朋友！",
+          "words": [
+            "现在|xian4 zai4",
+            "保罗|bao3 luo2",
+            "家|jia1",
+            "有|you3",
+            "三|san1",
+            "个|ge4",
+            "小朋友|xiao3 peng2 you3"
+          ],
+          "spoken": "xian4 zai4/bao3 luo2/jia1/you3/san1/ge5/xiao3 peng2 you5 !",
+          "de": "Jetzt sind bei Paul drei Kinder!",
+          "lit": "Jetzt hat Pauls Zuhause drei Kinder!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo wohnt Paul?",
+          "options": [
+            "in Haus fünf, im zweiten Stock",
+            "in Haus drei, im vierten Stock",
+            "in Haus fünf, im vierten Stock"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer ist das Mädchen?",
+          "options": [
+            "eine Mitschülerin von Pauls Tochter",
+            "Pauls Tochter",
+            "Xinyis Schwester"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st01-03",
+          "gap": 3,
+          "wrong": [
+            "在|zai4",
+            "是|shi4"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-st01-03",
+            "h2-st01-04",
+            "h2-st01-05"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "楼|lou2",
+            "门|men2",
+            "同学|tong2 xue2",
+            "女儿|nv3 er2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-st02",
+      "title": "Ein Apfel zu Heiligabend",
+      "scene": "Am 24. Dezember gehen Lena und Xinyi ins Kaufhaus. Die Äpfel dort sind auffällig teuer.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st02-01",
+          "zh": "十二月二十四号，丽娜和欣怡去商场。",
+          "words": [
+            "十|shi2",
+            "二|er4",
+            "月|yue4",
+            "二|er4",
+            "十|shi2",
+            "四|si4",
+            "号|hao4",
+            "丽娜|li4 na4",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "去|qu4",
+            "商场|shang1 chang3"
+          ],
+          "spoken": "shi2/er4/yue4/er4/shi2/si4/hao4 , li4 na4/he2/xin1 yi2/qu4/shang1 chang3 .",
+          "de": "Am 24. Dezember gehen Lena und Xinyi ins Kaufhaus."
+        },
+        {
+          "id": "h2-st02-02",
+          "zh": "商场里有很多苹果，都是红色的，很漂亮。",
+          "words": [
+            "商场|shang1 chang3",
+            "里|li3",
+            "有|you3",
+            "很|hen3",
+            "多|duo1",
+            "苹果|ping2 guo3",
+            "都|dou1",
+            "是|shi4",
+            "红色|hong2 se4",
+            "的|de5",
+            "很|hen3",
+            "漂亮|piao4 liang5"
+          ],
+          "spoken": "shang1 chang3/li5/you2/hen3/duo1/ping2 guo3 , dou1/shi4/hong2 se4/de5 , hen3/piao4 liang5 .",
+          "de": "Im Kaufhaus gibt es viele Äpfel, alle rot und sehr hübsch.",
+          "lit": "Im Kaufhaus gibt es viele Äpfel, alle sind rot, sehr hübsch."
+        },
+        {
+          "id": "h2-st02-03",
+          "zh": "一个苹果二十块，这么贵！",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "苹果|ping2 guo3",
+            "二|er4",
+            "十|shi2",
+            "块|kuai4",
+            "这么|zhe4 me5",
+            "贵|gui4"
+          ],
+          "spoken": "yi2/ge5/ping2 guo3/er4/shi2/kuai4 , zhe4 me5/gui4 !",
+          "de": "Ein Apfel kostet zwanzig Yuan. So teuer!",
+          "lit": "Ein Apfel zwanzig Yuan, so teuer!"
+        },
+        {
+          "id": "h2-st02-04",
+          "zh": "欣怡说，今天很多人送苹果。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "今天|jin1 tian1",
+            "很|hen3",
+            "多|duo1",
+            "人|ren2",
+            "送|song4",
+            "苹果|ping2 guo3"
+          ],
+          "spoken": "xin1 yi2/shuo1 , jin1 tian1/hen3/duo1/ren2/song4/ping2 guo3 .",
+          "de": "Xinyi erklärt: Heute verschenken viele Leute Äpfel.",
+          "lit": "Xinyi sagt, heute schenken viele Leute Äpfel.",
+          "note": "Heiligabend heißt auf Chinesisch píng’ān yè, „friedliche Nacht“. Das píng klingt wie der Anfang von 苹果 (píngguǒ). Darum schenkt man sich an diesem Tag Äpfel."
+        },
+        {
+          "id": "h2-st02-05",
+          "zh": "她买了一个，送给丽娜。",
+          "words": [
+            "她|ta1",
+            "买|mai3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "送|song4",
+            "给|gei3",
+            "丽娜|li4 na4"
+          ],
+          "spoken": "ta1/mai3/le5/yi2/ge5 , song4/gei3/li4 na4 .",
+          "de": "Sie kauft einen und schenkt ihn Lena.",
+          "lit": "Sie hat einen gekauft und ihn Lena geschenkt."
+        },
+        {
+          "id": "h2-st02-06",
+          "zh": "丽娜不吃这个苹果：太贵了！",
+          "words": [
+            "丽娜|li4 na4",
+            "不|bu4",
+            "吃|chi1",
+            "这个|zhe4 ge5",
+            "苹果|ping2 guo3",
+            "太|tai4",
+            "贵|gui4",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/bu4/chi1/zhe4 ge5/ping2 guo3 : tai4/gui4/le5 !",
+          "de": "Lena isst den Apfel nicht: Dafür ist er zu teuer!",
+          "lit": "Lena isst diesen Apfel nicht: zu teuer!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann gehen Lena und Xinyi ins Kaufhaus?",
+          "options": [
+            "am 24. Dezember",
+            "am 25. Dezember",
+            "am 1. Januar"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was kostet ein Apfel im Kaufhaus?",
+          "options": [
+            "20 Yuan",
+            "2 Yuan",
+            "200 Yuan"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st02-05",
+          "gap": 6,
+          "wrong": [
+            "在|zai4",
+            "和|he2"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st02-03",
+          "gap": 6,
+          "wrong": [
+            "什么|shen2 me5",
+            "怎么|zen3 me5"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "苹果|ping2 guo3",
+            "红色|hong2 se4",
+            "送|song4",
+            "贵|gui4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}
