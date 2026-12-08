@@ -9,7 +9,8 @@
 // Übungssätze je Grammatikregel für „Üben“ → Grammatik (content/hskN/grammar-practice.json, lib/grammar.ts). Zum
 // Abschluss jeder Einheit das Zeichen, das Momo schreibt, und „Das kannst du jetzt“ (content/hskN/recap.json,
 // lib/recap.ts), nur mit Prüfvermerk. Für die Karte „Neues Wort“ der Gebrauch von Wörtern und Wortgruppen mit gleicher
-// deutscher Bedeutung (content/hskN/word-usage.json, lib/word-usage.ts), nur mit Prüfvermerk.
+// deutscher Bedeutung (content/hskN/word-usage.json, lib/word-usage.ts), nur mit Prüfvermerk. Beim Kennenlernen eines
+// Zeichens seine Bausteine (content/hskN/bausteine.json, lib/zeichen/bausteine.ts), nur mit Prüfvermerk.
 import {
   allLinesVoiced,
   buildNodes,
@@ -19,6 +20,7 @@ import {
   pathSteps,
   practiceByGrammar,
   type ConversationFile,
+  type BausteinFile,
   type ExamFile,
   type ExtraWordsFile,
   type GrammarFile,
@@ -44,6 +46,7 @@ import {
 } from './content'
 import { sentenceAudioUrl } from './audio/audio.svelte'
 import { loadWordList } from './data'
+import { bausteinIndex, type BausteinIndex } from './zeichen/bausteine'
 import { recapsOf, unitCounts, type UnitCount } from './recap'
 // Kreis mit state.svelte.ts (lädt den Kurs): `app` wird erst in den Gettern unten gelesen, nach dem Laden aller Module
 import { app } from './state.svelte'
@@ -95,6 +98,8 @@ export interface Course extends CourseIndex {
   recaps: ReadonlyMap<string, UnitRecapEntry>
   /** neue Wörter und Zeichen je Einheit (Unit.id) */
   unitCounts: ReadonlyMap<string, UnitCount>
+  /** Bausteine je Zeichen, das sie einführt (nur geprüfte) */
+  bausteine: BausteinIndex
 }
 
 let data = $state.raw<Course | null>(null)
@@ -169,9 +174,10 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const practice = new Map<string, readonly string[]>()
   const recapFiles: (RecapFile | undefined)[] = []
   const usageFiles: WordUsageFile[] = []
+  const bausteinFiles: (BausteinFile | undefined)[] = []
   await Promise.all(
     lists.map(async ({ level }) => {
-      const [l, s, g, st, cv, pc, ex, wp, gp, rc, wu] = await Promise.all([
+      const [l, s, g, st, cv, pc, ex, wp, gp, rc, wu, bs] = await Promise.all([
         content<LessonFile>(`/content/hsk${level}/lessons.json`),
         content<SentenceFile>(`/content/hsk${level}/sentences.json`),
         content<GrammarFile>(`/content/hsk${level}/grammar.json`),
@@ -183,7 +189,9 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
         content<GrammarPracticeFile>(`/content/hsk${level}/grammar-practice.json`),
         content<RecapFile>(`/content/hsk${level}/recap.json`),
         content<WordUsageFile>(`/content/hsk${level}/word-usage.json`),
+        content<BausteinFile>(`/content/hsk${level}/bausteine.json`),
       ])
+      bausteinFiles.push(bs)
       recapFiles.push(rc)
       if (wu && isReviewed(wu.reviewed)) usageFiles.push(wu)
       for (const [k, v] of practiceByGrammar([gp])) practice.set(k, v)
@@ -256,6 +264,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     wordOrder: introOrder(path),
     recaps: recapsOf(recapFiles),
     unitCounts: unitCounts(lessonFiles),
+    bausteine: bausteinIndex(bausteinFiles),
     words,
     sentences,
     grammar,

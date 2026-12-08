@@ -444,6 +444,28 @@ export interface ExamFile {
   writeChar?: ExamSet<ExamWriteChar>[]
 }
 
+/**
+ * Baustein von Zeichen (content/hskN/bausteine.json): ein sichtbarer Teil, den mehrere Zeichen teilen, mit seiner
+ * Bedeutung; nicht immer das Wörterbuch-Radikal. Eine Einheit (Rolle) führt ihn mit ihren Zeichen-Knoten ein: `chars`
+ * sind Zeichen, die sie schreiben lässt, `known` schon früher geschriebene mit demselben Baustein (zum Wiedererkennen).
+ * Die App zeigt ihn beim Kennenlernen der Zeichen aus `chars` (components/zeichen/LearnCard.svelte).
+ */
+export interface Baustein {
+  /** wie er im Zeichen aussieht, etwa 辶 */
+  part: string
+  /** Bedeutung, kurz („Bewegung“) */
+  de: string
+  unit: string
+  chars: string[]
+  known?: string[]
+}
+
+export interface BausteinFile {
+  level: number
+  bausteine: Baustein[]
+  reviewed?: Reviewed
+}
+
 export interface Sentence {
   id: string
   /** Zeichen mit chinesischen Satzzeichen */

@@ -49,6 +49,7 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
         pose: 'erklaert',
         pages: [page('Zeichen im Lernpfad'), { text: 'Übe selbst unter „Zeichen üben“.', pose: 'freut' }],
       },
+      { id: 'baustein', where: 'Erster Baustein.', pose: 'erklaert', pages: [page('Zeichen aus Bausteinen')] },
       { id: 'zeichenueben', where: 'Zeichen üben.', pose: 'erklaert', pages: [page('Zeichen üben')] },
       { id: 'bewerten', where: 'Erste Abfrage.', pose: 'erklaert', pages: [page('Wie gut wusstest du es?'), { text: 'Ein Wort am Tag.', pose: 'freut' }] },
       { id: 'woerterbuch', where: 'Wörterbuch.', pose: 'erklaert', pages: [page('Wörter aus dem Wörterbuch')] },
@@ -66,7 +67,7 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('20 Hinweise, 24 Seiten')
+    expect(r.summary).toBe('21 Hinweise, 25 Seiten')
   })
 
   it('verlangt einen Prüfvermerk', () => {

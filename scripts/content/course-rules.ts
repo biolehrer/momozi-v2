@@ -57,6 +57,8 @@ import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
 import { checkLessonSize, checkParts } from './part-rules.ts'
 import { checkExamFile } from './exam-rules.ts'
+import { checkBausteine } from './baustein-rules.ts'
+import type { Zerlegung } from './zerlegung.ts'
 import { SYLLABLES } from '../../src/lib/pinyin/syllables.ts'
 import { WordsWithForms } from '../../src/lib/word-forms.ts'
 
@@ -79,6 +81,8 @@ export interface LevelFiles {
   podcasts?: ContentFile
   /** Aufgabensätze für den Abschlusstest der Stufe im HSK-Format (optional, exam-rules.ts) */
   exam?: ContentFile
+  /** Bausteine der Zeichen, die die Stufe schreiben lässt (optional, baustein-rules.ts) */
+  bausteine?: ContentFile
 }
 
 export interface CourseInput {
@@ -92,6 +96,8 @@ export interface CourseInput {
   exceptions?: ReadonlySet<string>
   /** heutiges Datum JJJJ-MM-TT (für Prüfvermerke) */
   today: string
+  /** Zerlegungsdaten der Zeichen (scripts/content/data/zerlegung.json): für Bausteine und Schreiben im Abschlusstest */
+  zerlegung?: Zerlegung
   /**
    * Grenzen der Übungsteile (part-rules.ts) nicht prüfen. Nur für die Mini-Kurse in course-rules.test.ts, die für diese
    * Grenzen zu klein sind; die Grenzen selbst testet part-rules.test.ts. Die Inhaltsprüfung prüft sie immer.
@@ -1031,6 +1037,8 @@ export function checkCourse(input: CourseInput): CourseReport {
     lesson: Lesson
     level: number
     file: string
+    /** id der Einheit (Schriftrolle) */
+    unit: string
   }
   const path: Entry[] = []
   interface NodeEntry {
@@ -1087,7 +1095,7 @@ export function checkCourse(input: CourseInput): CourseReport {
         if (lessonIds.has(o.id)) return c.one(where, 'id doppelt')
         lessonIds.add(o.id)
         if (p.some((x) => x.includes('keine Liste') || x.endsWith(' fehlt'))) return // Form kaputt: Inhalt nicht weiter prüfen
-        path.push({ lesson: o as unknown as Lesson, level: lv.level, file })
+        path.push({ lesson: o as unknown as Lesson, level: lv.level, file, unit: typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}` })
       })
     })
   }
@@ -1161,6 +1169,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       words,
       allowed: (k) => knownNow(k) || (levelOf.get(k) === 'extra' && EXAM_EXTRA_KINDS.includes(kindOf.get(k)!)),
       written,
+      split: input.zerlegung ? (ch) => input.zerlegung!.split(ch) : undefined,
       takenBy: (id) => (sentences.has(id) ? sentences.get(id)!.file : lineFile.get(id)),
       today,
     })
@@ -1173,12 +1182,15 @@ export function checkCourse(input: CourseInput): CourseReport {
   }
   /** Zeichen, die bis hierhin geschrieben werden (write der Lektionen, auch in den Zeichen-Knoten) */
   const writtenChars = new Set<string>()
+  /** je Einheit: Zeichen, die sie schreiben lässt, und die schon vor ihr geschrieben wurden (für die Bausteine) */
+  const unitWriting = new Map<string, { level: number; written: Set<string>; before: Set<string> }>()
   let nextNode = 0
   const nodesUpTo = (idx: number) => {
     while (nextNode < nodes.length && nodes[nextNode].at <= idx) checkNode(nodes[nextNode++])
   }
-  path.forEach(({ lesson: L, level, file }, idx) => {
+  path.forEach(({ lesson: L, level, file, unit }, idx) => {
     nodesUpTo(idx)
+    if (!unitWriting.has(unit)) unitWriting.set(unit, { level, written: new Set(), before: new Set(writtenChars) })
     if (L.kind === 'neu') newSinceTraining++
     else newSinceTraining = 0
     const where = `${file} ${L.id}`
@@ -1379,7 +1391,11 @@ export function checkCourse(input: CourseInput): CourseReport {
       }
     }
     for (const k of L.write ?? []) if (!known.has(k)) c.one(where, `write: „${k}“ ist bis hierhin nicht gelernt`)
-    for (const k of L.write ?? []) for (const ch of k.split('|')[0]) writtenChars.add(ch)
+    for (const k of L.write ?? [])
+      for (const ch of k.split('|')[0]) {
+        writtenChars.add(ch)
+        unitWriting.get(unit)!.written.add(ch)
+      }
     // Lücken
     const usable = new Set([...introducedSentencesOf(L), ...L.review])
     ;(L.drills ?? []).forEach((d: Drill, i) => {
@@ -1430,6 +1446,21 @@ export function checkCourse(input: CourseInput): CourseReport {
     notes.push(`${n} ${n === 1 ? 'Training, Geschichte, Gespräch oder Podcast' : 'Trainings, Geschichten, Gespräche oder Podcasts'} ohne Prüfvermerk: ${ids}`)
   }
 
+  // Bausteine: je Stufe, mit den Einheiten der Stufe und dem, was sie schreiben lassen
+  let bausteinCount = 0
+  for (const lv of levels) {
+    if (!lv.bausteine) continue
+    const { file, data } = lv.bausteine
+    if (!input.zerlegung) {
+      c.one(file, 'Bausteine brauchen die Zerlegungsdaten (scripts/content/data/zerlegung.json)')
+      continue
+    }
+    const units = new Map([...unitWriting].filter(([, u]) => u.level === lv.level))
+    const report = checkBausteine(file, data, lv.level, { units, zerlegung: input.zerlegung, today })
+    c.problems.push(...report.problems) // tragen schon Datei und Baustein
+    bausteinCount += report.count
+  }
+
   for (const [id, { file, s }] of sentences) {
     if (sentenceIntro.has(id) || variantIntro.has(id)) continue
     if (s.of !== undefined) c.one(`${file} ${id}`, `Abwandlung steht in keiner Lektion unter variants (in der Lektion von „${String(s.of)}“ eintragen)`)
@@ -1467,6 +1498,7 @@ export function checkCourse(input: CourseInput): CourseReport {
     counted(textCount('geschichte'), 'Geschichte', 'Geschichten') +
     counted(textCount('gespraech'), 'Gespräch', 'Gespräche') +
     counted(textCount('podcast'), 'Podcast', 'Podcasts') +
-    counted(examSets, 'Aufgabensatz für den Abschlusstest', 'Aufgabensätze für den Abschlusstest')
+    counted(examSets, 'Aufgabensatz für den Abschlusstest', 'Aufgabensätze für den Abschlusstest') +
+    counted(bausteinCount, 'Baustein', 'Bausteine')
   return { problems: c.problems, notes, summary }
 }

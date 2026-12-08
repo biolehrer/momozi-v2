@@ -18,11 +18,12 @@
 //   - Lesen Teil 4: ein Text aus ein bis EXAM_TEXT_LINES Zeilen
 //   - Schreiben 1 (writePart): sechs verschiedene Bausteine (je ein Zeichen) A–F, jeder fehlt in genau einer Aufgabe;
 //     das Wort ist erlaubt, `char` zeigt auf eines seiner Zeichen, `shown` ist ein Baustein, `place` links, rechts,
-//     oben oder unten. Ob gezeigter und fehlender Baustein wirklich das Zeichen ergeben, prüft die Regel erst mit den
-//     Zerlegungsdaten der Zeichenbausteine.
+//     oben oder unten; laut Zerlegungsdaten (`split`) teilt sich das Zeichen genau in gezeigten und fehlenden Baustein,
+//     der fehlende an der Stelle `place`
 //   - Schreiben 2 (writeChar): die Lücke zeigt auf ein Zeichen eines Worts im Satz; das Zeichen hat man bis zum Test
 //     im Lernpfad geschrieben (`written`)
 import type { Word } from '../../src/lib/types.ts'
+import { VARIANTS } from './zerlegung.ts'
 import { EXAM_FORMS, EXAM_ITEMS, examLayout, type ExamForm } from '../../src/lib/exam.ts'
 import { checkReviewed, type Problems } from './rules.ts'
 
@@ -43,6 +44,8 @@ export interface ExamRulesContext {
   allowed: (key: string) => boolean
   /** Zeichen hat man bis zum Abschlusstest geschrieben (Feld `write` der Lektionen) */
   written: (char: string) => boolean
+  /** oberste Ebene der Zerlegung eines Zeichens (zerlegung.ts); ohne: Schreiben 1 nur ohne Zerlegungsprüfung */
+  split?: (char: string) => { op: string; parts: string[] } | undefined
   /** Datei, in der eine Zeilen- oder Satz-ID schon vergeben ist */
   takenBy: (id: string) => string | undefined
   today: string
@@ -331,6 +334,15 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         if (opts.length !== EXAM_SET_CHOICES || !opts.every(oneChar)) problems.push(`${where}: genau ${EXAM_SET_CHOICES} Bausteine (options, A–F), je ein Zeichen`)
         else if (new Set(opts).size !== opts.length) problems.push(`${where}: zwei Bausteine sind gleich`)
         eachOnce(picks, EXAM_SET_CHOICES, where, 'des fehlenden Bausteins in options')
+        if (ctx.split)
+          all.forEach((it, j) => {
+            const missing = opts[picks[j] ?? -1]
+            if (!isObj(it) || typeof it.word !== 'string' || typeof it.shown !== 'string' || typeof missing !== 'string') return
+            const ch = [...it.word.split('|')[0]][it.char as number]
+            if (!ch) return
+            const p = writePartSplit(ch, it.shown, missing, (it.place as string | undefined) ?? 'right', ctx.split!)
+            if (p) problems.push(`${where} ${j ? `items[${j - 1}]` : 'example'}: ${p}`)
+          })
       }
       if (form === 'readReply') {
         sixOptions(s, where, 'Antworten')
@@ -359,4 +371,26 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     })
   }
   return { problems, notes, lineIds, words: [...used], sets }
+}
+
+/**
+ * Schreiben 1: Teilt sich `ch` laut Zerlegung genau in den gezeigten und den fehlenden Baustein, der fehlende an der Stelle
+ * `place`? Gibt sonst die Meldung zurück
+ */
+export function writePartSplit(
+  ch: string,
+  shown: string,
+  missing: string,
+  place: string,
+  split: (char: string) => { op: string; parts: string[] } | undefined,
+): string | undefined {
+  const sp = split(ch)
+  const norm = (x: string) => VARIANTS[x] ?? x
+  if (!sp) return `zu „${ch}“ gibt es keine Zerlegung`
+  const op = place === 'left' || place === 'right' ? '⿰' : '⿱'
+  const where = place === 'left' || place === 'top' ? 0 : 1
+  const want = where === 0 ? [missing, shown] : [shown, missing]
+  if (sp.op !== op || sp.parts.length !== 2 || sp.parts.some((x, i) => norm(x) !== norm(want[i])))
+    return `„${ch}“ ist laut Zerlegung ${sp.op}${sp.parts.join('')}, nicht ${op}${want.join('')} (fehlender Baustein ${place === 'left' ? 'links' : place === 'right' ? 'rechts' : place === 'top' ? 'oben' : 'unten'})`
+  return undefined
 }
