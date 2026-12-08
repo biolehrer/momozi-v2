@@ -5,9 +5,9 @@
 
 <script lang="ts">
   // Bereich „Zeichen üben“ (Kachel unter „Üben“), aus Momozì übernommen: Zeichen mit Strichfolge schreiben, Pinyin, Töne
-  // und Bedeutung abfragen (FSRS), eigene Decks. Oben zwei Reiter (Zeichnen · Decks) und die Lupe für die Wortsuche
+  // und Bedeutung abfragen (FSRS), eigene Decks. Oben zwei Reiter (Schreiben · Decks) und die Lupe für die Wortsuche
   // (ZeichenNav.svelte), unten bleibt die Tab-Leiste. Übungsrunde und freies Zeichnen laufen im Vollbild wie eine Lektion.
-  //   #/zeichen                Zeichnen: Lektionen oder Meine Decks, Lernstand, Üben starten, frei zeichnen
+  //   #/zeichen                Schreiben: Lektionen oder Meine Decks, Lernstand, Üben starten, frei zeichnen
   //   #/zeichen/woerter        Suche (Lupe): geprüfte Wörter, auf Wunsch das Wörterbuch, Auswahl, Vokabelliste einfügen
   //   #/zeichen/decks          Decks: aus den Lektionen, markiert, eigene, HSK 1–6
   //   #/zeichen/deck?id=…      ein Deck
@@ -18,7 +18,7 @@
   //   #/zeichen/pfad?id=…      Zeichen-Knoten im Lernpfad (Zeichen schreiben, dieselbe Übungsrunde)
   //   #/zeichen/frei           frei zeichnen
   // Der Bereich lädt seinen Zustand erst beim ersten Öffnen (initZeichen), damit der Start der App nicht wartet. Er übt
-  // im Akzentrot der App, wie alles unter „Üben“, das zu keiner Einheit gehört. Zwischen Zeichnen und Decks wechselt man
+  // im Akzentrot der App, wie alles unter „Üben“, das zu keiner Einheit gehört. Zwischen Schreiben und Decks wechselt man
   // auch mit einem Wisch (lib/zeichen/swipe.ts); der Wechsel läuft wie ein Folienwechsel (lib/zeichen/slide.ts).
   import { onDestroy } from 'svelte'
   import { route } from '../../lib/router.svelte'
@@ -39,7 +39,7 @@
   initZeichen().catch((e) => (error = e instanceof Error ? e.message : String(e)))
 
   /**
-   * Richtung, aus der der neue Reiter hereingleitet (Wechsel Zeichnen ↔ Decks, per Wisch oder Antippen), nur ohne
+   * Richtung, aus der der neue Reiter hereingleitet (Wechsel Schreiben ↔ Decks, per Wisch oder Antippen), nur ohne
    * Folienwechsel (lib/zeichen/slide.ts): in Browsern ohne View Transitions
    */
   const tab = tabIndex(route.path)

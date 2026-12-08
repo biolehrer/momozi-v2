@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Aufklapp-Auswahl auf der Seite „Zeichnen“: was „Üben starten“ übt, die Zeichen aus den Lektionen oder Meine Decks
+  // Aufklapp-Auswahl auf der Seite „Schreiben“: was „Üben starten“ übt, die Zeichen aus den Lektionen oder Meine Decks
   // (lib/zeichen/settings.ts). Zu jeder Möglichkeit eine kurze Angabe darunter (wie viele Wörter, welche Decks).
   // Schließt bei einem Tipp daneben und mit Esc.
   import Icon from '../Icon.svelte'

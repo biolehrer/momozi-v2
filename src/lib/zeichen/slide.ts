@@ -1,4 +1,4 @@
-// Wechsel zwischen den Reitern Zeichnen und Decks unter „Zeichen üben“ (ebenso Lernen und Tabelle unter „Pinyin
+// Wechsel zwischen den Reitern Schreiben und Decks unter „Zeichen üben“ (ebenso Etappen und Tabelle unter „Pinyin
 // üben“) wie ein Folienwechsel: Der alte Reiter schiebt sich zur Seite hinaus, der neue kommt von der anderen Seite
 // herein und federt am Ende leicht nach. Kopfzeile und Tab-Leiste bleiben stehen. Läuft über die View Transitions des Browsers (Animation in app.css, „Folienwechsel“): Für
 // die Dauer des Wechsels steht die Richtung in data-slide an <html>, nur dann tragen Seite, Knopfleiste, Kopfzeile und

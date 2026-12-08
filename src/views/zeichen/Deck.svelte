@@ -174,7 +174,7 @@
         <label class="row">
           <span class="spacer">
             <span class="block">Unter „Meine Decks“ üben</span>
-            <span class="muted small block">Gilt für „Üben starten“ unter „Zeichnen“</span>
+            <span class="muted small block">Gilt für „Üben starten“ unter „Schreiben“</span>
           </span>
           <input type="checkbox" class="switch" checked={isActive(id)} onchange={(e) => setActive(id, e.currentTarget.checked)} />
         </label>

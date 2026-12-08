@@ -1,5 +1,5 @@
-// Wischen zwischen den Reitern von „Zeichen üben“ (Zeichnen ↔ Decks), „Pinyin üben“ (Lernen ↔ Tabelle) und „Töne“
-// (Lernen ↔ Übersicht), ohne Svelte-Zustand (Tests: swipe.test.ts). Ein Wisch zählt nur, wenn er deutlich waagerecht und zügig ist; senkrechtes
+// Wischen zwischen den Reitern von „Zeichen üben“ (Schreiben ↔ Decks), „Pinyin üben“ (Etappen ↔ Tabelle) und „Töne“
+// (Etappen ↔ Übersicht), ohne Svelte-Zustand (Tests: swipe.test.ts). Ein Wisch zählt nur, wenn er deutlich waagerecht und zügig ist; senkrechtes
 // Scrollen bleibt unberührt. Gewechselt wird nur innerhalb eines Bereichs.
 
 /** Reiter in ihrer Reihenfolge von links nach rechts (wie in ZeichenNav.svelte) */

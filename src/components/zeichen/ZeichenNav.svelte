@@ -1,6 +1,6 @@
 <script lang="ts">
   // Kopfzeile im Bereich „Zeichen üben“, wie in allen Bereichen unter „Üben“ (components/AreaHeader.svelte): Zurück,
-  // Titel, darunter die Reiter (Zeichnen, Decks), rechts die Lupe für die Wortsuche (#/zeichen/woerter) und das Zahnrad für die
+  // Titel, darunter die Reiter (Schreiben, Decks), rechts die Lupe für die Wortsuche (#/zeichen/woerter) und das Zahnrad für die
   // Einstellungen der Übung (neue Wörter am Tag, Abfragearten). Nach der Lupe hat das Suchfeld gleich den Fokus. Die
   // Tab-Leiste unten bleibt sichtbar. Ein Wechsel zwischen Reitern und Suche ersetzt den Eintrag im Verlauf, damit
   // „Zurück“ direkt zu „Üben“ führt.
@@ -14,7 +14,7 @@
   import { QUIZ_HINT, QUIZ_LABEL, QUIZ_TYPES, type QuizType } from '../../lib/zeichen/types'
 
   const TABS = [
-    { path: '/zeichen', label: 'Zeichnen' },
+    { path: '/zeichen', label: 'Schreiben' },
     { path: '/zeichen/decks', label: 'Decks' },
   ] as const
   const SEARCH = '/zeichen/woerter'

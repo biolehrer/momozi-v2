@@ -84,8 +84,9 @@
     Szene, neue Wörter und Grammatik; ein Tipp auf einen Grammatikpunkt öffnet seine ganze Erklärung.
   </p>
   <p class="muted small note">
-    Prototyp: Der Lehrplan ist noch ein Entwurf und kann sich ändern.{#if data.tones}{' '}Die Grundlagen der Töne stehen nicht
-      in den Lektionen, sondern unter „Üben“.{/if}
+    Prototyp: Der Lehrplan ist noch ein Entwurf und kann sich ändern.{#if data.tones}{' '}Pinyin und Töne übst du gründlich
+      unter „Üben“{#if data.aussprache}, einen Überblick gibt vorher der freiwillige Knoten „Aussprache“ vor Lektion 1{/if}.
+      Die Lektionen erklären Tonregeln an ihren Beispielen.{/if}
   </p>
 
   {#if !shown.length}<p class="muted">Noch keine Lektionen.</p>{/if}
