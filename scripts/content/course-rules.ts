@@ -54,7 +54,7 @@ import { parseSpoken, plainHanzi, zhPunctuation } from '../../src/lib/sentence.t
 import { wordKey, type Word } from '../../src/lib/types.ts'
 import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
-import { checkParts } from './part-rules.ts'
+import { checkLessonSize, checkParts } from './part-rules.ts'
 import { checkExamFile } from './exam-rules.ts'
 import { SYLLABLES } from '../../src/lib/pinyin/syllables.ts'
 
@@ -1320,6 +1320,7 @@ export function checkCourse(input: CourseInput): CourseReport {
         return !entry || !readingCard(entry.g)
       }
       c.add(where, checkParts(L, partsOf(L), wordsOf, examplesOf, isRule))
+      c.add(where, checkLessonSize(L, partsOf(L).length, level))
     }
     if (L.parts && !partLists.length) {
       const parts = partsOf(L)

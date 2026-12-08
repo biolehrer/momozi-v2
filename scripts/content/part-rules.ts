@@ -14,6 +14,16 @@ export const PART_GRAMMAR_MAX = 1
 export const PART_SENTENCES_MIN = 4
 /** höchstens so viele eigene Sätze je Teil, damit er nicht länger als etwa 7 Minuten dauert */
 export const PART_SENTENCES_MAX = 9
+/** höchstens so viele Teile je neuer Lektion (etwa 40 Minuten), damit man sie in absehbarer Zeit abschließt */
+export const LESSON_PARTS_MAX = 6
+/** ab dieser HSK-Stufe gilt LESSON_PARTS_MAX; HSK 1 stand schon vorher und behält drei Lektionen mit 8 Teilen */
+export const LESSON_PARTS_FROM_LEVEL = 2
+
+/** Wie viele Teile eine neue Lektion hat: ab HSK LESSON_PARTS_FROM_LEVEL höchstens LESSON_PARTS_MAX */
+export function checkLessonSize(lesson: { kind: string }, parts: number, level: number): Problems {
+  if (lesson.kind !== 'neu' || level < LESSON_PARTS_FROM_LEVEL || parts <= LESSON_PARTS_MAX) return []
+  return [`${parts} Teile, erlaubt sind ab HSK ${LESSON_PARTS_FROM_LEVEL} höchstens ${LESSON_PARTS_MAX} – Lektion in zwei Lektionen teilen`]
+}
 /**
  * Prüft die Teile einer neuen Lektion:
  *   - je Teil höchstens PART_WORDS_MAX neue Wörter und PART_GRAMMAR_MAX neue Regeln

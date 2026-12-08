@@ -1,7 +1,7 @@
 // Prüft die Regeln für Übungsteile: echte Fehler finden, gut gegliederte Lektionen durchlassen.
 import { describe, expect, it } from 'vitest'
 import type { LessonPart } from '../../src/lib/content.ts'
-import { checkParts } from './part-rules.ts'
+import { LESSON_PARTS_MAX, checkLessonSize, checkParts } from './part-rules.ts'
 
 const SENTENCES: Record<string, string[]> = {
   s1: ['你好|ni3 hao3'],
@@ -88,5 +88,17 @@ describe('checkParts', () => {
 
   it('prüft Wiederholungen und Tests nicht auf Teile', () => {
     expect(check([{ review: ['r1', 'r2'] }, { review: ['r3'] }], 'wiederholung')).toEqual([])
+  })
+})
+
+describe('checkLessonSize', () => {
+  it('lässt ab HSK 2 höchstens LESSON_PARTS_MAX Teile je neuer Lektion zu', () => {
+    expect(checkLessonSize({ kind: 'neu' }, LESSON_PARTS_MAX, 2)).toEqual([])
+    expect(checkLessonSize({ kind: 'neu' }, LESSON_PARTS_MAX + 1, 2)[0]).toContain('in zwei Lektionen teilen')
+    expect(checkLessonSize({ kind: 'neu' }, 8, 4)).toHaveLength(1)
+  })
+  it('gilt nicht für HSK 1 und nicht für Tests', () => {
+    expect(checkLessonSize({ kind: 'neu' }, 8, 1)).toEqual([])
+    expect(checkLessonSize({ kind: 'test' }, 9, 2)).toEqual([])
   })
 })
