@@ -157,7 +157,7 @@ def labeled(name, x=0):
 def single(name):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H+48}">{labeled(name)}</svg>'
 def strip(names):
-    # drei Laute nebeneinander (klein im Pfad); groß zeigt die App sie einzeln (single)
+    # drei Laute nebeneinander, nur für die Vorschau; die App zeigt jeden Laut als eigenes Bild (single)
     w=len(names)*W+(len(names)-1)*G
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {H+48}">{"".join(labeled(nm, k*(W+G)) for k,nm in enumerate(names))}</svg>'
 STRIPS = {'zcs': ['z','c','s'], 'zh': ['zh','ch','sh'], 'jqx': ['j','q','x']}
@@ -176,7 +176,7 @@ def pair(a, b, la, lb, vb_w, vb_h):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}">{place(a, 0)}{place(b, vb_w + 16)}{lab(0, la)}{lab(vb_w + 16, lb)}</svg>'
 iue = pair(front('i'), front('u'), 'i', 'ü', 160, 120)
 bp = pair(puff(False), puff(True), 'b', 'p', 150, 138)
-FILES = {'bp': bp, 'jqx': jqx, 'zh': zh, 'zcs': zcs, 'iue': iue}
+FILES = {'bp': bp, 'iue': iue}
 out = os.environ.get('MUND_OUT')
 if out:
     for k, v in FILES.items():

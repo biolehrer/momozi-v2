@@ -34,13 +34,3 @@ export function shuffle<T>(items: readonly T[], rng: Rng): T[] {
   }
   return out
 }
-
-/** bis zu n verschiedene Elemente in zufälliger Reihenfolge */
-export function sample<T>(items: readonly T[], n: number, rng: Rng): T[] {
-  return shuffle(items, rng).slice(0, Math.max(0, n))
-}
-
-/** ein zufälliges Element (undefined bei leerer Liste) */
-export function pick<T>(items: readonly T[], rng: Rng): T | undefined {
-  return items.length ? items[Math.floor(rng() * items.length)] : undefined
-}

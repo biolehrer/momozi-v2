@@ -72,7 +72,7 @@
   import { wordItem, type ItemId } from '../lib/memory'
   import { doneLessons, finishNode, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom, shuffle } from '../lib/rng'
-  import { back, go, route } from '../lib/router.svelte'
+  import { back, route } from '../lib/router.svelte'
   import { streak } from '../lib/streak.svelte'
   import {
     chatSides,

@@ -110,25 +110,6 @@ export function displayPinyin(numeric: string): string {
   return out.join(' ')
 }
 
-/**
- * Zwei Lesungen desselben mehrsilbigen Wortes, die sich nur im neutralen Ton oder in der Tonänderung
- * von 一/不 unterscheiden ("na4 bian1" ~ "na4 bian5", "yi4 qi3" ~ "yi1 qi3"). Einsilbig gilt das nicht:
- * Dort ist ein anderer Ton meist ein anderes Wort (子 zi/zǐ, 过 guo/guò). a, b: normalisierte Zahlen-Pinyin.
- */
-export function isToneVariant(s: string, a: string, b: string): boolean {
-  const A = splitNumeric(a)
-  const B = splitNumeric(b)
-  const chars = [...s]
-  if (A.length !== B.length || A.length < 2) return false
-  return A.every((x, i) => {
-    const y = B[i]
-    if (x.slice(0, -1) !== y.slice(0, -1)) return false
-    const tx = x.slice(-1)
-    const ty = y.slice(-1)
-    return tx === ty || tx === '5' || ty === '5' || chars[i] === '一' || chars[i] === '不'
-  })
-}
-
 /** Hinweis auf weitere richtige Lesungen, z. B. "auch tài yang" (leer, wenn es keine gibt) */
 export function alsoPinyin(alternatives: string[] | undefined): string {
   return alternatives?.length ? 'auch ' + alternatives.map(displayPinyin).join(', ') : ''

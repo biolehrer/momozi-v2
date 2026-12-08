@@ -10,7 +10,6 @@ import { course } from '../course.svelte'
 import { getMeta, setMeta } from '../db'
 import { EXAM_PASS } from '../exam'
 import { SPEAK_PAUSE_MINUTES } from '../lesson/speak'
-import { app } from '../state.svelte'
 import type { MomoPose } from './figure'
 import { fillText, hintDue, lessonOfGrammar, type MomoFile, type MomoHint, type MomoHintId } from './hints'
 

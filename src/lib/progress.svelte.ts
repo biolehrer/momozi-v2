@@ -7,7 +7,7 @@ import { partCount, type PathLesson, type PathNodeEntry } from './content'
 import { db, getMeta, plain } from './db'
 import type { ExamSets, ExamState } from './exam'
 import { MASTERY_XP, readMastered } from './mastery'
-import { isDue, rememberRound, type ItemId, type MemoryItem } from './memory'
+import { rememberRound, type ItemId, type MemoryItem } from './memory'
 import { finishPart, partsDone, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
 import type { Activity, LessonProgress } from './types'
@@ -67,12 +67,6 @@ export function doneLessons(): Set<string> {
 /** geschaffte Teile einer Lektion (eine abgeschlossene zählt ganz), etwa für lib/grammar.ts */
 export function partsDoneOf(lesson: PathLesson): number {
   return partsDone(lessons.get(lesson.id), partCount(lesson))
-}
-
-export function dueCount(now = Date.now()): number {
-  let n = 0
-  for (const i of items.values()) if (isDue(i, now)) n++
-  return n
 }
 
 export async function loadProgress() {
@@ -241,11 +235,6 @@ export async function loadExam(lessonId: string): Promise<{ state: unknown; last
 /** angefangenen Versuch speichern (nach jeder Antwort, jedem Schritt und beim Unterbrechen) */
 export async function saveExam(state: ExamState) {
   await (await db()).put('meta', plain(state), EXAM_KEY + state.lesson)
-}
-
-/** angefangenen Versuch verwerfen (neu anfangen) */
-export async function dropExam(lessonId: string) {
-  await (await db()).delete('meta', EXAM_KEY + lessonId)
 }
 
 /**

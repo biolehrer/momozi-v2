@@ -6,7 +6,6 @@ import {
   currentLevel,
   finishPart,
   frontIndex,
-  lessonStates,
   lessonXp,
   levelSummaries,
   momoIndex,
@@ -73,17 +72,6 @@ describe('buildPath', () => {
     expect([...knownBefore(path, 2)]).toEqual(['a|a1', 'b|b1'])
     expect(sentencesBefore(path, 2)).toEqual(['s1', 's2'])
     expect(knownBefore(path, 0).size).toBe(0)
-  })
-})
-
-describe('lessonStates', () => {
-  const path = buildPath(FILES)
-  it('erste offene Lektion ist dran, der Rest gesperrt', () => {
-    expect(lessonStates(path, new Set())).toEqual(['current', 'locked', 'locked', 'locked'])
-    expect(lessonStates(path, new Set(['h1-l01']))).toEqual(['done', 'current', 'locked', 'locked'])
-  })
-  it('Testmodus: alles frei', () => {
-    expect(lessonStates(path, new Set(['h1-l02']), true)).toEqual(['current', 'done', 'open', 'open'])
   })
 })
 

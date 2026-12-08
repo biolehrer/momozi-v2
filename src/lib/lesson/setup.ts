@@ -13,10 +13,8 @@ import {
   sentencesByGrammar,
   variantIndex,
   variantsReached,
-  type Drill,
   type GrammarPoint,
   type PathLesson,
-  type ReadingText,
   type Sentence,
   type VariantRef,
 } from '../content.ts'

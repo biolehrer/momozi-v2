@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildPath, type GrammarPoint, type Lesson, type LessonFile, type ReadingText, type Sentence } from '../content'
+import { buildPath, type GrammarPoint, type Lesson, type LessonFile, type Sentence } from '../content'
 import type { MemoryItem } from '../memory'
 import type { Word } from '../types'
 import { dueOf, isListening, itemsOf, type Exercise } from './exercises'

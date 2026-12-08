@@ -90,19 +90,6 @@ export function finishPart(
 }
 
 /**
- * Zustand jeder Lektion (gleiche Reihenfolge wie der Pfad): Die erste nicht abgeschlossene ist dran, alles danach
- * ist gesperrt – außer im Testmodus (`unlockAll`), dann ist jede Lektion frei.
- */
-export function lessonStates(path: readonly PathLesson[], done: ReadonlySet<string>, unlockAll = false): LessonState[] {
-  const current = path.findIndex((l) => !done.has(l.id))
-  return path.map((l, i) => {
-    if (done.has(l.id)) return 'done'
-    if (i === current) return 'current'
-    return unlockAll ? 'open' : 'locked'
-  })
-}
-
-/**
  * Stelle des ersten offenen Schritts hinter dem letzten geschafften (nach einem Sprung: ab `start`, der Stelle des
  * ersten Schritts der Einheit, zu der man vorgesprungen ist, placement.ts). Bis hierher ist der Pfad frei, alles danach
  * gesperrt (außer im Testmodus). Freiwillige Knoten zählen nicht. -1: alles geschafft.
