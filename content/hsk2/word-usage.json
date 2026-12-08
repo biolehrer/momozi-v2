@@ -295,6 +295,133 @@
           "text": "„Gut“ ganz allgemein, auch als Antwort „okay“."
         }
       ]
+    },
+    {
+      "id": "spielen",
+      "de": "spielen",
+      "lines": [
+        {
+          "words": [
+            "打|da3"
+          ],
+          "text": "Ballspiele, bei denen man den Ball mit der Hand schlägt oder wirft: 打篮球."
+        },
+        {
+          "words": [
+            "踢|ti1"
+          ],
+          "text": "Ballspiele mit dem Fuß: 踢足球."
+        },
+        {
+          "words": [
+            "玩|wan2"
+          ],
+          "text": "Spielen ohne Sportart, sich vergnügen: 孩子们在外边玩。"
+        }
+      ],
+      "tip": "Bei Ballspielen sagt das Verb, womit man den Ball spielt: mit der Hand oder mit dem Fuß. Ohne Ball heißt „spielen“ meist 玩.",
+      "quiz": [
+        {
+          "text": "„Fußball spielen“",
+          "answer": "踢|ti1",
+          "wrong": [
+            "打|da3",
+            "玩|wan2"
+          ]
+        },
+        {
+          "text": "„Die Kinder spielen draußen.“",
+          "answer": "玩|wan2",
+          "wrong": [
+            "打|da3",
+            "踢|ti1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laufen",
+      "de": "laufen, joggen",
+      "lines": [
+        {
+          "words": [
+            "跑步|pao3 bu4"
+          ],
+          "text": "Laufen als Sport, joggen; steht ohne Objekt: 我每天跑步。"
+        },
+        {
+          "words": [
+            "跑|pao3"
+          ],
+          "text": "Rennen, schnell laufen: 孩子们在外边跑。"
+        }
+      ],
+      "tip": "Wer als Sport läuft, 跑步. Wer einfach rennt, 跑.",
+      "quiz": [
+        {
+          "text": "„Joggen ist mein Hobby.“",
+          "answer": "跑步|pao3 bu4",
+          "wrong": [
+            "跑|pao3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "und-mit",
+      "de": "und, mit",
+      "lines": [
+        {
+          "words": [
+            "和|he2"
+          ],
+          "text": "Verbindet zwei Wörter: 我和你."
+        },
+        {
+          "words": [
+            "跟|gen1"
+          ],
+          "text": "Mit wem man etwas tut, gesprochen auch „und“ zwischen Personen: 我跟朋友一起去。 Allein heißt 跟 auch „folgen“: 跟我来！"
+        }
+      ],
+      "tip": "Zwischen zwei Personen passen beide: 我和你, 我跟你. Nur 跟 heißt auch „folgen“.",
+      "quiz": [
+        {
+          "text": "„Komm mit!“ (wörtlich: Folge mir!)",
+          "answer": "跟|gen1",
+          "wrong": [
+            "和|he2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schwimmen",
+      "de": "schwimmen",
+      "lines": [
+        {
+          "words": [
+            "游泳|you2 yong3"
+          ],
+          "text": "Schwimmen als Tätigkeit, steht ohne Objekt: 我喜欢游泳。"
+        },
+        {
+          "words": [
+            "游|you2"
+          ],
+          "text": "Das Verb allein, meist wenn etwas dazukommt: 你游吧。"
+        }
+      ],
+      "tip": "Allein sagt man meist 游泳. 游 steht, wenn etwas dazukommt, etwa wie schnell jemand schwimmt.",
+      "quiz": [
+        {
+          "text": "„Ich schwimme gern.“",
+          "answer": "游泳|you2 yong3",
+          "wrong": [
+            "游|you2"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -340,6 +467,20 @@
         "点|dian3"
       ],
       "why": "Deutsches „Uhr“ mit zwei Bedeutungen: 手表 ist die Armbanduhr, 点 die Uhrzeit (acht Uhr)."
+    },
+    {
+      "words": [
+        "打|da3",
+        "打电话|da3 dian4 hua4"
+      ],
+      "why": "Deutsches „anrufen“: 打电话 ist 打 mit seinem Objekt 电话. Allein übt der Kurs 打 als „spielen“ bei Ballspielen."
+    },
+    {
+      "words": [
+        "动|dong4",
+        "走|zou3"
+      ],
+      "why": "Deutsches „sich bewegen“: 走 heißt im Kurs „gehen, weggehen“, 动 „sich rühren“ (我不想动)."
     }
   ]
 }
