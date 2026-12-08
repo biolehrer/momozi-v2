@@ -28,13 +28,13 @@ async function call(path: string, password: string, init: RequestInit = {}): Pro
       },
     })
   } catch {
-    throw new RemoteError('offline', 'Keine Verbindung zum Abgleich-Dienst.')
+    throw new RemoteError('offline', 'Keine Verbindung zum Sync-Dienst.')
   } finally {
     clearTimeout(timer)
   }
   if (res.status === 401) throw new RemoteError('password', 'Das Zugangswort stimmt nicht.')
   if (!res.ok && res.status !== 409)
-    throw new RemoteError('server', `Der Abgleich-Dienst meldet einen Fehler (${res.status}).`)
+    throw new RemoteError('server', `Der Sync-Dienst meldet einen Fehler (${res.status}).`)
   return res
 }
 
