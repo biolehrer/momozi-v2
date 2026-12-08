@@ -4118,6 +4118,16 @@
           }
         },
         {
+          "id": "h2-pc05",
+          "title": "Die Nacht vor der Prüfung",
+          "goal": "Du hörst, wie Xinyi und Haoran für Prüfungen lernen, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l19",
           "title": "Fertig!",
           "goal": "Du kannst sagen, was fertig ist, was du gelernt hast und was erst danach kommt.",
@@ -4325,6 +4335,16 @@
           }
         },
         {
+          "id": "h2-cv05",
+          "title": "Eine Frage zur Prüfung",
+          "goal": "Du spielst Lena und fragst Herrn Wang, was du in der Prüfung falsch gemacht hast.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l20",
           "title": "Die große Prüfung",
           "goal": "Du kannst erzählen, wer dich etwas tun lässt, und von Schule und Prüfungen in China sprechen.",
@@ -4477,6 +4497,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-st05",
+          "title": "Die Beste der Klasse",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"

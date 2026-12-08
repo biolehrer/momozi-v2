@@ -672,6 +672,172 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-st05",
+      "title": "Die Beste der Klasse",
+      "scene": "Xinyi war eine sehr gute Schülerin. Jetzt hilft sie Lena beim Chinesischlernen.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h2-st05-01",
+          "zh": "欣怡上高中的时候，是班里的第一名。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "上|shang4",
+            "高中|gao1 zhong1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "是|shi4",
+            "班|ban1",
+            "里|li3",
+            "的|de5",
+            "第|di4",
+            "一|yi1",
+            "名|ming2"
+          ],
+          "spoken": "xin1 yi2/shang4/gao1 zhong1/de5/shi2 hou5 , shi4/ban1/li5/de5/di4/yi1/ming2 .",
+          "de": "In der Oberstufe war Xinyi die Beste ihrer Klasse.",
+          "lit": "Als Xinyi in die Oberstufe ging, war sie in der Klasse die Nummer eins."
+        },
+        {
+          "id": "h2-st05-02",
+          "zh": "她妈妈每天晚上都让她学习。",
+          "words": [
+            "她|ta1",
+            "妈妈|ma1 ma5",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "让|rang4",
+            "她|ta1",
+            "学习|xue2 xi2"
+          ],
+          "spoken": "ta1/ma1 ma5/mei3/tian1/wan3 shang5/dou1/rang4/ta1/xue2 xi2 .",
+          "de": "Ihre Mutter ließ sie jeden Abend lernen."
+        },
+        {
+          "id": "h2-st05-03",
+          "zh": "现在欣怡教丽娜汉语。",
+          "words": [
+            "现在|xian4 zai4",
+            "欣怡|xin1 yi2",
+            "教|jiao1",
+            "丽娜|li4 na4",
+            "汉语|han4 yu3"
+          ],
+          "spoken": "xian4 zai4/xin1 yi2/jiao1/li4 na4/han4 yu3 .",
+          "de": "Jetzt bringt Xinyi Lena Chinesisch bei.",
+          "lit": "Jetzt unterrichtet Xinyi Lena in Chinesisch."
+        },
+        {
+          "id": "h2-st05-04",
+          "zh": "她让丽娜每天晚上写十个汉字。",
+          "words": [
+            "她|ta1",
+            "让|rang4",
+            "丽娜|li4 na4",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "写|xie3",
+            "十|shi2",
+            "个|ge4",
+            "汉字|han4 zi4"
+          ],
+          "spoken": "ta1/rang4/li4 na4/mei3/tian1/wan3 shang5/xie3/shi2/ge5/han4 zi4 .",
+          "de": "Sie lässt Lena jeden Abend zehn Schriftzeichen schreiben."
+        },
+        {
+          "id": "h2-st05-05",
+          "zh": "丽娜想去看电影，欣怡不让她去。",
+          "words": [
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "去|qu4",
+            "看|kan4",
+            "电影|dian4 ying3",
+            "欣怡|xin1 yi2",
+            "不|bu4",
+            "让|rang4",
+            "她|ta1",
+            "去|qu4"
+          ],
+          "spoken": "li4 na4/xiang3/qu4/kan4/dian4 ying3 , xin1 yi2/bu2/rang4/ta1/qu4 .",
+          "de": "Lena möchte ins Kino gehen. Xinyi lässt sie nicht gehen.",
+          "lit": "Lena möchte einen Film sehen gehen, Xinyi lässt sie nicht gehen."
+        },
+        {
+          "id": "h2-st05-06",
+          "zh": "丽娜觉得，欣怡是她的第二个妈妈！",
+          "words": [
+            "丽娜|li4 na4",
+            "觉得|jue2 de5",
+            "欣怡|xin1 yi2",
+            "是|shi4",
+            "她|ta1",
+            "的|de5",
+            "第|di4",
+            "二|er4",
+            "个|ge4",
+            "妈妈|ma1 ma5"
+          ],
+          "spoken": "li4 na4/jue2 de5 , xin1 yi2/shi4/ta1/de5/di4/er4/ge5/ma1 ma5 !",
+          "de": "Lena findet, Xinyi ist ihre zweite Mutter!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie war Xinyi in der Oberstufe?",
+          "options": [
+            "die Beste ihrer Klasse",
+            "die Zweitbeste ihrer Klasse",
+            "die Jüngste ihrer Klasse"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie viele Schriftzeichen soll Lena jeden Abend schreiben?",
+          "options": [
+            "zehn",
+            "zwei",
+            "hundert"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h2-st05-02",
+          "gap": 6,
+          "wrong": [
+            "在|zai4",
+            "比|bi3"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h2-st05-03",
+          "gap": 2,
+          "wrong": [
+            "学|xue2",
+            "说|shuo1"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "高中|gao1 zhong1",
+            "汉字|han4 zi4",
+            "妈妈|ma1 ma5",
+            "电影|dian4 ying3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
     }
   ]
 }
