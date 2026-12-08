@@ -96,7 +96,7 @@ Zwischen den Lektionen stehen in `lessons.json` weitere Knoten. Sie haben nur `i
 ### Im Pfad
 
 - Ein Knoten erscheint, wenn er einen gültigen Prüfvermerk hat und vor dem Ende des Pfads steht (der Pfad endet vor der ersten Lektion ohne Vermerk). Geschichte, Gespräch und Podcast brauchen zusätzlich einen geprüften Text.
-- Ein Knoten zählt wie eine Lektion mit einem Teil. Dran ist der erste offene Schritt hinter dem zuletzt geschafften (`frontIndex`); was davor offen blieb, etwa ein später hinzugekommenes Training, bleibt frei und hält nichts auf.
+- Ein Knoten zählt wie eine Lektion mit einem Teil. Dran ist der erste offene Schritt hinter dem zuletzt geschafften (`frontIndex`); was davor offen blieb, etwa ein später hinzugekommenes Training, bleibt frei und hält nichts auf. Gesperrtes bleibt auch über seine Adresse gesperrt (`src/lib/path/access.ts`).
 - Reihenfolge: `pathSteps` in `src/lib/content.ts`, Zustand: `stepStates` und `momoIndex` in `src/lib/progress.ts`. Die Darstellung als Handrolle je Einheit rechnet `src/lib/path/roll.ts` (Stationen, Landschaft, Weg), die Bewegung nach der Rückkehr `src/lib/path/path-return.ts`, das Siegel 好 am bestandenen Test `src/lib/path/stamp.ts`, die Symbole der Knotenarten `src/lib/icons.ts`. Das Siegel am Ende jeder Rolle kommt aus `recap.json`.
 - Übersicht einer Einheit: `unitOverview` in `src/lib/syllabus.ts`. Meisterprüfung je Rolle (freiwillig, bis zu 40 schwere Aufgaben, drei Fehler erlaubt): `src/lib/path/mastery.ts` und `planMastery` in `src/lib/lesson/plan.ts`. Vorspringen mit Einstufungstest: `src/lib/path/placement.ts`.
 
@@ -159,7 +159,7 @@ Im Gespräch spricht jede Zeile jemand aus `speakers`, und `role` sagt, wessen R
 
 - `questions`: die Aufgaben nach dem Text (Abschnitt „Aufgaben zum Text“).
 - `reviewed`: Prüfvermerk des Texts. Ein geprüfter Knoten darf nur auf einen geprüften Text zeigen.
-- Aufnahmen: Jede Zeile ist mit der Stimme ihres Sprechers vertont, in der Audiodatenbank unter der Zeilen-ID (Abschnitt `sentences`, `p` = `spoken`, Männerzeilen im Index der Männerstimme). Ohne eigene Aufnahme, etwa nach einer Änderung von `spoken`, fehlt der Lautsprecher an der Zeile; aus Wort-Aufnahmen zusammengesetzt wird hier nichts, damit die Stimmen zu den Sprechern passen.
+- Aufnahmen (Gespräche und Podcasts; Geschichten bleiben bewusst ohne Vorlesen, geübt wird dort das Lesen): Jede Zeile ist mit der Stimme ihres Sprechers vertont, in der Audiodatenbank unter der Zeilen-ID (Abschnitt `sentences`, `p` = `spoken`, Männerzeilen im Index der Männerstimme). Ohne eigene Aufnahme, etwa nach einer Änderung von `spoken`, fehlt der Lautsprecher an der Zeile; aus Wort-Aufnahmen zusammengesetzt wird hier nichts, damit die Stimmen zu den Sprechern passen.
 
 ### Aufgaben zum Text
 
@@ -178,7 +178,7 @@ Beim Lesen gibt es keine Übersetzung ganzer Sätze. Ein Tipp auf ein Wort deckt
 ### Wo die Knoten stehen und was die Texte dürfen
 
 - Ein Training nach etwa 8 bis 15 neuen Übungsteilen, mindestens eins je Einheit, nie direkt vor dem Test. In HSK 1 sind das 9 Trainings.
-- Je Einheit eine Geschichte, ein Gespräch und ein Podcast. Die Geschichte steht direkt vor dem Test. Das Gespräch steht hinter der Lektion, mit der die Wörter seiner Szene vollständig sind. Der Podcast steht direkt nach einem Training oder, wenn seine Wörter erst danach vollständig sind, hinter der Lektion, mit der sie es sind. Jeder Text handelt vom Thema seiner Einheit und übt die Wörter und die Grammatik ihrer letzten Lektionen.
+- Je Einheit eine Geschichte, ein Gespräch und ein Podcast. Die Geschichte steht als letzter Knoten aus `lessons.json` vor dem Test; zwischen ihr und dem Test fügt der Pfad noch den Knoten „Zeichen schreiben“ ein (Abschnitt „Knoten, die der Pfad selbst einfügt“). Das Gespräch steht hinter der Lektion, mit der die Wörter seiner Szene vollständig sind. Der Podcast steht direkt nach einem Training oder, wenn seine Wörter erst danach vollständig sind, hinter der Lektion, mit der sie es sind. Jeder Text handelt vom Thema seiner Einheit und übt die Wörter und die Grammatik ihrer letzten Lektionen.
 - Die Texte handeln von den festen Figuren (`docs/figuren-und-szenen.md`) und sind eigene Texte, keine Übernahmen aus anderen Lehrwerken oder Seiten.
 - Sie nutzen nur Wörter und Grammatik, die bis zum Knoten eingeführt sind. Die Wörter kontrolliert die Inhaltsprüfung, die Grammatik nicht: Sie wird beim Schreiben gegen die bis dahin eingeführten Grammatikpunkte geprüft (zum Beispiel kein 了 nach dem Verb vor der Lektion, die es einführt).
 - Die Texte sind kurz und einfach: Eine Geschichte hat 3 bis 6 kurze Zeilen, ein Gespräch 5 bis 8, ein Podcast 6 bis 12.
@@ -275,6 +275,8 @@ Wann etwas geschieht (早上, 明天, 今年, 八点, 星期天 …), steht vor 
 ```
 
 Erklärt wird direkt auf Deutsch, ohne Englisch als Zwischensprache. Beispielsätze sind Satz-IDs und müssen spätestens in der Lektion eingeführt sein, die den Punkt einführt. Grammatik ohne Prüfvermerk zeigt die App nicht.
+
+Verweise auf andere Lektionen stehen als Platzhalter `{lektion:<Grammatik-ID>}` im Text („kommt in Lektion {lektion:h1-g67}“); die App setzt die Nummer der Lektion ein, die den Punkt einführt (`fillLessonRefs` in `src/lib/content.ts`). Feste Nummern lässt die Inhaltsprüfung nicht durch, weil sie still falsch würden, sobald eine Lektion eingeschoben wird.
 
 Nach jeder Erklärung baut man gleich Sätze mit genau dieser Regel, bevor die nächste kommt. Dafür stehen unter `examples` mindestens zwei Lernsätze (`sentences`) der Lektion, die den Punkt einführt. Ist ein Lernsatz Beispiel mehrerer Punkte derselben Lektion, gehört er zum letzten davon, damit keine Regel vor ihrer Erklärung gebaut wird (`sentencesByGrammar` in `src/lib/content.ts`, genutzt von Prüfung und Ablauf). Kultur-Einschübe zählen dabei wie Grammatik.
 
@@ -625,7 +627,8 @@ Tests einer Einheit lassen jeden Satz ihres Teils verstehen und bauen, dazu Paar
 - Zusammengesetzte Wörter liegen im Übungsblock im Wechsel ganz oder in bekannte Wörter mit denselben Silben zerlegt als Bausteine (你好 oder 你 + 好); richtig ist der gebaute Satz, nicht die Bausteine.
 - Satzzeichen wählt man nicht selbst, das Antwortfeld setzt sie. Eine andere richtige Stellung (`alt`, Anrede am anderen Ende) gilt als „Auch richtig!“ mit dem Grund und dem Satz des Kurses daneben.
 - Ablenker beim Bauen: drei nach der Übersetzung, zwei nach dem Gehörten, zusammen höchstens neun Bausteine (`TILE_DISTRACTORS`, `MAX_TILES`). Es sind bekannte Wörter, zuerst solche, die im Kurs mit den Wörtern des Satzes vorkommen (他 statt 她, 德国 statt 中国, 买 statt 卖). Kein Ablenker darf eine zweite richtige Lösung ergeben. Deshalb fallen heraus: Füllwörter, die man zusätzlich einbauen könnte (的, 了, 很, 是, 这个 …), gleichbedeutende und austauschbare Wörter (想 und 要, 大家 und 你们), Wörter, die zu einem Wort des Satzes ebenso gut dazukommen dürften (吃 nach 喜欢, 天气 bei 冷), Pronomen in Sätzen ohne Pronomen, alles, was der deutsche Satz ausspricht, 吗 in Fragen, nach dem Gehörten Gleichklingendes (他 und 她) und jedes Wort, mit dem sich ein anderer Satz des Kurses mit derselben Übersetzung legen ließe. Regeln: `src/lib/lesson/distractors.ts`.
-- Ablenker bei Wortabfragen sind zuerst schon gelernte Wörter, damit man ein neues Wort nicht daran erkennt, dass die anderen Antworten fremd sind (`wordOptions`). Beim Verstehen eines Satzes stehen vier Übersetzungen zur Wahl; bis zu zwei falsche teilen Wörter mit dem Satz, damit man ihn wirklich lesen muss, und keine darf dasselbe sagen können (`mightMeanSame`, `translationOptions`).
+- Ablenker bei Wortabfragen sind zuerst schon gelernte Wörter, damit man ein neues Wort nicht daran erkennt, dass die anderen Antworten fremd sind (`wordOptions`). Gleich nach der Vorstellung kommen sie nur aus Bekanntem und den Wörtern, die der Teil schon gezeigt hat, nie aus solchen, deren Karte erst noch kommt; dann sind es lieber drei Antworten als vier (`introChoice` in `src/lib/lesson/plan.ts`).
+- Die Bausteine liegen nie schon als Lösung da: Ergeben die Bausteine des Satzes in der Auswahl von links nach rechts eine richtige Antwort, tauschen zwei die Plätze (`unsolvedOrder` in `src/lib/lesson/answer.ts`). Beim Verstehen eines Satzes stehen vier Übersetzungen zur Wahl; bis zu zwei falsche teilen Wörter mit dem Satz, damit man ihn wirklich lesen muss, und keine darf dasselbe sagen können (`mightMeanSame`, `translationOptions`).
 
 ### Pinyin über den Zeichen
 
@@ -643,7 +646,7 @@ In jeder Stufe zeigen die Vorstellung neuer Wörter und die Lösung nach einer A
 
 - **Zeichen tippen** (`src/lib/lesson/typing.ts`, Eingabe `ime.ts`): in den Runden des Lernpfads, nie bei Neuem. In HSK 1 erst gegen Ende von Einheit 1 und bis Einheit 2 nur bei Wörtern, ab Einheit 3 ab und zu auch ein kurzer Satz (`typingStage`); höchstens drei Abfragen je Runde, davon höchstens ein Satz. Man tippt Pinyin ohne Töne auf einer Tastatur der App und wählt die Zeichen aus einer Leiste, die anders als eine echte Tastatur fair ist: nur Zeichen aus den geprüften HSK-Listen, Gelerntes zuerst, nichts, was genau gleich klingt. Eine eigene Tastatur, weil kaum ein Anfänger eine chinesische eingerichtet hat.
 - **Schreiben** (`src/lib/lesson/writing.ts`): Teile, Trainings und Wiederholungen streuen Schreibübungen ein (höchstens eine je Teil, zwei je Training oder Wiederholung), nur für Wörter, die man schon einmal geschrieben hat. Das Ergebnis geht in den Lernstand von „Zeichen üben“. Der Schalter „Zeichen schreiben im Lernpfad“ nimmt sie zusammen mit den Zeichen-Knoten heraus.
-- **Sprechen** (`src/lib/lesson/speak.ts`): höchstens drei Sprechübungen je Runde, je eine direkt nach der Abfrage eines Worts mit einer oder zwei Silben. Die App prüft auf dem Gerät Ton, groben Laut und Hauch (`src/lib/speech/word-check.ts`) und urteilt nachsichtig: lieber durchlassen als frustrieren. Sprechübungen zählen nicht als Antwort und ändern die Lernkartei nur still als Schwäche. „Gerade nicht“ blendet sie 20 Minuten aus; einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht.
+- **Sprechen** (`src/lib/lesson/speak.ts`): höchstens drei Sprechübungen je Runde, je eine direkt nach der Abfrage eines Worts mit einer oder zwei Silben. Die App prüft auf dem Gerät Ton, groben Laut und Hauch (`src/lib/speech/word-check.ts`) und urteilt nachsichtig: lieber durchlassen als frustrieren. Sprechübungen zählen nicht als Antwort und ändern die Lernkartei nur still als Schwäche. „Gerade nicht“ blendet sie 20 Minuten aus; einen Schalter zum dauerhaften Ausschalten gibt es bewusst nicht. Geht das Mikrofon nicht (gesperrt, keins da), führt „Ohne Mikrofon weiter“ aus der Übung, und bis zur nächsten gelungenen Aufnahme kommen keine Sprechübungen mehr.
 
 ### Runden und Rückmeldung
 

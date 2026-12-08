@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount } from 'svelte'
+  import { onMount, untrack } from 'svelte'
   import TabBar from './components/TabBar.svelte'
   import Icon from './components/Icon.svelte'
   import Logo from './components/Logo.svelte'
@@ -8,13 +8,16 @@
   import { introducedSentencesOf, newWordsOf } from './lib/content'
   import { course } from './lib/course.svelte'
   import { scheduleWarmUp } from './lib/offline.svelte'
+  import { routeTarget, targetLocked } from './lib/path/access'
+  import { canMaster } from './lib/path/mastery'
   import { unitStart } from './lib/path/placement'
-  import { nextLesson } from './lib/progress'
+  import { nextLesson, stepStates, unitsDone } from './lib/progress'
   import { doneLessons, progress } from './lib/progress.svelte'
   import { dismissMomo, momo } from './lib/momo/momo.svelte'
   import { applyUpdate, pwa } from './lib/pwa.svelte'
   import { go, route } from './lib/router.svelte'
   import { app, initApp } from './lib/state.svelte'
+  import { dbState } from './lib/db-state.svelte'
   import { initSync } from './lib/sync/auto.svelte'
   import Aussprache from './views/Aussprache.svelte'
   import ClipExample from './views/clips/ClipExample.svelte'
@@ -23,6 +26,7 @@
   import GrammarList from './views/GrammarList.svelte'
   import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
+  import Locked from './views/Locked.svelte'
   import Path from './views/Path.svelte'
   import PinyinArea from './views/pinyin/PinyinArea.svelte'
   import PinyinStage from './views/pinyin/PinyinStage.svelte'
@@ -109,6 +113,22 @@
       '/aussprache',
     ].includes(route.path),
   )
+  /**
+   * Gesperrter Schritt des Lernpfads, über seine Adresse geöffnet (lib/path/access.ts): Hinweis statt der Seite. Zählt
+   * beim Öffnen; was währenddessen frei wird (die Lektion geschafft), ändert an der offenen Seite nichts.
+   */
+  const locked = $derived.by(() => {
+    const target = routeTarget(route.path, route.query)
+    const data = course.data
+    if (!target || !data || !app.ready) return null
+    return untrack(() => {
+      const done = doneLessons()
+      const unlockAll = app.settings.unlockAll
+      const states = stepStates(data.steps, done, unlockAll, unitStart(data.steps, progress.jump))
+      const sealed = unitsDone(data.steps, done)
+      return targetLocked(target, data.steps, states, (u) => canMaster(u, sealed, unlockAll)) ? target : null
+    })
+  })
   const zeichenArea = $derived(route.path === '/zeichen' || route.path.startsWith('/zeichen/'))
   /** „Zeichen üben“ (mit Hanzi Writer und FSRS) erst beim ersten Öffnen laden, damit der Start nicht darauf wartet */
   let zeichenModule: Promise<typeof import('./views/zeichen/ZeichenArea.svelte')> | null = null
@@ -165,11 +185,19 @@
     <button class="btn" onclick={() => location.reload()}>Neu laden</button>
   </div>
 {:else if !app.ready}
-  <div class="splash" role="status" aria-label="Lädt"><Logo size={88} /></div>
+  <div class="splash" role="status" aria-label="Lädt">
+    <Logo size={88} />
+    {#if dbState.wait === 'blocked'}
+      <!-- die neue Datenbank wartet auf ein Fenster mit älterer App (lib/db.ts) -->
+      <p class="splash-note">Momozì 2 ist noch in einem anderen Fenster offen. Schließe es, dann geht es hier weiter.</p>
+    {/if}
+  </div>
 {:else}
   <div class="shell" class:nav={!focus} class:narrow {@attach observeFit}>
     {#key viewKey}
-      {#if route.path === '/toene-ueben'}
+      {#if locked}
+        <Locked target={locked} />
+      {:else if route.path === '/toene-ueben'}
         <TonePractice />
       {:else if route.path === '/toene/etappe'}
         <ToneStage />
@@ -225,7 +253,13 @@
     {/key}
     {#if !focus}<TabBar />{/if}
     {#if momo.open}<MomoLayer />{/if}
-    {#if pwa.needRefresh}
+    {#if dbState.wait === 'outdated'}
+      <!-- ein anderes Fenster hat eine neuere App geöffnet; dieses hat seine Datenbank dafür geschlossen (lib/db.ts) -->
+      <div class="update fade-in" role="alert">
+        <span class="grow">In einem anderen Fenster läuft eine neuere Version. Lade neu, damit dein Lernstand gespeichert wird.</span>
+        <button class="btn small primary" onclick={() => location.reload()}>Neu laden</button>
+      </div>
+    {:else if pwa.needRefresh}
       <div class="update fade-in" role="status">
         <span class="grow">Neue Version verfügbar</span>
         <button class="btn small primary" onclick={applyUpdate}>Aktualisieren</button>
@@ -260,7 +294,16 @@
   .splash {
     min-height: 100dvh;
     display: flex;
+    flex-direction: column;
+    gap: 20px;
     align-items: center;
     justify-content: center;
+  }
+  .splash-note {
+    max-width: 300px;
+    margin: 0;
+    padding: 0 16px;
+    text-align: center;
+    color: var(--muted);
   }
 </style>

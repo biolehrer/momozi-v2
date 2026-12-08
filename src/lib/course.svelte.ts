@@ -37,6 +37,7 @@ import {
   type WordPart,
   type WordPartsFile,
   withAussprache,
+  withLessonRefs,
   withoutWriting,
   zeichenNodes,
 } from './content'
@@ -62,7 +63,7 @@ export interface Course extends CourseIndex {
   wordLevel: ReadonlyMap<string, number>
   /** Satz-IDs je Stufe (content/hskN/sentences.json), etwa für „Für unterwegs laden“ in den Optionen */
   levelSentences: ReadonlyMap<number, readonly string[]>
-  /** Bereich „Töne“ unter Zeichen */
+  /** Bereich „Töne“ unter „Üben“ */
   tones: ToneFile | null
   /** Bereich „Pinyin üben“ (content/pinyin.json), nur mit Prüfvermerk */
   pinyin: PinyinFile | null
@@ -196,6 +197,8 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     }),
   )
   const path = buildPath(lessonFiles)
+  // Verweise auf Lektionen in den Grammatiktexten ({lektion:…}) als Nummern, wie sie im Pfad stehen
+  for (const [id, g] of grammar) grammar.set(id, withLessonRefs(g, path))
   const fromFiles = buildNodes(lessonFiles, path).filter((n) => n.kind === 'training' || texts.has(n.id))
   // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte); ist „Zeichen
   // schreiben im Lernpfad“ aus (Optionen), läuft der Pfad ohne sie. Beide Fassungen stehen fest, der Schalter wählt

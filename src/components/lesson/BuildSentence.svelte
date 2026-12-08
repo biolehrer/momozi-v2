@@ -5,6 +5,7 @@
   // die Anrede am anderen Ende ergibt (lib/lesson/answer.ts). Satzzeichen stehen von selbst im Antwortfeld. Ist die
   // Antwort „auch richtig“, markiert das Antwortfeld, was anders steht als im Kurs, und die Rückmeldung (Lesson.svelte)
   // markiert dasselbe im Satz des Kurses (differingParts).
+  // Liegen die Bausteine des Satzes schon in einer richtigen Folge da, tauschen zwei die Plätze (unsolvedOrder).
   // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin/pinyin-mode.ts).
   // Ein angetippter Baustein gleitet an seinen Platz im Antwortfeld und beim Zurücknehmen wieder in die Auswahl (FLIP,
   // 200 ms); die übrigen rücken weich nach. Im Antwortfeld lassen sich Bausteine ziehen: an eine andere Stelle
@@ -21,7 +22,7 @@
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
-  import { addressCheck, answerLayout, checkBuild, differingParts, type AlsoRight } from '../../lib/lesson/answer'
+  import { addressCheck, answerLayout, checkBuild, differingParts, unsolvedOrder, type AlsoRight } from '../../lib/lesson/answer'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { dropIndex, moved } from '../../lib/lesson/reorder'
   import { isTimeOrder } from '../../lib/lesson/time-order'
@@ -40,12 +41,16 @@
 
   const data = course.data!
   const s = $derived(data.sentences.get(ex.id)!)
-  const tiles = $derived(ex.tiles.map((key, id) => ({ id, key, w: data.words.get(key)! })))
+  const isAddress = addressCheck(data.names)
+  /** Bausteine in der Auswahl; liegen die des Satzes schon richtig, tauschen zwei die Plätze (unsolvedOrder) */
+  const tiles = $derived.by(() => {
+    const words = ex.tiles.map((key) => data.words.get(key)!)
+    return unsolvedOrder(s, words, isAddress).map((i, id) => ({ id, key: ex.tiles[i], w: words[i] }))
+  })
   let chosen = $state<number[]>([])
   let checked = $state<boolean | null>(null)
   /** Stellen im Antwortfeld, die bei „auch richtig“ anders stehen als im Kurs */
   let marked = $state<number[]>([])
-  const isAddress = addressCheck(data.names)
   /** Personennamen (Zeichen): Subjekt, vor oder nach dem die Zeitangabe stehen darf (isTimeOrder) */
   const nameHanzi = new Set([...(data.names ?? [])].map((k) => k.split('|')[0]))
   /** Antwortfeld: gewählte Bausteine mit den Satzzeichen des Satzes an ihrer Stelle */

@@ -444,6 +444,29 @@ describe('planLesson', () => {
     expect([...introduced].sort()).toEqual([...LESSON.words].sort())
   })
 
+  it('Ablenker gleich nach der Vorstellung: nie ein Wort des Teils, dessen Karte erst noch kommt', () => {
+    for (const seed of [1, 2, 3, 4, 5]) {
+      const known = new Set(['你好|ni3 hao3', '你|ni3', '好|hao3', '谢谢|xie4 xie5', '再见|zai4 jian4'])
+      const p = planLesson(LESSON, { ...ctx(seed), isKnown: (k) => known.has(k) })
+      const introduced = new Set<string>()
+      for (const e of p) {
+        if (e.kind === 'word-intro') introduced.add(e.key)
+        if (e.kind === 'grammar') break
+        if (e.kind === 'word-choice') for (const k of e.options) if (LESSON.words.includes(k)) expect(introduced.has(k)).toBe(true)
+      }
+    }
+  })
+
+  it('ganz am Anfang (nichts bekannt): lieber drei Antworten aus Gezeigtem als Unbekanntes', () => {
+    const first = planLesson({ ...LESSON, words: ['我|wo3', '是|shi4', '老师|lao3 shi1', '他|ta1'] }, { ...ctx(), isKnown: () => false })
+    const choices = first.filter((e) => e.kind === 'word-choice').slice(0, 3)
+    for (const e of choices) {
+      if (e.kind !== 'word-choice') continue
+      expect(e.options).toHaveLength(3)
+      expect([...e.options].sort()).toEqual(['我|wo3', '是|shi4', '老师|lao3 shi1'].sort())
+    }
+  })
+
   it('Lernsätze werden nicht vorgestellt, sondern gleich nach ihrer Grammatik gebaut', () => {
     const at = (pred: (e: Exercise) => boolean) => plan.findIndex(pred)
     const grammar = at((e) => e.kind === 'grammar')

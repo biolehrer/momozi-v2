@@ -7,6 +7,8 @@
   // „Trotzdem weiter“, damit Weitergehen nicht wie ein Erfolg aussieht. Die Rückmeldung ist je Befund eine kurze Zeile; war der
   // Ton falsch oder unklar, zeigt ab dann die Tonhöhen-Grafik die eigene Kurve über der Soll-Kurve (vorher nicht, das
   // wäre beim ersten Versuch zu viel). Die Aufnahme bleibt im Arbeitsspeicher.
+  // Geht das Mikrofon nicht (gesperrt, keins gefunden, Fehler), wird „Weiter“ zu „Ohne Mikrofon weiter“: Die Übung zählt
+  // dann nicht, und bis zur nächsten gelungenen Aufnahme kommen keine Sprechübungen mehr (lib/speak.svelte.ts).
   // Pinyin nach der Pinyin-Stufe wie bei den Wortabfragen, nach dem ersten Versuch immer.
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
@@ -28,7 +30,13 @@
   import { targetCurve, type Tone } from '../../lib/speech/tone-check'
   import { borderline, checkWord, lessonOk, tonesOfKey, type WordCheck } from '../../lib/speech/word-check'
 
-  let { key, pinyin, onnext, onpause }: { key: string; pinyin: PinyinShow; onnext: (ok: boolean) => void; onpause: () => void } = $props()
+  let {
+    key,
+    pinyin,
+    onnext,
+    onpause,
+    onskip,
+  }: { key: string; pinyin: PinyinShow; onnext: (ok: boolean) => void; onpause: () => void; onskip: () => void } = $props()
 
   const data = course.data!
   const w = $derived(data.words.get(key)!)
@@ -49,6 +57,8 @@
   const ok = $derived(!!check && lessonOk(check))
   const finished = $derived(ok || tries >= SPEAK_TRIES)
   const listening = $derived(mic.phase !== 'idle')
+  /** das Mikrofon ging nicht: ohne es weiter (die Übung zählt nicht) */
+  const noMic = $derived(!listening && !!mic.error)
   /** kurze Rückmeldung: Ton der ersten Silbe, Laut */
   const lines = $derived(check ? lessonLines(check, w.s) : [])
   /** Ton der ersten Silbe falsch: Grafik zeigen */
@@ -115,9 +125,13 @@
   }
 
   function onkeydown(e: KeyboardEvent) {
-    if (e.key === 'Enter' && !e.repeat && finished) {
+    if (e.key !== 'Enter' || e.repeat) return
+    if (finished) {
       e.preventDefault()
       onnext(ok)
+    } else if (noMic) {
+      e.preventDefault()
+      onskip()
     }
   }
 </script>
@@ -153,8 +167,13 @@
     {:else if mic.phase === 'listening'}
       <p class="status" role="status">{mic.heard ? 'Ich höre dich …' : 'Sprich jetzt.'}</p>
     {:else if mic.error}
-      <p class="status" role="status">
-        {mic.error === 'denied' ? 'Das Mikrofon ist hier gesperrt.' : mic.error === 'nodevice' ? 'Kein Mikrofon gefunden.' : 'Das Mikrofon ließ sich nicht öffnen.'}
+      <p class="status mic-error" role="status">
+        <span>{mic.error === 'denied' ? 'Das Mikrofon ist hier gesperrt.' : mic.error === 'nodevice' ? 'Kein Mikrofon gefunden.' : 'Das Mikrofon ließ sich nicht öffnen.'}</span>
+        <span class="small">
+          {mic.error === 'denied'
+            ? 'Freigeben kannst du es in den Einstellungen des Browsers. Bis dahin geht es ohne Sprechübungen weiter.'
+            : 'Es geht ohne Sprechübungen weiter.'}
+        </span>
       </p>
     {:else if missed}
       <p class="status" role="status">{missed === 'silent' ? 'Nichts gehört. Noch einmal?' : 'Zu kurz. Sprich das Wort etwas gedehnter.'}</p>
@@ -207,6 +226,8 @@
       <button class="btn good" onclick={() => onnext(true)}><Icon name="check" size={20} stroke={3} /> Weiter <kbd class="key">↵</kbd></button>
     {:else if finished}
       <button class="btn later" onclick={() => onnext(false)}>Trotzdem weiter <kbd class="key">↵</kbd></button>
+    {:else if noMic}
+      <button class="btn primary" onclick={onskip}>Ohne Mikrofon weiter <kbd class="key">↵</kbd></button>
     {:else}
       <button class="btn" disabled>Weiter</button>
     {/if}
@@ -283,6 +304,12 @@
     display: flex;
     align-items: center;
     color: var(--muted);
+  }
+  /* Mikrofon geht nicht: Grund, darunter klein, wie es weitergeht */
+  .mic-error {
+    flex-direction: column;
+    gap: 4px;
+    text-wrap: balance;
   }
   /* Urteil: eine Zeile je Befund, ohne Erklärsätze */
   .verdict {

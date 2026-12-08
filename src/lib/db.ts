@@ -1,7 +1,13 @@
 // Lokale Datenbank (IndexedDB). Alles bleibt auf dem Gerät, kein Konto; übertragen lässt es sich als Datei (lib/sync).
 // Eigener Datenbankname: Momozi und Momozi 2 kommen sich auf derselben Seite nicht in die Quere.
-// Prototyp-Phase: Der Lernstand darf bei größeren Umbauten verloren gehen (siehe README).
+// Der Lernstand bleibt bei Updates erhalten: Eine neue Version der Datenbank ändert nur im upgrade-Zweig, Schritt für
+// Schritt ab der Version, die das Gerät hat, und überführt vorhandene Daten, statt sie zu löschen.
+// Ist die App in mehreren Fenstern offen (Tabs, installierte App im Hintergrund), wartet eine neue Version der Datenbank
+// darauf, dass die alten Fenster ihre Verbindung schließen. Darum schließt jedes Fenster seine Verbindung, sobald ein
+// anderes eine neuere braucht, und bittet ums Neuladen (dbState.wait „outdated“); wartet dieses Fenster selbst auf ein
+// altes, das nicht schließt, sagt der Startbildschirm, dass ein anderes Fenster offen ist („blocked“).
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
+import { dbState } from './db-state.svelte'
 import type { MemoryItem } from './memory'
 import type { Activity, LessonProgress } from './types'
 import type { CardLogRecord, CardRecord, CustomDeck } from './zeichen/types'
@@ -26,8 +32,24 @@ export interface M2Schema extends DBSchema {
 
 let dbPromise: Promise<IDBPDatabase<M2Schema>> | null = null
 
+/** Version der Datenbank: Bei jeder Änderung am Aufbau um eins erhöhen und im upgrade-Zweig einen Schritt ergänzen */
+export const DB_VERSION = 3
+
 export function db(): Promise<IDBPDatabase<M2Schema>> {
-  dbPromise ??= openDB<M2Schema>('momozi2', 3, {
+  dbPromise ??= openDB<M2Schema>('momozi2', DB_VERSION, {
+    // ein anderes Fenster mit älterer App hält die Datenbank offen: warten, bis es zu ist
+    blocked() {
+      dbState.wait = 'blocked'
+    },
+    // ein anderes Fenster braucht eine neuere Datenbank: Verbindung schließen, dieses Fenster muss neu laden
+    blocking(_current, _next, event) {
+      ;(event.target as IDBDatabase).close()
+      dbState.wait = 'outdated'
+    },
+    // vom Browser geschlossen (etwa Speicher gelöscht): beim nächsten Zugriff neu öffnen
+    terminated() {
+      dbPromise = null
+    },
     upgrade(d, oldVersion) {
       if (oldVersion < 1) {
         const lessons = d.createObjectStore('lessons', { keyPath: 'lessonId' })
@@ -46,6 +68,9 @@ export function db(): Promise<IDBPDatabase<M2Schema>> {
         d.createObjectStore('decks', { keyPath: 'id' })
       }
     },
+  }).then((d) => {
+    if (dbState.wait === 'blocked') dbState.wait = null
+    return d
   })
   return dbPromise
 }

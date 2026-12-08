@@ -164,6 +164,35 @@ export function buildIsCorrect(s: Pick<Sentence, 'zh' | 'alt' | 'words'>, chosen
   return checkBuild(s, chosen, isAddress) !== false
 }
 
+/**
+ * Reihenfolge der Bausteine in der Auswahl (Stellen in `tiles`), die nicht schon die Lösung zeigt: Ergeben die
+ * Bausteine des Satzes von links nach rechts gelesen eine richtige Antwort, tauschen zwei von ihnen die Plätze. Bei
+ * zwei Bausteinen ohne Ablenker läge die Lösung sonst in jeder zweiten Runde fertig da, und nach einem Fehler, wenn
+ * die Bausteine neu gemischt werden, sogar sicher. Bausteine des Satzes sind alle, deren Zeichen im Satz stehen
+ * (Ablenker kommen darin nie vor, lib/lesson/distractors.ts). Geht es nicht anders (ein Baustein, jede Folge
+ * richtig), bleibt es, wie es ist.
+ */
+export function unsolvedOrder(
+  s: Pick<Sentence, 'zh' | 'alt' | 'words'>,
+  tiles: readonly Pick<Word, 's'>[],
+  isAddress?: (key: string) => boolean,
+): number[] {
+  const order = tiles.map((_, i) => i)
+  const plain = plainHanzi(s.zh)
+  const own = order.filter((i) => plain.includes(tiles[i].s))
+  const solved = (o: readonly number[]) => buildIsCorrect(s, o.filter((i) => own.includes(i)).map((i) => tiles[i]), isAddress)
+  if (own.length < 2 || !solved(order)) return order
+  for (let a = 0; a < own.length; a++)
+    for (let b = a + 1; b < own.length; b++) {
+      if (tiles[own[a]].s === tiles[own[b]].s) continue
+      const swapped = [...order]
+      swapped[own[a]] = own[b]
+      swapped[own[b]] = own[a]
+      if (!solved(swapped)) return swapped
+    }
+  return order
+}
+
 /** Satzzeichen eines Satzes und ihre Stelle: nach wie vielen gelesenen Zeichen sie stehen */
 export function punctuationOf(zh: string): { at: number; text: string }[] {
   const out: { at: number; text: string }[] = []

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { addressCheck, answerLayout, checkBuild, clausesOf, differingParts, punctuationOf, vocativeOrders } from './answer'
+import { addressCheck, answerLayout, checkBuild, clausesOf, differingParts, punctuationOf, unsolvedOrder, vocativeOrders } from './answer'
 
 const names = new Set(['丽娜|li4 na4', '欣怡|xin1 yi2', '王|wang2'])
 const isAddress = addressCheck(names)
@@ -42,6 +42,49 @@ describe('Satzteile und Anrede', () => {
     expect(checkBuild(intro, w('我', '是', '老师', '你好'), isAddress)).toBe(false)
     const alt = { zh: '我今年二十二岁。', alt: ['今年我二十二岁。'], words: ['我|wo3', '今年|jin1 nian2', '二十二|er4 shi2 er4', '岁|sui4'] }
     expect(checkBuild(alt, w('今年', '我', '二十二', '岁'), isAddress)).toBe('alt')
+  })
+})
+
+describe('Bausteine liegen nicht schon als Lösung da', () => {
+  const greet = { zh: '老师好！', words: ['老师|lao3 shi1', '好|hao3'] }
+  const read = (tiles: { s: string }[], order: number[]) => order.map((i) => tiles[i].s)
+
+  it('zwei Bausteine in richtiger Folge: getauscht', () => {
+    const tiles = w('老师', '好')
+    expect(read(tiles, unsolvedOrder(greet, tiles))).toEqual(['好', '老师'])
+  })
+
+  it('schon gemischt: bleibt, wie es ist', () => {
+    const tiles = w('好', '老师')
+    expect(unsolvedOrder(greet, tiles)).toEqual([0, 1])
+  })
+
+  it('Ablenker zählen nicht: auch mit Ablenker dazwischen wird getauscht, der Ablenker bleibt an seiner Stelle', () => {
+    const tiles = w('老师', '你', '好')
+    const order = unsolvedOrder(greet, tiles)
+    expect(order[1]).toBe(1)
+    expect(checkBuild(greet, read(tiles, order).filter((x) => x !== '你').map((s) => ({ s })))).toBe(false)
+  })
+
+  it('auch die Anrede am anderen Ende gilt als Lösung', () => {
+    const tiles = w('再见', '丽娜')
+    // ohne Anrede-Regel: 再见丽娜 wäre falsch und darf so liegen
+    expect(unsolvedOrder(bye, tiles)).toEqual([0, 1])
+    // mit Anrede-Regel ist es richtig; jede Folge ist richtig, also bleibt es
+    expect(unsolvedOrder(bye, tiles, isAddress)).toEqual([0, 1])
+  })
+
+  it('weitere Wortstellung: getauscht wird so, dass keine richtige Folge entsteht', () => {
+    const alt = { zh: '我今年二十二岁。', alt: ['今年我二十二岁。'], words: ['我|wo3', '今年|jin1 nian2', '二十二|er4 shi2 er4', '岁|sui4'] }
+    const tiles = w('今年', '我', '二十二', '岁')
+    const order = unsolvedOrder(alt, tiles)
+    expect(checkBuild(alt, read(tiles, order).map((s) => ({ s })))).toBe(false)
+  })
+
+  it('ein Baustein: nichts zu tun', () => {
+    const one = { zh: '好！', words: ['好|hao3'] }
+    expect(unsolvedOrder(one, w('好'))).toEqual([0])
+    expect(unsolvedOrder(one, w('你', '好'))).toEqual([0, 1])
   })
 })
 
