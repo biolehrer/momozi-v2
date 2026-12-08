@@ -1,0 +1,727 @@
+{
+  "level": 2,
+  "conversations": [
+    {
+      "id": "h2-cv01",
+      "title": "Wo bist du denn?",
+      "scene": "Lena steigt an der Haltestelle aus und ruft Paul an. Er erklärt ihr den Weg zu seiner Wohnung.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "paul": {
+          "name": "保罗",
+          "de": "Paul",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv01-01",
+          "who": "paul",
+          "zh": "丽娜，你到了吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "到|dao4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4 , ni3/dao4/le5/ma5 ?",
+          "de": "Lena, bist du schon da?",
+          "lit": "Lena, bist du angekommen?"
+        },
+        {
+          "id": "h2-cv01-02",
+          "who": "lena",
+          "zh": "我在车站。去你家怎么走？",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "车站|che1 zhan4",
+            "去|qu4",
+            "你|ni3",
+            "家|jia1",
+            "怎么|zen3 me5",
+            "走|zou3"
+          ],
+          "spoken": "wo3/zai4/che1 zhan4 . qu4/ni3/jia1/zen3 me5/zou3 ?",
+          "de": "Ich bin an der Haltestelle. Wie komme ich zu dir?",
+          "lit": "Ich bin an der Haltestelle. Zu dir nach Hause, wie geht man?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我在你家门口。",
+                "words": [
+                  "我|wo3",
+                  "在|zai4",
+                  "你|ni3",
+                  "家|jia1",
+                  "门口|men2 kou3"
+                ],
+                "spoken": "wo3/zai4/ni3/jia1/men2 kou3 .",
+                "de": "Ich stehe vor deiner Tür.",
+                "why": "Du bist gerade erst aus dem Bus gestiegen und kennst den Weg noch nicht."
+              },
+              {
+                "zh": "我在地铁站。",
+                "words": [
+                  "我|wo3",
+                  "在|zai4",
+                  "地铁|di4 tie3",
+                  "站|zhan4"
+                ],
+                "spoken": "wo3/zai4/di4 tie3/zhan4 .",
+                "de": "Ich bin an der U-Bahn-Station.",
+                "why": "Du bist mit dem Bus gekommen, nicht mit der U-Bahn."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv01-03",
+          "who": "paul",
+          "zh": "下了车，往左走。前面有一家超市。",
+          "words": [
+            "下|xia4",
+            "了|le5",
+            "车|che1",
+            "往|wang3",
+            "左|zuo3",
+            "走|zou3",
+            "前面|qian2 mian4",
+            "有|you3",
+            "一|yi1",
+            "家|jia1",
+            "超市|chao1 shi4"
+          ],
+          "spoken": "xia4/le5/che1 , wang2/zuo2/zou3 . qian2 mian5/you3/yi4/jia1/chao1 shi4 .",
+          "de": "Wenn du ausgestiegen bist, geh nach links. Da vorne ist ein Supermarkt.",
+          "lit": "Nach dem Aussteigen nach links gehen. Vorne gibt es einen Supermarkt."
+        },
+        {
+          "id": "h2-cv01-04",
+          "who": "lena",
+          "zh": "好，看见了！超市就在前面。",
+          "words": [
+            "好|hao3",
+            "看见|kan4 jian4",
+            "了|le5",
+            "超市|chao1 shi4",
+            "就|jiu4",
+            "在|zai4",
+            "前面|qian2 mian4"
+          ],
+          "spoken": "hao3 , kan4 jian4/le5 ! chao1 shi4/jiu4/zai4/qian2 mian5 .",
+          "de": "Okay, ich sehe ihn! Der Supermarkt ist gleich da vorne.",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv01-04b",
+                "zh": "看见了，就在前面！",
+                "words": [
+                  "看见|kan4 jian4",
+                  "了|le5",
+                  "就|jiu4",
+                  "在|zai4",
+                  "前面|qian2 mian4"
+                ],
+                "spoken": "kan4 jian4/le5 , jiu4/zai4/qian2 mian5 !",
+                "de": "Ich sehe ihn, gleich da vorne!"
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "好，我往右走。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "往|wang3",
+                  "右|you4",
+                  "走|zou3"
+                ],
+                "spoken": "hao3 , wo2/wang3/you4/zou3 .",
+                "de": "Okay, ich gehe nach rechts.",
+                "why": "Paul hat 往左走 gesagt: nach links."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv01-05",
+          "who": "paul",
+          "zh": "到了超市，往右走。我家在五号楼，三楼。",
+          "words": [
+            "到|dao4",
+            "了|le5",
+            "超市|chao1 shi4",
+            "往|wang3",
+            "右|you4",
+            "走|zou3",
+            "我|wo3",
+            "家|jia1",
+            "在|zai4",
+            "五|wu3",
+            "号|hao4",
+            "楼|lou2",
+            "三|san1",
+            "楼|lou2"
+          ],
+          "spoken": "dao4/le5/chao1 shi4 , wang3/you4/zou3 . wo3/jia1/zai4/wu3/hao4/lou2 , san1/lou2 .",
+          "de": "Am Supermarkt geh nach rechts. Ich wohne in Haus Nummer fünf, im zweiten Stock.",
+          "lit": "Am Supermarkt angekommen, nach rechts gehen. Mein Zuhause ist in Gebäude Nummer fünf, 3. Etage.",
+          "note": "In China zählt schon das Erdgeschoss als 一楼. 三楼 ist darum bei uns der zweite Stock."
+        },
+        {
+          "id": "h2-cv01-06",
+          "who": "lena",
+          "zh": "五号楼，三楼，我到了！",
+          "words": [
+            "五|wu3",
+            "号|hao4",
+            "楼|lou2",
+            "三|san1",
+            "楼|lou2",
+            "我|wo3",
+            "到|dao4",
+            "了|le5"
+          ],
+          "spoken": "wu3/hao4/lou2 , san1/lou2 , wo3/dao4/le5 !",
+          "de": "Haus fünf, zweiter Stock, ich bin da!",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv01-06b",
+                "zh": "我到了！我在你家门口。",
+                "words": [
+                  "我|wo3",
+                  "到|dao4",
+                  "了|le5",
+                  "我|wo3",
+                  "在|zai4",
+                  "你|ni3",
+                  "家|jia1",
+                  "门口|men2 kou3"
+                ],
+                "spoken": "wo3/dao4/le5 ! wo3/zai4/ni3/jia1/men2 kou3 .",
+                "de": "Ich bin da! Ich stehe vor deiner Tür."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "我在三号楼，五楼。",
+                "words": [
+                  "我|wo3",
+                  "在|zai4",
+                  "三|san1",
+                  "号|hao4",
+                  "楼|lou2",
+                  "五|wu3",
+                  "楼|lou2"
+                ],
+                "spoken": "wo3/zai4/san1/hao4/lou2 , wu3/lou2 .",
+                "de": "Ich bin in Haus drei, im vierten Stock.",
+                "why": "Genau umgekehrt: Paul wohnt in Haus fünf (五号楼), im 三楼."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv01-07",
+          "who": "paul",
+          "zh": "好，我给你开门。孩子们，丽娜来了！",
+          "words": [
+            "好|hao3",
+            "我|wo3",
+            "给|gei3",
+            "你|ni3",
+            "开|kai1",
+            "门|men2",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "丽娜|li4 na4",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "hao3 , wo2/gei2/ni3/kai1/men2 . hai2 zi5/men5 , li4 na4/lai2/le5 !",
+          "de": "Gut, ich mache dir auf. Kinder, Lena ist da!",
+          "lit": "Gut, ich öffne dir die Tür. Kinder, Lena ist gekommen!"
+        },
+        {
+          "id": "h2-cv01-08",
+          "who": "lena",
+          "zh": "你们好！我给你们买了一些水果。",
+          "words": [
+            "你们|ni3 men5",
+            "好|hao3",
+            "我|wo3",
+            "给|gei3",
+            "你们|ni3 men5",
+            "买|mai3",
+            "了|le5",
+            "一些|yi4 xie1",
+            "水果|shui3 guo3"
+          ],
+          "spoken": "ni3 men5/hao3 ! wo2/gei2/ni3 men5/mai3/le5/yi4 xie1/shui2 guo3 .",
+          "de": "Hallo zusammen! Ich habe euch etwas Obst gekauft.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "再见，孩子们！",
+                "words": [
+                  "再见|zai4 jian4",
+                  "孩子|hai2 zi5",
+                  "们|men5"
+                ],
+                "spoken": "zai4 jian4 , hai2 zi5/men5 !",
+                "de": "Tschüss, Kinder!",
+                "why": "Du kommst gerade erst an."
+              },
+              {
+                "zh": "你们好！我给你们开门。",
+                "words": [
+                  "你们|ni3 men5",
+                  "好|hao3",
+                  "我|wo3",
+                  "给|gei3",
+                  "你们|ni3 men5",
+                  "开|kai1",
+                  "门|men2"
+                ],
+                "spoken": "ni3 men5/hao3 ! wo2/gei2/ni3 men5/kai1/men2 .",
+                "de": "Hallo zusammen! Ich mache euch die Tür auf.",
+                "why": "Paul öffnet die Tür, nicht du: Du stehst ja draußen."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo ist Lena am Anfang des Gesprächs?",
+          "options": [
+            "an der Bushaltestelle",
+            "vor Pauls Tür",
+            "im Supermarkt"
+          ],
+          "answer": 0,
+          "at": "h2-cv01-02"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv01-03",
+          "gap": 3,
+          "wrong": [
+            "离|li2",
+            "是|shi4"
+          ]
+        },
+        {
+          "q": "Wo wohnt Paul?",
+          "options": [
+            "in Haus Nummer fünf",
+            "in Haus Nummer drei",
+            "neben dem Supermarkt"
+          ],
+          "answer": 0,
+          "at": "h2-cv01-05"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv01-01",
+            "h2-cv01-03",
+            "h2-cv01-05",
+            "h2-cv01-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv01-01",
+            "h2-cv01-02",
+            "h2-cv01-03"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "超市|chao1 shi4",
+            "左|zuo3",
+            "右|you4",
+            "水果|shui3 guo3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    },
+    {
+      "id": "h2-cv02",
+      "title": "Eine Hose für den Bruder",
+      "scene": "Lena sucht in einem Kleiderladen eine Hose für ihren Bruder. Der Verkäufer berät sie.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "maijia": {
+          "name": "卖衣服的",
+          "de": "Verkäufer",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h2-cv02-01",
+          "who": "maijia",
+          "zh": "你好！你要买裤子吗？",
+          "words": [
+            "你好|ni3 hao3",
+            "你|ni3",
+            "要|yao4",
+            "买|mai3",
+            "裤子|ku4 zi5",
+            "吗|ma5"
+          ],
+          "spoken": "ni2 hao3 ! ni3/yao4/mai3/ku4 zi5/ma5 ?",
+          "de": "Guten Tag! Möchten Sie eine Hose kaufen?",
+          "lit": "Hallo! Willst du eine Hose kaufen?"
+        },
+        {
+          "id": "h2-cv02-02",
+          "who": "lena",
+          "zh": "对，我想给我哥哥买一条。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "想|xiang3",
+            "给|gei3",
+            "我|wo3",
+            "哥哥|ge1 ge5",
+            "买|mai3",
+            "一|yi1",
+            "条|tiao2"
+          ],
+          "spoken": "dui4 , wo2/xiang3/gei2/wo3/ge1 ge5/mai3/yi4/tiao2 .",
+          "de": "Ja, ich möchte eine für meinen Bruder kaufen.",
+          "lit": "Richtig, ich möchte für meinen großen Bruder eine kaufen.",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv02-02b",
+                "zh": "对，给我哥哥买。",
+                "words": [
+                  "对|dui4",
+                  "给|gei3",
+                  "我|wo3",
+                  "哥哥|ge1 ge5",
+                  "买|mai3"
+                ],
+                "spoken": "dui4 , gei2/wo3/ge1 ge5/mai3 .",
+                "de": "Ja, für meinen Bruder.",
+                "lit": "Richtig, für meinen großen Bruder kaufen."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "对，我想给我妈妈买一个包。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "想|xiang3",
+                  "给|gei3",
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "买|mai3",
+                  "一|yi1",
+                  "个|ge4",
+                  "包|bao1"
+                ],
+                "spoken": "dui4 , wo2/xiang3/gei2/wo3/ma1 ma5/mai3/yi2/ge5/bao1 .",
+                "de": "Ja, ich möchte meiner Mutter eine Tasche kaufen.",
+                "why": "Du suchst eine Hose für deinen Bruder."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv02-03",
+          "who": "maijia",
+          "zh": "这条黑色的怎么样？",
+          "words": [
+            "这|zhe4",
+            "条|tiao2",
+            "黑色|hei1 se4",
+            "的|de5",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "zhe4/tiao2/hei1 se4/de5/zen3 me5 yang4 ?",
+          "de": "Wie wäre es mit dieser schwarzen?",
+          "lit": "Diese schwarze, wie ist die?"
+        },
+        {
+          "id": "h2-cv02-04",
+          "who": "lena",
+          "zh": "太长了！那条白色的呢？",
+          "words": [
+            "太|tai4",
+            "长|chang2",
+            "了|le5",
+            "那|na4",
+            "条|tiao2",
+            "白色|bai2 se4",
+            "的|de5",
+            "呢|ne5"
+          ],
+          "spoken": "tai4/chang2/le5 ! na4/tiao2/bai2 se4/de5/ne5 ?",
+          "de": "Die ist zu lang! Und die weiße da?",
+          "lit": "Zu lang! Und jene weiße?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太长了！我要这条。",
+                "words": [
+                  "太|tai4",
+                  "长|chang2",
+                  "了|le5",
+                  "我|wo3",
+                  "要|yao4",
+                  "这|zhe4",
+                  "条|tiao2"
+                ],
+                "spoken": "tai4/chang2/le5 ! wo3/yao4/zhe4/tiao2 .",
+                "de": "Zu lang! Die nehme ich.",
+                "why": "Eine Hose, die zu lang ist, nimmst du nicht."
+              },
+              {
+                "zh": "太长了！这条黑色的呢？",
+                "words": [
+                  "太|tai4",
+                  "长|chang2",
+                  "了|le5",
+                  "这|zhe4",
+                  "条|tiao2",
+                  "黑色|hei1 se4",
+                  "的|de5",
+                  "呢|ne5"
+                ],
+                "spoken": "tai4/chang2/le5 ! zhe4/tiao2/hei1 se4/de5/ne5 ?",
+                "de": "Zu lang! Und diese schwarze?",
+                "why": "Die schwarze ist doch die, die du gerade zu lang findest."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv02-05",
+          "who": "maijia",
+          "zh": "白色的没有黑色的长，贵两百块。",
+          "words": [
+            "白色|bai2 se4",
+            "的|de5",
+            "没有|mei2 you3",
+            "黑色|hei1 se4",
+            "的|de5",
+            "长|chang2",
+            "贵|gui4",
+            "两|liang3",
+            "百|bai3",
+            "块|kuai4"
+          ],
+          "spoken": "bai2 se4/de5/mei2 you3/hei1 se4/de5/chang2 , gui4/liang2/bai3/kuai4 .",
+          "de": "Die weiße ist nicht so lang wie die schwarze. Sie kostet zweihundert Yuan mehr.",
+          "lit": "Die weiße ist nicht so lang wie die schwarze, sie ist zweihundert Yuan teurer."
+        },
+        {
+          "id": "h2-cv02-06",
+          "who": "lena",
+          "zh": "两百块？太贵了。",
+          "words": [
+            "两|liang3",
+            "百|bai3",
+            "块|kuai4",
+            "太|tai4",
+            "贵|gui4",
+            "了|le5"
+          ],
+          "spoken": "liang2/bai3/kuai4 ? tai4/gui4/le5 .",
+          "de": "Zweihundert Yuan? Das ist zu teuer.",
+          "choice": {
+            "also": [
+              {
+                "id": "h2-cv02-06b",
+                "zh": "两百块？有点儿贵。",
+                "words": [
+                  "两|liang3",
+                  "百|bai3",
+                  "块|kuai4",
+                  "有点儿|you3 dian3 r5",
+                  "贵|gui4"
+                ],
+                "spoken": "liang2/bai3/kuai4 ? you2 dian3 r5/gui4 .",
+                "de": "Zweihundert Yuan? Das ist ein bisschen teuer."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "两百块？太便宜了！",
+                "words": [
+                  "两|liang3",
+                  "百|bai3",
+                  "块|kuai4",
+                  "太|tai4",
+                  "便宜|pian2 yi5",
+                  "了|le5"
+                ],
+                "spoken": "liang2/bai3/kuai4 ? tai4/pian2 yi5/le5 !",
+                "de": "Zweihundert Yuan? Das ist ja billig!",
+                "why": "Zweihundert Yuan mehr sind eine Menge Geld. Billig ist das nicht."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h2-cv02-07",
+          "who": "maijia",
+          "zh": "我给你拿一条小一点儿的。",
+          "words": [
+            "我|wo3",
+            "给|gei3",
+            "你|ni3",
+            "拿|na2",
+            "一|yi1",
+            "条|tiao2",
+            "小|xiao3",
+            "一点儿|yi4 dian3 r5",
+            "的|de5"
+          ],
+          "spoken": "wo2/gei2/ni3/na2/yi4/tiao2/xiao3/yi4 dian3 r5/de5 .",
+          "de": "Ich hole Ihnen eine etwas kleinere.",
+          "lit": "Ich hole dir eine etwas kleinere.",
+          "note": "Bei Kleidung heißt 小一点儿的 eine Nummer kleiner, hier also auch kürzer."
+        },
+        {
+          "id": "h2-cv02-08",
+          "who": "lena",
+          "zh": "这条不错！我要了。",
+          "words": [
+            "这|zhe4",
+            "条|tiao2",
+            "不错|bu2 cuo4",
+            "我|wo3",
+            "要|yao4",
+            "了|le5"
+          ],
+          "spoken": "zhe4/tiao2/bu2 cuo4 ! wo3/yao4/le5 .",
+          "de": "Die ist gut! Die nehme ich.",
+          "lit": "Diese ist nicht schlecht! Ich nehme sie.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "这条不错！我给我妈妈买。",
+                "words": [
+                  "这|zhe4",
+                  "条|tiao2",
+                  "不错|bu2 cuo4",
+                  "我|wo3",
+                  "给|gei3",
+                  "我|wo3",
+                  "妈妈|ma1 ma5",
+                  "买|mai3"
+                ],
+                "spoken": "zhe4/tiao2/bu2 cuo4 ! wo2/gei2/wo3/ma1 ma5/mai3 .",
+                "de": "Die ist gut! Ich kaufe sie für meine Mutter.",
+                "why": "Die Hose ist für deinen Bruder."
+              },
+              {
+                "zh": "这条太长了！我要了。",
+                "words": [
+                  "这|zhe4",
+                  "条|tiao2",
+                  "太|tai4",
+                  "长|chang2",
+                  "了|le5",
+                  "我|wo3",
+                  "要|yao4",
+                  "了|le5"
+                ],
+                "spoken": "zhe4/tiao2/tai4/chang2/le5 ! wo3/yao4/le5 .",
+                "de": "Die ist zu lang! Die nehme ich.",
+                "why": "Eine Hose, die zu lang ist, würdest du nicht nehmen."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum nimmt Lena die schwarze Hose nicht?",
+          "options": [
+            "Sie ist zu lang.",
+            "Sie ist zu teuer.",
+            "Sie ist zu klein."
+          ],
+          "answer": 0,
+          "at": "h2-cv02-04"
+        },
+        {
+          "type": "gap",
+          "line": "h2-cv02-05",
+          "gap": 2,
+          "wrong": [
+            "不|bu4",
+            "是|shi4"
+          ]
+        },
+        {
+          "q": "Was holt der Verkäufer am Ende?",
+          "options": [
+            "eine etwas kleinere Hose",
+            "eine weiße Hose",
+            "eine Tasche"
+          ],
+          "answer": 0,
+          "at": "h2-cv02-07"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h2-cv02-01",
+            "h2-cv02-03",
+            "h2-cv02-05",
+            "h2-cv02-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h2-cv02-03",
+            "h2-cv02-04",
+            "h2-cv02-05"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "裤子|ku4 zi5",
+            "黑色|hei1 se4",
+            "长|chang2",
+            "拿|na2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-08"
+      }
+    }
+  ]
+}
