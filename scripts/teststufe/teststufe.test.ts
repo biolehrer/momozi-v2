@@ -1,5 +1,7 @@
 // Kleine Teststufe (scripts/teststufe/hsk2/): zwei Einheiten HSK 2 mit wenigen Lektionen, Grammatik und Abschluss, damit
-// sich der Pfad mit zwei Stufen prüfen lässt, bevor echte HSK-2-Inhalte kommen. Sie kommt nie in die App; nur der
+// sich der Pfad mit zwei Stufen prüfen lässt, bevor echte HSK-2-Inhalte kommen; dazu ein Abschlusstest im Aufbau von
+// HSK 2 (exam.json: je Teil die nötigen Sätze, die Formen aus HSK 1 mit Sätzen aus dessen Abschlusstest, Gespräch und
+// Frage sowie Schreiben neu, nur mit Wörtern und Zeichen aus HSK 1). Sie kommt nie in die App; nur der
 // Entwicklungsserver lädt sie auf Wunsch (`npm run dev -- --mode teststufe`, src/lib/course.svelte.ts).
 // Dieser Test schickt sie zusammen mit dem echten HSK 1 durch dieselben Regeln wie die Inhaltsprüfung.
 import fs from 'node:fs'

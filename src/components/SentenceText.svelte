@@ -9,6 +9,8 @@
   // Akzentfarbe. Hat kein Wort Pinyin, entfällt die Pinyin-Zeile, und aufgedecktes Pinyin erscheint als kleines Schild
   // über dem Zeichen, damit der Satz nicht springt.
   // gap: dieses Wort ist eine Lücke (Lückenübung); fill füllt sie (nach der Antwort).
+  // hole: in diesem Wort fehlt ein Zeichen (das `char`-te, ab 0; Abschlusstest, Zeichen schreiben): leeres Kästchen,
+  // sein Pinyin steht immer darüber, denn es ist der einzige Hinweis.
   // marks: diese Wörter markiert (Textmarker), etwa was bei „Auch richtig“ anders steht als in der eigenen Antwort.
   // revealed: über diesen Wörtern steht das Pinyin wie kurz aufgedeckt, aber bleibend (Geschichte: aufgedeckte Wörter).
   // ontap: jedes Wort ist ein Knopf, Antippen ruft ontap auf statt Pinyin zu zeigen und abzuspielen (Geschichte:
@@ -38,6 +40,7 @@
     fillState = null,
     marks = [],
     revealed = [],
+    hole,
     ontap,
   }: {
     s: Pick<Sentence, 'id' | 'zh' | 'words' | 'spoken'>
@@ -50,6 +53,7 @@
     fillState?: 'good' | 'bad' | null
     marks?: readonly number[]
     revealed?: readonly number[]
+    hole?: { word: number; char: number }
     ontap?: (index: number, key: string) => void
   } = $props()
 
@@ -60,7 +64,7 @@
   /** Schlüssel des Wortes an Stelle `index` (die gefüllte Lücke zeigt das gewählte Wort) */
   const keyAt = (index: number, key: string) => (index === gap && fill ? fill : key)
   /** Pinyin-Zeile: sobald über einem Wort Pinyin steht (sonst entfällt sie) */
-  const rows = $derived(reveal || parts.some((p) => p.kind === 'word' && showsPinyin(pinyin, keyAt(p.index, p.key))))
+  const rows = $derived(!!hole || reveal || parts.some((p) => p.kind === 'word' && showsPinyin(pinyin, keyAt(p.index, p.key))))
   const peek = new Peek()
   onDestroy(() => peek.clear())
 
@@ -73,11 +77,13 @@
   }
 </script>
 
-{#snippet charsOf(chars: { ch: string; syl: string }[], colored: boolean)}
+{#snippet charsOf(chars: { ch: string; syl: string }[], colored: boolean, holeAt = -1)}
   {@const tones = colored ? syllableColors(chars.map((c) => c.syl)) : []}
-  {#each chars as c, j (j)}<span class="ch"
-      ><span class="py">{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}">{c.ch}</span></span
-    >{/each}
+  {#each chars as c, j (j)}{#if j === holeAt}<span class="ch hole" aria-label="fehlendes Zeichen"
+        ><span class="py">{numSyllableToMarked(c.syl)}</span><span class="hz">&#x3000;</span></span
+      >{:else}<span class="ch"
+        ><span class="py">{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}">{c.ch}</span></span
+      >{/if}{/each}
 {/snippet}
 
 <span class="sentence {size}" class:pinyin={rows} lang="zh-Hans">
@@ -106,9 +112,9 @@
         peeked && 'peek',
       ]}
       {#if canTap(key)}
-        <button class={cls} onclick={() => (ontap ? ontap(p.index, key) : tap(p.index, key))}>{@render charsOf(chars, colored)}</button>
+        <button class={cls} onclick={() => (ontap ? ontap(p.index, key) : tap(p.index, key))}>{@render charsOf(chars, colored, hole?.word === p.index ? hole.char : -1)}</button>
       {:else}
-        <span class={cls}>{@render charsOf(chars, colored)}</span>
+        <span class={cls}>{@render charsOf(chars, colored, hole?.word === p.index ? hole.char : -1)}</span>
       {/if}
     {/if}
   {/each}</span>{/each}
@@ -176,6 +182,15 @@
   /* Wort ohne Pinyin: Platz bleibt, damit die Zeichen in einer Höhe stehen und Aufdecken nichts verschiebt */
   .word.no-py .py {
     visibility: hidden;
+  }
+  /* fehlendes Zeichen: gestricheltes Kästchen, das Pinyin darüber bleibt sichtbar */
+  .ch.hole .hz {
+    outline: 2px dashed var(--accent);
+    outline-offset: -3px;
+    border-radius: 6px;
+  }
+  .word.no-py .ch.hole .py {
+    visibility: visible;
   }
   .word.peek .py {
     color: var(--accent);

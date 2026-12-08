@@ -30,6 +30,7 @@ import {
   type PodcastFile,
   type RecapFile,
   type ReadingText,
+  type Reviewed,
   type Sentence,
   type SentenceFile,
   type StoryFile,
@@ -125,6 +126,9 @@ async function content<T>(path: string): Promise<T | undefined> {
   return load ? ((await load()) as T) : undefined
 }
 
+/** nur geprüfte Aufgabensätze des Abschlusstests (eine Form, die die Datei nicht hat, bleibt leer) */
+const reviewedSets = <T extends { reviewed?: Reviewed }>(list: T[] | undefined): T[] => (list ?? []).filter((x) => isReviewed(x.reviewed))
+
 export async function loadCourse(lists: readonly WordListInfo[]) {
   // dazu Verdopplungen (看看) und Stücke getrennter Wörter (帮个忙) in Sätzen und Texten als Formen ihres Grundworts
   const words = new WordsWithForms()
@@ -193,14 +197,17 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
       if (ex)
         exam.set(level, {
           level,
-          hearWord: (ex.hearWord ?? []).filter((x) => isReviewed(x.reviewed)),
-          hearReply: ex.hearReply.filter((x) => isReviewed(x.reviewed)),
-          hearMatch: (ex.hearMatch ?? []).filter((x) => isReviewed(x.reviewed)),
-          hearQuestion: ex.hearQuestion.filter((x) => isReviewed(x.reviewed)),
-          readMatch: (ex.readMatch ?? []).filter((x) => isReviewed(x.reviewed)),
-          readReply: ex.readReply.filter((x) => isReviewed(x.reviewed)),
-          readGap: ex.readGap.filter((x) => isReviewed(x.reviewed)),
-          readText: ex.readText.filter((x) => isReviewed(x.reviewed)),
+          hearWord: reviewedSets(ex.hearWord),
+          hearReply: reviewedSets(ex.hearReply),
+          hearMatch: reviewedSets(ex.hearMatch),
+          hearQuestion: reviewedSets(ex.hearQuestion),
+          hearTalk: reviewedSets(ex.hearTalk),
+          readMatch: reviewedSets(ex.readMatch),
+          readReply: reviewedSets(ex.readReply),
+          readGap: reviewedSets(ex.readGap),
+          readText: reviewedSets(ex.readText),
+          writePart: reviewedSets(ex.writePart),
+          writeChar: reviewedSets(ex.writeChar),
         })
     }),
   )

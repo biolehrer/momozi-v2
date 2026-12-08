@@ -1152,7 +1152,7 @@ export function checkCourse(input: CourseInput): CourseReport {
    * Aufgabensätze des Abschlusstests der Stufe (exam-rules.ts): nur Wörter, die bis zum Test gelernt sind (`knownNow`;
    * ohne Abschlusstest im Pfad alle Wörter bis zur Stufe), dazu Namen, Orte und Sprachen aus dem Zusatzwortschatz
    */
-  const checkExam = (level: number, knownNow: (key: string) => boolean) => {
+  const checkExam = (level: number, knownNow: (key: string) => boolean, written: (char: string) => boolean) => {
     const lv = levels.find((x) => x.level === level)
     if (!lv?.exam) return
     const { file, data } = lv.exam
@@ -1160,6 +1160,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       checkLine: (o, fields) => checkSentenceForm(o, words, fields),
       words,
       allowed: (k) => knownNow(k) || (levelOf.get(k) === 'extra' && EXAM_EXTRA_KINDS.includes(kindOf.get(k)!)),
+      written,
       takenBy: (id) => (sentences.has(id) ? sentences.get(id)!.file : lineFile.get(id)),
       today,
     })
@@ -1170,6 +1171,8 @@ export function checkCourse(input: CourseInput): CourseReport {
     if (report.sets && !extraReviewed && report.words.some((k) => levelOf.get(k) === 'extra'))
       c.one(file, 'nutzt Zusatzwörter, extra-words.json hat aber keinen gültigen Prüfvermerk')
   }
+  /** Zeichen, die bis hierhin geschrieben werden (write der Lektionen, auch in den Zeichen-Knoten) */
+  const writtenChars = new Set<string>()
   let nextNode = 0
   const nodesUpTo = (idx: number) => {
     while (nextNode < nodes.length && nodes[nextNode].at <= idx) checkNode(nodes[nextNode++])
@@ -1233,7 +1236,12 @@ export function checkCourse(input: CourseInput): CourseReport {
       else {
         examLevels.add(level)
         const knownNow = new Set(known)
-        checkExam(level, (k) => knownNow.has(formBase(k)))
+        const writtenNow = new Set(writtenChars)
+        checkExam(
+          level,
+          (k) => knownNow.has(formBase(k)),
+          (ch) => writtenNow.has(ch),
+        )
       }
     }
     // eingeführte Sätze: nur gelernte Wörter
@@ -1371,6 +1379,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       }
     }
     for (const k of L.write ?? []) if (!known.has(k)) c.one(where, `write: „${k}“ ist bis hierhin nicht gelernt`)
+    for (const k of L.write ?? []) for (const ch of k.split('|')[0]) writtenChars.add(ch)
     // Lücken
     const usable = new Set([...introducedSentencesOf(L), ...L.review])
     ;(L.drills ?? []).forEach((d: Drill, i) => {
@@ -1402,10 +1411,14 @@ export function checkCourse(input: CourseInput): CourseReport {
     if (!lv.exam || examLevels.has(lv.level)) continue
     // ohne Abschlusstest im Pfad: Form trotzdem prüfen, Wörter bis zur Stufe
     notes.push(`${lv.exam.file}: HSK ${lv.level} hat keinen Abschlusstest (Lektion mit kind „test“), die Aufgaben erscheinen nirgends`)
-    checkExam(lv.level, (k) => {
-      const l = levelOf.get(k)
-      return typeof l === 'number' && l <= lv.level
-    })
+    checkExam(
+      lv.level,
+      (k) => {
+        const l = levelOf.get(k)
+        return typeof l === 'number' && l <= lv.level
+      },
+      (ch) => writtenChars.has(ch),
+    )
   }
   for (const level of examLevels)
     if (!levels.find((x) => x.level === level)?.exam) notes.push(`HSK ${level}: Abschlusstest ohne Aufgaben (content/hsk${level}/exam.json fehlt)`)

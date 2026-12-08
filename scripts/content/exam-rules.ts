@@ -4,18 +4,26 @@
 // Wörter erlaubt sind.
 //
 // Geprüft wird:
-//   - Aufbau: die acht Formen, jede mit mindestens einem Satz; ein Satz hat eine id „h<N>-pt-…“, ein Beispiel und genau
-//     EXAM_ITEMS Aufgaben; Prüfvermerk (fehlt er, ein Hinweis: der Satz erscheint nicht)
+//   - Aufbau: genau die Formen der Stufe (EXAM_LAYOUTS in src/lib/exam.ts), jede mit mindestens einem Satz je Block
+//     (Teile mit zehn Aufgaben: zwei); ein Satz hat eine id „h<N>-pt-…“, ein Beispiel und genau EXAM_ITEMS Aufgaben;
+//     Prüfvermerk (fehlt er, ein Hinweis: der Satz erscheint nicht)
 //   - Zeilen: Form wie ein Satz; nur erlaubte Wörter (`allowed`: bis zum Test gelernt, dazu Namen, Orte und Sprachen);
 //     IDs eindeutig, auch gegenüber Sätzen und Texten
 //   - Hören: jede Zeile zum Hören hat eine Stimme (voice f oder m), sonst keine; in Teil 4 beginnt die Frage mit „问：“
-//     und spricht die andere Stimme als die Aussage; in Teil 3 ist ein Gespräch zwei Zeilen in zwei Stimmen
+//     und spricht die andere Stimme als die Aussage; in Teil 3 ist ein Gespräch zwei Zeilen in zwei Stimmen; in HSK 2
+//     Teil 3 (hearTalk) folgt auf ein solches Gespräch die Frage mit „问：“
 //   - drei Antworten (A–C) mit verschiedenen Zeichen, answer zeigt auf eine davon (Hören 1, 2 und 4, Lesen 4)
 //   - Hören 3, Lesen 1, 2 und 3: sechs Wörter bzw. Antworten (A–F) je Satz, jede passt zu genau einer Aufgabe (eine
 //     davon das Beispiel); in Lesen 3 steht das Lückenwort im Satz nur einmal
 //   - Lesen Teil 4: ein Text aus ein bis EXAM_TEXT_LINES Zeilen
+//   - Schreiben 1 (writePart): sechs verschiedene Bausteine (je ein Zeichen) A–F, jeder fehlt in genau einer Aufgabe;
+//     das Wort ist erlaubt, `char` zeigt auf eines seiner Zeichen, `shown` ist ein Baustein, `place` links, rechts,
+//     oben oder unten. Ob gezeigter und fehlender Baustein wirklich das Zeichen ergeben, prüft die Regel erst mit den
+//     Zerlegungsdaten der Zeichenbausteine.
+//   - Schreiben 2 (writeChar): die Lücke zeigt auf ein Zeichen eines Worts im Satz; das Zeichen hat man bis zum Test
+//     im Lernpfad geschrieben (`written`)
 import type { Word } from '../../src/lib/types.ts'
-import { EXAM_ITEMS, EXAM_PARTS, type ExamForm } from '../../src/lib/exam.ts'
+import { EXAM_FORMS, EXAM_ITEMS, examLayout, type ExamForm } from '../../src/lib/exam.ts'
 import { checkReviewed, type Problems } from './rules.ts'
 
 type Obj = Record<string, unknown>
@@ -33,6 +41,8 @@ export interface ExamRulesContext {
   words: ReadonlyMap<string, Word>
   /** Wort darf im Abschlusstest der Stufe vorkommen */
   allowed: (key: string) => boolean
+  /** Zeichen hat man bis zum Abschlusstest geschrieben (Feld `write` der Lektionen) */
+  written: (char: string) => boolean
   /** Datei, in der eine Zeilen- oder Satz-ID schon vergeben ist */
   takenBy: (id: string) => string | undefined
   today: string
@@ -58,21 +68,32 @@ const SET_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearReply: ['id', 'example', 'items', 'reviewed'],
   hearMatch: ['id', 'options', 'example', 'items', 'reviewed'],
   hearQuestion: ['id', 'example', 'items', 'reviewed'],
+  hearTalk: ['id', 'example', 'items', 'reviewed'],
   readMatch: ['id', 'options', 'example', 'items', 'reviewed'],
   readReply: ['id', 'options', 'example', 'items', 'reviewed'],
   readGap: ['id', 'options', 'example', 'items', 'reviewed'],
   readText: ['id', 'example', 'items', 'reviewed'],
+  writePart: ['id', 'options', 'example', 'items', 'reviewed'],
+  writeChar: ['id', 'example', 'items', 'reviewed'],
 }
 const ITEM_FIELDS: Readonly<Record<ExamForm, readonly string[]>> = {
   hearWord: ['ask', 'options', 'answer'],
   hearReply: ['ask', 'options', 'answer'],
   hearMatch: ['lines', 'answer'],
   hearQuestion: ['say', 'ask', 'options', 'answer'],
+  hearTalk: ['lines', 'ask', 'options', 'answer'],
   readMatch: ['line', 'answer'],
   readReply: ['line', 'answer'],
   readGap: ['line', 'gap'],
   readText: ['text', 'ask', 'options', 'answer'],
+  writePart: ['word', 'char', 'shown', 'place', 'answer'],
+  writeChar: ['line', 'gap', 'char'],
 }
+
+const PLACES = ['left', 'right', 'top', 'bottom']
+/** ein einzelnes Zeichen (Han oder Baustein) */
+const oneChar = (v: unknown): v is string => typeof v === 'string' && [...v].length === 1
+const isHan = (ch: string) => /\p{Script=Han}/u.test(ch)
 
 function unknownFields(o: Obj, allowed: readonly string[]): Problems {
   return Object.keys(o)
@@ -88,8 +109,14 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
   const used = new Set<string>()
   const seen = new Map<string, string>()
   let sets = 0
-  if (!isObj(data)) return { problems: [`erwartet { level, ${EXAM_PARTS.map((p) => p.form).join(', ')} }`], notes, lineIds, words: [], sets }
-  problems.push(...unknownFields(data, ['level', ...EXAM_PARTS.map((p) => p.form)]))
+  const layout = examLayout(level)
+  if (!layout)
+    return { problems: [`HSK ${level} hat noch keinen Aufbau für den Abschlusstest (EXAM_LAYOUTS in src/lib/exam.ts)`], notes, lineIds, words: [], sets }
+  const forms = layout.parts.map((p) => p.form)
+  if (!isObj(data)) return { problems: [`erwartet { level, ${forms.join(', ')} }`], notes, lineIds, words: [], sets }
+  for (const k of Object.keys(data))
+    if (k !== 'level' && !forms.includes(k as ExamForm))
+      problems.push(EXAM_FORMS.includes(k as ExamForm) ? `Form „${k}“ gehört nicht zum Abschlusstest von HSK ${level}` : `unbekanntes Feld „${k}“`)
   if (data.level !== level) problems.push(`level ${String(data.level)} passt nicht zum Ordner (HSK ${level})`)
   const prefix = `h${level}-pt-`
 
@@ -144,6 +171,34 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
       problems.push(`${where}: Jede der ${n} Wahlen (A–F) passt zu genau einer Aufgabe (eine davon das Beispiel)`)
   }
 
+  /** Gespräch aus zwei Zeilen in zwei Stimmen (Hören 3; HSK 2 Hören 2 und 3) */
+  function dialog(it: Obj, where: string) {
+    const lines = Array.isArray(it.lines) ? it.lines : []
+    if (lines.length !== EXAM_DIALOG_LINES) problems.push(`${where}: ein Gespräch hat ${EXAM_DIALOG_LINES} Zeilen (lines), nicht ${lines.length}`)
+    const heard = lines.map((l, j) => line(l, `${where} lines[${j}]`, true))
+    const voices = heard.map((l) => l?.voice)
+    if (voices.length === 2 && voices[0] && voices[0] === voices[1]) problems.push(`${where}: Die zwei Zeilen eines Gesprächs sprechen verschiedene Stimmen`)
+  }
+
+  /** Frage zum Hören, wie in der Prüfung mit „问：“ */
+  function question(o: unknown, where: string): Obj | undefined {
+    const ask = line(o, `${where} ask`, true)
+    if (ask && typeof ask.zh === 'string' && !ask.zh.startsWith('问：')) problems.push(`${where}: Die Frage beginnt wie in der Prüfung mit „问：“`)
+    return ask
+  }
+
+  /** Wortschlüssel, der im Abschlusstest vorkommen darf */
+  function wordKey(k: unknown, where: string): k is string {
+    if (typeof k !== 'string') {
+      problems.push(`${where}: kein Wortschlüssel`)
+      return false
+    }
+    used.add(k)
+    if (!ctx.words.has(k)) problems.push(`${where}: Wort „${k}“ steht in keiner Wortliste`)
+    else if (!ctx.allowed(k)) problems.push(`${where}: Wort „${k}“ ist bis zum Abschlusstest nicht gelernt`)
+    return true
+  }
+
   function item(form: ExamForm, it: unknown, where: string): number | undefined {
     if (!isObj(it)) {
       problems.push(`${where}: keine Aufgabe`)
@@ -156,20 +211,49 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         line(it.ask, `${where} ask`, true)
         threeOptions(it, where)
         return undefined
-      case 'hearMatch': {
-        const lines = Array.isArray(it.lines) ? it.lines : []
-        if (lines.length !== EXAM_DIALOG_LINES) problems.push(`${where}: ein Gespräch hat ${EXAM_DIALOG_LINES} Zeilen (lines), nicht ${lines.length}`)
-        const heard = lines.map((l, j) => line(l, `${where} lines[${j}]`, true))
-        const voices = heard.map((l) => l?.voice)
-        if (voices.length === 2 && voices[0] && voices[0] === voices[1]) problems.push(`${where}: Die zwei Zeilen eines Gesprächs sprechen verschiedene Stimmen`)
+      case 'hearMatch':
+        dialog(it, where)
         return Number.isInteger(it.answer) ? (it.answer as number) : -1
-      }
       case 'hearQuestion': {
         const say = line(it.say, `${where} say`, true)
-        const ask = line(it.ask, `${where} ask`, true)
-        if (ask && typeof ask.zh === 'string' && !ask.zh.startsWith('问：')) problems.push(`${where}: Die Frage beginnt wie in der Prüfung mit „问：“`)
+        const ask = question(it.ask, where)
         if (say && ask && say.voice && say.voice === ask.voice) problems.push(`${where}: Aussage und Frage sprechen wie in der Prüfung verschiedene Stimmen`)
         threeOptions(it, where)
+        return undefined
+      }
+      case 'hearTalk':
+        dialog(it, where)
+        question(it.ask, where)
+        threeOptions(it, where)
+        return undefined
+      case 'writePart': {
+        const ok = wordKey(it.word, `${where} word`)
+        const chars = ok ? [...(it.word as string).split('|')[0]] : []
+        if (!Number.isInteger(it.char) || (it.char as number) < 0 || (it.char as number) >= Math.max(1, chars.length))
+          problems.push(`${where}: char muss die Stelle eines Zeichens im Wort sein (ab 0)`)
+        else if (chars.length && !ctx.written(chars[it.char as number]))
+          problems.push(`${where}: „${chars[it.char as number]}“ wird bis zum Abschlusstest nirgends geschrieben (write der Lektionen)`)
+        if (!oneChar(it.shown)) problems.push(`${where}: shown ist genau ein Baustein (ein Zeichen)`)
+        if (it.place !== undefined && !PLACES.includes(it.place as string)) problems.push(`${where}: place ist ${PLACES.join(', ')}`)
+        return Number.isInteger(it.answer) ? (it.answer as number) : -1
+      }
+      case 'writeChar': {
+        const l = line(it.line, `${where} line`, false)
+        const words = l && Array.isArray(l.words) ? (l.words as unknown[]) : []
+        if (!Number.isInteger(it.gap) || (it.gap as number) < 0 || (it.gap as number) >= words.length) {
+          problems.push(`${where}: gap muss eine Stelle in words sein (ab 0)`)
+          return undefined
+        }
+        const key = words[it.gap as number]
+        const chars = typeof key === 'string' ? [...key.split('|')[0]] : []
+        const at = it.char ?? 0
+        if (!Number.isInteger(at) || (at as number) < 0 || (at as number) >= chars.length) {
+          problems.push(`${where}: char muss die Stelle eines Zeichens im Lückenwort sein (ab 0)`)
+          return undefined
+        }
+        const ch = chars[at as number]
+        if (!isHan(ch)) problems.push(`${where}: „${ch}“ ist kein chinesisches Zeichen`)
+        else if (!ctx.written(ch)) problems.push(`${where}: „${ch}“ wird bis zum Abschlusstest nirgends geschrieben (write der Lektionen)`)
         return undefined
       }
       case 'readMatch':
@@ -198,12 +282,16 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     }
   }
 
-  for (const part of EXAM_PARTS) {
+  for (const part of layout.parts) {
     const form = part.form
     const list = data[form]
-    if (!Array.isArray(list) || !list.length) {
-      problems.push(`${form}: mindestens ein Satz (Beispiel und ${EXAM_ITEMS} Aufgaben)`)
-      continue
+    if (!Array.isArray(list) || list.length < part.blocks) {
+      problems.push(
+        part.blocks > 1
+          ? `${form}: mindestens ${part.blocks} Sätze (der Teil hat ${part.blocks * EXAM_ITEMS} Aufgaben, je Block ein Satz mit Beispiel und ${EXAM_ITEMS} Aufgaben)`
+          : `${form}: mindestens ein Satz (Beispiel und ${EXAM_ITEMS} Aufgaben)`,
+      )
+      if (!Array.isArray(list)) continue
     }
     const ids = new Set<string>()
     list.forEach((s: unknown, i: number) => {
@@ -237,6 +325,12 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
           if (it.line.zh.includes(opt.zh))
             problems.push(`${where} ${j ? `items[${j - 1}]` : 'example'}: Das Lösungswort „${opt.zh}“ steht wörtlich im Satz; der Satz soll es beschreiben, nicht nennen`)
         })
+      }
+      if (form === 'writePart') {
+        const opts = Array.isArray(s.options) ? s.options : []
+        if (opts.length !== EXAM_SET_CHOICES || !opts.every(oneChar)) problems.push(`${where}: genau ${EXAM_SET_CHOICES} Bausteine (options, A–F), je ein Zeichen`)
+        else if (new Set(opts).size !== opts.length) problems.push(`${where}: zwei Bausteine sind gleich`)
+        eachOnce(picks, EXAM_SET_CHOICES, where, 'des fehlenden Bausteins in options')
       }
       if (form === 'readReply') {
         sixOptions(s, where, 'Antworten')

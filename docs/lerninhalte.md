@@ -192,7 +192,9 @@ Beim Lesen gibt es keine Übersetzung ganzer Sätze. Ein Tipp auf ein Wort deckt
 
 Am Ende jeder Stufe steht der Abschlusstest (`kind: "test"`): keine Lektion, sondern eine Prüfung über die ganze Stufe, aufgebaut wie die offizielle HSK-Prüfung, mit eigenen Aufgaben aus `exam.json`. Er übt Aufgabenformen, Reihenfolge und Zeitdruck der echten Prüfung. Logik und Konstanten: `src/lib/exam.ts`, Ansicht: `src/views/Exam.svelte`.
 
-Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, veröffentlicht 12/2025, gültig ab 7/2026). HSK 1 hat dort 40 Aufgaben: Hören (20, etwa 12 Minuten) und Lesen (20 in 20 Minuten), je vier Teile zu fünf Aufgaben, jeder Teil mit einem Beispiel, Pinyin über allen Zeichen. Der Abschlusstest hat alle acht Teile (`EXAM_PARTS`). Wo die Prüfung Fotos zeigt (Hören 1 und 3, Lesen 1), wählt man kurze Wörter in Zeichen, drei je Reihe wie die Bilder im Prüfungsheft: Wer die Zeichen kennt, hat das Bild vor Augen. Bilder gibt es im Test bewusst nicht.
+Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, veröffentlicht 12/2025, gültig ab 7/2026). Den Aufbau je Stufe beschreibt `EXAM_LAYOUTS`; eine Stufe ohne Eintrag hat noch keinen Abschlusstest. Jeder Teil hat ein Beispiel, Pinyin steht in HSK 1 und 2 über allen Zeichen. Wo die Prüfung Fotos zeigt, wählt man kurze Wörter in Zeichen, drei je Reihe wie die Bilder im Prüfungsheft: Wer die Zeichen kennt, hat das Bild vor Augen. Bilder gibt es im Test bewusst nicht.
+
+**HSK 1:** 40 Aufgaben, Hören (20, etwa 12 Minuten) und Lesen (20 in 20 Minuten), je vier Teile zu fünf Aufgaben.
 
 | Teil | Aufgabe |
 | --- | --- |
@@ -205,13 +207,28 @@ Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, v
 | Lesen 3 | das passende Wort aus A–F in die Lücke; jedes passt einmal, eines gehört zum Beispiel |
 | Lesen 4 | einen kurzen Text lesen, die Frage mit ★ beantworten (A–C) |
 
+**HSK 2:** 60 Aufgaben, Hören (25, etwa 17 Minuten), Lesen (25 in 25 Minuten) und Schreiben (10 in 10 Minuten). Hören 2, Hören 3 und Lesen 3 haben zehn Aufgaben; hier sind das zwei Blöcke zu fünf, jeder ein eigener Satz der Form mit Beispiel. Vor dem zweiten Block mit neuen Wörtern oder Antworten A–F kommt wieder ein Fenster mit Beispiel; in Hören 3 hat jede Aufgabe ihre eigenen Antworten, dort geht es ohne Fenster weiter.
+
+| Teil | Form | Aufgabe |
+| --- | --- | --- |
+| Hören 1 | `hearWord` | einen kurzen Satz hören, das passende von drei Wörtern wählen (A–C) |
+| Hören 2 | `hearMatch` ×2 | ein kurzes Gespräch hören, das passende Wort aus A–F |
+| Hören 3 | `hearTalk` ×2 | ein kurzes Gespräch hören, danach eine Frage dazu („问：…“), die richtige Antwort wählen (A–C) |
+| Lesen 1 | `readMatch` | einen Satz lesen, das passende Wort aus A–F |
+| Lesen 2 | `readGap` | das passende Wort aus A–F in die Lücke |
+| Lesen 3 | `readReply` ×2 | zu jedem Satz die passende Antwort aus A–F |
+| Lesen 4 | `readText` | einen kurzen Text lesen, die Frage mit ★ beantworten (A–C) |
+| Schreiben 1 | `writePart` | ein Wort mit Pinyin, von einem Zeichen steht nur ein Baustein da; den fehlenden aus sechs Bausteinen A–F wählen |
+| Schreiben 2 | `writeChar` | ein Satz mit Pinyin, in dem ein Zeichen fehlt; es auf die Schreibfläche schreiben |
+
 - Pinyin: Vor dem Start wählt man mit oder ohne Pinyin („Ohne Pinyin“ ist vorgewählt). Für HSK 1 und 2 sagt die App dazu, dass die offizielle Prüfung Pinyin über die Zeichen setzt (`OFFICIAL_PINYIN_MAX_LEVEL`, belegt mit den offiziellen Probeprüfungen und dem Musterheft; für höhere Stufen ist nichts belegt).
 - Hören läuft von selbst: Jede Aufgabe kommt zweimal (`EXAM_HEAR_PLAYS`; das Musterheft nennt keine Zahl, die bisherige HSK 1 spielte zweimal), danach 12 Sekunden Antwortzeit (`EXAM_ANSWER_TIME`). Zurück geht es nicht. Die Zeilen spielen in der Stimme ihrer Rolle (`voice`); ohne eigene Aufnahme setzt die App sie aus Wort-Aufnahmen zusammen.
-- Lesen hat eine Uhr für alle Lese-Aufgaben zusammen, eine Minute je Aufgabe wie in der Prüfung (`EXAM_READ_PER_TASK`). Man springt frei zwischen den Aufgaben; ist die Zeit um, wird abgegeben.
+- Nach dem Hören läuft eine Uhr für alle übrigen Aufgaben zusammen, eine Minute je Aufgabe wie in der Prüfung (`EXAM_READ_PER_TASK`): in HSK 1 für das Lesen (20 Minuten), in HSK 2 für Lesen und Schreiben (35 Minuten). Die Prüfung misst Lesen und Schreiben getrennt; die gemeinsame Uhr hat dieselbe Summe und lässt einem die Wahl, wo man die Zeit braucht. Man springt frei zwischen den Aufgaben; ist die Zeit um, wird abgegeben.
+- Schreiben 2: Die Schreibfläche aus „Zeichen üben“ zeigt im Test keine Hinweise. Beim vierten Versuch an einem Strich gibt sie ihn vor (`EXAM_STROKE_TRIES`); dann zählt das Zeichen als falsch, ebenso „Weiß ich nicht“. Richtig ist es, wenn es ohne vorgegebenen Strich fertig wird. Hanzi Writer verlangt dabei die richtige Strichfolge, die Prüfung auf Papier nicht.
 - Während des Tests gibt es keine Rückmeldung und keine Übersetzung. Jede Antwort ist sofort gespeichert (`meta`, Schlüssel `exam:<Lektion>`), eine Unterbrechung hält die Uhr an.
-- Wertung: ein Punkt je Aufgabe, bestanden ab 80 % (`EXAM_PASS`, also 32 von 40). Für die neue Prüfung ist keine Grenze veröffentlicht, die bisherige HSK 1 verlangte 60 %; die App ist bewusst strenger. Bestanden schließt die Stufe ab, gesperrt wird nichts. Die Aufgaben kommen nicht in die Lernkartei, weil sie nicht aus dem Lernpfad stammen.
+- Wertung: ein Punkt je Aufgabe, bestanden ab 80 % (`EXAM_PASS`, also 32 von 40 in HSK 1 und 48 von 60 in HSK 2). Für die neue Prüfung ist keine Grenze veröffentlicht, die bisherige HSK 1 verlangte 60 %; die App ist bewusst strenger. Bestanden schließt die Stufe ab, gesperrt wird nichts. Die Aufgaben kommen nicht in die Lernkartei, weil sie nicht aus dem Lernpfad stammen.
 
-`content/hsk<N>/exam.json` (Typen `ExamFile` in `src/lib/content.ts`) hat je Teil eine Liste von Aufgabensätzen: `{ "level": 1, "hearWord": [ … ], "hearReply": [ … ], "hearMatch": [ … ], "hearQuestion": [ … ], "readMatch": [ … ], "readReply": [ … ], "readGap": [ … ], "readText": [ … ] }`. Ein Satz ist ein ganzer Teil der Prüfung: `id` (`h<N>-pt-…`), `example` (das Beispiel), genau 5 `items` und `reviewed`. Je Versuch nimmt die App für jeden Teil einen geprüften Satz, nach Möglichkeit nicht denselben wie beim letzten Mal; den Test gibt es erst, wenn jeder Teil einen geprüften Satz hat. Zeilen sind aufgebaut wie Sätze (`id`, `zh`, `words`, `spoken`, `de`, optional `lit` und `note`), Zeilen zum Hören haben dazu `voice` (`f` oder `m`). Die Aufnahmen stehen in der Audiodatenbank unter `sentences` mit der Zeilen-ID, wie die Zeilen von Gesprächen.
+`content/hsk<N>/exam.json` (Typen `ExamFile` in `src/lib/content.ts`) hat je Form eine Liste von Aufgabensätzen, genau die Formen der Stufe: in HSK 1 `{ "level": 1, "hearWord": [ … ], "hearReply": [ … ], "hearMatch": [ … ], "hearQuestion": [ … ], "readMatch": [ … ], "readReply": [ … ], "readGap": [ … ], "readText": [ … ] }`, in HSK 2 `hearWord`, `hearMatch`, `hearTalk`, `readMatch`, `readGap`, `readReply`, `readText`, `writePart`, `writeChar`. Ein Satz ist ein ganzer Teil oder Block der Prüfung: `id` (`h<N>-pt-…`), `example` (das Beispiel), genau 5 `items` und `reviewed`. Je Versuch nimmt die App für jeden Block einen geprüften Satz (für zwei Blöcke zwei verschiedene), nach Möglichkeit keinen vom letzten Mal; den Test gibt es erst, wenn jeder Teil genug geprüfte Sätze hat. Zeilen sind aufgebaut wie Sätze (`id`, `zh`, `words`, `spoken`, `de`, optional `lit` und `note`), Zeilen zum Hören haben dazu `voice` (`f` oder `m`). Die Aufnahmen stehen in der Audiodatenbank unter `sentences` mit der Zeilen-ID, wie die Zeilen von Gesprächen.
 
 - `hearWord`: Aufgabe `{ "ask": Zeile zum Hören, "options": [3 Zeilen, kurze Wörter], "answer": Stelle des richtigen }`.
 - `hearReply`: Aufgabe `{ "ask": Zeile zum Hören, "options": [3 Zeilen], "answer": Stelle der richtigen }`.
@@ -221,6 +238,9 @@ Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, v
 - `readReply`: am Satz `options` (6 Zeilen, A–F), Aufgabe `{ "line": Zeile, "answer": Stelle in options }`; die sechs `answer` (Beispiel und Aufgaben) sind verschieden.
 - `readGap`: am Satz `options` (6 Wortschlüssel, A–F), Aufgabe `{ "line": Zeile, "gap": Stelle des Lückenworts in words }`; die sechs Lückenwörter sind genau die sechs Wörter.
 - `readText`: Aufgabe `{ "text": [1 bis 2 Zeilen], "ask": Zeile (die Frage, in der App mit ★), "options": [3 Zeilen], "answer": … }`.
+- `hearTalk` (ab HSK 2): Aufgabe `{ "lines": [2 Zeilen zum Hören in verschiedenen Stimmen], "ask": Zeile zum Hören, die mit „问：“ beginnt, "options": [3 Zeilen], "answer": … }`.
+- `writePart` (ab HSK 2): am Satz `options` (6 Bausteine, je ein Zeichen, A–F), Aufgabe `{ "word": Wortschlüssel, "char": Stelle des halben Zeichens im Wort, "shown": der gezeigte Baustein, "place": wo der fehlende sitzt (left, right, top, bottom; Standard right), "answer": Stelle des fehlenden in options }`; die sechs `answer` sind verschieden. Das Zeichen hat man bis zum Test geschrieben (`write` der Lektionen). Ob gezeigter und fehlender Baustein das Zeichen wirklich ergeben, prüft die Inhaltsprüfung erst mit den Zerlegungsdaten der Zeichenbausteine; bis dahin von Hand prüfen.
+- `writeChar` (ab HSK 2): Aufgabe `{ "line": Zeile, "gap": Stelle des Worts in words, "char": Stelle des fehlenden Zeichens im Wort (Standard 0) }`. Das Zeichen hat man bis zum Test geschrieben.
 
 Wortschatz: nur Wörter, die bis zum Abschlusstest gelernt sind, dazu wie in der Prüfung Namen, Orte und Sprachen aus dem Zusatzwortschatz. Grammatik nur aus der Stufe.
 

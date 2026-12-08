@@ -2,24 +2,60 @@
 // Format der offiziellen HSK-Prüfung: Aufgabenformen, Reihenfolge und Zeit wie im Original, mit eigenen Aufgaben
 // (content/hskN/exam.json, Typen in content.ts). Ausdrücklich keine Lektion, sondern eine Prüfung über die Stufe.
 //
-// Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, veröffentlicht 12/2025, gültig ab 7/2026):
-// HSK 1 hat 40 Aufgaben, Hören (20, etwa 12 Minuten) und Lesen (20 in 20 Minuten), je vier Teile zu fünf Aufgaben,
-// Pinyin über allen Zeichen. Der Abschlusstest hat alle acht Teile mit 40 Aufgaben (EXAM_PARTS). Wo die Prüfung Fotos
-// zeigt (Hören 1 und 3, Lesen 1), wählt man hier Wörter in Zeichen.
+// Grundlage ist das Musterheft von 汉考国际 für die neue HSK (Stufen 1–6, veröffentlicht 12/2025, gültig ab 7/2026).
+// Den Aufbau je Stufe beschreibt EXAM_LAYOUTS:
+//   - HSK 1: 40 Aufgaben, Hören (20, etwa 12 Minuten) und Lesen (20 in 20 Minuten), je vier Teile zu fünf Aufgaben.
+//   - HSK 2: 60 Aufgaben, Hören (25, etwa 17 Minuten), Lesen (25 in 25 Minuten) und Schreiben (10 in 10 Minuten).
+//     Hören 2, Hören 3 und Lesen 3 haben zehn Aufgaben, hier zwei Blöcke zu fünf, jeder ein eigener Satz mit
+//     Beispiel. Schreiben 1 lässt zu einem halb gezeigten Zeichen den fehlenden Baustein wählen (A–F), Schreiben 2
+//     ein Zeichen in eine Lücke schreiben.
+// Pinyin steht in beiden Stufen über allen Zeichen. Wo die Prüfung Fotos zeigt, wählt man hier Wörter in Zeichen.
 //
 // Ablauf wie in der Prüfung: Im Hören läuft jede Aufgabe von selbst (zweimal vorgespielt, dann kurz Zeit zum Antworten,
-// danach die nächste), zurück geht es nicht. Im Lesen läuft eine Uhr für alle Lese-Aufgaben zusammen, so viel Zeit je
-// Aufgabe wie in der Prüfung (eine Minute); innerhalb des Lesens kann man frei springen und Antworten ändern. Ist die
-// Zeit um, wird abgegeben. Rückmeldung erst am Ende. Wie oft die neue Prüfung jede Höraufgabe vorspielt, sagt das
-// Musterheft nicht; die bisherige HSK 1 spielte jede zweimal (EXAM_HEAR_PLAYS). Vor dem Start wählt man, ob mit oder
-// ohne Pinyin (gilt für den ganzen Versuch). Wertung: ein Punkt je Aufgabe, bestanden ab EXAM_PASS. Für die neue
-// Prüfung ist keine Grenze veröffentlicht, die bisherige HSK 1 verlangte 60 %; die App ist bewusst strenger.
+// danach die nächste), zurück geht es nicht. Danach läuft eine Uhr für alle übrigen Aufgaben zusammen (Lesen und, ab
+// HSK 2, Schreiben), so viel Zeit je Aufgabe wie in der Prüfung (eine Minute); in dieser Zeit kann man frei springen und
+// Antworten ändern. Die Prüfung misst Lesen und Schreiben getrennt; eine gemeinsame Uhr mit derselben Summe lässt
+// einem die Wahl, wo man die Zeit braucht. Ist die Zeit um, wird abgegeben. Rückmeldung erst am Ende. Wie oft die neue
+// Prüfung jede Höraufgabe vorspielt, sagt das Musterheft nicht; die bisherige HSK 1 spielte jede zweimal
+// (EXAM_HEAR_PLAYS). Vor dem Start wählt man, ob mit oder ohne Pinyin (gilt für den ganzen Versuch). Wertung: ein Punkt
+// je Aufgabe, bestanden ab EXAM_PASS. Für die neue Prüfung ist keine Grenze veröffentlicht, die bisherige HSK 1
+// verlangte 60 %; die App ist bewusst strenger.
+//
+// Ein geschriebenes Zeichen (Schreiben 2) zählt als richtig, wenn es ohne Hilfe fertig wird: Die Schreibfläche zeigt
+// keine Hinweise und gibt einen Strich erst nach drei Fehlversuchen vor; ist das nötig, ist die Aufgabe falsch
+// (writtenRight). Hanzi Writer verlangt die richtige Strichfolge, die Prüfung auf Papier nicht.
 // Reine Rechenlogik ohne Svelte-Zustand.
 import type { ExamFile, ExamSet, TextLine } from './content.ts'
 import type { Rng } from './rng.ts'
 
-export type ExamForm = 'hearWord' | 'hearReply' | 'hearMatch' | 'hearQuestion' | 'readMatch' | 'readReply' | 'readGap' | 'readText'
-export type ExamSection = 'hoeren' | 'lesen'
+export type ExamForm =
+  | 'hearWord'
+  | 'hearReply'
+  | 'hearMatch'
+  | 'hearQuestion'
+  | 'hearTalk'
+  | 'readMatch'
+  | 'readReply'
+  | 'readGap'
+  | 'readText'
+  | 'writePart'
+  | 'writeChar'
+export type ExamSection = 'hoeren' | 'lesen' | 'schreiben'
+
+/** alle Formen, in der Reihenfolge der Felder von exam.json */
+export const EXAM_FORMS: readonly ExamForm[] = [
+  'hearWord',
+  'hearReply',
+  'hearMatch',
+  'hearQuestion',
+  'hearTalk',
+  'readMatch',
+  'readReply',
+  'readGap',
+  'readText',
+  'writePart',
+  'writeChar',
+]
 
 export interface ExamPart {
   form: ExamForm
@@ -29,96 +65,166 @@ export interface ExamPart {
   name: string
   /** worum es geht, für das Fenster vor dem Teil */
   info: string
-  /** Zahl der Wahlmöglichkeiten: drei (A–C) oder sechs gemeinsame für den ganzen Teil (A–F) */
-  choices: 3 | 6
+  /** Zahl der Wahlmöglichkeiten: drei (A–C), sechs gemeinsame für einen Block (A–F) oder keine (Zeichen schreiben) */
+  choices: 3 | 6 | 0
+  /** Blöcke zu EXAM_ITEMS Aufgaben, jeder ein eigener Satz der Form (zehn Aufgaben in der Prüfung: zwei) */
+  blocks: 1 | 2
 }
 
-/** die Teile des Abschlusstests in Prüfungsreihenfolge */
-export const EXAM_PARTS: readonly ExamPart[] = [
-  {
+export interface ExamLayout {
+  level: number
+  /** die Teile in Prüfungsreihenfolge */
+  parts: readonly ExamPart[]
+  /** ungefähre Dauer in Minuten (Hören läuft von selbst, der Rest hat seine Uhr), für Pfad und Lehrplan */
+  minutes: number
+}
+
+const PARTS = {
+  hearWord1: {
     form: 'hearWord',
     section: 'hoeren',
     number: 1,
     name: 'Was hörst du?',
     info: 'Du hörst ein Wort oder eine kurze Wendung und wählst, was dazu passt.',
     choices: 3,
+    blocks: 1,
   },
-  {
+  hearReply: {
     form: 'hearReply',
     section: 'hoeren',
     number: 2,
     name: 'Frage und Antwort',
     info: 'Du hörst eine Frage und wählst die passende Antwort.',
     choices: 3,
+    blocks: 1,
   },
-  {
+  hearMatch: {
     form: 'hearMatch',
     section: 'hoeren',
     number: 3,
     name: 'Kurze Gespräche',
     info: 'Du hörst ein kurzes Gespräch. Welches Wort von A bis F passt dazu? Jedes Wort passt nur einmal, eines gehört zum Beispiel.',
     choices: 6,
+    blocks: 1,
   },
-  {
+  hearQuestion: {
     form: 'hearQuestion',
     section: 'hoeren',
     number: 4,
     name: 'Aussage und Frage',
     info: 'Du hörst eine kurze Aussage und danach eine Frage dazu. Wähle die richtige Antwort.',
     choices: 3,
+    blocks: 1,
   },
-  {
+  readMatch: {
     form: 'readMatch',
     section: 'lesen',
     number: 1,
     name: 'Satz und Wort',
     info: 'Welches Wort von A bis F passt zu dem Satz? Jedes Wort passt nur einmal, eines gehört zum Beispiel.',
     choices: 6,
+    blocks: 1,
   },
-  {
+  readReply: {
     form: 'readReply',
     section: 'lesen',
     number: 2,
     name: 'Die passende Antwort',
     info: 'Zu jedem Satz passt eine der Antworten A bis F. Jede Antwort passt nur einmal, eine gehört zum Beispiel.',
     choices: 6,
+    blocks: 1,
   },
-  {
+  readGap: {
     form: 'readGap',
     section: 'lesen',
     number: 3,
     name: 'Lücken füllen',
     info: 'Welches Wort von A bis F gehört in die Lücke? Jedes Wort passt nur einmal, eines gehört zum Beispiel.',
     choices: 6,
+    blocks: 1,
   },
-  {
+  readText: {
     form: 'readText',
     section: 'lesen',
     number: 4,
     name: 'Kurze Texte',
     info: 'Du liest einen kurzen Text und beantwortest die Frage mit ★ dazu.',
     choices: 3,
+    blocks: 1,
   },
-]
+} as const satisfies Record<string, ExamPart>
 
-export const SECTION_NAMES: Readonly<Record<ExamSection, string>> = { hoeren: 'Hören', lesen: 'Lesen' }
+/** Aufbau des Abschlusstests je Stufe (Musterheft der neuen HSK); Stufen ohne Eintrag haben noch keinen */
+export const EXAM_LAYOUTS: Readonly<Record<number, ExamLayout>> = {
+  1: {
+    level: 1,
+    minutes: 30,
+    parts: [PARTS.hearWord1, PARTS.hearReply, PARTS.hearMatch, PARTS.hearQuestion, PARTS.readMatch, PARTS.readReply, PARTS.readGap, PARTS.readText],
+  },
+  2: {
+    level: 2,
+    minutes: 55,
+    parts: [
+      { ...PARTS.hearWord1, info: 'Du hörst einen kurzen Satz und wählst, welches der drei Wörter dazu passt.' },
+      { ...PARTS.hearMatch, number: 2, blocks: 2 },
+      {
+        form: 'hearTalk',
+        section: 'hoeren',
+        number: 3,
+        name: 'Gespräch und Frage',
+        info: 'Du hörst ein kurzes Gespräch und danach eine Frage dazu. Wähle die richtige Antwort.',
+        choices: 3,
+        blocks: 2,
+      },
+      PARTS.readMatch,
+      { ...PARTS.readGap, number: 2 },
+      { ...PARTS.readReply, number: 3, blocks: 2 },
+      PARTS.readText,
+      {
+        form: 'writePart',
+        section: 'schreiben',
+        number: 1,
+        name: 'Zeichen ergänzen',
+        info: 'Von einem Zeichen steht nur ein Teil da. Welcher Baustein von A bis F fehlt? Jeder passt nur einmal, einer gehört zum Beispiel.',
+        choices: 6,
+        blocks: 1,
+      },
+      {
+        form: 'writeChar',
+        section: 'schreiben',
+        number: 2,
+        name: 'Zeichen schreiben',
+        info: 'In dem Satz fehlt ein Zeichen, sein Pinyin steht über der Lücke. Schreib es aus dem Kopf.',
+        choices: 0,
+        blocks: 1,
+      },
+    ],
+  },
+}
 
-/** Aufgaben je Satz einer Form (wie je Teil in der Prüfung) */
+/** Aufbau des Abschlusstests einer Stufe; undefined, wenn es für sie noch keinen gibt */
+export function examLayout(level: number): ExamLayout | undefined {
+  return EXAM_LAYOUTS[level]
+}
+
+export const SECTION_NAMES: Readonly<Record<ExamSection, string>> = { hoeren: 'Hören', lesen: 'Lesen', schreiben: 'Schreiben' }
+
+/** Aufgaben je Satz einer Form (wie je Teil in der Prüfung; Teile mit zehn Aufgaben haben zwei Blöcke) */
 export const EXAM_ITEMS = 5
 /** so oft wird jede Höraufgabe vorgespielt */
 export const EXAM_HEAR_PLAYS = 2
 /** Pause zwischen zwei Durchgängen einer Höraufgabe (ms) */
 export const EXAM_HEAR_PAUSE = 1500
-/** Pause zwischen Aussage und Frage (Hören Teil 4, ms) */
+/** Pause zwischen Aussage und Frage (Hören Teil 4 in HSK 1, Teil 3 in HSK 2; ms) */
 export const EXAM_QUESTION_PAUSE = 700
 /** Zeit zum Antworten nach dem letzten Durchgang, dann kommt die nächste Aufgabe (ms) */
 export const EXAM_ANSWER_TIME = 12_000
-/** Lesezeit je Aufgabe wie in der Prüfung: 20 Minuten für 20 Aufgaben (ms) */
+/** Zeit je Aufgabe nach dem Hören wie in der Prüfung: eine Minute (HSK 1 Lesen 20 in 20; HSK 2 Lesen 25 in 25, Schreiben 10 in 10) */
 export const EXAM_READ_PER_TASK = 60_000
 /** bestanden ab diesem Anteil richtiger Aufgaben */
 export const EXAM_PASS = 0.8
-/** ungefähre Dauer in Minuten (Hören läuft von selbst, gut 10 Minuten; Lesen hat seine Uhr), für Pfad und Lehrplan */
-export const EXAM_MINUTES = 30
+/** Schreiben 2: beim so-vielten Versuch an einem Strich gibt die Schreibfläche ihn vor (die Aufgabe ist dann falsch) */
+export const EXAM_STROKE_TRIES = 4
 
 /**
  * Bis zu dieser HSK-Stufe steht in der offiziellen Prüfung Pinyin über den Zeichen (Probeprüfungen HSK 1 und 2:
@@ -129,58 +235,103 @@ export const OFFICIAL_PINYIN_MAX_LEVEL = 2
 
 export const LETTERS = 'ABCDEF'
 
+/** Antworten in Schreiben 2: ohne Hilfe geschrieben oder nicht (statt einer Wahl) */
+export const WRITE_WRONG = 0
+export const WRITE_RIGHT = 1
+
+/** Ergebnis der Schreibfläche: richtig, wenn kein Strich vorgegeben werden musste */
+export function writtenRight(r: { given: number }): boolean {
+  return r.given === 0
+}
+
 /** die Sätze einer Form (nur geprüfte; das filtert das Laden der Inhalte) */
 export function setsOf(file: ExamFile, form: ExamForm): readonly ExamSet<unknown>[] {
-  return file[form]
+  return file[form] ?? []
 }
 
-/** gibt es zu jeder Form einen Satz? Erst dann lässt sich der Abschlusstest starten */
-export function examReady(file: ExamFile | undefined): file is ExamFile {
-  return !!file && EXAM_PARTS.every((p) => setsOf(file, p.form).some((s) => s.items.length === EXAM_ITEMS))
-}
+const usableSets = (file: ExamFile, form: ExamForm) => setsOf(file, form).filter((s) => s.items.length === EXAM_ITEMS)
 
-export type ExamSets = Record<ExamForm, string>
+/** gibt es zu jedem Teil genug Sätze (einen je Block)? Erst dann lässt sich der Abschlusstest starten */
+export function examReady(file: ExamFile | undefined, layout: ExamLayout | undefined): file is ExamFile {
+  return !!file && !!layout && layout.parts.every((p) => usableSets(file, p.form).length >= p.blocks)
+}
 
 /**
- * Je Form ein Satz für einen Versuch: zufällig, aber nach Möglichkeit nicht derselbe wie beim letzten Versuch
- * (`last`). Ohne Satz für eine Form: undefined.
+ * Platz eines Satzes im Versuch: der erste Block eines Teils heißt wie seine Form, der zweite `${form}2`. So bleiben
+ * Versuche gültig, die vor den Blöcken gespeichert wurden.
  */
-export function pickSets(file: ExamFile, last: Partial<ExamSets> | undefined, rng: Rng): ExamSets | undefined {
-  const out: Partial<ExamSets> = {}
-  for (const p of EXAM_PARTS) {
-    const usable = setsOf(file, p.form).filter((s) => s.items.length === EXAM_ITEMS)
-    if (!usable.length) return undefined
-    const fresh = usable.filter((s) => s.id !== last?.[p.form])
-    const from = fresh.length ? fresh : usable
-    out[p.form] = from[Math.floor(rng() * from.length)].id
+export const slotOf = (form: ExamForm, block: number): string => (block ? `${form}${block + 1}` : form)
+
+/** je Platz (slotOf) die id des Satzes */
+export type ExamSets = Record<string, string>
+
+/**
+ * Je Block ein Satz für einen Versuch: zufällig, verschiedene in den Blöcken eines Teils, und nach Möglichkeit keiner
+ * vom letzten Versuch (`last`). Ohne genug Sätze für einen Teil: undefined.
+ */
+export function pickSets(file: ExamFile, layout: ExamLayout, last: Partial<ExamSets> | undefined, rng: Rng): ExamSets | undefined {
+  const out: ExamSets = {}
+  for (const p of layout.parts) {
+    let usable = usableSets(file, p.form)
+    if (usable.length < p.blocks) return undefined
+    const before = new Set(Array.from({ length: p.blocks }, (_, b) => last?.[slotOf(p.form, b)]))
+    for (let b = 0; b < p.blocks; b++) {
+      const fresh = usable.filter((s) => !before.has(s.id))
+      const from = fresh.length ? fresh : usable
+      const pick = from[Math.floor(rng() * from.length)]
+      out[slotOf(p.form, b)] = pick.id
+      usable = usable.filter((s) => s !== pick)
+    }
   }
-  return out as ExamSets
+  return out
 }
 
-/** Aufgabe im Abschlusstest: Form und Stelle in den Aufgaben ihres Satzes */
+/** Aufgabe im Abschlusstest: Form, Block (Platz des Satzes) und Stelle in den Aufgaben ihres Satzes */
 export interface ExamTask {
   form: ExamForm
+  block: number
+  slot: string
   item: number
 }
 
-/** alle Aufgaben in Prüfungsreihenfolge: je Teil die fünf Aufgaben seines Satzes */
-export function examTasks(): ExamTask[] {
-  return EXAM_PARTS.flatMap((p) => Array.from({ length: EXAM_ITEMS }, (_, item) => ({ form: p.form, item })))
+/** alle Aufgaben in Prüfungsreihenfolge: je Teil und Block die fünf Aufgaben seines Satzes */
+export function examTasks(layout: ExamLayout): ExamTask[] {
+  return layout.parts.flatMap((p) =>
+    Array.from({ length: p.blocks }, (_, block) =>
+      Array.from({ length: EXAM_ITEMS }, (_, item) => ({ form: p.form, block, slot: slotOf(p.form, block), item })),
+    ).flat(),
+  )
 }
 
-export const partOf = (form: ExamForm): ExamPart => EXAM_PARTS.find((p) => p.form === form)!
+export const partOf = (layout: ExamLayout, form: ExamForm): ExamPart => layout.parts.find((p) => p.form === form)!
 
-/** Stellen der Aufgaben eines Abschnitts (Hören, Lesen) */
-export function sectionRange(section: ExamSection): { start: number; end: number } {
-  const tasks = examTasks()
-  const own = tasks.flatMap((t, i) => (partOf(t.form).section === section ? [i] : []))
-  return { start: own[0], end: own[own.length - 1] + 1 }
+/** Abschnitte, die der Aufbau hat, in Prüfungsreihenfolge */
+export function sectionsOf(layout: ExamLayout): ExamSection[] {
+  return [...new Set(layout.parts.map((p) => p.section))]
 }
 
-/** Zeit für das ganze Lesen (ms) */
-export function readTime(): number {
-  const r = sectionRange('lesen')
+/** Stellen der Aufgaben eines Abschnitts (Hören, Lesen, Schreiben); ohne den Abschnitt leer am Ende */
+export function sectionRange(layout: ExamLayout, section: ExamSection): { start: number; end: number } {
+  const tasks = examTasks(layout)
+  const own = tasks.flatMap((t, i) => (partOf(layout, t.form).section === section ? [i] : []))
+  return own.length ? { start: own[0], end: own[own.length - 1] + 1 } : { start: tasks.length, end: tasks.length }
+}
+
+/** Stellen der Aufgaben mit Uhr: alles nach dem Hören (Lesen und Schreiben) */
+export function timedRange(layout: ExamLayout): { start: number; end: number } {
+  return { start: sectionRange(layout, 'hoeren').end, end: examTasks(layout).length }
+}
+
+/** Zeit für alles nach dem Hören (ms) */
+export function readTime(layout: ExamLayout): number {
+  const r = timedRange(layout)
   return (r.end - r.start) * EXAM_READ_PER_TASK
+}
+
+/** Umfang des Abschlusstests einer Stufe für Pfad und Lehrplan („60 Aufgaben“, „etwa 55 Minuten“); leer ohne Aufbau */
+export function examFacts(level: number): string[] {
+  const layout = examLayout(level)
+  return layout ? [`${examTasks(layout).length} Aufgaben`, `etwa ${layout.minutes} Minuten`] : []
 }
 
 /** Minuten als Text „12:05“ (mm:ss), aufgerundet auf ganze Sekunden */
@@ -190,71 +341,98 @@ export function clock(ms: number): string {
 }
 
 /** Satz einer Form nach id */
-export function setById<F extends ExamForm>(file: ExamFile, form: F, id: string): ExamFile[F][number] | undefined {
-  return (file[form] as ExamFile[F][number][]).find((s) => s.id === id)
+export function setById<F extends ExamForm>(file: ExamFile, form: F, id: string | undefined): NonNullable<ExamFile[F]>[number] | undefined {
+  return ((file[form] ?? []) as NonNullable<ExamFile[F]>[number][]).find((s) => s.id === id)
 }
 
-/** Wahlmöglichkeit: eine Zeile oder ein Wortschlüssel (Lesen Teil 3) */
-export type ExamChoice = TextLine | string
+/** Wahlmöglichkeit: eine Zeile, ein Wortschlüssel (Lesen Teil 3) oder ein Baustein (Schreiben 1) */
+export type ExamChoice = TextLine | string | { part: string }
 
-/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …: Zeilen oder Wortschlüssel (Lesen Teil 3) */
+/** Wahlmöglichkeiten einer Aufgabe in der Reihenfolge A, B, C …; Schreiben 2 hat keine */
 export function choicesOf(file: ExamFile, sets: ExamSets, t: ExamTask): ExamChoice[] {
+  const id = sets[t.slot]
   switch (t.form) {
     case 'hearWord':
-      return setById(file, 'hearWord', sets.hearWord)?.items[t.item]?.options ?? []
+      return setById(file, 'hearWord', id)?.items[t.item]?.options ?? []
     case 'hearMatch':
-      return setById(file, 'hearMatch', sets.hearMatch)?.options ?? []
+      return setById(file, 'hearMatch', id)?.options ?? []
     case 'readMatch':
-      return setById(file, 'readMatch', sets.readMatch)?.options ?? []
+      return setById(file, 'readMatch', id)?.options ?? []
     case 'hearReply':
-      return setById(file, 'hearReply', sets.hearReply)?.items[t.item]?.options ?? []
+      return setById(file, 'hearReply', id)?.items[t.item]?.options ?? []
     case 'hearQuestion':
-      return setById(file, 'hearQuestion', sets.hearQuestion)?.items[t.item]?.options ?? []
+      return setById(file, 'hearQuestion', id)?.items[t.item]?.options ?? []
+    case 'hearTalk':
+      return setById(file, 'hearTalk', id)?.items[t.item]?.options ?? []
     case 'readReply':
-      return setById(file, 'readReply', sets.readReply)?.options ?? []
+      return setById(file, 'readReply', id)?.options ?? []
     case 'readGap':
-      return setById(file, 'readGap', sets.readGap)?.options ?? []
+      return setById(file, 'readGap', id)?.options ?? []
     case 'readText':
-      return setById(file, 'readText', sets.readText)?.items[t.item]?.options ?? []
+      return setById(file, 'readText', id)?.items[t.item]?.options ?? []
+    case 'writePart':
+      return (setById(file, 'writePart', id)?.options ?? []).map((part) => ({ part }))
+    case 'writeChar':
+      return []
   }
 }
 
-/** richtige Wahl einer Aufgabe (Stelle in choicesOf); -1, wenn es die Aufgabe nicht (mehr) gibt */
+/** Zahl der möglichen Antworten einer Aufgabe (Schreiben 2: richtig oder falsch geschrieben) */
+export function answerCount(file: ExamFile, sets: ExamSets, t: ExamTask): number {
+  if (t.form === 'writeChar') return setById(file, 'writeChar', sets[t.slot])?.items[t.item] ? 2 : 0
+  return choicesOf(file, sets, t).length
+}
+
+/** Zeichen, das in Schreiben 2 zu schreiben ist: das `char`-te Zeichen (ab 0) des Lückenworts */
+export function charToWrite(it: { line: TextLine; gap: number; char?: number }): string {
+  const key = it.line.words[it.gap] ?? ''
+  return [...key.split('|')[0]][it.char ?? 0] ?? ''
+}
+
+/** richtige Antwort einer Aufgabe (Stelle in choicesOf, in Schreiben 2 WRITE_RIGHT); -1, wenn es die Aufgabe nicht (mehr) gibt */
 export function solutionOf(file: ExamFile, sets: ExamSets, t: ExamTask): number {
+  const id = sets[t.slot]
   switch (t.form) {
     case 'hearWord':
-      return setById(file, 'hearWord', sets.hearWord)?.items[t.item]?.answer ?? -1
+      return setById(file, 'hearWord', id)?.items[t.item]?.answer ?? -1
     case 'hearMatch':
-      return setById(file, 'hearMatch', sets.hearMatch)?.items[t.item]?.answer ?? -1
+      return setById(file, 'hearMatch', id)?.items[t.item]?.answer ?? -1
     case 'readMatch':
-      return setById(file, 'readMatch', sets.readMatch)?.items[t.item]?.answer ?? -1
+      return setById(file, 'readMatch', id)?.items[t.item]?.answer ?? -1
     case 'hearReply':
-      return setById(file, 'hearReply', sets.hearReply)?.items[t.item]?.answer ?? -1
+      return setById(file, 'hearReply', id)?.items[t.item]?.answer ?? -1
     case 'hearQuestion':
-      return setById(file, 'hearQuestion', sets.hearQuestion)?.items[t.item]?.answer ?? -1
+      return setById(file, 'hearQuestion', id)?.items[t.item]?.answer ?? -1
+    case 'hearTalk':
+      return setById(file, 'hearTalk', id)?.items[t.item]?.answer ?? -1
     case 'readReply':
-      return setById(file, 'readReply', sets.readReply)?.items[t.item]?.answer ?? -1
+      return setById(file, 'readReply', id)?.items[t.item]?.answer ?? -1
     case 'readGap': {
-      const set = setById(file, 'readGap', sets.readGap)
+      const set = setById(file, 'readGap', id)
       const it = set?.items[t.item]
       return set && it ? set.options.indexOf(it.line.words[it.gap]) : -1
     }
     case 'readText':
-      return setById(file, 'readText', sets.readText)?.items[t.item]?.answer ?? -1
+      return setById(file, 'readText', id)?.items[t.item]?.answer ?? -1
+    case 'writePart':
+      return setById(file, 'writePart', id)?.items[t.item]?.answer ?? -1
+    case 'writeChar':
+      return setById(file, 'writeChar', id)?.items[t.item] ? WRITE_RIGHT : -1
   }
 }
 
-/** Wahl beim Beispiel eines Teils (für die Anzeige „Beispiel: F“ und um die Wahl dort zu kennzeichnen) */
-export function exampleSolution(file: ExamFile, sets: ExamSets, form: ExamForm): number {
+/** Wahl beim Beispiel eines Blocks (für die Anzeige „Beispiel: F“ und um die Wahl dort zu kennzeichnen); -1 ohne Wahl */
+export function exampleSolution(file: ExamFile, sets: ExamSets, form: ExamForm, slot: string = form): number {
+  const id = sets[slot]
   switch (form) {
-    case 'readReply':
-      return setById(file, 'readReply', sets.readReply)?.example.answer ?? -1
     case 'readGap': {
-      const set = setById(file, 'readGap', sets.readGap)
+      const set = setById(file, 'readGap', id)
       return set ? set.options.indexOf(set.example.line.words[set.example.gap]) : -1
     }
+    case 'writeChar':
+      return -1
     default: {
-      const set = setById(file, form, sets[form]) as { example: { answer: number } } | undefined
+      const set = setById(file, form, id) as { example: { answer: number } } | undefined
       return set?.example.answer ?? -1
     }
   }
@@ -267,40 +445,54 @@ export interface ExamState {
   /** Beginn des Versuchs */
   started: number
   sets: ExamSets
-  /** gewählte Antwort je Aufgabe (Stelle in choicesOf), null: offen; an derselben Stelle wie in examTasks() */
+  /** gewählte Antwort je Aufgabe (Stelle in choicesOf, Schreiben 2: WRITE_RIGHT/WRITE_WRONG), null: offen; Stellen wie in examTasks() */
   answers: (number | null)[]
   /**
    * Aufgabe, bis zu der man gekommen ist. Im Hören ist es die laufende Aufgabe (sie beginnt beim Weitermachen von
-   * vorn); ab der ersten Lese-Aufgabe läuft das Lesen.
+   * vorn); ab der ersten Aufgabe danach läuft die Uhr.
    */
   reached: number
   /** mit Pinyin über den Zeichen (vor dem Start gewählt) */
   pinyin: boolean
-  /** verbleibende Lesezeit (ms); die Uhr läuft nur, solange der Abschlusstest offen ist */
+  /** verbleibende Zeit nach dem Hören (ms); die Uhr läuft nur, solange der Abschlusstest offen ist */
   readLeft: number
   /** das Fenster vor dem Teil der erreichten Aufgabe ist bestätigt (sonst kommt es beim Weitermachen noch einmal) */
   begun?: boolean
 }
 
 /** neuer Versuch */
-export function newExamState(lesson: string, sets: ExamSets, pinyin: boolean, now: number): ExamState {
-  return { lesson, started: now, sets, answers: examTasks().map(() => null), reached: 0, pinyin, readLeft: readTime(), begun: false }
+export function newExamState(layout: ExamLayout, lesson: string, sets: ExamSets, pinyin: boolean, now: number): ExamState {
+  return {
+    lesson,
+    started: now,
+    sets,
+    answers: examTasks(layout).map(() => null),
+    reached: 0,
+    pinyin,
+    readLeft: readTime(layout),
+    begun: false,
+  }
 }
 
 /**
- * Darf man zu Aufgabe `i`? Im Hören nur zur laufenden Aufgabe (es geht von selbst weiter, zurück nicht). Im Lesen zu
- * jeder Lese-Aufgabe, sobald das Lesen begonnen hat.
+ * Darf man zu Aufgabe `i`? Im Hören nur zur laufenden Aufgabe (es geht von selbst weiter, zurück nicht). Danach zu
+ * jeder Aufgabe mit Uhr (Lesen und Schreiben), sobald sie begonnen hat.
  */
-export function canVisit(reached: number, i: number): boolean {
-  const lesen = sectionRange('lesen')
-  if (reached < lesen.start) return i === reached
-  return i >= lesen.start && i < lesen.end
+export function canVisit(layout: ExamLayout, reached: number, i: number): boolean {
+  const timed = timedRange(layout)
+  if (reached < timed.start) return i === reached
+  return i >= timed.start && i < timed.end
 }
 
-/** Beginnt mit Aufgabe `i` ein neuer Teil (dann kommt sein Fenster davor)? */
-export function startsPart(i: number): boolean {
-  const tasks = examTasks()
-  return i === 0 || (i < tasks.length && tasks[i].form !== tasks[i - 1].form)
+/**
+ * Kommt vor Aufgabe `i` ein Fenster mit Beispiel? Am Anfang jedes Teils, dazu am Anfang eines weiteren Blocks mit
+ * neuen gemeinsamen Wahlen (A–F); hat jede Aufgabe ihre eigenen Antworten, geht es im zweiten Block einfach weiter.
+ */
+export function startsPart(layout: ExamLayout, i: number): boolean {
+  const tasks = examTasks(layout)
+  if (i === 0) return true
+  if (i >= tasks.length || tasks[i].slot === tasks[i - 1].slot) return false
+  return tasks[i].block === 0 || partOf(layout, tasks[i].form).choices === 6
 }
 
 export interface ExamPartResult {
@@ -329,8 +521,8 @@ export function examNeeded(total: number): number {
 }
 
 /** Auswertung: ein Punkt je richtiger Aufgabe; offene Aufgaben zählen als falsch */
-export function examResult(file: ExamFile, state: Pick<ExamState, 'sets' | 'answers'>): ExamResult {
-  const tasks = examTasks()
+export function examResult(file: ExamFile, layout: ExamLayout, state: Pick<ExamState, 'sets' | 'answers'>): ExamResult {
+  const tasks = examTasks(layout)
   const ok = tasks.map((t, i) => state.answers[i] != null && state.answers[i] === solutionOf(file, state.sets, t))
   const count = (pred: (t: ExamTask) => boolean) => {
     const own = tasks.flatMap((t, i) => (pred(t) ? [i] : []))
@@ -343,8 +535,8 @@ export function examResult(file: ExamFile, state: Pick<ExamState, 'sets' | 'answ
     correct,
     total,
     percent,
-    sections: (['hoeren', 'lesen'] as const).map((id) => ({ id, ...count((t) => partOf(t.form).section === id) })),
-    parts: EXAM_PARTS.map((p) => ({ form: p.form, ...count((t) => t.form === p.form) })),
+    sections: sectionsOf(layout).map((id) => ({ id, ...count((t) => partOf(layout, t.form).section === id) })),
+    parts: layout.parts.map((p) => ({ form: p.form, ...count((t) => t.form === p.form) })),
     wrong: tasks.flatMap((_, i) => (ok[i] ? [] : [i])),
     needed: examNeeded(total),
     passed: total > 0 && correct >= examNeeded(total),
@@ -355,25 +547,26 @@ export function examResult(file: ExamFile, state: Pick<ExamState, 'sets' | 'answ
  * Gespeicherten Versuch weiterführen: nur einer dieser Lektion, dessen Sätze es alle noch gibt und dessen Antworten zu
  * ihren Wahlmöglichkeiten passen (nach einer Änderung der Inhalte fängt man neu an).
  */
-export function resumeExam(raw: unknown, lesson: string, file: ExamFile): ExamState | null {
+export function resumeExam(raw: unknown, lesson: string, file: ExamFile, layout: ExamLayout): ExamState | null {
   if (!raw || typeof raw !== 'object') return null
   const s = raw as { [K in keyof ExamState]?: unknown }
-  const tasks = examTasks()
+  const tasks = examTasks(layout)
   if (s.lesson !== lesson || typeof s.started !== 'number' || typeof s.pinyin !== 'boolean') return null
-  if (typeof s.readLeft !== 'number' || !(s.readLeft >= 0) || s.readLeft > readTime()) return null
+  if (typeof s.readLeft !== 'number' || !(s.readLeft >= 0) || s.readLeft > readTime(layout)) return null
   if (!Number.isInteger(s.reached) || (s.reached as number) < 0 || (s.reached as number) >= tasks.length) return null
   if (s.begun !== undefined && typeof s.begun !== 'boolean') return null
-  const sets = s.sets as Partial<Record<ExamForm, unknown>> | undefined
+  const sets = s.sets as Partial<Record<string, unknown>> | undefined
   if (!sets || typeof sets !== 'object') return null
-  for (const p of EXAM_PARTS) {
-    const id = sets[p.form]
-    if (typeof id !== 'string' || setById(file, p.form, id)?.items.length !== EXAM_ITEMS) return null
-  }
+  for (const p of layout.parts)
+    for (let b = 0; b < p.blocks; b++) {
+      const id = sets[slotOf(p.form, b)]
+      if (typeof id !== 'string' || setById(file, p.form, id)?.items.length !== EXAM_ITEMS) return null
+    }
   const answers = s.answers
   if (!Array.isArray(answers) || answers.length !== tasks.length) return null
   const valid = tasks.every((t, i) => {
     const a = answers[i]
-    return a === null || (Number.isInteger(a) && a >= 0 && a < choicesOf(file, sets as ExamSets, t).length)
+    return a === null || (Number.isInteger(a) && a >= 0 && a < answerCount(file, sets as ExamSets, t))
   })
   if (!valid) return null
   return {
