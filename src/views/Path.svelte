@@ -2050,6 +2050,13 @@
     fill: var(--glow);
     opacity: 0.18;
   }
+  .ink-twig {
+    fill: none;
+    stroke: color-mix(in srgb, var(--u) 25%, var(--tree));
+    stroke-width: 0.9;
+    stroke-linecap: round;
+    opacity: 0.55;
+  }
   .ink-spark,
   .ink-spark-red {
     fill: none;

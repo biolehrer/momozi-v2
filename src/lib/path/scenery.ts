@@ -12,7 +12,7 @@ import { rollRng, type Pt, type RollLayout } from './roll'
  * in der Ferne (`arch-far`), Nebel (`mist`), Hügel (`mid`), Wasser (`water`, `ripple`), nähere Bauten (`arch`, Wände
  * `wall`, Dächer `roof`), Boden (`ground`), Tusche (`ink` Striche, `inkfill` Flächen), dazu Himmel (`sun`, `moon`,
  * `cloud`, `bird`, `rain`) und wenig Farbe (`accent`, `blossom`). Für Winter und Abend: Schnee (`snow`, Flocken
- * `flake`), warmes Licht (`glow`, Lichtschein `halo`) und Funken eines Feuerwerks (`spark`, `spark-red`)
+ * `flake`), warmes Licht (`glow`, Lichtschein `halo`), feine Ranken (`twig`) und Funken eines Feuerwerks (`spark`, `spark-red`)
  */
 export type InkClass =
   | 'far2'
@@ -46,6 +46,7 @@ export type InkClass =
   | 'spark'
   | 'spark-red'
   | 'halo'
+  | 'twig'
 
 export interface InkShape {
   c: InkClass
@@ -865,7 +866,14 @@ function firework(x: number, y: number, R: number, n: number, r: () => number): 
 }
 
 /** Kette kleiner Laternen an einer durchhängenden Schnur */
-function lanternString(x0: number, x1: number, y: number, sag: number, n: number): { line: string; bodies: string } {
+function lanternString(
+  x0: number,
+  x1: number,
+  y: number,
+  sag: number,
+  n: number,
+  s = 3,
+): { line: string; bodies: string } {
   const mx = (x0 + x1) / 2
   const line = `M${f(x0)} ${f(y)} Q${f(mx)} ${f(y + sag * 2)} ${f(x1)} ${f(y)}`
   let bodies = ''
@@ -873,7 +881,7 @@ function lanternString(x0: number, x1: number, y: number, sag: number, n: number
     const t = i / n
     const px = (1 - t) * (1 - t) * x0 + 2 * t * (1 - t) * mx + t * t * x1
     const py = y + 2 * t * (1 - t) * sag * 2
-    bodies += `M${f(px - 3)} ${f(py + 5)} a3 4 0 1 0 6 0 a3 4 0 1 0 -6 0 Z`
+    bodies += `M${f(px - s)} ${f(py + s * 1.6)} a${f(s)} ${f(s * 1.3)} 0 1 0 ${f(2 * s)} 0 a${f(s)} ${f(s * 1.3)} 0 1 0 ${f(-2 * s)} 0 Z`
   }
   return { line, bodies }
 }
@@ -976,21 +984,38 @@ function cornerTower(cx: number, y: number, w: number): { hall: string; roofs: s
   return { hall, roofs }
 }
 
-/** Überhängende Ranken des Winterjasmins (迎春花) über eine Mauerkante, mit gelben Blüten */
+/**
+ * Winterjasmin (迎春花), der oben auf der Mauer wächst und wie ein Vorhang über die Kante fällt: viele dünne Ranken
+ * aus einem flachen Busch über der Mauerkrone, in der Mitte am längsten, zu den Seiten kürzer, unten ausgefranst;
+ * gelbe Blüten dicht und unregelmäßig daran
+ */
 function jasmine(x: number, y: number, len: number, r: () => number): { twigs: string; flowers: string } {
+  // Winterjasmin wächst in langen Bögen: jeder Zweig wölbt sich unterschiedlich hoch
+  // über die Mauerkante, neigt sich zur Seite und hängt verschieden tief herab.
   let twigs = ''
   let flowers = ''
-  for (let i = 0; i < 7; i++) {
-    const sx = x + i * len * 0.14
-    const dx = len * (0.25 + r() * 0.35) * (i % 2 ? 1 : 0.7)
-    const dy = len * (0.5 + r() * 0.5)
-    // Bogen: erst ein Stück über die Kante, dann hängt er herab
-    twigs += `M${f(sx)} ${f(y)} Q${f(sx + dx)} ${f(y - len * 0.12)} ${f(sx + dx * 1.05)} ${f(y + dy)}`
-    for (let k = 1; k <= 6; k++) {
-      const t = k / 6.5
-      const px = (1 - t) * (1 - t) * sx + 2 * t * (1 - t) * (sx + dx) + t * t * (sx + dx * 1.05)
-      const py = (1 - t) * (1 - t) * y + 2 * t * (1 - t) * (y - len * 0.12) + t * t * (y + dy)
-      flowers += circle(px + (k % 2 ? 1.6 : -1.6), py, 1.5)
+  const width = len * (0.9 + r() * 0.7)
+  const n = 12 + Math.floor(r() * 7)
+  for (let i = 0; i < n; i++) {
+    const k = (i + 0.5) / n
+    const sx = x - width / 2 + width * k + (r() - 0.5) * len * 0.12
+    const dir = r() < 0.5 + (k - 0.5) * 0.8 ? 1 : -1
+    const rise = len * (0.06 + r() * 0.24)
+    const reach = len * (0.25 + r() * 0.45)
+    const drop = len * (0.3 + r() * 0.8)
+    const p0 = { x: sx, y: y + 1 }
+    const c1 = { x: sx + dir * reach * 0.25, y: y - rise * 1.5 }
+    const c2 = { x: sx + dir * reach * 0.95, y: y - rise * 0.9 }
+    const e = { x: sx + dir * reach * (1 + r() * 0.2), y: y + drop }
+    twigs += `M${f(p0.x)} ${f(p0.y)} C${f(c1.x)} ${f(c1.y)} ${f(c2.x)} ${f(c2.y)} ${f(e.x)} ${f(e.y)}`
+    let t = 0.1 + r() * 0.15
+    while (t < 1.02) {
+      const u = Math.min(1, t)
+      const v = 1 - u
+      const px = v * v * v * p0.x + 3 * v * v * u * c1.x + 3 * v * u * u * c2.x + u * u * u * e.x
+      const py = v * v * v * p0.y + 3 * v * v * u * c1.y + 3 * v * u * u * c2.y + u * u * u * e.y
+      flowers += circle(px + (r() - 0.5) * 2.6, py + (r() - 0.5) * 1.8, 1 + r() * 0.9)
+      t += 0.035 + r() * 0.07
     }
   }
   return { twigs, flowers }
@@ -1864,44 +1889,78 @@ function campus(c: Ctx) {
 function fruehlingsfest(c: Ctx) {
   const { W, H, r, out } = c
   add(out, 'dusk', `M-20 0 H${f(W + 20)} V${f(H * 0.56)} H-20 Z`)
-  for (let x = 120 + r() * 100; x < W - 60; x += 240 + r() * 200) {
-    const fw = firework(x, H * (0.1 + r() * 0.1), H * (0.06 + r() * 0.04), 12, r)
+  // Feuerwerk: verschieden groß, jedes mit der Spur, auf der es aufgestiegen ist
+  let trails = ''
+  for (let x = 90 + r() * 80; x < W - 60; x += 260 + r() * 220) {
+    const R = H * (0.035 + r() * 0.04)
+    const y = H * (0.09 + r() * 0.12)
+    const fw = firework(x, y, R, 10 + Math.floor(r() * 5), r)
     add(out, r() < 0.5 ? 'spark' : 'spark-red', fw.rays)
     add(out, 'glow', fw.sparks)
+    trails += `M${f(x + R * 0.15)} ${f(y + R * 2.6)} Q${f(x + R * 0.1)} ${f(y + R * 1.4)} ${f(x)} ${f(y + R * 0.45)}`
   }
-  // Dächerreihe mit Laternenketten
-  // Dächer in Gruppen: niedrige Häuser, dazwischen zweistöckige Hallen und ab und zu ein Tempeltor; Lücken dazwischen
+  add(out, 'farline', trails)
+  // Altstadtgasse: Häuser in Gruppen, manche mit zweitem Stock, ab und zu eine Opernbühne vom Tempelmarkt (戏台). Die
+  // Laternen hängen unter den Traufen, Laternenketten nur zwischen zwei Traufen derselben Gruppe
   let roofs = ''
   let walls = ''
+  let cords = ''
+  let reds = ''
+  let halos = ''
   const y0 = H * 0.47
-  for (let gx = -10 + r() * 30; gx < W; gx += H * (1.0 + r() * 0.7)) {
+  const ls = H * 0.017
+  const hang = (x: number, y: number) => {
+    const l = lantern(x, y + ls * 2.4, ls)
+    cords += l.cord
+    reds += l.body
+    halos += circle(x, y + ls * 2.4, ls * 2)
+  }
+  // dahinter die Dächer der übrigen Stadt als blasse Reihe, damit die Gasse nicht im Leeren steht
+  let town = ''
+  for (let x = -20 + r() * 20; x < W + 20; x += H * (0.1 + r() * 0.06)) {
+    const w = H * (0.1 + r() * 0.05)
+    const h = H * (0.05 + r() * 0.05)
+    town += rect(x - w * 0.4, y0 - h, w * 0.8, h) + roof(x, y0 - h + 1, w, H * 0.03)
+  }
+  add(out, 'far', town)
+  for (let gx = -10 + r() * 30; gx < W; gx += H * (1.1 + r() * 0.8)) {
     let x = gx
     const n = 2 + Math.floor(r() * 3)
+    let prev: Pt | null = null
     for (let i = 0; i < n; i++) {
       const kind = r()
-      const w = H * (0.16 + r() * 0.06)
-      const h = H * (0.05 + r() * 0.03)
-      walls += rect(x - w * 0.4, y0 - h, w * 0.8, h)
-      roofs += roof(x, y0 - h + 1, w, H * 0.05)
+      const w = H * (0.2 + r() * 0.05)
+      const h = H * (0.075 + r() * 0.02)
+      const rh = H * 0.045
+      walls += rect(x - w * 0.42, y0 - h, w * 0.84, h)
+      roofs += roof(x, y0 - h + 1, w, rh)
+      // Traufkanten: dort setzen Ketten an
+      const left = { x: x - w / 2, y: y0 - h + 1 - rh * 0.4 }
+      const right = { x: x + w / 2, y: y0 - h + 1 - rh * 0.4 }
       if (kind < 0.3) {
-        walls += rect(x - w * 0.3, y0 - h - H * 0.09, w * 0.6, H * 0.06)
-        roofs += roof(x, y0 - h - H * 0.03, w * 0.8, H * 0.06)
+        walls += rect(x - w * 0.22, y0 - h - H * 0.06, w * 0.44, H * 0.05)
+        roofs += roof(x, y0 - h - H * 0.055, w * 0.72, rh * 1.1)
+        hang(x, y0 - h - H * 0.055)
       } else if (kind < 0.42) {
-        // Bühne für die Oper am Tempelmarkt (戏台): Sockel, zwei Säulen, großes Dach
-        walls += rect(x - w * 0.55, y0 - H * 0.04, w * 1.1, H * 0.04)
-        walls += rect(x - w * 0.45, y0 - H * 0.12, w * 0.05, H * 0.08) + rect(x + w * 0.4, y0 - H * 0.12, w * 0.05, H * 0.08)
-        roofs += roof(x, y0 - H * 0.115, w * 1.35, H * 0.07)
+        walls += rect(x - w * 0.5, y0 - H * 0.03, w, H * 0.03)
+        walls += rect(x - w * 0.42, y0 - h - H * 0.03, w * 0.05, h) + rect(x + w * 0.37, y0 - h - H * 0.03, w * 0.05, h)
+        roofs += roof(x, y0 - h - H * 0.025, w * 1.2, rh * 1.3)
       }
-      x += w * (0.95 + r() * 0.3)
+      for (const k of [-0.25, 0.25]) hang(x + k * w, y0 - h + 1)
+      if (prev && left.x - prev.x > ls * 3 && left.x - prev.x < H * 0.12) {
+        const s2 = lanternString(prev.x, left.x, prev.y, H * 0.012, Math.max(2, Math.round((left.x - prev.x) / (ls * 2.2))), ls * 0.6)
+        cords += s2.line
+        reds += s2.bodies
+      }
+      prev = right
+      x += w * (1.02 + r() * 0.25)
     }
   }
   add(out, 'arch-far', walls)
   add(out, 'roof', roofs)
-  for (let x = 30 + r() * 40; x < W - 80; x += 220 + r() * 120) {
-    const ls = lanternString(x, x + 160, H * 0.3, H * 0.03, 7)
-    add(out, 'farline', ls.line)
-    add(out, 'accent', ls.bodies)
-  }
+  add(out, 'halo', halos)
+  add(out, 'twig', cords)
+  add(out, 'accent', reds)
   mist(c, 0.46, 0.16)
   add(out, 'mid', hills(r, W, H * 0.75, H * 0.02, 220, H))
   add(out, 'ground', hills(r, W, H * 0.94, H * 0.008, 220, H))
@@ -1951,8 +2010,8 @@ function flug(c: Ctx) {
   add(out, 'arch', ct.hall)
   add(out, 'roof', ct.roofs)
   for (let x = wx0 + 30 + r() * 40; x < W - 40; x += 160 + r() * 120) {
-    const j = jasmine(x, H * 0.4, H * 0.12, r)
-    add(out, 'ink', j.twigs)
+    const j = jasmine(x, H * 0.4, H * 0.14, r)
+    add(out, 'twig', j.twigs)
     add(out, 'glow', j.flowers)
   }
   mist(c, 0.46, 0.14)
