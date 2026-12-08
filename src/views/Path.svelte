@@ -47,8 +47,8 @@
   // Hinweis „meistern“). Gemeistert wird die Rolle farbig (Blau-Grün-Malerei statt Tusche), im Pfad und als kleines
   // Bild in „Alle Rollen“; zurück aus der bestandenen Prüfung malt sich die Farbe einmal von links über die Rolle.
   // Testmodus (Optionen): alle Lektionen sind frei, damit sich spätere Lektionen direkt ausprobieren lassen.
-  // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“), danach erklärt er einmal die Rolle („rolle“,
-  // lib/momo/hints.ts). Bei „Bewegung reduzieren“ steht alles still, Rollen wechseln ohne Aufrollen.
+  // Beim allerersten Öffnen stellt Momo sich kurz vor (Hinweis „hallo“) und erklärt auf der nächsten Seite die Rolle
+  // („rolle“, lib/momo/hints.ts). Bei „Bewegung reduzieren“ steht alles still, Rollen wechseln ohne Aufrollen.
   // Im Kopf stehen unter „x von n“ winzige Stationspunkte (zum Ausprobieren), was im Bild der Rolle ist, kräftig. Das
   // Aufrollen beim Wechsel von Hand dauert 0,7 s und lässt sich mit Tipp oder Taste überspringen. Ist die gewählte
   // Station aus dem Bild gewischt, holt ein Chip am Rand sie zurück. Tastatur: ← / → wählt die Station, Enter startet,
@@ -961,12 +961,16 @@
 
   onMount(() => {
     window.addEventListener('keydown', onKey)
-    // Momo: beim allerersten Öffnen stellt er sich vor (nur für Neue), danach erklärt er einmal die Rolle. Nicht mitten
-    // ins Einrollen einer geschafften Einheit.
+    // Momo: beim allerersten Öffnen stellt er sich vor (nur für Neue) und erklärt im selben Auftritt gleich die Rolle,
+    // noch bevor man sie benutzt; wer ihn schon kennt, bekommt nur die Rolle. Nicht mitten ins Einrollen einer
+    // geschafften Einheit.
     const ids: MomoHintId[] = beginner && greetDue(new Set(momo.seen)) ? ['hallo', 'rolle'] : ['rolle']
     const hint = finaleUnit
       ? () => {}
-      : queueMomo(ids, { spot: (id) => (id === 'hallo' ? document.querySelector('.level-pill') : document.querySelector('.learn .wrap')) })
+      : queueMomo(ids, {
+          chain: true,
+          spot: (id) => (id === 'hallo' ? document.querySelector('.level-pill') : document.querySelector('.learn .wrap')),
+        })
     return () => {
       window.removeEventListener('keydown', onKey)
       cancelAnimationFrame(frame)
@@ -1269,6 +1273,8 @@
             />{/if}<span class="ellipsis">{kicker(s)}{st === 'done' ? ' · geschafft' : ''}</span>
         </p>
         <h2 class="ellipsis">{s.title}</h2>
+        <!-- Lernziel und Umfang stehen beisammen; der freie Platz für längere Texte liegt darunter (.about) -->
+        <div class="about">
         {#if s.kind === 'zeichen' && st !== 'locked'}
           <p class="text write-words zh" lang="zh-Hans">
             {#each zeichenWords(s) as w, i (w.s + w.n)}{#if i}<span class="gap"></span>{/if}<span class="nowrap">{w.s}</span>{/each}
@@ -1287,6 +1293,7 @@
             </span>
           {/if}
           <span class="small muted facts">{@render dotted(partFacts(total, n, words.flat().length))}</span>
+        </div>
         </div>
         </div>
         <div class="c-side">
@@ -2647,13 +2654,21 @@
     font-weight: 800;
     letter-spacing: -0.01em;
   }
-  /* immer drei Zeilen hoch (auf niedrigen Bildschirmen weniger), damit die Rolle beim Wählen nicht springt */
+  /* Lernziel und Umfang: zusammen immer so hoch wie drei Zeilen Text und die Zeile der Teile, damit die Rolle beim
+     Wählen nicht springt. Der Umfang folgt gleich auf den Text, der freie Rest bleibt darunter, nicht dazwischen. */
+  .about {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-height: calc(3 * 1.4 * 0.9rem + 7px + 2 * 1.45 * 0.875rem);
+  }
+  /* höchstens drei Zeilen (auf niedrigen Bildschirmen weniger) */
   .text {
     margin: 0;
     font-size: 0.9rem;
     line-height: 1.4;
     color: var(--muted);
-    height: 4.2em;
+    max-height: 4.2em;
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
@@ -2766,9 +2781,13 @@
       font-size: min(0.9rem, 15px);
     }
     .text {
-      height: 2.8em;
+      max-height: 2.8em;
       -webkit-line-clamp: 2;
       line-clamp: 2;
+    }
+    .about {
+      gap: 6px;
+      min-height: calc(2 * 1.4 * 0.9rem + 6px + 2 * 1.45 * 0.875rem);
     }
     .write-words {
       height: 2.52rem;
@@ -2782,9 +2801,12 @@
   }
   @container learn (max-height: 29em) {
     .text {
-      height: 1.4em;
+      max-height: 1.4em;
       -webkit-line-clamp: 1;
       line-clamp: 1;
+    }
+    .about {
+      min-height: calc(1.4 * 0.9rem);
     }
     .write-words {
       height: 1.26rem;
@@ -2964,6 +2986,9 @@
     .learn.wide .c-main .text,
     .learn.wide .part-list {
       display: none;
+    }
+    .learn.wide .about {
+      min-height: 0;
     }
     .learn.wide .parts .segments {
       display: flex;

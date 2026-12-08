@@ -1412,7 +1412,7 @@ kbd.key {
   }
 }
 
-/* Folienwechsel zwischen den Reitern Zeichnen und Decks unter „Zeichen üben“ und Lernen und Tabelle unter „Pinyin
+/* Folienwechsel zwischen den Reitern Schreiben und Decks unter „Zeichen üben“ und Etappen und Tabelle unter „Pinyin
    üben“ (lib/zeichen/slide.ts; es ist immer nur einer der beiden Bereiche zu sehen): Seite und
    Knopfleiste schieben sich gemeinsam zur Seite, die neue federt am Ende leicht nach. Kopfzeile und Tab-Leiste bekommen
    nur eigene Namen, damit sie über der wandernden Seite liegen und stehen bleiben. Alles nur, solange data-slide gesetzt

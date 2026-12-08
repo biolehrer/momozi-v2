@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { SWIPE_MIN, swipeTarget, tabGroup, tabIndex } from './swipe.ts'
 
 describe('swipeTarget', () => {
-  it('wechselt mit einem Wisch nach links von Zeichnen zu Decks und nach rechts zurück', () => {
+  it('wechselt mit einem Wisch nach links von Schreiben zu Decks und nach rechts zurück', () => {
     expect(swipeTarget('/zeichen', -120, 10, 250)).toBe('/zeichen/decks')
     expect(swipeTarget('/zeichen/decks', 120, -10, 250)).toBe('/zeichen')
   })
@@ -25,7 +25,7 @@ describe('swipeTarget', () => {
     expect(tabIndex('/zeichen/wort')).toBe(-1)
   })
 
-  it('wechselt unter „Pinyin üben“ zwischen Lernen und Tabelle, nie in einen anderen Bereich', () => {
+  it('wechselt unter „Pinyin üben“ zwischen Etappen und Tabelle, nie in einen anderen Bereich', () => {
     expect(swipeTarget('/pinyin', -120, 0, 200)).toBe('/pinyin/tabelle')
     expect(swipeTarget('/pinyin/tabelle', 120, 0, 200)).toBe('/pinyin')
     expect(swipeTarget('/pinyin/tabelle', -120, 0, 200)).toBeNull()

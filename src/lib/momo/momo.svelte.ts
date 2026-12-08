@@ -102,6 +102,8 @@ export function showMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): bo
     const fact = factsFor(opts.facts)
     const shown: MomoHintId[] = []
     const pages: MomoPageShown[] = []
+    /** zu welchem Hinweis und welcher seiner Seiten jede gezeigte Seite gehört (für `spot`) */
+    const owners: { id: MomoHintId; page: number }[] = []
     for (const id of ids) {
       const hint = momoWants(id) ? hints.get(id) : undefined
       if (!hint) continue
@@ -118,6 +120,7 @@ export function showMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): bo
       if (!own.length) continue
       shown.push(id)
       pages.push(...own)
+      owners.push(...own.map((_, page) => ({ id, page })))
       if (!opts.chain) break
     }
     const id = shown[0]
@@ -130,7 +133,14 @@ export function showMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): bo
     }
     clearTimeout(leaveTimer)
     momo.closing = false
-    momo.open = { id, pages, page: 0, wave: !!hint.wave, spot: opts.spot ? (page) => opts.spot!(id, page) : undefined }
+    const spot = opts.spot
+    momo.open = {
+      id,
+      pages,
+      page: 0,
+      wave: !!hint.wave,
+      spot: spot ? (page) => (owners[page] ? spot(owners[page].id, owners[page].page) : null) : undefined,
+    }
     for (const x of shown) opts.onshow?.(x)
     return true
   })

@@ -146,7 +146,7 @@
     {/each}
   </div>
   <p class="muted small hint">
-    Eingeschaltete Decks übst du unter „Meine Decks“ auf der Seite „Zeichnen“. Jedes Deck lässt sich auch einzeln üben.
+    Eingeschaltete Decks übst du unter „Meine Decks“ auf der Seite „Schreiben“. Jedes Deck lässt sich auch einzeln üben.
   </p>
 
 </div>

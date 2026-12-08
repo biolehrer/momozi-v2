@@ -5,8 +5,9 @@
 //                 freiwilligen Knoten „Aussprache“; die Wahl der HSK-Stufe oben bleibt scharf (für alle, die schon etwas
 //                 können). Keine Einführungstour. Zeichen, Pinyin und Töne erklärt der Knoten selbst (früher: Hinweis
 //                 `einstieg` auf Wunsch über die Karte „Neu im Chinesischen?“).
-//   rolle         erstes Öffnen des Lernpfads als Handrolle (nach hallo): jede Einheit eine Rolle, zur Seite wischen,
-//                 eine Station antippen, geschafft gibt es das Siegel; die Rolle bleibt scharf
+//   rolle         erstes Öffnen des Lernpfads als Handrolle, bei Neuen direkt nach hallo als zweite Seite desselben
+//                 Auftritts (chain): jede Einheit eine Rolle, zur Seite wischen, eine Station antippen, geschafft gibt
+//                 es das Siegel; die Rolle bleibt scharf
 //   meistern      Fenster „Alle Rollen“, sobald sich eine Rolle meistern lässt (lib/path/mastery.ts): freiwillige, strenge
 //                 Prüfung je Rolle, bestanden wird sie farbig; die Zeile „Meistern“ bleibt scharf
 //   grammatik     erste Grammatikkarte (keine Kultur-Karte)

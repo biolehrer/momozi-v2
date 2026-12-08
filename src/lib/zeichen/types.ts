@@ -69,7 +69,7 @@ export interface CardLogRecord {
 }
 
 /**
- * Was „Üben starten“ übt (Umschalter auf der Seite „Zeichnen“): die Schreibwörter der abgeschlossenen Lektionen oder
+ * Was „Üben starten“ übt (Umschalter auf der Seite „Schreiben“): die Schreibwörter der abgeschlossenen Lektionen oder
  * die selbst eingeschalteten Decks („Meine Decks“)
  */
 export type PracticeSource = 'lessons' | 'own'

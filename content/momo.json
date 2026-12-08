@@ -18,7 +18,7 @@
     },
     {
       "id": "rolle",
-      "where": "Erstes Öffnen des Lernpfads als Handrolle, bei Neuen nach „hallo“ beim nächsten Öffnen. Die Rolle bleibt scharf.",
+      "where": "Erstes Öffnen des Lernpfads als Handrolle, bei Neuen direkt nach „hallo“ als zweite Seite desselben Auftritts. Die Rolle bleibt scharf.",
       "pose": "erklaert",
       "pages": [
         {
@@ -171,7 +171,7 @@
     },
     {
       "id": "zeichenueben",
-      "where": "Erstes Öffnen von „Zeichen üben“ (Üben, Reiter „Zeichnen“), sobald der Lernstand geladen ist. Nichts bleibt scharf.",
+      "where": "Erstes Öffnen von „Zeichen üben“ (Üben, Reiter „Schreiben“), sobald der Lernstand geladen ist. Nichts bleibt scharf.",
       "pose": "erklaert",
       "pages": [
         {
