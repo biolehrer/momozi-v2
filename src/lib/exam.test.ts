@@ -6,7 +6,14 @@ import {
   clock,
   exampleSolution,
   EXAM_ITEMS,
-  EXAM_PARTS,
+  EXAM_LAYOUTS,
+  slotOf,
+  timedRange,
+  answerCount,
+  charToWrite,
+  writtenRight,
+  WRITE_RIGHT,
+  type ExamTask,
   examReady,
   examResult,
   examNeeded,
@@ -21,6 +28,11 @@ import {
   type ExamSets,
 } from './exam'
 import { makeRng } from './rng'
+
+const L1 = EXAM_LAYOUTS[1]
+const L2 = EXAM_LAYOUTS[2]
+/** Aufgabe im ersten Block ihres Teils */
+const task = (form: ExamTask['form'], item: number, block = 0): ExamTask => ({ form, item, block, slot: slotOf(form, block) })
 
 const line = (id: string): TextLine => ({ id, zh: '好', words: ['好|hao3'], spoken: 'hao3', de: 'gut' })
 const heard = (id: string, voice: 'f' | 'm' = 'f'): HeardLine => ({ ...line(id), voice })
@@ -96,7 +108,7 @@ const SETS: ExamSets = {
 
 describe('Abschlusstest: Aufbau', () => {
   it('alle acht Teile der HSK 1 in Prüfungsreihenfolge, je fünf Aufgaben: 40', () => {
-    expect(EXAM_PARTS.map((p) => `${p.section} ${p.number}`)).toEqual([
+    expect(L1.parts.map((p) => `${p.section} ${p.number}`)).toEqual([
       'hoeren 1',
       'hoeren 2',
       'hoeren 3',
@@ -106,22 +118,22 @@ describe('Abschlusstest: Aufbau', () => {
       'lesen 3',
       'lesen 4',
     ])
-    const tasks = examTasks()
+    const tasks = examTasks(L1)
     expect(tasks).toHaveLength(40)
-    expect(tasks[0]).toEqual({ form: 'hearWord', item: 0 })
-    expect(tasks[39]).toEqual({ form: 'readText', item: 4 })
+    expect(tasks[0]).toEqual(task('hearWord', 0))
+    expect(tasks[39]).toEqual(task('readText', 4))
   })
 
   it('Hören 20 Aufgaben, Lesen 20 in 20 Minuten wie in der Prüfung', () => {
-    expect(sectionRange('hoeren')).toEqual({ start: 0, end: 20 })
-    expect(sectionRange('lesen')).toEqual({ start: 20, end: 40 })
-    expect(readTime()).toBe(20 * 60_000)
+    expect(sectionRange(L1, 'hoeren')).toEqual({ start: 0, end: 20 })
+    expect(sectionRange(L1, 'lesen')).toEqual({ start: 20, end: 40 })
+    expect(readTime(L1)).toBe(20 * 60_000)
   })
 
   it('ein Teil beginnt alle fünf Aufgaben', () => {
-    expect([0, 5, 10, 15, 20, 25, 30, 35].every(startsPart)).toBe(true)
-    expect([1, 4, 9, 11, 24, 39].some(startsPart)).toBe(false)
-    expect(startsPart(40)).toBe(false)
+    expect([0, 5, 10, 15, 20, 25, 30, 35].every((i) => startsPart(L1, i))).toBe(true)
+    expect([1, 4, 9, 11, 24, 39].some((i) => startsPart(L1, i))).toBe(false)
+    expect(startsPart(L1, 40)).toBe(false)
   })
 
   it('Uhr in Minuten und Sekunden, aufgerundet', () => {
@@ -134,26 +146,26 @@ describe('Abschlusstest: Aufbau', () => {
 
 describe('Abschlusstest: Sätze wählen', () => {
   it('startbereit erst mit einem vollständigen Satz je Form', () => {
-    expect(examReady(fixture())).toBe(true)
-    expect(examReady(undefined)).toBe(false)
-    expect(examReady({ ...fixture(), readGap: [] })).toBe(false)
+    expect(examReady(fixture(), L1)).toBe(true)
+    expect(examReady(undefined, L1)).toBe(false)
+    expect(examReady({ ...fixture(), readGap: [] }, L1)).toBe(false)
     const short = fixture(1)
     short.readText[0].items.pop()
-    expect(examReady(short)).toBe(false)
+    expect(examReady(short, L1)).toBe(false)
   })
 
   it('nimmt je Form einen anderen Satz als beim letzten Mal', () => {
     const file = fixture(2)
     for (let seed = 0; seed < 20; seed++) {
-      const sets = pickSets(file, SETS, makeRng(seed))!
+      const sets = pickSets(file, L1, SETS, makeRng(seed))!
       expect(Object.values(sets).every((id) => id.endsWith('2'))).toBe(true)
       expect(Object.keys(sets).sort()).toEqual(Object.keys(SETS).sort())
     }
   })
 
   it('gibt es nur einen Satz, kommt er wieder; ohne Satz für eine Form geht es nicht', () => {
-    expect(pickSets(fixture(1), SETS, makeRng(1))).toEqual(SETS)
-    expect(pickSets({ ...fixture(1), hearQuestion: [] }, undefined, makeRng(1))).toBeUndefined()
+    expect(pickSets(fixture(1), L1, SETS, makeRng(1))).toEqual(SETS)
+    expect(pickSets({ ...fixture(1), hearQuestion: [] }, L1, undefined, makeRng(1))).toBeUndefined()
   })
 })
 
@@ -161,64 +173,64 @@ describe('Abschlusstest: Lösungen', () => {
   const file = fixture()
 
   it('drei Antworten je Höraufgabe und Text, sechs gemeinsame in Lesen 2 und 3', () => {
-    expect(choicesOf(file, SETS, { form: 'hearReply', item: 0 })).toHaveLength(3)
-    expect(choicesOf(file, SETS, { form: 'hearQuestion', item: 4 })).toHaveLength(3)
-    expect(choicesOf(file, SETS, { form: 'readReply', item: 3 })).toHaveLength(6)
-    expect(choicesOf(file, SETS, { form: 'readGap', item: 0 })).toEqual(['本|ben3', '喝|he1', '叫|jiao4', '呢|ne5', '太|tai4', '在|zai4'])
+    expect(choicesOf(file, SETS, task('hearReply', 0))).toHaveLength(3)
+    expect(choicesOf(file, SETS, task('hearQuestion', 4))).toHaveLength(3)
+    expect(choicesOf(file, SETS, task('readReply', 3))).toHaveLength(6)
+    expect(choicesOf(file, SETS, task('readGap', 0))).toEqual(['本|ben3', '喝|he1', '叫|jiao4', '呢|ne5', '太|tai4', '在|zai4'])
   })
 
   it('Wörter statt Bildern: drei je Aufgabe in Hören 1, sechs gemeinsame in Hören 3 und Lesen 1', () => {
-    expect(choicesOf(file, SETS, { form: 'hearWord', item: 2 })).toEqual(three('h1-pt-hb1-3'))
-    expect(choicesOf(file, SETS, { form: 'hearMatch', item: 0 })).toHaveLength(6)
-    expect(choicesOf(file, SETS, { form: 'readMatch', item: 4 }).map((c) => (typeof c === 'string' ? c : c.id))).toEqual(
+    expect(choicesOf(file, SETS, task('hearWord', 2))).toEqual(three('h1-pt-hb1-3'))
+    expect(choicesOf(file, SETS, task('hearMatch', 0))).toHaveLength(6)
+    expect(choicesOf(file, SETS, task('readMatch', 4)).map((c) => (typeof c === 'string' ? c : 'id' in c ? c.id : c.part))).toEqual(
       'abcdef'.split('').map((c) => `h1-pt-lb1-${c}`),
     )
-    expect(examTasks().slice(0, 5).map((t) => solutionOf(file, SETS, t))).toEqual([2, 0, 1, 2, 0])
-    expect(examTasks().slice(10, 15).map((t) => solutionOf(file, SETS, t))).toEqual([0, 1, 3, 4, 5])
-    expect(examTasks().slice(20, 25).map((t) => solutionOf(file, SETS, t))).toEqual([1, 2, 3, 4, 5])
+    expect(examTasks(L1).slice(0, 5).map((t) => solutionOf(file, SETS, t))).toEqual([2, 0, 1, 2, 0])
+    expect(examTasks(L1).slice(10, 15).map((t) => solutionOf(file, SETS, t))).toEqual([0, 1, 3, 4, 5])
+    expect(examTasks(L1).slice(20, 25).map((t) => solutionOf(file, SETS, t))).toEqual([1, 2, 3, 4, 5])
     expect(exampleSolution(file, SETS, 'hearWord')).toBe(1)
     expect(exampleSolution(file, SETS, 'hearMatch')).toBe(2)
     expect(exampleSolution(file, SETS, 'readMatch')).toBe(0)
   })
 
   it('Lückenwort als Stelle in den Wörtern A–F', () => {
-    expect(examTasks().slice(30, 35).map((t) => solutionOf(file, SETS, t))).toEqual([0, 1, 3, 4, 5])
+    expect(examTasks(L1).slice(30, 35).map((t) => solutionOf(file, SETS, t))).toEqual([0, 1, 3, 4, 5])
     expect(exampleSolution(file, SETS, 'readGap')).toBe(2)
     expect(exampleSolution(file, SETS, 'readReply')).toBe(5)
     expect(exampleSolution(file, SETS, 'hearQuestion')).toBe(2)
   })
 
   it('Aufgabe in einem Satz, den es nicht gibt: keine Lösung', () => {
-    expect(solutionOf(file, { ...SETS, readGap: 'h1-pt-ll9' }, { form: 'readGap', item: 0 })).toBe(-1)
-    expect(choicesOf(file, { ...SETS, readText: 'h1-pt-lt9' }, { form: 'readText', item: 0 })).toEqual([])
+    expect(solutionOf(file, { ...SETS, readGap: 'h1-pt-ll9' }, task('readGap', 0))).toBe(-1)
+    expect(choicesOf(file, { ...SETS, readText: 'h1-pt-lt9' }, task('readText', 0))).toEqual([])
   })
 })
 
 describe('Abschlusstest: Ablauf', () => {
   it('im Hören nur die laufende Aufgabe, im Lesen jede Lese-Aufgabe', () => {
-    expect(canVisit(3, 3)).toBe(true)
-    expect(canVisit(3, 2)).toBe(false)
-    expect(canVisit(3, 4)).toBe(false)
-    expect(canVisit(13, 22)).toBe(false)
-    expect(canVisit(20, 39)).toBe(true)
-    expect(canVisit(27, 20)).toBe(true)
-    expect(canVisit(27, 19)).toBe(false)
-    expect(canVisit(27, 40)).toBe(false)
+    expect(canVisit(L1, 3, 3)).toBe(true)
+    expect(canVisit(L1, 3, 2)).toBe(false)
+    expect(canVisit(L1, 3, 4)).toBe(false)
+    expect(canVisit(L1, 13, 22)).toBe(false)
+    expect(canVisit(L1, 20, 39)).toBe(true)
+    expect(canVisit(L1, 27, 20)).toBe(true)
+    expect(canVisit(L1, 27, 19)).toBe(false)
+    expect(canVisit(L1, 27, 40)).toBe(false)
   })
 
   it('neuer Versuch: alles offen, volle Lesezeit, Fenster des ersten Teils noch nicht bestätigt', () => {
-    const s = newExamState('h1-l44', SETS, true, 1000)
+    const s = newExamState(L1, 'h1-l44', SETS, true, 1000)
     expect(s.answers).toEqual(Array(40).fill(null))
-    expect(s).toMatchObject({ lesson: 'h1-l44', started: 1000, reached: 0, pinyin: true, readLeft: readTime(), begun: false })
+    expect(s).toMatchObject({ lesson: 'h1-l44', started: 1000, reached: 0, pinyin: true, readLeft: readTime(L1), begun: false })
   })
 })
 
 describe('Abschlusstest: Auswertung', () => {
   const file = fixture()
-  const right = examTasks().map((t) => solutionOf(file, SETS, t))
+  const right = examTasks(L1).map((t) => solutionOf(file, SETS, t))
 
   it('alles richtig', () => {
-    const r = examResult(file, { sets: SETS, answers: right })
+    const r = examResult(file, L1, { sets: SETS, answers: right })
     expect(r).toMatchObject({ correct: 40, total: 40, percent: 100, wrong: [], needed: 32, passed: true })
     expect(r.sections).toEqual([
       { id: 'hoeren', correct: 20, total: 20 },
@@ -228,11 +240,11 @@ describe('Abschlusstest: Auswertung', () => {
 
   it('offene Aufgaben zählen als falsch; bestanden ab 80 Prozent (32 von 40)', () => {
     const answers = right.map((a, i) => (i < 32 ? a : null))
-    const r = examResult(file, { sets: SETS, answers })
+    const r = examResult(file, L1, { sets: SETS, answers })
     expect(r).toMatchObject({ correct: 32, percent: 80, passed: true })
     expect(r.wrong).toEqual([32, 33, 34, 35, 36, 37, 38, 39])
     expect(r.parts.map((p) => p.correct)).toEqual([5, 5, 5, 5, 5, 5, 2, 0])
-    const less = examResult(file, { sets: SETS, answers: answers.map((a, i) => (i === 0 ? (a! + 1) % 3 : a)) })
+    const less = examResult(file, L1, { sets: SETS, answers: answers.map((a, i) => (i === 0 ? (a! + 1) % 3 : a)) })
     expect(less).toMatchObject({ correct: 31, percent: 78, passed: false })
     expect(less.wrong[0]).toBe(0)
   })
@@ -246,36 +258,36 @@ describe('Abschlusstest: Auswertung', () => {
 
 describe('Abschlusstest: Weitermachen', () => {
   const file = fixture()
-  const state = { ...newExamState('h1-l44', SETS, false, 5), reached: 22, readLeft: 300_000, begun: true }
+  const state = { ...newExamState(L1, 'h1-l44', SETS, false, 5), reached: 22, readLeft: 300_000, begun: true }
 
   it('ein passender Versuch geht weiter', () => {
     const answers = [...state.answers]
     answers[0] = 2
     answers[21] = 5
-    expect(resumeExam({ ...state, answers }, 'h1-l44', file)).toEqual({ ...state, answers })
+    expect(resumeExam({ ...state, answers }, 'h1-l44', file, L1)).toEqual({ ...state, answers })
   })
 
   it('Versuche aus der Fassung mit 25 Aufgaben (ohne Bildteile) fangen neu an', () => {
     const { hearWord: _a, hearMatch: _b, readMatch: _c, ...old } = SETS
-    expect(resumeExam({ ...state, sets: old, answers: Array(25).fill(null), reached: 12 }, 'h1-l44', file)).toBeNull()
+    expect(resumeExam({ ...state, sets: old, answers: Array(25).fill(null), reached: 12 }, 'h1-l44', file, L1)).toBeNull()
   })
 
   it('Versuche aus der Fassung mit Bildern fangen neu an', () => {
     const { hearWord: _a, readMatch: _b, ...rest } = SETS
     const sets = { ...rest, hearPicture: 'h1-pt-hb1', readPicture: 'h1-pt-lb1' }
-    expect(resumeExam({ ...state, sets }, 'h1-l44', file)).toBeNull()
+    expect(resumeExam({ ...state, sets }, 'h1-l44', file, L1)).toBeNull()
   })
 
   it('ältere Versuche ohne „begun“ beginnen mit dem Fenster', () => {
     const { begun: _, ...old } = state
-    expect(resumeExam(old, 'h1-l44', file)?.begun).toBe(false)
+    expect(resumeExam(old, 'h1-l44', file, L1)?.begun).toBe(false)
   })
 
   it('verwirft Versuche, die nicht (mehr) passen', () => {
-    const bad = (patch: Record<string, unknown>) => resumeExam({ ...state, ...patch }, 'h1-l44', file)
-    expect(resumeExam(null, 'h1-l44', file)).toBeNull()
-    expect(resumeExam('x', 'h1-l44', file)).toBeNull()
-    expect(resumeExam(state, 'h1-l45', file)).toBeNull()
+    const bad = (patch: Record<string, unknown>) => resumeExam({ ...state, ...patch }, 'h1-l44', file, L1)
+    expect(resumeExam(null, 'h1-l44', file, L1)).toBeNull()
+    expect(resumeExam('x', 'h1-l44', file, L1)).toBeNull()
+    expect(resumeExam(state, 'h1-l45', file, L1)).toBeNull()
     expect(bad({ sets: { ...SETS, readGap: 'h1-pt-ll9' } })).toBeNull()
     expect(bad({ answers: state.answers.slice(1) })).toBeNull()
     expect(bad({ answers: state.answers.map((a, i) => (i === 0 ? 3 : a)) })).toBeNull()
@@ -285,8 +297,142 @@ describe('Abschlusstest: Weitermachen', () => {
     expect(bad({ answers: state.answers.map((a, i) => (i === 10 ? 5 : a)) })).not.toBeNull()
     expect(bad({ answers: state.answers.map((a, i) => (i === 2 ? 3 : a)) })).toBeNull()
     expect(bad({ reached: 40 })).toBeNull()
-    expect(bad({ readLeft: readTime() + 1 })).toBeNull()
+    expect(bad({ readLeft: readTime(L1) + 1 })).toBeNull()
     expect(bad({ readLeft: -1 })).toBeNull()
     expect(bad({ pinyin: 'ja' })).toBeNull()
+  })
+})
+
+/** HSK 2: die Formen von HSK 1 und die neuen, je zwei Sätze (Teile mit zwei Blöcken brauchen zwei) */
+function fixture2(): ExamFile {
+  const base = fixture(2)
+  const ids = (p: string) => [1, 2].map((k) => `h2-pt-${p}${k}`)
+  return {
+    ...base,
+    level: 2,
+    hearTalk: ids('hc').map((id) => ({
+      id,
+      example: { lines: [heard(`${id}-0a`), heard(`${id}-0b`, 'm')], ask: heard(`${id}-0q`), options: three(`${id}-0`), answer: 0 },
+      items: five((i) => ({ lines: [heard(`${id}-${i}a`), heard(`${id}-${i}b`, 'm')], ask: heard(`${id}-${i}q`), options: three(`${id}-${i}`), answer: 2 })),
+    })),
+    // Bausteine: Beispiel 十 (E, 4), Aufgaben die übrigen
+    writePart: ids('sa').map((id) => ({
+      id,
+      options: ['女', '口', '木', '日', '十', '月'],
+      example: { word: '什么|shen2 me5', char: 0, shown: '亻', answer: 4 },
+      items: [0, 1, 2, 3, 5].map((answer) => ({ word: '好|hao3', char: 0, shown: '子', place: 'left' as const, answer })),
+    })),
+    writeChar: ids('sb').map((id) => ({
+      id,
+      example: { line: { ...line(`${id}-0`), zh: '喝茶', words: ['喝|he1', '茶|cha2'] }, gap: 1 },
+      items: five((i) => ({ line: { ...line(`${id}-${i}`), zh: '时间', words: ['时间|shi2 jian1'] }, gap: 0, char: 1 })),
+    })),
+  }
+}
+
+describe('Abschlusstest HSK 2', () => {
+  const file = fixture2()
+  const tasks = examTasks(L2)
+  const sets = pickSets(file, L2, undefined, makeRng(3))!
+
+  it('neun Teile, Hören 2 und 3 und Lesen 3 in zwei Blöcken: 60 Aufgaben', () => {
+    expect(L2.parts.map((p) => `${p.section} ${p.number}${p.blocks === 2 ? ' ×2' : ''}`)).toEqual([
+      'hoeren 1',
+      'hoeren 2 ×2',
+      'hoeren 3 ×2',
+      'lesen 1',
+      'lesen 2',
+      'lesen 3 ×2',
+      'lesen 4',
+      'schreiben 1',
+      'schreiben 2',
+    ])
+    expect(tasks).toHaveLength(60)
+    expect(sectionRange(L2, 'hoeren')).toEqual({ start: 0, end: 25 })
+    expect(sectionRange(L2, 'lesen')).toEqual({ start: 25, end: 50 })
+    expect(sectionRange(L2, 'schreiben')).toEqual({ start: 50, end: 60 })
+    expect(tasks[10]).toEqual(task('hearMatch', 0, 1))
+    expect(tasks[10].slot).toBe('hearMatch2')
+  })
+
+  it('HSK 1 hat kein Schreiben', () => {
+    expect(sectionRange(L1, 'schreiben')).toEqual({ start: 40, end: 40 })
+    expect(timedRange(L1)).toEqual({ start: 20, end: 40 })
+  })
+
+  it('eine Uhr für Lesen und Schreiben: 35 Minuten, frei springen zwischen beiden', () => {
+    expect(timedRange(L2)).toEqual({ start: 25, end: 60 })
+    expect(readTime(L2)).toBe(35 * 60_000)
+    expect(canVisit(L2, 24, 25)).toBe(false)
+    expect(canVisit(L2, 30, 59)).toBe(true)
+    expect(canVisit(L2, 55, 25)).toBe(true)
+  })
+
+  it('Fenster vor jedem Teil und vor einem Block mit neuen Wahlen A–F', () => {
+    const starts = tasks.flatMap((_, i) => (startsPart(L2, i) ? [i] : []))
+    // Hören 3 (15–24) hat Antworten je Aufgabe: kein zweites Fenster bei 20
+    expect(starts).toEqual([0, 5, 10, 15, 25, 30, 35, 40, 45, 50, 55])
+  })
+
+  it('zwei verschiedene Sätze für die zwei Blöcke, nach Möglichkeit andere als beim letzten Mal', () => {
+    expect(sets.hearMatch).not.toBe(sets.hearMatch2)
+    expect(sets.hearTalk).not.toBe(sets.hearTalk2)
+    expect(sets.readReply).not.toBe(sets.readReply2)
+    expect(Object.keys(sets)).toHaveLength(12)
+    const again = pickSets(file, L2, sets, makeRng(4))!
+    expect(again.writePart).not.toBe(sets.writePart)
+    expect(new Set([again.hearTalk, again.hearTalk2])).toEqual(new Set([sets.hearTalk, sets.hearTalk2]))
+  })
+
+  it('startbereit erst mit zwei Sätzen für Teile mit zwei Blöcken', () => {
+    expect(examReady(file, L2)).toBe(true)
+    expect(examReady({ ...file, hearTalk: file.hearTalk!.slice(0, 1) }, L2)).toBe(false)
+    expect(examReady({ ...file, writeChar: undefined }, L2)).toBe(false)
+    expect(examReady(file, undefined)).toBe(false)
+    expect(pickSets({ ...file, readReply: file.readReply.slice(0, 1) }, L2, undefined, makeRng(1))).toBeUndefined()
+  })
+
+  it('Gespräch und Frage: drei Antworten; Bausteine: sechs gemeinsame', () => {
+    expect(choicesOf(file, sets, task('hearTalk', 1, 1))).toHaveLength(3)
+    expect(solutionOf(file, sets, task('hearTalk', 1, 1))).toBe(2)
+    expect(choicesOf(file, sets, task('writePart', 0))).toEqual(['女', '口', '木', '日', '十', '月'].map((part) => ({ part })))
+    expect(tasks.slice(50, 55).map((t) => solutionOf(file, sets, t))).toEqual([0, 1, 2, 3, 5])
+    expect(exampleSolution(file, sets, 'writePart')).toBe(4)
+  })
+
+  it('Zeichen schreiben: richtig oder falsch statt einer Wahl', () => {
+    const t = task('writeChar', 2)
+    expect(choicesOf(file, sets, t)).toEqual([])
+    expect(answerCount(file, sets, t)).toBe(2)
+    expect(solutionOf(file, sets, t)).toBe(WRITE_RIGHT)
+    expect(exampleSolution(file, sets, 'writeChar')).toBe(-1)
+    const it = file.writeChar![0].items[0]
+    expect(charToWrite(it)).toBe('间')
+    expect(charToWrite(file.writeChar![0].example)).toBe('茶')
+    expect(writtenRight({ given: 0 })).toBe(true)
+    expect(writtenRight({ given: 1 })).toBe(false)
+  })
+
+  it('Auswertung über drei Abschnitte, bestanden ab 48 von 60', () => {
+    const right = tasks.map((t) => solutionOf(file, sets, t))
+    const r = examResult(file, L2, { sets, answers: right.map((a, i) => (i < 48 ? a : i === 59 ? 0 : null)) })
+    expect(r).toMatchObject({ correct: 48, total: 60, needed: 48, passed: true })
+    expect(r.sections).toEqual([
+      { id: 'hoeren', correct: 25, total: 25 },
+      { id: 'lesen', correct: 23, total: 25 },
+      { id: 'schreiben', correct: 0, total: 10 },
+    ])
+    expect(r.parts.map((p) => p.total)).toEqual([5, 10, 10, 5, 5, 10, 5, 5, 5])
+  })
+
+  it('Weitermachen prüft beide Blöcke und Schreiben 2', () => {
+    const state = { ...newExamState(L2, 'h2-l40', sets, true, 1), reached: 52, readLeft: 60_000, begun: true }
+    expect(resumeExam(state, 'h2-l40', file, L2)).toEqual(state)
+    const { hearTalk2: _, ...missing } = sets
+    expect(resumeExam({ ...state, sets: missing }, 'h2-l40', file, L2)).toBeNull()
+    const written = state.answers.map((a, i) => (i === 57 ? WRITE_RIGHT : a))
+    expect(resumeExam({ ...state, answers: written }, 'h2-l40', file, L2)).not.toBeNull()
+    expect(resumeExam({ ...state, answers: state.answers.map((a, i) => (i === 57 ? 2 : a)) }, 'h2-l40', file, L2)).toBeNull()
+    expect(resumeExam(state, 'h2-l40', file, L1)).toBeNull()
   })
 })
