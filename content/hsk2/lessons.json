@@ -2302,6 +2302,16 @@
           }
         },
         {
+          "id": "h2-pc03",
+          "title": "Haoran und der Sport",
+          "goal": "Du hörst, wie viel Sport Haoran und Xinyi machen, und löst sechs Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l11",
           "title": "Schneller als ich",
           "goal": "Du kannst sagen, wie gut oder schnell jemand etwas tut, und Leute vergleichen.",
@@ -2481,6 +2491,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-cv03",
+          "title": "Im Schwimmbad",
+          "goal": "Du spielst Lena und unterhältst dich im Schwimmbad mit dem Sportlehrer.",
+          "kind": "gespraech",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
@@ -2679,6 +2699,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-st03",
+          "title": "Morgens um sechs",
+          "goal": "Du liest eine kurze Geschichte und löst fünf Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
