@@ -2530,14 +2530,15 @@
     },
     {
       "id": "h2-l06-v01",
-      "zh": "这个电脑不错。",
+      "zh": "我的电脑不错。",
       "words": [
-        "这个|zhe4 ge5",
+        "我|wo3",
+        "的|de5",
         "电脑|dian4 nao3",
         "不错|bu2 cuo4"
       ],
-      "spoken": "zhe4 ge5/dian4 nao3/bu2 cuo4 .",
-      "de": "Dieser Computer ist ganz gut.",
+      "spoken": "wo3/de5/dian4 nao3/bu2 cuo4 .",
+      "de": "Mein Computer ist ganz gut.",
       "of": "h2-l06-s03"
     },
     {
@@ -2650,16 +2651,18 @@
     },
     {
       "id": "h2-l06-v04",
-      "zh": "这个电脑比那个贵。",
+      "zh": "我的电脑比你的贵。",
       "words": [
-        "这个|zhe4 ge5",
+        "我|wo3",
+        "的|de5",
         "电脑|dian4 nao3",
         "比|bi3",
-        "那个|na4 ge5",
+        "你|ni3",
+        "的|de5",
         "贵|gui4"
       ],
-      "spoken": "zhe4 ge5/dian4 nao2/bi3/na4 ge5/gui4 .",
-      "de": "Dieser Computer ist teurer als der da.",
+      "spoken": "wo3/de5/dian4 nao3/bi2/ni3/de5/gui4 .",
+      "de": "Mein Computer ist teurer als deiner.",
       "of": "h2-l06-s08"
     },
     {
@@ -2815,16 +2818,18 @@
     },
     {
       "id": "h2-l06-s19",
-      "zh": "这个电脑一万块。",
+      "zh": "我的新电脑一万块。",
       "words": [
-        "这个|zhe4 ge5",
+        "我|wo3",
+        "的|de5",
+        "新|xin1",
         "电脑|dian4 nao3",
         "一|yi1",
         "万|wan4",
         "块|kuai4"
       ],
-      "spoken": "zhe4 ge5/dian4 nao3/yi2/wan4/kuai4 .",
-      "de": "Dieser Computer kostet zehntausend Yuan."
+      "spoken": "wo3/de5/xin1/dian4 nao3/yi2/wan4/kuai4 .",
+      "de": "Mein neuer Computer kostet zehntausend Yuan."
     },
     {
       "id": "h2-l06-s20",
@@ -3197,15 +3202,16 @@
     },
     {
       "id": "h2-l07-s09",
-      "zh": "这个电影很长。",
+      "zh": "昨天的电影很长。",
       "words": [
-        "这个|zhe4 ge5",
+        "昨天|zuo2 tian1",
+        "的|de5",
         "电影|dian4 ying3",
         "很|hen3",
         "长|chang2"
       ],
-      "spoken": "zhe4 ge5/dian4 ying2/hen3/chang2 .",
-      "de": "Dieser Film ist lang."
+      "spoken": "zuo2 tian1/de5/dian4 ying2/hen3/chang2 .",
+      "de": "Der Film gestern war lang."
     },
     {
       "id": "h2-l07-s10",
@@ -3257,15 +3263,16 @@
     },
     {
       "id": "h2-l07-v05",
-      "zh": "这个电影不长。",
+      "zh": "今天的电影不长。",
       "words": [
-        "这个|zhe4 ge5",
+        "今天|jin1 tian1",
+        "的|de5",
         "电影|dian4 ying3",
         "不|bu4",
         "长|chang2"
       ],
-      "spoken": "zhe4 ge5/dian4 ying3/bu4/chang2 .",
-      "de": "Dieser Film ist nicht lang.",
+      "spoken": "jin1 tian1/de5/dian4 ying3/bu4/chang2 .",
+      "de": "Der Film heute ist nicht lang.",
       "of": "h2-l07-s09"
     },
     {
