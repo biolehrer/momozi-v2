@@ -1,10 +1,10 @@
 <script lang="ts">
-  // Meisterprüfung einer Rolle (lib/mastery.ts), Anfang und Ende in der Lektion (views/Lesson.svelte, #/meistern):
+  // Meisterprüfung einer Rolle (lib/path/mastery.ts), Anfang und Ende in der Lektion (views/Lesson.svelte, #/meistern):
   // vorher kurz, was gilt (Zahl der Aufgaben, kein Pinyin, höchstens zweimal hören, höchstens drei Fehler, was es dafür
   // gibt), nachher das Ergebnis. Bestanden: Die Rolle wird farbig (zurück im Pfad malt sie sich ein). Nicht bestanden:
   // ruhig, ohne Rot, mit dem Hinweis, dass die Fehler in die Wiederholung kommen und es gleich noch einmal geht.
   import Icon from '../Icon.svelte'
-  import { MASTERY_LISTENS, MASTERY_MAX_ERRORS } from '../../lib/mastery'
+  import { MASTERY_LISTENS, MASTERY_MAX_ERRORS } from '../../lib/path/mastery'
 
   let {
     phase,

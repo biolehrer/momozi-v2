@@ -4,8 +4,8 @@
 // tone-stages.test.ts): welche Wörter eine Etappe übt und welche Schreibweisen bei „Wo steht das Tonzeichen?“ zur Wahl
 // stehen. Lernstand wie unter „Pinyin üben“ (markStage, nextStage … aus pinyin-course.ts), gespeichert in
 // tone-progress.svelte.ts.
-import { numSyllableToMarked } from './pinyin.ts'
-import { shuffle, type Rng } from './rng.ts'
+import { numSyllableToMarked } from '../pinyin/pinyin.ts'
+import { shuffle, type Rng } from '../rng.ts'
 import { pairTones } from './tone-pairs.ts'
 import { singleTone, syllablesOfKey, type ToneNumber } from './tones.ts'
 

@@ -6,7 +6,7 @@
 // „play-and-record“ (audio.svelte.ts lässt sie währenddessen in Ruhe). Wie im übrigen App-Audio wird der
 // AudioContext beim Verlassen der App geschlossen und beim nächsten Antippen neu angelegt.
 import workletUrl from './capture-worklet.js?url&no-inline'
-import { setCapturing, stopAudio } from '../audio.svelte'
+import { setCapturing, stopAudio } from '../audio/audio.svelte'
 import { createEndpoint, levelOf, rmsOf, type EndpointOptions } from './endpoint'
 
 export type MicError = 'unsupported' | 'denied' | 'nodevice' | 'failed'

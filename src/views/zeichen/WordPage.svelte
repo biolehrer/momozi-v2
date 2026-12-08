@@ -15,7 +15,7 @@
   import WritingPad from '../../components/zeichen/WritingPad.svelte'
   import UsageNotes from '../../components/UsageNotes.svelte'
   import { course } from '../../lib/course.svelte'
-  import { alsoPinyin } from '../../lib/pinyin'
+  import { alsoPinyin } from '../../lib/pinyin/pinyin'
   import { back, route } from '../../lib/router.svelte'
   import { wordKey, type Word } from '../../lib/types'
   import { referenceView } from '../../lib/word-usage'

@@ -10,7 +10,7 @@
 // Reine Rechenlogik ohne Speicher (gelesen und geschrieben wird in store.ts). Ergebnis sind nur die Änderungen am
 // lokalen Stand, damit store.ts wenig schreibt und die Meldung zählen kann, was dazukam.
 import type { MemoryItem } from '../memory'
-import type { PinyinProgress } from '../pinyin-course'
+import type { PinyinProgress } from '../pinyin/pinyin-course'
 import type { Activity, LessonProgress } from '../types'
 import type { Mark } from '../zeichen/marks.svelte'
 import type { CardLogRecord, CardRecord, CustomDeck } from '../zeichen/types'

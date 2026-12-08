@@ -9,7 +9,7 @@
   import RichText from '../RichText.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import OptionMark from './OptionMark.svelte'
-  import { audio, hasWordAudio, playKey } from '../../lib/audio.svelte'
+  import { audio, hasWordAudio, playKey } from '../../lib/audio/audio.svelte'
   import { answerCue } from '../../lib/cues'
   import { course, zhReaderFor } from '../../lib/course.svelte'
   import { compareView } from '../../lib/word-usage'

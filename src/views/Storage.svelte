@@ -7,7 +7,7 @@
   import { onMount } from 'svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
-  import { audio, audioFiles, offersVoice } from '../lib/audio.svelte'
+  import { audio, audioFiles, offersVoice } from '../lib/audio/audio.svelte'
   import { course } from '../lib/course.svelte'
   import { app } from '../lib/state.svelte'
   import {
@@ -24,7 +24,7 @@
     storagePersisted,
     type StorageUse,
   } from '../lib/offline.svelte'
-  import { TABLE_SYLLABLES, syllableKey } from '../lib/pinyin-table'
+  import { TABLE_SYLLABLES, syllableKey } from '../lib/pinyin/pinyin-table'
   import {
     NBSP,
     STROKE_FILE_AVG,

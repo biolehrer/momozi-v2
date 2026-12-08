@@ -11,7 +11,7 @@
   import Pinyin from '../../components/Pinyin.svelte'
   import Popup from '../../components/Popup.svelte'
   import SearchField from '../../components/SearchField.svelte'
-  import { searchKey } from '../../lib/pinyin'
+  import { searchKey } from '../../lib/pinyin/pinyin'
   import { back, go, route } from '../../lib/router.svelte'
   import { wordKey, type Word } from '../../lib/types'
   import { deckLink, deckText, encodeDeck } from '../../lib/zeichen/deck-share'

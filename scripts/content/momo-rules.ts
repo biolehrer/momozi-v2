@@ -5,7 +5,7 @@
 // sind Wörter aus den HSK-Listen oder Zusatzwörtern, und Pinyin dahinter passt zu ihnen.
 import { MOMO_POSES } from '../../src/lib/momo/figure.ts'
 import { MOMO_HINTS, PLACEHOLDER, PLACEHOLDERS } from '../../src/lib/momo/hints.ts'
-import { displayPinyin } from '../../src/lib/pinyin.ts'
+import { displayPinyin } from '../../src/lib/pinyin/pinyin.ts'
 import type { Word } from '../../src/lib/types.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 

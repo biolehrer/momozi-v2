@@ -1,6 +1,6 @@
 <script lang="ts">
   // Selbst nachsprechen in einer Etappe unter „Pinyin üben“ (views/pinyin/PinyinStage.svelte): je Laut eine Silbe
-  // (lib/pinyin-course.ts, mimicSyllables), anhören, sprechen, und gleich danach erklingen Vorlage und eigene Aufnahme
+  // (lib/pinyin/pinyin-course.ts, mimicSyllables), anhören, sprechen, und gleich danach erklingen Vorlage und eigene Aufnahme
   // hintereinander, gleich laut und ohne Stille davor (lib/speech/trial.ts, clipAndGain). Die App urteilt hier nicht:
   // Die Lautprüfung ohne KI trennt gerade die Paare dieses Pfads (z/zh, j/q) zu unsicher, und ein falsches Lob wäre
   // schlimmer als keins. Selbst hören und vergleichen hilft trotzdem. Die Aufnahme bleibt im Arbeitsspeicher, nichts
@@ -8,8 +8,8 @@
   import { onDestroy } from 'svelte'
   import Icon from '../Icon.svelte'
   import SpeakButton from '../SpeakButton.svelte'
-  import { syllableAudioUrl } from '../../lib/audio.svelte'
-  import { markSyllable, splitSyllableKey } from '../../lib/pinyin-table'
+  import { syllableAudioUrl } from '../../lib/audio/audio.svelte'
+  import { markSyllable, splitSyllableKey } from '../../lib/pinyin/pinyin-table'
   import { mic, micSupported, loadBuffer, playClips, record, releaseAudio, stopPlayback, stopRecording, toBuffer, type Clip } from '../../lib/speech/mic.svelte'
   import { trackPitch } from '../../lib/speech/pitch'
   import { clipAndGain } from '../../lib/speech/trial'

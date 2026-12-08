@@ -1,12 +1,12 @@
 // Lernstand im Lernpfad: geschaffte Teile und abgeschlossene Lektionen, Lernkartei (wie sicher Wörter und Sätze
 // sitzen) und Lernprotokoll – alles in IndexedDB (lib/db.ts). Die Rechenlogik steht in progress.ts und memory.ts.
-// Dazu das Sprungziel: die Einheit, zu der man zuletzt vorgesprungen ist (lib/placement.ts), und beim Abschlusstest
+// Dazu das Sprungziel: die Einheit, zu der man zuletzt vorgesprungen ist (lib/path/placement.ts), und beim Abschlusstest
 // (lib/exam.ts) der angefangene Versuch und die Aufgabensätze des letzten Versuchs, alles im Speicher „meta“.
 // Prototyp: Der Lernstand darf bei größeren Umbauten verloren gehen.
 import { partCount, type PathLesson, type PathNodeEntry } from './content'
 import { db, getMeta, plain } from './db'
 import type { ExamSets, ExamState } from './exam'
-import { MASTERY_XP, readMastered } from './mastery'
+import { MASTERY_XP, readMastered } from './path/mastery'
 import { rememberRound, type ItemId, type MemoryItem } from './memory'
 import { finishPart, partsDone, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
@@ -20,7 +20,7 @@ let totalXp = $state(0)
 let jump = $state<string | undefined>()
 /** Zeitpunkt des letzten Sprungs (Momos Station, progress.ts momoIndex) */
 let jumpAt = $state<number | undefined>()
-/** gemeisterte Rollen (lib/mastery.ts): Einheit → Zeitpunkt, im Speicher „meta“ unter MASTERED_META */
+/** gemeisterte Rollen (lib/path/mastery.ts): Einheit → Zeitpunkt, im Speicher „meta“ unter MASTERED_META */
 let mastered = $state.raw(new Map<string, number>())
 export const MASTERED_META = 'mastered'
 /** Sprung im Pfad, im Speicher „meta“ */
@@ -165,7 +165,7 @@ function remembered(first: Readonly<Record<ItemId, boolean>>, now: number, forms
 }
 
 /**
- * Zu einer späteren Einheit springen (lib/placement.ts): Ihr erster offener Schritt ist dann dran, alles davor bleibt
+ * Zu einer späteren Einheit springen (lib/path/placement.ts): Ihr erster offener Schritt ist dann dran, alles davor bleibt
  * offen. Bringt keine XP, Übersprungenes zählt nicht als geschafft. `answers`: nach einem Einstufungstest die Antworten
  * zu dem, was man überspringt (skippedAnswers); sie kommen in die Lernkartei, was danebenging, also bald zur
  * Wiederholung.
@@ -204,7 +204,7 @@ export async function finishPlacement(r: RoundResult): Promise<{ xp: number }> {
 }
 
 /**
- * Meisterprüfung der Einheit `unitId` beendet (lib/mastery.ts): Antworten in die Lernkartei wie bei jeder Runde, was
+ * Meisterprüfung der Einheit `unitId` beendet (lib/path/mastery.ts): Antworten in die Lernkartei wie bei jeder Runde, was
  * danebenging, kommt also bald wieder. Bestanden ist die Rolle gemeistert (beim ersten Mal MASTERY_XP), sonst XP wie
  * für eine Wiederholung.
  */

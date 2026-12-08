@@ -7,7 +7,7 @@
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
-  import { alsoPinyin } from '../../lib/pinyin'
+  import { alsoPinyin } from '../../lib/pinyin/pinyin'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'

@@ -2,7 +2,7 @@
 // sieht immer nur eine Rolle und wischt sie zur Seite; die Stationen (Lektionen und Knoten) liegen auf einem Weg, der
 // sanft auf und ab läuft, am Ende der Rolle wartet das Siegel der Einheit. Geschafft wird sie eingerollt und die
 // nächste aufgerollt. Hier steht die reine Rechenlogik dazu: Lage der Stationen, Zufall mit Startwert für die
-// Landschaft (die zeichnet lib/scenery.ts), Weg als weiche Kurve, Bewegung beim Auf- und Einrollen und der Anteil, den
+// Landschaft (die zeichnet lib/path/scenery.ts), Weg als weiche Kurve, Bewegung beim Auf- und Einrollen und der Anteil, den
 // eine Rolle in der Übersicht „Alle Rollen“ offen liegt. Ohne Svelte-Zustand, damit sie sich testen lässt.
 
 export interface Pt {

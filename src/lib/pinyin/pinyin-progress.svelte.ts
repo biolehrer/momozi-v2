@@ -1,6 +1,6 @@
 // Lernstand von „Pinyin üben“: welche Etappen geschafft sind (meta „pinyin“ in IndexedDB). Rechenlogik in
 // pinyin-course.ts; hier nur Laden, Halten und Speichern.
-import { getMeta, setMeta } from './db'
+import { getMeta, setMeta } from '../db'
 import { emptyProgress, markStage, type PinyinProgress } from './pinyin-course'
 
 export const PINYIN_STAGES_META = 'pinyin'

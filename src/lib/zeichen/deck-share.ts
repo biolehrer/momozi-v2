@@ -8,7 +8,7 @@
 // gibt, fällt weg. So kann ein Link keine erfundenen Bedeutungen in die App bringen.
 // Gepackt mit deflate-raw (CompressionStream), dann Base64url; erstes Zeichen des Parameters: z gepackt, u ungepackt
 // (für Browser ohne CompressionStream).
-import { normalizeNumeric } from '../pinyin.ts'
+import { normalizeNumeric } from '../pinyin/pinyin.ts'
 import { wordKey, type DictEntry, type Word } from '../types.ts'
 import { wordFromDict } from './search.ts'
 

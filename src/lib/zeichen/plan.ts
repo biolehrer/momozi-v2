@@ -3,7 +3,7 @@
 // Svelte-Zustand (Tests: plan.test.ts); lib/zeichen/srs.ts holt die Karten aus der Datenbank und ruft diese Funktionen
 // auf.
 import { State } from 'ts-fsrs'
-import { tonesOf } from '../pinyin.ts'
+import { tonesOf } from '../pinyin/pinyin.ts'
 import { seedFrom } from '../rng.ts'
 import { wordKey, type Word } from '../types.ts'
 import { orderPathRound, orderSession, type DueCard, type PathFresh } from './order.ts'

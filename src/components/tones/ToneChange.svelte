@@ -4,7 +4,7 @@
   // der halbe 3. Ton (tief, ohne Anstieg), wie bei den Tonpaaren.
   import Icon from '../Icon.svelte'
   import ToneContour from './ToneContour.svelte'
-  import type { ToneNumber } from '../../lib/tones'
+  import type { ToneNumber } from '../../lib/tones/tones'
 
   let { from, to }: { from: ToneNumber[]; to: ToneNumber[] } = $props()
   const label = (ts: ToneNumber[]) => ts.map((t) => (t === 5 ? 'leicht' : t)).join(' + ')

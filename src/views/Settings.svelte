@@ -10,13 +10,13 @@
   import Momo from '../components/momo/Momo.svelte'
   import TextSizeSetting from '../components/TextSizeSetting.svelte'
   import { momo, resetMomo } from '../lib/momo/momo.svelte'
-  import { audio, offersVoice, playVoiceSample } from '../lib/audio.svelte'
-  import type { WordVoice } from '../lib/audio-voice'
+  import { audio, offersVoice, playVoiceSample } from '../lib/audio/audio.svelte'
+  import type { WordVoice } from '../lib/audio/audio-voice'
   import type { KeyboardLayout } from '../lib/lesson/ime'
   import { canVibrate } from '../lib/haptics'
   import { measureStorage } from '../lib/offline.svelte'
-  import type { PinyinMode } from '../lib/pinyin-mode'
-  import { currentAutoStatus, setPinyinMode } from '../lib/pinyin-mode.svelte'
+  import type { PinyinMode } from '../lib/pinyin/pinyin-mode'
+  import { currentAutoStatus, setPinyinMode } from '../lib/pinyin/pinyin-mode.svelte'
   import { resetProgress } from '../lib/progress.svelte'
   import { serviceWorkerActive } from '../lib/pwa.svelte'
   import { go } from '../lib/router.svelte'
@@ -43,7 +43,7 @@
     await saveSettings()
   }
 
-  /** Stimme der Aussprache (lib/audio-voice.ts): nur wählbar, wenn die Audiodatenbank eine Männerstimme anbietet */
+  /** Stimme der Aussprache (lib/audio/audio-voice.ts): nur wählbar, wenn die Audiodatenbank eine Männerstimme anbietet */
   const voices: { id: WordVoice; label: string }[] = [
     { id: 'f', label: 'Frau' },
     { id: 'm', label: 'Mann' },
@@ -57,7 +57,7 @@
     if (app.settings.autoplay && app.settings.voice === v) void playVoiceSample()
   }
 
-  /** Pinyin-Stufen (lib/pinyin-mode.ts) mit Erklärung */
+  /** Pinyin-Stufen (lib/pinyin/pinyin-mode.ts) mit Erklärung */
   const pinyinModes: { id: PinyinMode; label: string; about: string }[] = [
     { id: 'immer', label: 'Immer', about: 'Über jedem Wort in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
     {

@@ -1040,7 +1040,7 @@ export function interleave(understand: readonly Exercise[], produce: readonly Ex
 const PLACEMENT_WORD_MODES = ['zh-de', 'audio-zh'] as const
 
 /**
- * Einstufungstest vor einem Sprung im Pfad (lib/placement.ts): je Gruppe (übersprungene Einheit) ihre Wörter und
+ * Einstufungstest vor einem Sprung im Pfad (lib/path/placement.ts): je Gruppe (übersprungene Einheit) ihre Wörter und
  * Sätze, Gruppe für Gruppe, damit die Auswertung sieht, ab welcher Einheit es hakt. Wörter erkennen (Zeichen lesen,
  * Gehörtes erkennen im Wechsel), Sätze im Wechsel verstehen und selbst bauen (Wörter ganz); in jeder Gruppe Wort und
  * Satz abwechselnd, ein Wort vorneweg. Liefert die Übungen je Gruppe.
@@ -1065,13 +1065,13 @@ export function planPlacement(groups: readonly ReviewSet[], ctx: PlanContext): E
   })
 }
 
-/** Meisterprüfung (lib/mastery.ts): Wörter zum Gehörten und zur Bedeutung wählen, nie nur das Zeichen lesen */
+/** Meisterprüfung (lib/path/mastery.ts): Wörter zum Gehörten und zur Bedeutung wählen, nie nur das Zeichen lesen */
 const MASTERY_WORD_MODES = ['audio-zh', 'de-zh'] as const
 /** Sätze: vor allem selbst bauen (nach der Übersetzung, nach dem Gehörten), dazu Gehörtes verstehen; nie nur lesen */
 const MASTERY_FORMS: readonly Form[] = ['B', 'D', 'B', 'H']
 
 /**
- * Meisterprüfung einer Einheit (lib/mastery.ts): bis zu `size` Aufgaben, davon bis zu `nWords` zu Wörtern, der Rest zu
+ * Meisterprüfung einer Einheit (lib/path/mastery.ts): bis zu `size` Aufgaben, davon bis zu `nWords` zu Wörtern, der Rest zu
  * Sätzen, jedes Wort und jeder Satz höchstens einmal (Sätze im Wechsel mit ihren Abwandlungen, ctx.rotate). Nur
  * schwere Formen: Wörter zum Gehörten oder zur Bedeutung wählen, Sätze nach der Übersetzung oder dem Gehörten bauen
  * und Gehörtes übersetzen; Sätze, die sich bauen lassen, kommen zuerst dran. Keine Vorstellungen, keine Paare. Fehlt

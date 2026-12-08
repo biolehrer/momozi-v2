@@ -28,7 +28,7 @@ import {
   type PinyinFile,
   type PinyinStage,
 } from './pinyin-course.ts'
-import { makeRng } from './rng.ts'
+import { makeRng } from '../rng.ts'
 
 const stage: PinyinStage = {
   id: 'bp',

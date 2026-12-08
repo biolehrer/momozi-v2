@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { normalizeNumeric } from '../pinyin'
+import { normalizeNumeric } from '../pinyin/pinyin'
 import { syllable, toneF0 } from './synth.test-helper'
 import { analyseTake, clipAndGain, tonesOfKey, TRIAL_ITEMS, utteranceCurve } from './trial'
 import { trackPitch } from './pitch'

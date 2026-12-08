@@ -1,10 +1,10 @@
 <script lang="ts">
-  // Ende des Einstufungstests (lib/placement.ts): wie viel richtig war, je übersprungener Einheit, und die Wahl, wohin es
+  // Ende des Einstufungstests (lib/path/placement.ts): wie viel richtig war, je übersprungener Einheit, und die Wahl, wohin es
   // geht. Bestanden: zur Ziel-Einheit springen oder doch nicht. Nicht bestanden: Empfehlung, ab der ersten Einheit mit
   // zu vielen Fehlern zu lernen (dorthin springen oder hier weiterlernen), trotzdem springen geht auch.
   import Icon from '../Icon.svelte'
   import { unitHue } from '../../lib/colors'
-  import { enough, needed, type PlacementResult } from '../../lib/placement'
+  import { enough, needed, type PlacementResult } from '../../lib/path/placement'
 
   interface UnitRef {
     id: string

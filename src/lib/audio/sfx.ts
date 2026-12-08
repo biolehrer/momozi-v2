@@ -1,4 +1,4 @@
-// Klänge der App ohne Tondateien, mit Web Audio erzeugt (Klänge selbst: lib/sounds.ts). Ein Klang besteht aus Schichten:
+// Klänge der App ohne Tondateien, mit Web Audio erzeugt (Klänge selbst: lib/audio/sounds.ts). Ein Klang besteht aus Schichten:
 // Anschläge (Holz, Saite, Stein: Summe abklingender Eigenschwingungen) und gefiltertes Rauschen (Papier, Seide,
 // Anschlagsgeräusch), dazu ein kleiner, selbst gerechneter Raumhall. Dieselbe Rechnung lief für die Hörproben, aus denen der
 // Nutzer am 6.12.2026 gewählt hat (Anlass: die alten Sinustöne klangen „billig, wie ein Levelup in einem Spiel“).

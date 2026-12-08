@@ -80,7 +80,7 @@ export default defineConfig({
         // bei Bedarf gespeichert (Namen auch in src/lib/offline.svelte.ts)
         runtimeCaching: [
           {
-            // Audio liegt nicht im Code-Repo, sondern in der Audiodatenbank (src/lib/audio.svelte.ts) – vorläufig auch
+            // Audio liegt nicht im Code-Repo, sondern in der Audiodatenbank (src/lib/audio/audio.svelte.ts) – vorläufig auch
             // in Momozì. Dateinamen ändern sich mit dem Inhalt, darum einmal laden und behalten.
             urlPattern: ({ url }) => /\.(mp3|m4a)$/.test(url.pathname),
             handler: 'CacheFirst',

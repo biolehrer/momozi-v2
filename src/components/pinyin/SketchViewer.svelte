@@ -5,8 +5,8 @@
   import Popup from '../Popup.svelte'
   import SoundHint from '../SoundHint.svelte'
   import Icon from '../Icon.svelte'
-  import { swipeStep, type SketchSlide } from '../../lib/pinyin-course'
-  import { plainSoundHint } from '../../lib/sound-hint'
+  import { swipeStep, type SketchSlide } from '../../lib/pinyin/pinyin-course'
+  import { plainSoundHint } from '../../lib/pinyin/sound-hint'
 
   let { slides, start = 0, onclose }: { slides: readonly SketchSlide[]; start?: number; onclose: () => void } = $props()
 

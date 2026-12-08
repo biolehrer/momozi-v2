@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { PathStep } from './content'
+import type { PathStep } from '../content'
 import { enough, needed, PLACEMENT_TASKS, placementMinutes, placementResult, skippedAnswers, skippedUnits, tasksPerUnit, unitStart } from './placement'
 
 /** kleiner Pfad: Einheit 1 mit zwei Lektionen und Training, Einheit 2 mit Lektion und Test, Einheit 3, Einheit 4 */

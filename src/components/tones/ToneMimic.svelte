@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Selbst nachsprechen in einer Etappe unter „Töne“ (Etappe mit `speak`, Wörter aus lib/tone-stages.ts → speakWords,
+  // Selbst nachsprechen in einer Etappe unter „Töne“ (Etappe mit `speak`, Wörter aus lib/tones/tone-stages.ts → speakWords,
   // nur mit Aufnahmen, die der Ton-Check sicher erkennt; `main`: Wort spielt in der Hauptstimme, weil nur deren
   // Aufnahme geprüft ist): ein Einsilber, anhören, sprechen, und die eigene Tonkurve legt sich über die richtige (PitchChart, wie bei den
   // Sprechübungen der Lektionen). Anders als dort steht die Soll-Kurve hier von Anfang an da, denn um die Kurve geht es
@@ -12,7 +12,7 @@
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
   import PitchChart from '../speech/PitchChart.svelte'
-  import { audio, playKey } from '../../lib/audio.svelte'
+  import { audio, playKey } from '../../lib/audio/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import { shortMeaning } from '../../lib/lesson/distractors'
   import { toneLine } from '../../lib/speech/feedback'

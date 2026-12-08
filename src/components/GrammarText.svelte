@@ -16,7 +16,7 @@
   import RichText from './RichText.svelte'
   import SentenceText from './SentenceText.svelte'
   import SpeakButton from './SpeakButton.svelte'
-  import { audio, canPlaySentence, playSentence } from '../lib/audio.svelte'
+  import { audio, canPlaySentence, playSentence } from '../lib/audio/audio.svelte'
   import { insertKind, isReadingCard } from '../lib/content'
   import { course, zhReaderFor } from '../lib/course.svelte'
 

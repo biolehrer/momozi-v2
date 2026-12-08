@@ -1,8 +1,8 @@
 // Lernstand unter „Töne“: welche Etappen geschafft sind (meta „toene-etappen“ in IndexedDB, Rechenlogik in
 // pinyin-course.ts, gemeinsam mit „Pinyin üben“) und welche Töne oft verwechselt werden (unten). Hier nur Laden,
 // Halten und Speichern.
-import { getMeta, setMeta } from './db'
-import { emptyProgress, markStage, type PinyinProgress } from './pinyin-course'
+import { getMeta, setMeta } from '../db'
+import { emptyProgress, markStage, type PinyinProgress } from '../pinyin/pinyin-course'
 import { noteAnswers, type ConfusionStats, type ToneAnswer } from './tone-confusions'
 
 export const TONE_STAGES_META = 'toene-etappen'

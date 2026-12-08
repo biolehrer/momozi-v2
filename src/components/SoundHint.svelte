@@ -1,8 +1,8 @@
 <script lang="ts">
-  // Aussprachehilfe mit Auszeichnung (lib/sound-hint.ts): Pinyin in der Akzentfarbe wie der Laut am Zeilenanfang,
+  // Aussprachehilfe mit Auszeichnung (lib/pinyin/sound-hint.ts): Pinyin in der Akzentfarbe wie der Laut am Zeilenanfang,
   // deutsche Vergleichswörter ohne Anführungszeichen, der gemeinte Laut darin mit Textmarker. So sieht man auf einen
   // Blick, was Pinyin ist, was Deutsch und welcher Teil des Worts gemeint ist.
-  import { parseSoundHint } from '../lib/sound-hint'
+  import { parseSoundHint } from '../lib/pinyin/sound-hint'
 
   let { text }: { text: string } = $props()
   const parts = $derived(parseSoundHint(text))

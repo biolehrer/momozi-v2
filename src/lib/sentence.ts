@@ -1,6 +1,6 @@
 // Sätze: gesprochenes Pinyin lesen, Anzeige-Pinyin ableiten, Satz in Wörter und Satzzeichen zerlegen.
 // Wird von der App und von der Inhaltsprüfung genutzt, deshalb nur abstreifbares TypeScript und Importe mit Endung.
-import { splitNumeric } from './pinyin.ts'
+import { splitNumeric } from './pinyin/pinyin.ts'
 import type { Word } from './types.ts'
 
 /** Satzzeichen, Symbole und Leerraum: werden nicht gelesen (wie in scripts/content/rules.ts) */

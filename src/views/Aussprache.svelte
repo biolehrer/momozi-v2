@@ -8,7 +8,7 @@
   import SoundHint from '../components/SoundHint.svelte'
   import SoundLegend from '../components/SoundLegend.svelte'
   import SpeakButton from '../components/SpeakButton.svelte'
-  import { audio, hasSyllableAudio, playSyllable, preloadSyllables } from '../lib/audio.svelte'
+  import { audio, hasSyllableAudio, playSyllable, preloadSyllables } from '../lib/audio/audio.svelte'
   import { cardSyllables, shownSyllable, toneOfKey } from '../lib/aussprache'
   import { AUSSPRACHE_ID } from '../lib/content'
   import { course } from '../lib/course.svelte'

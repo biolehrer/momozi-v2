@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { makeRng } from './rng'
+import { makeRng } from '../rng'
 import {
   audioHash,
   enoughOptions,

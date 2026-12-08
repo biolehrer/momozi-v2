@@ -10,7 +10,7 @@
   // entsprechen denen in rem von SentenceText (Pinyin 0.8, Zeichen 1.9) und der Grundschrift (1.0625).
   import { tick } from 'svelte'
   import { course } from '../lib/course.svelte'
-  import { numSyllableToMarked } from '../lib/pinyin'
+  import { numSyllableToMarked } from '../lib/pinyin/pinyin'
   import { sentenceParts, wrapGroups } from '../lib/sentence'
   import { app, applyTheme, saveSettings } from '../lib/state.svelte'
   import {
@@ -23,7 +23,7 @@
     textSizeLabel,
     type TextSize,
   } from '../lib/text-size'
-  import { syllableColors, toneClass } from '../lib/tone-colors'
+  import { syllableColors, toneClass } from '../lib/tones/tone-colors'
 
   /** Stufe in der Vorschau: folgt dem Regler schon beim Ziehen */
   let shown = $state<TextSize>(app.settings.textSize)

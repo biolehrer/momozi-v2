@@ -1,12 +1,12 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 
 const playSfx = vi.fn()
-vi.mock('./audio.svelte', () => ({ playSfx }))
+vi.mock('./audio/audio.svelte', () => ({ playSfx }))
 
 const { answerCue, cuesOn, stampCue } = await import('./cues')
-const { CUE_MAX, CUES, STAMP } = await import('./sounds')
-const { sfxLength } = await import('./sfx')
-const { hearing } = await import('./hearing.svelte')
+const { CUE_MAX, CUES, STAMP } = await import('./audio/sounds')
+const { sfxLength } = await import('./audio/sfx')
+const { hearing } = await import('./audio/hearing.svelte')
 const { app } = await import('./state.svelte')
 
 describe('Klänge für richtig und falsch', () => {

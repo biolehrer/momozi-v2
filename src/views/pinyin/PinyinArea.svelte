@@ -8,12 +8,12 @@
   //   #/pinyin           Lernen: kurzer Pfad in Etappen (Anlaute, Auslaute, Schreibweise)
   //   #/pinyin/tabelle   die große Silbentabelle zum Antippen
   // Eine Etappe (#/pinyin/etappe?id=…) läuft im Vollbild wie eine Lektion (PinyinStage.svelte). Inhalte aus
-  // content/pinyin.json, Rechenlogik in lib/pinyin-course.ts und lib/pinyin-table.ts. Zwischen den Reitern wechselt man
+  // content/pinyin.json, Rechenlogik in lib/pinyin/pinyin-course.ts und lib/pinyin/pinyin-table.ts. Zwischen den Reitern wechselt man
   // auch mit einem Wisch, wie unter „Zeichen üben“ (lib/zeichen/swipe.ts, lib/zeichen/slide.ts).
   import { onDestroy } from 'svelte'
   import PinyinNav from '../../components/pinyin/PinyinNav.svelte'
   import { course } from '../../lib/course.svelte'
-  import { loadPinyinProgress } from '../../lib/pinyin-progress.svelte'
+  import { loadPinyinProgress } from '../../lib/pinyin/pinyin-progress.svelte'
   import { route } from '../../lib/router.svelte'
   import { sliding, switchTab } from '../../lib/zeichen/slide'
   import { EDGE, swipeTarget, tabIndex } from '../../lib/zeichen/swipe'

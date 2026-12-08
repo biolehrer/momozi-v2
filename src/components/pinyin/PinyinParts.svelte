@@ -3,7 +3,7 @@
   // Ton, in den Farben der Silbentafel (Anlaut, Auslaut) und des 1. Tons. Antippen spielt die Silbe.
   import Icon from '../Icon.svelte'
   import ToneContour from '../tones/ToneContour.svelte'
-  import { audio, hasSyllableAudio, playSyllable } from '../../lib/audio.svelte'
+  import { audio, hasSyllableAudio, playSyllable } from '../../lib/audio/audio.svelte'
 
   const KEY = 'ma1'
   const playable = $derived(audio.ready && hasSyllableAudio(KEY))

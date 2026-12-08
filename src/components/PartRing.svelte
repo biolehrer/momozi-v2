@@ -2,7 +2,7 @@
   // Fortschrittsring um einen Lektionsknoten im Lernpfad: ein Abschnitt je Teil der Lektion, geschaffte gefüllt.
   // Liegt mittig über dem Knoten (die Größe gibt der Knoten vor). Mit `from` (Teile beim letzten Besuch) füllen sich die
   // neu geschafften Abschnitte einmal im Uhrzeigersinn über ihrer grauen Spur, nach `delay` Sekunden
-  // (lib/path-return.ts). Mit `join` (Sekunden) wachsen danach alle Abschnitte in ihre Lücken, bis der Ring ein voller
+  // (lib/path/path-return.ts). Mit `join` (Sekunden) wachsen danach alle Abschnitte in ihre Lücken, bis der Ring ein voller
   // Kreis ist (die Station ist ganz geschafft). Mit `beat` (Sekunden) atmet der Strich dazu: beim Aufdehnen dicker, beim
   // Hineinfallen dünn (gleicher Takt wie der Puls in views/Path.svelte, .close-ring).
   let {

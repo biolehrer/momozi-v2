@@ -1047,7 +1047,7 @@ kbd.key {
   }
 }
 
-/* ---------- Tonfarben: „Töne farbig“ färbt die Zeichen (components/Hanzi.svelte, SentenceText, RichText; lib/tone-colors.ts) ---------- */
+/* ---------- Tonfarben: „Töne farbig“ färbt die Zeichen (components/Hanzi.svelte, SentenceText, RichText; lib/tones/tone-colors.ts) ---------- */
 .tone1 {
   color: var(--tone1);
 }

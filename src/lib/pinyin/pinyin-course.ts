@@ -2,9 +2,9 @@
 // große Silbentabelle (pinyin-table.ts). Inhalte in content/pinyin.json (Prüfung: scripts/content/pinyin-rules.ts).
 // Hier steht nur Rechenlogik ohne Svelte-Zustand: welche Aufgaben eine Runde stellt, wie sie abläuft und was als
 // geschafft gilt (Tests: pinyin-course.test.ts). Silben mit Ton als Schlüssel wie in pinyin-table.ts („ba1“, „lv4“).
-import type { Reviewed } from './content.ts'
+import type { Reviewed } from '../content.ts'
 import { cellOf, splitSyllableKey, syllableAt, syllableKey, TABLE_FINALS } from './pinyin-table.ts'
-import { shuffle, type Rng } from './rng.ts'
+import { shuffle, type Rng } from '../rng.ts'
 
 /** Was die Etappen einer Gruppe üben: Anlaute, Auslaute oder Schreibregeln */
 export type PinyinFocus = 'initial' | 'final' | 'spelling'
@@ -13,7 +13,7 @@ export type PinyinFocus = 'initial' | 'final' | 'spelling'
 export interface PinyinSound {
   /** wie er geschrieben wird („zh“, „ian“) oder kurz die Regel („ü → yu“) */
   sound: string
-  /** kurze Aussprachehilfe, immer zu sehen, ausgezeichnet wie in lib/sound-hint.ts („Wie in „i[ch]“, nie wie in „Ta[x]i““) */
+  /** kurze Aussprachehilfe, immer zu sehen, ausgezeichnet wie in lib/pinyin/sound-hint.ts („Wie in „i[ch]“, nie wie in „Ta[x]i““) */
   text: string
   /** genauere Erklärung, erst auf Antippen, optional */
   more?: string
@@ -65,7 +65,7 @@ export interface PinyinFile {
 
 /**
  * Mundskizze: Kopf im Schnitt (Zunge, Luft) oder Lippen von vorn, gezeichnet von scripts/pinyin/mundskizzen.py.
- * Titel und Text ausgezeichnet wie die Aussprachehilfen (lib/sound-hint.ts).
+ * Titel und Text ausgezeichnet wie die Aussprachehilfen (lib/pinyin/sound-hint.ts).
  */
 export interface MouthSketch {
   id: MouthSketchId
@@ -283,7 +283,7 @@ export function markStage(p: PinyinProgress, id: string, score: number, now: num
   return { stages: { ...p.stages, [id]: { at: now, best: Math.max(score, old?.best ?? 0) } } }
 }
 
-/** Pfad aus Gruppen mit Etappen (auch der Pfad unter „Töne“, lib/tone-stages.ts) */
+/** Pfad aus Gruppen mit Etappen (auch der Pfad unter „Töne“, lib/tones/tone-stages.ts) */
 interface StageFile<S extends { id: string }> {
   units: readonly { stages: readonly S[] }[]
 }

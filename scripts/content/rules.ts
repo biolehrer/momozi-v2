@@ -6,9 +6,9 @@
 // Schon vorbereitet für Lektionen, Grammatik und Sätze (Datenmodell noch offen): checkPinyin für Sätze,
 // checkBreakdown, checkOnlyKnownWords, missingAudio, checkReviewed.
 
-import { normalizeNumeric, splitNumeric } from '../../src/lib/pinyin.ts'
+import { normalizeNumeric, splitNumeric } from '../../src/lib/pinyin/pinyin.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../../src/lib/types.ts'
-import { SYLLABLES } from '../../src/lib/syllables.ts'
+import { SYLLABLES } from '../../src/lib/pinyin/syllables.ts'
 
 export type Problems = string[]
 

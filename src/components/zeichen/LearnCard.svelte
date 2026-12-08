@@ -8,7 +8,7 @@
   import Pinyin from '../Pinyin.svelte'
   import WritingPad from './WritingPad.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
-  import { alsoPinyin } from '../../lib/pinyin'
+  import { alsoPinyin } from '../../lib/pinyin/pinyin'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import { replayWord } from '../../lib/zeichen/speech'
   import { wordKey, type Word } from '../../lib/types'

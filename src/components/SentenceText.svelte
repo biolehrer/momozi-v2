@@ -2,9 +2,9 @@
   // Ein Satz mit Pinyin über jedem Zeichen (Töne wie gesprochen, ohne 3.-Ton-Sandhi – lib/sentence.ts).
   // Antippen eines Wortes spielt nur dieses Wort; beim Abspielen des ganzen Satzes ist das gesprochene Wort markiert
   // (grauer Marker mit Unterstrich; Hervorhebungen färben die Zeichen nie um, die Farben gehören den Tönen).
-  // pinyin: über allen Wörtern, über keinem oder je Wort (Pinyin-Stufe, lib/pinyin-mode.ts). Steht über einem Wort kein
+  // pinyin: über allen Wörtern, über keinem oder je Wort (Pinyin-Stufe, lib/pinyin/pinyin-mode.ts). Steht über einem Wort kein
   // Pinyin, zeigt Antippen es kurz (lib/peek.svelte.ts); reveal deckt es über allen Wörtern auf (Geschichte, Gespräch).
-  // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tone-colors.ts), das Pinyin bleibt grau; auch
+  // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tones/tone-colors.ts), das Pinyin bleibt grau; auch
   // eine bewertete Lücke behält sie und zeigt die Bewertung als Marker mit Unterstrich. Aufgedecktes Pinyin steht in der
   // Akzentfarbe. Hat kein Wort Pinyin, entfällt die Pinyin-Zeile, und aufgedecktes Pinyin erscheint als kleines Schild
   // über dem Zeichen, damit der Satz nicht springt.
@@ -18,14 +18,14 @@
   import { onDestroy } from 'svelte'
   import type { Sentence } from '../lib/content'
   import { course } from '../lib/course.svelte'
-  import { audio, hasWordAudio, playKey } from '../lib/audio.svelte'
-  import { tapSounds } from '../lib/hearing.svelte'
+  import { audio, hasWordAudio, playKey } from '../lib/audio/audio.svelte'
+  import { tapSounds } from '../lib/audio/hearing.svelte'
   import { Peek } from '../lib/peek.svelte'
-  import { numSyllableToMarked } from '../lib/pinyin'
-  import { showsPinyin, type PinyinShow } from '../lib/pinyin-mode'
+  import { numSyllableToMarked } from '../lib/pinyin/pinyin'
+  import { showsPinyin, type PinyinShow } from '../lib/pinyin/pinyin-mode'
   import { sentenceParts, wrapGroups } from '../lib/sentence'
   import { app } from '../lib/state.svelte'
-  import { syllableColors, toneClass } from '../lib/tone-colors'
+  import { syllableColors, toneClass } from '../lib/tones/tone-colors'
 
   let {
     s,

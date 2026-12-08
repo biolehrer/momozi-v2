@@ -10,7 +10,7 @@
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import PitchChart, { type ChartSyllable } from '../components/speech/PitchChart.svelte'
-  import { audio, sentenceAudioUrl, wordAudioUrl } from '../lib/audio.svelte'
+  import { audio, sentenceAudioUrl, wordAudioUrl } from '../lib/audio/audio.svelte'
   import { course } from '../lib/course.svelte'
   import { shortMeaning } from '../lib/lesson/distractors'
   import { sentenceParts } from '../lib/sentence'
@@ -33,7 +33,7 @@
     type TrialKind,
   } from '../lib/speech/trial'
   import { app } from '../lib/state.svelte'
-  import { coloredChars, toneClass } from '../lib/tone-colors'
+  import { coloredChars, toneClass } from '../lib/tones/tone-colors'
 
   const data = course.data!
 

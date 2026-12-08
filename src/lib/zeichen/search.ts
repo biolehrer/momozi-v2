@@ -2,7 +2,7 @@
 // Töne) oder deutscher Bedeutung finden, eine eingefügte Vokabelliste in Wörter zerlegen. Gesucht wird in den geprüften
 // Wörtern (HSK 1–6 und Zusatzwörter) und auf Wunsch im Wörterbuch (HanDeDict, ungeprüft, in der App immer so
 // gekennzeichnet). Reine Rechenlogik ohne Svelte-Zustand (Tests: search.test.ts).
-import { inputToNumeric, normalizeNumeric, searchKey, toneSearchKey } from '../pinyin.ts'
+import { inputToNumeric, normalizeNumeric, searchKey, toneSearchKey } from '../pinyin/pinyin.ts'
 import { wordKey, type DictEntry, type Word } from '../types.ts'
 import { shortMeaning } from './meaning.ts'
 

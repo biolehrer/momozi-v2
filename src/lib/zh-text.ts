@@ -12,9 +12,9 @@
 //      das; Abhilfe ist Pinyin in Klammern dahinter.
 //      Wie bei den Sätzen zeigt die App die gesprochenen Töne von 一 und 不 und das leichte 个 (spokenTones), den
 //      3.-Ton-Sandhi wie im Wörterbuch nicht.
-import { inputToNumeric, normalizeNumeric, splitNumeric } from './pinyin.ts'
+import { inputToNumeric, normalizeNumeric, splitNumeric } from './pinyin/pinyin.ts'
 import { plainHanzi, sentenceParts } from './sentence.ts'
-import { SYLLABLES } from './syllables.ts'
+import { SYLLABLES } from './pinyin/syllables.ts'
 import type { Word } from './types.ts'
 
 /** Chinesische Stelle: Schriftzeichen und chinesische Satzzeichen dazwischen */

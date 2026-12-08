@@ -2,13 +2,13 @@
   // Tonverlauf als kleine Linie in der Tonfarbe (1. Ton hoch und gerade, 2. steigend, 3. tief mit Bogen, 4. fallend);
   // der neutrale Ton als kurzer Punkt. Zwei feine Linien zeigen oben und unten den Tonumfang.
   // run: Ein Beispiel dieses Tons spielt gerade (audio.span): Ein Punkt läuft die Kurve entlang, solange die Stimme
-  // klingt (lib/tones.ts, contourMotion); beim neutralen Ton tippt der Punkt einmal kurz an, wenn die leichte zweite
+  // klingt (lib/tones/tones.ts, contourMotion); beim neutralen Ton tippt der Punkt einmal kurz an, wenn die leichte zweite
   // Silbe kommt. Bei „Bewegung reduzieren“ bleibt alles still.
   // half: der halbe 3. Ton auf der ersten Silbe eines Worts (tief, ohne Anstieg; Tonpaare).
   // grid: groß in den Etappen unter „Töne“: fünf feine Linien für die Tonhöhen 1 (tief) bis 5 (hoch), wie die Tonziffern
   // nach Chao (55, 35, 214, 51), links klein beschriftet.
   // draw: Die Linie zeichnet sich beim Erscheinen einmal von links nach rechts (nach einer Antwort; `drawDelay` in s).
-  import { contourMotion, contourPath, type ToneNumber } from '../../lib/tones'
+  import { contourMotion, contourPath, type ToneNumber } from '../../lib/tones/tones'
 
   let {
     tone,
@@ -27,7 +27,7 @@
     draw?: boolean
     drawDelay?: number
   } = $props()
-  /** Tonhöhe 5 bis 1 im Feld 48 × 32 (wie contourPath in lib/tones.ts) */
+  /** Tonhöhe 5 bis 1 im Feld 48 × 32 (wie contourPath in lib/tones/tones.ts) */
   const LEVELS = [5, 4, 3, 2, 1].map((n) => ({ n, y: 6 + (5 - n) * 5.5 }))
   const d = $derived(contourPath(tone, half))
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches

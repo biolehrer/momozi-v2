@@ -1,10 +1,10 @@
 // Rückkehr in den Lernpfad: Was hat sich seit dem letzten Besuch getan? Der Pfad merkt sich beim Verlassen, wie weit
 // man war (nur im Speicher, nicht gespeichert), und vergleicht beim nächsten Öffnen. Neu geschaffte Teile füllen ihren
-// Abschnitt im Ring, ein neu bestandener Test bekommt seinen Stempel (lib/stamp.ts), dann tuscht sich der Weg bis zum
+// Abschnitt im Ring, ein neu bestandener Test bekommt seinen Stempel (lib/path/stamp.ts), dann tuscht sich der Weg bis zum
 // nächsten Knoten, und der springt kurz auf (views/Path.svelte). Ist eine Station neu ganz geschafft (Wunsch des Nutzers
 // vom 6.12.2026), steht man zuerst bei ihr: Ihr Ring schließt sich zum vollen Kreis, pulsiert einmal leicht und fällt in
 // den Knoten, der sich damit ganz füllt; erst dann hüpft Momo weiter. Ist eine Einheit neu geschafft, bekommt ihre Rolle das
-// Siegel, wird eingerollt, und die nächste rollt sich auf (lib/roll.ts). Ist eine Rolle neu gemeistert (lib/mastery.ts),
+// Siegel, wird eingerollt, und die nächste rollt sich auf (lib/path/roll.ts). Ist eine Rolle neu gemeistert (lib/path/mastery.ts),
 // malt sie sich in Farbe. Ohne Merkstelle (allererstes Öffnen, oder sie ist älter als einen Tag) gibt es nichts zu
 // vergleichen, da bleibt alles still. Reine Rechenlogik, dazu die Merkstelle (auch über ein Neuladen hinweg).
 
@@ -13,11 +13,11 @@ export interface PathSnapshot {
   parts: ReadonlyMap<string, number>
   /** Schritte, bis zu denen der Weg dunkel ist (bis zum nächsten Knoten) */
   reached: ReadonlySet<string>
-  /** geschaffte Knoten mit Stempel (Tests, lib/stamp.ts) */
+  /** geschaffte Knoten mit Stempel (Tests, lib/path/stamp.ts) */
   done: ReadonlySet<string>
   /** geschaffte Einheiten (Unit.id, lib/progress.ts unitsDone) */
   sealed?: ReadonlySet<string>
-  /** gemeisterte Einheiten (lib/mastery.ts) */
+  /** gemeisterte Einheiten (lib/path/mastery.ts) */
   mastered?: ReadonlySet<string>
   /** alle geschafften Schritte */
   finished?: ReadonlySet<string>

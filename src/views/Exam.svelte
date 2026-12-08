@@ -20,12 +20,12 @@
   import QuickMenu from '../components/QuickMenu.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import CountUp from '../components/CountUp.svelte'
-  import { audio, canPlaySentence, playSentence, preloadSentence, stopAudio } from '../lib/audio.svelte'
+  import { audio, canPlaySentence, playSentence, preloadSentence, stopAudio } from '../lib/audio/audio.svelte'
   import { unitHue } from '../lib/colors'
   import type { HeardLine, ExamFile, TextLine } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { haptic } from '../lib/haptics'
-  import { displayPinyin } from '../lib/pinyin'
+  import { displayPinyin } from '../lib/pinyin/pinyin'
   import {
     LETTERS,
     EXAM_ANSWER_TIME,
@@ -119,7 +119,7 @@
     }
     return []
   }
-  /** Zeile mit ihrer Rolle abspielen: Sie behält die Stimme, auch wenn eine andere gewählt ist (lib/audio-voice.ts) */
+  /** Zeile mit ihrer Rolle abspielen: Sie behält die Stimme, auch wenn eine andere gewählt ist (lib/audio/audio-voice.ts) */
   const voiced = (l: HeardLine) => ({ ...l, who: l.voice })
   /** alle Zeilen eines Hör-Satzes lassen sich abspielen (eigene Aufnahme oder aus Wort-Aufnahmen) */
   function playable(form: HearForm, id: string): boolean {

@@ -8,7 +8,7 @@
 // Schlüssel einer Silbe mit Ton: Schreibweise klein, ü als v, Tonziffer dahinter („ma1“, „lv3“, „nve4“, „ju2“), wie im
 // Abschnitt `syllables` der Audiodatenbank.
 import { numSyllableToMarked } from './pinyin.ts'
-import { parseSyllable } from './speech/syllable.ts'
+import { parseSyllable } from '../speech/syllable.ts'
 import { SYLLABLES } from './syllables.ts'
 
 /** Silben aus syllables.ts, die nicht in die Tabelle gehören (Begründung oben) */

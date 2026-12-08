@@ -5,9 +5,9 @@
 // Je Gerät bleiben: Geräte-Einstellungen (alles außer SYNCED_SETTINGS), kleine Vorlieben in localStorage (Zeichenblatt,
 // Sprechpause, Rückweg im Pfad), angefangene Runden und Abschlusstests, die Zahl heute eingeführter Zeichen und die
 // Zwischenspeicher für Aussprache und Strichfolgen.
-import type { ConfusionStats } from '../tone-confusions'
+import type { ConfusionStats } from '../tones/tone-confusions'
 import type { MemoryItem } from '../memory'
-import type { PinyinProgress } from '../pinyin-course'
+import type { PinyinProgress } from '../pinyin/pinyin-course'
 import type { Activity, LessonProgress, Settings } from '../types'
 import type { Mark } from '../zeichen/marks.svelte'
 import {

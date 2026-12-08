@@ -1,4 +1,4 @@
-// Höchstens so oft hören (Meisterprüfung, lib/mastery.ts): Solange eine Grenze gesetzt ist, spielt die Aufnahme der
+// Höchstens so oft hören (Meisterprüfung, lib/path/mastery.ts): Solange eine Grenze gesetzt ist, spielt die Aufnahme der
 // Aufgabe (`target`: Wortschlüssel oder "s:<Satz-ID>", wie audio.playing) nur `max`-mal, das automatische Abspielen
 // eingerechnet; danach bleibt ihr Lautsprecher grau. Andere Aufnahmen (Klang beim Antippen eines Bausteins) zählen
 // nicht. Die Lektion setzt die Grenze für jede Aufgabe neu und hebt sie für die Rückmeldung auf (setListenLimit).

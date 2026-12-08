@@ -14,7 +14,7 @@
 // - beim Hören (audio) nichts, was genau so klingt wie das erwartete Stück (他 / 她 / 它): Dann entscheidet der Ton,
 // - `exclude` nimmt weitere heraus, bei deutscher Vorgabe alles, was dasselbe bedeutet.
 import { makeRng, seedFrom, shuffle } from '../rng.ts'
-import { SYLLABLES } from '../syllables.ts'
+import { SYLLABLES } from '../pinyin/syllables.ts'
 
 /** Ausrufe-Silben (嗯 ng, 呣 m …): Tastaturen führen sie unter anderen Buchstaben, getippt werden sie hier nicht */
 const INTERJECTIONS: ReadonlySet<string> = new Set(['m', 'n', 'ng', 'hm', 'hng'])

@@ -7,7 +7,7 @@
   import { onDestroy, untrack } from 'svelte'
   import Momo from './Momo.svelte'
   import UnitSeal from './UnitSeal.svelte'
-  import { displayPinyin } from '../../lib/pinyin'
+  import { displayPinyin } from '../../lib/pinyin/pinyin'
   import {
     ARM_PIVOT,
     TAIL_PIVOT,

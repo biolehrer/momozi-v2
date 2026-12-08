@@ -97,8 +97,8 @@ Zwischen den Lektionen stehen in `lessons.json` weitere Knoten. Sie haben nur `i
 
 - Ein Knoten erscheint, wenn er einen gültigen Prüfvermerk hat und vor dem Ende des Pfads steht (der Pfad endet vor der ersten Lektion ohne Vermerk). Geschichte, Gespräch und Podcast brauchen zusätzlich einen geprüften Text.
 - Ein Knoten zählt wie eine Lektion mit einem Teil. Dran ist der erste offene Schritt hinter dem zuletzt geschafften (`frontIndex`); was davor offen blieb, etwa ein später hinzugekommenes Training, bleibt frei und hält nichts auf.
-- Reihenfolge: `pathSteps` in `src/lib/content.ts`, Zustand: `stepStates` und `momoIndex` in `src/lib/progress.ts`. Die Darstellung als Handrolle je Einheit rechnet `src/lib/roll.ts` (Stationen, Landschaft, Weg), die Bewegung nach der Rückkehr `src/lib/path-return.ts`, das Siegel 好 am bestandenen Test `src/lib/stamp.ts`, die Symbole der Knotenarten `src/lib/icons.ts`. Das Siegel am Ende jeder Rolle kommt aus `recap.json`.
-- Übersicht einer Einheit: `unitOverview` in `src/lib/syllabus.ts`. Meisterprüfung je Rolle (freiwillig, bis zu 40 schwere Aufgaben, drei Fehler erlaubt): `src/lib/mastery.ts` und `planMastery` in `src/lib/lesson/plan.ts`. Vorspringen mit Einstufungstest: `src/lib/placement.ts`.
+- Reihenfolge: `pathSteps` in `src/lib/content.ts`, Zustand: `stepStates` und `momoIndex` in `src/lib/progress.ts`. Die Darstellung als Handrolle je Einheit rechnet `src/lib/path/roll.ts` (Stationen, Landschaft, Weg), die Bewegung nach der Rückkehr `src/lib/path/path-return.ts`, das Siegel 好 am bestandenen Test `src/lib/path/stamp.ts`, die Symbole der Knotenarten `src/lib/icons.ts`. Das Siegel am Ende jeder Rolle kommt aus `recap.json`.
+- Übersicht einer Einheit: `unitOverview` in `src/lib/syllabus.ts`. Meisterprüfung je Rolle (freiwillig, bis zu 40 schwere Aufgaben, drei Fehler erlaubt): `src/lib/path/mastery.ts` und `planMastery` in `src/lib/lesson/plan.ts`. Vorspringen mit Einstufungstest: `src/lib/path/placement.ts`.
 
 ### Texte: stories.json, conversations.json, podcasts.json
 
@@ -173,7 +173,7 @@ Die Aufgaben stehen in `questions` in der Reihenfolge, in der die App sie stellt
 - Wer sagt das?: `{ "type": "who", "line": "<Zeilen-ID>" }` (nur Gespräch und Podcast). Die Zeile steht in Zeichen da, weil die Stimme den Sprecher verriete. Sie lässt sich nur zuordnen, wenn man den Inhalt verstanden hat (wer einen kleinen Bruder hat, wer krank war), keine Begrüßung mit Namen.
 - Keine Aufgabe zeigt eine Zeile, an der im Rollenspiel eine zweite Antwort passt (`choice.also`): Was dort im Gespräch stand, hängt von der eigenen Wahl ab. Wortpaare nehmen ihre Wörter nicht aus solchen Zeilen.
 
-Beim Lesen gibt es keine Übersetzung ganzer Sätze. Ein Tipp auf ein Wort deckt erst sein fehlendes Pinyin auf (kostenlos), sonst seine Bedeutung; Bedeutungen gibt es höchstens drei je Text (`WORD_HELPS` in `src/lib/story.ts`). Jede zählt als Fehler und bringt ihr Wort in die Lernkartei. Die Übersetzung (mit `lit` und `note`) lässt sich erst nach den Aufgaben nachlesen. Die Leseansicht für alle drei Textarten ist `src/views/Story.svelte`, die Rechenlogik `src/lib/story.ts`, der Abspieler des Podcasts `playLines` in `src/lib/audio.svelte.ts` mit den Pausen aus `src/lib/dialogue-audio.ts`.
+Beim Lesen gibt es keine Übersetzung ganzer Sätze. Ein Tipp auf ein Wort deckt erst sein fehlendes Pinyin auf (kostenlos), sonst seine Bedeutung; Bedeutungen gibt es höchstens drei je Text (`WORD_HELPS` in `src/lib/story.ts`). Jede zählt als Fehler und bringt ihr Wort in die Lernkartei. Die Übersetzung (mit `lit` und `note`) lässt sich erst nach den Aufgaben nachlesen. Die Leseansicht für alle drei Textarten ist `src/views/Story.svelte`, die Rechenlogik `src/lib/story.ts`, der Abspieler des Podcasts `playLines` in `src/lib/audio/audio.svelte.ts` mit den Pausen aus `src/lib/audio/dialogue-audio.ts`.
 
 ### Wo die Knoten stehen und was die Texte dürfen
 
@@ -416,7 +416,7 @@ Die HSK-Stufen bestimmen Reihenfolge und Umfang. Manche Szenen brauchen trotzdem
 
 Die Töne werden im Tab „Üben“ unter „Töne“ erklärt und geübt (`src/views/tones/`). In den Lektionen stehen nur die konkreten Regeln am Beispiel der Wörter, die gerade dran sind (etwa warum 你好 ní hǎo klingt).
 
-Der Bereich hat zwei Reiter wie „Pinyin“: **Etappen** (`#/toene`), ein kurzer Pfad aus `units` (Zeichnung `src/components/StagePath.svelte`), und **Übersicht** (`#/toene/uebersicht`), alles auf einer Seite zum Nachschlagen. Eine Etappe zeigt ihren Teil und übt ihn dann in einer Runde (`#/toene-ueben?etappe=…`, Rechenlogik `src/lib/tone-stages.ts`). Runden (`drill`): `tones` einzelne Töne, `contrast` ein Wort eines Wortpaars hören und wählen, `pairs` Tonpaare, mit `pool` nur ein Teil (`neutral` leichte zweite Silbe, `sandhi` geschrieben zwei 3. Töne, `bu-yi` Wörter mit 不 oder 一 vorn), `marks` „Wo steht das Tonzeichen?“.
+Der Bereich hat zwei Reiter wie „Pinyin“: **Etappen** (`#/toene`), ein kurzer Pfad aus `units` (Zeichnung `src/components/StagePath.svelte`), und **Übersicht** (`#/toene/uebersicht`), alles auf einer Seite zum Nachschlagen. Eine Etappe zeigt ihren Teil und übt ihn dann in einer Runde (`#/toene-ueben?etappe=…`, Rechenlogik `src/lib/tones/tone-stages.ts`). Runden (`drill`): `tones` einzelne Töne, `contrast` ein Wort eines Wortpaars hören und wählen, `pairs` Tonpaare, mit `pool` nur ein Teil (`neutral` leichte zweite Silbe, `sandhi` geschrieben zwei 3. Töne, `bu-yi` Wörter mit 不 oder 一 vorn), `marks` „Wo steht das Tonzeichen?“.
 
 ```json
 { "reviewed": { "by": "Claude", "date": "2026-11-28" },
@@ -442,11 +442,11 @@ Der Bereich hat zwei Reiter wie „Pinyin“: **Etappen** (`#/toene`), ein kurze
 - `contrasts`: Wortpaare, die sich nur im Ton unterscheiden. `rules`: Tonänderungen mit Beispielen, deren Aufnahme die Änderung mitspricht; jede braucht eine `id`, `changes` (optional) zeichnet sie als Bild, je 2 oder 3 Silben vorher (`from`) und nachher (`to`).
 - `marks` und `pitfalls` (optional): wo das Tonzeichen steht, typische Fehler.
 - `units` (optional): Teile des Pfads mit Etappen. Eine Etappe hat `id`, `title`, `glyph` (höchstens 5 Zeichen), `goal` (höchstens 90), optional `intro` und `examples`, und zeigt `tones` (Töne 1–5), `contrasts`, `rules` (ids aus `rules`), `marks` oder `pitfalls`; `drill` und `pool` wie oben. `speak: true` zeigt unter den Tonkarten „Selbst sprechen“ (`src/components/tones/ToneMimic.svelte`): einen Einsilber aus `speak` nachsprechen, die eigene Tonkurve legt sich über die richtige. Geprüft wird nur der Ton, auf dem Gerät; nichts zählt, nichts wird gespeichert.
-- `confusions`: je zwei Töne (der kleinere zuerst) und ein Satz, woran man sie unterscheidet (höchstens 140 Zeichen), alle sechs Paare. Der Satz steht nach einem falschen Ton in der Rückmeldung. Verwechselt jemand ein Paar oft, bietet die App eine gezielte Runde nur mit diesen beiden Tönen an (`src/lib/tone-confusions.ts`).
+- `confusions`: je zwei Töne (der kleinere zuerst) und ein Satz, woran man sie unterscheidet (höchstens 140 Zeichen), alle sechs Paare. Der Satz steht nach einem falschen Ton in der Rückmeldung. Verwechselt jemand ein Paar oft, bietet die App eine gezielte Runde nur mit diesen beiden Tönen an (`src/lib/tones/tone-confusions.ts`).
 - `practice`: einsilbige Wörter im 1. bis 4. Ton für die Hörübung (`#/toene-ueben`), 10 Wörter je Runde, die Töne möglichst gleich oft.
 - `speak` (optional): Einsilber im 1. bis 4. Ton zum Nachsprechen, nur mit Aufnahmen, die der Ton-Check annimmt und als ihren eigenen Ton am besten erkennt (`h` wie bei `pairs`). Die KI-Stimmen sprechen manche einzelne Silbe zu flach (der 2. Ton steigt kaum); wer so eine Vorlage genau nachahmt, hörte sonst „falsch“. Die Liste schreibt `node scripts/speech/tone-speak.ts --audio <Audiodatenbank> --write` (Einsilber aus HSK 1 und 2), nicht die Hand; nach neuen Aufnahmen neu laufen lassen.
-- `pairs` (optional): zweisilbige Wörter für die Hörübung „Tonpaare“ (`#/toene-ueben?art=paare`, Rechenlogik in `src/lib/tone-pairs.ts`). Ein Wort erklingt, man wählt aus vier Möglichkeiten die gehörte Tonfolge; gezählt wird je Silbe. `audio` nennt die Aufnahmen, deren Töne eindeutig zu hören sind: `h` ist der Inhalts-Hash im Dateinamen (eine neue Aufnahme hat einen neuen Hash und gilt erst nach erneuter Messung), `near` je Silbe Töne, die in dieser Aufnahme fast gleich klingen und deshalb nicht als falsche Möglichkeit kommen. Die Liste schreibt `node scripts/speech/tone-pairs.ts --audio <Audiodatenbank> --write`, nicht die Hand.
-- Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/lib/tones.ts`.
+- `pairs` (optional): zweisilbige Wörter für die Hörübung „Tonpaare“ (`#/toene-ueben?art=paare`, Rechenlogik in `src/lib/tones/tone-pairs.ts`). Ein Wort erklingt, man wählt aus vier Möglichkeiten die gehörte Tonfolge; gezählt wird je Silbe. `audio` nennt die Aufnahmen, deren Töne eindeutig zu hören sind: `h` ist der Inhalts-Hash im Dateinamen (eine neue Aufnahme hat einen neuen Hash und gilt erst nach erneuter Messung), `near` je Silbe Töne, die in dieser Aufnahme fast gleich klingen und deshalb nicht als falsche Möglichkeit kommen. Die Liste schreibt `node scripts/speech/tone-pairs.ts --audio <Audiodatenbank> --write`, nicht die Hand.
+- Ohne Prüfvermerk zeigt die App den Bereich nicht. Typen und Rechenlogik: `src/lib/tones/tones.ts`.
 
 ### Tonpaare: welche Töne gefragt sind
 
@@ -483,25 +483,25 @@ Mit dem Schalter „Stimme“ auf „Mann“ kommen Wörter mit eindeutiger Män
       "spell": [ { "say": "ju3", "wrong": ["jv3"] } ] } ] } ] }
 ```
 
-- Silben mit Ton stehen als Schlüssel wie im Abschnitt `syllables` der Audiodatenbank: klein, Tonziffer 1–4, ü als v nur dort, wo die Punkte geschrieben werden (`ba1`, `lv4`, `nve4`, aber `ju3`, `yue4`). Erlaubt sind nur Silben der Silbentabelle (`src/lib/pinyin-table.ts`).
+- Silben mit Ton stehen als Schlüssel wie im Abschnitt `syllables` der Audiodatenbank: klein, Tonziffer 1–4, ü als v nur dort, wo die Punkte geschrieben werden (`ba1`, `lv4`, `nve4`, aber `ju3`, `yue4`). Erlaubt sind nur Silben der Silbentabelle (`src/lib/pinyin/pinyin-table.ts`).
 - `units`: die Teile des Pfads. `focus` sagt, was sie üben: `initial` (Anlaute), `final` (Auslaute) oder `spelling` (Schreibregeln). Zusammen erklären die Anlaut- und Auslaut-Etappen jeden Anlaut und Auslaut der Tabelle (`-i` darf bei den Schreibregeln stehen).
 - `stages`: lieber wenige Etappen mit mehreren Lauten als viele kleine. `glyph` ist das Kürzel der Etappe (höchstens 5 Zeichen), `goal` ein Satz unter dem Titel, `intro` und `tip` optional. `sounds` sind die Laute oder Regeln mit Beispielsilben zum Antippen; in Anlaut- und Auslaut-Etappen enthält jedes Beispiel genau diesen Laut.
 - Wenig Text auf den ersten Blick: `text` ist die kurze Aussprachehilfe für Deutschsprachige, die immer zu sehen ist; `more` (optional) erklärt genauer und erscheint erst auf Antippen. Höchstgrenzen: `text` 45 Zeichen, `goal` 90, `text` eines Teils 60, `intro` zusammen 260, höchstens 3 Beispielsilben je Laut (eine Zeile auf dem Handy).
-- `listen`: Gruppen von zwei bis vier Silben im selben Ton. Eine erklingt, man wählt, welche. In Anlaut-Etappen unterscheiden sie sich nur im Anlaut, in Auslaut-Etappen nur im Auslaut. Die Runde stellt zu einer Gruppe weitere Silben dazu, die sich nur im geübten Laut unterscheiden und die es mit diesem Ton wirklich gibt (`widenOptions`). Nur Silben mit Aufnahme erklingen; jede Etappe braucht mindestens 6 verschiedene (`drillItems` in `src/lib/pinyin-course.ts`).
+- `listen`: Gruppen von zwei bis vier Silben im selben Ton. Eine erklingt, man wählt, welche. In Anlaut-Etappen unterscheiden sie sich nur im Anlaut, in Auslaut-Etappen nur im Auslaut. Die Runde stellt zu einer Gruppe weitere Silben dazu, die sich nur im geübten Laut unterscheiden und die es mit diesem Ton wirklich gibt (`widenOptions`). Nur Silben mit Aufnahme erklingen; jede Etappe braucht mindestens 6 verschiedene (`drillItems` in `src/lib/pinyin/pinyin-course.ts`).
 - `spell` (optional): „Wie schreibt man, was du hörst?“: `say` erklingt, daneben stehen falsche Schreibweisen im selben Ton, die keine gültigen Silben sind (`jv3` für jǚ). Ein Diktat zum selbst Tippen gibt es bewusst nicht: Hier geht es ums Hören und Sprechen der Laute.
 
-**Aussprachehilfen** sind ausgezeichnet, damit man sofort sieht, was Pinyin ist und was ein deutsches Vergleichswort (`src/lib/sound-hint.ts`, Anzeige `src/components/SoundHint.svelte`):
+**Aussprachehilfen** sind ausgezeichnet, damit man sofort sieht, was Pinyin ist und was ein deutsches Vergleichswort (`src/lib/pinyin/sound-hint.ts`, Anzeige `src/components/SoundHint.svelte`):
 
 - Pinyin steht in `{ }` (`Wie {j}, aber mit Hauch`) und erscheint in der Akzentfarbe.
 - Ein deutsches Vergleichswort steht in „…“ mit dem gemeinten Laut in `[ ]` (`Wie in „i[ch]“, nie wie in „Ta[x]i“`) und erscheint ohne Anführungszeichen mit Textmarker; ganz markiert (`„[jän]“`) heißt: so sprechen, wie man es deutsch liest.
 - Wo es geht, steht ein echtes deutsches Wort, in dem derselbe Buchstabe ähnlich klingt („[B]all“ für {b}, „[C]äsar“ für {c}, „Kak[ao]“ für {ao}), keine Lautfolge. Findet sich im Deutschen keins, darf es ein englisches oder eingedeutschtes sein („[Sh]ow“, englisch „[r]ed“); geht auch das nicht ({q}, {x}, {zh}, {e}), sagt die Hilfe, warum der Buchstabe anders klingt („nie wie in „[Qu]al““, „Kein deutscher Laut“).
 - Das gilt für `text`, `more`, `goal`, `intro`, `tip` und die Einführung oben; die Grenzen zählen den Text, wie er zu sehen ist. Die Prüfung meldet Pinyin-Laute ohne `{ }`, Vergleichswörter ohne markierten Laut und kurze Lautfolgen in „…“ ohne Markierung.
 
-**Mundskizzen** (`sketches`, oben, optional): `id`, `title` und `text` (ausgezeichnet wie die Aussprachehilfen, höchstens 120 Zeichen). Es gibt nur die gezeichneten (`MOUTH_SKETCHES` in `src/lib/pinyin-course.ts`): `bp`, `jqx`, `zh`, `zcs`, `iue`. Die Bilder liegen unter `public/pinyin/mund/<id>.svg`, bei Streifen je Laut `<id>-1.svg` usw., erzeugt von `scripts/pinyin/mundskizzen.py`. Eine Etappe nennt ihre Skizzen in `sketches` (`["zh", "zcs"]`); jede Skizze steht in mindestens einer Etappe. In der Runde erscheinen sie erst nach einer Verwechslung, nur die Bilder der beiden verwechselten Laute: Vorher sagt das Bild zu viel vor, danach hilft es.
+**Mundskizzen** (`sketches`, oben, optional): `id`, `title` und `text` (ausgezeichnet wie die Aussprachehilfen, höchstens 120 Zeichen). Es gibt nur die gezeichneten (`MOUTH_SKETCHES` in `src/lib/pinyin/pinyin-course.ts`): `bp`, `jqx`, `zh`, `zcs`, `iue`. Die Bilder liegen unter `public/pinyin/mund/<id>.svg`, bei Streifen je Laut `<id>-1.svg` usw., erzeugt von `scripts/pinyin/mundskizzen.py`. Eine Etappe nennt ihre Skizzen in `sketches` (`["zh", "zcs"]`); jede Skizze steht in mindestens einer Etappe. In der Runde erscheinen sie erst nach einer Verwechslung, nur die Bilder der beiden verwechselten Laute: Vorher sagt das Bild zu viel vor, danach hilft es.
 
 Eine Etappe zeigt erst ihre Laute und übt sie dann in einer Runde von höchstens 10 Aufgaben; danach ist sie abgehakt (meta `pinyin` in IndexedDB). In den Laut-Etappen kann man freiwillig nachsprechen und sich mit der Vorlage vergleichen; die App urteilt dabei nicht, weil die Lautprüfung auf dem Gerät gerade z/zh oder j/q zu unsicher trennt. Die Liste der Etappen zeichnet `src/components/StagePath.svelte`, gemeinsam mit „Töne“.
 
-Die Silbentabelle (`src/lib/pinyin-table.ts`) leitet sich aus der Silbenliste `src/lib/syllables.ts` ab, ohne die silbischen Nasale (m, n, ng, hm, hng) und ohne lo, yo und cei: 410 Silben, Anlaute als Spalten, Auslaute als Zeilen. Eine Silbe antippen spielt sie einmal; die vier Töne übt der Bereich „Töne“. Gespielt wird der 1. Ton, solange die Aufnahme wenigstens die Silbe sicher trifft, sonst ein anderer Ton mit sicherer Aufnahme (`plainSyllableKey`, Güte aus `w` und `q` im Abschnitt `syllables`). Silben ohne Aufnahme stehen blass.
+Die Silbentabelle (`src/lib/pinyin/pinyin-table.ts`) leitet sich aus der Silbenliste `src/lib/pinyin/syllables.ts` ab, ohne die silbischen Nasale (m, n, ng, hm, hng) und ohne lo, yo und cei: 410 Silben, Anlaute als Spalten, Auslaute als Zeilen. Eine Silbe antippen spielt sie einmal; die vier Töne übt der Bereich „Töne“. Gespielt wird der 1. Ton, solange die Aufnahme wenigstens die Silbe sicher trifft, sonst ein anderer Ton mit sicherer Aufnahme (`plainSyllableKey`, Güte aus `w` und `q` im Abschnitt `syllables`). Silben ohne Aufnahme stehen blass.
 
 Ohne Prüfvermerk zeigt die App den Bereich nicht. Prüfregeln: `scripts/content/pinyin-rules.ts`.
 
@@ -629,7 +629,7 @@ Tests einer Einheit lassen jeden Satz ihres Teils verstehen und bauen, dazu Paar
 
 ### Pinyin über den Zeichen
 
-Wie viel Pinyin über den Zeichen steht, bestimmt die Pinyin-Stufe (`src/lib/pinyin-mode.ts`), einstellbar in den Optionen und im Zahnrad einer Lektion:
+Wie viel Pinyin über den Zeichen steht, bestimmt die Pinyin-Stufe (`src/lib/pinyin/pinyin-mode.ts`), einstellbar in den Optionen und im Zahnrad einer Lektion:
 
 - **Immer**: über jedem Wort.
 - **Automatisch** (Standard): Über Wörtern, die man sicher kann, steht in Übungen und Texten kein Pinyin mehr. Sicher ist ein Wort, wenn es in der Lernkartei mindestens in Fach 3 liegt (`SECURE_BOX`) und beim letzten Mal richtig war (`isSecure` in `src/lib/memory.ts`); es zählen nur Abfragen des Wortes selbst. Nach einem Fehler ist das Pinyin sofort wieder da. Bis drei neue Lektionen geschafft sind (`AUTO_AFTER_LESSONS`), steht es überall; Namen behalten es.
@@ -637,7 +637,7 @@ Wie viel Pinyin über den Zeichen steht, bestimmt die Pinyin-Stufe (`src/lib/pin
 
 In jeder Stufe zeigen die Vorstellung neuer Wörter und die Lösung nach einer Antwort das Pinyin, Grammatikkarten außer bei „Aus“ auch. Bei Antworten zum Antippen richtet es sich nach dem gesuchten Wort, für alle Antworten gleich, sonst verriete es, welche neu ist. Wo es fehlt, zeigt Antippen es kurz (`src/lib/peek.svelte.ts`).
 
-„Töne farbig“ färbt die Schriftzeichen, nicht das Pinyin: 1 rot, 2 grün, 3 blau, 4 lila, neutraler Ton grau, in Sätzen mit den gesprochenen Tönen von 一 und 不; das Erhua-儿 trägt die Farbe der Silbe davor. Hervorhebungen färben die Zeichen nie um, damit Farbe nur den Ton bedeutet (`src/lib/tone-colors.ts`, `src/components/Hanzi.svelte`).
+„Töne farbig“ färbt die Schriftzeichen, nicht das Pinyin: 1 rot, 2 grün, 3 blau, 4 lila, neutraler Ton grau, in Sätzen mit den gesprochenen Tönen von 一 und 不; das Erhua-儿 trägt die Farbe der Silbe davor. Hervorhebungen färben die Zeichen nie um, damit Farbe nur den Ton bedeutet (`src/lib/tones/tone-colors.ts`, `src/components/Hanzi.svelte`).
 
 ### Tippen, Schreiben, Sprechen
 
@@ -647,9 +647,9 @@ In jeder Stufe zeigen die Vorstellung neuer Wörter und die Lösung nach einer A
 
 ### Runden und Rückmeldung
 
-- „Gerade nicht hören“ im Zahnrad gilt für eine Runde (`src/lib/hearing.svelte.ts`): Jede Hörübung hat schon aus der Planung eine stille Fassung mit demselben Wort oder Satz (`withSilent`), die Runde bleibt gleich lang.
+- „Gerade nicht hören“ im Zahnrad gilt für eine Runde (`src/lib/audio/hearing.svelte.ts`): Jede Hörübung hat schon aus der Planung eine stille Fassung mit demselben Wort oder Satz (`withSilent`), die Runde bleibt gleich lang.
 - Eine falsche Antwort kommt drei Übungen später noch einmal, höchstens zweimal, mit neu gemischten Antworten (`remixed` in `src/lib/lesson/exercises.ts`).
-- Rückmeldung als Fenster von unten (`src/components/FeedbackSheet.svelte`), mit kurzem Klang (`src/lib/sfx.ts`, `src/lib/sounds.ts`) und auf Android Vibration (`src/lib/haptics.ts`), beides abschaltbar. Im Abschlusstest gibt es keine Rückmeldung.
+- Rückmeldung als Fenster von unten (`src/components/FeedbackSheet.svelte`), mit kurzem Klang (`src/lib/audio/sfx.ts`, `src/lib/audio/sounds.ts`) und auf Android Vibration (`src/lib/haptics.ts`), beides abschaltbar. Im Abschlusstest gibt es keine Rückmeldung.
 - Am Ende eines Teils stempelt das Siegel 好 (`src/components/lesson/Done.svelte`); ist damit eine Einheit geschafft, kommt einmal ihr eigener Abschluss.
 
 ### Gedächtnis
@@ -666,7 +666,7 @@ Der Lernstand liegt im Browser (IndexedDB `momozi2`). Optionen → Backup & Sync
 
 ## Audiodatenbank
 
-Die Aussprache liegt im eigenen Repository [momozi-audio](https://github.com/biolehrer/momozi-audio) und erscheint unter `VITE_AUDIO_BASE` (Standard `https://biolehrer.github.io/momozi-audio/`). Die App liest dort `index.json` (Typ `AudioIndex` in `src/lib/audio.svelte.ts`):
+Die Aussprache liegt im eigenen Repository [momozi-audio](https://github.com/biolehrer/momozi-audio) und erscheint unter `VITE_AUDIO_BASE` (Standard `https://biolehrer.github.io/momozi-audio/`). Die App liest dort `index.json` (Typ `AudioIndex` in `src/lib/audio/audio.svelte.ts`):
 
 ```json
 {
@@ -682,10 +682,10 @@ Die Aussprache liegt im eigenen Repository [momozi-audio](https://github.com/bio
 - `words`: je Wortschlüssel eine Datei; `v` nennt eine Ausweichstimme aus `voices`.
 - `syllables` (optional): je Silbe der Pinyin-Tabelle mit Ton eine Datei (`"ma1": { "f": "…", "d": 520 }`, Schlüssel wie in `pinyin.json`); gibt es die Silbe schon als Einsilber, zeigt der Eintrag auf dessen Datei und nennt das Wort in `w` (`"我|wo3"`). Neu gebaute Silben können in `q` sagen, wie sicher die Prüfung sie erkannt hat: `ton` (Silbe und Ton), `silbe` (nur die Silbe) oder `nur_tonmass` (nur nach dem Tonverlauf ausgewählt); ohne `q` gelten sie als `silbe`. Fehlt eine Silbe, nimmt die App einen Einsilber aus `words` mit demselben Pinyin.
 - `sentences`: je Satz- oder Zeilen-ID eine Datei. `p` ist genau der `spoken`-Text, aus dem sie entstand. Passt `p` nicht mehr zum Satz, gilt die Datei als veraltet und wird nicht gespielt. `t` (optional) gibt die Wortzeiten in Millisekunden, je Eintrag in `words` ein Paar; damit hebt die App das gesprochene Wort hervor.
-- `variants` (optional): weitere Stimmen, je mit eigenem Index neben `index.json`. Bisher gibt es `m`, die Männerstimme (`index-m.json`, Felder wie `index.json`). `scope` nennt, was die Variante abdeckt (`words`, `sentences`, `syllables`; ohne Angabe nur `words`). Was sie nicht abdeckt oder was darin fehlt, spricht die Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten immer die Stimmen ihrer Rollen. Die Stimme wählt man unter Optionen → Aussprache (`src/lib/audio-voice.ts`).
+- `variants` (optional): weitere Stimmen, je mit eigenem Index neben `index.json`. Bisher gibt es `m`, die Männerstimme (`index-m.json`, Felder wie `index.json`). `scope` nennt, was die Variante abdeckt (`words`, `sentences`, `syllables`; ohne Angabe nur `words`). Was sie nicht abdeckt oder was darin fehlt, spricht die Hauptstimme. Zeilen mit Sprecher (Gespräche, Podcasts) behalten immer die Stimmen ihrer Rollen. Die Stimme wählt man unter Optionen → Aussprache (`src/lib/audio/audio-voice.ts`).
 - `sample` (optional): Hörprobe der Stimme, ein kurzer Satz (`{ "zh": "你好！我会说中文，你呢？", "p": "ni2 hao3 ! wo3 hui4 shuo1 zhong1 wen2 , ni3 ne5 ?", "f": "…", "d": 2600 }`), in jedem Index in dessen Stimme.
 - MP3 mono. Die App gleicht die Lautheit nach dem Gehör an (LUFS nach ITU-R BS.1770, Ziel -20 LUFS), sonst wirkt die Männerstimme leiser.
-- Dateinamen tragen eine Prüfsumme des Inhalts (`name.<8 Zeichen SHA-1>.mp3`), damit neu Gesprochenes einen neuen Namen bekommt: Die App speichert jede Datei dauerhaft unter ihrem Namen und fragt nicht nach, ob sie sich geändert hat. `version` ändert sich bei jeder Veröffentlichung. Einmal je `version` entfernt die App gespeicherte Dateien, die der Index nicht mehr nennt (`src/lib/audio-cache.ts`).
+- Dateinamen tragen eine Prüfsumme des Inhalts (`name.<8 Zeichen SHA-1>.mp3`), damit neu Gesprochenes einen neuen Namen bekommt: Die App speichert jede Datei dauerhaft unter ihrem Namen und fragt nicht nach, ob sie sich geändert hat. `version` ändert sich bei jeder Veröffentlichung. Einmal je `version` entfernt die App gespeicherte Dateien, die der Index nicht mehr nennt (`src/lib/audio/audio-cache.ts`).
 
 Vorläufige Aussprache: Wörter ohne eigene Aufnahme nimmt die App aus Momozì (`VITE_PROVISIONAL_AUDIO_BASE`, leer schaltet das ab), Sätze ohne eigene oder mit veralteter Aufnahme setzt sie aus Wort-Aufnahmen zusammen. Beides ist in der App als vorläufig gekennzeichnet. Gespräche und Podcasts setzen nie zusammen, damit die Stimmen zu den Sprechern passen.
 

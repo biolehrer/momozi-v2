@@ -2,8 +2,8 @@
   // Silbe zum Antippen („ba1“ → bā): spielt ihre Aufnahme und leuchtet, solange sie läuft. Ohne Aufnahme in der
   // Audiodatenbank bleibt sie stumm und blass („Ton kommt noch“).
   import Icon from '../Icon.svelte'
-  import { audio, hasSyllableAudio, playSyllable } from '../../lib/audio.svelte'
-  import { splitSyllableKey, markSyllable } from '../../lib/pinyin-table'
+  import { audio, hasSyllableAudio, playSyllable } from '../../lib/audio/audio.svelte'
+  import { splitSyllableKey, markSyllable } from '../../lib/pinyin/pinyin-table'
 
   let { key }: { key: string } = $props()
 

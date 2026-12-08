@@ -1,20 +1,20 @@
 <script lang="ts">
   // Paare finden: Zeichen links, Bedeutung rechts (nur die erste Bedeutung, damit die Kacheln gleich groß bleiben).
   // Ein Fehler zählt für beide beteiligten Wörter; onmistake meldet ihn sofort (Geschichte: bleibt gezählt, auch wenn man
-  // zwischendurch im Text nachschlägt). Pinyin je Wort nach der Pinyin-Stufe (lib/pinyin-mode.ts).
+  // zwischendurch im Text nachschlägt). Pinyin je Wort nach der Pinyin-Stufe (lib/pinyin/pinyin-mode.ts).
   // Die gewählte Karte hebt sich mit einem Rahmen in der Farbe der Einheit ab, bis die zweite dazukommt.
   import { untrack } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
-  import { playKey } from '../../lib/audio.svelte'
-  import { tapSounds } from '../../lib/hearing.svelte'
+  import { playKey } from '../../lib/audio/audio.svelte'
+  import { tapSounds } from '../../lib/audio/hearing.svelte'
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import { haptic } from '../../lib/haptics'
   import type { Exercise } from '../../lib/lesson/exercises'
   import { wordItem } from '../../lib/memory'
   import { shortMeaning } from '../../lib/lesson/distractors'
-  import { showsPinyin, type PinyinShow } from '../../lib/pinyin-mode'
+  import { showsPinyin, type PinyinShow } from '../../lib/pinyin/pinyin-mode'
   import { shuffle } from '../../lib/rng'
 
   type Pairs = Extract<Exercise, { kind: 'pairs' }>

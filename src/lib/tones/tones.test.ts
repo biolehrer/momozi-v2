@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { makeRng } from './rng'
+import { makeRng } from '../rng'
 import { answerDrill, contourMotion, contourPath, drillFinished, drillKey, drillProgress, singleTone, startDrill, syllablesOfKey, toneless, toneOfSyllable, toneRound, MOTION_MIN } from './tones'
 
 const POOL = ['他|ta1', '书|shu1', '喝|he1', '人|ren2', '茶|cha2', '十|shi2', '我|wo3', '好|hao3', '五|wu3', '是|shi4', '去|qu4', '大|da4', '吗|ma5', '你好|ni3 hao3']

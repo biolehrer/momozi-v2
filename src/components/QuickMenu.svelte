@@ -2,9 +2,9 @@
   // Zahnrad oben rechts in Lektionen, Geschichten, Gesprächen und den Runden unter „Zeichen üben“ (dort mit „Gerade nicht
   // hören“ für die Runde, views/zeichen/Practice.svelte und Sketch.svelte): ein kleines Fenster für Einstellungen, die man mitten
   // in einer Übung umstellen möchte, knapp gehalten (ausführlich erklärt in den Optionen): die Pinyin-Stufe
-  // (lib/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tone-colors.ts).
-  // Weitere Punkte kommen als eigene Zeile dazu: die Stimme (Frau oder Mann, lib/audio-voice.ts), sobald die
-  // Audiodatenbank eine Männerstimme anbietet. In Lektionen gibt es „Gerade nicht hören“ (lib/hearing.svelte.ts): Es
+  // (lib/pinyin/pinyin-mode.ts) als Umschalter in einer Zeile und „Töne farbig“ (Zeichen in Tonfarben, lib/tones/tone-colors.ts).
+  // Weitere Punkte kommen als eigene Zeile dazu: die Stimme (Frau oder Mann, lib/audio/audio-voice.ts), sobald die
+  // Audiodatenbank eine Männerstimme anbietet. In Lektionen gibt es „Gerade nicht hören“ (lib/audio/hearing.svelte.ts): Es
   // gilt nur für die laufende Runde, eine kleine Zeile sagt, dass es eher ein Notbehelf ist, und solange es an ist,
   // (in Gesprächen gilt es nur für das Gespräch und hält das automatische Abspielen der Zeilen an)
   // trägt das Zahnrad einen durchgestrichenen Lautsprecher. Sprechübungen haben bewusst keinen Schalter, nur „Ich kann
@@ -15,10 +15,10 @@
   // wie bei Optionsfeldern. Tasten im Fenster erreichen die Übung dahinter nicht (1–4, Enter).
   import { tick } from 'svelte'
   import Icon from './Icon.svelte'
-  import { audio, offersVoice } from '../lib/audio.svelte'
-  import type { WordVoice } from '../lib/audio-voice'
-  import { PINYIN_MODES, type PinyinMode } from '../lib/pinyin-mode'
-  import { currentAutoStatusShort, setPinyinMode } from '../lib/pinyin-mode.svelte'
+  import { audio, offersVoice } from '../lib/audio/audio.svelte'
+  import type { WordVoice } from '../lib/audio/audio-voice'
+  import { PINYIN_MODES, type PinyinMode } from '../lib/pinyin/pinyin-mode'
+  import { currentAutoStatusShort, setPinyinMode } from '../lib/pinyin/pinyin-mode.svelte'
   import { app, saveSettings, setVoice } from '../lib/state.svelte'
 
   let {

@@ -1,7 +1,7 @@
 <script lang="ts">
   // Eine Etappe unter „Pinyin üben“ (#/pinyin/etappe?id=…), Vollbild wie eine Lektion. Erst die Laute der Etappe mit
   // kurzen Aussprachehilfen (Genaueres auf Antippen) und Beispielsilben zum Anhören, dann eine kurze Runde
-  // (lib/pinyin-course.ts, drillItems):
+  // (lib/pinyin/pinyin-course.ts, drillItems):
   // „Welche Silbe hörst du?“ mit ähnlichen Silben im selben Ton und in den Schreib-Etappen „Wie schreibt man das?“ mit
   // falschen Schreibweisen daneben. Ein Diktat zum selbst Tippen gibt es nicht mehr (Entscheidung des Nutzers vom
   // 7.12.2026: hier geht es ums Hören und Sprechen, nicht ums Schreiben). Nur Silben mit Aufnahme erklingen; falsche Antworten kommen am Ende noch einmal. In den Laut-Etappen kann man
@@ -22,7 +22,7 @@
   import SyllableChip from '../../components/pinyin/SyllableChip.svelte'
   import SyllableMimic from '../../components/pinyin/SyllableMimic.svelte'
   import MouthSketches from '../../components/pinyin/MouthSketches.svelte'
-  import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio, syllableQuality } from '../../lib/audio.svelte'
+  import { audio, hasSyllableAudio, playSyllable, preloadSyllables, stopAudio, syllableQuality } from '../../lib/audio/audio.svelte'
   import { course } from '../../lib/course.svelte'
   import { haptic } from '../../lib/haptics'
   import {
@@ -47,9 +47,9 @@
     unitOf,
     type DrillItem,
     type PinyinRun,
-  } from '../../lib/pinyin-course'
-  import { finishStage, loadPinyinProgress, pinyinProgress } from '../../lib/pinyin-progress.svelte'
-  import { markSyllable, splitSyllableKey } from '../../lib/pinyin-table'
+  } from '../../lib/pinyin/pinyin-course'
+  import { finishStage, loadPinyinProgress, pinyinProgress } from '../../lib/pinyin/pinyin-progress.svelte'
+  import { markSyllable, splitSyllableKey } from '../../lib/pinyin/pinyin-table'
   import { makeRng, seedFrom } from '../../lib/rng'
   import { micSupported } from '../../lib/speech/mic.svelte'
   import { back, go, route } from '../../lib/router.svelte'
