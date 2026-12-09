@@ -51,7 +51,7 @@ describe('Reiter „Bausteine“', () => {
     expect(bausteinCards([{ ...h2, reviewed: undefined }])).toEqual([])
   })
 
-  it('nur die Form: aus noMeaning der Angaben', () => {
+  it('ohne Bedeutung: aus noMeaning der Angaben', () => {
     const card = { info: { part: '田', noMeaning: ['鱼'] } }
     expect(noMeaning(card, '鱼')).toBe(true)
     expect(noMeaning(card, '男')).toBe(false)

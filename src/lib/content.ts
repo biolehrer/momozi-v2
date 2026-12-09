@@ -491,8 +491,8 @@ export interface BausteinInfo {
   alsoIn?: string[]
   /**
    * Zeichen aus chars/known, zu deren Bedeutung der Baustein nichts beiträgt: Er ist nur die Form (田 in 鱼) oder ein Teil
-   * dessen, was den Klang angibt (门 in 们). Die App sagt dort „hier ohne diese Bedeutung“, damit keine falsche
-   * Eselsbrücke entsteht.
+   * dessen, was den Klang angibt (门 in 们). Lernkarte und Baustein-Seite sagen dort „hier ohne diese Bedeutung“,
+   * die Übung nach der Antwort, dass er nichts zur Bedeutung beiträgt: damit keine falsche Eselsbrücke entsteht.
    */
   noMeaning?: string[]
 }
