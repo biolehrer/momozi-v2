@@ -895,6 +895,7 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
     input.levels.push({ level: 2, stories: { file: 'content/hsk2/stories.json', data: hsk2 } })
     problems = checkCourse(input).problems.join('\n')
     expect(problems).toContain('„h1-st09“ steht in content/hsk2/stories.json, nicht bei HSK 1')
+    expect(problems).toContain('questions: ab HSK 2 hat jeder Text eine Frage auf Chinesisch (type zh)')
   })
 
   it('Zeilen sind wie Sätze geformt und nutzen nur bis dahin gelernte Wörter, auch in den Namen', () => {
@@ -1089,8 +1090,63 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
       expect(run(c).problems).toEqual([])
     })
 
+    const zhLine = (id: string, zh: string, words: string[], spoken: string, de: string) => ({ id, zh, words, spoken, de })
+    const zhTask = (extra: Record<string, unknown> = {}) => ({
+      type: 'zh',
+      q: zhLine('h1-st01-q1', '你是老师吗？', ['你|ni3', '是|shi4', '老师|lao3 shi1', '吗|ma5'], 'ni3/shi4/lao3 shi1/ma5 ?', 'Bist du Lehrer?'),
+      options: [
+        zhLine('h1-st01-q1a', '我是老师。', ['我|wo3', '是|shi4', '老师|lao3 shi1'], 'wo3/shi4/lao3 shi1 .', 'Ich bin Lehrer.'),
+        zhLine('h1-st01-q1b', '我不是老师。', ['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'], 'wo3/bu2/shi4/lao3 shi1 .', 'Ich bin kein Lehrer.'),
+      ],
+      answer: 1,
+      ...extra,
+    })
+
+    it('Frage auf Chinesisch: Frage und 2 bis 4 verschiedene Antworten als Sätze, IDs eindeutig, nur gelernte Wörter', () => {
+      expect(run(withTasks(zhTask())).problems).toEqual([])
+      expect(run(withTasks(zhTask({ at: 'h1-st01-03' }))).problems).toEqual([])
+      expectProblem(withTasks(zhTask({ at: 'h1-pc01-01' })), 'questions[1]: at „h1-pc01-01“ ist keine Zeile dieses Texts')
+      expectProblem(withTasks(zhTask({ answer: 2 })), 'questions[1]: answer muss die Stelle der richtigen Antwort in options sein (ab 0)')
+      const one = zhTask()
+      one.options = [one.options[0]]
+      expectProblem(withTasks(one), 'questions[1]: 2 bis 4 Antworten (options), nicht 1')
+      const twin = zhTask()
+      twin.options[1] = { ...twin.options[0], id: 'h1-st01-q1b' }
+      expectProblem(withTasks(twin), 'questions[1]: options[1]: „我是老师。“ steht schon unter den Antworten')
+      const dup = zhTask()
+      dup.q.id = 'h1-st01-01'
+      expectProblem(withTasks(dup), 'questions[1]: q: id „h1-st01-01“ doppelt im Text')
+      const noDe = zhTask()
+      noDe.options[0] = { ...noDe.options[0], de: '' }
+      expect(run(withTasks(noDe)).problems.join('\n')).toContain('questions[1]: options[0]')
+    })
+
+    it('Frage auf Chinesisch: gelernte Wörter, gesprochenes Pinyin, höchstens eine, IDs über alle Texte, at folgt dem Text', () => {
+      const early = zhTask()
+      early.options[0] = zhLine('h1-st01-q1a', '北京。', ['北京|bei3 jing1'], 'bei3 jing1 .', 'Peking.')
+      expectProblem(withTasks(early), 'Wort „北京|bei3 jing1“ wurde bis hierhin noch nicht gelernt')
+      const tone = zhTask()
+      tone.q = { ...tone.q, spoken: 'ni2/shi4/lao3 shi1/ma5 ?' }
+      expectProblem(withTasks(tone), '„你“ gesprochen mit Ton 2')
+      const second = zhTask()
+      second.q = { ...second.q, id: 'h1-st01-q2' }
+      second.options = second.options.map((o, i) => ({ ...o, id: `h1-st01-q2${'ab'[i]}` }))
+      expectProblem(withTasks(zhTask(), second), 'questions: höchstens eine Frage auf Chinesisch (type zh) je Text')
+      const clash = zhTask()
+      clash.q = { ...clash.q, id: 'h1-cv01-01' }
+      expectProblem(withTasks(clash), 'Zeile h1-cv01-01: id schon vergeben')
+      const lessonId = zhTask()
+      lessonId.options[0] = { ...lessonId.options[0], id: 's1' }
+      expectProblem(withTasks(lessonId), 'Zeile s1: id schon vergeben')
+      const same = zhTask()
+      expectProblem(withTasks(zhTask(), same), 'questions[2]: q: id „h1-st01-q1“ doppelt im Text')
+      const c = withTasks(zhTask({ at: 'h1-st01-01' }))
+      story(c).questions[0].at = 'h1-st01-02'
+      expectProblem(c, 'questions[1]: at „h1-st01-01“ steht im Text vor „h1-st01-02“')
+    })
+
     it('unbekannte Art, unbekannte Felder, mindestens eine Verständnisfrage', () => {
-      expectProblem(withTasks({ ...gap(), type: 'luecke' }), 'questions[1]: type „luecke“ gibt es nicht (gap, order, pairs, hear, who; ohne type eine Verständnisfrage)')
+      expectProblem(withTasks({ ...gap(), type: 'luecke' }), 'questions[1]: type „luecke“ gibt es nicht (gap, order, pairs, hear, who, zh; ohne type eine Verständnisfrage)')
       expectProblem(withTasks(gap({ q: 'Welches Wort fehlt?' })), 'questions[1]: unbekanntes Feld „q“')
       expectProblem(withTasks(order(), { ...pairs(), lines: [] }), 'questions[2]: unbekanntes Feld „lines“')
       const c = withTasks(gap())

@@ -280,11 +280,32 @@ export interface TextWho {
   line: string
 }
 
+/** Satz einer chinesischen Verständnisfrage (Frage oder Antwort): Form wie eine Zeile, die ID ist im Text eindeutig */
+export interface TextZhSentence {
+  id: string
+  zh: string
+  words: string[]
+  spoken: string
+  de: string
+}
+
+/**
+ * Verständnisfrage auf Chinesisch wie in der HSK: Frage und 2 bis 4 Antworten als Sätze aus bis dahin gelernten Wörtern;
+ * die Übersetzungen erscheinen erst nach der richtigen Wahl. `at` wie bei der deutschen Frage
+ */
+export interface TextZh {
+  type: 'zh'
+  at?: string
+  q: TextZhSentence
+  options: TextZhSentence[]
+  answer: number
+}
+
 /**
  * Aufgabe zu einem Text, in der Reihenfolge der Daten: Verständnisfrage (ohne `type`), Lücke, Reihenfolge, Wortpaare,
- * im Gespräch und im Podcast auch „Was hörst du?“ und „Wer sagt das?“
+ * Frage auf Chinesisch, im Gespräch und im Podcast auch „Was hörst du?“ und „Wer sagt das?“
  */
-export type TextTask = TextQuestion | TextGap | TextOrder | TextPairs | TextHear | TextWho
+export type TextTask = TextQuestion | TextGap | TextOrder | TextPairs | TextHear | TextWho | TextZh
 
 /** Geschichte, Gespräch oder Podcast */
 export interface ReadingText {
