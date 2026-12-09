@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import { checkBausteinInfo, checkBausteine, type BausteinContext, type BausteinInfoContext } from './baustein-rules'
 import { zhReader } from '../../src/lib/zh-text'
-import { writePartSplit } from './exam-rules'
+import { writePartAlternatives, writePartSplit } from './exam-rules'
 import { Zerlegung } from './zerlegung'
 
-const zerlegung = new Zerlegung({ 近: '⿺辶斤', 远: '⿺辶元', 进: '⿺辶井', 这: '⿺辶文', 门: '⿰⿱丶丨？', 们: '⿰亻门', 问: '⿵门口', 你: '⿰亻尔', 字: '⿱宀子', 跑: '⿰足包' })
+const zerlegung = new Zerlegung({ 近: '⿺辶斤', 远: '⿺辶元', 进: '⿺辶井', 这: '⿺辶文', 门: '⿰⿱丶丨？', 们: '⿰亻门', 问: '⿵门口', 你: '⿰亻尔', 字: '⿱宀子', 跑: '⿰足包', 快: '⿰忄夬', 块: '⿰土夬', 忙: '⿰忄亡', 场: '⿰土勿' })
 const ctx: BausteinContext = {
   units: new Map([
     ['u1', { written: new Set([...'近远进门问']), before: new Set([...'这们你']) }],
@@ -79,6 +79,15 @@ describe('Schreiben 1: Zeichen aus gezeigtem und fehlendem Baustein', () => {
     expect(writePartSplit('你', '尔', '女', 'left', split)).toMatch(/laut Zerlegung ⿰亻尔/)
     expect(writePartSplit('近', '斤', '辶', 'left', split)).toMatch(/⿺/)
     expect(writePartSplit('好', '子', '女', 'left', split)).toBe('zu „好“ gibt es keine Zerlegung')
+  })
+  it('zweite Lösung mit einem anderen Baustein', () => {
+    // 夬 mit 忄 ist 快, mit 土 aber auch 块
+    expect(writePartAlternatives('快', '夬', 'left', ['土', '女'], ['快', '块', '好'], split)).toEqual([['土', '块']])
+    expect(writePartAlternatives('忙', '亡', 'left', ['土', '女'], ['快', '块', '好', '忙'], split)).toEqual([])
+  })
+  it('场 rechts ist 𠃓, nicht 勿 (berichtigt)', () => {
+    expect(writePartSplit('场', '𠃓', '土', 'left', split)).toBeUndefined()
+    expect(writePartSplit('场', '勿', '土', 'left', split)).toMatch(/laut Zerlegung/)
   })
 })
 
