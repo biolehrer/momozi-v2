@@ -5,7 +5,7 @@
   // an ihrer Stelle im Kästchen (BausteinGlyph place: auch ⻊; so unterscheidet sich der große Rahmen 囗 von 口). Falsch Beantwortetes kommt am Ende der Runde noch einmal; der erste Versuch je Aufgabe geht
   // in die Schwächen ein (lib/zeichen/baustein-weak.svelte.ts), damit schwache Bausteine öfter drankommen. Nach der
   // Antwort nennt das Fenster den Baustein mit Bedeutung und bei Zeichen das Wort, in dem man es schreiben lernt; ist der
-  // Baustein dort nur die Form (formOnly), sagt es das. Keine XP, die Übung zählt für die Tagesserie.
+  // Baustein dort ohne Anteil an der Bedeutung (noMeaning), sagt es das. Keine XP, die Übung zählt für die Tagesserie.
   import { onMount } from 'svelte'
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
   import Icon from '../../components/Icon.svelte'
@@ -20,7 +20,7 @@
   import { learnedNow } from '../../lib/streak.svelte'
   import { again, answerOf, bausteinRound, type BausteinTask } from '../../lib/zeichen/baustein-quiz'
   import { bausteinWeak, loadBausteinWeak, recordBausteinAnswers } from '../../lib/zeichen/baustein-weak.svelte'
-  import { formOnly, writeWordOf, type BausteinCard } from '../../lib/zeichen/bausteine'
+  import { noMeaning, writeWordOf, type BausteinCard } from '../../lib/zeichen/bausteine'
   import { shortMeaning } from '../../lib/zeichen/meaning'
   import { reachedBausteine } from '../../lib/zeichen/state.svelte'
 
@@ -251,7 +251,7 @@
             >
           {/if}
         </div>
-        {#if formOnly(card, shownChar)}<p class="fb-note">In {shownChar} ist der Baustein nur die Form, er sagt nichts über die Bedeutung.</p>{/if}
+        {#if noMeaning(card, shownChar)}<p class="fb-note">In {shownChar} trägt der Baustein nichts zur Bedeutung bei.</p>{/if}
       {/if}
     </FeedbackSheet>
   {/if}

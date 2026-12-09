@@ -18,7 +18,7 @@
     {
       "part": "门",
       "note": "In 们 gibt 门 nur den Klang an, nicht die Bedeutung.",
-      "formOnly": ["们"]
+      "noMeaning": ["们"]
     },
     {
       "part": "饣",
@@ -35,7 +35,7 @@
     {
       "part": "土",
       "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮"],
-      "formOnly": ["走", "去"]
+      "noMeaning": ["走", "去"]
     },
     {
       "part": "钅",
@@ -56,7 +56,7 @@
       "fullPinyin": "shui3",
       "place": "links",
       "note": "Drei Tropfen: So sieht 水 „Wasser“ links im Zeichen aus. 游 (yóu) und 泳 (yǒng) in 游泳 „schwimmen“ haben ihn beide.",
-      "alsoIn": ["绿", "球"]
+      "alsoIn": ["绿", "球", "跳"]
     },
     {
       "part": "王",
@@ -69,7 +69,7 @@
     {
       "part": "目",
       "note": "In 看 „schauen“ liegt eine Hand über dem Auge: oben die Hand, unten das Auge.",
-      "alsoIn": ["晴", "姐"]
+      "alsoIn": ["晴", "姐", "馆"]
     },
     {
       "part": "疒",
@@ -100,29 +100,30 @@
     {
       "part": "田",
       "note": "In 男 „Mann“ steht 田 „Feld“ über 力 (lì) „Kraft“: wer auf dem Feld arbeitet. In 鱼 „Fisch“ ist es nur die Form.",
-      "formOnly": ["鱼"]
+      "noMeaning": ["鱼"]
     },
     {
       "part": "囗",
       "place": "außen",
       "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
-      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "和", "晴", "日", "时", "是", "百", "的", "得", "点", "馆", "要", "姐"]
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "和", "晴", "日", "时", "是", "百", "的", "得", "点", "馆", "要", "姐"],
+      "noMeaning": ["四"]
     },
     {
       "part": "夕",
       "note": "Alte Erklärung zu 名 „Name“: Am Abend sieht man sich nicht und nennt deshalb mit dem Mund seinen Namen.",
-      "alsoIn": ["然", "路", "疼"],
-      "formOnly": ["岁", "舞"]
+      "alsoIn": ["然", "路", "疼", "药", "的"],
+      "noMeaning": ["岁", "舞"]
     },
     {
       "part": "木",
-      "formOnly": ["来", "和"]
+      "noMeaning": ["来", "和"]
     },
     {
       "part": "日",
       "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
-      "alsoIn": ["眼", "睛", "看", "姐", "跟"],
-      "formOnly": ["百", "得", "踢", "错"]
+      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男"],
+      "noMeaning": ["百", "得", "踢", "错"]
     },
     {
       "part": "亻",
@@ -130,8 +131,8 @@
       "fullPinyin": "ren2",
       "place": "links",
       "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
-      "alsoIn": ["给", "铁", "病", "茶", "然"],
-      "formOnly": ["花"]
+      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得"],
+      "noMeaning": ["花"]
     },
     {
       "part": "巾",

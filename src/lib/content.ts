@@ -490,15 +490,16 @@ export interface BausteinInfo {
    */
   alsoIn?: string[]
   /**
-   * Zeichen aus chars/known, in denen der Baustein nichts zur Bedeutung beiträgt: nur die Form (田 in 鱼) oder ein Teil
-   * dessen, was den Klang angibt (门 in 们). Die App sagt dort „nur die Form“, damit keine falsche Eselsbrücke entsteht.
+   * Zeichen aus chars/known, zu deren Bedeutung der Baustein nichts beiträgt: Er ist nur die Form (田 in 鱼) oder ein Teil
+   * dessen, was den Klang angibt (门 in 们). Die App sagt dort „hier ohne diese Bedeutung“, damit keine falsche
+   * Eselsbrücke entsteht.
    */
-  formOnly?: string[]
+  noMeaning?: string[]
 }
 
 export interface BausteinInfoFile {
   bausteine: BausteinInfo[]
-  /** Gruppen von Bausteinen mit ähnlicher Bedeutung (辶 Bewegung, 走 gehen): nie zusammen zur Wahl in einer Aufgabe */
+  /** Gruppen von Bausteinen mit ähnlicher Bedeutung (辶 Bewegung, 走 gehen): ist eine die richtige, steht keine andere zur Wahl */
   closeMeanings?: string[][]
   reviewed?: Reviewed
 }

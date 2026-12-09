@@ -735,9 +735,9 @@ Zeichen lernt man in derselben App: im Lernpfad (Zeichen-Knoten und Schreibübun
 
 Für „Bausteine üben“ (eine Runde im Reiter: Bedeutung wählen, Zeichen zum Baustein, Baustein zum Zeichen; `src/lib/zeichen/baustein-quiz.ts`) kommen drei Angaben dazu, damit keine falsche Antwort in Wahrheit stimmt oder eine falsche Eselsbrücke entsteht:
 
-- `alsoIn` je Baustein: Zeichen aus den Stufendateien, in denen er auch steckt, ohne unter `chars`/`known` zu stehen, auch als Grundform oder in einer Form, die man dafür halten kann (口 für 囗, 目 für 日, 士 für 土; `LOOKS_LIKE` in `baustein-rules.ts`). Die Prüfung verlangt jedes solche Zeichen laut Zerlegungsdaten; was man nur mit dem Auge verwechseln kann (龶 in 晴 wie 王), kommt von Hand dazu. Bei diesen Zeichen ist der Baustein nie eine falsche Antwort.
-- `formOnly` je Baustein: Zeichen aus `chars`/`known`, in denen er nichts zur Bedeutung beiträgt, nur die Form (田 in 鱼) oder ein Teil dessen, was den Klang angibt (门 in 们). Lernkarte, Baustein-Seite und Übung sagen dort „nur die Form“.
-- `closeMeanings`: Gruppen von Bausteinen mit ähnlicher Bedeutung (辶 „Bewegung“, 走 „gehen“, ⻊ „Fuß“); ihre Bedeutungen stehen nie zusammen zur Wahl.
+- `alsoIn` je Baustein: Zeichen aus den Stufendateien, in denen er auch steckt, ohne unter `chars`/`known` zu stehen, auch als Grundform oder in einer Form, die man dafür halten kann (口 für 囗, 目 für 日, 彳 für 亻; `LOOKS_LIKE` in `baustein-rules.ts`). Die Prüfung verlangt jedes solche Zeichen laut Zerlegungsdaten; was man nur mit dem Auge verwechseln kann (龶 in 晴 wie 王), kommt von Hand dazu. Bei diesen Zeichen ist der Baustein nie eine falsche Antwort.
+- `noMeaning` je Baustein: Zeichen aus `chars`/`known`, zu deren Bedeutung er nichts beiträgt: Er ist nur die Form (田 in 鱼) oder ein Teil dessen, was den Klang angibt (门 in 们). Steckt er in einem Teil, der selbst die Bedeutung trägt (宀 in 官, dem Gebäude in 馆), gehört das Zeichen nicht dazu. Lernkarte, Baustein-Seite und Übung sagen dort „hier ohne diese Bedeutung“.
+- `closeMeanings`: Gruppen von Bausteinen mit ähnlicher Bedeutung (辶 „Bewegung“, 走 „gehen“, ⻊ „Fuß“); ist eine davon die richtige Bedeutung, bietet die Übung keine andere der Gruppe als falsche an.
 
 ```json
 { "reviewed": { "by": "Claude", "date": "2026-12-09" },

@@ -86,9 +86,9 @@ export function writeWordOf(lessons: readonly { write?: readonly string[] }[]): 
   return out
 }
 
-/** ist der Baustein in diesem Zeichen nur die Form (oder Teil des Lautgebers), ohne Anteil an der Bedeutung? */
-export function formOnly(card: Pick<BausteinCard, 'info'> | undefined, ch: string): boolean {
-  return !!card?.info?.formOnly?.includes(ch)
+/** trägt der Baustein nichts zur Bedeutung dieses Zeichens bei (nur die Form oder Teil des Lautgebers)? */
+export function noMeaning(card: Pick<BausteinCard, 'info'> | undefined, ch: string): boolean {
+  return !!card?.info?.noMeaning?.includes(ch)
 }
 
 /** Zeile zur Stelle eines Bausteins auf seiner Seite */

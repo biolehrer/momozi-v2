@@ -5,8 +5,8 @@
   // verwechseln“ unter der Bedeutung ein Fenster damit; auf der Karte selbst ist dafür kein Platz neben dem Zeichenfeld.
   // Führt eine Einheit mit dem gerade gezeigten Zeichen einen Baustein ein (lib/zeichen/bausteine.ts), steht er mit
   // Bedeutung und den schon bekannten Zeichen, die ihn teilen, über dem Zeichenfeld; `onchar` meldet das Zeichen, damit
-  // Momo beim ersten Baustein erklären kann, was das ist. Ist der Baustein im Zeichen nur die Form (formOnly in
-  // content/bausteine.json, etwa 田 in 鱼), sagt die Zeile das, damit die Bedeutung keine falsche Eselsbrücke wird.
+  // Momo beim ersten Baustein erklären kann, was das ist. Trägt der Baustein nichts zur Bedeutung des Zeichens bei
+  // (noMeaning in content/bausteine.json, etwa 田 in 鱼), sagt die Zeile das, damit die Bedeutung keine falsche Eselsbrücke wird.
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -18,7 +18,7 @@
   import { wordKey, type Word } from '../../lib/types'
   import { course } from '../../lib/course.svelte'
   import { referenceView } from '../../lib/word-usage'
-  import { bausteinLines, formOnly } from '../../lib/zeichen/bausteine'
+  import { bausteinLines, noMeaning } from '../../lib/zeichen/bausteine'
   import BausteinGlyph from './BausteinGlyph.svelte'
   import Popup from '../Popup.svelte'
   import UsageNotes from '../UsageNotes.svelte'
@@ -95,7 +95,7 @@
     {#each bausteine as b (b.part)}
       <p class="baustein">
         <span class="part"><BausteinGlyph part={b.part} label="Baustein {b.de}" /></span>
-        <span>Baustein „{b.de}“{#if formOnly(course.data?.bausteinCards.find((c) => c.part === b.part), chars[idx])}, hier nur die Form{/if}{#if b.also.length}, auch in <span class="zh" lang="zh-Hans">{b.also.join(' ')}</span>{/if}</span>
+        <span>Baustein „{b.de}“{#if noMeaning(course.data?.bausteinCards.find((c) => c.part === b.part), chars[idx])}, hier ohne diese Bedeutung{/if}{#if b.also.length}, auch in <span class="zh" lang="zh-Hans">{b.also.join(' ')}</span>{/if}</span>
       </p>
     {/each}
   </div>

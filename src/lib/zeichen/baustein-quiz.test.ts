@@ -75,6 +75,10 @@ describe('Bausteine üben: Aufgaben', () => {
       expect((partTask(sun, all, makeRng(seed)) as Extract<BausteinTask, { kind: 'part' }>).char).toBe('晴')
     }
     expect(charTask(card('女', 'Frau', '女'), all, makeRng(1))).toBeUndefined()
+    // Grundform: 足 zu ⻊
+    const foot = card('⻊', 'Fuß', '足跑', { info: { part: '⻊', full: '足', fullPinyin: 'zu2' } })
+    for (let seed = 0; seed < 50; seed++)
+      expect((charTask(foot, [...all, foot], makeRng(seed)) as Extract<BausteinTask, { kind: 'char' }>).answer).toBe('跑')
   })
 
   it('zu wenige passende Antworten: keine Aufgabe', () => {

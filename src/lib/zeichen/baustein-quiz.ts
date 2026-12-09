@@ -5,8 +5,8 @@
 // Nur mit erreichten Bausteinen (lib/zeichen/state.svelte.ts reachedBausteine) und ihren Zeichen. Falsche Antworten sind
 // nie mehrdeutig: Ein Baustein ist keine falsche Antwort bei einem Zeichen, in dem er (oder etwas, das man dafür halten
 // kann) steckt, also weder unter seinen Zeichen noch unter alsoIn (content/bausteine.json); Bedeutungen aus einer Gruppe
-// von closeMeanings (BausteinCard.near) stehen nicht neben der richtigen. Zeichen, die selbst der Baustein sind (日, 女),
-// sind keine Aufgabe: Die Antwort stünde schon da. Schwache Bausteine kommen öfter dran.
+// von closeMeanings (BausteinCard.near) stehen nicht neben der richtigen. Zeichen, die selbst der Baustein oder seine
+// Grundform sind (日, 女, 足 zu ⻊), sind keine Aufgabe: Die Antwort stünde schon da. Schwache Bausteine kommen öfter dran.
 // Reine Rechenlogik ohne Svelte-Zustand; Zufall mit Startwert (lib/rng.ts).
 import { shuffle, type Rng } from '../rng.ts'
 import type { BausteinCard } from './bausteine.ts'
@@ -40,9 +40,9 @@ export function answerOf(t: BausteinTask): string {
   return t.kind === 'char' ? t.answer : t.part
 }
 
-/** Zeichen eines Bausteins, nach denen sich fragen lässt: ohne den Baustein selbst als Zeichen (日 zu 日) */
+/** Zeichen eines Bausteins, nach denen sich fragen lässt: ohne den Baustein selbst (日 zu 日) und seine Grundform (足 zu ⻊) */
 export function askable(card: BausteinCard): string[] {
-  return card.chars.filter((c) => c !== card.part)
+  return card.chars.filter((c) => c !== card.part && c !== card.info?.full)
 }
 
 /** Zeichen, in denen man den Baustein sieht: seine Zeichen und alsoIn */

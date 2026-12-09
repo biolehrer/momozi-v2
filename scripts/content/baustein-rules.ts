@@ -17,8 +17,9 @@
 //   - alsoIn nennt jedes Zeichen der Stufendateien, in dem der Baustein laut Zerlegung auch steckt, ohne dort unter chars
 //     oder known zu stehen, auch als Grundform oder in einer ähnlichen Form (LOOKS_LIKE). Die Übung „Bausteine üben“
 //     nimmt ihn bei diesen Zeichen nicht als falsche Antwort; darum lieber eins zu viel als eins zu wenig.
-//   - formOnly (Zeichen, in denen der Baustein nur die Form ist) nennt nur Zeichen aus chars oder known
-//   - closeMeanings: Gruppen von Bausteinen mit ähnlicher Bedeutung, die die Übung nicht nebeneinander zur Wahl stellt
+//   - noMeaning (Zeichen, deren Bedeutung der Baustein nicht trägt) nennt nur Zeichen aus chars oder known
+//   - closeMeanings: Gruppen von Bausteinen mit ähnlicher Bedeutung; die Übung bietet keine davon als falsche Bedeutung
+//     an, wenn eine andere der Gruppe die richtige ist
 import { BAUSTEIN_PLACES } from '../../src/lib/content.ts'
 import { zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkGermanText, checkPinyin, checkReviewed, type Problems, type Readings } from './rules.ts'
@@ -98,10 +99,17 @@ export const BAUSTEIN_NOTE_MAX = 160
 
 /**
  * Formen, die man in einem Zeichen für den Baustein halten kann, obwohl die Zerlegung etwas anderes sagt: 口 sieht aus wie
- * ein kleiner Rahmen 囗, und 日, 目, 田 haben ihn als Umriss; 目 ist 日 mit einem Strich mehr, 曰 ein breites 日;
- * 士 unterscheidet sich von 土 nur in der Länge der Striche. Die Grundform (full) zählt ohnehin mit.
+ * ein kleiner Rahmen 囗, und 日, 目, 田 haben ihn als Umriss; 目 und 田 sind 日 mit einem Strich mehr, 曰 ein breites 日,
+ * 㠯 (unten in 官) zwei kleine Kästen; 士 unterscheidet sich von 土 nur in der Länge der Striche; 彳 heißt „doppelter
+ * Mensch“ und beginnt wie 亻; 勺, 夂 und ⺼ sehen aus wie 夕. Die Grundform (full) zählt ohnehin mit.
  */
-export const LOOKS_LIKE: Readonly<Record<string, readonly string[]>> = { 囗: ['口', '日', '目', '田'], 日: ['目', '曰'], 土: ['士'] }
+export const LOOKS_LIKE: Readonly<Record<string, readonly string[]>> = {
+  囗: ['口', '日', '目', '田'],
+  日: ['目', '曰', '田', '㠯'],
+  土: ['士'],
+  亻: ['彳'],
+  夕: ['勺', '夂', '⺼'],
+}
 
 export interface BausteinInfoContext {
   /** Bausteine der Stufendateien und die Stufe, die sie zuerst einführt (für das Pinyin im Merksatz) */
@@ -128,7 +136,7 @@ export function checkBausteinInfo(file: string, data: unknown, ctx: BausteinInfo
   data.bausteine.forEach((b: unknown, i: number) => {
     const where = `${file} ${isObj(b) && typeof b.part === 'string' ? b.part : `#${i + 1}`}`
     if (!isObj(b)) return problems.push(`${where}: kein Eintrag`)
-    for (const k of Object.keys(b)) if (!['part', 'full', 'fullPinyin', 'place', 'note', 'alsoIn', 'formOnly'].includes(k)) problems.push(`${where}: unbekanntes Feld „${k}“`)
+    for (const k of Object.keys(b)) if (!['part', 'full', 'fullPinyin', 'place', 'note', 'alsoIn', 'noMeaning'].includes(k)) problems.push(`${where}: unbekanntes Feld „${k}“`)
     if (!oneChar(b.part)) return problems.push(`${where}: part ist genau ein Zeichen`)
     if (seen.has(b.part)) problems.push(`${where}: steht zweimal in der Datei`)
     seen.add(b.part)
@@ -160,12 +168,12 @@ export function checkBausteinInfo(file: string, data: unknown, ctx: BausteinInfo
       }
     }
     add(where, checkAlsoIn(b.part, b.alsoIn, typeof b.full === 'string' ? b.full : undefined, ctx))
-    if (b.formOnly !== undefined) {
-      if (!Array.isArray(b.formOnly) || !b.formOnly.every(oneChar)) problems.push(`${where}: formOnly ist eine Liste einzelner Zeichen`)
+    if (b.noMeaning !== undefined) {
+      if (!Array.isArray(b.noMeaning) || !b.noMeaning.every(oneChar)) problems.push(`${where}: noMeaning ist eine Liste einzelner Zeichen`)
       else {
-        if (new Set(b.formOnly).size !== b.formOnly.length) problems.push(`${where}: formOnly nennt ein Zeichen zweimal`)
+        if (new Set(b.noMeaning).size !== b.noMeaning.length) problems.push(`${where}: noMeaning nennt ein Zeichen zweimal`)
         const own = ctx.cards.get(b.part) ?? new Set<string>()
-        for (const c of b.formOnly) if (!own.has(c)) problems.push(`${where}: formOnly: „${c}“ steht nicht unter chars oder known`)
+        for (const c of b.noMeaning) if (!own.has(c)) problems.push(`${where}: noMeaning: „${c}“ steht nicht unter chars oder known`)
       }
     }
   })

@@ -119,7 +119,7 @@ describe('Angaben für den Reiter „Bausteine“', () => {
 
   it('alsoIn: vollständig (auch die Grundform zählt), nur Zeichen der Stufendateien, nicht doppelt', () => {
     expect(info([{ part: '氵' }, { part: '亻', full: '人', fullPinyin: 'ren2' }])).toEqual([
-      'i.json 亻: alsoIn fehlt: 汉 (enthalten laut Zerlegung 亻/人)',
+      'i.json 亻: alsoIn fehlt: 汉 (enthalten laut Zerlegung 亻/人/彳)',
     ])
     expect(info([{ part: '氵', alsoIn: ['游', '好', '你'] }, { part: '亻', alsoIn: ['汉'] }])).toEqual([
       'i.json 氵: alsoIn: „游“ steht schon unter chars oder known',
@@ -127,12 +127,12 @@ describe('Angaben für den Reiter „Bausteine“', () => {
     ])
   })
 
-  it('formOnly: nur Zeichen des Bausteins', () => {
-    expect(info([{ part: '氵', formOnly: ['汉'] }, { part: '亻', alsoIn: ['汉'], formOnly: ['们', '们'] }])).toEqual([
-      'i.json 亻: formOnly nennt ein Zeichen zweimal',
+  it('noMeaning: nur Zeichen des Bausteins', () => {
+    expect(info([{ part: '氵', noMeaning: ['汉'] }, { part: '亻', alsoIn: ['汉'], noMeaning: ['们', '们'] }])).toEqual([
+      'i.json 亻: noMeaning nennt ein Zeichen zweimal',
     ])
-    expect(info([{ part: '氵', formOnly: ['你'] }, { part: '亻', alsoIn: ['汉'] }])).toEqual([
-      'i.json 氵: formOnly: „你“ steht nicht unter chars oder known',
+    expect(info([{ part: '氵', noMeaning: ['你'] }, { part: '亻', alsoIn: ['汉'] }])).toEqual([
+      'i.json 氵: noMeaning: „你“ steht nicht unter chars oder known',
     ])
   })
 
