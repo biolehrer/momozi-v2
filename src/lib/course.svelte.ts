@@ -21,6 +21,7 @@ import {
   practiceByGrammar,
   type ConversationFile,
   type BausteinFile,
+  type BausteinInfoFile,
   type ExamFile,
   type ExtraWordsFile,
   type GrammarFile,
@@ -46,7 +47,7 @@ import {
 } from './content'
 import { sentenceAudioUrl } from './audio/audio.svelte'
 import { loadWordList } from './data'
-import { bausteinIndex, type BausteinIndex } from './zeichen/bausteine'
+import { bausteinCards, bausteinIndex, type BausteinCard, type BausteinIndex } from './zeichen/bausteine'
 import { recapsOf, unitCounts, type UnitCount } from './recap'
 // Kreis mit state.svelte.ts (lädt den Kurs): `app` wird erst in den Gettern unten gelesen, nach dem Laden aller Module
 import { app } from './state.svelte'
@@ -100,6 +101,8 @@ export interface Course extends CourseIndex {
   unitCounts: ReadonlyMap<string, UnitCount>
   /** Bausteine je Zeichen, das sie einführt (nur geprüfte) */
   bausteine: BausteinIndex
+  /** alle geprüften Bausteine in Pfad-Reihenfolge, mit ihren Angaben aus content/bausteine.json (Reiter „Bausteine“) */
+  bausteinCards: readonly BausteinCard[]
 }
 
 let data = $state.raw<Course | null>(null)
@@ -265,6 +268,7 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
     recaps: recapsOf(recapFiles),
     unitCounts: unitCounts(lessonFiles),
     bausteine: bausteinIndex(bausteinFiles),
+    bausteinCards: bausteinCards(bausteinFiles, await content<BausteinInfoFile>('/content/bausteine.json')),
     words,
     sentences,
     grammar,

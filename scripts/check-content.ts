@@ -8,7 +8,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { buildPath, type LessonFile, type Sentence } from '../src/lib/content.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
+import { DERIVED_STROKES } from '../src/lib/zeichen/derived-strokes.ts'
 import { checkAussprache } from './content/aussprache-rules.ts'
+import { checkBausteinInfo } from './content/baustein-rules.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
@@ -111,6 +113,9 @@ const EXTRA = 'content/extra-words.json'
 /** Ausnahmen von der Grenze für Zusatzwörter je Lektion (nur mit Freigabe des Nutzers) */
 const EXTRA_EXCEPTIONS = 'scripts/content/extra-exceptions.json'
 
+/** Strichdaten (hanzi-writer-data): für „Zeichen üben“ und die gezeichneten Bausteine */
+const STROKE_DIR = path.join(ROOT, 'node_modules/hanzi-writer-data')
+
 /** Zerlegung der Zeichen in Bausteine (Make Me a Hanzi, neu laden mit `npm run import-zerlegung`) */
 const zerlegung = () => new Zerlegung(readJson<{ chars: Record<string, string> }>('scripts/content/data/zerlegung.json').chars)
 
@@ -133,6 +138,29 @@ section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
   if (!levels.size && !extra) return { summary: 'noch keine Lerninhalte', problems: [] }
   return checkCourse({ levels: [...levels.values()], extra, extraExceptions, hsk, readings, exceptions, today, zerlegung: zerlegung() })
 })
+
+// Reiter „Bausteine“ unter „Zeichen üben“: Grundform, Stelle und Merksatz je Baustein, für alle Stufen (Typen:
+// BausteinInfoFile in src/lib/content.ts, Regeln: checkBausteinInfo in scripts/content/baustein-rules.ts)
+const BAUSTEIN_INFO = 'content/bausteine.json'
+if (files.includes(BAUSTEIN_INFO))
+  section('Bausteine (Reiter unter „Zeichen üben“)', () => {
+    const parts = new Map<string, number>()
+    for (const f of files.filter((f) => /^content\/hsk\d+\/bausteine\.json$/.test(f))) {
+      const level = Number(f.match(/hsk(\d+)/)![1])
+      for (const b of readJson<{ bausteine?: { part?: string }[] }>(f).bausteine ?? [])
+        if (typeof b.part === 'string' && !(parts.get(b.part)! <= level)) parts.set(b.part, level)
+    }
+    const words = courseWords()
+    const sentences = files
+      .filter((x) => /^content\/hsk\d+\/sentences\.json$/.test(x))
+      .flatMap((x) => readJson<{ sentences?: Sentence[] }>(x).sentences ?? [])
+    const extra = files.includes(EXTRA) ? (readJson<{ words?: Word[] }>(EXTRA).words ?? []) : []
+    const extraKeys = new Set(extra.map((w) => wordKey(w)))
+    const readerFor = (level: number) => zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences)
+    const hasStrokes = (c: string) => fs.existsSync(path.join(STROKE_DIR, `${DERIVED_STROKES[c] ?? c}.json`))
+    const r = checkBausteinInfo(BAUSTEIN_INFO, readJson(BAUSTEIN_INFO), { parts, readings, exceptions, readerFor, hasStrokes, today })
+    return { summary: `${r.count} Bausteine`, problems: r.problems }
+  })
 
 // Wortstellung beim Satzbau (Regeln: scripts/content/order-rules.ts): Wo Zeitangabe und Subjekt die Plätze tauschen
 // können, stehen beide Stellungen unter `alt`, oder order-exceptions.json begründet, warum nicht
@@ -249,7 +277,6 @@ if (files.includes(SOUND_TEMPLATES))
 
 // Strichdaten für „Zeichen üben“ (Regeln: scripts/content/stroke-rules.ts): für jedes Zeichen in `write` der Lektionen;
 // fehlende bei den übrigen Wörtern der Listen nur als Hinweis
-const STROKE_DIR = path.join(ROOT, 'node_modules/hanzi-writer-data')
 section('Strichdaten (Zeichen üben)', () => {
   if (!fs.existsSync(STROKE_DIR)) return { summary: '', problems: ['Paket hanzi-writer-data fehlt (npm install)'] }
   const write: { where: string; keys: string[] }[] = []
@@ -316,6 +343,7 @@ section('Abdeckung', () => ({
     /^content\/pinyin\.json$/,
     /^content\/aussprache\.json$/,
     /^content\/momo\.json$/,
+    /^content\/bausteine\.json$/,
     /^public\/data\/speech\/silben\.json$/,
   ]),
 }))

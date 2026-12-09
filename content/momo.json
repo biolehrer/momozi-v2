@@ -203,6 +203,17 @@
       ]
     },
     {
+      "id": "bausteine",
+      "where": "Erstes Öffnen des Reiters „Bausteine“ unter „Zeichen üben“ (ab HSK 2), sobald die Kacheln stehen. Nichts bleibt scharf.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Bausteine nachschlagen",
+          "text": "Hier stehen alle Bausteine bis zu der Rolle, in der du gerade bist. Wörterbücher nennen viele davon Radikale und ordnen die Zeichen nach ihnen. Tippe einen an: Du siehst, wo er im Zeichen steht, wie man ihn schreibt und in welchen Zeichen er steckt."
+        }
+      ]
+    },
+    {
       "id": "bewerten",
       "where": "Erste Abfrage einer Runde unter „Zeichen üben“ (nicht im Zeichen-Knoten des Lernpfads), sobald die Karte steht. Zwei Seiten, nichts bleibt scharf.",
       "pose": "erklaert",

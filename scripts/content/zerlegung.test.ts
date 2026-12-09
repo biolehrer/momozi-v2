@@ -17,4 +17,10 @@ describe('Zerlegung', () => {
     expect(z.contains('门', '门')).toBe(true)
     expect(z.contains('你', '女')).toBe(false)
   })
+
+  it('berichtigt Fehler der Daten: 舞 hat kein 灬, aber 夕', () => {
+    const fixed = new Zerlegung({ 舞: '⿱無舛', 無: '⿱？灬', 舛: '⿰夕？' })
+    expect(fixed.contains('舞', '灬')).toBe(false)
+    expect(fixed.contains('舞', '夕')).toBe(true)
+  })
 })

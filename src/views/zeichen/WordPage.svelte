@@ -2,7 +2,7 @@
   // Ein Wort (#/zeichen/wort?k=…), aus der Wortseite von Momozì: Strichfolge ansehen und abspielen, selbst zeichnen (nur
   // Übung, bewertet nichts), Aussprache, Bedeutungen, zu einem eigenen Deck hinzufügen, markieren oder ausblenden und der
   // Lernstand je Abfrageart. Geöffnet aus der Wortsuche (dann mit ?ziel=Deck), aus „Wörter hinzufügen“ eines Decks
-  // (?deck=…&from=auswahl) oder aus einem Deck (?deck=…). Wörter aus dem Wörterbuch bringen sich selbst mit (?w=…).
+  // (?deck=…&from=auswahl), aus einem Deck (?deck=…) oder von der Seite eines Bausteins (?baustein=…). Wörter aus dem Wörterbuch bringen sich selbst mit (?w=…).
   // Unter „Gebrauch“ steht, wie man das Wort sagt, und „Nicht verwechseln“ mit Wörtern gleicher deutscher Bedeutung.
   import { onMount } from 'svelte'
   import Hanzi from '../../components/Hanzi.svelte'
@@ -31,11 +31,15 @@
   const fromSelection = route.query.get('from') === 'auswahl'
   /** aus einem eigenen Deck geöffnet: Entfernen statt Hinzufügen */
   const ownDeck = fromSelection ? undefined : zeichen.decks.find((d) => d.id === deckId)
+  /** aus der Seite eines Bausteins geöffnet (?baustein=…) */
+  const fromBaustein = route.query.get('baustein')
   const backTo = fromSelection
     ? `/zeichen/auswahl?deck=${encodeURIComponent(deckId)}`
     : deckId
       ? `/zeichen/deck?id=${encodeURIComponent(deckId)}`
-      : '/zeichen/woerter'
+      : fromBaustein
+        ? `/zeichen/baustein?p=${encodeURIComponent(fromBaustein)}`
+        : '/zeichen/woerter'
 
   /** Ziel-Deck für „Zu … hinzufügen“ */
   let target = $state(

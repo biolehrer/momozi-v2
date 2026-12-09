@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { checkBausteine, type BausteinContext } from './baustein-rules'
+import { checkBausteinInfo, checkBausteine, type BausteinContext, type BausteinInfoContext } from './baustein-rules'
+import { zhReader } from '../../src/lib/zh-text'
 import { writePartSplit } from './exam-rules'
 import { Zerlegung } from './zerlegung'
 
@@ -78,5 +79,55 @@ describe('Schreiben 1: Zeichen aus gezeigtem und fehlendem Baustein', () => {
     expect(writePartSplit('你', '尔', '女', 'left', split)).toMatch(/laut Zerlegung ⿰亻尔/)
     expect(writePartSplit('近', '斤', '辶', 'left', split)).toMatch(/⿺/)
     expect(writePartSplit('好', '子', '女', 'left', split)).toBe('zu „好“ gibt es keine Zerlegung')
+  })
+})
+
+describe('Angaben für den Reiter „Bausteine“', () => {
+  const readings = new Map([
+    ['水', new Set(['shui3'])],
+    ['人', new Set(['ren2'])],
+    ['游', new Set(['you2'])],
+  ])
+  const reader = zhReader(new Map([['水|shui3', { s: '水', n: 'shui3', m: 'Wasser' }]]), () => true, [])
+  const infoCtx: BausteinInfoContext = {
+    parts: new Map([
+      ['氵', 2],
+      ['亻', 2],
+    ]),
+    readings,
+    readerFor: () => reader,
+    hasStrokes: (c) => c !== '⻊',
+    today: '2026-12-09',
+  }
+  const info = (bausteine: unknown[]) => checkBausteinInfo('i.json', { bausteine, reviewed }, infoCtx).problems
+
+  it('lässt gültige Angaben durch', () => {
+    expect(
+      info([
+        { part: '氵', full: '水', fullPinyin: 'shui3', place: 'links', note: 'So sieht 水 „Wasser“ links aus. 游 (yóu) hat ihn.' },
+        { part: '亻', full: '人', fullPinyin: 'ren2' },
+      ]),
+    ).toEqual([])
+  })
+
+  it('findet fehlende, fremde und doppelte Bausteine, falsches Pinyin, unbekannte Stelle, Strichdaten', () => {
+    const r = info([
+      { part: '氵', full: '水', fullPinyin: 'shui4', place: 'rechts' },
+      { part: '氵' },
+      { part: '⻊', full: '足' },
+    ])
+    expect(r).toContain('i.json 氵: steht zweimal in der Datei')
+    expect(r).toContain('i.json 氵: place ist eins von links, oben, unten, links unten, links oben, außen')
+    expect(r.some((p) => p.startsWith('i.json 氵 full:'))).toBe(true)
+    expect(r).toContain('i.json ⻊: kein Baustein einer Stufe (content/hskN/bausteine.json)')
+    expect(r).toContain('i.json ⻊: keine Strichdaten, die App kann ihn nicht zeichnen')
+    expect(r).toContain('i.json ⻊: full und fullPinyin nur zusammen')
+    expect(r).toContain('i.json: Eintrag für den Baustein 亻 fehlt')
+  })
+
+  it('Merksatz: kurz und jede chinesische Stelle mit eindeutigem, passendem Pinyin', () => {
+    expect(info([{ part: '氵', note: 'Wie in 游.' }, { part: '亻' }])[0]).toMatch(/kein eindeutiges Pinyin für „游“/)
+    expect(info([{ part: '氵', note: 'Wie in 游 (yòu).' }, { part: '亻' }]).length).toBe(1)
+    expect(info([{ part: '氵', note: 'x'.repeat(161) }, { part: '亻' }])).toEqual(['i.json 氵: note hat mehr als 160 Zeichen'])
   })
 })

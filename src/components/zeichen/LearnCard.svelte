@@ -18,6 +18,7 @@
   import { course } from '../../lib/course.svelte'
   import { referenceView } from '../../lib/word-usage'
   import { bausteinLines } from '../../lib/zeichen/bausteine'
+  import BausteinGlyph from './BausteinGlyph.svelte'
   import Popup from '../Popup.svelte'
   import UsageNotes from '../UsageNotes.svelte'
 
@@ -92,7 +93,7 @@
     {/if}
     {#each bausteine as b (b.part)}
       <p class="baustein">
-        <span class="part zh" lang="zh-Hans">{b.part}</span>
+        <span class="part"><BausteinGlyph part={b.part} label="Baustein {b.de}" /></span>
         <span>Baustein „{b.de}“{#if b.also.length}, auch in <span class="zh" lang="zh-Hans">{b.also.join(' ')}</span>{/if}</span>
       </p>
     {/each}
@@ -141,7 +142,7 @@
     border-radius: 999px;
     cursor: pointer;
   }
-  /* Baustein: klein unter dem Wort, der Teil selbst als Zeichen im Kästchen */
+  /* Baustein: klein unter dem Wort, der Teil selbst gezeichnet im Kästchen (BausteinGlyph: auch ⻊ ohne Kästchen-Ersatz) */
   .baustein {
     margin: 0;
     display: inline-flex;

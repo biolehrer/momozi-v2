@@ -18,6 +18,7 @@ import { loadWordList } from '../data'
 import { doneLessons, progress } from '../progress.svelte'
 import { app } from '../state.svelte'
 import { wordKey, type Word } from '../types'
+import { reachedUnits, type BausteinCard } from './bausteine'
 import { flaggedWords, loadMarks } from './marks.svelte'
 import { uniteWords } from './plan'
 import { DEFAULT_ZEICHEN, FLAGGED, LESSONS, lessonDeckKeys, practiceDeckIds, readSettings } from './settings'
@@ -162,6 +163,19 @@ export function lessonWords(): Word[] {
   const data = course.data
   if (!data) return []
   return lessonDeckKeys(data.path, doneLessons(), data.names ?? new Set()).flatMap((k) => data.words.get(k) ?? [])
+}
+
+/**
+ * Bausteine bis zur erreichten Einheit (Reiter „Bausteine“, lib/zeichen/bausteine.ts); mit „Alles freischalten“ alle.
+ * Leer, solange man HSK 2 nicht erreicht hat: Dann gibt es den Reiter nicht.
+ */
+export function reachedBausteine(): BausteinCard[] {
+  void progress.lessons
+  const data = course.data
+  if (!data) return []
+  if (app.settings.unlockAll) return [...data.bausteinCards]
+  const reached = reachedUnits(data.steps, doneLessons(), progress.jump)
+  return data.bausteinCards.filter((c) => reached.has(c.unit))
 }
 
 /**

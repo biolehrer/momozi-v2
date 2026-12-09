@@ -3,12 +3,22 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { VitePWA } from 'vite-plugin-pwa'
 import fs from 'node:fs'
 import path from 'node:path'
+import { DERIVED_STROKES, radicalStrokes } from './src/lib/zeichen/derived-strokes'
 
 const STROKE_DIR = path.resolve('node_modules/hanzi-writer-data')
 
 /** Dateiname einer Strichdaten-Datei: Unicode-Codepunkt in Hex, z. B. 我 -> 6211.json (wie in src/lib/zeichen/strokes.ts) */
 function strokeFileName(ch: string): string {
   return ch.codePointAt(0)!.toString(16) + '.json'
+}
+
+/** Strichdaten eines Zeichens als Text; Bausteine ohne eigene Daten (⻊) aus dem Radikal eines Zeichens */
+function strokeJson(ch: string): string | null {
+  const from = DERIVED_STROKES[ch]
+  const file = path.join(STROKE_DIR, `${from ?? ch}.json`)
+  if (!fs.existsSync(file)) return null
+  const text = fs.readFileSync(file, 'utf8')
+  return from ? JSON.stringify(radicalStrokes(JSON.parse(text))) : text
 }
 
 /**
@@ -23,14 +33,13 @@ function strokes(): Plugin {
       server.middlewares.use((req, res, next) => {
         const m = req.url?.match(/\/strokes\/([0-9a-f]+)\.json(?:\?.*)?$/)
         if (!m) return next()
-        const ch = String.fromCodePoint(parseInt(m[1], 16))
-        const file = path.join(STROKE_DIR, `${ch}.json`)
-        if (!fs.existsSync(file)) {
+        const json = strokeJson(String.fromCodePoint(parseInt(m[1], 16)))
+        if (json === null) {
           res.statusCode = 404
           return res.end()
         }
         res.setHeader('Content-Type', 'application/json')
-        fs.createReadStream(file).pipe(res)
+        res.end(json)
       })
     },
     writeBundle(options) {
@@ -42,6 +51,12 @@ function strokes(): Plugin {
         const ch = f.slice(0, -5)
         if ([...ch].length !== 1) continue
         fs.copyFileSync(path.join(STROKE_DIR, f), path.join(out, strokeFileName(ch)))
+        count++
+      }
+      for (const ch of Object.keys(DERIVED_STROKES)) {
+        const json = strokeJson(ch)
+        if (json === null) throw new Error(`Strichdaten für ${ch} fehlen`)
+        fs.writeFileSync(path.join(out, strokeFileName(ch)), json)
         count++
       }
       fs.copyFileSync(path.join(STROKE_DIR, 'ARPHICPL.TXT'), path.join(out, 'ARPHICPL.TXT'))

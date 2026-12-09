@@ -31,6 +31,8 @@
 //   baustein      erstes Kennenlernen eines Zeichens mit Baustein (ab HSK 2, lib/zeichen/bausteine.ts), unter „Zeichen
 //                 üben“ oder im Zeichen-Knoten: was ein Baustein ist; die Zeile mit dem Baustein bleibt scharf
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut, Decks, Lupe
+//   bausteine     erstes Öffnen des Reiters „Bausteine“ unter „Zeichen üben“ (ab HSK 2): was dort steht, dass
+//                 Wörterbücher viele davon Radikale nennen
 //   bewerten      erste Abfrage einer Runde unter „Zeichen üben“ (zwei Seiten, nicht im Zeichen-Knoten): was die vier
 //                 Tasten Nochmal, Schwer, Gut, Leicht bewirken, was die Zeile darunter sagt, was die App selbst
 //                 bewertet (Töne, falsches Schreiben), dass von einem Wort am Tag meist nur Schreiben und eine weitere
@@ -40,7 +42,7 @@
 //   pinyinpfad    erstes Öffnen von „Pinyin üben“ (Reiter „Lernen“): was die Etappen bringen, Tabelle zum Anhören
 //   toenepfad     erstes Öffnen von „Töne“ (Reiter „Lernen“): Ton ändert die Bedeutung, Etappen, gezielte Runde bei
 //                 Verwechslungen
-// Bei den Hinweisen unter „Zeichen üben“ (schreiben, zeichen, zeichenueben, bewerten, woerterbuch; außer baustein) und auf den Pfaden
+// Bei den Hinweisen unter „Zeichen üben“ (schreiben, zeichen, zeichenueben, bausteine, bewerten, woerterbuch; außer baustein) und auf den Pfaden
 // von Pinyin und Tönen (pinyinpfad, toenepfad) bleibt nichts scharf, der ganze Hintergrund ist unscharf.
 // Jeder Hinweis kommt bei seinem ersten Anlass, in einer Lektionsrunde also auch mehrere (Lesson.svelte), aber nie zwei
 // auf einmal und nie mitten in eine Antwort: Er kommt, wenn eine Übung erscheint. Früher kam in einer Runde höchstens
@@ -76,6 +78,7 @@ export const MOMO_HINTS = [
   'zeichen',
   'baustein',
   'zeichenueben',
+  'bausteine',
   'bewerten',
   'woerterbuch',
   'pinyinpfad',
