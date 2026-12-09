@@ -30,7 +30,8 @@
   const chars = $derived([...word.s])
   const also = $derived(alsoMeanings(word))
   const tones = $derived(tonesOf(word.n))
-  const syls = $derived(markedSyllables(word.n))
+  /** Silben wie gesprochen (你好: ní hǎo), wie überall in der App */
+  const syls = $derived(markedSyllables(wordSyllables(word.s, word.n).map((x) => x.syl).join(' ')))
   const toneColors = $derived(!!app.settings.toneColors)
   /**
    * Hauptlesung und weitere richtige Lesungen (wahlweise neutral, Grundform von 一/不) mit gleicher Silbenzahl, dazu das

@@ -48,12 +48,18 @@ export interface ShiftedSyllable {
   base?: string
 }
 
-/** Gesprochene Silbe und Grundform zusammenführen: `base` nur, wenn sich der Ton unterscheidet */
-export function shifted(ch: string, citation: string, said: string): ShiftedSyllable {
+/**
+ * Gesprochene Silbe und Grundform zusammenführen: `base` nur, wenn sich der Ton unterscheidet. `alts`: die Silbe an
+ * derselben Stelle in weiteren Lesungen des Wortes (Word.a); ist eine davon leicht und wird die Silbe leicht gesprochen
+ * (前面 qiánmian neben qiánmiàn), ist das keine Änderung, sondern eine Lesung des Wortes.
+ */
+export function shifted(ch: string, citation: string, said: string, alts: readonly string[] = []): ShiftedSyllable {
   if (!citation || isErhua(citation)) return { syl: citation }
   const base = baseSyllable(ch, citation)
   const syl = withTone(citation, toneOf(said))
-  return toneOf(said) === toneOf(base) ? { syl } : { syl, base }
+  if (toneOf(said) === toneOf(base)) return { syl }
+  if (toneOf(said) === 5 && alts.some((a) => a && toneOf(a) === 5)) return { syl }
+  return { syl, base }
 }
 
 /**
@@ -61,6 +67,7 @@ export function shifted(ch: string, citation: string, said: string): ShiftedSyll
  * Wort. "你好", "ni3 hao3" → ní (Grundform nǐ), hǎo.
  */
 export function wordSyllables(hanzi: string, numeric: string): ShiftedSyllable[] {
+  // allein gesprochen gilt die Hauptlesung; weitere Lesungen braucht es hier nicht
   const chars = [...hanzi]
   const syls = splitNumeric(numeric)
   const said = thirdToneSandhi(syls)
@@ -90,11 +97,11 @@ export function shiftReason(ch: string, base: string, syl: string): string {
   const s = toneOf(syl)
   switch (shiftKind(ch, base, syl)) {
     case 'third':
-      return 'Vor einem 3. Ton klingt der 3. Ton wie ein 2.'
+      return 'Vor einem weiteren 3. Ton klingt ein 3. Ton wie ein 2.'
     case 'bu':
       return 'Vor einem 4. Ton wird 不 zum 2. Ton.'
     case 'yi':
-      return s === 2 ? 'Vor einem 4. Ton wird 一 zum 2. Ton.' : 'Vor dem 1., 2. und 3. Ton wird 一 zum 4. Ton.'
+      return s === 2 ? 'Vor einem 4. Ton (auch vor 个) wird 一 zum 2. Ton.' : 'Vor dem 1., 2. und 3. Ton wird 一 zum 4. Ton.'
     case 'light':
       return 'Hier leicht gesprochen, ohne eigenen Ton.'
     default:

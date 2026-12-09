@@ -126,7 +126,7 @@
 <div class="sheet" role="dialog" aria-modal="true" aria-label="Selbst zeichnen">
   <header class="head">
     <div class="info">
-      <div class="pinyin"><Pinyin tip s={word.s} n={word.n} /></div>
+      <div class="pinyin"><Pinyin s={word.s} n={word.n} /></div>
       <div class="muted small meaning">{meaning}</div>
     </div>
     <button class="icon-btn" bind:this={closeBtn} onclick={onclose} aria-label="Schließen" title="Schließen (Esc)">

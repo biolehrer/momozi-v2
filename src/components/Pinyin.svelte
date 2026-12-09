@@ -31,7 +31,7 @@
 {#if tip && lines.length}<button
     type="button"
     class="py-tip"
-    aria-label="Grundform zeigen"
+    title="Grundform zeigen"
     onclick={(e) => showToneTip(e.currentTarget, lines)}>{@render text()}</button
   >{:else}{@render text()}{/if}
 

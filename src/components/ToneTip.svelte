@@ -25,7 +25,7 @@
 </script>
 
 {#if toneTip.lines.length}
-  <div class="tip fade-in" class:below={toneTip.below} style:left="{toneTip.x}px" style:top="{toneTip.y}px" role="status">
+  <div class="tip" class:below={toneTip.below} style:left="{toneTip.x}px" style:top="{toneTip.y}px" role="status">
     {#each toneTip.lines as l, i (i)}
       <div class="line">
         <span class="zh" lang="zh-Hans">{l.ch}</span>
@@ -53,6 +53,17 @@
   }
   .tip.below {
     transform: translate(-50%, 0);
+  }
+  /* nur einblenden: .fade-in bewegt per transform und verschöbe das Fenster */
+  @media (prefers-reduced-motion: no-preference) {
+    .tip {
+      animation: tip-in 0.15s ease-out;
+    }
+  }
+  @keyframes tip-in {
+    from {
+      opacity: 0;
+    }
   }
   .line {
     display: flex;

@@ -63,7 +63,7 @@ describe('shiftKind und shiftReason', () => {
   })
   it('Gründe', () => {
     expect(shiftReason('你', 'ni3', 'ni2')).toMatch(/3\. Ton/)
-    expect(shiftReason('一', 'yi1', 'yi2')).toMatch(/4\. Ton wird 一 zum 2/)
+    expect(shiftReason('一', 'yi1', 'yi2')).toMatch(/4\. Ton \(auch vor 个\) wird 一 zum 2/)
     expect(shiftReason('一', 'yi1', 'yi4')).toMatch(/zum 4\. Ton/)
   })
 })

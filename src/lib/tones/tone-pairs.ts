@@ -256,7 +256,7 @@ export function pairNotes(key: string, word: Pick<Word, 's'>, answer: PairTones,
   const chars = [...word.s]
   if (isThirdToneSandhi(key)) {
     const written = syl.map(numSyllableToMarked).join(' ')
-    notes.push(`Zwei 3. Töne hintereinander: Der erste klingt wie ein 2. Ton. Geschrieben wird ${written}.`)
+    notes.push(`Zwei 3. Töne hintereinander: Der erste klingt wie ein 2. Ton. Im Wörterbuch steht ${written}.`)
   }
   if (chars[0] === '一' && answer[0] === 2) notes.push('Vor einem 4. Ton wird 一 zu yí.')
   if (chars[0] === '一' && answer[0] === 4) notes.push('Vor dem 1., 2. und 3. Ton wird 一 zu yì.')

@@ -30,7 +30,7 @@
             role="button"
             tabindex="0"
             onclick={(e) => showToneTip(e.currentTarget, lines)}
-            onkeydown={(e) => e.key === 'Enter' && showToneTip(e.currentTarget, lines)}>{@render chars()}</span
+            onkeydown={(e) => (e.key === 'Enter' || e.key === ' ') && showToneTip(e.currentTarget, lines)}>{@render chars()}</span
           >{:else}<span class="w">{@render chars()}</span>{/if}{/each}{:else}{p.text}{/if}</span
     >{/if}{/each}
 

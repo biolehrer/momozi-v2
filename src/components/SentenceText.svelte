@@ -21,12 +21,12 @@
   // zwischen Gruppen (wrapGroups): Satzzeichen beginnen keine Zeile.
   import { onDestroy } from 'svelte'
   import type { Sentence } from '../lib/content'
-  import type { SentencePart } from '../lib/sentence'
   import { course } from '../lib/course.svelte'
   import { audio, hasWordAudio, playKey } from '../lib/audio/audio.svelte'
   import { tapSounds } from '../lib/audio/hearing.svelte'
   import { Peek } from '../lib/peek.svelte'
   import { numSyllableToMarked } from '../lib/pinyin/pinyin'
+  import { wordSyllables } from '../lib/pinyin/tone-shift'
   import { showToneTip, tipLines } from '../lib/pinyin/tone-tip.svelte'
   import { showsPinyin, type PinyinShow } from '../lib/pinyin/pinyin-mode'
   import { sentenceParts, wrapGroups } from '../lib/sentence'
@@ -74,16 +74,18 @@
 
   // Aufnahmen laden im Hintergrund: neu zeichnen, sobald der Index da ist
   const hasAudio = (key: string) => audio.ready && hasWordAudio(key) && tapSounds()
-  const shifts = (chars: SentencePart & { kind: 'word' }) => tipLines(chars.chars)
   const canTap = (key: string, shifted: boolean) => !!ontap || (tappable && (hasAudio(key) || !showsPinyin(pinyin, key) || shifted))
   /** Tipp genau auf eine hervorgehobene Silbe: zeigt nur die Grundform, auch wo Antippen sonst etwas anderes tut
    *  (Geschichte: Worthilfe) */
   const onShift = (e: MouseEvent) => !!(e.target as Element).closest?.('.py.shift')
   function tap(e: MouseEvent, index: number, key: string, lines: ReturnType<typeof tipLines>) {
+    // die Grundform erst, wenn das Pinyin schon dasteht (sonst deckt das erste Antippen es nur auf)
+    const visible = showsPinyin(pinyin, key) || reveal || revealed.includes(index) || peek.has(String(index))
     if (!ontap && !showsPinyin(pinyin, key)) peek.show(String(index))
     if (!ontap && hasAudio(key)) playKey(key)
-    const at = (e.currentTarget as Element).querySelector('.py.shift') ?? (e.currentTarget as Element)
-    showToneTip(at, lines)
+    if (!visible) return
+    const py = (e.currentTarget as Element).querySelector('.py.shift')
+    showToneTip(py && py.getBoundingClientRect().width ? py : (e.currentTarget as Element), lines)
   }
 </script>
 
@@ -106,7 +108,7 @@
       </span>
     {:else}
       {@const chars =
-        p.index === gap && fillWord ? [...fillWord.s].map((ch, j) => ({ ch, syl: fillWord.n.split(' ')[j] ?? '' })) : p.chars}
+        p.index === gap && fillWord ? wordSyllables(fillWord.s, fillWord.n).map((x, j) => ({ ch: [...fillWord.s][j] ?? '', ...x })) : p.chars}
       {@const key = keyAt(p.index, p.key)}
       {@const own = showsPinyin(pinyin, key)}
       {@const peeked = !own && (reveal || revealed.includes(p.index) || peek.has(String(p.index)))}
@@ -121,7 +123,7 @@
         !own && !peeked && 'no-py',
         peeked && 'peek',
       ]}
-      {@const lines = p.index === gap ? [] : shifts(p)}
+      {@const lines = tipLines(chars)}
       {#if canTap(key, lines.length > 0)}
         <button class={cls} onclick={(e) => (ontap && !onShift(e) ? ontap(p.index, key) : tap(e, p.index, key, lines))}>{@render charsOf(chars, colored, hole?.word === p.index ? hole.char : -1)}</button>
       {:else}

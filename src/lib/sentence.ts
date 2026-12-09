@@ -118,9 +118,10 @@ export function sentenceParts(
     const citation = splitNumeric(word?.n ?? key.split('|')[1] ?? '')
     const said = spoken[index]?.length === citation.length ? spoken[index] : undefined
     const alone = said ?? thirdToneSandhi(citation)
+    const alts = (word?.a ?? []).map(splitNumeric).filter((a) => a.length === citation.length)
     const wordChars = hanzi.map((ch, i) => {
       const c = chars[pos + i] ?? ch
-      return citation[i] ? { ch: c, ...shifted(c, citation[i], alone[i]) } : { ch: c, syl: '' }
+      return citation[i] ? { ch: c, ...shifted(c, citation[i], alone[i], alts.map((a) => a[i])) } : { ch: c, syl: '' }
     })
     pos += hanzi.length
     parts.push({ kind: 'word', key, index, word, chars: wordChars })

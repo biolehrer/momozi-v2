@@ -81,6 +81,14 @@ describe('sentenceParts', () => {
     const parts = sentenceParts({ zh: '早上', words: ['早上|zao3 shang5'], spoken: 'zao3 shang5' }, lookup)
     expect(parts[0].kind === 'word' && parts[0].chars.map((c) => c.base)).toEqual([undefined, undefined])
   })
+  it('leichte Lesung aus Word.a (前面 qiánmian) ist keine Änderung', () => {
+    const qm = (k: string) => (k === '前面|qian2 mian4' ? { s: '前面', n: 'qian2 mian4', m: 'vorn', a: ['qian2 mian5'] } : undefined)
+    const parts = sentenceParts({ zh: '前面', words: ['前面|qian2 mian4'], spoken: 'qian2 mian5' }, qm)
+    expect(parts[0].kind === 'word' && parts[0].chars.map((c) => [c.syl, c.base])).toEqual([
+      ['qian2', undefined],
+      ['mian5', undefined],
+    ])
+  })
   it('不 aus der Wortliste (不客气 bu2): Grundform bù', () => {
     const parts = sentenceParts({ zh: '不客气', words: ['不客气|bu2 ke4 qi5'], spoken: 'bu2 ke4 qi5' }, lookup)
     expect(parts[0].kind === 'word' && parts[0].chars.map((c) => [c.syl, c.base])).toEqual([
