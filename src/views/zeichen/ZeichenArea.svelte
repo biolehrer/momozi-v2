@@ -6,7 +6,7 @@
 <script lang="ts">
   // Bereich „Zeichen üben“ (Kachel unter „Üben“), aus Momozì übernommen: Zeichen mit Strichfolge schreiben, Pinyin, Töne
   // und Bedeutung abfragen (FSRS), eigene Decks. Oben zwei Reiter (Schreiben · Decks) und die Lupe für die Wortsuche
-  // (ZeichenNav.svelte), unten bleibt die Tab-Leiste. Übungsrunde und freies Zeichnen laufen im Vollbild wie eine Lektion.
+  // (ZeichenNav.svelte), ab HSK 2 dazu Bausteine; unten bleibt die Tab-Leiste. Übungsrunde und freies Zeichnen laufen im Vollbild wie eine Lektion.
   //   #/zeichen                Schreiben: Lektionen oder Meine Decks, Lernstand, Üben starten, frei zeichnen
   //   #/zeichen/woerter        Suche (Lupe): geprüfte Wörter, auf Wunsch das Wörterbuch, Auswahl, Vokabelliste einfügen
   //   #/zeichen/decks          Decks: aus den Lektionen, markiert, eigene, HSK 1–6
@@ -18,13 +18,17 @@
   //   #/zeichen/pfad?id=…      Zeichen-Knoten im Lernpfad (Zeichen schreiben, dieselbe Übungsrunde)
   //   #/zeichen/frei           frei zeichnen
   // Der Bereich lädt seinen Zustand erst beim ersten Öffnen (initZeichen), damit der Start der App nicht wartet. Er übt
-  // im Akzentrot der App, wie alles unter „Üben“, das zu keiner Einheit gehört. Zwischen Schreiben und Decks wechselt man
+  //   #/zeichen/bausteine      Bausteine (ab HSK 2): alle Bausteine bis zur erreichten Rolle
+  //   #/zeichen/baustein?p=…   ein Baustein
+  // im Akzentrot der App, wie alles unter „Üben“, das zu keiner Einheit gehört. Zwischen den Reitern wechselt man
   // auch mit einem Wisch (lib/zeichen/swipe.ts); der Wechsel läuft wie ein Folienwechsel (lib/zeichen/slide.ts).
   import { onDestroy } from 'svelte'
   import { route } from '../../lib/router.svelte'
-  import { initZeichen, zeichen } from '../../lib/zeichen/state.svelte'
+  import { initZeichen, reachedBausteine, zeichen } from '../../lib/zeichen/state.svelte'
   import { sliding, switchTab } from '../../lib/zeichen/slide'
   import { EDGE, swipeTarget, tabIndex } from '../../lib/zeichen/swipe'
+  import BausteinPage from './BausteinPage.svelte'
+  import Bausteine from './Bausteine.svelte'
   import Deck from './Deck.svelte'
   import Decks from './Decks.svelte'
   import Home from './Home.svelte'
@@ -73,7 +77,9 @@
   function onTouchEnd(e: TouchEvent) {
     if (!start) return
     const p = e.changedTouches[0]
-    const to = swipeTarget(route.path, p.clientX - start.x, p.clientY - start.y, e.timeStamp - start.t)
+    const to = swipeTarget(route.path, p.clientX - start.x, p.clientY - start.y, e.timeStamp - start.t, (t) =>
+      t === '/zeichen/bausteine' ? reachedBausteine().length > 0 : true,
+    )
     start = null
     if (to) switchTab(to, route.path)
   }
@@ -105,6 +111,10 @@
     <SharedDeck />
   {:else if route.path === '/zeichen/wort'}
     <WordPage />
+  {:else if route.path === '/zeichen/bausteine'}
+    <Bausteine />
+  {:else if route.path === '/zeichen/baustein'}
+    <BausteinPage />
   {:else}
     <Home />
   {/if}

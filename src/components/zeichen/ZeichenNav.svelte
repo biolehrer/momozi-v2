@@ -1,6 +1,6 @@
 <script lang="ts">
   // Kopfzeile im Bereich „Zeichen üben“, wie in allen Bereichen unter „Üben“ (components/AreaHeader.svelte): Zurück,
-  // Titel, darunter die Reiter (Schreiben, Decks), rechts die Lupe für die Wortsuche (#/zeichen/woerter) und das Zahnrad für die
+  // Titel, darunter die Reiter (Schreiben, Decks, ab HSK 2 Bausteine), rechts die Lupe für die Wortsuche (#/zeichen/woerter) und das Zahnrad für die
   // Einstellungen der Übung (neue Wörter am Tag, Abfragearten). Nach der Lupe hat das Suchfeld gleich den Fokus. Die
   // Tab-Leiste unten bleibt sichtbar. Ein Wechsel zwischen Reitern und Suche ersetzt den Eintrag im Verlauf, damit
   // „Zurück“ direkt zu „Üben“ führt.
@@ -10,13 +10,15 @@
   import { holdFocus } from '../../lib/focus-bridge'
   import { go, route } from '../../lib/router.svelte'
   import { switchTab } from '../../lib/zeichen/slide'
-  import { setNewPerDay, setQuizType, zeichen } from '../../lib/zeichen/state.svelte'
+  import { reachedBausteine, setNewPerDay, setQuizType, zeichen } from '../../lib/zeichen/state.svelte'
   import { QUIZ_HINT, QUIZ_LABEL, QUIZ_TYPES, type QuizType } from '../../lib/zeichen/types'
 
-  const TABS = [
+  const BASE_TABS = [
     { path: '/zeichen', label: 'Schreiben' },
     { path: '/zeichen/decks', label: 'Decks' },
-  ] as const
+  ]
+  /** Bausteine erst, wenn man HSK 2 erreicht hat (lib/zeichen/state.svelte.ts) */
+  const TABS = $derived(reachedBausteine().length ? [...BASE_TABS, { path: '/zeichen/bausteine', label: 'Bausteine' }] : BASE_TABS)
   const SEARCH = '/zeichen/woerter'
 
 

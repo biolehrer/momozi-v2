@@ -9,7 +9,13 @@ describe('swipeTarget', () => {
 
   it('geht nicht über den Rand hinaus', () => {
     expect(swipeTarget('/zeichen', 120, 0, 250)).toBeNull()
-    expect(swipeTarget('/zeichen/decks', -120, 0, 250)).toBeNull()
+    expect(swipeTarget('/zeichen/bausteine', -120, 0, 250)).toBeNull()
+  })
+
+  it('Bausteine nur, wenn es den Reiter gibt (ab HSK 2)', () => {
+    expect(swipeTarget('/zeichen/decks', -120, 0, 250)).toBe('/zeichen/bausteine')
+    expect(swipeTarget('/zeichen/decks', -120, 0, 250, (t) => t !== '/zeichen/bausteine')).toBeNull()
+    expect(swipeTarget('/zeichen/bausteine', 120, 0, 250)).toBe('/zeichen/decks')
   })
 
   it('lässt kurze, schräge und langsame Bewegungen als Scrollen oder Tippen durch', () => {

@@ -8,7 +8,15 @@
 //   - jeder Baustein nur einmal je Stufe, höchstens BAUSTEINE_PER_UNIT je Einheit
 //   - der Baustein steckt laut Zerlegungsdaten in jedem Zeichen aus chars und known
 //   - chars lässt die Einheit schreiben (write ihrer Lektionen), known wurde vor der Einheit geschrieben
-import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
+//
+// Dazu die Angaben für den Reiter „Bausteine“ (content/bausteine.json, Typ BausteinInfoFile), checkBausteinInfo:
+//   - jeder Baustein der Stufen hat genau einen Eintrag, keiner steht dort ohne Stufe
+//   - Grundform (full) ist ein anderes Zeichen als der Baustein, mit passendem Pinyin (fullPinyin)
+//   - Stelle aus BAUSTEIN_PLACES; Merksatz kurz, jede chinesische Stelle mit eindeutigem und passendem Pinyin
+//   - für jeden Baustein gibt es Strichdaten, denn die App zeichnet ihn (auch ⻊, siehe lib/zeichen/derived-strokes.ts)
+import { BAUSTEIN_PLACES } from '../../src/lib/content.ts'
+import { zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
+import { checkGermanText, checkPinyin, checkReviewed, type Problems, type Readings } from './rules.ts'
 import type { Zerlegung } from './zerlegung.ts'
 
 type Obj = Record<string, unknown>
@@ -78,4 +86,65 @@ export function checkBausteine(file: string, data: unknown, level: number, ctx: 
     }
   })
   return { problems, count: parts.size }
+}
+
+/** längster Merksatz (drei Zeilen am schmalen Handy) */
+export const BAUSTEIN_NOTE_MAX = 160
+
+export interface BausteinInfoContext {
+  /** Bausteine der Stufendateien und die Stufe, die sie zuerst einführt (für das Pinyin im Merksatz) */
+  parts: ReadonlyMap<string, number>
+  readings: Readings
+  exceptions?: ReadonlySet<string>
+  /** liest Chinesisches in deutschem Text bis zu dieser Stufe (lib/zh-text.ts) */
+  readerFor: (level: number) => ZhReader
+  /** gibt es Strichdaten für dieses Zeichen? */
+  hasStrokes: (ch: string) => boolean
+  today: string
+}
+
+export function checkBausteinInfo(file: string, data: unknown, ctx: BausteinInfoContext): { problems: Problems; count: number } {
+  const problems: Problems = []
+  const add = (where: string, list: Problems) => problems.push(...list.map((p) => `${where}: ${p}`))
+  if (!isObj(data) || !Array.isArray(data.bausteine)) return { problems: [`${file}: erwartet { bausteine: [...], reviewed }`], count: 0 }
+  for (const k of Object.keys(data)) if (!['bausteine', 'reviewed'].includes(k)) problems.push(`${file}: unbekanntes Feld „${k}“`)
+  add(file, checkReviewed(data.reviewed, ctx.today))
+  const seen = new Set<string>()
+  data.bausteine.forEach((b: unknown, i: number) => {
+    const where = `${file} ${isObj(b) && typeof b.part === 'string' ? b.part : `#${i + 1}`}`
+    if (!isObj(b)) return problems.push(`${where}: kein Eintrag`)
+    for (const k of Object.keys(b)) if (!['part', 'full', 'fullPinyin', 'place', 'note'].includes(k)) problems.push(`${where}: unbekanntes Feld „${k}“`)
+    if (!oneChar(b.part)) return problems.push(`${where}: part ist genau ein Zeichen`)
+    if (seen.has(b.part)) problems.push(`${where}: steht zweimal in der Datei`)
+    seen.add(b.part)
+    const level = ctx.parts.get(b.part)
+    if (level === undefined) problems.push(`${where}: kein Baustein einer Stufe (content/hskN/bausteine.json)`)
+    if (!ctx.hasStrokes(b.part)) problems.push(`${where}: keine Strichdaten, die App kann ihn nicht zeichnen`)
+    if ((b.full === undefined) !== (b.fullPinyin === undefined)) problems.push(`${where}: full und fullPinyin nur zusammen`)
+    else if (b.full !== undefined) {
+      if (!oneChar(b.full) || !isHan(b.full)) problems.push(`${where}: full ist genau ein Zeichen`)
+      else if (b.full === b.part) problems.push(`${where}: full ist der Baustein selbst`)
+      else if (typeof b.fullPinyin !== 'string') problems.push(`${where}: fullPinyin ist kein Text`)
+      else add(`${where} full`, checkPinyin(b.full, b.fullPinyin, ctx.readings, ctx.exceptions))
+    }
+    if (b.place !== undefined && !(BAUSTEIN_PLACES as readonly unknown[]).includes(b.place))
+      problems.push(`${where}: place ist eins von ${BAUSTEIN_PLACES.join(', ')}`)
+    if (b.note !== undefined) {
+      add(where, checkGermanText('note', b.note))
+      if (typeof b.note === 'string') {
+        if ([...b.note].length > BAUSTEIN_NOTE_MAX) problems.push(`${where}: note hat mehr als ${BAUSTEIN_NOTE_MAX} Zeichen`)
+        for (const part of zhTextParts(b.note, ctx.readerFor(level ?? 1))) {
+          if (part.kind !== 'zh') continue
+          if (part.problem || !part.words) {
+            problems.push(`${where}: kein eindeutiges Pinyin für „${part.text}“ (${part.problem ?? '?'}); Abhilfe: Pinyin in Klammern dahinter`)
+            continue
+          }
+          const chars = part.words.flat().filter((c) => isHan(c.ch))
+          add(`${where} „${part.text}“`, checkPinyin(chars.map((c) => c.ch).join(''), chars.map((c) => c.syl).join(' '), ctx.readings, ctx.exceptions))
+        }
+      }
+    }
+  })
+  for (const part of ctx.parts.keys()) if (!seen.has(part)) problems.push(`${file}: Eintrag für den Baustein ${part} fehlt`)
+  return { problems, count: seen.size }
 }

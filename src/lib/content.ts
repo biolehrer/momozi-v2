@@ -466,6 +466,31 @@ export interface BausteinFile {
   reviewed?: Reviewed
 }
 
+/** Stelle eines Bausteins, der im Zeichen immer an derselben Stelle steht (氵 links, 艹 oben, 辶 von links unten) */
+export const BAUSTEIN_PLACES = ['links', 'oben', 'unten', 'links unten', 'links oben', 'außen'] as const
+export type BausteinPlace = (typeof BAUSTEIN_PLACES)[number]
+
+/**
+ * Angaben zu einem Baustein für den Reiter „Bausteine“ unter „Zeichen üben“ (content/bausteine.json, für alle Stufen):
+ * Grundform, wenn er im Zeichen anders aussieht als allein (氵 und 水), feste Stelle im Zeichen und ein kurzer Merksatz.
+ * Bedeutung und Zeichen stehen in den Dateien der Stufen (BausteinFile).
+ */
+export interface BausteinInfo {
+  part: string
+  /** Grundform als eigenes Zeichen, etwa 水 zu 氵 */
+  full?: string
+  /** Pinyin der Grundform (Zahlenschreibweise, „shui3“) */
+  fullPinyin?: string
+  place?: BausteinPlace
+  /** Merksatz auf Deutsch; Chinesisches darin bekommt Pinyin wie die Gebrauchszeilen (lib/zh-text.ts) */
+  note?: string
+}
+
+export interface BausteinInfoFile {
+  bausteine: BausteinInfo[]
+  reviewed?: Reviewed
+}
+
 export interface Sentence {
   id: string
   /** Zeichen mit chinesischen Satzzeichen */

@@ -1,6 +1,6 @@
 // Bausteine beim Kennenlernen eines Zeichens (content/hskN/bausteine.json, Typ Baustein in lib/content.ts): je Zeichen
 // die Bausteine, die eine Einheit mit ihm einführt. Nur aus geprüften Dateien. Reine Rechenlogik ohne Svelte-Zustand.
-import { isReviewed, type Baustein, type BausteinFile } from '../content.ts'
+import { isReviewed, type Baustein, type BausteinFile, type BausteinInfo, type BausteinInfoFile, type BausteinPlace } from '../content.ts'
 
 /** Zeichen → Bausteine, die mit ihm eingeführt werden (meist einer) */
 export type BausteinIndex = ReadonlyMap<string, readonly Baustein[]>
@@ -22,4 +22,72 @@ export function bausteinIndex(files: readonly (BausteinFile | undefined)[]): Bau
 /** Zeile beim Zeichen: Baustein, Bedeutung und die schon bekannten Zeichen mit ihm (ohne das Zeichen selbst) */
 export function bausteinLines(ch: string, index: BausteinIndex): { part: string; de: string; also: string[] }[] {
   return (index.get(ch) ?? []).map((b) => ({ part: b.part, de: b.de, also: (b.known ?? []).filter((x) => x !== ch) }))
+}
+
+/**
+ * Ein Baustein im Reiter „Bausteine“ (views/zeichen/Bausteine.svelte): wo er eingeführt wird, die Zeichen, die man mit
+ * ihm schreibt (erst die früher geschriebenen, dann die der Einheit), und seine Angaben aus content/bausteine.json
+ */
+export interface BausteinCard {
+  part: string
+  de: string
+  level: number
+  unit: string
+  chars: string[]
+  info?: BausteinInfo
+}
+
+/**
+ * Alle geprüften Bausteine in Pfad-Reihenfolge (Stufe, dann Einheit wie in der Datei). Führt eine spätere Stufe denselben
+ * Baustein noch einmal ein, kommen ihre Zeichen zur ersten Karte dazu; die Angaben nur aus einer geprüften Datei.
+ */
+export function bausteinCards(files: readonly (BausteinFile | undefined)[], info?: BausteinInfoFile): BausteinCard[] {
+  const infos = new Map((info && isReviewed(info.reviewed) ? info.bausteine : []).map((b) => [b.part, b]))
+  const out = new Map<string, BausteinCard>()
+  const sorted = files.filter((f): f is BausteinFile => !!f && isReviewed(f.reviewed)).sort((a, b) => a.level - b.level)
+  for (const f of sorted)
+    for (const b of f.bausteine) {
+      const card = out.get(b.part)
+      const chars = [...(b.known ?? []), ...b.chars]
+      if (card) card.chars.push(...chars.filter((c) => !card.chars.includes(c)))
+      else out.set(b.part, { part: b.part, de: b.de, level: f.level, unit: b.unit, chars: [...new Set(chars)], info: infos.get(b.part) })
+    }
+  return [...out.values()]
+}
+
+/**
+ * Einheiten, bis zu denen man gekommen ist: bis zum ersten offenen Schritt hinter dem letzten geschafften, nach einem
+ * Sprung mindestens bis zur Zieleinheit. Dort stellt der Reiter „Bausteine“ die Bausteine vor (die laufende Einheit
+ * gehört dazu, damit man nachschlagen kann, was die Rolle gerade einführt).
+ */
+export function reachedUnits(
+  steps: readonly { id: string; unitId: string }[],
+  done: ReadonlySet<string>,
+  jumpUnit?: string,
+): Set<string> {
+  let last = -1
+  steps.forEach((s, i) => {
+    if (done.has(s.id)) last = i
+  })
+  const jump = jumpUnit ? steps.findIndex((s) => s.unitId === jumpUnit) : -1
+  const end = Math.min(steps.length - 1, Math.max(last + 1, jump))
+  return new Set(steps.slice(0, end + 1).map((s) => s.unitId))
+}
+
+/** Zeichen → erstes Wort aus `write` der Lektionen (Pfad-Reihenfolge), das es enthält: dorthin führt ein Tipp aufs Zeichen */
+export function writeWordOf(lessons: readonly { write?: readonly string[] }[]): Map<string, string> {
+  const out = new Map<string, string>()
+  for (const l of lessons)
+    for (const k of l.write ?? []) for (const ch of k.split('|')[0]) if (!out.has(ch)) out.set(ch, k)
+  return out
+}
+
+/** Zeile zur Stelle eines Bausteins auf seiner Seite */
+export const PLACE_TEXT: Readonly<Record<BausteinPlace, string>> = {
+  links: 'Steht links im Zeichen.',
+  oben: 'Steht oben im Zeichen.',
+  unten: 'Steht unten im Zeichen.',
+  'links unten': 'Umschließt den Rest des Zeichens von links unten.',
+  'links oben': 'Umschließt den Rest des Zeichens von links oben.',
+  außen: 'Umschließt das ganze Zeichen.',
 }

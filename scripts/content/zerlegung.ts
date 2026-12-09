@@ -9,6 +9,12 @@
 /** Formen desselben Bausteins: Form im Zeichen → Form in den Zerlegungsdaten */
 export const VARIANTS: Readonly<Record<string, string>> = { '⻊': '足', '𧾷': '足' }
 
+/**
+ * Berichtigte Zerlegungen, wo Make Me a Hanzi irrt (Prüfung an den Strichdaten): 舞 hat oben vier kurze senkrechte
+ * Striche, nicht die vier Punkte 灬 von 無; die Daten setzen dort aber 無 ein.
+ */
+export const CORRECTIONS: Readonly<Record<string, string>> = { 舞: '⿱？舛' }
+
 /** Operatoren mit zwei Teilen (⿰ … ⿻); ⿲ und ⿳ haben drei */
 const BINARY = new Set([...'⿰⿱⿴⿵⿶⿷⿸⿹⿺⿻'])
 const TERNARY = new Set([...'⿲⿳'])
@@ -49,7 +55,7 @@ function parse(ids: string): Split | undefined {
 export class Zerlegung {
   readonly #ids: ReadonlyMap<string, string>
   constructor(chars: Record<string, string>) {
-    this.#ids = new Map(Object.entries(chars))
+    this.#ids = new Map(Object.entries({ ...chars, ...CORRECTIONS }))
   }
 
   /** gibt es eine Zerlegung für dieses Zeichen? */

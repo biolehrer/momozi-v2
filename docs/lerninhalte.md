@@ -731,6 +731,14 @@ Zeichen lernt man in derselben App: im Lernpfad (Zeichen-Knoten und Schreibübun
     { "part": "辶", "de": "Bewegung", "unit": "h2-u01", "chars": ["近", "远", "进"], "known": ["这", "还"] } ] }
 ```
 
+**Reiter „Bausteine“** (`content/bausteine.json`, für alle Stufen, Typ `BausteinInfoFile`). Unter „Zeichen üben“ gibt es ab HSK 2 einen dritten Reiter mit allen Bausteinen bis zur erreichten Einheit (über den Pfad oder einen Sprung); vorher fehlt er. Je Baustein eine Seite mit Bedeutung, Strichfolge und allen Zeichen aus `known` und `chars` aller Stufen. Die Datei ergänzt je Baustein, was die Stufendateien nicht haben: die Grundform, wenn er im Zeichen anders aussieht (`full` mit `fullPinyin`), die feste Stelle im Zeichen (`place`: links, oben, unten, links unten, links oben, außen) und einen kurzen Merksatz (`note`, höchstens 160 Zeichen). Jeder Baustein einer Stufe braucht genau einen Eintrag. Merksätze nennen nur Belegtes (Shuowen Jiezi, Standardwörterbücher, Strichfolge aus den Strichdaten); Chinesisches darin bekommt Pinyin wie die Gebrauchszeilen, wo es kein Wort des Kurses ist, in Klammern dahinter. Bausteine selbst stehen nicht im Merksatz, denn die App zeichnet sie aus den Strichdaten statt sie als Schrift zu setzen: Formen wie ⻊ fehlen in manchen Schriften. Für ⻊ gibt es keine eigenen Strichdaten; die App nimmt die als Radikal markierten Striche von 跑 (`src/lib/zeichen/derived-strokes.ts`).
+
+```json
+{ "reviewed": { "by": "Claude", "date": "2026-12-09" },
+  "bausteine": [
+    { "part": "氵", "full": "水", "fullPinyin": "shui3", "place": "links", "note": "Drei Tropfen: So sieht 水 „Wasser“ links im Zeichen aus." } ] }
+```
+
 - `part`: ein Zeichen, wie der Baustein im Zeichen aussieht (辶, 氵, ⻊), je Stufe einmal. `de`: kurze deutsche Bedeutung (höchstens 24 Zeichen).
 - `unit`: Einheit der Stufe, höchstens drei Bausteine je Einheit. `chars`: Zeichen, die die Einheit schreiben lässt (`write` ihrer Lektionen). `known`: Zeichen, die schon vor der Einheit geschrieben wurden.
 - Jedes Zeichen in `chars` und `known` enthält den Baustein laut den Zerlegungsdaten, auf irgendeiner Ebene (茶 enthält 木).
