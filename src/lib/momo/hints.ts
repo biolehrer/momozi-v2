@@ -32,7 +32,7 @@
 //                 üben“ oder im Zeichen-Knoten: was ein Baustein ist; die Zeile mit dem Baustein bleibt scharf
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut, Decks, Lupe
 //   bausteine     erstes Öffnen des Reiters „Bausteine“ unter „Zeichen üben“ (ab HSK 2): was dort steht, dass
-//                 Wörterbücher die wichtigsten Bausteine Radikale nennen
+//                 Wörterbücher viele davon Radikale nennen
 //   bewerten      erste Abfrage einer Runde unter „Zeichen üben“ (zwei Seiten, nicht im Zeichen-Knoten): was die vier
 //                 Tasten Nochmal, Schwer, Gut, Leicht bewirken, was die Zeile darunter sagt, was die App selbst
 //                 bewertet (Töne, falsches Schreiben), dass von einem Wort am Tag meist nur Schreiben und eine weitere

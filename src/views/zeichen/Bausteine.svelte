@@ -2,7 +2,7 @@
   // Reiter „Bausteine“ (#/zeichen/bausteine), ab HSK 2: alle Bausteine bis zur erreichten Rolle, nach Stufe und Rolle,
   // je Kachel der Baustein (gezeichnet, components/zeichen/BausteinGlyph.svelte), seine Bedeutung und wie viele Zeichen
   // man mit ihm schreibt. Ein Tipp öffnet seine Seite (BausteinPage.svelte). Beim ersten Öffnen erklärt Momo, was
-  // Bausteine sind und dass Wörterbücher die wichtigsten Radikale nennen (Hinweis `bausteine`).
+  // Bausteine sind und dass Wörterbücher viele davon Radikale nennen (Hinweis `bausteine`).
   import BausteinGlyph from '../../components/zeichen/BausteinGlyph.svelte'
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
   import { course } from '../../lib/course.svelte'
