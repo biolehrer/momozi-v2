@@ -5897,10 +5897,9 @@
     },
     {
       "id": "h2-l12-s01",
-      "zh": "晚上有很多人在广场上跳舞。",
+      "zh": "晚上很多人在广场上跳舞。",
       "words": [
         "晚上|wan3 shang5",
-        "有|you3",
         "很|hen3",
         "多|duo1",
         "人|ren2",
@@ -5909,9 +5908,11 @@
         "上|shang4",
         "跳舞|tiao4 wu3"
       ],
-      "spoken": "wan3 shang5/you2/hen3/duo1/ren2/zai4/guang2 chang3/shang5/tiao4 wu3 .",
+      "spoken": "wan3 shang5/hen3/duo1/ren2/zai4/guang2 chang3/shang5/tiao4 wu3 .",
       "de": "Abends tanzen viele Leute auf dem Platz.",
-      "lit": "Abends gibt es viele Leute, die auf dem Platz tanzen."
+      "alt": [
+        "很多人晚上在广场上跳舞。"
+      ]
     },
     {
       "id": "h2-l12-s02",
@@ -6379,8 +6380,7 @@
         "吧|ba5"
       ],
       "spoken": "xian4 zai4/wo3 men5/qu4/guang2 chang3/wan2/ba5 .",
-      "de": "Lass uns jetzt zum Platz gehen.",
-      "lit": "Lass uns jetzt zum Platz gehen und uns vergnügen.",
+      "de": "Lass uns jetzt zum Platz gehen und Spaß haben.",
       "alt": [
         "我们现在去广场玩吧。"
       ]
@@ -13241,7 +13241,7 @@
         "间|jian1"
       ],
       "spoken": "wo3 men5/yao4/liang3/ge5/fang2 jian1 , ba4 ba5/ma1 ma5/yi4/jian1 , ge1 ge5/yi4/jian1 .",
-      "de": "Wir brauchen zwei Zimmer, eins für Mama und Papa, eins für meinen Bruder.",
+      "de": "Wir brauchen zwei Zimmer, eins für Papa und Mama, eins für meinen Bruder.",
       "lit": "Wir brauchen zwei Zimmer, Papa und Mama eins, großer Bruder eins."
     },
     {
