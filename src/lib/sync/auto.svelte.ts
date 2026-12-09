@@ -14,6 +14,7 @@ import { reloadSettings } from '../state.svelte'
 import { refreshStreak } from '../streak.svelte'
 import { reloadToneProgress } from '../tones/tone-progress.svelte'
 import { reloadZeichen } from '../zeichen/state.svelte'
+import { reloadBausteinWeak } from '../zeichen/baustein-weak.svelte'
 import { formatCode, newPairCode, normalizeCode, openText, pairKey, SealError, sealText, slotId } from './crypto'
 import { syncOnce, type SyncMemo } from './engine'
 import { LernstandError } from './lernstand'
@@ -91,6 +92,7 @@ async function reloadAll() {
     loadMomo(),
     reloadZeichen(),
     reloadToneProgress(),
+    reloadBausteinWeak(),
     reloadPinyinProgress(),
   ])
 }

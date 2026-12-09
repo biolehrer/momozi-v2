@@ -6,6 +6,7 @@
 // Sprechpause, Rückweg im Pfad), angefangene Runden und Abschlusstests, die Zahl heute eingeführter Zeichen und die
 // Zwischenspeicher für Aussprache und Strichfolgen.
 import type { ConfusionStats } from '../tones/tone-confusions'
+import { WEAK_MAX } from '../zeichen/baustein-quiz'
 import type { MemoryItem } from '../memory'
 import type { PinyinProgress } from '../pinyin/pinyin-course'
 import type { Activity, LessonProgress, Settings } from '../types'
@@ -79,6 +80,8 @@ export interface Lernstand {
   pinyin: PinyinProgress
   tones: PinyinProgress
   toneConfusions: ConfusionStats
+  /** Schwächen bei „Bausteine üben“ (lib/zeichen/baustein-quiz.ts) */
+  bausteinWeak: Record<string, number>
   momoSeen: string[]
   settings: Stamped<Pick<Settings, SyncedSetting>>
   zeichenSettings: Stamped<Pick<ZeichenSettings, SyncedZeichen>>
@@ -106,6 +109,7 @@ export function emptyLernstand(created = 0): Lernstand {
     pinyin: { stages: {} },
     tones: { stages: {} },
     toneConfusions: {},
+    bausteinWeak: {},
     momoSeen: [],
     settings: { values: {}, at: {} },
     zeichenSettings: { values: {}, at: {} },
@@ -368,6 +372,7 @@ export function parseLernstand(text: string): Lernstand {
     pinyin: readStages(data.pinyin),
     tones: readStages(data.tones),
     toneConfusions: record(data.toneConfusions, (v) => (isNum(v) && v >= 0 ? v : undefined)),
+    bausteinWeak: record(data.bausteinWeak, (v) => (isNum(v) && v > 0 && v <= WEAK_MAX ? v : undefined)),
     momoSeen: Array.isArray(data.momoSeen) ? data.momoSeen.filter(isStr) : [],
     settings: readStampedSettings(data.settings),
     zeichenSettings: readStampedZeichen(data.zeichenSettings),

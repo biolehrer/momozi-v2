@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { bausteinCards, bausteinIndex, bausteinLines, reachedUnits, writeWordOf } from './bausteine'
+import { bausteinCards, bausteinIndex, bausteinLines, formOnly, reachedUnits, writeWordOf } from './bausteine'
 
 const reviewed = { by: 'Claude', date: '2026-12-08' }
 
@@ -49,6 +49,19 @@ describe('Reiter „Bausteine“', () => {
     expect(cards[1].info?.full).toBe('水')
     expect(bausteinCards([h2], { bausteine: info.bausteine })[1].info).toBeUndefined()
     expect(bausteinCards([{ ...h2, reviewed: undefined }])).toEqual([])
+  })
+
+  it('nur die Form: aus formOnly der Angaben', () => {
+    const card = { info: { part: '田', formOnly: ['鱼'] } }
+    expect(formOnly(card, '鱼')).toBe(true)
+    expect(formOnly(card, '男')).toBe(false)
+    expect(formOnly(undefined, '鱼')).toBe(false)
+  })
+
+  it('ähnliche Bedeutungen (closeMeanings) als near, nur aus der geprüften Datei', () => {
+    const info = { reviewed, closeMeanings: [['辶', '走', '⻊']], bausteine: [] }
+    expect(bausteinCards([h2], info).map((c) => c.near)).toEqual([['走', '⻊'], []])
+    expect(bausteinCards([h2], { ...info, reviewed: undefined })[0].near).toEqual([])
   })
 
   const steps = [

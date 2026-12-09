@@ -267,6 +267,12 @@ describe('mergeLernstand', () => {
     expect(meta.tones).toBeUndefined()
   })
 
+  it('nimmt bei Schwächen der Bausteine den höheren Wert', () => {
+    const { meta } = merge(state({ bausteinWeak: { 土: 1, 囗: 4 } }), state({ bausteinWeak: { 土: 3, 氵: 2 } })).changes
+    expect(meta.bausteinWeak).toEqual({ 土: 3, 囗: 4, 氵: 2 })
+    expect(merge(state({ bausteinWeak: { 土: 3 } }), state({ bausteinWeak: { 土: 1 } })).changes.meta.bausteinWeak).toBeUndefined()
+  })
+
   it('ändert nichts, wenn dieselbe Datei noch einmal eingelesen wird', () => {
     const a = state({
       activity: [round(1, 'L')],

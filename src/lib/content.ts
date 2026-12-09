@@ -484,10 +484,22 @@ export interface BausteinInfo {
   place?: BausteinPlace
   /** Merksatz auf Deutsch; Chinesisches darin bekommt Pinyin wie die Gebrauchszeilen (lib/zh-text.ts) */
   note?: string
+  /**
+   * Zeichen der Stufendateien, in denen der Baustein (oder eine Form, die man dafür halten kann) auch steckt, ohne dort
+   * unter chars/known zu stehen. „Bausteine üben“ nimmt ihn bei diesen Zeichen nicht als falsche Antwort.
+   */
+  alsoIn?: string[]
+  /**
+   * Zeichen aus chars/known, in denen der Baustein nichts zur Bedeutung beiträgt: nur die Form (田 in 鱼) oder ein Teil
+   * dessen, was den Klang angibt (门 in 们). Die App sagt dort „nur die Form“, damit keine falsche Eselsbrücke entsteht.
+   */
+  formOnly?: string[]
 }
 
 export interface BausteinInfoFile {
   bausteine: BausteinInfo[]
+  /** Gruppen von Bausteinen mit ähnlicher Bedeutung (辶 Bewegung, 走 gehen): nie zusammen zur Wahl in einer Aufgabe */
+  closeMeanings?: string[][]
   reviewed?: Reviewed
 }
 

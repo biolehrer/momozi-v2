@@ -145,10 +145,15 @@ const BAUSTEIN_INFO = 'content/bausteine.json'
 if (files.includes(BAUSTEIN_INFO))
   section('Bausteine (Reiter unter „Zeichen üben“)', () => {
     const parts = new Map<string, number>()
+    const cards = new Map<string, Set<string>>()
     for (const f of files.filter((f) => /^content\/hsk\d+\/bausteine\.json$/.test(f))) {
       const level = Number(f.match(/hsk(\d+)/)![1])
-      for (const b of readJson<{ bausteine?: { part?: string }[] }>(f).bausteine ?? [])
-        if (typeof b.part === 'string' && !(parts.get(b.part)! <= level)) parts.set(b.part, level)
+      for (const b of readJson<{ bausteine?: { part?: string; chars?: unknown; known?: unknown }[] }>(f).bausteine ?? []) {
+        if (typeof b.part !== 'string') continue
+        if (!(parts.get(b.part)! <= level)) parts.set(b.part, level)
+        const chars = [b.chars, b.known].flatMap((l) => (Array.isArray(l) ? l.filter((c): c is string => typeof c === 'string') : []))
+        cards.set(b.part, new Set([...(cards.get(b.part) ?? []), ...chars]))
+      }
     }
     const words = courseWords()
     const sentences = files
@@ -158,7 +163,16 @@ if (files.includes(BAUSTEIN_INFO))
     const extraKeys = new Set(extra.map((w) => wordKey(w)))
     const readerFor = (level: number) => zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences)
     const hasStrokes = (c: string) => fs.existsSync(path.join(STROKE_DIR, `${DERIVED_STROKES[c] ?? c}.json`))
-    const r = checkBausteinInfo(BAUSTEIN_INFO, readJson(BAUSTEIN_INFO), { parts, readings, exceptions, readerFor, hasStrokes, today })
+    const r = checkBausteinInfo(BAUSTEIN_INFO, readJson(BAUSTEIN_INFO), {
+      parts,
+      readings,
+      exceptions,
+      readerFor,
+      hasStrokes,
+      cards,
+      zerlegung: zerlegung(),
+      today,
+    })
     return { summary: `${r.count} Bausteine`, problems: r.problems }
   })
 

@@ -3,15 +3,22 @@
     "by": "Claude",
     "date": "2026-12-09"
   },
+  "closeMeanings": [
+    ["辶", "走", "⻊"],
+    ["木", "艹"],
+    ["亻", "女"]
+  ],
   "bausteine": [
     {
       "part": "辶",
       "place": "links unten",
-      "note": "Er wird zuletzt geschrieben, nach dem, was er umschließt. Zeichen damit haben oft mit Gehen und Entfernungen zu tun: 近 „nah“, 远 „weit“, 进 „hineingehen“."
+      "note": "Er wird zuletzt geschrieben, nach dem, was er umschließt. Zeichen damit haben oft mit Gehen und Entfernungen zu tun: 近 „nah“, 远 „weit“, 进 „hineingehen“.",
+      "alsoIn": ["起"]
     },
     {
       "part": "门",
-      "note": "In 们 gibt 门 nur den Klang an, nicht die Bedeutung."
+      "note": "In 们 gibt 门 nur den Klang an, nicht die Bedeutung.",
+      "formOnly": ["们"]
     },
     {
       "part": "饣",
@@ -22,10 +29,13 @@
     {
       "part": "纟",
       "place": "links",
-      "note": "Steht für Faden und Seide. Auch 红 „rot“ und 绿 (lǜ) „grün“ haben ihn: Sie bezeichneten zuerst Farben von Seidenstoff."
+      "note": "Steht für Faden und Seide. Auch 红 „rot“ und 绿 (lǜ) „grün“ haben ihn: Sie bezeichneten zuerst Farben von Seidenstoff.",
+      "alsoIn": ["药"]
     },
     {
-      "part": "土"
+      "part": "土",
+      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮"],
+      "formOnly": ["走", "去"]
     },
     {
       "part": "钅",
@@ -45,18 +55,21 @@
       "full": "水",
       "fullPinyin": "shui3",
       "place": "links",
-      "note": "Drei Tropfen: So sieht 水 „Wasser“ links im Zeichen aus. 游 (yóu) und 泳 (yǒng) in 游泳 „schwimmen“ haben ihn beide."
+      "note": "Drei Tropfen: So sieht 水 „Wasser“ links im Zeichen aus. 游 (yóu) und 泳 (yǒng) in 游泳 „schwimmen“ haben ihn beide.",
+      "alsoIn": ["绿", "球"]
     },
     {
       "part": "王",
       "full": "玉",
       "fullPinyin": "yu4",
       "place": "links",
-      "note": "Links im Zeichen ist das meist 玉 (yù) „Jade“ ohne Punkt, nicht 王 (wáng) „König“."
+      "note": "Links im Zeichen ist das meist 玉 (yù) „Jade“ ohne Punkt, nicht 王 (wáng) „König“.",
+      "alsoIn": ["国", "晴", "睛", "帮"]
     },
     {
       "part": "目",
-      "note": "In 看 „schauen“ liegt eine Hand über dem Auge: oben die Hand, unten das Auge."
+      "note": "In 看 „schauen“ liegt eine Hand über dem Auge: oben die Hand, unten das Auge.",
+      "alsoIn": ["晴", "姐"]
     },
     {
       "part": "疒",
@@ -66,7 +79,8 @@
     {
       "part": "艹",
       "place": "oben",
-      "note": "Gras und Pflanzen. 药 „Medizin“ hat ihn: Es bezeichnete zuerst Pflanzen, die Krankheiten heilen."
+      "note": "Gras und Pflanzen. 药 „Medizin“ hat ihn: Es bezeichnete zuerst Pflanzen, die Krankheiten heilen.",
+      "alsoIn": ["错"]
     },
     {
       "part": "讠",
@@ -85,30 +99,39 @@
     },
     {
       "part": "田",
-      "note": "In 男 „Mann“ steht 田 „Feld“ über 力 (lì) „Kraft“: wer auf dem Feld arbeitet. In 鱼 „Fisch“ ist es nur die Form."
+      "note": "In 男 „Mann“ steht 田 „Feld“ über 力 (lì) „Kraft“: wer auf dem Feld arbeitet. In 鱼 „Fisch“ ist es nur die Form.",
+      "formOnly": ["鱼"]
     },
     {
       "part": "囗",
       "place": "außen",
-      "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden."
+      "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "和", "晴", "日", "时", "是", "百", "的", "得", "点", "馆", "要", "姐"]
     },
     {
       "part": "夕",
-      "note": "Alte Erklärung zu 名 „Name“: Am Abend sieht man sich nicht und nennt deshalb mit dem Mund seinen Namen."
+      "note": "Alte Erklärung zu 名 „Name“: Am Abend sieht man sich nicht und nennt deshalb mit dem Mund seinen Namen.",
+      "alsoIn": ["然", "路", "疼"],
+      "formOnly": ["岁", "舞"]
     },
     {
-      "part": "木"
+      "part": "木",
+      "formOnly": ["来", "和"]
     },
     {
       "part": "日",
-      "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an."
+      "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
+      "alsoIn": ["眼", "睛", "看", "姐", "跟"],
+      "formOnly": ["百", "得", "踢", "错"]
     },
     {
       "part": "亻",
       "full": "人",
       "fullPinyin": "ren2",
       "place": "links",
-      "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“."
+      "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
+      "alsoIn": ["给", "铁", "病", "茶", "然"],
+      "formOnly": ["花"]
     },
     {
       "part": "巾",
@@ -116,7 +139,8 @@
     },
     {
       "part": "走",
-      "note": "In 起 „aufstehen“ zieht sich 走 unter 己 (jǐ)."
+      "note": "In 起 „aufstehen“ zieht sich 走 unter 己 (jǐ).",
+      "alsoIn": ["是", "足"]
     },
     {
       "part": "灬",
