@@ -39,6 +39,7 @@ export interface LernstandChanges {
     pinyin?: PinyinProgress
     tones?: PinyinProgress
     toneConfusions?: Record<string, number>
+    bausteinWeak?: Record<string, number>
     momoSeen?: string[]
     settings?: Lernstand['settings']
     zeichenSettings?: Lernstand['zeichenSettings']
@@ -355,6 +356,10 @@ export function mergeLernstand(
   const confusions = { ...local.toneConfusions }
   for (const [k, v] of Object.entries(incoming.toneConfusions)) confusions[k] = Math.max(confusions[k] ?? 0, v)
   if (!same(confusions, local.toneConfusions)) changes.meta.toneConfusions = confusions
+  // Schwächen bei den Bausteinen ebenso: der höhere Wert, damit ein schwacher Baustein eher öfter drankommt
+  const weak = { ...local.bausteinWeak }
+  for (const [k, v] of Object.entries(incoming.bausteinWeak)) weak[k] = Math.max(weak[k] ?? 0, v)
+  if (!same(weak, local.bausteinWeak)) changes.meta.bausteinWeak = weak
 
   const seen = [...local.momoSeen, ...incoming.momoSeen.filter((x) => !local.momoSeen.includes(x))]
   if (seen.length !== local.momoSeen.length) changes.meta.momoSeen = [...new Set(seen)]

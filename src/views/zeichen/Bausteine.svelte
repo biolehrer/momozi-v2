@@ -2,12 +2,14 @@
   // Reiter „Bausteine“ (#/zeichen/bausteine), ab HSK 2: alle Bausteine bis zur erreichten Rolle, nach Stufe und Rolle,
   // je Kachel der Baustein (gezeichnet, components/zeichen/BausteinGlyph.svelte), seine Bedeutung und wie viele Zeichen
   // man mit ihm schreibt. Ein Tipp öffnet seine Seite (BausteinPage.svelte). Beim ersten Öffnen erklärt Momo, was
-  // Bausteine sind und dass Wörterbücher viele davon Radikale nennen (Hinweis `bausteine`).
+  // Bausteine sind und dass Wörterbücher viele davon Radikale nennen (Hinweis `bausteine`). Ab MIN_CARDS Bausteinen
+  // startet oben „Bausteine üben“ eine Runde (BausteinQuiz.svelte).
   import BausteinGlyph from '../../components/zeichen/BausteinGlyph.svelte'
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
   import { course } from '../../lib/course.svelte'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import { go } from '../../lib/router.svelte'
+  import { MIN_CARDS } from '../../lib/zeichen/baustein-quiz'
   import type { BausteinCard } from '../../lib/zeichen/bausteine'
   import { reachedBausteine } from '../../lib/zeichen/state.svelte'
 
@@ -47,6 +49,9 @@
 <div class="page">
   {#if cards.length}
     <p class="muted intro">Teile, die in vielen Zeichen vorkommen. Sie verraten oft, worum es geht, und helfen beim Schreiben.</p>
+    {#if cards.length >= MIN_CARDS}
+      <button class="btn primary block start" onclick={() => go('/zeichen/bausteine-ueben')}>Bausteine üben</button>
+    {/if}
     {#each groups as g (g.unit)}
       <p class="section-title">{heading(g.unit)}</p>
       <div class="grid">
@@ -72,6 +77,9 @@
 <style>
   .intro {
     margin: 4px 4px 0;
+  }
+  .start {
+    margin-top: 14px;
   }
   .grid {
     display: grid;

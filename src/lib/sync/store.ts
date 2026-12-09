@@ -5,6 +5,7 @@ import { SEEN_KEY } from '../momo/momo.svelte'
 import { PINYIN_STAGES_META } from '../pinyin/pinyin-progress.svelte'
 import { JUMP_META, MASTERED_META } from '../progress.svelte'
 import { CONFUSIONS_KEY, TONE_STAGES_META } from '../tones/tone-progress.svelte'
+import { BAUSTEIN_WEAK_META } from '../zeichen/baustein-weak.svelte'
 import { MARKS_META } from '../zeichen/marks.svelte'
 import { SETTINGS_KEY as ZEICHEN_SETTINGS_META } from '../zeichen/state.svelte'
 import {
@@ -40,6 +41,7 @@ export async function readLernstand(now = Date.now()): Promise<Lernstand> {
     pinyin,
     tones,
     confusions,
+    weak,
     seen,
     settings,
     settingsAt,
@@ -61,6 +63,7 @@ export async function readLernstand(now = Date.now()): Promise<Lernstand> {
     meta.get(PINYIN_STAGES_META),
     meta.get(TONE_STAGES_META),
     meta.get(CONFUSIONS_KEY),
+    meta.get(BAUSTEIN_WEAK_META),
     meta.get(SEEN_KEY),
     meta.get('settings'),
     meta.get(SETTINGS_AT_META),
@@ -88,6 +91,7 @@ export async function readLernstand(now = Date.now()): Promise<Lernstand> {
       pinyin: pinyin ?? { stages: {} },
       tones: tones ?? { stages: {} },
       toneConfusions: confusions ?? {},
+      bausteinWeak: weak ?? {},
       momoSeen: seen ?? [],
       settings: {
         values: isObj(settings) ? pick(settings, SYNCED_SETTINGS) : {},
@@ -138,6 +142,7 @@ export async function applyChanges(c: LernstandChanges): Promise<void> {
     if (m.pinyin) put(m.pinyin, PINYIN_STAGES_META)
     if (m.tones) put(m.tones, TONE_STAGES_META)
     if (m.toneConfusions) put(m.toneConfusions, CONFUSIONS_KEY)
+    if (m.bausteinWeak) put(m.bausteinWeak, BAUSTEIN_WEAK_META)
     if (m.momoSeen) put(m.momoSeen, SEEN_KEY)
     // Einstellungen: nur die mitwandernden Werte über die gespeicherten legen, Geräte-Einstellungen bleiben
     if (m.settings) {

@@ -97,17 +97,52 @@ describe('Angaben für den Reiter „Bausteine“', () => {
     readings,
     readerFor: () => reader,
     hasStrokes: (c) => c !== '⻊',
+    cards: new Map([
+      ['氵', new Set([...'游汉'])],
+      ['亻', new Set([...'你们'])],
+    ]),
+    // 汉 enthält hier zum Prüfen auch 人 (die Grundform von 亻)
+    zerlegung: new Zerlegung({ 游: '⿰氵？', 汉: '⿰氵人', 你: '⿰亻尔', 们: '⿰亻门' }),
     today: '2026-12-09',
   }
-  const info = (bausteine: unknown[]) => checkBausteinInfo('i.json', { bausteine, reviewed }, infoCtx).problems
+  const info = (bausteine: unknown[], extra: object = {}) =>
+    checkBausteinInfo('i.json', { bausteine, reviewed, ...extra }, infoCtx).problems
 
   it('lässt gültige Angaben durch', () => {
     expect(
       info([
         { part: '氵', full: '水', fullPinyin: 'shui3', place: 'links', note: 'So sieht 水 „Wasser“ links aus. 游 (yóu) hat ihn.' },
-        { part: '亻', full: '人', fullPinyin: 'ren2' },
+        { part: '亻', full: '人', fullPinyin: 'ren2', alsoIn: ['汉'] },
       ]),
     ).toEqual([])
+  })
+
+  it('alsoIn: vollständig (auch die Grundform zählt), nur Zeichen der Stufendateien, nicht doppelt', () => {
+    expect(info([{ part: '氵' }, { part: '亻', full: '人', fullPinyin: 'ren2' }])).toEqual([
+      'i.json 亻: alsoIn fehlt: 汉 (enthalten laut Zerlegung 亻/人/彳)',
+    ])
+    expect(info([{ part: '氵', alsoIn: ['游', '好', '你'] }, { part: '亻', alsoIn: ['汉'] }])).toEqual([
+      'i.json 氵: alsoIn: „游“ steht schon unter chars oder known',
+      'i.json 氵: alsoIn: „好“ ist kein Zeichen der Stufendateien (content/hskN/bausteine.json)',
+    ])
+  })
+
+  it('noMeaning: nur Zeichen des Bausteins', () => {
+    expect(info([{ part: '氵', noMeaning: ['汉'] }, { part: '亻', alsoIn: ['汉'], noMeaning: ['们', '们'] }])).toEqual([
+      'i.json 亻: noMeaning nennt ein Zeichen zweimal',
+    ])
+    expect(info([{ part: '氵', noMeaning: ['你'] }, { part: '亻', alsoIn: ['汉'] }])).toEqual([
+      'i.json 氵: noMeaning: „你“ steht nicht unter chars oder known',
+    ])
+  })
+
+  it('closeMeanings: Gruppen aus mindestens zwei Bausteinen der Stufen', () => {
+    const ok = [{ part: '氵' }, { part: '亻', alsoIn: ['汉'] }]
+    expect(info(ok, { closeMeanings: [['氵', '亻']] })).toEqual([])
+    expect(info(ok, { closeMeanings: [['氵'], ['氵', '走']] })).toEqual([
+      'i.json closeMeanings #1: eine Gruppe hat mindestens zwei Bausteine',
+      'i.json closeMeanings #2: „走“ ist kein Baustein einer Stufe',
+    ])
   })
 
   it('findet fehlende, fremde und doppelte Bausteine, falsches Pinyin, unbekannte Stelle, Strichdaten', () => {
@@ -123,11 +158,15 @@ describe('Angaben für den Reiter „Bausteine“', () => {
     expect(r).toContain('i.json ⻊: keine Strichdaten, die App kann ihn nicht zeichnen')
     expect(r).toContain('i.json ⻊: full und fullPinyin nur zusammen')
     expect(r).toContain('i.json: Eintrag für den Baustein 亻 fehlt')
+    expect(info([{ part: '氵', foo: 1 }, { part: '亻', alsoIn: ['汉'] }], { bar: 2 })).toEqual([
+      'i.json: unbekanntes Feld „bar“',
+      'i.json 氵: unbekanntes Feld „foo“',
+    ])
   })
 
   it('Merksatz: kurz und jede chinesische Stelle mit eindeutigem, passendem Pinyin', () => {
-    expect(info([{ part: '氵', note: 'Wie in 游.' }, { part: '亻' }])[0]).toMatch(/kein eindeutiges Pinyin für „游“/)
-    expect(info([{ part: '氵', note: 'Wie in 游 (yòu).' }, { part: '亻' }]).length).toBe(1)
-    expect(info([{ part: '氵', note: 'x'.repeat(161) }, { part: '亻' }])).toEqual(['i.json 氵: note hat mehr als 160 Zeichen'])
+    expect(info([{ part: '氵', note: 'Wie in 游.' }, { part: '亻', alsoIn: ['汉'] }])[0]).toMatch(/kein eindeutiges Pinyin für „游“/)
+    expect(info([{ part: '氵', note: 'Wie in 游 (yòu).' }, { part: '亻', alsoIn: ['汉'] }]).length).toBe(1)
+    expect(info([{ part: '氵', note: 'x'.repeat(161) }, { part: '亻', alsoIn: ['汉'] }])).toEqual(['i.json 氵: note hat mehr als 160 Zeichen'])
   })
 })

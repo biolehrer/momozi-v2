@@ -109,6 +109,7 @@
       '/zeichen/ueben',
       '/zeichen/pfad',
       '/zeichen/frei',
+      '/zeichen/bausteine-ueben',
       '/clips/beispiel',
       '/aussprache',
     ].includes(route.path),

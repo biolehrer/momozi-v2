@@ -11,7 +11,7 @@
   import { displayPinyin } from '../../lib/pinyin/pinyin'
   import { go, route } from '../../lib/router.svelte'
   import { app } from '../../lib/state.svelte'
-  import { PLACE_TEXT, writeWordOf } from '../../lib/zeichen/bausteine'
+  import { noMeaning, PLACE_TEXT, writeWordOf } from '../../lib/zeichen/bausteine'
   import { shortMeaning } from '../../lib/zeichen/meaning'
   import { reachedBausteine } from '../../lib/zeichen/state.svelte'
   import { loadStrokes } from '../../lib/zeichen/strokes'
@@ -111,6 +111,7 @@
             <span class="word"><span class="zh" lang="zh-Hans">{c.word.s}</span> <span class="muted">{displayPinyin(c.word.n)}</span></span>
             <span class="muted small meaning">{shortMeaning(c.word.m, 1, 24)}</span>
           {/if}
+          {#if noMeaning(card, c.ch)}<span class="small no-meaning">hier ohne diese Bedeutung</span>{/if}
         </button>
       {/each}
     </div>
@@ -205,6 +206,12 @@
     text-align: center;
   }
   .meaning {
+    text-align: center;
+  }
+  /* der Baustein trägt in diesem Zeichen nichts zur Bedeutung bei (noMeaning) */
+  .no-meaning {
+    color: var(--muted);
+    font-style: italic;
     text-align: center;
   }
 </style>

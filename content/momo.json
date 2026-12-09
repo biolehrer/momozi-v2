@@ -214,6 +214,17 @@
       ]
     },
     {
+      "id": "bausteineueben",
+      "where": "Erste Aufgabe von „Bausteine üben“ (Knopf im Reiter „Bausteine“), sobald sie steht. Nichts bleibt scharf.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Bausteine üben",
+          "text": "Mal fragt die Runde, was ein Baustein bedeutet, mal, in welchem Zeichen er steckt, mal, welcher Baustein in einem Zeichen steckt. Was du falsch hattest, kommt am Ende der Runde noch einmal und in den nächsten Runden öfter."
+        }
+      ]
+    },
+    {
       "id": "bewerten",
       "where": "Erste Abfrage einer Runde unter „Zeichen üben“ (nicht im Zeichen-Knoten des Lernpfads), sobald die Karte steht. Zwei Seiten, nichts bleibt scharf.",
       "pose": "erklaert",
