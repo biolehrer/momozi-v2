@@ -89,5 +89,5 @@ export const PLACE_TEXT: Readonly<Record<BausteinPlace, string>> = {
   unten: 'Steht unten im Zeichen.',
   'links unten': 'Umschließt den Rest des Zeichens von links unten.',
   'links oben': 'Umschließt den Rest des Zeichens von links oben.',
-  außen: 'Umschließt das ganze Zeichen.',
+  außen: 'Umschließt den Rest des Zeichens von allen Seiten.',
 }

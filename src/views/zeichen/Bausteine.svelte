@@ -46,7 +46,7 @@
 
 <div class="page">
   {#if cards.length}
-    <p class="muted intro">Teile, die sich viele Zeichen teilen. Sie verraten oft, worum es geht, und helfen beim Schreiben.</p>
+    <p class="muted intro">Teile, die in vielen Zeichen vorkommen. Sie verraten oft, worum es geht, und helfen beim Schreiben.</p>
     {#each groups as g (g.unit)}
       <p class="section-title">{heading(g.unit)}</p>
       <div class="grid">
