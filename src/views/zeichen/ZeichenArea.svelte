@@ -20,6 +20,7 @@
   // Der Bereich lädt seinen Zustand erst beim ersten Öffnen (initZeichen), damit der Start der App nicht wartet. Er übt
   //   #/zeichen/bausteine      Bausteine (ab HSK 2): alle Bausteine bis zur erreichten Rolle
   //   #/zeichen/baustein?p=…   ein Baustein
+  //   #/zeichen/bausteine-ueben  Bausteine üben (Vollbild)
   // im Akzentrot der App, wie alles unter „Üben“, das zu keiner Einheit gehört. Zwischen den Reitern wechselt man
   // auch mit einem Wisch (lib/zeichen/swipe.ts); der Wechsel läuft wie ein Folienwechsel (lib/zeichen/slide.ts).
   import { onDestroy } from 'svelte'
@@ -28,6 +29,7 @@
   import { sliding, switchTab } from '../../lib/zeichen/slide'
   import { EDGE, swipeTarget, tabIndex } from '../../lib/zeichen/swipe'
   import BausteinPage from './BausteinPage.svelte'
+  import BausteinQuiz from './BausteinQuiz.svelte'
   import Bausteine from './Bausteine.svelte'
   import Deck from './Deck.svelte'
   import Decks from './Decks.svelte'
@@ -115,6 +117,8 @@
     <Bausteine />
   {:else if route.path === '/zeichen/baustein'}
     <BausteinPage />
+  {:else if route.path === '/zeichen/bausteine-ueben'}
+    <BausteinQuiz />
   {:else}
     <Home />
   {/if}

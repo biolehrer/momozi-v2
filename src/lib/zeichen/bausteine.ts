@@ -35,14 +35,18 @@ export interface BausteinCard {
   unit: string
   chars: string[]
   info?: BausteinInfo
+  /** Bausteine mit ähnlicher Bedeutung (closeMeanings in content/bausteine.json) */
+  near: string[]
 }
 
 /**
  * Alle geprüften Bausteine in Pfad-Reihenfolge (Stufe, dann Einheit wie in der Datei). Führt eine spätere Stufe denselben
- * Baustein noch einmal ein, kommen ihre Zeichen zur ersten Karte dazu; die Angaben nur aus einer geprüften Datei.
+ * Baustein noch einmal ein, kommen ihre Zeichen zur ersten Karte dazu; die Angaben (und near) nur aus einer geprüften Datei.
  */
 export function bausteinCards(files: readonly (BausteinFile | undefined)[], info?: BausteinInfoFile): BausteinCard[] {
-  const infos = new Map((info && isReviewed(info.reviewed) ? info.bausteine : []).map((b) => [b.part, b]))
+  const reviewed = info && isReviewed(info.reviewed) ? info : undefined
+  const infos = new Map((reviewed?.bausteine ?? []).map((b) => [b.part, b]))
+  const near = (part: string) => [...new Set((reviewed?.closeMeanings ?? []).filter((g) => g.includes(part)).flat())].filter((p) => p !== part)
   const out = new Map<string, BausteinCard>()
   const sorted = files.filter((f): f is BausteinFile => !!f && isReviewed(f.reviewed)).sort((a, b) => a.level - b.level)
   for (const f of sorted)
@@ -50,7 +54,7 @@ export function bausteinCards(files: readonly (BausteinFile | undefined)[], info
       const card = out.get(b.part)
       const chars = [...(b.known ?? []), ...b.chars]
       if (card) card.chars.push(...chars.filter((c) => !card.chars.includes(c)))
-      else out.set(b.part, { part: b.part, de: b.de, level: f.level, unit: b.unit, chars: [...new Set(chars)], info: infos.get(b.part) })
+      else out.set(b.part, { part: b.part, de: b.de, level: f.level, unit: b.unit, chars: [...new Set(chars)], info: infos.get(b.part), near: near(b.part) })
     }
   return [...out.values()]
 }
@@ -80,6 +84,11 @@ export function writeWordOf(lessons: readonly { write?: readonly string[] }[]): 
   for (const l of lessons)
     for (const k of l.write ?? []) for (const ch of k.split('|')[0]) if (!out.has(ch)) out.set(ch, k)
   return out
+}
+
+/** trägt der Baustein nichts zur Bedeutung dieses Zeichens bei (nur die Form oder Teil des Lautgebers)? */
+export function noMeaning(card: Pick<BausteinCard, 'info'> | undefined, ch: string): boolean {
+  return !!card?.info?.noMeaning?.includes(ch)
 }
 
 /** Zeile zur Stelle eines Bausteins auf seiner Seite */
