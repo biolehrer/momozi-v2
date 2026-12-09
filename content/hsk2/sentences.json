@@ -13981,6 +13981,742 @@
       "of": "h2-l27-s27"
     },
     {
+      "id": "h2-l27a-s01",
+      "zh": "你们在北京吃过饺子吗？",
+      "words": [
+        "你们|ni3 men5",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "吃|chi1",
+        "过|guo5",
+        "饺子|jiao3 zi5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/zai4/bei3 jing1/chi1/guo5/jiao3 zi5/ma5 ?",
+      "de": "Habt ihr in Peking schon Jiaozi gegessen?"
+    },
+    {
+      "id": "h2-l27a-s02",
+      "zh": "吃过，昨天晚上在欣怡家吃了很多。",
+      "words": [
+        "吃|chi1",
+        "过|guo5",
+        "昨天|zuo2 tian1",
+        "晚上|wan3 shang5",
+        "在|zai4",
+        "欣怡|xin1 yi2",
+        "家|jia1",
+        "吃|chi1",
+        "了|le5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "chi1/guo5 , zuo2 tian1/wan3 shang5/zai4/xin1 yi2/jia1/chi1/le5/hen3/duo1 .",
+      "de": "Ja, gestern Abend haben wir bei Xinyi viele gegessen.",
+      "lit": "Schon gegessen, gestern Abend haben wir bei Xinyi viele gegessen."
+    },
+    {
+      "id": "h2-l27a-s03",
+      "zh": "妈妈在德国没吃过饺子。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "在|zai4",
+        "德国|de2 guo2",
+        "没|mei2",
+        "吃|chi1",
+        "过|guo5",
+        "饺子|jiao3 zi5"
+      ],
+      "spoken": "ma1 ma5/zai4/de2 guo2/mei2/chi1/guo5/jiao3 zi5 .",
+      "de": "In Deutschland hat Mama nie Jiaozi gegessen."
+    },
+    {
+      "id": "h2-l27a-s04",
+      "zh": "这两个星期，我们去了很多饭馆。",
+      "words": [
+        "这|zhe4",
+        "两|liang3",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "我们|wo3 men5",
+        "去|qu4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "zhe4/liang3/ge5/xing1 qi1 , wo3 men5/qu4/le5/hen3/duo1/fan4 guan3 .",
+      "de": "In diesen zwei Wochen waren wir in vielen Restaurants."
+    },
+    {
+      "id": "h2-l27a-s05",
+      "zh": "你看过中国电影吗？",
+      "words": [
+        "你|ni3",
+        "看|kan4",
+        "过|guo5",
+        "中国|zhong1 guo2",
+        "电影|dian4 ying3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/kan4/guo5/zhong1 guo2/dian4 ying3/ma5 ?",
+      "de": "Hast du schon einmal einen chinesischen Film gesehen?"
+    },
+    {
+      "id": "h2-l27a-s06",
+      "zh": "哥哥说，他没吃过这么好吃的鱼。",
+      "words": [
+        "哥哥|ge1 ge5",
+        "说|shuo1",
+        "他|ta1",
+        "没|mei2",
+        "吃|chi1",
+        "过|guo5",
+        "这么|zhe4 me5",
+        "好吃|hao3 chi1",
+        "的|de5",
+        "鱼|yu2"
+      ],
+      "spoken": "ge1 ge5/shuo1 , ta1/mei2/chi1/guo5/zhe4 me5/hao3 chi1/de5/yu2 .",
+      "de": "Mein Bruder sagt, so leckeren Fisch hat er noch nie gegessen."
+    },
+    {
+      "id": "h2-l27a-s07",
+      "zh": "我们昨天去了长城，哥哥是第一次去。",
+      "words": [
+        "我们|wo3 men5",
+        "昨天|zuo2 tian1",
+        "去|qu4",
+        "了|le5",
+        "长城|chang2 cheng2",
+        "哥哥|ge1 ge5",
+        "是|shi4",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "去|qu4"
+      ],
+      "spoken": "wo3 men5/zuo2 tian1/qu4/le5/chang2 cheng2 , ge1 ge5/shi4/di4/yi1/ci4/qu4 .",
+      "de": "Gestern waren wir auf der Großen Mauer, mein Bruder war zum ersten Mal dort.",
+      "lit": "Wir sind gestern zur Großen Mauer gefahren, mein Bruder ist zum ersten Mal hingefahren.",
+      "alt": [
+        "昨天我们去了长城，哥哥是第一次去。"
+      ]
+    },
+    {
+      "id": "h2-l27a-v01",
+      "zh": "你们在北京喝过奶茶吗？",
+      "words": [
+        "你们|ni3 men5",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "喝|he1",
+        "过|guo5",
+        "奶茶|nai3 cha2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/zai4/bei3 jing1/he1/guo5/nai3 cha2/ma5 ?",
+      "de": "Habt ihr in Peking schon Milchtee getrunken?",
+      "of": "h2-l27a-s01"
+    },
+    {
+      "id": "h2-l27a-s08",
+      "zh": "你们是怎么认识的？",
+      "words": [
+        "你们|ni3 men5",
+        "是|shi4",
+        "怎么|zen3 me5",
+        "认识|ren4 shi5",
+        "的|de5"
+      ],
+      "spoken": "ni3 men5/shi4/zen3 me5/ren4 shi5/de5 ?",
+      "de": "Wie habt ihr euch kennengelernt?"
+    },
+    {
+      "id": "h2-l27a-s09",
+      "zh": "我和欣怡是在学校认识的。",
+      "words": [
+        "我|wo3",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "是|shi4",
+        "在|zai4",
+        "学校|xue2 xiao4",
+        "认识|ren4 shi5",
+        "的|de5"
+      ],
+      "spoken": "wo3/he2/xin1 yi2/shi4/zai4/xue2 xiao4/ren4 shi5/de5 .",
+      "de": "Xinyi und ich haben uns an der Uni kennengelernt."
+    },
+    {
+      "id": "h2-l27a-s10",
+      "zh": "这家饭馆是欣怡找的。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "找|zhao3",
+        "的|de5"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/shi4/xin1 yi2/zhao3/de5 .",
+      "de": "Dieses Restaurant hat Xinyi ausgesucht.",
+      "lit": "Dieses Restaurant hat Xinyi gefunden."
+    },
+    {
+      "id": "h2-l27a-s11",
+      "zh": "浩然是一个人来的吗？",
+      "words": [
+        "浩然|hao4 ran2",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "来|lai2",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "hao4 ran2/shi4/yi2/ge5/ren2/lai2/de5/ma5 ?",
+      "de": "Ist Haoran allein gekommen?",
+      "lit": "Ist Haoran als eine Person gekommen?"
+    },
+    {
+      "id": "h2-l27a-s12",
+      "zh": "不是，他是跟欣怡一起来的。",
+      "words": [
+        "不|bu4",
+        "是|shi4",
+        "他|ta1",
+        "是|shi4",
+        "跟|gen1",
+        "欣怡|xin1 yi2",
+        "一起|yi4 qi3",
+        "来|lai2",
+        "的|de5"
+      ],
+      "spoken": "bu2/shi4 , ta1/shi4/gen1/xin1 yi2/yi4 qi3/lai2/de5 .",
+      "de": "Nein, er ist mit Xinyi zusammen gekommen."
+    },
+    {
+      "id": "h2-l27a-s13",
+      "zh": "你们是几点到的？",
+      "words": [
+        "你们|ni3 men5",
+        "是|shi4",
+        "几|ji3",
+        "点|dian3",
+        "到|dao4",
+        "的|de5"
+      ],
+      "spoken": "ni3 men5/shi4/ji2/dian3/dao4/de5 ?",
+      "de": "Um wie viel Uhr seid ihr angekommen?"
+    },
+    {
+      "id": "h2-l27a-s14",
+      "zh": "我们在门口等了半个小时。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "门口|men2 kou3",
+        "等|deng3",
+        "了|le5",
+        "半|ban4",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "wo3 men5/zai4/men2 kou2/deng3/le5/ban4/ge5/xiao3 shi2 .",
+      "de": "Wir haben eine halbe Stunde am Eingang gewartet."
+    },
+    {
+      "id": "h2-l27a-v02",
+      "zh": "我和保罗是在饭馆认识的。",
+      "words": [
+        "我|wo3",
+        "和|he2",
+        "保罗|bao3 luo2",
+        "是|shi4",
+        "在|zai4",
+        "饭馆|fan4 guan3",
+        "认识|ren4 shi5",
+        "的|de5"
+      ],
+      "spoken": "wo3/he2/bao3 luo2/shi4/zai4/fan4 guan3/ren4 shi5/de5 .",
+      "de": "Paul und ich haben uns in einem Restaurant kennengelernt.",
+      "of": "h2-l27a-s09"
+    },
+    {
+      "id": "h2-l27a-s15",
+      "zh": "妈妈让丽娜点菜。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "让|rang4",
+        "丽娜|li4 na4",
+        "点|dian3",
+        "菜|cai4"
+      ],
+      "spoken": "ma1 ma5/rang4/li4 na4/dian3/cai4 .",
+      "de": "Mama lässt Lena das Essen bestellen.",
+      "lit": "Mama lässt Lena Gerichte bestellen."
+    },
+    {
+      "id": "h2-l27a-s16",
+      "zh": "因为爸爸妈妈不会说汉语，所以丽娜点菜。",
+      "words": [
+        "因为|yin1 wei4",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "不|bu4",
+        "会|hui4",
+        "说|shuo1",
+        "汉语|han4 yu3",
+        "所以|suo3 yi3",
+        "丽娜|li4 na4",
+        "点|dian3",
+        "菜|cai4"
+      ],
+      "spoken": "yin1 wei4/ba4 ba5/ma1 ma5/bu2/hui4/shuo1/han4 yu3 , suo2 yi3/li4 na4/dian3/cai4 .",
+      "de": "Weil Papa und Mama kein Chinesisch sprechen, bestellt Lena.",
+      "lit": "Weil Papa und Mama nicht Chinesisch sprechen können, bestellt Lena Gerichte."
+    },
+    {
+      "id": "h2-l27a-s17",
+      "zh": "菜一来，哥哥就开始吃了。",
+      "words": [
+        "菜|cai4",
+        "一|yi1",
+        "来|lai2",
+        "哥哥|ge1 ge5",
+        "就|jiu4",
+        "开始|kai1 shi3",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "cai4/yi4/lai2 , ge1 ge5/jiu4/kai1 shi3/chi1/le5 .",
+      "de": "Kaum ist das Essen da, fängt mein Bruder an zu essen.",
+      "lit": "Sobald das Essen kommt, fängt mein Bruder an zu essen."
+    },
+    {
+      "id": "h2-l27a-s18",
+      "zh": "保罗请爸爸妈妈喝茶。",
+      "words": [
+        "保罗|bao3 luo2",
+        "请|qing3",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "喝|he1",
+        "茶|cha2"
+      ],
+      "spoken": "bao3 luo2/qing3/ba4 ba5/ma1 ma5/he1/cha2 .",
+      "de": "Paul lädt Papa und Mama zum Tee ein."
+    },
+    {
+      "id": "h2-l27a-s19",
+      "zh": "爸爸一吃饺子就说好吃。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "一|yi1",
+        "吃|chi1",
+        "饺子|jiao3 zi5",
+        "就|jiu4",
+        "说|shuo1",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "ba4 ba5/yi4/chi1/jiao3 zi5/jiu4/shuo1/hao3 chi1 .",
+      "de": "Sobald Papa Jiaozi isst, sagt er, wie lecker sie sind.",
+      "lit": "Sobald Papa Jiaozi isst, sagt er „lecker“."
+    },
+    {
+      "id": "h2-l27a-s20",
+      "zh": "因为明天早上要坐飞机，所以今天不能太晚睡觉。",
+      "words": [
+        "因为|yin1 wei4",
+        "明天|ming2 tian1",
+        "早上|zao3 shang5",
+        "要|yao4",
+        "坐|zuo4",
+        "飞机|fei1 ji1",
+        "所以|suo3 yi3",
+        "今天|jin1 tian1",
+        "不|bu4",
+        "能|neng2",
+        "太|tai4",
+        "晚|wan3",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "yin1 wei4/ming2 tian1/zao3 shang5/yao4/zuo4/fei1 ji1 , suo2 yi3/jin1 tian1/bu4/neng2/tai4/wan3/shui4 jiao4 .",
+      "de": "Weil wir morgen früh fliegen, dürfen wir heute nicht zu spät schlafen gehen.",
+      "lit": "Weil wir morgen früh das Flugzeug nehmen müssen, können wir heute nicht zu spät schlafen."
+    },
+    {
+      "id": "h2-l27a-v03",
+      "zh": "爸爸让哥哥点菜。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "让|rang4",
+        "哥哥|ge1 ge5",
+        "点|dian3",
+        "菜|cai4"
+      ],
+      "spoken": "ba4 ba5/rang4/ge1 ge5/dian3/cai4 .",
+      "de": "Papa lässt meinen Bruder das Essen bestellen.",
+      "lit": "Papa lässt meinen Bruder Gerichte bestellen.",
+      "of": "h2-l27a-s15"
+    },
+    {
+      "id": "h2-l27a-v04",
+      "zh": "菜一来，浩然就开始吃了。",
+      "words": [
+        "菜|cai4",
+        "一|yi1",
+        "来|lai2",
+        "浩然|hao4 ran2",
+        "就|jiu4",
+        "开始|kai1 shi3",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "cai4/yi4/lai2 , hao4 ran2/jiu4/kai1 shi3/chi1/le5 .",
+      "de": "Kaum ist das Essen da, fängt Haoran an zu essen.",
+      "lit": "Sobald das Essen kommt, fängt Haoran an zu essen.",
+      "of": "h2-l27a-s17"
+    },
+    {
+      "id": "h2-l27a-s21",
+      "zh": "哥哥正跟浩然说话呢。",
+      "words": [
+        "哥哥|ge1 ge5",
+        "正|zheng4",
+        "跟|gen1",
+        "浩然|hao4 ran2",
+        "说话|shuo1 hua4",
+        "呢|ne5"
+      ],
+      "spoken": "ge1 ge5/zheng4/gen1/hao4 ran2/shuo1 hua4/ne5 .",
+      "de": "Mein Bruder unterhält sich gerade mit Haoran."
+    },
+    {
+      "id": "h2-l27a-s22",
+      "zh": "浩然正在给哥哥介绍北京。",
+      "words": [
+        "浩然|hao4 ran2",
+        "正在|zheng4 zai4",
+        "给|gei3",
+        "哥哥|ge1 ge5",
+        "介绍|jie4 shao4",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "hao4 ran2/zheng4 zai4/gei3/ge1 ge5/jie4 shao4/bei3 jing1 .",
+      "de": "Haoran erzählt meinem Bruder gerade von Peking.",
+      "lit": "Haoran stellt meinem Bruder gerade Peking vor."
+    },
+    {
+      "id": "h2-l27a-s23",
+      "zh": "爸爸笑着说，他很喜欢北京。",
+      "words": [
+        "爸爸|ba4 ba5",
+        "笑|xiao4",
+        "着|zhe5",
+        "说|shuo1",
+        "他|ta1",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "ba4 ba5/xiao4/zhe5/shuo1 , ta1/hen2/xi3 huan5/bei3 jing1 .",
+      "de": "Papa sagt lachend, dass ihm Peking sehr gefällt."
+    },
+    {
+      "id": "h2-l27a-s24",
+      "zh": "饭馆的门开着，有点儿冷。",
+      "words": [
+        "饭馆|fan4 guan3",
+        "的|de5",
+        "门|men2",
+        "开|kai1",
+        "着|zhe5",
+        "有点儿|you3 dian3 r5",
+        "冷|leng3"
+      ],
+      "spoken": "fan4 guan3/de5/men2/kai1/zhe5 , you2 dian2 r5/leng3 .",
+      "de": "Die Tür des Restaurants steht offen, es ist etwas kalt."
+    },
+    {
+      "id": "h2-l27a-s25",
+      "zh": "妈妈坐着，笑着看大家。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "坐|zuo4",
+        "着|zhe5",
+        "笑|xiao4",
+        "着|zhe5",
+        "看|kan4",
+        "大家|da4 jia1"
+      ],
+      "spoken": "ma1 ma5/zuo4/zhe5 , xiao4/zhe5/kan4/da4 jia1 .",
+      "de": "Mama sitzt da und schaut lächelnd in die Runde.",
+      "lit": "Mama sitzt, lächelnd schaut sie alle an."
+    },
+    {
+      "id": "h2-l27a-s26",
+      "zh": "我们在吃饭呢，你也来吧！",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "吃|chi1",
+        "饭|fan4",
+        "呢|ne5",
+        "你|ni3",
+        "也|ye3",
+        "来|lai2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zai4/chi1/fan4/ne5 , ni2/ye3/lai2/ba5 !",
+      "de": "Wir essen gerade, komm doch auch!"
+    },
+    {
+      "id": "h2-l27a-s27",
+      "zh": "你们慢慢地吃吧。",
+      "words": [
+        "你们|ni3 men5",
+        "慢慢|man4 man4",
+        "地|de5",
+        "吃|chi1",
+        "吧|ba5"
+      ],
+      "spoken": "ni3 men5/man4 man4/de5/chi1/ba5 .",
+      "de": "Esst in Ruhe.",
+      "lit": "Esst langsam."
+    },
+    {
+      "id": "h2-l27a-v05",
+      "zh": "欣怡正跟妈妈说话呢。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "正|zheng4",
+        "跟|gen1",
+        "妈妈|ma1 ma5",
+        "说话|shuo1 hua4",
+        "呢|ne5"
+      ],
+      "spoken": "xin1 yi2/zheng4/gen1/ma1 ma5/shuo1 hua4/ne5 .",
+      "de": "Xinyi unterhält sich gerade mit Mama.",
+      "of": "h2-l27a-s21"
+    },
+    {
+      "id": "h2-l27a-s28",
+      "zh": "认识你们，我非常高兴。",
+      "words": [
+        "认识|ren4 shi5",
+        "你们|ni3 men5",
+        "我|wo3",
+        "非常|fei1 chang2",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ren4 shi5/ni3 men5 , wo3/fei1 chang2/gao1 xing4 .",
+      "de": "Ich habe mich sehr gefreut, euch kennenzulernen.",
+      "lit": "Euch kennengelernt zu haben, ich bin sehr froh."
+    },
+    {
+      "id": "h2-l27a-s29",
+      "zh": "这里的菜非常好吃。",
+      "words": [
+        "这里|zhe4 li3",
+        "的|de5",
+        "菜|cai4",
+        "非常|fei1 chang2",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "zhe4 li5/de5/cai4/fei1 chang2/hao3 chi1 .",
+      "de": "Das Essen hier ist ausgesprochen lecker.",
+      "lit": "Das Essen hier ist äußerst lecker."
+    },
+    {
+      "id": "h2-l27a-s30",
+      "zh": "我在找我的手机。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "找|zhao3",
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "wo3/zai4/zhao2/wo3/de5/shou3 ji1 .",
+      "de": "Ich suche gerade mein Handy."
+    },
+    {
+      "id": "h2-l27a-s31",
+      "zh": "你的手机在那里，在椅子下面。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "在|zai4",
+        "那里|na4 li3",
+        "在|zai4",
+        "椅子|yi3 zi5",
+        "下面|xia4 mian4"
+      ],
+      "spoken": "ni3/de5/shou3 ji1/zai4/na4 li5 , zai4/yi3 zi5/xia4 mian5 .",
+      "de": "Dein Handy ist dort, unter dem Stuhl."
+    },
+    {
+      "id": "h2-l27a-s32",
+      "zh": "没问题，明天我开车送你们去机场。",
+      "words": [
+        "没|mei2",
+        "问题|wen4 ti2",
+        "明天|ming2 tian1",
+        "我|wo3",
+        "开车|kai1 che1",
+        "送|song4",
+        "你们|ni3 men5",
+        "去|qu4",
+        "机场|ji1 chang3"
+      ],
+      "spoken": "mei2/wen4 ti2 , ming2 tian1/wo3/kai1 che1/song4/ni3 men5/qu4/ji1 chang3 .",
+      "de": "Kein Problem, morgen fahre ich euch zum Flughafen.",
+      "alt": [
+        "没问题，我明天开车送你们去机场。"
+      ]
+    },
+    {
+      "id": "h2-l27a-s33",
+      "zh": "没关系，菜还没来呢。",
+      "words": [
+        "没关系|mei2 guan1 xi5",
+        "菜|cai4",
+        "还|hai2",
+        "没|mei2",
+        "来|lai2",
+        "呢|ne5"
+      ],
+      "spoken": "mei2 guan1 xi5 , cai4/hai2/mei2/lai2/ne5 .",
+      "de": "Macht nichts, das Essen ist noch nicht da."
+    },
+    {
+      "id": "h2-l27a-v06",
+      "zh": "认识您，我非常高兴。",
+      "words": [
+        "认识|ren4 shi5",
+        "您|nin2",
+        "我|wo3",
+        "非常|fei1 chang2",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ren4 shi5/nin2 , wo3/fei1 chang2/gao1 xing4 .",
+      "de": "Ich habe mich sehr gefreut, Sie kennenzulernen.",
+      "lit": "Sie kennengelernt zu haben, ich bin sehr froh.",
+      "of": "h2-l27a-s28"
+    },
+    {
+      "id": "h2-l27a-s34",
+      "zh": "哥哥现在汉语说得比来的时候好多了。",
+      "words": [
+        "哥哥|ge1 ge5",
+        "现在|xian4 zai4",
+        "汉语|han4 yu3",
+        "说|shuo1",
+        "得|de5",
+        "比|bi3",
+        "来|lai2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "好|hao3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "ge1 ge5/xian4 zai4/han4 yu3/shuo1/de5/bi3/lai2/de5/shi2 hou5/hao3/duo1/le5 .",
+      "de": "Mein Bruder spricht jetzt viel besser Chinesisch als bei seiner Ankunft.",
+      "lit": "Mein Bruder spricht Chinesisch jetzt viel besser als zu der Zeit, als er kam.",
+      "alt": [
+        "现在哥哥汉语说得比来的时候好多了。"
+      ]
+    },
+    {
+      "id": "h2-l27a-s35",
+      "zh": "这几天北京没有汉堡那么冷。",
+      "words": [
+        "这|zhe4",
+        "几|ji3",
+        "天|tian1",
+        "北京|bei3 jing1",
+        "没有|mei2 you3",
+        "汉堡|han4 bao3",
+        "那么|na4 me5",
+        "冷|leng3"
+      ],
+      "spoken": "zhe4/ji3/tian1/bei3 jing1/mei2 you3/han4 bao3/na4 me5/leng3 .",
+      "de": "In diesen Tagen ist es in Peking nicht so kalt wie in Hamburg.",
+      "lit": "Diese Tage ist Peking nicht so kalt wie Hamburg.",
+      "alt": [
+        "北京这几天没有汉堡那么冷。"
+      ]
+    },
+    {
+      "id": "h2-l27a-s36",
+      "zh": "你们什么时候再来北京？",
+      "words": [
+        "你们|ni3 men5",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "再|zai4",
+        "来|lai2",
+        "北京|bei3 jing1"
+      ],
+      "spoken": "ni3 men5/shen2 me5/shi2 hou5/zai4/lai2/bei3 jing1 ?",
+      "de": "Wann kommt ihr wieder nach Peking?"
+    },
+    {
+      "id": "h2-l27a-s37",
+      "zh": "妈妈让丽娜每天给家里打电话。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "让|rang4",
+        "丽娜|li4 na4",
+        "每|mei3",
+        "天|tian1",
+        "给|gei3",
+        "家|jia1",
+        "里|li3",
+        "打|da3",
+        "电话|dian4 hua4"
+      ],
+      "spoken": "ma1 ma5/rang4/li4 na4/mei3/tian1/gei3/jia1/li5/da3/dian4 hua4 .",
+      "de": "Mama will, dass Lena jeden Tag zu Hause anruft.",
+      "lit": "Mama lässt Lena jeden Tag nach Hause telefonieren."
+    },
+    {
+      "id": "h2-l27a-s38",
+      "zh": "明年我们再来！",
+      "words": [
+        "明年|ming2 nian2",
+        "我们|wo3 men5",
+        "再|zai4",
+        "来|lai2"
+      ],
+      "spoken": "ming2 nian2/wo3 men5/zai4/lai2 !",
+      "de": "Nächstes Jahr kommen wir wieder!",
+      "alt": [
+        "我们明年再来！"
+      ]
+    },
+    {
+      "id": "h2-l27a-v07",
+      "zh": "今天没有昨天那么冷。",
+      "words": [
+        "今天|jin1 tian1",
+        "没有|mei2 you3",
+        "昨天|zuo2 tian1",
+        "那么|na4 me5",
+        "冷|leng3"
+      ],
+      "spoken": "jin1 tian1/mei2 you3/zuo2 tian1/na4 me5/leng3 .",
+      "de": "Heute ist es nicht so kalt wie gestern.",
+      "of": "h2-l27a-s35"
+    },
+    {
       "id": "h2-l28-s01",
       "zh": "星期六是丽娜的生日。",
       "words": [
@@ -14437,6 +15173,38 @@
       ],
       "spoken": "ni3/neng2/bang1/wo3 men5/mai3/yi4 xie1/shui2 guo3/ma5 ?",
       "de": "Kannst du für uns etwas Obst kaufen?"
+    },
+    {
+      "id": "h2-l28-s32",
+      "zh": "丽娜的生日是欣怡告诉我们的。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "生日|sheng1 ri4",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "告诉|gao4 su5",
+        "我们|wo3 men5",
+        "的|de5"
+      ],
+      "spoken": "li4 na4/de5/sheng1 ri4/shi4/xin1 yi2/gao4 su5/wo3 men5/de5 .",
+      "de": "Von Lenas Geburtstag hat uns Xinyi erzählt.",
+      "lit": "Lenas Geburtstag hat uns Xinyi gesagt."
+    },
+    {
+      "id": "h2-l28-s33",
+      "zh": "欣怡让浩然在网上买蛋糕。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "让|rang4",
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "买|mai3",
+        "蛋糕|dan4 gao1"
+      ],
+      "spoken": "xin1 yi2/rang4/hao4 ran2/zai4/wang3 shang5/mai3/dan4 gao1 .",
+      "de": "Xinyi lässt Haoran im Internet einen Kuchen kaufen."
     },
     {
       "id": "h2-l28-v05",
@@ -14983,6 +15751,23 @@
       "de": "Pauls Kinder haben auch das Geburtstagslied gesungen."
     },
     {
+      "id": "h2-l29-s32",
+      "zh": "这么长的面条儿，你们吃过吗？",
+      "words": [
+        "这么|zhe4 me5",
+        "长|chang2",
+        "的|de5",
+        "面条儿|mian4 tiao2 r5",
+        "你们|ni3 men5",
+        "吃|chi1",
+        "过|guo5",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 me5/chang2/de5/mian4 tiao2 r5 , ni3 men5/chi1/guo5/ma5 ?",
+      "de": "Habt ihr schon einmal so lange Nudeln gegessen?",
+      "lit": "So lange Nudeln, habt ihr die schon gegessen?"
+    },
+    {
       "id": "h2-l29-v07",
       "zh": "狗跑过来了。",
       "words": [
@@ -15379,6 +16164,528 @@
       "de": "An der Uni blühen alle Blumen.",
       "lit": "Die Blumen in der Uni sind alle aufgegangen.",
       "of": "h2-l30-s14"
+    },
+    {
+      "id": "h2-l30a-s01",
+      "zh": "你的生日是在哪儿过的？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "生日|sheng1 ri4",
+        "是|shi4",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "过|guo4",
+        "的|de5"
+      ],
+      "spoken": "ni3/de5/sheng1 ri4/shi4/zai4/na3 r5/guo4/de5 ?",
+      "de": "Wo hast du deinen Geburtstag gefeiert?"
+    },
+    {
+      "id": "h2-l30a-s02",
+      "zh": "是在保罗家过的。",
+      "words": [
+        "是|shi4",
+        "在|zai4",
+        "保罗|bao3 luo2",
+        "家|jia1",
+        "过|guo4",
+        "的|de5"
+      ],
+      "spoken": "shi4/zai4/bao3 luo2/jia1/guo4/de5 .",
+      "de": "Bei Paul.",
+      "lit": "Bei Paul zu Hause habe ich gefeiert."
+    },
+    {
+      "id": "h2-l30a-s03",
+      "zh": "蛋糕是浩然在网上买的。",
+      "words": [
+        "蛋糕|dan4 gao1",
+        "是|shi4",
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "买|mai3",
+        "的|de5"
+      ],
+      "spoken": "dan4 gao1/shi4/hao4 ran2/zai4/wang3 shang5/mai3/de5 .",
+      "de": "Den Kuchen hat Haoran im Internet gekauft."
+    },
+    {
+      "id": "h2-l30a-s04",
+      "zh": "欣怡做的面条儿非常长。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "做|zuo4",
+        "的|de5",
+        "面条儿|mian4 tiao2 r5",
+        "非常|fei1 chang2",
+        "长|chang2"
+      ],
+      "spoken": "xin1 yi2/zuo4/de5/mian4 tiao2 r5/fei1 chang2/chang2 .",
+      "de": "Die Nudel, die Xinyi gekocht hat, war sehr lang."
+    },
+    {
+      "id": "h2-l30a-s05",
+      "zh": "你是怎么去保罗家的？",
+      "words": [
+        "你|ni3",
+        "是|shi4",
+        "怎么|zen3 me5",
+        "去|qu4",
+        "保罗|bao3 luo2",
+        "家|jia1",
+        "的|de5"
+      ],
+      "spoken": "ni3/shi4/zen3 me5/qu4/bao3 luo2/jia1/de5 ?",
+      "de": "Wie bist du zu Paul gekommen?"
+    },
+    {
+      "id": "h2-l30a-s06",
+      "zh": "我是坐公交车去的。",
+      "words": [
+        "我|wo3",
+        "是|shi4",
+        "坐|zuo4",
+        "公交车|gong1 jiao1 che1",
+        "去|qu4",
+        "的|de5"
+      ],
+      "spoken": "wo3/shi4/zuo4/gong1 jiao1 che1/qu4/de5 .",
+      "de": "Ich bin mit dem Bus hingefahren."
+    },
+    {
+      "id": "h2-l30a-v01",
+      "zh": "礼物是欣怡在商场买的。",
+      "words": [
+        "礼物|li3 wu4",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "商场|shang1 chang3",
+        "买|mai3",
+        "的|de5"
+      ],
+      "spoken": "li3 wu4/shi4/xin1 yi2/zai4/shang1 chang2/mai3/de5 .",
+      "de": "Das Geschenk hat Xinyi im Kaufhaus gekauft.",
+      "of": "h2-l30a-s03"
+    },
+    {
+      "id": "h2-l30a-s07",
+      "zh": "我一走进去，大家就站起来了。",
+      "words": [
+        "我|wo3",
+        "一|yi1",
+        "走|zou3",
+        "进去|jin4 qu4",
+        "大家|da4 jia1",
+        "就|jiu4",
+        "站|zhan4",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "wo3/yi4/zou3/jin4 qu5 , da4 jia1/jiu4/zhan4/qi3 lai5/le5 .",
+      "de": "Kaum war ich hineingegangen, standen alle auf."
+    },
+    {
+      "id": "h2-l30a-s08",
+      "zh": "保罗的女儿跑过来，给了我一个礼物。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "女儿|nv3 er2",
+        "跑|pao3",
+        "过来|guo4 lai2",
+        "给|gei3",
+        "了|le5",
+        "我|wo3",
+        "一|yi1",
+        "个|ge4",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "bao3 luo2/de5/nv3 er2/pao3/guo4 lai5 , gei3/le5/wo3/yi2/ge5/li3 wu4 .",
+      "de": "Pauls Tochter lief herüber und gab mir ein Geschenk."
+    },
+    {
+      "id": "h2-l30a-s09",
+      "zh": "孩子们下去玩了。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "下去|xia4 qu4",
+        "玩|wan2",
+        "了|le5"
+      ],
+      "spoken": "hai2 zi5/men5/xia4 qu5/wan2/le5 .",
+      "de": "Die Kinder sind zum Spielen hinuntergegangen.",
+      "lit": "Die Kinder sind hinuntergegangen und spielen."
+    },
+    {
+      "id": "h2-l30a-s10",
+      "zh": "吃完饭，大家都坐下来喝茶。",
+      "words": [
+        "吃|chi1",
+        "完|wan2",
+        "饭|fan4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "坐|zuo4",
+        "下来|xia4 lai2",
+        "喝|he1",
+        "茶|cha2"
+      ],
+      "spoken": "chi1/wan2/fan4 , da4 jia1/dou1/zuo4/xia4 lai5/he1/cha2 .",
+      "de": "Nach dem Essen setzten sich alle und tranken Tee.",
+      "lit": "Mit dem Essen fertig, setzten sich alle hin und tranken Tee."
+    },
+    {
+      "id": "h2-l30a-s11",
+      "zh": "浩然站起来给我唱歌。",
+      "words": [
+        "浩然|hao4 ran2",
+        "站|zhan4",
+        "起来|qi3 lai2",
+        "给|gei3",
+        "我|wo3",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "hao4 ran2/zhan4/qi3 lai5/gei2/wo3/chang4/ge1 .",
+      "de": "Haoran stand auf und sang für mich."
+    },
+    {
+      "id": "h2-l30a-v02",
+      "zh": "我一走进去，狗就跑过来了。",
+      "words": [
+        "我|wo3",
+        "一|yi1",
+        "走|zou3",
+        "进去|jin4 qu4",
+        "狗|gou3",
+        "就|jiu4",
+        "跑|pao3",
+        "过来|guo4 lai2",
+        "了|le5"
+      ],
+      "spoken": "wo3/yi4/zou3/jin4 qu5 , gou3/jiu4/pao3/guo4 lai5/le5 .",
+      "de": "Kaum war ich hineingegangen, lief der Hund herüber.",
+      "of": "h2-l30a-s07"
+    },
+    {
+      "id": "h2-l30a-s12",
+      "zh": "虽然浩然唱得不太好，但是我很高兴。",
+      "words": [
+        "虽然|sui1 ran2",
+        "浩然|hao4 ran2",
+        "唱|chang4",
+        "得|de5",
+        "不|bu4",
+        "太|tai4",
+        "好|hao3",
+        "但是|dan4 shi4",
+        "我|wo3",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "sui1 ran2/hao4 ran2/chang4/de5/bu2/tai4/hao3 , dan4 shi4/wo2/hen3/gao1 xing4 .",
+      "de": "Haoran hat zwar nicht besonders gut gesungen, aber ich habe mich sehr gefreut.",
+      "lit": "Obwohl Haoran nicht sehr gut singt, bin ich sehr froh."
+    },
+    {
+      "id": "h2-l30a-s13",
+      "zh": "因为那天是星期六，所以大家都有时间。",
+      "words": [
+        "因为|yin1 wei4",
+        "那|na4",
+        "天|tian1",
+        "是|shi4",
+        "星期|xing1 qi1",
+        "六|liu4",
+        "所以|suo3 yi3",
+        "大家|da4 jia1",
+        "都|dou1",
+        "有|you3",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "yin1 wei4/na4/tian1/shi4/xing1 qi1/liu4 , suo2 yi3/da4 jia1/dou1/you3/shi2 jian1 .",
+      "de": "Weil es ein Samstag war, hatten alle Zeit.",
+      "lit": "Weil jener Tag Samstag war, hatten alle Zeit."
+    },
+    {
+      "id": "h2-l30a-s14",
+      "zh": "虽然我已经吃了很多，但是还想吃蛋糕。",
+      "words": [
+        "虽然|sui1 ran2",
+        "我|wo3",
+        "已经|yi3 jing1",
+        "吃|chi1",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "但是|dan4 shi4",
+        "还|hai2",
+        "想|xiang3",
+        "吃|chi1",
+        "蛋糕|dan4 gao1"
+      ],
+      "spoken": "sui1 ran2/wo2/yi3 jing1/chi1/le5/hen3/duo1 , dan4 shi4/hai2/xiang3/chi1/dan4 gao1 .",
+      "de": "Ich hatte zwar schon viel gegessen, aber ich wollte noch Kuchen."
+    },
+    {
+      "id": "h2-l30a-s15",
+      "zh": "因为面条儿太长了，所以我吃了很长时间。",
+      "words": [
+        "因为|yin1 wei4",
+        "面条儿|mian4 tiao2 r5",
+        "太|tai4",
+        "长|chang2",
+        "了|le5",
+        "所以|suo3 yi3",
+        "我|wo3",
+        "吃|chi1",
+        "了|le5",
+        "很|hen3",
+        "长|chang2",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "yin1 wei4/mian4 tiao2 r5/tai4/chang2/le5 , suo2 yi2/wo3/chi1/le5/hen3/chang2/shi2 jian1 .",
+      "de": "Weil die Nudel so lang war, habe ich lange gegessen.",
+      "lit": "Weil die Nudel zu lang war, habe ich sehr lange Zeit gegessen."
+    },
+    {
+      "id": "h2-l30a-s16",
+      "zh": "公园里虽然有点儿冷，但是花非常漂亮。",
+      "words": [
+        "公园|gong1 yuan2",
+        "里|li3",
+        "虽然|sui1 ran2",
+        "有点儿|you3 dian3 r5",
+        "冷|leng3",
+        "但是|dan4 shi4",
+        "花|hua1",
+        "非常|fei1 chang2",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "gong1 yuan2/li5/sui1 ran2/you2 dian2 r5/leng3 , dan4 shi4/hua1/fei1 chang2/piao4 liang5 .",
+      "de": "Im Park war es zwar etwas kalt, aber die Blumen waren wunderschön."
+    },
+    {
+      "id": "h2-l30a-v03",
+      "zh": "虽然浩然唱得不好，但是大家都很高兴。",
+      "words": [
+        "虽然|sui1 ran2",
+        "浩然|hao4 ran2",
+        "唱|chang4",
+        "得|de5",
+        "不|bu4",
+        "好|hao3",
+        "但是|dan4 shi4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "sui1 ran2/hao4 ran2/chang4/de5/bu4/hao3 , dan4 shi4/da4 jia1/dou1/hen3/gao1 xing4 .",
+      "de": "Haoran hat zwar nicht gut gesungen, aber alle haben sich gefreut.",
+      "lit": "Obwohl Haoran nicht gut singt, sind alle sehr froh.",
+      "of": "h2-l30a-s12"
+    },
+    {
+      "id": "h2-l30a-s17",
+      "zh": "蛋糕上写着生日快乐。",
+      "words": [
+        "蛋糕|dan4 gao1",
+        "上|shang4",
+        "写|xie3",
+        "着|zhe5",
+        "生日|sheng1 ri4",
+        "快乐|kuai4 le4"
+      ],
+      "spoken": "dan4 gao1/shang5/xie3/zhe5/sheng1 ri4/kuai4 le4 .",
+      "de": "Auf dem Kuchen steht „Alles Gute zum Geburtstag“."
+    },
+    {
+      "id": "h2-l30a-s18",
+      "zh": "保罗也没看过这么长的面条儿。",
+      "words": [
+        "保罗|bao3 luo2",
+        "也|ye3",
+        "没|mei2",
+        "看|kan4",
+        "过|guo5",
+        "这么|zhe4 me5",
+        "长|chang2",
+        "的|de5",
+        "面条儿|mian4 tiao2 r5"
+      ],
+      "spoken": "bao3 luo2/ye3/mei2/kan4/guo5/zhe4 me5/chang2/de5/mian4 tiao2 r5 .",
+      "de": "Auch Paul hatte noch nie so eine lange Nudel gesehen."
+    },
+    {
+      "id": "h2-l30a-s19",
+      "zh": "大家一唱完，我就开始吃蛋糕了。",
+      "words": [
+        "大家|da4 jia1",
+        "一|yi1",
+        "唱|chang4",
+        "完|wan2",
+        "我|wo3",
+        "就|jiu4",
+        "开始|kai1 shi3",
+        "吃|chi1",
+        "蛋糕|dan4 gao1",
+        "了|le5"
+      ],
+      "spoken": "da4 jia1/yi2/chang4/wan2 , wo3/jiu4/kai1 shi3/chi1/dan4 gao1/le5 .",
+      "de": "Kaum hatten alle zu Ende gesungen, fing ich an, Kuchen zu essen."
+    },
+    {
+      "id": "h2-l30a-s20",
+      "zh": "我第一次在中国过生日。",
+      "words": [
+        "我|wo3",
+        "第|di4",
+        "一|yi1",
+        "次|ci4",
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "过|guo4",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "wo3/di4/yi1/ci4/zai4/zhong1 guo2/guo4/sheng1 ri4 .",
+      "de": "Ich habe zum ersten Mal in China Geburtstag gefeiert."
+    },
+    {
+      "id": "h2-l30a-s21",
+      "zh": "大家都笑着唱歌。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "笑|xiao4",
+        "着|zhe5",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "da4 jia1/dou1/xiao4/zhe5/chang4/ge1 .",
+      "de": "Alle sangen lachend."
+    },
+    {
+      "id": "h2-l30a-v04",
+      "zh": "大家一吃完，我们就开始唱歌了。",
+      "words": [
+        "大家|da4 jia1",
+        "一|yi1",
+        "吃|chi1",
+        "完|wan2",
+        "我们|wo3 men5",
+        "就|jiu4",
+        "开始|kai1 shi3",
+        "唱|chang4",
+        "歌|ge1",
+        "了|le5"
+      ],
+      "spoken": "da4 jia1/yi4/chi1/wan2 , wo3 men5/jiu4/kai1 shi3/chang4/ge1/le5 .",
+      "de": "Kaum hatten alle aufgegessen, fingen wir an zu singen.",
+      "of": "h2-l30a-s19"
+    },
+    {
+      "id": "h2-l30a-s22",
+      "zh": "王老师让丽娜说说她的生日。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "让|rang4",
+        "丽娜|li4 na4",
+        "说说|shuo1 shuo5",
+        "她|ta1",
+        "的|de5",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "wang2/lao3 shi1/rang4/li4 na4/shuo1 shuo5/ta1/de5/sheng1 ri4 .",
+      "de": "Herr Wang lässt Lena von ihrem Geburtstag erzählen.",
+      "lit": "Lehrer Wang lässt Lena ein bisschen über ihren Geburtstag sprechen."
+    },
+    {
+      "id": "h2-l30a-s23",
+      "zh": "我希望明年也在北京过生日。",
+      "words": [
+        "我|wo3",
+        "希望|xi1 wang4",
+        "明年|ming2 nian2",
+        "也|ye3",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "过|guo4",
+        "生日|sheng1 ri4"
+      ],
+      "spoken": "wo3/xi1 wang4/ming2 nian2/ye3/zai4/bei3 jing1/guo4/sheng1 ri4 .",
+      "de": "Ich hoffe, nächstes Jahr auch in Peking Geburtstag zu feiern."
+    },
+    {
+      "id": "h2-l30a-s24",
+      "zh": "我在北京认识了很多好朋友。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "北京|bei3 jing1",
+        "认识|ren4 shi5",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "好|hao3",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "wo3/zai4/bei3 jing1/ren4 shi5/le5/hen3/duo1/hao3/peng2 you5 .",
+      "de": "In Peking habe ich viele gute Freunde kennengelernt."
+    },
+    {
+      "id": "h2-l30a-s25",
+      "zh": "王老师，我还有一个问题。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "我|wo3",
+        "还|hai2",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "wang2/lao3 shi1 , wo3/hai2/you3/yi2/ge5/wen4 ti2 .",
+      "de": "Herr Wang, ich habe noch eine Frage.",
+      "lit": "Lehrer Wang, ich habe noch eine Frage."
+    },
+    {
+      "id": "h2-l30a-s26",
+      "zh": "那里离学校远吗？",
+      "words": [
+        "那里|na4 li3",
+        "离|li2",
+        "学校|xue2 xiao4",
+        "远|yuan3",
+        "吗|ma5"
+      ],
+      "spoken": "na4 li5/li2/xue2 xiao4/yuan3/ma5 ?",
+      "de": "Ist das weit von der Uni?",
+      "lit": "Ist es dort weit von der Schule?"
+    },
+    {
+      "id": "h2-l30a-v05",
+      "zh": "我在中国认识了很多好朋友。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "认识|ren4 shi5",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "好|hao3",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "wo3/zai4/zhong1 guo2/ren4 shi5/le5/hen3/duo1/hao3/peng2 you5 .",
+      "de": "In China habe ich viele gute Freunde kennengelernt.",
+      "of": "h2-l30a-s24"
     }
   ]
 }
