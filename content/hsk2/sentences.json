@@ -5897,9 +5897,10 @@
     },
     {
       "id": "h2-l12-s01",
-      "zh": "晚上很多人在广场上跳舞。",
+      "zh": "晚上有很多人在广场上跳舞。",
       "words": [
         "晚上|wan3 shang5",
+        "有|you3",
         "很|hen3",
         "多|duo1",
         "人|ren2",
@@ -5908,11 +5909,9 @@
         "上|shang4",
         "跳舞|tiao4 wu3"
       ],
-      "spoken": "wan3 shang5/hen3/duo1/ren2/zai4/guang2 chang3/shang5/tiao4 wu3 .",
+      "spoken": "wan3 shang5/you2/hen3/duo1/ren2/zai4/guang2 chang3/shang5/tiao4 wu3 .",
       "de": "Abends tanzen viele Leute auf dem Platz.",
-      "alt": [
-        "很多人晚上在广场上跳舞。"
-      ]
+      "lit": "Abends gibt es viele Leute, die auf dem Platz tanzen."
     },
     {
       "id": "h2-l12-s02",
@@ -6380,7 +6379,8 @@
         "吧|ba5"
       ],
       "spoken": "xian4 zai4/wo3 men5/qu4/guang2 chang3/wan2/ba5 .",
-      "de": "Lass uns jetzt auf dem Platz spielen gehen.",
+      "de": "Lass uns jetzt zum Platz gehen.",
+      "lit": "Lass uns jetzt zum Platz gehen und uns vergnügen.",
       "alt": [
         "我们现在去广场玩吧。"
       ]
@@ -9541,7 +9541,7 @@
         "吗|ma5"
       ],
       "spoken": "ni3/chi1/wan2/le5/ma5 ?",
-      "de": "Hast du fertig gegessen?"
+      "de": "Bist du fertig mit dem Essen?"
     },
     {
       "id": "h2-l19-v03",
@@ -10416,11 +10416,12 @@
     },
     {
       "id": "h2-l21-s08",
-      "zh": "过年的时候，二十多个人在爷爷家吃饭。",
+      "zh": "过年的时候，有二十多个人在爷爷家吃饭。",
       "words": [
         "过年|guo4 nian2",
         "的|de5",
         "时候|shi2 hou5",
+        "有|you3",
         "二|er4",
         "十|shi2",
         "多|duo1",
@@ -10432,8 +10433,9 @@
         "吃|chi1",
         "饭|fan4"
       ],
-      "spoken": "guo4 nian2/de5/shi2 hou5 , er4/shi2/duo1/ge5/ren2/zai4/ye2 ye5/jia1/chi1/fan4 .",
-      "de": "Zu Neujahr essen über zwanzig Leute bei Opa."
+      "spoken": "guo4 nian2/de5/shi2 hou5 , you3/er4/shi2/duo1/ge5/ren2/zai4/ye2 ye5/jia1/chi1/fan4 .",
+      "de": "Zu Neujahr essen über zwanzig Leute bei Opa.",
+      "lit": "Zu Neujahr gibt es über zwanzig Leute, die bei Opa essen."
     },
     {
       "id": "h2-l21-s09",
@@ -13223,16 +13225,24 @@
     },
     {
       "id": "h2-l26-s24",
-      "zh": "我们要两间房间。",
+      "zh": "我们要两个房间，爸爸妈妈一间，哥哥一间。",
       "words": [
         "我们|wo3 men5",
         "要|yao4",
         "两|liang3",
+        "个|ge4",
+        "房间|fang2 jian1",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "一|yi1",
         "间|jian1",
-        "房间|fang2 jian1"
+        "哥哥|ge1 ge5",
+        "一|yi1",
+        "间|jian1"
       ],
-      "spoken": "wo3 men5/yao4/liang3/jian1/fang2 jian1 .",
-      "de": "Wir brauchen zwei Zimmer."
+      "spoken": "wo3 men5/yao4/liang3/ge5/fang2 jian1 , ba4 ba5/ma1 ma5/yi4/jian1 , ge1 ge5/yi4/jian1 .",
+      "de": "Wir brauchen zwei Zimmer, eins für Mama und Papa, eins für meinen Bruder.",
+      "lit": "Wir brauchen zwei Zimmer, Papa und Mama eins, großer Bruder eins."
     },
     {
       "id": "h2-l26-s25",
@@ -13295,17 +13305,21 @@
     },
     {
       "id": "h2-l26-s29",
-      "zh": "这间房间太小了。",
+      "zh": "这间太小了，我们要那间。",
       "words": [
         "这|zhe4",
         "间|jian1",
-        "房间|fang2 jian1",
         "太|tai4",
         "小|xiao3",
-        "了|le5"
+        "了|le5",
+        "我们|wo3 men5",
+        "要|yao4",
+        "那|na4",
+        "间|jian1"
       ],
-      "spoken": "zhe4/jian1/fang2 jian1/tai4/xiao3/le5 .",
-      "de": "Dieses Zimmer ist zu klein."
+      "spoken": "zhe4/jian1/tai4/xiao3/le5 , wo3 men5/yao4/na4/jian1 .",
+      "de": "Dieses Zimmer ist zu klein, wir nehmen das dort.",
+      "lit": "Dieses (Zimmer) ist zu klein, wir wollen jenes."
     },
     {
       "id": "h2-l26-s30",
@@ -15154,19 +15168,20 @@
     },
     {
       "id": "h2-l30-s09",
-      "zh": "虽然是四月，但是还很冷。",
+      "zh": "虽然是四月，但是晚上还有点儿冷。",
       "words": [
         "虽然|sui1 ran2",
         "是|shi4",
         "四|si4",
         "月|yue4",
         "但是|dan4 shi4",
+        "晚上|wan3 shang5",
         "还|hai2",
-        "很|hen3",
+        "有点儿|you3 dian3 r5",
         "冷|leng3"
       ],
-      "spoken": "sui1 ran2/shi4/si4/yue4 , dan4 shi4/hai2/hen2/leng3 .",
-      "de": "Es ist zwar April, aber noch kalt."
+      "spoken": "sui1 ran2/shi4/si4/yue4 , dan4 shi4/wan3 shang5/hai2/you2 dian2 r5/leng3 .",
+      "de": "Es ist zwar April, aber abends noch etwas kalt."
     },
     {
       "id": "h2-l30-s10",
