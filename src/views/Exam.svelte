@@ -28,6 +28,7 @@
   import { course } from '../lib/course.svelte'
   import { haptic } from '../lib/haptics'
   import { displayPinyin } from '../lib/pinyin/pinyin'
+  import { wordSyllables } from '../lib/pinyin/tone-shift'
   import WritingPad from '../components/zeichen/WritingPad.svelte'
   import {
     LETTERS,
@@ -578,8 +579,8 @@
   /** Zeichen und Pinyin eines Worts, Zeichen für Zeichen (Schreiben 1) */
   function wordChars(key: string): { ch: string; syl: string }[] {
     const [hz, py = ''] = key.split('|')
-    const syl = py.split(' ')
-    return [...hz].map((ch, j) => ({ ch, syl: syl[j] ?? '' }))
+    const syl = wordSyllables(hz, py)
+    return [...hz].map((ch, j) => ({ ch, syl: syl[j]?.syl ?? '' }))
   }
   /** Blöcke mit Uhr, je eine Gruppe in der Leiste unten (fünf Aufgaben) */
   const timedSlots = [...new Set(tasks.slice(timed.start).map((t) => t.slot))]
@@ -600,7 +601,7 @@
   {:else if typeof c === 'string'}
     {@const w = word(c)}
     {#if w}
-      {#if pinyin}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+      {#if pinyin}<span class="opt-py"><Pinyin s={w.s} n={w.n} /></span>{/if}
       <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
     {/if}
   {:else}
@@ -614,7 +615,7 @@
 {#snippet gridWord(c: TextLine)}
   {@const parts = c.words.map((k) => ({ s: k.split('|')[0], n: k.split('|')[1] ?? '' }))}
   {#if pinyin}
-    <span class="opt-py" style:--p={parts.map((p) => (p.n ? displayPinyin(p.n) : '')).join(' ').length}>{#each parts as p, j (j)}{j ? ' ' : ''}<Pinyin n={p.n} />{/each}</span>
+    <span class="opt-py" style:--p={parts.map((p) => (p.n ? displayPinyin(p.n) : '')).join(' ').length}>{#each parts as p, j (j)}{j ? ' ' : ''}<Pinyin s={p.s} n={p.n} />{/each}</span>
   {/if}
   <span class="opt-hz" lang="zh-Hans" style:--n={[...c.zh].length}>{#each parts as p, j (j)}<Hanzi s={p.s} n={p.n} />{/each}</span>
 {/snippet}

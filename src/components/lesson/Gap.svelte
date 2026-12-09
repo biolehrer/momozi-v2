@@ -74,7 +74,7 @@
         onclick={() => choose(k)}
       >
         <kbd class="key">{i + 1}</kbd>
-        {#if optionPinyin || solved}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+        {#if optionPinyin || solved}<span class="opt-py"><Pinyin s={w.s} n={w.n} /></span>{/if}
         <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
         <OptionMark mark={!solved ? null : k === right ? 'good' : chosen === k ? 'bad' : null} />
       </button>

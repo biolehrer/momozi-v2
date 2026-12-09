@@ -47,6 +47,9 @@
   --tone3: #2563d4;
   --tone4: #8b3fb8;
   --tone5: #8a8580;
+  /* Silbe, die gesprochen anders klingt als im Wörterbuch (你好 ní hǎo, lib/pinyin/tone-shift.ts): Bernstein, frei von den
+     Tonfarben und den Bewertungsfarben; dunkel genug für kleine Schrift */
+  --shift: #a86400;
   /* Eine Farbe je Einheit (im Lernpfad Kopf des Abschnitts, Knoten, Ring, Weg; beim Üben der Akzent), Pflaume, Ocker,
      Jade, Zinnober, Petrol, Rosé, Grün, Indigo, ab Einheit 9 wieder von vorn. Dazu eine zarte Fläche (gesperrte Knoten, Lichthof) und eine
      Linienfarbe (Weg, offene Abschnitte des Rings). Schrift auf der Farbe (--unit-ink) hat mindestens 4,5:1 Kontrast. */
@@ -171,6 +174,7 @@
     --tone3: #6aa6ff;
     --tone4: #c98af5;
     --tone5: #a39e98;
+    --shift: #f0b450;
     --unit-ink: #1b120e;
     --unit-veil: rgb(0 0 0 / 0.14);
     --unit-1: #c793df;

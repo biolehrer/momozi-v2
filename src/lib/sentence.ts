@@ -1,6 +1,7 @@
 // Sätze: gesprochenes Pinyin lesen, Anzeige-Pinyin ableiten, Satz in Wörter und Satzzeichen zerlegen.
 // Wird von der App und von der Inhaltsprüfung genutzt, deshalb nur abstreifbares TypeScript und Importe mit Endung.
 import { splitNumeric } from './pinyin/pinyin.ts'
+import { shifted, thirdToneSandhi } from './pinyin/tone-shift.ts'
 import type { Word } from './types.ts'
 
 /** Satzzeichen, Symbole und Leerraum: werden nicht gelesen (wie in scripts/content/rules.ts) */
@@ -59,29 +60,12 @@ export function plainHanzi(text: string): string {
   return [...text].filter((ch) => !SILENT.test(ch)).join('')
 }
 
-const toneOf = (syl: string): number => {
-  const m = syl.match(/([0-5])$/)
-  return m ? (m[1] === '0' ? 5 : Number(m[1])) : 5
-}
-const baseOf = (syl: string): string => syl.replace(/[0-5]$/, '')
-
-/**
- * Anzeige-Pinyin einer Silbe: Ton wie gesprochen (一/不-Wechsel, neutraler Ton), nur den 3.-Ton-Sandhi
- * (3 → 2 vor einem 3. Ton) zeigt die App wie in Lehrbüchern üblich nicht an. Schreibweise (Großbuchstaben bei
- * Namen, ü) kommt aus der Grundform.
- */
-export function displaySyllable(citation: string, spoken: string | undefined): string {
-  if (!spoken) return citation
-  const c = toneOf(citation)
-  const s = toneOf(spoken)
-  const tone = c === 3 && s === 2 ? 3 : s
-  return `${baseOf(citation)}${tone}`
-}
-
 export interface SentenceChar {
   ch: string
-  /** Silbe für die Anzeige, Zahlenschreibweise ("hao3", "r5" bei Erhua) */
+  /** Silbe für die Anzeige, wie gesprochen, Zahlenschreibweise ("hao3", "r5" bei Erhua) */
   syl: string
+  /** Grundform aus dem Wörterbuch, wenn die Silbe hier anders klingt (lib/pinyin/tone-shift.ts) */
+  base?: string
 }
 
 export type SentencePart =
@@ -133,10 +117,11 @@ export function sentenceParts(
     while (pos < chars.length && SILENT.test(chars[pos])) punct(chars[pos++])
     const citation = splitNumeric(word?.n ?? key.split('|')[1] ?? '')
     const said = spoken[index]?.length === citation.length ? spoken[index] : undefined
-    const wordChars = hanzi.map((ch, i) => ({
-      ch: chars[pos + i] ?? ch,
-      syl: citation[i] ? displaySyllable(citation[i], said?.[i]) : '',
-    }))
+    const alone = said ?? thirdToneSandhi(citation)
+    const wordChars = hanzi.map((ch, i) => {
+      const c = chars[pos + i] ?? ch
+      return citation[i] ? { ch: c, ...shifted(c, citation[i], alone[i]) } : { ch: c, syl: '' }
+    })
     pos += hanzi.length
     parts.push({ kind: 'word', key, index, word, chars: wordChars })
   })

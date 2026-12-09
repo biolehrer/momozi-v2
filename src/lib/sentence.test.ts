@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { displaySyllable, parseSpoken, plainHanzi, sentenceParts, spokenWords, wrapGroups, zhPunctuation, type SentencePart } from './sentence'
+import { parseSpoken, plainHanzi, sentenceParts, spokenWords, wrapGroups, zhPunctuation, type SentencePart } from './sentence'
 import type { Word } from './types'
 
 const WORDS: Record<string, Word> = {
@@ -49,23 +49,6 @@ describe('zhPunctuation und plainHanzi', () => {
   })
 })
 
-describe('displaySyllable', () => {
-  it('3.-Ton-Sandhi wird nicht angezeigt', () => {
-    expect(displaySyllable('ni3', 'ni2')).toBe('ni3')
-  })
-  it('一/不-Wechsel und neutraler Ton werden angezeigt', () => {
-    expect(displaySyllable('bu4', 'bu2')).toBe('bu2')
-    expect(displaySyllable('yi1', 'yi2')).toBe('yi2')
-    expect(displaySyllable('ge4', 'ge5')).toBe('ge5')
-  })
-  it('Schreibweise aus der Grundform', () => {
-    expect(displaySyllable('Ma3', 'ma3')).toBe('Ma3')
-  })
-  it('ohne gesprochene Silbe: Grundform', () => {
-    expect(displaySyllable('hao3', undefined)).toBe('hao3')
-  })
-})
-
 describe('sentenceParts', () => {
   it('Wörter mit Anzeige-Pinyin je Zeichen, Satzzeichen dazwischen', () => {
     const parts = sentenceParts(
@@ -73,7 +56,7 @@ describe('sentenceParts', () => {
       lookup,
     )
     expect(parts.map((p) => (p.kind === 'punct' ? p.text : p.chars.map((c) => `${c.ch}:${c.syl}`).join(' ')))).toEqual([
-      '你:ni3 好:hao3',
+      '你:ni2 好:hao3',
       '，',
       '我:wo3',
       '叫:jiao4',
@@ -82,22 +65,37 @@ describe('sentenceParts', () => {
     ])
     expect(parts[0]).toMatchObject({ kind: 'word', key: '你好|ni3 hao3', index: 0 })
   })
-  it('3.-Ton-Sandhi über Wortgrenzen versteckt, 不-Wechsel sichtbar', () => {
+  it('Pinyin wie gesprochen, Grundform bei jeder Änderung (3.-Ton-Sandhi, 不)', () => {
     const parts = sentenceParts({ zh: '我也不去。', words: ['我|wo3', '也|ye3', '不|bu4', '去|qu4'], spoken: 'wo2/ye3/bu2/qu4 .' }, lookup)
-    const syls = parts.flatMap((p) => (p.kind === 'word' ? p.chars.map((c) => c.syl) : []))
-    expect(syls).toEqual(['wo3', 'ye3', 'bu2', 'qu4'])
+    const chars = parts.flatMap((p) => (p.kind === 'word' ? p.chars : []))
+    expect(chars.map((c) => c.syl)).toEqual(['wo2', 'ye3', 'bu2', 'qu4'])
+    expect(chars.map((c) => c.base)).toEqual(['wo3', undefined, 'bu4', undefined])
   })
-  it('neutraler Ton im Satz (一个人)', () => {
+  it('leichter Ton im Satz (一个人): 个 mit Grundform gè', () => {
     const parts = sentenceParts({ zh: '一个人', words: ['一|yi1', '个|ge4', '人|ren2'], spoken: 'yi2/ge5/ren2' }, lookup)
-    expect(parts.flatMap((p) => (p.kind === 'word' ? p.chars.map((c) => c.syl) : []))).toEqual(['yi2', 'ge5', 'ren2'])
+    const chars = parts.flatMap((p) => (p.kind === 'word' ? p.chars : []))
+    expect(chars.map((c) => c.syl)).toEqual(['yi2', 'ge5', 'ren2'])
+    expect(chars.map((c) => c.base)).toEqual(['yi1', 'ge4', undefined])
+  })
+  it('neutraler Ton, der zum Wort gehört, ist keine Änderung (早上)', () => {
+    const parts = sentenceParts({ zh: '早上', words: ['早上|zao3 shang5'], spoken: 'zao3 shang5' }, lookup)
+    expect(parts[0].kind === 'word' && parts[0].chars.map((c) => c.base)).toEqual([undefined, undefined])
+  })
+  it('不 aus der Wortliste (不客气 bu2): Grundform bù', () => {
+    const parts = sentenceParts({ zh: '不客气', words: ['不客气|bu2 ke4 qi5'], spoken: 'bu2 ke4 qi5' }, lookup)
+    expect(parts[0].kind === 'word' && parts[0].chars.map((c) => [c.syl, c.base])).toEqual([
+      ['bu2', 'bu4'],
+      ['ke4', undefined],
+      ['qi5', undefined],
+    ])
   })
   it('Erhua: r bei 儿', () => {
     const parts = sentenceParts({ zh: '一点儿', words: ['一点儿|yi4 dian3 r5'], spoken: 'yi4 dian3 r5' }, lookup)
     expect(parts[0].kind === 'word' && parts[0].chars.map((c) => c.syl)).toEqual(['yi4', 'dian3', 'r5'])
   })
-  it('falsch ausgerichtetes gesprochenes Pinyin: Grundform statt Unsinn', () => {
+  it('falsch ausgerichtetes gesprochenes Pinyin: das Wort, wie es allein klingt, statt Unsinn', () => {
     const parts = sentenceParts({ zh: '你好', words: ['你好|ni3 hao3'], spoken: 'ni2' }, lookup)
-    expect(parts[0].kind === 'word' && parts[0].chars.map((c) => c.syl)).toEqual(['ni3', 'hao3'])
+    expect(parts[0].kind === 'word' && parts[0].chars.map((c) => c.syl)).toEqual(['ni2', 'hao3'])
   })
 })
 

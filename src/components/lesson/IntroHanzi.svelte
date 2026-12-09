@@ -19,6 +19,7 @@
   import { fitInk, scaleBox, strokeInk, type Box } from '../../lib/ink-fit'
   import { REPLAY, charBudget, strokePace, type StrokePace } from '../../lib/stroke-pace'
   import { coloredChars, toneClass } from '../../lib/tones/tone-colors'
+  import { spokenNumeric } from '../../lib/pinyin/tone-shift'
   import { loadStrokes } from '../../lib/zeichen/strokes'
 
   let {
@@ -57,7 +58,7 @@
     }
     return [{ idx: chars.map((_, i) => i), de: '' }]
   })
-  const tones = $derived(app.settings.toneColors ? coloredChars(s, n)?.filter((c) => isHan(c.ch)) : null)
+  const tones = $derived(app.settings.toneColors ? coloredChars(s, spokenNumeric(s, n))?.filter((c) => isHan(c.ch)) : null)
 
   const still = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
   /** schreibt sich das Wort beim Erscheinen von selbst? */

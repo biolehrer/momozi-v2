@@ -10,10 +10,11 @@
 //      zählen die übrigen HSK-Listen. Ergeben gleich gute Zerlegungen verschiedenes Pinyin (ein Wort mit mehreren
 //      Lesungen) oder steht ein Zeichen in keiner Liste, bekommt die Stelle kein Pinyin. Die Inhaltsprüfung meldet
 //      das; Abhilfe ist Pinyin in Klammern dahinter.
-//      Wie bei den Sätzen zeigt die App die gesprochenen Töne von 一 und 不 und das leichte 个 (spokenTones), den
-//      3.-Ton-Sandhi wie im Wörterbuch nicht.
+//      Wie bei den Sätzen steht das Pinyin so da, wie es gesprochen wird: mit den Tönen von 一 und 不, dem leichten 个
+//      (spokenTones) und dem 3.-Ton-Sandhi (lib/pinyin/tone-shift.ts); `base` hält dann die Grundform fest.
 import { inputToNumeric, normalizeNumeric, splitNumeric } from './pinyin/pinyin.ts'
 import { plainHanzi, sentenceParts } from './sentence.ts'
+import { shifted, thirdToneSandhi } from './pinyin/tone-shift.ts'
 import { SYLLABLES } from './pinyin/syllables.ts'
 import type { Word } from './types.ts'
 
@@ -25,6 +26,8 @@ const isHanChar = (ch: string) => /\p{Script=Han}/u.test(ch)
 export interface ZhChar {
   ch: string
   syl: string
+  /** Grundform, wenn die Silbe hier anders klingt */
+  base?: string
 }
 
 export type TextPart =
@@ -239,10 +242,20 @@ function spokenTones(segs: readonly string[], syls: readonly string[]): { syls: 
 interface Reading {
   syls: string[]
   lens: number[]
+  /** Grundformen, wo die Silbe anders klingt (je Zeichen wie `syls`) */
+  bases?: (string | undefined)[]
+}
+
+/** Silben (Grundform je Zeichen der Stelle) wie gesprochen: 3.-Ton-Sandhi bis zum nächsten Satzzeichen */
+function spokenReading(run: readonly string[], citation: readonly string[], said: readonly string[]): Pick<Reading, 'syls' | 'bases'> {
+  const flow = thirdToneSandhi(said)
+  const out = run.map((ch, j) => (citation[j] ? shifted(ch, citation[j], flow[j]) : { syl: '' }))
+  return { syls: out.map((x) => x.syl), bases: out.map((x) => x.base) }
 }
 
 /** Silben einer Stelle aus Wörtern, Satzteil für Satzteil */
 function fromWords(run: readonly string[], reader: ZhReader): Reading | { problem: string } {
+  const cited: string[] = []
   const syls: string[] = []
   const lens: number[] = []
   let clause: string[] = []
@@ -252,6 +265,7 @@ function fromWords(run: readonly string[], reader: ZhReader): Reading | { proble
     if ('problem' in r) return r.problem
     const spoken = spokenTones(r.segs, r.syls)
     if ('problem' in spoken) return spoken.problem
+    cited.push(...r.syls)
     syls.push(...spoken.syls)
     lens.push(...r.segs.map((seg) => [...seg].length))
     clause = []
@@ -263,10 +277,11 @@ function fromWords(run: readonly string[], reader: ZhReader): Reading | { proble
     }
     const problem = flush()
     if (problem) return { problem }
+    cited.push('')
     syls.push('')
   }
   const problem = flush()
-  return problem ? { problem } : { syls, lens }
+  return problem ? { problem } : { ...spokenReading(run, cited, syls), lens }
 }
 
 /** Silben einer Stelle, die ein Satz des Kurses ist (Satzzeichen dürfen fehlen oder anders sein) */
@@ -274,18 +289,19 @@ function fromSentence(run: readonly string[], reader: ZhReader): Reading | null 
   const s = reader.sentenceOf(plainHanzi(run.join('')))
   if (!s) return null
   const words = sentenceParts(s, reader.word).flatMap((p) => (p.kind === 'word' ? [p.chars] : []))
-  const said = words.flat().map((c) => c.syl)
+  const said = words.flat()
   let k = 0
-  return { syls: run.map((ch) => (isHanChar(ch) ? (said[k++] ?? '') : '')), lens: words.map((w) => w.length) }
+  const at = run.map((ch) => (isHanChar(ch) ? said[k++] : undefined))
+  return { syls: at.map((c) => c?.syl ?? ''), bases: at.map((c) => c?.base), lens: words.map((w) => w.length) }
 }
 
 /** Zeichen mit ihren Silben nach Wörtern gruppieren (`lens`: Zeichen je Wort); Satzzeichen gehören zum Wort davor */
-function grouped(run: readonly string[], { syls, lens }: Reading): ZhChar[][] {
+function grouped(run: readonly string[], { syls, lens, bases }: Reading): ZhChar[][] {
   const out: ZhChar[][] = []
   let word = 0
   let left = 0
   run.forEach((ch, j) => {
-    const c = { ch, syl: syls[j] ?? '' }
+    const c: ZhChar = bases?.[j] ? { ch, syl: syls[j] ?? '', base: bases[j] } : { ch, syl: syls[j] ?? '' }
     if (isHanChar(ch) && left === 0) {
       out.push([c])
       left = (lens[word++] ?? 1) - 1
@@ -322,8 +338,8 @@ export function zhTextParts(text: string, reader?: ZhReader): TextPart[] {
     const given = m ? readingOf(m[1], han) : null
     if (m && given) {
       let k = 0
-      const syls = run.map((ch) => (isHanChar(ch) ? given[k++] : ''))
-      out.push({ kind: 'zh', text: piece, words: grouped(run, { syls, lens: [han.length] }) })
+      const cited = run.map((ch) => (isHanChar(ch) ? given[k++] : ''))
+      out.push({ kind: 'zh', text: piece, words: grouped(run, { ...spokenReading(run, cited, cited), lens: [han.length] }) })
       out.push({ kind: 'reading', text: m[0] })
       pieces[i + 1] = next.slice(m[0].length)
       continue

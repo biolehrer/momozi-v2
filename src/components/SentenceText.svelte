@@ -1,5 +1,7 @@
 <script lang="ts">
-  // Ein Satz mit Pinyin über jedem Zeichen (Töne wie gesprochen, ohne 3.-Ton-Sandhi – lib/sentence.ts).
+  // Ein Satz mit Pinyin über jedem Zeichen, Töne wie gesprochen (lib/sentence.ts). Silben, die anders klingen als im
+  // Wörterbuch (你好 ní hǎo), stehen in Bernstein; Antippen des Wortes zeigt dann die Grundform (lib/pinyin/tone-tip.svelte.ts),
+  // mit ontap nur ein Tipp genau auf die Silbe.
   // Antippen eines Wortes spielt nur dieses Wort; beim Abspielen des ganzen Satzes ist das gesprochene Wort markiert
   // (grauer Marker mit Unterstrich; Hervorhebungen färben die Zeichen nie um, die Farben gehören den Tönen).
   // pinyin: über allen Wörtern, über keinem oder je Wort (Pinyin-Stufe, lib/pinyin/pinyin-mode.ts). Steht über einem Wort kein
@@ -19,11 +21,13 @@
   // zwischen Gruppen (wrapGroups): Satzzeichen beginnen keine Zeile.
   import { onDestroy } from 'svelte'
   import type { Sentence } from '../lib/content'
+  import type { SentencePart } from '../lib/sentence'
   import { course } from '../lib/course.svelte'
   import { audio, hasWordAudio, playKey } from '../lib/audio/audio.svelte'
   import { tapSounds } from '../lib/audio/hearing.svelte'
   import { Peek } from '../lib/peek.svelte'
   import { numSyllableToMarked } from '../lib/pinyin/pinyin'
+  import { showToneTip, tipLines } from '../lib/pinyin/tone-tip.svelte'
   import { showsPinyin, type PinyinShow } from '../lib/pinyin/pinyin-mode'
   import { sentenceParts, wrapGroups } from '../lib/sentence'
   import { app } from '../lib/state.svelte'
@@ -70,19 +74,25 @@
 
   // Aufnahmen laden im Hintergrund: neu zeichnen, sobald der Index da ist
   const hasAudio = (key: string) => audio.ready && hasWordAudio(key) && tapSounds()
-  const canTap = (key: string) => !!ontap || (tappable && (hasAudio(key) || !showsPinyin(pinyin, key)))
-  function tap(index: number, key: string) {
-    if (!showsPinyin(pinyin, key)) peek.show(String(index))
-    if (hasAudio(key)) playKey(key)
+  const shifts = (chars: SentencePart & { kind: 'word' }) => tipLines(chars.chars)
+  const canTap = (key: string, shifted: boolean) => !!ontap || (tappable && (hasAudio(key) || !showsPinyin(pinyin, key) || shifted))
+  /** Tipp genau auf eine hervorgehobene Silbe: zeigt nur die Grundform, auch wo Antippen sonst etwas anderes tut
+   *  (Geschichte: Worthilfe) */
+  const onShift = (e: MouseEvent) => !!(e.target as Element).closest?.('.py.shift')
+  function tap(e: MouseEvent, index: number, key: string, lines: ReturnType<typeof tipLines>) {
+    if (!ontap && !showsPinyin(pinyin, key)) peek.show(String(index))
+    if (!ontap && hasAudio(key)) playKey(key)
+    const at = (e.currentTarget as Element).querySelector('.py.shift') ?? (e.currentTarget as Element)
+    showToneTip(at, lines)
   }
 </script>
 
-{#snippet charsOf(chars: { ch: string; syl: string }[], colored: boolean, holeAt = -1)}
+{#snippet charsOf(chars: { ch: string; syl: string; base?: string }[], colored: boolean, holeAt = -1)}
   {@const tones = colored ? syllableColors(chars.map((c) => c.syl)) : []}
   {#each chars as c, j (j)}{#if j === holeAt}<span class="ch hole" aria-label="fehlendes Zeichen"
         ><span class="py">{numSyllableToMarked(c.syl)}</span><span class="hz">&#x3000;</span></span
       >{:else}<span class="ch"
-        ><span class="py">{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}">{c.ch}</span></span
+        ><span class="py" class:shift={!!c.base}>{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}">{c.ch}</span></span
       >{/if}{/each}
 {/snippet}
 
@@ -111,8 +121,9 @@
         !own && !peeked && 'no-py',
         peeked && 'peek',
       ]}
-      {#if canTap(key)}
-        <button class={cls} onclick={() => (ontap ? ontap(p.index, key) : tap(p.index, key))}>{@render charsOf(chars, colored, hole?.word === p.index ? hole.char : -1)}</button>
+      {@const lines = p.index === gap ? [] : shifts(p)}
+      {#if canTap(key, lines.length > 0)}
+        <button class={cls} onclick={(e) => (ontap && !onShift(e) ? ontap(p.index, key) : tap(e, p.index, key, lines))}>{@render charsOf(chars, colored, hole?.word === p.index ? hole.char : -1)}</button>
       {:else}
         <span class={cls}>{@render charsOf(chars, colored, hole?.word === p.index ? hole.char : -1)}</span>
       {/if}
@@ -178,6 +189,10 @@
   }
   .sentence:not(.pinyin) .py {
     display: none;
+  }
+  .word .py.shift {
+    color: var(--shift);
+    font-weight: 700;
   }
   /* Wort ohne Pinyin: Platz bleibt, damit die Zeichen in einer Höhe stehen und Aufdecken nichts verschiebt */
   .word.no-py .py {

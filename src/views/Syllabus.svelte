@@ -191,7 +191,7 @@
                           {@const level = data.wordLevel.get(k)}
                           <tr>
                             <td class="word"
-                              ><span class="py"><Pinyin n={w.n} /></span><span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span></td
+                              ><span class="py"><Pinyin tip s={w.s} n={w.n} /></span><span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span></td
                             >
                             <td class="de">{w.m}{#if level !== l.level}{' '}<span class="badge">{levelBadge(level, l.level)}</span>{/if}</td>
                           </tr>

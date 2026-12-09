@@ -86,8 +86,10 @@ describe('chinesische Stellen in deutschen Texten', () => {
 
   it('Wörter aus den Listen: Kurs zuerst, sonst die übrigen Listen, Schreibweise aus der Liste', () => {
     expect(pinyin('是 verbindet zwei Nomen')).toBe('shi4')
-    // 3.-Ton-Sandhi zeigt die App nicht an
-    expect(pinyin('Gruß: 你好')).toBe('ni3 hao3')
+    // Pinyin wie gesprochen: 3.-Ton-Sandhi mit Grundform
+    expect(pinyin('Gruß: 你好')).toBe('ni2 hao3')
+    const zh = zhTextParts('你好', reader).find((p) => p.kind === 'zh')
+    expect(zh?.kind === 'zh' && zh.words?.flat().map((c) => c.base)).toEqual(['ni3', undefined])
     // 看 kān gibt es erst in HSK 5: Im Kurs heißt es kàn
     expect(pinyin('看')).toBe('kan4')
     // 客气 steht nur in einer späteren Liste

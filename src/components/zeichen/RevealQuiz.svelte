@@ -8,6 +8,7 @@
   import Pinyin from '../Pinyin.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin } from '../../lib/pinyin/pinyin'
+  import { otherReadings } from '../../lib/pinyin/tone-shift'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
@@ -67,14 +68,14 @@
     <div class="answer" class:shown>
       {#if shown}
         {#if type === 'pinyin'}
-          <div class="main"><Pinyin n={word.n} /></div>
-          {#if word.a?.length}<div class="sub">{alsoPinyin(word.a)}</div>{/if}
+          <div class="main"><Pinyin tip s={word.s} n={word.n} /></div>
+          {#if otherReadings(word).length}<div class="sub">{alsoPinyin(otherReadings(word))}</div>{/if}
           <div class="sub">{word.m}</div>
           {#if also}<p class="also-line">{also}</p>{/if}
         {:else}
           <div class="main">{word.m}</div>
           {#if also}<p class="also-line">{also}</p>{/if}
-          {#if word.n}<div class="sub"><Pinyin n={word.n} /></div>{/if}
+          {#if word.n}<div class="sub"><Pinyin tip s={word.s} n={word.n} /></div>{/if}
         {/if}
       {:else}
         <div class="placeholder">Antwort im Kopf überlegen …</div>

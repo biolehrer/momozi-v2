@@ -6,6 +6,7 @@
   import Header from '../../components/Header.svelte'
   import Icon from '../../components/Icon.svelte'
   import RichText from '../../components/RichText.svelte'
+  import Pinyin from '../../components/Pinyin.svelte'
   import BausteinGlyph from '../../components/zeichen/BausteinGlyph.svelte'
   import { course, zhReaderFor } from '../../lib/course.svelte'
   import { displayPinyin } from '../../lib/pinyin/pinyin'
@@ -108,7 +109,7 @@
         >
           <span class="zh big" lang="zh-Hans">{c.ch}</span>
           {#if c.word}
-            <span class="word"><span class="zh" lang="zh-Hans">{c.word.s}</span> <span class="muted">{displayPinyin(c.word.n)}</span></span>
+            <span class="word"><span class="zh" lang="zh-Hans">{c.word.s}</span> <span class="muted"><Pinyin s={c.word.s} n={c.word.n} /></span></span>
             <span class="muted small meaning">{shortMeaning(c.word.m, 1, 24)}</span>
           {/if}
         </button>

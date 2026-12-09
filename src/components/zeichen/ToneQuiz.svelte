@@ -10,6 +10,7 @@
   import { app } from '../../lib/state.svelte'
   import { consume, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin, markedSyllables, splitNumeric, tonesOf } from '../../lib/pinyin/pinyin'
+  import { otherReadings, wordSyllables } from '../../lib/pinyin/tone-shift'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
@@ -31,8 +32,16 @@
   const tones = $derived(tonesOf(word.n))
   const syls = $derived(markedSyllables(word.n))
   const toneColors = $derived(!!app.settings.toneColors)
-  /** Hauptlesung und weitere richtige Lesungen (wahlweise neutral, Grundform von 一/不) mit gleicher Silbenzahl */
-  const variants = $derived([word.n, ...(word.a ?? [])].filter((v) => splitNumeric(v).length === tones.length))
+  /**
+   * Hauptlesung und weitere richtige Lesungen (wahlweise neutral, Grundform von 一/不) mit gleicher Silbenzahl, dazu das
+   * Wort wie gesprochen und in der Grundform: Bei 你好 zählt 3 wie 2, bei 不客气 4 wie 2 (lib/pinyin/tone-shift.ts).
+   */
+  const variants = $derived.by(() => {
+    const shifts = wordSyllables(word.s, word.n)
+    const said = shifts.map((x) => x.syl).join(' ')
+    const base = shifts.map((x) => x.base ?? x.syl).join(' ')
+    return [...new Set([word.n, ...(word.a ?? []), said, base])].filter((v) => splitNumeric(v).length === tones.length)
+  })
   /** Positionen, die abgefragt werden (Erhua-„r“ nicht) */
   const order = $derived(tones.map((t, i) => (t === null ? -1 : i)).filter((i) => i >= 0))
 
@@ -108,10 +117,10 @@
     {#if finished}
       <div class="summary card">
         <div class="pinyin-row">
-          <span class="pinyin"><Pinyin n={word.n} /></span>
+          <span class="pinyin"><Pinyin tip s={word.s} n={word.n} /></span>
           <WordSpeak {word} auto />
         </div>
-        {#if word.a?.length}<div class="muted small">{alsoPinyin(word.a)}</div>{/if}
+        {#if otherReadings(word).length}<div class="muted small">{alsoPinyin(otherReadings(word))}</div>{/if}
         <div class="muted">{word.m}</div>
         {#if also}<p class="also-line">{also}</p>{/if}
         <div class="verdict" class:ok={wrongCount === 0}>

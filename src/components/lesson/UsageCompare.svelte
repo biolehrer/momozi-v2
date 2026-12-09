@@ -67,7 +67,7 @@
                 {@const w = data.words.get(k)}
                 {#if w}
                   <span class="word">
-                    {#if pinyin}<span class="py"><Pinyin n={w.n} /></span>{/if}
+                    {#if pinyin}<span class="py"><Pinyin s={w.s} n={w.n} /></span>{/if}
                     <span class="hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
                   </span>
                   <SpeakButton size="sm" onclick={() => playKey(k)} active={audio.playing === k} disabled={!audio.ready || !hasWordAudio(k)} />
@@ -94,7 +94,7 @@
             onclick={() => choose(k)}
           >
             <kbd class="key">{i + 1}</kbd>
-            {#if pinyin || chosen}<span class="opt-py"><Pinyin n={o.n} /></span>{/if}
+            {#if pinyin || chosen}<span class="opt-py"><Pinyin s={o.s} n={o.n} /></span>{/if}
             <span class="opt-hz" lang="zh-Hans"><Hanzi s={o.s} n={o.n} /></span>
             <OptionMark mark={!chosen ? null : k === q.answer ? 'good' : chosen === k ? 'bad' : null} />
           </button>

@@ -970,7 +970,7 @@ export function checkCourse(input: CourseInput): CourseReport {
         // Pinyin in Klammern ist die Lesung, die über den Zeichen erscheint: muss zu den Zeichen passen
         if (part.words && parts[i + 1]?.kind === 'reading') {
           const read = part.words.flat().filter((ch) => ch.syl)
-          const problems = checkPinyin(read.map((ch) => ch.ch).join(''), read.map((ch) => ch.syl).join(' '), readings, exceptions)
+          const problems = checkPinyin(read.map((ch) => ch.ch).join(''), read.map((ch) => ch.base ?? ch.syl).join(' '), readings, exceptions)
           c.add(`${file} ${id}`, problems.map((x) => `${label}: Pinyin in Klammern hinter „${part.text}“: ${x}`))
         }
       })

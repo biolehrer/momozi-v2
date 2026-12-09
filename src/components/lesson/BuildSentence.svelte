@@ -232,7 +232,7 @@
           onpointerdown={(e) => down(e, id)}
           onclick={() => tap(id)}
         >
-          {#if showsPinyin(pinyin, tiles[id].key)}<span class="t-py"><Pinyin n={tiles[id].w.n} /></span>{/if}
+          {#if showsPinyin(pinyin, tiles[id].key)}<span class="t-py"><Pinyin s={tiles[id].w.s} n={tiles[id].w.n} /></span>{/if}
           <span class="t-hz" lang="zh-Hans"><Hanzi s={tiles[id].w.s} n={tiles[id].w.n} /></span>
         </button>
         {#if part.marks}<span class="punct" lang="zh-Hans" aria-hidden="true">{part.marks}</span>{/if}
@@ -253,7 +253,7 @@
         disabled={chosen.includes(t.id) || checked !== null}
         onclick={() => tap(t.id)}
       >
-        {#if showsPinyin(pinyin, t.key)}<span class="t-py"><Pinyin n={t.w.n} /></span>{/if}
+        {#if showsPinyin(pinyin, t.key)}<span class="t-py"><Pinyin s={t.w.s} n={t.w.n} /></span>{/if}
         <span class="t-hz" lang="zh-Hans"><Hanzi s={t.w.s} n={t.w.n} color={!chosen.includes(t.id)} /></span>
       </button>
     {/each}

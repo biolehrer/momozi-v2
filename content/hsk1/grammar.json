@@ -39,7 +39,7 @@
       "summary": "Stehen zwei 3. Töne direkt hintereinander, spricht man den ersten wie einen 2. Ton: 你好 klingt ní hǎo.",
       "explain": [
         "你 nǐ und 好 hǎo haben beide den 3. Ton. Direkt hintereinander geht der erste nach oben wie ein 2. Ton: 你好 klingt ní hǎo, nicht zweimal tief.",
-        "Geschrieben wird weiter nǐ hǎo. So steht es im Wörterbuch und im Pinyin der App; die Aufnahmen sprechen die Änderung mit.",
+        "Im Wörterbuch steht weiter nǐ hǎo. Die App schreibt, was man hört, also ní, und färbt die Silbe orange, weil sie anders klingt als im Wörterbuch. Antippen zeigt die Grundform.",
         "Steht ein leichter Ton dazwischen, ändert sich nichts: 你们好 bleibt nǐmen hǎo, weil 们 im neutralen Ton dazwischen steht.",
         "Die Regel gilt überall, wo zwei 3. Töne zusammentreffen, auch über Wortgrenzen hinweg. Längere Ketten wie 我很好 kommen in Lektion {lektion:h1-g14}.",
         "Wie die vier Töne klingen und wie man sie übt, steht im Bereich „Töne“ unter „Üben“."
@@ -60,7 +60,7 @@
         "h1-l01-s04"
       ],
       "pitfalls": [
-        "Beim Nachschlagen und Tippen gilt die Grundform: nǐ hǎo, nicht ní hǎo."
+        "Im Wörterbuch steht die Grundform: Wer nachschlägt, findet 你好 unter nǐ hǎo, nicht unter ní hǎo."
       ],
       "level": 1,
       "reviewed": {
@@ -243,7 +243,7 @@
       "explain": [
         "不 (bù) steht direkt vor dem Wort, das es verneint: 我是老师。 → 我不是老师。 Ich bin kein Lehrer.",
         "Mit 不是 antwortet man auch kurz mit „Nein“: 你是老师吗？ – 不是。",
-        "Tonwechsel: Vor einem Wort im 4. Ton spricht man 不 im 2. Ton: 不是 bú shì, 不客气 bú kèqi. Vor allen anderen Tönen bleibt es bù. Die App zeigt den gesprochenen Ton an.",
+        "Tonwechsel: Vor einem Wort im 4. Ton spricht man 不 im 2. Ton: 不是 bú shì, 不客气 bú kèqi. Vor allen anderen Tönen bleibt es bù. Die App zeigt den gesprochenen Ton orange an; im Wörterbuch steht bù.",
         "Deutsch hat „nicht“ und „kein“; Chinesisch hat für beides vor 是 einfach 不."
       ],
       "patterns": [
@@ -823,7 +823,7 @@
         "Allein, beim Zählen, am Ende einer Zahl und in Ordnungszahlen bleibt es yī: 一, 十一, 第一.",
         "Vor einem 4. Ton wird es yí, auch vor 个 (eigentlich gè): 一个 yí ge.",
         "Vor dem 1., 2. und 3. Ton wird es yì: 一百 yìbǎi, 一千 yìqiān.",
-        "Die App zeigt beim Pinyin den gesprochenen Ton von 一 und 不, wie die meisten Lehrbücher."
+        "Die App zeigt beim Pinyin den gesprochenen Ton von 一 und 不 orange an; im Wörterbuch stehen yī und bù."
       ],
       "patterns": [
         {

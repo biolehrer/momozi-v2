@@ -144,7 +144,7 @@
         <div class="list-item">
           <span class="zh chars" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
           <span class="grow">
-            <span class="pinyin"><Pinyin n={w.n} /></span>
+            <span class="pinyin"><Pinyin s={w.s} n={w.n} /></span>
             <span class="muted small ellipsis meaning">{w.m}</span>
           </span>
           {#if !course.data?.words.has(wordKey(w))}<span class="badge dict">ungeprüft</span>{/if}

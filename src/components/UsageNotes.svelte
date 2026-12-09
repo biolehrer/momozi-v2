@@ -25,7 +25,7 @@
         <span class="words" lang="zh-Hans"
           >{#each line.words as k, j (k)}{@const w = data?.words.get(k)}{#if w}{#if j}<span class="sep"> / </span>{/if}<span class="hz"
                 ><Hanzi s={w.s} n={w.n} /></span
-              ><span class="py"><Pinyin n={w.n} /></span>{/if}{/each}</span
+              ><span class="py"><Pinyin tip s={w.s} n={w.n} /></span>{/if}{/each}</span
         >
         <RichText text={line.text} {reader} {pinyin} />
       </p>

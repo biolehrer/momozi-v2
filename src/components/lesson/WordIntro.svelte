@@ -54,7 +54,7 @@
   <div class="ex-side">
   <p class="ex-label">Neues Wort</p>
   <div class="prompt">
-    <div class="py-big"><Pinyin n={w.n} /></div>
+    <div class="py-big"><Pinyin tip s={w.s} n={w.n} /></div>
     {#key key}<IntroHanzi bind:this={writer} bind:playable bind:writing s={w.s} n={w.n} parts={data.parts.get(key)} />{/key}
     <div class="buttons">
       <SpeakButton onclick={() => playKey(key)} active={audio.playing === key} disabled={!audio.ready || !hasWordAudio(key)} />
