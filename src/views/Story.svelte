@@ -92,7 +92,7 @@
     type ChoiceOption,
     type LineHelp,
   } from '../lib/story'
-  import type { TextLine } from '../lib/content'
+  import type { TextLine, TextTask, TextZh } from '../lib/content'
 
   const data = course.data!
   const id = route.query.get('id') ?? ''
@@ -421,6 +421,9 @@
     return line && voiced(line) ? line : undefined
   }
 
+  /** Frage auf Chinesisch mit eigener Aufnahme (auch in Geschichten): wird vorgelesen, außer bei „Gerade nicht hören“ */
+  const zhVoiced = (t: TextTask | undefined): t is TextZh => t?.type === 'zh' && !hearing.paused && !!sentenceAudioUrl(t.q)
+
   /** Aufgabe `i` (ab 0) zeigen, von oben; ihre Zeile zum Hören spielt gleich (wenn sie darf) */
   async function showQuestion(i: number) {
     current = i
@@ -430,7 +433,9 @@
     toTop()
     questionHead?.focus()
     const line = taskLine(i)
+    const t = tasks[i]
     if (line && autoplayOn()) void playSentence(line)
+    else if (zhVoiced(t) && autoplayOn()) void playSentence(t.q)
   }
 
   /** zum Text, zum ersten Lesen oder Nachschlagen; ein Gespräch beginnt beim ersten Mal mit seiner ersten Nachricht */
@@ -828,6 +833,10 @@
             <h2 class="q zh-q" id="question-head" tabindex="-1" bind:this={questionHead}>
               <span class="zh-ask" lang="zh-Hans">问</span>
               <SentenceText s={t.q} {pinyin} size="md" tappable={false} />
+              {#if zhVoiced(t)}
+                {@const q = t.q}
+                <SpeakButton size="md" label="Frage anhören" active={audio.playing === `s:${q.id}`} disabled={!audio.ready} onclick={() => playSentence(q)} />
+              {/if}
             </h2>
             {#if a.solved}<p class="muted zh-de">{t.q.de}</p>{/if}
             <div class="options one zh-options">
@@ -1752,6 +1761,8 @@
     font-weight: inherit;
   }
   .zh-q :global(.sentence) {
+    flex: 1;
+    min-width: 0;
     justify-content: flex-start;
   }
   .zh-ask {
