@@ -163,13 +163,19 @@ export interface MeaningRules {
 /**
  * Regeln für ein Wort `target` nach der deutschen Bedeutung, aus den Wörtern der HSK-Listen (`words`) und dem, was man
  * gelernt hat (`learned`). Nach dem Gehörten gibt es keine Alternativen: Was genau so klingt, steht dort gar nicht zur
- * Wahl (imeCandidates mit `audio`), und ein Wort mit derselben Bedeutung klänge anders.
+ * Wahl (imeCandidates mit `audio`), und ein Wort mit derselben Bedeutung klänge anders. `apart`: Wörter, deren
+ * Unterschied der Kurs eigens lehrt (Wortgruppen, lib/word-usage.ts: 对不起 und 不好意思), zählen nicht füreinander.
  */
-export function meaningRules(target: Word, words: Iterable<Word>, learned: (w: Word) => boolean): MeaningRules {
+export function meaningRules(
+  target: Word,
+  words: Iterable<Word>,
+  learned: (w: Word) => boolean,
+  apart: (a: Word, b: Word) => boolean = () => false,
+): MeaningRules {
   const alternatives = new Set<string>()
   const unknown = new Set<string>()
   for (const w of words) {
-    if (w.s === target.s || !sameMeaning(target, w)) continue
+    if (w.s === target.s || !sameMeaning(target, w) || apart(target, w)) continue
     if (learned(w)) alternatives.add(w.s)
     else unknown.add(w.s)
   }

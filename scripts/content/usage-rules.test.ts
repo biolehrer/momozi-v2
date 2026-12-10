@@ -6,8 +6,8 @@ import { checkWordUsage } from './usage-rules'
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
   W('我', 'wo3', 'ich'),
-  W('对不起', 'dui4 bu5 qi3', 'Entschuldigung!; es tut mir leid'),
-  W('不好意思', 'bu4 hao3 yi4 si5', 'Entschuldigung!; verlegen sein'),
+  W('对不起', 'dui4 bu5 qi3', 'Entschuldigung! (echter Fehler); es tut mir leid'),
+  W('不好意思', 'bu4 hao3 yi4 si5', 'Entschuldigung! (Ansprechen, Stören); verlegen sein'),
   W('谢谢', 'xie4 xie5', 'danke'),
   W('老师', 'lao3 shi1', 'Lehrer(in)'),
   W('好', 'hao3', 'gut'),
@@ -84,6 +84,14 @@ describe('checkWordUsage', () => {
     expect(problems).toContain('id in Kleinbuchstaben')
     expect(problems).toContain('de: 40 Zeichen')
     expect(problems).toContain('200 Zeichen, höchstens 150')
+  })
+
+  it('verlangt verschiedene erste Bedeutungen für Wörter verschiedener Zeilen', () => {
+    const same = new Map(words)
+    same.set('不好意思|bu4 hao3 yi4 si5', { s: '不好意思', n: 'bu4 hao3 yi4 si5', m: 'Entschuldigung! (echter Fehler); verlegen sein' })
+    expect(checkWordUsage(FILE, valid(), { ...ctx, words: same }).problems).toEqual([
+      `${FILE}: Gruppe entschuldigung: 不好意思 hat dieselbe erste Bedeutung „Entschuldigung! (echter Fehler)“ wie ein Wort aus Zeile 1; in word-meanings.json schärfen`,
+    ])
   })
 
   it('verlangt je Zeile einen Kurzhinweis, der unterscheidet', () => {

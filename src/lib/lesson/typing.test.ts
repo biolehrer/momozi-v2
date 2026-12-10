@@ -182,6 +182,14 @@ describe('nach der Bedeutung', () => {
     expect(rules.exclude('知道')).toBe(false)
   })
 
+  it('Wörter, deren Unterschied der Kurs lehrt (apart), zählen nicht als Alternative', () => {
+    const duibuqi = W('对不起', 'dui4 bu5 qi3', 'Es tut mir leid!; Entschuldigung!')
+    const buhaoyisi = W('不好意思', 'bu4 hao3 yi4 si5', 'Entschuldigung! (kleines Sorry); verlegen sein')
+    expect(meaningRules(buhaoyisi, [duibuqi, buhaoyisi], () => true).alternatives).toEqual(['对不起'])
+    const apart = (a: Word, b: Word) => [a.s, b.s].sort().join() === ['不好意思', '对不起'].sort().join()
+    expect(meaningRules(buhaoyisi, [duibuqi, buhaoyisi], () => true, apart).alternatives).toEqual([])
+  })
+
   it('Leiste aus den HSK-Listen, je Kurs einmal gebaut', () => {
     const map = new Map(words.map((w) => [`${w.s}|${w.n}`, w]))
     const levels = new Map([...map.keys()].map((k, i) => [k, i + 1]))

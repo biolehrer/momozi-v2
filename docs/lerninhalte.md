@@ -16,6 +16,7 @@ Wie Lektionen, Sätze, Grammatik, Texte und Aussprache in Momozì 2 aufgebaut si
 | `content/hsk<N>/exam.json` | Aufgaben für den Abschlusstest im Format der HSK-Prüfung |
 | `content/hsk<N>/word-parts.json` | Zerlegung mehrsilbiger Wörter für die Karte „Neues Wort“ (你好 → 你 du + 好 gut) |
 | `content/hsk<N>/word-usage.json` | Gebrauch von Wörtern und Gruppen mit gleicher deutscher Bedeutung (对不起/不好意思) |
+| `content/hsk<N>/word-meanings.json` | Geschärfte Bedeutungen für Wörter einer Gruppe, die sonst gleich übersetzt wären |
 | `content/hsk<N>/recap.json` | Abschluss jeder Einheit: Zeichen der Einheit und „Das kannst du jetzt“ |
 | `content/hsk<N>/bausteine.json` | Bausteine der Zeichen, die eine Einheit schreiben lässt (ab HSK 2) |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter) |
@@ -366,6 +367,20 @@ Auf der Karte „Neues Wort“ schreibt sich jedes Zeichen beim Erscheinen selbs
 - Nur Wörter, bei denen die Zerlegung hilft und nicht in die Irre führt. Undurchsichtige Wörter (对不起, 什么, 知道) und Verdopplungen (哥哥, 妈妈) bleiben ohne Eintrag.
 - `npm run check:content` prüft Form und Prüfvermerk (`scripts/content/parts-rules.ts`). Ob eine Bedeutung stimmt, prüft der Mensch.
 
+## word-meanings.json
+
+Die HSK-Listen kommen unverändert aus Momozì, und dort heißen manche Wörter einer Gruppe gleich: 对不起 und 不好意思 beide „Entschuldigung!“, 能 und 可以 beide „können; dürfen“. Die App zeigt in Antworten, Paaren und Abfragen die erste Bedeutung; die muss sie unterscheiden. Dafür ersetzt je Stufe eine Datei die Bedeutung dieser Wörter, beim Laden der Listen (`src/lib/data.ts`, `src/lib/word-meanings.ts`), also in der ganzen App gleich.
+
+```json
+{ "level": 1, "reviewed": { "by": "Claude", "date": "2026-12-10" },
+  "meanings": {
+    "对不起|dui4 bu5 qi3": { "m": "Es tut mir leid!; Entschuldigung!", "was": "Entschuldigung!; es tut mir leid" } } }
+```
+
+- Schlüssel wie in der HSK-Liste der Stufe (Zeichen|Pinyin), `was` die Bedeutung aus der Liste. Ändert ein neuer Import sie, wirkt die Schärfung nicht mehr, und die Prüfung meldet sie zum Nachsehen.
+- Die Schärfung behält einen Begriff der alten Bedeutung, mit Zusatz in Klammern oder in anderer Reihenfolge („Es tut mir leid!; Entschuldigung!“). So gelten die Wörter weiter als gleichbedeutend und werden nie Ablenker füreinander. Beim Tippen nach der Bedeutung zählt ein anderes Wort derselben Gruppe (andere Zeile in word-usage.json) nicht als richtige Alternative: Den Unterschied lehrt der Kurs ja gerade.
+- `npm run check:content` prüft das (`scripts/content/meaning-rules.ts`), und `usage-rules.ts` verlangt, dass Wörter verschiedener Zeilen einer Gruppe verschiedene erste Bedeutungen haben.
+
 ## word-usage.json
 
 Viele Wörter teilen sich auf Deutsch eine Bedeutung, werden aber verschieden gebraucht: 对不起 und 不好意思 heißen beide „Entschuldigung“, 会, 能 und 可以 „können“, 二 und 两 „zwei“. Und bei Floskeln und Antwortwörtern (没事, 不客气) sagt die Übersetzung allein wenig darüber, wann man sie sagt. Dafür gibt es je Stufe eine Datei mit dem Gebrauch (Typen und Anzeige-Logik: `src/lib/word-usage.ts`).
@@ -594,6 +609,7 @@ Ein Hinweis kommt bei seinem ersten Anlass, nie zwei auf einmal und nie mitten i
 | Grammatik üben | `practice-rules.ts` | `grammar-practice.json` |
 | Zerlegung | `parts-rules.ts` | `word-parts.json` |
 | Gebrauch und Wortgruppen | `usage-rules.ts` | `word-usage.json` |
+| Geschärfte Bedeutungen | `meaning-rules.ts` | `word-meanings.json` |
 | Abschluss der Einheiten | `recap-rules.ts` | `recap.json` |
 | Lernpfad (Bausteine) | `baustein-rules.ts`, `zerlegung.ts` | `bausteine.json` |
 | Töne, Pinyin, Aussprache | `tone-rules.ts`, `pinyin-rules.ts`, `aussprache-rules.ts` | `toene.json`, `pinyin.json`, `aussprache.json` |
