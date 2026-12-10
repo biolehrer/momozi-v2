@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { compareGroups, compareView, introOrder, referenceView, usageCue, usageIndex, usageView, type WordUsageFile } from './word-usage'
+import { compareGroups, compareView, introOrder, referenceView, taughtApart, usageCue, usageIndex, usageView, type WordUsageFile } from './word-usage'
 
 const lesson = (words: string[], extra: string[] = [], parts?: { words?: string[]; extra?: string[] }[]) => ({
   words,
@@ -149,5 +149,12 @@ describe('usageCue', () => {
 
   it('ist leer für Wörter ohne Gruppe', () => {
     expect(usageCue('谢谢|xie4 xie5', index)).toBe('')
+  })
+})
+
+describe('taughtApart', () => {
+  it('trennt Wörter verschiedener Zeilen einer Gruppe, nicht Wörter ohne gemeinsame Gruppe', () => {
+    expect(taughtApart('对不起|dui4 bu5 qi3', '不好意思|bu4 hao3 yi4 si5', index)).toBe(true)
+    expect(taughtApart('对不起|dui4 bu5 qi3', '谢谢|xie4 xie5', index)).toBe(false)
   })
 })

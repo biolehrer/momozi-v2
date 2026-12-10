@@ -9,7 +9,7 @@ Momozì 2 ist eine Chinesisch-Lernapp für deutsche Muttersprachler (Überblick 
 - Korrektheit geht vor Tempo. Zeichen, Pinyin, Töne, Grammatik und deutsche Übersetzungen werden geprüft, bevor sie in die App kommen; Inhalte ohne Prüfvermerk erscheinen nicht.
 - Die Lernsätze handeln von festen Figuren, und jede Lektion spielt in einer Alltagsszene. Profile und Szenenplan: `docs/figuren-und-szenen.md`; neue Sätze müssen dazu passen.
 - Das Wörterbuch `public/data/dict.json` (HanDeDict) ist ungeprüft und bleibt in der App so gekennzeichnet. Was daraus in geprüfte Inhalte übernommen wird, muss vorher gegengeprüft sein.
-- Die HSK-Wortlisten kommen per `npm run import-words` aus Momozì und werden hier nicht von Hand geändert. Das Repo biolehrer/momozi wird nur gelesen.
+- Die HSK-Wortlisten kommen per `npm run import-words` aus Momozì und werden hier nicht von Hand geändert. Das Repo biolehrer/momozi wird nur gelesen. Wo Wörter einer Wortgruppe gleich übersetzt sind, schärft `content/hskN/word-meanings.json` die Bedeutung (docs/lerninhalte.md).
 
 ## Prüfungen
 

@@ -6,7 +6,7 @@
 
 import fs from 'node:fs'
 import path from 'node:path'
-import { buildPath, type LessonFile, type Sentence } from '../src/lib/content.ts'
+import { buildPath, isReviewed, type LessonFile, type Sentence } from '../src/lib/content.ts'
 import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } from '../src/lib/types.ts'
 import { DERIVED_STROKES } from '../src/lib/zeichen/derived-strokes.ts'
 import { checkAussprache } from './content/aussprache-rules.ts'
@@ -16,6 +16,7 @@ import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
 import { checkWordParts } from './content/parts-rules.ts'
 import { checkWordUsage } from './content/usage-rules.ts'
+import { checkWordMeanings } from './content/meaning-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkPlans, courseIndex, type CourseFiles } from './content/plan-rules.ts'
 import { checkGrammarPractice } from './content/practice-rules.ts'
@@ -27,6 +28,7 @@ import { checkZeichenNodes } from './content/zeichen-rules.ts'
 import { Zerlegung } from './content/zerlegung.ts'
 import { zhReader } from '../src/lib/zh-text.ts'
 import { WordsWithForms } from '../src/lib/word-forms.ts'
+import { applyMeanings, type WordMeaningsFile } from '../src/lib/word-meanings.ts'
 import {
   buildReadings,
   checkDictFormat,
@@ -103,11 +105,17 @@ section('HSK-Wortlisten', () => {
 
 section('Herkunft', () => ({ summary: 'sources.json', problems: checkSources(readJson('public/data/sources.json')) }))
 
-// Wörter der HSK-Listen für die Prüfungen der Lerninhalte
+// Wörter der HSK-Listen für die Prüfungen der Lerninhalte, mit den geschärften Bedeutungen (content/hskN/word-meanings.json,
+// src/lib/word-meanings.ts) wie in der App
 const hsk = new Map<string, { word: Word; level: number }>()
 for (const f of files.filter((f) => /^public\/data\/words\/hsk\d+\.json$/.test(f))) {
   const list = readJson<WordList>(f)
-  for (const word of list.words ?? []) hsk.set(wordKey(word), { word, level: list.level })
+  const raw = new Map((list.words ?? []).map((w) => [`${w.s}|${w.n}`, w]))
+  const fixFile = `content/hsk${list.level}/word-meanings.json`
+  const fixes = files.includes(fixFile) ? readJson<WordMeaningsFile>(fixFile) : undefined
+  if (fixes) section(`Geschärfte Bedeutungen HSK ${list.level}`, () => checkWordMeanings(fixFile, fixes, raw, today))
+  const fixed = fixes && isReviewed(fixes.reviewed, today) ? fixes.meanings : undefined
+  for (const word of applyMeanings(list.words ?? [], fixed)) hsk.set(wordKey(word), { word, level: list.level })
 }
 const EXTRA = 'content/extra-words.json'
 /** Ausnahmen von der Grenze für Zusatzwörter je Lektion (nur mit Freigabe des Nutzers) */
@@ -351,7 +359,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|word-usage|recap|bausteine)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|word-usage|word-meanings|recap|bausteine)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,

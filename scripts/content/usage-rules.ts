@@ -8,10 +8,12 @@
 // - Chinesisch in den Texten: eindeutiges Pinyin wie in den Grammatiktexten (src/lib/zh-text.ts), und nur Wörter,
 //   die man an der Stelle kennt, an der der Text erscheint (auf der Karte des Wortes selbst, im Einschub nach einem
 //   späteren Wort seiner Gruppe).
+// - Erste Bedeutung: Wörter verschiedener Zeilen einer Gruppe unterscheiden sich schon in der ersten Bedeutung (nach
+//   den Schärfungen aus word-meanings.json, src/lib/word-meanings.ts).
 // - Vollständigkeit: Zwei Wörter des Pfads dieser Stufe, die sich eine deutsche Bedeutung teilen (sameMeaning, wie
 //   bei den Ablenkern), stehen in derselben Gruppe oder zusammen unter `distinct` mit Begründung. So rutscht beim Bau
 //   einer neuen Stufe kein Paar wie 对不起/不好意思 ohne Hinweis durch.
-import { sameMeaning } from '../../src/lib/lesson/distractors.ts'
+import { sameMeaning, shortMeaning } from '../../src/lib/lesson/distractors.ts'
 import type { Word } from '../../src/lib/types.ts'
 import { compareGroups, compareView, introOrder, usageIndex, usageView, type UsageQuiz, type WordUsageFile } from '../../src/lib/word-usage.ts'
 import { zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
@@ -159,6 +161,17 @@ export function checkWordUsage(file: string, data: unknown, ctx: UsageContext): 
       }
       if (checkText(`${at}: text`, l.text, MAX_LINE) && cueOk && good.length) lines.push({ words: good, text: l.text as string, cue: l.cue as string })
     }
+    // Erste Bedeutungen (Antworten, Paare, Abfragen): Wörter verschiedener Zeilen müssen sich schon dort unterscheiden,
+    // sonst zeigt die App 对不起 und 不好意思 beide als „Entschuldigung!“ (Schärfung: word-meanings.json)
+    const firstOf = new Map<string, number>()
+    for (const [j, l] of lines.entries())
+      for (const k of l.words) {
+        const first = shortMeaning(ctx.words.get(k)!.m)
+        const other = firstOf.get(first)
+        if (other !== undefined && other !== j)
+          p(`${where}: ${label(k)} hat dieselbe erste Bedeutung „${first}“ wie ein Wort aus Zeile ${other + 1}; in word-meanings.json schärfen`)
+        else firstOf.set(first, j)
+      }
     // Fragen „Was passt besser?“: Lage auf Deutsch, eine Antwort und mindestens ein Wort, das nicht passt, alle aus der Gruppe
     const quiz: UsageQuiz[] = []
     if (g.quiz !== undefined && !Array.isArray(g.quiz)) p(`${where}: quiz: Liste erwartet`)

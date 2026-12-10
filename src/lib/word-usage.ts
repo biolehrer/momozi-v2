@@ -78,6 +78,15 @@ export function usageCue(key: string, index: UsageIndex): string {
   return cues.join(CUE_SEP)
 }
 
+/** Stehen zwei Wörter in einer Gruppe auf verschiedenen Zeilen? Dann lehrt der Kurs ihren Unterschied. */
+export function taughtApart(a: string, b: string, index: UsageIndex): boolean {
+  return (index.groupsOf.get(a) ?? []).some((g) => {
+    const la = g.lines.findIndex((l) => l.words.includes(a))
+    const lb = g.lines.findIndex((l) => l.words.includes(b))
+    return lb >= 0 && la !== lb
+  })
+}
+
 /** Gebrauch und Gruppen aller geladenen Stufen, nach Wort nachschlagbar */
 export interface UsageIndex {
   usage: ReadonlyMap<string, string>

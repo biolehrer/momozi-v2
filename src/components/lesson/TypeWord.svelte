@@ -16,6 +16,7 @@
   // Am Rechner tippt man direkt: Buchstaben, ü, ', Löschtaste, Leertaste, 1–9 (Zeichen der Leiste), Enter (prüfen). Die Tastatur steht unten fest; ein Platzhalter
   // gleicher Höhe hält den Inhalt darüber frei. Die Tastatur selbst ist components/LetterKeys.svelte.
   import UsageCue from '../UsageCue.svelte'
+  import { taughtApart } from '../../lib/word-usage'
   import { onMount } from 'svelte'
   import LetterKeys from '../LetterKeys.svelte'
   import SpeakButton from '../SpeakButton.svelte'
@@ -85,6 +86,7 @@
           w,
           [...data.wordLevel.keys()].flatMap((k) => data.words.get(k) ?? []),
           (x) => learned.has(x),
+          (a, b) => taughtApart(wordKey(a), wordKey(b), data.usage),
         )
       : undefined,
   )
