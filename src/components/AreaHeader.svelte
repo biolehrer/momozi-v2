@@ -13,8 +13,13 @@
     tabs = [],
     onTab,
     actions,
+    backTo = '/ueben',
+    backLabel = 'Üben',
   }: {
     title: string
+    /** wohin Zurück führt, wenn es keinen Verlauf gibt (Bausteine liegen in „Zeichen üben“, nicht direkt unter „Üben“) */
+    backTo?: string
+    backLabel?: string
     tabs?: readonly { path: string; label: string }[]
     /** Wechsel zu einem Reiter (Folienwechsel, lib/zeichen/slide.ts) */
     onTab?: (path: string) => void
@@ -25,7 +30,7 @@
 <header class="header area-head" class:with-tabs={tabs.length > 0}>
   <div class="inner">
     <div class="row">
-      <button class="icon-btn" onclick={() => back('/ueben')} aria-label="Zurück zu Üben">
+      <button class="icon-btn" onclick={() => back(backTo)} aria-label="Zurück zu {backLabel}">
         <Icon name="back" />
       </button>
       <h1 class="title ellipsis">{title}</h1>

@@ -492,7 +492,7 @@ export const BAUSTEIN_PLACES = ['links', 'oben', 'unten', 'links unten', 'links 
 export type BausteinPlace = (typeof BAUSTEIN_PLACES)[number]
 
 /**
- * Angaben zu einem Baustein für den Reiter „Bausteine“ unter „Zeichen üben“ (content/bausteine.json, für alle Stufen):
+ * Angaben zu einem Baustein für die Seite „Bausteine“ unter „Zeichen üben“ (content/bausteine.json, für alle Stufen):
  * Grundform, wenn er im Zeichen anders aussieht als allein (氵 und 水), feste Stelle im Zeichen und ein kurzer Merksatz.
  * Bedeutung und Zeichen stehen in den Dateien der Stufen (BausteinFile).
  */

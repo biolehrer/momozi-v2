@@ -1,10 +1,12 @@
 <script lang="ts">
   // Reiter „Schreiben“ (#/zeichen). Beim ersten Öffnen erklärt Momo kurz, was man hier tut. Eine Karte mit dem Lernstand der gewählten Quelle: oben die Aufklapp-Auswahl
   // (Zeichen aus den Lektionen oder Meine Decks, lib/zeichen/settings.ts), dann wie viele Wörter gelernt sind,
-  // aufgeteilt in sicher, am Lernen und noch neu, was heute fällig ist und welche Zeichen als Nächstes kommen. Unten „Üben starten“ (oder eine offene Runde fortsetzen) und darüber klein „Frei zeichnen“. Die Zahlen rechnet
+  // aufgeteilt in sicher, am Lernen und noch neu, was heute fällig ist und welche Zeichen als Nächstes kommen. Ab HSK 2 darunter die Zeile
+  // „Bausteine“ (Bausteine.svelte), der einzige Weg dorthin. Unten „Üben starten“ (oder eine offene Runde fortsetzen) und darüber klein „Frei zeichnen“. Die Zahlen rechnet
   // lib/zeichen/plan.ts.
   import Hanzi from '../../components/Hanzi.svelte'
   import Icon from '../../components/Icon.svelte'
+  import BausteinGlyph from '../../components/zeichen/BausteinGlyph.svelte'
   import SourceMenu from '../../components/zeichen/SourceMenu.svelte'
   import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
@@ -12,7 +14,7 @@
   import type { Overview } from '../../lib/zeichen/plan'
   import { sessionMatches } from '../../lib/zeichen/settings'
   import { introducedKeys, overview, resumableSession } from '../../lib/zeichen/srs'
-  import { deckName, lessonWords, practiceDecks, setSource, zeichen } from '../../lib/zeichen/state.svelte'
+  import { deckName, lessonWords, practiceDecks, reachedBausteine, setSource, zeichen } from '../../lib/zeichen/state.svelte'
   import type { PracticeSource } from '../../lib/zeichen/types'
 
   let ov = $state<Overview | null>(null)
@@ -161,15 +163,34 @@
     {/if}
   </section>
 
+  {#if reachedBausteine().length}
+    <div class="list bausteine">
+      <button class="list-item" onclick={() => go('/zeichen/bausteine')}>
+        <span class="b-icon"><BausteinGlyph part="氵" /></span>
+        <span class="grow">
+          <span class="block b-title">Bausteine</span>
+          <span class="muted small block">Teile der Zeichen und was sie bedeuten</span>
+        </span>
+        <Icon name="chevron" size={20} />
+      </button>
+    </div>
+  {/if}
 </div>
 
 <div class="dock tall">
   <div class="dock-inner stacked">
-    {#if canSketch}
-      <button class="sketch" onclick={() => go('/zeichen/frei')}>
-        <Icon name="pencil" size={18} /> Frei zeichnen
-      </button>
-    {/if}
+    <div class="links">
+      {#if canSketch}
+        <button class="sketch" onclick={() => go('/zeichen/frei')}>
+          <Icon name="pencil" size={18} /> Frei zeichnen
+        </button>
+      {/if}
+      {#if reachedBausteine().length}
+        <button class="sketch b-link" onclick={() => go('/zeichen/bausteine')}>
+          <span class="b-mini"><BausteinGlyph part="氵" /></span> Bausteine
+        </button>
+      {/if}
+    </div>
     {#if resumeLeft > 0}
       <button class="btn primary" onclick={() => go('/zeichen/ueben?fortsetzen=1')}>
         Weiter üben{resumeDeck ? `: ${resumeDeck}` : ''} ({resumeLeft})
@@ -190,6 +211,46 @@
     flex-direction: column;
     gap: 14px;
     padding-bottom: calc(var(--tabbar-space) + 138px);
+  }
+  /* Bausteine (ab HSK 2): eine Zeile unter dem Lernstand, der Baustein im getönten Kreis wie die Kacheln unter „Üben“.
+     Wo die Höhe dafür nicht reicht (kleine Handys), steht stattdessen ein kurzer Link neben „Frei zeichnen“, damit die
+     Seite ohne Scrollen passt. */
+  .sketch.b-link {
+    display: none;
+  }
+  .b-mini {
+    color: var(--good);
+    font-size: 1.15rem;
+  }
+  @media (max-height: 719px) {
+    .bausteine {
+      display: none;
+    }
+    .sketch.b-link {
+      display: inline-flex;
+    }
+  }
+  .links {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+  }
+  .bausteine .list-item {
+    min-height: 0;
+  }
+  .b-icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: color-mix(in oklab, var(--good) 14%, var(--surface));
+    color: var(--good);
+    font-size: 1.6rem;
+  }
+  .b-title {
+    font-weight: 650;
   }
   .stand {
     display: flex;

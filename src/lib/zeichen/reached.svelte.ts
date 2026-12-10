@@ -1,4 +1,4 @@
-// Bausteine bis zur erreichten Einheit (Reiter „Bausteine“ unter „Zeichen üben“ und Kachel „Bausteine“ unter „Üben“,
+// Bausteine bis zur erreichten Einheit (Seite „Bausteine“ unter „Zeichen üben“, Unterzeile der Kachel „Zeichen üben“ unter „Üben“,
 // lib/zeichen/bausteine.ts). Klein und ohne den Zustand von „Zeichen üben“, damit die Seite „Üben“ es laden kann, ohne
 // den ganzen Bereich mitzuladen.
 import { course } from '../course.svelte'

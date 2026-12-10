@@ -1,4 +1,4 @@
-// Übung „Bausteine üben“ im Reiter „Bausteine“ (views/zeichen/BausteinQuiz.svelte): eine Runde mit drei Aufgabenarten
+// Übung „Bausteine üben“ auf der Seite „Bausteine“ (views/zeichen/BausteinQuiz.svelte): eine Runde mit drei Aufgabenarten
 //   - meaning: Baustein gezeichnet, seine Bedeutung wählen
 //   - char:    Baustein gezeichnet, das Zeichen wählen, in dem er steckt
 //   - part:    Zeichen gegeben, den Baustein wählen, der darin steckt

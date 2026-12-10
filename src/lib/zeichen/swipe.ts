@@ -1,9 +1,9 @@
-// Wischen zwischen den Reitern von „Zeichen üben“ (Schreiben ↔ Decks ↔ Bausteine, den letzten erst ab HSK 2), „Pinyin üben“ (Etappen ↔ Tabelle) und „Töne“
+// Wischen zwischen den Reitern von „Zeichen üben“ (Schreiben ↔ Decks), „Pinyin üben“ (Etappen ↔ Tabelle) und „Töne“
 // (Etappen ↔ Übersicht), ohne Svelte-Zustand (Tests: swipe.test.ts). Ein Wisch zählt nur, wenn er deutlich waagerecht und zügig ist; senkrechtes
 // Scrollen bleibt unberührt. Gewechselt wird nur innerhalb eines Bereichs.
 
 /** Reiter in ihrer Reihenfolge von links nach rechts (wie in ZeichenNav.svelte) */
-export const SWIPE_TABS = ['/zeichen', '/zeichen/decks', '/zeichen/bausteine'] as const
+export const SWIPE_TABS = ['/zeichen', '/zeichen/decks'] as const
 /** Reiter von „Pinyin üben“ (wie in views/pinyin/PinyinNav.svelte) */
 export const PINYIN_TABS = ['/pinyin', '/pinyin/tabelle'] as const
 
@@ -33,7 +33,7 @@ export function tabIndex(path: string): number {
 
 /**
  * Wohin ein Wisch führt: nach links (dx < 0) zum rechten Nachbarn, nach rechts zum linken. null: kein Wisch oder kein
- * Nachbar in diese Richtung. `shown`: gibt es den Reiter gerade (Bausteine erst ab HSK 2)?
+ * Nachbar in diese Richtung. `shown`: gibt es den Reiter gerade?
  */
 export function swipeTarget(path: string, dx: number, dy: number, ms: number, shown: (tab: string) => boolean = () => true): string | null {
   const group = tabGroup(path)
