@@ -31,7 +31,7 @@
 //   baustein      erstes Kennenlernen eines Zeichens mit Baustein (ab HSK 2, lib/zeichen/bausteine.ts), unter „Zeichen
 //                 üben“ oder im Zeichen-Knoten: was ein Baustein ist; die Zeile mit dem Baustein bleibt scharf
 //   zeichenueben  erstes Öffnen von „Zeichen üben“: was man dort tut, Decks, Lupe
-//   bausteine     erstes Öffnen des Reiters „Bausteine“ unter „Zeichen üben“ (ab HSK 2): was dort steht, dass
+//   bausteine     erstes Öffnen der Seite „Bausteine“ unter „Zeichen üben“ (ab HSK 2): was dort steht, dass
 //                 Wörterbücher viele davon Radikale nennen
 //   bausteineueben erste Aufgabe von „Bausteine üben“ (views/zeichen/BausteinQuiz.svelte): die drei Aufgabenarten, dass
 //                 schwache Bausteine öfter kommen

@@ -25,7 +25,7 @@ export function bausteinLines(ch: string, index: BausteinIndex): { part: string;
 }
 
 /**
- * Ein Baustein im Reiter „Bausteine“ (views/zeichen/Bausteine.svelte): wo er eingeführt wird, die Zeichen, die man mit
+ * Ein Baustein auf der Seite „Bausteine“ (views/zeichen/Bausteine.svelte): wo er eingeführt wird, die Zeichen, die man mit
  * ihm schreibt (erst die früher geschriebenen, dann die der Einheit), und seine Angaben aus content/bausteine.json
  */
 export interface BausteinCard {
@@ -61,7 +61,7 @@ export function bausteinCards(files: readonly (BausteinFile | undefined)[], info
 
 /**
  * Einheiten, bis zu denen man gekommen ist: bis zum ersten offenen Schritt hinter dem letzten geschafften, nach einem
- * Sprung mindestens bis zur Zieleinheit. Dort stellt der Reiter „Bausteine“ die Bausteine vor (die laufende Einheit
+ * Sprung mindestens bis zur Zieleinheit. Dort stellt die Seite „Bausteine“ die Bausteine vor (die laufende Einheit
  * gehört dazu, damit man nachschlagen kann, was die Rolle gerade einführt).
  */
 export function reachedUnits(
@@ -89,6 +89,22 @@ export function writeWordOf(lessons: readonly { write?: readonly string[] }[]): 
 /** trägt der Baustein nichts zur Bedeutung dieses Zeichens bei (nur die Form oder Teil des Lautgebers)? */
 export function noMeaning(card: Pick<BausteinCard, 'info'> | undefined, ch: string): boolean {
   return !!card?.info?.noMeaning?.includes(ch)
+}
+
+/**
+ * Bausteine, die man in einem Wort sieht, für seine Wortseite (views/zeichen/WordPage.svelte): je Zeichen die erreichten
+ * Bausteine, in deren Zeichen oder alsoIn es steht, in Reihenfolge der Zeichen und dann der Bausteine. `noMeaning`: Der
+ * Baustein trägt hier nichts zur Bedeutung bei (wie auf der Lernkarte).
+ */
+export function bausteineInWord(
+  word: string,
+  cards: readonly BausteinCard[],
+): { ch: string; part: string; de: string; noMeaning: boolean }[] {
+  const out: { ch: string; part: string; de: string; noMeaning: boolean }[] = []
+  for (const ch of new Set(word))
+    for (const c of cards)
+      if (c.chars.includes(ch) || c.info?.alsoIn?.includes(ch)) out.push({ ch, part: c.part, de: c.de, noMeaning: noMeaning(c, ch) })
+  return out
 }
 
 /** Zeile zur Stelle eines Bausteins auf seiner Seite */

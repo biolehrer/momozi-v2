@@ -101,7 +101,7 @@ export interface Course extends CourseIndex {
   unitCounts: ReadonlyMap<string, UnitCount>
   /** Bausteine je Zeichen, das sie einführt (nur geprüfte) */
   bausteine: BausteinIndex
-  /** alle geprüften Bausteine in Pfad-Reihenfolge, mit ihren Angaben aus content/bausteine.json (Reiter „Bausteine“) */
+  /** alle geprüften Bausteine in Pfad-Reihenfolge, mit ihren Angaben aus content/bausteine.json (Seite „Bausteine“) */
   bausteinCards: readonly BausteinCard[]
 }
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { bausteinCards, bausteinIndex, bausteinLines, noMeaning, reachedUnits, writeWordOf } from './bausteine'
+import { bausteinCards, bausteineInWord, bausteinIndex, bausteinLines, noMeaning, reachedUnits, writeWordOf } from './bausteine'
 
 const reviewed = { by: 'Claude', date: '2026-12-08' }
 
@@ -28,7 +28,7 @@ describe('Bausteine beim Zeichen', () => {
   })
 })
 
-describe('Reiter „Bausteine“', () => {
+describe('Seite „Bausteine“', () => {
   const h2 = {
     level: 2,
     reviewed,
@@ -56,6 +56,20 @@ describe('Reiter „Bausteine“', () => {
     expect(noMeaning(card, '鱼')).toBe(true)
     expect(noMeaning(card, '男')).toBe(false)
     expect(noMeaning(undefined, '鱼')).toBe(false)
+  })
+
+  it('Bausteine in einem Wort: aus den Zeichen und alsoIn, mit „ohne Bedeutung“', () => {
+    const info = { reviewed, bausteine: [{ part: '辶', alsoIn: ['送'] }, { part: '氵', noMeaning: ['游'] }] }
+    const cards = bausteinCards([h2], info)
+    expect(bausteineInWord('远近', cards)).toEqual([
+      { ch: '远', part: '辶', de: 'Bewegung', noMeaning: false },
+      { ch: '近', part: '辶', de: 'Bewegung', noMeaning: false },
+    ])
+    expect(bausteineInWord('送游', cards)).toEqual([
+      { ch: '送', part: '辶', de: 'Bewegung', noMeaning: false },
+      { ch: '游', part: '氵', de: 'Wasser', noMeaning: true },
+    ])
+    expect(bausteineInWord('好', cards)).toEqual([])
   })
 
   it('ähnliche Bedeutungen (closeMeanings) als near, nur aus der geprüften Datei', () => {

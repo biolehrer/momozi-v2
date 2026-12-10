@@ -4,12 +4,14 @@
   // Lernstand je Abfrageart. Geöffnet aus der Wortsuche (dann mit ?ziel=Deck), aus „Wörter hinzufügen“ eines Decks
   // (?deck=…&from=auswahl), aus einem Deck (?deck=…) oder von der Seite eines Bausteins (?baustein=…). Wörter aus dem Wörterbuch bringen sich selbst mit (?w=…).
   // Unter „Gebrauch“ steht, wie man das Wort sagt, und „Nicht verwechseln“ mit Wörtern gleicher deutscher Bedeutung.
+  // Ab HSK 2 nennt „Bausteine“ die schon erreichten Bausteine in seinen Zeichen; ein Tipp öffnet die Seite des Bausteins.
   import { onMount } from 'svelte'
   import Hanzi from '../../components/Hanzi.svelte'
   import Header from '../../components/Header.svelte'
   import Icon from '../../components/Icon.svelte'
   import Pinyin from '../../components/Pinyin.svelte'
   import Popup from '../../components/Popup.svelte'
+  import BausteinGlyph from '../../components/zeichen/BausteinGlyph.svelte'
   import DrawSheet from '../../components/zeichen/DrawSheet.svelte'
   import WordSpeak from '../../components/zeichen/WordSpeak.svelte'
   import WritingPad from '../../components/zeichen/WritingPad.svelte'
@@ -17,14 +19,15 @@
   import { course } from '../../lib/course.svelte'
   import { alsoPinyin } from '../../lib/pinyin/pinyin'
   import { otherReadings } from '../../lib/pinyin/tone-shift'
-  import { back, route } from '../../lib/router.svelte'
+  import { back, go, route } from '../../lib/router.svelte'
   import { wordKey, type Word } from '../../lib/types'
   import { referenceView } from '../../lib/word-usage'
   import { isFlagged, isHidden, marks, setMark } from '../../lib/zeichen/marks.svelte'
   import { SENSE_SEP } from '../../lib/zeichen/meaning'
   import { dueOf, typesFor } from '../../lib/zeichen/plan'
   import { wordProgress } from '../../lib/zeichen/srs'
-  import { createDeck, isReviewedWord, saveDeck, zeichen } from '../../lib/zeichen/state.svelte'
+  import { bausteineInWord } from '../../lib/zeichen/bausteine'
+  import { createDeck, isReviewedWord, reachedBausteine, saveDeck, zeichen } from '../../lib/zeichen/state.svelte'
   import { QUIZ_LABEL, QUIZ_TYPES, type CardRecord, type QuizType } from '../../lib/zeichen/types'
 
   const key = route.query.get('k') ?? ''
@@ -67,6 +70,8 @@
   const word = findWord()
   /** wie man das Wort gebraucht, und Wörter mit gleicher deutscher Bedeutung (lib/word-usage.ts) */
   const usage = word && course.data ? referenceView(wordKey(word), course.data.usage) : { own: [], confusable: [] }
+  /** erreichte Bausteine in den Zeichen des Worts (ab HSK 2), je einer führt auf seine Seite */
+  const parts = $derived(word ? bausteineInWord(word.s, reachedBausteine()) : [])
   const reviewed = !!word && isReviewedWord(word)
   let progress = $state(new Map<QuizType, CardRecord>())
   let pads: (WritingPad | undefined)[] = $state([])
@@ -214,6 +219,21 @@
       <div class="card stack usage"><UsageNotes wordKey={wordKey(word)} view={usage} /></div>
     {/if}
 
+    {#if parts.length}
+      <p class="section-title">Bausteine</p>
+      <div class="list">
+        {#each parts as b (b.ch + b.part)}
+          <button class="list-item" onclick={() => go(`/zeichen/baustein?p=${encodeURIComponent(b.part)}`)}>
+            <span class="b-part"><BausteinGlyph part={b.part} label="Baustein {b.de}" /></span>
+            <span class="grow">
+              „{b.de}“{#if word.s.length > 1}{' in '}<span class="zh" lang="zh-Hans">{b.ch}</span>{/if}{#if b.noMeaning}<span class="muted">, hier ohne diese Bedeutung</span>{/if}
+            </span>
+            <Icon name="chevron" size={20} />
+          </button>
+        {/each}
+      </div>
+    {/if}
+
     <p class="section-title">Lernstand</p>
     <!-- Markieren und Ausblenden gelten für das Wort überall (lib/zeichen/marks.svelte.ts) -->
     <div class="mark-row">
@@ -257,6 +277,11 @@
 {/if}
 
 <style>
+  .b-part {
+    flex: none;
+    font-size: 1.7rem;
+    line-height: 1;
+  }
   .center {
     align-items: center;
     text-align: center;

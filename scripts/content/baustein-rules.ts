@@ -9,7 +9,7 @@
 //   - der Baustein steckt laut Zerlegungsdaten in jedem Zeichen aus chars und known
 //   - chars lässt die Einheit schreiben (write ihrer Lektionen), known wurde vor der Einheit geschrieben
 //
-// Dazu die Angaben für den Reiter „Bausteine“ (content/bausteine.json, Typ BausteinInfoFile), checkBausteinInfo:
+// Dazu die Angaben für die Seite „Bausteine“ (content/bausteine.json, Typ BausteinInfoFile), checkBausteinInfo:
 //   - jeder Baustein der Stufen hat genau einen Eintrag, keiner steht dort ohne Stufe
 //   - Grundform (full) ist ein anderes Zeichen als der Baustein, mit passendem Pinyin (fullPinyin)
 //   - Stelle aus BAUSTEIN_PLACES; Merksatz kurz, jede chinesische Stelle mit eindeutigem und passendem Pinyin

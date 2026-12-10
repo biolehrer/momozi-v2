@@ -4,9 +4,9 @@
   // Sätzen (dueSummary in lib/memory.ts). Darunter die Übungsbereiche als Kacheln: Pinyin (kurzer Pfad in Etappen und die
   // Silbentabelle, #/pinyin, views/pinyin/), Töne (Erklärung und Hörübung, #/toene); begonnene Pfade zeigen auf ihrer
   // Kachel den Stand und die nächste Etappe. Zeichen üben (eigener Bereich aus Momozì mit Schreiben, Abfragen, Wortsuche
-  // und Decks, #/zeichen, views/zeichen/) und ab HSK 2 Bausteine der Zeichen (Radikale): Die Kachel führt in den Reiter
-  // „Bausteine“ unter „Zeichen üben“ (#/zeichen/bausteine), der dort leicht zu übersehen ist. Vor HSK 2 sind es drei
-  // Kacheln, „Zeichen üben“ steht dann über die ganze Breite.
+  // und Decks, #/zeichen, views/zeichen/), dort ab HSK 2 auch die Bausteine der Zeichen (Radikale, #/zeichen/bausteine);
+  // die Unterzeile nennt sie dann, eine eigene Kachel haben sie nicht (sie stehen nur an einer Stelle). Es sind drei
+  // Kacheln, „Zeichen üben“ steht über die ganze Breite.
   // Zum Nachschlagen und Lesen, als ruhige Liste darunter: Grammatik (die Regeln aus dem Lernpfad nachlesen und mit
   // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte). Bereiche, die man eher liest als übt, kommen als
   // neue Zeile in diese Liste, neue Übungen als neue Kachel; so bleiben es oben wenige große Flächen.
@@ -22,7 +22,6 @@
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import { course } from '../lib/course.svelte'
-  import BausteinGlyph from '../components/zeichen/BausteinGlyph.svelte'
   import { reachedBausteine } from '../lib/zeichen/reached.svelte'
   import { dueSummary } from '../lib/memory'
   import { progress } from '../lib/progress.svelte'
@@ -141,7 +140,7 @@
       </p>
     {/if}
 
-    <div class="tiles" class:three={!bausteine}>
+    <div class="tiles three">
       {#if data.pinyin}
         {@render tile('hue-2', 'Pinyin', '/pinyin', pinyinLine, 'Laute hören und schreiben', pinyinIcon)}
       {/if}
@@ -151,15 +150,8 @@
       <button class="tile hue-8 zeichen" onclick={() => go('/zeichen')}>
         <span class="tile-icon hanzi zh" lang="zh-Hans" aria-hidden="true">字</span>
         <span class="tile-title">Zeichen üben</span>
-        <span class="tile-sub">Schreiben mit Strichfolge</span>
+        <span class="tile-sub">{bausteine ? 'Schreiben, Decks und Bausteine' : 'Schreiben mit Strichfolge'}</span>
       </button>
-      {#if bausteine}
-        <button class="tile hue-3" onclick={() => go('/zeichen/bausteine')}>
-          <span class="tile-icon hanzi" aria-hidden="true"><BausteinGlyph part="氵" /></span>
-          <span class="tile-title">Bausteine</span>
-          <span class="tile-sub">Teile der Zeichen und was sie bedeuten</span>
-        </button>
-      {/if}
     </div>
 
     <h2 class="section-title lookup-title">Nachschlagen und lesen</h2>
@@ -356,7 +348,7 @@
     line-height: 1.35;
     color: var(--muted);
   }
-  /* ohne Bausteine (vor HSK 2): „Zeichen üben“ über die ganze Breite unter Pinyin und Töne, damit das Raster kein Loch hat */
+  /* drei Kacheln: „Zeichen üben“ über die ganze Breite unter Pinyin und Töne, damit das Raster kein Loch hat */
   .tiles.three .zeichen {
     grid-column: 1 / -1;
   }
@@ -504,7 +496,7 @@
       min-height: 180px;
       padding: 20px;
     }
-    /* vor HSK 2 drei Kacheln in einer Reihe */
+    /* drei Kacheln in einer Reihe */
     .tiles.three {
       grid-template-columns: repeat(3, minmax(0, 1fr));
     }
