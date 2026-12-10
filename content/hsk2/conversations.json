@@ -354,6 +354,54 @@
             "右|you4",
             "水果|shui3 guo3"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-cv01-q1",
+            "zh": "丽娜给孩子们买了什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "给|gei3",
+              "孩子|hai2 zi5",
+              "们|men5",
+              "买|mai3",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/gei3/hai2 zi5/men5/mai3/le5/shen2 me5 ?",
+            "de": "Was hat Lena den Kindern gekauft?"
+          },
+          "options": [
+            {
+              "id": "h2-cv01-q1a",
+              "zh": "水果",
+              "words": [
+                "水果|shui3 guo3"
+              ],
+              "spoken": "shui2 guo3",
+              "de": "Obst"
+            },
+            {
+              "id": "h2-cv01-q1b",
+              "zh": "牛奶",
+              "words": [
+                "牛奶|niu2 nai3"
+              ],
+              "spoken": "niu2 nai3",
+              "de": "Milch"
+            },
+            {
+              "id": "h2-cv01-q1c",
+              "zh": "衣服",
+              "words": [
+                "衣服|yi1 fu5"
+              ],
+              "spoken": "yi1 fu5",
+              "de": "Kleidung"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -716,6 +764,60 @@
             "长|chang2",
             "拿|na2"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-cv02-q1",
+            "zh": "白色的裤子怎么样？",
+            "words": [
+              "白色|bai2 se4",
+              "的|de5",
+              "裤子|ku4 zi5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "bai2 se4/de5/ku4 zi5/zen3 me5 yang4 ?",
+            "de": "Wie ist die weiße Hose?"
+          },
+          "options": [
+            {
+              "id": "h2-cv02-q1a",
+              "zh": "比黑色的长",
+              "words": [
+                "比|bi3",
+                "黑色|hei1 se4",
+                "的|de5",
+                "长|chang2"
+              ],
+              "spoken": "bi3/hei1 se4/de5/chang2",
+              "de": "länger als die schwarze"
+            },
+            {
+              "id": "h2-cv02-q1b",
+              "zh": "比黑色的贵",
+              "words": [
+                "比|bi3",
+                "黑色|hei1 se4",
+                "的|de5",
+                "贵|gui4"
+              ],
+              "spoken": "bi3/hei1 se4/de5/gui4",
+              "de": "teurer als die schwarze"
+            },
+            {
+              "id": "h2-cv02-q1c",
+              "zh": "比黑色的便宜",
+              "words": [
+                "比|bi3",
+                "黑色|hei1 se4",
+                "的|de5",
+                "便宜|pian2 yi5"
+              ],
+              "spoken": "bi3/hei1 se4/de5/pian2 yi5",
+              "de": "billiger als die schwarze"
+            }
+          ],
+          "answer": 1
         }
       ],
       "reviewed": {
@@ -1060,6 +1162,59 @@
             "慢|man4",
             "朋友|peng2 you5"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-cv03-q1",
+            "zh": "丽娜经常来游泳吗？",
+            "words": [
+              "丽娜|li4 na4",
+              "经常|jing1 chang2",
+              "来|lai2",
+              "游泳|you2 yong3",
+              "吗|ma5"
+            ],
+            "spoken": "li4 na4/jing1 chang2/lai2/you2 yong3/ma5 ?",
+            "de": "Kommt Lena oft zum Schwimmen?"
+          },
+          "options": [
+            {
+              "id": "h2-cv03-q1a",
+              "zh": "不经常，有时来",
+              "words": [
+                "不|bu4",
+                "经常|jing1 chang2",
+                "有时|you3 shi2",
+                "来|lai2"
+              ],
+              "spoken": "bu4/jing1 chang2 , you3 shi2/lai2",
+              "de": "Nicht oft, manchmal."
+            },
+            {
+              "id": "h2-cv03-q1b",
+              "zh": "经常来",
+              "words": [
+                "经常|jing1 chang2",
+                "来|lai2"
+              ],
+              "spoken": "jing1 chang2/lai2",
+              "de": "Sie kommt oft."
+            },
+            {
+              "id": "h2-cv03-q1c",
+              "zh": "每天都来",
+              "words": [
+                "每|mei3",
+                "天|tian1",
+                "都|dou1",
+                "来|lai2"
+              ],
+              "spoken": "mei3/tian1/dou1/lai2",
+              "de": "Sie kommt jeden Tag."
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -1407,6 +1562,59 @@
             "眼睛|yan3 jing5",
             "累|lei4"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-cv04-q1",
+            "zh": "丽娜的朋友每天几点下班？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "朋友|peng2 you5",
+              "每|mei3",
+              "天|tian1",
+              "几|ji3",
+              "点|dian3",
+              "下班|xia4 ban1"
+            ],
+            "spoken": "li4 na4/de5/peng2 you5/mei3/tian1/ji2/dian3/xia4 ban1 ?",
+            "de": "Um wie viel Uhr hat Lenas Freund jeden Tag Feierabend?"
+          },
+          "options": [
+            {
+              "id": "h2-cv04-q1a",
+              "zh": "八点",
+              "words": [
+                "八|ba1",
+                "点|dian3"
+              ],
+              "spoken": "ba1/dian3",
+              "de": "um acht"
+            },
+            {
+              "id": "h2-cv04-q1b",
+              "zh": "十点",
+              "words": [
+                "十|shi2",
+                "点|dian3"
+              ],
+              "spoken": "shi2/dian3",
+              "de": "um zehn"
+            },
+            {
+              "id": "h2-cv04-q1c",
+              "zh": "十二点",
+              "words": [
+                "十|shi2",
+                "二|er4",
+                "点|dian3"
+              ],
+              "spoken": "shi2/er4/dian3",
+              "de": "um zwölf"
+            }
+          ],
+          "answer": 1
         }
       ],
       "reviewed": {
@@ -1736,6 +1944,64 @@
             "错|cuo4",
             "老师|lao3 shi1"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-cv05-q1",
+            "zh": "丽娜为什么写错了？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "写|xie3",
+              "错|cuo4",
+              "了|le5"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/xie3/cuo4/le5 ?",
+            "de": "Warum hat Lena es falsch geschrieben?"
+          },
+          "options": [
+            {
+              "id": "h2-cv05-q1a",
+              "zh": "她写得太快了",
+              "words": [
+                "她|ta1",
+                "写|xie3",
+                "得|de5",
+                "太|tai4",
+                "快|kuai4",
+                "了|le5"
+              ],
+              "spoken": "ta1/xie3/de5/tai4/kuai4/le5",
+              "de": "Sie hat zu schnell geschrieben."
+            },
+            {
+              "id": "h2-cv05-q1b",
+              "zh": "她不认识这个字",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "认识|ren4 shi5",
+                "这个|zhe4 ge5",
+                "字|zi4"
+              ],
+              "spoken": "ta1/bu2/ren4 shi5/zhe4 ge5/zi4",
+              "de": "Sie kennt das Zeichen nicht."
+            },
+            {
+              "id": "h2-cv05-q1c",
+              "zh": "老师写错了",
+              "words": [
+                "老师|lao3 shi1",
+                "写|xie3",
+                "错|cuo4",
+                "了|le5"
+              ],
+              "spoken": "lao3 shi1/xie3/cuo4/le5",
+              "de": "Der Lehrer hat sich verschrieben."
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -2084,6 +2350,56 @@
             "爷爷|ye2 ye5",
             "汉语|han4 yu3"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-cv06-q1",
+            "zh": "爷爷说，过年的时候他们都吃什么？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "说|shuo1",
+              "过年|guo4 nian2",
+              "的|de5",
+              "时候|shi2 hou5",
+              "他们|ta1 men5",
+              "都|dou1",
+              "吃|chi1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ye2 ye5/shuo1 , guo4 nian2/de5/shi2 hou5/ta1 men5/dou1/chi1/shen2 me5 ?",
+            "de": "Was essen sie laut Opa alle zu Neujahr?"
+          },
+          "options": [
+            {
+              "id": "h2-cv06-q1a",
+              "zh": "鱼",
+              "words": [
+                "鱼|yu2"
+              ],
+              "spoken": "yu2",
+              "de": "Fisch"
+            },
+            {
+              "id": "h2-cv06-q1b",
+              "zh": "包子",
+              "words": [
+                "包子|bao1 zi5"
+              ],
+              "spoken": "bao1 zi5",
+              "de": "Baozi"
+            },
+            {
+              "id": "h2-cv06-q1c",
+              "zh": "米饭",
+              "words": [
+                "米饭|mi3 fan4"
+              ],
+              "spoken": "mi3 fan4",
+              "de": "Reis"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -2441,6 +2757,58 @@
             "德国|de2 guo2",
             "下午|xia4 wu3"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-cv07-q1",
+            "zh": "丽娜的家人是什么时候到的？",
+            "words": [
+              "丽娜|li4 na4",
+              "的|de5",
+              "家人|jia1 ren2",
+              "是|shi4",
+              "什么|shen2 me5",
+              "时候|shi2 hou5",
+              "到|dao4",
+              "的|de5"
+            ],
+            "spoken": "li4 na4/de5/jia1 ren2/shi4/shen2 me5/shi2 hou5/dao4/de5 ?",
+            "de": "Wann ist Lenas Familie angekommen?"
+          },
+          "options": [
+            {
+              "id": "h2-cv07-q1a",
+              "zh": "今天上午",
+              "words": [
+                "今天|jin1 tian1",
+                "上午|shang4 wu3"
+              ],
+              "spoken": "jin1 tian1/shang4 wu3",
+              "de": "heute Vormittag"
+            },
+            {
+              "id": "h2-cv07-q1b",
+              "zh": "今天下午",
+              "words": [
+                "今天|jin1 tian1",
+                "下午|xia4 wu3"
+              ],
+              "spoken": "jin1 tian1/xia4 wu3",
+              "de": "heute Nachmittag"
+            },
+            {
+              "id": "h2-cv07-q1c",
+              "zh": "昨天下午",
+              "words": [
+                "昨天|zuo2 tian1",
+                "下午|xia4 wu3"
+              ],
+              "spoken": "zuo2 tian1/xia4 wu3",
+              "de": "gestern Nachmittag"
+            }
+          ],
+          "answer": 1
         }
       ],
       "reviewed": {
@@ -2799,6 +3167,62 @@
             "唱|chang4",
             "网上|wang3 shang5"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-cv08-q1",
+            "zh": "丽娜来的时候，大家做什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "来|lai2",
+              "的|de5",
+              "时候|shi2 hou5",
+              "大家|da4 jia1",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/lai2/de5/shi2 hou5 , da4 jia1/zuo4/shen2 me5 ?",
+            "de": "Was machen alle, als Lena kommt?"
+          },
+          "options": [
+            {
+              "id": "h2-cv08-q1a",
+              "zh": "站起来唱生日歌",
+              "words": [
+                "站|zhan4",
+                "起来|qi3 lai2",
+                "唱|chang4",
+                "生日|sheng1 ri4",
+                "歌|ge1"
+              ],
+              "spoken": "zhan4/qi3 lai5/chang4/sheng1 ri4/ge1",
+              "de": "Sie stehen auf und singen das Geburtstagslied."
+            },
+            {
+              "id": "h2-cv08-q1b",
+              "zh": "一起看电视",
+              "words": [
+                "一起|yi4 qi3",
+                "看|kan4",
+                "电视|dian4 shi4"
+              ],
+              "spoken": "yi4 qi3/kan4/dian4 shi4",
+              "de": "Sie sehen zusammen fern."
+            },
+            {
+              "id": "h2-cv08-q1c",
+              "zh": "一起吃饭",
+              "words": [
+                "一起|yi4 qi3",
+                "吃|chi1",
+                "饭|fan4"
+              ],
+              "spoken": "yi4 qi3/chi1/fan4",
+              "de": "Sie essen zusammen."
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {

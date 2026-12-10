@@ -348,7 +348,10 @@ const TASK_FIELDS = {
   pairs: ['type', 'words'],
   hear: ['type', 'lines'],
   who: ['type', 'line'],
+  zh: ['type', 'at', 'q', 'options', 'answer'],
 } as const
+/** Felder eines Satzes in der Frage auf Chinesisch (Frage und Antworten) */
+const ZH_SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de']
 type TaskType = keyof typeof TASK_FIELDS
 const isTaskType = (t: unknown): t is TaskType => typeof t === 'string' && Object.hasOwn(TASK_FIELDS, t)
 /** Ablenker je Lücke */
@@ -586,23 +589,29 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
   if (!Array.isArray(o.questions) || !o.questions.length) p.push('questions fehlt (mindestens eine Verständnisfrage)')
   else {
     if (!o.questions.some((q) => isObj(q) && q.type === undefined)) p.push('questions: mindestens eine Verständnisfrage (Aufgabe ohne type)')
-    /** Zeile der letzten Frage mit `at` */
+    /** Zeile der letzten Frage mit `at` (deutsche und chinesische Fragen) */
     let lastAt: string | undefined
+    /** vergebene IDs: Zeilen, Antworten im Rollenspiel, dann die Sätze der Fragen auf Chinesisch */
+    const taken = new Set(ids)
+    for (const line of lines.values())
+      if (isObj(line.choice) && Array.isArray(line.choice.also))
+        for (const a of line.choice.also) if (isObj(a) && typeof a.id === 'string') taken.add(a.id)
+    if (o.questions.filter((q) => isObj(q) && q.type === 'zh').length > 1) p.push('questions: höchstens eine Frage auf Chinesisch (type zh) je Text')
     o.questions.forEach((q: unknown, i: number) => {
       const w = `questions[${i}]`
       if (!isObj(q)) return p.push(`${w} ist keine Aufgabe`)
-      if (q.type !== undefined) {
-        if (isTaskType(q.type)) p.push(...checkTask(q, q.type, lines, words, kind).map((x) => `${w}: ${x}`))
-        else p.push(`${w}: type „${String(q.type)}“ gibt es nicht (${Object.keys(TASK_FIELDS).join(', ')}; ohne type eine Verständnisfrage)`)
-        return
-      }
-      p.push(...unknownFields(q, QUESTION_FIELDS).map((x) => `${w}: ${x}`))
-      if (q.at !== undefined) {
+      if ((q.type === undefined || q.type === 'zh') && q.at !== undefined) {
         if (typeof q.at !== 'string' || !lines.has(q.at)) p.push(`${w}: at „${String(q.at)}“ ist keine Zeile dieses Texts`)
         else if (lastAt !== undefined && lineOrder.get(q.at)! < lineOrder.get(lastAt)!)
           p.push(`${w}: at „${q.at}“ steht im Text vor „${lastAt}“, der Zeile einer früheren Frage: Fragen mit at folgen dem Text`)
         else lastAt = q.at
       }
+      if (q.type !== undefined) {
+        if (isTaskType(q.type)) p.push(...checkTask(q, q.type, lines, words, kind, taken).map((x) => `${w}: ${x}`))
+        else p.push(`${w}: type „${String(q.type)}“ gibt es nicht (${Object.keys(TASK_FIELDS).join(', ')}; ohne type eine Verständnisfrage)`)
+        return
+      }
+      p.push(...unknownFields(q, QUESTION_FIELDS).map((x) => `${w}: ${x}`))
       p.push(...checkGermanText(`${w}.q`, q.q))
       const options = stringList(q, 'options', true)
       p.push(...options.problems.map((x) => `${w}: ${x}`))
@@ -636,7 +645,15 @@ const hanziOf = (key: string) => key.split('|')[0]
  * Keine Aufgabe zeigt eine Zeile, an der im Rollenspiel noch eine andere Antwort passt (`choice.also`): Was dort im
  * Gespräch stand, hängt von der eigenen Wahl ab.
  */
-function checkTask(q: Obj, type: TaskType, lines: ReadonlyMap<string, Obj>, words: ReadonlyMap<string, Word>, kind: TextKind): Problems {
+function checkTask(
+  q: Obj,
+  type: TaskType,
+  lines: ReadonlyMap<string, Obj>,
+  words: ReadonlyMap<string, Word>,
+  kind: TextKind,
+  /** IDs, die im Text schon vergeben sind (Zeilen, Antworten im Rollenspiel, frühere Fragen auf Chinesisch) */
+  taken: Set<string> = new Set(lines.keys()),
+): Problems {
   const p = unknownFields(q, TASK_FIELDS[type])
   /** Zeile mit `choice.also`: Im Gespräch steht dort, was man gewählt hat */
   const byChoice = (id: string) => {
@@ -650,6 +667,30 @@ function checkTask(q: Obj, type: TaskType, lines: ReadonlyMap<string, Obj>, word
   if (type === 'who') {
     if (typeof q.line !== 'string' || !lines.has(q.line)) p.push(`line „${String(q.line)}“ ist keine Zeile dieses Texts`)
     else p.push(...varying(q.line))
+  } else if (type === 'zh') {
+    const ids = taken
+    const said = new Set<string>()
+    const sentence = (s: unknown, w: string) => {
+      if (!isObj(s)) return p.push(`${w} ist kein Satz`)
+      p.push(...checkSentenceForm(s, words, ZH_SENTENCE_FIELDS).map((x) => `${w}: ${x}`))
+      if (typeof s.id === 'string') {
+        if (ids.has(s.id)) p.push(`${w}: id „${s.id}“ doppelt im Text`)
+        ids.add(s.id)
+      }
+    }
+    sentence(q.q, 'q')
+    const options = Array.isArray(q.options) ? q.options : null
+    if (!options) return [...p, 'options ist keine Liste von Sätzen']
+    options.forEach((o: unknown, i: number) => {
+      sentence(o, `options[${i}]`)
+      if (isObj(o) && typeof o.zh === 'string') {
+        if (said.has(plainHanzi(o.zh))) p.push(`options[${i}]: „${o.zh}“ steht schon unter den Antworten`)
+        said.add(plainHanzi(o.zh))
+      }
+    })
+    if (options.length < OPTIONS_MIN || options.length > OPTIONS_MAX) p.push(`${OPTIONS_MIN} bis ${OPTIONS_MAX} Antworten (options), nicht ${options.length}`)
+    if (!Number.isInteger(q.answer) || (q.answer as number) < 0 || (q.answer as number) >= options.length)
+      p.push('answer muss die Stelle der richtigen Antwort in options sein (ab 0)')
   } else if (type === 'hear') {
     const ids = stringList(q, 'lines', true)
     p.push(...ids.problems)
@@ -1016,7 +1057,11 @@ export function checkCourse(input: CourseInput): CourseReport {
         const alts = (Array.isArray(o.lines) ? o.lines : []).flatMap((line) =>
           isObj(line) && isObj(line.choice) && Array.isArray(line.choice.also) ? line.choice.also : [],
         )
-        for (const line of [...(Array.isArray(o.lines) ? o.lines : []), ...alts]) {
+        // und die Sätze der Fragen auf Chinesisch (auch sie bekommen Aufnahmen); ab Stufe 2 hat jeder Text genau eine
+        const zhTasks = (Array.isArray(o.questions) ? o.questions : []).filter((q) => isObj(q) && q.type === 'zh') as Obj[]
+        if (lv.level >= 2 && !zhTasks.length) c.one(where, 'questions: ab HSK 2 hat jeder Text eine Frage auf Chinesisch (type zh)')
+        const asked = zhTasks.flatMap((q) => [q.q, ...(Array.isArray(q.options) ? q.options : [])])
+        for (const line of [...(Array.isArray(o.lines) ? o.lines : []), ...alts, ...asked]) {
           if (!isObj(line) || typeof line.id !== 'string' || own.has(line.id)) continue
           own.add(line.id)
           const before = sentences.has(line.id) ? sentences.get(line.id)!.file : lineFile.get(line.id)
@@ -1140,8 +1185,12 @@ export function checkCourse(input: CourseInput): CourseReport {
         if (isObj(a) && Array.isArray(a.words)) c.add(`${tWhere} ${String(line.id)} (Antwort „${String(a.zh)}“)`, checkOnlyKnownWords(a.words, known, formBase))
       })
     }
-    // Lücken: Ablenker nur aus bis hierhin gelernten Wörtern (die übrigen Aufgaben nehmen ihre Wörter aus dem Text)
+    // Lücken: Ablenker nur aus bis hierhin gelernten Wörtern; Fragen auf Chinesisch: Frage und Antworten ebenso (die
+    // übrigen Aufgaben nehmen ihre Wörter aus dem Text)
     ;(Array.isArray(text.t.questions) ? text.t.questions : []).forEach((q: unknown, i) => {
+      if (isObj(q) && q.type === 'zh')
+        for (const s of [q.q, ...(Array.isArray(q.options) ? q.options : [])])
+          if (isObj(s) && Array.isArray(s.words)) c.add(`${tWhere} questions[${i}] („${String(s.zh)}“)`, checkOnlyKnownWords(s.words, known, formBase))
       if (!isObj(q) || q.type !== 'gap' || !Array.isArray(q.wrong)) return
       for (const k of q.wrong)
         if (typeof k === 'string' && words.has(k) && !known.has(k)) c.one(tWhere, `questions[${i}]: Ablenker „${k}“ ist bis hierhin nicht gelernt`)

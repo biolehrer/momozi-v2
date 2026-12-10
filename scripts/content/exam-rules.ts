@@ -109,6 +109,9 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
   const problems: Problems = []
   const notes: string[] = []
   const lineIds: string[] = []
+  // Zeichen aller Wörter, die bis zum Abschlusstest gelernt sind (für Schreiben 1: zweite Lösung mit einem anderen Baustein)
+  let known: Set<string> | undefined
+  const knownChars = () => (known ??= new Set([...ctx.words.keys()].filter((k) => ctx.allowed(k)).flatMap((k) => [...k.split('|')[0]])))
   const used = new Set<string>()
   const seen = new Map<string, string>()
   let sets = 0
@@ -340,8 +343,11 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
             if (!isObj(it) || typeof it.word !== 'string' || typeof it.shown !== 'string' || typeof missing !== 'string') return
             const ch = [...it.word.split('|')[0]][it.char as number]
             if (!ch) return
-            const p = writePartSplit(ch, it.shown, missing, (it.place as string | undefined) ?? 'right', ctx.split!)
+            const place = (it.place as string | undefined) ?? 'right'
+            const p = writePartSplit(ch, it.shown, missing, place, ctx.split!)
             if (p) problems.push(`${where} ${j ? `items[${j - 1}]` : 'example'}: ${p}`)
+            for (const [o, c] of writePartAlternatives(ch, it.shown, place, opts.filter((o) => o !== missing), knownChars(), ctx.split!))
+              problems.push(`${where} ${j ? `items[${j - 1}]` : 'example'}: Mit „${o}“ ergibt „${it.shown}“ das bekannte Zeichen „${c}“; die Aufgabe hätte zwei Lösungen`)
           })
       }
       if (form === 'readReply') {
@@ -371,6 +377,26 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
     })
   }
   return { problems, notes, lineIds, words: [...used], sets }
+}
+
+/**
+ * Schreiben 1: Zeichen aus `chars` außer `ch`, die der gezeigte Baustein mit einem der anderen Bausteine an derselben
+ * Stelle ergibt (dann hätte die Aufgabe zwei Lösungen, etwa 夬 mit 忄 oder 土: 快 und 块). Paare [Baustein, Zeichen]
+ */
+export function writePartAlternatives(
+  ch: string,
+  shown: string,
+  place: string,
+  others: readonly unknown[],
+  chars: Iterable<string>,
+  split: (char: string) => { op: string; parts: string[] } | undefined,
+): [string, string][] {
+  const out: [string, string][] = []
+  for (const c of chars) {
+    if (c === ch) continue
+    for (const o of others) if (typeof o === 'string' && !writePartSplit(c, shown, o, place, split)) out.push([o, c])
+  }
+  return out
 }
 
 /**

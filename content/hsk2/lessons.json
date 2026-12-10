@@ -6126,6 +6126,207 @@
           }
         },
         {
+          "id": "h2-l27a",
+          "title": "Der letzte Abend",
+          "goal": "Du erzählst, was du erlebt hast, und sagst, wann, wie und mit wem etwas geschah.",
+          "scene": "Am letzten Abend essen Lenas Familie und ihre Freunde zusammen und erzählen von den zwei Wochen.",
+          "kind": "neu",
+          "words": [],
+          "grammar": [],
+          "sentences": [
+            "h2-l27a-s01",
+            "h2-l27a-s02",
+            "h2-l27a-s03",
+            "h2-l27a-s04",
+            "h2-l27a-s08",
+            "h2-l27a-s09",
+            "h2-l27a-s10",
+            "h2-l27a-s11",
+            "h2-l27a-s15",
+            "h2-l27a-s16",
+            "h2-l27a-s17",
+            "h2-l27a-s18",
+            "h2-l27a-s21",
+            "h2-l27a-s22",
+            "h2-l27a-s23",
+            "h2-l27a-s24",
+            "h2-l27a-s28",
+            "h2-l27a-s29",
+            "h2-l27a-s30",
+            "h2-l27a-s31",
+            "h2-l27a-s34",
+            "h2-l27a-s35",
+            "h2-l27a-s36",
+            "h2-l27a-s37"
+          ],
+          "practice": [
+            "h2-l27a-s05",
+            "h2-l27a-s06",
+            "h2-l27a-s07",
+            "h2-l27a-s12",
+            "h2-l27a-s13",
+            "h2-l27a-s14",
+            "h2-l27a-s19",
+            "h2-l27a-s20",
+            "h2-l27a-s25",
+            "h2-l27a-s26",
+            "h2-l27a-s27",
+            "h2-l27a-s32",
+            "h2-l27a-s33",
+            "h2-l27a-s38"
+          ],
+          "review": [
+            "h2-l27-s20",
+            "h2-l26-s11"
+          ],
+          "variants": [
+            "h2-l27a-v01",
+            "h2-l27a-v02",
+            "h2-l27a-v03",
+            "h2-l27a-v04",
+            "h2-l27a-v05",
+            "h2-l27a-v06",
+            "h2-l27a-v07"
+          ],
+          "drills": [
+            {
+              "s": "h2-l27a-s03",
+              "gap": 5,
+              "wrong": [
+                "了|le5",
+                "呢|ne5"
+              ]
+            },
+            {
+              "s": "h2-l27a-s23",
+              "gap": 2,
+              "wrong": [
+                "地|de5",
+                "过|guo5"
+              ]
+            },
+            {
+              "s": "h2-l27a-s27",
+              "gap": 2,
+              "wrong": [
+                "得|de5",
+                "着|zhe5"
+              ]
+            },
+            {
+              "s": "h2-l27a-s35",
+              "gap": 4,
+              "wrong": [
+                "不|bu4",
+                "比|bi3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "sentences": [
+                "h2-l27a-s01",
+                "h2-l27a-s02",
+                "h2-l27a-s03",
+                "h2-l27a-s04"
+              ],
+              "practice": [
+                "h2-l27a-s05",
+                "h2-l27a-s06",
+                "h2-l27a-s07"
+              ],
+              "variants": [
+                "h2-l27a-v01"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l27a-s08",
+                "h2-l27a-s09",
+                "h2-l27a-s10",
+                "h2-l27a-s11"
+              ],
+              "practice": [
+                "h2-l27a-s12",
+                "h2-l27a-s13",
+                "h2-l27a-s14"
+              ],
+              "variants": [
+                "h2-l27a-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l27a-s15",
+                "h2-l27a-s16",
+                "h2-l27a-s17",
+                "h2-l27a-s18"
+              ],
+              "practice": [
+                "h2-l27a-s19",
+                "h2-l27a-s20"
+              ],
+              "variants": [
+                "h2-l27a-v03",
+                "h2-l27a-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l27a-s21",
+                "h2-l27a-s22",
+                "h2-l27a-s23",
+                "h2-l27a-s24"
+              ],
+              "practice": [
+                "h2-l27a-s25",
+                "h2-l27a-s26",
+                "h2-l27a-s27"
+              ],
+              "variants": [
+                "h2-l27a-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l27a-s28",
+                "h2-l27a-s29",
+                "h2-l27a-s30",
+                "h2-l27a-s31"
+              ],
+              "practice": [
+                "h2-l27a-s32",
+                "h2-l27a-s33"
+              ],
+              "variants": [
+                "h2-l27a-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l27a-s34",
+                "h2-l27a-s35",
+                "h2-l27a-s36",
+                "h2-l27a-s37"
+              ],
+              "practice": [
+                "h2-l27a-s38"
+              ],
+              "review": [
+                "h2-l27-s20",
+                "h2-l26-s11"
+              ],
+              "variants": [
+                "h2-l27a-v07"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-09"
+          }
+        },
+        {
           "id": "h2-pc07",
           "title": "Noch nie im Ausland",
           "goal": "Du hörst, wohin Xinyi und Haoran reisen wollen, und löst sechs Aufgaben dazu.",
@@ -6291,7 +6492,9 @@
             "h2-l28-s22",
             "h2-l28-s25",
             "h2-l28-s26",
-            "h2-l28-s27"
+            "h2-l28-s27",
+            "h2-l28-s32",
+            "h2-l28-s33"
           ],
           "review": [
             "h2-l27-s11",
@@ -6400,7 +6603,9 @@
               "practice": [
                 "h2-l28-s25",
                 "h2-l28-s26",
-                "h2-l28-s27"
+                "h2-l28-s27",
+                "h2-l28-s32",
+                "h2-l28-s33"
               ],
               "review": [
                 "h2-l27-s11",
@@ -6482,7 +6687,8 @@
             "h2-l29-s26",
             "h2-l29-s27",
             "h2-l29-s30",
-            "h2-l29-s31"
+            "h2-l29-s31",
+            "h2-l29-s32"
           ],
           "review": [
             "h2-l28-s16",
@@ -6615,7 +6821,8 @@
               ],
               "practice": [
                 "h2-l29-s30",
-                "h2-l29-s31"
+                "h2-l29-s31",
+                "h2-l29-s32"
               ],
               "review": [
                 "h2-l28-s16",
@@ -6789,6 +6996,171 @@
           }
         },
         {
+          "id": "h2-l30a",
+          "title": "Lena erzählt",
+          "goal": "Du erzählst von einem Fest: wann, wo und mit wem, wer hereinkam und was trotzdem schön war.",
+          "scene": "Am Montag erzählt Lena im Chinesischkurs von ihrem Geburtstag.",
+          "kind": "neu",
+          "words": [],
+          "grammar": [],
+          "sentences": [
+            "h2-l30a-s01",
+            "h2-l30a-s02",
+            "h2-l30a-s03",
+            "h2-l30a-s04",
+            "h2-l30a-s07",
+            "h2-l30a-s08",
+            "h2-l30a-s09",
+            "h2-l30a-s12",
+            "h2-l30a-s13",
+            "h2-l30a-s14",
+            "h2-l30a-s17",
+            "h2-l30a-s18",
+            "h2-l30a-s19",
+            "h2-l30a-s22",
+            "h2-l30a-s23",
+            "h2-l30a-s24"
+          ],
+          "practice": [
+            "h2-l30a-s05",
+            "h2-l30a-s06",
+            "h2-l30a-s10",
+            "h2-l30a-s11",
+            "h2-l30a-s15",
+            "h2-l30a-s16",
+            "h2-l30a-s20",
+            "h2-l30a-s21",
+            "h2-l30a-s25",
+            "h2-l30a-s26"
+          ],
+          "review": [
+            "h2-l29-s28",
+            "h2-l28-s16"
+          ],
+          "variants": [
+            "h2-l30a-v01",
+            "h2-l30a-v02",
+            "h2-l30a-v03",
+            "h2-l30a-v04",
+            "h2-l30a-v05"
+          ],
+          "drills": [
+            {
+              "s": "h2-l30a-s12",
+              "gap": 0,
+              "wrong": [
+                "因为|yin1 wei4",
+                "所以|suo3 yi3"
+              ]
+            },
+            {
+              "s": "h2-l30a-s18",
+              "gap": 4,
+              "wrong": [
+                "了|le5",
+                "得|de5"
+              ]
+            },
+            {
+              "s": "h2-l30a-s04",
+              "gap": 2,
+              "wrong": [
+                "得|de5",
+                "地|de5"
+              ]
+            },
+            {
+              "s": "h2-l30a-s21",
+              "gap": 3,
+              "wrong": [
+                "的|de5",
+                "地|de5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "sentences": [
+                "h2-l30a-s01",
+                "h2-l30a-s02",
+                "h2-l30a-s03",
+                "h2-l30a-s04"
+              ],
+              "practice": [
+                "h2-l30a-s05",
+                "h2-l30a-s06"
+              ],
+              "variants": [
+                "h2-l30a-v01"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l30a-s07",
+                "h2-l30a-s08",
+                "h2-l30a-s09"
+              ],
+              "practice": [
+                "h2-l30a-s10",
+                "h2-l30a-s11"
+              ],
+              "variants": [
+                "h2-l30a-v02"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l30a-s12",
+                "h2-l30a-s13",
+                "h2-l30a-s14"
+              ],
+              "practice": [
+                "h2-l30a-s15",
+                "h2-l30a-s16"
+              ],
+              "variants": [
+                "h2-l30a-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l30a-s17",
+                "h2-l30a-s18",
+                "h2-l30a-s19"
+              ],
+              "practice": [
+                "h2-l30a-s20",
+                "h2-l30a-s21"
+              ],
+              "variants": [
+                "h2-l30a-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h2-l30a-s22",
+                "h2-l30a-s23",
+                "h2-l30a-s24"
+              ],
+              "practice": [
+                "h2-l30a-s25",
+                "h2-l30a-s26"
+              ],
+              "review": [
+                "h2-l29-s28",
+                "h2-l28-s16"
+              ],
+              "variants": [
+                "h2-l30a-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-09"
+          }
+        },
+        {
           "id": "h2-pc08",
           "title": "Nach dem Fest",
           "goal": "Du hörst, wie Lenas Geburtstag war, und löst sechs Aufgaben dazu.",
@@ -6891,6 +7263,21 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-l31",
+          "title": "Abschlusstest: HSK 2",
+          "goal": "Du zeigst in einer Prüfung wie der echten HSK, dass du den Stoff von HSK 2 sicher beherrschst, im Hören, Lesen und Schreiben.",
+          "kind": "test",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [],
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"

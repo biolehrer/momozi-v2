@@ -130,7 +130,7 @@
   // gemischt je Aufgabe: Antworten der Fragen (in den Daten steht die richtige oft vorn), Antworten der Lücken, Zeilen
   // der Reihenfolge
   const rng = makeRng(seedFrom(`${id}:${Date.now()}`))
-  const orders = tasks.map((t) => (t.type ? [] : shuffle([...t.options.keys()], rng)))
+  const orders = tasks.map((t) => (!t.type || t.type === 'zh' ? shuffle([...t.options.keys()], rng) : []))
   const gaps = tasks.map((t) => (t.type === 'gap' && lineById.has(t.line) ? gapChoices(t, lineById.get(t.line)!, rng) : null))
   const decks = tasks.map((t) => (t.type === 'order' ? orderDeck(t.lines, rng) : []))
   /** Was hörst du?: je Aufgabe die gespielte Zeile und die Zeilen, deren Übersetzungen zur Wahl stehen */
@@ -530,11 +530,11 @@
     solvedAt = performance.now()
   }
 
-  /** Antwort `o` auf die Verständnisfrage, bei der man ist */
+  /** Antwort `o` auf die Verständnisfrage (deutsch oder chinesisch), bei der man ist */
   function choose(o: number) {
     const t = tasks[current]
     const a = answers[current]
-    if (!t || t.type || a.solved || a.wrong.includes(o)) return
+    if (!t || (t.type && t.type !== 'zh') || a.solved || a.wrong.includes(o)) return
     answerCue(o === t.answer)
     if (o !== t.answer) a.wrong.push(o)
     else solve()
@@ -748,7 +748,7 @@
     const t = tasks[current]
     const g = gaps[current]
     const h = hears[current]
-    if (!t.type && n <= orders[current].length) choose(orders[current][n - 1])
+    if ((!t.type || t.type === 'zh') && n <= orders[current].length) choose(orders[current][n - 1])
     else if (t.type === 'gap' && g && n <= g.options.length) chooseGap(g.options[n - 1])
     else if (t.type === 'order' && n <= decks[current].length) pickLine(decks[current][n - 1])
     else if (t.type === 'hear' && h && n <= h.options.length) chooseKey(h.options[n - 1], h.line)
@@ -816,6 +816,38 @@
                 >
                   {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
                   <span>{t.options[o]}</span>
+                  <OptionMark mark={a.solved && o === t.answer ? 'good' : a.wrong.includes(o) ? 'bad' : null} />
+                </button>
+              {/each}
+            </div>
+            {#if t.at && !a.solved}
+              {@const at = t.at}
+              <button class="btn where" onclick={() => showLine(at)}><Icon name="search" size={18} />Wo steht das?</button>
+            {/if}
+          {:else if t.type === 'zh'}
+            <!-- Frage auf Chinesisch wie in der Prüfung; die Übersetzungen stehen erst nach der richtigen Antwort da -->
+            <h2 class="q zh-q" id="question-head" tabindex="-1" bind:this={questionHead}>
+              <span class="zh-ask" lang="zh-Hans">问</span>
+              <SentenceText s={t.q} {pinyin} size="md" tappable={false} />
+            </h2>
+            {#if a.solved}<p class="muted zh-de">{t.q.de}</p>{/if}
+            <div class="options one zh-options">
+              {#each orders[current] as o, k (o)}
+                {@const s = t.options[o]}
+                <button
+                  class="option"
+                  class:good={a.solved && o === t.answer}
+                  class:bad={a.wrong.includes(o)}
+                  class:dim={a.solved && o !== t.answer && !a.wrong.includes(o)}
+                  class:picked={a.solved && o === t.answer}
+                  disabled={a.solved || a.wrong.includes(o)}
+                  onclick={() => choose(o)}
+                >
+                  {#if !a.solved}<kbd class="key">{k + 1}</kbd>{/if}
+                  <span class="zh-opt">
+                    <SentenceText {s} {pinyin} size="md" tappable={false} />
+                    {#if a.solved}<span class="muted small">{s.de}</span>{/if}
+                  </span>
                   <OptionMark mark={a.solved && o === t.answer ? 'good' : a.wrong.includes(o) ? 'bad' : null} />
                 </button>
               {/each}
@@ -1712,6 +1744,38 @@
   .question .option {
     min-height: 56px;
     font-size: 1rem;
+  }
+  /* Frage auf Chinesisch: 问 als Schild vor dem Satz, Antworten linksbündig mit Übersetzung darunter */
+  .zh-q {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: inherit;
+  }
+  .zh-q :global(.sentence) {
+    justify-content: flex-start;
+  }
+  .zh-ask {
+    flex: none;
+    padding: 2px 8px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    font-size: 1.1rem;
+  }
+  .zh-de {
+    margin: 0 0 6px;
+  }
+  .zh-opt {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    text-align: left;
+  }
+  .zh-opt :global(.sentence) {
+    justify-content: flex-start;
   }
   .where {
     align-self: flex-start;

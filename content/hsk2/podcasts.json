@@ -298,6 +298,58 @@
             "h2-pc01-08",
             "h2-pc01-09"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-pc01-q1",
+            "zh": "浩然坐地铁去做什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "坐|zuo4",
+              "地铁|di4 tie3",
+              "去|qu4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/zuo4/di4 tie3/qu4/zuo4/shen2 me5 ?",
+            "de": "Wozu fährt Haoran mit der U-Bahn?"
+          },
+          "options": [
+            {
+              "id": "h2-pc01-q1a",
+              "zh": "去吃包子",
+              "words": [
+                "去|qu4",
+                "吃|chi1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "qu4/chi1/bao1 zi5",
+              "de": "um Baozi zu essen"
+            },
+            {
+              "id": "h2-pc01-q1b",
+              "zh": "去上班",
+              "words": [
+                "去|qu4",
+                "上班|shang4 ban1"
+              ],
+              "spoken": "qu4/shang4 ban1",
+              "de": "um zur Arbeit zu fahren"
+            },
+            {
+              "id": "h2-pc01-q1c",
+              "zh": "去看朋友",
+              "words": [
+                "去|qu4",
+                "看|kan4",
+                "朋友|peng2 you5"
+              ],
+              "spoken": "qu4/kan4/peng2 you5",
+              "de": "um Freunde zu besuchen"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -603,6 +655,55 @@
             "h2-pc02-10",
             "h2-pc02-11"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-pc02-q1",
+            "zh": "浩然在哪儿买东西？",
+            "words": [
+              "浩然|hao4 ran2",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "买|mai3",
+              "东西|dong1 xi5"
+            ],
+            "spoken": "hao4 ran2/zai4/na2 r5/mai3/dong1 xi5 ?",
+            "de": "Wo kauft Haoran ein?"
+          },
+          "options": [
+            {
+              "id": "h2-pc02-q1a",
+              "zh": "在网上",
+              "words": [
+                "在|zai4",
+                "网上|wang3 shang5"
+              ],
+              "spoken": "zai4/wang3 shang5",
+              "de": "im Netz"
+            },
+            {
+              "id": "h2-pc02-q1b",
+              "zh": "在商场",
+              "words": [
+                "在|zai4",
+                "商场|shang1 chang3"
+              ],
+              "spoken": "zai4/shang1 chang3",
+              "de": "im Kaufhaus"
+            },
+            {
+              "id": "h2-pc02-q1c",
+              "zh": "在超市",
+              "words": [
+                "在|zai4",
+                "超市|chao1 shi4"
+              ],
+              "spoken": "zai4/chao1 shi4",
+              "de": "im Supermarkt"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -879,6 +980,58 @@
             "h2-pc03-07",
             "h2-pc03-08"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-pc03-q1",
+            "zh": "浩然最喜欢做什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "最|zui4",
+              "喜欢|xi3 huan5",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/zui4/xi3 huan5/zuo4/shen2 me5 ?",
+            "de": "Was macht Haoran am liebsten?"
+          },
+          "options": [
+            {
+              "id": "h2-pc03-q1a",
+              "zh": "打篮球",
+              "words": [
+                "打|da3",
+                "篮球|lan2 qiu2"
+              ],
+              "spoken": "da3/lan2 qiu2",
+              "de": "Basketball spielen"
+            },
+            {
+              "id": "h2-pc03-q1b",
+              "zh": "在家吃包子，看球",
+              "words": [
+                "在|zai4",
+                "家|jia1",
+                "吃|chi1",
+                "包子|bao1 zi5",
+                "看|kan4",
+                "球|qiu2"
+              ],
+              "spoken": "zai4/jia1/chi1/bao1 zi5 , kan4/qiu2",
+              "de": "zu Hause Baozi essen und Ballspiele schauen"
+            },
+            {
+              "id": "h2-pc03-q1c",
+              "zh": "跑步",
+              "words": [
+                "跑步|pao3 bu4"
+              ],
+              "spoken": "pao3 bu4",
+              "de": "joggen"
+            }
+          ],
+          "answer": 1
         }
       ],
       "reviewed": {
@@ -1157,6 +1310,69 @@
             "h2-pc04-06",
             "h2-pc04-07"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-pc04-q1",
+            "zh": "为什么大家都说“多喝热水”？",
+            "words": [
+              "为什么|wei4 shen2 me5",
+              "大家|da4 jia1",
+              "都|dou1",
+              "说|shuo1",
+              "多|duo1",
+              "喝|he1",
+              "热|re4",
+              "水|shui3"
+            ],
+            "spoken": "wei4 shen2 me5/da4 jia1/dou1/shuo1/duo1/he1/re4/shui3 ?",
+            "de": "Warum sagen alle „Trink viel heißes Wasser“?"
+          },
+          "options": [
+            {
+              "id": "h2-pc04-q1a",
+              "zh": "因为热水对身体好",
+              "words": [
+                "因为|yin1 wei4",
+                "热|re4",
+                "水|shui3",
+                "对|dui4",
+                "身体|shen1 ti3",
+                "好|hao3"
+              ],
+              "spoken": "yin1 wei4/re4/shui3/dui4/shen1 ti2/hao3",
+              "de": "Weil heißes Wasser gut für den Körper ist."
+            },
+            {
+              "id": "h2-pc04-q1b",
+              "zh": "因为热水很便宜",
+              "words": [
+                "因为|yin1 wei4",
+                "热|re4",
+                "水|shui3",
+                "很|hen3",
+                "便宜|pian2 yi5"
+              ],
+              "spoken": "yin1 wei4/re4/shui2/hen3/pian2 yi5",
+              "de": "Weil heißes Wasser billig ist."
+            },
+            {
+              "id": "h2-pc04-q1c",
+              "zh": "因为热水很好喝",
+              "words": [
+                "因为|yin1 wei4",
+                "热|re4",
+                "水|shui3",
+                "很|hen3",
+                "好|hao3",
+                "喝|he1"
+              ],
+              "spoken": "yin1 wei4/re4/shui2/hen2/hao3/he1",
+              "de": "Weil heißes Wasser gut schmeckt."
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -1454,6 +1670,57 @@
             "h2-pc05-10",
             "h2-pc05-11"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-pc05-q1",
+            "zh": "欣怡每天几点睡觉？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "每|mei3",
+              "天|tian1",
+              "几|ji3",
+              "点|dian3",
+              "睡觉|shui4 jiao4"
+            ],
+            "spoken": "xin1 yi2/mei3/tian1/ji2/dian3/shui4 jiao4 ?",
+            "de": "Um wie viel Uhr geht Xinyi jeden Tag schlafen?"
+          },
+          "options": [
+            {
+              "id": "h2-pc05-q1a",
+              "zh": "十点",
+              "words": [
+                "十|shi2",
+                "点|dian3"
+              ],
+              "spoken": "shi2/dian3",
+              "de": "um zehn"
+            },
+            {
+              "id": "h2-pc05-q1b",
+              "zh": "十二点",
+              "words": [
+                "十|shi2",
+                "二|er4",
+                "点|dian3"
+              ],
+              "spoken": "shi2/er4/dian3",
+              "de": "um zwölf"
+            },
+            {
+              "id": "h2-pc05-q1c",
+              "zh": "两点",
+              "words": [
+                "两|liang3",
+                "点|dian3"
+              ],
+              "spoken": "liang2/dian3",
+              "de": "um zwei"
+            }
+          ],
+          "answer": 1
         }
       ],
       "reviewed": {
@@ -1717,6 +1984,60 @@
             "h2-pc06-10",
             "h2-pc06-11"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-pc06-q1",
+            "zh": "姐姐的男朋友怎么样？",
+            "words": [
+              "姐姐|jie3 jie5",
+              "的|de5",
+              "男朋友|nan2 peng2 you5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "jie3 jie5/de5/nan2 peng2 you5/zen3 me5 yang4 ?",
+            "de": "Wie ist der Freund der Schwester?"
+          },
+          "options": [
+            {
+              "id": "h2-pc06-q1a",
+              "zh": "个子很高，很爱笑",
+              "words": [
+                "个子|ge4 zi5",
+                "很|hen3",
+                "高|gao1",
+                "很|hen3",
+                "爱|ai4",
+                "笑|xiao4"
+              ],
+              "spoken": "ge4 zi5/hen3/gao1 , hen3/ai4/xiao4",
+              "de": "Er ist groß und lacht sehr gern."
+            },
+            {
+              "id": "h2-pc06-q1b",
+              "zh": "个子不高",
+              "words": [
+                "个子|ge4 zi5",
+                "不|bu4",
+                "高|gao1"
+              ],
+              "spoken": "ge4 zi5/bu4/gao1",
+              "de": "Er ist nicht groß."
+            },
+            {
+              "id": "h2-pc06-q1c",
+              "zh": "不爱笑",
+              "words": [
+                "不|bu4",
+                "爱|ai4",
+                "笑|xiao4"
+              ],
+              "spoken": "bu2/ai4/xiao4",
+              "de": "Er lacht nicht gern."
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -1985,6 +2306,51 @@
             "h2-pc07-07",
             "h2-pc07-08"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-pc07-q1",
+            "zh": "欣怡去过哪儿？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "去|qu4",
+              "过|guo5",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "xin1 yi2/qu4/guo5/na3 r5 ?",
+            "de": "Wo war Xinyi schon einmal?"
+          },
+          "options": [
+            {
+              "id": "h2-pc07-q1a",
+              "zh": "汉堡",
+              "words": [
+                "汉堡|han4 bao3"
+              ],
+              "spoken": "han4 bao3",
+              "de": "in Hamburg"
+            },
+            {
+              "id": "h2-pc07-q1b",
+              "zh": "日本",
+              "words": [
+                "日本|ri4 ben3"
+              ],
+              "spoken": "ri4 ben3",
+              "de": "in Japan"
+            },
+            {
+              "id": "h2-pc07-q1c",
+              "zh": "德国",
+              "words": [
+                "德国|de2 guo2"
+              ],
+              "spoken": "de2 guo2",
+              "de": "in Deutschland"
+            }
+          ],
+          "answer": 1
         }
       ],
       "reviewed": {
@@ -2274,6 +2640,60 @@
             "h2-pc08-10",
             "h2-pc08-11"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-pc08-q1",
+            "zh": "他们是在哪儿给丽娜过生日的？",
+            "words": [
+              "他们|ta1 men5",
+              "是|shi4",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "给|gei3",
+              "丽娜|li4 na4",
+              "过|guo4",
+              "生日|sheng1 ri4",
+              "的|de5"
+            ],
+            "spoken": "ta1 men5/shi4/zai4/na2 r5/gei3/li4 na4/guo4/sheng1 ri4/de5 ?",
+            "de": "Wo haben sie Lenas Geburtstag gefeiert?"
+          },
+          "options": [
+            {
+              "id": "h2-pc08-q1a",
+              "zh": "在保罗家",
+              "words": [
+                "在|zai4",
+                "保罗|bao3 luo2",
+                "家|jia1"
+              ],
+              "spoken": "zai4/bao3 luo2/jia1",
+              "de": "bei Paul"
+            },
+            {
+              "id": "h2-pc08-q1b",
+              "zh": "在公园",
+              "words": [
+                "在|zai4",
+                "公园|gong1 yuan2"
+              ],
+              "spoken": "zai4/gong1 yuan2",
+              "de": "im Park"
+            },
+            {
+              "id": "h2-pc08-q1c",
+              "zh": "在饭馆",
+              "words": [
+                "在|zai4",
+                "饭馆|fan4 guan3"
+              ],
+              "spoken": "zai4/fan4 guan3",
+              "de": "im Restaurant"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {

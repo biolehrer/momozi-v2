@@ -11,9 +11,10 @@ export const VARIANTS: Readonly<Record<string, string>> = { '⻊': '足', '𧾷'
 
 /**
  * Berichtigte Zerlegungen, wo Make Me a Hanzi irrt (Prüfung an den Strichdaten): 舞 hat oben vier kurze senkrechte
- * Striche, nicht die vier Punkte 灬 von 無; die Daten setzen dort aber 無 ein.
+ * Striche, nicht die vier Punkte 灬 von 無; die Daten setzen dort aber 無 ein. Die rechte Hälfte von 场 ist 𠃓 (drei
+ * Striche, wie in 汤 und 杨), nicht 勿 (vier Striche).
  */
-export const CORRECTIONS: Readonly<Record<string, string>> = { 舞: '⿱？舛' }
+export const CORRECTIONS: Readonly<Record<string, string>> = { 舞: '⿱？舛', 场: '⿰土𠃓' }
 
 /** Operatoren mit zwei Teilen (⿰ … ⿻); ⿲ und ⿳ haben drei */
 const BINARY = new Set([...'⿰⿱⿴⿵⿶⿷⿸⿹⿺⿻'])

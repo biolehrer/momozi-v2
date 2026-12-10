@@ -162,6 +162,55 @@
             "同学|tong2 xue2",
             "女儿|nv3 er2"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-st01-q1",
+            "zh": "谁给欣怡开了门？",
+            "words": [
+              "谁|shei2",
+              "给|gei3",
+              "欣怡|xin1 yi2",
+              "开|kai1",
+              "了|le5",
+              "门|men2"
+            ],
+            "spoken": "shei2/gei3/xin1 yi2/kai1/le5/men2 ?",
+            "de": "Wer hat Xinyi die Tür geöffnet?"
+          },
+          "options": [
+            {
+              "id": "h2-st01-q1a",
+              "zh": "一个小朋友",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "小朋友|xiao3 peng2 you3"
+              ],
+              "spoken": "yi2/ge5/xiao3 peng2 you5",
+              "de": "ein Kind"
+            },
+            {
+              "id": "h2-st01-q1b",
+              "zh": "保罗",
+              "words": [
+                "保罗|bao3 luo2"
+              ],
+              "spoken": "bao3 luo2",
+              "de": "Paul"
+            },
+            {
+              "id": "h2-st01-q1c",
+              "zh": "丽娜",
+              "words": [
+                "丽娜|li4 na4"
+              ],
+              "spoken": "li4 na4",
+              "de": "Lena"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -330,6 +379,58 @@
             "送|song4",
             "贵|gui4"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-st02-q1",
+            "zh": "商场里的苹果是什么颜色的？",
+            "words": [
+              "商场|shang1 chang3",
+              "里|li3",
+              "的|de5",
+              "苹果|ping2 guo3",
+              "是|shi4",
+              "什么|shen2 me5",
+              "颜色|yan2 se4",
+              "的|de5"
+            ],
+            "spoken": "shang1 chang3/li5/de5/ping2 guo3/shi4/shen2 me5/yan2 se4/de5 ?",
+            "de": "Welche Farbe haben die Äpfel im Kaufhaus?"
+          },
+          "options": [
+            {
+              "id": "h2-st02-q1a",
+              "zh": "红色的",
+              "words": [
+                "红色|hong2 se4",
+                "的|de5"
+              ],
+              "spoken": "hong2 se4/de5",
+              "de": "rot"
+            },
+            {
+              "id": "h2-st02-q1b",
+              "zh": "黑色的",
+              "words": [
+                "黑色|hei1 se4",
+                "的|de5"
+              ],
+              "spoken": "hei1 se4/de5",
+              "de": "schwarz"
+            },
+            {
+              "id": "h2-st02-q1c",
+              "zh": "白色的",
+              "words": [
+                "白色|bai2 se4",
+                "的|de5"
+              ],
+              "spoken": "bai2 se4/de5",
+              "de": "weiß"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -499,6 +600,61 @@
             "广场|guang3 chang3",
             "早上|zao3 shang5"
           ]
+        },
+        {
+          "type": "zh",
+          "at": "h2-st03-04",
+          "q": {
+            "id": "h2-st03-q1",
+            "zh": "丽娜在哪儿休息了一下？",
+            "words": [
+              "丽娜|li4 na4",
+              "在|zai4",
+              "哪儿|na3 r5",
+              "休息|xiu1 xi5",
+              "了|le5",
+              "一下|yi2 xia4"
+            ],
+            "spoken": "li4 na4/zai4/na3 r5/xiu1 xi5/le5/yi2 xia4 ?",
+            "de": "Wo ruht sich Lena kurz aus?"
+          },
+          "options": [
+            {
+              "id": "h2-st03-q1a",
+              "zh": "在一个广场上",
+              "words": [
+                "在|zai4",
+                "一|yi1",
+                "个|ge4",
+                "广场|guang3 chang3",
+                "上|shang4"
+              ],
+              "spoken": "zai4/yi2/ge5/guang2 chang3/shang5",
+              "de": "auf einem Platz"
+            },
+            {
+              "id": "h2-st03-q1b",
+              "zh": "在保罗家",
+              "words": [
+                "在|zai4",
+                "保罗|bao3 luo2",
+                "家|jia1"
+              ],
+              "spoken": "zai4/bao3 luo2/jia1",
+              "de": "bei Paul"
+            },
+            {
+              "id": "h2-st03-q1c",
+              "zh": "在学校",
+              "words": [
+                "在|zai4",
+                "学校|xue2 xiao4"
+              ],
+              "spoken": "zai4/xue2 xiao4",
+              "de": "in der Schule"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -666,6 +822,51 @@
             "咖啡|ka1 fei1",
             "电脑|dian4 nao3"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-st04-q1",
+            "zh": "浩然想喝什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "想|xiang3",
+              "喝|he1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/xiang3/he1/shen2 me5 ?",
+            "de": "Was möchte Haoran trinken?"
+          },
+          "options": [
+            {
+              "id": "h2-st04-q1a",
+              "zh": "咖啡",
+              "words": [
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "ka1 fei1",
+              "de": "Kaffee"
+            },
+            {
+              "id": "h2-st04-q1b",
+              "zh": "绿茶",
+              "words": [
+                "绿茶|lv4 cha2"
+              ],
+              "spoken": "lv4 cha2",
+              "de": "grünen Tee"
+            },
+            {
+              "id": "h2-st04-q1c",
+              "zh": "牛奶",
+              "words": [
+                "牛奶|niu2 nai3"
+              ],
+              "spoken": "niu2 nai3",
+              "de": "Milch"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -832,6 +1033,57 @@
             "妈妈|ma1 ma5",
             "电影|dian4 ying3"
           ]
+        },
+        {
+          "type": "zh",
+          "at": "h2-st05-05",
+          "q": {
+            "id": "h2-st05-q1",
+            "zh": "欣怡不让丽娜做什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "不|bu4",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/bu2/rang4/li4 na4/zuo4/shen2 me5 ?",
+            "de": "Was erlaubt Xinyi Lena nicht?"
+          },
+          "options": [
+            {
+              "id": "h2-st05-q1a",
+              "zh": "去看电影",
+              "words": [
+                "去|qu4",
+                "看|kan4",
+                "电影|dian4 ying3"
+              ],
+              "spoken": "qu4/kan4/dian4 ying3",
+              "de": "ins Kino gehen"
+            },
+            {
+              "id": "h2-st05-q1b",
+              "zh": "写汉字",
+              "words": [
+                "写|xie3",
+                "汉字|han4 zi4"
+              ],
+              "spoken": "xie3/han4 zi4",
+              "de": "Schriftzeichen schreiben"
+            },
+            {
+              "id": "h2-st05-q1c",
+              "zh": "学习",
+              "words": [
+                "学习|xue2 xi2"
+              ],
+              "spoken": "xue2 xi2",
+              "de": "lernen"
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -996,6 +1248,59 @@
             "奶奶|nai3 nai5",
             "高兴|gao1 xing4"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-st06-q1",
+            "zh": "吃饭的时候，大家怎么样？",
+            "words": [
+              "吃|chi1",
+              "饭|fan4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "大家|da4 jia1",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "chi1/fan4/de5/shi2 hou5 , da4 jia1/zen3 me5 yang4 ?",
+            "de": "Wie sind alle beim Essen?"
+          },
+          "options": [
+            {
+              "id": "h2-st06-q1a",
+              "zh": "都很高兴",
+              "words": [
+                "都|dou1",
+                "很|hen3",
+                "高兴|gao1 xing4"
+              ],
+              "spoken": "dou1/hen3/gao1 xing4",
+              "de": "Alle sind froh."
+            },
+            {
+              "id": "h2-st06-q1b",
+              "zh": "都不高兴",
+              "words": [
+                "都|dou1",
+                "不|bu4",
+                "高兴|gao1 xing4"
+              ],
+              "spoken": "dou1/bu4/gao1 xing4",
+              "de": "Keiner ist froh."
+            },
+            {
+              "id": "h2-st06-q1c",
+              "zh": "都不说话",
+              "words": [
+                "都|dou1",
+                "不|bu4",
+                "说话|shuo1 hua4"
+              ],
+              "spoken": "dou1/bu4/shuo1 hua4",
+              "de": "Keiner redet."
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
@@ -1176,6 +1481,61 @@
             "下面|xia4 mian4",
             "哥哥|ge1 ge5"
           ]
+        },
+        {
+          "type": "zh",
+          "q": {
+            "id": "h2-st07-q1",
+            "zh": "丽娜和哥哥说了多长时间？",
+            "words": [
+              "丽娜|li4 na4",
+              "和|he2",
+              "哥哥|ge1 ge5",
+              "说|shuo1",
+              "了|le5",
+              "多|duo1",
+              "长|chang2",
+              "时间|shi2 jian1"
+            ],
+            "spoken": "li4 na4/he2/ge1 ge5/shuo1/le5/duo1/chang2/shi2 jian1 ?",
+            "de": "Wie lange haben Lena und ihr Bruder geredet?"
+          },
+          "options": [
+            {
+              "id": "h2-st07-q1a",
+              "zh": "一个小时",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "yi2/ge5/xiao3 shi2",
+              "de": "eine Stunde"
+            },
+            {
+              "id": "h2-st07-q1b",
+              "zh": "两个小时",
+              "words": [
+                "两|liang3",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "liang3/ge5/xiao3 shi2",
+              "de": "zwei Stunden"
+            },
+            {
+              "id": "h2-st07-q1c",
+              "zh": "半个小时",
+              "words": [
+                "半|ban4",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "ban4/ge5/xiao3 shi2",
+              "de": "eine halbe Stunde"
+            }
+          ],
+          "answer": 1
         }
       ],
       "reviewed": {
@@ -1353,6 +1713,60 @@
             "长|chang2",
             "笑|xiao4"
           ]
+        },
+        {
+          "type": "zh",
+          "at": "h2-st08-05",
+          "q": {
+            "id": "h2-st08-q1",
+            "zh": "丽娜吃完了吗？",
+            "words": [
+              "丽娜|li4 na4",
+              "吃|chi1",
+              "完|wan2",
+              "了|le5",
+              "吗|ma5"
+            ],
+            "spoken": "li4 na4/chi1/wan2/le5/ma5 ?",
+            "de": "Hat Lena aufgegessen?"
+          },
+          "options": [
+            {
+              "id": "h2-st08-q1a",
+              "zh": "吃完了",
+              "words": [
+                "吃|chi1",
+                "完|wan2",
+                "了|le5"
+              ],
+              "spoken": "chi1/wan2/le5",
+              "de": "Sie hat aufgegessen."
+            },
+            {
+              "id": "h2-st08-q1b",
+              "zh": "没吃完",
+              "words": [
+                "没|mei2",
+                "吃|chi1",
+                "完|wan2"
+              ],
+              "spoken": "mei2/chi1/wan2",
+              "de": "Sie hat nicht aufgegessen."
+            },
+            {
+              "id": "h2-st08-q1c",
+              "zh": "她不想吃",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "吃|chi1"
+              ],
+              "spoken": "ta1/bu4/xiang3/chi1",
+              "de": "Sie will nicht essen."
+            }
+          ],
+          "answer": 0
         }
       ],
       "reviewed": {
