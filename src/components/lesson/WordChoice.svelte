@@ -5,6 +5,7 @@
   // Pinyin richtet sich nach dem gefragten Wort (Pinyin-Stufe, lib/pinyin/pinyin-mode.ts), auch bei den Antworten: Hätten nur
   // manche Antworten Pinyin, verriete das, welche neu sind. Nach der Antwort steht es überall. Steht über dem gefragten
   // Zeichen keins, zeigt Antippen es kurz.
+  import UsageCue from '../UsageCue.svelte'
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -79,6 +80,7 @@
       <SpeakButton size="sm" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} disabled={!audio.ready || !hasWordAudio(ex.key)} />
     {:else if ex.mode === 'de-zh'}
       <p class="de-big">{w.m}</p>
+      <UsageCue wordKey={ex.key} />
     {:else}
       <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} disabled={!mayListen(ex.key)} />
     {/if}

@@ -10,6 +10,7 @@
   // Geht das Mikrofon nicht (gesperrt, keins gefunden, Fehler), wird „Weiter“ zu „Ohne Mikrofon weiter“: Die Übung zählt
   // dann nicht, und bis zur nächsten gelungenen Aufnahme kommen keine Sprechübungen mehr (lib/speak.svelte.ts).
   // Pinyin nach der Pinyin-Stufe wie bei den Wortabfragen, nach dem ersten Versuch immer.
+  import UsageCue from '../UsageCue.svelte'
   import { onDestroy, onMount } from 'svelte'
   import Hanzi from '../Hanzi.svelte'
   import Icon from '../Icon.svelte'
@@ -157,6 +158,7 @@
       </button>
     {/if}
     <p class="muted meaning">{shortMeaning(w.m)}</p>
+    <UsageCue wordKey={key} />
   </div>
   </div>
   <div class="ex-stage">

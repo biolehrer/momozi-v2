@@ -2,7 +2,8 @@
   // Abfrage „Schreiben“: Bedeutung + Pinyin sehen, Zeichen für Zeichen aus dem Gedächtnis schreiben.
   // Auch für den Zeichenmodus (free): ohne Bewertung, mit „Weiter“, wahlweise mit Umriss zum Nachzeichnen.
   // Die Aussprache spielt beim Erscheinen und noch einmal, sobald das Wort fertig geschrieben ist (replayWord), auch
-  // nach „Neu zeichnen“. showPinyin={false}: das Pinyin erst mit der Lösung (Pinyin-Stufe im Zahnrad, Practice.svelte).
+  // nach „Neu zeichnen“. Unter der Bedeutung steht bei Wörtern aus einer Wortgruppe der Kurzhinweis zum Gebrauch
+  // (UsageCue): Ohne ihn ließe „Entschuldigung!“ offen, ob 对不起 oder 不好意思 zu schreiben ist. showPinyin={false}: das Pinyin erst mit der Lösung (Pinyin-Stufe im Zahnrad, Practice.svelte).
   // Bewertung (GradeButtons): War der erste Durchgang falsch (Lösung gezeigt, zwei Fehler oder Tipps oder mehr), gibt
   // es nur „Weiter“, und das zählt als Nochmal: Wie leicht es war, muss man dann nicht mehr sagen. Sonst wählt man
   // unter „Zeichen üben“ selbst aus vier Tasten (in der Wiederholung nach „Nochmal“ aus Nochmal und Gewusst), daneben
@@ -17,11 +18,12 @@
   import { alsoMeanings, maskWord } from '../../lib/zeichen/meaning'
   import Pinyin from '../Pinyin.svelte'
   import WritingPad from './WritingPad.svelte'
+  import UsageCue from '../UsageCue.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { replayWord } from '../../lib/zeichen/speech'
   import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
-  import type { Word } from '../../lib/types'
+  import { wordKey, type Word } from '../../lib/types'
 
   let {
     word,
@@ -202,6 +204,7 @@
     <p class="label">{free ? (outline ? 'Nachzeichnen' : 'Zeichnen') : 'Schreiben'}</p>
     <div class="prompt">
       <div class="meaning">{prompt}</div>
+      <UsageCue wordKey={wordKey(word)} />
       <div class="pinyin-row">
         {#if showWord}<span class="hanzi zh fade-in" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>{/if}
         {#if word.n && (showPinyin || showWord)}<span class="pinyin" class:fade-in={!showPinyin}><Pinyin s={word.s} n={word.n} /></span>{/if}

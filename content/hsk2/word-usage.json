@@ -2,7 +2,7 @@
   "level": 2,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-08"
+    "date": "2026-12-10"
   },
   "usage": {
     "正|zheng4": "Vor dem Verb „gerade“; betont den Moment und hat meist 呢 am Ende: 我正写汉字呢。 Ohne Betonung reicht 在.",
@@ -26,13 +26,15 @@
           "words": [
             "车站|che1 zhan4"
           ],
-          "text": "Der Ort selbst, Bahnhof oder Haltestelle: 这个车站很大。"
+          "text": "Der Ort selbst, Bahnhof oder Haltestelle: 这个车站很大。",
+          "cue": "der Ort: Bahnhof, Haltestelle"
         },
         {
           "words": [
             "站|zhan4"
           ],
-          "text": "Zählt die Stationen: 还有两站。 Allein heißt 站 auch „stehen“."
+          "text": "Zählt die Stationen: 还有两站。 Allein heißt 站 auch „stehen“.",
+          "cue": "zählt Stationen; auch stehen"
         }
       ],
       "tip": "Wo etwas ist, sagt 车站; beim Zählen der Stationen steht 站.",
@@ -55,14 +57,16 @@
             "左边|zuo3 bian5",
             "右边|you4 bian5"
           ],
-          "text": "Ortswörter, stehen auch allein: 洗手间在左边。"
+          "text": "Ortswörter, stehen auch allein: 洗手间在左边。",
+          "cue": "Ortswort, steht auch allein"
         },
         {
           "words": [
             "左|zuo3",
             "右|you4"
           ],
-          "text": "Stehen vor allem nach 往: 往左走 „nach links gehen“. Allein kaum."
+          "text": "Stehen vor allem nach 往: 往左走 „nach links gehen“. Allein kaum.",
+          "cue": "meist nach „in Richtung“, kaum allein"
         }
       ],
       "tip": "Allein und nach 在 immer 左边 und 右边.",
@@ -91,13 +95,15 @@
           "words": [
             "前面|qian2 mian4"
           ],
-          "text": "Ortswort, steht auch allein: 车站在前面。 Heißt dasselbe wie 前边."
+          "text": "Ortswort, steht auch allein: 车站在前面。 Heißt dasselbe wie 前边.",
+          "cue": "Ortswort, steht auch allein"
         },
         {
           "words": [
             "前|qian2"
           ],
-          "text": "Kurzform für „vor, vorn“, steckt in längeren Ortswörtern; zeitlich heißt es auch „vor“."
+          "text": "Kurzform für „vor, vorn“, steckt in längeren Ortswörtern; zeitlich heißt es auch „vor“.",
+          "cue": "Kurzform; zeitlich auch „vor“"
         }
       ],
       "quiz": [
@@ -118,13 +124,15 @@
           "words": [
             "后面|hou4 mian4"
           ],
-          "text": "Ortswort, steht auch allein: 你后面有人吗？ Heißt dasselbe wie 后边."
+          "text": "Ortswort, steht auch allein: 你后面有人吗？ Heißt dasselbe wie 后边.",
+          "cue": "Ortswort, steht auch allein"
         },
         {
           "words": [
             "后|hou4"
           ],
-          "text": "Kurzform für „hinter, hinten“, steckt in längeren Ortswörtern; zeitlich heißt es auch „nach“."
+          "text": "Kurzform für „hinter, hinten“, steckt in längeren Ortswörtern; zeitlich heißt es auch „nach“.",
+          "cue": "Kurzform für hinten, in Ortswörtern"
         }
       ],
       "quiz": [
@@ -146,13 +154,15 @@
             "边|bian1",
             "面|mian4"
           ],
-          "text": "Endungen der Ortswörter, beide heißen dasselbe; allein stehen sie kaum."
+          "text": "Endungen der Ortswörter, beide heißen dasselbe; allein stehen sie kaum.",
+          "cue": "Endung der Ortswörter"
         },
         {
           "words": [
             "旁边|pang2 bian1"
           ],
-          "text": "„Daneben, neben“: 超市在车站旁边。"
+          "text": "„Daneben, neben“: 超市在车站旁边。",
+          "cue": "daneben, neben"
         }
       ]
     },
@@ -164,19 +174,22 @@
           "words": [
             "往|wang3"
           ],
-          "text": "In Richtung, ohne festes Ziel: 往前走 „geradeaus gehen“."
+          "text": "In Richtung, ohne festes Ziel: 往前走 „geradeaus gehen“.",
+          "cue": "in Richtung, ohne festes Ziel"
         },
         {
           "words": [
             "到|dao4"
           ],
-          "text": "Bis zu einem Ziel; allein heißt es „ankommen“."
+          "text": "Bis zu einem Ziel; allein heißt es „ankommen“.",
+          "cue": "bis zum Ziel; auch ankommen"
         },
         {
           "words": [
             "后|hou4"
           ],
-          "text": "Zeitlich „nach“; in Ortswörtern auch „hinter“."
+          "text": "Zeitlich „nach“; in Ortswörtern auch „hinter“.",
+          "cue": "zeitlich: nach"
         }
       ],
       "quiz": [
@@ -206,13 +219,15 @@
           "words": [
             "饭馆|fan4 guan3"
           ],
-          "text": "Ein Restaurant, oft ein kleineres Lokal in der Nähe."
+          "text": "Ein Restaurant, oft ein kleineres Lokal in der Nähe.",
+          "cue": "oft ein kleineres Lokal"
         },
         {
           "words": [
             "饭店|fan4 dian4"
           ],
-          "text": "Auch „Restaurant“, oft ein größeres; viele Hotels heißen ebenfalls 饭店."
+          "text": "Auch „Restaurant“, oft ein größeres; viele Hotels heißen ebenfalls 饭店.",
+          "cue": "oft größer; auch Hotel"
         }
       ],
       "tip": "Für das Lokal um die Ecke passt 饭馆 immer."
@@ -225,13 +240,15 @@
           "words": [
             "门|men2"
           ],
-          "text": "Die Tür selbst: 我给你开门。"
+          "text": "Die Tür selbst: 我给你开门。",
+          "cue": "die Tür selbst"
         },
         {
           "words": [
             "门口|men2 kou3"
           ],
-          "text": "Der Platz an oder vor der Tür: 谁在门口？"
+          "text": "Der Platz an oder vor der Tür: 谁在门口？",
+          "cue": "Platz an der Tür, Eingang"
         }
       ],
       "tip": "Aufmachen kann man nur 门; warten tut man am 门口.",
@@ -261,20 +278,23 @@
             "这么|zhe4 me5",
             "那么|na4 me5"
           ],
-          "text": "„So“, meist vor Adjektiven: 这么贵 „so teuer“. Mit 这 zeigt es auf Nahes, mit 那 auf Entferntes."
+          "text": "„So“, meist vor Adjektiven: 这么贵 „so teuer“. Mit 这 zeigt es auf Nahes, mit 那 auf Entferntes.",
+          "cue": "vor Adjektiven: so teuer"
         },
         {
           "words": [
             "这样|zhe4 yang4",
             "那样|na4 yang4"
           ],
-          "text": "„So, auf diese Weise“ vor Verben: 这样做. Mit 的 auch vor Nomen: „so ein …, solche …“."
+          "text": "„So, auf diese Weise“ vor Verben: 这样做. Mit 的 auch vor Nomen: „so ein …, solche …“.",
+          "cue": "vor Verben: auf diese Weise"
         },
         {
           "words": [
             "所以|suo3 yi3"
           ],
-          "text": "„Deshalb, also“: nennt die Folge, oft nach 因为: 我很累，所以不想去。"
+          "text": "„Deshalb, also“: nennt die Folge, oft nach 因为: 我很累，所以不想去。",
+          "cue": "deshalb: nennt die Folge"
         }
       ],
       "quiz": [
@@ -302,13 +322,15 @@
           "words": [
             "不错|bu2 cuo4"
           ],
-          "text": "„Nicht schlecht, ganz gut“: ein freundliches Lob, oft als Urteil über etwas: 这个手机不错。"
+          "text": "„Nicht schlecht, ganz gut“: ein freundliches Lob, oft als Urteil über etwas: 这个手机不错。",
+          "cue": "nicht schlecht: freundliches Lob"
         },
         {
           "words": [
             "好|hao3"
           ],
-          "text": "„Gut“ ganz allgemein, auch als Antwort „okay“."
+          "text": "„Gut“ ganz allgemein, auch als Antwort „okay“.",
+          "cue": "gut allgemein; auch okay"
         }
       ]
     },
@@ -320,19 +342,22 @@
           "words": [
             "打|da3"
           ],
-          "text": "Ballspiele, bei denen man den Ball mit der Hand schlägt oder wirft: 打篮球."
+          "text": "Ballspiele, bei denen man den Ball mit der Hand schlägt oder wirft: 打篮球.",
+          "cue": "Ballspiel mit der Hand"
         },
         {
           "words": [
             "踢|ti1"
           ],
-          "text": "Ballspiele mit dem Fuß: 踢足球."
+          "text": "Ballspiele mit dem Fuß: 踢足球.",
+          "cue": "Ballspiel mit dem Fuß"
         },
         {
           "words": [
             "玩|wan2"
           ],
-          "text": "Spielen ohne Sportart, sich vergnügen: 孩子们在外边玩。"
+          "text": "Spielen ohne Sportart, sich vergnügen: 孩子们在外边玩。",
+          "cue": "ohne Sport: sich vergnügen"
         }
       ],
       "tip": "Bei Ballspielen sagt das Verb, womit man den Ball spielt: mit der Hand oder mit dem Fuß. Ohne Ball heißt „spielen“ meist 玩.",
@@ -362,13 +387,15 @@
           "words": [
             "跑步|pao3 bu4"
           ],
-          "text": "Laufen als Sport, joggen; steht ohne Objekt: 我每天跑步。"
+          "text": "Laufen als Sport, joggen; steht ohne Objekt: 我每天跑步。",
+          "cue": "als Sport: joggen"
         },
         {
           "words": [
             "跑|pao3"
           ],
-          "text": "Rennen, schnell laufen: 孩子们在外边跑。"
+          "text": "Rennen, schnell laufen: 孩子们在外边跑。",
+          "cue": "rennen, schnell laufen"
         }
       ],
       "tip": "Wer als Sport läuft, 跑步. Wer einfach rennt, 跑.",
@@ -390,13 +417,15 @@
           "words": [
             "和|he2"
           ],
-          "text": "Verbindet zwei Wörter: 我和你."
+          "text": "Verbindet zwei Wörter: 我和你.",
+          "cue": "verbindet zwei Wörter"
         },
         {
           "words": [
             "跟|gen1"
           ],
-          "text": "Mit wem man etwas tut, gesprochen auch „und“ zwischen Personen: 我跟朋友一起去。 Allein heißt 跟 auch „folgen“: 跟我来！"
+          "text": "Mit wem man etwas tut, gesprochen auch „und“ zwischen Personen: 我跟朋友一起去。 Allein heißt 跟 auch „folgen“: 跟我来！",
+          "cue": "mit jemandem; auch folgen"
         }
       ],
       "tip": "Zwischen zwei Personen passen beide: 我和你, 我跟你. Nur 跟 heißt auch „folgen“.",
@@ -418,13 +447,15 @@
           "words": [
             "游泳|you2 yong3"
           ],
-          "text": "Schwimmen als Tätigkeit, steht ohne Objekt: 我喜欢游泳。"
+          "text": "Schwimmen als Tätigkeit, steht ohne Objekt: 我喜欢游泳。",
+          "cue": "als Tätigkeit, ohne Objekt"
         },
         {
           "words": [
             "游|you2"
           ],
-          "text": "Das Verb allein, meist wenn etwas dazukommt: 你游吧。"
+          "text": "Das Verb allein, meist wenn etwas dazukommt: 你游吧。",
+          "cue": "das Verb allein, mit Ergänzung"
         }
       ],
       "tip": "Allein sagt man meist 游泳. 游 steht, wenn etwas dazukommt, etwa wie schnell jemand schwimmt.",
@@ -446,13 +477,15 @@
           "words": [
             "但是|dan4 shi4"
           ],
-          "text": "„Aber“ am Anfang des zweiten Satzteils: 我很累，但是很高兴。"
+          "text": "„Aber“ am Anfang des zweiten Satzteils: 我很累，但是很高兴。",
+          "cue": "volle Form"
         },
         {
           "words": [
             "但|dan4"
           ],
-          "text": "Heißt dasselbe, ist nur kürzer: 很好，但太贵了。"
+          "text": "Heißt dasselbe, ist nur kürzer: 很好，但太贵了。",
+          "cue": "kürzer, gleiche Bedeutung"
         }
       ],
       "tip": "Wo 但是 steht, passt auch 但."
@@ -465,13 +498,15 @@
           "words": [
             "为什么|wei4 shen2 me5"
           ],
-          "text": "Fragt nach dem Grund: 你为什么不去？"
+          "text": "Fragt nach dem Grund: 你为什么不去？",
+          "cue": "fragt nach dem Grund"
         },
         {
           "words": [
             "怎么|zen3 me5"
           ],
-          "text": "Fragt vor allem „wie“. Verwundert heißt es auch „wieso“: 你怎么不吃？"
+          "text": "Fragt vor allem „wie“. Verwundert heißt es auch „wieso“: 你怎么不吃？",
+          "cue": "verwundert: wieso"
         }
       ],
       "tip": "Wer den Grund wissen will, fragt mit 为什么; mit 怎么 klingt die Frage verwundert.",
@@ -493,13 +528,15 @@
           "words": [
             "别|bie2"
           ],
-          "text": "Bittet oder rät, etwas nicht zu tun: 别走！"
+          "text": "Bittet oder rät, etwas nicht zu tun: 别走！",
+          "cue": "nur als Bitte: Tu das nicht!"
         },
         {
           "words": [
             "不要|bu2 yao4"
           ],
-          "text": "Bittet ebenfalls, etwas nicht zu tun. Vor einem Nomen heißt es „nicht wollen“: 我不要这个。"
+          "text": "Bittet ebenfalls, etwas nicht zu tun. Vor einem Nomen heißt es „nicht wollen“: 我不要这个。",
+          "cue": "Tu das nicht! Vor Nomen: will ich nicht"
         }
       ],
       "tip": "别走！ und 不要走！ heißen beide „Geh nicht!“. 不 allein verneint nur eine Aussage: 我不走。"
@@ -512,13 +549,15 @@
           "words": [
             "快|kuai4"
           ],
-          "text": "Heißt vor allem „schnell“: 快来！"
+          "text": "Heißt vor allem „schnell“: 快来！",
+          "cue": "vor allem: schnell"
         },
         {
           "words": [
             "快要|kuai4 yao4"
           ],
-          "text": "„Bald, gleich“, mit 了 am Ende: 快要下课了。 Kürzer geht 快 … 了. Mit einer Zeitangabe davor steht 就要 … 了."
+          "text": "„Bald, gleich“, mit 了 am Ende: 快要下课了。 Kürzer geht 快 … 了. Mit einer Zeitangabe davor steht 就要 … 了.",
+          "cue": "bald, gleich, mit Partikel am Ende"
         }
       ],
       "quiz": [
@@ -539,13 +578,15 @@
           "words": [
             "字|zi4"
           ],
-          "text": "Ein einzelnes Schriftzeichen: 写字, Zeichen schreiben."
+          "text": "Ein einzelnes Schriftzeichen: 写字, Zeichen schreiben.",
+          "cue": "ein einzelnes Schriftzeichen"
         },
         {
           "words": [
             "词|ci2"
           ],
-          "text": "Ein Wort, oft aus zwei Zeichen: 汉字 ist ein 词 aus zwei 字."
+          "text": "Ein Wort, oft aus zwei Zeichen: 汉字 ist ein 词 aus zwei 字.",
+          "cue": "Wort, oft aus zwei Zeichen"
         }
       ],
       "quiz": [
@@ -573,13 +614,15 @@
           "words": [
             "问题|wen4 ti2"
           ],
-          "text": "Eine Frage, die man stellt, oder ein Problem: 我有一个问题。"
+          "text": "Eine Frage, die man stellt, oder ein Problem: 我有一个问题。",
+          "cue": "Frage, die man stellt; Problem"
         },
         {
           "words": [
             "题|ti2"
           ],
-          "text": "Eine Aufgabe in der Prüfung oder im Heft: 第三题, Aufgabe drei."
+          "text": "Eine Aufgabe in der Prüfung oder im Heft: 第三题, Aufgabe drei.",
+          "cue": "Aufgabe in Prüfung oder Heft"
         }
       ],
       "quiz": [
@@ -607,13 +650,15 @@
           "words": [
             "叫|jiao4"
           ],
-          "text": "Heißt vor allem „heißen“ und „rufen“: 我叫丽娜。"
+          "text": "Heißt vor allem „heißen“ und „rufen“: 我叫丽娜。",
+          "cue": "vor allem heißen, rufen"
         },
         {
           "words": [
             "让|rang4"
           ],
-          "text": "„Lassen, erlauben“ vor einer Person und einem Verb: 妈妈让我在家学习。"
+          "text": "„Lassen, erlauben“ vor einer Person und einem Verb: 妈妈让我在家学习。",
+          "cue": "lassen, erlauben"
         }
       ],
       "tip": "Vor einer Person heißt auch 叫 „auffordern“: 老师叫我们写汉字。 Für „erlauben“ nimmt man meist 让.",
@@ -635,13 +680,15 @@
           "words": [
             "大|da4"
           ],
-          "text": "Groß an Größe, auch beim Alter: 你多大？"
+          "text": "Groß an Größe, auch beim Alter: 你多大？",
+          "cue": "Größe, auch beim Alter"
         },
         {
           "words": [
             "高|gao1"
           ],
-          "text": "Hoch, und bei Menschen „groß gewachsen“: 他个子很高。"
+          "text": "Hoch, und bei Menschen „groß gewachsen“: 他个子很高。",
+          "cue": "hoch; Menschen: groß gewachsen"
         }
       ],
       "quiz": [
@@ -671,7 +718,8 @@
             "下|xia4",
             "里|li3"
           ],
-          "text": "Kurz, direkt nach einem Nomen: 学校里 „in der Schule“."
+          "text": "Kurz, direkt nach einem Nomen: 学校里 „in der Schule“.",
+          "cue": "kurz, direkt nach einem Nomen"
         },
         {
           "words": [
@@ -679,7 +727,8 @@
             "下面|xia4 mian4",
             "里面|li3 mian4"
           ],
-          "text": "Ortswörter, stehen auch allein: 上面有什么？"
+          "text": "Ortswörter, stehen auch allein: 上面有什么？",
+          "cue": "Ortswort, steht auch allein"
         }
       ],
       "tip": "Nach einem Nomen gehen beide: 桌子上 und 桌子上面. Allein steht nur die lange Form.",
@@ -701,19 +750,22 @@
           "words": [
             "回|hui2"
           ],
-          "text": "Mit einem Ort dahinter: 回家 „nach Hause gehen“."
+          "text": "Mit einem Ort dahinter: 回家 „nach Hause gehen“.",
+          "cue": "mit Ort dahinter"
         },
         {
           "words": [
             "回来|hui2 lai2"
           ],
-          "text": "Ohne Ort: zurückkommen, hierher: 你什么时候回来？"
+          "text": "Ohne Ort: zurückkommen, hierher: 你什么时候回来？",
+          "cue": "ohne Ort: hierher"
         },
         {
           "words": [
             "回去|hui2 qu4"
           ],
-          "text": "Ohne Ort: zurückgehen, dorthin: 我们回去吧。"
+          "text": "Ohne Ort: zurückgehen, dorthin: 我们回去吧。",
+          "cue": "ohne Ort: dorthin"
         }
       ],
       "quiz": [
@@ -742,13 +794,15 @@
           "words": [
             "个|ge4"
           ],
-          "text": "Passt für Menschen und fast alles andere: 三个人。"
+          "text": "Passt für Menschen und fast alles andere: 三个人。",
+          "cue": "für fast alles"
         },
         {
           "words": [
             "位|wei4"
           ],
-          "text": "Höflich, für Gäste, Lehrer und Ältere: 你们几位？"
+          "text": "Höflich, für Gäste, Lehrer und Ältere: 你们几位？",
+          "cue": "höflich: Gäste, Lehrer, Ältere"
         }
       ],
       "tip": "Für die eigene Gruppe nimmt man 个: 我们三个人。 Nur als kurze Antwort auf 几位？ hört man oft auch 三位.",
@@ -770,13 +824,15 @@
           "words": [
             "帮|bang1"
           ],
-          "text": "Mit der Person direkt dahinter, oft auch mit dem, wobei man hilft: 浩然帮欣怡买东西。"
+          "text": "Mit der Person direkt dahinter, oft auch mit dem, wobei man hilft: 浩然帮欣怡买东西。",
+          "cue": "mit Person dahinter"
         },
         {
           "words": [
             "帮忙|bang1 mang2"
           ],
-          "text": "Ohne Person dahinter: 你能来帮忙吗？"
+          "text": "Ohne Person dahinter: 你能来帮忙吗？",
+          "cue": "ohne Person dahinter"
         }
       ],
       "tip": "Nach 帮忙 steht keine Person: 你能帮我吗？, nicht 你能帮忙我吗？",
@@ -798,13 +854,15 @@
           "words": [
             "起床|qi3 chuang2"
           ],
-          "text": "Aus dem Bett aufstehen, meist morgens: 我七点起床。"
+          "text": "Aus dem Bett aufstehen, meist morgens: 我七点起床。",
+          "cue": "aus dem Bett"
         },
         {
           "words": [
             "起来|qi3 lai2"
           ],
-          "text": "Sich erheben, auch vom Stuhl; oft nach einem Verb: 大家都站起来了。"
+          "text": "Sich erheben, auch vom Stuhl; oft nach einem Verb: 大家都站起来了。",
+          "cue": "sich erheben; auch nach Verben"
         }
       ],
       "tip": "起床 heißt nur „aus dem Bett“. Vom Stuhl steht man mit 站起来 auf.",

@@ -376,22 +376,25 @@ Viele Wörter teilen sich auf Deutsch eine Bedeutung, werden aber verschieden ge
   "groups": [ {
     "id": "entschuldigung", "de": "Entschuldigung",
     "lines": [
-      { "words": ["对不起|dui4 bu5 qi3"], "text": "„Es tut mir leid“: eine echte Entschuldigung, wenn man etwas falsch gemacht …" },
-      { "words": ["不好意思|bu4 hao3 yi4 si5"], "text": "Ein leichtes „sorry“: jemanden ansprechen oder kurz stören …" } ],
+      { "words": ["对不起|dui4 bu5 qi3"], "text": "„Es tut mir leid“: eine echte Entschuldigung, wenn man etwas falsch gemacht …",
+        "cue": "echter Fehler, es tut dir leid" },
+      { "words": ["不好意思|bu4 hao3 yi4 si5"], "text": "Ein leichtes „sorry“: jemanden ansprechen oder kurz stören …",
+        "cue": "Ansprechen, Stören, Kleinigkeiten" } ],
     "tip": "Im Zweifel: bei Kleinigkeiten 不好意思, wenn es dir wirklich leidtut 对不起.",
     "quiz": [ { "text": "Im vollen Bus willst du dich an jemandem vorbeischieben.", "answer": "不好意思|bu4 hao3 yi4 si5", "wrong": ["对不起|dui4 bu5 qi3"] } ] } ],
   "distinct": [ { "words": ["早上|zao3 shang5", "明天|ming2 tian1"], "why": "Deutsches Wort mit zwei Bedeutungen: „der Morgen“ und „morgen“." } ] }
 ```
 
 - `usage`: Gebrauchszeile eines Wortes ohne Gruppe (Wortschlüssel → Text). Wann und wie man es sagt, kurz, mit Beispiel, wo es hilft.
-- `groups`: Wörter mit gleicher oder fast gleicher deutscher Bedeutung, aber anderem Gebrauch. `de` ist die gemeinsame deutsche Bedeutung (höchstens 28 Zeichen). Jede Zeile (`lines`, 2 bis 4) gilt für ein Wort oder für mehrere, die sich gleich verhalten (这个/那个/哪个), und ist deren Gebrauchszeile. `tip` (optional): eine Faustregel. `quiz` (optional): Alltagslagen auf Deutsch mit dem Wort, das besser passt (`answer`), und Wörtern der Gruppe, die dort nicht passen (`wrong`). Eine Lage muss eindeutig sein: Passt ein Wort der Gruppe auch, steht es nicht unter `wrong`. Ein Wort steht entweder unter `usage` oder in Gruppen, kann aber in mehreren Gruppen stehen (想 bei „möchten“ und bei „denken“).
+- `groups`: Wörter mit gleicher oder fast gleicher deutscher Bedeutung, aber anderem Gebrauch. `de` ist die gemeinsame deutsche Bedeutung (höchstens 28 Zeichen). Jede Zeile (`lines`, 2 bis 4) gilt für ein Wort oder für mehrere, die sich gleich verhalten (这个/那个/哪个), und ist deren Gebrauchszeile. `cue` ist der Kurzhinweis dazu (höchstens 40 Zeichen, ohne chinesische Zeichen, ohne Punkt, in der Gruppe nicht doppelt): Er steht auf jeder Übungskarte unter der Bedeutung, auch dort, wo die Bedeutung die Frage ist, damit man weiß, welches Wort der Gruppe gemeint ist. `tip` (optional): eine Faustregel. `quiz` (optional): Alltagslagen auf Deutsch mit dem Wort, das besser passt (`answer`), und Wörtern der Gruppe, die dort nicht passen (`wrong`). Eine Lage muss eindeutig sein: Passt ein Wort der Gruppe auch, steht es nicht unter `wrong`. Ein Wort steht entweder unter `usage` oder in Gruppen, kann aber in mehreren Gruppen stehen (想 bei „möchten“ und bei „denken“).
 - `distinct`: Wörter, die sich in den Wortlisten eine deutsche Bedeutung teilen, ohne dass man sie im Chinesischen verwechselt (deutsche Wörter mit zwei Bedeutungen wie „morgen“, Nebenbedeutungen, die die Stufe nicht übt), mit Begründung. Nur für die Prüfung.
 
-In der App erscheinen die Zeilen auf der Karte „Neues Wort“ und unter „Zeichen üben“ („Gebrauch“, „Nicht verwechseln“, `src/components/UsageNotes.svelte`). Kommt im Lernpfad ein Wort einer Gruppe, deren früheres Wort man schon kennt, folgt nach den neuen Wörtern des Teils ein kurzer Einschub „Unterschied“ (`src/components/lesson/UsageCompare.svelte`): die Wörter der Gruppe mit ihren Zeilen, die Faustregel und bis zu drei Fragen „Was passt besser?“ aus `quiz`. Er zählt weder als Antwort noch zur Richtzeit des Teils, und je Teil und Gruppe kommt höchstens einer.
+Den Kurzhinweis (`src/components/UsageCue.svelte`) zeigen alle Karten, die die Bedeutung eines Gruppenworts zeigen: unter „Zeichen üben“ Neues Wort, Schreiben, Bedeutung, Pinyin und Töne, im Lernpfad Wort wählen, Wort tippen und Sprechen. Steht ein Wort in mehreren Gruppen (想), stehen seine Hinweise mit „·“ hintereinander. Die ganzen Zeilen erscheinen auf der Karte „Neues Wort“ und unter „Zeichen üben“ („Gebrauch“, „Nicht verwechseln“, `src/components/UsageNotes.svelte`). Kommt im Lernpfad ein Wort einer Gruppe, deren früheres Wort man schon kennt, folgt nach den neuen Wörtern des Teils ein kurzer Einschub „Unterschied“ (`src/components/lesson/UsageCompare.svelte`): die Wörter der Gruppe mit ihren Zeilen, die Faustregel und bis zu drei Fragen „Was passt besser?“ aus `quiz`. Er zählt weder als Antwort noch zur Richtzeit des Teils, und je Teil und Gruppe kommt höchstens einer.
 
 `npm run check:content` prüft (`scripts/content/usage-rules.ts`):
 
 - Form und Prüfvermerk; alle Wörter stammen aus den Listen und werden im Lernpfad bis zu dieser Stufe eingeführt.
+- Jede Zeile einer Gruppe hat einen Kurzhinweis (`cue`), der sie von den anderen Zeilen unterscheidet.
 - Texte kurz und deutsch (Zeile 150, Lage 120 Zeichen); Antworten der Fragen aus der Gruppe, nicht doppelt, mindestens ein falsches Wort; jede Frage kommt in mindestens einem Einschub dran.
 - Chinesisch in Zeilen, Faustregeln und Lagen hat eindeutiges Pinyin wie in den Grammatiktexten und nutzt nur Wörter, die man dort kennt, wo der Text erscheint.
 - Vollständigkeit: Zwei Wörter des Pfads der Stufe, die sich eine deutsche Bedeutung teilen (`sameMeaning`, dieselbe Regel, nach der sie nie als Ablenker füreinander dienen), stehen in einer gemeinsamen Gruppe oder zusammen unter `distinct`. Beim Bau einer neuen Stufe meldet die Prüfung so jedes Paar, das einen Hinweis braucht.

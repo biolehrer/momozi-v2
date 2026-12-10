@@ -15,6 +15,7 @@
   // „Auch richtig“. Satzzeichen tippt man nicht; das am Ende steht blass hinter der Antwort.
   // Am Rechner tippt man direkt: Buchstaben, ü, ', Löschtaste, Leertaste, 1–9 (Zeichen der Leiste), Enter (prüfen). Die Tastatur steht unten fest; ein Platzhalter
   // gleicher Höhe hält den Inhalt darüber frei. Die Tastatur selbst ist components/LetterKeys.svelte.
+  import UsageCue from '../UsageCue.svelte'
   import { onMount } from 'svelte'
   import LetterKeys from '../LetterKeys.svelte'
   import SpeakButton from '../SpeakButton.svelte'
@@ -41,7 +42,7 @@
   import { isTimeOrder } from '../../lib/lesson/time-order'
   import { meaningRules, splitIntoWords, typingIndex } from '../../lib/lesson/typing'
   import { progress } from '../../lib/progress.svelte'
-  import type { Word } from '../../lib/types'
+  import { wordKey, type Word } from '../../lib/types'
 
   type TypeEx = Extract<Exercise, { kind: 'type' | 'type-sentence' }>
   let {
@@ -214,6 +215,7 @@
       <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} disabled={!mayListen(ex.key)} />
     {:else if w}
       <p class="de-big">{w.m}</p>
+      <UsageCue wordKey={wordKey(w)} />
     {/if}
   </div>
 

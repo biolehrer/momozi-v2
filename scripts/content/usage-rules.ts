@@ -21,10 +21,12 @@ import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 const FIELDS = new Set(['level', 'reviewed', 'usage', 'groups', 'distinct'])
 const GROUP_FIELDS = new Set(['id', 'de', 'lines', 'tip', 'quiz'])
 const QUIZ_FIELDS = new Set(['text', 'answer', 'wrong'])
-const LINE_FIELDS = new Set(['words', 'text'])
+const LINE_FIELDS = new Set(['words', 'text', 'cue'])
 const DISTINCT_FIELDS = new Set(['words', 'why'])
 /** eine Gebrauchszeile: höchstens drei Zeilen am schmalen Handy */
 export const MAX_LINE = 150
+/** Kurzhinweis einer Zeile: eine Zeile unter der Bedeutung auf den Übungskarten */
+export const MAX_CUE = 40
 /** gemeinsame deutsche Bedeutung einer Gruppe, steht in der Kopfzeile des Kastens */
 export const MAX_DE = 28
 /** Zeilen einer Gruppe: mehr passt nicht unter die Karte */
@@ -127,7 +129,8 @@ export function checkWordUsage(file: string, data: unknown, ctx: UsageContext): 
       continue
     }
     const seen = new Set<string>()
-    const lines: { words: string[]; text: string }[] = []
+    const cues = new Set<string>()
+    const lines: { words: string[]; text: string; cue: string }[] = []
     for (const [j, l] of g.lines.entries()) {
       const at = `${where} Zeile ${j + 1}`
       if (!isObject(l)) {
@@ -145,7 +148,16 @@ export function checkWordUsage(file: string, data: unknown, ctx: UsageContext): 
         if (k in usage) p(`${at}: ${label(k)} hat schon eine einzelne Gebrauchszeile (usage); ein Wort steht entweder dort oder in Gruppen`)
         good.push(k)
       }
-      if (checkText(`${at}: text`, l.text, MAX_LINE) && good.length) lines.push({ words: good, text: l.text as string })
+      // Kurzhinweis für die Übungskarten: Pflicht, sonst stünde dort nur die gemeinsame Bedeutung
+      const cueOk = checkText(`${at}: cue`, l.cue, MAX_CUE)
+      if (cueOk) {
+        const cue = l.cue as string
+        if ([...cue].some(isHan)) p(`${at}: cue ohne chinesische Zeichen (steht auch dort, wo das Wort die Frage ist)`)
+        if (/[.。]$/.test(cue)) p(`${at}: cue ohne Punkt am Ende`)
+        if (cues.has(cue)) p(`${at}: cue gleicht einer anderen Zeile der Gruppe und unterscheidet nichts`)
+        cues.add(cue)
+      }
+      if (checkText(`${at}: text`, l.text, MAX_LINE) && cueOk && good.length) lines.push({ words: good, text: l.text as string, cue: l.cue as string })
     }
     // Fragen „Was passt besser?“: Lage auf Deutsch, eine Antwort und mindestens ein Wort, das nicht passt, alle aus der Gruppe
     const quiz: UsageQuiz[] = []
