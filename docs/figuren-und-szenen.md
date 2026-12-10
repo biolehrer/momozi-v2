@@ -135,6 +135,19 @@ Zwischen den Lektionen stehen drei Arten kurzer Texte mit den festen Figuren. Si
 
 Gespräche und Podcasts sind mit einer Frauen- und einer Männerstimme vertont. Ein neuer Text kommt schon vor seiner Vertonung in den Pfad: Ein Gespräch ohne Aufnahmen liest man ohne Lautsprecher, einen Podcast ohne Aufnahmen als Text.
 
+Die Texte sollen lebendig wirken, nicht wie Übungsdialoge. Dafür gilt auf jeder Stufe:
+
+- Jeder Text hat eine kleine Begebenheit mit einer Wendung, die aus dem Vorherigen folgt. Die Figuren handeln aus ihren Eigenschaften: Haoran liebt Baozi, kocht nicht, kauft im Netz und singt schlecht; Xinyi ist fleißig und streng, läuft jeden Morgen und singt gut; Lena ist neugierig und macht alles mit; Paul ist Arzt, läuft und hat einen großen Hund.
+- Jede Zeile antwortet auf die vorige. Kein Themenwechsel ohne Anlass und keine Zeile, die nur ansagt, worum es gleich geht.
+- Kontrast statt Zufall: Zwei Figuren unterscheiden sich oder reiben sich aneinander. Dass beide zufällig dasselbe tun, trägt keinen Text.
+- Jede Handlung hat einen erkennbaren Grund. Was im Alltag seltsam wäre, braucht im Text eine Erklärung oder bleibt weg.
+- Das Ende ist eine Reaktion, ein Gefühl oder eine Pointe, gern ein Rückgriff auf eine frühere Zeile. Es fasst nicht zusammen und rechnet nicht nach.
+- Im Podcast reagiert am Ende, wen die letzte Pointe trifft, und leitet den Abschied ein.
+- Eine Geschichte zeigt eine Szene mit einer Überraschung, nicht mehrere lose Ausschnitte.
+- Rollenspiele beim Einkaufen, im Hotel oder in der Apotheke bekommen einen kleinen menschlichen Moment.
+
+Gelungene Beispiele: die Podcasts „Haoran und der Sport“, „Heißes Wasser“, „Neujahr bei Haoran“ und „Nach dem Fest“ und die Geschichte „Morgens um sechs“ (HSK 2).
+
 | Nach Lektion | Text | Worum es geht |
 | --- | --- | --- |
 | 5 Wie heißt du? | Podcast „Und wer bist du?“ | Xinyi und Haoran stellen sich vor. Haoran ist kein Student und kein Lehrer, er ist einfach Haoran. |
@@ -187,12 +200,12 @@ Gleiche Regeln wie bei HSK 1. Die Texte stehen hinter der Lektion oder dem Train
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
-| Training nach „Wie weit ist es?“ | Podcast „Fünf Minuten zu Fuß“ | Haoran wohnt fünf Minuten von der Firma, Xinyi fünf Minuten von der Uni. Samstags fahren trotzdem beide eine Stunde U-Bahn: Xinyi zu einem Restaurant, Haoran zu seinen Baozi. |
+| Training nach „Wie weit ist es?“ | Podcast „Fünf Minuten zu Fuß“ | Haoran wohnt fünf Minuten zu Fuß von der Firma, zu den guten Baozi fährt er aber eine Stunde U-Bahn. Neben das Restaurant ziehen hilft nicht: Von dort wäre es eine Stunde zur Firma. Am Samstag fahren Haoran und Xinyi zusammen hin. |
 | Komm rein! | Gespräch „Wo bist du denn?“ | Paul lotst Lena am Telefon von der Haltestelle zu seiner Wohnung: links, am Supermarkt rechts, Haus 5, 三楼. |
-| Komm rein! | Geschichte „Andersherum“ | Xinyi landet in Haus 3 im 五楼 statt in Haus 5 im 三楼. Ein Mädchen, das mit Pauls Tochter in eine Klasse geht, bringt sie hin. |
-| Training nach „Im Netz ist es billiger“ | Podcast „Im Netz oder im Laden?“ | Xinyi kauft lieber mit Freunden im Kaufhaus ein, Haoran alles im Netz, auch Äpfel, für 3000 Yuan im Monat. |
+| Komm rein! | Geschichte „Andersherum“ | Xinyi vertauscht Haus und Stockwerk und landet in Haus 3 im 五楼 statt in Haus 5 im 三楼. Ein Mädchen, das Pauls großen Hund kennt, bringt sie hin. Peinlich, denn Xinyi ist aus Peking. |
+| Training nach „Im Netz ist es billiger“ | Podcast „Im Netz oder im Laden?“ | Xinyi kauft lieber mit Freunden im Kaufhaus ein, Haoran alles im Netz, auch Äpfel, für 3000 Yuan im Monat. Dass das 36 000 im Jahr sind, stört ihn nicht: Im Netz ist es ja billiger. |
 | Zu lang! | Gespräch „Eine Hose für den Bruder“ | Lena kauft eine Hose für ihren Bruder: Die schwarze ist zu lang, die weiße 200 Yuan teurer, die kleinere passt. |
-| Ein Paket für Hamburg | Geschichte „Ein Apfel zu Heiligabend“ | Am 24. Dezember kostet im Kaufhaus ein Apfel 20 Yuan. Xinyi schenkt Lena einen, und Lena mag ihn nicht essen, so teuer war er. |
+| Ein Paket für Hamburg | Geschichte „Ein Apfel zu Heiligabend“ | Am 24. Dezember kostet im Kaufhaus ein Apfel 20 Yuan. Xinyi schenkt Lena einen, und Lena kauft auch einen und schenkt ihn Xinyi. |
 | Training nach „Jeden Morgen laufen“ | Podcast „Haoran und der Sport“ | Haoran spielt ab und zu mit Leuten aus der Firma Basketball, am liebsten isst er aber zu Hause Baozi und schaut Spiele. Xinyi läuft jeden Morgen und will morgen um sechs vor seiner Tür auf ihn warten. |
 | Schneller als ich | Gespräch „Im Schwimmbad“ | Im Schwimmbad der Uni lobt ein Sportlehrer Lena. Lena findet sich zu langsam, Xinyi schwimmt viel schneller als sie. |
 | Tanzen auf dem Platz | Geschichte „Morgens um sechs“ | Paul läuft jeden Morgen um sechs. Am Sonntag läuft Lena mit, ruht sich auf einem Platz aus und tanzt dort mit. Seitdem tanzt sie sonntagmorgens, statt zu laufen. |
@@ -200,30 +213,31 @@ Gleiche Regeln wie bei HSK 1. Die Texte stehen hinter der Lektion oder dem Train
 | Bleib im Bett! | Podcast „Heißes Wasser“ | Haoran ist erkältet. Mutter, Vater und Schwester raten ihm 多喝热水, Xinyi auch. Zehn Gläser hat er heute getrunken, der Kopf tut trotzdem weh. |
 | Bleib im Bett! | Geschichte „Haoran bleibt im Bett“ | Haoran bleibt erkältet im Bett, seine Katze auch. Lena bringt grünen Tee statt Kaffee, und arbeiten soll er heute nicht. |
 | Training nach „Schon wieder vergessen“ | Podcast „Die Nacht vor der Prüfung“ | Xinyi hat ab Montag Prüfungen, lernt jeden Abend und geht um zwölf schlafen; gestern rief Haoran genau dann an. Er selbst ging als Schüler um zwei schlafen und war in der Prüfung sehr müde. |
-| Fertig! | Gespräch „Eine Frage zur Prüfung“ | Lena hat in Aufgabe drei 忙 statt 忘 geschrieben, weil sie zu schnell war. Herr Wang rät: erst fertig schreiben, dann noch einmal nachsehen. |
+| Fertig! | Gespräch „Eine Frage zur Prüfung“ | Lena hat in Aufgabe drei 忙 statt 忘 geschrieben, weil sie zu schnell war: Sie hat „vergessen“ vergessen, sagt Herr Wang. Er rät: erst fertig schreiben, dann noch einmal nachsehen. |
 | Die große Prüfung | Geschichte „Die Beste der Klasse“ | Xinyi war in der Oberstufe Klassenbeste, ihre Mutter ließ sie jeden Abend lernen. Jetzt lässt sie Lena jeden Abend zehn Schriftzeichen schreiben und nicht ins Kino gehen. |
 | Training nach „Wer ist wer?“ | Podcast „Neujahr bei Haoran“ | Zum Frühlingsfest war Haoran bei seiner Familie, diesmal auch der Freund seiner Schwester: groß, lacht gern. Die Mutter fragt nach Haorans Freundin, und er sagt „nächstes Jahr“, wie schon im letzten Jahr. |
 | Die Tür steht offen | Gespräch „Opa fragt“ | Am Neujahrsabend zeigt Xinyis Opa Lena den Fisch an der Tür und fragt, wann man in Deutschland Neujahr feiert. Er lobt ihr Chinesisch, Lena antwortet bescheiden. |
-| Alle sind fröhlich | Geschichte „Der Fisch bleibt“ | Xinyis Oma hat einen großen Fisch gekocht. Lena möchte ihn aufessen, doch Oma sagt lachend, den Fisch isst man nicht auf. Lena isst fröhlich ein Stück Fleisch. |
+| Alle sind fröhlich | Geschichte „Der Fisch bleibt“ | Xinyis Oma hat einen großen Fisch gekocht. Lena möchte ihn aufessen, doch Oma sagt lachend, den Fisch isst man nicht auf. Lena hört auf und fragt, ob sie ihn morgen essen darf. Morgen ja, sagt Oma fröhlich. |
 | Im Hotel | Gespräch „An der Rezeption“ | Lenas Eltern und ihr Bruder sind gelandet. An der Hotelrezeption übersetzt Lena: drei Personen, zwei Zimmer, eins für die Eltern und eins für den Bruder; sie kommen aus Deutschland und sind am Nachmittag angekommen. |
-| Der letzte Abend | Podcast „Noch nie im Ausland“ | Haoran war noch nie im Ausland, Xinyi einmal in Japan. Haoran schlägt eine Reise nach Hamburg vor, wo Lena zu Hause ist, und fragt nach Baozi. Hamburger schmecken ihm nicht so gut, und gekocht hat er noch nie. |
-| Der letzte Abend | Geschichte „Auf der Mauer“ | Lenas Bruder ist zum ersten Mal in China. Auf der Mauer erzählt er aus Lenas Kindheit: Fisch und Gemüse mochte sie nicht, in China hat sie auch Fisch gegessen. Zwei Stunden reden sie, so lange warten die Eltern unten. |
+| Der letzte Abend | Podcast „Noch nie im Ausland“ | Haoran war noch nie im Ausland, Xinyi einmal in Japan. Haoran schlägt eine Reise nach Hamburg vor, wo Lena zu Hause ist, und fragt nach Baozi. Hamburger schmecken ihm nicht so gut, gekocht hat er noch nie. Also isst er in Hamburg eben Hamburger. |
+| Der letzte Abend | Geschichte „Auf der Mauer“ | Lena und ihr Bruder laufen zwei Stunden auf der Mauer, die Eltern sind etwas müde und warten unten. Als die beiden zurückkommen, sitzen die Eltern mit einem chinesischen Opa zusammen: Sie sprechen Deutsch, er Chinesisch, und alle reden fröhlich. Er lädt sie zum Tee ein, und Lenas Vater hat jetzt auch einen chinesischen Freund. |
 | Kommt herein! | Gespräch „Alles Gute!“ | Lena kommt zu Paul, alle sind schon da und singen ihr das Geburtstagslied. Xinyi hat den Geburtstag verraten; den Kuchen hat Haoran im Netz gekauft, und Lena bedankt sich. |
 | Lena erzählt | Podcast „Nach dem Fest“ | Lena ist 23 geworden, gefeiert wurde bei Paul. Haoran hat ihr vorgesungen, nicht gut, aber Lena hat sich gefreut. Am Tag danach waren Xinyi, Haoran und Lena im Park: etwas kalt, schöne Blumen, viele Vögel. Lena hofft, auch nächstes Jahr in Peking Geburtstag zu feiern. |
-| Lena erzählt | Geschichte „Lange Nudeln“ | Zu Lenas Geburtstag kocht Xinyi ihr eine sehr lange Nudel. Lena steht zum Essen auf und schafft sie, alle lachen; eine so lange Nudel hat Paul noch nie gesehen. |
+| Lena erzählt | Geschichte „Lange Nudeln“ | Zu Lenas Geburtstag kocht Xinyi ihr eine sehr lange Nudel. Lena isst sie langsam, zehn Minuten lang, alle schauen zu und lachen, als sie es schafft; eine so lange Nudel hat Paul noch nie gesehen. |
 
 Was die HSK-2-Texte über die Figuren festlegen:
 
-- Paul wohnt in Haus Nummer 5 (五号楼) im 三楼, auf Deutsch im zweiten Stock. Von der Bushaltestelle geht man nach links und am Supermarkt nach rechts. In Haus 3 wohnt ein Mädchen, das mit Pauls Tochter in eine Klasse geht.
-- Haoran und Xinyi gehen zu Fuß fünf Minuten zur Firma und zur Uni und fahren unter der Woche nicht U-Bahn.
-- Haoran kauft fast alles im Netz, auch Äpfel, und gibt dort etwa 3000 Yuan im Monat aus. Xinyi kauft lieber mit Freunden im Kaufhaus ein, Kleidung aus dem Netz hatte bei ihr schon die falsche Farbe.
+- Paul wohnt in Haus Nummer 5 (五号楼) im 三楼, auf Deutsch im zweiten Stock. Von der Bushaltestelle geht man nach links und am Supermarkt nach rechts. In Haus 3 wohnt ein Mädchen, das Pauls großen Hund kennt. Xinyi hat bei ihrem ersten Besuch Haus und Stockwerk vertauscht.
+- Haoran geht zu Fuß fünf Minuten zur Firma. Seine liebsten Baozi gibt es in einem kleinen Restaurant, eine Stunde mit der U-Bahn von seiner Wohnung und eine Stunde von der Firma.
+- Haoran kauft fast alles im Netz, auch Äpfel, und gibt dort etwa 3000 Yuan im Monat aus; das findet er nicht viel, weil es im Netz billiger ist. Xinyi kauft lieber mit Freunden im Kaufhaus ein, Kleidung aus dem Netz hatte bei ihr schon die falsche Farbe.
+- An Heiligabend haben sich Lena und Xinyi gegenseitig einen Apfel geschenkt, gekauft für je 20 Yuan im Kaufhaus.
 - Haoran spielt ab und zu mit Leuten aus der Firma Basketball; am liebsten isst er zu Hause Baozi und schaut Ballspiele.
 - Xinyi läuft jeden Morgen und schwimmt viel schneller als Lena.
 - Paul läuft jeden Morgen um sechs. Lena tanzt sonntagmorgens mit einer Gruppe auf einem Platz.
 - Haoran ist im Winter erkältet und hat jeden Abend um zehn Feierabend. Lena holt ihm Medizin aus der Apotheke und bringt ihm grünen Tee; er hätte lieber Kaffee.
 - Xinyi hat im Januar selbst Prüfungen und geht dann um zwölf schlafen. Haoran ging als Schüler um zwei schlafen. Xinyi war in der Oberstufe Klassenbeste; jetzt lässt sie Lena jeden Abend zehn Schriftzeichen schreiben.
-- Zum Frühlingsfest war der feste Freund von Haorans älterer Schwester bei Haorans Familie; er ist groß und lacht gern. Haorans Mutter fragt Haoran nach einer Freundin, und er sagt schon zum zweiten Mal „nächstes Jahr“. Xinyis Opa lobt Lenas Chinesisch.
-- Lenas Eltern und ihr Bruder besuchen Lena in Peking: Die Eltern teilen sich ein Hotelzimmer, der Bruder hat eins für sich; er ist zum ersten Mal in China. Als Kind mochte Lena keinen Fisch und kein Gemüse. Xinyi war einmal in Japan; Haoran war noch nie im Ausland und hat noch nie gekocht.
-- Lena ist im Frühling 23 geworden. Gefeiert wurde bei Paul: Xinyi hat den anderen den Tag verraten, Haoran hat den Kuchen im Netz gekauft und ihr vorgesungen (nicht gut), Xinyi hat ihr eine lange Nudel gekocht. Lena hofft, auch nächstes Jahr in Peking Geburtstag zu feiern.
+- Zum Frühlingsfest war der feste Freund von Haorans älterer Schwester bei Haorans Familie; er ist groß und lacht gern. Haorans Mutter fragt Haoran nach einer Freundin, und er sagt schon zum zweiten Mal „nächstes Jahr“. Xinyis Opa lobt Lenas Chinesisch. Am Neujahrsabend lässt Lena den Fisch von Xinyis Oma übrig und darf ihn am nächsten Tag essen.
+- Lenas Eltern und ihr Bruder besuchen Lena in Peking: Die Eltern teilen sich ein Hotelzimmer, der Bruder hat eins für sich; er ist zum ersten Mal in China. Auf der Großen Mauer haben die Eltern unten einen chinesischen Opa kennengelernt; seitdem hat Lenas Vater auch einen chinesischen Freund. Als Kind mochte Lena kein Gemüse. Xinyi war einmal in Japan; Haoran war noch nie im Ausland und hat noch nie gekocht.
+- Lena ist im Frühling 23 geworden. Gefeiert wurde bei Paul: Xinyi hat den anderen den Tag verraten, Haoran hat den Kuchen im Netz gekauft und ihr vorgesungen (nicht gut), Xinyi hat ihr eine lange Nudel gekocht, die Lena langsam in zehn Minuten gegessen hat. Lena hofft, auch nächstes Jahr in Peking Geburtstag zu feiern.
 - Am letzten Abend des Besuchs essen Lenas Familie, Xinyi, Haoran und Paul in einem Restaurant, das Xinyi ausgesucht hat (Lektion „Der letzte Abend“). Lena bestellt, weil ihre Eltern kein Chinesisch sprechen; Paul fährt die Familie am nächsten Morgen zum Flughafen. Lena und Xinyi haben sich an der Uni kennengelernt, Lena und Paul in einem Restaurant. Am Abend davor hat die Familie bei Xinyi Jiaozi gegessen; Lenas Mutter möchte, dass Lena jeden Tag zu Hause anruft.
 - Zu ihrem Geburtstag ist Lena mit dem Bus zu Paul gefahren, Pauls Tochter hat ihr ein Geschenk gegeben. Am Montag danach erzählt Lena im Kurs bei Herrn Wang davon (Lektion „Lena erzählt“).

@@ -4,7 +4,7 @@
     {
       "id": "h2-pc01",
       "title": "Fünf Minuten zu Fuß",
-      "scene": "Haoran und Xinyi wohnen beide ganz nah an Firma und Uni. Und samstags?",
+      "scene": "Haoran wohnt fünf Minuten von seiner Firma. Zu guten Baozi hat er es viel weiter.",
       "speakers": {
         "xinyi": {
           "name": "欣怡",
@@ -75,83 +75,65 @@
         {
           "id": "h2-pc01-04",
           "who": "xinyi",
-          "zh": "我家就在学校后面，走路也要五分钟。",
+          "zh": "五分钟？真好！",
           "words": [
-            "我|wo3",
-            "家|jia1",
-            "就|jiu4",
-            "在|zai4",
-            "学校|xue2 xiao4",
-            "后面|hou4 mian4",
-            "走路|zou3 lu4",
-            "也|ye3",
-            "要|yao4",
             "五|wu3",
-            "分钟|fen1 zhong1"
+            "分钟|fen1 zhong1",
+            "真|zhen1",
+            "好|hao3"
           ],
-          "spoken": "wo3/jia1/jiu4/zai4/xue2 xiao4/hou4 mian5 , zou3 lu4/ye3/yao4/wu3/fen1 zhong1 .",
-          "de": "Ich wohne gleich hinter der Uni, auch fünf Minuten zu Fuß.",
-          "lit": "Mein Zuhause ist gleich hinter der Uni, zu Fuß braucht man auch fünf Minuten."
+          "spoken": "wu3/fen1 zhong1 ? zhen1/hao3 !",
+          "de": "Fünf Minuten? Wie schön!",
+          "lit": "Fünf Minuten? Wirklich gut!"
         },
         {
           "id": "h2-pc01-05",
           "who": "haoran",
-          "zh": "我们都不坐地铁！",
+          "zh": "不好！我家离公司很近，离好吃的包子很远！",
           "words": [
-            "我们|wo3 men5",
-            "都|dou1",
             "不|bu4",
-            "坐|zuo4",
-            "地铁|di4 tie3"
+            "好|hao3",
+            "我|wo3",
+            "家|jia1",
+            "离|li2",
+            "公司|gong1 si1",
+            "很|hen3",
+            "近|jin4",
+            "离|li2",
+            "好吃|hao3 chi1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "很|hen3",
+            "远|yuan3"
           ],
-          "spoken": "wo3 men5/dou1/bu2/zuo4/di4 tie3 !",
-          "de": "Wir fahren beide nicht U-Bahn!"
+          "spoken": "bu4/hao3 ! wo3/jia1/li2/gong1 si1/hen3/jin4 , li2/hao3 chi1/de5/bao1 zi5/hen2/yuan3 !",
+          "de": "Nicht schön! Ich wohne nah an der Firma, aber weit weg von guten Baozi!",
+          "lit": "Nicht gut! Mein Zuhause ist nah an der Firma, weit von leckeren Baozi!"
         },
         {
           "id": "h2-pc01-06",
           "who": "xinyi",
-          "zh": "从星期一到星期五都不坐，星期六坐。",
+          "zh": "好吃的包子在哪儿？",
           "words": [
-            "从|cong2",
-            "星期|xing1 qi1",
-            "一|yi1",
-            "到|dao4",
-            "星期|xing1 qi1",
-            "五|wu3",
-            "都|dou1",
-            "不|bu4",
-            "坐|zuo4",
-            "星期|xing1 qi1",
-            "六|liu4",
-            "坐|zuo4"
+            "好吃|hao3 chi1",
+            "的|de5",
+            "包子|bao1 zi5",
+            "在|zai4",
+            "哪儿|na3 r5"
           ],
-          "spoken": "cong2/xing1 qi1/yi1/dao4/xing1 qi1/wu3/dou1/bu2/zuo4 , xing1 qi1/liu4/zuo4 .",
-          "de": "Von Montag bis Freitag nicht, samstags schon.",
-          "lit": "Von Montag bis Freitag fahre ich an keinem Tag, am Samstag fahre ich."
+          "spoken": "hao3 chi1/de5/bao1 zi5/zai4/na3 r5 ?",
+          "de": "Wo gibt es gute Baozi?",
+          "lit": "Wo sind die leckeren Baozi?"
         },
         {
           "id": "h2-pc01-07",
           "who": "haoran",
-          "zh": "星期六你去哪儿？",
+          "zh": "在一家小饭馆。从我家到那儿，坐地铁要一个小时。",
           "words": [
-            "星期|xing1 qi1",
-            "六|liu4",
-            "你|ni3",
-            "去|qu4",
-            "哪儿|na3 r5"
-          ],
-          "spoken": "xing1 qi1/liu4/ni3/qu4/na3 r5 ?",
-          "de": "Wohin fährst du samstags?",
-          "lit": "Am Samstag gehst du wohin?"
-        },
-        {
-          "id": "h2-pc01-08",
-          "who": "xinyi",
-          "zh": "去一家饭馆。从我家到那儿，坐地铁要一个小时。",
-          "words": [
-            "去|qu4",
+            "在|zai4",
             "一|yi1",
             "家|jia1",
+            "小|xiao3",
             "饭馆|fan4 guan3",
             "从|cong2",
             "我|wo3",
@@ -165,85 +147,105 @@
             "个|ge4",
             "小时|xiao3 shi2"
           ],
-          "spoken": "qu4/yi4/jia1/fan4 guan3 . cong2/wo3/jia1/dao4/na4 r5 , zuo4/di4 tie3/yao4/yi2/ge5/xiao3 shi2 .",
-          "de": "Zu einem Restaurant. Von mir bis dorthin braucht man mit der U-Bahn eine Stunde.",
-          "lit": "Zu einem Restaurant. Von meinem Zuhause bis dorthin braucht man mit der U-Bahn eine Stunde."
+          "spoken": "zai4/yi4/jia1/xiao3/fan4 guan3 . cong2/wo3/jia1/dao4/na4 r5 , zuo4/di4 tie3/yao4/yi2/ge5/xiao3 shi2 .",
+          "de": "In einem kleinen Restaurant. Von mir bis dorthin braucht man mit der U-Bahn eine Stunde.",
+          "lit": "In einem kleinen Restaurant. Von meinem Zuhause bis dorthin braucht man mit der U-Bahn eine Stunde."
+        },
+        {
+          "id": "h2-pc01-08",
+          "who": "xinyi",
+          "zh": "一个小时？你住在饭馆旁边吧！",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "你|ni3",
+            "住|zhu4",
+            "在|zai4",
+            "饭馆|fan4 guan3",
+            "旁边|pang2 bian1",
+            "吧|ba5"
+          ],
+          "spoken": "yi2/ge5/xiao3 shi2 ? ni3/zhu4/zai4/fan4 guan3/pang2 bian1/ba5 !",
+          "de": "Eine Stunde? Zieh doch neben das Restaurant!",
+          "lit": "Eine Stunde? Wohn doch neben dem Restaurant!"
         },
         {
           "id": "h2-pc01-09",
           "who": "haoran",
-          "zh": "我也是！我坐地铁去吃包子，也要一个小时。",
+          "zh": "从饭馆到公司也要一个小时！",
           "words": [
-            "我|wo3",
-            "也|ye3",
-            "是|shi4",
-            "我|wo3",
-            "坐|zuo4",
-            "地铁|di4 tie3",
-            "去|qu4",
-            "吃|chi1",
-            "包子|bao1 zi5",
+            "从|cong2",
+            "饭馆|fan4 guan3",
+            "到|dao4",
+            "公司|gong1 si1",
             "也|ye3",
             "要|yao4",
             "一|yi1",
             "个|ge4",
             "小时|xiao3 shi2"
           ],
-          "spoken": "wo2/ye3/shi4 ! wo3/zuo4/di4 tie3/qu4/chi1/bao1 zi5 , ye3/yao4/yi2/ge5/xiao3 shi2 .",
-          "de": "Ich auch! Ich fahre mit der U-Bahn Baozi essen, auch eine Stunde.",
-          "lit": "Ich auch! Ich fahre mit der U-Bahn Baozi essen, das braucht auch eine Stunde."
+          "spoken": "cong2/fan4 guan3/dao4/gong1 si1/ye3/yao4/yi2/ge5/xiao3 shi2 !",
+          "de": "Vom Restaurant zur Firma braucht man auch eine Stunde!",
+          "lit": "Vom Restaurant bis zur Firma braucht man auch eine Stunde!"
         },
         {
           "id": "h2-pc01-10",
           "who": "xinyi",
-          "zh": "好吃的饭馆都很远！",
+          "zh": "没关系，路上你可以吃包子！",
           "words": [
-            "好吃|hao3 chi1",
-            "的|de5",
-            "饭馆|fan4 guan3",
-            "都|dou1",
-            "很|hen3",
-            "远|yuan3"
+            "没关系|mei2 guan1 xi5",
+            "路上|lu4 shang5",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "吃|chi1",
+            "包子|bao1 zi5"
           ],
-          "spoken": "hao3 chi1/de5/fan4 guan3/dou1/hen2/yuan3 !",
-          "de": "Die guten Restaurants sind alle weit weg!",
-          "lit": "Leckere Restaurants sind alle weit weg!"
+          "spoken": "mei2 guan1 xi5 , lu4 shang5/ni2/ke2 yi3/chi1/bao1 zi5 !",
+          "de": "Macht nichts, unterwegs kannst du Baozi essen!",
+          "lit": "Macht nichts, auf dem Weg kannst du Baozi essen!"
         },
         {
           "id": "h2-pc01-11",
           "who": "haoran",
-          "zh": "是啊，现在我想吃包子了。",
+          "zh": "星期六你和我一起去吧！那儿的包子非常好吃。",
           "words": [
-            "是|shi4",
-            "啊|a5",
-            "现在|xian4 zai4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "你|ni3",
+            "和|he2",
             "我|wo3",
-            "想|xiang3",
-            "吃|chi1",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "吧|ba5",
+            "那儿|na4 r5",
+            "的|de5",
             "包子|bao1 zi5",
-            "了|le5"
+            "非常|fei1 chang2",
+            "好吃|hao3 chi1"
           ],
-          "spoken": "shi4/a5 , xian4 zai4/wo2/xiang3/chi1/bao1 zi5/le5 .",
-          "de": "Stimmt. Jetzt hätte ich Lust auf Baozi.",
-          "lit": "Ja, jetzt möchte ich Baozi essen."
+          "spoken": "xing1 qi1/liu4/ni3/he2/wo3/yi4 qi3/qu4/ba5 ! na4 r5/de5/bao1 zi5/fei1 chang2/hao3 chi1 .",
+          "de": "Komm am Samstag mit! Die Baozi dort sind ausgesprochen lecker.",
+          "lit": "Am Samstag geh mit mir zusammen hin! Die Baozi dort sind sehr lecker."
         },
         {
           "id": "h2-pc01-12",
           "who": "xinyi",
-          "zh": "好，我们去吃饭吧！大家再见！",
+          "zh": "好啊！我们在地铁站见。大家再见！",
           "words": [
             "好|hao3",
+            "啊|a5",
             "我们|wo3 men5",
-            "去|qu4",
-            "吃|chi1",
-            "饭|fan4",
-            "吧|ba5",
+            "在|zai4",
+            "地铁|di4 tie3",
+            "站|zhan4",
+            "见|jian4",
             "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "hao3 , wo3 men5/qu4/chi1/fan4/ba5 ! da4 jia1/zai4 jian4 !",
-          "de": "Gut, gehen wir essen! Tschüss, alle zusammen!",
-          "lit": "Gut, lass uns essen gehen! Alle, auf Wiedersehen!"
+          "spoken": "hao3/a5 ! wo3 men5/zai4/di4 tie3/zhan4/jian4 . da4 jia1/zai4 jian4 !",
+          "de": "Gern! Wir treffen uns an der U-Bahn-Station. Tschüss, alle zusammen!",
+          "lit": "Gut! Wir sehen uns an der U-Bahn-Station. Alle, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -259,7 +261,7 @@
         },
         {
           "type": "who",
-          "line": "h2-pc01-04"
+          "line": "h2-pc01-06"
         },
         {
           "type": "gap",
@@ -274,18 +276,18 @@
           "type": "hear",
           "lines": [
             "h2-pc01-03",
-            "h2-pc01-04",
-            "h2-pc01-06",
-            "h2-pc01-08",
-            "h2-pc01-09"
+            "h2-pc01-05",
+            "h2-pc01-07",
+            "h2-pc01-09",
+            "h2-pc01-11"
           ]
         },
         {
-          "q": "Wohin fährt Xinyi samstags mit der U-Bahn?",
+          "q": "Was schlägt Xinyi vor?",
           "options": [
-            "zu einem Restaurant",
-            "zur Uni",
-            "zu Haoran"
+            "Haoran soll neben das Restaurant ziehen.",
+            "Haoran soll jeden Tag U-Bahn fahren.",
+            "Haoran soll selbst Baozi machen."
           ],
           "answer": 0,
           "at": "h2-pc01-08"
@@ -293,60 +295,61 @@
         {
           "type": "order",
           "lines": [
-            "h2-pc01-06",
-            "h2-pc01-07",
             "h2-pc01-08",
-            "h2-pc01-09"
+            "h2-pc01-09",
+            "h2-pc01-10"
           ]
         },
         {
           "type": "zh",
           "q": {
             "id": "h2-pc01-q1",
-            "zh": "浩然坐地铁去做什么？",
+            "zh": "星期六他们去哪儿？",
             "words": [
-              "浩然|hao4 ran2",
-              "坐|zuo4",
-              "地铁|di4 tie3",
+              "星期|xing1 qi1",
+              "六|liu4",
+              "他们|ta1 men5",
               "去|qu4",
-              "做|zuo4",
-              "什么|shen2 me5"
+              "哪儿|na3 r5"
             ],
-            "spoken": "hao4 ran2/zuo4/di4 tie3/qu4/zuo4/shen2 me5 ?",
-            "de": "Wozu fährt Haoran mit der U-Bahn?"
+            "spoken": "xing1 qi1/liu4/ta1 men5/qu4/na3 r5 ?",
+            "de": "Wohin fahren die beiden am Samstag?"
           },
           "options": [
             {
               "id": "h2-pc01-q1a",
-              "zh": "去吃包子",
+              "zh": "去那家小饭馆",
               "words": [
                 "去|qu4",
-                "吃|chi1",
-                "包子|bao1 zi5"
+                "那|na4",
+                "家|jia1",
+                "小|xiao3",
+                "饭馆|fan4 guan3"
               ],
-              "spoken": "qu4/chi1/bao1 zi5",
-              "de": "um Baozi zu essen"
+              "spoken": "qu4/na4/jia1/xiao3/fan4 guan3",
+              "de": "zu dem kleinen Restaurant"
             },
             {
               "id": "h2-pc01-q1b",
-              "zh": "去上班",
+              "zh": "去浩然的公司",
               "words": [
                 "去|qu4",
-                "上班|shang4 ban1"
+                "浩然|hao4 ran2",
+                "的|de5",
+                "公司|gong1 si1"
               ],
-              "spoken": "qu4/shang4 ban1",
-              "de": "um zur Arbeit zu fahren"
+              "spoken": "qu4/hao4 ran2/de5/gong1 si1",
+              "de": "zu Haorans Firma"
             },
             {
               "id": "h2-pc01-q1c",
-              "zh": "去看朋友",
+              "zh": "去学校",
               "words": [
                 "去|qu4",
-                "看|kan4",
-                "朋友|peng2 you5"
+                "学校|xue2 xiao4"
               ],
-              "spoken": "qu4/kan4/peng2 you5",
-              "de": "um Freunde zu besuchen"
+              "spoken": "qu4/xue2 xiao4",
+              "de": "zur Uni"
             }
           ],
           "answer": 0
@@ -354,7 +357,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -584,24 +587,23 @@
         {
           "id": "h2-pc02-12",
           "who": "haoran",
-          "zh": "三万六？好，今天我不上网了。谢谢大家，再见！",
+          "zh": "三万六？没关系，网上比商场便宜！谢谢大家，再见！",
           "words": [
             "三|san1",
             "万|wan4",
             "六|liu4",
-            "好|hao3",
-            "今天|jin1 tian1",
-            "我|wo3",
-            "不|bu4",
-            "上网|shang4 wang3",
-            "了|le5",
+            "没关系|mei2 guan1 xi5",
+            "网上|wang3 shang5",
+            "比|bi3",
+            "商场|shang1 chang3",
+            "便宜|pian2 yi5",
             "谢谢|xie4 xie5",
             "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "san1/wan4/liu4 ? hao3 , jin1 tian1/wo3/bu2/shang4 wang3/le5 . xie4 xie5/da4 jia1 , zai4 jian4 !",
-          "de": "Sechsunddreißigtausend? Gut, heute bleibe ich offline. Danke euch, tschüss!",
-          "lit": "Sechsunddreißigtausend? Gut, heute gehe ich nicht mehr ins Internet. Danke allen, auf Wiedersehen!"
+          "spoken": "san1/wan4/liu4 ? mei2 guan1 xi5 , wang3 shang5/bi3/shang1 chang3/pian2 yi5 ! xie4 xie5/da4 jia1 , zai4 jian4 !",
+          "de": "Sechsunddreißigtausend? Macht nichts, im Netz ist es billiger als im Kaufhaus! Danke euch, tschüss!",
+          "lit": "Sechsunddreißigtausend? Macht nichts, das Internet ist billiger als das Kaufhaus! Danke allen, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -708,7 +710,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -2131,7 +2133,7 @@
         {
           "id": "h2-pc07-05",
           "who": "haoran",
-          "zh": "我们去汉堡旅游吧！丽娜的家在那儿。",
+          "zh": "我们去汉堡旅游吧！丽娜的家在那儿。汉堡有包子吗？",
           "words": [
             "我们|wo3 men5",
             "去|qu4",
@@ -2142,47 +2144,18 @@
             "的|de5",
             "家|jia1",
             "在|zai4",
-            "那儿|na4 r5"
-          ],
-          "spoken": "wo3 men5/qu4/han4 bao2/lv3 you2/ba5 ! li4 na4/de5/jia1/zai4/na4 r5 .",
-          "de": "Lass uns nach Hamburg reisen! Da ist Lena zu Hause.",
-          "lit": "Lass uns nach Hamburg reisen! Lenas Zuhause ist dort."
-        },
-        {
-          "id": "h2-pc07-06",
-          "who": "xinyi",
-          "zh": "好啊！你想在汉堡做什么？",
-          "words": [
-            "好|hao3",
-            "啊|a5",
-            "你|ni3",
-            "想|xiang3",
-            "在|zai4",
-            "汉堡|han4 bao3",
-            "做|zuo4",
-            "什么|shen2 me5"
-          ],
-          "spoken": "hao3/a5 ! ni2/xiang3/zai4/han4 bao3/zuo4/shen2 me5 ?",
-          "de": "Gern! Was möchtest du in Hamburg machen?"
-        },
-        {
-          "id": "h2-pc07-07",
-          "who": "haoran",
-          "zh": "吃东西！汉堡有包子吗？",
-          "words": [
-            "吃|chi1",
-            "东西|dong1 xi5",
+            "那儿|na4 r5",
             "汉堡|han4 bao3",
             "有|you3",
             "包子|bao1 zi5",
             "吗|ma5"
           ],
-          "spoken": "chi1/dong1 xi5 ! han4 bao2/you3/bao1 zi5/ma5 ?",
-          "de": "Essen! Gibt es in Hamburg Baozi?",
-          "lit": "Sachen essen! Hat Hamburg Baozi?"
+          "spoken": "wo3 men5/qu4/han4 bao2/lv3 you2/ba5 ! li4 na4/de5/jia1/zai4/na4 r5 . han4 bao2/you3/bao1 zi5/ma5 ?",
+          "de": "Lass uns nach Hamburg reisen! Da ist Lena zu Hause. Gibt es in Hamburg Baozi?",
+          "lit": "Lass uns nach Hamburg reisen! Lenas Zuhause ist dort. Hat Hamburg Baozi?"
         },
         {
-          "id": "h2-pc07-08",
+          "id": "h2-pc07-06",
           "who": "xinyi",
           "zh": "汉堡有汉堡！",
           "words": [
@@ -2196,7 +2169,7 @@
           "note": "汉堡 (Hànbǎo) ist der Name der Stadt Hamburg und zugleich das Wort für Hamburger."
         },
         {
-          "id": "h2-pc07-09",
+          "id": "h2-pc07-07",
           "who": "haoran",
           "zh": "汉堡没有包子好吃！",
           "words": [
@@ -2209,7 +2182,7 @@
           "de": "Hamburger sind nicht so lecker wie Baozi!"
         },
         {
-          "id": "h2-pc07-10",
+          "id": "h2-pc07-08",
           "who": "xinyi",
           "zh": "你可以自己做包子！",
           "words": [
@@ -2223,7 +2196,7 @@
           "de": "Du kannst selbst Baozi machen!"
         },
         {
-          "id": "h2-pc07-11",
+          "id": "h2-pc07-09",
           "who": "haoran",
           "zh": "我没做过饭！",
           "words": [
@@ -2237,22 +2210,39 @@
           "de": "Ich habe noch nie gekocht!"
         },
         {
-          "id": "h2-pc07-12",
+          "id": "h2-pc07-10",
           "who": "xinyi",
-          "zh": "那你吃汉堡吧！谢谢大家，再见！",
+          "zh": "那你吃汉堡吧！",
           "words": [
             "那|na4",
             "你|ni3",
             "吃|chi1",
             "汉堡|han4 bao3",
+            "吧|ba5"
+          ],
+          "spoken": "na4/ni3/chi1/han4 bao3/ba5 !",
+          "de": "Dann iss doch Hamburger!",
+          "lit": "Dann iss Hamburger!"
+        },
+        {
+          "id": "h2-pc07-11",
+          "who": "haoran",
+          "zh": "好吧，我在汉堡吃汉堡。谢谢大家，再见！",
+          "words": [
+            "好|hao3",
             "吧|ba5",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "吃|chi1",
+            "汉堡|han4 bao3",
             "谢谢|xie4 xie5",
             "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "na4/ni3/chi1/han4 bao3/ba5 ! xie4 xie5/da4 jia1 , zai4 jian4 !",
-          "de": "Dann iss doch Hamburger! Danke euch, tschüss!",
-          "lit": "Dann iss Hamburger! Danke allen, auf Wiedersehen!"
+          "spoken": "hao3/ba5 , wo3/zai4/han4 bao3/chi1/han4 bao3 . xie4 xie5/da4 jia1 , zai4 jian4 !",
+          "de": "Na gut, ich esse in Hamburg Hamburger. Danke euch, tschüss!",
+          "lit": "Na gut, ich esse in Hamburg Hamburger. Danke allen, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -2283,10 +2273,10 @@
           "type": "hear",
           "lines": [
             "h2-pc07-03",
-            "h2-pc07-04",
-            "h2-pc07-06",
+            "h2-pc07-07",
+            "h2-pc07-08",
             "h2-pc07-09",
-            "h2-pc07-11"
+            "h2-pc07-10"
           ]
         },
         {
@@ -2297,14 +2287,14 @@
             "Er macht sie selbst."
           ],
           "answer": 0,
-          "at": "h2-pc07-09"
+          "at": "h2-pc07-07"
         },
         {
           "type": "order",
           "lines": [
-            "h2-pc07-06",
-            "h2-pc07-07",
-            "h2-pc07-08"
+            "h2-pc07-08",
+            "h2-pc07-09",
+            "h2-pc07-10"
           ]
         },
         {
@@ -2355,7 +2345,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {

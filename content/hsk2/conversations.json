@@ -1755,20 +1755,22 @@
         {
           "id": "h2-cv05-04",
           "who": "wang",
-          "zh": "“忘”字，你写了一个“忙”。",
+          "zh": "你忘了“忘”字，写了一个“忙”！",
           "words": [
+            "你|ni3",
+            "忘|wang4",
+            "了|le5",
             "忘|wang4",
             "字|zi4",
-            "你|ni3",
             "写|xie3",
             "了|le5",
             "一|yi1",
             "个|ge4",
             "忙|mang2"
           ],
-          "spoken": "wang4/zi4 , ni2/xie3/le5/yi2/ge5/mang2 .",
-          "de": "Bei 忘 (vergessen) hast du 忙 (beschäftigt) geschrieben.",
-          "lit": "Das Zeichen 忘: Du hast ein 忙 geschrieben.",
+          "spoken": "ni3/wang4/le5/wang4/zi4 , xie3/le5/yi2/ge5/mang2 !",
+          "de": "Du hast 忘 (vergessen) vergessen und 忙 (beschäftigt) geschrieben!",
+          "lit": "Du hast das Zeichen 忘 vergessen und ein 忙 geschrieben!",
           "note": "忘 und 忙 haben dieselben Teile, 亡 und das Herz 心. Bei 忘 steht das Herz unten, bei 忙 steht es schmal als 忄 links."
         },
         {
@@ -2006,7 +2008,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
