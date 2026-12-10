@@ -7,6 +7,7 @@
   import GradeButtons from './GradeButtons.svelte'
   import WordSpeak from './WordSpeak.svelte'
   import Pinyin from '../Pinyin.svelte'
+  import UsageCue from '../UsageCue.svelte'
   import { app } from '../../lib/state.svelte'
   import { consume, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin, markedSyllables, splitNumeric, tonesOf } from '../../lib/pinyin/pinyin'
@@ -14,7 +15,7 @@
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
-  import type { Word } from '../../lib/types'
+  import { wordKey, type Word } from '../../lib/types'
 
   let {
     word,
@@ -123,6 +124,7 @@
         </div>
         {#if otherReadings(word).length}<div class="muted small">{alsoPinyin(otherReadings(word))}</div>{/if}
         <div class="muted">{word.m}</div>
+        <UsageCue wordKey={wordKey(word)} />
         {#if also}<p class="also-line">{also}</p>{/if}
         <div class="verdict" class:ok={wrongCount === 0}>
           {wrongCount === 0 ? 'Alle Töne richtig' : `${wrongCount} von ${order.length} falsch`}

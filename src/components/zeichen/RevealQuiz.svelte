@@ -6,13 +6,14 @@
   import WordSpeak from './WordSpeak.svelte'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
+  import UsageCue from '../UsageCue.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin } from '../../lib/pinyin/pinyin'
   import { otherReadings } from '../../lib/pinyin/tone-shift'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import type { Comeback } from '../../lib/zeichen/comeback'
   import type { Grade4 } from '../../lib/zeichen/scheduler'
-  import type { Word } from '../../lib/types'
+  import { wordKey, type Word } from '../../lib/types'
 
   let {
     word,
@@ -71,9 +72,11 @@
           <div class="main"><Pinyin tip s={word.s} n={word.n} /></div>
           {#if otherReadings(word).length}<div class="sub">{alsoPinyin(otherReadings(word))}</div>{/if}
           <div class="sub">{word.m}</div>
+          <UsageCue wordKey={wordKey(word)} />
           {#if also}<p class="also-line">{also}</p>{/if}
         {:else}
           <div class="main">{word.m}</div>
+          <UsageCue wordKey={wordKey(word)} />
           {#if also}<p class="also-line">{also}</p>{/if}
           {#if word.n}<div class="sub"><Pinyin tip s={word.s} n={word.n} /></div>{/if}
         {/if}

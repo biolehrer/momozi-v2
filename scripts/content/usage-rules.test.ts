@@ -28,8 +28,8 @@ function valid(): Record<string, unknown> {
         id: 'entschuldigung',
         de: 'Entschuldigung',
         lines: [
-          { words: ['对不起|dui4 bu5 qi3'], text: 'Echte Entschuldigung.' },
-          { words: ['不好意思|bu4 hao3 yi4 si5'], text: 'Leichtes sorry, auch zu 老师.' },
+          { words: ['对不起|dui4 bu5 qi3'], text: 'Echte Entschuldigung.', cue: 'echter Fehler' },
+          { words: ['不好意思|bu4 hao3 yi4 si5'], text: 'Leichtes sorry, auch zu 老师.', cue: 'Kleinigkeiten' },
         ],
         tip: 'Im Zweifel 不好意思.',
       },
@@ -75,7 +75,7 @@ describe('checkWordUsage', () => {
     d.usage = { '对不起|dui4 bu5 qi3': 'Doppelt.', '水|shui3': 'Wasser.' }
     ;(d.groups as Record<string, unknown>[])[0].id = 'Groß'
     ;(d.groups as Record<string, unknown>[])[0].de = 'x'.repeat(40)
-    ;(d.groups as { lines: unknown[] }[])[0].lines.push({ words: ['我|wo3'], text: 'x'.repeat(200) })
+    ;(d.groups as { lines: unknown[] }[])[0].lines.push({ words: ['我|wo3'], text: 'x'.repeat(200), cue: 'ich' })
     const problems = checkWordUsage(FILE, d, ctx).problems.join('\n')
     expect(problems).toContain('level muss 1 sein')
     expect(problems).toContain('unbekanntes Feld „extra“')
@@ -84,6 +84,20 @@ describe('checkWordUsage', () => {
     expect(problems).toContain('id in Kleinbuchstaben')
     expect(problems).toContain('de: 40 Zeichen')
     expect(problems).toContain('200 Zeichen, höchstens 150')
+  })
+
+  it('verlangt je Zeile einen Kurzhinweis, der unterscheidet', () => {
+    const d = valid()
+    const lines = (d.groups as { lines: Record<string, unknown>[] }[])[0].lines
+    delete lines[0].cue
+    lines[1].cue = 'x'.repeat(41)
+    expect(checkWordUsage(FILE, d, ctx).problems.join('\n')).toMatch(/Zeile 1: cue fehlt[\s\S]*Zeile 2: cue: 41 Zeichen, höchstens 40/)
+    lines[0].cue = 'sorry wie 老师.'
+    lines[1].cue = 'sorry wie 老师.'
+    const problems = checkWordUsage(FILE, d, ctx).problems.join('\n')
+    expect(problems).toContain('Zeile 1: cue ohne chinesische Zeichen')
+    expect(problems).toContain('Zeile 1: cue ohne Punkt am Ende')
+    expect(problems).toContain('Zeile 2: cue gleicht einer anderen Zeile der Gruppe')
   })
 
   it('verlangt Wörter, die der Lernpfad einführt', () => {

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { compareGroups, compareView, introOrder, referenceView, usageIndex, usageView, type WordUsageFile } from './word-usage'
+import { compareGroups, compareView, introOrder, referenceView, usageCue, usageIndex, usageView, type WordUsageFile } from './word-usage'
 
 const lesson = (words: string[], extra: string[] = [], parts?: { words?: string[]; extra?: string[] }[]) => ({
   words,
@@ -19,9 +19,9 @@ const file: WordUsageFile = {
       id: 'entschuldigung',
       de: 'Entschuldigung',
       lines: [
-        { words: ['对不起|dui4 bu5 qi3'], text: 'echte Entschuldigung' },
-        { words: ['不好意思|bu4 hao3 yi4 si5'], text: 'leichtes sorry' },
-        { words: ['请问|qing3 wen4'], text: 'vor einer Frage' },
+        { words: ['对不起|dui4 bu5 qi3'], text: 'echte Entschuldigung', cue: 'echter Fehler' },
+        { words: ['不好意思|bu4 hao3 yi4 si5'], text: 'leichtes sorry', cue: 'Kleinigkeiten' },
+        { words: ['请问|qing3 wen4'], text: 'vor einer Frage', cue: 'vor einer Frage' },
       ],
       tip: 'Faustregel',
     },
@@ -125,5 +125,29 @@ describe('referenceView', () => {
     const v = referenceView('对不起|dui4 bu5 qi3', index)
     expect(v.own).toEqual(['echte Entschuldigung'])
     expect(v.confusable[0].lines.map((l) => l.text)).toEqual(['leichtes sorry', 'vor einer Frage'])
+  })
+})
+
+describe('usageCue', () => {
+  it('nimmt den Kurzhinweis der eigenen Zeile', () => {
+    expect(usageCue('不好意思|bu4 hao3 yi4 si5', index)).toBe('Kleinigkeiten')
+  })
+
+  it('reiht Hinweise aus mehreren Gruppen ohne Wiederholung', () => {
+    const many = usageIndex([
+      {
+        level: 1,
+        groups: [
+          { id: 'wollen', de: 'möchten', lines: [{ words: ['想|xiang3'], text: 'a', cue: 'Wunsch' }, { words: ['要|yao4'], text: 'b', cue: 'bestimmt' }] },
+          { id: 'meinen', de: 'denken', lines: [{ words: ['想|xiang3'], text: 'c', cue: 'nachdenken' }, { words: ['觉得|jue2 de5'], text: 'd', cue: 'finden' }] },
+          { id: 'noch', de: 'x', lines: [{ words: ['想|xiang3'], text: 'e', cue: 'Wunsch' }, { words: ['要|yao4'], text: 'f', cue: 'g' }] },
+        ],
+      },
+    ])
+    expect(usageCue('想|xiang3', many)).toBe('Wunsch · nachdenken')
+  })
+
+  it('ist leer für Wörter ohne Gruppe', () => {
+    expect(usageCue('谢谢|xie4 xie5', index)).toBe('')
   })
 })

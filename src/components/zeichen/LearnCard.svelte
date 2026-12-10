@@ -23,6 +23,7 @@
   import BausteinGlyph from './BausteinGlyph.svelte'
   import Popup from '../Popup.svelte'
   import UsageNotes from '../UsageNotes.svelte'
+  import UsageCue from '../UsageCue.svelte'
 
   let { word, ondone, onchar }: { word: Word; ondone: () => void; onchar?: (ch: string) => void } = $props()
 
@@ -85,6 +86,7 @@
         <div class="meaning">{word.m}</div>
       </div>
     </div>
+    <UsageCue wordKey={wordKey(word)} />
     {#if also}<p class="also-line">{also}</p>{/if}
     {#if usage.own.length || usage.confusable.length}
       <button class="usage-btn" onclick={() => (usageOpen = true)}>{usage.confusable.length ? 'Nicht verwechseln' : 'Gebrauch'} ›</button>

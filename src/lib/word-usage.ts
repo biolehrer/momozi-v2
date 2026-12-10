@@ -3,7 +3,9 @@
 //   - Gebrauchszeile: wann und wie man das Wort sagt, nicht nur was es heißt (没事: „schon gut“ nach einer
 //     Entschuldigung, „kein Problem“ nach einem Dank …). Steht immer auf der Karte des Wortes.
 //   - Wortgruppe: Wörter mit gleicher oder fast gleicher deutscher Bedeutung, aber anderem Gebrauch (对不起 und
-//     不好意思, beide „Entschuldigung“). Jede Zeile der Gruppe ist die Gebrauchszeile ihrer Wörter. Kommt im Lernpfad
+//     不好意思, beide „Entschuldigung“). Jede Zeile der Gruppe ist die Gebrauchszeile ihrer Wörter, dazu ein
+//     Kurzhinweis (`cue`), der auf jeder Übungskarte unter der Bedeutung steht (usageCue): Dort ist die Bedeutung oft
+//     die Frage, und ohne Hinweis ließe „Entschuldigung!“ offen, ob 对不起 oder 不好意思 gemeint ist. Kommt im Lernpfad
 //     ein Wort der Gruppe, das man mit einem früheren verwechseln könnte, folgt nach dem Vorstellen der neuen Wörter
 //     ein kurzer Einschub „Unterschied“ (compareView): die Zeilen der bekannten Wörter der Gruppe und bis zu drei
 //     Fragen „Was passt besser?“ zu Alltagslagen (`quiz`). Unter „Zeichen üben“ steht die Gruppe als „Nicht
@@ -15,6 +17,8 @@ import { newWordsOf, partsOf } from './content.ts'
 export interface UsageLine {
   words: string[]
   text: string
+  /** Kurzhinweis für die Übungskarten, ohne chinesische Zeichen („echter Fehler, es tut dir leid“) */
+  cue?: string
 }
 
 /** Frage im Einschub „Unterschied“: Welches Wort passt besser zu dieser Lage? */
@@ -58,6 +62,20 @@ export interface UsageView {
   own: string[]
   /** je Gruppe, in der man das Wort verwechseln könnte: die Zeilen der schon bekannten Wörter */
   confusable: { id: string; de: string; lines: UsageLine[]; tip?: string }[]
+}
+
+/** Trenner, wenn ein Wort in mehreren Gruppen steht (想 bei „möchten“ und „denken“) */
+export const CUE_SEP = ' · '
+
+/**
+ * Kurzhinweis zum Gebrauch eines Wortes für die Übungskarten: die Hinweise seiner Zeilen in allen Gruppen, ohne
+ * Wiederholung; '' für Wörter ohne Gruppe.
+ */
+export function usageCue(key: string, index: UsageIndex): string {
+  const cues: string[] = []
+  for (const g of index.groupsOf.get(key) ?? [])
+    for (const l of g.lines) if (l.cue && l.words.includes(key) && !cues.includes(l.cue)) cues.push(l.cue)
+  return cues.join(CUE_SEP)
 }
 
 /** Gebrauch und Gruppen aller geladenen Stufen, nach Wort nachschlagbar */
