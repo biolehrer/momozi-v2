@@ -74,7 +74,7 @@
     </div>
 
     <h2 class="section-title" id="t-wechsel">Tonänderungen</h2>
-    <p class="hint muted small">Geschrieben wird die Grundform, gesprochen wird so. Die Lektionen erklären jede Regel noch einmal an den Wörtern, die du gerade lernst.</p>
+    <p class="hint muted small">Links die Töne im Wörterbuch, rechts, wie man sie spricht; die App zeigt das Gesprochene orange. Die Lektionen erklären jede Regel noch einmal an den Wörtern, die du gerade lernst.</p>
     <div class="grid rules">
       {#each tones.rules as r, i (i)}
         <section class="card rule">

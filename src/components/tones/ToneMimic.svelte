@@ -67,7 +67,7 @@
 
     <div class="row">
       <div class="word">
-        <span class="py"><Pinyin n={w.n} /></span>
+        <span class="py"><Pinyin tip s={w.s} n={w.n} /></span>
         <span class="hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
         <span class="muted small">{shortMeaning(w.m)}</span>
       </div>

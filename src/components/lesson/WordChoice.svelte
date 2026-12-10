@@ -67,12 +67,12 @@
   <div class="prompt">
     {#if ex.mode === 'zh-de'}
       {#if own || solved}
-        <div class="py-big"><Pinyin n={w.n} /></div>
+        <div class="py-big"><Pinyin tip s={w.s} n={w.n} /></div>
         <div class="hz-big" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></div>
       {:else}
         <!-- ohne Pinyin: Antippen zeigt es kurz; der Platz bleibt, damit nichts springt -->
         <button class="peek-word" aria-label="{w.s}: Pinyin kurz zeigen" onclick={() => peek.show(ex.key)}>
-          <span class="py-big" class:peeked={peek.has(ex.key)}><Pinyin n={w.n} /></span>
+          <span class="py-big" class:peeked={peek.has(ex.key)}><Pinyin s={w.s} n={w.n} /></span>
           <span class="hz-big" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
         </button>
       {/if}
@@ -99,7 +99,7 @@
       >
         <kbd class="key">{i + 1}</kbd>
         {#if zhOptions}
-          {#if own || solved}<span class="opt-py"><Pinyin n={o.n} /></span>{/if}
+          {#if own || solved}<span class="opt-py"><Pinyin s={o.s} n={o.n} /></span>{/if}
           <span class="opt-hz" lang="zh-Hans"><Hanzi s={o.s} n={o.n} /></span>
         {:else}
           <span>{shortMeaning(o.m)}</span>

@@ -13,6 +13,7 @@
   import WritingPad from './WritingPad.svelte'
   import { consume, isPrimary, shortcut } from '../../lib/zeichen/keys'
   import { alsoPinyin } from '../../lib/pinyin/pinyin'
+  import { otherReadings } from '../../lib/pinyin/tone-shift'
   import { alsoMeanings } from '../../lib/zeichen/meaning'
   import { replayWord } from '../../lib/zeichen/speech'
   import { wordKey, type Word } from '../../lib/types'
@@ -77,10 +78,10 @@
            Zeile um und nimmt der Zeichenfläche am kleinen Handy den Platz -->
       <div class="info">
         <div class="sound">
-          {#if word.n}<span class="pinyin"><Pinyin n={word.n} /></span>{/if}
+          {#if word.n}<span class="pinyin"><Pinyin tip s={word.s} n={word.n} /></span>{/if}
           <WordSpeak {word} auto size="sm" />
         </div>
-        {#if word.a?.length}<div class="muted small">{alsoPinyin(word.a)}</div>{/if}
+        {#if otherReadings(word).length}<div class="muted small">{alsoPinyin(otherReadings(word))}</div>{/if}
         <div class="meaning">{word.m}</div>
       </div>
     </div>

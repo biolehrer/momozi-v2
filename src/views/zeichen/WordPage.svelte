@@ -16,6 +16,7 @@
   import UsageNotes from '../../components/UsageNotes.svelte'
   import { course } from '../../lib/course.svelte'
   import { alsoPinyin } from '../../lib/pinyin/pinyin'
+  import { otherReadings } from '../../lib/pinyin/tone-shift'
   import { back, route } from '../../lib/router.svelte'
   import { wordKey, type Word } from '../../lib/types'
   import { referenceView } from '../../lib/word-usage'
@@ -165,10 +166,10 @@
       <div class="pinyin-row">
         <!-- Druckschrift neben der Handschrift oben: manche Zeichen sehen geschrieben anders aus -->
         <span class="hanzi zh" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
-        {#if word.n}<span class="pinyin"><Pinyin n={word.n} /></span>{/if}
+        {#if word.n}<span class="pinyin"><Pinyin tip s={word.s} n={word.n} /></span>{/if}
         <WordSpeak {word} />
       </div>
-      {#if word.a?.length}<div class="muted small">{alsoPinyin(word.a)}</div>{/if}
+      {#if otherReadings(word).length}<div class="muted small">{alsoPinyin(otherReadings(word))}</div>{/if}
       <div class="meaning">{word.m}</div>
       {#if !reviewed}
         <p class="dict-note small"><span class="badge dict">ungeprüft</span> Aus dem Wörterbuch (HanDeDict), Bedeutung nicht von Hand geprüft. Eine Aussprache fehlt mit Absicht: Vertont sind nur geprüfte Wörter.</p>

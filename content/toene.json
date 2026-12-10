@@ -1,7 +1,7 @@
 {
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-06"
+    "date": "2026-12-09"
   },
   "intro": [
     "Im Chinesischen trägt jede Silbe einen festen Tonhöhenverlauf, den Ton. Er gehört zum Wort wie seine Laute: mā, má, mǎ und mà sind vier verschiedene Silben mit verschiedenen Bedeutungen (妈 Mutter, 麻 Hanf, 马 Pferd, 骂 schimpfen). Im Pinyin steht der Ton als Zeichen über dem Vokal."
@@ -60,7 +60,7 @@
     {
       "id": "aenderungen",
       "title": "Tonänderungen",
-      "text": "Geschrieben wird die Grundform, gesprochen klingt es anders.",
+      "text": "Die App schreibt, was man hört; Änderungen stehen orange.",
       "stages": [
         {
           "id": "dritter-ton",
@@ -223,7 +223,7 @@
     {
       "id": "zwei-dritte",
       "title": "Zwei 3. Töne",
-      "text": "Stehen zwei 3. Töne direkt hintereinander, spricht man den ersten wie einen 2. Ton: 你好 klingt ní hǎo, nicht zweimal tief. Geschrieben wird weiter nǐ hǎo. Steht ein leichter Ton dazwischen, ändert sich nichts: 你们好 bleibt nǐmen hǎo.",
+      "text": "Stehen zwei 3. Töne direkt hintereinander, spricht man den ersten wie einen 2. Ton: 你好 klingt ní hǎo, nicht zweimal tief. Im Wörterbuch steht nǐ hǎo; die App zeigt ní orange. Steht ein leichter Ton dazwischen, ändert sich nichts: 你们好 bleibt nǐmen hǎo.",
       "changes": [
         {
           "from": [3, 3],
@@ -259,7 +259,7 @@
     {
       "id": "bu",
       "title": "不 vor dem 4. Ton",
-      "text": "Vor einer Silbe im 4. Ton spricht man 不 im 2. Ton: 不是 bú shì, 不客气 bú kèqi. Vor allen anderen Tönen bleibt es bù. Die App zeigt den gesprochenen Ton an.",
+      "text": "Vor einer Silbe im 4. Ton spricht man 不 im 2. Ton: 不是 bú shì, 不客气 bú kèqi. Vor allen anderen Tönen bleibt es bù. Die App zeigt den gesprochenen Ton orange an.",
       "changes": [
         {
           "from": [4, 4],

@@ -433,7 +433,7 @@
                 <kbd class="key">{i + 1}</kbd>
                 {#if w}
                   <span class="zh choice-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
-                  <span class="choice-py small-py"><Pinyin n={w.n} /></span>
+                  <span class="choice-py small-py"><Pinyin s={w.s} n={w.n} /></span>
                   <span class="muted small">{shortMeaning(w.m)}</span>
                 {:else}
                   <span class="choice-py">{c}</span>
@@ -549,7 +549,7 @@
     >
       <div class="fb-word">
         <span class="zh" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
-        <span class="muted"><Pinyin n={word.n} /></span>
+        <span class="muted"><Pinyin tip s={word.s} n={word.n} /></span>
         <span>{shortMeaning(word.m)}</span>
       </div>
       {#each notes as note, i (i)}<p class="fb-note">{note}</p>{/each}

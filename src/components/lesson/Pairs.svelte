@@ -91,7 +91,7 @@
         disabled={matched.includes(k)}
         onclick={() => pickLeft(k)}
       >
-        {#if showsPinyin(pinyin, k)}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+        {#if showsPinyin(pinyin, k)}<span class="opt-py"><Pinyin s={w.s} n={w.n} /></span>{/if}
         <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
       </button>
       <button

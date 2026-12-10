@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Bild einer Tonänderung (Etappen unter „Töne“, content/toene.json rules[].changes): links die geschriebenen Töne,
+  // Bild einer Tonänderung (Etappen unter „Töne“, content/toene.json rules[].changes): links die Töne im Wörterbuch,
   // rechts die gesprochenen, je Silbe eine kleine Tonkurve. Ein 3. Ton, auf den noch eine Silbe folgt, ist gesprochen
   // der halbe 3. Ton (tief, ohne Anstieg), wie bei den Tonpaaren.
   import Icon from '../Icon.svelte'
@@ -10,10 +10,10 @@
   const label = (ts: ToneNumber[]) => ts.map((t) => (t === 5 ? 'leicht' : t)).join(' + ')
 </script>
 
-<div class="change" role="img" aria-label="Geschrieben {label(from)}, gesprochen {label(to)}">
+<div class="change" role="img" aria-label="Im Wörterbuch {label(from)}, gesprochen {label(to)}">
   <div class="side">
     <span class="tones">{#each from as t, i (i)}<ToneContour tone={t} size={40} />{/each}</span>
-    <span class="cap">geschrieben {label(from)}</span>
+    <span class="cap">Wörterbuch {label(from)}</span>
   </div>
   <span class="arrow" aria-hidden="true"><Icon name="chevron" size={20} /></span>
   <div class="side">

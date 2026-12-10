@@ -163,7 +163,7 @@ export function checkBausteinInfo(file: string, data: unknown, ctx: BausteinInfo
             continue
           }
           const chars = part.words.flat().filter((c) => isHan(c.ch))
-          add(`${where} „${part.text}“`, checkPinyin(chars.map((c) => c.ch).join(''), chars.map((c) => c.syl).join(' '), ctx.readings, ctx.exceptions))
+          add(`${where} „${part.text}“`, checkPinyin(chars.map((c) => c.ch).join(''), chars.map((c) => c.base ?? c.syl).join(' '), ctx.readings, ctx.exceptions))
         }
       }
     }

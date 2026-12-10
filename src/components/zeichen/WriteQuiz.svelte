@@ -204,7 +204,7 @@
       <div class="meaning">{prompt}</div>
       <div class="pinyin-row">
         {#if showWord}<span class="hanzi zh fade-in" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>{/if}
-        {#if word.n && (showPinyin || showWord)}<span class="pinyin" class:fade-in={!showPinyin}><Pinyin n={word.n} /></span>{/if}
+        {#if word.n && (showPinyin || showWord)}<span class="pinyin" class:fade-in={!showPinyin}><Pinyin s={word.s} n={word.n} /></span>{/if}
         <WordSpeak {word} auto />
       </div>
     </div>

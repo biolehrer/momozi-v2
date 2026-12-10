@@ -178,7 +178,7 @@ describe('Tonpaare: Anzeige', () => {
 
   it('Hinweise: Schrift und Klang verschieden, halber 3. Ton und leichte Silbe nur bei Fehlern', () => {
     expect(pairNotes('你好|ni3 hao3', { s: '你好' }, [2, 3], [2, 3])).toEqual([
-      'Zwei 3. Töne hintereinander: Der erste klingt wie ein 2. Ton. Geschrieben wird nǐ hǎo.',
+      'Zwei 3. Töne hintereinander: Der erste klingt wie ein 2. Ton. Im Wörterbuch steht nǐ hǎo.',
     ])
     expect(pairNotes('一起|yi4 qi3', { s: '一起' }, [4, 3], [4, 3])).toEqual(['Vor dem 1., 2. und 3. Ton wird 一 zu yì.'])
     expect(pairNotes('不要|bu2 yao4', { s: '不要' }, [2, 4], [2, 4])).toEqual(['Vor einem 4. Ton wird 不 zu bú.'])

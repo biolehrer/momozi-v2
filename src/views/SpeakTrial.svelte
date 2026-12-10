@@ -34,6 +34,7 @@
   } from '../lib/speech/trial'
   import { app } from '../lib/state.svelte'
   import { coloredChars, toneClass } from '../lib/tones/tone-colors'
+  import { spokenNumeric } from '../lib/pinyin/tone-shift'
 
   const data = course.data!
 
@@ -64,8 +65,8 @@
   const tones = $derived(item && item.kind !== 'sentence' ? tonesOfKey(item.id) : [])
   const chars = $derived(word ? [...word.s] : [])
   /** Tonfarben der Zeichen („Töne farbig“), bis ein Versuch bewertet ist; danach zeigen sie die Bewertung */
-  const charTones = $derived(word && app.settings.toneColors ? (coloredChars(word.s, word.n)?.map((c) => c.tone) ?? []) : [])
-  /** Silben des Satzes wie über den Zeichen in der App (gesprochene Töne von 一 und 不), für „Töne farbig“ */
+  const charTones = $derived(word && app.settings.toneColors ? (coloredChars(word.s, spokenNumeric(word.s, word.n))?.map((c) => c.tone) ?? []) : [])
+  /** Silben des Satzes wie über den Zeichen in der App (wie gesprochen), für „Töne farbig“ */
   const sentenceSyllables = $derived(
     sentence ? sentenceParts(sentence, (k) => data.words.get(k)).flatMap((p) => (p.kind === 'word' ? p.chars.map((c) => c.syl) : [])).join(' ') : '',
   )
@@ -402,10 +403,10 @@
               class:bad={charState(i) === 'bad'}>{ch}</span
             >{/each}
           </p>
-          <p class="py"><Pinyin n={word.n} /></p>
+          <p class="py"><Pinyin tip s={word.s} n={word.n} /></p>
           <p class="muted">{shortMeaning(word.m)}</p>
         {:else if sentence}
-          <p class="hz-sentence zh" lang="zh-Hans"><Hanzi s={sentence.zh} n={sentenceSyllables} /></p>
+          <p class="hz-sentence zh" lang="zh-Hans"><Hanzi s={sentence.zh} n={sentenceSyllables} spoken /></p>
           <p class="muted">{sentence.de}</p>
         {/if}
       </div>

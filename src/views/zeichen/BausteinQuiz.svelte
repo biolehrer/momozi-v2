@@ -10,11 +10,11 @@
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
   import Icon from '../../components/Icon.svelte'
   import OptionMark from '../../components/lesson/OptionMark.svelte'
+  import Pinyin from '../../components/Pinyin.svelte'
   import BausteinGlyph from '../../components/zeichen/BausteinGlyph.svelte'
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
-  import { displayPinyin } from '../../lib/pinyin/pinyin'
   import { makeRng, seedFrom } from '../../lib/rng'
   import { back, go } from '../../lib/router.svelte'
   import { learnedNow } from '../../lib/streak.svelte'
@@ -246,7 +246,7 @@
           <span class="zh fb-char" lang="zh-Hans">{shownChar}</span>
           {#if w}
             <span
-              >{#if w.s !== shownChar}<span class="zh" lang="zh-Hans">{w.s}</span>{' '}{/if}<span class="muted">{displayPinyin(w.n)}</span>
+              >{#if w.s !== shownChar}<span class="zh" lang="zh-Hans">{w.s}</span>{' '}{/if}<span class="muted"><Pinyin tip s={w.s} n={w.n} /></span>
               {shortMeaning(w.m, 1, 24)}</span
             >
           {/if}

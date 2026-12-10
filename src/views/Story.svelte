@@ -67,7 +67,6 @@
   import { isPerson } from '../lib/momo/people'
   import { showsPinyin } from '../lib/pinyin/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin/pinyin-mode.svelte'
-  import { displayPinyin } from '../lib/pinyin/pinyin'
   import { levelSummaries, unitJustDone, type UnitDone } from '../lib/progress'
   import { wordItem, type ItemId } from '../lib/memory'
   import { doneLessons, finishNode, progress } from '../lib/progress.svelte'
@@ -884,7 +883,7 @@
                     {#if !a.solved}<kbd class="key">{i + 1}</kbd>{/if}
                     {#if w}
                       <!-- Pinyin wie beim gesuchten Wort, damit es nicht verrät, welche Antwort neu ist -->
-                      {#if showsPinyin(pinyin, g.right) || a.solved}<span class="opt-py"><Pinyin n={w.n} /></span>{/if}
+                      {#if showsPinyin(pinyin, g.right) || a.solved}<span class="opt-py"><Pinyin s={w.s} n={w.n} /></span>{/if}
                       <span class="opt-hz" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
                     {:else}{k}{/if}
                     <OptionMark mark={a.solved && k === g.right ? 'good' : a.wrongKeys.includes(k) ? 'bad' : null} />
@@ -1299,7 +1298,7 @@
         {@const w = data.words.get(k)}
         {#if w}
           <p class="gloss" class:flash={flash === k} id="gloss-{i}">
-            <span class="g-zh" lang="zh-Hans">{w.s}</span> <span class="g-py">{displayPinyin(w.n)}</span> <span class="g-de">{w.m}</span>
+            <span class="g-zh" lang="zh-Hans">{w.s}</span> <span class="g-py"><Pinyin tip s={w.s} n={w.n} /></span> <span class="g-de">{w.m}</span>
           </p>
         {/if}
       {/each}

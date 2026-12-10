@@ -799,7 +799,7 @@
         <div class="fb-word fb-typing">
           {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
           <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
-          <span class="muted"><Pinyin n={w.n} /></span>
+          <span class="muted"><Pinyin tip s={w.s} n={w.n} /></span>
           <span>{w.m}</span>
           {#if hasWordAudio(ex.key)}<SpeakButton size="sm" label="Anhören" onclick={() => playKey(ex.key)} active={audio.playing === ex.key} />{/if}
         </div>
@@ -811,7 +811,7 @@
               <span class="small">Du hast:</span>
               <span class="zh" lang="zh-Hans">{#if other}<Hanzi s={other.s} n={other.n} />{:else}{feedback.typed}{/if}</span>
               {#if other}
-                <span class="muted"><Pinyin n={other.n} /></span>
+                <span class="muted"><Pinyin tip s={other.s} n={other.n} /></span>
                 <span>{other.m}</span>
                 {#if hasWordAudio(otherKey)}<SpeakButton size="sm" label="Anhören" onclick={() => playKey(otherKey)} active={audio.playing === otherKey} />{/if}
               {/if}
@@ -822,7 +822,7 @@
         <div class="fb-word">
           {#if !feedback.correct}<span class="small">Richtig ist:</span>{/if}
           <span class="zh" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
-          <span class="muted"><Pinyin n={w.n} /></span>
+          <span class="muted"><Pinyin tip s={w.s} n={w.n} /></span>
           <span>{w.m}</span>
         </div>
       {:else if ex.kind === 'pairs'}

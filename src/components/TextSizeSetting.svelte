@@ -66,7 +66,7 @@
               >{#each g as p, i (i)}{#if p.kind === 'punct'}<span class="ch"><span class="py">&nbsp;</span><span class="hz">{p.text}</span></span
                   >{:else}{@const tones = app.settings.toneColors ? syllableColors(p.chars.map((c) => c.syl)) : []}{#each p.chars as c, j (j)}<span
                       class="ch"
-                      ><span class="py">{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}"
+                      ><span class="py" class:shift={!!c.base}>{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}"
                         >{c.ch}</span
                       ></span
                     >{/each}{/if}{/each}</span
@@ -153,6 +153,10 @@
     color: var(--muted);
     white-space: nowrap;
     font-family: var(--font);
+  }
+  .py.shift {
+    color: var(--shift);
+    font-weight: 700;
   }
   .hz {
     font-family: var(--font-zh);

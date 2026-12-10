@@ -20,7 +20,8 @@ import { Zerlegung } from '../content/zerlegung.ts'
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = <T>(file: string): T => JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8')) as T
 const opt = <T>(file: string): T | undefined => (fs.existsSync(path.join(ROOT, file)) ? read<T>(file) : undefined)
-const TODAY = '2026-12-08'
+// heute wie in check-content.ts: Prüfvermerke von heute sind gültig
+const TODAY = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date())
 const PROBE = 'scripts/teststufe/hsk2'
 
 const hsk = new Map<string, { word: Word; level: number }>()

@@ -4,6 +4,7 @@
   import Icon from './components/Icon.svelte'
   import Logo from './components/Logo.svelte'
   import MomoLayer from './components/momo/MomoLayer.svelte'
+  import ToneTip from './components/ToneTip.svelte'
   import { audio, audioUrls } from './lib/audio/audio.svelte'
   import { introducedSentencesOf, newWordsOf } from './lib/content'
   import { course } from './lib/course.svelte'
@@ -254,6 +255,7 @@
     {/key}
     {#if !focus}<TabBar />{/if}
     {#if momo.open}<MomoLayer />{/if}
+    <ToneTip />
     {#if dbState.wait === 'outdated'}
       <!-- ein anderes Fenster hat eine neuere App geöffnet; dieses hat seine Datenbank dafür geschlossen (lib/db.ts) -->
       <div class="update fade-in" role="alert">

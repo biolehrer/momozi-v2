@@ -373,7 +373,7 @@
           <div class="options">
             {#each p.options as o (o.key)}
               <button class="opt" class:on={selected.has(o.key)} aria-pressed={selected.has(o.key)} onclick={() => pick(p, o)}>
-                <span class="pinyin"><Pinyin n={o.word.n} /> {#if !o.source}<span class="badge dict">ungeprüft</span>{/if}</span>
+                <span class="pinyin"><Pinyin s={o.word.s} n={o.word.n} /> {#if !o.source}<span class="badge dict">ungeprüft</span>{/if}</span>
                 <span class="muted small ellipsis">{o.word.m}</span>
               </button>
             {/each}
@@ -402,7 +402,7 @@
         <span class="zh chars" lang="zh-Hans"><Hanzi s={it.word.s} n={it.word.n} /></span>
         <span class="info">
           <span class="top">
-            <span class="pinyin"><Pinyin n={it.word.n} /></span>
+            <span class="pinyin"><Pinyin s={it.word.s} n={it.word.n} /></span>
             {#if it.source}<span class="badge">{it.source}</span>{:else}<span class="badge dict">ungeprüft</span>{/if}
             {#if isIn}<span class="badge good">im Deck</span>{/if}
             {#if isHidden(it.word)}<span class="badge">ausgeblendet</span>{:else if isFlagged(it.word)}<span class="badge accent"

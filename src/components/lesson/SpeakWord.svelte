@@ -146,13 +146,13 @@
   <p class="ex-label">Sprich nach</p>
   <div class="prompt">
     {#if own || check}
-      <div class="py-big"><Pinyin n={w.n} /></div>
+      <div class="py-big"><Pinyin tip s={w.s} n={w.n} /></div>
       <!-- die Zeichen behalten ihre Farbe („Töne farbig“); das Urteil steht nur in der Rückmeldung darunter -->
       <div class="hz-word" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></div>
     {:else}
       <!-- ohne Pinyin: Antippen zeigt es kurz; der Platz bleibt, damit nichts springt -->
       <button class="peek-word" aria-label="{w.s}: Pinyin kurz zeigen" onclick={() => peek.show(key)}>
-        <span class="py-big" class:peeked={peek.has(key)}><Pinyin n={w.n} /></span>
+        <span class="py-big" class:peeked={peek.has(key)}><Pinyin s={w.s} n={w.n} /></span>
         <span class="hz-word" lang="zh-Hans"><Hanzi s={w.s} n={w.n} /></span>
       </button>
     {/if}
