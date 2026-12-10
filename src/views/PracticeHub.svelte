@@ -4,7 +4,8 @@
   // Darunter die Grundlagen als Kacheln: Pinyin (kurzer Pfad in Etappen und die Silbentabelle, #/pinyin,
   // views/pinyin/), Töne (Erklärung und Hörübung, #/toene); begonnene Pfade zeigen auf ihrer Kachel den Stand und die nächste Etappe, Zeichen üben (eigener Bereich aus Momozì mit Schreiben,
   // Abfragen, Wortsuche und Decks, #/zeichen, views/zeichen/), Grammatik (die Regeln aus dem Lernpfad nachlesen und mit
-  // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte). Sprechen hat bewusst keine Kachel: Ohne KI klappt
+  // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte). Ab HSK 2 dazu Bausteine der Zeichen (Radikale):
+  // Die Kachel führt in den Reiter „Bausteine“ unter „Zeichen üben“ (#/zeichen/bausteine), der dort leicht zu übersehen ist. Sprechen hat bewusst keine Kachel: Ohne KI klappt
   // die Prüfung nur ungefähr, deshalb gibt es Sprechübungen nur verstreut in den Runden; die Versuchsseite (#/sprechen)
   // liegt bei den Test-Schaltern in den Optionen. Der Bereich mit Clips echter Sprecher (#/clips, lib/clips.ts) ruht und hat vorerst keine Kachel. Weitere Zusatzübungen kommen als neue Kachel dazu. Jede Kachel hat eine der Farben der Einheiten, die Seite selbst bleibt in Tusche.
   // Die Übungen dahinter gehören zu keiner Einheit und nehmen die Akzentfarbe Siegelrot (Knöpfe, Balken, Auswahl).
@@ -15,6 +16,8 @@
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import { course } from '../lib/course.svelte'
+  import BausteinGlyph from '../components/zeichen/BausteinGlyph.svelte'
+  import { reachedBausteine } from '../lib/zeichen/reached.svelte'
   import { dueSummary } from '../lib/memory'
   import { progress } from '../lib/progress.svelte'
   import { queueMomo } from '../lib/momo/momo.svelte'
@@ -143,6 +146,14 @@
         <span class="tile-title">Grammatik</span>
         <span class="tile-sub">Regeln aus deinen Lektionen</span>
       </button>
+      <!-- nach Grammatik, damit die vier Kacheln vor HSK 2 ein volles Raster bleiben -->
+      {#if reachedBausteine().length}
+        <button class="tile hue-3" onclick={() => go('/zeichen/bausteine')}>
+          <span class="tile-icon hanzi" aria-hidden="true"><BausteinGlyph part="氵" /></span>
+          <span class="tile-title">Bausteine</span>
+          <span class="tile-sub">Teile der Zeichen und was sie bedeuten</span>
+        </button>
+      {/if}
     </div>
   </div>
 </div>
