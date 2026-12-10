@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Ein Baustein (#/zeichen/baustein?p=…), aus dem Reiter „Bausteine“: groß an seiner Stelle im Kästchen, Strichfolge
+  // Ein Baustein (#/zeichen/baustein?p=…), von der Seite „Bausteine“: groß an seiner Stelle im Kästchen, Strichfolge
   // zum Abspielen, Bedeutung, Grundform (氵 aus 水), Stelle im Zeichen und Merksatz (content/bausteine.json), darunter
   // alle Zeichen, die man mit ihm schreibt, je mit dem Wort, in dem man es schreiben lernt; ein Tipp öffnet das Wort.
   import type HanziWriter from 'hanzi-writer'

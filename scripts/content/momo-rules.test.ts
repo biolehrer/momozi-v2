@@ -51,7 +51,7 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       },
       { id: 'baustein', where: 'Erster Baustein.', pose: 'erklaert', pages: [page('Zeichen aus Bausteinen')] },
       { id: 'zeichenueben', where: 'Zeichen üben.', pose: 'erklaert', pages: [page('Zeichen üben')] },
-      { id: 'bausteine', where: 'Reiter Bausteine.', pose: 'erklaert', pages: [page('Bausteine nachschlagen')] },
+      { id: 'bausteine', where: 'Seite Bausteine.', pose: 'erklaert', pages: [page('Bausteine nachschlagen')] },
       { id: 'bausteineueben', where: 'Bausteine üben.', pose: 'erklaert', pages: [page('Bausteine üben')] },
       { id: 'bewerten', where: 'Erste Abfrage.', pose: 'erklaert', pages: [page('Wie gut wusstest du es?'), { text: 'Ein Wort am Tag.', pose: 'freut' }] },
       { id: 'woerterbuch', where: 'Wörterbuch.', pose: 'erklaert', pages: [page('Wörter aus dem Wörterbuch')] },

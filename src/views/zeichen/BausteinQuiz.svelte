@@ -1,5 +1,5 @@
 <script lang="ts">
-  // „Bausteine üben“ (#/zeichen/bausteine-ueben), Vollbild wie eine Lektion, vom Knopf im Reiter „Bausteine“: eine Runde
+  // „Bausteine üben“ (#/zeichen/bausteine-ueben), Vollbild wie eine Lektion, vom Knopf auf der Seite „Bausteine“: eine Runde
   // aus drei Aufgabenarten mit den erreichten Bausteinen (lib/zeichen/baustein-quiz.ts): Bedeutung wählen, das Zeichen
   // wählen, in dem der Baustein steckt, den Baustein wählen, der im Zeichen steckt. Bausteine sind gezeichnet
   // an ihrer Stelle im Kästchen (BausteinGlyph place: auch ⻊; so unterscheidet sich der große Rahmen 囗 von 口). Falsch Beantwortetes kommt am Ende der Runde noch einmal; der erste Versuch je Aufgabe geht

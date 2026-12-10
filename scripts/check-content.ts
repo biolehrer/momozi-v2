@@ -147,11 +147,11 @@ section('Lernpfad: Lektionen, Sätze, Grammatik, Zusatzwörter', () => {
   return checkCourse({ levels: [...levels.values()], extra, extraExceptions, hsk, readings, exceptions, today, zerlegung: zerlegung() })
 })
 
-// Reiter „Bausteine“ unter „Zeichen üben“: Grundform, Stelle und Merksatz je Baustein, für alle Stufen (Typen:
+// Seite „Bausteine“ unter „Zeichen üben“: Grundform, Stelle und Merksatz je Baustein, für alle Stufen (Typen:
 // BausteinInfoFile in src/lib/content.ts, Regeln: checkBausteinInfo in scripts/content/baustein-rules.ts)
 const BAUSTEIN_INFO = 'content/bausteine.json'
 if (files.includes(BAUSTEIN_INFO))
-  section('Bausteine (Reiter unter „Zeichen üben“)', () => {
+  section('Bausteine (Seite unter „Zeichen üben“)', () => {
     const parts = new Map<string, number>()
     const cards = new Map<string, Set<string>>()
     for (const f of files.filter((f) => /^content\/hsk\d+\/bausteine\.json$/.test(f))) {

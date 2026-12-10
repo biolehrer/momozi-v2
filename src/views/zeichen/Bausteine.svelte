@@ -1,11 +1,12 @@
 <script lang="ts">
-  // Reiter „Bausteine“ (#/zeichen/bausteine), ab HSK 2: alle Bausteine bis zur erreichten Rolle, nach Stufe und Rolle,
+  // Seite „Bausteine“ (#/zeichen/bausteine), ab HSK 2 über die Zeile „Bausteine“ unter „Zeichen üben“ (Home.svelte) mit
+  // eigener Kopfzeile; bewusst nur dieser eine Zugang, kein Reiter und keine Kachel unter „Üben“ (beides zusammen wirkte doppelt): alle Bausteine bis zur erreichten Rolle, nach Stufe und Rolle,
   // je Kachel der Baustein (gezeichnet, components/zeichen/BausteinGlyph.svelte), seine Bedeutung und wie viele Zeichen
   // man mit ihm schreibt. Ein Tipp öffnet seine Seite (BausteinPage.svelte). Beim ersten Öffnen erklärt Momo, was
   // Bausteine sind und dass Wörterbücher viele davon Radikale nennen (Hinweis `bausteine`). Ab MIN_CARDS Bausteinen
   // startet oben „Bausteine üben“ eine Runde (BausteinQuiz.svelte).
   import BausteinGlyph from '../../components/zeichen/BausteinGlyph.svelte'
-  import ZeichenNav from '../../components/zeichen/ZeichenNav.svelte'
+  import AreaHeader from '../../components/AreaHeader.svelte'
   import { course } from '../../lib/course.svelte'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
   import { go } from '../../lib/router.svelte'
@@ -44,7 +45,7 @@
   })
 </script>
 
-<ZeichenNav />
+<AreaHeader title="Bausteine" backTo="/zeichen" backLabel="Zeichen üben" />
 
 <div class="page">
   {#if cards.length}

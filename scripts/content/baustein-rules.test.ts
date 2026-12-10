@@ -91,7 +91,7 @@ describe('Schreiben 1: Zeichen aus gezeigtem und fehlendem Baustein', () => {
   })
 })
 
-describe('Angaben für den Reiter „Bausteine“', () => {
+describe('Angaben für die Seite „Bausteine“', () => {
   const readings = new Map([
     ['水', new Set(['shui3'])],
     ['人', new Set(['ren2'])],

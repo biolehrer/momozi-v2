@@ -164,7 +164,7 @@ export function lessonWords(): Word[] {
   return lessonDeckKeys(data.path, doneLessons(), data.names ?? new Set()).flatMap((k) => data.words.get(k) ?? [])
 }
 
-// steht in einem eigenen kleinen Modul, damit auch die Seite „Üben“ (Kachel „Bausteine“) es ohne diesen Bereich laden kann
+// steht in einem eigenen kleinen Modul, damit auch die Seite „Üben“ (Unterzeile der Kachel „Zeichen üben“) es ohne diesen Bereich laden kann
 export { reachedBausteine } from './reached.svelte'
 
 /**
