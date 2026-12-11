@@ -423,6 +423,44 @@ describe('Zeichen-Knoten im Pfad', () => {
     expect(nodes.find((n) => n.id === 'u1-zeichen')?.covers).toEqual(['a2'])
   })
 
+  it('feste Stellen (Unit.zeichen): genau dort, Wörter gleichmäßig verteilt und nur aus Lektionen davor, auch ohne Training', () => {
+    const { nodes, steps } = build([
+      {
+        id: 'u1',
+        title: 'Eins',
+        lessons: [
+          lesson('a1', [w('一'), w('二'), w('三')]),
+          node('p1', 'podcast'),
+          lesson('a2', [w('四')]),
+          node('g1', 'gespraech'),
+          lesson('a3', [w('五'), w('六')]),
+          node('s1', 'geschichte'),
+          lesson('w1', [], 'wiederholung'),
+        ],
+        zeichen: [
+          { id: 'z1', after: 'p1' },
+          { id: 'z2', after: 'a2' },
+          { id: 'z3', after: 's1' },
+        ],
+      },
+    ])
+    expect(ids(steps)).toEqual(['a1', 'p1', 'z1', 'a2', 'z2', 'g1', 'a3', 's1', 'z3', 'w1'])
+    // 6 Wörter auf 3 Knoten: je 2; der erste kennt nur a1
+    expect(nodes.filter((n) => n.kind === 'zeichen').map((n) => [n.id, n.write, n.covers])).toEqual([
+      ['z1', [w('一'), w('二')], ['a1']],
+      ['z2', [w('三'), w('四')], ['a1', 'a2']],
+      ['z3', [w('五'), w('六')], ['a3']],
+    ])
+  })
+
+  it('feste Stellen: ein Knoten ohne offene Wörter fällt weg, andere Einheiten rechnen weiter hinter dem Training', () => {
+    const { steps } = build([
+      { id: 'u1', title: 'Eins', lessons: [lesson('a1', [w('你')]), lesson('a2'), lesson('w1', [], 'wiederholung')], zeichen: [{ id: 'z1', after: 'a1' }, { id: 'z2', after: 'a2' }] },
+      { id: 'u2', title: 'Zwei', lessons: [lesson('b1', [w('好')]), node('t2', 'training'), lesson('b2'), lesson('w2', [], 'wiederholung')] },
+    ])
+    expect(ids(steps)).toEqual(['a1', 'z1', 'a2', 'w1', 'b1', 't2', 'b2', 't2-zeichen', 'w2'])
+  })
+
   it('Schalter „Zeichen schreiben im Lernpfad“ aus: dieselben Schritte ohne Zeichen-Knoten, nichts wird gesperrt', () => {
     const { path, nodes, steps } = build([
       {

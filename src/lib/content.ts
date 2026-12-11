@@ -143,6 +143,18 @@ export interface Unit {
   goal?: string
   /** Lektionen und weitere Knoten in Pfad-Reihenfolge */
   lessons: (Lesson | PathNode)[]
+  /**
+   * Zeichen-Knoten an festen Stellen (ab HSK 2): je einer hinter dem Eintrag `after` (Lektion oder Knoten der Einheit).
+   * Ohne dieses Feld setzt der Pfad sie selbst hinter die Trainings (zeichenNodes). Die Wörter verteilen sich gleichmäßig
+   * auf die Knoten der Einheit, jeder nimmt nur Wörter aus Lektionen vor ihm.
+   */
+  zeichen?: ZeichenSpot[]
+}
+
+/** Stelle eines Zeichen-Knotens in der Einheit: id des Knotens (bleibt fest, der Lernstand hängt daran) und Eintrag davor */
+export interface ZeichenSpot {
+  id: string
+  after: string
 }
 
 export interface LessonFile {
@@ -770,12 +782,15 @@ export function buildNodes(files: readonly LessonFile[], path: readonly PathLess
   let at = 0
   for (const file of [...files].sort((a, b) => a.level - b.level)) {
     for (const [u, unit] of file.units.entries()) {
+      const info = { level: file.level, unitId: unit.id, unitTitle: unit.title, unitNumber: u + 1, ...unitInfo(unit) }
       for (const entry of unit.lessons) {
         if (!isNode(entry)) {
           if (path[at]?.id !== entry.id) return out
           at++
-        } else if (isReviewed(entry.reviewed, today))
-          out.push({ ...entry, level: file.level, unitId: unit.id, unitTitle: unit.title, unitNumber: u + 1, ...unitInfo(unit), at })
+        } else if (isReviewed(entry.reviewed, today)) out.push({ ...entry, ...info, at })
+        // feste Zeichen-Knoten direkt hinter ihrem Eintrag; ihre Wörter setzt zeichenNodes ein
+        for (const z of unit.zeichen ?? [])
+          if (z.after === entry.id) out.push({ id: z.id, kind: 'zeichen', title: ZEICHEN_TITLE, ...info, at })
       }
     }
   }
@@ -812,6 +827,8 @@ export function trainingLessons(steps: readonly PathStep[], training: PathNodeEn
   return out
 }
 
+const ZEICHEN_TITLE = 'Zeichen schreiben'
+
 /** Zeichen-Knoten: höchstens so viele Wörter und so viele Zeichen zusammen (eine Runde von etwa 5 Minuten) */
 export const ZEICHEN_WORDS = 5
 export const ZEICHEN_CHARS = 8
@@ -821,14 +838,14 @@ export const ZEICHEN_CHARS = 8
  * höchstens ZEICHEN_WORDS Wörter mit zusammen höchstens ZEICHEN_CHARS Zeichen. Ein Wort, das nicht mehr passt, wird
  * übersprungen, ein kürzeres danach kann noch kommen.
  */
-export function zeichenWords(lessons: readonly Pick<Lesson, 'write'>[]): string[] {
+export function zeichenWords(lessons: readonly Pick<Lesson, 'write'>[], max = ZEICHEN_WORDS): string[] {
   const lists = lessons.map((l) => l.write ?? [])
   const out: string[] = []
   let chars = 0
-  for (let round = 0; out.length < ZEICHEN_WORDS && lists.some((l) => l.length > round); round++) {
+  for (let round = 0; out.length < max && lists.some((l) => l.length > round); round++) {
     for (const list of lists) {
       const k = list[round]
-      if (k === undefined || out.includes(k) || out.length >= ZEICHEN_WORDS) continue
+      if (k === undefined || out.includes(k) || out.length >= max) continue
       const n = [...k.split('|')[0]].length
       if (chars + n > ZEICHEN_CHARS) continue
       out.push(k)
@@ -848,15 +865,23 @@ export function zeichenWords(lessons: readonly Pick<Lesson, 'write'>[]): string[
  * Schreiben geben keinen. An derselben Stelle wie andere Knoten kommt er nach ihnen. Nur wenn die nächste Lektion nach
  * dem Training die letzte der Einheit ist, steht der Knoten des Trainings direkt hinter ihr (vor Gespräch und Geschichte),
  * damit er nicht unmittelbar vor dem Knoten am Ende steht; liegt dann gar nichts dazwischen, wird aus beiden einer. Die id
- * leitet sich vom Training oder von der Einheit ab, damit der Lernstand am Knoten hängen bleibt. Gibt alle Knoten in
- * Pfad-Reihenfolge zurück.
+ * leitet sich vom Training oder von der Einheit ab, damit der Lernstand am Knoten hängen bleibt. Eine Einheit mit festen
+ * Stellen (Unit.zeichen, buildNodes) bekommt stattdessen genau diese Knoten, mit Wörtern aus fixedZeichen; so kann jede
+ * Einheit ihren eigenen Rhythmus haben, auch ohne Training. Gibt alle Knoten in Pfad-Reihenfolge zurück.
  */
 export function zeichenNodes(path: readonly PathLesson[], nodes: readonly PathNodeEntry[]): PathNodeEntry[] {
   const added: PathNodeEntry[] = []
   /** Knoten, die an ihrer Stelle vor den Knoten aus lessons.json stehen */
   const early = new Set<PathNodeEntry>()
+  /** feste Zeichen-Knoten (Unit.zeichen) mit ihren Wörtern; ohne Wörter fallen sie weg */
+  const fixed = new Map<PathNodeEntry, PathNodeEntry | undefined>()
   for (const u of unitStepsOf(pathSteps(path, nodes))) {
     const lessons = u.steps.filter((s): s is PathLesson => s.kind === 'neu')
+    const spots = u.steps.filter((s): s is PathNodeEntry => s.kind === 'zeichen' && !s.write)
+    if (spots.length) {
+      for (const [z, filled] of fixedZeichen(u.steps, lessons, spots)) fixed.set(z, filled)
+      continue
+    }
     const between = (from: number, until: number) =>
       lessons.filter((l) => {
         const i = u.steps.indexOf(l)
@@ -895,9 +920,37 @@ export function zeichenNodes(path: readonly PathLesson[], nodes: readonly PathNo
     const node = zeichenNode(last, `${u.id}-zeichen`, at, rest)
     if (node) added.push(node)
   }
-  // stabil sortiert: an derselben Stelle zuerst die Knoten aus lessons.json, dann die Zeichen-Knoten (außer early)
-  const rank = (n: PathNodeEntry) => (n.kind !== 'zeichen' ? 1 : early.has(n) ? 0 : 2)
-  return [...nodes, ...added].sort((a, b) => a.at - b.at || rank(a) - rank(b))
+  // stabil sortiert: an derselben Stelle zuerst die Knoten aus lessons.json (und feste Zeichen-Knoten an ihrem Platz
+  // dazwischen), dann die übrigen Zeichen-Knoten (außer early)
+  const rank = (n: PathNodeEntry) => (n.kind !== 'zeichen' || fixed.has(n) ? 1 : early.has(n) ? 0 : 2)
+  return [...nodes, ...added]
+    .sort((a, b) => a.at - b.at || rank(a) - rank(b))
+    .flatMap((n) => (fixed.has(n) ? (fixed.get(n) ?? []) : [n]))
+}
+
+/**
+ * Wörter für die festen Zeichen-Knoten einer Einheit: der Reihe nach, jeder höchstens ZEICHEN_WORDS und etwa gleich viele
+ * (die noch offenen Wörter der Einheit geteilt durch die noch offenen Knoten), nur aus Lektionen vor ihm und ohne Wörter,
+ * die ein Knoten davor schon hat. `covers` nennt die Lektionen, aus denen seine Wörter stammen.
+ */
+function fixedZeichen(
+  steps: readonly PathStep[],
+  lessons: readonly PathLesson[],
+  spots: readonly PathNodeEntry[],
+): Map<PathNodeEntry, PathNodeEntry | undefined> {
+  const out = new Map<PathNodeEntry, PathNodeEntry | undefined>()
+  const used = new Set<string>()
+  const all = new Set(lessons.flatMap((l) => l.write ?? []))
+  spots.forEach((z, i) => {
+    const before = lessons.filter((l) => steps.indexOf(l) < steps.indexOf(z))
+    const open = before.map((l) => ({ id: l.id, write: (l.write ?? []).filter((k) => !used.has(k)) }))
+    const max = Math.min(ZEICHEN_WORDS, Math.ceil((all.size - used.size) / (spots.length - i)))
+    const write = zeichenWords(open, max)
+    for (const k of write) used.add(k)
+    const covers = open.filter((l) => l.write.some((k) => write.includes(k))).map((l) => l.id)
+    out.set(z, write.length ? { ...z, write, covers } : undefined)
+  })
+  return out
 }
 
 /** Zeichen-Knoten an der Stelle `at` mit Wörtern aus `lessons`, Stufe und Einheit wie `like`; ohne Wörter keiner */
@@ -908,7 +961,7 @@ function zeichenNode(like: PathStep, id: string, at: number, lessons: readonly P
   return {
     id,
     kind: 'zeichen',
-    title: 'Zeichen schreiben',
+    title: ZEICHEN_TITLE,
     level,
     unitId,
     unitTitle,

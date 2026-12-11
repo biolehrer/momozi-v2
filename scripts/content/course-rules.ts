@@ -158,6 +158,37 @@ function stringList(o: Obj, key: string, required: boolean): { list: string[]; p
   return { list: v as string[], problems: dup.length ? [`${key}: doppelt: ${[...new Set(dup)].join(', ')}`] : [] }
 }
 
+/**
+ * Feste Zeichen-Knoten einer Einheit (Unit.zeichen): je { id, after }, after ist ein Eintrag der Einheit vor ihrem Test,
+ * ids eindeutig im ganzen Kurs (wie Lektionen und Knoten), höchstens einer hinter jedem Eintrag
+ */
+export function zeichenSpotProblems(spots: unknown, entries: readonly unknown[], ids: Set<string>): Problems {
+  if (spots === undefined) return []
+  if (!Array.isArray(spots) || !spots.length) return ['zeichen: erwartet eine Liste [{ id, after }]']
+  const p: Problems = []
+  const order = entries.map((e) => (isObj(e) && typeof e.id === 'string' ? e.id : ''))
+  const end = entries.findIndex((e) => isObj(e) && (e.kind === 'wiederholung' || e.kind === 'test'))
+  let last = -1
+  const afters = new Set<string>()
+  spots.forEach((z: unknown, i) => {
+    const w = `zeichen[${i}]`
+    if (!isObj(z)) return p.push(`${w}: erwartet { id, after }`)
+    p.push(...unknownFields(z, ['id', 'after']).map((x) => `${w}: ${x}`), ...idProblems(z.id).map((x) => `${w}: ${x}`))
+    if (typeof z.id === 'string') {
+      if (ids.has(z.id)) p.push(`${w}: id „${z.id}“ doppelt`)
+      ids.add(z.id)
+    }
+    const at = typeof z.after === 'string' ? order.indexOf(z.after) : -1
+    if (at < 0) return p.push(`${w}: after „${String(z.after)}“ ist kein Eintrag dieser Einheit`)
+    if (end >= 0 && at >= end) p.push(`${w}: steht hinter dem Test der Einheit`)
+    if (afters.has(String(z.after))) p.push(`${w}: hinter „${String(z.after)}“ steht schon ein Zeichen-Knoten`)
+    afters.add(String(z.after))
+    if (at < last) p.push(`${w}: nicht in Pfad-Reihenfolge`)
+    last = at
+  })
+  return p
+}
+
 function idProblems(id: unknown): Problems {
   if (typeof id !== 'string' || !id) return ['id fehlt']
   return ID.test(id) ? [] : [`id „${id}“: nur Kleinbuchstaben, Ziffern und Bindestriche`]
@@ -1110,7 +1141,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       if (!isObj(u)) return c.one(`${file} Einheit ${ui + 1}`, 'keine Einheit')
       const uWhere = `${file} ${typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}`}`
       c.add(uWhere, [
-        ...unknownFields(u, ['id', 'title', 'icon', 'goal', 'lessons']),
+        ...unknownFields(u, ['id', 'title', 'icon', 'goal', 'lessons', 'zeichen']),
         ...idProblems(u.id),
         ...checkGermanText('title', u.title),
         ...unitIconProblems(u.icon),
@@ -1142,6 +1173,7 @@ export function checkCourse(input: CourseInput): CourseReport {
         if (p.some((x) => x.includes('keine Liste') || x.endsWith(' fehlt'))) return // Form kaputt: Inhalt nicht weiter prüfen
         path.push({ lesson: o as unknown as Lesson, level: lv.level, file, unit: typeof u.id === 'string' ? u.id : `Einheit ${ui + 1}` })
       })
+      c.add(uWhere, zeichenSpotProblems(u.zeichen, u.lessons, lessonIds))
     })
   }
 
