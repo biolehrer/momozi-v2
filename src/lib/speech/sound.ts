@@ -155,16 +155,30 @@ export function spectra(samples: Float32Array, sampleRate: number): Spectra {
   return { power, db, nfft, rate }
 }
 
+/** Pegel reiner Nullen (spectra setzt leere Messpunkte auf −120 dB); darunter zählt ein Messpunkt nicht als Rauschen */
+const DIGITAL_ZERO = -115
+
+/**
+ * Grundrauschen (leisestes Zehntel) und lautester Punkt in dB. Digitale Stille zählt nicht mit: Manche Geräte liefern
+ * beim Anlauf des Mikrofons erst einige Blöcke reiner Nullen. Das Rauschen läge sonst bei −120 dB, das Raumgeräusch
+ * gälte als Sprache, und die ganze Aufnahme samt Stille würde mit den kurzen Vorlagen verglichen (dann klang jede
+ * Silbe falsch, gemessen an Aufnahmen vom Handy mit 0,2 s Nullen vorn).
+ */
+export function levelRange(db: Float32Array): { floor: number; peak: number } | null {
+  const sorted = Float32Array.from(db.filter((v) => v > DIGITAL_ZERO)).sort()
+  if (!sorted.length) return null
+  return { floor: sorted[Math.floor(sorted.length * 0.1)], peak: sorted[sorted.length - 1] }
+}
+
 /**
  * Sprechbereich (Messpunkte von–bis) über den Pegel: alles bis 35 dB unter dem lautesten Punkt und über dem
  * Grundrauschen – leise Anlaute wie s, f, h bleiben drin. Genommen wird der Abschnitt mit der meisten Energie samt
  * Nachbarn in kurzem Abstand; ein Klick oder Atmer weit davor oder danach fällt weg.
  */
 export function speechFrames(db: Float32Array): [number, number] | null {
-  if (!db.length) return null
-  const sorted = Float32Array.from(db).sort()
-  const floor = sorted[Math.floor(sorted.length * 0.1)]
-  const peak = sorted[sorted.length - 1]
+  const levels = levelRange(db)
+  if (!levels) return null
+  const { floor, peak } = levels
   if (peak - floor < 6) return null
   const gate = Math.max(peak - 35, floor + Math.min(8, (peak - floor) / 2))
   const segs: [number, number][] = []
@@ -395,9 +409,9 @@ export function checkSound(
   const s = spectra(samples, sampleRate)
   if (!s.db.length) return { verdict: 'silent', margin: 0 }
   // Rauschen füllt die Täler des Spektrums: Bei lauter Umgebung lieber gar nicht urteilen
-  const sorted = Float32Array.from(s.db).sort()
-  const peak = sorted[sorted.length - 1]
-  if (peak - sorted[Math.floor(sorted.length * 0.1)] < MIN_SNR_DB) return { verdict: peak < -50 ? 'silent' : 'noisy', margin: 0 }
+  const levels = levelRange(s.db)
+  if (!levels) return { verdict: 'silent', margin: 0 }
+  if (levels.peak - levels.floor < MIN_SNR_DB) return { verdict: levels.peak < -50 ? 'silent' : 'noisy', margin: 0 }
   const range = speechFrames(s.db)
   if (!range) return { verdict: 'silent', margin: 0 }
   const warped = WARPS.map((a) => mfcc(s, range, a))
