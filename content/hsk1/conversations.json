@@ -383,66 +383,91 @@
         {
           "id": "h1-cv02-05",
           "who": "haoran",
-          "zh": "喝什么？茶？",
+          "zh": "好。我要八个！",
           "words": [
-            "喝|he1",
-            "什么|shen2 me5",
-            "茶|cha2"
+            "好|hao3",
+            "我|wo3",
+            "要|yao4",
+            "八|ba1",
+            "个|ge4"
           ],
-          "spoken": "he1/shen2 me5 ? cha2 ?",
-          "de": "Und zu trinken? Tee?",
-          "lit": "Trinkst was? Tee?"
+          "spoken": "hao3 . wo3/yao4/ba1/ge5 !",
+          "de": "Gut. Ich nehme acht!",
+          "lit": "Gut. Ich will acht."
         },
         {
           "id": "h1-cv02-06",
           "who": "lena",
-          "zh": "我不喝茶，我要一杯牛奶。",
+          "zh": "八个？都是你的吗？",
           "words": [
-            "我|wo3",
-            "不|bu4",
-            "喝|he1",
-            "茶|cha2",
-            "我|wo3",
-            "要|yao4",
-            "一|yi1",
-            "杯|bei1",
-            "牛奶|niu2 nai3"
+            "八|ba1",
+            "个|ge4",
+            "都|dou1",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "吗|ma5"
           ],
-          "spoken": "wo3/bu4/he1/cha2 , wo3/yao4/yi4/bei1/niu2 nai3 .",
-          "de": "Nein, keinen Tee. Ich nehme ein Glas Milch.",
-          "lit": "Ich trinke nicht Tee, ich will ein Glas Milch.",
+          "spoken": "ba1/ge5 ? dou1/shi4/ni3/de5/ma5 ?",
+          "de": "Acht? Sind die alle für dich?",
+          "lit": "Acht? Sind alle deine?",
           "choice": {
             "also": [
               {
                 "id": "h1-cv02-06b",
-                "zh": "好，我要一杯茶。",
+                "zh": "八个？你吃八个吗？",
                 "words": [
-                  "好|hao3",
-                  "我|wo3",
-                  "要|yao4",
-                  "一|yi1",
-                  "杯|bei1",
-                  "茶|cha2"
+                  "八|ba1",
+                  "个|ge4",
+                  "你|ni3",
+                  "吃|chi1",
+                  "八|ba1",
+                  "个|ge4",
+                  "吗|ma5"
                 ],
-                "spoken": "hao3 , wo3/yao4/yi4/bei1/cha2 .",
-                "de": "Gern, eine Tasse Tee.",
-                "lit": "Gut, ich will eine Tasse Tee."
+                "spoken": "ba1/ge5 ? ni3/chi1/ba1/ge5/ma5 ?",
+                "de": "Acht? Isst du acht?"
               }
             ],
             "wrong": [
               {
-                "zh": "我没有茶。",
+                "zh": "八个？我不吃包子。",
                 "words": [
+                  "八|ba1",
+                  "个|ge4",
                   "我|wo3",
-                  "没有|mei2 you3",
-                  "茶|cha2"
+                  "不|bu4",
+                  "吃|chi1",
+                  "包子|bao1 zi5"
                 ],
-                "spoken": "wo3/mei2 you3/cha2 .",
-                "de": "Ich habe keinen Tee.",
-                "why": "Haoran fragt, was du trinken möchtest, nicht ob du Tee hast. Ablehnen geht mit 不 (我不喝茶), nicht mit 没有."
+                "spoken": "ba1/ge5 ? wo3/bu4/chi1/bao1 zi5 .",
+                "de": "Acht? Ich esse keine Baozi.",
+                "why": "Du hast eben selbst zwei Baozi bestellt."
               }
             ]
           }
+        },
+        {
+          "id": "h1-cv02-07",
+          "who": "haoran",
+          "zh": "不是！两个是你的，六个是我的！",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "两|liang3",
+            "个|ge4",
+            "是|shi4",
+            "你|ni3",
+            "的|de5",
+            "六|liu4",
+            "个|ge4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5"
+          ],
+          "spoken": "bu2/shi4 ! liang3/ge5/shi4/ni3/de5 , liu4/ge5/shi4/wo3/de5 !",
+          "de": "Nein! Zwei sind für dich, sechs für mich!",
+          "lit": "Nein! Zwei sind deine, sechs sind meine!"
         }
       ],
       "questions": [
@@ -465,14 +490,14 @@
           ]
         },
         {
-          "q": "Was schlägt Haoran zum Trinken vor?",
+          "q": "Wie viele Baozi isst Haoran?",
           "options": [
-            "Tee",
-            "Milch",
-            "Wasser"
+            "sechs",
+            "acht",
+            "zwei"
           ],
           "answer": 0,
-          "at": "h1-cv02-05"
+          "at": "h1-cv02-07"
         },
         {
           "type": "hear",
@@ -480,7 +505,8 @@
             "h1-cv02-01",
             "h1-cv02-02",
             "h1-cv02-03",
-            "h1-cv02-05"
+            "h1-cv02-05",
+            "h1-cv02-07"
           ]
         },
         {
@@ -495,21 +521,21 @@
           "type": "pairs",
           "words": [
             "吃|chi1",
-            "喝|he1",
+            "想|xiang3",
             "包子|bao1 zi5",
-            "茶|cha2"
+            "几|ji3"
           ]
         }
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-29"
+        "date": "2026-12-11"
       }
     },
     {
       "id": "h1-cv03",
       "title": "Handeln im Kleiderladen",
-      "scene": "Ein kleiner Kleiderladen: Lena gefällt ein Teil, der Preis aber nicht.",
+      "scene": "Der kleine Laden hinter der Uni: Lena gefällt ein Teil, der Preis aber nicht.",
       "role": "lena",
       "speakers": {
         "lena": {
@@ -587,106 +613,46 @@
         {
           "id": "h1-cv03-03",
           "who": "lena",
-          "zh": "太贵了！一百块，好吗？",
+          "zh": "太贵了！欣怡也有这件衣服，一百块！",
           "words": [
             "太|tai4",
             "贵|gui4",
             "了|le5",
+            "欣怡|xin1 yi2",
+            "也|ye3",
+            "有|you3",
+            "这|zhe4",
+            "件|jian4",
+            "衣服|yi1 fu5",
             "一|yi1",
             "百|bai3",
-            "块|kuai4",
-            "好|hao3",
-            "吗|ma5"
+            "块|kuai4"
           ],
-          "spoken": "tai4/gui4/le5 ! yi4/bai3/kuai4 , hao3/ma5 ?",
-          "de": "Das ist zu teuer! Hundert, okay?",
-          "lit": "Zu teuer! Hundert Yuan, gut?",
+          "spoken": "tai4/gui4/le5 ! xin1 yi2/ye2/you3/zhe4/jian4/yi1 fu5 , yi4/bai3/kuai4 !",
+          "de": "Viel zu teuer! Xinyi hat das auch, für hundert!",
+          "lit": "Zu teuer! Xinyi hat auch dieses Kleidungsstück, hundert Yuan!",
           "note": "In kleinen Läden und auf Märkten wird in China oft gehandelt. In Kaufhäusern und Supermärkten gelten feste Preise.",
           "choice": {
             "wrong": [
               {
-                "zh": "太少了！一百块，好吗？",
+                "zh": "太少了！欣怡也有这件衣服，一百块！",
                 "words": [
                   "太|tai4",
                   "少|shao3",
                   "了|le5",
+                  "欣怡|xin1 yi2",
+                  "也|ye3",
+                  "有|you3",
+                  "这|zhe4",
+                  "件|jian4",
+                  "衣服|yi1 fu5",
                   "一|yi1",
                   "百|bai3",
-                  "块|kuai4",
-                  "好|hao3",
-                  "吗|ma5"
+                  "块|kuai4"
                 ],
-                "spoken": "tai4/shao3/le5 ! yi4/bai3/kuai4 , hao3/ma5 ?",
-                "de": "Das ist zu wenig! Hundert, okay?",
-                "why": "300 Yuan sind dir zu viel (太贵了), nicht zu wenig."
-              },
-              {
-                "zh": "太贵了！三百块，好吗？",
-                "words": [
-                  "太|tai4",
-                  "贵|gui4",
-                  "了|le5",
-                  "三|san1",
-                  "百|bai3",
-                  "块|kuai4",
-                  "好|hao3",
-                  "吗|ma5"
-                ],
-                "spoken": "tai4/gui4/le5 ! san1/bai3/kuai4 , hao3/ma5 ?",
-                "de": "Das ist zu teuer! Dreihundert, okay?",
-                "why": "300 Yuan verlangt er ja schon. Ist es dir zu teuer, bietest du weniger."
-              }
-            ]
-          }
-        },
-        {
-          "id": "h1-cv03-04",
-          "who": "maijia",
-          "zh": "一百块太少了！两百块。",
-          "words": [
-            "一|yi1",
-            "百|bai3",
-            "块|kuai4",
-            "太|tai4",
-            "少|shao3",
-            "了|le5",
-            "两|liang3",
-            "百|bai3",
-            "块|kuai4"
-          ],
-          "spoken": "yi4/bai3/kuai4/tai4/shao3/le5 ! liang2/bai3/kuai4 .",
-          "de": "Hundert ist zu wenig! Zweihundert."
-        },
-        {
-          "id": "h1-cv03-05",
-          "who": "lena",
-          "zh": "一百五十块，好吗？",
-          "words": [
-            "一|yi1",
-            "百|bai3",
-            "五|wu3",
-            "十|shi2",
-            "块|kuai4",
-            "好|hao3",
-            "吗|ma5"
-          ],
-          "spoken": "yi4/bai2/wu3/shi2/kuai4 , hao3/ma5 ?",
-          "de": "Hundertfünfzig, okay?",
-          "choice": {
-            "wrong": [
-              {
-                "zh": "一百块太贵了！",
-                "words": [
-                  "一|yi1",
-                  "百|bai3",
-                  "块|kuai4",
-                  "太|tai4",
-                  "贵|gui4",
-                  "了|le5"
-                ],
-                "spoken": "yi4/bai3/kuai4/tai4/gui4/le5 !",
-                "de": "Hundert ist zu teuer!",
-                "why": "100 Yuan hast du doch selbst geboten."
+                "spoken": "tai4/shao3/le5 ! xin1 yi2/ye2/you3/zhe4/jian4/yi1 fu5 , yi4/bai3/kuai4 !",
+                "de": "Zu wenig! Xinyi hat das auch, für hundert!",
+                "why": "Dreihundert ist nicht zu wenig, sondern zu viel."
               },
               {
                 "zh": "好，三百块！",
@@ -698,7 +664,69 @@
                 ],
                 "spoken": "hao3 , san1/bai3/kuai4 !",
                 "de": "Gut, dreihundert!",
-                "why": "Er will jetzt nur noch 200 Yuan. Mit 300 zahlst du mehr, als er verlangt."
+                "why": "Dir ist der Preis zu hoch. Sag ihm, was Xinyi bezahlt hat."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h1-cv03-04",
+          "who": "maijia",
+          "zh": "欣怡？我认识她！",
+          "words": [
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "认识|ren4 shi5",
+            "她|ta1"
+          ],
+          "spoken": "xin1 yi2 ? wo3/ren4 shi5/ta1 !",
+          "de": "Xinyi? Die kenne ich!",
+          "lit": "Xinyi? Ich kenne sie!"
+        },
+        {
+          "id": "h1-cv03-05",
+          "who": "lena",
+          "zh": "她是我的好朋友！",
+          "words": [
+            "她|ta1",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "好|hao3",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "ta1/shi4/wo3/de5/hao3/peng2 you5 !",
+          "de": "Sie ist eine gute Freundin von mir!",
+          "lit": "Sie ist meine gute Freundin!",
+          "choice": {
+            "also": [
+              {
+                "id": "h1-cv03-05b",
+                "zh": "她是我的朋友。",
+                "words": [
+                  "她|ta1",
+                  "是|shi4",
+                  "我|wo3",
+                  "的|de5",
+                  "朋友|peng2 you5"
+                ],
+                "spoken": "ta1/shi4/wo3/de5/peng2 you5 .",
+                "de": "Sie ist eine Freundin von mir.",
+                "lit": "Sie ist meine Freundin."
+              }
+            ],
+            "wrong": [
+              {
+                "zh": "我不认识她。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "认识|ren4 shi5",
+                  "她|ta1"
+                ],
+                "spoken": "wo3/bu2/ren4 shi5/ta1 .",
+                "de": "Ich kenne sie nicht.",
+                "why": "Du kennst Xinyi doch. Du hast eben selbst von ihr erzählt."
               }
             ]
           }
@@ -706,18 +734,17 @@
         {
           "id": "h1-cv03-06",
           "who": "maijia",
-          "zh": "好，一百五十块！",
+          "zh": "好，好！一百块。",
           "words": [
+            "好|hao3",
             "好|hao3",
             "一|yi1",
             "百|bai3",
-            "五|wu3",
-            "十|shi2",
             "块|kuai4"
           ],
-          "spoken": "hao3 , yi4/bai2/wu3/shi2/kuai4 !",
-          "de": "Gut, hundertfünfzig!",
-          "note": "Beim Handeln sagt man oft kurz 一百五 (yìbǎi wǔ): Das 十 am Ende darf wegfallen."
+          "spoken": "hao3 , hao3 ! yi4/bai3/kuai4 .",
+          "de": "Na gut! Hundert Yuan.",
+          "lit": "Gut, gut! Hundert Yuan."
         }
       ],
       "questions": [
@@ -725,8 +752,8 @@
           "q": "Wie viel möchte der Verkäufer am Anfang?",
           "options": [
             "300 Yuan",
-            "200 Yuan",
-            "150 Yuan"
+            "100 Yuan",
+            "200 Yuan"
           ],
           "answer": 0
         },
@@ -740,19 +767,20 @@
           ]
         },
         {
-          "q": "Für wie viel kauft Lena das Teil?",
+          "q": "Warum bekommt Lena das Teil für 100 Yuan?",
           "options": [
-            "150 Yuan",
-            "100 Yuan",
-            "200 Yuan"
+            "Der Verkäufer kennt ihre Freundin Xinyi.",
+            "Sie kauft zwei Teile.",
+            "Das Teil gefällt ihr nicht."
           ],
-          "answer": 0
+          "answer": 0,
+          "at": "h1-cv03-04"
         },
         {
           "type": "hear",
           "lines": [
+            "h1-cv03-01",
             "h1-cv03-02",
-            "h1-cv03-03",
             "h1-cv03-04",
             "h1-cv03-06"
           ]
@@ -772,13 +800,13 @@
             "衣服|yi1 fu5",
             "钱|qian2",
             "贵|gui4",
-            "少|shao3"
+            "朋友|peng2 you5"
           ]
         }
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-05"
+        "date": "2026-12-11"
       }
     },
     {

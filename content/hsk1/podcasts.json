@@ -386,33 +386,68 @@
         {
           "id": "h1-pc02-09",
           "who": "xinyi",
-          "zh": "很好看！好，我是欣怡。",
+          "zh": "不知道！我看了一半，睡了一半。",
           "words": [
-            "很|hen3",
-            "好看|hao3 kan4",
-            "好|hao3",
+            "不|bu4",
+            "知道|zhi1 dao4",
             "我|wo3",
-            "是|shi4",
-            "欣怡|xin1 yi2"
+            "看|kan4",
+            "了|le5",
+            "一半|yi2 ban4",
+            "睡|shui4",
+            "了|le5",
+            "一半|yi2 ban4"
           ],
-          "spoken": "hen2/hao3 kan4 ! hao3 , wo3/shi4/xin1 yi2 .",
-          "de": "Sehr gut! So, das war’s – ich bin Xinyi.",
-          "lit": "Sehr schön! Gut, ich bin Xinyi."
+          "spoken": "bu4/zhi1 dao4 ! wo3/kan4/le5/yi2 ban4 , shui4/le5/yi2 ban4 .",
+          "de": "Keine Ahnung! Die Hälfte habe ich gesehen, die andere Hälfte verschlafen.",
+          "lit": "Weiß nicht! Ich habe eine Hälfte gesehen, eine Hälfte geschlafen."
         },
         {
           "id": "h1-pc02-10",
           "who": "haoran",
-          "zh": "我是浩然。大家再见！",
+          "zh": "我在家睡觉，你在电影院睡觉！",
           "words": [
             "我|wo3",
+            "在|zai4",
+            "家|jia1",
+            "睡觉|shui4 jiao4",
+            "你|ni3",
+            "在|zai4",
+            "电影院|dian4 ying3 yuan4",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "wo3/zai4/jia1/shui4 jiao4 , ni3/zai4/dian4 ying3 yuan4/shui4 jiao4 !",
+          "de": "Ich habe zu Hause geschlafen und du im Kino!",
+          "lit": "Ich schlafe zu Hause, du schläfst im Kino!"
+        },
+        {
+          "id": "h1-pc02-11",
+          "who": "xinyi",
+          "zh": "是啊，是啊。好，谢谢大家！",
+          "words": [
             "是|shi4",
-            "浩然|hao4 ran2",
+            "啊|a5",
+            "是|shi4",
+            "啊|a5",
+            "好|hao3",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1"
+          ],
+          "spoken": "shi4/a5 , shi4/a5 . hao3 , xie4 xie5/da4 jia1 !",
+          "de": "Ja, ja. So, danke euch!",
+          "lit": "Ja, ja. Gut, danke allen!"
+        },
+        {
+          "id": "h1-pc02-12",
+          "who": "haoran",
+          "zh": "大家再见！",
+          "words": [
             "大家|da4 jia1",
             "再见|zai4 jian4"
           ],
-          "spoken": "wo3/shi4/hao4 ran2 . da4 jia1/zai4 jian4 !",
-          "de": "Und ich bin Haoran. Tschüss, alle zusammen!",
-          "lit": "Ich bin Haoran. Alle, auf Wiedersehen!"
+          "spoken": "da4 jia1/zai4 jian4 !",
+          "de": "Tschüss, alle zusammen!",
+          "lit": "Alle, auf Wiedersehen!"
         }
       ],
       "questions": [
@@ -443,19 +478,20 @@
           "lines": [
             "h1-pc02-03",
             "h1-pc02-05",
-            "h1-pc02-06",
             "h1-pc02-07",
-            "h1-pc02-08"
+            "h1-pc02-09",
+            "h1-pc02-10"
           ]
         },
         {
-          "q": "Was haben Xinyi und Lena am Samstag gemacht?",
+          "q": "Warum weiß Xinyi nicht, wie der Film war?",
           "options": [
-            "Sie waren im Kino.",
-            "Sie waren einkaufen.",
-            "Sie haben zu Hause geschlafen."
+            "Sie hat die Hälfte verschlafen.",
+            "Sie war nicht im Kino.",
+            "Lena hat den Film allein gesehen."
           ],
-          "answer": 0
+          "answer": 0,
+          "at": "h1-pc02-09"
         },
         {
           "type": "order",
@@ -469,7 +505,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-06"
+        "date": "2026-12-11"
       }
     },
     {
