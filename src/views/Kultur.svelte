@@ -2,9 +2,10 @@
   // „Kultur“ (#/kultur), Unterseite von „Üben“ (PracticeHub.svelte): die Kultur-Karten aus dem Lernpfad zum Nachlesen,
   // sobald man ihren Teil der Lektion geschafft hat (wie unter Grammatik; im Testmodus „Alle Lektionen freischalten“
   // alle), nach HSK-Stufen in der Reihenfolge des Pfads. Jede Stufe ist eine Karte zum Aufklappen, damit die Seite
-  // auch mit vielen Stufen kurz bleibt; anfangs ist nur die neueste Stufe offen. Ein Tipp öffnet die Karte wie in der
+  // auch mit vielen Stufen kurz bleibt. Die aktuelle Stufe (die höchste mit Karten) ist anfangs offen, und die Seite
+  // steht so, dass sie oben beginnt; die früheren Stufen liegen zugeklappt darüber. Ein Tipp öffnet die Karte wie in der
   // Lektion (GrammarPopup). Abgefragt wird nichts.
-  import { untrack } from 'svelte'
+  import { onMount, untrack } from 'svelte'
   import AreaHeader from '../components/AreaHeader.svelte'
   import GrammarPopup from '../components/GrammarPopup.svelte'
   import Icon from '../components/Icon.svelte'
@@ -23,8 +24,18 @@
   )
   const total = all.reduce((n, l) => n + l.rules.length, 0)
   const shown = $derived(levels.reduce((n, l) => n + l.rules.length, 0))
-  /** aufgeklappte Stufen: anfangs nur die neueste */
-  let levelOpen = $state<Record<number, boolean>>(untrack(() => (levels.length ? { [levels[levels.length - 1].level]: true } : {})))
+  /** die aktuelle Stufe: die höchste mit Karten */
+  const current = untrack(() => levels.at(-1)?.level)
+  /** aufgeklappte Stufen: anfangs nur die aktuelle */
+  let levelOpen = $state<Record<number, boolean>>(current === undefined ? {} : { [current]: true })
+
+  // gleich zur aktuellen Stufe, erst im nächsten Bild (nach dem Sprung nach oben beim Seitenwechsel); ist sie die erste,
+  // bleibt die Einleitung sichtbar
+  onMount(() => {
+    if (current === undefined || current === untrack(() => levels[0].level)) return
+    const frame = requestAnimationFrame(() => document.getElementById(`kultur-hsk${current}`)?.scrollIntoView({ block: 'start' }))
+    return () => cancelAnimationFrame(frame)
+  })
 
   /** offene Karte */
   let lesson = $state<string | null>(null)
@@ -53,7 +64,7 @@
   {#if shown}
     <div class="levels">
       {#each levels as lv (lv.level)}
-        <details class="level" bind:open={levelOpen[lv.level]}>
+        <details class="level" id="kultur-hsk{lv.level}" bind:open={levelOpen[lv.level]}>
           <summary class="level-head">
             <span class="grow">
               <span class="level-title">HSK {lv.level}</span>
@@ -99,6 +110,8 @@
     border: 1px solid var(--line);
     border-radius: var(--radius);
     overflow: hidden;
+    /* beim Sprung zur aktuellen Stufe nicht unter der Kopfzeile verschwinden */
+    scroll-margin-top: calc(var(--safe-top) + var(--header-h) + 8px);
   }
   .level-head {
     display: flex;
