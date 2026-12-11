@@ -1,8 +1,10 @@
 <script lang="ts">
   // „Kultur“ (#/kultur), Unterseite von „Üben“ (PracticeHub.svelte): die Kultur-Karten aus dem Lernpfad zum Nachlesen,
   // sobald man ihren Teil der Lektion geschafft hat (wie unter Grammatik; im Testmodus „Alle Lektionen freischalten“
-  // alle), nach HSK-Stufen in der Reihenfolge des Pfads. Ein Tipp öffnet die Karte wie in der Lektion (GrammarPopup).
-  // Abgefragt wird nichts.
+  // alle), nach HSK-Stufen in der Reihenfolge des Pfads. Jede Stufe ist eine Karte zum Aufklappen, damit die Seite
+  // auch mit vielen Stufen kurz bleibt; anfangs ist nur die neueste Stufe offen. Ein Tipp öffnet die Karte wie in der
+  // Lektion (GrammarPopup). Abgefragt wird nichts.
+  import { untrack } from 'svelte'
   import AreaHeader from '../components/AreaHeader.svelte'
   import GrammarPopup from '../components/GrammarPopup.svelte'
   import Icon from '../components/Icon.svelte'
@@ -21,8 +23,8 @@
   )
   const total = all.reduce((n, l) => n + l.rules.length, 0)
   const shown = $derived(levels.reduce((n, l) => n + l.rules.length, 0))
-  /** mehrere HSK-Stufen: eine Überschrift je Stufe */
-  const multi = $derived(levels.length > 1)
+  /** aufgeklappte Stufen: anfangs nur die neueste */
+  let levelOpen = $state<Record<number, boolean>>(untrack(() => (levels.length ? { [levels[levels.length - 1].level]: true } : {})))
 
   /** offene Karte */
   let lesson = $state<string | null>(null)
@@ -49,15 +51,25 @@
   </p>
 
   {#if shown}
-    {#each levels as lv (lv.level)}
-      {#if multi}<h3 class="level">HSK {lv.level}</h3>{/if}
-      <div class="group entries">
-        {#each lv.rules as r (r.id)}
-          {@const g = data.grammar.get(r.id)!}
-          {@render row(insertKind(g.title).title, g.summary, () => (lesson = r.id), `Lektion ${r.src.lesson.number} · ${r.src.lesson.title}`)}
-        {/each}
-      </div>
-    {/each}
+    <div class="levels">
+      {#each levels as lv (lv.level)}
+        <details class="level" bind:open={levelOpen[lv.level]}>
+          <summary class="level-head">
+            <span class="grow">
+              <span class="level-title">HSK {lv.level}</span>
+              <span class="muted small block">{lv.rules.length} {lv.rules.length === 1 ? 'Karte' : 'Karten'}</span>
+            </span>
+            <span class="chev" aria-hidden="true"><Icon name="chevron" size={20} /></span>
+          </summary>
+          <div class="entries">
+            {#each lv.rules as r (r.id)}
+              {@const g = data.grammar.get(r.id)!}
+              {@render row(insertKind(g.title).title, g.summary, () => (lesson = r.id), `Lektion ${r.src.lesson.number} · ${r.src.lesson.title}`)}
+            {/each}
+          </div>
+        </details>
+      {/each}
+    </div>
     {#if shown < total}
       <p class="muted small later">Weitere Kultur-Karten kommen mit den nächsten Lektionen.</p>
     {/if}
@@ -74,17 +86,56 @@
   .intro {
     margin: 4px 4px 4px;
   }
-  /* Liste: eigene Karte in Tusche, wie die Kultur-Karten selbst (keine Farbe einer Einheit) */
-  .group {
+  .levels {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  /* Stufe: eigene Karte in Tusche, wie die Kultur-Karten selbst (keine Farbe einer Einheit), aufgeklappt mit den
+     Karten darunter (Kopf wie die Einheiten unter Grammatik) */
+  .level {
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: var(--radius);
     overflow: hidden;
   }
-  .level {
-    margin: 14px 4px 8px;
-    font-size: 1rem;
+  .level-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    cursor: pointer;
+    list-style: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .level-head::-webkit-details-marker {
+    display: none;
+  }
+  .level-head:active {
+    background: var(--surface-2);
+  }
+  .level-head:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+  }
+  .level-title {
+    display: block;
+    font-size: 1.05rem;
     font-weight: 700;
+    line-height: 1.3;
+  }
+  .chev {
+    display: inline-flex;
+    flex-shrink: 0;
+    color: var(--muted);
+    transition: transform 0.15s ease;
+  }
+  details[open] > summary > .chev {
+    transform: rotate(90deg);
+  }
+  .level[open] > .entries {
+    border-top: 1px solid var(--line);
   }
   .entry {
     align-items: center;
