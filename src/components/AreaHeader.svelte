@@ -1,8 +1,9 @@
 <script lang="ts">
   // Eine Kopfzeile für alle Bereiche unter „Üben“ (Pinyin, Töne, Zeichen üben, Grammatik), damit jeder gleich aussieht
   // (wer einen Bereich kennt, kennt alle). Oben Zurück zu „Üben“, der Name des Bereichs groß und rechts nur, wo nötig,
-  // weitere Knöpfe (`actions`, etwa Lupe und Zahnrad unter „Zeichen üben“). Darunter die Reiter, links bündig unter dem
-  // Titel, der gewählte im Akzentrot. Die Höhe beider Zeilen steht in `--area-head-h` (app.css), für Seiten, die bis an
+  // weitere Knöpfe (`actions`, etwa Lupe und Zahnrad unter „Zeichen üben“). Darunter die Reiter in der Mitte (sie
+  // wechseln den Inhalt, der auch in der Mitte steht), der gewählte im Akzentrot. Auf großen Bildschirmen steht die
+  // Kopfzeile am Rand der Fläche, nicht über der Spalte (--head-col, app.css). Die Höhe beider Zeilen steht in `--area-head-h` (app.css), für Seiten, die bis an
   // die Tab-Leiste reichen.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
@@ -60,9 +61,9 @@
     padding-top: var(--safe-top);
   }
   .inner {
-    max-width: var(--col);
+    max-width: var(--head-col);
     margin: 0 auto;
-    padding: 4px 8px 4px 4px;
+    padding: 4px calc(8px + var(--head-pad)) 4px calc(4px + var(--head-pad));
   }
   .row {
     min-height: calc(var(--header-h) - 8px);
@@ -80,11 +81,14 @@
     display: flex;
     gap: 2px;
   }
-  /* Reiter unter dem Titel, bündig mit seinem Anfang */
+  /* Reiter mittig unter der Kopfzeile; passen sie nicht, lassen sie sich wischen */
   .tabs {
     display: flex;
     gap: 4px;
-    padding: 0 0 4px 38px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 0 4px;
     overflow-x: auto;
     scrollbar-width: none;
   }
