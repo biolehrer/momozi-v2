@@ -2939,10 +2939,14 @@
   .learn.wide .rtitle {
     flex: 0 1 auto;
   }
+  /* feste Breiten für Titel und Stand, damit der Pfeil zur nächsten Rolle beim Durchklicken immer an derselben Stelle
+     steht: 16em fasst den längsten Rollentitel in einer Zeile (längere brechen um), 10.5em den Stand mit bis zu 16 Punkten */
   .learn.wide .rtext {
     flex: 0 1 auto;
+    width: 16em;
   }
   .learn.wide .rcount {
+    min-width: 10.5em;
     align-items: flex-start;
     margin-left: 18px;
     padding-left: 20px;
