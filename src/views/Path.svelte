@@ -2920,15 +2920,17 @@
   }
 
   /* ---------- Querformat (pathMode in lib/path/roll.ts) ---------- */
-  /* breit und hoch genug (iPad quer, PC): Die Rolle läuft über die ganze Breite neben der Navigation, Kopf und Fenster
-     bleiben in der Mitte; das Fenster wird zweispaltig: links Art, Titel, Lernziel, rechts die Teile und der Knopf */
+  /* breit und hoch genug (iPad quer, PC): Die Rolle läuft über die ganze Breite neben der Navigation, ihr Kopf steht wie
+     die Kopfzeile am Rand (--head-col, app.css), das Fenster bleibt in der Mitte und wird zweispaltig: links Art, Titel,
+     Lernziel, rechts die Teile und der Knopf */
   .learn.wide {
     max-width: none;
   }
   .learn.wide .rhead {
     width: 100%;
-    max-width: var(--col);
+    max-width: var(--head-col);
     margin-inline: auto;
+    padding-inline: calc(4px + var(--head-pad));
   }
   .learn.wide .wrap {
     max-height: min(560px, 58vh);

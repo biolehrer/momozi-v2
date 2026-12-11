@@ -35,14 +35,15 @@
     background: var(--bg);
     padding-top: var(--safe-top);
   }
+  /* am Handy so breit wie die Spalte, auf großen Bildschirmen am Rand der Fläche (--head-col, app.css) */
   .inner {
-    max-width: var(--col);
+    max-width: var(--head-col);
     margin: 0 auto;
     min-height: var(--header-h);
     display: flex;
     align-items: center;
     gap: 4px;
-    padding: 4px 8px 4px 16px;
+    padding: 4px calc(8px + var(--head-pad)) 4px calc(16px + var(--head-pad));
   }
   .title {
     flex: 1;
@@ -57,7 +58,7 @@
     font-size: min(1.35rem, 25px);
   }
   .inner:has(.icon-btn:first-child) {
-    padding-left: 4px;
+    padding-left: calc(4px + var(--head-pad));
   }
   .actions {
     display: flex;
