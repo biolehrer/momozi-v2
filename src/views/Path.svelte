@@ -288,7 +288,9 @@
   let paper = $state<HTMLElement>()
   let card = $state<HTMLElement>()
   let paperH = $state(0)
-  const layout = $derived(view && paperH > 40 ? rollLayout(view.steps.length, paperH, view.number) : null)
+  /** sichtbare Breite für das Papier: kurze Rollen reichen auf breiten Bildschirmen bis an den Rand (lib/path/roll.ts) */
+  let paperFill = $state(0)
+  const layout = $derived(view && paperH > 40 ? rollLayout(view.steps.length, paperH, view.number, paperFill) : null)
   const scenery = $derived(view && layout ? rollLandscape(view.number, layout, view.level) : null)
   const way = $derived(layout ? wayPoints(layout) : [])
   const isSealed = $derived(!!view && sealed.has(view.id))
@@ -610,6 +612,7 @@
     }
     const resize = new ResizeObserver(() => {
       paperH = el.clientHeight - 2 * PAD - 2 * EDGE
+      paperFill = el.clientWidth - 2 * OFF
       placeNotch()
     })
     resize.observe(el)
@@ -2920,9 +2923,10 @@
   }
 
   /* ---------- Querformat (pathMode in lib/path/roll.ts) ---------- */
-  /* breit und hoch genug (iPad quer, PC): Die Rolle läuft über die ganze Breite neben der Navigation, ihr Kopf steht wie
-     die Kopfzeile am Rand (--head-col, app.css), das Fenster bleibt in der Mitte und wird zweispaltig: links Art, Titel,
-     Lernziel, rechts die Teile und der Knopf */
+  /* breit und hoch genug (iPad quer, PC): Die Rolle läuft über die ganze Breite neben der Navigation. Ihr Kopf steht
+     links in einer Linie mit der Kopfzeile darüber (--head-col, app.css), Pfeile, Titel und Stand dicht beieinander statt
+     über die Breite verteilt; ein Strich trennt den Stand ab. Das Fenster bleibt in der Mitte und wird zweispaltig: links
+     Art, Titel, Lernziel, rechts die Teile und der Knopf */
   .learn.wide {
     max-width: none;
   }
@@ -2931,6 +2935,18 @@
     max-width: var(--head-col);
     margin-inline: auto;
     padding-inline: calc(4px + var(--head-pad));
+  }
+  .learn.wide .rtitle {
+    flex: 0 1 auto;
+  }
+  .learn.wide .rtext {
+    flex: 0 1 auto;
+  }
+  .learn.wide .rcount {
+    align-items: flex-start;
+    margin-left: 18px;
+    padding-left: 20px;
+    border-left: 1px solid var(--line);
   }
   .learn.wide .wrap {
     max-height: min(560px, 58vh);
