@@ -4,27 +4,56 @@
     {
       "id": "h2-st01",
       "title": "Andersherum",
-      "scene": "Lena wartet bei Paul auf Xinyi. Aber Xinyi kommt nicht.",
+      "scene": "Lena und Xinyi sind bei Paul zum Essen. Lena ist schon da, aber wo ist Xinyi?",
       "speakers": {},
       "lines": [
         {
           "id": "h2-st01-01",
-          "zh": "丽娜在保罗家等欣怡。",
+          "zh": "星期六，丽娜和欣怡去保罗家吃饭。",
           "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
             "丽娜|li4 na4",
-            "在|zai4",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "去|qu4",
             "保罗|bao3 luo2",
             "家|jia1",
-            "等|deng3",
-            "欣怡|xin1 yi2"
+            "吃|chi1",
+            "饭|fan4"
           ],
-          "spoken": "li4 na4/zai4/bao3 luo2/jia1/deng3/xin1 yi2 .",
-          "de": "Lena wartet bei Paul auf Xinyi."
+          "spoken": "xing1 qi1/liu4 , li4 na4/he2/xin1 yi2/qu4/bao3 luo2/jia1/chi1/fan4 .",
+          "de": "Am Samstag gehen Lena und Xinyi zu Paul zum Essen.",
+          "lit": "Am Samstag gehen Lena und Xinyi zu Pauls Zuhause essen."
         },
         {
           "id": "h2-st01-02",
-          "zh": "保罗家在五号楼三楼，欣怡去了三号楼五楼！",
+          "zh": "丽娜到了，保罗在做饭。欣怡呢？",
           "words": [
+            "丽娜|li4 na4",
+            "到|dao4",
+            "了|le5",
+            "保罗|bao3 luo2",
+            "在|zai4",
+            "做饭|zuo4 fan4",
+            "欣怡|xin1 yi2",
+            "呢|ne5"
+          ],
+          "spoken": "li4 na4/dao4/le5 , bao3 luo2/zai4/zuo4 fan4 . xin1 yi2/ne5 ?",
+          "de": "Lena ist da, Paul kocht. Und Xinyi?",
+          "lit": "Lena ist angekommen, Paul ist am Kochen. Und Xinyi?"
+        },
+        {
+          "id": "h2-st01-03",
+          "zh": "欣怡在三号楼，五楼！保罗家在五号楼，三楼。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "在|zai4",
+            "三|san1",
+            "号|hao4",
+            "楼|lou2",
+            "五|wu3",
+            "楼|lou2",
             "保罗|bao3 luo2",
             "家|jia1",
             "在|zai4",
@@ -32,60 +61,40 @@
             "号|hao4",
             "楼|lou2",
             "三|san1",
-            "楼|lou2",
-            "欣怡|xin1 yi2",
-            "去|qu4",
-            "了|le5",
-            "三|san1",
-            "号|hao4",
-            "楼|lou2",
-            "五|wu3",
             "楼|lou2"
           ],
-          "spoken": "bao3 luo2/jia1/zai4/wu3/hao4/lou2/san1/lou2 , xin1 yi2/qu4/le5/san1/hao4/lou2/wu3/lou2 !",
-          "de": "Paul wohnt in Haus fünf im zweiten Stock. Xinyi ist in Haus drei in den vierten Stock gegangen!",
-          "lit": "Pauls Zuhause ist in Gebäude fünf, 3. Etage; Xinyi ist in Gebäude drei, 5. Etage gegangen!"
+          "spoken": "xin1 yi2/zai4/san1/hao4/lou2 , wu3/lou2 ! bao3 luo2/jia1/zai4/wu3/hao4/lou2 , san1/lou2 .",
+          "de": "Xinyi ist in Haus drei, im vierten Stock! Paul wohnt in Haus fünf, im zweiten Stock.",
+          "lit": "Xinyi ist in Gebäude drei, 5. Etage! Pauls Zuhause ist in Gebäude fünf, 3. Etage.",
+          "note": "Xinyi hat Haus und Stockwerk vertauscht. Auf Deutsch sieht man das kaum, weil 一楼 das Erdgeschoss ist: 五楼 ist der vierte Stock, 三楼 der zweite."
         },
         {
-          "id": "h2-st01-03",
-          "zh": "一个小朋友给她开了门。",
+          "id": "h2-st01-04",
+          "zh": "一个小朋友给欣怡开了门。",
           "words": [
             "一|yi1",
             "个|ge4",
             "小朋友|xiao3 peng2 you3",
             "给|gei3",
-            "她|ta1",
+            "欣怡|xin1 yi2",
             "开|kai1",
             "了|le5",
             "门|men2"
           ],
-          "spoken": "yi2/ge5/xiao3 peng2 you5/gei3/ta1/kai1/le5/men2 .",
-          "de": "Ein Kind macht ihr die Tür auf.",
-          "lit": "Ein Kind hat ihr die Tür geöffnet."
-        },
-        {
-          "id": "h2-st01-04",
-          "zh": "这个小朋友认识保罗：她是保罗女儿的同学。",
-          "words": [
-            "这个|zhe4 ge5",
-            "小朋友|xiao3 peng2 you3",
-            "认识|ren4 shi5",
-            "保罗|bao3 luo2",
-            "她|ta1",
-            "是|shi4",
-            "保罗|bao3 luo2",
-            "女儿|nv3 er2",
-            "的|de5",
-            "同学|tong2 xue2"
-          ],
-          "spoken": "zhe4 ge5/xiao3 peng2 you5/ren4 shi5/bao3 luo2 : ta1/shi4/bao3 luo2/nv3 er2/de5/tong2 xue2 .",
-          "de": "Das Kind kennt Paul: Es ist eine Mitschülerin von Pauls Tochter.",
-          "lit": "Dieses Kind kennt Paul: Sie ist eine Mitschülerin von Pauls Tochter."
+          "spoken": "yi2/ge5/xiao3 peng2 you5/gei3/xin1 yi2/kai1/le5/men2 .",
+          "de": "Ein Kind macht Xinyi die Tür auf.",
+          "lit": "Ein Kind hat Xinyi die Tür geöffnet."
         },
         {
           "id": "h2-st01-05",
-          "zh": "她和欣怡一起去了五号楼。",
+          "zh": "小朋友认识保罗的大狗，她和欣怡一起去了五号楼。",
           "words": [
+            "小朋友|xiao3 peng2 you3",
+            "认识|ren4 shi5",
+            "保罗|bao3 luo2",
+            "的|de5",
+            "大|da4",
+            "狗|gou3",
             "她|ta1",
             "和|he2",
             "欣怡|xin1 yi2",
@@ -96,26 +105,31 @@
             "号|hao4",
             "楼|lou2"
           ],
-          "spoken": "ta1/he2/xin1 yi2/yi4 qi3/qu4/le5/wu3/hao4/lou2 .",
-          "de": "Sie und Xinyi gehen zusammen zu Haus fünf.",
-          "lit": "Sie ist mit Xinyi zusammen zu Gebäude fünf gegangen."
+          "spoken": "xiao3 peng2 you5/ren4 shi5/bao3 luo2/de5/da4/gou3 , ta1/he2/xin1 yi2/yi4 qi3/qu4/le5/wu3/hao4/lou2 .",
+          "de": "Das Kind kennt Pauls großen Hund und geht mit Xinyi zu Haus fünf.",
+          "lit": "Das Kind kennt Pauls großen Hund, sie ist mit Xinyi zusammen zu Gebäude fünf gegangen."
         },
         {
           "id": "h2-st01-06",
-          "zh": "现在保罗家有三个小朋友了！",
+          "zh": "丽娜给她们开了门。欣怡很不好意思：她是北京人！",
           "words": [
-            "现在|xian4 zai4",
-            "保罗|bao3 luo2",
-            "家|jia1",
-            "有|you3",
-            "三|san1",
-            "个|ge4",
-            "小朋友|xiao3 peng2 you3",
-            "了|le5"
+            "丽娜|li4 na4",
+            "给|gei3",
+            "她们|ta1 men5",
+            "开|kai1",
+            "了|le5",
+            "门|men2",
+            "欣怡|xin1 yi2",
+            "很|hen3",
+            "不好意思|bu4 hao3 yi4 si5",
+            "她|ta1",
+            "是|shi4",
+            "北京|bei3 jing1",
+            "人|ren2"
           ],
-          "spoken": "xian4 zai4/bao3 luo2/jia1/you3/san1/ge5/xiao3 peng2 you5/le5 !",
-          "de": "Jetzt sind bei Paul drei Kinder!",
-          "lit": "Jetzt hat Pauls Zuhause drei Kinder!"
+          "spoken": "li4 na4/gei3/ta1 men5/kai1/le5/men2 . xin1 yi2/hen3/bu4 hao3 yi4 si5 : ta1/shi4/bei3 jing1/ren2 !",
+          "de": "Lena macht den beiden die Tür auf. Xinyi ist das sehr peinlich: Sie ist aus Peking!",
+          "lit": "Lena hat ihnen die Tür geöffnet. Xinyi ist sehr verlegen: Sie ist Pekingerin!"
         }
       ],
       "questions": [
@@ -126,20 +140,22 @@
             "in Haus drei, im vierten Stock",
             "in Haus fünf, im vierten Stock"
           ],
-          "answer": 0
+          "answer": 0,
+          "at": "h2-st01-03"
         },
         {
-          "q": "Wer ist das Kind?",
+          "q": "Woher weiß das Kind, wo Paul wohnt?",
           "options": [
-            "eine Mitschülerin von Pauls Tochter",
-            "Pauls Tochter",
-            "Xinyis Schwester"
+            "Es kennt Pauls großen Hund.",
+            "Es ist Pauls Tochter.",
+            "Lena hat es ihm gesagt."
           ],
-          "answer": 0
+          "answer": 0,
+          "at": "h2-st01-05"
         },
         {
           "type": "gap",
-          "line": "h2-st01-03",
+          "line": "h2-st01-04",
           "gap": 3,
           "wrong": [
             "在|zai4",
@@ -149,9 +165,9 @@
         {
           "type": "order",
           "lines": [
-            "h2-st01-03",
             "h2-st01-04",
-            "h2-st01-05"
+            "h2-st01-05",
+            "h2-st01-06"
           ]
         },
         {
@@ -159,55 +175,57 @@
           "words": [
             "楼|lou2",
             "门|men2",
-            "同学|tong2 xue2",
-            "女儿|nv3 er2"
+            "狗|gou3",
+            "不好意思|bu4 hao3 yi4 si5"
           ]
         },
         {
           "type": "zh",
           "q": {
             "id": "h2-st01-q1",
-            "zh": "谁给欣怡开了门？",
+            "zh": "丽娜到了，保罗在做什么？",
             "words": [
-              "谁|shei2",
-              "给|gei3",
-              "欣怡|xin1 yi2",
-              "开|kai1",
+              "丽娜|li4 na4",
+              "到|dao4",
               "了|le5",
-              "门|men2"
+              "保罗|bao3 luo2",
+              "在|zai4",
+              "做|zuo4",
+              "什么|shen2 me5"
             ],
-            "spoken": "shei2/gei3/xin1 yi2/kai1/le5/men2 ?",
-            "de": "Wer hat Xinyi die Tür geöffnet?"
+            "spoken": "li4 na4/dao4/le5 , bao3 luo2/zai4/zuo4/shen2 me5 ?",
+            "de": "Lena ist da. Was macht Paul?"
           },
           "options": [
             {
               "id": "h2-st01-q1a",
-              "zh": "一个小朋友",
+              "zh": "在做饭",
               "words": [
-                "一|yi1",
-                "个|ge4",
-                "小朋友|xiao3 peng2 you3"
+                "在|zai4",
+                "做饭|zuo4 fan4"
               ],
-              "spoken": "yi2/ge5/xiao3 peng2 you5",
-              "de": "ein Kind"
+              "spoken": "zai4/zuo4 fan4",
+              "de": "Er kocht."
             },
             {
               "id": "h2-st01-q1b",
-              "zh": "保罗",
+              "zh": "在睡觉",
               "words": [
-                "保罗|bao3 luo2"
+                "在|zai4",
+                "睡觉|shui4 jiao4"
               ],
-              "spoken": "bao3 luo2",
-              "de": "Paul"
+              "spoken": "zai4/shui4 jiao4",
+              "de": "Er schläft."
             },
             {
               "id": "h2-st01-q1c",
-              "zh": "丽娜",
+              "zh": "在开车",
               "words": [
-                "丽娜|li4 na4"
+                "在|zai4",
+                "开车|kai1 che1"
               ],
-              "spoken": "li4 na4",
-              "de": "Lena"
+              "spoken": "zai4/kai1 che1",
+              "de": "Er fährt Auto."
             }
           ],
           "answer": 0
@@ -215,7 +233,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -318,20 +336,24 @@
         },
         {
           "id": "h2-st02-06",
-          "zh": "丽娜不吃这个苹果：太贵了！",
+          "zh": "丽娜很高兴。她也买了一个，送给欣怡！",
           "words": [
             "丽娜|li4 na4",
-            "不|bu4",
-            "吃|chi1",
-            "这个|zhe4 ge5",
-            "苹果|ping2 guo3",
-            "太|tai4",
-            "贵|gui4",
-            "了|le5"
+            "很|hen3",
+            "高兴|gao1 xing4",
+            "她|ta1",
+            "也|ye3",
+            "买|mai3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "送|song4",
+            "给|gei3",
+            "欣怡|xin1 yi2"
           ],
-          "spoken": "li4 na4/bu4/chi1/zhe4 ge5/ping2 guo3 : tai4/gui4/le5 !",
-          "de": "Lena isst diesen Apfel nicht: Er ist zu teuer!",
-          "lit": "Lena isst diesen Apfel nicht: zu teuer!"
+          "spoken": "li4 na4/hen3/gao1 xing4 . ta1/ye2/mai3/le5/yi2/ge5 , song4/gei3/xin1 yi2 !",
+          "de": "Lena freut sich sehr. Sie kauft auch einen und schenkt ihn Xinyi!",
+          "lit": "Lena ist sehr froh. Sie hat auch einen gekauft und ihn Xinyi geschenkt!"
         }
       ],
       "questions": [
@@ -435,7 +457,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1173,34 +1195,40 @@
         },
         {
           "id": "h2-st06-05",
-          "zh": "丽娜不吃鱼了。",
+          "zh": "丽娜不吃鱼了。她问奶奶，明天能不能吃。",
           "words": [
             "丽娜|li4 na4",
             "不|bu4",
             "吃|chi1",
             "鱼|yu2",
-            "了|le5"
+            "了|le5",
+            "她|ta1",
+            "问|wen4",
+            "奶奶|nai3 nai5",
+            "明天|ming2 tian1",
+            "能|neng2",
+            "不|bu4",
+            "能|neng2",
+            "吃|chi1"
           ],
-          "spoken": "li4 na4/bu4/chi1/yu2/le5 .",
-          "de": "Lena isst keinen Fisch mehr."
+          "spoken": "li4 na4/bu4/chi1/yu2/le5 . ta1/wen4/nai3 nai5 , ming2 tian1/neng2/bu5/neng2/chi1 .",
+          "de": "Lena isst keinen Fisch mehr. Sie fragt Oma, ob sie ihn morgen essen darf.",
+          "lit": "Lena isst keinen Fisch mehr. Sie fragt Oma, ob sie morgen essen kann."
         },
         {
           "id": "h2-st06-06",
-          "zh": "她高高兴兴地吃了一块肉。",
+          "zh": "奶奶高兴地说，明天可以！",
           "words": [
-            "她|ta1",
-            "高高兴兴|gao1 gao1 xing4 xing4",
+            "奶奶|nai3 nai5",
+            "高兴|gao1 xing4",
             "地|de5",
-            "吃|chi1",
-            "了|le5",
-            "一|yi1",
-            "块|kuai4",
-            "肉|rou4"
+            "说|shuo1",
+            "明天|ming2 tian1",
+            "可以|ke3 yi3"
           ],
-          "spoken": "ta1/gao1 gao1 xing4 xing4/de5/chi1/le5/yi2/kuai4/rou4 .",
-          "de": "Sie isst fröhlich ein Stück Fleisch.",
-          "lit": "Sie hat fröhlich ein Stück Fleisch gegessen.",
-          "note": "块 zählt auch Stücke: 一块肉 ein Stück Fleisch."
+          "spoken": "nai3 nai5/gao1 xing4/de5/shuo1 , ming2 tian1/ke2 yi3 !",
+          "de": "Oma sagt fröhlich, morgen darf sie!",
+          "lit": "Oma sagt fröhlich: Morgen geht es!"
         }
       ],
       "questions": [
@@ -1244,8 +1272,8 @@
           "type": "pairs",
           "words": [
             "鱼|yu2",
-            "肉|rou4",
             "奶奶|nai3 nai5",
+            "明天|ming2 tian1",
             "高兴|gao1 xing4"
           ]
         },
@@ -1305,18 +1333,40 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
       "id": "h2-st07",
       "title": "Auf der Mauer",
-      "scene": "Lena zeigt ihrem Bruder die Große Mauer. Die Eltern bleiben unten.",
+      "scene": "Lena und ihr Bruder laufen auf der Großen Mauer. Die Eltern warten unten.",
       "speakers": {},
       "lines": [
         {
           "id": "h2-st07-01",
-          "zh": "丽娜和哥哥在长城上走，爸爸妈妈在下面等。",
+          "zh": "今天丽娜和家人去长城。爸爸妈妈有点儿累，在下面等。",
+          "words": [
+            "今天|jin1 tian1",
+            "丽娜|li4 na4",
+            "和|he2",
+            "家人|jia1 ren2",
+            "去|qu4",
+            "长城|chang2 cheng2",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "有点儿|you3 dian3 r5",
+            "累|lei4",
+            "在|zai4",
+            "下面|xia4 mian4",
+            "等|deng3"
+          ],
+          "spoken": "jin1 tian1/li4 na4/he2/jia1 ren2/qu4/chang2 cheng2 . ba4 ba5/ma1 ma5/you2 dian3 r5/lei4 , zai4/xia4 mian5/deng3 .",
+          "de": "Heute fährt Lena mit ihrer Familie zur Großen Mauer. Die Eltern sind etwas müde und warten unten.",
+          "lit": "Heute gehen Lena und ihre Familie zur Großen Mauer. Papa und Mama sind ein bisschen müde und warten unten."
+        },
+        {
+          "id": "h2-st07-02",
+          "zh": "丽娜和哥哥在长城上走了两个小时。",
           "words": [
             "丽娜|li4 na4",
             "和|he2",
@@ -1325,115 +1375,93 @@
             "长城|chang2 cheng2",
             "上|shang4",
             "走|zou3",
-            "爸爸|ba4 ba5",
-            "妈妈|ma1 ma5",
-            "在|zai4",
-            "下面|xia4 mian4",
-            "等|deng3"
-          ],
-          "spoken": "li4 na4/he2/ge1 ge5/zai4/chang2 cheng2/shang5/zou3 , ba4 ba5/ma1 ma5/zai4/xia4 mian5/deng3 .",
-          "de": "Lena und ihr Bruder laufen auf der Großen Mauer, die Eltern warten unten.",
-          "lit": "Lena und ihr großer Bruder gehen auf der Großen Mauer, Papa und Mama warten unten."
-        },
-        {
-          "id": "h2-st07-02",
-          "zh": "这是哥哥第一次来中国。",
-          "words": [
-            "这|zhe4",
-            "是|shi4",
-            "哥哥|ge1 ge5",
-            "第|di4",
-            "一|yi1",
-            "次|ci4",
-            "来|lai2",
-            "中国|zhong1 guo2"
-          ],
-          "spoken": "zhe4/shi4/ge1 ge5/di4/yi1/ci4/lai2/zhong1 guo2 .",
-          "de": "Ihr Bruder ist zum ersten Mal in China.",
-          "lit": "Das ist das erste Mal, dass der große Bruder nach China kommt."
-        },
-        {
-          "id": "h2-st07-03",
-          "zh": "哥哥说了很多丽娜小时候的事情。",
-          "words": [
-            "哥哥|ge1 ge5",
-            "说|shuo1",
-            "了|le5",
-            "很|hen3",
-            "多|duo1",
-            "丽娜|li4 na4",
-            "小时候|xiao3 shi2 hou5",
-            "的|de5",
-            "事情|shi4 qing5"
-          ],
-          "spoken": "ge1 ge5/shuo1/le5/hen3/duo1/li4 na4/xiao3 shi2 hou5/de5/shi4 qing5 .",
-          "de": "Ihr Bruder erzählt viel aus Lenas Kindheit.",
-          "lit": "Der große Bruder hat viele Dinge aus Lenas Kindheit erzählt."
-        },
-        {
-          "id": "h2-st07-04",
-          "zh": "丽娜小时候不喜欢吃鱼，也不喜欢吃菜。",
-          "words": [
-            "丽娜|li4 na4",
-            "小时候|xiao3 shi2 hou5",
-            "不|bu4",
-            "喜欢|xi3 huan5",
-            "吃|chi1",
-            "鱼|yu2",
-            "也|ye3",
-            "不|bu4",
-            "喜欢|xi3 huan5",
-            "吃|chi1",
-            "菜|cai4"
-          ],
-          "spoken": "li4 na4/xiao3 shi2 hou5/bu4/xi3 huan5/chi1/yu2 , ye3/bu4/xi3 huan5/chi1/cai4 .",
-          "de": "Als Kind mochte Lena keinen Fisch und kein Gemüse.",
-          "lit": "Als Lena klein war, aß sie nicht gern Fisch und auch nicht gern Gemüse."
-        },
-        {
-          "id": "h2-st07-05",
-          "zh": "她在中国吃过很多东西，鱼也吃过！",
-          "words": [
-            "她|ta1",
-            "在|zai4",
-            "中国|zhong1 guo2",
-            "吃|chi1",
-            "过|guo5",
-            "很|hen3",
-            "多|duo1",
-            "东西|dong1 xi5",
-            "鱼|yu2",
-            "也|ye3",
-            "吃|chi1",
-            "过|guo5"
-          ],
-          "spoken": "ta1/zai4/zhong1 guo2/chi1/guo5/hen3/duo1/dong1 xi5 , yu2/ye3/chi1/guo5 !",
-          "de": "In China hat sie schon vieles gegessen, auch Fisch!",
-          "lit": "In China hat sie viele Sachen gegessen, Fisch hat sie auch gegessen!"
-        },
-        {
-          "id": "h2-st07-06",
-          "zh": "他们说了两个小时，爸爸妈妈在下面等了两个小时！",
-          "words": [
-            "他们|ta1 men5",
-            "说|shuo1",
-            "了|le5",
-            "两|liang3",
-            "个|ge4",
-            "小时|xiao3 shi2",
-            "爸爸|ba4 ba5",
-            "妈妈|ma1 ma5",
-            "在|zai4",
-            "下面|xia4 mian4",
-            "等|deng3",
             "了|le5",
             "两|liang3",
             "个|ge4",
             "小时|xiao3 shi2"
           ],
-          "spoken": "ta1 men5/shuo1/le5/liang3/ge5/xiao3 shi2 , ba4 ba5/ma1 ma5/zai4/xia4 mian5/deng3/le5/liang3/ge5/xiao3 shi2 !",
-          "de": "Sie reden zwei Stunden lang, und die Eltern warten unten zwei Stunden lang!",
-          "lit": "Sie haben zwei Stunden geredet, Papa und Mama haben unten zwei Stunden gewartet!"
+          "spoken": "li4 na4/he2/ge1 ge5/zai4/chang2 cheng2/shang5/zou3/le5/liang3/ge5/xiao3 shi2 .",
+          "de": "Lena und ihr Bruder laufen zwei Stunden lang auf der Mauer.",
+          "lit": "Lena und ihr großer Bruder sind zwei Stunden auf der Großen Mauer gegangen."
+        },
+        {
+          "id": "h2-st07-03",
+          "zh": "他们一回来，就看见爸爸妈妈和一位中国爷爷坐在一起。",
+          "words": [
+            "他们|ta1 men5",
+            "一|yi1",
+            "回来|hui2 lai2",
+            "就|jiu4",
+            "看见|kan4 jian4",
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "和|he2",
+            "一|yi1",
+            "位|wei4",
+            "中国|zhong1 guo2",
+            "爷爷|ye2 ye5",
+            "坐|zuo4",
+            "在|zai4",
+            "一起|yi4 qi3"
+          ],
+          "spoken": "ta1 men5/yi4/hui2 lai5 , jiu4/kan4 jian4/ba4 ba5/ma1 ma5/he2/yi2/wei4/zhong1 guo2/ye2 ye5/zuo4/zai4/yi4 qi3 .",
+          "de": "Kaum sind sie zurück, sehen sie die Eltern mit einem chinesischen Opa zusammensitzen.",
+          "lit": "Sobald sie zurückkommen, sehen sie Papa und Mama mit einem chinesischen Opa zusammen sitzen.",
+          "note": "爷爷 ist nicht nur der eigene Opa: So nennt man freundlich auch einen fremden älteren Mann."
+        },
+        {
+          "id": "h2-st07-04",
+          "zh": "爸爸妈妈说德语，爷爷说汉语，他们说得很高兴！",
+          "words": [
+            "爸爸|ba4 ba5",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "德语|de2 yu3",
+            "爷爷|ye2 ye5",
+            "说|shuo1",
+            "汉语|han4 yu3",
+            "他们|ta1 men5",
+            "说|shuo1",
+            "得|de5",
+            "很|hen3",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "ba4 ba5/ma1 ma5/shuo1/de2 yu3 , ye2 ye5/shuo1/han4 yu3 , ta1 men5/shuo1/de5/hen3/gao1 xing4 !",
+          "de": "Die Eltern sprechen Deutsch, der Opa Chinesisch, und sie reden ganz fröhlich!",
+          "lit": "Papa und Mama sprechen Deutsch, der Opa spricht Chinesisch, sie reden sehr fröhlich!"
+        },
+        {
+          "id": "h2-st07-05",
+          "zh": "爷爷还请他们喝茶。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "还|hai2",
+            "请|qing3",
+            "他们|ta1 men5",
+            "喝|he1",
+            "茶|cha2"
+          ],
+          "spoken": "ye2 ye5/hai2/qing3/ta1 men5/he1/cha2 .",
+          "de": "Der Opa lädt sie auch noch zum Tee ein.",
+          "lit": "Der Opa lädt sie außerdem zum Teetrinken ein."
+        },
+        {
+          "id": "h2-st07-06",
+          "zh": "爸爸说，现在他也有中国朋友了！",
+          "words": [
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "现在|xian4 zai4",
+            "他|ta1",
+            "也|ye3",
+            "有|you3",
+            "中国|zhong1 guo2",
+            "朋友|peng2 you5",
+            "了|le5"
+          ],
+          "spoken": "ba4 ba5/shuo1 , xian4 zai4/ta1/ye2/you3/zhong1 guo2/peng2 you5/le5 !",
+          "de": "Lenas Vater sagt, jetzt hat er auch einen chinesischen Freund!",
+          "lit": "Papa sagt, jetzt hat er auch chinesische Freunde!"
         }
       ],
       "questions": [
@@ -1444,76 +1472,70 @@
             "oben auf der Mauer",
             "im Hotel"
           ],
-          "answer": 0
+          "answer": 0,
+          "at": "h2-st07-01"
         },
         {
-          "q": "Was mochte Lena als Kind nicht?",
+          "q": "Was sagt Lenas Vater am Ende?",
           "options": [
-            "Fisch und Gemüse",
-            "Baozi",
-            "Nudeln"
+            "Jetzt hat er auch einen chinesischen Freund.",
+            "Der Opa spricht gut Deutsch.",
+            "Der Tee schmeckt ihm nicht."
           ],
-          "answer": 0
+          "answer": 0,
+          "at": "h2-st07-06"
         },
         {
           "type": "gap",
           "line": "h2-st07-02",
-          "gap": 5,
+          "gap": 7,
           "wrong": [
-            "过|guo5",
+            "得|de5",
             "着|zhe5"
           ]
         },
         {
           "type": "gap",
           "line": "h2-st07-03",
-          "gap": 6,
+          "gap": 9,
           "wrong": [
-            "时候|shi2 hou5",
-            "小时|xiao3 shi2"
+            "间|jian1",
+            "条|tiao2"
           ]
         },
         {
           "type": "pairs",
           "words": [
             "长城|chang2 cheng2",
-            "鱼|yu2",
             "下面|xia4 mian4",
-            "哥哥|ge1 ge5"
+            "爷爷|ye2 ye5",
+            "茶|cha2"
           ]
         },
         {
           "type": "zh",
           "q": {
             "id": "h2-st07-q1",
-            "zh": "丽娜和哥哥说了多长时间？",
+            "zh": "丽娜和哥哥在长城上走了多长时间？",
             "words": [
               "丽娜|li4 na4",
               "和|he2",
               "哥哥|ge1 ge5",
-              "说|shuo1",
+              "在|zai4",
+              "长城|chang2 cheng2",
+              "上|shang4",
+              "走|zou3",
               "了|le5",
               "多|duo1",
               "长|chang2",
               "时间|shi2 jian1"
             ],
-            "spoken": "li4 na4/he2/ge1 ge5/shuo1/le5/duo1/chang2/shi2 jian1 ?",
-            "de": "Wie lange haben Lena und ihr Bruder geredet?"
+            "spoken": "li4 na4/he2/ge1 ge5/zai4/chang2 cheng2/shang5/zou3/le5/duo1/chang2/shi2 jian1 ?",
+            "de": "Wie lange sind Lena und ihr Bruder auf der Mauer gelaufen?"
           },
           "options": [
             {
               "id": "h2-st07-q1a",
-              "zh": "一个小时",
-              "words": [
-                "一|yi1",
-                "个|ge4",
-                "小时|xiao3 shi2"
-              ],
-              "spoken": "yi2/ge5/xiao3 shi2",
-              "de": "eine Stunde"
-            },
-            {
-              "id": "h2-st07-q1b",
               "zh": "两个小时",
               "words": [
                 "两|liang3",
@@ -1522,6 +1544,17 @@
               ],
               "spoken": "liang3/ge5/xiao3 shi2",
               "de": "zwei Stunden"
+            },
+            {
+              "id": "h2-st07-q1b",
+              "zh": "一个小时",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "yi2/ge5/xiao3 shi2",
+              "de": "eine Stunde"
             },
             {
               "id": "h2-st07-q1c",
@@ -1535,12 +1568,12 @@
               "de": "eine halbe Stunde"
             }
           ],
-          "answer": 1
+          "answer": 0
         }
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     },
     {
@@ -1615,25 +1648,31 @@
         },
         {
           "id": "h2-st08-04",
-          "zh": "面条儿太长了，丽娜站起来吃。",
+          "zh": "丽娜慢慢地吃，大家都看着她。",
           "words": [
-            "面条儿|mian4 tiao2 r5",
-            "太|tai4",
-            "长|chang2",
-            "了|le5",
             "丽娜|li4 na4",
-            "站|zhan4",
-            "起来|qi3 lai2",
-            "吃|chi1"
+            "慢慢|man4 man4",
+            "地|de5",
+            "吃|chi1",
+            "大家|da4 jia1",
+            "都|dou1",
+            "看|kan4",
+            "着|zhe5",
+            "她|ta1"
           ],
-          "spoken": "mian4 tiao2 r5/tai4/chang2/le5 , li4 na4/zhan4/qi3 lai5/chi1 .",
-          "de": "Die Nudel ist zu lang. Lena steht auf und isst."
+          "spoken": "li4 na4/man4 man4/de5/chi1 , da4 jia1/dou1/kan4/zhe5/ta1 .",
+          "de": "Lena isst langsam, und alle schauen ihr zu.",
+          "lit": "Lena isst langsam, alle sehen sie an."
         },
         {
           "id": "h2-st08-05",
-          "zh": "她吃完了！大家都笑了。",
+          "zh": "她吃了十分钟。吃完了！大家都笑了。",
           "words": [
             "她|ta1",
+            "吃|chi1",
+            "了|le5",
+            "十|shi2",
+            "分钟|fen1 zhong1",
             "吃|chi1",
             "完|wan2",
             "了|le5",
@@ -1642,9 +1681,9 @@
             "笑|xiao4",
             "了|le5"
           ],
-          "spoken": "ta1/chi1/wan2/le5 ! da4 jia1/dou1/xiao4/le5 .",
-          "de": "Sie hat aufgegessen! Alle lachen.",
-          "lit": "Sie hat aufgegessen! Alle haben gelacht."
+          "spoken": "ta1/chi1/le5/shi2/fen1 zhong1 . chi1/wan2/le5 ! da4 jia1/dou1/xiao4/le5 .",
+          "de": "Sie isst zehn Minuten lang. Aufgegessen! Alle lachen.",
+          "lit": "Sie hat zehn Minuten gegessen. Aufgegessen! Alle haben gelacht."
         },
         {
           "id": "h2-st08-06",
@@ -1679,21 +1718,22 @@
           "answer": 0
         },
         {
-          "q": "Warum steht Lena beim Essen auf?",
+          "q": "Wie lange braucht Lena für die Nudel?",
           "options": [
-            "Die Nudel ist sehr lang.",
-            "Alle singen.",
-            "Paul kommt herein."
+            "zehn Minuten",
+            "zwei Minuten",
+            "eine Stunde"
           ],
-          "answer": 0
+          "answer": 0,
+          "at": "h2-st08-05"
         },
         {
           "type": "gap",
           "line": "h2-st08-04",
-          "gap": 6,
+          "gap": 2,
           "wrong": [
             "得|de5",
-            "的|de5"
+            "着|zhe5"
           ]
         },
         {
@@ -1771,7 +1811,7 @@
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-12-08"
+        "date": "2026-12-10"
       }
     }
   ]
