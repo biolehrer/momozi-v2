@@ -225,9 +225,9 @@ export async function loadCourse(lists: readonly WordListInfo[]) {
   const path = buildPath(lessonFiles)
   // Verweise auf Lektionen in den Grammatiktexten ({lektion:…}) als Nummern, wie sie im Pfad stehen
   for (const [id, g] of grammar) grammar.set(id, withLessonRefs(g, path))
-  const fromFiles = buildNodes(lessonFiles, path).filter((n) => n.kind === 'training' || texts.has(n.id))
-  // dazu die Zeichen-Knoten hinter den Trainings (Zeichen schreiben, views/zeichen/Practice.svelte); ist „Zeichen
-  // schreiben im Lernpfad“ aus (Optionen), läuft der Pfad ohne sie. Beide Fassungen stehen fest, der Schalter wählt
+  const fromFiles = buildNodes(lessonFiles, path).filter((n) => n.kind === 'training' || n.kind === 'zeichen' || texts.has(n.id))
+  // dazu die Zeichen-Knoten hinter den Trainings oder an ihren festen Stellen (Zeichen schreiben,
+  // views/zeichen/Practice.svelte); ist „Zeichen schreiben im Lernpfad“ aus (Optionen), läuft der Pfad ohne sie. Beide Fassungen stehen fest, der Schalter wählt
   // vorn in HSK 1 der freiwillige Knoten „Aussprache“, wenn seine Erklärkarte geprüft ist
   const withStart = aussprache ? withAussprache(path, fromFiles) : fromFiles
   const nodes = zeichenNodes(path, withStart)

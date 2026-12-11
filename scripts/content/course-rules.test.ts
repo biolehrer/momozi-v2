@@ -2,7 +2,7 @@
 // korrekte Inhalte durchlassen.
 import { describe, expect, it } from 'vitest'
 import type { Word } from '../../src/lib/types.ts'
-import { checkCourse, checkSpoken, isPermutationOf, type CourseInput } from './course-rules.ts'
+import { checkCourse, checkSpoken, isPermutationOf, zeichenSpotProblems, type CourseInput } from './course-rules.ts'
 import { buildReadings } from './rules.ts'
 
 const W = (s: string, n: string, m: string, extra: Partial<Word> = {}): Word => ({ s, n, m, ...extra })
@@ -1465,5 +1465,24 @@ describe('Abschlusstest', () => {
     const c = course()
     lesson(c, 2).review = []
     expectProblem(c, 'wiederholung: review nennt keine Sätze')
+  })
+})
+
+describe('feste Zeichen-Knoten einer Einheit (zeichen)', () => {
+  const entries = [{ id: 'a1', kind: 'neu' }, { id: 'p1', kind: 'podcast' }, { id: 'a2', kind: 'neu' }, { id: 'w1', kind: 'wiederholung' }]
+  const check = (spots: unknown, ids = new Set<string>()) => zeichenSpotProblems(spots, entries, ids)
+
+  it('ohne Feld nichts, gültige Stellen ohne Befund', () => {
+    expect(check(undefined)).toEqual([])
+    expect(check([{ id: 'z-eins', after: 'a1' }, { id: 'z-zwei', after: 'a2' }])).toEqual([])
+  })
+
+  it('meldet unbekannte Einträge, Stellen hinter dem Test, doppelte ids und falsche Reihenfolge', () => {
+    expect(check([{ id: 'z-eins', after: 'x9' }])).toEqual(['zeichen[0]: after „x9“ ist kein Eintrag dieser Einheit'])
+    expect(check([{ id: 'z-eins', after: 'w1' }])).toEqual(['zeichen[0]: steht hinter dem Test der Einheit'])
+    expect(check([{ id: 'a1', after: 'p1' }], new Set(['a1']))).toEqual(['zeichen[0]: id „a1“ doppelt'])
+    expect(check([{ id: 'z-eins', after: 'a2' }, { id: 'z-zwei', after: 'a1' }])).toEqual(['zeichen[1]: nicht in Pfad-Reihenfolge'])
+    expect(check([{ id: 'z-eins', after: 'a1' }, { id: 'z-zwei', after: 'a1' }])).toEqual(['zeichen[1]: hinter „a1“ steht schon ein Zeichen-Knoten'])
+    expect(check([])).toEqual(['zeichen: erwartet eine Liste [{ id, after }]'])
   })
 })

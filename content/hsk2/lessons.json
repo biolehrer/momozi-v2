@@ -396,16 +396,6 @@
           }
         },
         {
-          "id": "h2-tr01",
-          "title": "Training",
-          "goal": "Du übst gemischt, was du in „Links und rechts“ und „Wie weit ist es?“ gelernt hast.",
-          "kind": "training",
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-08"
-          }
-        },
-        {
           "id": "h2-pc01",
           "title": "Fünf Minuten zu Fuß",
           "goal": "Du hörst, wie weit Haoran es zur Arbeit und zu guten Baozi hat, und löst sieben Aufgaben dazu.",
@@ -599,6 +589,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr01",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Links und rechts“, „Wie weit ist es?“ und „Mit dem Bus“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-11"
           }
         },
         {
@@ -891,6 +891,16 @@
             "by": "Claude",
             "date": "2026-12-08"
           }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h2-tr01-zeichen",
+          "after": "h2-l04"
+        },
+        {
+          "id": "h2-u01-zeichen",
+          "after": "h2-st01"
         }
       ]
     },
@@ -1307,16 +1317,6 @@
               ]
             }
           ],
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-08"
-          }
-        },
-        {
-          "id": "h2-tr02",
-          "title": "Training",
-          "goal": "Du übst gemischt, was du in „Rot oder schwarz?“ und „Im Netz ist es billiger“ gelernt hast.",
-          "kind": "training",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
@@ -1895,6 +1895,16 @@
             "date": "2026-12-08"
           }
         }
+      ],
+      "zeichen": [
+        {
+          "id": "h2-tr02-zeichen",
+          "after": "h2-cv02"
+        },
+        {
+          "id": "h2-u02-zeichen",
+          "after": "h2-st02"
+        }
       ]
     },
     {
@@ -2101,6 +2111,16 @@
           }
         },
         {
+          "id": "h2-tr03",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Was ist dein Hobby?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-11"
+          }
+        },
+        {
           "id": "h2-l10",
           "title": "Jeden Morgen laufen",
           "goal": "Du kannst sagen, wie oft du etwas machst und mit wem.",
@@ -2286,16 +2306,6 @@
               ]
             }
           ],
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-08"
-          }
-        },
-        {
-          "id": "h2-tr03",
-          "title": "Training",
-          "goal": "Du übst gemischt, was du in „Was ist dein Hobby?“ und „Jeden Morgen laufen“ gelernt hast.",
-          "kind": "training",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
@@ -2504,6 +2514,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr03b",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Jeden Morgen laufen“ und „Schneller als ich“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-11"
           }
         },
         {
@@ -2804,6 +2824,16 @@
             "date": "2026-12-08"
           }
         }
+      ],
+      "zeichen": [
+        {
+          "id": "h2-tr03-zeichen",
+          "after": "h2-l11"
+        },
+        {
+          "id": "h2-u03-zeichen",
+          "after": "h2-st03"
+        }
       ]
     },
     {
@@ -3012,6 +3042,16 @@
           }
         },
         {
+          "id": "h2-tr04",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Mir tut alles weh“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-11"
+          }
+        },
+        {
           "id": "h2-l14",
           "title": "Zu viel Arbeit",
           "goal": "Du kannst Gründe nennen und sagen, was trotzdem gilt.",
@@ -3159,16 +3199,6 @@
               ]
             }
           ],
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-08"
-          }
-        },
-        {
-          "id": "h2-tr04",
-          "title": "Training",
-          "goal": "Du übst gemischt, was du in „Mir tut alles weh“ und „Zu viel Arbeit“ gelernt hast.",
-          "kind": "training",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
@@ -3373,6 +3403,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
+          }
+        },
+        {
+          "id": "h2-tr04b",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Zu viel Arbeit“ und „In der Apotheke“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-11"
           }
         },
         {
@@ -3701,6 +3741,20 @@
             "by": "Claude",
             "date": "2026-12-08"
           }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h2-tr04-zeichen",
+          "after": "h2-l14"
+        },
+        {
+          "id": "h2-tr04b-zeichen",
+          "after": "h2-l16"
+        },
+        {
+          "id": "h2-u04-zeichen",
+          "after": "h2-st04"
         }
       ]
     },
@@ -4108,16 +4162,6 @@
           }
         },
         {
-          "id": "h2-tr05",
-          "title": "Training",
-          "goal": "Du übst gemischt, was du in „Bald ist Prüfung“ und „Schon wieder vergessen“ gelernt hast.",
-          "kind": "training",
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-08"
-          }
-        },
-        {
           "id": "h2-pc05",
           "title": "Die Nacht vor der Prüfung",
           "goal": "Du hörst, wie Xinyi und Haoran für Prüfungen lernen, und löst sieben Aufgaben dazu.",
@@ -4342,6 +4386,16 @@
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-10"
+          }
+        },
+        {
+          "id": "h2-tr05",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Bald ist Prüfung“, „Schon wieder vergessen“ und „Fertig!“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-11"
           }
         },
         {
@@ -4599,6 +4653,16 @@
             "by": "Claude",
             "date": "2026-12-08"
           }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h2-tr05-zeichen",
+          "after": "h2-l18"
+        },
+        {
+          "id": "h2-u05-zeichen",
+          "after": "h2-st05"
         }
       ]
     },
@@ -4968,16 +5032,6 @@
               ]
             }
           ],
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-08"
-          }
-        },
-        {
-          "id": "h2-tr06",
-          "title": "Training",
-          "goal": "Du übst gemischt, was du in „Neujahr bei Oma und Opa“ und „Wer ist wer?“ gelernt hast.",
-          "kind": "training",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
@@ -5477,6 +5531,16 @@
             "by": "Claude",
             "date": "2026-12-08"
           }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h2-tr06-zeichen",
+          "after": "h2-pc06"
+        },
+        {
+          "id": "h2-u06-zeichen",
+          "after": "h2-st06"
         }
       ]
     },
@@ -6126,6 +6190,16 @@
           }
         },
         {
+          "id": "h2-st07",
+          "title": "Auf der Mauer",
+          "goal": "Du liest eine kurze Geschichte und löst sechs Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-10"
+          }
+        },
+        {
           "id": "h2-l27a",
           "title": "Der letzte Abend",
           "goal": "Du erzählst, was du erlebt hast, und sagst, wann, wie und mit wem etwas geschah.",
@@ -6337,16 +6411,6 @@
           }
         },
         {
-          "id": "h2-st07",
-          "title": "Auf der Mauer",
-          "goal": "Du liest eine kurze Geschichte und löst sechs Aufgaben dazu.",
-          "kind": "geschichte",
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-10"
-          }
-        },
-        {
           "id": "h2-t07",
           "title": "Test: Besuch aus Hamburg",
           "goal": "Du zeigst, dass du erzählen kannst, wann und wie etwas geschah, was du schon erlebt hast und wie lange es dauerte.",
@@ -6435,6 +6499,16 @@
             "by": "Claude",
             "date": "2026-12-08"
           }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h2-tr07-zeichen",
+          "after": "h2-cv07"
+        },
+        {
+          "id": "h2-u07-zeichen",
+          "after": "h2-pc07"
         }
       ]
     },
@@ -6617,16 +6691,6 @@
               ]
             }
           ],
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-08"
-          }
-        },
-        {
-          "id": "h2-tr08",
-          "title": "Training",
-          "goal": "Du übst gemischt, was du in „Eine Überraschung“ gelernt hast.",
-          "kind": "training",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-08"
@@ -6996,6 +7060,26 @@
           }
         },
         {
+          "id": "h2-st08",
+          "title": "Lange Nudeln",
+          "goal": "Du liest eine kurze Geschichte und löst sechs Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-10"
+          }
+        },
+        {
+          "id": "h2-pc08",
+          "title": "Nach dem Fest",
+          "goal": "Du hörst, wie Lenas Geburtstag war, und löst sieben Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-08"
+          }
+        },
+        {
           "id": "h2-l30a",
           "title": "Lena erzählt",
           "goal": "Du erzählst von einem Fest: wann, wo und mit wem, wer hereinkam und was trotzdem schön war.",
@@ -7161,26 +7245,6 @@
           }
         },
         {
-          "id": "h2-pc08",
-          "title": "Nach dem Fest",
-          "goal": "Du hörst, wie Lenas Geburtstag war, und löst sieben Aufgaben dazu.",
-          "kind": "podcast",
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-08"
-          }
-        },
-        {
-          "id": "h2-st08",
-          "title": "Lange Nudeln",
-          "goal": "Du liest eine kurze Geschichte und löst sechs Aufgaben dazu.",
-          "kind": "geschichte",
-          "reviewed": {
-            "by": "Claude",
-            "date": "2026-12-10"
-          }
-        },
-        {
           "id": "h2-t08",
           "title": "Test: Frühling und Geburtstag",
           "goal": "Du zeigst, dass du gratulieren, Bewegungen beschreiben, Dinge genauer bezeichnen und Gegensätze ausdrücken kannst.",
@@ -7282,6 +7346,16 @@
             "by": "Claude",
             "date": "2026-12-08"
           }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h2-tr08-zeichen",
+          "after": "h2-cv08"
+        },
+        {
+          "id": "h2-u08-zeichen",
+          "after": "h2-l30a"
         }
       ]
     }
