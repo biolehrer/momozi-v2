@@ -13,6 +13,7 @@ import {
   pathMode,
   rollFrame,
   rollLayout,
+  MAX_SPREAD,
   rollRng,
   shelfShare,
   stationDots,
@@ -46,6 +47,22 @@ describe('rollLayout', () => {
     const b = rollLayout(8, 320, 2).pts.map((p) => p.y)
     expect(a).not.toEqual(b)
     expect(new Set(a).size).toBeGreaterThan(2)
+  })
+
+  it('zieht kurze Rollen bis an den Rand der Fläche, aber höchstens MAX_SPREAD-fach', () => {
+    const fill = 1750
+    const l = rollLayout(11, 320, 1, fill)
+    expect(Math.abs(l.width - fill)).toBeLessThanOrEqual(1)
+    const gaps = l.pts.slice(1).map((p, i) => p.x - l.pts[i].x)
+    expect(Math.max(...gaps) - Math.min(...gaps)).toBeLessThanOrEqual(1)
+    expect(l.seal.x).toBe(l.pts[10].x + SEAL_AFTER)
+    // sehr breites Fenster: Abstand gedeckelt, die Rolle endet vor dem Rand
+    const wide = rollLayout(5, 320, 1, 4000)
+    expect(wide.pts[1].x - wide.pts[0].x).toBe(Math.round(ROLL_GAP * MAX_SPREAD))
+    expect(wide.width).toBeLessThan(4000)
+    // lange Rollen und schmale Flächen bleiben wie ohne `fill`
+    expect(rollLayout(16, 320, 1, 1750)).toEqual(rollLayout(16, 320, 1))
+    expect(rollLayout(11, 320, 1, 390)).toEqual(rollLayout(11, 320, 1))
   })
 
   it('kommt auch ohne Stationen aus', () => {

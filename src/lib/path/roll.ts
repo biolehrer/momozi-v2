@@ -17,6 +17,12 @@ export const ROLL_START = 104
 /** Siegel: so weit hinter der letzten Station; dahinter noch so viel Papier bis zum Ende */
 export const SEAL_AFTER = 124
 export const ROLL_TAIL = 112
+/**
+ * Kurze Rollen dürfen ihre Stationen bis zu so viel weiter auseinanderziehen, damit das Papier auf breiten Bildschirmen
+ * (iPad quer, PC) bis an den Rand reicht, statt mitten in der Fläche zu enden. Mehr wirkt leer; auf sehr breiten
+ * Fenstern endet eine kurze Rolle deshalb weiter vor dem Rand.
+ */
+export const MAX_SPREAD = 1.6
 /** Platz über einer Station (Momo sitzt darauf) und darunter (zweizeilige Beschriftung) */
 export const ROOM_ABOVE = 64
 export const ROOM_BELOW = 62
@@ -34,14 +40,18 @@ export interface RollLayout {
 
 /**
  * Lage der Stationen einer Rolle mit `count` Stationen auf Papier der Höhe `height`: in gleichem Abstand nach rechts,
- * dabei sanft auf und ab (je Einheit etwas anders), immer mit Platz für Momo darüber und die Beschriftung darunter
+ * dabei sanft auf und ab (je Einheit etwas anders), immer mit Platz für Momo darüber und die Beschriftung darunter.
+ * `fill`: Breite, die das Papier mindestens füllen soll (sichtbare Fläche); dafür wächst der Abstand der Stationen bis
+ * höchstens MAX_SPREAD-fach.
  */
-export function rollLayout(count: number, height: number, unit: number): RollLayout {
+export function rollLayout(count: number, height: number, unit: number, fill = 0): RollLayout {
   const lo = Math.min(ROOM_ABOVE, height / 2)
   const hi = Math.max(lo, height - ROOM_BELOW)
   const clamp = (y: number) => Math.round(Math.min(hi, Math.max(lo, y)))
+  const span = ROLL_START + SEAL_AFTER + ROLL_TAIL
+  const gap = count > 1 ? Math.min(ROLL_GAP * MAX_SPREAD, Math.max(ROLL_GAP, (fill - span) / (count - 1))) : ROLL_GAP
   const pts = Array.from({ length: count }, (_, i) => ({
-    x: ROLL_START + i * ROLL_GAP,
+    x: Math.round(ROLL_START + i * gap),
     y: clamp(height * (0.55 + 0.1 * Math.sin(i * 1.3 + unit * 0.9))),
   }))
   const lastX = count ? pts[count - 1].x : ROLL_START - SEAL_AFTER

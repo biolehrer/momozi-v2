@@ -288,7 +288,9 @@
   let paper = $state<HTMLElement>()
   let card = $state<HTMLElement>()
   let paperH = $state(0)
-  const layout = $derived(view && paperH > 40 ? rollLayout(view.steps.length, paperH, view.number) : null)
+  /** sichtbare Breite für das Papier: kurze Rollen reichen auf breiten Bildschirmen bis an den Rand (lib/path/roll.ts) */
+  let paperFill = $state(0)
+  const layout = $derived(view && paperH > 40 ? rollLayout(view.steps.length, paperH, view.number, paperFill) : null)
   const scenery = $derived(view && layout ? rollLandscape(view.number, layout, view.level) : null)
   const way = $derived(layout ? wayPoints(layout) : [])
   const isSealed = $derived(!!view && sealed.has(view.id))
@@ -610,6 +612,7 @@
     }
     const resize = new ResizeObserver(() => {
       paperH = el.clientHeight - 2 * PAD - 2 * EDGE
+      paperFill = el.clientWidth - 2 * OFF
       placeNotch()
     })
     resize.observe(el)
