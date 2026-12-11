@@ -128,7 +128,7 @@
     {
       "id": "h1-st02",
       "title": "Zwei große Schwestern",
-      "scene": "Xinyis Familie: ein kleiner Bruder, eine große Schule und eine zweite große Schwester.",
+      "scene": "Xinyis Familie: ein kleiner Bruder und eine zweite große Schwester.",
       "speakers": {},
       "lines": [
         {
@@ -169,24 +169,6 @@
         },
         {
           "id": "h1-st02-03",
-          "zh": "他的学校很大，有八百个学生。",
-          "words": [
-            "他|ta1",
-            "的|de5",
-            "学校|xue2 xiao4",
-            "很|hen3",
-            "大|da4",
-            "有|you3",
-            "八|ba1",
-            "百|bai3",
-            "个|ge4",
-            "学生|xue2 sheng1"
-          ],
-          "spoken": "ta1/de5/xue2 xiao4/hen3/da4 , you3/ba1/bai3/ge5/xue2 sheng1 .",
-          "de": "Seine Schule ist groß, sie hat achthundert Schüler."
-        },
-        {
-          "id": "h1-st02-04",
           "zh": "弟弟有两个姐姐：欣怡和德国姐姐丽娜！",
           "words": [
             "弟弟|di4 di5",
@@ -204,6 +186,24 @@
           "de": "Ihr kleiner Bruder hat zwei große Schwestern: Xinyi und seine deutsche große Schwester Lena!",
           "lit": "Der kleine Bruder hat zwei große Schwestern: Xinyi und die deutsche große Schwester Lena!",
           "note": "Kinder sprechen junge Frauen oft mit 姐姐 „große Schwester“ an."
+        },
+        {
+          "id": "h1-st02-04",
+          "zh": "他的同学都没有德国姐姐，他有！",
+          "words": [
+            "他|ta1",
+            "的|de5",
+            "同学|tong2 xue2",
+            "都|dou1",
+            "没有|mei2 you3",
+            "德国|de2 guo2",
+            "姐姐|jie3 jie5",
+            "他|ta1",
+            "有|you3"
+          ],
+          "spoken": "ta1/de5/tong2 xue2/dou1/mei2 you3/de2 guo2/jie3 jie5 , ta1/you3 !",
+          "de": "Keiner seiner Mitschüler hat eine deutsche große Schwester. Er hat eine!",
+          "lit": "Seine Mitschüler haben alle keine deutsche große Schwester, er hat!"
         }
       ],
       "questions": [
@@ -217,17 +217,17 @@
           "answer": 0
         },
         {
-          "q": "Wie viele Schüler hat die Schule von Xinyis Bruder?",
+          "q": "Was hat Xinyis kleiner Bruder, was seine Mitschüler nicht haben?",
           "options": [
-            "800",
-            "80",
-            "8"
+            "eine deutsche große Schwester",
+            "einen großen Bruder",
+            "einen Hund"
           ],
           "answer": 0
         },
         {
           "type": "gap",
-          "line": "h1-st02-04",
+          "line": "h1-st02-03",
           "gap": 2,
           "wrong": [
             "二|er4",
@@ -238,8 +238,8 @@
           "type": "order",
           "lines": [
             "h1-st02-01",
-            "h1-st02-02",
-            "h1-st02-03"
+            "h1-st02-03",
+            "h1-st02-04"
           ]
         },
         {
@@ -247,14 +247,14 @@
           "words": [
             "弟弟|di4 di5",
             "姐姐|jie3 jie5",
-            "学校|xue2 xiao4",
+            "同学|tong2 xue2",
             "小学生|xiao3 xue2 sheng1"
           ]
         }
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-29"
+        "date": "2026-12-11"
       }
     },
     {
@@ -662,142 +662,141 @@
     },
     {
       "id": "h1-st06",
-      "title": "Hund, Katze, Bruder",
-      "scene": "Wer hat welches Tier? Ein Blick auf Lena und ihre Freunde.",
+      "title": "Besetzt!",
+      "scene": "Haoran will abends zu Hause arbeiten, doch auf seinem Computer liegt schon jemand.",
       "speakers": {},
       "lines": [
         {
           "id": "h1-st06-01",
-          "zh": "丽娜家有一只狗，它很小。",
+          "zh": "浩然有一只猫，他很喜欢它。",
           "words": [
-            "丽娜|li4 na4",
-            "家|jia1",
+            "浩然|hao4 ran2",
             "有|you3",
             "一|yi1",
             "只|zhi1",
-            "狗|gou3",
-            "它|ta1",
+            "猫|mao1",
+            "他|ta1",
             "很|hen3",
-            "小|xiao3"
+            "喜欢|xi3 huan5",
+            "它|ta1"
           ],
-          "spoken": "li4 na4/jia1/you3/yi4/zhi1/gou3 , ta1/hen2/xiao3 .",
-          "de": "Lenas Familie hat einen Hund, er ist klein."
+          "spoken": "hao4 ran2/you3/yi4/zhi1/mao1 , ta1/hen2/xi3 huan5/ta1 .",
+          "de": "Haoran hat eine Katze, und er hat sie sehr gern.",
+          "lit": "Haoran hat eine Katze, er mag sie sehr."
         },
         {
           "id": "h1-st06-02",
-          "zh": "保罗也有一只狗，它非常大。",
+          "zh": "晚上，浩然想在家工作。",
           "words": [
-            "保罗|bao3 luo2",
-            "也|ye3",
-            "有|you3",
-            "一|yi1",
-            "只|zhi1",
-            "狗|gou3",
-            "它|ta1",
-            "非常|fei1 chang2",
-            "大|da4"
+            "晚上|wan3 shang5",
+            "浩然|hao4 ran2",
+            "想|xiang3",
+            "在|zai4",
+            "家|jia1",
+            "工作|gong1 zuo4"
           ],
-          "spoken": "bao3 luo2/ye2/you3/yi4/zhi1/gou3 , ta1/fei1 chang2/da4 .",
-          "de": "Paul hat auch einen Hund, der ist riesig.",
-          "lit": "Paul hat auch einen Hund, er ist außerordentlich groß."
+          "spoken": "wan3 shang5 , hao4 ran2/xiang3/zai4/jia1/gong1 zuo4 .",
+          "de": "Am Abend will Haoran zu Hause arbeiten.",
+          "lit": "Abends möchte Haoran zu Hause arbeiten."
         },
         {
           "id": "h1-st06-03",
-          "zh": "浩然没有狗，他有一只猫。",
+          "zh": "他的电脑在桌子上，猫也在桌子上。",
           "words": [
-            "浩然|hao4 ran2",
-            "没有|mei2 you3",
-            "狗|gou3",
             "他|ta1",
-            "有|you3",
-            "一|yi1",
-            "只|zhi1",
-            "猫|mao1"
+            "的|de5",
+            "电脑|dian4 nao3",
+            "在|zai4",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "猫|mao1",
+            "也|ye3",
+            "在|zai4",
+            "桌子|zhuo1 zi5",
+            "上|shang4"
           ],
-          "spoken": "hao4 ran2/mei2 you2/gou3 , ta1/you3/yi4/zhi1/mao1 .",
-          "de": "Haoran hat keinen Hund, er hat eine Katze."
+          "spoken": "ta1/de5/dian4 nao3/zai4/zhuo1 zi5/shang5 , mao1/ye3/zai4/zhuo1 zi5/shang5 .",
+          "de": "Sein Computer steht auf dem Tisch, und die Katze ist auch dort.",
+          "lit": "Sein Computer ist auf dem Tisch, die Katze ist auch auf dem Tisch."
         },
         {
           "id": "h1-st06-04",
-          "zh": "欣怡呢？她没有狗，也没有猫。",
+          "zh": "它在电脑上睡觉！",
           "words": [
-            "欣怡|xin1 yi2",
-            "呢|ne5",
-            "她|ta1",
-            "没有|mei2 you3",
-            "狗|gou3",
-            "也|ye3",
-            "没有|mei2 you3",
-            "猫|mao1"
+            "它|ta1",
+            "在|zai4",
+            "电脑|dian4 nao3",
+            "上|shang4",
+            "睡觉|shui4 jiao4"
           ],
-          "spoken": "xin1 yi2/ne5 ? ta1/mei2 you2/gou3 , ye3/mei2 you3/mao1 .",
-          "de": "Und Xinyi? Sie hat weder einen Hund noch eine Katze.",
-          "lit": "Und Xinyi? Sie hat keinen Hund, hat auch keine Katze."
+          "spoken": "ta1/zai4/dian4 nao3/shang5/shui4 jiao4 !",
+          "de": "Sie schläft auf dem Computer!"
         },
         {
           "id": "h1-st06-05",
-          "zh": "她有一个弟弟！",
+          "zh": "今天浩然在手机上工作。",
           "words": [
-            "她|ta1",
-            "有|you3",
-            "一|yi1",
-            "个|ge4",
-            "弟弟|di4 di5"
+            "今天|jin1 tian1",
+            "浩然|hao4 ran2",
+            "在|zai4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "工作|gong1 zuo4"
           ],
-          "spoken": "ta1/you3/yi2/ge5/di4 di5 !",
-          "de": "Sie hat einen kleinen Bruder!"
+          "spoken": "jin1 tian1/hao4 ran2/zai4/shou3 ji1/shang5/gong1 zuo4 .",
+          "de": "Heute arbeitet Haoran am Handy.",
+          "lit": "Heute arbeitet Haoran auf dem Handy."
         }
       ],
       "questions": [
         {
-          "q": "Wessen Hund ist klein?",
+          "q": "Wo schläft die Katze?",
           "options": [
-            "der Hund von Lenas Familie",
-            "Pauls Hund",
-            "Haorans Hund"
+            "auf dem Computer",
+            "unter dem Tisch",
+            "auf einem Stuhl"
           ],
           "answer": 0
         },
         {
-          "q": "Welches Tier hat Xinyi?",
+          "q": "Womit arbeitet Haoran heute?",
           "options": [
-            "keins",
-            "eine Katze",
-            "einen Hund"
+            "mit dem Handy",
+            "mit dem Computer",
+            "gar nicht"
           ],
           "answer": 0
         },
         {
           "type": "gap",
           "line": "h1-st06-01",
-          "gap": 4,
+          "gap": 3,
           "wrong": [
             "件|jian4",
             "本|ben3"
           ]
         },
         {
-          "type": "gap",
-          "line": "h1-st06-04",
-          "gap": 1,
-          "wrong": [
-            "吗|ma5",
-            "很|hen3"
+          "type": "order",
+          "lines": [
+            "h1-st06-03",
+            "h1-st06-04",
+            "h1-st06-05"
           ]
         },
         {
           "type": "pairs",
           "words": [
-            "狗|gou3",
             "猫|mao1",
-            "非常|fei1 chang2",
-            "小|xiao3"
+            "电脑|dian4 nao3",
+            "手机|shou3 ji1",
+            "桌子|zhuo1 zi5"
           ]
         }
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-29"
+        "date": "2026-12-11"
       }
     },
     {
@@ -1041,21 +1040,19 @@
         },
         {
           "id": "h1-st08-06",
-          "zh": "这个小朋友觉得丽娜的手机很好玩儿。",
+          "zh": "她在和丽娜的妈妈打电话！",
           "words": [
-            "这|zhe4",
-            "个|ge4",
-            "小朋友|xiao3 peng2 you3",
-            "觉得|jue2 de5",
+            "她|ta1",
+            "在|zai4",
+            "和|he2",
             "丽娜|li4 na4",
             "的|de5",
-            "手机|shou3 ji1",
-            "很|hen3",
-            "好玩儿|hao3 wan2 r5"
+            "妈妈|ma1 ma5",
+            "打电话|da3 dian4 hua4"
           ],
-          "spoken": "zhe4/ge5/xiao3 peng2 you5/jue2 de5/li4 na4/de5/shou3 ji1/hen2/hao3 wan2 r5 .",
-          "de": "Die Kleine findet Lenas Handy toll.",
-          "lit": "Dieses Kind findet, Lenas Handy macht sehr Spaß."
+          "spoken": "ta1/zai4/he2/li4 na4/de5/ma1 ma5/da3 dian4 hua4 !",
+          "de": "Sie telefoniert gerade mit Lenas Mutter!",
+          "lit": "Sie telefoniert gerade mit Lenas Mama!"
         }
       ],
       "questions": [
@@ -1080,10 +1077,10 @@
         {
           "type": "gap",
           "line": "h1-st08-06",
-          "gap": 3,
+          "gap": 6,
           "wrong": [
-            "喜欢|xi3 huan5",
-            "正在|zheng4 zai4"
+            "看病|kan4 bing4",
+            "上课|shang4 ke4"
           ]
         },
         {
@@ -1101,13 +1098,13 @@
             "手机|shou3 ji1",
             "桌子|zhuo1 zi5",
             "椅子|yi3 zi5",
-            "小朋友|xiao3 peng2 you3"
+            "女儿|nv3 er2"
           ]
         }
       ],
       "reviewed": {
         "by": "Claude",
-        "date": "2026-11-29"
+        "date": "2026-12-11"
       }
     }
   ]
