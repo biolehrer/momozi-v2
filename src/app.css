@@ -106,7 +106,7 @@
      Üben im Querformat ab 900 × 560 px zweispaltig (siehe Practice.svelte, lib/layout.ts). */
   --col: 560px;
   --nav-w: 0px;
-  /* Kopfzeilen (Header.svelte, AreaHeader.svelte): am Handy so breit wie die Spalte, neben
+  /* Kopfzeilen (Header.svelte, AreaHeader.svelte, Kopf der Rolle im Lernpfad): am Handy so breit wie die Spalte, neben
      Leiste oder Rail über die ganze Fläche mit Rand (--head-pad), damit der breite Bildschirm nicht wie ein gestrecktes
      Handy wirkt. Der Inhalt bleibt in der Spalte in der Mitte. */
   --head-col: var(--col);
