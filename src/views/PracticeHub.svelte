@@ -8,7 +8,8 @@
   // die Unterzeile nennt sie dann, eine eigene Kachel haben sie nicht (sie stehen nur an einer Stelle). Es sind drei
   // Kacheln, „Zeichen üben“ steht über die ganze Breite.
   // Zum Nachschlagen und Lesen, als ruhige Liste darunter: Grammatik (die Regeln aus dem Lernpfad nachlesen und mit
-  // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte). Bereiche, die man eher liest als übt, kommen als
+  // Sätzen aus Bausteinen üben, #/grammatik, views/GrammarList.svelte) und Kultur (die Kultur-Karten aus den Lektionen zum
+  // Nachlesen, #/kultur, views/Kultur.svelte). Bereiche, die man eher liest als übt, kommen als
   // neue Zeile in diese Liste, neue Übungen als neue Kachel; so bleiben es oben wenige große Flächen.
   // Sprechen hat bewusst keine Kachel: Ohne KI klappt die Prüfung nur ungefähr, deshalb gibt es Sprechübungen nur verstreut
   // in den Runden; die Versuchsseite (#/sprechen) liegt bei den Test-Schaltern in den Optionen. Der Bereich mit Clips
@@ -159,6 +160,11 @@
       <button class="list-item hue-7" onclick={() => go('/grammatik')}>
         <span class="row-icon" aria-hidden="true"><Icon name="blocks" size={20} /></span>
         <span class="grow row-text"><span class="row-title">Grammatik</span><span class="row-sub">Regeln aus deinen Lektionen</span></span>
+        <span class="row-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
+      </button>
+      <button class="list-item hue-4" onclick={() => go('/kultur')}>
+        <span class="row-icon" aria-hidden="true"><Icon name="teacup" size={20} /></span>
+        <span class="grow row-text"><span class="row-title">Kultur</span><span class="row-sub">Umgangsformen aus deinen Lektionen</span></span>
         <span class="row-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
       </button>
     </div>

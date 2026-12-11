@@ -64,6 +64,7 @@ const CALM = new Set([
   '/lizenzen',
   '/lehrplan',
   '/grammatik',
+  '/kultur',
   '/toene',
   '/toene/uebersicht',
   '/pinyin',

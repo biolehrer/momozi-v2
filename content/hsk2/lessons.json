@@ -931,6 +931,7 @@
           ],
           "grammar": [
             "h2-g10",
+            "h2-g69",
             "h2-g11"
           ],
           "sentences": [
@@ -1059,6 +1060,9 @@
             {
               "words": [
                 "绿色|lv4 se4"
+              ],
+              "grammar": [
+                "h2-g69"
               ],
               "sentences": [
                 "h2-l05-s15",

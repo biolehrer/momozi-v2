@@ -25,6 +25,7 @@
   import ClipsHome from './views/clips/ClipsHome.svelte'
   import Exam from './views/Exam.svelte'
   import GrammarList from './views/GrammarList.svelte'
+  import Kultur from './views/Kultur.svelte'
   import Lesson from './views/Lesson.svelte'
   import Licenses from './views/Licenses.svelte'
   import Locked from './views/Locked.svelte'
@@ -229,6 +230,9 @@
       {:else if route.path === '/grammatik'}
         <!-- Unterseite von „Üben“: Grammatik nachlesen und üben -->
         <GrammarList />
+      {:else if route.path === '/kultur'}
+        <!-- Unterseite von „Üben“: Umgangsformen und Bräuche zum Nachlesen -->
+        <Kultur />
       {:else if route.path === '/toene' || route.path === '/toene/uebersicht'}
         <!-- Unterseite von „Üben“ -->
         <ToneArea />

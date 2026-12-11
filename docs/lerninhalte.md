@@ -308,7 +308,7 @@ Nach jeder Erklärung baut man gleich Sätze mit genau dieser Regel, bevor die n
 
 **Kultur-Einschübe** (etwa wie chinesische Namen aufgebaut sind) stehen in derselben Form in `grammar.json`, mit einem Titel, der mit „Kultur:“ beginnt. Die App zeigt den Titel ohne die Vorsilbe, und die Karte sieht auf einen Blick anders aus als Lernstoff (`GrammarText.svelte`).
 
-Die meisten sind Karten zum Lesen (`isReadingCard` in `src/lib/content.ts`), ohne Beispielsätze (`examples` leer). Sie stehen unter `grammar` des Teils, in dem ihr Thema ohnehin dran ist, an der Stelle einer Grammatikkarte. Danach wird nichts dazu gebaut, und sie werden nicht abgefragt. Sie zählen nicht als neue Regel des Teils, brauchen keine eigenen Lernsätze und haben keine Runde unter „Üben“ → Grammatik.
+Die meisten sind Karten zum Lesen (`isReadingCard` in `src/lib/content.ts`), ohne Beispielsätze (`examples` leer). Sie stehen unter `grammar` des Teils, in dem ihr Thema ohnehin dran ist, an der Stelle einer Grammatikkarte. Unter „Üben“ → Kultur (`src/views/Kultur.svelte`) kann man sie nachlesen, sobald man ihren Teil geschafft hat; Kultur-Karten ohne Lektion gibt es nicht. Danach wird nichts dazu gebaut, und sie werden nicht abgefragt. Sie zählen nicht als neue Regel des Teils, brauchen keine eigenen Lernsätze und haben keine Runde unter „Üben“ → Grammatik.
 
 - Höchstens drei Absätze (`READING_EXPLAIN_MAX` in `scripts/content/course-rules.ts`), dazu ein paar Wörter (`patterns`, „Wörter dazu“) und höchstens einen Tipp.
 - Chinesisches, das noch nicht gelernt ist, bekommt Pinyin in Klammern.
@@ -322,6 +322,8 @@ Die meisten sind Karten zum Lesen (`isReadingCard` in `src/lib/content.ts`), ohn
 | `h1-g84` Glückszahlen | 9 Zahlen bis zehn (3) | 8 und 4 nach dem Klang, dazu 6 und 9 |
 | `h1-g85` Gemeinsam essen | 24 Lecker! (4) | Gerichte teilen, wer einlädt, bezahlt; Stäbchen nicht in den Reis stecken |
 | `h1-g86` Bezahlen mit dem Handy | 31 Was kostet das? (4) | QR-Code, Bargeld bleibt gültig, roter Umschlag im Chat |
+| `h1-g87` Auf Lob antworten | 32 Kleidung (5) | 哪里哪里 und 你过奖了, heute oft einfach 谢谢 |
+| `h1-g88` Einladen und höflich absagen | 43 Lass uns … (8) | Einladung zum Bleiben als Abschiedsformel, Absage mit Grund, 不好意思 |
 
 **Nachschlagen und üben** (`src/lib/grammar.ts`): Unter „Üben“ → Grammatik stehen alle Punkte, deren erklärender Teil geschafft ist, im Lehrplan alle. Eine Runde zu einem Punkt (`planForGrammar` in `src/lib/lesson/setup.ts`, `planGrammar` in `src/lib/lesson/plan.ts`) nimmt seine `examples` und seine Sätze aus `grammar-practice.json`, soweit man sie im Lernpfad schon hatte und sie aus mindestens zwei Wörtern bestehen, höchstens sechs je Runde, dazu deren Lücken (`drills`). Keine Wortabfragen und keine Sprechübungen. Die Inhaltsprüfung plant für jeden Punkt die Runde gleich nach dem Teil, der ihn erklärt, und mit dem ganzen Pfad geschafft (`scripts/content/plan-rules.ts`): Sie darf nicht leer sein und hält die Regeln für Satzbau in den Runden ein.
 
