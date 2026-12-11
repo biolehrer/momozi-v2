@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { checkSound, decodeTemplates, DIM, dtw, encodeTemplates, isOnsetRival, marginsFor, soundFeatures, soundVerdict, spectra, speechFrames, type Features, type Template } from './sound'
-import { formantSyllable } from './synth.test-helper'
+import { addNoise, concat, formantSyllable } from './synth.test-helper'
 
 const A: [number, number, number] = [750, 1250, 2700]
 const I: [number, number, number] = [300, 2300, 3000]
@@ -16,6 +16,16 @@ describe('speechFrames', () => {
     const { db } = spectra(withClick, R)
     const [a] = speechFrames(db)!
     expect(a).toBeGreaterThan(50)
+  })
+
+  it('digitale Stille am Anfang zählt nicht zum Grundrauschen', () => {
+    // Mikrofon-Anlauf: 0,25 s reine Nullen, danach Raumgeräusch 25 dB unter der Silbe und eine lange Pause
+    const voiced = concat(formantSyllable({ from: A }), new Float32Array(Math.round(1.2 * R)))
+    addNoise(voiced, 25)
+    const take = concat(new Float32Array(Math.round(0.25 * R)), voiced)
+    const [a, b] = speechFrames(spectra(take, R).db)!
+    expect(a).toBeGreaterThan(25)
+    expect(b - a).toBeLessThan(60)
   })
 
   it('Stille: nichts', () => {
