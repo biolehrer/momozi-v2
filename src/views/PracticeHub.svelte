@@ -461,29 +461,46 @@
   .tiny .tile-sub {
     display: none;
   }
-  /* Nachschlagen: die Zeilen nebeneinander, nur der Titel */
+  /* Nachschlagen: flachere Zeilen, nur der Titel; im Hochformat untereinander, nebeneinander wären sie auf dem Handy
+     zu gedrängt */
   .compact .lookup-title {
     margin: 14px 4px 6px;
-  }
-  .compact .lookup {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
   }
   .compact .lookup .list-item {
     min-height: 0;
     padding: 9px 12px;
-    border-top: none;
   }
-  .compact .lookup .list-item + .list-item {
-    border-left: 1px solid var(--line);
-  }
-  .compact .row-sub,
-  .compact .row-chev {
+  .compact .row-sub {
     display: none;
   }
   .compact .row-icon {
     width: 32px;
     height: 32px;
+  }
+  /* ganz klein: noch flacher, damit beide Zeilen auch mit dem Hinweis über der Tab-Leiste bleiben */
+  .tiny .lookup .list-item {
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+  .tiny .row-icon {
+    width: 28px;
+    height: 28px;
+  }
+  /* Handy quer: nebeneinander, sonst passt die Seite nicht ohne Scrollen ins Bild */
+  @media (orientation: landscape) {
+    .compact .lookup {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    }
+    .compact .lookup .list-item {
+      border-top: none;
+    }
+    .compact .lookup .list-item + .list-item {
+      border-left: 1px solid var(--line);
+    }
+    .compact .row-chev {
+      display: none;
+    }
   }
 
   /* Querformat (Tablet quer, PC): so breit wie die Spalte der Seite (--col, bündig mit dem Titel), die Kacheln als Raster
