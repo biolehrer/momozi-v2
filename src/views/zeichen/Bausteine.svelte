@@ -33,9 +33,10 @@
     return out
   })
 
+  /** Überschrift in zwei Zeilen (Stufe und Rolle, darunter ihr Name), damit nebeneinanderstehende Rollen gleich hoch beginnen */
   const heading = (unit: string) => {
     const u = units.get(unit)
-    return u ? `HSK ${u.level} · Rolle ${u.number} · ${u.title}` : unit
+    return u ? { over: `HSK ${u.level} · Rolle ${u.number}`, title: u.title } : { over: '', title: unit }
   }
 
   let momoShown = false
@@ -49,22 +50,29 @@
 
 <div class="page">
   {#if cards.length}
-    <p class="muted intro">Teile, die in vielen Zeichen vorkommen. Sie verraten oft, worum es geht, und helfen beim Schreiben.</p>
-    {#if cards.length >= MIN_CARDS}
-      <button class="btn primary block start" onclick={() => go('/zeichen/bausteine-ueben')}>Bausteine üben</button>
-    {/if}
-    {#each groups as g (g.unit)}
-      <p class="section-title">{heading(g.unit)}</p>
-      <div class="grid">
-        {#each g.cards as c (c.part)}
-          <button class="tile" onclick={() => go(`/zeichen/baustein?p=${encodeURIComponent(c.part)}`)}>
-            <span class="glyph"><BausteinGlyph part={c.part} label="Baustein {c.de}" /></span>
-            <span class="de">{c.de}</span>
-            <span class="muted small">{c.chars.length} Zeichen</span>
-          </button>
-        {/each}
-      </div>
-    {/each}
+    <div class="head">
+      <p class="muted intro">Teile, die in vielen Zeichen vorkommen, auch Radikale genannt. Sie verraten oft, worum es geht, und helfen beim Schreiben.</p>
+      {#if cards.length >= MIN_CARDS}
+        <button class="btn primary block start" onclick={() => go('/zeichen/bausteine-ueben')}>Bausteine üben</button>
+      {/if}
+    </div>
+    <div class="units">
+      {#each groups as g (g.unit)}
+        {@const h = heading(g.unit)}
+        <section class="unit">
+          <h2 class="unit-head"><span class="section-title over">{h.over}</span><span class="unit-title ellipsis">{h.title}</span></h2>
+          <div class="grid">
+            {#each g.cards as c (c.part)}
+              <button class="tile" onclick={() => go(`/zeichen/baustein?p=${encodeURIComponent(c.part)}`)}>
+                <span class="glyph"><BausteinGlyph part={c.part} label="Baustein {c.de}" /></span>
+                <span class="de">{c.de}</span>
+                <span class="muted small">{c.chars.length} Zeichen</span>
+              </button>
+            {/each}
+          </div>
+        </section>
+      {/each}
+    </div>
     {#if later > 0}
       <p class="muted small later">
         {later === 1 ? 'Ein weiterer Baustein kommt' : `${later} weitere Bausteine kommen`} mit den nächsten Rollen.
@@ -82,10 +90,54 @@
   .start {
     margin-top: 14px;
   }
+  /* je Rolle höchstens drei Bausteine (Inhaltsprüfung): immer drei Spalten, damit die Kacheln jeder Rolle gleich breit sind */
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px;
+  }
+  .unit {
+    display: flex;
+    flex-direction: column;
+  }
+  .unit .grid {
+    flex: 1;
+  }
+  .unit-head {
+    display: flex;
+    flex-direction: column;
+    margin: 18px 4px 8px;
+    font-size: 1rem;
+  }
+  .unit-head .over {
+    margin: 0;
+    padding: 0;
+  }
+  .unit-title {
+    font-weight: 650;
+  }
+  /* Tablet und PC: die Rollen als Blöcke nebeneinander statt einer langen schmalen Liste, die Übung neben der
+     Einleitung, damit die Breite genutzt wird und nicht der größte Teil leer bleibt */
+  @media (min-width: 700px) {
+    .head {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .head .intro {
+      flex: 1;
+    }
+    .head .start {
+      flex: none;
+      width: auto;
+      margin-top: 4px;
+      padding-inline: 32px;
+    }
+    .units {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 4px 24px;
+    }
   }
   .tile {
     display: flex;

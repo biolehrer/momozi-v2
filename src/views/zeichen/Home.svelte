@@ -169,7 +169,7 @@
         <span class="b-icon"><BausteinGlyph part="氵" /></span>
         <span class="grow">
           <span class="block b-title">Bausteine</span>
-          <span class="muted small block">Teile der Zeichen und was sie bedeuten</span>
+          <span class="muted small block">Teile der Zeichen, auch Radikale genannt</span>
         </span>
         <Icon name="chevron" size={20} />
       </button>
