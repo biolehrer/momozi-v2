@@ -12,6 +12,7 @@ describe('tabOf', () => {
     expect(tabOf('/zeichen')).toBe('/ueben')
     expect(tabOf('/zeichen/wort?h=好')).toBe('/ueben')
     expect(tabOf('/grammatik')).toBe('/ueben')
+    expect(tabOf('/kultur')).toBe('/ueben')
     expect(tabOf('/pinyin/tabelle')).toBe('/ueben')
     expect(tabOf('/einstellungen')).toBe('/einstellungen')
     expect(tabOf('/speicher')).toBe('/einstellungen')

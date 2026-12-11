@@ -2319,6 +2319,37 @@
         "by": "Claude",
         "date": "2026-12-08"
       }
+    },
+    {
+      "id": "h2-g69",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Was man nicht schenkt",
+      "summary": "Manche Geschenke meidet man wegen ihres Klangs. „Eine Uhr schenken“, 送钟 (sòng zhōng), klingt wie 送终 (sòngzhōng), „Eltern oder ältere Angehörige beim Sterben begleiten und bestatten“.",
+      "explain": [
+        "送钟 (sòng zhōng) und 送终 (sòngzhōng) klingen genau gleich. Darum gilt eine Uhr als schlechtes Geschenk. 钟 (zhōng) ist eigentlich eine Wand- oder Tischuhr, oft meidet man aber auch eine Armbanduhr, 手表 (shǒubiǎo).",
+        "Auch ein Schirm, 伞 (sǎn), ist heikel: Er klingt ähnlich wie 散 (sàn), „auseinandergehen“, nur der Ton ist anders. Messer und Scheren meidet man, weil sie eine Beziehung „zerschneiden“, ebenso Geschenke im Viererpack, denn 四 (sì) erinnert an 死 (sǐ), „sterben“.",
+        "Nicht alle nehmen das ernst. Wer sichergehen will, schenkt aber lieber etwas anderes."
+      ],
+      "patterns": [
+        {
+          "form": "送钟 (sòng zhōng)",
+          "de": "eine (Wand-)Uhr schenken"
+        },
+        {
+          "form": "送终 (sòngzhōng)",
+          "de": "Eltern oder ältere Angehörige beim Sterben begleiten und bestatten"
+        },
+        {
+          "form": "伞 (sǎn) – 散 (sàn)",
+          "de": "Schirm – auseinandergehen"
+        }
+      ],
+      "examples": [],
+      "level": 2,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-11"
+      }
     }
   ]
 }

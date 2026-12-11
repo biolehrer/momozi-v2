@@ -10,7 +10,7 @@ export type Tab = '/' | '/ueben' | '/einstellungen'
 /** Unterseiten der Optionen; die Versuchsseite der Sprechprüfung (#/sprechen) liegt bei ihren Test-Schaltern */
 const SETTINGS = ['/einstellungen', '/sync', '/speicher', '/lizenzen', '/lehrplan', '/sprechen']
 /** Bereiche von „Üben“ mit allen Unterseiten (#/zeichen/…, #/pinyin/…, #/toene/…, #/clips/…) */
-const PRACTICE = ['/ueben', '/grammatik', '/toene-ueben']
+const PRACTICE = ['/ueben', '/grammatik', '/kultur', '/toene-ueben']
 const PRACTICE_AREAS = ['/zeichen', '/pinyin', '/toene', '/clips']
 
 /** Adresse ohne Abfrage (`/?hsk=2` → `/`) */

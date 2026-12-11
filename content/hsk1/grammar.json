@@ -3188,6 +3188,82 @@
         "by": "Claude",
         "date": "2026-11-28"
       }
+    },
+    {
+      "id": "h1-g87",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Auf Lob antworten",
+      "summary": "Auf ein Lob antwortet man traditionell bescheiden, etwa mit 哪里哪里 (nǎli nǎli), „ach wo“. Inzwischen nehmen viele ein Lob aber auch einfach an, etwa mit 谢谢.",
+      "explain": [
+        "Bescheidenheit gilt als Tugend. Typische Antworten weisen das Lob zurück: 哪里哪里 (nǎli nǎli), wörtlich „wo, wo?“, oder 你过奖了 (nǐ guòjiǎng le), „du lobst mich zu sehr“. Bei einer Befragung in Xi’an 1991 gaben Studierende nur in etwa einem Prozent der Fälle an, ein Lob einfach anzunehmen.",
+        "Das ändert sich. Als Forscher 2008 Studierende in derselben Stadt befragten, sagten die meisten, sie würden das Lob annehmen. Bei Aufnahmen von Essen unter Freunden (2008/09) wiesen Ältere ein Lob etwa doppelt so oft zurück wie Jüngere.",
+        "In einer Befragung, die schon 2001 erschien, fanden Studierende vom chinesischen Festland ein bloßes Zurückweisen oft zu bescheiden und wenig aufrichtig."
+      ],
+      "patterns": [
+        {
+          "form": "哪里哪里 (nǎli nǎli)",
+          "de": "Ach wo! (bescheiden, etwas förmlich)"
+        },
+        {
+          "form": "没有没有",
+          "de": "Ach was! (unter Freunden)"
+        },
+        {
+          "form": "你过奖了 (nǐ guòjiǎng le)",
+          "de": "Du lobst mich zu sehr."
+        },
+        {
+          "form": "您过奖了 (nín guòjiǎng le)",
+          "de": "dasselbe, höflich zu Älteren und Lehrkräften"
+        },
+        {
+          "form": "谢谢！",
+          "de": "Danke!"
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Lobt dich jemand Älteres, passt 哪里哪里 (nǎli nǎli) gut; unter Freunden sagt man eher 没有没有. Ein 谢谢 mit einem Lächeln ist aber genauso in Ordnung."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-11"
+      }
+    },
+    {
+      "id": "h1-g88",
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Einladen und höflich absagen",
+      "summary": "„Bleib doch zum Essen!“ ist oft nur Höflichkeit. Und wer absagt, nennt oft einen Grund statt eines bloßen 不.",
+      "explain": [
+        "Beim Abschied sagt ein Gastgeber oft: „Bleib doch zum Essen!“ Das ist häufig eine höfliche Art, sich zu verabschieden, und man lehnt freundlich ab. Wer es ernst meint, wiederholt die Einladung immer dringender; wer nur höflich ist, sagt bald 那下次吧 (nà xià cì ba), „dann nächstes Mal“.",
+        "Auch sonst sagt man oft mit einem Grund ab, gern mit etwas, wofür man nichts kann: 我有事 (wǒ yǒu shì), „ich habe etwas vor“. In einer Studie aus den 1990er-Jahren war das die häufigste Art abzusagen (etwa ein Drittel), gefolgt von einem Gegenvorschlag.",
+        "Ein Bedauern wie 不好意思 (bù hǎoyìsi) schließt die Absage freundlich ab und zeigt, dass es dabei bleibt. Ein ganz direktes Nein passt nur in wenigen Situationen."
+      ],
+      "patterns": [
+        {
+          "form": "我有事 (wǒ yǒu shì)",
+          "de": "Ich habe etwas vor."
+        },
+        {
+          "form": "下次吧 (xià cì ba)",
+          "de": "Lieber nächstes Mal."
+        },
+        {
+          "form": "不好意思 (bù hǎoyìsi)",
+          "de": "Tut mir leid. / Entschuldige."
+        }
+      ],
+      "examples": [],
+      "pitfalls": [
+        "Meinst du eine Einladung ernst, lade ruhig noch ein- oder zweimal ein: Ein erstes Nein ist oft nur Höflichkeit. Nennt jemand aber einen Grund und sagt 不好意思, ist es eher ein echtes Nein."
+      ],
+      "level": 1,
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-11"
+      }
     }
   ]
 }
