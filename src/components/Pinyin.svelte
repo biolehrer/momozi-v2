@@ -5,7 +5,7 @@
   // Antippen bleibt es bei der Farbe). Das Pinyin bleibt sonst in der Farbe seiner Umgebung; „Töne farbig“ färbt die
   // Zeichen (Hanzi.svelte), nicht das Pinyin.
   import { isErhua, numSyllableToMarked } from '../lib/pinyin/pinyin'
-  import { wordSyllables } from '../lib/pinyin/tone-shift'
+  import { marked, wordSyllables } from '../lib/pinyin/tone-shift'
   import { showToneTip, tipLines } from '../lib/pinyin/tone-tip.svelte'
 
   let { n, s = '', tip = false }: { n: string; s?: string; tip?: boolean } = $props()
@@ -18,7 +18,7 @@
       if (isErhua(x.syl) && out.length) out[out.length - 1].text += 'r'
       else {
         const m = numSyllableToMarked(x.syl)
-        out.push({ text: out.length && /^[aoe]/i.test(m.normalize('NFD')) ? '’' + m : m, shift: !!x.base })
+        out.push({ text: out.length && /^[aoe]/i.test(m.normalize('NFD')) ? '’' + m : m, shift: marked(x) })
       }
     }
     return out
@@ -38,7 +38,7 @@
 <style>
   .shift {
     color: var(--shift);
-    font-weight: 700;
+    font-weight: 600;
   }
   .py-tip {
     font: inherit;

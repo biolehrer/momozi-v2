@@ -63,6 +63,16 @@ export function shifted(ch: string, citation: string, said: string, alts: readon
 }
 
 /**
+ * Wird die Silbe orange hervorgehoben? Nur bei einer Tonregel (3.-Ton-Sandhi, 不, 一). Eine leicht gesprochene Silbe
+ * (个 in 一个 yí ge, 友 in 小朋友) behält ihre Grundform für die Prüfung, wird aber nicht markiert: Der Neutralton
+ * ist eine Eigenschaft der Aussprache, keine Tonregel (Prüfungsrahmen Putonghua: 轻声 und 变调 getrennt), und steht
+ * ohnehin ohne Tonzeichen da. Sonst wären in manchen Sätzen ein Drittel der Silben orange.
+ */
+export function marked(x: ShiftedSyllable): boolean {
+  return !!x.base && toneOf(x.syl) !== 5
+}
+
+/**
  * Silben eines Wortes, allein gesprochen: Ton aus der Wortliste (不/一 schon gewechselt), dazu der 3.-Ton-Sandhi im
  * Wort. "你好", "ni3 hao3" → ní (Grundform nǐ), hǎo.
  */
@@ -99,9 +109,11 @@ export function shiftReason(ch: string, base: string, syl: string): string {
     case 'third':
       return 'Vor einem weiteren 3. Ton klingt ein 3. Ton wie ein 2.'
     case 'bu':
-      return 'Vor einem 4. Ton wird 不 zum 2. Ton.'
+      return 'Vor einem 4. Ton wird 不 zum 2. Ton. Allein heißt es bù.'
     case 'yi':
-      return s === 2 ? 'Vor einem 4. Ton (auch vor 个) wird 一 zum 2. Ton.' : 'Vor dem 1., 2. und 3. Ton wird 一 zum 4. Ton.'
+      return s === 2
+        ? 'Vor einem 4. Ton (auch vor 个) wird 一 zum 2. Ton. Allein und beim Zählen heißt es yī.'
+        : 'Vor dem 1., 2. und 3. Ton wird 一 zum 4. Ton. Allein und beim Zählen heißt es yī.'
     case 'light':
       return 'Hier leicht gesprochen, ohne eigenen Ton.'
     default:
