@@ -63,6 +63,8 @@ import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
 import { checkLessonSize, checkParts } from './part-rules.ts'
 import { checkExamFile, EXAM_SET_CHOICES } from './exam-rules.ts'
+import { checkTextSize, checkZhQuestions } from './text-shape-rules.ts'
+import type { TextKind } from '../../src/lib/text-shape.ts'
 import { checkBausteine } from './baustein-rules.ts'
 import type { Zerlegung } from './zerlegung.ts'
 import { SYLLABLES } from '../../src/lib/pinyin/syllables.ts'
@@ -109,6 +111,11 @@ export interface CourseInput {
    * Grenzen zu klein sind; die Grenzen selbst testet part-rules.test.ts. Die Inhaltsprüfung prüft sie immer.
    */
   skipPartRules?: boolean
+  /**
+   * Umfang der Texte je Stufe (text-shape-rules.ts) nicht prüfen. Wie skipPartRules nur für die Mini-Kurse in
+   * course-rules.test.ts; die Grenzen testet text-shape-rules.test.ts.
+   */
+  skipTextShapes?: boolean
 }
 
 export interface CourseReport {
@@ -463,7 +470,7 @@ const KINDS = ['neu', 'wiederholung', 'test']
 /** Training, Geschichte und Podcast haben keine eigenen Listen */
 const NODE_FIELDS = ['id', 'title', 'goal', 'kind', 'reviewed']
 const TEXT_FIELDS = ['id', 'title', 'scene', 'speakers', 'role', 'lines', 'questions', 'reviewed']
-const LINE_FIELDS = ['id', 'who', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'choice']
+const LINE_FIELDS = ['id', 'who', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'para', 'choice']
 /** Rollenspiel im Gespräch (TextChoice in src/lib/content.ts): Antworten, die auch passen, und solche, die nicht passen */
 const CHOICE_FIELDS = ['also', 'wrong']
 const ALT_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note']
@@ -473,7 +480,7 @@ export const CHOICE_OPTIONS = 3
 /** so viele Antworten neben der Zeile selbst dürfen auch passen; mindestens eine passt nicht */
 export const CHOICE_ALSO_MAX = 1
 const SPEAKER_FIELDS = ['name', 'de', 'voice']
-const QUESTION_FIELDS = ['at', 'q', 'options', 'answer']
+const QUESTION_FIELDS = ['at', 'from', 'q', 'options', 'answer']
 /** Zusatzwörter, die im Abschlusstest auch ungelernt vorkommen dürfen (wie in der Prüfung: Namen, Orte, Sprachen) */
 const EXAM_EXTRA_KINDS: readonly ExtraKind[] = ['name', 'ort', 'sprache']
 /** Antworten je Verständnisfrage einer Geschichte oder eines Podcasts */
@@ -486,7 +493,7 @@ const TASK_FIELDS = {
   pairs: ['type', 'words'],
   hear: ['type', 'lines'],
   who: ['type', 'line'],
-  zh: ['type', 'at', 'q', 'options', 'answer'],
+  zh: ['type', 'at', 'from', 'q', 'options', 'answer'],
 } as const
 /** Felder eines Satzes in der Frage auf Chinesisch (Frage und Antworten) */
 const ZH_SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de']
@@ -610,7 +617,6 @@ function checkNodeForm(o: Obj, today: string): Problems {
   return p
 }
 
-type TextKind = Exclude<NodeKind, 'training'>
 
 /** Name einer Textart in Meldungen und ihre Datei */
 const TEXT_KINDS: Readonly<Record<TextKind, { name: string; file: string }>> = {
@@ -667,7 +673,8 @@ function checkChoice(line: Obj, words: ReadonlyMap<string, Word>, ids: Set<strin
 /**
  * Form eines Texts: Titel und Szene, Sprecher (chinesischer und deutscher Name, Stimme), Zeilen wie Sätze, Aufgaben
  * (checkTask), darunter mindestens eine Verständnisfrage mit 2 bis 4 verschiedenen Antworten; Fragen mit Bezug auf eine
- * Zeile (`at`) folgen dem Text. Im Gespräch und im Podcast spricht jede Zeile jemand aus `speakers`; das Gespräch hat
+ * Zeile (`at`) folgen dem Text; eine Frage nach einem Abschnitt beginnt dort mit `from`. Absätze (`para`) gibt es nur
+ * in der Geschichte. Den Umfang je Stufe prüft text-shape-rules.ts. Im Gespräch und im Podcast spricht jede Zeile jemand aus `speakers`; das Gespräch hat
  * mindestens zwei Sprecher und optional die Rolle der Lernenden (`role`). Die Geschichte ist reiner Erzähltext: keine
  * Sprecher, keine Zeile mit `who` (Dialoge gehören ins Gespräch). Ob die Wörter bekannt sind, prüft checkCourse an der
  * Stelle des Knotens im Pfad.
@@ -710,6 +717,11 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
         if (lines.has(line.id)) p.push(`${w}: id doppelt`)
         else lines.set(line.id, line)
       }
+      if (line.para !== undefined) {
+        if (line.para !== true) p.push(`${w}: para ist true oder fehlt`)
+        else if (kind !== 'geschichte') p.push(`${w}: para (neuer Absatz) gibt es nur in der Geschichte`)
+        else if (i === 0) p.push(`${w}: para an der ersten Zeile (der erste Absatz beginnt von selbst)`)
+      }
       if (kind === 'geschichte') {
         if (line.who !== undefined) p.push(`${w}: who gibt es in der Geschichte nicht (sie hat nur den Erzähler, Dialoge gehören ins Gespräch)`)
       } else if (line.who === undefined) {
@@ -743,7 +755,6 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
     for (const line of lines.values())
       if (isObj(line.choice) && Array.isArray(line.choice.also))
         for (const a of line.choice.also) if (isObj(a) && typeof a.id === 'string') taken.add(a.id)
-    if (o.questions.filter((q) => isObj(q) && q.type === 'zh').length > 1) p.push('questions: höchstens eine Frage auf Chinesisch (type zh) je Text')
     o.questions.forEach((q: unknown, i: number) => {
       const w = `questions[${i}]`
       if (!isObj(q)) return p.push(`${w} ist keine Aufgabe`)
@@ -752,6 +763,12 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
         else if (lastAt !== undefined && lineOrder.get(q.at)! < lineOrder.get(lastAt)!)
           p.push(`${w}: at „${q.at}“ steht im Text vor „${lastAt}“, der Zeile einer früheren Frage: Fragen mit at folgen dem Text`)
         else lastAt = q.at
+      }
+      // Frage nach einem Abschnitt: from ist seine erste Zeile, at seine letzte
+      if ((q.type === undefined || q.type === 'zh') && q.from !== undefined) {
+        if (typeof q.from !== 'string' || !lines.has(q.from)) p.push(`${w}: from „${String(q.from)}“ ist keine Zeile dieses Texts`)
+        else if (typeof q.at !== 'string' || !lines.has(q.at)) p.push(`${w}: from braucht at (die letzte Zeile des Abschnitts)`)
+        else if (lineOrder.get(q.from)! >= lineOrder.get(q.at)!) p.push(`${w}: from „${q.from}“ steht nicht vor at „${q.at}“ (ein Abschnitt hat mindestens zwei Zeilen)`)
       }
       if (q.type !== undefined) {
         if (isTaskType(q.type)) p.push(...checkTask(q, q.type, lines, words, kind, taken).map((x) => `${w}: ${x}`))
@@ -1199,6 +1216,8 @@ export function checkCourse(input: CourseInput): CourseReport {
         if (!isObj(o)) return c.one(`${file} #${i + 1}`, 'kein Text')
         const where = `${file} ${typeof o.id === 'string' ? o.id : `#${i + 1}`}`
         c.add(where, checkTextForm(o, kind, words, today))
+        c.add(where, checkZhQuestions(o, kind, lv.level))
+        if (!input.skipTextShapes) c.add(where, checkTextSize(o, kind, lv.level))
         if (typeof o.id !== 'string') return
         if (texts.has(o.id)) return c.one(where, `id doppelt (auch in ${texts.get(o.id)!.file})`)
         texts.set(o.id, { t: o as unknown as ReadingText, file, kind, level: lv.level })
@@ -1208,9 +1227,8 @@ export function checkCourse(input: CourseInput): CourseReport {
         const alts = (Array.isArray(o.lines) ? o.lines : []).flatMap((line) =>
           isObj(line) && isObj(line.choice) && Array.isArray(line.choice.also) ? line.choice.also : [],
         )
-        // und die Sätze der Fragen auf Chinesisch (auch sie bekommen Aufnahmen); ab Stufe 2 hat jeder Text genau eine
+        // und die Sätze der Fragen auf Chinesisch (auch sie bekommen Aufnahmen); wie viele je Stufe, prüft checkTextShape
         const zhTasks = (Array.isArray(o.questions) ? o.questions : []).filter((q) => isObj(q) && q.type === 'zh') as Obj[]
-        if (lv.level >= 2 && !zhTasks.length) c.one(where, 'questions: ab HSK 2 hat jeder Text eine Frage auf Chinesisch (type zh)')
         const asked = zhTasks.flatMap((q) => [q.q, ...(Array.isArray(q.options) ? q.options : [])])
         for (const line of [...(Array.isArray(o.lines) ? o.lines : []), ...alts, ...asked]) {
           if (!isObj(line) || typeof line.id !== 'string' || own.has(line.id)) continue

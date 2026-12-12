@@ -208,6 +208,8 @@ export interface TextLine {
   de: string
   lit?: string
   note?: string
+  /** nur in der Geschichte: Mit dieser Zeile beginnt ein neuer Absatz (nie an der ersten Zeile) */
+  para?: true
   /** nur im Gespräch, an Zeilen der eigenen Rolle: Die Lernenden wählen, was ihre Figur sagt (Rollenspiel) */
   choice?: TextChoice
 }
@@ -246,11 +248,13 @@ export interface TextMiss {
 
 /**
  * Verständnisfrage auf Deutsch: 2 bis 4 Antworten, `answer` ist die richtige. `at`: die Zeile, in der die Antwort steht
- * („Wo steht das?“ markiert sie); Fragen mit `at` stehen in der Reihenfolge ihrer Zeilen.
+ * („Wo steht das?“ markiert sie); Fragen mit `at` stehen in der Reihenfolge ihrer Zeilen. Fragt sie nach einem ganzen
+ * Abschnitt (in der Geschichte einem Absatz), ist `from` seine erste Zeile und `at` seine letzte.
  */
 export interface TextQuestion {
   type?: undefined
   at?: string
+  from?: string
   q: string
   options: string[]
   answer: number
@@ -303,11 +307,12 @@ export interface TextZhSentence {
 
 /**
  * Verständnisfrage auf Chinesisch wie in der HSK: Frage und 2 bis 4 Antworten als Sätze aus bis dahin gelernten Wörtern;
- * die Übersetzungen erscheinen erst nach der richtigen Wahl. `at` wie bei der deutschen Frage
+ * die Übersetzungen erscheinen erst nach der richtigen Wahl. `at` und `from` wie bei der deutschen Frage
  */
 export interface TextZh {
   type: 'zh'
   at?: string
+  from?: string
   q: TextZhSentence
   options: TextZhSentence[]
   answer: number

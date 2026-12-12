@@ -238,8 +238,10 @@ function inputOf(c: Course, today = TODAY, extraExceptions?: unknown, partRules 
     hsk,
     readings,
     today,
-    // Der Mini-Kurs ist für die Grenzen der Übungsteile zu klein; sie testet part-rules.test.ts
+    // Der Mini-Kurs ist für die Grenzen der Übungsteile und den Umfang der Texte zu klein; sie testen part-rules.test.ts
+    // und text-shape-rules.test.ts
     skipPartRules: !partRules,
+    skipTextShapes: true,
   }
 }
 const run = (...args: Parameters<typeof inputOf>) => checkCourse(inputOf(...args))
@@ -906,7 +908,7 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
     input.levels.push({ level: 2, stories: { file: 'content/hsk2/stories.json', data: hsk2 } })
     problems = checkCourse(input).problems.join('\n')
     expect(problems).toContain('„h1-st09“ steht in content/hsk2/stories.json, nicht bei HSK 1')
-    expect(problems).toContain('questions: ab HSK 2 hat jeder Text eine Frage auf Chinesisch (type zh)')
+    expect(problems).toContain('questions: 0 Fragen auf Chinesisch (type zh), in HSK 2 genau 1 je Text')
   })
 
   it('Zeilen sind wie Sätze geformt und nutzen nur bis dahin gelernte Wörter, auch in den Namen', () => {
@@ -1142,7 +1144,7 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
       const second = zhTask()
       second.q = { ...second.q, id: 'h1-st01-q2' }
       second.options = second.options.map((o, i) => ({ ...o, id: `h1-st01-q2${'ab'[i]}` }))
-      expectProblem(withTasks(zhTask(), second), 'questions: höchstens eine Frage auf Chinesisch (type zh) je Text')
+      expectProblem(withTasks(zhTask(), second), 'questions: 2 Fragen auf Chinesisch (type zh), in HSK 1 0 bis 1 je Text')
       const clash = zhTask()
       clash.q = { ...clash.q, id: 'h1-cv01-01' }
       expectProblem(withTasks(clash), 'Zeile h1-cv01-01: id schon vergeben')
@@ -1154,6 +1156,27 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
       const c = withTasks(zhTask({ at: 'h1-st01-01' }))
       story(c).questions[0].at = 'h1-st01-02'
       expectProblem(c, 'questions[1]: at „h1-st01-01“ steht im Text vor „h1-st01-02“')
+    })
+
+    it('Frage nach einem Abschnitt (from bis at) und Absätze (para) nur in der Geschichte', () => {
+      expect(run(withTasks(zhTask({ from: 'h1-st01-02', at: 'h1-st01-03' }))).problems).toEqual([])
+      expectProblem(withTasks(zhTask({ from: 'h1-st01-09', at: 'h1-st01-03' })), 'questions[1]: from „h1-st01-09“ ist keine Zeile dieses Texts')
+      expectProblem(withTasks(zhTask({ from: 'h1-st01-02' })), 'questions[1]: from braucht at (die letzte Zeile des Abschnitts)')
+      expectProblem(withTasks(zhTask({ from: 'h1-st01-03', at: 'h1-st01-03' })), 'questions[1]: from „h1-st01-03“ steht nicht vor at „h1-st01-03“')
+      let c = withNodes()
+      story(c).questions[0].from = 'h1-st01-01'
+      expect(run(c).problems).toEqual([])
+      c = withNodes()
+      story(c).lines[1].para = true
+      expect(run(c).problems).toEqual([])
+      story(c).lines[0].para = true
+      expectProblem(c, 'Zeile h1-st01-01: para an der ersten Zeile (der erste Absatz beginnt von selbst)')
+      c = withNodes()
+      story(c).lines[1].para = false
+      expectProblem(c, 'Zeile h1-st01-02: para ist true oder fehlt')
+      c = withNodes()
+      podcast(c).lines[1].para = true
+      expectProblem(c, 'Zeile h1-pc01-02: para (neuer Absatz) gibt es nur in der Geschichte')
     })
 
     it('unbekannte Art, unbekannte Felder, mindestens eine Verständnisfrage', () => {
