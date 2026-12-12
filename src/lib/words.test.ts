@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Word } from './types'
-import { levelBadge, reviewedWords } from './words'
+import { levelBadge, pinyinOrder, reviewedWords } from './words'
 
 describe('Abzeichen mit der HSK-Stufe', () => {
   it('Stufe des Worts, „vorgezogen“ nur über der Stufe der Lektion', () => {
@@ -33,7 +33,16 @@ describe('Reihenfolge der geprüften Wörter', () => {
       { level: 2, words: [], extra: ['陈|chen2'] },
     ]
     const order = reviewedWords(words, wordLevel, path)
-    expect(order.map((h) => h.w.s)).toEqual(['好', '陈', '姓', '沉', '北京'])
-    expect(order.map((h) => h.level)).toEqual([1, undefined, 2, 5, undefined])
+    // innerhalb einer Stufe nach Pinyin: chén vor hǎo
+    expect(order.map((h) => h.w.s)).toEqual(['陈', '好', '姓', '沉', '北京'])
+    expect(order.map((h) => h.level)).toEqual([undefined, 1, 2, 5, undefined])
+  })
+})
+
+describe('Pinyin-Reihenfolge', () => {
+  it('Buchstaben, dann Töne, ü nach u', () => {
+    const w = (s: string, n: string) => ({ s, n })
+    const list = [w('病', 'bing4'), w('便宜', 'pian2 yi5'), w('边', 'bian1'), w('没事', 'mei2 shi4'), w('绿', 'lv4'), w('路', 'lu4'), w('买', 'mai3'), w('卖', 'mai4')]
+    expect([...list].sort(pinyinOrder).map((x) => x.s)).toEqual(['边', '病', '路', '绿', '买', '卖', '没事', '便宜'])
   })
 })

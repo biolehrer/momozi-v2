@@ -206,3 +206,11 @@ export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId
 export function lessonHints(ex: Exercise, ctx: ExerciseContext, shown: ReadonlySet<MomoHintId>): MomoHintId[] {
   return hintsForExercise(ex, ctx).filter((id) => !shown.has(id))
 }
+
+/**
+ * Ist ein Hinweis so weit da, dass ein Tipp ihm gilt (lib/momo/momo.svelte.ts)? Erst ab `readyAt`, solange er hereinkommt,
+ * war ein Tipp noch für die Seite darunter gedacht. Ohne Animationen („Bewegung reduzieren“) gleich.
+ */
+export function settled(o: { readyAt: number }, now: number, reduce = false): boolean {
+  return reduce || now >= o.readyAt
+}

@@ -1,9 +1,11 @@
 // Momo im Einsatz: welcher Hinweis gerade offen ist, welche schon kamen (nur auf diesem Gerät, IndexedDB „momo-seen“),
 // und die Texte aus content/momo.json, nur mit Prüfvermerk. Wann welcher Hinweis dran ist: lib/momo/hints.ts; Anzeige:
 // components/momo/MomoLayer.svelte (in App.svelte). Die Seiten rufen queueMomo auf, wenn etwas Neues erscheint: Nach
-// einer kurzen Pause, wenn die neue Übung steht, kommt der erste fällige Hinweis, sofern gerade kein anderer offen ist.
-// Tippt man vorher schon etwas an, wartet der Hinweis auf die nächste passende Stelle. Ein Hinweis gilt als gezeigt,
-// sobald er erscheint. Alle von vorn: „Momos Hinweise zurücksetzen“ in den Optionen (resetMomo).
+// einer ganz kurzen Pause (die neue Seite steht) kommt der erste fällige Hinweis, sofern gerade kein anderer offen ist.
+// Tippt man vorher schon etwas an, entfällt er für diesen Besuch und wartet auf die nächste passende Stelle: Momo kommt
+// nie mitten in eine Aufgabe. Solange er hereinkommt (SETTLE_MS, nach dem Blättern kürzer), zählt ein Tipp nicht: Er war
+// für die Seite darunter gedacht und würde den Hinweis sonst ungelesen schließen. Ein Hinweis gilt als gezeigt, sobald
+// er erscheint. Alle von vorn: „Momos Hinweise zurücksetzen“ in den Optionen (resetMomo).
 import { untrack } from 'svelte'
 import { isReviewed } from '../content'
 import { course } from '../course.svelte'
@@ -11,11 +13,15 @@ import { getMeta, setMeta } from '../db'
 import { EXAM_PASS } from '../exam'
 import { SPEAK_PAUSE_MINUTES } from '../lesson/speak'
 import type { MomoPose } from './figure'
-import { fillText, hintDue, lessonOfGrammar, type MomoFile, type MomoHint, type MomoHintId } from './hints'
+import { fillText, hintDue, lessonOfGrammar, settled, type MomoFile, type MomoHint, type MomoHintId } from './hints'
 
 export const SEEN_KEY = 'momo-seen'
-/** so lange wartet Momo, bis die neue Übung steht */
-const DELAY_MS = 450
+/** so lange wartet Momo, bis die neue Seite steht: kurz, damit er beim Öffnen kommt und nicht erst beim ersten Tipp */
+const DELAY_MS = 150
+/** so lange nach dem Erscheinen zählen Tipps, Enter und Leertaste nicht (Sprechblase kommt nach 0,32 s, steht nach 0,58 s) … */
+export const SETTLE_MS = 500
+/** … und nach dem Blättern auf die nächste Seite */
+export const SETTLE_PAGE_MS = 250
 /** so lange dauert sein Abgang (MomoLayer.svelte) */
 const LEAVE_MS = 300
 
@@ -33,7 +39,12 @@ export interface MomoOpen {
   wave: boolean
   /** was auf Seite `page` scharf bleibt */
   spot?: (page: number) => Element | null
+  /** ab diesem Zeitpunkt (ms) blättert ein Tipp weiter (settled) */
+  readyAt: number
 }
+
+
+const reduceMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
 
 export const momo = $state({
   open: null as MomoOpen | null,
@@ -140,6 +151,7 @@ export function showMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): bo
       page: 0,
       wave: !!hint.wave,
       spot: spot ? (page) => (owners[page] ? spot(owners[page].id, owners[page].page) : null) : undefined,
+      readyAt: Date.now() + SETTLE_MS,
     }
     for (const x of shown) opts.onshow?.(x)
     return true
@@ -147,9 +159,9 @@ export function showMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): bo
 }
 
 /**
- * Hinweis nach kurzer Pause zeigen, wenn die neue Übung steht. Gibt eine Funktion zurück, die das Warten abbricht
- * (für $effect). Tippt man vorher schon etwas an oder drückt eine Taste, wartet der Hinweis auf die nächste passende
- * Stelle: Momo kommt nie mitten in eine Antwort.
+ * Hinweis nach ganz kurzer Pause zeigen, wenn die neue Seite steht. Gibt eine Funktion zurück, die das Warten abbricht
+ * (für $effect). Tippt man vorher schon etwas an oder drückt eine Taste, entfällt er hier und wartet auf die nächste
+ * passende Stelle: Momo kommt nie mitten in eine Antwort.
  */
 export function queueMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): () => void {
   if (!ids.some(momoWants)) return () => {}
@@ -170,16 +182,15 @@ export function queueMomo(ids: readonly MomoHintId[], opts: MomoOptions = {}): (
 /** weiterblättern oder schließen */
 export function nextMomo() {
   const o = momo.open
-  if (!o || momo.closing) return
-  if (o.page < o.pages.length - 1) momo.open = { ...o, page: o.page + 1 }
+  if (!o || momo.closing || !settled(o, Date.now(), reduceMotion())) return
+  if (o.page < o.pages.length - 1) momo.open = { ...o, page: o.page + 1, readyAt: Date.now() + SETTLE_PAGE_MS }
   else closeMomo()
 }
 
 /** schließen, mit kurzem Abgang (bei „Bewegung reduzieren“ sofort) */
 export function closeMomo() {
   if (!momo.open || momo.closing) return
-  const reduce = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
-  if (reduce) return dismissMomo()
+  if (reduceMotion()) return dismissMomo()
   momo.closing = true
   leaveTimer = setTimeout(dismissMomo, LEAVE_MS)
 }

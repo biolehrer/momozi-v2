@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { Exercise } from '../lesson/exercises'
-import { fillText, greetDue, hintDue, hintsForExercise, lessonHints, lessonOfGrammar, shownWords, type ExerciseContext, type MomoHintId } from './hints'
+import { fillText, greetDue, hintDue, hintsForExercise, lessonHints, lessonOfGrammar, settled, shownWords, type ExerciseContext, type MomoHintId } from './hints'
 
 const sentences: Record<string, string[]> = { s1: ['我|wo3', '是|shi4', '学生|xue2 sheng1'] }
 const sentenceWords = (id: string) => sentences[id]
@@ -167,5 +167,13 @@ describe('lessonHints', () => {
 
   it('lässt Kultur-Karten aus', () => {
     expect(walk([{ kind: 'grammar', id: 'h1-g80' }, grammar], new Set(['hallo']))).toEqual(['2:grammatik'])
+  })
+})
+
+describe('Tipps beim Hereinkommen', () => {
+  it('zählen erst ab readyAt, ohne Animationen gleich', () => {
+    expect(settled({ readyAt: 1000 }, 999)).toBe(false)
+    expect(settled({ readyAt: 1000 }, 1000)).toBe(true)
+    expect(settled({ readyAt: 1000 }, 0, true)).toBe(true)
   })
 })

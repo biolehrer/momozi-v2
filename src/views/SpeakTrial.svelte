@@ -5,15 +5,15 @@
   // Ergebnisprotokoll des Versuchs (Wort, Zielton, gemessener Ton, Daumen) bleibt im Browser. Eine Aufnahme lässt sich
   // auf Wunsch als WAV-Datei sichern.
   import { onDestroy } from 'svelte'
-  import Hanzi from '../components/Hanzi.svelte'
   import Header from '../components/Header.svelte'
   import Icon from '../components/Icon.svelte'
   import Pinyin from '../components/Pinyin.svelte'
+  import SentenceText from '../components/SentenceText.svelte'
+  import { currentPinyin } from '../lib/pinyin/pinyin-mode.svelte'
   import PitchChart, { type ChartSyllable } from '../components/speech/PitchChart.svelte'
   import { audio, sentenceAudioUrl, wordAudioUrl } from '../lib/audio/audio.svelte'
   import { course } from '../lib/course.svelte'
   import { shortMeaning } from '../lib/lesson/distractors'
-  import { sentenceParts } from '../lib/sentence'
   import { trackPitch } from '../lib/speech/pitch'
   import { mic, micSupported, playClips, loadBuffer, record, releaseAudio, stopRecording, toBuffer, type Clip } from '../lib/speech/mic.svelte'
   import { EXTRA_HINT, EXTRA_LINE, NEUTRAL_HINT, sandhiNote, soundFeedback, toneHead, toneHint } from '../lib/speech/feedback'
@@ -66,10 +66,6 @@
   const chars = $derived(word ? [...word.s] : [])
   /** Tonfarben der Zeichen („Töne farbig“), bis ein Versuch bewertet ist; danach zeigen sie die Bewertung */
   const charTones = $derived(word && app.settings.toneColors ? (coloredChars(word.s, spokenNumeric(word.s, word.n))?.map((c) => c.tone) ?? []) : [])
-  /** Silben des Satzes wie über den Zeichen in der App (wie gesprochen), für „Töne farbig“ */
-  const sentenceSyllables = $derived(
-    sentence ? sentenceParts(sentence, (k) => data.words.get(k)).flatMap((p) => (p.kind === 'word' ? p.chars.map((c) => c.syl) : [])).join(' ') : '',
-  )
 
   interface Reference {
     buffer: AudioBuffer
@@ -406,7 +402,8 @@
           <p class="py"><Pinyin tip s={word.s} n={word.n} /></p>
           <p class="muted">{shortMeaning(word.m)}</p>
         {:else if sentence}
-          <p class="hz-sentence zh" lang="zh-Hans"><Hanzi s={sentence.zh} n={sentenceSyllables} spoken /></p>
+          <!-- mit Pinyin nach der Pinyin-Stufe wie in den Übungen -->
+          <div class="hz-sentence"><SentenceText s={sentence} pinyin={currentPinyin()} size="lg" tappable={false} /></div>
           <p class="muted">{sentence.de}</p>
         {/if}
       </div>
