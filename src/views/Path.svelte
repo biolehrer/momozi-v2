@@ -101,7 +101,7 @@
   import { streak, streakRiseFrom } from '../lib/streak.svelte'
   import { miniLandscape, rollLandscape } from '../lib/path/scenery'
   import { centerOn, easeInOut, inkPath, pathMode, rollFrame, rollLayout, shelfShare, stationDots, wayPoints, type Pt } from '../lib/path/roll'
-  import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
+  import { GROW_S, JOIN_S, SINK_S, WALK_S, hasChanges, lastPath, momoStartIndex, pathChanges, rememberPath, returnTimeline, type PathSnapshot } from '../lib/path/path-return'
 
   const data = course.data!
 
@@ -365,7 +365,25 @@
   let momoFrom = $state<Pt | null>(null)
   let momoHidden = $state(false)
   let momoHop = $state(false)
-  const momoAt = $derived(momoFrom ?? momoTarget)
+  /** Station der zuerst gezeigten Rolle, von der Momo beim Zurückkommen losgeht (-1: er sitzt gleich an seiner) */
+  const firstView = untrack(() => viewId)
+  function startIndex(): number {
+    if (!view || view.id !== firstView) return -1
+    return momoStartIndex({
+      closing: closing ? view.steps.findIndex((s) => s.id === closing) : -1,
+      finale: !!finaleUnit,
+      inkFrom,
+      current: curIndex,
+      popped: !!fresh.popped && fresh.popped === view.steps[curIndex]?.id,
+      reduce: reduce(),
+    })
+  }
+  /** hat place() Momo übernommen? Bis dahin steht er schon an der Startstation (kein Aufblitzen an der neuen) */
+  let momoPlaced = $state(false)
+  const momoStart = $derived(!momoPlaced && layout ? (layout.pts[startIndex()] ?? null) : null)
+  /** Momo steht nicht an seiner Station (Start beim Zurückkommen, Sprung zum Siegel) */
+  const momoOff = $derived(momoFrom ?? momoStart)
+  const momoAt = $derived(momoOff ?? momoTarget)
   /** auf sehr niedrigen Rollen etwas kleiner, damit er nicht über den Rand ragt */
   const momoSize = $derived(paperH < 150 ? 40 : 50)
   /** so lange springt Momo von einer Station zur nächsten (.momo-on.jump) */
@@ -844,30 +862,20 @@
   /** Stellung vor dem Losgehen: so, wie place() beginnt, aber ohne Zeitgeber */
   function prePlace() {
     if (!strip || !view || !layout) return
-    const ci = closing ? view.steps.findIndex((s) => s.id === closing) : -1
-    const at = ci >= 0 ? layout.pts[ci] : undefined
+    const at = layout.pts[startIndex()]
     if (at) {
       momoFrom = at
       strip.scrollLeft = centerOn(at.x, strip.clientWidth, OFF)
-      return
-    }
-    if (finaleUnit) {
-      strip.scrollLeft = strip.scrollWidth
-      return
-    }
-    const steps = view.steps
-    const from = inkFrom >= 0 && curIndex > 0 && fresh.popped === steps[curIndex]?.id ? layout.pts[Math.max(0, inkFrom - 1)] : null
-    if (from && !reduce()) {
-      momoFrom = from
-      strip.scrollLeft = centerOn(from.x, strip.clientWidth, OFF)
-    } else strip.scrollLeft = centerOn(focusX(sel), strip.clientWidth, OFF)
+    } else if (finaleUnit) strip.scrollLeft = strip.scrollWidth
+    else strip.scrollLeft = centerOn(focusX(sel), strip.clientWidth, OFF)
   }
   function place() {
     if (!strip || !view || !layout) return
     // gerade ganz geschaffte Station: erst bei ihr stehen, bis sie sich geschlossen hat; dann hüpft Momo weiter (oder die
     // Einheit ist geschafft, dann folgt ihr Abschluss)
-    const ci = closing ? view.steps.findIndex((s) => s.id === closing) : -1
-    const at = ci >= 0 ? layout.pts[ci] : undefined
+    const start = startIndex()
+    momoPlaced = true
+    const at = closing ? layout.pts[start] : undefined
     if (at) {
       momoFrom = at
       strip.scrollLeft = centerOn(at.x, strip.clientWidth, OFF)
@@ -897,9 +905,8 @@
       return
     }
     if (finaleUnit) return void finale()
-    const steps = view.steps
-    const from = inkFrom >= 0 && curIndex > 0 && fresh.popped === steps[curIndex]?.id ? layout.pts[Math.max(0, inkFrom - 1)] : null
-    if (from && !reduce()) {
+    const from = layout.pts[start]
+    if (from) {
       momoFrom = from
       strip.scrollLeft = centerOn(from.x, strip.clientWidth, OFF)
       setTimeout(
@@ -1230,7 +1237,7 @@
               >
             {/if}
             {#if momoAt && !momoHidden && !(painting && view.id === paintUnit)}
-              <span class="momo-on" class:hop={momoHop} class:jump={momoJump} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (momoFrom ? (closing && !sunk ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
+              <span class="momo-on" class:hop={momoHop} class:jump={momoJump} out:fade={{ duration: 220 }} style:width="{momoSize}px" style:height="{momoSize}px" style:left="{momoAt.x}px" style:top="{momoAt.y - (momoOff ? (closing && !sunk ? 36 : 29) : curIndex >= 0 && view.steps[curIndex] && totalOf(view.steps[curIndex]) > 1 ? 36 : 29)}px"
                 ><span class="momo-arc"><LiveMomo size={momoSize} /></span></span
               >
             {/if}
