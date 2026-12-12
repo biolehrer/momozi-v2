@@ -224,7 +224,7 @@
       "summary": "Wer in Peking nach dem Weg fragt, hört oft 往东走 (wǎng dōng zǒu) „nach Osten gehen“ statt „nach links“.",
       "explain": [
         "Die Straßen in Peking sind wie ein Schachbrett angelegt: Fast alle großen Straßen laufen von Norden nach Süden oder von Osten nach Westen. Deshalb beschreiben viele Pekinger Wege lieber mit Himmelsrichtungen als mit links und rechts.",
-        "Die Richtungen stecken auch in Namen: Die U-Bahn hält an 天安门东 (tiān ān mén dōng) und 天安门西 (tiān ān mén xī). Die Ausgänge der U-Bahn tragen Buchstaben, und A liegt oft im Nordwesten.",
+        "Die Richtungen stecken auch in Namen: Die U-Bahn hält an 天安门东 (Tiān’ānmén Dōng) und 天安门西 (Tiān’ānmén Xī). Die Ausgänge der U-Bahn tragen Buchstaben, und A liegt oft im Nordwesten.",
         "Wer sich gar nicht mehr auskennt, sagt scherzhaft 找不着北 (zhǎo bu zháo běi): „Ich finde den Norden nicht.“"
       ],
       "patterns": [
@@ -417,10 +417,10 @@
       "level": 2,
       "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 80",
       "title": "Zehntausend: 万",
-      "summary": "Chinesisch zählt große Zahlen in Zehntausendern: 一万 (yí wàn) ist 10.000, 十万 ist 100.000.",
+      "summary": "Chinesisch zählt große Zahlen in Zehntausendern: 一万 (yíwàn) ist 10.000, 十万 ist 100.000.",
       "explain": [
         "Nach 千 (tausend) kommt eine eigene Stufe: 万 „zehntausend“. 两万 sind 20.000, 三万五千 sind 35.000.",
-        "Größere Zahlen zählt man in 万 weiter: 十万 sind 100.000, 一百万 (yì bǎi wàn) eine Million, 一千万 (yì qiān wàn) zehn Millionen.",
+        "Größere Zahlen zählt man in 万 weiter: 十万 sind 100.000, 一百万 (yìbǎi wàn) eine Million, 一千万 (yìqiān wàn) zehn Millionen.",
         "多 nach einer runden Zahl heißt „über, mehr als“: 两千多万 „über zwanzig Millionen“, 二十多岁 „über zwanzig Jahre alt“."
       ],
       "patterns": [
@@ -669,17 +669,17 @@
       "title": "Kultur: Äpfel zu Heiligabend",
       "summary": "In China schenkt man sich am 24. Dezember Äpfel, denn 苹果 klingt wie der Name des Abends.",
       "explain": [
-        "Weihnachten ist in China kein Feiertag, aber vor allem junge Leute feiern den Heiligabend gern. Er heißt 平安夜 (píng ān yè), „friedliche Nacht“; so heißt auch das Lied „Stille Nacht“ auf Chinesisch.",
-        "平 (píng) klingt wie die erste Silbe von 苹果. Darum schenkt man sich an diesem Abend Äpfel. Man nennt sie 平安果 (píng ān guǒ), „Friedensäpfel“. Sie sind einzeln in Folie oder in bunte Schachteln verpackt, manchmal steht ein Gruß direkt auf der Schale.",
-        "Freunde und Kollegen schenken sich die Äpfel gegenseitig und wünschen damit 平安 (píng ān): Ruhe und Sicherheit. Am 24. Dezember sind die verpackten Äpfel oft teurer als sonst."
+        "Weihnachten ist in China kein Feiertag, aber vor allem junge Leute feiern den Heiligabend gern. Er heißt 平安夜 (píng’ānyè), „friedliche Nacht“; so heißt auch das Lied „Stille Nacht“ auf Chinesisch.",
+        "平 (píng) klingt wie die erste Silbe von 苹果. Darum schenkt man sich an diesem Abend Äpfel. Man nennt sie 平安果 (píng’ānguǒ), „Friedensäpfel“. Sie sind einzeln in Folie oder in bunte Schachteln verpackt, manchmal steht ein Gruß direkt auf der Schale.",
+        "Freunde und Kollegen schenken sich die Äpfel gegenseitig und wünschen damit 平安 (píng’ān): Ruhe und Sicherheit. Am 24. Dezember sind die verpackten Äpfel oft teurer als sonst."
       ],
       "patterns": [
         {
-          "form": "平安夜 (píng ān yè)",
+          "form": "平安夜 (píng’ānyè)",
           "de": "Heiligabend"
         },
         {
-          "form": "平安果 (píng ān guǒ)",
+          "form": "平安果 (píng’ānguǒ)",
           "de": "Friedensapfel, Geschenk zu Heiligabend"
         }
       ],
@@ -763,7 +763,7 @@
       "explain": [
         "经常 steht nach dem Subjekt und vor dem Verb: 保罗经常跑步。 Paul läuft oft.",
         "有时 steht ebenso vor dem Verb oder am Satzanfang: 浩然有时打篮球。 Haoran spielt ab und zu Basketball. Zweimal hintereinander heißt es „mal …, mal …“: 我有时坐地铁，有时坐公交车。",
-        "Statt 有时 hört man oft auch 有时候 (yǒu shí hou); beides heißt dasselbe."
+        "Statt 有时 hört man oft auch 有时候 (yǒushíhou); beides heißt dasselbe."
       ],
       "patterns": [
         {
@@ -958,7 +958,7 @@
       "patterns": [
         {
           "form": "Verb + 了 + Objekt",
-          "de": "跑了步, 游了泳 (yóu le yǒng)"
+          "de": "跑了步, 游了泳 (yóule yǒng)"
         },
         {
           "form": "AAB",
@@ -984,19 +984,19 @@
       "level": 2,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Tanzen auf dem Platz",
-      "summary": "Abends tanzen in chinesischen Städten Gruppen auf Plätzen, meist Frauen zwischen 50 und 70. Das heißt 广场舞 (guǎng chǎng wǔ).",
+      "summary": "Abends tanzen in chinesischen Städten Gruppen auf Plätzen, meist Frauen zwischen 50 und 70. Das heißt 广场舞 (guǎngchǎngwǔ).",
       "explain": [
-        "Nach dem Abendessen, manche auch früh am Morgen, treffen sich Gruppen auf Plätzen und in Parks und tanzen zusammen zu Musik. Die Tänzerinnen nennt man vertraut 大妈 (dà mā).",
+        "Nach dem Abendessen, manche auch früh am Morgen, treffen sich Gruppen auf Plätzen und in Parks und tanzen zusammen zu Musik. Die Tänzerinnen nennt man vertraut 大妈 (dàmā).",
         "Eine Reportage der Nachrichtenagentur Xinhua schätzte 2025, dass landesweit rund 100 Millionen Menschen mittanzen, die meisten Frauen zwischen 50 und 70. Viele sagen, es mache froh und halte gesund.",
         "Nicht alle freuen sich: Nachbarn beschweren sich über die laute Musik. 2015 stellten die Behörden zwölf einheitliche Tänze vor und gaben Regeln heraus, auch gegen den Lärm."
       ],
       "patterns": [
         {
-          "form": "广场舞 (guǎng chǎng wǔ)",
+          "form": "广场舞 (guǎngchǎngwǔ)",
           "de": "Tanz auf dem Platz"
         },
         {
-          "form": "大妈 (dà mā)",
+          "form": "大妈 (dàmā)",
           "de": "ältere Frau, vertraut-freundlich"
         }
       ],
@@ -1085,7 +1085,7 @@
       "title": "Weil … deshalb: 因为 … 所以 …",
       "summary": "因为 nennt den Grund, 所以 die Folge. Oft stehen beide im Satz: 因为工作太多，所以他很累。",
       "explain": [
-        "因为 (yīn wèi) steht vor dem Grund, 所以 (suǒ yǐ) vor der Folge: 因为工作太多，所以他很累。 Weil er zu viel Arbeit hat, ist er müde.",
+        "因为 (yīnwèi) steht vor dem Grund, 所以 (suǒyǐ) vor der Folge: 因为工作太多，所以他很累。 Weil er zu viel Arbeit hat, ist er müde.",
         "Eins von beiden darf fehlen: 我不去了，因为我头疼。 Ich gehe nicht hin, weil ich Kopfschmerzen habe. 他感冒了，所以没来。 Er ist erkältet, deshalb ist er nicht gekommen.",
         "因为 kann auch allein vor einem Nomen stehen, dann heißt es „wegen“: 因为工作，他每天都很晚回家。 Wegen der Arbeit kommt er jeden Tag spät nach Hause."
       ],
@@ -1119,7 +1119,7 @@
       "title": "Aber: 但是, 但",
       "summary": "但是 und das kürzere 但 heißen „aber“ und stehen am Anfang des zweiten Satzteils.",
       "explain": [
-        "但是 (dàn shì) leitet einen Gegensatz ein: 我很累，但是我不想休息。 Ich bin müde, aber ich will mich nicht ausruhen.",
+        "但是 (dànshì) leitet einen Gegensatz ein: 我很累，但是我不想休息。 Ich bin müde, aber ich will mich nicht ausruhen.",
         "但 (dàn) ist die kurze Form und heißt dasselbe: 医院不远，但他不想去。 Das Krankenhaus ist nicht weit, aber er will nicht hin.",
         "Im Deutschen kann „aber“ auch mitten im Satz stehen („Ich bin aber müde“). 但是 und 但 stehen immer vorn im Satzteil."
       ],
@@ -1153,7 +1153,7 @@
       "title": "Schon und noch nicht: 已经 … 了, 还没 … 呢",
       "summary": "已经 … 了 heißt „schon“, 还没 … 呢 „noch nicht“.",
       "explain": [
-        "已经 (yǐ jīng) steht vor dem Verb, 了 am Ende: 他已经吃药了。 Er hat die Medizin schon genommen.",
+        "已经 (yǐjīng) steht vor dem Verb, 了 am Ende: 他已经吃药了。 Er hat die Medizin schon genommen.",
         "还没 + Verb sagt „noch nicht“, oft mit 呢 am Ende: 我还没吃饭呢。 Ich habe noch nicht gegessen. Weil 没 verneint, steht hier kein 了.",
         "Auf die Frage 你吃药了吗？ antwortet man kurz 已经吃了 oder 还没呢.",
         "还 allein vor einem Verb oder Adjektiv heißt „noch (immer)“: 我头还疼。 Mein Kopf tut noch weh."
@@ -1192,7 +1192,7 @@
       "title": "Vielleicht: 可能, … 吧？",
       "summary": "可能 vor dem Verb heißt „vielleicht, wohl“. 吧 am Ende einer Aussage macht eine Vermutung: „…, oder?“",
       "explain": [
-        "可能 (kě néng) steht nach dem Subjekt vor dem Verb: 他可能感冒了。 Er hat sich wohl erkältet.",
+        "可能 (kěnéng) steht nach dem Subjekt vor dem Verb: 他可能感冒了。 Er hat sich wohl erkältet.",
         "吧 kennst du aus Vorschlägen (我们走吧). Am Ende einer Aussage macht es eine Vermutung, man erwartet ein Ja: 你很累吧？ Du bist bestimmt müde, oder?",
         "Beides zusammen klingt noch vorsichtiger: 他可能不在家吧。 Er ist wohl nicht zu Hause."
       ],
@@ -1295,7 +1295,7 @@
       "title": "Selbst: 自己",
       "summary": "自己 heißt „selbst“ und „eigen“: 你自己看吧, 我自己的杯子.",
       "explain": [
-        "自己 (zì jǐ) nach der Person und vor dem Verb heißt „selbst“: 你自己看吧。 Schau selbst.",
+        "自己 (zìjǐ) nach der Person und vor dem Verb heißt „selbst“: 你自己看吧。 Schau selbst.",
         "Mit 的 vor einem Nomen heißt es „eigen“: 这是我自己的杯子。 Das ist meine eigene Tasse.",
         "Nach einer Präposition steht es für „sich“: 你要对自己好一点儿。 Du solltest ein bisschen netter zu dir sein."
       ],
@@ -1331,7 +1331,7 @@
       "level": 2,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Viel heißes Wasser",
-      "summary": "Ob Erkältung oder Bauchweh: In China hört man oft den Rat 多喝热水 (duō hē rè shuǐ), „Trink viel heißes Wasser!“",
+      "summary": "Ob Erkältung oder Bauchweh: In China hört man oft den Rat 多喝热水 (duō hē rèshuǐ), „Trink viel heißes Wasser!“",
       "explain": [
         "Heißes Wasser gehört in China zum Alltag. In fast jedem Amt und fast jeder Firma steht ein Spender mit heißem Wasser.",
         "Das hat eine Geschichte: In den 1950er-Jahren, mit der Hygienekampagne ab 1952, begannen Fabriken, Ämter, Schulen und sogar Kantinen auf dem Land, kostenlos abgekochtes Wasser auszugeben.",
@@ -1339,11 +1339,11 @@
       ],
       "patterns": [
         {
-          "form": "多喝热水 (duō hē rè shuǐ)",
+          "form": "多喝热水 (duō hē rèshuǐ)",
           "de": "Trink viel heißes Wasser!"
         },
         {
-          "form": "开水 (kāi shuǐ)",
+          "form": "开水 (kāishuǐ)",
           "de": "abgekochtes Wasser"
         }
       ],
@@ -1363,7 +1363,7 @@
       "title": "Gleich ist es so weit: 快要 … 了, 就要 … 了",
       "summary": "快要 … 了 heißt „bald, gleich“: Etwas passiert in Kürze. Steht eine Zeitangabe davor, sagt man 就要 … 了.",
       "explain": [
-        "快要 (kuài yào) steht vor dem Verb, 了 am Ende: 考试快要开始了。 Die Prüfung fängt gleich an.",
+        "快要 (kuàiyào) steht vor dem Verb, 了 am Ende: 考试快要开始了。 Die Prüfung fängt gleich an.",
         "Kürzer geht es mit 快 … 了 oder 要 … 了: 快下课了。 Gleich ist der Unterricht aus. 要上课了。 Gleich fängt der Unterricht an.",
         "Mit einer Zeitangabe davor steht 就要 … 了: 星期五就要开始考试了。 Schon am Freitag beginnt die Prüfung."
       ],
@@ -1630,7 +1630,7 @@
       "level": 2,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Die große Prüfung",
-      "summary": "Am Ende der Oberstufe (高中) schreiben Schülerinnen und Schüler in China den 高考 (gāo kǎo), die landesweite Aufnahmeprüfung für die Hochschulen.",
+      "summary": "Am Ende der Oberstufe (高中) schreiben Schülerinnen und Schüler in China den 高考 (gāokǎo), die landesweite Aufnahmeprüfung für die Hochschulen.",
       "explain": [
         "Seit 2003 beginnt der 高考 in der Regel am 7. Juni. 2026 dauerte er je nach Provinz zwei bis vier Tage.",
         "2026 hatten sich landesweit 12,9 Millionen Menschen angemeldet, so das Bildungsministerium.",
@@ -1638,11 +1638,11 @@
       ],
       "patterns": [
         {
-          "form": "高考 (gāo kǎo)",
+          "form": "高考 (gāokǎo)",
           "de": "Aufnahmeprüfung für die Hochschulen"
         },
         {
-          "form": "考大学 (kǎo dà xué)",
+          "form": "考大学 (kǎo dàxué)",
           "de": "die Aufnahmeprüfung für die Uni machen"
         }
       ],
@@ -1705,19 +1705,19 @@
       "level": 2,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Das Frühlingsfest",
-      "summary": "Das Frühlingsfest, 春节 (chūn jié), ist das chinesische Neujahr nach dem Mondkalender. Das Fest feiern heißt 过年 (guò nián), wörtlich „das Jahr verbringen“.",
+      "summary": "Das Frühlingsfest, 春节 (chūnjié), ist das chinesische Neujahr nach dem Mondkalender. Das Fest feiern heißt 过年 (guònián), wörtlich „das Jahr verbringen“.",
       "explain": [
         "Nach dem Mondkalender fällt das Fest jedes Jahr auf einen anderen Tag zwischen dem 21. Januar und dem 21. Februar. Für 2027 hat der Staatsrat den 5. bis 13. Februar freigegeben, neun Tage am Stück; dafür wird an zwei Sonntagen gearbeitet.",
-        "Am Neujahrsabend isst die Familie zusammen. Fisch (鱼, yú) klingt wie 余 (yú) „Überfluss“. Darum isst man ihn an diesem Abend nicht ganz auf: 年年有余 (nián nián yǒu yú), jedes Jahr mehr als genug.",
-        "Kinder bekommen zum Fest Geld von den Erwachsenen, das 压岁钱 (yā suì qián). Den Brauch gab es schon zur Zeit der Han-Dynastie. Damals waren es eigens gemachte Münzen gegen böse Geister, kein Geld zum Bezahlen."
+        "Am Neujahrsabend isst die Familie zusammen. Fisch (鱼, yú) klingt wie 余 (yú) „Überfluss“. Darum isst man ihn an diesem Abend nicht ganz auf: 年年有余 (niánnián yǒu yú), jedes Jahr mehr als genug.",
+        "Kinder bekommen zum Fest Geld von den Erwachsenen, das 压岁钱 (yāsuìqián). Den Brauch gab es schon zur Zeit der Han-Dynastie. Damals waren es eigens gemachte Münzen gegen böse Geister, kein Geld zum Bezahlen."
       ],
       "patterns": [
         {
-          "form": "过年好！(guò nián hǎo)",
+          "form": "过年好！(guònián hǎo)",
           "de": "Frohes neues Jahr!"
         },
         {
-          "form": "春节 (chūn jié)",
+          "form": "春节 (chūnjié)",
           "de": "Frühlingsfest, chinesisches Neujahr"
         }
       ],
@@ -1799,21 +1799,21 @@
       "title": "Kultur: Tante ist nicht gleich Tante",
       "summary": "Für Verwandte ist das Chinesische viel genauer als das Deutsche: Das Wort sagt, ob jemand zur Familie des Vaters oder der Mutter gehört und oft auch, ob er älter oder jünger ist.",
       "explain": [
-        "Xinyi beschreibt ihre Tante mit Wörtern, die du schon kennst: 我爸爸的姐姐. In der Familie sagt man 姑姑 (gū gu) für die Schwester des Vaters und 姑父 (gū fu) für ihren Mann.",
-        "Der ältere Bruder des Vaters ist 伯伯 (bó bo), der jüngere 叔叔 (shū shu). Der Bruder der Mutter heißt 舅舅 (jiù jiu), ihre Schwester 姨妈 (yí mā). Auch bei den Großeltern: 爷爷 und 奶奶 sind die Eltern des Vaters, die der Mutter heißen im Norden, auch in Peking, 姥爷 (lǎo ye) und 姥姥 (lǎo lao), im Süden 外公 (wài gōng) und 外婆 (wài pó). 外公 und 外婆 versteht man aber überall.",
-        "Kinder nennen Freunde der Eltern und fremde Erwachsene 叔叔 (shū shu) und 阿姨 (ā yí), so wie man im Deutschen manchmal „Onkel“ und „Tante“ sagt."
+        "Xinyi beschreibt ihre Tante mit Wörtern, die du schon kennst: 我爸爸的姐姐. In der Familie sagt man 姑姑 (gūgu) für die Schwester des Vaters und 姑父 (gūfu) für ihren Mann.",
+        "Der ältere Bruder des Vaters ist 伯伯 (bóbo), der jüngere 叔叔 (shūshu). Der Bruder der Mutter heißt 舅舅 (jiùjiu), ihre Schwester 姨妈 (yímā). Auch bei den Großeltern: 爷爷 und 奶奶 sind die Eltern des Vaters, die der Mutter heißen im Norden, auch in Peking, 姥爷 (lǎoye) und 姥姥 (lǎolao), im Süden 外公 (wàigōng) und 外婆 (wàipó). 外公 und 外婆 versteht man aber überall.",
+        "Kinder nennen Freunde der Eltern und fremde Erwachsene 叔叔 (shūshu) und 阿姨 (āyí), so wie man im Deutschen manchmal „Onkel“ und „Tante“ sagt."
       ],
       "patterns": [
         {
-          "form": "姑姑 (gū gu)",
+          "form": "姑姑 (gūgu)",
           "de": "Schwester des Vaters"
         },
         {
-          "form": "舅舅 (jiù jiu)",
+          "form": "舅舅 (jiùjiu)",
           "de": "Bruder der Mutter"
         },
         {
-          "form": "大姨 (dà yí), 二姨 (èr yí) … 小姨 (xiǎo yí)",
+          "form": "大姨 (dàyí), 二姨 (èryí) … 小姨 (xiǎoyí)",
           "de": "so redet man die Schwestern der Mutter an: die älteste 大姨, dann 二姨 und so weiter, die jüngste 小姨"
         }
       ],
@@ -1893,7 +1893,7 @@
       "explain": [
         "正 + Verb + 着 + 呢: Es läuft gerade. 奶奶正做着鱼呢。 Oma bereitet gerade den Fisch zu.",
         "Verb + 着 + Verb: Die erste Handlung läuft nebenher. 爷爷坐着看电视。 Opa sitzt und sieht fern. 他们笑着说再见。 Sie verabschieden sich lachend.",
-        "Zwei Handlungen laufen nebeneinander: 他们吃着饭，说着话 (tā men chī zhe fàn shuō zhe huà). Sie essen und reden dabei."
+        "Zwei Handlungen laufen nebeneinander: 他们吃着饭，说着话 (tāmen chīzhe fàn shuōzhe huà). Sie essen und reden dabei."
       ],
       "patterns": [
         {
@@ -1922,11 +1922,11 @@
       "id": "h2-g56",
       "level": 2,
       "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 100, 79",
-      "title": "Wie man es tut: 慢慢地, 高高兴兴地 (gāo gāo xìng xìng de)",
+      "title": "Wie man es tut: 慢慢地, 高高兴兴地 (gāogāoxìngxìng de)",
       "summary": "地 (de) steht zwischen einer Beschreibung und dem Verb und sagt, wie man etwas tut: 慢慢地吃 „langsam essen“.",
       "explain": [
         "Vor 地 steht oft ein Adjektiv mit 很 oder eine Verdopplung: 很快地, 慢慢地. 你慢慢地说，我听着呢。 Sprich langsam, ich höre zu.",
-        "Zweisilbige Adjektive verdoppelt man Silbe für Silbe: 高兴 → 高高兴兴 (gāo gāo xìng xìng). 我们高高兴兴地过年。 Wir feiern fröhlich Neujahr.",
+        "Zweisilbige Adjektive verdoppelt man Silbe für Silbe: 高兴 → 高高兴兴 (gāogāoxìngxìng). 我们高高兴兴地过年。 Wir feiern fröhlich Neujahr.",
         "地 und 得 klingen beide „de“: 地 steht vor dem Verb und sagt, wie man es tut. 得 steht nach dem Verb und bewertet: 他说得很快。"
       ],
       "patterns": [
@@ -2097,10 +2097,10 @@
       "id": "h2-g61",
       "level": 2,
       "ref": "HSK-Lehrplan 2025, Stufe 2: Nr. 101, 144, 83",
-      "title": "Schon einmal: 去过 (qù guo)",
+      "title": "Schon einmal: 去过 (qùguo)",
       "summary": "Ein leises guo nach dem Verb sagt: Das hast du schon einmal erlebt. 你去过长城吗？ „Warst du schon einmal auf der Großen Mauer?“",
       "explain": [
-        "去过 (qù guo) heißt „schon einmal dort gewesen“, 吃过 (chī guo) „schon einmal gegessen“: 你吃过包子吗？ Hast du schon einmal Baozi gegessen?",
+        "去过 (qùguo) heißt „schon einmal dort gewesen“, 吃过 (chīguo) „schon einmal gegessen“: 你吃过包子吗？ Hast du schon einmal Baozi gegessen?",
         "Verneint mit 没: 哥哥没去过长城。 Mein Bruder war noch nie auf der Großen Mauer.",
         "Wie oft: Zahl + 次 steht nach dem Verb. 我去过两次。 Ich war schon zweimal da. Das geht auch bei Gewohntem: 我一周去一次超市。 Ich gehe einmal pro Woche in den Supermarkt.",
         "第一次 heißt „zum ersten Mal“: 这是哥哥第一次来中国。 Mein Bruder ist zum ersten Mal in China.",
@@ -2108,11 +2108,11 @@
       ],
       "patterns": [
         {
-          "form": "Verb + guo, etwa 去过 (qù guo)",
+          "form": "Verb + guo, etwa 去过 (qùguo)",
           "de": "schon einmal …"
         },
         {
-          "form": "没 + Verb + guo, etwa 没去过 (méi qù guo)",
+          "form": "没 + Verb + guo, etwa 没去过 (méi qùguo)",
           "de": "noch nie …"
         },
         {
@@ -2138,18 +2138,18 @@
       "level": 2,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Wer nicht auf der Mauer war …",
-      "summary": "Die Große Mauer heißt 长城 (Cháng chéng), „lange Mauer“.",
+      "summary": "Die Große Mauer heißt 长城 (Chángchéng), „lange Mauer“.",
       "explain": [
-        "不到长城非好汉 (bú dào Cháng chéng fēi hǎo hàn): „Wer nicht auf der Großen Mauer war, ist kein echter Held.“ Die Zeile stammt aus einem Gedicht, das Mao Zedong im Oktober 1935 auf dem Langen Marsch schrieb. Heute ist sie eine bekannte Redensart.",
+        "不到长城非好汉 (bú dào Chángchéng fēi hǎohàn): „Wer nicht auf der Großen Mauer war, ist kein echter Held.“ Die Zeile stammt aus einem Gedicht, das Mao Zedong im Oktober 1935 auf dem Langen Marsch schrieb. Heute ist sie eine bekannte Redensart.",
         "Alle Abschnitte aus vielen Dynastien zusammen sind nach einer Erhebung von 2012 gut 21 000 Kilometer lang. Die Mauer der Ming-Zeit allein misst rund 8 850 Kilometer."
       ],
       "patterns": [
         {
-          "form": "长城 (Cháng chéng)",
+          "form": "长城 (Chángchéng)",
           "de": "die Große Mauer"
         },
         {
-          "form": "不到长城非好汉 (bú dào Cháng chéng fēi hǎo hàn)",
+          "form": "不到长城非好汉 (bú dào Chángchéng fēi hǎohàn)",
           "de": "Wer nicht auf der Mauer war, ist kein echter Held."
         }
       ],
@@ -2270,14 +2270,14 @@
       "level": 2,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Lange Nudeln zum Geburtstag",
-      "summary": "Zum Geburtstag isst man in China gern 长寿面 (cháng shòu miàn), „Nudeln für ein langes Leben“.",
+      "summary": "Zum Geburtstag isst man in China gern 长寿面 (chángshòumiàn), „Nudeln für ein langes Leben“.",
       "explain": [
         "Lange Nudeln stehen für ein langes Leben. Oft ist es nur eine einzige, sehr lange Nudel in der Schale, und man versucht, sie beim Essen nicht zu zerreißen.",
         "Eine Legende erklärt den Brauch mit einem Wortspiel: 面 (miàn) heißt auch „Gesicht“. Ein langes Gesicht sollte ein langes Leben bedeuten, und so wünscht man es sich mit langen Nudeln."
       ],
       "patterns": [
         {
-          "form": "长寿面 (cháng shòu miàn)",
+          "form": "长寿面 (chángshòumiàn)",
           "de": "Nudeln für ein langes Leben"
         },
         {

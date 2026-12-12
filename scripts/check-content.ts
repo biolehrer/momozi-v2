@@ -19,6 +19,7 @@ import { checkWordParts } from './content/parts-rules.ts'
 import { checkWordUsage } from './content/usage-rules.ts'
 import { checkWordMeanings } from './content/meaning-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
+import { checkParenPinyinIn } from './content/paren-pinyin-rules.ts'
 import { checkPlans, courseIndex, type CourseFiles } from './content/plan-rules.ts'
 import { checkGrammarPractice } from './content/practice-rules.ts'
 import { checkRecap, type RecapLessons } from './content/recap-rules.ts'
@@ -329,6 +330,19 @@ if (files.includes(MOMO))
 const SOUND_TEMPLATES = 'public/data/speech/silben.json'
 if (files.includes(SOUND_TEMPLATES))
   section('Lautvorlagen (Sprechübung)', () => checkSoundTemplates(SOUND_TEMPLATES, readJson(SOUND_TEMPLATES), readings, exceptions))
+
+// Pinyin in Klammern in Erklärtexten („高考 (gāokǎo)“): passt zu den Zeichen, Wörter zusammen, Grundform der Töne
+// (Regeln: scripts/content/paren-pinyin-rules.ts, getrennte Wörter mit Grund: scripts/content/paren-pinyin-apart.json)
+section('Pinyin in Klammern', () => {
+  const words = new Set([...hsk.values()].map((h) => h.word.s).filter((s) => [...s].length > 1))
+  if (files.includes(EXTRA)) for (const w of readJson<{ words?: Word[] }>(EXTRA).words ?? []) if ([...w.s].length > 1) words.add(w.s)
+  const apart = new Set(Object.keys(readJson<Record<string, string>>('scripts/content/paren-pinyin-apart.json')).filter((k) => !k.startsWith('_')))
+  const content = files.filter((f) => /^content\/.+\.json$/.test(f))
+  return {
+    summary: `${content.length} Dateien`,
+    problems: content.flatMap((f) => checkParenPinyinIn(f, readJson(f), { readings, exceptions, words, apart })),
+  }
+})
 
 // Strichdaten für „Zeichen üben“ (Regeln: scripts/content/stroke-rules.ts): für jedes Zeichen in `write` der Lektionen;
 // fehlende bei den übrigen Wörtern der Listen nur als Hinweis
