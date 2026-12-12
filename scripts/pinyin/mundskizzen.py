@@ -2,6 +2,7 @@
 # Zeichnet die Bilder als SVG von Hand aus Pfaden: Kopf im Schnitt (Zunge rosa, Luft hellblau), Lippen von vorn, Blatt
 # vor dem Mund. Je Laut ein eigenes Bild; ein Pfeil = wenig Luft (unbehaucht), drei Pfeile = kräftiger Hauch
 # (behaucht), Wellenlinie = Luft zischt durch einen Spalt; der gelbe Ring zeigt, wo die Zunge anliegt.
+# Behauchte Laute (p, c, ch, q) bewegen den Hauch beim Erscheinen zweimal (Abschnitt „Hauch in Bewegung“).
 # Neu schreiben: MUND_OUT=public/pinyin/mund python3 scripts/pinyin/mundskizzen.py
 # Vorschau aller Bilder als HTML: MUND_PREVIEW=vorschau.html python3 scripts/pinyin/mundskizzen.py
 SKIN='#f2dccb'; SKIN2='#ead0bd'; SKIN_LINE='#b08a74'
@@ -74,14 +75,45 @@ def front(kind):
                      for dx,y0,dy in ((-11,48.5,2),(-4,46.5,2),(4,46.5,2),(11,48.5,2),(-11,78,-2),(-4,80,-2),(4,80,-2),(11,78,-2)))
            + f'<path d="M71,74.5 C75,76.5 85,76.5 89,74.5" stroke="#fff" stroke-opacity="0.35" stroke-width="2" fill="none" stroke-linecap="round"/>')
     return f'<svg viewBox="0 0 160 120" width="150" height="112">{g}{face}{m}</svg>'
+# ---- Hauch in Bewegung (p, c, ch, q) ----
+# Behauchte Laute zeigen den Hauch zweimal als Stoß aus dem Mund (bei p weht er das Blatt weg), dann bleibt das Bild in
+# der ruhenden Lage stehen, die es ohne Bewegung auch hat. Kein Dauer-Loop: Die Bewegung läuft beim Erscheinen des Bildes
+# (Etappe, Rückmeldung) und beim Öffnen im großen Fenster je einmal. SMIL statt CSS, weil iOS-Safari den Pfad `d` nur so
+# zwischen zwei Formen bewegt; bei „Bewegung reduzieren“ zeigt die Datei nur das ruhende Bild.
+PUFF_DUR=3.2
+PAPER_STRAIGHT='M12,50 C12,72 12.5,96 12.5,120 L9.5,120 C9.5,96 9,72 9,50 Z'
+PAPER_SWUNG='M12,50 C10,64 4,78 -10,88 L-12,84 C1,75 7,62 9,50 Z'
+PAPER_TIMES='0;0.14;0.3;0.42;0.6;0.7;0.86;1'
+# Luft: unsichtbar am Mund, schiebt sich hinaus und verweht, beim zweiten Mal bleibt sie in der ruhenden Lage stehen
+GUST_TIMES='0;0.08;0.12;0.3;0.42;0.56;0.6;0.76;1'
+MOTION_STYLE='<style>.st{display:none}@media (prefers-reduced-motion: reduce){.mv{display:none}.st{display:inline}}</style>'
+def splines(times):
+    return ';'.join(['0.4 0 0.3 1'] * (len(times.split(';')) - 1))
+def moving(still, moved):
+    """ruhendes Bild für „Bewegung reduzieren“, sonst das bewegte"""
+    return f'<g class="st">{still}</g><g class="mv">{moved}</g>'
+def gust(inner, start, end):
+    """Luftpfeile als Stoß: von `start` (am Mund, Verschiebung in x) nach `end`, zweimal, dann ruhend bei 0"""
+    tx=f'{start} 0;{start} 0;{start*0.8:g} 0;{end*0.25:g} 0;{end} 0;{start} 0;{start*0.8:g} 0;0 0;0 0'
+    op='0;0;1;1;0;0;1;1;1'
+    return (f'<g opacity="1">{inner}'
+            f'<animateTransform attributeName="transform" type="translate" dur="{PUFF_DUR}s" fill="freeze" keyTimes="{GUST_TIMES}" values="{tx}"/>'
+            f'<animate attributeName="opacity" dur="{PUFF_DUR}s" fill="freeze" keyTimes="{GUST_TIMES}" values="{op}"/></g>')
 def puff(p):
     n[0]+=1; i=n[0]
     face=(f'<path d="{HEAD}" fill="url(#skin{i})"/><path d="{UPPER_LIP}" fill="url(#lip{i})"/>'
           f'<path d="{LOWER_LIP.replace("C55,94.6","C55,94.6")}" fill="url(#lip{i})"/>'
           f'<path d="{HEAD}" fill="none" stroke="{SKIN_LINE}" stroke-width="1.6" stroke-linejoin="round"/>')
     if p:
-        paper=(f'<path d="M12,50 C10,64 4,78 -10,88 L-12,84 C1,75 7,62 9,50 Z" fill="#fbf7ef" stroke="#c9bba8" stroke-width="1.2" stroke-linejoin="round"/>')
+        # p: Der Hauch kommt zweimal aus dem Mund und weht das Blatt weg, dann bleibt das Bild so stehen (moving)
+        still=(f'<path d="{PAPER_SWUNG}" fill="#fbf7ef" stroke="#c9bba8" stroke-width="1.2" stroke-linejoin="round"/>')
+        moved=(f'<path d="{PAPER_SWUNG}" fill="#fbf7ef" stroke="#c9bba8" stroke-width="1.2" stroke-linejoin="round">'
+               f'<animate attributeName="d" dur="{PUFF_DUR}s" fill="freeze" calcMode="spline" keyTimes="{PAPER_TIMES}" keySplines="{splines(PAPER_TIMES)}" '
+               f'values="{PAPER_STRAIGHT};{PAPER_STRAIGHT};{PAPER_SWUNG};{PAPER_SWUNG};{PAPER_STRAIGHT};{PAPER_STRAIGHT};{PAPER_SWUNG};{PAPER_SWUNG}"/></path>')
         a=''.join(air(f'M38,{y} C34,{y-2.5} 31,{y+2.5} 27,{y} C24,{y-2} 21,{y+1.5} 17,{y}', i, 2.2) for y in (88,95,102))
+        return (f'<svg viewBox="-30 30 130 120" width="150" height="138">{defs(i)}{MOTION_STYLE}<clipPath id="pc{i}"><rect x="-30" y="30" width="126" height="120"/></clipPath><g clip-path="url(#pc{i})">{face}</g>'
+                f'{moving(still, moved)}<circle cx="10.5" cy="49" r="2.6" fill="#9a8a76"/>{moving(a, gust(a, 10, -8))}'
+                f'<rect x="-30" y="30" width="130" height="120" fill="url(#fade{i})"/><rect x="-30" y="30" width="130" height="120" fill="url(#fadeb{i})"/></svg>')
     else:
         paper=(f'<path d="M12,50 C12,72 12.5,96 12.5,120 L9.5,120 C9.5,96 9,72 9,50 Z" fill="#fbf7ef" stroke="#c9bba8" stroke-width="1.2" stroke-linejoin="round"/>'); a=''
     return (f'<svg viewBox="-30 30 130 120" width="150" height="138">{defs(i)}<clipPath id="pc{i}"><rect x="-30" y="30" width="126" height="120"/></clipPath><g clip-path="url(#pc{i})">{face}</g>{paper}'
@@ -142,8 +174,9 @@ def panel(name):
     n[0]+=1; i=n[0]
     tg, kind, arrows, (rx,ry) = panels[name]
     extra = ring(rx,ry)
-    extra += puffs(arrows, i) if kind=='contact' else hiss(HISS[name], i)
-    return (f'<svg viewBox="22 34 180 150" width="320" height="267">{defs(i)}<g clip-path="url(#frame{i})">'
+    if kind=='contact' and arrows==3: extra += moving(puffs(3, i), gust(puffs(3, i), 6, -12))
+    else: extra += puffs(arrows, i) if kind=='contact' else hiss(HISS[name], i)
+    return (f'<svg viewBox="22 34 180 150" width="320" height="267">{defs(i)}{MOTION_STYLE if arrows==3 else ""}<g clip-path="url(#frame{i})">'
             f'{base(i)}{tongue(tg,i)}{front_parts(i)}{extra}'
             f'<rect x="22" y="34" width="180" height="150" fill="url(#fade{i})"/><rect x="22" y="34" width="180" height="150" fill="url(#fadeb{i})"/></g></svg>')
 W,H,G=180,150,10

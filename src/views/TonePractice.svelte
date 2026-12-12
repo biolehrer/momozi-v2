@@ -6,8 +6,9 @@
   // Falsch erkannte Wörter kommen am Ende der Runde noch einmal. Keine XP, die Übung zählt für die Tagesserie.
   // Runde einer Etappe unter „Töne“ (#/toene-ueben?etappe=…, lib/tones/tone-stages.ts): je nach Etappe einzelne Töne,
   // Tonpaare (auch nur ein Teil davon, etwa Wörter mit 不 und 一), „Hör den Unterschied“ (ein Wort aus einem Wortpaar
-  // wie 买/卖 erklingt, man wählt es) oder „Wo steht das Tonzeichen?“ (Silbe und Ton gegeben, die richtige Schreibweise
-  // wählen; geht auch ohne Ton). Am Ende hakt sie die Etappe ab und führt zur nächsten.
+  // wie 买/卖 erklingt, man wählt es) oder „Wo steht das Tonzeichen?“ (Silbe und Ton gegeben, das Zeichen auf den
+  // richtigen Vokal ziehen oder ihn antippen, components/tones/MarkPlacer.svelte; geht auch ohne Ton). Am Ende hakt sie
+  // die Etappe ab und führt zur nächsten.
   // Verwechslungen (lib/tones/tone-confusions.ts): Jede Runde meldet ihre Antworten (einzelne Töne, beide Silben der Tonpaare,
   // Wortpaare); hält jemand zwei Töne oft füreinander, bietet der Abschluss eine gezielte Runde nur mit diesen beiden an
   // (#/toene-ueben?verwechslung=2-3). Nach einem falschen Ton sagt ein Satz, woran man die beiden unterscheidet.
@@ -20,6 +21,7 @@
   import Pinyin from '../components/Pinyin.svelte'
   import SpeakButton from '../components/SpeakButton.svelte'
   import ToneContour from '../components/tones/ToneContour.svelte'
+  import MarkPlacer from '../components/tones/MarkPlacer.svelte'
   import { audio, hasWordAudio, playKey, preloadKeys, stopAudio, wordAudioFile } from '../lib/audio/audio.svelte'
   import { course } from '../lib/course.svelte'
   import { haptic } from '../lib/haptics'
@@ -58,7 +60,7 @@
   } from '../lib/tones/tone-pairs'
   import { finishToneStage, loadToneProgress, recordToneAnswers, toneConfusions } from '../lib/tones/tone-progress.svelte'
   import { confusionRound, parsePair, topConfusion, type ToneAnswer } from '../lib/tones/tone-confusions'
-  import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, type ToneDrillKind } from '../lib/tones/tone-stages'
+  import { contrastOf, contrastRound, firstTonesFor, markRound, markRule, markSpots, pairStagePool, type ToneDrillKind } from '../lib/tones/tone-stages'
 
   const ROUND = 10
   const CHOICES = [1, 2, 3, 4] as const
@@ -80,8 +82,10 @@
   let confusedAfter = $state.raw<readonly [ToneNumber, ToneNumber] | null>(null)
   /** Tonpaare statt einzelner Silben */
   const pairs = kind === 'pairs'
-  /** Wahl zwischen Wörtern (Wortpaar) oder Schreibweisen (Tonzeichen) statt zwischen Tönen */
-  const listChoice = kind === 'contrast' || kind === 'marks'
+  /** Wahl zwischen Wörtern (Wortpaar) statt zwischen Tönen */
+  const listChoice = kind === 'contrast'
+  /** Tonzeichen auf einen Vokal setzen (`picked` ist dann die Stelle in der Silbe) */
+  const placing = kind === 'marks'
   let rng = makeRng(seedFrom(`toene:${Date.now()}`))
 
   let drill = $state.raw<ToneDrill | null>(null)
@@ -97,8 +101,9 @@
   let pairAudio = new Map<string, { main: boolean; near: NearTones }>()
   let options = $state.raw<PairTones[]>([])
   let picked = $state<number | null>(null)
-  // Wortpaar: die Wörter des Paars; Tonzeichen: die Schreibweisen, `right` die richtige
+  // Wortpaar: die Wörter des Paars; Tonzeichen: Buchstaben und Vokale der Silbe, `right` die richtige Schreibweise
   let choiceList = $state.raw<string[]>([])
+  let spots = $state.raw<ReturnType<typeof markSpots>>(null)
   let right = $state('')
   // erste Übung des Tages: Die Serie zählt sichtbar weiter, die Anzeige leuchtet kurz auf
   const streakRise = $derived(streakStarted ? streakStep(streak) : undefined)
@@ -154,9 +159,9 @@
     }
     if (kind === 'contrast') choiceList = contrastOf(data.tones?.contrasts ?? [], current) ?? []
     if (kind === 'marks') {
-      const c = markChoices(syllablesOfKey(current)[0] ?? '')
-      right = c?.right ?? ''
-      choiceList = c ? shuffle([c.right, ...c.wrong.slice(0, 2)], rng) : []
+      const syl = syllablesOfKey(current)[0] ?? ''
+      spots = markSpots(syl)
+      right = spots ? numSyllableToMarked(syl) : ''
     }
     if (app.settings.autoplay && (kind !== 'marks' || hasWordAudio(current))) play(current)
     for (const k of drill.queue.slice(drill.pos + 1, drill.pos + 3)) preloadKeys([k], pairs && !!pairAudio.get(k)?.main)
@@ -168,7 +173,7 @@
   /** Silben mit Ton, wie sie gesprochen werden (für die Auflösung) */
   const spokenSyllables = $derived(current && answer ? pairPinyin(current, answer).split(' ') : [])
   const same = (a: PairTones, b: PairTones) => a[0] === b[0] && a[1] === b[1]
-  const answered = $derived(pairs || listChoice ? picked !== null : !!chosen)
+  const answered = $derived(pairs || listChoice || placing ? picked !== null : !!chosen)
   /** Silbe ohne Ton in Zahlenschreibweise ("mai", "nv") */
   const bare = $derived(current ? (syllablesOfKey(current)[0] ?? '').replace(/[1-5]$/, '') : '')
   const withTone = (t: number) => numSyllableToMarked(`${bare}${t}`)
@@ -200,17 +205,28 @@
     if (!ok && current && app.settings.autoplay) play(current)
   }
 
-  /** Wortpaar oder Tonzeichen: Möglichkeit i gewählt */
+  /** Wortpaar: Möglichkeit i gewählt */
   function pickChoice(i: number) {
     if (picked !== null || !drill || !current || !choiceList[i]) return
-    const ok = kind === 'contrast' ? choiceList[i] === current : choiceList[i] === right
+    const ok = choiceList[i] === current
     picked = i
     chosenAt = performance.now()
     haptic(ok ? 'good' : 'bad')
-    drill = answerDrill(drill, ok, kind === 'marks' ? [] : undefined)
-    // Wortpaar: Die beiden Wörter unterscheiden sich nur im Ton, also zählt die Wahl wie eine Wahl zwischen Tönen
+    drill = answerDrill(drill, ok)
+    // Die beiden Wörter unterscheiden sich nur im Ton, also zählt die Wahl wie eine Wahl zwischen Tönen
     const [target, chosenTone] = [singleTone(current), singleTone(choiceList[i])]
-    if (kind === 'contrast' && target && chosenTone) answers.push({ target, picked: chosenTone })
+    if (target && chosenTone) answers.push({ target, picked: chosenTone })
+    if (!ok && app.settings.autoplay && hasWordAudio(current)) play(current)
+  }
+
+  /** Tonzeichen auf die Stelle i der Silbe gesetzt (zählt nicht als Wahl zwischen Tönen) */
+  function place(i: number) {
+    if (picked !== null || !drill || !current || !spots?.vowels.includes(i)) return
+    const ok = i === spots.right
+    picked = i
+    chosenAt = performance.now()
+    haptic(ok ? 'good' : 'bad')
+    drill = answerDrill(drill, ok, [])
     if (!ok && app.settings.autoplay && hasWordAudio(current)) play(current)
   }
 
@@ -264,6 +280,7 @@
     if (!answered && n >= 1 && n <= 4) {
       if (pairs) pick(n - 1)
       else if (listChoice) pickChoice(n - 1)
+      else if (placing && spots?.vowels[n - 1] !== undefined) place(spots.vowels[n - 1])
       else if (toneChoices.includes(n as ToneNumber)) choose(n as ToneNumber)
     }
     // kurz warten, damit dieselbe Taste nicht gleich die Rückmeldung überspringt
@@ -277,8 +294,10 @@
     pairs
       ? picked !== null && !!answer && same(options[picked], answer)
       : listChoice
-        ? picked !== null && choiceList[picked] === (kind === 'contrast' ? current : right)
-        : chosen !== null && chosen === tone,
+        ? picked !== null && choiceList[picked] === current
+        : placing
+          ? picked !== null && picked === spots?.right
+          : chosen !== null && chosen === tone,
   )
   const choiceWord = (k: string) => data.words.get(k)
   /** Hinweis, woran man zwei Töne unterscheidet (content/toene.json, confusions) */
@@ -377,7 +396,7 @@
           {/if}
         </div>
       </div>
-    {:else if !current || !word || (pairs ? !answer : listChoice ? !choiceList.length : !tone)}
+    {:else if !current || !word || (pairs ? !answer : listChoice ? !choiceList.length : placing ? !spots : !tone)}
       <div class="empty">
         <p>
           {!data.tones || (pairs && !data.tones.pairs?.length)
@@ -388,39 +407,44 @@
         </p>
         <button class="btn primary" onclick={leave}>Zurück</button>
       </div>
+    {:else if placing && spots}
+      {#key step}
+        <div class="card-in">
+        <div class="ex thumb">
+          <div class="ex-side">
+            <p class="ex-label">Wo steht das Tonzeichen?</p>
+          </div>
+          <div class="ex-stage mark-stage">
+            <MarkPlacer letters={spots.letters} vowels={spots.vowels} right={spots.right} tone={spots.tone} {picked} onpick={place}>
+              {#snippet head()}
+                <span class="mark-word">
+                  <span class="zh mark-hz" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
+                  {#if audio.ready && hasWordAudio(current!)}
+                    <SpeakButton size="sm" label="Anhören" onclick={() => play(current!)} active={audio.playing === current} />
+                  {/if}
+                </span>
+              {/snippet}
+            </MarkPlacer>
+          </div>
+        </div>
+        </div>
+      {/key}
     {:else if listChoice}
       {#key step}
         <div class="card-in">
         <div class="ex thumb sheet-room">
           <div class="ex-side">
-          {#if kind === 'contrast'}
             <p class="ex-label">Welches Wort hörst du?</p>
             <div class="prompt">
               <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => play(current!)} active={audio.playing === current} />
               {@render hint()}
             </div>
-          {:else}
-            {@const syl = syllablesOfKey(current)[0] ?? ''}
-            <p class="ex-label">Wo steht das Tonzeichen?</p>
-            <div class="prompt mark-prompt">
-              <span class="zh mark-hz" lang="zh-Hans"><Hanzi s={word.s} n={word.n} /></span>
-              <span class="mark-ask">
-                <span class="mark-bare">{syl.replace(/[1-5]$/, '').replace(/v/g, 'ü')}</span>
-                <span class="muted">+</span>
-                <ToneContour tone={singleTone(current) ?? 1} size={34} />
-                <span class="muted">{singleTone(current)}. Ton</span>
-              </span>
-              {#if audio.ready && hasWordAudio(current)}
-                <SpeakButton size="sm" label="Anhören" onclick={() => play(current!)} active={audio.playing === current} />
-              {/if}
-            </div>
-          {/if}
           </div>
           <div class="ex-stage">
           <div class="choices" class:two={choiceList.length === 2} class:three={choiceList.length === 3}>
             {#each choiceList as c, i (c)}
-              {@const good = kind === 'contrast' ? c === current : c === right}
-              {@const w = kind === 'contrast' ? choiceWord(c) : undefined}
+              {@const good = c === current}
+              {@const w = choiceWord(c)}
               <button
                 class="option choice"
                 class:good={answered && good}
@@ -533,7 +557,7 @@
     {/if}
   </div>
 
-  {#if answered && word && (tone || answer || listChoice) && !finished}
+  {#if answered && word && (tone || answer || listChoice || placing) && !finished}
     <FeedbackSheet
       tone={correct ? 'good' : 'bad'}
       title={correct
@@ -699,7 +723,7 @@
     font-size: 1.25rem;
     white-space: nowrap;
   }
-  /* Wortpaar: Zeichen groß, darunter Pinyin und Bedeutung; Tonzeichen: Silbe ohne Ton und der Ton */
+  /* Wortpaar: Zeichen groß, darunter Pinyin und Bedeutung */
   .confused {
     width: 100%;
     max-width: 420px;
@@ -743,23 +767,20 @@
   .small-py {
     font-size: 1.1rem;
   }
-  .mark-prompt {
-    flex-direction: column;
-    gap: 6px;
-  }
-  .mark-hz {
-    font-size: 3rem;
-    line-height: 1.1;
-  }
-  .mark-ask {
+  .mark-word {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    font-size: 1.15rem;
+    gap: 10px;
   }
-  .mark-bare {
-    font-size: 1.8rem;
-    font-weight: 600;
+  .mark-hz {
+    font-size: 3.4rem;
+    line-height: 1.1;
+  }
+  /* Tonzeichen setzen: Die Silbe steht oben, das Zeichen unten im Daumenbereich */
+  .mark-stage {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
   }
   .fb-note {
     margin: 8px 0 0;

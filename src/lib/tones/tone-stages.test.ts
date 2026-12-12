@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { makeRng } from '../rng.ts'
-import { contrastOf, contrastRound, firstTonesFor, markChoices, markRound, markRule, pairStagePool, speakWords } from './tone-stages.ts'
+import { contrastOf, contrastRound, firstTonesFor, markChoices, markedLetter, markRound, markRule, markSpots, pairStagePool, speakWords } from './tone-stages.ts'
 import { pairOptions } from './tone-pairs.ts'
 
 const PAIRS = [
@@ -110,5 +110,28 @@ describe('speakWords', () => {
     expect(new Set(speakWords([3], keys, makeRng(1)))).toEqual(new Set(['我|wo3', '你|ni3']))
     expect(speakWords(undefined, keys, makeRng(1))).toEqual([])
     expect(speakWords([4], keys, makeRng(1))).toEqual([])
+  })
+})
+
+describe('markSpots', () => {
+  it('nennt Buchstaben, Vokale und den Vokal mit dem Zeichen', () => {
+    expect(markSpots('qian2')).toEqual({ letters: ['q', 'i', 'a', 'n'], vowels: [1, 2], right: 2, tone: 2 })
+    expect(markSpots('you3')).toEqual({ letters: ['y', 'o', 'u'], vowels: [1, 2], right: 1, tone: 3 })
+    expect(markSpots('gui4')?.right).toBe(2)
+    expect(markSpots('liu4')?.right).toBe(2)
+    expect(markSpots('jiao1')).toMatchObject({ vowels: [1, 2, 3], right: 2 })
+    expect(markSpots('xue2')).toMatchObject({ letters: ['x', 'u', 'e'], right: 2 })
+  })
+  it('ü mit Punkten bleibt ein Ziel', () => {
+    expect(markSpots('nve4')).toEqual({ letters: ['n', 'ü', 'e'], vowels: [1, 2], right: 2, tone: 4 })
+  })
+  it('leer bei nur einem Vokal oder ohne Ton', () => {
+    expect(markSpots('ma3')).toBeNull()
+    expect(markSpots('hao5')).toBeNull()
+  })
+  it('setzt das Zeichen auf einen Buchstaben', () => {
+    expect(markedLetter('a', 2)).toBe('á')
+    expect(markedLetter('ü', 3)).toBe('ǚ')
+    expect(markedLetter('n', 2)).toBe('n')
   })
 })

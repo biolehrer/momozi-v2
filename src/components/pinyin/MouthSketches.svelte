@@ -6,6 +6,8 @@
   // (ein winziges Bild hilft dort niemandem); `only`: nur die Bilder dieser Laute. Gestaltung der Skizzen: farbig mit
   // rosa Zunge, Luft als hellblaue wellige Pfeile, gedämpfte Farben, runde Formen, schmale Lippen; je Laut ein Bild,
   // Luftstärke als Zahl der Pfeile, Zungenstellungen deutlich verschieden.
+  // Bei behauchten Lauten (p, c, ch, q) bewegt sich der Hauch beim Erscheinen zweimal, dann steht das Bild still; das
+  // steckt ganz in den SVG-Dateien (scripts/pinyin/mundskizzen.py), auch die Ruhe bei „Bewegung reduzieren“.
   import SketchViewer from './SketchViewer.svelte'
   import { sketchSlides, type MouthSketch } from '../../lib/pinyin/pinyin-course'
   import { plainSoundHint } from '../../lib/pinyin/sound-hint'
