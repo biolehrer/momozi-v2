@@ -66,6 +66,18 @@ export type Exercise =
       noMeaning?: boolean
     }
 
+  /**
+   * Gegenüberstellung, „Welcher Satz passt?“ (lib/lesson/contrast.ts): eine Lage auf Deutsch (Aufgabe `index` unter
+   * contrast.choose der Karte `card`), dazu fast gleiche Sätze `options`, alle richtiges Chinesisch, nur `id` passt
+   */
+  | { kind: 'fits'; card: string; index: number; id: string; options: string[]; of?: string }
+  /**
+   * Gegenüberstellung, „Umformen“ (lib/lesson/contrast.ts): Satz `from` in die andere Form bringen, Zielsatz `id` aus
+   * Bausteinen bauen (Aufgabe `index` unter contrast.reshape der Karte `card`). Unter den Bausteinen liegen die Wörter,
+   * die nur der Ausgangssatz hat (把 beim Umformen in 被), als Falle
+   */
+  | { kind: 'reshape'; card: string; index: number; id: string; from: string; tiles: string[]; of?: string }
+
 export type ExerciseKind = Exercise['kind']
 
 /** Hörübung: Wort zum Gehörten wählen oder tippen, Übersetzung zum Gehörten wählen, Satz nach dem Gehörten bauen */
@@ -136,13 +148,18 @@ export function itemsOf(e: Exercise): ItemId[] {
       return [sentenceItem(e.of ?? e.id)]
     case 'gap':
       return [sentenceItem(e.id)]
+    // Gegenüberstellungen zählen für den passenden Satz und den Zielsatz: wer daneben lag, bekommt ihn bald wieder
+    case 'fits':
+    case 'reshape':
+      return [sentenceItem(e.of ?? e.id)]
     default:
       return []
   }
 }
 
 /**
- * Für die Wiederholung nach einem Fehler: Antworten (Wortabfrage, Übersetzung, Lücke) und Bausteine (Satzbau) neu
+ * Für die Wiederholung nach einem Fehler: Antworten (Wortabfrage, Übersetzung, Lücke, Welcher Satz passt?) und
+ * Bausteine (Satzbau, Umformen) neu
  * gemischt, so dass keine an ihrer alten Stelle bleibt. Sonst merkt man sich die Stelle statt der Antwort. Beim Tippen
  * mischt ein neuer Startwert die Leiste neu. Die stille Fassung einer Hörübung wird mitgemischt; alles andere bleibt,
  * wie es ist.
@@ -154,6 +171,10 @@ export function remixed(e: Exercise, rng: Rng): Exercise {
     case 'translate':
     case 'gap':
       return { ...e, options: deranged(e.options, rng), ...silent }
+    case 'fits':
+      return { ...e, options: deranged(e.options, rng) }
+    case 'reshape':
+      return { ...e, tiles: deranged(e.tiles, rng) }
     case 'complete':
       return { ...e, options: deranged(e.options, rng) }
     case 'build':

@@ -1,0 +1,336 @@
+{
+  "level": 3,
+  "units": [
+    {
+      "id": "p3-u01",
+      "title": "Umzug (Teststufe)",
+      "icon": "home",
+      "goal": "Du lernst, eine Wohnung zu beschreiben und beim Umzug zu sagen, wohin etwas kommt.",
+      "lessons": [
+        {
+          "id": "p3-l01",
+          "title": "Die neue Wohnung",
+          "goal": "Du kannst sagen, ob eine Wohnung ruhig und praktisch liegt.",
+          "scene": "Lena und Xinyi sehen sich ein Haus in der Nähe der Uni an.",
+          "kind": "neu",
+          "words": [
+            "房子|fang2 zi5",
+            "附近|fu4 jin4",
+            "安静|an1 jing4",
+            "方便|fang1 bian4"
+          ],
+          "grammar": [],
+          "sentences": [
+            "p3-l01-s01",
+            "p3-l01-s02",
+            "p3-l01-s03"
+          ],
+          "practice": [
+            "p3-l01-s04",
+            "p3-l01-s05"
+          ],
+          "review": [],
+          "variants": [
+            "p3-l01-v01"
+          ],
+          "write": [
+            "房子|fang2 zi5"
+          ],
+          "parts": [
+            {
+              "words": [
+                "房子|fang2 zi5",
+                "附近|fu4 jin4",
+                "安静|an1 jing4",
+                "方便|fang1 bian4"
+              ],
+              "sentences": [
+                "p3-l01-s01",
+                "p3-l01-s02",
+                "p3-l01-s03"
+              ],
+              "practice": [
+                "p3-l01-s04",
+                "p3-l01-s05"
+              ],
+              "variants": [
+                "p3-l01-v01"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "id": "p3-l02",
+          "title": "Umzugstag",
+          "goal": "Du kannst beim Umzug sagen, wohin eine Kiste kommt.",
+          "scene": "Haoran und Paul helfen beim Umzug.",
+          "kind": "neu",
+          "words": [
+            "搬|ban1",
+            "箱子|xiang1 zi5",
+            "楼梯|lou2 ti1",
+            "把|ba3",
+            "放|fang4"
+          ],
+          "grammar": [
+            "p3-g01"
+          ],
+          "sentences": [
+            "p3-l02-s01",
+            "p3-l02-s02",
+            "p3-l02-s03",
+            "p3-l02-s06",
+            "p3-l02-s07",
+            "p3-l02-s08"
+          ],
+          "practice": [
+            "p3-l02-s04",
+            "p3-l02-s05",
+            "p3-l02-s09",
+            "p3-l02-s10",
+            "p3-l02-s11",
+            "p3-l02-s12",
+            "p3-l02-s13"
+          ],
+          "review": [],
+          "variants": [
+            "p3-l02-v01",
+            "p3-l02-v02"
+          ],
+          "write": [
+            "箱子|xiang1 zi5"
+          ],
+          "parts": [
+            {
+              "words": [
+                "搬|ban1",
+                "箱子|xiang1 zi5",
+                "楼梯|lou2 ti1"
+              ],
+              "sentences": [
+                "p3-l02-s01",
+                "p3-l02-s02",
+                "p3-l02-s03"
+              ],
+              "practice": [
+                "p3-l02-s04",
+                "p3-l02-s05"
+              ],
+              "variants": [
+                "p3-l02-v01"
+              ]
+            },
+            {
+              "words": [
+                "把|ba3",
+                "放|fang4"
+              ],
+              "grammar": [
+                "p3-g01"
+              ],
+              "sentences": [
+                "p3-l02-s06",
+                "p3-l02-s07",
+                "p3-l02-s08"
+              ],
+              "practice": [
+                "p3-l02-s09"
+              ],
+              "variants": [
+                "p3-l02-v02"
+              ]
+            },
+            {
+              "practice": [
+                "p3-l02-s10",
+                "p3-l02-s11",
+                "p3-l02-s12",
+                "p3-l02-s13"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "id": "p3-tr01",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Die neue Wohnung“ und „Umzugstag“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "id": "p3-l03",
+          "title": "Test: Umzug",
+          "goal": "Du zeigst, was du in dieser Einheit gelernt hast.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "p3-l01-s01",
+            "p3-l01-s02",
+            "p3-l01-s03",
+            "p3-l02-s01",
+            "p3-l02-s02",
+            "p3-l02-s03",
+            "p3-l02-s06",
+            "p3-l02-s07"
+          ],
+          "parts": [
+            {
+              "review": [
+                "p3-l01-s01",
+                "p3-l01-s02",
+                "p3-l01-s03",
+                "p3-l02-s01",
+                "p3-l02-s02",
+                "p3-l02-s03",
+                "p3-l02-s06",
+                "p3-l02-s07"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3-u02",
+      "title": "Wer hat mein Handy? (Teststufe)",
+      "icon": "bag",
+      "goal": "Du lernst, mit 被 zu sagen, was einem Ding passiert ist, und 把 und 被 auseinanderzuhalten.",
+      "lessons": [
+        {
+          "id": "p3-l04",
+          "title": "Mit 被",
+          "goal": "Du kannst sagen, was einem Ding passiert ist.",
+          "kind": "neu",
+          "words": [
+            "被|bei4",
+            "自行车|zi4 xing2 che1",
+            "骑|qi2"
+          ],
+          "grammar": [
+            "p3-g02"
+          ],
+          "sentences": [
+            "p3-l04-s01",
+            "p3-l04-s02",
+            "p3-l04-s03",
+            "p3-l04-s04",
+            "p3-l04-s05",
+            "p3-l04-s06",
+            "p3-l04-s07",
+            "p3-l04-s08"
+          ],
+          "practice": [],
+          "review": [],
+          "parts": [
+            {
+              "words": [
+                "被|bei4"
+              ],
+              "grammar": [
+                "p3-g02"
+              ],
+              "sentences": [
+                "p3-l04-s01",
+                "p3-l04-s02",
+                "p3-l04-s03",
+                "p3-l04-s04"
+              ]
+            },
+            {
+              "words": [
+                "自行车|zi4 xing2 che1",
+                "骑|qi2"
+              ],
+              "sentences": [
+                "p3-l04-s05",
+                "p3-l04-s06",
+                "p3-l04-s07",
+                "p3-l04-s08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "id": "p3-l05",
+          "title": "把 oder 被?",
+          "goal": "Du unterscheidest, ob jemand etwas tut oder einem Ding etwas geschieht.",
+          "kind": "neu",
+          "words": [
+            "关|guan1"
+          ],
+          "grammar": [
+            "p3-g03"
+          ],
+          "sentences": [],
+          "practice": [
+            "p3-l05-s01",
+            "p3-l05-s02",
+            "p3-l05-s03",
+            "p3-l05-s04",
+            "p3-l05-s05"
+          ],
+          "review": [],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "id": "p3-tr02",
+          "kind": "training",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Mit 被“ und „把 oder 被?“ gelernt hast.",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "id": "p3-l06",
+          "title": "Test: Wer hat mein Handy?",
+          "goal": "Du zeigst, dass du 把 und 被 auseinanderhältst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "p3-l04-s01",
+            "p3-l04-s02",
+            "p3-l04-s05",
+            "p3-l04-s06",
+            "p3-l05-s02",
+            "p3-l05-s03",
+            "p3-l05-s05"
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    }
+  ]
+}

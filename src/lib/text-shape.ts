@@ -17,7 +17,7 @@ export interface TextShape {
   lines: Range
   /** chinesische Schriftzeichen aller Zeilen zusammen (ohne Satzzeichen); ohne Angabe keine Grenze */
   han?: Range
-  /** Absätze (nur Geschichte, Zeilen mit `para` beginnen einen neuen); ohne Angabe keine Grenze */
+  /** Absätze (nur Geschichte, Zeilen mit `para` beginnen einen neuen; Überschrift und Unterschrift zählen nicht) */
   paras?: Range
   /** Aufgaben nach dem Text ohne die Fragen auf Chinesisch */
   tasks: number
@@ -35,6 +35,8 @@ interface Band {
   /** so viele Bedeutungen darf man je Text beim Lesen aufdecken; jede zählt als Fehler */
   helps: number
   shapes: Readonly<Record<TextKind, TextShape>>
+  /** Alltagstext (Geschichte mit `form`): kürzer als die erzählte Geschichte; fehlt er, gibt es auf der Stufe keine */
+  alltag?: TextShape
 }
 
 /** Abschnitt, nach dem eine Frage im Gespräch oder Podcast fragt: mindestens so viele Zeilen */
@@ -70,6 +72,8 @@ const BANDS: readonly Band[] = [
       gespraech: { lines: [10, 14], tasks: 7, zh: [2, 2], zhSpan: 1, roleLines: 4 },
       podcast: { lines: [14, 20], han: [220, 320], tasks: 7, zh: [2, 2], zhSpan: 1 },
     },
+    // Aushang oder Nachricht: kurz wie die echten, mit Überschrift und Unterschrift; Aufgaben wie die Geschichte
+    alltag: { lines: [4, 10], han: [60, 200], paras: [1, 3], tasks: 6, zh: [2, 2], zhSpan: 1 },
   },
 ]
 
@@ -80,6 +84,11 @@ function band(level: number): Band {
 /** Umfang eines Texts der Art `kind` auf Stufe `level` (über der letzten Stufe gilt deren Umfang) */
 export function textShape(level: number, kind: TextKind): TextShape {
   return band(level).shapes[kind]
+}
+
+/** Umfang eines Alltagstexts (Aushang, Nachricht) auf Stufe `level`; undefined, wo es noch keine gibt */
+export function alltagShape(level: number): TextShape | undefined {
+  return band(level).alltag
 }
 
 /** so viele Worthilfen (aufgedeckte Bedeutungen) hat man beim Lesen eines Texts dieser Stufe */

@@ -48,7 +48,7 @@ describe('Lehrplan', () => {
       [1, 'Begrüßen', ['l1', 'l2']],
       [2, 'Zahlen', ['l3', 'l4']],
     ])
-    expect(hsk2).toEqual({ level: 2, units: [], lessons: 0, words: 0, grammar: 0, culture: 0 })
+    expect(hsk2).toEqual({ level: 2, units: [], lessons: 0, words: 0, grammar: 0, culture: 0, contrast: 0 })
   })
 
   it('neue Wörter mit Zusatzwörtern, Grammatik und Kultur getrennt gezählt, Teile ab zwei', () => {

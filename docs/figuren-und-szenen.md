@@ -146,6 +146,8 @@ Die Texte sollen lebendig wirken, nicht wie Übungsdialoge. Dafür gilt auf jede
 - Eine Geschichte zeigt eine Szene mit einer Überraschung, nicht mehrere lose Ausschnitte.
 - Rollenspiele beim Einkaufen, im Hotel oder in der Apotheke bekommen einen kleinen menschlichen Moment.
 
+Ab HSK 3 sind die Texte etwa doppelt so lang (Grenzen in `docs/lerninhalte.md`, „Wie lang ein Text ist“). Der Platz gehört der einen Begebenheit: mehr Wendung, mehr Reaktion, nicht ein zweites Thema. Eine Geschichte gliedert sich in zwei oder drei Absätze, jeder ein Schritt der Handlung. Dazu kommen einige Alltagstexte als Spielart der Geschichte: ein Aushang in der Wohnanlage oder eine Nachricht einer Figur. Auch sie haben einen Anlass und einen kleinen Dreh (der Aushang betrifft gerade Lenas Plan, die Nachricht verrät etwas über die Schreiberin), sind aber im Ton echt: knapp, höflich, mit Anrede und Gruß, wie man sie wirklich liest.
+
 Gelungene Beispiele: die Podcasts „Haoran und der Sport“, „Heißes Wasser“, „Neujahr bei Haoran“ und „Nach dem Fest“ und die Geschichte „Morgens um sechs“ (HSK 2).
 
 | Nach Lektion | Text | Worum es geht |

@@ -26,6 +26,8 @@ Wie Lektionen, Sätze, Grammatik, Texte und Aussprache in Momozì 2 aufgebaut si
 | `content/aussprache.json` | Erklärkarte des freiwilligen Knotens „Aussprache“ vor Lektion 1 |
 | `content/momo.json` | Momos Hinweise |
 
+IDs beginnen mit ihrer Stufe (`h3-u01`, `h3-l01`, `h3-l01-s01`, `h3-g01`, `h3-st01`, auch Zeilen, Fragen und Aufgabensätze); die Inhaltsprüfung verlangt das für alle Dateien der Stufe außer den Gruppennamen in `word-usage.json`. Eine Stufe ohne Einheiten, wie HSK 3, bis seine erste Rolle fertig ist, zeigt die App nicht: In der Auswahl der Stufen steht sie nur unter „Lektionen folgen“. Ausprobieren lässt sich eine dritte Stufe mit `npm run dev:teststufe` (kleine Teststufe in `scripts/teststufe/hsk3/`, IDs mit `p3-`).
+
 Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `保罗|bao3 luo2`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
 
 ## Prüfvermerk und Freigabe
@@ -148,7 +150,14 @@ Im Gespräch spricht jede Zeile jemand aus `speakers`, und `role` sagt, wessen R
 - `speakers`: Schlüssel (Kleinbuchstaben) → `name` (chinesischer Name, nur Schriftzeichen, die an der Stelle des Knotens schon gelernt sind), `de` (deutscher Name oder Rolle, etwa „Verkäuferin“), `voice` (`f` oder `m`). Ein Gespräch hat mindestens zwei Sprecher, eine Geschichte keinen (`{}`). Für die vier festen Figuren (`lena`, `xinyi`, `haoran`, `paul`) zeigt die App im Gespräch klein ihren Kopf (`src/lib/momo/people.ts`), andere Sprecher wie der Passant bleiben ohne.
 - `role` (nur im Gespräch, optional): Schlüssel des Sprechers, dessen Rolle die Lernenden übernehmen; seine Zeilen stehen rechts. Er steht in `speakers` und spricht mindestens eine Zeile.
 - `lines`: Zeilen in der Form von Sätzen (`zh`, `words`, `spoken`, `de`, optional `lit` und `note`, kein `alt`) und mit derselben Prüfung: Zerlegung, gesprochenes Pinyin, nur Wörter, die an der Stelle des Knotens im Pfad bekannt sind. `who` ist der Schlüssel des Sprechers: Im Gespräch und im Podcast hat jede Zeile einen, in der Geschichte keine. Zeilen stehen nicht in `sentences.json`, damit sie nicht in Satzbau, Lernkartei oder Satzaufnahme landen, und gelten nicht als eingeführte Sätze.
-- `para` (nur in der Geschichte, optional, `true`): Mit dieser Zeile beginnt ein neuer Absatz. Die erste Zeile beginnt den ersten von selbst. Ab HSK 3 hat eine Geschichte zwei oder drei Absätze; ein Absatz ist ein Schritt der Begebenheit (Ausgangslage, Wendung, Reaktion), keine bloße Optik.
+- `para` (nur in der Geschichte, optional, `true`): Mit dieser Zeile beginnt ein neuer Absatz. Die erste Zeile beginnt den ersten von selbst. Ab HSK 3 hat eine Geschichte zwei oder drei Absätze; ein Absatz ist ein Schritt der Begebenheit (Ausgangslage, Wendung, Reaktion), keine bloße Optik. Eine Geschichte mit Absätzen liest man als Fließtext: Die Sätze eines Absatzes laufen in der Zeile weiter, jeder Absatz beginnt eingerückt (`textBlocks` in `src/lib/story.ts`). Ohne Absätze steht wie bisher jeder Satz für sich.
+- `form` (nur in der Geschichte, ab HSK 3, optional): Alltagstext statt Erzählung. `aushang`: ein Zettel in der Wohnanlage oder am Schwarzen Brett, mit Überschrift und Unterschrift. `nachricht`: eine Chat-Nachricht, jeder Absatz eine Sprechblase, darüber der Absender `sender` (`name` in Zeichen, die an der Stelle schon gelernt sind, `de` auf Deutsch). Ein Alltagstext hat seinen eigenen Umfang (Tabelle unten), sonst gelten die Regeln der Geschichte.
+- `look` (nur im Aushang, optional): `title` für die Überschrift (nur am Anfang, steht in der Mitte), `sign` für Unterschrift und Datum (nur am Ende, rechts). Solche Zeilen gehören zu keinem Absatz und tragen kein `para`.
+
+```json
+{ "id": "h3-st05", "title": "Kein Wasser am Samstag", "scene": "Ein Zettel hängt im Aufzug.", "speakers": {}, "form": "aushang",
+  "lines": [ { "id": "h3-st05-01", "zh": "通知", "look": "title", … }, { "id": "h3-st05-02", "zh": "这个星期六……", … }, { "id": "h3-st05-05", "zh": "服务中心", "look": "sign", … } ], … }
+```
 - `choice` (nur im Gespräch, nur an Zeilen der Rolle `role`): Antworten zur Wahl im Rollenspiel, zusammen mit der Zeile selbst genau drei.
   - `also` (optional, höchstens eine): eine Antwort, die ebenso passt, in der Form einer Zeile ohne `who` (`id`, `zh`, `words`, `spoken`, `de`, optional `lit` und `note`). Die ID ist `<Zeilen-ID>b`; unter ihr steht die Aufnahme. Das Gespräch geht danach genau so weiter, also muss jede Zeile danach und jede Frage zu beiden Antworten passen.
   - `wrong` (mindestens eine): Antworten, die nicht passen, mit `zh`, `words`, `spoken`, `de` und `why` (ein, zwei Sätze, warum sie hier nicht passt).
@@ -178,7 +187,7 @@ Die Aufgaben stehen in `questions` in der Reihenfolge, in der die App sie stellt
 - Wer sagt das?: `{ "type": "who", "line": "<Zeilen-ID>" }` (nur Gespräch und Podcast). Die Zeile steht in Zeichen da, weil die Stimme den Sprecher verriete. Sie lässt sich nur zuordnen, wenn man den Inhalt verstanden hat (wer einen kleinen Bruder hat, wer krank war), keine Begrüßung mit Namen.
 - Keine Aufgabe zeigt eine Zeile, an der im Rollenspiel eine zweite Antwort passt (`choice.also`): Was dort im Gespräch stand, hängt von der eigenen Wahl ab. Wortpaare nehmen ihre Wörter nicht aus solchen Zeilen.
 
-Beim Lesen gibt es keine Übersetzung ganzer Sätze. Ein Tipp auf ein Wort deckt erst sein fehlendes Pinyin auf (kostenlos), sonst seine Bedeutung; Bedeutungen gibt es höchstens drei je Text, ab HSK 3 fünf, weil die Texte länger sind (`wordHelps` in `src/lib/text-shape.ts`). Jede zählt als Fehler und bringt ihr Wort in die Lernkartei. Die Übersetzung (mit `lit` und `note`) lässt sich erst nach den Aufgaben nachlesen. Die Leseansicht für alle drei Textarten ist `src/views/Story.svelte`, die Rechenlogik `src/lib/story.ts`, der Abspieler des Podcasts `playLines` in `src/lib/audio/audio.svelte.ts` mit den Pausen aus `src/lib/audio/dialogue-audio.ts`.
+Beim Lesen gibt es keine Übersetzung ganzer Sätze. Ein Tipp auf ein Wort deckt erst sein fehlendes Pinyin auf (kostenlos), sonst seine Bedeutung; Bedeutungen gibt es höchstens drei je Text, ab HSK 3 fünf, weil die Texte länger sind (`wordHelps` in `src/lib/text-shape.ts`). Jede zählt als Fehler und bringt ihr Wort in die Lernkartei. Die Übersetzung (mit `lit` und `note`) lässt sich erst nach den Aufgaben nachlesen; im Fließtext markiert ein Tipp den ganzen Satz, und seine Übersetzung steht unter dem Absatz. Die Leseansicht für alle drei Textarten ist `src/views/Story.svelte`, die Rechenlogik `src/lib/story.ts`, der Abspieler des Podcasts `playLines` in `src/lib/audio/audio.svelte.ts` mit den Pausen aus `src/lib/audio/dialogue-audio.ts`.
 
 ### Wo die Knoten stehen und was die Texte dürfen
 
@@ -204,6 +213,7 @@ Beim Lesen gibt es keine Übersetzung ganzer Sätze. Ein Tipp auf ein Wort deckt
 | Aufgaben ohne die Fragen auf Chinesisch | Geschichte 5, Gespräch 6, Podcast 6 | Geschichte 6, Gespräch 7, Podcast 7 |
 | Fragen auf Chinesisch | HSK 1 keine oder eine, HSK 2 genau eine | genau zwei, eine davon zu einem ganzen Abschnitt |
 | Worthilfen beim Lesen | 3 | 5 |
+| Alltagstext (Aushang, Nachricht) | keine | 4 bis 10 Zeilen, 60 bis 200 Schriftzeichen, 1 bis 3 Absätze; Aufgaben wie die Geschichte |
 
 Schriftzeichen zählen ohne Satzzeichen. Länger heißt mehr Raum für die Begebenheit, ihre Wendung und die Reaktionen, nicht mehr Themen in einem Text; der Leitfaden in `docs/figuren-und-szenen.md` gilt unverändert, und bei langen Texten antwortet erst recht jede Zeile auf die vorige. Innerhalb von HSK 3 wachsen die Texte: die ersten Rollen am unteren Rand, die letzten am oberen.
 - Rollenspiel (`choice`): Jede Zeile der eigenen Rolle ist eine Antwortrunde. Meist passt eine Antwort, manchmal zwei: andere Worte mit gleichem Inhalt (两个。/我要两个。) oder eine eigene Wahl, nach der das Gespräch genauso weitergeht (Milch oder Tee). Verzweigungen, bei denen die Antwort den Verlauf ändert, gibt es nicht. Was nicht passt, ist wirklich falsch, nicht nur anders: Es antwortet auf eine andere Frage (几岁 statt 几个, 在 statt 去), passt nicht zu dem, was gesagt wurde, oder widerspricht der Szene oder den Figuren (Lena ist Deutsche). Dass Lena etwas anderes isst als im Text, macht eine Antwort nicht falsch; solche Antworten gehören, wenn das Gespräch sie hergibt, in `also`. Alle Sätze zur Wahl sind korrektes Chinesisch; Grammatikfehler üben die Lücken der Lektionen. Fragen nach dem Gespräch fragen nicht nach etwas, das man selbst gewählt hat.
@@ -340,6 +350,23 @@ Die meisten sind Karten zum Lesen (`isReadingCard` in `src/lib/content.ts`), ohn
 | `h1-g86` Bezahlen mit dem Handy | 31 Was kostet das? (4) | QR-Code, Bargeld bleibt gültig, roter Umschlag im Chat |
 | `h1-g87` Auf Lob antworten | 32 Kleidung (5) | 哪里哪里 und 你过奖了, heute oft einfach 谢谢 |
 | `h1-g88` Einladen und höflich absagen | 43 Lass uns … (8) | Einladung zum Bleiben als Abschiedsformel, Absage mit Grund, 不好意思 |
+
+**Gegenüberstellungen** (ab HSK 3, etwa 把 oder 被, 看懂了/看得懂/看不懂, 才 und 就) stellen ähnliche Sätze zu schwerer Grammatik nebeneinander. Sie stehen in `grammar.json` mit einem Titel, der mit „Gegenüberstellung:“ beginnt, und dem Feld `contrast` (Typen in `src/lib/content.ts`, Übungen in `src/lib/lesson/contrast.ts`):
+
+```json
+"contrast": {
+  "sides": [{ "label": "把", "text": "Vorn steht, wer handelt.", "sentence": "h3-l14-s05" }, …],
+  "choose": [{ "situation": "Du suchst dein Handy. Dein kleiner Bruder hat es mitgenommen.", "answer": "h3-l14-s06", "wrong": ["h3-l14-s07"], "why": "…" }],
+  "reshape": [{ "from": "h3-l14-s05", "to": "h3-l14-s06", "task": "Sag es mit 被." }]
+}
+```
+
+- `sides`: zwei bis vier Seiten, je ein Satz mit kurzer Erklärung. Die Karte markiert, was die Sätze unterscheidet; `examples` bleibt leer, `patterns` darf leer sein, höchstens zwei Absätze `explain`.
+- `choose` („Welcher Satz passt?“): eine Lage nur auf Deutsch, der passende Satz und ein oder zwei andere. Alle Sätze sind richtiges Chinesisch und haben verschiedene Übersetzungen; der falsche passt nur nicht zur Lage. `why` erklärt nach der Antwort, warum.
+- `reshape` („Umformen“, freiwillig): Ausgangs- und Zielsatz, gebaut aus Bausteinen wie beim Satzbau. Die Wörter, die nur der Ausgangssatz hat (把), liegen als Falle mit da. Nur Paare, die in beiden Fassungen natürlich klingen.
+- Alle Sätze sind bis zum Teil der Karte eingeführt (in früheren Lektionen oder in diesem Teil). Die Karte steht unter `grammar` des Teils, wenn beide Seiten bekannt sind, und zählt nicht als neue Regel.
+- Nach der Karte kommen alle ihre Übungen; danach kehren sie wieder im Training, im Test der Einheit, in der Meisterprüfung (je höchstens zwei) und unter „Üben“ → Grammatik in der eigenen Liste „Gegenüberstellungen“. Momo erklärt beim ersten Mal (`gegenueber`, `umformen`).
+- Ausprobieren: `npm run dev:teststufe`, zweite Einheit der Teststufe HSK 3 (`scripts/teststufe/hsk3/`) mit „把 oder 被?“.
 
 **Nachschlagen und üben** (`src/lib/grammar.ts`): Unter „Üben“ → Grammatik stehen alle Punkte, deren erklärender Teil geschafft ist, im Lehrplan alle. Eine Runde zu einem Punkt (`planForGrammar` in `src/lib/lesson/setup.ts`, `planGrammar` in `src/lib/lesson/plan.ts`) nimmt seine `examples` und seine Sätze aus `grammar-practice.json`, soweit man sie im Lernpfad schon hatte und sie aus mindestens zwei Wörtern bestehen, höchstens sechs je Runde, dazu deren Lücken (`drills`). Keine Wortabfragen und keine Sprechübungen. Die Inhaltsprüfung plant für jeden Punkt die Runde gleich nach dem Teil, der ihn erklärt, und mit dem ganzen Pfad geschafft (`scripts/content/plan-rules.ts`): Sie darf nicht leer sein und hält die Regeln für Satzbau in den Runden ein.
 
