@@ -3,9 +3,11 @@
   // Gespräch. tone: good (richtig), bad (falsch), calm (geschafft, aber mit Fehlern unterwegs, etwa bei den Paaren).
   // Das Häkchen zeichnet sich beim Erscheinen. Der Knopf ist bei richtig grün, sonst neutral: Nach einem Fehler soll
   // „Weiter“ nicht wie eine Aufforderung in Signalfarbe aussehen. Inhalt unter der Überschrift (children) und eigene
-  // Knöpfe (actions) bringt die Seite mit; ihre Stile bleiben dort.
+  // Knöpfe (actions) bringt die Seite mit; ihre Stile bleiben dort. Wischen auf dem Fenster bewegt nicht die Übung
+  // dahinter (holdPage); nur eine lange Rückmeldung, die selbst scrollt, scrollt in sich.
   import type { Snippet } from 'svelte'
   import Icon from './Icon.svelte'
+  import { holdPage } from '../lib/hold-page'
 
   let {
     tone,
@@ -27,7 +29,7 @@
   } = $props()
 </script>
 
-<div class="feedback {tone}" role="status">
+<div class="feedback {tone}" role="status" {@attach holdPage}>
   <div class="fb-inner">
     <div class="fb-head">
       <span class="fb-icon"><Icon name={tone === 'bad' ? 'close' : 'check'} size={20} stroke={3} /></span>
@@ -51,6 +53,7 @@
     z-index: 30;
     padding: 16px 20px calc(16px + var(--safe-bottom));
     border-top: 1px solid var(--line);
+    overscroll-behavior: contain;
     animation: slide-up 0.2s ease-out;
   }
   .feedback.good {
