@@ -57,7 +57,7 @@ import { wordKey, type Word } from '../../src/lib/types.ts'
 import { zhReader, zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { checkBreakdown, checkGermanText, checkOnlyKnownWords, checkPinyin, checkReviewed, checkWord, isHan, type Problems, type Readings } from './rules.ts'
 import { checkLessonSize, checkParts } from './part-rules.ts'
-import { checkExamFile } from './exam-rules.ts'
+import { checkExamFile, EXAM_SET_CHOICES } from './exam-rules.ts'
 import { checkBausteine } from './baustein-rules.ts'
 import type { Zerlegung } from './zerlegung.ts'
 import { SYLLABLES } from '../../src/lib/pinyin/syllables.ts'
@@ -1273,6 +1273,18 @@ export function checkCourse(input: CourseInput): CourseReport {
    * Aufgabensätze des Abschlusstests der Stufe (exam-rules.ts): nur Wörter, die bis zum Test gelernt sind (`knownNow`;
    * ohne Abschlusstest im Pfad alle Wörter bis zur Stufe), dazu Namen, Orte und Sprachen aus dem Zusatzwortschatz
    */
+  /**
+   * Bausteine, die der Kurs bis zur Stufe einführt (part in content/hskN/bausteine.json), für Schreiben 1 im
+   * Abschlusstest. Sind es weniger als die sechs Wahlen des Tests (nur in der kleinen Teststufe), entfällt der Abgleich.
+   */
+  const bausteineUpTo = (level: number) => {
+    const parts = new Set<string>()
+    for (const l of levels) {
+      const list = l.level <= level && l.bausteine && isObj(l.bausteine.data) ? l.bausteine.data.bausteine : undefined
+      if (Array.isArray(list)) for (const b of list) if (isObj(b) && typeof b.part === 'string') parts.add(b.part)
+    }
+    return parts.size >= EXAM_SET_CHOICES ? parts : undefined
+  }
   const checkExam = (level: number, knownNow: (key: string) => boolean, written: (char: string) => boolean) => {
     const lv = levels.find((x) => x.level === level)
     if (!lv?.exam) return
@@ -1283,6 +1295,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       allowed: (k) => knownNow(k) || (levelOf.get(k) === 'extra' && EXAM_EXTRA_KINDS.includes(kindOf.get(k)!)),
       written,
       split: input.zerlegung ? (ch) => input.zerlegung!.split(ch) : undefined,
+      bausteine: bausteineUpTo(level),
       takenBy: (id) => (sentences.has(id) ? sentences.get(id)!.file : lineFile.get(id)),
       today,
     })

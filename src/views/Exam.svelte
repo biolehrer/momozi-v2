@@ -30,6 +30,7 @@
   import { displayPinyin } from '../lib/pinyin/pinyin'
   import { wordSyllables } from '../lib/pinyin/tone-shift'
   import WritingPad from '../components/zeichen/WritingPad.svelte'
+  import BausteinGlyph from '../components/zeichen/BausteinGlyph.svelte'
   import {
     LETTERS,
     EXAM_ANSWER_TIME,
@@ -597,7 +598,7 @@
 
 {#snippet choiceView(c: ExamChoice)}
   {#if typeof c !== 'string' && 'part' in c}
-    <span class="opt-part" lang="zh-Hans">{c.part}</span>
+    <span class="opt-part" lang="zh-Hans"><BausteinGlyph part={c.part} label={c.part} /></span>
   {:else if typeof c === 'string'}
     {@const w = word(c)}
     {#if w}
@@ -631,7 +632,7 @@
         {#if j === it.char}
           <span class="hw-half place-{it.place ?? 'right'}" aria-label="Zeichen mit fehlendem Baustein">
             <span class="hw-shown"><span class="hw-glyph">{it.shown}</span></span>
-            <span class="hw-slot" class:filled={!!fill} class:good>{#if fill}<span class="hw-glyph">{fill}</span>{/if}</span>
+            <span class="hw-slot" class:filled={!!fill} class:good>{#if fill}<span class="hw-fill"><BausteinGlyph part={fill} label={fill} fit /></span>{/if}</span>
           </span>
         {:else}
           <span class="hw-hz">{c.ch}</span>
@@ -2094,6 +2095,16 @@
   .place-top .hw-glyph,
   .place-bottom .hw-glyph {
     transform: scaleY(0.55);
+  }
+  /* gewählter Baustein: gezeichnet (auch ⻊, das in manchen Schriften fehlt) und so gestreckt, dass er das halbe Feld füllt */
+  .hw-fill {
+    display: flex;
+    width: 80%;
+    height: 80%;
+  }
+  .hw-fill > :global(.text) {
+    margin: auto;
+    font-size: 0.6em;
   }
   .hw-slot {
     border: 2px dashed var(--accent);

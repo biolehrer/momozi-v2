@@ -19,7 +19,8 @@
 //   - Schreiben 1 (writePart): sechs verschiedene Bausteine (je ein Zeichen) A–F, jeder fehlt in genau einer Aufgabe;
 //     das Wort ist erlaubt, `char` zeigt auf eines seiner Zeichen, `shown` ist ein Baustein, `place` links, rechts,
 //     oben oder unten; laut Zerlegungsdaten (`split`) teilt sich das Zeichen genau in gezeigten und fehlenden Baustein,
-//     der fehlende an der Stelle `place`
+//     der fehlende an der Stelle `place`; die Bausteine sind die des Kurses bis zur Stufe (`bausteine`), in ihrer Form
+//     im Zeichen (⻊, nicht 足), damit der Test nichts abfragt, was der Kurs anders oder gar nicht zeigt
 //   - Schreiben 2 (writeChar): die Lücke zeigt auf ein Zeichen eines Worts im Satz; das Zeichen hat man bis zum Test
 //     im Lernpfad geschrieben (`written`)
 import type { Word } from '../../src/lib/types.ts'
@@ -46,6 +47,8 @@ export interface ExamRulesContext {
   written: (char: string) => boolean
   /** oberste Ebene der Zerlegung eines Zeichens (zerlegung.ts); ohne: Schreiben 1 nur ohne Zerlegungsprüfung */
   split?: (char: string) => { op: string; parts: string[] } | undefined
+  /** Bausteine des Kurses bis zur Stufe (content/hskN/bausteine.json); ohne: Schreiben 1 ohne diesen Abgleich */
+  bausteine?: ReadonlySet<string>
   /** Datei, in der eine Zeilen- oder Satz-ID schon vergeben ist */
   takenBy: (id: string) => string | undefined
   today: string
@@ -336,6 +339,10 @@ export function checkExamFile(data: unknown, level: number, ctx: ExamRulesContex
         const opts = Array.isArray(s.options) ? s.options : []
         if (opts.length !== EXAM_SET_CHOICES || !opts.every(oneChar)) problems.push(`${where}: genau ${EXAM_SET_CHOICES} Bausteine (options, A–F), je ein Zeichen`)
         else if (new Set(opts).size !== opts.length) problems.push(`${where}: zwei Bausteine sind gleich`)
+        if (ctx.bausteine)
+          for (const o of opts)
+            if (typeof o === 'string' && !ctx.bausteine.has(o))
+              problems.push(`${where}: Baustein „${o}“ kommt im Kurs bis HSK ${level} nicht vor (content/hskN/bausteine.json, Form wie im Zeichen)`)
         eachOnce(picks, EXAM_SET_CHOICES, where, 'des fehlenden Bausteins in options')
         if (ctx.split)
           all.forEach((it, j) => {

@@ -10,9 +10,11 @@ export const STROKE_TRANSFORM = 'translate(0, 900) scale(1, -1)'
 
 /**
  * Quadratischer Ausschnitt um alle Striche (viewBox), mit Rand `pad` (Anteil der Seite). Grob über die Stützpunkte der
- * Pfade (auch Kontrollpunkte); das reicht, weil die Kurven der Strichdaten eng an ihren Punkten liegen.
+ * Pfade (auch Kontrollpunkte); das reicht, weil die Kurven der Strichdaten eng an ihren Punkten liegen. `square: false`:
+ * eng um die Striche, so hoch und breit wie sie (Rand je Seite `pad` der längeren Seite), etwa um ein halbes Kästchen
+ * zu füllen.
  */
-export function cropBox(strokes: readonly string[], pad = 0.08): string {
+export function cropBox(strokes: readonly string[], pad = 0.08, square = true): string {
   let x0 = Infinity
   let y0 = Infinity
   let x1 = -Infinity
@@ -29,9 +31,13 @@ export function cropBox(strokes: readonly string[], pad = 0.08): string {
     }
   }
   if (!isFinite(x0)) return FULL_BOX
+  const r = (n: number) => Math.round(n)
+  if (!square) {
+    const m = Math.max(x1 - x0, y1 - y0) * pad
+    return `${r(x0 - m)} ${r(y0 - m)} ${r(x1 - x0 + 2 * m)} ${r(y1 - y0 + 2 * m)}`
+  }
   const side = Math.max(x1 - x0, y1 - y0) * (1 + 2 * pad)
   const cx = (x0 + x1) / 2
   const cy = (y0 + y1) / 2
-  const r = (n: number) => Math.round(n)
   return `${r(cx - side / 2)} ${r(cy - side / 2)} ${r(side)} ${r(side)}`
 }
