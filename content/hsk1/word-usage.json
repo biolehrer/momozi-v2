@@ -16,7 +16,7 @@
       "id": "entschuldigung",
       "de": "Entschuldigung",
       "lines": [
-        {"words": ["对不起|dui4 bu5 qi3"], "text": "„Es tut mir leid“: eine echte Entschuldigung, wenn man etwas falsch gemacht, jemandem geschadet oder ihn lange hat warten lassen.", "cue": "echter Fehler, es tut dir leid"},
+        {"words": ["对不起|dui4 bu5 qi3"], "text": "„Es tut mir leid“: eine echte Entschuldigung, wenn man etwas falsch gemacht oder jemandem geschadet hat oder ihn lange warten ließ.", "cue": "echter Fehler, es tut dir leid"},
         {"words": ["不好意思|bu4 hao3 yi4 si5"], "text": "Ein leichtes „sorry“: ansprechen, kurz stören, sich vorbeidrängeln, jemanden leicht anstoßen, ein paar Minuten zu spät; auch „das ist mir peinlich“.", "cue": "Ansprechen, Stören, Kleinigkeiten"},
         {"words": ["请问|qing3 wen4"], "text": "„Darf ich fragen …?“: steht vor einer Frage an Fremde und ist keine Entschuldigung für etwas.", "cue": "vor einer Frage an Fremde"}
       ],
@@ -598,7 +598,7 @@
       "id": "meinen",
       "de": "denken, meinen",
       "lines": [
-        {"words": ["想|xiang3"], "text": "Denken, nachdenken; 我想 … kann auch „ich glaube“ heißen, für die eigene Meinung ist im Gespräch aber das Wort für „finden“ üblicher.", "cue": "nachdenken; auch: ich glaube"},
+        {"words": ["想|xiang3"], "text": "Denken, nachdenken; 我想 … kann auch „ich glaube“ heißen, für die eigene Meinung sagt man im Gespräch aber meist „finden“.", "cue": "nachdenken; auch: ich glaube"},
         {"words": ["觉得|jue2 de5"], "text": "Finden, meinen, im Gespräch auch „ich glaube“: die eigene Einschätzung: 我觉得这个菜很好吃。", "cue": "finden: eigene Einschätzung"}
       ],
       "quiz": [

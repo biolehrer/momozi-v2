@@ -3175,19 +3175,20 @@
           "type": "zh",
           "q": {
             "id": "h2-cv08-q1",
-            "zh": "丽娜来的时候，大家做了什么？",
+            "zh": "丽娜来的时候，保罗让大家做什么？",
             "words": [
               "丽娜|li4 na4",
               "来|lai2",
               "的|de5",
               "时候|shi2 hou5",
+              "保罗|bao3 luo2",
+              "让|rang4",
               "大家|da4 jia1",
               "做|zuo4",
-              "了|le5",
               "什么|shen2 me5"
             ],
-            "spoken": "li4 na4/lai2/de5/shi2 hou5 , da4 jia1/zuo4/le5/shen2 me5 ?",
-            "de": "Was haben alle gemacht, als Lena kam?"
+            "spoken": "li4 na4/lai2/de5/shi2 hou5 , bao3 luo2/rang4/da4 jia1/zuo4/shen2 me5 ?",
+            "de": "Wozu fordert Paul alle auf, als Lena kommt?"
           },
           "options": [
             {
@@ -3201,7 +3202,7 @@
                 "歌|ge1"
               ],
               "spoken": "zhan4/qi3 lai5/chang4/sheng1 ri4/ge1",
-              "de": "Sie standen auf und sangen das Geburtstagslied."
+              "de": "Aufstehen und das Geburtstagslied singen."
             },
             {
               "id": "h2-cv08-q1b",
@@ -3212,7 +3213,7 @@
                 "电视|dian4 shi4"
               ],
               "spoken": "yi4 qi3/kan4/dian4 shi4",
-              "de": "Sie sahen zusammen fern."
+              "de": "Zusammen fernsehen."
             },
             {
               "id": "h2-cv08-q1c",
@@ -3223,7 +3224,7 @@
                 "饭|fan4"
               ],
               "spoken": "yi4 qi3/chi1/fan4",
-              "de": "Sie aßen zusammen."
+              "de": "Zusammen essen."
             }
           ],
           "answer": 0
