@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { PathLesson } from './content'
 import type { RuleUnit } from './grammar'
-import { lessonCulture } from './kultur'
+import { lessonCulture, lessonLabel } from './kultur'
 
 describe('lessonCulture', () => {
   const lesson = { number: 1 } as PathLesson
@@ -26,5 +26,15 @@ describe('lessonCulture', () => {
       [1, ['h1-g80', 'h1-g83']],
       [2, ['h2-g07']],
     ])
+  })
+})
+
+describe('lessonLabel', () => {
+  it('nennt die Lektion mit Titel', () => {
+    expect(lessonLabel(6, 'Rot oder schwarz?', 'Was man nicht schenkt')).toBe('Lektion 6 · Rot oder schwarz?')
+  })
+  it('lässt den Titel weg, wenn die Karte genauso heißt', () => {
+    expect(lessonLabel(14, 'Tanzen auf dem Platz', 'Tanzen auf dem Platz')).toBe('Lektion 14')
+    expect(lessonLabel(3, 'Komm rein!', 'komm rein')).toBe('Lektion 3')
   })
 })

@@ -5,7 +5,11 @@
   // an ihrer Stelle im Kästchen (BausteinGlyph place: auch ⻊; so unterscheidet sich der große Rahmen 囗 von 口). Falsch Beantwortetes kommt am Ende der Runde noch einmal; der erste Versuch je Aufgabe geht
   // in die Schwächen ein (lib/zeichen/baustein-weak.svelte.ts), damit schwache Bausteine öfter drankommen. Nach der
   // Antwort nennt das Fenster den Baustein mit Bedeutung und bei Zeichen das Wort, in dem man es schreiben lernt; ist der
-  // Baustein dort ohne Anteil an der Bedeutung (noMeaning), sagt es das. Keine XP, die Übung zählt für die Tagesserie.
+  // Baustein dort ohne Anteil an der Bedeutung (noMeaning), sagt es das. Steckt der Baustein in einem Zeichen mit Aufgabe
+  // aus „Zeichen ergänzen“ (content/hskN/ergaenzen.json: welche Striche er ist), färben sich nach der Antwort seine
+  // Striche im Zeichen ein, damit man sieht, wo er sitzt. Beim Ergänzen steht das Wort mit Pinyin und Bedeutung dabei
+  // wie in der Lektion: Man löst über die Bedeutung, nicht nur über die Form.
+  // Keine XP, die Übung zählt für die Tagesserie.
   import { onMount } from 'svelte'
   import FeedbackSheet from '../../components/FeedbackSheet.svelte'
   import Icon from '../../components/Icon.svelte'
@@ -50,6 +54,8 @@
   const progress = $derived(tasks.length ? (idx + (answered ? 1 : 0)) / tasks.length : 0)
 
   const wordOf = $derived(writeWordOf(course.data?.path ?? []))
+  /** Striche des Bausteins `part` im Zeichen `ch` (aus „Zeichen ergänzen“), sonst undefined */
+  const strokesOf = (ch: string, part: string) => course.data?.complete.get(ch)?.find((it) => it.part === part)?.hide
   /** Wort, in dem man das Zeichen schreiben lernt */
   const wordFor = (ch: string) => {
     const key = wordOf.get(ch)
@@ -196,9 +202,25 @@
               <p class="ex-label">{LABEL[task.kind]}</p>
               <div class="prompt">
                 {#if task.kind === 'part'}
-                  <span class="zh ask-char" lang="zh-Hans">{task.char}</span>
+                  {@const marks = strokesOf(task.char, task.part)}
+                  {#if marks}
+                    <span class="ask-half"><HalfGlyph char={task.char} hide={marks} whole filled={answered} /></span>
+                  {:else}
+                    <span class="zh ask-char" lang="zh-Hans">{task.char}</span>
+                  {/if}
                 {:else if task.kind === 'complete'}
+                  {@const w = wordFor(task.char)}
                   <span class="ask-half"><HalfGlyph char={task.char} hide={task.hide} filled={answered} tone={correct ? 'good' : 'bad'} /></span>
+                  <!-- das Wort dazu, das gesuchte Zeichen darin als Lücke, bis die Antwort steht -->
+                  {#if w}
+                    <p class="ask-word">
+                      <span class="zh" lang="zh-Hans"
+                        >{#each [...w.s] as c, i (i)}{#if c === task.char && !answered}<span class="hole" aria-label="Lücke"></span>{:else}{c}{/if}{/each}</span
+                      >
+                      <span class="muted"><Pinyin s={w.s} n={w.n} /></span>
+                      <span>{shortMeaning(w.m, 1, 24)}</span>
+                    </p>
+                  {/if}
                 {:else}
                   <span class="ask-glyph"><BausteinGlyph part={task.part} place label="Baustein" /></span>
                 {/if}
@@ -223,7 +245,7 @@
                     {:else if task.kind === 'char'}
                       <span class="zh choice-hz" lang="zh-Hans">{o}</span>
                     {:else}
-                      <span class="choice-glyph"><BausteinGlyph part={o} place label="Baustein {answered ? cardOf(o)?.de : i + 1}" /></span>
+                      <span class="choice-glyph"><BausteinGlyph part={o} place label="Baustein {o}, {cardOf(o)?.de}" /></span>
                       {#if answered}<span class="muted small">{cardOf(o)?.de}</span>{/if}
                     {/if}
                     <OptionMark mark={!answered ? null : good ? 'good' : picked === o ? 'bad' : null} />
@@ -246,8 +268,13 @@
         <span>{card?.de}{#if card?.info?.full}, Grundform <span class="zh" lang="zh-Hans">{card.info.full}</span>{/if}</span>
       </div>
       {#if shownChar}
+        {@const marks = task.kind === 'char' ? strokesOf(shownChar, task.part) : undefined}
         <div class="fb-line">
-          <span class="zh fb-char" lang="zh-Hans">{shownChar}</span>
+          {#if marks}
+            <span class="fb-half"><HalfGlyph char={shownChar} hide={marks} whole filled frame={false} /></span>
+          {:else}
+            <span class="zh fb-char" lang="zh-Hans">{shownChar}</span>
+          {/if}
           {#if w}
             <span
               >{#if w.s !== shownChar}<span class="zh" lang="zh-Hans">{w.s}</span>{' '}{/if}<span class="muted"><Pinyin tip s={w.s} n={w.n} /></span>
@@ -336,6 +363,20 @@
     .ex-stage .choice {
       min-height: clamp(110px, 20vh, 180px);
     }
+    /* quer: Bausteine und Zeichen in einer Reihe, die Karten nur so groß wie nötig */
+    .choices:has(.choice-glyph, .choice-hz) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .choices.three:has(.choice-glyph, .choice-hz) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .ex-stage .choice:has(.choice-glyph, .choice-hz) {
+      min-height: 0;
+      aspect-ratio: 1 / 1.1;
+    }
+    .choice-glyph {
+      font-size: 5rem;
+    }
   }
   .loading {
     padding-top: 30vh;
@@ -366,6 +407,30 @@
     font-size: 5.5rem;
     line-height: 1.1;
   }
+  .prompt:has(.ask-word) {
+    flex-direction: column;
+  }
+  .ask-word {
+    margin: 10px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px 10px;
+    font-size: 1.05rem;
+  }
+  .ask-word .zh {
+    font-size: 1.5rem;
+  }
+  .hole {
+    display: inline-block;
+    width: 0.9em;
+    height: 0.9em;
+    vertical-align: -0.1em;
+    border: 2px dashed var(--accent);
+    border-radius: 4px;
+    background: var(--accent-soft);
+  }
   .choices {
     display: grid;
     gap: 10px;
@@ -378,6 +443,10 @@
     gap: 4px;
     min-height: 100px;
   }
+  /* Bausteine groß und mittig (gut 70 px am Handy): 讠, 饣 und 钅 unterscheiden sich nur in Kleinigkeiten */
+  .choice:has(.choice-glyph) {
+    padding-block: 10px;
+  }
   .choice-de {
     font-size: 1.2rem;
     font-weight: 600;
@@ -387,7 +456,7 @@
     line-height: 1.1;
   }
   .choice-glyph {
-    font-size: 2.6rem;
+    font-size: 4.5rem;
     line-height: 1;
     color: var(--ink);
   }
@@ -406,6 +475,12 @@
     line-height: 1;
     min-width: 1.8rem;
     text-align: center;
+  }
+  .fb-half {
+    display: block;
+    flex: none;
+    width: 2.2rem;
+    height: 2.2rem;
   }
   .fb-note {
     margin-top: 6px;

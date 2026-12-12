@@ -68,6 +68,8 @@
   let inked = $state<boolean[]>(untrack(() => chars.map(() => autoWrite())))
   /** je Zeichen: Strichdaten da? */
   let usable = $state<boolean[]>(untrack(() => chars.map(() => false)))
+  /** je Zeichen: steht Hanzi Writer schon bereit? Bis dahin ist die Druckschrift blass zu sehen, nie ein leeres Feld */
+  let drawn = $state<boolean[]>(untrack(() => chars.map(() => false)))
   /** je Zeichen: Lage des geschriebenen Zeichens über dem gedruckten (CSS transform) */
   let fits = $state<string[]>(untrack(() => chars.map(() => '')))
 
@@ -147,6 +149,7 @@
       charDataLoader: (_c, onLoad) => onLoad(data as Parameters<typeof onLoad>[0]),
     })
     writers[i] = w
+    drawn[i] = true
     return w
   }
 
@@ -241,6 +244,7 @@
           <button
             class="ch"
             class:inked={inked[i]}
+            class:drawn={drawn[i]}
             bind:this={boxes[i]}
             aria-label="Strichfolge von {ch} abspielen"
             title="Strichfolge abspielen"
@@ -325,6 +329,10 @@
   .ch.inked .print {
     opacity: 0;
     transition-duration: 0.12s;
+  }
+  /* Strichdaten laden noch: das Zeichen blass wie sein Umriss, damit die Karte nicht leer dasteht */
+  .ch.inked:not(.drawn) .print {
+    opacity: 0.18;
   }
   .ch.inked .host {
     opacity: 1;

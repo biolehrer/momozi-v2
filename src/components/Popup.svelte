@@ -97,6 +97,22 @@
     }
   }
 
+  /**
+   * Die Seite dahinter scrollt nicht mit: Mausrad und Finger auf dem abgedunkelten Grund oder an Kopf und Fuß des
+   * Fensters tun nichts; im Inhalt scrollt nur er (overscroll-behavior: contain, auch am Ende).
+   */
+  function holdPage(el: HTMLElement) {
+    const stop = (e: Event) => {
+      if (!(e.target as HTMLElement).closest?.('.content') && e.cancelable) e.preventDefault()
+    }
+    el.addEventListener('wheel', stop, { passive: false })
+    el.addEventListener('touchmove', stop, { passive: false })
+    return () => {
+      el.removeEventListener('wheel', stop)
+      el.removeEventListener('touchmove', stop)
+    }
+  }
+
   function onkeydown(e: KeyboardEvent) {
     if (e.key === 'Escape') {
       e.stopPropagation()
@@ -107,7 +123,7 @@
 
 <svelte:window {onkeydown} />
 
-<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose} style:opacity={dy ? backdropFade(dy) : undefined}></div>
+<div class="backdrop" class:sheet data-backdrop role="presentation" onclick={onclose} style:opacity={dy ? backdropFade(dy) : undefined} {@attach holdPage}></div>
 <div
   class="popup"
   class:sheet
@@ -118,6 +134,7 @@
   aria-label={title}
   style:--drag={dy ? `${dy}px` : undefined}
   {@attach fingerSwipe}
+  {@attach holdPage}
 >
   <!-- Griff und Kopfzeile: mit der Maus zum Wegwischen (nur am Handy-Format, siehe down); der Finger zieht überall -->
   <div class="head" role="presentation" onpointerdown={down} onpointermove={move} onpointerup={up} onpointercancel={up}>

@@ -33,6 +33,7 @@ import {
   type PathNode,
   type PathNodeEntry,
   type Sentence,
+  lessonsOfPart,
 } from './content'
 import { stepStates } from './progress'
 
@@ -577,5 +578,13 @@ describe('Verweise auf Lektionen in Lerntexten', () => {
     })
     const { pitfalls: _, ...without } = g
     expect(withLessonRefs(without, path)).not.toHaveProperty('pitfalls')
+  })
+})
+
+describe('lessonsOfPart', () => {
+  it('Lektionen der Sätze eines Teils, in Reihenfolge, ohne Doppelte', () => {
+    expect(lessonsOfPart({ review: ['h2-l01-s07', 'h2-l01-s09', 'h2-l02-s01', 'h2-l01-s07-v1'] })).toEqual(['h2-l01', 'h2-l02'])
+    expect(lessonsOfPart({ sentences: ['h1-l12-s03'], review: ['h1-l10-s01'] })).toEqual(['h1-l12', 'h1-l10'])
+    expect(lessonsOfPart({})).toEqual([])
   })
 })

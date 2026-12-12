@@ -75,22 +75,46 @@ export type SentencePart =
 /** öffnende Satzzeichen: Sie enden keine Zeile (wrapGroups) */
 const OPENING_PUNCT = new Set([...'“‘《（「『'])
 
+/** Zahlwörter (auch 第一, 两, 几): Sie bleiben beim Umbrechen beim Wort danach */
+const NUMERAL = /^第?[0-9一二三四五六七八九十百千万两零几]+$/u
+/** Zählwörter und Zusätze nach einer Zahl, die ebenfalls beim Wort danach bleiben (五号楼, 三个人) */
+const AFTER_NUMERAL = new Set([...'个号本块口岁件张只条位杯次点分斤元毛双辆碗层'])
+
+const hanziOf = (p: SentencePart) => (p.kind === 'word' ? p.key.split('|')[0] : '')
+
 /**
  * Teile eines Satzes zu Gruppen, die beim Umbrechen zusammenbleiben (wie im Chinesischen üblich): Satzzeichen beginnen
  * keine Zeile, sie hängen am Wort davor; öffnende Anführungszeichen und Klammern enden keine, sie hängen am Wort danach.
+ * Eine Zahl bleibt bei ihrem Wort (三楼, 五号楼, 三个人), und ein einzelnes Zeichen am Satzende steht nie allein in
+ * der letzten Zeile (做饭。 statt 饭。 allein): Es bleibt beim Wort davor.
  */
 export function wrapGroups(parts: readonly SentencePart[]): SentencePart[][] {
   const groups: SentencePart[][] = []
   let open: SentencePart[] = []
+  /** das letzte Wort war eine Zahl (oder ein Zählwort nach ihr): das nächste Wort kommt in dieselbe Gruppe */
+  let glue = false
   for (const p of parts) {
-    if (p.kind === 'punct' && OPENING_PUNCT.has(p.text)) open.push(p)
-    else if (p.kind === 'punct' && groups.length && !open.length) groups[groups.length - 1].push(p)
-    else {
+    if (p.kind === 'punct' && OPENING_PUNCT.has(p.text)) {
+      open.push(p)
+      glue = false
+    } else if (p.kind === 'punct' && groups.length && !open.length) {
+      groups[groups.length - 1].push(p)
+      glue = false
+    } else if (glue && p.kind === 'word' && !open.length) {
+      groups[groups.length - 1].push(p)
+      glue = AFTER_NUMERAL.has(hanziOf(p))
+    } else {
       groups.push([...open, p])
       open = []
+      glue = p.kind === 'word' && NUMERAL.test(hanziOf(p))
     }
   }
   if (open.length) groups.push(open)
+  // ein Zeichen allein am Ende (mit Satzzeichen) bleibt beim Wort davor
+  const last = groups[groups.length - 1]
+  const before = groups[groups.length - 2]
+  if (before?.some((x) => x.kind === 'word') && last.filter((x) => x.kind === 'word').length === 1 && [...hanziOf(last.find((x) => x.kind === 'word')!)].length === 1)
+    groups.splice(-2, 2, [...groups[groups.length - 2], ...last])
   return groups
 }
 

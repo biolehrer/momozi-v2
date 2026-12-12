@@ -13,7 +13,7 @@
   import { insertKind } from '../lib/content'
   import { course } from '../lib/course.svelte'
   import { ruleHad, rulesByUnit } from '../lib/grammar'
-  import { lessonCulture } from '../lib/kultur'
+  import { lessonCulture, lessonLabel } from '../lib/kultur'
   import { partsDoneOf } from '../lib/progress.svelte'
   import { app } from '../lib/state.svelte'
 
@@ -56,7 +56,7 @@
 
 <AreaHeader title="Kultur" />
 
-<div class="page no-dock">
+<div class="page reading no-dock">
   <p class="intro">
     Umgangsformen und Bräuche in China: die Kultur-Karten aus deinen Lektionen zum Nachlesen. Abgefragt wird nichts.
   </p>
@@ -75,7 +75,8 @@
           <div class="entries">
             {#each lv.rules as r (r.id)}
               {@const g = data.grammar.get(r.id)!}
-              {@render row(insertKind(g.title).title, g.summary, () => (lesson = r.id), `Lektion ${r.src.lesson.number} · ${r.src.lesson.title}`)}
+              {@const title = insertKind(g.title).title}
+              {@render row(title, g.summary, () => (lesson = r.id), lessonLabel(r.src.lesson.number, r.src.lesson.title, title))}
             {/each}
           </div>
         </details>
