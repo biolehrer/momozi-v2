@@ -52,7 +52,7 @@ export interface StrictContext {
   wordLevel: (key: string) => number | undefined
   /** Personen- und Ortsnamen (werden nie als Wort abgefragt) */
   names: ReadonlySet<string>
-  /** Name schon vorgestellt: Die Lektion, die ihn einführt, ist geschafft */
+  /** Name bekannt: eingeführt in HSK 1 oder 2, oder die Lektion, die ihn einführt, ist geschafft */
   introduced: (key: string) => boolean
   /** Wort mit neuer Lesung eines bekannten Zeichens (银行 háng, 音乐 yuè) */
   newReading: (key: string) => boolean

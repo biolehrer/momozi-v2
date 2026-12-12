@@ -713,7 +713,7 @@ Ab HSK 3 zeigt die Prüfung kein Pinyin mehr, deshalb greift „Automatisch“ d
 - Wörter aus HSK 1 und 2: kein Pinyin.
 - Neuere Wörter und Zusatzwörter: Pinyin, bis man das Wort nach der Runde, in der es neu war, in einer weiteren richtig hatte und seitdem ohne Fehler ist (`reviewedOnce`).
 - Wörter mit einer neuen Lesung bekannter Zeichen (方便 biàn, 音乐 yuè, 银行 háng): Pinyin, bis sie sicher sind wie unter der Regel bis HSK 2. Welche das sind, rechnet `src/lib/pinyin/new-reading.ts` aus den Wortlisten und der Reihenfolge im Pfad; der Neutralton im Wort und tonlose Silben im Inneren früherer Wörter (东西 → 西瓜) zählen nicht.
-- Namen: die bekannten ohne Pinyin, neue (青岛) mit, bis die Lektion geschafft ist, die sie einführt.
+- Namen: solche aus HSK 1 und 2 ohne Pinyin (die vier Figuren, 柏林), neue (青岛) mit, bis die Lektion geschafft ist, die sie einführt.
 - Grammatikkarten folgen derselben Regel Wort für Wort, Pinyin in Klammern bleibt dann stehen, wo darüber keins steht.
 
 Das gilt in Lektionen, Trainings, Tests, Texten und „Das kannst du jetzt“ ab HSK 3 und in der freien Wiederholung, sobald man eine Lektion in HSK 3 geschafft hat. Lektionen aus HSK 1 und 2 bleiben bei der Regel davor, auch für Lernende in HSK 3, ebenso „Zeichen üben“. Fehler, Antippen, die Vorstellung neuer Wörter und die Lösung nach einer Antwort holen das Pinyin wie bisher zurück. „Immer“ und „Aus“ bleiben unverändert. Momo erklärt die Regel beim ersten fehlenden Pinyin in einer Lektion ab HSK 3 (`pinyinstreng`).

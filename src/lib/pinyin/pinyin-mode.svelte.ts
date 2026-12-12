@@ -41,13 +41,13 @@ export function startedLevel(): number {
 export const reviewLevel = startedLevel
 
 /** je Kurs einmal gebaut: Lektion, die einen Namen einführt, und neue Lesungen */
-const lookups = new WeakMap<Course, { nameLesson: Map<string, string>; newReading: (key: string) => boolean }>()
+const lookups = new WeakMap<Course, { nameLesson: Map<string, { id: string; level: number }>; newReading: (key: string) => boolean }>()
 function lookupsOf(d: Course) {
   let l = lookups.get(d)
   if (!l) {
-    const nameLesson = new Map<string, string>()
+    const nameLesson = new Map<string, { id: string; level: number }>()
     for (const lesson of d.path)
-      for (const part of partsOf(lesson)) for (const k of newWordsOf(part)) if (d.names?.has(k) && !nameLesson.has(k)) nameLesson.set(k, lesson.id)
+      for (const part of partsOf(lesson)) for (const k of newWordsOf(part)) if (d.names?.has(k) && !nameLesson.has(k)) nameLesson.set(k, { id: lesson.id, level: lesson.level })
     const find = newReadings(d.words, (k) => d.wordLevel.get(k), (k) => d.wordOrder.get(k))
     l = { nameLesson, newReading: (k) => find(k).length > 0 }
     lookups.set(d, l)
@@ -65,9 +65,10 @@ function strictContext(level: number | undefined): StrictContext | undefined {
     base: (k) => baseKey(d.words, k),
     wordLevel: (k) => d.wordLevel.get(k),
     names: d.names ?? new Set(),
+    // Namen aus HSK 1 und 2 (die vier Figuren, Städte wie 柏林) gelten als bekannt wie die Wörter dort
     introduced: (k) => {
-      const id = nameLesson.get(k)
-      return !!id && done.has(id)
+      const lesson = nameLesson.get(k)
+      return !!lesson && (lesson.level < STRICT_LEVEL || done.has(lesson.id))
     },
     newReading,
   }
