@@ -3244,6 +3244,10 @@
   .mini-glow {
     fill: var(--glow);
   }
+  .mini-halo {
+    fill: var(--glow);
+    opacity: 0.3;
+  }
   .mini-spark,
   .mini-spark-red {
     fill: none;
