@@ -204,6 +204,23 @@ describe('Einheiten des Pfads', () => {
       ['a2', 2, 1],
     ])
   })
+
+  it('Tests zählen nicht mit: nach dem Test geht es ohne Lücke weiter, je Stufe ab 1', () => {
+    const test = { ...lesson('t1'), kind: 'wiederholung' as const }
+    const exam = { ...lesson('x1'), kind: 'test' as const }
+    const p = buildPath([
+      { level: 1, units: [{ id: 'u1', title: 'Hallo', lessons: [lesson('a1'), lesson('a2'), test] }, { id: 'u2', title: 'Zahlen', lessons: [lesson('a3'), exam] }] },
+      { level: 2, units: [{ id: 'u1', title: 'Wieder da', lessons: [lesson('b1')] }] },
+    ])
+    expect(p.map((l) => [l.id, l.number])).toEqual([
+      ['a1', 1],
+      ['a2', 2],
+      ['t1', 2],
+      ['a3', 3],
+      ['x1', 3],
+      ['b1', 1],
+    ])
+  })
 })
 
 describe('Weitere Knoten im Pfad', () => {
@@ -278,7 +295,7 @@ describe('Weitere Knoten im Pfad', () => {
     expect(ids(trainingLessons(steps, nodeOf('t1')))).toEqual(['a1', 'a2'])
     // über Geschichte, Gespräch und Podcast hinweg, bis zur Wiederholung am Ende von Einheit 1
     expect(ids(trainingLessons(steps, nodeOf('t2')))).toEqual(['a4', 'a5'])
-    expect(lessonRange(trainingLessons(steps, nodeOf('t2')))).toBe('Lektion 5 und 6')
+    expect(lessonRange(trainingLessons(steps, nodeOf('t2')))).toBe('Lektion 4 und 5') // der Test w1 zählt nicht mit
   })
 
   it('Lektionen eines Trainings in Worten', () => {

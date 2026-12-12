@@ -563,7 +563,7 @@
       title={correct
         ? 'Richtig!'
         : kind === 'marks'
-          ? `Richtig geschrieben: ${right}`
+          ? `Nicht ganz. So steht es: ${right}`
           : kind === 'contrast'
             ? 'Das war das andere Wort.'
             : answer

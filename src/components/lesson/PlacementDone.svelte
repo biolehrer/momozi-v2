@@ -82,12 +82,12 @@
 
   <p class="advice rise" style="--d: 0.4s">
     {#if result.passed}
-      Weiter geht es mit Einheit {target.number}, „{target.title}“. Was du überspringst, bleibt offen. Deine Antworten kommen in
+      Weiter geht es mit {name(target)}, „{target.title}“. Was du überspringst, bleibt offen. Deine Antworten kommen in
       die Lernkartei, Fehler also bald zur Wiederholung.
     {:else if suggest && here}
-      Schon in Einheit {suggest.number}, „{suggest.title}“, hat noch einiges gefehlt. Am besten lernst du hier weiter.
+      Schon in {name(suggest)}, „{suggest.title}“, hat noch einiges gefehlt. Am besten lernst du hier weiter.
     {:else if suggest}
-      Der Stoff vor Einheit {suggest.number} sitzt. In Einheit {suggest.number}, „{suggest.title}“, hat noch einiges gefehlt. Am
+      Der Stoff vor {name(suggest)} sitzt. In {name(suggest)}, „{suggest.title}“, hat noch einiges gefehlt. Am
       besten springst du dorthin und lernst ab da.
     {/if}
   </p>

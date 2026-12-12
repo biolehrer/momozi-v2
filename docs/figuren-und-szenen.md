@@ -44,7 +44,7 @@ Sprachliches:
 
 ## Szenen der Lektionen
 
-Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektionsnummern, die die App zeigt (Position im Pfad); Trainings, Geschichten, Gespräche und Podcasts zählen dabei nicht mit. Sie weichen ab Lektion 7 von den Kennungen in den Daten ab, weil die Lektionen „Länder“ (`h1-l06a`) und „Im Unterricht“ (`h1-l35a`) nachträglich eingefügt wurden.
+Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektionsnummern, die die App zeigt; gezählt werden nur Lektionen mit neuem Stoff, nicht Tests, Trainings, Geschichten, Gespräche und Podcasts. Sie weichen von den Kennungen in den Daten ab, weil dort die Tests mitgezählt sind und die Lektionen „Länder“ (`h1-l06a`) und „Im Unterricht“ (`h1-l35a`) nachträglich eingefügt wurden.
 
 ### Einheit 1: Begrüßen und vorstellen (Lenas erste Tage an der Uni)
 
@@ -62,68 +62,68 @@ Stand: Alle acht Einheiten von HSK 1 sind umgesetzt. Die Nummern sind die Lektio
 
 | Lektion | Szene in der App | Hintergrund für neue Sätze |
 | --- | --- | --- |
-| 9 Zahlen bis zehn | Bei Xinyis Familie fragt Lena die Nachbarskinder nach ihrem Alter. | Lena besucht Xinyis Familie. Xinyis kleiner Bruder spielt gerade mit Kindern aus der Nachbarschaft, und Lena fragt sie nach ihrem Alter. |
-| 10 Wie alt bist du? | Im Café fragen sich Lena, Xinyi und Haoran nach ihrem Alter. | Im Café fragen sich Lena, Xinyi und Haoran nach ihrem Alter und erzählen von ihren Geschwistern. |
-| 11 Meine Familie | Beim Abendessen fragen Xinyis Eltern Lena nach ihrer Familie. | Abendessen bei Xinyis Familie: Xinyis Eltern erzählen von sich und fragen Lena nach ihrer Familie in Deutschland. |
-| 12 Wer ist das? | Paul zeigt auf dem Handy Fotos von seiner Familie. | Paul zeigt Lena und Xinyi auf dem Handy Fotos von seiner Familie. |
-| 13 Wie viele? | Xinyi zeigt Lena den Campus. | Rundgang über den Campus: Xinyi zeigt Lena die Uni und die Grund- und Mittelschule, die zur Uni gehören. |
+| 8 Zahlen bis zehn | Bei Xinyis Familie fragt Lena die Nachbarskinder nach ihrem Alter. | Lena besucht Xinyis Familie. Xinyis kleiner Bruder spielt gerade mit Kindern aus der Nachbarschaft, und Lena fragt sie nach ihrem Alter. |
+| 9 Wie alt bist du? | Im Café fragen sich Lena, Xinyi und Haoran nach ihrem Alter. | Im Café fragen sich Lena, Xinyi und Haoran nach ihrem Alter und erzählen von ihren Geschwistern. |
+| 10 Meine Familie | Beim Abendessen fragen Xinyis Eltern Lena nach ihrer Familie. | Abendessen bei Xinyis Familie: Xinyis Eltern erzählen von sich und fragen Lena nach ihrer Familie in Deutschland. |
+| 11 Wer ist das? | Paul zeigt auf dem Handy Fotos von seiner Familie. | Paul zeigt Lena und Xinyi auf dem Handy Fotos von seiner Familie. |
+| 12 Wie viele? | Xinyi zeigt Lena den Campus. | Rundgang über den Campus: Xinyi zeigt Lena die Uni und die Grund- und Mittelschule, die zur Uni gehören. |
 
 ### Einheit 3: Orte (Orientierung in Peking)
 
 | Lektion | Szene in der App | Hintergrund für neue Sätze |
 | --- | --- | --- |
-| 15 Wo bist du? | Auf dem Campus suchen sich Lena, Xinyi und Haoran per Telefon. | Lena will mit Xinyi und Haoran zu Xinyi nach Hause. Auf dem Campus finden sie sich erst nicht und telefonieren. |
-| 16 Arbeit und Studium | Am Wochenende erzählen die vier, wo sie wohnen und arbeiten. | Am Wochenende sitzen Lena, Xinyi, Haoran und Paul zusammen und erzählen, wo sie wohnen, was sie machen und woher sie kommen. |
-| 17 In der Stadt | Lena ist allein in der Stadt und fragt nach dem Weg. | Lena ist zum ersten Mal allein in der Stadt unterwegs. Sie sucht einen Supermarkt und eine Buchhandlung und fragt Passanten. |
-| 18 Vorne und hinten | Xinyi erklärt Lena, was es rund um die Uni gibt. | Xinyi erklärt Lena, was es rund um die Uni gibt: Läden, Restaurants, ein Kino und ein Krankenhaus. |
-| 19 Im Zimmer | Xinyi besucht Lena in ihrem Zimmer im Wohnheim. | Xinyi besucht Lena zum ersten Mal in ihrem Zimmer im Wohnheim. |
+| 13 Wo bist du? | Auf dem Campus suchen sich Lena, Xinyi und Haoran per Telefon. | Lena will mit Xinyi und Haoran zu Xinyi nach Hause. Auf dem Campus finden sie sich erst nicht und telefonieren. |
+| 14 Arbeit und Studium | Am Wochenende erzählen die vier, wo sie wohnen und arbeiten. | Am Wochenende sitzen Lena, Xinyi, Haoran und Paul zusammen und erzählen, wo sie wohnen, was sie machen und woher sie kommen. |
+| 15 In der Stadt | Lena ist allein in der Stadt und fragt nach dem Weg. | Lena ist zum ersten Mal allein in der Stadt unterwegs. Sie sucht einen Supermarkt und eine Buchhandlung und fragt Passanten. |
+| 16 Vorne und hinten | Xinyi erklärt Lena, was es rund um die Uni gibt. | Xinyi erklärt Lena, was es rund um die Uni gibt: Läden, Restaurants, ein Kino und ein Krankenhaus. |
+| 17 Im Zimmer | Xinyi besucht Lena in ihrem Zimmer im Wohnheim. | Xinyi besucht Lena zum ersten Mal in ihrem Zimmer im Wohnheim. |
 
 ### Einheit 4: Essen und Trinken
 
 | Lektion | Szene in der App | Hintergrund für neue Sätze |
 | --- | --- | --- |
-| 21 Was isst du gern? | Mittags in der Mensa reden Lena und Xinyi übers Essen. | Mittags in der Mensa: Lena und Xinyi holen sich Essen und erzählen, was sie gern essen und trinken. |
-| 22 Ich möchte … | Lena, Xinyi und Haoran bestellen Frühstück. | Sonntagmorgen in einem Frühstückslokal: Lena, Xinyi und Haoran bestellen bei der Bedienung. |
-| 23 Mahlzeiten | Xinyis Mutter fragt Lena in der Küche, was sie morgens, mittags und abends isst. | Xinyis Mutter kocht für Xinyi und Lena. In der Küche fragt sie Lena, was sie morgens, mittags und abends isst. |
-| 24 Lecker! | Lenas Kurs geht mit Herrn Wang ins Restaurant. | Lenas Kurs geht mit Herrn Wang ins Restaurant. Alle probieren, loben das Essen und reden über die Preise. |
+| 18 Was isst du gern? | Mittags in der Mensa reden Lena und Xinyi übers Essen. | Mittags in der Mensa: Lena und Xinyi holen sich Essen und erzählen, was sie gern essen und trinken. |
+| 19 Ich möchte … | Lena, Xinyi und Haoran bestellen Frühstück. | Sonntagmorgen in einem Frühstückslokal: Lena, Xinyi und Haoran bestellen bei der Bedienung. |
+| 20 Mahlzeiten | Xinyis Mutter fragt Lena in der Küche, was sie morgens, mittags und abends isst. | Xinyis Mutter kocht für Xinyi und Lena. In der Küche fragt sie Lena, was sie morgens, mittags und abends isst. |
+| 21 Lecker! | Lenas Kurs geht mit Herrn Wang ins Restaurant. | Lenas Kurs geht mit Herrn Wang ins Restaurant. Alle probieren, loben das Essen und reden über die Preise. |
 
 ### Einheit 5: Zeit und Alltag (Lenas Woche)
 
 | Lektion | Szene in der App | Hintergrund für neue Sätze |
 | --- | --- | --- |
-| 26 Wie spät ist es? | Ein gewöhnlicher Tag: Lena schaut immer wieder auf die Uhr. | Ein gewöhnlicher Tag: Von morgens bis abends schaut Lena immer wieder auf die Uhr. In der Pause erzählen sie und Xinyi, wann sie aufstehen und schlafen gehen. |
-| 27 Welcher Tag ist heute? | Samstag im Café: Lena und Xinyi planen die nächsten Tage. | Samstag im Café: Lena und Xinyi schauen in den Kalender und planen die nächsten Tage. (Heute ist Samstag, der 28. November.) |
-| 28 Wann? | Früh am Morgen treffen sich Lena und Paul im Café. | Lena und Paul treffen sich früh am Morgen im Café. Paul erzählt von seiner Arbeit im Krankenhaus, Lena von ihren Plänen. |
-| 29 Mein Alltag | Lena, Xinyi und Haoran vergleichen ihren Alltag. | Nach dem Unterricht treffen Lena und Xinyi Haoran. Sie vergleichen ihren Alltag zwischen Arbeit, Uni und Feierabend. |
+| 22 Wie spät ist es? | Ein gewöhnlicher Tag: Lena schaut immer wieder auf die Uhr. | Ein gewöhnlicher Tag: Von morgens bis abends schaut Lena immer wieder auf die Uhr. In der Pause erzählen sie und Xinyi, wann sie aufstehen und schlafen gehen. |
+| 23 Welcher Tag ist heute? | Samstag im Café: Lena und Xinyi planen die nächsten Tage. | Samstag im Café: Lena und Xinyi schauen in den Kalender und planen die nächsten Tage. (Heute ist Samstag, der 28. November.) |
+| 24 Wann? | Früh am Morgen treffen sich Lena und Paul im Café. | Lena und Paul treffen sich früh am Morgen im Café. Paul erzählt von seiner Arbeit im Krankenhaus, Lena von ihren Plänen. |
+| 25 Mein Alltag | Lena, Xinyi und Haoran vergleichen ihren Alltag. | Nach dem Unterricht treffen Lena und Xinyi Haoran. Sie vergleichen ihren Alltag zwischen Arbeit, Uni und Feierabend. |
 
 ### Einheit 6: Einkaufen
 
 | Lektion | Szene in der App | Hintergrund für neue Sätze |
 | --- | --- | --- |
-| 31 Was kostet das? | Lena und Xinyi kaufen im Supermarkt ein. | Samstagvormittag: Lena und Xinyi kaufen im Supermarkt ein und schauen danach in die Buchhandlung nebenan. |
-| 32 Kleidung | Lena und Xinyi probieren in einem Geschäft Kleidung an. | Lena und Xinyi suchen in einem kleinen Bekleidungsgeschäft neue Sachen aus und probieren an. |
-| 33 Dinge und Tiere | Lena besucht Haoran und seine Katze. | Lena besucht Haoran zu Hause. Unter dem Tisch liegt seine Katze, und Haoran zeigt ihr sein neues Handy und Fotos von Tieren. |
+| 26 Was kostet das? | Lena und Xinyi kaufen im Supermarkt ein. | Samstagvormittag: Lena und Xinyi kaufen im Supermarkt ein und schauen danach in die Buchhandlung nebenan. |
+| 27 Kleidung | Lena und Xinyi probieren in einem Geschäft Kleidung an. | Lena und Xinyi suchen in einem kleinen Bekleidungsgeschäft neue Sachen aus und probieren an. |
+| 28 Dinge und Tiere | Lena besucht Haoran und seine Katze. | Lena besucht Haoran zu Hause. Unter dem Tisch liegt seine Katze, und Haoran zeigt ihr sein neues Handy und Fotos von Tieren. |
 
 ### Einheit 7: Freizeit
 
 | Lektion | Szene in der App | Hintergrund für neue Sätze |
 | --- | --- | --- |
-| 35 Was machst du gern? | Freitagabend im Wohnheim: Lena und Xinyi erzählen, was sie gern machen. | Freitagabend im Wohnheim: Lena und Xinyi erzählen sich, was sie gern machen. Sie hören chinesische Lieder, und Xinyi schreibt Lena ein paar Zeichen auf. |
-| 36 Was kannst du? | Beim Tandem erzählen Lena und Xinyi, was sie können und welche Sprachen sie sprechen. | Tandem in der Unibibliothek: Lena und Xinyi erzählen, was sie, ihre Familien und Freunde können und welche Sprachen sie sprechen. Lena hat ein paar Fragen zu Zeichen. |
-| 37 Im Unterricht | In Herrn Wangs Stunde versteht Lena ein Wort nicht. | Lenas Chinesischstunde bei Herrn Wang: Alle lesen im Buch, und Lena versteht ein Wort nicht. Sie fragt nach. |
-| 38 Unterwegs | Paul fährt Lena mit dem Auto zu Haoran. | Paul holt Lena an der Uni ab, und sie fahren mit seinem Auto zu Haoran. Unterwegs reden sie darüber, wie man in Peking unterwegs ist und wie Lenas Eltern herkommen. |
-| 39 Das Wetter | Lena und Xinyi wollen in den Park, doch es fängt an zu regnen. | Samstagmorgen: Lena und Xinyi wollen in den Park. In Lenas Zimmer schauen sie nach dem Wetter, doch draußen ist es kalt, und es fängt an zu regnen. |
+| 29 Was machst du gern? | Freitagabend im Wohnheim: Lena und Xinyi erzählen, was sie gern machen. | Freitagabend im Wohnheim: Lena und Xinyi erzählen sich, was sie gern machen. Sie hören chinesische Lieder, und Xinyi schreibt Lena ein paar Zeichen auf. |
+| 30 Was kannst du? | Beim Tandem erzählen Lena und Xinyi, was sie können und welche Sprachen sie sprechen. | Tandem in der Unibibliothek: Lena und Xinyi erzählen, was sie, ihre Familien und Freunde können und welche Sprachen sie sprechen. Lena hat ein paar Fragen zu Zeichen. |
+| 31 Im Unterricht | In Herrn Wangs Stunde versteht Lena ein Wort nicht. | Lenas Chinesischstunde bei Herrn Wang: Alle lesen im Buch, und Lena versteht ein Wort nicht. Sie fragt nach. |
+| 32 Unterwegs | Paul fährt Lena mit dem Auto zu Haoran. | Paul holt Lena an der Uni ab, und sie fahren mit seinem Auto zu Haoran. Unterwegs reden sie darüber, wie man in Peking unterwegs ist und wie Lenas Eltern herkommen. |
+| 33 Das Wetter | Lena und Xinyi wollen in den Park, doch es fängt an zu regnen. | Samstagmorgen: Lena und Xinyi wollen in den Park. In Lenas Zimmer schauen sie nach dem Wetter, doch draußen ist es kalt, und es fängt an zu regnen. |
 
 ### Einheit 8: Erlebnisse und Menschen
 
 | Lektion | Szene in der App | Hintergrund für neue Sätze |
 | --- | --- | --- |
-| 41 Was hast du gemacht? | Sonntag in der Mensa: Was haben Lena und Xinyi am Wochenende gemacht? | Sonntagmittag in der Mensa: Lena und Xinyi erzählen beim Essen, was sie am Wochenende gemacht haben. Danach sucht Lena ihr Handy. |
-| 42 Gerade jetzt | Lena ist krank und wartet im Krankenhaus, in dem Paul arbeitet. | Lena ist krank und wartet im Krankenhaus, in dem Paul arbeitet. Zwischendurch telefoniert sie mit Xinyi, die zu Hause beim Essen sitzt. |
-| 43 Lass uns … | Bei Paul zu Hause planen alle einen Ausflug. | Lena ist wieder gesund. Am Sonntag sind sie und Xinyi bei Paul zu Hause. Die Kinder spielen, und die Erwachsenen planen einen Ausflug. |
-| 44 Freunde und Familie | Beim Ausflug in den Park reden alle über Freunde und Familie. | Am Samstag machen Lena, Xinyi und Haoran mit Paul und seinen Kindern einen Ausflug in den Park. Dabei reden alle über Freunde und Familie. |
+| 34 Was hast du gemacht? | Sonntag in der Mensa: Was haben Lena und Xinyi am Wochenende gemacht? | Sonntagmittag in der Mensa: Lena und Xinyi erzählen beim Essen, was sie am Wochenende gemacht haben. Danach sucht Lena ihr Handy. |
+| 35 Gerade jetzt | Lena ist krank und wartet im Krankenhaus, in dem Paul arbeitet. | Lena ist krank und wartet im Krankenhaus, in dem Paul arbeitet. Zwischendurch telefoniert sie mit Xinyi, die zu Hause beim Essen sitzt. |
+| 36 Lass uns … | Bei Paul zu Hause planen alle einen Ausflug. | Lena ist wieder gesund. Am Sonntag sind sie und Xinyi bei Paul zu Hause. Die Kinder spielen, und die Erwachsenen planen einen Ausflug. |
+| 37 Freunde und Familie | Beim Ausflug in den Park reden alle über Freunde und Familie. | Am Samstag machen Lena, Xinyi und Haoran mit Paul und seinen Kindern einen Ausflug in den Park. Dabei reden alle über Freunde und Familie. |
 
-Die Tests am Ende der Einheiten (Lektionen 8, 14, 20, 25, 30, 34, 40, 45), die Trainings und der Abschlusstest (46) haben keine eigene Szene.
+Die Tests am Ende der Einheiten, die Trainings und der Abschlusstest haben keine eigene Szene.
 
 ## Geschichten, Gespräche und Podcasts
 
@@ -153,29 +153,29 @@ Gelungene Beispiele: die Podcasts „Haoran und der Sport“, „Heißes Wasser�
 | 5 Wie heißt du? | Podcast „Und wer bist du?“ | Xinyi und Haoran stellen sich vor. Haoran ist kein Student und kein Lehrer, er ist einfach Haoran. |
 | 6 Freut mich! | Gespräch „Der Sitznachbar“ | Lena hält ihren Sitznachbarn im neuen Kurs für einen Studenten, doch er ist der Lehrer, Herr Li. |
 | 7 Länder | Geschichte „Zweimal Wang“ | Lenas Lehrer heißt Wang, und ein Mitstudent aus den USA auch. |
-| 11 Meine Familie | Podcast „Große Schwester, kleiner Bruder“ | Xinyi und Haoran erzählen von ihren Familien. Xinyi ist eine große Schwester, Haoran ein kleiner Bruder. |
-| 13 Wie viele? | Gespräch „Chinesische Freunde“ | Beim Abendessen fragt Xinyis Vater Lena nach ihren chinesischen Freunden, und er wird der dritte. |
-| 13 Wie viele? | Geschichte „Zwei große Schwestern“ | Xinyis kleiner Bruder hat zwei große Schwestern: Xinyi und seine „deutsche große Schwester“ Lena. So eine hat keiner seiner Mitschüler. |
-| 17 In der Stadt | Podcast „Bei den Eltern wohnen“ | Haoran wohnt bei seiner Firma, das gefällt seiner Mutter nicht. Xinyi wohnt bei ihren Eltern, das gefällt ihrer Mutter, ihr selbst nicht. An der Uni wohnen will sie trotzdem nicht, das gefiele ihrer Mutter nicht. |
-| 18 Vorne und hinten | Gespräch „Nach dem Weg fragen“ | Lena fragt einen Passanten nach einer Buchhandlung vor dem Krankenhaus, und das Krankenhaus steht direkt hinter ihr. |
-| 19 Im Zimmer | Geschichte „Vorne oder hinten?“ | Lena und Xinyi warten aufeinander, jede in einer anderen Buchhandlung an der Uni. |
-| 22 Ich möchte … | Gespräch „Frühstück bestellen“ | Haoran holt das Frühstück und fragt Lena, was sie möchte. Sie nimmt zwei Baozi, er bestellt acht: zwei für sie, sechs für sich. |
-| 23 Mahlzeiten | Podcast „Immer Baozi?“ | Haoran isst morgens und mittags Baozi, abends Jiaozi, und kocht nie selbst. |
-| 24 Lecker! | Geschichte „Jiaozi statt Hamburger“ | Lena kommt aus Hamburg, isst aber lieber Jiaozi, am liebsten bei Xinyis Mutter. |
-| 27 Welcher Tag ist heute? | Podcast „Sieben Stunden“ | Abends um acht in Peking ist es in Deutschland 13 Uhr. Wenn Haoran am Montag um sechs aufsteht, ist dort noch Sonntagabend. |
-| 28 Wann? | Gespräch „Viel zu früh!“ | Paul will sich um halb sieben mit Lena treffen, Lena lieber um neun, da ist Paul schon im Krankenhaus. Sie treffen sich um halb acht. |
-| 29 Mein Alltag | Geschichte „Niemand da“ | Lena kommt pünktlich zum Unterricht, aber es ist Samstag. |
-| 32 Kleidung | Podcast „Fünfhundert Yuan“ | Haoran hat für seine neue Kleidung 500 Yuan bezahlt. Xinyi hat dasselbe Teil für 100 Yuan aus dem kleinen Laden hinter der Uni, da will Haoran jetzt auch hin. |
-| 33 Dinge und Tiere | Gespräch „Handeln im Kleiderladen“ | Im kleinen Laden hinter der Uni will der Verkäufer 300 Yuan. Lena sagt, dass Xinyi dasselbe für 100 hat, und weil er Xinyi kennt, bekommt sie es auch für 100. |
-| 33 Dinge und Tiere | Geschichte „Besetzt!“ | Haoran will abends zu Hause am Computer arbeiten, doch seine Katze schläft darauf. Er arbeitet am Handy. |
-| 37 Im Unterricht | Podcast „Wer schreibt schöner?“ | Haoran kann als Chinese natürlich Zeichen schreiben, aber Paul schreibt schöner: Er schreibt jeden Tag mit der Hand, Haoran am Computer. |
-| 38 Unterwegs | Gespräch „Mit dem Taxi“ | Der Taxifahrer erzählt, dass sein Sohn mit einer Deutschen befreundet ist, und ist Haorans Vater. |
-| 39 Das Wetter | Geschichte „Ein Lied für Regentage“ | Regen statt Kino: Xinyi singt, und Lena lernt mitzusingen. |
-| 42 Gerade jetzt | Podcast „Wie war dein Wochenende?“ | Haoran war krank und hat zu Hause geschlafen. Xinyi war mit Lena im Kino und hat den halben Film verschlafen. |
-| 44 Freunde und Familie | Gespräch „Ein neugieriger Herr“ | Ein älterer Herr im Park lobt Lenas Chinesisch und möchte sie mit seinem Sohn bekannt machen, einem dreißigjährigen Arzt. Lena entkommt zu ihren Freunden. |
-| 44 Freunde und Familie | Geschichte „Ein Sonntag bei Paul“ | Lena sucht bei Paul ihr Handy. Pauls Tochter hat es und telefoniert gerade mit Lenas Mutter. |
+| 10 Meine Familie | Podcast „Große Schwester, kleiner Bruder“ | Xinyi und Haoran erzählen von ihren Familien. Xinyi ist eine große Schwester, Haoran ein kleiner Bruder. |
+| 12 Wie viele? | Gespräch „Chinesische Freunde“ | Beim Abendessen fragt Xinyis Vater Lena nach ihren chinesischen Freunden, und er wird der dritte. |
+| 12 Wie viele? | Geschichte „Zwei große Schwestern“ | Xinyis kleiner Bruder hat zwei große Schwestern: Xinyi und seine „deutsche große Schwester“ Lena. So eine hat keiner seiner Mitschüler. |
+| 15 In der Stadt | Podcast „Bei den Eltern wohnen“ | Haoran wohnt bei seiner Firma, das gefällt seiner Mutter nicht. Xinyi wohnt bei ihren Eltern, das gefällt ihrer Mutter, ihr selbst nicht. An der Uni wohnen will sie trotzdem nicht, das gefiele ihrer Mutter nicht. |
+| 16 Vorne und hinten | Gespräch „Nach dem Weg fragen“ | Lena fragt einen Passanten nach einer Buchhandlung vor dem Krankenhaus, und das Krankenhaus steht direkt hinter ihr. |
+| 17 Im Zimmer | Geschichte „Vorne oder hinten?“ | Lena und Xinyi warten aufeinander, jede in einer anderen Buchhandlung an der Uni. |
+| 19 Ich möchte … | Gespräch „Frühstück bestellen“ | Haoran holt das Frühstück und fragt Lena, was sie möchte. Sie nimmt zwei Baozi, er bestellt acht: zwei für sie, sechs für sich. |
+| 20 Mahlzeiten | Podcast „Immer Baozi?“ | Haoran isst morgens und mittags Baozi, abends Jiaozi, und kocht nie selbst. |
+| 21 Lecker! | Geschichte „Jiaozi statt Hamburger“ | Lena kommt aus Hamburg, isst aber lieber Jiaozi, am liebsten bei Xinyis Mutter. |
+| 23 Welcher Tag ist heute? | Podcast „Sieben Stunden“ | Abends um acht in Peking ist es in Deutschland 13 Uhr. Wenn Haoran am Montag um sechs aufsteht, ist dort noch Sonntagabend. |
+| 24 Wann? | Gespräch „Viel zu früh!“ | Paul will sich um halb sieben mit Lena treffen, Lena lieber um neun, da ist Paul schon im Krankenhaus. Sie treffen sich um halb acht. |
+| 25 Mein Alltag | Geschichte „Niemand da“ | Lena kommt pünktlich zum Unterricht, aber es ist Samstag. |
+| 27 Kleidung | Podcast „Fünfhundert Yuan“ | Haoran hat für seine neue Kleidung 500 Yuan bezahlt. Xinyi hat dasselbe Teil für 100 Yuan aus dem kleinen Laden hinter der Uni, da will Haoran jetzt auch hin. |
+| 28 Dinge und Tiere | Gespräch „Handeln im Kleiderladen“ | Im kleinen Laden hinter der Uni will der Verkäufer 300 Yuan. Lena sagt, dass Xinyi dasselbe für 100 hat, und weil er Xinyi kennt, bekommt sie es auch für 100. |
+| 28 Dinge und Tiere | Geschichte „Besetzt!“ | Haoran will abends zu Hause am Computer arbeiten, doch seine Katze schläft darauf. Er arbeitet am Handy. |
+| 31 Im Unterricht | Podcast „Wer schreibt schöner?“ | Haoran kann als Chinese natürlich Zeichen schreiben, aber Paul schreibt schöner: Er schreibt jeden Tag mit der Hand, Haoran am Computer. |
+| 32 Unterwegs | Gespräch „Mit dem Taxi“ | Der Taxifahrer erzählt, dass sein Sohn mit einer Deutschen befreundet ist, und ist Haorans Vater. |
+| 33 Das Wetter | Geschichte „Ein Lied für Regentage“ | Regen statt Kino: Xinyi singt, und Lena lernt mitzusingen. |
+| 35 Gerade jetzt | Podcast „Wie war dein Wochenende?“ | Haoran war krank und hat zu Hause geschlafen. Xinyi war mit Lena im Kino und hat den halben Film verschlafen. |
+| 37 Freunde und Familie | Gespräch „Ein neugieriger Herr“ | Ein älterer Herr im Park lobt Lenas Chinesisch und möchte sie mit seinem Sohn bekannt machen, einem dreißigjährigen Arzt. Lena entkommt zu ihren Freunden. |
+| 37 Freunde und Familie | Geschichte „Ein Sonntag bei Paul“ | Lena sucht bei Paul ihr Handy. Pauls Tochter hat es und telefoniert gerade mit Lenas Mutter. |
 
-Die Podcasts stehen nach dem Training, das auf die genannte Lektion folgt, nur „Immer Baozi?“ direkt hinter Lektion 23, mit der die Wörter für die Mahlzeiten da sind. Das Gespräch nach Lektion 22 steht ebenfalls nach dem Training.
+Die Podcasts stehen nach dem Training, das auf die genannte Lektion folgt, nur „Immer Baozi?“ direkt hinter Lektion 20, mit der die Wörter für die Mahlzeiten da sind. Das Gespräch nach Lektion 19 steht ebenfalls nach dem Training.
 
 Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
 
@@ -183,10 +183,10 @@ Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
 - Kinder sprechen junge Frauen wie Lena mit 姐姐 an; für Xinyis kleinen Bruder ist Lena seine „deutsche große Schwester“. So eine hat keiner seiner Mitschüler.
 - Xinyis kleiner Bruder geht auf eine große Grundschule mit 800 Kindern.
 - Lena hat freitags um acht Uhr Unterricht.
-- Lena isst lieber Jiaozi als Hamburger. Morgens isst sie gern Brot und trinkt Milch (Lektion 23).
+- Lena isst lieber Jiaozi als Hamburger. Morgens isst sie gern Brot und trinkt Milch (Lektion 20).
 - Haoran hat eine Katze, die er sehr gern hat. Abends schläft sie auch mal auf seinem Computer. Paul hat einen großen Hund, Lenas Familie einen kleinen; Xinyi hat kein Haustier.
 - Haorans Vater weiß von Lena, Haoran hat ihm von ihr erzählt.
-- Lena verlegt öfter ihr Handy (Lektion 41 und Geschichte „Ein Sonntag bei Paul“, in der Pauls Tochter damit gerade mit Lenas Mutter telefoniert).
+- Lena verlegt öfter ihr Handy (Lektion 34 und Geschichte „Ein Sonntag bei Paul“, in der Pauls Tochter damit gerade mit Lenas Mutter telefoniert).
 - Xinyi hat im Kino neben Lena den halben Film verschlafen.
 - Der Verkäufer im kleinen Laden hinter der Uni kennt Xinyi. Darum bekommt Lena dort dasselbe Teil wie Xinyi auch für 100 Yuan.
 - Lenas erste chinesische Freunde sind Xinyi (die erste) und Haoran. Xinyis Vater nennt sich seitdem im Scherz ihren dritten chinesischen Freund.

@@ -7,7 +7,7 @@ import { partCount, type PathLesson, type PathNodeEntry } from './content'
 import { db, getMeta, plain } from './db'
 import type { ExamSets, ExamState } from './exam'
 import { MASTERY_XP, readMastered } from './path/mastery'
-import { rememberRound, type ItemId, type MemoryItem } from './memory'
+import { assumeKnown, rememberRound, type ItemId, type MemoryItem } from './memory'
 import { finishPart, partsDone, REVIEW_XP, type PartResult } from './progress'
 import { learnedNow, refreshStreak } from './streak.svelte'
 import type { Activity, LessonProgress } from './types'
@@ -168,11 +168,14 @@ function remembered(first: Readonly<Record<ItemId, boolean>>, now: number, forms
  * Zu einer späteren Einheit springen (lib/path/placement.ts): Ihr erster offener Schritt ist dann dran, alles davor bleibt
  * offen. Bringt keine XP, Übersprungenes zählt nicht als geschafft. `answers`: nach einem Einstufungstest die Antworten
  * zu dem, was man überspringt (skippedAnswers); sie kommen in die Lernkartei, was danebenging, also bald zur
- * Wiederholung.
+ * Wiederholung. `words`: alle übersprungenen Wörter (skippedWords); die übrigen davon kommen als vermutlich bekannt
+ * dazu (assumeKnown), nach und nach fällig, damit „Wiederholen“ den übersprungenen Stoff aufgreift.
  */
-export async function jumpTo(unitId: string, answers: Readonly<Record<ItemId, boolean>> = {}) {
+export async function jumpTo(unitId: string, answers: Readonly<Record<ItemId, boolean>> = {}, words: readonly ItemId[] = []) {
   const now = Date.now()
-  const changed = remembered(answers, now)
+  const answered = remembered(answers, now)
+  const known = new Set(answered.map((i) => i.id))
+  const changed = [...answered, ...assumeKnown(words, (id) => items.has(id) || known.has(id), now)]
   const d = await db()
   const tx = d.transaction(['items', 'meta'], 'readwrite')
   try {

@@ -8,26 +8,30 @@
 
   let { target }: { target: RouteTarget } = $props()
 
-  const NAMES: Record<string, string> = {
-    neu: 'Diese Lektion',
-    wiederholung: 'Diese Lektion',
-    test: 'Dieser Test',
-    training: 'Dieses Training',
-    geschichte: 'Diese Geschichte',
-    gespraech: 'Dieses Gespräch',
-    podcast: 'Dieser Podcast',
-    zeichen: 'Dieser Schritt',
+  /** Name und Pronomen je Art („Diese Geschichte ist noch gesperrt. Frei wird sie, …“) */
+  const NAMES: Record<string, [string, string]> = {
+    neu: ['Diese Lektion', 'sie'],
+    wiederholung: ['Dieser Test', 'er'],
+    test: ['Dieser Abschlusstest', 'er'],
+    training: ['Dieses Training', 'es'],
+    geschichte: ['Diese Geschichte', 'sie'],
+    gespraech: ['Dieses Gespräch', 'es'],
+    podcast: ['Dieser Podcast', 'er'],
+    zeichen: ['Dieser Schritt', 'er'],
   }
   const step = $derived(target.kind === 'step' ? course.data?.steps.find((s) => s.id === target.id) : undefined)
-  const what = $derived(
+  const name = $derived(
     target.kind === 'mastery'
-      ? 'Die Meisterprüfung dieser Rolle'
+      ? ['Die Meisterprüfung dieser Rolle', 'sie']
       : target.kind === 'unit'
-        ? 'Das Training dieser Einheit'
-        : (NAMES[step?.kind ?? 'neu'] ?? 'Dieser Schritt'),
+        ? ['Das Training dieser Einheit', 'es']
+        : (NAMES[step?.kind ?? 'neu'] ?? ['Dieser Schritt', 'er']),
   )
+  const what = $derived(name[0])
   const when = $derived(
-    target.kind === 'mastery' ? 'Frei wird sie mit dem Test der Einheit.' : 'Frei wird es, sobald du im Lernpfad bis hierher gekommen bist.',
+    target.kind === 'mastery'
+      ? 'Frei wird sie mit dem Test der Einheit.'
+      : `Frei wird ${name[1]}, sobald du im Lernpfad bis hierher gekommen bist.`,
   )
 </script>
 

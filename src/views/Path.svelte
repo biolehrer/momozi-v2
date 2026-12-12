@@ -37,8 +37,8 @@
   // die der nächsten Lektion (#/?hsk=2).
   // Gesperrte Rollen: Sie lassen sich frei aufrollen und ansehen, in voller Farbe, mit Landschaft, Stationen und
   // Lernzielen. Kein Fenster springt dabei auf (wirkte wie Werbung); oben auf der Rolle steht nur ein Schild „Noch
-  // gesperrt“, und das Fenster unten hat statt des Start-Knopfs „Gesperrt“ und „Springen“. „Springen“ führt zum
-  // Vorspringen „Zu Einheit N springen?“. Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
+  // gesperrt“ (Rollen einer späteren Stufe: „Beginnt nach HSK 1“), und das Fenster unten hat statt des Start-Knopfs
+  // einen Knopf „Zu Einheit N springen“ (in eine andere Stufe „Zu HSK 2 springen“). Er führt zum Vorspringen. Zwei Wege: ein freiwilliger Einstufungstest zu dem, was man überspringt
   // (#/einstufung?ziel=…, Lesson.svelte), oder direkt „Ich weiß, was ich tue“. Übersprungenes bleibt offen
   // (lib/path/placement.ts).
   // Meisterprüfung (lib/path/mastery.ts): freiwillig, je Rolle eine, sobald ihr Test geschafft ist. Sie steht bewusst
@@ -86,7 +86,7 @@
   import { canMaster } from '../lib/path/mastery'
   import { isIconName, type IconName } from '../lib/icons'
   import { beginnerPhase, currentLevel, frontIndex, levelSummaries, momoIndex, partsDone, stepStates, unitsDone, type LessonState } from '../lib/progress'
-  import { placementMinutes, skippedRange, skippedUnits, tasksPerUnit, unitLabel, unitStart } from '../lib/path/placement'
+  import { placementMinutes, skippedRange, skippedUnits, skippedWords, tasksPerUnit, unitLabel, unitStart } from '../lib/path/placement'
   import { unitOverview } from '../lib/syllabus'
   import { doneLessons, jumpTo, progress } from '../lib/progress.svelte'
   import { dueSummary, tooMuchDue } from '../lib/memory'
@@ -658,9 +658,18 @@
   /** was ein Sprung dorthin überspringt: offene Lektionen je Einheit */
   const skipped = $derived(jumpUnit ? skippedUnits(data.steps, done, front, jumpUnit.id) : [])
   const skippedLessons = $derived(skipped.reduce((n, u) => n + u.lessons.length, 0))
-  /** „Einheit 1 bis 4“, über Stufen hinweg „HSK 1, Einheit 3 bis 8, und HSK 2, Einheit 1“ (placement.ts) */
-  const skippedText = $derived(skippedRange(skipped, level))
+  /**
+   * „Einheit 1 bis 4“; liegt das Ziel in einer anderen Stufe als der übersprungene Stoff, mit Stufe: „HSK 1, Einheit 1
+   * bis 8“ (placement.ts). Sonst läse man beim Sprung zu HSK 2 „Einheit 1 bis 8“ als Einheiten von HSK 2.
+   */
+  const skippedText = $derived(skippedRange(skipped, jumpUnit?.level ?? level))
   const placementTasks = $derived(skipped.length * tasksPerUnit(skipped.length))
+
+  /** Knopf auf einer gesperrten Rolle: „Zu Einheit 5 springen“, in eine andere Stufe „Zu HSK 2 springen“ */
+  function jumpLabel(u: PathUnitSteps): string {
+    if (u.level === level) return `Zu Einheit ${u.number} springen`
+    return u.number === 1 ? `Zu HSK ${u.level} springen` : `Zu HSK ${u.level}, Einheit ${u.number} springen`
+  }
 
   function askJump(unitId: string) {
     jumpUnit = units.find((u) => u.id === unitId) ?? null
@@ -707,8 +716,9 @@
 
   /** „Ich weiß, was ich tue“: gleich springen und die Rolle der Einheit aufrollen */
   async function jumpNow(u: PathUnitSteps) {
+    const words = skippedWords(skipped, u.id)
     jumpUnit = null
-    await jumpTo(u.id)
+    await jumpTo(u.id, {}, words)
     await tick()
     await switchTo(u)
   }
@@ -1259,7 +1269,9 @@
       {/if}
       <!-- gesperrte Rolle: nur ein Schild oben auf dem Bild, kein Fenster; Wischen geht hindurch -->
       {#if viewLocked}
-        <span class="locktag" transition:fade={{ duration: 180 }}><Icon name="lock" size={18} />Noch gesperrt</span>
+        <span class="locktag" transition:fade={{ duration: 180 }}><Icon name="lock" size={18} />{view.level > level
+            ? `Beginnt nach HSK ${view.level - 1}`
+            : 'Noch gesperrt'}</span>
       {/if}
     </div>
 
@@ -1337,13 +1349,8 @@
           <ol class="part-list" aria-hidden="true"></ol>
         {/if}
         {#if st === 'locked' && viewLocked}
-          <!-- gesperrte Rolle: links das Schloss, rechts der Sprung -->
-          <div class="two">
-            <button class="btn locked" class:denied aria-disabled="true" onclick={deny}
-              ><span class="lock-icon"><Icon name="lock" size={20} /></span>Gesperrt</button
-            >
-            <button class="btn primary" onclick={() => askJump(view.id)}>Springen</button>
-          </div>
+          <!-- gesperrte Rolle: ein Knopf zum Sprung; dass sie noch zu ist, sagt das Schild oben auf der Rolle -->
+          <button class="btn primary block" onclick={() => askJump(view.id)}><Icon name="jump" size={20} />{jumpLabel(view)}</button>
         {:else if st === 'locked'}
           <button class="btn block locked" class:denied aria-disabled="true" onclick={deny}
             ><span class="lock-icon"><Icon name="lock" size={20} /></span>Gesperrt</button

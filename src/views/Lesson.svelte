@@ -72,7 +72,7 @@
   import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
   import { missedWords, showsPinyin, writePromptPinyin } from '../lib/pinyin/pinyin-mode'
   import { currentPinyin } from '../lib/pinyin/pinyin-mode.svelte'
-  import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/path/placement'
+  import { placementResult, skippedAnswers, skippedUnits, skippedWords, unitStart, type PlacementResult } from '../lib/path/placement'
   import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishMastery, finishNode, finishPlacement, finishReview, jumpTo, partsDoneOf, progress } from '../lib/progress.svelte'
   import { makeRng, seedFrom, type Rng } from '../lib/rng'
@@ -511,7 +511,7 @@
     if (!session || saving) return
     saving = true
     try {
-      if (unitId) await jumpTo(unitId, skippedAnswers(session.first, unitOf, skipped, unitId))
+      if (unitId) await jumpTo(unitId, skippedAnswers(session.first, unitOf, skipped, unitId), skippedWords(skipped, unitId))
       leave()
     } catch (e) {
       error = e instanceof Error ? e.message : String(e)
@@ -558,7 +558,7 @@
   const title = missing
     ? 'Lektion nicht gefunden'
     : lesson
-      ? `Lektion ${lesson.number}: ${lesson.title}${totalParts > 1 ? (round === 'mix' ? ' · Wiederholung' : ` · Teil ${round + 1} von ${totalParts}`) : ''}`
+      ? `${lesson.kind === 'neu' ? `Lektion ${lesson.number}: ` : ''}${lesson.title}${totalParts > 1 ? (round === 'mix' ? ' · Wiederholung' : ` · Teil ${round + 1} von ${totalParts}`) : ''}`
       : training
         ? `Training: ${lessonRange(trained) || 'gemischt'}`
         : unitTraining
@@ -974,7 +974,7 @@
     </p>
     <div class="actions">
       <button class="btn" onclick={leave}>Verlassen</button>
-      <button class="btn primary" onclick={() => (confirmExit = false)}>Weiterlernen</button>
+      <button class="btn primary" onclick={() => (confirmExit = false)}>{isPlacement ? 'Test fortsetzen' : 'Weiterlernen'}</button>
     </div>
   </Popup>
 {/if}
