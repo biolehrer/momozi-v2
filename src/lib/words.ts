@@ -20,9 +20,20 @@ export interface WordHit {
 }
 
 /**
+ * Pinyin-Reihenfolge wie im Wörterbuch: erst die Buchstaben (ohne Töne, ü als v nach u), dann die Töne, dann die Zeichen.
+ * Die Wortlisten aus Momozì sind an einigen Stellen nicht sortiert (没事 … 便宜 zwischen 边 und 病).
+ */
+export function pinyinOrder(a: Pick<Word, 's' | 'n'>, b: Pick<Word, 's' | 'n'>): number {
+  const letters = (n: string) => n.toLowerCase().replace(/[^a-zü:]/g, '').replace(/u:|ü/g, 'v')
+  const tones = (n: string) => n.replace(/[^0-9]/g, '')
+  const cmp = (x: string, y: string) => (x < y ? -1 : x > y ? 1 : 0)
+  return cmp(letters(a.n), letters(b.n)) || cmp(tones(a.n), tones(b.n)) || cmp(a.s, b.s)
+}
+
+/**
  * Die geprüften Wörter in der Reihenfolge für die Suche: nach HSK-Stufe, ein Zusatzwort bei der Stufe der ersten
- * Lektion, die es einführt (陈 aus einer Lektion in HSK 1 steht also vor 沉 aus HSK 5). Zusatzwörter, die noch in
- * keiner Lektion vorkommen, stehen am Ende.
+ * Lektion, die es einführt (陈 aus einer Lektion in HSK 1 steht also vor 沉 aus HSK 5), innerhalb der Stufe nach
+ * Pinyin (pinyinOrder). Zusatzwörter, die noch in keiner Lektion vorkommen, stehen am Ende.
  */
 export function reviewedWords(
   words: ReadonlyMap<string, Word>,
@@ -34,6 +45,6 @@ export function reviewedWords(
   const rank = (k: string) => wordLevel.get(k) ?? firstUse.get(k) ?? Number.MAX_SAFE_INTEGER
   return [...words]
     .map(([k, w]) => ({ k, h: { w, level: wordLevel.get(k) } }))
-    .sort((a, b) => rank(a.k) - rank(b.k))
+    .sort((a, b) => rank(a.k) - rank(b.k) || pinyinOrder(a.h.w, b.h.w))
     .map((x) => x.h)
 }
