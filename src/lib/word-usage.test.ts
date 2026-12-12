@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { compareGroups, compareView, introOrder, referenceView, taughtApart, usageCue, usageIndex, usageView, type WordUsageFile } from './word-usage'
+import { compareGroups, compareView, exampleSentences, exampleTranslations, introOrder, referenceView, taughtApart, usageCue, usageIndex, usageView, type WordUsageFile } from './word-usage'
 
 const lesson = (words: string[], extra: string[] = [], parts?: { words?: string[]; extra?: string[] }[]) => ({
   words,
@@ -156,5 +156,17 @@ describe('taughtApart', () => {
   it('trennt Wörter verschiedener Zeilen einer Gruppe, nicht Wörter ohne gemeinsame Gruppe', () => {
     expect(taughtApart('对不起|dui4 bu5 qi3', '不好意思|bu4 hao3 yi4 si5', index)).toBe(true)
     expect(taughtApart('对不起|dui4 bu5 qi3', '谢谢|xie4 xie5', index)).toBe(false)
+  })
+})
+
+describe('exampleTranslations', () => {
+  it('findet ganze Sätze, nicht Wendungen ohne Satzzeichen', () => {
+    expect(exampleSentences('„Danke“: 谢谢你, 谢谢老师.')).toEqual([])
+    expect(exampleSentences('Fragt zurück: 我叫丽娜，你呢？ Ohne Satz davor: 他呢？')).toEqual(['我叫丽娜，你呢？', '他呢？'])
+  })
+
+  it('liefert die Übersetzungen in der Reihenfolge der Sätze, ohne fehlende', () => {
+    const idx = usageIndex([{ level: 1, examples: { '我在家。': 'Ich bin zu Hause.', '别走！': 'Geh nicht!' } }])
+    expect(exampleTranslations('Ort: 我在家。 Bitte: 别走！ Neu: 你好！', idx)).toEqual(['Ich bin zu Hause.', 'Geh nicht!'])
   })
 })

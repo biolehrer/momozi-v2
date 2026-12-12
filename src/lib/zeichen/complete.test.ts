@@ -9,6 +9,7 @@ import {
   COMPLETE_OPTIONS,
   COMPLETE_PER_PART,
   COMPLETE_PER_ROUND,
+  COMPLETE_PER_TEST_PART,
   completeIndex,
   completeTask,
   partsByPlace,
@@ -131,18 +132,28 @@ describe('Zeichen ergänzen in eine Runde streuen', () => {
   const task = (key: string) => completeTask(key, key.split('|')[0], index, cards, makeRng(9))
   const completes = (p: readonly Exercise[]) => p.flatMap((e, i) => (e.kind === 'complete' ? [{ i, key: e.key }] : []))
 
-  it('höchstens zwei, eine je Hälfte, direkt vor der Abfrage desselben Worts', () => {
-    expect(COMPLETE_PER_ROUND).toBe(2)
-    expect(COMPLETE_PER_PART).toBe(1)
+  it('je Abschnitt eine, direkt vor der Abfrage desselben Worts', () => {
+    expect(COMPLETE_PER_ROUND).toBe(3)
+    expect(COMPLETE_PER_PART).toBe(2)
+    expect(COMPLETE_PER_TEST_PART).toBe(3)
     for (let seed = 1; seed < 30; seed++) {
-      const out = addCompleting(plan, task, makeRng(seed))
+      const out = addCompleting(plan, task, makeRng(seed), 2)
       const c = completes(out)
       expect(c).toHaveLength(2)
       expect(c[0].key).not.toBe(c[1].key)
       expect(out.filter((e) => e.kind !== 'complete')).toEqual(plan)
       for (const { i, key } of c) expect(out[i + 1]).toEqual(q(key))
     }
-    expect(completes(addCompleting(plan, task, makeRng(3), COMPLETE_PER_PART))).toHaveLength(1)
+    expect(completes(addCompleting(plan, task, makeRng(3), 1))).toHaveLength(1)
+  })
+
+  it('ein Abschnitt ohne passendes Wort: andere Wörter füllen auf', () => {
+    // alle passenden Wörter in der ersten Hälfte
+    const front: Exercise[] = [build, q('饭|fan4'), q('红|hong2'), build, build, build, build, build]
+    for (let seed = 1; seed < 20; seed++) {
+      const c = completes(addCompleting(front, task, makeRng(seed), 2))
+      expect(c.map((x) => x.key).sort()).toEqual(['红|hong2', '饭|fan4'])
+    }
   })
 
   it('nicht ganz am Anfang, nicht bei neu vorgestellten Wörtern, ohne Aufgabe bleibt die Runde', () => {

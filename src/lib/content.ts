@@ -532,7 +532,7 @@ export interface BausteinInfo {
 
 export interface BausteinInfoFile {
   bausteine: BausteinInfo[]
-  /** Gruppen von Bausteinen mit ähnlicher Bedeutung (辶 Bewegung, 走 gehen): ist eine die richtige, steht keine andere zur Wahl */
+  /** Gruppen von Bausteinen mit ähnlicher Bedeutung (辶 Bewegung, 走 Laufen): ist eine die richtige, steht keine andere zur Wahl */
   closeMeanings?: string[][]
   reviewed?: Reviewed
 }

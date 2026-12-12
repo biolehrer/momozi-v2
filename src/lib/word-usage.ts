@@ -54,6 +54,8 @@ export interface WordUsageFile {
   usage?: Record<string, string>
   groups?: WordGroup[]
   distinct?: DistinctWords[]
+  /** deutsche Übersetzung der Beispielsätze in den Gebrauchszeilen (Satz wie im Text → Deutsch) */
+  examples?: Record<string, string>
 }
 
 /** Was die Karte „Neues Wort“ zum Gebrauch zeigt */
@@ -94,20 +96,40 @@ export interface UsageIndex {
   groupsOf: ReadonlyMap<string, readonly WordGroup[]>
   /** Gruppen nach id */
   groups: ReadonlyMap<string, WordGroup>
+  /** Übersetzungen der Beispielsätze aller Stufen */
+  examples: ReadonlyMap<string, string>
 }
 
 export function usageIndex(files: readonly WordUsageFile[]): UsageIndex {
   const usage = new Map<string, string>()
   const groupsOf = new Map<string, WordGroup[]>()
   const groups = new Map<string, WordGroup>()
+  const examples = new Map<string, string>()
   for (const f of files) {
     for (const [k, text] of Object.entries(f.usage ?? {})) usage.set(k, text)
+    for (const [zh, de] of Object.entries(f.examples ?? {})) examples.set(zh, de)
     for (const g of f.groups ?? []) {
       groups.set(g.id, g)
       for (const k of new Set(g.lines.flatMap((l) => l.words))) groupsOf.set(k, [...(groupsOf.get(k) ?? []), g])
     }
   }
-  return { usage, groupsOf, groups }
+  return { usage, groupsOf, groups, examples }
+}
+
+/**
+ * Beispielsätze in einem Text: chinesische Stellen, die mit 。？！ enden (我在家。, 我叫丽娜，你呢？). Einzelne
+ * Wörter oder Wendungen ohne Satzzeichen (谢谢你) zählen nicht.
+ */
+export function exampleSentences(text: string): string[] {
+  return text.match(/[\p{Script=Han}，、]+[。？！]/gu) ?? []
+}
+
+/** Deutsche Übersetzungen der Beispielsätze eines Textes, in ihrer Reihenfolge; Sätze ohne Übersetzung fehlen. */
+export function exampleTranslations(text: string, index: UsageIndex): string[] {
+  return exampleSentences(text).flatMap((zh) => {
+    const de = index.examples.get(zh)
+    return de ? [de] : []
+  })
 }
 
 /**
