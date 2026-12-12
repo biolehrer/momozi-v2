@@ -17,7 +17,7 @@ import { checkLevelIds, LEVEL_ID_FILES } from './content/level-id-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
 import { checkWordParts } from './content/parts-rules.ts'
-import { checkWordUsage } from './content/usage-rules.ts'
+import { checkUsageAcrossLevels, checkWordUsage } from './content/usage-rules.ts'
 import { checkWordMeanings } from './content/meaning-rules.ts'
 import { checkPinyin } from './content/pinyin-rules.ts'
 import { checkParenPinyinIn } from './content/paren-pinyin-rules.ts'
@@ -297,6 +297,10 @@ for (const f of files.filter((f) => /^content\/hsk\d+\/word-usage\.json$/.test(f
     const reader = zhReader(words, (k) => extraKeys.has(k) || (hsk.get(k)?.level ?? Infinity) <= level, sentences)
     return checkWordUsage(f, readJson(f), { words, names, path: buildPath(lessons), reader, today })
   })
+// Gruppen-IDs, Gebrauchszeilen und Beispielsätze über alle Stufen: die App legt sie zusammen (usageIndex)
+section('Gebrauch und Wortgruppen über alle Stufen', () =>
+  checkUsageAcrossLevels(files.filter((f) => /^content\/hsk\d+\/word-usage\.json$/.test(f)).map((f) => ({ file: f, data: readJson(f) }))),
+)
 
 // Bereich „Töne“ (Typen: src/lib/tones/tones.ts, Regeln: scripts/content/tone-rules.ts). Beispiele aus den HSK-Listen und
 // Zusatzwörtern.
