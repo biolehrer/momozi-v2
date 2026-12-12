@@ -19,6 +19,7 @@ Wie Lektionen, Sätze, Grammatik, Texte und Aussprache in Momozì 2 aufgebaut si
 | `content/hsk<N>/word-meanings.json` | Geschärfte Bedeutungen für Wörter einer Gruppe, die sonst gleich übersetzt wären |
 | `content/hsk<N>/recap.json` | Abschluss jeder Einheit: Zeichen der Einheit und „Das kannst du jetzt“ |
 | `content/hsk<N>/bausteine.json` | Bausteine der Zeichen, die eine Einheit schreiben lässt (ab HSK 2) |
+| `content/hsk<N>/ergaenzen.json` | Übung „Zeichen ergänzen“: welcher Baustein wo fehlt und welche Striche er hat (ab HSK 2) |
 | `content/extra-words.json` | Wörter außerhalb der HSK-Listen (Namen, Länder, Sprachen, Alltagswörter) |
 | `content/toene.json` | Bereich „Töne“ unter „Üben“ |
 | `content/pinyin.json` | Bereich „Pinyin“ unter „Üben“ |
@@ -615,6 +616,7 @@ Ein Hinweis kommt bei seinem ersten Anlass, nie zwei auf einmal und nie mitten i
 | Geschärfte Bedeutungen | `meaning-rules.ts` | `word-meanings.json` |
 | Abschluss der Einheiten | `recap-rules.ts` | `recap.json` |
 | Lernpfad (Bausteine) | `baustein-rules.ts`, `zerlegung.ts` | `bausteine.json` |
+| Zeichen ergänzen | `ergaenzen-rules.ts`, `zerlegung.ts` | `ergaenzen.json` |
 | Töne, Pinyin, Aussprache | `tone-rules.ts`, `pinyin-rules.ts`, `aussprache-rules.ts` | `toene.json`, `pinyin.json`, `aussprache.json` |
 | Momos Hinweise | `momo-rules.ts` | `momo.json` |
 | Lautvorlagen | `speech-rules.ts` | `public/data/speech/silben.json` für die Sprechübung |
@@ -766,6 +768,17 @@ Für „Bausteine üben“ (eine Runde von der Seite „Bausteine“ aus: Bedeut
 { "reviewed": { "by": "Claude", "date": "2026-12-09" },
   "bausteine": [
     { "part": "氵", "full": "水", "fullPinyin": "shui3", "place": "links", "note": "Drei Tropfen: So sieht 水 „Wasser“ links im Zeichen aus." } ] }
+```
+
+**Zeichen ergänzen** (`content/hsk<N>/ergaenzen.json`, ab HSK 2, Typ `CompleteFile`; Logik `src/lib/zeichen/complete.ts`). Wie Teil 1 von „Schreiben“ in der HSK-Prüfung: Ein Wort steht da, einem seiner Zeichen fehlt ein Baustein, und man wählt aus drei oder vier Bausteinen den richtigen. Die App zeichnet das Zeichen aus den Strichdaten ohne die Striche in `hide` und setzt dort ein gestricheltes Feld. Lektionsteile, Trainings, Tests und die Wiederholung ab HSK 2 streuen die Übung ein (höchstens eine je Teil, zwei je Runde), nur für bekannte Wörter, direkt vor ihrer nächsten Abfrage; „Bausteine üben“ hat sie als vierte Aufgabenart. Sie zählt für die Schwächen in „Bausteine üben“, nicht für die Lernkartei der Wörter.
+
+- Je Eintrag: Zeichen (`char`), Baustein aus `bausteine.json` (`part`), Stelle (`place`: `left`, `right`, `top`, `bottom`; nur Zeichen, die sich links/rechts oder oben/unten teilen, denn bei Umrahmungen deckt das Feld zu viel ab), Striche des Bausteins im Zeichen (`hide`, so viele wie der Baustein hat), `noMeaning` wie in `bausteine.json`, und `forms`: falsche Bausteine, mit denen ein anderes HSK-Einzelwort entstünde (讠 statt 日 in 晴 ergibt 请); die Rückmeldung nennt es dann.
+- Falsche Antworten sind nur erreichte Bausteine derselben Stelle, die laut Zerlegung, `chars`, `known` und `alsoIn` nicht im Zeichen stecken. Ergäbe ein falscher Baustein ein Wort gleicher Bedeutung (她们 statt 他们), fällt er weg.
+- Die Einträge entstehen aus den Strichzuordnungen von Make Me a Hanzi (dieselbe Quelle wie die Strichdaten) und werden mit einer zweiten Zerlegung (CHISE-IDS) abgeglichen; wo beide abweichen oder die Zuordnung offensichtlich irrt (气, 多), kommt das Zeichen nicht hinein. Die Prüfung verlangt für jede Stufe: Zeichen und Baustein bis zu dieser Stufe, Stelle passt zur Zerlegung, `hide` aufsteigend und so lang wie der Baustein, `noMeaning` wo nötig, `forms` nur, wenn die Zerlegung das andere Zeichen wirklich so bildet. Jede neue Stufe bekommt ihre eigene Datei; App und Prüfung lesen sie ohne weitere Änderung.
+
+```json
+{ "level": 2, "reviewed": { "by": "Claude", "date": "2026-12-12" },
+  "items": [ { "char": "晴", "part": "日", "place": "left", "hide": [0, 1, 2, 3], "forms": { "讠": "请" } } ] }
 ```
 
 - `part`: ein Zeichen, wie der Baustein im Zeichen aussieht (辶, 氵, ⻊), je Stufe einmal. `de`: kurze deutsche Bedeutung (höchstens 24 Zeichen).

@@ -537,6 +537,32 @@ export interface BausteinInfoFile {
   reviewed?: Reviewed
 }
 
+/** Stelle des fehlenden Bausteins bei „Zeichen ergänzen“: links, rechts (⿰), oben, unten (⿱) */
+export const COMPLETE_PLACES = ['left', 'right', 'top', 'bottom'] as const
+export type CompletePlace = (typeof COMPLETE_PLACES)[number]
+
+/**
+ * Aufgabe „Zeichen ergänzen“ (content/hskN/ergaenzen.json, Logik lib/zeichen/complete.ts): dem Zeichen `char` fehlt der
+ * Baustein `part`, dessen Striche in den Strichdaten die Nummern `hide` haben (aus Make Me a Hanzi, derselben Quelle
+ * wie die Strichdaten). Zerlegung in zwei Quellen gegengeprüft (Make Me a Hanzi, CHISE über cjkvi-ids).
+ */
+export interface CompleteItem {
+  char: string
+  part: string
+  place: CompletePlace
+  hide: number[]
+  /** der Baustein trägt die Bedeutung des Zeichens nicht (nur die Form, wie 田 in 思) */
+  noMeaning?: boolean
+  /** andere Bausteine an derselben Stelle → Zeichen, das sie ergäben (als Einzelwort in den HSK-Listen), etwa 日 → 晴 */
+  forms?: Record<string, string>
+}
+
+export interface CompleteFile {
+  level: number
+  items: CompleteItem[]
+  reviewed?: Reviewed
+}
+
 export interface Sentence {
   id: string
   /** Zeichen mit chinesischen Satzzeichen */

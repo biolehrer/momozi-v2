@@ -22,6 +22,7 @@
 //   tippen        erstes „Zeichen tippen“ (zwei Seiten, gegen Ende von Einheit 1): wie man tippt, und warum die App eine
 //                 eigene Tastatur hat (fair: Sie bestimmt, was in der Leiste steht)
 //   tippensatz    erster Satz zum Tippen (ab Einheit 3): Wort für Wort oder am Stück, Wortgruppen in der Leiste
+//   ergaenzen     erstes „Zeichen ergänzen“ (ab HSK 2): fehlender Baustein, Bedeutung des Worts als Hilfe
 //   ueben         erstes Öffnen des Tabs „Üben“, sobald es etwas zu wiederholen gibt: was „Wiederholen“ tut, dass Fälliges
 //                 auch in jeder Lektion steckt, und dass „Zeichen üben“ einen eigenen Plan hat; „Wiederholen“ bleibt scharf
 //   schreiben     erste Karte mit Zeichenfläche (Kennenlernen oder Schreiben), unter „Zeichen üben“ oder im Zeichen-Knoten:
@@ -75,6 +76,7 @@ export const MOMO_HINTS = [
   'sprechen',
   'tippen',
   'tippensatz',
+  'ergaenzen',
   'ueben',
   'schreiben',
   'zeichen',
@@ -192,6 +194,7 @@ export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId
   if (ex.kind === 'speak') out.push('sprechen')
   if (ex.kind === 'type') out.push('tippen')
   if (ex.kind === 'type-sentence') out.push('tippensatz')
+  if (ex.kind === 'complete') out.push('ergaenzen')
   if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push('pinyin')
   return out
 }

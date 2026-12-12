@@ -1280,6 +1280,7 @@ kbd.key {
   background: var(--bad);
 }
 .options.zh .opt-mark,
+.options.parts .opt-mark,
 .choice .opt-mark {
   position: absolute;
   top: 8px;
@@ -1308,7 +1309,7 @@ kbd.key {
   top: 8px;
   left: 10px;
 }
-.options:not(.zh) .option kbd.key {
+.options:not(.zh, .parts) .option kbd.key {
   position: static;
   flex-shrink: 0;
 }

@@ -5,6 +5,7 @@ import {
   answerOf,
   bausteinRound,
   charTask,
+  completeTask,
   meaningTask,
   MIN_OPTIONS,
   noteAnswer,
@@ -16,6 +17,7 @@ import {
   type BausteinTask,
 } from './baustein-quiz'
 import type { BausteinCard } from './bausteine'
+import { completeIndex } from './complete'
 
 const card = (part: string, de: string, chars: string, extra: Partial<BausteinCard> = {}): BausteinCard => ({
   part,
@@ -100,6 +102,30 @@ describe('Bausteine üben: Aufgaben', () => {
 
   it('Runde: unter drei Bausteinen keine Übung', () => {
     expect(bausteinRound(cards.slice(0, 2), {}, makeRng(1))).toEqual([])
+  })
+
+  it('Ergänzen: nur Zeichen, in denen der Baustein schon vorkam; falsche an derselben Stelle, nicht im Zeichen', () => {
+    const it2 = (char: string, part: string, place: 'left' | 'top') => ({ char, part, place, hide: [0, 1] })
+    const index = completeIndex(
+      [{ level: 2, reviewed: { by: 'Claude', date: '2026-12-12' }, items: [it2('场', '土', 'left'), it2('玩', '王', 'left'), it2('游', '氵', 'left'), it2('地', '土', 'left'), it2('跑', '⻊', 'left')] }],
+      () => true,
+    )
+    for (let seed = 1; seed < 20; seed++) {
+      const t = completeTask(cards[1], cards, makeRng(seed), index)!
+      if (t.kind !== 'complete') throw new Error(t.kind)
+      expect(['场', '地']).toContain(t.char)
+      expect(t.options).toContain('土')
+      // 辶 und 囗 stehen nie links, 走 kommt in den Aufgaben nicht links vor
+      for (const p of ['辶', '囗', '走']) expect(t.options).not.toContain(p)
+      expect(t.options.length).toBeGreaterThanOrEqual(MIN_OPTIONS)
+    }
+    // 王 steckt laut alsoIn in 玩 nicht als Fehler: 土 steckt laut alsoIn in 玩, darf dort also nicht falsch sein
+    const wang = completeTask(cards[2], cards, makeRng(1), index)
+    expect(wang).toBeUndefined()
+    expect(completeTask(cards[0], cards, makeRng(1), index)).toBeUndefined()
+    const round = bausteinRound(cards, {}, makeRng(7), undefined, index)
+    expect(round.some((t) => t.kind === 'complete')).toBe(true)
+    expect(bausteinRound(cards, {}, makeRng(7)).some((t) => t.kind === 'complete')).toBe(false)
   })
 
   it('noch einmal: dieselbe Aufgabe, Antworten neu gemischt', () => {

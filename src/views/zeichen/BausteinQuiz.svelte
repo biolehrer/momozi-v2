@@ -1,7 +1,7 @@
 <script lang="ts">
   // „Bausteine üben“ (#/zeichen/bausteine-ueben), Vollbild wie eine Lektion, vom Knopf auf der Seite „Bausteine“: eine Runde
-  // aus drei Aufgabenarten mit den erreichten Bausteinen (lib/zeichen/baustein-quiz.ts): Bedeutung wählen, das Zeichen
-  // wählen, in dem der Baustein steckt, den Baustein wählen, der im Zeichen steckt. Bausteine sind gezeichnet
+  // aus vier Aufgabenarten mit den erreichten Bausteinen (lib/zeichen/baustein-quiz.ts): Bedeutung wählen, das Zeichen
+  // wählen, in dem der Baustein steckt, den Baustein wählen, der im Zeichen steckt oder ihm fehlt (Zeichen ergänzen). Bausteine sind gezeichnet
   // an ihrer Stelle im Kästchen (BausteinGlyph place: auch ⻊; so unterscheidet sich der große Rahmen 囗 von 口). Falsch Beantwortetes kommt am Ende der Runde noch einmal; der erste Versuch je Aufgabe geht
   // in die Schwächen ein (lib/zeichen/baustein-weak.svelte.ts), damit schwache Bausteine öfter drankommen. Nach der
   // Antwort nennt das Fenster den Baustein mit Bedeutung und bei Zeichen das Wort, in dem man es schreiben lernt; ist der
@@ -12,6 +12,7 @@
   import OptionMark from '../../components/lesson/OptionMark.svelte'
   import Pinyin from '../../components/Pinyin.svelte'
   import BausteinGlyph from '../../components/zeichen/BausteinGlyph.svelte'
+  import HalfGlyph from '../../components/zeichen/HalfGlyph.svelte'
   import { course } from '../../lib/course.svelte'
   import { answerCue } from '../../lib/cues'
   import { momoWants, queueMomo } from '../../lib/momo/momo.svelte'
@@ -61,7 +62,7 @@
     await loadBausteinWeak().catch(() => {})
     cards = reachedBausteine()
     rng = makeRng(seedFrom(String(Date.now())))
-    tasks = bausteinRound(cards, bausteinWeak.value, rng)
+    tasks = bausteinRound(cards, bausteinWeak.value, rng, undefined, course.data?.complete)
     planned = tasks.length
     idx = 0
     picked = null
@@ -129,10 +130,11 @@
     meaning: 'Was bedeutet dieser Baustein?',
     char: 'In welchem Zeichen steckt dieser Baustein?',
     part: 'Welcher Baustein steckt in diesem Zeichen?',
+    complete: 'Welcher Baustein fehlt?',
   }
 
   /** Zeichen, um das es nach der Antwort geht: das gefragte oder das richtige */
-  const shownChar = $derived(task?.kind === 'part' ? task.char : task?.kind === 'char' ? task.answer : undefined)
+  const shownChar = $derived(task?.kind === 'part' || task?.kind === 'complete' ? task.char : task?.kind === 'char' ? task.answer : undefined)
   const title = $derived.by(() => {
     if (!task || correct) return 'Richtig!'
     if (task.kind === 'meaning') return `Richtig ist „${cardOf(task.part)?.de ?? ''}“.`
@@ -195,6 +197,8 @@
               <div class="prompt">
                 {#if task.kind === 'part'}
                   <span class="zh ask-char" lang="zh-Hans">{task.char}</span>
+                {:else if task.kind === 'complete'}
+                  <span class="ask-half"><HalfGlyph char={task.char} hide={task.hide} filled={answered} tone={correct ? 'good' : 'bad'} /></span>
                 {:else}
                   <span class="ask-glyph"><BausteinGlyph part={task.part} place label="Baustein" /></span>
                 {/if}
@@ -351,6 +355,12 @@
     font-size: 5.5rem;
     line-height: 1;
     color: var(--ink);
+  }
+  /* Zeichen ergänzen: Zeichen im Kästchen, so groß wie ein Baustein im Kästchen */
+  .ask-half {
+    display: block;
+    width: 6rem;
+    height: 6rem;
   }
   .ask-char {
     font-size: 5.5rem;
