@@ -1,0 +1,110 @@
+{
+  "level": 3,
+  "grammar": [
+    {
+      "id": "p3-g01",
+      "level": 3,
+      "title": "Mit 把 das Ding nach vorn holen",
+      "summary": "Mit 把 steht das Ding, mit dem jemand etwas tut, vor dem Verb. Danach sagt der Satz, was aus ihm geworden ist.",
+      "explain": [
+        "Wer handelt, steht vorn. Das Verb steht nie allein: Dahinter kommt, was aus dem Ding wird, etwa dass es offen, leer oder weg ist."
+      ],
+      "patterns": [
+        {
+          "form": "Person + 把 + Ding + Verb + Ergebnis",
+          "de": "jemand tut etwas mit dem Ding, mit Folgen"
+        }
+      ],
+      "examples": [
+        "p3-l01-s01",
+        "p3-l01-s02"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "id": "p3-g02",
+      "level": 3,
+      "title": "Mit 被 sagen, was einem Ding geschieht",
+      "summary": "Mit 被 steht das Ding vorn, wer handelt, steht nach 被. Meist ist es etwas Unangenehmes.",
+      "explain": [
+        "Kennt man den Täter nicht, steht 人 für „jemand“. Auch hier steht das Verb nicht allein."
+      ],
+      "patterns": [
+        {
+          "form": "Ding + 被 + Person + Verb + Ergebnis",
+          "de": "dem Ding geschieht etwas durch jemanden"
+        }
+      ],
+      "examples": [
+        "p3-l02-s01",
+        "p3-l02-s02"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "id": "p3-g03",
+      "level": 3,
+      "title": "Gegenüberstellung: 把 oder 被?",
+      "summary": "Dieselbe Handlung aus zwei Blickwinkeln: Mit 把 steht vorn, wer handelt, mit 被 das, dem etwas geschieht.",
+      "explain": [
+        "Welcher Satz passt, hängt davon ab, wovon du erzählst: von einer Person und was sie getan hat, oder von einem Ding und was ihm passiert ist."
+      ],
+      "patterns": [],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "把",
+            "text": "Vorn steht, wer handelt: Was hat dein Bruder getan?",
+            "sentence": "p3-l03-s01"
+          },
+          {
+            "label": "被",
+            "text": "Vorn steht das Handy: Was ist mit ihm passiert? Wer es war, steht nach 被.",
+            "sentence": "p3-l03-s02"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Du suchst dein Handy. Dein kleiner Bruder hat es mitgenommen.",
+            "answer": "p3-l03-s02",
+            "wrong": [
+              "p3-l03-s03"
+            ],
+            "why": "Dein Handy ist weg, und dein Bruder war es: Das Handy steht vorn, dein Bruder nach 被."
+          },
+          {
+            "situation": "Dein kleiner Bruder sucht sein Handy. Du hast es mitgenommen.",
+            "answer": "p3-l03-s03",
+            "wrong": [
+              "p3-l03-s02"
+            ],
+            "why": "Du hast gehandelt: 我 steht vorn, und 把 holt das Handy deines Bruders vor das Verb."
+          }
+        ],
+        "reshape": [
+          {
+            "from": "p3-l03-s01",
+            "to": "p3-l03-s02",
+            "task": "Sag es mit 被."
+          },
+          {
+            "from": "p3-l01-s03",
+            "to": "p3-l02-s02",
+            "task": "Sag es mit 被."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-12"
+      }
+    }
+  ]
+}

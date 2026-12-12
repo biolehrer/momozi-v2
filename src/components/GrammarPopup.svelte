@@ -39,7 +39,7 @@
 
 {#snippet practice_footer()}
   {#if canPractice}
-    <button class="btn primary block" onclick={practice}>{kind.label === 'Kultur' ? 'Sätze dazu üben' : 'Diese Regel üben'}</button>
+    <button class="btn primary block" onclick={practice}>{kind.label === 'Kultur' ? 'Sätze dazu üben' : kind.label === 'Gegenüberstellung' ? 'Gegenüberstellung üben' : 'Diese Regel üben'}</button>
   {:else}
     <p class="muted small later">Üben kannst du sie unter „Üben“ → Grammatik, sobald sie im Lernpfad drankam.</p>
   {/if}

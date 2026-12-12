@@ -31,7 +31,8 @@
 // Namen (Zusatzwörter mit k: "name") werden nur vorgestellt und kommen dann in Sätzen vor: keine Wortabfrage, keine
 // Paare, keine Ablenker.
 import { sentenceItem, wordItem, type ItemId } from '../memory.ts'
-import { BUILD_WORDS_MIN, newWordsOf, sentencesByGrammar, type Drill, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
+import { BUILD_WORDS_MIN, isContrastCard, newWordsOf, sentencesByGrammar, type Drill, type GrammarPoint, type Lesson, type Sentence } from '../content.ts'
+import { contrastExercises } from './contrast.ts'
 import { shuffle, type Rng } from '../rng.ts'
 import type { Word } from '../types.ts'
 import { buildTiles, canSplit, sameMeaning, translationOptions, wordOptions, type CourseSentences } from './distractors.ts'
@@ -129,6 +130,9 @@ export const SECONDS: Readonly<Record<ExerciseKind, number>> = {
   write: 30,
   // kommt erst nach der Planung dazu (lib/zeichen/complete.ts) und zählt nicht zur Richtzeit
   complete: 12,
+  // Gegenüberstellungen (lib/lesson/contrast.ts): Lage lesen, zwei, drei Sätze vergleichen; einen Satz umbauen
+  fits: 15,
+  reshape: 25,
 }
 /** Richtzeit eines Lektionsteils: etwa 6 Minuten bei gemütlichem Tempo; wer schnell ist, braucht etwa die Hälfte */
 export const PART_SECONDS = 360
@@ -549,7 +553,7 @@ export function arrange(understand: readonly Exercise[], produce: readonly Exerc
   return separate(out, before, toUnderstand)
 }
 
-const produces = (e: Exercise | undefined) => e?.kind === 'build' || e?.kind === 'gap'
+const produces = (e: Exercise | undefined) => e?.kind === 'build' || e?.kind === 'gap' || e?.kind === 'reshape'
 
 /**
  * Was danach noch stört, auseinanderrücken: zwei Übungen zum selben Satz direkt hintereinander (wiegt schwerer) und
@@ -800,6 +804,12 @@ export function planLesson(part: PartInput, ctx: PlanContext, review: ReviewSet 
   for (const g of groups) {
     const point = ctx.grammar(g.grammar)
     if (!point) continue
+    // Gegenüberstellung: die Karte, dann gleich alle ihre Übungen (lib/lesson/contrast.ts); eigene Lernsätze hat sie nicht
+    if (isContrastCard(point)) {
+      intro.push({ kind: 'grammar', id: g.grammar }, ...contrastExercises(point, ctx))
+      g.sentences.forEach(learnSentence)
+      continue
+    }
     // Ein Lernsatz allein bleibt zum Bauen da (nie zwei Erklärungen hintereinander); die Karte zeigt ihn trotzdem
     const [first, ...others] = g.sentences
     const example = first ?? point.examples.find((id) => ctx.sentence(id))

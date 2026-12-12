@@ -1,0 +1,182 @@
+{
+  "level": 3,
+  "units": [
+    {
+      "id": "p3-u01",
+      "title": "Wer hat mein Handy? (Teststufe)",
+      "icon": "bag",
+      "goal": "Du lernst, mit 把 und 被 zu sagen, wer etwas getan hat und was einem Ding passiert ist.",
+      "lessons": [
+        {
+          "id": "p3-l01",
+          "title": "Mit 把",
+          "goal": "Du kannst sagen, was jemand mit einem Ding getan hat.",
+          "kind": "neu",
+          "words": [
+            "把|ba3",
+            "自行车|zi4 xing2 che1",
+            "骑|qi2"
+          ],
+          "grammar": [
+            "p3-g01"
+          ],
+          "sentences": [
+            "p3-l01-s01",
+            "p3-l01-s02",
+            "p3-l01-s03",
+            "p3-l01-s05",
+            "p3-l01-s04",
+            "p3-l01-s06",
+            "p3-l01-s07",
+            "p3-l01-s08"
+          ],
+          "practice": [],
+          "review": [],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          },
+          "parts": [
+            {
+              "words": [
+                "把|ba3"
+              ],
+              "grammar": [
+                "p3-g01"
+              ],
+              "sentences": [
+                "p3-l01-s01",
+                "p3-l01-s02",
+                "p3-l01-s03",
+                "p3-l01-s05"
+              ]
+            },
+            {
+              "words": [
+                "自行车|zi4 xing2 che1",
+                "骑|qi2"
+              ],
+              "sentences": [
+                "p3-l01-s04",
+                "p3-l01-s06",
+                "p3-l01-s07",
+                "p3-l01-s08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p3-l02",
+          "title": "Mit 被",
+          "goal": "Du kannst sagen, was einem Ding passiert ist.",
+          "kind": "neu",
+          "words": [
+            "被|bei4"
+          ],
+          "grammar": [
+            "p3-g02"
+          ],
+          "sentences": [
+            "p3-l02-s01",
+            "p3-l02-s02",
+            "p3-l02-s03",
+            "p3-l02-s04",
+            "p3-l02-s05",
+            "p3-l02-s06",
+            "p3-l02-s07",
+            "p3-l02-s08"
+          ],
+          "practice": [],
+          "review": [],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          },
+          "parts": [
+            {
+              "words": [
+                "被|bei4"
+              ],
+              "grammar": [
+                "p3-g02"
+              ],
+              "sentences": [
+                "p3-l02-s01",
+                "p3-l02-s02",
+                "p3-l02-s03",
+                "p3-l02-s04"
+              ]
+            },
+            {
+              "words": [],
+              "sentences": [
+                "p3-l02-s05",
+                "p3-l02-s06",
+                "p3-l02-s07",
+                "p3-l02-s08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p3-l03",
+          "title": "把 oder 被?",
+          "goal": "Du unterscheidest, ob jemand etwas tut oder einem Ding etwas geschieht.",
+          "kind": "neu",
+          "words": [
+            "关|guan1"
+          ],
+          "grammar": [
+            "p3-g03"
+          ],
+          "sentences": [],
+          "practice": [
+            "p3-l03-s01",
+            "p3-l03-s02",
+            "p3-l03-s03",
+            "p3-l03-s04"
+          ],
+          "review": [
+            "p3-l02-s02"
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "id": "p3-tr01",
+          "kind": "training",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Mit 把“, „Mit 被“ und „把 oder 被?“ gelernt hast.",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        },
+        {
+          "id": "p3-l04",
+          "title": "Test: Wer hat mein Handy?",
+          "goal": "Du zeigst, dass du 把 und 被 auseinanderhältst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "p3-l01-s01",
+            "p3-l01-s03",
+            "p3-l02-s01",
+            "p3-l02-s02",
+            "p3-l03-s02",
+            "p3-l03-s03"
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-12"
+          }
+        }
+      ]
+    }
+  ]
+}

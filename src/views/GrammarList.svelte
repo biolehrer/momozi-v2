@@ -9,6 +9,9 @@
   // Ein Tipp auf eine Regel öffnet die ganze Karte im Fenster (components/GrammarPopup.svelte); von dort geht es zum
   // gezielten Üben mit Sätzen aus Bausteinen (#/grammatik/ueben?id=…). Regeln, die noch nicht dran waren, stehen hier
   // nicht (nachlesen lassen sie sich im Lehrplan); im Testmodus „Alle Lektionen freischalten“ stehen alle da.
+  // Gegenüberstellungen (ab HSK 3: 把 oder 被? …) stehen obenauf in einer eigenen Liste (splitContrasts), weil man
+  // gerade die schwersten Unterschiede gezielt wiederholen will; geübt werden sie mit „Welcher Satz passt?“ und
+  // „Umformen“ (lib/lesson/contrast.ts).
   import { untrack } from 'svelte'
   import GrammarPopup from '../components/GrammarPopup.svelte'
   import AreaHeader from '../components/AreaHeader.svelte'
@@ -17,7 +20,7 @@
   import { unitHue } from '../lib/colors'
   import { insertKind } from '../lib/content'
   import { course } from '../lib/course.svelte'
-  import { initiallyOpen, ruleHad, rulesByLevel, rulesByUnit, unitKey, type RuleUnit } from '../lib/grammar'
+  import { initiallyOpen, ruleHad, rulesByLevel, rulesByUnit, splitContrasts, unitKey, type RuleUnit } from '../lib/grammar'
   import { isIconName } from '../lib/icons'
   import { partsDoneOf } from '../lib/progress.svelte'
   import { app } from '../lib/state.svelte'
@@ -26,10 +29,13 @@
   const data = course.data!
   /** alle Regeln des Pfads (nur geprüfte) und die, die man schon hatte */
   const all = rulesByUnit(data.path, data.grammar)
-  const units = $derived(app.settings.unlockAll ? all : rulesByUnit(data.path, data.grammar, (_, src) => ruleHad(src, partsDoneOf)))
+  const had = $derived(splitContrasts(app.settings.unlockAll ? all : rulesByUnit(data.path, data.grammar, (_, src) => ruleHad(src, partsDoneOf))))
+  const units = $derived(had.units)
+  /** Gegenüberstellungen, die man schon hatte: eigene Liste über den Einheiten */
+  const contrasts = $derived(had.contrasts)
   const levels = $derived(rulesByLevel(units))
   const total = all.reduce((n, u) => n + u.rules.length, 0)
-  const shown = $derived(units.reduce((n, u) => n + u.rules.length, 0))
+  const shown = $derived(units.reduce((n, u) => n + u.rules.length, 0) + contrasts.length)
   /** die erste Regel im Pfad, für den Hinweis, solange noch keine dran war */
   const first = all[0]?.rules[0]?.src.lesson
   /** mehrere HSK-Stufen: eine Ebene je Stufe über den Einheiten */
@@ -105,6 +111,25 @@
       Die Regeln aus deinen Lektionen zum Nachlesen. Tippe eine an: Dort steht die ganze Erklärung, und du kannst die Regel
       mit Sätzen aus Bausteinen üben.
     </p>
+    {#if contrasts.length}
+      <section class="contrasts" aria-labelledby="contrasts-title">
+        <h2 id="contrasts-title" class="c-title">Gegenüberstellungen</h2>
+        <p class="muted small c-intro">Ähnliche Sätze nebeneinander, geübt mit „Welcher Satz passt?“ und „Umformen“.</p>
+        <div class="rules c-list">
+          {#each contrasts as r (r.id)}
+            {@const g = data.grammar.get(r.id)!}
+            <button class="list-item rule {unitHue(r.src.lesson.unitNumber)}" onclick={() => (open = r.id)}>
+              <span class="grow">
+                <span class="r-title"><RichText text={insertKind(g.title).title} /></span>
+                <span class="r-sum"><RichText text={g.summary} /></span>
+                <span class="r-from">HSK {r.src.lesson.level} · Lektion {r.src.lesson.number}</span>
+              </span>
+              <span class="r-chev" aria-hidden="true"><Icon name="chevron" size={18} /></span>
+            </button>
+          {/each}
+        </div>
+      </section>
+    {/if}
     {#if units.length > 1}
       <div class="tools">
         <button class="btn small ghost all" onclick={toggleAll}>{everything ? 'Alles zuklappen' : 'Alles aufklappen'}</button>
@@ -146,6 +171,27 @@
 <style>
   .intro {
     margin: 4px 4px 4px;
+  }
+  /* Gegenüberstellungen: eigene Karte über den Einheiten */
+  .contrasts {
+    margin: 6px 0 14px;
+    padding: 12px 6px 6px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .c-title {
+    margin: 0 10px;
+    font-size: 1.15rem;
+  }
+  .c-intro {
+    margin: 2px 10px 6px;
+  }
+  .r-from {
+    display: block;
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 0.8rem;
   }
   /* „Alles aufklappen“ unauffällig rechts über den Einheiten, wie im Lehrplan */
   .tools {

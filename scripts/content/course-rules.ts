@@ -24,6 +24,10 @@
 //     gelernt sind, dazu Namen, Orte und Sprachen aus dem Zusatzwortschatz; nur mit Abschlusstest (Lektion „test“)
 //   - Kultur-Karten zum Lesen (Kultur-Einschub ohne Beispielsätze, isReadingCard in src/lib/content.ts): brauchen keine
 //     Lernsätze, zählen nicht als neue Regel eines Teils und bleiben kurz (höchstens READING_EXPLAIN_MAX Absätze)
+//   - Gegenüberstellungen (Titel „Gegenüberstellung: …“ mit Feld contrast, isContrastCard): Form der Seiten und
+//     Übungen; jeder Satz darin ist ein Lern- oder Übungssatz, eingeführt spätestens im Teil der Karte; bei „Welcher
+//     Satz passt?“ verschiedene Sätze, beim Umformen ein Zielsatz zum Bauen; brauchen keine eigenen Lernsätze und
+//     zählen nicht als neue Regel eines Teils
 //   - Pinyin über den chinesischen Stellen der Grammatiktexte (src/lib/zh-text.ts): Pinyin in Klammern passt zu den
 //     Zeichen; jede Stelle hat eindeutiges Pinyin, außer 儿 allein (gemeint ist das Zeichen als Endung)
 //   - Verweise auf Lektionen in Grammatiktexten nur als {lektion:<Grammatik-ID>}, keine festen Nummern
@@ -33,6 +37,7 @@ import {
   GRAMMAR_OWN_SENTENCES_MIN,
   insertKind,
   introducedSentencesOf,
+  isContrastCard,
   isReadingCard,
   LESSON_REF,
   newWordsOf,
@@ -117,6 +122,8 @@ type Obj = Record<string, unknown>
 const isObj = (v: unknown): v is Obj => !!v && typeof v === 'object' && !Array.isArray(v)
 /** Kultur-Karte zum Lesen (isReadingCard), auch bei unvollständigen Daten */
 const readingCard = (g: GrammarPoint): boolean => typeof g.title === 'string' && Array.isArray(g.examples) && isReadingCard(g)
+/** Gegenüberstellung mit Feld contrast in der richtigen Form (checkContrastForm) */
+const contrastCard = (g: GrammarPoint): boolean => isObj(g.contrast) && isContrastCard(g)
 
 /** Satzzeichen, die in Sätzen vorkommen dürfen (gelesen werden nur die in PUNCT_SPOKEN, sentence.ts) */
 const ZH_PUNCT = new Set([...'，、。？！：；“”‘’…'])
@@ -370,7 +377,75 @@ const SENTENCE_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'al
  * Durcharbeiten (Kultur kurz und knapp)
  */
 export const READING_EXPLAIN_MAX = 3
-const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'patterns', 'examples', 'pitfalls', 'reviewed']
+const GRAMMAR_FIELDS = ['id', 'level', 'ref', 'title', 'summary', 'explain', 'patterns', 'examples', 'pitfalls', 'contrast', 'reviewed']
+/** Gegenüberstellung: so viele Seiten nebeneinander (Karte), Absätze Erklärung, Sätze bei „Welcher Satz passt?“ */
+export const CONTRAST_SIDES = { min: 2, max: 4 } as const
+export const CONTRAST_EXPLAIN_MAX = 2
+export const CONTRAST_WRONG = { min: 1, max: 2 } as const
+
+/** Alle Satz-IDs einer Gegenüberstellung (Seiten, Übungen), mit ihrer Stelle für Fehlermeldungen */
+export function contrastSentences(c: unknown): [string, string][] {
+  if (!isObj(c)) return []
+  const list = (v: unknown) => (Array.isArray(v) ? v.filter(isObj) : [])
+  const out: [string, string][] = []
+  list(c.sides).forEach((s, i) => typeof s.sentence === 'string' && out.push([`contrast.sides[${i}]`, s.sentence]))
+  list(c.choose).forEach((q, i) => {
+    if (typeof q.answer === 'string') out.push([`contrast.choose[${i}].answer`, q.answer])
+    if (Array.isArray(q.wrong)) q.wrong.forEach((w, j) => typeof w === 'string' && out.push([`contrast.choose[${i}].wrong[${j}]`, w]))
+  })
+  list(c.reshape).forEach((r, i) => {
+    if (typeof r.from === 'string') out.push([`contrast.reshape[${i}].from`, r.from])
+    if (typeof r.to === 'string') out.push([`contrast.reshape[${i}].to`, r.to])
+  })
+  return out
+}
+
+/**
+ * Form einer Gegenüberstellung (content.ts, Contrast): zwei bis vier Seiten mit Schild, Text und Satz; mindestens eine
+ * Aufgabe „Welcher Satz passt?“ mit Lage (auf Deutsch, ohne Chinesisch, sonst stünde die Antwort halb da), passendem
+ * Satz, ein oder zwei anderen und Begründung; Umformen optional, mit Ausgangs- und Zielsatz und Auftrag. Ob die Sätze
+ * passen und eingeführt sind, prüft checkCourse.
+ */
+export function checkContrastForm(c: unknown): Problems {
+  if (!isObj(c)) return ['contrast ist kein Objekt']
+  const p: Problems = [...unknownFields(c, ['sides', 'choose', 'reshape']).map((x) => `contrast: ${x}`)]
+  const ids = (label: string, v: unknown) => (typeof v === 'string' && v.trim() ? [] : [`${label}: Satz-ID fehlt`])
+  if (!Array.isArray(c.sides) || c.sides.length < CONTRAST_SIDES.min || c.sides.length > CONTRAST_SIDES.max)
+    p.push(`contrast.sides: ${CONTRAST_SIDES.min} bis ${CONTRAST_SIDES.max} Seiten`)
+  else
+    c.sides.forEach((s, i) => {
+      const at = `contrast.sides[${i}]`
+      if (!isObj(s)) return p.push(`${at} ist kein Objekt`)
+      p.push(...unknownFields(s, ['label', 'text', 'sentence']).map((x) => `${at}: ${x}`))
+      p.push(...checkGermanText(`${at}.label`, s.label), ...checkGermanText(`${at}.text`, s.text), ...ids(at, s.sentence))
+    })
+  if (!Array.isArray(c.choose) || !c.choose.length) p.push('contrast.choose: mindestens eine Aufgabe „Welcher Satz passt?“')
+  else
+    c.choose.forEach((q, i) => {
+      const at = `contrast.choose[${i}]`
+      if (!isObj(q)) return p.push(`${at} ist kein Objekt`)
+      p.push(...unknownFields(q, ['situation', 'answer', 'wrong', 'why']).map((x) => `${at}: ${x}`))
+      p.push(...checkGermanText(`${at}.situation`, q.situation), ...checkGermanText(`${at}.why`, q.why), ...ids(`${at}.answer`, q.answer))
+      if (typeof q.situation === 'string' && [...q.situation].some(isHan)) p.push(`${at}.situation: nur Deutsch, ohne chinesische Zeichen`)
+      const wrong = stringList(q, 'wrong', true)
+      p.push(...wrong.problems.map((x) => `${at}: ${x}`))
+      if (!wrong.problems.length && (wrong.list.length < CONTRAST_WRONG.min || wrong.list.length > CONTRAST_WRONG.max))
+        p.push(`${at}.wrong: ${CONTRAST_WRONG.min} oder ${CONTRAST_WRONG.max} Sätze zur Wahl neben dem passenden`)
+      if (wrong.list.includes(q.answer as string) || new Set(wrong.list).size < wrong.list.length) p.push(`${at}: ein Satz steht doppelt zur Wahl`)
+    })
+  if (c.reshape !== undefined) {
+    if (!Array.isArray(c.reshape)) p.push('contrast.reshape ist keine Liste')
+    else
+      c.reshape.forEach((r, i) => {
+        const at = `contrast.reshape[${i}]`
+        if (!isObj(r)) return p.push(`${at} ist kein Objekt`)
+        p.push(...unknownFields(r, ['from', 'to', 'task']).map((x) => `${at}: ${x}`))
+        p.push(...checkGermanText(`${at}.task`, r.task), ...ids(`${at}.from`, r.from), ...ids(`${at}.to`, r.to))
+        if (r.from === r.to) p.push(`${at}: Ausgangs- und Zielsatz sind derselbe`)
+      })
+  }
+  return p
+}
 /**
  * Höchstlänge der Szene einer Lektion: ein kurzer Satz, damit die Anzeige dezent bleibt. Ausführliche Beschreibungen
  * stehen in docs/figuren-und-szenen.md
@@ -466,7 +541,16 @@ function checkGrammarForm(o: Obj, level: number, today: string): Problems {
   const explain = stringList(o, 'explain', true)
   p.push(...explain.problems)
   explain.list.forEach((t, i) => p.push(...checkGermanText(`explain[${i}]`, t)))
-  if (!Array.isArray(o.patterns) || !o.patterns.length) p.push('patterns fehlt (mindestens ein Satzmuster)')
+  // Gegenüberstellung: Titel „Gegenüberstellung: …“ und Feld contrast gehören zusammen; statt Mustern und Beispielen
+  // zeigt sie ihre Seiten
+  const contrast = typeof o.title === 'string' && insertKind(o.title).label === 'Gegenüberstellung'
+  if (contrast !== (o.contrast !== undefined))
+    p.push(contrast ? 'Gegenüberstellung ohne contrast' : 'contrast nur bei einer Gegenüberstellung (Titel „Gegenüberstellung: …“)')
+  if (o.contrast !== undefined) p.push(...checkContrastForm(o.contrast))
+  if (contrast && explain.list.length > CONTRAST_EXPLAIN_MAX)
+    p.push(`explain: ${explain.list.length} Absätze, eine Gegenüberstellung hat höchstens ${CONTRAST_EXPLAIN_MAX} (das Wichtige steht auf den Seiten)`)
+  if (contrast && Array.isArray(o.examples) && o.examples.length) p.push('examples: eine Gegenüberstellung hat keine eigenen Lernsätze, ihre Sätze stehen unter contrast')
+  if (!Array.isArray(o.patterns) || (!o.patterns.length && !contrast)) p.push('patterns fehlt (mindestens ein Satzmuster)')
   else
     o.patterns.forEach((pt, i) => {
       if (!isObj(pt)) return p.push(`patterns[${i}] ist kein Objekt`)
@@ -478,7 +562,7 @@ function checkGrammarForm(o: Obj, level: number, today: string): Problems {
   p.push(...ex.problems)
   // Ein Kultur-Einschub ohne Beispielsätze ist eine Karte zum Lesen (isReadingCard): kurz, danach wird nichts gebaut
   const culture = typeof o.title === 'string' && insertKind(o.title).label === 'Kultur'
-  if (!ex.list.length && !ex.problems.length && !culture) p.push('examples: mindestens ein Beispielsatz')
+  if (!ex.list.length && !ex.problems.length && !culture && !contrast) p.push('examples: mindestens ein Beispielsatz')
   if (culture && !ex.list.length && explain.list.length > READING_EXPLAIN_MAX)
     p.push(`explain: ${explain.list.length} Absätze, eine Kultur-Karte zum Lesen hat höchstens ${READING_EXPLAIN_MAX}`)
   const pit = stringList(o, 'pitfalls', false)
@@ -901,6 +985,10 @@ function grammarTexts(g: GrammarPoint): [string, unknown][] {
       isObj(pt) ? [[`patterns[${i}].form`, pt.form], [`patterns[${i}].de`, pt.de]] : [],
     ),
     ...(Array.isArray(g.pitfalls) ? g.pitfalls : []).map((t, i): [string, unknown] => [`pitfalls[${i}]`, t]),
+    // Gegenüberstellung: Schilder und Texte der Seiten stehen auf der Karte mit Pinyin wie die Erklärung
+    ...(isObj(g.contrast) && Array.isArray(g.contrast.sides) ? g.contrast.sides : []).flatMap((s, i): [string, unknown][] =>
+      isObj(s) ? [[`contrast.sides[${i}].label`, s.label], [`contrast.sides[${i}].text`, s.text]] : [],
+    ),
   ]
 }
 
@@ -1314,6 +1402,48 @@ export function checkCourse(input: CourseInput): CourseReport {
   const nodesUpTo = (idx: number) => {
     while (nextNode < nodes.length && nodes[nextNode].at <= idx) checkNode(nodes[nextNode++])
   }
+  /**
+   * Gegenüberstellung `g` in Lektion `L` (an Stelle `idx`): Jeder ihrer Sätze ist ein Lern- oder Übungssatz oder eine
+   * Abwandlung, eingeführt in einer Lektion davor oder in dieser bis zum Teil der Karte (sie kommt, wenn beide Seiten
+   * bekannt sind). Zur Wahl stehen verschiedene Sätze mit verschiedener Übersetzung; beim Umformen ist der Zielsatz ein
+   * Satz zum Bauen und ein anderer als der Ausgangssatz.
+   */
+  const checkContrastPath = (entry: { g: GrammarPoint; file: string }, g: string, L: Lesson, idx: number) => {
+    const where = `${entry.file} ${g}`
+    const parts = partsOf(L)
+    const at = Math.max(0, parts.findIndex((p) => p.grammar.includes(g)))
+    const here = new Set(parts.slice(0, at + 1).flatMap((p) => [...introducedSentencesOf(p), ...p.variants]))
+    for (const [label, id] of contrastSentences(entry.g.contrast)) {
+      if (!sentences.has(id)) {
+        c.one(where, `${label}: Satz „${id}“ gibt es nicht`)
+        continue
+      }
+      const before = sentenceIntro.get(id) ?? variantIntro.get(id)
+      if (!here.has(id) && (before === undefined || before >= idx))
+        c.one(where, `${label}: Satz „${id}“ ist bis zum Teil der Karte (${L.id}${L.parts ? ` Teil ${at + 1}` : ''}) nicht eingeführt`)
+    }
+    // Fehler in der Form meldet checkGrammarForm; dann nichts weiter
+    if (checkContrastForm(entry.g.contrast).length) return
+    const s = (id: unknown) => (typeof id === 'string' ? sentences.get(id)?.s : undefined)
+    const contrast = entry.g.contrast!
+    const sides = contrast.sides.map((x) => s(x.sentence)?.zh)
+    if (new Set(sides).size < sides.length) c.one(where, 'contrast.sides: zwei Seiten zeigen denselben Satz')
+    contrast.choose.forEach((q, i) => {
+      const all = [q.answer, ...(Array.isArray(q.wrong) ? q.wrong : [])].map(s)
+      if (all.some((x) => !x)) return
+      if (new Set(all.map((x) => x!.zh)).size < all.length) c.one(where, `contrast.choose[${i}]: zwei Sätze zur Wahl sind gleich`)
+      if (new Set(all.map((x) => x!.de)).size < all.length)
+        c.one(where, `contrast.choose[${i}]: zwei Sätze zur Wahl haben dieselbe Übersetzung, dann passen beide zur Lage`)
+    })
+    ;(contrast.reshape ?? []).forEach((r, i) => {
+      const from = s(r.from)
+      const to = s(r.to)
+      if (!from || !to) return
+      if (from.zh === to.zh) c.one(where, `contrast.reshape[${i}]: Ausgangs- und Zielsatz sind gleich`)
+      if (Array.isArray(to.words) && to.words.length < BUILD_WORDS_MIN)
+        c.one(where, `contrast.reshape[${i}]: Zielsatz „${r.to}“ hat weniger als ${BUILD_WORDS_MIN} Wörter, es gäbe nichts zu bauen`)
+    })
+  }
   path.forEach(({ lesson: L, level, file, unit }, idx) => {
     nodesUpTo(idx)
     if (!unitWriting.has(unit)) unitWriting.set(unit, { level, written: new Set(), before: new Set(writtenChars) })
@@ -1435,6 +1565,7 @@ export function checkCourse(input: CourseInput): CourseReport {
         else if (sentences.get(ex)!.s.of !== undefined) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ ist eine Abwandlung: Beispiele sind Lernsätze`)
         else if (at === undefined || at > idx) c.one(`${entry.file} ${g}`, `Beispielsatz „${ex}“ ist in ${L.id} noch nicht eingeführt`)
       }
+      if (contrastCard(entry.g)) checkContrastPath(entry, g, L, idx)
     }
     // Nach jeder Grammatikerklärung baut man Sätze mit genau dieser Regel, je Teil der Lektion (Ablauf in
     // src/lib/lesson/plan.ts)
@@ -1447,7 +1578,7 @@ export function checkCourse(input: CourseInput): CourseReport {
         const unit = L.parts ? 'dieses Teils' : 'dieser Lektion'
         for (const { grammar: g, sentences: own } of sentencesByGrammar(part, examplesOf).groups) {
           const entry = grammar.get(g)
-          if (entry && !readingCard(entry.g) && own.length < GRAMMAR_OWN_SENTENCES_MIN)
+          if (entry && !readingCard(entry.g) && !contrastCard(entry.g) && own.length < GRAMMAR_OWN_SENTENCES_MIN)
             c.one(
               where,
               `${L.parts ? `Teil ${i + 1}: ` : ''}Grammatikpunkt „${g}“ hat ${own.length} eigene Lernsätze, nötig sind ${GRAMMAR_OWN_SENTENCES_MIN}: Lernsätze ${unit} unter seinen examples eintragen (ein Satz zählt beim letzten Grammatikpunkt ${L.parts ? 'des Teils' : 'der Lektion'}, der ihn nennt)`,
@@ -1467,7 +1598,7 @@ export function checkCourse(input: CourseInput): CourseReport {
       }
       const isRule = (g: string) => {
         const entry = grammar.get(g)
-        return !entry || !readingCard(entry.g)
+        return !entry || (!readingCard(entry.g) && !contrastCard(entry.g))
       }
       c.add(where, checkParts(L, partsOf(L), wordsOf, examplesOf, isRule))
       c.add(where, checkLessonSize(L, partsOf(L).length, level))

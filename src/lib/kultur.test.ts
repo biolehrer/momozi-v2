@@ -10,7 +10,7 @@ describe('lessonCulture', () => {
     id,
     number: 1,
     title: id,
-    rules: rules.map(([rid, culture]) => ({ id: rid, src: { lesson, part: 0 }, culture })),
+    rules: rules.map(([rid, culture]) => ({ id: rid, src: { lesson, part: 0 }, culture, contrast: false })),
   })
   it('sammelt nur Kultur-Einschübe, nach Stufen in Pfad-Reihenfolge', () => {
     const out = lessonCulture([

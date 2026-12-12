@@ -8,6 +8,7 @@
   "scripts": {
     "dev": "vite",
     "dev:teststufe": "vite --mode teststufe",
+    "dev:teststufe3": "vite --mode teststufe3",
     "build": "vite build",
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.json && tsc -p scripts/tsconfig.json && tsc -p sync-worker/tsconfig.json",

@@ -4,6 +4,8 @@
 // Frage sowie Schreiben neu, nur mit Wörtern und Zeichen aus HSK 1) und zwei Bausteinen (bausteine.json). Sie kommt nie in die App; nur der
 // Entwicklungsserver lädt sie auf Wunsch (`npm run dev -- --mode teststufe`, src/lib/course.svelte.ts).
 // Dieser Test schickt sie zusammen mit dem echten HSK 1 durch dieselben Regeln wie die Inhaltsprüfung.
+// Dazu die Probe-Einheit HSK 3 (scripts/teststufe/hsk3/, `npm run dev:teststufe3`): 把, 被 und die Gegenüberstellung
+// „把 oder 被?“ mit „Welcher Satz passt?“ und „Umformen“, nach dem echten HSK 1 und HSK 2.
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
@@ -59,6 +61,45 @@ describe('Teststufe HSK 2', () => {
     expect(report.problems).toEqual([])
     expect(report.summary).toContain('2 Bausteine')
   })
+
+  // HSK 3 mit echtem HSK 1 und 2; `change` verändert die Karte „把 oder 被?“ (p3-g03) vorher
+  let readings: ReturnType<typeof buildReadings> | undefined
+  const probe3 = (change?: (card: Record<string, any>) => void) => {
+    const hsk3 = levelFiles(3, 'scripts/teststufe/hsk3')
+    if (change) {
+      const data = structuredClone(hsk3.grammar!.data) as { grammar: Record<string, any>[] }
+      change(data.grammar.find((g) => g.id === 'p3-g03')!)
+      hsk3.grammar = { ...hsk3.grammar!, data }
+    }
+    return checkCourse({
+      levels: [levelFiles(1, 'content/hsk1'), levelFiles(2, 'content/hsk2'), hsk3],
+      extra: { file: 'content/extra-words.json', data: extra },
+      extraExceptions: { file: 'scripts/content/extra-exceptions.json', data: read('scripts/content/extra-exceptions.json') },
+      hsk,
+      readings: (readings ??= buildReadings(read<DictEntry[]>('public/data/dict.json'))),
+      exceptions: new Set(Object.keys(read<Record<string, string>>('scripts/content/reading-exceptions.json')).filter((k) => !k.startsWith('_'))),
+      today: TODAY,
+      zerlegung: new Zerlegung(read<{ chars: Record<string, string> }>('scripts/content/data/zerlegung.json').chars),
+    }).problems
+  }
+
+  it('Probe HSK 3 besteht mit HSK 1 und 2 die Regeln des Lernpfads, auch die der Gegenüberstellung', () => {
+    expect(probe3()).toEqual([])
+  })
+
+  it('die Inhaltsprüfung findet Fehler in einer Gegenüberstellung', () => {
+    const has = (change: (card: Record<string, any>) => void, text: string) =>
+      expect(probe3(change).some((p) => p.includes(text)), text).toBe(true)
+    has((g) => (g.title = '把 oder 被?'), 'Gegenüberstellung')
+    has((g) => (g.contrast.sides = g.contrast.sides.slice(0, 1)), 'contrast.sides: 2 bis 4 Seiten')
+    has((g) => (g.contrast.sides[1].sentence = g.contrast.sides[0].sentence), 'zwei Seiten zeigen denselben Satz')
+    has((g) => (g.contrast.choose[0].situation = 'Dein 弟弟 hat dein Handy.'), 'nur Deutsch')
+    has((g) => (g.contrast.choose[0].wrong = []), 'neben dem passenden')
+    has((g) => (g.contrast.choose[0].wrong = ['p3-l03-s02']), 'ein Satz steht doppelt zur Wahl')
+    has((g) => (g.contrast.choose[0].wrong = ['p2-zukunft']), '„p2-zukunft“')
+    has((g) => (g.contrast.reshape[0].to = 'p3-l03-s01'), 'Ausgangs- und Zielsatz sind derselbe')
+    has((g) => (g.examples = ['p3-l03-s01']), 'examples')
+  }, 60_000)
 
   // Die Rundenplanung (plan-rules.ts) braucht mit ganz HSK 1 über eine Minute; sie lief beim Bau der Teststufe ohne
   // Befund und gehört nicht in jeden Testlauf

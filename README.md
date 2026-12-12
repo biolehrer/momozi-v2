@@ -24,6 +24,7 @@ Svelte 5, TypeScript und Vite; Offline-PWA mit Workbox. Jeder Push auf `main` wi
 npm install
 npm run dev            # Entwicklungsserver
 npm run dev:teststufe  # dazu eine kleine Teststufe HSK 2 (scripts/teststufe/), nur hier, nie im Build
+npm run dev:teststufe3 # Probe-Einheit HSK 3 mit Gegenüberstellung 把/被 nach dem echten HSK 2, ebenso
 npm run verify         # alle Prüfungen und Build, wie im CI
 npm run check          # Typprüfung
 npm test               # Tests (Vitest)
