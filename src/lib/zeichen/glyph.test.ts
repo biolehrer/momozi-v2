@@ -8,6 +8,10 @@ describe('Ausschnitt eines gezeichneten Bausteins', () => {
     // schmal und hoch: Seite = Höhe, waagerecht mittig
     expect(cropBox(['M 100 100 L 150 500'], 0)).toBe('-75 400 400 400')
   })
+  it('eng um die Striche, wenn nicht quadratisch', () => {
+    expect(cropBox(['M 100 100 L 150 500'], 0, false)).toBe('100 400 50 400')
+    expect(cropBox(['M 100 100 L 150 500'], 0.1, false)).toBe('60 360 130 480')
+  })
   it('ohne Striche die ganze Fläche', () => {
     expect(cropBox([])).toBe(FULL_BOX)
   })

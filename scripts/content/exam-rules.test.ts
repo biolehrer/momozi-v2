@@ -302,6 +302,15 @@ describe('Abschlusstest HSK 2: Prüfregeln', () => {
     expect(changed2((d) => Object.assign(d.writePart[0].items[0], { place: 'mitte' })).some((p) => p.includes('place ist'))).toBe(true)
   })
 
+  it('Zeichen ergänzen: nur Bausteine des Kurses, in ihrer Form im Zeichen', () => {
+    const d = valid2()
+    const parts = new Set(['女', '口', '木', '日', '十', '月'])
+    expect(checkExamFile(d, 2, { ...ctx, bausteine: parts }).problems.some((p) => p.includes('kommt im Kurs'))).toBe(false)
+    d.writePart[0].options[5] = '足'
+    const problems = checkExamFile(d, 2, { ...ctx, bausteine: new Set([...parts, '⻊']) }).problems
+    expect(problems).toContain('writePart h2-pt-sa1: Baustein „足“ kommt im Kurs bis HSK 2 nicht vor (content/hskN/bausteine.json, Form wie im Zeichen)')
+  })
+
   it('Zeichen schreiben: Lücke auf einem Zeichen, das man bis zum Test geschrieben hat', () => {
     expect(changed2((d) => (d.writeChar[0].items[0].gap = 1)).some((p) => p.includes('gap muss'))).toBe(true)
     expect(changed2((d) => (d.writeChar[0].items[0].char = 1)).some((p) => p.includes('char muss'))).toBe(true)
