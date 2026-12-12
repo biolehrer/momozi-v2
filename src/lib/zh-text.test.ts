@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { wordKey, type Word } from './types'
-import { readingOf, zhReader, zhTextParts, type TextPart } from './zh-text'
+import { readingOf, wordKeyOf, zhReader, zhTextParts, type TextPart } from './zh-text'
 
 const W = (s: string, n: string): Word => ({ s, n, m: '' })
 // Stufe je Wort; Zusatzwörter haben keine
@@ -180,5 +180,25 @@ describe('chinesische Stellen in deutschen Texten', () => {
     expect(readingOf('nǚ’ér', [...'女儿'])).toEqual(['nv3', 'er2'])
     expect(readingOf('Deutsch', [...'德国'])).toBeNull()
     expect(readingOf('ni hao', [...'你好'])).toBeNull()
+  })
+})
+
+describe('wordKeyOf', () => {
+  /** Schlüssel der Wörter der ersten chinesischen Stelle */
+  const keys = (text: string) => {
+    const zh = zhTextParts(text, reader).find((p) => p.kind === 'zh')
+    if (!zh || zh.kind !== 'zh' || !zh.words) throw new Error('keine chinesische Stelle mit Pinyin')
+    return zh.words.map((w) => wordKeyOf(w, reader))
+  }
+
+  it('findet die Wörter der Liste, auch hinter Tonänderungen und mit Satzzeichen', () => {
+    expect(keys('So grüßt man: 你好！')).toEqual(['你好|ni3 hao3'])
+    expect(keys('Antwort: 不客气。')).toEqual(['不客气|bu2 ke4 qi5'])
+    expect(keys('Satz: 我不是老师。')).toEqual(['我|wo3', '不|bu4', '是|shi4', '老师|lao3 shi1'])
+  })
+
+  it('wählt bei mehreren Lesungen die passende', () => {
+    expect(keys('Hier: 行 (háng)')).toEqual(['行|hang2'])
+    expect(keys('Hier: 行 (xíng)')).toEqual(['行|xing2'])
   })
 })

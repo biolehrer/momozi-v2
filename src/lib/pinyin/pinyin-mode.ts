@@ -4,8 +4,14 @@
 // deshalb, nach einem Fehler kommt es zurück (in der laufenden Runde sofort), und bis die ersten Lektionen geschafft
 // sind (AUTO_AFTER_LESSONS), steht es überall. Vorstellungen neuer Wörter und die Lösung nach einer Antwort zeigen es
 // immer, Grammatikkarten in jeder Stufe außer „Aus“ (docs/lerninhalte.md, Abschnitt „Wie eine Lektion abläuft“).
+//
+// Ab HSK 3 greift „Automatisch“ strenger (strictShow), denn die Prüfung zeigt ab dort kein Pinyin mehr: über Wörtern aus
+// HSK 1 und 2 keins, über neueren nur, bis man das Wort in einer späteren Runde einmal richtig hatte; Wörter mit einer
+// neuen Lesung bekannter Zeichen (lib/pinyin/new-reading.ts) behalten es, bis sie sicher sind. Das gilt in Lektionen,
+// Trainings, Texten und Grammatikkarten ab HSK 3 und in der freien Wiederholung, sobald man HSK 3 begonnen hat; HSK 1
+// und 2 bleiben, wie sie sind, auch für Lernende in HSK 3. „Immer“ und „Aus“ ändern sich nicht.
 // Reine Rechenlogik ohne Svelte-Zustand; angewendet in lib/pinyin/pinyin-mode.svelte.ts.
-import { isSecure, wordItem, type MemoryItem } from '../memory.ts'
+import { isSecure, runOf, wordItem, type MemoryItem } from '../memory.ts'
 
 export type PinyinMode = 'immer' | 'automatisch' | 'aus'
 
@@ -32,11 +38,50 @@ export interface PinyinState {
   item: (id: string) => MemoryItem | undefined
   /** Wörter, die in der laufenden Runde beim ersten Versuch falsch waren: Ihr Pinyin ist gleich wieder da */
   missed?: ReadonlySet<string>
+  /** für Inhalte ab STRICT_LEVEL: die strengere Regel (strictShow) */
+  strict?: StrictContext
+}
+
+/** ab dieser HSK-Stufe greift „Automatisch“ strenger */
+export const STRICT_LEVEL = 3
+
+export interface StrictContext {
+  /** Grundwort einer Form (看看 → 看, 帮个忙 → 帮忙), sonst der Schlüssel selbst */
+  base: (key: string) => string
+  /** HSK-Stufe je Wort; Zusatzwörter und Namen haben keine */
+  wordLevel: (key: string) => number | undefined
+  /** Personen- und Ortsnamen (werden nie als Wort abgefragt) */
+  names: ReadonlySet<string>
+  /** Name schon vorgestellt: Die Lektion, die ihn einführt, ist geschafft */
+  introduced: (key: string) => boolean
+  /** Wort mit neuer Lesung eines bekannten Zeichens (银行 háng, 音乐 yuè) */
+  newReading: (key: string) => boolean
+}
+
+/**
+ * Einmal richtig wiederholt: nach der Runde, in der das Wort neu war, in einer weiteren richtig, zuletzt ohne Fehler.
+ * Übersprungene Wörter (Einstufung, seen 0) zählen erst nach einer richtigen Runde.
+ */
+export function reviewedOnce(item: MemoryItem | undefined): boolean {
+  return !!item && item.seen >= 2 && runOf(item) >= 1
+}
+
+/** Pinyin über einem Wort nach der strengeren Regel ab HSK 3 (ohne Fehler in der laufenden Runde) */
+export function strictShow(form: string, ctx: StrictContext, item: (id: string) => MemoryItem | undefined): boolean {
+  const key = ctx.base(form)
+  // Namen: die bekannten (die vier Figuren, alle aus HSK 1) ohne, neue wie 青岛, bis ihre Lektion geschafft ist
+  if (ctx.names.has(key)) return !ctx.introduced(key)
+  const level = ctx.wordLevel(key)
+  if (level !== undefined && level < STRICT_LEVEL) return false
+  const it = item(wordItem(key))
+  return ctx.newReading(key) ? !isSecure(it) : !reviewedOnce(it)
 }
 
 /** Pinyin über den Wörtern nach Stufe und Lernstand */
 export function pinyinShow(s: PinyinState): PinyinShow {
   if (s.mode !== 'automatisch') return s.mode === 'immer'
+  const strict = s.strict
+  if (strict) return (key) => !!s.missed?.has(key) || strictShow(key, strict, s.item)
   if (s.lessonsDone < AUTO_AFTER_LESSONS) return true
   return (key) => !!s.missed?.has(key) || !isSecure(s.item(wordItem(key)))
 }
@@ -74,8 +119,9 @@ export function autoStatus(lessonsDone: number, secureWords: number): string {
   return secureWords === 1 ? 'Gerade steht 1 Wort ohne Pinyin.' : `Gerade stehen ${secureWords} Wörter ohne Pinyin.`
 }
 
-/** Dasselbe knapp, für das Zahnrad-Fenster in Lektion und Leseansicht */
-export function autoStatusShort(lessonsDone: number, secureWords: number): string {
+/** Dasselbe knapp, für das Zahnrad-Fenster in Lektion und Leseansicht; `strict`: Inhalt ab HSK 3 */
+export function autoStatusShort(lessonsDone: number, secureWords: number, strict = false): string {
+  if (strict) return 'Ab HSK 3 strenger: Pinyin nur über neuen Wörtern'
   if (lessonsDone < AUTO_AFTER_LESSONS) return `Überall Pinyin, bis ${AUTO_AFTER_LESSONS} Lektionen geschafft sind`
   if (!secureWords) return 'Noch kein Wort sicher'
   return secureWords === 1 ? '1 Wort ohne Pinyin' : `${secureWords} Wörter ohne Pinyin`

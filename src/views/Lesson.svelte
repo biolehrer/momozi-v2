@@ -70,8 +70,8 @@
   import { addWriting, WRITE_PER_PART, WRITE_PER_ROUND, writeable, writeNeed, writeSchedules, type WriteCardState } from '../lib/lesson/writing'
   import { lessonHints, type MomoHintId } from '../lib/momo/hints'
   import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
-  import { missedWords, showsPinyin, writePromptPinyin } from '../lib/pinyin/pinyin-mode'
-  import { currentPinyin } from '../lib/pinyin/pinyin-mode.svelte'
+  import { missedWords, showsPinyin, writePromptPinyin, type PinyinShow } from '../lib/pinyin/pinyin-mode'
+  import { currentPinyin, isStrict, reviewLevel } from '../lib/pinyin/pinyin-mode.svelte'
   import { placementResult, skippedAnswers, skippedUnits, skippedWords, unitStart, type PlacementResult } from '../lib/path/placement'
   import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishMastery, finishNode, finishPlacement, finishReview, jumpTo, partsDoneOf, progress } from '../lib/progress.svelte'
@@ -543,10 +543,17 @@
   }
 
   /**
-   * Pinyin in den Übungen nach der Pinyin-Stufe (lib/pinyin/pinyin-mode.ts); ein Wort, das in dieser Runde falsch war, zeigt es
-   * gleich wieder. Grammatikkarten erklären Neues und zeigen es außer bei „Aus“ überall.
+   * HSK-Stufe des Inhalts für die Pinyin-Stufe: Ab HSK 3 greift „Automatisch“ strenger. Die freie Wiederholung mischt
+   * alles und folgt der Stufe, die man begonnen hat.
    */
-  const pinyin = $derived(isMastery ? false : currentPinyin(missedWords(session?.first ?? {})))
+  const contentLevel =
+    lesson?.level ?? training?.level ?? unitLessons[0]?.level ?? goal?.level ?? ruleSrc?.lesson.level ?? (isReview ? reviewLevel() : undefined)
+  /**
+   * Pinyin in den Übungen nach der Pinyin-Stufe (lib/pinyin/pinyin-mode.ts); ein Wort, das in dieser Runde falsch war, zeigt es
+   * gleich wieder. Grammatikkarten erklären Neues und zeigen es bis HSK 2 außer bei „Aus“ überall; ab HSK 3 folgen sie
+   * unter „Automatisch“ derselben Regel wie die Übungen.
+   */
+  const pinyin = $derived(isMastery ? false : currentPinyin(missedWords(session?.first ?? {}), contentLevel))
   /**
    * Hier gibt es nichts zu üben: Lektion, Einheit, Regel oder Rolle gibt es nicht (mehr), oder die Runde ist leer. Dann
    * ohne Fortschrittsbalken (eine leere Runde zählt als ganz geschafft) und ohne Zahnrad.
@@ -554,7 +561,7 @@
   const unavailable = $derived(
     missing || (isMastery && !masteryUnit) || (isPlacement && !goal) || (isGrammar && !ruleSrc) || (!!session && !shown && !finished && !placed && !masteryEnd),
   )
-  const explainPinyin = $derived(app.settings.pinyin !== 'aus')
+  const explainPinyin = $derived<PinyinShow>(app.settings.pinyin === 'automatisch' && isStrict(contentLevel) ? pinyin : app.settings.pinyin !== 'aus')
   const title = missing
     ? 'Lektion nicht gefunden'
     : lesson
@@ -587,6 +594,7 @@
         culture: (id) => insertKind(data.grammar.get(id)?.title ?? '').label === 'Kultur',
         lenaWord: momoWord('lena'),
         pinyinMissing: (keys) => app.settings.pinyin === 'automatisch' && keys.some((k) => !showsPinyin(pinyin, k)),
+        strict: isStrict(contentLevel),
         sentenceWords: (id) => data.sentences.get(id)?.words,
       },
       momoInRound,
@@ -688,6 +696,7 @@
         hearingPaused={hearing.paused}
         onhearing={isMastery ? undefined : setHearingPaused}
         fixedPinyin={isMastery ? false : undefined}
+        level={contentLevel}
       />
     {/if}
   </div>
@@ -781,7 +790,7 @@
           {:else if ex.kind === 'pairs'}
             <Pairs {ex} {pinyin} onresult={(c, wrongItems) => result(c, { wrongItems })} />
           {:else if ex.kind === 'usage'}
-            <UsageCompare group={ex.group} wordKey={ex.key} level={lesson?.level} pinyin={explainPinyin} onnext={seen} />
+            <UsageCompare group={ex.group} wordKey={ex.key} level={lesson?.level} pinyin={showsPinyin(explainPinyin, ex.key)} onnext={seen} />
           {:else if ex.kind === 'grammar'}
             <GrammarCard id={ex.id} example={ex.example} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'build'}

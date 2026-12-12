@@ -110,6 +110,17 @@
       ]
     },
     {
+      "id": "pinyinstreng",
+      "where": "Lektion ab HSK 3, Pinyin-Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Ab HSK 3 weniger Pinyin",
+          "text": "Die Prüfung zeigt ab HSK 3 kein Pinyin mehr. Darum fehlt es hier über allen Wörtern aus HSK 1 und 2. Über neuen Wörtern steht es, bis du sie in einer späteren Runde einmal richtig hattest. Tippst du ein Wort an, siehst du es kurz, und nach einem Fehler ist es gleich wieder da. Im Zahnrad oben kannst du die Stufe ändern."
+        }
+      ]
+    },
+    {
       "id": "sprechen",
       "where": "Erste Sprechübung in einer Lektion.",
       "pose": "erklaert",

@@ -18,6 +18,8 @@
 //   lesen         erste Geschichte, sobald der Text kommt; der Zähler der Worthilfen bleibt scharf
 //   pruefung      Startseite des ersten Abschlusstests (zwei Seiten)
 //   pinyin        Stufe „Automatisch“: erste Übung, in der über einem Wort das Pinyin fehlt
+//   pinyinstreng  dasselbe in HSK 3, wo „Automatisch“ strenger greift (lib/pinyin/pinyin-mode.ts): erste Übung einer
+//                 Lektion ab HSK 3 mit fehlendem Pinyin; kommt statt `pinyin`, wer HSK 1 und 2 übersprungen hat
 //   sprechen      erste Sprechübung
 //   tippen        erstes „Zeichen tippen“ (zwei Seiten, gegen Ende von Einheit 1): wie man tippt, und warum die App eine
 //                 eigene Tastatur hat (fair: Sie bestimmt, was in der Leiste steht)
@@ -73,6 +75,7 @@ export const MOMO_HINTS = [
   'lesen',
   'pruefung',
   'pinyin',
+  'pinyinstreng',
   'sprechen',
   'tippen',
   'tippensatz',
@@ -178,6 +181,8 @@ export interface ExerciseContext {
   lenaWord?: string
   /** fehlt über einem dieser Wörter das Pinyin (nur Stufe „Automatisch“)? */
   pinyinMissing: (keys: readonly string[]) => boolean
+  /** Inhalt ab HSK 3: „Automatisch“ greift strenger */
+  strict?: boolean
   /** Wörter eines Lernsatzes */
   sentenceWords: (id: string) => readonly string[] | undefined
 }
@@ -195,7 +200,7 @@ export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId
   if (ex.kind === 'type') out.push('tippen')
   if (ex.kind === 'type-sentence') out.push('tippensatz')
   if (ex.kind === 'complete') out.push('ergaenzen')
-  if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push('pinyin')
+  if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push(ctx.strict ? 'pinyinstreng' : 'pinyin')
   return out
 }
 
