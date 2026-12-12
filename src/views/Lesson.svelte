@@ -59,6 +59,14 @@
   import { addSpeaking, speakable } from '../lib/lesson/speak'
   import { typedPinyin } from '../lib/lesson/ime'
   import { addTyping, sentenceTypeable, TYPE_FORMS, typeable, typingStage } from '../lib/lesson/typing'
+  import CompleteChar from '../components/lesson/CompleteChar.svelte'
+  import BausteinGlyph from '../components/zeichen/BausteinGlyph.svelte'
+  import { sameMeaning, shortMeaning } from '../lib/lesson/distractors'
+  import { addCompleting, completeTask, COMPLETE_PER_PART, COMPLETE_PER_ROUND } from '../lib/zeichen/complete'
+  import { seenIn } from '../lib/zeichen/baustein-quiz'
+  import { recordBausteinAnswers } from '../lib/zeichen/baustein-weak.svelte'
+  import { reachedBausteine } from '../lib/zeichen/reached.svelte'
+  import type { BausteinCard } from '../lib/zeichen/bausteine'
   import { addWriting, WRITE_PER_PART, WRITE_PER_ROUND, writeable, writeNeed, writeSchedules, type WriteCardState } from '../lib/lesson/writing'
   import { lessonHints, type MomoHintId } from '../lib/momo/hints'
   import { momoWord, queueMomo } from '../lib/momo/momo.svelte'
@@ -67,7 +75,7 @@
   import { placementResult, skippedAnswers, skippedUnits, unitStart, type PlacementResult } from '../lib/path/placement'
   import { levelSummaries, nextLesson, partsDone, stepStates, unitJustDone, type UnitDone } from '../lib/progress'
   import { doneLessons, finishLesson, finishMastery, finishNode, finishPlacement, finishReview, jumpTo, partsDoneOf, progress } from '../lib/progress.svelte'
-  import { makeRng, seedFrom } from '../lib/rng'
+  import { makeRng, seedFrom, type Rng } from '../lib/rng'
   import { pauseSpeaking, speakingNow } from '../lib/speak.svelte'
   import { back, go, route } from '../lib/router.svelte'
   import { app } from '../lib/state.svelte'
@@ -262,13 +270,20 @@
           (k) => writeNeed(writeCards.get(k), Date.now()),
         )
       : withTyping
+    // Zeichen ergänzen: ab HSK 2, mit den Bausteinen, bis zu denen man gekommen ist; nicht im Einstufungstest, nicht beim
+    // Üben einer Grammatikregel und nicht in der Meisterprüfung (die fragt nur, was die Rolle selbst lehrt)
+    const completeAt = at >= 0 ? data.path[Math.min(at, data.path.length - 1)] : undefined
+    const withCompleting =
+      completeAt && completeAt.level > 1 && !isPlacement && !isGrammar && !isMastery
+        ? addCompleting(withWriting, completeTaskFor(reachedBausteine(), makeRng(seed + 4)), makeRng(seed + 5), lesson ? COMPLETE_PER_PART : COMPLETE_PER_ROUND)
+        : withWriting
     // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest und nicht
     // beim gezielten Üben einer Grammatikregel; Wörter, die zuletzt beim Nachsprechen schwerfielen, zuerst
     const speakNeed = (k: string) => progress.items.get(wordItem(k))?.weak?.[SPEAK_FORM] ?? 0
     const plan =
       speakingNow() && !isPlacement && !isGrammar && !isMastery
-        ? addSpeaking(withWriting, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1), undefined, speakNeed)
-        : withWriting
+        ? addSpeaking(withCompleting, (k) => speakable(k) && hasWordAudio(k), makeRng(seed + 1), undefined, speakNeed)
+        : withCompleting
     // Einstufungstest und Meisterprüfung: Fehler kommen nicht noch einmal, gewertet wird nur der erste Versuch
     session = isPlacement || isMastery ? startSession(plan, 0) : startSession(plan)
     show(currentEntry(session))
@@ -391,6 +406,8 @@
     const ex = current
     // zur Rückmeldung darf die Lösung wieder klingen
     setListenLimit(null)
+    // Zeichen ergänzen: der erste Versuch zählt für die Schwächen bei „Bausteine üben“ (schwache Bausteine kommen dort öfter)
+    if (ex.kind === 'complete' && shown.tries === 0) void recordBausteinAnswers([{ part: ex.part, correct }]).catch(() => {})
     session = answer(session, correct, detail.wrongItems ?? [], undefined, ex)
     // Lernsätze werden nicht vorgestellt: wörtliche Übersetzung und Hinweis stehen beim ersten Mal in der Rückmeldung
     const s = 'id' in ex && ex.kind !== 'grammar' ? data.sentences.get(ex.id) : undefined
@@ -581,6 +598,37 @@
   })
 
   const asWord = (ex: Exercise) => (ex.kind === 'word-choice' || ex.kind === 'type' ? data.words.get(ex.key) : undefined)
+  /** Wörter der HSK-Listen nach ihren Zeichen (niedrigste Stufe zuerst), für „Zeichen ergänzen“ */
+  let bySimplified: Map<string, string> | undefined
+  function wordWith(s: string): string | undefined {
+    if (!bySimplified) {
+      bySimplified = new Map()
+      for (const k of data.wordLevel.keys()) {
+        const x = data.words.get(k)
+        if (x && !bySimplified.has(x.s)) bySimplified.set(x.s, k)
+      }
+    }
+    return bySimplified.get(s)
+  }
+
+  /**
+   * Aufgaben „Zeichen ergänzen“ zu einem Wort (lib/zeichen/complete.ts): mit den erreichten Bausteinen; ein falscher
+   * Baustein darf kein Wort gleicher Bedeutung ergeben (他们 → 她们)
+   */
+  function completeTaskFor(reached: readonly BausteinCard[], rng: Rng) {
+    const cards = reached.map((c) => ({ part: c.part, de: c.de, seen: seenIn(c) }))
+    return (key: string) => {
+      const w = data.words.get(key)
+      if (!w || data.names?.has(key)) return undefined
+      const clash = (at: number, ch: string) => {
+        const other = wordWith([...w.s].map((c, i) => (i === at ? ch : c)).join(''))
+        const o = other ? data.words.get(other) : undefined
+        return !!o && sameMeaning(o, w)
+      }
+      return completeTask(key, w.s, data.complete, cards, rng, wordWith, clash)
+    }
+  }
+
   /** Zeichen tippen, Rückmeldung: das getippte Wort aus den HSK-Listen (niedrigste Stufe zuerst), sonst nichts */
   function typedWord(text: string): Word | undefined {
     for (const k of data.wordLevel.keys()) {
@@ -748,6 +796,8 @@
             <TypeWord {ex} onresult={(c, d) => result(c, { typed: d.typed, note: d.alt ? 'tippen' : undefined })} />
           {:else if ex.kind === 'type-sentence'}
             <TypeWord {ex} onresult={(c, d) => result(c, { typed: d.typed, note: d.note, marks: d.marks })} />
+          {:else if ex.kind === 'complete'}
+            <CompleteChar {ex} onresult={(c, chosen) => result(c, { typed: chosen })} />
           {:else if ex.kind === 'write'}
             {@const w = data.words.get(ex.key)}
             {#if w}
@@ -817,6 +867,30 @@
               {/if}
             </div>
           {/if}
+        {/if}
+      {:else if ex.kind === 'complete'}
+        <!-- Zeichen ergänzen: der gesuchte Baustein mit Bedeutung; bei einem Fehler, was der gewählte ergeben hätte -->
+        {@const cw = data.words.get(ex.key)}
+        {@const want = ex.options.find((o) => o.part === ex.part)}
+        {@const got = ex.options.find((o) => o.part === feedback?.typed)}
+        {@const formed = got?.forms ? data.words.get(got.forms) : undefined}
+        {#if !feedback.correct && got && formed}
+          <p class="fb-why">
+            <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
+            <span>Mit <span class="fb-part"><BausteinGlyph part={got.part} /></span> wäre es
+              <span class="fb-zh" lang="zh-Hans">{formed.s}</span> <Pinyin s={formed.s} n={formed.n} />, „{shortMeaning(formed.m)}“.</span>
+          </p>
+        {/if}
+        <div class="fb-word fb-complete">
+          <span class="fb-part big"><BausteinGlyph part={ex.part} /></span>
+          <span>{feedback.correct ? '' : 'Gesucht war '}„{want?.de}“</span>
+          {#if cw}
+            <span class="fb-in">in <span class="fb-zh" lang="zh-Hans">{cw.s}</span> <Pinyin s={cw.s} n={cw.n} /></span>
+          {/if}
+        </div>
+        {#if ex.noMeaning}
+          <!-- wie bei „Bausteine üben“: keine falsche Eselsbrücke (田 in 思 ist nur die Form) -->
+          <p class="fb-text small">Hier nur die Form, ohne diese Bedeutung.</p>
         {/if}
       {:else if w}
         <div class="fb-word">
@@ -1038,6 +1112,23 @@
   }
   .fb-text {
     margin: 0;
+  }
+  /* Zeichen ergänzen: Baustein gezeichnet, in der Höhe der Schrift */
+  .fb-part {
+    display: inline-flex;
+    font-size: 1.3em;
+    vertical-align: -0.15em;
+  }
+  .fb-part.big {
+    font-size: 2rem;
+  }
+  .fb-complete {
+    align-items: center;
+    font-weight: 600;
+  }
+  .fb-in {
+    color: var(--muted);
+    font-weight: 500;
   }
   .fb-sentence :global(.sentence) {
     justify-content: flex-start;

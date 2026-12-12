@@ -2,6 +2,8 @@
 //   - meaning: Baustein gezeichnet, seine Bedeutung wählen
 //   - char:    Baustein gezeichnet, das Zeichen wählen, in dem er steckt
 //   - part:    Zeichen gegeben, den Baustein wählen, der darin steckt
+//   - complete: Zeichen ohne den Baustein, den fehlenden wählen (Zeichen ergänzen, lib/zeichen/complete.ts); falsche
+//              Antworten nur Bausteine, die an derselben Stelle eines Zeichens stehen können
 // Nur mit erreichten Bausteinen (lib/zeichen/state.svelte.ts reachedBausteine) und ihren Zeichen. Falsche Antworten sind
 // nie mehrdeutig: Ein Baustein ist keine falsche Antwort bei einem Zeichen, in dem er (oder etwas, das man dafür halten
 // kann) steckt, also weder unter seinen Zeichen noch unter alsoIn (content/bausteine.json); Bedeutungen aus einer Gruppe
@@ -10,6 +12,7 @@
 // Reine Rechenlogik ohne Svelte-Zustand; Zufall mit Startwert (lib/rng.ts).
 import { shuffle, type Rng } from '../rng.ts'
 import type { BausteinCard } from './bausteine.ts'
+import { partsByPlace, type CompleteIndex } from './complete.ts'
 
 export type BausteinTask =
   /** Bedeutung zum Baustein: options sind Bausteine, gezeigt wird ihre Bedeutung */
@@ -18,9 +21,11 @@ export type BausteinTask =
   | { kind: 'char'; part: string; answer: string; options: string[] }
   /** Baustein zum Zeichen: options sind Bausteine */
   | { kind: 'part'; part: string; char: string; options: string[] }
+  /** fehlenden Baustein wählen: dem Zeichen fehlen die Striche `hide`; options sind Bausteine */
+  | { kind: 'complete'; part: string; char: string; hide: number[]; options: string[] }
 
 export type BausteinTaskKind = BausteinTask['kind']
-export const TASK_KINDS: readonly BausteinTaskKind[] = ['meaning', 'char', 'part']
+export const TASK_KINDS: readonly BausteinTaskKind[] = ['meaning', 'char', 'part', 'complete']
 
 /** Aufgaben je Runde (falsch beantwortete kommen am Ende noch einmal dazu) */
 export const ROUND_TASKS = 10
@@ -99,6 +104,26 @@ export function partTask(card: BausteinCard, cards: readonly BausteinCard[], rng
   return { kind: 'part', part: card.part, char: ch, options: shuffle([card.part, ...wrong], rng) }
 }
 
+/**
+ * Zeichen ergänzen: ein Zeichen des Bausteins mit Aufgabe (lieber `char`, wenn es eine hat), falsche Antworten
+ * andere erreichte Bausteine, die an derselben Stelle stehen können und nicht schon im Zeichen stecken
+ */
+export function completeTask(card: BausteinCard, cards: readonly BausteinCard[], rng: Rng, index: CompleteIndex, char?: string): BausteinTask | undefined {
+  // nur Zeichen, die mit dem Baustein schon vorkamen (wie bei den anderen Arten): keine fremden Zeichen
+  const own = new Set(askable(card))
+  const items = [...index.values()].flat().filter((it) => it.part === card.part && own.has(it.char))
+  if (!items.length) return undefined
+  const it = items.find((x) => x.char === char) ?? pick(items, rng)
+  const fits = partsByPlace(index).get(it.place) ?? new Set<string>()
+  const wrong = some(
+    cards.filter((c) => c.part !== card.part && fits.has(c.part) && !seenIn(c).has(it.char)).map((c) => c.part),
+    OPTIONS - 1,
+    rng,
+  )
+  if (wrong.length + 1 < MIN_OPTIONS) return undefined
+  return { kind: 'complete', part: card.part, char: it.char, hide: [...it.hide], options: shuffle([card.part, ...wrong], rng) }
+}
+
 const MAKERS = { meaning: meaningTask, char: charTask, part: partTask } as const
 
 /**
@@ -126,10 +151,17 @@ export function pickParts(parts: readonly string[], weak: BausteinWeak, n: numbe
  * solange es geht). Geht eine Art für einen Baustein nicht (zu wenige passende Antworten), nimmt sie die nächste.
  * Leer, wenn es weniger als MIN_CARDS Bausteine gibt.
  */
-export function bausteinRound(cards: readonly BausteinCard[], weak: BausteinWeak, rng: Rng, n = ROUND_TASKS): BausteinTask[] {
+export function bausteinRound(
+  cards: readonly BausteinCard[],
+  weak: BausteinWeak,
+  rng: Rng,
+  n = ROUND_TASKS,
+  complete: CompleteIndex = new Map(),
+): BausteinTask[] {
   if (cards.length < MIN_CARDS) return []
   const byPart = new Map(cards.map((c) => [c.part, c]))
-  const order = shuffle(TASK_KINDS, rng)
+  // Zeichen ergänzen nur, wenn es Aufgaben dazu gibt (sonst bliebe die Art stets leer und verschöbe nur die Reihenfolge)
+  const order = shuffle(complete.size ? TASK_KINDS : TASK_KINDS.filter((k) => k !== 'complete'), rng)
   const out: BausteinTask[] = []
   /** Zeichen, die in der Runde schon dran waren, damit sich Zeichen-Aufgaben verteilen */
   const usedChars = new Set<string>()
@@ -138,11 +170,19 @@ export function bausteinRound(cards: readonly BausteinCard[], weak: BausteinWeak
     const own = askable(card)
     const fresh = own.filter((c) => !usedChars.has(c))
     const char = own.length ? pick(fresh.length ? fresh : own, rng) : undefined
-    for (let k = 0; k < TASK_KINDS.length; k++) {
+    for (let k = 0; k < order.length; k++) {
       const kind = order[(i + k) % order.length]
-      const task = kind === 'meaning' ? MAKERS.meaning(card, cards, rng) : char ? MAKERS[kind](card, cards, rng, char) : undefined
+      const task =
+        kind === 'meaning'
+          ? MAKERS.meaning(card, cards, rng)
+          : kind === 'complete'
+            ? completeTask(card, cards, rng, complete, char)
+            : char
+              ? MAKERS[kind](card, cards, rng, char)
+              : undefined
       if (!task) continue
-      if (char && task.kind !== 'meaning') usedChars.add(char)
+      if (task.kind === 'complete') usedChars.add(task.char)
+      else if (char && task.kind !== 'meaning') usedChars.add(char)
       out.push(task)
       break
     }

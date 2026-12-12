@@ -11,6 +11,7 @@ import { wordKey, type DictEntry, type Word, type WordList, type WordListInfo } 
 import { DERIVED_STROKES } from '../src/lib/zeichen/derived-strokes.ts'
 import { checkAussprache } from './content/aussprache-rules.ts'
 import { checkBausteinInfo } from './content/baustein-rules.ts'
+import { checkComplete } from './content/ergaenzen-rules.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
@@ -182,6 +183,38 @@ if (files.includes(BAUSTEIN_INFO))
       today,
     })
     return { summary: `${r.count} Bausteine`, problems: r.problems }
+  })
+
+// Zeichen ergänzen: halbe Zeichen mit fehlendem Baustein (Typen: CompleteFile in src/lib/content.ts, Regeln:
+// scripts/content/ergaenzen-rules.ts)
+for (const f of files.filter((f) => /^content\/hsk\d+\/ergaenzen\.json$/.test(f)))
+  section(`Zeichen ergänzen ${f.split('/')[1].toUpperCase()}`, () => {
+    const level = Number(f.match(/hsk(\d+)/)![1])
+    const parts = new Map<string, number>()
+    for (const b of files.filter((x) => /^content\/hsk\d+\/bausteine\.json$/.test(x))) {
+      const n = Number(b.match(/hsk(\d+)/)![1])
+      for (const x of readJson<{ bausteine?: { part?: string }[] }>(b).bausteine ?? [])
+        if (typeof x.part === 'string' && !(parts.get(x.part)! <= n)) parts.set(x.part, n)
+    }
+    const noMeaning = new Map<string, Set<string>>()
+    if (files.includes(BAUSTEIN_INFO))
+      for (const b of readJson<{ bausteine?: { part?: string; noMeaning?: string[] }[] }>(BAUSTEIN_INFO).bausteine ?? [])
+        if (typeof b.part === 'string') noMeaning.set(b.part, new Set(b.noMeaning ?? []))
+    const chars = new Set<string>()
+    const singles = new Set<string>()
+    for (const { word, level: l } of hsk.values()) {
+      if (l <= level) for (const c of word.s) chars.add(c)
+      if ([...word.s].length === 1) singles.add(word.s)
+    }
+    const strokes = (c: string) => {
+      const file = path.join(STROKE_DIR, `${DERIVED_STROKES[c] ?? c}.json`)
+      if (!fs.existsSync(file)) return undefined
+      const d = JSON.parse(fs.readFileSync(file, 'utf8')) as { strokes: string[]; radStrokes?: number[] }
+      // abgeleitete Bausteine (⻊ aus 跑): nur die Striche des Radikals
+      return DERIVED_STROKES[c] ? (d.radStrokes?.length ?? 0) : d.strokes.length
+    }
+    const r = checkComplete(f, readJson(f), level, { chars, singles, parts, noMeaning, strokes, zerlegung: zerlegung(), today })
+    return { summary: `${r.count} Aufgaben`, problems: r.problems }
   })
 
 // Wortstellung beim Satzbau (Regeln: scripts/content/order-rules.ts): Wo Zeitangabe und Subjekt die Plätze tauschen
@@ -359,7 +392,7 @@ section('Abdeckung', () => ({
     /^public\/data\/sources\.json$/,
     /^public\/data\/words\/index\.json$/,
     /^public\/data\/words\/hsk\d+\.json$/,
-    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|word-usage|word-meanings|recap|bausteine)\.json$/,
+    /^content\/hsk\d+\/(lessons|sentences|grammar|grammar-practice|stories|conversations|podcasts|exam|word-parts|word-usage|word-meanings|recap|bausteine|ergaenzen)\.json$/,
     /^content\/extra-words\.json$/,
     /^content\/toene\.json$/,
     /^content\/pinyin\.json$/,

@@ -113,6 +113,11 @@ describe('hintsForExercise', () => {
     expect(hintsForExercise({ kind: 'type', key: '茶|cha2', prompt: 'audio', seed: 1 }, ctx())).toEqual(['tippen'])
     expect(hintsForExercise({ kind: 'type-sentence', id: 's1', seed: 1 }, ctx())).toEqual(['tippensatz'])
   })
+
+  it('erklärt das erste Zeichen ergänzen', () => {
+    const ex: Exercise = { kind: 'complete', key: '饭|fan4', at: 0, part: '饣', hide: [0, 1, 2], options: [{ part: '饣', de: 'Essen' }] }
+    expect(hintsForExercise(ex, ctx())).toEqual(['ergaenzen'])
+  })
 })
 
 describe('lessonHints', () => {

@@ -50,6 +50,21 @@ export type Exercise =
    * geschrieben hat. Zählt als Antwort, aber nicht für die Lernkartei der Wörter, sondern im Lernstand von „Zeichen üben“
    */
   | { kind: 'write'; key: string }
+  /**
+   * Zeichen ergänzen (lib/zeichen/complete.ts): im Wort `key` fehlt dem Zeichen an Stelle `at` der Baustein `part`
+   * (seine Striche: `hide`), zu wählen aus `options`. Zählt als Antwort, nicht für die Lernkartei der Wörter
+   */
+  | {
+      kind: 'complete'
+      key: string
+      at: number
+      part: string
+      hide: number[]
+      /** `forms`: Schlüssel des Einzelworts, das der Baustein statt des gesuchten ergäbe (日 → 晴) */
+      options: { part: string; de: string; forms?: string }[]
+      /** der Baustein trägt die Bedeutung des Zeichens nicht (nur die Form) */
+      noMeaning?: boolean
+    }
 
 export type ExerciseKind = Exercise['kind']
 
@@ -139,6 +154,8 @@ export function remixed(e: Exercise, rng: Rng): Exercise {
     case 'translate':
     case 'gap':
       return { ...e, options: deranged(e.options, rng), ...silent }
+    case 'complete':
+      return { ...e, options: deranged(e.options, rng) }
     case 'build':
       return { ...e, tiles: deranged(e.tiles, rng), ...silent }
     case 'type':

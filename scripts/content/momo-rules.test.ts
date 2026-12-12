@@ -41,6 +41,7 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       { id: 'sprechen', where: 'Sprechübung.', pose: 'sitzt', pages: [{ title: 'Sprich mit!', text: '{sprechpause} Minuten Pause.' }] },
       { id: 'tippen', where: 'Zeichen tippen.', pose: 'erklaert', pages: [page('Tippen wie in China'), { text: 'Warum eine eigene Tastatur.' }] },
       { id: 'tippensatz', where: 'Satz tippen.', pose: 'erklaert', pages: [page('Ganze Sätze tippen')] },
+      { id: 'ergaenzen', where: 'Zeichen ergänzen.', pose: 'erklaert', pages: [page('Zeichen ergänzen')] },
       { id: 'ueben', where: 'Tab Üben.', pose: 'erklaert', pages: [page('Hier übst du extra')] },
       { id: 'schreiben', where: 'Erste Zeichenfläche.', pose: 'erklaert', pages: [page('Strich für Strich')] },
       {
@@ -69,7 +70,7 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('23 Hinweise, 27 Seiten')
+    expect(r.summary).toBe('24 Hinweise, 28 Seiten')
   })
 
   it('verlangt einen Prüfvermerk', () => {

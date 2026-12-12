@@ -147,6 +147,17 @@
       ]
     },
     {
+      "id": "ergaenzen",
+      "where": "Erstes „Zeichen ergänzen“ (ab HSK 2, in Lektionsrunden, Trainings und Tests). Eine Seite: was zu tun ist und dass die Bedeutung des Worts hilft.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Zeichen ergänzen",
+          "text": "Hier fehlt einem Zeichen ein Baustein. Wähle den, der hineingehört. Oft hilft die Bedeutung des Worts: Bei einem Wort rund ums Essen fehlt vielleicht der Baustein „Essen“. Genau so fragt auch die HSK-Prüfung ab Stufe 2."
+        }
+      ]
+    },
+    {
       "id": "ueben",
       "where": "Erstes Öffnen des Tabs „Üben“, sobald es etwas zu wiederholen gibt (nach der ersten Lektion). Der Knopf „Wiederholen“ bleibt scharf.",
       "pose": "erklaert",
@@ -220,7 +231,7 @@
       "pages": [
         {
           "title": "Bausteine üben",
-          "text": "Mal fragt die Runde, was ein Baustein bedeutet, mal, in welchem Zeichen er steckt, mal, welcher Baustein in einem Zeichen steckt. Was du falsch hattest, kommt am Ende der Runde noch einmal und in den nächsten Runden öfter."
+          "text": "Mal fragt die Runde, was ein Baustein bedeutet, mal, in welchem Zeichen er steckt, mal, welcher Baustein in einem Zeichen steckt oder ihm fehlt. Was du falsch hattest, kommt am Ende der Runde noch einmal und in den nächsten Runden öfter."
         }
       ]
     },
