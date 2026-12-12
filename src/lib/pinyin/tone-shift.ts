@@ -107,7 +107,7 @@ export function shiftReason(ch: string, base: string, syl: string): string {
   const s = toneOf(syl)
   switch (shiftKind(ch, base, syl)) {
     case 'third':
-      return 'Vor einem weiteren 3. Ton klingt ein 3. Ton wie ein 2.'
+      return 'Vor einem weiteren 3. Ton klingt ein 3. Ton wie ein 2. Bei mehreren hintereinander, flüssig gesprochen, alle außer dem letzten.'
     case 'bu':
       return 'Vor einem 4. Ton wird 不 zum 2. Ton. Allein heißt es bù.'
     case 'yi':

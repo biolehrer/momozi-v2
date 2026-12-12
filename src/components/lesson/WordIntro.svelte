@@ -18,7 +18,7 @@
   import { autoplayOn } from '../../lib/audio/hearing.svelte'
   import { course, zhReaderFor } from '../../lib/course.svelte'
   import { app } from '../../lib/state.svelte'
-  import { usageView } from '../../lib/word-usage'
+  import { exampleTranslations, usageView } from '../../lib/word-usage'
   import { levelBadge } from '../../lib/words'
 
   let { key, lessonLevel, onnext }: { key: string; lessonLevel?: number; onnext: () => void } = $props()
@@ -72,7 +72,9 @@
       </button>
       {#if alsoOpen}<p class="also-line">{also}</p>{/if}
     {/if}
-    {#each view.own as text, i (i)}<p class="usage"><RichText {text} {reader} {pinyin} /></p>{/each}
+    {#each view.own as text, i (i)}{@const de = exampleTranslations(text, data.usage)}<p class="usage">
+        <RichText {text} {reader} {pinyin} />{#if de.length}<span class="usage-de">{de.join(' ')}</span>{/if}
+      </p>{/each}
     <div class="tags">
       <span class="badge">{levelBadge(level, lessonLevel)}</span>
       {#if audio.ready && isProvisionalWord(key)}<span class="badge">Aussprache vorläufig</span>{/if}
@@ -119,6 +121,13 @@
     font-size: 0.95rem;
     max-width: 30em;
     text-wrap: pretty;
+  }
+  /* Übersetzung der Beispielsätze: leise unter der Zeile, damit sie nicht wie eine zweite Gebrauchsregel wirkt */
+  .usage-de {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.85rem;
+    color: var(--muted);
   }
   .tags {
     display: flex;

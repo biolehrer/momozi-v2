@@ -8,6 +8,8 @@
 // - Chinesisch in den Texten: eindeutiges Pinyin wie in den Grammatiktexten (src/lib/zh-text.ts), und nur Wörter,
 //   die man an der Stelle kennt, an der der Text erscheint (auf der Karte des Wortes selbst, im Einschub nach einem
 //   späteren Wort seiner Gruppe).
+// - Beispielsätze: Jeder ganze Satz einer Gebrauchszeile hat eine deutsche Übersetzung (`examples`), außer einem
+//   einzelnen Wort mit Satzzeichen (好！).
 // - Erste Bedeutung: Wörter verschiedener Zeilen einer Gruppe unterscheiden sich schon in der ersten Bedeutung (nach
 //   den Schärfungen aus word-meanings.json, src/lib/word-meanings.ts).
 // - Vollständigkeit: Zwei Wörter des Pfads dieser Stufe, die sich eine deutsche Bedeutung teilen (sameMeaning, wie
@@ -15,12 +17,12 @@
 //   einer neuen Stufe kein Paar wie 对不起/不好意思 ohne Hinweis durch.
 import { sameMeaning, shortMeaning } from '../../src/lib/lesson/distractors.ts'
 import type { Word } from '../../src/lib/types.ts'
-import { compareGroups, compareView, introOrder, usageIndex, usageView, type UsageQuiz, type WordUsageFile } from '../../src/lib/word-usage.ts'
+import { compareGroups, compareView, exampleSentences, introOrder, usageIndex, usageView, type UsageQuiz, type WordUsageFile } from '../../src/lib/word-usage.ts'
 import { zhTextParts, type ZhReader } from '../../src/lib/zh-text.ts'
 import { partsOf } from '../../src/lib/content.ts'
 import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 
-const FIELDS = new Set(['level', 'reviewed', 'usage', 'groups', 'distinct'])
+const FIELDS = new Set(['level', 'reviewed', 'usage', 'groups', 'distinct', 'examples'])
 const GROUP_FIELDS = new Set(['id', 'de', 'lines', 'tip', 'quiz'])
 const QUIZ_FIELDS = new Set(['text', 'answer', 'wrong'])
 const LINE_FIELDS = new Set(['words', 'text', 'cue'])
@@ -33,6 +35,8 @@ export const MAX_CUE = 40
 export const MAX_DE = 28
 /** Zeilen einer Gruppe: mehr passt nicht unter die Karte */
 export const MAX_LINES = 4
+/** Übersetzung eines Beispielsatzes: eine Zeile unter der Gebrauchszeile */
+export const MAX_EXAMPLE = 90
 /** eine Lage im Einschub „Unterschied“ */
 export const MAX_QUIZ_TEXT = 120
 
@@ -194,6 +198,27 @@ export function checkWordUsage(file: string, data: unknown, ctx: UsageContext): 
     if (lines.length === g.lines.length)
       groups.push({ id, de: String(g.de), lines, ...(typeof g.tip === 'string' ? { tip: g.tip } : {}), ...(quiz.length ? { quiz } : {}) })
   }
+
+  // --- Übersetzungen der Beispielsätze: Jeder ganze Satz in einer Gebrauchszeile hat eine, sonst steht auf der Karte
+  // „Neues Wort“ Chinesisch, das man noch nicht lesen kann. Ein einzelnes Wort mit Ausrufezeichen (好！) erklärt die
+  // Zeile selbst.
+  const examples: Record<string, string> = {}
+  if (data.examples !== undefined && !isObject(data.examples)) p('examples: Objekt erwartet (Satz → Deutsch)')
+  else
+    for (const [zh, de] of Object.entries(data.examples ?? {})) {
+      if (!checkText(`examples ${zh}`, de, MAX_EXAMPLE)) continue
+      if ([...(de as string)].some(isHan)) p(`examples ${zh}: Übersetzung ohne chinesische Zeichen`)
+      if (!/[.?!]$/.test(de as string)) p(`examples ${zh}: Übersetzung endet mit . ? oder !`)
+      examples[zh] = de as string
+    }
+  const spelled = new Set([...ctx.words.values()].map((w) => w.s))
+  const lineTexts = [...Object.values(usage), ...groups.flatMap((g) => g.lines.map((l) => l.text))]
+  const sentences = new Set(lineTexts.flatMap(exampleSentences))
+  for (const zh of sentences)
+    if (!(zh in examples) && !spelled.has(zh.replace(/[。？！]$/u, '')) && !(data.examples as Record<string, unknown> | undefined)?.[zh])
+      p(`Beispielsatz „${zh}“ hat keine Übersetzung unter examples`)
+  for (const zh of Object.keys(isObject(data.examples) ? data.examples : {}))
+    if (!sentences.has(zh)) p(`examples ${zh}: steht in keiner Gebrauchszeile (überflüssig oder Satz geändert)`)
 
   // --- Chinesisch: eindeutiges Pinyin, nur Wörter, die man dort kennt, wo der Text erscheint
   const index = usageIndex([{ level, usage, groups }])
