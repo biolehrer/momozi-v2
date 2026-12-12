@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { MEMO_MAX_AGE_MS, NO_CHANGES, decodePath, encodePath, hasChanges, pathChanges, returnTimeline, type PathSnapshot } from './path-return'
+import { MEMO_MAX_AGE_MS, NO_CHANGES, decodePath, encodePath, hasChanges, momoStartIndex, pathChanges, returnTimeline, type PathSnapshot } from './path-return'
 
 const snap = (parts: [string, number][], reached: string[], done: string[]): PathSnapshot => ({
   parts: new Map(parts),
@@ -132,5 +132,24 @@ describe('Merkstelle über ein Neuladen hinweg', () => {
   it('weiß, ob sich etwas bewegt', () => {
     expect(hasChanges(NO_CHANGES)).toBe(false)
     expect(hasChanges({ ...NO_CHANGES, closed: 'l1' })).toBe(true)
+  })
+})
+
+describe('momoStartIndex', () => {
+  const base = { closing: -1, finale: false, inkFrom: -1, current: 3, popped: false, reduce: false }
+  it('ganz geschaffte Station: Momo steht zuerst bei ihr (auch vor dem Abschluss einer Einheit)', () => {
+    expect(momoStartIndex({ ...base, closing: 2, inkFrom: 3, popped: true })).toBe(2)
+    expect(momoStartIndex({ ...base, closing: 5, finale: true })).toBe(5)
+  })
+  it('neu gegangener Weg bis zu seiner Station: Start auf der Station davor', () => {
+    expect(momoStartIndex({ ...base, inkFrom: 3, popped: true })).toBe(2)
+    expect(momoStartIndex({ ...base, inkFrom: 0, current: 1, popped: true })).toBe(0)
+  })
+  it('sonst sitzt er gleich an seiner Station', () => {
+    expect(momoStartIndex(base)).toBe(-1)
+    expect(momoStartIndex({ ...base, inkFrom: 3 })).toBe(-1)
+    expect(momoStartIndex({ ...base, inkFrom: 3, popped: true, current: 0 })).toBe(-1)
+    expect(momoStartIndex({ ...base, inkFrom: 3, popped: true, finale: true })).toBe(-1)
+    expect(momoStartIndex({ ...base, inkFrom: 3, popped: true, reduce: true })).toBe(-1)
   })
 })

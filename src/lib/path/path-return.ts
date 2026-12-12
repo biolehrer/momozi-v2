@@ -195,3 +195,28 @@ export function lastPath(): PathSnapshot | null {
   }
   return memo
 }
+
+/**
+ * Station (Index auf der Rolle), von der Momo beim Zurückkommen losgeht, oder -1, wenn er gleich an seiner Station
+ * sitzt: die gerade ganz geschaffte Station (`closing`), sonst bei neu gegangenem Weg bis zu seiner Station die Station
+ * vor dem neuen Abschnitt (`inkFrom`). Er steht dort schon im ersten Bild, in dem er zu sehen ist; sonst blitzte er
+ * kurz an der neuen Station auf und würde zurückgezogen, bevor er springt.
+ */
+export function momoStartIndex(o: {
+  /** Index der gerade ganz geschafften Station, die sich schließt (-1: keine) */
+  closing: number
+  /** eine Einheit ist gerade geschafft: ohne sich schließende Station übernimmt ihr Abschluss Momo */
+  finale: boolean
+  /** ab hier tuscht sich der Weg neu (-1: nichts neu gegangen) */
+  inkFrom: number
+  /** Index von Momos Station auf dieser Rolle (-1: nicht auf dieser Rolle) */
+  current: number
+  /** der Weg ist neu bei Momos Station angekommen (PathChanges.popped) */
+  popped: boolean
+  /** Bewegung reduzieren: kein Sprung */
+  reduce: boolean
+}): number {
+  if (o.closing >= 0) return o.closing
+  if (o.finale || o.reduce) return -1
+  return o.inkFrom >= 0 && o.current > 0 && o.popped ? Math.max(0, o.inkFrom - 1) : -1
+}
