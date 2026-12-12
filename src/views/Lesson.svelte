@@ -62,7 +62,7 @@
   import CompleteChar from '../components/lesson/CompleteChar.svelte'
   import BausteinGlyph from '../components/zeichen/BausteinGlyph.svelte'
   import { sameMeaning, shortMeaning } from '../lib/lesson/distractors'
-  import { addCompleting, completeTask, COMPLETE_PER_PART, COMPLETE_PER_ROUND } from '../lib/zeichen/complete'
+  import { addCompleting, completeTask, COMPLETE_PER_PART, COMPLETE_PER_ROUND, COMPLETE_PER_TEST_PART } from '../lib/zeichen/complete'
   import { seenIn } from '../lib/zeichen/baustein-quiz'
   import { recordBausteinAnswers } from '../lib/zeichen/baustein-weak.svelte'
   import { reachedBausteine } from '../lib/zeichen/reached.svelte'
@@ -275,7 +275,7 @@
     const completeAt = at >= 0 ? data.path[Math.min(at, data.path.length - 1)] : undefined
     const withCompleting =
       completeAt && completeAt.level > 1 && !isPlacement && !isGrammar && !isMastery
-        ? addCompleting(withWriting, completeTaskFor(reachedBausteine(), makeRng(seed + 4)), makeRng(seed + 5), lesson ? COMPLETE_PER_PART : COMPLETE_PER_ROUND)
+        ? addCompleting(withWriting, completeTaskFor(reachedBausteine(), makeRng(seed + 4)), makeRng(seed + 5), lesson?.kind === 'wiederholung' ? COMPLETE_PER_TEST_PART : lesson ? COMPLETE_PER_PART : COMPLETE_PER_ROUND)
         : withWriting
     // Sprechübungen nur mit Vorlage zum Anhören (auch ohne automatisches Abspielen), nicht im Einstufungstest und nicht
     // beim gezielten Üben einer Grammatikregel; Wörter, die zuletzt beim Nachsprechen schwerfielen, zuerst
