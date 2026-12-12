@@ -3,6 +3,8 @@
   // des Bausteins (`hide`, Nummern der Striche in den Strichdaten). An ihrer Stelle steht ein gestricheltes Feld, so groß
   // wie der fehlende Baustein und genau dort, wo er im Zeichen sitzt; der Rest des Zeichens bleibt an seinem Platz. Mit
   // `filled` zeichnen sich die fehlenden Striche nacheinander ein. Im Kästchen mit Hilfslinien wie beim Schreiben.
+  // `whole`: das ganze Zeichen steht da, ohne Feld; mit `filled` färben sich die Striche aus `hide` nacheinander ein
+  // (Bausteine üben: wo der Baustein im Zeichen sitzt, mit derselben Bewegung wie beim Ergänzen).
   import { STROKE_TRANSFORM } from '../../lib/zeichen/glyph'
   import { slotBox } from '../../lib/zeichen/complete'
   import { loadStrokes } from '../../lib/zeichen/strokes'
@@ -13,8 +15,9 @@
     filled = false,
     tone = 'good',
     frame = true,
+    whole = false,
     label,
-  }: { char: string; hide?: readonly number[]; filled?: boolean; tone?: 'good' | 'bad'; frame?: boolean; label?: string } = $props()
+  }: { char: string; hide?: readonly number[]; filled?: boolean; tone?: 'good' | 'bad'; frame?: boolean; whole?: boolean; label?: string } = $props()
 
   let strokes = $state<string[] | null>(null)
   let failed = $state(false)
@@ -36,17 +39,17 @@
     return () => (stale = true)
   })
 
-  const hidden = $derived(new Set(hide))
+  const hidden = $derived(new Set(whole ? [] : hide))
   const slot = $derived(strokes ? slotBox(hide.map((i) => strokes![i]).filter(Boolean)) : null)
 </script>
 
-<svg class="half" viewBox="0 0 1024 1024" role="img" aria-label={label ?? (hide.length ? `${char} ohne einen Baustein` : char)}>
+<svg class="half" viewBox="0 0 1024 1024" role="img" aria-label={label ?? (hide.length && !whole ? `${char} ohne einen Baustein` : char)}>
   {#if frame}
     <rect class="frame" x="8" y="8" width="1008" height="1008" rx="28" />
     <path class="guide" d="M 512 8 V 1016 M 8 512 H 1016" />
   {/if}
   {#if strokes}
-    {#if slot && !filled}
+    {#if slot && !filled && !whole}
       <rect class="slot" x={slot.x} y={slot.y} width={slot.w} height={slot.h} rx="36" />
     {/if}
     <g transform={STROKE_TRANSFORM}>

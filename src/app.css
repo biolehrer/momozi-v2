@@ -466,6 +466,11 @@ h2 {
   padding-bottom: calc(var(--tabbar-space) + 24px);
 }
 
+/* Seiten zum Lesen (Grammatik, Kultur): quer nicht breiter als gut 70 Zeichen je Zeile */
+.page.reading {
+  max-width: min(var(--col), 760px);
+}
+
 .stack {
   display: flex;
   flex-direction: column;

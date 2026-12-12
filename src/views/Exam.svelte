@@ -36,7 +36,6 @@
     EXAM_HEAR_PAUSE,
     EXAM_HEAR_PLAYS,
     EXAM_ITEMS,
-    EXAM_PASS,
     EXAM_QUESTION_PAUSE,
     EXAM_STROKE_TRIES,
     WRITE_RIGHT,
@@ -881,34 +880,38 @@
       <section class="start-page">
         <span class="badge-icon" aria-hidden="true"><Icon name="trophy" size={36} /></span>
         <h1>Abschlusstest HSK {level}</h1>
-        <p class="lead">
-          Das ist keine normale Lektion, sondern eine Prüfung über alles aus HSK {level}, aufgebaut wie die offizielle
-          HSK-Prüfung: Aufgabenformen, Reihenfolge und Zeit wie im Original.
-        </p>
-        <ul class="facts">
-          <li>
-            {tasks.length} Aufgaben in {NUMBERS[layout.parts.length]} Teilen, je Teil {layout.parts.some((p) => p.blocks > 1)
-              ? `${NUMBERS[EXAM_ITEMS]} oder ${NUMBERS[2 * EXAM_ITEMS]}`
-              : NUMBERS[EXAM_ITEMS]}, wie in der Prüfung. Wo die Prüfung Fotos zeigt, wählst du hier Wörter in Zeichen.
-          </li>
-          <li>
-            <strong>Hören, {hearCount} Aufgaben:</strong> Jede hörst du {EXAM_HEAR_PLAYS === 2 ? 'zweimal' : `${EXAM_HEAR_PLAYS}-mal`}, danach
-            bleiben dir {EXAM_ANSWER_TIME / 1000} Sekunden. Es geht von selbst weiter, zurück geht es nicht.
-          </li>
-          <li>
-            <strong>{writing ? 'Lesen und Schreiben' : 'Lesen'}, {timedCount} Aufgaben in {readMinutes} Minuten:</strong> Eine Uhr läuft für
-            alle zusammen. Du kannst zwischen den Aufgaben springen und Antworten ändern.
-          </li>
-          {#if writing}
-            <li>
-              Im Schreiben ergänzt du halbe Zeichen und schreibst Zeichen aus dem Kopf, ohne Hinweise. Gelingt ein Strich nach
-              {NUMBERS[EXAM_STROKE_TRIES - 1]} Versuchen nicht, wird er vorgegeben, und das Zeichen zählt als falsch.
-            </li>
-          {/if}
-          <li>Ob deine Antworten richtig sind, siehst du erst am Ende.</li>
-          <li>Bestanden hast du ab {Math.round(EXAM_PASS * 100)} Prozent, also mit {examNeeded(tasks.length)} von {tasks.length} Punkten.</li>
-          <li>Am besten mit Kopfhörern und am Stück. Unterbrichst du, beginnt eine Höraufgabe von vorn und die Uhr hält an.</li>
+        <!-- das Wichtigste in drei Sätzen; wie die Teile im Einzelnen laufen, steht aufgeklappt darunter -->
+        <ul class="facts core">
+          <li><strong>{tasks.length} Aufgaben</strong> wie in der offiziellen HSK-Prüfung, erst Hören, dann {writing ? 'Lesen und Schreiben' : 'Lesen'}.</li>
+          <li>Das Hören läuft von selbst weiter, am besten mit Kopfhörern und am Stück.</li>
+          <li>Bestanden hast du ab <strong>{examNeeded(tasks.length)} von {tasks.length} Punkten</strong>. Ob deine Antworten richtig sind, siehst du am Ende.</li>
         </ul>
+        <details class="more">
+          <summary>Wie läuft der Test ab?</summary>
+          <ul class="facts">
+            <li>
+              Das ist keine normale Lektion, sondern eine Prüfung über alles aus HSK {level}: Aufgabenformen, Reihenfolge und Zeit
+              wie im Original, mit {NUMBERS[layout.parts.length]} Teilen zu je {layout.parts.some((p) => p.blocks > 1)
+                ? `${NUMBERS[EXAM_ITEMS]} oder ${NUMBERS[2 * EXAM_ITEMS]}`
+                : NUMBERS[EXAM_ITEMS]} Aufgaben. Wo die Prüfung Fotos zeigt, wählst du hier Wörter in Zeichen.
+            </li>
+            <li>
+              <strong>Hören, {hearCount} Aufgaben:</strong> Jede hörst du {EXAM_HEAR_PLAYS === 2 ? 'zweimal' : `${EXAM_HEAR_PLAYS}-mal`}, danach
+              bleiben dir {EXAM_ANSWER_TIME / 1000} Sekunden. Es geht von selbst weiter, zurück geht es nicht.
+            </li>
+            <li>
+              <strong>{writing ? 'Lesen und Schreiben' : 'Lesen'}, {timedCount} Aufgaben in {readMinutes} Minuten:</strong> Eine Uhr läuft für
+              alle zusammen. Du kannst zwischen den Aufgaben springen und Antworten ändern.
+            </li>
+            {#if writing}
+              <li>
+                Im Schreiben ergänzt du halbe Zeichen und schreibst Zeichen aus dem Kopf, ohne Hinweise. Gelingt ein Strich nach
+                {NUMBERS[EXAM_STROKE_TRIES - 1]} Versuchen nicht, wird er vorgegeben, und das Zeichen zählt als falsch.
+              </li>
+            {/if}
+            <li>Unterbrichst du, beginnt eine Höraufgabe von vorn und die Uhr hält an.</li>
+          </ul>
+        </details>
         {#if !audioOk}
           <p class="notice">Für das Hören fehlt gerade die Aussprache. Sie lädt, sobald du online bist; dann kannst du starten.</p>
         {:else if saved}
@@ -1376,6 +1379,19 @@
     font-size: 1.05rem;
     line-height: 1.45;
     font-weight: 600;
+  }
+  .more {
+    margin-top: 4px;
+  }
+  .more summary {
+    cursor: pointer;
+    font-weight: 650;
+    color: var(--muted);
+    padding: 6px 0;
+  }
+  .more .facts {
+    margin-top: 6px;
+    color: var(--muted);
   }
   .facts {
     margin: 0;

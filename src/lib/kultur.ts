@@ -21,3 +21,12 @@ export function lessonCulture(units: readonly RuleUnit[]): LessonCulture[] {
   }
   return out.sort((a, b) => a.level - b.level)
 }
+
+/**
+ * Herkunft einer Karte („Lektion 6 · Rot oder schwarz?“); heißt die Lektion wie die Karte selbst („Tanzen auf dem
+ * Platz“), reicht die Nummer, sonst stünde der Titel doppelt da
+ */
+export function lessonLabel(number: number, lessonTitle: string, cardTitle: string): string {
+  const norm = (s: string) => s.trim().replace(/[\s.!?…]+$/u, '').toLocaleLowerCase('de')
+  return norm(lessonTitle) === norm(cardTitle) ? `Lektion ${number}` : `Lektion ${number} · ${lessonTitle}`
+}

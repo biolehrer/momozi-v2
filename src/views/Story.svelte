@@ -47,6 +47,7 @@
   import Icon from '../components/Icon.svelte'
   import Popup from '../components/Popup.svelte'
   import QuickMenu from '../components/QuickMenu.svelte'
+  import RichText from '../components/RichText.svelte'
   import Hanzi from '../components/Hanzi.svelte'
   import Pinyin from '../components/Pinyin.svelte'
   import SentenceText from '../components/SentenceText.svelte'
@@ -804,7 +805,7 @@
       {#if besideText}<aside class="side-text" aria-label="Text">{@render textBlock()}</aside>{/if}
       {#key current}
         <section class="question" aria-labelledby="question-head">
-          <span class="q-label">{taskName} {current + 1} von {tasks.length}</span>
+          <span class="q-label">{taskName} {current + 1} von {tasks.length}{t.type === 'zh' ? ' · Frage auf Chinesisch' : ''}</span>
           {#if !t.type}
             <h2 class="q" id="question-head" tabindex="-1" bind:this={questionHead}>{t.q}</h2>
             <div class="options one">
@@ -828,6 +829,7 @@
               {@const at = t.at}
               <button class="btn where" onclick={() => showLine(at)}><Icon name="search" size={18} />Wo steht das?</button>
             {/if}
+            {@render lineNote(t.at, a.solved)}
           {:else if t.type === 'zh'}
             <!-- Frage auf Chinesisch wie in der Prüfung; die Übersetzungen stehen erst nach der richtigen Antwort da -->
             <h2 class="q zh-q" id="question-head" tabindex="-1" bind:this={questionHead}>
@@ -864,6 +866,7 @@
               {@const at = t.at}
               <button class="btn where" onclick={() => showLine(at)}><Icon name="search" size={18} />Wo steht das?</button>
             {/if}
+            {@render lineNote(t.at, a.solved)}
           {:else if t.type === 'gap'}
             {@const line = lineById.get(t.line)}
             {@const g = gaps[current]}
@@ -1200,6 +1203,13 @@
 <!-- Name über der ersten Sprechblase einer Person; die vier festen Figuren (lib/momo/people.ts) mit kleinem Kopf daneben,
      zur Mitte hin. Wie der Name nur einmal je Person, damit die Figuren nicht in den Vordergrund rücken. -->
 <!-- der Text: Titel, Zeilen (Worthilfen antippen), Nachgeschlagenes; im Querformat steht er neben der Aufgabe -->
+<!-- nach der Antwort: die Anmerkung der Zeile, nach der gefragt war (etwa 三楼 = zweiter Stock), damit man nicht erst
+     in der Grammatik nachlesen muss, warum die Antwort so lautet -->
+{#snippet lineNote(at: string | undefined, solved: boolean)}
+  {@const note = solved && at ? lineById.get(at)?.note : undefined}
+  {#if note}<p class="line-note small"><RichText text={note} /></p>{/if}
+{/snippet}
+
 {#snippet textBlock()}
 {#if text}
   <header class="head">
@@ -1774,6 +1784,15 @@
   }
   .zh-de {
     margin: 0 0 6px;
+  }
+  .line-note {
+    margin: 12px 2px 0;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+  /* 三楼 bricht nicht zwischen Zahl und Stockwerk um */
+  .line-note :global(.zh-inline) {
+    white-space: nowrap;
   }
   .zh-opt {
     min-width: 0;

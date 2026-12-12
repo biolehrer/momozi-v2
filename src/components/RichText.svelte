@@ -57,7 +57,8 @@
   }
   rt {
     font-family: var(--font);
-    font-size: 0.52em;
+    /* lesbar auch in kleinem Text (Gebrauchszeile unter einem neuen Wort): mindestens 11 px bei normaler Schriftgröße */
+    font-size: max(0.52em, 0.6875rem);
     color: var(--muted);
     letter-spacing: 0;
     /* kleiner Abstand, damit die Silben benachbarter Zeichen nicht zusammenlaufen */

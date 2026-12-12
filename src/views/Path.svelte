@@ -70,6 +70,7 @@
   import {
     isNodeStep,
     lessonRange,
+    lessonsOfPart,
     newWordsOf,
     partCount,
     partsOf as lessonParts,
@@ -738,6 +739,8 @@
   /** Lektionen, die ein Training übt: „Lektion 1 bis 3“ */
   const trainingLabel = (t: PathNodeEntry) => lessonRange(trainingLessons(data.steps, t)) || 'Gemischte Übung'
   /** Lektionen, aus denen die Zeichen eines Zeichen-Knotens stammen */
+  /** Titel je Lektion (für die Teile eines Tests im Fenster) */
+  const titleOf = new Map(data.path.map((l) => [l.id, l.title]))
   const zeichenLabel = (z: PathNodeEntry) => lessonRange(data.path.filter((l) => z.covers?.includes(l.id)))
   /** Wörter eines Zeichen-Knotens zum Anzeigen */
   const zeichenWords = (z: PathNodeEntry) => (z.write ?? []).flatMap((k) => data.words.get(k) ?? [])
@@ -1267,6 +1270,8 @@
       {@const total = totalOf(s)}
       {@const n = partsOf(s)}
       {@const words = s.kind === 'neu' ? lessonParts(s).map((p) => newWordsOf(p).flatMap((k) => data.words.get(k)?.s ?? [])) : []}
+      <!-- Test einer Einheit: je Teil, aus welchen Lektionen er fragt -->
+      {@const covers = s.kind === 'wiederholung' && total > 1 ? lessonParts(s).map((p) => lessonsOfPart(p).flatMap((id) => titleOf.get(id) ?? [])) : []}
       <section class="card tint {unitHue(view.number)}" style:--rows={maxParts} bind:this={card} aria-live="polite" aria-label="Gewählte Station">
         <span
           class="notch"
@@ -1307,7 +1312,17 @@
         </div>
         <div class="c-side">
         <!-- breites Fenster (iPad quer, PC): die Teile als Liste mit ihren neuen Wörtern, geschaffte mit Häkchen -->
-        {#if total > 1 && words.length}
+        {#if covers.some((c) => c.length)}
+          <ol class="part-list">
+            {#each covers as list, i (i)}
+              <li class:done={i < n} class:next={i === n && st !== 'locked'}>
+                <span class="pl-mark" aria-hidden="true">{#if i < n}<Icon name="check" size={14} stroke={3} />{:else}{i + 1}{/if}</span>
+                <span class="pl-name">Teil {i + 1}</span>
+                <span class="pl-none ellipsis">{list.join(' · ')}</span>
+              </li>
+            {/each}
+          </ol>
+        {:else if total > 1 && words.length}
           <ol class="part-list">
             {#each words as list, i (i)}
               <li class:done={i < n} class:next={i === n && st !== 'locked'}>
@@ -3030,6 +3045,7 @@
     font-weight: 650;
   }
   .pl-none {
+    min-width: 0;
     font-size: 0.8rem;
   }
   .pl-words {

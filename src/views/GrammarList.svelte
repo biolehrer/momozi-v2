@@ -99,7 +99,7 @@
 
 <AreaHeader title="Grammatik" />
 
-<div class="page no-dock">
+<div class="page reading no-dock">
   {#if shown}
     <p class="intro">
       Die Regeln aus deinen Lektionen zum Nachlesen. Tippe eine an: Dort steht die ganze Erklärung, und du kannst die Regel

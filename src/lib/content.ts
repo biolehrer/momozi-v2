@@ -1145,6 +1145,19 @@ export function newWordsOf(lesson: { readonly words: readonly string[]; readonly
   return [...lesson.words, ...(lesson.extra ?? [])]
 }
 
+/**
+ * Lektionen, aus denen die Sätze eines Teils stammen (Test einer Einheit: Teil 1 fragt h2-l01 und h2-l02 ab), in der
+ * Reihenfolge ihres ersten Auftretens; abgelesen an den IDs der Sätze (h2-l01-s07, Abwandlungen h2-l01-s07-v1)
+ */
+export function lessonsOfPart(part: Partial<Pick<Part, 'sentences' | 'practice' | 'review'>>): string[] {
+  const out: string[] = []
+  for (const id of [...(part.sentences ?? []), ...(part.practice ?? []), ...(part.review ?? [])]) {
+    const m = /^(h\d+-l\d+)-/.exec(id)
+    if (m && !out.includes(m[1])) out.push(m[1])
+  }
+  return out
+}
+
 /** Zahl der Teile einer Lektion (ohne `parts`: 1) */
 export function partCount(lesson: Pick<Lesson, 'parts'>): number {
   return lesson.parts?.length || 1

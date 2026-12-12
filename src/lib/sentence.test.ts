@@ -114,8 +114,30 @@ describe('wrapGroups', () => {
 
   it('Satzzeichen hängen am Wort davor, öffnende am Wort danach', () => {
     const parts = [w('浩然'), p('，'), w('你'), w('家'), w('有'), w('几'), w('口'), w('人'), p('？')]
-    expect(shape(wrapGroups(parts))).toEqual(['浩然，', '你', '家', '有', '几', '口', '人？'])
+    expect(shape(wrapGroups(parts))).toEqual(['浩然，', '你', '家', '有', '几口人？'])
     expect(shape(wrapGroups([w('他'), w('说'), p('：'), p('“'), w('你好'), p('！'), p('”')]))).toEqual(['他', '说：', '“你好！”'])
+  })
+
+  it('eine Zahl bleibt bei ihrem Wort, auch über ein Zählwort hinweg', () => {
+    expect(shape(wrapGroups([w('保罗'), w('家'), w('在'), w('五|wu3'), w('号'), w('楼'), p('，'), w('三'), w('楼'), w('的'), w('左边'), p('。')]))).toEqual([
+      '保罗',
+      '家',
+      '在',
+      '五|wu3号楼，',
+      '三楼',
+      '的',
+      '左边。',
+    ])
+    expect(shape(wrapGroups([w('第一'), w('天'), w('很'), w('好'), w('玩儿')]))).toEqual(['第一天', '很', '好', '玩儿'])
+    // ein Wort wie 一起 ist keine Zahl
+    expect(shape(wrapGroups([w('一起'), w('去'), w('吧')]))).toEqual(['一起', '去吧'])
+  })
+
+  it('ein einzelnes Zeichen am Satzende steht nicht allein', () => {
+    expect(shape(wrapGroups([w('保罗'), w('在'), w('做'), w('饭'), p('。')]))).toEqual(['保罗', '在', '做饭。'])
+    expect(shape(wrapGroups([w('欣怡'), w('呢'), p('？')]))).toEqual(['欣怡呢？'])
+    expect(shape(wrapGroups([w('我'), w('喜欢'), p('。')]))).toEqual(['我', '喜欢。'])
+    expect(shape(wrapGroups([w('好'), p('。')]))).toEqual(['好。'])
   })
 
   it('Satzzeichen am Anfang bleiben für sich, nichts geht verloren', () => {
