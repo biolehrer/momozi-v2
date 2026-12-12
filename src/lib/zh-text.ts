@@ -105,7 +105,7 @@ const toneless = (s: string) =>
     .toLowerCase()
     .replace(/ü/g, 'v')
 
-/** Alle Zerlegungen einer zusammengeschriebenen Pinyin-Gruppe („hǎoyìsi“) in Silben; Erhua-r nur am Ende */
+/** Alle Zerlegungen einer zusammengeschriebenen Pinyin-Gruppe („hǎoyìsi“) in Silben; Erhua-r nur am Ende, a/o/e nur am Anfang */
 function splitsOf(group: string): string[][] {
   const chars = [...group.normalize('NFC')]
   const out: string[][] = []
@@ -119,6 +119,10 @@ function splitsOf(group: string): string[][] {
       const syl = chars.slice(pos, pos + len).join('')
       const plain = toneless(syl)
       const erhua = plain === 'r' && pos > 0 && pos + len === chars.length
+      // mitten in einer Gruppe beginnt keine Silbe mit a, o, e: Dort stünde ein Apostroph (GB/T 16159, píng’ān)
+      if (pos > 0 && /^[aoe]/.test(plain)) continue
+      // Silben ohne Vokal (嗯 n, 呣 m) stehen nur allein, nie hinter einer anderen in derselben Gruppe
+      if ((pos > 0 || pos + len < chars.length) && /^(n|ng|m|hm|hng)$/.test(plain)) continue
       if (SYLLABLES.has(plain) || erhua) walk(pos + len, [...acc, syl])
     }
   }
@@ -132,8 +136,8 @@ function splitsOf(group: string): string[][] {
  * zerlegen lässt, wie es Zeichen sind. Erhua-r gehört zu 儿 (nǎr für 哪儿).
  */
 export function readingOf(note: string, han: readonly string[]): string[] | null {
-  if (!/^[\p{L}\s'’]+$/u.test(note) || !TONE_MARK.test(note)) return null
-  const groups = note.split(/[\s'’]+/).filter(Boolean)
+  if (!/^[\p{L}\s'’-]+$/u.test(note) || !TONE_MARK.test(note)) return null
+  const groups = note.split(/[\s'’-]+/).filter(Boolean)
   let combos: string[][] = [[]]
   for (const g of groups) {
     const splits = splitsOf(g)

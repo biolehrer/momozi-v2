@@ -77,7 +77,7 @@
         "Auf 谢谢 (danke) antwortet man mit 不客气 (gern geschehen, wörtlich etwa „sei nicht so förmlich“). Wem man dankt, steht dahinter: 谢谢你, 谢谢您, 谢谢老师.",
         "对不起 heißt „Entschuldigung“ oder „Es tut mir leid“. Man sagt es, wenn man jemandem Unannehmlichkeiten bereitet hat. Die Antwort ist 没关系 (macht nichts) oder umgangssprachlich 没事 (schon gut).",
         "没事 heißt auch „mir fehlt nichts“: 我没事。 Mir geht es gut, mir ist nichts passiert.",
-        "不好意思 (bù hǎoyìsi) ist eine leichtere Entschuldigung. Es drückt aus, dass einem etwas unangenehm ist, etwa wenn man zu spät kommt oder jemanden stört. Auch darauf antwortet man mit 没关系 oder 没事.",
+        "不好意思 (bùhǎoyìsi) ist eine leichtere Entschuldigung. Es drückt aus, dass einem etwas unangenehm ist, etwa wenn man zu spät kommt oder jemanden stört. Auch darauf antwortet man mit 没关系 oder 没事.",
         "Achte auf die leichten Silben: Die zweite Silbe von 谢谢 (xièxie), 客气 (kèqi) und 关系 (guānxi) und das 不 in 对不起 (duìbuqǐ) werden im neutralen Ton gesprochen. In 不客气 klingt 不 wie bú, weil ein 4. Ton folgt; die Regel dazu kommt bald."
       ],
       "patterns": [
@@ -523,15 +523,15 @@
       "id": "h1-g83",
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Wie man Menschen anredet",
-      "summary": "Oft redet man Menschen mit Familienname und Beruf an: 王老师, 李医生 (lǐ yīshēng).",
+      "summary": "Oft redet man Menschen mit Familienname und Beruf an: 王老师, 李医生 (Lǐ yīshēng).",
       "explain": [
-        "先生 und 女士 sind höflich, klingen im Alltag aber förmlich. Im Krankenhaus heißen Paul und Frau Li meist 韦医生 (wéi yīshēng) und 李医生 (lǐ yīshēng), „Doktor Wei“ und „Doktor Li“.",
+        "先生 und 女士 sind höflich, klingen im Alltag aber förmlich. Im Krankenhaus heißen Paul und Frau Li meist 韦医生 (Wéi yīshēng) und 李医生 (Lǐ yīshēng), „Doktor Wei“ und „Doktor Li“.",
         "你 ist alltäglicher als „du“: Unter Gleichaltrigen sagt man 你, auch wenn man sich nicht kennt. 您 zeigt Respekt vor Älteren; in Peking hört man es besonders oft.",
         "Die Eltern von Freunden nennt man 叔叔 (shūshu) „Onkel“ und 阿姨 (āyí) „Tante“. So spricht Lena später auch Xinyis Eltern an."
       ],
       "patterns": [
         {
-          "form": "王老师, 李医生 (lǐ yīshēng)",
+          "form": "王老师, 李医生 (Lǐ yīshēng)",
           "de": "Familienname + Beruf"
         },
         {
@@ -539,7 +539,7 @@
           "de": "„Onkel“, „Tante“: für Ältere, die man gut kennt"
         },
         {
-          "form": "老王 (lǎo wáng), 小王 (xiǎo wáng)",
+          "form": "老王 (Lǎo Wáng), 小王 (Xiǎo Wáng)",
           "de": "„alter Wang“, „kleiner Wang“: unter Kollegen"
         }
       ],
@@ -3241,9 +3241,9 @@
       "title": "Kultur: Einladen und höflich absagen",
       "summary": "„Bleib doch zum Essen!“ ist oft nur Höflichkeit. Und wer absagt, nennt oft einen Grund statt eines bloßen 不.",
       "explain": [
-        "Beim Abschied sagt ein Gastgeber oft: „Bleib doch zum Essen!“ Das ist häufig eine höfliche Art, sich zu verabschieden, und man lehnt freundlich ab. Wer es ernst meint, wiederholt die Einladung immer dringender; wer nur höflich ist, sagt bald 那下次吧 (nà xià cì ba), „dann nächstes Mal“.",
+        "Beim Abschied sagt ein Gastgeber oft: „Bleib doch zum Essen!“ Das ist häufig eine höfliche Art, sich zu verabschieden, und man lehnt freundlich ab. Wer es ernst meint, wiederholt die Einladung immer dringender; wer nur höflich ist, sagt bald 那下次吧 (nà xiàcì ba), „dann nächstes Mal“.",
         "Auch sonst sagt man oft mit einem Grund ab, gern mit etwas, wofür man nichts kann: 我有事 (wǒ yǒu shì), „ich habe etwas vor“. In einer Studie aus den 1990er-Jahren war das die häufigste Art abzusagen (etwa ein Drittel), gefolgt von einem Gegenvorschlag.",
-        "Ein Bedauern wie 不好意思 (bù hǎoyìsi) schließt die Absage freundlich ab und zeigt, dass es dabei bleibt. Ein ganz direktes Nein passt nur in wenigen Situationen."
+        "Ein Bedauern wie 不好意思 (bùhǎoyìsi) schließt die Absage freundlich ab und zeigt, dass es dabei bleibt. Ein ganz direktes Nein passt nur in wenigen Situationen."
       ],
       "patterns": [
         {
@@ -3251,11 +3251,11 @@
           "de": "Ich habe etwas vor."
         },
         {
-          "form": "下次吧 (xià cì ba)",
+          "form": "下次吧 (xiàcì ba)",
           "de": "Lieber nächstes Mal."
         },
         {
-          "form": "不好意思 (bù hǎoyìsi)",
+          "form": "不好意思 (bùhǎoyìsi)",
           "de": "Tut mir leid. / Entschuldige."
         }
       ],
