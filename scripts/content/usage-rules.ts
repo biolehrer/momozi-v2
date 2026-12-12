@@ -294,3 +294,38 @@ export function checkWordUsage(file: string, data: unknown, ctx: UsageContext): 
     problems,
   }
 }
+
+/**
+ * Über alle Stufen: Die App legt die word-usage.json aller Stufen zu einem Verzeichnis zusammen (usageIndex), Gruppen
+ * nach id, Gebrauchszeilen nach Wortschlüssel, Übersetzungen der Beispielsätze nach Satz. Kommt eines davon in zwei
+ * Stufen vor, ersetzt die spätere Datei die frühere still. Darum: jede Gruppen-ID und jede Gebrauchszeile nur einmal,
+ * ein Beispielsatz überall mit derselben Übersetzung.
+ */
+export function checkUsageAcrossLevels(files: readonly { file: string; data: unknown }[]): { summary: string; problems: Problems } {
+  const problems: Problems = []
+  const groupAt = new Map<string, string>()
+  const usageAt = new Map<string, string>()
+  const exampleAt = new Map<string, { file: string; de: unknown }>()
+  for (const { file, data } of files) {
+    if (!data || typeof data !== 'object') continue
+    const d = data as { groups?: unknown; usage?: unknown; examples?: unknown }
+    for (const g of Array.isArray(d.groups) ? d.groups : []) {
+      const id = g && typeof g === 'object' ? (g as { id?: unknown }).id : undefined
+      if (typeof id !== 'string') continue
+      const before = groupAt.get(id)
+      if (before && before !== file) problems.push(`${file}: Gruppen-ID „${id}“ steht schon in ${before}`)
+      else groupAt.set(id, file)
+    }
+    for (const k of d.usage && typeof d.usage === 'object' ? Object.keys(d.usage) : []) {
+      const before = usageAt.get(k)
+      if (before) problems.push(`${file}: Gebrauchszeile zu „${k}“ steht schon in ${before}`)
+      else usageAt.set(k, file)
+    }
+    for (const [zh, de] of d.examples && typeof d.examples === 'object' ? Object.entries(d.examples) : []) {
+      const before = exampleAt.get(zh)
+      if (before && before.de !== de) problems.push(`${file}: Beispielsatz „${zh}“ steht in ${before.file} mit anderer Übersetzung`)
+      else if (!before) exampleAt.set(zh, { file, de })
+    }
+  }
+  return { summary: `${groupAt.size} Gruppen-IDs und ${usageAt.size} Gebrauchszeilen in ${files.length} Stufen`, problems }
+}

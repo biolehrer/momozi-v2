@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Word } from '../../src/lib/types'
 import { zhReader } from '../../src/lib/zh-text'
-import { checkWordUsage } from './usage-rules'
+import { checkUsageAcrossLevels, checkWordUsage } from './usage-rules'
 
 const W = (s: string, n: string, m: string): [string, Word] => [`${s}|${n}`, { s, n, m }]
 const words = new Map<string, Word>([
@@ -137,5 +137,25 @@ describe('checkWordUsage', () => {
     const q = { text: 'Lage', answer: '对不起|dui4 bu5 qi3', wrong: ['不好意思|bu4 hao3 yi4 si5'] }
     ;(d.groups as Record<string, unknown>[])[0].quiz = [q, q, q, { ...q, text: 'Vierte Lage' }]
     expect(checkWordUsage(FILE, d, ctx).problems).toEqual([`${FILE}: Gruppe entschuldigung Frage 4: kommt in keinem Einschub dran (je Einschub höchstens drei, die mit dem neuen Wort zuerst)`])
+  })
+})
+
+describe('checkUsageAcrossLevels', () => {
+  const f1 = { file: 'content/hsk1/word-usage.json', data: { groups: [{ id: 'station' }], usage: { '谢谢|xie4 xie5': 'a' }, examples: { '我好。': 'Mir geht es gut.' } } }
+
+  it('lässt verschiedene IDs, Wörter und gleich übersetzte Beispielsätze durch', () => {
+    const f2 = { file: 'content/hsk2/word-usage.json', data: { groups: [{ id: 'vorn' }], usage: { '好|hao3': 'b' }, examples: { '我好。': 'Mir geht es gut.' } } }
+    const r = checkUsageAcrossLevels([f1, f2])
+    expect(r.problems).toEqual([])
+    expect(r.summary).toBe('2 Gruppen-IDs und 2 Gebrauchszeilen in 2 Stufen')
+  })
+
+  it('meldet eine Gruppen-ID, eine Gebrauchszeile oder eine Übersetzung, die eine frühere Stufe still ersetzen würde', () => {
+    const f3 = { file: 'content/hsk3/word-usage.json', data: { groups: [{ id: 'station' }], usage: { '谢谢|xie4 xie5': 'c' }, examples: { '我好。': 'Ich bin gut.' } } }
+    expect(checkUsageAcrossLevels([f1, f3]).problems).toEqual([
+      'content/hsk3/word-usage.json: Gruppen-ID „station“ steht schon in content/hsk1/word-usage.json',
+      'content/hsk3/word-usage.json: Gebrauchszeile zu „谢谢|xie4 xie5“ steht schon in content/hsk1/word-usage.json',
+      'content/hsk3/word-usage.json: Beispielsatz „我好。“ steht in content/hsk1/word-usage.json mit anderer Übersetzung',
+    ])
   })
 })
