@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { baseSyllable, otherReadings, shiftKind, shiftReason, shifted, spokenNumeric, thirdToneSandhi, wordSyllables } from './tone-shift'
+import { baseSyllable, marked, otherReadings, shiftKind, shiftReason, shifted, spokenNumeric, thirdToneSandhi, wordSyllables } from './tone-shift'
 
 describe('baseSyllable: Grundform wie im Wörterbuch', () => {
   it('不 und 一 im Grundton', () => {
@@ -72,5 +72,21 @@ describe('otherReadings', () => {
   it('ohne die Grundform von 不/一, andere Lesungen bleiben', () => {
     expect(otherReadings({ s: '不客气', n: 'bu2 ke4 qi5', a: ['bu4 ke4 qi5'] })).toEqual([])
     expect(otherReadings({ s: '太阳', n: 'tai4 yang5', a: ['tai4 yang2'] })).toEqual(['tai4 yang2'])
+  })
+})
+
+describe('marked', () => {
+  it('orange nur bei Tonregeln: 3.-Ton-Sandhi, 不, 一', () => {
+    expect(marked({ syl: 'ni2', base: 'ni3' })).toBe(true)
+    expect(marked({ syl: 'bu2', base: 'bu4' })).toBe(true)
+    expect(marked({ syl: 'yi4', base: 'yi1' })).toBe(true)
+  })
+  it('leicht gesprochen (个 in 一个, 友 in 小朋友) ist keine Tonregel und bleibt ohne Farbe', () => {
+    expect(marked(shifted('个', 'ge4', 'ge5'))).toBe(false)
+    expect(marked(shifted('友', 'you3', 'you5'))).toBe(false)
+    expect(shifted('个', 'ge4', 'ge5').base).toBe('ge4')
+  })
+  it('ohne Änderung nichts', () => {
+    expect(marked({ syl: 'hao3' })).toBe(false)
   })
 })

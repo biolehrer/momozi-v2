@@ -11,6 +11,7 @@
   import { tick } from 'svelte'
   import { course } from '../lib/course.svelte'
   import { numSyllableToMarked } from '../lib/pinyin/pinyin'
+  import { marked } from '../lib/pinyin/tone-shift'
   import { sentenceParts, wrapGroups } from '../lib/sentence'
   import { app, applyTheme, saveSettings } from '../lib/state.svelte'
   import {
@@ -66,7 +67,7 @@
               >{#each g as p, i (i)}{#if p.kind === 'punct'}<span class="ch"><span class="py">&nbsp;</span><span class="hz">{p.text}</span></span
                   >{:else}{@const tones = app.settings.toneColors ? syllableColors(p.chars.map((c) => c.syl)) : []}{#each p.chars as c, j (j)}<span
                       class="ch"
-                      ><span class="py" class:shift={!!c.base}>{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}"
+                      ><span class="py" class:shift={marked(c)}>{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}"
                         >{c.ch}</span
                       ></span
                     >{/each}{/if}{/each}</span
@@ -156,7 +157,7 @@
   }
   .py.shift {
     color: var(--shift);
-    font-weight: 700;
+    font-weight: 600;
   }
   .hz {
     font-family: var(--font-zh);

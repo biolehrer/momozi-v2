@@ -8,6 +8,7 @@
   // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tones/tone-colors.ts), auch ohne Pinyin-Anzeige; das
   // Pinyin bleibt grau.
   import { numSyllableToMarked } from '../lib/pinyin/pinyin'
+  import { marked } from '../lib/pinyin/tone-shift'
   import { showToneTip, tipLines } from '../lib/pinyin/tone-tip.svelte'
   import { app } from '../lib/state.svelte'
   import { syllableColors, toneClass } from '../lib/tones/tone-colors'
@@ -24,7 +25,7 @@
       class="zh-inline"
       lang="zh-Hans"
       >{#if p.words}{#each p.words as w, j (j)}{@const tones = colored ? syllableColors(w.map((c) => c.syl)) : []}{@const lines = pinyin ? tipLines(w) : []}{#if j}<wbr />{/if}{#snippet chars()}{#each w as c, k (k)}{#if c.syl && pinyin}<ruby
-                  ><span class={toneClass(tones[k])}>{c.ch}</span><rt class:shift={!!c.base}>{numSyllableToMarked(c.syl)}</rt></ruby
+                  ><span class={toneClass(tones[k])}>{c.ch}</span><rt class:shift={marked(c)}>{numSyllableToMarked(c.syl)}</rt></ruby
                 >{:else}<span class={toneClass(tones[k])}>{c.ch}</span>{/if}{/each}{/snippet}{#if lines.length}<span
             class="w tip"
             role="button"
@@ -50,7 +51,7 @@
   }
   rt.shift {
     color: var(--shift);
-    font-weight: 700;
+    font-weight: 600;
   }
   .w.tip {
     cursor: pointer;

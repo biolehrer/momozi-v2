@@ -26,7 +26,7 @@
   import { tapSounds } from '../lib/audio/hearing.svelte'
   import { Peek } from '../lib/peek.svelte'
   import { numSyllableToMarked } from '../lib/pinyin/pinyin'
-  import { wordSyllables } from '../lib/pinyin/tone-shift'
+  import { marked, wordSyllables } from '../lib/pinyin/tone-shift'
   import { showToneTip, tipLines } from '../lib/pinyin/tone-tip.svelte'
   import { showsPinyin, type PinyinShow } from '../lib/pinyin/pinyin-mode'
   import { sentenceParts, wrapGroups } from '../lib/sentence'
@@ -94,7 +94,7 @@
   {#each chars as c, j (j)}{#if j === holeAt}<span class="ch hole" aria-label="fehlendes Zeichen"
         ><span class="py">{numSyllableToMarked(c.syl)}</span><span class="hz">&#x3000;</span></span
       >{:else}<span class="ch"
-        ><span class="py" class:shift={!!c.base}>{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}">{c.ch}</span></span
+        ><span class="py" class:shift={marked(c)}>{c.syl ? numSyllableToMarked(c.syl) : ' '}</span><span class="hz {toneClass(tones[j]) ?? ''}">{c.ch}</span></span
       >{/if}{/each}
 {/snippet}
 
@@ -194,7 +194,7 @@
   }
   .word .py.shift {
     color: var(--shift);
-    font-weight: 700;
+    font-weight: 600;
   }
   /* Wort ohne Pinyin: Platz bleibt, damit die Zeichen in einer Höhe stehen und Aufdecken nichts verschiebt */
   .word.no-py .py {
