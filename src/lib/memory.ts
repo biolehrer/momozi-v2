@@ -146,6 +146,28 @@ export function isSecure(item: MemoryItem | undefined): boolean {
   return !!item && item.box >= SECURE_BOX && runOf(item) >= 1
 }
 
+/** beim Springen übersprungene Wörter: so viele werden je Tag zum ersten Mal fällig (assumeKnown) */
+export const ASSUMED_PER_DAY = 10
+
+/**
+ * Wörter, die man beim Vorspringen übersprungen hat (lib/path/placement.ts, skippedWords), als vermutlich bekannt in die
+ * Lernkartei: Fach SECURE_BOX, aber noch nicht sicher (run 0), bis eine Wiederholung es zeigt. Damit nicht alles auf einmal
+ * kommt, werden ab morgen je Tag ASSUMED_PER_DAY fällig, in der Reihenfolge des Pfads. Schon vorhandene Einträge bleiben,
+ * wie sie sind (`have`).
+ */
+export function assumeKnown(ids: readonly ItemId[], have: (id: ItemId) => boolean, now: number): MemoryItem[] {
+  const fresh = [...new Set(ids)].filter((id) => !have(id))
+  return fresh.map((id, i) => ({
+    id,
+    box: SECURE_BOX,
+    due: startOfDayIn(now, 1 + Math.floor(i / ASSUMED_PER_DAY)),
+    seen: 0,
+    wrong: 0,
+    last: now,
+    run: 0,
+  }))
+}
+
 export function isDue(item: MemoryItem, now: number): boolean {
   return item.due <= now
 }

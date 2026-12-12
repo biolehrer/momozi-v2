@@ -5,8 +5,8 @@
 // Einheit, ohne Wiederholung nach Fehlern. Bestanden ab PLACEMENT_PASS; sonst empfiehlt er die erste Einheit, in der zu
 // viel fehlte, und man kann trotzdem springen.
 // Reine Rechenlogik ohne Svelte-Zustand (Ablauf: Path.svelte und Lesson.svelte, Speicher: progress.svelte.ts).
-import { isNodeStep, type PathLesson, type PathStep } from '../content.ts'
-import type { ItemId } from '../memory.ts'
+import { isNodeStep, newWordsOf, type PathLesson, type PathStep } from '../content.ts'
+import { wordItem, type ItemId } from '../memory.ts'
 
 /** Aufgaben im Einstufungstest höchstens (etwa 5 Minuten) */
 export const PLACEMENT_TASKS = 20
@@ -150,6 +150,15 @@ export function skippedAnswers(
   const stop = units.findIndex((u) => u.id === target)
   const skipped = new Set((stop < 0 ? units : units.slice(0, stop)).map((u) => u.id))
   return Object.fromEntries(Object.entries(first).filter(([id]) => skipped.has(unitOf.get(id) ?? '')))
+}
+
+/**
+ * Wörter der Lektionen, die ein Sprung zu `target` überspringt, in Pfad-Reihenfolge (ohne Einheiten ab `target`). Sie kommen
+ * als vermutlich bekannt in die Lernkartei (assumeKnown in memory.ts), damit „Wiederholen“ sie nach und nach abfragt.
+ */
+export function skippedWords(units: readonly Pick<SkippedUnit, 'id' | 'lessons'>[], target: string): ItemId[] {
+  const stop = units.findIndex((u) => u.id === target)
+  return (stop < 0 ? units : units.slice(0, stop)).flatMap((u) => u.lessons.flatMap((l) => newWordsOf(l).map(wordItem)))
 }
 
 /** Geschätzte Minuten für einen Einstufungstest mit so vielen Aufgaben (etwa 12 Sekunden je Aufgabe) */

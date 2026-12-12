@@ -744,7 +744,10 @@ export interface PathLesson extends Lesson {
   unitIcon?: string
   /** was man in der Einheit lernt (Unit.goal) */
   unitGoal?: string
-  /** Nummer der Lektion innerhalb der Stufe (ab 1) */
+  /**
+   * Nummer der Lektion innerhalb der Stufe (ab 1). Gezählt werden nur Lektionen mit neuem Stoff (kind „neu“), denn nur
+   * sie heißen in der App „Lektion …“; Test und Abschlusstest tragen die Nummer der Lektion davor und zeigen sie nicht.
+   */
   number: number
   /** Position im gesamten Pfad (ab 0) */
   index: number
@@ -1266,7 +1269,7 @@ export function buildPath(files: readonly LessonFile[], today?: string): PathLes
         // Training, Geschichte, Gespräch und Podcast: buildNodes
         if (isNode(lesson)) continue
         if (!isReviewed(lesson.reviewed, today)) return out
-        number++
+        if (lesson.kind === 'neu') number++
         out.push({
           ...lesson,
           level: file.level,

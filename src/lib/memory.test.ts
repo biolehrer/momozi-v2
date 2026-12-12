@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import {
+  ASSUMED_PER_DAY,
+  assumeKnown,
   daysUntilDue,
   dueSummary,
   formResultKey,
@@ -11,6 +13,7 @@ import {
   rememberResult,
   rememberRound,
   runOf,
+  SECURE_BOX,
   SPEAK_FORM,
   SPEAK_WEIGHT,
   tooMuchDue,
@@ -198,5 +201,17 @@ describe('Schwächen je Übungsform', () => {
     expect(weakestForm(item, ['zh-de', 'audio-zh', 'de-zh'])).toBe('de-zh')
     expect(weakestForm(item, ['zh-de'])).toBeUndefined()
     expect(weakestForm(undefined, ['zh-de'])).toBeUndefined()
+  })
+})
+
+describe('übersprungene Wörter als vermutlich bekannt', () => {
+  it('Fach SECURE_BOX, noch nicht sicher, ab morgen je Tag ASSUMED_PER_DAY fällig; vorhandene bleiben', () => {
+    const ids = Array.from({ length: ASSUMED_PER_DAY + 2 }, (_, i) => `w:${i}`)
+    const out = assumeKnown([...ids, 'w:0'], (id) => id === 'w:1', at(28))
+    expect(out.map((i) => i.id)).toEqual(ids.filter((id) => id !== 'w:1'))
+    expect(out.every((i) => i.box === SECURE_BOX && !isSecure(i) && i.seen === 0)).toBe(true)
+    expect(out[0].due).toBe(new Date(2026, 10, 29).getTime())
+    expect(out[ASSUMED_PER_DAY - 1].due).toBe(new Date(2026, 10, 29).getTime())
+    expect(out[ASSUMED_PER_DAY].due).toBe(new Date(2026, 10, 30).getTime())
   })
 })

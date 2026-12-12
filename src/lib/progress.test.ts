@@ -59,7 +59,8 @@ describe('buildPath', () => {
   it('Stufen der Reihe nach, Nummern je Stufe, Einheiten mitgeführt', () => {
     const path = buildPath(FILES)
     expect(path.map((l) => l.id)).toEqual(['h1-l01', 'h1-l02', 'h1-l03', 'h2-l01'])
-    expect(path.map((l) => l.number)).toEqual([1, 2, 3, 1])
+    // h1-l03 ist ein Test: Er trägt die Nummer der Lektion davor, gezählt werden nur neue Lektionen
+    expect(path.map((l) => l.number)).toEqual([1, 2, 2, 1])
     expect(path[2]).toMatchObject({ unitId: 'h1-u02', unitNumber: 2, index: 2, level: 1 })
   })
   it('ab der ersten ungeprüften Lektion ist Schluss – auch für spätere Stufen', () => {

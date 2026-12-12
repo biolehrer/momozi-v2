@@ -401,7 +401,7 @@
   {#if phase === 'drill' && chosen && item}
     <FeedbackSheet
       tone={correct ? 'good' : 'bad'}
-      title={correct ? 'Richtig!' : item.kind === 'listen' ? `Das war ${show(item.say)}.` : `Richtig geschrieben: ${show(item.say)}`}
+      title={correct ? 'Richtig!' : item.kind === 'listen' ? `Das war ${show(item.say)}.` : `Nicht ganz. So schreibt man es: ${show(item.say)}`}
       onnext={next}
     >
       {#if item.kind === 'listen' && !correct}

@@ -15,6 +15,7 @@ import { SYNCED_ZEICHEN } from '../sync/lernstand'
 import { changedKeys, noteDeletedDeck, stampChanges, ZEICHEN_SETTINGS_AT_META } from '../sync/stamps'
 import { course } from '../course.svelte'
 import { loadWordList } from '../data'
+import { unitStart } from '../path/placement'
 import { doneLessons, progress } from '../progress.svelte'
 import { app } from '../state.svelte'
 import { wordKey, type Word } from '../types'
@@ -156,12 +157,18 @@ export function deckName(id: string): string {
   return zeichen.decks.find((d) => d.id === id)?.name ?? hskSets().find((s) => s.id === id)?.name ?? 'Deck'
 }
 
-/** Wörter des Decks „Aus deinen Lektionen“: alle neuen Wörter der abgeschlossenen Lektionen, in der Reihenfolge des Pfads */
+/**
+ * Wörter des Decks „Aus deinen Lektionen“: alle neuen Wörter der abgeschlossenen Lektionen, in der Reihenfolge des Pfads,
+ * dazu die der Lektionen, die man beim Vorspringen übersprungen hat (alles vor der Einheit des Sprungs): Wer zu HSK 2
+ * springt, kann HSK 1 und übt dessen Zeichen hier mit.
+ */
 export function lessonWords(): Word[] {
   void progress.lessons
   const data = course.data
   if (!data) return []
-  return lessonDeckKeys(data.path, doneLessons(), data.names ?? new Set()).flatMap((k) => data.words.get(k) ?? [])
+  const jumpAt = progress.jump ? unitStart(data.path, progress.jump) : -1
+  const done = new Set([...doneLessons(), ...data.path.slice(0, Math.max(0, jumpAt)).map((l) => l.id)])
+  return lessonDeckKeys(data.path, done, data.names ?? new Set()).flatMap((k) => data.words.get(k) ?? [])
 }
 
 // steht in einem eigenen kleinen Modul, damit auch die Seite „Üben“ (Unterzeile der Kachel „Zeichen üben“) es ohne diesen Bereich laden kann

@@ -81,7 +81,9 @@
     {#each letters as ch, i (i)}
       {#if vowels.includes(i)}
         {@const n = vowels.indexOf(i) + 1}
-        {@const shown = (answered && i === right) || (!answered && over === i)}
+        <!-- nach der Antwort: richtig gesetzt in Tonfarbe, falsch gesetzt blass in Rot (sichtbar, wo man es hingesetzt hat) -->
+        {@const missed = answered && picked === i && i !== right}
+        {@const shown = (answered && i === right) || (!answered && over === i) || missed}
         <button
           class="letter spot"
           class:over={!answered && over === i}
@@ -92,7 +94,7 @@
           aria-label="Tonzeichen auf {ch}"
           onclick={() => onpick(i)}
         >
-          <span class="ch" class:inked={shown} class:settled={answered && i === right} style:--ink-tone="var(--tone{tone})"
+          <span class="ch" class:inked={shown} class:missed class:settled={answered && i === right} style:--ink-tone="var(--tone{tone})"
             >{shown ? markedLetter(ch, tone) : ch}</span
           >
           {#if !answered}<kbd class="key">{n}</kbd>{/if}
@@ -209,6 +211,10 @@
   }
   .spot.over .ch.inked {
     opacity: 0.6;
+  }
+  .ch.inked.missed {
+    color: var(--bad);
+    opacity: 0.55;
   }
   .ch.settled {
     animation: settle 0.22s ease-out;
