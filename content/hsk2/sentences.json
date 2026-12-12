@@ -573,7 +573,7 @@
         "很|hen3",
         "远|yuan3"
       ],
-      "spoken": "bei3 jing1/li2/han4 bao3/hen2/yuan3 .",
+      "spoken": "bei3 jing1/li2/han4 bao2/hen2/yuan3 .",
       "de": "Peking ist weit weg von Hamburg."
     },
     {
@@ -804,7 +804,7 @@
         "很|hen3",
         "远|yuan3"
       ],
-      "spoken": "cong2/bei3 jing1/dao4/han4 bao3/hen2/yuan3 .",
+      "spoken": "cong2/bei3 jing1/dao4/han4 bao2/hen2/yuan3 .",
       "de": "Von Peking bis Hamburg ist es weit."
     },
     {
@@ -1020,7 +1020,7 @@
         "左|zuo3",
         "走|zou3"
       ],
-      "spoken": "wo2/wang3/you4/zou3 , ni2/wang3/zuo2/zou3 .",
+      "spoken": "wo2/wang3/you4/zou3 , ni2/wang2/zuo2/zou3 .",
       "de": "Ich gehe nach rechts, du nach links."
     },
     {
@@ -1459,7 +1459,7 @@
         "我|wo3",
         "打电话|da3 dian4 hua4"
       ],
-      "spoken": "dao4/le5/men2 kou3/gei2/wo2/da3 dian4 hua4 .",
+      "spoken": "dao4/le5/men2 kou2/gei2/wo2/da3 dian4 hua4 .",
       "de": "Ruf mich an, wenn du vor der Tür bist."
     },
     {
@@ -2661,7 +2661,7 @@
         "的|de5",
         "贵|gui4"
       ],
-      "spoken": "wo3/de5/dian4 nao3/bi2/ni3/de5/gui4 .",
+      "spoken": "wo3/de5/dian4 nao2/bi2/ni3/de5/gui4 .",
       "de": "Mein Computer ist teurer als deiner.",
       "of": "h2-l06-s08"
     },
@@ -3154,7 +3154,7 @@
         "条|tiao2",
         "裤子|ku4 zi5"
       ],
-      "spoken": "wo2/xiang3/mai2/liang3/tiao2/ku4 zi5 .",
+      "spoken": "wo2/xiang2/mai2/liang3/tiao2/ku4 zi5 .",
       "de": "Ich möchte zwei Hosen kaufen.",
       "of": "h2-l07-s01"
     },
@@ -6541,7 +6541,7 @@
         "很|hen3",
         "好|hao3"
       ],
-      "spoken": "wo3/shen1 ti3/hen2/hao3 .",
+      "spoken": "wo3/shen1 ti2/hen2/hao3 .",
       "de": "Gesundheitlich geht es mir gut.",
       "lit": "Mein Körper ist gut."
     },
@@ -6969,7 +6969,7 @@
         "很|hen3",
         "累|lei4"
       ],
-      "spoken": "yin1 wei4/gong1 zuo4/tai4/duo1 , suo2 yi3/wo2/hen3/lei4 .",
+      "spoken": "yin1 wei4/gong1 zuo4/tai4/duo1 , suo2 yi2/wo2/hen3/lei4 .",
       "de": "Weil ich zu viel Arbeit habe, bin ich müde.",
       "of": "h2-l14-s01"
     },
@@ -7038,7 +7038,7 @@
         "少|shao3",
         "休息|xiu1 xi5"
       ],
-      "spoken": "ta1/tai4/mang2/le5 , suo2 yi3/hen2/shao3/xiu1 xi5 .",
+      "spoken": "ta1/tai4/mang2/le5 , suo2 yi2/hen2/shao3/xiu1 xi5 .",
       "de": "Er hat zu viel zu tun, deshalb ruht er sich selten aus."
     },
     {
@@ -9215,7 +9215,7 @@
         "电话|dian4 hua4",
         "呢|ne5"
       ],
-      "spoken": "wo3/zheng4/xiang2/gei3/ni2/da3/dian4 hua4/ne5 !",
+      "spoken": "wo3/zheng4/xiang2/gei2/ni2/da3/dian4 hua4/ne5 !",
       "de": "Ich wollte dich gerade anrufen!"
     },
     {
@@ -10058,7 +10058,7 @@
         "吃|chi1",
         "饭|fan4"
       ],
-      "spoken": "wo2/xiang3/qing2/ni3/chi1/fan4 .",
+      "spoken": "wo2/xiang2/qing2/ni3/chi1/fan4 .",
       "de": "Ich möchte dich zum Essen einladen."
     },
     {
@@ -14577,6 +14577,7 @@
       ],
       "spoken": "mei2/wen4 ti2 , ming2 tian1/wo3/kai1 che1/song4/ni3 men5/qu4/ji1 chang3 .",
       "de": "Kein Problem, morgen fahre ich euch zum Flughafen.",
+      "note": "送 heißt hier „hinbringen, begleiten“, nicht „schenken“: 送你们去机场 „euch zum Flughafen bringen“.",
       "alt": [
         "没问题，我明天开车送你们去机场。"
       ]
@@ -16571,26 +16572,27 @@
     },
     {
       "id": "h2-l30a-v04",
-      "zh": "大家一吃完，我们就开始唱歌了。",
+      "zh": "我们一吃完饭，就开始唱歌了。",
       "words": [
-        "大家|da4 jia1",
+        "我们|wo3 men5",
         "一|yi1",
         "吃|chi1",
         "完|wan2",
-        "我们|wo3 men5",
+        "饭|fan4",
         "就|jiu4",
         "开始|kai1 shi3",
         "唱|chang4",
         "歌|ge1",
         "了|le5"
       ],
-      "spoken": "da4 jia1/yi4/chi1/wan2 , wo3 men5/jiu4/kai1 shi3/chang4/ge1/le5 .",
-      "de": "Kaum hatten alle aufgegessen, fingen wir an zu singen.",
+      "spoken": "wo3 men5/yi4/chi1/wan2/fan4 , jiu4/kai1 shi3/chang4/ge1/le5 .",
+      "de": "Kaum hatten wir gegessen, fingen wir an zu singen.",
+      "lit": "Kaum hatten wir das Essen beendet, fingen wir an zu singen.",
       "of": "h2-l30a-s19"
     },
     {
       "id": "h2-l30a-s22",
-      "zh": "王老师让丽娜说说她的生日。",
+      "zh": "王老师让丽娜说说她过生日的事。",
       "words": [
         "王|wang2",
         "老师|lao3 shi1",
@@ -16598,12 +16600,14 @@
         "丽娜|li4 na4",
         "说说|shuo1 shuo5",
         "她|ta1",
+        "过|guo4",
+        "生日|sheng1 ri4",
         "的|de5",
-        "生日|sheng1 ri4"
+        "事|shi4"
       ],
-      "spoken": "wang2/lao3 shi1/rang4/li4 na4/shuo1 shuo5/ta1/de5/sheng1 ri4 .",
+      "spoken": "wang2/lao3 shi1/rang4/li4 na4/shuo1 shuo5/ta1/guo4/sheng1 ri4/de5/shi4 .",
       "de": "Herr Wang lässt Lena von ihrem Geburtstag erzählen.",
-      "lit": "Lehrer Wang lässt Lena ein bisschen über ihren Geburtstag sprechen."
+      "lit": "Lehrer Wang lässt Lena ein bisschen von der Sache erzählen, wie sie Geburtstag gefeiert hat."
     },
     {
       "id": "h2-l30a-s23",

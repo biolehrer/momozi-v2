@@ -399,7 +399,7 @@
               "等|deng3",
               "你|ni3"
             ],
-            "spoken": "wo3 men5/zai4/men2 kou3/deng2/ni3 .",
+            "spoken": "wo3 men5/zai4/men2 kou2/deng2/ni3 .",
             "de": "Wir warten am Eingang auf dich.",
             "voice": "m"
           },
@@ -1865,18 +1865,18 @@
           "lines": [
             {
               "id": "h2-pt-hm4-2l1",
-              "zh": "你听，那是什么在叫？",
+              "zh": "你听，外面是什么在叫？",
               "words": [
                 "你|ni3",
                 "听|ting1",
-                "那|na4",
+                "外面|wai4 mian4",
                 "是|shi4",
                 "什么|shen2 me5",
                 "在|zai4",
                 "叫|jiao4"
               ],
-              "spoken": "ni3/ting1 , na4/shi4/shen2 me5/zai4/jiao4 ?",
-              "de": "Hör mal, was ruft denn da?",
+              "spoken": "ni3/ting1 , wai4 mian5/shi4/shen2 me5/zai4/jiao4 ?",
+              "de": "Hör mal, was ruft denn da draußen?",
               "voice": "m"
             },
             {
@@ -4074,7 +4074,7 @@
                 "一些|yi4 xie1",
                 "牛奶|niu2 nai3"
               ],
-              "spoken": "hao3/de5 , wo2/ye3/xiang2/mai3/yi4 xie1/niu2 nai3 .",
+              "spoken": "hao3/de5 , wo2/ye2/xiang2/mai3/yi4 xie1/niu2 nai3 .",
               "de": "Gut, ich will auch etwas Milch kaufen.",
               "voice": "f"
             }
@@ -4240,11 +4240,11 @@
         {
           "line": {
             "id": "h2-pt-rm1-2",
-            "zh": "过年的时候，我们家都吃这个，但是不能吃完。",
+            "zh": "每年过年，我们家都吃这个，但是不能吃完。",
             "words": [
+              "每|mei3",
+              "年|nian2",
               "过年|guo4 nian2",
-              "的|de5",
-              "时候|shi2 hou5",
               "我们|wo3 men5",
               "家|jia1",
               "都|dou1",
@@ -4256,8 +4256,8 @@
               "吃|chi1",
               "完|wan2"
             ],
-            "spoken": "guo4 nian2/de5/shi2 hou5 , wo3 men5/jia1/dou1/chi1/zhe4 ge5 , dan4 shi4/bu4/neng2/chi1/wan2 .",
-            "de": "Zu Neujahr essen wir das immer, aber man darf es nicht aufessen."
+            "spoken": "mei3/nian2/guo4 nian2 , wo3 men5/jia1/dou1/chi1/zhe4 ge5 , dan4 shi4/bu4/neng2/chi1/wan2 .",
+            "de": "Jedes Jahr zu Neujahr essen wir das, aber man darf es nicht aufessen."
           },
           "answer": 5
         },
@@ -5949,7 +5949,7 @@
               "去|qu4",
               "上班|shang4 ban1"
             ],
-            "spoken": "suo2 yi3/wo2/mei3/tian1/zou3 lu4/qu4/shang4 ban1 .",
+            "spoken": "suo2 yi2/wo2/mei3/tian1/zou3 lu4/qu4/shang4 ban1 .",
             "de": "Deshalb gehe ich jeden Tag zu Fuß zur Arbeit."
           }
         ],
@@ -6733,7 +6733,7 @@
                 "很|hen3",
                 "好|hao3"
               ],
-              "spoken": "nai3 nai5/jin1 nian2/ba1/shi2/duo1/sui4/le5 , shen1 ti3/hen2/hao3 .",
+              "spoken": "nai3 nai5/jin1 nian2/ba1/shi2/duo1/sui4/le5 , shen1 ti2/hen2/hao3 .",
               "de": "Oma ist dieses Jahr über achtzig und sehr gesund."
             },
             {
@@ -7951,7 +7951,7 @@
               "等|deng3",
               "你|ni3"
             ],
-            "spoken": "wo3 men5/zai4/ji1 chang3/deng2/ni3 .",
+            "spoken": "wo3 men5/zai4/ji1 chang2/deng2/ni3 .",
             "de": "Wir warten am Flughafen auf dich."
           },
           "gap": 2

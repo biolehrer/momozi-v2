@@ -6,7 +6,8 @@
 //     gibt es in src/lib/icons.ts
 //   - Sätze: Wortzerlegung ergibt den Satz (Verdopplungen und Stücke getrennter Wörter als Formen ihres Grundworts,
 //     src/lib/word-forms.ts), gesprochenes Pinyin passt Silbe für Silbe zur Grundform der Wörter
-//     (erlaubt sind nur neutraler Ton, 3.-Ton-Sandhi vor einem 3. Ton und der Tonwechsel von 一/不),
+//     (erlaubt sind nur neutraler Ton, 3.-Ton-Sandhi vor einem 3. Ton und der Tonwechsel von 一/不; Ketten aus 3. Tönen
+//     flüssig: jeder außer dem letzten 2. Ton),
 //     Satzzeichen stimmen überein, weitere Wortstellungen (alt) bestehen aus denselben Wörtern
 //   - Pfad: jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt, Sätze nutzen nur bis dahin gelernte
 //     Wörter, Wiederholungen verweisen nur auf früher Eingeführtes, jedes Wort wird nur einmal neu eingeführt
@@ -301,6 +302,12 @@ export function checkSpoken(s: Pick<Sentence, 'zh' | 'words' | 'spoken'>, words:
   syls.forEach((x, i) => {
     const next = nextOf(i)
     const t = x.said
+    // Ketten aus 3. Tönen flüssig, wie die App sie ohne Satz anzeigt (thirdToneSandhi): Steigt ein 3. Ton, weil ein
+    // 3. folgt, steigt auch der davor (我也想买 wó yé xiáng mǎi, nicht wó yě xiáng mǎi nach Sinngruppen).
+    if (x.cit === 3 && t === 3 && next?.cit === 3 && next.said === 2) {
+      problems.push(`„${x.ch}“ vor „${next.ch}“: In einer Kette aus 3. Tönen wird jeder außer dem letzten zum 2. Ton`)
+      return
+    }
     if (t === x.cit || t === 5 || x.alt.has(t)) return
     if (x.ch === '一' && (t === 1 || (t === 2 && next?.cit === 4) || (t === 4 && !!next && [1, 2, 3].includes(next.cit)))) return
     if (x.ch === '不' && (t === 4 || (t === 2 && next?.cit === 4))) return
