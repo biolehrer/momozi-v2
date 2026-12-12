@@ -42,6 +42,7 @@
   import { addressCheck, checkBuild, differingParts } from '../../lib/lesson/answer'
   import { isTimeOrder } from '../../lib/lesson/time-order'
   import { meaningRules, splitIntoWords, typingIndex } from '../../lib/lesson/typing'
+  import { holdPage } from '../../lib/hold-page'
   import { progress } from '../../lib/progress.svelte'
   import { wordKey, type Word } from '../../lib/types'
 
@@ -235,7 +236,7 @@
   <div class="ime-space" style:height="{kbHeight}px" aria-hidden="true"></div>
 </div>
 
-<div class="ime" bind:clientHeight={kbHeight}>
+<div class="ime" bind:clientHeight={kbHeight} {@attach holdPage}>
   <div class="ime-inner">
     <div class="cands" class:nudge role="toolbar" aria-label="Zeichen zur Wahl" onanimationend={() => (nudge = false)}>
       {#each cands as c, i (`${c.text}:${c.end}`)}
@@ -336,7 +337,8 @@
     touch-action: manipulation;
   }
 
-  /* Leiste und Tastatur: unten fest, über die ganze Breite; Tasten in einer Spalte von höchstens 560 px */
+  /* Leiste und Tastatur: unten fest, über die ganze Breite; Tasten in einer Spalte von höchstens 560 px. Wischen darauf
+     bewegt nicht die Seite (holdPage), nur die Zeichenleiste quer */
   .ime {
     position: fixed;
     left: 0;
@@ -358,6 +360,7 @@
     display: flex;
     align-items: stretch;
     overflow-x: auto;
+    overscroll-behavior: contain;
     scrollbar-width: none;
     padding: 0 6px;
     border-bottom: 1px solid var(--line);
