@@ -26,6 +26,8 @@ Wie Lektionen, Sätze, Grammatik, Texte und Aussprache in Momozì 2 aufgebaut si
 | `content/aussprache.json` | Erklärkarte des freiwilligen Knotens „Aussprache“ vor Lektion 1 |
 | `content/momo.json` | Momos Hinweise |
 
+IDs beginnen mit ihrer Stufe (`h3-u01`, `h3-l01`, `h3-l01-s01`, `h3-g01`, `h3-st01`, auch Zeilen, Fragen und Aufgabensätze); die Inhaltsprüfung verlangt das für alle Dateien der Stufe außer den Gruppennamen in `word-usage.json`. Eine Stufe ohne Einheiten, wie HSK 3, bis seine erste Rolle fertig ist, zeigt die App nicht: In der Auswahl der Stufen steht sie nur unter „Lektionen folgen“. Ausprobieren lässt sich eine dritte Stufe mit `npm run dev:teststufe` (kleine Teststufe in `scripts/teststufe/hsk3/`, IDs mit `p3-`).
+
 Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `保罗|bao3 luo2`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
 
 ## Prüfvermerk und Freigabe
