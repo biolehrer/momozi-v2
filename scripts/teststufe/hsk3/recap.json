@@ -1,0 +1,30 @@
+{
+  "level": 3,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-12"
+  },
+  "units": [
+    {
+      "unit": "p3-u01",
+      "hanzi": "搬",
+      "pinyin": "ban1",
+      "meaning": "tragen",
+      "from": "搬|ban1",
+      "can": [
+        {
+          "text": "sagen, ob eine Wohnung ruhig ist",
+          "sentence": "p3-l01-s01"
+        },
+        {
+          "text": "fragen, was es in der Nähe gibt",
+          "sentence": "p3-l01-s02"
+        },
+        {
+          "text": "sagen, wohin eine Kiste kommt",
+          "sentence": "p3-l02-s06"
+        }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,7 @@ import { checkAussprache } from './content/aussprache-rules.ts'
 import { checkBausteinInfo } from './content/baustein-rules.ts'
 import { checkComplete } from './content/ergaenzen-rules.ts'
 import { checkCourse, type LevelFiles } from './content/course-rules.ts'
+import { checkLevelIds, LEVEL_ID_FILES } from './content/level-id-rules.ts'
 import { checkMomo } from './content/momo-rules.ts'
 import { checkTimeOrders, type OrderExceptions } from './content/order-rules.ts'
 import { checkWordParts } from './content/parts-rules.ts'
@@ -344,6 +345,26 @@ section('Pinyin in Klammern', () => {
   }
 })
 
+// IDs je Stufe (Regel: scripts/content/level-id-rules.ts): alles in content/hskN/ beginnt mit hN-
+section('IDs der Stufen', () => {
+  const levels = new Map<number, { file: string; data: unknown }[]>()
+  const kinds: readonly string[] = LEVEL_ID_FILES
+  for (const f of files) {
+    const m = f.match(/^content\/hsk(\d+)\/([a-z-]+)\.json$/)
+    if (!m || !kinds.includes(m[2])) continue
+    const list = levels.get(Number(m[1])) ?? []
+    list.push({ file: f, data: readJson(f) })
+    levels.set(Number(m[1]), list)
+  }
+  let count = 0
+  const problems: Problems = []
+  for (const [level, list] of [...levels].sort((a, b) => a[0] - b[0])) {
+    const r = checkLevelIds(level, list)
+    count += r.count
+    problems.push(...r.problems)
+  }
+  return { summary: `${count} IDs in ${levels.size} Stufen`, problems }
+})
 // Strichdaten für „Zeichen üben“ (Regeln: scripts/content/stroke-rules.ts): für jedes Zeichen in `write` der Lektionen;
 // fehlende bei den übrigen Wörtern der Listen nur als Hinweis
 section('Strichdaten (Zeichen üben)', () => {
