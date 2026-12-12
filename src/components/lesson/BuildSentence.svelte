@@ -2,9 +2,9 @@
   // Satz aus Wort-Bausteinen bauen – nach der deutschen Übersetzung oder nach dem Gehörten, mit ein paar Ablenkern
   // (lib/lesson/distractors.ts). Antippen eines Bausteins spielt nur dieses Wort; nach der Lösung spielt die Lektion
   // den ganzen Satz (views/Lesson.svelte). Richtig ist jede Folge, die den Satz, eine weitere Wortstellung (alt) oder
-  // die Anrede am anderen Ende ergibt (lib/lesson/answer.ts). Satzzeichen stehen von selbst im Antwortfeld. Ist die
-  // Antwort „auch richtig“, markiert das Antwortfeld, was anders steht als im Kurs, und die Rückmeldung (Lesson.svelte)
-  // markiert dasselbe im Satz des Kurses (differingParts).
+  // die Anrede am anderen Ende ergibt (lib/lesson/answer.ts), nach dem Gehörten auch mit 他/她/它 vertauscht (alle tā).
+  // Satzzeichen stehen von selbst im Antwortfeld. Ist die Antwort „auch richtig“, markiert das Antwortfeld, was anders
+  // steht als im Kurs, und die Rückmeldung (Lesson.svelte) markiert dasselbe im Satz des Kurses (differingParts).
   // Liegen die Bausteine des Satzes schon in einer richtigen Folge da, tauschen zwei die Plätze (unsolvedOrder).
   // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin/pinyin-mode.ts).
   // Ein angetippter Baustein gleitet an seinen Platz im Antwortfeld und beim Zurücknehmen wieder in die Auswahl (FLIP,
@@ -175,10 +175,11 @@
   function check() {
     if (!chosen.length || checked !== null) return
     const words = chosen.map((id) => tiles[id].w)
-    const res = checkBuild(s, words, isAddress)
+    // nach dem Gehörten zählt, was man hören kann: 他/她/它 vertauscht ist auch richtig (HEARD_ALIKE)
+    const res = checkBuild(s, words, isAddress, ex.prompt === 'audio')
     checked = res !== false
     answerCue(checked)
-    if (res === 'alt' || res === 'anrede') {
+    if (res === 'alt' || res === 'anrede' || res === 'klang') {
       const diff = differingParts(s, words, res, isAddress)
       marked = diff.answer
       const note = res === 'alt' && isTimeOrder(s, words.map((w) => w.s).join(''), (h) => nameHanzi.has(h)) ? 'zeit' : res

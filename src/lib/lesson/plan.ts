@@ -222,7 +222,8 @@ function poolWithoutFamily(s: Sentence, ctx: PlanContext): readonly string[] {
 
 function translate(s: Sentence, prompt: 'zh' | 'audio', ctx: PlanContext): Exercise {
   const p = prompt === 'audio' && !ctx.sentenceAudio(s.id) ? 'zh' : prompt
-  return { kind: 'translate', id: s.id, prompt: p, options: translationOptions(s, poolWithoutFamily(s, ctx), ctx.sentence, TRANSLATE_OPTIONS, ctx.rng), ...variantOf(s) }
+  const options = translationOptions(s, poolWithoutFamily(s, ctx), ctx.sentence, TRANSLATE_OPTIONS, ctx.rng, p === 'audio')
+  return { kind: 'translate', id: s.id, prompt: p, options, ...variantOf(s) }
 }
 
 /**

@@ -903,7 +903,8 @@
         <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden. Die Wörter mit Fehler kommen bald wieder.'}</p>
       {:else if s && feedback.note}
         <!-- „Auch richtig“ (BuildSentence): Grund in normaler Größe und der Satz des Kurses auf eigener Karte; was anders
-             steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht -->
+             steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht. `klang`: nach dem Gehörten
+             他/她/它 vertauscht, die Karte zeigt, welches tā gemeint war -->
         {@const front = feedback.marks?.[0] === 0}
         <p class="fb-why">
           <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
@@ -912,12 +913,20 @@
               ? 'Die Anrede kann vorn oder hinten stehen.'
               : feedback.note === 'zeit'
                 ? 'Die Zeitangabe darf vor oder nach dem Subjekt stehen.'
-                : 'Deine Wortstellung geht auch.'}</span
+                : feedback.note === 'klang'
+                  ? 'Gut gehört: 他 „er“, 她 „sie“ und 它 „es“ klingen alle gleich, tā.'
+                  : 'Deine Wortstellung geht auch.'}</span
           >
         </p>
         <div class="fb-sentence fb-model">
           <p class="fb-model-label">
-            {feedback.note === 'anrede' ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:` : feedback.note === 'zeit' ? 'Im Kurs steht es so:' : 'Meistens sagt man es so:'}
+            {feedback.note === 'anrede'
+              ? `Im Kurs steht sie ${front ? 'vorn' : 'hinten'}:`
+              : feedback.note === 'zeit'
+                ? 'Im Kurs steht es so:'
+                : feedback.note === 'klang'
+                  ? 'Gemeint war hier:'
+                  : 'Meistens sagt man es so:'}
           </p>
           <SentenceText {s} size="sm" pinyin marks={feedback.marks} />
           <p class="fb-text">{s.de}</p>

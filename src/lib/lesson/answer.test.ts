@@ -88,6 +88,36 @@ describe('Bausteine liegen nicht schon als Lösung da', () => {
   })
 })
 
+describe('Nach dem Gehörten: 他, 她 und 它 klingen gleich', () => {
+  const two = { zh: '他是德国人，她是中国人。', words: ['他|ta1', '是|shi4', '德国人|de2 guo2 ren2', '她|ta1', '是|shi4', '中国人|zhong1 guo2 ren2'] }
+  const cat = { zh: '浩然有一只猫，他很喜欢它。', words: ['浩然|hao4 ran2', '有|you3', '一|yi1', '只|zhi1', '猫|mao1', '他|ta1', '很|hen3', '喜欢|xi3 huan5', '它|ta1'] }
+  const doctor = { zh: '医生说要吃药。', words: ['医生|yi1 sheng1', '说|shuo1', '要|yao4', '吃|chi1', '药|yao4'] }
+
+  it('vertauschtes tā ist beim Hören auch richtig, beim Lesen nicht', () => {
+    const swapped = w('她', '是', '德国人', '他', '是', '中国人')
+    expect(checkBuild(two, swapped, isAddress, true)).toBe('klang')
+    expect(checkBuild(two, swapped, isAddress)).toBe(false)
+    expect(checkBuild(cat, w('浩然', '有', '一', '只', '猫', '它', '很', '喜欢', '他'), isAddress, true)).toBe('klang')
+    // auch in 他们/她们 und mit Bausteinen, die anders geschnitten sind
+    const they = { zh: '她们是中国学生。', words: ['她们|ta1 men5', '是|shi4', '中国|zhong1 guo2', '学生|xue2 sheng1'] }
+    expect(checkBuild(they, w('他', '们', '是', '中国', '学生'), isAddress, true)).toBe('klang')
+  })
+
+  it('richtig bleibt richtig, und vertauschtes tā in einer weiteren Wortstellung zählt auch', () => {
+    expect(checkBuild(two, w('他', '是', '德国人', '她', '是', '中国人'), isAddress, true)).toBe('exact')
+    const today = { zh: '她今天很忙。', alt: ['今天她很忙。'], words: ['她|ta1', '今天|jin1 tian1', '很|hen3', '忙|mang2'] }
+    expect(checkBuild(today, w('今天', '他', '很', '忙'), isAddress, true)).toBe('klang')
+  })
+
+  it('andere gleich klingende Wörter tauschen nicht (要/药): da entscheidet der Satzbau', () => {
+    expect(checkBuild(doctor, w('医生', '说', '药', '吃', '要'), isAddress, true)).toBe(false)
+  })
+
+  it('Rückmeldung markiert alle tā im Kurs und in der Antwort', () => {
+    expect(differingParts(two, w('她', '是', '德国人', '他', '是', '中国人'), 'klang')).toEqual({ course: [0, 3], answer: [0, 3] })
+  })
+})
+
 describe('Was bei „auch richtig“ anders steht', () => {
   it('Anrede: im Kurs der Satzteil mit der Anrede, in der Antwort dieselbe am anderen Ende', () => {
     expect(differingParts(bye, w('再见', '丽娜'), 'anrede', isAddress)).toEqual({ course: [0], answer: [1] })

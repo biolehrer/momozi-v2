@@ -243,6 +243,25 @@ describe('Ablenker', () => {
       expect(opts).toContain('near')
     }
   })
+  it('Übersetzungen beim Hören: kein Satz, der genau so klingt (他/她)', () => {
+    const S = (id: string, zh: string, words: string[], spoken: string, de: string): [string, Sentence] => [id, { id, zh, words, spoken, de }]
+    const more = new Map<string, Sentence>([
+      S('t', '他是中国人。', ['他|ta1', '是|shi4', '中国人|zhong1 guo2 ren2'], 'ta1/shi4/zhong1 guo2 ren2 .', 'Er ist Chinese.'),
+      S('she', '她是中国人。', ['她|ta1', '是|shi4', '中国人|zhong1 guo2 ren2'], 'ta1/shi4/zhong1 guo2 ren2 .', 'Sie ist Chinesin.'),
+      S('q', '她是中国人吗？', ['她|ta1', '是|shi4', '中国人|zhong1 guo2 ren2', '吗|ma5'], 'ta1/shi4/zhong1 guo2 ren2/ma5 ?', 'Ist sie Chinesin?'),
+      ...['a', 'b', 'c', 'd', 'e'].map((x, i) => S(x, '谢谢！', ['谢谢|xie4 xie5'], 'xie4 xie5 !', `Satz ${i}`)),
+    ])
+    const pool = [...more.keys()].filter((k) => k !== 't')
+    let read = false
+    for (let seed = 1; seed < 20; seed++) {
+      const heard = translationOptions(more.get('t')!, pool, (id) => more.get(id), 4, makeRng(seed), true)
+      expect(heard).not.toContain('she')
+      expect(heard).toContain('q') // 吗 hört man
+      read ||= translationOptions(more.get('t')!, pool, (id) => more.get(id), 4, makeRng(seed)).includes('she')
+    }
+    // beim Lesen bleibt 她 eine echte Falle
+    expect(read).toBe(true)
+  })
   it('Übersetzungen: Sätze, die sich nur in Füllwörtern unterscheiden, könnten dasselbe sagen', () => {
     const s = (...words: string[]) => ({ words: words.map((w) => `${w}|x`) })
     expect(mightMeanSame(s('今天', '冷'), s('今天', '很', '冷'))).toBe(true) // 很

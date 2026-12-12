@@ -83,20 +83,36 @@ export function addressCheck(names: ReadonlySet<string> | undefined): (key: stri
 }
 
 /**
- * Ergebnis beim Satzbau: `exact` (wie im Kurs), `alt` (weitere Wortstellung aus den Lerninhalten), `anrede` (Anrede am
- * anderen Ende) oder `false`
+ * Zeichen, die gleich klingen und an derselben Stelle jeweils einen richtigen Satz ergeben: 他 „er“, 她 „sie“ und 它
+ * „es“ sind alle tā (auch in 他们/她们/它们). Beim Hören lässt sich nicht unterscheiden, welches gemeint ist.
+ * Andere gleich klingende Wörter eines Satzes (要/药, 的/得, 完/玩) tauschen nicht ohne Unsinn die Plätze; da entscheidet
+ * nicht das Ohr, sondern der Satzbau. Gleich klingende Ablenker gibt es beim Hören ohnehin nicht (buildTiles, `audio`).
  */
-export type BuildResult = 'exact' | 'alt' | 'anrede' | false
+export const HEARD_ALIKE: readonly string[] = ['他', '她', '它']
+const HEARD_ALIKE_RE = /[他她它]/g
+/** Text, wie ihn das Ohr unterscheidet: alle tā als 他 */
+const heardForm = (text: string) => text.replace(HEARD_ALIKE_RE, '他')
+
+/**
+ * Ergebnis beim Satzbau: `exact` (wie im Kurs), `alt` (weitere Wortstellung aus den Lerninhalten), `anrede` (Anrede am
+ * anderen Ende), `klang` (nach dem Gehörten gebaut, nur 他/她/它 vertauscht, HEARD_ALIKE) oder `false`
+ */
+export type BuildResult = 'exact' | 'alt' | 'anrede' | 'klang' | false
 
 export function checkBuild(
   s: Pick<Sentence, 'zh' | 'alt' | 'words'>,
   chosen: readonly Pick<Word, 's'>[],
   isAddress: (key: string) => boolean = () => false,
+  heard = false,
 ): BuildResult {
   const answer = chosen.map((w) => w.s).join('')
-  if (plainHanzi(s.zh) === answer) return 'exact'
-  if ((s.alt ?? []).some((t) => plainHanzi(t) === answer)) return 'alt'
-  if (vocativeOrders(s, isAddress).includes(answer)) return 'anrede'
+  const exact = plainHanzi(s.zh)
+  const alt = (s.alt ?? []).map(plainHanzi)
+  const vocative = vocativeOrders(s, isAddress)
+  if (exact === answer) return 'exact'
+  if (alt.includes(answer)) return 'alt'
+  if (vocative.includes(answer)) return 'anrede'
+  if (heard && [exact, ...alt, ...vocative].some((t) => heardForm(t) === heardForm(answer))) return 'klang'
   return false
 }
 
@@ -105,7 +121,7 @@ export function checkBuild(
  * eine weitere Wortstellung (`alt`), in der Zeitangabe und Subjekt die Plätze tauschen (lesson/time-order.ts)
  */
 export interface AlsoRight {
-  note: 'alt' | 'anrede' | 'zeit'
+  note: 'alt' | 'anrede' | 'zeit' | 'klang'
   /** Stellen in `words` des Satzes */
   marks: number[]
 }
@@ -123,16 +139,24 @@ function partsIn(lengths: readonly number[], from: number, to: number): number[]
 
 /**
  * Was steht bei einer „auch richtigen“ Antwort anders als im Kurs? Für die Rückmeldung, die es im Satz des Kurses und
- * in der gebauten Antwort markiert, damit man hinschaut. `anrede`: die Anrede (im Kurs der erste Satzteil, wenn er nur
+ * in der gebauten Antwort markiert, damit man hinschaut. `klang`: alle Wörter mit 他/她/它, im Kurs und in der Antwort
+ * (bei zwei tā im Satz zeigt das, welches wohin gehört). `anrede`: die Anrede (im Kurs der erste Satzteil, wenn er nur
  * aus Anreden besteht, sonst der letzte; in der Antwort steht sie am anderen Ende). `alt`: alles zwischen dem gleichen
  * Anfang und dem gleichen Ende von Kurssatz und Antwort. Ergebnis: Stellen in `s.words` und in `answer`.
  */
 export function differingParts(
   s: Pick<Sentence, 'zh' | 'words'>,
   answer: readonly Pick<Word, 's'>[],
-  result: 'alt' | 'anrede',
+  result: 'alt' | 'anrede' | 'klang',
   isAddress: (key: string) => boolean = () => false,
 ): { course: number[]; answer: number[] } {
+  if (result === 'klang') {
+    const alike = (text: string) => HEARD_ALIKE.some((h) => text.includes(h))
+    return {
+      course: s.words.flatMap((k, i) => (alike(hanziOf(k)) ? [i] : [])),
+      answer: answer.flatMap((w, i) => (alike(w.s) ? [i] : [])),
+    }
+  }
   const courseLengths = s.words.map((k) => [...hanziOf(k)].length)
   const answerLengths = answer.map((w) => [...w.s].length)
   const given = answerLengths.reduce((a, b) => a + b, 0)

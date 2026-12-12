@@ -387,6 +387,14 @@ export function sameSound(a: Pick<Word, 'n'>, b: Pick<Word, 'n'>): boolean {
   return a.n.toLowerCase() === b.n.toLowerCase()
 }
 
+/** Silben eines Satzes, wie gesprochen (`spoken`), ohne Satzzeichen und Wortgrenzen: "ta1/shi4 ." → "ta1shi4" */
+const heardSyllables = (s: Pick<Sentence, 'spoken'>) => s.spoken.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
+
+/** Klingen zwei Sätze gleich (dieselben Silben und Töne, wie gesprochen)? 他是谁？ und 她是谁？ */
+export function soundsAlike(a: Pick<Sentence, 'spoken'>, b: Pick<Sentence, 'spoken'>): boolean {
+  return heardSyllables(a) === heardSyllables(b)
+}
+
 export interface TileOptions {
   /** zusammengesetzte Wörter, soweit möglich, in bekannte Wörter aus dem Vorrat zerlegen (你好 → 你 + 好) */
   split?: boolean
@@ -494,7 +502,9 @@ export function sharedWords(a: Pick<Sentence, 'words'>, b: Pick<Sentence, 'words
  * trinke ich Tee.“ als Ablenker lässt sich nur lösen, wenn man 早上 wirklich liest. Die übrigen kommen wie bisher aus dem
  * Vorrat (Sätze des Teils zuerst), damit nicht alle Antworten fast gleich lauten. Übersetzungen, die sich nur im Hinweis
  * in Klammern unterscheiden („Guten Tag! (höflich)“ und „Guten Tag! (zur Lehrkraft)“), gelten als gleich: Beim Hören
- * ließe sich zwischen ihnen nur raten. Kein Ablenker darf dasselbe sagen können wie der Satz (mightMeanSame).
+ * ließe sich zwischen ihnen nur raten. Kein Ablenker darf dasselbe sagen können wie der Satz (mightMeanSame). Beim
+ * Hören (`heard`) auch keiner, der genau so klingt (soundsAlike): 他是中国人 und 她是中国人 sind beide „tā shì
+ * Zhōngguórén“, zwischen „Er ist Chinese.“ und „Sie ist Chinesin.“ ließe sich nur raten.
  */
 export function translationOptions(
   target: Sentence,
@@ -502,6 +512,7 @@ export function translationOptions(
   sentence: (id: string) => Sentence | undefined,
   n: number,
   rng: Rng,
+  heard = false,
 ): string[] {
   const seen = new Set([coreDe(target.de)])
   const out: string[] = []
@@ -512,7 +523,7 @@ export function translationOptions(
     const s = sentence(id)
     if (!s || out.includes(id)) return false
     const d = coreDe(s.de)
-    if (seen.has(d) || mightMeanSame(target, s)) return false
+    if (seen.has(d) || mightMeanSame(target, s) || (heard && soundsAlike(target, s))) return false
     seen.add(d)
     out.push(id)
     return true
