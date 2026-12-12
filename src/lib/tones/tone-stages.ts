@@ -1,7 +1,7 @@
 // Pfad unter „Töne“ (#/toene): kurze Etappen statt einer langen Seite. Jede Etappe zeigt einen kleinen Teil aus
 // content/toene.json (Töne, Wortpaare, Tonänderungen, Tonzeichen) und übt ihn gleich danach in einer Runde. Hier nur
-// Rechenlogik ohne Svelte-Zustand (Tests: tone-stages.test.ts): welche Wörter eine Etappe übt und welche Schreibweisen
-// bei „Wo steht das Tonzeichen?“ zur Wahl stehen. Lernstand wie unter „Pinyin üben“ (markStage, nextStage … aus
+// Rechenlogik ohne Svelte-Zustand (Tests: tone-stages.test.ts): welche Wörter eine Etappe übt und auf welchen Vokal
+// bei „Wo steht das Tonzeichen?“ das Zeichen gehört. Lernstand wie unter „Pinyin üben“ (markStage, nextStage … aus
 // pinyin-course.ts), gespeichert in tone-progress.svelte.ts.
 import { numSyllableToMarked } from '../pinyin/pinyin.ts'
 import { shuffle, type Rng } from '../rng.ts'
@@ -13,7 +13,7 @@ import { singleTone, syllablesOfKey, type ToneNumber } from './tones.ts'
  *   tones     Einsilber hören, Ton wählen
  *   contrast  ein Wort aus einem Wortpaar hören (买/卖), das gehörte wählen
  *   pairs     Zweisilber hören, Tonfolge wählen (mit `pool` nur ein Teil der Wörter)
- *   marks     Wo steht das Tonzeichen? Silbe und Ton sind gegeben, die richtige Schreibweise wählen (ohne Ton)
+ *   marks     Wo steht das Tonzeichen? Silbe und Ton sind gegeben, das Zeichen auf den richtigen Vokal setzen (ohne Ton)
  */
 export type ToneDrillKind = 'tones' | 'contrast' | 'pairs' | 'marks'
 export const DRILL_KINDS: readonly ToneDrillKind[] = ['tones', 'contrast', 'pairs', 'marks']
@@ -142,6 +142,28 @@ export function markChoices(syl: string): { right: string; wrong: string[] } | n
     .map((i) => base.slice(0, i) + MARKED[base[i]][tone] + base.slice(i + 1))
     .filter((w) => w !== right)
   return { right, wrong: [...new Set(wrong)] }
+}
+
+/** Vokal mit Tonzeichen („a“, 3 → „ǎ“); andere Buchstaben und Ton 5 bleiben, wie sie sind */
+export function markedLetter(ch: string, tone: number): string {
+  return MARKED[ch]?.[tone] ?? ch
+}
+
+/**
+ * „Wo steht das Tonzeichen?“ zum Setzen: Man legt das Zeichen selbst auf einen Vokal, statt Schreibweisen zu vergleichen.
+ * `letters` sind die Buchstaben der Silbe ohne Ton (ü mit Punkten, „nv3“ → n ü), `vowels` die Stellen, auf die das
+ * Zeichen gelegt werden kann, `right` die richtige davon (aus numSyllableToMarked, also nach derselben Regel wie überall).
+ * Leer, wo markChoices leer ist: nur ein Vokal oder kein Ton 1–4.
+ */
+export function markSpots(syl: string): { letters: string[]; vowels: number[]; right: number; tone: 1 | 2 | 3 | 4 } | null {
+  const choices = markChoices(syl)
+  if (!choices) return null
+  const letters = [...plain(syl)]
+  const marked = [...choices.right]
+  const right = letters.findIndex((ch, i) => marked[i] !== ch)
+  if (right < 0 || marked.length !== letters.length) return null
+  const vowels = letters.flatMap((ch, i) => (VOWELS.includes(ch) ? [i] : []))
+  return { letters, vowels, right, tone: Number(syl.match(/([1-4])$/)![1]) as 1 | 2 | 3 | 4 }
 }
 
 /** Einsilber der Runde „Wo steht das Tonzeichen?“: nur Silben mit mehreren Vokalen, je Schreibweise einer, höchstens n */
