@@ -1,14 +1,14 @@
 import { describe, expect, it } from 'vitest'
 import { normalizeNumeric } from '../pinyin/pinyin'
 import { syllable, toneF0 } from './synth.test-helper'
-import { analyseTake, clipAndGain, tonesOfKey, TRIAL_ITEMS, utteranceCurve } from './trial'
+import { analyseTake, clipAndGain, sentenceLessons, tonesOfKey, TRIAL_ITEMS, utteranceCurve } from './trial'
 import { trackPitch } from './pitch'
 import hsk1 from '../../../public/data/words/hsk1.json'
 import sentences from '../../../content/hsk1/sentences.json'
+import lessons from '../../../content/hsk1/lessons.json'
 
 describe('TRIAL_ITEMS', () => {
   const keys = new Set(hsk1.words.map((w) => `${w.s}|${normalizeNumeric(w.n)}`))
-  const ids = new Set(sentences.sentences.map((s) => s.id))
 
   it('nur Wörter aus der geprüften HSK-1-Liste, mit der richtigen Silbenzahl', () => {
     expect(TRIAL_ITEMS.one.length).toBe(22)
@@ -29,8 +29,26 @@ describe('TRIAL_ITEMS', () => {
     expect(count.slice(1, 5).every((c) => c >= 5)).toBe(true)
   })
 
-  it('nur vorhandene Lernsätze', () => {
-    for (const it of TRIAL_ITEMS.sentence) expect(ids.has(it.id), it.id).toBe(true)
+})
+
+describe('sentenceLessons', () => {
+  const ids = new Set(sentences.sentences.map((s) => s.id))
+  type Entry = { id: string; kind: string; title: string; sentences?: string[] }
+  const entries = lessons.units.flatMap((u) => u.lessons as unknown as Entry[])
+  const path = entries.map((l, i) => ({ id: l.id, kind: l.kind as 'neu', level: 1, number: i + 1, title: l.title, sentences: l.sentences ?? [] }))
+  const list = sentenceLessons(path)
+
+  it('nur neue Lektionen mit Lernsätzen, und nur vorhandene Sätze', () => {
+    expect(list.length).toBeGreaterThan(30)
+    for (const l of list) {
+      expect(l.sentences.length).toBeGreaterThan(0)
+      for (const id of l.sentences) expect(ids.has(id), id).toBe(true)
+    }
+  })
+
+  it('Beschriftung mit Stufe, Nummer und Titel', () => {
+    expect(sentenceLessons([{ id: 'x', kind: 'neu', level: 2, number: 3, title: 'Im Laden', sentences: ['a'] }])[0].label).toBe('HSK 2 · 3. Im Laden')
+    expect(sentenceLessons([{ id: 'x', kind: 'test', level: 1, number: 1, title: 'Test', sentences: ['a'] }])).toEqual([])
   })
 })
 
