@@ -1,0 +1,112 @@
+import { describe, expect, it } from 'vitest'
+import { textShape, wordHelps } from '../../src/lib/text-shape.ts'
+import { checkTextSize, checkZhQuestions } from './text-shape-rules.ts'
+
+type Obj = Record<string, unknown>
+
+/** n Zeilen mit je `han` Schriftzeichen; para an den Stellen aus `paras` */
+function lines(prefix: string, n: number, han = 10, paras: number[] = [], who?: (i: number) => string): Obj[] {
+  return Array.from({ length: n }, (_, i) => ({
+    id: `${prefix}-${String(i + 1).padStart(2, '0')}`,
+    zh: `${'好'.repeat(han)}。`,
+    ...(paras.includes(i) && { para: true }),
+    ...(who && { who: who(i) }),
+  }))
+}
+const q = (n: number): Obj[] => Array.from({ length: n }, () => ({ q: 'Frage?', options: ['a', 'b'], answer: 0 }))
+const zh = (extra: Obj = {}): Obj => ({ type: 'zh', q: {}, options: [], answer: 0, ...extra })
+
+/** eine Geschichte, die HSK 3 genau einhält: 10 Zeilen à 20 Zeichen in zwei Absätzen, 6 Aufgaben, 2 Fragen auf Chinesisch */
+function story3(): Obj {
+  return {
+    lines: lines('h3-st01', 10, 20, [5]),
+    questions: [...q(6), zh({ at: 'h3-st01-03' }), zh({ from: 'h3-st01-06', at: 'h3-st01-10' })],
+  }
+}
+function podcast3(): Obj {
+  return {
+    lines: lines('h3-pc01', 16, 15, [], (i) => (i % 2 ? 'a' : 'b')),
+    questions: [...q(7), zh({ at: 'h3-pc01-02' }), zh({ from: 'h3-pc01-10', at: 'h3-pc01-12' })],
+  }
+}
+function conversation3(): Obj {
+  return {
+    role: 'lena',
+    lines: lines('h3-cv01', 12, 8, [], (i) => (i % 2 ? 'lena' : 'xinyi')),
+    questions: [...q(7), zh({ from: 'h3-cv01-01', at: 'h3-cv01-03' }), zh({ at: 'h3-cv01-09' })],
+  }
+}
+const all = (t: Obj, kind: Parameters<typeof checkTextSize>[1], level: number) => [...checkTextSize(t, kind, level), ...checkZhQuestions(t, kind, level)]
+
+describe('Umfang der Texte je Stufe', () => {
+  it('HSK 3 ist länger als HSK 1 und 2 und hat mehr Worthilfen', () => {
+    expect(textShape(3, 'geschichte').lines[0]).toBeGreaterThan(textShape(2, 'geschichte').lines[1])
+    expect(textShape(3, 'podcast').lines[0]).toBeGreaterThan(textShape(2, 'podcast').lines[1])
+    expect(wordHelps(1)).toBe(3)
+    expect(wordHelps(2)).toBe(3)
+    expect(wordHelps(3)).toBe(5)
+    // über der letzten Stufe gilt deren Umfang
+    expect(textShape(6, 'gespraech')).toEqual(textShape(3, 'gespraech'))
+    expect(wordHelps(undefined)).toBe(3)
+  })
+
+  it('Texte, die ihre Stufe einhalten, bestehen', () => {
+    expect(all(story3(), 'geschichte', 3)).toEqual([])
+    expect(all(podcast3(), 'podcast', 3)).toEqual([])
+    expect(all(conversation3(), 'gespraech', 3)).toEqual([])
+  })
+
+  it('Zeilen, Schriftzeichen und Absätze', () => {
+    const t = story3()
+    t.lines = lines('h3-st01', 7, 20, [3])
+    expect(checkTextSize(t, 'geschichte', 3)).toContain('7 Zeilen, eine Geschichte in HSK 3 hat 8 bis 12')
+    t.lines = lines('h3-st01', 10, 30, [5])
+    expect(checkTextSize(t, 'geschichte', 3)).toContain('300 Schriftzeichen, eine Geschichte in HSK 3 hat 150 bis 250')
+    t.lines = lines('h3-st01', 10, 20)
+    expect(checkTextSize(t, 'geschichte', 3)).toContain('1 Absätze, eine Geschichte in HSK 3 hat 2 bis 3 (para an der ersten Zeile jedes weiteren)')
+    // Satzzeichen zählen nicht mit
+    t.lines = [...lines('h3-st01', 9, 20, [5]), { id: 'h3-st01-10', zh: '好，好！' }]
+    expect(checkTextSize(t, 'geschichte', 3).join(' ')).not.toContain('Schriftzeichen')
+    // HSK 1 hat keine Grenze für Schriftzeichen und Absätze
+    expect(checkTextSize({ lines: lines('h1-st01', 4, 80), questions: q(5) }, 'geschichte', 1)).toEqual([])
+  })
+
+  it('Aufgaben ohne die Fragen auf Chinesisch und die eigene Rolle im Gespräch', () => {
+    const t = story3()
+    ;(t.questions as Obj[]).shift()
+    expect(checkTextSize(t, 'geschichte', 3)).toContain('5 Aufgaben ohne die Fragen auf Chinesisch, eine Geschichte in HSK 3 hat 6')
+    const c = conversation3()
+    c.lines = lines('h3-cv01', 12, 8, [], (i) => (i < 3 ? 'lena' : 'xinyi'))
+    expect(checkTextSize(c, 'gespraech', 3)).toContain('die eigene Rolle spricht 3 Zeilen, in einem Gespräch in HSK 3 mindestens 4')
+  })
+
+  it('Fragen auf Chinesisch: Zahl je Stufe', () => {
+    const t = story3()
+    ;(t.questions as Obj[]).pop()
+    expect(checkZhQuestions(t, 'geschichte', 3)).toContain('questions: 1 Fragen auf Chinesisch (type zh), in HSK 3 genau 2 je Text')
+    expect(checkZhQuestions({ lines: [], questions: q(5) }, 'geschichte', 2)).toEqual(['questions: 0 Fragen auf Chinesisch (type zh), in HSK 2 genau 1 je Text'])
+    expect(checkZhQuestions({ lines: [], questions: q(5) }, 'geschichte', 1)).toEqual([])
+  })
+
+  it('Frage nach einem Abschnitt: in der Geschichte genau ein Absatz, sonst mindestens drei Zeilen', () => {
+    const missing = 'zu wenige Fragen auf Chinesisch nach einem ganzen Absatz'
+    const t = story3()
+    // ohne from: keine Frage nach einem Abschnitt
+    t.questions = [...q(6), zh({ at: 'h3-st01-03' }), zh({ at: 'h3-st01-10' })]
+    expect(checkZhQuestions(t, 'geschichte', 3).join(' ')).toContain(missing)
+    // nur ein Teil des Absatzes
+    t.questions = [...q(6), zh({ at: 'h3-st01-03' }), zh({ from: 'h3-st01-06', at: 'h3-st01-08' })]
+    expect(checkZhQuestions(t, 'geschichte', 3).join(' ')).toContain(missing)
+    // über die Absatzgrenze hinweg
+    t.questions = [...q(6), zh({ from: 'h3-st01-04', at: 'h3-st01-07' }), zh({ at: 'h3-st01-10' })]
+    expect(checkZhQuestions(t, 'geschichte', 3).join(' ')).toContain(missing)
+    // der erste Absatz ganz
+    t.questions = [...q(6), zh({ from: 'h3-st01-01', at: 'h3-st01-05' }), zh({ at: 'h3-st01-10' })]
+    expect(checkZhQuestions(t, 'geschichte', 3)).toEqual([])
+    const p = podcast3()
+    p.questions = [...q(7), zh({ at: 'h3-pc01-02' }), zh({ from: 'h3-pc01-10', at: 'h3-pc01-11' })]
+    expect(checkZhQuestions(p, 'podcast', 3)).toEqual([
+      'zu wenige Fragen auf Chinesisch nach einem Abschnitt von mindestens 3 Zeilen (from: seine erste Zeile, at: seine letzte), in HSK 3 mindestens 1',
+    ])
+  })
+})
