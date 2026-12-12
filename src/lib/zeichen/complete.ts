@@ -151,10 +151,12 @@ export function completeTask(
   return undefined
 }
 
-/** höchstens so viele Aufgaben „Zeichen ergänzen“ in einem Training, Test oder einer Wiederholung */
-export const COMPLETE_PER_ROUND = 2
+/** höchstens so viele Aufgaben „Zeichen ergänzen“ in einem Training oder einer Wiederholung */
+export const COMPLETE_PER_ROUND = 3
 /** höchstens so viele in einem Teil einer Lektion */
-export const COMPLETE_PER_PART = 1
+export const COMPLETE_PER_PART = 2
+/** so viele in einem Teil des Tests einer Einheit, wo es passende Wörter gibt: Dort gehört die Übung fest dazu */
+export const COMPLETE_PER_TEST_PART = 3
 
 /** Wörter, die eine Übung zeigt (wie in writing.ts) */
 function keysOf(e: Exercise): string[] {
@@ -175,7 +177,8 @@ function keysOf(e: Exercise): string[] {
 
 /**
  * Aufgaben „Zeichen ergänzen“ einstreuen, wie das Schreiben (writing.ts): Die Runde wird in `max` gleich lange
- * Abschnitte geteilt, in jedem kommt höchstens eine Aufgabe dazu, für ein Wort einer Wortabfrage, direkt vor der
+ * Abschnitte geteilt, in jedem kommt möglichst eine Aufgabe dazu (hat ein Abschnitt kein passendes Wort, füllen andere
+ * Wörter der Runde auf, bis `max` erreicht ist), für ein Wort einer Wortabfrage, direkt vor der
  * ersten Übung der Runde, die das Wort zeigt (sonst stünde das ganze Zeichen kurz vorher da), nie ganz am Anfang.
  * Wörter, die die Runde vorstellt, tippen oder schreiben lässt, nicht. `task` baut die Aufgabe (completeTask) oder
  * findet keine. Zählt nicht für die Lernkartei der Wörter (itemsOf). Ohne passendes Wort bleibt die Runde, wie sie ist.
@@ -204,6 +207,13 @@ export function addCompleting(plan: readonly Exercise[], task: (key: string) => 
         break
       }
     }
+  }
+  // Abschnitte ohne passendes Wort: mit den übrigen Wörtern auffüllen
+  for (const c of shuffle(candidates, rng)) {
+    if (chosen.length >= max) break
+    if (chosen.some((x) => x.ex.key === c.key || x.at === c.at)) continue
+    const ex = task(c.key)
+    if (ex) chosen.push({ at: c.at, ex })
   }
   const out = [...plan]
   for (const c of chosen.sort((a, b) => b.at - a.at)) out.splice(c.at, 0, c.ex)
