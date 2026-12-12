@@ -15,6 +15,7 @@ import {
   readingResult,
   readingShare,
   shownLine,
+  spanOf,
   WORD_HELPS,
   wordTap,
 } from './story'
@@ -60,6 +61,15 @@ describe('orderDeck', () => {
       expect([...deck].sort()).toEqual(lines)
       expect(deck).not.toEqual(lines)
     }
+  })
+})
+
+describe('spanOf', () => {
+  const lines = ['a', 'b', 'c', 'd'].map((id) => ({ id }))
+  it('alle Zeilen von from bis at, sonst nur at', () => {
+    expect(spanOf(lines, 'b', 'd')).toEqual(['b', 'c', 'd'])
+    expect(spanOf(lines, 'c', 'b')).toEqual(['b'])
+    expect(spanOf(lines, 'x', 'c')).toEqual(['c'])
   })
 })
 

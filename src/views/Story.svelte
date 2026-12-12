@@ -18,8 +18,8 @@
   // Wort. Pinyin über den Zeichen nach der Pinyin-Stufe wie in den Übungen (lib/pinyin/pinyin-mode.ts, umstellbar über das
   // Zahnrad). Beim Lesen keine Übersetzung ganzer Sätze: Antippen eines Wortes deckt erst sein fehlendes Pinyin auf,
   // dann seine Bedeutung, gesammelt unter dem Text (wordTap).
-  // Bedeutungen gibt es höchstens drei je Text (WORD_HELPS, Zähler über dem Text); jede zählt als Fehler und bringt ihr
-  // Wort als nicht gewusst in die Lernkartei (readingResult), ebenso die Wörter verfehlter Lücken und falsch
+  // Bedeutungen gibt es je Text nur wenige (wordHelps: drei, ab HSK 3 fünf; Zähler über dem Text); jede zählt als
+  // Fehler und bringt ihr Wort als nicht gewusst in die Lernkartei (readingResult), ebenso die Wörter verfehlter Lücken und falsch
   // zugeordneter Paare. Weiter geht es, wenn die Aufgabe gelöst ist; ausgewertet wird der erste Versuch. Die Rückmeldung
   // kommt wie in den Lektionen als Fenster von unten (FeedbackSheet), nach einer falschen Antwort mit „Zurück zum Text“.
   // Am Ende XP wie für ein Training (progress.svelte.ts, finishNode); danach lässt sich der Text mit Übersetzung
@@ -88,11 +88,12 @@
     readingResult,
     readingShare,
     shownLine,
-    WORD_HELPS,
+    spanOf,
     wordTap,
     type ChoiceOption,
     type LineHelp,
   } from '../lib/story'
+  import { wordHelps } from '../lib/text-shape'
   import type { TextLine, TextTask, TextZh } from '../lib/content'
 
   const data = course.data!
@@ -301,8 +302,8 @@
   let view = $state<'intro' | 'text' | 'question'>('intro')
   /** die Aufgabe, bei der man ist, auch während man im Text nachschlägt; -1: beim ersten Lesen */
   let current = $state(-1)
-  /** Zeile, die „Wo steht das?“ im Text markiert */
-  let pointed = $state('')
+  /** Zeilen, die „Wo steht das?“ im Text markiert: die Zeile der Antwort oder der ganze Abschnitt, nach dem gefragt war */
+  let pointed = $state<string[]>([])
   const solved = $derived(answers.filter((a) => a.solved).length)
   /** beim Lesen: Wörter mit aufgedecktem Pinyin und Wörter mit aufgedeckter Bedeutung (die Worthilfen) */
   let peeked = $state<string[]>([])
@@ -312,7 +313,9 @@
   /** Bedeutung, die unter dem Text kurz aufleuchtet (eben aufgedeckt oder noch einmal angetippt) */
   let flash = $state('')
   let flashTimer: ReturnType<typeof setTimeout> | undefined
-  const helpsLeft = $derived(WORD_HELPS - helped.length)
+  /** Worthilfen je Text, nach der Stufe des Texts (lib/text-shape.ts) */
+  const helps = wordHelps(node?.level)
+  const helpsLeft = $derived(helps - helped.length)
   let helpPulse = $state(false)
   /** nach den Fragen: den Text mit Übersetzung nachlesen */
   let reviewing = $state(false)
@@ -388,7 +391,7 @@
    * gesammelt unter dem Text; eine neue oder noch einmal angetippte leuchtet dort kurz auf.
    */
   async function tapWord(key: string) {
-    const tap = wordTap(key, showsPinyin(pinyin, key) || peeked.includes(key), helped)
+    const tap = wordTap(key, showsPinyin(pinyin, key) || peeked.includes(key), helped, helps)
     spent = tap === 'aus'
     if (tap === 'pinyin') peeked.push(key)
     // eine Worthilfe deckt mit der Bedeutung auch den Klang des Wortes auf (nur das Wort, nie die Zeile: geübt wird das
@@ -429,7 +432,7 @@
   async function showQuestion(i: number) {
     current = i
     view = 'question'
-    pointed = ''
+    pointed = []
     await tick()
     toTop()
     questionHead?.focus()
@@ -515,12 +518,15 @@
     revealed = text?.lines.length ?? 0
   }
 
-  /** „Wo steht das?“: zum Text, die Zeile mittig und markiert */
-  async function showLine(lineId: string) {
-    pointed = lineId
+  /**
+   * „Wo steht das?“: zum Text, die Zeile mittig und markiert; bei einer Frage nach einem Abschnitt (`from`) alle seine
+   * Zeilen, sein Anfang oben
+   */
+  async function showLine(lineId: string, from?: string) {
+    pointed = from ? spanOf(text?.lines ?? [], from, lineId) : [lineId]
     if (!besideText) view = 'text'
     await tick()
-    document.getElementById(`line-${lineId}`)?.scrollIntoView({ block: 'center' })
+    document.getElementById(`line-${pointed[0]}`)?.scrollIntoView({ block: from ? 'start' : 'center' })
   }
 
   /** aus dem Text weiter: zur Aufgabe, bei der man war, beim ersten Mal zur ersten */
@@ -827,7 +833,8 @@
             </div>
             {#if t.at && !a.solved}
               {@const at = t.at}
-              <button class="btn where" onclick={() => showLine(at)}><Icon name="search" size={18} />Wo steht das?</button>
+              {@const from = t.from}
+              <button class="btn where" onclick={() => showLine(at, from)}><Icon name="search" size={18} />Wo steht das?</button>
             {/if}
             {@render lineNote(t.at, a.solved)}
           {:else if t.type === 'zh'}
@@ -864,7 +871,8 @@
             </div>
             {#if t.at && !a.solved}
               {@const at = t.at}
-              <button class="btn where" onclick={() => showLine(at)}><Icon name="search" size={18} />Wo steht das?</button>
+              {@const from = t.from}
+              <button class="btn where" onclick={() => showLine(at, from)}><Icon name="search" size={18} />Wo steht das?</button>
             {/if}
             {@render lineNote(t.at, a.solved)}
           {:else if t.type === 'gap'}
@@ -1026,7 +1034,7 @@
               <Icon name="search" size={20} />
               <span>
                 Unbekanntes Wort? Tippe darauf, {anyMissing ? 'erst für das Pinyin, dann für die Bedeutung' : 'um die Bedeutung zu sehen'}.
-                Höchstens {WORD_HELPS} Bedeutungen, jede zählt als Fehler.
+                Höchstens {helps} Bedeutungen, jede zählt als Fehler.
               </span>
             </li>
           {/if}
@@ -1241,7 +1249,7 @@
         id="line-{row.id}"
         class:right={!!line.who && sides.get(line.who) === 'right'}
         class:turn={i > 0 && text.lines[i - 1].who !== line.who}
-        class:pointed={pointed === row.id}
+        class:pointed={pointed.includes(row.id)}
         in:fly={{ x: !!line.who && sides.get(line.who) === 'right' ? 28 : 0, y: !!line.who && sides.get(line.who) === 'right' ? 0 : 8, duration: 220 }}
       >
         {#if line.who && named.has(row.id)}{@render who(line.who)}{/if}

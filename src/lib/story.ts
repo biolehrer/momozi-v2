@@ -1,13 +1,14 @@
 // Geschichte und Gespräch lesen (später auch hören): erst der Text für sich, dann jede Aufgabe einzeln, in der
 // Reihenfolge der Daten (Verständnisfragen, Lücke, Reihenfolge, Wortpaare, im Gespräch und im Podcast auch „Was hörst du?“
 // und „Wer sagt das?“); im Gespräch je Sprecher eine Seite für die
-// Sprechblasen. Beim Lesen deckt Antippen eines Wortes erst sein fehlendes Pinyin auf, dann seine Bedeutung: höchstens
-// WORD_HELPS Worthilfen je Text, jede zählt als Fehler. Ganze Sätze übersetzt gibt es erst nach den Aufgaben zum
+// Sprechblasen. Beim Lesen deckt Antippen eines Wortes erst sein fehlendes Pinyin auf, dann seine Bedeutung: nur
+// wenige Worthilfen je Text (wordHelps), jede zählt als Fehler. Ganze Sätze übersetzt gibt es erst nach den Aufgaben zum
 // Nachlesen (Antippen einer Zeile). Im Rollenspiel wählen die Lernenden an Zeilen ihrer Rolle aus drei Antworten, was
 // sie sagen (choiceDeck, shownLine, otherFitting). Reine Rechenlogik für views/Story.svelte.
 import type { ReadingText, TextGap, TextLine } from './content.ts'
 import { wordItem, type ItemId } from './memory.ts'
 import { shuffle, type Rng } from './rng.ts'
+import { wordHelps } from './text-shape.ts'
 
 /** Lücke: das richtige Wort (`words[gap]` der Zeile) und die drei Antworten gemischt */
 export function gapChoices(task: Pick<TextGap, 'gap' | 'wrong'>, line: Pick<TextLine, 'words'>, rng: Rng): { right: string; options: string[] } {
@@ -27,6 +28,16 @@ export function hearChoices(lines: readonly string[], rng: Rng): { line: string;
   return { line, options: shuffle([line, ...rest.slice(0, HEAR_OPTIONS - 1)], rng) }
 }
 
+/**
+ * Abschnitt, nach dem eine Frage fragt (`from` bis `at`): die IDs seiner Zeilen in Textreihenfolge. Steht eine der beiden
+ * nicht im Text oder `from` hinter `at`, nur `at`
+ */
+export function spanOf(lines: readonly Pick<TextLine, 'id'>[], from: string, at: string): string[] {
+  const a = lines.findIndex((l) => l.id === from)
+  const b = lines.findIndex((l) => l.id === at)
+  return a < 0 || b < a ? [at] : lines.slice(a, b + 1).map((l) => l.id)
+}
+
 /** Reihenfolge: die Zeilen gemischt, aber nie schon in der richtigen Reihenfolge (sonst um eins verschoben) */
 export function orderDeck(lines: readonly string[], rng: Rng): string[] {
   const deck = shuffle(lines, rng)
@@ -43,8 +54,11 @@ export function orderPick(picked: readonly string[], id: string): string[] {
   return at < 0 ? [...picked, id] : picked.slice(0, at)
 }
 
-/** so viele Wörter darf man beim Lesen eines Texts aufdecken (ihre Bedeutung); jedes zählt als Fehler */
-export const WORD_HELPS = 3
+/**
+ * so viele Wörter darf man beim Lesen eines Texts aufdecken (ihre Bedeutung), jedes zählt als Fehler: der Grundwert;
+ * je Stufe gilt wordHelps (lib/text-shape.ts), ab HSK 3 sind es mehr, weil die Texte länger sind
+ */
+export const WORD_HELPS = wordHelps(1)
 
 /**
  * Was Antippen eines Wortes beim Lesen bewirkt: pinyin – sein fehlendes Pinyin aufdecken (kostet nichts);
