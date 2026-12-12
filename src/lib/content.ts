@@ -210,6 +210,8 @@ export interface TextLine {
   note?: string
   /** nur in der Geschichte: Mit dieser Zeile beginnt ein neuer Absatz (nie an der ersten Zeile) */
   para?: true
+  /** nur im Alltagstext (`form`): Überschrift (steht oben in der Mitte) oder Unterschrift (steht unten rechts) */
+  look?: TextLook
   /** nur im Gespräch, an Zeilen der eigenen Rolle: Die Lernenden wählen, was ihre Figur sagt (Rollenspiel) */
   choice?: TextChoice
 }
@@ -324,6 +326,17 @@ export interface TextZh {
  */
 export type TextTask = TextQuestion | TextGap | TextOrder | TextPairs | TextHear | TextWho | TextZh
 
+/** Zeile eines Alltagstexts, die nicht zum Fließtext gehört: Überschrift oder Unterschrift */
+export type TextLook = 'title' | 'sign'
+export const TEXT_LOOKS: readonly TextLook[] = ['title', 'sign']
+
+/**
+ * Alltagstext als Spielart der Geschichte (ab HSK 3): nachricht – eine Nachricht im Chat, jeder Absatz eine Sprechblase,
+ * darüber der Name (`sender`); aushang – ein Zettel am Schwarzen Brett, mit Überschrift und Unterschrift (`look`)
+ */
+export type TextForm = 'nachricht' | 'aushang'
+export const TEXT_FORMS: readonly TextForm[] = ['nachricht', 'aushang']
+
 /** Geschichte, Gespräch oder Podcast */
 export interface ReadingText {
   id: string
@@ -334,6 +347,10 @@ export interface ReadingText {
   speakers: Record<string, Speaker>
   /** nur Gespräch: Schlüssel aus `speakers`, den die Lernenden spielen (steht rechts, wie eigene Nachrichten) */
   role?: string
+  /** nur Geschichte: Alltagstext statt Erzählung, so sieht er aus */
+  form?: TextForm
+  /** nur in der Nachricht: wer sie schickt (Name in Zeichen, die bis dahin gelernt sind, und auf Deutsch) */
+  sender?: Pick<Speaker, 'name' | 'de'>
   lines: TextLine[]
   /** Aufgaben nach dem Lesen (Verständnisfragen und die Formen aus TextTask) */
   questions: TextTask[]

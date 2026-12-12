@@ -53,6 +53,8 @@ import {
   type PathNode,
   type ReadingText,
   type Sentence,
+  TEXT_FORMS,
+  TEXT_LOOKS,
 } from '../../src/lib/content.ts'
 import { isIconName } from '../../src/lib/icons.ts'
 import { INTERCHANGEABLE, sameMeaning, shortMeaning } from '../../src/lib/lesson/distractors.ts'
@@ -469,8 +471,8 @@ const LESSON_FIELDS = ['id', 'title', 'goal', 'scene', 'kind', 'words', 'extra',
 const KINDS = ['neu', 'wiederholung', 'test']
 /** Training, Geschichte und Podcast haben keine eigenen Listen */
 const NODE_FIELDS = ['id', 'title', 'goal', 'kind', 'reviewed']
-const TEXT_FIELDS = ['id', 'title', 'scene', 'speakers', 'role', 'lines', 'questions', 'reviewed']
-const LINE_FIELDS = ['id', 'who', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'para', 'choice']
+const TEXT_FIELDS = ['id', 'title', 'scene', 'speakers', 'role', 'form', 'sender', 'lines', 'questions', 'reviewed']
+const LINE_FIELDS = ['id', 'who', 'zh', 'words', 'spoken', 'de', 'lit', 'note', 'para', 'look', 'choice']
 /** Rollenspiel im Gespräch (TextChoice in src/lib/content.ts): Antworten, die auch passen, und solche, die nicht passen */
 const CHOICE_FIELDS = ['also', 'wrong']
 const ALT_FIELDS = ['id', 'zh', 'words', 'spoken', 'de', 'lit', 'note']
@@ -735,6 +737,30 @@ function checkTextForm(o: Obj, kind: TextKind, words: ReadonlyMap<string, Word>,
     else if (typeof o.role !== 'string' || !speakers || !Object.hasOwn(speakers, o.role)) p.push(`role „${String(o.role)}“ steht nicht in speakers`)
     else if (!spoken.has(o.role)) p.push(`role „${o.role}“ spricht in keiner Zeile`)
   }
+  // Alltagstext: Art, Absender der Nachricht, Überschrift oben und Unterschrift unten
+  if (o.form !== undefined) {
+    if (kind !== 'geschichte') p.push('form (Alltagstext) gibt es nur in der Geschichte')
+    else if (!(TEXT_FORMS as readonly unknown[]).includes(o.form)) p.push(`form muss ${TEXT_FORMS.join(' oder ')} sein`)
+  }
+  if (o.form === 'nachricht') {
+    const sd = o.sender
+    if (!isObj(sd)) p.push('sender fehlt (wer die Nachricht schickt: { name, de })')
+    else {
+      p.push(...unknownFields(sd, ['name', 'de']).map((x) => `sender: ${x}`))
+      if (typeof sd.name !== 'string' || !sd.name || ![...sd.name].every(isHan)) p.push('sender: name fehlt (chinesischer Name, nur Schriftzeichen)')
+      p.push(...checkGermanText('sender.de', sd.de))
+    }
+  } else if (o.sender !== undefined) p.push('sender gibt es nur in der Nachricht (form: nachricht)')
+  const looks = [...lines.values()].map((l) => l.look)
+  looks.forEach((look, i) => {
+    if (look === undefined) return
+    const w = `Zeile ${String([...lines.keys()][i])}`
+    if (o.form !== 'aushang') p.push(`${w}: look (Überschrift, Unterschrift) gibt es nur im Aushang (form: aushang)`)
+    else if (!(TEXT_LOOKS as readonly unknown[]).includes(look)) p.push(`${w}: look muss ${TEXT_LOOKS.join(' oder ')} sein`)
+    else if (look === 'title' && looks.slice(0, i).some((x) => x !== 'title')) p.push(`${w}: Überschrift (look: title) nur am Anfang`)
+    else if (look === 'sign' && looks.slice(i).some((x) => x !== 'sign')) p.push(`${w}: Unterschrift (look: sign) nur am Ende`)
+    if ([...lines.values()][i].para !== undefined) p.push(`${w}: para und look zugleich (Überschrift und Unterschrift stehen ohnehin für sich)`)
+  })
   // Rollenspiel: Antworten zur Wahl nur an Zeilen der eigenen Rolle im Gespräch
   const ids = new Set(lines.keys())
   for (const line of lines.values()) {
@@ -1370,6 +1396,9 @@ export function checkCourse(input: CourseInput): CourseReport {
       if (isObj(sp) && typeof sp.name === 'string' && ![...sp.name].every((ch) => chars.has(ch)))
         c.one(tWhere, `speakers.${key}: „${sp.name}“ enthält Zeichen, die bis hierhin nicht gelernt sind`)
     }
+    const sender = text.t.sender as unknown
+    if (isObj(sender) && typeof sender.name === 'string' && ![...sender.name].every((ch) => chars.has(ch)))
+      c.one(tWhere, `sender: „${sender.name}“ enthält Zeichen, die bis hierhin nicht gelernt sind`)
     if (n.reviewed === undefined || text.t.reviewed === undefined) unreviewedNodes.push(n.id)
     if (isReviewed(n.reviewed) && text.t.reviewed === undefined) c.one(where, `geprüfter Knoten zeigt den ungeprüften Text aus ${text.file}`)
     const usesExtra = lines.some((line) => Array.isArray(line.words) && line.words.some((k) => levelOf.get(k) === 'extra'))
