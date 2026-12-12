@@ -1800,7 +1800,7 @@
       "summary": "Für Verwandte ist das Chinesische viel genauer als das Deutsche: Das Wort sagt, ob jemand zur Familie des Vaters oder der Mutter gehört und oft auch, ob er älter oder jünger ist.",
       "explain": [
         "Xinyi beschreibt ihre Tante mit Wörtern, die du schon kennst: 我爸爸的姐姐. In der Familie sagt man 姑姑 (gū gu) für die Schwester des Vaters und 姑父 (gū fu) für ihren Mann.",
-        "Der ältere Bruder des Vaters ist 伯伯 (bó bo), der jüngere 叔叔 (shū shu). Der Bruder der Mutter heißt 舅舅 (jiù jiu), ihre Schwester 姨妈 (yí mā). Auch bei den Großeltern: 爷爷 und 奶奶 sind die Eltern des Vaters, die der Mutter heißen im Norden 姥爷 (lǎo ye) und 姥姥 (lǎo lao), im Süden oft 外公 (wài gōng) und 外婆 (wài pó).",
+        "Der ältere Bruder des Vaters ist 伯伯 (bó bo), der jüngere 叔叔 (shū shu). Der Bruder der Mutter heißt 舅舅 (jiù jiu), ihre Schwester 姨妈 (yí mā). Auch bei den Großeltern: 爷爷 und 奶奶 sind die Eltern des Vaters, die der Mutter heißen im Norden, auch in Peking, 姥爷 (lǎo ye) und 姥姥 (lǎo lao), im Süden 外公 (wài gōng) und 外婆 (wài pó). 外公 und 外婆 versteht man aber überall.",
         "Kinder nennen Freunde der Eltern und fremde Erwachsene 叔叔 (shū shu) und 阿姨 (ā yí), so wie man im Deutschen manchmal „Onkel“ und „Tante“ sagt."
       ],
       "patterns": [
@@ -1811,6 +1811,10 @@
         {
           "form": "舅舅 (jiù jiu)",
           "de": "Bruder der Mutter"
+        },
+        {
+          "form": "大姨 (dà yí), 二姨 (èr yí) … 小姨 (xiǎo yí)",
+          "de": "so redet man die Schwestern der Mutter an: die älteste 大姨, dann 二姨 und so weiter, die jüngste 小姨"
         }
       ],
       "examples": [],
@@ -2322,6 +2326,7 @@
     },
     {
       "id": "h2-g69",
+      "level": 2,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Was man nicht schenkt",
       "summary": "Manche Geschenke meidet man wegen ihres Klangs. „Eine Uhr schenken“, 送钟 (sòng zhōng), klingt wie 送终 (sòngzhōng), „Eltern oder ältere Angehörige beim Sterben begleiten und bestatten“.",
@@ -2345,7 +2350,6 @@
         }
       ],
       "examples": [],
-      "level": 2,
       "reviewed": {
         "by": "Claude",
         "date": "2026-12-11"

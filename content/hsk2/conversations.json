@@ -458,7 +458,7 @@
             "一|yi1",
             "条|tiao2"
           ],
-          "spoken": "dui4 , wo2/xiang3/gei2/wo3/ge1 ge5/mai3/yi4/tiao2 .",
+          "spoken": "dui4 , wo2/xiang2/gei2/wo3/ge1 ge5/mai3/yi4/tiao2 .",
           "de": "Ja, ich möchte eine für meinen Bruder kaufen.",
           "lit": "Richtig, ich möchte für meinen großen Bruder eine kaufen.",
           "choice": {
@@ -493,7 +493,7 @@
                   "个|ge4",
                   "包|bao1"
                 ],
-                "spoken": "dui4 , wo2/xiang3/gei2/wo3/ma1 ma5/mai3/yi2/ge5/bao1 .",
+                "spoken": "dui4 , wo2/xiang2/gei2/wo3/ma1 ma5/mai3/yi2/ge5/bao1 .",
                 "de": "Ja, ich möchte meiner Mutter eine Tasche kaufen.",
                 "why": "Du suchst eine Hose für deinen Bruder."
               }
@@ -1463,7 +1463,8 @@
           ],
           "spoken": "ta1/ke3 neng2/tai4/lei4/le5 . zhe4/shi4/gan3 mao4/yao4 , zao3 shang5/he2/wan3 shang5/dou1/yao4/chi1 .",
           "de": "Vielleicht ist er zu müde. Das ist ein Mittel gegen Erkältung, er muss es morgens und abends nehmen.",
-          "lit": "Er ist vielleicht zu müde. Das ist Erkältungsmedizin, morgens und abends muss (er sie) essen."
+          "lit": "Er ist vielleicht zu müde. Das ist Erkältungsmedizin, morgens und abends muss (er sie) essen.",
+          "note": "要 heißt hier „muss, soll“: So sagt man in der Apotheke, wie man ein Mittel nehmen soll."
         },
         {
           "id": "h2-cv04-08",
@@ -2201,7 +2202,7 @@
           "spoken": "na2 li5/na2 li5 ! wo3/shuo1/de5/mei2 you3/xin1 yi2/hao3 .",
           "de": "Ach was! Ich spreche nicht so gut wie Xinyi.",
           "lit": "Wo, wo! Ich spreche nicht so gut wie Xinyi.",
-          "note": "哪里哪里 (wörtlich „wo, wo?“) ist eine bescheidene, etwas förmliche Antwort auf ein Lob, passend gegenüber Älteren. Unter Freunden sagt man eher 没有没有.",
+          "note": "哪里哪里 (wörtlich „wo, wo?“) ist die klassische bescheidene Antwort auf ein Lob, passend gegenüber Älteren; heute klingt sie etwas altmodisch. Jüngere sagen eher 没有没有, 哪有 (nǎ yǒu) oder einfach 谢谢.",
           "choice": {
             "also": [
               {
@@ -3174,18 +3175,20 @@
           "type": "zh",
           "q": {
             "id": "h2-cv08-q1",
-            "zh": "丽娜来的时候，大家做什么？",
+            "zh": "丽娜来的时候，保罗让大家做什么？",
             "words": [
               "丽娜|li4 na4",
               "来|lai2",
               "的|de5",
               "时候|shi2 hou5",
+              "保罗|bao3 luo2",
+              "让|rang4",
               "大家|da4 jia1",
               "做|zuo4",
               "什么|shen2 me5"
             ],
-            "spoken": "li4 na4/lai2/de5/shi2 hou5 , da4 jia1/zuo4/shen2 me5 ?",
-            "de": "Was machen alle, als Lena kommt?"
+            "spoken": "li4 na4/lai2/de5/shi2 hou5 , bao3 luo2/rang4/da4 jia1/zuo4/shen2 me5 ?",
+            "de": "Wozu fordert Paul alle auf, als Lena kommt?"
           },
           "options": [
             {
@@ -3199,7 +3202,7 @@
                 "歌|ge1"
               ],
               "spoken": "zhan4/qi3 lai5/chang4/sheng1 ri4/ge1",
-              "de": "Sie stehen auf und singen das Geburtstagslied."
+              "de": "Aufstehen und das Geburtstagslied singen."
             },
             {
               "id": "h2-cv08-q1b",
@@ -3210,7 +3213,7 @@
                 "电视|dian4 shi4"
               ],
               "spoken": "yi4 qi3/kan4/dian4 shi4",
-              "de": "Sie sehen zusammen fern."
+              "de": "Zusammen fernsehen."
             },
             {
               "id": "h2-cv08-q1c",
@@ -3221,7 +3224,7 @@
                 "饭|fan4"
               ],
               "spoken": "yi4 qi3/chi1/fan4",
-              "de": "Sie essen zusammen."
+              "de": "Zusammen essen."
             }
           ],
           "answer": 0

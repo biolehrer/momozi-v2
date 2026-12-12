@@ -61,6 +61,17 @@ describe('gesprochenes Pinyin', () => {
     ok('我很好。', ['我|wo3', '很|hen3', '好|hao3'], 'wo2/hen2/hao3 .')
     ok('我也很高兴。', ['我|wo3', '也|ye3', '很|hen3', '高兴|gao1 xing4'], 'wo2/ye2/hen3/gao1 xing4 .')
   })
+  it('Ketten aus 3. Tönen flüssig: jeder außer dem letzten steigt', () => {
+    ok('我也很好。', ['我|wo3', '也|ye3', '很|hen3', '好|hao3'], 'wo2/ye2/hen2/hao3 .')
+    bad('我也很好。', ['我|wo3', '也|ye3', '很|hen3', '好|hao3'], 'wo2/ye3/hen2/hao3 .', '(„也“)')
+    bad('我也很好。', ['我|wo3', '也|ye3', '很|hen3', '好|hao3'], 'wo2/ye2/hen3/hao3 .', '(„很“)')
+    ok('我也很好。', ['我|wo3', '也|ye3', '很|hen3', '好|hao3'], 'wo3/ye3/hen3/hao3 .')
+    // vor einem leichten Ton steigt die Silbe aus anderem Grund, die Kette endet davor
+    ok('我想想。', ['我|wo3', '想|xiang3', '想|xiang3'], 'wo3/xiang2/xiang5 .')
+    // Erhua zählt nicht als Silbe der Kette
+    ok('你哪儿好？', ['你|ni3', '哪儿|na3 r5', '好|hao3'], 'ni2/na2 r5/hao3 ?')
+    bad('你哪儿好？', ['你|ni3', '哪儿|na3 r5', '好|hao3'], 'ni3/na2 r5/hao3 ?', '(„你“)')
+  })
   it('kein Sandhi vor anderem Ton und über Satzzeichen hinweg', () => {
     bad('很高兴。', ['很|hen3', '高兴|gao1 xing4'], 'hen2/gao1 xing4 .', 'Ton 2')
     bad('我，你好！', ['我|wo3', '你好|ni3 hao3'], 'wo2 , ni2 hao3 !', '„我“ gesprochen mit Ton 2')

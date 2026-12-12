@@ -6,7 +6,8 @@
 //     gibt es in src/lib/icons.ts
 //   - Sätze: Wortzerlegung ergibt den Satz (Verdopplungen und Stücke getrennter Wörter als Formen ihres Grundworts,
 //     src/lib/word-forms.ts), gesprochenes Pinyin passt Silbe für Silbe zur Grundform der Wörter
-//     (erlaubt sind nur neutraler Ton, 3.-Ton-Sandhi vor einem 3. Ton und der Tonwechsel von 一/不),
+//     (erlaubt sind nur neutraler Ton, 3.-Ton-Sandhi vor einem 3. Ton und der Tonwechsel von 一/不; Ketten aus 3. Tönen
+//     flüssig: jeder außer dem letzten 2. Ton),
 //     Satzzeichen stimmen überein, weitere Wortstellungen (alt) bestehen aus denselben Wörtern
 //   - Pfad: jeder Satz und jeder Grammatikpunkt wird genau einmal eingeführt, Sätze nutzen nur bis dahin gelernte
 //     Wörter, Wiederholungen verweisen nur auf früher Eingeführtes, jedes Wort wird nur einmal neu eingeführt
@@ -309,6 +310,37 @@ export function checkSpoken(s: Pick<Sentence, 'zh' | 'words' | 'spoken'>, words:
       `„${x.ch}“ gesprochen mit Ton ${t}, Grundform Ton ${x.cit}: erlaubt sind nur neutraler Ton, 3.-Ton-Sandhi vor einem 3. Ton und der Tonwechsel von 一/不`,
     )
   })
+  problems.push(...chainProblems(syls))
+  return problems
+}
+
+/**
+ * Ketten aus 3. Tönen flüssig, wie die App sie ohne Satz anzeigt (thirdToneSandhi): jeder außer dem letzten wird zum
+ * 2. Ton (我也想买 wó yé xiáng mǎi, nicht wó yě xiáng mǎi nach Sinngruppen). Ganz in der Grundform bleibt erlaubt.
+ * Eine Kette sind aufeinanderfolgende 3. Töne derselben Atemgruppe, gesprochen als 2. oder 3.; ein leichter Ton beendet
+ * sie, und ein 2. Ton am Ende steigt vor diesem leichten Ton (想想 xiángxiang) und gehört nicht mehr dazu.
+ */
+function chainProblems(syls: readonly { ch: string; cit: number; said: number; seg: number; erhua: boolean }[]): Problems {
+  const problems: Problems = []
+  const runs: (typeof syls)[number][][] = []
+  let run: (typeof syls)[number][] = []
+  for (const x of syls) {
+    if (x.erhua) continue
+    const inChain = x.cit === 3 && (x.said === 2 || x.said === 3)
+    if (inChain && run.length && run[run.length - 1].seg === x.seg) run.push(x)
+    else {
+      runs.push(run)
+      run = inChain ? [x] : []
+    }
+  }
+  runs.push(run)
+  for (const r0 of runs) {
+    const r = r0.length && r0[r0.length - 1].said === 2 ? r0.slice(0, -1) : r0
+    const head = r.slice(0, -1)
+    if (r.length < 2 || r.every((x) => x.said === 3) || head.every((x) => x.said === 2)) continue
+    const bad = head.find((x) => x.said !== 2) ?? r[r.length - 1]
+    problems.push(`„${r.map((x) => x.ch).join('')}“: In einer Kette aus 3. Tönen wird jeder außer dem letzten zum 2. Ton („${bad.ch}“)`)
+  }
   return problems
 }
 
