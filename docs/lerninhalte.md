@@ -343,6 +343,23 @@ Die meisten sind Karten zum Lesen (`isReadingCard` in `src/lib/content.ts`), ohn
 | `h1-g87` Auf Lob antworten | 32 Kleidung (5) | 哪里哪里 und 你过奖了, heute oft einfach 谢谢 |
 | `h1-g88` Einladen und höflich absagen | 43 Lass uns … (8) | Einladung zum Bleiben als Abschiedsformel, Absage mit Grund, 不好意思 |
 
+**Gegenüberstellungen** (ab HSK 3, etwa 把 oder 被, 看懂了/看得懂/看不懂, 才 und 就) stellen ähnliche Sätze zu schwerer Grammatik nebeneinander. Sie stehen in `grammar.json` mit einem Titel, der mit „Gegenüberstellung:“ beginnt, und dem Feld `contrast` (Typen in `src/lib/content.ts`, Übungen in `src/lib/lesson/contrast.ts`):
+
+```json
+"contrast": {
+  "sides": [{ "label": "把", "text": "Vorn steht, wer handelt.", "sentence": "h3-l14-s05" }, …],
+  "choose": [{ "situation": "Du suchst dein Handy. Dein kleiner Bruder hat es mitgenommen.", "answer": "h3-l14-s06", "wrong": ["h3-l14-s07"], "why": "…" }],
+  "reshape": [{ "from": "h3-l14-s05", "to": "h3-l14-s06", "task": "Sag es mit 被." }]
+}
+```
+
+- `sides`: zwei bis vier Seiten, je ein Satz mit kurzer Erklärung. Die Karte markiert, was die Sätze unterscheidet; `examples` bleibt leer, `patterns` darf leer sein, höchstens zwei Absätze `explain`.
+- `choose` („Welcher Satz passt?“): eine Lage nur auf Deutsch, der passende Satz und ein oder zwei andere. Alle Sätze sind richtiges Chinesisch und haben verschiedene Übersetzungen; der falsche passt nur nicht zur Lage. `why` erklärt nach der Antwort, warum.
+- `reshape` („Umformen“, freiwillig): Ausgangs- und Zielsatz, gebaut aus Bausteinen wie beim Satzbau. Die Wörter, die nur der Ausgangssatz hat (把), liegen als Falle mit da. Nur Paare, die in beiden Fassungen natürlich klingen.
+- Alle Sätze sind bis zum Teil der Karte eingeführt (in früheren Lektionen oder in diesem Teil). Die Karte steht unter `grammar` des Teils, wenn beide Seiten bekannt sind, und zählt nicht als neue Regel.
+- Nach der Karte kommen alle ihre Übungen; danach kehren sie wieder im Training, im Test der Einheit, in der Meisterprüfung (je höchstens zwei) und unter „Üben“ → Grammatik in der eigenen Liste „Gegenüberstellungen“. Momo erklärt beim ersten Mal (`gegenueber`, `umformen`).
+- Ausprobieren: `npm run dev:teststufe`, zweite Einheit der Teststufe HSK 3 (`scripts/teststufe/hsk3/`) mit „把 oder 被?“.
+
 **Nachschlagen und üben** (`src/lib/grammar.ts`): Unter „Üben“ → Grammatik stehen alle Punkte, deren erklärender Teil geschafft ist, im Lehrplan alle. Eine Runde zu einem Punkt (`planForGrammar` in `src/lib/lesson/setup.ts`, `planGrammar` in `src/lib/lesson/plan.ts`) nimmt seine `examples` und seine Sätze aus `grammar-practice.json`, soweit man sie im Lernpfad schon hatte und sie aus mindestens zwei Wörtern bestehen, höchstens sechs je Runde, dazu deren Lücken (`drills`). Keine Wortabfragen und keine Sprechübungen. Die Inhaltsprüfung plant für jeden Punkt die Runde gleich nach dem Teil, der ihn erklärt, und mit dem ganzen Pfad geschafft (`scripts/content/plan-rules.ts`): Sie darf nicht leer sein und hält die Regeln für Satzbau in den Runden ein.
 
 **Pinyin in den Texten.** Mit eingeschalteter Pinyin-Anzeige steht über dem Chinesischen in Titel, Kurzfassung, Erklärung, Mustern und Stolperfallen Pinyin (`src/lib/zh-text.ts`). Es kommt der Reihe nach aus:

@@ -5,7 +5,8 @@
 // Sätzen, die die Regel zeigen (ihre Beispiele, `examples` in grammar.json, und weitere Übungssätze aus späteren Teilen
 // und Lektionen in grammar-practice.json), soweit man sie im Lernpfad schon hatte (learnedContent); die Runde selbst
 // stellt lib/lesson/setup.ts zusammen (planForGrammar).
-// Kultur-Einschübe haben dieselbe Form wie Grammatikpunkte und laufen hier mit (insertKind in content.ts).
+// Kultur-Einschübe und Gegenüberstellungen haben dieselbe Form wie Grammatikpunkte und laufen hier mit (insertKind in
+// content.ts); Gegenüberstellungen stehen unter „Üben“ in einer eigenen Liste (splitContrasts).
 // Reine Rechenlogik ohne Svelte-Zustand.
 import {
   insertKind,
@@ -83,6 +84,8 @@ export interface RuleEntry {
   src: RuleSource
   /** Kultur-Einschub statt Grammatikpunkt */
   culture: boolean
+  /** Gegenüberstellung (isContrastCard): steht unter „Üben“ → Grammatik in einer eigenen Liste (splitContrasts) */
+  contrast: boolean
 }
 
 /** Regeln einer Einheit */
@@ -121,9 +124,21 @@ export function rulesByUnit(
       unit = { level: l.level, id: l.unitId, number: l.unitNumber, title: l.unitTitle, ...(l.unitIcon ? { icon: l.unitIcon } : {}), rules: [] }
       units.push(unit)
     }
-    unit.rules.push({ id, src, culture: insertKind(point.title).label === 'Kultur' })
+    const label = insertKind(point.title).label
+    unit.rules.push({ id, src, culture: label === 'Kultur', contrast: label === 'Gegenüberstellung' })
   }
   return units
+}
+
+/**
+ * Gegenüberstellungen in eine eigene Liste (in Pfad-Reihenfolge), die übrigen Regeln bleiben nach Einheiten; Einheiten,
+ * in denen dann nichts mehr steht, fallen weg
+ */
+export function splitContrasts(units: readonly RuleUnit[]): { contrasts: RuleEntry[]; units: RuleUnit[] } {
+  return {
+    contrasts: units.flatMap((u) => u.rules.filter((r) => r.contrast)),
+    units: units.map((u) => ({ ...u, rules: u.rules.filter((r) => !r.contrast) })).filter((u) => u.rules.length),
+  }
 }
 
 /** Die Einheiten (aus rulesByUnit) nach HSK-Stufen, Stufen in aufsteigender Reihenfolge; Stufen ohne Regeln fehlen */

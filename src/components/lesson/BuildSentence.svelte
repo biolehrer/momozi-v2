@@ -7,11 +7,13 @@
   // steht als im Kurs, und die Rückmeldung (Lesson.svelte) markiert dasselbe im Satz des Kurses (differingParts).
   // Liegen die Bausteine des Satzes schon in einer richtigen Folge da, tauschen zwei die Plätze (unsolvedOrder).
   // Pinyin je Baustein nach der Pinyin-Stufe (lib/pinyin/pinyin-mode.ts).
+  // Mit `head` (Gegenüberstellung, „Umformen“: lib/lesson/contrast.ts) steht oben statt der Übersetzung, was die Übung
+  // vorgibt (Ausgangssatz und Auftrag), und `label` ersetzt die Überschrift.
   // Ein angetippter Baustein gleitet an seinen Platz im Antwortfeld und beim Zurücknehmen wieder in die Auswahl (FLIP,
   // 200 ms); die übrigen rücken weich nach. Im Antwortfeld lassen sich Bausteine ziehen: an eine andere Stelle
   // (eine Marke zeigt, wo sie landen, lib/lesson/reorder.ts) oder aus dem Feld heraus, dann sind sie wieder in der
   // Auswahl. Ziehen gibt es nur im Antwortfeld: In der Auswahl soll Wischen weiter die Seite bewegen.
-  import { onDestroy, onMount, tick } from 'svelte'
+  import { onDestroy, onMount, tick, type Snippet } from 'svelte'
   import { flip } from 'svelte/animate'
   import Hanzi from '../Hanzi.svelte'
   import Pinyin from '../Pinyin.svelte'
@@ -32,10 +34,14 @@
   let {
     ex,
     pinyin,
+    label,
+    head,
     onresult,
   }: {
     ex: Build
     pinyin: PinyinShow
+    label?: string
+    head?: Snippet
     onresult?: (correct: boolean, also?: AlsoRight) => void
   } = $props()
 
@@ -207,9 +213,11 @@
 
 <div class="ex thumb">
   <div class="ex-side">
-  <p class="ex-label">{ex.prompt === 'de' ? 'Übersetze ins Chinesische' : 'Was hörst du? Bilde den Satz'}</p>
+  <p class="ex-label">{label ?? (ex.prompt === 'de' ? 'Übersetze ins Chinesische' : 'Was hörst du? Bilde den Satz')}</p>
   <div class="prompt">
-    {#if ex.prompt === 'de'}
+    {#if head}
+      {@render head()}
+    {:else if ex.prompt === 'de'}
       <p class="de-big">{s.de}</p>
     {:else}
       <SpeakButton size="lg" label="Noch einmal anhören" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} disabled={!mayListen(`s:${s.id}`)} />

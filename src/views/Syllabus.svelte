@@ -116,6 +116,7 @@
         count(lv.words, 'neues Wort', 'neue Wörter'),
         count(lv.grammar, 'Grammatikpunkt', 'Grammatikpunkte'),
         ...(lv.culture ? [count(lv.culture, 'Kultur-Einschub', 'Kultur-Einschübe')] : []),
+        ...(lv.contrast ? [count(lv.contrast, 'Gegenüberstellung', 'Gegenüberstellungen')] : []),
       ])}
     </p>
     <div class="units">
@@ -209,7 +210,7 @@
                           <button class="g-item" onclick={() => (openRule = id)}>
                             <span class="grow">
                               <span class="g-title"
-                                >{#if kind.label === 'Kultur'}<span class="badge accent">Kultur</span>&nbsp;{/if}<RichText
+                                >{#if kind.label !== 'Grammatik'}<span class="badge accent">{kind.label}</span>&nbsp;{/if}<RichText
                                   text={kind.title}
                                 /></span
                               >

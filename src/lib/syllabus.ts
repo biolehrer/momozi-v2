@@ -39,6 +39,8 @@ export interface SyllabusLevel {
   words: number
   grammar: number
   culture: number
+  /** Gegenüberstellungen (ab HSK 3) */
+  contrast: number
 }
 
 type GrammarTitles = ReadonlyMap<string, Pick<GrammarPoint, 'title'>>
@@ -49,16 +51,27 @@ export function count(n: number, one: string, many: string): string {
 }
 
 const isCulture = (grammar: GrammarTitles, id: string) => insertKind(grammar.get(id)?.title ?? '').label === 'Kultur'
+const isContrast = (grammar: GrammarTitles, id: string) => insertKind(grammar.get(id)?.title ?? '').label === 'Gegenüberstellung'
+
+/** Umfang an Karten: „2 Grammatikpunkte“, „1 Kultur-Einschub“, „1 Gegenüberstellung“; was fehlt, entfällt */
+function cardFacts(ids: readonly string[], grammar: GrammarTitles): string[] {
+  const culture = ids.filter((id) => isCulture(grammar, id)).length
+  const contrast = ids.filter((id) => isContrast(grammar, id)).length
+  const rules = ids.length - culture - contrast
+  return [
+    ...(rules ? [count(rules, 'Grammatikpunkt', 'Grammatikpunkte')] : []),
+    ...(culture ? [count(culture, 'Kultur-Einschub', 'Kultur-Einschübe')] : []),
+    ...(contrast ? [count(contrast, 'Gegenüberstellung', 'Gegenüberstellungen')] : []),
+  ]
+}
 
 function lessonEntry(l: PathLesson, words: ReadonlyMap<string, unknown>, grammar: GrammarTitles): SyllabusLesson {
   const ws = newWordsOf(l).filter((k) => words.has(k))
   const gs = l.grammar.filter((id) => grammar.has(id))
-  const culture = gs.filter((id) => isCulture(grammar, id)).length
   const facts: string[] = []
   if (l.kind === 'neu') {
     if (ws.length) facts.push(count(ws.length, 'neues Wort', 'neue Wörter'))
-    if (gs.length > culture) facts.push(count(gs.length - culture, 'Grammatikpunkt', 'Grammatikpunkte'))
-    if (culture) facts.push(count(culture, 'Kultur-Einschub', 'Kultur-Einschübe'))
+    facts.push(...cardFacts(gs, grammar))
   } else facts.push(l.kind === 'test' ? 'Abschlusstest' : 'Test')
   const parts = partCount(l)
   if (parts > 1) facts.push(count(parts, 'Teil', 'Teile'))
@@ -73,11 +86,9 @@ function scopeOf(entries: readonly SyllabusLesson[], grammar: GrammarTitles): st
   const fresh = entries.filter((e) => e.lesson.kind === 'neu')
   const ws = new Set(fresh.flatMap((e) => e.words)).size
   const ids = fresh.flatMap((e) => e.grammar)
-  const culture = ids.filter((id) => isCulture(grammar, id)).length
   const facts = [count(fresh.length, 'Lektion', 'Lektionen')]
   if (ws) facts.push(count(ws, 'neues Wort', 'neue Wörter'))
-  if (ids.length > culture) facts.push(count(ids.length - culture, 'Grammatikpunkt', 'Grammatikpunkte'))
-  if (culture) facts.push(count(culture, 'Kultur-Einschub', 'Kultur-Einschübe'))
+  facts.push(...cardFacts(ids, grammar))
   return facts
 }
 
@@ -111,13 +122,15 @@ export function syllabus(
     const lessons = own.flatMap((u) => u.lessons)
     const ids = lessons.flatMap((l) => l.grammar)
     const culture = ids.filter((id) => isCulture(grammar, id)).length
+    const contrast = ids.filter((id) => isContrast(grammar, id)).length
     return {
       level,
       units: own,
       lessons: lessons.filter((l) => l.lesson.kind === 'neu').length,
       words: new Set(lessons.flatMap((l) => l.words)).size,
-      grammar: ids.length - culture,
+      grammar: ids.length - culture - contrast,
       culture,
+      contrast,
     }
   })
 }
@@ -127,7 +140,7 @@ export function syllabus(
  * inhaltlich lernt, steht als Text an der Einheit (Unit.goal), nicht als Liste der Lektionstitel.
  */
 export interface UnitOverview {
-  /** Umfang: „5 Lektionen“, „41 neue Wörter“, „4 Grammatikpunkte“, „1 Kultur-Einschub“ (was fehlt, entfällt) */
+  /** Umfang: „5 Lektionen“, „41 neue Wörter“, „4 Grammatikpunkte“, „1 Kultur-Einschub“, „1 Gegenüberstellung“ (was fehlt, entfällt) */
   facts: string[]
   /** weitere Schritte nach Art: „2 Trainings“, „1 Geschichte“, „1 Gespräch“, „1 Test“, „1 Abschlusstest“ */
   extras: string[]
