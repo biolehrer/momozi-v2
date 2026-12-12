@@ -1404,13 +1404,15 @@ kbd.key {
   background: linear-gradient(var(--mark), var(--mark)), var(--surface);
   border-color: var(--hint);
 }
-/* benutzter Baustein: Platz bleibt frei, damit nichts verrutscht */
+/* benutzter Baustein: Platz bleibt frei, damit nichts verrutscht. Alles darin wird unsichtbar, auch Teile mit eigener
+   Farbe wie die orange Tonänderung im Pinyin (Pinyin.svelte) oder farbige Töne. */
 .tile.used {
   background: var(--surface-2);
   border-color: var(--surface-2);
   color: transparent;
 }
-.tile.used .t-py {
+.tile.used :is(.t-py, .t-hz),
+.tile.used :is(.t-py, .t-hz) * {
   color: transparent;
 }
 /* eine gewählte Antwort bleibt unter dem Mauszeiger deutlich gewählt (sonst sähe sie nur etwas heller aus); nach der
