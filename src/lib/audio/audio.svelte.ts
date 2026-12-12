@@ -509,11 +509,6 @@ export function sentenceAudioUrl(s: SentenceRef): string | undefined {
 }
 
 /** Aufnahme des Satzes in der gewählten Stimme, sobald ihre Variante Sätze abdeckt, sonst in der Hauptstimme */
-/** Wortzeiten (ms, je Wort ein Paar) der Satzaufnahme, die sentenceAudioUrl liefert; undefined ohne eigene Aufnahme */
-export function sentenceTimes(s: SentenceRef): [number, number][] | undefined {
-  return sentenceFile(s)?.t
-}
-
 function sentenceFile(s: SentenceRef): SentenceAudio | undefined {
   void audio.stamp
   return pickSentenceEntry(s, index?.sentences, variantFor('sentences')?.sentences)
