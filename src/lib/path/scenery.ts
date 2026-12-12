@@ -54,9 +54,9 @@ export interface InkShape {
 }
 
 /**
- * Thema einer Rolle, je HSK-Stufe acht: HSK 1 erzählt Lenas erste Wochen (Frühling bis Herbst), HSK 2 ihren Winter und
- * Frühling in Peking. Keine Stufe wiederholt ein Motiv einer früheren. Stufen ohne eigene Bilder nehmen die von HSK 1
- * mit anderem Startwert
+ * Thema einer Rolle: HSK 1 erzählt Lenas erste Wochen (Frühling bis Herbst), HSK 2 ihren Winter und Frühling in Peking
+ * (je acht Rollen), HSK 3 ihr zweites Jahr von Mai bis Dezember (zwölf Rollen). Keine Stufe wiederholt ein Motiv einer
+ * früheren. Stufen ohne eigene Bilder nehmen die von HSK 1 mit anderem Startwert
  */
 export const SCENES_BY_LEVEL = {
   1: ['ankunft', 'zuhause', 'peking', 'reisfelder', 'tageslauf', 'wasserstadt', 'park', 'mauer'],
@@ -1229,18 +1229,20 @@ function swallow(x: number, y: number, s: number, dir = 1): string {
 /* ------------------------------------------------------------- Formen für HSK 3 ------------------------------------------------------------- */
 
 /** Haltung einer kleinen Figur (Strichmännchen wie bei HSK 2, Kopf als Kreis) */
-type Pose = 'geh' | 'steh' | 'sitz' | 'taiji' | 'trag' | 'schieb' | 'schau'
+type Pose = 'geh' | 'steh' | 'sitz' | 'taiji' | 'trag' | 'schieb' | 'schau' | 'lauf' | 'jubel'
 
 /** Kleine Figur, Füße auf y, Größe s, Blick nach `dir`. Gibt Striche, Kopf und die Hand (für Dinge in der Hand) zurück */
 function figure(x: number, y: number, s: number, dir = 1, pose: Pose = 'steh'): { body: string; head: string; hand: Pt } {
   const d = dir
   const hipY = pose === 'sitz' ? y - s * 0.36 : y - s * 0.5
-  const neck = { x: x + d * s * 0.03, y: hipY - s * 0.42 }
+  const neck = { x: x + d * s * (pose === 'lauf' ? 0.12 : 0.03), y: hipY - s * 0.42 }
   let body = `M${f(x)} ${f(hipY)} L${f(neck.x)} ${f(neck.y)}`
   const shoulder = { x: neck.x, y: neck.y + s * 0.06 }
   let hand: Pt
   // Beine
   if (pose === 'sitz') body += ` M${f(x)} ${f(hipY)} l${f(d * s * 0.24)} 0 l0 ${f(s * 0.36)} M${f(x)} ${f(hipY)} l${f(d * s * 0.2)} ${f(s * 0.02)} l${f(-d * s * 0.02)} ${f(s * 0.34)}`
+  else if (pose === 'lauf')
+    body += ` M${f(x)} ${f(hipY)} l${f(d * s * 0.2)} ${f(s * 0.24)} l${f(-d * s * 0.04)} ${f(s * 0.26)} M${f(x)} ${f(hipY)} l${f(-d * s * 0.12)} ${f(s * 0.22)} l${f(-d * s * 0.18)} ${f(s * 0.12)}`
   else if (pose === 'geh' || pose === 'trag' || pose === 'schieb')
     body += ` M${f(x)} ${f(hipY)} L${f(x - d * s * 0.14)} ${f(y)} M${f(x)} ${f(hipY)} L${f(x + d * s * 0.16)} ${f(y)}`
   else if (pose === 'taiji')
@@ -1257,6 +1259,12 @@ function figure(x: number, y: number, s: number, dir = 1, pose: Pose = 'steh'): 
   } else if (pose === 'schieb') {
     hand = { x: neck.x + d * s * 0.32, y: hipY - s * 0.02 }
     body += ` M${f(shoulder.x)} ${f(shoulder.y)} L${f(hand.x)} ${f(hand.y)} M${f(shoulder.x)} ${f(shoulder.y)} L${f(hand.x - d * s * 0.03)} ${f(hand.y + s * 0.03)}`
+  } else if (pose === 'lauf') {
+    hand = { x: neck.x + d * s * 0.2, y: neck.y + s * 0.08 }
+    body += ` M${f(shoulder.x)} ${f(shoulder.y)} l${f(d * s * 0.12)} ${f(s * 0.14)} L${f(hand.x)} ${f(hand.y)} M${f(shoulder.x)} ${f(shoulder.y)} l${f(-d * s * 0.12)} ${f(s * 0.12)} l${f(-d * s * 0.06)} ${f(-s * 0.1)}`
+  } else if (pose === 'jubel') {
+    hand = { x: neck.x + d * s * 0.16, y: neck.y - s * 0.26 }
+    body += ` M${f(shoulder.x)} ${f(shoulder.y)} L${f(hand.x)} ${f(hand.y)} M${f(shoulder.x)} ${f(shoulder.y)} L${f(neck.x - d * s * 0.16)} ${f(neck.y - s * 0.24)}`
   } else if (pose === 'schau') {
     hand = { x: neck.x + d * s * 0.16, y: neck.y - s * 0.1 }
     body += ` M${f(shoulder.x)} ${f(shoulder.y)} L${f(hand.x)} ${f(hand.y)} M${f(shoulder.x)} ${f(shoulder.y)} L${f(x - d * s * 0.12)} ${f(hipY + s * 0.02)}`
@@ -1995,6 +2003,632 @@ function moonTable(x: number, y: number, s: number): { table: string; pot: strin
   ])
     cakes += `M${f(x + s * dx - s * 0.06)} ${f(ty - s * dy)} h${f(s * 0.12)} v${f(-s * 0.05)} h${f(-s * 0.12)} Z`
   return { table, pot, cakes }
+}
+
+/* ---------------------------------------------------- Formen für HSK 3, Rollen 2, 5, 8, 10, 11, 12 ---------------------------------------------------- */
+
+/**
+ * Wohn- und Geschäftshaus an einer Hauptstraße, unten Läden. Drei Fassaden: Fenster einzeln im Raster, Fensterbänder,
+ * Raster mit flachem Ziegeldach. Manche tragen ein Schild auf einem Gestell
+ */
+function streetBuilding(
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  H: number,
+  r: () => number,
+): { body: string; win: string; shop: string; frame: string; sign: string; cap: string } {
+  const kind = Math.floor(r() * 3)
+  const body = rect(x, y - h, w, h)
+  let win = ''
+  const fh = H * 0.032
+  const shopH = fh * 1.3
+  const cw = H * 0.045
+  const cols = Math.max(2, Math.floor(w / cw))
+  const pad = (w - cols * cw) / 2
+  for (let fy = y - h + fh * 0.6; fy < y - shopH - fh * 0.5; fy += fh) {
+    if (kind === 1) win += rect(x + w * 0.06, fy, w * 0.88, fh * 0.42)
+    else for (let k = 0; k < cols; k++) win += rect(x + pad + k * cw + cw * 0.25, fy, cw * 0.5, fh * 0.5)
+  }
+  const shop = rect(x + w * 0.04, y - shopH, w * 0.92, shopH * 0.75)
+  const cap =
+    kind === 2 ? `M${f(x - H * 0.006)} ${f(y - h)} L${f(x + w * 0.08)} ${f(y - h - H * 0.03)} H${f(x + w * 0.92)} L${f(x + w + H * 0.006)} ${f(y - h)} Z` : ''
+  let frame = ''
+  let sign = ''
+  if (kind !== 2 && r() < 0.35) {
+    // Schild auf dem Dach: Gestell aus zwei Pfosten und Streben, die Tafel sitzt fest darauf
+    const sw = w * (0.4 + r() * 0.25)
+    const sx = x + w * (0.1 + r() * (0.8 - sw / w))
+    const sh = H * 0.024
+    const top = y - h - H * 0.018
+    frame = `M${f(sx + sw * 0.15)} ${f(y - h)} V${f(top)} M${f(sx + sw * 0.85)} ${f(y - h)} V${f(top)} M${f(sx + sw * 0.15)} ${f(y - h)} L${f(sx + sw * 0.5)} ${f(top)} L${f(sx + sw * 0.85)} ${f(y - h)}`
+    sign = rect(sx, top - sh, sw, sh)
+  }
+  return { body, win, shop, frame, sign, cap }
+}
+
+/** Platane an der Straße: gefleckter Stamm, Krone aus mehreren runden Ballen */
+function planeTree(x: number, y: number, h: number, r: () => number): { trunk: string; crown: string; spots: string } {
+  const trunk = `M${f(x - h * 0.025)} ${f(y)} L${f(x - h * 0.015)} ${f(y - h * 0.5)} L${f(x - h * 0.12)} ${f(y - h * 0.72)} M${f(x + h * 0.025)} ${f(y)} L${f(x + h * 0.015)} ${f(y - h * 0.5)} L${f(x + h * 0.14)} ${f(y - h * 0.7)} M${f(x)} ${f(y - h * 0.5)} L${f(x + h * 0.01)} ${f(y - h * 0.8)}`
+  let crown = ''
+  for (let k = 0; k < 6; k++) {
+    const a = Math.PI * (0.1 + (k / 5) * 0.8)
+    crown += circle(x + Math.cos(a) * h * 0.22, y - h * 0.72 - Math.sin(a) * h * 0.18, h * (0.12 + r() * 0.05))
+  }
+  crown += circle(x, y - h * 0.8, h * 0.16)
+  let spots = ''
+  for (let k = 0; k < 4; k++) spots += circle(x + (k % 2 ? 0.006 : -0.008) * h, y - h * (0.1 + k * 0.1), h * 0.012)
+  return { trunk, crown, spots }
+}
+
+/** Bank mit Säulenhalle: Stufen, Säulen, Gebälk mit goldener Schrift, flacher Bau dahinter */
+function bankHall(cx: number, y: number, w: number, h: number): { body: string; cols: string; steps: string; sign: string } {
+  const x = cx - w / 2
+  const body = rect(x + w * 0.04, y - h, w * 0.92, h) + rect(x - w * 0.02, y - h - h * 0.08, w * 1.04, h * 0.08)
+  const steps = rect(x - w * 0.04, y - h * 0.05, w * 1.08, h * 0.05) + rect(x, y - h * 0.1, w, h * 0.05)
+  let cols = ''
+  const n = 6
+  for (let i = 0; i < n; i++) cols += rect(x + w * 0.1 + (i * w * 0.8) / (n - 1) - w * 0.025, y - h * 0.78, w * 0.05, h * 0.68)
+  cols += rect(x + w * 0.04, y - h * 0.84, w * 0.92, h * 0.06)
+  const sign = rect(x + w * 0.28, y - h - h * 0.065, w * 0.44, h * 0.05)
+  return { body, cols, steps, sign }
+}
+
+/** Wegweiser-Brücke über der Straße: zwei Pfosten, Querträger, Tafeln mit Pfeilen (geradeaus, links, rechts) */
+function signGantry(x: number, y: number, w: number, h: number): { posts: string; boards: string; arrows: string } {
+  const top = y - h
+  const posts = `M${f(x)} ${f(y)} V${f(top)} M${f(x + w)} ${f(y)} V${f(top)} M${f(x)} ${f(top + h * 0.04)} H${f(x + w)}`
+  const bh = h * 0.3
+  const bw = (w - h * 0.12) / 2
+  let boards = ''
+  let arrows = ''
+  for (let i = 0; i < 2; i++) {
+    const bx = x + h * 0.04 + i * (bw + h * 0.04)
+    boards += rect(bx, top + h * 0.06, bw, bh)
+    const ax = bx + bw * 0.5
+    const ay = top + h * 0.06 + bh * 0.82
+    const s = bh * 0.55
+    // Pfeil: Schaft nach oben, bei der zweiten Tafel nach rechts abbiegend
+    if (i === 0) arrows += `M${f(ax - s * 0.1)} ${f(ay)} V${f(ay - s * 0.6)} H${f(ax - s * 0.3)} L${f(ax)} ${f(ay - s)} L${f(ax + s * 0.3)} ${f(ay - s * 0.6)} H${f(ax + s * 0.1)} V${f(ay)} Z`
+    else arrows += `M${f(ax - s * 0.5)} ${f(ay)} V${f(ay - s * 0.55)} H${f(ax + s * 0.1)} V${f(ay - s * 0.8)} L${f(ax + s * 0.5)} ${f(ay - s * 0.45)} L${f(ax + s * 0.1)} ${f(ay - s * 0.1)} V${f(ay - s * 0.35)} H${f(ax - s * 0.3)} V${f(ay)} Z`
+  }
+  return { posts, boards, arrows }
+}
+
+/** Frisch gepflanzter Straßenbaum mit drei Stützpfählen */
+function youngTree(x: number, y: number, h: number, r: () => number): { trunk: string; crown: string; stakes: string } {
+  const trunk = `M${f(x)} ${f(y)} V${f(y - h * 0.62)}`
+  let crown = ''
+  for (let k = 0; k < 4; k++) crown += circle(x + (k - 1.5) * h * 0.1 + (r() - 0.5) * h * 0.04, y - h * (0.7 + (k % 2) * 0.12), h * (0.13 + r() * 0.04))
+  const stakes = `M${f(x - h * 0.16)} ${f(y)} L${f(x)} ${f(y - h * 0.34)} L${f(x + h * 0.16)} ${f(y)} M${f(x - h * 0.05)} ${f(y)} L${f(x)} ${f(y - h * 0.34)}`
+  return { trunk, crown, stakes }
+}
+
+/** Ampel am Mast mit Ausleger über die Fahrbahn; leuchtet rot oder grün */
+function trafficLight(x: number, y: number, h: number, dir: number, green: boolean): { pole: string; box: string; red: string; green: string } {
+  const top = y - h
+  const ax = x + dir * h * 0.42
+  const pole = `M${f(x)} ${f(y)} V${f(top)} L${f(ax)} ${f(top)} M${f(x)} ${f(top + h * 0.12)} L${f(x + dir * h * 0.14)} ${f(top)}`
+  const bw = h * 0.09
+  const box = rect(ax - bw / 2, top, bw, h * 0.26) + rect(x - bw / 2 - dir * bw * 0.6, y - h * 0.62, bw, h * 0.18)
+  const rr = bw * 0.3
+  const lamps = [top + h * 0.05, top + h * 0.13, top + h * 0.21]
+  return {
+    pole,
+    box,
+    red: green ? '' : circle(ax, lamps[0], rr) + circle(x - dir * bw * 0.6, y - h * 0.58, rr),
+    green: green ? circle(ax, lamps[2], rr) + circle(x - dir * bw * 0.6, y - h * 0.49, rr) : '',
+  }
+}
+
+/** Zebrastreifen auf dem Boden, schräg gesehen */
+function zebra(x: number, y: number, w: number, h: number): string {
+  let d = ''
+  for (let i = 0; i < 6; i++) d += `M${f(x + i * w / 6)} ${f(y)} l${f(w / 12)} 0 l${f(h * 0.5)} ${f(-h)} l${f(-w / 12)} 0 Z`
+  return d
+}
+
+/** Radfahrerin: Fahrrad, Figur auf dem Sattel, Hände am Lenker, Füße auf den Pedalen */
+function cyclist(c: Ctx, x: number, s: number, dir: number, y = c.H * 0.975) {
+  const d = dir
+  const b = s * 0.42
+  const wr = b / 2
+  const R = { x, y: y - wr }
+  const F = { x: x + d * b * 1.35, y: y - wr }
+  const C = { x: x + d * b * 0.62, y: y - wr }
+  const S = { x: x + d * b * 0.38, y: y - b * 1.2 }
+  const T = { x: x + d * b * 1.15, y: y - b * 1.1 }
+  const B = { x: x + d * b * 1.08, y: y - b * 1.38 }
+  const wheel = (p: Pt) => `M${f(p.x - wr)} ${f(p.y)} a${f(wr)} ${f(wr)} 0 1 0 ${f(b)} 0 a${f(wr)} ${f(wr)} 0 1 0 ${f(-b)} 0`
+  let bike = wheel(R) + wheel(F)
+  bike += ` M${f(R.x)} ${f(R.y)} L${f(C.x)} ${f(C.y)} L${f(S.x)} ${f(S.y)} L${f(R.x)} ${f(R.y)} M${f(S.x)} ${f(S.y)} L${f(T.x)} ${f(T.y)} L${f(C.x)} ${f(C.y)} M${f(T.x)} ${f(T.y)} L${f(F.x)} ${f(F.y)} M${f(T.x)} ${f(T.y)} L${f(B.x)} ${f(B.y)} h${f(-d * b * 0.18)}`
+  bike += ` M${f(S.x - b * 0.14)} ${f(S.y)} h${f(b * 0.28)}`
+  const sh = { x: S.x + d * s * 0.16, y: S.y - s * 0.36 }
+  const p1 = { x: C.x + d * b * 0.2, y: C.y - b * 0.12 }
+  const p2 = { x: C.x - d * b * 0.18, y: C.y + b * 0.14 }
+  let body = `M${f(S.x)} ${f(S.y)} L${f(sh.x)} ${f(sh.y)} L${f(B.x - d * b * 0.1)} ${f(B.y)}`
+  body += ` M${f(S.x)} ${f(S.y)} L${f(S.x + d * b * 0.62)} ${f(S.y - b * 0.05)} L${f(p1.x)} ${f(p1.y)}`
+  body += ` M${f(S.x)} ${f(S.y)} L${f(S.x + d * b * 0.4)} ${f(S.y + b * 0.3)} L${f(p2.x)} ${f(p2.y)}`
+  add(c.out, 'ink', bike + body)
+  add(c.out, 'inkfill', circle(sh.x + d * s * 0.04, sh.y - s * 0.12, s * 0.11))
+}
+
+/** Kleines Auto von der Seite */
+function car(x: number, y: number, s: number, dir = 1): { body: string; win: string; wheels: string } {
+  const w = s * 2.2
+  const body = `M${f(x)} ${f(y - s * 0.18)} V${f(y - s * 0.5)} L${f(x + w * 0.2)} ${f(y - s * 0.56)} L${f(x + w * 0.32)} ${f(y - s * 0.86)} H${f(x + w * 0.72)} L${f(x + w * 0.86)} ${f(y - s * 0.56)} L${f(x + w)} ${f(y - s * 0.5)} V${f(y - s * 0.18)} Z`
+  const win = `M${f(x + w * 0.35)} ${f(y - s * 0.6)} L${f(x + w * 0.42)} ${f(y - s * 0.8)} H${f(x + w * 0.52)} V${f(y - s * 0.6)} Z M${f(x + w * 0.56)} ${f(y - s * 0.6)} V${f(y - s * 0.8)} H${f(x + w * 0.69)} L${f(x + w * 0.79)} ${f(y - s * 0.6)} Z`
+  const wheels = circle(x + w * 0.22, y - s * 0.16, s * 0.16) + circle(x + w * 0.78, y - s * 0.16, s * 0.16)
+  void dir
+  return { body, win, wheels }
+}
+
+/** Haufenwolke an einem heißen Tag: flacher Boden, darüber eine Kette runder Ballen, in der Mitte höher (eine Umrisslinie) */
+function cumulus(x: number, y: number, w: number, h: number, r: () => number): string {
+  const n = 5 + Math.floor(r() * 3)
+  const pts: Pt[] = []
+  for (let i = 0; i <= n; i++) {
+    const t = i / n
+    const dome = Math.sin(Math.PI * (0.08 + t * 0.84))
+    pts.push({ x: x + w * t, y: y - h * (0.15 + dome * 0.6) * (i === 0 || i === n ? 0.5 : 0.9 + r() * 0.2) })
+  }
+  let d = `M${f(x)} ${f(y)} L${f(pts[0].x)} ${f(pts[0].y)}`
+  for (let i = 1; i <= n; i++) {
+    const p = pts[i - 1]
+    const q = pts[i]
+    const rr = Math.hypot(q.x - p.x, q.y - p.y) * (0.52 + r() * 0.12)
+    d += ` A${f(rr)} ${f(rr)} 0 0 1 ${f(q.x)} ${f(q.y)}`
+  }
+  return d + ` L${f(x + w)} ${f(y)} Z`
+}
+
+/**
+ * Chinesischer Sonnenschirmbaum (梧桐, Firmiana): gerader Stamm, dichte runde Krone; am Rand stehen die großen
+ * dreilappigen Blätter heraus
+ */
+function parasolTree(x: number, y: number, h: number, r: () => number): { trunk: string; crown: string } {
+  const trunk = `M${f(x)} ${f(y)} L${f(x + h * 0.015)} ${f(y - h * 0.62)} M${f(x + h * 0.01)} ${f(y - h * 0.48)} L${f(x - h * 0.14)} ${f(y - h * 0.64)} M${f(x + h * 0.012)} ${f(y - h * 0.52)} L${f(x + h * 0.16)} ${f(y - h * 0.66)}`
+  const cy = y - h * 0.74
+  const rx = h * 0.3
+  const ry = h * 0.2
+  let crown = `M${f(x - rx)} ${f(cy + ry * 0.35)} C${f(x - rx * 1.1)} ${f(cy - ry * 1.2)} ${f(x + rx * 1.1)} ${f(cy - ry * 1.2)} ${f(x + rx)} ${f(cy + ry * 0.35)} Q${f(x)} ${f(cy + ry * 0.75)} ${f(x - rx)} ${f(cy + ry * 0.35)} Z`
+  const leaf = (lx: number, ly: number, s: number, tilt: number) => {
+    const p = (dx: number, dy: number) => `${f(lx + dx * Math.cos(tilt) - dy * Math.sin(tilt))} ${f(ly + dx * Math.sin(tilt) + dy * Math.cos(tilt))}`
+    return `M${p(0, s * 0.7)} C${p(-s * 1.1, s * 0.3)} ${p(-s * 1.1, -s * 0.5)} ${p(-s * 0.45, -s * 0.35)} L${p(0, -s)} L${p(s * 0.45, -s * 0.35)} C${p(s * 1.1, -s * 0.5)} ${p(s * 1.1, s * 0.3)} ${p(0, s * 0.7)} Z`
+  }
+  const n = 13
+  for (let k = 0; k < n; k++) {
+    const t = k / (n - 1)
+    const a = Math.PI * (-0.06 + t * 1.12)
+    crown += leaf(x - Math.cos(a) * rx * 0.9, cy - Math.sin(a) * ry * 0.9, h * (0.05 + r() * 0.015), (t - 0.5) * 2.4)
+  }
+  return { trunk, crown }
+}
+
+/** Markthalle (菜市场) mit Sägezahndach, offener Front, Schild und Kisten mit Obst und Gemüse */
+function marketHall(x: number, y: number, w: number, h: number): { body: string; roof: string; open: string; sign: string; crates: string; fruit: string } {
+  const n = Math.max(3, Math.round(w / (h * 0.7)))
+  const tw = w / n
+  let roofD = `M${f(x)} ${f(y - h)}`
+  for (let i = 0; i < n; i++) roofD += ` L${f(x + i * tw)} ${f(y - h - h * 0.3)} L${f(x + (i + 1) * tw)} ${f(y - h)}`
+  roofD += ' Z'
+  const body = rect(x, y - h, w, h)
+  const open = rect(x + w * 0.06, y - h * 0.62, w * 0.88, h * 0.62)
+  const sign = rect(x + w * 0.3, y - h * 0.9, w * 0.4, h * 0.18)
+  let crates = ''
+  let fruit = ''
+  for (let i = 0; i < 4; i++) {
+    const cx = x + w * (0.12 + i * 0.2)
+    crates += rect(cx, y - h * 0.2, w * 0.14, h * 0.2)
+    for (let k = 0; k < 3; k++) fruit += circle(cx + w * (0.03 + k * 0.04), y - h * 0.23, h * 0.05)
+  }
+  return { body, roof: roofD, open, sign, crates, fruit }
+}
+
+/** Lastendreirad mit Wassermelonen, eine halbe obenauf; der Händler sitzt daneben und fächelt */
+function melonCart(c: Ctx, x: number, s: number) {
+  const { out } = c
+  const y = c.H * 0.975
+  const w = s * 1.4
+  add(out, 'ink', `M${f(x)} ${f(y - s * 0.32)} H${f(x + w)} M${f(x + w)} ${f(y - s * 0.32)} L${f(x + w + s * 0.35)} ${f(y - s * 0.16)} M${f(x + w + s * 0.35)} ${f(y - s * 0.16)} L${f(x + w + s * 0.3)} ${f(y - s * 0.62)} h${f(s * 0.16)}`)
+  add(out, 'ink', circle(x + s * 0.2, y - s * 0.12, s * 0.12) + circle(x + w - s * 0.2, y - s * 0.12, s * 0.12) + circle(x + w + s * 0.35, y - s * 0.12, s * 0.12))
+  add(out, 'roof', rect(x, y - s * 0.42, w, s * 0.1))
+  let melons = ''
+  let stripes = ''
+  const rr = s * 0.15
+  for (let row = 0; row < 2; row++)
+    for (let k = 0; k < 4 - row; k++) {
+      const mx = x + rr * 1.1 + row * rr + k * rr * 2.05
+      const my = y - s * 0.42 - rr - row * rr * 1.7
+      melons += circle(mx, my, rr)
+      stripes += `M${f(mx - rr * 0.4)} ${f(my - rr * 0.8)} q${f(rr * 0.2)} ${f(rr * 0.8)} 0 ${f(rr * 1.6)} M${f(mx + rr * 0.3)} ${f(my - rr * 0.85)} q${f(rr * 0.2)} ${f(rr * 0.85)} 0 ${f(rr * 1.7)}`
+    }
+  add(out, 'leaf', melons)
+  add(out, 'ink', stripes)
+  // halbe Melone: rotes Fruchtfleisch mit Kernen
+  const hx = x + w * 0.5
+  const hy = y - s * 0.42 - rr * 3.2
+  add(out, 'leaf', `M${f(hx - rr)} ${f(hy)} a${f(rr)} ${f(rr)} 0 0 0 ${f(rr * 2)} 0 Z`)
+  add(out, 'accent', `M${f(hx - rr * 0.85)} ${f(hy)} a${f(rr * 0.85)} ${f(rr * 0.85)} 0 0 0 ${f(rr * 1.7)} 0 Z`)
+  person(c, x - s * 0.28, s * 0.75, 1, 'sitz', y)
+  add(out, 'inkfill', rect(x - s * 0.5, y - s * 0.28, s * 0.22, s * 0.28))
+}
+
+/** Palmblattfächer (蒲扇) in der Hand */
+function fan(hx: number, hy: number, s: number): string {
+  return `M${f(hx)} ${f(hy)} l${f(s * 0.1)} ${f(-s * 0.2)} a${f(s * 0.16)} ${f(s * 0.16)} 0 1 1 ${f(s * 0.14)} ${f(s * 0.08)} Z`
+}
+
+/** Xiangqi unter dem Baum: Klapptisch, zwei Spieler auf Hockern, einer schaut mit Fächer zu */
+function chessGroup(c: Ctx, x: number, s: number) {
+  const { out } = c
+  const y = c.H * 0.975
+  add(out, 'ink', `M${f(x - s * 0.3)} ${f(y - s * 0.42)} H${f(x + s * 0.3)} M${f(x - s * 0.22)} ${f(y - s * 0.42)} L${f(x + s * 0.18)} ${f(y)} M${f(x + s * 0.22)} ${f(y - s * 0.42)} L${f(x - s * 0.18)} ${f(y)}`)
+  add(out, 'wall', rect(x - s * 0.26, y - s * 0.47, s * 0.52, s * 0.05))
+  add(out, 'accent', circle(x - s * 0.1, y - s * 0.5, s * 0.03) + circle(x + s * 0.06, y - s * 0.5, s * 0.03))
+  person(c, x - s * 0.5, s, 1, 'sitz', y)
+  person(c, x + s * 0.5, s, -1, 'sitz', y)
+  const hand = person(c, x + s * 0.95, s * 1.05, -1, 'schau', y)
+  add(out, 'roof', fan(hand.x, hand.y, s))
+}
+
+/** Eiswagen: Kühltruhe mit Decke auf einem kleinen Wagen, Schild mit Eis am Stiel */
+function iceCart(x: number, y: number, s: number): { box: string; quilt: string; wheels: string; sign: string; pop: string } {
+  const box = rect(x, y - s * 0.6, s * 0.9, s * 0.45)
+  const quilt = `M${f(x - s * 0.04)} ${f(y - s * 0.6)} h${f(s * 0.98)} v${f(s * 0.14)} q${f(-s * 0.24)} ${f(s * 0.06)} ${f(-s * 0.49)} 0 t${f(-s * 0.49)} 0 Z`
+  const wheels = circle(x + s * 0.15, y - s * 0.08, s * 0.08) + circle(x + s * 0.75, y - s * 0.08, s * 0.08)
+  const sign = `M${f(x + s * 0.8)} ${f(y - s * 0.6)} V${f(y - s * 1.05)}` 
+  const pop = `M${f(x + s * 0.72)} ${f(y - s * 1.05)} h${f(s * 0.16)} v${f(-s * 0.24)} a${f(s * 0.08)} ${f(s * 0.08)} 0 0 0 ${f(-s * 0.16)} 0 Z`
+  return { box, quilt, wheels, sign, pop }
+}
+
+/** Wasserspiel auf dem Platz (旱喷泉): Fontänen aus dem Boden, Bögen und Tropfen */
+function fountainJets(x: number, y: number, w: number, h: number): { jets: string; drops: string } {
+  let jets = ''
+  let drops = ''
+  for (let i = 0; i < 5; i++) {
+    const jx = x + (i * w) / 4
+    const jh = h * (i % 2 ? 0.7 : 1)
+    jets += `M${f(jx)} ${f(y)} q${f(w * 0.04)} ${f(-jh)} ${f(w * 0.1)} ${f(-jh * 0.55)} M${f(jx)} ${f(y)} q${f(-w * 0.04)} ${f(-jh)} ${f(-w * 0.1)} ${f(-jh * 0.55)}`
+    drops += circle(jx + w * 0.11, y - jh * 0.45, 1.2) + circle(jx - w * 0.11, y - jh * 0.4, 1.2)
+  }
+  return { jets, drops }
+}
+
+/** Hauptgebäude einer Pekinger Uni im Stil der 1950er: Mittelturm mit Spitze und Stern, gestufte Flügel, Fensterraster */
+function mainBuilding(cx: number, y: number, w: number, h: number, H: number): { body: string; win: string; caps: string; spire: string; star: string } {
+  let body = ''
+  let win = ''
+  let caps = ''
+  const parts: [number, number, number][] = [
+    [0.5, 0.18, 1],
+    [0.36, 0.14, 0.72],
+    [0.64, 0.14, 0.72],
+    [0.18, 0.22, 0.55],
+    [0.82, 0.22, 0.55],
+    [0.04, 0.08, 0.42],
+    [0.96, 0.08, 0.42],
+  ]
+  for (const [px, pw, ph] of parts) {
+    const bw = w * pw
+    const bx = cx - w / 2 + w * px - bw / 2
+    const bh = h * ph
+    body += rect(bx, y - bh, bw, bh)
+    caps += rect(bx - H * 0.004, y - bh - H * 0.008, bw + H * 0.008, H * 0.008)
+    const cw = H * 0.03
+    const cols = Math.max(1, Math.floor(bw / cw))
+    const pad = (bw - cols * cw) / 2
+    for (let fy = y - bh + H * 0.02; fy < y - H * 0.03; fy += H * 0.03)
+      for (let k = 0; k < cols; k++) win += rect(bx + pad + k * cw + cw * 0.3, fy, cw * 0.4, H * 0.016)
+  }
+  // Turm: zwei Absätze, dann die Spitze
+  const tw = w * 0.1
+  body += rect(cx - tw / 2, y - h - h * 0.14, tw, h * 0.14) + rect(cx - tw * 0.3, y - h - h * 0.24, tw * 0.6, h * 0.1)
+  const top = y - h - h * 0.24
+  const spire = `M${f(cx - tw * 0.18)} ${f(top)} L${f(cx)} ${f(top - h * 0.28)} L${f(cx + tw * 0.18)} ${f(top)} Z`
+  const sr = H * 0.012
+  const sy = top - h * 0.28 - sr
+  let star = `M${f(cx)} ${f(sy - sr)}`
+  for (let i = 1; i < 10; i++) {
+    const a = -Math.PI / 2 + (i * Math.PI) / 5
+    const rr = i % 2 ? sr * 0.45 : sr
+    star += ` L${f(cx + Math.cos(a) * rr)} ${f(sy + Math.sin(a) * rr)}`
+  }
+  return { body, win, caps, spire, star: star + ' Z' }
+}
+
+/** Himalaya-Zeder (雪松), wie sie auf vielen Campussen steht: breiter Kegel aus flachen Etagen mit hängenden Spitzen */
+function cedar(x: number, y: number, h: number, r: () => number): { trunk: string; tiers: string } {
+  const trunk = `M${f(x)} ${f(y)} V${f(y - h * 0.9)}`
+  let tiers = ''
+  const n = 5
+  for (let i = 0; i < n; i++) {
+    const t = i / n
+    const ty = y - h * (0.18 + t * 0.72)
+    const tw = h * 0.36 * (1 - t * 0.75) * (0.85 + r() * 0.3)
+    const th = h * 0.07
+    // flache Etage, die Enden hängen etwas nach unten
+    tiers += `M${f(x - tw)} ${f(ty + th * 0.6)} Q${f(x - tw * 0.7)} ${f(ty - th)} ${f(x)} ${f(ty - th * 1.4)} Q${f(x + tw * 0.7)} ${f(ty - th)} ${f(x + tw)} ${f(ty + th * 0.6)} Q${f(x + tw * 0.5)} ${f(ty + th * 0.1)} ${f(x)} ${f(ty + th * 0.3)} Q${f(x - tw * 0.5)} ${f(ty + th * 0.1)} ${f(x - tw)} ${f(ty + th * 0.6)} Z`
+  }
+  tiers += `M${f(x - h * 0.03)} ${f(y - h * 0.86)} Q${f(x)} ${f(y - h * 0.9)} ${f(x + h * 0.01)} ${f(y - h)} Q${f(x + h * 0.02)} ${f(y - h * 0.9)} ${f(x + h * 0.04)} ${f(y - h * 0.86)} Z`
+  return { trunk, tiers }
+}
+
+/** Zelt zur Begrüßung der Neuen (迎新): Dach auf vier Stangen, Tisch mit Papieren, ein Band zwischen den vorderen Stangen */
+function welcomeTent(x: number, y: number, w: number, h: number): { poles: string; canopy: string; valance: string; table: string; papers: string; banner: string } {
+  const top = y - h
+  const poles = `M${f(x)} ${f(y)} V${f(top)} M${f(x + w)} ${f(y)} V${f(top)} M${f(x + w * 0.12)} ${f(y)} V${f(top)} M${f(x + w * 0.88)} ${f(y)} V${f(top)}`
+  const canopy = `M${f(x - w * 0.04)} ${f(top)} L${f(x + w * 0.5)} ${f(top - h * 0.28)} L${f(x + w * 1.04)} ${f(top)} Z`
+  let valance = ''
+  for (let i = 0; i < 6; i++) valance += `M${f(x - w * 0.04 + (i * w * 1.08) / 6)} ${f(top)} h${f((w * 1.08) / 6)} l${f(-w * 0.09)} ${f(h * 0.08)} Z`
+  const table = rect(x + w * 0.15, y - h * 0.42, w * 0.7, h * 0.06) + `M${f(x + w * 0.2)} ${f(y - h * 0.36)} V${f(y)} M${f(x + w * 0.8)} ${f(y - h * 0.36)} V${f(y)}`
+  const papers = rect(x + w * 0.25, y - h * 0.45, w * 0.12, h * 0.03) + rect(x + w * 0.55, y - h * 0.46, w * 0.1, h * 0.04)
+  const banner = rect(x, top + h * 0.1, w, h * 0.12)
+  return { poles, canopy, valance, table, papers, banner }
+}
+
+/** Stein mit Inschrift (校训石): aufrechter, unregelmäßiger Block, darauf zwei Spalten roter Schrift (nur angedeutet) */
+function inscriptionStone(x: number, y: number, w: number, h: number, r: () => number): { rock: string; base: string; script: string } {
+  const rock = `M${f(x + w * 0.04)} ${f(y)} L${f(x - w * 0.02)} ${f(y - h * 0.55)} Q${f(x + w * 0.02)} ${f(y - h * 0.95)} ${f(x + w * 0.35)} ${f(y - h)} L${f(x + w * 0.7)} ${f(y - h * 0.92)} Q${f(x + w * 1.02)} ${f(y - h * 0.8)} ${f(x + w * 0.98)} ${f(y - h * 0.4)} L${f(x + w)} ${f(y)} Z`
+  const base = rect(x - w * 0.1, y - h * 0.05, w * 1.2, h * 0.05)
+  let script = ''
+  for (const col of [0.36, 0.62])
+    for (let k = 0; k < 3; k++) {
+      // ein „Zeichen“: zwei, drei kurze Striche in einem kleinen Quadrat
+      const cx = x + w * col
+      const cy = y - h * (0.78 - k * 0.2)
+      const s = h * 0.075
+      script += rect(cx - s, cy - s * 0.7, s * 2 * (0.6 + r() * 0.4), s * 0.28)
+      script += rect(cx - s * 0.15, cy - s, s * 0.28, s * (1.6 + r() * 0.4))
+      if (r() < 0.6) script += rect(cx - s * 0.9, cy + s * 0.35, s * 1.8, s * 0.26)
+    }
+  return { rock, base, script }
+}
+
+/** Tribüne mit Dach: ansteigende Sitzreihen voller Zuschauer, das Dach auf schlanken Stützen */
+function grandstand(x: number, y: number, w: number, h: number, r: () => number): { body: string; posts: string; roofD: string; crowd: [string, string, string] } {
+  const body = `M${f(x)} ${f(y)} V${f(y - h * 0.25)} L${f(x + w * 0.04)} ${f(y - h * 0.62)} H${f(x + w * 0.96)} L${f(x + w)} ${f(y - h * 0.25)} V${f(y)} Z`
+  const posts = `M${f(x + w * 0.05)} ${f(y - h * 0.62)} V${f(y - h)} M${f(x + w * 0.35)} ${f(y - h * 0.62)} V${f(y - h)} M${f(x + w * 0.65)} ${f(y - h * 0.62)} V${f(y - h)} M${f(x + w * 0.95)} ${f(y - h * 0.62)} V${f(y - h)}`
+  const roofD = `M${f(x - w * 0.02)} ${f(y - h)} L${f(x + w * 1.02)} ${f(y - h)} L${f(x + w * 1.02)} ${f(y - h * 1.06)} L${f(x - w * 0.02)} ${f(y - h * 1.12)} Z`
+  const crowd: [string, string, string] = ['', '', '']
+  for (let row = 0; row < 4; row++) {
+    const ry = y - h * (0.3 + row * 0.09)
+    for (let cx = x + w * 0.03 + row * 2; cx < x + w * 0.97; cx += h * 0.06) {
+      const k = r()
+      crowd[k < 0.18 ? 0 : k < 0.32 ? 1 : 2] += circle(cx, ry, h * 0.022)
+    }
+  }
+  return { body, posts, roofD, crowd }
+}
+
+/** Flutlichtmast: Rohr mit Strahlerfeld oben */
+function floodlight(x: number, y: number, h: number): { pole: string; panel: string; lamps: string } {
+  const pole = `M${f(x)} ${f(y)} V${f(y - h)}`
+  const pw = h * 0.22
+  const panel = rect(x - pw / 2, y - h - h * 0.12, pw, h * 0.12)
+  let lamps = ''
+  for (let i = 0; i < 3; i++) for (let k = 0; k < 2; k++) lamps += circle(x - pw * 0.33 + i * pw * 0.33, y - h - h * 0.09 + k * h * 0.06, h * 0.018)
+  return { pole, panel, lamps }
+}
+
+/** Fahnenmast mit Fahne, die Fahne hängt fest am Mast */
+function flagpole(x: number, y: number, h: number, dir = 1): { pole: string; flag: string } {
+  const top = y - h
+  const fw = h * 0.3
+  return {
+    pole: `M${f(x)} ${f(y)} V${f(top - h * 0.02)}`,
+    flag: `M${f(x)} ${f(top)} q${f(dir * fw * 0.5)} ${f(-h * 0.04)} ${f(dir * fw)} 0 v${f(h * 0.18)} q${f(-dir * fw * 0.5)} ${f(-h * 0.04)} ${f(-dir * fw)} 0 Z`,
+  }
+}
+
+/** Wimpelkette zwischen zwei Masten */
+function pennants(x0: number, y0: number, x1: number, y1: number, n: number): { line: string; flags: [string, string] } {
+  const mx = (x0 + x1) / 2
+  const my = Math.max(y0, y1) + (x1 - x0) * 0.08
+  const line = `M${f(x0)} ${f(y0)} Q${f(mx)} ${f(my)} ${f(x1)} ${f(y1)}`
+  const flags: [string, string] = ['', '']
+  for (let i = 1; i < n; i++) {
+    const t = i / n
+    const px = (1 - t) * (1 - t) * x0 + 2 * t * (1 - t) * mx + t * t * x1
+    const py = (1 - t) * (1 - t) * y0 + 2 * t * (1 - t) * my + t * t * y1
+    const s = (x1 - x0) / n
+    flags[i % 2] += `M${f(px - s * 0.3)} ${f(py)} L${f(px + s * 0.3)} ${f(py)} L${f(px)} ${f(py + s * 0.6)} Z`
+  }
+  return { line, flags }
+}
+
+/** Sporthalle mit gewölbtem Dach und Glasband */
+function sportsHall(cx: number, y: number, w: number, h: number): { body: string; roofD: string; glass: string } {
+  const x = cx - w / 2
+  const body = rect(x, y - h * 0.6, w, h * 0.6)
+  const roofD = `M${f(x - w * 0.03)} ${f(y - h * 0.6)} Q${f(cx)} ${f(y - h * 1.35)} ${f(x + w * 1.03)} ${f(y - h * 0.6)} Z`
+  let glass = ''
+  for (let i = 0; i < 8; i++) glass += rect(x + w * (0.06 + i * 0.115), y - h * 0.5, w * 0.08, h * 0.22)
+  return { body, roofD, glass }
+}
+
+/** Siegertreppchen mit drei Stufen */
+function podium(x: number, y: number, s: number): { steps: string; tops: [number, number, number][] } {
+  const w = s * 0.5
+  const hs = [s * 0.28, s * 0.4, s * 0.2]
+  let steps = ''
+  const tops: [number, number, number][] = []
+  ;[0, 1, 2].forEach((i) => {
+    const sx = x + i * w
+    steps += rect(sx, y - hs[i], w, hs[i])
+    tops.push([sx + w / 2, y - hs[i], i])
+  })
+  return { steps, tops }
+}
+
+/** Badmintonnetz zwischen zwei Pfosten */
+function badmintonNet(x: number, y: number, w: number, h: number): { posts: string; net: string } {
+  const posts = `M${f(x)} ${f(y)} V${f(y - h)} M${f(x + w)} ${f(y)} V${f(y - h)}`
+  let net = rect(x, y - h, w, h * 0.3)
+  for (let i = 1; i < 6; i++) net += `M${f(x + (i * w) / 6)} ${f(y - h)} v${f(h * 0.3)}`
+  return { posts, net }
+}
+
+/** Ginkgo im Herbst: aufrechte, eiförmige Krone aus vielen kleinen goldenen Blattfächern */
+function ginkgo(x: number, y: number, h: number, r: () => number): { trunk: string; crown: string } {
+  let trunk = `M${f(x)} ${f(y)} L${f(x + h * 0.01)} ${f(y - h * 0.8)}`
+  for (let i = 0; i < 4; i++) {
+    const by = y - h * (0.38 + i * 0.1)
+    const side = i % 2 ? 1 : -1
+    trunk += ` M${f(x)} ${f(by)} l${f(side * h * 0.12)} ${f(-h * 0.1)}`
+  }
+  let crown = ''
+  const cy = y - h * 0.62
+  for (let k = 0; k < 60; k++) {
+    const a = r() * Math.PI * 2
+    const d = Math.sqrt(r())
+    const fx = x + Math.cos(a) * d * h * 0.16
+    const fy = cy + Math.sin(a) * d * h * 0.3
+    const fs = h * (0.035 + r() * 0.02)
+    crown += `M${f(fx)} ${f(fy + fs * 0.4)} L${f(fx - fs)} ${f(fy - fs * 0.4)} Q${f(fx)} ${f(fy - fs * 1.2)} ${f(fx + fs)} ${f(fy - fs * 0.4)} Z`
+  }
+  return { trunk, crown }
+}
+
+/** Kuh von der Seite: kastiger Körper, gesenkter Kopf mit Hörnern, Schwanz */
+function cow(x: number, y: number, s: number, dir = 1): { body: string; legs: string; spots: string } {
+  const d = dir
+  const L = (dx: number) => x + d * dx * s
+  const body =
+    `M${f(L(-0.55))} ${f(y - s * 0.45)} Q${f(L(-0.6))} ${f(y - s * 0.8)} ${f(L(-0.4))} ${f(y - s * 0.8)} H${f(L(0.38))} Q${f(L(0.48))} ${f(y - s * 0.8)} ${f(L(0.5))} ${f(y - s * 0.7)} V${f(y - s * 0.45)} Q${f(L(0))} ${f(y - s * 0.38)} ${f(L(-0.55))} ${f(y - s * 0.45)} Z` +
+    `M${f(L(0.46))} ${f(y - s * 0.74)} L${f(L(0.7))} ${f(y - s * 0.62)} L${f(L(0.78))} ${f(y - s * 0.42)} L${f(L(0.66))} ${f(y - s * 0.38)} L${f(L(0.5))} ${f(y - s * 0.52)} Z`
+  const legs =
+    `M${f(L(-0.45))} ${f(y - s * 0.44)} V${f(y)} M${f(L(-0.32))} ${f(y - s * 0.42)} V${f(y)} M${f(L(0.28))} ${f(y - s * 0.42)} V${f(y)} M${f(L(0.4))} ${f(y - s * 0.44)} V${f(y)}` +
+    ` M${f(L(-0.56))} ${f(y - s * 0.74)} q${f(-d * s * 0.1)} ${f(s * 0.1)} ${f(-d * s * 0.06)} ${f(s * 0.4)}` +
+    ` M${f(L(0.66))} ${f(y - s * 0.62)} q${f(d * s * 0.06)} ${f(-s * 0.1)} ${f(d * s * 0.14)} ${f(-s * 0.08)} M${f(L(0.62))} ${f(y - s * 0.62)} q${f(-d * s * 0.02)} ${f(-s * 0.1)} ${f(d * s * 0.04)} ${f(-s * 0.14)}`
+  const spots = `M${f(L(-0.3))} ${f(y - s * 0.8)} q${f(d * s * 0.1)} ${f(s * 0.2)} ${f(d * s * 0.28)} 0 Z` + circle(L(0.12), y - s * 0.6, s * 0.08)
+  return { body, legs, spots }
+}
+
+/** Schaf: wolliger Körper aus Ballen, dunkler Kopf */
+function sheep(x: number, y: number, s: number, dir = 1): { wool: string; head: string; legs: string } {
+  let wool = ''
+  for (let i = 0; i < 4; i++) wool += circle(x + (i - 1.5) * s * 0.22, y - s * 0.5 - (i % 2) * s * 0.06, s * 0.2)
+  const head = `M${f(x + dir * s * 0.42)} ${f(y - s * 0.62)} l${f(dir * s * 0.2)} ${f(s * 0.12)} l${f(-dir * s * 0.06)} ${f(s * 0.1)} l${f(-dir * s * 0.18)} ${f(-s * 0.06)} Z`
+  const legs = `M${f(x - s * 0.25)} ${f(y - s * 0.32)} V${f(y)} M${f(x + s * 0.25)} ${f(y - s * 0.32)} V${f(y)}`
+  return { wool, head, legs }
+}
+
+/** Pferd, grasend */
+function horse(x: number, y: number, s: number, dir = 1): { body: string; legs: string; mane: string } {
+  const d = dir
+  const bw = s * 1.1
+  const bx = x - (d * bw) / 2
+  const body = `M${f(bx)} ${f(y - s * 0.55)} Q${f(bx)} ${f(y - s * 0.85)} ${f(bx + d * bw * 0.3)} ${f(y - s * 0.85)} H${f(bx + d * bw * 0.8)} L${f(bx + d * bw * 1.15)} ${f(y - s * 0.4)} L${f(bx + d * bw * 1.28)} ${f(y - s * 0.22)} L${f(bx + d * bw * 1.16)} ${f(y - s * 0.18)} L${f(bx + d * bw * 0.98)} ${f(y - s * 0.42)} Q${f(bx + d * bw * 0.9)} ${f(y - s * 0.55)} ${f(bx + d * bw * 0.8)} ${f(y - s * 0.55)} Z`
+  const legs = `M${f(bx + d * bw * 0.1)} ${f(y - s * 0.56)} L${f(bx + d * bw * 0.05)} ${f(y)} M${f(bx + d * bw * 0.25)} ${f(y - s * 0.56)} V${f(y)} M${f(bx + d * bw * 0.7)} ${f(y - s * 0.56)} V${f(y)} M${f(bx + d * bw * 0.82)} ${f(y - s * 0.56)} L${f(bx + d * bw * 0.88)} ${f(y)} M${f(bx)} ${f(y - s * 0.75)} q${f(-d * s * 0.16)} ${f(s * 0.1)} ${f(-d * s * 0.12)} ${f(s * 0.45)}`
+  const mane = `M${f(bx + d * bw * 0.8)} ${f(y - s * 0.86)} L${f(bx + d * bw * 1.1)} ${f(y - s * 0.44)}`
+  return { body, legs, mane }
+}
+
+/** Heuhaufen: Kegel um eine Stange, oben zusammengebunden */
+function haystack(x: number, y: number, s: number): { stack: string; pole: string; straw: string } {
+  const stack = `M${f(x - s * 0.4)} ${f(y)} Q${f(x - s * 0.42)} ${f(y - s * 0.6)} ${f(x)} ${f(y - s * 0.95)} Q${f(x + s * 0.42)} ${f(y - s * 0.6)} ${f(x + s * 0.4)} ${f(y)} Z`
+  const pole = `M${f(x)} ${f(y - s * 0.9)} V${f(y - s * 1.15)}`
+  const straw = `M${f(x - s * 0.3)} ${f(y - s * 0.3)} q${f(s * 0.3)} ${f(-s * 0.08)} ${f(s * 0.6)} 0 M${f(x - s * 0.2)} ${f(y - s * 0.6)} q${f(s * 0.2)} ${f(-s * 0.06)} ${f(s * 0.4)} 0`
+  return { stack, pole, straw }
+}
+
+/** Flache Steinplattenbrücke auf Pfeilern (keine Bögen) */
+function slabBridge(x: number, y: number, w: number, h: number): { deck: string; piers: string } {
+  const deck = rect(x, y - h, w, h * 0.25)
+  let piers = ''
+  const n = Math.max(3, Math.round(w / (h * 2.2)))
+  for (let i = 0; i <= n; i++) piers += rect(x + (i * (w - h * 0.3)) / n, y - h * 0.75, h * 0.3, h * 0.75)
+  return { deck, piers }
+}
+
+/** Wanderer mit Stock und Rucksack */
+function hiker(c: Ctx, x: number, s: number, dir: number, y = c.H * 0.975) {
+  const hand = person(c, x, s, dir, 'geh', y)
+  add(c.out, 'ink', `M${f(hand.x)} ${f(hand.y - s * 0.05)} L${f(hand.x + dir * s * 0.12)} ${f(y)}`)
+  add(c.out, 'roof', rect(x - dir * s * 0.16 - s * 0.06, y - s * 0.86, s * 0.14, s * 0.22))
+}
+
+/** Aula mit großer Glasfront: man sieht die Bühne mit Vorhang, Scheinwerferkegeln und der Sängerin; Band über dem Eingang */
+function auditorium(cx: number, y: number, w: number, h: number): {
+  body: string
+  glass: string
+  stage: string
+  curtain: string
+  beams: string
+  singer: string
+  banner: string
+  bannerPosts: string
+  win: string
+} {
+  const x = cx - w / 2
+  const body = rect(x, y - h, w, h) + rect(x - w * 0.03, y - h - h * 0.06, w * 1.06, h * 0.06)
+  const gx = x + w * 0.22
+  const gw = w * 0.56
+  const glass = rect(gx, y - h * 0.82, gw, h * 0.82)
+  const stage = rect(gx + gw * 0.08, y - h * 0.32, gw * 0.84, h * 0.08)
+  const curtain = `M${f(gx + gw * 0.08)} ${f(y - h * 0.78)} H${f(gx + gw * 0.92)} V${f(y - h * 0.7)} Q${f(gx + gw * 0.5)} ${f(y - h * 0.62)} ${f(gx + gw * 0.08)} ${f(y - h * 0.7)} Z M${f(gx + gw * 0.08)} ${f(y - h * 0.78)} h${f(gw * 0.1)} V${f(y - h * 0.32)} h${f(-gw * 0.1)} Z M${f(gx + gw * 0.92)} ${f(y - h * 0.78)} h${f(-gw * 0.1)} V${f(y - h * 0.32)} h${f(gw * 0.1)} Z`
+  const sx = gx + gw * 0.5
+  const beams = `M${f(gx + gw * 0.25)} ${f(y - h * 0.78)} L${f(sx - gw * 0.12)} ${f(y - h * 0.32)} H${f(sx + gw * 0.02)} Z M${f(gx + gw * 0.75)} ${f(y - h * 0.78)} L${f(sx + gw * 0.12)} ${f(y - h * 0.32)} H${f(sx - gw * 0.02)} Z`
+  const sy = y - h * 0.32
+  const ss = h * 0.22
+  const singer = `M${f(sx)} ${f(sy)} L${f(sx - ss * 0.15)} ${f(sy - ss * 0.05)} L${f(sx)} ${f(sy - ss * 0.6)} L${f(sx + ss * 0.15)} ${f(sy - ss * 0.05)} Z M${f(sx)} ${f(sy - ss * 0.72)} m${f(-ss * 0.1)} 0 a${f(ss * 0.1)} ${f(ss * 0.1)} 0 1 0 ${f(ss * 0.2)} 0 a${f(ss * 0.1)} ${f(ss * 0.1)} 0 1 0 ${f(-ss * 0.2)} 0 M${f(sx + ss * 0.25)} ${f(sy)} v${f(-ss * 0.55)} l${f(-ss * 0.12)} ${f(-ss * 0.06)}`
+  const bannerPosts = `M${f(gx + gw * 0.05)} ${f(y - h * 0.82)} V${f(y - h * 0.97)} M${f(gx + gw * 0.95)} ${f(y - h * 0.82)} V${f(y - h * 0.97)}`
+  const banner = rect(gx + gw * 0.02, y - h * 0.97, gw * 0.96, h * 0.1)
+  let win = ''
+  for (const wx of [x + w * 0.05, x + w * 0.82])
+    for (let k = 0; k < 3; k++) win += rect(wx, y - h * (0.8 - k * 0.25), w * 0.13, h * 0.14)
+  return { body, glass, stage, curtain, beams, singer, banner, bannerPosts, win }
+}
+
+/** Elsternnest in einer Astgabel: dichter Knäuel aus Zweigen */
+function nest(x: number, y: number, s: number): { ball: string; twigs: string } {
+  const ball = `M${f(x - s)} ${f(y)} Q${f(x - s)} ${f(y - s * 1.2)} ${f(x)} ${f(y - s * 1.1)} Q${f(x + s)} ${f(y - s * 1.2)} ${f(x + s)} ${f(y)} Q${f(x)} ${f(y + s * 0.5)} ${f(x - s)} ${f(y)} Z`
+  const twigs = `M${f(x - s * 1.3)} ${f(y - s * 0.3)} l${f(s * 0.6)} ${f(s * 0.1)} M${f(x + s * 1.2)} ${f(y - s * 0.8)} l${f(-s * 0.5)} ${f(s * 0.2)} M${f(x - s * 0.4)} ${f(y - s * 1.3)} l${f(s * 0.2)} ${f(s * 0.4)}`
+  return { ball, twigs }
+}
+
+/** Ofen für geröstete Süßkartoffeln (烤红薯): Fass auf einem Dreirad, Rohr mit Rauch, Kartoffeln auf dem Rost */
+function potatoStove(x: number, y: number, s: number): { drum: string; frame: string; pipe: string; smoke: string; potatoes: string } {
+  const drum = rect(x, y - s * 0.78, s * 0.5, s * 0.55)
+  const frame = `M${f(x - s * 0.1)} ${f(y - s * 0.23)} H${f(x + s * 0.8)} M${f(x + s * 0.8)} ${f(y - s * 0.23)} L${f(x + s * 0.95)} ${f(y - s * 0.6)} h${f(s * 0.12)} M${f(x)} ${f(y - s * 0.12)} m${f(-s * 0.1)} 0 a${f(s * 0.1)} ${f(s * 0.1)} 0 1 0 ${f(s * 0.2)} 0 a${f(s * 0.1)} ${f(s * 0.1)} 0 1 0 ${f(-s * 0.2)} 0 M${f(x + s * 0.7)} ${f(y - s * 0.12)} m${f(-s * 0.1)} 0 a${f(s * 0.1)} ${f(s * 0.1)} 0 1 0 ${f(s * 0.2)} 0 a${f(s * 0.1)} ${f(s * 0.1)} 0 1 0 ${f(-s * 0.2)} 0`
+  const pipe = `M${f(x + s * 0.4)} ${f(y - s * 0.78)} V${f(y - s * 1.05)}`
+  const smoke = steam(x + s * 0.4, y - s * 1.08, s * 0.5)
+  let potatoes = ''
+  for (let i = 0; i < 4; i++) potatoes += `M${f(x + s * (0.05 + i * 0.11))} ${f(y - s * 0.82)} a${f(s * 0.06)} ${f(s * 0.035)} 0 1 0 ${f(s * 0.1)} 0 a${f(s * 0.06)} ${f(s * 0.035)} 0 1 0 ${f(-s * 0.1)} 0 Z`
+  return { drum, frame, pipe, smoke, potatoes }
+}
+
+/** Händler mit kandierten Früchten (糖葫芦): ein Strohbündel auf der Stange, darin rote Spieße */
+function tanghulu(c: Ctx, x: number, s: number) {
+  const y = c.H * 0.975
+  const hand = person(c, x, s, 1, 'steh', y)
+  const px = hand.x + s * 0.02
+  const top = y - s * 1.55
+  add(c.out, 'ink', `M${f(px)} ${f(y)} V${f(top + s * 0.1)}`)
+  const bx = px
+  const by = top + s * 0.25
+  add(c.out, 'roof', `M${f(bx - s * 0.1)} ${f(by + s * 0.2)} Q${f(bx - s * 0.14)} ${f(by - s * 0.15)} ${f(bx)} ${f(by - s * 0.22)} Q${f(bx + s * 0.14)} ${f(by - s * 0.15)} ${f(bx + s * 0.1)} ${f(by + s * 0.2)} Z`)
+  let sticks = ''
+  let balls = ''
+  for (let i = 0; i < 7; i++) {
+    const a = -Math.PI * (0.1 + (i / 6) * 0.8)
+    const ex = bx + Math.cos(a) * s * 0.32
+    const ey = by + Math.sin(a) * s * 0.3
+    sticks += `M${f(bx + Math.cos(a) * s * 0.08)} ${f(by + Math.sin(a) * s * 0.08)} L${f(ex)} ${f(ey)}`
+    for (const k of [0.55, 0.78, 1]) balls += circle(bx + Math.cos(a) * s * 0.32 * k, by + Math.sin(a) * s * 0.3 * k, s * 0.035)
+  }
+  add(c.out, 'ink', sticks)
+  add(c.out, 'accent', balls)
+}
+
+/** Figur im langen Wintermantel (Daunenmantel bis zum Knie), mit Mütze */
+function coatPerson(c: Ctx, x: number, s: number, dir: number, pose: Pose = 'geh', y = c.H * 0.975) {
+  const hand = person(c, x, s, dir, pose, y)
+  const hipY = y - s * 0.5
+  add(c.out, 'arch', `M${f(x + dir * s * 0.03 - s * 0.08)} ${f(hipY - s * 0.38)} H${f(x + dir * s * 0.03 + s * 0.08)} L${f(x + s * 0.14)} ${f(y - s * 0.16)} H${f(x - s * 0.14)} Z`)
+  return hand
 }
 
 /* ---------------------------------------------------------------- Rollen ---------------------------------------------------------------- */
@@ -3699,14 +4333,556 @@ function mondfest(c: Ctx) {
   add(out, 'glow', t2.flowers)
 }
 
-/** Platzhalter für Rollen von HSK 3, deren Bild noch entsteht: nur ferne Berge und Nebel */
-function hsk3Offen(c: Ctx) {
-  sky(c, null)
-  mountains(c, 'far2', 'sanft', { base: 0.44, top: 0.22, vary: 0.06, wide: [1.2, 2.0], gap: [-0.3, 0.2], shoulders: 2 })
-  mist(c, 0.45, 0.17)
-  add(c.out, 'mid', hills(c.r, c.W, c.H * 0.75, c.H * 0.02, 220, c.H))
-  add(c.out, 'ground', hills(c.r, c.W, c.H * 0.94, c.H * 0.008, 220, c.H))
+/** HSK 3, Neue Wege: Hauptstraße im Mai, Bank mit Säulen, Wegweiser über der Straße, junge Bäume, Kreuzung mit Ampel, Radfahrer */
+function neueWege(c: Ctx) {
+  const { W, H, r, out } = c
+  sky(c, W * 0.25 + r() * 120, 0.1)
+  mountains(c, 'far2', 'sanft', { base: 0.42, top: 0.25, vary: 0.05, wide: [1.4, 2.2], gap: [-0.3, 0.1], shoulders: 2 })
+  const y0 = H * 0.48
+  const bankX = between(c, W * 0.32)
+  const bankW = H * 0.62
+  const st = { body: '', win: '', shop: '', frame: '', sign: '', cap: '' }
+  let trunks = ''
+  let crowns = ''
+  let stakes = ''
+  for (let x = -20 + r() * 30; x < W + 20; ) {
+    if (x + H * 0.4 > bankX - bankW * 0.6 && x < bankX + bankW * 0.6) {
+      x = bankX + bankW * 0.6
+      continue
+    }
+    const w = H * (0.18 + r() * 0.22)
+    const h = H * (0.12 + r() * 0.18)
+    const b = streetBuilding(x, y0, w, h, H, r)
+    for (const k of Object.keys(st) as (keyof typeof st)[]) st[k] += b[k]
+    x += w
+    // in manchen Lücken eine Reihe frisch gepflanzter Bäume
+    if (r() < 0.45) {
+      for (let k = 0; k < 2; k++) {
+        const t = youngTree(x + H * (0.05 + k * 0.08), y0 + H * 0.01, H * (0.13 + r() * 0.03), r)
+        trunks += t.trunk
+        crowns += t.crown
+        stakes += t.stakes
+      }
+      x += H * 0.2
+    } else x += H * (0.01 + r() * 0.04)
+  }
+  add(out, 'arch-far', st.body)
+  add(out, 'wall', st.win)
+  add(out, 'roof', st.shop + st.cap)
+  add(out, 'twig', st.frame)
+  add(out, 'accent', st.sign)
+  const bank = bankHall(bankX, y0, bankW, H * 0.2)
+  add(out, 'arch', bank.body)
+  add(out, 'wall', bank.cols + bank.steps)
+  add(out, 'glow', bank.sign)
+  add(out, 'farline', trunks + stakes)
+  add(out, 'arch', crowns)
+  // Wegweiser über der Straße vor den Häusern
+  for (const fx of [0.55, 0.86]) {
+    const gx = between(c, W * fx) - H * 0.16
+    const g = signGantry(gx, y0 + H * 0.03, H * 0.32, H * 0.22)
+    add(out, 'ink', g.posts)
+    add(out, 'arch', g.boards)
+    add(out, 'snow', g.arrows)
+  }
+  mist(c, 0.45, 0.16)
+  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 260, H))
+  add(out, 'ground', hills(r, W, H * 0.94, H * 0.004, 260, H))
+  lowSpots(c, 170 + r() * 60, 160, 34).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3, 4], [1, 3, 2])
+    if (k === 0) {
+      // Kreuzung: Zebrastreifen, Ampel auf Rot, eine Verkehrshelferin mit Fähnchen
+      add(out, 'wall', zebra(x - H * 0.16, H * 0.985, H * 0.32, H * 0.025))
+      const t = trafficLight(x + H * 0.17, H * 0.975, H * 0.3, -1, false)
+      add(out, 'ink', t.pole)
+      add(out, 'inkfill', t.box)
+      add(out, 'accent', t.red)
+      const hand = person(c, x - H * 0.05, H * 0.11, 1, 'schau')
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y + H * 0.01)} V${f(hand.y - H * 0.05)}`)
+      add(out, 'accent', `M${f(hand.x)} ${f(hand.y - H * 0.05)} l${f(H * 0.04)} ${f(H * 0.012)} l${f(-H * 0.04)} ${f(H * 0.012)} Z`)
+    } else if (k === 1) cyclist(c, x - H * 0.06, H * 0.16, i % 2 ? -1 : 1)
+    else if (k === 2) {
+      const a = car(x - H * 0.15, H * 0.975, H * 0.13)
+      add(out, 'arch', a.body)
+      add(out, 'wall', a.win)
+      add(out, 'inkfill', a.wheels)
+    } else if (k === 3) {
+      // Lena sucht den Weg auf dem Handy
+      const hand = person(c, x, H * 0.11, -1, 'schau')
+      add(out, 'inkfill', rect(hand.x - H * 0.01, hand.y - H * 0.005, H * 0.016, H * 0.024))
+    } else {
+      const t = trafficLight(x - H * 0.1, H * 0.975, H * 0.28, 1, true)
+      add(out, 'ink', t.pole)
+      add(out, 'inkfill', t.box)
+      add(out, 'leaf', t.green)
+      add(out, 'wall', zebra(x - H * 0.02, H * 0.985, H * 0.28, H * 0.025))
+      person(c, x + H * 0.08, H * 0.11, 1, 'geh')
+    }
+  })
+  for (const [x, h] of [
+    [-2, 0.5],
+    [W - 20, 0.44],
+  ]) {
+    const t = planeTree(x, H * 0.975, H * h, r)
+    add(out, 'ink', t.trunk)
+    add(out, 'inkfill', t.crown)
+    add(out, 'farline', t.spots)
+  }
 }
+
+/** HSK 3, Sommer: Hitze im Juli, Haufenwolken, Sonnenschirmbäume, Markthalle, Melonenwagen, Xiangqi im Schatten, Wasserspiel */
+function sommer(c: Ctx) {
+  const { W, H, r, out } = c
+  sky(c, W * 0.7 + r() * 100, 0.1)
+  let clouds = ''
+  for (let x = 160 + r() * 160; x < W - 160; x += H * (1.5 + r() * 1.2)) clouds += cumulus(x, H * (0.3 + r() * 0.04), H * (0.5 + r() * 0.4), H * (0.17 + r() * 0.08), r)
+  add(out, 'halo', clouds)
+  add(out, 'farline', clouds)
+  mountains(c, 'far2', 'sanft', { base: 0.44, top: 0.32, vary: 0.04, wide: [1.6, 2.4], gap: [-0.3, 0.1], shoulders: 1 })
+  const y0 = H * 0.48
+  const hallX = between(c, W * 0.42)
+  const hallW = H * 0.7
+  // niedrige Häuser mit Klimageräten, davor Sonnenschirmbäume (梧桐)
+  let houses = ''
+  let win = ''
+  let ac = ''
+  for (let x = -10 + r() * 30; x < W; ) {
+    const w = H * (0.22 + r() * 0.2)
+    if (x + w > hallX - hallW * 0.55 && x < hallX + hallW * 0.55) {
+      x = hallX + hallW * 0.55
+      continue
+    }
+    const h = H * (0.08 + r() * 0.06)
+    houses += rect(x, y0 - h, w, h)
+    for (let k = 0; k < Math.floor(w / (H * 0.06)); k++) {
+      win += rect(x + H * 0.02 + k * H * 0.06, y0 - h + H * 0.025, H * 0.03, H * 0.022)
+      if (r() < 0.4) ac += rect(x + H * 0.052 + k * H * 0.06, y0 - h + H * 0.03, H * 0.016, H * 0.012)
+    }
+    x += w + H * (0.08 + r() * 0.2)
+  }
+  add(out, 'arch-far', houses)
+  add(out, 'wall', win)
+  add(out, 'roof', ac)
+  const m = marketHall(hallX - hallW / 2, y0, hallW, H * 0.12)
+  add(out, 'arch', m.body)
+  add(out, 'roof', m.roof)
+  add(out, 'arch-far', m.open)
+  add(out, 'accent', m.sign)
+  add(out, 'roof', m.crates)
+  add(out, 'glow', m.fruit)
+  let trunks = ''
+  let crowns = ''
+  for (let x = 60 + r() * 80; x < W - 40; x += H * (0.45 + r() * 0.5)) {
+    if (Math.abs(x - hallX) < hallW * 0.6) continue
+    const t = parasolTree(x, y0 + H * 0.02, H * (0.28 + r() * 0.08), r)
+    trunks += t.trunk
+    crowns += t.crown
+  }
+  add(out, 'farline', trunks)
+  add(out, 'arch', crowns)
+  mist(c, 0.45, 0.16)
+  add(out, 'mid', hills(r, W, H * 0.76, H * 0.014, 240, H))
+  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  lowSpots(c, 170 + r() * 60, 160, 34).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3, 4], [1, 4, 3])
+    if (k === 0) melonCart(c, x - H * 0.13, H * 0.19)
+    else if (k === 1) chessGroup(c, x - H * 0.03, H * 0.115)
+    else if (k === 2) {
+      const ic = iceCart(x - H * 0.12, H * 0.975, H * 0.17)
+      add(out, 'wall', ic.box)
+      add(out, 'blossom', ic.quilt)
+      add(out, 'inkfill', ic.wheels)
+      add(out, 'ink', ic.sign)
+      add(out, 'glow', ic.pop)
+      const hand = person(c, x + H * 0.09, H * 0.085, -1, 'schau')
+      add(out, 'glow', `M${f(hand.x - H * 0.006)} ${f(hand.y - H * 0.006)} l${f(H * 0.006)} ${f(H * 0.018)} l${f(H * 0.006)} ${f(-H * 0.018)} Z`)
+      add(out, 'blossom', circle(hand.x, hand.y - H * 0.01, H * 0.008))
+    } else if (k === 3) {
+      const fj = fountainJets(x - H * 0.13, H * 0.975, H * 0.26, H * 0.14)
+      add(out, 'ripple', fj.jets)
+      add(out, 'ink', fj.drops)
+      person(c, x - H * 0.06, H * 0.085, 1, 'geh')
+      person(c, x + H * 0.08, H * 0.08, -1, 'geh')
+    } else {
+      // jemand fächelt sich im Gehen Luft zu
+      const hand = person(c, x, H * 0.13, 1, 'schau')
+      add(out, 'roof', fan(hand.x, hand.y, H * 0.12))
+    }
+  })
+  const t = parasolTree(-4, H * 0.975, H * 0.5, r)
+  add(out, 'ink', t.trunk)
+  add(out, 'inkfill', t.crown)
+}
+
+/** HSK 3, Ein Jahr in Peking: Semesterbeginn im September, Hauptgebäude mit Turm, Zedern, Begrüßungszelte, Inschriftstein, Militärtraining */
+function schuljahr(c: Ctx) {
+  const { W, H, r, out } = c
+  sky(c, W * 0.55 + r() * 120, 0.1)
+  mountains(c, 'far2', 'sanft', { base: 0.42, top: 0.24, vary: 0.05, wide: [1.3, 2.1], gap: [-0.3, 0.1], shoulders: 2 })
+  const y0 = H * 0.48
+  // flache Lehrgebäude als ferne Reihe, in der Mitte das Hauptgebäude
+  const mainX = between(c, W * 0.38)
+  const mainW = H * 1.0
+  let far = ''
+  let farWin = ''
+  for (let x = -20 + r() * 40; x < W + 20; ) {
+    const w = H * (0.35 + r() * 0.3)
+    if (x + w > mainX - mainW * 0.55 && x < mainX + mainW * 0.55) {
+      x = mainX + mainW * 0.55 + H * 0.1
+      continue
+    }
+    const h = H * (0.08 + r() * 0.07)
+    far += rect(x, y0 - h, w, h)
+    for (let fy = y0 - h + H * 0.02; fy < y0 - H * 0.02; fy += H * 0.03) farWin += rect(x + w * 0.05, fy, w * 0.9, H * 0.01)
+    x += w + H * (0.2 + r() * 0.4)
+  }
+  add(out, 'arch-far', far)
+  add(out, 'farline', farWin)
+  const mb = mainBuilding(mainX, y0, mainW, H * 0.2, H)
+  add(out, 'arch', mb.body)
+  add(out, 'roof', mb.caps)
+  add(out, 'wall', mb.win)
+  add(out, 'ink', mb.spire)
+  add(out, 'accent', mb.star)
+  // Zedern in Gruppen, nicht vor dem Hauptgebäude
+  let trunks = ''
+  let tiers = ''
+  for (let x = 30 + r() * 60; x < W - 30; x += H * (0.3 + r() * 0.5)) {
+    if (Math.abs(x - mainX) < mainW * 0.55) continue
+    const n = 1 + Math.floor(r() * 3)
+    for (let k = 0; k < n; k++) {
+      const t = cedar(x + k * H * 0.07, y0 + H * 0.02, H * (0.18 + r() * 0.1), r)
+      trunks += t.trunk
+      tiers += t.tiers
+    }
+  }
+  add(out, 'farline', trunks)
+  add(out, 'arch', tiers)
+  mist(c, 0.45, 0.16)
+  add(out, 'mid', hills(r, W, H * 0.76, H * 0.014, 240, H))
+  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  lowSpots(c, 170 + r() * 60, 165, 34).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3, 4], [3, 2, 4])
+    if (k === 0) {
+      const t = welcomeTent(x - H * 0.13, H * 0.975, H * 0.26, H * 0.16)
+      add(out, 'ink', t.poles + t.table)
+      add(out, 'accent', t.canopy + t.banner)
+      add(out, 'wall', t.valance + t.papers)
+      person(c, x - H * 0.04, H * 0.1, 1, 'sitz', H * 0.975)
+      person(c, x + H * 0.2, H * 0.12, -1, 'steh')
+    } else if (k === 1) {
+      const s = inscriptionStone(x - H * 0.1, H * 0.975, H * 0.2, H * 0.14, r)
+      add(out, 'arch', s.rock)
+      add(out, 'roof', s.base)
+      add(out, 'spark-red', s.script)
+    } else if (k === 2) {
+      // Militärtraining der Neuen (军训): zwei Reihen, davor der Ausbilder
+      for (let row = 0; row < 2; row++)
+        for (let j = 0; j < 3; j++) person(c, x - H * 0.1 + j * H * 0.06 + row * H * 0.03, H * 0.09, 1, 'steh', H * 0.975 - row * H * 0.012)
+      person(c, x + H * 0.15, H * 0.11, -1, 'schau')
+    } else if (k === 3) {
+      // Morgens Texte laut lesen
+      const hand = person(c, x - H * 0.04, H * 0.12, 1, 'schau')
+      add(out, 'wall', rect(hand.x - H * 0.005, hand.y - H * 0.01, H * 0.03, H * 0.022))
+      const h2 = person(c, x + H * 0.06, H * 0.11, -1, 'schau')
+      add(out, 'wall', rect(h2.x - H * 0.025, h2.y - H * 0.01, H * 0.03, H * 0.022))
+    } else {
+      const t = cedar(x, H * 0.975, H * 0.24, r)
+      add(out, 'ink', t.trunk)
+      add(out, 'inkfill', t.tiers)
+    }
+  })
+  for (const [x, h] of [
+    [6, 0.5],
+    [W - 18, 0.44],
+  ]) {
+    const t = cedar(x, H * 0.975, H * h, r)
+    add(out, 'ink', t.trunk)
+    add(out, 'inkfill', t.tiers)
+  }
+}
+
+/** HSK 3, Sportfest: Oktober, Tribüne mit Zuschauern, Flutlicht, Fahnen und Wimpel, Sporthalle; unten die Laufbahn */
+function sportfest(c: Ctx) {
+  const { W, H, r, out } = c
+  sky(c, W * 0.8 + r() * 80, 0.1)
+  mountains(c, 'far2', 'sanft', { base: 0.42, top: 0.27, vary: 0.04, wide: [1.5, 2.3], gap: [-0.3, 0.1], shoulders: 1 })
+  const y0 = H * 0.48
+  const hallX = between(c, W * 0.7)
+  const hallW = H * 0.75
+  // Tribünen in Abschnitten, zwischen ihnen Flutlichtmasten und Fahnen
+  let stands = ''
+  let posts = ''
+  let roofs = ''
+  const crowd = ['', '', '']
+  let poles = ''
+  let panels = ''
+  let lamps = ''
+  let fpoles = ''
+  let flagsA = ''
+  let flagsB = ''
+  for (let x = -10 + r() * 40; x < W; ) {
+    const w = H * (0.7 + r() * 0.5)
+    if (x + w > hallX - hallW * 0.6 && x < hallX + hallW * 0.6) {
+      x = hallX + hallW * 0.6
+      continue
+    }
+    const g = grandstand(x, y0, w, H * 0.16, r)
+    stands += g.body
+    posts += g.posts
+    roofs += g.roofD
+    g.crowd.forEach((d, k) => (crowd[k] += d))
+    x += w + H * 0.06
+    const fl = floodlight(x, y0, H * 0.3)
+    poles += fl.pole
+    panels += fl.panel
+    lamps += fl.lamps
+    // drei Fahnen neben dem Mast
+    for (let k = 0; k < 3; k++) {
+      const fp = flagpole(x + H * (0.06 + k * 0.05), y0, H * (0.2 + (k % 2) * 0.03))
+      fpoles += fp.pole
+      if (k % 2) flagsB += fp.flag
+      else flagsA += fp.flag
+    }
+    x += H * 0.25
+  }
+  add(out, 'arch', stands)
+  add(out, 'ink', posts)
+  add(out, 'roof', roofs)
+  add(out, 'accent', crowd[0])
+  add(out, 'glow', crowd[1])
+  add(out, 'inkfill', crowd[2])
+  add(out, 'ink', poles + fpoles)
+  add(out, 'wall', panels)
+  add(out, 'glow', lamps)
+  add(out, 'accent', flagsA)
+  add(out, 'glow', flagsB)
+  const sh = sportsHall(hallX, y0, hallW, H * 0.2)
+  add(out, 'arch', sh.body)
+  add(out, 'roof', sh.roofD)
+  add(out, 'wall', sh.glass)
+  mist(c, 0.45, 0.16)
+  add(out, 'mid', hills(r, W, H * 0.76, H * 0.01, 260, H))
+  // Laufbahn mit Bahnlinien
+  add(out, 'ground', `M-20 ${f(H * 0.9)} H${f(W + 20)} V${f(H + 2)} H-20 Z`)
+  add(out, 'roof', `M-20 ${f(H * 0.915)} H${f(W + 20)} V${f(H * 0.99)} H-20 Z`)
+  add(out, 'snow', rect(-20, H * 0.94, W + 40, 1.2) + rect(-20, H * 0.965, W + 40, 1.2))
+  lowSpots(c, 170 + r() * 60, 160, 34).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3, 4], [0, 4, 3])
+    if (k === 0) {
+      person(c, x - H * 0.06, H * 0.13, 1, 'lauf')
+      person(c, x + H * 0.04, H * 0.125, 1, 'lauf', H * 0.96)
+    } else if (k === 1) {
+      // Ziel: zwei Pfosten mit Band, die Siegerin reißt es
+      add(out, 'ink', `M${f(x - H * 0.1)} ${f(H * 0.975)} V${f(H * 0.88)} M${f(x + H * 0.1)} ${f(H * 0.975)} V${f(H * 0.88)}`)
+      add(out, 'spark-red', `M${f(x - H * 0.1)} ${f(H * 0.9)} Q${f(x - H * 0.04)} ${f(H * 0.905)} ${f(x - H * 0.01)} ${f(H * 0.93)} M${f(x + H * 0.1)} ${f(H * 0.9)} Q${f(x + H * 0.05)} ${f(H * 0.91)} ${f(x + H * 0.03)} ${f(H * 0.935)}`)
+      person(c, x, H * 0.13, 1, 'jubel')
+    } else if (k === 2) {
+      const p = podium(x - H * 0.08, H * 0.975, H * 0.32)
+      add(out, 'wall', p.steps)
+      for (const [px, py, j] of p.tops) {
+        person(c, px, H * 0.1, 1, j === 1 ? 'jubel' : 'steh', py)
+        add(out, 'glow', circle(px + H * 0.005, py - H * 0.06, H * 0.008))
+      }
+    } else if (k === 3) {
+      const n = badmintonNet(x - H * 0.04, H * 0.975, H * 0.08, H * 0.1)
+      add(out, 'ink', n.posts)
+      add(out, 'twig', n.net)
+      const h1 = person(c, x - H * 0.13, H * 0.12, 1, 'jubel')
+      add(out, 'ink', `M${f(h1.x)} ${f(h1.y)} l${f(H * 0.01)} ${f(-H * 0.03)}`)
+      add(out, 'wall', circle(h1.x + H * 0.04, h1.y - H * 0.06, H * 0.006))
+      person(c, x + H * 0.12, H * 0.115, -1, 'schau')
+    } else {
+      // Zuschauer mit Wimpel
+      const hand = person(c, x - H * 0.03, H * 0.11, 1, 'jubel')
+      add(out, 'ink', `M${f(hand.x)} ${f(hand.y)} v${f(-H * 0.04)}`)
+      add(out, 'accent', `M${f(hand.x)} ${f(hand.y - H * 0.04)} l${f(H * 0.035)} ${f(H * 0.01)} l${f(-H * 0.035)} ${f(H * 0.01)} Z`)
+      person(c, x + H * 0.05, H * 0.08, -1, 'jubel')
+    }
+  })
+  // Wimpelketten an den Rändern, zwischen zwei Masten
+  for (const x0 of [-4, W - H * 0.42]) {
+    const p = pennants(x0 + H * 0.02, H * 0.8, x0 + H * 0.4, H * 0.81, 9)
+    add(out, 'ink', `M${f(x0 + H * 0.02)} ${f(H * 0.975)} V${f(H * 0.79)} M${f(x0 + H * 0.4)} ${f(H * 0.975)} V${f(H * 0.8)}`)
+    add(out, 'twig', p.line)
+    add(out, 'accent', p.flags[0])
+    add(out, 'glow', p.flags[1])
+  }
+}
+
+/** HSK 3, Herbst: November auf dem Land, rote und gelbe Blätter an den Bergen, Fluss mit Steinbrücke, Weiden mit Kühen, Schafen, Pferd */
+function herbstberge(c: Ctx) {
+  const { W, H, r, out } = c
+  sky(c, W * 0.35 + r() * 120, 0.08)
+  const far = mountains(c, 'far', 'sanft', { base: 0.47, top: 0.14, vary: 0.08, wide: [0.9, 1.5], gap: [-0.2, 0.15], shoulders: 2, folds: true })
+  // rotes und gelbes Laub an den Hängen: Haine aus kleinen Kronen, dazwischen kahle Stellen
+  let red = ''
+  let gold = ''
+  for (let x = 10 + r() * 30; x < W; x += H * (0.025 + r() * 0.05)) {
+    const crest = crestAt(far, H * 0.47, x, 'sanft')
+    if (crest > H * 0.43) continue
+    const cy = crest + (H * 0.47 - crest) * (0.3 + r() * 0.6)
+    const isRed = r() < 0.65
+    const n = 4 + Math.floor(r() * 6)
+    for (let k = 0; k < n; k++) {
+      const px = x + (r() - 0.5) * H * 0.08
+      const py = cy + (r() - 0.5) * H * 0.03
+      if (py < crestAt(far, H * 0.47, px, 'sanft') + H * 0.012) continue
+      const d = circle(px, py, H * (0.007 + r() * 0.006))
+      if (isRed === r() < 0.85) red += d
+      else gold += d
+    }
+  }
+  add(out, 'accent', red)
+  add(out, 'glow', gold)
+  mist(c, 0.42, 0.12)
+  // Fluss im Tal, eine flache Steinbrücke zwischen zwei Stationen
+  add(out, 'water', `M-20 ${f(H * 0.53)} Q${f(W * 0.25)} ${f(H * 0.5)} ${f(W * 0.5)} ${f(H * 0.53)} T${f(W + 20)} ${f(H * 0.52)} V${f(H * 0.6)} Q${f(W * 0.75)} ${f(H * 0.62)} ${f(W * 0.5)} ${f(H * 0.6)} T-20 ${f(H * 0.61)} Z`)
+  add(out, 'midline', `M-20 ${f(H * 0.53)} Q${f(W * 0.25)} ${f(H * 0.5)} ${f(W * 0.5)} ${f(H * 0.53)} T${f(W + 20)} ${f(H * 0.52)} M-20 ${f(H * 0.61)} Q${f(W * 0.25)} ${f(H * 0.62)} ${f(W * 0.5)} ${f(H * 0.6)} T${f(W + 20)} ${f(H * 0.6)}`)
+  let rip = ''
+  for (let x = r() * 40; x < W; x += 36 + r() * 50) rip += `M${f(x)} ${f(H * (0.555 + r() * 0.035))} h${f(12 + r() * 16)}`
+  add(out, 'ripple', rip)
+  const bx = between(c, W * 0.52) - H * 0.2
+  const br = slabBridge(bx, H * 0.575, H * 0.4, H * 0.05)
+  add(out, 'arch', br.piers)
+  add(out, 'roof', br.deck)
+  add(out, 'mid', hills(r, W, H * 0.76, H * 0.02, 220, H))
+  add(out, 'ground', hills(r, W, H * 0.94, H * 0.008, 220, H))
+  lowSpots(c, 170 + r() * 60, 160, 34).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3, 4, 5], [1, 0, 2, 3])
+    if (k === 0) {
+      const a = cow(x - H * 0.04, H * 0.975, H * 0.13, 1)
+      add(out, 'inkfill', a.body)
+      add(out, 'ink', a.legs)
+      add(out, 'wall', a.spots)
+    } else if (k === 1) {
+      let wool = ''
+      let heads = ''
+      let legs = ''
+      for (const [dx, s, d] of [
+        [-0.1, 0.09, 1],
+        [0.02, 0.1, -1],
+        [0.13, 0.08, 1],
+      ]) {
+        const sp = sheep(x + H * dx, H * 0.975, H * s, d)
+        wool += sp.wool
+        heads += sp.head
+        legs += sp.legs
+      }
+      add(out, 'ink', legs)
+      add(out, 'wall', wool)
+      add(out, 'inkfill', heads)
+    } else if (k === 2) {
+      hiker(c, x - H * 0.06, H * 0.12, 1)
+      hiker(c, x + H * 0.05, H * 0.11, 1)
+    } else if (k === 3) {
+      for (const dx of [-0.08, 0.06]) {
+        const hs = haystack(x + H * dx, H * 0.975, H * 0.12)
+        add(out, 'glow', hs.stack)
+        add(out, 'ink', hs.pole + hs.straw)
+      }
+    } else if (k === 4) {
+      const h2 = horse(x, H * 0.975, H * 0.15, -1)
+      add(out, 'inkfill', h2.body)
+      add(out, 'ink', h2.legs + h2.mane)
+    } else {
+      const g = ginkgo(x, H * 0.975, H * 0.3, r)
+      add(out, 'ink', g.trunk)
+      add(out, 'glow', g.crown)
+    }
+  })
+  const g = ginkgo(24, H * 0.975, H * 0.55, r)
+  add(out, 'ink', g.trunk)
+  add(out, 'glow', g.crown)
+  const g2 = ginkgo(W - 30, H * 0.975, H * 0.45, r)
+  add(out, 'ink', g2.trunk)
+  add(out, 'glow', g2.crown)
+}
+
+/** HSK 3, Ende des Jahres: Dezemberabend, Aula mit Neujahrsabend auf der Bühne, kahle Bäume mit Elsternnestern, Süßkartoffelofen, Tanghulu */
+function jahresende(c: Ctx) {
+  const { W, H, r, out } = c
+  // Der Himmel wird über die Rolle hin zum Abend, das Licht in den Fenstern ist warm
+  add(out, 'dusk', `M-20 0 H${f(W + 20)} V${f(H * 0.6)} H-20 Z`)
+  sky(c, null, 0.1)
+  mountains(c, 'far2', 'sanft', { base: 0.42, top: 0.22, vary: 0.05, wide: [1.3, 2.1], gap: [-0.3, 0.1], shoulders: 2 })
+  const y0 = H * 0.48
+  const audX = between(c, W * 0.6)
+  const audW = H * 0.85
+  let blocks = ''
+  let lit = ''
+  for (let x = -20 + r() * 40; x < W + 20; ) {
+    const w = H * (0.25 + r() * 0.3)
+    if (x + w > audX - audW * 0.6 && x < audX + audW * 0.6) {
+      x = audX + audW * 0.6 + H * 0.05
+      continue
+    }
+    const h = H * (0.1 + r() * 0.1)
+    blocks += rect(x, y0 - h, w, h)
+    for (let fy = y0 - h + H * 0.02; fy < y0 - H * 0.025; fy += H * 0.03)
+      for (let fx = x + H * 0.02; fx < x + w - H * 0.03; fx += H * 0.04) if (r() < 0.35) lit += rect(fx, fy, H * 0.018, H * 0.014)
+    x += w + H * (0.15 + r() * 0.3)
+  }
+  add(out, 'arch-far', blocks)
+  add(out, 'glow', lit)
+  const a = auditorium(audX, y0, audW, H * 0.24)
+  add(out, 'arch', a.body)
+  add(out, 'arch-far', a.glass)
+  add(out, 'halo', a.beams)
+  add(out, 'roof', a.stage)
+  add(out, 'accent', a.curtain)
+  add(out, 'ink', a.singer + a.bannerPosts)
+  add(out, 'accent', a.banner)
+  add(out, 'glow', a.win)
+  // kahle Bäume, manche mit Elsternnest
+  let trees = ''
+  let nests = ''
+  let ntwigs = ''
+  for (let x = 40 + r() * 60; x < W - 40; x += H * (0.4 + r() * 0.5)) {
+    if (Math.abs(x - audX) < audW * 0.6) continue
+    const h = H * (0.22 + r() * 0.1)
+    trees += bareTree(x, y0 + H * 0.02, h, r, r() < 0.5 ? 1 : -1)
+    if (r() < 0.6) {
+      const n = nest(x + h * 0.06, y0 + H * 0.02 - h * 0.72, H * 0.018)
+      nests += n.ball
+      ntwigs += n.twigs
+    }
+  }
+  add(out, 'twig', trees + ntwigs)
+  add(out, 'inkfill', nests)
+  mist(c, 0.45, 0.16)
+  add(out, 'mid', hills(r, W, H * 0.76, H * 0.012, 240, H))
+  add(out, 'ground', hills(r, W, H * 0.94, H * 0.006, 240, H))
+  lowSpots(c, 170 + r() * 60, 165, 34).forEach((x, i) => {
+    const k = lowOrder(i, [0, 1, 2, 3], [2, 3, 1])
+    if (k === 0) {
+      const p = potatoStove(x - H * 0.1, H * 0.975, H * 0.2)
+      add(out, 'arch', p.drum)
+      add(out, 'ink', p.frame + p.pipe)
+      add(out, 'ripple', p.smoke)
+      add(out, 'glow', p.potatoes)
+      coatPerson(c, x + H * 0.13, H * 0.12, -1, 'steh')
+    } else if (k === 1) tanghulu(c, x - H * 0.03, H * 0.12)
+    else if (k === 2) {
+      // auf dem Weg zum Neujahrsabend
+      coatPerson(c, x - H * 0.07, H * 0.13, 1)
+      coatPerson(c, x + H * 0.02, H * 0.12, 1)
+    } else {
+      const hand = coatPerson(c, x, H * 0.13, -1, 'schau')
+      add(out, 'roof', rect(hand.x - H * 0.01, hand.y - H * 0.005, H * 0.018, H * 0.026))
+    }
+  })
+  for (const [x, h, d] of [
+    [8, 0.55, 1],
+    [W - 20, 0.48, -1],
+  ]) {
+    add(out, 'ink', bareTree(x, H * 0.975, H * h, r, d))
+    const n = nest(x + d * H * h * 0.05, H * 0.975 - H * h * 0.7, H * 0.03)
+    add(out, 'inkfill', n.ball)
+    add(out, 'ink', n.twigs)
+  }
+}
+
 
 const DRAW: Record<SceneKind, (c: Ctx) => void> = {
   ankunft,
@@ -3726,17 +4902,17 @@ const DRAW: Record<SceneKind, (c: Ctx) => void> = {
   flug,
   pfirsich,
   wohnanlage,
-  'neue-wege': hsk3Offen,
+  'neue-wege': neueWege,
   geschaeftsviertel,
   krankenhausgarten,
-  sommer: hsk3Offen,
+  sommer,
   kueste,
   hochzeit,
-  schuljahr: hsk3Offen,
+  schuljahr,
   mondfest,
-  sportfest: hsk3Offen,
-  herbstberge: hsk3Offen,
-  jahresende: hsk3Offen,
+  sportfest,
+  herbstberge,
+  jahresende,
 }
 
 /** alle Formen der Landschaft einer Rolle, von hinten nach vorn */
@@ -4009,15 +5185,142 @@ export function miniLandscape(unit: number, W: number, H: number, level = 1): In
       add(out, 'glow', circle(64, H * 0.44, 0.9) + circle(71, H * 0.4, 0.9) + circle(75, H * 0.48, 0.9))
       break
     }
-    case 'neue-wege':
-    case 'sommer':
-    case 'schuljahr':
-    case 'sportfest':
-    case 'herbstberge':
-    case 'jahresende':
-      hills2(0.7, 'sanft', 0.36, [44, 66], [-8, 6])
+    case 'neue-wege': {
+      hills2(0.7, 'sanft', 0.4, [50, 70], [-8, 6])
+      add(out, 'sun', circle(14, H * 0.24, 4))
+      add(out, 'arch', rect(4, H * 0.84 - 16, 14, 16) + rect(64, H * 0.84 - 20, 12, 20) + rect(78, H * 0.84 - 13, 12, 13))
+      let w = ''
+      for (const [x, n, h] of [
+        [4, 3, 16],
+        [64, 3, 20],
+        [78, 3, 13],
+      ])
+        for (let y = H * 0.84 - h + 3; y < H * 0.84 - 3; y += 3.5) for (let k = 0; k < n; k++) w += rect(x + 2 + k * 4, y, 2, 1.5)
+      add(out, 'wall', w)
+      // Bank mit Säulen
+      add(out, 'arch', rect(22, H * 0.84 - 14, 22, 14) + rect(21, H * 0.84 - 16, 24, 2))
+      add(out, 'wall', rect(24, H * 0.84 - 12, 2, 12) + rect(29, H * 0.84 - 12, 2, 12) + rect(34, H * 0.84 - 12, 2, 12) + rect(39, H * 0.84 - 12, 2, 12))
+      add(out, 'glow', rect(28, H * 0.84 - 15.6, 10, 1.4))
+      // Wegweiser über der Straße
+      add(out, 'ink', `M48 ${f(H * 0.84)} V${f(H * 0.84 - 22)} M60 ${f(H * 0.84)} V${f(H * 0.84 - 22)} M48 ${f(H * 0.84 - 21)} H60`)
+      add(out, 'arch', rect(49, H * 0.84 - 20, 10, 6))
+      add(out, 'snow', `M53.5 ${f(H * 0.84 - 15)} V${f(H * 0.84 - 18)} H52.5 L54 ${f(H * 0.84 - 19.5)} L55.5 ${f(H * 0.84 - 18)} H54.5 V${f(H * 0.84 - 15)} Z`)
       ground(0.84)
       break
+    }
+    case 'sommer': {
+      hills2(0.72, 'sanft', 0.44, [50, 70], [-8, 6])
+      let cl = ''
+      for (const [x, y, rr] of [
+        [29, 0.4, 4.5],
+        [35, 0.32, 6.5],
+        [43, 0.33, 6],
+        [49, 0.4, 4.5],
+        [39, 0.42, 5],
+      ])
+        cl += circle(x, H * y, rr)
+      add(out, 'halo', cl)
+      add(out, 'sun', circle(70, H * 0.22, 4))
+      add(out, 'ink', `M12 ${f(H * 0.84)} V${f(H * 0.84 - 14)}`)
+      add(out, 'inkfill', `M2 ${f(H * 0.84 - 13)} Q2 ${f(H * 0.84 - 26)} 12 ${f(H * 0.84 - 26)} Q22 ${f(H * 0.84 - 26)} 22 ${f(H * 0.84 - 13)} Q12 ${f(H * 0.84 - 10)} 2 ${f(H * 0.84 - 13)} Z`)
+      // Melonen auf dem Wagen
+      add(out, 'ink', `M50 ${f(H * 0.84 - 4)} H72 M52 ${f(H * 0.84 - 1.5)} m-1.5 0 a1.5 1.5 0 1 0 3 0 a1.5 1.5 0 1 0 -3 0 M70 ${f(H * 0.84 - 1.5)} m-1.5 0 a1.5 1.5 0 1 0 3 0 a1.5 1.5 0 1 0 -3 0`)
+      add(out, 'inkfill', circle(54, H * 0.84 - 7, 3) + circle(60, H * 0.84 - 7, 3) + circle(66, H * 0.84 - 7, 3) + circle(57, H * 0.84 - 12, 3) + circle(63, H * 0.84 - 12, 3))
+      add(out, 'accent', `M57 ${f(H * 0.84 - 15)} a3 3 0 0 0 6 0 Z`)
+      ground(0.84)
+      break
+    }
+    case 'schuljahr': {
+      hills2(0.7, 'sanft', 0.4, [50, 70], [-8, 6])
+      add(out, 'arch', rect(24, H * 0.84 - 10, 40, 10) + rect(36, H * 0.84 - 16, 16, 16) + rect(41, H * 0.84 - 20, 6, 4))
+      add(out, 'ink', `M44 ${f(H * 0.84 - 20)} V${f(H * 0.84 - 27)}`)
+      add(out, 'accent', circle(44, H * 0.84 - 28, 1.3))
+      let w = ''
+      for (let y = H * 0.84 - 14; y < H * 0.84 - 2; y += 3) for (let x = 38; x < 50; x += 3) w += rect(x, y, 1.4, 1.5)
+      for (let x = 26; x < 62; x += 3) if (x < 36 || x > 51) w += rect(x, H * 0.84 - 7, 1.4, 1.5)
+      add(out, 'wall', w)
+      // Zedern: schmale Kegel mit gezackten Etagen
+      let t = ''
+      for (const [x, h] of [
+        [8, 24],
+        [17, 17],
+        [76, 20],
+      ]) {
+        const y = H * 0.84 - 1
+        const left: string[] = []
+        const right: string[] = []
+        for (let i = 1; i <= 4; i++) {
+          const ty = y - h + (h * i) / 4
+          const tw = (h * 0.3 * i) / 4
+          left.push(`L${f(x - tw)} ${f(ty)}`, `L${f(x - tw * 0.5)} ${f(ty - 0.8)}`)
+          right.unshift(`L${f(x + tw * 0.5)} ${f(ty - 0.8)}`, `L${f(x + tw)} ${f(ty)}`)
+        }
+        left.pop()
+        right.shift()
+        t += `M${f(x)} ${f(y - h)} ${left.join(' ')} ${right.join(' ')} Z`
+      }
+      add(out, 'inkfill', t)
+      ground(0.84)
+      break
+    }
+    case 'sportfest': {
+      hills2(0.7, 'sanft', 0.44, [50, 70], [-8, 6])
+      add(out, 'arch', `M4 ${f(H * 0.84)} V${f(H * 0.84 - 4)} L8 ${f(H * 0.84 - 12)} H50 L54 ${f(H * 0.84 - 4)} V${f(H * 0.84)} Z`)
+      add(out, 'roof', rect(3, H * 0.84 - 19, 52, 2))
+      add(out, 'ink', `M6 ${f(H * 0.84 - 12)} V${f(H * 0.84 - 18)} M29 ${f(H * 0.84 - 12)} V${f(H * 0.84 - 18)} M52 ${f(H * 0.84 - 12)} V${f(H * 0.84 - 18)} M62 ${f(H * 0.84)} V${f(H * 0.84 - 22)} M68 ${f(H * 0.84)} V${f(H * 0.84 - 20)}`)
+      let dots = ''
+      let reds = ''
+      for (let x = 9; x < 50; x += 3) {
+        dots += circle(x, H * 0.84 - 9, 1)
+        if (x % 2) reds += circle(x + 1, H * 0.84 - 6, 1)
+        else dots += circle(x + 1, H * 0.84 - 6, 1)
+      }
+      add(out, 'inkfill', dots)
+      add(out, 'accent', reds + `M62 ${f(H * 0.84 - 22)} h6 v4 h-6 Z`)
+      add(out, 'glow', `M68 ${f(H * 0.84 - 20)} h6 v4 h-6 Z`)
+      ground(0.84)
+      add(out, 'roof', rect(0, H * 0.88, 92, H * 0.08))
+      break
+    }
+    case 'herbstberge': {
+      hills2(0.66, 'sanft', 0.24, [40, 62], [-8, 4])
+      let red = ''
+      let gold = ''
+      for (const [x, y, k] of [
+        [10, 0.52, 0],
+        [14, 0.55, 1],
+        [30, 0.44, 0],
+        [34, 0.46, 0],
+        [46, 0.5, 1],
+        [52, 0.42, 0],
+        [56, 0.45, 1],
+        [70, 0.5, 0],
+        [74, 0.52, 0],
+      ]) {
+        const d = circle(x, H * y, 2)
+        if (k) gold += d
+        else red += d
+      }
+      add(out, 'accent', red)
+      ground(0.7, true)
+      add(out, 'roof', rect(30, H * 0.68, 22, 1.5))
+      add(out, 'ink', `M84 ${f(H * 0.84)} V${f(H * 0.84 - 10)}`)
+      for (let k = 0; k < 14; k++) gold += circle(84 + Math.cos(k * 2.4) * 3.6 * Math.sqrt((k + 1) / 14), H * 0.84 - 15 + Math.sin(k * 2.4) * 6 * Math.sqrt((k + 1) / 14), 1.8)
+      add(out, 'glow', gold)
+      break
+    }
+    case 'jahresende': {
+      hills2(0.7, 'sanft', 0.4, [50, 70], [-8, 6])
+      add(out, 'arch', rect(26, H * 0.84 - 18, 34, 18))
+      add(out, 'arch', rect(33, H * 0.84 - 15, 20, 15))
+      add(out, 'accent', rect(33, H * 0.84 - 15, 3, 13) + rect(50, H * 0.84 - 15, 3, 13) + rect(32, H * 0.84 - 19, 22, 2.4))
+      add(out, 'halo', `M38 ${f(H * 0.84 - 15)} L41 ${f(H * 0.84 - 4)} H45 L48 ${f(H * 0.84 - 15)} Z`)
+      add(out, 'glow', rect(28, H * 0.84 - 15, 3, 3) + rect(28, H * 0.84 - 9, 3, 3) + rect(55, H * 0.84 - 15, 3, 3) + rect(55, H * 0.84 - 9, 3, 3))
+      add(out, 'ink', `M12 ${f(H * 0.84)} V${f(H * 0.84 - 24)} M12 ${f(H * 0.84 - 12)} L6 ${f(H * 0.84 - 20)} M12 ${f(H * 0.84 - 16)} L18 ${f(H * 0.84 - 24)} M76 ${f(H * 0.84)} V${f(H * 0.84 - 20)} M76 ${f(H * 0.84 - 10)} L82 ${f(H * 0.84 - 18)}`)
+      add(out, 'inkfill', circle(16, H * 0.84 - 21, 2.2) + circle(80, H * 0.84 - 16, 2))
+      ground(0.84)
+      break
+    }
   }
   return out
 }

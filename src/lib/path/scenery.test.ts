@@ -114,9 +114,9 @@ describe('HSK 2', () => {
 })
 
 describe('HSK 3', () => {
-  const built = [1, 3, 4, 6, 7, 9]
+  const built = Array.from({ length: 12 }, (_, i) => i + 1)
 
-  it('hat zwölf Plätze und eigene Themen, keins aus HSK 1 oder 2', () => {
+  it('hat zwölf eigene Themen, keins aus HSK 1 oder 2', () => {
     const three = Array.from({ length: 12 }, (_, i) => sceneOf(i + 1, 3))
     const own = built.map((u) => sceneOf(u, 3))
     expect(new Set(own).size).toBe(own.length)
@@ -130,19 +130,19 @@ describe('HSK 3', () => {
     it(`zeichnet Einheit ${unit} ohne kaputte Zahlen, auf Handy- und Tablethöhe`, () => {
       for (const h of [260, 330, 520]) {
         const shapes = rollLandscape(unit, rollLayout(16, h, unit), 3)
-        expect(shapes.length).toBeGreaterThan(built.includes(unit) ? 8 : 2)
+        expect(shapes.length).toBeGreaterThan(8)
         for (const s of shapes) {
           expect(s.d).toMatch(/^M/)
           expect(s.d).not.toMatch(/NaN|Infinity|undefined/)
         }
       }
       const mini = miniLandscape(unit, 112, 44, 3)
-      expect(mini.length).toBeGreaterThan(1)
+      expect(mini.length).toBeGreaterThan(3)
       for (const s of mini) expect(s.d).not.toMatch(/NaN|Infinity|undefined/)
     })
   }
 
-  it('gibt jeder fertigen Rolle ein anderes Bild', () => {
+  it('gibt jeder Rolle ein anderes Bild', () => {
     const pics = built.map((u) => JSON.stringify(rollLandscape(u, rollLayout(16, 330, u), 3)))
     expect(new Set(pics).size).toBe(built.length)
   })
