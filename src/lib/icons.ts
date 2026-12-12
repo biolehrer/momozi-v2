@@ -18,6 +18,8 @@ export const ICONS = {
   trash: 'M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13',
   edit: 'M4 20h4L19 9l-4-4L4 16v4ZM13 7l4 4',
   eye: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12ZM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z',
+  // ausgeblendet: dasselbe Auge, schräg durchgestrichen
+  eyeOff: 'M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12ZM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM4 3.5l16 17',
   replay: 'M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5V9H9',
   // Satz zurück und Satz vor (Podcast)
   prev: 'M6.5 6v12M18 6.5v11L9.5 12 18 6.5Z',

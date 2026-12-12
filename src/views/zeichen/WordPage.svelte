@@ -149,7 +149,34 @@
   }
 </script>
 
-<Header title={word?.s ?? 'Wort'} {backTo} />
+<Header title={word?.s ?? 'Wort'} {backTo}>
+  {#snippet actions()}
+    {#if word}
+      <!-- Markieren und Ausblenden gelten für das Wort überall (lib/zeichen/marks.svelte.ts). Das Symbol zeigt den Zustand:
+           Fähnchen gefüllt = markiert (wie im Deck „Markiert“), Auge durchgestrichen = ausgeblendet. -->
+      <button
+        class="icon-btn flag"
+        class:on={isFlagged(word)}
+        aria-label="Markieren"
+        aria-pressed={isFlagged(word)}
+        title={isFlagged(word) ? 'Markiert (antippen zum Aufheben)' : 'Markieren'}
+        onclick={() => setMark(word, { flag: !isFlagged(word) })}
+      >
+        <Icon name="flag" />
+      </button>
+      <button
+        class="icon-btn"
+        class:on={isHidden(word)}
+        aria-label="Ausblenden"
+        aria-pressed={isHidden(word)}
+        title={isHidden(word) ? 'Ausgeblendet (antippen zum Einblenden)' : 'Ausblenden'}
+        onclick={() => setMark(word, { hidden: !isHidden(word) })}
+      >
+        <Icon name={isHidden(word) ? 'eyeOff' : 'eye'} />
+      </button>
+    {/if}
+  {/snippet}
+</Header>
 
 <div class="page no-dock stack">
   {#if !word}
@@ -180,6 +207,9 @@
         <p class="dict-note small"><span class="badge dict">ungeprüft</span> Aus dem Wörterbuch (HanDeDict), Bedeutung nicht von Hand geprüft. Eine Aussprache fehlt mit Absicht: Vertont sind nur geprüfte Wörter.</p>
       {/if}
     </div>
+    {#if isHidden(word)}
+      <p class="muted small hidden-note"><Icon name="eyeOff" size={18} /> Ausgeblendet: kommt beim Üben und freien Zeichnen nicht dran.</p>
+    {/if}
 
     {#if !ownDeck}
       <div class="stack add">
@@ -235,19 +265,6 @@
     {/if}
 
     <p class="section-title">Lernstand</p>
-    <!-- Markieren und Ausblenden gelten für das Wort überall (lib/zeichen/marks.svelte.ts) -->
-    <div class="mark-row">
-      <button class="btn small" class:flag-on={isFlagged(word)} aria-pressed={isFlagged(word)} onclick={() => setMark(word, { flag: !isFlagged(word) })}>
-        <Icon name="flag" size={18} />
-        {isFlagged(word) ? 'Markiert' : 'Markieren'}
-      </button>
-      <button class="btn small" aria-pressed={isHidden(word)} onclick={() => setMark(word, { hidden: !isHidden(word) })}>
-        {isHidden(word) ? 'Wieder einblenden' : 'Ausblenden'}
-      </button>
-    </div>
-    {#if isHidden(word)}
-      <p class="muted small hidden-note">Ausgeblendet: kommt beim Üben und beim freien Zeichnen nicht dran, bis du es wieder einblendest.</p>
-    {/if}
     <div class="list">
       {#each types as t (t)}
         <div class="list-item">
@@ -340,22 +357,23 @@
   .senses li + li {
     margin-top: 6px;
   }
-  .mark-row {
-    display: flex;
-    gap: 8px;
-  }
-  .mark-row .btn {
-    flex: 1;
-  }
-  .flag-on {
+  /* eingeschaltet in Akzentfarbe, das Fähnchen gefüllt */
+  .icon-btn.on {
     color: var(--accent);
-    border-color: var(--accent);
   }
-  .flag-on :global(svg) {
+  .flag.on :global(svg) {
     fill: currentColor;
   }
   .hidden-note {
-    margin: -2px 0 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-align: center;
+  }
+  .hidden-note :global(svg) {
+    flex: none;
   }
   .remove {
     margin-top: 8px;
