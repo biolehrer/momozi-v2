@@ -3,120 +3,289 @@
   "sentences": [
     {
       "id": "p3-l01-s01",
-      "zh": "他把门打开了。",
+      "zh": "这个房子很安静。",
       "words": [
-        "他|ta1",
-        "把|ba3",
-        "门|men2",
-        "打开|da3 kai1",
-        "了|le5"
+        "这|zhe4",
+        "个|ge4",
+        "房子|fang2 zi5",
+        "很|hen3",
+        "安静|an1 jing4"
       ],
-      "spoken": "ta1/ba3/men2/da3 kai1/le5 .",
-      "de": "Er hat die Tür aufgemacht."
+      "spoken": "zhe4/ge5/fang2 zi5/hen3/an1 jing4 .",
+      "de": "Dieses Haus ist ruhig."
     },
     {
       "id": "p3-l01-s02",
-      "zh": "妹妹把我的水喝完了。",
+      "zh": "附近有超市吗？",
       "words": [
-        "妹妹|mei4 mei5",
-        "把|ba3",
-        "我|wo3",
-        "的|de5",
-        "水|shui3",
-        "喝|he1",
-        "完|wan2",
-        "了|le5"
+        "附近|fu4 jin4",
+        "有|you3",
+        "超市|chao1 shi4",
+        "吗|ma5"
       ],
-      "spoken": "mei4 mei5/ba2/wo3/de5/shui3/he1/wan2/le5 .",
-      "de": "Meine kleine Schwester hat mein Wasser ausgetrunken."
+      "spoken": "fu4 jin4/you3/chao1 shi4/ma5 ?",
+      "de": "Gibt es in der Nähe einen Supermarkt?"
     },
     {
       "id": "p3-l01-s03",
-      "zh": "他把我的手机拿走了。",
+      "zh": "这儿很方便。",
       "words": [
-        "他|ta1",
-        "把|ba3",
-        "我|wo3",
-        "的|de5",
-        "手机|shou3 ji1",
-        "拿|na2",
-        "走|zou3",
-        "了|le5"
+        "这儿|zhe4 r5",
+        "很|hen3",
+        "方便|fang1 bian4"
       ],
-      "spoken": "ta1/ba2/wo3/de5/shou3 ji1/na2/zou3/le5 .",
-      "de": "Er hat mein Handy mitgenommen."
+      "spoken": "zhe4 r5/hen3/fang1 bian4 .",
+      "de": "Hier ist es praktisch."
     },
     {
       "id": "p3-l01-s04",
-      "zh": "我把自行车骑走了。",
+      "zh": "我家附近有一个公园。",
       "words": [
         "我|wo3",
-        "把|ba3",
-        "自行车|zi4 xing2 che1",
-        "骑|qi2",
-        "走|zou3",
-        "了|le5"
+        "家|jia1",
+        "附近|fu4 jin4",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "公园|gong1 yuan2"
       ],
-      "spoken": "wo2/ba3/zi4 xing2 che1/qi2/zou3/le5 .",
-      "de": "Ich bin mit dem Fahrrad weggefahren."
+      "spoken": "wo3/jia1/fu4 jin4/you3/yi2/ge5/gong1 yuan2 .",
+      "de": "Bei mir in der Nähe gibt es einen Park."
     },
     {
       "id": "p3-l01-s05",
-      "zh": "他把水喝完了。",
+      "zh": "这个房子不太大。",
       "words": [
-        "他|ta1",
-        "把|ba3",
-        "水|shui3",
-        "喝|he1",
-        "完|wan2",
-        "了|le5"
+        "这|zhe4",
+        "个|ge4",
+        "房子|fang2 zi5",
+        "不|bu4",
+        "太|tai4",
+        "大|da4"
       ],
-      "spoken": "ta1/ba2/shui3/he1/wan2/le5 .",
-      "de": "Er hat das Wasser ausgetrunken."
+      "spoken": "zhe4/ge5/fang2 zi5/bu2/tai4/da4 .",
+      "de": "Dieses Haus ist nicht sehr groß."
     },
     {
-      "id": "p3-l01-s06",
-      "zh": "他把自行车骑走了。",
+      "id": "p3-l01-v01",
+      "zh": "这儿很安静。",
       "words": [
-        "他|ta1",
-        "把|ba3",
-        "自行车|zi4 xing2 che1",
-        "骑|qi2",
-        "走|zou3",
-        "了|le5"
+        "这儿|zhe4 r5",
+        "很|hen3",
+        "安静|an1 jing4"
       ],
-      "spoken": "ta1/ba3/zi4 xing2 che1/qi2/zou3/le5 .",
-      "de": "Er ist mit dem Fahrrad weggefahren."
-    },
-    {
-      "id": "p3-l01-s07",
-      "zh": "弟弟把门打开了。",
-      "words": [
-        "弟弟|di4 di5",
-        "把|ba3",
-        "门|men2",
-        "打开|da3 kai1",
-        "了|le5"
-      ],
-      "spoken": "di4 di5/ba3/men2/da3 kai1/le5 .",
-      "de": "Mein kleiner Bruder hat die Tür aufgemacht."
-    },
-    {
-      "id": "p3-l01-s08",
-      "zh": "弟弟把自行车骑走了。",
-      "words": [
-        "弟弟|di4 di5",
-        "把|ba3",
-        "自行车|zi4 xing2 che1",
-        "骑|qi2",
-        "走|zou3",
-        "了|le5"
-      ],
-      "spoken": "di4 di5/ba3/zi4 xing2 che1/qi2/zou3/le5 .",
-      "de": "Mein kleiner Bruder ist mit dem Fahrrad weggefahren."
+      "spoken": "zhe4 r5/hen3/an1 jing4 .",
+      "de": "Hier ist es ruhig.",
+      "of": "p3-l01-s01"
     },
     {
       "id": "p3-l02-s01",
+      "zh": "我们今天搬箱子。",
+      "words": [
+        "我们|wo3 men5",
+        "今天|jin1 tian1",
+        "搬|ban1",
+        "箱子|xiang1 zi5"
+      ],
+      "spoken": "wo3 men5/jin1 tian1/ban1/xiang1 zi5 .",
+      "de": "Heute tragen wir Kisten.",
+      "alt": [
+        "今天我们搬箱子。"
+      ]
+    },
+    {
+      "id": "p3-l02-s02",
+      "zh": "箱子太多了。",
+      "words": [
+        "箱子|xiang1 zi5",
+        "太|tai4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "xiang1 zi5/tai4/duo1/le5 .",
+      "de": "Es sind zu viele Kisten."
+    },
+    {
+      "id": "p3-l02-s03",
+      "zh": "楼梯在哪儿？",
+      "words": [
+        "楼梯|lou2 ti1",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "lou2 ti1/zai4/na3 r5 ?",
+      "de": "Wo ist die Treppe?"
+    },
+    {
+      "id": "p3-l02-s04",
+      "zh": "这个箱子很大。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "箱子|xiang1 zi5",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "zhe4/ge5/xiang1 zi5/hen3/da4 .",
+      "de": "Diese Kiste ist groß."
+    },
+    {
+      "id": "p3-l02-s05",
+      "zh": "你帮我搬吧。",
+      "words": [
+        "你|ni3",
+        "帮|bang1",
+        "我|wo3",
+        "搬|ban1",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/bang1/wo3/ban1/ba5 .",
+      "de": "Hilf mir doch beim Tragen."
+    },
+    {
+      "id": "p3-l02-v01",
+      "zh": "你的箱子在哪儿？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "箱子|xiang1 zi5",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "ni3/de5/xiang1 zi5/zai4/na3 r5 ?",
+      "de": "Wo ist deine Kiste?",
+      "of": "p3-l02-s03"
+    },
+    {
+      "id": "p3-l02-s06",
+      "zh": "把箱子放在这儿。",
+      "words": [
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "这儿|zhe4 r5"
+      ],
+      "spoken": "ba3/xiang1 zi5/fang4/zai4/zhe4 r5 .",
+      "de": "Stell die Kiste hier ab."
+    },
+    {
+      "id": "p3-l02-s07",
+      "zh": "你把书放在桌子上吧。",
+      "words": [
+        "你|ni3",
+        "把|ba3",
+        "书|shu1",
+        "放|fang4",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/ba3/shu1/fang4/zai4/zhuo1 zi5/shang5/ba5 .",
+      "de": "Leg das Buch doch auf den Tisch."
+    },
+    {
+      "id": "p3-l02-s08",
+      "zh": "我把箱子放在门口了。",
+      "words": [
+        "我|wo3",
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "门口|men2 kou3",
+        "了|le5"
+      ],
+      "spoken": "wo2/ba3/xiang1 zi5/fang4/zai4/men2 kou3/le5 .",
+      "de": "Ich habe die Kiste am Eingang abgestellt."
+    },
+    {
+      "id": "p3-l02-s09",
+      "zh": "放在哪儿？",
+      "words": [
+        "放|fang4",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "fang4/zai4/na3 r5 ?",
+      "de": "Wohin damit?"
+    },
+    {
+      "id": "p3-l02-v02",
+      "zh": "把东西放在这儿。",
+      "words": [
+        "把|ba3",
+        "东西|dong1 xi5",
+        "放|fang4",
+        "在|zai4",
+        "这儿|zhe4 r5"
+      ],
+      "spoken": "ba3/dong1 xi5/fang4/zai4/zhe4 r5 .",
+      "de": "Stell die Sachen hier ab.",
+      "of": "p3-l02-s06"
+    },
+    {
+      "id": "p3-l02-s10",
+      "zh": "把书放在这儿吧。",
+      "words": [
+        "把|ba3",
+        "书|shu1",
+        "放|fang4",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "吧|ba5"
+      ],
+      "spoken": "ba3/shu1/fang4/zai4/zhe4 r5/ba5 .",
+      "de": "Leg das Buch doch hierhin."
+    },
+    {
+      "id": "p3-l02-s11",
+      "zh": "你把箱子放在哪儿了？",
+      "words": [
+        "你|ni3",
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "了|le5"
+      ],
+      "spoken": "ni2/ba3/xiang1 zi5/fang4/zai4/na3 r5/le5 ?",
+      "de": "Wo hast du die Kiste hingestellt?"
+    },
+    {
+      "id": "p3-l02-s12",
+      "zh": "别把书放在门口。",
+      "words": [
+        "别|bie2",
+        "把|ba3",
+        "书|shu1",
+        "放|fang4",
+        "在|zai4",
+        "门口|men2 kou3"
+      ],
+      "spoken": "bie2/ba3/shu1/fang4/zai4/men2 kou3 .",
+      "de": "Leg das Buch nicht an den Eingang."
+    },
+    {
+      "id": "p3-l02-s13",
+      "zh": "他把东西放在桌子上了。",
+      "words": [
+        "他|ta1",
+        "把|ba3",
+        "东西|dong1 xi5",
+        "放|fang4",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "了|le5"
+      ],
+      "spoken": "ta1/ba3/dong1 xi5/fang4/zai4/zhuo1 zi5/shang5/le5 .",
+      "de": "Er hat die Sachen auf den Tisch gelegt."
+    },
+    {
+      "id": "p3-l04-s01",
       "zh": "我的水被妹妹喝完了。",
       "words": [
         "我|wo3",
@@ -132,7 +301,7 @@
       "de": "Mein Wasser wurde von meiner kleinen Schwester ausgetrunken."
     },
     {
-      "id": "p3-l02-s02",
+      "id": "p3-l04-s02",
       "zh": "我的手机被他拿走了。",
       "words": [
         "我|wo3",
@@ -148,23 +317,7 @@
       "de": "Mein Handy wurde von ihm mitgenommen."
     },
     {
-      "id": "p3-l02-s03",
-      "zh": "我的自行车被人骑走了。",
-      "words": [
-        "我|wo3",
-        "的|de5",
-        "自行车|zi4 xing2 che1",
-        "被|bei4",
-        "人|ren2",
-        "骑|qi2",
-        "走|zou3",
-        "了|le5"
-      ],
-      "spoken": "wo3/de5/zi4 xing2 che1/bei4/ren2/qi2/zou3/le5 .",
-      "de": "Mit meinem Fahrrad ist jemand weggefahren."
-    },
-    {
-      "id": "p3-l02-s04",
+      "id": "p3-l04-s03",
       "zh": "门被弟弟打开了。",
       "words": [
         "门|men2",
@@ -177,7 +330,7 @@
       "de": "Die Tür wurde von meinem kleinen Bruder aufgemacht."
     },
     {
-      "id": "p3-l02-s05",
+      "id": "p3-l04-s04",
       "zh": "我的水被弟弟喝完了。",
       "words": [
         "我|wo3",
@@ -193,50 +346,65 @@
       "de": "Mein Wasser wurde von meinem kleinen Bruder ausgetrunken."
     },
     {
-      "id": "p3-l02-s06",
-      "zh": "我的手机被人拿走了。",
+      "id": "p3-l04-s05",
+      "zh": "我的自行车被人骑走了。",
       "words": [
         "我|wo3",
         "的|de5",
-        "手机|shou3 ji1",
+        "自行车|zi4 xing2 che1",
         "被|bei4",
         "人|ren2",
-        "拿|na2",
+        "骑|qi2",
         "走|zou3",
         "了|le5"
       ],
-      "spoken": "wo3/de5/shou3 ji1/bei4/ren2/na2/zou3/le5 .",
-      "de": "Jemand hat mein Handy mitgenommen."
+      "spoken": "wo3/de5/zi4 xing2 che1/bei4/ren2/qi2/zou3/le5 .",
+      "de": "Mit meinem Fahrrad ist jemand weggefahren."
     },
     {
-      "id": "p3-l02-s07",
-      "zh": "门被他打开了。",
+      "id": "p3-l04-s06",
+      "zh": "他把自行车骑走了。",
       "words": [
-        "门|men2",
-        "被|bei4",
         "他|ta1",
-        "打开|da3 kai1",
+        "把|ba3",
+        "自行车|zi4 xing2 che1",
+        "骑|qi2",
+        "走|zou3",
         "了|le5"
       ],
-      "spoken": "men2/bei4/ta1/da3 kai1/le5 .",
-      "de": "Die Tür wurde von ihm aufgemacht."
+      "spoken": "ta1/ba3/zi4 xing2 che1/qi2/zou3/le5 .",
+      "de": "Er ist mit dem Fahrrad weggefahren."
     },
     {
-      "id": "p3-l02-s08",
-      "zh": "水被妹妹喝完了。",
+      "id": "p3-l04-s07",
+      "zh": "弟弟把自行车骑走了。",
       "words": [
-        "水|shui3",
-        "被|bei4",
-        "妹妹|mei4 mei5",
-        "喝|he1",
-        "完|wan2",
+        "弟弟|di4 di5",
+        "把|ba3",
+        "自行车|zi4 xing2 che1",
+        "骑|qi2",
+        "走|zou3",
         "了|le5"
       ],
-      "spoken": "shui3/bei4/mei4 mei5/he1/wan2/le5 .",
-      "de": "Das Wasser hat meine kleine Schwester ausgetrunken."
+      "spoken": "di4 di5/ba3/zi4 xing2 che1/qi2/zou3/le5 .",
+      "de": "Mein kleiner Bruder ist mit dem Fahrrad weggefahren."
     },
     {
-      "id": "p3-l03-s01",
+      "id": "p3-l04-s08",
+      "zh": "我把自行车骑走了。",
+      "words": [
+        "我|wo3",
+        "把|ba3",
+        "自行车|zi4 xing2 che1",
+        "骑|qi2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "wo2/ba3/zi4 xing2 che1/qi2/zou3/le5 .",
+      "de": "Ich bin mit dem Fahrrad weggefahren."
+    },
+    {
+      "id": "p3-l05-s01",
       "zh": "弟弟把我的手机拿走了。",
       "words": [
         "弟弟|di4 di5",
@@ -252,7 +420,7 @@
       "de": "Mein kleiner Bruder hat mein Handy mitgenommen."
     },
     {
-      "id": "p3-l03-s02",
+      "id": "p3-l05-s02",
       "zh": "我的手机被弟弟拿走了。",
       "words": [
         "我|wo3",
@@ -268,7 +436,7 @@
       "de": "Mein Handy wurde von meinem kleinen Bruder mitgenommen."
     },
     {
-      "id": "p3-l03-s03",
+      "id": "p3-l05-s03",
       "zh": "我把弟弟的手机拿走了。",
       "words": [
         "我|wo3",
@@ -284,7 +452,7 @@
       "de": "Ich habe das Handy meines kleinen Bruders mitgenommen."
     },
     {
-      "id": "p3-l03-s04",
+      "id": "p3-l05-s04",
       "zh": "我把门关了。",
       "words": [
         "我|wo3",
@@ -295,6 +463,22 @@
       ],
       "spoken": "wo2/ba3/men2/guan1/le5 .",
       "de": "Ich habe die Tür zugemacht."
+    },
+    {
+      "id": "p3-l05-s05",
+      "zh": "他把我的手机拿走了。",
+      "words": [
+        "他|ta1",
+        "把|ba3",
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "拿|na2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "ta1/ba2/wo3/de5/shou3 ji1/na2/zou3/le5 .",
+      "de": "Er hat mein Handy mitgenommen."
     }
   ]
 }

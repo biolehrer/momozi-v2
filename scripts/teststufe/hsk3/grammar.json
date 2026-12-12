@@ -4,20 +4,25 @@
     {
       "id": "p3-g01",
       "level": 3,
-      "title": "Mit 把 das Ding nach vorn holen",
-      "summary": "Mit 把 steht das Ding, mit dem jemand etwas tut, vor dem Verb. Danach sagt der Satz, was aus ihm geworden ist.",
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 215",
+      "title": "Wohin damit? 把 + Ding + 放在 + Ort",
+      "summary": "把 holt das Ding, mit dem etwas geschieht, vor das Verb: 把箱子放在这儿。 Stell die Kiste hier ab.",
       "explain": [
-        "Wer handelt, steht vorn. Das Verb steht nie allein: Dahinter kommt, was aus dem Ding wird, etwa dass es offen, leer oder weg ist."
+        "Mit 把 sagt man, was mit einem bestimmten Ding geschieht und wo es danach ist. Das Ding steht direkt hinter 把, das Verb danach: 把书放在桌子上。 Leg das Buch auf den Tisch.",
+        "Hinter 放 steht mit 在 der Ort, an den das Ding kommt. Ohne diesen Ort wäre der Satz unvollständig."
       ],
       "patterns": [
         {
-          "form": "Person + 把 + Ding + Verb + Ergebnis",
-          "de": "jemand tut etwas mit dem Ding, mit Folgen"
+          "form": "把 + Ding + 放在 + Ort",
+          "de": "das Ding an den Ort stellen / legen"
         }
       ],
       "examples": [
-        "p3-l01-s01",
-        "p3-l01-s02"
+        "p3-l02-s06",
+        "p3-l02-s07"
+      ],
+      "pitfalls": [
+        "Das Ding steht vor dem Verb, nicht dahinter: 把箱子放在这儿, nicht 把放箱子在这儿."
       ],
       "reviewed": {
         "by": "Claude",
@@ -39,8 +44,8 @@
         }
       ],
       "examples": [
-        "p3-l02-s01",
-        "p3-l02-s02"
+        "p3-l04-s01",
+        "p3-l04-s02"
       ],
       "reviewed": {
         "by": "Claude",
@@ -62,41 +67,41 @@
           {
             "label": "把",
             "text": "Vorn steht, wer handelt: Was hat dein Bruder getan?",
-            "sentence": "p3-l03-s01"
+            "sentence": "p3-l05-s01"
           },
           {
             "label": "被",
             "text": "Vorn steht das Handy: Was ist mit ihm passiert? Wer es war, steht nach 被.",
-            "sentence": "p3-l03-s02"
+            "sentence": "p3-l05-s02"
           }
         ],
         "choose": [
           {
             "situation": "Du suchst dein Handy. Dein kleiner Bruder hat es mitgenommen.",
-            "answer": "p3-l03-s02",
+            "answer": "p3-l05-s02",
             "wrong": [
-              "p3-l03-s03"
+              "p3-l05-s03"
             ],
             "why": "Dein Handy ist weg, und dein Bruder war es: Das Handy steht vorn, dein Bruder nach 被."
           },
           {
             "situation": "Dein kleiner Bruder sucht sein Handy. Du hast es mitgenommen.",
-            "answer": "p3-l03-s03",
+            "answer": "p3-l05-s03",
             "wrong": [
-              "p3-l03-s02"
+              "p3-l05-s02"
             ],
             "why": "Du hast gehandelt: 我 steht vorn, und 把 holt das Handy deines Bruders vor das Verb."
           }
         ],
         "reshape": [
           {
-            "from": "p3-l03-s01",
-            "to": "p3-l03-s02",
+            "from": "p3-l05-s01",
+            "to": "p3-l05-s02",
             "task": "Sag es mit 被."
           },
           {
-            "from": "p3-l01-s03",
-            "to": "p3-l02-s02",
+            "from": "p3-l05-s05",
+            "to": "p3-l04-s02",
             "task": "Sag es mit 被."
           }
         ]

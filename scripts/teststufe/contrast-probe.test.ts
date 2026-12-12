@@ -32,7 +32,7 @@ const NOW = new Date('2026-12-12T10:00:00').getTime()
 describe('Gegenüberstellung in der Probe HSK 3', () => {
   it('in der Lektion: Karte, danach alle ihre Übungen', () => {
     for (const seed of [1, 2, 3]) {
-      const plan = planForLesson(course, at('p3-l03'), [], NOW, audio, seed)
+      const plan = planForLesson(course, at('p3-l05'), [], NOW, audio, seed)
       const card = plan.findIndex((e) => e.kind === 'grammar' && e.id === 'p3-g03')
       expect(card).toBeGreaterThanOrEqual(0)
       const own = contrasts(plan)
@@ -45,20 +45,20 @@ describe('Gegenüberstellung in der Probe HSK 3', () => {
 
   it('kommt wieder im Training, im Test der Einheit und in der Meisterprüfung', () => {
     for (const seed of [1, 2, 3]) {
-      expect(contrasts(planForTraining(course, course.path.slice(0, at('p3-tr01')), audio, seed)).length).toBeGreaterThan(0)
-      expect(contrasts(planForLesson(course, at('p3-l04'), [], NOW, audio, seed)).length).toBeGreaterThan(0)
-      expect(contrasts(planForMastery(course, 'p3-u01', [], audio, seed)).length).toBeGreaterThan(0)
+      expect(contrasts(planForTraining(course, course.path.slice(at('p3-l04'), at('p3-tr02')), audio, seed)).length).toBeGreaterThan(0)
+      expect(contrasts(planForLesson(course, at('p3-l06'), [], NOW, audio, seed)).length).toBeGreaterThan(0)
+      expect(contrasts(planForMastery(course, 'p3-u02', [], audio, seed)).length).toBeGreaterThan(0)
     }
   })
 
   it('vor ihrer Lektion nicht im Training', () => {
-    expect(contrasts(planForTraining(course, course.path.slice(0, at('p3-l03')), audio, 1))).toEqual([])
+    expect(contrasts(planForTraining(course, course.path.slice(at('p3-tr01') + 1, at('p3-l05')), audio, 1))).toEqual([])
   })
 
   it('unter Üben → Grammatik: alle Übungen, erst „Welcher Satz passt?“, dann „Umformen“; sie zählen für die Sätze', () => {
     const learned = learnedContent(course.path, () => 9)
     const plan = planForGrammar(course, 'p3-g03', learned, audio, 4)
     expect(plan.map((e) => e.kind)).toEqual(['fits', 'fits', 'reshape', 'reshape'])
-    expect(new Set(plan.flatMap(itemsOf))).toEqual(new Set(['s:p3-l03-s02', 's:p3-l03-s03', 's:p3-l02-s02']))
+    expect(new Set(plan.flatMap(itemsOf))).toEqual(new Set(['s:p3-l05-s02', 's:p3-l05-s03', 's:p3-l04-s02']))
   })
 })

@@ -26,6 +26,8 @@ Wie Lektionen, Sätze, Grammatik, Texte und Aussprache in Momozì 2 aufgebaut si
 | `content/aussprache.json` | Erklärkarte des freiwilligen Knotens „Aussprache“ vor Lektion 1 |
 | `content/momo.json` | Momos Hinweise |
 
+IDs beginnen mit ihrer Stufe (`h3-u01`, `h3-l01`, `h3-l01-s01`, `h3-g01`, `h3-st01`, auch Zeilen, Fragen und Aufgabensätze); die Inhaltsprüfung verlangt das für alle Dateien der Stufe außer den Gruppennamen in `word-usage.json`. Eine Stufe ohne Einheiten, wie HSK 3, bis seine erste Rolle fertig ist, zeigt die App nicht: In der Auswahl der Stufen steht sie nur unter „Lektionen folgen“. Ausprobieren lässt sich eine dritte Stufe mit `npm run dev:teststufe` (kleine Teststufe in `scripts/teststufe/hsk3/`, IDs mit `p3-`).
+
 Wörter werden überall mit ihrem Wortschlüssel angegeben: `Zeichen|Zahlen-Pinyin` in der Grundform der Wortliste, klein, ü als v, neutraler Ton 5 (`你好|ni3 hao3`, `女儿|nv3 er2`, `保罗|bao3 luo2`). Die Wörter selbst kommen aus den geprüften HSK-Listen (`public/data/words/`) oder aus `extra-words.json`.
 
 ## Prüfvermerk und Freigabe
@@ -356,7 +358,7 @@ Die meisten sind Karten zum Lesen (`isReadingCard` in `src/lib/content.ts`), ohn
 - `reshape` („Umformen“, freiwillig): Ausgangs- und Zielsatz, gebaut aus Bausteinen wie beim Satzbau. Die Wörter, die nur der Ausgangssatz hat (把), liegen als Falle mit da. Nur Paare, die in beiden Fassungen natürlich klingen.
 - Alle Sätze sind bis zum Teil der Karte eingeführt (in früheren Lektionen oder in diesem Teil). Die Karte steht unter `grammar` des Teils, wenn beide Seiten bekannt sind, und zählt nicht als neue Regel.
 - Nach der Karte kommen alle ihre Übungen; danach kehren sie wieder im Training, im Test der Einheit, in der Meisterprüfung (je höchstens zwei) und unter „Üben“ → Grammatik in der eigenen Liste „Gegenüberstellungen“. Momo erklärt beim ersten Mal (`gegenueber`, `umformen`).
-- Ausprobieren: `npm run dev:teststufe3` lädt die Probe-Einheit `scripts/teststufe/hsk3/` mit „把 oder 被?“ nach dem echten HSK 2.
+- Ausprobieren: `npm run dev:teststufe`, zweite Einheit der Teststufe HSK 3 (`scripts/teststufe/hsk3/`) mit „把 oder 被?“.
 
 **Nachschlagen und üben** (`src/lib/grammar.ts`): Unter „Üben“ → Grammatik stehen alle Punkte, deren erklärender Teil geschafft ist, im Lehrplan alle. Eine Runde zu einem Punkt (`planForGrammar` in `src/lib/lesson/setup.ts`, `planGrammar` in `src/lib/lesson/plan.ts`) nimmt seine `examples` und seine Sätze aus `grammar-practice.json`, soweit man sie im Lernpfad schon hatte und sie aus mindestens zwei Wörtern bestehen, höchstens sechs je Runde, dazu deren Lücken (`drills`). Keine Wortabfragen und keine Sprechübungen. Die Inhaltsprüfung plant für jeden Punkt die Runde gleich nach dem Teil, der ihn erklärt, und mit dem ganzen Pfad geschafft (`scripts/content/plan-rules.ts`): Sie darf nicht leer sein und hält die Regeln für Satzbau in den Runden ein.
 

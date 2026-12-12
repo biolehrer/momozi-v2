@@ -63,14 +63,12 @@ import { WordsWithForms } from './word-forms'
 import { introOrder, usageIndex, type UsageIndex, type WordUsageFile } from './word-usage'
 
 const modules = import.meta.glob('/content/**/*.json', { import: 'default' })
-// Nur im Entwicklungsserver: mit `--mode teststufe` die kleine Teststufe HSK 2 (scripts/teststufe/hsk2/) statt der
-// echten, mit `--mode teststufe3` die Probe-Einheit HSK 3 (scripts/teststufe/hsk3/, 把/被 mit Gegenüberstellung) nach
-// dem echten HSK 2, jeweils als läge sie unter content/. So lassen sich Pfad und neue Übungsarten ausprobieren, bevor
-// es echte Inhalte gibt. Im Build fallen die Zweige weg (MODE ist dort „production“).
-const probe = { teststufe: 'hsk2', teststufe3: 'hsk3' }[import.meta.env.MODE]
-if (probe)
+// Nur im Entwicklungsserver mit `--mode teststufe`: dazu die kleine Teststufe HSK 3 (scripts/teststufe/), als läge sie
+// unter content/ (sie ersetzt dort die noch leere Stufe). So lässt sich der Pfad mit drei Stufen ausprobieren, bevor es
+// echte Inhalte gibt. Im Build fällt der Zweig weg (MODE ist dort „production“).
+if (import.meta.env.MODE === 'teststufe')
   for (const [k, v] of Object.entries(import.meta.glob('/scripts/teststufe/hsk*/*.json', { import: 'default' })))
-    if (k.startsWith(`/scripts/teststufe/${probe}/`)) modules[k.replace('/scripts/teststufe/', '/content/')] = v
+    modules[k.replace('/scripts/teststufe/', '/content/')] = v
 
 export interface Course extends CourseIndex {
   /** HSK-Stufen der App (auch ohne Lektionen) */
