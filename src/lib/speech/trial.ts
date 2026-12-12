@@ -1,7 +1,6 @@
 // Versuch „Sprechen“ (#/sprechen): Übungsliste und Auswertung einer Aufnahme. Reine Rechenlogik ohne Svelte-Zustand.
-// Die Wörter stammen aus der geprüften HSK-1-Liste, die Sätze aus den Lernsätzen der Lektionen – der Versuch bringt
+// Die Wörter stammen aus der geprüften HSK-1-Liste, die Sätze aus den geprüften Lernsätzen – der Versuch bringt
 // keine neuen Inhalte mit.
-import type { PathLesson } from '../content.ts'
 import { HOP, medianF0, semitones, speechRange, trackPitch, type PitchTrack } from './pitch.ts'
 import { checkWord, type WordCheck, type WordCheckOptions } from './word-check.ts'
 
@@ -20,6 +19,7 @@ const ONE = '书|shu1 来|lai2 好|hao3 是|shi4 喝|he1 茶|cha2 我|wo3 去|qu
 /** Zweisilber: verschiedene Tonpaare, zwei mit neutralem Ton */
 const TWO =
   '你好|ni3 hao3 老师|lao3 shi1 明天|ming2 tian1 今天|jin1 tian1 米饭|mi3 fan4 电视|dian4 shi4 苹果|ping2 guo3 工作|gong1 zuo4 学校|xue2 xiao4 手机|shou3 ji1 时间|shi2 jian1 下午|xia4 wu3 谢谢|xie4 xie5 妈妈|ma1 ma5'
+const SENTENCES = ['h1-l01-s01', 'h1-l03-s01', 'h1-l03-s02', 'h1-l03-s03', 'h1-l02-s05', 'h1-l02-s03']
 
 /** Schlüssel "好|hao3" bzw. "你好|ni3 hao3" aus der Liste oben (Leerzeichen trennen Wörter, nicht Silben) */
 function keys(list: string): string[] {
@@ -29,25 +29,10 @@ function keys(list: string): string[] {
   return out
 }
 
-/** Wörter des Versuchs; Sätze kommen aus der gewählten Lektion (sentenceLessons) */
-export const TRIAL_ITEMS: Record<Exclude<TrialKind, 'sentence'>, TrialItem[]> = {
+export const TRIAL_ITEMS: Record<TrialKind, TrialItem[]> = {
   one: keys(ONE).map((id) => ({ kind: 'one', id })),
   two: keys(TWO).map((id) => ({ kind: 'two', id })),
-}
-
-export interface SentenceLesson {
-  id: string
-  /** „HSK 1 · 6. Freut mich!“ */
-  label: string
-  /** Lernsätze der Lektion */
-  sentences: string[]
-}
-
-/** Lektionen mit Lernsätzen, in Pfad-Reihenfolge (Auswahl für „Sätze“) */
-export function sentenceLessons(path: readonly Pick<PathLesson, 'id' | 'kind' | 'level' | 'number' | 'title' | 'sentences'>[]): SentenceLesson[] {
-  return path
-    .filter((l) => l.kind === 'neu' && l.sentences.length)
-    .map((l) => ({ id: l.id, label: `HSK ${l.level} · ${l.number}. ${l.title}`, sentences: [...l.sentences] }))
+  sentence: SENTENCES.map((id) => ({ kind: 'sentence', id })),
 }
 
 export interface TakeAnalysis extends Omit<WordCheck, 'ok'> {
