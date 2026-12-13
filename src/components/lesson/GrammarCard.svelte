@@ -5,8 +5,9 @@
   import GrammarText from '../GrammarText.svelte'
   import { isReadingCard } from '../../lib/content'
   import { course } from '../../lib/course.svelte'
+  import type { PinyinShow } from '../../lib/pinyin/pinyin-mode'
 
-  let { id, example, pinyin, onnext }: { id: string; example?: string; pinyin: boolean; onnext: () => void } = $props()
+  let { id, example, pinyin, onnext }: { id: string; example?: string; pinyin: PinyinShow; onnext: () => void } = $props()
 
   const point = $derived(course.data!.grammar.get(id))
   const reading = $derived(!!point && isReadingCard(point))

@@ -27,6 +27,7 @@
     onhearing,
     hearingNote = 'Nur für diese Runde, eher ein Notbehelf.',
     fixedPinyin,
+    level,
   }: {
     open?: boolean
     /** „Gerade nicht hören“ ist an */
@@ -37,6 +38,8 @@
     hearingNote?: string
     /** Abschlusstest: Pinyin ist für den Versuch fest gewählt (an oder aus) */
     fixedPinyin?: boolean
+    /** HSK-Stufe des Inhalts: Ab HSK 3 sagt der Stand von „Automatisch“, dass es strenger greift */
+    level?: number
   } = $props()
 
   const LABEL: Record<PinyinMode, string> = { immer: 'Immer', automatisch: 'Automatisch', aus: 'Aus' }
@@ -133,7 +136,7 @@
             <button role="radio" aria-checked={on} tabindex={on ? 0 : -1} onclick={() => choose(m)}>{LABEL[m]}</button>
           {/each}
         </div>
-        {#if app.settings.pinyin === 'automatisch'}<p class="status">{currentAutoStatusShort()}</p>{/if}
+        {#if app.settings.pinyin === 'automatisch'}<p class="status">{currentAutoStatusShort(level)}</p>{/if}
       {/if}
       <label class="row">
         <span class="row-text">

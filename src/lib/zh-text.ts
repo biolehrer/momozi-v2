@@ -16,7 +16,7 @@ import { inputToNumeric, normalizeNumeric, splitNumeric } from './pinyin/pinyin.
 import { plainHanzi, sentenceParts } from './sentence.ts'
 import { shifted, thirdToneSandhi } from './pinyin/tone-shift.ts'
 import { SYLLABLES } from './pinyin/syllables.ts'
-import type { Word } from './types.ts'
+import { wordKey, type Word } from './types.ts'
 
 /** Chinesische Stelle: Schriftzeichen und chinesische Satzzeichen dazwischen */
 const ZH_RUN = /([\p{Script=Han}，。？！、：；…]+)/u
@@ -354,4 +354,25 @@ export function zhTextParts(text: string, reader?: ZhReader): TextPart[] {
     else out.push({ kind: 'zh', text: piece, words: grouped(run, read) })
   }
   return out.filter((p) => p.text)
+}
+
+/**
+ * Wortschlüssel eines Worts einer chinesischen Stelle (wie in den Wortlisten), etwa für die Pinyin-Stufe je Wort.
+ * Hat die Zeichenfolge mehrere Lesungen, zählt die, deren Silben zur Stelle passen (Grundform vor Tonänderungen);
+ * undefined, wenn keine oder mehr als eine passt.
+ */
+export function wordKeyOf(chars: readonly ZhChar[], reader: ZhReader): string | undefined {
+  const han = chars.filter((c) => isHanChar(c.ch))
+  const { words } = reader.readingsOf(han.map((c) => c.ch).join(''))
+  if (words.length === 1) return wordKey(words[0])
+  const plain = (syl: string) => syl.replace(/[1-5]$/, '')
+  const said = han.map((c) => normalizeNumeric(c.base ?? c.syl))
+  const fit = (exact: boolean) =>
+    words.filter((w) => {
+      const syls = splitNumeric(normalizeNumeric(w.n))
+      return syls.length === said.length && syls.every((x, i) => (exact ? x === said[i] : plain(x) === plain(said[i])))
+    })
+  const exact = fit(true)
+  const found = exact.length ? exact : fit(false)
+  return found.length === 1 ? wordKey(found[0]) : undefined
 }

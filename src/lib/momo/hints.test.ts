@@ -107,6 +107,11 @@ describe('hintsForExercise', () => {
     expect(hintsForExercise({ kind: 'translate', id: 's1', prompt: 'audio', options: [] }, missing)).toEqual([])
   })
 
+  it('ab HSK 3 erklärt Momo die strengere Regel statt der einfachen', () => {
+    const strict = ctx({ pinyinMissing: (keys) => keys.length > 0, strict: true })
+    expect(hintsForExercise({ kind: 'word-choice', key: '电梯|dian4 ti1', mode: 'zh-de', options: [] }, strict)).toEqual(['pinyinstreng'])
+  })
+
   it('erklärt das erste Zeichen tippen; dort fehlt Pinyin mit Absicht', () => {
     const missing = ctx({ pinyinMissing: (keys) => keys.length > 0 })
     expect(hintsForExercise({ kind: 'type', key: '茶|cha2', prompt: 'de', seed: 1 }, missing)).toEqual(['tippen'])

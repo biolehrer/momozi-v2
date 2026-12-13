@@ -354,8 +354,8 @@
   let saving = $state(false)
   let error = $state('')
 
-  /** Pinyin über den Wörtern nach der Pinyin-Stufe */
-  const pinyin = $derived(currentPinyin())
+  /** Pinyin über den Wörtern nach der Pinyin-Stufe (ab HSK 3 unter „Automatisch“ strenger) */
+  const pinyin = $derived(currentPinyin(undefined, node?.level))
 
   /**
    * Erste Geschichte: Wenn der Text kommt, erklärt Momo das Lesen ohne Übersetzung und die Worthilfen; ihr Zähler bleibt
@@ -784,12 +784,12 @@
     <button class="icon-btn" aria-label="{kindName} schließen" onclick={close}><Icon name="close" /></button>
     {#if finished}
       <div class="grow"></div>
-      {#if reviewing}<QuickMenu bind:open={menuOpen} {...hearingMenu} />{/if}
+      {#if reviewing}<QuickMenu bind:open={menuOpen} {...hearingMenu} level={node?.level} />{/if}
     {:else}
       <div class="progress" role="progressbar" aria-label="Fortschritt" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(100 * share)}>
         <span style="width: {100 * share}%"></span>
       </div>
-      <QuickMenu bind:open={menuOpen} {...hearingMenu} />
+      <QuickMenu bind:open={menuOpen} {...hearingMenu} level={node?.level} />
     {/if}
   </div>
 
