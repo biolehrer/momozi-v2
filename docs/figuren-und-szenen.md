@@ -277,6 +277,9 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 | In der Bank | Gespräch „Am Bankschalter“ | Der Angestellte am Schalter liest im Pass „Hamburg“, hat dort zwei Jahre studiert und will Deutsch sprechen. Lena will Chinesisch sprechen und fragt ihn nach Hamburg; er schwärmt vom Hamburger Brot und vergisst darüber Karte und Deutsch. Zum Abschied sagen beide „Auf Wiedersehen“ auf Deutsch. |
 | Wo ist mein Fahrrad? | Geschichte „Wer hat das Fahrrad?“ | Lenas Rad ist vor dem Supermarkt weg. Abends steht es frisch gewaschen vor dem Haus: Haorans Rad war dort kaputtgegangen, er hatte es eilig und nahm Lenas. Er hatte dreimal angerufen, sie hat es nicht gehört. Lena hofft, dass sein Rad noch einmal kaputtgeht. |
 | Wo ist Norden? | Podcast „Immer nach Norden“ | Lena hat nach dem Weg gefragt und nur „东边就是东边“ gehört. Haoran gibt zu, dass er nie weiß, wo Norden ist, obwohl sein Vater Taxifahrer ist. Einmal war sein Handy leer, und er hörte „北边就是北边“; sein Vater holte ihn mit dem Auto ab. |
+| Montagmorgen | Podcast „Eine Viertelstunde“ | Haoran kommt zur Sitzung und abends zum Podcast eine Viertelstunde zu spät. Seine Uhr geht fünfzehn Minuten vor, damit er früher da ist, aber weil er das weiß, rechnet er sie zurück. Xinyi will ihm nächstes Mal eine frühere Zeit sagen, doch er hört mit; da droht sie, ihn im Büro abzuholen. |
+| Eine gute Idee | Gespräch „Besuch im Büro“ | Lena bringt Haoran das Handy, das er bei ihr und Xinyi vergessen hat. Der Chef hält sie für Haorans Freundin und freut sich für die Mutter. Anrufen kann er Haoran nicht: Das Handy hat Lena. |
+| Urlaub nehmen | Geschichte „Urlaub im Juli“ | Haoran rechnet mit einem Nein, doch der Chef sagt sofort ja. Von 老李 erfährt er, dass der Chef im Juli selbst zwei Wochen Urlaub macht. 老李 bleibt im Juli lieber da: keine Sitzungen, längerer Mittagsschlaf. |
 
 Was die HSK-3-Texte über die Figuren festlegen:
 
@@ -285,3 +288,6 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - Lenas Rad ist rot, die Freunde finden es schön. Haoran hat auch ein Rad.
 - Der Bankangestellte hat zwei Jahre in Hamburg studiert und findet Hamburger Brot besser als Pekinger.
 - Haoran findet Norden nie und schaut auf jedem Weg auf die Karte im Handy, auch auf dem Weg zu seinen Eltern. Dass sie von ihm aus im Norden wohnen, weiß er.
+- Haorans Armbanduhr geht fünfzehn Minuten vor; er hat sie so gestellt, um früher da zu sein. Weil er es weiß, rechnet er sie zurück und kommt weiter eine Viertelstunde zu spät, zur Sitzung wie zum Podcast. Der Podcast beginnt um sieben Uhr abends.
+- Haoran hat im Büro erzählt, dass seine Mutter bei jedem Anruf fragt, ob er eine Freundin hat. Der Chef hält Lena seit ihrem Besuch im Büro für Haorans Freundin und verspricht, es niemandem zu sagen.
+- Der Chef macht im Juli zwei Wochen Urlaub und ist deshalb gut gelaunt. 老李 nimmt im Juli keinen Urlaub.

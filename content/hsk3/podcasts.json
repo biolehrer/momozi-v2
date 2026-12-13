@@ -1257,6 +1257,626 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-pc03",
+      "title": "Eine Viertelstunde",
+      "scene": "Haoran kommt eine Viertelstunde zu spät zum Podcast, heute schon zum zweiten Mal.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc03-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。我们说好七点开始，浩然七点一刻才到。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我们|wo3 men5",
+            "说|shuo1",
+            "好|hao3",
+            "七|qi1",
+            "点|dian3",
+            "开始|kai1 shi3",
+            "浩然|hao4 ran2",
+            "七|qi1",
+            "点|dian3",
+            "一|yi1",
+            "刻|ke4",
+            "才|cai2",
+            "到|dao4"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 . wo3 men5/shuo1/hao3/qi1/dian3/kai1 shi3 , hao4 ran2/qi1/dian3/yi2/ke4/cai2/dao4 .",
+          "de": "Hallo zusammen! Ich bin Xinyi. Wir hatten sieben Uhr ausgemacht, Haoran war erst um Viertel nach sieben da.",
+          "lit": "Hallo alle! Ich bin Xinyi. Wir haben ausgemacht, um sieben anzufangen, Haoran kam erst um Viertel nach sieben an.",
+          "note": "说好 heißt „ausmachen, verabreden“: sagen, bis es feststeht."
+        },
+        {
+          "id": "h3-pc03-02",
+          "who": "haoran",
+          "zh": "我是浩然。对不起，对不起！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "对不起|dui4 bu5 qi3",
+            "对不起|dui4 bu5 qi3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . dui4 bu5 qi3 , dui4 bu5 qi3 !",
+          "de": "Ich bin Haoran. Entschuldigung, Entschuldigung!"
+        },
+        {
+          "id": "h3-pc03-03",
+          "who": "xinyi",
+          "zh": "你每次都迟到十五分钟。",
+          "words": [
+            "你|ni3",
+            "每|mei3",
+            "次|ci4",
+            "都|dou1",
+            "迟到|chi2 dao4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "ni2/mei3/ci4/dou1/chi2 dao4/shi2/wu3/fen1 zhong1 .",
+          "de": "Du kommst jedes Mal fünfzehn Minuten zu spät.",
+          "lit": "Du verspätest dich jedes Mal fünfzehn Minuten."
+        },
+        {
+          "id": "h3-pc03-04",
+          "who": "haoran",
+          "zh": "不是每次！……今天上午开会，我也迟到了。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "每|mei3",
+            "次|ci4",
+            "今天|jin1 tian1",
+            "上午|shang4 wu3",
+            "开会|kai1 hui4",
+            "我|wo3",
+            "也|ye3",
+            "迟到|chi2 dao4",
+            "了|le5"
+          ],
+          "spoken": "bu2/shi4/mei3/ci4 ! jin1 tian1/shang4 wu3/kai1 hui4 , wo2/ye3/chi2 dao4/le5 .",
+          "de": "Nicht jedes Mal! … Heute Vormittag bei der Sitzung war ich auch zu spät.",
+          "lit": "Nicht jedes Mal! … Heute Vormittag hatten wir Sitzung, ich habe mich auch verspätet."
+        },
+        {
+          "id": "h3-pc03-05",
+          "who": "xinyi",
+          "zh": "你们的会议是几点开始的？",
+          "words": [
+            "你们|ni3 men5",
+            "的|de5",
+            "会议|hui4 yi4",
+            "是|shi4",
+            "几|ji3",
+            "点|dian3",
+            "开始|kai1 shi3",
+            "的|de5"
+          ],
+          "spoken": "ni3 men5/de5/hui4 yi4/shi4/ji2/dian3/kai1 shi3/de5 ?",
+          "de": "Um wie viel Uhr hat eure Sitzung angefangen?",
+          "lit": "Eure Sitzung, um wie viel Uhr war es, dass sie anfing?"
+        },
+        {
+          "id": "h3-pc03-06",
+          "who": "haoran",
+          "zh": "九点一刻。我九点半才到，经理七点半就来了。",
+          "words": [
+            "九|jiu3",
+            "点|dian3",
+            "一|yi1",
+            "刻|ke4",
+            "我|wo3",
+            "九|jiu3",
+            "点|dian3",
+            "半|ban4",
+            "才|cai2",
+            "到|dao4",
+            "经理|jing1 li3",
+            "七|qi1",
+            "点|dian3",
+            "半|ban4",
+            "就|jiu4",
+            "来|lai2",
+            "了|le5"
+          ],
+          "spoken": "jiu2/dian3/yi2/ke4 . wo2/jiu2/dian3/ban4/cai2/dao4 , jing1 li3/qi1/dian3/ban4/jiu4/lai2/le5 .",
+          "de": "Um Viertel nach neun. Ich war erst um halb zehn da, der Chef schon um halb acht.",
+          "lit": "Viertel nach neun. Ich kam erst um halb zehn an, der Chef war schon um halb acht gekommen."
+        },
+        {
+          "id": "h3-pc03-07",
+          "who": "xinyi",
+          "zh": "经理说什么了？",
+          "words": [
+            "经理|jing1 li3",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "jing1 li3/shuo1/shen2 me5/le5 ?",
+          "de": "Was hat der Chef gesagt?"
+        },
+        {
+          "id": "h3-pc03-08",
+          "who": "haoran",
+          "zh": "他没说话，看了看手表。",
+          "words": [
+            "他|ta1",
+            "没|mei2",
+            "说话|shuo1 hua4",
+            "看|kan4",
+            "了|le5",
+            "看|kan4",
+            "手表|shou3 biao3"
+          ],
+          "spoken": "ta1/mei2/shuo1 hua4 , kan4/le5/kan4/shou2 biao3 .",
+          "de": "Er hat nichts gesagt und auf die Uhr geschaut.",
+          "lit": "Er sprach nicht, er schaute kurz auf die Armbanduhr."
+        },
+        {
+          "id": "h3-pc03-09",
+          "who": "xinyi",
+          "zh": "你没有手表吗？",
+          "words": [
+            "你|ni3",
+            "没有|mei2 you3",
+            "手表|shou3 biao3",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/mei2 you2/shou2 biao3/ma5 ?",
+          "de": "Hast du keine Uhr?",
+          "lit": "Hast du keine Armbanduhr?"
+        },
+        {
+          "id": "h3-pc03-10",
+          "who": "haoran",
+          "zh": "有啊！我的手表比北京时间快十五分钟。",
+          "words": [
+            "有|you3",
+            "啊|a5",
+            "我|wo3",
+            "的|de5",
+            "手表|shou3 biao3",
+            "比|bi3",
+            "北京|bei3 jing1",
+            "时间|shi2 jian1",
+            "快|kuai4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "you3/a5 ! wo3/de5/shou2 biao2/bi2/bei3 jing1/shi2 jian1/kuai4/shi2/wu3/fen1 zhong1 .",
+          "de": "Doch! Meine Uhr ist der Pekinger Zeit fünfzehn Minuten voraus.",
+          "lit": "Habe ich! Meine Armbanduhr ist fünfzehn Minuten schneller als die Pekinger Zeit.",
+          "note": "北京时间, die Pekinger Zeit, gilt in ganz China. 手表快十五分钟 heißt: Die Uhr geht fünfzehn Minuten vor."
+        },
+        {
+          "id": "h3-pc03-11",
+          "who": "xinyi",
+          "zh": "快十五分钟？坏了吗？",
+          "words": [
+            "快|kuai4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "坏|huai4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "kuai4/shi2/wu3/fen1 zhong1 ? huai4/le5/ma5 ?",
+          "de": "Fünfzehn Minuten vor? Ist sie kaputt?"
+        },
+        {
+          "id": "h3-pc03-12",
+          "who": "haoran",
+          "zh": "没坏。我想每天早到十五分钟。",
+          "words": [
+            "没|mei2",
+            "坏|huai4",
+            "我|wo3",
+            "想|xiang3",
+            "每|mei3",
+            "天|tian1",
+            "早|zao3",
+            "到|dao4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "mei2/huai4 . wo2/xiang2/mei3/tian1/zao3/dao4/shi2/wu3/fen1 zhong1 .",
+          "de": "Nein. Ich will jeden Tag fünfzehn Minuten früher da sein.",
+          "lit": "Nicht kaputt. Ich möchte jeden Tag fünfzehn Minuten früh ankommen."
+        },
+        {
+          "id": "h3-pc03-13",
+          "who": "xinyi",
+          "zh": "那你今天为什么迟到了两次？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "今天|jin1 tian1",
+            "为什么|wei4 shen2 me5",
+            "迟到|chi2 dao4",
+            "了|le5",
+            "两|liang3",
+            "次|ci4"
+          ],
+          "spoken": "na4/ni3/jin1 tian1/wei4 shen2 me5/chi2 dao4/le5/liang3/ci4 ?",
+          "de": "Und warum warst du dann heute zweimal zu spät?",
+          "lit": "Dann, warum hast du dich heute zweimal verspätet?"
+        },
+        {
+          "id": "h3-pc03-14",
+          "who": "haoran",
+          "zh": "因为我知道它快十五分钟啊！",
+          "words": [
+            "因为|yin1 wei4",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "它|ta1",
+            "快|kuai4",
+            "十|shi2",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "啊|a5"
+          ],
+          "spoken": "yin1 wei4/wo3/zhi1 dao4/ta1/kuai4/shi2/wu3/fen1 zhong1/a5 !",
+          "de": "Weil ich weiß, dass sie fünfzehn Minuten vorgeht!",
+          "lit": "Weil ich weiß, dass sie fünfzehn Minuten schnell ist!"
+        },
+        {
+          "id": "h3-pc03-15",
+          "who": "xinyi",
+          "zh": "什么意思？",
+          "words": [
+            "什么|shen2 me5",
+            "意思|yi4 si5"
+          ],
+          "spoken": "shen2 me5/yi4 si5 ?",
+          "de": "Wie meinst du das?",
+          "lit": "Was ist die Bedeutung?"
+        },
+        {
+          "id": "h3-pc03-16",
+          "who": "haoran",
+          "zh": "我看手表，九点了。但是我知道，现在是八点三刻，我还有半个小时！",
+          "words": [
+            "我|wo3",
+            "看|kan4",
+            "手表|shou3 biao3",
+            "九|jiu3",
+            "点|dian3",
+            "了|le5",
+            "但是|dan4 shi4",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "现在|xian4 zai4",
+            "是|shi4",
+            "八|ba1",
+            "点|dian3",
+            "三|san1",
+            "刻|ke4",
+            "我|wo3",
+            "还|hai2",
+            "有|you3",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "wo3/kan4/shou2 biao3 , jiu2/dian3/le5 . dan4 shi4/wo3/zhi1 dao4 , xian4 zai4/shi4/ba1/dian3/san1/ke4 , wo3/hai2/you3/ban4/ge5/xiao3 shi2 !",
+          "de": "Ich schaue auf die Uhr: neun. Aber ich weiß, jetzt ist es Viertel vor neun, ich habe noch eine halbe Stunde!",
+          "lit": "Ich schaue auf die Uhr, es ist neun geworden. Aber ich weiß, jetzt ist es Viertel vor neun, ich habe noch eine halbe Stunde!"
+        },
+        {
+          "id": "h3-pc03-17",
+          "who": "xinyi",
+          "zh": "好，那下次我跟你说，我们六点三刻开始。",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "下|xia4",
+            "次|ci4",
+            "我|wo3",
+            "跟|gen1",
+            "你|ni3",
+            "说|shuo1",
+            "我们|wo3 men5",
+            "六|liu4",
+            "点|dian3",
+            "三|san1",
+            "刻|ke4",
+            "开始|kai1 shi3"
+          ],
+          "spoken": "hao3 , na4/xia4/ci4/wo3/gen1/ni3/shuo1 , wo3 men5/liu4/dian3/san1/ke4/kai1 shi3 .",
+          "de": "Gut, dann sage ich dir nächstes Mal, wir fangen um Viertel vor sieben an."
+        },
+        {
+          "id": "h3-pc03-18",
+          "who": "haoran",
+          "zh": "欣怡，我就在这儿。你说的，我都听见了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "就|jiu4",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "我|wo3",
+            "都|dou1",
+            "听见|ting1 jian4",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2 , wo3/jiu4/zai4/zhe4 r5 . ni3/shuo1/de5 , wo3/dou1/ting1 jian4/le5 .",
+          "de": "Xinyi, ich bin direkt hier. Was du gesagt hast, habe ich alles gehört.",
+          "lit": "Xinyi, ich bin genau hier. Was du gesagt hast, habe ich alles gehört."
+        },
+        {
+          "id": "h3-pc03-19",
+          "who": "xinyi",
+          "zh": "好吧。那下次六点三刻，我去你的办公室找你！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "那|na4",
+            "下|xia4",
+            "次|ci4",
+            "六|liu4",
+            "点|dian3",
+            "三|san1",
+            "刻|ke4",
+            "我|wo3",
+            "去|qu4",
+            "你|ni3",
+            "的|de5",
+            "办公室|ban4 gong1 shi4",
+            "找|zhao3",
+            "你|ni3"
+          ],
+          "spoken": "hao3/ba5 . na4/xia4/ci4/liu4/dian3/san1/ke4 , wo3/qu4/ni3/de5/ban4 gong1 shi4/zhao2/ni3 !",
+          "de": "Na gut. Dann komme ich nächstes Mal um Viertel vor sieben zu dir ins Büro!",
+          "lit": "Na gut. Dann gehe ich nächstes Mal um Viertel vor sieben in dein Büro, dich suchen!"
+        },
+        {
+          "id": "h3-pc03-20",
+          "who": "haoran",
+          "zh": "别别别！我还是早一点儿来吧。大家再见！",
+          "words": [
+            "别|bie2",
+            "别|bie2",
+            "别|bie2",
+            "我|wo3",
+            "还是|hai2 shi5",
+            "早|zao3",
+            "一点儿|yi4 dian3 r5",
+            "来|lai2",
+            "吧|ba5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "bie2/bie2/bie2 ! wo3/hai2 shi5/zao3/yi4 dian3 r5/lai2/ba5 . da4 jia1/zai4 jian4 !",
+          "de": "Bloß nicht! Ich komme lieber etwas früher. Tschüss, alle zusammen!",
+          "lit": "Nicht, nicht, nicht! Ich komme doch lieber ein bisschen früher. Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann ist Haoran heute zum Podcast gekommen?",
+          "options": [
+            "um Viertel nach sieben",
+            "um sieben",
+            "um Viertel vor sieben"
+          ],
+          "answer": 0,
+          "at": "h3-pc03-01"
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc03-06",
+          "gap": 14,
+          "wrong": [
+            "才|cai2",
+            "再|zai4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc03-05",
+          "at": "h3-pc03-08",
+          "q": {
+            "id": "h3-pc03-q1",
+            "zh": "浩然开会迟到了，经理做了什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "开会|kai1 hui4",
+              "迟到|chi2 dao4",
+              "了|le5",
+              "经理|jing1 li3",
+              "做|zuo4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/kai1 hui4/chi2 dao4/le5 , jing1 li3/zuo4/le5/shen2 me5 ?",
+            "de": "Haoran kam zu spät zur Sitzung. Was hat der Chef gemacht?"
+          },
+          "options": [
+            {
+              "id": "h3-pc03-q1a",
+              "zh": "他看了看手表。",
+              "words": [
+                "他|ta1",
+                "看|kan4",
+                "了|le5",
+                "看|kan4",
+                "手表|shou3 biao3"
+              ],
+              "spoken": "ta1/kan4/le5/kan4/shou2 biao3 .",
+              "de": "Er hat auf die Uhr geschaut."
+            },
+            {
+              "id": "h3-pc03-q1b",
+              "zh": "他给浩然打了电话。",
+              "words": [
+                "他|ta1",
+                "给|gei3",
+                "浩然|hao4 ran2",
+                "打|da3",
+                "了|le5",
+                "电话|dian4 hua4"
+              ],
+              "spoken": "ta1/gei3/hao4 ran2/da3/le5/dian4 hua4 .",
+              "de": "Er hat Haoran angerufen."
+            },
+            {
+              "id": "h3-pc03-q1c",
+              "zh": "他让浩然回家。",
+              "words": [
+                "他|ta1",
+                "让|rang4",
+                "浩然|hao4 ran2",
+                "回|hui2",
+                "家|jia1"
+              ],
+              "spoken": "ta1/rang4/hao4 ran2/hui2/jia1 .",
+              "de": "Er hat Haoran nach Hause geschickt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h3-pc03-09"
+        },
+        {
+          "q": "Warum geht Haorans Uhr fünfzehn Minuten vor?",
+          "options": [
+            "Er will jeden Tag früher da sein.",
+            "Sie ist kaputt.",
+            "Xinyi hat sie so eingestellt."
+          ],
+          "answer": 0,
+          "at": "h3-pc03-12"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc03-02",
+            "h3-pc03-07",
+            "h3-pc03-11",
+            "h3-pc03-15"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc03-13",
+          "at": "h3-pc03-16",
+          "q": {
+            "id": "h3-pc03-q2",
+            "zh": "浩然的手表快十五分钟，他为什么还迟到？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "手表|shou3 biao3",
+              "快|kuai4",
+              "十|shi2",
+              "五|wu3",
+              "分钟|fen1 zhong1",
+              "他|ta1",
+              "为什么|wei4 shen2 me5",
+              "还|hai2",
+              "迟到|chi2 dao4"
+            ],
+            "spoken": "hao4 ran2/de5/shou2 biao3/kuai4/shi2/wu3/fen1 zhong1 , ta1/wei4 shen2 me5/hai2/chi2 dao4 ?",
+            "de": "Haorans Uhr geht fünfzehn Minuten vor. Warum kommt er trotzdem zu spät?"
+          },
+          "options": [
+            {
+              "id": "h3-pc03-q2a",
+              "zh": "他知道手表快，所以觉得还不晚。",
+              "words": [
+                "他|ta1",
+                "知道|zhi1 dao4",
+                "手表|shou3 biao3",
+                "快|kuai4",
+                "所以|suo3 yi3",
+                "觉得|jue2 de5",
+                "还|hai2",
+                "不|bu4",
+                "晚|wan3"
+              ],
+              "spoken": "ta1/zhi1 dao4/shou2 biao3/kuai4 , suo2 yi3/jue2 de5/hai2/bu4/wan3 .",
+              "de": "Er weiß, dass die Uhr vorgeht, deshalb denkt er, es ist noch nicht spät."
+            },
+            {
+              "id": "h3-pc03-q2b",
+              "zh": "他的手表坏了。",
+              "words": [
+                "他|ta1",
+                "的|de5",
+                "手表|shou3 biao3",
+                "坏|huai4",
+                "了|le5"
+              ],
+              "spoken": "ta1/de5/shou2 biao3/huai4/le5 .",
+              "de": "Seine Uhr ist kaputt."
+            },
+            {
+              "id": "h3-pc03-q2c",
+              "zh": "他没有手表。",
+              "words": [
+                "他|ta1",
+                "没有|mei2 you3",
+                "手表|shou3 biao3"
+              ],
+              "spoken": "ta1/mei2 you2/shou2 biao3 .",
+              "de": "Er hat keine Uhr."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will Xinyi nächstes Mal machen?",
+          "options": [
+            "um Viertel vor sieben in Haorans Büro kommen",
+            "Haoran eine neue Uhr kaufen",
+            "den Podcast allein machen"
+          ],
+          "answer": 0,
+          "at": "h3-pc03-19"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-pc03-17",
+            "h3-pc03-18",
+            "h3-pc03-19"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

@@ -2638,6 +2638,16 @@
           }
         },
         {
+          "id": "h3-pc03",
+          "title": "Eine Viertelstunde",
+          "goal": "Du hörst, wie Xinyi und Haoran über Haorans Verspätungen reden, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
           "id": "h3-l11",
           "title": "Der Computer streikt",
           "goal": "Du kannst über Computer und E-Mails sprechen, sagen, ob etwas geht, und mit 不是 … 吗 nachhaken.",
@@ -3082,6 +3092,16 @@
           }
         },
         {
+          "id": "h3-cv03",
+          "title": "Besuch im Büro",
+          "goal": "Du spielst Lena und bringst Haoran sein Handy ins Büro.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
           "id": "h3-l13",
           "title": "Urlaub nehmen",
           "goal": "Du kannst sagen, dass es Zeit für etwas ist, um Urlaub bitten und Bedingungen und Steigerungen ausdrücken.",
@@ -3323,6 +3343,16 @@
           }
         },
         {
+          "id": "h3-st03",
+          "title": "Urlaub im Juli",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
           "id": "h3-t03",
           "title": "Test: In Haorans Firma",
           "goal": "Du zeigst, dass du über Kollegen und Sitzungen sprichst, Computerprobleme schilderst, Lösungen findest und Urlaub planst.",
@@ -3419,7 +3449,7 @@
         },
         {
           "id": "h3-u03-zeichen",
-          "after": "h3-l13"
+          "after": "h3-st03"
         }
       ]
     }
