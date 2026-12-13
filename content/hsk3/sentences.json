@@ -1,4 +1,3448 @@
 {
   "level": 3,
-  "sentences": []
+  "sentences": [
+    {
+      "id": "h3-l01-s01",
+      "zh": "我们在找房子。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "找|zhao3",
+        "房子|fang2 zi5"
+      ],
+      "spoken": "wo3 men5/zai4/zhao3/fang2 zi5 .",
+      "de": "Wir suchen eine Wohnung."
+    },
+    {
+      "id": "h3-l01-s02",
+      "zh": "这个房子在五层。",
+      "words": [
+        "这个|zhe4 ge5",
+        "房子|fang2 zi5",
+        "在|zai4",
+        "五|wu3",
+        "层|ceng2"
+      ],
+      "spoken": "zhe4 ge5/fang2 zi5/zai4/wu3/ceng2 .",
+      "de": "Diese Wohnung ist im vierten Stock.",
+      "lit": "Diese Wohnung ist im 5. Geschoss."
+    },
+    {
+      "id": "h3-l01-s03",
+      "zh": "楼里有电梯吗？",
+      "words": [
+        "楼|lou2",
+        "里|li3",
+        "有|you3",
+        "电梯|dian4 ti1",
+        "吗|ma5"
+      ],
+      "spoken": "lou2/li5/you3/dian4 ti1/ma5 ?",
+      "de": "Gibt es im Haus einen Aufzug?"
+    },
+    {
+      "id": "h3-l01-s04",
+      "zh": "小区里有很多楼。",
+      "words": [
+        "小区|xiao3 qu1",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "楼|lou2"
+      ],
+      "spoken": "xiao3 qu1/li5/you2/hen3/duo1/lou2 .",
+      "de": "In der Wohnanlage stehen viele Häuser."
+    },
+    {
+      "id": "h3-l01-s05",
+      "zh": "我们坐电梯上去吧。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "电梯|dian4 ti1",
+        "上去|shang4 qu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zuo4/dian4 ti1/shang4 qu5/ba5 .",
+      "de": "Lass uns mit dem Aufzug hochfahren."
+    },
+    {
+      "id": "h3-l01-s06",
+      "zh": "这个楼有二十层。",
+      "words": [
+        "这个|zhe4 ge5",
+        "楼|lou2",
+        "有|you3",
+        "二|er4",
+        "十|shi2",
+        "层|ceng2"
+      ],
+      "spoken": "zhe4 ge5/lou2/you3/er4/shi2/ceng2 .",
+      "de": "Dieses Haus hat zwanzig Stockwerke."
+    },
+    {
+      "id": "h3-l01-s07",
+      "zh": "房子在几层？",
+      "words": [
+        "房子|fang2 zi5",
+        "在|zai4",
+        "几|ji3",
+        "层|ceng2"
+      ],
+      "spoken": "fang2 zi5/zai4/ji3/ceng2 ?",
+      "de": "In welchem Stock ist die Wohnung?"
+    },
+    {
+      "id": "h3-l01-v01",
+      "zh": "这个房子在三层。",
+      "words": [
+        "这个|zhe4 ge5",
+        "房子|fang2 zi5",
+        "在|zai4",
+        "三|san1",
+        "层|ceng2"
+      ],
+      "spoken": "zhe4 ge5/fang2 zi5/zai4/san1/ceng2 .",
+      "de": "Diese Wohnung ist im zweiten Stock.",
+      "lit": "Diese Wohnung ist im 3. Geschoss.",
+      "of": "h3-l01-s02"
+    },
+    {
+      "id": "h3-l01-v02",
+      "zh": "小区里有很多人。",
+      "words": [
+        "小区|xiao3 qu1",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2"
+      ],
+      "spoken": "xiao3 qu1/li5/you2/hen3/duo1/ren2 .",
+      "de": "In der Wohnanlage sind viele Leute.",
+      "of": "h3-l01-s04"
+    },
+    {
+      "id": "h3-l01-v03",
+      "zh": "我们坐电梯下去吧。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "电梯|dian4 ti1",
+        "下去|xia4 qu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zuo4/dian4 ti1/xia4 qu5/ba5 .",
+      "de": "Lass uns mit dem Aufzug runterfahren.",
+      "of": "h3-l01-s05"
+    },
+    {
+      "id": "h3-l01-s08",
+      "zh": "附近有超市吗？",
+      "words": [
+        "附近|fu4 jin4",
+        "有|you3",
+        "超市|chao1 shi4",
+        "吗|ma5"
+      ],
+      "spoken": "fu4 jin4/you3/chao1 shi4/ma5 ?",
+      "de": "Gibt es in der Nähe einen Supermarkt?"
+    },
+    {
+      "id": "h3-l01-s09",
+      "zh": "小区附近有地铁站。",
+      "words": [
+        "小区|xiao3 qu1",
+        "附近|fu4 jin4",
+        "有|you3",
+        "地铁|di4 tie3",
+        "站|zhan4"
+      ],
+      "spoken": "xiao3 qu1/fu4 jin4/you3/di4 tie3/zhan4 .",
+      "de": "In der Nähe der Wohnanlage gibt es eine U-Bahn-Station."
+    },
+    {
+      "id": "h3-l01-s10",
+      "zh": "这儿很安静。",
+      "words": [
+        "这儿|zhe4 r5",
+        "很|hen3",
+        "安静|an1 jing4"
+      ],
+      "spoken": "zhe4 r5/hen3/an1 jing4 .",
+      "de": "Hier ist es ruhig."
+    },
+    {
+      "id": "h3-l01-s11",
+      "zh": "小区离学校很近，很方便。",
+      "words": [
+        "小区|xiao3 qu1",
+        "离|li2",
+        "学校|xue2 xiao4",
+        "很|hen3",
+        "近|jin4",
+        "很|hen3",
+        "方便|fang1 bian4"
+      ],
+      "spoken": "xiao3 qu1/li2/xue2 xiao4/hen3/jin4 , hen3/fang1 bian4 .",
+      "de": "Die Wohnanlage liegt nah an der Uni, das ist praktisch."
+    },
+    {
+      "id": "h3-l01-s12",
+      "zh": "学校就在附近。",
+      "words": [
+        "学校|xue2 xiao4",
+        "就|jiu4",
+        "在|zai4",
+        "附近|fu4 jin4"
+      ],
+      "spoken": "xue2 xiao4/jiu4/zai4/fu4 jin4 .",
+      "de": "Die Uni ist gleich in der Nähe."
+    },
+    {
+      "id": "h3-l01-s13",
+      "zh": "晚上这儿安静吗？",
+      "words": [
+        "晚上|wan3 shang5",
+        "这儿|zhe4 r5",
+        "安静|an1 jing4",
+        "吗|ma5"
+      ],
+      "spoken": "wan3 shang5/zhe4 r5/an1 jing4/ma5 ?",
+      "de": "Ist es hier abends ruhig?"
+    },
+    {
+      "id": "h3-l01-s14",
+      "zh": "附近有很多饭馆。",
+      "words": [
+        "附近|fu4 jin4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "fu4 jin4/you2/hen3/duo1/fan4 guan3 .",
+      "de": "In der Nähe gibt es viele Restaurants."
+    },
+    {
+      "id": "h3-l01-v04",
+      "zh": "附近有医院吗？",
+      "words": [
+        "附近|fu4 jin4",
+        "有|you3",
+        "医院|yi1 yuan4",
+        "吗|ma5"
+      ],
+      "spoken": "fu4 jin4/you3/yi1 yuan4/ma5 ?",
+      "de": "Gibt es in der Nähe ein Krankenhaus?",
+      "of": "h3-l01-s08"
+    },
+    {
+      "id": "h3-l01-v05",
+      "zh": "房间里很安静。",
+      "words": [
+        "房间|fang2 jian1",
+        "里|li3",
+        "很|hen3",
+        "安静|an1 jing4"
+      ],
+      "spoken": "fang2 jian1/li5/hen3/an1 jing4 .",
+      "de": "Im Zimmer ist es ruhig.",
+      "of": "h3-l01-s10"
+    },
+    {
+      "id": "h3-l01-s15",
+      "zh": "这个房子比较大。",
+      "words": [
+        "这个|zhe4 ge5",
+        "房子|fang2 zi5",
+        "比较|bi3 jiao4",
+        "大|da4"
+      ],
+      "spoken": "zhe4 ge5/fang2 zi5/bi3 jiao4/da4 .",
+      "de": "Diese Wohnung ist relativ groß."
+    },
+    {
+      "id": "h3-l01-s16",
+      "zh": "房间挺大的。",
+      "words": [
+        "房间|fang2 jian1",
+        "挺|ting3",
+        "大|da4",
+        "的|de5"
+      ],
+      "spoken": "fang2 jian1/ting3/da4/de5 .",
+      "de": "Die Zimmer sind ziemlich groß."
+    },
+    {
+      "id": "h3-l01-s17",
+      "zh": "这儿特别安静。",
+      "words": [
+        "这儿|zhe4 r5",
+        "特别|te4 bie2",
+        "安静|an1 jing4"
+      ],
+      "spoken": "zhe4 r5/te4 bie2/an1 jing4 .",
+      "de": "Hier ist es besonders ruhig."
+    },
+    {
+      "id": "h3-l01-s18",
+      "zh": "电梯有些慢。",
+      "words": [
+        "电梯|dian4 ti1",
+        "有些|you3 xie1",
+        "慢|man4"
+      ],
+      "spoken": "dian4 ti1/you3 xie1/man4 .",
+      "de": "Der Aufzug ist etwas langsam."
+    },
+    {
+      "id": "h3-l01-s19",
+      "zh": "我特别喜欢这个房间。",
+      "words": [
+        "我|wo3",
+        "特别|te4 bie2",
+        "喜欢|xi3 huan5",
+        "这个|zhe4 ge5",
+        "房间|fang2 jian1"
+      ],
+      "spoken": "wo3/te4 bie2/xi3 huan5/zhe4 ge5/fang2 jian1 .",
+      "de": "Dieses Zimmer gefällt mir besonders gut."
+    },
+    {
+      "id": "h3-l01-s20",
+      "zh": "这个小区挺漂亮的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "小区|xiao3 qu1",
+        "挺|ting3",
+        "漂亮|piao4 liang5",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/xiao3 qu1/ting3/piao4 liang5/de5 .",
+      "de": "Diese Wohnanlage ist ziemlich schön."
+    },
+    {
+      "id": "h3-l01-s21",
+      "zh": "房子有些贵。",
+      "words": [
+        "房子|fang2 zi5",
+        "有些|you3 xie1",
+        "贵|gui4"
+      ],
+      "spoken": "fang2 zi5/you3 xie1/gui4 .",
+      "de": "Die Wohnung ist etwas teuer."
+    },
+    {
+      "id": "h3-l01-v06",
+      "zh": "这个房间比较小。",
+      "words": [
+        "这个|zhe4 ge5",
+        "房间|fang2 jian1",
+        "比较|bi3 jiao4",
+        "小|xiao3"
+      ],
+      "spoken": "zhe4 ge5/fang2 jian1/bi3 jiao4/xiao3 .",
+      "de": "Dieses Zimmer ist relativ klein.",
+      "of": "h3-l01-s15"
+    },
+    {
+      "id": "h3-l01-s22",
+      "zh": "晚上很多人在小区里跳舞。",
+      "words": [
+        "晚上|wan3 shang5",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "在|zai4",
+        "小区|xiao3 qu1",
+        "里|li3",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "wan3 shang5/hen3/duo1/ren2/zai4/xiao3 qu1/li5/tiao4 wu3 .",
+      "de": "Abends tanzen viele Leute in der Wohnanlage."
+    },
+    {
+      "id": "h3-l01-s23",
+      "zh": "房子在三号楼。",
+      "words": [
+        "房子|fang2 zi5",
+        "在|zai4",
+        "三|san1",
+        "号|hao4",
+        "楼|lou2"
+      ],
+      "spoken": "fang2 zi5/zai4/san1/hao4/lou2 .",
+      "de": "Die Wohnung ist in Haus 3."
+    },
+    {
+      "id": "h3-l01-s24",
+      "zh": "小区门口有一家超市。",
+      "words": [
+        "小区|xiao3 qu1",
+        "门口|men2 kou3",
+        "有|you3",
+        "一|yi1",
+        "家|jia1",
+        "超市|chao1 shi4"
+      ],
+      "spoken": "xiao3 qu1/men2 kou2/you3/yi4/jia1/chao1 shi4 .",
+      "de": "Am Eingang der Wohnanlage gibt es einen Supermarkt."
+    },
+    {
+      "id": "h3-l01-s25",
+      "zh": "小区里很安静，也很漂亮。",
+      "words": [
+        "小区|xiao3 qu1",
+        "里|li3",
+        "很|hen3",
+        "安静|an1 jing4",
+        "也|ye3",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "xiao3 qu1/li5/hen3/an1 jing4 , ye2/hen3/piao4 liang5 .",
+      "de": "In der Wohnanlage ist es ruhig und auch schön."
+    },
+    {
+      "id": "h3-l01-s26",
+      "zh": "小区里有一个小广场。",
+      "words": [
+        "小区|xiao3 qu1",
+        "里|li3",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "小|xiao3",
+        "广场|guang3 chang3"
+      ],
+      "spoken": "xiao3 qu1/li5/you3/yi2/ge5/xiao2/guang2 chang3 .",
+      "de": "In der Wohnanlage gibt es einen kleinen Platz."
+    },
+    {
+      "id": "h3-l01-v09",
+      "zh": "早上很多人在小区里跑步。",
+      "words": [
+        "早上|zao3 shang5",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "在|zai4",
+        "小区|xiao3 qu1",
+        "里|li3",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "zao3 shang5/hen3/duo1/ren2/zai4/xiao3 qu1/li5/pao3 bu4 .",
+      "de": "Morgens laufen viele Leute in der Wohnanlage.",
+      "of": "h3-l01-s22"
+    },
+    {
+      "id": "h3-l01-v10",
+      "zh": "房子在八号楼。",
+      "words": [
+        "房子|fang2 zi5",
+        "在|zai4",
+        "八|ba1",
+        "号|hao4",
+        "楼|lou2"
+      ],
+      "spoken": "fang2 zi5/zai4/ba1/hao4/lou2 .",
+      "de": "Die Wohnung ist in Haus 8.",
+      "of": "h3-l01-s23"
+    },
+    {
+      "id": "h3-l01-v07",
+      "zh": "房子挺新的。",
+      "words": [
+        "房子|fang2 zi5",
+        "挺|ting3",
+        "新|xin1",
+        "的|de5"
+      ],
+      "spoken": "fang2 zi5/ting3/xin1/de5 .",
+      "de": "Die Wohnung ist ziemlich neu.",
+      "of": "h3-l01-s16"
+    },
+    {
+      "id": "h3-l01-s27",
+      "zh": "咱们一起住吧！",
+      "words": [
+        "咱们|zan2 men5",
+        "一起|yi4 qi3",
+        "住|zhu4",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/yi4 qi3/zhu4/ba5 !",
+      "de": "Lass uns zusammen wohnen!"
+    },
+    {
+      "id": "h3-l01-s28",
+      "zh": "咱们问问别人吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "问问|wen4 wen5",
+        "别人|bie2 ren2",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/wen4 wen5/bie2 ren2/ba5 .",
+      "de": "Lass uns andere fragen."
+    },
+    {
+      "id": "h3-l01-s29",
+      "zh": "保罗，我们在看房子。",
+      "words": [
+        "保罗|bao3 luo2",
+        "我们|wo3 men5",
+        "在|zai4",
+        "看|kan4",
+        "房子|fang2 zi5"
+      ],
+      "spoken": "bao3 luo2 , wo3 men5/zai4/kan4/fang2 zi5 .",
+      "de": "Paul, wir sehen uns gerade eine Wohnung an."
+    },
+    {
+      "id": "h3-l01-s30",
+      "zh": "别人也想要这个房子。",
+      "words": [
+        "别人|bie2 ren2",
+        "也|ye3",
+        "想|xiang3",
+        "要|yao4",
+        "这个|zhe4 ge5",
+        "房子|fang2 zi5"
+      ],
+      "spoken": "bie2 ren2/ye2/xiang3/yao4/zhe4 ge5/fang2 zi5 .",
+      "de": "Andere wollen diese Wohnung auch."
+    },
+    {
+      "id": "h3-l01-s31",
+      "zh": "咱们什么时候再来？",
+      "words": [
+        "咱们|zan2 men5",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "再|zai4",
+        "来|lai2"
+      ],
+      "spoken": "zan2 men5/shen2 me5/shi2 hou5/zai4/lai2 ?",
+      "de": "Wann kommen wir wieder?"
+    },
+    {
+      "id": "h3-l01-s32",
+      "zh": "别人都说这儿很好。",
+      "words": [
+        "别人|bie2 ren2",
+        "都|dou1",
+        "说|shuo1",
+        "这儿|zhe4 r5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "bie2 ren2/dou1/shuo1/zhe4 r5/hen2/hao3 .",
+      "de": "Alle anderen sagen, dass es hier gut ist."
+    },
+    {
+      "id": "h3-l01-s33",
+      "zh": "浩然，我们想一起住。",
+      "words": [
+        "浩然|hao4 ran2",
+        "我们|wo3 men5",
+        "想|xiang3",
+        "一起|yi4 qi3",
+        "住|zhu4"
+      ],
+      "spoken": "hao4 ran2 , wo3 men5/xiang3/yi4 qi3/zhu4 .",
+      "de": "Haoran, wir möchten zusammen wohnen."
+    },
+    {
+      "id": "h3-l01-v11",
+      "zh": "咱们一起找房子吧！",
+      "words": [
+        "咱们|zan2 men5",
+        "一起|yi4 qi3",
+        "找|zhao3",
+        "房子|fang2 zi5",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/yi4 qi2/zhao3/fang2 zi5/ba5 !",
+      "de": "Lass uns zusammen eine Wohnung suchen!",
+      "of": "h3-l01-s27"
+    },
+    {
+      "id": "h3-l01-v12",
+      "zh": "咱们问问保罗吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "问问|wen4 wen5",
+        "保罗|bao3 luo2",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/wen4 wen5/bao3 luo2/ba5 .",
+      "de": "Lass uns Paul fragen.",
+      "of": "h3-l01-s28"
+    },
+    {
+      "id": "h3-l01-s34",
+      "zh": "这个房子挺好的，咱们住这儿吧。",
+      "words": [
+        "这个|zhe4 ge5",
+        "房子|fang2 zi5",
+        "挺|ting3",
+        "好|hao3",
+        "的|de5",
+        "咱们|zan2 men5",
+        "住|zhu4",
+        "这儿|zhe4 r5",
+        "吧|ba5"
+      ],
+      "spoken": "zhe4 ge5/fang2 zi5/ting2/hao3/de5 , zan2 men5/zhu4/zhe4 r5/ba5 .",
+      "de": "Die Wohnung ist ziemlich gut, lass uns hier wohnen."
+    },
+    {
+      "id": "h3-l01-s35",
+      "zh": "电梯有些小，但是很新。",
+      "words": [
+        "电梯|dian4 ti1",
+        "有些|you3 xie1",
+        "小|xiao3",
+        "但是|dan4 shi4",
+        "很|hen3",
+        "新|xin1"
+      ],
+      "spoken": "dian4 ti1/you3 xie1/xiao3 , dan4 shi4/hen3/xin1 .",
+      "de": "Der Aufzug ist etwas klein, aber neu."
+    },
+    {
+      "id": "h3-l01-s36",
+      "zh": "这儿离学校特别近。",
+      "words": [
+        "这儿|zhe4 r5",
+        "离|li2",
+        "学校|xue2 xiao4",
+        "特别|te4 bie2",
+        "近|jin4"
+      ],
+      "spoken": "zhe4 r5/li2/xue2 xiao4/te4 bie2/jin4 .",
+      "de": "Von hier ist es besonders nah zur Uni."
+    },
+    {
+      "id": "h3-l01-s37",
+      "zh": "附近还有一个公园。",
+      "words": [
+        "附近|fu4 jin4",
+        "还|hai2",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "公园|gong1 yuan2"
+      ],
+      "spoken": "fu4 jin4/hai2/you3/yi2/ge5/gong1 yuan2 .",
+      "de": "In der Nähe gibt es außerdem einen Park."
+    },
+    {
+      "id": "h3-l01-s38",
+      "zh": "咱们明天再来看看吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "明天|ming2 tian1",
+        "再|zai4",
+        "来|lai2",
+        "看看|kan4 kan5",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/ming2 tian1/zai4/lai2/kan4 kan5/ba5 .",
+      "de": "Lass uns morgen noch einmal herkommen und schauen.",
+      "alt": [
+        "明天咱们再来看看吧。"
+      ]
+    },
+    {
+      "id": "h3-l01-v13",
+      "zh": "房间有些小，但是很安静。",
+      "words": [
+        "房间|fang2 jian1",
+        "有些|you3 xie1",
+        "小|xiao3",
+        "但是|dan4 shi4",
+        "很|hen3",
+        "安静|an1 jing4"
+      ],
+      "spoken": "fang2 jian1/you3 xie1/xiao3 , dan4 shi4/hen3/an1 jing4 .",
+      "de": "Das Zimmer ist etwas klein, aber ruhig.",
+      "of": "h3-l01-s35"
+    },
+    {
+      "id": "h3-l01-v14",
+      "zh": "这儿离超市特别近。",
+      "words": [
+        "这儿|zhe4 r5",
+        "离|li2",
+        "超市|chao1 shi4",
+        "特别|te4 bie2",
+        "近|jin4"
+      ],
+      "spoken": "zhe4 r5/li2/chao1 shi4/te4 bie2/jin4 .",
+      "de": "Von hier ist es besonders nah zum Supermarkt.",
+      "of": "h3-l01-s36"
+    },
+    {
+      "id": "h3-l01-v08",
+      "zh": "晚上特别安静。",
+      "words": [
+        "晚上|wan3 shang5",
+        "特别|te4 bie2",
+        "安静|an1 jing4"
+      ],
+      "spoken": "wan3 shang5/te4 bie2/an1 jing4 .",
+      "de": "Abends ist es besonders ruhig.",
+      "of": "h3-l01-s17"
+    },
+    {
+      "id": "h3-l02-s01",
+      "zh": "这个周末我们搬家。",
+      "words": [
+        "这个|zhe4 ge5",
+        "周末|zhou1 mo4",
+        "我们|wo3 men5",
+        "搬家|ban1 jia1"
+      ],
+      "spoken": "zhe4 ge5/zhou1 mo4/wo3 men5/ban1 jia1 .",
+      "de": "Dieses Wochenende ziehen wir um."
+    },
+    {
+      "id": "h3-l02-s02",
+      "zh": "浩然和保罗来帮助我们。",
+      "words": [
+        "浩然|hao4 ran2",
+        "和|he2",
+        "保罗|bao3 luo2",
+        "来|lai2",
+        "帮助|bang1 zhu4",
+        "我们|wo3 men5"
+      ],
+      "spoken": "hao4 ran2/he2/bao3 luo2/lai2/bang1 zhu4/wo3 men5 .",
+      "de": "Haoran und Paul kommen, um uns zu helfen."
+    },
+    {
+      "id": "h3-l02-s03",
+      "zh": "搬家公司的司机来了。",
+      "words": [
+        "搬家|ban1 jia1",
+        "公司|gong1 si1",
+        "的|de5",
+        "司机|si1 ji1",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "ban1 jia1/gong1 si1/de5/si1 ji1/lai2/le5 .",
+      "de": "Der Fahrer der Umzugsfirma ist da."
+    },
+    {
+      "id": "h3-l02-s04",
+      "zh": "谢谢你们的帮助！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "你们|ni3 men5",
+        "的|de5",
+        "帮助|bang1 zhu4"
+      ],
+      "spoken": "xie4 xie5/ni3 men5/de5/bang1 zhu4 !",
+      "de": "Danke für eure Hilfe!"
+    },
+    {
+      "id": "h3-l02-s05",
+      "zh": "你们周末有时间吗？",
+      "words": [
+        "你们|ni3 men5",
+        "周末|zhou1 mo4",
+        "有|you3",
+        "时间|shi2 jian1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/zhou1 mo4/you3/shi2 jian1/ma5 ?",
+      "de": "Habt ihr am Wochenende Zeit?",
+      "alt": [
+        "周末你们有时间吗？"
+      ]
+    },
+    {
+      "id": "h3-l02-s06",
+      "zh": "保罗开车来。",
+      "words": [
+        "保罗|bao3 luo2",
+        "开车|kai1 che1",
+        "来|lai2"
+      ],
+      "spoken": "bao3 luo2/kai1 che1/lai2 .",
+      "de": "Paul kommt mit dem Auto."
+    },
+    {
+      "id": "h3-l02-s07",
+      "zh": "司机说他八点到。",
+      "words": [
+        "司机|si1 ji1",
+        "说|shuo1",
+        "他|ta1",
+        "八|ba1",
+        "点|dian3",
+        "到|dao4"
+      ],
+      "spoken": "si1 ji1/shuo1/ta1/ba1/dian3/dao4 .",
+      "de": "Der Fahrer sagt, er ist um acht da."
+    },
+    {
+      "id": "h3-l02-v01",
+      "zh": "下个周末我们搬家。",
+      "words": [
+        "下|xia4",
+        "个|ge4",
+        "周末|zhou1 mo4",
+        "我们|wo3 men5",
+        "搬家|ban1 jia1"
+      ],
+      "spoken": "xia4/ge5/zhou1 mo4/wo3 men5/ban1 jia1 .",
+      "de": "Nächstes Wochenende ziehen wir um.",
+      "of": "h3-l02-s01"
+    },
+    {
+      "id": "h3-l02-v02",
+      "zh": "谢谢大家的帮助！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "大家|da4 jia1",
+        "的|de5",
+        "帮助|bang1 zhu4"
+      ],
+      "spoken": "xie4 xie5/da4 jia1/de5/bang1 zhu4 !",
+      "de": "Danke euch allen für die Hilfe!",
+      "of": "h3-l02-s04"
+    },
+    {
+      "id": "h3-l02-s08",
+      "zh": "你把箱子放在这儿吧。",
+      "words": [
+        "你|ni3",
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/ba3/xiang1 zi5/fang4/zai4/zhe4 r5/ba5 .",
+      "de": "Stell die Kiste hier ab."
+    },
+    {
+      "id": "h3-l02-s09",
+      "zh": "我们把箱子搬到五层。",
+      "words": [
+        "我们|wo3 men5",
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "搬|ban1",
+        "到|dao4",
+        "五|wu3",
+        "层|ceng2"
+      ],
+      "spoken": "wo3 men5/ba3/xiang1 zi5/ban1/dao4/wu3/ceng2 .",
+      "de": "Wir tragen die Kisten in den vierten Stock.",
+      "lit": "Wir tragen die Kisten ins 5. Geschoss."
+    },
+    {
+      "id": "h3-l02-s10",
+      "zh": "把书放在桌子上。",
+      "words": [
+        "把|ba3",
+        "书|shu1",
+        "放|fang4",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "上|shang4"
+      ],
+      "spoken": "ba3/shu1/fang4/zai4/zhuo1 zi5/shang5 .",
+      "de": "Leg die Bücher auf den Tisch."
+    },
+    {
+      "id": "h3-l02-s11",
+      "zh": "别把箱子放在门口。",
+      "words": [
+        "别|bie2",
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "门口|men2 kou3"
+      ],
+      "spoken": "bie2/ba3/xiang1 zi5/fang4/zai4/men2 kou3 .",
+      "de": "Stell die Kisten nicht an den Eingang."
+    },
+    {
+      "id": "h3-l02-s12",
+      "zh": "浩然，你搬这个箱子吧。",
+      "words": [
+        "浩然|hao4 ran2",
+        "你|ni3",
+        "搬|ban1",
+        "这个|zhe4 ge5",
+        "箱子|xiang1 zi5",
+        "吧|ba5"
+      ],
+      "spoken": "hao4 ran2 , ni3/ban1/zhe4 ge5/xiang1 zi5/ba5 .",
+      "de": "Haoran, trag du diese Kiste."
+    },
+    {
+      "id": "h3-l02-s13",
+      "zh": "箱子里是什么？",
+      "words": [
+        "箱子|xiang1 zi5",
+        "里|li3",
+        "是|shi4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "xiang1 zi5/li5/shi4/shen2 me5 ?",
+      "de": "Was ist in der Kiste?"
+    },
+    {
+      "id": "h3-l02-s14",
+      "zh": "这些箱子放在哪儿？",
+      "words": [
+        "这些|zhe4 xie1",
+        "箱子|xiang1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "zhe4 xie1/xiang1 zi5/fang4/zai4/na3 r5 ?",
+      "de": "Wohin kommen diese Kisten?",
+      "lit": "Wo werden diese Kisten hingestellt?"
+    },
+    {
+      "id": "h3-l02-s15",
+      "zh": "电梯坏了。",
+      "words": [
+        "电梯|dian4 ti1",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "dian4 ti1/huai4/le5 .",
+      "de": "Der Aufzug ist kaputt."
+    },
+    {
+      "id": "h3-l02-s16",
+      "zh": "我们只能走楼梯。",
+      "words": [
+        "我们|wo3 men5",
+        "只能|zhi3 neng2",
+        "走|zou3",
+        "楼梯|lou2 ti1"
+      ],
+      "spoken": "wo3 men5/zhi3 neng2/zou3/lou2 ti1 .",
+      "de": "Wir können nur die Treppe nehmen."
+    },
+    {
+      "id": "h3-l02-s17",
+      "zh": "箱子放在什么地方？",
+      "words": [
+        "箱子|xiang1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "什么|shen2 me5",
+        "地方|di4 fang5"
+      ],
+      "spoken": "xiang1 zi5/fang4/zai4/shen2 me5/di4 fang5 ?",
+      "de": "Wo sollen die Kisten hin?",
+      "lit": "An welchen Ort werden die Kisten gestellt?"
+    },
+    {
+      "id": "h3-l02-s18",
+      "zh": "这儿没有地方了。",
+      "words": [
+        "这儿|zhe4 r5",
+        "没有|mei2 you3",
+        "地方|di4 fang5",
+        "了|le5"
+      ],
+      "spoken": "zhe4 r5/mei2 you3/di4 fang5/le5 .",
+      "de": "Hier ist kein Platz mehr."
+    },
+    {
+      "id": "h3-l02-s19",
+      "zh": "楼梯在哪儿？",
+      "words": [
+        "楼梯|lou2 ti1",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "lou2 ti1/zai4/na3 r5 ?",
+      "de": "Wo ist die Treppe?"
+    },
+    {
+      "id": "h3-l02-s20",
+      "zh": "浩然从楼梯走上来了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "从|cong2",
+        "楼梯|lou2 ti1",
+        "走|zou3",
+        "上来|shang4 lai2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/cong2/lou2 ti1/zou3/shang4 lai5/le5 .",
+      "de": "Haoran ist über die Treppe heraufgekommen."
+    },
+    {
+      "id": "h3-l02-s21",
+      "zh": "这是放箱子的地方。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "放|fang4",
+        "箱子|xiang1 zi5",
+        "的|de5",
+        "地方|di4 fang5"
+      ],
+      "spoken": "zhe4/shi4/fang4/xiang1 zi5/de5/di4 fang5 .",
+      "de": "Das ist der Platz für die Kisten.",
+      "lit": "Das ist der Ort, wo man die Kisten hinstellt."
+    },
+    {
+      "id": "h3-l02-v06",
+      "zh": "我们只能走路去。",
+      "words": [
+        "我们|wo3 men5",
+        "只能|zhi3 neng2",
+        "走路|zou3 lu4",
+        "去|qu4"
+      ],
+      "spoken": "wo3 men5/zhi3 neng2/zou3 lu4/qu4 .",
+      "de": "Wir können nur zu Fuß gehen.",
+      "of": "h3-l02-s16"
+    },
+    {
+      "id": "h3-l02-v07",
+      "zh": "桌子上没有地方了。",
+      "words": [
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "没有|mei2 you3",
+        "地方|di4 fang5",
+        "了|le5"
+      ],
+      "spoken": "zhuo1 zi5/shang5/mei2 you3/di4 fang5/le5 .",
+      "de": "Auf dem Tisch ist kein Platz mehr.",
+      "of": "h3-l02-s18"
+    },
+    {
+      "id": "h3-l02-v03",
+      "zh": "你把包放在这儿吧。",
+      "words": [
+        "你|ni3",
+        "把|ba3",
+        "包|bao1",
+        "放|fang4",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/ba3/bao1/fang4/zai4/zhe4 r5/ba5 .",
+      "de": "Stell die Tasche hier ab.",
+      "of": "h3-l02-s08"
+    },
+    {
+      "id": "h3-l02-s23",
+      "zh": "电梯坏了，看来咱们只能走楼梯了。",
+      "words": [
+        "电梯|dian4 ti1",
+        "坏|huai4",
+        "了|le5",
+        "看来|kan4 lai2",
+        "咱们|zan2 men5",
+        "只能|zhi3 neng2",
+        "走|zou3",
+        "楼梯|lou2 ti1",
+        "了|le5"
+      ],
+      "spoken": "dian4 ti1/huai4/le5 , kan4 lai2/zan2 men5/zhi3 neng2/zou3/lou2 ti1/le5 .",
+      "de": "Der Aufzug ist kaputt, wie es aussieht, können wir nur die Treppe nehmen."
+    },
+    {
+      "id": "h3-l02-s24",
+      "zh": "浩然还没来，看来他还在睡觉。",
+      "words": [
+        "浩然|hao4 ran2",
+        "还|hai2",
+        "没|mei2",
+        "来|lai2",
+        "看来|kan4 lai2",
+        "他|ta1",
+        "还|hai2",
+        "在|zai4",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "hao4 ran2/hai2/mei2/lai2 , kan4 lai2/ta1/hai2/zai4/shui4 jiao4 .",
+      "de": "Haoran ist noch nicht da, wie es aussieht, schläft er noch."
+    },
+    {
+      "id": "h3-l02-s25",
+      "zh": "保罗的车在门口，看来他已经到了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "车|che1",
+        "在|zai4",
+        "门口|men2 kou3",
+        "看来|kan4 lai2",
+        "他|ta1",
+        "已经|yi3 jing1",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/de5/che1/zai4/men2 kou3 , kan4 lai2/ta1/yi3 jing1/dao4/le5 .",
+      "de": "Pauls Auto steht vor dem Eingang, wie es aussieht, ist er schon da."
+    },
+    {
+      "id": "h3-l02-s26",
+      "zh": "看来你们都累了。",
+      "words": [
+        "看来|kan4 lai2",
+        "你们|ni3 men5",
+        "都|dou1",
+        "累|lei4",
+        "了|le5"
+      ],
+      "spoken": "kan4 lai2/ni3 men5/dou1/lei4/le5 .",
+      "de": "Wie es aussieht, seid ihr alle müde."
+    },
+    {
+      "id": "h3-l02-s27",
+      "zh": "司机还没到，看来路上车很多。",
+      "words": [
+        "司机|si1 ji1",
+        "还|hai2",
+        "没|mei2",
+        "到|dao4",
+        "看来|kan4 lai2",
+        "路上|lu4 shang5",
+        "车|che1",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "si1 ji1/hai2/mei2/dao4 , kan4 lai2/lu4 shang5/che1/hen3/duo1 .",
+      "de": "Der Fahrer ist noch nicht da, wie es aussieht, ist auf den Straßen viel los.",
+      "lit": "… anscheinend sind auf der Straße viele Autos."
+    },
+    {
+      "id": "h3-l02-v08",
+      "zh": "浩然还没来，看来他还在路上。",
+      "words": [
+        "浩然|hao4 ran2",
+        "还|hai2",
+        "没|mei2",
+        "来|lai2",
+        "看来|kan4 lai2",
+        "他|ta1",
+        "还|hai2",
+        "在|zai4",
+        "路上|lu4 shang5"
+      ],
+      "spoken": "hao4 ran2/hai2/mei2/lai2 , kan4 lai2/ta1/hai2/zai4/lu4 shang5 .",
+      "de": "Haoran ist noch nicht da, wie es aussieht, ist er noch unterwegs.",
+      "of": "h3-l02-s24"
+    },
+    {
+      "id": "h3-l02-v09",
+      "zh": "浩然的包在这儿，看来他已经到了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "包|bao1",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "看来|kan4 lai2",
+        "他|ta1",
+        "已经|yi3 jing1",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de5/bao1/zai4/zhe4 r5 , kan4 lai2/ta1/yi3 jing1/dao4/le5 .",
+      "de": "Haorans Tasche ist hier, wie es aussieht, ist er schon da.",
+      "of": "h3-l02-s25"
+    },
+    {
+      "id": "h3-l02-v05",
+      "zh": "把手机放在桌子上。",
+      "words": [
+        "把|ba3",
+        "手机|shou3 ji1",
+        "放|fang4",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "上|shang4"
+      ],
+      "spoken": "ba2/shou3 ji1/fang4/zai4/zhuo1 zi5/shang5 .",
+      "de": "Leg das Handy auf den Tisch.",
+      "of": "h3-l02-s10"
+    },
+    {
+      "id": "h3-l02-s28",
+      "zh": "司机把箱子放在门口了。",
+      "words": [
+        "司机|si1 ji1",
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "门口|men2 kou3",
+        "了|le5"
+      ],
+      "spoken": "si1 ji1/ba3/xiang1 zi5/fang4/zai4/men2 kou3/le5 .",
+      "de": "Der Fahrer hat die Kisten am Eingang abgestellt."
+    },
+    {
+      "id": "h3-l02-s29",
+      "zh": "看来我们只能自己搬了。",
+      "words": [
+        "看来|kan4 lai2",
+        "我们|wo3 men5",
+        "只能|zhi3 neng2",
+        "自己|zi4 ji3",
+        "搬|ban1",
+        "了|le5"
+      ],
+      "spoken": "kan4 lai2/wo3 men5/zhi3 neng2/zi4 ji3/ban1/le5 .",
+      "de": "Wie es aussieht, müssen wir sie selbst tragen.",
+      "lit": "Anscheinend können wir sie nur selbst tragen."
+    },
+    {
+      "id": "h3-l02-s30",
+      "zh": "浩然把箱子放在楼梯旁边了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "放|fang4",
+        "在|zai4",
+        "楼梯|lou2 ti1",
+        "旁边|pang2 bian1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/ba3/xiang1 zi5/fang4/zai4/lou2 ti1/pang2 bian1/le5 .",
+      "de": "Haoran hat die Kisten neben die Treppe gestellt."
+    },
+    {
+      "id": "h3-l02-s31",
+      "zh": "这些箱子都是丽娜的。",
+      "words": [
+        "这些|zhe4 xie1",
+        "箱子|xiang1 zi5",
+        "都|dou1",
+        "是|shi4",
+        "丽娜|li4 na4",
+        "的|de5"
+      ],
+      "spoken": "zhe4 xie1/xiang1 zi5/dou1/shi4/li4 na4/de5 .",
+      "de": "Diese Kisten gehören alle Lena."
+    },
+    {
+      "id": "h3-l02-s32",
+      "zh": "周末搬家的人很多。",
+      "words": [
+        "周末|zhou1 mo4",
+        "搬家|ban1 jia1",
+        "的|de5",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zhou1 mo4/ban1 jia1/de5/ren2/hen3/duo1 .",
+      "de": "Am Wochenende ziehen viele Leute um.",
+      "lit": "Leute, die am Wochenende umziehen, gibt es viele."
+    },
+    {
+      "id": "h3-l02-s33",
+      "zh": "保罗，谢谢你来帮助我们！",
+      "words": [
+        "保罗|bao3 luo2",
+        "谢谢|xie4 xie5",
+        "你|ni3",
+        "来|lai2",
+        "帮助|bang1 zhu4",
+        "我们|wo3 men5"
+      ],
+      "spoken": "bao3 luo2 , xie4 xie5/ni3/lai2/bang1 zhu4/wo3 men5 !",
+      "de": "Paul, danke, dass du gekommen bist und uns hilfst!"
+    },
+    {
+      "id": "h3-l02-v10",
+      "zh": "浩然把包放在桌子旁边了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "包|bao1",
+        "放|fang4",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "旁边|pang2 bian1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/ba3/bao1/fang4/zai4/zhuo1 zi5/pang2 bian1/le5 .",
+      "de": "Haoran hat die Tasche neben den Tisch gestellt.",
+      "of": "h3-l02-s30"
+    },
+    {
+      "id": "h3-l02-v11",
+      "zh": "周末去公园的人很多。",
+      "words": [
+        "周末|zhou1 mo4",
+        "去|qu4",
+        "公园|gong1 yuan2",
+        "的|de5",
+        "人|ren2",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zhou1 mo4/qu4/gong1 yuan2/de5/ren2/hen3/duo1 .",
+      "de": "Am Wochenende gehen viele Leute in den Park.",
+      "of": "h3-l02-s32"
+    },
+    {
+      "id": "h3-l02-v04",
+      "zh": "我们把椅子搬到五层。",
+      "words": [
+        "我们|wo3 men5",
+        "把|ba3",
+        "椅子|yi3 zi5",
+        "搬|ban1",
+        "到|dao4",
+        "五|wu3",
+        "层|ceng2"
+      ],
+      "spoken": "wo3 men5/ba2/yi3 zi5/ban1/dao4/wu3/ceng2 .",
+      "de": "Wir tragen die Stühle in den vierten Stock.",
+      "lit": "Wir tragen die Stühle ins 5. Geschoss.",
+      "of": "h3-l02-s09"
+    },
+    {
+      "id": "h3-l03-s01",
+      "zh": "我们才搬来。",
+      "words": [
+        "我们|wo3 men5",
+        "才|cai2",
+        "搬|ban1",
+        "来|lai2"
+      ],
+      "spoken": "wo3 men5/cai2/ban1/lai5 .",
+      "de": "Wir sind gerade erst eingezogen."
+    },
+    {
+      "id": "h3-l03-s02",
+      "zh": "屋子有些脏。",
+      "words": [
+        "屋子|wu1 zi5",
+        "有些|you3 xie1",
+        "脏|zang1"
+      ],
+      "spoken": "wu1 zi5/you3 xie1/zang1 .",
+      "de": "Die Zimmer sind etwas schmutzig."
+    },
+    {
+      "id": "h3-l03-s03",
+      "zh": "欣怡才到，还没看屋子呢。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "才|cai2",
+        "到|dao4",
+        "还|hai2",
+        "没|mei2",
+        "看|kan4",
+        "屋子|wu1 zi5",
+        "呢|ne5"
+      ],
+      "spoken": "xin1 yi2/cai2/dao4 , hai2/mei2/kan4/wu1 zi5/ne5 .",
+      "de": "Xinyi ist gerade erst angekommen und hat sich die Zimmer noch nicht angesehen."
+    },
+    {
+      "id": "h3-l03-s04",
+      "zh": "这些箱子才到。",
+      "words": [
+        "这些|zhe4 xie1",
+        "箱子|xiang1 zi5",
+        "才|cai2",
+        "到|dao4"
+      ],
+      "spoken": "zhe4 xie1/xiang1 zi5/cai2/dao4 .",
+      "de": "Diese Kisten sind gerade erst angekommen."
+    },
+    {
+      "id": "h3-l03-s05",
+      "zh": "这个屋子太脏了！",
+      "words": [
+        "这个|zhe4 ge5",
+        "屋子|wu1 zi5",
+        "太|tai4",
+        "脏|zang1",
+        "了|le5"
+      ],
+      "spoken": "zhe4 ge5/wu1 zi5/tai4/zang1/le5 !",
+      "de": "Dieses Zimmer ist so schmutzig!"
+    },
+    {
+      "id": "h3-l03-s06",
+      "zh": "屋子里有很多箱子。",
+      "words": [
+        "屋子|wu1 zi5",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "箱子|xiang1 zi5"
+      ],
+      "spoken": "wu1 zi5/li5/you2/hen3/duo1/xiang1 zi5 .",
+      "de": "Im Zimmer stehen viele Kisten."
+    },
+    {
+      "id": "h3-l03-s07",
+      "zh": "我们的屋子不大，但是很安静。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "屋子|wu1 zi5",
+        "不|bu4",
+        "大|da4",
+        "但是|dan4 shi4",
+        "很|hen3",
+        "安静|an1 jing4"
+      ],
+      "spoken": "wo3 men5/de5/wu1 zi5/bu2/da4 , dan4 shi4/hen3/an1 jing4 .",
+      "de": "Unsere Zimmer sind nicht groß, aber ruhig."
+    },
+    {
+      "id": "h3-l03-v01",
+      "zh": "他们才搬来。",
+      "words": [
+        "他们|ta1 men5",
+        "才|cai2",
+        "搬|ban1",
+        "来|lai2"
+      ],
+      "spoken": "ta1 men5/cai2/ban1/lai5 .",
+      "de": "Sie sind gerade erst eingezogen.",
+      "of": "h3-l03-s01"
+    },
+    {
+      "id": "h3-l03-s08",
+      "zh": "我们打扫屋子吧。",
+      "words": [
+        "我们|wo3 men5",
+        "打扫|da3 sao3",
+        "屋子|wu1 zi5",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/da2 sao3/wu1 zi5/ba5 .",
+      "de": "Lass uns die Zimmer putzen."
+    },
+    {
+      "id": "h3-l03-s09",
+      "zh": "卫生间很脏。",
+      "words": [
+        "卫生间|wei4 sheng1 jian1",
+        "很|hen3",
+        "脏|zang1"
+      ],
+      "spoken": "wei4 sheng1 jian1/hen3/zang1 .",
+      "de": "Das Bad ist schmutzig."
+    },
+    {
+      "id": "h3-l03-s10",
+      "zh": "我们打扫了半天。",
+      "words": [
+        "我们|wo3 men5",
+        "打扫|da3 sao3",
+        "了|le5",
+        "半天|ban4 tian1"
+      ],
+      "spoken": "wo3 men5/da2 sao3/le5/ban4 tian1 .",
+      "de": "Wir haben eine ganze Weile geputzt."
+    },
+    {
+      "id": "h3-l03-s11",
+      "zh": "卫生间干净了。",
+      "words": [
+        "卫生间|wei4 sheng1 jian1",
+        "干净|gan1 jing4",
+        "了|le5"
+      ],
+      "spoken": "wei4 sheng1 jian1/gan1 jing4/le5 .",
+      "de": "Das Bad ist jetzt sauber."
+    },
+    {
+      "id": "h3-l03-s12",
+      "zh": "这个屋子不干净。",
+      "words": [
+        "这个|zhe4 ge5",
+        "屋子|wu1 zi5",
+        "不|bu4",
+        "干净|gan1 jing4"
+      ],
+      "spoken": "zhe4 ge5/wu1 zi5/bu4/gan1 jing4 .",
+      "de": "Dieses Zimmer ist nicht sauber."
+    },
+    {
+      "id": "h3-l03-s13",
+      "zh": "打扫卫生间要半天。",
+      "words": [
+        "打扫|da3 sao3",
+        "卫生间|wei4 sheng1 jian1",
+        "要|yao4",
+        "半天|ban4 tian1"
+      ],
+      "spoken": "da2 sao3/wei4 sheng1 jian1/yao4/ban4 tian1 .",
+      "de": "Das Bad zu putzen dauert eine ganze Weile."
+    },
+    {
+      "id": "h3-l03-s14",
+      "zh": "欣怡在打扫卫生间。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "打扫|da3 sao3",
+        "卫生间|wei4 sheng1 jian1"
+      ],
+      "spoken": "xin1 yi2/zai4/da2 sao3/wei4 sheng1 jian1 .",
+      "de": "Xinyi putzt gerade das Bad."
+    },
+    {
+      "id": "h3-l03-v04",
+      "zh": "咱们一起打扫吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "一起|yi4 qi3",
+        "打扫|da3 sao3",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/yi4 qi2/da2 sao3/ba5 .",
+      "de": "Lass uns zusammen putzen.",
+      "of": "h3-l03-s08"
+    },
+    {
+      "id": "h3-l03-v05",
+      "zh": "我们等了半天。",
+      "words": [
+        "我们|wo3 men5",
+        "等|deng3",
+        "了|le5",
+        "半天|ban4 tian1"
+      ],
+      "spoken": "wo3 men5/deng3/le5/ban4 tian1 .",
+      "de": "Wir haben eine ganze Weile gewartet.",
+      "of": "h3-l03-s10"
+    },
+    {
+      "id": "h3-l03-s15",
+      "zh": "我想洗个澡。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "洗|xi3|洗澡",
+        "个|ge4",
+        "澡|zao3|洗澡"
+      ],
+      "spoken": "wo2/xiang2/xi3/ge5/zao3 .",
+      "de": "Ich möchte kurz duschen."
+    },
+    {
+      "id": "h3-l03-s16",
+      "zh": "我洗了澡，想休息一会儿。",
+      "words": [
+        "我|wo3",
+        "洗|xi3|洗澡",
+        "了|le5",
+        "澡|zao3|洗澡",
+        "想|xiang3",
+        "休息|xiu1 xi5",
+        "一会儿|yi2 hui4 r5"
+      ],
+      "spoken": "wo2/xi3/le5/zao3 , xiang3/xiu1 xi5/yi2 hui4 r5 .",
+      "de": "Ich habe geduscht und möchte mich eine Weile ausruhen."
+    },
+    {
+      "id": "h3-l03-s17",
+      "zh": "我们洗完澡再吃饭。",
+      "words": [
+        "我们|wo3 men5",
+        "洗|xi3|洗澡",
+        "完|wan2",
+        "澡|zao3|洗澡",
+        "再|zai4",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "wo3 men5/xi3/wan2/zao3/zai4/chi1/fan4 .",
+      "de": "Wir duschen erst und essen dann.",
+      "lit": "Wir duschen fertig, dann essen wir."
+    },
+    {
+      "id": "h3-l03-s18",
+      "zh": "卫生间太脏了，我不想在这儿洗澡。",
+      "words": [
+        "卫生间|wei4 sheng1 jian1",
+        "太|tai4",
+        "脏|zang1",
+        "了|le5",
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "洗澡|xi3 zao3"
+      ],
+      "spoken": "wei4 sheng1 jian1/tai4/zang1/le5 , wo3/bu4/xiang3/zai4/zhe4 r5/xi2 zao3 .",
+      "de": "Das Bad ist so schmutzig, hier will ich nicht duschen."
+    },
+    {
+      "id": "h3-l03-s19",
+      "zh": "你每天早上洗澡吗？",
+      "words": [
+        "你|ni3",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "洗澡|xi3 zao3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/mei3/tian1/zao3 shang5/xi2 zao3/ma5 ?",
+      "de": "Duschst du jeden Morgen?",
+      "alt": [
+        "每天早上你洗澡吗？",
+        "每天你早上洗澡吗？"
+      ]
+    },
+    {
+      "id": "h3-l03-s20",
+      "zh": "浩然喜欢晚上洗澡。",
+      "words": [
+        "浩然|hao4 ran2",
+        "喜欢|xi3 huan5",
+        "晚上|wan3 shang5",
+        "洗澡|xi3 zao3"
+      ],
+      "spoken": "hao4 ran2/xi3 huan5/wan3 shang5/xi2 zao3 .",
+      "de": "Haoran duscht gern abends."
+    },
+    {
+      "id": "h3-l03-v06",
+      "zh": "欣怡想洗个澡。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "想|xiang3",
+        "洗|xi3|洗澡",
+        "个|ge4",
+        "澡|zao3|洗澡"
+      ],
+      "spoken": "xin1 yi2/xiang2/xi3/ge5/zao3 .",
+      "de": "Xinyi möchte kurz duschen.",
+      "of": "h3-l03-s15"
+    },
+    {
+      "id": "h3-l03-v07",
+      "zh": "我们洗完澡再休息。",
+      "words": [
+        "我们|wo3 men5",
+        "洗|xi3|洗澡",
+        "完|wan2",
+        "澡|zao3|洗澡",
+        "再|zai4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "wo3 men5/xi3/wan2/zao3/zai4/xiu1 xi5 .",
+      "de": "Wir duschen erst und ruhen uns dann aus.",
+      "lit": "Wir duschen fertig, dann ruhen wir uns aus.",
+      "of": "h3-l03-s17"
+    },
+    {
+      "id": "h3-l03-s22",
+      "zh": "我扫地，你打扫卫生间。",
+      "words": [
+        "我|wo3",
+        "扫|sao3",
+        "地|di4",
+        "你|ni3",
+        "打扫|da3 sao3",
+        "卫生间|wei4 sheng1 jian1"
+      ],
+      "spoken": "wo2/sao3/di4 , ni2/da2 sao3/wei4 sheng1 jian1 .",
+      "de": "Ich fege den Boden, du putzt das Bad."
+    },
+    {
+      "id": "h3-l03-s23",
+      "zh": "地上有很多东西。",
+      "words": [
+        "地|di4",
+        "上|shang4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "di4/shang5/you2/hen3/duo1/dong1 xi5 .",
+      "de": "Auf dem Boden liegen viele Sachen."
+    },
+    {
+      "id": "h3-l03-s24",
+      "zh": "地扫干净了。",
+      "words": [
+        "地|di4",
+        "扫|sao3",
+        "干净|gan1 jing4",
+        "了|le5"
+      ],
+      "spoken": "di4/sao3/gan1 jing4/le5 .",
+      "de": "Der Boden ist sauber gefegt."
+    },
+    {
+      "id": "h3-l03-s25",
+      "zh": "你扫地了吗？",
+      "words": [
+        "你|ni3",
+        "扫|sao3",
+        "地|di4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/sao3/di4/le5/ma5 ?",
+      "de": "Hast du den Boden gefegt?"
+    },
+    {
+      "id": "h3-l03-s26",
+      "zh": "我不喜欢扫地。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "喜欢|xi3 huan5",
+        "扫|sao3",
+        "地|di4"
+      ],
+      "spoken": "wo3/bu4/xi3 huan5/sao3/di4 .",
+      "de": "Ich fege nicht gern den Boden."
+    },
+    {
+      "id": "h3-l03-v08",
+      "zh": "你扫地，我打扫卫生间。",
+      "words": [
+        "你|ni3",
+        "扫|sao3",
+        "地|di4",
+        "我|wo3",
+        "打扫|da3 sao3",
+        "卫生间|wei4 sheng1 jian1"
+      ],
+      "spoken": "ni2/sao3/di4 , wo2/da2 sao3/wei4 sheng1 jian1 .",
+      "de": "Du fegst den Boden, ich putze das Bad.",
+      "of": "h3-l03-s22"
+    },
+    {
+      "id": "h3-l03-v09",
+      "zh": "桌子上有很多东西。",
+      "words": [
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "zhuo1 zi5/shang5/you2/hen3/duo1/dong1 xi5 .",
+      "de": "Auf dem Tisch liegen viele Sachen.",
+      "of": "h3-l03-s23"
+    },
+    {
+      "id": "h3-l03-v02",
+      "zh": "桌子有些脏。",
+      "words": [
+        "桌子|zhuo1 zi5",
+        "有些|you3 xie1",
+        "脏|zang1"
+      ],
+      "spoken": "zhuo1 zi5/you3 xie1/zang1 .",
+      "de": "Der Tisch ist etwas schmutzig.",
+      "of": "h3-l03-s02"
+    },
+    {
+      "id": "h3-l03-s27",
+      "zh": "我们先打扫卫生间，然后扫地。",
+      "words": [
+        "我们|wo3 men5",
+        "先|xian1",
+        "打扫|da3 sao3",
+        "卫生间|wei4 sheng1 jian1",
+        "然后|ran2 hou4",
+        "扫|sao3",
+        "地|di4"
+      ],
+      "spoken": "wo3 men5/xian1/da2 sao3/wei4 sheng1 jian1 , ran2 hou4/sao3/di4 .",
+      "de": "Wir putzen zuerst das Bad, danach fegen wir den Boden."
+    },
+    {
+      "id": "h3-l03-s28",
+      "zh": "你先休息吧。",
+      "words": [
+        "你|ni3",
+        "先|xian1",
+        "休息|xiu1 xi5",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/xian1/xiu1 xi5/ba5 .",
+      "de": "Ruh dich erst einmal aus."
+    },
+    {
+      "id": "h3-l03-s29",
+      "zh": "我想先洗个澡，然后再吃饭。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "先|xian1",
+        "洗|xi3|洗澡",
+        "个|ge4",
+        "澡|zao3|洗澡",
+        "然后|ran2 hou4",
+        "再|zai4",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "wo2/xiang3/xian1/xi3/ge5/zao3 , ran2 hou4/zai4/chi1/fan4 .",
+      "de": "Ich möchte erst kurz duschen und dann essen."
+    },
+    {
+      "id": "h3-l03-s30",
+      "zh": "我们先打扫了屋子，然后洗了澡。",
+      "words": [
+        "我们|wo3 men5",
+        "先|xian1",
+        "打扫|da3 sao3",
+        "了|le5",
+        "屋子|wu1 zi5",
+        "然后|ran2 hou4",
+        "洗|xi3|洗澡",
+        "了|le5",
+        "澡|zao3|洗澡"
+      ],
+      "spoken": "wo3 men5/xian1/da2 sao3/le5/wu1 zi5 , ran2 hou4/xi3/le5/zao3 .",
+      "de": "Wir haben zuerst die Zimmer geputzt und danach geduscht."
+    },
+    {
+      "id": "h3-l03-s31",
+      "zh": "先扫地，再打扫卫生间。",
+      "words": [
+        "先|xian1",
+        "扫|sao3",
+        "地|di4",
+        "再|zai4",
+        "打扫|da3 sao3",
+        "卫生间|wei4 sheng1 jian1"
+      ],
+      "spoken": "xian1/sao3/di4 , zai4/da2 sao3/wei4 sheng1 jian1 .",
+      "de": "Erst den Boden fegen, dann das Bad putzen."
+    },
+    {
+      "id": "h3-l03-s32",
+      "zh": "你先走吧，我还要打扫卫生间。",
+      "words": [
+        "你|ni3",
+        "先|xian1",
+        "走|zou3",
+        "吧|ba5",
+        "我|wo3",
+        "还|hai2",
+        "要|yao4",
+        "打扫|da3 sao3",
+        "卫生间|wei4 sheng1 jian1"
+      ],
+      "spoken": "ni3/xian1/zou3/ba5 , wo3/hai2/yao4/da2 sao3/wei4 sheng1 jian1 .",
+      "de": "Geh schon mal vor, ich muss noch das Bad putzen."
+    },
+    {
+      "id": "h3-l03-v10",
+      "zh": "我们先打扫屋子，然后休息。",
+      "words": [
+        "我们|wo3 men5",
+        "先|xian1",
+        "打扫|da3 sao3",
+        "屋子|wu1 zi5",
+        "然后|ran2 hou4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "wo3 men5/xian1/da2 sao3/wu1 zi5 , ran2 hou4/xiu1 xi5 .",
+      "de": "Wir putzen zuerst die Zimmer, danach ruhen wir uns aus.",
+      "of": "h3-l03-s27"
+    },
+    {
+      "id": "h3-l03-v11",
+      "zh": "你先吃饭吧。",
+      "words": [
+        "你|ni3",
+        "先|xian1",
+        "吃|chi1",
+        "饭|fan4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/xian1/chi1/fan4/ba5 .",
+      "de": "Iss schon mal.",
+      "of": "h3-l03-s28"
+    },
+    {
+      "id": "h3-l03-s33",
+      "zh": "我们打扫了半天，屋子都干净了。",
+      "words": [
+        "我们|wo3 men5",
+        "打扫|da3 sao3",
+        "了|le5",
+        "半天|ban4 tian1",
+        "屋子|wu1 zi5",
+        "都|dou1",
+        "干净|gan1 jing4",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/da2 sao3/le5/ban4 tian1 , wu1 zi5/dou1/gan1 jing4/le5 .",
+      "de": "Wir haben eine ganze Weile geputzt, jetzt sind alle Zimmer sauber."
+    },
+    {
+      "id": "h3-l03-s34",
+      "zh": "丽娜才洗完澡。",
+      "words": [
+        "丽娜|li4 na4",
+        "才|cai2",
+        "洗|xi3|洗澡",
+        "完|wan2",
+        "澡|zao3|洗澡"
+      ],
+      "spoken": "li4 na4/cai2/xi3/wan2/zao3 .",
+      "de": "Lena ist gerade erst mit dem Duschen fertig."
+    },
+    {
+      "id": "h3-l03-s35",
+      "zh": "卫生间现在特别干净。",
+      "words": [
+        "卫生间|wei4 sheng1 jian1",
+        "现在|xian4 zai4",
+        "特别|te4 bie2",
+        "干净|gan1 jing4"
+      ],
+      "spoken": "wei4 sheng1 jian1/xian4 zai4/te4 bie2/gan1 jing4 .",
+      "de": "Das Bad ist jetzt besonders sauber."
+    },
+    {
+      "id": "h3-l03-s36",
+      "zh": "这个屋子是丽娜的，那个是欣怡的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "屋子|wu1 zi5",
+        "是|shi4",
+        "丽娜|li4 na4",
+        "的|de5",
+        "那个|na4 ge5",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/wu1 zi5/shi4/li4 na4/de5 , na4 ge5/shi4/xin1 yi2/de5 .",
+      "de": "Dieses Zimmer ist Lenas, das da ist Xinyis."
+    },
+    {
+      "id": "h3-l03-s37",
+      "zh": "我们先去吃饭，然后回来休息。",
+      "words": [
+        "我们|wo3 men5",
+        "先|xian1",
+        "去|qu4",
+        "吃|chi1",
+        "饭|fan4",
+        "然后|ran2 hou4",
+        "回来|hui2 lai2",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "wo3 men5/xian1/qu4/chi1/fan4 , ran2 hou4/hui2 lai5/xiu1 xi5 .",
+      "de": "Wir gehen zuerst essen und kommen danach zurück, um uns auszuruhen."
+    },
+    {
+      "id": "h3-l03-v12",
+      "zh": "我们打扫了半天，卫生间干净了。",
+      "words": [
+        "我们|wo3 men5",
+        "打扫|da3 sao3",
+        "了|le5",
+        "半天|ban4 tian1",
+        "卫生间|wei4 sheng1 jian1",
+        "干净|gan1 jing4",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/da2 sao3/le5/ban4 tian1 , wei4 sheng1 jian1/gan1 jing4/le5 .",
+      "de": "Wir haben eine ganze Weile geputzt, jetzt ist das Bad sauber.",
+      "of": "h3-l03-s33"
+    },
+    {
+      "id": "h3-l03-v13",
+      "zh": "屋子现在特别干净。",
+      "words": [
+        "屋子|wu1 zi5",
+        "现在|xian4 zai4",
+        "特别|te4 bie2",
+        "干净|gan1 jing4"
+      ],
+      "spoken": "wu1 zi5/xian4 zai4/te4 bie2/gan1 jing4 .",
+      "de": "Die Zimmer sind jetzt besonders sauber.",
+      "of": "h3-l03-s35"
+    },
+    {
+      "id": "h3-l03-v03",
+      "zh": "浩然才到，还没吃饭呢。",
+      "words": [
+        "浩然|hao4 ran2",
+        "才|cai2",
+        "到|dao4",
+        "还|hai2",
+        "没|mei2",
+        "吃|chi1",
+        "饭|fan4",
+        "呢|ne5"
+      ],
+      "spoken": "hao4 ran2/cai2/dao4 , hai2/mei2/chi1/fan4/ne5 .",
+      "de": "Haoran ist gerade erst angekommen und hat noch nicht gegessen.",
+      "of": "h3-l03-s03"
+    },
+    {
+      "id": "h3-l04-s01",
+      "zh": "沙发来了！",
+      "words": [
+        "沙发|sha1 fa1",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "sha1 fa1/lai2/le5 !",
+      "de": "Das Sofa ist da!"
+    },
+    {
+      "id": "h3-l04-s02",
+      "zh": "冰箱和洗衣机也到了。",
+      "words": [
+        "冰箱|bing1 xiang1",
+        "和|he2",
+        "洗衣机|xi3 yi1 ji1",
+        "也|ye3",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "bing1 xiang1/he2/xi3 yi1 ji1/ye3/dao4/le5 .",
+      "de": "Kühlschrank und Waschmaschine sind auch angekommen."
+    },
+    {
+      "id": "h3-l04-s03",
+      "zh": "这个沙发是浩然在网上买的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "沙发|sha1 fa1",
+        "是|shi4",
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "买|mai3",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/sha1 fa1/shi4/hao4 ran2/zai4/wang3 shang5/mai3/de5 .",
+      "de": "Dieses Sofa hat Haoran im Netz gekauft."
+    },
+    {
+      "id": "h3-l04-s04",
+      "zh": "屋子里有空调吗？",
+      "words": [
+        "屋子|wu1 zi5",
+        "里|li3",
+        "有|you3",
+        "空调|kong1 tiao2",
+        "吗|ma5"
+      ],
+      "spoken": "wu1 zi5/li5/you3/kong1 tiao2/ma5 ?",
+      "de": "Gibt es in den Zimmern eine Klimaanlage?"
+    },
+    {
+      "id": "h3-l04-s05",
+      "zh": "沙发太大了！",
+      "words": [
+        "沙发|sha1 fa1",
+        "太|tai4",
+        "大|da4",
+        "了|le5"
+      ],
+      "spoken": "sha1 fa1/tai4/da4/le5 !",
+      "de": "Das Sofa ist zu groß!"
+    },
+    {
+      "id": "h3-l04-s06",
+      "zh": "冰箱很新。",
+      "words": [
+        "冰箱|bing1 xiang1",
+        "很|hen3",
+        "新|xin1"
+      ],
+      "spoken": "bing1 xiang1/hen3/xin1 .",
+      "de": "Der Kühlschrank ist neu."
+    },
+    {
+      "id": "h3-l04-s07",
+      "zh": "洗衣机在卫生间里。",
+      "words": [
+        "洗衣机|xi3 yi1 ji1",
+        "在|zai4",
+        "卫生间|wei4 sheng1 jian1",
+        "里|li3"
+      ],
+      "spoken": "xi3 yi1 ji1/zai4/wei4 sheng1 jian1/li5 .",
+      "de": "Die Waschmaschine steht im Bad."
+    },
+    {
+      "id": "h3-l04-v01",
+      "zh": "这个冰箱是我们在网上买的。",
+      "words": [
+        "这个|zhe4 ge5",
+        "冰箱|bing1 xiang1",
+        "是|shi4",
+        "我们|wo3 men5",
+        "在|zai4",
+        "网上|wang3 shang5",
+        "买|mai3",
+        "的|de5"
+      ],
+      "spoken": "zhe4 ge5/bing1 xiang1/shi4/wo3 men5/zai4/wang3 shang5/mai3/de5 .",
+      "de": "Diesen Kühlschrank haben wir im Netz gekauft.",
+      "of": "h3-l04-s03"
+    },
+    {
+      "id": "h3-l04-v02",
+      "zh": "冰箱太大了！",
+      "words": [
+        "冰箱|bing1 xiang1",
+        "太|tai4",
+        "大|da4",
+        "了|le5"
+      ],
+      "spoken": "bing1 xiang1/tai4/da4/le5 !",
+      "de": "Der Kühlschrank ist zu groß!",
+      "of": "h3-l04-s05"
+    },
+    {
+      "id": "h3-l04-s09",
+      "zh": "屋子里有一张床。",
+      "words": [
+        "屋子|wu1 zi5",
+        "里|li3",
+        "有|you3",
+        "一|yi1",
+        "张|zhang1",
+        "床|chuang2"
+      ],
+      "spoken": "wu1 zi5/li5/you3/yi4/zhang1/chuang2 .",
+      "de": "Im Zimmer steht ein Bett."
+    },
+    {
+      "id": "h3-l04-s10",
+      "zh": "我们买了两张桌子。",
+      "words": [
+        "我们|wo3 men5",
+        "买|mai3",
+        "了|le5",
+        "两|liang3",
+        "张|zhang1",
+        "桌子|zhuo1 zi5"
+      ],
+      "spoken": "wo3 men5/mai3/le5/liang3/zhang1/zhuo1 zi5 .",
+      "de": "Wir haben zwei Tische gekauft."
+    },
+    {
+      "id": "h3-l04-s11",
+      "zh": "这张沙发真大！",
+      "words": [
+        "这|zhe4",
+        "张|zhang1",
+        "沙发|sha1 fa1",
+        "真|zhen1",
+        "大|da4"
+      ],
+      "spoken": "zhe4/zhang1/sha1 fa1/zhen1/da4 !",
+      "de": "Dieses Sofa ist wirklich groß!"
+    },
+    {
+      "id": "h3-l04-s12",
+      "zh": "我们住在五层。",
+      "words": [
+        "我们|wo3 men5",
+        "住|zhu4",
+        "在|zai4",
+        "五|wu3",
+        "层|ceng2"
+      ],
+      "spoken": "wo3 men5/zhu4/zai4/wu3/ceng2 .",
+      "de": "Wir wohnen im vierten Stock.",
+      "lit": "Wir wohnen im 5. Geschoss."
+    },
+    {
+      "id": "h3-l04-s13",
+      "zh": "这张床是谁的？",
+      "words": [
+        "这|zhe4",
+        "张|zhang1",
+        "床|chuang2",
+        "是|shi4",
+        "谁|shei2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/zhang1/chuang2/shi4/shei2/de5 ?",
+      "de": "Wessen Bett ist das?"
+    },
+    {
+      "id": "h3-l04-s14",
+      "zh": "房间里只能放一张床。",
+      "words": [
+        "房间|fang2 jian1",
+        "里|li3",
+        "只能|zhi3 neng2",
+        "放|fang4",
+        "一|yi1",
+        "张|zhang1",
+        "床|chuang2"
+      ],
+      "spoken": "fang2 jian1/li5/zhi3 neng2/fang4/yi4/zhang1/chuang2 .",
+      "de": "Ins Zimmer passt nur ein Bett.",
+      "lit": "Ins Zimmer kann man nur ein Bett stellen."
+    },
+    {
+      "id": "h3-l04-s15",
+      "zh": "我买了一张新床。",
+      "words": [
+        "我|wo3",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "张|zhang1",
+        "新|xin1",
+        "床|chuang2"
+      ],
+      "spoken": "wo2/mai3/le5/yi4/zhang1/xin1/chuang2 .",
+      "de": "Ich habe ein neues Bett gekauft."
+    },
+    {
+      "id": "h3-l04-v03",
+      "zh": "屋子里有两张床。",
+      "words": [
+        "屋子|wu1 zi5",
+        "里|li3",
+        "有|you3",
+        "两|liang3",
+        "张|zhang1",
+        "床|chuang2"
+      ],
+      "spoken": "wu1 zi5/li5/you2/liang3/zhang1/chuang2 .",
+      "de": "Im Zimmer stehen zwei Betten.",
+      "of": "h3-l04-s09"
+    },
+    {
+      "id": "h3-l04-v04",
+      "zh": "他们住在六层。",
+      "words": [
+        "他们|ta1 men5",
+        "住|zhu4",
+        "在|zai4",
+        "六|liu4",
+        "层|ceng2"
+      ],
+      "spoken": "ta1 men5/zhu4/zai4/liu4/ceng2 .",
+      "de": "Sie wohnen im fünften Stock.",
+      "lit": "Sie wohnen im 6. Geschoss.",
+      "of": "h3-l04-s12"
+    },
+    {
+      "id": "h3-l04-s16",
+      "zh": "为什么没有电？",
+      "words": [
+        "为什么|wei4 shen2 me5",
+        "没有|mei2 you3",
+        "电|dian4"
+      ],
+      "spoken": "wei4 shen2 me5/mei2 you3/dian4 ?",
+      "de": "Warum gibt es keinen Strom?"
+    },
+    {
+      "id": "h3-l04-s17",
+      "zh": "这个灯坏了。",
+      "words": [
+        "这个|zhe4 ge5",
+        "灯|deng1",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "zhe4 ge5/deng1/huai4/le5 .",
+      "de": "Diese Lampe ist kaputt."
+    },
+    {
+      "id": "h3-l04-s18",
+      "zh": "你关灯吧。",
+      "words": [
+        "你|ni3",
+        "关|guan1",
+        "灯|deng1",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/guan1/deng1/ba5 .",
+      "de": "Mach das Licht aus."
+    },
+    {
+      "id": "h3-l04-s19",
+      "zh": "别关空调，太热了！",
+      "words": [
+        "别|bie2",
+        "关|guan1",
+        "空调|kong1 tiao2",
+        "太|tai4",
+        "热|re4",
+        "了|le5"
+      ],
+      "spoken": "bie2/guan1/kong1 tiao2 , tai4/re4/le5 !",
+      "de": "Mach die Klimaanlage nicht aus, es ist zu heiß!"
+    },
+    {
+      "id": "h3-l04-s20",
+      "zh": "现在有电了！",
+      "words": [
+        "现在|xian4 zai4",
+        "有|you3",
+        "电|dian4",
+        "了|le5"
+      ],
+      "spoken": "xian4 zai4/you3/dian4/le5 !",
+      "de": "Jetzt ist der Strom wieder da!"
+    },
+    {
+      "id": "h3-l04-s21",
+      "zh": "别忘了关灯。",
+      "words": [
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "关|guan1",
+        "灯|deng1"
+      ],
+      "spoken": "bie2/wang4/le5/guan1/deng1 .",
+      "de": "Vergiss nicht, das Licht auszumachen."
+    },
+    {
+      "id": "h3-l04-s22",
+      "zh": "灯在沙发旁边。",
+      "words": [
+        "灯|deng1",
+        "在|zai4",
+        "沙发|sha1 fa1",
+        "旁边|pang2 bian1"
+      ],
+      "spoken": "deng1/zai4/sha1 fa1/pang2 bian1 .",
+      "de": "Die Lampe steht neben dem Sofa."
+    },
+    {
+      "id": "h3-l04-v05",
+      "zh": "你关空调吧。",
+      "words": [
+        "你|ni3",
+        "关|guan1",
+        "空调|kong1 tiao2",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/guan1/kong1 tiao2/ba5 .",
+      "de": "Mach die Klimaanlage aus.",
+      "of": "h3-l04-s18"
+    },
+    {
+      "id": "h3-l04-v06",
+      "zh": "别关灯，我还在看书。",
+      "words": [
+        "别|bie2",
+        "关|guan1",
+        "灯|deng1",
+        "我|wo3",
+        "还|hai2",
+        "在|zai4",
+        "看|kan4",
+        "书|shu1"
+      ],
+      "spoken": "bie2/guan1/deng1 , wo3/hai2/zai4/kan4/shu1 .",
+      "de": "Mach das Licht nicht aus, ich lese noch.",
+      "of": "h3-l04-s19"
+    },
+    {
+      "id": "h3-l04-s23",
+      "zh": "咱们把沙发搬进去吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "把|ba3",
+        "沙发|sha1 fa1",
+        "搬|ban1",
+        "进去|jin4 qu4",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/ba3/sha1 fa1/ban1/jin4 qu5/ba5 .",
+      "de": "Lass uns das Sofa hineintragen."
+    },
+    {
+      "id": "h3-l04-s24",
+      "zh": "我们把冰箱搬进来了。",
+      "words": [
+        "我们|wo3 men5",
+        "把|ba3",
+        "冰箱|bing1 xiang1",
+        "搬|ban1",
+        "进来|jin4 lai2",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/ba3/bing1 xiang1/ban1/jin4 lai5/le5 .",
+      "de": "Wir haben den Kühlschrank hereingetragen."
+    },
+    {
+      "id": "h3-l04-s25",
+      "zh": "欣怡把屋子打扫得很干净。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "把|ba3",
+        "屋子|wu1 zi5",
+        "打扫|da3 sao3",
+        "得|de5",
+        "很|hen3",
+        "干净|gan1 jing4"
+      ],
+      "spoken": "xin1 yi2/ba3/wu1 zi5/da2 sao3/de5/hen3/gan1 jing4 .",
+      "de": "Xinyi hat die Zimmer schön sauber geputzt."
+    },
+    {
+      "id": "h3-l04-s26",
+      "zh": "我们把两张桌子分开吧。",
+      "words": [
+        "我们|wo3 men5",
+        "把|ba3",
+        "两|liang3",
+        "张|zhang1",
+        "桌子|zhuo1 zi5",
+        "分开|fen1 kai1",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/ba2/liang3/zhang1/zhuo1 zi5/fen1 kai1/ba5 .",
+      "de": "Lass uns die beiden Tische auseinanderstellen."
+    },
+    {
+      "id": "h3-l04-s27",
+      "zh": "浩然把沙发放在屋子中间了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "沙发|sha1 fa1",
+        "放|fang4",
+        "在|zai4",
+        "屋子|wu1 zi5",
+        "中间|zhong1 jian1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/ba3/sha1 fa1/fang4/zai4/wu1 zi5/zhong1 jian1/le5 .",
+      "de": "Haoran hat das Sofa in die Mitte des Zimmers gestellt."
+    },
+    {
+      "id": "h3-l04-s28",
+      "zh": "中间的房间是我的。",
+      "words": [
+        "中间|zhong1 jian1",
+        "的|de5",
+        "房间|fang2 jian1",
+        "是|shi4",
+        "我|wo3",
+        "的|de5"
+      ],
+      "spoken": "zhong1 jian1/de5/fang2 jian1/shi4/wo3/de5 .",
+      "de": "Das mittlere Zimmer ist meins."
+    },
+    {
+      "id": "h3-l04-s29",
+      "zh": "你把洗衣机放好了吗？",
+      "words": [
+        "你|ni3",
+        "把|ba3",
+        "洗衣机|xi3 yi1 ji1",
+        "放|fang4",
+        "好|hao3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/ba2/xi3 yi1 ji1/fang4/hao3/le5/ma5 ?",
+      "de": "Hast du die Waschmaschine richtig hingestellt?"
+    },
+    {
+      "id": "h3-l04-v07",
+      "zh": "咱们把冰箱搬进去吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "把|ba3",
+        "冰箱|bing1 xiang1",
+        "搬|ban1",
+        "进去|jin4 qu4",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/ba3/bing1 xiang1/ban1/jin4 qu5/ba5 .",
+      "de": "Lass uns den Kühlschrank hineintragen.",
+      "of": "h3-l04-s23"
+    },
+    {
+      "id": "h3-l04-v08",
+      "zh": "我们把两张床分开吧。",
+      "words": [
+        "我们|wo3 men5",
+        "把|ba3",
+        "两|liang3",
+        "张|zhang1",
+        "床|chuang2",
+        "分开|fen1 kai1",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/ba2/liang3/zhang1/chuang2/fen1 kai1/ba5 .",
+      "de": "Lass uns die beiden Betten auseinanderstellen.",
+      "of": "h3-l04-s26"
+    },
+    {
+      "id": "h3-l04-s30",
+      "zh": "你满意吗？",
+      "words": [
+        "你|ni3",
+        "满意|man3 yi4",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/man3 yi4/ma5 ?",
+      "de": "Bist du zufrieden?"
+    },
+    {
+      "id": "h3-l04-s31",
+      "zh": "我们对新房子很满意。",
+      "words": [
+        "我们|wo3 men5",
+        "对|dui4",
+        "新|xin1",
+        "房子|fang2 zi5",
+        "很|hen3",
+        "满意|man3 yi4"
+      ],
+      "spoken": "wo3 men5/dui4/xin1/fang2 zi5/hen2/man3 yi4 .",
+      "de": "Wir sind mit der neuen Wohnung sehr zufrieden.",
+      "note": "mit etwas zufrieden: 对 … 满意"
+    },
+    {
+      "id": "h3-l04-s32",
+      "zh": "沙发很大，但是我们把它搬进来了。",
+      "words": [
+        "沙发|sha1 fa1",
+        "很|hen3",
+        "大|da4",
+        "但是|dan4 shi4",
+        "我们|wo3 men5",
+        "把|ba3",
+        "它|ta1",
+        "搬|ban1",
+        "进来|jin4 lai2",
+        "了|le5"
+      ],
+      "spoken": "sha1 fa1/hen3/da4 , dan4 shi4/wo3 men5/ba3/ta1/ban1/jin4 lai5/le5 .",
+      "de": "Das Sofa ist groß, aber wir haben es hereingetragen."
+    },
+    {
+      "id": "h3-l04-s33",
+      "zh": "丽娜对她的房间很满意。",
+      "words": [
+        "丽娜|li4 na4",
+        "对|dui4",
+        "她|ta1",
+        "的|de5",
+        "房间|fang2 jian1",
+        "很|hen3",
+        "满意|man3 yi4"
+      ],
+      "spoken": "li4 na4/dui4/ta1/de5/fang2 jian1/hen2/man3 yi4 .",
+      "de": "Lena ist mit ihrem Zimmer zufrieden."
+    },
+    {
+      "id": "h3-l04-s34",
+      "zh": "现在我们有两张沙发了。",
+      "words": [
+        "现在|xian4 zai4",
+        "我们|wo3 men5",
+        "有|you3",
+        "两|liang3",
+        "张|zhang1",
+        "沙发|sha1 fa1",
+        "了|le5"
+      ],
+      "spoken": "xian4 zai4/wo3 men5/you2/liang3/zhang1/sha1 fa1/le5 .",
+      "de": "Jetzt haben wir zwei Sofas.",
+      "alt": [
+        "我们现在有两张沙发了。"
+      ]
+    },
+    {
+      "id": "h3-l04-s35",
+      "zh": "一张沙发是欣怡的爸爸妈妈给的。",
+      "words": [
+        "一|yi1",
+        "张|zhang1",
+        "沙发|sha1 fa1",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "妈妈|ma1 ma5",
+        "给|gei3",
+        "的|de5"
+      ],
+      "spoken": "yi4/zhang1/sha1 fa1/shi4/xin1 yi2/de5/ba4 ba5/ma1 ma5/gei3/de5 .",
+      "de": "Ein Sofa haben uns Xinyis Eltern gegeben."
+    },
+    {
+      "id": "h3-l04-v09",
+      "zh": "他们满意吗？",
+      "words": [
+        "他们|ta1 men5",
+        "满意|man3 yi4",
+        "吗|ma5"
+      ],
+      "spoken": "ta1 men5/man3 yi4/ma5 ?",
+      "de": "Sind sie zufrieden?",
+      "of": "h3-l04-s30"
+    },
+    {
+      "id": "h3-l04-v10",
+      "zh": "欣怡对她的房间很满意。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "对|dui4",
+        "她|ta1",
+        "的|de5",
+        "房间|fang2 jian1",
+        "很|hen3",
+        "满意|man3 yi4"
+      ],
+      "spoken": "xin1 yi2/dui4/ta1/de5/fang2 jian1/hen2/man3 yi4 .",
+      "de": "Xinyi ist mit ihrem Zimmer zufrieden.",
+      "of": "h3-l04-s33"
+    },
+    {
+      "id": "h3-l05-s01",
+      "zh": "六层搬来了一家人。",
+      "words": [
+        "六|liu4",
+        "层|ceng2",
+        "搬|ban1",
+        "来|lai2",
+        "了|le5",
+        "一|yi1",
+        "家|jia1",
+        "人|ren2"
+      ],
+      "spoken": "liu4/ceng2/ban1/lai5/le5/yi4/jia1/ren2 .",
+      "de": "Im fünften Stock ist eine Familie eingezogen.",
+      "lit": "Ins 6. Geschoss ist eine Familie gezogen."
+    },
+    {
+      "id": "h3-l05-s02",
+      "zh": "外面走进来一个阿姨。",
+      "words": [
+        "外面|wai4 mian4",
+        "走|zou3",
+        "进来|jin4 lai2",
+        "一|yi1",
+        "个|ge4",
+        "阿姨|a1 yi2"
+      ],
+      "spoken": "wai4 mian5/zou3/jin4 lai5/yi2/ge5/a1 yi2 .",
+      "de": "Von draußen kommt eine Frau herein.",
+      "note": "阿姨 sagt man freundlich zu einer Frau im Alter der eigenen Eltern, wörtlich „Tante“. Männer nennt man so 叔叔 „Onkel“."
+    },
+    {
+      "id": "h3-l05-s03",
+      "zh": "邻居家跑出来一只猫。",
+      "words": [
+        "邻居|lin2 ju1",
+        "家|jia1",
+        "跑|pao3",
+        "出来|chu1 lai2",
+        "一|yi1",
+        "只|zhi1",
+        "猫|mao1"
+      ],
+      "spoken": "lin2 ju1/jia1/pao3/chu1 lai5/yi4/zhi1/mao1 .",
+      "de": "Aus der Wohnung der Nachbarn läuft eine Katze."
+    },
+    {
+      "id": "h3-l05-s04",
+      "zh": "前面走过来两个人。",
+      "words": [
+        "前面|qian2 mian4",
+        "走|zou3",
+        "过来|guo4 lai2",
+        "两|liang3",
+        "个|ge4",
+        "人|ren2"
+      ],
+      "spoken": "qian2 mian5/zou3/guo4 lai5/liang3/ge5/ren2 .",
+      "de": "Von vorn kommen zwei Leute auf uns zu."
+    },
+    {
+      "id": "h3-l05-s05",
+      "zh": "我们有新邻居了！",
+      "words": [
+        "我们|wo3 men5",
+        "有|you3",
+        "新|xin1",
+        "邻居|lin2 ju1",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/you3/xin1/lin2 ju1/le5 !",
+      "de": "Wir haben neue Nachbarn!"
+    },
+    {
+      "id": "h3-l05-s06",
+      "zh": "王叔叔和李阿姨是我们的新邻居。",
+      "words": [
+        "王|wang2",
+        "叔叔|shu1 shu5",
+        "和|he2",
+        "李|li3",
+        "阿姨|a1 yi2",
+        "是|shi4",
+        "我们|wo3 men5",
+        "的|de5",
+        "新|xin1",
+        "邻居|lin2 ju1"
+      ],
+      "spoken": "wang2/shu1 shu5/he2/li3/a1 yi2/shi4/wo3 men5/de5/xin1/lin2 ju1 .",
+      "de": "Herr Wang und Frau Li sind unsere neuen Nachbarn.",
+      "lit": "Onkel Wang und Tante Li sind unsere neuen Nachbarn.",
+      "note": "Die beiden sind ein Ehepaar. In China behalten Frauen nach der Hochzeit ihren Familiennamen."
+    },
+    {
+      "id": "h3-l05-s07",
+      "zh": "王叔叔好！",
+      "words": [
+        "王|wang2",
+        "叔叔|shu1 shu5",
+        "好|hao3"
+      ],
+      "spoken": "wang2/shu1 shu5/hao3 !",
+      "de": "Hallo, Herr Wang!",
+      "lit": "Onkel Wang, hallo!"
+    },
+    {
+      "id": "h3-l05-v01",
+      "zh": "六层搬来了两个学生。",
+      "words": [
+        "六|liu4",
+        "层|ceng2",
+        "搬|ban1",
+        "来|lai2",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "学生|xue2 sheng1"
+      ],
+      "spoken": "liu4/ceng2/ban1/lai5/le5/liang3/ge5/xue2 sheng1 .",
+      "de": "Im fünften Stock sind zwei Studenten eingezogen.",
+      "lit": "Ins 6. Geschoss sind zwei Studenten gezogen.",
+      "of": "h3-l05-s01"
+    },
+    {
+      "id": "h3-l05-s08",
+      "zh": "欢迎你们来我们家！",
+      "words": [
+        "欢迎|huan1 ying2",
+        "你们|ni3 men5",
+        "来|lai2",
+        "我们|wo3 men5",
+        "家|jia1"
+      ],
+      "spoken": "huan1 ying2/ni3 men5/lai2/wo3 men5/jia1 !",
+      "de": "Willkommen bei uns!"
+    },
+    {
+      "id": "h3-l05-s09",
+      "zh": "李阿姨很热情。",
+      "words": [
+        "李|li3",
+        "阿姨|a1 yi2",
+        "很|hen3",
+        "热情|re4 qing2"
+      ],
+      "spoken": "li3/a1 yi2/hen3/re4 qing2 .",
+      "de": "Frau Li ist sehr herzlich."
+    },
+    {
+      "id": "h3-l05-s10",
+      "zh": "他们的孩子真可爱！",
+      "words": [
+        "他们|ta1 men5",
+        "的|de5",
+        "孩子|hai2 zi5",
+        "真|zhen1",
+        "可爱|ke3 ai4"
+      ],
+      "spoken": "ta1 men5/de5/hai2 zi5/zhen1/ke3 ai4 !",
+      "de": "Ihr Kind ist wirklich süß!"
+    },
+    {
+      "id": "h3-l05-s11",
+      "zh": "邻居们对我们很热情。",
+      "words": [
+        "邻居|lin2 ju1",
+        "们|men5",
+        "对|dui4",
+        "我们|wo3 men5",
+        "很|hen3",
+        "热情|re4 qing2"
+      ],
+      "spoken": "lin2 ju1/men5/dui4/wo3 men5/hen3/re4 qing2 .",
+      "de": "Die Nachbarn sind sehr herzlich zu uns."
+    },
+    {
+      "id": "h3-l05-s12",
+      "zh": "欢迎欢迎！快进来吧！",
+      "words": [
+        "欢迎|huan1 ying2",
+        "欢迎|huan1 ying2",
+        "快|kuai4",
+        "进来|jin4 lai2",
+        "吧|ba5"
+      ],
+      "spoken": "huan1 ying2/huan1 ying2 ! kuai4/jin4 lai5/ba5 !",
+      "de": "Willkommen! Kommt doch herein!"
+    },
+    {
+      "id": "h3-l05-s13",
+      "zh": "这只猫真可爱！",
+      "words": [
+        "这|zhe4",
+        "只|zhi1",
+        "猫|mao1",
+        "真|zhen1",
+        "可爱|ke3 ai4"
+      ],
+      "spoken": "zhe4/zhi1/mao1/zhen1/ke3 ai4 !",
+      "de": "Diese Katze ist wirklich süß!"
+    },
+    {
+      "id": "h3-l05-s14",
+      "zh": "孩子叫我阿姨！",
+      "words": [
+        "孩子|hai2 zi5",
+        "叫|jiao4",
+        "我|wo3",
+        "阿姨|a1 yi2"
+      ],
+      "spoken": "hai2 zi5/jiao4/wo3/a1 yi2 !",
+      "de": "Das Kind nennt mich „Tante“!",
+      "note": "Kleine Kinder sagen 阿姨 auch zu jungen Frauen."
+    },
+    {
+      "id": "h3-l05-v04",
+      "zh": "欢迎你们来我们小区！",
+      "words": [
+        "欢迎|huan1 ying2",
+        "你们|ni3 men5",
+        "来|lai2",
+        "我们|wo3 men5",
+        "小区|xiao3 qu1"
+      ],
+      "spoken": "huan1 ying2/ni3 men5/lai2/wo3 men5/xiao3 qu1 !",
+      "de": "Willkommen in unserer Wohnanlage!",
+      "of": "h3-l05-s08"
+    },
+    {
+      "id": "h3-l05-v05",
+      "zh": "他们的猫真可爱！",
+      "words": [
+        "他们|ta1 men5",
+        "的|de5",
+        "猫|mao1",
+        "真|zhen1",
+        "可爱|ke3 ai4"
+      ],
+      "spoken": "ta1 men5/de5/mao1/zhen1/ke3 ai4 !",
+      "de": "Ihre Katze ist wirklich süß!",
+      "of": "h3-l05-s10"
+    },
+    {
+      "id": "h3-l05-v02",
+      "zh": "外面走进来一个叔叔。",
+      "words": [
+        "外面|wai4 mian4",
+        "走|zou3",
+        "进来|jin4 lai2",
+        "一|yi1",
+        "个|ge4",
+        "叔叔|shu1 shu5"
+      ],
+      "spoken": "wai4 mian5/zou3/jin4 lai5/yi2/ge5/shu1 shu5 .",
+      "de": "Von draußen kommt ein Mann herein.",
+      "of": "h3-l05-s02"
+    },
+    {
+      "id": "h3-l05-s15",
+      "zh": "我们把旧沙发送给邻居吧。",
+      "words": [
+        "我们|wo3 men5",
+        "把|ba3",
+        "旧|jiu4",
+        "沙发|sha1 fa1",
+        "送|song4",
+        "给|gei3",
+        "邻居|lin2 ju1",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/ba3/jiu4/sha1 fa1/song4/gei3/lin2 ju1/ba5 .",
+      "de": "Lass uns das alte Sofa den Nachbarn schenken."
+    },
+    {
+      "id": "h3-l05-s16",
+      "zh": "你把这个箱子给王叔叔吧。",
+      "words": [
+        "你|ni3",
+        "把|ba3",
+        "这个|zhe4 ge5",
+        "箱子|xiang1 zi5",
+        "给|gei3",
+        "王|wang2",
+        "叔叔|shu1 shu5",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/ba3/zhe4 ge5/xiang1 zi5/gei3/wang2/shu1 shu5/ba5 .",
+      "de": "Gib die Kiste Herrn Wang."
+    },
+    {
+      "id": "h3-l05-s17",
+      "zh": "李阿姨把她做的蛋糕送给了我们。",
+      "words": [
+        "李|li3",
+        "阿姨|a1 yi2",
+        "把|ba3",
+        "她|ta1",
+        "做|zuo4",
+        "的|de5",
+        "蛋糕|dan4 gao1",
+        "送|song4",
+        "给|gei3",
+        "了|le5",
+        "我们|wo3 men5"
+      ],
+      "spoken": "li3/a1 yi2/ba3/ta1/zuo4/de5/dan4 gao1/song4/gei3/le5/wo3 men5 .",
+      "de": "Frau Li hat uns ihren selbst gebackenen Kuchen geschenkt.",
+      "lit": "Tante Li hat uns den Kuchen geschenkt, den sie gemacht hat."
+    },
+    {
+      "id": "h3-l05-s18",
+      "zh": "浩然把他的旧电脑送给我了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "他|ta1",
+        "的|de5",
+        "旧|jiu4",
+        "电脑|dian4 nao3",
+        "送|song4",
+        "给|gei3",
+        "我|wo3",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/ba3/ta1/de5/jiu4/dian4 nao3/song4/gei2/wo3/le5 .",
+      "de": "Haoran hat mir seinen alten Computer geschenkt."
+    },
+    {
+      "id": "h3-l05-s19",
+      "zh": "这个沙发很旧，但是很舒服。",
+      "words": [
+        "这个|zhe4 ge5",
+        "沙发|sha1 fa1",
+        "很|hen3",
+        "旧|jiu4",
+        "但是|dan4 shi4",
+        "很|hen3",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "zhe4 ge5/sha1 fa1/hen3/jiu4 , dan4 shi4/hen3/shu1 fu5 .",
+      "de": "Das Sofa ist alt, aber sehr bequem."
+    },
+    {
+      "id": "h3-l05-s20",
+      "zh": "请把那本书给我。",
+      "words": [
+        "请|qing3",
+        "把|ba3",
+        "那|na4",
+        "本|ben3",
+        "书|shu1",
+        "给|gei3",
+        "我|wo3"
+      ],
+      "spoken": "qing2/ba3/na4/ben3/shu1/gei2/wo3 .",
+      "de": "Gib mir bitte das Buch da."
+    },
+    {
+      "id": "h3-l05-s21",
+      "zh": "我们的旧沙发现在在六层。",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "旧|jiu4",
+        "沙发|sha1 fa1",
+        "现在|xian4 zai4",
+        "在|zai4",
+        "六|liu4",
+        "层|ceng2"
+      ],
+      "spoken": "wo3 men5/de5/jiu4/sha1 fa1/xian4 zai4/zai4/liu4/ceng2 .",
+      "de": "Unser altes Sofa steht jetzt im fünften Stock.",
+      "lit": "Unser altes Sofa ist jetzt im 6. Geschoss."
+    },
+    {
+      "id": "h3-l05-v06",
+      "zh": "我们把旧冰箱送给邻居吧。",
+      "words": [
+        "我们|wo3 men5",
+        "把|ba3",
+        "旧|jiu4",
+        "冰箱|bing1 xiang1",
+        "送|song4",
+        "给|gei3",
+        "邻居|lin2 ju1",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/ba3/jiu4/bing1 xiang1/song4/gei3/lin2 ju1/ba5 .",
+      "de": "Lass uns den alten Kühlschrank den Nachbarn schenken.",
+      "of": "h3-l05-s15"
+    },
+    {
+      "id": "h3-l05-v07",
+      "zh": "你把这个箱子给司机吧。",
+      "words": [
+        "你|ni3",
+        "把|ba3",
+        "这个|zhe4 ge5",
+        "箱子|xiang1 zi5",
+        "给|gei3",
+        "司机|si1 ji1",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/ba3/zhe4 ge5/xiang1 zi5/gei3/si1 ji1/ba5 .",
+      "de": "Gib die Kiste dem Fahrer.",
+      "of": "h3-l05-s16"
+    },
+    {
+      "id": "h3-l05-s22",
+      "zh": "王叔叔家养了一只猫。",
+      "words": [
+        "王|wang2",
+        "叔叔|shu1 shu5",
+        "家|jia1",
+        "养|yang3",
+        "了|le5",
+        "一|yi1",
+        "只|zhi1",
+        "猫|mao1"
+      ],
+      "spoken": "wang2/shu1 shu5/jia1/yang3/le5/yi4/zhi1/mao1 .",
+      "de": "Familie Wang hat eine Katze.",
+      "lit": "Bei Onkel Wang hält man eine Katze."
+    },
+    {
+      "id": "h3-l05-s23",
+      "zh": "小区里有一个小花园。",
+      "words": [
+        "小区|xiao3 qu1",
+        "里|li3",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "小|xiao3",
+        "花园|hua1 yuan2"
+      ],
+      "spoken": "xiao3 qu1/li5/you3/yi2/ge5/xiao3/hua1 yuan2 .",
+      "de": "In der Wohnanlage gibt es einen kleinen Garten."
+    },
+    {
+      "id": "h3-l05-s24",
+      "zh": "我养的花开花了！",
+      "words": [
+        "我|wo3",
+        "养|yang3",
+        "的|de5",
+        "花|hua1",
+        "开花|kai1 hua1",
+        "了|le5"
+      ],
+      "spoken": "wo2/yang3/de5/hua1/kai1 hua1/le5 !",
+      "de": "Meine Blume blüht!",
+      "lit": "Die Blume, die ich ziehe, blüht."
+    },
+    {
+      "id": "h3-l05-s25",
+      "zh": "你想养猫吗？",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "养|yang3",
+        "猫|mao1",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xiang2/yang3/mao1/ma5 ?",
+      "de": "Möchtest du eine Katze haben?",
+      "lit": "Möchtest du eine Katze halten?"
+    },
+    {
+      "id": "h3-l05-s26",
+      "zh": "我们也想养花。",
+      "words": [
+        "我们|wo3 men5",
+        "也|ye3",
+        "想|xiang3",
+        "养|yang3",
+        "花|hua1"
+      ],
+      "spoken": "wo3 men5/ye2/xiang2/yang3/hua1 .",
+      "de": "Wir möchten auch Blumen ziehen."
+    },
+    {
+      "id": "h3-l05-s27",
+      "zh": "五月，花园里很漂亮。",
+      "words": [
+        "五|wu3",
+        "月|yue4",
+        "花园|hua1 yuan2",
+        "里|li3",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "wu3/yue4 , hua1 yuan2/li5/hen3/piao4 liang5 .",
+      "de": "Im Mai ist es im Garten sehr schön."
+    },
+    {
+      "id": "h3-l05-s28",
+      "zh": "孩子在花园里玩。",
+      "words": [
+        "孩子|hai2 zi5",
+        "在|zai4",
+        "花园|hua1 yuan2",
+        "里|li3",
+        "玩|wan2"
+      ],
+      "spoken": "hai2 zi5/zai4/hua1 yuan2/li5/wan2 .",
+      "de": "Das Kind spielt im Garten."
+    },
+    {
+      "id": "h3-l05-v08",
+      "zh": "浩然家养了一只猫。",
+      "words": [
+        "浩然|hao4 ran2",
+        "家|jia1",
+        "养|yang3",
+        "了|le5",
+        "一|yi1",
+        "只|zhi1",
+        "猫|mao1"
+      ],
+      "spoken": "hao4 ran2/jia1/yang3/le5/yi4/zhi1/mao1 .",
+      "de": "Bei Haoran zu Hause lebt eine Katze.",
+      "lit": "Bei Haoran hält man eine Katze.",
+      "of": "h3-l05-s22"
+    },
+    {
+      "id": "h3-l05-v09",
+      "zh": "你想养狗吗？",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "养|yang3",
+        "狗|gou3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xiang2/yang2/gou3/ma5 ?",
+      "de": "Möchtest du einen Hund haben?",
+      "lit": "Möchtest du einen Hund halten?",
+      "of": "h3-l05-s25"
+    },
+    {
+      "id": "h3-l05-v03",
+      "zh": "前面走过来一个孩子。",
+      "words": [
+        "前面|qian2 mian4",
+        "走|zou3",
+        "过来|guo4 lai2",
+        "一|yi1",
+        "个|ge4",
+        "孩子|hai2 zi5"
+      ],
+      "spoken": "qian2 mian5/zou3/guo4 lai5/yi2/ge5/hai2 zi5 .",
+      "de": "Von vorn kommt ein Kind auf uns zu.",
+      "of": "h3-l05-s04"
+    },
+    {
+      "id": "h3-l05-s29",
+      "zh": "你们想喝一点儿什么吗？",
+      "words": [
+        "你们|ni3 men5",
+        "想|xiang3",
+        "喝|he1",
+        "一点儿|yi4 dian3 r5",
+        "什么|shen2 me5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/xiang3/he1/yi4 dian3 r5/shen2 me5/ma5 ?",
+      "de": "Möchtet ihr etwas trinken?"
+    },
+    {
+      "id": "h3-l05-s30",
+      "zh": "你们周末去哪儿玩了吗？",
+      "words": [
+        "你们|ni3 men5",
+        "周末|zhou1 mo4",
+        "去|qu4",
+        "哪儿|na3 r5",
+        "玩|wan2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/zhou1 mo4/qu4/na3 r5/wan2/le5/ma5 ?",
+      "de": "Wart ihr am Wochenende irgendwo unterwegs?",
+      "alt": [
+        "周末你们去哪儿玩了吗？"
+      ]
+    },
+    {
+      "id": "h3-l05-s31",
+      "zh": "咱们哪天一起去公园吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "哪|na3",
+        "天|tian1",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "公园|gong1 yuan2",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/na3/tian1/yi4 qi3/qu4/gong1 yuan2/ba5 .",
+      "de": "Lass uns irgendwann zusammen in den Park gehen."
+    },
+    {
+      "id": "h3-l05-s32",
+      "zh": "我不想吃什么。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "吃|chi1",
+        "什么|shen2 me5"
+      ],
+      "spoken": "wo3/bu4/xiang3/chi1/shen2 me5 .",
+      "de": "Ich möchte gerade nichts essen."
+    },
+    {
+      "id": "h3-l05-s33",
+      "zh": "你们在这儿认识谁吗？",
+      "words": [
+        "你们|ni3 men5",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "认识|ren4 shi5",
+        "谁|shei2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/zai4/zhe4 r5/ren4 shi5/shei2/ma5 ?",
+      "de": "Kennt ihr hier jemanden?"
+    },
+    {
+      "id": "h3-l05-s34",
+      "zh": "你们周末去哪儿玩了？",
+      "words": [
+        "你们|ni3 men5",
+        "周末|zhou1 mo4",
+        "去|qu4",
+        "哪儿|na3 r5",
+        "玩|wan2",
+        "了|le5"
+      ],
+      "spoken": "ni3 men5/zhou1 mo4/qu4/na3 r5/wan2/le5 ?",
+      "de": "Wo wart ihr am Wochenende unterwegs?",
+      "alt": [
+        "周末你们去哪儿玩了？"
+      ]
+    },
+    {
+      "id": "h3-l05-s35",
+      "zh": "我周末没去哪儿。",
+      "words": [
+        "我|wo3",
+        "周末|zhou1 mo4",
+        "没|mei2",
+        "去|qu4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "wo3/zhou1 mo4/mei2/qu4/na3 r5 .",
+      "de": "Am Wochenende bin ich nirgendwohin gegangen.",
+      "alt": [
+        "周末我没去哪儿。"
+      ]
+    },
+    {
+      "id": "h3-l05-v10",
+      "zh": "你们想吃一点儿什么吗？",
+      "words": [
+        "你们|ni3 men5",
+        "想|xiang3",
+        "吃|chi1",
+        "一点儿|yi4 dian3 r5",
+        "什么|shen2 me5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/xiang3/chi1/yi4 dian3 r5/shen2 me5/ma5 ?",
+      "de": "Möchtet ihr etwas essen?",
+      "of": "h3-l05-s29"
+    },
+    {
+      "id": "h3-l05-v11",
+      "zh": "咱们哪天一起去看电影吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "哪|na3",
+        "天|tian1",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "看|kan4",
+        "电影|dian4 ying3",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/na3/tian1/yi4 qi3/qu4/kan4/dian4 ying3/ba5 .",
+      "de": "Lass uns irgendwann zusammen ins Kino gehen.",
+      "of": "h3-l05-s31"
+    },
+    {
+      "id": "h3-l05-s36",
+      "zh": "我才搬来，还不太习惯这里的生活。",
+      "words": [
+        "我|wo3",
+        "才|cai2",
+        "搬|ban1",
+        "来|lai2",
+        "还|hai2",
+        "不|bu4",
+        "太|tai4",
+        "习惯|xi2 guan4",
+        "这里|zhe4 li3",
+        "的|de5",
+        "生活|sheng1 huo2"
+      ],
+      "spoken": "wo3/cai2/ban1/lai5 , hai2/bu2/tai4/xi2 guan4/zhe4 li5/de5/sheng1 huo2 .",
+      "de": "Ich bin gerade erst eingezogen und noch nicht ganz an das Leben hier gewöhnt."
+    },
+    {
+      "id": "h3-l05-s37",
+      "zh": "你习惯这里的生活了吗？",
+      "words": [
+        "你|ni3",
+        "习惯|xi2 guan4",
+        "这里|zhe4 li3",
+        "的|de5",
+        "生活|sheng1 huo2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/xi2 guan4/zhe4 li5/de5/sheng1 huo2/le5/ma5 ?",
+      "de": "Hast du dich an das Leben hier gewöhnt?"
+    },
+    {
+      "id": "h3-l05-s38",
+      "zh": "我习惯早上洗澡。",
+      "words": [
+        "我|wo3",
+        "习惯|xi2 guan4",
+        "早上|zao3 shang5",
+        "洗澡|xi3 zao3"
+      ],
+      "spoken": "wo3/xi2 guan4/zao3 shang5/xi2 zao3 .",
+      "de": "Ich dusche gewöhnlich morgens."
+    },
+    {
+      "id": "h3-l05-s39",
+      "zh": "新生活开始了！",
+      "words": [
+        "新|xin1",
+        "生活|sheng1 huo2",
+        "开始|kai1 shi3",
+        "了|le5"
+      ],
+      "spoken": "xin1/sheng1 huo2/kai1 shi3/le5 !",
+      "de": "Ein neues Leben beginnt!"
+    },
+    {
+      "id": "h3-l05-s40",
+      "zh": "孩子还不习惯新家。",
+      "words": [
+        "孩子|hai2 zi5",
+        "还|hai2",
+        "不|bu4",
+        "习惯|xi2 guan4",
+        "新|xin1",
+        "家|jia1"
+      ],
+      "spoken": "hai2 zi5/hai2/bu4/xi2 guan4/xin1/jia1 .",
+      "de": "Das Kind hat sich noch nicht an das neue Zuhause gewöhnt."
+    },
+    {
+      "id": "h3-l05-s41",
+      "zh": "我们很喜欢这里的生活。",
+      "words": [
+        "我们|wo3 men5",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "这里|zhe4 li3",
+        "的|de5",
+        "生活|sheng1 huo2"
+      ],
+      "spoken": "wo3 men5/hen2/xi3 huan5/zhe4 li5/de5/sheng1 huo2 .",
+      "de": "Uns gefällt das Leben hier sehr."
+    },
+    {
+      "id": "h3-l05-v12",
+      "zh": "丽娜习惯这里的生活了吗？",
+      "words": [
+        "丽娜|li4 na4",
+        "习惯|xi2 guan4",
+        "这里|zhe4 li3",
+        "的|de5",
+        "生活|sheng1 huo2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "li4 na4/xi2 guan4/zhe4 li5/de5/sheng1 huo2/le5/ma5 ?",
+      "de": "Hat sich Lena an das Leben hier gewöhnt?",
+      "of": "h3-l05-s37"
+    },
+    {
+      "id": "h3-l05-v13",
+      "zh": "猫还不习惯新家。",
+      "words": [
+        "猫|mao1",
+        "还|hai2",
+        "不|bu4",
+        "习惯|xi2 guan4",
+        "新|xin1",
+        "家|jia1"
+      ],
+      "spoken": "mao1/hai2/bu4/xi2 guan4/xin1/jia1 .",
+      "de": "Die Katze hat sich noch nicht an das neue Zuhause gewöhnt.",
+      "of": "h3-l05-s40"
+    }
+  ]
 }

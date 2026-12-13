@@ -1,0 +1,34 @@
+{
+  "level": 3,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-13"
+  },
+  "units": [
+    {
+      "unit": "h3-u01",
+      "hanzi": "搬",
+      "pinyin": "ban1",
+      "meaning": "tragen, wegbringen; umziehen",
+      "from": "搬|ban1",
+      "can": [
+        {
+          "text": "eine Wohnung beschreiben: ziemlich groß, besonders ruhig",
+          "sentence": "h3-l01-s16"
+        },
+        {
+          "text": "sagen, wohin beim Umzug etwas kommt",
+          "sentence": "h3-l02-s08"
+        },
+        {
+          "text": "Arbeiten der Reihe nach planen: erst …, dann …",
+          "sentence": "h3-l03-s27"
+        },
+        {
+          "text": "neue Nachbarn begrüßen und ihnen etwas schenken",
+          "sentence": "h3-l05-s15"
+        }
+      ]
+    }
+  ]
+}

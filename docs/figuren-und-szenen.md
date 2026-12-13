@@ -245,3 +245,17 @@ Was die HSK-2-Texte über die Figuren festlegen:
 - Lena ist im Frühling 23 geworden. Gefeiert wurde bei Paul: Xinyi hat den anderen den Tag verraten, Haoran hat den Kuchen im Netz gekauft und ihr vorgesungen (nicht gut), Xinyi hat ihr eine lange Nudel gekocht, die Lena langsam in zehn Minuten gegessen hat. Lena hofft, auch nächstes Jahr in Peking Geburtstag zu feiern.
 - Am letzten Abend des Besuchs essen Lenas Familie, Xinyi, Haoran und Paul in einem Restaurant, das Xinyi ausgesucht hat (Lektion „Der letzte Abend“). Lena bestellt, weil ihre Eltern kein Chinesisch sprechen; Paul fährt die Familie am nächsten Morgen zum Flughafen. Lena und Xinyi haben sich an der Uni kennengelernt, Lena und Paul in einem Restaurant. Am Abend davor hat die Familie bei Xinyi Jiaozi gegessen; Lenas Mutter möchte, dass Lena jeden Tag zu Hause anruft.
 - Zu ihrem Geburtstag ist Lena mit dem Bus zu Paul gefahren, Pauls Tochter hat ihr ein Geschenk gegeben. Am Montag danach erzählt Lena im Kurs bei Herrn Wang davon (Lektion „Lena erzählt“).
+
+### HSK 3
+
+Gleiche Regeln wie bei HSK 2. HSK 3 erzählt Lenas zweites Jahr in Peking, von Mai bis Dezember, in zwölf Rollen. Die Texte der Rollen kommen in eigenen Paketen und werden hier nachgetragen.
+
+Stockwerke zählen die Sätze wie in China, die Übersetzung nennt den deutschen Stock: 五层 ist auf Deutsch der vierte Stock, wörtlich (`lit`) das 5. Geschoss.
+
+Was die HSK-3-Lektionen über die Figuren festlegen:
+
+- Rolle 1 (Mai): Lena und Xinyi ziehen zusammen in eine Wohnung in einer Wohnanlage (小区) nahe der Uni, in Haus 3 (三号楼) im 五层, also im vierten Stock. Lena wohnte vorher im Wohnheim, Xinyi bei ihren Eltern. Jede hat ein eigenes Zimmer, beide sind damit zufrieden.
+- Beim Umzug an einem Wochenende helfen Haoran und Paul, Paul kommt mit dem Auto. Der Aufzug ist kaputt, alle tragen die Kisten über die Treppe. Die meisten Kisten gehören Lena.
+- Ein großes neues Sofa hat Haoran im Netz gekauft, ein älteres kam von Xinyis Eltern. Das alte schenken die beiden den neuen Nachbarn. Haoran duscht gern abends und hat einer der beiden seinen alten Computer geschenkt.
+- Über ihnen im 六层 zieht eine Familie ein: 王叔叔 und 李阿姨, auf Deutsch Herr Wang und Frau Li (weder Lenas Lehrer noch Pauls Kollegin), ein Ehepaar mit einem kleinen Kind und einer Katze. Frau Li ist sehr herzlich und schenkt den beiden einen selbst gebackenen Kuchen. Das Kind sagt zu Lena 阿姨.
+- Lena und Xinyi reden die Nachbarn mit 叔叔 und 阿姨 an, wie man Ältere aus der Nachbarschaft anspricht.

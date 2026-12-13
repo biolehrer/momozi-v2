@@ -1,12 +1,14 @@
 {
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "closeMeanings": [
     ["辶", "走", "⻊"],
     ["木", "艹"],
-    ["亻", "女"]
+    ["亻", "女"],
+    ["口", "讠"],
+    ["冫", "氵"]
   ],
   "bausteine": [
     {
@@ -34,7 +36,7 @@
     },
     {
       "part": "土",
-      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮"],
+      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮", "挺"],
       "noMeaning": ["走", "去"]
     },
     {
@@ -56,7 +58,7 @@
       "fullPinyin": "shui3",
       "place": "links",
       "note": "Drei Tropfen: So sieht 水 „Wasser“ links im Zeichen aus. 游 (yóu) und 泳 (yǒng) in 游泳 „schwimmen“ haben ihn beide.",
-      "alsoIn": ["绿", "球", "跳"]
+      "alsoIn": ["绿", "球", "跳", "冰"]
     },
     {
       "part": "王",
@@ -69,7 +71,7 @@
     {
       "part": "目",
       "note": "In 看 „schauen“ liegt eine Hand über dem Auge: oben die Hand, unten das Auge.",
-      "alsoIn": ["晴", "姐", "馆"]
+      "alsoIn": ["晴", "姐", "馆", "咱"]
     },
     {
       "part": "疒",
@@ -106,7 +108,7 @@
       "part": "囗",
       "place": "außen",
       "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
-      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐"],
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱"],
       "noMeaning": ["四"]
     },
     {
@@ -122,7 +124,7 @@
     {
       "part": "日",
       "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
-      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男"],
+      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱"],
       "noMeaning": ["得", "踢", "错"]
     },
     {
@@ -131,7 +133,7 @@
       "fullPinyin": "ren2",
       "place": "links",
       "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
-      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏"],
+      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次"],
       "noMeaning": ["花"]
     },
     {
@@ -149,6 +151,29 @@
       "fullPinyin": "huo3",
       "place": "unten",
       "note": "Vier Punkte unten: eine Form von 火 „Feuer“. 然 (rán) bedeutete zuerst „brennen“."
+    },
+    {
+      "part": "口",
+      "place": "links",
+      "note": "Als Baustein meist klein und links. Zeichen damit haben oft mit Mund und Sprechen zu tun: 叫 „rufen“, 吗 am Ende einer Frage, 咱们 „wir“.",
+      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间"]
+    },
+    {
+      "part": "扌",
+      "full": "手",
+      "fullPinyin": "shou3",
+      "place": "links",
+      "note": "So steht 手 „Hand“ links im Zeichen. Zeichen damit haben oft mit der Hand zu tun: 打 „schlagen“ und 把, das zuerst „fassen, halten“ hieß.",
+      "alsoIn": ["在", "看"]
+    },
+    {
+      "part": "冫",
+      "full": "冰",
+      "fullPinyin": "bing1",
+      "place": "links",
+      "note": "Zwei Punkte links stehen für Eis und Kälte, wie in 冰 (bīng) „Eis“. In 净 (jìng) „sauber“ waren es früher drei Punkte für Wasser.",
+      "alsoIn": ["疼", "病"],
+      "noMeaning": ["净", "次"]
     }
   ]
 }
