@@ -4,11 +4,12 @@
     "date": "2026-12-13"
   },
   "closeMeanings": [
-    ["辶", "走", "⻊"],
+    ["辶", "走", "⻊", "彳"],
     ["木", "艹"],
     ["亻", "女"],
     ["口", "讠"],
-    ["冫", "氵"]
+    ["冫", "氵"],
+    ["衤", "巾"]
   ],
   "bausteine": [
     {
@@ -133,7 +134,7 @@
       "fullPinyin": "ren2",
       "place": "links",
       "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
-      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次"],
+      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很"],
       "noMeaning": ["花"]
     },
     {
@@ -172,6 +173,24 @@
       "note": "Zwei Punkte links stehen für Eis und Kälte, wie in 冰 (bīng) „Eis“. In 净 (jìng) „sauber“ waren es früher drei Punkte für Wasser.",
       "alsoIn": ["疼", "病"],
       "noMeaning": ["净", "次"]
+    },
+    {
+      "part": "心",
+      "place": "unten",
+      "note": "Unten im Zeichen steht 心 „Herz“. Zeichen damit haben oft mit Gefühlen und Denken zu tun: 急 „eilig, nervös“, 忘 „vergessen“."
+    },
+    {
+      "part": "彳",
+      "place": "links",
+      "note": "Die linke Hälfte von 行, das zuerst eine Straßenkreuzung zeigte. Zeichen damit haben oft mit Gehen zu tun, 很 und 得 (dé) heute aber nicht mehr.",
+      "noMeaning": ["很", "得"]
+    },
+    {
+      "part": "衤",
+      "full": "衣",
+      "fullPinyin": "yi1",
+      "place": "links",
+      "note": "So sieht 衣 (yī) „Kleidung“ links im Zeichen aus. 被 hieß zuerst „Decke“, wie noch in 被子 (bèizi) „Bettdecke“; 皮 (pí) gibt den Klang an."
     }
   ]
 }

@@ -1278,6 +1278,1056 @@
           "after": "h3-tr01"
         }
       ]
+    },
+    {
+      "id": "h3-u02",
+      "title": "Neue Wege",
+      "icon": "house",
+      "goal": "Du lernst, in der Bank eine Karte zu beantragen, dich im Verkehr zurechtzufinden, zu sagen, was geschehen ist, und Wege nach Himmelsrichtungen zu beschreiben.",
+      "lessons": [
+        {
+          "id": "h3-l06",
+          "title": "In der Bank",
+          "goal": "Du kannst in der Bank eine Karte beantragen, sagen, was nicht nötig ist, und was du dir gemerkt oder bekommen hast.",
+          "scene": "Lena braucht für die neue Wohnung eine chinesische Bankkarte.",
+          "kind": "neu",
+          "words": [
+            "银行|yin2 hang2",
+            "银行卡|yin2 hang2 ka3",
+            "办|ban4",
+            "号码|hao4 ma3",
+            "卡|ka3",
+            "信用卡|xin4 yong4 ka3",
+            "用|yong4",
+            "不用|bu2 yong4",
+            "记|ji4"
+          ],
+          "extra": [
+            "密码|mi4 ma3"
+          ],
+          "grammar": [
+            "h3-g14",
+            "h3-g15",
+            "h3-g16"
+          ],
+          "sentences": [
+            "h3-l06-s01",
+            "h3-l06-s02",
+            "h3-l06-s03",
+            "h3-l06-s04",
+            "h3-l06-s08",
+            "h3-l06-s09",
+            "h3-l06-s10",
+            "h3-l06-s11",
+            "h3-l06-s16",
+            "h3-l06-s17",
+            "h3-l06-s18",
+            "h3-l06-s23",
+            "h3-l06-s24",
+            "h3-l06-s25",
+            "h3-l06-s29",
+            "h3-l06-s30",
+            "h3-l06-s31",
+            "h3-l06-s32",
+            "h3-l06-s36",
+            "h3-l06-s37"
+          ],
+          "practice": [
+            "h3-l06-s05",
+            "h3-l06-s06",
+            "h3-l06-s07",
+            "h3-l06-s12",
+            "h3-l06-s13",
+            "h3-l06-s14",
+            "h3-l06-s15",
+            "h3-l06-s19",
+            "h3-l06-s20",
+            "h3-l06-s21",
+            "h3-l06-s22",
+            "h3-l06-s26",
+            "h3-l06-s27",
+            "h3-l06-s28",
+            "h3-l06-s33",
+            "h3-l06-s34",
+            "h3-l06-s35",
+            "h3-l06-s38",
+            "h3-l06-s39",
+            "h3-l06-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l06-v01",
+            "h3-l06-v02",
+            "h3-l06-v03",
+            "h3-l06-v04",
+            "h3-l06-v05",
+            "h3-l06-v06",
+            "h3-l06-v07",
+            "h3-l06-v08",
+            "h3-l06-v09",
+            "h3-l06-v10",
+            "h3-l06-v11"
+          ],
+          "write": [
+            "信用卡|xin4 yong4 ka3",
+            "办|ban4",
+            "银行|yin2 hang2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l06-s08",
+              "gap": 1,
+              "wrong": [
+                "在|zai4",
+                "从|cong2"
+              ]
+            },
+            {
+              "s": "h3-l06-s03",
+              "gap": 3,
+              "wrong": [
+                "名字|ming2 zi5",
+                "地方|di4 fang5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "银行|yin2 hang2",
+                "银行卡|yin2 hang2 ka3",
+                "办|ban4",
+                "号码|hao4 ma3"
+              ],
+              "sentences": [
+                "h3-l06-s01",
+                "h3-l06-s02",
+                "h3-l06-s03",
+                "h3-l06-s04"
+              ],
+              "practice": [
+                "h3-l06-s05",
+                "h3-l06-s06",
+                "h3-l06-s07"
+              ],
+              "variants": [
+                "h3-l06-v01",
+                "h3-l06-v02"
+              ]
+            },
+            {
+              "words": [
+                "卡|ka3",
+                "信用卡|xin4 yong4 ka3",
+                "用|yong4"
+              ],
+              "sentences": [
+                "h3-l06-s08",
+                "h3-l06-s09",
+                "h3-l06-s10",
+                "h3-l06-s11"
+              ],
+              "practice": [
+                "h3-l06-s12",
+                "h3-l06-s13",
+                "h3-l06-s14",
+                "h3-l06-s15"
+              ],
+              "variants": [
+                "h3-l06-v03",
+                "h3-l06-v04"
+              ]
+            },
+            {
+              "words": [
+                "不用|bu2 yong4"
+              ],
+              "grammar": [
+                "h3-g14"
+              ],
+              "sentences": [
+                "h3-l06-s16",
+                "h3-l06-s17",
+                "h3-l06-s18"
+              ],
+              "practice": [
+                "h3-l06-s19",
+                "h3-l06-s20",
+                "h3-l06-s21",
+                "h3-l06-s22"
+              ],
+              "variants": [
+                "h3-l06-v05",
+                "h3-l06-v06"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g15"
+              ],
+              "sentences": [
+                "h3-l06-s23",
+                "h3-l06-s24",
+                "h3-l06-s25"
+              ],
+              "practice": [
+                "h3-l06-s26",
+                "h3-l06-s27",
+                "h3-l06-s28"
+              ],
+              "variants": [
+                "h3-l06-v07",
+                "h3-l06-v08"
+              ]
+            },
+            {
+              "words": [
+                "记|ji4"
+              ],
+              "extra": [
+                "密码|mi4 ma3"
+              ],
+              "grammar": [
+                "h3-g16"
+              ],
+              "sentences": [
+                "h3-l06-s29",
+                "h3-l06-s30",
+                "h3-l06-s31",
+                "h3-l06-s32"
+              ],
+              "practice": [
+                "h3-l06-s33",
+                "h3-l06-s34",
+                "h3-l06-s35"
+              ],
+              "variants": [
+                "h3-l06-v09"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l06-s36",
+                "h3-l06-s37"
+              ],
+              "practice": [
+                "h3-l06-s38",
+                "h3-l06-s39",
+                "h3-l06-s40"
+              ],
+              "variants": [
+                "h3-l06-v10",
+                "h3-l06-v11"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l07",
+          "title": "Mit dem Rad zur Uni",
+          "goal": "Du kannst Fahrräder und Autos zählen, dich im Verkehr zurechtfinden und sagen, dass kein einziges … da ist.",
+          "scene": "Lena kauft ein Fahrrad und fährt zum ersten Mal durch den Verkehr.",
+          "kind": "neu",
+          "words": [
+            "自行车|zi4 xing2 che1",
+            "骑|qi2",
+            "汽车|qi4 che1",
+            "辆|liang4",
+            "马路|ma3 lu4",
+            "路口|lu4 kou3",
+            "路边|lu4 bian1",
+            "红绿灯|hong2 lv4 deng1",
+            "经过|jing1 guo4",
+            "安全|an1 quan2",
+            "小心|xiao3 xin1",
+            "注意|zhu4 yi4"
+          ],
+          "grammar": [
+            "h3-g17",
+            "h3-g18"
+          ],
+          "sentences": [
+            "h3-l07-s01",
+            "h3-l07-s02",
+            "h3-l07-s03",
+            "h3-l07-s04",
+            "h3-l07-s09",
+            "h3-l07-s10",
+            "h3-l07-s11",
+            "h3-l07-s12",
+            "h3-l07-s13",
+            "h3-l07-s17",
+            "h3-l07-s18",
+            "h3-l07-s19",
+            "h3-l07-s20",
+            "h3-l07-s24",
+            "h3-l07-s25",
+            "h3-l07-s26",
+            "h3-l07-s27",
+            "h3-l07-s31",
+            "h3-l07-s32",
+            "h3-l07-s33",
+            "h3-l07-s34",
+            "h3-l07-s38",
+            "h3-l07-s39"
+          ],
+          "practice": [
+            "h3-l07-s05",
+            "h3-l07-s06",
+            "h3-l07-s07",
+            "h3-l07-s08",
+            "h3-l07-s14",
+            "h3-l07-s15",
+            "h3-l07-s16",
+            "h3-l07-s21",
+            "h3-l07-s22",
+            "h3-l07-s23",
+            "h3-l07-s28",
+            "h3-l07-s29",
+            "h3-l07-s30",
+            "h3-l07-s35",
+            "h3-l07-s36",
+            "h3-l07-s37",
+            "h3-l07-s40",
+            "h3-l07-s41",
+            "h3-l07-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l07-v01",
+            "h3-l07-v02",
+            "h3-l07-v03",
+            "h3-l07-v04",
+            "h3-l07-v05",
+            "h3-l07-v06",
+            "h3-l07-v07",
+            "h3-l07-v08",
+            "h3-l07-v09",
+            "h3-l07-v10",
+            "h3-l07-v11"
+          ],
+          "write": [
+            "安全|an1 quan2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l07-s09",
+              "gap": 4,
+              "wrong": [
+                "张|zhang1",
+                "本|ben3"
+              ]
+            },
+            {
+              "s": "h3-l07-s33",
+              "gap": 2,
+              "wrong": [
+                "还|hai2",
+                "才|cai2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "自行车|zi4 xing2 che1",
+                "骑|qi2",
+                "汽车|qi4 che1"
+              ],
+              "sentences": [
+                "h3-l07-s01",
+                "h3-l07-s02",
+                "h3-l07-s03",
+                "h3-l07-s04"
+              ],
+              "practice": [
+                "h3-l07-s05",
+                "h3-l07-s06",
+                "h3-l07-s07",
+                "h3-l07-s08"
+              ],
+              "variants": [
+                "h3-l07-v01",
+                "h3-l07-v02"
+              ]
+            },
+            {
+              "words": [
+                "辆|liang4"
+              ],
+              "grammar": [
+                "h3-g17"
+              ],
+              "sentences": [
+                "h3-l07-s09",
+                "h3-l07-s10",
+                "h3-l07-s11",
+                "h3-l07-s12",
+                "h3-l07-s13"
+              ],
+              "practice": [
+                "h3-l07-s14",
+                "h3-l07-s15",
+                "h3-l07-s16"
+              ],
+              "variants": [
+                "h3-l07-v03"
+              ]
+            },
+            {
+              "words": [
+                "马路|ma3 lu4",
+                "路口|lu4 kou3",
+                "路边|lu4 bian1",
+                "红绿灯|hong2 lv4 deng1"
+              ],
+              "sentences": [
+                "h3-l07-s17",
+                "h3-l07-s18",
+                "h3-l07-s19",
+                "h3-l07-s20"
+              ],
+              "practice": [
+                "h3-l07-s21",
+                "h3-l07-s22",
+                "h3-l07-s23"
+              ],
+              "variants": [
+                "h3-l07-v04"
+              ]
+            },
+            {
+              "words": [
+                "经过|jing1 guo4",
+                "安全|an1 quan2",
+                "小心|xiao3 xin1",
+                "注意|zhu4 yi4"
+              ],
+              "sentences": [
+                "h3-l07-s24",
+                "h3-l07-s25",
+                "h3-l07-s26",
+                "h3-l07-s27"
+              ],
+              "practice": [
+                "h3-l07-s28",
+                "h3-l07-s29",
+                "h3-l07-s30"
+              ],
+              "variants": [
+                "h3-l07-v05"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g18"
+              ],
+              "sentences": [
+                "h3-l07-s31",
+                "h3-l07-s32",
+                "h3-l07-s33",
+                "h3-l07-s34"
+              ],
+              "practice": [
+                "h3-l07-s35",
+                "h3-l07-s36",
+                "h3-l07-s37"
+              ],
+              "variants": [
+                "h3-l07-v06",
+                "h3-l07-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l07-s38",
+                "h3-l07-s39"
+              ],
+              "practice": [
+                "h3-l07-s40",
+                "h3-l07-s41",
+                "h3-l07-s42"
+              ],
+              "variants": [
+                "h3-l07-v08",
+                "h3-l07-v09",
+                "h3-l07-v10",
+                "h3-l07-v11"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l08",
+          "title": "Wo ist mein Fahrrad?",
+          "goal": "Du kannst sagen, was gerade eben geschehen ist, dass etwas weg ist und was mit etwas geschehen ist.",
+          "scene": "Lenas Fahrrad steht nicht mehr vor dem Supermarkt.",
+          "kind": "neu",
+          "words": [
+            "不见|bu2 jian4",
+            "刚|gang1",
+            "刚刚|gang1 gang1",
+            "刚才|gang1 cai2",
+            "发现|fa1 xian4",
+            "奇怪|qi2 guai4",
+            "突然|tu1 ran2",
+            "急|ji2",
+            "丢|diu1",
+            "着急|zhao2 ji2",
+            "怎么办|zen3 me5 ban4",
+            "被|bei4"
+          ],
+          "grammar": [
+            "h3-g19",
+            "h3-g20",
+            "h3-g21"
+          ],
+          "sentences": [
+            "h3-l08-s01",
+            "h3-l08-s02",
+            "h3-l08-s03",
+            "h3-l08-s04",
+            "h3-l08-s08",
+            "h3-l08-s09",
+            "h3-l08-s10",
+            "h3-l08-s11",
+            "h3-l08-s15",
+            "h3-l08-s16",
+            "h3-l08-s17",
+            "h3-l08-s18",
+            "h3-l08-s23",
+            "h3-l08-s24",
+            "h3-l08-s25",
+            "h3-l08-s30",
+            "h3-l08-s31",
+            "h3-l08-s32",
+            "h3-l08-s33",
+            "h3-l08-s38",
+            "h3-l08-s39"
+          ],
+          "practice": [
+            "h3-l08-s05",
+            "h3-l08-s06",
+            "h3-l08-s07",
+            "h3-l08-s12",
+            "h3-l08-s13",
+            "h3-l08-s14",
+            "h3-l08-s19",
+            "h3-l08-s20",
+            "h3-l08-s21",
+            "h3-l08-s22",
+            "h3-l08-s26",
+            "h3-l08-s27",
+            "h3-l08-s28",
+            "h3-l08-s29",
+            "h3-l08-s34",
+            "h3-l08-s35",
+            "h3-l08-s36",
+            "h3-l08-s37",
+            "h3-l08-s40",
+            "h3-l08-s41",
+            "h3-l08-s42"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l08-v01",
+            "h3-l08-v02",
+            "h3-l08-v03",
+            "h3-l08-v04",
+            "h3-l08-v05",
+            "h3-l08-v06",
+            "h3-l08-v07",
+            "h3-l08-v08",
+            "h3-l08-v09",
+            "h3-l08-v10"
+          ],
+          "write": [
+            "被|bei4",
+            "急|ji2",
+            "刚|gang1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l08-s30",
+              "gap": 3,
+              "wrong": [
+                "把|ba3",
+                "在|zai4"
+              ]
+            },
+            {
+              "s": "h3-l08-s21",
+              "gap": 5,
+              "wrong": [
+                "走|zou3",
+                "见|jian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "不见|bu2 jian4",
+                "刚|gang1",
+                "刚刚|gang1 gang1",
+                "刚才|gang1 cai2"
+              ],
+              "grammar": [
+                "h3-g19"
+              ],
+              "sentences": [
+                "h3-l08-s01",
+                "h3-l08-s02",
+                "h3-l08-s03",
+                "h3-l08-s04"
+              ],
+              "practice": [
+                "h3-l08-s05",
+                "h3-l08-s06",
+                "h3-l08-s07"
+              ]
+            },
+            {
+              "words": [
+                "发现|fa1 xian4",
+                "奇怪|qi2 guai4",
+                "突然|tu1 ran2",
+                "急|ji2"
+              ],
+              "sentences": [
+                "h3-l08-s08",
+                "h3-l08-s09",
+                "h3-l08-s10",
+                "h3-l08-s11"
+              ],
+              "practice": [
+                "h3-l08-s12",
+                "h3-l08-s13",
+                "h3-l08-s14"
+              ],
+              "variants": [
+                "h3-l08-v01"
+              ]
+            },
+            {
+              "words": [
+                "丢|diu1"
+              ],
+              "grammar": [
+                "h3-g20"
+              ],
+              "sentences": [
+                "h3-l08-s15",
+                "h3-l08-s16",
+                "h3-l08-s17",
+                "h3-l08-s18"
+              ],
+              "practice": [
+                "h3-l08-s19",
+                "h3-l08-s20",
+                "h3-l08-s21",
+                "h3-l08-s22"
+              ],
+              "variants": [
+                "h3-l08-v02",
+                "h3-l08-v03"
+              ]
+            },
+            {
+              "words": [
+                "着急|zhao2 ji2",
+                "怎么办|zen3 me5 ban4"
+              ],
+              "sentences": [
+                "h3-l08-s23",
+                "h3-l08-s24",
+                "h3-l08-s25"
+              ],
+              "practice": [
+                "h3-l08-s26",
+                "h3-l08-s27",
+                "h3-l08-s28",
+                "h3-l08-s29"
+              ],
+              "variants": [
+                "h3-l08-v04",
+                "h3-l08-v05"
+              ]
+            },
+            {
+              "words": [
+                "被|bei4"
+              ],
+              "grammar": [
+                "h3-g21"
+              ],
+              "sentences": [
+                "h3-l08-s30",
+                "h3-l08-s31",
+                "h3-l08-s32",
+                "h3-l08-s33"
+              ],
+              "practice": [
+                "h3-l08-s34",
+                "h3-l08-s35",
+                "h3-l08-s36",
+                "h3-l08-s37"
+              ],
+              "variants": [
+                "h3-l08-v06",
+                "h3-l08-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l08-s38",
+                "h3-l08-s39"
+              ],
+              "practice": [
+                "h3-l08-s40",
+                "h3-l08-s41",
+                "h3-l08-s42"
+              ],
+              "variants": [
+                "h3-l08-v08",
+                "h3-l08-v09",
+                "h3-l08-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-tr02",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „In der Bank“, „Mit dem Rad zur Uni“ und „Wo ist mein Fahrrad?“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l09",
+          "title": "Wo ist Norden?",
+          "goal": "Du kannst nach der Richtung fragen und Wege mit Himmelsrichtungen beschreiben: nach Norden, geradeaus, nach links.",
+          "scene": "Lena sucht mit der Karte auf dem Handy ein Restaurant im Osten der Stadt.",
+          "kind": "neu",
+          "words": [
+            "地图|di4 tu2",
+            "方向|fang1 xiang4",
+            "一直|yi4 zhi2",
+            "东|dong1",
+            "南|nan2",
+            "西|xi1",
+            "北|bei3",
+            "东北|dong1 bei3",
+            "东南|dong1 nan2",
+            "西北|xi1 bei3",
+            "西南|xi1 nan2",
+            "向|xiang4"
+          ],
+          "grammar": [
+            "h3-g22",
+            "h3-g23"
+          ],
+          "sentences": [
+            "h3-l09-s01",
+            "h3-l09-s02",
+            "h3-l09-s03",
+            "h3-l09-s04",
+            "h3-l09-s09",
+            "h3-l09-s10",
+            "h3-l09-s11",
+            "h3-l09-s12",
+            "h3-l09-s16",
+            "h3-l09-s17",
+            "h3-l09-s18",
+            "h3-l09-s19",
+            "h3-l09-s23",
+            "h3-l09-s24",
+            "h3-l09-s25",
+            "h3-l09-s26",
+            "h3-l09-s30",
+            "h3-l09-s31"
+          ],
+          "practice": [
+            "h3-l09-s05",
+            "h3-l09-s06",
+            "h3-l09-s07",
+            "h3-l09-s08",
+            "h3-l09-s13",
+            "h3-l09-s14",
+            "h3-l09-s15",
+            "h3-l09-s20",
+            "h3-l09-s21",
+            "h3-l09-s22",
+            "h3-l09-s27",
+            "h3-l09-s28",
+            "h3-l09-s29",
+            "h3-l09-s32",
+            "h3-l09-s33",
+            "h3-l09-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l09-v01",
+            "h3-l09-v02",
+            "h3-l09-v03",
+            "h3-l09-v04",
+            "h3-l09-v05",
+            "h3-l09-v06",
+            "h3-l09-v07",
+            "h3-l09-v08"
+          ],
+          "write": [
+            "方向|fang1 xiang4",
+            "南|nan2",
+            "北|bei3"
+          ],
+          "drills": [
+            {
+              "s": "h3-l09-s14",
+              "gap": 1,
+              "wrong": [
+                "往|wang3",
+                "从|cong2"
+              ]
+            },
+            {
+              "s": "h3-l09-s25",
+              "gap": 1,
+              "wrong": [
+                "到|dao4",
+                "在|zai4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "地图|di4 tu2",
+                "方向|fang1 xiang4",
+                "一直|yi4 zhi2"
+              ],
+              "sentences": [
+                "h3-l09-s01",
+                "h3-l09-s02",
+                "h3-l09-s03",
+                "h3-l09-s04"
+              ],
+              "practice": [
+                "h3-l09-s05",
+                "h3-l09-s06",
+                "h3-l09-s07",
+                "h3-l09-s08"
+              ],
+              "variants": [
+                "h3-l09-v01",
+                "h3-l09-v02"
+              ]
+            },
+            {
+              "words": [
+                "东|dong1",
+                "南|nan2",
+                "西|xi1",
+                "北|bei3"
+              ],
+              "grammar": [
+                "h3-g22"
+              ],
+              "sentences": [
+                "h3-l09-s09",
+                "h3-l09-s10",
+                "h3-l09-s11",
+                "h3-l09-s12"
+              ],
+              "practice": [
+                "h3-l09-s13",
+                "h3-l09-s14",
+                "h3-l09-s15"
+              ]
+            },
+            {
+              "words": [
+                "东北|dong1 bei3",
+                "东南|dong1 nan2",
+                "西北|xi1 bei3",
+                "西南|xi1 nan2"
+              ],
+              "sentences": [
+                "h3-l09-s16",
+                "h3-l09-s17",
+                "h3-l09-s18",
+                "h3-l09-s19"
+              ],
+              "practice": [
+                "h3-l09-s20",
+                "h3-l09-s21",
+                "h3-l09-s22"
+              ],
+              "variants": [
+                "h3-l09-v03"
+              ]
+            },
+            {
+              "words": [
+                "向|xiang4"
+              ],
+              "grammar": [
+                "h3-g23"
+              ],
+              "sentences": [
+                "h3-l09-s23",
+                "h3-l09-s24",
+                "h3-l09-s25",
+                "h3-l09-s26"
+              ],
+              "practice": [
+                "h3-l09-s27",
+                "h3-l09-s28",
+                "h3-l09-s29"
+              ],
+              "variants": [
+                "h3-l09-v04",
+                "h3-l09-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l09-s30",
+                "h3-l09-s31"
+              ],
+              "practice": [
+                "h3-l09-s32",
+                "h3-l09-s33",
+                "h3-l09-s34"
+              ],
+              "variants": [
+                "h3-l09-v06",
+                "h3-l09-v07",
+                "h3-l09-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-t02",
+          "title": "Test: Neue Wege",
+          "goal": "Du zeigst, dass du in der Bank zurechtkommst, über Rad und Verkehr sprichst, sagst, was geschehen ist, und Wege beschreibst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l06-s02",
+            "h3-l06-s09",
+            "h3-l06-s18",
+            "h3-l06-s25",
+            "h3-l06-s32",
+            "h3-l06-s37",
+            "h3-l07-s10",
+            "h3-l07-s12",
+            "h3-l07-s22",
+            "h3-l07-s26",
+            "h3-l07-s31",
+            "h3-l07-s39",
+            "h3-l08-s02",
+            "h3-l08-s08",
+            "h3-l08-s15",
+            "h3-l08-s26",
+            "h3-l08-s30",
+            "h3-l08-s33",
+            "h3-l09-s05",
+            "h3-l09-s11",
+            "h3-l09-s12",
+            "h3-l09-s17",
+            "h3-l09-s25",
+            "h3-l09-s31"
+          ],
+          "write": [
+            "信用卡|xin4 yong4 ka3",
+            "办|ban4",
+            "银行|yin2 hang2",
+            "安全|an1 quan2",
+            "被|bei4",
+            "急|ji2",
+            "刚|gang1",
+            "方向|fang1 xiang4",
+            "南|nan2",
+            "北|bei3"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l06-s02",
+                "h3-l06-s09",
+                "h3-l06-s18",
+                "h3-l06-s25",
+                "h3-l06-s32",
+                "h3-l06-s37",
+                "h3-l07-s10",
+                "h3-l07-s12"
+              ]
+            },
+            {
+              "review": [
+                "h3-l07-s22",
+                "h3-l07-s26",
+                "h3-l07-s31",
+                "h3-l07-s39",
+                "h3-l08-s02",
+                "h3-l08-s08",
+                "h3-l08-s15",
+                "h3-l08-s26"
+              ]
+            },
+            {
+              "review": [
+                "h3-l08-s30",
+                "h3-l08-s33",
+                "h3-l09-s05",
+                "h3-l09-s11",
+                "h3-l09-s12",
+                "h3-l09-s17",
+                "h3-l09-s25",
+                "h3-l09-s31"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-tr02-zeichen",
+          "after": "h3-l08"
+        },
+        {
+          "id": "h3-u02-zeichen",
+          "after": "h3-l09"
+        }
+      ]
     }
   ]
 }
