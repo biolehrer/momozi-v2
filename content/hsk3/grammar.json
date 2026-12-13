@@ -50,7 +50,7 @@
       "id": "h3-g03",
       "level": 3,
       "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 158",
-      "title": "Wir beide: 咱们 und 别人",
+      "title": "Wir mit dir: 咱们 und 别人",
       "summary": "咱们 heißt „wir“ und schließt den, mit dem man spricht, immer ein. 别人 heißt „andere (Leute)“.",
       "explain": [
         "我们 kann den Angesprochenen einschließen oder nicht. 咱们 (zánmen) schließt ihn immer ein: du und ich, ihr und wir. Man hört es vor allem im Norden Chinas, auch in Peking.",
@@ -393,19 +393,19 @@
       "level": 3,
       "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 226",
       "title": "Jemand kommt dazu: 六层搬来了一家人",
-      "summary": "Wenn irgendwo jemand Neues auftaucht, steht der Ort vorn. Dann kommen das Verb mit 来, 进来, 过来 oder 出来, oft 了 und zuletzt, wer kommt, mit Zahl.",
+      "summary": "Wenn irgendwo jemand oder etwas Neues auftaucht, steht der Ort vorn. Dann kommen das Verb mit 来, 进来, 过来 oder 出来, oft 了 und zuletzt, wer oder was kommt, mit Zahl.",
       "explain": [
         "Erst der Ort, dann was geschieht, zuletzt wer: 六层搬来了一家人。 Ins sechste Geschoss ist eine Familie eingezogen.",
-        "Wer hinten steht, ist neu und noch unbekannt. Deshalb steht dort eine Menge wie 一个, 两个, 一只 (yì zhī) oder 一家: 外面走进来一个阿姨。 Von draußen kommt eine Frau herein.",
+        "Wer oder was hinten steht, ist neu und noch unbekannt. Deshalb steht dort eine Menge wie 一个, 两个, 一只 (yì zhī) oder 一家: 外面走进来一个阿姨。 Von draußen kommt eine Frau herein.",
         "Kennt man die Person schon, beginnt der Satz mit ihr: 浩然进来了。 Haoran ist hereingekommen."
       ],
       "patterns": [
         {
-          "form": "Ort + Verb + 来 / 进来 / 过来 / 出来 + 了 + Menge + wer",
-          "de": "irgendwo taucht jemand auf"
+          "form": "Ort + Verb + 来 / 进来 / 过来 / 出来 + 了 + Menge + wer oder was",
+          "de": "irgendwo taucht jemand oder etwas auf"
         },
         {
-          "form": "Ort + Verb + 来 / 进来 / 过来 / 出来 + Menge + wer",
+          "form": "Ort + Verb + 来 / 进来 / 过来 / 出来 + Menge + wer oder was",
           "de": "gerade jetzt, ohne 了"
         }
       ],
@@ -417,7 +417,7 @@
       ],
       "pitfalls": [
         "Vor dem Ort steht kein 在: 外面走进来一个阿姨.",
-        "Wer kommt, steht hinter dem Verb und hat eine Menge: 一个阿姨, 两个人, 一只猫 (yì zhī māo)."
+        "Wer oder was kommt, steht hinter dem Verb und hat eine Menge: 一个阿姨, 两个人, 一只猫 (yì zhī māo)."
       ],
       "reviewed": {
         "by": "Claude",
@@ -470,6 +470,7 @@
         "Mit 吗 am Ende fragt man nur „ja oder nein?“: 你们想喝一点儿什么吗？ Möchtet ihr etwas trinken? Ohne 吗 fragt man, was: 你们想喝一点儿什么？ Was möchtet ihr trinken?",
         "So auch mit 哪儿 und 谁: 你们周末去哪儿玩了吗？ Wart ihr am Wochenende irgendwo unterwegs? 你们在这儿认识谁吗？ Kennt ihr hier jemanden?",
         "哪天 mit 吧 macht einen Vorschlag für irgendwann: 咱们哪天一起去公园吧。 Lass uns irgendwann zusammen in den Park gehen.",
+        "Auch in anderen Aussagen und Vorschlägen heißt es „irgend-“: 你们先喝一点儿什么吧。 Trinkt doch erst einmal etwas. 我想请谁来帮帮忙。 Ich möchte jemanden bitten, mir zu helfen.",
         "Mit 不 oder 没 davor heißt es „nichts (Besonderes)“ oder „nirgendwohin“: 我不想吃什么。 Ich möchte gerade nichts essen. 我周末没去哪儿。 Am Wochenende bin ich nirgendwohin gegangen."
       ],
       "patterns": [
@@ -478,8 +479,8 @@
           "de": "etwas, irgendwo, jemand … ?"
         },
         {
-          "form": "哪天 … 吧",
-          "de": "irgendwann einmal …"
+          "form": "… 什么 / 谁 / 哪天 … 吧",
+          "de": "Vorschlag: etwas, jemand, irgendwann"
         },
         {
           "form": "不 / 没 … 什么 / 哪儿",
@@ -494,7 +495,7 @@
         "h3-l05-s33"
       ],
       "pitfalls": [
-        "Ohne 吗 ist es wieder eine echte Frage: 你们周末去哪儿玩了？ Wo wart ihr am Wochenende unterwegs?"
+        "Steht am Ende ein Fragezeichen ohne 吗, fragt das Wort wieder: 你们周末去哪儿玩了？ Wo wart ihr am Wochenende unterwegs?"
       ],
       "reviewed": {
         "by": "Claude",

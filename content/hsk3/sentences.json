@@ -210,7 +210,10 @@
         "吗|ma5"
       ],
       "spoken": "wan3 shang5/zhe4 r5/an1 jing4/ma5 ?",
-      "de": "Ist es hier abends ruhig?"
+      "de": "Ist es hier abends ruhig?",
+      "alt": [
+        "这儿晚上安静吗？"
+      ]
     },
     {
       "id": "h3-l01-s14",
@@ -361,7 +364,10 @@
         "跳舞|tiao4 wu3"
       ],
       "spoken": "wan3 shang5/hen3/duo1/ren2/zai4/xiao3 qu1/li5/tiao4 wu3 .",
-      "de": "Abends tanzen viele Leute in der Wohnanlage."
+      "de": "Abends tanzen viele Leute in der Wohnanlage.",
+      "alt": [
+        "很多人晚上在小区里跳舞。"
+      ]
     },
     {
       "id": "h3-l01-s23",
@@ -435,6 +441,9 @@
       ],
       "spoken": "zao3 shang5/hen3/duo1/ren2/zai4/xiao3 qu1/li5/pao3 bu4 .",
       "de": "Morgens laufen viele Leute in der Wohnanlage.",
+      "alt": [
+        "很多人早上在小区里跑步。"
+      ],
       "of": "h3-l01-s22"
     },
     {
@@ -708,7 +717,10 @@
         "搬家|ban1 jia1"
       ],
       "spoken": "zhe4 ge5/zhou1 mo4/wo3 men5/ban1 jia1 .",
-      "de": "Dieses Wochenende ziehen wir um."
+      "de": "Dieses Wochenende ziehen wir um.",
+      "alt": [
+        "我们这个周末搬家。"
+      ]
     },
     {
       "id": "h3-l02-s02",
@@ -803,6 +815,9 @@
       ],
       "spoken": "xia4/ge5/zhou1 mo4/wo3 men5/ban1 jia1 .",
       "de": "Nächstes Wochenende ziehen wir um.",
+      "alt": [
+        "我们下个周末搬家。"
+      ],
       "of": "h3-l02-s01"
     },
     {
@@ -1403,10 +1418,9 @@
     },
     {
       "id": "h3-l03-s07",
-      "zh": "我们的屋子不大，但是很安静。",
+      "zh": "这个屋子不大，但是很安静。",
       "words": [
-        "我们|wo3 men5",
-        "的|de5",
+        "这个|zhe4 ge5",
         "屋子|wu1 zi5",
         "不|bu4",
         "大|da4",
@@ -1414,8 +1428,8 @@
         "很|hen3",
         "安静|an1 jing4"
       ],
-      "spoken": "wo3 men5/de5/wu1 zi5/bu2/da4 , dan4 shi4/hen3/an1 jing4 .",
-      "de": "Unsere Zimmer sind nicht groß, aber ruhig."
+      "spoken": "zhe4 ge5/wu1 zi5/bu2/da4 , dan4 shi4/hen3/an1 jing4 .",
+      "de": "Dieses Zimmer ist nicht groß, aber ruhig."
     },
     {
       "id": "h3-l03-v01",
@@ -1628,7 +1642,10 @@
         "洗澡|xi3 zao3"
       ],
       "spoken": "hao4 ran2/xi3 huan5/wan3 shang5/xi2 zao3 .",
-      "de": "Haoran duscht gern abends."
+      "de": "Haoran duscht gern abends.",
+      "alt": [
+        "浩然晚上喜欢洗澡。"
+      ]
     },
     {
       "id": "h3-l03-v06",
@@ -1929,7 +1946,10 @@
         "干净|gan1 jing4"
       ],
       "spoken": "wei4 sheng1 jian1/xian4 zai4/te4 bie2/gan1 jing4 .",
-      "de": "Das Bad ist jetzt besonders sauber."
+      "de": "Das Bad ist jetzt besonders sauber.",
+      "alt": [
+        "现在卫生间特别干净。"
+      ]
     },
     {
       "id": "h3-l03-s36",
@@ -1991,6 +2011,9 @@
       ],
       "spoken": "wu1 zi5/xian4 zai4/te4 bie2/gan1 jing4 .",
       "de": "Die Zimmer sind jetzt besonders sauber.",
+      "alt": [
+        "现在屋子特别干净。"
+      ],
       "of": "h3-l03-s35"
     },
     {
@@ -2318,7 +2341,7 @@
         "了|le5"
       ],
       "spoken": "xian4 zai4/you3/dian4/le5 !",
-      "de": "Jetzt ist der Strom wieder da!"
+      "de": "Jetzt gibt es Strom!"
     },
     {
       "id": "h3-l04-s21",
@@ -2588,9 +2611,9 @@
     },
     {
       "id": "h3-l04-s35",
-      "zh": "一张沙发是欣怡的爸爸妈妈给的。",
+      "zh": "那张沙发是欣怡的爸爸妈妈给的。",
       "words": [
-        "一|yi1",
+        "那|na4",
         "张|zhang1",
         "沙发|sha1 fa1",
         "是|shi4",
@@ -2601,8 +2624,9 @@
         "给|gei3",
         "的|de5"
       ],
-      "spoken": "yi4/zhang1/sha1 fa1/shi4/xin1 yi2/de5/ba4 ba5/ma1 ma5/gei3/de5 .",
-      "de": "Ein Sofa haben uns Xinyis Eltern gegeben."
+      "spoken": "na4/zhang1/sha1 fa1/shi4/xin1 yi2/de5/ba4 ba5/ma1 ma5/gei3/de5 .",
+      "de": "Das Sofa dort ist von Xinyis Eltern.",
+      "lit": "Das Sofa dort haben Xinyis Eltern gegeben."
     },
     {
       "id": "h3-l04-v09",
@@ -2836,16 +2860,16 @@
     },
     {
       "id": "h3-l05-s14",
-      "zh": "孩子叫我阿姨！",
+      "zh": "孩子叫我姐姐！",
       "words": [
         "孩子|hai2 zi5",
         "叫|jiao4",
         "我|wo3",
-        "阿姨|a1 yi2"
+        "姐姐|jie3 jie5"
       ],
-      "spoken": "hai2 zi5/jiao4/wo3/a1 yi2 !",
-      "de": "Das Kind nennt mich „Tante“!",
-      "note": "Kleine Kinder sagen 阿姨 auch zu jungen Frauen."
+      "spoken": "hai2 zi5/jiao4/wo2/jie3 jie5 !",
+      "de": "Das Kind nennt mich „große Schwester“!",
+      "note": "Kinder sagen zu jungen Frauen 姐姐, zu Frauen im Alter ihrer Eltern 阿姨."
     },
     {
       "id": "h3-l05-v04",
@@ -2962,9 +2986,10 @@
     },
     {
       "id": "h3-l05-s19",
-      "zh": "这个沙发很旧，但是很舒服。",
+      "zh": "这张沙发很旧，但是很舒服。",
       "words": [
-        "这个|zhe4 ge5",
+        "这|zhe4",
+        "张|zhang1",
         "沙发|sha1 fa1",
         "很|hen3",
         "旧|jiu4",
@@ -2972,8 +2997,8 @@
         "很|hen3",
         "舒服|shu1 fu5"
       ],
-      "spoken": "zhe4 ge5/sha1 fa1/hen3/jiu4 , dan4 shi4/hen3/shu1 fu5 .",
-      "de": "Das Sofa ist alt, aber sehr bequem."
+      "spoken": "zhe4/zhang1/sha1 fa1/hen3/jiu4 , dan4 shi4/hen3/shu1 fu5 .",
+      "de": "Dieses Sofa ist alt, aber sehr bequem."
     },
     {
       "id": "h3-l05-s20",
@@ -3005,7 +3030,10 @@
       ],
       "spoken": "wo3 men5/de5/jiu4/sha1 fa1/xian4 zai4/zai4/liu4/ceng2 .",
       "de": "Unser altes Sofa steht jetzt im fünften Stock.",
-      "lit": "Unser altes Sofa ist jetzt im 6. Geschoss."
+      "lit": "Unser altes Sofa ist jetzt im 6. Geschoss.",
+      "alt": [
+        "现在我们的旧沙发在六层。"
+      ]
     },
     {
       "id": "h3-l05-v06",
@@ -3233,7 +3261,10 @@
         "吧|ba5"
       ],
       "spoken": "zan2 men5/na3/tian1/yi4 qi3/qu4/gong1 yuan2/ba5 .",
-      "de": "Lass uns irgendwann zusammen in den Park gehen."
+      "de": "Lass uns irgendwann zusammen in den Park gehen.",
+      "alt": [
+        "哪天咱们一起去公园吧。"
+      ]
     },
     {
       "id": "h3-l05-s32",
@@ -3296,6 +3327,20 @@
       ]
     },
     {
+      "id": "h3-l05-s42",
+      "zh": "你们先喝一点儿什么吧。",
+      "words": [
+        "你们|ni3 men5",
+        "先|xian1",
+        "喝|he1",
+        "一点儿|yi4 dian3 r5",
+        "什么|shen2 me5",
+        "吧|ba5"
+      ],
+      "spoken": "ni3 men5/xian1/he1/yi4 dian3 r5/shen2 me5/ba5 .",
+      "de": "Trinkt doch erst einmal etwas."
+    },
+    {
       "id": "h3-l05-v10",
       "zh": "你们想吃一点儿什么吗？",
       "words": [
@@ -3325,6 +3370,9 @@
       ],
       "spoken": "zan2 men5/na3/tian1/yi4 qi3/qu4/kan4/dian4 ying3/ba5 .",
       "de": "Lass uns irgendwann zusammen ins Kino gehen.",
+      "alt": [
+        "哪天咱们一起去看电影吧。"
+      ],
       "of": "h3-l05-s31"
     },
     {

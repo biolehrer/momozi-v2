@@ -109,7 +109,7 @@
               "gap": 1,
               "wrong": [
                 "一些|yi4 xie1",
-                "有的|you3 de5"
+                "一点儿|yi4 dian3 r5"
               ]
             }
           ],
@@ -979,6 +979,7 @@
             "h3-l05-s28",
             "h3-l05-s34",
             "h3-l05-s35",
+            "h3-l05-s42",
             "h3-l05-s40",
             "h3-l05-s41"
           ],
@@ -1126,7 +1127,8 @@
               ],
               "practice": [
                 "h3-l05-s34",
-                "h3-l05-s35"
+                "h3-l05-s35",
+                "h3-l05-s42"
               ],
               "variants": [
                 "h3-l05-v10",
@@ -1172,7 +1174,7 @@
         {
           "id": "h3-t01",
           "title": "Test: Eine Wohnung für zwei",
-          "goal": "Du zeigst, dass du eine Wohnung beschreiben, beim Umzug sagen kannst, wohin etwas kommt, und neue Nachbarn begrüßt.",
+          "goal": "Du zeigst, dass du eine Wohnung beschreiben, beim Umzug sagen, wohin etwas kommt, und neue Nachbarn begrüßen kannst.",
           "kind": "wiederholung",
           "words": [],
           "grammar": [],
