@@ -1322,7 +1322,7 @@
         "h3-l14-s09"
       ],
       "pitfalls": [
-        "Auch ohne Täter steht das Verb nicht allein: 爷爷被送到医院了, nicht 爷爷被送了."
+        "Auch ohne Täter steht das Verb nicht allein: 爷爷被送到医院了, nicht 爷爷被送. Bei 送 gehört das Ziel dazu."
       ],
       "reviewed": {
         "by": "Claude",
@@ -1413,12 +1413,12 @@
             "why": "Opas Apfel ist weg, und Haoran war es: Der Apfel steht vorn, Haoran nach 被."
           },
           {
-            "situation": "Haoran sucht seinen Apfel. Opa hat ihn gegessen.",
+            "situation": "Xinyi fragt, was Opa gemacht hat. Er hat Haorans Apfel gegessen.",
             "answer": "h3-l14-s31",
             "wrong": [
               "h3-l14-s30"
             ],
-            "why": "Opa hat gehandelt: 爷爷 steht vorn, und 把 holt Haorans Apfel vor das Verb."
+            "why": "Gefragt ist, was Opa getan hat: 爷爷 steht vorn, und 把 holt Haorans Apfel vor das Verb."
           }
         ],
         "reshape": [
@@ -1533,7 +1533,7 @@
       "title": "Vorher und nachher: 吃饭以前, 睡觉前",
       "summary": "以前 (yǐqián) heißt „vor, bevor“, 以后 (yǐhòu) „nach, nachdem“. Sie stehen hinter dem Ereignis: 吃饭以前 „vor dem Essen“, 下班以后 „nach der Arbeit“.",
       "explain": [
-        "Wie eine Zeitangabe steht das Ganze vorn, vor oder nach dem Subjekt: 吃饭以前，爷爷得吃药。 Kürzer sagt man nur 前 oder 后: 睡觉前 „vor dem Schlafen“, 下班后 „nach der Arbeit“.",
+        "Wie eine Zeitangabe steht das Ganze vorn, vor oder nach dem Subjekt: 吃饭以前，爷爷得吃药。 Kürzer sagt man nur 前 oder 后: 睡觉前 „vor dem Schlafen“, 下班后 „nach der Arbeit“. Davor kann noch 在 stehen, mit gleicher Bedeutung: 在吃饭以前.",
         "Hinter einer Dauer heißt 以后 „… später, in …“: 三天以后 „drei Tage später, in drei Tagen“.",
         "Allein heißen sie „früher“ und „künftig, später“: 爷爷以前很少生病。 Früher war Opa selten krank. 以后别喝那么多咖啡了。 Trink künftig nicht mehr so viel Kaffee."
       ],
@@ -1578,7 +1578,7 @@
       "title": "Gesund sein ist das Wichtigste: 身体健康最重要",
       "summary": "Vorn kann statt eines Nomens auch eine Handlung oder ein kleiner Satz stehen, dahinter die Wertung: 照顾老人很累。 Alte Menschen zu pflegen ist anstrengend.",
       "explain": [
-        "Das Verb mit seinem Objekt steht vorn wie ein Nomen: 关心别人很重要。 Es ist wichtig, an andere zu denken. 多休息比较好。 Es ist besser, sich viel auszuruhen.",
+        "Das Verb mit seinem Objekt steht vorn wie ein Nomen: 关心别人很重要。 Es ist wichtig, an andere zu denken. 多休息比较好。 Es ist besser, sich viel auszuruhen. Auch ein Adjektiv kann vorn stehen: 太累了对身体不好。 Zu müde zu sein ist nicht gut für den Körper.",
         "Auch ein kleiner Satz kann vorn stehen: 身体健康最重要。 Gesund zu sein ist das Wichtigste, wörtlich: Der Körper ist gesund, das ist am wichtigsten.",
         "Im Deutschen braucht man dafür „zu“, „dass“ oder „es“. Im Chinesischen folgt die Wertung direkt."
       ],
