@@ -1785,6 +1785,428 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-st05",
+      "title": "Eis zum Trinken",
+      "scene": "An einem heißen Sonntag holt Lena Eis aus dem Supermarkt.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st05-01",
+          "zh": "这个星期天特别热，外面的太阳大极了。",
+          "words": [
+            "这个|zhe4 ge5",
+            "星期天|xing1 qi1 tian1",
+            "特别|te4 bie2",
+            "热|re4",
+            "外面|wai4 mian4",
+            "的|de5",
+            "太阳|tai4 yang2",
+            "大|da4",
+            "极|ji2",
+            "了|le5"
+          ],
+          "spoken": "zhe4 ge5/xing1 qi1 tian1/te4 bie2/re4 , wai4 mian5/de5/tai4 yang2/da4/ji2/le5 .",
+          "de": "Dieser Sonntag ist besonders heiß, draußen brennt die Sonne wahnsinnig.",
+          "lit": "Dieser Sonntag ist besonders heiß, die Sonne draußen ist äußerst groß."
+        },
+        {
+          "id": "h3-st05-02",
+          "zh": "丽娜和欣怡在家里，都不想出去。",
+          "words": [
+            "丽娜|li4 na4",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "在|zai4",
+            "家|jia1",
+            "里|li3",
+            "都|dou1",
+            "不|bu4",
+            "想|xiang3",
+            "出去|chu1 qu4"
+          ],
+          "spoken": "li4 na4/he2/xin1 yi2/zai4/jia1/li5 , dou1/bu4/xiang3/chu1 qu5 .",
+          "de": "Lena und Xinyi sind zu Hause und wollen beide nicht raus."
+        },
+        {
+          "id": "h3-st05-03",
+          "zh": "欣怡很想吃冰激凌，可是冰箱里一个也没有了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "很|hen3",
+            "想|xiang3",
+            "吃|chi1",
+            "冰激凌|bing1 ji1 ling2",
+            "可是|ke3 shi4",
+            "冰箱|bing1 xiang1",
+            "里|li3",
+            "一|yi1",
+            "个|ge4",
+            "也|ye3",
+            "没有|mei2 you3",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/hen2/xiang3/chi1/bing1 ji1 ling2 , ke3 shi4/bing1 xiang1/li5/yi2/ge5/ye3/mei2 you3/le5 .",
+          "de": "Xinyi hätte so gern ein Eis, aber im Kühlschrank ist keins mehr.",
+          "lit": "Xinyi möchte sehr gern Eis essen, aber im Kühlschrank ist nicht ein einziges mehr."
+        },
+        {
+          "id": "h3-st05-04",
+          "para": true,
+          "zh": "丽娜就去超市买了两个大冰激凌。",
+          "words": [
+            "丽娜|li4 na4",
+            "就|jiu4",
+            "去|qu4",
+            "超市|chao1 shi4",
+            "买|mai3",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "大|da4",
+            "冰激凌|bing1 ji1 ling2"
+          ],
+          "spoken": "li4 na4/jiu4/qu4/chao1 shi4/mai3/le5/liang3/ge5/da4/bing1 ji1 ling2 .",
+          "de": "Also geht Lena in den Supermarkt und kauft zwei große Eis.",
+          "lit": "Lena ist daraufhin in den Supermarkt gegangen und hat zwei große Eis gekauft."
+        },
+        {
+          "id": "h3-st05-05",
+          "zh": "回来的时候，她在楼下看见了李阿姨。",
+          "words": [
+            "回来|hui2 lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "她|ta1",
+            "在|zai4",
+            "楼|lou2",
+            "下|xia4",
+            "看见|kan4 jian4",
+            "了|le5",
+            "李|li3",
+            "阿姨|a1 yi2"
+          ],
+          "spoken": "hui2 lai5/de5/shi2 hou5 , ta1/zai4/lou2/xia4/kan4 jian4/le5/li3/a1 yi2 .",
+          "de": "Auf dem Rückweg trifft sie unten vor dem Haus Frau Li.",
+          "lit": "Als sie zurückkommt, sieht sie unten im Haus Frau Li."
+        },
+        {
+          "id": "h3-st05-06",
+          "zh": "李阿姨问她今天热不热，然后说了很多她儿子的事。",
+          "words": [
+            "李|li3",
+            "阿姨|a1 yi2",
+            "问|wen4",
+            "她|ta1",
+            "今天|jin1 tian1",
+            "热|re4",
+            "不|bu4",
+            "热|re4",
+            "然后|ran2 hou4",
+            "说|shuo1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "她|ta1",
+            "儿子|er2 zi5",
+            "的|de5",
+            "事|shi4"
+          ],
+          "spoken": "li3/a1 yi2/wen4/ta1/jin1 tian1/re4/bu5/re4 , ran2 hou4/shuo1/le5/hen3/duo1/ta1/er2 zi5/de5/shi4 .",
+          "de": "Frau Li fragt sie, ob es heute heiß ist, und erzählt dann viel von ihrem Sohn.",
+          "lit": "Frau Li fragt sie, ob es heute heiß ist oder nicht, danach erzählt sie viele Dinge über ihren Sohn."
+        },
+        {
+          "id": "h3-st05-07",
+          "zh": "丽娜不好意思走，在太阳下面站了半个小时。",
+          "words": [
+            "丽娜|li4 na4",
+            "不好意思|bu4 hao3 yi4 si5",
+            "走|zou3",
+            "在|zai4",
+            "太阳|tai4 yang2",
+            "下面|xia4 mian4",
+            "站|zhan4",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "li4 na4/bu4 hao3 yi4 si5/zou3 , zai4/tai4 yang2/xia4 mian5/zhan4/le5/ban4/ge5/xiao3 shi2 .",
+          "de": "Lena traut sich nicht wegzugehen und steht eine halbe Stunde in der Sonne.",
+          "lit": "Lena ist es peinlich zu gehen, sie steht eine halbe Stunde unter der Sonne."
+        },
+        {
+          "id": "h3-st05-08",
+          "para": true,
+          "zh": "到家的时候，两个冰激凌已经不能吃了，只能喝。",
+          "words": [
+            "到|dao4",
+            "家|jia1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "两|liang3",
+            "个|ge4",
+            "冰激凌|bing1 ji1 ling2",
+            "已经|yi3 jing1",
+            "不|bu4",
+            "能|neng2",
+            "吃|chi1",
+            "了|le5",
+            "只能|zhi3 neng2",
+            "喝|he1"
+          ],
+          "spoken": "dao4/jia1/de5/shi2 hou5 , liang3/ge5/bing1 ji1 ling2/yi3 jing1/bu4/neng2/chi1/le5 , zhi3 neng2/he1 .",
+          "de": "Als sie zu Hause ankommt, kann man die beiden Eis nicht mehr essen, nur noch trinken.",
+          "lit": "Als sie zu Hause ankommt, kann man die zwei Eis schon nicht mehr essen, man kann sie nur trinken."
+        },
+        {
+          "id": "h3-st05-09",
+          "zh": "欣怡拿来两个杯子，她们就坐在空调下面喝冰激凌。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "拿|na2",
+            "来|lai2",
+            "两|liang3",
+            "个|ge4",
+            "杯子|bei1 zi5",
+            "她们|ta1 men5",
+            "就|jiu4",
+            "坐|zuo4",
+            "在|zai4",
+            "空调|kong1 tiao2",
+            "下面|xia4 mian4",
+            "喝|he1",
+            "冰激凌|bing1 ji1 ling2"
+          ],
+          "spoken": "xin1 yi2/na2/lai2/liang3/ge5/bei1 zi5 , ta1 men5/jiu4/zuo4/zai4/kong1 tiao2/xia4 mian5/he1/bing1 ji1 ling2 .",
+          "de": "Xinyi holt zwei Gläser, und die beiden setzen sich unter die Klimaanlage und trinken ihr Eis.",
+          "lit": "Xinyi bringt zwei Gläser, dann sitzen sie unter der Klimaanlage und trinken Eis."
+        },
+        {
+          "id": "h3-st05-10",
+          "zh": "欣怡说，这是她喝过的最好喝的冰激凌。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "这|zhe4",
+            "是|shi4",
+            "她|ta1",
+            "喝|he1",
+            "过|guo5",
+            "的|de5",
+            "最好|zui4 hao3",
+            "喝|he1",
+            "的|de5",
+            "冰激凌|bing1 ji1 ling2"
+          ],
+          "spoken": "xin1 yi2/shuo1 , zhe4/shi4/ta1/he1/guo5/de5/zui4 hao3/he1/de5/bing1 ji1 ling2 .",
+          "de": "Xinyi sagt, das sei das beste Eis, das sie je getrunken habe.",
+          "lit": "Xinyi sagt, das ist das am besten schmeckende Eis, das sie getrunken hat."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum geht Lena in den Supermarkt?",
+          "options": [
+            "Xinyi möchte Eis, aber im Kühlschrank ist keins mehr.",
+            "Lena möchte Mineralwasser kaufen.",
+            "Im Supermarkt ist es kühler."
+          ],
+          "answer": 0,
+          "at": "h3-st05-04",
+          "from": "h3-st05-03"
+        },
+        {
+          "q": "Wen trifft Lena auf dem Rückweg?",
+          "options": [
+            "Frau Li, die Nachbarin",
+            "Haoran",
+            "Xinyis Mutter"
+          ],
+          "answer": 0,
+          "at": "h3-st05-05"
+        },
+        {
+          "type": "gap",
+          "line": "h3-st05-01",
+          "gap": 8,
+          "wrong": [
+            "很|hen3",
+            "太|tai4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-st05-04",
+          "at": "h3-st05-07",
+          "q": {
+            "id": "h3-st05-q1",
+            "zh": "丽娜为什么在太阳下面站了半个小时？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "在|zai4",
+              "太阳|tai4 yang2",
+              "下面|xia4 mian4",
+              "站|zhan4",
+              "了|le5",
+              "半|ban4",
+              "个|ge4",
+              "小时|xiao3 shi2"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/zai4/tai4 yang2/xia4 mian5/zhan4/le5/ban4/ge5/xiao3 shi2 ?",
+            "de": "Warum steht Lena eine halbe Stunde in der Sonne?"
+          },
+          "options": [
+            {
+              "id": "h3-st05-q1a",
+              "zh": "李阿姨跟她说了很多，她不好意思走。",
+              "words": [
+                "李|li3",
+                "阿姨|a1 yi2",
+                "跟|gen1",
+                "她|ta1",
+                "说|shuo1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1",
+                "她|ta1",
+                "不好意思|bu4 hao3 yi4 si5",
+                "走|zou3"
+              ],
+              "spoken": "li3/a1 yi2/gen1/ta1/shuo1/le5/hen3/duo1 , ta1/bu4 hao3 yi4 si5/zou3 .",
+              "de": "Frau Li erzählt ihr viel, und es ist ihr unangenehm zu gehen."
+            },
+            {
+              "id": "h3-st05-q1b",
+              "zh": "她在楼下等欣怡。",
+              "words": [
+                "她|ta1",
+                "在|zai4",
+                "楼|lou2",
+                "下|xia4",
+                "等|deng3",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "ta1/zai4/lou2/xia4/deng3/xin1 yi2 .",
+              "de": "Sie wartet unten auf Xinyi."
+            },
+            {
+              "id": "h3-st05-q1c",
+              "zh": "她觉得外面很舒服。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "外面|wai4 mian4",
+                "很|hen3",
+                "舒服|shu1 fu5"
+              ],
+              "spoken": "ta1/jue2 de5/wai4 mian5/hen3/shu1 fu5 .",
+              "de": "Sie findet es draußen sehr angenehm."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie ist das Eis, als Lena nach Hause kommt?",
+          "options": [
+            "Man kann es nur noch trinken.",
+            "Es ist noch ganz kalt.",
+            "Xinyi hat es schon gegessen."
+          ],
+          "answer": 0,
+          "at": "h3-st05-08"
+        },
+        {
+          "type": "zh",
+          "at": "h3-st05-10",
+          "q": {
+            "id": "h3-st05-q2",
+            "zh": "欣怡觉得这个冰激凌怎么样？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "觉得|jue2 de5",
+              "这个|zhe4 ge5",
+              "冰激凌|bing1 ji1 ling2",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "xin1 yi2/jue2 de5/zhe4 ge5/bing1 ji1 ling2/zen3 me5 yang4 ?",
+            "de": "Was sagt Xinyi über dieses Eis?"
+          },
+          "options": [
+            {
+              "id": "h3-st05-q2a",
+              "zh": "这是她喝过的最好喝的冰激凌。",
+              "words": [
+                "这|zhe4",
+                "是|shi4",
+                "她|ta1",
+                "喝|he1",
+                "过|guo5",
+                "的|de5",
+                "最好|zui4 hao3",
+                "喝|he1",
+                "的|de5",
+                "冰激凌|bing1 ji1 ling2"
+              ],
+              "spoken": "zhe4/shi4/ta1/he1/guo5/de5/zui4 hao3/he1/de5/bing1 ji1 ling2 .",
+              "de": "Es ist das beste Eis, das sie je getrunken hat."
+            },
+            {
+              "id": "h3-st05-q2b",
+              "zh": "太热了，她不想喝。",
+              "words": [
+                "太|tai4",
+                "热|re4",
+                "了|le5",
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "喝|he1"
+              ],
+              "spoken": "tai4/re4/le5 , ta1/bu4/xiang3/he1 .",
+              "de": "Es ist zu warm, sie will es nicht trinken."
+            },
+            {
+              "id": "h3-st05-q2c",
+              "zh": "她更喜欢吃西瓜。",
+              "words": [
+                "她|ta1",
+                "更|geng4",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "西瓜|xi1 gua1"
+              ],
+              "spoken": "ta1/geng4/xi3 huan5/chi1/xi1 gua1 .",
+              "de": "Sie isst lieber Wassermelone."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st05-08",
+            "h3-st05-09",
+            "h3-st05-10"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "冰激凌|bing1 ji1 ling2",
+            "空调|kong1 tiao2",
+            "超市|chao1 shi4",
+            "杯子|bei1 zi5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
