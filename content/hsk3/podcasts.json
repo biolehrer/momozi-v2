@@ -3124,6 +3124,613 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-pc06",
+      "title": "Laufen im Regen",
+      "scene": "Im Juli fahren Lena, Xinyi und Haoran nach Qingdao ans Meer. Was wollen sie dort machen?",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc06-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。七月我们打算去青岛玩。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "七|qi1",
+            "月|yue4",
+            "我们|wo3 men5",
+            "打算|da3 suan4",
+            "去|qu4",
+            "青岛|qing1 dao3",
+            "玩|wan2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 . qi1/yue4/wo3 men5/da3 suan4/qu4/qing1 dao3/wan2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi. Im Juli wollen wir nach Qingdao fahren.",
+          "lit": "Hallo alle! Ich bin Xinyi. Im Juli haben wir vor, nach Qingdao zu fahren und Spaß zu haben."
+        },
+        {
+          "id": "h3-pc06-02",
+          "who": "haoran",
+          "zh": "我是浩然。我们三个人一块儿去：欣怡、丽娜和我。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我们|wo3 men5",
+            "三|san1",
+            "个|ge4",
+            "人|ren2",
+            "一块儿|yi2 kuai4 r5",
+            "去|qu4",
+            "欣怡|xin1 yi2",
+            "丽娜|li4 na4",
+            "和|he2",
+            "我|wo3"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . wo3 men5/san1/ge5/ren2/yi2 kuai4 r5/qu4 : xin1 yi2 , li4 na4/he2/wo3 .",
+          "de": "Ich bin Haoran. Wir fahren zu dritt: Xinyi, Lena und ich.",
+          "lit": "Ich bin Haoran. Wir drei fahren zusammen: Xinyi, Lena und ich."
+        },
+        {
+          "id": "h3-pc06-03",
+          "who": "xinyi",
+          "zh": "浩然已经在网站上找了一家宾馆。",
+          "words": [
+            "浩然|hao4 ran2",
+            "已经|yi3 jing1",
+            "在|zai4",
+            "网站|wang3 zhan4",
+            "上|shang4",
+            "找|zhao3",
+            "了|le5",
+            "一|yi1",
+            "家|jia1",
+            "宾馆|bin1 guan3"
+          ],
+          "spoken": "hao4 ran2/yi3 jing1/zai4/wang3 zhan4/shang5/zhao3/le5/yi4/jia1/bin1 guan3 .",
+          "de": "Haoran hat schon im Internet ein Hotel gefunden.",
+          "lit": "Haoran hat schon auf einer Website ein Hotel gesucht."
+        },
+        {
+          "id": "h3-pc06-04",
+          "who": "haoran",
+          "zh": "对，那家宾馆的服务很好。到了青岛，我打算每天睡到九点，然后去吃鱼。",
+          "words": [
+            "对|dui4",
+            "那|na4",
+            "家|jia1",
+            "宾馆|bin1 guan3",
+            "的|de5",
+            "服务|fu2 wu4",
+            "很|hen3",
+            "好|hao3",
+            "到|dao4",
+            "了|le5",
+            "青岛|qing1 dao3",
+            "我|wo3",
+            "打算|da3 suan4",
+            "每|mei3",
+            "天|tian1",
+            "睡|shui4",
+            "到|dao4",
+            "九|jiu3",
+            "点|dian3",
+            "然后|ran2 hou4",
+            "去|qu4",
+            "吃|chi1",
+            "鱼|yu2"
+          ],
+          "spoken": "dui4 , na4/jia1/bin1 guan3/de5/fu2 wu4/hen2/hao3 . dao4/le5/qing1 dao3 , wo2/da3 suan4/mei3/tian1/shui4/dao4/jiu2/dian3 , ran2 hou4/qu4/chi1/yu2 .",
+          "de": "Genau, der Service dort ist sehr gut. In Qingdao will ich jeden Tag bis neun schlafen und dann Fisch essen gehen.",
+          "lit": "Richtig, der Service dieses Hotels ist sehr gut. In Qingdao angekommen, habe ich vor, jeden Tag bis neun zu schlafen und dann Fisch essen zu gehen."
+        },
+        {
+          "id": "h3-pc06-05",
+          "who": "xinyi",
+          "zh": "我打算每天早上去跑步。爷爷的身体好了，我又可以跑步了！",
+          "words": [
+            "我|wo3",
+            "打算|da3 suan4",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "去|qu4",
+            "跑步|pao3 bu4",
+            "爷爷|ye2 ye5",
+            "的|de5",
+            "身体|shen1 ti3",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "又|you4",
+            "可以|ke3 yi3",
+            "跑步|pao3 bu4",
+            "了|le5"
+          ],
+          "spoken": "wo2/da3 suan4/mei3/tian1/zao3 shang5/qu4/pao3 bu4 . ye2 ye5/de5/shen1 ti2/hao3/le5 , wo3/you4/ke2 yi2/pao3 bu4/le5 !",
+          "de": "Ich will jeden Morgen laufen gehen. Opa geht es wieder gut, jetzt kann ich wieder laufen!",
+          "lit": "Ich habe vor, jeden Morgen laufen zu gehen. Opas Körper ist gut geworden, ich kann wieder laufen!"
+        },
+        {
+          "id": "h3-pc06-06",
+          "who": "haoran",
+          "zh": "在青岛也跑步？我们是去玩的！",
+          "words": [
+            "在|zai4",
+            "青岛|qing1 dao3",
+            "也|ye3",
+            "跑步|pao3 bu4",
+            "我们|wo3 men5",
+            "是|shi4",
+            "去|qu4",
+            "玩|wan2",
+            "的|de5"
+          ],
+          "spoken": "zai4/qing1 dao2/ye2/pao3 bu4 ? wo3 men5/shi4/qu4/wan2/de5 !",
+          "de": "In Qingdao auch noch laufen? Wir fahren doch zum Spaß hin!",
+          "lit": "In Qingdao auch laufen? Wir fahren hin, um Spaß zu haben!"
+        },
+        {
+          "id": "h3-pc06-07",
+          "who": "xinyi",
+          "zh": "跑步也是玩啊。浩然，你跟我一块儿跑吧！早上六点见。",
+          "words": [
+            "跑步|pao3 bu4",
+            "也|ye3",
+            "是|shi4",
+            "玩|wan2",
+            "啊|a5",
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "跟|gen1",
+            "我|wo3",
+            "一块儿|yi2 kuai4 r5",
+            "跑|pao3",
+            "吧|ba5",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "见|jian4"
+          ],
+          "spoken": "pao3 bu4/ye3/shi4/wan2/a5 . hao4 ran2 , ni3/gen1/wo3/yi2 kuai4 r5/pao3/ba5 ! zao3 shang5/liu4/dian3/jian4 .",
+          "de": "Laufen macht doch auch Spaß. Haoran, lauf doch mit mir! Wir treffen uns um sechs Uhr morgens.",
+          "lit": "Laufen ist auch Spaß. Haoran, lauf doch zusammen mit mir! Morgens um sechs sehen wir uns."
+        },
+        {
+          "id": "h3-pc06-08",
+          "who": "haoran",
+          "zh": "六点？不行，不行！",
+          "words": [
+            "六|liu4",
+            "点|dian3",
+            "不行|bu4 xing2",
+            "不行|bu4 xing2"
+          ],
+          "spoken": "liu4/dian3 ? bu4 xing2 , bu4 xing2 !",
+          "de": "Um sechs? Auf keinen Fall!",
+          "lit": "Sechs Uhr? Geht nicht, geht nicht!"
+        },
+        {
+          "id": "h3-pc06-09",
+          "who": "xinyi",
+          "zh": "那就七点或者七点半吧。",
+          "words": [
+            "那|na4",
+            "就|jiu4",
+            "七|qi1",
+            "点|dian3",
+            "或者|huo4 zhe3",
+            "七|qi1",
+            "点|dian3",
+            "半|ban4",
+            "吧|ba5"
+          ],
+          "spoken": "na4/jiu4/qi1/dian3/huo4 zhe3/qi1/dian3/ban4/ba5 .",
+          "de": "Dann eben um sieben oder um halb acht."
+        },
+        {
+          "id": "h3-pc06-10",
+          "who": "haoran",
+          "zh": "那……下雨的话，我们就不跑了，行吗？",
+          "words": [
+            "那|na4",
+            "下雨|xia4 yu3",
+            "的话|de5 hua4",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "不|bu4",
+            "跑|pao3",
+            "了|le5",
+            "行|xing2",
+            "吗|ma5"
+          ],
+          "spoken": "na4/xia4 yu3/de5 hua4 , wo3 men5/jiu4/bu4/pao3/le5 , xing2/ma5 ?",
+          "de": "Dann … falls es regnet, laufen wir nicht, okay?",
+          "lit": "Dann … falls es regnet, laufen wir dann nicht, geht das?"
+        },
+        {
+          "id": "h3-pc06-11",
+          "who": "xinyi",
+          "zh": "行，下雨的话就不跑。",
+          "words": [
+            "行|xing2",
+            "下雨|xia4 yu3",
+            "的话|de5 hua4",
+            "就|jiu4",
+            "不|bu4",
+            "跑|pao3"
+          ],
+          "spoken": "xing2 , xia4 yu3/de5 hua4/jiu4/bu4/pao3 .",
+          "de": "Okay, falls es regnet, laufen wir nicht.",
+          "lit": "Geht, falls es regnet, dann nicht laufen."
+        },
+        {
+          "id": "h3-pc06-12",
+          "who": "haoran",
+          "zh": "太好了！我希望那几天都下雨！",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "希望|xi1 wang4",
+            "那|na4",
+            "几|ji3",
+            "天|tian1",
+            "都|dou1",
+            "下雨|xia4 yu3"
+          ],
+          "spoken": "tai4/hao3/le5 ! wo3/xi1 wang4/na4/ji3/tian1/dou1/xia4 yu3 !",
+          "de": "Super! Ich hoffe, dass es an allen Tagen regnet!",
+          "lit": "Zu gut! Ich hoffe, dass es an jenen Tagen immer regnet!"
+        },
+        {
+          "id": "h3-pc06-13",
+          "who": "xinyi",
+          "zh": "别高兴得太早。我已经买了两件雨衣。",
+          "words": [
+            "别|bie2",
+            "高兴|gao1 xing4",
+            "得|de5",
+            "太|tai4",
+            "早|zao3",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "买|mai3",
+            "了|le5",
+            "两|liang3",
+            "件|jian4",
+            "雨衣|yu3 yi1"
+          ],
+          "spoken": "bie2/gao1 xing4/de5/tai4/zao3 . wo2/yi3 jing1/mai3/le5/liang3/jian4/yu3 yi1 .",
+          "de": "Freu dich nicht zu früh. Ich habe schon zwei Regenmäntel gekauft.",
+          "lit": "Freu dich nicht zu früh. Ich habe schon zwei Regenmäntel gekauft."
+        },
+        {
+          "id": "h3-pc06-14",
+          "who": "haoran",
+          "zh": "两件雨衣？",
+          "words": [
+            "两|liang3",
+            "件|jian4",
+            "雨衣|yu3 yi1"
+          ],
+          "spoken": "liang3/jian4/yu3 yi1 ?",
+          "de": "Zwei Regenmäntel?"
+        },
+        {
+          "id": "h3-pc06-15",
+          "who": "xinyi",
+          "zh": "对，一件给我，一件给你。",
+          "words": [
+            "对|dui4",
+            "一|yi1",
+            "件|jian4",
+            "给|gei3",
+            "我|wo3",
+            "一|yi1",
+            "件|jian4",
+            "给|gei3",
+            "你|ni3"
+          ],
+          "spoken": "dui4 , yi2/jian4/gei2/wo3 , yi2/jian4/gei2/ni3 .",
+          "de": "Ja, einen für mich und einen für dich.",
+          "lit": "Richtig, einen gebe ich mir, einen dir."
+        },
+        {
+          "id": "h3-pc06-16",
+          "who": "haoran",
+          "zh": "可是你说，下雨的话就不跑……",
+          "words": [
+            "可是|ke3 shi4",
+            "你|ni3",
+            "说|shuo1",
+            "下雨|xia4 yu3",
+            "的话|de5 hua4",
+            "就|jiu4",
+            "不|bu4",
+            "跑|pao3"
+          ],
+          "spoken": "ke3 shi4/ni3/shuo1 , xia4 yu3/de5 hua4/jiu4/bu4/pao3",
+          "de": "Aber du hast gesagt, falls es regnet, laufen wir nicht …",
+          "lit": "Aber du sagst, falls es regnet, dann nicht laufen …"
+        },
+        {
+          "id": "h3-pc06-17",
+          "who": "xinyi",
+          "zh": "对啊，我们不跑步。我们穿雨衣出去走一个小时。",
+          "words": [
+            "对|dui4",
+            "啊|a5",
+            "我们|wo3 men5",
+            "不|bu4",
+            "跑步|pao3 bu4",
+            "我们|wo3 men5",
+            "穿|chuan1",
+            "雨衣|yu3 yi1",
+            "出去|chu1 qu4",
+            "走|zou3",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2"
+          ],
+          "spoken": "dui4/a5 , wo3 men5/bu4/pao3 bu4 . wo3 men5/chuan1/yu3 yi1/chu1 qu5/zou3/yi2/ge5/xiao3 shi2 .",
+          "de": "Genau, wir laufen nicht. Wir ziehen die Regenmäntel an und gehen eine Stunde spazieren.",
+          "lit": "Richtig, wir laufen nicht. Wir ziehen Regenmäntel an, gehen hinaus und gehen eine Stunde."
+        },
+        {
+          "id": "h3-pc06-18",
+          "who": "haoran",
+          "zh": "……我们最好再找一家宾馆，离欣怡远一点儿的。",
+          "words": [
+            "我们|wo3 men5",
+            "最好|zui4 hao3",
+            "再|zai4",
+            "找|zhao3",
+            "一|yi1",
+            "家|jia1",
+            "宾馆|bin1 guan3",
+            "离|li2",
+            "欣怡|xin1 yi2",
+            "远|yuan3",
+            "一点儿|yi4 dian3 r5",
+            "的|de5"
+          ],
+          "spoken": "wo3 men5/zui4 hao3/zai4/zhao3/yi4/jia1/bin1 guan3 , li2/xin1 yi2/yuan3/yi4 dian3 r5/de5 .",
+          "de": "… Wir suchen besser noch ein anderes Hotel, eins, das ein bisschen weiter weg von Xinyi ist.",
+          "lit": "… Am besten suchen wir noch ein Hotel, eines, das etwas weiter von Xinyi entfernt ist."
+        },
+        {
+          "id": "h3-pc06-19",
+          "who": "xinyi",
+          "zh": "浩然！……好吧，大家再见！",
+          "words": [
+            "浩然|hao4 ran2",
+            "好|hao3",
+            "吧|ba5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao4 ran2 ! hao3/ba5 , da4 jia1/zai4 jian4 !",
+          "de": "Haoran! … Na gut, tschüss, alle zusammen!",
+          "lit": "Haoran! … Na gut, alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann fahren die drei nach Qingdao?",
+          "options": [
+            "im Juli",
+            "im August",
+            "im Juni"
+          ],
+          "answer": 0,
+          "at": "h3-pc06-01"
+        },
+        {
+          "q": "Was will Haoran in Qingdao jeden Tag machen?",
+          "options": [
+            "bis neun schlafen und dann Fisch essen",
+            "früh aufstehen und laufen",
+            "viele Fotos machen"
+          ],
+          "answer": 0,
+          "at": "h3-pc06-04"
+        },
+        {
+          "type": "who",
+          "line": "h3-pc06-12"
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc06-10",
+          "gap": 2,
+          "wrong": [
+            "还是|hai2 shi5",
+            "已经|yi3 jing1"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-pc06-05",
+          "q": {
+            "id": "h3-pc06-q1",
+            "zh": "欣怡为什么又可以跑步了？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "为什么|wei4 shen2 me5",
+              "又|you4",
+              "可以|ke3 yi3",
+              "跑步|pao3 bu4",
+              "了|le5"
+            ],
+            "spoken": "xin1 yi2/wei4 shen2 me5/you4/ke2 yi2/pao3 bu4/le5 ?",
+            "de": "Warum kann Xinyi wieder laufen?"
+          },
+          "options": [
+            {
+              "id": "h3-pc06-q1a",
+              "zh": "因为她爷爷的身体好了。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "爷爷|ye2 ye5",
+                "的|de5",
+                "身体|shen1 ti3",
+                "好|hao3",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1/ye2 ye5/de5/shen1 ti2/hao3/le5 .",
+              "de": "Weil es ihrem Opa wieder gut geht."
+            },
+            {
+              "id": "h3-pc06-q1b",
+              "zh": "因为浩然跟她一块儿跑。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "跟|gen1",
+                "她|ta1",
+                "一块儿|yi2 kuai4 r5",
+                "跑|pao3"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/gen1/ta1/yi2 kuai4 r5/pao3 .",
+              "de": "Weil Haoran mit ihr läuft."
+            },
+            {
+              "id": "h3-pc06-q1c",
+              "zh": "因为青岛不下雨。",
+              "words": [
+                "因为|yin1 wei4",
+                "青岛|qing1 dao3",
+                "不|bu4",
+                "下雨|xia4 yu3"
+              ],
+              "spoken": "yin1 wei4/qing1 dao3/bu2/xia4 yu3 .",
+              "de": "Weil es in Qingdao nicht regnet."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc06-02",
+            "h3-pc06-06",
+            "h3-pc06-11",
+            "h3-pc06-15"
+          ]
+        },
+        {
+          "q": "Was hat Xinyi schon gekauft?",
+          "options": [
+            "zwei Regenmäntel",
+            "zwei Schirme",
+            "zwei Fahrkarten"
+          ],
+          "answer": 0,
+          "at": "h3-pc06-13"
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc06-12",
+          "at": "h3-pc06-18",
+          "q": {
+            "id": "h3-pc06-q2",
+            "zh": "最后浩然为什么不高兴了？",
+            "words": [
+              "最后|zui4 hou4",
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "高兴|gao1 xing4",
+              "了|le5"
+            ],
+            "spoken": "zui4 hou4/hao4 ran2/wei4 shen2 me5/bu4/gao1 xing4/le5 ?",
+            "de": "Warum freut sich Haoran am Ende nicht mehr?"
+          },
+          "options": [
+            {
+              "id": "h3-pc06-q2a",
+              "zh": "因为下雨的话，他也要跟欣怡穿雨衣出去。",
+              "words": [
+                "因为|yin1 wei4",
+                "下雨|xia4 yu3",
+                "的话|de5 hua4",
+                "他|ta1",
+                "也|ye3",
+                "要|yao4",
+                "跟|gen1",
+                "欣怡|xin1 yi2",
+                "穿|chuan1",
+                "雨衣|yu3 yi1",
+                "出去|chu1 qu4"
+              ],
+              "spoken": "yin1 wei4/xia4 yu3/de5 hua4 , ta1/ye3/yao4/gen1/xin1 yi2/chuan1/yu3 yi1/chu1 qu5 .",
+              "de": "Weil er auch bei Regen mit Xinyi in Regenmänteln hinaus muss."
+            },
+            {
+              "id": "h3-pc06-q2b",
+              "zh": "因为青岛的宾馆太贵了。",
+              "words": [
+                "因为|yin1 wei4",
+                "青岛|qing1 dao3",
+                "的|de5",
+                "宾馆|bin1 guan3",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/qing1 dao3/de5/bin1 guan3/tai4/gui4/le5 .",
+              "de": "Weil die Hotels in Qingdao zu teuer sind."
+            },
+            {
+              "id": "h3-pc06-q2c",
+              "zh": "因为丽娜不跟他们一块儿去。",
+              "words": [
+                "因为|yin1 wei4",
+                "丽娜|li4 na4",
+                "不|bu4",
+                "跟|gen1",
+                "他们|ta1 men5",
+                "一块儿|yi2 kuai4 r5",
+                "去|qu4"
+              ],
+              "spoken": "yin1 wei4/li4 na4/bu4/gen1/ta1 men5/yi2 kuai4 r5/qu4 .",
+              "de": "Weil Lena nicht mitfährt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-pc06-13",
+            "h3-pc06-14",
+            "h3-pc06-15"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

@@ -14298,6 +14298,2569 @@
       "spoken": "wo2/zhi3/yao4/yi4/gong1 jin1 .",
       "de": "Ich nehme nur ein Kilo.",
       "of": "h3-l21-s23"
+    },
+    {
+      "id": "h3-l22-s01",
+      "zh": "我们打算七月去青岛。",
+      "words": [
+        "我们|wo3 men5",
+        "打算|da3 suan4",
+        "七|qi1",
+        "月|yue4",
+        "去|qu4",
+        "青岛|qing1 dao3"
+      ],
+      "spoken": "wo3 men5/da3 suan4/qi1/yue4/qu4/qing1 dao3 .",
+      "de": "Wir haben vor, im Juli nach Qingdao zu fahren."
+    },
+    {
+      "id": "h3-l22-s02",
+      "zh": "你们一块儿去吗？",
+      "words": [
+        "你们|ni3 men5",
+        "一块儿|yi2 kuai4 r5",
+        "去|qu4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/yi2 kuai4 r5/qu4/ma5 ?",
+      "de": "Fahrt ihr zusammen?"
+    },
+    {
+      "id": "h3-l22-s03",
+      "zh": "浩然打算跟我们一块儿去。",
+      "words": [
+        "浩然|hao4 ran2",
+        "打算|da3 suan4",
+        "跟|gen1",
+        "我们|wo3 men5",
+        "一块儿|yi2 kuai4 r5",
+        "去|qu4"
+      ],
+      "spoken": "hao4 ran2/da3 suan4/gen1/wo3 men5/yi2 kuai4 r5/qu4 .",
+      "de": "Haoran hat vor, mit uns zusammen hinzufahren."
+    },
+    {
+      "id": "h3-l22-s04",
+      "zh": "你去过青岛吗？",
+      "words": [
+        "你|ni3",
+        "去|qu4",
+        "过|guo5",
+        "青岛|qing1 dao3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/qu4/guo5/qing1 dao3/ma5 ?",
+      "de": "Warst du schon einmal in Qingdao?"
+    },
+    {
+      "id": "h3-l22-s05",
+      "zh": "你打算什么时候去？",
+      "words": [
+        "你|ni3",
+        "打算|da3 suan4",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "去|qu4"
+      ],
+      "spoken": "ni2/da3 suan4/shen2 me5/shi2 hou5/qu4 ?",
+      "de": "Wann hast du vor hinzufahren?"
+    },
+    {
+      "id": "h3-l22-s06",
+      "zh": "我们一块儿去吃饭吧。",
+      "words": [
+        "我们|wo3 men5",
+        "一块儿|yi2 kuai4 r5",
+        "去|qu4",
+        "吃|chi1",
+        "饭|fan4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi2 kuai4 r5/qu4/chi1/fan4/ba5 .",
+      "de": "Lass uns zusammen essen gehen."
+    },
+    {
+      "id": "h3-l22-s07",
+      "zh": "丽娜没去过青岛。",
+      "words": [
+        "丽娜|li4 na4",
+        "没|mei2",
+        "去|qu4",
+        "过|guo5",
+        "青岛|qing1 dao3"
+      ],
+      "spoken": "li4 na4/mei2/qu4/guo5/qing1 dao3 .",
+      "de": "Lena war noch nie in Qingdao."
+    },
+    {
+      "id": "h3-l22-v01",
+      "zh": "我们打算八月去青岛。",
+      "words": [
+        "我们|wo3 men5",
+        "打算|da3 suan4",
+        "八|ba1",
+        "月|yue4",
+        "去|qu4",
+        "青岛|qing1 dao3"
+      ],
+      "spoken": "wo3 men5/da3 suan4/ba1/yue4/qu4/qing1 dao3 .",
+      "de": "Wir haben vor, im August nach Qingdao zu fahren.",
+      "of": "h3-l22-s01"
+    },
+    {
+      "id": "h3-l22-v02",
+      "zh": "他们一块儿去吗？",
+      "words": [
+        "他们|ta1 men5",
+        "一块儿|yi2 kuai4 r5",
+        "去|qu4",
+        "吗|ma5"
+      ],
+      "spoken": "ta1 men5/yi2 kuai4 r5/qu4/ma5 ?",
+      "de": "Fahren sie zusammen?",
+      "of": "h3-l22-s02"
+    },
+    {
+      "id": "h3-l22-s08",
+      "zh": "我们坐火车或者坐飞机去。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "火车|huo3 che1",
+        "或者|huo4 zhe3",
+        "坐|zuo4",
+        "飞机|fei1 ji1",
+        "去|qu4"
+      ],
+      "spoken": "wo3 men5/zuo4/huo3 che1/huo4 zhe3/zuo4/fei1 ji1/qu4 .",
+      "de": "Wir fahren mit dem Zug oder fliegen."
+    },
+    {
+      "id": "h3-l22-s09",
+      "zh": "我们或者坐火车，或者坐飞机。",
+      "words": [
+        "我们|wo3 men5",
+        "或者|huo4 zhe3",
+        "坐|zuo4",
+        "火车|huo3 che1",
+        "或者|huo4 zhe3",
+        "坐|zuo4",
+        "飞机|fei1 ji1"
+      ],
+      "spoken": "wo3 men5/huo4 zhe3/zuo4/huo3 che1 , huo4 zhe3/zuo4/fei1 ji1 .",
+      "de": "Entweder nehmen wir den Zug, oder wir fliegen."
+    },
+    {
+      "id": "h3-l22-s10",
+      "zh": "七月或八月都可以。",
+      "words": [
+        "七|qi1",
+        "月|yue4",
+        "或|huo4",
+        "八|ba1",
+        "月|yue4",
+        "都|dou1",
+        "可以|ke3 yi3"
+      ],
+      "spoken": "qi1/yue4/huo4/ba1/yue4/dou1/ke2 yi3 .",
+      "de": "Juli oder August, beides geht."
+    },
+    {
+      "id": "h3-l22-s11",
+      "zh": "你们坐火车去还是坐飞机去？",
+      "words": [
+        "你们|ni3 men5",
+        "坐|zuo4",
+        "火车|huo3 che1",
+        "去|qu4",
+        "还是|hai2 shi5",
+        "坐|zuo4",
+        "飞机|fei1 ji1",
+        "去|qu4"
+      ],
+      "spoken": "ni3 men5/zuo4/huo3 che1/qu4/hai2 shi5/zuo4/fei1 ji1/qu4 ?",
+      "de": "Fahrt ihr mit dem Zug oder fliegt ihr?"
+    },
+    {
+      "id": "h3-l22-s12",
+      "zh": "我们可以七月或者八月去。",
+      "words": [
+        "我们|wo3 men5",
+        "可以|ke3 yi3",
+        "七|qi1",
+        "月|yue4",
+        "或者|huo4 zhe3",
+        "八|ba1",
+        "月|yue4",
+        "去|qu4"
+      ],
+      "spoken": "wo3 men5/ke2 yi3/qi1/yue4/huo4 zhe3/ba1/yue4/qu4 .",
+      "de": "Wir können im Juli oder im August fahren."
+    },
+    {
+      "id": "h3-l22-s13",
+      "zh": "浩然说坐火车或者坐飞机都可以。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "坐|zuo4",
+        "火车|huo3 che1",
+        "或者|huo4 zhe3",
+        "坐|zuo4",
+        "飞机|fei1 ji1",
+        "都|dou1",
+        "可以|ke3 yi3"
+      ],
+      "spoken": "hao4 ran2/shuo1/zuo4/huo3 che1/huo4 zhe3/zuo4/fei1 ji1/dou1/ke2 yi3 .",
+      "de": "Haoran sagt, Zug oder Flugzeug, beides ist ihm recht."
+    },
+    {
+      "id": "h3-l22-s14",
+      "zh": "你想喝茶还是喝咖啡？",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "喝|he1",
+        "茶|cha2",
+        "还是|hai2 shi5",
+        "喝|he1",
+        "咖啡|ka1 fei1"
+      ],
+      "spoken": "ni2/xiang3/he1/cha2/hai2 shi5/he1/ka1 fei1 ?",
+      "de": "Möchtest du Tee oder Kaffee trinken?"
+    },
+    {
+      "id": "h3-l22-v03",
+      "zh": "我们坐火车或者开车去。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "火车|huo3 che1",
+        "或者|huo4 zhe3",
+        "开车|kai1 che1",
+        "去|qu4"
+      ],
+      "spoken": "wo3 men5/zuo4/huo3 che1/huo4 zhe3/kai1 che1/qu4 .",
+      "de": "Wir fahren mit dem Zug oder mit dem Auto.",
+      "of": "h3-l22-s08"
+    },
+    {
+      "id": "h3-l22-s15",
+      "zh": "我在网站上找了一家宾馆。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "网站|wang3 zhan4",
+        "上|shang4",
+        "找|zhao3",
+        "了|le5",
+        "一|yi1",
+        "家|jia1",
+        "宾馆|bin1 guan3"
+      ],
+      "spoken": "wo3/zai4/wang3 zhan4/shang5/zhao3/le5/yi4/jia1/bin1 guan3 .",
+      "de": "Ich habe auf einer Website ein Hotel gefunden."
+    },
+    {
+      "id": "h3-l22-s16",
+      "zh": "这家宾馆的服务很好。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "宾馆|bin1 guan3",
+        "的|de5",
+        "服务|fu2 wu4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "zhe4/jia1/bin1 guan3/de5/fu2 wu4/hen2/hao3 .",
+      "de": "Der Service in diesem Hotel ist sehr gut."
+    },
+    {
+      "id": "h3-l22-s17",
+      "zh": "住两个晚上，行吗？",
+      "words": [
+        "住|zhu4",
+        "两|liang3",
+        "个|ge4",
+        "晚上|wan3 shang5",
+        "行|xing2",
+        "吗|ma5"
+      ],
+      "spoken": "zhu4/liang3/ge5/wan3 shang5 , xing2/ma5 ?",
+      "de": "Zwei Nächte, geht das?"
+    },
+    {
+      "id": "h3-l22-s18",
+      "zh": "行，没问题！",
+      "words": [
+        "行|xing2",
+        "没|mei2",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "xing2 , mei2/wen4 ti2 !",
+      "de": "Ja, kein Problem!"
+    },
+    {
+      "id": "h3-l22-s19",
+      "zh": "这个网站上的宾馆都不贵。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "网站|wang3 zhan4",
+        "上|shang4",
+        "的|de5",
+        "宾馆|bin1 guan3",
+        "都|dou1",
+        "不|bu4",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4/ge5/wang3 zhan4/shang5/de5/bin1 guan3/dou1/bu2/gui4 .",
+      "de": "Die Hotels auf dieser Website sind alle nicht teuer."
+    },
+    {
+      "id": "h3-l22-s20",
+      "zh": "不行，那家宾馆太贵了。",
+      "words": [
+        "不行|bu4 xing2",
+        "那|na4",
+        "家|jia1",
+        "宾馆|bin1 guan3",
+        "太|tai4",
+        "贵|gui4",
+        "了|le5"
+      ],
+      "spoken": "bu4 xing2 , na4/jia1/bin1 guan3/tai4/gui4/le5 .",
+      "de": "Nein, das Hotel ist zu teuer."
+    },
+    {
+      "id": "h3-l22-s21",
+      "zh": "我们在网站上买票吧。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "网站|wang3 zhan4",
+        "上|shang4",
+        "买|mai3",
+        "票|piao4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zai4/wang3 zhan4/shang5/mai3/piao4/ba5 .",
+      "de": "Lass uns die Fahrkarten im Internet kaufen."
+    },
+    {
+      "id": "h3-l22-v04",
+      "zh": "这家宾馆的服务不太好。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "宾馆|bin1 guan3",
+        "的|de5",
+        "服务|fu2 wu4",
+        "不|bu4",
+        "太|tai4",
+        "好|hao3"
+      ],
+      "spoken": "zhe4/jia1/bin1 guan3/de5/fu2 wu4/bu2/tai4/hao3 .",
+      "de": "Der Service in diesem Hotel ist nicht besonders gut.",
+      "of": "h3-l22-s16"
+    },
+    {
+      "id": "h3-l22-v05",
+      "zh": "我在网站上找了一家饭馆。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "网站|wang3 zhan4",
+        "上|shang4",
+        "找|zhao3",
+        "了|le5",
+        "一|yi1",
+        "家|jia1",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "wo3/zai4/wang3 zhan4/shang5/zhao3/le5/yi4/jia1/fan4 guan3 .",
+      "de": "Ich habe auf einer Website ein Restaurant gefunden.",
+      "of": "h3-l22-s15"
+    },
+    {
+      "id": "h3-l22-s22",
+      "zh": "下雨的话，我们就在宾馆休息。",
+      "words": [
+        "下雨|xia4 yu3",
+        "的话|de5 hua4",
+        "我们|wo3 men5",
+        "就|jiu4",
+        "在|zai4",
+        "宾馆|bin1 guan3",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "xia4 yu3/de5 hua4 , wo3 men5/jiu4/zai4/bin1 guan3/xiu1 xi5 .",
+      "de": "Falls es regnet, ruhen wir uns im Hotel aus."
+    },
+    {
+      "id": "h3-l22-s23",
+      "zh": "你有时间的话，就跟我们一块儿去吧。",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "时间|shi2 jian1",
+        "的话|de5 hua4",
+        "就|jiu4",
+        "跟|gen1",
+        "我们|wo3 men5",
+        "一块儿|yi2 kuai4 r5",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/you3/shi2 jian1/de5 hua4 , jiu4/gen1/wo3 men5/yi2 kuai4 r5/qu4/ba5 .",
+      "de": "Wenn du Zeit hast, komm doch mit uns."
+    },
+    {
+      "id": "h3-l22-s24",
+      "zh": "如果下雨的话，我就穿雨衣。",
+      "words": [
+        "如果|ru2 guo3",
+        "下雨|xia4 yu3",
+        "的话|de5 hua4",
+        "我|wo3",
+        "就|jiu4",
+        "穿|chuan1",
+        "雨衣|yu3 yi1"
+      ],
+      "spoken": "ru2 guo3/xia4 yu3/de5 hua4 , wo3/jiu4/chuan1/yu3 yi1 .",
+      "de": "Wenn es regnet, ziehe ich einen Regenmantel an."
+    },
+    {
+      "id": "h3-l22-s25",
+      "zh": "别忘了伞！",
+      "words": [
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "伞|san3"
+      ],
+      "spoken": "bie2/wang4/le5/san3 !",
+      "de": "Vergiss den Schirm nicht!"
+    },
+    {
+      "id": "h3-l22-s26",
+      "zh": "我没有伞。",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "有|you3",
+        "伞|san3"
+      ],
+      "spoken": "wo3/mei2/you2/san3 .",
+      "de": "Ich habe keinen Schirm."
+    },
+    {
+      "id": "h3-l22-s27",
+      "zh": "浩然去的话，我也去。",
+      "words": [
+        "浩然|hao4 ran2",
+        "去|qu4",
+        "的话|de5 hua4",
+        "我|wo3",
+        "也|ye3",
+        "去|qu4"
+      ],
+      "spoken": "hao4 ran2/qu4/de5 hua4 , wo2/ye3/qu4 .",
+      "de": "Wenn Haoran mitfährt, fahre ich auch mit."
+    },
+    {
+      "id": "h3-l22-s28",
+      "zh": "这把伞是欣怡的。",
+      "words": [
+        "这|zhe4",
+        "把|ba3",
+        "伞|san3",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "的|de5"
+      ],
+      "spoken": "zhe4/ba2/san3/shi4/xin1 yi2/de5 .",
+      "de": "Dieser Schirm gehört Xinyi."
+    },
+    {
+      "id": "h3-l22-v06",
+      "zh": "下雨的话，我们就在家休息。",
+      "words": [
+        "下雨|xia4 yu3",
+        "的话|de5 hua4",
+        "我们|wo3 men5",
+        "就|jiu4",
+        "在|zai4",
+        "家|jia1",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "xia4 yu3/de5 hua4 , wo3 men5/jiu4/zai4/jia1/xiu1 xi5 .",
+      "de": "Falls es regnet, ruhen wir uns zu Hause aus.",
+      "of": "h3-l22-s22"
+    },
+    {
+      "id": "h3-l22-s29",
+      "zh": "下雨的话，我们或者去买东西，或者在宾馆休息。",
+      "words": [
+        "下雨|xia4 yu3",
+        "的话|de5 hua4",
+        "我们|wo3 men5",
+        "或者|huo4 zhe3",
+        "去|qu4",
+        "买|mai3",
+        "东西|dong1 xi5",
+        "或者|huo4 zhe3",
+        "在|zai4",
+        "宾馆|bin1 guan3",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "xia4 yu3/de5 hua4 , wo3 men5/huo4 zhe3/qu4/mai3/dong1 xi5 , huo4 zhe3/zai4/bin1 guan3/xiu1 xi5 .",
+      "de": "Falls es regnet, gehen wir entweder einkaufen, oder wir ruhen uns im Hotel aus."
+    },
+    {
+      "id": "h3-l22-s30",
+      "zh": "欣怡买了两件雨衣。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "买|mai3",
+        "了|le5",
+        "两|liang3",
+        "件|jian4",
+        "雨衣|yu3 yi1"
+      ],
+      "spoken": "xin1 yi2/mai3/le5/liang3/jian4/yu3 yi1 .",
+      "de": "Xinyi hat zwei Regenmäntel gekauft."
+    },
+    {
+      "id": "h3-l22-s31",
+      "zh": "你打算住哪家宾馆？",
+      "words": [
+        "你|ni3",
+        "打算|da3 suan4",
+        "住|zhu4",
+        "哪|na3",
+        "家|jia1",
+        "宾馆|bin1 guan3"
+      ],
+      "spoken": "ni2/da3 suan4/zhu4/na3/jia1/bin1 guan3 ?",
+      "de": "In welchem Hotel willst du übernachten?"
+    },
+    {
+      "id": "h3-l22-s32",
+      "zh": "坐火车或者坐飞机，你觉得哪个好？",
+      "words": [
+        "坐|zuo4",
+        "火车|huo3 che1",
+        "或者|huo4 zhe3",
+        "坐|zuo4",
+        "飞机|fei1 ji1",
+        "你|ni3",
+        "觉得|jue2 de5",
+        "哪|na3",
+        "个|ge4",
+        "好|hao3"
+      ],
+      "spoken": "zuo4/huo3 che1/huo4 zhe3/zuo4/fei1 ji1 , ni3/jue2 de5/na3/ge5/hao3 ?",
+      "de": "Zug oder Flugzeug, was findest du besser?"
+    },
+    {
+      "id": "h3-l22-s33",
+      "zh": "没有伞的话，就穿雨衣吧。",
+      "words": [
+        "没|mei2",
+        "有|you3",
+        "伞|san3",
+        "的话|de5 hua4",
+        "就|jiu4",
+        "穿|chuan1",
+        "雨衣|yu3 yi1",
+        "吧|ba5"
+      ],
+      "spoken": "mei2/you2/san3/de5 hua4 , jiu4/chuan1/yu3 yi1/ba5 .",
+      "de": "Wenn du keinen Schirm hast, zieh doch einen Regenmantel an."
+    },
+    {
+      "id": "h3-l22-v07",
+      "zh": "你们打算住哪家宾馆？",
+      "words": [
+        "你们|ni3 men5",
+        "打算|da3 suan4",
+        "住|zhu4",
+        "哪|na3",
+        "家|jia1",
+        "宾馆|bin1 guan3"
+      ],
+      "spoken": "ni3 men5/da3 suan4/zhu4/na3/jia1/bin1 guan3 ?",
+      "de": "In welchem Hotel wollt ihr übernachten?",
+      "of": "h3-l22-s31"
+    },
+    {
+      "id": "h3-l22-v08",
+      "zh": "你想去的话，就一块儿去吧。",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "去|qu4",
+        "的话|de5 hua4",
+        "就|jiu4",
+        "一块儿|yi2 kuai4 r5",
+        "去|qu4",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/xiang3/qu4/de5 hua4 , jiu4/yi2 kuai4 r5/qu4/ba5 .",
+      "de": "Wenn du willst, komm doch mit.",
+      "of": "h3-l22-s23"
+    },
+    {
+      "id": "h3-l23-s01",
+      "zh": "我们坐高铁去青岛。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "高铁|gao1 tie3",
+        "去|qu4",
+        "青岛|qing1 dao3"
+      ],
+      "spoken": "wo3 men5/zuo4/gao1 tie3/qu4/qing1 dao3 .",
+      "de": "Wir fahren mit dem Schnellzug nach Qingdao."
+    },
+    {
+      "id": "h3-l23-s02",
+      "zh": "高铁十点出发。",
+      "words": [
+        "高铁|gao1 tie3",
+        "十|shi2",
+        "点|dian3",
+        "出发|chu1 fa1"
+      ],
+      "spoken": "gao1 tie3/shi2/dian3/chu1 fa1 .",
+      "de": "Der Schnellzug fährt um zehn Uhr ab."
+    },
+    {
+      "id": "h3-l23-s03",
+      "zh": "丽娜的行李很多。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "行李|xing2 li5",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "li4 na4/de5/xing2 li5/hen3/duo1 .",
+      "de": "Lena hat viel Gepäck."
+    },
+    {
+      "id": "h3-l23-s04",
+      "zh": "我们九点从家出发。",
+      "words": [
+        "我们|wo3 men5",
+        "九|jiu3",
+        "点|dian3",
+        "从|cong2",
+        "家|jia1",
+        "出发|chu1 fa1"
+      ],
+      "spoken": "wo3 men5/jiu2/dian3/cong2/jia1/chu1 fa1 .",
+      "de": "Wir brechen um neun Uhr von zu Hause auf.",
+      "alt": [
+        "九点我们从家出发。"
+      ]
+    },
+    {
+      "id": "h3-l23-s05",
+      "zh": "你的行李在哪儿？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "行李|xing2 li5",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "ni3/de5/xing2 li5/zai4/na3 r5 ?",
+      "de": "Wo ist dein Gepäck?"
+    },
+    {
+      "id": "h3-l23-s06",
+      "zh": "我们几点出发？",
+      "words": [
+        "我们|wo3 men5",
+        "几|ji3",
+        "点|dian3",
+        "出发|chu1 fa1"
+      ],
+      "spoken": "wo3 men5/ji2/dian3/chu1 fa1 ?",
+      "de": "Um wie viel Uhr brechen wir auf?"
+    },
+    {
+      "id": "h3-l23-s07",
+      "zh": "坐高铁比坐飞机方便。",
+      "words": [
+        "坐|zuo4",
+        "高铁|gao1 tie3",
+        "比|bi3",
+        "坐|zuo4",
+        "飞机|fei1 ji1",
+        "方便|fang1 bian4"
+      ],
+      "spoken": "zuo4/gao1 tie2/bi3/zuo4/fei1 ji1/fang1 bian4 .",
+      "de": "Mit dem Schnellzug ist es bequemer als mit dem Flugzeug."
+    },
+    {
+      "id": "h3-l23-v01",
+      "zh": "高铁九点出发。",
+      "words": [
+        "高铁|gao1 tie3",
+        "九|jiu3",
+        "点|dian3",
+        "出发|chu1 fa1"
+      ],
+      "spoken": "gao1 tie2/jiu2/dian3/chu1 fa1 .",
+      "de": "Der Schnellzug fährt um neun Uhr ab.",
+      "of": "h3-l23-s02"
+    },
+    {
+      "id": "h3-l23-v02",
+      "zh": "欣怡的行李不多。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "行李|xing2 li5",
+        "不|bu4",
+        "多|duo1"
+      ],
+      "spoken": "xin1 yi2/de5/xing2 li5/bu4/duo1 .",
+      "de": "Xinyi hat nicht viel Gepäck.",
+      "of": "h3-l23-s03"
+    },
+    {
+      "id": "h3-l23-s08",
+      "zh": "浩然大概十分钟以后到。",
+      "words": [
+        "浩然|hao4 ran2",
+        "大概|da4 gai4",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "以后|yi3 hou4",
+        "到|dao4"
+      ],
+      "spoken": "hao4 ran2/da4 gai4/shi2/fen1 zhong1/yi3 hou4/dao4 .",
+      "de": "Haoran ist in etwa zehn Minuten da."
+    },
+    {
+      "id": "h3-l23-s09",
+      "zh": "从北京到青岛要四五个小时。",
+      "words": [
+        "从|cong2",
+        "北京|bei3 jing1",
+        "到|dao4",
+        "青岛|qing1 dao3",
+        "要|yao4",
+        "四|si4",
+        "五|wu3",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "cong2/bei3 jing1/dao4/qing1 dao3/yao4/si4/wu3/ge5/xiao3 shi2 .",
+      "de": "Von Peking nach Qingdao braucht man vier, fünf Stunden."
+    },
+    {
+      "id": "h3-l23-s10",
+      "zh": "他大概还在路上。",
+      "words": [
+        "他|ta1",
+        "大概|da4 gai4",
+        "还|hai2",
+        "在|zai4",
+        "路上|lu4 shang5"
+      ],
+      "spoken": "ta1/da4 gai4/hai2/zai4/lu4 shang5 .",
+      "de": "Er ist wahrscheinlich noch unterwegs."
+    },
+    {
+      "id": "h3-l23-s11",
+      "zh": "我们等了差不多半个小时。",
+      "words": [
+        "我们|wo3 men5",
+        "等|deng3",
+        "了|le5",
+        "差不多|cha4 bu5 duo1",
+        "半|ban4",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "wo3 men5/deng3/le5/cha4 bu5 duo1/ban4/ge5/xiao3 shi2 .",
+      "de": "Wir haben fast eine halbe Stunde gewartet."
+    },
+    {
+      "id": "h3-l23-s12",
+      "zh": "你大概几点到？",
+      "words": [
+        "你|ni3",
+        "大概|da4 gai4",
+        "几|ji3",
+        "点|dian3",
+        "到|dao4"
+      ],
+      "spoken": "ni3/da4 gai4/ji2/dian3/dao4 ?",
+      "de": "Wann bist du ungefähr da?"
+    },
+    {
+      "id": "h3-l23-s13",
+      "zh": "一张票大概三百块钱。",
+      "words": [
+        "一|yi1",
+        "张|zhang1",
+        "票|piao4",
+        "大概|da4 gai4",
+        "三|san1",
+        "百|bai3",
+        "块|kuai4",
+        "钱|qian2"
+      ],
+      "spoken": "yi4/zhang1/piao4/da4 gai4/san1/bai3/kuai4/qian2 .",
+      "de": "Eine Fahrkarte kostet ungefähr 300 Yuan."
+    },
+    {
+      "id": "h3-l23-s14",
+      "zh": "我等了十五六分钟了。",
+      "words": [
+        "我|wo3",
+        "等|deng3",
+        "了|le5",
+        "十|shi2",
+        "五|wu3",
+        "六|liu4",
+        "分钟|fen1 zhong1",
+        "了|le5"
+      ],
+      "spoken": "wo2/deng3/le5/shi2/wu3/liu4/fen1 zhong1/le5 .",
+      "de": "Ich warte schon fünfzehn, sechzehn Minuten."
+    },
+    {
+      "id": "h3-l23-v03",
+      "zh": "浩然大概五分钟以后到。",
+      "words": [
+        "浩然|hao4 ran2",
+        "大概|da4 gai4",
+        "五|wu3",
+        "分钟|fen1 zhong1",
+        "以后|yi3 hou4",
+        "到|dao4"
+      ],
+      "spoken": "hao4 ran2/da4 gai4/wu3/fen1 zhong1/yi3 hou4/dao4 .",
+      "de": "Haoran ist in etwa fünf Minuten da.",
+      "of": "h3-l23-s08"
+    },
+    {
+      "id": "h3-l23-v04",
+      "zh": "你大概几点出发？",
+      "words": [
+        "你|ni3",
+        "大概|da4 gai4",
+        "几|ji3",
+        "点|dian3",
+        "出发|chu1 fa1"
+      ],
+      "spoken": "ni3/da4 gai4/ji2/dian3/chu1 fa1 ?",
+      "de": "Wann brichst du ungefähr auf?",
+      "of": "h3-l23-s12"
+    },
+    {
+      "id": "h3-l23-s15",
+      "zh": "高铁晚点了。",
+      "words": [
+        "高铁|gao1 tie3",
+        "晚点|wan3 dian3",
+        "了|le5"
+      ],
+      "spoken": "gao1 tie2/wan2 dian3/le5 .",
+      "de": "Der Schnellzug hat Verspätung."
+    },
+    {
+      "id": "h3-l23-s16",
+      "zh": "火车晚点了半个小时。",
+      "words": [
+        "火车|huo3 che1",
+        "晚点|wan3 dian3",
+        "了|le5",
+        "半|ban4",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "huo3 che1/wan2 dian3/le5/ban4/ge5/xiao3 shi2 .",
+      "de": "Der Zug hat eine halbe Stunde Verspätung."
+    },
+    {
+      "id": "h3-l23-s17",
+      "zh": "开始检票了。",
+      "words": [
+        "开始|kai1 shi3",
+        "检票|jian3 piao4",
+        "了|le5"
+      ],
+      "spoken": "kai1 shi2/jian3 piao4/le5 .",
+      "de": "Die Kontrolle beginnt."
+    },
+    {
+      "id": "h3-l23-s18",
+      "zh": "检票的时候，丽娜要用护照。",
+      "words": [
+        "检票|jian3 piao4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "丽娜|li4 na4",
+        "要|yao4",
+        "用|yong4",
+        "护照|hu4 zhao4"
+      ],
+      "spoken": "jian3 piao4/de5/shi2 hou5 , li4 na4/yao4/yong4/hu4 zhao4 .",
+      "de": "Bei der Kontrolle braucht Lena ihren Pass."
+    },
+    {
+      "id": "h3-l23-s19",
+      "zh": "我们的高铁晚点了吗？",
+      "words": [
+        "我们|wo3 men5",
+        "的|de5",
+        "高铁|gao1 tie3",
+        "晚点|wan3 dian3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "wo3 men5/de5/gao1 tie2/wan2 dian3/le5/ma5 ?",
+      "de": "Hat unser Schnellzug Verspätung?"
+    },
+    {
+      "id": "h3-l23-s20",
+      "zh": "几点开始检票？",
+      "words": [
+        "几|ji3",
+        "点|dian3",
+        "开始|kai1 shi3",
+        "检票|jian3 piao4"
+      ],
+      "spoken": "ji2/dian3/kai1 shi2/jian3 piao4 ?",
+      "de": "Um wie viel Uhr beginnt die Kontrolle?"
+    },
+    {
+      "id": "h3-l23-s21",
+      "zh": "还好，火车晚点了。",
+      "words": [
+        "还|hai2",
+        "好|hao3",
+        "火车|huo3 che1",
+        "晚点|wan3 dian3",
+        "了|le5"
+      ],
+      "spoken": "hai2/hao3 , huo3 che1/wan2 dian3/le5 .",
+      "de": "Zum Glück hat der Zug Verspätung."
+    },
+    {
+      "id": "h3-l23-v05",
+      "zh": "火车晚点了二十分钟。",
+      "words": [
+        "火车|huo3 che1",
+        "晚点|wan3 dian3",
+        "了|le5",
+        "二|er4",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "huo3 che1/wan2 dian3/le5/er4/shi2/fen1 zhong1 .",
+      "de": "Der Zug hat zwanzig Minuten Verspätung.",
+      "of": "h3-l23-s16"
+    },
+    {
+      "id": "h3-l23-s22",
+      "zh": "你带护照了吗？",
+      "words": [
+        "你|ni3",
+        "带|dai4",
+        "护照|hu4 zhao4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/dai4/hu4 zhao4/le5/ma5 ?",
+      "de": "Hast du deinen Pass dabei?"
+    },
+    {
+      "id": "h3-l23-s23",
+      "zh": "浩然忘记带牙刷了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "忘记|wang4 ji4",
+        "带|dai4",
+        "牙刷|ya2 shua1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/wang4 ji4/dai4/ya2 shua1/le5 .",
+      "de": "Haoran hat vergessen, seine Zahnbürste mitzunehmen."
+    },
+    {
+      "id": "h3-l23-s24",
+      "zh": "我带了两个牙刷。",
+      "words": [
+        "我|wo3",
+        "带|dai4",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "牙刷|ya2 shua1"
+      ],
+      "spoken": "wo3/dai4/le5/liang3/ge5/ya2 shua1 .",
+      "de": "Ich habe zwei Zahnbürsten dabei."
+    },
+    {
+      "id": "h3-l23-s25",
+      "zh": "吃了冰激凌，我的牙有点儿疼。",
+      "words": [
+        "吃|chi1",
+        "了|le5",
+        "冰激凌|bing1 ji1 ling2",
+        "我|wo3",
+        "的|de5",
+        "牙|ya2",
+        "有点儿|you3 dian3 r5",
+        "疼|teng2"
+      ],
+      "spoken": "chi1/le5/bing1 ji1 ling2 , wo3/de5/ya2/you2 dian3 r5/teng2 .",
+      "de": "Nach dem Eis tun mir die Zähne ein bisschen weh."
+    },
+    {
+      "id": "h3-l23-s26",
+      "zh": "别忘记带伞！",
+      "words": [
+        "别|bie2",
+        "忘记|wang4 ji4",
+        "带|dai4",
+        "伞|san3"
+      ],
+      "spoken": "bie2/wang4 ji4/dai4/san3 !",
+      "de": "Vergiss nicht, den Schirm mitzunehmen!"
+    },
+    {
+      "id": "h3-l23-s27",
+      "zh": "你带钱了吗？",
+      "words": [
+        "你|ni3",
+        "带|dai4",
+        "钱|qian2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/dai4/qian2/le5/ma5 ?",
+      "de": "Hast du Geld dabei?"
+    },
+    {
+      "id": "h3-l23-s28",
+      "zh": "我忘记告诉你了。",
+      "words": [
+        "我|wo3",
+        "忘记|wang4 ji4",
+        "告诉|gao4 su5",
+        "你|ni3",
+        "了|le5"
+      ],
+      "spoken": "wo3/wang4 ji4/gao4 su5/ni3/le5 .",
+      "de": "Ich habe vergessen, es dir zu sagen."
+    },
+    {
+      "id": "h3-l23-v06",
+      "zh": "欣怡忘记带伞了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "忘记|wang4 ji4",
+        "带|dai4",
+        "伞|san3",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/wang4 ji4/dai4/san3/le5 .",
+      "de": "Xinyi hat vergessen, den Schirm mitzunehmen.",
+      "of": "h3-l23-s23"
+    },
+    {
+      "id": "h3-l23-v07",
+      "zh": "你带手机了吗？",
+      "words": [
+        "你|ni3",
+        "带|dai4",
+        "手机|shou3 ji1",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/dai4/shou3 ji1/le5/ma5 ?",
+      "de": "Hast du dein Handy dabei?",
+      "of": "h3-l23-s22"
+    },
+    {
+      "id": "h3-l23-s29",
+      "zh": "早上我忘记刷牙了。",
+      "words": [
+        "早上|zao3 shang5",
+        "我|wo3",
+        "忘记|wang4 ji4",
+        "刷|shua1",
+        "牙|ya2",
+        "了|le5"
+      ],
+      "spoken": "zao3 shang5/wo3/wang4 ji4/shua1/ya2/le5 .",
+      "de": "Heute Morgen habe ich vergessen, mir die Zähne zu putzen.",
+      "alt": [
+        "我早上忘记刷牙了。"
+      ]
+    },
+    {
+      "id": "h3-l23-s30",
+      "zh": "浩然在火车上吃方便面。",
+      "words": [
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "火车|huo3 che1",
+        "上|shang4",
+        "吃|chi1",
+        "方便面|fang1 bian4 mian4"
+      ],
+      "spoken": "hao4 ran2/zai4/huo3 che1/shang5/chi1/fang1 bian4 mian4 .",
+      "de": "Haoran isst im Zug Instantnudeln."
+    },
+    {
+      "id": "h3-l23-s31",
+      "zh": "你每天刷几次牙？",
+      "words": [
+        "你|ni3",
+        "每|mei3",
+        "天|tian1",
+        "刷|shua1",
+        "几|ji3",
+        "次|ci4",
+        "牙|ya2"
+      ],
+      "spoken": "ni2/mei3/tian1/shua1/ji3/ci4/ya2 ?",
+      "de": "Wie oft am Tag putzt du dir die Zähne?",
+      "alt": [
+        "每天你刷几次牙？"
+      ]
+    },
+    {
+      "id": "h3-l23-s32",
+      "zh": "方便面不太健康。",
+      "words": [
+        "方便面|fang1 bian4 mian4",
+        "不|bu4",
+        "太|tai4",
+        "健康|jian4 kang1"
+      ],
+      "spoken": "fang1 bian4 mian4/bu2/tai4/jian4 kang1 .",
+      "de": "Instantnudeln sind nicht besonders gesund."
+    },
+    {
+      "id": "h3-l23-s33",
+      "zh": "我不想吃方便面。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "想|xiang3",
+        "吃|chi1",
+        "方便面|fang1 bian4 mian4"
+      ],
+      "spoken": "wo3/bu4/xiang3/chi1/fang1 bian4 mian4 .",
+      "de": "Ich habe keine Lust auf Instantnudeln."
+    },
+    {
+      "id": "h3-l23-s34",
+      "zh": "睡觉前要刷牙。",
+      "words": [
+        "睡觉|shui4 jiao4",
+        "前|qian2",
+        "要|yao4",
+        "刷|shua1",
+        "牙|ya2"
+      ],
+      "spoken": "shui4 jiao4/qian2/yao4/shua1/ya2 .",
+      "de": "Vor dem Schlafen muss man sich die Zähne putzen."
+    },
+    {
+      "id": "h3-l23-v08",
+      "zh": "欣怡在火车上吃面包。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "火车|huo3 che1",
+        "上|shang4",
+        "吃|chi1",
+        "面包|mian4 bao1"
+      ],
+      "spoken": "xin1 yi2/zai4/huo3 che1/shang5/chi1/mian4 bao1 .",
+      "de": "Xinyi isst im Zug Brot.",
+      "of": "h3-l23-s30"
+    },
+    {
+      "id": "h3-l23-s35",
+      "zh": "高铁晚点了，我们大概下午两点到。",
+      "words": [
+        "高铁|gao1 tie3",
+        "晚点|wan3 dian3",
+        "了|le5",
+        "我们|wo3 men5",
+        "大概|da4 gai4",
+        "下午|xia4 wu3",
+        "两|liang3",
+        "点|dian3",
+        "到|dao4"
+      ],
+      "spoken": "gao1 tie2/wan2 dian3/le5 , wo3 men5/da4 gai4/xia4 wu2/liang2/dian3/dao4 .",
+      "de": "Der Schnellzug hat Verspätung, wir kommen wahrscheinlich gegen zwei Uhr nachmittags an."
+    },
+    {
+      "id": "h3-l23-s36",
+      "zh": "浩然差不多十点才到。",
+      "words": [
+        "浩然|hao4 ran2",
+        "差不多|cha4 bu5 duo1",
+        "十|shi2",
+        "点|dian3",
+        "才|cai2",
+        "到|dao4"
+      ],
+      "spoken": "hao4 ran2/cha4 bu5 duo1/shi2/dian3/cai2/dao4 .",
+      "de": "Haoran kam erst gegen zehn Uhr."
+    },
+    {
+      "id": "h3-l23-s37",
+      "zh": "行李太多了，我帮你拿吧。",
+      "words": [
+        "行李|xing2 li5",
+        "太|tai4",
+        "多|duo1",
+        "了|le5",
+        "我|wo3",
+        "帮|bang1",
+        "你|ni3",
+        "拿|na2",
+        "吧|ba5"
+      ],
+      "spoken": "xing2 li5/tai4/duo1/le5 , wo3/bang1/ni3/na2/ba5 .",
+      "de": "Das ist zu viel Gepäck, ich helfe dir tragen."
+    },
+    {
+      "id": "h3-l23-s38",
+      "zh": "检票以前，我们先买一些方便面吧。",
+      "words": [
+        "检票|jian3 piao4",
+        "以前|yi3 qian2",
+        "我们|wo3 men5",
+        "先|xian1",
+        "买|mai3",
+        "一些|yi4 xie1",
+        "方便面|fang1 bian4 mian4",
+        "吧|ba5"
+      ],
+      "spoken": "jian3 piao4/yi3 qian2 , wo3 men5/xian1/mai3/yi4 xie1/fang1 bian4 mian4/ba5 .",
+      "de": "Lass uns vor der Kontrolle noch ein paar Instantnudeln kaufen.",
+      "alt": [
+        "我们检票以前先买一些方便面吧。"
+      ]
+    },
+    {
+      "id": "h3-l23-s39",
+      "zh": "从这儿到车站大概要二十分钟。",
+      "words": [
+        "从|cong2",
+        "这儿|zhe4 r5",
+        "到|dao4",
+        "车站|che1 zhan4",
+        "大概|da4 gai4",
+        "要|yao4",
+        "二|er4",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "cong2/zhe4 r5/dao4/che1 zhan4/da4 gai4/yao4/er4/shi2/fen1 zhong1 .",
+      "de": "Von hier zum Bahnhof braucht man ungefähr zwanzig Minuten."
+    },
+    {
+      "id": "h3-l23-v09",
+      "zh": "火车晚点了，我们大概晚上八点到。",
+      "words": [
+        "火车|huo3 che1",
+        "晚点|wan3 dian3",
+        "了|le5",
+        "我们|wo3 men5",
+        "大概|da4 gai4",
+        "晚上|wan3 shang5",
+        "八|ba1",
+        "点|dian3",
+        "到|dao4"
+      ],
+      "spoken": "huo3 che1/wan2 dian3/le5 , wo3 men5/da4 gai4/wan3 shang5/ba1/dian3/dao4 .",
+      "de": "Der Zug hat Verspätung, wir kommen wahrscheinlich gegen acht Uhr abends an.",
+      "of": "h3-l23-s35"
+    },
+    {
+      "id": "h3-l24-s01",
+      "zh": "青岛的海很漂亮。",
+      "words": [
+        "青岛|qing1 dao3",
+        "的|de5",
+        "海|hai3",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "qing1 dao3/de5/hai2/hen3/piao4 liang5 .",
+      "de": "Das Meer in Qingdao ist sehr schön."
+    },
+    {
+      "id": "h3-l24-s02",
+      "zh": "这儿有好多游客。",
+      "words": [
+        "这儿|zhe4 r5",
+        "有|you3",
+        "好多|hao3 duo1",
+        "游客|you2 ke4"
+      ],
+      "spoken": "zhe4 r5/you2/hao3 duo1/you2 ke4 .",
+      "de": "Hier sind sehr viele Touristen."
+    },
+    {
+      "id": "h3-l24-s03",
+      "zh": "好多人在海里游泳。",
+      "words": [
+        "好多|hao3 duo1",
+        "人|ren2",
+        "在|zai4",
+        "海|hai3",
+        "里|li3",
+        "游泳|you2 yong3"
+      ],
+      "spoken": "hao3 duo1/ren2/zai4/hai3/li5/you2 yong3 .",
+      "de": "Sehr viele Leute schwimmen im Meer."
+    },
+    {
+      "id": "h3-l24-s04",
+      "zh": "丽娜很喜欢海。",
+      "words": [
+        "丽娜|li4 na4",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "海|hai3"
+      ],
+      "spoken": "li4 na4/hen2/xi3 huan5/hai3 .",
+      "de": "Lena liebt das Meer."
+    },
+    {
+      "id": "h3-l24-s05",
+      "zh": "今天的游客真多！",
+      "words": [
+        "今天|jin1 tian1",
+        "的|de5",
+        "游客|you2 ke4",
+        "真|zhen1",
+        "多|duo1"
+      ],
+      "spoken": "jin1 tian1/de5/you2 ke4/zhen1/duo1 !",
+      "de": "Heute sind wirklich viele Touristen da!"
+    },
+    {
+      "id": "h3-l24-s06",
+      "zh": "我想去海里游泳。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "去|qu4",
+        "海|hai3",
+        "里|li3",
+        "游泳|you2 yong3"
+      ],
+      "spoken": "wo2/xiang3/qu4/hai3/li5/you2 yong3 .",
+      "de": "Ich möchte im Meer schwimmen."
+    },
+    {
+      "id": "h3-l24-s07",
+      "zh": "你喜欢海吗？",
+      "words": [
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "海|hai3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xi3 huan5/hai3/ma5 ?",
+      "de": "Magst du das Meer?"
+    },
+    {
+      "id": "h3-l24-v01",
+      "zh": "青岛的海很蓝。",
+      "words": [
+        "青岛|qing1 dao3",
+        "的|de5",
+        "海|hai3",
+        "很|hen3",
+        "蓝|lan2"
+      ],
+      "spoken": "qing1 dao3/de5/hai2/hen3/lan2 .",
+      "de": "Das Meer in Qingdao ist sehr blau.",
+      "of": "h3-l24-s01"
+    },
+    {
+      "id": "h3-l24-v02",
+      "zh": "好多孩子在海里游泳。",
+      "words": [
+        "好多|hao3 duo1",
+        "孩子|hai2 zi5",
+        "在|zai4",
+        "海|hai3",
+        "里|li3",
+        "游泳|you2 yong3"
+      ],
+      "spoken": "hao3 duo1/hai2 zi5/zai4/hai3/li5/you2 yong3 .",
+      "de": "Sehr viele Kinder schwimmen im Meer.",
+      "of": "h3-l24-s03"
+    },
+    {
+      "id": "h3-l24-s08",
+      "zh": "浩然一直在拍照。",
+      "words": [
+        "浩然|hao4 ran2",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "拍照|pai1 zhao4"
+      ],
+      "spoken": "hao4 ran2/yi4 zhi2/zai4/pai1 zhao4 .",
+      "de": "Haoran fotografiert die ganze Zeit."
+    },
+    {
+      "id": "h3-l24-s09",
+      "zh": "这是浩然的新相机。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "新|xin1",
+        "相机|xiang4 ji1"
+      ],
+      "spoken": "zhe4/shi4/hao4 ran2/de5/xin1/xiang4 ji1 .",
+      "de": "Das ist Haorans neue Kamera."
+    },
+    {
+      "id": "h3-l24-s10",
+      "zh": "浩然给欣怡和丽娜拍照。",
+      "words": [
+        "浩然|hao4 ran2",
+        "给|gei3",
+        "欣怡|xin1 yi2",
+        "和|he2",
+        "丽娜|li4 na4",
+        "拍照|pai1 zhao4"
+      ],
+      "spoken": "hao4 ran2/gei3/xin1 yi2/he2/li4 na4/pai1 zhao4 .",
+      "de": "Haoran fotografiert Xinyi und Lena."
+    },
+    {
+      "id": "h3-l24-s11",
+      "zh": "你看，这张照片怎么样？",
+      "words": [
+        "你|ni3",
+        "看|kan4",
+        "这|zhe4",
+        "张|zhang1",
+        "照片|zhao4 pian4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3/kan4 , zhe4/zhang1/zhao4 pian4/zen3 me5 yang4 ?",
+      "de": "Schau mal, wie findest du dieses Foto?"
+    },
+    {
+      "id": "h3-l24-s12",
+      "zh": "这儿可以拍照吗？",
+      "words": [
+        "这儿|zhe4 r5",
+        "可以|ke3 yi3",
+        "拍照|pai1 zhao4",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4 r5/ke2 yi3/pai1 zhao4/ma5 ?",
+      "de": "Darf man hier fotografieren?"
+    },
+    {
+      "id": "h3-l24-s13",
+      "zh": "我的相机在包里。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "相机|xiang4 ji1",
+        "在|zai4",
+        "包|bao1",
+        "里|li3"
+      ],
+      "spoken": "wo3/de5/xiang4 ji1/zai4/bao1/li5 .",
+      "de": "Meine Kamera ist in der Tasche."
+    },
+    {
+      "id": "h3-l24-s14",
+      "zh": "我想看看你的照片。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "看看|kan4 kan5",
+        "你|ni3",
+        "的|de5",
+        "照片|zhao4 pian4"
+      ],
+      "spoken": "wo2/xiang3/kan4 kan5/ni3/de5/zhao4 pian4 .",
+      "de": "Ich möchte mir deine Fotos ansehen."
+    },
+    {
+      "id": "h3-l24-v03",
+      "zh": "这是丽娜的新相机。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "丽娜|li4 na4",
+        "的|de5",
+        "新|xin1",
+        "相机|xiang4 ji1"
+      ],
+      "spoken": "zhe4/shi4/li4 na4/de5/xin1/xiang4 ji1 .",
+      "de": "Das ist Lenas neue Kamera.",
+      "of": "h3-l24-s09"
+    },
+    {
+      "id": "h3-l24-v04",
+      "zh": "你看，这张照片好看吗？",
+      "words": [
+        "你|ni3",
+        "看|kan4",
+        "这|zhe4",
+        "张|zhang1",
+        "照片|zhao4 pian4",
+        "好看|hao3 kan4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/kan4 , zhe4/zhang1/zhao4 pian4/hao3 kan4/ma5 ?",
+      "de": "Schau mal, ist dieses Foto schön?",
+      "of": "h3-l24-s11"
+    },
+    {
+      "id": "h3-l24-s15",
+      "zh": "到处都是游客。",
+      "words": [
+        "到处|dao4 chu4",
+        "都|dou1",
+        "是|shi4",
+        "游客|you2 ke4"
+      ],
+      "spoken": "dao4 chu4/dou1/shi4/you2 ke4 .",
+      "de": "Überall sind Touristen."
+    },
+    {
+      "id": "h3-l24-s16",
+      "zh": "这些照片张张都很好看。",
+      "words": [
+        "这些|zhe4 xie1",
+        "照片|zhao4 pian4",
+        "张张|zhang1 zhang1",
+        "都|dou1",
+        "很|hen3",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "zhe4 xie1/zhao4 pian4/zhang1 zhang1/dou1/hen2/hao3 kan4 .",
+      "de": "Jedes dieser Fotos ist schön."
+    },
+    {
+      "id": "h3-l24-s17",
+      "zh": "游客个个都在拍照。",
+      "words": [
+        "游客|you2 ke4",
+        "个个|ge4 ge4",
+        "都|dou1",
+        "在|zai4",
+        "拍照|pai1 zhao4"
+      ],
+      "spoken": "you2 ke4/ge4 ge4/dou1/zai4/pai1 zhao4 .",
+      "de": "Jeder einzelne Tourist fotografiert."
+    },
+    {
+      "id": "h3-l24-s18",
+      "zh": "浩然到处拍照。",
+      "words": [
+        "浩然|hao4 ran2",
+        "到处|dao4 chu4",
+        "拍照|pai1 zhao4"
+      ],
+      "spoken": "hao4 ran2/dao4 chu4/pai1 zhao4 .",
+      "de": "Haoran fotografiert überall."
+    },
+    {
+      "id": "h3-l24-s19",
+      "zh": "我到处找我的相机。",
+      "words": [
+        "我|wo3",
+        "到处|dao4 chu4",
+        "找|zhao3",
+        "我|wo3",
+        "的|de5",
+        "相机|xiang4 ji1"
+      ],
+      "spoken": "wo3/dao4 chu4/zhao2/wo3/de5/xiang4 ji1 .",
+      "de": "Ich suche überall nach meiner Kamera."
+    },
+    {
+      "id": "h3-l24-s20",
+      "zh": "这些西瓜个个都很大。",
+      "words": [
+        "这些|zhe4 xie1",
+        "西瓜|xi1 gua1",
+        "个个|ge4 ge4",
+        "都|dou1",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "zhe4 xie1/xi1 gua1/ge4 ge4/dou1/hen3/da4 .",
+      "de": "Jede dieser Wassermelonen ist groß."
+    },
+    {
+      "id": "h3-l24-s21",
+      "zh": "他们个个都很高兴。",
+      "words": [
+        "他们|ta1 men5",
+        "个个|ge4 ge4",
+        "都|dou1",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ta1 men5/ge4 ge4/dou1/hen3/gao1 xing4 .",
+      "de": "Jeder Einzelne von ihnen ist froh."
+    },
+    {
+      "id": "h3-l24-v05",
+      "zh": "这些照片张张都很漂亮。",
+      "words": [
+        "这些|zhe4 xie1",
+        "照片|zhao4 pian4",
+        "张张|zhang1 zhang1",
+        "都|dou1",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "zhe4 xie1/zhao4 pian4/zhang1 zhang1/dou1/hen3/piao4 liang5 .",
+      "de": "Jedes dieser Fotos ist hübsch.",
+      "of": "h3-l24-s16"
+    },
+    {
+      "id": "h3-l24-v06",
+      "zh": "到处都是人。",
+      "words": [
+        "到处|dao4 chu4",
+        "都|dou1",
+        "是|shi4",
+        "人|ren2"
+      ],
+      "spoken": "dao4 chu4/dou1/shi4/ren2 .",
+      "de": "Überall sind Leute.",
+      "of": "h3-l24-s15"
+    },
+    {
+      "id": "h3-l24-s22",
+      "zh": "今天刮风。",
+      "words": [
+        "今天|jin1 tian1",
+        "刮|gua1",
+        "风|feng1"
+      ],
+      "spoken": "jin1 tian1/gua1/feng1 .",
+      "de": "Heute ist es windig."
+    },
+    {
+      "id": "h3-l24-s23",
+      "zh": "这儿的风很大。",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "风|feng1",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "zhe4 r5/de5/feng1/hen3/da4 .",
+      "de": "Hier weht ein starker Wind."
+    },
+    {
+      "id": "h3-l24-s24",
+      "zh": "青岛比北京凉快。",
+      "words": [
+        "青岛|qing1 dao3",
+        "比|bi3",
+        "北京|bei3 jing1",
+        "凉快|liang2 kuai5"
+      ],
+      "spoken": "qing1 dao2/bi2/bei3 jing1/liang2 kuai5 .",
+      "de": "In Qingdao ist es kühler als in Peking."
+    },
+    {
+      "id": "h3-l24-s25",
+      "zh": "欣怡想坐船。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "想|xiang3",
+        "坐|zuo4",
+        "船|chuan2"
+      ],
+      "spoken": "xin1 yi2/xiang3/zuo4/chuan2 .",
+      "de": "Xinyi will Boot fahren."
+    },
+    {
+      "id": "h3-l24-s26",
+      "zh": "风太大了，今天不能坐船。",
+      "words": [
+        "风|feng1",
+        "太|tai4",
+        "大|da4",
+        "了|le5",
+        "今天|jin1 tian1",
+        "不|bu4",
+        "能|neng2",
+        "坐|zuo4",
+        "船|chuan2"
+      ],
+      "spoken": "feng1/tai4/da4/le5 , jin1 tian1/bu4/neng2/zuo4/chuan2 .",
+      "de": "Der Wind ist zu stark, heute kann man nicht Boot fahren."
+    },
+    {
+      "id": "h3-l24-s27",
+      "zh": "晚上很凉快。",
+      "words": [
+        "晚上|wan3 shang5",
+        "很|hen3",
+        "凉快|liang2 kuai5"
+      ],
+      "spoken": "wan3 shang5/hen3/liang2 kuai5 .",
+      "de": "Abends ist es angenehm kühl."
+    },
+    {
+      "id": "h3-l24-s28",
+      "zh": "那条船很大。",
+      "words": [
+        "那|na4",
+        "条|tiao2",
+        "船|chuan2",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "na4/tiao2/chuan2/hen3/da4 .",
+      "de": "Das Boot dort ist sehr groß."
+    },
+    {
+      "id": "h3-l24-v07",
+      "zh": "这儿比北京凉快。",
+      "words": [
+        "这儿|zhe4 r5",
+        "比|bi3",
+        "北京|bei3 jing1",
+        "凉快|liang2 kuai5"
+      ],
+      "spoken": "zhe4 r5/bi2/bei3 jing1/liang2 kuai5 .",
+      "de": "Hier ist es kühler als in Peking.",
+      "of": "h3-l24-s24"
+    },
+    {
+      "id": "h3-l24-s29",
+      "zh": "青岛的天气跟北京不一样。",
+      "words": [
+        "青岛|qing1 dao3",
+        "的|de5",
+        "天气|tian1 qi4",
+        "跟|gen1",
+        "北京|bei3 jing1",
+        "不|bu4",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "qing1 dao3/de5/tian1 qi4/gen1/bei3 jing1/bu4/yi2 yang4 .",
+      "de": "Das Wetter in Qingdao ist anders als in Peking."
+    },
+    {
+      "id": "h3-l24-s30",
+      "zh": "浩然的相机跟我的一样。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "相机|xiang4 ji1",
+        "跟|gen1",
+        "我|wo3",
+        "的|de5",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "hao4 ran2/de5/xiang4 ji1/gen1/wo3/de5/yi2 yang4 .",
+      "de": "Haorans Kamera ist die gleiche wie meine."
+    },
+    {
+      "id": "h3-l24-s31",
+      "zh": "海跟天一样蓝。",
+      "words": [
+        "海|hai3",
+        "跟|gen1",
+        "天|tian1",
+        "一样|yi2 yang4",
+        "蓝|lan2"
+      ],
+      "spoken": "hai3/gen1/tian1/yi2 yang4/lan2 .",
+      "de": "Das Meer ist genauso blau wie der Himmel."
+    },
+    {
+      "id": "h3-l24-s32",
+      "zh": "今天跟昨天一样热。",
+      "words": [
+        "今天|jin1 tian1",
+        "跟|gen1",
+        "昨天|zuo2 tian1",
+        "一样|yi2 yang4",
+        "热|re4"
+      ],
+      "spoken": "jin1 tian1/gen1/zuo2 tian1/yi2 yang4/re4 .",
+      "de": "Heute ist es genauso heiß wie gestern."
+    },
+    {
+      "id": "h3-l24-s33",
+      "zh": "这两张照片一样吗？",
+      "words": [
+        "这|zhe4",
+        "两|liang3",
+        "张|zhang1",
+        "照片|zhao4 pian4",
+        "一样|yi2 yang4",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4/liang3/zhang1/zhao4 pian4/yi2 yang4/ma5 ?",
+      "de": "Sind diese beiden Fotos gleich?"
+    },
+    {
+      "id": "h3-l24-s34",
+      "zh": "你的照片跟我的一样好看。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "照片|zhao4 pian4",
+        "跟|gen1",
+        "我|wo3",
+        "的|de5",
+        "一样|yi2 yang4",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "ni3/de5/zhao4 pian4/gen1/wo3/de5/yi2 yang4/hao3 kan4 .",
+      "de": "Deine Fotos sind genauso schön wie meine."
+    },
+    {
+      "id": "h3-l24-s35",
+      "zh": "青岛的夏天跟北京一样热吗？",
+      "words": [
+        "青岛|qing1 dao3",
+        "的|de5",
+        "夏天|xia4 tian1",
+        "跟|gen1",
+        "北京|bei3 jing1",
+        "一样|yi2 yang4",
+        "热|re4",
+        "吗|ma5"
+      ],
+      "spoken": "qing1 dao3/de5/xia4 tian1/gen1/bei3 jing1/yi2 yang4/re4/ma5 ?",
+      "de": "Ist der Sommer in Qingdao so heiß wie in Peking?"
+    },
+    {
+      "id": "h3-l24-v08",
+      "zh": "欣怡的相机跟我的一样。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "相机|xiang4 ji1",
+        "跟|gen1",
+        "我|wo3",
+        "的|de5",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "xin1 yi2/de5/xiang4 ji1/gen1/wo3/de5/yi2 yang4 .",
+      "de": "Xinyis Kamera ist die gleiche wie meine.",
+      "of": "h3-l24-s30"
+    },
+    {
+      "id": "h3-l24-v09",
+      "zh": "这儿的天气跟北京不一样。",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "天气|tian1 qi4",
+        "跟|gen1",
+        "北京|bei3 jing1",
+        "不|bu4",
+        "一样|yi2 yang4"
+      ],
+      "spoken": "zhe4 r5/de5/tian1 qi4/gen1/bei3 jing1/bu4/yi2 yang4 .",
+      "de": "Das Wetter hier ist anders als in Peking.",
+      "of": "h3-l24-s29"
+    },
+    {
+      "id": "h3-l24-s36",
+      "zh": "这儿到处都是拍照的游客。",
+      "words": [
+        "这儿|zhe4 r5",
+        "到处|dao4 chu4",
+        "都|dou1",
+        "是|shi4",
+        "拍照|pai1 zhao4",
+        "的|de5",
+        "游客|you2 ke4"
+      ],
+      "spoken": "zhe4 r5/dao4 chu4/dou1/shi4/pai1 zhao4/de5/you2 ke4 .",
+      "de": "Hier sind überall Touristen, die fotografieren."
+    },
+    {
+      "id": "h3-l24-s37",
+      "zh": "风很大，可是欣怡还是想坐船。",
+      "words": [
+        "风|feng1",
+        "很|hen3",
+        "大|da4",
+        "可是|ke3 shi4",
+        "欣怡|xin1 yi2",
+        "还是|hai2 shi5",
+        "想|xiang3",
+        "坐|zuo4",
+        "船|chuan2"
+      ],
+      "spoken": "feng1/hen3/da4 , ke3 shi4/xin1 yi2/hai2 shi5/xiang3/zuo4/chuan2 .",
+      "de": "Der Wind ist stark, aber Xinyi will trotzdem Boot fahren."
+    },
+    {
+      "id": "h3-l24-s38",
+      "zh": "浩然的照片张张都有海。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "照片|zhao4 pian4",
+        "张张|zhang1 zhang1",
+        "都|dou1",
+        "有|you3",
+        "海|hai3"
+      ],
+      "spoken": "hao4 ran2/de5/zhao4 pian4/zhang1 zhang1/dou1/you2/hai3 .",
+      "de": "Auf jedem von Haorans Fotos ist das Meer."
+    },
+    {
+      "id": "h3-l24-s39",
+      "zh": "这儿跟北京一样，到处都是人。",
+      "words": [
+        "这儿|zhe4 r5",
+        "跟|gen1",
+        "北京|bei3 jing1",
+        "一样|yi2 yang4",
+        "到处|dao4 chu4",
+        "都|dou1",
+        "是|shi4",
+        "人|ren2"
+      ],
+      "spoken": "zhe4 r5/gen1/bei3 jing1/yi2 yang4 , dao4 chu4/dou1/shi4/ren2 .",
+      "de": "Hier ist es wie in Peking, überall sind Leute."
+    },
+    {
+      "id": "h3-l24-v10",
+      "zh": "丽娜也想坐船。",
+      "words": [
+        "丽娜|li4 na4",
+        "也|ye3",
+        "想|xiang3",
+        "坐|zuo4",
+        "船|chuan2"
+      ],
+      "spoken": "li4 na4/ye2/xiang3/zuo4/chuan2 .",
+      "de": "Lena will auch Boot fahren.",
+      "of": "h3-l24-s25"
+    },
+    {
+      "id": "h3-l25-s01",
+      "zh": "青岛的啤酒很有名。",
+      "words": [
+        "青岛|qing1 dao3",
+        "的|de5",
+        "啤酒|pi2 jiu3",
+        "很|hen3",
+        "有名|you3 ming2"
+      ],
+      "spoken": "qing1 dao3/de5/pi2 jiu2/hen2/you3 ming2 .",
+      "de": "Das Bier aus Qingdao ist sehr bekannt."
+    },
+    {
+      "id": "h3-l25-s02",
+      "zh": "你喝酒吗？",
+      "words": [
+        "你|ni3",
+        "喝|he1",
+        "酒|jiu3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/he1/jiu3/ma5 ?",
+      "de": "Trinkst du Alkohol?"
+    },
+    {
+      "id": "h3-l25-s03",
+      "zh": "欣怡不喝酒。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "不|bu4",
+        "喝|he1",
+        "酒|jiu3"
+      ],
+      "spoken": "xin1 yi2/bu4/he1/jiu3 .",
+      "de": "Xinyi trinkt keinen Alkohol."
+    },
+    {
+      "id": "h3-l25-s04",
+      "zh": "这家饭馆很有名。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "很|hen3",
+        "有名|you3 ming2"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan2/hen2/you3 ming2 .",
+      "de": "Dieses Restaurant ist sehr bekannt."
+    },
+    {
+      "id": "h3-l25-s05",
+      "zh": "我想喝一杯啤酒。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "喝|he1",
+        "一|yi1",
+        "杯|bei1",
+        "啤酒|pi2 jiu3"
+      ],
+      "spoken": "wo2/xiang3/he1/yi4/bei1/pi2 jiu3 .",
+      "de": "Ich möchte ein Glas Bier trinken."
+    },
+    {
+      "id": "h3-l25-s06",
+      "zh": "这儿有什么有名的菜？",
+      "words": [
+        "这儿|zhe4 r5",
+        "有|you3",
+        "什么|shen2 me5",
+        "有名|you3 ming2",
+        "的|de5",
+        "菜|cai4"
+      ],
+      "spoken": "zhe4 r5/you3/shen2 me5/you3 ming2/de5/cai4 ?",
+      "de": "Welche bekannten Gerichte gibt es hier?"
+    },
+    {
+      "id": "h3-l25-s07",
+      "zh": "丽娜也想喝啤酒。",
+      "words": [
+        "丽娜|li4 na4",
+        "也|ye3",
+        "想|xiang3",
+        "喝|he1",
+        "啤酒|pi2 jiu3"
+      ],
+      "spoken": "li4 na4/ye2/xiang3/he1/pi2 jiu3 .",
+      "de": "Lena möchte auch Bier trinken."
+    },
+    {
+      "id": "h3-l25-v01",
+      "zh": "这家宾馆很有名。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "宾馆|bin1 guan3",
+        "很|hen3",
+        "有名|you3 ming2"
+      ],
+      "spoken": "zhe4/jia1/bin1 guan2/hen2/you3 ming2 .",
+      "de": "Dieses Hotel ist sehr bekannt.",
+      "of": "h3-l25-s04"
+    },
+    {
+      "id": "h3-l25-v02",
+      "zh": "我不喝酒。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "喝|he1",
+        "酒|jiu3"
+      ],
+      "spoken": "wo3/bu4/he1/jiu3 .",
+      "de": "Ich trinke keinen Alkohol.",
+      "of": "h3-l25-s03"
+    },
+    {
+      "id": "h3-l25-s08",
+      "zh": "除了鱼以外，浩然还点了很多菜。",
+      "words": [
+        "除了|chu2 le5",
+        "鱼|yu2",
+        "以外|yi3 wai4",
+        "浩然|hao4 ran2",
+        "还|hai2",
+        "点|dian3",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "菜|cai4"
+      ],
+      "spoken": "chu2 le5/yu2/yi3 wai4 , hao4 ran2/hai2/dian3/le5/hen3/duo1/cai4 .",
+      "de": "Außer Fisch hat Haoran noch viele Gerichte bestellt."
+    },
+    {
+      "id": "h3-l25-s09",
+      "zh": "除了欣怡，我们都喝了啤酒。",
+      "words": [
+        "除了|chu2 le5",
+        "欣怡|xin1 yi2",
+        "我们|wo3 men5",
+        "都|dou1",
+        "喝|he1",
+        "了|le5",
+        "啤酒|pi2 jiu3"
+      ],
+      "spoken": "chu2 le5/xin1 yi2 , wo3 men5/dou1/he1/le5/pi2 jiu3 .",
+      "de": "Außer Xinyi haben wir alle Bier getrunken."
+    },
+    {
+      "id": "h3-l25-s10",
+      "zh": "你还想吃别的吗？",
+      "words": [
+        "你|ni3",
+        "还|hai2",
+        "想|xiang3",
+        "吃|chi1",
+        "别的|bie2 de5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hai2/xiang3/chi1/bie2 de5/ma5 ?",
+      "de": "Möchtest du noch etwas anderes essen?"
+    },
+    {
+      "id": "h3-l25-s11",
+      "zh": "其他菜都很好吃。",
+      "words": [
+        "其他|qi2 ta1",
+        "菜|cai4",
+        "都|dou1",
+        "很|hen3",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "qi2 ta1/cai4/dou1/hen2/hao3 chi1 .",
+      "de": "Die anderen Gerichte sind alle sehr lecker."
+    },
+    {
+      "id": "h3-l25-s12",
+      "zh": "除了鱼，你还喜欢吃什么？",
+      "words": [
+        "除了|chu2 le5",
+        "鱼|yu2",
+        "你|ni3",
+        "还|hai2",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "什么|shen2 me5"
+      ],
+      "spoken": "chu2 le5/yu2 , ni3/hai2/xi3 huan5/chi1/shen2 me5 ?",
+      "de": "Was isst du außer Fisch noch gern?"
+    },
+    {
+      "id": "h3-l25-s13",
+      "zh": "我们去别的饭馆吧。",
+      "words": [
+        "我们|wo3 men5",
+        "去|qu4",
+        "别的|bie2 de5",
+        "饭馆|fan4 guan3",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/qu4/bie2 de5/fan4 guan3/ba5 .",
+      "de": "Lass uns in ein anderes Restaurant gehen."
+    },
+    {
+      "id": "h3-l25-s14",
+      "zh": "其他人都到了吗？",
+      "words": [
+        "其他|qi2 ta1",
+        "人|ren2",
+        "都|dou1",
+        "到|dao4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "qi2 ta1/ren2/dou1/dao4/le5/ma5 ?",
+      "de": "Sind die anderen alle schon da?"
+    },
+    {
+      "id": "h3-l25-s15",
+      "zh": "你好，请给我们菜单。",
+      "words": [
+        "你好|ni3 hao3",
+        "请|qing3",
+        "给|gei3",
+        "我们|wo3 men5",
+        "菜单|cai4 dan1"
+      ],
+      "spoken": "ni2 hao3 , qing2/gei2/wo3 men5/cai4 dan1 .",
+      "de": "Hallo, bringen Sie uns bitte die Speisekarte."
+    },
+    {
+      "id": "h3-l25-s16",
+      "zh": "今天我请客！",
+      "words": [
+        "今天|jin1 tian1",
+        "我|wo3",
+        "请客|qing3 ke4"
+      ],
+      "spoken": "jin1 tian1/wo2/qing3 ke4 !",
+      "de": "Heute lade ich ein!",
+      "alt": [
+        "我今天请客！"
+      ]
+    },
+    {
+      "id": "h3-l25-s17",
+      "zh": "浩然看了菜单，什么都想吃。",
+      "words": [
+        "浩然|hao4 ran2",
+        "看|kan4",
+        "了|le5",
+        "菜单|cai4 dan1",
+        "什么|shen2 me5",
+        "都|dou1",
+        "想|xiang3",
+        "吃|chi1"
+      ],
+      "spoken": "hao4 ran2/kan4/le5/cai4 dan1 , shen2 me5/dou1/xiang3/chi1 .",
+      "de": "Haoran hat die Karte angesehen und will alles essen."
+    },
+    {
+      "id": "h3-l25-s18",
+      "zh": "谢谢你请客！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "你|ni3",
+        "请客|qing3 ke4"
+      ],
+      "spoken": "xie4 xie5/ni2/qing3 ke4 !",
+      "de": "Danke für die Einladung!"
+    },
+    {
+      "id": "h3-l25-s19",
+      "zh": "菜单上的菜都很贵。",
+      "words": [
+        "菜单|cai4 dan1",
+        "上|shang4",
+        "的|de5",
+        "菜|cai4",
+        "都|dou1",
+        "很|hen3",
+        "贵|gui4"
+      ],
+      "spoken": "cai4 dan1/shang5/de5/cai4/dou1/hen3/gui4 .",
+      "de": "Die Gerichte auf der Karte sind alle sehr teuer."
+    },
+    {
+      "id": "h3-l25-s20",
+      "zh": "上次是你请客，这次我来。",
+      "words": [
+        "上|shang4",
+        "次|ci4",
+        "是|shi4",
+        "你|ni3",
+        "请客|qing3 ke4",
+        "这|zhe4",
+        "次|ci4",
+        "我|wo3",
+        "来|lai2"
+      ],
+      "spoken": "shang4/ci4/shi4/ni2/qing3 ke4 , zhe4/ci4/wo3/lai2 .",
+      "de": "Letztes Mal hast du eingeladen, diesmal bin ich dran."
+    },
+    {
+      "id": "h3-l25-s21",
+      "zh": "你想吃什么？你看菜单吧。",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "吃|chi1",
+        "什么|shen2 me5",
+        "你|ni3",
+        "看|kan4",
+        "菜单|cai4 dan1",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/xiang3/chi1/shen2 me5 ? ni3/kan4/cai4 dan1/ba5 .",
+      "de": "Was möchtest du essen? Schau doch in die Karte."
+    },
+    {
+      "id": "h3-l25-v03",
+      "zh": "今天欣怡请客！",
+      "words": [
+        "今天|jin1 tian1",
+        "欣怡|xin1 yi2",
+        "请客|qing3 ke4"
+      ],
+      "spoken": "jin1 tian1/xin1 yi2/qing3 ke4 !",
+      "de": "Heute lädt Xinyi ein!",
+      "alt": [
+        "欣怡今天请客！"
+      ],
+      "of": "h3-l25-s16"
+    },
+    {
+      "id": "h3-l25-v04",
+      "zh": "谢谢你们请客！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "你们|ni3 men5",
+        "请客|qing3 ke4"
+      ],
+      "spoken": "xie4 xie5/ni3 men5/qing3 ke4 !",
+      "de": "Danke, dass ihr uns einladet!",
+      "of": "h3-l25-s18"
+    },
+    {
+      "id": "h3-l25-s22",
+      "zh": "我吃饱了。",
+      "words": [
+        "我|wo3",
+        "吃|chi1",
+        "饱|bao3",
+        "了|le5"
+      ],
+      "spoken": "wo3/chi1/bao3/le5 .",
+      "de": "Ich bin satt."
+    },
+    {
+      "id": "h3-l25-s23",
+      "zh": "这家饭馆的菜不怎么样。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "的|de5",
+        "菜|cai4",
+        "不|bu4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan3/de5/cai4/bu4/zen3 me5 yang4 .",
+      "de": "Das Essen in diesem Restaurant ist nicht besonders."
+    },
+    {
+      "id": "h3-l25-s24",
+      "zh": "这儿的服务不怎么样。",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "服务|fu2 wu4",
+        "不|bu4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "zhe4 r5/de5/fu2 wu4/bu4/zen3 me5 yang4 .",
+      "de": "Der Service hier ist nicht besonders."
+    },
+    {
+      "id": "h3-l25-s25",
+      "zh": "你吃饱了吗？",
+      "words": [
+        "你|ni3",
+        "吃|chi1",
+        "饱|bao3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/chi1/bao3/le5/ma5 ?",
+      "de": "Bist du satt?"
+    },
+    {
+      "id": "h3-l25-s26",
+      "zh": "太饱了，我不能再吃了。",
+      "words": [
+        "太|tai4",
+        "饱|bao3",
+        "了|le5",
+        "我|wo3",
+        "不|bu4",
+        "能|neng2",
+        "再|zai4",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "tai4/bao3/le5 , wo3/bu4/neng2/zai4/chi1/le5 .",
+      "de": "Ich bin zu satt, ich kann nichts mehr essen."
+    },
+    {
+      "id": "h3-l25-s27",
+      "zh": "浩然还没吃饱。",
+      "words": [
+        "浩然|hao4 ran2",
+        "还|hai2",
+        "没|mei2",
+        "吃|chi1",
+        "饱|bao3"
+      ],
+      "spoken": "hao4 ran2/hai2/mei2/chi1/bao3 .",
+      "de": "Haoran ist noch nicht satt."
+    },
+    {
+      "id": "h3-l25-s28",
+      "zh": "这条鱼不怎么样。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "鱼|yu2",
+        "不|bu4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "zhe4/tiao2/yu2/bu4/zen3 me5 yang4 .",
+      "de": "Dieser Fisch ist nicht besonders."
+    },
+    {
+      "id": "h3-l25-v05",
+      "zh": "这家宾馆的服务不怎么样。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "宾馆|bin1 guan3",
+        "的|de5",
+        "服务|fu2 wu4",
+        "不|bu4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "zhe4/jia1/bin1 guan3/de5/fu2 wu4/bu4/zen3 me5 yang4 .",
+      "de": "Der Service in diesem Hotel ist nicht besonders.",
+      "of": "h3-l25-s23"
+    },
+    {
+      "id": "h3-l25-v06",
+      "zh": "欣怡吃饱了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "吃|chi1",
+        "饱|bao3",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/chi1/bao3/le5 .",
+      "de": "Xinyi ist satt.",
+      "of": "h3-l25-s22"
+    },
+    {
+      "id": "h3-l25-s29",
+      "zh": "除了鱼以外，浩然还想吃别的。",
+      "words": [
+        "除了|chu2 le5",
+        "鱼|yu2",
+        "以外|yi3 wai4",
+        "浩然|hao4 ran2",
+        "还|hai2",
+        "想|xiang3",
+        "吃|chi1",
+        "别的|bie2 de5"
+      ],
+      "spoken": "chu2 le5/yu2/yi3 wai4 , hao4 ran2/hai2/xiang3/chi1/bie2 de5 .",
+      "de": "Außer Fisch will Haoran noch etwas anderes essen."
+    },
+    {
+      "id": "h3-l25-s30",
+      "zh": "这家饭馆很有名，可是菜不怎么样。",
+      "words": [
+        "这|zhe4",
+        "家|jia1",
+        "饭馆|fan4 guan3",
+        "很|hen3",
+        "有名|you3 ming2",
+        "可是|ke3 shi4",
+        "菜|cai4",
+        "不|bu4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "zhe4/jia1/fan4 guan2/hen2/you3 ming2 , ke3 shi4/cai4/bu4/zen3 me5 yang4 .",
+      "de": "Dieses Restaurant ist sehr bekannt, aber das Essen ist nicht besonders."
+    },
+    {
+      "id": "h3-l25-s31",
+      "zh": "今天浩然请客，大家都吃得很饱。",
+      "words": [
+        "今天|jin1 tian1",
+        "浩然|hao4 ran2",
+        "请客|qing3 ke4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "吃|chi1",
+        "得|de5",
+        "很|hen3",
+        "饱|bao3"
+      ],
+      "spoken": "jin1 tian1/hao4 ran2/qing3 ke4 , da4 jia1/dou1/chi1/de5/hen2/bao3 .",
+      "de": "Heute lädt Haoran ein, und alle werden richtig satt.",
+      "alt": [
+        "浩然今天请客，大家都吃得很饱。"
+      ]
+    },
+    {
+      "id": "h3-l25-s32",
+      "zh": "除了丽娜以外，其他人都是中国人。",
+      "words": [
+        "除了|chu2 le5",
+        "丽娜|li4 na4",
+        "以外|yi3 wai4",
+        "其他|qi2 ta1",
+        "人|ren2",
+        "都|dou1",
+        "是|shi4",
+        "中国|zhong1 guo2",
+        "人|ren2"
+      ],
+      "spoken": "chu2 le5/li4 na4/yi3 wai4 , qi2 ta1/ren2/dou1/shi4/zhong1 guo2/ren2 .",
+      "de": "Außer Lena sind alle anderen Chinesen."
+    },
+    {
+      "id": "h3-l25-s33",
+      "zh": "你喝啤酒还是喝别的？",
+      "words": [
+        "你|ni3",
+        "喝|he1",
+        "啤酒|pi2 jiu3",
+        "还是|hai2 shi5",
+        "喝|he1",
+        "别的|bie2 de5"
+      ],
+      "spoken": "ni3/he1/pi2 jiu3/hai2 shi5/he1/bie2 de5 ?",
+      "de": "Trinkst du Bier oder etwas anderes?"
+    },
+    {
+      "id": "h3-l25-v07",
+      "zh": "除了浩然，我们都喝了茶。",
+      "words": [
+        "除了|chu2 le5",
+        "浩然|hao4 ran2",
+        "我们|wo3 men5",
+        "都|dou1",
+        "喝|he1",
+        "了|le5",
+        "茶|cha2"
+      ],
+      "spoken": "chu2 le5/hao4 ran2 , wo3 men5/dou1/he1/le5/cha2 .",
+      "de": "Außer Haoran haben wir alle Tee getrunken.",
+      "of": "h3-l25-s09"
+    },
+    {
+      "id": "h3-l25-v08",
+      "zh": "你还想喝别的吗？",
+      "words": [
+        "你|ni3",
+        "还|hai2",
+        "想|xiang3",
+        "喝|he1",
+        "别的|bie2 de5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hai2/xiang3/he1/bie2 de5/ma5 ?",
+      "de": "Möchtest du noch etwas anderes trinken?",
+      "of": "h3-l25-s10"
     }
   ]
 }

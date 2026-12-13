@@ -2047,6 +2047,298 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-g55",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 177, 231",
+      "title": "Oder: 或者 … 或者 …",
+      "summary": "或者 (huòzhě) heißt „oder“ in Aussagen: 坐火车或者坐飞机. In Fragen steht 还是.",
+      "explain": [
+        "或者 verbindet zwei Möglichkeiten, die beide gehen: 我们可以七月或者八月去。 Wir können im Juli oder im August fahren. Kürzer sagt man 或 (huò): 七月或八月.",
+        "Zweimal 或者 stellt zwei Möglichkeiten nebeneinander, jede vor ihrem Verb: 我们或者坐火车，或者坐飞机。 Entweder nehmen wir den Zug, oder wir fliegen.",
+        "Wer nach der Wahl fragt, sagt 还是: 你们坐火车去还是坐飞机去？ Mit 都 dahinter heißt 或者 „egal welches“: 七月或八月都可以。"
+      ],
+      "patterns": [
+        {
+          "form": "A 或者 B",
+          "de": "A oder B (in Aussagen)"
+        },
+        {
+          "form": "或者 A，或者 B",
+          "de": "entweder A oder B"
+        },
+        {
+          "form": "A 还是 B？",
+          "de": "A oder B? (Frage)"
+        }
+      ],
+      "examples": [
+        "h3-l22-s08",
+        "h3-l22-s09",
+        "h3-l22-s10",
+        "h3-l22-s11"
+      ],
+      "pitfalls": [
+        "In einer Frage steht 还是, nicht 或者: 你们坐火车去还是坐飞机去？"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g56",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 238, 179",
+      "title": "Falls: 下雨的话",
+      "summary": "的话 (dehuà) steht am Ende einer Bedingung: 下雨的话 „falls es regnet“. Im zweiten Teil steht oft 就: 下雨的话，我们就在宾馆休息。",
+      "explain": [
+        "的话 schließt den Teil mit der Bedingung ab: 你有时间的话，就跟我们一块儿去吧。 Wenn du Zeit hast, komm doch mit uns.",
+        "Vorn kann zusätzlich 如果 stehen: 如果下雨的话，我就穿雨衣。 Beide heißen „wenn, falls“; eins davon darf fehlen.",
+        "就 steht im zweiten Teil vor dem Verb, wie nach 如果, und sagt, was dann geschieht. Ist der zweite Teil kurz, fehlt es auch: 浩然去的话，我也去。"
+      ],
+      "patterns": [
+        {
+          "form": "Bedingung + 的话，(Subjekt +) 就 + Verb",
+          "de": "falls …, dann …"
+        },
+        {
+          "form": "如果 + Bedingung + 的话，…",
+          "de": "wenn …, dann …"
+        }
+      ],
+      "examples": [
+        "h3-l22-s22",
+        "h3-l22-s23",
+        "h3-l22-s24"
+      ],
+      "pitfalls": [
+        "的话 steht hinter der Bedingung: 下雨的话, nicht 的话下雨."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g57",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 243, 244, 169",
+      "title": "Ungefähr: 大概, 差不多, 七八个小时",
+      "summary": "大概 (dàgài) heißt vor einer Zahl „ungefähr, etwa“, vor dem Verb „wahrscheinlich“. Zwei Nachbarzahlen hintereinander nennen auch eine ungefähre Menge: 四五个小时 „vier, fünf Stunden“.",
+      "explain": [
+        "大概 steht vor der Zahl oder vor der Frage nach ihr: 一张票大概三百块钱。 Eine Fahrkarte kostet ungefähr 300 Yuan. 你大概几点到？ Wann bist du ungefähr da?",
+        "Vor dem Verb klingt 大概 nach Vermutung: 他大概还在路上。 Er ist wahrscheinlich noch unterwegs. 差不多 kennst du schon als „fast, ungefähr“; auch es steht vor der Zahl: 我们等了差不多半个小时。",
+        "Zwei benachbarte Zahlen nennen eine ungefähre Menge, die kleinere zuerst: 四五个小时, 十五六分钟. Mit 多 und 几 kennst du das schon: 二十多个人, 十几个."
+      ],
+      "patterns": [
+        {
+          "form": "大概 + Zahl",
+          "de": "ungefähr, etwa"
+        },
+        {
+          "form": "大概 + Verb",
+          "de": "wahrscheinlich"
+        },
+        {
+          "form": "差不多 + Zahl",
+          "de": "fast, ungefähr"
+        },
+        {
+          "form": "Zahl + Nachbarzahl + Zählwort",
+          "de": "ungefähr: 四五个, 十五六分钟"
+        }
+      ],
+      "examples": [
+        "h3-l23-s08",
+        "h3-l23-s09",
+        "h3-l23-s10",
+        "h3-l23-s11"
+      ],
+      "pitfalls": [
+        "„Ein, zwei“ heißt 一两个 (yì liǎng ge): Vor dem Zählwort steht 两, nicht 二."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g58",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Mit dem Schnellzug durch China",
+      "summary": "Eine Fahrkarte für den Schnellzug (高铁) gilt nur auf deinen Namen. Den Ausweis brauchst du beim Kaufen, bei der Kontrolle und beim Einsteigen.",
+      "explain": [
+        "So steht es in einer Verordnung des Verkehrsministeriums, die seit 2023 gilt: Wer eine Fahrkarte kauft, nennt einen gültigen Ausweis. Bei der Kontrolle und beim Einsteigen zeigt man die Fahrkarte und denselben Ausweis vor, sonst darf man nicht mitfahren.",
+        "Ausländer kaufen mit dem Pass (护照), am Schalter oder im Internet. Am Fahrkartenautomaten geht der Pass nicht.",
+        "Vor dem Einsteigen werden die Fahrkarten kontrolliert (检票). Die Kontrolle endet einige Minuten vor der Abfahrt, je nach Bahnhof zwei bis sieben Minuten vorher, an manchen Bahnhöfen noch früher. Wer später kommt, verpasst den Zug."
+      ],
+      "patterns": [
+        {
+          "form": "高铁票",
+          "de": "Fahrkarte für den Schnellzug"
+        },
+        {
+          "form": "开始检票",
+          "de": "die Kontrolle beginnt"
+        },
+        {
+          "form": "停止检票 (tíngzhǐ jiǎnpiào)",
+          "de": "die Kontrolle ist beendet"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g59",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 163, 165",
+      "title": "Jedes einzelne, überall: 张张, 个个, 到处",
+      "summary": "Ein verdoppeltes Zählwort heißt „jedes einzelne“: 张张 bei Fotos, 个个 bei Menschen. Dahinter steht 都. 到处 (dàochù) heißt „überall“.",
+      "explain": [
+        "Das doppelte Zählwort steht hinter dem Nomen und vor 都: 这些照片张张都很好看。 Jedes dieser Fotos ist schön. 游客个个都在拍照。 Jeder einzelne Tourist fotografiert.",
+        "Es klingt nach Staunen oder Lob: keins ist anders. Welches Zählwort, hängt wie sonst am Nomen: 张 für Fotos, 个 für Menschen und vieles andere.",
+        "到处 steht vor dem Verb, oft mit 都: 到处都是游客。 Überall sind Touristen. 浩然到处拍照。 Haoran fotografiert überall."
+      ],
+      "patterns": [
+        {
+          "form": "Nomen + 张张 / 个个 + 都 …",
+          "de": "jedes einzelne …"
+        },
+        {
+          "form": "到处 (+ 都) + Verb",
+          "de": "überall …"
+        },
+        {
+          "form": "到处都是 + Nomen",
+          "de": "überall gibt es …"
+        }
+      ],
+      "examples": [
+        "h3-l24-s15",
+        "h3-l24-s16",
+        "h3-l24-s17",
+        "h3-l24-s18"
+      ],
+      "pitfalls": [
+        "Hinter dem doppelten Zählwort steht fast immer 都: 个个都在拍照."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g60",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 222, 223",
+      "title": "Genauso: 跟 … 一样",
+      "summary": "A 跟 B 一样 heißt „A ist gleich wie B“. Mit einem Adjektiv dahinter heißt es „A ist genauso … wie B“: 海跟天一样蓝。",
+      "explain": [
+        "跟 (gēn) kennst du als „mit“. Hier verbindet es die beiden, die man vergleicht: 浩然的相机跟我的一样。 Haorans Kamera ist die gleiche wie meine. Statt 跟 geht auch 和.",
+        "Das Adjektiv steht hinter 一样: 海跟天一样蓝。 Das Meer ist genauso blau wie der Himmel.",
+        "Verneint heißt es 不一样: 青岛的天气跟北京不一样。 Das Wetter in Qingdao ist anders als in Peking. Mit 比 sagst du dagegen, welches mehr hat: 青岛比北京凉快。"
+      ],
+      "patterns": [
+        {
+          "form": "A + 跟 + B + 一样",
+          "de": "A ist gleich wie B"
+        },
+        {
+          "form": "A + 跟 + B + 一样 + Adjektiv",
+          "de": "A ist genauso … wie B"
+        },
+        {
+          "form": "A + 跟 + B + 不一样",
+          "de": "A ist anders als B"
+        }
+      ],
+      "examples": [
+        "h3-l24-s29",
+        "h3-l24-s30",
+        "h3-l24-s31",
+        "h3-l24-s32"
+      ],
+      "pitfalls": [
+        "Vor das Adjektiv kommt kein 很: 跟天一样蓝, nicht 跟天一样很蓝."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g61",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 192, 159",
+      "title": "Außer: 除了 … 以外, 还 (hái) …; 别的, 其他",
+      "summary": "除了 … 以外 (chúle … yǐwài) heißt „außer …“. Folgt 还 (hái) oder 也, kommt noch etwas dazu; folgt 都, ist das Genannte ausgenommen.",
+      "explain": [
+        "除了鱼以外，浩然还点了很多菜。 Außer Fisch hat Haoran noch viele Gerichte bestellt: Der Fisch zählt mit, und es kommt mehr dazu (还 (hái) oder 也).",
+        "除了欣怡，我们都喝了啤酒。 Außer Xinyi haben wir alle Bier getrunken: Xinyi ist ausgenommen (都). 以外 darf fehlen.",
+        "别的 (biéde) und 其他 (qítā) heißen „andere“ und stehen vor dem Nomen: 别的饭馆, 其他人. 别的 steht auch allein für „etwas anderes“: 你还想吃别的吗？"
+      ],
+      "patterns": [
+        {
+          "form": "除了 A (以外)，B 还 (hái) / 也 …",
+          "de": "außer A noch B (A zählt mit)"
+        },
+        {
+          "form": "除了 A (以外)，… 都 …",
+          "de": "alle außer A (A ausgenommen)"
+        },
+        {
+          "form": "别的 / 其他 + Nomen",
+          "de": "andere …"
+        }
+      ],
+      "examples": [
+        "h3-l25-s08",
+        "h3-l25-s09",
+        "h3-l25-s10",
+        "h3-l25-s11"
+      ],
+      "pitfalls": [
+        "别 allein heißt „nicht (tun)!“: „ein anderes Restaurant“ heißt 别的饭馆, nicht 别饭馆."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g62",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 191",
+      "title": "Nicht besonders: 不怎么样",
+      "summary": "不怎么样 (bù zěnmeyàng) heißt „nicht besonders (gut)“. So sagt man vorsichtig, dass einem etwas nicht gefällt.",
+      "explain": [
+        "Es steht wie ein Adjektiv hinter dem, was man bewertet: 这家饭馆的菜不怎么样。 Das Essen in diesem Restaurant ist nicht besonders.",
+        "Es klingt milder als 不好: 这儿的服务不怎么样。 Der Service hier ist nicht besonders. Mit 怎么样 allein fragst du dagegen, wie etwas ist: 这张照片怎么样？"
+      ],
+      "patterns": [
+        {
+          "form": "Ding + 不怎么样",
+          "de": "nicht besonders (gut)"
+        }
+      ],
+      "examples": [
+        "h3-l25-s23",
+        "h3-l25-s24"
+      ],
+      "pitfalls": [
+        "不怎么样 ist keine Frage, auch wenn 怎么样 darin steckt."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

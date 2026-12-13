@@ -5478,6 +5478,1034 @@
           "after": "h3-tr05"
         }
       ]
+    },
+    {
+      "id": "h3-u06",
+      "title": "Ans Meer",
+      "icon": "sail",
+      "goal": "Du lernst, eine Reise zu planen, mit dem Schnellzug zu fahren und am Meer zu erzählen und zu vergleichen.",
+      "lessons": [
+        {
+          "id": "h3-l22",
+          "title": "Wohin in den Ferien?",
+          "goal": "Du kannst eine Reise planen, mit 或者 Möglichkeiten nennen und mit 的话 sagen, was du tust, falls etwas eintritt.",
+          "scene": "Lena, Xinyi und Haoran planen eine Reise nach Qingdao ans Meer.",
+          "kind": "neu",
+          "words": [
+            "打算|da3 suan4",
+            "一块儿|yi2 kuai4 r5",
+            "或者|huo4 zhe3",
+            "或|huo4",
+            "宾馆|bin1 guan3",
+            "网站|wang3 zhan4",
+            "服务|fu2 wu4",
+            "行|xing2",
+            "的话|de5 hua4",
+            "伞|san3",
+            "雨衣|yu3 yi1"
+          ],
+          "extra": [
+            "青岛|qing1 dao3"
+          ],
+          "grammar": [
+            "h3-g55",
+            "h3-g56"
+          ],
+          "sentences": [
+            "h3-l22-s01",
+            "h3-l22-s02",
+            "h3-l22-s03",
+            "h3-l22-s04",
+            "h3-l22-s08",
+            "h3-l22-s09",
+            "h3-l22-s10",
+            "h3-l22-s11",
+            "h3-l22-s15",
+            "h3-l22-s16",
+            "h3-l22-s17",
+            "h3-l22-s18",
+            "h3-l22-s22",
+            "h3-l22-s23",
+            "h3-l22-s24",
+            "h3-l22-s25",
+            "h3-l22-s29",
+            "h3-l22-s30"
+          ],
+          "practice": [
+            "h3-l22-s05",
+            "h3-l22-s06",
+            "h3-l22-s07",
+            "h3-l22-s12",
+            "h3-l22-s13",
+            "h3-l22-s14",
+            "h3-l22-s19",
+            "h3-l22-s20",
+            "h3-l22-s21",
+            "h3-l22-s26",
+            "h3-l22-s27",
+            "h3-l22-s28",
+            "h3-l22-s31",
+            "h3-l22-s32",
+            "h3-l22-s33"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l22-v01",
+            "h3-l22-v02",
+            "h3-l22-v03",
+            "h3-l22-v04",
+            "h3-l22-v05",
+            "h3-l22-v06",
+            "h3-l22-v07",
+            "h3-l22-v08"
+          ],
+          "write": [
+            "或者|huo4 zhe3",
+            "伞|san3",
+            "如果|ru2 guo3",
+            "一定|yi2 ding4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l22-s08",
+              "gap": 3,
+              "wrong": [
+                "和|he2",
+                "跟|gen1"
+              ]
+            },
+            {
+              "s": "h3-l22-s22",
+              "gap": 1,
+              "wrong": [
+                "还是|hai2 shi5",
+                "已经|yi3 jing1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "打算|da3 suan4",
+                "一块儿|yi2 kuai4 r5"
+              ],
+              "extra": [
+                "青岛|qing1 dao3"
+              ],
+              "sentences": [
+                "h3-l22-s01",
+                "h3-l22-s02",
+                "h3-l22-s03",
+                "h3-l22-s04"
+              ],
+              "practice": [
+                "h3-l22-s05",
+                "h3-l22-s06",
+                "h3-l22-s07"
+              ],
+              "variants": [
+                "h3-l22-v01",
+                "h3-l22-v02"
+              ]
+            },
+            {
+              "words": [
+                "或者|huo4 zhe3",
+                "或|huo4"
+              ],
+              "grammar": [
+                "h3-g55"
+              ],
+              "sentences": [
+                "h3-l22-s08",
+                "h3-l22-s09",
+                "h3-l22-s10",
+                "h3-l22-s11"
+              ],
+              "practice": [
+                "h3-l22-s12",
+                "h3-l22-s13",
+                "h3-l22-s14"
+              ],
+              "variants": [
+                "h3-l22-v03"
+              ]
+            },
+            {
+              "words": [
+                "宾馆|bin1 guan3",
+                "网站|wang3 zhan4",
+                "服务|fu2 wu4",
+                "行|xing2"
+              ],
+              "sentences": [
+                "h3-l22-s15",
+                "h3-l22-s16",
+                "h3-l22-s17",
+                "h3-l22-s18"
+              ],
+              "practice": [
+                "h3-l22-s19",
+                "h3-l22-s20",
+                "h3-l22-s21"
+              ],
+              "variants": [
+                "h3-l22-v04",
+                "h3-l22-v05"
+              ]
+            },
+            {
+              "words": [
+                "的话|de5 hua4",
+                "伞|san3",
+                "雨衣|yu3 yi1"
+              ],
+              "grammar": [
+                "h3-g56"
+              ],
+              "sentences": [
+                "h3-l22-s22",
+                "h3-l22-s23",
+                "h3-l22-s24",
+                "h3-l22-s25"
+              ],
+              "practice": [
+                "h3-l22-s26",
+                "h3-l22-s27",
+                "h3-l22-s28"
+              ],
+              "variants": [
+                "h3-l22-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l22-s29",
+                "h3-l22-s30"
+              ],
+              "practice": [
+                "h3-l22-s31",
+                "h3-l22-s32",
+                "h3-l22-s33"
+              ],
+              "variants": [
+                "h3-l22-v07",
+                "h3-l22-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-pc06",
+          "title": "Laufen im Regen",
+          "goal": "Du hörst, wie Xinyi und Haoran ihre Tage in Qingdao planen, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l23",
+          "title": "Mit dem Schnellzug",
+          "goal": "Du kannst am Bahnhof über Abfahrt, Verspätung und Gepäck sprechen und mit 大概 und Nachbarzahlen schätzen.",
+          "scene": "Am Bahnhof: Haoran ist spät dran, und dann hat der Zug Verspätung.",
+          "kind": "neu",
+          "words": [
+            "高铁|gao1 tie3",
+            "出发|chu1 fa1",
+            "行李|xing2 li5",
+            "大概|da4 gai4",
+            "晚点|wan3 dian3",
+            "检票|jian3 piao4",
+            "带|dai4",
+            "忘记|wang4 ji4",
+            "牙|ya2",
+            "牙刷|ya2 shua1",
+            "刷|shua1",
+            "方便面|fang1 bian4 mian4"
+          ],
+          "grammar": [
+            "h3-g57",
+            "h3-g58"
+          ],
+          "sentences": [
+            "h3-l23-s01",
+            "h3-l23-s02",
+            "h3-l23-s03",
+            "h3-l23-s04",
+            "h3-l23-s08",
+            "h3-l23-s09",
+            "h3-l23-s10",
+            "h3-l23-s11",
+            "h3-l23-s15",
+            "h3-l23-s16",
+            "h3-l23-s17",
+            "h3-l23-s18",
+            "h3-l23-s22",
+            "h3-l23-s23",
+            "h3-l23-s24",
+            "h3-l23-s25",
+            "h3-l23-s29",
+            "h3-l23-s30",
+            "h3-l23-s31",
+            "h3-l23-s32",
+            "h3-l23-s35",
+            "h3-l23-s36"
+          ],
+          "practice": [
+            "h3-l23-s05",
+            "h3-l23-s06",
+            "h3-l23-s07",
+            "h3-l23-s12",
+            "h3-l23-s13",
+            "h3-l23-s14",
+            "h3-l23-s19",
+            "h3-l23-s20",
+            "h3-l23-s21",
+            "h3-l23-s26",
+            "h3-l23-s27",
+            "h3-l23-s28",
+            "h3-l23-s33",
+            "h3-l23-s34",
+            "h3-l23-s37",
+            "h3-l23-s38",
+            "h3-l23-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l23-v01",
+            "h3-l23-v02",
+            "h3-l23-v03",
+            "h3-l23-v04",
+            "h3-l23-v05",
+            "h3-l23-v06",
+            "h3-l23-v07",
+            "h3-l23-v08",
+            "h3-l23-v09"
+          ],
+          "write": [
+            "带|dai4",
+            "牙|ya2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l23-s16",
+              "gap": 1,
+              "wrong": [
+                "晚上|wan3 shang5",
+                "晚饭|wan3 fan4"
+              ]
+            },
+            {
+              "s": "h3-l23-s08",
+              "gap": 1,
+              "wrong": [
+                "已经|yi3 jing1",
+                "一共|yi2 gong4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "高铁|gao1 tie3",
+                "出发|chu1 fa1",
+                "行李|xing2 li5"
+              ],
+              "sentences": [
+                "h3-l23-s01",
+                "h3-l23-s02",
+                "h3-l23-s03",
+                "h3-l23-s04"
+              ],
+              "practice": [
+                "h3-l23-s05",
+                "h3-l23-s06",
+                "h3-l23-s07"
+              ],
+              "variants": [
+                "h3-l23-v01",
+                "h3-l23-v02"
+              ]
+            },
+            {
+              "words": [
+                "大概|da4 gai4"
+              ],
+              "grammar": [
+                "h3-g57"
+              ],
+              "sentences": [
+                "h3-l23-s08",
+                "h3-l23-s09",
+                "h3-l23-s10",
+                "h3-l23-s11"
+              ],
+              "practice": [
+                "h3-l23-s12",
+                "h3-l23-s13",
+                "h3-l23-s14"
+              ],
+              "variants": [
+                "h3-l23-v03",
+                "h3-l23-v04"
+              ]
+            },
+            {
+              "words": [
+                "晚点|wan3 dian3",
+                "检票|jian3 piao4"
+              ],
+              "grammar": [
+                "h3-g58"
+              ],
+              "sentences": [
+                "h3-l23-s15",
+                "h3-l23-s16",
+                "h3-l23-s17",
+                "h3-l23-s18"
+              ],
+              "practice": [
+                "h3-l23-s19",
+                "h3-l23-s20",
+                "h3-l23-s21"
+              ],
+              "variants": [
+                "h3-l23-v05"
+              ]
+            },
+            {
+              "words": [
+                "带|dai4",
+                "忘记|wang4 ji4",
+                "牙|ya2",
+                "牙刷|ya2 shua1"
+              ],
+              "sentences": [
+                "h3-l23-s22",
+                "h3-l23-s23",
+                "h3-l23-s24",
+                "h3-l23-s25"
+              ],
+              "practice": [
+                "h3-l23-s26",
+                "h3-l23-s27",
+                "h3-l23-s28"
+              ],
+              "variants": [
+                "h3-l23-v06",
+                "h3-l23-v07"
+              ]
+            },
+            {
+              "words": [
+                "刷|shua1",
+                "方便面|fang1 bian4 mian4"
+              ],
+              "sentences": [
+                "h3-l23-s29",
+                "h3-l23-s30",
+                "h3-l23-s31",
+                "h3-l23-s32"
+              ],
+              "practice": [
+                "h3-l23-s33",
+                "h3-l23-s34"
+              ],
+              "variants": [
+                "h3-l23-v08"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l23-s35",
+                "h3-l23-s36"
+              ],
+              "practice": [
+                "h3-l23-s37",
+                "h3-l23-s38",
+                "h3-l23-s39"
+              ],
+              "variants": [
+                "h3-l23-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-cv06",
+          "title": "Am Bahnhof",
+          "goal": "Du spielst Lena und wartest am Bahnhof auf Haoran, der spät dran ist.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-tr06",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Wohin in den Ferien?“ und „Mit dem Schnellzug“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l24",
+          "title": "Am Meer",
+          "goal": "Du kannst über Strand, Wind und Fotos sprechen, mit 张张, 个个 und 到处 „jedes, überall“ sagen und mit 跟 … 一样 vergleichen.",
+          "scene": "Am Strand ist es voll. Haoran fotografiert alles, Xinyi will aufs Boot.",
+          "kind": "neu",
+          "words": [
+            "海|hai3",
+            "游客|you2 ke4",
+            "好多|hao3 duo1",
+            "拍照|pai1 zhao4",
+            "照片|zhao4 pian4",
+            "相机|xiang4 ji1",
+            "到处|dao4 chu4",
+            "风|feng1",
+            "刮|gua1",
+            "凉快|liang2 kuai5",
+            "船|chuan2",
+            "一样|yi2 yang4"
+          ],
+          "grammar": [
+            "h3-g59",
+            "h3-g60"
+          ],
+          "sentences": [
+            "h3-l24-s01",
+            "h3-l24-s02",
+            "h3-l24-s03",
+            "h3-l24-s04",
+            "h3-l24-s08",
+            "h3-l24-s09",
+            "h3-l24-s10",
+            "h3-l24-s11",
+            "h3-l24-s15",
+            "h3-l24-s16",
+            "h3-l24-s17",
+            "h3-l24-s18",
+            "h3-l24-s22",
+            "h3-l24-s23",
+            "h3-l24-s24",
+            "h3-l24-s25",
+            "h3-l24-s29",
+            "h3-l24-s30",
+            "h3-l24-s31",
+            "h3-l24-s32",
+            "h3-l24-s36",
+            "h3-l24-s37"
+          ],
+          "practice": [
+            "h3-l24-s05",
+            "h3-l24-s06",
+            "h3-l24-s07",
+            "h3-l24-s12",
+            "h3-l24-s13",
+            "h3-l24-s14",
+            "h3-l24-s19",
+            "h3-l24-s20",
+            "h3-l24-s21",
+            "h3-l24-s26",
+            "h3-l24-s27",
+            "h3-l24-s28",
+            "h3-l24-s33",
+            "h3-l24-s34",
+            "h3-l24-s35",
+            "h3-l24-s38",
+            "h3-l24-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l24-v01",
+            "h3-l24-v02",
+            "h3-l24-v03",
+            "h3-l24-v04",
+            "h3-l24-v05",
+            "h3-l24-v06",
+            "h3-l24-v07",
+            "h3-l24-v08",
+            "h3-l24-v09",
+            "h3-l24-v10"
+          ],
+          "write": [
+            "海|hai3",
+            "照片|zhao4 pian4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l24-s22",
+              "gap": 1,
+              "wrong": [
+                "下|xia4",
+                "开|kai1"
+              ]
+            },
+            {
+              "s": "h3-l24-s30",
+              "gap": 3,
+              "wrong": [
+                "比|bi3",
+                "把|ba3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "海|hai3",
+                "游客|you2 ke4",
+                "好多|hao3 duo1"
+              ],
+              "sentences": [
+                "h3-l24-s01",
+                "h3-l24-s02",
+                "h3-l24-s03",
+                "h3-l24-s04"
+              ],
+              "practice": [
+                "h3-l24-s05",
+                "h3-l24-s06",
+                "h3-l24-s07"
+              ],
+              "variants": [
+                "h3-l24-v01",
+                "h3-l24-v02"
+              ]
+            },
+            {
+              "words": [
+                "拍照|pai1 zhao4",
+                "照片|zhao4 pian4",
+                "相机|xiang4 ji1"
+              ],
+              "sentences": [
+                "h3-l24-s08",
+                "h3-l24-s09",
+                "h3-l24-s10",
+                "h3-l24-s11"
+              ],
+              "practice": [
+                "h3-l24-s12",
+                "h3-l24-s13",
+                "h3-l24-s14"
+              ],
+              "variants": [
+                "h3-l24-v03",
+                "h3-l24-v04"
+              ]
+            },
+            {
+              "words": [
+                "到处|dao4 chu4"
+              ],
+              "grammar": [
+                "h3-g59"
+              ],
+              "sentences": [
+                "h3-l24-s15",
+                "h3-l24-s16",
+                "h3-l24-s17",
+                "h3-l24-s18"
+              ],
+              "practice": [
+                "h3-l24-s19",
+                "h3-l24-s20",
+                "h3-l24-s21"
+              ],
+              "variants": [
+                "h3-l24-v05",
+                "h3-l24-v06"
+              ]
+            },
+            {
+              "words": [
+                "风|feng1",
+                "刮|gua1",
+                "凉快|liang2 kuai5",
+                "船|chuan2"
+              ],
+              "sentences": [
+                "h3-l24-s22",
+                "h3-l24-s23",
+                "h3-l24-s24",
+                "h3-l24-s25"
+              ],
+              "practice": [
+                "h3-l24-s26",
+                "h3-l24-s27",
+                "h3-l24-s28"
+              ],
+              "variants": [
+                "h3-l24-v07"
+              ]
+            },
+            {
+              "words": [
+                "一样|yi2 yang4"
+              ],
+              "grammar": [
+                "h3-g60"
+              ],
+              "sentences": [
+                "h3-l24-s29",
+                "h3-l24-s30",
+                "h3-l24-s31",
+                "h3-l24-s32"
+              ],
+              "practice": [
+                "h3-l24-s33",
+                "h3-l24-s34",
+                "h3-l24-s35"
+              ],
+              "variants": [
+                "h3-l24-v08",
+                "h3-l24-v09"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l24-s36",
+                "h3-l24-s37"
+              ],
+              "practice": [
+                "h3-l24-s38",
+                "h3-l24-s39"
+              ],
+              "variants": [
+                "h3-l24-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-st06",
+          "title": "Hundert Fotos",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l25",
+          "title": "Abends am Meer",
+          "goal": "Du kannst im Restaurant bestellen und einladen, mit 除了 … 以外 sagen, was dazukommt oder fehlt, und vorsichtig urteilen.",
+          "scene": "Abends essen sie am Meer. Haoran will alles probieren und lädt ein.",
+          "kind": "neu",
+          "words": [
+            "啤酒|pi2 jiu3",
+            "酒|jiu3",
+            "有名|you3 ming2",
+            "除了|chu2 le5",
+            "以外|yi3 wai4",
+            "别的|bie2 de5",
+            "其他|qi2 ta1",
+            "菜单|cai4 dan1",
+            "请客|qing3 ke4",
+            "饱|bao3"
+          ],
+          "grammar": [
+            "h3-g61",
+            "h3-g62"
+          ],
+          "sentences": [
+            "h3-l25-s01",
+            "h3-l25-s02",
+            "h3-l25-s03",
+            "h3-l25-s04",
+            "h3-l25-s08",
+            "h3-l25-s09",
+            "h3-l25-s10",
+            "h3-l25-s11",
+            "h3-l25-s15",
+            "h3-l25-s16",
+            "h3-l25-s17",
+            "h3-l25-s18",
+            "h3-l25-s22",
+            "h3-l25-s23",
+            "h3-l25-s24",
+            "h3-l25-s25",
+            "h3-l25-s29",
+            "h3-l25-s30"
+          ],
+          "practice": [
+            "h3-l25-s05",
+            "h3-l25-s06",
+            "h3-l25-s07",
+            "h3-l25-s12",
+            "h3-l25-s13",
+            "h3-l25-s14",
+            "h3-l25-s19",
+            "h3-l25-s20",
+            "h3-l25-s21",
+            "h3-l25-s26",
+            "h3-l25-s27",
+            "h3-l25-s28",
+            "h3-l25-s31",
+            "h3-l25-s32",
+            "h3-l25-s33"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l25-v01",
+            "h3-l25-v02",
+            "h3-l25-v03",
+            "h3-l25-v04",
+            "h3-l25-v05",
+            "h3-l25-v06",
+            "h3-l25-v07",
+            "h3-l25-v08"
+          ],
+          "write": [
+            "除了|chu2 le5"
+          ],
+          "drills": [
+            {
+              "s": "h3-l25-s09",
+              "gap": 0,
+              "wrong": [
+                "已经|yi3 jing1",
+                "还是|hai2 shi5"
+              ]
+            },
+            {
+              "s": "h3-l25-s23",
+              "gap": 6,
+              "wrong": [
+                "怎么|zen3 me5",
+                "什么|shen2 me5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "啤酒|pi2 jiu3",
+                "酒|jiu3",
+                "有名|you3 ming2"
+              ],
+              "sentences": [
+                "h3-l25-s01",
+                "h3-l25-s02",
+                "h3-l25-s03",
+                "h3-l25-s04"
+              ],
+              "practice": [
+                "h3-l25-s05",
+                "h3-l25-s06",
+                "h3-l25-s07"
+              ],
+              "variants": [
+                "h3-l25-v01",
+                "h3-l25-v02"
+              ]
+            },
+            {
+              "words": [
+                "除了|chu2 le5",
+                "以外|yi3 wai4",
+                "别的|bie2 de5",
+                "其他|qi2 ta1"
+              ],
+              "grammar": [
+                "h3-g61"
+              ],
+              "sentences": [
+                "h3-l25-s08",
+                "h3-l25-s09",
+                "h3-l25-s10",
+                "h3-l25-s11"
+              ],
+              "practice": [
+                "h3-l25-s12",
+                "h3-l25-s13",
+                "h3-l25-s14"
+              ]
+            },
+            {
+              "words": [
+                "菜单|cai4 dan1",
+                "请客|qing3 ke4"
+              ],
+              "sentences": [
+                "h3-l25-s15",
+                "h3-l25-s16",
+                "h3-l25-s17",
+                "h3-l25-s18"
+              ],
+              "practice": [
+                "h3-l25-s19",
+                "h3-l25-s20",
+                "h3-l25-s21"
+              ],
+              "variants": [
+                "h3-l25-v03",
+                "h3-l25-v04"
+              ]
+            },
+            {
+              "words": [
+                "饱|bao3"
+              ],
+              "grammar": [
+                "h3-g62"
+              ],
+              "sentences": [
+                "h3-l25-s22",
+                "h3-l25-s23",
+                "h3-l25-s24",
+                "h3-l25-s25"
+              ],
+              "practice": [
+                "h3-l25-s26",
+                "h3-l25-s27",
+                "h3-l25-s28"
+              ],
+              "variants": [
+                "h3-l25-v05",
+                "h3-l25-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l25-s29",
+                "h3-l25-s30"
+              ],
+              "practice": [
+                "h3-l25-s31",
+                "h3-l25-s32",
+                "h3-l25-s33"
+              ],
+              "variants": [
+                "h3-l25-v07",
+                "h3-l25-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-t06",
+          "title": "Test: Ans Meer",
+          "goal": "Du zeigst, dass du eine Reise planst, am Bahnhof zurechtkommst, am Meer vergleichst und im Restaurant bestellst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l22-s01",
+            "h3-l22-s08",
+            "h3-l22-s09",
+            "h3-l22-s16",
+            "h3-l22-s22",
+            "h3-l22-s24",
+            "h3-l23-s02",
+            "h3-l23-s08",
+            "h3-l23-s09",
+            "h3-l23-s16",
+            "h3-l23-s23",
+            "h3-l23-s29",
+            "h3-l24-s02",
+            "h3-l24-s08",
+            "h3-l24-s16",
+            "h3-l24-s24",
+            "h3-l24-s29",
+            "h3-l24-s31",
+            "h3-l25-s01",
+            "h3-l25-s08",
+            "h3-l25-s09",
+            "h3-l25-s16",
+            "h3-l25-s22",
+            "h3-l25-s23"
+          ],
+          "write": [
+            "或者|huo4 zhe3",
+            "伞|san3",
+            "如果|ru2 guo3",
+            "一定|yi2 ding4",
+            "带|dai4",
+            "牙|ya2",
+            "海|hai3",
+            "照片|zhao4 pian4",
+            "除了|chu2 le5"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l22-s01",
+                "h3-l22-s08",
+                "h3-l22-s09",
+                "h3-l22-s16",
+                "h3-l22-s22",
+                "h3-l22-s24",
+                "h3-l23-s02",
+                "h3-l23-s08"
+              ]
+            },
+            {
+              "review": [
+                "h3-l23-s09",
+                "h3-l23-s16",
+                "h3-l23-s23",
+                "h3-l23-s29",
+                "h3-l24-s02",
+                "h3-l24-s08",
+                "h3-l24-s16",
+                "h3-l24-s24"
+              ]
+            },
+            {
+              "review": [
+                "h3-l24-s29",
+                "h3-l24-s31",
+                "h3-l25-s01",
+                "h3-l25-s08",
+                "h3-l25-s09",
+                "h3-l25-s16",
+                "h3-l25-s22",
+                "h3-l25-s23"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-tr06-zeichen",
+          "after": "h3-pc06"
+        },
+        {
+          "id": "h3-u06-zeichen",
+          "after": "h3-l25"
+        }
+      ]
     }
   ]
 }

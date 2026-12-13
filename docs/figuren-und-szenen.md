@@ -274,6 +274,8 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Nach einigen Tagen wird Opa entlassen, Xinyi holt ihn ab. Kaum zu Hause, will er in den Park. Haoran ist ungefähr so groß wie sein Vater.
 - Rolle 5 (Juli): Xinyis Prüfungen sind vorbei, danach hat sie Ferien. Sie hat zwei Wochen lang wiederholt und in jeder Prüfung sehr gute Noten, ist über eine Note aber trotzdem traurig. Haoran sagt, seine Noten in der Schule seien viel schlechter gewesen als Xinyis.
 - In Peking ist es über 35 Grad heiß. Lena und Xinyi sitzen unter der Klimaanlage, essen Eis und Wassermelone und lassen sich Essen liefern. Xinyi mag den Sommer am liebsten, lieber als Lena. Lena trinkt fast nie heißes Wasser, aber gern Eiswasser; Xinyis Mutter sagt, Eiswasser sei nicht gut für den Körper. In Hamburg ist der Sommer nicht besonders heiß.
+- Rolle 6 (Juli): Lena, Xinyi und Haoran fahren mit dem Schnellzug (高铁) von Peking nach Qingdao ans Meer, vier bis fünf Stunden. Das Hotel (宾馆) hat Haoran im Netz gefunden, der Service ist gut. Bei der Kontrolle braucht Lena ihren Pass. Haoran vergisst seine Zahnbürste, Lena hat zwei dabei; im Zug isst Haoran Instantnudeln.
+- In Qingdao ist es kühler als in Peking. Am Strand sind viele Touristen, Haoran fotografiert mit seiner neuen Kamera die ganze Zeit, Xinyi will Boot fahren. Abends essen sie in einem bekannten Restaurant am Meer: Haoran bestellt viel Fisch und lädt ein, Lena und Haoran trinken Bier aus Qingdao, Xinyi trinkt keinen Alkohol.
 - Beim Kleiderkauf findet Lena kaum etwas in ihrer Größe: Ein Rock ist ihr zu klein, passende Schuhe findet sie nicht, nur eine blaue Bluse passt. Xinyi probiert drei Oberteile an und kauft ein Paar Schuhe.
 - Auf dem Markt kauft Lena Obst und Hühnerfleisch. Der Obsthändler rechnet in Jin (ein Kilo sind zwei Jin) und schenkt ihr einen Apfel.
 
@@ -294,6 +296,9 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 | Die letzte Prüfung | Podcast „Neunundneunzig“ | Xinyi ist über 99 Punkte traurig, weil sie in der letzten Aufgabe ein Zeichen falsch geschrieben hat. Haoran erzählt, wie froh er in der Schule über 60 Punkte war, seine beste Note; seine Mutter lud ihn dafür zu Jiaozi ein. Xinyi will für 99 Punkte auch eingeladen werden. Haoran lädt sie ein, zu Baozi, weil die billiger sind. |
 | Heiß! | Geschichte „Eis zum Trinken“ | An einem heißen Sonntag holt Lena zwei Eis aus dem Supermarkt. Unten vor dem Haus erzählt Frau Li ihr von ihrem Sohn, und Lena bleibt aus Höflichkeit eine halbe Stunde in der Sonne stehen. Zu Hause kann man das Eis nur noch trinken; Xinyi findet, es sei das beste Eis, das sie je getrunken hat. |
 | Auf dem Markt | Gespräch „Zwei Jin oder zwei Kilo?“ | Xinyi möchte zwei Jin Äpfel. Lena hält Jin und Kilo für dasselbe und bestellt zwei Kilo; der Preis verrät den Fehler, denn ein Kilo sind zwei Jin. Lena nimmt trotzdem alle vier Jin, die Hälfte bekommt Frau Li. Der Händler legt einen Apfel dazu, den bekommt Xinyi. |
+| Wohin in den Ferien? | Podcast „Laufen im Regen“ | Haoran will in Qingdao jeden Tag bis neun schlafen und Fisch essen, Xinyi jeden Morgen laufen, denn Opa geht es wieder gut. Haoran handelt aus, dass bei Regen nicht gelaufen wird, und hofft auf Regen. Doch Xinyi hat schon zwei Regenmäntel gekauft: Bei Regen gehen sie eine Stunde spazieren. Haoran will ein Hotel weiter weg von Xinyi. |
+| Mit dem Schnellzug | Gespräch „Am Bahnhof“ | Haoran ist spät dran und kauft in Ruhe ein, weil laut Internet „ihr“ Zug eine halbe Stunde Verspätung hat. Lena gibt ihm eine ihrer zwei Zahnbürsten. Verspätung hat aber der Zug um zehn, ihrer fährt um 9:50. Haoran schafft es knapp, die Instantnudeln hat er vergessen. |
+| Am Meer | Geschichte „Hundert Fotos“ | Haoran hat am ersten Tag über hundert Fotos, auf jedem ist das Meer, auf keinem Xinyi, die auf dem Boot war. Lena findet sie doch, winzig auf Foto 67. Nächstes Mal soll Haoran näher herangehen. |
 
 Was die HSK-3-Texte über die Figuren festlegen:
 
@@ -311,3 +316,6 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - In der Schule hatte Haoran meist etwas über 50 Punkte; 60 Punkte waren seine beste Note. Xinyi hatte in ihrer letzten Prüfung 99 Punkte, und Haoran hat sie dafür zu Baozi eingeladen.
 - Frau Li (李阿姨) erzählt gern und lange, am liebsten von ihrem Sohn.
 - Lena hielt Jin und Kilo anfangs für dasselbe und kaufte deshalb vier Jin Äpfel statt zwei; die Hälfte bekam Frau Li.
+- Seit Rolle 6 läuft Xinyi wieder jeden Morgen, auch im Urlaub; bei Regen geht sie im Regenmantel spazieren. Für sich und Haoran hat sie zwei Regenmäntel gekauft. Im Urlaub schläft Haoran gern lange.
+- Der Schnellzug nach Qingdao fuhr um 9:50 Uhr. Haoran ist knapp dran und vergisst gern etwas (Zahnbürste, Instantnudeln).
+- Haoran fotografiert viel, doch auf seinen über hundert Fotos vom ersten Tag am Meer ist Xinyi nur einmal zu sehen, winzig auf einem Boot.
