@@ -12,7 +12,7 @@
 //     sind dagegen eine eigene Lesung, darum ist 得到 dédào eine neue;
 //   - 一 und 不: Ihr Ton wechselt nach Regeln, nicht je Wort (lib/pinyin/tone-shift.ts).
 // Reine Rechenlogik; die Wörter liefert course.svelte.ts.
-import { normalizeNumeric, splitNumeric } from './pinyin.ts'
+import { normalizeNumeric, numSyllableToMarked, splitNumeric } from './pinyin.ts'
 import type { Word } from '../types.ts'
 
 /** Ein Zeichen eines Worts mit einer Lesung, die frühere Wörter nicht haben */
@@ -22,6 +22,8 @@ export interface NewReading {
   syl: string
   /** Lesungen des Zeichens in früheren Wörtern (pian2) */
   known: string[]
+  /** je Lesung in `known` ein Wort, aus dem man sie kennt, das früheste (便宜) */
+  from: string[]
 }
 
 /** Zeichen, deren Ton nach Regeln wechselt: keine neue Lesung */
@@ -32,6 +34,8 @@ const isNeutral = (syl: string) => syl.endsWith('5')
 
 interface Seen {
   syl: string
+  /** das Wort mit dieser Lesung */
+  word: string
   /** tonlos im Inneren eines mehrsilbigen Worts (东西 xi5): steht für jeden Ton derselben Silbe */
   inner: boolean
   level?: number
@@ -58,7 +62,7 @@ export function newReadings(
       chars.forEach((ch, i) => {
         let list = byChar.get(ch)
         if (!list) byChar.set(ch, (list = []))
-        list.push({ syl: syls[i], inner: chars.length > 1 && isNeutral(syls[i]), level: level(key), rank: rank(key) })
+        list.push({ syl: syls[i], word: w.s, inner: chars.length > 1 && isNeutral(syls[i]), level: level(key), rank: rank(key) })
       })
   }
   const earlier = (a: Seen, lv: number | undefined, rk: number | undefined) =>
@@ -81,10 +85,29 @@ export function newReadings(
         // tonlos im Inneren steht nur dann für jeden Ton, wenn man das Zeichen sonst mit keinem vollen Ton kennt
         const firm = before.filter((x) => !x.inner)
         if (firm.length ? firm.some((x) => x.syl === syl) : before.some((x) => toneless(x.syl) === toneless(syl))) return
-        out.push({ ch, syl, known: [...new Set((firm.length ? firm : before).map((x) => x.syl))] })
+        const known = [...new Set((firm.length ? firm : before).map((x) => x.syl))]
+        // je Lesung das früheste Wort, in dem sie einen vollen Platz hat: nach Platz im Pfad, Stufe, dann das kürzeste
+        // (要 vor 不要); tonlos im Inneren (觉得) nur, wenn es nichts anderes gibt
+        const cmp = (a: number, b: number) => (a === b ? 0 : a - b)
+        const order = (x: Seen, y: Seen) =>
+          Number(x.inner) - Number(y.inner) ||
+          cmp(x.rank ?? Infinity, y.rank ?? Infinity) ||
+          cmp(x.level ?? Infinity, y.level ?? Infinity) ||
+          [...x.word].length - [...y.word].length
+        const first = (s: string) => before.filter((x) => x.syl === s).sort(order)[0].word
+        out.push({ ch, syl, known, from: known.map(first) })
       })
     }
     memo.set(key, out)
     return out
   }
+}
+
+/**
+ * Hinweis auf der Karte „Neues Wort“: „便 kennst du aus 便宜 als pián, hier liest man es biàn.“ Aus dem Zeichen allein
+ * (只, 得) ohne „aus …“; mehrere bekannte Lesungen mit „oder“.
+ */
+export function readingHint(r: NewReading): string {
+  const as = r.known.map((syl, i) => (r.from[i] && r.from[i] !== r.ch ? `aus ${r.from[i]} als ${numSyllableToMarked(syl)}` : `als ${numSyllableToMarked(syl)}`))
+  return `${r.ch} kennst du ${as.join(' oder ')}, hier liest man es ${numSyllableToMarked(r.syl)}.`
 }

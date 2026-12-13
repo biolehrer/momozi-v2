@@ -4,7 +4,7 @@
 // (Zeichen üben, Sprech-Versuch) gilt die Regel wie bis HSK 2.
 import { course, type Course } from '../course.svelte'
 import { partsOf, newWordsOf } from '../content'
-import { newReadings } from './new-reading'
+import { newReadings, type NewReading } from './new-reading'
 import { baseKey } from '../word-forms'
 import {
   AUTO_AFTER_LESSONS,
@@ -41,7 +41,10 @@ export function startedLevel(): number {
 export const reviewLevel = startedLevel
 
 /** je Kurs einmal gebaut: Lektion, die einen Namen einführt, und neue Lesungen */
-const lookups = new WeakMap<Course, { nameLesson: Map<string, { id: string; level: number }>; newReading: (key: string) => boolean }>()
+const lookups = new WeakMap<
+  Course,
+  { nameLesson: Map<string, { id: string; level: number }>; readings: (key: string) => NewReading[]; newReading: (key: string) => boolean }
+>()
 function lookupsOf(d: Course) {
   let l = lookups.get(d)
   if (!l) {
@@ -49,10 +52,16 @@ function lookupsOf(d: Course) {
     for (const lesson of d.path)
       for (const part of partsOf(lesson)) for (const k of newWordsOf(part)) if (d.names?.has(k) && !nameLesson.has(k)) nameLesson.set(k, { id: lesson.id, level: lesson.level })
     const find = newReadings(d.words, (k) => d.wordLevel.get(k), (k) => d.wordOrder.get(k))
-    l = { nameLesson, newReading: (k) => find(k).length > 0 }
+    l = { nameLesson, readings: find, newReading: (k) => find(k).length > 0 }
     lookups.set(d, l)
   }
   return l
+}
+
+/** Neue Lesungen bekannter Zeichen in einem Wort (Hinweis auf der Karte „Neues Wort“) */
+export function newReadingsOf(key: string): NewReading[] {
+  const d = course.data
+  return d ? lookupsOf(d).readings(baseKey(d.words, key)) : []
 }
 
 /** Angaben für die strengere Regel, wenn der Inhalt ab STRICT_LEVEL ist */
