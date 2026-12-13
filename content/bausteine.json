@@ -11,7 +11,7 @@
     ["冫", "氵"],
     ["衤", "巾"],
     ["心", "忄"],
-    ["扌", "攵"]
+    ["扌", "攵", "殳"]
   ],
   "bausteine": [
     {
@@ -269,6 +269,12 @@
       "place": "links",
       "note": "So sieht 肉 (ròu) „Fleisch“ links im Zeichen aus, oft bei Körperteilen: 胖 (pàng) „dick“, 脸 „Gesicht“. Es sieht aus wie 月 „Mond“.",
       "alsoIn": ["然"]
+    },
+    {
+      "part": "殳",
+      "place": "rechts",
+      "note": "Eine alte Waffe, ein Stock in der Hand: Hier wird geschlagen oder bearbeitet. 段 (duàn) hieß zuerst „hämmern“. In 没 (méi) sieht die rechte Seite nur so aus.",
+      "noMeaning": ["没"]
     }
   ]
 }

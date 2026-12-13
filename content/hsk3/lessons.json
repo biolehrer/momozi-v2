@@ -7482,6 +7482,1242 @@
           "after": "h3-tr07"
         }
       ]
+    },
+    {
+      "id": "h3-u08",
+      "title": "Ein Jahr in Peking",
+      "icon": "backpack",
+      "goal": "Du lernst, über Studium und Schule zu sprechen, zu sagen, seit wann etwas so ist, und Tipps fürs Lernen zu geben.",
+      "lessons": [
+        {
+          "id": "h3-l30",
+          "title": "Neues Semester",
+          "goal": "Du kannst sagen, seit wann etwas so ist und ab wann etwas gilt, und über deine Uni und deinen Kurs sprechen.",
+          "scene": "Das neue Semester beginnt. Lena ist jetzt seit einem Jahr in Peking.",
+          "kind": "neu",
+          "words": [
+            "学期|xue2 qi1",
+            "校园|xiao4 yuan2",
+            "留学生|liu2 xue2 sheng1",
+            "来自|lai2 zi4",
+            "国家|guo2 jia1",
+            "起|qi3",
+            "班级|ban1 ji2",
+            "男生|nan2 sheng1",
+            "女生|nv3 sheng1",
+            "要求|yao1 qiu2",
+            "校长|xiao4 zhang3"
+          ],
+          "grammar": [
+            "h3-g73",
+            "h3-g74",
+            "h3-g75"
+          ],
+          "sentences": [
+            "h3-l30-s01",
+            "h3-l30-s02",
+            "h3-l30-s03",
+            "h3-l30-s04",
+            "h3-l30-s05",
+            "h3-l30-s06",
+            "h3-l30-s08",
+            "h3-l30-s09",
+            "h3-l30-s10",
+            "h3-l30-s11",
+            "h3-l30-s15",
+            "h3-l30-s16",
+            "h3-l30-s17",
+            "h3-l30-s18",
+            "h3-l30-s21",
+            "h3-l30-s22",
+            "h3-l30-s23",
+            "h3-l30-s24",
+            "h3-l30-s28",
+            "h3-l30-s29",
+            "h3-l30-s30",
+            "h3-l30-s31",
+            "h3-l30-s35",
+            "h3-l30-s36"
+          ],
+          "practice": [
+            "h3-l30-s07",
+            "h3-l30-s12",
+            "h3-l30-s13",
+            "h3-l30-s14",
+            "h3-l30-s19",
+            "h3-l30-s20",
+            "h3-l30-s25",
+            "h3-l30-s26",
+            "h3-l30-s27",
+            "h3-l30-s32",
+            "h3-l30-s33",
+            "h3-l30-s34",
+            "h3-l30-s37",
+            "h3-l30-s38"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l30-v01",
+            "h3-l30-v02",
+            "h3-l30-v03",
+            "h3-l30-v04",
+            "h3-l30-v05"
+          ],
+          "write": [
+            "要求|yao1 qiu2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l30-s08",
+              "gap": 4,
+              "wrong": [
+                "从|cong2",
+                "是|shi4"
+              ]
+            },
+            {
+              "s": "h3-l30-s23",
+              "gap": 2,
+              "wrong": [
+                "希望|xi1 wang4",
+                "需要|xu1 yao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "学期|xue2 qi1",
+                "校园|xiao4 yuan2"
+              ],
+              "grammar": [
+                "h3-g73"
+              ],
+              "sentences": [
+                "h3-l30-s01",
+                "h3-l30-s02",
+                "h3-l30-s03",
+                "h3-l30-s04",
+                "h3-l30-s05",
+                "h3-l30-s06"
+              ],
+              "practice": [
+                "h3-l30-s07"
+              ],
+              "variants": [
+                "h3-l30-v01"
+              ]
+            },
+            {
+              "words": [
+                "留学生|liu2 xue2 sheng1",
+                "来自|lai2 zi4",
+                "国家|guo2 jia1"
+              ],
+              "sentences": [
+                "h3-l30-s08",
+                "h3-l30-s09",
+                "h3-l30-s10",
+                "h3-l30-s11"
+              ],
+              "practice": [
+                "h3-l30-s12",
+                "h3-l30-s13",
+                "h3-l30-s14"
+              ],
+              "variants": [
+                "h3-l30-v02"
+              ]
+            },
+            {
+              "words": [
+                "起|qi3"
+              ],
+              "grammar": [
+                "h3-g74"
+              ],
+              "sentences": [
+                "h3-l30-s15",
+                "h3-l30-s16",
+                "h3-l30-s17",
+                "h3-l30-s18"
+              ],
+              "practice": [
+                "h3-l30-s19",
+                "h3-l30-s20"
+              ],
+              "variants": [
+                "h3-l30-v03"
+              ]
+            },
+            {
+              "words": [
+                "班级|ban1 ji2",
+                "男生|nan2 sheng1",
+                "女生|nv3 sheng1",
+                "要求|yao1 qiu2"
+              ],
+              "sentences": [
+                "h3-l30-s21",
+                "h3-l30-s22",
+                "h3-l30-s23",
+                "h3-l30-s24"
+              ],
+              "practice": [
+                "h3-l30-s25",
+                "h3-l30-s26",
+                "h3-l30-s27"
+              ],
+              "variants": [
+                "h3-l30-v04"
+              ]
+            },
+            {
+              "words": [
+                "校长|xiao4 zhang3"
+              ],
+              "grammar": [
+                "h3-g75"
+              ],
+              "sentences": [
+                "h3-l30-s28",
+                "h3-l30-s29",
+                "h3-l30-s30",
+                "h3-l30-s31"
+              ],
+              "practice": [
+                "h3-l30-s32",
+                "h3-l30-s33",
+                "h3-l30-s34"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l30-s35",
+                "h3-l30-s36"
+              ],
+              "practice": [
+                "h3-l30-s37",
+                "h3-l30-s38"
+              ],
+              "variants": [
+                "h3-l30-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-pc08",
+          "title": "Ein Jahr Lena",
+          "goal": "Du hörst, wie Xinyi und Haoran sich an die erste Zeit mit Lena erinnern, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l31",
+          "title": "In der Bibliothek",
+          "goal": "Du kannst in der Bibliothek Bücher ausleihen, nachschlagen und fragen, wie man etwas am besten lernt.",
+          "scene": "Lena lernt mit Xinyi in der Bibliothek und leiht Wörterbücher aus.",
+          "kind": "neu",
+          "words": [
+            "图书馆|tu2 shu1 guan3",
+            "借|jie4",
+            "还|huan2",
+            "词典|ci2 dian3",
+            "字典|zi4 dian3",
+            "查|cha2",
+            "电子书|dian4 zi3 shu1",
+            "笔记|bi3 ji4",
+            "笔记本|bi3 ji4 ben3",
+            "有用|you3 yong4",
+            "常用|chang2 yong4",
+            "怎样|zen3 yang4"
+          ],
+          "grammar": [
+            "h3-g76"
+          ],
+          "sentences": [
+            "h3-l31-s01",
+            "h3-l31-s02",
+            "h3-l31-s03",
+            "h3-l31-s04",
+            "h3-l31-s08",
+            "h3-l31-s09",
+            "h3-l31-s10",
+            "h3-l31-s11",
+            "h3-l31-s14",
+            "h3-l31-s15",
+            "h3-l31-s16",
+            "h3-l31-s17",
+            "h3-l31-s21",
+            "h3-l31-s22",
+            "h3-l31-s23",
+            "h3-l31-s24",
+            "h3-l31-s27",
+            "h3-l31-s28",
+            "h3-l31-s29",
+            "h3-l31-s30",
+            "h3-l31-s31",
+            "h3-l31-s32",
+            "h3-l31-s35",
+            "h3-l31-s36"
+          ],
+          "practice": [
+            "h3-l31-s05",
+            "h3-l31-s06",
+            "h3-l31-s07",
+            "h3-l31-s12",
+            "h3-l31-s13",
+            "h3-l31-s18",
+            "h3-l31-s19",
+            "h3-l31-s20",
+            "h3-l31-s25",
+            "h3-l31-s26",
+            "h3-l31-s33",
+            "h3-l31-s34",
+            "h3-l31-s37",
+            "h3-l31-s38"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l31-v01",
+            "h3-l31-v02",
+            "h3-l31-v03",
+            "h3-l31-v04",
+            "h3-l31-v05"
+          ],
+          "write": [
+            "借|jie4",
+            "查|cha2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l31-s03",
+              "gap": 5,
+              "wrong": [
+                "借|jie4",
+                "买|mai3"
+              ]
+            },
+            {
+              "s": "h3-l31-s09",
+              "gap": 5,
+              "wrong": [
+                "找|zhao3",
+                "看见|kan4 jian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "图书馆|tu2 shu1 guan3",
+                "借|jie4",
+                "还|huan2"
+              ],
+              "sentences": [
+                "h3-l31-s01",
+                "h3-l31-s02",
+                "h3-l31-s03",
+                "h3-l31-s04"
+              ],
+              "practice": [
+                "h3-l31-s05",
+                "h3-l31-s06",
+                "h3-l31-s07"
+              ],
+              "variants": [
+                "h3-l31-v01"
+              ]
+            },
+            {
+              "words": [
+                "词典|ci2 dian3",
+                "字典|zi4 dian3",
+                "查|cha2"
+              ],
+              "sentences": [
+                "h3-l31-s08",
+                "h3-l31-s09",
+                "h3-l31-s10",
+                "h3-l31-s11"
+              ],
+              "practice": [
+                "h3-l31-s12",
+                "h3-l31-s13"
+              ],
+              "variants": [
+                "h3-l31-v02"
+              ]
+            },
+            {
+              "words": [
+                "电子书|dian4 zi3 shu1",
+                "笔记|bi3 ji4",
+                "笔记本|bi3 ji4 ben3"
+              ],
+              "sentences": [
+                "h3-l31-s14",
+                "h3-l31-s15",
+                "h3-l31-s16",
+                "h3-l31-s17"
+              ],
+              "practice": [
+                "h3-l31-s18",
+                "h3-l31-s19",
+                "h3-l31-s20"
+              ],
+              "variants": [
+                "h3-l31-v03"
+              ]
+            },
+            {
+              "words": [
+                "有用|you3 yong4",
+                "常用|chang2 yong4"
+              ],
+              "sentences": [
+                "h3-l31-s21",
+                "h3-l31-s22",
+                "h3-l31-s23",
+                "h3-l31-s24"
+              ],
+              "practice": [
+                "h3-l31-s25",
+                "h3-l31-s26"
+              ],
+              "variants": [
+                "h3-l31-v04"
+              ]
+            },
+            {
+              "words": [
+                "怎样|zen3 yang4"
+              ],
+              "grammar": [
+                "h3-g76"
+              ],
+              "sentences": [
+                "h3-l31-s27",
+                "h3-l31-s28",
+                "h3-l31-s29",
+                "h3-l31-s30",
+                "h3-l31-s31",
+                "h3-l31-s32"
+              ],
+              "practice": [
+                "h3-l31-s33",
+                "h3-l31-s34"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l31-s35",
+                "h3-l31-s36"
+              ],
+              "practice": [
+                "h3-l31-s37",
+                "h3-l31-s38"
+              ],
+              "variants": [
+                "h3-l31-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-cv08",
+          "title": "Zu spät zurück",
+          "goal": "Du spielst Lena. Du bringst Wörterbücher viel zu spät in die Bibliothek zurück.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l32",
+          "title": "Satz für Satz",
+          "goal": "Du kannst sagen, wie oft du etwas tust, Schritt für Schritt lernen und erklären, wie du am besten übst.",
+          "scene": "Herr Wang hat ein neues Lehrbuch. Lena liest jeden Text dreimal laut.",
+          "kind": "neu",
+          "words": [
+            "课文|ke4 wen2",
+            "句子|ju4 zi5",
+            "句|ju4",
+            "段|duan4",
+            "对话|dui4 hua4",
+            "练习|lian4 xi2",
+            "遍|bian4",
+            "声|sheng1",
+            "明白|ming2 bai5",
+            "方法|fang1 fa3"
+          ],
+          "grammar": [
+            "h3-g77",
+            "h3-g78"
+          ],
+          "sentences": [
+            "h3-l32-s01",
+            "h3-l32-s02",
+            "h3-l32-s03",
+            "h3-l32-s04",
+            "h3-l32-s08",
+            "h3-l32-s09",
+            "h3-l32-s10",
+            "h3-l32-s11",
+            "h3-l32-s14",
+            "h3-l32-s15",
+            "h3-l32-s16",
+            "h3-l32-s17",
+            "h3-l32-s20",
+            "h3-l32-s21",
+            "h3-l32-s22",
+            "h3-l32-s23",
+            "h3-l32-s24",
+            "h3-l32-s25",
+            "h3-l32-s27",
+            "h3-l32-s28",
+            "h3-l32-s29",
+            "h3-l32-s30",
+            "h3-l32-s33",
+            "h3-l32-s34"
+          ],
+          "practice": [
+            "h3-l32-s05",
+            "h3-l32-s06",
+            "h3-l32-s07",
+            "h3-l32-s12",
+            "h3-l32-s13",
+            "h3-l32-s18",
+            "h3-l32-s19",
+            "h3-l32-s26",
+            "h3-l32-s31",
+            "h3-l32-s32",
+            "h3-l32-s35",
+            "h3-l32-s36",
+            "h3-l32-s37"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l32-v01",
+            "h3-l32-v02",
+            "h3-l32-v03",
+            "h3-l32-v04"
+          ],
+          "write": [
+            "句|ju4",
+            "段|duan4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l32-s21",
+              "gap": 4,
+              "wrong": [
+                "个|ge4",
+                "本|ben3"
+              ]
+            },
+            {
+              "s": "h3-l32-s29",
+              "gap": 4,
+              "wrong": [
+                "知道|zhi1 dao4",
+                "认识|ren4 shi5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "课文|ke4 wen2",
+                "句子|ju4 zi5",
+                "句|ju4"
+              ],
+              "sentences": [
+                "h3-l32-s01",
+                "h3-l32-s02",
+                "h3-l32-s03",
+                "h3-l32-s04"
+              ],
+              "practice": [
+                "h3-l32-s05",
+                "h3-l32-s06",
+                "h3-l32-s07"
+              ],
+              "variants": [
+                "h3-l32-v01"
+              ]
+            },
+            {
+              "words": [
+                "段|duan4"
+              ],
+              "grammar": [
+                "h3-g77"
+              ],
+              "sentences": [
+                "h3-l32-s08",
+                "h3-l32-s09",
+                "h3-l32-s10",
+                "h3-l32-s11"
+              ],
+              "practice": [
+                "h3-l32-s12",
+                "h3-l32-s13"
+              ]
+            },
+            {
+              "words": [
+                "对话|dui4 hua4",
+                "练习|lian4 xi2"
+              ],
+              "sentences": [
+                "h3-l32-s14",
+                "h3-l32-s15",
+                "h3-l32-s16",
+                "h3-l32-s17"
+              ],
+              "practice": [
+                "h3-l32-s18",
+                "h3-l32-s19"
+              ],
+              "variants": [
+                "h3-l32-v02"
+              ]
+            },
+            {
+              "words": [
+                "遍|bian4",
+                "声|sheng1"
+              ],
+              "grammar": [
+                "h3-g78"
+              ],
+              "sentences": [
+                "h3-l32-s20",
+                "h3-l32-s21",
+                "h3-l32-s22",
+                "h3-l32-s23",
+                "h3-l32-s24",
+                "h3-l32-s25"
+              ],
+              "practice": [
+                "h3-l32-s26"
+              ]
+            },
+            {
+              "words": [
+                "明白|ming2 bai5",
+                "方法|fang1 fa3"
+              ],
+              "sentences": [
+                "h3-l32-s27",
+                "h3-l32-s28",
+                "h3-l32-s29",
+                "h3-l32-s30"
+              ],
+              "practice": [
+                "h3-l32-s31",
+                "h3-l32-s32"
+              ],
+              "variants": [
+                "h3-l32-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l32-s33",
+                "h3-l32-s34"
+              ],
+              "practice": [
+                "h3-l32-s35",
+                "h3-l32-s36",
+                "h3-l32-s37"
+              ],
+              "variants": [
+                "h3-l32-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-tr08",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Neues Semester“, „In der Bibliothek“ und „Satz für Satz“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l33",
+          "title": "Pauls Sohn",
+          "goal": "Du kannst über Schule und Hausaufgaben sprechen und sagen, ob du etwas schnell oder erst nach langer Mühe verstehst.",
+          "scene": "Pauls Sohn ist jetzt im zweiten Jahr der Mittelschule und hat viele Hausaufgaben.",
+          "kind": "neu",
+          "words": [
+            "初中|chu1 zhong1",
+            "年级|nian2 ji2",
+            "节|jie2",
+            "数学|shu4 xue2",
+            "作业|zuo4 ye4",
+            "放学|fang4 xue2",
+            "课本|ke4 ben3",
+            "铅笔|qian1 bi3",
+            "黑板|hei1 ban3",
+            "清楚|qing1 chu5",
+            "聪明|cong1 ming2",
+            "游戏|you2 xi4"
+          ],
+          "grammar": [
+            "h3-g79",
+            "h3-g80",
+            "h3-g81"
+          ],
+          "sentences": [
+            "h3-l33-s01",
+            "h3-l33-s02",
+            "h3-l33-s03",
+            "h3-l33-s04",
+            "h3-l33-s07",
+            "h3-l33-s08",
+            "h3-l33-s09",
+            "h3-l33-s10",
+            "h3-l33-s13",
+            "h3-l33-s14",
+            "h3-l33-s15",
+            "h3-l33-s16",
+            "h3-l33-s20",
+            "h3-l33-s21",
+            "h3-l33-s22",
+            "h3-l33-s23",
+            "h3-l33-s24",
+            "h3-l33-s28",
+            "h3-l33-s29",
+            "h3-l33-s30",
+            "h3-l33-s31",
+            "h3-l33-s34",
+            "h3-l33-s35"
+          ],
+          "practice": [
+            "h3-l33-s05",
+            "h3-l33-s06",
+            "h3-l33-s11",
+            "h3-l33-s12",
+            "h3-l33-s17",
+            "h3-l33-s18",
+            "h3-l33-s19",
+            "h3-l33-s25",
+            "h3-l33-s26",
+            "h3-l33-s27",
+            "h3-l33-s32",
+            "h3-l33-s33",
+            "h3-l33-s36",
+            "h3-l33-s37"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l33-v01",
+            "h3-l33-v02",
+            "h3-l33-v03",
+            "h3-l33-v04"
+          ],
+          "write": [
+            "作业|zuo4 ye4",
+            "黑板|hei1 ban3"
+          ],
+          "drills": [
+            {
+              "s": "h3-l33-s09",
+              "gap": 3,
+              "wrong": [
+                "开学|kai1 xue2",
+                "下课|xia4 ke4"
+              ]
+            },
+            {
+              "s": "h3-l33-s16",
+              "gap": 4,
+              "wrong": [
+                "明白|ming2 bai5",
+                "干净|gan1 jing4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "初中|chu1 zhong1",
+                "年级|nian2 ji2",
+                "节|jie2"
+              ],
+              "sentences": [
+                "h3-l33-s01",
+                "h3-l33-s02",
+                "h3-l33-s03",
+                "h3-l33-s04"
+              ],
+              "practice": [
+                "h3-l33-s05",
+                "h3-l33-s06"
+              ],
+              "variants": [
+                "h3-l33-v01"
+              ]
+            },
+            {
+              "words": [
+                "数学|shu4 xue2",
+                "作业|zuo4 ye4",
+                "放学|fang4 xue2"
+              ],
+              "sentences": [
+                "h3-l33-s07",
+                "h3-l33-s08",
+                "h3-l33-s09",
+                "h3-l33-s10"
+              ],
+              "practice": [
+                "h3-l33-s11",
+                "h3-l33-s12"
+              ],
+              "variants": [
+                "h3-l33-v02"
+              ]
+            },
+            {
+              "words": [
+                "课本|ke4 ben3",
+                "铅笔|qian1 bi3",
+                "黑板|hei1 ban3",
+                "清楚|qing1 chu5"
+              ],
+              "sentences": [
+                "h3-l33-s13",
+                "h3-l33-s14",
+                "h3-l33-s15",
+                "h3-l33-s16"
+              ],
+              "practice": [
+                "h3-l33-s17",
+                "h3-l33-s18",
+                "h3-l33-s19"
+              ],
+              "variants": [
+                "h3-l33-v03"
+              ]
+            },
+            {
+              "words": [
+                "聪明|cong1 ming2",
+                "游戏|you2 xi4"
+              ],
+              "grammar": [
+                "h3-g79"
+              ],
+              "sentences": [
+                "h3-l33-s20",
+                "h3-l33-s21",
+                "h3-l33-s22",
+                "h3-l33-s23",
+                "h3-l33-s24"
+              ],
+              "practice": [
+                "h3-l33-s25",
+                "h3-l33-s26",
+                "h3-l33-s27"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g80"
+              ],
+              "sentences": [
+                "h3-l33-s28",
+                "h3-l33-s29",
+                "h3-l33-s30",
+                "h3-l33-s31"
+              ],
+              "practice": [
+                "h3-l33-s32",
+                "h3-l33-s33"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g81"
+              ],
+              "sentences": [
+                "h3-l33-s34",
+                "h3-l33-s35"
+              ],
+              "practice": [
+                "h3-l33-s36",
+                "h3-l33-s37"
+              ],
+              "variants": [
+                "h3-l33-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-st08",
+          "title": "Die letzte Reihe",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l34",
+          "title": "Lena hilft den Neuen",
+          "goal": "Du kannst sagen, was für dich wichtig ist, wozu du etwas tust und wonach du wählst, und Neuen Tipps geben.",
+          "scene": "Neue Studierende aus Deutschland kommen. Lena zeigt ihnen, wie man hier lernt.",
+          "kind": "neu",
+          "words": [
+            "外语|wai4 yu3",
+            "语言|yu3 yan2",
+            "留学|liu2 xue2",
+            "了解|liao3 jie3",
+            "机会|ji1 hui4",
+            "为了|wei4 le5",
+            "兴趣|xing4 qu4",
+            "感兴趣|gan3 xing4 qu4",
+            "根据|gen1 ju4",
+            "选择|xuan3 ze2"
+          ],
+          "grammar": [
+            "h3-g82",
+            "h3-g83",
+            "h3-g84"
+          ],
+          "sentences": [
+            "h3-l34-s01",
+            "h3-l34-s02",
+            "h3-l34-s03",
+            "h3-l34-s04",
+            "h3-l34-s05",
+            "h3-l34-s08",
+            "h3-l34-s09",
+            "h3-l34-s10",
+            "h3-l34-s11",
+            "h3-l34-s12",
+            "h3-l34-s15",
+            "h3-l34-s16",
+            "h3-l34-s17",
+            "h3-l34-s18",
+            "h3-l34-s19",
+            "h3-l34-s22",
+            "h3-l34-s23",
+            "h3-l34-s24",
+            "h3-l34-s25",
+            "h3-l34-s28",
+            "h3-l34-s29",
+            "h3-l34-s30",
+            "h3-l34-s31",
+            "h3-l34-s32",
+            "h3-l34-s34",
+            "h3-l34-s35"
+          ],
+          "practice": [
+            "h3-l34-s06",
+            "h3-l34-s07",
+            "h3-l34-s13",
+            "h3-l34-s14",
+            "h3-l34-s20",
+            "h3-l34-s21",
+            "h3-l34-s26",
+            "h3-l34-s27",
+            "h3-l34-s33",
+            "h3-l34-s36",
+            "h3-l34-s37"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l34-v01",
+            "h3-l34-v02",
+            "h3-l34-v03"
+          ],
+          "write": [
+            "语言|yu3 yan2",
+            "选择|xuan3 ze2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l34-s12",
+              "gap": 5,
+              "wrong": [
+                "时间|shi2 jian1",
+                "时候|shi2 hou5"
+              ]
+            },
+            {
+              "s": "h3-l34-s24",
+              "gap": 4,
+              "wrong": [
+                "喜欢|xi3 huan5",
+                "爱好|ai4 hao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "外语|wai4 yu3",
+                "语言|yu3 yan2"
+              ],
+              "grammar": [
+                "h3-g82"
+              ],
+              "sentences": [
+                "h3-l34-s01",
+                "h3-l34-s02",
+                "h3-l34-s03",
+                "h3-l34-s04",
+                "h3-l34-s05"
+              ],
+              "practice": [
+                "h3-l34-s06",
+                "h3-l34-s07"
+              ]
+            },
+            {
+              "words": [
+                "留学|liu2 xue2",
+                "了解|liao3 jie3",
+                "机会|ji1 hui4"
+              ],
+              "sentences": [
+                "h3-l34-s08",
+                "h3-l34-s09",
+                "h3-l34-s10",
+                "h3-l34-s11",
+                "h3-l34-s12"
+              ],
+              "practice": [
+                "h3-l34-s13",
+                "h3-l34-s14"
+              ],
+              "variants": [
+                "h3-l34-v01"
+              ]
+            },
+            {
+              "words": [
+                "为了|wei4 le5"
+              ],
+              "grammar": [
+                "h3-g83"
+              ],
+              "sentences": [
+                "h3-l34-s15",
+                "h3-l34-s16",
+                "h3-l34-s17",
+                "h3-l34-s18",
+                "h3-l34-s19"
+              ],
+              "practice": [
+                "h3-l34-s20",
+                "h3-l34-s21"
+              ]
+            },
+            {
+              "words": [
+                "兴趣|xing4 qu4",
+                "感兴趣|gan3 xing4 qu4"
+              ],
+              "sentences": [
+                "h3-l34-s22",
+                "h3-l34-s23",
+                "h3-l34-s24",
+                "h3-l34-s25"
+              ],
+              "practice": [
+                "h3-l34-s26",
+                "h3-l34-s27"
+              ],
+              "variants": [
+                "h3-l34-v02"
+              ]
+            },
+            {
+              "words": [
+                "根据|gen1 ju4",
+                "选择|xuan3 ze2"
+              ],
+              "grammar": [
+                "h3-g84"
+              ],
+              "sentences": [
+                "h3-l34-s28",
+                "h3-l34-s29",
+                "h3-l34-s30",
+                "h3-l34-s31",
+                "h3-l34-s32"
+              ],
+              "practice": [
+                "h3-l34-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l34-s34",
+                "h3-l34-s35"
+              ],
+              "practice": [
+                "h3-l34-s36",
+                "h3-l34-s37"
+              ],
+              "variants": [
+                "h3-l34-v03"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-tr08b",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Pauls Sohn“ und „Lena hilft den Neuen“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-t08",
+          "title": "Test: Ein Jahr in Peking",
+          "goal": "Du zeigst, dass du über Studium und Schule sprichst, sagst, seit wann etwas so ist, und Tipps fürs Lernen gibst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l30-s01",
+            "h3-l30-s09",
+            "h3-l30-s15",
+            "h3-l30-s23",
+            "h3-l30-s29",
+            "h3-l31-s02",
+            "h3-l31-s09",
+            "h3-l31-s15",
+            "h3-l31-s23",
+            "h3-l31-s29",
+            "h3-l32-s08",
+            "h3-l32-s20",
+            "h3-l32-s21",
+            "h3-l32-s24",
+            "h3-l32-s28",
+            "h3-l33-s02",
+            "h3-l33-s10",
+            "h3-l33-s15",
+            "h3-l33-s28",
+            "h3-l33-s29",
+            "h3-l34-s01",
+            "h3-l34-s10",
+            "h3-l34-s16",
+            "h3-l34-s22",
+            "h3-l34-s28"
+          ],
+          "write": [
+            "要求|yao1 qiu2",
+            "借|jie4",
+            "查|cha2",
+            "句|ju4",
+            "段|duan4",
+            "作业|zuo4 ye4",
+            "黑板|hei1 ban3",
+            "语言|yu3 yan2",
+            "选择|xuan3 ze2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l30-s01",
+                "h3-l30-s09",
+                "h3-l30-s15",
+                "h3-l30-s23",
+                "h3-l30-s29",
+                "h3-l31-s02",
+                "h3-l31-s09"
+              ]
+            },
+            {
+              "review": [
+                "h3-l31-s15",
+                "h3-l31-s23",
+                "h3-l31-s29",
+                "h3-l32-s08",
+                "h3-l32-s20",
+                "h3-l32-s21",
+                "h3-l32-s24"
+              ]
+            },
+            {
+              "review": [
+                "h3-l32-s28",
+                "h3-l33-s02",
+                "h3-l33-s10",
+                "h3-l33-s15",
+                "h3-l33-s28",
+                "h3-l33-s29",
+                "h3-l34-s01"
+              ]
+            },
+            {
+              "review": [
+                "h3-l34-s10",
+                "h3-l34-s16",
+                "h3-l34-s22",
+                "h3-l34-s28"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-tr08-zeichen",
+          "after": "h3-l32"
+        },
+        {
+          "id": "h3-u08-zeichen",
+          "after": "h3-tr08b"
+        }
+      ]
     }
   ]
 }

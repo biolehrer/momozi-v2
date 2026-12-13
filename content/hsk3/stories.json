@@ -3075,6 +3075,472 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-st08",
+      "title": "Die letzte Reihe",
+      "scene": "Pauls Sohn macht in Mathe plötzlich viele Fehler. Er sagt, er sehe die Tafel nicht.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st08-01",
+          "zh": "保罗的儿子上初中二年级了，他很聪明，数学特别好。",
+          "words": [
+            "保罗|bao3 luo2",
+            "的|de5",
+            "儿子|er2 zi5",
+            "上|shang4",
+            "初中|chu1 zhong1",
+            "二|er4",
+            "年级|nian2 ji2",
+            "了|le5",
+            "他|ta1",
+            "很|hen3",
+            "聪明|cong1 ming2",
+            "数学|shu4 xue2",
+            "特别|te4 bie2",
+            "好|hao3"
+          ],
+          "spoken": "bao3 luo2/de5/er2 zi5/shang4/chu1 zhong1/er4/nian2 ji2/le5 , ta1/hen3/cong1 ming2 , shu4 xue2/te4 bie2/hao3 .",
+          "de": "Pauls Sohn ist jetzt im zweiten Jahr der Mittelschule. Er ist klug und besonders gut in Mathe.",
+          "lit": "Pauls Sohn besucht jetzt die 2. Klasse der Mittelschule, er ist sehr klug, Mathe besonders gut."
+        },
+        {
+          "id": "h3-st08-02",
+          "zh": "可是这个星期，他的数学作业错了很多。",
+          "words": [
+            "可是|ke3 shi4",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "他|ta1",
+            "的|de5",
+            "数学|shu4 xue2",
+            "作业|zuo4 ye4",
+            "错|cuo4",
+            "了|le5",
+            "很|hen3",
+            "多|duo1"
+          ],
+          "spoken": "ke3 shi4/zhe4 ge5/xing1 qi1 , ta1/de5/shu4 xue2/zuo4 ye4/cuo4/le5/hen3/duo1 .",
+          "de": "Aber diese Woche hat er in den Mathe-Hausaufgaben viele Fehler.",
+          "lit": "Aber diese Woche waren seine Mathe-Hausaufgaben an vielen Stellen falsch."
+        },
+        {
+          "id": "h3-st08-03",
+          "zh": "儿子说，黑板上的字他看不清楚。",
+          "words": [
+            "儿子|er2 zi5",
+            "说|shuo1",
+            "黑板|hei1 ban3",
+            "上|shang4",
+            "的|de5",
+            "字|zi4",
+            "他|ta1",
+            "看|kan4",
+            "不|bu4",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "er2 zi5/shuo1 , hei1 ban3/shang4/de5/zi4/ta1/kan4/bu5/qing1 chu5 .",
+          "de": "Der Sohn sagt, er kann die Schrift an der Tafel nicht deutlich sehen.",
+          "lit": "Der Sohn sagt, die Zeichen an der Tafel kann er nicht deutlich sehen."
+        },
+        {
+          "id": "h3-st08-04",
+          "para": true,
+          "zh": "保罗很担心，他觉得儿子玩游戏太多了，眼睛不好了。",
+          "words": [
+            "保罗|bao3 luo2",
+            "很|hen3",
+            "担心|dan1 xin1",
+            "他|ta1",
+            "觉得|jue2 de5",
+            "儿子|er2 zi5",
+            "玩|wan2",
+            "游戏|you2 xi4",
+            "太|tai4",
+            "多|duo1",
+            "了|le5",
+            "眼睛|yan3 jing5",
+            "不|bu4",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "bao3 luo2/hen3/dan1 xin1 , ta1/jue2 de5/er2 zi5/wan2/you2 xi4/tai4/duo1/le5 , yan3 jing5/bu4/hao3/le5 .",
+          "de": "Paul macht sich Sorgen. Er glaubt, sein Sohn spielt zu viel am Computer und seine Augen sind schlechter geworden.",
+          "lit": "Paul ist sehr besorgt, er findet, der Sohn spielt zu viele Spiele, die Augen sind nicht mehr gut."
+        },
+        {
+          "id": "h3-st08-05",
+          "zh": "他是医生，晚上就给儿子检查了眼睛。",
+          "words": [
+            "他|ta1",
+            "是|shi4",
+            "医生|yi1 sheng1",
+            "晚上|wan3 shang5",
+            "就|jiu4",
+            "给|gei3",
+            "儿子|er2 zi5",
+            "检查|jian3 cha2",
+            "了|le5",
+            "眼睛|yan3 jing5"
+          ],
+          "spoken": "ta1/shi4/yi1 sheng1 , wan3 shang5/jiu4/gei3/er2 zi5/jian3 cha2/le5/yan3 jing5 .",
+          "de": "Er ist Arzt und untersucht am Abend gleich die Augen seines Sohnes.",
+          "lit": "Er ist Arzt, am Abend hat er gleich die Augen des Sohnes untersucht."
+        },
+        {
+          "id": "h3-st08-06",
+          "zh": "可是儿子的眼睛没有问题，书上很小的字他也看得清楚。",
+          "words": [
+            "可是|ke3 shi4",
+            "儿子|er2 zi5",
+            "的|de5",
+            "眼睛|yan3 jing5",
+            "没有|mei2 you3",
+            "问题|wen4 ti2",
+            "书|shu1",
+            "上|shang4",
+            "很|hen3",
+            "小|xiao3",
+            "的|de5",
+            "字|zi4",
+            "他|ta1",
+            "也|ye3",
+            "看|kan4",
+            "得|de5",
+            "清楚|qing1 chu5"
+          ],
+          "spoken": "ke3 shi4/er2 zi5/de5/yan3 jing5/mei2 you3/wen4 ti2 , shu1/shang5/hen2/xiao3/de5/zi4/ta1/ye3/kan4/de5/qing1 chu5 .",
+          "de": "Aber mit den Augen ist alles in Ordnung. Sogar sehr kleine Schrift im Buch kann er deutlich lesen.",
+          "lit": "Aber die Augen des Sohnes haben kein Problem, auch sehr kleine Zeichen im Buch kann er deutlich sehen."
+        },
+        {
+          "id": "h3-st08-07",
+          "para": true,
+          "zh": "第二天放学以后，保罗去问了数学老师。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "放学|fang4 xue2",
+            "以后|yi3 hou4",
+            "保罗|bao3 luo2",
+            "去|qu4",
+            "问|wen4",
+            "了|le5",
+            "数学|shu4 xue2",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "di4/er4/tian1/fang4 xue2/yi3 hou4 , bao3 luo2/qu4/wen4/le5/shu4 xue2/lao3 shi1 .",
+          "de": "Am nächsten Tag nach Schulschluss fragt Paul die Mathelehrerin.",
+          "lit": "Am zweiten Tag nach Schulschluss ist Paul hingegangen und hat die Mathelehrerin gefragt."
+        },
+        {
+          "id": "h3-st08-08",
+          "zh": "老师说，他儿子上课的时候坐在后面，旁边是他最好的朋友。",
+          "words": [
+            "老师|lao3 shi1",
+            "说|shuo1",
+            "他|ta1",
+            "儿子|er2 zi5",
+            "上课|shang4 ke4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "坐|zuo4",
+            "在|zai4",
+            "后面|hou4 mian4",
+            "旁边|pang2 bian1",
+            "是|shi4",
+            "他|ta1",
+            "最好|zui4 hao3",
+            "的|de5",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "lao3 shi1/shuo1 , ta1/er2 zi5/shang4 ke4/de5/shi2 hou5/zuo4/zai4/hou4 mian5 , pang2 bian1/shi4/ta1/zui4 hao3/de5/peng2 you5 .",
+          "de": "Die Lehrerin sagt, sein Sohn sitzt im Unterricht hinten, neben seinem besten Freund.",
+          "lit": "Die Lehrerin sagt, sein Sohn sitzt im Unterricht hinten, daneben ist sein bester Freund."
+        },
+        {
+          "id": "h3-st08-09",
+          "zh": "两个人一节课都在聊天儿，没看黑板。",
+          "words": [
+            "两|liang3",
+            "个|ge4",
+            "人|ren2",
+            "一|yi1",
+            "节|jie2",
+            "课|ke4",
+            "都|dou1",
+            "在|zai4",
+            "聊天儿|liao2 tian1 r5",
+            "没|mei2",
+            "看|kan4",
+            "黑板|hei1 ban3"
+          ],
+          "spoken": "liang3/ge5/ren2/yi4/jie2/ke4/dou1/zai4/liao2 tian1 r5 , mei2/kan4/hei1 ban3 .",
+          "de": "Die beiden plaudern die ganze Stunde und schauen nicht an die Tafel.",
+          "lit": "Die beiden plaudern eine ganze Stunde lang und haben nicht an die Tafel geschaut."
+        },
+        {
+          "id": "h3-st08-10",
+          "zh": "从那天起，儿子坐在最前面，他的朋友还坐在后面。",
+          "words": [
+            "从|cong2",
+            "那|na4",
+            "天|tian1",
+            "起|qi3",
+            "儿子|er2 zi5",
+            "坐|zuo4",
+            "在|zai4",
+            "最|zui4",
+            "前面|qian2 mian4",
+            "他|ta1",
+            "的|de5",
+            "朋友|peng2 you5",
+            "还|hai2",
+            "坐|zuo4",
+            "在|zai4",
+            "后面|hou4 mian4"
+          ],
+          "spoken": "cong2/na4/tian1/qi3 , er2 zi5/zuo4/zai4/zui4/qian2 mian5 , ta1/de5/peng2 you5/hai2/zuo4/zai4/hou4 mian5 .",
+          "de": "Seit jenem Tag sitzt der Sohn ganz vorn, sein Freund weiter hinten.",
+          "lit": "Von jenem Tag an sitzt der Sohn ganz vorn, sein Freund sitzt noch hinten."
+        },
+        {
+          "id": "h3-st08-11",
+          "zh": "儿子的数学作业又对了，可是现在他朋友看不清楚黑板了。",
+          "words": [
+            "儿子|er2 zi5",
+            "的|de5",
+            "数学|shu4 xue2",
+            "作业|zuo4 ye4",
+            "又|you4",
+            "对|dui4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "现在|xian4 zai4",
+            "他|ta1",
+            "朋友|peng2 you5",
+            "看|kan4",
+            "不|bu4",
+            "清楚|qing1 chu5",
+            "黑板|hei1 ban3",
+            "了|le5"
+          ],
+          "spoken": "er2 zi5/de5/shu4 xue2/zuo4 ye4/you4/dui4/le5 , ke3 shi4/xian4 zai4/ta1/peng2 you5/kan4/bu5/qing1 chu5/hei1 ban3/le5 .",
+          "de": "Die Mathe-Hausaufgaben des Sohnes stimmen wieder. Aber jetzt kann sein Freund die Tafel nicht mehr deutlich sehen.",
+          "lit": "Die Mathe-Hausaufgaben des Sohnes sind wieder richtig, aber jetzt kann sein Freund die Tafel nicht deutlich sehen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was sagt der Sohn über die Tafel?",
+          "options": [
+            "Er kann die Schrift nicht deutlich sehen.",
+            "Die Lehrerin schreibt zu schnell.",
+            "An der Tafel steht nichts."
+          ],
+          "answer": 0,
+          "at": "h3-st08-03"
+        },
+        {
+          "q": "Was glaubt Paul zuerst?",
+          "options": [
+            "Sein Sohn spielt zu viel am Computer und sieht schlechter.",
+            "Die Lehrerin ist zu streng.",
+            "Sein Sohn ist nicht klug."
+          ],
+          "answer": 0,
+          "at": "h3-st08-04"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st08-04",
+          "at": "h3-st08-06",
+          "q": {
+            "id": "h3-st08-q1",
+            "zh": "保罗为什么给儿子检查眼睛？儿子的眼睛怎么样？",
+            "words": [
+              "保罗|bao3 luo2",
+              "为什么|wei4 shen2 me5",
+              "给|gei3",
+              "儿子|er2 zi5",
+              "检查|jian3 cha2",
+              "眼睛|yan3 jing5",
+              "儿子|er2 zi5",
+              "的|de5",
+              "眼睛|yan3 jing5",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "bao3 luo2/wei4 shen2 me5/gei3/er2 zi5/jian3 cha2/yan3 jing5 ? er2 zi5/de5/yan3 jing5/zen3 me5 yang4 ?",
+            "de": "Warum untersucht Paul die Augen seines Sohnes, und wie sind sie?"
+          },
+          "options": [
+            {
+              "id": "h3-st08-q1a",
+              "zh": "他以为儿子的眼睛不好了，可是儿子的眼睛没有问题。",
+              "words": [
+                "他|ta1",
+                "以为|yi3 wei2",
+                "儿子|er2 zi5",
+                "的|de5",
+                "眼睛|yan3 jing5",
+                "不|bu4",
+                "好|hao3",
+                "了|le5",
+                "可是|ke3 shi4",
+                "儿子|er2 zi5",
+                "的|de5",
+                "眼睛|yan3 jing5",
+                "没有|mei2 you3",
+                "问题|wen4 ti2"
+              ],
+              "spoken": "ta1/yi3 wei2/er2 zi5/de5/yan3 jing5/bu4/hao3/le5 , ke3 shi4/er2 zi5/de5/yan3 jing5/mei2 you3/wen4 ti2 .",
+              "de": "Er dachte, die Augen seien schlechter geworden, aber sie sind in Ordnung."
+            },
+            {
+              "id": "h3-st08-q1b",
+              "zh": "儿子说眼睛疼，可是儿子的眼睛没有问题。",
+              "words": [
+                "儿子|er2 zi5",
+                "说|shuo1",
+                "眼睛|yan3 jing5",
+                "疼|teng2",
+                "可是|ke3 shi4",
+                "儿子|er2 zi5",
+                "的|de5",
+                "眼睛|yan3 jing5",
+                "没有|mei2 you3",
+                "问题|wen4 ti2"
+              ],
+              "spoken": "er2 zi5/shuo1/yan3 jing5/teng2 , ke3 shi4/er2 zi5/de5/yan3 jing5/mei2 you3/wen4 ti2 .",
+              "de": "Der Sohn sagt, die Augen tun weh, aber sie sind in Ordnung."
+            },
+            {
+              "id": "h3-st08-q1c",
+              "zh": "他以为儿子的眼睛不好了，儿子的眼睛真的不好。",
+              "words": [
+                "他|ta1",
+                "以为|yi3 wei2",
+                "儿子|er2 zi5",
+                "的|de5",
+                "眼睛|yan3 jing5",
+                "不|bu4",
+                "好|hao3",
+                "了|le5",
+                "儿子|er2 zi5",
+                "的|de5",
+                "眼睛|yan3 jing5",
+                "真|zhen1",
+                "的|de5",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "ta1/yi3 wei2/er2 zi5/de5/yan3 jing5/bu4/hao3/le5 , er2 zi5/de5/yan3 jing5/zhen1/de5/bu4/hao3 .",
+              "de": "Er dachte, die Augen seien schlechter geworden, und so ist es auch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-st08-02",
+          "gap": 6,
+          "wrong": [
+            "黑板|hei1 ban3",
+            "铅笔|qian1 bi3"
+          ]
+        },
+        {
+          "q": "Wo sitzt der Sohn im Unterricht?",
+          "options": [
+            "hinten neben seinem besten Freund",
+            "ganz vorn",
+            "allein in der Mitte"
+          ],
+          "answer": 0,
+          "at": "h3-st08-08"
+        },
+        {
+          "type": "zh",
+          "at": "h3-st08-11",
+          "q": {
+            "id": "h3-st08-q2",
+            "zh": "儿子的数学作业现在怎么样？",
+            "words": [
+              "儿子|er2 zi5",
+              "的|de5",
+              "数学|shu4 xue2",
+              "作业|zuo4 ye4",
+              "现在|xian4 zai4",
+              "怎么样|zen3 me5 yang4"
+            ],
+            "spoken": "er2 zi5/de5/shu4 xue2/zuo4 ye4/xian4 zai4/zen3 me5 yang4 ?",
+            "de": "Wie sind die Mathe-Hausaufgaben des Sohnes jetzt?"
+          },
+          "options": [
+            {
+              "id": "h3-st08-q2a",
+              "zh": "又对了。",
+              "words": [
+                "又|you4",
+                "对|dui4",
+                "了|le5"
+              ],
+              "spoken": "you4/dui4/le5 .",
+              "de": "Sie stimmen wieder."
+            },
+            {
+              "id": "h3-st08-q2b",
+              "zh": "还错了很多。",
+              "words": [
+                "还|hai2",
+                "错|cuo4",
+                "了|le5",
+                "很|hen3",
+                "多|duo1"
+              ],
+              "spoken": "hai2/cuo4/le5/hen3/duo1 .",
+              "de": "Sie haben immer noch viele Fehler."
+            },
+            {
+              "id": "h3-st08-q2c",
+              "zh": "他朋友帮他写。",
+              "words": [
+                "他|ta1",
+                "朋友|peng2 you5",
+                "帮|bang1",
+                "他|ta1",
+                "写|xie3"
+              ],
+              "spoken": "ta1/peng2 you5/bang1/ta1/xie3 .",
+              "de": "Sein Freund schreibt sie für ihn."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st08-07",
+            "h3-st08-08",
+            "h3-st08-09"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "黑板|hei1 ban3",
+            "检查|jian3 cha2",
+            "聪明|cong1 ming2",
+            "清楚|qing1 chu5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
