@@ -182,7 +182,7 @@ Die Podcasts stehen nach dem Training, das auf die genannte Lektion folgt, nur �
 Was die Texte über die Figuren festlegen (gilt auch für neue Lektionen):
 
 - Xinyi und Haoran machen zusammen einen kleinen Podcast für Chinesischlernende. Sie begrüßen mit 大家好. Zum Schluss kommt noch ein letzter Gedanke oder Witz aus dem Gespräch, dann leitet einer den Abschied ein (mit 好 oder einem Dank), und sie verabschieden sich mit 再见 oder 大家再见. Die Hörer sprechen sie nur an, wo es zum Thema passt, nicht als feste Frage am Ende.
-- Kinder sprechen junge Frauen wie Lena mit 姐姐 an; für Xinyis kleinen Bruder ist Lena seine „deutsche große Schwester“. So eine hat keiner seiner Mitschüler.
+- Kinder sprechen junge Frauen wie Lena mit 姐姐 an; für Xinyis kleinen Bruder ist Lena seine „deutsche große Schwester“. So eine hat keiner seiner Mitschüler. Ausnahme: Das Kind der neuen Nachbarn in HSK 3 nennt Lena 阿姨, sehr zu ihrer Verwunderung (Rolle 1).
 - Xinyis kleiner Bruder geht auf eine große Grundschule mit 800 Kindern.
 - Lena hat freitags um acht Uhr Unterricht.
 - Lena isst lieber Jiaozi als Hamburger. Morgens isst sie gern Brot und trinkt Milch (Lektion 20).
@@ -257,5 +257,5 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Rolle 1 (Mai): Lena und Xinyi ziehen zusammen in eine Wohnung in einer Wohnanlage (小区) nahe der Uni, in Haus 3 (三号楼) im 五层, also im vierten Stock. Lena wohnte vorher im Wohnheim, Xinyi bei ihren Eltern. Jede hat ein eigenes Zimmer, beide sind damit zufrieden.
 - Beim Umzug an einem Wochenende helfen Haoran und Paul, Paul kommt mit dem Auto. Der Aufzug ist kaputt, alle tragen die Kisten über die Treppe. Die meisten Kisten gehören Lena.
 - Ein großes neues Sofa hat Haoran im Netz gekauft, ein älteres kam von Xinyis Eltern. Das alte schenken die beiden den neuen Nachbarn. Haoran duscht gern abends und hat einer der beiden seinen alten Computer geschenkt.
-- Über ihnen im 六层 zieht eine Familie ein: 王叔叔 und 李阿姨, auf Deutsch Herr Wang und Frau Li (weder Lenas Lehrer noch Pauls Kollegin), ein Ehepaar mit einem kleinen Kind und einer Katze. Frau Li ist sehr herzlich und schenkt den beiden einen selbst gebackenen Kuchen. Das Kind sagt zu Lena 姐姐, wie Kinder zu jungen Frauen.
+- Über ihnen im 六层 zieht eine Familie ein: 王叔叔 und 李阿姨, auf Deutsch Herr Wang und Frau Li (weder Lenas Lehrer noch Pauls Kollegin), ein Ehepaar mit einem kleinen Kind und einer Katze. Frau Li ist sehr herzlich und schenkt den beiden einen selbst gebackenen Kuchen. Das Kind sagt zu Lena 阿姨 statt 姐姐, wie Kinder sonst junge Frauen nennen; daran knüpft die Geschichte „Tante Lena“ an.
 - Lena und Xinyi reden die Nachbarn mit 叔叔 und 阿姨 an, wie man Ältere aus der Nachbarschaft anspricht.
