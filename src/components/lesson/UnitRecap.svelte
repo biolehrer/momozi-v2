@@ -25,7 +25,7 @@
     }),
   )
   const count = $derived(course.data?.unitCounts.get(unit.id))
-  const pinyin = $derived(currentPinyin())
+  const pinyin = $derived(currentPinyin(undefined, unit.level))
 
   // das Zeichen in derselben Form wie auf Momos Blatt (Strichdaten, schon geladen); ohne sie in Druckschrift
   let glyph = $state.raw<StrokeData | null>(null)

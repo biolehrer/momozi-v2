@@ -3,8 +3,8 @@ import { checkComplete, type CompleteContext } from './ergaenzen-rules'
 import { Zerlegung } from './zerlegung'
 
 const ctx: CompleteContext = {
-  chars: new Set([...'眼睛晴请饭思跑']),
-  singles: new Set([...'晴请饭']),
+  chars: new Set([...'眼睛晴请饭思跑节足']),
+  singles: new Set([...'晴请饭节足']),
   parts: new Map([
     ['目', 2],
     ['日', 2],
@@ -13,10 +13,12 @@ const ctx: CompleteContext = {
     ['田', 2],
     ['⻊', 2],
     ['心', 3],
+    ['艹', 2],
+    ['口', 2],
   ]),
   noMeaning: new Map([['田', new Set(['思'])]]),
-  strokes: (c) => ({ 睛: 13, 晴: 12, 请: 10, 饭: 7, 思: 9, 跑: 12, 目: 5, 日: 4, 讠: 2, 饣: 3, 田: 5, '⻊': 7 })[c],
-  zerlegung: new Zerlegung({ 睛: '⿰目青', 晴: '⿰日青', 请: '⿰讠青', 饭: '⿰饣反', 思: '⿱田心', 跑: '⿰足包' }),
+  strokes: (c) => ({ 睛: 13, 晴: 12, 请: 10, 饭: 7, 思: 9, 跑: 12, 节: 5, 足: 7, 目: 5, 日: 4, 讠: 2, 饣: 3, 田: 5, '⻊': 7, 艹: 3, 口: 3 })[c],
+  zerlegung: new Zerlegung({ 睛: '⿰目青', 晴: '⿰日青', 请: '⿰讠青', 饭: '⿰饣反', 思: '⿱田心', 跑: '⿰足包', 节: '⿱艹？', 足: '⿱口？' }),
   today: '2026-12-12',
 }
 const reviewed = { by: 'Claude', date: '2026-12-12' }
@@ -55,6 +57,10 @@ describe('Zeichen ergänzen: Prüfung', () => {
     ])
     expect(check([{ char: '晴', part: '日', place: 'left', hide: [0, 1, 2, 3], forms: { 目: '睛' } }])).toEqual([
       'e.json 晴 − 日: forms: 睛 steht nicht als Einzelwort in den HSK-Listen',
+    ])
+    // unten steht bei beiden ein unbekannter Teil (？), das ist nicht derselbe Rest
+    expect(check([{ char: '节', part: '艹', place: 'top', hide: [0, 1, 2], forms: { 口: '足' } }])).toEqual([
+      'e.json 节 − 艹: forms: 口 an Stelle von 艹 ergibt laut Zerlegung nicht 足',
     ])
   })
 

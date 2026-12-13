@@ -21,6 +21,7 @@
   import { audio, canPlaySentence, playSentence } from '../lib/audio/audio.svelte'
   import { insertKind, isContrastCard, isReadingCard } from '../lib/content'
   import { course, zhReaderFor } from '../lib/course.svelte'
+  import type { PinyinShow } from '../lib/pinyin/pinyin-mode'
   import { contrastMarks } from '../lib/lesson/contrast'
 
   let {
@@ -33,7 +34,8 @@
     id: string
     /** der Beispielsatz auf der Karte (ohne: das erste Beispiel der Regel, das es gibt) */
     example?: string
-    pinyin: boolean
+    /** Pinyin über den Zeichen: überall, nirgends oder je Wort (Pinyin-Stufe ab HSK 3) */
+    pinyin: PinyinShow
     /** Art („Grammatik“, „Kultur“) klein über dem Titel */
     kicker?: boolean
     /** kleine Zeile unter dem Titel, etwa „Lektion 3 · Wer bist du?“ */
@@ -55,7 +57,7 @@
   })
 </script>
 
-<div class="grammar" class:py={pinyin} class:culture>
+<div class="grammar" class:py={pinyin !== false} class:culture>
   <header class="g-head">
     {#if kicker && culture}
       <p class="tag"><span class="pill"><Icon name="teacup" size={17} />Kultur</span><span class="aside">Gut zu wissen</span></p>

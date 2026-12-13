@@ -7,8 +7,10 @@ import {
   missedWords,
   pinyinModeOf,
   pinyinShow,
+  reviewedOnce,
   secureWordCount,
   showsPinyin,
+  type StrictContext,
   writePromptPinyin,
   type PinyinState,
 } from './pinyin-mode'
@@ -47,6 +49,76 @@ describe('pinyinShow', () => {
   })
 })
 
+describe('Automatisch ab HSK 3 (strenger)', () => {
+  const entry = (key: string, seen: number, run: number, box = run): MemoryItem => ({ id: `w:${key}`, box, due: 0, seen, wrong: 0, last: 0, run })
+  const levels: Record<string, number> = {
+    '你好|ni3 hao3': 1,
+    '再见|zai4 jian4': 1,
+    '方便|fang1 bian4': 3,
+    '电梯|dian4 ti1': 3,
+    '办法|ban4 fa3': 3,
+    '银行|yin2 hang2': 3,
+    '看|kan4': 1,
+  }
+  const mem = new Map(
+    [
+      entry('电梯|dian4 ti1', 1, 1), // gerade neu gelernt, noch keine weitere Runde
+      entry('办法|ban4 fa3', 2, 1), // einmal richtig wiederholt
+      entry('银行|yin2 hang2', 3, 1, 2), // neue Lesung, einmal wiederholt, aber noch nicht sicher
+      entry('方便|fang1 bian4', 4, 2, 3), // neue Lesung, sicher
+    ].map((i) => [i.id, i]),
+  )
+  const strict: StrictContext = {
+    base: (k) => (k === '看看|kan4 kan5' ? '看|kan4' : k),
+    wordLevel: (k) => levels[k],
+    names: new Set(['林娜|lin2 na4', '青岛|qing1 dao3']),
+    introduced: (k) => k === '林娜|lin2 na4',
+    newReading: (k) => k === '银行|yin2 hang2' || k === '方便|fang1 bian4',
+  }
+  const p = pinyinShow(state({ item: (id) => mem.get(id), strict, lessonsDone: 0 }))
+
+  it('kein Pinyin über Wörtern aus HSK 1 und 2, auch unsicheren und in Formen wie 看看', () => {
+    expect(showsPinyin(p, '你好|ni3 hao3')).toBe(false)
+    expect(showsPinyin(p, '再见|zai4 jian4')).toBe(false)
+    expect(showsPinyin(p, '看看|kan4 kan5')).toBe(false)
+  })
+
+  it('neue Wörter zeigen es, bis sie einmal in einer späteren Runde richtig waren', () => {
+    expect(showsPinyin(p, '电梯|dian4 ti1')).toBe(true)
+    expect(showsPinyin(p, '办法|ban4 fa3')).toBe(false)
+    expect(showsPinyin(p, '还没见过|x')).toBe(true)
+  })
+
+  it('neue Lesungen behalten es, bis sie sicher sind', () => {
+    expect(showsPinyin(p, '银行|yin2 hang2')).toBe(true)
+    expect(showsPinyin(p, '方便|fang1 bian4')).toBe(false)
+  })
+
+  it('Namen: bekannte ohne, neue bis zu ihrer geschafften Lektion', () => {
+    expect(showsPinyin(p, '林娜|lin2 na4')).toBe(false)
+    expect(showsPinyin(p, '青岛|qing1 dao3')).toBe(true)
+  })
+
+  it('ein Fehler in der Runde bringt es zurück, auch über alten Wörtern', () => {
+    const q = pinyinShow(state({ item: (id) => mem.get(id), strict, missed: new Set(['你好|ni3 hao3']) }))
+    expect(showsPinyin(q, '你好|ni3 hao3')).toBe(true)
+  })
+
+  it('Immer und Aus bleiben, wie sie sind', () => {
+    expect(pinyinShow(state({ mode: 'immer', strict }))).toBe(true)
+    expect(pinyinShow(state({ mode: 'aus', strict }))).toBe(false)
+  })
+
+  it('reviewedOnce: erst nach der Runde, in der das Wort neu war, und zuletzt richtig', () => {
+    expect(reviewedOnce(undefined)).toBe(false)
+    expect(reviewedOnce(entry('a', 1, 1))).toBe(false)
+    expect(reviewedOnce(entry('a', 2, 0))).toBe(false)
+    expect(reviewedOnce(entry('a', 2, 1))).toBe(true)
+    // beim Vorspringen übersprungen: Fach 3, aber noch nie geübt
+    expect(reviewedOnce({ ...entry('a', 0, 0, 3) })).toBe(false)
+  })
+})
+
 describe('missedWords', () => {
   it('nur Wörter, die beim ersten Versuch falsch waren; Sätze zählen nicht', () => {
     const missed = missedWords({ 'w:你好|ni3 hao3': false, 'w:好|hao3': true, 's:h1-l01-s02': false })
@@ -73,6 +145,7 @@ describe('secureWordCount und autoStatus', () => {
     expect(autoStatusShort(AUTO_AFTER_LESSONS, 0)).toBe('Noch kein Wort sicher')
     expect(autoStatusShort(AUTO_AFTER_LESSONS, 1)).toBe('1 Wort ohne Pinyin')
     expect(autoStatusShort(AUTO_AFTER_LESSONS, 14)).toBe('14 Wörter ohne Pinyin')
+    expect(autoStatusShort(1, 0, true)).toContain('Ab HSK 3')
   })
 })
 

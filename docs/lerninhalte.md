@@ -633,7 +633,7 @@ Momo, das Maskottchen der App (ein kleiner Roter Panda), erklärt Neues genau da
 
 - `id`: einer der Hinweise der App (`MOMO_HINTS`), jeder genau einmal:
   - Lernpfad: `hallo` (allererstes Öffnen; Momo stellt sich vor und schickt Neulinge zum Knoten „Aussprache“), `rolle` (erstes Öffnen des Pfads: wischen, Station antippen, Siegel), `meistern` (sobald sich eine Rolle meistern lässt).
-  - Lektionen und Texte: `grammatik` (erste Grammatikkarte), `lena` (Lena wird vorgestellt), `lesen` (erste Geschichte), `pinyin` (erstes fehlendes Pinyin bei „Automatisch“), `sprechen` (erste Sprechübung), `tippen` und `tippensatz` (erstes Wort bzw. erster Satz zum Tippen), `pruefung` (Startseite des Abschlusstests).
+  - Lektionen und Texte: `grammatik` (erste Grammatikkarte), `lena` (Lena wird vorgestellt), `lesen` (erste Geschichte), `pinyin` (erstes fehlendes Pinyin bei „Automatisch“), `pinyinstreng` (dasselbe ab HSK 3), `sprechen` (erste Sprechübung), `tippen` und `tippensatz` (erstes Wort bzw. erster Satz zum Tippen), `pruefung` (Startseite des Abschlusstests).
   - Üben: `ueben` (erstes Öffnen des Tabs, sobald es etwas zu wiederholen gibt), `schreiben` und `zeichen` (erste Zeichenfläche, erster Zeichen-Knoten), `baustein` (erstes Zeichen mit Baustein, ab HSK 2), `zeichenueben`, `bewerten` und `woerterbuch` (unter „Zeichen üben“), `pinyinpfad` und `toenepfad` (erstes Öffnen der beiden Bereiche).
 - `where`: wo und wann der Hinweis kommt, für die Durchsicht; erscheint nicht in der App.
 - `pose`: Haltung `sitzt`, `erklaert` oder `freut` (Zeichnung: `src/lib/momo/figure.ts`). `wave`: Momo winkt beim Landen. `word` (nur bei `lena`): das Wort, bei dessen Vorstellung Momo kommt.
@@ -733,7 +733,17 @@ Wie viel Pinyin über den Zeichen steht, bestimmt die Pinyin-Stufe (`src/lib/pin
 - **Automatisch** (Standard): Über Wörtern, die man sicher kann, steht in Übungen und Texten kein Pinyin mehr. Sicher ist ein Wort, wenn es in der Lernkartei mindestens in Fach 3 liegt (`SECURE_BOX`) und beim letzten Mal richtig war (`isSecure` in `src/lib/memory.ts`); es zählen nur Abfragen des Wortes selbst. Nach einem Fehler ist das Pinyin sofort wieder da. Bis drei neue Lektionen geschafft sind (`AUTO_AFTER_LESSONS`), steht es überall; Namen behalten es.
 - **Aus**: kein Pinyin in Übungen, Texten und Grammatik-Erklärungen.
 
-In jeder Stufe zeigen die Vorstellung neuer Wörter und die Lösung nach einer Antwort das Pinyin, Grammatikkarten außer bei „Aus“ auch. Bei Antworten zum Antippen richtet es sich nach dem gesuchten Wort, für alle Antworten gleich, sonst verriete es, welche neu ist. Wo es fehlt, zeigt Antippen es kurz (`src/lib/peek.svelte.ts`).
+Ab HSK 3 zeigt die Prüfung kein Pinyin mehr, deshalb greift „Automatisch“ dort strenger (`strictShow`, ab `STRICT_LEVEL`):
+
+- Wörter aus HSK 1 und 2: kein Pinyin.
+- Neuere Wörter und Zusatzwörter: Pinyin, bis man das Wort nach der Runde, in der es neu war, in einer weiteren richtig hatte und seitdem ohne Fehler ist (`reviewedOnce`).
+- Wörter mit einer neuen Lesung bekannter Zeichen (方便 biàn, 音乐 yuè, 银行 háng): Pinyin, bis sie sicher sind wie unter der Regel bis HSK 2. Welche das sind, rechnet `src/lib/pinyin/new-reading.ts` aus den Wortlisten und der Reihenfolge im Pfad; der Neutralton im Wort und tonlose Silben im Inneren früherer Wörter (东西 → 西瓜) zählen nicht. Ihre Karte „Neues Wort“ sagt in jeder Stufe, wie man das Zeichen hier liest: „便 kennst du aus 便宜 als pián, hier liest man es biàn.“ (`readingHint`).
+- Namen: solche aus HSK 1 und 2 ohne Pinyin (die vier Figuren, 柏林), neue (青岛) mit, bis die Lektion geschafft ist, die sie einführt.
+- Grammatikkarten folgen derselben Regel Wort für Wort, Pinyin in Klammern bleibt dann stehen, wo darüber keins steht.
+
+Das gilt in Lektionen, Trainings, Tests, Texten und „Das kannst du jetzt“ ab HSK 3 und in der freien Wiederholung, sobald man eine Lektion in HSK 3 geschafft hat. Lektionen aus HSK 1 und 2 bleiben bei der Regel davor, auch für Lernende in HSK 3, ebenso „Zeichen üben“. Fehler, Antippen, die Vorstellung neuer Wörter und die Lösung nach einer Antwort holen das Pinyin wie bisher zurück. „Immer“ und „Aus“ bleiben unverändert. Momo erklärt die Regel beim ersten fehlenden Pinyin in einer Lektion ab HSK 3 (`pinyinstreng`).
+
+In jeder Stufe zeigen die Vorstellung neuer Wörter und die Lösung nach einer Antwort das Pinyin, Grammatikkarten bis HSK 2 außer bei „Aus“ auch. Bei Antworten zum Antippen richtet es sich nach dem gesuchten Wort, für alle Antworten gleich, sonst verriete es, welche neu ist. Wo es fehlt, zeigt Antippen es kurz (`src/lib/peek.svelte.ts`).
 
 „Töne farbig“ färbt die Schriftzeichen, nicht das Pinyin: 1 rot, 2 grün, 3 blau, 4 lila, neutraler Ton grau, in Sätzen mit den gesprochenen Tönen von 一 und 不; das Erhua-儿 trägt die Farbe der Silbe davor. Hervorhebungen färben die Zeichen nie um, damit Farbe nur den Ton bedeutet (`src/lib/tones/tone-colors.ts`, `src/components/Hanzi.svelte`).
 

@@ -7,24 +7,39 @@
   // Grundform (lib/pinyin/tone-tip.svelte.ts).
   // Mit „Töne farbig“ steht jedes Zeichen in der Farbe seines Tons (lib/tones/tone-colors.ts), auch ohne Pinyin-Anzeige; das
   // Pinyin bleibt grau.
+  // `pinyin` je Wort (Pinyin-Stufe ab HSK 3, lib/pinyin/pinyin-mode.ts): Pinyin nur über den Wörtern, die es zeigen; ein
+  // Wort, dessen Schlüssel sich nicht bestimmen lässt, zeigt es. Pinyin in Klammern entfällt nur, wenn die Stelle davor
+  // ganz mit Pinyin dasteht.
   import { numSyllableToMarked } from '../lib/pinyin/pinyin'
   import { marked } from '../lib/pinyin/tone-shift'
   import { showToneTip, tipLines } from '../lib/pinyin/tone-tip.svelte'
   import { app } from '../lib/state.svelte'
   import { syllableColors, toneClass } from '../lib/tones/tone-colors'
-  import { zhTextParts, type ZhReader } from '../lib/zh-text'
+  import { wordKeyOf, zhTextParts, type ZhChar, type ZhReader } from '../lib/zh-text'
+  import { showsPinyin, type PinyinShow } from '../lib/pinyin/pinyin-mode'
 
-  let { text, reader, pinyin = false }: { text: string; reader?: ZhReader; pinyin?: boolean } = $props()
+  let { text, reader, pinyin = false }: { text: string; reader?: ZhReader; pinyin?: PinyinShow } = $props()
 
   /** Silben braucht es für das Pinyin über den Zeichen und für die Tonfarben */
   const parts = $derived(zhTextParts(text, pinyin || app.settings.toneColors ? reader : undefined))
   const colored = $derived(app.settings.toneColors)
+  /** Pinyin über diesem Wort? */
+  const shows = (w: readonly ZhChar[]): boolean => {
+    if (typeof pinyin !== 'function') return pinyin
+    const key = reader ? wordKeyOf(w, reader) : undefined
+    return !key || showsPinyin(pinyin, key)
+  }
+  /** Pinyin in Klammern an Stelle i: entfällt, wenn die Stelle davor schon ganz mit Pinyin dasteht */
+  const readingShown = (i: number): boolean => {
+    const before = parts[i - 1]
+    return !pinyin || before?.kind !== 'zh' || !before.words || !before.words.every(shows)
+  }
 </script>
 
-{#each parts as p, i (i)}{#if p.kind === 'de'}{p.text}{:else if p.kind === 'reading'}{#if !pinyin}{p.text}{/if}{:else if p.kind === 'zh'}<span
+{#each parts as p, i (i)}{#if p.kind === 'de'}{p.text}{:else if p.kind === 'reading'}{#if readingShown(i)}{p.text}{/if}{:else if p.kind === 'zh'}<span
       class="zh-inline"
       lang="zh-Hans"
-      >{#if p.words}{#each p.words as w, j (j)}{@const tones = colored ? syllableColors(w.map((c) => c.syl)) : []}{@const lines = pinyin ? tipLines(w) : []}{#if j}<wbr />{/if}{#snippet chars()}{#each w as c, k (k)}{#if c.syl && pinyin}<ruby
+      >{#if p.words}{#each p.words as w, j (j)}{@const tones = colored ? syllableColors(w.map((c) => c.syl)) : []}{@const py = shows(w)}{@const lines = py ? tipLines(w) : []}{#if j}<wbr />{/if}{#snippet chars()}{#each w as c, k (k)}{#if c.syl && py}<ruby
                   ><span class={toneClass(tones[k])}>{c.ch}</span><rt class:shift={marked(c)}>{numSyllableToMarked(c.syl)}</rt></ruby
                 >{:else}<span class={toneClass(tones[k])}>{c.ch}</span>{/if}{/each}{/snippet}{#if lines.length}<span
             class="w tip"

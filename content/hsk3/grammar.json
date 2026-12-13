@@ -1,4 +1,506 @@
 {
   "level": 3,
-  "grammar": []
+  "grammar": [
+    {
+      "id": "h3-g01",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 164",
+      "title": "Ziemlich und besonders: 比较, 挺 … 的, 特别, 有些",
+      "summary": "比较 heißt „relativ, eher“, 挺 … 的 „ziemlich, ganz schön“, 特别 „besonders“ und 有些 „etwas“. Alle vier stehen wie 很 vor dem Adjektiv.",
+      "explain": [
+        "比较 (bǐjiào) vergleicht still mit anderem: 这个房子比较大。 Diese Wohnung ist relativ groß, verglichen mit anderen. Als Verb heißt 比较 „vergleichen“.",
+        "挺 sagt man im Gespräch, meist mit 的 am Ende: 房间挺大的。 Die Zimmer sind ziemlich groß. Es klingt locker und freundlich.",
+        "特别 verstärkt wie 非常: 这儿特别安静。 Hier ist es besonders ruhig. Es steht auch vor Verben wie 喜欢: 我特别喜欢这个房间。",
+        "有些 kennst du als „einige“ vor einem Nomen (有些人). Vor einem Adjektiv heißt es „etwas“, wie 有点儿, und steht meist bei etwas Unangenehmem: 电梯有些慢。 Der Aufzug ist etwas langsam."
+      ],
+      "patterns": [
+        {
+          "form": "比较 + Adjektiv",
+          "de": "relativ, eher …"
+        },
+        {
+          "form": "挺 + Adjektiv + 的",
+          "de": "ziemlich, ganz schön …"
+        },
+        {
+          "form": "特别 + Adjektiv / Verb",
+          "de": "besonders …"
+        },
+        {
+          "form": "有些 + Adjektiv",
+          "de": "etwas … (meist Unangenehmes)"
+        }
+      ],
+      "examples": [
+        "h3-l01-s15",
+        "h3-l01-s16",
+        "h3-l01-s17",
+        "h3-l01-s18"
+      ],
+      "pitfalls": [
+        "比较 allein ist kein Vergleich mit 比: 这个房子比较大 sagt nicht, größer als was. Für „größer als die andere“ nimmt man 比: 这个房子比那个大。",
+        "有些 vor dem Nomen heißt „einige“ (有些房间), vor dem Adjektiv „etwas“ (有些小)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g03",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 158",
+      "title": "Wir mit dir: 咱们 und 别人",
+      "summary": "咱们 heißt „wir“ und schließt den, mit dem man spricht, immer ein. 别人 heißt „andere (Leute)“.",
+      "explain": [
+        "我们 kann den Angesprochenen einschließen oder nicht. 咱们 (zánmen) schließt ihn immer ein: du und ich, ihr und wir. Man hört es vor allem im Norden Chinas, auch in Peking.",
+        "Darum passt 咱们 gut zu Vorschlägen: 咱们一起住吧！ Lass uns zusammen wohnen! Erzählt Lena aber Paul, was sie und Xinyi tun, gehört Paul nicht dazu, und sie sagt 我们: 保罗，我们在看房子。",
+        "别人 (biérén) heißt „andere Leute, die anderen“ und steht allein, ohne Nomen danach: 咱们问问别人吧。 Lass uns andere fragen. 别人的 + Nomen heißt „… von anderen“."
+      ],
+      "patterns": [
+        {
+          "form": "咱们 + Verb + 吧",
+          "de": "lass uns …, lasst uns …"
+        },
+        {
+          "form": "我们",
+          "de": "wir (mit oder ohne den Angesprochenen)"
+        },
+        {
+          "form": "别人",
+          "de": "andere (Leute)"
+        }
+      ],
+      "examples": [
+        "h3-l01-s27",
+        "h3-l01-s28",
+        "h3-l01-s29",
+        "h3-l01-s30"
+      ],
+      "pitfalls": [
+        "Gehört der Angesprochene nicht dazu, heißt es 我们, nie 咱们: Lena sagt zu Paul 我们想一起住, nicht 咱们想一起住."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g02",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Wohnen im 小区",
+      "summary": "In chinesischen Städten wohnen viele Menschen in einem 小区: einer Wohnanlage aus mehreren Häusern, oft mit Zaun und Tor.",
+      "explain": [
+        "Ein 小区 hat einen Namen, und seine Häuser haben Nummern: 三号楼 ist Haus 3. Am Tor sitzt oft ein Wachmann, ein 保安 (bǎo’ān). Um Reparaturen und Sauberkeit kümmert sich die Hausverwaltung, das 物业 (wùyè).",
+        "Die Nummer der Wohnung verrät meist das Stockwerk: 502 liegt im 五楼, also bei uns im vierten Stock, und ist dort die Wohnung 2.",
+        "Zwischen den Häusern gibt es Wege, Bäume und kleine Plätze. Morgens und abends trifft man dort die Nachbarn: Ältere Leute tanzen oder gehen spazieren, Großeltern passen auf die Enkel auf."
+      ],
+      "patterns": [
+        {
+          "form": "三号楼",
+          "de": "Haus 3"
+        },
+        {
+          "form": "502",
+          "de": "Wohnung 2 im 五楼 (bei uns 4. Stock)"
+        },
+        {
+          "form": "保安 (bǎo’ān)",
+          "de": "Wachmann am Tor"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g04",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 175, 215",
+      "title": "Wohin damit? 把箱子放在这儿",
+      "summary": "把 holt das Ding vor das Verb. Hinter dem Verb sagen 在 oder 到 mit einem Ort, wohin es kommt: 你把箱子放在这儿吧。 Stell die Kiste hier ab.",
+      "explain": [
+        "Ein Satz mit 把 erzählt, was jemand mit einem bestimmten Ding macht. Erst kommt, wer etwas tut, dann 把 mit dem Ding, dann das Verb: 你把箱子放在这儿吧。 Stell die Kiste hier ab.",
+        "Hinter dem Verb steht, wo das Ding danach ist. 在 sagt, wo es bleibt: 放在桌子上 auf den Tisch legen. 到 sagt, wohin es gebracht wird: 我们把箱子搬到五层。 Wir tragen die Kisten in den vierten Stock.",
+        "Das Ding nach 把 ist bekannt: diese Kiste, deine Bücher, die Kisten, von denen gerade alle reden.",
+        "别 und 没 stehen vor 把: 别把箱子放在门口。 Stell die Kisten nicht an den Eingang."
+      ],
+      "patterns": [
+        {
+          "form": "A + 把 + Ding + 放在 + Ort",
+          "de": "A stellt oder legt das Ding an einen Ort"
+        },
+        {
+          "form": "A + 把 + Ding + 搬到 + Ort",
+          "de": "A trägt das Ding an einen Ort"
+        },
+        {
+          "form": "别 / 没 + 把 + Ding + …",
+          "de": "nicht …"
+        }
+      ],
+      "examples": [
+        "h3-l02-s08",
+        "h3-l02-s09",
+        "h3-l02-s10",
+        "h3-l02-s11"
+      ],
+      "pitfalls": [
+        "Der Ort steht hinter dem Verb: 把箱子放在这儿, nicht 把箱子在这儿放.",
+        "Ohne 把 steht das Ding vorn: 箱子放在这儿吧。 Aber nie 放箱子在这儿."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g05",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 185",
+      "title": "Anscheinend: 看来",
+      "summary": "看来 (kànlái) zieht einen Schluss aus dem, was man sieht oder weiß: „wie es aussieht, anscheinend“.",
+      "explain": [
+        "Zuerst kommt, was man bemerkt, dann mit 看来 der Schluss daraus: 电梯坏了，看来咱们只能走楼梯了。 Der Aufzug ist kaputt, wie es aussieht, können wir nur die Treppe nehmen.",
+        "看来 steht am Anfang des Satzteils, noch vor dem, worüber man spricht: 浩然还没来，看来他还在睡觉。 Haoran ist noch nicht da, wie es aussieht, schläft er noch.",
+        "Am Ende steht oft 了, weil sich die Lage geändert hat: 看来他已经到了。 Wie es aussieht, ist er schon da."
+      ],
+      "patterns": [
+        {
+          "form": "…，看来 + Schluss",
+          "de": "…, wie es aussieht …"
+        },
+        {
+          "form": "看来 + Satz",
+          "de": "anscheinend …"
+        }
+      ],
+      "examples": [
+        "h3-l02-s23",
+        "h3-l02-s24",
+        "h3-l02-s25"
+      ],
+      "pitfalls": [
+        "看来 heißt nicht „sehen“: „Ich habe ihn gesehen“ heißt 我看见他了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g06",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 166",
+      "title": "Gerade erst: 才 (我们才搬来)",
+      "summary": "才 (cái) vor dem Verb heißt hier „gerade erst“: Es ist eben erst geschehen. 我们才搬来。 Wir sind gerade erst eingezogen.",
+      "explain": [
+        "才 steht direkt vor dem Verb und sagt: Das ist eben erst passiert. 这些箱子才到。 Diese Kisten sind gerade erst angekommen.",
+        "Oft folgt, was darum noch nicht geschehen ist, mit 还没 (hái méi) … 呢: 欣怡才到，还没看屋子呢。 Xinyi ist gerade erst angekommen und hat sich die Zimmer noch nicht angesehen.",
+        "才 hat noch andere Bedeutungen, die später kommen. Hier heißt es nur „gerade erst“."
+      ],
+      "patterns": [
+        {
+          "form": "才 + Verb",
+          "de": "gerade erst …"
+        },
+        {
+          "form": "才 + Verb, 还没 (hái méi) … 呢",
+          "de": "gerade erst …, noch nicht …"
+        }
+      ],
+      "examples": [
+        "h3-l03-s01",
+        "h3-l03-s03",
+        "h3-l03-s04"
+      ],
+      "pitfalls": [
+        "Am Satzende steht dann kein 了: 我们才搬来, nicht 我们才搬来了.",
+        "才 steht hinter dem Subjekt, direkt vor dem Verb: 我们才搬来, nicht 才我们搬来."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g07",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 153",
+      "title": "Getrennte Wörter: 洗个澡 (xǐ ge zǎo)",
+      "summary": "洗澡 (xǐzǎo) „duschen, baden“ besteht aus Verb und Objekt wie 跑步. Zwischen die Teile kommen 个, 了 oder 完: 洗个澡 (xǐ ge zǎo), 洗了澡 (xǐle zǎo), 洗完澡 (xǐwán zǎo).",
+      "explain": [
+        "洗澡 ist 洗 „waschen“ mit dem Objekt 澡 (zǎo) „Bad“. Wie bei 跑步 und 游泳 teilt man das Wort, wenn etwas dazukommt.",
+        "个 in der Mitte macht es locker, „kurz mal“: 我想洗个澡。 Ich möchte kurz duschen.",
+        "了 steht nach 洗, wenn danach noch etwas kommt: 我洗了澡，想休息一会儿。 Ich habe geduscht und möchte mich eine Weile ausruhen.",
+        "完 steht ebenfalls nach 洗: 我们洗完澡再吃饭。 Wir duschen erst und essen dann."
+      ],
+      "patterns": [
+        {
+          "form": "洗个澡 (xǐ ge zǎo)",
+          "de": "kurz duschen"
+        },
+        {
+          "form": "洗了澡 (xǐle zǎo), …",
+          "de": "geduscht haben, und …"
+        },
+        {
+          "form": "洗完澡 (xǐwán zǎo) 再 …",
+          "de": "erst fertig duschen, dann …"
+        }
+      ],
+      "examples": [
+        "h3-l03-s15",
+        "h3-l03-s16",
+        "h3-l03-s17"
+      ],
+      "pitfalls": [
+        "个, 了 und 完 stehen zwischen 洗 und 澡 (zǎo): 洗完澡 (xǐwán zǎo), nicht 洗澡完."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g08",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 230, 166, 178",
+      "title": "Erst …, dann …: 先 …, 然后 …",
+      "summary": "先 (xiān) heißt „zuerst“, 然后 (ránhòu) „danach, dann“: 我们先打扫卫生间，然后扫地。 Wir putzen zuerst das Bad, danach fegen wir den Boden.",
+      "explain": [
+        "先 steht hinter dem Subjekt vor dem ersten Verb: 我们先打扫卫生间。 Wir putzen zuerst das Bad.",
+        "然后 steht am Anfang des zweiten Satzteils und leitet den nächsten Schritt ein: 先打扫，然后休息。 Erst putzen, danach ausruhen.",
+        "Statt 然后 geht vor dem zweiten Verb auch 再, das du aus 做完再走 kennst: 先扫地，再打扫卫生间。 Oft steht beides: 然后再吃饭. Für Vergangenes passt nur 然后: 我们先打扫了屋子，然后洗了澡。",
+        "先 allein heißt „erst einmal, schon mal“: 你先休息吧。 Ruh dich erst einmal aus."
+      ],
+      "patterns": [
+        {
+          "form": "先 + Verb 1，然后 + Verb 2",
+          "de": "zuerst …, danach …"
+        },
+        {
+          "form": "先 + Verb 1，再 + Verb 2",
+          "de": "zuerst …, dann … (was noch kommt)"
+        },
+        {
+          "form": "先 + Verb",
+          "de": "erst einmal, schon mal …"
+        }
+      ],
+      "examples": [
+        "h3-l03-s27",
+        "h3-l03-s28",
+        "h3-l03-s29",
+        "h3-l03-s30"
+      ],
+      "pitfalls": [
+        "先 steht hinter dem Subjekt: 我们先打扫, nicht 先我们打扫.",
+        "然后 steht vorn im zweiten Satzteil, 再 direkt vor dem Verb: 然后我们休息, aber 我们再休息."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g09",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 160",
+      "title": "Zählwörter im Haus: 一张床, 五层",
+      "summary": "张 zählt Dinge mit einer flachen Fläche: Betten, Tische, Sofas, Fahrkarten. 层 zählt Stockwerke wie 楼: 五层 ist das fünfte Geschoss.",
+      "explain": [
+        "张 (zhāng) steht bei Dingen, an deren Fläche man denkt: 一张床 ein Bett, 两张桌子 zwei Tische, 一张沙发 ein Sofa, 一张票 eine Fahrkarte.",
+        "Wie 个 steht 张 hinter einer Zahl oder hinter 这 und 那: 这张沙发真大！ Dieses Sofa ist wirklich groß!",
+        "层 (céng) nennt das Geschoss wie 楼, und auch hier ist 一层 (yī céng) das Erdgeschoss: 我们住在五层。 Wir wohnen im fünften Geschoss, bei uns im vierten Stock.",
+        "Mit 有 sagt 层, wie viele Stockwerke ein Haus hat: 这个楼有二十层。 Das Haus hat zwanzig Stockwerke."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl / 这 / 那 + 张 + Nomen",
+          "de": "bei Betten, Tischen, Sofas, Fahrkarten"
+        },
+        {
+          "form": "在 + Zahl + 层",
+          "de": "im … Geschoss"
+        },
+        {
+          "form": "有 + Zahl + 层",
+          "de": "hat … Stockwerke"
+        }
+      ],
+      "examples": [
+        "h3-l04-s09",
+        "h3-l04-s10",
+        "h3-l04-s11",
+        "h3-l04-s12"
+      ],
+      "pitfalls": [
+        "Ein Zimmer zählt man nicht mit 张, sondern mit 个 oder 间: 一个房间, 一间屋子.",
+        "Wie bei 楼 für den deutschen Stock eins abziehen: 五层 ist bei uns der vierte Stock."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g10",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 217",
+      "title": "Was mit dem Ding geschieht: 把沙发搬进去",
+      "summary": "Nach 把 + Ding kann das Verb eine Ergänzung haben: eine Richtung wie 搬进去, ein Ergebnis wie 放好 oder wie es danach ist: 打扫得 (dǎsǎo de) 很干净.",
+      "explain": [
+        "Richtung: 咱们把沙发搬进去吧。 Lass uns das Sofa hineintragen. 进去, 进来, 上去 und die anderen kennst du schon.",
+        "Ergebnis: 你把洗衣机放好了吗？ Hast du die Waschmaschine richtig hingestellt? So auch 把屋子打扫干净 die Zimmer sauber putzen.",
+        "Wie es danach ist, steht wie bei 跑得快 (pǎo de kuài) hinter dem Verb: 欣怡把屋子打扫得很干净。 Xinyi hat die Zimmer schön sauber geputzt.",
+        "Ein Satz mit 把 endet nicht mit dem bloßen Verb. Hinter dem Verb kommt noch etwas: eine Ergänzung, ein Ort oder 了. Wörter wie 分开 und 打开 tragen ihre Ergänzung 开 schon in sich: 我们把两张桌子分开吧。"
+      ],
+      "patterns": [
+        {
+          "form": "A + 把 + Ding + Verb + 进去 / 进来 / 上去 …",
+          "de": "A bringt das Ding hinein, herein, hinauf …"
+        },
+        {
+          "form": "A + 把 + Ding + Verb + 好 / 完 / 干净",
+          "de": "A bringt das Ding in Ordnung, macht es fertig, sauber …"
+        },
+        {
+          "form": "A + 把 + Ding + 打扫得 (dǎsǎo de) + wie",
+          "de": "A putzt das Ding so, dass es … ist"
+        }
+      ],
+      "examples": [
+        "h3-l04-s23",
+        "h3-l04-s24",
+        "h3-l04-s25",
+        "h3-l04-s26"
+      ],
+      "pitfalls": [
+        "Nicht 咱们把沙发搬吧: Hinter dem Verb fehlt, wohin es geht.",
+        "了 steht hinter der Ergänzung: 我们把冰箱搬进来了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g11",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 226",
+      "title": "Jemand kommt dazu: 六层搬来了一家人",
+      "summary": "Wenn irgendwo jemand oder etwas Neues auftaucht, steht der Ort vorn. Dann kommen das Verb mit 来, 进来, 过来 oder 出来, oft 了 und zuletzt, wer oder was kommt, mit Zahl.",
+      "explain": [
+        "Erst der Ort, dann was geschieht, zuletzt wer: 六层搬来了一家人。 Ins sechste Geschoss ist eine Familie eingezogen.",
+        "Wer oder was hinten steht, ist neu und noch unbekannt. Deshalb steht dort eine Menge wie 一个, 两个, 一只 (yì zhī) oder 一家: 外面走进来一个阿姨。 Von draußen kommt eine Frau herein.",
+        "Kennt man die Person schon, beginnt der Satz mit ihr: 浩然进来了。 Haoran ist hereingekommen."
+      ],
+      "patterns": [
+        {
+          "form": "Ort + Verb + 来 / 进来 / 过来 / 出来 + 了 + Menge + wer oder was",
+          "de": "irgendwo taucht jemand oder etwas auf"
+        },
+        {
+          "form": "Ort + Verb + 来 / 进来 / 过来 / 出来 + Menge + wer oder was",
+          "de": "gerade jetzt, ohne 了"
+        }
+      ],
+      "examples": [
+        "h3-l05-s01",
+        "h3-l05-s02",
+        "h3-l05-s03",
+        "h3-l05-s04"
+      ],
+      "pitfalls": [
+        "Vor dem Ort steht kein 在: 外面走进来一个阿姨.",
+        "Wer oder was kommt, steht hinter dem Verb und hat eine Menge: 一个阿姨, 两个人, 一只猫 (yì zhī māo)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g12",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 216",
+      "title": "Wem? 把旧沙发送给邻居",
+      "summary": "Mit 把 steht das Ding vor dem Verb. Hinter 送给 oder 给 steht, wer es bekommt: 我们把旧沙发送给邻居吧。",
+      "explain": [
+        "Bei 送给 und 给 kann das Ding mit 把 nach vorn: 我们把旧沙发送给邻居吧。 Lass uns das alte Sofa den Nachbarn schenken.",
+        "So sagt man es, wenn schon klar ist, um welches Ding es geht: das alte Sofa, diese Kiste, das Buch da.",
+        "Beim Verb 给 kommt kein zweites 给 dazu: 你把这个箱子给王叔叔吧。 Gib die Kiste Herrn Wang.",
+        "了 steht hinter 给 oder am Ende: 浩然把他的旧电脑送给我了。 Haoran hat mir seinen alten Computer geschenkt."
+      ],
+      "patterns": [
+        {
+          "form": "A + 把 + Ding + 送给 + Person",
+          "de": "A schenkt der Person das Ding"
+        },
+        {
+          "form": "A + 把 + Ding + 给 + Person",
+          "de": "A gibt der Person das Ding"
+        }
+      ],
+      "examples": [
+        "h3-l05-s15",
+        "h3-l05-s16",
+        "h3-l05-s17",
+        "h3-l05-s18"
+      ],
+      "pitfalls": [
+        "没 und 别 stehen vor 把: 我没把书给他, 别把箱子给他."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g13",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 157",
+      "title": "Irgendetwas, irgendwann: 什么, 哪儿, 哪天",
+      "summary": "Fragewörter können auch „irgend-“ heißen: 什么 etwas, 哪儿 irgendwo, 谁 jemand, 哪天 irgendwann. Dann ist der Satz keine Frage nach dem Wort.",
+      "explain": [
+        "Mit 吗 am Ende fragt man nur „ja oder nein?“: 你们想喝一点儿什么吗？ Möchtet ihr etwas trinken? Ohne 吗 fragt man, was: 你们想喝一点儿什么？ Was möchtet ihr trinken?",
+        "So auch mit 哪儿 und 谁: 你们周末去哪儿玩了吗？ Wart ihr am Wochenende irgendwo unterwegs? 你们在这儿认识谁吗？ Kennt ihr hier jemanden?",
+        "哪天 mit 吧 macht einen Vorschlag für irgendwann: 咱们哪天一起去公园吧。 Lass uns irgendwann zusammen in den Park gehen.",
+        "Auch in anderen Aussagen und Vorschlägen heißt es „irgend-“: 你们先喝一点儿什么吧。 Trinkt doch erst einmal etwas. 我想请谁来帮帮忙。 Ich möchte jemanden bitten, mir zu helfen.",
+        "Mit 不 oder 没 davor heißt es „nichts (Besonderes)“ oder „nirgendwohin“: 我不想吃什么。 Ich möchte gerade nichts essen. 我周末没去哪儿。 Am Wochenende bin ich nirgendwohin gegangen."
+      ],
+      "patterns": [
+        {
+          "form": "… 什么 / 哪儿 / 谁 … 吗？",
+          "de": "etwas, irgendwo, jemand … ?"
+        },
+        {
+          "form": "… 什么 / 谁 / 哪天 … 吧",
+          "de": "Vorschlag: etwas, jemand, irgendwann"
+        },
+        {
+          "form": "不 / 没 … 什么 / 哪儿",
+          "de": "nichts (Besonderes), nirgendwohin"
+        }
+      ],
+      "examples": [
+        "h3-l05-s29",
+        "h3-l05-s30",
+        "h3-l05-s31",
+        "h3-l05-s32",
+        "h3-l05-s33"
+      ],
+      "pitfalls": [
+        "Steht am Ende ein Fragezeichen ohne 吗, fragt das Wort wieder: 你们周末去哪儿玩了？ Wo wart ihr am Wochenende unterwegs?"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    }
+  ]
 }

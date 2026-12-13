@@ -1,0 +1,46 @@
+{
+  "level": 3,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-13"
+  },
+  "bausteine": [
+    {
+      "part": "口",
+      "de": "Mund",
+      "unit": "h3-u01",
+      "chars": [
+        "咱"
+      ],
+      "known": [
+        "口",
+        "叫",
+        "吗"
+      ]
+    },
+    {
+      "part": "扌",
+      "de": "Hand",
+      "unit": "h3-u01",
+      "chars": [
+        "把",
+        "挺"
+      ],
+      "known": [
+        "打"
+      ]
+    },
+    {
+      "part": "冫",
+      "de": "Eis",
+      "unit": "h3-u01",
+      "chars": [
+        "冰",
+        "净"
+      ],
+      "known": [
+        "次"
+      ]
+    }
+  ]
+}

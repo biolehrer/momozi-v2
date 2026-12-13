@@ -15,7 +15,8 @@
   import type { KeyboardLayout } from '../lib/lesson/ime'
   import { canVibrate } from '../lib/haptics'
   import { measureStorage } from '../lib/offline.svelte'
-  import type { PinyinMode } from '../lib/pinyin/pinyin-mode'
+  import { STRICT_LEVEL, type PinyinMode } from '../lib/pinyin/pinyin-mode'
+  import { course } from '../lib/course.svelte'
   import { currentAutoStatus, setPinyinMode } from '../lib/pinyin/pinyin-mode.svelte'
   import { resetProgress } from '../lib/progress.svelte'
   import { serviceWorkerActive } from '../lib/pwa.svelte'
@@ -57,17 +58,25 @@
     if (app.settings.autoplay && app.settings.voice === v) void playVoiceSample()
   }
 
-  /** Pinyin-Stufen (lib/pinyin/pinyin-mode.ts) mit Erklärung */
-  const pinyinModes: { id: PinyinMode; label: string; about: string }[] = [
+  /**
+   * Pinyin-Stufen (lib/pinyin/pinyin-mode.ts) mit Erklärung. Was „Automatisch“ ab HSK 3 anders macht, steht erst da, wenn
+   * der Kurs Lektionen ab HSK 3 hat
+   */
+  const strictAbout = $derived(
+    course.data?.path.some((l) => l.level >= STRICT_LEVEL)
+      ? ` Ab HSK ${STRICT_LEVEL} greift es strenger, wie in der Prüfung: kein Pinyin über Wörtern aus HSK 1 und 2, über neuen nur, bis du sie in einer späteren Runde einmal richtig hattest. Das gilt dort auch für Grammatik-Erklärungen.`
+      : '',
+  )
+  const pinyinModes: { id: PinyinMode; label: string; about: string }[] = $derived([
     { id: 'immer', label: 'Immer', about: 'Über jedem Wort in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
     {
       id: 'automatisch',
       label: 'Automatisch',
       about:
-        'Über Wörtern, die du sicher kannst, steht in Übungen, Geschichten und Gesprächen kein Pinyin mehr. Sicher ist ein Wort, wenn es in mindestens drei Runden richtig war, zuletzt ohne Fehler. Nach einem Fehler ist das Pinyin sofort wieder da. In den ersten drei Lektionen und in Grammatik-Erklärungen steht es überall.',
+        'Über Wörtern, die du sicher kannst, steht in Übungen, Geschichten und Gesprächen kein Pinyin mehr. Sicher ist ein Wort, wenn es in mindestens drei Runden richtig war, zuletzt ohne Fehler. Nach einem Fehler ist das Pinyin sofort wieder da. In den ersten drei Lektionen und in Grammatik-Erklärungen steht es überall.' + strictAbout,
     },
     { id: 'aus', label: 'Aus', about: 'Kein Pinyin in Übungen, Geschichten, Gesprächen und Grammatik-Erklärungen.' },
-  ]
+  ])
   const pinyinAbout = $derived(pinyinModes.find((m) => m.id === app.settings.pinyin)?.about ?? '')
 
   /** Tastatur beim Zeichen tippen */

@@ -9,6 +9,8 @@
   // Darunter der Gebrauch (content/hskN/word-usage.json, lib/word-usage.ts): wann und wie man das Wort sagt, nicht nur
   // was es heißt. Gleicht das Wort auf Deutsch einem bekannten (对不起, jetzt 不好意思), kommt nach den neuen Wörtern
   // ein Einschub „Unterschied“ (UsageCompare.svelte).
+  // Bringt das Wort ein bekanntes Zeichen mit neuer Lesung (方便 biàn, wo man 便 aus 便宜 als pián kennt), sagt eine
+  // Zeile unter der Bedeutung, wie man es hier liest (lib/pinyin/new-reading.ts).
   import { onMount } from 'svelte'
   import Pinyin from '../Pinyin.svelte'
   import SpeakButton from '../SpeakButton.svelte'
@@ -19,6 +21,8 @@
   import { course, zhReaderFor } from '../../lib/course.svelte'
   import { app } from '../../lib/state.svelte'
   import { exampleTranslations, usageView } from '../../lib/word-usage'
+  import { readingHint } from '../../lib/pinyin/new-reading'
+  import { newReadingsOf } from '../../lib/pinyin/pinyin-mode.svelte'
   import { levelBadge } from '../../lib/words'
 
   let { key, lessonLevel, onnext }: { key: string; lessonLevel?: number; onnext: () => void } = $props()
@@ -29,6 +33,7 @@
   const also = $derived(w.x?.split(' / ').slice(0, 2).join(' · '))
   let alsoOpen = $state(false)
   const view = $derived(usageView(key, data.usage, data.wordOrder))
+  const readings = $derived(newReadingsOf(key).map(readingHint))
   const reader = $derived(zhReaderFor(level ?? lessonLevel ?? 1))
   // Pinyin über chinesischen Stellen wie auf den Grammatikkarten
   const pinyin = $derived(app.settings.pinyin !== 'aus')
@@ -72,6 +77,7 @@
       </button>
       {#if alsoOpen}<p class="also-line">{also}</p>{/if}
     {/if}
+    {#each readings as text, i (i)}<p class="reading"><RichText {text} /></p>{/each}
     {#each view.own as text, i (i)}{@const de = exampleTranslations(text, data.usage)}<p class="usage">
         <RichText {text} {reader} {pinyin} />{#if de.length}<span class="usage-de">{de.join(' ')}</span>{/if}
       </p>{/each}
@@ -116,6 +122,15 @@
     display: flex;
     gap: 12px;
     justify-content: center;
+  }
+  /* neue Lesung eines bekannten Zeichens: als Hinweis abgesetzt, nicht als weitere Bedeutung */
+  .reading {
+    font-size: 0.95rem;
+    max-width: 30em;
+    padding: 6px 12px;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    text-wrap: pretty;
   }
   .usage {
     font-size: 0.95rem;
