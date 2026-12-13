@@ -622,6 +622,641 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-pc02",
+      "title": "Immer nach Norden",
+      "scene": "Lena hat nach dem Weg gefragt und nur Himmelsrichtungen gehört. Haoran gesteht etwas.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc02-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi."
+        },
+        {
+          "id": "h3-pc02-02",
+          "who": "haoran",
+          "zh": "我是浩然。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 .",
+          "de": "Ich bin Haoran."
+        },
+        {
+          "id": "h3-pc02-03",
+          "who": "xinyi",
+          "zh": "昨天丽娜去东边找一家饭馆。她在路口问了一位叔叔。",
+          "words": [
+            "昨天|zuo2 tian1",
+            "丽娜|li4 na4",
+            "去|qu4",
+            "东|dong1",
+            "边|bian1",
+            "找|zhao3",
+            "一|yi1",
+            "家|jia1",
+            "饭馆|fan4 guan3",
+            "她|ta1",
+            "在|zai4",
+            "路口|lu4 kou3",
+            "问|wen4",
+            "了|le5",
+            "一|yi1",
+            "位|wei4",
+            "叔叔|shu1 shu5"
+          ],
+          "spoken": "zuo2 tian1/li4 na4/qu4/dong1/bian1/zhao3/yi4/jia1/fan4 guan3 . ta1/zai4/lu4 kou3/wen4/le5/yi2/wei4/shu1 shu5 .",
+          "de": "Gestern hat Lena im Osten ein Restaurant gesucht. An einer Kreuzung hat sie einen Mann gefragt.",
+          "lit": "Gestern ging Lena in den Osten, ein Restaurant suchen. Sie fragte an einer Kreuzung einen Onkel.",
+          "note": "叔叔 sagt man auch zu fremden Männern im Alter der eigenen Eltern."
+        },
+        {
+          "id": "h3-pc02-04",
+          "who": "haoran",
+          "zh": "叔叔怎么说？",
+          "words": [
+            "叔叔|shu1 shu5",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "shu1 shu5/zen3 me5/shuo1 ?",
+          "de": "Und was hat er gesagt?",
+          "lit": "Wie hat der Onkel es gesagt?"
+        },
+        {
+          "id": "h3-pc02-05",
+          "who": "xinyi",
+          "zh": "他说：“一直向东走，到了第二个路口，往北走。”",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "一直|yi4 zhi2",
+            "向|xiang4",
+            "东|dong1",
+            "走|zou3",
+            "到|dao4",
+            "了|le5",
+            "第|di4",
+            "二|er4",
+            "个|ge4",
+            "路口|lu4 kou3",
+            "往|wang3",
+            "北|bei3",
+            "走|zou3"
+          ],
+          "spoken": "ta1/shuo1 : yi4 zhi2/xiang4/dong1/zou3 , dao4/le5/di4/er4/ge5/lu4 kou3 , wang2/bei2/zou3 .",
+          "de": "Er hat gesagt: „Immer geradeaus nach Osten, an der zweiten Kreuzung nach Norden.“",
+          "lit": "Er sagte: „Immer geradeaus nach Osten gehen, an der zweiten Kreuzung angekommen, nach Norden gehen.“"
+        },
+        {
+          "id": "h3-pc02-06",
+          "who": "haoran",
+          "zh": "说得真好！",
+          "words": [
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3"
+          ],
+          "spoken": "shuo1/de5/zhen1/hao3 !",
+          "de": "Gut erklärt!",
+          "lit": "Er hat es wirklich gut gesagt!"
+        },
+        {
+          "id": "h3-pc02-07",
+          "who": "xinyi",
+          "zh": "但是丽娜不知道哪边是东。她问叔叔：“是左边还是右边？”",
+          "words": [
+            "但是|dan4 shi4",
+            "丽娜|li4 na4",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "哪|na3",
+            "边|bian1",
+            "是|shi4",
+            "东|dong1",
+            "她|ta1",
+            "问|wen4",
+            "叔叔|shu1 shu5",
+            "是|shi4",
+            "左边|zuo3 bian5",
+            "还是|hai2 shi5",
+            "右边|you4 bian5"
+          ],
+          "spoken": "dan4 shi4/li4 na4/bu4/zhi1 dao4/na3/bian1/shi4/dong1 . ta1/wen4/shu1 shu5 : shi4/zuo3 bian5/hai2 shi5/you4 bian5 ?",
+          "de": "Aber Lena wusste nicht, wo Osten ist. Sie hat ihn gefragt: „Links oder rechts?“",
+          "lit": "Aber Lena wusste nicht, welche Seite Osten ist. Sie fragte den Onkel: „Ist es links oder rechts?“"
+        },
+        {
+          "id": "h3-pc02-08",
+          "who": "haoran",
+          "zh": "那叔叔呢？",
+          "words": [
+            "那|na4",
+            "叔叔|shu1 shu5",
+            "呢|ne5"
+          ],
+          "spoken": "na4/shu1 shu5/ne5 ?",
+          "de": "Und er?",
+          "lit": "Und der Onkel?"
+        },
+        {
+          "id": "h3-pc02-09",
+          "who": "xinyi",
+          "zh": "他说：“东边就是东边！”",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "东|dong1",
+            "边|bian1",
+            "就|jiu4",
+            "是|shi4",
+            "东|dong1",
+            "边|bian1"
+          ],
+          "spoken": "ta1/shuo1 : dong1/bian1/jiu4/shi4/dong1/bian1 !",
+          "de": "Er hat gesagt: „Osten ist Osten!“",
+          "lit": "Er sagte: „Die Ostseite ist eben die Ostseite!“"
+        },
+        {
+          "id": "h3-pc02-10",
+          "who": "haoran",
+          "zh": "北京人都这样说。我跟你说一件事：我也不知道哪边是北。",
+          "words": [
+            "北京|bei3 jing1",
+            "人|ren2",
+            "都|dou1",
+            "这样|zhe4 yang4",
+            "说|shuo1",
+            "我|wo3",
+            "跟|gen1",
+            "你|ni3",
+            "说|shuo1",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "我|wo3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "哪|na3",
+            "边|bian1",
+            "是|shi4",
+            "北|bei3"
+          ],
+          "spoken": "bei3 jing1/ren2/dou1/zhe4 yang4/shuo1 . wo3/gen1/ni3/shuo1/yi2/jian4/shi4 : wo2/ye3/bu4/zhi1 dao4/na3/bian1/shi4/bei3 .",
+          "de": "So reden die Pekinger alle. Ich verrate dir etwas: Ich weiß auch nicht, wo Norden ist.",
+          "lit": "Pekinger sprechen alle so. Ich sage dir eine Sache: Ich weiß auch nicht, welche Seite Norden ist."
+        },
+        {
+          "id": "h3-pc02-11",
+          "who": "xinyi",
+          "zh": "你也不知道？你爸爸是出租车司机啊！",
+          "words": [
+            "你|ni3",
+            "也|ye3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "爸爸|ba4 ba5",
+            "是|shi4",
+            "出租车|chu1 zu1 che1",
+            "司机|si1 ji1",
+            "啊|a5"
+          ],
+          "spoken": "ni2/ye3/bu4/zhi1 dao4 ? ni3/ba4 ba5/shi4/chu1 zu1 che1/si1 ji1/a5 !",
+          "de": "Du auch nicht? Dein Vater ist doch Taxifahrer!",
+          "lit": "Du weißt es auch nicht? Dein Papa ist Taxifahrer!"
+        },
+        {
+          "id": "h3-pc02-12",
+          "who": "haoran",
+          "zh": "我爸爸知道方向，我不知道。我每次出门都看手机上的地图。",
+          "words": [
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "知道|zhi1 dao4",
+            "方向|fang1 xiang4",
+            "我|wo3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "我|wo3",
+            "每|mei3",
+            "次|ci4",
+            "出门|chu1 men2",
+            "都|dou1",
+            "看|kan4",
+            "手机|shou3 ji1",
+            "上|shang4",
+            "的|de5",
+            "地图|di4 tu2"
+          ],
+          "spoken": "wo3/ba4 ba5/zhi1 dao4/fang1 xiang4 , wo3/bu4/zhi1 dao4 . wo2/mei3/ci4/chu1 men2/dou1/kan4/shou3 ji1/shang5/de5/di4 tu2 .",
+          "de": "Mein Vater kennt die Richtungen, ich nicht. Jedes Mal, wenn ich aus dem Haus gehe, schaue ich auf die Karte im Handy.",
+          "lit": "Mein Papa kennt die Richtung, ich nicht. Jedes Mal, wenn ich hinausgehe, schaue ich auf die Karte auf dem Handy."
+        },
+        {
+          "id": "h3-pc02-13",
+          "who": "xinyi",
+          "zh": "去你妈妈家也看？",
+          "words": [
+            "去|qu4",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "家|jia1",
+            "也|ye3",
+            "看|kan4"
+          ],
+          "spoken": "qu4/ni3/ma1 ma5/jia1/ye3/kan4 ?",
+          "de": "Auch, wenn du zu deiner Mutter gehst?",
+          "lit": "Zu deiner Mama nach Hause gehen, schaust du auch?"
+        },
+        {
+          "id": "h3-pc02-14",
+          "who": "haoran",
+          "zh": "也看。有一次手机没有电了。我知道我妈妈家在北边，所以问路边的一位叔叔：“哪边是北？”",
+          "words": [
+            "也|ye3",
+            "看|kan4",
+            "有|you3",
+            "一|yi1",
+            "次|ci4",
+            "手机|shou3 ji1",
+            "没有|mei2 you3",
+            "电|dian4",
+            "了|le5",
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "家|jia1",
+            "在|zai4",
+            "北|bei3",
+            "边|bian1",
+            "所以|suo3 yi3",
+            "问|wen4",
+            "路边|lu4 bian1",
+            "的|de5",
+            "一|yi1",
+            "位|wei4",
+            "叔叔|shu1 shu5",
+            "哪|na3",
+            "边|bian1",
+            "是|shi4",
+            "北|bei3"
+          ],
+          "spoken": "ye3/kan4 . you3/yi2/ci4/shou3 ji1/mei2 you3/dian4/le5 . wo3/zhi1 dao4/wo3/ma1 ma5/jia1/zai4/bei3/bian1 , suo2 yi3/wen4/lu4 bian1/de5/yi2/wei4/shu1 shu5 : na3/bian1/shi4/bei3 ?",
+          "de": "Auch. Einmal war mein Handy leer. Ich wusste, dass meine Mutter im Norden wohnt, deshalb habe ich einen Mann am Straßenrand gefragt: „Wo ist Norden?“",
+          "lit": "Auch. Einmal hatte das Handy keinen Strom mehr. Ich wusste, dass das Zuhause meiner Mama im Norden ist, darum fragte ich einen Onkel am Straßenrand: „Welche Seite ist Norden?“",
+          "note": "有一次 heißt „einmal“: So beginnt man, wenn man etwas erzählt, das früher passiert ist."
+        },
+        {
+          "id": "h3-pc02-15",
+          "who": "xinyi",
+          "zh": "他怎么说？",
+          "words": [
+            "他|ta1",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "ta1/zen3 me5/shuo1 ?",
+          "de": "Und was hat er gesagt?",
+          "lit": "Wie hat er es gesagt?"
+        },
+        {
+          "id": "h3-pc02-16",
+          "who": "haoran",
+          "zh": "他说：“北边就是北边！”",
+          "words": [
+            "他|ta1",
+            "说|shuo1",
+            "北|bei3",
+            "边|bian1",
+            "就|jiu4",
+            "是|shi4",
+            "北|bei3",
+            "边|bian1"
+          ],
+          "spoken": "ta1/shuo1 : bei3/bian1/jiu4/shi4/bei3/bian1 !",
+          "de": "Er hat gesagt: „Norden ist Norden!“",
+          "lit": "Er sagte: „Die Nordseite ist eben die Nordseite!“"
+        },
+        {
+          "id": "h3-pc02-17",
+          "who": "xinyi",
+          "zh": "那你是怎么到你妈妈家的？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "是|shi4",
+            "怎么|zen3 me5",
+            "到|dao4",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "家|jia1",
+            "的|de5"
+          ],
+          "spoken": "na4/ni3/shi4/zen3 me5/dao4/ni3/ma1 ma5/jia1/de5 ?",
+          "de": "Und wie bist du dann zu deiner Mutter gekommen?",
+          "lit": "Und wie bist du zu deiner Mama nach Hause angekommen?"
+        },
+        {
+          "id": "h3-pc02-18",
+          "who": "haoran",
+          "zh": "我用那位叔叔的手机给我爸爸打了电话，他开车来找我了。",
+          "words": [
+            "我|wo3",
+            "用|yong4",
+            "那|na4",
+            "位|wei4",
+            "叔叔|shu1 shu5",
+            "的|de5",
+            "手机|shou3 ji1",
+            "给|gei3",
+            "我|wo3",
+            "爸爸|ba4 ba5",
+            "打|da3",
+            "了|le5",
+            "电话|dian4 hua4",
+            "他|ta1",
+            "开车|kai1 che1",
+            "来|lai2",
+            "找|zhao3",
+            "我|wo3",
+            "了|le5"
+          ],
+          "spoken": "wo3/yong4/na4/wei4/shu1 shu5/de5/shou3 ji1/gei2/wo3/ba4 ba5/da3/le5/dian4 hua4 , ta1/kai1 che1/lai2/zhao2/wo3/le5 .",
+          "de": "Ich habe mit dem Handy des Mannes meinen Vater angerufen, und er ist mit dem Auto gekommen und hat mich geholt.",
+          "lit": "Ich rief mit dem Handy jenes Onkels meinen Papa an, er kam mit dem Auto, um mich zu suchen."
+        },
+        {
+          "id": "h3-pc02-19",
+          "who": "xinyi",
+          "zh": "出租车司机的儿子，坐爸爸的车回家！",
+          "words": [
+            "出租车|chu1 zu1 che1",
+            "司机|si1 ji1",
+            "的|de5",
+            "儿子|er2 zi5",
+            "坐|zuo4",
+            "爸爸|ba4 ba5",
+            "的|de5",
+            "车|che1",
+            "回|hui2",
+            "家|jia1"
+          ],
+          "spoken": "chu1 zu1 che1/si1 ji1/de5/er2 zi5 , zuo4/ba4 ba5/de5/che1/hui2/jia1 !",
+          "de": "Der Sohn eines Taxifahrers fährt mit Papas Auto nach Hause!",
+          "lit": "Der Sohn des Taxifahrers sitzt in Papas Auto und fährt nach Hause!"
+        },
+        {
+          "id": "h3-pc02-20",
+          "who": "haoran",
+          "zh": "好了好了，我们不说这个了。大家再见！",
+          "words": [
+            "好|hao3",
+            "了|le5",
+            "好|hao3",
+            "了|le5",
+            "我们|wo3 men5",
+            "不|bu4",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3/le5/hao3/le5 , wo3 men5/bu4/shuo1/zhe4 ge5/le5 . da4 jia1/zai4 jian4 !",
+          "de": "Schon gut, schon gut, reden wir nicht mehr davon. Tschüss, alle zusammen!",
+          "lit": "Gut, gut, wir sprechen nicht mehr hierüber. Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was hat Lena gestern gesucht?",
+          "options": [
+            "ein Restaurant im Osten",
+            "die U-Bahn-Station",
+            "Haorans Mutter"
+          ],
+          "answer": 0,
+          "at": "h3-pc02-03"
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc02-05",
+          "gap": 3,
+          "wrong": [
+            "到|dao4",
+            "在|zai4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc02-05",
+          "at": "h3-pc02-09",
+          "q": {
+            "id": "h3-pc02-q1",
+            "zh": "丽娜问路的时候，有什么问题？",
+            "words": [
+              "丽娜|li4 na4",
+              "问|wen4",
+              "路|lu4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "有|you3",
+              "什么|shen2 me5",
+              "问题|wen4 ti2"
+            ],
+            "spoken": "li4 na4/wen4/lu4/de5/shi2 hou5 , you3/shen2 me5/wen4 ti2 ?",
+            "de": "Was war das Problem, als Lena nach dem Weg gefragt hat?"
+          },
+          "options": [
+            {
+              "id": "h3-pc02-q1a",
+              "zh": "她不知道哪边是东。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "哪|na3",
+                "边|bian1",
+                "是|shi4",
+                "东|dong1"
+              ],
+              "spoken": "ta1/bu4/zhi1 dao4/na3/bian1/shi4/dong1 .",
+              "de": "Sie wusste nicht, wo Osten ist."
+            },
+            {
+              "id": "h3-pc02-q1b",
+              "zh": "叔叔不知道饭馆在哪儿。",
+              "words": [
+                "叔叔|shu1 shu5",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "饭馆|fan4 guan3",
+                "在|zai4",
+                "哪儿|na3 r5"
+              ],
+              "spoken": "shu1 shu5/bu4/zhi1 dao4/fan4 guan3/zai4/na3 r5 .",
+              "de": "Der Mann wusste nicht, wo das Restaurant ist."
+            },
+            {
+              "id": "h3-pc02-q1c",
+              "zh": "她没有手机。",
+              "words": [
+                "她|ta1",
+                "没有|mei2 you3",
+                "手机|shou3 ji1"
+              ],
+              "spoken": "ta1/mei2 you2/shou3 ji1 .",
+              "de": "Sie hatte kein Handy."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h3-pc02-11"
+        },
+        {
+          "q": "Warum ist Xinyi überrascht, dass Haoran nicht weiß, wo Norden ist?",
+          "options": [
+            "Sein Vater ist Taxifahrer.",
+            "Er wohnt direkt im Norden.",
+            "Er kauft Landkarten im Netz."
+          ],
+          "answer": 0,
+          "at": "h3-pc02-11"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc02-06",
+            "h3-pc02-10",
+            "h3-pc02-12",
+            "h3-pc02-14",
+            "h3-pc02-17"
+          ]
+        },
+        {
+          "q": "Wann schaut Haoran auf die Karte im Handy?",
+          "options": [
+            "jedes Mal, wenn er aus dem Haus geht, auch zu seiner Mutter",
+            "nur in einer fremden Stadt",
+            "nie, er fragt lieber Leute"
+          ],
+          "answer": 0,
+          "at": "h3-pc02-14"
+        },
+        {
+          "type": "zh",
+          "at": "h3-pc02-18",
+          "q": {
+            "id": "h3-pc02-q2",
+            "zh": "浩然的手机没有电的时候，他是怎么到妈妈家的？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "手机|shou3 ji1",
+              "没有|mei2 you3",
+              "电|dian4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "他|ta1",
+              "是|shi4",
+              "怎么|zen3 me5",
+              "到|dao4",
+              "妈妈|ma1 ma5",
+              "家|jia1",
+              "的|de5"
+            ],
+            "spoken": "hao4 ran2/de5/shou3 ji1/mei2 you3/dian4/de5/shi2 hou5 , ta1/shi4/zen3 me5/dao4/ma1 ma5/jia1/de5 ?",
+            "de": "Wie ist Haoran zu seiner Mutter gekommen, als sein Handy leer war?"
+          },
+          "options": [
+            {
+              "id": "h3-pc02-q2a",
+              "zh": "他爸爸开车来找他了。",
+              "words": [
+                "他|ta1",
+                "爸爸|ba4 ba5",
+                "开车|kai1 che1",
+                "来|lai2",
+                "找|zhao3",
+                "他|ta1",
+                "了|le5"
+              ],
+              "spoken": "ta1/ba4 ba5/kai1 che1/lai2/zhao3/ta1/le5 .",
+              "de": "Sein Vater hat ihn mit dem Auto geholt."
+            },
+            {
+              "id": "h3-pc02-q2b",
+              "zh": "他一直向北走。",
+              "words": [
+                "他|ta1",
+                "一直|yi4 zhi2",
+                "向|xiang4",
+                "北|bei3",
+                "走|zou3"
+              ],
+              "spoken": "ta1/yi4 zhi2/xiang4/bei2/zou3 .",
+              "de": "Er ist immer geradeaus nach Norden gegangen."
+            },
+            {
+              "id": "h3-pc02-q2c",
+              "zh": "欣怡给他打了电话。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "给|gei3",
+                "他|ta1",
+                "打|da3",
+                "了|le5",
+                "电话|dian4 hua4"
+              ],
+              "spoken": "xin1 yi2/gei3/ta1/da3/le5/dian4 hua4 .",
+              "de": "Xinyi hat ihn angerufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-pc02-14",
+            "h3-pc02-15",
+            "h3-pc02-16"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

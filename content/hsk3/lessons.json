@@ -1557,6 +1557,16 @@
           }
         },
         {
+          "id": "h3-cv02",
+          "title": "Am Bankschalter",
+          "goal": "Du spielst Lena und beantragst am Schalter eine Bankkarte, auf Chinesisch.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
           "id": "h3-l07",
           "title": "Mit dem Rad zur Uni",
           "goal": "Du kannst Fahrräder und Autos zählen, dich im Verkehr zurechtfinden und sagen, dass kein einziges … da ist.",
@@ -2039,6 +2049,16 @@
           }
         },
         {
+          "id": "h3-st02",
+          "title": "Wer hat das Fahrrad?",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
           "id": "h3-tr02",
           "title": "Training",
           "goal": "Du übst gemischt, was du in „In der Bank“, „Mit dem Rad zur Uni“ und „Wo ist mein Fahrrad?“ gelernt hast.",
@@ -2252,6 +2272,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-pc02",
+          "title": "Immer nach Norden",
+          "goal": "Du hörst, wie Xinyi und Haoran über Himmelsrichtungen reden, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-13"
