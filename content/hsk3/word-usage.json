@@ -332,28 +332,34 @@
     },
     {
       "id": "muessen-sollen",
-      "de": "müssen, sollen",
+      "de": "müssen, sollen, brauchen",
       "lines": [
         {
           "words": [
-            "必须|bi4 xu1"
+            "必须|bi4 xu1",
+            "得|dei3"
           ],
           "text": "„Müssen“ als Pflicht oder Regel, ohne Ausnahme: 你必须去医院。 „Nicht müssen“ heißt 不用.",
-          "cue": "müssen (Pflicht, ohne Ausnahme)"
+          "later": "得 (děi) heißt dasselbe, locker gesprochen: 我们得快一点儿。",
+          "cue": "müssen, es geht nicht anders"
         },
         {
           "words": [
-            "该|gai1"
+            "该|gai1",
+            "应该|ying1 gai1"
           ],
           "text": "„Sollen, dran sein“, oft „es ist Zeit“: 我该走了。",
-          "cue": "sollen; es ist Zeit; dran sein"
+          "later": "应该 ist die volle Form, vor allem für Rat und Pflicht: 你应该多休息。",
+          "cue": "sollen, sollte (Rat); es ist Zeit"
         },
         {
           "words": [
-            "要|yao4"
+            "要|yao4",
+            "需要|xu1 yao4"
           ],
           "text": "„Müssen, sollen“ im Alltag, oft als Rat: 你要多喝水。",
-          "cue": "müssen (Alltag, Rat); auch wollen"
+          "later": "需要 heißt „brauchen, nötig haben“, auch vor Dingen: 爷爷需要休息。",
+          "cue": "brauchen, nötig sein; müssen (Alltag)"
         },
         {
           "words": [
@@ -364,6 +370,20 @@
         }
       ],
       "quiz": [
+        {
+          "text": "Der Arzt rät Opa: „Du solltest viel trinken.“",
+          "answer": "应该|ying1 gai1",
+          "wrong": [
+            "必须|bi4 xu1"
+          ]
+        },
+        {
+          "text": "Im Krankenhaus: „Opa braucht ein Glas Wasser.“",
+          "answer": "需要|xu1 yao4",
+          "wrong": [
+            "必须|bi4 xu1"
+          ]
+        },
         {
           "text": "Es ist acht Uhr: Zeit, zur Arbeit zu gehen.",
           "answer": "该|gai1",
@@ -383,6 +403,221 @@
           "answer": "必须|bi4 xu1",
           "wrong": [
             "只能|zhi3 neng2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "immer",
+      "de": "immer",
+      "lines": [
+        {
+          "words": [
+            "总是|zong3 shi4"
+          ],
+          "text": "„Immer, jedes Mal“: Es kommt immer wieder so: 爷爷总是说他没事。",
+          "cue": "jedes Mal, immer wieder"
+        },
+        {
+          "words": [
+            "一直|yi4 zhi2"
+          ],
+          "text": "Ohne Unterbrechung, „die ganze Zeit“: 外面一直在下雨。 Beim Weg heißt es „geradeaus“: 一直走.",
+          "cue": "die ganze Zeit, ohne Pause"
+        },
+        {
+          "words": [
+            "老|lao3"
+          ],
+          "text": "„Ständig“, locker gesprochen und oft genervt: 你老看手机！",
+          "cue": "ständig (genervt, gesprochen)"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Jedes Mal, wenn du Haoran triffst, hat er keine Zeit.",
+          "answer": "总是|zong3 shi4",
+          "wrong": [
+            "一直|yi4 zhi2"
+          ]
+        },
+        {
+          "text": "Unterwegs: „Geh immer geradeaus, dann bist du da.“",
+          "answer": "一直|yi4 zhi2",
+          "wrong": [
+            "老|lao3"
+          ]
+        },
+        {
+          "text": "Du ärgerst dich: „Ständig vergisst du dein Handy!“",
+          "answer": "老|lao3",
+          "wrong": [
+            "一直|yi4 zhi2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorgen",
+      "de": "sich Sorgen machen",
+      "lines": [
+        {
+          "words": [
+            "担心|dan1 xin1"
+          ],
+          "text": "Sich um jemanden oder etwas sorgen: 欣怡很担心爷爷。",
+          "cue": "sich um jemanden sorgen"
+        },
+        {
+          "words": [
+            "着急|zhao2 ji2"
+          ],
+          "text": "Unruhig und ungeduldig, weil es eilt: 别着急！",
+          "cue": "unruhig, ungeduldig, in Eile"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Opa liegt im Krankenhaus, und Xinyi denkt die ganze Zeit an ihn.",
+          "answer": "担心|dan1 xin1",
+          "wrong": [
+            "着急|zhao2 ji2"
+          ]
+        },
+        {
+          "text": "Der Bus kommt nicht, und du trittst ungeduldig von einem Fuß auf den anderen.",
+          "answer": "着急|zhao2 ji2",
+          "wrong": [
+            "担心|dan1 xin1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kuemmern",
+      "de": "sich kümmern um",
+      "lines": [
+        {
+          "words": [
+            "关心|guan1 xin1"
+          ],
+          "text": "Anteil nehmen, an jemanden denken, fragen, wie es ihm geht: 谢谢你们的关心！",
+          "cue": "Anteil nehmen, an jemanden denken"
+        },
+        {
+          "words": [
+            "照顾|zhao4 gu4"
+          ],
+          "text": "Versorgen, pflegen, im Alltag helfen: 奶奶每天照顾爷爷。",
+          "cue": "versorgen, pflegen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Oma kocht für Opa und gibt ihm seine Medikamente.",
+          "answer": "照顾|zhao4 gu4",
+          "wrong": [
+            "关心|guan1 xin1"
+          ]
+        },
+        {
+          "text": "Eine Freundin ruft an und fragt, wie es Opa geht.",
+          "answer": "关心|guan1 xin1",
+          "wrong": [
+            "照顾|zhao4 gu4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aber-doch",
+      "de": "aber",
+      "lines": [
+        {
+          "words": [
+            "可是|ke3 shi4"
+          ],
+          "text": "„Aber“, im Gespräch sehr häufig, oft auch nach 虽然: 爷爷想回家，可是医生不同意。",
+          "cue": "aber, vor allem gesprochen"
+        },
+        {
+          "words": [
+            "但是|dan4 shi4",
+            "但|dan4"
+          ],
+          "text": "„Aber“ in jeder Lage, gesprochen und geschrieben.",
+          "cue": "aber, auch geschrieben"
+        }
+      ]
+    },
+    {
+      "id": "danach-spaeter",
+      "de": "danach, später",
+      "lines": [
+        {
+          "words": [
+            "然后|ran2 hou4"
+          ],
+          "text": "„Dann“: der nächste Schritt einer Reihe, oft nach 先: 先吃饭，然后去公园。",
+          "cue": "als Nächstes, dann"
+        },
+        {
+          "words": [
+            "以后|yi3 hou4"
+          ],
+          "text": "Hinter einem Ereignis „nach“: 下班以后, kurz 下班后. Allein „später, künftig“: 以后再说。",
+          "cue": "nach etwas; allein: später, künftig"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "„Zuerst trinken wir Tee, dann gehen wir in den Park.“",
+          "answer": "然后|ran2 hou4",
+          "wrong": [
+            "以后|yi3 hou4"
+          ]
+        },
+        {
+          "text": "„In Zukunft trinke ich weniger Kaffee.“",
+          "answer": "以后|yi3 hou4",
+          "wrong": [
+            "然后|ran2 hou4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bekommen",
+      "de": "bekommen, empfangen",
+      "lines": [
+        {
+          "words": [
+            "收到|shou1 dao4"
+          ],
+          "text": "Etwas bekommen, das jemand schickt: 我收到了你的邮件。",
+          "cue": "bekommen, was jemand schickt"
+        },
+        {
+          "words": [
+            "接|jie1"
+          ],
+          "text": "Jemanden abholen, auch einen Anruf annehmen (接电话): 欣怡去医院接爷爷。",
+          "cue": "abholen; einen Anruf annehmen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Du holst eine Freundin am Bahnhof ab.",
+          "answer": "接|jie1",
+          "wrong": [
+            "收到|shou1 dao4"
+          ]
+        },
+        {
+          "text": "Die E-Mail vom Chef ist da: Du hast sie bekommen.",
+          "answer": "收到|shou1 dao4",
+          "wrong": [
+            "接|jie1"
           ]
         }
       ]
@@ -626,13 +861,6 @@
     },
     {
       "words": [
-        "一直|yi4 zhi2",
-        "老|lao3"
-      ],
-      "why": "一直 heißt „die ganze Zeit, ohne Pause“ (一直下雨); 老 als „immer“ heißt „immer wieder“ und klingt nach Ärger (他老迟到)."
-    },
-    {
-      "words": [
         "会议|hui4 yi4",
         "会|hui4"
       ],
@@ -706,10 +934,88 @@
     },
     {
       "words": [
-        "而且|er2 qie3",
-        "还|hai2"
+        "好像|hao3 xiang4",
+        "看来|kan4 lai2"
       ],
-      "why": "而且 verbindet zwei Aussagen: „und außerdem, sondern auch“ (不但 … 而且); 还 steht vor dem Verb: „noch, außerdem“ (我还想去)."
+      "why": "看来 zieht am Satzanfang einen Schluss: „wie es aussieht“; 好像 steht vor dem Verb: „es scheint, als ob“ (他好像病了). Die Karte zu 一定 und 好像 stellt beide gegenüber."
+    },
+    {
+      "words": [
+        "先|xian1",
+        "以前|yi3 qian2"
+      ],
+      "why": "先 ordnet eine Reihenfolge: „zuerst“ (先吃饭); 以前 steht hinter einem Ereignis (吃饭以前) oder heißt allein „früher“."
+    },
+    {
+      "words": [
+        "以前|yi3 qian2",
+        "过去|guo4 qu4"
+      ],
+      "why": "Beide heißen „früher“: 以前 auch „vor, bevor“ (吃饭以前), 过去 auch „die Vergangenheit“ und „hinübergehen“ (走过去)."
+    },
+    {
+      "words": [
+        "以后|yi3 hou4",
+        "后|hou4"
+      ],
+      "why": "以后 steht allein („später, künftig“: 以后再说) oder hinter einem Ereignis; 后 ist dort die Kurzform (吃饭后) und steht nicht allein. Die Zeile von 以后 sagt es."
+    },
+    {
+      "words": [
+        "又|you4",
+        "还|hai2",
+        "而且|er2 qie3"
+      ],
+      "why": "又 heißt vor allem „wieder“, „außerdem“ nur in 又 … 又 (又便宜又好吃); 还 heißt „noch, außerdem“ vor dem Verb; 而且 verbindet Sätze (不但 … 而且)."
+    },
+    {
+      "words": [
+        "又|you4",
+        "再|zai4"
+      ],
+      "why": "又 steht für Wiederholtes, das schon geschehen ist (又来了), 再 für Kommendes (明天再来). Die Karte zu 又 nennt es; eine Gegenüberstellung folgt in einer späteren Rolle."
+    },
+    {
+      "words": [
+        "发生|fa1 sheng1",
+        "出|chu1"
+      ],
+      "why": "出 heißt vor allem „hinaus“ (出门); „geschehen, passieren“ heißt 发生 (发生什么事了？)."
+    },
+    {
+      "words": [
+        "健康|jian4 kang1",
+        "身体|shen1 ti3"
+      ],
+      "why": "身体 ist der Körper, im Satz oft für die Gesundheit (身体好吗？); 健康 heißt „gesund“ (身体健康)."
+    },
+    {
+      "words": [
+        "新鲜|xin1 xian1",
+        "新|xin1"
+      ],
+      "why": "新鲜 heißt „frisch“ bei Essen und Luft (新鲜的水果); 新 heißt „neu“ (新衣服)."
+    },
+    {
+      "words": [
+        "身边|shen1 bian1",
+        "旁边|pang2 bian1"
+      ],
+      "why": "旁边 steht neben einem Ding oder Ort (银行旁边); 身边 heißt „bei jemandem, an seiner Seite“ (在我身边)."
+    },
+    {
+      "words": [
+        "开心|kai1 xin1",
+        "快乐|kuai4 le4"
+      ],
+      "why": "快乐 steht vor allem in Glückwünschen (生日快乐); 开心 im Alltag: „froh sein, Spaß haben“ (玩得很开心)."
+    },
+    {
+      "words": [
+        "感到|gan3 dao4",
+        "觉得|jue2 de5"
+      ],
+      "why": "觉得 ist das alltägliche „finden, fühlen“ (我觉得很累); 感到 nennt ein Gefühl, etwas förmlicher (感到很高兴)."
     }
   ],
   "examples": {
@@ -731,6 +1037,21 @@
     "你要多喝水。": "Du solltest mehr Wasser trinken.",
     "我们只能走楼梯。": "Wir können nur die Treppe nehmen.",
     "你在干什么？": "Was treibst du da?",
-    "工作完成了。": "Die Arbeit ist fertig."
+    "工作完成了。": "Die Arbeit ist fertig.",
+    "我们得快一点儿。": "Wir müssen uns beeilen.",
+    "你应该多休息。": "Du solltest dich viel ausruhen.",
+    "爷爷需要休息。": "Opa braucht Ruhe.",
+    "爷爷总是说他没事。": "Opa sagt immer, ihm fehle nichts.",
+    "外面一直在下雨。": "Draußen regnet es die ganze Zeit.",
+    "你老看手机！": "Ständig schaust du aufs Handy!",
+    "欣怡很担心爷爷。": "Xinyi macht sich große Sorgen um Opa.",
+    "别着急！": "Immer mit der Ruhe!",
+    "谢谢你们的关心！": "Danke, dass ihr an mich denkt!",
+    "奶奶每天照顾爷爷。": "Oma pflegt Opa jeden Tag.",
+    "爷爷想回家，可是医生不同意。": "Opa will nach Hause, aber der Arzt ist dagegen.",
+    "先吃饭，然后去公园。": "Erst essen wir, dann gehen wir in den Park.",
+    "以后再说。": "Darüber reden wir später.",
+    "我收到了你的邮件。": "Ich habe deine E-Mail bekommen.",
+    "欣怡去医院接爷爷。": "Xinyi holt Opa im Krankenhaus ab."
   }
 }

@@ -1295,6 +1295,448 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-g35",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 219",
+      "title": "Passiv ohne Täter: 爷爷被送到医院了",
+      "summary": "Bei 被 (bèi) muss nicht dastehen, wer es getan hat: 爷爷被送到医院了。 Opa ist ins Krankenhaus gebracht worden.",
+      "explain": [
+        "被 steht dann direkt vor dem Verb. Das sagt man, wenn es nicht wichtig ist, wer es war, oder wenn es jeder weiß: 韦医生被叫走了。 Doktor Weber ist weggerufen worden.",
+        "Hinter dem Verb steht, wohin es geht oder was dabei herauskommt: 送到医院 „ins Krankenhaus bringen“, 叫走 „wegrufen“, 拿走 „wegnehmen“.",
+        "Vorn steht, mit wem oder womit etwas geschieht, auch eine Person. Wie bei 被人 klingt oft mit, dass es unangenehm oder unerwartet war."
+      ],
+      "patterns": [
+        {
+          "form": "Person / Ding + 被 + Verb + 到 + Ort",
+          "de": "wird irgendwohin gebracht: 被送到医院"
+        },
+        {
+          "form": "Person / Ding + 被 + Verb + Ergebnis",
+          "de": "wird weg-…, zu-…: 被叫走, 被拿走"
+        }
+      ],
+      "examples": [
+        "h3-l14-s08",
+        "h3-l14-s09"
+      ],
+      "pitfalls": [
+        "Auch ohne Täter steht das Verb nicht allein: 爷爷被送到医院了, nicht 爷爷被送了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g36",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 167, 166",
+      "title": "Schon wieder und immer: 又, 总是, 一直",
+      "summary": "又 (yòu) heißt „(schon) wieder“ bei Geschehenem, 总是 (zǒngshì) „immer, jedes Mal“, 一直 (yìzhí) „die ganze Zeit, ohne Pause“.",
+      "explain": [
+        "又 steht vor dem Verb, meist mit 了 am Ende: 爷爷又发烧了。 Opa hat wieder Fieber. Oft klingt Ärger mit: 浩然又迟到了！",
+        "总是 sagt, dass etwas jedes Mal so ist, wie eine Gewohnheit: 爷爷总是说他没事。 Opa sagt immer, ihm fehle nichts. Im Gespräch hört man dafür auch 老 (lǎo), oft mit Ärger: 他老迟到。",
+        "一直 sagt, dass etwas ohne Unterbrechung andauert: 欣怡一直在医院。 Xinyi ist die ganze Zeit im Krankenhaus. Vor einer Richtung kennst du es als „immer geradeaus“: 一直往前走。"
+      ],
+      "patterns": [
+        {
+          "form": "又 + Verb + 了",
+          "de": "schon wieder (geschehen)"
+        },
+        {
+          "form": "总是 + Verb / Adjektiv",
+          "de": "immer, jedes Mal"
+        },
+        {
+          "form": "一直 + Verb / 在 + Ort",
+          "de": "die ganze Zeit, ununterbrochen"
+        }
+      ],
+      "examples": [
+        "h3-l14-s22",
+        "h3-l14-s23",
+        "h3-l14-s24",
+        "h3-l14-s25"
+      ],
+      "pitfalls": [
+        "Was noch einmal geschehen soll, sagt man mit 再: 明天再来吧。 又 steht für Geschehenes.",
+        "总是 heißt „jedes Mal wieder“, 一直 „ohne Pause“: 外面一直在下雨 „draußen regnet es ununterbrochen“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g37",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 215, 217, 218, 219",
+      "title": "Gegenüberstellung: 把 oder 被?",
+      "summary": "Dieselbe Handlung aus zwei Blickwinkeln: Mit 把 steht vorn, wer handelt, mit 被 das, womit etwas geschieht.",
+      "explain": [
+        "Welcher Satz passt, hängt davon ab, wovon du erzählst: von jemandem und was er getan hat, oder von einem Ding oder einer Person und was damit geschehen ist.",
+        "Bei 被 darf der Täter fehlen: 爷爷被送到医院了 sagt nur, was mit Opa geschah."
+      ],
+      "patterns": [
+        {
+          "form": "Täter + 把 + Ding + Verb …",
+          "de": "Was hat jemand getan?"
+        },
+        {
+          "form": "Ding + 被 (+ Täter) + Verb …",
+          "de": "Was ist damit geschehen?"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "把",
+            "text": "Vorn steht, wer handelt: Was hat Haoran getan?",
+            "sentence": "h3-l14-s29"
+          },
+          {
+            "label": "被",
+            "text": "Vorn steht der Apfel: Was ist mit ihm geschehen? Wer es war, steht nach 被.",
+            "sentence": "h3-l14-s30"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Opa sucht seinen Apfel. Haoran hat ihn gegessen.",
+            "answer": "h3-l14-s30",
+            "wrong": [
+              "h3-l14-s31"
+            ],
+            "why": "Opas Apfel ist weg, und Haoran war es: Der Apfel steht vorn, Haoran nach 被."
+          },
+          {
+            "situation": "Haoran sucht seinen Apfel. Opa hat ihn gegessen.",
+            "answer": "h3-l14-s31",
+            "wrong": [
+              "h3-l14-s30"
+            ],
+            "why": "Opa hat gehandelt: 爷爷 steht vorn, und 把 holt Haorans Apfel vor das Verb."
+          }
+        ],
+        "reshape": [
+          {
+            "from": "h3-l14-s29",
+            "to": "h3-l14-s30",
+            "task": "Sag es mit 被."
+          },
+          {
+            "from": "h3-l14-s32",
+            "to": "h3-l14-s08",
+            "task": "Sag es mit 被, ohne zu sagen, wer es war."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g38",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 152, 169",
+      "title": "Müssen, sollen, brauchen: 需要, 应该, 得 (děi)",
+      "summary": "需要 (xūyào) heißt „brauchen, nötig sein“, 应该 (yīnggāi) „sollen, sollte“ und 得 (děi) „müssen“ im Gespräch. 必须 kennst du als strenges „müssen“.",
+      "explain": [
+        "需要 steht vor einem Nomen oder einem Verb: 爷爷需要休息。 Opa braucht Ruhe. 医生说爷爷需要吃药。 Der Arzt sagt, Opa muss Medikamente nehmen.",
+        "应该 gibt einen Rat oder sagt, was richtig ist: 你应该多喝水。 Du solltest viel trinken. 多 vor dem Verb heißt dabei „viel, mehr“: 多休息 „sich viel ausruhen“.",
+        "得 (děi) ist das „müssen“ des Alltags, wenn die Lage es verlangt: 爷爷得在医院住几天。 Strenger klingt 必须 „unbedingt müssen, ohne Ausnahme“. „Nicht müssen“ heißt 不用 oder 不需要."
+      ],
+      "patterns": [
+        {
+          "form": "需要 + Nomen / Verb",
+          "de": "brauchen; nötig sein"
+        },
+        {
+          "form": "应该 + Verb",
+          "de": "sollen, sollte (Rat)"
+        },
+        {
+          "form": "得 (děi) + Verb",
+          "de": "müssen (im Alltag)"
+        },
+        {
+          "form": "多 + Verb",
+          "de": "viel, mehr: 多喝水"
+        }
+      ],
+      "examples": [
+        "h3-l15-s01",
+        "h3-l15-s02",
+        "h3-l15-s03",
+        "h3-l15-s04"
+      ],
+      "pitfalls": [
+        "得 (děi) verneint man nicht mit 不: „Du musst nicht“ heißt 你不用 …",
+        "Dasselbe Zeichen steht als leichtes de in 跑得快 (pǎo de kuài): ein anderes Wort."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g39",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 169",
+      "title": "Bestimmt und anscheinend: 一定, 好像",
+      "summary": "一定 (yídìng) heißt „bestimmt“ oder „unbedingt“, 好像 (hǎoxiàng) „anscheinend, es scheint“. Beide stehen vor dem Verb oder Adjektiv.",
+      "explain": [
+        "一定 sagt, dass man sich sicher ist: 你一定很累吧？ Du bist bestimmt sehr müde, oder? Bei einem Versprechen heißt es „ganz bestimmt“: 我明天一定来看你。",
+        "一定要 heißt „unbedingt müssen“: 爷爷一定要吃药。 Verneint heißt 不一定 „nicht unbedingt, vielleicht nicht“: 我明天不一定有时间。",
+        "好像 gibt einen Eindruck wieder, ohne dass man sicher ist: 爷爷好像好多了。 看来 steht dagegen meist vorn und zieht einen Schluss aus dem, was man sieht: 看来他今天不来了。"
+      ],
+      "patterns": [
+        {
+          "form": "一定 + Verb / Adjektiv",
+          "de": "bestimmt"
+        },
+        {
+          "form": "一定要 + Verb",
+          "de": "unbedingt müssen"
+        },
+        {
+          "form": "不一定",
+          "de": "nicht unbedingt, vielleicht nicht"
+        },
+        {
+          "form": "好像 + Verb / Adjektiv",
+          "de": "anscheinend, es scheint"
+        }
+      ],
+      "examples": [
+        "h3-l15-s16",
+        "h3-l15-s17",
+        "h3-l15-s18",
+        "h3-l15-s19"
+      ],
+      "pitfalls": [
+        "不一定 heißt nicht „bestimmt nicht“. Das wäre 一定不: 我一定不迟到。"
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g40",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 198",
+      "title": "Vorher und nachher: 吃饭以前, 睡觉前",
+      "summary": "以前 (yǐqián) heißt „vor, bevor“, 以后 (yǐhòu) „nach, nachdem“. Sie stehen hinter dem Ereignis: 吃饭以前 „vor dem Essen“, 下班以后 „nach der Arbeit“.",
+      "explain": [
+        "Wie eine Zeitangabe steht das Ganze vorn, vor oder nach dem Subjekt: 吃饭以前，爷爷得吃药。 Kürzer sagt man nur 前 oder 后: 睡觉前 „vor dem Schlafen“, 下班后 „nach der Arbeit“.",
+        "Hinter einer Dauer heißt 以后 „… später, in …“: 三天以后 „drei Tage später, in drei Tagen“.",
+        "Allein heißen sie „früher“ und „künftig, später“: 爷爷以前很少生病。 Früher war Opa selten krank. 以后别喝那么多咖啡了。 Trink künftig nicht mehr so viel Kaffee."
+      ],
+      "patterns": [
+        {
+          "form": "Ereignis + 以前 / 前",
+          "de": "vor …, bevor …"
+        },
+        {
+          "form": "Ereignis + 以后 / 后",
+          "de": "nach …, nachdem …"
+        },
+        {
+          "form": "Dauer + 以后",
+          "de": "… später, in …"
+        },
+        {
+          "form": "以前 / 以后 + Satz",
+          "de": "früher / künftig"
+        }
+      ],
+      "examples": [
+        "h3-l15-s29",
+        "h3-l15-s30",
+        "h3-l15-s31",
+        "h3-l15-s32",
+        "h3-l15-s33"
+      ],
+      "pitfalls": [
+        "Erst das Ereignis, dann 以前 oder 以后: 吃饭以后 „nach dem Essen“. 以后吃饭 hieße „künftig essen“.",
+        "然后 „dann“ verbindet zwei Schritte nacheinander (先 …，然后 …). 以后 steht hinter einem Ereignis oder einer Zeit."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g41",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 202, 203",
+      "title": "Gesund sein ist das Wichtigste: 身体健康最重要",
+      "summary": "Vorn kann statt eines Nomens auch eine Handlung oder ein kleiner Satz stehen, dahinter die Wertung: 照顾老人很累。 Alte Menschen zu pflegen ist anstrengend.",
+      "explain": [
+        "Das Verb mit seinem Objekt steht vorn wie ein Nomen: 关心别人很重要。 Es ist wichtig, an andere zu denken. 多休息比较好。 Es ist besser, sich viel auszuruhen.",
+        "Auch ein kleiner Satz kann vorn stehen: 身体健康最重要。 Gesund zu sein ist das Wichtigste, wörtlich: Der Körper ist gesund, das ist am wichtigsten.",
+        "Im Deutschen braucht man dafür „zu“, „dass“ oder „es“. Im Chinesischen folgt die Wertung direkt."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + Objekt + Wertung",
+          "de": "etwas zu tun ist …: 照顾老人很累"
+        },
+        {
+          "form": "kleiner Satz + Wertung",
+          "de": "dass … ist …: 身体健康最重要"
+        }
+      ],
+      "examples": [
+        "h3-l16-s08",
+        "h3-l16-s09"
+      ],
+      "pitfalls": [
+        "Erst die Handlung, dann die Wertung: 多休息比较好, nicht 比较好多休息."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g42",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Besuch im Krankenhaus",
+      "summary": "Im Krankenhaus gibt es feste Besuchszeiten, und Ärzte raten, was man mitbringt und wie lange man bleibt.",
+      "explain": [
+        "Im Pekinger Krankenhaus Ditan etwa darf man von 15 bis 17 Uhr kommen, höchstens zwei Besucher auf einmal. Ärzte raten, nicht länger als eine halbe Stunde zu bleiben, leise zu sprechen und nicht über die Krankheit zu reden.",
+        "Statt Blumen empfehlen sie Obst wie Äpfel oder Bananen. Stark duftende Blumen können Kranken schaden, etwa bei Asthma mit Pollenallergie.",
+        "Birnen gelten beim Krankenbesuch als unhöflich: 梨 (lí) „Birne“ klingt wie 离 (lí) „weggehen“. Äpfel dagegen gelten als die sicherste Wahl, denn 苹 (píng) klingt wie 平 in 平安 (píng’ān) „Frieden, Sicherheit“."
+      ],
+      "patterns": [
+        {
+          "form": "去医院看 + Person",
+          "de": "jemanden im Krankenhaus besuchen"
+        },
+        {
+          "form": "探视时间 (tànshì shíjiān)",
+          "de": "Besuchszeit im Krankenhaus"
+        },
+        {
+          "form": "平安 (píng’ān)",
+          "de": "Frieden, Sicherheit; wohlbehalten"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g43",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 236, 178",
+      "title": "Obwohl …, aber: 虽然 … 可是 …",
+      "summary": "可是 (kěshì) heißt wie 但是 „aber“ und klingt etwas mehr nach Gespräch. Mit 虽然 davor: 虽然 …，可是 … „zwar …, aber …“.",
+      "explain": [
+        "虽然 … 但是 … kennst du schon. 可是 steht genauso am Anfang des zweiten Teils: 房间虽然不大，可是很干净。 Das Zimmer ist zwar nicht groß, aber sehr sauber.",
+        "可是 geht auch ohne 虽然, oft wenn etwas anders kommt als gewünscht: 爷爷想回家，可是医生不同意。 Opa will nach Hause, aber der Arzt ist dagegen.",
+        "虽然 steht vor oder nach dem Subjekt: 虽然爷爷好多了 oder 爷爷虽然好多了. Nach 可是 steht oft 还 (hái) „trotzdem noch“: 虽然爷爷好多了，可是他还得住院。"
+      ],
+      "patterns": [
+        {
+          "form": "虽然 …，可是 …",
+          "de": "zwar …, aber …; obwohl …"
+        },
+        {
+          "form": "…，可是 …",
+          "de": "…, aber …"
+        }
+      ],
+      "examples": [
+        "h3-l16-s23",
+        "h3-l16-s24",
+        "h3-l16-s25"
+      ],
+      "pitfalls": [
+        "Im Deutschen reicht „obwohl“ allein. Im Chinesischen steht trotzdem 可是 oder 但是 im zweiten Teil."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g44",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 242",
+      "title": "Kaum …, schon: 吃了药就好多了",
+      "summary": "Verb + 了 … + 就 + Verb: Ist das Erste geschehen, folgt gleich das Zweite. 爷爷吃了药就好多了。 Nachdem Opa die Medikamente genommen hatte, ging es ihm gleich viel besser.",
+      "explain": [
+        "了 steht hinter dem ersten Verb und sagt, dass es erledigt ist. 就 steht vor dem zweiten Verb: Dann geht es gleich weiter. Das Subjekt steht einmal vorn: 我下了班就去接你。 Gleich nach der Arbeit hole ich dich ab.",
+        "Das geht für Geschehenes und für Pläne. Bei getrennten Wörtern steht 了 in der Mitte: 下了班, 出了院 (chū le yuàn).",
+        "Ähnlich ist 一 … 就 … „sobald“. Mit 了 … 就 erzählt man eher Schritte nacheinander: 欣怡接了电话就去了医院。"
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 了 (+ Objekt) + 就 + Verb",
+          "de": "nachdem …, gleich …; kaum …, schon …"
+        }
+      ],
+      "examples": [
+        "h3-l17-s08",
+        "h3-l17-s09",
+        "h3-l17-s10"
+      ],
+      "pitfalls": [
+        "就 steht nach dem Subjekt, nie davor: 我下了班就去, nicht 下了班就我去."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g45",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 156",
+      "title": "Wer auch immer: 谁都, 哪儿都没去",
+      "summary": "Fragewort + 都 heißt „jeder, alles, überall“: 谁都可以来 „jeder darf kommen“. Mit 不 oder 没 heißt es „niemand, nichts, nirgends“.",
+      "explain": [
+        "Das Fragewort steht vor 都 und dem Verb: 这件事谁都知道 „das weiß jeder“, 爷爷现在什么都想吃 „Opa will jetzt alles essen“.",
+        "Mit 不 oder 没 nach 都 wird es ganz verneint: 爷爷在医院哪儿都没去。 Im Krankenhaus ist Opa nirgendwohin gegangen. Ohne 都 heißt 我不想吃什么 nur „nichts Besonderes“, 我什么都不想吃 dagegen „gar nichts“.",
+        "Zweimal dasselbe Fragewort heißt „was auch immer …, das …“: 你想吃什么就吃什么吧。 Iss einfach, was du möchtest. 就 verbindet die beiden Teile."
+      ],
+      "patterns": [
+        {
+          "form": "谁 / 什么 / 哪儿 + 都 + Verb",
+          "de": "jeder, alles, überall"
+        },
+        {
+          "form": "谁 / 什么 / 哪儿 + 都 + 不 / 没 + Verb",
+          "de": "niemand, nichts, nirgends"
+        },
+        {
+          "form": "… 什么 就 … 什么",
+          "de": "was auch immer …, das …"
+        }
+      ],
+      "examples": [
+        "h3-l17-s23",
+        "h3-l17-s24",
+        "h3-l17-s25",
+        "h3-l17-s26"
+      ],
+      "pitfalls": [
+        "Das Fragewort steht vor dem Verb: 我什么都吃, nicht 我吃什么都."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

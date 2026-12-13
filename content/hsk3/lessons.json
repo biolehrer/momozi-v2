@@ -3452,6 +3452,978 @@
           "after": "h3-st03"
         }
       ]
+    },
+    {
+      "id": "h3-u04",
+      "title": "Opa im Krankenhaus",
+      "icon": "house",
+      "goal": "Du lernst, über Krankheit und den Rat des Arztes zu sprechen, Kranke zu besuchen, Sorge auszudrücken und zu trösten.",
+      "lessons": [
+        {
+          "id": "h3-l14",
+          "title": "Wieder Fieber",
+          "goal": "Du kannst über Krankheit sprechen, sagen, was jemandem geschehen ist, und mit 又 und 总是 Wiederholungen ausdrücken.",
+          "scene": "Xinyis Opa hat wieder Fieber und ist in Pauls Krankenhaus gebracht worden.",
+          "kind": "neu",
+          "words": [
+            "病人|bing4 ren2",
+            "住院|zhu4 yuan4",
+            "发烧|fa1 shao1",
+            "检查|jian3 cha2",
+            "发生|fa1 sheng1",
+            "担心|dan1 xin1",
+            "好像|hao3 xiang4",
+            "又|you4",
+            "总是|zong3 shi4"
+          ],
+          "grammar": [
+            "h3-g35",
+            "h3-g36",
+            "h3-g37"
+          ],
+          "sentences": [
+            "h3-l14-s01",
+            "h3-l14-s02",
+            "h3-l14-s03",
+            "h3-l14-s04",
+            "h3-l14-s08",
+            "h3-l14-s09",
+            "h3-l14-s10",
+            "h3-l14-s11",
+            "h3-l14-s15",
+            "h3-l14-s16",
+            "h3-l14-s17",
+            "h3-l14-s18",
+            "h3-l14-s22",
+            "h3-l14-s23",
+            "h3-l14-s24",
+            "h3-l14-s25",
+            "h3-l14-s29",
+            "h3-l14-s30",
+            "h3-l14-s31",
+            "h3-l14-s32"
+          ],
+          "practice": [
+            "h3-l14-s05",
+            "h3-l14-s06",
+            "h3-l14-s07",
+            "h3-l14-s12",
+            "h3-l14-s13",
+            "h3-l14-s14",
+            "h3-l14-s19",
+            "h3-l14-s20",
+            "h3-l14-s21",
+            "h3-l14-s26",
+            "h3-l14-s27",
+            "h3-l14-s28",
+            "h3-l14-s33",
+            "h3-l14-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l14-v01",
+            "h3-l14-v02",
+            "h3-l14-v03",
+            "h3-l14-v04",
+            "h3-l14-v05",
+            "h3-l14-v06",
+            "h3-l14-v07",
+            "h3-l14-v08",
+            "h3-l14-v09"
+          ],
+          "write": [
+            "总是|zong3 shi4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l14-s22",
+              "gap": 1,
+              "wrong": [
+                "再|zai4",
+                "被|bei4"
+              ]
+            },
+            {
+              "s": "h3-l14-s08",
+              "gap": 1,
+              "wrong": [
+                "把|ba3",
+                "从|cong2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "病人|bing4 ren2",
+                "住院|zhu4 yuan4",
+                "发烧|fa1 shao1"
+              ],
+              "sentences": [
+                "h3-l14-s01",
+                "h3-l14-s02",
+                "h3-l14-s03",
+                "h3-l14-s04"
+              ],
+              "practice": [
+                "h3-l14-s05",
+                "h3-l14-s06",
+                "h3-l14-s07"
+              ],
+              "variants": [
+                "h3-l14-v01",
+                "h3-l14-v02"
+              ]
+            },
+            {
+              "words": [
+                "检查|jian3 cha2",
+                "发生|fa1 sheng1"
+              ],
+              "grammar": [
+                "h3-g35"
+              ],
+              "sentences": [
+                "h3-l14-s08",
+                "h3-l14-s09",
+                "h3-l14-s10",
+                "h3-l14-s11"
+              ],
+              "practice": [
+                "h3-l14-s12",
+                "h3-l14-s13",
+                "h3-l14-s14"
+              ],
+              "variants": [
+                "h3-l14-v03",
+                "h3-l14-v04"
+              ]
+            },
+            {
+              "words": [
+                "担心|dan1 xin1",
+                "好像|hao3 xiang4"
+              ],
+              "sentences": [
+                "h3-l14-s15",
+                "h3-l14-s16",
+                "h3-l14-s17",
+                "h3-l14-s18"
+              ],
+              "practice": [
+                "h3-l14-s19",
+                "h3-l14-s20",
+                "h3-l14-s21"
+              ],
+              "variants": [
+                "h3-l14-v05",
+                "h3-l14-v06"
+              ]
+            },
+            {
+              "words": [
+                "又|you4",
+                "总是|zong3 shi4"
+              ],
+              "grammar": [
+                "h3-g36"
+              ],
+              "sentences": [
+                "h3-l14-s22",
+                "h3-l14-s23",
+                "h3-l14-s24",
+                "h3-l14-s25"
+              ],
+              "practice": [
+                "h3-l14-s26",
+                "h3-l14-s27",
+                "h3-l14-s28"
+              ],
+              "variants": [
+                "h3-l14-v07",
+                "h3-l14-v08"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g37"
+              ],
+              "sentences": [
+                "h3-l14-s29",
+                "h3-l14-s30",
+                "h3-l14-s31",
+                "h3-l14-s32"
+              ],
+              "practice": [
+                "h3-l14-s33",
+                "h3-l14-s34"
+              ],
+              "variants": [
+                "h3-l14-v09"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l15",
+          "title": "Was der Arzt sagt",
+          "goal": "Du kannst sagen, was jemand braucht und tun sollte, Rat geben und über vorher und nachher sprechen.",
+          "scene": "Paul erklärt Xinyi, was ihr Opa jetzt braucht.",
+          "kind": "neu",
+          "words": [
+            "需要|xu1 yao4",
+            "应该|ying1 gai1",
+            "得|dei3",
+            "健康|jian4 kang1",
+            "最好|zui4 hao3",
+            "一定|yi2 ding4",
+            "愿意|yuan4 yi4",
+            "以前|yi3 qian2",
+            "以后|yi3 hou4"
+          ],
+          "grammar": [
+            "h3-g38",
+            "h3-g39",
+            "h3-g40"
+          ],
+          "sentences": [
+            "h3-l15-s01",
+            "h3-l15-s02",
+            "h3-l15-s03",
+            "h3-l15-s04",
+            "h3-l15-s09",
+            "h3-l15-s10",
+            "h3-l15-s11",
+            "h3-l15-s12",
+            "h3-l15-s16",
+            "h3-l15-s17",
+            "h3-l15-s18",
+            "h3-l15-s19",
+            "h3-l15-s23",
+            "h3-l15-s24",
+            "h3-l15-s25",
+            "h3-l15-s26",
+            "h3-l15-s29",
+            "h3-l15-s30",
+            "h3-l15-s31",
+            "h3-l15-s32",
+            "h3-l15-s33",
+            "h3-l15-s37",
+            "h3-l15-s38"
+          ],
+          "practice": [
+            "h3-l15-s05",
+            "h3-l15-s06",
+            "h3-l15-s07",
+            "h3-l15-s08",
+            "h3-l15-s13",
+            "h3-l15-s14",
+            "h3-l15-s15",
+            "h3-l15-s20",
+            "h3-l15-s21",
+            "h3-l15-s22",
+            "h3-l15-s27",
+            "h3-l15-s28",
+            "h3-l15-s34",
+            "h3-l15-s35",
+            "h3-l15-s36",
+            "h3-l15-s39",
+            "h3-l15-s40",
+            "h3-l15-s41"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l15-v01",
+            "h3-l15-v02",
+            "h3-l15-v03",
+            "h3-l15-v04",
+            "h3-l15-v05",
+            "h3-l15-v06",
+            "h3-l15-v07",
+            "h3-l15-v08",
+            "h3-l15-v09",
+            "h3-l15-v10"
+          ],
+          "write": [
+            "应该|ying1 gai1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l15-s03",
+              "gap": 1,
+              "wrong": [
+                "的|de5",
+                "地|de5"
+              ]
+            },
+            {
+              "s": "h3-l15-s24",
+              "gap": 2,
+              "wrong": [
+                "必须|bi4 xu1",
+                "得|dei3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "需要|xu1 yao4",
+                "应该|ying1 gai1",
+                "得|dei3"
+              ],
+              "grammar": [
+                "h3-g38"
+              ],
+              "sentences": [
+                "h3-l15-s01",
+                "h3-l15-s02",
+                "h3-l15-s03",
+                "h3-l15-s04"
+              ],
+              "practice": [
+                "h3-l15-s05",
+                "h3-l15-s06",
+                "h3-l15-s07",
+                "h3-l15-s08"
+              ]
+            },
+            {
+              "words": [
+                "健康|jian4 kang1",
+                "最好|zui4 hao3"
+              ],
+              "sentences": [
+                "h3-l15-s09",
+                "h3-l15-s10",
+                "h3-l15-s11",
+                "h3-l15-s12"
+              ],
+              "practice": [
+                "h3-l15-s13",
+                "h3-l15-s14",
+                "h3-l15-s15"
+              ],
+              "variants": [
+                "h3-l15-v01",
+                "h3-l15-v02",
+                "h3-l15-v03"
+              ]
+            },
+            {
+              "words": [
+                "一定|yi2 ding4"
+              ],
+              "grammar": [
+                "h3-g39"
+              ],
+              "sentences": [
+                "h3-l15-s16",
+                "h3-l15-s17",
+                "h3-l15-s18",
+                "h3-l15-s19"
+              ],
+              "practice": [
+                "h3-l15-s20",
+                "h3-l15-s21",
+                "h3-l15-s22"
+              ],
+              "variants": [
+                "h3-l15-v04",
+                "h3-l15-v05"
+              ]
+            },
+            {
+              "words": [
+                "愿意|yuan4 yi4"
+              ],
+              "sentences": [
+                "h3-l15-s23",
+                "h3-l15-s24",
+                "h3-l15-s25",
+                "h3-l15-s26"
+              ],
+              "practice": [
+                "h3-l15-s27",
+                "h3-l15-s28"
+              ],
+              "variants": [
+                "h3-l15-v06",
+                "h3-l15-v07",
+                "h3-l15-v08"
+              ]
+            },
+            {
+              "words": [
+                "以前|yi3 qian2",
+                "以后|yi3 hou4"
+              ],
+              "grammar": [
+                "h3-g40"
+              ],
+              "sentences": [
+                "h3-l15-s29",
+                "h3-l15-s30",
+                "h3-l15-s31",
+                "h3-l15-s32",
+                "h3-l15-s33"
+              ],
+              "practice": [
+                "h3-l15-s34",
+                "h3-l15-s35",
+                "h3-l15-s36"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l15-s37",
+                "h3-l15-s38"
+              ],
+              "practice": [
+                "h3-l15-s39",
+                "h3-l15-s40",
+                "h3-l15-s41"
+              ],
+              "variants": [
+                "h3-l15-v09",
+                "h3-l15-v10"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-tr04",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Wieder Fieber“ und „Was der Arzt sagt“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l16",
+          "title": "Besuch am Krankenbett",
+          "goal": "Du kannst Kranke besuchen, Sorge und Trost ausdrücken, sagen, was am wichtigsten ist, und mit 虽然 … 可是 abwägen.",
+          "scene": "Lena, Xinyi und Haoran besuchen Opa mit Obst. Er will lieber nach Hause.",
+          "kind": "neu",
+          "words": [
+            "香蕉|xiang1 jiao1",
+            "新鲜|xin1 xian1",
+            "老人|lao3 ren2",
+            "关心|guan1 xin1",
+            "照顾|zhao4 gu4",
+            "放心|fang4 xin1",
+            "心里|xin1 li3",
+            "声音|sheng1 yin1",
+            "身边|shen1 bian1",
+            "可是|ke3 shi4"
+          ],
+          "grammar": [
+            "h3-g41",
+            "h3-g42",
+            "h3-g43"
+          ],
+          "sentences": [
+            "h3-l16-s01",
+            "h3-l16-s02",
+            "h3-l16-s03",
+            "h3-l16-s04",
+            "h3-l16-s08",
+            "h3-l16-s09",
+            "h3-l16-s10",
+            "h3-l16-s11",
+            "h3-l16-s16",
+            "h3-l16-s17",
+            "h3-l16-s18",
+            "h3-l16-s19",
+            "h3-l16-s23",
+            "h3-l16-s24",
+            "h3-l16-s25",
+            "h3-l16-s26",
+            "h3-l16-s27",
+            "h3-l16-s31",
+            "h3-l16-s32"
+          ],
+          "practice": [
+            "h3-l16-s05",
+            "h3-l16-s06",
+            "h3-l16-s07",
+            "h3-l16-s12",
+            "h3-l16-s13",
+            "h3-l16-s14",
+            "h3-l16-s15",
+            "h3-l16-s20",
+            "h3-l16-s21",
+            "h3-l16-s22",
+            "h3-l16-s28",
+            "h3-l16-s29",
+            "h3-l16-s30",
+            "h3-l16-s33",
+            "h3-l16-s34",
+            "h3-l16-s35"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l16-v01",
+            "h3-l16-v02",
+            "h3-l16-v03",
+            "h3-l16-v04",
+            "h3-l16-v05",
+            "h3-l16-v06",
+            "h3-l16-v07",
+            "h3-l16-v08"
+          ],
+          "write": [
+            "香蕉|xiang1 jiao1",
+            "声音|sheng1 yin1",
+            "礼物|li3 wu4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l16-s10",
+              "gap": 3,
+              "wrong": [
+                "新鲜|xin1 xian1",
+                "健康|jian4 kang1"
+              ]
+            },
+            {
+              "s": "h3-l16-s23",
+              "gap": 0,
+              "wrong": [
+                "因为|yin1 wei4",
+                "如果|ru2 guo3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "香蕉|xiang1 jiao1",
+                "新鲜|xin1 xian1"
+              ],
+              "sentences": [
+                "h3-l16-s01",
+                "h3-l16-s02",
+                "h3-l16-s03",
+                "h3-l16-s04"
+              ],
+              "practice": [
+                "h3-l16-s05",
+                "h3-l16-s06",
+                "h3-l16-s07"
+              ],
+              "variants": [
+                "h3-l16-v01",
+                "h3-l16-v02"
+              ]
+            },
+            {
+              "words": [
+                "老人|lao3 ren2",
+                "关心|guan1 xin1",
+                "照顾|zhao4 gu4"
+              ],
+              "grammar": [
+                "h3-g41"
+              ],
+              "sentences": [
+                "h3-l16-s08",
+                "h3-l16-s09",
+                "h3-l16-s10",
+                "h3-l16-s11"
+              ],
+              "practice": [
+                "h3-l16-s12",
+                "h3-l16-s13",
+                "h3-l16-s14",
+                "h3-l16-s15"
+              ]
+            },
+            {
+              "words": [
+                "放心|fang4 xin1",
+                "心里|xin1 li3"
+              ],
+              "grammar": [
+                "h3-g42"
+              ],
+              "sentences": [
+                "h3-l16-s16",
+                "h3-l16-s17",
+                "h3-l16-s18",
+                "h3-l16-s19"
+              ],
+              "practice": [
+                "h3-l16-s20",
+                "h3-l16-s21",
+                "h3-l16-s22"
+              ],
+              "variants": [
+                "h3-l16-v03",
+                "h3-l16-v04"
+              ]
+            },
+            {
+              "words": [
+                "声音|sheng1 yin1",
+                "身边|shen1 bian1",
+                "可是|ke3 shi4"
+              ],
+              "grammar": [
+                "h3-g43"
+              ],
+              "sentences": [
+                "h3-l16-s23",
+                "h3-l16-s24",
+                "h3-l16-s25",
+                "h3-l16-s26",
+                "h3-l16-s27"
+              ],
+              "practice": [
+                "h3-l16-s28",
+                "h3-l16-s29",
+                "h3-l16-s30"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l16-s31",
+                "h3-l16-s32"
+              ],
+              "practice": [
+                "h3-l16-s33",
+                "h3-l16-s34",
+                "h3-l16-s35"
+              ],
+              "variants": [
+                "h3-l16-v05",
+                "h3-l16-v06",
+                "h3-l16-v07",
+                "h3-l16-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l17",
+          "title": "Wieder zu Hause",
+          "goal": "Du kannst sagen, wie sich jemand fühlt, erzählen, was danach gleich geschah, und mit 谁都 und 什么都 alle und alles meinen.",
+          "scene": "Opa darf nach Hause. Xinyi holt ihn ab, und er erzählt vom Krankenhaus.",
+          "kind": "neu",
+          "words": [
+            "出院|chu1 yuan4",
+            "接|jie1",
+            "终于|zhong1 yu2",
+            "开心|kai1 xin1",
+            "感到|gan3 dao4",
+            "害怕|hai4 pa4",
+            "差不多|cha4 bu5 duo1"
+          ],
+          "grammar": [
+            "h3-g44",
+            "h3-g45"
+          ],
+          "sentences": [
+            "h3-l17-s01",
+            "h3-l17-s02",
+            "h3-l17-s03",
+            "h3-l17-s04",
+            "h3-l17-s08",
+            "h3-l17-s09",
+            "h3-l17-s10",
+            "h3-l17-s11",
+            "h3-l17-s12",
+            "h3-l17-s16",
+            "h3-l17-s17",
+            "h3-l17-s18",
+            "h3-l17-s19",
+            "h3-l17-s23",
+            "h3-l17-s24",
+            "h3-l17-s25",
+            "h3-l17-s26",
+            "h3-l17-s30",
+            "h3-l17-s31"
+          ],
+          "practice": [
+            "h3-l17-s05",
+            "h3-l17-s06",
+            "h3-l17-s07",
+            "h3-l17-s13",
+            "h3-l17-s14",
+            "h3-l17-s15",
+            "h3-l17-s20",
+            "h3-l17-s21",
+            "h3-l17-s22",
+            "h3-l17-s27",
+            "h3-l17-s28",
+            "h3-l17-s29",
+            "h3-l17-s32",
+            "h3-l17-s33",
+            "h3-l17-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l17-v01",
+            "h3-l17-v02",
+            "h3-l17-v03",
+            "h3-l17-v04",
+            "h3-l17-v05",
+            "h3-l17-v06",
+            "h3-l17-v07",
+            "h3-l17-v08"
+          ],
+          "write": [
+            "差不多|cha4 bu5 duo1",
+            "害怕|hai4 pa4",
+            "又|you4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l17-s02",
+              "gap": 3,
+              "wrong": [
+                "开|kai1",
+                "发|fa1"
+              ]
+            },
+            {
+              "s": "h3-l17-s26",
+              "gap": 4,
+              "wrong": [
+                "都|dou1",
+                "也|ye3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "出院|chu1 yuan4",
+                "接|jie1",
+                "终于|zhong1 yu2"
+              ],
+              "sentences": [
+                "h3-l17-s01",
+                "h3-l17-s02",
+                "h3-l17-s03",
+                "h3-l17-s04"
+              ],
+              "practice": [
+                "h3-l17-s05",
+                "h3-l17-s06",
+                "h3-l17-s07"
+              ],
+              "variants": [
+                "h3-l17-v01",
+                "h3-l17-v02"
+              ]
+            },
+            {
+              "words": [
+                "开心|kai1 xin1",
+                "感到|gan3 dao4"
+              ],
+              "grammar": [
+                "h3-g44"
+              ],
+              "sentences": [
+                "h3-l17-s08",
+                "h3-l17-s09",
+                "h3-l17-s10",
+                "h3-l17-s11",
+                "h3-l17-s12"
+              ],
+              "practice": [
+                "h3-l17-s13",
+                "h3-l17-s14",
+                "h3-l17-s15"
+              ]
+            },
+            {
+              "words": [
+                "害怕|hai4 pa4",
+                "差不多|cha4 bu5 duo1"
+              ],
+              "sentences": [
+                "h3-l17-s16",
+                "h3-l17-s17",
+                "h3-l17-s18",
+                "h3-l17-s19"
+              ],
+              "practice": [
+                "h3-l17-s20",
+                "h3-l17-s21",
+                "h3-l17-s22"
+              ],
+              "variants": [
+                "h3-l17-v03",
+                "h3-l17-v04",
+                "h3-l17-v05"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g45"
+              ],
+              "sentences": [
+                "h3-l17-s23",
+                "h3-l17-s24",
+                "h3-l17-s25",
+                "h3-l17-s26"
+              ],
+              "practice": [
+                "h3-l17-s27",
+                "h3-l17-s28",
+                "h3-l17-s29"
+              ],
+              "variants": [
+                "h3-l17-v06",
+                "h3-l17-v07"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l17-s30",
+                "h3-l17-s31"
+              ],
+              "practice": [
+                "h3-l17-s32",
+                "h3-l17-s33",
+                "h3-l17-s34"
+              ],
+              "variants": [
+                "h3-l17-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-tr04b",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Besuch am Krankenbett“ und „Wieder zu Hause“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-t04",
+          "title": "Test: Opa im Krankenhaus",
+          "goal": "Du zeigst, dass du über Krankheit und Rat sprichst, Kranke besuchst, Sorge und Trost ausdrückst und erzählst, wie es weiterging.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l14-s02",
+            "h3-l14-s08",
+            "h3-l14-s11",
+            "h3-l14-s15",
+            "h3-l14-s22",
+            "h3-l14-s30",
+            "h3-l15-s01",
+            "h3-l15-s03",
+            "h3-l15-s11",
+            "h3-l15-s17",
+            "h3-l15-s25",
+            "h3-l15-s29",
+            "h3-l16-s01",
+            "h3-l16-s08",
+            "h3-l16-s09",
+            "h3-l16-s16",
+            "h3-l16-s24",
+            "h3-l16-s27",
+            "h3-l17-s02",
+            "h3-l17-s03",
+            "h3-l17-s08",
+            "h3-l17-s12",
+            "h3-l17-s19",
+            "h3-l17-s24"
+          ],
+          "write": [
+            "总是|zong3 shi4",
+            "应该|ying1 gai1",
+            "香蕉|xiang1 jiao1",
+            "声音|sheng1 yin1",
+            "礼物|li3 wu4",
+            "差不多|cha4 bu5 duo1",
+            "害怕|hai4 pa4",
+            "又|you4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l14-s02",
+                "h3-l14-s08",
+                "h3-l14-s11",
+                "h3-l14-s15",
+                "h3-l14-s22",
+                "h3-l14-s30",
+                "h3-l15-s01",
+                "h3-l15-s03"
+              ]
+            },
+            {
+              "review": [
+                "h3-l15-s11",
+                "h3-l15-s17",
+                "h3-l15-s25",
+                "h3-l15-s29",
+                "h3-l16-s01",
+                "h3-l16-s08",
+                "h3-l16-s09",
+                "h3-l16-s16"
+              ]
+            },
+            {
+              "review": [
+                "h3-l16-s24",
+                "h3-l16-s27",
+                "h3-l17-s02",
+                "h3-l17-s03",
+                "h3-l17-s08",
+                "h3-l17-s12",
+                "h3-l17-s19",
+                "h3-l17-s24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-tr04-zeichen",
+          "after": "h3-l16"
+        },
+        {
+          "id": "h3-u04-zeichen",
+          "after": "h3-tr04b"
+        }
+      ]
     }
   ]
 }

@@ -68,6 +68,28 @@ describe('checkWordUsage', () => {
     ])
   })
 
+  it('prüft den Zusatz later dort, wo er erscheint: mit dem letzten Wort seiner Zeile', () => {
+    const d = valid()
+    const group = (d.groups as { lines: Record<string, unknown>[] }[])[0]
+    // 对不起 (Lektion 1) und 不好意思 (Lektion 2) teilen sich eine Zeile: Der Zusatz darf 老师 aus Lektion 2 nennen
+    group.lines = [
+      { words: ['对不起|dui4 bu5 qi3', '不好意思|bu4 hao3 yi4 si5'], text: 'Entschuldigung.', later: 'Leichter, auch zu 老师.', cue: 'Entschuldigung' },
+      { words: ['好|hao3'], text: 'Gut.', cue: 'gut' },
+    ]
+    expect(checkWordUsage(FILE, d, ctx).problems).toEqual([])
+    group.lines[0].text = 'Entschuldigung, auch zu 老师.'
+    expect(checkWordUsage(FILE, d, ctx).problems).toEqual([
+      `${FILE}: Karte 对不起: „老师“ in „Entschuldigung, auch zu 老师.…“ nutzt Wörter, die dort noch nicht gelernt sind`,
+    ])
+    group.lines[0].text = 'Entschuldigung.'
+    group.lines[0].later = 'x'.repeat(140)
+    group.lines[1].later = 'Auch gut.'
+    expect(checkWordUsage(FILE, d, ctx).problems).toEqual([
+      `${FILE}: Gruppe entschuldigung Zeile 1: text und later zusammen 156 Zeichen, höchstens 150`,
+      `${FILE}: Gruppe entschuldigung Zeile 2: later nur in Zeilen mit mehreren Wörtern (Zusatz für das Wort, das später dazukommt)`,
+    ])
+  })
+
   it('prüft Form, Wörter und Längen', () => {
     const d = valid()
     d.level = 2

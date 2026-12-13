@@ -268,6 +268,10 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Haorans Computer im Büro ist alt und geht eines Tages nicht an. Die E-Mail an den Chef schickt er mit dem Handy, aber an die falsche Adresse.
 - Die Sitzungen sind zu lang. Haorans Idee: alle Stühle aus dem Sitzungsraum holen. Der Chef beschließt, dass am nächsten Montag keiner sitzt, und die Sitzung ist nach zwanzig Minuten vorbei.
 - Im Juli will Haoran mit Lena und Xinyi verreisen, Xinyi hat dann Ferien. Haoran bittet um Urlaub; was der Chef sagt, erzählt erst die Geschichte nach Lektion 13, wohin die Reise geht, Rolle 6.
+- Rolle 4 (Juni): Xinyis Opa (爷爷) hat wieder Fieber. Xinyis Vater bringt ihn in Pauls Krankenhaus, Paul (韦医生) untersucht ihn. Opa sagt immer, ihm fehle nichts, und will nie ins Krankenhaus; früher war er selten krank. Xinyi ist die ganze Zeit bei ihm, Xinyis Oma pflegt ihn jeden Tag.
+- Pauls Rat: viel Ruhe, viel trinken, besser keinen Kaffee; die Medikamente vor dem Essen. Opa muss ein paar Tage im Krankenhaus bleiben.
+- Lena, Xinyi und Haoran besuchen Opa um drei Uhr nachmittags und bringen Bananen und Äpfel mit; Haoran isst Opas Apfel. Opa will lieber nach Hause, der Arzt ist dagegen.
+- Nach einigen Tagen wird Opa entlassen, Xinyi holt ihn ab. Kaum zu Hause, will er in den Park. Haoran ist ungefähr so groß wie sein Vater.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
