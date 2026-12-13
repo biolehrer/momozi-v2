@@ -287,6 +287,7 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Lena hilft den neuen Auslandsstudierenden mit Tipps. Xinyi möchte in Deutschland studieren.
 - Rolle 9 (September): Vor dem Mittherbstfest kaufen Lena und Xinyi Mondkuchen. Am Festabend sind Lena und Haoran bei Xinyis Eltern zu Gast; Opa, Oma und Xinyis kleiner Bruder sind auch da. Xinyis Vater kommt aus dem Norden und isst gern Nudeln, Xinyis Mutter aus dem Süden und isst lieber Reis.
 - Nach dem Essen schauen alle in den Mond, und Oma erzählt die alte Geschichte von der Frau, die auf den Mond flog und dort mit einem Hasen lebt. Der kleine Bruder glaubt alles, was Oma erzählt.
+- Rolle 10 (Oktober): Die Uni hat ein Sportfest. Xinyi läuft die 800 Meter und wird Erste, Lena spielt Badminton und wird es nicht; vorher trainiert sie jeden Abend, Haoran hilft ihr. Pauls Sohn treibt jeden Vormittag eine halbe Stunde Sport in der Schule (Pausengymnastik).
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -317,6 +318,9 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 | Mondkuchen | Podcast „Süß oder salzig?“ | Xinyi isst nur süße Mondkuchen, Haoran mag sie mit Fleisch. Bei Haoran zu Hause werden geschenkte Mondkuchen nur weiterverschenkt, gegessen hat sie noch keiner. Xinyi lädt ihn zum Fest ein, bei ihr gibt es Mondkuchen zum Essen, aber nur süße. Er bringt einen von zu Hause mit. |
 | Zu Gast | Gespräch „Noch einen?“ | Am Festabend legt Xinyis Vater Lena immer wieder nach. Haoran hat fünf Schalen gegessen, Lena ist nach drei satt. Ist ihre Schale leer, füllt er nach; lässt sie etwas darin, weiß er, dass sie satt ist. |
 | Unter dem Mond | Geschichte „Der Hase im Mond“ | Oma erzählt vom Hasen im Mond. Der kleine Bruder legt dem Hasen einen Mondkuchen hinaus, am Morgen ist er weg. Der Vater sagt, er habe ihn gegessen, doch der Bruder glaubt ihm nicht: Papa mag nichts Süßes. |
+| Anmeldung | Gespräch „Schwimmen oder Badminton?“ | Der Sportlehrer aus dem Schwimmbad will Lena fürs Schwimmen, auf der Liste stehen erst drei Leute. Lena spielt lieber Badminton, mit Haoran zweimal die Woche. Schwimmen „nächstes Jahr“: Er schreibt sie auf die Liste fürs nächste Jahr, die es bis eben nicht gab. |
+| Training | Podcast „Um sechs vor der Tür“ | Xinyi läuft für die 800 Meter jeden Morgen um sechs, diesmal wartet Haoran vor ihrer Tür. Nach zehn Minuten bleibt er im Baozi-Laden und isst; Baozi nach dem Training seien Frühstück. Morgen laufen sie in der Sporthalle, und Xinyi holt ihn wieder ab. |
+| Wer hat gewonnen? | Geschichte „Zehn Punkte“ | Lena verliert im Badminton 10 zu 21 gegen eine Studentin, die seit zehn Jahren spielt und im Vorjahr Erste war. Niemand sonst holt gegen sie so viele Punkte. Seitdem trainieren die beiden samstags zusammen in der Sporthalle. |
 
 Was die HSK-3-Texte über die Figuren festlegen:
 
@@ -344,3 +348,6 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - Pauls Sohn sitzt seit Rolle 8 ganz vorn, sein bester Freund weiter hinten. Paul hat als Arzt selbst die Augen seines Sohnes untersucht.
 - Xinyi isst nur süße Mondkuchen, Haoran mag sie mit Fleisch. Haorans Familie verschenkt die Mondkuchen, die sie bekommt, weiter und isst keine.
 - Xinyis Vater mag nichts Süßes. Als Gast isst Haoran viel (am Festabend fünf Schalen); Lena lernt, eine Schale nicht ganz leer zu essen, wenn sie satt ist.
+- Lena und Haoran spielen Badminton, vor dem Sportfest zweimal die Woche. Lena schwimmt nach eigener Meinung zu langsam; der Sportlehrer der Uni hat sie für das Schwimmen im nächsten Jahr vorgemerkt.
+- Beim Training für das Sportfest lief Haoran eine Woche lang mit Xinyi, aber nur zehn Minuten bis zu einem Baozi-Laden; Baozi nach dem Training zählen für ihn als Frühstück, nicht als die eine Baozi-Mahlzeit der Woche.
+- Lena hat beim Sportfest im Badminton gegen die Vorjahressiegerin zehn Punkte geholt, mehr als alle anderen gegen sie; seitdem trainiert sie samstags mit ihr in der Sporthalle.

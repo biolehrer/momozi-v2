@@ -2,7 +2,7 @@
   "level": 3,
   "reviewed": {
     "by": "Claude",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "usage": {
     "方便|fang1 bian4": "Praktisch, gut gelegen: 小区离学校很近，很方便。 Bequem zum Sitzen oder Liegen heißt dagegen 舒服.",
@@ -624,6 +624,21 @@
         },
         {
           "words": [
+            "得到|de2 dao4",
+            "得|de2"
+          ],
+          "text": "Etwas erreichen oder gewinnen: 她得到了一个好机会。 Kurz bei Punkten und Preisen: 得了第一名 (dé le dì yī míng).",
+          "cue": "erreichen, gewinnen; Punkte, Preise"
+        },
+        {
+          "words": [
+            "受到|shou4 dao4"
+          ],
+          "text": "Lob, Hilfe oder Kritik erfahren: 这个运动会受到了大家的欢迎。",
+          "cue": "erfahren (Lob, Kritik)"
+        },
+        {
+          "words": [
             "接|jie1"
           ],
           "text": "Jemanden abholen, auch einen Anruf annehmen (接电话): 欣怡去医院接爷爷。",
@@ -650,6 +665,20 @@
           "answer": "收到|shou1 dao4",
           "wrong": [
             "接|jie1"
+          ]
+        },
+        {
+          "text": "Xinyi hat beim Sportfest den ersten Platz bekommen.",
+          "answer": "得|de2",
+          "wrong": [
+            "收到|shou1 dao4"
+          ]
+        },
+        {
+          "text": "Das Sportfest ist bei allen gut angekommen.",
+          "answer": "受到|shou4 dao4",
+          "wrong": [
+            "收到|shou1 dao4"
           ]
         }
       ]
@@ -775,6 +804,13 @@
         },
         {
           "words": [
+            "只有|zhi3 you3"
+          ],
+          "text": "„Nur wenn“, mit 才 im zweiten Teil: 只有每天练，才能打得好。 Auch „es gibt nur“: 名单上只有三个人。",
+          "cue": "nur wenn; es gibt nur"
+        },
+        {
+          "words": [
             "才|cai2"
           ],
           "text": "Vor einer Menge oder einem Preis „nur, bloß“, wenn es wenig ist: 才两块！ Vor dem Verb „erst“: 他八点才来。",
@@ -792,6 +828,13 @@
         {
           "text": "Ein Jin Äpfel für nur zwei Yuan? Das ist billig!",
           "answer": "才|cai2",
+          "wrong": [
+            "只|zhi3"
+          ]
+        },
+        {
+          "text": "„Nur wenn du jeden Tag übst, spielst du gut.“",
+          "answer": "只有|zhi3 you3",
           "wrong": [
             "只|zhi3"
           ]
@@ -1201,6 +1244,56 @@
           "answer": "西方|xi1 fang1",
           "wrong": [
             "西|xi1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ueben",
+      "de": "üben, trainieren",
+      "lines": [
+        {
+          "words": [
+            "练习|lian4 xi2"
+          ],
+          "text": "Üben, auch das Nomen „Übung“: 我每天练习汉字。 这个练习不难。",
+          "cue": "üben; Übung"
+        },
+        {
+          "words": [
+            "练|lian4"
+          ],
+          "text": "Kurz, mit dem, was man übt: 练羽毛球，练汉字。",
+          "cue": "üben (kurz, mit Objekt)"
+        },
+        {
+          "words": [
+            "锻炼|duan4 lian4"
+          ],
+          "text": "Den Körper trainieren: 爷爷每天早上锻炼身体。",
+          "cue": "Sport treiben, den Körper trainieren"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Opa bewegt sich jeden Morgen, damit er gesund bleibt.",
+          "answer": "锻炼|duan4 lian4",
+          "wrong": [
+            "练|lian4"
+          ]
+        },
+        {
+          "text": "Lena übt jeden Abend Badminton.",
+          "answer": "练|lian4",
+          "wrong": [
+            "锻炼|duan4 lian4"
+          ]
+        },
+        {
+          "text": "Die Lehrerin sagt: Diese Übung ist nicht schwer.",
+          "answer": "练习|lian4 xi2",
+          "wrong": [
+            "练|lian4"
           ]
         }
       ]
@@ -2048,6 +2141,54 @@
         "后|hou4"
       ],
       "why": "后 steht hinter einer Zeit oder einem Ereignis (三天后, 吃饭后); 后来 steht für sich am Satzanfang, nur für Vergangenes."
+    },
+    {
+      "words": [
+        "面前|mian4 qian2",
+        "前面|qian2 mian4",
+        "前|qian2"
+      ],
+      "why": "面前 steht direkt vor einer Person (在大家面前); 前面 heißt „vorn, vor“ (在前面), 前 kurz hinter einem Nomen (门前)."
+    },
+    {
+      "words": [
+        "比赛|bi3 sai4",
+        "游戏|you2 xi4"
+      ],
+      "why": "Deutsches „Spiel“: 比赛 ist ein Wettkampf, auch ein Fußballspiel (足球比赛); 游戏 ein Spiel zum Spaß, auch am Computer."
+    },
+    {
+      "words": [
+        "选|xuan3",
+        "选择|xuan3 ze2"
+      ],
+      "why": "选 ist kurz und nimmt ein Objekt (选一个); 选择 ist förmlicher und auch das Nomen „Wahl“ (我的选择)."
+    },
+    {
+      "words": [
+        "体育|ti3 yu4",
+        "运动|yun4 dong4"
+      ],
+      "why": "体育 ist Sport als Fach (体育课, 体育馆); 运动 heißt „sich bewegen, Sport treiben“ (我喜欢运动)."
+    },
+    {
+      "words": [
+        "中|zhong1",
+        "中间|zhong1 jian1",
+        "间|jian1",
+        "在|zai4",
+        "里|li3"
+      ],
+      "why": "中 steht hinter Wörtern: 在比赛中; bei Räumen sagt man 在 … 里. „In der Mitte, zwischen“ heißt 中间; 间 übt der Kurs als Zählwort (一间)."
+    },
+    {
+      "words": [
+        "发|fa1",
+        "收到|shou1 dao4",
+        "得|de2",
+        "得到|de2 dao4"
+      ],
+      "why": "Deutsches „bekommen“: 发 heißt so nur in 发烧 „Fieber bekommen“, sonst „schicken“ (发邮件). Etwas bekommen heißt 收到 oder 得到."
     }
   ],
   "examples": {
@@ -2125,6 +2266,14 @@
     "北京在北方。": "Peking liegt im Norden.",
     "中国在东方。": "China liegt im Osten (in Asien).",
     "我很想再吃，可我已经吃饱了。": "Ich würde gern noch mehr essen, aber ich bin schon satt.",
-    "后来她一直住在月亮上。": "Danach lebte sie immer auf dem Mond."
+    "后来她一直住在月亮上。": "Danach lebte sie immer auf dem Mond.",
+    "我每天练习汉字。": "Ich übe jeden Tag Schriftzeichen.",
+    "这个练习不难。": "Diese Übung ist nicht schwer.",
+    "练羽毛球，练汉字。": "Badminton üben, Schriftzeichen üben.",
+    "爷爷每天早上锻炼身体。": "Opa treibt jeden Morgen Sport.",
+    "只有每天练，才能打得好。": "Nur wenn man jeden Tag übt, spielt man gut.",
+    "名单上只有三个人。": "Auf der Liste stehen nur drei Leute.",
+    "她得到了一个好机会。": "Sie hat eine gute Gelegenheit bekommen.",
+    "这个运动会受到了大家的欢迎。": "Das Sportfest ist bei allen gut angekommen."
   }
 }

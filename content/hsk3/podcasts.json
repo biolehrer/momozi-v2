@@ -5549,6 +5549,596 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-pc10",
+      "title": "Um sechs vor der Tür",
+      "scene": "Xinyi trainiert für das Sportfest. Seit dieser Woche läuft Haoran morgens mit.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc10-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi.",
+          "lit": "Hallo alle! Ich bin Xinyi."
+        },
+        {
+          "id": "h3-pc10-02",
+          "who": "haoran",
+          "zh": "我是浩然。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 .",
+          "de": "Ich bin Haoran."
+        },
+        {
+          "id": "h3-pc10-03",
+          "who": "xinyi",
+          "zh": "下个月学校有运动会，我要跑八百米，所以每天早上六点去跑步。",
+          "words": [
+            "下|xia4",
+            "个|ge4",
+            "月|yue4",
+            "学校|xue2 xiao4",
+            "有|you3",
+            "运动会|yun4 dong4 hui4",
+            "我|wo3",
+            "要|yao4",
+            "跑|pao3",
+            "八|ba1",
+            "百|bai3",
+            "米|mi3",
+            "所以|suo3 yi3",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "六|liu4",
+            "点|dian3",
+            "去|qu4",
+            "跑步|pao3 bu4"
+          ],
+          "spoken": "xia4/ge5/yue4/xue2 xiao4/you3/yun4 dong4 hui4 , wo3/yao4/pao3/ba1/bai2/mi3 , suo2 yi2/mei3/tian1/zao3 shang5/liu4/dian3/qu4/pao3 bu4 .",
+          "de": "Nächsten Monat ist Sportfest an der Uni. Ich laufe die 800 Meter, darum gehe ich jeden Morgen um sechs laufen.",
+          "lit": "Nächsten Monat hat die Schule ein Sportfest, ich will 800 Meter laufen, darum gehe ich jeden Tag morgens um sechs laufen."
+        },
+        {
+          "id": "h3-pc10-04",
+          "who": "haoran",
+          "zh": "这个星期我也跟她一起跑。锻炼身体，要坚持下去！",
+          "words": [
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "也|ye3",
+            "跟|gen1",
+            "她|ta1",
+            "一起|yi4 qi3",
+            "跑|pao3",
+            "锻炼|duan4 lian4",
+            "身体|shen1 ti3",
+            "要|yao4",
+            "坚持|jian1 chi2",
+            "下去|xia4 qu4"
+          ],
+          "spoken": "zhe4 ge5/xing1 qi1/wo2/ye3/gen1/ta1/yi4 qi2/pao3 . duan4 lian4/shen1 ti3 , yao4/jian1 chi2/xia4 qu5 !",
+          "de": "Diese Woche laufe ich mit. Wer Sport treibt, muss dranbleiben!",
+          "lit": "Diese Woche laufe ich auch mit ihr zusammen. Den Körper trainieren, man muss durchhalten!"
+        },
+        {
+          "id": "h3-pc10-05",
+          "who": "xinyi",
+          "zh": "对，以前我在他家门口等他，现在他六点就在我家门口等我了。",
+          "words": [
+            "对|dui4",
+            "以前|yi3 qian2",
+            "我|wo3",
+            "在|zai4",
+            "他|ta1",
+            "家|jia1",
+            "门口|men2 kou3",
+            "等|deng3",
+            "他|ta1",
+            "现在|xian4 zai4",
+            "他|ta1",
+            "六|liu4",
+            "点|dian3",
+            "就|jiu4",
+            "在|zai4",
+            "我|wo3",
+            "家|jia1",
+            "门口|men2 kou3",
+            "等|deng3",
+            "我|wo3",
+            "了|le5"
+          ],
+          "spoken": "dui4 , yi3 qian2/wo3/zai4/ta1/jia1/men2 kou2/deng3/ta1 , xian4 zai4/ta1/liu4/dian3/jiu4/zai4/wo3/jia1/men2 kou2/deng2/wo3/le5 .",
+          "de": "Stimmt. Früher habe ich vor seiner Tür gewartet, jetzt wartet er schon um sechs vor meiner.",
+          "lit": "Richtig, früher habe ich an seiner Haustür auf ihn gewartet, jetzt wartet er schon um sechs an meiner Haustür auf mich."
+        },
+        {
+          "id": "h3-pc10-06",
+          "who": "haoran",
+          "zh": "我们一边跑，一边聊天儿。",
+          "words": [
+            "我们|wo3 men5",
+            "一边|yi4 bian1",
+            "跑|pao3",
+            "一边|yi4 bian1",
+            "聊天儿|liao2 tian1 r5"
+          ],
+          "spoken": "wo3 men5/yi4 bian1/pao3 , yi4 bian1/liao2 tian1 r5 .",
+          "de": "Wir unterhalten uns beim Laufen.",
+          "lit": "Wir laufen und plaudern dabei."
+        },
+        {
+          "id": "h3-pc10-07",
+          "who": "xinyi",
+          "zh": "可是他跑了十分钟就跑不下去了。",
+          "words": [
+            "可是|ke3 shi4",
+            "他|ta1",
+            "跑|pao3",
+            "了|le5",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "就|jiu4",
+            "跑|pao3",
+            "不|bu4",
+            "下去|xia4 qu4",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/ta1/pao3/le5/shi2/fen1 zhong1/jiu4/pao3/bu5/xia4 qu5/le5 .",
+          "de": "Aber nach zehn Minuten kann er nicht mehr.",
+          "lit": "Aber er ist zehn Minuten gelaufen, dann konnte er nicht weiterlaufen."
+        },
+        {
+          "id": "h3-pc10-08",
+          "who": "haoran",
+          "zh": "不是跑不下去，是越跑越饿！",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "跑|pao3",
+            "不|bu4",
+            "下去|xia4 qu4",
+            "是|shi4",
+            "越|yue4",
+            "跑|pao3",
+            "越|yue4",
+            "饿|e4"
+          ],
+          "spoken": "bu2/shi4/pao3/bu5/xia4 qu5 , shi4/yue4/pao3/yue4/e4 !",
+          "de": "Ich kann schon noch. Ich werde nur beim Laufen immer hungriger!",
+          "lit": "Nicht: nicht weiterlaufen können, sondern je mehr ich laufe, desto hungriger werde ich!"
+        },
+        {
+          "id": "h3-pc10-09",
+          "who": "xinyi",
+          "zh": "十分钟以后，我们就到一个包子店。他进去吃包子，我一个人跑。",
+          "words": [
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "以后|yi3 hou4",
+            "我们|wo3 men5",
+            "就|jiu4",
+            "到|dao4",
+            "一|yi1",
+            "个|ge4",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "他|ta1",
+            "进去|jin4 qu4",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "人|ren2",
+            "跑|pao3"
+          ],
+          "spoken": "shi2/fen1 zhong1/yi3 hou4 , wo3 men5/jiu4/dao4/yi2/ge5/bao1 zi5/dian4 . ta1/jin4 qu5/chi1/bao1 zi5 , wo3/yi2/ge5/ren2/pao3 .",
+          "de": "Nach zehn Minuten kommen wir an einem Baozi-Laden vorbei. Er geht hinein und isst Baozi, ich laufe allein weiter.",
+          "lit": "Nach zehn Minuten kommen wir zu einem Baozi-Laden. Er geht hinein und isst Baozi, ich laufe allein."
+        },
+        {
+          "id": "h3-pc10-10",
+          "who": "haoran",
+          "zh": "我在店里等她，一边吃一边等。",
+          "words": [
+            "我|wo3",
+            "在|zai4",
+            "店|dian4",
+            "里|li3",
+            "等|deng3",
+            "她|ta1",
+            "一边|yi4 bian1",
+            "吃|chi1",
+            "一边|yi4 bian1",
+            "等|deng3"
+          ],
+          "spoken": "wo3/zai4/dian4/li5/deng3/ta1 , yi4 bian1/chi1/yi4 bian1/deng3 .",
+          "de": "Ich warte im Laden auf sie und esse dabei.",
+          "lit": "Ich warte im Laden auf sie, esse und warte dabei."
+        },
+        {
+          "id": "h3-pc10-11",
+          "who": "xinyi",
+          "zh": "浩然，你不是说过，一个星期只吃一次包子吗？",
+          "words": [
+            "浩然|hao4 ran2",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "说|shuo1",
+            "过|guo5",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "只|zhi1",
+            "吃|chi1",
+            "一|yi1",
+            "次|ci4",
+            "包子|bao1 zi5",
+            "吗|ma5"
+          ],
+          "spoken": "hao4 ran2 , ni3/bu2/shi4/shuo1/guo5 , yi2/ge5/xing1 qi1/zhi1/chi1/yi2/ci4/bao1 zi5/ma5 ?",
+          "de": "Haoran, hast du nicht gesagt, du isst nur einmal die Woche Baozi?",
+          "lit": "Haoran, hast du nicht gesagt, eine Woche nur einmal Baozi essen?"
+        },
+        {
+          "id": "h3-pc10-12",
+          "who": "haoran",
+          "zh": "对，可是锻炼以后吃的不是包子，是早饭。",
+          "words": [
+            "对|dui4",
+            "可是|ke3 shi4",
+            "锻炼|duan4 lian4",
+            "以后|yi3 hou4",
+            "吃|chi1",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "包子|bao1 zi5",
+            "是|shi4",
+            "早饭|zao3 fan4"
+          ],
+          "spoken": "dui4 , ke3 shi4/duan4 lian4/yi3 hou4/chi1/de5/bu2/shi4/bao1 zi5 , shi4/zao3 fan4 .",
+          "de": "Stimmt, aber was ich nach dem Training esse, sind keine Baozi. Das ist Frühstück.",
+          "lit": "Richtig, aber was man nach dem Training isst, sind nicht Baozi, das ist Frühstück."
+        },
+        {
+          "id": "h3-pc10-13",
+          "who": "xinyi",
+          "zh": "那这个星期你吃了几次早饭？",
+          "words": [
+            "那|na4",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "你|ni3",
+            "吃|chi1",
+            "了|le5",
+            "几|ji3",
+            "次|ci4",
+            "早饭|zao3 fan4"
+          ],
+          "spoken": "na4/zhe4 ge5/xing1 qi1/ni3/chi1/le5/ji3/ci4/zao3 fan4 ?",
+          "de": "Und wie oft hast du diese Woche gefrühstückt?",
+          "lit": "Dann, diese Woche, wie viele Male hast du Frühstück gegessen?"
+        },
+        {
+          "id": "h3-pc10-14",
+          "who": "haoran",
+          "zh": "五次。我越锻炼越喜欢锻炼！",
+          "words": [
+            "五|wu3",
+            "次|ci4",
+            "我|wo3",
+            "越|yue4",
+            "锻炼|duan4 lian4",
+            "越|yue4",
+            "喜欢|xi3 huan5",
+            "锻炼|duan4 lian4"
+          ],
+          "spoken": "wu3/ci4 . wo3/yue4/duan4 lian4/yue4/xi3 huan5/duan4 lian4 !",
+          "de": "Fünfmal. Je mehr ich trainiere, desto lieber trainiere ich!"
+        },
+        {
+          "id": "h3-pc10-15",
+          "who": "xinyi",
+          "zh": "你喜欢的不是锻炼，是包子！",
+          "words": [
+            "你|ni3",
+            "喜欢|xi3 huan5",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "锻炼|duan4 lian4",
+            "是|shi4",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "ni2/xi3 huan5/de5/bu2/shi4/duan4 lian4 , shi4/bao1 zi5 !",
+          "de": "Du magst nicht das Training, du magst die Baozi!",
+          "lit": "Was du magst, ist nicht das Training, sondern Baozi!"
+        },
+        {
+          "id": "h3-pc10-16",
+          "who": "haoran",
+          "zh": "都喜欢，都喜欢。",
+          "words": [
+            "都|dou1",
+            "喜欢|xi3 huan5",
+            "都|dou1",
+            "喜欢|xi3 huan5"
+          ],
+          "spoken": "dou1/xi3 huan5 , dou1/xi3 huan5 .",
+          "de": "Beides, beides.",
+          "lit": "Mag ich alles, mag ich alles."
+        },
+        {
+          "id": "h3-pc10-17",
+          "who": "xinyi",
+          "zh": "好，明天早上我们不去那个包子店了，我们去体育馆跑。",
+          "words": [
+            "好|hao3",
+            "明天|ming2 tian1",
+            "早上|zao3 shang5",
+            "我们|wo3 men5",
+            "不|bu4",
+            "去|qu4",
+            "那个|na4 ge5",
+            "包子|bao1 zi5",
+            "店|dian4",
+            "了|le5",
+            "我们|wo3 men5",
+            "去|qu4",
+            "体育馆|ti3 yu4 guan3",
+            "跑|pao3"
+          ],
+          "spoken": "hao3 , ming2 tian1/zao3 shang5/wo3 men5/bu2/qu4/na4 ge5/bao1 zi5/dian4/le5 , wo3 men5/qu4/ti3 yu4 guan2/pao3 .",
+          "de": "Gut, morgen früh laufen wir nicht zum Baozi-Laden. Wir laufen in der Sporthalle.",
+          "lit": "Gut, morgen früh gehen wir nicht mehr zu diesem Baozi-Laden, wir gehen in die Sporthalle laufen."
+        },
+        {
+          "id": "h3-pc10-18",
+          "who": "haoran",
+          "zh": "那……明天我可能坚持不下去了。",
+          "words": [
+            "那|na4",
+            "明天|ming2 tian1",
+            "我|wo3",
+            "可能|ke3 neng2",
+            "坚持|jian1 chi2",
+            "不|bu4",
+            "下去|xia4 qu4",
+            "了|le5"
+          ],
+          "spoken": "na4/ming2 tian1/wo2/ke3 neng2/jian1 chi2/bu5/xia4 qu5/le5 .",
+          "de": "Dann … halte ich morgen vielleicht nicht durch.",
+          "lit": "Dann … morgen kann ich vielleicht nicht durchhalten."
+        },
+        {
+          "id": "h3-pc10-19",
+          "who": "xinyi",
+          "zh": "没关系，明天六点我去你家门口等你！大家再见！",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "明天|ming2 tian1",
+            "六|liu4",
+            "点|dian3",
+            "我|wo3",
+            "去|qu4",
+            "你|ni3",
+            "家|jia1",
+            "门口|men2 kou3",
+            "等|deng3",
+            "你|ni3",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "mei2 guan1 xi5 , ming2 tian1/liu4/dian2/wo3/qu4/ni3/jia1/men2 kou2/deng2/ni3 ! da4 jia1/zai4 jian4 !",
+          "de": "Macht nichts. Morgen um sechs warte ich vor deiner Tür! Tschüss, alle zusammen!",
+          "lit": "Macht nichts, morgen um sechs gehe ich an deine Haustür und warte auf dich! Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum läuft Xinyi jeden Morgen?",
+          "options": [
+            "Sie läuft beim Sportfest die 800 Meter.",
+            "Sie will Haoran abholen.",
+            "Sie arbeitet im Baozi-Laden."
+          ],
+          "answer": 0,
+          "at": "h3-pc10-03"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc10-04",
+            "h3-pc10-07",
+            "h3-pc10-10",
+            "h3-pc10-14"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc10-04",
+          "gap": 11,
+          "wrong": [
+            "耳机|er3 ji1",
+            "腿|tui3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc10-05",
+          "at": "h3-pc10-07",
+          "q": {
+            "id": "h3-pc10-q1",
+            "zh": "浩然跑了多久就不跑了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "跑|pao3",
+              "了|le5",
+              "多|duo1",
+              "久|jiu3",
+              "就|jiu4",
+              "不|bu4",
+              "跑|pao3",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/pao3/le5/duo1/jiu3/jiu4/bu4/pao3/le5 ?",
+            "de": "Nach wie langer Zeit hört Haoran auf zu laufen?"
+          },
+          "options": [
+            {
+              "id": "h3-pc10-q1a",
+              "zh": "十分钟。",
+              "words": [
+                "十|shi2",
+                "分钟|fen1 zhong1"
+              ],
+              "spoken": "shi2/fen1 zhong1 .",
+              "de": "Nach zehn Minuten."
+            },
+            {
+              "id": "h3-pc10-q1b",
+              "zh": "一个小时。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2"
+              ],
+              "spoken": "yi2/ge5/xiao3 shi2 .",
+              "de": "Nach einer Stunde."
+            },
+            {
+              "id": "h3-pc10-q1c",
+              "zh": "八百米。",
+              "words": [
+                "八|ba1",
+                "百|bai3",
+                "米|mi3"
+              ],
+              "spoken": "ba1/bai2/mi3 .",
+              "de": "Nach 800 Metern."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht Haoran im Baozi-Laden?",
+          "options": [
+            "Er isst und wartet auf Xinyi.",
+            "Er kauft Baozi für Xinyi.",
+            "Er schläft."
+          ],
+          "answer": 0,
+          "at": "h3-pc10-10"
+        },
+        {
+          "q": "Warum zählen die Baozi nach dem Training für Haoran nicht?",
+          "options": [
+            "Für ihn sind sie Frühstück.",
+            "Er isst sie nicht auf.",
+            "Xinyi bezahlt sie."
+          ],
+          "answer": 0,
+          "at": "h3-pc10-12"
+        },
+        {
+          "type": "who",
+          "line": "h3-pc10-15"
+        },
+        {
+          "type": "zh",
+          "at": "h3-pc10-17",
+          "q": {
+            "id": "h3-pc10-q2",
+            "zh": "明天早上他们去哪儿跑步？",
+            "words": [
+              "明天|ming2 tian1",
+              "早上|zao3 shang5",
+              "他们|ta1 men5",
+              "去|qu4",
+              "哪儿|na3 r5",
+              "跑步|pao3 bu4"
+            ],
+            "spoken": "ming2 tian1/zao3 shang5/ta1 men5/qu4/na2 r5/pao3 bu4 ?",
+            "de": "Wo laufen sie morgen früh?"
+          },
+          "options": [
+            {
+              "id": "h3-pc10-q2a",
+              "zh": "去体育馆。",
+              "words": [
+                "去|qu4",
+                "体育馆|ti3 yu4 guan3"
+              ],
+              "spoken": "qu4/ti3 yu4 guan3 .",
+              "de": "In der Sporthalle."
+            },
+            {
+              "id": "h3-pc10-q2b",
+              "zh": "去包子店。",
+              "words": [
+                "去|qu4",
+                "包子|bao1 zi5",
+                "店|dian4"
+              ],
+              "spoken": "qu4/bao1 zi5/dian4 .",
+              "de": "Zum Baozi-Laden."
+            },
+            {
+              "id": "h3-pc10-q2c",
+              "zh": "去公园。",
+              "words": [
+                "去|qu4",
+                "公园|gong1 yuan2"
+              ],
+              "spoken": "qu4/gong1 yuan2 .",
+              "de": "Im Park."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "锻炼|duan4 lian4",
+            "坚持|jian1 chi2",
+            "体育馆|ti3 yu4 guan3",
+            "早饭|zao3 fan4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }

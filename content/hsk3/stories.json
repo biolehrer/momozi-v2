@@ -3979,6 +3979,422 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-st10",
+      "title": "Zehn Punkte",
+      "scene": "Sportfest an der Uni. Lena spielt im Badminton gegen eine sehr starke Studentin.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st10-01",
+          "zh": "运动会那天，丽娜参加了羽毛球比赛。",
+          "words": [
+            "运动会|yun4 dong4 hui4",
+            "那|na4",
+            "天|tian1",
+            "丽娜|li4 na4",
+            "参加|can1 jia1",
+            "了|le5",
+            "羽毛球|yu3 mao2 qiu2",
+            "比赛|bi3 sai4"
+          ],
+          "spoken": "yun4 dong4 hui4/na4/tian1 , li4 na4/can1 jia1/le5/yu3 mao2 qiu2/bi3 sai4 .",
+          "de": "Am Tag des Sportfests spielt Lena im Badminton mit.",
+          "lit": "An dem Tag des Sportfests hat Lena am Badmintonwettkampf teilgenommen."
+        },
+        {
+          "id": "h3-st10-02",
+          "zh": "和她打的是一个三年级的女生。",
+          "words": [
+            "和|he2",
+            "她|ta1",
+            "打|da3",
+            "的|de5",
+            "是|shi4",
+            "一|yi1",
+            "个|ge4",
+            "三|san1",
+            "年级|nian2 ji2",
+            "的|de5",
+            "女生|nv3 sheng1"
+          ],
+          "spoken": "he2/ta1/da3/de5/shi4/yi2/ge5/san1/nian2 ji2/de5/nv3 sheng1 .",
+          "de": "Ihre Gegnerin ist eine Studentin im dritten Jahr.",
+          "lit": "Die mit ihr spielt, ist eine Studentin der dritten Klassenstufe."
+        },
+        {
+          "id": "h3-st10-03",
+          "zh": "这个女生打羽毛球打了十年了，去年她得了第一名。",
+          "words": [
+            "这个|zhe4 ge5",
+            "女生|nv3 sheng1",
+            "打|da3",
+            "羽毛球|yu3 mao2 qiu2",
+            "打|da3",
+            "了|le5",
+            "十|shi2",
+            "年|nian2",
+            "了|le5",
+            "去年|qu4 nian2",
+            "她|ta1",
+            "得|de2",
+            "了|le5",
+            "第|di4",
+            "一|yi1",
+            "名|ming2"
+          ],
+          "spoken": "zhe4 ge5/nv3 sheng1/da2/yu3 mao2 qiu2/da3/le5/shi2/nian2/le5 , qu4 nian2/ta1/de2/le5/di4/yi1/ming2 .",
+          "de": "Die Studentin spielt seit zehn Jahren Badminton, letztes Jahr hat sie den ersten Platz gemacht.",
+          "lit": "Dieses Mädchen spielt seit zehn Jahren Badminton, letztes Jahr hat sie den ersten Platz bekommen."
+        },
+        {
+          "id": "h3-st10-04",
+          "para": true,
+          "zh": "比赛开始了。那个女生打得非常好，丽娜很长时间都没有得分。",
+          "words": [
+            "比赛|bi3 sai4",
+            "开始|kai1 shi3",
+            "了|le5",
+            "那个|na4 ge5",
+            "女生|nv3 sheng1",
+            "打|da3",
+            "得|de5",
+            "非常|fei1 chang2",
+            "好|hao3",
+            "丽娜|li4 na4",
+            "很|hen3",
+            "长|chang2",
+            "时间|shi2 jian1",
+            "都|dou1",
+            "没有|mei2 you3",
+            "得分|de2 fen1"
+          ],
+          "spoken": "bi3 sai4/kai1 shi3/le5 . na4 ge5/nv3 sheng1/da3/de5/fei1 chang2/hao3 , li4 na4/hen3/chang2/shi2 jian1/dou1/mei2 you3/de2 fen1 .",
+          "de": "Das Spiel beginnt. Die Studentin spielt hervorragend, Lena macht lange keinen Punkt.",
+          "lit": "Der Wettkampf hat begonnen. Das Mädchen spielt sehr gut, Lena hat sehr lange keinen Punkt gemacht."
+        },
+        {
+          "id": "h3-st10-05",
+          "zh": "丽娜有点儿着急，可是她一直坚持。",
+          "words": [
+            "丽娜|li4 na4",
+            "有点儿|you3 dian3 r5",
+            "着急|zhao2 ji2",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "一直|yi4 zhi2",
+            "坚持|jian1 chi2"
+          ],
+          "spoken": "li4 na4/you2 dian3 r5/zhao2 ji2 , ke3 shi4/ta1/yi4 zhi2/jian1 chi2 .",
+          "de": "Lena wird etwas unruhig, aber sie hält durch.",
+          "lit": "Lena ist ein bisschen ungeduldig, aber sie hält die ganze Zeit durch."
+        },
+        {
+          "id": "h3-st10-06",
+          "zh": "最后那个女生得了二十一分，丽娜得了十分。",
+          "words": [
+            "最后|zui4 hou4",
+            "那个|na4 ge5",
+            "女生|nv3 sheng1",
+            "得|de2",
+            "了|le5",
+            "二|er4",
+            "十|shi2",
+            "一|yi1",
+            "分|fen1",
+            "丽娜|li4 na4",
+            "得|de2",
+            "了|le5",
+            "十|shi2",
+            "分|fen1"
+          ],
+          "spoken": "zui4 hou4/na4 ge5/nv3 sheng1/de2/le5/er4/shi2/yi1/fen1 , li4 na4/de2/le5/shi2/fen1 .",
+          "de": "Am Ende hat die Studentin 21 Punkte, Lena zehn.",
+          "lit": "Am Ende hat das Mädchen einundzwanzig Punkte bekommen, Lena hat zehn Punkte bekommen."
+        },
+        {
+          "id": "h3-st10-07",
+          "para": true,
+          "zh": "那天和那个女生比赛的人中，只有丽娜得了十分，别的人得的分都没有她多。",
+          "words": [
+            "那|na4",
+            "天|tian1",
+            "和|he2",
+            "那个|na4 ge5",
+            "女生|nv3 sheng1",
+            "比赛|bi3 sai4",
+            "的|de5",
+            "人|ren2",
+            "中|zhong1",
+            "只有|zhi3 you3",
+            "丽娜|li4 na4",
+            "得|de2",
+            "了|le5",
+            "十|shi2",
+            "分|fen1",
+            "别的|bie2 de5",
+            "人|ren2",
+            "得|de2",
+            "的|de5",
+            "分|fen1",
+            "都|dou1",
+            "没有|mei2 you3",
+            "她|ta1",
+            "多|duo1"
+          ],
+          "spoken": "na4/tian1/he2/na4 ge5/nv3 sheng1/bi3 sai4/de5/ren2/zhong1 , zhi2 you3/li4 na4/de2/le5/shi2/fen1 , bie2 de5/ren2/de2/de5/fen1/dou1/mei2 you3/ta1/duo1 .",
+          "de": "Von allen, die an dem Tag gegen die Studentin spielen, schafft nur Lena zehn Punkte. Alle anderen machen weniger.",
+          "lit": "Unter den Leuten, die an dem Tag mit dem Mädchen gespielt haben, hat nur Lena zehn Punkte bekommen, die anderen haben alle nicht so viele wie sie."
+        },
+        {
+          "id": "h3-st10-08",
+          "zh": "比赛以后，那个女生来找丽娜，想和她一起练球。",
+          "words": [
+            "比赛|bi3 sai4",
+            "以后|yi3 hou4",
+            "那个|na4 ge5",
+            "女生|nv3 sheng1",
+            "来|lai2",
+            "找|zhao3",
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "和|he2",
+            "她|ta1",
+            "一起|yi4 qi3",
+            "练|lian4",
+            "球|qiu2"
+          ],
+          "spoken": "bi3 sai4/yi3 hou4 , na4 ge5/nv3 sheng1/lai2/zhao3/li4 na4 , xiang3/he2/ta1/yi4 qi3/lian4/qiu2 .",
+          "de": "Nach dem Spiel kommt die Studentin zu Lena: Sie möchte mit ihr trainieren.",
+          "lit": "Nach dem Wettkampf ist das Mädchen zu Lena gekommen, sie möchte mit ihr zusammen Ball üben."
+        },
+        {
+          "id": "h3-st10-09",
+          "zh": "丽娜没得第一名，可是她得到了一个练球的好机会。",
+          "words": [
+            "丽娜|li4 na4",
+            "没|mei2",
+            "得|de2",
+            "第|di4",
+            "一|yi1",
+            "名|ming2",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "得到|de2 dao4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "练|lian4",
+            "球|qiu2",
+            "的|de5",
+            "好|hao3",
+            "机会|ji1 hui4"
+          ],
+          "spoken": "li4 na4/mei2/de2/di4/yi1/ming2 , ke3 shi4/ta1/de2 dao4/le5/yi2/ge5/lian4/qiu2/de5/hao3/ji1 hui4 .",
+          "de": "Lena hat keinen Platz gewonnen, aber eine gute Gelegenheit zum Trainieren bekommen.",
+          "lit": "Lena hat nicht den ersten Platz bekommen, aber sie hat eine gute Gelegenheit zum Ballüben bekommen."
+        },
+        {
+          "id": "h3-st10-10",
+          "zh": "现在她们每个星期六都在体育馆一起练球。",
+          "words": [
+            "现在|xian4 zai4",
+            "她们|ta1 men5",
+            "每|mei3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "都|dou1",
+            "在|zai4",
+            "体育馆|ti3 yu4 guan3",
+            "一起|yi4 qi3",
+            "练|lian4",
+            "球|qiu2"
+          ],
+          "spoken": "xian4 zai4/ta1 men5/mei3/ge5/xing1 qi1/liu4/dou1/zai4/ti3 yu4 guan3/yi4 qi3/lian4/qiu2 .",
+          "de": "Jetzt trainieren die beiden jeden Samstag zusammen in der Sporthalle.",
+          "lit": "Jetzt üben sie jeden Samstag in der Sporthalle zusammen Ball."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Bei welchem Wettkampf macht Lena mit?",
+          "options": [
+            "Badminton",
+            "Schwimmen",
+            "800 Meter"
+          ],
+          "answer": 0,
+          "at": "h3-st10-01"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st10-01",
+          "at": "h3-st10-03",
+          "q": {
+            "id": "h3-st10-q1",
+            "zh": "那个女生打羽毛球打了多久了？",
+            "words": [
+              "那个|na4 ge5",
+              "女生|nv3 sheng1",
+              "打|da3",
+              "羽毛球|yu3 mao2 qiu2",
+              "打|da3",
+              "了|le5",
+              "多|duo1",
+              "久|jiu3",
+              "了|le5"
+            ],
+            "spoken": "na4 ge5/nv3 sheng1/da2/yu3 mao2 qiu2/da3/le5/duo1/jiu3/le5 ?",
+            "de": "Wie lange spielt die Studentin schon Badminton?"
+          },
+          "options": [
+            {
+              "id": "h3-st10-q1a",
+              "zh": "十年了。",
+              "words": [
+                "十|shi2",
+                "年|nian2",
+                "了|le5"
+              ],
+              "spoken": "shi2/nian2/le5 .",
+              "de": "Seit zehn Jahren."
+            },
+            {
+              "id": "h3-st10-q1b",
+              "zh": "三年了。",
+              "words": [
+                "三|san1",
+                "年|nian2",
+                "了|le5"
+              ],
+              "spoken": "san1/nian2/le5 .",
+              "de": "Seit drei Jahren."
+            },
+            {
+              "id": "h3-st10-q1c",
+              "zh": "一年了。",
+              "words": [
+                "一|yi1",
+                "年|nian2",
+                "了|le5"
+              ],
+              "spoken": "yi4/nian2/le5 .",
+              "de": "Seit einem Jahr."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie geht das Spiel aus?",
+          "options": [
+            "21 zu 10 für die Studentin",
+            "21 zu 10 für Lena",
+            "unentschieden"
+          ],
+          "answer": 0,
+          "at": "h3-st10-06"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st10-04",
+            "h3-st10-05",
+            "h3-st10-06"
+          ]
+        },
+        {
+          "q": "Was ist an Lenas zehn Punkten besonders?",
+          "options": [
+            "Niemand sonst holt gegen die Studentin so viele.",
+            "Damit wird sie Erste.",
+            "Sie macht alle zehn am Anfang."
+          ],
+          "answer": 0,
+          "at": "h3-st10-07"
+        },
+        {
+          "type": "zh",
+          "at": "h3-st10-08",
+          "q": {
+            "id": "h3-st10-q2",
+            "zh": "比赛以后，那个女生想做什么？",
+            "words": [
+              "比赛|bi3 sai4",
+              "以后|yi3 hou4",
+              "那个|na4 ge5",
+              "女生|nv3 sheng1",
+              "想|xiang3",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "bi3 sai4/yi3 hou4 , na4 ge5/nv3 sheng1/xiang3/zuo4/shen2 me5 ?",
+            "de": "Was möchte die Studentin nach dem Spiel?"
+          },
+          "options": [
+            {
+              "id": "h3-st10-q2a",
+              "zh": "和丽娜一起练球。",
+              "words": [
+                "和|he2",
+                "丽娜|li4 na4",
+                "一起|yi4 qi3",
+                "练|lian4",
+                "球|qiu2"
+              ],
+              "spoken": "he2/li4 na4/yi4 qi3/lian4/qiu2 .",
+              "de": "Mit Lena zusammen trainieren."
+            },
+            {
+              "id": "h3-st10-q2b",
+              "zh": "再得第一名。",
+              "words": [
+                "再|zai4",
+                "得|de5",
+                "第|di4",
+                "一|yi1",
+                "名|ming2"
+              ],
+              "spoken": "zai4/de5/di4/yi1/ming2 .",
+              "de": "Noch einmal Erste werden."
+            },
+            {
+              "id": "h3-st10-q2c",
+              "zh": "去游泳。",
+              "words": [
+                "去|qu4",
+                "游泳|you2 yong3"
+              ],
+              "spoken": "qu4/you2 yong3 .",
+              "de": "Schwimmen gehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-st10-04",
+          "gap": 15,
+          "wrong": [
+            "名单|ming2 dan1",
+            "体育馆|ti3 yu4 guan3"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "比赛|bi3 sai4",
+            "得分|de2 fen1",
+            "机会|ji1 hui4",
+            "体育馆|ti3 yu4 guan3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-14"
+      }
     }
   ]
 }

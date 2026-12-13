@@ -24501,6 +24501,2608 @@
       "spoken": "da4 jia1/zuo4/zai4/wai4 mian5/chi1/yue4 bing5 .",
       "de": "Alle sitzen draußen und essen Mondkuchen.",
       "of": "h3-l38-s30"
+    },
+    {
+      "id": "h3-l39-s01",
+      "zh": "下个月学校有运动会。",
+      "words": [
+        "下|xia4",
+        "个|ge4",
+        "月|yue4",
+        "学校|xue2 xiao4",
+        "有|you3",
+        "运动会|yun4 dong4 hui4"
+      ],
+      "spoken": "xia4/ge5/yue4/xue2 xiao4/you3/yun4 dong4 hui4 .",
+      "de": "Nächsten Monat ist an der Uni Sportfest.",
+      "lit": "Nächsten Monat hat die Schule ein Sportfest.",
+      "alt": [
+        "学校下个月有运动会。"
+      ]
+    },
+    {
+      "id": "h3-l39-s02",
+      "zh": "你参加运动会吗？",
+      "words": [
+        "你|ni3",
+        "参加|can1 jia1",
+        "运动会|yun4 dong4 hui4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/can1 jia1/yun4 dong4 hui4/ma5 ?",
+      "de": "Machst du beim Sportfest mit?",
+      "lit": "Nimmst du am Sportfest teil?"
+    },
+    {
+      "id": "h3-l39-s03",
+      "zh": "欣怡想参加跑步比赛。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "想|xiang3",
+        "参加|can1 jia1",
+        "跑步|pao3 bu4",
+        "比赛|bi3 sai4"
+      ],
+      "spoken": "xin1 yi2/xiang3/can1 jia1/pao3 bu4/bi3 sai4 .",
+      "de": "Xinyi möchte beim Laufen mitmachen.",
+      "lit": "Xinyi möchte am Laufwettbewerb teilnehmen."
+    },
+    {
+      "id": "h3-l39-s04",
+      "zh": "很多人参加了这次比赛。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "参加|can1 jia1",
+        "了|le5",
+        "这|zhe4",
+        "次|ci4",
+        "比赛|bi3 sai4"
+      ],
+      "spoken": "hen3/duo1/ren2/can1 jia1/le5/zhe4/ci4/bi3 sai4 .",
+      "de": "Viele Leute haben bei diesem Wettkampf mitgemacht."
+    },
+    {
+      "id": "h3-l39-s05",
+      "zh": "我很喜欢看足球比赛。",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "看|kan4",
+        "足球|zu2 qiu2",
+        "比赛|bi3 sai4"
+      ],
+      "spoken": "wo2/hen2/xi3 huan5/kan4/zu2 qiu2/bi3 sai4 .",
+      "de": "Ich schaue sehr gern Fußballspiele."
+    },
+    {
+      "id": "h3-l39-s06",
+      "zh": "运动会在星期六。",
+      "words": [
+        "运动会|yun4 dong4 hui4",
+        "在|zai4",
+        "星期|xing1 qi1",
+        "六|liu4"
+      ],
+      "spoken": "yun4 dong4 hui4/zai4/xing1 qi1/liu4 .",
+      "de": "Das Sportfest ist am Samstag."
+    },
+    {
+      "id": "h3-l39-s07",
+      "zh": "我也想参加！",
+      "words": [
+        "我|wo3",
+        "也|ye3",
+        "想|xiang3",
+        "参加|can1 jia1"
+      ],
+      "spoken": "wo2/ye2/xiang3/can1 jia1 !",
+      "de": "Ich möchte auch mitmachen!"
+    },
+    {
+      "id": "h3-l39-v01",
+      "zh": "你参加比赛吗？",
+      "words": [
+        "你|ni3",
+        "参加|can1 jia1",
+        "比赛|bi3 sai4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/can1 jia1/bi3 sai4/ma5 ?",
+      "de": "Machst du beim Wettkampf mit?",
+      "lit": "Nimmst du am Wettkampf teil?",
+      "of": "h3-l39-s02"
+    },
+    {
+      "id": "h3-l39-s08",
+      "zh": "这个女生以前是运动员。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "女生|nv3 sheng1",
+        "以前|yi3 qian2",
+        "是|shi4",
+        "运动员|yun4 dong4 yuan2"
+      ],
+      "spoken": "zhe4/ge5/nv3 sheng1/yi3 qian2/shi4/yun4 dong4 yuan2 .",
+      "de": "Diese Studentin war früher Sportlerin."
+    },
+    {
+      "id": "h3-l39-s09",
+      "zh": "浩然姐姐的爱人是画家。",
+      "words": [
+        "浩然|hao4 ran2",
+        "姐姐|jie3 jie5",
+        "的|de5",
+        "爱人|ai4 ren5",
+        "是|shi4",
+        "画家|hua4 jia1"
+      ],
+      "spoken": "hao4 ran2/jie3 jie5/de5/ai4 ren5/shi4/hua4 jia1 .",
+      "de": "Der Mann von Haorans Schwester ist Maler."
+    },
+    {
+      "id": "h3-l39-s10",
+      "zh": "那个运动员的个子很高。",
+      "words": [
+        "那|na4",
+        "个|ge4",
+        "运动员|yun4 dong4 yuan2",
+        "的|de5",
+        "个子|ge4 zi5",
+        "很|hen3",
+        "高|gao1"
+      ],
+      "spoken": "na4/ge5/yun4 dong4 yuan2/de5/ge4 zi5/hen3/gao1 .",
+      "de": "Der Sportler da ist sehr groß.",
+      "lit": "Die Statur des Sportlers da ist sehr hoch."
+    },
+    {
+      "id": "h3-l39-s11",
+      "zh": "那个服务员也参加了比赛。",
+      "words": [
+        "那|na4",
+        "个|ge4",
+        "服务|fu2 wu4",
+        "员|yuan2",
+        "也|ye3",
+        "参加|can1 jia1",
+        "了|le5",
+        "比赛|bi3 sai4"
+      ],
+      "spoken": "na4/ge5/fu2 wu4/yuan2/ye3/can1 jia1/le5/bi3 sai4 .",
+      "de": "Der Kellner da hat auch beim Wettkampf mitgemacht."
+    },
+    {
+      "id": "h3-l39-s12",
+      "zh": "运动员每天都要跑步。",
+      "words": [
+        "运动员|yun4 dong4 yuan2",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "要|yao4",
+        "跑步|pao3 bu4"
+      ],
+      "spoken": "yun4 dong4 yuan2/mei3/tian1/dou1/yao4/pao3 bu4 .",
+      "de": "Sportler müssen jeden Tag laufen."
+    },
+    {
+      "id": "h3-l39-s13",
+      "zh": "这些孩子都喜欢运动。",
+      "words": [
+        "这些|zhe4 xie1",
+        "孩子|hai2 zi5",
+        "都|dou1",
+        "喜欢|xi3 huan5",
+        "运动|yun4 dong4"
+      ],
+      "spoken": "zhe4 xie1/hai2 zi5/dou1/xi3 huan5/yun4 dong4 .",
+      "de": "Diese Kinder treiben alle gern Sport."
+    },
+    {
+      "id": "h3-l39-s14",
+      "zh": "你的桌子上有很多本子。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "本子|ben3 zi5"
+      ],
+      "spoken": "ni3/de5/zhuo1 zi5/shang5/you2/hen3/duo1/ben3 zi5 .",
+      "de": "Auf deinem Tisch liegen viele Hefte."
+    },
+    {
+      "id": "h3-l39-v02",
+      "zh": "他以前是足球运动员。",
+      "words": [
+        "他|ta1",
+        "以前|yi3 qian2",
+        "是|shi4",
+        "足球|zu2 qiu2",
+        "运动员|yun4 dong4 yuan2"
+      ],
+      "spoken": "ta1/yi3 qian2/shi4/zu2 qiu2/yun4 dong4 yuan2 .",
+      "de": "Er war früher Fußballspieler.",
+      "alt": [
+        "以前他是足球运动员。"
+      ],
+      "of": "h3-l39-s08"
+    },
+    {
+      "id": "h3-l39-s15",
+      "zh": "丽娜想参加羽毛球比赛。",
+      "words": [
+        "丽娜|li4 na4",
+        "想|xiang3",
+        "参加|can1 jia1",
+        "羽毛球|yu3 mao2 qiu2",
+        "比赛|bi3 sai4"
+      ],
+      "spoken": "li4 na4/xiang3/can1 jia1/yu3 mao2 qiu2/bi3 sai4 .",
+      "de": "Lena möchte beim Badmintonturnier mitmachen.",
+      "lit": "Lena möchte am Badmintonwettkampf teilnehmen."
+    },
+    {
+      "id": "h3-l39-s16",
+      "zh": "你会打网球吗？",
+      "words": [
+        "你|ni3",
+        "会|hui4",
+        "打|da3",
+        "网球|wang3 qiu2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hui4/da2/wang3 qiu2/ma5 ?",
+      "de": "Kannst du Tennis spielen?"
+    },
+    {
+      "id": "h3-l39-s17",
+      "zh": "体育老师也来了。",
+      "words": [
+        "体育|ti3 yu4",
+        "老师|lao3 shi1",
+        "也|ye3",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "ti3 yu4/lao3 shi1/ye3/lai2/le5 .",
+      "de": "Der Sportlehrer ist auch gekommen."
+    },
+    {
+      "id": "h3-l39-s18",
+      "zh": "欣怡的体育很好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "体育|ti3 yu4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/de5/ti3 yu4/hen2/hao3 .",
+      "de": "Xinyi ist gut in Sport.",
+      "lit": "Xinyis Sport ist sehr gut."
+    },
+    {
+      "id": "h3-l39-s19",
+      "zh": "我不会打羽毛球。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "会|hui4",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2"
+      ],
+      "spoken": "wo3/bu2/hui4/da2/yu3 mao2 qiu2 .",
+      "de": "Ich kann nicht Badminton spielen."
+    },
+    {
+      "id": "h3-l39-s20",
+      "zh": "网球和羽毛球，你喜欢哪个？",
+      "words": [
+        "网球|wang3 qiu2",
+        "和|he2",
+        "羽毛球|yu3 mao2 qiu2",
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "哪个|na3 ge5"
+      ],
+      "spoken": "wang3 qiu2/he2/yu3 mao2 qiu2 , ni2/xi3 huan5/na3 ge5 ?",
+      "de": "Tennis oder Badminton, was magst du lieber?",
+      "lit": "Tennis und Badminton, welches magst du?"
+    },
+    {
+      "id": "h3-l39-s21",
+      "zh": "我们明天有体育课。",
+      "words": [
+        "我们|wo3 men5",
+        "明天|ming2 tian1",
+        "有|you3",
+        "体育|ti3 yu4",
+        "课|ke4"
+      ],
+      "spoken": "wo3 men5/ming2 tian1/you2/ti3 yu4/ke4 .",
+      "de": "Morgen haben wir Sportunterricht.",
+      "alt": [
+        "明天我们有体育课。"
+      ]
+    },
+    {
+      "id": "h3-l39-v03",
+      "zh": "你会打羽毛球吗？",
+      "words": [
+        "你|ni3",
+        "会|hui4",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hui4/da2/yu3 mao2 qiu2/ma5 ?",
+      "de": "Kannst du Badminton spielen?",
+      "of": "h3-l39-s16"
+    },
+    {
+      "id": "h3-l39-s22",
+      "zh": "欣怡要跑八百米。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "要|yao4",
+        "跑|pao3",
+        "八|ba1",
+        "百|bai3",
+        "米|mi3"
+      ],
+      "spoken": "xin1 yi2/yao4/pao3/ba1/bai2/mi3 .",
+      "de": "Xinyi will 800 Meter laufen."
+    },
+    {
+      "id": "h3-l39-s23",
+      "zh": "八百米不长，可是很难跑。",
+      "words": [
+        "八|ba1",
+        "百|bai3",
+        "米|mi3",
+        "不|bu4",
+        "长|chang2",
+        "可是|ke3 shi4",
+        "很|hen3",
+        "难|nan2",
+        "跑|pao3"
+      ],
+      "spoken": "ba1/bai2/mi3/bu4/chang2 , ke3 shi4/hen3/nan2/pao3 .",
+      "de": "800 Meter sind nicht lang, aber schwer zu laufen."
+    },
+    {
+      "id": "h3-l39-s24",
+      "zh": "那个运动员一米九。",
+      "words": [
+        "那|na4",
+        "个|ge4",
+        "运动员|yun4 dong4 yuan2",
+        "一|yi1",
+        "米|mi3",
+        "九|jiu3"
+      ],
+      "spoken": "na4/ge5/yun4 dong4 yuan2/yi4/mi2/jiu3 .",
+      "de": "Der Sportler da ist 1,90 m groß.",
+      "lit": "Der Sportler da ist ein Meter neunzig."
+    },
+    {
+      "id": "h3-l39-s25",
+      "zh": "这个女生一米七五。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "女生|nv3 sheng1",
+        "一|yi1",
+        "米|mi3",
+        "七|qi1",
+        "五|wu3"
+      ],
+      "spoken": "zhe4/ge5/nv3 sheng1/yi4/mi3/qi1/wu3 .",
+      "de": "Diese Studentin ist 1,75 m groß.",
+      "lit": "Diese Studentin ist ein Meter fünfundsiebzig."
+    },
+    {
+      "id": "h3-l39-s26",
+      "zh": "你每天跑多少米？",
+      "words": [
+        "你|ni3",
+        "每|mei3",
+        "天|tian1",
+        "跑|pao3",
+        "多少|duo1 shao5",
+        "米|mi3"
+      ],
+      "spoken": "ni2/mei3/tian1/pao3/duo1 shao5/mi3 ?",
+      "de": "Wie viele Meter läufst du jeden Tag?",
+      "alt": [
+        "每天你跑多少米？"
+      ]
+    },
+    {
+      "id": "h3-l39-s27",
+      "zh": "他比我高，他一米八。",
+      "words": [
+        "他|ta1",
+        "比|bi3",
+        "我|wo3",
+        "高|gao1",
+        "他|ta1",
+        "一|yi1",
+        "米|mi3",
+        "八|ba1"
+      ],
+      "spoken": "ta1/bi2/wo3/gao1 , ta1/yi4/mi3/ba1 .",
+      "de": "Er ist größer als ich, er ist 1,80 m."
+    },
+    {
+      "id": "h3-l39-s28",
+      "zh": "一百米，他跑得最快。",
+      "words": [
+        "一|yi1",
+        "百|bai3",
+        "米|mi3",
+        "他|ta1",
+        "跑|pao3",
+        "得|de5",
+        "最|zui4",
+        "快|kuai4"
+      ],
+      "spoken": "yi4/bai2/mi3 , ta1/pao3/de5/zui4/kuai4 .",
+      "de": "Über hundert Meter läuft er am schnellsten.",
+      "lit": "Hundert Meter, er läuft am schnellsten."
+    },
+    {
+      "id": "h3-l39-v04",
+      "zh": "他要跑四百米。",
+      "words": [
+        "他|ta1",
+        "要|yao4",
+        "跑|pao3",
+        "四|si4",
+        "百|bai3",
+        "米|mi3"
+      ],
+      "spoken": "ta1/yao4/pao3/si4/bai2/mi3 .",
+      "de": "Er will 400 Meter laufen.",
+      "of": "h3-l39-s22"
+    },
+    {
+      "id": "h3-l39-s29",
+      "zh": "我把你的名字写在名单上了。",
+      "words": [
+        "我|wo3",
+        "把|ba3",
+        "你|ni3",
+        "的|de5",
+        "名字|ming2 zi5",
+        "写|xie3",
+        "在|zai4",
+        "名单|ming2 dan1",
+        "上|shang4",
+        "了|le5"
+      ],
+      "spoken": "wo2/ba2/ni3/de5/ming2 zi5/xie3/zai4/ming2 dan1/shang4/le5 .",
+      "de": "Ich habe deinen Namen auf die Liste geschrieben."
+    },
+    {
+      "id": "h3-l39-s30",
+      "zh": "你选什么比赛？",
+      "words": [
+        "你|ni3",
+        "选|xuan3",
+        "什么|shen2 me5",
+        "比赛|bi3 sai4"
+      ],
+      "spoken": "ni2/xuan3/shen2 me5/bi3 sai4 ?",
+      "de": "Welchen Wettkampf wählst du?",
+      "lit": "Welchen Wettkampf wählst du aus?"
+    },
+    {
+      "id": "h3-l39-s31",
+      "zh": "丽娜选了羽毛球。",
+      "words": [
+        "丽娜|li4 na4",
+        "选|xuan3",
+        "了|le5",
+        "羽毛球|yu3 mao2 qiu2"
+      ],
+      "spoken": "li4 na4/xuan3/le5/yu3 mao2 qiu2 .",
+      "de": "Lena hat Badminton gewählt."
+    },
+    {
+      "id": "h3-l39-s32",
+      "zh": "名单上没有我的名字。",
+      "words": [
+        "名单|ming2 dan1",
+        "上|shang4",
+        "没有|mei2 you3",
+        "我|wo3",
+        "的|de5",
+        "名字|ming2 zi5"
+      ],
+      "spoken": "ming2 dan1/shang4/mei2 you2/wo3/de5/ming2 zi5 .",
+      "de": "Mein Name steht nicht auf der Liste.",
+      "lit": "Auf der Liste gibt es meinen Namen nicht."
+    },
+    {
+      "id": "h3-l39-s33",
+      "zh": "你看看名单，有你吗？",
+      "words": [
+        "你|ni3",
+        "看看|kan4 kan5",
+        "名单|ming2 dan1",
+        "有|you3",
+        "你|ni3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/kan4 kan5/ming2 dan1 , you2/ni3/ma5 ?",
+      "de": "Schau auf die Liste, stehst du drauf?",
+      "lit": "Schau dir die Liste an, gibt es dich?"
+    },
+    {
+      "id": "h3-l39-s34",
+      "zh": "这么多，我不知道选哪个。",
+      "words": [
+        "这么|zhe4 me5",
+        "多|duo1",
+        "我|wo3",
+        "不|bu4",
+        "知道|zhi1 dao4",
+        "选|xuan3",
+        "哪个|na3 ge5"
+      ],
+      "spoken": "zhe4 me5/duo1 , wo3/bu4/zhi1 dao4/xuan2/na3 ge5 .",
+      "de": "So viele, ich weiß nicht, was ich nehmen soll.",
+      "lit": "So viele, ich weiß nicht, welches ich wählen soll."
+    },
+    {
+      "id": "h3-l39-s35",
+      "zh": "老师选了三个人。",
+      "words": [
+        "老师|lao3 shi1",
+        "选|xuan3",
+        "了|le5",
+        "三|san1",
+        "个|ge4",
+        "人|ren2"
+      ],
+      "spoken": "lao3 shi1/xuan3/le5/san1/ge5/ren2 .",
+      "de": "Der Lehrer hat drei Leute ausgewählt."
+    },
+    {
+      "id": "h3-l39-v05",
+      "zh": "欣怡选了八百米。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "选|xuan3",
+        "了|le5",
+        "八|ba1",
+        "百|bai3",
+        "米|mi3"
+      ],
+      "spoken": "xin1 yi2/xuan3/le5/ba1/bai2/mi3 .",
+      "de": "Xinyi hat die 800 Meter gewählt.",
+      "of": "h3-l39-s31"
+    },
+    {
+      "id": "h3-l39-s36",
+      "zh": "欣怡参加八百米，丽娜参加羽毛球比赛。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "参加|can1 jia1",
+        "八|ba1",
+        "百|bai3",
+        "米|mi3",
+        "丽娜|li4 na4",
+        "参加|can1 jia1",
+        "羽毛球|yu3 mao2 qiu2",
+        "比赛|bi3 sai4"
+      ],
+      "spoken": "xin1 yi2/can1 jia1/ba1/bai2/mi3 , li4 na4/can1 jia1/yu3 mao2 qiu2/bi3 sai4 .",
+      "de": "Xinyi läuft die 800 Meter, Lena spielt im Badmintonturnier mit.",
+      "lit": "Xinyi nimmt an den 800 Metern teil, Lena nimmt am Badmintonwettkampf teil."
+    },
+    {
+      "id": "h3-l39-s37",
+      "zh": "名单上已经有很多名字了。",
+      "words": [
+        "名单|ming2 dan1",
+        "上|shang4",
+        "已经|yi3 jing1",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "名字|ming2 zi5",
+        "了|le5"
+      ],
+      "spoken": "ming2 dan1/shang4/yi3 jing1/you2/hen3/duo1/ming2 zi5/le5 .",
+      "de": "Auf der Liste stehen schon viele Namen.",
+      "lit": "Auf der Liste gibt es schon viele Namen."
+    },
+    {
+      "id": "h3-l39-s38",
+      "zh": "运动会那天，你来看我们吧！",
+      "words": [
+        "运动会|yun4 dong4 hui4",
+        "那|na4",
+        "天|tian1",
+        "你|ni3",
+        "来|lai2",
+        "看|kan4",
+        "我们|wo3 men5",
+        "吧|ba5"
+      ],
+      "spoken": "yun4 dong4 hui4/na4/tian1 , ni3/lai2/kan4/wo3 men5/ba5 !",
+      "de": "Komm am Tag des Sportfests und schau uns zu!"
+    },
+    {
+      "id": "h3-l39-s39",
+      "zh": "你也选一个比赛吧！",
+      "words": [
+        "你|ni3",
+        "也|ye3",
+        "选|xuan3",
+        "一|yi1",
+        "个|ge4",
+        "比赛|bi3 sai4",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/ye2/xuan3/yi2/ge5/bi3 sai4/ba5 !",
+      "de": "Such du dir auch einen Wettkampf aus!"
+    },
+    {
+      "id": "h3-l39-v06",
+      "zh": "名单上已经有二十个名字了。",
+      "words": [
+        "名单|ming2 dan1",
+        "上|shang4",
+        "已经|yi3 jing1",
+        "有|you3",
+        "二|er4",
+        "十|shi2",
+        "个|ge4",
+        "名字|ming2 zi5",
+        "了|le5"
+      ],
+      "spoken": "ming2 dan1/shang4/yi3 jing1/you3/er4/shi2/ge5/ming2 zi5/le5 .",
+      "de": "Auf der Liste stehen schon zwanzig Namen.",
+      "lit": "Auf der Liste gibt es schon zwanzig Namen.",
+      "of": "h3-l39-s37"
+    },
+    {
+      "id": "h3-l40-s01",
+      "zh": "锻炼身体，要坚持下去。",
+      "words": [
+        "锻炼|duan4 lian4",
+        "身体|shen1 ti3",
+        "要|yao4",
+        "坚持|jian1 chi2",
+        "下去|xia4 qu4"
+      ],
+      "spoken": "duan4 lian4/shen1 ti3 , yao4/jian1 chi2/xia4 qu5 .",
+      "de": "Beim Training muss man dranbleiben.",
+      "lit": "Den Körper trainieren, man muss weiter durchhalten."
+    },
+    {
+      "id": "h3-l40-s02",
+      "zh": "太累了，我跑不下去了。",
+      "words": [
+        "太|tai4",
+        "累|lei4",
+        "了|le5",
+        "我|wo3",
+        "跑|pao3",
+        "不|bu4",
+        "下去|xia4 qu4",
+        "了|le5"
+      ],
+      "spoken": "tai4/lei4/le5 , wo2/pao3/bu5/xia4 qu5/le5 .",
+      "de": "Zu anstrengend, ich kann nicht mehr weiterlaufen.",
+      "lit": "Zu müde, ich kann nicht weiterlaufen."
+    },
+    {
+      "id": "h3-l40-s03",
+      "zh": "你说下去，我在听。",
+      "words": [
+        "你|ni3",
+        "说|shuo1",
+        "下去|xia4 qu4",
+        "我|wo3",
+        "在|zai4",
+        "听|ting1"
+      ],
+      "spoken": "ni3/shuo1/xia4 qu5 , wo3/zai4/ting1 .",
+      "de": "Sprich weiter, ich höre zu."
+    },
+    {
+      "id": "h3-l40-s04",
+      "zh": "丽娜和浩然在体育馆打羽毛球。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "浩然|hao4 ran2",
+        "在|zai4",
+        "体育馆|ti3 yu4 guan3",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2"
+      ],
+      "spoken": "li4 na4/he2/hao4 ran2/zai4/ti3 yu4 guan2/da2/yu3 mao2 qiu2 .",
+      "de": "Lena und Haoran spielen in der Sporthalle Badminton."
+    },
+    {
+      "id": "h3-l40-s05",
+      "zh": "你每天都锻炼吗？",
+      "words": [
+        "你|ni3",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "锻炼|duan4 lian4",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/mei3/tian1/dou1/duan4 lian4/ma5 ?",
+      "de": "Trainierst du jeden Tag?",
+      "alt": [
+        "每天你都锻炼吗？"
+      ]
+    },
+    {
+      "id": "h3-l40-s06",
+      "zh": "体育馆在学校的东边。",
+      "words": [
+        "体育馆|ti3 yu4 guan3",
+        "在|zai4",
+        "学校|xue2 xiao4",
+        "的|de5",
+        "东|dong1",
+        "边|bian1"
+      ],
+      "spoken": "ti3 yu4 guan3/zai4/xue2 xiao4/de5/dong1/bian1 .",
+      "de": "Die Sporthalle liegt im Osten der Uni.",
+      "lit": "Die Sporthalle ist auf der Ostseite der Schule."
+    },
+    {
+      "id": "h3-l40-s07",
+      "zh": "学汉语不容易，可是我会坚持下去。",
+      "words": [
+        "学|xue2",
+        "汉语|han4 yu3",
+        "不|bu4",
+        "容易|rong2 yi4",
+        "可是|ke3 shi4",
+        "我|wo3",
+        "会|hui4",
+        "坚持|jian1 chi2",
+        "下去|xia4 qu4"
+      ],
+      "spoken": "xue2/han4 yu3/bu4/rong2 yi4 , ke3 shi4/wo3/hui4/jian1 chi2/xia4 qu5 .",
+      "de": "Chinesisch lernen ist nicht leicht, aber ich bleibe dran."
+    },
+    {
+      "id": "h3-l40-v01",
+      "zh": "欣怡和丽娜在体育馆打网球。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "和|he2",
+        "丽娜|li4 na4",
+        "在|zai4",
+        "体育馆|ti3 yu4 guan3",
+        "打|da3",
+        "网球|wang3 qiu2"
+      ],
+      "spoken": "xin1 yi2/he2/li4 na4/zai4/ti3 yu4 guan2/da2/wang3 qiu2 .",
+      "de": "Xinyi und Lena spielen in der Sporthalle Tennis.",
+      "of": "h3-l40-s04"
+    },
+    {
+      "id": "h3-l40-s08",
+      "zh": "丽娜每天晚上练羽毛球。",
+      "words": [
+        "丽娜|li4 na4",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "练|lian4",
+        "羽毛球|yu3 mao2 qiu2"
+      ],
+      "spoken": "li4 na4/mei3/tian1/wan3 shang5/lian4/yu3 mao2 qiu2 .",
+      "de": "Lena übt jeden Abend Badminton.",
+      "alt": [
+        "每天丽娜晚上练羽毛球。",
+        "每天晚上丽娜练羽毛球。"
+      ]
+    },
+    {
+      "id": "h3-l40-s09",
+      "zh": "他跳得很高。",
+      "words": [
+        "他|ta1",
+        "跳|tiao4",
+        "得|de5",
+        "很|hen3",
+        "高|gao1"
+      ],
+      "spoken": "ta1/tiao4/de5/hen3/gao1 .",
+      "de": "Er springt sehr hoch."
+    },
+    {
+      "id": "h3-l40-s10",
+      "zh": "跑了一个小时，我的腿很疼。",
+      "words": [
+        "跑|pao3",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "我|wo3",
+        "的|de5",
+        "腿|tui3",
+        "很|hen3",
+        "疼|teng2"
+      ],
+      "spoken": "pao3/le5/yi2/ge5/xiao3 shi2 , wo3/de5/tui2/hen3/teng2 .",
+      "de": "Nach einer Stunde Laufen tun mir die Beine weh.",
+      "lit": "Ich bin eine Stunde gelaufen, meine Beine tun sehr weh."
+    },
+    {
+      "id": "h3-l40-s11",
+      "zh": "我的脚很大，这双鞋太小了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "脚|jiao3",
+        "很|hen3",
+        "大|da4",
+        "这|zhe4",
+        "双|shuang1",
+        "鞋|xie2",
+        "太|tai4",
+        "小|xiao3",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/jiao2/hen3/da4 , zhe4/shuang1/xie2/tai4/xiao3/le5 .",
+      "de": "Meine Füße sind groß, diese Schuhe sind zu klein."
+    },
+    {
+      "id": "h3-l40-s12",
+      "zh": "打羽毛球，你要每天练。",
+      "words": [
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2",
+        "你|ni3",
+        "要|yao4",
+        "每|mei3",
+        "天|tian1",
+        "练|lian4"
+      ],
+      "spoken": "da2/yu3 mao2 qiu2 , ni3/yao4/mei3/tian1/lian4 .",
+      "de": "Wenn du Badminton spielst, musst du jeden Tag üben.",
+      "lit": "Badminton spielen, du musst jeden Tag üben."
+    },
+    {
+      "id": "h3-l40-s13",
+      "zh": "小狗跳到了沙发上。",
+      "words": [
+        "小|xiao3",
+        "狗|gou3",
+        "跳|tiao4",
+        "到|dao4",
+        "了|le5",
+        "沙发|sha1 fa1",
+        "上|shang4"
+      ],
+      "spoken": "xiao2/gou3/tiao4/dao4/le5/sha1 fa1/shang5 .",
+      "de": "Der kleine Hund ist aufs Sofa gesprungen."
+    },
+    {
+      "id": "h3-l40-s14",
+      "zh": "我的脚疼，今天不能跑了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "脚|jiao3",
+        "疼|teng2",
+        "今天|jin1 tian1",
+        "不|bu4",
+        "能|neng2",
+        "跑|pao3",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/jiao3/teng2 , jin1 tian1/bu4/neng2/pao3/le5 .",
+      "de": "Mein Fuß tut weh, heute kann ich nicht laufen."
+    },
+    {
+      "id": "h3-l40-v02",
+      "zh": "丽娜每天晚上练汉字。",
+      "words": [
+        "丽娜|li4 na4",
+        "每|mei3",
+        "天|tian1",
+        "晚上|wan3 shang5",
+        "练|lian4",
+        "汉字|han4 zi4"
+      ],
+      "spoken": "li4 na4/mei3/tian1/wan3 shang5/lian4/han4 zi4 .",
+      "de": "Lena übt jeden Abend Schriftzeichen.",
+      "alt": [
+        "每天丽娜晚上练汉字。",
+        "每天晚上丽娜练汉字。"
+      ],
+      "of": "h3-l40-s08"
+    },
+    {
+      "id": "h3-l40-s15",
+      "zh": "欣怡一边跑步，一边听音乐。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "一边|yi4 bian1",
+        "跑步|pao3 bu4",
+        "一边|yi4 bian1",
+        "听|ting1",
+        "音乐|yin1 yue4"
+      ],
+      "spoken": "xin1 yi2/yi4 bian1/pao3 bu4 , yi4 bian1/ting1/yin1 yue4 .",
+      "de": "Xinyi hört beim Laufen Musik.",
+      "lit": "Xinyi läuft und hört dabei Musik."
+    },
+    {
+      "id": "h3-l40-s16",
+      "zh": "浩然一边吃包子，一边看手机。",
+      "words": [
+        "浩然|hao4 ran2",
+        "一边|yi4 bian1",
+        "吃|chi1",
+        "包子|bao1 zi5",
+        "一边|yi4 bian1",
+        "看|kan4",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "hao4 ran2/yi4 bian1/chi1/bao1 zi5 , yi4 bian1/kan4/shou3 ji1 .",
+      "de": "Haoran isst Baozi und schaut dabei aufs Handy."
+    },
+    {
+      "id": "h3-l40-s17",
+      "zh": "我们一边走，一边聊吧。",
+      "words": [
+        "我们|wo3 men5",
+        "一边|yi4 bian1",
+        "走|zou3",
+        "一边|yi4 bian1",
+        "聊|liao2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 bian1/zou3 , yi4 bian1/liao2/ba5 .",
+      "de": "Lass uns beim Gehen reden.",
+      "lit": "Lass uns gehen und dabei plaudern."
+    },
+    {
+      "id": "h3-l40-s18",
+      "zh": "她跑步的时候用耳机听音乐。",
+      "words": [
+        "她|ta1",
+        "跑步|pao3 bu4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "用|yong4",
+        "耳机|er3 ji1",
+        "听|ting1",
+        "音乐|yin1 yue4"
+      ],
+      "spoken": "ta1/pao3 bu4/de5/shi2 hou5/yong4/er3 ji1/ting1/yin1 yue4 .",
+      "de": "Beim Laufen hört sie Musik über Kopfhörer.",
+      "lit": "Wenn sie läuft, hört sie mit Kopfhörern Musik."
+    },
+    {
+      "id": "h3-l40-s19",
+      "zh": "我的耳机呢？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "耳机|er3 ji1",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/de5/er3 ji1/ne5 ?",
+      "de": "Wo sind meine Kopfhörer?"
+    },
+    {
+      "id": "h3-l40-s20",
+      "zh": "妈妈一边做饭，一边唱歌。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "一边|yi4 bian1",
+        "做饭|zuo4 fan4",
+        "一边|yi4 bian1",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "ma1 ma5/yi4 bian1/zuo4 fan4 , yi4 bian1/chang4/ge1 .",
+      "de": "Mama singt beim Kochen.",
+      "lit": "Mama kocht und singt dabei Lieder."
+    },
+    {
+      "id": "h3-l40-s21",
+      "zh": "这是新耳机，送给你。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "新|xin1",
+        "耳机|er3 ji1",
+        "送|song4",
+        "给|gei3",
+        "你|ni3"
+      ],
+      "spoken": "zhe4/shi4/xin1/er3 ji1 , song4/gei2/ni3 .",
+      "de": "Das sind neue Kopfhörer, die schenke ich dir."
+    },
+    {
+      "id": "h3-l40-v03",
+      "zh": "保罗一边跑步，一边听音乐。",
+      "words": [
+        "保罗|bao3 luo2",
+        "一边|yi4 bian1",
+        "跑步|pao3 bu4",
+        "一边|yi4 bian1",
+        "听|ting1",
+        "音乐|yin1 yue4"
+      ],
+      "spoken": "bao3 luo2/yi4 bian1/pao3 bu4 , yi4 bian1/ting1/yin1 yue4 .",
+      "de": "Paul hört beim Laufen Musik.",
+      "lit": "Paul läuft und hört dabei Musik.",
+      "of": "h3-l40-s15"
+    },
+    {
+      "id": "h3-l40-s22",
+      "zh": "为了运动会，欣怡每天早上跑八百米。",
+      "words": [
+        "为了|wei4 le5",
+        "运动会|yun4 dong4 hui4",
+        "欣怡|xin1 yi2",
+        "每|mei3",
+        "天|tian1",
+        "早上|zao3 shang5",
+        "跑|pao3",
+        "八|ba1",
+        "百|bai3",
+        "米|mi3"
+      ],
+      "spoken": "wei4 le5/yun4 dong4 hui4 , xin1 yi2/mei3/tian1/zao3 shang5/pao3/ba1/bai2/mi3 .",
+      "de": "Für das Sportfest läuft Xinyi jeden Morgen 800 Meter.",
+      "alt": [
+        "为了运动会，每天欣怡早上跑八百米。",
+        "为了运动会，每天早上欣怡跑八百米。"
+      ]
+    },
+    {
+      "id": "h3-l40-s23",
+      "zh": "丽娜和浩然一边打羽毛球，一边聊天儿。",
+      "words": [
+        "丽娜|li4 na4",
+        "和|he2",
+        "浩然|hao4 ran2",
+        "一边|yi4 bian1",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2",
+        "一边|yi4 bian1",
+        "聊天儿|liao2 tian1 r5"
+      ],
+      "spoken": "li4 na4/he2/hao4 ran2/yi4 bian1/da2/yu3 mao2 qiu2 , yi4 bian1/liao2 tian1 r5 .",
+      "de": "Lena und Haoran unterhalten sich beim Badminton.",
+      "lit": "Lena und Haoran spielen Badminton und plaudern dabei."
+    },
+    {
+      "id": "h3-l40-s24",
+      "zh": "晚上我们去体育馆练球吧。",
+      "words": [
+        "晚上|wan3 shang5",
+        "我们|wo3 men5",
+        "去|qu4",
+        "体育馆|ti3 yu4 guan3",
+        "练|lian4",
+        "球|qiu2",
+        "吧|ba5"
+      ],
+      "spoken": "wan3 shang5/wo3 men5/qu4/ti3 yu4 guan3/lian4/qiu2/ba5 .",
+      "de": "Lass uns abends in die Sporthalle gehen und trainieren.",
+      "lit": "Abends gehen wir in die Sporthalle Ball üben.",
+      "alt": [
+        "我们晚上去体育馆练球吧。"
+      ]
+    },
+    {
+      "id": "h3-l40-s25",
+      "zh": "你的腿还疼吗？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "腿|tui3",
+        "还|hai2",
+        "疼|teng2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/de5/tui3/hai2/teng2/ma5 ?",
+      "de": "Tun dir die Beine noch weh?"
+    },
+    {
+      "id": "h3-l40-v04",
+      "zh": "浩然和欣怡一边跑步，一边聊天儿。",
+      "words": [
+        "浩然|hao4 ran2",
+        "和|he2",
+        "欣怡|xin1 yi2",
+        "一边|yi4 bian1",
+        "跑步|pao3 bu4",
+        "一边|yi4 bian1",
+        "聊天儿|liao2 tian1 r5"
+      ],
+      "spoken": "hao4 ran2/he2/xin1 yi2/yi4 bian1/pao3 bu4 , yi4 bian1/liao2 tian1 r5 .",
+      "de": "Haoran und Xinyi unterhalten sich beim Laufen.",
+      "lit": "Haoran und Xinyi laufen und plaudern dabei.",
+      "of": "h3-l40-s23"
+    },
+    {
+      "id": "h3-l40-s26",
+      "zh": "欣怡越跑越快。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "越|yue4",
+        "跑|pao3",
+        "越|yue4",
+        "快|kuai4"
+      ],
+      "spoken": "xin1 yi2/yue4/pao3/yue4/kuai4 .",
+      "de": "Xinyi läuft immer schneller.",
+      "lit": "Je mehr Xinyi läuft, desto schneller wird sie."
+    },
+    {
+      "id": "h3-l40-s27",
+      "zh": "朋友越多越好。",
+      "words": [
+        "朋友|peng2 you5",
+        "越|yue4",
+        "多|duo1",
+        "越|yue4",
+        "好|hao3"
+      ],
+      "spoken": "peng2 you5/yue4/duo1/yue4/hao3 .",
+      "de": "Je mehr Freunde, desto besser."
+    },
+    {
+      "id": "h3-l40-s28",
+      "zh": "我越学越喜欢汉语。",
+      "words": [
+        "我|wo3",
+        "越|yue4",
+        "学|xue2",
+        "越|yue4",
+        "喜欢|xi3 huan5",
+        "汉语|han4 yu3"
+      ],
+      "spoken": "wo3/yue4/xue2/yue4/xi3 huan5/han4 yu3 .",
+      "de": "Je mehr ich lerne, desto lieber mag ich Chinesisch."
+    },
+    {
+      "id": "h3-l40-s29",
+      "zh": "雨越下越大。",
+      "words": [
+        "雨|yu3",
+        "越|yue4",
+        "下|xia4",
+        "越|yue4",
+        "大|da4"
+      ],
+      "spoken": "yu3/yue4/xia4/yue4/da4 .",
+      "de": "Der Regen wird immer stärker.",
+      "lit": "Je mehr es regnet, desto größer wird der Regen."
+    },
+    {
+      "id": "h3-l40-s30",
+      "zh": "丽娜越打越好。",
+      "words": [
+        "丽娜|li4 na4",
+        "越|yue4",
+        "打|da3",
+        "越|yue4",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/yue4/da3/yue4/hao3 .",
+      "de": "Lena spielt immer besser."
+    },
+    {
+      "id": "h3-l40-s31",
+      "zh": "你早一点儿来，越早越好。",
+      "words": [
+        "你|ni3",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "来|lai2",
+        "越|yue4",
+        "早|zao3",
+        "越|yue4",
+        "好|hao3"
+      ],
+      "spoken": "ni2/zao3/yi4 dian3 r5/lai2 , yue4/zao3/yue4/hao3 .",
+      "de": "Komm früh, je früher, desto besser.",
+      "lit": "Komm ein bisschen früher, je früher, desto besser."
+    },
+    {
+      "id": "h3-l40-s32",
+      "zh": "他越说越快，我听不懂了。",
+      "words": [
+        "他|ta1",
+        "越|yue4",
+        "说|shuo1",
+        "越|yue4",
+        "快|kuai4",
+        "我|wo3",
+        "听|ting1",
+        "不|bu4",
+        "懂|dong3",
+        "了|le5"
+      ],
+      "spoken": "ta1/yue4/shuo1/yue4/kuai4 , wo3/ting1/bu5/dong3/le5 .",
+      "de": "Er redet immer schneller, ich verstehe nichts mehr."
+    },
+    {
+      "id": "h3-l40-v05",
+      "zh": "浩然越跑越慢。",
+      "words": [
+        "浩然|hao4 ran2",
+        "越|yue4",
+        "跑|pao3",
+        "越|yue4",
+        "慢|man4"
+      ],
+      "spoken": "hao4 ran2/yue4/pao3/yue4/man4 .",
+      "de": "Haoran läuft immer langsamer.",
+      "lit": "Je mehr Haoran läuft, desto langsamer wird er.",
+      "of": "h3-l40-s26"
+    },
+    {
+      "id": "h3-l40-s33",
+      "zh": "丽娜每天练一个小时，越打越好。",
+      "words": [
+        "丽娜|li4 na4",
+        "每|mei3",
+        "天|tian1",
+        "练|lian4",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "越|yue4",
+        "打|da3",
+        "越|yue4",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/mei3/tian1/lian4/yi2/ge5/xiao3 shi2 , yue4/da3/yue4/hao3 .",
+      "de": "Lena übt jeden Tag eine Stunde und spielt immer besser.",
+      "alt": [
+        "每天丽娜练一个小时，越打越好。"
+      ]
+    },
+    {
+      "id": "h3-l40-s34",
+      "zh": "浩然跑了十分钟就跑不下去了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "跑|pao3",
+        "了|le5",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "就|jiu4",
+        "跑|pao3",
+        "不|bu4",
+        "下去|xia4 qu4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/pao3/le5/shi2/fen1 zhong1/jiu4/pao3/bu5/xia4 qu5/le5 .",
+      "de": "Nach zehn Minuten Laufen konnte Haoran nicht mehr.",
+      "lit": "Haoran ist zehn Minuten gelaufen, da konnte er schon nicht weiterlaufen."
+    },
+    {
+      "id": "h3-l40-s35",
+      "zh": "你的脚怎么了？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "脚|jiao3",
+        "怎么|zen3 me5",
+        "了|le5"
+      ],
+      "spoken": "ni3/de5/jiao2/zen3 me5/le5 ?",
+      "de": "Was ist mit deinem Fuß?"
+    },
+    {
+      "id": "h3-l40-s36",
+      "zh": "我们一边练，一边听音乐吧。",
+      "words": [
+        "我们|wo3 men5",
+        "一边|yi4 bian1",
+        "练|lian4",
+        "一边|yi4 bian1",
+        "听|ting1",
+        "音乐|yin1 yue4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 bian1/lian4 , yi4 bian1/ting1/yin1 yue4/ba5 .",
+      "de": "Lass uns beim Üben Musik hören.",
+      "lit": "Lass uns üben und dabei Musik hören."
+    },
+    {
+      "id": "h3-l41-s01",
+      "zh": "丽娜打羽毛球打了一个下午。",
+      "words": [
+        "丽娜|li4 na4",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2",
+        "打|da3",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "下午|xia4 wu3"
+      ],
+      "spoken": "li4 na4/da2/yu3 mao2 qiu2/da3/le5/yi2/ge5/xia4 wu3 .",
+      "de": "Lena hat den ganzen Nachmittag Badminton gespielt.",
+      "lit": "Lena hat einen Nachmittag lang Badminton gespielt."
+    },
+    {
+      "id": "h3-l41-s02",
+      "zh": "欣怡跑步跑了一个小时。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "跑步|pao3 bu4",
+        "跑|pao3",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "xin1 yi2/pao3 bu4/pao3/le5/yi2/ge5/xiao3 shi2 .",
+      "de": "Xinyi ist eine Stunde gelaufen."
+    },
+    {
+      "id": "h3-l41-s03",
+      "zh": "那个女生打球打得非常好。",
+      "words": [
+        "那|na4",
+        "个|ge4",
+        "女生|nv3 sheng1",
+        "打|da3",
+        "球|qiu2",
+        "打|da3",
+        "得|de5",
+        "非常|fei1 chang2",
+        "好|hao3"
+      ],
+      "spoken": "na4/ge5/nv3 sheng1/da3/qiu2/da3/de5/fei1 chang2/hao3 .",
+      "de": "Die Studentin da spielt hervorragend.",
+      "lit": "Die Studentin da spielt sehr gut Ball."
+    },
+    {
+      "id": "h3-l41-s04",
+      "zh": "比赛的时候，很多人站在球场外面看。",
+      "words": [
+        "比赛|bi3 sai4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "站|zhan4",
+        "在|zai4",
+        "球场|qiu2 chang3",
+        "外面|wai4 mian4",
+        "看|kan4"
+      ],
+      "spoken": "bi3 sai4/de5/shi2 hou5 , hen3/duo1/ren2/zhan4/zai4/qiu2 chang3/wai4 mian5/kan4 .",
+      "de": "Beim Spiel stehen viele Leute am Spielfeld und schauen zu.",
+      "lit": "Während des Wettkampfs stehen viele Leute außerhalb des Spielfelds und schauen."
+    },
+    {
+      "id": "h3-l41-s05",
+      "zh": "现在她就站在丽娜面前。",
+      "words": [
+        "现在|xian4 zai4",
+        "她|ta1",
+        "就|jiu4",
+        "站|zhan4",
+        "在|zai4",
+        "丽娜|li4 na4",
+        "面前|mian4 qian2"
+      ],
+      "spoken": "xian4 zai4/ta1/jiu4/zhan4/zai4/li4 na4/mian4 qian2 .",
+      "de": "Jetzt steht sie direkt vor Lena.",
+      "alt": [
+        "她现在就站在丽娜面前。"
+      ]
+    },
+    {
+      "id": "h3-l41-s06",
+      "zh": "丽娜走到了球场上。",
+      "words": [
+        "丽娜|li4 na4",
+        "走|zou3",
+        "到|dao4",
+        "了|le5",
+        "球场|qiu2 chang3",
+        "上|shang4"
+      ],
+      "spoken": "li4 na4/zou3/dao4/le5/qiu2 chang3/shang4 .",
+      "de": "Lena ist aufs Spielfeld gegangen."
+    },
+    {
+      "id": "h3-l41-s07",
+      "zh": "在老师面前，他不说话。",
+      "words": [
+        "在|zai4",
+        "老师|lao3 shi1",
+        "面前|mian4 qian2",
+        "他|ta1",
+        "不|bu4",
+        "说话|shuo1 hua4"
+      ],
+      "spoken": "zai4/lao3 shi1/mian4 qian2 , ta1/bu4/shuo1 hua4 .",
+      "de": "Vor dem Lehrer sagt er nichts."
+    },
+    {
+      "id": "h3-l41-v01",
+      "zh": "浩然打篮球打了一个下午。",
+      "words": [
+        "浩然|hao4 ran2",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "打|da3",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "下午|xia4 wu3"
+      ],
+      "spoken": "hao4 ran2/da3/lan2 qiu2/da3/le5/yi2/ge5/xia4 wu3 .",
+      "de": "Haoran hat den ganzen Nachmittag Basketball gespielt.",
+      "lit": "Haoran hat einen Nachmittag lang Basketball gespielt.",
+      "of": "h3-l41-s01"
+    },
+    {
+      "id": "h3-l41-s08",
+      "zh": "丽娜得分了！",
+      "words": [
+        "丽娜|li4 na4",
+        "得分|de2 fen1",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/de2 fen1/le5 !",
+      "de": "Lena hat einen Punkt gemacht!",
+      "lit": "Lena hat gepunktet!"
+    },
+    {
+      "id": "h3-l41-s09",
+      "zh": "那个女生一直在得分。",
+      "words": [
+        "那|na4",
+        "个|ge4",
+        "女生|nv3 sheng1",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "得分|de2 fen1"
+      ],
+      "spoken": "na4/ge5/nv3 sheng1/yi4 zhi2/zai4/de2 fen1 .",
+      "de": "Die Studentin macht einen Punkt nach dem anderen.",
+      "lit": "Die Studentin punktet die ganze Zeit."
+    },
+    {
+      "id": "h3-l41-s10",
+      "zh": "在她面前，丽娜很难得分。",
+      "words": [
+        "在|zai4",
+        "她|ta1",
+        "面前|mian4 qian2",
+        "丽娜|li4 na4",
+        "很|hen3",
+        "难|nan2",
+        "得分|de2 fen1"
+      ],
+      "spoken": "zai4/ta1/mian4 qian2 , li4 na4/hen3/nan2/de2 fen1 .",
+      "de": "Gegen sie ist es für Lena schwer, Punkte zu machen.",
+      "lit": "Vor ihr punktet Lena nur schwer."
+    },
+    {
+      "id": "h3-l41-s11",
+      "zh": "这个球，谁得分了？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "球|qiu2",
+        "谁|shei2",
+        "得分|de2 fen1",
+        "了|le5"
+      ],
+      "spoken": "zhe4/ge5/qiu2 , shei2/de2 fen1/le5 ?",
+      "de": "Wer hat bei diesem Ball gepunktet?",
+      "lit": "Dieser Ball, wer hat gepunktet?"
+    },
+    {
+      "id": "h3-l41-s12",
+      "zh": "你得分了，太好了！",
+      "words": [
+        "你|ni3",
+        "得分|de2 fen1",
+        "了|le5",
+        "太|tai4",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "ni3/de2 fen1/le5 , tai4/hao3/le5 !",
+      "de": "Du hast gepunktet, super!"
+    },
+    {
+      "id": "h3-l41-s13",
+      "zh": "这次我没得分。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "我|wo3",
+        "没|mei2",
+        "得分|de2 fen1"
+      ],
+      "spoken": "zhe4/ci4/wo3/mei2/de2 fen1 .",
+      "de": "Diesmal habe ich keinen Punkt gemacht."
+    },
+    {
+      "id": "h3-l41-s14",
+      "zh": "下个球，我一定要得分！",
+      "words": [
+        "下|xia4",
+        "个|ge4",
+        "球|qiu2",
+        "我|wo3",
+        "一定|yi2 ding4",
+        "要|yao4",
+        "得分|de2 fen1"
+      ],
+      "spoken": "xia4/ge5/qiu2 , wo3/yi2 ding4/yao4/de2 fen1 !",
+      "de": "Beim nächsten Ball will ich unbedingt punkten!"
+    },
+    {
+      "id": "h3-l41-v02",
+      "zh": "浩然得分了！",
+      "words": [
+        "浩然|hao4 ran2",
+        "得分|de2 fen1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de2 fen1/le5 !",
+      "de": "Haoran hat einen Punkt gemacht!",
+      "lit": "Haoran hat gepunktet!",
+      "of": "h3-l41-s08"
+    },
+    {
+      "id": "h3-l41-s15",
+      "zh": "我比她早到了十分钟。",
+      "words": [
+        "我|wo3",
+        "比|bi3",
+        "她|ta1",
+        "早|zao3",
+        "到|dao4",
+        "了|le5",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "wo2/bi3/ta1/zao3/dao4/le5/shi2/fen1 zhong1 .",
+      "de": "Ich war zehn Minuten früher da als sie.",
+      "lit": "Ich bin zehn Minuten früher als sie angekommen."
+    },
+    {
+      "id": "h3-l41-s16",
+      "zh": "她比丽娜多练了五年。",
+      "words": [
+        "她|ta1",
+        "比|bi3",
+        "丽娜|li4 na4",
+        "多|duo1",
+        "练|lian4",
+        "了|le5",
+        "五|wu3",
+        "年|nian2"
+      ],
+      "spoken": "ta1/bi3/li4 na4/duo1/lian4/le5/wu3/nian2 .",
+      "de": "Sie hat fünf Jahre länger trainiert als Lena.",
+      "lit": "Sie hat fünf Jahre mehr geübt als Lena."
+    },
+    {
+      "id": "h3-l41-s17",
+      "zh": "浩然比我多吃了三个包子。",
+      "words": [
+        "浩然|hao4 ran2",
+        "比|bi3",
+        "我|wo3",
+        "多|duo1",
+        "吃|chi1",
+        "了|le5",
+        "三|san1",
+        "个|ge4",
+        "包子|bao1 zi5"
+      ],
+      "spoken": "hao4 ran2/bi2/wo3/duo1/chi1/le5/san1/ge5/bao1 zi5 .",
+      "de": "Haoran hat drei Baozi mehr gegessen als ich."
+    },
+    {
+      "id": "h3-l41-s18",
+      "zh": "欣怡每天比我早起一个小时。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "每|mei3",
+        "天|tian1",
+        "比|bi3",
+        "我|wo3",
+        "早|zao3",
+        "起|qi3",
+        "一|yi1",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "xin1 yi2/mei3/tian1/bi2/wo2/zao2/qi3/yi2/ge5/xiao3 shi2 .",
+      "de": "Xinyi steht jeden Tag eine Stunde früher auf als ich.",
+      "alt": [
+        "每天欣怡比我早起一个小时。"
+      ]
+    },
+    {
+      "id": "h3-l41-s19",
+      "zh": "他比我晚来了半个小时。",
+      "words": [
+        "他|ta1",
+        "比|bi3",
+        "我|wo3",
+        "晚|wan3",
+        "来|lai2",
+        "了|le5",
+        "半|ban4",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "ta1/bi2/wo2/wan3/lai2/le5/ban4/ge5/xiao3 shi2 .",
+      "de": "Er kam eine halbe Stunde später als ich."
+    },
+    {
+      "id": "h3-l41-s20",
+      "zh": "你比我少跑了两百米。",
+      "words": [
+        "你|ni3",
+        "比|bi3",
+        "我|wo3",
+        "少|shao3",
+        "跑|pao3",
+        "了|le5",
+        "两|liang3",
+        "百|bai3",
+        "米|mi3"
+      ],
+      "spoken": "ni2/bi2/wo2/shao2/pao3/le5/liang2/bai2/mi3 .",
+      "de": "Du bist 200 Meter weniger gelaufen als ich."
+    },
+    {
+      "id": "h3-l41-s21",
+      "zh": "我们比他们早走十分钟吧。",
+      "words": [
+        "我们|wo3 men5",
+        "比|bi3",
+        "他们|ta1 men5",
+        "早|zao3",
+        "走|zou3",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/bi3/ta1 men5/zao2/zou3/shi2/fen1 zhong1/ba5 .",
+      "de": "Lass uns zehn Minuten früher gehen als sie."
+    },
+    {
+      "id": "h3-l41-v03",
+      "zh": "他比我早到了五分钟。",
+      "words": [
+        "他|ta1",
+        "比|bi3",
+        "我|wo3",
+        "早|zao3",
+        "到|dao4",
+        "了|le5",
+        "五|wu3",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "ta1/bi2/wo2/zao3/dao4/le5/wu3/fen1 zhong1 .",
+      "de": "Er war fünf Minuten früher da als ich.",
+      "lit": "Er ist fünf Minuten früher als ich angekommen.",
+      "of": "h3-l41-s15"
+    },
+    {
+      "id": "h3-l41-s22",
+      "zh": "丽娜走到球场上，那个女生已经在等她了。",
+      "words": [
+        "丽娜|li4 na4",
+        "走|zou3",
+        "到|dao4",
+        "球场|qiu2 chang3",
+        "上|shang4",
+        "那|na4",
+        "个|ge4",
+        "女生|nv3 sheng1",
+        "已经|yi3 jing1",
+        "在|zai4",
+        "等|deng3",
+        "她|ta1",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/zou3/dao4/qiu2 chang3/shang4 , na4/ge5/nv3 sheng1/yi3 jing1/zai4/deng3/ta1/le5 .",
+      "de": "Lena geht aufs Spielfeld, die Studentin wartet schon auf sie."
+    },
+    {
+      "id": "h3-l41-s23",
+      "zh": "那个女生打羽毛球打了十年了。",
+      "words": [
+        "那|na4",
+        "个|ge4",
+        "女生|nv3 sheng1",
+        "打|da3",
+        "羽毛球|yu3 mao2 qiu2",
+        "打|da3",
+        "了|le5",
+        "十|shi2",
+        "年|nian2",
+        "了|le5"
+      ],
+      "spoken": "na4/ge5/nv3 sheng1/da2/yu3 mao2 qiu2/da3/le5/shi2/nian2/le5 .",
+      "de": "Die Studentin spielt seit zehn Jahren Badminton.",
+      "lit": "Die Studentin hat zehn Jahre lang Badminton gespielt, bis jetzt."
+    },
+    {
+      "id": "h3-l41-s24",
+      "zh": "比赛开始了！",
+      "words": [
+        "比赛|bi3 sai4",
+        "开始|kai1 shi3",
+        "了|le5"
+      ],
+      "spoken": "bi3 sai4/kai1 shi3/le5 !",
+      "de": "Das Spiel beginnt!",
+      "lit": "Der Wettkampf hat angefangen!"
+    },
+    {
+      "id": "h3-l41-s25",
+      "zh": "丽娜一直没得分。",
+      "words": [
+        "丽娜|li4 na4",
+        "一直|yi4 zhi2",
+        "没|mei2",
+        "得分|de2 fen1"
+      ],
+      "spoken": "li4 na4/yi4 zhi2/mei2/de2 fen1 .",
+      "de": "Lena macht lange keinen Punkt.",
+      "lit": "Lena hat die ganze Zeit nicht gepunktet."
+    },
+    {
+      "id": "h3-l41-v04",
+      "zh": "浩然打篮球打了五年了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "打|da3",
+        "篮球|lan2 qiu2",
+        "打|da3",
+        "了|le5",
+        "五|wu3",
+        "年|nian2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/da3/lan2 qiu2/da3/le5/wu3/nian2/le5 .",
+      "de": "Haoran spielt seit fünf Jahren Basketball.",
+      "lit": "Haoran hat fünf Jahre lang Basketball gespielt, bis jetzt.",
+      "of": "h3-l41-s23"
+    },
+    {
+      "id": "h3-l41-s26",
+      "zh": "只有每天练，才能打得好。",
+      "words": [
+        "只有|zhi3 you3",
+        "每|mei3",
+        "天|tian1",
+        "练|lian4",
+        "才|cai2",
+        "能|neng2",
+        "打|da3",
+        "得|de5",
+        "好|hao3"
+      ],
+      "spoken": "zhi2 you2/mei3/tian1/lian4 , cai2/neng2/da3/de5/hao3 .",
+      "de": "Nur wer jeden Tag übt, kann gut spielen.",
+      "lit": "Nur wenn man jeden Tag übt, kann man gut spielen."
+    },
+    {
+      "id": "h3-l41-s27",
+      "zh": "只有坚持锻炼，才能跑得快。",
+      "words": [
+        "只有|zhi3 you3",
+        "坚持|jian1 chi2",
+        "锻炼|duan4 lian4",
+        "才|cai2",
+        "能|neng2",
+        "跑|pao3",
+        "得|de5",
+        "快|kuai4"
+      ],
+      "spoken": "zhi2 you3/jian1 chi2/duan4 lian4 , cai2/neng2/pao3/de5/kuai4 .",
+      "de": "Nur wer beim Training dranbleibt, kann schnell laufen.",
+      "lit": "Nur wenn man beim Trainieren durchhält, kann man schnell laufen."
+    },
+    {
+      "id": "h3-l41-s28",
+      "zh": "名单上只有三个人。",
+      "words": [
+        "名单|ming2 dan1",
+        "上|shang4",
+        "只有|zhi3 you3",
+        "三|san1",
+        "个|ge4",
+        "人|ren2"
+      ],
+      "spoken": "ming2 dan1/shang4/zhi2 you3/san1/ge5/ren2 .",
+      "de": "Auf der Liste stehen nur drei Leute.",
+      "lit": "Auf der Liste gibt es nur drei Leute."
+    },
+    {
+      "id": "h3-l41-s29",
+      "zh": "只有你来，我才去。",
+      "words": [
+        "只有|zhi3 you3",
+        "你|ni3",
+        "来|lai2",
+        "我|wo3",
+        "才|cai2",
+        "去|qu4"
+      ],
+      "spoken": "zhi2 you2/ni3/lai2 , wo3/cai2/qu4 .",
+      "de": "Nur wenn du kommst, gehe ich hin."
+    },
+    {
+      "id": "h3-l41-s30",
+      "zh": "只有认真学习，才能考好。",
+      "words": [
+        "只有|zhi3 you3",
+        "认真|ren4 zhen1",
+        "学习|xue2 xi2",
+        "才|cai2",
+        "能|neng2",
+        "考|kao3",
+        "好|hao3"
+      ],
+      "spoken": "zhi2 you3/ren4 zhen1/xue2 xi2 , cai2/neng2/kao2/hao3 .",
+      "de": "Nur wer fleißig lernt, schreibt gute Noten.",
+      "lit": "Nur wenn man gewissenhaft lernt, kann man die Prüfung gut schreiben."
+    },
+    {
+      "id": "h3-l41-s31",
+      "zh": "今天体育馆里只有我们两个人。",
+      "words": [
+        "今天|jin1 tian1",
+        "体育馆|ti3 yu4 guan3",
+        "里|li3",
+        "只有|zhi3 you3",
+        "我们|wo3 men5",
+        "两|liang3",
+        "个|ge4",
+        "人|ren2"
+      ],
+      "spoken": "jin1 tian1/ti3 yu4 guan2/li2/zhi2 you2/wo3 men5/liang3/ge5/ren2 .",
+      "de": "Heute sind nur wir zwei in der Sporthalle.",
+      "alt": [
+        "体育馆里今天只有我们两个人。"
+      ]
+    },
+    {
+      "id": "h3-l41-v05",
+      "zh": "名单上只有五个人。",
+      "words": [
+        "名单|ming2 dan1",
+        "上|shang4",
+        "只有|zhi3 you3",
+        "五|wu3",
+        "个|ge4",
+        "人|ren2"
+      ],
+      "spoken": "ming2 dan1/shang4/zhi2 you2/wu3/ge5/ren2 .",
+      "de": "Auf der Liste stehen nur fünf Leute.",
+      "lit": "Auf der Liste gibt es nur fünf Leute.",
+      "of": "h3-l41-s28"
+    },
+    {
+      "id": "h3-l41-s32",
+      "zh": "丽娜打球打得很累，可是很开心。",
+      "words": [
+        "丽娜|li4 na4",
+        "打|da3",
+        "球|qiu2",
+        "打|da3",
+        "得|de5",
+        "很|hen3",
+        "累|lei4",
+        "可是|ke3 shi4",
+        "很|hen3",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "li4 na4/da3/qiu2/da3/de5/hen3/lei4 , ke3 shi4/hen3/kai1 xin1 .",
+      "de": "Lena ist vom Spielen müde, aber sie hat Spaß.",
+      "lit": "Lena hat sich beim Ballspielen müde gespielt, aber sie ist sehr fröhlich."
+    },
+    {
+      "id": "h3-l41-s33",
+      "zh": "浩然站在球场外面看。",
+      "words": [
+        "浩然|hao4 ran2",
+        "站|zhan4",
+        "在|zai4",
+        "球场|qiu2 chang3",
+        "外面|wai4 mian4",
+        "看|kan4"
+      ],
+      "spoken": "hao4 ran2/zhan4/zai4/qiu2 chang3/wai4 mian5/kan4 .",
+      "de": "Haoran steht am Spielfeld und schaut zu.",
+      "lit": "Haoran steht außerhalb des Spielfelds und schaut."
+    },
+    {
+      "id": "h3-l41-s34",
+      "zh": "下次我比你早来十分钟。",
+      "words": [
+        "下|xia4",
+        "次|ci4",
+        "我|wo3",
+        "比|bi3",
+        "你|ni3",
+        "早|zao3",
+        "来|lai2",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "xia4/ci4/wo2/bi2/ni2/zao3/lai2/shi2/fen1 zhong1 .",
+      "de": "Nächstes Mal komme ich zehn Minuten früher als du."
+    },
+    {
+      "id": "h3-l41-s35",
+      "zh": "只有她得分了。",
+      "words": [
+        "只有|zhi3 you3",
+        "她|ta1",
+        "得分|de2 fen1",
+        "了|le5"
+      ],
+      "spoken": "zhi2 you3/ta1/de2 fen1/le5 .",
+      "de": "Nur sie hat gepunktet."
+    },
+    {
+      "id": "h3-l42-s01",
+      "zh": "欣怡得了第一名。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "得|de2",
+        "了|le5",
+        "第|di4",
+        "一|yi1",
+        "名|ming2"
+      ],
+      "spoken": "xin1 yi2/de2/le5/di4/yi1/ming2 .",
+      "de": "Xinyi ist Erste geworden.",
+      "lit": "Xinyi hat den ersten Platz bekommen."
+    },
+    {
+      "id": "h3-l42-s02",
+      "zh": "我得了十分！",
+      "words": [
+        "我|wo3",
+        "得|de2",
+        "了|le5",
+        "十|shi2",
+        "分|fen1"
+      ],
+      "spoken": "wo3/de2/le5/shi2/fen1 !",
+      "de": "Ich habe zehn Punkte gemacht!",
+      "lit": "Ich habe zehn Punkte bekommen!"
+    },
+    {
+      "id": "h3-l42-s03",
+      "zh": "她得到了一个好机会。",
+      "words": [
+        "她|ta1",
+        "得到|de2 dao4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "好|hao3",
+        "机会|ji1 hui4"
+      ],
+      "spoken": "ta1/de2 dao4/le5/yi2/ge5/hao3/ji1 hui4 .",
+      "de": "Sie hat eine gute Chance bekommen."
+    },
+    {
+      "id": "h3-l42-s04",
+      "zh": "这个运动会受到了大家的欢迎。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "运动会|yun4 dong4 hui4",
+        "受到|shou4 dao4",
+        "了|le5",
+        "大家|da4 jia1",
+        "的|de5",
+        "欢迎|huan1 ying2"
+      ],
+      "spoken": "zhe4/ge5/yun4 dong4 hui4/shou4 dao4/le5/da4 jia1/de5/huan1 ying2 .",
+      "de": "Das Sportfest kam bei allen gut an.",
+      "lit": "Dieses Sportfest hat das Willkommen aller erfahren."
+    },
+    {
+      "id": "h3-l42-s05",
+      "zh": "你得了几分？",
+      "words": [
+        "你|ni3",
+        "得|de2",
+        "了|le5",
+        "几|ji3",
+        "分|fen1"
+      ],
+      "spoken": "ni3/de2/le5/ji3/fen1 ?",
+      "de": "Wie viele Punkte hast du gemacht?",
+      "lit": "Wie viele Punkte hast du bekommen?"
+    },
+    {
+      "id": "h3-l42-s06",
+      "zh": "我得到了很多帮助。",
+      "words": [
+        "我|wo3",
+        "得到|de2 dao4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "帮助|bang1 zhu4"
+      ],
+      "spoken": "wo3/de2 dao4/le5/hen3/duo1/bang1 zhu4 .",
+      "de": "Ich habe viel Hilfe bekommen."
+    },
+    {
+      "id": "h3-l42-s07",
+      "zh": "他受到了很多人的欢迎。",
+      "words": [
+        "他|ta1",
+        "受到|shou4 dao4",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "人|ren2",
+        "的|de5",
+        "欢迎|huan1 ying2"
+      ],
+      "spoken": "ta1/shou4 dao4/le5/hen3/duo1/ren2/de5/huan1 ying2 .",
+      "de": "Er ist bei vielen Leuten beliebt.",
+      "lit": "Er hat das Willkommen vieler Leute erfahren."
+    },
+    {
+      "id": "h3-l42-v01",
+      "zh": "她得了第三名。",
+      "words": [
+        "她|ta1",
+        "得|de2",
+        "了|le5",
+        "第|di4",
+        "三|san1",
+        "名|ming2"
+      ],
+      "spoken": "ta1/de2/le5/di4/san1/ming2 .",
+      "de": "Sie ist Dritte geworden.",
+      "lit": "Sie hat den dritten Platz bekommen.",
+      "of": "h3-l42-s01"
+    },
+    {
+      "id": "h3-l42-s08",
+      "zh": "只要你来，我就很高兴。",
+      "words": [
+        "只要|zhi3 yao4",
+        "你|ni3",
+        "来|lai2",
+        "我|wo3",
+        "就|jiu4",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "zhi3 yao4/ni3/lai2 , wo3/jiu4/hen3/gao1 xing4 .",
+      "de": "Hauptsache, du kommst, dann freue ich mich.",
+      "lit": "Wenn du nur kommst, bin ich sehr froh."
+    },
+    {
+      "id": "h3-l42-s09",
+      "zh": "只要坚持下去，你就能打得好。",
+      "words": [
+        "只要|zhi3 yao4",
+        "坚持|jian1 chi2",
+        "下去|xia4 qu4",
+        "你|ni3",
+        "就|jiu4",
+        "能|neng2",
+        "打|da3",
+        "得|de5",
+        "好|hao3"
+      ],
+      "spoken": "zhi3 yao4/jian1 chi2/xia4 qu5 , ni3/jiu4/neng2/da3/de5/hao3 .",
+      "de": "Wenn du nur dranbleibst, spielst du gut.",
+      "lit": "Wenn du nur weiter durchhältst, kannst du gut spielen."
+    },
+    {
+      "id": "h3-l42-s10",
+      "zh": "只要能参加，丽娜就很开心。",
+      "words": [
+        "只要|zhi3 yao4",
+        "能|neng2",
+        "参加|can1 jia1",
+        "丽娜|li4 na4",
+        "就|jiu4",
+        "很|hen3",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "zhi3 yao4/neng2/can1 jia1 , li4 na4/jiu4/hen3/kai1 xin1 .",
+      "de": "Hauptsache, Lena kann mitmachen, dann ist sie glücklich.",
+      "lit": "Wenn sie nur teilnehmen kann, ist Lena sehr fröhlich."
+    },
+    {
+      "id": "h3-l42-s11",
+      "zh": "只要不下雨，我们就去。",
+      "words": [
+        "只要|zhi3 yao4",
+        "不|bu4",
+        "下雨|xia4 yu3",
+        "我们|wo3 men5",
+        "就|jiu4",
+        "去|qu4"
+      ],
+      "spoken": "zhi3 yao4/bu2/xia4 yu3 , wo3 men5/jiu4/qu4 .",
+      "de": "Solange es nicht regnet, gehen wir hin."
+    },
+    {
+      "id": "h3-l42-s12",
+      "zh": "只要你想学，就一定能学好。",
+      "words": [
+        "只要|zhi3 yao4",
+        "你|ni3",
+        "想|xiang3",
+        "学|xue2",
+        "就|jiu4",
+        "一定|yi2 ding4",
+        "能|neng2",
+        "学|xue2",
+        "好|hao3"
+      ],
+      "spoken": "zhi3 yao4/ni2/xiang3/xue2 , jiu4/yi2 ding4/neng2/xue2/hao3 .",
+      "de": "Wenn du nur lernen willst, lernst du es bestimmt gut."
+    },
+    {
+      "id": "h3-l42-s13",
+      "zh": "只要有包子，浩然就很开心。",
+      "words": [
+        "只要|zhi3 yao4",
+        "有|you3",
+        "包子|bao1 zi5",
+        "浩然|hao4 ran2",
+        "就|jiu4",
+        "很|hen3",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "zhi3 yao4/you3/bao1 zi5 , hao4 ran2/jiu4/hen3/kai1 xin1 .",
+      "de": "Hauptsache, es gibt Baozi, dann ist Haoran glücklich.",
+      "lit": "Wenn es nur Baozi gibt, ist Haoran sehr fröhlich."
+    },
+    {
+      "id": "h3-l42-v02",
+      "zh": "只要你来，他就很高兴。",
+      "words": [
+        "只要|zhi3 yao4",
+        "你|ni3",
+        "来|lai2",
+        "他|ta1",
+        "就|jiu4",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "zhi3 yao4/ni3/lai2 , ta1/jiu4/hen3/gao1 xing4 .",
+      "de": "Hauptsache, du kommst, dann freut er sich.",
+      "lit": "Wenn du nur kommst, ist er sehr froh.",
+      "of": "h3-l42-s08"
+    },
+    {
+      "id": "h3-l42-s14",
+      "zh": "只要每天练，就能打得好。",
+      "words": [
+        "只要|zhi3 yao4",
+        "每|mei3",
+        "天|tian1",
+        "练|lian4",
+        "就|jiu4",
+        "能|neng2",
+        "打|da3",
+        "得|de5",
+        "好|hao3"
+      ],
+      "spoken": "zhi3 yao4/mei3/tian1/lian4 , jiu4/neng2/da3/de5/hao3 .",
+      "de": "Wenn man nur jeden Tag übt, spielt man gut.",
+      "lit": "Wenn man nur jeden Tag übt, kann man gut spielen."
+    },
+    {
+      "id": "h3-l42-s15",
+      "zh": "只有你去，他才去。",
+      "words": [
+        "只有|zhi3 you3",
+        "你|ni3",
+        "去|qu4",
+        "他|ta1",
+        "才|cai2",
+        "去|qu4"
+      ],
+      "spoken": "zhi2 you2/ni3/qu4 , ta1/cai2/qu4 .",
+      "de": "Nur wenn du hingehst, geht er auch.",
+      "lit": "Nur wenn du gehst, geht er."
+    },
+    {
+      "id": "h3-l42-s16",
+      "zh": "只要你去，他就去。",
+      "words": [
+        "只要|zhi3 yao4",
+        "你|ni3",
+        "去|qu4",
+        "他|ta1",
+        "就|jiu4",
+        "去|qu4"
+      ],
+      "spoken": "zhi3 yao4/ni3/qu4 , ta1/jiu4/qu4 .",
+      "de": "Wenn du hingehst, geht er schon mit.",
+      "lit": "Wenn du nur gehst, geht er."
+    },
+    {
+      "id": "h3-l42-s17",
+      "zh": "只要有时间，我就去看比赛。",
+      "words": [
+        "只要|zhi3 yao4",
+        "有|you3",
+        "时间|shi2 jian1",
+        "我|wo3",
+        "就|jiu4",
+        "去|qu4",
+        "看|kan4",
+        "比赛|bi3 sai4"
+      ],
+      "spoken": "zhi3 yao4/you3/shi2 jian1 , wo3/jiu4/qu4/kan4/bi3 sai4 .",
+      "de": "Wenn ich nur Zeit habe, gehe ich zum Wettkampf.",
+      "lit": "Wenn ich nur Zeit habe, gehe ich den Wettkampf anschauen."
+    },
+    {
+      "id": "h3-l42-s18",
+      "zh": "只有你来，比赛才能开始。",
+      "words": [
+        "只有|zhi3 you3",
+        "你|ni3",
+        "来|lai2",
+        "比赛|bi3 sai4",
+        "才|cai2",
+        "能|neng2",
+        "开始|kai1 shi3"
+      ],
+      "spoken": "zhi2 you2/ni3/lai2 , bi3 sai4/cai2/neng2/kai1 shi3 .",
+      "de": "Nur wenn du kommst, kann das Spiel beginnen."
+    },
+    {
+      "id": "h3-l42-s19",
+      "zh": "在这次比赛中，丽娜认识了很多新朋友。",
+      "words": [
+        "在|zai4",
+        "这|zhe4",
+        "次|ci4",
+        "比赛|bi3 sai4",
+        "中|zhong1",
+        "丽娜|li4 na4",
+        "认识|ren4 shi5",
+        "了|le5",
+        "很|hen3",
+        "多|duo1",
+        "新|xin1",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "zai4/zhe4/ci4/bi3 sai4/zhong1 , li4 na4/ren4 shi5/le5/hen3/duo1/xin1/peng2 you5 .",
+      "de": "Bei diesem Wettkampf hat Lena viele neue Freunde kennengelernt."
+    },
+    {
+      "id": "h3-l42-s20",
+      "zh": "在学习上，欣怡帮了我很多。",
+      "words": [
+        "在|zai4",
+        "学习|xue2 xi2",
+        "上|shang4",
+        "欣怡|xin1 yi2",
+        "帮|bang1",
+        "了|le5",
+        "我|wo3",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zai4/xue2 xi2/shang4 , xin1 yi2/bang1/le5/wo2/hen3/duo1 .",
+      "de": "Beim Lernen hat Xinyi mir viel geholfen."
+    },
+    {
+      "id": "h3-l42-s21",
+      "zh": "在浩然的帮助下，丽娜每天练球。",
+      "words": [
+        "在|zai4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "帮助|bang1 zhu4",
+        "下|xia4",
+        "丽娜|li4 na4",
+        "每|mei3",
+        "天|tian1",
+        "练|lian4",
+        "球|qiu2"
+      ],
+      "spoken": "zai4/hao4 ran2/de5/bang1 zhu4/xia4 , li4 na4/mei3/tian1/lian4/qiu2 .",
+      "de": "Mit Haorans Hilfe übt Lena jeden Tag.",
+      "lit": "Mit Haorans Hilfe übt Lena jeden Tag Ball.",
+      "alt": [
+        "在浩然的帮助下，每天丽娜练球。"
+      ]
+    },
+    {
+      "id": "h3-l42-s22",
+      "zh": "在生活上，她还不太习惯。",
+      "words": [
+        "在|zai4",
+        "生活|sheng1 huo2",
+        "上|shang4",
+        "她|ta1",
+        "还|hai2",
+        "不|bu4",
+        "太|tai4",
+        "习惯|xi2 guan4"
+      ],
+      "spoken": "zai4/sheng1 huo2/shang4 , ta1/hai2/bu2/tai4/xi2 guan4 .",
+      "de": "Im Alltag ist sie noch nicht ganz eingewöhnt.",
+      "lit": "Was das Leben angeht, ist sie noch nicht sehr gewohnt."
+    },
+    {
+      "id": "h3-l42-s23",
+      "zh": "在工作上，老李帮了浩然很多。",
+      "words": [
+        "在|zai4",
+        "工作|gong1 zuo4",
+        "上|shang4",
+        "老|lao3",
+        "李|li3",
+        "帮|bang1",
+        "了|le5",
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zai4/gong1 zuo4/shang4 , lao2/li3/bang1/le5/hao4 ran2/hen3/duo1 .",
+      "de": "Bei der Arbeit hat Lao Li Haoran viel geholfen."
+    },
+    {
+      "id": "h3-l42-s24",
+      "zh": "在比赛中，她一直在笑。",
+      "words": [
+        "在|zai4",
+        "比赛|bi3 sai4",
+        "中|zhong1",
+        "她|ta1",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "笑|xiao4"
+      ],
+      "spoken": "zai4/bi3 sai4/zhong1 , ta1/yi4 zhi2/zai4/xiao4 .",
+      "de": "Während des Wettkampfs hat sie die ganze Zeit gelacht.",
+      "lit": "Im Wettkampf lacht sie die ganze Zeit."
+    },
+    {
+      "id": "h3-l42-v03",
+      "zh": "在学习上，王老师帮了我很多。",
+      "words": [
+        "在|zai4",
+        "学习|xue2 xi2",
+        "上|shang4",
+        "王|wang2",
+        "老师|lao3 shi1",
+        "帮|bang1",
+        "了|le5",
+        "我|wo3",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "zai4/xue2 xi2/shang4 , wang2/lao3 shi1/bang1/le5/wo2/hen3/duo1 .",
+      "de": "Beim Lernen hat Herr Wang mir viel geholfen.",
+      "of": "h3-l42-s20"
+    },
+    {
+      "id": "h3-l42-s25",
+      "zh": "我们学校每年有两次运动会。",
+      "words": [
+        "我们|wo3 men5",
+        "学校|xue2 xiao4",
+        "每|mei3",
+        "年|nian2",
+        "有|you3",
+        "两|liang3",
+        "次|ci4",
+        "运动会|yun4 dong4 hui4"
+      ],
+      "spoken": "wo3 men5/xue2 xiao4/mei3/nian2/you2/liang3/ci4/yun4 dong4 hui4 .",
+      "de": "An unserer Schule gibt es jedes Jahr zwei Sportfeste.",
+      "lit": "Unsere Schule hat jedes Jahr zweimal Sportfest.",
+      "alt": [
+        "每年我们学校有两次运动会。"
+      ]
+    },
+    {
+      "id": "h3-l42-s26",
+      "zh": "运动会那天，大家都不上课。",
+      "words": [
+        "运动会|yun4 dong4 hui4",
+        "那|na4",
+        "天|tian1",
+        "大家|da4 jia1",
+        "都|dou1",
+        "不|bu4",
+        "上课|shang4 ke4"
+      ],
+      "spoken": "yun4 dong4 hui4/na4/tian1 , da4 jia1/dou1/bu2/shang4 ke4 .",
+      "de": "Am Tag des Sportfests hat niemand Unterricht.",
+      "lit": "An dem Tag des Sportfests haben alle keinen Unterricht."
+    },
+    {
+      "id": "h3-l42-s27",
+      "zh": "欣怡小时候也参加过运动会。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "小时候|xiao3 shi2 hou5",
+        "也|ye3",
+        "参加|can1 jia1",
+        "过|guo5",
+        "运动会|yun4 dong4 hui4"
+      ],
+      "spoken": "xin1 yi2/xiao3 shi2 hou5/ye3/can1 jia1/guo5/yun4 dong4 hui4 .",
+      "de": "Auch Xinyi hat als Kind schon bei Sportfesten mitgemacht.",
+      "lit": "Xinyi hat als Kind auch an Sportfesten teilgenommen."
+    },
+    {
+      "id": "h3-l42-s28",
+      "zh": "保罗的儿子每天上午在学校锻炼半个小时。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "儿子|er2 zi5",
+        "每|mei3",
+        "天|tian1",
+        "上午|shang4 wu3",
+        "在|zai4",
+        "学校|xue2 xiao4",
+        "锻炼|duan4 lian4",
+        "半|ban4",
+        "个|ge4",
+        "小时|xiao3 shi2"
+      ],
+      "spoken": "bao3 luo2/de5/er2 zi5/mei3/tian1/shang4 wu3/zai4/xue2 xiao4/duan4 lian4/ban4/ge5/xiao3 shi2 .",
+      "de": "Pauls Sohn macht jeden Vormittag in der Schule eine halbe Stunde Sport.",
+      "lit": "Pauls Sohn trainiert jeden Vormittag eine halbe Stunde in der Schule.",
+      "alt": [
+        "每天上午保罗的儿子在学校锻炼半个小时。"
+      ]
+    },
+    {
+      "id": "h3-l42-s29",
+      "zh": "你们学校有运动会吗？",
+      "words": [
+        "你们|ni3 men5",
+        "学校|xue2 xiao4",
+        "有|you3",
+        "运动会|yun4 dong4 hui4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/xue2 xiao4/you3/yun4 dong4 hui4/ma5 ?",
+      "de": "Gibt es an eurer Schule ein Sportfest?",
+      "lit": "Hat eure Schule ein Sportfest?"
+    },
+    {
+      "id": "h3-l42-s30",
+      "zh": "德国的学校也有运动会。",
+      "words": [
+        "德国|de2 guo2",
+        "的|de5",
+        "学校|xue2 xiao4",
+        "也|ye3",
+        "有|you3",
+        "运动会|yun4 dong4 hui4"
+      ],
+      "spoken": "de2 guo2/de5/xue2 xiao4/ye2/you3/yun4 dong4 hui4 .",
+      "de": "Auch deutsche Schulen haben Sportfeste.",
+      "lit": "Die Schulen in Deutschland haben auch Sportfeste."
+    },
+    {
+      "id": "h3-l42-s31",
+      "zh": "欣怡得了第一名，大家都为她高兴。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "得|de2",
+        "了|le5",
+        "第|di4",
+        "一|yi1",
+        "名|ming2",
+        "大家|da4 jia1",
+        "都|dou1",
+        "为|wei4",
+        "她|ta1",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "xin1 yi2/de2/le5/di4/yi1/ming2 , da4 jia1/dou1/wei4/ta1/gao1 xing4 .",
+      "de": "Xinyi ist Erste geworden, und alle freuen sich für sie."
+    },
+    {
+      "id": "h3-l42-s32",
+      "zh": "丽娜没得第一名，可是她玩得很开心。",
+      "words": [
+        "丽娜|li4 na4",
+        "没|mei2",
+        "得|de2",
+        "第|di4",
+        "一|yi1",
+        "名|ming2",
+        "可是|ke3 shi4",
+        "她|ta1",
+        "玩|wan2",
+        "得|de5",
+        "很|hen3",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "li4 na4/mei2/de2/di4/yi1/ming2 , ke3 shi4/ta1/wan2/de5/hen3/kai1 xin1 .",
+      "de": "Lena ist nicht Erste geworden, aber sie hatte viel Spaß.",
+      "lit": "Lena hat nicht den ersten Platz bekommen, aber sie hat fröhlich gespielt."
+    },
+    {
+      "id": "h3-l42-s33",
+      "zh": "只要大家都开心，就好。",
+      "words": [
+        "只要|zhi3 yao4",
+        "大家|da4 jia1",
+        "都|dou1",
+        "开心|kai1 xin1",
+        "就|jiu4",
+        "好|hao3"
+      ],
+      "spoken": "zhi3 yao4/da4 jia1/dou1/kai1 xin1 , jiu4/hao3 .",
+      "de": "Hauptsache, alle haben Spaß.",
+      "lit": "Wenn nur alle fröhlich sind, ist es gut."
+    },
+    {
+      "id": "h3-l42-s34",
+      "zh": "明年我还想参加！",
+      "words": [
+        "明年|ming2 nian2",
+        "我|wo3",
+        "还|hai2",
+        "想|xiang3",
+        "参加|can1 jia1"
+      ],
+      "spoken": "ming2 nian2/wo3/hai2/xiang3/can1 jia1 !",
+      "de": "Nächstes Jahr will ich wieder mitmachen!",
+      "lit": "Nächstes Jahr will ich noch teilnehmen!",
+      "alt": [
+        "我明年还想参加！"
+      ]
     }
   ]
 }

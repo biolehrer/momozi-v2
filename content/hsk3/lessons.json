@@ -9608,6 +9608,986 @@
           "after": "h3-st09"
         }
       ]
+    },
+    {
+      "id": "h3-u10",
+      "title": "Sportfest",
+      "icon": "medal",
+      "goal": "Du lernst, über Sport und Training zu sprechen, Bedingungen zu nennen (只有 … 才, 只要 … 就) und zu sagen, wie lange und um wie viel.",
+      "lessons": [
+        {
+          "id": "h3-l39",
+          "title": "Anmeldung",
+          "goal": "Du kannst über Sport und Wettkämpfe sprechen, dich für etwas anmelden und Meter und Körpergröße nennen.",
+          "scene": "An der Uni ist bald Sportfest. Xinyi meldet sich für 800 Meter an, Lena für Badminton.",
+          "kind": "neu",
+          "words": [
+            "运动会|yun4 dong4 hui4",
+            "参加|can1 jia1",
+            "比赛|bi3 sai4",
+            "运动员|yun4 dong4 yuan2",
+            "员|yuan2",
+            "子|zi5",
+            "体育|ti3 yu4",
+            "网球|wang3 qiu2",
+            "羽毛球|yu3 mao2 qiu2",
+            "米|mi3",
+            "名单|ming2 dan1",
+            "选|xuan3"
+          ],
+          "grammar": [
+            "h3-g90",
+            "h3-g91"
+          ],
+          "sentences": [
+            "h3-l39-s01",
+            "h3-l39-s02",
+            "h3-l39-s03",
+            "h3-l39-s04",
+            "h3-l39-s08",
+            "h3-l39-s09",
+            "h3-l39-s10",
+            "h3-l39-s11",
+            "h3-l39-s15",
+            "h3-l39-s16",
+            "h3-l39-s17",
+            "h3-l39-s18",
+            "h3-l39-s22",
+            "h3-l39-s23",
+            "h3-l39-s24",
+            "h3-l39-s25",
+            "h3-l39-s29",
+            "h3-l39-s30",
+            "h3-l39-s31",
+            "h3-l39-s32",
+            "h3-l39-s36",
+            "h3-l39-s37"
+          ],
+          "practice": [
+            "h3-l39-s05",
+            "h3-l39-s06",
+            "h3-l39-s07",
+            "h3-l39-s12",
+            "h3-l39-s13",
+            "h3-l39-s14",
+            "h3-l39-s19",
+            "h3-l39-s20",
+            "h3-l39-s21",
+            "h3-l39-s26",
+            "h3-l39-s27",
+            "h3-l39-s28",
+            "h3-l39-s33",
+            "h3-l39-s34",
+            "h3-l39-s35",
+            "h3-l39-s38",
+            "h3-l39-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l39-v01",
+            "h3-l39-v02",
+            "h3-l39-v03",
+            "h3-l39-v04",
+            "h3-l39-v05",
+            "h3-l39-v06"
+          ],
+          "write": [
+            "参加|can1 jia1",
+            "名单|ming2 dan1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l39-s02",
+              "gap": 1,
+              "wrong": [
+                "足球|zu2 qiu2",
+                "星期|xing1 qi1"
+              ]
+            },
+            {
+              "s": "h3-l39-s24",
+              "gap": 4,
+              "wrong": [
+                "层|ceng2",
+                "次|ci4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "运动会|yun4 dong4 hui4",
+                "参加|can1 jia1",
+                "比赛|bi3 sai4"
+              ],
+              "sentences": [
+                "h3-l39-s01",
+                "h3-l39-s02",
+                "h3-l39-s03",
+                "h3-l39-s04"
+              ],
+              "practice": [
+                "h3-l39-s05",
+                "h3-l39-s06",
+                "h3-l39-s07"
+              ],
+              "variants": [
+                "h3-l39-v01"
+              ]
+            },
+            {
+              "words": [
+                "运动员|yun4 dong4 yuan2",
+                "员|yuan2",
+                "子|zi5"
+              ],
+              "grammar": [
+                "h3-g90"
+              ],
+              "sentences": [
+                "h3-l39-s08",
+                "h3-l39-s09",
+                "h3-l39-s10",
+                "h3-l39-s11"
+              ],
+              "practice": [
+                "h3-l39-s12",
+                "h3-l39-s13",
+                "h3-l39-s14"
+              ],
+              "variants": [
+                "h3-l39-v02"
+              ]
+            },
+            {
+              "words": [
+                "体育|ti3 yu4",
+                "网球|wang3 qiu2",
+                "羽毛球|yu3 mao2 qiu2"
+              ],
+              "sentences": [
+                "h3-l39-s15",
+                "h3-l39-s16",
+                "h3-l39-s17",
+                "h3-l39-s18"
+              ],
+              "practice": [
+                "h3-l39-s19",
+                "h3-l39-s20",
+                "h3-l39-s21"
+              ],
+              "variants": [
+                "h3-l39-v03"
+              ]
+            },
+            {
+              "words": [
+                "米|mi3"
+              ],
+              "grammar": [
+                "h3-g91"
+              ],
+              "sentences": [
+                "h3-l39-s22",
+                "h3-l39-s23",
+                "h3-l39-s24",
+                "h3-l39-s25"
+              ],
+              "practice": [
+                "h3-l39-s26",
+                "h3-l39-s27",
+                "h3-l39-s28"
+              ],
+              "variants": [
+                "h3-l39-v04"
+              ]
+            },
+            {
+              "words": [
+                "名单|ming2 dan1",
+                "选|xuan3"
+              ],
+              "sentences": [
+                "h3-l39-s29",
+                "h3-l39-s30",
+                "h3-l39-s31",
+                "h3-l39-s32"
+              ],
+              "practice": [
+                "h3-l39-s33",
+                "h3-l39-s34",
+                "h3-l39-s35"
+              ],
+              "variants": [
+                "h3-l39-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l39-s36",
+                "h3-l39-s37"
+              ],
+              "practice": [
+                "h3-l39-s38",
+                "h3-l39-s39"
+              ],
+              "variants": [
+                "h3-l39-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-cv10",
+          "title": "Schwimmen oder Badminton?",
+          "goal": "Du spielst Lena und meldest dich beim Sportlehrer fürs Sportfest an.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l40",
+          "title": "Training",
+          "goal": "Du kannst über Training sprechen, sagen, was du gleichzeitig tust, dass du dranbleibst und wie etwas immer mehr wird.",
+          "scene": "Xinyi trainiert jeden Morgen für den Lauf. Lena übt mit Haoran in der Sporthalle Badminton.",
+          "kind": "neu",
+          "words": [
+            "体育馆|ti3 yu4 guan3",
+            "锻炼|duan4 lian4",
+            "坚持|jian1 chi2",
+            "练|lian4",
+            "跳|tiao4",
+            "腿|tui3",
+            "脚|jiao3",
+            "一边|yi4 bian1",
+            "耳机|er3 ji1",
+            "越|yue4"
+          ],
+          "grammar": [
+            "h3-g92",
+            "h3-g93",
+            "h3-g94"
+          ],
+          "sentences": [
+            "h3-l40-s01",
+            "h3-l40-s02",
+            "h3-l40-s03",
+            "h3-l40-s04",
+            "h3-l40-s08",
+            "h3-l40-s09",
+            "h3-l40-s10",
+            "h3-l40-s11",
+            "h3-l40-s15",
+            "h3-l40-s16",
+            "h3-l40-s17",
+            "h3-l40-s18",
+            "h3-l40-s22",
+            "h3-l40-s23",
+            "h3-l40-s26",
+            "h3-l40-s27",
+            "h3-l40-s28",
+            "h3-l40-s29",
+            "h3-l40-s33",
+            "h3-l40-s34"
+          ],
+          "practice": [
+            "h3-l40-s05",
+            "h3-l40-s06",
+            "h3-l40-s07",
+            "h3-l40-s12",
+            "h3-l40-s13",
+            "h3-l40-s14",
+            "h3-l40-s19",
+            "h3-l40-s20",
+            "h3-l40-s21",
+            "h3-l40-s24",
+            "h3-l40-s25",
+            "h3-l40-s30",
+            "h3-l40-s31",
+            "h3-l40-s32",
+            "h3-l40-s35",
+            "h3-l40-s36"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l40-v01",
+            "h3-l40-v02",
+            "h3-l40-v03",
+            "h3-l40-v04",
+            "h3-l40-v05"
+          ],
+          "write": [
+            "练|lian4",
+            "耳机|er3 ji1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l40-s10",
+              "gap": 7,
+              "wrong": [
+                "名单|ming2 dan1",
+                "体育馆|ti3 yu4 guan3"
+              ]
+            },
+            {
+              "s": "h3-l40-s26",
+              "gap": 1,
+              "wrong": [
+                "很|hen3",
+                "一边|yi4 bian1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "体育馆|ti3 yu4 guan3",
+                "锻炼|duan4 lian4",
+                "坚持|jian1 chi2"
+              ],
+              "grammar": [
+                "h3-g92"
+              ],
+              "sentences": [
+                "h3-l40-s01",
+                "h3-l40-s02",
+                "h3-l40-s03",
+                "h3-l40-s04"
+              ],
+              "practice": [
+                "h3-l40-s05",
+                "h3-l40-s06",
+                "h3-l40-s07"
+              ],
+              "variants": [
+                "h3-l40-v01"
+              ]
+            },
+            {
+              "words": [
+                "练|lian4",
+                "跳|tiao4",
+                "腿|tui3",
+                "脚|jiao3"
+              ],
+              "sentences": [
+                "h3-l40-s08",
+                "h3-l40-s09",
+                "h3-l40-s10",
+                "h3-l40-s11"
+              ],
+              "practice": [
+                "h3-l40-s12",
+                "h3-l40-s13",
+                "h3-l40-s14"
+              ],
+              "variants": [
+                "h3-l40-v02"
+              ]
+            },
+            {
+              "words": [
+                "一边|yi4 bian1",
+                "耳机|er3 ji1"
+              ],
+              "grammar": [
+                "h3-g93"
+              ],
+              "sentences": [
+                "h3-l40-s15",
+                "h3-l40-s16",
+                "h3-l40-s17",
+                "h3-l40-s18"
+              ],
+              "practice": [
+                "h3-l40-s19",
+                "h3-l40-s20",
+                "h3-l40-s21"
+              ],
+              "variants": [
+                "h3-l40-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l40-s22",
+                "h3-l40-s23"
+              ],
+              "practice": [
+                "h3-l40-s24",
+                "h3-l40-s25"
+              ],
+              "variants": [
+                "h3-l40-v04"
+              ]
+            },
+            {
+              "words": [
+                "越|yue4"
+              ],
+              "grammar": [
+                "h3-g94"
+              ],
+              "sentences": [
+                "h3-l40-s26",
+                "h3-l40-s27",
+                "h3-l40-s28",
+                "h3-l40-s29"
+              ],
+              "practice": [
+                "h3-l40-s30",
+                "h3-l40-s31",
+                "h3-l40-s32"
+              ],
+              "variants": [
+                "h3-l40-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l40-s33",
+                "h3-l40-s34"
+              ],
+              "practice": [
+                "h3-l40-s35",
+                "h3-l40-s36"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-pc10",
+          "title": "Um sechs vor der Tür",
+          "goal": "Du hörst, wie Xinyi und Haoran über ihr Training reden, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-tr10",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Anmeldung“ und „Training“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l41",
+          "title": "Der Wettkampf",
+          "goal": "Du kannst über ein Spiel erzählen, sagen, wie lange und um wie viel länger jemand etwas tut, und Bedingungen mit 只有 … 才 nennen.",
+          "scene": "Lena spielt im Badminton-Turnier gegen eine viel bessere Studentin.",
+          "kind": "neu",
+          "words": [
+            "球场|qiu2 chang3",
+            "面前|mian4 qian2",
+            "得分|de2 fen1",
+            "只有|zhi3 you3"
+          ],
+          "grammar": [
+            "h3-g95",
+            "h3-g96",
+            "h3-g97"
+          ],
+          "sentences": [
+            "h3-l41-s01",
+            "h3-l41-s02",
+            "h3-l41-s03",
+            "h3-l41-s04",
+            "h3-l41-s08",
+            "h3-l41-s09",
+            "h3-l41-s10",
+            "h3-l41-s11",
+            "h3-l41-s15",
+            "h3-l41-s16",
+            "h3-l41-s17",
+            "h3-l41-s18",
+            "h3-l41-s22",
+            "h3-l41-s23",
+            "h3-l41-s26",
+            "h3-l41-s27",
+            "h3-l41-s28",
+            "h3-l41-s29",
+            "h3-l41-s32",
+            "h3-l41-s33"
+          ],
+          "practice": [
+            "h3-l41-s05",
+            "h3-l41-s06",
+            "h3-l41-s07",
+            "h3-l41-s12",
+            "h3-l41-s13",
+            "h3-l41-s14",
+            "h3-l41-s19",
+            "h3-l41-s20",
+            "h3-l41-s21",
+            "h3-l41-s24",
+            "h3-l41-s25",
+            "h3-l41-s30",
+            "h3-l41-s31",
+            "h3-l41-s34",
+            "h3-l41-s35"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l41-v01",
+            "h3-l41-v02",
+            "h3-l41-v03",
+            "h3-l41-v04",
+            "h3-l41-v05"
+          ],
+          "write": [
+            "体育|ti3 yu4",
+            "渴|ke3"
+          ],
+          "drills": [
+            {
+              "s": "h3-l41-s15",
+              "gap": 3,
+              "wrong": [
+                "面前|mian4 qian2",
+                "得分|de2 fen1"
+              ]
+            },
+            {
+              "s": "h3-l41-s28",
+              "gap": 2,
+              "wrong": [
+                "面前|mian4 qian2",
+                "一边|yi4 bian1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "球场|qiu2 chang3",
+                "面前|mian4 qian2"
+              ],
+              "grammar": [
+                "h3-g95"
+              ],
+              "sentences": [
+                "h3-l41-s01",
+                "h3-l41-s02",
+                "h3-l41-s03",
+                "h3-l41-s04"
+              ],
+              "practice": [
+                "h3-l41-s05",
+                "h3-l41-s06",
+                "h3-l41-s07"
+              ],
+              "variants": [
+                "h3-l41-v01"
+              ]
+            },
+            {
+              "words": [
+                "得分|de2 fen1"
+              ],
+              "sentences": [
+                "h3-l41-s08",
+                "h3-l41-s09",
+                "h3-l41-s10",
+                "h3-l41-s11"
+              ],
+              "practice": [
+                "h3-l41-s12",
+                "h3-l41-s13",
+                "h3-l41-s14"
+              ],
+              "variants": [
+                "h3-l41-v02"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g96"
+              ],
+              "sentences": [
+                "h3-l41-s15",
+                "h3-l41-s16",
+                "h3-l41-s17",
+                "h3-l41-s18"
+              ],
+              "practice": [
+                "h3-l41-s19",
+                "h3-l41-s20",
+                "h3-l41-s21"
+              ],
+              "variants": [
+                "h3-l41-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l41-s22",
+                "h3-l41-s23"
+              ],
+              "practice": [
+                "h3-l41-s24",
+                "h3-l41-s25"
+              ],
+              "variants": [
+                "h3-l41-v04"
+              ]
+            },
+            {
+              "words": [
+                "只有|zhi3 you3"
+              ],
+              "grammar": [
+                "h3-g97"
+              ],
+              "sentences": [
+                "h3-l41-s26",
+                "h3-l41-s27",
+                "h3-l41-s28",
+                "h3-l41-s29"
+              ],
+              "practice": [
+                "h3-l41-s30",
+                "h3-l41-s31"
+              ],
+              "variants": [
+                "h3-l41-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l41-s32",
+                "h3-l41-s33"
+              ],
+              "practice": [
+                "h3-l41-s34",
+                "h3-l41-s35"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-l42",
+          "title": "Wer hat gewonnen?",
+          "goal": "Du kannst über Ergebnisse sprechen, sagen, was genügt und was nötig ist, und erzählen, wobei etwas geschah.",
+          "scene": "Bei der Siegerehrung bekommt Xinyi einen Preis. Lena hat trotzdem Spaß gehabt.",
+          "kind": "neu",
+          "words": [
+            "得|de2",
+            "得到|de2 dao4",
+            "受到|shou4 dao4",
+            "只要|zhi3 yao4",
+            "中|zhong1"
+          ],
+          "grammar": [
+            "h3-g98",
+            "h3-g99",
+            "h3-g100",
+            "h3-g101"
+          ],
+          "sentences": [
+            "h3-l42-s01",
+            "h3-l42-s02",
+            "h3-l42-s03",
+            "h3-l42-s04",
+            "h3-l42-s08",
+            "h3-l42-s09",
+            "h3-l42-s10",
+            "h3-l42-s14",
+            "h3-l42-s15",
+            "h3-l42-s16",
+            "h3-l42-s19",
+            "h3-l42-s20",
+            "h3-l42-s21",
+            "h3-l42-s22",
+            "h3-l42-s25",
+            "h3-l42-s26",
+            "h3-l42-s27",
+            "h3-l42-s28",
+            "h3-l42-s31",
+            "h3-l42-s32"
+          ],
+          "practice": [
+            "h3-l42-s05",
+            "h3-l42-s06",
+            "h3-l42-s07",
+            "h3-l42-s11",
+            "h3-l42-s12",
+            "h3-l42-s13",
+            "h3-l42-s17",
+            "h3-l42-s18",
+            "h3-l42-s23",
+            "h3-l42-s24",
+            "h3-l42-s29",
+            "h3-l42-s30",
+            "h3-l42-s33",
+            "h3-l42-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l42-v01",
+            "h3-l42-v02",
+            "h3-l42-v03"
+          ],
+          "write": [
+            "受到|shou4 dao4",
+            "灯|deng1",
+            "丢|diu1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l42-s01",
+              "gap": 1,
+              "wrong": [
+                "参加|can1 jia1",
+                "受到|shou4 dao4"
+              ]
+            },
+            {
+              "s": "h3-l42-s08",
+              "gap": 0,
+              "wrong": [
+                "面前|mian4 qian2",
+                "一边|yi4 bian1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "得|de2",
+                "得到|de2 dao4",
+                "受到|shou4 dao4"
+              ],
+              "sentences": [
+                "h3-l42-s01",
+                "h3-l42-s02",
+                "h3-l42-s03",
+                "h3-l42-s04"
+              ],
+              "practice": [
+                "h3-l42-s05",
+                "h3-l42-s06",
+                "h3-l42-s07"
+              ],
+              "variants": [
+                "h3-l42-v01"
+              ]
+            },
+            {
+              "words": [
+                "只要|zhi3 yao4"
+              ],
+              "grammar": [
+                "h3-g98"
+              ],
+              "sentences": [
+                "h3-l42-s08",
+                "h3-l42-s09",
+                "h3-l42-s10"
+              ],
+              "practice": [
+                "h3-l42-s11",
+                "h3-l42-s12",
+                "h3-l42-s13"
+              ],
+              "variants": [
+                "h3-l42-v02"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g99"
+              ],
+              "sentences": [
+                "h3-l42-s14",
+                "h3-l42-s15",
+                "h3-l42-s16"
+              ],
+              "practice": [
+                "h3-l42-s17",
+                "h3-l42-s18"
+              ]
+            },
+            {
+              "words": [
+                "中|zhong1"
+              ],
+              "grammar": [
+                "h3-g100"
+              ],
+              "sentences": [
+                "h3-l42-s19",
+                "h3-l42-s20",
+                "h3-l42-s21",
+                "h3-l42-s22"
+              ],
+              "practice": [
+                "h3-l42-s23",
+                "h3-l42-s24"
+              ],
+              "variants": [
+                "h3-l42-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g101"
+              ],
+              "sentences": [
+                "h3-l42-s25",
+                "h3-l42-s26",
+                "h3-l42-s27",
+                "h3-l42-s28"
+              ],
+              "practice": [
+                "h3-l42-s29",
+                "h3-l42-s30"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l42-s31",
+                "h3-l42-s32"
+              ],
+              "practice": [
+                "h3-l42-s33",
+                "h3-l42-s34"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-st10",
+          "title": "Zehn Punkte",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        },
+        {
+          "id": "h3-t10",
+          "title": "Test: Sportfest",
+          "goal": "Du zeigst, dass du über Sport und Training sprichst, Bedingungen nennst und sagst, wie lange und um wie viel.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l39-s02",
+            "h3-l39-s08",
+            "h3-l39-s15",
+            "h3-l39-s22",
+            "h3-l39-s24",
+            "h3-l39-s29",
+            "h3-l40-s01",
+            "h3-l40-s08",
+            "h3-l40-s10",
+            "h3-l40-s15",
+            "h3-l40-s18",
+            "h3-l40-s26",
+            "h3-l41-s01",
+            "h3-l41-s03",
+            "h3-l41-s10",
+            "h3-l41-s15",
+            "h3-l41-s16",
+            "h3-l41-s26",
+            "h3-l42-s01",
+            "h3-l42-s04",
+            "h3-l42-s08",
+            "h3-l42-s14",
+            "h3-l42-s19",
+            "h3-l42-s20"
+          ],
+          "write": [
+            "参加|can1 jia1",
+            "名单|ming2 dan1",
+            "练|lian4",
+            "耳机|er3 ji1",
+            "体育|ti3 yu4",
+            "渴|ke3",
+            "受到|shou4 dao4",
+            "灯|deng1",
+            "丢|diu1"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l39-s02",
+                "h3-l39-s08",
+                "h3-l39-s15",
+                "h3-l39-s22",
+                "h3-l39-s24",
+                "h3-l39-s29",
+                "h3-l40-s01",
+                "h3-l40-s08"
+              ]
+            },
+            {
+              "review": [
+                "h3-l40-s10",
+                "h3-l40-s15",
+                "h3-l40-s18",
+                "h3-l40-s26",
+                "h3-l41-s01",
+                "h3-l41-s03",
+                "h3-l41-s10",
+                "h3-l41-s15"
+              ]
+            },
+            {
+              "review": [
+                "h3-l41-s16",
+                "h3-l41-s26",
+                "h3-l42-s01",
+                "h3-l42-s04",
+                "h3-l42-s08",
+                "h3-l42-s14",
+                "h3-l42-s19",
+                "h3-l42-s20"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-14"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-tr10-zeichen",
+          "after": "h3-tr10"
+        },
+        {
+          "id": "h3-u10-zeichen",
+          "after": "h3-st10"
+        }
+      ]
     }
   ]
 }
