@@ -9,7 +9,8 @@
 //     ein Wort der Gruppe, das man mit einem früheren verwechseln könnte, folgt nach dem Vorstellen der neuen Wörter
 //     ein kurzer Einschub „Unterschied“ (compareView): die Zeilen der bekannten Wörter der Gruppe und bis zu drei
 //     Fragen „Was passt besser?“ zu Alltagslagen (`quiz`). Unter „Zeichen üben“ steht die Gruppe als „Nicht
-//     verwechseln“ beim Wort (referenceView).
+//     verwechseln“ beim Wort (referenceView). Kommt ein Wort erst später zu einem früheren in eine Zeile (要, später
+//     需要), erscheint sein Teil der Zeile (`later`) erst mit ihm; Einschübe zeigen nur Wörter, die man schon kennt.
 // Nur abstreifbares TypeScript und Importe mit Endung: die Inhaltsprüfung nutzt dieselbe Logik.
 import { newWordsOf, partsOf } from './content.ts'
 
@@ -17,8 +18,23 @@ import { newWordsOf, partsOf } from './content.ts'
 export interface UsageLine {
   words: string[]
   text: string
+  /**
+   * Zusatz für ein Wort, das erst später zu einem früheren in die Zeile kommt (要 aus HSK 1, 需要 aus HSK 3): erscheint
+   * erst, wenn alle Wörter der Zeile drankamen. `text` liest man schon beim ersten Wort der Zeile.
+   */
+  later?: string
   /** Kurzhinweis für die Übungskarten, ohne chinesische Zeichen („echter Fehler, es tut dir leid“) */
   cue?: string
+}
+
+/** Text einer Zeile für jemanden, der die Wörter kennt, für die `known` gilt: der Zusatz `later` erst mit allen Wörtern */
+export function lineText(line: UsageLine, known: (key: string) => boolean = () => true): string {
+  return line.later && line.words.every(known) ? `${line.text} ${line.later}` : line.text
+}
+
+/** Eine Zeile, wie man sie an einer Stelle des Pfads sieht: nur die bekannten Wörter, den Zusatz erst mit allen */
+function shownLine(line: UsageLine, known: (key: string) => boolean): UsageLine {
+  return { words: line.words.filter(known), text: lineText(line, known), ...(line.cue ? { cue: line.cue } : {}) }
 }
 
 /** Frage im Einschub „Unterschied“: Welches Wort passt besser zu dieser Lage? */
@@ -153,10 +169,13 @@ export function usageView(key: string, index: UsageIndex, order: ReadonlyMap<str
   if (single) own.push(single)
   const confusable: UsageView['confusable'] = []
   const at = order.get(key)
+  const known = (k: string) => at !== undefined && (order.get(k) ?? Infinity) <= at
   for (const g of index.groupsOf.get(key) ?? []) {
-    for (const l of g.lines) if (l.words.includes(key)) own.push(l.text)
+    for (const l of g.lines) if (l.words.includes(key)) own.push(lineText(l, known))
     if (at === undefined) continue
-    const lines = g.lines.filter((l) => !l.words.includes(key) && l.words.some((w) => (order.get(w) ?? Infinity) < at))
+    const lines = g.lines
+      .filter((l) => !l.words.includes(key) && l.words.some((w) => (order.get(w) ?? Infinity) < at))
+      .map((l) => shownLine(l, known))
     if (lines.length) confusable.push({ id: g.id, de: g.de, lines, ...(g.tip ? { tip: g.tip } : {}) })
   }
   return { own, confusable }
@@ -169,7 +188,7 @@ export const COMPARE_QUIZ = 3
 export interface CompareView {
   id: string
   de: string
-  /** Zeilen der Wörter, die man mit dem neuen kennt, das neue eingeschlossen, in der Folge der Gruppe */
+  /** Zeilen der Wörter, die man mit dem neuen kennt, das neue eingeschlossen, in der Folge der Gruppe (nur mit bekannten Wörtern) */
   lines: UsageLine[]
   tip?: string
   /** Fragen, deren Wörter alle schon drankamen, die mit dem neuen Wort zuerst */
@@ -187,7 +206,7 @@ export function compareView(id: string, key: string, index: UsageIndex, order: R
   const at = order.get(key)
   if (!g || at === undefined) return undefined
   const known = (k: string) => (order.get(k) ?? Infinity) <= at
-  const lines = g.lines.filter((l) => l.words.some(known))
+  const lines = g.lines.filter((l) => l.words.some(known)).map((l) => shownLine(l, known))
   const ready = (g.quiz ?? []).filter((q) => known(q.answer) && q.wrong.every(known))
   const mine = (q: UsageQuiz) => q.answer === key || q.wrong.includes(key)
   const quiz = [...ready.filter(mine), ...ready.filter((q) => !mine(q))].slice(0, COMPARE_QUIZ)
@@ -200,9 +219,10 @@ export function referenceView(key: string, index: UsageIndex): UsageView {
   const single = index.usage.get(key)
   if (single) own.push(single)
   const confusable: UsageView['confusable'] = []
+  const all = () => true
   for (const g of index.groupsOf.get(key) ?? []) {
-    for (const l of g.lines) if (l.words.includes(key)) own.push(l.text)
-    const lines = g.lines.filter((l) => !l.words.includes(key))
+    for (const l of g.lines) if (l.words.includes(key)) own.push(lineText(l))
+    const lines = g.lines.filter((l) => !l.words.includes(key)).map((l) => shownLine(l, all))
     if (lines.length) confusable.push({ id: g.id, de: g.de, lines, ...(g.tip ? { tip: g.tip } : {}) })
   }
   return { own, confusable }

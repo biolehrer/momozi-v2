@@ -103,6 +103,50 @@
       "chars": [
         "须"
       ]
+    },
+    {
+      "part": "忄",
+      "de": "Herz",
+      "unit": "h3-u04",
+      "chars": [
+        "怕"
+      ],
+      "known": [
+        "忙",
+        "快"
+      ]
+    },
+    {
+      "part": "礻",
+      "de": "Ritual",
+      "unit": "h3-u04",
+      "chars": [
+        "礼"
+      ]
+    },
+    {
+      "part": "禾",
+      "de": "Getreide",
+      "unit": "h3-u04",
+      "chars": [
+        "香"
+      ],
+      "known": [
+        "和"
+      ]
+    },
+    {
+      "part": "力",
+      "de": "Kraft",
+      "unit": "h3-u05",
+      "chars": [
+        "努",
+        "力"
+      ],
+      "known": [
+        "男",
+        "办"
+      ]
     }
   ]
 }

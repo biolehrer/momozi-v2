@@ -268,6 +268,14 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Haorans Computer im Büro ist alt und geht eines Tages nicht an. Die E-Mail an den Chef schickt er mit dem Handy, aber an die falsche Adresse.
 - Die Sitzungen sind zu lang. Haorans Idee: alle Stühle aus dem Sitzungsraum holen. Der Chef beschließt, dass am nächsten Montag keiner sitzt, und die Sitzung ist nach zwanzig Minuten vorbei.
 - Im Juli will Haoran mit Lena und Xinyi verreisen, Xinyi hat dann Ferien. Haoran bittet um Urlaub; was der Chef sagt, erzählt erst die Geschichte nach Lektion 13, wohin die Reise geht, Rolle 6.
+- Rolle 4 (Juni): Xinyis Opa (爷爷) hat wieder Fieber. Xinyis Vater bringt ihn in Pauls Krankenhaus, Paul (韦医生) untersucht ihn. Opa sagt immer, ihm fehle nichts, und will nie ins Krankenhaus; früher war er selten krank. Xinyi ist die ganze Zeit bei ihm, Xinyis Oma pflegt ihn jeden Tag.
+- Pauls Rat: viel Ruhe, viel trinken, besser keinen Kaffee; die Medikamente vor dem Essen. Opa muss ein paar Tage im Krankenhaus bleiben.
+- Lena, Xinyi und Haoran besuchen Opa um drei Uhr nachmittags und bringen Bananen und Äpfel mit; Haoran isst Opas Apfel. Opa will lieber nach Hause, der Arzt ist dagegen.
+- Nach einigen Tagen wird Opa entlassen, Xinyi holt ihn ab. Kaum zu Hause, will er in den Park. Haoran ist ungefähr so groß wie sein Vater.
+- Rolle 5 (Juli): Xinyis Prüfungen sind vorbei, danach hat sie Ferien. Sie hat zwei Wochen lang wiederholt und in jeder Prüfung sehr gute Noten, ist über eine Note aber trotzdem traurig. Haoran sagt, seine Noten in der Schule seien viel schlechter gewesen als Xinyis.
+- In Peking ist es über 35 Grad heiß. Lena und Xinyi sitzen unter der Klimaanlage, essen Eis und Wassermelone und lassen sich Essen liefern. Xinyi mag den Sommer am liebsten, lieber als Lena. Lena trinkt fast nie heißes Wasser, aber gern Eiswasser; Xinyis Mutter sagt, Eiswasser sei nicht gut für den Körper. In Hamburg ist der Sommer nicht besonders heiß.
+- Beim Kleiderkauf findet Lena kaum etwas in ihrer Größe: Ein Rock ist ihr zu klein, passende Schuhe findet sie nicht, nur eine blaue Bluse passt. Xinyi probiert drei Oberteile an und kauft ein Paar Schuhe.
+- Auf dem Markt kauft Lena Obst und Hühnerfleisch. Der Obsthändler rechnet in Jin (ein Kilo sind zwei Jin) und schenkt ihr einen Apfel.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -277,6 +285,15 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 | In der Bank | Gespräch „Am Bankschalter“ | Der Angestellte am Schalter liest im Pass „Hamburg“, hat dort zwei Jahre studiert und will Deutsch sprechen. Lena will Chinesisch sprechen und fragt ihn nach Hamburg; er schwärmt vom Hamburger Brot und vergisst darüber Karte und Deutsch. Zum Abschied sagen beide „Auf Wiedersehen“ auf Deutsch. |
 | Wo ist mein Fahrrad? | Geschichte „Wer hat das Fahrrad?“ | Lenas Rad ist vor dem Supermarkt weg. Abends steht es frisch gewaschen vor dem Haus: Haorans Rad war dort kaputtgegangen, er hatte es eilig und nahm Lenas. Er hatte dreimal angerufen, sie hat es nicht gehört. Lena hofft, dass sein Rad noch einmal kaputtgeht. |
 | Wo ist Norden? | Podcast „Immer nach Norden“ | Lena hat nach dem Weg gefragt und nur „东边就是东边“ gehört. Haoran gibt zu, dass er nie weiß, wo Norden ist, obwohl sein Vater Taxifahrer ist. Einmal war sein Handy leer, und er hörte „北边就是北边“; sein Vater holte ihn mit dem Auto ab. |
+| Montagmorgen | Podcast „Eine Viertelstunde“ | Haoran kommt zur Sitzung und abends zum Podcast eine Viertelstunde zu spät. Seine Uhr geht fünfzehn Minuten vor, damit er früher da ist, aber weil er das weiß, rechnet er sie zurück. Xinyi will ihm nächstes Mal eine frühere Zeit sagen, doch er hört mit; da droht sie, ihn im Büro abzuholen. |
+| Eine gute Idee | Gespräch „Besuch im Büro“ | Lena bringt Haoran das Handy, das er bei ihr und Xinyi vergessen hat. Der Chef hält sie für Haorans Freundin und freut sich für die Mutter. Anrufen kann er Haoran nicht: Das Handy hat Lena. |
+| Urlaub nehmen | Geschichte „Urlaub im Juli“ | Haoran rechnet mit einem Nein, doch der Chef sagt sofort ja. Von 老李 erfährt er, dass der Chef im Juli selbst zwei Wochen Urlaub macht. 老李 bleibt im Juli lieber da: keine Sitzungen, längerer Mittagsschlaf. |
+| Besuch am Krankenbett | Gespräch „Am Krankenbett“ | Xinyi und Haoran fragen Paul, wann Opa nach Hause darf. Allein mit Lena lobt Opa ihr Chinesisch und bittet sie dann, ihm ein Taxi zu rufen, weil er es mit dem Handy nicht kann. Lena erinnert ihn an Pauls Rat. Da sei ihr Chinesisch wohl nicht so gut, meint Opa, doch Lena hat alles verstanden, auch den Arzt. Opa bleibt, Xinyi soll nichts davon erfahren, und Lenas Chinesisch ist wieder wirklich gut. |
+| Besuch am Krankenbett | Podcast „Viel heißes Wasser“ | Haoran hat Opa geraten, viel heißes Wasser zu trinken. Xinyi erinnert ihn an seine letzte Erkältung: zehn Gläser, trotzdem Kopfweh, am nächsten Tag im Bett. Paul habe nur „viel Wasser“ gesagt, und besser gehe es Opa wegen der Medikamente. Die hat Opa aber mit heißem Wasser genommen, und Haoran behält das letzte Wort. |
+| Wieder zu Hause | Geschichte „Schneller als Haoran“ | Nach der Entlassung geht Opa jeden Morgen im Park spazieren, Xinyi geht mit, statt zu laufen. Am Samstag kommt Haoran mit, der Spazieren für leicht hält. Nach zehn Minuten muss er sich setzen, Opa und Xinyi gehen eine Stunde. Opa fragt besorgt, ob Haoran Fieber hat, und rät ihm, viel heißes Wasser zu trinken. Diesmal sagt Haoran nichts. |
+| Die letzte Prüfung | Podcast „Neunundneunzig“ | Xinyi ist über 99 Punkte traurig, weil sie in der letzten Aufgabe ein Zeichen falsch geschrieben hat. Haoran erzählt, wie froh er in der Schule über 60 Punkte war, seine beste Note; seine Mutter lud ihn dafür zu Jiaozi ein. Xinyi will für 99 Punkte auch eingeladen werden. Haoran lädt sie ein, zu Baozi, weil die billiger sind. |
+| Heiß! | Geschichte „Eis zum Trinken“ | An einem heißen Sonntag holt Lena zwei Eis aus dem Supermarkt. Unten vor dem Haus erzählt Frau Li ihr von ihrem Sohn, und Lena bleibt aus Höflichkeit eine halbe Stunde in der Sonne stehen. Zu Hause kann man das Eis nur noch trinken; Xinyi findet, es sei das beste Eis, das sie je getrunken hat. |
+| Auf dem Markt | Gespräch „Zwei Jin oder zwei Kilo?“ | Xinyi möchte zwei Jin Äpfel. Lena hält Jin und Kilo für dasselbe und bestellt zwei Kilo; der Preis verrät den Fehler, denn ein Kilo sind zwei Jin. Lena nimmt trotzdem alle vier Jin, die Hälfte bekommt Frau Li. Der Händler legt einen Apfel dazu, den bekommt Xinyi. |
 
 Was die HSK-3-Texte über die Figuren festlegen:
 
@@ -285,3 +302,12 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - Lenas Rad ist rot, die Freunde finden es schön. Haoran hat auch ein Rad.
 - Der Bankangestellte hat zwei Jahre in Hamburg studiert und findet Hamburger Brot besser als Pekinger.
 - Haoran findet Norden nie und schaut auf jedem Weg auf die Karte im Handy, auch auf dem Weg zu seinen Eltern. Dass sie von ihm aus im Norden wohnen, weiß er.
+- Haorans Armbanduhr geht fünfzehn Minuten vor; er hat sie so gestellt, um früher da zu sein. Weil er es weiß, rechnet er sie zurück und kommt weiter eine Viertelstunde zu spät, zur Sitzung wie zum Podcast. Der Podcast beginnt um sieben Uhr abends.
+- Haoran hat im Büro erzählt, dass seine Mutter bei jedem Anruf fragt, ob er eine Freundin hat. Der Chef hält Lena seit ihrem Besuch im Büro für Haorans Freundin und verspricht, es niemandem zu sagen.
+- Der Chef macht im Juli zwei Wochen Urlaub und ist deshalb gut gelaunt. 老李 nimmt im Juli keinen Urlaub.
+- Xinyis Opa lobt Lenas Chinesisch jedes Mal, wenn er sie sieht. Ein Taxi mit dem Handy rufen kann er nicht. Im Krankenhaus wollte er sich von Lena ein Taxi rufen lassen, blieb dann aber; Lena hat versprochen, Xinyi nichts davon zu sagen.
+- Haoran rät Kranken zu viel heißem Wasser, obwohl es ihm bei seiner Erkältung im Winter nicht geholfen hat (am Tag danach blieb er im Bett und ging nicht zur Arbeit). Opa nimmt seine Medikamente mit heißem Wasser.
+- Nach der Entlassung geht Opa jeden Morgen im Park spazieren, und zwar schnell. Xinyi geht vorerst jeden Morgen mit, statt zu laufen, und sagt ihm immer, er solle langsamer gehen. Haoran kam einmal mit und war nach zehn Minuten müde.
+- In der Schule hatte Haoran meist etwas über 50 Punkte; 60 Punkte waren seine beste Note. Xinyi hatte in ihrer letzten Prüfung 99 Punkte, und Haoran hat sie dafür zu Baozi eingeladen.
+- Frau Li (李阿姨) erzählt gern und lange, am liebsten von ihrem Sohn.
+- Lena hielt Jin und Kilo anfangs für dasselbe und kaufte deshalb vier Jin Äpfel statt zwei; die Hälfte bekam Frau Li.

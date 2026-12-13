@@ -128,6 +128,50 @@ describe('referenceView', () => {
   })
 })
 
+describe('Zusatz für ein späteres Wort einer Zeile (later)', () => {
+  const laterFile: WordUsageFile = {
+    level: 1,
+    groups: [
+      {
+        id: 'muessen',
+        de: 'müssen',
+        lines: [
+          { words: ['要|yao4', '需要|xu1 yao4'], text: 'Alltag: 要', later: 'Förmlicher: 需要', cue: 'nötig' },
+          { words: ['必须|bi4 xu1'], text: 'Pflicht', cue: 'Pflicht' },
+        ],
+      },
+    ],
+  }
+  const idx = usageIndex([laterFile])
+  const order = new Map([
+    ['要|yao4', 0],
+    ['必须|bi4 xu1', 1],
+    ['需要|xu1 yao4', 2],
+  ])
+
+  it('zeigt den Zusatz auf der Karte erst mit dem letzten Wort der Zeile', () => {
+    expect(usageView('要|yao4', idx, order).own).toEqual(['Alltag: 要'])
+    expect(usageView('需要|xu1 yao4', idx, order).own).toEqual(['Alltag: 要 Förmlicher: 需要'])
+  })
+
+  it('zeigt im Einschub nur bekannte Wörter einer Zeile, den Zusatz erst mit allen', () => {
+    expect(compareView('muessen', '必须|bi4 xu1', idx, order)!.lines).toEqual([
+      { words: ['要|yao4'], text: 'Alltag: 要', cue: 'nötig' },
+      { words: ['必须|bi4 xu1'], text: 'Pflicht', cue: 'Pflicht' },
+    ])
+    expect(compareView('muessen', '需要|xu1 yao4', idx, order)!.lines[0]).toEqual({
+      words: ['要|yao4', '需要|xu1 yao4'],
+      text: 'Alltag: 要 Förmlicher: 需要',
+      cue: 'nötig',
+    })
+  })
+
+  it('zeigt zum Nachschlagen die ganze Zeile', () => {
+    expect(referenceView('要|yao4', idx).own).toEqual(['Alltag: 要 Förmlicher: 需要'])
+    expect(referenceView('必须|bi4 xu1', idx).confusable[0].lines[0].text).toBe('Alltag: 要 Förmlicher: 需要')
+  })
+})
+
 describe('usageCue', () => {
   it('nimmt den Kurzhinweis der eigenen Zeile', () => {
     expect(usageCue('不好意思|bu4 hao3 yi4 si5', index)).toBe('Kleinigkeiten')

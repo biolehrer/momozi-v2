@@ -1280,6 +1280,2148 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-cv03",
+      "title": "Besuch im Büro",
+      "scene": "Lena bringt Haoran sein vergessenes Handy ins Büro. An der Tür trifft sie seinen Chef.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "jingli": {
+          "name": "经理",
+          "de": "Chef",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv03-01",
+          "who": "jingli",
+          "zh": "你好！你找谁？",
+          "words": [
+            "你好|ni3 hao3",
+            "你|ni3",
+            "找|zhao3",
+            "谁|shei2"
+          ],
+          "spoken": "ni2 hao3 ! ni2/zhao3/shei2 ?",
+          "de": "Guten Tag! Zu wem möchten Sie?",
+          "lit": "Hallo! Wen suchst du?"
+        },
+        {
+          "id": "h3-cv03-02",
+          "who": "lena",
+          "zh": "您好！我找刘浩然。他的手机在我这儿。",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "我|wo3",
+            "找|zhao3",
+            "刘|liu2",
+            "浩然|hao4 ran2",
+            "他|ta1",
+            "的|de5",
+            "手机|shou3 ji1",
+            "在|zai4",
+            "我|wo3",
+            "这儿|zhe4 r5"
+          ],
+          "spoken": "nin2/hao3 ! wo2/zhao3/liu2/hao4 ran2 . ta1/de5/shou3 ji1/zai4/wo3/zhe4 r5 .",
+          "de": "Guten Tag! Ich suche Liu Haoran. Ich habe sein Handy.",
+          "lit": "Hallo! Ich suche Liu Haoran. Sein Handy ist bei mir.",
+          "note": "在我这儿 heißt „bei mir“, wie 来我这儿 „zu mir kommen“.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您好！我找经理。他的手机在我这儿。",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "我|wo3",
+                  "找|zhao3",
+                  "经理|jing1 li3",
+                  "他|ta1",
+                  "的|de5",
+                  "手机|shou3 ji1",
+                  "在|zai4",
+                  "我|wo3",
+                  "这儿|zhe4 r5"
+                ],
+                "spoken": "nin2/hao3 ! wo2/zhao3/jing1 li3 . ta1/de5/shou3 ji1/zai4/wo3/zhe4 r5 .",
+                "de": "Guten Tag! Ich suche den Chef. Ich habe sein Handy.",
+                "why": "Das Handy gehört Haoran. Zu ihm willst du."
+              },
+              {
+                "zh": "您好！我想买一个手机。",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "我|wo3",
+                  "想|xiang3",
+                  "买|mai3",
+                  "一|yi1",
+                  "个|ge4",
+                  "手机|shou3 ji1"
+                ],
+                "spoken": "nin2/hao3 ! wo2/xiang2/mai3/yi2/ge5/shou3 ji1 .",
+                "de": "Guten Tag! Ich möchte ein Handy kaufen.",
+                "why": "Du bist in Haorans Firma, nicht in einem Laden. Du bringst ihm sein Handy."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv03-03",
+          "who": "jingli",
+          "zh": "小刘在三层开会。你是……？",
+          "words": [
+            "小|xiao3",
+            "刘|liu2",
+            "在|zai4",
+            "三|san1",
+            "层|ceng2",
+            "开会|kai1 hui4",
+            "你|ni3",
+            "是|shi4"
+          ],
+          "spoken": "xiao3/liu2/zai4/san1/ceng2/kai1 hui4 . ni3/shi4 ?",
+          "de": "Xiao Liu ist in einer Sitzung im zweiten Stock. Und Sie sind …?",
+          "lit": "Xiao Liu hat im 3. Geschoss eine Sitzung. Du bist …?"
+        },
+        {
+          "id": "h3-cv03-04",
+          "who": "lena",
+          "zh": "我是他的朋友丽娜。昨天晚上，他把手机忘在我们家了。",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "他|ta1",
+            "的|de5",
+            "朋友|peng2 you5",
+            "丽娜|li4 na4",
+            "昨天|zuo2 tian1",
+            "晚上|wan3 shang5",
+            "他|ta1",
+            "把|ba3",
+            "手机|shou3 ji1",
+            "忘|wang4",
+            "在|zai4",
+            "我们|wo3 men5",
+            "家|jia1",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/ta1/de5/peng2 you5/li4 na4 . zuo2 tian1/wan3 shang5 , ta1/ba2/shou3 ji1/wang4/zai4/wo3 men5/jia1/le5 .",
+          "de": "Ich bin eine Freundin von ihm, Lena. Gestern Abend hat er sein Handy bei uns vergessen.",
+          "lit": "Ich bin seine Freundin Lena. Gestern Abend hat er das Handy bei uns zu Hause vergessen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我是他的同事丽娜。昨天晚上，他把手机忘在我们家了。",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "他|ta1",
+                  "的|de5",
+                  "同事|tong2 shi4",
+                  "丽娜|li4 na4",
+                  "昨天|zuo2 tian1",
+                  "晚上|wan3 shang5",
+                  "他|ta1",
+                  "把|ba3",
+                  "手机|shou3 ji1",
+                  "忘|wang4",
+                  "在|zai4",
+                  "我们|wo3 men5",
+                  "家|jia1",
+                  "了|le5"
+                ],
+                "spoken": "wo3/shi4/ta1/de5/tong2 shi4/li4 na4 . zuo2 tian1/wan3 shang5 , ta1/ba2/shou3 ji1/wang4/zai4/wo3 men5/jia1/le5 .",
+                "de": "Ich bin seine Kollegin Lena. Gestern Abend hat er sein Handy bei uns vergessen.",
+                "why": "Du arbeitest nicht in Haorans Firma, du lernst an der Uni Chinesisch."
+              },
+              {
+                "zh": "我是他的妹妹丽娜。昨天晚上，他把手机忘在我们家了。",
+                "words": [
+                  "我|wo3",
+                  "是|shi4",
+                  "他|ta1",
+                  "的|de5",
+                  "妹妹|mei4 mei5",
+                  "丽娜|li4 na4",
+                  "昨天|zuo2 tian1",
+                  "晚上|wan3 shang5",
+                  "他|ta1",
+                  "把|ba3",
+                  "手机|shou3 ji1",
+                  "忘|wang4",
+                  "在|zai4",
+                  "我们|wo3 men5",
+                  "家|jia1",
+                  "了|le5"
+                ],
+                "spoken": "wo3/shi4/ta1/de5/mei4 mei5/li4 na4 . zuo2 tian1/wan3 shang5 , ta1/ba2/shou3 ji1/wang4/zai4/wo3 men5/jia1/le5 .",
+                "de": "Ich bin seine jüngere Schwester Lena. Gestern Abend hat er sein Handy bei uns vergessen.",
+                "why": "Haoran hat nur eine ältere Schwester, und du bist Deutsche."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv03-05",
+          "who": "jingli",
+          "zh": "在你们家？我懂了，我懂了！你是小刘的女朋友吧？",
+          "words": [
+            "在|zai4",
+            "你们|ni3 men5",
+            "家|jia1",
+            "我|wo3",
+            "懂|dong3",
+            "了|le5",
+            "我|wo3",
+            "懂|dong3",
+            "了|le5",
+            "你|ni3",
+            "是|shi4",
+            "小|xiao3",
+            "刘|liu2",
+            "的|de5",
+            "女朋友|nv3 peng2 you5",
+            "吧|ba5"
+          ],
+          "spoken": "zai4/ni3 men5/jia1 ? wo2/dong3/le5 , wo2/dong3/le5 ! ni3/shi4/xiao3/liu2/de5/nv3 peng2 you5/ba5 ?",
+          "de": "Bei Ihnen zu Hause? Ich verstehe, ich verstehe! Sie sind Xiao Lius feste Freundin, oder?",
+          "lit": "Bei euch zu Hause? Ich habe verstanden, ich habe verstanden! Du bist Xiao Lius Freundin, nicht wahr?"
+        },
+        {
+          "id": "h3-cv03-06",
+          "who": "lena",
+          "zh": "不是！我跟欣怡住在一起，浩然是我们的好朋友。",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "我|wo3",
+            "跟|gen1",
+            "欣怡|xin1 yi2",
+            "住|zhu4",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "浩然|hao4 ran2",
+            "是|shi4",
+            "我们|wo3 men5",
+            "的|de5",
+            "好|hao3",
+            "朋友|peng2 you5"
+          ],
+          "spoken": "bu2/shi4 ! wo3/gen1/xin1 yi2/zhu4/zai4/yi4 qi3 , hao4 ran2/shi4/wo3 men5/de5/hao3/peng2 you5 .",
+          "de": "Nein! Ich wohne mit Xinyi zusammen, Haoran ist ein guter Freund von uns.",
+          "lit": "Nein! Ich wohne mit Xinyi zusammen, Haoran ist unser guter Freund.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，我是他的女朋友。",
+                "words": [
+                  "对|dui4",
+                  "我|wo3",
+                  "是|shi4",
+                  "他|ta1",
+                  "的|de5",
+                  "女朋友|nv3 peng2 you5"
+                ],
+                "spoken": "dui4 , wo3/shi4/ta1/de5/nv3 peng2 you5 .",
+                "de": "Ja, ich bin seine feste Freundin.",
+                "why": "Haoran ist ein guter Freund, nicht dein fester Freund."
+              },
+              {
+                "zh": "不是！我跟浩然住在一起。",
+                "words": [
+                  "不|bu4",
+                  "是|shi4",
+                  "我|wo3",
+                  "跟|gen1",
+                  "浩然|hao4 ran2",
+                  "住|zhu4",
+                  "在|zai4",
+                  "一起|yi4 qi3"
+                ],
+                "spoken": "bu2/shi4 ! wo3/gen1/hao4 ran2/zhu4/zai4/yi4 qi3 .",
+                "de": "Nein! Ich wohne mit Haoran zusammen.",
+                "why": "Du wohnst mit Xinyi zusammen. Haoran wohnt bei seiner Firma."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv03-07",
+          "who": "jingli",
+          "zh": "好朋友……好，好，我懂。",
+          "words": [
+            "好|hao3",
+            "朋友|peng2 you5",
+            "好|hao3",
+            "好|hao3",
+            "我|wo3",
+            "懂|dong3"
+          ],
+          "spoken": "hao3/peng2 you5/hao3 , hao3 , wo2/dong3 .",
+          "de": "Gute Freunde … schon gut, schon gut, ich verstehe.",
+          "lit": "Gute Freunde … gut, gut, ich verstehe."
+        },
+        {
+          "id": "h3-cv03-08",
+          "who": "lena",
+          "zh": "您懂什么了？",
+          "words": [
+            "您|nin2",
+            "懂|dong3",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "nin2/dong3/shen2 me5/le5 ?",
+          "de": "Was verstehen Sie denn?",
+          "lit": "Was haben Sie verstanden?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那我走了。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "我|wo3",
+                  "走|zou3",
+                  "了|le5"
+                ],
+                "spoken": "hao3 , na4/wo2/zou3/le5 .",
+                "de": "Gut, dann gehe ich.",
+                "why": "Haorans Handy hast du noch nicht abgegeben."
+              },
+              {
+                "zh": "您懂德语吗？",
+                "words": [
+                  "您|nin2",
+                  "懂|dong3",
+                  "德语|de2 yu3",
+                  "吗|ma5"
+                ],
+                "spoken": "nin2/dong3/de2 yu3/ma5 ?",
+                "de": "Verstehen Sie Deutsch?",
+                "why": "Er hat nicht von Sprachen gesprochen, sondern von dir und Haoran."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv03-09",
+          "who": "jingli",
+          "zh": "小刘说过，他妈妈每次打电话都问他有没有女朋友。我为他妈妈高兴！",
+          "words": [
+            "小|xiao3",
+            "刘|liu2",
+            "说|shuo1",
+            "过|guo5",
+            "他|ta1",
+            "妈妈|ma1 ma5",
+            "每|mei3",
+            "次|ci4",
+            "打电话|da3 dian4 hua4",
+            "都|dou1",
+            "问|wen4",
+            "他|ta1",
+            "有|you3",
+            "没有|mei2 you3",
+            "女朋友|nv3 peng2 you5",
+            "我|wo3",
+            "为|wei4",
+            "他|ta1",
+            "妈妈|ma1 ma5",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "xiao3/liu2/shuo1/guo5 , ta1/ma1 ma5/mei3/ci4/da3 dian4 hua4/dou1/wen4/ta1/you3/mei2 you2/nv3 peng2 you5 . wo3/wei4/ta1/ma1 ma5/gao1 xing4 !",
+          "de": "Xiao Liu hat erzählt, dass seine Mutter ihn bei jedem Anruf fragt, ob er eine Freundin hat. Ich freue mich für seine Mutter!",
+          "lit": "Xiao Liu hat einmal gesagt, seine Mama fragt ihn jedes Mal am Telefon, ob er eine Freundin hat. Ich freue mich für seine Mama!",
+          "note": "为 … 高兴 heißt „sich für jemanden freuen“."
+        },
+        {
+          "id": "h3-cv03-10",
+          "who": "lena",
+          "zh": "但是我不是他的女朋友！",
+          "words": [
+            "但是|dan4 shi4",
+            "我|wo3",
+            "不|bu4",
+            "是|shi4",
+            "他|ta1",
+            "的|de5",
+            "女朋友|nv3 peng2 you5"
+          ],
+          "spoken": "dan4 shi4/wo3/bu2/shi4/ta1/de5/nv3 peng2 you5 !",
+          "de": "Aber ich bin nicht seine feste Freundin!",
+          "lit": "Aber ich bin nicht seine Freundin!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我也为他妈妈高兴！",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "为|wei4",
+                  "他|ta1",
+                  "妈妈|ma1 ma5",
+                  "高兴|gao1 xing4"
+                ],
+                "spoken": "wo2/ye3/wei4/ta1/ma1 ma5/gao1 xing4 !",
+                "de": "Ich freue mich auch für seine Mutter!",
+                "why": "So klingt es, als wärst du Haorans feste Freundin. Das bist du nicht."
+              },
+              {
+                "zh": "好，您给他妈妈打电话吧！",
+                "words": [
+                  "好|hao3",
+                  "您|nin2",
+                  "给|gei3",
+                  "他|ta1",
+                  "妈妈|ma1 ma5",
+                  "打电话|da3 dian4 hua4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , nin2/gei3/ta1/ma1 ma5/da3 dian4 hua4/ba5 !",
+                "de": "Gut, rufen Sie seine Mutter an!",
+                "why": "Dann denkt auch seine Mutter, du bist Haorans feste Freundin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv03-11",
+          "who": "jingli",
+          "zh": "好，好。我马上给小刘打电话，让他上来！",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "我|wo3",
+            "马上|ma3 shang4",
+            "给|gei3",
+            "小|xiao3",
+            "刘|liu2",
+            "打电话|da3 dian4 hua4",
+            "让|rang4",
+            "他|ta1",
+            "上来|shang4 lai2"
+          ],
+          "spoken": "hao3 , hao3 . wo2/ma3 shang4/gei2/xiao3/liu2/da3 dian4 hua4 , rang4/ta1/shang4 lai5 !",
+          "de": "Schon gut, schon gut. Ich rufe Xiao Liu sofort an, er soll heraufkommen!",
+          "lit": "Gut, gut. Ich rufe Xiao Liu sofort an und lasse ihn heraufkommen!"
+        },
+        {
+          "id": "h3-cv03-12",
+          "who": "lena",
+          "zh": "他的手机在我这儿啊！",
+          "words": [
+            "他|ta1",
+            "的|de5",
+            "手机|shou3 ji1",
+            "在|zai4",
+            "我|wo3",
+            "这儿|zhe4 r5",
+            "啊|a5"
+          ],
+          "spoken": "ta1/de5/shou3 ji1/zai4/wo3/zhe4 r5/a5 !",
+          "de": "Sein Handy habe doch ich!",
+          "lit": "Sein Handy ist doch bei mir!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好的，谢谢您！",
+                "words": [
+                  "好|hao3",
+                  "的|de5",
+                  "谢谢|xie4 xie5",
+                  "您|nin2"
+                ],
+                "spoken": "hao3/de5 , xie4 xie5/nin2 !",
+                "de": "Gut, danke schön!",
+                "why": "Der Anruf ginge an Haorans Handy, und das hast du."
+              },
+              {
+                "zh": "他的电话号码是多少？",
+                "words": [
+                  "他|ta1",
+                  "的|de5",
+                  "电话|dian4 hua4",
+                  "号码|hao4 ma3",
+                  "是|shi4",
+                  "多少|duo1 shao5"
+                ],
+                "spoken": "ta1/de5/dian4 hua4/hao4 ma3/shi4/duo1 shao5 ?",
+                "de": "Wie ist seine Telefonnummer?",
+                "why": "Die Nummer brauchst du nicht: Haorans Handy ist bei dir."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv03-13",
+          "who": "jingli",
+          "zh": "对……那我自己去叫他。你们的事，我不告诉别人！",
+          "words": [
+            "对|dui4",
+            "那|na4",
+            "我|wo3",
+            "自己|zi4 ji3",
+            "去|qu4",
+            "叫|jiao4",
+            "他|ta1",
+            "你们|ni3 men5",
+            "的|de5",
+            "事|shi4",
+            "我|wo3",
+            "不|bu4",
+            "告诉|gao4 su5",
+            "别人|bie2 ren2"
+          ],
+          "spoken": "dui4/na4/wo3/zi4 ji3/qu4/jiao4/ta1 . ni3 men5/de5/shi4 , wo3/bu2/gao4 su5/bie2 ren2 !",
+          "de": "Stimmt … Dann hole ich ihn selbst. Von euch beiden erzähle ich niemandem etwas!",
+          "lit": "Richtig … Dann gehe ich selbst und rufe ihn. Eure Sache sage ich anderen nicht!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum kommt Lena in Haorans Firma?",
+          "options": [
+            "Sie bringt Haoran sein Handy.",
+            "Sie hat eine Sitzung mit dem Chef.",
+            "Sie möchte dort arbeiten."
+          ],
+          "answer": 0,
+          "at": "h3-cv03-02"
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv03-03",
+          "at": "h3-cv03-05",
+          "q": {
+            "id": "h3-cv03-q1",
+            "zh": "经理为什么认为丽娜是浩然的女朋友？",
+            "words": [
+              "经理|jing1 li3",
+              "为什么|wei4 shen2 me5",
+              "认为|ren4 wei2",
+              "丽娜|li4 na4",
+              "是|shi4",
+              "浩然|hao4 ran2",
+              "的|de5",
+              "女朋友|nv3 peng2 you5"
+            ],
+            "spoken": "jing1 li3/wei4 shen2 me5/ren4 wei2/li4 na4/shi4/hao4 ran2/de5/nv3 peng2 you5 ?",
+            "de": "Warum hält der Chef Lena für Haorans feste Freundin?"
+          },
+          "options": [
+            {
+              "id": "h3-cv03-q1a",
+              "zh": "浩然把手机忘在丽娜家了。",
+              "words": [
+                "浩然|hao4 ran2",
+                "把|ba3",
+                "手机|shou3 ji1",
+                "忘|wang4",
+                "在|zai4",
+                "丽娜|li4 na4",
+                "家|jia1",
+                "了|le5"
+              ],
+              "spoken": "hao4 ran2/ba2/shou3 ji1/wang4/zai4/li4 na4/jia1/le5 .",
+              "de": "Haoran hat sein Handy bei Lena zu Hause vergessen."
+            },
+            {
+              "id": "h3-cv03-q1b",
+              "zh": "丽娜说她是浩然的女朋友。",
+              "words": [
+                "丽娜|li4 na4",
+                "说|shuo1",
+                "她|ta1",
+                "是|shi4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "女朋友|nv3 peng2 you5"
+              ],
+              "spoken": "li4 na4/shuo1/ta1/shi4/hao4 ran2/de5/nv3 peng2 you5 .",
+              "de": "Lena hat gesagt, sie ist Haorans feste Freundin."
+            },
+            {
+              "id": "h3-cv03-q1c",
+              "zh": "浩然给经理发了邮件。",
+              "words": [
+                "浩然|hao4 ran2",
+                "给|gei3",
+                "经理|jing1 li3",
+                "发|fa1",
+                "了|le5",
+                "邮件|you2 jian4"
+              ],
+              "spoken": "hao4 ran2/gei3/jing1 li3/fa1/le5/you2 jian4 .",
+              "de": "Haoran hat dem Chef eine E-Mail geschickt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv03-01",
+            "h3-cv03-03",
+            "h3-cv03-07",
+            "h3-cv03-11"
+          ]
+        },
+        {
+          "q": "Was fragt Haorans Mutter ihn bei jedem Anruf?",
+          "options": [
+            "ob er eine Freundin hat",
+            "wann er nach Hause kommt",
+            "ob er genug isst"
+          ],
+          "answer": 0,
+          "at": "h3-cv03-09"
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv03-09",
+          "gap": 16,
+          "wrong": [
+            "向|xiang4",
+            "关于|guan1 yu2"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv03-12",
+          "q": {
+            "id": "h3-cv03-q2",
+            "zh": "经理想给浩然打电话。为什么不行？",
+            "words": [
+              "经理|jing1 li3",
+              "想|xiang3",
+              "给|gei3",
+              "浩然|hao4 ran2",
+              "打电话|da3 dian4 hua4",
+              "为什么|wei4 shen2 me5",
+              "不行|bu4 xing2"
+            ],
+            "spoken": "jing1 li2/xiang2/gei3/hao4 ran2/da3 dian4 hua4 . wei4 shen2 me5/bu4 xing2 ?",
+            "de": "Der Chef will Haoran anrufen. Warum geht das nicht?"
+          },
+          "options": [
+            {
+              "id": "h3-cv03-q2a",
+              "zh": "浩然的手机在丽娜那儿。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "手机|shou3 ji1",
+                "在|zai4",
+                "丽娜|li4 na4",
+                "那儿|na4 r5"
+              ],
+              "spoken": "hao4 ran2/de5/shou3 ji1/zai4/li4 na4/na4 r5 .",
+              "de": "Haorans Handy ist bei Lena."
+            },
+            {
+              "id": "h3-cv03-q2b",
+              "zh": "经理没有浩然的电话号码。",
+              "words": [
+                "经理|jing1 li3",
+                "没有|mei2 you3",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "电话|dian4 hua4",
+                "号码|hao4 ma3"
+              ],
+              "spoken": "jing1 li3/mei2 you3/hao4 ran2/de5/dian4 hua4/hao4 ma3 .",
+              "de": "Der Chef hat Haorans Nummer nicht."
+            },
+            {
+              "id": "h3-cv03-q2c",
+              "zh": "经理的手机坏了。",
+              "words": [
+                "经理|jing1 li3",
+                "的|de5",
+                "手机|shou3 ji1",
+                "坏|huai4",
+                "了|le5"
+              ],
+              "spoken": "jing1 li3/de5/shou3 ji1/huai4/le5 .",
+              "de": "Das Handy des Chefs ist kaputt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv03-11",
+            "h3-cv03-12",
+            "h3-cv03-13"
+          ]
+        },
+        {
+          "q": "Was verspricht der Chef am Ende?",
+          "options": [
+            "niemandem etwas von Lena und Haoran zu erzählen",
+            "Haorans Mutter anzurufen",
+            "Lena zum Essen einzuladen"
+          ],
+          "answer": 0,
+          "at": "h3-cv03-13"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "手机|shou3 ji1",
+            "开会|kai1 hui4",
+            "女朋友|nv3 peng2 you5",
+            "别人|bie2 ren2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-cv04",
+      "title": "Am Krankenbett",
+      "scene": "Lena besucht Opa im Krankenhaus. Xinyi und Haoran sind kurz bei Paul, Lena ist mit Opa allein.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "yeye": {
+          "name": "爷爷",
+          "de": "Xinyis Opa",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv04-01",
+          "who": "yeye",
+          "zh": "丽娜，快进来坐！欣怡和浩然呢？",
+          "words": [
+            "丽娜|li4 na4",
+            "快|kuai4",
+            "进来|jin4 lai2",
+            "坐|zuo4",
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "呢|ne5"
+          ],
+          "spoken": "li4 na4 , kuai4/jin4 lai5/zuo4 ! xin1 yi2/he2/hao4 ran2/ne5 ?",
+          "de": "Lena, komm rein und setz dich! Wo sind Xinyi und Haoran?",
+          "lit": "Lena, schnell hereinkommen und setzen! Und Xinyi und Haoran?"
+        },
+        {
+          "id": "h3-cv04-02",
+          "who": "lena",
+          "zh": "爷爷好！他们去问韦医生，您什么时候能回家。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "好|hao3",
+            "他们|ta1 men5",
+            "去|qu4",
+            "问|wen4",
+            "韦|wei2",
+            "医生|yi1 sheng1",
+            "您|nin2",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "能|neng2",
+            "回|hui2",
+            "家|jia1"
+          ],
+          "spoken": "ye2 ye5/hao3 ! ta1 men5/qu4/wen4/wei2/yi1 sheng1 , nin2/shen2 me5/shi2 hou5/neng2/hui2/jia1 .",
+          "de": "Hallo, Opa! Sie fragen Doktor Weber, wann Sie nach Hause dürfen.",
+          "lit": "Opa, hallo! Sie sind gegangen, Doktor Weber zu fragen, wann Sie nach Hause zurückkönnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "爷爷好！他们已经回家了。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "好|hao3",
+                  "他们|ta1 men5",
+                  "已经|yi3 jing1",
+                  "回|hui2",
+                  "家|jia1",
+                  "了|le5"
+                ],
+                "spoken": "ye2 ye5/hao3 ! ta1 men5/yi3 jing1/hui2/jia1/le5 .",
+                "de": "Hallo, Opa! Sie sind schon nach Hause gegangen.",
+                "why": "Xinyi und Haoran sind nur kurz bei Doktor Weber und kommen gleich wieder."
+              },
+              {
+                "zh": "爷爷好！他们去买香蕉了。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "好|hao3",
+                  "他们|ta1 men5",
+                  "去|qu4",
+                  "买|mai3",
+                  "香蕉|xiang1 jiao1",
+                  "了|le5"
+                ],
+                "spoken": "ye2 ye5/hao3 ! ta1 men5/qu4/mai3/xiang1 jiao1/le5 .",
+                "de": "Hallo, Opa! Sie sind Bananen kaufen gegangen.",
+                "why": "Das Obst habt ihr schon mitgebracht. Xinyi und Haoran sind bei Doktor Weber."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-03",
+          "who": "yeye",
+          "zh": "回家？太好了！丽娜，你汉语说得真好！",
+          "words": [
+            "回|hui2",
+            "家|jia1",
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "汉语|han4 yu3",
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3"
+          ],
+          "spoken": "hui2/jia1 ? tai4/hao3/le5 ! li4 na4 , ni3/han4 yu3/shuo1/de5/zhen1/hao3 !",
+          "de": "Nach Hause? Wunderbar! Lena, du sprichst wirklich gut Chinesisch!",
+          "lit": "Nach Hause zurück? Zu gut! Lena, du sprichst Chinesisch wirklich gut!"
+        },
+        {
+          "id": "h3-cv04-04",
+          "who": "lena",
+          "zh": "哪里哪里！您每次见到我都这么说。",
+          "words": [
+            "哪里|na3 li3",
+            "哪里|na3 li3",
+            "您|nin2",
+            "每|mei3",
+            "次|ci4",
+            "见|jian4",
+            "到|dao4",
+            "我|wo3",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "说|shuo1"
+          ],
+          "spoken": "na2 li5/na2 li5 ! nin2/mei3/ci4/jian4/dao4/wo3/dou1/zhe4 me5/shuo1 .",
+          "de": "Ach was! Das sagen Sie jedes Mal, wenn Sie mich sehen.",
+          "lit": "Wo, wo! Jedes Mal, wenn Sie mich sehen, sagen Sie das so.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢！我说得比欣怡好。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "我|wo3",
+                  "说|shuo1",
+                  "得|de5",
+                  "比|bi3",
+                  "欣怡|xin1 yi2",
+                  "好|hao3"
+                ],
+                "spoken": "xie4 xie5 ! wo3/shuo1/de5/bi3/xin1 yi2/hao3 .",
+                "de": "Danke! Ich spreche besser als Xinyi.",
+                "why": "Xinyi ist Chinesin. Und auf Lob antwortest du bescheiden."
+              },
+              {
+                "zh": "爷爷，我不会说汉语。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "汉语|han4 yu3"
+                ],
+                "spoken": "ye2 ye5 , wo3/bu2/hui4/shuo1/han4 yu3 .",
+                "de": "Opa, ich kann kein Chinesisch.",
+                "why": "Du sprichst doch gerade Chinesisch mit ihm."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-05",
+          "who": "yeye",
+          "zh": "因为是真的！你汉语这么好，帮爷爷叫一辆出租车吧。我不会用手机叫车。",
+          "words": [
+            "因为|yin1 wei4",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "你|ni3",
+            "汉语|han4 yu3",
+            "这么|zhe4 me5",
+            "好|hao3",
+            "帮|bang1",
+            "爷爷|ye2 ye5",
+            "叫|jiao4",
+            "一|yi1",
+            "辆|liang4",
+            "出租车|chu1 zu1 che1",
+            "吧|ba5",
+            "我|wo3",
+            "不|bu4",
+            "会|hui4",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "叫|jiao4",
+            "车|che1"
+          ],
+          "spoken": "yin1 wei4/shi4/zhen1/de5 ! ni3/han4 yu3/zhe4 me5/hao3 , bang1/ye2 ye5/jiao4/yi2/liang4/chu1 zu1 che1/ba5 . wo3/bu2/hui4/yong4/shou3 ji1/jiao4/che1 .",
+          "de": "Weil es stimmt! Wo du so gut Chinesisch sprichst: Ruf mir doch ein Taxi. Mit dem Handy kann ich keins rufen.",
+          "lit": "Weil es wahr ist! Dein Chinesisch ist so gut, hilf Opa, ein Taxi zu rufen. Ich kann nicht mit dem Handy ein Auto rufen.",
+          "note": "Opa nennt sich selbst 爷爷, so wie ihn die Jüngeren nennen."
+        },
+        {
+          "id": "h3-cv04-06",
+          "who": "lena",
+          "zh": "爷爷，韦医生说您得在医院住几天。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "韦|wei2",
+            "医生|yi1 sheng1",
+            "说|shuo1",
+            "您|nin2",
+            "得|dei3",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "住|zhu4",
+            "几|ji3",
+            "天|tian1"
+          ],
+          "spoken": "ye2 ye5 , wei2/yi1 sheng1/shuo1/nin2/dei3/zai4/yi1 yuan4/zhu4/ji3/tian1 .",
+          "de": "Opa, Doktor Weber sagt, Sie müssen ein paar Tage im Krankenhaus bleiben.",
+          "lit": "Opa, Doktor Weber sagt, Sie müssen einige Tage im Krankenhaus wohnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我马上给您叫车。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "给|gei3",
+                  "您|nin2",
+                  "叫|jiao4",
+                  "车|che1"
+                ],
+                "spoken": "hao3 , wo2/ma3 shang4/gei3/nin2/jiao4/che1 .",
+                "de": "Gut, ich rufe Ihnen sofort ein Taxi.",
+                "why": "Doktor Weber hat gesagt, dass Opa noch ein paar Tage bleiben muss."
+              },
+              {
+                "zh": "爷爷，出租车太贵了，我们坐地铁回家吧。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "出租车|chu1 zu1 che1",
+                  "太|tai4",
+                  "贵|gui4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "坐|zuo4",
+                  "地铁|di4 tie3",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "ye2 ye5 , chu1 zu1 che1/tai4/gui4/le5 , wo3 men5/zuo4/di4 tie3/hui2/jia1/ba5 .",
+                "de": "Opa, ein Taxi ist zu teuer, fahren wir mit der U-Bahn nach Hause.",
+                "why": "Opa soll gar nicht nach Hause: Doktor Weber sagt, er muss noch ein paar Tage bleiben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-07",
+          "who": "yeye",
+          "zh": "我没事！你看，我已经好了。",
+          "words": [
+            "我|wo3",
+            "没事|mei2 shi4",
+            "你|ni3",
+            "看|kan4",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "wo3/mei2 shi4 ! ni3/kan4 , wo2/yi3 jing1/hao3/le5 .",
+          "de": "Mir fehlt nichts! Schau, mir geht es schon wieder gut.",
+          "lit": "Ich habe nichts! Schau, ich bin schon gesund."
+        },
+        {
+          "id": "h3-cv04-08",
+          "who": "lena",
+          "zh": "您总是说没事。虽然您好多了，可是还需要休息。",
+          "words": [
+            "您|nin2",
+            "总是|zong3 shi4",
+            "说|shuo1",
+            "没事|mei2 shi4",
+            "虽然|sui1 ran2",
+            "您|nin2",
+            "好|hao3",
+            "多|duo1",
+            "了|le5",
+            "可是|ke3 shi4",
+            "还|hai2",
+            "需要|xu1 yao4",
+            "休息|xiu1 xi5"
+          ],
+          "spoken": "nin2/zong3 shi4/shuo1/mei2 shi4 . sui1 ran2/nin2/hao3/duo1/le5 , ke3 shi4/hai2/xu1 yao4/xiu1 xi5 .",
+          "de": "Sie sagen immer, Ihnen fehle nichts. Es geht Ihnen zwar viel besser, aber Sie brauchen noch Ruhe.",
+          "lit": "Sie sagen immer „nichts“. Obwohl es Ihnen viel besser geht, brauchen Sie noch Ruhe.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您说得对，您已经好了。",
+                "words": [
+                  "您|nin2",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "您|nin2",
+                  "已经|yi3 jing1",
+                  "好|hao3",
+                  "了|le5"
+                ],
+                "spoken": "nin2/shuo1/de5/dui4 , nin2/yi3 jing1/hao3/le5 .",
+                "de": "Sie haben recht, Sie sind schon gesund.",
+                "why": "Doktor Weber sieht das anders: Opa braucht noch Ruhe."
+              },
+              {
+                "zh": "您没事，那喝一杯咖啡吧。",
+                "words": [
+                  "您|nin2",
+                  "没事|mei2 shi4",
+                  "那|na4",
+                  "喝|he1",
+                  "一|yi1",
+                  "杯|bei1",
+                  "咖啡|ka1 fei1",
+                  "吧|ba5"
+                ],
+                "spoken": "nin2/mei2 shi4 , na4/he1/yi4/bei1/ka1 fei1/ba5 .",
+                "de": "Wenn Ihnen nichts fehlt, dann trinken Sie doch eine Tasse Kaffee.",
+                "why": "Doktor Weber hat Opa geraten, besser keinen Kaffee zu trinken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-09",
+          "who": "yeye",
+          "zh": "丽娜，你的汉语好像不太好。我说“回家”，你没听懂吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "的|de5",
+            "汉语|han4 yu3",
+            "好像|hao3 xiang4",
+            "不|bu4",
+            "太|tai4",
+            "好|hao3",
+            "我|wo3",
+            "说|shuo1",
+            "回|hui2",
+            "家|jia1",
+            "你|ni3",
+            "没|mei2",
+            "听|ting1",
+            "懂|dong3",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4 , ni3/de5/han4 yu2/hao3 xiang4/bu2/tai4/hao3 . wo3/shuo1/hui2/jia1 , ni3/mei2/ting1/dong3/ma5 ?",
+          "de": "Lena, dein Chinesisch ist anscheinend nicht so gut. Ich sage „nach Hause“, hast du das nicht verstanden?",
+          "lit": "Lena, dein Chinesisch scheint nicht sehr gut. Ich sage „nach Hause zurück“, hast du nicht verstanden?"
+        },
+        {
+          "id": "h3-cv04-10",
+          "who": "lena",
+          "zh": "我听懂了。韦医生说的，我也听懂了。",
+          "words": [
+            "我|wo3",
+            "听|ting1",
+            "懂|dong3",
+            "了|le5",
+            "韦|wei2",
+            "医生|yi1 sheng1",
+            "说|shuo1",
+            "的|de5",
+            "我|wo3",
+            "也|ye3",
+            "听|ting1",
+            "懂|dong3",
+            "了|le5"
+          ],
+          "spoken": "wo3/ting1/dong3/le5 . wei2/yi1 sheng1/shuo1/de5 , wo2/ye3/ting1/dong3/le5 .",
+          "de": "Ich habe es verstanden. Was Doktor Weber gesagt hat, habe ich auch verstanden.",
+          "lit": "Ich habe verstanden. Was Doktor Weber gesagt hat, habe ich auch verstanden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对不起，我没听懂。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "没|mei2",
+                  "听|ting1",
+                  "懂|dong3"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3/mei2/ting1/dong3 .",
+                "de": "Entschuldigung, ich habe es nicht verstanden.",
+                "why": "Du hast Opa genau verstanden. Du willst ihm nur kein Taxi rufen."
+              },
+              {
+                "zh": "我听懂了。好，我们回家吧！",
+                "words": [
+                  "我|wo3",
+                  "听|ting1",
+                  "懂|dong3",
+                  "了|le5",
+                  "好|hao3",
+                  "我们|wo3 men5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/ting1/dong3/le5 . hao3 , wo3 men5/hui2/jia1/ba5 !",
+                "de": "Ich habe es verstanden. Gut, gehen wir nach Hause!",
+                "why": "Doktor Weber sagt, Opa muss noch ein paar Tage bleiben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-11",
+          "who": "yeye",
+          "zh": "好吧，好吧，我不走了。可是这件事，别告诉欣怡。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "不|bu4",
+            "走|zou3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "别|bie2",
+            "告诉|gao4 su5",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "hao3/ba5 , hao3/ba5 , wo3/bu4/zou3/le5 . ke3 shi4/zhe4/jian4/shi4 , bie2/gao4 su5/xin1 yi2 .",
+          "de": "Na gut, na gut, ich bleibe. Aber davon sagst du Xinyi nichts.",
+          "lit": "Gut, gut, ich gehe nicht mehr. Aber diese Sache sag Xinyi nicht."
+        },
+        {
+          "id": "h3-cv04-12",
+          "who": "lena",
+          "zh": "放心吧，我不告诉她。",
+          "words": [
+            "放心|fang4 xin1",
+            "吧|ba5",
+            "我|wo3",
+            "不|bu4",
+            "告诉|gao4 su5",
+            "她|ta1"
+          ],
+          "spoken": "fang4 xin1/ba5 , wo3/bu2/gao4 su5/ta1 .",
+          "de": "Keine Sorge, ich sage es ihr nicht.",
+          "lit": "Seien Sie beruhigt, ich sage es ihr nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "放心吧，我马上告诉欣怡。",
+                "words": [
+                  "放心|fang4 xin1",
+                  "吧|ba5",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "告诉|gao4 su5",
+                  "欣怡|xin1 yi2"
+                ],
+                "spoken": "fang4 xin1/ba5 , wo2/ma3 shang4/gao4 su5/xin1 yi2 .",
+                "de": "Keine Sorge, ich sage es Xinyi sofort.",
+                "why": "Opa hat dich gerade gebeten, Xinyi nichts davon zu sagen."
+              },
+              {
+                "zh": "您的汉语也很好！",
+                "words": [
+                  "您|nin2",
+                  "的|de5",
+                  "汉语|han4 yu3",
+                  "也|ye3",
+                  "很|hen3",
+                  "好|hao3"
+                ],
+                "spoken": "nin2/de5/han4 yu2/ye2/hen2/hao3 !",
+                "de": "Ihr Chinesisch ist auch sehr gut!",
+                "why": "Opa ist Chinese, sein Chinesisch musst du nicht loben. Er hat dich gebeten, Xinyi nichts zu sagen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-13",
+          "who": "yeye",
+          "zh": "丽娜，你的汉语真的很好！",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "的|de5",
+            "汉语|han4 yu3",
+            "真|zhen1",
+            "的|de5",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "li4 na4 , ni3/de5/han4 yu3/zhen1/de5/hen2/hao3 !",
+          "de": "Lena, dein Chinesisch ist wirklich gut!",
+          "lit": "Lena, dein Chinesisch ist wirklich sehr gut!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum sind Xinyi und Haoran nicht bei Opa?",
+          "options": [
+            "Sie fragen Doktor Weber, wann Opa nach Hause darf.",
+            "Sie kaufen Bananen.",
+            "Sie sind schon nach Hause gegangen."
+          ],
+          "answer": 0,
+          "at": "h3-cv04-02"
+        },
+        {
+          "q": "Was sagt Opa jedes Mal, wenn er Lena sieht?",
+          "options": [
+            "dass sie gut Chinesisch spricht",
+            "dass sie mehr essen soll",
+            "dass sie zu spät kommt"
+          ],
+          "answer": 0,
+          "at": "h3-cv04-04",
+          "from": "h3-cv04-03"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv04-01",
+            "h3-cv04-03",
+            "h3-cv04-07",
+            "h3-cv04-11"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv04-05",
+          "at": "h3-cv04-08",
+          "q": {
+            "id": "h3-cv04-q1",
+            "zh": "丽娜为什么不给爷爷叫出租车？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "给|gei3",
+              "爷爷|ye2 ye5",
+              "叫|jiao4",
+              "出租车|chu1 zu1 che1"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/bu4/gei3/ye2 ye5/jiao4/chu1 zu1 che1 ?",
+            "de": "Warum ruft Lena Opa kein Taxi?"
+          },
+          "options": [
+            {
+              "id": "h3-cv04-q1a",
+              "zh": "韦医生说爷爷还得在医院住几天。",
+              "words": [
+                "韦|wei2",
+                "医生|yi1 sheng1",
+                "说|shuo1",
+                "爷爷|ye2 ye5",
+                "还|hai2",
+                "得|dei3",
+                "在|zai4",
+                "医院|yi1 yuan4",
+                "住|zhu4",
+                "几|ji3",
+                "天|tian1"
+              ],
+              "spoken": "wei2/yi1 sheng1/shuo1/ye2 ye5/hai2/dei3/zai4/yi1 yuan4/zhu4/ji3/tian1 .",
+              "de": "Doktor Weber sagt, Opa muss noch ein paar Tage im Krankenhaus bleiben."
+            },
+            {
+              "id": "h3-cv04-q1b",
+              "zh": "丽娜不会用手机叫车。",
+              "words": [
+                "丽娜|li4 na4",
+                "不|bu4",
+                "会|hui4",
+                "用|yong4",
+                "手机|shou3 ji1",
+                "叫|jiao4",
+                "车|che1"
+              ],
+              "spoken": "li4 na4/bu2/hui4/yong4/shou3 ji1/jiao4/che1 .",
+              "de": "Lena kann mit dem Handy kein Taxi rufen."
+            },
+            {
+              "id": "h3-cv04-q1c",
+              "zh": "出租车太贵了。",
+              "words": [
+                "出租车|chu1 zu1 che1",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "chu1 zu1 che1/tai4/gui4/le5 .",
+              "de": "Ein Taxi ist zu teuer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv04-08",
+          "gap": 4,
+          "wrong": [
+            "因为|yin1 wei4",
+            "如果|ru2 guo3"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv04-11",
+          "q": {
+            "id": "h3-cv04-q2",
+            "zh": "爷爷不走了。他让丽娜做什么？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "不|bu4",
+              "走|zou3",
+              "了|le5",
+              "他|ta1",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ye2 ye5/bu4/zou3/le5 . ta1/rang4/li4 na4/zuo4/shen2 me5 ?",
+            "de": "Opa bleibt. Worum bittet er Lena?"
+          },
+          "options": [
+            {
+              "id": "h3-cv04-q2a",
+              "zh": "不告诉欣怡这件事。",
+              "words": [
+                "不|bu4",
+                "告诉|gao4 su5",
+                "欣怡|xin1 yi2",
+                "这|zhe4",
+                "件|jian4",
+                "事|shi4"
+              ],
+              "spoken": "bu2/gao4 su5/xin1 yi2/zhe4/jian4/shi4 .",
+              "de": "Xinyi nichts davon zu sagen."
+            },
+            {
+              "id": "h3-cv04-q2b",
+              "zh": "给他叫一辆出租车。",
+              "words": [
+                "给|gei3",
+                "他|ta1",
+                "叫|jiao4",
+                "一|yi1",
+                "辆|liang4",
+                "出租车|chu1 zu1 che1"
+              ],
+              "spoken": "gei3/ta1/jiao4/yi2/liang4/chu1 zu1 che1 .",
+              "de": "Ihm ein Taxi zu rufen."
+            },
+            {
+              "id": "h3-cv04-q2c",
+              "zh": "明天给他买咖啡。",
+              "words": [
+                "明天|ming2 tian1",
+                "给|gei3",
+                "他|ta1",
+                "买|mai3",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "ming2 tian1/gei3/ta1/mai3/ka1 fei1 .",
+              "de": "Ihm morgen Kaffee zu kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv04-11",
+            "h3-cv04-12",
+            "h3-cv04-13"
+          ]
+        },
+        {
+          "q": "Was sagt Opa am Ende über Lenas Chinesisch?",
+          "options": [
+            "Es ist wirklich gut.",
+            "Es ist nicht so gut.",
+            "Es ist besser als Xinyis."
+          ],
+          "answer": 0,
+          "at": "h3-cv04-13"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "出租车|chu1 zu1 che1",
+            "需要|xu1 yao4",
+            "休息|xiu1 xi5",
+            "放心|fang4 xin1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-cv05",
+      "title": "Zwei Jin oder zwei Kilo?",
+      "scene": "Xinyi möchte zwei Jin Äpfel. Lena denkt, ein Jin und ein Kilo sind dasselbe.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "shushu": {
+          "name": "叔叔",
+          "de": "Obsthändler",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv05-01",
+          "who": "shushu",
+          "zh": "你好！要什么水果？",
+          "words": [
+            "你好|ni3 hao3",
+            "要|yao4",
+            "什么|shen2 me5",
+            "水果|shui3 guo3"
+          ],
+          "spoken": "ni2 hao3 ! yao4/shen2 me5/shui2 guo3 ?",
+          "de": "Hallo! Welches Obst darf es sein?",
+          "lit": "Hallo! Was für Obst möchtest du?"
+        },
+        {
+          "id": "h3-cv05-02",
+          "who": "lena",
+          "zh": "叔叔好！苹果多少钱一斤？",
+          "words": [
+            "叔叔|shu1 shu5",
+            "好|hao3",
+            "苹果|ping2 guo3",
+            "多少|duo1 shao5",
+            "钱|qian2",
+            "一|yi1",
+            "斤|jin1"
+          ],
+          "spoken": "shu1 shu5/hao3 ! ping2 guo3/duo1 shao5/qian2/yi4/jin1 ?",
+          "de": "Guten Tag! Was kostet ein Jin Äpfel?",
+          "lit": "Onkel, guten Tag! Äpfel, wie viel Geld ein Jin?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "叔叔好！我不买水果。",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "好|hao3",
+                  "我|wo3",
+                  "不|bu4",
+                  "买|mai3",
+                  "水果|shui3 guo3"
+                ],
+                "spoken": "shu1 shu5/hao3 ! wo3/bu4/mai2/shui2 guo3 .",
+                "de": "Guten Tag! Ich kaufe kein Obst.",
+                "why": "Du bist hier, um für Xinyi Äpfel zu kaufen."
+              },
+              {
+                "zh": "叔叔好！这双鞋多少钱？",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "好|hao3",
+                  "这|zhe4",
+                  "双|shuang1",
+                  "鞋|xie2",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "shu1 shu5/hao3 ! zhe4/shuang1/xie2/duo1 shao5/qian2 ?",
+                "de": "Guten Tag! Was kosten diese Schuhe?",
+                "why": "Du stehst an einem Obststand und möchtest Äpfel kaufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-03",
+          "who": "shushu",
+          "zh": "这种五块一斤，那种才三块八。",
+          "words": [
+            "这|zhe4",
+            "种|zhong3",
+            "五|wu3",
+            "块|kuai4",
+            "一|yi1",
+            "斤|jin1",
+            "那|na4",
+            "种|zhong3",
+            "才|cai2",
+            "三|san1",
+            "块|kuai4",
+            "八|ba1"
+          ],
+          "spoken": "zhe4/zhong2/wu3/kuai4/yi4/jin1 , na4/zhong3/cai2/san1/kuai4/ba1 .",
+          "de": "Diese Sorte fünf Yuan das Jin, die da nur 3,80.",
+          "lit": "Diese Sorte fünf Yuan ein Jin, jene Sorte nur drei Yuan acht."
+        },
+        {
+          "id": "h3-cv05-04",
+          "who": "lena",
+          "zh": "我要这种，给我两公斤吧。",
+          "words": [
+            "我|wo3",
+            "要|yao4",
+            "这|zhe4",
+            "种|zhong3",
+            "给|gei3",
+            "我|wo3",
+            "两|liang3",
+            "公斤|gong1 jin1",
+            "吧|ba5"
+          ],
+          "spoken": "wo3/yao4/zhe4/zhong3 , gei2/wo2/liang3/gong1 jin1/ba5 .",
+          "de": "Ich nehme diese, geben Sie mir zwei Kilo.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我要这种，给我两双吧。",
+                "words": [
+                  "我|wo3",
+                  "要|yao4",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "给|gei3",
+                  "我|wo3",
+                  "两|liang3",
+                  "双|shuang1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/yao4/zhe4/zhong3 , gei2/wo2/liang3/shuang1/ba5 .",
+                "de": "Ich nehme diese, geben Sie mir zwei Paar.",
+                "why": "Paare (双) zählt man bei Schuhen. Äpfel kauft man nach Gewicht."
+              },
+              {
+                "zh": "我要这种，一共多少钱？",
+                "words": [
+                  "我|wo3",
+                  "要|yao4",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "一共|yi2 gong4",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "wo3/yao4/zhe4/zhong3 , yi2 gong4/duo1 shao5/qian2 ?",
+                "de": "Ich nehme diese. Was macht das insgesamt?",
+                "why": "Der Händler weiß noch nicht, wie viel du möchtest. Sag ihm zuerst die Menge."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-05",
+          "who": "shushu",
+          "zh": "好！两公斤……一共二十块。",
+          "words": [
+            "好|hao3",
+            "两|liang3",
+            "公斤|gong1 jin1",
+            "一共|yi2 gong4",
+            "二|er4",
+            "十|shi2",
+            "块|kuai4"
+          ],
+          "spoken": "hao3 ! liang3/gong1 jin1/yi2 gong4/er4/shi2/kuai4 .",
+          "de": "Gut! Zwei Kilo … macht zusammen zwanzig Yuan."
+        },
+        {
+          "id": "h3-cv05-06",
+          "who": "lena",
+          "zh": "二十块？不是五块一斤吗？",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "块|kuai4",
+            "不|bu4",
+            "是|shi4",
+            "五|wu3",
+            "块|kuai4",
+            "一|yi1",
+            "斤|jin1",
+            "吗|ma5"
+          ],
+          "spoken": "er4/shi2/kuai4 ? bu2/shi4/wu3/kuai4/yi4/jin1/ma5 ?",
+          "de": "Zwanzig Yuan? Sind es nicht fünf Yuan das Jin?",
+          "lit": "Zwanzig Yuan? Ist es nicht fünf Yuan ein Jin?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "二十块？太便宜了！",
+                "words": [
+                  "二|er4",
+                  "十|shi2",
+                  "块|kuai4",
+                  "太|tai4",
+                  "便宜|pian2 yi5",
+                  "了|le5"
+                ],
+                "spoken": "er4/shi2/kuai4 ? tai4/pian2 yi5/le5 !",
+                "de": "Zwanzig Yuan? Das ist ja billig!",
+                "why": "Du hast mit zehn Yuan gerechnet: zweimal fünf. Zwanzig sind dir zu viel."
+              },
+              {
+                "zh": "好，给你二十块。再见！",
+                "words": [
+                  "好|hao3",
+                  "给|gei3",
+                  "你|ni3",
+                  "二|er4",
+                  "十|shi2",
+                  "块|kuai4",
+                  "再见|zai4 jian4"
+                ],
+                "spoken": "hao3 , gei2/ni3/er4/shi2/kuai4 . zai4 jian4 !",
+                "de": "Gut, hier sind zwanzig Yuan. Tschüss!",
+                "why": "Du hast mit zehn Yuan gerechnet und wunderst dich über den Preis."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-07",
+          "who": "shushu",
+          "zh": "对啊。两公斤就是四斤，四斤二十块。",
+          "words": [
+            "对|dui4",
+            "啊|a5",
+            "两|liang3",
+            "公斤|gong1 jin1",
+            "就|jiu4",
+            "是|shi4",
+            "四|si4",
+            "斤|jin1",
+            "四|si4",
+            "斤|jin1",
+            "二|er4",
+            "十|shi2",
+            "块|kuai4"
+          ],
+          "spoken": "dui4/a5 . liang3/gong1 jin1/jiu4/shi4/si4/jin1 , si4/jin1/er4/shi2/kuai4 .",
+          "de": "Genau. Zwei Kilo sind vier Jin, und vier Jin kosten zwanzig Yuan.",
+          "lit": "Richtig. Zwei Kilo sind eben vier Jin, vier Jin zwanzig Yuan."
+        },
+        {
+          "id": "h3-cv05-08",
+          "who": "lena",
+          "zh": "四斤？一公斤不是一斤吗？",
+          "words": [
+            "四|si4",
+            "斤|jin1",
+            "一|yi1",
+            "公斤|gong1 jin1",
+            "不|bu4",
+            "是|shi4",
+            "一|yi1",
+            "斤|jin1",
+            "吗|ma5"
+          ],
+          "spoken": "si4/jin1 ? yi4/gong1 jin1/bu2/shi4/yi4/jin1/ma5 ?",
+          "de": "Vier Jin? Ist ein Kilo denn nicht ein Jin?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "四斤？那我要四公斤。",
+                "words": [
+                  "四|si4",
+                  "斤|jin1",
+                  "那|na4",
+                  "我|wo3",
+                  "要|yao4",
+                  "四|si4",
+                  "公斤|gong1 jin1"
+                ],
+                "spoken": "si4/jin1 ? na4/wo3/yao4/si4/gong1 jin1 .",
+                "de": "Vier Jin? Dann nehme ich vier Kilo.",
+                "why": "Du willst nicht noch mehr kaufen. Dich wundert, woher die vier Jin kommen."
+              },
+              {
+                "zh": "四斤？我不喜欢吃苹果。",
+                "words": [
+                  "四|si4",
+                  "斤|jin1",
+                  "我|wo3",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "吃|chi1",
+                  "苹果|ping2 guo3"
+                ],
+                "spoken": "si4/jin1 ? wo3/bu4/xi3 huan5/chi1/ping2 guo3 .",
+                "de": "Vier Jin? Ich esse nicht gern Äpfel.",
+                "why": "Du kaufst die Äpfel gern. Dich wundert nur die Zahl vier."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-09",
+          "who": "shushu",
+          "zh": "不是，一公斤是两斤。你要几斤？",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "一|yi1",
+            "公斤|gong1 jin1",
+            "是|shi4",
+            "两|liang3",
+            "斤|jin1",
+            "你|ni3",
+            "要|yao4",
+            "几|ji3",
+            "斤|jin1"
+          ],
+          "spoken": "bu2/shi4 , yi4/gong1 jin1/shi4/liang3/jin1 . ni3/yao4/ji3/jin1 ?",
+          "de": "Nein, ein Kilo sind zwei Jin. Wie viele Jin möchtest du?"
+        },
+        {
+          "id": "h3-cv05-10",
+          "who": "lena",
+          "zh": "我朋友让我买两斤……那就是一公斤。",
+          "words": [
+            "我|wo3",
+            "朋友|peng2 you5",
+            "让|rang4",
+            "我|wo3",
+            "买|mai3",
+            "两|liang3",
+            "斤|jin1",
+            "那|na4",
+            "就|jiu4",
+            "是|shi4",
+            "一|yi1",
+            "公斤|gong1 jin1"
+          ],
+          "spoken": "wo3/peng2 you5/rang4/wo2/mai2/liang3/jin1/na4/jiu4/shi4/yi4/gong1 jin1 .",
+          "de": "Meine Freundin hat gesagt, ich soll zwei Jin kaufen … Das ist also ein Kilo.",
+          "lit": "Meine Freundin lässt mich zwei Jin kaufen … das ist dann ein Kilo.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我朋友让我买两斤……那就是两公斤。",
+                "words": [
+                  "我|wo3",
+                  "朋友|peng2 you5",
+                  "让|rang4",
+                  "我|wo3",
+                  "买|mai3",
+                  "两|liang3",
+                  "斤|jin1",
+                  "那|na4",
+                  "就|jiu4",
+                  "是|shi4",
+                  "两|liang3",
+                  "公斤|gong1 jin1"
+                ],
+                "spoken": "wo3/peng2 you5/rang4/wo2/mai2/liang3/jin1/na4/jiu4/shi4/liang3/gong1 jin1 .",
+                "de": "Meine Freundin hat gesagt, ich soll zwei Jin kaufen … Das sind also zwei Kilo.",
+                "why": "Ein Kilo sind zwei Jin. Zwei Jin sind also ein Kilo."
+              },
+              {
+                "zh": "我朋友让我买鸡肉。",
+                "words": [
+                  "我|wo3",
+                  "朋友|peng2 you5",
+                  "让|rang4",
+                  "我|wo3",
+                  "买|mai3",
+                  "鸡|ji1",
+                  "肉|rou4"
+                ],
+                "spoken": "wo3/peng2 you5/rang4/wo2/mai3/ji1/rou4 .",
+                "de": "Meine Freundin hat gesagt, ich soll Hühnerfleisch kaufen.",
+                "why": "Xinyi möchte Äpfel, zwei Jin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-11",
+          "who": "shushu",
+          "zh": "那你要两斤还是四斤？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "要|yao4",
+            "两|liang3",
+            "斤|jin1",
+            "还是|hai2 shi5",
+            "四|si4",
+            "斤|jin1"
+          ],
+          "spoken": "na4/ni3/yao4/liang3/jin1/hai2 shi5/si4/jin1 ?",
+          "de": "Möchtest du dann zwei Jin oder vier?"
+        },
+        {
+          "id": "h3-cv05-12",
+          "who": "lena",
+          "zh": "四斤我都要了。一半给邻居李阿姨。",
+          "words": [
+            "四|si4",
+            "斤|jin1",
+            "我|wo3",
+            "都|dou1",
+            "要|yao4",
+            "了|le5",
+            "一半|yi2 ban4",
+            "给|gei3",
+            "邻居|lin2 ju1",
+            "李|li3",
+            "阿姨|a1 yi2"
+          ],
+          "spoken": "si4/jin1/wo3/dou1/yao4/le5 . yi2 ban4/gei3/lin2 ju1/li3/a1 yi2 .",
+          "de": "Ich nehme alle vier Jin. Die Hälfte bekommt unsere Nachbarin Frau Li.",
+          "lit": "Die vier Jin nehme ich alle. Eine Hälfte gebe ich der Nachbarin Tante Li.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我一个也不要了。",
+                "words": [
+                  "我|wo3",
+                  "一|yi1",
+                  "个|ge4",
+                  "也|ye3",
+                  "不要|bu2 yao4",
+                  "了|le5"
+                ],
+                "spoken": "wo3/yi2/ge5/ye3/bu2 yao4/le5 .",
+                "de": "Ich will gar keine mehr.",
+                "why": "Xinyi wartet auf ihre Äpfel."
+              },
+              {
+                "zh": "我要六斤，一共三十块。",
+                "words": [
+                  "我|wo3",
+                  "要|yao4",
+                  "六|liu4",
+                  "斤|jin1",
+                  "一共|yi2 gong4",
+                  "三|san1",
+                  "十|shi2",
+                  "块|kuai4"
+                ],
+                "spoken": "wo3/yao4/liu4/jin1 , yi2 gong4/san1/shi2/kuai4 .",
+                "de": "Ich nehme sechs Jin, das macht dreißig Yuan.",
+                "why": "Du brauchst nicht noch mehr Äpfel."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-13",
+          "who": "shushu",
+          "zh": "你真好！再给你加一个。",
+          "words": [
+            "你|ni3",
+            "真|zhen1",
+            "好|hao3",
+            "再|zai4",
+            "给|gei3",
+            "你|ni3",
+            "加|jia1",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "ni3/zhen1/hao3 ! zai4/gei2/ni3/jia1/yi2/ge5 .",
+          "de": "Das ist aber nett von dir! Ich lege dir noch einen dazu.",
+          "lit": "Du bist wirklich gut! Ich lege dir noch einen dazu."
+        },
+        {
+          "id": "h3-cv05-14",
+          "who": "lena",
+          "zh": "谢谢叔叔！那这个给欣怡。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "叔叔|shu1 shu5",
+            "那|na4",
+            "这个|zhe4 ge5",
+            "给|gei3",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "xie4 xie5/shu1 shu5 ! na4/zhe4 ge5/gei3/xin1 yi2 .",
+          "de": "Danke! Dann ist der hier für Xinyi.",
+          "lit": "Danke, Onkel! Dann gebe ich diesen Xinyi.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不用了，我不要这个苹果。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "我|wo3",
+                  "不要|bu2 yao4",
+                  "这个|zhe4 ge5",
+                  "苹果|ping2 guo3"
+                ],
+                "spoken": "bu2 yong4/le5 , wo3/bu2 yao4/zhe4 ge5/ping2 guo3 .",
+                "de": "Nein danke, diesen Apfel will ich nicht.",
+                "why": "Der Händler schenkt dir einen Apfel. Nimm ihn und bedanke dich."
+              },
+              {
+                "zh": "一共多少钱？",
+                "words": [
+                  "一共|yi2 gong4",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "yi2 gong4/duo1 shao5/qian2 ?",
+                "de": "Was macht das insgesamt?",
+                "why": "Den Preis hat er schon genannt: zwanzig Yuan. Den Apfel schenkt er dir."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was kostet ein Jin von der teureren Apfelsorte?",
+          "options": [
+            "fünf Yuan",
+            "3,80 Yuan",
+            "zehn Yuan"
+          ],
+          "answer": 0,
+          "at": "h3-cv05-03"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv05-01",
+            "h3-cv05-05",
+            "h3-cv05-09",
+            "h3-cv05-13"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv05-05",
+          "at": "h3-cv05-08",
+          "q": {
+            "id": "h3-cv05-q1",
+            "zh": "丽娜为什么觉得二十块太多？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "二|er4",
+              "十|shi2",
+              "块|kuai4",
+              "太|tai4",
+              "多|duo1"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/jue2 de5/er4/shi2/kuai4/tai4/duo1 ?",
+            "de": "Warum findet Lena zwanzig Yuan zu viel?"
+          },
+          "options": [
+            {
+              "id": "h3-cv05-q1a",
+              "zh": "她觉得一公斤是一斤。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "一|yi1",
+                "公斤|gong1 jin1",
+                "是|shi4",
+                "一|yi1",
+                "斤|jin1"
+              ],
+              "spoken": "ta1/jue2 de5/yi4/gong1 jin1/shi4/yi4/jin1 .",
+              "de": "Sie denkt, ein Kilo ist ein Jin."
+            },
+            {
+              "id": "h3-cv05-q1b",
+              "zh": "她只有十块钱。",
+              "words": [
+                "她|ta1",
+                "只|zhi1",
+                "有|you3",
+                "十|shi2",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "ta1/zhi1/you3/shi2/kuai4/qian2 .",
+              "de": "Sie hat nur zehn Yuan dabei."
+            },
+            {
+              "id": "h3-cv05-q1c",
+              "zh": "她觉得苹果不新鲜。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "苹果|ping2 guo3",
+                "不|bu4",
+                "新鲜|xin1 xian1"
+              ],
+              "spoken": "ta1/jue2 de5/ping2 guo3/bu4/xin1 xian1 .",
+              "de": "Sie findet die Äpfel nicht frisch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv05-09",
+          "gap": 3,
+          "wrong": [
+            "双|shuang1",
+            "种|zhong3"
+          ]
+        },
+        {
+          "q": "Wie viele Äpfel soll Lena für Xinyi kaufen?",
+          "options": [
+            "zwei Jin",
+            "zwei Kilo",
+            "vier Jin"
+          ],
+          "answer": 0,
+          "at": "h3-cv05-10"
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv05-12",
+          "q": {
+            "id": "h3-cv05-q2",
+            "zh": "丽娜最后买了几斤苹果？",
+            "words": [
+              "丽娜|li4 na4",
+              "最后|zui4 hou4",
+              "买|mai3",
+              "了|le5",
+              "几|ji3",
+              "斤|jin1",
+              "苹果|ping2 guo3"
+            ],
+            "spoken": "li4 na4/zui4 hou4/mai3/le5/ji3/jin1/ping2 guo3 ?",
+            "de": "Wie viele Jin Äpfel kauft Lena am Ende?"
+          },
+          "options": [
+            {
+              "id": "h3-cv05-q2a",
+              "zh": "四斤。",
+              "words": [
+                "四|si4",
+                "斤|jin1"
+              ],
+              "spoken": "si4/jin1 .",
+              "de": "Vier Jin."
+            },
+            {
+              "id": "h3-cv05-q2b",
+              "zh": "两斤。",
+              "words": [
+                "两|liang3",
+                "斤|jin1"
+              ],
+              "spoken": "liang3/jin1 .",
+              "de": "Zwei Jin."
+            },
+            {
+              "id": "h3-cv05-q2c",
+              "zh": "一斤。",
+              "words": [
+                "一|yi1",
+                "斤|jin1"
+              ],
+              "spoken": "yi4/jin1 .",
+              "de": "Ein Jin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht der Händler am Ende?",
+          "options": [
+            "Er legt noch einen Apfel dazu.",
+            "Er nimmt zwei Jin wieder heraus.",
+            "Er gibt Lena zehn Yuan zurück."
+          ],
+          "answer": 0,
+          "at": "h3-cv05-13"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv05-11",
+            "h3-cv05-12",
+            "h3-cv05-13"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "斤|jin1",
+            "公斤|gong1 jin1",
+            "一半|yi2 ban4",
+            "一共|yi2 gong4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

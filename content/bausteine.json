@@ -5,11 +5,12 @@
   },
   "closeMeanings": [
     ["辶", "走", "⻊", "彳"],
-    ["木", "艹", "⺮"],
+    ["木", "艹", "⺮", "禾"],
     ["亻", "女"],
     ["口", "讠"],
     ["冫", "氵"],
-    ["衤", "巾"]
+    ["衤", "巾"],
+    ["心", "忄"]
   ],
   "bausteine": [
     {
@@ -98,7 +99,8 @@
       "note": "Ein Dach über dem Zeichen: 家 „Zuhause“, 室 „Raum“."
     },
     {
-      "part": "女"
+      "part": "女",
+      "alsoIn": ["努"]
     },
     {
       "part": "田",
@@ -109,7 +111,7 @@
       "part": "囗",
       "place": "außen",
       "note": "Ein großer Rahmen, größer als 口 „Mund“. Zuerst links, dann oben und rechts in einem Zug, dann das Innere, zuletzt der Boden.",
-      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱"],
+      "alsoIn": ["间", "给", "错", "足", "跑", "跟", "踢", "跳", "路", "眼", "睛", "看", "词", "说", "语", "始", "画", "鱼", "男", "名", "晴", "日", "时", "是", "得", "点", "馆", "要", "姐", "口", "叫", "吗", "咱", "答", "箱", "和", "怕", "香"],
       "noMeaning": ["四"]
     },
     {
@@ -120,13 +122,13 @@
     },
     {
       "part": "木",
-      "alsoIn": ["箱"],
+      "alsoIn": ["箱", "和", "香"],
       "noMeaning": ["来"]
     },
     {
       "part": "日",
       "note": "In 晴 „sonnig“ steht 日 für die Sonne, 青 (qīng) gibt den Klang an.",
-      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱"],
+      "alsoIn": ["眼", "睛", "看", "姐", "跟", "馆", "画", "鱼", "男", "咱", "箱", "怕", "香"],
       "noMeaning": ["得", "踢", "错"]
     },
     {
@@ -135,7 +137,7 @@
       "fullPinyin": "ren2",
       "place": "links",
       "note": "In 位 „Platz“ steht ein Mensch neben 立 (lì) „stehen“.",
-      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须"],
+      "alsoIn": ["给", "铁", "病", "茶", "然", "在", "希", "得", "还", "坏", "次", "行", "很", "答", "笑", "须", "快"],
       "noMeaning": ["花"]
     },
     {
@@ -158,7 +160,7 @@
       "part": "口",
       "place": "links",
       "note": "Als Baustein meist klein und links. Zeichen damit haben oft mit Mund und Sprechen zu tun: 叫 „rufen“, 吗 am Ende einer Frage, 咱们 „wir“.",
-      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱"]
+      "alsoIn": ["名", "回", "始", "得", "日", "时", "是", "晴", "点", "看", "眼", "睛", "给", "词", "语", "说", "足", "跑", "跟", "路", "跳", "踢", "错", "间", "答", "箱", "和", "怕", "香"]
     },
     {
       "part": "扌",
@@ -214,6 +216,34 @@
       "place": "rechts",
       "note": "Als Wort heißt 页 „Seite“, gezeichnet war ein Kopf. 须 (xū) zeigte ein Gesicht mit Bart; „müssen“ hat sich nur den Klang geliehen.",
       "noMeaning": ["须"]
+    },
+    {
+      "part": "忄",
+      "full": "心",
+      "fullPinyin": "xin1",
+      "place": "links",
+      "note": "So sieht 心 (xīn) „Herz“ links im Zeichen aus, oft bei Gefühlen: 怕 (pà) „sich fürchten“. In 快 „schnell“ trägt es nichts zur Bedeutung bei.",
+      "alsoIn": ["忘", "急"],
+      "noMeaning": ["快"]
+    },
+    {
+      "part": "礻",
+      "full": "示",
+      "fullPinyin": "shi4",
+      "place": "links",
+      "note": "So sieht 示 (shì) links im Zeichen aus; gezeichnet war eine Gedenktafel für Rituale. 礼 (lǐ) heißt „Ritus, Höflichkeit“ und steckt in 礼物 „Geschenk“."
+    },
+    {
+      "part": "禾",
+      "place": "oben",
+      "note": "Als Zeichen heißt 禾 (hé) „Getreidehalm“. 香 (xiāng) „duftend“ meint den süßen Duft von frischem Getreide; in 和 (hé) „und“ gibt der Baustein nur den Klang.",
+      "noMeaning": ["和"]
+    },
+    {
+      "part": "力",
+      "place": "unten",
+      "note": "Als Zeichen heißt 力 (lì) „Kraft“. 男 „Mann“ ist, wer auf dem Feld (田) Kraft einsetzt; in 努 (nǔ) aus 努力 „sich anstrengen“ steht 力 für die Mühe.",
+      "alsoIn": ["边"]
     }
   ]
 }
