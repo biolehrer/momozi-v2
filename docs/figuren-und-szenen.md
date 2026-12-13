@@ -263,3 +263,14 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Rund um die Wohnanlage: Die Uni liegt südlich der Wohnanlage, dazwischen erst der Supermarkt, dann die Bank; die U-Bahn-Station liegt südöstlich. Auf dem Weg zur Uni kommt man an zwei Kreuzungen vorbei. Zur Bank geht man zu Fuß, Bus oder Taxi braucht man nicht.
 - Lenas Rad ist eines Tages vor dem Supermarkt verschwunden. Wer es genommen hat, erzählt erst die Geschichte nach Lektion 8 (laut Struktur-Entwurf hat Haoran es geliehen, weil seines kaputt war).
 - Herr Wang (王叔叔) kommt aus dem Nordosten Chinas (东北).
+
+| Nach | Text | Worum es geht |
+| --- | --- | --- |
+| Wohnung gesucht | Podcast „Ausziehen“ | Xinyi zieht mit Lena zusammen, zehn Minuten zu Fuß von ihren Eltern. Ihre Mutter war dagegen, ist jetzt einverstanden, bringt aber jeden Abend Essen, weil sie ihr Essen besser findet als Xinyis. Für Haoran ist das kein Ausziehen. Ein Zimmer für ihn gibt es nicht, aber er hilft am Samstag beim Umzug und bekommt dafür Jiaozi. |
+| Umzugstag | Gespräch „Zehn Stockwerke zu hoch“ | Der Fahrer der Umzugsfirma kommt wegen des Verkehrs zu spät. Lena sagt 是五层, er hört 十五层 und trägt die erste Kiste über die Treppe zehn Stockwerke zu hoch. Holen soll sie Paul, der jeden Morgen läuft. |
+| Neue Nachbarn | Geschichte „Tante Lena“ | Der vierjährige Sohn der Nachbarn nennt Xinyi 姐姐, Lena aber 阿姨. Xinyi meint, Lena gehe zu spät ins Bett, und nimmt ihr abends das Handy ab. Am nächsten Morgen nennt der Junge den Grund: Lena ist größer als seine Mutter. Seitdem setzt Lena sich hin, sobald sie ihn sieht. |
+
+Was die HSK-3-Texte über die Figuren festlegen:
+
+- Die neue Wohnung liegt zehn Minuten zu Fuß von Xinyis Eltern. Xinyis Mutter war gegen den Auszug, ist jetzt einverstanden und bringt jeden Abend Essen vorbei, weil sie ihr Essen besser findet als Xinyis; Lena freut sich darüber.
+- Das Kind von 王叔叔 und 李阿姨 ist ein Junge, vier Jahre alt. Lena ist größer als Frau Li.

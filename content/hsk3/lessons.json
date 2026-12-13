@@ -250,6 +250,16 @@
           }
         },
         {
+          "id": "h3-pc01",
+          "title": "Ausziehen",
+          "goal": "Du hörst, wie Xinyi von der neuen Wohnung und ihrer Mutter erzählt, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
           "id": "h3-l02",
           "title": "Umzugstag",
           "goal": "Du kannst beim Umzug sagen, wohin etwas kommt, und aus dem, was du siehst, einen Schluss ziehen.",
@@ -454,6 +464,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-cv01",
+          "title": "Zehn Stockwerke zu hoch",
+          "goal": "Du spielst Lena und sagst dem Fahrer der Umzugsfirma, in welchen Stock die Kisten müssen.",
+          "kind": "gespraech",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-13"
@@ -1156,6 +1176,16 @@
               ]
             }
           ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-st01",
+          "title": "Tante Lena",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
           "reviewed": {
             "by": "Claude",
             "date": "2026-12-13"
