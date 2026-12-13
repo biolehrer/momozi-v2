@@ -4098,13 +4098,12 @@
     },
     {
       "id": "h3-l06-s36",
-      "zh": "有了银行卡，我就可以用手机买东西了。",
+      "zh": "我有银行卡了，可以用手机买东西了。",
       "words": [
-        "有|you3",
-        "了|le5",
-        "银行卡|yin2 hang2 ka3",
         "我|wo3",
-        "就|jiu4",
+        "有|you3",
+        "银行卡|yin2 hang2 ka3",
+        "了|le5",
         "可以|ke3 yi3",
         "用|yong4",
         "手机|shou3 ji1",
@@ -4112,8 +4111,8 @@
         "东西|dong1 xi5",
         "了|le5"
       ],
-      "spoken": "you3/le5/yin2 hang2 ka3 , wo3/jiu4/ke2 yi3/yong4/shou3 ji1/mai3/dong1 xi5/le5 .",
-      "de": "Mit der Bankkarte kann ich dann mit dem Handy einkaufen."
+      "spoken": "wo2/you3/yin2 hang2 ka3/le5 , ke2 yi3/yong4/shou3 ji1/mai3/dong1 xi5/le5 .",
+      "de": "Jetzt habe ich eine Bankkarte und kann mit dem Handy einkaufen."
     },
     {
       "id": "h3-l06-s37",
@@ -5033,7 +5032,7 @@
         "天|tian1"
       ],
       "spoken": "che1/gang1/mai2/liang3/tian1 .",
-      "de": "Das Rad ist erst zwei Tage alt."
+      "de": "Das Rad habe ich erst vor zwei Tagen gekauft."
     },
     {
       "id": "h3-l08-s06",
@@ -5763,7 +5762,10 @@
         "走|zou3"
       ],
       "spoken": "yi4 zhi2/wang3/qian2/zou3 .",
-      "de": "Geh immer geradeaus."
+      "de": "Geh immer geradeaus.",
+      "alt": [
+        "往前一直走。"
+      ]
     },
     {
       "id": "h3-l09-s05",
@@ -5794,16 +5796,17 @@
     },
     {
       "id": "h3-l09-s07",
-      "zh": "一直走，就到了。",
+      "zh": "一直走，饭馆就在前面。",
       "words": [
         "一直|yi4 zhi2",
         "走|zou3",
+        "饭馆|fan4 guan3",
         "就|jiu4",
-        "到|dao4",
-        "了|le5"
+        "在|zai4",
+        "前面|qian2 mian4"
       ],
-      "spoken": "yi4 zhi2/zou3 , jiu4/dao4/le5 .",
-      "de": "Geh einfach geradeaus, dann bist du da."
+      "spoken": "yi4 zhi2/zou3 , fan4 guan3/jiu4/zai4/qian2 mian5 .",
+      "de": "Geh immer geradeaus, das Restaurant ist gleich da vorn."
     },
     {
       "id": "h3-l09-s08",
@@ -5844,6 +5847,9 @@
       ],
       "spoken": "yi4 zhi2/wang3/qian2/qi2 .",
       "de": "Fahr immer geradeaus.",
+      "alt": [
+        "往前一直骑。"
+      ],
       "of": "h3-l09-s04"
     },
     {
@@ -5912,17 +5918,17 @@
     },
     {
       "id": "h3-l09-s14",
-      "zh": "北京在中国的北边。",
+      "zh": "超市在学校的北边。",
       "words": [
-        "北京|bei3 jing1",
+        "超市|chao1 shi4",
         "在|zai4",
-        "中国|zhong1 guo2",
+        "学校|xue2 xiao4",
         "的|de5",
         "北|bei3",
         "边|bian1"
       ],
-      "spoken": "bei3 jing1/zai4/zhong1 guo2/de5/bei3/bian1 .",
-      "de": "Peking liegt im Norden Chinas."
+      "spoken": "chao1 shi4/zai4/xue2 xiao4/de5/bei3/bian1 .",
+      "de": "Der Supermarkt liegt nördlich der Uni."
     },
     {
       "id": "h3-l09-s15",
@@ -5939,7 +5945,7 @@
         "站|zhan4"
       ],
       "spoken": "dong1/bian1/he2/xi1/bian1/dou1/you3/di4 tie3/zhan4 .",
-      "de": "Im Osten und im Westen gibt es je eine U-Bahn-Station."
+      "de": "Im Osten und im Westen gibt es U-Bahn-Stationen."
     },
     {
       "id": "h3-l09-s16",
@@ -6079,7 +6085,10 @@
         "走|zou3"
       ],
       "spoken": "yi4 zhi2/xiang4/dong1/zou3 .",
-      "de": "Geh immer geradeaus nach Osten."
+      "de": "Geh immer geradeaus nach Osten.",
+      "alt": [
+        "向东一直走。"
+      ]
     },
     {
       "id": "h3-l09-s25",
@@ -6159,6 +6168,9 @@
       ],
       "spoken": "yi4 zhi2/xiang4/xi1/zou3 .",
       "de": "Geh immer geradeaus nach Westen.",
+      "alt": [
+        "向西一直走。"
+      ],
       "of": "h3-l09-s24"
     },
     {
@@ -6191,7 +6203,10 @@
         "吧|ba5"
       ],
       "spoken": "fan4 guan3/zai4/dong1/bian1 , wo3 men5/yi4 zhi2/xiang4/dong1/zou3/ba5 .",
-      "de": "Das Restaurant ist im Osten, lass uns immer geradeaus nach Osten gehen."
+      "de": "Das Restaurant ist im Osten, lass uns immer geradeaus nach Osten gehen.",
+      "alt": [
+        "饭馆在东边，我们向东一直走吧。"
+      ]
     },
     {
       "id": "h3-l09-s31",
@@ -6301,6 +6316,9 @@
       ],
       "spoken": "chao1 shi4/zai4/xi1/bian1 , wo3 men5/yi4 zhi2/xiang4/xi1/zou3/ba5 .",
       "de": "Der Supermarkt ist im Westen, lass uns immer geradeaus nach Westen gehen.",
+      "alt": [
+        "超市在西边，我们向西一直走吧。"
+      ],
       "of": "h3-l09-s30"
     },
     {

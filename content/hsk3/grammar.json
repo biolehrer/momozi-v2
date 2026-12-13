@@ -585,9 +585,9 @@
       "level": 3,
       "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
       "title": "Kultur: Bankkarte und Handy",
-      "summary": "Wer länger in China lebt, eröffnet oft ein Konto bei einer chinesischen Bank und verbindet die Karte mit 微信 (wēixìn) oder 支付宝 (zhīfùbǎo).",
+      "summary": "Wer länger in China lebt, kann ein Konto bei einer chinesischen Bank eröffnen und die Karte mit 微信 (wēixìn) oder 支付宝 (zhīfùbǎo) verbinden.",
       "explain": [
-        "Das Konto eröffnet man persönlich am Schalter. Man zieht am Automaten eine Nummer, zeigt seinen Pass und gibt eine chinesische Handynummer an, die auf den eigenen Namen läuft.",
+        "Das Konto eröffnet man persönlich am Schalter. Man zieht am Automaten eine Nummer, zeigt seinen Pass und gibt eine chinesische Handynummer an, die mit echtem Namen angemeldet ist.",
         "Die Bank gibt eine Debitkarte aus, 借记卡 (jièjìkǎ): Was man bezahlt, geht gleich vom Konto ab. Manche Banken verlangen eine erste Einzahlung, bevor das Konto läuft.",
         "Wer mit 支付宝 (zhīfùbǎo) bezahlt, braucht die Geheimzahl der Karte nicht, sondern tippt das Passwort der App. Beides heißt 密码 (mìmǎ)."
       ],
@@ -698,8 +698,8 @@
       "summary": "刚 und 刚刚 stehen vor dem Verb: „gerade erst“. 刚才 ist ein Zeitwort: „vorhin, eben noch“.",
       "explain": [
         "刚 (gāng) und 刚刚 stehen direkt vor dem Verb und sagen, dass etwas gerade erst geschehen ist: 我刚从超市出来。 Ich bin gerade erst aus dem Supermarkt gekommen. 刚刚 betont es noch mehr. Ähnlich sagt 才 in 我们才搬来 „wir sind gerade erst eingezogen“.",
-        "刚才 (gāngcái) ist ein Zeitwort wie 今天 und kann auch vor dem Subjekt stehen: 刚才车还在这儿。 Eben stand das Rad noch hier. Verneinen kann man nur mit 刚才: 我刚才没看见他。 Vorhin habe ich ihn nicht gesehen.",
-        "Nach 刚 und dem Verb kann eine Zeitdauer stehen: 车刚买两天。 Das Rad ist erst zwei Tage alt. Das deutsche „gerade“ heißt auch „jetzt dabei“; das sagt 在 oder 正在 vor dem Verb: 我在吃饭。 Ich esse gerade."
+        "刚才 (gāngcái) ist ein Zeitwort wie 今天 und kann auch vor dem Subjekt stehen: 刚才车还在这儿。 Eben stand das Rad noch hier. Gesprochen kann auch 刚刚 so vorn stehen: 刚刚车还在这儿 (gānggāng chē hái zài zhèr)。 Verneinen kann man nach 刚才, nicht nach 刚: 我刚才没看见他。 Vorhin habe ich ihn nicht gesehen.",
+        "Nach 刚 und dem Verb kann eine Zeitdauer stehen: 车刚买两天。 Das Rad habe ich erst vor zwei Tagen gekauft. Das deutsche „gerade“ heißt auch „jetzt dabei“; das sagt 在 oder 正在 vor dem Verb: 我在吃饭。 Ich esse gerade."
       ],
       "patterns": [
         {
@@ -712,7 +712,7 @@
         },
         {
           "form": "刚 + Verb + Zeitdauer",
-          "de": "erst seit …"
+          "de": "erst vor …"
         }
       ],
       "examples": [
