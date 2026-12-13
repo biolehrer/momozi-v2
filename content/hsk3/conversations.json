@@ -1991,6 +1991,727 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-cv04",
+      "title": "Am Krankenbett",
+      "scene": "Lena besucht Opa im Krankenhaus. Xinyi und Haoran sind kurz bei Paul, Lena ist mit Opa allein.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "yeye": {
+          "name": "爷爷",
+          "de": "Xinyis Opa",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv04-01",
+          "who": "yeye",
+          "zh": "丽娜，快进来坐！欣怡和浩然呢？",
+          "words": [
+            "丽娜|li4 na4",
+            "快|kuai4",
+            "进来|jin4 lai2",
+            "坐|zuo4",
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "浩然|hao4 ran2",
+            "呢|ne5"
+          ],
+          "spoken": "li4 na4 , kuai4/jin4 lai5/zuo4 ! xin1 yi2/he2/hao4 ran2/ne5 ?",
+          "de": "Lena, komm rein und setz dich! Wo sind Xinyi und Haoran?",
+          "lit": "Lena, schnell hereinkommen und setzen! Und Xinyi und Haoran?"
+        },
+        {
+          "id": "h3-cv04-02",
+          "who": "lena",
+          "zh": "爷爷好！他们去问韦医生，您什么时候能回家。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "好|hao3",
+            "他们|ta1 men5",
+            "去|qu4",
+            "问|wen4",
+            "韦|wei2",
+            "医生|yi1 sheng1",
+            "您|nin2",
+            "什么|shen2 me5",
+            "时候|shi2 hou5",
+            "能|neng2",
+            "回|hui2",
+            "家|jia1"
+          ],
+          "spoken": "ye2 ye5/hao3 ! ta1 men5/qu4/wen4/wei2/yi1 sheng1 , nin2/shen2 me5/shi2 hou5/neng2/hui2/jia1 .",
+          "de": "Hallo, Opa! Sie fragen Doktor Weber, wann Sie nach Hause dürfen.",
+          "lit": "Opa, hallo! Sie sind gegangen, Doktor Weber zu fragen, wann Sie nach Hause zurückkönnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "爷爷好！他们已经回家了。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "好|hao3",
+                  "他们|ta1 men5",
+                  "已经|yi3 jing1",
+                  "回|hui2",
+                  "家|jia1",
+                  "了|le5"
+                ],
+                "spoken": "ye2 ye5/hao3 ! ta1 men5/yi3 jing1/hui2/jia1/le5 .",
+                "de": "Hallo, Opa! Sie sind schon nach Hause gegangen.",
+                "why": "Xinyi und Haoran sind nur kurz bei Doktor Weber und kommen gleich wieder."
+              },
+              {
+                "zh": "爷爷好！他们去买香蕉了。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "好|hao3",
+                  "他们|ta1 men5",
+                  "去|qu4",
+                  "买|mai3",
+                  "香蕉|xiang1 jiao1",
+                  "了|le5"
+                ],
+                "spoken": "ye2 ye5/hao3 ! ta1 men5/qu4/mai3/xiang1 jiao1/le5 .",
+                "de": "Hallo, Opa! Sie sind Bananen kaufen gegangen.",
+                "why": "Das Obst habt ihr schon mitgebracht. Xinyi und Haoran sind bei Doktor Weber."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-03",
+          "who": "yeye",
+          "zh": "回家？太好了！丽娜，你汉语说得真好！",
+          "words": [
+            "回|hui2",
+            "家|jia1",
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "丽娜|li4 na4",
+            "你|ni3",
+            "汉语|han4 yu3",
+            "说|shuo1",
+            "得|de5",
+            "真|zhen1",
+            "好|hao3"
+          ],
+          "spoken": "hui2/jia1 ? tai4/hao3/le5 ! li4 na4 , ni3/han4 yu3/shuo1/de5/zhen1/hao3 !",
+          "de": "Nach Hause? Wunderbar! Lena, du sprichst wirklich gut Chinesisch!",
+          "lit": "Nach Hause zurück? Zu gut! Lena, du sprichst Chinesisch wirklich gut!"
+        },
+        {
+          "id": "h3-cv04-04",
+          "who": "lena",
+          "zh": "哪里哪里！您每次见到我都这么说。",
+          "words": [
+            "哪里|na3 li3",
+            "哪里|na3 li3",
+            "您|nin2",
+            "每|mei3",
+            "次|ci4",
+            "见|jian4",
+            "到|dao4",
+            "我|wo3",
+            "都|dou1",
+            "这么|zhe4 me5",
+            "说|shuo1"
+          ],
+          "spoken": "na2 li5/na2 li5 ! nin2/mei3/ci4/jian4/dao4/wo3/dou1/zhe4 me5/shuo1 .",
+          "de": "Ach was! Das sagen Sie jedes Mal, wenn Sie mich sehen.",
+          "lit": "Wo, wo! Jedes Mal, wenn Sie mich sehen, sagen Sie das so.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢！我说得比欣怡好。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "我|wo3",
+                  "说|shuo1",
+                  "得|de5",
+                  "比|bi3",
+                  "欣怡|xin1 yi2",
+                  "好|hao3"
+                ],
+                "spoken": "xie4 xie5 ! wo3/shuo1/de5/bi3/xin1 yi2/hao3 .",
+                "de": "Danke! Ich spreche besser als Xinyi.",
+                "why": "Xinyi ist Chinesin. Und auf Lob antwortest du bescheiden."
+              },
+              {
+                "zh": "爷爷，我不会说汉语。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "汉语|han4 yu3"
+                ],
+                "spoken": "ye2 ye5 , wo3/bu2/hui4/shuo1/han4 yu3 .",
+                "de": "Opa, ich kann kein Chinesisch.",
+                "why": "Du sprichst doch gerade Chinesisch mit ihm."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-05",
+          "who": "yeye",
+          "zh": "因为是真的！你汉语这么好，帮爷爷叫一辆出租车吧。我不会用手机叫车。",
+          "words": [
+            "因为|yin1 wei4",
+            "是|shi4",
+            "真|zhen1",
+            "的|de5",
+            "你|ni3",
+            "汉语|han4 yu3",
+            "这么|zhe4 me5",
+            "好|hao3",
+            "帮|bang1",
+            "爷爷|ye2 ye5",
+            "叫|jiao4",
+            "一|yi1",
+            "辆|liang4",
+            "出租车|chu1 zu1 che1",
+            "吧|ba5",
+            "我|wo3",
+            "不|bu4",
+            "会|hui4",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "叫|jiao4",
+            "车|che1"
+          ],
+          "spoken": "yin1 wei4/shi4/zhen1/de5 ! ni3/han4 yu3/zhe4 me5/hao3 , bang1/ye2 ye5/jiao4/yi2/liang4/chu1 zu1 che1/ba5 . wo3/bu2/hui4/yong4/shou3 ji1/jiao4/che1 .",
+          "de": "Weil es stimmt! Wo du so gut Chinesisch sprichst: Ruf mir doch ein Taxi. Mit dem Handy kann ich keins rufen.",
+          "lit": "Weil es wahr ist! Dein Chinesisch ist so gut, hilf Opa, ein Taxi zu rufen. Ich kann nicht mit dem Handy ein Auto rufen.",
+          "note": "Opa nennt sich selbst 爷爷, so wie ihn die Jüngeren nennen."
+        },
+        {
+          "id": "h3-cv04-06",
+          "who": "lena",
+          "zh": "爷爷，韦医生说您得在医院住几天。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "韦|wei2",
+            "医生|yi1 sheng1",
+            "说|shuo1",
+            "您|nin2",
+            "得|dei3",
+            "在|zai4",
+            "医院|yi1 yuan4",
+            "住|zhu4",
+            "几|ji3",
+            "天|tian1"
+          ],
+          "spoken": "ye2 ye5 , wei2/yi1 sheng1/shuo1/nin2/dei3/zai4/yi1 yuan4/zhu4/ji3/tian1 .",
+          "de": "Opa, Doktor Weber sagt, Sie müssen ein paar Tage im Krankenhaus bleiben.",
+          "lit": "Opa, Doktor Weber sagt, Sie müssen einige Tage im Krankenhaus wohnen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，我马上给您叫车。",
+                "words": [
+                  "好|hao3",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "给|gei3",
+                  "您|nin2",
+                  "叫|jiao4",
+                  "车|che1"
+                ],
+                "spoken": "hao3 , wo2/ma3 shang4/gei3/nin2/jiao4/che1 .",
+                "de": "Gut, ich rufe Ihnen sofort ein Taxi.",
+                "why": "Doktor Weber hat gesagt, dass Opa noch ein paar Tage bleiben muss."
+              },
+              {
+                "zh": "爷爷，出租车太贵了，我们坐地铁回家吧。",
+                "words": [
+                  "爷爷|ye2 ye5",
+                  "出租车|chu1 zu1 che1",
+                  "太|tai4",
+                  "贵|gui4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "坐|zuo4",
+                  "地铁|di4 tie3",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "ye2 ye5 , chu1 zu1 che1/tai4/gui4/le5 , wo3 men5/zuo4/di4 tie3/hui2/jia1/ba5 .",
+                "de": "Opa, ein Taxi ist zu teuer, fahren wir mit der U-Bahn nach Hause.",
+                "why": "Opa soll gar nicht nach Hause: Doktor Weber sagt, er muss noch ein paar Tage bleiben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-07",
+          "who": "yeye",
+          "zh": "我没事！你看，我已经好了。",
+          "words": [
+            "我|wo3",
+            "没事|mei2 shi4",
+            "你|ni3",
+            "看|kan4",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "wo3/mei2 shi4 ! ni3/kan4 , wo2/yi3 jing1/hao3/le5 .",
+          "de": "Mir fehlt nichts! Schau, mir geht es schon wieder gut.",
+          "lit": "Ich habe nichts! Schau, ich bin schon gesund."
+        },
+        {
+          "id": "h3-cv04-08",
+          "who": "lena",
+          "zh": "您总是说没事。虽然您好多了，可是还需要休息。",
+          "words": [
+            "您|nin2",
+            "总是|zong3 shi4",
+            "说|shuo1",
+            "没事|mei2 shi4",
+            "虽然|sui1 ran2",
+            "您|nin2",
+            "好|hao3",
+            "多|duo1",
+            "了|le5",
+            "可是|ke3 shi4",
+            "还|hai2",
+            "需要|xu1 yao4",
+            "休息|xiu1 xi5"
+          ],
+          "spoken": "nin2/zong3 shi4/shuo1/mei2 shi4 . sui1 ran2/nin2/hao3/duo1/le5 , ke3 shi4/hai2/xu1 yao4/xiu1 xi5 .",
+          "de": "Sie sagen immer, Ihnen fehle nichts. Es geht Ihnen zwar viel besser, aber Sie brauchen noch Ruhe.",
+          "lit": "Sie sagen immer „nichts“. Obwohl es Ihnen viel besser geht, brauchen Sie noch Ruhe.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您说得对，您已经好了。",
+                "words": [
+                  "您|nin2",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "您|nin2",
+                  "已经|yi3 jing1",
+                  "好|hao3",
+                  "了|le5"
+                ],
+                "spoken": "nin2/shuo1/de5/dui4 , nin2/yi3 jing1/hao3/le5 .",
+                "de": "Sie haben recht, Sie sind schon gesund.",
+                "why": "Doktor Weber sieht das anders: Opa braucht noch Ruhe."
+              },
+              {
+                "zh": "您没事，那喝一杯咖啡吧。",
+                "words": [
+                  "您|nin2",
+                  "没事|mei2 shi4",
+                  "那|na4",
+                  "喝|he1",
+                  "一|yi1",
+                  "杯|bei1",
+                  "咖啡|ka1 fei1",
+                  "吧|ba5"
+                ],
+                "spoken": "nin2/mei2 shi4 , na4/he1/yi4/bei1/ka1 fei1/ba5 .",
+                "de": "Wenn Ihnen nichts fehlt, dann trinken Sie doch eine Tasse Kaffee.",
+                "why": "Doktor Weber hat Opa geraten, besser keinen Kaffee zu trinken."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-09",
+          "who": "yeye",
+          "zh": "丽娜，你的汉语好像不太好。我说“回家”，你没听懂吗？",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "的|de5",
+            "汉语|han4 yu3",
+            "好像|hao3 xiang4",
+            "不|bu4",
+            "太|tai4",
+            "好|hao3",
+            "我|wo3",
+            "说|shuo1",
+            "回|hui2",
+            "家|jia1",
+            "你|ni3",
+            "没|mei2",
+            "听|ting1",
+            "懂|dong3",
+            "吗|ma5"
+          ],
+          "spoken": "li4 na4 , ni3/de5/han4 yu2/hao3 xiang4/bu2/tai4/hao3 . wo3/shuo1/hui2/jia1 , ni3/mei2/ting1/dong3/ma5 ?",
+          "de": "Lena, dein Chinesisch ist anscheinend nicht so gut. Ich sage „nach Hause“, hast du das nicht verstanden?",
+          "lit": "Lena, dein Chinesisch scheint nicht sehr gut. Ich sage „nach Hause zurück“, hast du nicht verstanden?"
+        },
+        {
+          "id": "h3-cv04-10",
+          "who": "lena",
+          "zh": "我听懂了。韦医生说的，我也听懂了。",
+          "words": [
+            "我|wo3",
+            "听|ting1",
+            "懂|dong3",
+            "了|le5",
+            "韦|wei2",
+            "医生|yi1 sheng1",
+            "说|shuo1",
+            "的|de5",
+            "我|wo3",
+            "也|ye3",
+            "听|ting1",
+            "懂|dong3",
+            "了|le5"
+          ],
+          "spoken": "wo3/ting1/dong3/le5 . wei2/yi1 sheng1/shuo1/de5 , wo2/ye3/ting1/dong3/le5 .",
+          "de": "Ich habe es verstanden. Was Doktor Weber gesagt hat, habe ich auch verstanden.",
+          "lit": "Ich habe verstanden. Was Doktor Weber gesagt hat, habe ich auch verstanden.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对不起，我没听懂。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "没|mei2",
+                  "听|ting1",
+                  "懂|dong3"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3/mei2/ting1/dong3 .",
+                "de": "Entschuldigung, ich habe es nicht verstanden.",
+                "why": "Du hast Opa genau verstanden. Du willst ihm nur kein Taxi rufen."
+              },
+              {
+                "zh": "我听懂了。好，我们回家吧！",
+                "words": [
+                  "我|wo3",
+                  "听|ting1",
+                  "懂|dong3",
+                  "了|le5",
+                  "好|hao3",
+                  "我们|wo3 men5",
+                  "回|hui2",
+                  "家|jia1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/ting1/dong3/le5 . hao3 , wo3 men5/hui2/jia1/ba5 !",
+                "de": "Ich habe es verstanden. Gut, gehen wir nach Hause!",
+                "why": "Doktor Weber sagt, Opa muss noch ein paar Tage bleiben."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-11",
+          "who": "yeye",
+          "zh": "好吧，好吧，我不走了。可是这件事，别告诉欣怡。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "不|bu4",
+            "走|zou3",
+            "了|le5",
+            "可是|ke3 shi4",
+            "这|zhe4",
+            "件|jian4",
+            "事|shi4",
+            "别|bie2",
+            "告诉|gao4 su5",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "hao3/ba5 , hao3/ba5 , wo3/bu4/zou3/le5 . ke3 shi4/zhe4/jian4/shi4 , bie2/gao4 su5/xin1 yi2 .",
+          "de": "Na gut, na gut, ich bleibe. Aber davon sagst du Xinyi nichts.",
+          "lit": "Gut, gut, ich gehe nicht mehr. Aber diese Sache sag Xinyi nicht."
+        },
+        {
+          "id": "h3-cv04-12",
+          "who": "lena",
+          "zh": "放心吧，我不告诉她。",
+          "words": [
+            "放心|fang4 xin1",
+            "吧|ba5",
+            "我|wo3",
+            "不|bu4",
+            "告诉|gao4 su5",
+            "她|ta1"
+          ],
+          "spoken": "fang4 xin1/ba5 , wo3/bu2/gao4 su5/ta1 .",
+          "de": "Keine Sorge, ich sage es ihr nicht.",
+          "lit": "Seien Sie beruhigt, ich sage es ihr nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "放心吧，我马上告诉欣怡。",
+                "words": [
+                  "放心|fang4 xin1",
+                  "吧|ba5",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "告诉|gao4 su5",
+                  "欣怡|xin1 yi2"
+                ],
+                "spoken": "fang4 xin1/ba5 , wo2/ma3 shang4/gao4 su5/xin1 yi2 .",
+                "de": "Keine Sorge, ich sage es Xinyi sofort.",
+                "why": "Opa hat dich gerade gebeten, Xinyi nichts davon zu sagen."
+              },
+              {
+                "zh": "您的汉语也很好！",
+                "words": [
+                  "您|nin2",
+                  "的|de5",
+                  "汉语|han4 yu3",
+                  "也|ye3",
+                  "很|hen3",
+                  "好|hao3"
+                ],
+                "spoken": "nin2/de5/han4 yu2/ye2/hen2/hao3 !",
+                "de": "Ihr Chinesisch ist auch sehr gut!",
+                "why": "Opa ist Chinese, sein Chinesisch musst du nicht loben. Er hat dich gebeten, Xinyi nichts zu sagen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv04-13",
+          "who": "yeye",
+          "zh": "丽娜，你的汉语真的很好！",
+          "words": [
+            "丽娜|li4 na4",
+            "你|ni3",
+            "的|de5",
+            "汉语|han4 yu3",
+            "真|zhen1",
+            "的|de5",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "li4 na4 , ni3/de5/han4 yu3/zhen1/de5/hen2/hao3 !",
+          "de": "Lena, dein Chinesisch ist wirklich gut!",
+          "lit": "Lena, dein Chinesisch ist wirklich sehr gut!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum sind Xinyi und Haoran nicht bei Opa?",
+          "options": [
+            "Sie fragen Doktor Weber, wann Opa nach Hause darf.",
+            "Sie kaufen Bananen.",
+            "Sie sind schon nach Hause gegangen."
+          ],
+          "answer": 0,
+          "at": "h3-cv04-02"
+        },
+        {
+          "q": "Was sagt Opa jedes Mal, wenn er Lena sieht?",
+          "options": [
+            "dass sie gut Chinesisch spricht",
+            "dass sie mehr essen soll",
+            "dass sie zu spät kommt"
+          ],
+          "answer": 0,
+          "at": "h3-cv04-04",
+          "from": "h3-cv04-03"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv04-01",
+            "h3-cv04-03",
+            "h3-cv04-07",
+            "h3-cv04-11"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv04-05",
+          "at": "h3-cv04-08",
+          "q": {
+            "id": "h3-cv04-q1",
+            "zh": "丽娜为什么不给爷爷叫出租车？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "给|gei3",
+              "爷爷|ye2 ye5",
+              "叫|jiao4",
+              "出租车|chu1 zu1 che1"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/bu4/gei3/ye2 ye5/jiao4/chu1 zu1 che1 ?",
+            "de": "Warum ruft Lena Opa kein Taxi?"
+          },
+          "options": [
+            {
+              "id": "h3-cv04-q1a",
+              "zh": "韦医生说爷爷还得在医院住几天。",
+              "words": [
+                "韦|wei2",
+                "医生|yi1 sheng1",
+                "说|shuo1",
+                "爷爷|ye2 ye5",
+                "还|hai2",
+                "得|dei3",
+                "在|zai4",
+                "医院|yi1 yuan4",
+                "住|zhu4",
+                "几|ji3",
+                "天|tian1"
+              ],
+              "spoken": "wei2/yi1 sheng1/shuo1/ye2 ye5/hai2/dei3/zai4/yi1 yuan4/zhu4/ji3/tian1 .",
+              "de": "Doktor Weber sagt, Opa muss noch ein paar Tage im Krankenhaus bleiben."
+            },
+            {
+              "id": "h3-cv04-q1b",
+              "zh": "丽娜不会用手机叫车。",
+              "words": [
+                "丽娜|li4 na4",
+                "不|bu4",
+                "会|hui4",
+                "用|yong4",
+                "手机|shou3 ji1",
+                "叫|jiao4",
+                "车|che1"
+              ],
+              "spoken": "li4 na4/bu2/hui4/yong4/shou3 ji1/jiao4/che1 .",
+              "de": "Lena kann mit dem Handy kein Taxi rufen."
+            },
+            {
+              "id": "h3-cv04-q1c",
+              "zh": "出租车太贵了。",
+              "words": [
+                "出租车|chu1 zu1 che1",
+                "太|tai4",
+                "贵|gui4",
+                "了|le5"
+              ],
+              "spoken": "chu1 zu1 che1/tai4/gui4/le5 .",
+              "de": "Ein Taxi ist zu teuer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv04-08",
+          "gap": 4,
+          "wrong": [
+            "因为|yin1 wei4",
+            "如果|ru2 guo3"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv04-11",
+          "q": {
+            "id": "h3-cv04-q2",
+            "zh": "爷爷不走了。他让丽娜做什么？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "不|bu4",
+              "走|zou3",
+              "了|le5",
+              "他|ta1",
+              "让|rang4",
+              "丽娜|li4 na4",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ye2 ye5/bu4/zou3/le5 . ta1/rang4/li4 na4/zuo4/shen2 me5 ?",
+            "de": "Opa bleibt. Worum bittet er Lena?"
+          },
+          "options": [
+            {
+              "id": "h3-cv04-q2a",
+              "zh": "不告诉欣怡这件事。",
+              "words": [
+                "不|bu4",
+                "告诉|gao4 su5",
+                "欣怡|xin1 yi2",
+                "这|zhe4",
+                "件|jian4",
+                "事|shi4"
+              ],
+              "spoken": "bu2/gao4 su5/xin1 yi2/zhe4/jian4/shi4 .",
+              "de": "Xinyi nichts davon zu sagen."
+            },
+            {
+              "id": "h3-cv04-q2b",
+              "zh": "给他叫一辆出租车。",
+              "words": [
+                "给|gei3",
+                "他|ta1",
+                "叫|jiao4",
+                "一|yi1",
+                "辆|liang4",
+                "出租车|chu1 zu1 che1"
+              ],
+              "spoken": "gei3/ta1/jiao4/yi2/liang4/chu1 zu1 che1 .",
+              "de": "Ihm ein Taxi zu rufen."
+            },
+            {
+              "id": "h3-cv04-q2c",
+              "zh": "明天给他买咖啡。",
+              "words": [
+                "明天|ming2 tian1",
+                "给|gei3",
+                "他|ta1",
+                "买|mai3",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "ming2 tian1/gei3/ta1/mai3/ka1 fei1 .",
+              "de": "Ihm morgen Kaffee zu kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv04-11",
+            "h3-cv04-12",
+            "h3-cv04-13"
+          ]
+        },
+        {
+          "q": "Was sagt Opa am Ende über Lenas Chinesisch?",
+          "options": [
+            "Es ist wirklich gut.",
+            "Es ist nicht so gut.",
+            "Es ist besser als Xinyis."
+          ],
+          "answer": 0,
+          "at": "h3-cv04-13"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "出租车|chu1 zu1 che1",
+            "需要|xu1 yao4",
+            "休息|xiu1 xi5",
+            "放心|fang4 xin1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

@@ -4119,6 +4119,26 @@
           }
         },
         {
+          "id": "h3-cv04",
+          "title": "Am Krankenbett",
+          "goal": "Du spielst Lena und sitzt mit Xinyis Opa am Krankenbett.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-pc04",
+          "title": "Viel heißes Wasser",
+          "goal": "Du hörst, wie Xinyi und Haoran über Haorans Rat für Opa reden, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
           "id": "h3-l17",
           "title": "Wieder zu Hause",
           "goal": "Du kannst sagen, wie sich jemand fühlt, erzählen, was danach gleich geschah, und mit 谁都 und 什么都 alle und alles meinen.",
@@ -4316,6 +4336,16 @@
           }
         },
         {
+          "id": "h3-st04",
+          "title": "Schneller als Haoran",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
           "id": "h3-tr04b",
           "title": "Training",
           "goal": "Du übst gemischt, was du in „Besuch am Krankenbett“ und „Wieder zu Hause“ gelernt hast.",
@@ -4417,7 +4447,7 @@
       "zeichen": [
         {
           "id": "h3-tr04-zeichen",
-          "after": "h3-l16"
+          "after": "h3-pc04"
         },
         {
           "id": "h3-u04-zeichen",
