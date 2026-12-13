@@ -3422,6 +3422,761 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-cv06",
+      "title": "Am Bahnhof",
+      "scene": "Lena und Xinyi sind am Bahnhof, ihr Zug nach Qingdao fährt um 9:50 Uhr. Haoran ruft an.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv06-01",
+          "who": "haoran",
+          "zh": "喂，丽娜，你们到车站了吗？",
+          "words": [
+            "喂|wei4",
+            "丽娜|li4 na4",
+            "你们|ni3 men5",
+            "到|dao4",
+            "车站|che1 zhan4",
+            "了|le5",
+            "吗|ma5"
+          ],
+          "spoken": "wei4 , li4 na4 , ni3 men5/dao4/che1 zhan4/le5/ma5 ?",
+          "de": "Hallo, Lena, seid ihr schon am Bahnhof?",
+          "lit": "Hallo, Lena, seid ihr am Bahnhof angekommen?"
+        },
+        {
+          "id": "h3-cv06-02",
+          "who": "lena",
+          "zh": "到了，我和欣怡已经在这儿了。你在哪儿？",
+          "words": [
+            "到|dao4",
+            "了|le5",
+            "我|wo3",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "已经|yi3 jing1",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "了|le5",
+            "你|ni3",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "dao4/le5 , wo3/he2/xin1 yi2/yi3 jing1/zai4/zhe4 r5/le5 . ni3/zai4/na3 r5 ?",
+          "de": "Ja, Xinyi und ich sind schon da. Wo bist du?",
+          "lit": "Angekommen, Xinyi und ich sind schon hier. Wo bist du?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "还没到，我们还在路上。",
+                "words": [
+                  "还|hai2",
+                  "没|mei2",
+                  "到|dao4",
+                  "我们|wo3 men5",
+                  "还|hai2",
+                  "在|zai4",
+                  "路上|lu4 shang5"
+                ],
+                "spoken": "hai2/mei2/dao4 , wo3 men5/hai2/zai4/lu4 shang5 .",
+                "de": "Noch nicht, wir sind noch unterwegs.",
+                "why": "Ihr seid doch schon am Bahnhof."
+              },
+              {
+                "zh": "到了，我们已经在青岛了。",
+                "words": [
+                  "到|dao4",
+                  "了|le5",
+                  "我们|wo3 men5",
+                  "已经|yi3 jing1",
+                  "在|zai4",
+                  "青岛|qing1 dao3",
+                  "了|le5"
+                ],
+                "spoken": "dao4/le5 , wo3 men5/yi3 jing1/zai4/qing1 dao3/le5 .",
+                "de": "Ja, wir sind schon in Qingdao.",
+                "why": "Ihr seid erst am Bahnhof, der Zug fährt noch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv06-03",
+          "who": "haoran",
+          "zh": "我还在路上，大概二十分钟以后到。",
+          "words": [
+            "我|wo3",
+            "还|hai2",
+            "在|zai4",
+            "路上|lu4 shang5",
+            "大概|da4 gai4",
+            "二|er4",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "以后|yi3 hou4",
+            "到|dao4"
+          ],
+          "spoken": "wo3/hai2/zai4/lu4 shang5 , da4 gai4/er4/shi2/fen1 zhong1/yi3 hou4/dao4 .",
+          "de": "Ich bin noch unterwegs, ich bin in etwa zwanzig Minuten da.",
+          "lit": "Ich bin noch unterwegs, ungefähr in zwanzig Minuten komme ich an."
+        },
+        {
+          "id": "h3-cv06-04",
+          "who": "lena",
+          "zh": "二十分钟？快开始检票了！",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "快|kuai4",
+            "开始|kai1 shi3",
+            "检票|jian3 piao4",
+            "了|le5"
+          ],
+          "spoken": "er4/shi2/fen1 zhong1 ? kuai4/kai1 shi2/jian3 piao4/le5 !",
+          "de": "Zwanzig Minuten? Die Kontrolle fängt gleich an!",
+          "lit": "Zwanzig Minuten? Bald beginnt die Fahrkartenkontrolle!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那我们先去吃饭吧。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "先|xian1",
+                  "去|qu4",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , na4/wo3 men5/xian1/qu4/chi1/fan4/ba5 .",
+                "de": "Gut, dann gehen wir erst mal essen.",
+                "why": "Für ein Essen ist keine Zeit mehr, die Kontrolle beginnt bald."
+              },
+              {
+                "zh": "太早了，你慢一点儿走吧。",
+                "words": [
+                  "太|tai4",
+                  "早|zao3",
+                  "了|le5",
+                  "你|ni3",
+                  "慢|man4",
+                  "一点儿|yi4 dian3 r5",
+                  "走|zou3",
+                  "吧|ba5"
+                ],
+                "spoken": "tai4/zao3/le5 , ni3/man4/yi4 dian2 r5/zou3/ba5 .",
+                "de": "Das ist zu früh, lass dir Zeit.",
+                "why": "Zwanzig Minuten sind nicht zu früh, sondern zu spät: Euer Zug fährt um 9:50 Uhr."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv06-05",
+          "who": "haoran",
+          "zh": "别着急，网站上说我们的高铁晚点了半个小时。我先去超市买牙刷，我忘记带了。",
+          "words": [
+            "别|bie2",
+            "着急|zhao2 ji2",
+            "网站|wang3 zhan4",
+            "上|shang4",
+            "说|shuo1",
+            "我们|wo3 men5",
+            "的|de5",
+            "高铁|gao1 tie3",
+            "晚点|wan3 dian3",
+            "了|le5",
+            "半|ban4",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "我|wo3",
+            "先|xian1",
+            "去|qu4",
+            "超市|chao1 shi4",
+            "买|mai3",
+            "牙刷|ya2 shua1",
+            "我|wo3",
+            "忘记|wang4 ji4",
+            "带|dai4",
+            "了|le5"
+          ],
+          "spoken": "bie2/zhao2 ji2 , wang3 zhan4/shang5/shuo1/wo3 men5/de5/gao1 tie2/wan2 dian3/le5/ban4/ge5/xiao3 shi2 . wo3/xian1/qu4/chao1 shi4/mai3/ya2 shua1 , wo3/wang4 ji4/dai4/le5 .",
+          "de": "Keine Panik, im Internet steht, dass unser Schnellzug eine halbe Stunde Verspätung hat. Ich kaufe noch schnell eine Zahnbürste im Supermarkt, ich habe meine vergessen.",
+          "lit": "Werde nicht unruhig, auf der Website steht, unser Schnellzug hat eine halbe Stunde Verspätung. Ich gehe zuerst in den Supermarkt, eine Zahnbürste kaufen, ich habe vergessen, sie mitzunehmen."
+        },
+        {
+          "id": "h3-cv06-06",
+          "who": "lena",
+          "zh": "别买了，我带了两个牙刷，给你一个。",
+          "words": [
+            "别|bie2",
+            "买|mai3",
+            "了|le5",
+            "我|wo3",
+            "带|dai4",
+            "了|le5",
+            "两|liang3",
+            "个|ge4",
+            "牙刷|ya2 shua1",
+            "给|gei3",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "bie2/mai3/le5 , wo3/dai4/le5/liang3/ge5/ya2 shua1 , gei2/ni3/yi2/ge5 .",
+          "de": "Kauf keine, ich habe zwei Zahnbürsten dabei. Ich gebe dir eine.",
+          "lit": "Kauf nicht, ich habe zwei Zahnbürsten mitgenommen, ich gebe dir eine.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那你给我也买一个。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "你|ni3",
+                  "给|gei3",
+                  "我|wo3",
+                  "也|ye3",
+                  "买|mai3",
+                  "一|yi1",
+                  "个|ge4"
+                ],
+                "spoken": "hao3 , na4/ni2/gei2/wo2/ye2/mai3/yi2/ge5 .",
+                "de": "Gut, dann kauf mir auch eine.",
+                "why": "Du hast doch selbst zwei Zahnbürsten dabei."
+              },
+              {
+                "zh": "我也忘记带牙刷了。",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "忘记|wang4 ji4",
+                  "带|dai4",
+                  "牙刷|ya2 shua1",
+                  "了|le5"
+                ],
+                "spoken": "wo2/ye3/wang4 ji4/dai4/ya2 shua1/le5 .",
+                "de": "Ich habe meine Zahnbürste auch vergessen.",
+                "why": "Du hast sogar zwei Zahnbürsten eingepackt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv06-07",
+          "who": "haoran",
+          "zh": "太好了！那我买一些方便面就去车站。我们的高铁是十点的，对吧？",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "那|na4",
+            "我|wo3",
+            "买|mai3",
+            "一些|yi4 xie1",
+            "方便面|fang1 bian4 mian4",
+            "就|jiu4",
+            "去|qu4",
+            "车站|che1 zhan4",
+            "我们|wo3 men5",
+            "的|de5",
+            "高铁|gao1 tie3",
+            "是|shi4",
+            "十|shi2",
+            "点|dian3",
+            "的|de5",
+            "对|dui4",
+            "吧|ba5"
+          ],
+          "spoken": "tai4/hao3/le5 ! na4/wo2/mai3/yi4 xie1/fang1 bian4 mian4/jiu4/qu4/che1 zhan4 . wo3 men5/de5/gao1 tie3/shi4/shi2/dian3/de5 , dui4/ba5 ?",
+          "de": "Super! Dann kaufe ich nur ein paar Instantnudeln und komme zum Bahnhof. Unser Schnellzug ist der um zehn, oder?",
+          "lit": "Zu gut! Dann kaufe ich einige Instantnudeln und gehe dann zum Bahnhof. Unser Schnellzug ist der von zehn Uhr, richtig?"
+        },
+        {
+          "id": "h3-cv06-08",
+          "who": "lena",
+          "zh": "不对，我们的是九点五十的！晚点的是十点的那个。",
+          "words": [
+            "不|bu4",
+            "对|dui4",
+            "我们|wo3 men5",
+            "的|de5",
+            "是|shi4",
+            "九|jiu3",
+            "点|dian3",
+            "五|wu3",
+            "十|shi2",
+            "的|de5",
+            "晚点|wan3 dian3",
+            "的|de5",
+            "是|shi4",
+            "十|shi2",
+            "点|dian3",
+            "的|de5",
+            "那个|na4 ge5"
+          ],
+          "spoken": "bu2/dui4 , wo3 men5/de5/shi4/jiu2/dian2/wu3/shi2/de5 ! wan2 dian3/de5/shi4/shi2/dian3/de5/na4 ge5 .",
+          "de": "Nein, unserer ist der um 9:50! Verspätung hat der um zehn.",
+          "lit": "Nicht richtig, unserer ist der von neun Uhr fünfzig! Der verspätete ist der von zehn Uhr.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，十点的，你别着急。",
+                "words": [
+                  "对|dui4",
+                  "十|shi2",
+                  "点|dian3",
+                  "的|de5",
+                  "你|ni3",
+                  "别|bie2",
+                  "着急|zhao2 ji2"
+                ],
+                "spoken": "dui4 , shi2/dian3/de5 , ni3/bie2/zhao2 ji2 .",
+                "de": "Ja, der um zehn, keine Eile.",
+                "why": "Euer Zug fährt um 9:50 Uhr, und der hat keine Verspätung."
+              },
+              {
+                "zh": "对，我们的高铁晚点了。",
+                "words": [
+                  "对|dui4",
+                  "我们|wo3 men5",
+                  "的|de5",
+                  "高铁|gao1 tie3",
+                  "晚点|wan3 dian3",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , wo3 men5/de5/gao1 tie2/wan2 dian3/le5 .",
+                "de": "Ja, unser Schnellzug hat Verspätung.",
+                "why": "Verspätung hat der Zug um zehn. Euer Zug um 9:50 Uhr fährt pünktlich."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv06-09",
+          "who": "haoran",
+          "zh": "什么？那我马上去！",
+          "words": [
+            "什么|shen2 me5",
+            "那|na4",
+            "我|wo3",
+            "马上|ma3 shang4",
+            "去|qu4"
+          ],
+          "spoken": "shen2 me5 ? na4/wo2/ma3 shang4/qu4 !",
+          "de": "Was? Dann komme ich sofort!",
+          "lit": "Was? Dann gehe ich sofort hin!"
+        },
+        {
+          "id": "h3-cv06-10",
+          "who": "lena",
+          "zh": "快一点儿！我们在这儿等你。",
+          "words": [
+            "快|kuai4",
+            "一点儿|yi4 dian3 r5",
+            "我们|wo3 men5",
+            "在|zai4",
+            "这儿|zhe4 r5",
+            "等|deng3",
+            "你|ni3"
+          ],
+          "spoken": "kuai4/yi4 dian3 r5 ! wo3 men5/zai4/zhe4 r5/deng2/ni3 .",
+          "de": "Beeil dich! Wir warten hier auf dich.",
+          "lit": "Schneller! Wir warten hier auf dich.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不用着急，火车晚点了。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "着急|zhao2 ji2",
+                  "火车|huo3 che1",
+                  "晚点|wan3 dian3",
+                  "了|le5"
+                ],
+                "spoken": "bu2 yong4/zhao2 ji2 , huo3 che1/wan2 dian3/le5 .",
+                "de": "Keine Eile, der Zug hat Verspätung.",
+                "why": "Euer Zug hat keine Verspätung, Haoran muss sich beeilen."
+              },
+              {
+                "zh": "那你先去吃饭吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "先|xian1",
+                  "去|qu4",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni3/xian1/qu4/chi1/fan4/ba5 .",
+                "de": "Dann geh doch erst mal essen.",
+                "why": "Haoran muss sich beeilen, sonst fährt der Zug ohne ihn."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv06-11",
+          "who": "haoran",
+          "zh": "丽娜！我到了！还有几分钟？",
+          "words": [
+            "丽娜|li4 na4",
+            "我|wo3",
+            "到|dao4",
+            "了|le5",
+            "还|hai2",
+            "有|you3",
+            "几|ji3",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "li4 na4 ! wo3/dao4/le5 ! hai2/you2/ji3/fen1 zhong1 ?",
+          "de": "Lena! Ich bin da! Wie viele Minuten noch?",
+          "lit": "Lena! Ich bin angekommen! Wie viele Minuten gibt es noch?"
+        },
+        {
+          "id": "h3-cv06-12",
+          "who": "lena",
+          "zh": "还有五分钟。你的方便面呢？",
+          "words": [
+            "还|hai2",
+            "有|you3",
+            "五|wu3",
+            "分钟|fen1 zhong1",
+            "你|ni3",
+            "的|de5",
+            "方便面|fang1 bian4 mian4",
+            "呢|ne5"
+          ],
+          "spoken": "hai2/you2/wu3/fen1 zhong1 . ni3/de5/fang1 bian4 mian4/ne5 ?",
+          "de": "Noch fünf Minuten. Und deine Instantnudeln?",
+          "lit": "Es gibt noch fünf Minuten. Und deine Instantnudeln?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "还有五分钟。你的牙刷呢？",
+                "words": [
+                  "还|hai2",
+                  "有|you3",
+                  "五|wu3",
+                  "分钟|fen1 zhong1",
+                  "你|ni3",
+                  "的|de5",
+                  "牙刷|ya2 shua1",
+                  "呢|ne5"
+                ],
+                "spoken": "hai2/you2/wu3/fen1 zhong1 . ni3/de5/ya2 shua1/ne5 ?",
+                "de": "Noch fünf Minuten. Und deine Zahnbürste?",
+                "why": "Die Zahnbürste bekommt Haoran von dir. Er wollte noch Instantnudeln kaufen."
+              },
+              {
+                "zh": "火车已经走了。",
+                "words": [
+                  "火车|huo3 che1",
+                  "已经|yi3 jing1",
+                  "走|zou3",
+                  "了|le5"
+                ],
+                "spoken": "huo3 che1/yi3 jing1/zou3/le5 .",
+                "de": "Der Zug ist schon weg.",
+                "why": "Haoran kommt gerade noch rechtzeitig: Es sind noch fünf Minuten."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv06-13",
+          "who": "haoran",
+          "zh": "……我忘记买了。",
+          "words": [
+            "我|wo3",
+            "忘记|wang4 ji4",
+            "买|mai3",
+            "了|le5"
+          ],
+          "spoken": "wo3/wang4 ji4/mai3/le5 .",
+          "de": "… Die habe ich vergessen zu kaufen.",
+          "lit": "… Ich habe vergessen zu kaufen."
+        },
+        {
+          "id": "h3-cv06-14",
+          "who": "lena",
+          "zh": "没关系，我们已经买了很多。快走吧！",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "我们|wo3 men5",
+            "已经|yi3 jing1",
+            "买|mai3",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "快|kuai4",
+            "走|zou3",
+            "吧|ba5"
+          ],
+          "spoken": "mei2 guan1 xi5 , wo3 men5/yi3 jing1/mai3/le5/hen3/duo1 . kuai4/zou3/ba5 !",
+          "de": "Macht nichts, wir haben schon viele gekauft. Schnell, gehen wir!",
+          "lit": "Macht nichts, wir haben schon viele gekauft. Schnell gehen!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没关系，你在车站等我们吧。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "你|ni3",
+                  "在|zai4",
+                  "车站|che1 zhan4",
+                  "等|deng3",
+                  "我们|wo3 men5",
+                  "吧|ba5"
+                ],
+                "spoken": "mei2 guan1 xi5 , ni3/zai4/che1 zhan4/deng2/wo3 men5/ba5 .",
+                "de": "Macht nichts, warte am Bahnhof auf uns.",
+                "why": "Ihr fahrt doch zusammen, und der Zug fährt gleich."
+              },
+              {
+                "zh": "那我们坐十点的高铁吧。",
+                "words": [
+                  "那|na4",
+                  "我们|wo3 men5",
+                  "坐|zuo4",
+                  "十|shi2",
+                  "点|dian3",
+                  "的|de5",
+                  "高铁|gao1 tie3",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/wo3 men5/zuo4/shi2/dian3/de5/gao1 tie3/ba5 .",
+                "de": "Dann nehmen wir doch den Schnellzug um zehn.",
+                "why": "Haoran ist rechtzeitig da, ihr nehmt euren Zug um 9:50 Uhr."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo sind Lena und Xinyi?",
+          "options": [
+            "am Bahnhof",
+            "im Zug",
+            "im Supermarkt"
+          ],
+          "answer": 0,
+          "at": "h3-cv06-02"
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv06-03",
+          "gap": 4,
+          "wrong": [
+            "已经|yi3 jing1",
+            "一共|yi2 gong4"
+          ]
+        },
+        {
+          "q": "Was hat Haoran zu Hause vergessen?",
+          "options": [
+            "seine Zahnbürste",
+            "seinen Pass",
+            "seinen Schirm"
+          ],
+          "answer": 0,
+          "at": "h3-cv06-05"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv06-01",
+            "h3-cv06-03",
+            "h3-cv06-07",
+            "h3-cv06-09"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv06-05",
+          "at": "h3-cv06-08",
+          "q": {
+            "id": "h3-cv06-q1",
+            "zh": "浩然开始为什么不着急？",
+            "words": [
+              "浩然|hao4 ran2",
+              "开始|kai1 shi3",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "着急|zhao2 ji2"
+            ],
+            "spoken": "hao4 ran2/kai1 shi3/wei4 shen2 me5/bu4/zhao2 ji2 ?",
+            "de": "Warum hat es Haoran zuerst nicht eilig?"
+          },
+          "options": [
+            {
+              "id": "h3-cv06-q1a",
+              "zh": "因为网站上说高铁晚点了，可是那是十点的高铁。",
+              "words": [
+                "因为|yin1 wei4",
+                "网站|wang3 zhan4",
+                "上|shang4",
+                "说|shuo1",
+                "高铁|gao1 tie3",
+                "晚点|wan3 dian3",
+                "了|le5",
+                "可是|ke3 shi4",
+                "那|na4",
+                "是|shi4",
+                "十|shi2",
+                "点|dian3",
+                "的|de5",
+                "高铁|gao1 tie3"
+              ],
+              "spoken": "yin1 wei4/wang3 zhan4/shang5/shuo1/gao1 tie2/wan2 dian3/le5 , ke3 shi4/na4/shi4/shi2/dian3/de5/gao1 tie3 .",
+              "de": "Weil im Internet stand, dass der Schnellzug Verspätung hat, aber das war der um zehn."
+            },
+            {
+              "id": "h3-cv06-q1b",
+              "zh": "因为他已经在车站了。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "已经|yi3 jing1",
+                "在|zai4",
+                "车站|che1 zhan4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1/yi3 jing1/zai4/che1 zhan4/le5 .",
+              "de": "Weil er schon am Bahnhof war."
+            },
+            {
+              "id": "h3-cv06-q1c",
+              "zh": "因为他不想去青岛。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "去|qu4",
+                "青岛|qing1 dao3"
+              ],
+              "spoken": "yin1 wei4/ta1/bu4/xiang3/qu4/qing1 dao3 .",
+              "de": "Weil er nicht nach Qingdao fahren will."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Um wie viel Uhr fährt der Zug von Lena, Xinyi und Haoran?",
+          "options": [
+            "um 9:50 Uhr",
+            "um 10 Uhr",
+            "um 10:30 Uhr"
+          ],
+          "answer": 0,
+          "at": "h3-cv06-08"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv06-09",
+            "h3-cv06-10",
+            "h3-cv06-11"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv06-13",
+          "q": {
+            "id": "h3-cv06-q2",
+            "zh": "浩然到了以后，带方便面了吗？",
+            "words": [
+              "浩然|hao4 ran2",
+              "到|dao4",
+              "了|le5",
+              "以后|yi3 hou4",
+              "带|dai4",
+              "方便面|fang1 bian4 mian4",
+              "了|le5",
+              "吗|ma5"
+            ],
+            "spoken": "hao4 ran2/dao4/le5/yi3 hou4 , dai4/fang1 bian4 mian4/le5/ma5 ?",
+            "de": "Hat Haoran Instantnudeln dabei, als er ankommt?"
+          },
+          "options": [
+            {
+              "id": "h3-cv06-q2a",
+              "zh": "没有，他忘记买了。",
+              "words": [
+                "没有|mei2 you3",
+                "他|ta1",
+                "忘记|wang4 ji4",
+                "买|mai3",
+                "了|le5"
+              ],
+              "spoken": "mei2 you3 , ta1/wang4 ji4/mai3/le5 .",
+              "de": "Nein, er hat vergessen, welche zu kaufen."
+            },
+            {
+              "id": "h3-cv06-q2b",
+              "zh": "带了，他买了很多。",
+              "words": [
+                "带|dai4",
+                "了|le5",
+                "他|ta1",
+                "买|mai3",
+                "了|le5",
+                "很|hen3",
+                "多|duo1"
+              ],
+              "spoken": "dai4/le5 , ta1/mai3/le5/hen3/duo1 .",
+              "de": "Ja, er hat viele gekauft."
+            },
+            {
+              "id": "h3-cv06-q2c",
+              "zh": "没有，丽娜不让他买。",
+              "words": [
+                "没有|mei2 you3",
+                "丽娜|li4 na4",
+                "不|bu4",
+                "让|rang4",
+                "他|ta1",
+                "买|mai3"
+              ],
+              "spoken": "mei2 you3 , li4 na4/bu2/rang4/ta1/mai3 .",
+              "de": "Nein, Lena hat es ihm nicht erlaubt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "晚点|wan3 dian3",
+            "检票|jian3 piao4",
+            "牙刷|ya2 shua1",
+            "方便面|fang1 bian4 mian4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

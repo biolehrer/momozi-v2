@@ -9,7 +9,9 @@
     "骑|qi2": "Auf etwas sitzend selbst fahren, etwa Rad: 骑自行车. Als Fahrgast im Bus oder Taxi heißt es 坐, am Steuer eines Autos 开.",
     "马路|ma3 lu4": "Die Straße mit Fahrbahn, auf der Autos fahren: 过马路 (guò mǎlù) „über die Straße gehen“. 路 heißt allgemeiner „Weg, Straße“.",
     "不见|bu2 jian4": "„Weg, verschwunden“, meist mit 了: 我的自行车不见了！ Nicht sehen heißt 没看见.",
-    "急|ji2": "Eilig, dringend: 这件事很急。 Auch „ungeduldig, nervös“: 你别急！"
+    "急|ji2": "Eilig, dringend: 这件事很急。 Auch „ungeduldig, nervös“: 你别急！",
+    "行|xing2": "„Geht, in Ordnung“: 这样行吗？—— 行！ „Geht nicht“ heißt 不行.",
+    "一块儿|yi2 kuai4 r5": "„Zusammen“ wie 一起, nur lockerer gesprochen, besonders im Norden: 我们一块儿去吧！"
   },
   "groups": [
     {
@@ -765,6 +767,171 @@
           ]
         }
       ]
+    },
+    {
+      "id": "oder",
+      "de": "oder",
+      "lines": [
+        {
+          "words": [
+            "或者|huo4 zhe3",
+            "或|huo4"
+          ],
+          "text": "„Oder“ in Aussagen und Vorschlägen: 我们七月或者八月去。",
+          "cue": "oder (in Aussagen)"
+        },
+        {
+          "words": [
+            "还是|hai2 shi5"
+          ],
+          "text": "„Oder“ in Fragen nach einer Wahl: 你去还是我去？",
+          "cue": "oder (in Fragen)"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Du fragst Xinyi: „Fahren wir im Juli oder im August?“",
+          "answer": "还是|hai2 shi5",
+          "wrong": [
+            "或者|huo4 zhe3"
+          ]
+        },
+        {
+          "text": "Du sagst: „Wir können im Juli oder im August fahren.“",
+          "answer": "或者|huo4 zhe3",
+          "wrong": [
+            "还是|hai2 shi5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "planen",
+      "de": "planen, vorbereiten",
+      "lines": [
+        {
+          "words": [
+            "打算|da3 suan4"
+          ],
+          "text": "„Vorhaben, planen“: 我们打算七月出去玩。 Auch als Nomen „Plan“: 你有什么打算？",
+          "cue": "vorhaben, planen"
+        },
+        {
+          "words": [
+            "准备|zhun3 bei4"
+          ],
+          "text": "„Vorbereiten, sich bereit machen“: 欣怡在准备考试。",
+          "cue": "vorbereiten"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Du erzählst: Im Juli willst du nach Qingdao fahren.",
+          "answer": "打算|da3 suan4",
+          "wrong": [
+            "准备|zhun3 bei4"
+          ]
+        },
+        {
+          "text": "Morgen ist die Prüfung, heute Abend lernst du dafür.",
+          "answer": "准备|zhun3 bei4",
+          "wrong": [
+            "打算|da3 suan4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "putzen",
+      "de": "putzen",
+      "lines": [
+        {
+          "words": [
+            "打扫|da3 sao3"
+          ],
+          "text": "Räume sauber machen: 周末我们打扫房间。",
+          "cue": "sauber machen (Räume)"
+        },
+        {
+          "words": [
+            "刷|shua1"
+          ],
+          "text": "„Bürsten“, vor allem die Zähne: 刷牙.",
+          "cue": "bürsten, Zähne putzen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Vor dem Schlafen putzt du dir die Zähne.",
+          "answer": "刷|shua1",
+          "wrong": [
+            "打扫|da3 sao3"
+          ]
+        },
+        {
+          "text": "Am Samstag machst du die ganze Wohnung sauber.",
+          "answer": "打扫|da3 sao3",
+          "wrong": [
+            "刷|shua1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wenn-falls",
+      "de": "wenn, falls",
+      "lines": [
+        {
+          "words": [
+            "如果|ru2 guo3"
+          ],
+          "text": "„Wenn, falls“ am Anfang der Bedingung, danach oft 就: 如果你累了，就休息吧。",
+          "cue": "wenn, falls (vorn)"
+        },
+        {
+          "words": [
+            "的话|de5 hua4"
+          ],
+          "text": "Steht am Ende der Bedingung, allein oder mit 如果: 下雨的话，我们就不去了。",
+          "cue": "falls (am Ende der Bedingung)"
+        }
+      ]
+    },
+    {
+      "id": "fast-ungefaehr",
+      "de": "fast, ungefähr",
+      "lines": [
+        {
+          "words": [
+            "差不多|cha4 bu5 duo1"
+          ],
+          "text": "„Fast, ungefähr gleich“: 我们等了差不多半个小时。 Auch allein: 差不多 „so ungefähr“.",
+          "cue": "fast, ungefähr gleich"
+        },
+        {
+          "words": [
+            "大概|da4 gai4"
+          ],
+          "text": "„Ungefähr“ vor Zahlen und „wahrscheinlich“: 他大概还在路上。",
+          "cue": "ungefähr; wahrscheinlich"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haoran ist wohl noch unterwegs, sicher weißt du es nicht.",
+          "answer": "大概|da4 gai4",
+          "wrong": [
+            "差不多|cha4 bu5 duo1"
+          ]
+        },
+        {
+          "text": "Die beiden Fotos sind fast gleich.",
+          "answer": "差不多|cha4 bu5 duo1",
+          "wrong": [
+            "大概|da4 gai4"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -804,13 +971,6 @@
         "我们|wo3 men5"
       ],
       "why": "Den Unterschied erklärt die Karte Nr. 158: 咱们 schließt den Hörer immer ein, 我们 nicht unbedingt."
-    },
-    {
-      "words": [
-        "别人|bie2 ren2",
-        "别|bie2"
-      ],
-      "why": "别人 sind „andere Leute“ (别人的东西); 别 übt der Kurs als „nicht (tun)!“ (别走)."
     },
     {
       "words": [
@@ -1019,14 +1179,6 @@
     },
     {
       "words": [
-        "马上|ma3 shang4",
-        "就|jiu4",
-        "快要|kuai4 yao4"
-      ],
-      "why": "马上 heißt „sofort, gleich“ (我马上来); 就 steht hinter einer Zeitangabe oder mit 马上 (马上就到); 快要 … 了 heißt „bald, gleich“ (快要下雨了)."
-    },
-    {
-      "words": [
         "回答|hui2 da2",
         "回|hui2"
       ],
@@ -1209,6 +1361,109 @@
         "都|dou1"
       ],
       "why": "Deutsches „beide“: 都 (dōu) fasst zusammen (我们都去), 双 zählt Paare (一双鞋)."
+    },
+    {
+      "words": [
+        "一样|yi2 yang4",
+        "马上|ma3 shang4",
+        "就|jiu4",
+        "快要|kuai4 yao4"
+      ],
+      "why": "Deutsches „gleich“ mit zwei Bedeutungen: 一样 heißt „gleich, genauso“ (跟他一样高); 马上, 就 und 快要 heißen „gleich“ im Sinn von „sofort, bald“."
+    },
+    {
+      "words": [
+        "行|xing2",
+        "好|hao3"
+      ],
+      "why": "Beide sagen „in Ordnung“: 行 heißt „geht, klappt“ (行吗？—行！, 不行), 好 stimmt zu „gut, okay“ (好的). Die Gebrauchszeile von 行 zeigt es."
+    },
+    {
+      "words": [
+        "行|xing2",
+        "去|qu4",
+        "走|zou3"
+      ],
+      "why": "行 übt der Kurs als „in Ordnung, geht“; „gehen“ steckt nur in Wörtern wie 自行车. Gehen heißt 去 oder 走."
+    },
+    {
+      "words": [
+        "好多|hao3 duo1",
+        "多|duo1"
+      ],
+      "why": "好多 heißt „sehr viele“ und steht direkt vor dem Nomen (好多人); 多 braucht davor 很 (很多人) und steht nach Zahlen (十多个)."
+    },
+    {
+      "words": [
+        "有名|you3 ming2",
+        "名|ming2"
+      ],
+      "why": "名 übt der Kurs als Rang (第一名) und Zählwort; „berühmt, bekannt“ heißt 有名 (很有名)."
+    },
+    {
+      "words": [
+        "或者|huo4 zhe3",
+        "可能|ke3 neng2"
+      ],
+      "why": "或者 heißt im Kurs „oder“ (Gruppe „oder“); „vielleicht“ heißt 可能."
+    },
+    {
+      "words": [
+        "别人|bie2 ren2",
+        "其他|qi2 ta1",
+        "别|bie2"
+      ],
+      "why": "别人 sind „andere Leute“ (别人的东西); 其他 und 别的 stehen vor einem Nomen (其他人, 别的菜). 别 heißt „nicht (tun)!“."
+    },
+    {
+      "words": [
+        "宾馆|bin1 guan3",
+        "酒店|jiu3 dian4",
+        "饭店|fan4 dian4"
+      ],
+      "why": "宾馆 und 酒店 heißen beide „Hotel“; 饭店 heißt heute meist „Restaurant“."
+    },
+    {
+      "words": [
+        "除了|chu2 le5",
+        "以外|yi3 wai4"
+      ],
+      "why": "Beide gehören zusammen: 除了 … 以外 „außer“; 以外 darf auch fehlen (除了欣怡)."
+    },
+    {
+      "words": [
+        "以外|yi3 wai4",
+        "外面|wai4 mian4"
+      ],
+      "why": "外面 heißt „draußen“ als Ort (他在外面); 以外 steht hinter einem Wort: 除了他以外 „außer ihm“."
+    },
+    {
+      "words": [
+        "一起|yi4 qi3",
+        "一块儿|yi2 kuai4 r5"
+      ],
+      "why": "一块儿 heißt wie 一起 „zusammen“, nur lockerer gesprochen, besonders im Norden; das sagt seine Gebrauchszeile."
+    },
+    {
+      "words": [
+        "忘|wang4",
+        "忘记|wang4 ji4"
+      ],
+      "why": "Beide heißen „vergessen“: 忘记 klingt etwas förmlicher, im Gespräch hört man meist 忘了."
+    },
+    {
+      "words": [
+        "请|qing3",
+        "请客|qing3 ke4"
+      ],
+      "why": "请客 heißt „einladen und bezahlen“ (今天我请客); 请 heißt „bitte“ und „jemanden einladen“ (请他来)."
+    },
+    {
+      "words": [
+        "的话|de5 hua4",
+        "时|shi2"
+      ],
+      "why": "的话 nennt eine Bedingung, „falls“ (下雨的话); 时 ist zeitlich „wenn, als“ (吃饭时), kurz für 的时候."
     }
   ],
   "examples": {
@@ -1255,6 +1510,19 @@
     "我只要两斤。": "Ich nehme nur zwei Jin.",
     "才两块！": "Nur zwei Yuan!",
     "他八点才来。": "Er kommt erst um acht.",
-    "他终于来了！": "Endlich ist er da!"
+    "他终于来了！": "Endlich ist er da!",
+    "我们七月或者八月去。": "Wir fahren im Juli oder im August.",
+    "你去还是我去？": "Gehst du oder gehe ich?",
+    "我们打算七月出去玩。": "Wir haben vor, im Juli zu verreisen.",
+    "你有什么打算？": "Was hast du vor?",
+    "欣怡在准备考试。": "Xinyi bereitet sich auf eine Prüfung vor.",
+    "周末我们打扫房间。": "Am Wochenende putzen wir die Zimmer.",
+    "如果你累了，就休息吧。": "Wenn du müde bist, ruh dich doch aus.",
+    "下雨的话，我们就不去了。": "Falls es regnet, fahren wir nicht.",
+    "我们等了差不多半个小时。": "Wir haben fast eine halbe Stunde gewartet.",
+    "他大概还在路上。": "Er ist wahrscheinlich noch unterwegs.",
+    "这样行吗？": "Geht das so?",
+    "行！": "Geht!",
+    "我们一块儿去吧！": "Lass uns zusammen hingehen!"
   }
 }

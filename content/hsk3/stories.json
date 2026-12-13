@@ -2207,6 +2207,444 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-st06",
+      "title": "Hundert Fotos",
+      "scene": "Lena, Xinyi und Haoran sind in Qingdao am Meer. Haoran hat eine neue Kamera.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st06-01",
+          "zh": "在青岛，浩然一直在拍照。",
+          "words": [
+            "在|zai4",
+            "青岛|qing1 dao3",
+            "浩然|hao4 ran2",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "拍照|pai1 zhao4"
+          ],
+          "spoken": "zai4/qing1 dao3 , hao4 ran2/yi4 zhi2/zai4/pai1 zhao4 .",
+          "de": "In Qingdao fotografiert Haoran die ganze Zeit."
+        },
+        {
+          "id": "h3-st06-02",
+          "zh": "第一天，他的相机里就有了一百多张照片。",
+          "words": [
+            "第|di4",
+            "一|yi1",
+            "天|tian1",
+            "他|ta1",
+            "的|de5",
+            "相机|xiang4 ji1",
+            "里|li3",
+            "就|jiu4",
+            "有|you3",
+            "了|le5",
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "张|zhang1",
+            "照片|zhao4 pian4"
+          ],
+          "spoken": "di4/yi1/tian1 , ta1/de5/xiang4 ji1/li3/jiu4/you3/le5/yi4/bai3/duo1/zhang1/zhao4 pian4 .",
+          "de": "Schon am ersten Tag sind über hundert Fotos auf seiner Kamera.",
+          "lit": "Am ersten Tag gibt es in seiner Kamera schon über hundert Fotos."
+        },
+        {
+          "id": "h3-st06-03",
+          "zh": "晚上，他让丽娜和欣怡看他的照片。",
+          "words": [
+            "晚上|wan3 shang5",
+            "他|ta1",
+            "让|rang4",
+            "丽娜|li4 na4",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "看|kan4",
+            "他|ta1",
+            "的|de5",
+            "照片|zhao4 pian4"
+          ],
+          "spoken": "wan3 shang5 , ta1/rang4/li4 na4/he2/xin1 yi2/kan4/ta1/de5/zhao4 pian4 .",
+          "de": "Am Abend zeigt er Lena und Xinyi seine Fotos.",
+          "lit": "Am Abend lässt er Lena und Xinyi seine Fotos ansehen."
+        },
+        {
+          "id": "h3-st06-04",
+          "para": true,
+          "zh": "照片张张都有海，也有好多游客和船。",
+          "words": [
+            "照片|zhao4 pian4",
+            "张|zhang1",
+            "张|zhang1",
+            "都|dou1",
+            "有|you3",
+            "海|hai3",
+            "也|ye3",
+            "有|you3",
+            "好多|hao3 duo1",
+            "游客|you2 ke4",
+            "和|he2",
+            "船|chuan2"
+          ],
+          "spoken": "zhao4 pian4/zhang1/zhang1/dou1/you2/hai3 , ye2/you2/hao3 duo1/you2 ke4/he2/chuan2 .",
+          "de": "Auf jedem Foto ist das Meer, dazu sehr viele Touristen und Boote.",
+          "lit": "Die Fotos haben jedes einzelne das Meer, auch sehr viele Touristen und Boote."
+        },
+        {
+          "id": "h3-st06-05",
+          "zh": "欣怡看了很长时间，然后问浩然，她在哪儿。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "看|kan4",
+            "了|le5",
+            "很|hen3",
+            "长|chang2",
+            "时间|shi2 jian1",
+            "然后|ran2 hou4",
+            "问|wen4",
+            "浩然|hao4 ran2",
+            "她|ta1",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "xin1 yi2/kan4/le5/hen3/chang2/shi2 jian1 , ran2 hou4/wen4/hao4 ran2 , ta1/zai4/na3 r5 .",
+          "de": "Xinyi schaut lange hin. Dann fragt sie Haoran, wo sie ist.",
+          "lit": "Xinyi hat lange geschaut, dann fragt sie Haoran, wo sie ist."
+        },
+        {
+          "id": "h3-st06-06",
+          "zh": "一百多张照片里，没有一张有欣怡。",
+          "words": [
+            "一|yi1",
+            "百|bai3",
+            "多|duo1",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "里|li3",
+            "没有|mei2 you3",
+            "一|yi1",
+            "张|zhang1",
+            "有|you3",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "yi4/bai3/duo1/zhang1/zhao4 pian4/li3 , mei2 you3/yi4/zhang1/you3/xin1 yi2 .",
+          "de": "Auf keinem der über hundert Fotos ist Xinyi zu sehen.",
+          "lit": "In den über hundert Fotos hat keines Xinyi."
+        },
+        {
+          "id": "h3-st06-07",
+          "zh": "浩然说，欣怡一直在船上，船离他太远了。",
+          "words": [
+            "浩然|hao4 ran2",
+            "说|shuo1",
+            "欣怡|xin1 yi2",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "船|chuan2",
+            "上|shang4",
+            "船|chuan2",
+            "离|li2",
+            "他|ta1",
+            "太|tai4",
+            "远|yuan3",
+            "了|le5"
+          ],
+          "spoken": "hao4 ran2/shuo1 , xin1 yi2/yi4 zhi2/zai4/chuan2/shang4 , chuan2/li2/ta1/tai4/yuan3/le5 .",
+          "de": "Haoran sagt, Xinyi sei die ganze Zeit auf dem Boot gewesen, und das Boot sei zu weit weg gewesen.",
+          "lit": "Haoran sagt, Xinyi war die ganze Zeit auf dem Boot, das Boot war zu weit von ihm entfernt."
+        },
+        {
+          "id": "h3-st06-08",
+          "para": true,
+          "zh": "欣怡很不高兴。丽娜也看了很长时间，最后笑了。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "很|hen3",
+            "不|bu4",
+            "高兴|gao1 xing4",
+            "丽娜|li4 na4",
+            "也|ye3",
+            "看|kan4",
+            "了|le5",
+            "很|hen3",
+            "长|chang2",
+            "时间|shi2 jian1",
+            "最后|zui4 hou4",
+            "笑|xiao4",
+            "了|le5"
+          ],
+          "spoken": "xin1 yi2/hen3/bu4/gao1 xing4 . li4 na4/ye3/kan4/le5/hen3/chang2/shi2 jian1 , zui4 hou4/xiao4/le5 .",
+          "de": "Xinyi ist richtig sauer. Auch Lena schaut lange hin, und am Ende lacht sie.",
+          "lit": "Xinyi ist sehr unfroh. Lena hat auch lange geschaut, zuletzt hat sie gelacht."
+        },
+        {
+          "id": "h3-st06-09",
+          "zh": "第六十七张照片上有一条小船，船上有一个很小的人在向他们笑。",
+          "words": [
+            "第|di4",
+            "六|liu4",
+            "十|shi2",
+            "七|qi1",
+            "张|zhang1",
+            "照片|zhao4 pian4",
+            "上|shang4",
+            "有|you3",
+            "一|yi1",
+            "条|tiao2",
+            "小|xiao3",
+            "船|chuan2",
+            "船|chuan2",
+            "上|shang4",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "小|xiao3",
+            "的|de5",
+            "人|ren2",
+            "在|zai4",
+            "向|xiang4",
+            "他们|ta1 men5",
+            "笑|xiao4"
+          ],
+          "spoken": "di4/liu4/shi2/qi1/zhang1/zhao4 pian4/shang4/you3/yi4/tiao2/xiao3/chuan2 , chuan2/shang4/you3/yi2/ge5/hen2/xiao3/de5/ren2/zai4/xiang4/ta1 men5/xiao4 .",
+          "de": "Auf dem siebenundsechzigsten Foto ist ein kleines Boot, und darauf lacht ein winziger Mensch zu ihnen herüber.",
+          "lit": "Auf dem 67. Foto gibt es ein kleines Boot, auf dem Boot gibt es einen sehr kleinen Menschen, der zu ihnen lacht."
+        },
+        {
+          "id": "h3-st06-10",
+          "zh": "那是欣怡。",
+          "words": [
+            "那|na4",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "na4/shi4/xin1 yi2 .",
+          "de": "Das ist Xinyi."
+        },
+        {
+          "id": "h3-st06-11",
+          "zh": "欣怡也笑了，可是她让浩然下次给她拍照的时候，离她近一点儿。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "也|ye3",
+            "笑|xiao4",
+            "了|le5",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "让|rang4",
+            "浩然|hao4 ran2",
+            "下|xia4",
+            "次|ci4",
+            "给|gei3",
+            "她|ta1",
+            "拍照|pai1 zhao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "离|li2",
+            "她|ta1",
+            "近|jin4",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "xin1 yi2/ye3/xiao4/le5 , ke3 shi4/ta1/rang4/hao4 ran2/xia4/ci4/gei3/ta1/pai1 zhao4/de5/shi2 hou5 , li2/ta1/jin4/yi4 dian3 r5 .",
+          "de": "Jetzt lacht auch Xinyi. Aber das nächste Mal, wenn Haoran sie fotografiert, soll er etwas näher an sie herangehen.",
+          "lit": "Xinyi hat auch gelacht, aber sie lässt Haoran, wenn er sie nächstes Mal fotografiert, etwas näher bei ihr sein."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was macht Haoran in Qingdao die ganze Zeit?",
+          "options": [
+            "Er fotografiert.",
+            "Er schläft.",
+            "Er fährt Boot."
+          ],
+          "answer": 0,
+          "at": "h3-st06-01"
+        },
+        {
+          "q": "Wie viele Fotos hat Haoran schon am ersten Tag?",
+          "options": [
+            "über hundert",
+            "siebenundsechzig",
+            "zehn"
+          ],
+          "answer": 0,
+          "at": "h3-st06-02"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st06-04",
+          "at": "h3-st06-07",
+          "q": {
+            "id": "h3-st06-q1",
+            "zh": "浩然的照片上都有什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "照片|zhao4 pian4",
+              "上|shang4",
+              "都|dou1",
+              "有|you3",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/de5/zhao4 pian4/shang4/dou1/you3/shen2 me5 ?",
+            "de": "Was ist auf Haorans Fotos zu sehen?"
+          },
+          "options": [
+            {
+              "id": "h3-st06-q1a",
+              "zh": "有海，有游客和船，可是没有欣怡。",
+              "words": [
+                "有|you3",
+                "海|hai3",
+                "有|you3",
+                "游客|you2 ke4",
+                "和|he2",
+                "船|chuan2",
+                "可是|ke3 shi4",
+                "没有|mei2 you3",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "you2/hai3 , you3/you2 ke4/he2/chuan2 , ke3 shi4/mei2 you3/xin1 yi2 .",
+              "de": "Das Meer, Touristen und Boote, aber nicht Xinyi."
+            },
+            {
+              "id": "h3-st06-q1b",
+              "zh": "有欣怡和丽娜，没有游客。",
+              "words": [
+                "有|you3",
+                "欣怡|xin1 yi2",
+                "和|he2",
+                "丽娜|li4 na4",
+                "没有|mei2 you3",
+                "游客|you2 ke4"
+              ],
+              "spoken": "you3/xin1 yi2/he2/li4 na4 , mei2 you3/you2 ke4 .",
+              "de": "Xinyi und Lena, aber keine Touristen."
+            },
+            {
+              "id": "h3-st06-q1c",
+              "zh": "有船，可是没有海。",
+              "words": [
+                "有|you3",
+                "船|chuan2",
+                "可是|ke3 shi4",
+                "没有|mei2 you3",
+                "海|hai3"
+              ],
+              "spoken": "you3/chuan2 , ke3 shi4/mei2 you2/hai3 .",
+              "de": "Boote, aber nicht das Meer."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist Xinyi laut Haoran auf keinem Foto?",
+          "options": [
+            "Sie war auf dem Boot, zu weit weg.",
+            "Sie wollte nicht fotografiert werden.",
+            "Sie war im Hotel."
+          ],
+          "answer": 0,
+          "at": "h3-st06-07"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st06-08",
+            "h3-st06-09",
+            "h3-st06-10"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-st06-11",
+          "q": {
+            "id": "h3-st06-q2",
+            "zh": "欣怡最后让浩然做什么？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "最后|zui4 hou4",
+              "让|rang4",
+              "浩然|hao4 ran2",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "xin1 yi2/zui4 hou4/rang4/hao4 ran2/zuo4/shen2 me5 ?",
+            "de": "Worum bittet Xinyi Haoran am Ende?"
+          },
+          "options": [
+            {
+              "id": "h3-st06-q2a",
+              "zh": "给她拍照的时候，离她近一点儿。",
+              "words": [
+                "给|gei3",
+                "她|ta1",
+                "拍照|pai1 zhao4",
+                "的|de5",
+                "时候|shi2 hou5",
+                "离|li2",
+                "她|ta1",
+                "近|jin4",
+                "一点儿|yi4 dian3 r5"
+              ],
+              "spoken": "gei3/ta1/pai1 zhao4/de5/shi2 hou5 , li2/ta1/jin4/yi4 dian3 r5 .",
+              "de": "Wenn er sie fotografiert, etwas näher an sie heranzugehen."
+            },
+            {
+              "id": "h3-st06-q2b",
+              "zh": "别再拍照了。",
+              "words": [
+                "别|bie2",
+                "再|zai4",
+                "拍照|pai1 zhao4",
+                "了|le5"
+              ],
+              "spoken": "bie2/zai4/pai1 zhao4/le5 .",
+              "de": "Nicht mehr zu fotografieren."
+            },
+            {
+              "id": "h3-st06-q2c",
+              "zh": "多给丽娜拍照。",
+              "words": [
+                "多|duo1",
+                "给|gei3",
+                "丽娜|li4 na4",
+                "拍照|pai1 zhao4"
+              ],
+              "spoken": "duo1/gei3/li4 na4/pai1 zhao4 .",
+              "de": "Mehr Fotos von Lena zu machen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-st06-11",
+          "gap": 15,
+          "wrong": [
+            "从|cong2",
+            "往|wang3"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "拍照|pai1 zhao4",
+            "照片|zhao4 pian4",
+            "游客|you2 ke4",
+            "相机|xiang4 ji1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
