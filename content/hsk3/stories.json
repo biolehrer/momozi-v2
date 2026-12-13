@@ -3541,6 +3541,444 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-st09",
+      "title": "Der Hase im Mond",
+      "scene": "Abend des Mittherbstfests bei Xinyis Familie. Nach dem Essen sitzen alle draußen.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st09-01",
+          "zh": "中秋节晚上，大家吃完饭，坐在外面看月亮。",
+          "words": [
+            "中秋节|zhong1 qiu1 jie2",
+            "晚上|wan3 shang5",
+            "大家|da4 jia1",
+            "吃|chi1",
+            "完|wan2",
+            "饭|fan4",
+            "坐|zuo4",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "看|kan4",
+            "月亮|yue4 liang5"
+          ],
+          "spoken": "zhong1 qiu1 jie2/wan3 shang5 , da4 jia1/chi1/wan2/fan4 , zuo4/zai4/wai4 mian5/kan4/yue4 liang5 .",
+          "de": "Am Abend des Mittherbstfests sitzen nach dem Essen alle draußen und schauen den Mond an.",
+          "lit": "Am Abend des Mittherbstfests haben alle fertig gegessen und sitzen draußen und schauen den Mond an."
+        },
+        {
+          "id": "h3-st09-02",
+          "zh": "奶奶给孩子们讲了一个很老的故事。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "给|gei3",
+            "孩子|hai2 zi5",
+            "们|men5",
+            "讲|jiang3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "很|hen3",
+            "老|lao3",
+            "的|de5",
+            "故事|gu4 shi5"
+          ],
+          "spoken": "nai3 nai5/gei3/hai2 zi5/men5/jiang3/le5/yi2/ge5/hen2/lao3/de5/gu4 shi5 .",
+          "de": "Oma erzählt den Kindern eine sehr alte Geschichte.",
+          "lit": "Oma hat den Kindern eine sehr alte Geschichte erzählt."
+        },
+        {
+          "id": "h3-st09-03",
+          "zh": "很久以前，有一个女人吃了一种药，后来就飞到了月亮上。",
+          "words": [
+            "很|hen3",
+            "久|jiu3",
+            "以前|yi3 qian2",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "女人|nv3 ren2",
+            "吃|chi1",
+            "了|le5",
+            "一|yi1",
+            "种|zhong3",
+            "药|yao4",
+            "后来|hou4 lai2",
+            "就|jiu4",
+            "飞|fei1",
+            "到|dao4",
+            "了|le5",
+            "月亮|yue4 liang5",
+            "上|shang4"
+          ],
+          "spoken": "hen2/jiu2/yi3 qian2 , you3/yi2/ge5/nv3 ren2/chi1/le5/yi4/zhong3/yao4 , hou4 lai2/jiu4/fei1/dao4/le5/yue4 liang5/shang4 .",
+          "de": "Vor langer Zeit nahm eine Frau eine Arznei und flog danach auf den Mond.",
+          "lit": "Vor sehr langer Zeit gab es eine Frau, die aß eine Art Arznei, später flog sie dann auf den Mond."
+        },
+        {
+          "id": "h3-st09-04",
+          "zh": "她现在还住在那儿，跟她在一起的还有一只兔子。",
+          "words": [
+            "她|ta1",
+            "现在|xian4 zai4",
+            "还|hai2",
+            "住|zhu4",
+            "在|zai4",
+            "那儿|na4 r5",
+            "跟|gen1",
+            "她|ta1",
+            "在|zai4",
+            "一起|yi4 qi3",
+            "的|de5",
+            "还|hai2",
+            "有|you3",
+            "一|yi1",
+            "只|zhi1",
+            "兔子|tu4 zi5"
+          ],
+          "spoken": "ta1/xian4 zai4/hai2/zhu4/zai4/na4 r5 , gen1/ta1/zai4/yi4 qi3/de5/hai2/you3/yi4/zhi1/tu4 zi5 .",
+          "de": "Dort lebt sie noch heute, und bei ihr ist ein Hase.",
+          "lit": "Sie wohnt jetzt noch dort, mit ihr zusammen gibt es noch einen Hasen."
+        },
+        {
+          "id": "h3-st09-05",
+          "para": true,
+          "zh": "欣怡的弟弟听了，问奶奶兔子吃不吃月饼。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "弟弟|di4 di5",
+            "听|ting1",
+            "了|le5",
+            "问|wen4",
+            "奶奶|nai3 nai5",
+            "兔子|tu4 zi5",
+            "吃|chi1",
+            "不|bu4",
+            "吃|chi1",
+            "月饼|yue4 bing5"
+          ],
+          "spoken": "xin1 yi2/de5/di4 di5/ting1/le5 , wen4/nai3 nai5/tu4 zi5/chi1/bu5/chi1/yue4 bing5 .",
+          "de": "Xinyis kleiner Bruder hört zu und fragt Oma, ob der Hase Mondkuchen isst.",
+          "lit": "Xinyis jüngerer Bruder hat zugehört und fragt Oma, ob der Hase Mondkuchen isst oder nicht."
+        },
+        {
+          "id": "h3-st09-06",
+          "zh": "奶奶笑着说，兔子也喜欢吃月饼。",
+          "words": [
+            "奶奶|nai3 nai5",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "兔子|tu4 zi5",
+            "也|ye3",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "月饼|yue4 bing5"
+          ],
+          "spoken": "nai3 nai5/xiao4/zhe5/shuo1 , tu4 zi5/ye2/xi3 huan5/chi1/yue4 bing5 .",
+          "de": "Oma sagt lächelnd, auch der Hase esse gern Mondkuchen.",
+          "lit": "Oma sagt lachend, der Hase esse auch gern Mondkuchen."
+        },
+        {
+          "id": "h3-st09-07",
+          "zh": "弟弟就拿了一个月饼，放在外面的桌子上，说是给兔子的。",
+          "words": [
+            "弟弟|di4 di5",
+            "就|jiu4",
+            "拿|na2",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "月饼|yue4 bing5",
+            "放|fang4",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "的|de5",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "说|shuo1",
+            "是|shi4",
+            "给|gei3",
+            "兔子|tu4 zi5",
+            "的|de5"
+          ],
+          "spoken": "di4 di5/jiu4/na2/le5/yi2/ge5/yue4 bing5 , fang4/zai4/wai4 mian5/de5/zhuo1 zi5/shang5 , shuo1/shi4/gei3/tu4 zi5/de5 .",
+          "de": "Da nimmt der Bruder einen Mondkuchen, legt ihn draußen auf den Tisch und sagt, der sei für den Hasen.",
+          "lit": "Der Bruder hat dann einen Mondkuchen genommen, auf den Tisch draußen gelegt und gesagt, er sei für den Hasen."
+        },
+        {
+          "id": "h3-st09-08",
+          "para": true,
+          "zh": "第二天早上，桌子上的月饼不见了。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "桌子|zhuo1 zi5",
+            "上|shang4",
+            "的|de5",
+            "月饼|yue4 bing5",
+            "不见|bu2 jian4",
+            "了|le5"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , zhuo1 zi5/shang5/de5/yue4 bing5/bu2 jian4/le5 .",
+          "de": "Am nächsten Morgen ist der Mondkuchen auf dem Tisch verschwunden.",
+          "lit": "Am zweiten Tag morgens war der Mondkuchen auf dem Tisch nicht mehr zu sehen."
+        },
+        {
+          "id": "h3-st09-09",
+          "zh": "弟弟非常高兴，他相信兔子来过。",
+          "words": [
+            "弟弟|di4 di5",
+            "非常|fei1 chang2",
+            "高兴|gao1 xing4",
+            "他|ta1",
+            "相信|xiang1 xin4",
+            "兔子|tu4 zi5",
+            "来|lai2",
+            "过|guo5"
+          ],
+          "spoken": "di4 di5/fei1 chang2/gao1 xing4 , ta1/xiang1 xin4/tu4 zi5/lai2/guo5 .",
+          "de": "Der Bruder freut sich riesig. Er glaubt, dass der Hase da war.",
+          "lit": "Der Bruder ist sehr froh, er glaubt, dass der Hase gekommen ist."
+        },
+        {
+          "id": "h3-st09-10",
+          "zh": "后来欣怡的爸爸说，月饼是他吃的。",
+          "words": [
+            "后来|hou4 lai2",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "爸爸|ba4 ba5",
+            "说|shuo1",
+            "月饼|yue4 bing5",
+            "是|shi4",
+            "他|ta1",
+            "吃|chi1",
+            "的|de5"
+          ],
+          "spoken": "hou4 lai2/xin1 yi2/de5/ba4 ba5/shuo1 , yue4 bing5/shi4/ta1/chi1/de5 .",
+          "de": "Später sagt Xinyis Vater, er habe den Mondkuchen gegessen.",
+          "lit": "Später sagt Xinyis Papa, der Mondkuchen sei von ihm gegessen worden."
+        },
+        {
+          "id": "h3-st09-11",
+          "zh": "可是弟弟不相信，因为爸爸不喜欢吃甜的。",
+          "words": [
+            "可是|ke3 shi4",
+            "弟弟|di4 di5",
+            "不|bu4",
+            "相信|xiang1 xin4",
+            "因为|yin1 wei4",
+            "爸爸|ba4 ba5",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "吃|chi1",
+            "甜|tian2",
+            "的|de5"
+          ],
+          "spoken": "ke3 shi4/di4 di5/bu4/xiang1 xin4 , yin1 wei4/ba4 ba5/bu4/xi3 huan5/chi1/tian2/de5 .",
+          "de": "Aber der Bruder glaubt ihm nicht, denn Papa mag nichts Süßes.",
+          "lit": "Aber der Bruder glaubt es nicht, weil Papa nicht gern Süßes isst."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wo sind alle nach dem Essen?",
+          "options": [
+            "draußen",
+            "in der Küche",
+            "im Restaurant"
+          ],
+          "answer": 0,
+          "at": "h3-st09-01"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st09-01",
+          "at": "h3-st09-04",
+          "q": {
+            "id": "h3-st09-q1",
+            "zh": "奶奶讲的故事里，月亮上有谁？",
+            "words": [
+              "奶奶|nai3 nai5",
+              "讲|jiang3",
+              "的|de5",
+              "故事|gu4 shi5",
+              "里|li3",
+              "月亮|yue4 liang5",
+              "上|shang4",
+              "有|you3",
+              "谁|shei2"
+            ],
+            "spoken": "nai3 nai5/jiang3/de5/gu4 shi5/li3 , yue4 liang5/shang4/you3/shei2 ?",
+            "de": "Wer ist in Omas Geschichte auf dem Mond?"
+          },
+          "options": [
+            {
+              "id": "h3-st09-q1a",
+              "zh": "一个女人和一只兔子。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "女人|nv3 ren2",
+                "和|he2",
+                "一|yi1",
+                "只|zhi1",
+                "兔子|tu4 zi5"
+              ],
+              "spoken": "yi2/ge5/nv3 ren2/he2/yi4/zhi1/tu4 zi5 .",
+              "de": "Eine Frau und ein Hase."
+            },
+            {
+              "id": "h3-st09-q1b",
+              "zh": "奶奶和一只兔子。",
+              "words": [
+                "奶奶|nai3 nai5",
+                "和|he2",
+                "一|yi1",
+                "只|zhi1",
+                "兔子|tu4 zi5"
+              ],
+              "spoken": "nai3 nai5/he2/yi4/zhi1/tu4 zi5 .",
+              "de": "Oma und ein Hase."
+            },
+            {
+              "id": "h3-st09-q1c",
+              "zh": "一个女人和她的孩子。",
+              "words": [
+                "一|yi1",
+                "个|ge4",
+                "女人|nv3 ren2",
+                "和|he2",
+                "她|ta1",
+                "的|de5",
+                "孩子|hai2 zi5"
+              ],
+              "spoken": "yi2/ge5/nv3 ren2/he2/ta1/de5/hai2 zi5 .",
+              "de": "Eine Frau und ihr Kind."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was will der kleine Bruder wissen?",
+          "options": [
+            "ob der Hase Mondkuchen isst",
+            "wie die Frau heißt",
+            "wie weit der Mond ist"
+          ],
+          "answer": 0,
+          "at": "h3-st09-05"
+        },
+        {
+          "q": "Wohin legt der Bruder den Mondkuchen?",
+          "options": [
+            "draußen auf den Tisch",
+            "in sein Zimmer",
+            "in Omas Schale"
+          ],
+          "answer": 0,
+          "at": "h3-st09-07"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st09-08",
+            "h3-st09-09",
+            "h3-st09-10"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-st09-11",
+          "q": {
+            "id": "h3-st09-q2",
+            "zh": "弟弟为什么不相信爸爸？",
+            "words": [
+              "弟弟|di4 di5",
+              "为什么|wei4 shen2 me5",
+              "不|bu4",
+              "相信|xiang1 xin4",
+              "爸爸|ba4 ba5"
+            ],
+            "spoken": "di4 di5/wei4 shen2 me5/bu4/xiang1 xin4/ba4 ba5 ?",
+            "de": "Warum glaubt der Bruder seinem Vater nicht?"
+          },
+          "options": [
+            {
+              "id": "h3-st09-q2a",
+              "zh": "因为爸爸不喜欢吃甜的。",
+              "words": [
+                "因为|yin1 wei4",
+                "爸爸|ba4 ba5",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "甜|tian2",
+                "的|de5"
+              ],
+              "spoken": "yin1 wei4/ba4 ba5/bu4/xi3 huan5/chi1/tian2/de5 .",
+              "de": "Weil Papa nichts Süßes mag."
+            },
+            {
+              "id": "h3-st09-q2b",
+              "zh": "因为爸爸不在家。",
+              "words": [
+                "因为|yin1 wei4",
+                "爸爸|ba4 ba5",
+                "不|bu4",
+                "在|zai4",
+                "家|jia1"
+              ],
+              "spoken": "yin1 wei4/ba4 ba5/bu2/zai4/jia1 .",
+              "de": "Weil Papa nicht zu Hause war."
+            },
+            {
+              "id": "h3-st09-q2c",
+              "zh": "因为奶奶说是兔子吃的。",
+              "words": [
+                "因为|yin1 wei4",
+                "奶奶|nai3 nai5",
+                "说|shuo1",
+                "是|shi4",
+                "兔子|tu4 zi5",
+                "吃|chi1",
+                "的|de5"
+              ],
+              "spoken": "yin1 wei4/nai3 nai5/shuo1/shi4/tu4 zi5/chi1/de5 .",
+              "de": "Weil Oma sagt, der Hase habe ihn gegessen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-st09-09",
+          "gap": 4,
+          "wrong": [
+            "故事|gu4 shi5",
+            "月亮|yue4 liang5"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "月亮|yue4 liang5",
+            "故事|gu4 shi5",
+            "兔子|tu4 zi5",
+            "桌子|zhuo1 zi5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

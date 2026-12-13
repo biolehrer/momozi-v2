@@ -8718,6 +8718,896 @@
           "after": "h3-tr08b"
         }
       ]
+    },
+    {
+      "id": "h3-u09",
+      "title": "Mittherbstfest",
+      "icon": "mooncake",
+      "goal": "Du lernst, über Feste und Essen zu sprechen, als Gast zu Tisch zu sitzen, Nord und Süd zu vergleichen und eine alte Geschichte zu erzählen.",
+      "lessons": [
+        {
+          "id": "h3-l35",
+          "title": "Mondkuchen",
+          "goal": "Du kannst über Feste sprechen, sagen, was dir schmeckt, und jemanden etwas probieren lassen.",
+          "scene": "Bald ist Mittherbstfest. Lena und Xinyi kaufen Mondkuchen. Welche sind die besten?",
+          "kind": "neu",
+          "words": [
+            "节日|jie2 ri4",
+            "过节|guo4 jie2",
+            "甜|tian2",
+            "糖|tang2",
+            "尝|chang2",
+            "外地|wai4 di4"
+          ],
+          "extra": [
+            "中秋节|zhong1 qiu1 jie2",
+            "月饼|yue4 bing5"
+          ],
+          "grammar": [
+            "h3-g85"
+          ],
+          "sentences": [
+            "h3-l35-s01",
+            "h3-l35-s02",
+            "h3-l35-s03",
+            "h3-l35-s04",
+            "h3-l35-s08",
+            "h3-l35-s09",
+            "h3-l35-s10",
+            "h3-l35-s11",
+            "h3-l35-s15",
+            "h3-l35-s16",
+            "h3-l35-s17",
+            "h3-l35-s18",
+            "h3-l35-s22",
+            "h3-l35-s23",
+            "h3-l35-s24",
+            "h3-l35-s25",
+            "h3-l35-s28",
+            "h3-l35-s29",
+            "h3-l35-s30"
+          ],
+          "practice": [
+            "h3-l35-s05",
+            "h3-l35-s06",
+            "h3-l35-s07",
+            "h3-l35-s12",
+            "h3-l35-s13",
+            "h3-l35-s14",
+            "h3-l35-s19",
+            "h3-l35-s20",
+            "h3-l35-s21",
+            "h3-l35-s26",
+            "h3-l35-s27",
+            "h3-l35-s31",
+            "h3-l35-s32",
+            "h3-l35-s33"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l35-v01",
+            "h3-l35-v02",
+            "h3-l35-v03",
+            "h3-l35-v04"
+          ],
+          "write": [
+            "饺子|jiao3 zi5",
+            "西瓜|xi1 gua1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l35-s09",
+              "gap": 3,
+              "wrong": [
+                "糖|tang2",
+                "节日|jie2 ri4"
+              ]
+            },
+            {
+              "s": "h3-l35-s16",
+              "gap": 2,
+              "wrong": [
+                "甜|tian2",
+                "外地|wai4 di4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "节日|jie2 ri4",
+                "过节|guo4 jie2"
+              ],
+              "extra": [
+                "中秋节|zhong1 qiu1 jie2"
+              ],
+              "sentences": [
+                "h3-l35-s01",
+                "h3-l35-s02",
+                "h3-l35-s03",
+                "h3-l35-s04"
+              ],
+              "practice": [
+                "h3-l35-s05",
+                "h3-l35-s06",
+                "h3-l35-s07"
+              ],
+              "variants": [
+                "h3-l35-v01"
+              ]
+            },
+            {
+              "words": [
+                "甜|tian2",
+                "糖|tang2"
+              ],
+              "extra": [
+                "月饼|yue4 bing5"
+              ],
+              "sentences": [
+                "h3-l35-s08",
+                "h3-l35-s09",
+                "h3-l35-s10",
+                "h3-l35-s11"
+              ],
+              "practice": [
+                "h3-l35-s12",
+                "h3-l35-s13",
+                "h3-l35-s14"
+              ],
+              "variants": [
+                "h3-l35-v02"
+              ]
+            },
+            {
+              "words": [
+                "尝|chang2",
+                "外地|wai4 di4"
+              ],
+              "sentences": [
+                "h3-l35-s15",
+                "h3-l35-s16",
+                "h3-l35-s17",
+                "h3-l35-s18"
+              ],
+              "practice": [
+                "h3-l35-s19",
+                "h3-l35-s20",
+                "h3-l35-s21"
+              ],
+              "variants": [
+                "h3-l35-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g85"
+              ],
+              "sentences": [
+                "h3-l35-s22",
+                "h3-l35-s23",
+                "h3-l35-s24",
+                "h3-l35-s25"
+              ],
+              "practice": [
+                "h3-l35-s26",
+                "h3-l35-s27"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l35-s28",
+                "h3-l35-s29",
+                "h3-l35-s30"
+              ],
+              "practice": [
+                "h3-l35-s31",
+                "h3-l35-s32",
+                "h3-l35-s33"
+              ],
+              "variants": [
+                "h3-l35-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-pc09",
+          "title": "Süß oder salzig?",
+          "goal": "Du hörst, wie Xinyi und Haoran über Mondkuchen reden, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l36",
+          "title": "Zu Gast",
+          "goal": "Du kannst als Gast zu Tisch sitzen, über Geschirr sprechen und sagen, wie viel du isst.",
+          "scene": "Am Festabend sind Lena und Haoran bei Xinyis Familie eingeladen.",
+          "kind": "neu",
+          "words": [
+            "做客|zuo4 ke4",
+            "客人|ke4 ren2",
+            "筷子|kuai4 zi5",
+            "勺子|shao2 zi5",
+            "盘子|pan2 zi5",
+            "碗|wan3"
+          ],
+          "grammar": [
+            "h3-g86"
+          ],
+          "sentences": [
+            "h3-l36-s01",
+            "h3-l36-s02",
+            "h3-l36-s03",
+            "h3-l36-s04",
+            "h3-l36-s08",
+            "h3-l36-s09",
+            "h3-l36-s10",
+            "h3-l36-s11",
+            "h3-l36-s15",
+            "h3-l36-s16",
+            "h3-l36-s17",
+            "h3-l36-s18",
+            "h3-l36-s19",
+            "h3-l36-s23",
+            "h3-l36-s24",
+            "h3-l36-s25"
+          ],
+          "practice": [
+            "h3-l36-s05",
+            "h3-l36-s06",
+            "h3-l36-s07",
+            "h3-l36-s12",
+            "h3-l36-s13",
+            "h3-l36-s14",
+            "h3-l36-s20",
+            "h3-l36-s21",
+            "h3-l36-s22",
+            "h3-l36-s26",
+            "h3-l36-s27",
+            "h3-l36-s28"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l36-v01",
+            "h3-l36-v02",
+            "h3-l36-v03",
+            "h3-l36-v04"
+          ],
+          "write": [
+            "勺子|shao2 zi5",
+            "饱|bao3"
+          ],
+          "drills": [
+            {
+              "s": "h3-l36-s15",
+              "gap": 4,
+              "wrong": [
+                "客人|ke4 ren2",
+                "做客|zuo4 ke4"
+              ]
+            },
+            {
+              "s": "h3-l36-s02",
+              "gap": 3,
+              "wrong": [
+                "客人|ke4 ren2",
+                "月饼|yue4 bing5"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "做客|zuo4 ke4",
+                "客人|ke4 ren2"
+              ],
+              "sentences": [
+                "h3-l36-s01",
+                "h3-l36-s02",
+                "h3-l36-s03",
+                "h3-l36-s04"
+              ],
+              "practice": [
+                "h3-l36-s05",
+                "h3-l36-s06",
+                "h3-l36-s07"
+              ],
+              "variants": [
+                "h3-l36-v01"
+              ]
+            },
+            {
+              "words": [
+                "筷子|kuai4 zi5",
+                "勺子|shao2 zi5"
+              ],
+              "sentences": [
+                "h3-l36-s08",
+                "h3-l36-s09",
+                "h3-l36-s10",
+                "h3-l36-s11"
+              ],
+              "practice": [
+                "h3-l36-s12",
+                "h3-l36-s13",
+                "h3-l36-s14"
+              ],
+              "variants": [
+                "h3-l36-v02"
+              ]
+            },
+            {
+              "words": [
+                "盘子|pan2 zi5",
+                "碗|wan3"
+              ],
+              "grammar": [
+                "h3-g86"
+              ],
+              "sentences": [
+                "h3-l36-s15",
+                "h3-l36-s16",
+                "h3-l36-s17",
+                "h3-l36-s18",
+                "h3-l36-s19"
+              ],
+              "practice": [
+                "h3-l36-s20",
+                "h3-l36-s21",
+                "h3-l36-s22"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l36-s23",
+                "h3-l36-s24",
+                "h3-l36-s25"
+              ],
+              "practice": [
+                "h3-l36-s26",
+                "h3-l36-s27",
+                "h3-l36-s28"
+              ],
+              "variants": [
+                "h3-l36-v03",
+                "h3-l36-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-cv09",
+          "title": "Noch einen?",
+          "goal": "Du spielst Lena und sagst Xinyis Vater höflich, dass du satt bist.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l37",
+          "title": "Nord und Süd",
+          "goal": "Du kannst Gegenden und Gewohnheiten vergleichen, Beispiele nennen und widersprechen, wenn etwas nicht …er ist.",
+          "scene": "Beim Essen erzählt Xinyis Vater, wie man im Norden und im Süden feiert.",
+          "kind": "neu",
+          "words": [
+            "北方|bei3 fang1",
+            "南方|nan2 fang1",
+            "东方|dong1 fang1",
+            "西方|xi1 fang1",
+            "文化|wen2 hua4",
+            "不同|bu4 tong2",
+            "比如|bi3 ru2",
+            "历史|li4 shi3",
+            "可|ke3"
+          ],
+          "grammar": [
+            "h3-g87",
+            "h3-g88"
+          ],
+          "sentences": [
+            "h3-l37-s01",
+            "h3-l37-s02",
+            "h3-l37-s03",
+            "h3-l37-s04",
+            "h3-l37-s08",
+            "h3-l37-s09",
+            "h3-l37-s10",
+            "h3-l37-s11",
+            "h3-l37-s15",
+            "h3-l37-s16",
+            "h3-l37-s17",
+            "h3-l37-s18",
+            "h3-l37-s22",
+            "h3-l37-s23",
+            "h3-l37-s24",
+            "h3-l37-s25",
+            "h3-l37-s28",
+            "h3-l37-s29",
+            "h3-l37-s30",
+            "h3-l37-s31",
+            "h3-l37-s34",
+            "h3-l37-s35"
+          ],
+          "practice": [
+            "h3-l37-s05",
+            "h3-l37-s06",
+            "h3-l37-s07",
+            "h3-l37-s12",
+            "h3-l37-s13",
+            "h3-l37-s14",
+            "h3-l37-s19",
+            "h3-l37-s20",
+            "h3-l37-s21",
+            "h3-l37-s26",
+            "h3-l37-s27",
+            "h3-l37-s32",
+            "h3-l37-s33",
+            "h3-l37-s36",
+            "h3-l37-s37",
+            "h3-l37-s38"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l37-v01",
+            "h3-l37-v02",
+            "h3-l37-v03",
+            "h3-l37-v04",
+            "h3-l37-v05"
+          ],
+          "write": [
+            "文化|wen2 hua4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l37-s17",
+              "gap": 7,
+              "wrong": [
+                "历史|li4 shi3",
+                "文化|wen2 hua4"
+              ]
+            },
+            {
+              "s": "h3-l37-s15",
+              "gap": 6,
+              "wrong": [
+                "历史|li4 shi3",
+                "比如|bi3 ru2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "北方|bei3 fang1",
+                "南方|nan2 fang1"
+              ],
+              "sentences": [
+                "h3-l37-s01",
+                "h3-l37-s02",
+                "h3-l37-s03",
+                "h3-l37-s04"
+              ],
+              "practice": [
+                "h3-l37-s05",
+                "h3-l37-s06",
+                "h3-l37-s07"
+              ],
+              "variants": [
+                "h3-l37-v01"
+              ]
+            },
+            {
+              "words": [
+                "东方|dong1 fang1",
+                "西方|xi1 fang1",
+                "文化|wen2 hua4"
+              ],
+              "sentences": [
+                "h3-l37-s08",
+                "h3-l37-s09",
+                "h3-l37-s10",
+                "h3-l37-s11"
+              ],
+              "practice": [
+                "h3-l37-s12",
+                "h3-l37-s13",
+                "h3-l37-s14"
+              ],
+              "variants": [
+                "h3-l37-v02"
+              ]
+            },
+            {
+              "words": [
+                "不同|bu4 tong2",
+                "比如|bi3 ru2",
+                "历史|li4 shi3"
+              ],
+              "sentences": [
+                "h3-l37-s15",
+                "h3-l37-s16",
+                "h3-l37-s17",
+                "h3-l37-s18"
+              ],
+              "practice": [
+                "h3-l37-s19",
+                "h3-l37-s20",
+                "h3-l37-s21"
+              ],
+              "variants": [
+                "h3-l37-v03"
+              ]
+            },
+            {
+              "words": [
+                "可|ke3"
+              ],
+              "grammar": [
+                "h3-g87"
+              ],
+              "sentences": [
+                "h3-l37-s22",
+                "h3-l37-s23",
+                "h3-l37-s24",
+                "h3-l37-s25"
+              ],
+              "practice": [
+                "h3-l37-s26",
+                "h3-l37-s27"
+              ],
+              "variants": [
+                "h3-l37-v04"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g88"
+              ],
+              "sentences": [
+                "h3-l37-s28",
+                "h3-l37-s29",
+                "h3-l37-s30",
+                "h3-l37-s31"
+              ],
+              "practice": [
+                "h3-l37-s32",
+                "h3-l37-s33"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l37-s34",
+                "h3-l37-s35"
+              ],
+              "practice": [
+                "h3-l37-s36",
+                "h3-l37-s37",
+                "h3-l37-s38"
+              ],
+              "variants": [
+                "h3-l37-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l38",
+          "title": "Unter dem Mond",
+          "goal": "Du kannst eine Geschichte erzählen, sagen, was später geschah, und dich für jemanden freuen.",
+          "scene": "Nach dem Essen schauen alle in den Mond. Xinyis Oma erzählt eine alte Geschichte.",
+          "kind": "neu",
+          "words": [
+            "月亮|yue4 liang5",
+            "照|zhao4",
+            "故事|gu4 shi5",
+            "讲|jiang3",
+            "后来|hou4 lai2",
+            "变成|bian4 cheng2",
+            "相信|xiang1 xin4"
+          ],
+          "extra": [
+            "兔子|tu4 zi5"
+          ],
+          "grammar": [
+            "h3-g89"
+          ],
+          "sentences": [
+            "h3-l38-s01",
+            "h3-l38-s02",
+            "h3-l38-s03",
+            "h3-l38-s04",
+            "h3-l38-s08",
+            "h3-l38-s09",
+            "h3-l38-s10",
+            "h3-l38-s11",
+            "h3-l38-s15",
+            "h3-l38-s16",
+            "h3-l38-s17",
+            "h3-l38-s18",
+            "h3-l38-s22",
+            "h3-l38-s23",
+            "h3-l38-s24",
+            "h3-l38-s25",
+            "h3-l38-s26",
+            "h3-l38-s30",
+            "h3-l38-s31"
+          ],
+          "practice": [
+            "h3-l38-s05",
+            "h3-l38-s06",
+            "h3-l38-s07",
+            "h3-l38-s12",
+            "h3-l38-s13",
+            "h3-l38-s14",
+            "h3-l38-s19",
+            "h3-l38-s20",
+            "h3-l38-s21",
+            "h3-l38-s27",
+            "h3-l38-s28",
+            "h3-l38-s29",
+            "h3-l38-s32",
+            "h3-l38-s33"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l38-v01",
+            "h3-l38-v02",
+            "h3-l38-v03",
+            "h3-l38-v04"
+          ],
+          "write": [
+            "故事|gu4 shi5",
+            "讲|jiang3",
+            "变成|bian4 cheng2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l38-s08",
+              "gap": 3,
+              "wrong": [
+                "故事|gu4 shi5",
+                "月亮|yue4 liang5"
+              ]
+            },
+            {
+              "s": "h3-l38-s23",
+              "gap": 1,
+              "wrong": [
+                "把|ba3",
+                "被|bei4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "月亮|yue4 liang5",
+                "照|zhao4"
+              ],
+              "sentences": [
+                "h3-l38-s01",
+                "h3-l38-s02",
+                "h3-l38-s03",
+                "h3-l38-s04"
+              ],
+              "practice": [
+                "h3-l38-s05",
+                "h3-l38-s06",
+                "h3-l38-s07"
+              ],
+              "variants": [
+                "h3-l38-v01"
+              ]
+            },
+            {
+              "words": [
+                "故事|gu4 shi5",
+                "讲|jiang3"
+              ],
+              "extra": [
+                "兔子|tu4 zi5"
+              ],
+              "sentences": [
+                "h3-l38-s08",
+                "h3-l38-s09",
+                "h3-l38-s10",
+                "h3-l38-s11"
+              ],
+              "practice": [
+                "h3-l38-s12",
+                "h3-l38-s13",
+                "h3-l38-s14"
+              ],
+              "variants": [
+                "h3-l38-v02"
+              ]
+            },
+            {
+              "words": [
+                "后来|hou4 lai2",
+                "变成|bian4 cheng2"
+              ],
+              "sentences": [
+                "h3-l38-s15",
+                "h3-l38-s16",
+                "h3-l38-s17",
+                "h3-l38-s18"
+              ],
+              "practice": [
+                "h3-l38-s19",
+                "h3-l38-s20",
+                "h3-l38-s21"
+              ]
+            },
+            {
+              "words": [
+                "相信|xiang1 xin4"
+              ],
+              "grammar": [
+                "h3-g89"
+              ],
+              "sentences": [
+                "h3-l38-s22",
+                "h3-l38-s23",
+                "h3-l38-s24",
+                "h3-l38-s25",
+                "h3-l38-s26"
+              ],
+              "practice": [
+                "h3-l38-s27",
+                "h3-l38-s28",
+                "h3-l38-s29"
+              ],
+              "variants": [
+                "h3-l38-v03"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l38-s30",
+                "h3-l38-s31"
+              ],
+              "practice": [
+                "h3-l38-s32",
+                "h3-l38-s33"
+              ],
+              "variants": [
+                "h3-l38-v04"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-st09",
+          "title": "Der Hase im Mond",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-t09",
+          "title": "Test: Mittherbstfest",
+          "goal": "Du zeigst, dass du über Feste und Essen sprichst, als Gast zu Tisch sitzt, Nord und Süd vergleichst und eine Geschichte erzählst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l35-s01",
+            "h3-l35-s04",
+            "h3-l35-s09",
+            "h3-l35-s15",
+            "h3-l35-s17",
+            "h3-l35-s22",
+            "h3-l36-s02",
+            "h3-l36-s03",
+            "h3-l36-s08",
+            "h3-l36-s15",
+            "h3-l36-s16",
+            "h3-l36-s25",
+            "h3-l37-s01",
+            "h3-l37-s08",
+            "h3-l37-s17",
+            "h3-l37-s22",
+            "h3-l37-s25",
+            "h3-l37-s29",
+            "h3-l38-s03",
+            "h3-l38-s08",
+            "h3-l38-s15",
+            "h3-l38-s17",
+            "h3-l38-s23",
+            "h3-l38-s27"
+          ],
+          "write": [
+            "饺子|jiao3 zi5",
+            "西瓜|xi1 gua1",
+            "勺子|shao2 zi5",
+            "饱|bao3",
+            "文化|wen2 hua4",
+            "故事|gu4 shi5",
+            "讲|jiang3",
+            "变成|bian4 cheng2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l35-s01",
+                "h3-l35-s04",
+                "h3-l35-s09",
+                "h3-l35-s15",
+                "h3-l35-s17",
+                "h3-l35-s22",
+                "h3-l36-s02",
+                "h3-l36-s03"
+              ]
+            },
+            {
+              "review": [
+                "h3-l36-s08",
+                "h3-l36-s15",
+                "h3-l36-s16",
+                "h3-l36-s25",
+                "h3-l37-s01",
+                "h3-l37-s08",
+                "h3-l37-s17",
+                "h3-l37-s22"
+              ]
+            },
+            {
+              "review": [
+                "h3-l37-s25",
+                "h3-l37-s29",
+                "h3-l38-s03",
+                "h3-l38-s08",
+                "h3-l38-s15",
+                "h3-l38-s17",
+                "h3-l38-s23",
+                "h3-l38-s27"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-tr09-zeichen",
+          "after": "h3-cv09"
+        },
+        {
+          "id": "h3-u09-zeichen",
+          "after": "h3-st09"
+        }
+      ]
     }
   ]
 }

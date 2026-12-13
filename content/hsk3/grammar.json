@@ -3260,6 +3260,239 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-g85",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Das Mittherbstfest",
+      "summary": "Das Mittherbstfest, 中秋节, ist am 15. Tag des achten Monats im Mondkalender, wenn der Mond voll ist. 2026 war es der 25. September.",
+      "explain": [
+        "Am Abend kommt die Familie zusammen. Der volle, runde Mond steht für 团圆 (tuányuán), das Wiedersehen der Familie. Wer weit weg ist, denkt an diesem Abend an die Familie.",
+        "Am wichtigsten sind zwei Dinge: den Mond anschauen, 赏月 (shǎng yuè), und Mondkuchen essen, 月饼.",
+        "Mondkuchen schenkt man sich auch gegenseitig, Familie und Freunden, schon seit vielen Jahrhunderten. 2026 hatte man vom 25. bis 27. September drei Tage frei."
+      ],
+      "patterns": [
+        {
+          "form": "中秋节",
+          "de": "Mittherbstfest: 15. Tag, 8. Mondmonat"
+        },
+        {
+          "form": "团圆 (tuányuán)",
+          "de": "Wiedersehen der Familie"
+        },
+        {
+          "form": "赏月 (shǎng yuè)",
+          "de": "den Mond anschauen"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g86",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 161",
+      "title": "Eine Schale, ein Teller: 一碗, 一盘",
+      "summary": "碗 (wǎn) „Schale“ und 盘 (pán) aus 盘子 „Teller“ sind auch Zählwörter: 一碗饭 „eine Schale Reis“, 一盘饺子 „ein Teller Jiaozi“.",
+      "explain": [
+        "Wie bei 一杯茶 zählt man Essen nach dem Gefäß: 两碗米饭 „zwei Schalen Reis“, 一盘鱼 „ein Teller Fisch“. Vor dem Zählwort steht die Zahl, dahinter das Essen.",
+        "Ist klar, was gemeint ist, fällt das Essen weg: 我已经吃了三碗了。 Ich habe schon drei Schalen gegessen. 再来一碗吧！ Noch eine Schale!",
+        "Das Geschirr selbst zählt man mit 个: 一个碗, 一个盘子. Stäbchen zählt man paarweise mit 双: 一双筷子."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 碗 + Essen",
+          "de": "… Schale(n): 一碗饭"
+        },
+        {
+          "form": "Zahl + 盘 + Essen",
+          "de": "… Teller: 一盘饺子"
+        },
+        {
+          "form": "再来 + 一碗 / 一盘",
+          "de": "noch eine Schale, noch einen Teller"
+        }
+      ],
+      "examples": [
+        "h3-l36-s15",
+        "h3-l36-s16",
+        "h3-l36-s17"
+      ],
+      "pitfalls": [
+        "Als Zählwort steht 盘 ohne 子: 一盘饺子. Der Teller selbst heißt 盘子: 一个盘子."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g87",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 224",
+      "title": "Nicht …er als: 不比",
+      "summary": "A 不比 B + Adjektiv heißt „A ist nicht …er als B“: 南方的月饼不比北方的甜。 Meist widerspricht man damit, und beide sind etwa gleich.",
+      "explain": [
+        "Jemand meint, A sei …er. Mit 不比 sagt man: Das stimmt nicht, A ist höchstens genauso. 我做的饺子不比饭馆的差。 Meine Jiaozi sind nicht schlechter als die aus dem Restaurant.",
+        "Anders als 没有: A 没有 B 甜 heißt „A ist nicht so süß wie B“, also weniger süß. A 不比 B 甜 heißt nur „nicht süßer“, meist etwa gleich süß.",
+        "Wie bei 比 steht vor dem Adjektiv kein 很."
+      ],
+      "patterns": [
+        {
+          "form": "A + 不比 + B + Adjektiv",
+          "de": "A ist nicht …er als B (etwa gleich)"
+        },
+        {
+          "form": "A + 没有 + B + Adjektiv",
+          "de": "A ist nicht so … wie B (weniger)"
+        }
+      ],
+      "examples": [
+        "h3-l37-s22",
+        "h3-l37-s23",
+        "h3-l37-s24"
+      ],
+      "pitfalls": [
+        "不比 heißt nicht „nicht so … wie“. Das sagt man mit 没有: 今天没有昨天热."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g88",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 221, 222, 224, 133",
+      "title": "Gegenüberstellung: 比, 没有, 不比, 跟 … 一样",
+      "summary": "Vier Arten zu vergleichen: 比 „…er als“, 没有 „nicht so … wie“, 不比 „nicht …er als“ und 跟 … 一样 „genauso … wie“.",
+      "explain": [
+        "Welche passt, hängt davon ab, wer mehr hat: A mehr (比), A weniger (没有), beide gleich (跟 … 一样). Mit 不比 widerspricht man, wenn jemand meint, A habe mehr.",
+        "In allen vier steht vor dem Adjektiv kein 很."
+      ],
+      "patterns": [
+        {
+          "form": "A 比 B 甜",
+          "de": "A ist süßer als B"
+        },
+        {
+          "form": "A 没有 B 甜",
+          "de": "A ist nicht so süß wie B"
+        },
+        {
+          "form": "A 不比 B 甜",
+          "de": "A ist nicht süßer als B"
+        },
+        {
+          "form": "A 跟 B 一样甜",
+          "de": "A ist genauso süß wie B"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "比",
+            "text": "Dieser hat mehr: Er ist süßer.",
+            "sentence": "h3-l37-s28"
+          },
+          {
+            "label": "没有",
+            "text": "Dieser hat weniger: Er ist nicht so süß.",
+            "sentence": "h3-l37-s29"
+          },
+          {
+            "label": "不比",
+            "text": "Widerspruch: Er ist nicht süßer, höchstens gleich.",
+            "sentence": "h3-l37-s30"
+          },
+          {
+            "label": "跟 … 一样",
+            "text": "Beide sind gleich süß.",
+            "sentence": "h3-l37-s31"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Lena probiert zwei Mondkuchen. Der erste ist süßer.",
+            "answer": "h3-l37-s28",
+            "wrong": [
+              "h3-l37-s30"
+            ],
+            "why": "Der erste hat mehr Süße: 比."
+          },
+          {
+            "situation": "Der erste Mondkuchen ist weniger süß als der zweite.",
+            "answer": "h3-l37-s29",
+            "wrong": [
+              "h3-l37-s30"
+            ],
+            "why": "Der erste hat weniger: 没有 … 甜 „nicht so süß wie“."
+          },
+          {
+            "situation": "Haoran meint, der erste sei viel süßer. Xinyi findet das nicht.",
+            "answer": "h3-l37-s30",
+            "wrong": [
+              "h3-l37-s29"
+            ],
+            "why": "Xinyi widerspricht: nicht süßer, höchstens gleich. Das sagt 不比."
+          },
+          {
+            "situation": "Lena schmeckt keinen Unterschied, beide sind gleich süß.",
+            "answer": "h3-l37-s31",
+            "wrong": [
+              "h3-l37-s28"
+            ],
+            "why": "Beide gleich: 跟 … 一样甜."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g89",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 174",
+      "title": "Sich für jemanden freuen: 为你高兴",
+      "summary": "为 (wèi) vor einer Person oder Sache nennt, worüber man sich freut, ärgert oder sorgt: 我为你高兴。 Ich freue mich für dich.",
+      "explain": [
+        "Du kennst 为 als „für“: 为大家买咖啡. Vor Gefühlen wie 高兴, 生气 und 担心 nennt es den Grund: 别为这件事生气。 Ärgere dich nicht über diese Sache.",
+        "为 mit der Person steht vor dem Gefühl: 妈妈总是为我担心。 Mama macht sich immer Sorgen um mich."
+      ],
+      "patterns": [
+        {
+          "form": "为 + Person + 高兴",
+          "de": "sich für jemanden freuen"
+        },
+        {
+          "form": "为 + Person / Sache + 担心",
+          "de": "sich um jemanden, wegen etwas sorgen"
+        },
+        {
+          "form": "为 + Sache + 生气",
+          "de": "sich über etwas ärgern"
+        }
+      ],
+      "examples": [
+        "h3-l38-s23",
+        "h3-l38-s24",
+        "h3-l38-s25",
+        "h3-l38-s26"
+      ],
+      "pitfalls": [
+        "Das Gefühl steht am Ende: 我为你高兴, nicht 我高兴为你."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

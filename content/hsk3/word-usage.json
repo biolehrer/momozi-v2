@@ -544,6 +544,13 @@
         },
         {
           "words": [
+            "可|ke3"
+          ],
+          "text": "„Aber“, kurz und sehr umgangssprachlich: 我很想再吃，可我已经吃饱了。",
+          "cue": "aber, sehr umgangssprachlich"
+        },
+        {
+          "words": [
             "但是|dan4 shi4",
             "但|dan4"
           ],
@@ -569,6 +576,13 @@
           ],
           "text": "Hinter einem Ereignis „nach“: 下班以后, kurz 下班后. Allein „später, künftig“: 以后再说。",
           "cue": "nach etwas; allein: später, künftig"
+        },
+        {
+          "words": [
+            "后来|hou4 lai2"
+          ],
+          "text": "Nur für Vergangenes, „später, danach“: 后来她一直住在月亮上。",
+          "cue": "später (nur Vergangenes)"
         }
       ],
       "quiz": [
@@ -584,6 +598,13 @@
           "answer": "以后|yi3 hou4",
           "wrong": [
             "然后|ran2 hou4"
+          ]
+        },
+        {
+          "text": "„Sie hatte ihr Rad verloren. Später hat sie es wiedergefunden.“",
+          "answer": "后来|hou4 lai2",
+          "wrong": [
+            "以后|yi3 hou4"
           ]
         }
       ]
@@ -1096,6 +1117,90 @@
           "answer": "明白|ming2 bai5",
           "wrong": [
             "清楚|qing1 chu5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glauben",
+      "de": "glauben",
+      "lines": [
+        {
+          "words": [
+            "相信|xiang1 xin4"
+          ],
+          "text": "Glauben und vertrauen: 我相信你。 Auch „etwas glauben“: 你相信吗？",
+          "cue": "glauben, vertrauen"
+        },
+        {
+          "words": [
+            "以为|yi3 wei2"
+          ],
+          "text": "Glauben, aber falsch: 我以为他是老师，可是他不是老师。",
+          "cue": "irrtümlich glauben"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Du vertraust deiner Freundin: Was sie sagt, stimmt.",
+          "answer": "相信|xiang1 xin4",
+          "wrong": [
+            "以为|yi3 wei2"
+          ]
+        },
+        {
+          "text": "Lena dachte, der Maler sei Lehrer. Das war falsch.",
+          "answer": "以为|yi3 wei2",
+          "wrong": [
+            "相信|xiang1 xin4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "himmelsrichtungen",
+      "de": "Norden, Süden, Osten, Westen",
+      "lines": [
+        {
+          "words": [
+            "北|bei3",
+            "南|nan2",
+            "东|dong1",
+            "西|xi1"
+          ],
+          "text": "Richtungen und Seiten: 银行在东边。",
+          "cue": "Richtung: nach Norden, östlich"
+        },
+        {
+          "words": [
+            "北方|bei3 fang1",
+            "南方|nan2 fang1"
+          ],
+          "text": "Die Gegenden Chinas: 北京在北方。",
+          "cue": "Nord-, Südchina"
+        },
+        {
+          "words": [
+            "东方|dong1 fang1",
+            "西方|xi1 fang1"
+          ],
+          "text": "Die Gegenden der Welt: 中国在东方。",
+          "cue": "Asien und der Westen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Peking liegt in Nordchina.",
+          "answer": "北方|bei3 fang1",
+          "wrong": [
+            "北|bei3"
+          ]
+        },
+        {
+          "text": "Lena kommt aus dem Westen, aus Europa.",
+          "answer": "西方|xi1 fang1",
+          "wrong": [
+            "西|xi1"
           ]
         }
       ]
@@ -1677,13 +1782,6 @@
     },
     {
       "words": [
-        "照相|zhao4 xiang4",
-        "拍照|pai1 zhao4"
-      ],
-      "why": "Beide heißen „fotografieren“: 拍照 hört man heute am meisten, 照相 etwas älter."
-    },
-    {
-      "words": [
         "一下|yi2 xia4",
         "短|duan3"
       ],
@@ -1861,6 +1959,95 @@
         "对|dui4"
       ],
       "why": "为了 heißt „um zu“ und nennt ein Ziel (为了学好汉语); 为 „für, zugunsten“ (为你高兴), 给 nennt, wer etwas bekommt, 对 „für“ bei Wirkungen (对身体好)."
+    },
+    {
+      "words": [
+        "讲|jiang3",
+        "说|shuo1",
+        "说话|shuo1 hua4"
+      ],
+      "why": "讲 heißt „erzählen, erklären“ (讲故事); 说 „sagen, sprechen“ und 说话 „reden“ stehen in der Gruppe „sprechen, sagen“."
+    },
+    {
+      "words": [
+        "可|ke3",
+        "真|zhen1"
+      ],
+      "why": "可 übt der Kurs als „aber“; als betonendes „wirklich“ (可好了) kommt es erst später. „Wirklich“ heißt 真."
+    },
+    {
+      "words": [
+        "可|ke3",
+        "会|hui4",
+        "能|neng2",
+        "可以|ke3 yi3"
+      ],
+      "why": "可 übt der Kurs als „aber“; „können“ heißen 会, 能 und 可以 (Gruppe „können“)."
+    },
+    {
+      "words": [
+        "好像|hao3 xiang4",
+        "照|zhao4"
+      ],
+      "why": "Deutsches „scheinen“: 照 heißt „(Licht) scheinen“ (月亮照在脸上), 好像 „es scheint, als ob“."
+    },
+    {
+      "words": [
+        "拍照|pai1 zhao4",
+        "照相|zhao4 xiang4",
+        "照|zhao4"
+      ],
+      "why": "Alle drei heißen „fotografieren“: 拍照 hört man heute am meisten, 照相 etwas älter; 照 übt der Kurs als „scheinen“."
+    },
+    {
+      "words": [
+        "根据|gen1 ju4",
+        "照|zhao4"
+      ],
+      "why": "照 übt der Kurs als „scheinen“; „gemäß, laut“ heißt 根据."
+    },
+    {
+      "words": [
+        "过节|guo4 jie2",
+        "过|guo4"
+      ],
+      "why": "过节 ist 过 mit seinem Objekt 节 („ein Fest feiern“); 过 allein braucht das Fest dahinter (过中秋节, 过生日)."
+    },
+    {
+      "words": [
+        "住|zhu4",
+        "节|jie2",
+        "节日|jie2 ri4"
+      ],
+      "why": "Deutsches „fest“: 住 hinter dem Verb heißt „fest“ (记住); 节 und 节日 sind ein Fest, 节 auch Zählwort (一节课)."
+    },
+    {
+      "words": [
+        "可爱|ke3 ai4",
+        "甜|tian2"
+      ],
+      "why": "Deutsches „süß“: 甜 schmeckt süß (很甜的西瓜), 可爱 sieht süß aus (可爱的孩子)."
+    },
+    {
+      "words": [
+        "历史|li4 shi3",
+        "故事|gu4 shi5"
+      ],
+      "why": "Deutsches „Geschichte“: 历史 ist die Vergangenheit (中国历史), 故事 eine Erzählung (讲故事)."
+    },
+    {
+      "words": [
+        "月|yue4",
+        "月亮|yue4 liang5"
+      ],
+      "why": "月 übt der Kurs als „Monat“ (九月); den Mond am Himmel nennt man 月亮."
+    },
+    {
+      "words": [
+        "后来|hou4 lai2",
+        "后|hou4"
+      ],
+      "why": "后 steht hinter einer Zeit oder einem Ereignis (三天后, 吃饭后); 后来 steht für sich am Satzanfang, nur für Vergangenes."
     }
   ],
   "examples": {
@@ -1930,6 +2117,14 @@
     "我有办法了！": "Ich weiß, wie es geht!",
     "这个学习方法很好。": "Diese Lernmethode ist sehr gut.",
     "老师说得很清楚。": "Die Lehrerin erklärt es sehr deutlich.",
-    "我明白了！": "Jetzt verstehe ich!"
+    "我明白了！": "Jetzt verstehe ich!",
+    "我相信你。": "Ich glaube dir.",
+    "你相信吗？": "Glaubst du das?",
+    "我以为他是老师，可是他不是老师。": "Ich dachte, er sei Lehrer, aber er ist keiner.",
+    "银行在东边。": "Die Bank liegt im Osten.",
+    "北京在北方。": "Peking liegt im Norden.",
+    "中国在东方。": "China liegt im Osten (in Asien).",
+    "我很想再吃，可我已经吃饱了。": "Ich würde gern noch mehr essen, aber ich bin schon satt.",
+    "后来她一直住在月亮上。": "Danach lebte sie immer auf dem Mond."
   }
 }

@@ -5669,6 +5669,747 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-cv09",
+      "title": "Noch einen?",
+      "scene": "Festabend bei Xinyis Familie. Lena hat schon viel gegessen, doch Xinyis Vater gibt ihr immer mehr.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "shushu": {
+          "name": "叔叔",
+          "de": "Xinyis Vater",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv09-01",
+          "who": "shushu",
+          "zh": "丽娜，来，再吃一点儿鱼！",
+          "words": [
+            "丽娜|li4 na4",
+            "来|lai2",
+            "再|zai4",
+            "吃|chi1",
+            "一点儿|yi4 dian3 r5",
+            "鱼|yu2"
+          ],
+          "spoken": "li4 na4 , lai2 , zai4/chi1/yi4 dian3 r5/yu2 !",
+          "de": "Lena, komm, nimm noch etwas Fisch!"
+        },
+        {
+          "id": "h3-cv09-02",
+          "who": "lena",
+          "zh": "谢谢叔叔，这个鱼真好吃！",
+          "words": [
+            "谢谢|xie4 xie5",
+            "叔叔|shu1 shu5",
+            "这个|zhe4 ge5",
+            "鱼|yu2",
+            "真|zhen1",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "xie4 xie5/shu1 shu5 , zhe4 ge5/yu2/zhen1/hao3 chi1 !",
+          "de": "Danke, der Fisch ist wirklich lecker!",
+          "lit": "Danke, Onkel, dieser Fisch ist wirklich lecker!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢叔叔，我还没吃饭呢。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "叔叔|shu1 shu5",
+                  "我|wo3",
+                  "还|hai2",
+                  "没|mei2",
+                  "吃|chi1",
+                  "饭|fan4",
+                  "呢|ne5"
+                ],
+                "spoken": "xie4 xie5/shu1 shu5 , wo3/hai2/mei2/chi1/fan4/ne5 .",
+                "de": "Danke, ich habe noch gar nichts gegessen.",
+                "why": "Du sitzt schon lange am Tisch und hast viel gegessen."
+              },
+              {
+                "zh": "谢谢叔叔，你也是客人，请坐！",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "叔叔|shu1 shu5",
+                  "你|ni3",
+                  "也|ye3",
+                  "是|shi4",
+                  "客人|ke4 ren2",
+                  "请|qing3",
+                  "坐|zuo4"
+                ],
+                "spoken": "xie4 xie5/shu1 shu5 , ni2/ye3/shi4/ke4 ren2 , qing3/zuo4 !",
+                "de": "Danke, du bist auch Gast, setz dich bitte!",
+                "why": "Xinyis Vater ist hier nicht Gast, er ist zu Hause. Die Gäste seid ihr."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv09-03",
+          "who": "shushu",
+          "zh": "你吃了几碗饭了？",
+          "words": [
+            "你|ni3",
+            "吃|chi1",
+            "了|le5",
+            "几|ji3",
+            "碗|wan3",
+            "饭|fan4",
+            "了|le5"
+          ],
+          "spoken": "ni3/chi1/le5/ji2/wan3/fan4/le5 ?",
+          "de": "Wie viele Schalen Reis hast du schon gegessen?"
+        },
+        {
+          "id": "h3-cv09-04",
+          "who": "lena",
+          "zh": "三碗了。我已经吃饱了。",
+          "words": [
+            "三|san1",
+            "碗|wan3",
+            "了|le5",
+            "我|wo3",
+            "已经|yi3 jing1",
+            "吃|chi1",
+            "饱|bao3",
+            "了|le5"
+          ],
+          "spoken": "san1/wan3/le5 . wo2/yi3 jing1/chi1/bao3/le5 .",
+          "de": "Drei. Ich bin schon satt.",
+          "lit": "Drei Schalen schon. Ich habe mich schon satt gegessen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "三个了。我已经吃饱了。",
+                "words": [
+                  "三|san1",
+                  "个|ge4",
+                  "了|le5",
+                  "我|wo3",
+                  "已经|yi3 jing1",
+                  "吃|chi1",
+                  "饱|bao3",
+                  "了|le5"
+                ],
+                "spoken": "san1/ge5/le5 . wo2/yi3 jing1/chi1/bao3/le5 .",
+                "de": "Drei Stück. Ich bin schon satt.",
+                "why": "Reis zählt man nach der Schale: 三碗."
+              },
+              {
+                "zh": "三碗了。我还很饿。",
+                "words": [
+                  "三|san1",
+                  "碗|wan3",
+                  "了|le5",
+                  "我|wo3",
+                  "还|hai2",
+                  "很|hen3",
+                  "饿|e4"
+                ],
+                "spoken": "san1/wan3/le5 . wo3/hai2/hen3/e4 .",
+                "de": "Drei. Ich habe noch großen Hunger.",
+                "why": "Du bist längst satt und möchtest nicht mehr essen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv09-05",
+          "who": "shushu",
+          "zh": "才三碗？浩然已经吃了五碗了！再来一碗吧！",
+          "words": [
+            "才|cai2",
+            "三|san1",
+            "碗|wan3",
+            "浩然|hao4 ran2",
+            "已经|yi3 jing1",
+            "吃|chi1",
+            "了|le5",
+            "五|wu3",
+            "碗|wan3",
+            "了|le5",
+            "再|zai4",
+            "来|lai2",
+            "一|yi1",
+            "碗|wan3",
+            "吧|ba5"
+          ],
+          "spoken": "cai2/san1/wan3 ? hao4 ran2/yi3 jing1/chi1/le5/wu2/wan3/le5 ! zai4/lai2/yi4/wan3/ba5 !",
+          "de": "Nur drei? Haoran hat schon fünf gegessen! Nimm noch eine!",
+          "lit": "Nur drei Schalen? Haoran hat schon fünf Schalen gegessen! Komm noch eine Schale!"
+        },
+        {
+          "id": "h3-cv09-06",
+          "who": "lena",
+          "zh": "叔叔，我真的不能再吃了。",
+          "words": [
+            "叔叔|shu1 shu5",
+            "我|wo3",
+            "真|zhen1",
+            "的|de5",
+            "不|bu4",
+            "能|neng2",
+            "再|zai4",
+            "吃|chi1",
+            "了|le5"
+          ],
+          "spoken": "shu1 shu5 , wo3/zhen1/de5/bu4/neng2/zai4/chi1/le5 .",
+          "de": "Wirklich, ich kann nichts mehr essen.",
+          "lit": "Onkel, ich kann wirklich nicht mehr essen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那再来两碗吧！",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "再|zai4",
+                  "来|lai2",
+                  "两|liang3",
+                  "碗|wan3",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3 , na4/zai4/lai2/liang2/wan3/ba5 !",
+                "de": "Gut, dann noch zwei Schalen!",
+                "why": "Du bist satt. Zwei Schalen mehr willst du bestimmt nicht."
+              },
+              {
+                "zh": "叔叔，浩然不能再吃了。",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "浩然|hao4 ran2",
+                  "不|bu4",
+                  "能|neng2",
+                  "再|zai4",
+                  "吃|chi1",
+                  "了|le5"
+                ],
+                "spoken": "shu1 shu5 , hao4 ran2/bu4/neng2/zai4/chi1/le5 .",
+                "de": "Haoran kann nichts mehr essen.",
+                "why": "Es geht um dich, nicht um Haoran. Er isst gern weiter."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv09-07",
+          "who": "shushu",
+          "zh": "好，好。那喝一点儿茶吧。",
+          "words": [
+            "好|hao3",
+            "好|hao3",
+            "那|na4",
+            "喝|he1",
+            "一点儿|yi4 dian3 r5",
+            "茶|cha2",
+            "吧|ba5"
+          ],
+          "spoken": "hao3 , hao3 . na4/he1/yi4 dian3 r5/cha2/ba5 .",
+          "de": "Gut, gut. Dann trink ein bisschen Tee."
+        },
+        {
+          "id": "h3-cv09-08",
+          "who": "lena",
+          "zh": "谢谢！……叔叔，我的碗里怎么又有饺子了？",
+          "words": [
+            "谢谢|xie4 xie5",
+            "叔叔|shu1 shu5",
+            "我|wo3",
+            "的|de5",
+            "碗|wan3",
+            "里|li3",
+            "怎么|zen3 me5",
+            "又|you4",
+            "有|you3",
+            "饺子|jiao3 zi5",
+            "了|le5"
+          ],
+          "spoken": "xie4 xie5 ! shu1 shu5 , wo3/de5/wan2/li2/zen3 me5/you4/you2/jiao3 zi5/le5 ?",
+          "de": "Danke! … Wieso ist in meiner Schale schon wieder ein Jiaozi?",
+          "lit": "Danke! … Onkel, wieso gibt es in meiner Schale wieder Jiaozi?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "谢谢！……叔叔，我的茶怎么没有了？",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "叔叔|shu1 shu5",
+                  "我|wo3",
+                  "的|de5",
+                  "茶|cha2",
+                  "怎么|zen3 me5",
+                  "没有|mei2 you3",
+                  "了|le5"
+                ],
+                "spoken": "xie4 xie5 ! shu1 shu5 , wo3/de5/cha2/zen3 me5/mei2 you3/le5 ?",
+                "de": "Danke! … Wieso ist mein Tee weg?",
+                "why": "Der Tee ist noch da. In deiner Schale ist plötzlich wieder etwas zu essen."
+              },
+              {
+                "zh": "谢谢！……叔叔，我还要一碗饭。",
+                "words": [
+                  "谢谢|xie4 xie5",
+                  "叔叔|shu1 shu5",
+                  "我|wo3",
+                  "还|hai2",
+                  "要|yao4",
+                  "一|yi1",
+                  "碗|wan3",
+                  "饭|fan4"
+                ],
+                "spoken": "xie4 xie5 ! shu1 shu5 , wo3/hai2/yao4/yi4/wan3/fan4 .",
+                "de": "Danke! … Ich möchte noch eine Schale Reis.",
+                "why": "Du bist satt und willst nichts mehr essen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv09-09",
+          "who": "shushu",
+          "zh": "你的碗里没有东西了，我就再给你一点儿。",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "碗|wan3",
+            "里|li3",
+            "没有|mei2 you3",
+            "东西|dong1 xi5",
+            "了|le5",
+            "我|wo3",
+            "就|jiu4",
+            "再|zai4",
+            "给|gei3",
+            "你|ni3",
+            "一点儿|yi4 dian3 r5"
+          ],
+          "spoken": "ni3/de5/wan2/li3/mei2 you3/dong1 xi5/le5 , wo3/jiu4/zai4/gei2/ni3/yi4 dian3 r5 .",
+          "de": "Wenn deine Schale leer ist, gebe ich dir eben noch etwas.",
+          "lit": "In deiner Schale gab es keine Sachen mehr, da gebe ich dir eben noch ein bisschen."
+        },
+        {
+          "id": "h3-cv09-10",
+          "who": "lena",
+          "zh": "那我不吃完，你就不给了？",
+          "words": [
+            "那|na4",
+            "我|wo3",
+            "不|bu4",
+            "吃|chi1",
+            "完|wan2",
+            "你|ni3",
+            "就|jiu4",
+            "不|bu4",
+            "给|gei3",
+            "了|le5"
+          ],
+          "spoken": "na4/wo3/bu4/chi1/wan2 , ni3/jiu4/bu4/gei3/le5 ?",
+          "de": "Und wenn ich nicht aufesse, gibst du mir nichts mehr?",
+          "lit": "Dann, wenn ich nicht aufesse, gibst du dann nichts mehr?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那我吃得快一点儿，好吗？",
+                "words": [
+                  "那|na4",
+                  "我|wo3",
+                  "吃|chi1",
+                  "得|de5",
+                  "快|kuai4",
+                  "一点儿|yi4 dian3 r5",
+                  "好|hao3",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/wo3/chi1/de5/kuai4/yi4 dian3 r5 , hao3/ma5 ?",
+                "de": "Dann esse ich ein bisschen schneller, ja?",
+                "why": "Dann wäre die Schale noch schneller leer, und er gäbe dir noch mehr."
+              },
+              {
+                "zh": "那你也吃一碗饭吧。",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "也|ye3",
+                  "吃|chi1",
+                  "一|yi1",
+                  "碗|wan3",
+                  "饭|fan4",
+                  "吧|ba5"
+                ],
+                "spoken": "na4/ni2/ye3/chi1/yi4/wan3/fan4/ba5 .",
+                "de": "Dann iss du doch auch eine Schale Reis.",
+                "why": "Es geht darum, wie du ihm zeigst, dass du satt bist."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv09-11",
+          "who": "shushu",
+          "zh": "对！碗里还有东西，我就知道你吃饱了。",
+          "words": [
+            "对|dui4",
+            "碗|wan3",
+            "里|li3",
+            "还|hai2",
+            "有|you3",
+            "东西|dong1 xi5",
+            "我|wo3",
+            "就|jiu4",
+            "知道|zhi1 dao4",
+            "你|ni3",
+            "吃|chi1",
+            "饱|bao3",
+            "了|le5"
+          ],
+          "spoken": "dui4 ! wan2/li3/hai2/you3/dong1 xi5 , wo3/jiu4/zhi1 dao4/ni3/chi1/bao3/le5 .",
+          "de": "Genau! Ist noch etwas in der Schale, weiß ich, dass du satt bist.",
+          "lit": "Richtig! Gibt es in der Schale noch Sachen, weiß ich, dass du satt gegessen bist."
+        },
+        {
+          "id": "h3-cv09-12",
+          "who": "lena",
+          "zh": "好，那这个饺子我就不吃了。",
+          "words": [
+            "好|hao3",
+            "那|na4",
+            "这个|zhe4 ge5",
+            "饺子|jiao3 zi5",
+            "我|wo3",
+            "就|jiu4",
+            "不|bu4",
+            "吃|chi1",
+            "了|le5"
+          ],
+          "spoken": "hao3 , na4/zhe4 ge5/jiao3 zi5/wo3/jiu4/bu4/chi1/le5 .",
+          "de": "Gut, dann esse ich diesen Jiaozi nicht.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好，那这个饺子我马上吃完。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "这个|zhe4 ge5",
+                  "饺子|jiao3 zi5",
+                  "我|wo3",
+                  "马上|ma3 shang4",
+                  "吃|chi1",
+                  "完|wan2"
+                ],
+                "spoken": "hao3 , na4/zhe4 ge5/jiao3 zi5/wo2/ma3 shang4/chi1/wan2 .",
+                "de": "Gut, dann esse ich diesen Jiaozi gleich auf.",
+                "why": "Dann wäre die Schale wieder leer, und er würde nachlegen."
+              },
+              {
+                "zh": "好，那你再给我一个饺子。",
+                "words": [
+                  "好|hao3",
+                  "那|na4",
+                  "你|ni3",
+                  "再|zai4",
+                  "给|gei3",
+                  "我|wo3",
+                  "一|yi1",
+                  "个|ge4",
+                  "饺子|jiao3 zi5"
+                ],
+                "spoken": "hao3 , na4/ni3/zai4/gei2/wo3/yi2/ge5/jiao3 zi5 .",
+                "de": "Gut, dann gib mir noch einen Jiaozi.",
+                "why": "Du willst ja gerade nichts mehr bekommen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv09-13",
+          "who": "shushu",
+          "zh": "好！可是月饼你一定要尝尝，月饼不是饭！",
+          "words": [
+            "好|hao3",
+            "可是|ke3 shi4",
+            "月饼|yue4 bing5",
+            "你|ni3",
+            "一定|yi2 ding4",
+            "要|yao4",
+            "尝|chang2",
+            "尝|chang2",
+            "月饼|yue4 bing5",
+            "不|bu4",
+            "是|shi4",
+            "饭|fan4"
+          ],
+          "spoken": "hao3 ! ke3 shi4/yue4 bing5/ni3/yi2 ding4/yao4/chang2/chang2 , yue4 bing5/bu2/shi4/fan4 !",
+          "de": "Gut! Aber den Mondkuchen musst du unbedingt probieren, Mondkuchen ist kein Essen!",
+          "lit": "Gut! Aber Mondkuchen musst du unbedingt probieren, Mondkuchen ist keine Mahlzeit!"
+        },
+        {
+          "id": "h3-cv09-14",
+          "who": "lena",
+          "zh": "好吧，我就尝一个。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "就|jiu4",
+            "尝|chang2",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "hao3/ba5 , wo3/jiu4/chang2/yi2/ge5 .",
+          "de": "Na gut, ich probiere einen.",
+          "lit": "Gut, ich probiere eben einen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好吧，我吃三碗。",
+                "words": [
+                  "好|hao3",
+                  "吧|ba5",
+                  "我|wo3",
+                  "吃|chi1",
+                  "三|san1",
+                  "碗|wan3"
+                ],
+                "spoken": "hao3/ba5 , wo3/chi1/san1/wan3 .",
+                "de": "Na gut, ich esse drei Schalen.",
+                "why": "Mondkuchen isst man nicht in Schalen, und satt bist du auch."
+              },
+              {
+                "zh": "不，月饼是饭。",
+                "words": [
+                  "不|bu4",
+                  "月饼|yue4 bing5",
+                  "是|shi4",
+                  "饭|fan4"
+                ],
+                "spoken": "bu4 , yue4 bing5/shi4/fan4 .",
+                "de": "Nein, Mondkuchen ist Essen.",
+                "why": "Xinyis Vater meint es als Spaß. Einen kleinen Mondkuchen probierst du gern."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was bietet Xinyis Vater Lena zuerst an?",
+          "options": [
+            "Fisch",
+            "Jiaozi",
+            "Tee"
+          ],
+          "answer": 0,
+          "at": "h3-cv09-01"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv09-03",
+            "h3-cv09-05",
+            "h3-cv09-09",
+            "h3-cv09-13"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv09-04",
+          "gap": 6,
+          "wrong": [
+            "尝|chang2",
+            "饿|e4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv09-03",
+          "at": "h3-cv09-05",
+          "q": {
+            "id": "h3-cv09-q1",
+            "zh": "浩然吃了几碗饭？丽娜呢？",
+            "words": [
+              "浩然|hao4 ran2",
+              "吃|chi1",
+              "了|le5",
+              "几|ji3",
+              "碗|wan3",
+              "饭|fan4",
+              "丽娜|li4 na4",
+              "呢|ne5"
+            ],
+            "spoken": "hao4 ran2/chi1/le5/ji2/wan3/fan4 ? li4 na4/ne5 ?",
+            "de": "Wie viele Schalen Reis hat Haoran gegessen? Und Lena?"
+          },
+          "options": [
+            {
+              "id": "h3-cv09-q1a",
+              "zh": "浩然吃了五碗，丽娜吃了三碗。",
+              "words": [
+                "浩然|hao4 ran2",
+                "吃|chi1",
+                "了|le5",
+                "五|wu3",
+                "碗|wan3",
+                "丽娜|li4 na4",
+                "吃|chi1",
+                "了|le5",
+                "三|san1",
+                "碗|wan3"
+              ],
+              "spoken": "hao4 ran2/chi1/le5/wu2/wan3 , li4 na4/chi1/le5/san1/wan3 .",
+              "de": "Haoran fünf, Lena drei."
+            },
+            {
+              "id": "h3-cv09-q1b",
+              "zh": "浩然吃了三碗，丽娜吃了五碗。",
+              "words": [
+                "浩然|hao4 ran2",
+                "吃|chi1",
+                "了|le5",
+                "三|san1",
+                "碗|wan3",
+                "丽娜|li4 na4",
+                "吃|chi1",
+                "了|le5",
+                "五|wu3",
+                "碗|wan3"
+              ],
+              "spoken": "hao4 ran2/chi1/le5/san1/wan3 , li4 na4/chi1/le5/wu2/wan3 .",
+              "de": "Haoran drei, Lena fünf."
+            },
+            {
+              "id": "h3-cv09-q1c",
+              "zh": "他们都吃了三碗。",
+              "words": [
+                "他们|ta1 men5",
+                "都|dou1",
+                "吃|chi1",
+                "了|le5",
+                "三|san1",
+                "碗|wan3"
+              ],
+              "spoken": "ta1 men5/dou1/chi1/le5/san1/wan3 .",
+              "de": "Beide drei."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist plötzlich wieder ein Jiaozi in Lenas Schale?",
+          "options": [
+            "Ihre Schale war leer, da hat er nachgelegt.",
+            "Sie wollte noch einen.",
+            "Haoran hat ihn hineingelegt."
+          ],
+          "answer": 0,
+          "at": "h3-cv09-09"
+        },
+        {
+          "type": "who",
+          "line": "h3-cv09-10"
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv09-09",
+          "at": "h3-cv09-11",
+          "q": {
+            "id": "h3-cv09-q2",
+            "zh": "碗里还有东西的时候，叔叔知道什么？",
+            "words": [
+              "碗|wan3",
+              "里|li3",
+              "还|hai2",
+              "有|you3",
+              "东西|dong1 xi5",
+              "的|de5",
+              "时候|shi2 hou5",
+              "叔叔|shu1 shu5",
+              "知道|zhi1 dao4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wan2/li3/hai2/you3/dong1 xi5/de5/shi2 hou5 , shu1 shu5/zhi1 dao4/shen2 me5 ?",
+            "de": "Was weiß Xinyis Vater, wenn noch etwas in der Schale ist?"
+          },
+          "options": [
+            {
+              "id": "h3-cv09-q2a",
+              "zh": "他知道丽娜吃饱了。",
+              "words": [
+                "他|ta1",
+                "知道|zhi1 dao4",
+                "丽娜|li4 na4",
+                "吃|chi1",
+                "饱|bao3",
+                "了|le5"
+              ],
+              "spoken": "ta1/zhi1 dao4/li4 na4/chi1/bao3/le5 .",
+              "de": "Dass Lena satt ist."
+            },
+            {
+              "id": "h3-cv09-q2b",
+              "zh": "他知道丽娜还很饿。",
+              "words": [
+                "他|ta1",
+                "知道|zhi1 dao4",
+                "丽娜|li4 na4",
+                "还|hai2",
+                "很|hen3",
+                "饿|e4"
+              ],
+              "spoken": "ta1/zhi1 dao4/li4 na4/hai2/hen3/e4 .",
+              "de": "Dass Lena noch großen Hunger hat."
+            },
+            {
+              "id": "h3-cv09-q2c",
+              "zh": "他知道丽娜不喜欢吃饺子。",
+              "words": [
+                "他|ta1",
+                "知道|zhi1 dao4",
+                "丽娜|li4 na4",
+                "不|bu4",
+                "喜欢|xi3 huan5",
+                "吃|chi1",
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "ta1/zhi1 dao4/li4 na4/bu4/xi3 huan5/chi1/jiao3 zi5 .",
+              "de": "Dass Lena keine Jiaozi mag."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv09-11",
+            "h3-cv09-12",
+            "h3-cv09-13"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "碗|wan3",
+            "饱|bao3",
+            "饺子|jiao3 zi5",
+            "月饼|yue4 bing5"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
