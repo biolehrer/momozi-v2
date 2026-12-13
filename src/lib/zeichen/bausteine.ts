@@ -110,6 +110,7 @@ export function bausteineInWord(
 /** Zeile zur Stelle eines Bausteins auf seiner Seite */
 export const PLACE_TEXT: Readonly<Record<BausteinPlace, string>> = {
   links: 'Steht links im Zeichen.',
+  rechts: 'Steht rechts im Zeichen.',
   oben: 'Steht oben im Zeichen.',
   unten: 'Steht unten im Zeichen.',
   'links unten': 'Umschließt den Rest des Zeichens von links unten.',

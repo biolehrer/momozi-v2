@@ -156,12 +156,12 @@ describe('Angaben für die Seite „Bausteine“', () => {
 
   it('findet fehlende, fremde und doppelte Bausteine, falsches Pinyin, unbekannte Stelle, Strichdaten', () => {
     const r = info([
-      { part: '氵', full: '水', fullPinyin: 'shui4', place: 'rechts' },
+      { part: '氵', full: '水', fullPinyin: 'shui4', place: 'mitte' },
       { part: '氵' },
       { part: '⻊', full: '足' },
     ])
     expect(r).toContain('i.json 氵: steht zweimal in der Datei')
-    expect(r).toContain('i.json 氵: place ist eins von links, oben, unten, links unten, links oben, außen')
+    expect(r).toContain('i.json 氵: place ist eins von links, rechts, oben, unten, links unten, links oben, außen')
     expect(r.some((p) => p.startsWith('i.json 氵 full:'))).toBe(true)
     expect(r).toContain('i.json ⻊: kein Baustein einer Stufe (content/hskN/bausteine.json)')
     expect(r).toContain('i.json ⻊: keine Strichdaten, die App kann ihn nicht zeichnen')

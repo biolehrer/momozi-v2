@@ -118,10 +118,48 @@
       "hide": [0, 1]
     },
     {
+      "char": "刚",
+      "part": "刂",
+      "place": "right",
+      "hide": [4, 5],
+      "noMeaning": true
+    },
+    {
       "char": "初",
       "part": "衤",
       "place": "left",
       "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "别",
+      "part": "刂",
+      "place": "right",
+      "hide": [5, 6]
+    },
+    {
+      "char": "刮",
+      "part": "刂",
+      "place": "right",
+      "hide": [6, 7]
+    },
+    {
+      "char": "到",
+      "part": "刂",
+      "place": "right",
+      "hide": [6, 7],
+      "noMeaning": true
+    },
+    {
+      "char": "刷",
+      "part": "刂",
+      "place": "right",
+      "hide": [6, 7]
+    },
+    {
+      "char": "刻",
+      "part": "刂",
+      "place": "right",
+      "hide": [6, 7]
     },
     {
       "char": "加",
@@ -836,6 +874,73 @@
       "hide": [5, 6, 7]
     },
     {
+      "char": "笑",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5],
+      "noMeaning": true
+    },
+    {
+      "char": "笔",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "第",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "等",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5],
+      "noMeaning": true
+    },
+    {
+      "char": "答",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5],
+      "noMeaning": true
+    },
+    {
+      "char": "筷",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "简",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5],
+      "noMeaning": true
+    },
+    {
+      "char": "算",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "箱",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "char": "篮",
+      "part": "⺮",
+      "place": "top",
+      "hide": [0, 1, 2, 3, 4, 5],
+      "forms": {
+        "艹": "蓝"
+      }
+    },
+    {
       "char": "级",
       "part": "纟",
       "place": "left",
@@ -1024,6 +1129,25 @@
       "place": "bottom",
       "hide": [5, 6, 7, 8],
       "noMeaning": true
+    },
+    {
+      "char": "须",
+      "part": "页",
+      "place": "right",
+      "hide": [3, 4, 5, 6, 7, 8],
+      "noMeaning": true
+    },
+    {
+      "char": "顾",
+      "part": "页",
+      "place": "right",
+      "hide": [4, 5, 6, 7, 8, 9]
+    },
+    {
+      "char": "颜",
+      "part": "页",
+      "place": "right",
+      "hide": [9, 10, 11, 12, 13, 14]
     },
     {
       "char": "饮",

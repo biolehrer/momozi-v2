@@ -263,6 +263,11 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Rund um die Wohnanlage: Die Uni liegt südlich der Wohnanlage, dazwischen erst der Supermarkt, dann die Bank; die U-Bahn-Station liegt südöstlich. Auf dem Weg zur Uni kommt man an zwei Kreuzungen vorbei. Zur Bank geht man zu Fuß, Bus oder Taxi braucht man nicht.
 - Lenas Rad ist eines Tages vor dem Supermarkt verschwunden. Wer es genommen hat, erzählt erst die Geschichte nach Lektion 8: Haoran, weil seines kaputt war.
 - Herr Wang (王叔叔) kommt aus dem Nordosten Chinas (东北).
+- Rolle 3 (Juni): Haoran arbeitet in einem Büro im 八层, der Sitzungsraum ist im 三层. Sein Chef (经理) ist ein Mann und hat in den Sätzen keinen Namen. Der ältere Kollege 老李 ist ein alter Freund des Chefs und spielt gut Basketball. 老李 und der Chef nennen Haoran 小刘.
+- Normalerweise ist Haoran um halb neun im Büro. An einem Montag ist um Viertel nach neun Sitzung, und er kommt eine Viertelstunde zu spät; der Chef war schon um halb acht da, 老李 um acht. Mittags schläft Haoran normalerweise ein bisschen im Büro, 老李 auf seinem Stuhl.
+- Haorans Computer im Büro ist alt und geht eines Tages nicht an. Die E-Mail an den Chef schickt er mit dem Handy, aber an die falsche Adresse.
+- Die Sitzungen sind zu lang. Haorans Idee: alle Stühle aus dem Sitzungsraum holen. Der Chef beschließt, dass am nächsten Montag keiner sitzt, und die Sitzung ist nach zwanzig Minuten vorbei.
+- Im Juli will Haoran mit Lena und Xinyi verreisen, Xinyi hat dann Ferien. Haoran bittet um Urlaub; was der Chef sagt, erzählt erst die Geschichte nach Lektion 13, wohin die Reise geht, Rolle 6.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |

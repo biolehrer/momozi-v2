@@ -54,7 +54,8 @@ function timeUnits(c: readonly string[], i: number): number[] {
         if (c[k] === '半') k++
         else {
           const m = num(k)
-          k = m > k && c[m] === '分' ? m + 1 : m
+          // Minuten (十分) oder Viertelstunden (一刻, 三刻)
+          k = m > k && ['分', '刻'].includes(c[m]) ? m + 1 : m
         }
         j = k
       } else if (c[n] === '月') {
