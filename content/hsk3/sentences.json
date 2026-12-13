@@ -3491,6 +3491,2850 @@
       "spoken": "mao1/hai2/bu4/xi2 guan4/xin1/jia1 .",
       "de": "Die Katze hat sich noch nicht an das neue Zuhause gewöhnt.",
       "of": "h3-l05-s40"
+    },
+    {
+      "id": "h3-l06-s01",
+      "zh": "我要去银行。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "去|qu4",
+        "银行|yin2 hang2"
+      ],
+      "spoken": "wo3/yao4/qu4/yin2 hang2 .",
+      "de": "Ich muss zur Bank."
+    },
+    {
+      "id": "h3-l06-s02",
+      "zh": "我想办一张银行卡。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "办|ban4",
+        "一|yi1",
+        "张|zhang1",
+        "银行卡|yin2 hang2 ka3"
+      ],
+      "spoken": "wo2/xiang3/ban4/yi4/zhang1/yin2 hang2 ka3 .",
+      "de": "Ich möchte eine Bankkarte beantragen."
+    },
+    {
+      "id": "h3-l06-s03",
+      "zh": "您的手机号码是多少？",
+      "words": [
+        "您|nin2",
+        "的|de5",
+        "手机|shou3 ji1",
+        "号码|hao4 ma3",
+        "是|shi4",
+        "多少|duo1 shao5"
+      ],
+      "spoken": "nin2/de5/shou3 ji1/hao4 ma3/shi4/duo1 shao5 ?",
+      "de": "Wie lautet Ihre Handynummer?"
+    },
+    {
+      "id": "h3-l06-s04",
+      "zh": "银行几点开门？",
+      "words": [
+        "银行|yin2 hang2",
+        "几|ji3",
+        "点|dian3",
+        "开|kai1",
+        "门|men2"
+      ],
+      "spoken": "yin2 hang2/ji2/dian3/kai1/men2 ?",
+      "de": "Wann macht die Bank auf?"
+    },
+    {
+      "id": "h3-l06-s05",
+      "zh": "小区附近有银行吗？",
+      "words": [
+        "小区|xiao3 qu1",
+        "附近|fu4 jin4",
+        "有|you3",
+        "银行|yin2 hang2",
+        "吗|ma5"
+      ],
+      "spoken": "xiao3 qu1/fu4 jin4/you3/yin2 hang2/ma5 ?",
+      "de": "Gibt es in der Nähe der Wohnanlage eine Bank?"
+    },
+    {
+      "id": "h3-l06-s06",
+      "zh": "办银行卡要有护照。",
+      "words": [
+        "办|ban4",
+        "银行卡|yin2 hang2 ka3",
+        "要|yao4",
+        "有|you3",
+        "护照|hu4 zhao4"
+      ],
+      "spoken": "ban4/yin2 hang2 ka3/yao4/you3/hu4 zhao4 .",
+      "de": "Für eine Bankkarte braucht man einen Pass."
+    },
+    {
+      "id": "h3-l06-s07",
+      "zh": "这是我的电话号码。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "的|de5",
+        "电话|dian4 hua4",
+        "号码|hao4 ma3"
+      ],
+      "spoken": "zhe4/shi4/wo3/de5/dian4 hua4/hao4 ma3 .",
+      "de": "Das ist meine Telefonnummer."
+    },
+    {
+      "id": "h3-l06-v01",
+      "zh": "你的手机号码是多少？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "号码|hao4 ma3",
+        "是|shi4",
+        "多少|duo1 shao5"
+      ],
+      "spoken": "ni3/de5/shou3 ji1/hao4 ma3/shi4/duo1 shao5 ?",
+      "de": "Wie ist deine Handynummer?",
+      "of": "h3-l06-s03"
+    },
+    {
+      "id": "h3-l06-v02",
+      "zh": "银行几点关门？",
+      "words": [
+        "银行|yin2 hang2",
+        "几|ji3",
+        "点|dian3",
+        "关|guan1",
+        "门|men2"
+      ],
+      "spoken": "yin2 hang2/ji2/dian3/guan1/men2 ?",
+      "de": "Wann macht die Bank zu?",
+      "of": "h3-l06-s04"
+    },
+    {
+      "id": "h3-l06-s08",
+      "zh": "可以用信用卡吗？",
+      "words": [
+        "可以|ke3 yi3",
+        "用|yong4",
+        "信用卡|xin4 yong4 ka3",
+        "吗|ma5"
+      ],
+      "spoken": "ke2 yi3/yong4/xin4 yong4 ka3/ma5 ?",
+      "de": "Geht es mit Kreditkarte?"
+    },
+    {
+      "id": "h3-l06-s09",
+      "zh": "这张卡怎么用？",
+      "words": [
+        "这|zhe4",
+        "张|zhang1",
+        "卡|ka3",
+        "怎么|zen3 me5",
+        "用|yong4"
+      ],
+      "spoken": "zhe4/zhang1/ka2/zen3 me5/yong4 ?",
+      "de": "Wie benutzt man diese Karte?"
+    },
+    {
+      "id": "h3-l06-s10",
+      "zh": "我没有信用卡。",
+      "words": [
+        "我|wo3",
+        "没有|mei2 you3",
+        "信用卡|xin4 yong4 ka3"
+      ],
+      "spoken": "wo3/mei2 you3/xin4 yong4 ka3 .",
+      "de": "Ich habe keine Kreditkarte."
+    },
+    {
+      "id": "h3-l06-s11",
+      "zh": "我用手机买东西。",
+      "words": [
+        "我|wo3",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "买|mai3",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "wo3/yong4/shou3 ji1/mai3/dong1 xi5 .",
+      "de": "Ich kaufe mit dem Handy ein."
+    },
+    {
+      "id": "h3-l06-s12",
+      "zh": "你的卡在哪儿？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "卡|ka3",
+        "在|zai4",
+        "哪儿|na3 r5"
+      ],
+      "spoken": "ni3/de5/ka3/zai4/na3 r5 ?",
+      "de": "Wo ist deine Karte?"
+    },
+    {
+      "id": "h3-l06-s13",
+      "zh": "浩然用手机打车。",
+      "words": [
+        "浩然|hao4 ran2",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "打车|da3 che1"
+      ],
+      "spoken": "hao4 ran2/yong4/shou3 ji1/da3 che1 .",
+      "de": "Haoran bestellt ein Taxi mit dem Handy."
+    },
+    {
+      "id": "h3-l06-s14",
+      "zh": "我可以用一下您的笔吗？",
+      "words": [
+        "我|wo3",
+        "可以|ke3 yi3",
+        "用|yong4",
+        "一下|yi2 xia4",
+        "您|nin2",
+        "的|de5",
+        "笔|bi3",
+        "吗|ma5"
+      ],
+      "spoken": "wo2/ke2 yi3/yong4/yi2 xia4/nin2/de5/bi3/ma5 ?",
+      "de": "Darf ich kurz Ihren Stift benutzen?"
+    },
+    {
+      "id": "h3-l06-s15",
+      "zh": "这张卡是新的。",
+      "words": [
+        "这|zhe4",
+        "张|zhang1",
+        "卡|ka3",
+        "是|shi4",
+        "新|xin1",
+        "的|de5"
+      ],
+      "spoken": "zhe4/zhang1/ka3/shi4/xin1/de5 .",
+      "de": "Diese Karte ist neu."
+    },
+    {
+      "id": "h3-l06-v03",
+      "zh": "这个怎么用？",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "怎么|zen3 me5",
+        "用|yong4"
+      ],
+      "spoken": "zhe4/ge5/zen3 me5/yong4 ?",
+      "de": "Wie benutzt man das?",
+      "of": "h3-l06-s09"
+    },
+    {
+      "id": "h3-l06-v04",
+      "zh": "我用手机买票。",
+      "words": [
+        "我|wo3",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "买|mai3",
+        "票|piao4"
+      ],
+      "spoken": "wo3/yong4/shou3 ji1/mai3/piao4 .",
+      "de": "Ich kaufe die Fahrkarte mit dem Handy.",
+      "of": "h3-l06-s11"
+    },
+    {
+      "id": "h3-l06-s16",
+      "zh": "您不用等。",
+      "words": [
+        "您|nin2",
+        "不用|bu2 yong4",
+        "等|deng3"
+      ],
+      "spoken": "nin2/bu2 yong4/deng3 .",
+      "de": "Sie brauchen nicht zu warten."
+    },
+    {
+      "id": "h3-l06-s17",
+      "zh": "不用了，谢谢！",
+      "words": [
+        "不用|bu2 yong4",
+        "了|le5",
+        "谢谢|xie4 xie5"
+      ],
+      "spoken": "bu2 yong4/le5 , xie4 xie5 !",
+      "de": "Nicht nötig, danke!"
+    },
+    {
+      "id": "h3-l06-s18",
+      "zh": "明天我不用上课。",
+      "words": [
+        "明天|ming2 tian1",
+        "我|wo3",
+        "不用|bu2 yong4",
+        "上课|shang4 ke4"
+      ],
+      "spoken": "ming2 tian1/wo3/bu2 yong4/shang4 ke4 .",
+      "de": "Morgen muss ich nicht in den Unterricht.",
+      "alt": [
+        "我明天不用上课。"
+      ]
+    },
+    {
+      "id": "h3-l06-s19",
+      "zh": "你不用帮我。",
+      "words": [
+        "你|ni3",
+        "不用|bu2 yong4",
+        "帮|bang1",
+        "我|wo3"
+      ],
+      "spoken": "ni3/bu2 yong4/bang1/wo3 .",
+      "de": "Du musst mir nicht helfen."
+    },
+    {
+      "id": "h3-l06-s20",
+      "zh": "这儿不用写。",
+      "words": [
+        "这儿|zhe4 r5",
+        "不用|bu2 yong4",
+        "写|xie3"
+      ],
+      "spoken": "zhe4 r5/bu2 yong4/xie3 .",
+      "de": "Hier musst du nichts schreiben."
+    },
+    {
+      "id": "h3-l06-s21",
+      "zh": "你不用给我钱。",
+      "words": [
+        "你|ni3",
+        "不用|bu2 yong4",
+        "给|gei3",
+        "我|wo3",
+        "钱|qian2"
+      ],
+      "spoken": "ni3/bu2 yong4/gei2/wo3/qian2 .",
+      "de": "Du musst mir kein Geld geben."
+    },
+    {
+      "id": "h3-l06-s22",
+      "zh": "我们不用走楼梯。",
+      "words": [
+        "我们|wo3 men5",
+        "不用|bu2 yong4",
+        "走|zou3",
+        "楼梯|lou2 ti1"
+      ],
+      "spoken": "wo3 men5/bu2 yong4/zou3/lou2 ti1 .",
+      "de": "Wir müssen nicht die Treppe nehmen."
+    },
+    {
+      "id": "h3-l06-v05",
+      "zh": "你不用等我。",
+      "words": [
+        "你|ni3",
+        "不用|bu2 yong4",
+        "等|deng3",
+        "我|wo3"
+      ],
+      "spoken": "ni3/bu2 yong4/deng2/wo3 .",
+      "de": "Du brauchst nicht auf mich zu warten.",
+      "of": "h3-l06-s16"
+    },
+    {
+      "id": "h3-l06-v06",
+      "zh": "明天我不用上班。",
+      "words": [
+        "明天|ming2 tian1",
+        "我|wo3",
+        "不用|bu2 yong4",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "ming2 tian1/wo3/bu2 yong4/shang4 ban1 .",
+      "de": "Morgen muss ich nicht arbeiten.",
+      "alt": [
+        "我明天不用上班。"
+      ],
+      "of": "h3-l06-s18"
+    },
+    {
+      "id": "h3-l06-s23",
+      "zh": "在中国，买东西可以用手机。",
+      "words": [
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "买|mai3",
+        "东西|dong1 xi5",
+        "可以|ke3 yi3",
+        "用|yong4",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "zai4/zhong1 guo2 , mai3/dong1 xi5/ke2 yi3/yong4/shou3 ji1 .",
+      "de": "In China kann man mit dem Handy einkaufen."
+    },
+    {
+      "id": "h3-l06-s24",
+      "zh": "你有中国的银行卡吗？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "中国|zhong1 guo2",
+        "的|de5",
+        "银行卡|yin2 hang2 ka3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/you3/zhong1 guo2/de5/yin2 hang2 ka3/ma5 ?",
+      "de": "Hast du eine chinesische Bankkarte?"
+    },
+    {
+      "id": "h3-l06-s25",
+      "zh": "没有银行卡，很不方便。",
+      "words": [
+        "没有|mei2 you3",
+        "银行卡|yin2 hang2 ka3",
+        "很|hen3",
+        "不|bu4",
+        "方便|fang1 bian4"
+      ],
+      "spoken": "mei2 you3/yin2 hang2 ka3 , hen3/bu4/fang1 bian4 .",
+      "de": "Ohne Bankkarte ist es sehr unpraktisch."
+    },
+    {
+      "id": "h3-l06-s26",
+      "zh": "我也想用手机买东西。",
+      "words": [
+        "我|wo3",
+        "也|ye3",
+        "想|xiang3",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "买|mai3",
+        "东西|dong1 xi5"
+      ],
+      "spoken": "wo2/ye2/xiang3/yong4/shou3 ji1/mai3/dong1 xi5 .",
+      "de": "Ich möchte auch mit dem Handy einkaufen."
+    },
+    {
+      "id": "h3-l06-s27",
+      "zh": "浩然每天用手机买早饭。",
+      "words": [
+        "浩然|hao4 ran2",
+        "每|mei3",
+        "天|tian1",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "买|mai3",
+        "早饭|zao3 fan4"
+      ],
+      "spoken": "hao4 ran2/mei3/tian1/yong4/shou3 ji1/mai2/zao3 fan4 .",
+      "de": "Haoran kauft sein Frühstück jeden Tag mit dem Handy.",
+      "alt": [
+        "每天浩然用手机买早饭。"
+      ]
+    },
+    {
+      "id": "h3-l06-s28",
+      "zh": "我的手机号码也要写吗？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "号码|hao4 ma3",
+        "也|ye3",
+        "要|yao4",
+        "写|xie3",
+        "吗|ma5"
+      ],
+      "spoken": "wo3/de5/shou3 ji1/hao4 ma2/ye3/yao4/xie3/ma5 ?",
+      "de": "Muss ich auch meine Handynummer aufschreiben?"
+    },
+    {
+      "id": "h3-l06-v07",
+      "zh": "你有德国的银行卡吗？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "德国|de2 guo2",
+        "的|de5",
+        "银行卡|yin2 hang2 ka3",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/you3/de2 guo2/de5/yin2 hang2 ka3/ma5 ?",
+      "de": "Hast du eine deutsche Bankkarte?",
+      "of": "h3-l06-s24"
+    },
+    {
+      "id": "h3-l06-v08",
+      "zh": "在德国，买东西也可以用手机。",
+      "words": [
+        "在|zai4",
+        "德国|de2 guo2",
+        "买|mai3",
+        "东西|dong1 xi5",
+        "也|ye3",
+        "可以|ke3 yi3",
+        "用|yong4",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "zai4/de2 guo2 , mai3/dong1 xi5/ye2/ke2 yi3/yong4/shou3 ji1 .",
+      "de": "Auch in Deutschland kann man mit dem Handy einkaufen.",
+      "of": "h3-l06-s23"
+    },
+    {
+      "id": "h3-l06-s29",
+      "zh": "请记住您的密码。",
+      "words": [
+        "请|qing3",
+        "记|ji4",
+        "住|zhu4",
+        "您|nin2",
+        "的|de5",
+        "密码|mi4 ma3"
+      ],
+      "spoken": "qing3/ji4/zhu4/nin2/de5/mi4 ma3 .",
+      "de": "Bitte merken Sie sich Ihre PIN."
+    },
+    {
+      "id": "h3-l06-s30",
+      "zh": "我拿到银行卡了！",
+      "words": [
+        "我|wo3",
+        "拿|na2",
+        "到|dao4",
+        "银行卡|yin2 hang2 ka3",
+        "了|le5"
+      ],
+      "spoken": "wo3/na2/dao4/yin2 hang2 ka3/le5 !",
+      "de": "Ich habe die Bankkarte bekommen!"
+    },
+    {
+      "id": "h3-l06-s31",
+      "zh": "你找到银行了吗？",
+      "words": [
+        "你|ni3",
+        "找|zhao3",
+        "到|dao4",
+        "银行|yin2 hang2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/zhao3/dao4/yin2 hang2/le5/ma5 ?",
+      "de": "Hast du die Bank gefunden?"
+    },
+    {
+      "id": "h3-l06-s32",
+      "zh": "他的名字我没记住。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "名字|ming2 zi5",
+        "我|wo3",
+        "没|mei2",
+        "记|ji4",
+        "住|zhu4"
+      ],
+      "spoken": "ta1/de5/ming2 zi5/wo3/mei2/ji4/zhu4 .",
+      "de": "Seinen Namen habe ich mir nicht gemerkt."
+    },
+    {
+      "id": "h3-l06-s33",
+      "zh": "我记一下你的号码。",
+      "words": [
+        "我|wo3",
+        "记|ji4",
+        "一下|yi2 xia4",
+        "你|ni3",
+        "的|de5",
+        "号码|hao4 ma3"
+      ],
+      "spoken": "wo3/ji4/yi2 xia4/ni3/de5/hao4 ma3 .",
+      "de": "Ich schreibe mir kurz deine Nummer auf."
+    },
+    {
+      "id": "h3-l06-s34",
+      "zh": "密码我记住了。",
+      "words": [
+        "密码|mi4 ma3",
+        "我|wo3",
+        "记|ji4",
+        "住|zhu4",
+        "了|le5"
+      ],
+      "spoken": "mi4 ma2/wo3/ji4/zhu4/le5 .",
+      "de": "Die PIN habe ich mir gemerkt."
+    },
+    {
+      "id": "h3-l06-s35",
+      "zh": "那本书你买到了吗？",
+      "words": [
+        "那|na4",
+        "本|ben3",
+        "书|shu1",
+        "你|ni3",
+        "买|mai3",
+        "到|dao4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "na4/ben3/shu1/ni2/mai3/dao4/le5/ma5 ?",
+      "de": "Konntest du das Buch kaufen?"
+    },
+    {
+      "id": "h3-l06-v09",
+      "zh": "请记住这个号码。",
+      "words": [
+        "请|qing3",
+        "记|ji4",
+        "住|zhu4",
+        "这|zhe4",
+        "个|ge4",
+        "号码|hao4 ma3"
+      ],
+      "spoken": "qing3/ji4/zhu4/zhe4/ge5/hao4 ma3 .",
+      "de": "Bitte merk dir diese Nummer.",
+      "of": "h3-l06-s29"
+    },
+    {
+      "id": "h3-l06-s36",
+      "zh": "我有银行卡了，可以用手机买东西了。",
+      "words": [
+        "我|wo3",
+        "有|you3",
+        "银行卡|yin2 hang2 ka3",
+        "了|le5",
+        "可以|ke3 yi3",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "买|mai3",
+        "东西|dong1 xi5",
+        "了|le5"
+      ],
+      "spoken": "wo2/you3/yin2 hang2 ka3/le5 , ke2 yi3/yong4/shou3 ji1/mai3/dong1 xi5/le5 .",
+      "de": "Jetzt habe ich eine Bankkarte und kann mit dem Handy einkaufen."
+    },
+    {
+      "id": "h3-l06-s37",
+      "zh": "银行离小区不远，不用坐车。",
+      "words": [
+        "银行|yin2 hang2",
+        "离|li2",
+        "小区|xiao3 qu1",
+        "不|bu4",
+        "远|yuan3",
+        "不用|bu2 yong4",
+        "坐|zuo4",
+        "车|che1"
+      ],
+      "spoken": "yin2 hang2/li2/xiao3 qu1/bu4/yuan3 , bu2 yong4/zuo4/che1 .",
+      "de": "Die Bank ist nicht weit von der Wohnanlage, man muss nicht fahren."
+    },
+    {
+      "id": "h3-l06-s38",
+      "zh": "你记住我的号码了吗？",
+      "words": [
+        "你|ni3",
+        "记|ji4",
+        "住|zhu4",
+        "我|wo3",
+        "的|de5",
+        "号码|hao4 ma3",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/ji4/zhu4/wo3/de5/hao4 ma3/le5/ma5 ?",
+      "de": "Hast du dir meine Nummer gemerkt?"
+    },
+    {
+      "id": "h3-l06-s39",
+      "zh": "欣怡帮我办了银行卡。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "帮|bang1",
+        "我|wo3",
+        "办|ban4",
+        "了|le5",
+        "银行卡|yin2 hang2 ka3"
+      ],
+      "spoken": "xin1 yi2/bang1/wo3/ban4/le5/yin2 hang2 ka3 .",
+      "de": "Xinyi hat mir geholfen, die Bankkarte zu beantragen."
+    },
+    {
+      "id": "h3-l06-s40",
+      "zh": "我还没拿到卡。",
+      "words": [
+        "我|wo3",
+        "还|hai2",
+        "没|mei2",
+        "拿|na2",
+        "到|dao4",
+        "卡|ka3"
+      ],
+      "spoken": "wo3/hai2/mei2/na2/dao4/ka3 .",
+      "de": "Ich habe die Karte noch nicht bekommen."
+    },
+    {
+      "id": "h3-l06-v10",
+      "zh": "超市离小区不远，不用坐车。",
+      "words": [
+        "超市|chao1 shi4",
+        "离|li2",
+        "小区|xiao3 qu1",
+        "不|bu4",
+        "远|yuan3",
+        "不用|bu2 yong4",
+        "坐|zuo4",
+        "车|che1"
+      ],
+      "spoken": "chao1 shi4/li2/xiao3 qu1/bu4/yuan3 , bu2 yong4/zuo4/che1 .",
+      "de": "Der Supermarkt ist nicht weit von der Wohnanlage, man muss nicht fahren.",
+      "of": "h3-l06-s37"
+    },
+    {
+      "id": "h3-l06-v11",
+      "zh": "你找到护照了吗？",
+      "words": [
+        "你|ni3",
+        "找|zhao3",
+        "到|dao4",
+        "护照|hu4 zhao4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/zhao3/dao4/hu4 zhao4/le5/ma5 ?",
+      "de": "Hast du den Pass gefunden?",
+      "of": "h3-l06-s31"
+    },
+    {
+      "id": "h3-l07-s01",
+      "zh": "我想买自行车。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "买|mai3",
+        "自行车|zi4 xing2 che1"
+      ],
+      "spoken": "wo2/xiang2/mai3/zi4 xing2 che1 .",
+      "de": "Ich möchte ein Fahrrad kaufen."
+    },
+    {
+      "id": "h3-l07-s02",
+      "zh": "你会骑自行车吗？",
+      "words": [
+        "你|ni3",
+        "会|hui4",
+        "骑|qi2",
+        "自行车|zi4 xing2 che1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hui4/qi2/zi4 xing2 che1/ma5 ?",
+      "de": "Kannst du Fahrrad fahren?"
+    },
+    {
+      "id": "h3-l07-s03",
+      "zh": "欣怡每天骑车去学校。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "每|mei3",
+        "天|tian1",
+        "骑|qi2",
+        "车|che1",
+        "去|qu4",
+        "学校|xue2 xiao4"
+      ],
+      "spoken": "xin1 yi2/mei3/tian1/qi2/che1/qu4/xue2 xiao4 .",
+      "de": "Xinyi fährt jeden Tag mit dem Rad zur Uni.",
+      "alt": [
+        "每天欣怡骑车去学校。"
+      ]
+    },
+    {
+      "id": "h3-l07-s04",
+      "zh": "汽车比自行车快。",
+      "words": [
+        "汽车|qi4 che1",
+        "比|bi3",
+        "自行车|zi4 xing2 che1",
+        "快|kuai4"
+      ],
+      "spoken": "qi4 che1/bi3/zi4 xing2 che1/kuai4 .",
+      "de": "Ein Auto ist schneller als ein Fahrrad."
+    },
+    {
+      "id": "h3-l07-s05",
+      "zh": "骑自行车去学校要多长时间？",
+      "words": [
+        "骑|qi2",
+        "自行车|zi4 xing2 che1",
+        "去|qu4",
+        "学校|xue2 xiao4",
+        "要|yao4",
+        "多|duo1",
+        "长|chang2",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "qi2/zi4 xing2 che1/qu4/xue2 xiao4/yao4/duo1/chang2/shi2 jian1 ?",
+      "de": "Wie lange braucht man mit dem Rad zur Uni?"
+    },
+    {
+      "id": "h3-l07-s06",
+      "zh": "这是你的自行车吗？",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "你|ni3",
+        "的|de5",
+        "自行车|zi4 xing2 che1",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4/shi4/ni3/de5/zi4 xing2 che1/ma5 ?",
+      "de": "Ist das dein Fahrrad?"
+    },
+    {
+      "id": "h3-l07-s07",
+      "zh": "丽娜没有汽车。",
+      "words": [
+        "丽娜|li4 na4",
+        "没有|mei2 you3",
+        "汽车|qi4 che1"
+      ],
+      "spoken": "li4 na4/mei2 you3/qi4 che1 .",
+      "de": "Lena hat kein Auto."
+    },
+    {
+      "id": "h3-l07-s08",
+      "zh": "我是骑自行车来的。",
+      "words": [
+        "我|wo3",
+        "是|shi4",
+        "骑|qi2",
+        "自行车|zi4 xing2 che1",
+        "来|lai2",
+        "的|de5"
+      ],
+      "spoken": "wo3/shi4/qi2/zi4 xing2 che1/lai2/de5 .",
+      "de": "Ich bin mit dem Fahrrad gekommen."
+    },
+    {
+      "id": "h3-l07-v01",
+      "zh": "浩然会骑自行车吗？",
+      "words": [
+        "浩然|hao4 ran2",
+        "会|hui4",
+        "骑|qi2",
+        "自行车|zi4 xing2 che1",
+        "吗|ma5"
+      ],
+      "spoken": "hao4 ran2/hui4/qi2/zi4 xing2 che1/ma5 ?",
+      "de": "Kann Haoran Fahrrad fahren?",
+      "of": "h3-l07-s02"
+    },
+    {
+      "id": "h3-l07-v02",
+      "zh": "保罗每天开车去医院。",
+      "words": [
+        "保罗|bao3 luo2",
+        "每|mei3",
+        "天|tian1",
+        "开|kai1",
+        "车|che1",
+        "去|qu4",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "bao3 luo2/mei3/tian1/kai1/che1/qu4/yi1 yuan4 .",
+      "de": "Paul fährt jeden Tag mit dem Auto ins Krankenhaus.",
+      "alt": [
+        "每天保罗开车去医院。"
+      ],
+      "of": "h3-l07-s03"
+    },
+    {
+      "id": "h3-l07-s09",
+      "zh": "丽娜买了一辆自行车。",
+      "words": [
+        "丽娜|li4 na4",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "辆|liang4",
+        "自行车|zi4 xing2 che1"
+      ],
+      "spoken": "li4 na4/mai3/le5/yi2/liang4/zi4 xing2 che1 .",
+      "de": "Lena hat ein Fahrrad gekauft."
+    },
+    {
+      "id": "h3-l07-s10",
+      "zh": "这辆自行车是旧的。",
+      "words": [
+        "这|zhe4",
+        "辆|liang4",
+        "自行车|zi4 xing2 che1",
+        "是|shi4",
+        "旧|jiu4",
+        "的|de5"
+      ],
+      "spoken": "zhe4/liang4/zi4 xing2 che1/shi4/jiu4/de5 .",
+      "de": "Dieses Fahrrad ist gebraucht."
+    },
+    {
+      "id": "h3-l07-s11",
+      "zh": "门口有两辆出租车。",
+      "words": [
+        "门口|men2 kou3",
+        "有|you3",
+        "两|liang3",
+        "辆|liang4",
+        "出租车|chu1 zu1 che1"
+      ],
+      "spoken": "men2 kou2/you2/liang3/liang4/chu1 zu1 che1 .",
+      "de": "Vor dem Eingang stehen zwei Taxis."
+    },
+    {
+      "id": "h3-l07-s12",
+      "zh": "咱们坐下一班地铁吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "坐|zuo4",
+        "下|xia4",
+        "一|yi1",
+        "班|ban1",
+        "地铁|di4 tie3",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/zuo4/xia4/yi4/ban1/di4 tie3/ba5 .",
+      "de": "Lass uns die nächste U-Bahn nehmen."
+    },
+    {
+      "id": "h3-l07-s13",
+      "zh": "你坐这把椅子吧。",
+      "words": [
+        "你|ni3",
+        "坐|zuo4",
+        "这|zhe4",
+        "把|ba3",
+        "椅子|yi3 zi5",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/zuo4/zhe4/ba2/yi3 zi5/ba5 .",
+      "de": "Setz dich doch auf diesen Stuhl."
+    },
+    {
+      "id": "h3-l07-s14",
+      "zh": "那辆红色的自行车是我的。",
+      "words": [
+        "那|na4",
+        "辆|liang4",
+        "红色|hong2 se4",
+        "的|de5",
+        "自行车|zi4 xing2 che1",
+        "是|shi4",
+        "我|wo3",
+        "的|de5"
+      ],
+      "spoken": "na4/liang4/hong2 se4/de5/zi4 xing2 che1/shi4/wo3/de5 .",
+      "de": "Das rote Fahrrad dort ist meins."
+    },
+    {
+      "id": "h3-l07-s15",
+      "zh": "下一班地铁几点来？",
+      "words": [
+        "下|xia4",
+        "一|yi1",
+        "班|ban1",
+        "地铁|di4 tie3",
+        "几|ji3",
+        "点|dian3",
+        "来|lai2"
+      ],
+      "spoken": "xia4/yi4/ban1/di4 tie2/ji2/dian3/lai2 ?",
+      "de": "Wann kommt die nächste U-Bahn?"
+    },
+    {
+      "id": "h3-l07-s16",
+      "zh": "这辆车多少钱？",
+      "words": [
+        "这|zhe4",
+        "辆|liang4",
+        "车|che1",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "zhe4/liang4/che1/duo1 shao5/qian2 ?",
+      "de": "Wie viel kostet dieses Rad?"
+    },
+    {
+      "id": "h3-l07-v03",
+      "zh": "咱们坐下一班公交车吧。",
+      "words": [
+        "咱们|zan2 men5",
+        "坐|zuo4",
+        "下|xia4",
+        "一|yi1",
+        "班|ban1",
+        "公交车|gong1 jiao1 che1",
+        "吧|ba5"
+      ],
+      "spoken": "zan2 men5/zuo4/xia4/yi4/ban1/gong1 jiao1 che1/ba5 .",
+      "de": "Lass uns den nächsten Bus nehmen.",
+      "of": "h3-l07-s12"
+    },
+    {
+      "id": "h3-l07-s17",
+      "zh": "我们一起过马路吧。",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "过|guo4",
+        "马路|ma3 lu4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi3/guo4/ma3 lu4/ba5 .",
+      "de": "Lass uns zusammen über die Straße gehen."
+    },
+    {
+      "id": "h3-l07-s18",
+      "zh": "前面的路口有红绿灯。",
+      "words": [
+        "前面|qian2 mian4",
+        "的|de5",
+        "路口|lu4 kou3",
+        "有|you3",
+        "红绿灯|hong2 lv4 deng1"
+      ],
+      "spoken": "qian2 mian5/de5/lu4 kou2/you3/hong2 lv4 deng1 .",
+      "de": "An der Kreuzung vorne gibt es eine Ampel."
+    },
+    {
+      "id": "h3-l07-s19",
+      "zh": "我在路边等你。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "路边|lu4 bian1",
+        "等|deng3",
+        "你|ni3"
+      ],
+      "spoken": "wo3/zai4/lu4 bian1/deng2/ni3 .",
+      "de": "Ich warte am Straßenrand auf dich."
+    },
+    {
+      "id": "h3-l07-s20",
+      "zh": "红绿灯坏了。",
+      "words": [
+        "红绿灯|hong2 lv4 deng1",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "hong2 lv4 deng1/huai4/le5 .",
+      "de": "Die Ampel ist kaputt."
+    },
+    {
+      "id": "h3-l07-s21",
+      "zh": "马路上车很多。",
+      "words": [
+        "马路|ma3 lu4",
+        "上|shang4",
+        "车|che1",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "ma3 lu4/shang5/che1/hen3/duo1 .",
+      "de": "Auf der Straße sind viele Autos."
+    },
+    {
+      "id": "h3-l07-s22",
+      "zh": "到了第二个路口，往右骑。",
+      "words": [
+        "到|dao4",
+        "了|le5",
+        "第|di4",
+        "二|er4",
+        "个|ge4",
+        "路口|lu4 kou3",
+        "往|wang3",
+        "右|you4",
+        "骑|qi2"
+      ],
+      "spoken": "dao4/le5/di4/er4/ge5/lu4 kou3 , wang3/you4/qi2 .",
+      "de": "An der zweiten Kreuzung fahr nach rechts."
+    },
+    {
+      "id": "h3-l07-s23",
+      "zh": "路边有很多自行车。",
+      "words": [
+        "路边|lu4 bian1",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "自行车|zi4 xing2 che1"
+      ],
+      "spoken": "lu4 bian1/you2/hen3/duo1/zi4 xing2 che1 .",
+      "de": "Am Straßenrand stehen viele Fahrräder."
+    },
+    {
+      "id": "h3-l07-v04",
+      "zh": "我在路边等浩然。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "路边|lu4 bian1",
+        "等|deng3",
+        "浩然|hao4 ran2"
+      ],
+      "spoken": "wo3/zai4/lu4 bian1/deng3/hao4 ran2 .",
+      "de": "Ich warte am Straßenrand auf Haoran.",
+      "of": "h3-l07-s19"
+    },
+    {
+      "id": "h3-l07-s24",
+      "zh": "小心！有车！",
+      "words": [
+        "小心|xiao3 xin1",
+        "有|you3",
+        "车|che1"
+      ],
+      "spoken": "xiao3 xin1 ! you3/che1 !",
+      "de": "Vorsicht, ein Auto!"
+    },
+    {
+      "id": "h3-l07-s25",
+      "zh": "骑车要注意安全。",
+      "words": [
+        "骑|qi2",
+        "车|che1",
+        "要|yao4",
+        "注意|zhu4 yi4",
+        "安全|an1 quan2"
+      ],
+      "spoken": "qi2/che1/yao4/zhu4 yi4/an1 quan2 .",
+      "de": "Beim Radfahren muss man auf die Sicherheit achten."
+    },
+    {
+      "id": "h3-l07-s26",
+      "zh": "去学校要经过两个路口。",
+      "words": [
+        "去|qu4",
+        "学校|xue2 xiao4",
+        "要|yao4",
+        "经过|jing1 guo4",
+        "两|liang3",
+        "个|ge4",
+        "路口|lu4 kou3"
+      ],
+      "spoken": "qu4/xue2 xiao4/yao4/jing1 guo4/liang3/ge5/lu4 kou3 .",
+      "de": "Auf dem Weg zur Uni kommt man an zwei Kreuzungen vorbei."
+    },
+    {
+      "id": "h3-l07-s27",
+      "zh": "注意红绿灯！",
+      "words": [
+        "注意|zhu4 yi4",
+        "红绿灯|hong2 lv4 deng1"
+      ],
+      "spoken": "zhu4 yi4/hong2 lv4 deng1 !",
+      "de": "Achte auf die Ampel!"
+    },
+    {
+      "id": "h3-l07-s28",
+      "zh": "这条路很安全。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "路|lu4",
+        "很|hen3",
+        "安全|an1 quan2"
+      ],
+      "spoken": "zhe4/tiao2/lu4/hen3/an1 quan2 .",
+      "de": "Dieser Weg ist sicher."
+    },
+    {
+      "id": "h3-l07-s29",
+      "zh": "过马路要小心。",
+      "words": [
+        "过|guo4",
+        "马路|ma3 lu4",
+        "要|yao4",
+        "小心|xiao3 xin1"
+      ],
+      "spoken": "guo4/ma3 lu4/yao4/xiao3 xin1 .",
+      "de": "Pass auf, wenn du über die Straße gehst."
+    },
+    {
+      "id": "h3-l07-s30",
+      "zh": "我们经过一个公园。",
+      "words": [
+        "我们|wo3 men5",
+        "经过|jing1 guo4",
+        "一|yi1",
+        "个|ge4",
+        "公园|gong1 yuan2"
+      ],
+      "spoken": "wo3 men5/jing1 guo4/yi2/ge5/gong1 yuan2 .",
+      "de": "Wir kommen an einem Park vorbei."
+    },
+    {
+      "id": "h3-l07-v05",
+      "zh": "去超市要经过一个路口。",
+      "words": [
+        "去|qu4",
+        "超市|chao1 shi4",
+        "要|yao4",
+        "经过|jing1 guo4",
+        "一|yi1",
+        "个|ge4",
+        "路口|lu4 kou3"
+      ],
+      "spoken": "qu4/chao1 shi4/yao4/jing1 guo4/yi2/ge5/lu4 kou3 .",
+      "de": "Auf dem Weg zum Supermarkt kommt man an einer Kreuzung vorbei.",
+      "of": "h3-l07-s26"
+    },
+    {
+      "id": "h3-l07-s31",
+      "zh": "早上路上一辆车也没有。",
+      "words": [
+        "早上|zao3 shang5",
+        "路上|lu4 shang5",
+        "一|yi1",
+        "辆|liang4",
+        "车|che1",
+        "也|ye3",
+        "没有|mei2 you3"
+      ],
+      "spoken": "zao3 shang5/lu4 shang5/yi2/liang4/che1/ye3/mei2 you3 .",
+      "de": "Morgens ist auf der Straße kein einziges Auto."
+    },
+    {
+      "id": "h3-l07-s32",
+      "zh": "丽娜在中国一次也没骑过车。",
+      "words": [
+        "丽娜|li4 na4",
+        "在|zai4",
+        "中国|zhong1 guo2",
+        "一|yi1",
+        "次|ci4",
+        "也|ye3",
+        "没|mei2",
+        "骑|qi2",
+        "过|guo5",
+        "车|che1"
+      ],
+      "spoken": "li4 na4/zai4/zhong1 guo2/yi2/ci4/ye3/mei2/qi2/guo5/che1 .",
+      "de": "Lena ist in China noch kein einziges Mal Rad gefahren."
+    },
+    {
+      "id": "h3-l07-s33",
+      "zh": "我一点儿也不累。",
+      "words": [
+        "我|wo3",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "累|lei4"
+      ],
+      "spoken": "wo3/yi4 dian2 r5/ye3/bu2/lei4 .",
+      "de": "Ich bin überhaupt nicht müde."
+    },
+    {
+      "id": "h3-l07-s34",
+      "zh": "路口一个人都没有。",
+      "words": [
+        "路口|lu4 kou3",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "都|dou1",
+        "没有|mei2 you3"
+      ],
+      "spoken": "lu4 kou3/yi2/ge5/ren2/dou1/mei2 you3 .",
+      "de": "An der Kreuzung ist kein einziger Mensch."
+    },
+    {
+      "id": "h3-l07-s35",
+      "zh": "这条路一点儿也不远。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "路|lu4",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "远|yuan3"
+      ],
+      "spoken": "zhe4/tiao2/lu4/yi4 dian2 r5/ye3/bu4/yuan3 .",
+      "de": "Dieser Weg ist überhaupt nicht weit."
+    },
+    {
+      "id": "h3-l07-s36",
+      "zh": "我一个红绿灯也没看见。",
+      "words": [
+        "我|wo3",
+        "一|yi1",
+        "个|ge4",
+        "红绿灯|hong2 lv4 deng1",
+        "也|ye3",
+        "没|mei2",
+        "看见|kan4 jian4"
+      ],
+      "spoken": "wo3/yi2/ge5/hong2 lv4 deng1/ye3/mei2/kan4 jian4 .",
+      "de": "Ich habe keine einzige Ampel gesehen."
+    },
+    {
+      "id": "h3-l07-s37",
+      "zh": "马路上一辆自行车都没有。",
+      "words": [
+        "马路|ma3 lu4",
+        "上|shang4",
+        "一|yi1",
+        "辆|liang4",
+        "自行车|zi4 xing2 che1",
+        "都|dou1",
+        "没有|mei2 you3"
+      ],
+      "spoken": "ma3 lu4/shang5/yi2/liang4/zi4 xing2 che1/dou1/mei2 you3 .",
+      "de": "Auf der Straße ist kein einziges Fahrrad."
+    },
+    {
+      "id": "h3-l07-v06",
+      "zh": "晚上路上一辆车也没有。",
+      "words": [
+        "晚上|wan3 shang5",
+        "路上|lu4 shang5",
+        "一|yi1",
+        "辆|liang4",
+        "车|che1",
+        "也|ye3",
+        "没有|mei2 you3"
+      ],
+      "spoken": "wan3 shang5/lu4 shang5/yi2/liang4/che1/ye3/mei2 you3 .",
+      "de": "Abends ist auf der Straße kein einziges Auto.",
+      "of": "h3-l07-s31"
+    },
+    {
+      "id": "h3-l07-v07",
+      "zh": "我一点儿也不冷。",
+      "words": [
+        "我|wo3",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "冷|leng3"
+      ],
+      "spoken": "wo3/yi4 dian2 r5/ye3/bu4/leng3 .",
+      "de": "Mir ist überhaupt nicht kalt.",
+      "of": "h3-l07-s33"
+    },
+    {
+      "id": "h3-l07-s38",
+      "zh": "我骑车经过银行，也经过超市。",
+      "words": [
+        "我|wo3",
+        "骑|qi2",
+        "车|che1",
+        "经过|jing1 guo4",
+        "银行|yin2 hang2",
+        "也|ye3",
+        "经过|jing1 guo4",
+        "超市|chao1 shi4"
+      ],
+      "spoken": "wo3/qi2/che1/jing1 guo4/yin2 hang2 , ye3/jing1 guo4/chao1 shi4 .",
+      "de": "Ich fahre mit dem Rad an der Bank und am Supermarkt vorbei."
+    },
+    {
+      "id": "h3-l07-s39",
+      "zh": "前面路口有很多汽车，你要小心。",
+      "words": [
+        "前面|qian2 mian4",
+        "路口|lu4 kou3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "汽车|qi4 che1",
+        "你|ni3",
+        "要|yao4",
+        "小心|xiao3 xin1"
+      ],
+      "spoken": "qian2 mian5/lu4 kou2/you2/hen3/duo1/qi4 che1 , ni3/yao4/xiao3 xin1 .",
+      "de": "An der Kreuzung vorne sind viele Autos, du musst aufpassen."
+    },
+    {
+      "id": "h3-l07-s40",
+      "zh": "这辆自行车一点儿也不贵。",
+      "words": [
+        "这|zhe4",
+        "辆|liang4",
+        "自行车|zi4 xing2 che1",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4/liang4/zi4 xing2 che1/yi4 dian2 r5/ye3/bu2/gui4 .",
+      "de": "Dieses Fahrrad ist überhaupt nicht teuer."
+    },
+    {
+      "id": "h3-l07-s41",
+      "zh": "欣怡在路边等了我十分钟。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "路边|lu4 bian1",
+        "等|deng3",
+        "了|le5",
+        "我|wo3",
+        "十|shi2",
+        "分钟|fen1 zhong1"
+      ],
+      "spoken": "xin1 yi2/zai4/lu4 bian1/deng3/le5/wo3/shi2/fen1 zhong1 .",
+      "de": "Xinyi hat zehn Minuten am Straßenrand auf mich gewartet."
+    },
+    {
+      "id": "h3-l07-s42",
+      "zh": "过马路的时候，注意汽车。",
+      "words": [
+        "过|guo4",
+        "马路|ma3 lu4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "注意|zhu4 yi4",
+        "汽车|qi4 che1"
+      ],
+      "spoken": "guo4/ma3 lu4/de5/shi2 hou5 , zhu4 yi4/qi4 che1 .",
+      "de": "Wenn du über die Straße gehst, achte auf die Autos."
+    },
+    {
+      "id": "h3-l07-v08",
+      "zh": "前面路口有很多自行车，你要小心。",
+      "words": [
+        "前面|qian2 mian4",
+        "路口|lu4 kou3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "自行车|zi4 xing2 che1",
+        "你|ni3",
+        "要|yao4",
+        "小心|xiao3 xin1"
+      ],
+      "spoken": "qian2 mian5/lu4 kou2/you2/hen3/duo1/zi4 xing2 che1 , ni3/yao4/xiao3 xin1 .",
+      "de": "An der Kreuzung vorne sind viele Fahrräder, du musst aufpassen.",
+      "of": "h3-l07-s39"
+    },
+    {
+      "id": "h3-l07-v09",
+      "zh": "这辆自行车一点儿也不旧。",
+      "words": [
+        "这|zhe4",
+        "辆|liang4",
+        "自行车|zi4 xing2 che1",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "旧|jiu4"
+      ],
+      "spoken": "zhe4/liang4/zi4 xing2 che1/yi4 dian2 r5/ye3/bu2/jiu4 .",
+      "de": "Dieses Fahrrad ist überhaupt nicht alt.",
+      "of": "h3-l07-s40"
+    },
+    {
+      "id": "h3-l07-v10",
+      "zh": "门口有三辆自行车。",
+      "words": [
+        "门口|men2 kou3",
+        "有|you3",
+        "三|san1",
+        "辆|liang4",
+        "自行车|zi4 xing2 che1"
+      ],
+      "spoken": "men2 kou2/you3/san1/liang4/zi4 xing2 che1 .",
+      "de": "Vor dem Eingang stehen drei Fahrräder.",
+      "of": "h3-l07-s11"
+    },
+    {
+      "id": "h3-l07-v11",
+      "zh": "前面的路口没有红绿灯。",
+      "words": [
+        "前面|qian2 mian4",
+        "的|de5",
+        "路口|lu4 kou3",
+        "没有|mei2 you3",
+        "红绿灯|hong2 lv4 deng1"
+      ],
+      "spoken": "qian2 mian5/de5/lu4 kou3/mei2 you3/hong2 lv4 deng1 .",
+      "de": "An der Kreuzung vorne gibt es keine Ampel.",
+      "of": "h3-l07-s18"
+    },
+    {
+      "id": "h3-l08-s01",
+      "zh": "我的自行车不见了！",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "自行车|zi4 xing2 che1",
+        "不见|bu2 jian4",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/zi4 xing2 che1/bu2 jian4/le5 !",
+      "de": "Mein Fahrrad ist weg!"
+    },
+    {
+      "id": "h3-l08-s02",
+      "zh": "刚才车还在这儿。",
+      "words": [
+        "刚才|gang1 cai2",
+        "车|che1",
+        "还|hai2",
+        "在|zai4",
+        "这儿|zhe4 r5"
+      ],
+      "spoken": "gang1 cai2/che1/hai2/zai4/zhe4 r5 .",
+      "de": "Eben stand das Rad noch hier.",
+      "alt": [
+        "车刚才还在这儿。"
+      ]
+    },
+    {
+      "id": "h3-l08-s03",
+      "zh": "我刚从超市出来。",
+      "words": [
+        "我|wo3",
+        "刚|gang1",
+        "从|cong2",
+        "超市|chao1 shi4",
+        "出来|chu1 lai2"
+      ],
+      "spoken": "wo3/gang1/cong2/chao1 shi4/chu1 lai5 .",
+      "de": "Ich bin gerade erst aus dem Supermarkt gekommen."
+    },
+    {
+      "id": "h3-l08-s04",
+      "zh": "这是我刚刚买的自行车。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "我|wo3",
+        "刚刚|gang1 gang1",
+        "买|mai3",
+        "的|de5",
+        "自行车|zi4 xing2 che1"
+      ],
+      "spoken": "zhe4/shi4/wo3/gang1 gang1/mai3/de5/zi4 xing2 che1 .",
+      "de": "Das ist das Fahrrad, das ich gerade erst gekauft habe."
+    },
+    {
+      "id": "h3-l08-s05",
+      "zh": "车刚买两天。",
+      "words": [
+        "车|che1",
+        "刚|gang1",
+        "买|mai3",
+        "两|liang3",
+        "天|tian1"
+      ],
+      "spoken": "che1/gang1/mai2/liang3/tian1 .",
+      "de": "Das Rad habe ich erst vor zwei Tagen gekauft."
+    },
+    {
+      "id": "h3-l08-s06",
+      "zh": "刚才我没看见他。",
+      "words": [
+        "刚才|gang1 cai2",
+        "我|wo3",
+        "没|mei2",
+        "看见|kan4 jian4",
+        "他|ta1"
+      ],
+      "spoken": "gang1 cai2/wo3/mei2/kan4 jian4/ta1 .",
+      "de": "Vorhin habe ich ihn nicht gesehen.",
+      "alt": [
+        "我刚才没看见他。"
+      ]
+    },
+    {
+      "id": "h3-l08-s07",
+      "zh": "欣怡刚刚到。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "刚刚|gang1 gang1",
+        "到|dao4"
+      ],
+      "spoken": "xin1 yi2/gang1 gang1/dao4 .",
+      "de": "Xinyi ist gerade eben angekommen."
+    },
+    {
+      "id": "h3-l08-s08",
+      "zh": "我突然发现车不见了。",
+      "words": [
+        "我|wo3",
+        "突然|tu1 ran2",
+        "发现|fa1 xian4",
+        "车|che1",
+        "不见|bu2 jian4",
+        "了|le5"
+      ],
+      "spoken": "wo3/tu1 ran2/fa1 xian4/che1/bu2 jian4/le5 .",
+      "de": "Plötzlich merkte ich, dass das Rad weg war."
+    },
+    {
+      "id": "h3-l08-s09",
+      "zh": "真奇怪！",
+      "words": [
+        "真|zhen1",
+        "奇怪|qi2 guai4"
+      ],
+      "spoken": "zhen1/qi2 guai4 !",
+      "de": "Wirklich seltsam!"
+    },
+    {
+      "id": "h3-l08-s10",
+      "zh": "你发现了什么？",
+      "words": [
+        "你|ni3",
+        "发现|fa1 xian4",
+        "了|le5",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/fa1 xian4/le5/shen2 me5 ?",
+      "de": "Was hast du entdeckt?"
+    },
+    {
+      "id": "h3-l08-s11",
+      "zh": "这件事很急。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "很|hen3",
+        "急|ji2"
+      ],
+      "spoken": "zhe4/jian4/shi4/hen3/ji2 .",
+      "de": "Die Sache ist dringend."
+    },
+    {
+      "id": "h3-l08-s12",
+      "zh": "突然下雨了。",
+      "words": [
+        "突然|tu1 ran2",
+        "下雨|xia4 yu3",
+        "了|le5"
+      ],
+      "spoken": "tu1 ran2/xia4 yu3/le5 .",
+      "de": "Plötzlich fing es an zu regnen."
+    },
+    {
+      "id": "h3-l08-s13",
+      "zh": "奇怪，车去哪儿了？",
+      "words": [
+        "奇怪|qi2 guai4",
+        "车|che1",
+        "去|qu4",
+        "哪儿|na3 r5",
+        "了|le5"
+      ],
+      "spoken": "qi2 guai4 , che1/qu4/na3 r5/le5 ?",
+      "de": "Seltsam, wo ist das Rad hin?"
+    },
+    {
+      "id": "h3-l08-s14",
+      "zh": "你别急，慢慢说。",
+      "words": [
+        "你|ni3",
+        "别|bie2",
+        "急|ji2",
+        "慢慢|man4 man4",
+        "说|shuo1"
+      ],
+      "spoken": "ni3/bie2/ji2 , man4 man4/shuo1 .",
+      "de": "Keine Eile, erzähl in Ruhe."
+    },
+    {
+      "id": "h3-l08-v01",
+      "zh": "电梯突然坏了。",
+      "words": [
+        "电梯|dian4 ti1",
+        "突然|tu1 ran2",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "dian4 ti1/tu1 ran2/huai4/le5 .",
+      "de": "Plötzlich war der Aufzug kaputt.",
+      "of": "h3-l08-s12"
+    },
+    {
+      "id": "h3-l08-s15",
+      "zh": "谁把我的车骑走了？",
+      "words": [
+        "谁|shei2",
+        "把|ba3",
+        "我|wo3",
+        "的|de5",
+        "车|che1",
+        "骑|qi2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "shei2/ba2/wo3/de5/che1/qi2/zou3/le5 ?",
+      "de": "Wer ist mit meinem Rad weggefahren?"
+    },
+    {
+      "id": "h3-l08-s16",
+      "zh": "我的自行车丢了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "自行车|zi4 xing2 che1",
+        "丢|diu1",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/zi4 xing2 che1/diu1/le5 .",
+      "de": "Mein Fahrrad ist abhandengekommen."
+    },
+    {
+      "id": "h3-l08-s17",
+      "zh": "你把门关上了吗？",
+      "words": [
+        "你|ni3",
+        "把|ba3",
+        "门|men2",
+        "关|guan1",
+        "上|shang4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/ba3/men2/guan1/shang4/le5/ma5 ?",
+      "de": "Hast du die Tür zugemacht?"
+    },
+    {
+      "id": "h3-l08-s18",
+      "zh": "别把我的东西拿走！",
+      "words": [
+        "别|bie2",
+        "把|ba3",
+        "我|wo3",
+        "的|de5",
+        "东西|dong1 xi5",
+        "拿|na2",
+        "走|zou3"
+      ],
+      "spoken": "bie2/ba2/wo3/de5/dong1 xi5/na2/zou3 !",
+      "de": "Nimm meine Sachen nicht weg!"
+    },
+    {
+      "id": "h3-l08-s19",
+      "zh": "他把包拿走了。",
+      "words": [
+        "他|ta1",
+        "把|ba3",
+        "包|bao1",
+        "拿|na2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "ta1/ba3/bao1/na2/zou3/le5 .",
+      "de": "Er hat die Tasche mitgenommen."
+    },
+    {
+      "id": "h3-l08-s20",
+      "zh": "我丢了一本书。",
+      "words": [
+        "我|wo3",
+        "丢|diu1",
+        "了|le5",
+        "一|yi1",
+        "本|ben3",
+        "书|shu1"
+      ],
+      "spoken": "wo3/diu1/le5/yi4/ben3/shu1 .",
+      "de": "Ich habe ein Buch verloren."
+    },
+    {
+      "id": "h3-l08-s21",
+      "zh": "冰箱的门没关上。",
+      "words": [
+        "冰箱|bing1 xiang1",
+        "的|de5",
+        "门|men2",
+        "没|mei2",
+        "关|guan1",
+        "上|shang4"
+      ],
+      "spoken": "bing1 xiang1/de5/men2/mei2/guan1/shang4 .",
+      "de": "Die Kühlschranktür ist nicht zu."
+    },
+    {
+      "id": "h3-l08-s22",
+      "zh": "我把车放在超市门口了。",
+      "words": [
+        "我|wo3",
+        "把|ba3",
+        "车|che1",
+        "放|fang4",
+        "在|zai4",
+        "超市|chao1 shi4",
+        "门口|men2 kou3",
+        "了|le5"
+      ],
+      "spoken": "wo2/ba3/che1/fang4/zai4/chao1 shi4/men2 kou3/le5 .",
+      "de": "Ich habe das Rad vor dem Supermarkt abgestellt."
+    },
+    {
+      "id": "h3-l08-v02",
+      "zh": "别把我的自行车骑走！",
+      "words": [
+        "别|bie2",
+        "把|ba3",
+        "我|wo3",
+        "的|de5",
+        "自行车|zi4 xing2 che1",
+        "骑|qi2",
+        "走|zou3"
+      ],
+      "spoken": "bie2/ba2/wo3/de5/zi4 xing2 che1/qi2/zou3 !",
+      "de": "Fahr nicht mit meinem Fahrrad weg!",
+      "of": "h3-l08-s18"
+    },
+    {
+      "id": "h3-l08-v03",
+      "zh": "他把箱子拿走了。",
+      "words": [
+        "他|ta1",
+        "把|ba3",
+        "箱子|xiang1 zi5",
+        "拿|na2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "ta1/ba3/xiang1 zi5/na2/zou3/le5 .",
+      "de": "Er hat die Kiste mitgenommen.",
+      "of": "h3-l08-s19"
+    },
+    {
+      "id": "h3-l08-s23",
+      "zh": "别着急！",
+      "words": [
+        "别|bie2",
+        "着急|zhao2 ji2"
+      ],
+      "spoken": "bie2/zhao2 ji2 !",
+      "de": "Nur keine Aufregung!"
+    },
+    {
+      "id": "h3-l08-s24",
+      "zh": "我的车不见了，怎么办？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "车|che1",
+        "不见|bu2 jian4",
+        "了|le5",
+        "怎么办|zen3 me5 ban4"
+      ],
+      "spoken": "wo3/de5/che1/bu2 jian4/le5 , zen3 me5 ban4 ?",
+      "de": "Mein Rad ist weg, was soll ich tun?"
+    },
+    {
+      "id": "h3-l08-s25",
+      "zh": "丽娜很着急。",
+      "words": [
+        "丽娜|li4 na4",
+        "很|hen3",
+        "着急|zhao2 ji2"
+      ],
+      "spoken": "li4 na4/hen3/zhao2 ji2 .",
+      "de": "Lena ist sehr beunruhigt."
+    },
+    {
+      "id": "h3-l08-s26",
+      "zh": "你别着急，我们先找找。",
+      "words": [
+        "你|ni3",
+        "别|bie2",
+        "着急|zhao2 ji2",
+        "我们|wo3 men5",
+        "先|xian1",
+        "找找|zhao3 zhao5"
+      ],
+      "spoken": "ni3/bie2/zhao2 ji2 , wo3 men5/xian1/zhao3 zhao5 .",
+      "de": "Reg dich nicht auf, lass uns erst mal suchen."
+    },
+    {
+      "id": "h3-l08-s27",
+      "zh": "怎么办呢？",
+      "words": [
+        "怎么办|zen3 me5 ban4",
+        "呢|ne5"
+      ],
+      "spoken": "zen3 me5 ban4/ne5 ?",
+      "de": "Was machen wir jetzt?"
+    },
+    {
+      "id": "h3-l08-s28",
+      "zh": "欣怡也很着急。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "也|ye3",
+        "很|hen3",
+        "着急|zhao2 ji2"
+      ],
+      "spoken": "xin1 yi2/ye2/hen3/zhao2 ji2 .",
+      "de": "Auch Xinyi macht sich Sorgen."
+    },
+    {
+      "id": "h3-l08-s29",
+      "zh": "别着急，慢慢找。",
+      "words": [
+        "别|bie2",
+        "着急|zhao2 ji2",
+        "慢慢|man4 man4",
+        "找|zhao3"
+      ],
+      "spoken": "bie2/zhao2 ji2 , man4 man4/zhao3 .",
+      "de": "Keine Hektik, such in Ruhe."
+    },
+    {
+      "id": "h3-l08-v04",
+      "zh": "我的手机不见了，怎么办？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "不见|bu2 jian4",
+        "了|le5",
+        "怎么办|zen3 me5 ban4"
+      ],
+      "spoken": "wo3/de5/shou3 ji1/bu2 jian4/le5 , zen3 me5 ban4 ?",
+      "de": "Mein Handy ist weg, was mache ich jetzt?",
+      "of": "h3-l08-s24"
+    },
+    {
+      "id": "h3-l08-v05",
+      "zh": "浩然很着急。",
+      "words": [
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "着急|zhao2 ji2"
+      ],
+      "spoken": "hao4 ran2/hen3/zhao2 ji2 .",
+      "de": "Haoran ist ganz nervös.",
+      "of": "h3-l08-s25"
+    },
+    {
+      "id": "h3-l08-s30",
+      "zh": "我的自行车被人骑走了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "自行车|zi4 xing2 che1",
+        "被|bei4",
+        "人|ren2",
+        "骑|qi2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/zi4 xing2 che1/bei4/ren2/qi2/zou3/le5 .",
+      "de": "Jemand ist mit meinem Fahrrad weggefahren.",
+      "lit": "Mein Fahrrad wurde von jemandem weggefahren."
+    },
+    {
+      "id": "h3-l08-s31",
+      "zh": "车是不是被人骑走了？",
+      "words": [
+        "车|che1",
+        "是|shi4",
+        "不|bu4",
+        "是|shi4",
+        "被|bei4",
+        "人|ren2",
+        "骑|qi2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "che1/shi4/bu5/shi4/bei4/ren2/qi2/zou3/le5 ?",
+      "de": "Ist jemand mit dem Rad weggefahren?"
+    },
+    {
+      "id": "h3-l08-s32",
+      "zh": "蛋糕被猫吃了。",
+      "words": [
+        "蛋糕|dan4 gao1",
+        "被|bei4",
+        "猫|mao1",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "dan4 gao1/bei4/mao1/chi1/le5 .",
+      "de": "Die Katze hat den Kuchen gefressen.",
+      "lit": "Der Kuchen wurde von der Katze gefressen."
+    },
+    {
+      "id": "h3-l08-s33",
+      "zh": "冰箱里的苹果被谁吃了？",
+      "words": [
+        "冰箱|bing1 xiang1",
+        "里|li3",
+        "的|de5",
+        "苹果|ping2 guo3",
+        "被|bei4",
+        "谁|shei2",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "bing1 xiang1/li5/de5/ping2 guo3/bei4/shei2/chi1/le5 ?",
+      "de": "Wer hat die Äpfel aus dem Kühlschrank gegessen?"
+    },
+    {
+      "id": "h3-l08-s34",
+      "zh": "我的包被人拿走了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "包|bao1",
+        "被|bei4",
+        "人|ren2",
+        "拿|na2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/bao1/bei4/ren2/na2/zou3/le5 .",
+      "de": "Jemand hat meine Tasche mitgenommen."
+    },
+    {
+      "id": "h3-l08-s35",
+      "zh": "门被关上了。",
+      "words": [
+        "门|men2",
+        "被|bei4",
+        "关|guan1",
+        "上|shang4",
+        "了|le5"
+      ],
+      "spoken": "men2/bei4/guan1/shang4/le5 .",
+      "de": "Die Tür wurde zugemacht."
+    },
+    {
+      "id": "h3-l08-s36",
+      "zh": "我的书被欣怡拿走了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "书|shu1",
+        "被|bei4",
+        "欣怡|xin1 yi2",
+        "拿|na2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/shu1/bei4/xin1 yi2/na2/zou3/le5 .",
+      "de": "Xinyi hat mein Buch mitgenommen."
+    },
+    {
+      "id": "h3-l08-s37",
+      "zh": "饺子被他吃完了。",
+      "words": [
+        "饺子|jiao3 zi5",
+        "被|bei4",
+        "他|ta1",
+        "吃|chi1",
+        "完|wan2",
+        "了|le5"
+      ],
+      "spoken": "jiao3 zi5/bei4/ta1/chi1/wan2/le5 .",
+      "de": "Er hat die Jiaozi aufgegessen."
+    },
+    {
+      "id": "h3-l08-v06",
+      "zh": "保罗的面包被狗吃了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "的|de5",
+        "面包|mian4 bao1",
+        "被|bei4",
+        "狗|gou3",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/de5/mian4 bao1/bei4/gou3/chi1/le5 .",
+      "de": "Der Hund hat Pauls Brot gefressen.",
+      "of": "h3-l08-s32"
+    },
+    {
+      "id": "h3-l08-v07",
+      "zh": "我的手机被人拿走了。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "手机|shou3 ji1",
+        "被|bei4",
+        "人|ren2",
+        "拿|na2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/shou3 ji1/bei4/ren2/na2/zou3/le5 .",
+      "de": "Jemand hat mein Handy mitgenommen.",
+      "of": "h3-l08-s30"
+    },
+    {
+      "id": "h3-l08-s38",
+      "zh": "刚才车还在门口，现在不见了。",
+      "words": [
+        "刚才|gang1 cai2",
+        "车|che1",
+        "还|hai2",
+        "在|zai4",
+        "门口|men2 kou3",
+        "现在|xian4 zai4",
+        "不见|bu2 jian4",
+        "了|le5"
+      ],
+      "spoken": "gang1 cai2/che1/hai2/zai4/men2 kou3 , xian4 zai4/bu2 jian4/le5 .",
+      "de": "Eben stand das Rad noch vor der Tür, jetzt ist es weg.",
+      "alt": [
+        "车刚才还在门口，现在不见了。"
+      ]
+    },
+    {
+      "id": "h3-l08-s39",
+      "zh": "我刚发现，我的自行车被人骑走了。",
+      "words": [
+        "我|wo3",
+        "刚|gang1",
+        "发现|fa1 xian4",
+        "我|wo3",
+        "的|de5",
+        "自行车|zi4 xing2 che1",
+        "被|bei4",
+        "人|ren2",
+        "骑|qi2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "wo3/gang1/fa1 xian4 , wo3/de5/zi4 xing2 che1/bei4/ren2/qi2/zou3/le5 .",
+      "de": "Ich habe gerade gemerkt, dass jemand mit meinem Fahrrad weggefahren ist."
+    },
+    {
+      "id": "h3-l08-s40",
+      "zh": "别着急，我们去问问超市的人。",
+      "words": [
+        "别|bie2",
+        "着急|zhao2 ji2",
+        "我们|wo3 men5",
+        "去|qu4",
+        "问问|wen4 wen5",
+        "超市|chao1 shi4",
+        "的|de5",
+        "人|ren2"
+      ],
+      "spoken": "bie2/zhao2 ji2 , wo3 men5/qu4/wen4 wen5/chao1 shi4/de5/ren2 .",
+      "de": "Keine Aufregung, wir fragen mal die Leute im Supermarkt."
+    },
+    {
+      "id": "h3-l08-s41",
+      "zh": "我的自行车很旧，谁骑走了呢？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "自行车|zi4 xing2 che1",
+        "很|hen3",
+        "旧|jiu4",
+        "谁|shei2",
+        "骑|qi2",
+        "走|zou3",
+        "了|le5",
+        "呢|ne5"
+      ],
+      "spoken": "wo3/de5/zi4 xing2 che1/hen3/jiu4 , shei2/qi2/zou3/le5/ne5 ?",
+      "de": "Mein Fahrrad ist ganz alt, wer ist denn damit weggefahren?"
+    },
+    {
+      "id": "h3-l08-s42",
+      "zh": "刚才我把车放在这儿了。",
+      "words": [
+        "刚才|gang1 cai2",
+        "我|wo3",
+        "把|ba3",
+        "车|che1",
+        "放|fang4",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "了|le5"
+      ],
+      "spoken": "gang1 cai2/wo2/ba3/che1/fang4/zai4/zhe4 r5/le5 .",
+      "de": "Vorhin habe ich das Rad hier abgestellt.",
+      "alt": [
+        "我刚才把车放在这儿了。"
+      ]
+    },
+    {
+      "id": "h3-l08-v08",
+      "zh": "刚才手机还在桌子上，现在不见了。",
+      "words": [
+        "刚才|gang1 cai2",
+        "手机|shou3 ji1",
+        "还|hai2",
+        "在|zai4",
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "现在|xian4 zai4",
+        "不见|bu2 jian4",
+        "了|le5"
+      ],
+      "spoken": "gang1 cai2/shou3 ji1/hai2/zai4/zhuo1 zi5/shang5 , xian4 zai4/bu2 jian4/le5 .",
+      "de": "Eben lag das Handy noch auf dem Tisch, jetzt ist es weg.",
+      "alt": [
+        "手机刚才还在桌子上，现在不见了。"
+      ],
+      "of": "h3-l08-s38"
+    },
+    {
+      "id": "h3-l08-v09",
+      "zh": "你发现了什么问题？",
+      "words": [
+        "你|ni3",
+        "发现|fa1 xian4",
+        "了|le5",
+        "什么|shen2 me5",
+        "问题|wen4 ti2"
+      ],
+      "spoken": "ni3/fa1 xian4/le5/shen2 me5/wen4 ti2 ?",
+      "de": "Was für ein Problem hast du entdeckt?",
+      "of": "h3-l08-s10"
+    },
+    {
+      "id": "h3-l08-v10",
+      "zh": "我刚从银行出来。",
+      "words": [
+        "我|wo3",
+        "刚|gang1",
+        "从|cong2",
+        "银行|yin2 hang2",
+        "出来|chu1 lai2"
+      ],
+      "spoken": "wo3/gang1/cong2/yin2 hang2/chu1 lai5 .",
+      "de": "Ich bin gerade erst aus der Bank gekommen.",
+      "of": "h3-l08-s03"
+    },
+    {
+      "id": "h3-l09-s01",
+      "zh": "我用手机上的地图找饭馆。",
+      "words": [
+        "我|wo3",
+        "用|yong4",
+        "手机|shou3 ji1",
+        "上|shang4",
+        "的|de5",
+        "地图|di4 tu2",
+        "找|zhao3",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "wo3/yong4/shou3 ji1/shang5/de5/di4 tu2/zhao3/fan4 guan3 .",
+      "de": "Ich suche das Restaurant mit der Karte auf dem Handy."
+    },
+    {
+      "id": "h3-l09-s02",
+      "zh": "你看看地图。",
+      "words": [
+        "你|ni3",
+        "看看|kan4 kan5",
+        "地图|di4 tu2"
+      ],
+      "spoken": "ni3/kan4 kan5/di4 tu2 .",
+      "de": "Schau mal auf die Karte."
+    },
+    {
+      "id": "h3-l09-s03",
+      "zh": "方向对吗？",
+      "words": [
+        "方向|fang1 xiang4",
+        "对|dui4",
+        "吗|ma5"
+      ],
+      "spoken": "fang1 xiang4/dui4/ma5 ?",
+      "de": "Stimmt die Richtung?"
+    },
+    {
+      "id": "h3-l09-s04",
+      "zh": "一直往前走。",
+      "words": [
+        "一直|yi4 zhi2",
+        "往|wang3",
+        "前|qian2",
+        "走|zou3"
+      ],
+      "spoken": "yi4 zhi2/wang3/qian2/zou3 .",
+      "de": "Geh immer geradeaus.",
+      "alt": [
+        "往前一直走。"
+      ]
+    },
+    {
+      "id": "h3-l09-s05",
+      "zh": "我们走错方向了。",
+      "words": [
+        "我们|wo3 men5",
+        "走|zou3",
+        "错|cuo4",
+        "方向|fang1 xiang4",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/zou3/cuo4/fang1 xiang4/le5 .",
+      "de": "Wir sind in die falsche Richtung gegangen."
+    },
+    {
+      "id": "h3-l09-s06",
+      "zh": "我不太会看地图。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "太|tai4",
+        "会|hui4",
+        "看|kan4",
+        "地图|di4 tu2"
+      ],
+      "spoken": "wo3/bu2/tai4/hui4/kan4/di4 tu2 .",
+      "de": "Ich kann nicht so gut Karten lesen."
+    },
+    {
+      "id": "h3-l09-s07",
+      "zh": "一直走，饭馆就在前面。",
+      "words": [
+        "一直|yi4 zhi2",
+        "走|zou3",
+        "饭馆|fan4 guan3",
+        "就|jiu4",
+        "在|zai4",
+        "前面|qian2 mian4"
+      ],
+      "spoken": "yi4 zhi2/zou3 , fan4 guan3/jiu4/zai4/qian2 mian5 .",
+      "de": "Geh immer geradeaus, das Restaurant ist gleich da vorn."
+    },
+    {
+      "id": "h3-l09-s08",
+      "zh": "饭馆在哪个方向？",
+      "words": [
+        "饭馆|fan4 guan3",
+        "在|zai4",
+        "哪|na3",
+        "个|ge4",
+        "方向|fang1 xiang4"
+      ],
+      "spoken": "fan4 guan3/zai4/na3/ge5/fang1 xiang4 ?",
+      "de": "In welcher Richtung liegt das Restaurant?"
+    },
+    {
+      "id": "h3-l09-v01",
+      "zh": "你看看手机上的地图。",
+      "words": [
+        "你|ni3",
+        "看看|kan4 kan5",
+        "手机|shou3 ji1",
+        "上|shang4",
+        "的|de5",
+        "地图|di4 tu2"
+      ],
+      "spoken": "ni3/kan4 kan5/shou3 ji1/shang5/de5/di4 tu2 .",
+      "de": "Schau mal auf die Karte auf dem Handy.",
+      "of": "h3-l09-s02"
+    },
+    {
+      "id": "h3-l09-v02",
+      "zh": "一直往前骑。",
+      "words": [
+        "一直|yi4 zhi2",
+        "往|wang3",
+        "前|qian2",
+        "骑|qi2"
+      ],
+      "spoken": "yi4 zhi2/wang3/qian2/qi2 .",
+      "de": "Fahr immer geradeaus.",
+      "alt": [
+        "往前一直骑。"
+      ],
+      "of": "h3-l09-s04"
+    },
+    {
+      "id": "h3-l09-s09",
+      "zh": "饭馆在东边。",
+      "words": [
+        "饭馆|fan4 guan3",
+        "在|zai4",
+        "东|dong1",
+        "边|bian1"
+      ],
+      "spoken": "fan4 guan3/zai4/dong1/bian1 .",
+      "de": "Das Restaurant ist im Osten."
+    },
+    {
+      "id": "h3-l09-s10",
+      "zh": "我们往北走。",
+      "words": [
+        "我们|wo3 men5",
+        "往|wang3",
+        "北|bei3",
+        "走|zou3"
+      ],
+      "spoken": "wo3 men5/wang2/bei2/zou3 .",
+      "de": "Wir gehen nach Norden."
+    },
+    {
+      "id": "h3-l09-s11",
+      "zh": "学校在小区的南边。",
+      "words": [
+        "学校|xue2 xiao4",
+        "在|zai4",
+        "小区|xiao3 qu1",
+        "的|de5",
+        "南|nan2",
+        "边|bian1"
+      ],
+      "spoken": "xue2 xiao4/zai4/xiao3 qu1/de5/nan2/bian1 .",
+      "de": "Die Uni liegt südlich der Wohnanlage."
+    },
+    {
+      "id": "h3-l09-s12",
+      "zh": "银行在超市和学校中间。",
+      "words": [
+        "银行|yin2 hang2",
+        "在|zai4",
+        "超市|chao1 shi4",
+        "和|he2",
+        "学校|xue2 xiao4",
+        "中间|zhong1 jian1"
+      ],
+      "spoken": "yin2 hang2/zai4/chao1 shi4/he2/xue2 xiao4/zhong1 jian1 .",
+      "de": "Die Bank liegt zwischen Supermarkt und Uni."
+    },
+    {
+      "id": "h3-l09-s13",
+      "zh": "哪边是北？",
+      "words": [
+        "哪|na3",
+        "边|bian1",
+        "是|shi4",
+        "北|bei3"
+      ],
+      "spoken": "na3/bian1/shi4/bei3 ?",
+      "de": "Wo ist Norden?"
+    },
+    {
+      "id": "h3-l09-s14",
+      "zh": "超市在学校的北边。",
+      "words": [
+        "超市|chao1 shi4",
+        "在|zai4",
+        "学校|xue2 xiao4",
+        "的|de5",
+        "北|bei3",
+        "边|bian1"
+      ],
+      "spoken": "chao1 shi4/zai4/xue2 xiao4/de5/bei3/bian1 .",
+      "de": "Der Supermarkt liegt nördlich der Uni."
+    },
+    {
+      "id": "h3-l09-s15",
+      "zh": "东边和西边都有地铁站。",
+      "words": [
+        "东|dong1",
+        "边|bian1",
+        "和|he2",
+        "西|xi1",
+        "边|bian1",
+        "都|dou1",
+        "有|you3",
+        "地铁|di4 tie3",
+        "站|zhan4"
+      ],
+      "spoken": "dong1/bian1/he2/xi1/bian1/dou1/you3/di4 tie3/zhan4 .",
+      "de": "Im Osten und im Westen gibt es U-Bahn-Stationen."
+    },
+    {
+      "id": "h3-l09-s16",
+      "zh": "饭馆在学校的东北方向。",
+      "words": [
+        "饭馆|fan4 guan3",
+        "在|zai4",
+        "学校|xue2 xiao4",
+        "的|de5",
+        "东北|dong1 bei3",
+        "方向|fang1 xiang4"
+      ],
+      "spoken": "fan4 guan3/zai4/xue2 xiao4/de5/dong1 bei3/fang1 xiang4 .",
+      "de": "Das Restaurant liegt nordöstlich der Uni."
+    },
+    {
+      "id": "h3-l09-s17",
+      "zh": "王叔叔是东北人。",
+      "words": [
+        "王|wang2",
+        "叔叔|shu1 shu5",
+        "是|shi4",
+        "东北|dong1 bei3",
+        "人|ren2"
+      ],
+      "spoken": "wang2/shu1 shu5/shi4/dong1 bei3/ren2 .",
+      "de": "Herr Wang kommt aus dem Nordosten Chinas."
+    },
+    {
+      "id": "h3-l09-s18",
+      "zh": "我们要往西南走。",
+      "words": [
+        "我们|wo3 men5",
+        "要|yao4",
+        "往|wang3",
+        "西南|xi1 nan2",
+        "走|zou3"
+      ],
+      "spoken": "wo3 men5/yao4/wang3/xi1 nan2/zou3 .",
+      "de": "Wir müssen nach Südwesten gehen."
+    },
+    {
+      "id": "h3-l09-s19",
+      "zh": "西北边有一个大公园。",
+      "words": [
+        "西北|xi1 bei3",
+        "边|bian1",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "大|da4",
+        "公园|gong1 yuan2"
+      ],
+      "spoken": "xi1 bei3/bian1/you3/yi2/ge5/da4/gong1 yuan2 .",
+      "de": "Im Nordwesten gibt es einen großen Park."
+    },
+    {
+      "id": "h3-l09-s20",
+      "zh": "地铁站在小区的东南边。",
+      "words": [
+        "地铁|di4 tie3",
+        "站|zhan4",
+        "在|zai4",
+        "小区|xiao3 qu1",
+        "的|de5",
+        "东南|dong1 nan2",
+        "边|bian1"
+      ],
+      "spoken": "di4 tie3/zhan4/zai4/xiao3 qu1/de5/dong1 nan2/bian1 .",
+      "de": "Die U-Bahn-Station liegt südöstlich der Wohnanlage."
+    },
+    {
+      "id": "h3-l09-s21",
+      "zh": "这是西北还是东北？",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "西北|xi1 bei3",
+        "还是|hai2 shi5",
+        "东北|dong1 bei3"
+      ],
+      "spoken": "zhe4/shi4/xi1 bei3/hai2 shi5/dong1 bei3 ?",
+      "de": "Ist das Nordwesten oder Nordosten?"
+    },
+    {
+      "id": "h3-l09-s22",
+      "zh": "浩然不知道哪边是北。",
+      "words": [
+        "浩然|hao4 ran2",
+        "不|bu4",
+        "知道|zhi1 dao4",
+        "哪|na3",
+        "边|bian1",
+        "是|shi4",
+        "北|bei3"
+      ],
+      "spoken": "hao4 ran2/bu4/zhi1 dao4/na3/bian1/shi4/bei3 .",
+      "de": "Haoran weiß nicht, wo Norden ist."
+    },
+    {
+      "id": "h3-l09-v03",
+      "zh": "我们要往东南走。",
+      "words": [
+        "我们|wo3 men5",
+        "要|yao4",
+        "往|wang3",
+        "东南|dong1 nan2",
+        "走|zou3"
+      ],
+      "spoken": "wo3 men5/yao4/wang3/dong1 nan2/zou3 .",
+      "de": "Wir müssen nach Südosten gehen.",
+      "of": "h3-l09-s18"
+    },
+    {
+      "id": "h3-l09-s23",
+      "zh": "向北走，不是向南走！",
+      "words": [
+        "向|xiang4",
+        "北|bei3",
+        "走|zou3",
+        "不|bu4",
+        "是|shi4",
+        "向|xiang4",
+        "南|nan2",
+        "走|zou3"
+      ],
+      "spoken": "xiang4/bei2/zou3 , bu2/shi4/xiang4/nan2/zou3 !",
+      "de": "Geh nach Norden, nicht nach Süden!"
+    },
+    {
+      "id": "h3-l09-s24",
+      "zh": "一直向东走。",
+      "words": [
+        "一直|yi4 zhi2",
+        "向|xiang4",
+        "东|dong1",
+        "走|zou3"
+      ],
+      "spoken": "yi4 zhi2/xiang4/dong1/zou3 .",
+      "de": "Geh immer geradeaus nach Osten.",
+      "alt": [
+        "向东一直走。"
+      ]
+    },
+    {
+      "id": "h3-l09-s25",
+      "zh": "丽娜向他走过去。",
+      "words": [
+        "丽娜|li4 na4",
+        "向|xiang4",
+        "他|ta1",
+        "走|zou3",
+        "过去|guo4 qu4"
+      ],
+      "spoken": "li4 na4/xiang4/ta1/zou3/guo4 qu5 .",
+      "de": "Lena geht auf ihn zu."
+    },
+    {
+      "id": "h3-l09-s26",
+      "zh": "向前看！",
+      "words": [
+        "向|xiang4",
+        "前|qian2",
+        "看|kan4"
+      ],
+      "spoken": "xiang4/qian2/kan4 !",
+      "de": "Schau nach vorn!"
+    },
+    {
+      "id": "h3-l09-s27",
+      "zh": "你向左看，饭馆就在那儿。",
+      "words": [
+        "你|ni3",
+        "向|xiang4",
+        "左|zuo3",
+        "看|kan4",
+        "饭馆|fan4 guan3",
+        "就|jiu4",
+        "在|zai4",
+        "那儿|na4 r5"
+      ],
+      "spoken": "ni3/xiang4/zuo3/kan4 , fan4 guan3/jiu4/zai4/na4 r5 .",
+      "de": "Schau nach links, das Restaurant ist gleich dort."
+    },
+    {
+      "id": "h3-l09-s28",
+      "zh": "我们向西走了半天。",
+      "words": [
+        "我们|wo3 men5",
+        "向|xiang4",
+        "西|xi1",
+        "走|zou3",
+        "了|le5",
+        "半天|ban4 tian1"
+      ],
+      "spoken": "wo3 men5/xiang4/xi1/zou3/le5/ban4 tian1 .",
+      "de": "Wir sind eine ganze Weile nach Westen gegangen."
+    },
+    {
+      "id": "h3-l09-s29",
+      "zh": "浩然向我们走过来。",
+      "words": [
+        "浩然|hao4 ran2",
+        "向|xiang4",
+        "我们|wo3 men5",
+        "走|zou3",
+        "过来|guo4 lai2"
+      ],
+      "spoken": "hao4 ran2/xiang4/wo3 men5/zou3/guo4 lai5 .",
+      "de": "Haoran kommt auf uns zu."
+    },
+    {
+      "id": "h3-l09-v04",
+      "zh": "一直向西走。",
+      "words": [
+        "一直|yi4 zhi2",
+        "向|xiang4",
+        "西|xi1",
+        "走|zou3"
+      ],
+      "spoken": "yi4 zhi2/xiang4/xi1/zou3 .",
+      "de": "Geh immer geradeaus nach Westen.",
+      "alt": [
+        "向西一直走。"
+      ],
+      "of": "h3-l09-s24"
+    },
+    {
+      "id": "h3-l09-v05",
+      "zh": "保罗向他们走过去。",
+      "words": [
+        "保罗|bao3 luo2",
+        "向|xiang4",
+        "他们|ta1 men5",
+        "走|zou3",
+        "过去|guo4 qu4"
+      ],
+      "spoken": "bao3 luo2/xiang4/ta1 men5/zou3/guo4 qu5 .",
+      "de": "Paul geht auf sie zu.",
+      "of": "h3-l09-s25"
+    },
+    {
+      "id": "h3-l09-s30",
+      "zh": "饭馆在东边，我们一直向东走吧。",
+      "words": [
+        "饭馆|fan4 guan3",
+        "在|zai4",
+        "东|dong1",
+        "边|bian1",
+        "我们|wo3 men5",
+        "一直|yi4 zhi2",
+        "向|xiang4",
+        "东|dong1",
+        "走|zou3",
+        "吧|ba5"
+      ],
+      "spoken": "fan4 guan3/zai4/dong1/bian1 , wo3 men5/yi4 zhi2/xiang4/dong1/zou3/ba5 .",
+      "de": "Das Restaurant ist im Osten, lass uns immer geradeaus nach Osten gehen.",
+      "alt": [
+        "饭馆在东边，我们向东一直走吧。"
+      ]
+    },
+    {
+      "id": "h3-l09-s31",
+      "zh": "我看了半天地图，还不知道方向。",
+      "words": [
+        "我|wo3",
+        "看|kan4",
+        "了|le5",
+        "半天|ban4 tian1",
+        "地图|di4 tu2",
+        "还|hai2",
+        "不|bu4",
+        "知道|zhi1 dao4",
+        "方向|fang1 xiang4"
+      ],
+      "spoken": "wo3/kan4/le5/ban4 tian1/di4 tu2 , hai2/bu4/zhi1 dao4/fang1 xiang4 .",
+      "de": "Ich habe eine ganze Weile auf die Karte geschaut und kenne die Richtung immer noch nicht."
+    },
+    {
+      "id": "h3-l09-s32",
+      "zh": "学校的北边有一家很好的饭馆。",
+      "words": [
+        "学校|xue2 xiao4",
+        "的|de5",
+        "北|bei3",
+        "边|bian1",
+        "有|you3",
+        "一|yi1",
+        "家|jia1",
+        "很|hen3",
+        "好|hao3",
+        "的|de5",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "xue2 xiao4/de5/bei3/bian1/you3/yi4/jia1/hen2/hao3/de5/fan4 guan3 .",
+      "de": "Nördlich der Uni gibt es ein sehr gutes Restaurant."
+    },
+    {
+      "id": "h3-l09-s33",
+      "zh": "我们走错了，饭馆在西南边。",
+      "words": [
+        "我们|wo3 men5",
+        "走|zou3",
+        "错|cuo4",
+        "了|le5",
+        "饭馆|fan4 guan3",
+        "在|zai4",
+        "西南|xi1 nan2",
+        "边|bian1"
+      ],
+      "spoken": "wo3 men5/zou3/cuo4/le5 , fan4 guan3/zai4/xi1 nan2/bian1 .",
+      "de": "Wir sind falsch gegangen, das Restaurant liegt im Südwesten."
+    },
+    {
+      "id": "h3-l09-s34",
+      "zh": "向东走了十分钟，我们找到了饭馆。",
+      "words": [
+        "向|xiang4",
+        "东|dong1",
+        "走|zou3",
+        "了|le5",
+        "十|shi2",
+        "分钟|fen1 zhong1",
+        "我们|wo3 men5",
+        "找|zhao3",
+        "到|dao4",
+        "了|le5",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "xiang4/dong1/zou3/le5/shi2/fen1 zhong1 , wo3 men5/zhao3/dao4/le5/fan4 guan3 .",
+      "de": "Nach zehn Minuten Richtung Osten haben wir das Restaurant gefunden."
+    },
+    {
+      "id": "h3-l09-v06",
+      "zh": "小区的南边有一家很好的饭馆。",
+      "words": [
+        "小区|xiao3 qu1",
+        "的|de5",
+        "南|nan2",
+        "边|bian1",
+        "有|you3",
+        "一|yi1",
+        "家|jia1",
+        "很|hen3",
+        "好|hao3",
+        "的|de5",
+        "饭馆|fan4 guan3"
+      ],
+      "spoken": "xiao3 qu1/de5/nan2/bian1/you3/yi4/jia1/hen2/hao3/de5/fan4 guan3 .",
+      "de": "Südlich der Wohnanlage gibt es ein sehr gutes Restaurant.",
+      "of": "h3-l09-s32"
+    },
+    {
+      "id": "h3-l09-v07",
+      "zh": "超市在西边，我们一直向西走吧。",
+      "words": [
+        "超市|chao1 shi4",
+        "在|zai4",
+        "西|xi1",
+        "边|bian1",
+        "我们|wo3 men5",
+        "一直|yi4 zhi2",
+        "向|xiang4",
+        "西|xi1",
+        "走|zou3",
+        "吧|ba5"
+      ],
+      "spoken": "chao1 shi4/zai4/xi1/bian1 , wo3 men5/yi4 zhi2/xiang4/xi1/zou3/ba5 .",
+      "de": "Der Supermarkt ist im Westen, lass uns immer geradeaus nach Westen gehen.",
+      "alt": [
+        "超市在西边，我们向西一直走吧。"
+      ],
+      "of": "h3-l09-s30"
+    },
+    {
+      "id": "h3-l09-v08",
+      "zh": "超市在银行和小区中间。",
+      "words": [
+        "超市|chao1 shi4",
+        "在|zai4",
+        "银行|yin2 hang2",
+        "和|he2",
+        "小区|xiao3 qu1",
+        "中间|zhong1 jian1"
+      ],
+      "spoken": "chao1 shi4/zai4/yin2 hang2/he2/xiao3 qu1/zhong1 jian1 .",
+      "de": "Der Supermarkt liegt zwischen Bank und Wohnanlage.",
+      "of": "h3-l09-s12"
     }
   ]
 }

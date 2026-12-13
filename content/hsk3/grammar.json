@@ -501,6 +501,385 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-g14",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 171",
+      "title": "Nicht nötig: 不用",
+      "summary": "不用 (búyòng) vor dem Verb heißt „nicht brauchen, nicht müssen“: 您不用等。 Sie brauchen nicht zu warten.",
+      "explain": [
+        "不用 steht nach dem Subjekt vor dem Verb und sagt, dass etwas nicht nötig ist: 你不用帮我。 Du musst mir nicht helfen. Auch eine Zeit kann davorstehen: 明天我不用上课。",
+        "Allein lehnt 不用 ein Angebot freundlich ab: 我帮你吧？——不用了，谢谢！ Soll ich dir helfen? – Nicht nötig, danke!",
+        "不用 verbietet nichts. „Tu das nicht!“ heißt 别 oder 不要: 别等我！ Warte nicht auf mich! 不用等我 heißt dagegen: Du brauchst nicht auf mich zu warten."
+      ],
+      "patterns": [
+        {
+          "form": "不用 + Verb",
+          "de": "nicht brauchen, nicht müssen"
+        },
+        {
+          "form": "不用了，谢谢！",
+          "de": "Nicht nötig, danke!"
+        },
+        {
+          "form": "别 / 不要 + Verb",
+          "de": "tu das nicht!"
+        }
+      ],
+      "examples": [
+        "h3-l06-s16",
+        "h3-l06-s17",
+        "h3-l06-s18"
+      ],
+      "pitfalls": [
+        "Deutsches „nicht müssen“ heißt 不用, nicht 不要: 你不用来 „du musst nicht kommen“, 你不要来 „komm nicht“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g16",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 205",
+      "title": "Festhalten und erreichen: 记住, 买到",
+      "summary": "Nach dem Verb sagt 住, dass etwas fest bleibt: 记住 „sich merken“. 到 sagt, dass man erreicht, was man wollte: 找到 „finden“, 买到 „kaufen können“.",
+      "explain": [
+        "住 (zhù) nach dem Verb heißt „fest, sodass es bleibt“. So wird aus 记 „aufschreiben, sich merken“ 记住 „sich fest merken“: 请记住您的密码。 Bitte merken Sie sich Ihre PIN.",
+        "到 (dào) nach dem Verb sagt, dass man ans Ziel gekommen ist: 找到 „suchen und finden“, 买到 „kaufen können, bekommen“, 拿到 „in die Hand bekommen“: 我拿到银行卡了！ Ich habe die Bankkarte bekommen!",
+        "Wie bei 听懂 und 做完 verneint man mit 没: 我没找到护照。 Ich habe den Pass nicht gefunden. Das Ding steht oft vorn: 密码我记住了。 Die PIN habe ich mir gemerkt."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 住",
+          "de": "fest: 记住 sich merken"
+        },
+        {
+          "form": "Verb + 到",
+          "de": "erreicht: 找到, 买到, 拿到"
+        },
+        {
+          "form": "没 + Verb + 住 / 到",
+          "de": "nicht gemerkt, nicht gefunden …"
+        }
+      ],
+      "examples": [
+        "h3-l06-s29",
+        "h3-l06-s30",
+        "h3-l06-s31",
+        "h3-l06-s32"
+      ],
+      "pitfalls": [
+        "记得 heißt „sich erinnern, noch wissen“ (我记得他), 记住 „sich etwas merken, einprägen“ (请记住！).",
+        "找 allein heißt nur „suchen“: 我找银行 ich suche die Bank; 我找到银行了 ich habe sie gefunden."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g15",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Bankkarte und Handy",
+      "summary": "Wer länger in China lebt, kann ein Konto bei einer chinesischen Bank eröffnen und die Karte mit 微信 (wēixìn) oder 支付宝 (zhīfùbǎo) verbinden.",
+      "explain": [
+        "Das Konto eröffnet man persönlich am Schalter. Man zieht am Automaten eine Nummer, zeigt seinen Pass und gibt eine chinesische Handynummer an, die mit echtem Namen angemeldet ist.",
+        "Die Bank gibt eine Debitkarte aus, 借记卡 (jièjìkǎ): Was man bezahlt, geht gleich vom Konto ab. Manche Banken verlangen eine erste Einzahlung, bevor das Konto läuft.",
+        "Wer mit 支付宝 (zhīfùbǎo) bezahlt, braucht die Geheimzahl der Karte nicht, sondern tippt das Passwort der App. Beides heißt 密码 (mìmǎ)."
+      ],
+      "patterns": [
+        {
+          "form": "银联 (Yínlián)",
+          "de": "UnionPay, Kartennetz der chinesischen Banken"
+        },
+        {
+          "form": "借记卡 (jièjìkǎ)",
+          "de": "Debitkarte"
+        },
+        {
+          "form": "密码 (mìmǎ)",
+          "de": "Geheimzahl, Passwort"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g17",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 160",
+      "title": "Zählwörter für Fahrzeuge und Griffe: 一辆车, 一班地铁 (yì bān dìtiě), 一把椅子",
+      "summary": "辆 (liàng) zählt Fahrzeuge mit Rädern, 班 Fahrten nach Fahrplan, 把 Stühle und Dinge, die man am Griff fasst.",
+      "explain": [
+        "辆 steht bei Fahrrädern, Autos, Bussen und Taxis: 一辆自行车 ein Fahrrad, 两辆出租车 zwei Taxis. 这辆自行车是旧的。 Dieses Fahrrad ist gebraucht.",
+        "班 kennst du aus 上班 und als Klasse. Als Zählwort zählt es Fahrten nach Fahrplan: 下一班地铁 (xià yì bān dìtiě) die nächste U-Bahn.",
+        "把 kennst du vor dem Ding (把箱子放在这儿). Als Zählwort steht es bei Stühlen und bei Dingen mit Griff: 一把椅子 ein Stuhl, 一把伞 (sǎn) ein Regenschirm."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl / 这 / 那 + 辆 + Fahrzeug",
+          "de": "Fahrräder, Autos, Busse, Taxis"
+        },
+        {
+          "form": "下一班 (xià yì bān) + Bahn / Bus",
+          "de": "die nächste … (nach Fahrplan)"
+        },
+        {
+          "form": "Zahl / 这 / 那 + 把 + 椅子",
+          "de": "Stühle, Dinge mit Griff"
+        }
+      ],
+      "examples": [
+        "h3-l07-s09",
+        "h3-l07-s10",
+        "h3-l07-s12",
+        "h3-l07-s13"
+      ],
+      "pitfalls": [
+        "Für Fahrzeuge nimmt man 辆, nicht 个: 一辆自行车.",
+        "Das Zählwort 把 hat nichts mit dem 把 vor dem Ding zu tun: 这把椅子 heißt einfach „dieser Stuhl“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g18",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 195",
+      "title": "Kein einziges: 一辆车也没有",
+      "summary": "一 + Zählwort + Nomen + 也 oder 都 + Verneinung heißt „kein einziges, überhaupt kein“: 路上一辆车也没有。 Auf der Straße ist kein einziges Auto.",
+      "explain": [
+        "Vorn steht 一 mit Zählwort und Nomen, dann 也 oder 都 und die Verneinung mit dem Verb: 路口一个人都没有。 An der Kreuzung ist kein einziger Mensch.",
+        "Mit 没 geht es um 有 oder um Vergangenes: 我一个红绿灯也没看见。 Ich habe keine einzige Ampel gesehen. Mit 不 um Gewohnheiten, Wollen und Können.",
+        "So auch 一点儿也不 + Adjektiv „überhaupt nicht …“: 我一点儿也不累。 Ich bin überhaupt nicht müde."
+      ],
+      "patterns": [
+        {
+          "form": "一 + Zählwort + Nomen + 也 / 都 + 没 …",
+          "de": "kein einziges …"
+        },
+        {
+          "form": "一 + Zählwort + Nomen + 也 / 都 + 不 …",
+          "de": "kein einziges … (will, kann, tut)"
+        },
+        {
+          "form": "一点儿也不 + Adjektiv",
+          "de": "überhaupt nicht …"
+        }
+      ],
+      "examples": [
+        "h3-l07-s31",
+        "h3-l07-s32",
+        "h3-l07-s33",
+        "h3-l07-s34"
+      ],
+      "pitfalls": [
+        "Das „kein einziges …“ steht vor dem Verb: 我一个人也不认识 „ich kenne keinen einzigen Menschen“, nicht 我也不认识一个人."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g19",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 166",
+      "title": "Gerade eben: 刚, 刚刚 und 刚才",
+      "summary": "刚 und 刚刚 stehen vor dem Verb: „gerade erst“. 刚才 ist ein Zeitwort: „vorhin, eben noch“.",
+      "explain": [
+        "刚 (gāng) und 刚刚 stehen direkt vor dem Verb und sagen, dass etwas gerade erst geschehen ist: 我刚从超市出来。 Ich bin gerade erst aus dem Supermarkt gekommen. 刚刚 betont es noch mehr. Ähnlich sagt 才 in 我们才搬来 „wir sind gerade erst eingezogen“.",
+        "刚才 (gāngcái) ist ein Zeitwort wie 今天 und kann auch vor dem Subjekt stehen: 刚才车还在这儿。 Eben stand das Rad noch hier. Gesprochen kann auch 刚刚 so vorn stehen: 刚刚车还在这儿 (gānggāng chē hái zài zhèr)。 Verneinen kann man nach 刚才, nicht nach 刚: 我刚才没看见他。 Vorhin habe ich ihn nicht gesehen.",
+        "Nach 刚 und dem Verb kann eine Zeitdauer stehen: 车刚买两天。 Das Rad habe ich erst vor zwei Tagen gekauft. Das deutsche „gerade“ heißt auch „jetzt dabei“; das sagt 在 oder 正在 vor dem Verb: 我在吃饭。 Ich esse gerade."
+      ],
+      "patterns": [
+        {
+          "form": "刚 / 刚刚 + Verb",
+          "de": "gerade erst …"
+        },
+        {
+          "form": "刚才 + (Subjekt) + …",
+          "de": "vorhin, eben noch"
+        },
+        {
+          "form": "刚 + Verb + Zeitdauer",
+          "de": "erst vor …"
+        }
+      ],
+      "examples": [
+        "h3-l08-s02",
+        "h3-l08-s03",
+        "h3-l08-s04"
+      ],
+      "pitfalls": [
+        "没 steht nie vor 刚: 我刚才没去, nicht 我没刚去.",
+        "„Ich esse gerade“ heißt 我在吃饭; 我刚吃完饭 heißt „ich habe gerade gegessen“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g20",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 205",
+      "title": "Weg und zu: 骑走, 拿走, 关上",
+      "summary": "走 nach dem Verb heißt „weg“: 拿走 „wegnehmen, mitnehmen“, 骑走 „damit wegfahren“. 上 heißt „zu, fest dran“: 关上 „zumachen“.",
+      "explain": [
+        "走 nach dem Verb sagt, dass etwas danach weg ist: 拿走 „mitnehmen, wegnehmen“, 骑走 „damit wegfahren“. 谁把我的车骑走了？ Wer ist mit meinem Rad weggefahren?",
+        "上 heißt hier nicht „hinauf“ wie in 走上, sondern „zu, fest“: 关上 „zumachen“. 你把门关上了吗？ Hast du die Tür zugemacht?",
+        "Mit 把 steht das Ding vor dem Verb, wie bei 把箱子放在这儿. Verneint wird mit 没: 冰箱的门没关上。 Die Kühlschranktür ist nicht zu."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 走",
+          "de": "weg: 拿走, 骑走"
+        },
+        {
+          "form": "Verb + 上",
+          "de": "zu, fest: 关上"
+        },
+        {
+          "form": "把 + Ding + Verb + 走 / 上",
+          "de": "das Ding weg-…, zu-…"
+        }
+      ],
+      "examples": [
+        "h3-l08-s15",
+        "h3-l08-s17",
+        "h3-l08-s18"
+      ],
+      "pitfalls": [
+        "关 allein heißt schon „zumachen, ausschalten“; 关上 betont, dass es danach zu ist."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g21",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 175, 218",
+      "title": "Passiv: 自行车被人骑走了",
+      "summary": "被 (bèi) sagt, was mit jemandem oder etwas geschieht, meist etwas Unangenehmes: 我的自行车被人骑走了。 Jemand ist mit meinem Fahrrad weggefahren.",
+      "explain": [
+        "Vorn steht das Ding, mit dem etwas geschieht, dann 被 mit dem, der es tut, dann das Verb: 蛋糕被猫吃了。 Die Katze hat den Kuchen gefressen, wörtlich: Der Kuchen wurde von der Katze gefressen.",
+        "Weiß man nicht, wer es war, steht 被人 „von jemandem“ oder nur 被: 门被关上了。 Die Tür wurde zugemacht. Gefragt wird mit 谁: 冰箱里的苹果被谁吃了？ Wer hat die Äpfel aus dem Kühlschrank gegessen?",
+        "Das Verb steht nicht allein: Dahinter kommt ein Ergebnis wie 走 oder 完, oder 了. Verneint wird vor 被: 车没被骑走。 Mit dem Rad ist niemand weggefahren."
+      ],
+      "patterns": [
+        {
+          "form": "Ding + 被 + Täter + Verb + Ergebnis / 了",
+          "de": "mit dem Ding geschieht …"
+        },
+        {
+          "form": "被人 + Verb …",
+          "de": "von jemandem …"
+        },
+        {
+          "form": "被谁 + Verb …？",
+          "de": "von wem …?"
+        }
+      ],
+      "examples": [
+        "h3-l08-s30",
+        "h3-l08-s31",
+        "h3-l08-s32",
+        "h3-l08-s33"
+      ],
+      "pitfalls": [
+        "Nicht jedes deutsche Passiv wird zu 被. Was einfach erledigt ist, sagt man ohne 被: 票买到了。 Die Fahrkarten sind gekauft.",
+        "Ohne Ergebnis geht es nicht: 车被骑走了, nicht 车被骑."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g22",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 151",
+      "title": "Himmelsrichtungen und Mitte: 东, 南, 西, 北, 中间",
+      "summary": "东 Osten, 南 Süden, 西 Westen und 北 Norden stehen wie 前 und 后: mit 边 als Ort (东边), allein nach 往 (往北走).",
+      "explain": [
+        "东 (dōng), 南 (nán), 西 (xī) und 北 (běi) kennst du aus der Kultur-Karte zu Peking. Sie stehen wie 前, 后, 左 und 右: Mit 边 werden sie zum Ort, 饭馆在东边。 Nach 往 stehen sie allein: 往北走 nach Norden gehen.",
+        "Vor einem Ort mit 的 sagen sie, auf welcher Seite etwas liegt: 学校在小区的南边。 Die Uni liegt südlich der Wohnanlage.",
+        "中间 kennst du als „Mitte“: 屋子中间. Zwischen zwei Dingen steht es hinter beiden: 银行在超市和学校中间。 Die Bank liegt zwischen Supermarkt und Uni."
+      ],
+      "patterns": [
+        {
+          "form": "东边 / 南边 / 西边 / 北边",
+          "de": "im Osten / Süden / Westen / Norden"
+        },
+        {
+          "form": "Ort + 的 + 北边",
+          "de": "nördlich von …"
+        },
+        {
+          "form": "A 和 B 中间",
+          "de": "zwischen A und B"
+        }
+      ],
+      "examples": [
+        "h3-l09-s09",
+        "h3-l09-s10",
+        "h3-l09-s11",
+        "h3-l09-s12"
+      ],
+      "pitfalls": [
+        "东西 (dōngxi) „Ding, Sache“ ist ein eigenes Wort: 东边 und 西边 sind Seiten, 东西 kauft man."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g23",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 173",
+      "title": "In Richtung: 向北走",
+      "summary": "向 (xiàng) heißt wie 往 „in Richtung, nach“: 向北走 nach Norden gehen. Anders als 往 steht es auch vor Personen: 向他走过去 auf ihn zugehen.",
+      "explain": [
+        "向 steht wie 往 vor dem Verb und nennt die Richtung: 一直向东走。 Geh immer geradeaus nach Osten. 向前看！ Schau nach vorn!",
+        "Vor Personen steht 向, nicht 往: 丽娜向他走过去。 Lena geht auf ihn zu.",
+        "向 kann auch hinter einem Verb stehen, das klingt eher geschrieben: 走向门口 „zur Tür gehen“."
+      ],
+      "patterns": [
+        {
+          "form": "向 + Richtung + Verb",
+          "de": "nach … gehen, schauen"
+        },
+        {
+          "form": "向 + Person + 走过去 / 走过来",
+          "de": "auf jemanden zugehen"
+        }
+      ],
+      "examples": [
+        "h3-l09-s23",
+        "h3-l09-s24",
+        "h3-l09-s25",
+        "h3-l09-s26"
+      ],
+      "pitfalls": [
+        "Ein Ziel nennt 到, nicht 向: 到车站 „bis zur Station“; 向 und 往 nennen nur die Richtung."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
