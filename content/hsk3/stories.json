@@ -1363,6 +1363,428 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-st04",
+      "title": "Schneller als Haoran",
+      "scene": "Opa ist wieder zu Hause und geht jeden Morgen in den Park. Einmal kommt Haoran mit.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st04-01",
+          "zh": "爷爷出院以后，每天早上都去公园走走。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "出院|chu1 yuan4",
+            "以后|yi3 hou4",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "去|qu4",
+            "公园|gong1 yuan2",
+            "走走|zou3 zou5"
+          ],
+          "spoken": "ye2 ye5/chu1 yuan4/yi3 hou4 , mei3/tian1/zao3 shang5/dou1/qu4/gong1 yuan2/zou3 zou5 .",
+          "de": "Seit Opa aus dem Krankenhaus entlassen ist, geht er jeden Morgen im Park spazieren.",
+          "lit": "Nachdem Opa aus dem Krankenhaus entlassen wurde, geht er jeden Morgen in den Park, ein bisschen gehen."
+        },
+        {
+          "id": "h3-st04-02",
+          "zh": "欣怡不放心，所以早上不跑步了，每天跟他一起去。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "不|bu4",
+            "放心|fang4 xin1",
+            "所以|suo3 yi3",
+            "早上|zao3 shang5",
+            "不|bu4",
+            "跑步|pao3 bu4",
+            "了|le5",
+            "每|mei3",
+            "天|tian1",
+            "跟|gen1",
+            "他|ta1",
+            "一起|yi4 qi3",
+            "去|qu4"
+          ],
+          "spoken": "xin1 yi2/bu2/fang4 xin1 , suo2 yi2/zao3 shang5/bu4/pao3 bu4/le5 , mei3/tian1/gen1/ta1/yi4 qi3/qu4 .",
+          "de": "Xinyi macht sich Sorgen. Deshalb läuft sie morgens nicht mehr und geht jeden Tag mit ihm.",
+          "lit": "Xinyi ist nicht beruhigt, darum läuft sie morgens nicht mehr, jeden Tag geht sie mit ihm zusammen hin."
+        },
+        {
+          "id": "h3-st04-03",
+          "zh": "她总是让爷爷走慢一点儿，可是爷爷走得很快。",
+          "words": [
+            "她|ta1",
+            "总是|zong3 shi4",
+            "让|rang4",
+            "爷爷|ye2 ye5",
+            "走|zou3",
+            "慢|man4",
+            "一点儿|yi4 dian3 r5",
+            "可是|ke3 shi4",
+            "爷爷|ye2 ye5",
+            "走|zou3",
+            "得|de5",
+            "很|hen3",
+            "快|kuai4"
+          ],
+          "spoken": "ta1/zong3 shi4/rang4/ye2 ye5/zou3/man4/yi4 dian3 r5 , ke3 shi4/ye2 ye5/zou3/de5/hen3/kuai4 .",
+          "de": "Sie sagt Opa immer, er soll etwas langsamer gehen, aber Opa geht sehr schnell.",
+          "lit": "Sie lässt Opa immer etwas langsamer gehen, aber Opa geht sehr schnell."
+        },
+        {
+          "id": "h3-st04-04",
+          "para": true,
+          "zh": "星期六，欣怡让浩然也一起来。",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "欣怡|xin1 yi2",
+            "让|rang4",
+            "浩然|hao4 ran2",
+            "也|ye3",
+            "一起|yi4 qi3",
+            "来|lai2"
+          ],
+          "spoken": "xing1 qi1/liu4 , xin1 yi2/rang4/hao4 ran2/ye3/yi4 qi3/lai2 .",
+          "de": "Am Samstag bittet Xinyi Haoran, auch mitzukommen.",
+          "lit": "Am Samstag lässt Xinyi Haoran auch mitkommen."
+        },
+        {
+          "id": "h3-st04-05",
+          "zh": "他不喜欢跑步，可是觉得跟老人走走一定不累。",
+          "words": [
+            "他|ta1",
+            "不|bu4",
+            "喜欢|xi3 huan5",
+            "跑步|pao3 bu4",
+            "可是|ke3 shi4",
+            "觉得|jue2 de5",
+            "跟|gen1",
+            "老人|lao3 ren2",
+            "走走|zou3 zou5",
+            "一定|yi2 ding4",
+            "不|bu4",
+            "累|lei4"
+          ],
+          "spoken": "ta1/bu4/xi3 huan5/pao3 bu4 , ke3 shi4/jue2 de5/gen1/lao3 ren2/zou3 zou5/yi2 ding4/bu2/lei4 .",
+          "de": "Er läuft nicht gern, aber er denkt, mit einem alten Menschen spazieren zu gehen, ist bestimmt nicht anstrengend.",
+          "lit": "Er mag Laufen nicht, aber er findet, mit einem alten Menschen ein bisschen zu gehen, ist bestimmt nicht ermüdend."
+        },
+        {
+          "id": "h3-st04-06",
+          "zh": "但是爷爷比他走得快多了。十分钟以后，浩然就累了，只能坐下来休息。",
+          "words": [
+            "但是|dan4 shi4",
+            "爷爷|ye2 ye5",
+            "比|bi3",
+            "他|ta1",
+            "走|zou3",
+            "得|de5",
+            "快|kuai4",
+            "多|duo1",
+            "了|le5",
+            "十|shi2",
+            "分钟|fen1 zhong1",
+            "以后|yi3 hou4",
+            "浩然|hao4 ran2",
+            "就|jiu4",
+            "累|lei4",
+            "了|le5",
+            "只能|zhi3 neng2",
+            "坐|zuo4",
+            "下来|xia4 lai2",
+            "休息|xiu1 xi5"
+          ],
+          "spoken": "dan4 shi4/ye2 ye5/bi3/ta1/zou3/de5/kuai4/duo1/le5 . shi2/fen1 zhong1/yi3 hou4 , hao4 ran2/jiu4/lei4/le5 , zhi3 neng2/zuo4/xia4 lai5/xiu1 xi5 .",
+          "de": "Aber Opa geht viel schneller als er. Nach zehn Minuten ist Haoran schon müde und muss sich hinsetzen und ausruhen.",
+          "lit": "Aber Opa geht viel schneller als er. Zehn Minuten später ist Haoran schon müde, er kann sich nur hinsetzen und ausruhen."
+        },
+        {
+          "id": "h3-st04-07",
+          "zh": "爷爷和欣怡走了一个小时才回来。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "走|zou3",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "小时|xiao3 shi2",
+            "才|cai2",
+            "回来|hui2 lai2"
+          ],
+          "spoken": "ye2 ye5/he2/xin1 yi2/zou3/le5/yi2/ge5/xiao3 shi2/cai2/hui2 lai5 .",
+          "de": "Opa und Xinyi kommen erst nach einer Stunde zurück.",
+          "lit": "Opa und Xinyi sind eine Stunde gegangen und erst dann zurückgekommen."
+        },
+        {
+          "id": "h3-st04-08",
+          "para": true,
+          "zh": "他们回来的时候，浩然还坐在那儿。",
+          "words": [
+            "他们|ta1 men5",
+            "回来|hui2 lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "浩然|hao4 ran2",
+            "还|hai2",
+            "坐|zuo4",
+            "在|zai4",
+            "那儿|na4 r5"
+          ],
+          "spoken": "ta1 men5/hui2 lai5/de5/shi2 hou5 , hao4 ran2/hai2/zuo4/zai4/na4 r5 .",
+          "de": "Als sie zurückkommen, sitzt Haoran immer noch dort.",
+          "lit": "Als sie zurückkommen, sitzt Haoran noch dort."
+        },
+        {
+          "id": "h3-st04-09",
+          "zh": "爷爷很担心，问他是不是发烧了，然后让他多喝热水。",
+          "words": [
+            "爷爷|ye2 ye5",
+            "很|hen3",
+            "担心|dan1 xin1",
+            "问|wen4",
+            "他|ta1",
+            "是|shi4",
+            "不|bu4",
+            "是|shi4",
+            "发烧|fa1 shao1",
+            "了|le5",
+            "然后|ran2 hou4",
+            "让|rang4",
+            "他|ta1",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "ye2 ye5/hen3/dan1 xin1 , wen4/ta1/shi4/bu5/shi4/fa1 shao1/le5 , ran2 hou4/rang4/ta1/duo1/he1/re4/shui3 .",
+          "de": "Opa macht sich Sorgen und fragt, ob er Fieber hat. Dann sagt er ihm, er soll viel heißes Wasser trinken.",
+          "lit": "Opa ist sehr besorgt, fragt ihn, ob er Fieber bekommen hat, dann lässt er ihn viel heißes Wasser trinken."
+        },
+        {
+          "id": "h3-st04-10",
+          "zh": "这次，浩然什么都没说。",
+          "words": [
+            "这|zhe4",
+            "次|ci4",
+            "浩然|hao4 ran2",
+            "什么|shen2 me5",
+            "都|dou1",
+            "没|mei2",
+            "说|shuo1"
+          ],
+          "spoken": "zhe4/ci4 , hao4 ran2/shen2 me5/dou1/mei2/shuo1 .",
+          "de": "Diesmal sagt Haoran gar nichts.",
+          "lit": "Dieses Mal hat Haoran nichts gesagt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum geht Xinyi jeden Morgen mit Opa in den Park?",
+          "options": [
+            "Sie macht sich Sorgen um ihn.",
+            "Sie mag nicht mehr laufen.",
+            "Opa findet den Weg nicht."
+          ],
+          "answer": 0,
+          "at": "h3-st04-02"
+        },
+        {
+          "q": "Was sagt Xinyi Opa immer wieder?",
+          "options": [
+            "Er soll langsamer gehen.",
+            "Er soll mehr trinken.",
+            "Er soll zu Hause bleiben."
+          ],
+          "answer": 0,
+          "at": "h3-st04-03"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st04-04",
+          "at": "h3-st04-07",
+          "q": {
+            "id": "h3-st04-q1",
+            "zh": "浩然觉得跟爷爷走走一定不累。是这样吗？",
+            "words": [
+              "浩然|hao4 ran2",
+              "觉得|jue2 de5",
+              "跟|gen1",
+              "爷爷|ye2 ye5",
+              "走走|zou3 zou5",
+              "一定|yi2 ding4",
+              "不|bu4",
+              "累|lei4",
+              "是|shi4",
+              "这样|zhe4 yang4",
+              "吗|ma5"
+            ],
+            "spoken": "hao4 ran2/jue2 de5/gen1/ye2 ye5/zou3 zou5/yi2 ding4/bu2/lei4 . shi4/zhe4 yang4/ma5 ?",
+            "de": "Haoran denkt, mit Opa spazieren zu gehen, ist bestimmt nicht anstrengend. Stimmt das?"
+          },
+          "options": [
+            {
+              "id": "h3-st04-q1a",
+              "zh": "不是，爷爷比他走得快多了，他十分钟就累了。",
+              "words": [
+                "不|bu4",
+                "是|shi4",
+                "爷爷|ye2 ye5",
+                "比|bi3",
+                "他|ta1",
+                "走|zou3",
+                "得|de5",
+                "快|kuai4",
+                "多|duo1",
+                "了|le5",
+                "他|ta1",
+                "十|shi2",
+                "分钟|fen1 zhong1",
+                "就|jiu4",
+                "累|lei4",
+                "了|le5"
+              ],
+              "spoken": "bu2/shi4 , ye2 ye5/bi3/ta1/zou3/de5/kuai4/duo1/le5 , ta1/shi2/fen1 zhong1/jiu4/lei4/le5 .",
+              "de": "Nein, Opa geht viel schneller als er, nach zehn Minuten ist er schon müde."
+            },
+            {
+              "id": "h3-st04-q1b",
+              "zh": "是，爷爷走得很慢。",
+              "words": [
+                "是|shi4",
+                "爷爷|ye2 ye5",
+                "走|zou3",
+                "得|de5",
+                "很|hen3",
+                "慢|man4"
+              ],
+              "spoken": "shi4 , ye2 ye5/zou3/de5/hen3/man4 .",
+              "de": "Ja, Opa geht sehr langsam."
+            },
+            {
+              "id": "h3-st04-q1c",
+              "zh": "是，浩然走了一个小时也不累。",
+              "words": [
+                "是|shi4",
+                "浩然|hao4 ran2",
+                "走|zou3",
+                "了|le5",
+                "一|yi1",
+                "个|ge4",
+                "小时|xiao3 shi2",
+                "也|ye3",
+                "不|bu4",
+                "累|lei4"
+              ],
+              "spoken": "shi4 , hao4 ran2/zou3/le5/yi2/ge5/xiao3 shi2/ye3/bu2/lei4 .",
+              "de": "Ja, Haoran geht eine Stunde lang und ist nicht müde."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-st04-06",
+          "gap": 2,
+          "wrong": [
+            "把|ba3",
+            "被|bei4"
+          ]
+        },
+        {
+          "q": "Wann kommen Opa und Xinyi zurück?",
+          "options": [
+            "nach einer Stunde",
+            "nach zehn Minuten",
+            "nach einer halben Stunde"
+          ],
+          "answer": 0,
+          "at": "h3-st04-07"
+        },
+        {
+          "type": "zh",
+          "at": "h3-st04-09",
+          "q": {
+            "id": "h3-st04-q2",
+            "zh": "爷爷回来以后，让浩然做什么？",
+            "words": [
+              "爷爷|ye2 ye5",
+              "回来|hui2 lai2",
+              "以后|yi3 hou4",
+              "让|rang4",
+              "浩然|hao4 ran2",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "ye2 ye5/hui2 lai5/yi3 hou4 , rang4/hao4 ran2/zuo4/shen2 me5 ?",
+            "de": "Was rät Opa Haoran, als er zurückkommt?"
+          },
+          "options": [
+            {
+              "id": "h3-st04-q2a",
+              "zh": "多喝热水。",
+              "words": [
+                "多|duo1",
+                "喝|he1",
+                "热|re4",
+                "水|shui3"
+              ],
+              "spoken": "duo1/he1/re4/shui3 .",
+              "de": "Viel heißes Wasser trinken."
+            },
+            {
+              "id": "h3-st04-q2b",
+              "zh": "去医院检查。",
+              "words": [
+                "去|qu4",
+                "医院|yi1 yuan4",
+                "检查|jian3 cha2"
+              ],
+              "spoken": "qu4/yi1 yuan4/jian3 cha2 .",
+              "de": "Sich im Krankenhaus untersuchen lassen."
+            },
+            {
+              "id": "h3-st04-q2c",
+              "zh": "跟欣怡一起跑步。",
+              "words": [
+                "跟|gen1",
+                "欣怡|xin1 yi2",
+                "一起|yi4 qi3",
+                "跑步|pao3 bu4"
+              ],
+              "spoken": "gen1/xin1 yi2/yi4 qi2/pao3 bu4 .",
+              "de": "Mit Xinyi laufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st04-08",
+            "h3-st04-09",
+            "h3-st04-10"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "出院|chu1 yuan4",
+            "放心|fang4 xin1",
+            "休息|xiu1 xi5",
+            "担心|dan1 xin1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

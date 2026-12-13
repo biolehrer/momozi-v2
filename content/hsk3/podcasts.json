@@ -1877,6 +1877,645 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-pc04",
+      "title": "Viel heißes Wasser",
+      "scene": "Xinyis Opa liegt im Krankenhaus. Haoran hat ihm beim Besuch einen Rat gegeben.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc04-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。这个星期，我爷爷又发烧了，住院了。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "这个|zhe4 ge5",
+            "星期|xing1 qi1",
+            "我|wo3",
+            "爷爷|ye2 ye5",
+            "又|you4",
+            "发烧|fa1 shao1",
+            "了|le5",
+            "住院|zhu4 yuan4",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 . zhe4 ge5/xing1 qi1 , wo3/ye2 ye5/you4/fa1 shao1/le5 , zhu4 yuan4/le5 .",
+          "de": "Hallo zusammen! Ich bin Xinyi. Diese Woche hatte mein Opa wieder Fieber und ist ins Krankenhaus gekommen.",
+          "lit": "Hallo alle! Ich bin Xinyi. Diese Woche hat mein Opa wieder Fieber bekommen, er liegt im Krankenhaus."
+        },
+        {
+          "id": "h3-pc04-02",
+          "who": "haoran",
+          "zh": "我是浩然。爷爷现在怎么样了？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "爷爷|ye2 ye5",
+            "现在|xian4 zai4",
+            "怎么样|zen3 me5 yang4",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . ye2 ye5/xian4 zai4/zen3 me5 yang4/le5 ?",
+          "de": "Ich bin Haoran. Wie geht es Opa jetzt?",
+          "lit": "Ich bin Haoran. Wie ist es jetzt mit Opa?"
+        },
+        {
+          "id": "h3-pc04-03",
+          "who": "xinyi",
+          "zh": "好多了，谢谢大家的关心！昨天浩然和丽娜也去看他了。",
+          "words": [
+            "好|hao3",
+            "多|duo1",
+            "了|le5",
+            "谢谢|xie4 xie5",
+            "大家|da4 jia1",
+            "的|de5",
+            "关心|guan1 xin1",
+            "昨天|zuo2 tian1",
+            "浩然|hao4 ran2",
+            "和|he2",
+            "丽娜|li4 na4",
+            "也|ye3",
+            "去|qu4",
+            "看|kan4",
+            "他|ta1",
+            "了|le5"
+          ],
+          "spoken": "hao3/duo1/le5 , xie4 xie5/da4 jia1/de5/guan1 xin1 ! zuo2 tian1/hao4 ran2/he2/li4 na4/ye3/qu4/kan4/ta1/le5 .",
+          "de": "Viel besser, danke, dass ihr an ihn denkt! Gestern haben Haoran und Lena ihn auch besucht.",
+          "lit": "Viel besser, danke für eure Anteilnahme! Gestern sind Haoran und Lena auch hingegangen, ihn besuchen."
+        },
+        {
+          "id": "h3-pc04-04",
+          "who": "haoran",
+          "zh": "对，我还告诉爷爷一个好办法。",
+          "words": [
+            "对|dui4",
+            "我|wo3",
+            "还|hai2",
+            "告诉|gao4 su5",
+            "爷爷|ye2 ye5",
+            "一|yi1",
+            "个|ge4",
+            "好|hao3",
+            "办法|ban4 fa3"
+          ],
+          "spoken": "dui4 , wo3/hai2/gao4 su5/ye2 ye5/yi2/ge5/hao3/ban4 fa3 .",
+          "de": "Genau, und ich habe Opa einen guten Tipp gegeben.",
+          "lit": "Richtig, ich habe Opa außerdem eine gute Methode gesagt."
+        },
+        {
+          "id": "h3-pc04-05",
+          "who": "xinyi",
+          "zh": "他的好办法是：多喝热水！",
+          "words": [
+            "他|ta1",
+            "的|de5",
+            "好|hao3",
+            "办法|ban4 fa3",
+            "是|shi4",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "ta1/de5/hao3/ban4 fa3/shi4 : duo1/he1/re4/shui3 !",
+          "de": "Sein guter Tipp: viel heißes Wasser trinken!",
+          "lit": "Seine gute Methode ist: viel heißes Wasser trinken!"
+        },
+        {
+          "id": "h3-pc04-06",
+          "who": "haoran",
+          "zh": "对啊，热水对身体好！",
+          "words": [
+            "对|dui4",
+            "啊|a5",
+            "热|re4",
+            "水|shui3",
+            "对|dui4",
+            "身体|shen1 ti3",
+            "好|hao3"
+          ],
+          "spoken": "dui4/a5 , re4/shui3/dui4/shen1 ti2/hao3 !",
+          "de": "Genau, heißes Wasser ist gut für den Körper!"
+        },
+        {
+          "id": "h3-pc04-07",
+          "who": "xinyi",
+          "zh": "热水对身体好？上次你感冒的时候，喝了十杯热水，头还很疼！",
+          "words": [
+            "热|re4",
+            "水|shui3",
+            "对|dui4",
+            "身体|shen1 ti3",
+            "好|hao3",
+            "上|shang4",
+            "次|ci4",
+            "你|ni3",
+            "感冒|gan3 mao4",
+            "的|de5",
+            "时候|shi2 hou5",
+            "喝|he1",
+            "了|le5",
+            "十|shi2",
+            "杯|bei1",
+            "热|re4",
+            "水|shui3",
+            "头|tou2",
+            "还|hai2",
+            "很|hen3",
+            "疼|teng2"
+          ],
+          "spoken": "re4/shui3/dui4/shen1 ti2/hao3 ? shang4/ci4/ni2/gan3 mao4/de5/shi2 hou5 , he1/le5/shi2/bei1/re4/shui3 , tou2/hai2/hen3/teng2 !",
+          "de": "Heißes Wasser ist gut für den Körper? Als du das letzte Mal erkältet warst, hast du zehn Gläser heißes Wasser getrunken, und dein Kopf tat immer noch weh!",
+          "lit": "Heißes Wasser ist gut für den Körper? Letztes Mal, als du erkältet warst, hast du zehn Gläser heißes Wasser getrunken, der Kopf tat noch sehr weh!"
+        },
+        {
+          "id": "h3-pc04-08",
+          "who": "haoran",
+          "zh": "可是第二天我就好多了。",
+          "words": [
+            "可是|ke3 shi4",
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "我|wo3",
+            "就|jiu4",
+            "好|hao3",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "ke3 shi4/di4/er4/tian1/wo3/jiu4/hao3/duo1/le5 .",
+          "de": "Aber am nächsten Tag ging es mir schon viel besser."
+        },
+        {
+          "id": "h3-pc04-09",
+          "who": "xinyi",
+          "zh": "第二天你在床上睡了一天，没去上班！",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "你|ni3",
+            "在|zai4",
+            "床|chuang2",
+            "上|shang4",
+            "睡|shui4",
+            "了|le5",
+            "一|yi1",
+            "天|tian1",
+            "没|mei2",
+            "去|qu4",
+            "上班|shang4 ban1"
+          ],
+          "spoken": "di4/er4/tian1/ni3/zai4/chuang2/shang5/shui4/le5/yi4/tian1 , mei2/qu4/shang4 ban1 !",
+          "de": "Am nächsten Tag hast du den ganzen Tag im Bett geschlafen und bist nicht zur Arbeit gegangen!",
+          "lit": "Am zweiten Tag hast du einen Tag im Bett geschlafen und bist nicht zur Arbeit gegangen!"
+        },
+        {
+          "id": "h3-pc04-10",
+          "who": "haoran",
+          "zh": "可是保罗也让爷爷多喝水啊！",
+          "words": [
+            "可是|ke3 shi4",
+            "保罗|bao3 luo2",
+            "也|ye3",
+            "让|rang4",
+            "爷爷|ye2 ye5",
+            "多|duo1",
+            "喝|he1",
+            "水|shui3",
+            "啊|a5"
+          ],
+          "spoken": "ke3 shi4/bao3 luo2/ye3/rang4/ye2 ye5/duo1/he1/shui3/a5 !",
+          "de": "Aber Paul hat Opa doch auch gesagt, er soll viel Wasser trinken!",
+          "lit": "Aber Paul lässt Opa auch viel Wasser trinken!"
+        },
+        {
+          "id": "h3-pc04-11",
+          "who": "xinyi",
+          "zh": "保罗说的是“多喝水”，不是“多喝热水”。",
+          "words": [
+            "保罗|bao3 luo2",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "多|duo1",
+            "喝|he1",
+            "水|shui3",
+            "不|bu4",
+            "是|shi4",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "bao3 luo2/shuo1/de5/shi4/duo1/he1/shui3 , bu2/shi4/duo1/he1/re4/shui3 .",
+          "de": "Paul hat „viel Wasser trinken“ gesagt, nicht „viel heißes Wasser trinken“.",
+          "lit": "Was Paul gesagt hat, ist „viel Wasser trinken“, nicht „viel heißes Wasser trinken“."
+        },
+        {
+          "id": "h3-pc04-12",
+          "who": "haoran",
+          "zh": "热水不是水吗？",
+          "words": [
+            "热|re4",
+            "水|shui3",
+            "不|bu4",
+            "是|shi4",
+            "水|shui3",
+            "吗|ma5"
+          ],
+          "spoken": "re4/shui3/bu2/shi4/shui3/ma5 ?",
+          "de": "Ist heißes Wasser etwa kein Wasser?",
+          "lit": "Ist heißes Wasser nicht Wasser?"
+        },
+        {
+          "id": "h3-pc04-13",
+          "who": "xinyi",
+          "zh": "……那你说，爷爷为什么好多了？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "说|shuo1",
+            "爷爷|ye2 ye5",
+            "为什么|wei4 shen2 me5",
+            "好|hao3",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "na4/ni3/shuo1 , ye2 ye5/wei4 shen2 me5/hao3/duo1/le5 ?",
+          "de": "… Dann sag mal: Warum geht es Opa viel besser?",
+          "lit": "… Dann sag du, warum ist Opa viel besser geworden?"
+        },
+        {
+          "id": "h3-pc04-14",
+          "who": "haoran",
+          "zh": "因为他喝了很多热水！",
+          "words": [
+            "因为|yin1 wei4",
+            "他|ta1",
+            "喝|he1",
+            "了|le5",
+            "很|hen3",
+            "多|duo1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "yin1 wei4/ta1/he1/le5/hen3/duo1/re4/shui3 !",
+          "de": "Weil er viel heißes Wasser getrunken hat!"
+        },
+        {
+          "id": "h3-pc04-15",
+          "who": "xinyi",
+          "zh": "不对，是因为他吃了保罗给的药。",
+          "words": [
+            "不|bu4",
+            "对|dui4",
+            "是|shi4",
+            "因为|yin1 wei4",
+            "他|ta1",
+            "吃|chi1",
+            "了|le5",
+            "保罗|bao3 luo2",
+            "给|gei3",
+            "的|de5",
+            "药|yao4"
+          ],
+          "spoken": "bu2/dui4 , shi4/yin1 wei4/ta1/chi1/le5/bao3 luo2/gei3/de5/yao4 .",
+          "de": "Falsch, das liegt an den Medikamenten, die Paul ihm gegeben hat.",
+          "lit": "Nicht richtig, es ist, weil er die Medikamente gegessen hat, die Paul gegeben hat."
+        },
+        {
+          "id": "h3-pc04-16",
+          "who": "haoran",
+          "zh": "那药是用什么吃的？",
+          "words": [
+            "那|na4",
+            "药|yao4",
+            "是|shi4",
+            "用|yong4",
+            "什么|shen2 me5",
+            "吃|chi1",
+            "的|de5"
+          ],
+          "spoken": "na4/yao4/shi4/yong4/shen2 me5/chi1/de5 ?",
+          "de": "Und womit hat er die Medikamente genommen?",
+          "lit": "Dann, die Medikamente, mit was wurden sie gegessen?",
+          "note": "Medikamente „isst“ man auf Chinesisch (吃药), darum fragt Haoran mit 吃."
+        },
+        {
+          "id": "h3-pc04-17",
+          "who": "xinyi",
+          "zh": "……用热水。",
+          "words": [
+            "用|yong4",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "yong4/re4/shui3 .",
+          "de": "… Mit heißem Wasser."
+        },
+        {
+          "id": "h3-pc04-18",
+          "who": "haoran",
+          "zh": "我说得对吧？大家记住：多喝热水！",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "得|de5",
+            "对|dui4",
+            "吧|ba5",
+            "大家|da4 jia1",
+            "记|ji4",
+            "住|zhu4",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "wo3/shuo1/de5/dui4/ba5 ? da4 jia1/ji4/zhu4 : duo1/he1/re4/shui3 !",
+          "de": "Ich habe recht, oder? Merkt euch alle: viel heißes Wasser trinken!",
+          "lit": "Ich habe richtig gesprochen, nicht wahr? Alle merkt euch: viel heißes Wasser trinken!"
+        },
+        {
+          "id": "h3-pc04-19",
+          "who": "xinyi",
+          "zh": "好吧，我们不说这个了。大家再见！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我们|wo3 men5",
+            "不|bu4",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3/ba5 , wo3 men5/bu4/shuo1/zhe4 ge5/le5 . da4 jia1/zai4 jian4 !",
+          "de": "Na gut, reden wir nicht mehr davon. Tschüss, alle zusammen!",
+          "lit": "Na gut, wir sprechen nicht mehr über das. Alle, auf Wiedersehen!"
+        },
+        {
+          "id": "h3-pc04-20",
+          "who": "haoran",
+          "zh": "大家再见，多喝热水！",
+          "words": [
+            "大家|da4 jia1",
+            "再见|zai4 jian4",
+            "多|duo1",
+            "喝|he1",
+            "热|re4",
+            "水|shui3"
+          ],
+          "spoken": "da4 jia1/zai4 jian4 , duo1/he1/re4/shui3 !",
+          "de": "Tschüss, alle zusammen, und trinkt viel heißes Wasser!",
+          "lit": "Alle, auf Wiedersehen, viel heißes Wasser trinken!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum liegt Xinyis Opa im Krankenhaus?",
+          "options": [
+            "Er hat wieder Fieber.",
+            "Er hat Kopfschmerzen.",
+            "Er ist auf der Treppe gefallen."
+          ],
+          "answer": 0,
+          "at": "h3-pc04-01"
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc04-01",
+          "gap": 9,
+          "wrong": [
+            "再|zai4",
+            "被|bei4"
+          ]
+        },
+        {
+          "q": "Was hat Haoran Opa geraten?",
+          "options": [
+            "viel heißes Wasser zu trinken",
+            "früher schlafen zu gehen",
+            "weniger Kaffee zu trinken"
+          ],
+          "answer": 0,
+          "at": "h3-pc04-05",
+          "from": "h3-pc04-04"
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc04-07",
+          "at": "h3-pc04-09",
+          "q": {
+            "id": "h3-pc04-q1",
+            "zh": "上次感冒的时候，浩然喝了很多热水。后来怎么样了？",
+            "words": [
+              "上|shang4",
+              "次|ci4",
+              "感冒|gan3 mao4",
+              "的|de5",
+              "时候|shi2 hou5",
+              "浩然|hao4 ran2",
+              "喝|he1",
+              "了|le5",
+              "很|hen3",
+              "多|duo1",
+              "热|re4",
+              "水|shui3",
+              "后|hou4",
+              "来|lai2",
+              "怎么样|zen3 me5 yang4",
+              "了|le5"
+            ],
+            "spoken": "shang4/ci4/gan3 mao4/de5/shi2 hou5 , hao4 ran2/he1/le5/hen3/duo1/re4/shui3 . hou4/lai2/zen3 me5 yang4/le5 ?",
+            "de": "Als Haoran das letzte Mal erkältet war, hat er viel heißes Wasser getrunken. Wie ging es weiter?"
+          },
+          "options": [
+            {
+              "id": "h3-pc04-q1a",
+              "zh": "他头还很疼，第二天没去上班。",
+              "words": [
+                "他|ta1",
+                "头|tou2",
+                "还|hai2",
+                "很|hen3",
+                "疼|teng2",
+                "第|di4",
+                "二|er4",
+                "天|tian1",
+                "没|mei2",
+                "去|qu4",
+                "上班|shang4 ban1"
+              ],
+              "spoken": "ta1/tou2/hai2/hen3/teng2 , di4/er4/tian1/mei2/qu4/shang4 ban1 .",
+              "de": "Der Kopf tat ihm noch weh, und am nächsten Tag ist er nicht zur Arbeit gegangen."
+            },
+            {
+              "id": "h3-pc04-q1b",
+              "zh": "他马上就好了，第二天去上班了。",
+              "words": [
+                "他|ta1",
+                "马上|ma3 shang4",
+                "就|jiu4",
+                "好|hao3",
+                "了|le5",
+                "第|di4",
+                "二|er4",
+                "天|tian1",
+                "去|qu4",
+                "上班|shang4 ban1",
+                "了|le5"
+              ],
+              "spoken": "ta1/ma3 shang4/jiu4/hao3/le5 , di4/er4/tian1/qu4/shang4 ban1/le5 .",
+              "de": "Es ging ihm sofort besser, und am nächsten Tag ist er zur Arbeit gegangen."
+            },
+            {
+              "id": "h3-pc04-q1c",
+              "zh": "他没喝热水，喝了咖啡。",
+              "words": [
+                "他|ta1",
+                "没|mei2",
+                "喝|he1",
+                "热|re4",
+                "水|shui3",
+                "喝|he1",
+                "了|le5",
+                "咖啡|ka1 fei1"
+              ],
+              "spoken": "ta1/mei2/he1/re4/shui3 , he1/le5/ka1 fei1 .",
+              "de": "Er hat kein heißes Wasser getrunken, sondern Kaffee."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h3-pc04-12"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc04-02",
+            "h3-pc04-06",
+            "h3-pc04-10",
+            "h3-pc04-14"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc04-13",
+          "at": "h3-pc04-15",
+          "q": {
+            "id": "h3-pc04-q2",
+            "zh": "欣怡说，爷爷为什么好多了？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "说|shuo1",
+              "爷爷|ye2 ye5",
+              "为什么|wei4 shen2 me5",
+              "好|hao3",
+              "多|duo1",
+              "了|le5"
+            ],
+            "spoken": "xin1 yi2/shuo1 , ye2 ye5/wei4 shen2 me5/hao3/duo1/le5 ?",
+            "de": "Warum geht es Opa laut Xinyi viel besser?"
+          },
+          "options": [
+            {
+              "id": "h3-pc04-q2a",
+              "zh": "因为他吃了保罗给的药。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "吃|chi1",
+                "了|le5",
+                "保罗|bao3 luo2",
+                "给|gei3",
+                "的|de5",
+                "药|yao4"
+              ],
+              "spoken": "yin1 wei4/ta1/chi1/le5/bao3 luo2/gei3/de5/yao4 .",
+              "de": "Weil er die Medikamente genommen hat, die Paul ihm gegeben hat."
+            },
+            {
+              "id": "h3-pc04-q2b",
+              "zh": "因为他喝了很多热水。",
+              "words": [
+                "因为|yin1 wei4",
+                "他|ta1",
+                "喝|he1",
+                "了|le5",
+                "很|hen3",
+                "多|duo1",
+                "热|re4",
+                "水|shui3"
+              ],
+              "spoken": "yin1 wei4/ta1/he1/le5/hen3/duo1/re4/shui3 .",
+              "de": "Weil er viel heißes Wasser getrunken hat."
+            },
+            {
+              "id": "h3-pc04-q2c",
+              "zh": "因为浩然每天都去看他。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "每|mei3",
+                "天|tian1",
+                "都|dou1",
+                "去|qu4",
+                "看|kan4",
+                "他|ta1"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/mei3/tian1/dou1/qu4/kan4/ta1 .",
+              "de": "Weil Haoran ihn jeden Tag besucht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Womit hat Opa die Medikamente genommen?",
+          "options": [
+            "mit heißem Wasser",
+            "mit Tee",
+            "mit Kaffee"
+          ],
+          "answer": 0,
+          "at": "h3-pc04-17",
+          "from": "h3-pc04-16"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-pc04-16",
+            "h3-pc04-17",
+            "h3-pc04-18"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
