@@ -11740,6 +11740,2564 @@
         "今天欣怡很开心。"
       ],
       "of": "h3-l17-s11"
+    },
+    {
+      "id": "h3-l18-s01",
+      "zh": "欣怡在认真复习。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "在|zai4",
+        "认真|ren4 zhen1",
+        "复习|fu4 xi2"
+      ],
+      "spoken": "xin1 yi2/zai4/ren4 zhen1/fu4 xi2 .",
+      "de": "Xinyi wiederholt gewissenhaft den Stoff."
+    },
+    {
+      "id": "h3-l18-s02",
+      "zh": "她学习很努力。",
+      "words": [
+        "她|ta1",
+        "学习|xue2 xi2",
+        "很|hen3",
+        "努力|nu3 li4"
+      ],
+      "spoken": "ta1/xue2 xi2/hen2/nu3 li4 .",
+      "de": "Sie lernt sehr fleißig."
+    },
+    {
+      "id": "h3-l18-s03",
+      "zh": "丽娜也在复习汉字。",
+      "words": [
+        "丽娜|li4 na4",
+        "也|ye3",
+        "在|zai4",
+        "复习|fu4 xi2",
+        "汉字|han4 zi4"
+      ],
+      "spoken": "li4 na4/ye3/zai4/fu4 xi2/han4 zi4 .",
+      "de": "Lena wiederholt auch gerade die Schriftzeichen."
+    },
+    {
+      "id": "h3-l18-s04",
+      "zh": "欣怡做什么都很认真。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "做|zuo4",
+        "什么|shen2 me5",
+        "都|dou1",
+        "很|hen3",
+        "认真|ren4 zhen1"
+      ],
+      "spoken": "xin1 yi2/zuo4/shen2 me5/dou1/hen3/ren4 zhen1 .",
+      "de": "Xinyi ist bei allem sehr gewissenhaft."
+    },
+    {
+      "id": "h3-l18-s05",
+      "zh": "我们一起复习吧。",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "复习|fu4 xi2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi3/fu4 xi2/ba5 .",
+      "de": "Lass uns zusammen den Stoff wiederholen."
+    },
+    {
+      "id": "h3-l18-s06",
+      "zh": "丽娜学汉语很努力。",
+      "words": [
+        "丽娜|li4 na4",
+        "学|xue2",
+        "汉语|han4 yu3",
+        "很|hen3",
+        "努力|nu3 li4"
+      ],
+      "spoken": "li4 na4/xue2/han4 yu2/hen2/nu3 li4 .",
+      "de": "Lena lernt sehr fleißig Chinesisch."
+    },
+    {
+      "id": "h3-l18-s07",
+      "zh": "考试以前，欣怡复习了两个星期。",
+      "words": [
+        "考试|kao3 shi4",
+        "以前|yi3 qian2",
+        "欣怡|xin1 yi2",
+        "复习|fu4 xi2",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "星期|xing1 qi1"
+      ],
+      "spoken": "kao3 shi4/yi3 qian2 , xin1 yi2/fu4 xi2/le5/liang3/ge5/xing1 qi1 .",
+      "de": "Vor der Prüfung hat Xinyi zwei Wochen lang wiederholt.",
+      "alt": [
+        "欣怡考试以前复习了两个星期。"
+      ]
+    },
+    {
+      "id": "h3-l18-v01",
+      "zh": "他学习也很努力。",
+      "words": [
+        "他|ta1",
+        "学习|xue2 xi2",
+        "也|ye3",
+        "很|hen3",
+        "努力|nu3 li4"
+      ],
+      "spoken": "ta1/xue2 xi2/ye2/hen2/nu3 li4 .",
+      "de": "Er lernt auch sehr fleißig.",
+      "of": "h3-l18-s02"
+    },
+    {
+      "id": "h3-l18-v02",
+      "zh": "丽娜在认真复习。",
+      "words": [
+        "丽娜|li4 na4",
+        "在|zai4",
+        "认真|ren4 zhen1",
+        "复习|fu4 xi2"
+      ],
+      "spoken": "li4 na4/zai4/ren4 zhen1/fu4 xi2 .",
+      "de": "Lena wiederholt gewissenhaft den Stoff.",
+      "of": "h3-l18-s01"
+    },
+    {
+      "id": "h3-l18-s08",
+      "zh": "这次考试很难。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "考试|kao3 shi4",
+        "很|hen3",
+        "难|nan2"
+      ],
+      "spoken": "zhe4/ci4/kao3 shi4/hen3/nan2 .",
+      "de": "Diese Prüfung war sehr schwer."
+    },
+    {
+      "id": "h3-l18-s09",
+      "zh": "学汉语不容易。",
+      "words": [
+        "学|xue2",
+        "汉语|han4 yu3",
+        "不|bu4",
+        "容易|rong2 yi4"
+      ],
+      "spoken": "xue2/han4 yu3/bu4/rong2 yi4 .",
+      "de": "Chinesisch zu lernen ist nicht leicht."
+    },
+    {
+      "id": "h3-l18-s10",
+      "zh": "第一题很简单。",
+      "words": [
+        "第|di4",
+        "一|yi1",
+        "题|ti2",
+        "很|hen3",
+        "简单|jian3 dan1"
+      ],
+      "spoken": "di4/yi1/ti2/hen2/jian3 dan1 .",
+      "de": "Die erste Aufgabe ist sehr einfach."
+    },
+    {
+      "id": "h3-l18-s11",
+      "zh": "汉字很难写。",
+      "words": [
+        "汉字|han4 zi4",
+        "很|hen3",
+        "难|nan2",
+        "写|xie3"
+      ],
+      "spoken": "han4 zi4/hen3/nan2/xie3 .",
+      "de": "Schriftzeichen sind schwer zu schreiben."
+    },
+    {
+      "id": "h3-l18-s12",
+      "zh": "你觉得这次考试难吗？",
+      "words": [
+        "你|ni3",
+        "觉得|jue2 de5",
+        "这|zhe4",
+        "次|ci4",
+        "考试|kao3 shi4",
+        "难|nan2",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/jue2 de5/zhe4/ci4/kao3 shi4/nan2/ma5 ?",
+      "de": "Fandest du die Prüfung diesmal schwer?"
+    },
+    {
+      "id": "h3-l18-s13",
+      "zh": "这些题都不容易。",
+      "words": [
+        "这些|zhe4 xie1",
+        "题|ti2",
+        "都|dou1",
+        "不|bu4",
+        "容易|rong2 yi4"
+      ],
+      "spoken": "zhe4 xie1/ti2/dou1/bu4/rong2 yi4 .",
+      "de": "Keine dieser Aufgaben ist leicht."
+    },
+    {
+      "id": "h3-l18-s14",
+      "zh": "这个字很容易写。",
+      "words": [
+        "这|zhe4",
+        "个|ge4",
+        "字|zi4",
+        "很|hen3",
+        "容易|rong2 yi4",
+        "写|xie3"
+      ],
+      "spoken": "zhe4/ge5/zi4/hen3/rong2 yi4/xie3 .",
+      "de": "Dieses Zeichen ist leicht zu schreiben."
+    },
+    {
+      "id": "h3-l18-v03",
+      "zh": "这次考试不难。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "考试|kao3 shi4",
+        "不|bu4",
+        "难|nan2"
+      ],
+      "spoken": "zhe4/ci4/kao3 shi4/bu4/nan2 .",
+      "de": "Diese Prüfung war nicht schwer.",
+      "of": "h3-l18-s08"
+    },
+    {
+      "id": "h3-l18-v04",
+      "zh": "第二题也很简单。",
+      "words": [
+        "第|di4",
+        "二|er4",
+        "题|ti2",
+        "也|ye3",
+        "很|hen3",
+        "简单|jian3 dan1"
+      ],
+      "spoken": "di4/er4/ti2/ye2/hen2/jian3 dan1 .",
+      "de": "Die zweite Aufgabe ist auch sehr einfach.",
+      "of": "h3-l18-s10"
+    },
+    {
+      "id": "h3-l18-s15",
+      "zh": "考试结束了。",
+      "words": [
+        "考试|kao3 shi4",
+        "结束|jie2 shu4",
+        "了|le5"
+      ],
+      "spoken": "kao3 shi4/jie2 shu4/le5 .",
+      "de": "Die Prüfung ist zu Ende."
+    },
+    {
+      "id": "h3-l18-s16",
+      "zh": "这是欣怡最后一门考试。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "欣怡|xin1 yi2",
+        "最后|zui4 hou4",
+        "一|yi1",
+        "门|men2",
+        "考试|kao3 shi4"
+      ],
+      "spoken": "zhe4/shi4/xin1 yi2/zui4 hou4/yi4/men2/kao3 shi4 .",
+      "de": "Das ist Xinyis letzte Prüfung."
+    },
+    {
+      "id": "h3-l18-s17",
+      "zh": "考试结束了，我们放假了！",
+      "words": [
+        "考试|kao3 shi4",
+        "结束|jie2 shu4",
+        "了|le5",
+        "我们|wo3 men5",
+        "放假|fang4 jia4",
+        "了|le5"
+      ],
+      "spoken": "kao3 shi4/jie2 shu4/le5 , wo3 men5/fang4 jia4/le5 !",
+      "de": "Die Prüfungen sind vorbei, jetzt haben wir Ferien!"
+    },
+    {
+      "id": "h3-l18-s18",
+      "zh": "最后一题最难。",
+      "words": [
+        "最后|zui4 hou4",
+        "一|yi1",
+        "题|ti2",
+        "最|zui4",
+        "难|nan2"
+      ],
+      "spoken": "zui4 hou4/yi4/ti2/zui4/nan2 .",
+      "de": "Die letzte Aufgabe ist am schwersten."
+    },
+    {
+      "id": "h3-l18-s19",
+      "zh": "你们什么时候放假？",
+      "words": [
+        "你们|ni3 men5",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "放假|fang4 jia4"
+      ],
+      "spoken": "ni3 men5/shen2 me5/shi2 hou5/fang4 jia4 ?",
+      "de": "Wann habt ihr Ferien?"
+    },
+    {
+      "id": "h3-l18-s20",
+      "zh": "考试几点结束？",
+      "words": [
+        "考试|kao3 shi4",
+        "几|ji3",
+        "点|dian3",
+        "结束|jie2 shu4"
+      ],
+      "spoken": "kao3 shi4/ji2/dian3/jie2 shu4 ?",
+      "de": "Um wie viel Uhr ist die Prüfung zu Ende?"
+    },
+    {
+      "id": "h3-l18-s21",
+      "zh": "最后，我们去吃饭了。",
+      "words": [
+        "最后|zui4 hou4",
+        "我们|wo3 men5",
+        "去|qu4",
+        "吃|chi1",
+        "饭|fan4",
+        "了|le5"
+      ],
+      "spoken": "zui4 hou4 , wo3 men5/qu4/chi1/fan4/le5 .",
+      "de": "Zum Schluss sind wir essen gegangen."
+    },
+    {
+      "id": "h3-l18-v05",
+      "zh": "这是丽娜最后一门考试。",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "丽娜|li4 na4",
+        "最后|zui4 hou4",
+        "一|yi1",
+        "门|men2",
+        "考试|kao3 shi4"
+      ],
+      "spoken": "zhe4/shi4/li4 na4/zui4 hou4/yi4/men2/kao3 shi4 .",
+      "de": "Das ist Lenas letzte Prüfung.",
+      "of": "h3-l18-s16"
+    },
+    {
+      "id": "h3-l18-s22",
+      "zh": "欣怡的成绩很好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "成绩|cheng2 ji4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/de5/cheng2 ji4/hen2/hao3 .",
+      "de": "Xinyis Noten sind sehr gut."
+    },
+    {
+      "id": "h3-l18-s23",
+      "zh": "我的汉字写得很差。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "汉字|han4 zi4",
+        "写|xie3",
+        "得|de5",
+        "很|hen3",
+        "差|cha4"
+      ],
+      "spoken": "wo3/de5/han4 zi4/xie3/de5/hen3/cha4 .",
+      "de": "Ich schreibe die Schriftzeichen sehr schlecht."
+    },
+    {
+      "id": "h3-l18-s24",
+      "zh": "浩然说他上学的时候成绩很差。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "他|ta1",
+        "上学|shang4 xue2",
+        "的|de5",
+        "时候|shi2 hou5",
+        "成绩|cheng2 ji4",
+        "很|hen3",
+        "差|cha4"
+      ],
+      "spoken": "hao4 ran2/shuo1/ta1/shang4 xue2/de5/shi2 hou5/cheng2 ji4/hen3/cha4 .",
+      "de": "Haoran sagt, in der Schule seien seine Noten sehr schlecht gewesen."
+    },
+    {
+      "id": "h3-l18-s25",
+      "zh": "还差一个人：浩然又迟到了。",
+      "words": [
+        "还|hai2",
+        "差|cha4",
+        "一|yi1",
+        "个|ge4",
+        "人|ren2",
+        "浩然|hao4 ran2",
+        "又|you4",
+        "迟到|chi2 dao4",
+        "了|le5"
+      ],
+      "spoken": "hai2/cha4/yi2/ge5/ren2 : hao4 ran2/you4/chi2 dao4/le5 .",
+      "de": "Es fehlt noch einer: Haoran kommt schon wieder zu spät."
+    },
+    {
+      "id": "h3-l18-s26",
+      "zh": "你的成绩怎么样？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "成绩|cheng2 ji4",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "spoken": "ni3/de5/cheng2 ji4/zen3 me5 yang4 ?",
+      "de": "Wie sind deine Noten?"
+    },
+    {
+      "id": "h3-l18-s27",
+      "zh": "欣怡每门考试的成绩都很好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "每|mei3",
+        "门|men2",
+        "考试|kao3 shi4",
+        "的|de5",
+        "成绩|cheng2 ji4",
+        "都|dou1",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/mei3/men2/kao3 shi4/de5/cheng2 ji4/dou1/hen2/hao3 .",
+      "de": "Xinyi hat in jeder Prüfung sehr gute Noten."
+    },
+    {
+      "id": "h3-l18-s28",
+      "zh": "我的汉语还很差。",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "汉语|han4 yu3",
+        "还|hai2",
+        "很|hen3",
+        "差|cha4"
+      ],
+      "spoken": "wo3/de5/han4 yu3/hai2/hen3/cha4 .",
+      "de": "Mein Chinesisch ist noch sehr schlecht."
+    },
+    {
+      "id": "h3-l18-v06",
+      "zh": "丽娜的成绩也很好。",
+      "words": [
+        "丽娜|li4 na4",
+        "的|de5",
+        "成绩|cheng2 ji4",
+        "也|ye3",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "li4 na4/de5/cheng2 ji4/ye2/hen2/hao3 .",
+      "de": "Lenas Noten sind auch sehr gut.",
+      "of": "h3-l18-s22"
+    },
+    {
+      "id": "h3-l18-s29",
+      "zh": "难过什么啊，你的成绩不是挺好的吗？",
+      "words": [
+        "难过|nan2 guo4",
+        "什么|shen2 me5",
+        "啊|a5",
+        "你|ni3",
+        "的|de5",
+        "成绩|cheng2 ji4",
+        "不|bu4",
+        "是|shi4",
+        "挺|ting3",
+        "好|hao3",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "nan2 guo4/shen2 me5/a5 , ni3/de5/cheng2 ji4/bu2/shi4/ting2/hao3/de5/ma5 ?",
+      "de": "Wieso denn traurig? Deine Noten sind doch ziemlich gut!"
+    },
+    {
+      "id": "h3-l18-s30",
+      "zh": "急什么啊，成绩下个星期才出来。",
+      "words": [
+        "急|ji2",
+        "什么|shen2 me5",
+        "啊|a5",
+        "成绩|cheng2 ji4",
+        "下|xia4",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "才|cai2",
+        "出来|chu1 lai2"
+      ],
+      "spoken": "ji2/shen2 me5/a5 , cheng2 ji4/xia4/ge5/xing1 qi1/cai2/chu1 lai5 .",
+      "de": "Wozu die Eile? Die Noten kommen erst nächste Woche."
+    },
+    {
+      "id": "h3-l18-s31",
+      "zh": "容易什么啊，最后一题特别难！",
+      "words": [
+        "容易|rong2 yi4",
+        "什么|shen2 me5",
+        "啊|a5",
+        "最后|zui4 hou4",
+        "一|yi1",
+        "题|ti2",
+        "特别|te4 bie2",
+        "难|nan2"
+      ],
+      "spoken": "rong2 yi4/shen2 me5/a5 , zui4 hou4/yi4/ti2/te4 bie2/nan2 !",
+      "de": "Von wegen leicht, die letzte Aufgabe war besonders schwer!"
+    },
+    {
+      "id": "h3-l18-s32",
+      "zh": "欣怡有点儿难过。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "有点儿|you3 dian3 r5",
+        "难过|nan2 guo4"
+      ],
+      "spoken": "xin1 yi2/you2 dian3 r5/nan2 guo4 .",
+      "de": "Xinyi ist ein bisschen traurig."
+    },
+    {
+      "id": "h3-l18-s33",
+      "zh": "别难过了。",
+      "words": [
+        "别|bie2",
+        "难过|nan2 guo4",
+        "了|le5"
+      ],
+      "spoken": "bie2/nan2 guo4/le5 .",
+      "de": "Sei nicht mehr traurig."
+    },
+    {
+      "id": "h3-l18-s34",
+      "zh": "难过什么啊？下次再努力吧！",
+      "words": [
+        "难过|nan2 guo4",
+        "什么|shen2 me5",
+        "啊|a5",
+        "下|xia4",
+        "次|ci4",
+        "再|zai4",
+        "努力|nu3 li4",
+        "吧|ba5"
+      ],
+      "spoken": "nan2 guo4/shen2 me5/a5 ? xia4/ci4/zai4/nu3 li4/ba5 !",
+      "de": "Wozu traurig sein? Streng dich nächstes Mal an!"
+    },
+    {
+      "id": "h3-l18-s35",
+      "zh": "浩然说他以前的成绩比欣怡差多了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "他|ta1",
+        "以前|yi3 qian2",
+        "的|de5",
+        "成绩|cheng2 ji4",
+        "比|bi3",
+        "欣怡|xin1 yi2",
+        "差|cha4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/shuo1/ta1/yi3 qian2/de5/cheng2 ji4/bi3/xin1 yi2/cha4/duo1/le5 .",
+      "de": "Haoran sagt, seine Noten seien früher viel schlechter gewesen als Xinyis."
+    },
+    {
+      "id": "h3-l18-s36",
+      "zh": "考试结束以后，欣怡睡了一个下午。",
+      "words": [
+        "考试|kao3 shi4",
+        "结束|jie2 shu4",
+        "以后|yi3 hou4",
+        "欣怡|xin1 yi2",
+        "睡|shui4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "下午|xia4 wu3"
+      ],
+      "spoken": "kao3 shi4/jie2 shu4/yi3 hou4 , xin1 yi2/shui4/le5/yi2/ge5/xia4 wu3 .",
+      "de": "Nach der Prüfung hat Xinyi einen ganzen Nachmittag geschlafen.",
+      "alt": [
+        "欣怡考试结束以后睡了一个下午。"
+      ]
+    },
+    {
+      "id": "h3-l18-s37",
+      "zh": "这次考试很难，可是欣怡考得很好。",
+      "words": [
+        "这|zhe4",
+        "次|ci4",
+        "考试|kao3 shi4",
+        "很|hen3",
+        "难|nan2",
+        "可是|ke3 shi4",
+        "欣怡|xin1 yi2",
+        "考|kao3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "zhe4/ci4/kao3 shi4/hen3/nan2 , ke3 shi4/xin1 yi2/kao3/de5/hen2/hao3 .",
+      "de": "Die Prüfung war diesmal schwer, aber Xinyi hat sehr gut abgeschnitten."
+    },
+    {
+      "id": "h3-l18-s38",
+      "zh": "学汉字不难，可是要认真。",
+      "words": [
+        "学|xue2",
+        "汉字|han4 zi4",
+        "不|bu4",
+        "难|nan2",
+        "可是|ke3 shi4",
+        "要|yao4",
+        "认真|ren4 zhen1"
+      ],
+      "spoken": "xue2/han4 zi4/bu4/nan2 , ke3 shi4/yao4/ren4 zhen1 .",
+      "de": "Schriftzeichen zu lernen ist nicht schwer, aber man muss gewissenhaft sein."
+    },
+    {
+      "id": "h3-l18-s39",
+      "zh": "放假以后你想做什么？",
+      "words": [
+        "放假|fang4 jia4",
+        "以后|yi3 hou4",
+        "你|ni3",
+        "想|xiang3",
+        "做|zuo4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "fang4 jia4/yi3 hou4/ni2/xiang3/zuo4/shen2 me5 ?",
+      "de": "Was möchtest du machen, wenn die Ferien anfangen?",
+      "alt": [
+        "你放假以后想做什么？"
+      ]
+    },
+    {
+      "id": "h3-l18-v07",
+      "zh": "难过什么啊，你的汉语不是挺好的吗？",
+      "words": [
+        "难过|nan2 guo4",
+        "什么|shen2 me5",
+        "啊|a5",
+        "你|ni3",
+        "的|de5",
+        "汉语|han4 yu3",
+        "不|bu4",
+        "是|shi4",
+        "挺|ting3",
+        "好|hao3",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "nan2 guo4/shen2 me5/a5 , ni3/de5/han4 yu3/bu2/shi4/ting2/hao3/de5/ma5 ?",
+      "de": "Wieso denn traurig? Dein Chinesisch ist doch ziemlich gut!",
+      "of": "h3-l18-s29"
+    },
+    {
+      "id": "h3-l18-v08",
+      "zh": "考试都结束了。",
+      "words": [
+        "考试|kao3 shi4",
+        "都|dou1",
+        "结束|jie2 shu4",
+        "了|le5"
+      ],
+      "spoken": "kao3 shi4/dou1/jie2 shu4/le5 .",
+      "de": "Alle Prüfungen sind vorbei.",
+      "of": "h3-l18-s15"
+    },
+    {
+      "id": "h3-l19-s01",
+      "zh": "北京的夏天很热。",
+      "words": [
+        "北京|bei3 jing1",
+        "的|de5",
+        "夏天|xia4 tian1",
+        "很|hen3",
+        "热|re4"
+      ],
+      "spoken": "bei3 jing1/de5/xia4 tian1/hen3/re4 .",
+      "de": "Der Sommer in Peking ist sehr heiß."
+    },
+    {
+      "id": "h3-l19-s02",
+      "zh": "今天太阳很大。",
+      "words": [
+        "今天|jin1 tian1",
+        "太阳|tai4 yang2",
+        "很|hen3",
+        "大|da4"
+      ],
+      "spoken": "jin1 tian1/tai4 yang2/hen3/da4 .",
+      "de": "Heute scheint die Sonne sehr stark.",
+      "alt": [
+        "太阳今天很大。"
+      ]
+    },
+    {
+      "id": "h3-l19-s03",
+      "zh": "我渴了。",
+      "words": [
+        "我|wo3",
+        "渴|ke3",
+        "了|le5"
+      ],
+      "spoken": "wo2/ke3/le5 .",
+      "de": "Ich habe Durst."
+    },
+    {
+      "id": "h3-l19-s04",
+      "zh": "欣怡最喜欢夏天。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "夏天|xia4 tian1"
+      ],
+      "spoken": "xin1 yi2/zui4/xi3 huan5/xia4 tian1 .",
+      "de": "Xinyi mag den Sommer am liebsten."
+    },
+    {
+      "id": "h3-l19-s05",
+      "zh": "你渴不渴？",
+      "words": [
+        "你|ni3",
+        "渴|ke3",
+        "不|bu4",
+        "渴|ke3"
+      ],
+      "spoken": "ni2/ke3/bu5/ke3 ?",
+      "de": "Hast du Durst?"
+    },
+    {
+      "id": "h3-l19-s06",
+      "zh": "外面的太阳太大了。",
+      "words": [
+        "外面|wai4 mian4",
+        "的|de5",
+        "太阳|tai4 yang2",
+        "太|tai4",
+        "大|da4",
+        "了|le5"
+      ],
+      "spoken": "wai4 mian5/de5/tai4 yang2/tai4/da4/le5 .",
+      "de": "Draußen brennt die Sonne zu sehr."
+    },
+    {
+      "id": "h3-l19-s07",
+      "zh": "汉堡的夏天不太热。",
+      "words": [
+        "汉堡|han4 bao3",
+        "的|de5",
+        "夏天|xia4 tian1",
+        "不|bu4",
+        "太|tai4",
+        "热|re4"
+      ],
+      "spoken": "han4 bao3/de5/xia4 tian1/bu2/tai4/re4 .",
+      "de": "In Hamburg ist der Sommer nicht besonders heiß."
+    },
+    {
+      "id": "h3-l19-v01",
+      "zh": "这儿的夏天很热。",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "夏天|xia4 tian1",
+        "很|hen3",
+        "热|re4"
+      ],
+      "spoken": "zhe4 r5/de5/xia4 tian1/hen3/re4 .",
+      "de": "Hier ist der Sommer sehr heiß.",
+      "of": "h3-l19-s01"
+    },
+    {
+      "id": "h3-l19-v02",
+      "zh": "欣怡也渴了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "也|ye3",
+        "渴|ke3",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/ye2/ke3/le5 .",
+      "de": "Xinyi hat auch Durst.",
+      "of": "h3-l19-s03"
+    },
+    {
+      "id": "h3-l19-s08",
+      "zh": "今天热极了！",
+      "words": [
+        "今天|jin1 tian1",
+        "热|re4",
+        "极|ji2",
+        "了|le5"
+      ],
+      "spoken": "jin1 tian1/re4/ji2/le5 !",
+      "de": "Heute ist es wahnsinnig heiß!"
+    },
+    {
+      "id": "h3-l19-s09",
+      "zh": "外面热得很。",
+      "words": [
+        "外面|wai4 mian4",
+        "热|re4",
+        "得|de5",
+        "很|hen3"
+      ],
+      "spoken": "wai4 mian5/re4/de5/hen3 .",
+      "de": "Draußen ist es richtig heiß."
+    },
+    {
+      "id": "h3-l19-s10",
+      "zh": "我们都累坏了。",
+      "words": [
+        "我们|wo3 men5",
+        "都|dou1",
+        "累|lei4",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/dou1/lei4/huai4/le5 .",
+      "de": "Wir sind alle völlig erschöpft."
+    },
+    {
+      "id": "h3-l19-s11",
+      "zh": "我渴坏了！",
+      "words": [
+        "我|wo3",
+        "渴|ke3",
+        "坏|huai4",
+        "了|le5"
+      ],
+      "spoken": "wo2/ke3/huai4/le5 !",
+      "de": "Ich verdurste fast!"
+    },
+    {
+      "id": "h3-l19-s12",
+      "zh": "丽娜极少喝热水。",
+      "words": [
+        "丽娜|li4 na4",
+        "极|ji2",
+        "少|shao3",
+        "喝|he1",
+        "热|re4",
+        "水|shui3"
+      ],
+      "spoken": "li4 na4/ji2/shao3/he1/re4/shui3 .",
+      "de": "Lena trinkt äußerst selten heißes Wasser."
+    },
+    {
+      "id": "h3-l19-s13",
+      "zh": "开了空调，屋子里舒服极了。",
+      "words": [
+        "开|kai1",
+        "了|le5",
+        "空调|kong1 tiao2",
+        "屋子|wu1 zi5",
+        "里|li3",
+        "舒服|shu1 fu5",
+        "极|ji2",
+        "了|le5"
+      ],
+      "spoken": "kai1/le5/kong1 tiao2 , wu1 zi5/li5/shu1 fu5/ji2/le5 .",
+      "de": "Mit der Klimaanlage ist es im Zimmer herrlich angenehm."
+    },
+    {
+      "id": "h3-l19-s14",
+      "zh": "外面太阳大极了。",
+      "words": [
+        "外面|wai4 mian4",
+        "太阳|tai4 yang2",
+        "大|da4",
+        "极|ji2",
+        "了|le5"
+      ],
+      "spoken": "wai4 mian5/tai4 yang2/da4/ji2/le5 .",
+      "de": "Draußen brennt die Sonne wahnsinnig."
+    },
+    {
+      "id": "h3-l19-s15",
+      "zh": "我们在吃冰激凌。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "吃|chi1",
+        "冰激凌|bing1 ji1 ling2"
+      ],
+      "spoken": "wo3 men5/zai4/chi1/bing1 ji1 ling2 .",
+      "de": "Wir essen gerade Eis."
+    },
+    {
+      "id": "h3-l19-s16",
+      "zh": "夏天我最喜欢吃西瓜。",
+      "words": [
+        "夏天|xia4 tian1",
+        "我|wo3",
+        "最|zui4",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "西瓜|xi1 gua1"
+      ],
+      "spoken": "xia4 tian1/wo3/zui4/xi3 huan5/chi1/xi1 gua1 .",
+      "de": "Im Sommer esse ich am liebsten Wassermelone.",
+      "alt": [
+        "我夏天最喜欢吃西瓜。"
+      ]
+    },
+    {
+      "id": "h3-l19-s17",
+      "zh": "丽娜喜欢喝冰水。",
+      "words": [
+        "丽娜|li4 na4",
+        "喜欢|xi3 huan5",
+        "喝|he1",
+        "冰|bing1",
+        "水|shui3"
+      ],
+      "spoken": "li4 na4/xi3 huan5/he1/bing1/shui3 .",
+      "de": "Lena trinkt gern Eiswasser."
+    },
+    {
+      "id": "h3-l19-s18",
+      "zh": "太热了，我们点外卖吧。",
+      "words": [
+        "太|tai4",
+        "热|re4",
+        "了|le5",
+        "我们|wo3 men5",
+        "点|dian3",
+        "外卖|wai4 mai4",
+        "吧|ba5"
+      ],
+      "spoken": "tai4/re4/le5 , wo3 men5/dian3/wai4 mai4/ba5 .",
+      "de": "Es ist zu heiß, lass uns Essen liefern lassen."
+    },
+    {
+      "id": "h3-l19-s19",
+      "zh": "外卖到了！",
+      "words": [
+        "外卖|wai4 mai4",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "wai4 mai4/dao4/le5 !",
+      "de": "Das bestellte Essen ist da!"
+    },
+    {
+      "id": "h3-l19-s20",
+      "zh": "西瓜在冰箱里。",
+      "words": [
+        "西瓜|xi1 gua1",
+        "在|zai4",
+        "冰箱|bing1 xiang1",
+        "里|li3"
+      ],
+      "spoken": "xi1 gua1/zai4/bing1 xiang1/li5 .",
+      "de": "Die Wassermelone ist im Kühlschrank."
+    },
+    {
+      "id": "h3-l19-s21",
+      "zh": "欣怡的妈妈说，喝冰水对身体不好。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "说|shuo1",
+        "喝|he1",
+        "冰|bing1",
+        "水|shui3",
+        "对|dui4",
+        "身体|shen1 ti3",
+        "不|bu4",
+        "好|hao3"
+      ],
+      "spoken": "xin1 yi2/de5/ma1 ma5/shuo1 , he1/bing1/shui3/dui4/shen1 ti3/bu4/hao3 .",
+      "de": "Xinyis Mutter sagt, Eiswasser sei nicht gut für den Körper."
+    },
+    {
+      "id": "h3-l19-s22",
+      "zh": "今天比昨天还热。",
+      "words": [
+        "今天|jin1 tian1",
+        "比|bi3",
+        "昨天|zuo2 tian1",
+        "还|hai2",
+        "热|re4"
+      ],
+      "spoken": "jin1 tian1/bi3/zuo2 tian1/hai2/re4 .",
+      "de": "Heute ist es noch heißer als gestern."
+    },
+    {
+      "id": "h3-l19-s23",
+      "zh": "下午更热。",
+      "words": [
+        "下午|xia4 wu3",
+        "更|geng4",
+        "热|re4"
+      ],
+      "spoken": "xia4 wu3/geng4/re4 .",
+      "de": "Am Nachmittag ist es noch heißer."
+    },
+    {
+      "id": "h3-l19-s24",
+      "zh": "西瓜比冰激凌更好吃。",
+      "words": [
+        "西瓜|xi1 gua1",
+        "比|bi3",
+        "冰激凌|bing1 ji1 ling2",
+        "更|geng4",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "xi1 gua1/bi3/bing1 ji1 ling2/geng4/hao3 chi1 .",
+      "de": "Wassermelone schmeckt noch besser als Eis."
+    },
+    {
+      "id": "h3-l19-s25",
+      "zh": "北京的夏天比汉堡热多了。",
+      "words": [
+        "北京|bei3 jing1",
+        "的|de5",
+        "夏天|xia4 tian1",
+        "比|bi3",
+        "汉堡|han4 bao3",
+        "热|re4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "bei3 jing1/de5/xia4 tian1/bi3/han4 bao3/re4/duo1/le5 .",
+      "de": "Der Sommer in Peking ist viel heißer als in Hamburg."
+    },
+    {
+      "id": "h3-l19-s26",
+      "zh": "外面热，屋子里更热。",
+      "words": [
+        "外面|wai4 mian4",
+        "热|re4",
+        "屋子|wu1 zi5",
+        "里|li3",
+        "更|geng4",
+        "热|re4"
+      ],
+      "spoken": "wai4 mian5/re4 , wu1 zi5/li5/geng4/re4 .",
+      "de": "Draußen ist es heiß, im Zimmer noch heißer."
+    },
+    {
+      "id": "h3-l19-s27",
+      "zh": "你的冰激凌比我的还大！",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "冰激凌|bing1 ji1 ling2",
+        "比|bi3",
+        "我|wo3",
+        "的|de5",
+        "还|hai2",
+        "大|da4"
+      ],
+      "spoken": "ni3/de5/bing1 ji1 ling2/bi2/wo3/de5/hai2/da4 !",
+      "de": "Dein Eis ist ja noch größer als meins!"
+    },
+    {
+      "id": "h3-l19-s28",
+      "zh": "欣怡比丽娜更喜欢夏天。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "比|bi3",
+        "丽娜|li4 na4",
+        "更|geng4",
+        "喜欢|xi3 huan5",
+        "夏天|xia4 tian1"
+      ],
+      "spoken": "xin1 yi2/bi3/li4 na4/geng4/xi3 huan5/xia4 tian1 .",
+      "de": "Xinyi mag den Sommer noch lieber als Lena."
+    },
+    {
+      "id": "h3-l19-s29",
+      "zh": "你想喝什么饮料？",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "喝|he1",
+        "什么|shen2 me5",
+        "饮料|yin3 liao4"
+      ],
+      "spoken": "ni2/xiang3/he1/shen2 me5/yin3 liao4 ?",
+      "de": "Welches Getränk möchtest du?"
+    },
+    {
+      "id": "h3-l19-s30",
+      "zh": "冰箱里有很多饮料。",
+      "words": [
+        "冰箱|bing1 xiang1",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "饮料|yin3 liao4"
+      ],
+      "spoken": "bing1 xiang1/li5/you2/hen3/duo1/yin3 liao4 .",
+      "de": "Im Kühlschrank sind viele Getränke."
+    },
+    {
+      "id": "h3-l19-s31",
+      "zh": "我要一瓶矿泉水。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "一|yi1",
+        "瓶|ping2",
+        "矿泉水|kuang4 quan2 shui3"
+      ],
+      "spoken": "wo3/yao4/yi4/ping2/kuang4 quan2 shui3 .",
+      "de": "Ich nehme eine Flasche Mineralwasser."
+    },
+    {
+      "id": "h3-l19-s32",
+      "zh": "瓶子里没有水了。",
+      "words": [
+        "瓶子|ping2 zi5",
+        "里|li3",
+        "没有|mei2 you3",
+        "水|shui3",
+        "了|le5"
+      ],
+      "spoken": "ping2 zi5/li5/mei2 you2/shui3/le5 .",
+      "de": "In der Flasche ist kein Wasser mehr."
+    },
+    {
+      "id": "h3-l19-s33",
+      "zh": "我打不开这瓶矿泉水。",
+      "words": [
+        "我|wo3",
+        "打|da3",
+        "不|bu4",
+        "开|kai1",
+        "这|zhe4",
+        "瓶|ping2",
+        "矿泉水|kuang4 quan2 shui3"
+      ],
+      "spoken": "wo2/da3/bu5/kai1/zhe4/ping2/kuang4 quan2 shui3 .",
+      "de": "Ich kriege diese Flasche Mineralwasser nicht auf."
+    },
+    {
+      "id": "h3-l19-s34",
+      "zh": "把瓶子放在冰箱里吧。",
+      "words": [
+        "把|ba3",
+        "瓶子|ping2 zi5",
+        "放|fang4",
+        "在|zai4",
+        "冰箱|bing1 xiang1",
+        "里|li3",
+        "吧|ba5"
+      ],
+      "spoken": "ba3/ping2 zi5/fang4/zai4/bing1 xiang1/li5/ba5 .",
+      "de": "Stell die Flasche doch in den Kühlschrank."
+    },
+    {
+      "id": "h3-l19-s35",
+      "zh": "夏天要多喝水。",
+      "words": [
+        "夏天|xia4 tian1",
+        "要|yao4",
+        "多|duo1",
+        "喝|he1",
+        "水|shui3"
+      ],
+      "spoken": "xia4 tian1/yao4/duo1/he1/shui3 .",
+      "de": "Im Sommer muss man viel trinken."
+    },
+    {
+      "id": "h3-l19-s36",
+      "zh": "外卖的饮料比超市的贵。",
+      "words": [
+        "外卖|wai4 mai4",
+        "的|de5",
+        "饮料|yin3 liao4",
+        "比|bi3",
+        "超市|chao1 shi4",
+        "的|de5",
+        "贵|gui4"
+      ],
+      "spoken": "wai4 mai4/de5/yin3 liao4/bi3/chao1 shi4/de5/gui4 .",
+      "de": "Getränke vom Lieferdienst sind teurer als die aus dem Supermarkt."
+    },
+    {
+      "id": "h3-l19-s37",
+      "zh": "冰激凌太好吃了，我还想吃一个。",
+      "words": [
+        "冰激凌|bing1 ji1 ling2",
+        "太|tai4",
+        "好吃|hao3 chi1",
+        "了|le5",
+        "我|wo3",
+        "还|hai2",
+        "想|xiang3",
+        "吃|chi1",
+        "一|yi1",
+        "个|ge4"
+      ],
+      "spoken": "bing1 ji1 ling2/tai4/hao3 chi1/le5 , wo3/hai2/xiang3/chi1/yi2/ge5 .",
+      "de": "Das Eis ist so lecker, ich möchte noch eins."
+    },
+    {
+      "id": "h3-l19-s38",
+      "zh": "天气这么热，我们别出去了。",
+      "words": [
+        "天气|tian1 qi4",
+        "这么|zhe4 me5",
+        "热|re4",
+        "我们|wo3 men5",
+        "别|bie2",
+        "出去|chu1 qu4",
+        "了|le5"
+      ],
+      "spoken": "tian1 qi4/zhe4 me5/re4 , wo3 men5/bie2/chu1 qu5/le5 .",
+      "de": "Bei dieser Hitze gehen wir lieber nicht raus."
+    },
+    {
+      "id": "h3-l19-s39",
+      "zh": "我渴极了，有矿泉水吗？",
+      "words": [
+        "我|wo3",
+        "渴|ke3",
+        "极|ji2",
+        "了|le5",
+        "有|you3",
+        "矿泉水|kuang4 quan2 shui3",
+        "吗|ma5"
+      ],
+      "spoken": "wo2/ke3/ji2/le5 , you3/kuang4 quan2 shui3/ma5 ?",
+      "de": "Ich bin wahnsinnig durstig, gibt es Mineralwasser?"
+    },
+    {
+      "id": "h3-l19-s40",
+      "zh": "外面太阳大得很，别忘了喝水。",
+      "words": [
+        "外面|wai4 mian4",
+        "太阳|tai4 yang2",
+        "大|da4",
+        "得|de5",
+        "很|hen3",
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "喝|he1",
+        "水|shui3"
+      ],
+      "spoken": "wai4 mian5/tai4 yang2/da4/de5/hen3 , bie2/wang4/le5/he1/shui3 .",
+      "de": "Draußen brennt die Sonne richtig, vergiss nicht zu trinken."
+    },
+    {
+      "id": "h3-l19-v03",
+      "zh": "昨天热极了！",
+      "words": [
+        "昨天|zuo2 tian1",
+        "热|re4",
+        "极|ji2",
+        "了|le5"
+      ],
+      "spoken": "zuo2 tian1/re4/ji2/le5 !",
+      "de": "Gestern war es wahnsinnig heiß!",
+      "of": "h3-l19-s08"
+    },
+    {
+      "id": "h3-l19-v04",
+      "zh": "我要两瓶矿泉水。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "两|liang3",
+        "瓶|ping2",
+        "矿泉水|kuang4 quan2 shui3"
+      ],
+      "spoken": "wo3/yao4/liang3/ping2/kuang4 quan2 shui3 .",
+      "de": "Ich nehme zwei Flaschen Mineralwasser.",
+      "of": "h3-l19-s31"
+    },
+    {
+      "id": "h3-l19-v05",
+      "zh": "西瓜比苹果更好吃。",
+      "words": [
+        "西瓜|xi1 gua1",
+        "比|bi3",
+        "苹果|ping2 guo3",
+        "更|geng4",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "xi1 gua1/bi3/ping2 guo3/geng4/hao3 chi1 .",
+      "de": "Wassermelone schmeckt noch besser als Äpfel.",
+      "of": "h3-l19-s24"
+    },
+    {
+      "id": "h3-l20-s01",
+      "zh": "欣怡想买一条短裤。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "想|xiang3",
+        "买|mai3",
+        "一|yi1",
+        "条|tiao2",
+        "短裤|duan3 ku4"
+      ],
+      "spoken": "xin1 yi2/xiang2/mai3/yi4/tiao2/duan3 ku4 .",
+      "de": "Xinyi möchte eine kurze Hose kaufen."
+    },
+    {
+      "id": "h3-l20-s02",
+      "zh": "这条裙子很漂亮。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裙子|qun2 zi5",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "zhe4/tiao2/qun2 zi5/hen3/piao4 liang5 .",
+      "de": "Dieser Rock ist sehr hübsch."
+    },
+    {
+      "id": "h3-l20-s03",
+      "zh": "丽娜在看衬衫。",
+      "words": [
+        "丽娜|li4 na4",
+        "在|zai4",
+        "看|kan4",
+        "衬衫|chen4 shan1"
+      ],
+      "spoken": "li4 na4/zai4/kan4/chen4 shan1 .",
+      "de": "Lena schaut sich Blusen an."
+    },
+    {
+      "id": "h3-l20-s04",
+      "zh": "这条裙子又便宜又好看。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裙子|qun2 zi5",
+        "又|you4",
+        "便宜|pian2 yi5",
+        "又|you4",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "zhe4/tiao2/qun2 zi5/you4/pian2 yi5/you4/hao3 kan4 .",
+      "de": "Dieser Rock ist billig und dazu hübsch."
+    },
+    {
+      "id": "h3-l20-s05",
+      "zh": "那家店的衣服又贵又不好看。",
+      "words": [
+        "那|na4",
+        "家|jia1",
+        "店|dian4",
+        "的|de5",
+        "衣服|yi1 fu5",
+        "又|you4",
+        "贵|gui4",
+        "又|you4",
+        "不|bu4",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "na4/jia1/dian4/de5/yi1 fu5/you4/gui4/you4/bu4/hao3 kan4 .",
+      "de": "Die Kleidung in dem Laden dort ist teuer und dazu nicht hübsch."
+    },
+    {
+      "id": "h3-l20-s06",
+      "zh": "欣怡又想买裙子又想买短裤。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "又|you4",
+        "想|xiang3",
+        "买|mai3",
+        "裙子|qun2 zi5",
+        "又|you4",
+        "想|xiang3",
+        "买|mai3",
+        "短裤|duan3 ku4"
+      ],
+      "spoken": "xin1 yi2/you4/xiang2/mai3/qun2 zi5/you4/xiang2/mai2/duan3 ku4 .",
+      "de": "Xinyi will sowohl einen Rock als auch eine kurze Hose kaufen."
+    },
+    {
+      "id": "h3-l20-s07",
+      "zh": "夏天穿短裤很舒服。",
+      "words": [
+        "夏天|xia4 tian1",
+        "穿|chuan1",
+        "短裤|duan3 ku4",
+        "很|hen3",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "xia4 tian1/chuan1/duan3 ku4/hen3/shu1 fu5 .",
+      "de": "Im Sommer sind kurze Hosen sehr bequem."
+    },
+    {
+      "id": "h3-l20-s08",
+      "zh": "你喜欢穿裙子吗？",
+      "words": [
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "穿|chuan1",
+        "裙子|qun2 zi5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/xi3 huan5/chuan1/qun2 zi5/ma5 ?",
+      "de": "Trägst du gern Röcke?"
+    },
+    {
+      "id": "h3-l20-s09",
+      "zh": "这件黄色的上衣很好看。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "黄色|huang2 se4",
+        "的|de5",
+        "上衣|shang4 yi1",
+        "很|hen3",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "zhe4/jian4/huang2 se4/de5/shang4 yi1/hen2/hao3 kan4 .",
+      "de": "Dieses gelbe Oberteil ist sehr hübsch."
+    },
+    {
+      "id": "h3-l20-s10",
+      "zh": "你要黄色的还是蓝的？",
+      "words": [
+        "你|ni3",
+        "要|yao4",
+        "黄色|huang2 se4",
+        "的|de5",
+        "还是|hai2 shi5",
+        "蓝|lan2",
+        "的|de5"
+      ],
+      "spoken": "ni3/yao4/huang2 se4/de5/hai2 shi5/lan2/de5 ?",
+      "de": "Möchtest du das gelbe oder das blaue?"
+    },
+    {
+      "id": "h3-l20-s11",
+      "zh": "这件上衣有蓝的吗？",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "上衣|shang4 yi1",
+        "有|you3",
+        "蓝|lan2",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "zhe4/jian4/shang4 yi1/you3/lan2/de5/ma5 ?",
+      "de": "Gibt es dieses Oberteil auch in Blau?"
+    },
+    {
+      "id": "h3-l20-s12",
+      "zh": "这件上衣又便宜又好看。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "上衣|shang4 yi1",
+        "又|you4",
+        "便宜|pian2 yi5",
+        "又|you4",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "zhe4/jian4/shang4 yi1/you4/pian2 yi5/you4/hao3 kan4 .",
+      "de": "Dieses Oberteil ist billig und dazu hübsch."
+    },
+    {
+      "id": "h3-l20-s13",
+      "zh": "这件衬衫多少钱？",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "衬衫|chen4 shan1",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "zhe4/jian4/chen4 shan1/duo1 shao5/qian2 ?",
+      "de": "Was kostet diese Bluse?"
+    },
+    {
+      "id": "h3-l20-s14",
+      "zh": "这儿的裙子都很贵。",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "裙子|qun2 zi5",
+        "都|dou1",
+        "很|hen3",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4 r5/de5/qun2 zi5/dou1/hen3/gui4 .",
+      "de": "Die Röcke hier sind alle sehr teuer."
+    },
+    {
+      "id": "h3-l20-v01",
+      "zh": "这条短裤很漂亮。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "短裤|duan3 ku4",
+        "很|hen3",
+        "漂亮|piao4 liang5"
+      ],
+      "spoken": "zhe4/tiao2/duan3 ku4/hen3/piao4 liang5 .",
+      "de": "Diese kurze Hose ist sehr hübsch.",
+      "of": "h3-l20-s02"
+    },
+    {
+      "id": "h3-l20-v02",
+      "zh": "丽娜想买一件衬衫。",
+      "words": [
+        "丽娜|li4 na4",
+        "想|xiang3",
+        "买|mai3",
+        "一|yi1",
+        "件|jian4",
+        "衬衫|chen4 shan1"
+      ],
+      "spoken": "li4 na4/xiang2/mai3/yi2/jian4/chen4 shan1 .",
+      "de": "Lena möchte eine Bluse kaufen.",
+      "of": "h3-l20-s01"
+    },
+    {
+      "id": "h3-l20-s15",
+      "zh": "我可以试试吗？",
+      "words": [
+        "我|wo3",
+        "可以|ke3 yi3",
+        "试试|shi4 shi5",
+        "吗|ma5"
+      ],
+      "spoken": "wo2/ke2 yi3/shi4 shi5/ma5 ?",
+      "de": "Kann ich das anprobieren?"
+    },
+    {
+      "id": "h3-l20-s16",
+      "zh": "这件衬衫大小很合适。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "衬衫|chen4 shan1",
+        "大小|da4 xiao3",
+        "很|hen3",
+        "合适|he2 shi4"
+      ],
+      "spoken": "zhe4/jian4/chen4 shan1/da4 xiao2/hen3/he2 shi4 .",
+      "de": "Diese Bluse hat genau die richtige Größe."
+    },
+    {
+      "id": "h3-l20-s17",
+      "zh": "这条裙子丽娜穿太小了。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裙子|qun2 zi5",
+        "丽娜|li4 na4",
+        "穿|chuan1",
+        "太|tai4",
+        "小|xiao3",
+        "了|le5"
+      ],
+      "spoken": "zhe4/tiao2/qun2 zi5/li4 na4/chuan1/tai4/xiao3/le5 .",
+      "de": "Dieser Rock ist Lena zu klein."
+    },
+    {
+      "id": "h3-l20-s19",
+      "zh": "这件衬衫不大不小，特别合适。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "衬衫|chen4 shan1",
+        "不|bu4",
+        "大|da4",
+        "不|bu4",
+        "小|xiao3",
+        "特别|te4 bie2",
+        "合适|he2 shi4"
+      ],
+      "spoken": "zhe4/jian4/chen4 shan1/bu2/da4/bu4/xiao3 , te4 bie2/he2 shi4 .",
+      "de": "Diese Bluse ist weder zu groß noch zu klein, sie passt perfekt."
+    },
+    {
+      "id": "h3-l20-s20",
+      "zh": "商场里不冷不热。",
+      "words": [
+        "商场|shang1 chang3",
+        "里|li3",
+        "不|bu4",
+        "冷|leng3",
+        "不|bu4",
+        "热|re4"
+      ],
+      "spoken": "shang1 chang3/li5/bu4/leng3/bu2/re4 .",
+      "de": "Im Kaufhaus ist es weder zu kalt noch zu heiß."
+    },
+    {
+      "id": "h3-l20-s21",
+      "zh": "我们到得不早不晚。",
+      "words": [
+        "我们|wo3 men5",
+        "到|dao4",
+        "得|de5",
+        "不|bu4",
+        "早|zao3",
+        "不|bu4",
+        "晚|wan3"
+      ],
+      "spoken": "wo3 men5/dao4/de5/bu4/zao3/bu4/wan3 .",
+      "de": "Wir sind genau zur rechten Zeit angekommen."
+    },
+    {
+      "id": "h3-l20-s18",
+      "zh": "大小合适吗？",
+      "words": [
+        "大小|da4 xiao3",
+        "合适|he2 shi4",
+        "吗|ma5"
+      ],
+      "spoken": "da4 xiao3/he2 shi4/ma5 ?",
+      "de": "Passt die Größe?"
+    },
+    {
+      "id": "h3-l20-s22",
+      "zh": "这件蓝衬衫丽娜穿不大不小。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "蓝|lan2",
+        "衬衫|chen4 shan1",
+        "丽娜|li4 na4",
+        "穿|chuan1",
+        "不|bu4",
+        "大|da4",
+        "不|bu4",
+        "小|xiao3"
+      ],
+      "spoken": "zhe4/jian4/lan2/chen4 shan1/li4 na4/chuan1/bu2/da4/bu4/xiao3 .",
+      "de": "Die blaue Bluse ist Lena weder zu groß noch zu klein."
+    },
+    {
+      "id": "h3-l20-s23",
+      "zh": "欣怡试了三件上衣。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "试|shi4",
+        "了|le5",
+        "三|san1",
+        "件|jian4",
+        "上衣|shang4 yi1"
+      ],
+      "spoken": "xin1 yi2/shi4/le5/san1/jian4/shang4 yi1 .",
+      "de": "Xinyi hat drei Oberteile anprobiert."
+    },
+    {
+      "id": "h3-l20-s24",
+      "zh": "欣怡买了一双鞋。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "买|mai3",
+        "了|le5",
+        "一|yi1",
+        "双|shuang1",
+        "鞋|xie2"
+      ],
+      "spoken": "xin1 yi2/mai3/le5/yi4/shuang1/xie2 .",
+      "de": "Xinyi hat ein Paar Schuhe gekauft."
+    },
+    {
+      "id": "h3-l20-s25",
+      "zh": "能换一双大一点儿的吗？",
+      "words": [
+        "能|neng2",
+        "换|huan4",
+        "一|yi1",
+        "双|shuang1",
+        "大|da4",
+        "一点儿|yi4 dian3 r5",
+        "的|de5",
+        "吗|ma5"
+      ],
+      "spoken": "neng2/huan4/yi4/shuang1/da4/yi4 dian3 r5/de5/ma5 ?",
+      "de": "Kann ich sie gegen ein größeres Paar tauschen?"
+    },
+    {
+      "id": "h3-l20-s26",
+      "zh": "这双鞋太小了。",
+      "words": [
+        "这|zhe4",
+        "双|shuang1",
+        "鞋|xie2",
+        "太|tai4",
+        "小|xiao3",
+        "了|le5"
+      ],
+      "spoken": "zhe4/shuang1/xie2/tai4/xiao3/le5 .",
+      "de": "Diese Schuhe sind zu klein."
+    },
+    {
+      "id": "h3-l20-s27",
+      "zh": "我去换一下衣服。",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "换|huan4",
+        "一下|yi2 xia4",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "wo3/qu4/huan4/yi2 xia4/yi1 fu5 .",
+      "de": "Ich ziehe mich kurz um."
+    },
+    {
+      "id": "h3-l20-s28",
+      "zh": "这双鞋多少钱？",
+      "words": [
+        "这|zhe4",
+        "双|shuang1",
+        "鞋|xie2",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "zhe4/shuang1/xie2/duo1 shao5/qian2 ?",
+      "de": "Was kosten diese Schuhe?"
+    },
+    {
+      "id": "h3-l20-s29",
+      "zh": "没有大一点儿的鞋了。",
+      "words": [
+        "没有|mei2 you3",
+        "大|da4",
+        "一点儿|yi4 dian3 r5",
+        "的|de5",
+        "鞋|xie2",
+        "了|le5"
+      ],
+      "spoken": "mei2 you3/da4/yi4 dian3 r5/de5/xie2/le5 .",
+      "de": "Größere Schuhe gibt es nicht mehr."
+    },
+    {
+      "id": "h3-l20-s30",
+      "zh": "丽娜买不到合适的鞋。",
+      "words": [
+        "丽娜|li4 na4",
+        "买|mai3",
+        "不|bu4",
+        "到|dao4",
+        "合适|he2 shi4",
+        "的|de5",
+        "鞋|xie2"
+      ],
+      "spoken": "li4 na4/mai3/bu5/dao4/he2 shi4/de5/xie2 .",
+      "de": "Lena findet keine passenden Schuhe."
+    },
+    {
+      "id": "h3-l20-v03",
+      "zh": "欣怡买了两双鞋。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "买|mai3",
+        "了|le5",
+        "两|liang3",
+        "双|shuang1",
+        "鞋|xie2"
+      ],
+      "spoken": "xin1 yi2/mai3/le5/liang3/shuang1/xie2 .",
+      "de": "Xinyi hat zwei Paar Schuhe gekauft.",
+      "of": "h3-l20-s24"
+    },
+    {
+      "id": "h3-l20-s31",
+      "zh": "这条裙子一点儿也不贵。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "裙子|qun2 zi5",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4/tiao2/qun2 zi5/yi4 dian2 r5/ye3/bu2/gui4 .",
+      "de": "Dieser Rock ist überhaupt nicht teuer."
+    },
+    {
+      "id": "h3-l20-s32",
+      "zh": "欣怡一点儿也不累。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "累|lei4"
+      ],
+      "spoken": "xin1 yi2/yi4 dian2 r5/ye3/bu2/lei4 .",
+      "de": "Xinyi ist überhaupt nicht müde."
+    },
+    {
+      "id": "h3-l20-s33",
+      "zh": "商场里一点儿也不热。",
+      "words": [
+        "商场|shang1 chang3",
+        "里|li3",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "热|re4"
+      ],
+      "spoken": "shang1 chang3/li5/yi4 dian2 r5/ye3/bu2/re4 .",
+      "de": "Im Kaufhaus ist es überhaupt nicht heiß."
+    },
+    {
+      "id": "h3-l20-s34",
+      "zh": "这件衬衫一点儿也不好看。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "衬衫|chen4 shan1",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "zhe4/jian4/chen4 shan1/yi4 dian2 r5/ye3/bu4/hao3 kan4 .",
+      "de": "Diese Bluse ist überhaupt nicht hübsch."
+    },
+    {
+      "id": "h3-l20-s35",
+      "zh": "我一点儿也不想回家。",
+      "words": [
+        "我|wo3",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "想|xiang3",
+        "回|hui2",
+        "家|jia1"
+      ],
+      "spoken": "wo3/yi4 dian2 r5/ye3/bu4/xiang3/hui2/jia1 .",
+      "de": "Ich will überhaupt nicht nach Hause."
+    },
+    {
+      "id": "h3-l20-v04",
+      "zh": "这双鞋一点儿也不贵。",
+      "words": [
+        "这|zhe4",
+        "双|shuang1",
+        "鞋|xie2",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "贵|gui4"
+      ],
+      "spoken": "zhe4/shuang1/xie2/yi4 dian2 r5/ye3/bu2/gui4 .",
+      "de": "Diese Schuhe sind überhaupt nicht teuer.",
+      "of": "h3-l20-s31"
+    },
+    {
+      "id": "h3-l20-s36",
+      "zh": "你试一下这件吧。",
+      "words": [
+        "你|ni3",
+        "试|shi4",
+        "一下|yi2 xia4",
+        "这|zhe4",
+        "件|jian4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/shi4/yi2 xia4/zhe4/jian4/ba5 .",
+      "de": "Probier doch mal diese hier an."
+    },
+    {
+      "id": "h3-l20-s37",
+      "zh": "这件不太合适。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "不|bu4",
+        "太|tai4",
+        "合适|he2 shi4"
+      ],
+      "spoken": "zhe4/jian4/bu2/tai4/he2 shi4 .",
+      "de": "Diese passt nicht so richtig."
+    },
+    {
+      "id": "h3-l20-s38",
+      "zh": "你来得不早不晚，我们刚到。",
+      "words": [
+        "你|ni3",
+        "来|lai2",
+        "得|de5",
+        "不|bu4",
+        "早|zao3",
+        "不|bu4",
+        "晚|wan3",
+        "我们|wo3 men5",
+        "刚|gang1",
+        "到|dao4"
+      ],
+      "spoken": "ni3/lai2/de5/bu4/zao3/bu4/wan3 , wo3 men5/gang1/dao4 .",
+      "de": "Du kommst genau richtig, wir sind gerade erst angekommen."
+    },
+    {
+      "id": "h3-l20-s39",
+      "zh": "这双鞋又便宜又好看。",
+      "words": [
+        "这|zhe4",
+        "双|shuang1",
+        "鞋|xie2",
+        "又|you4",
+        "便宜|pian2 yi5",
+        "又|you4",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "zhe4/shuang1/xie2/you4/pian2 yi5/you4/hao3 kan4 .",
+      "de": "Diese Schuhe sind billig und dazu hübsch."
+    },
+    {
+      "id": "h3-l20-v05",
+      "zh": "这条短裤大小很合适。",
+      "words": [
+        "这|zhe4",
+        "条|tiao2",
+        "短裤|duan3 ku4",
+        "大小|da4 xiao3",
+        "很|hen3",
+        "合适|he2 shi4"
+      ],
+      "spoken": "zhe4/tiao2/duan3 ku4/da4 xiao2/hen3/he2 shi4 .",
+      "de": "Diese kurze Hose hat genau die richtige Größe.",
+      "of": "h3-l20-s16"
+    },
+    {
+      "id": "h3-l20-v06",
+      "zh": "这件上衣不大不小，特别合适。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "上衣|shang4 yi1",
+        "不|bu4",
+        "大|da4",
+        "不|bu4",
+        "小|xiao3",
+        "特别|te4 bie2",
+        "合适|he2 shi4"
+      ],
+      "spoken": "zhe4/jian4/shang4 yi1/bu2/da4/bu4/xiao3 , te4 bie2/he2 shi4 .",
+      "de": "Dieses Oberteil ist weder zu groß noch zu klein, es passt perfekt.",
+      "of": "h3-l20-s19"
+    },
+    {
+      "id": "h3-l20-v07",
+      "zh": "你试一下这双吧。",
+      "words": [
+        "你|ni3",
+        "试|shi4",
+        "一下|yi2 xia4",
+        "这|zhe4",
+        "双|shuang1",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/shi4/yi2 xia4/zhe4/shuang1/ba5 .",
+      "de": "Probier doch mal dieses Paar an.",
+      "of": "h3-l20-s36"
+    },
+    {
+      "id": "h3-l21-s01",
+      "zh": "苹果多少钱一斤？",
+      "words": [
+        "苹果|ping2 guo3",
+        "多少|duo1 shao5",
+        "钱|qian2",
+        "一|yi1",
+        "斤|jin1"
+      ],
+      "spoken": "ping2 guo3/duo1 shao5/qian2/yi4/jin1 ?",
+      "de": "Was kostet ein Jin Äpfel?"
+    },
+    {
+      "id": "h3-l21-s02",
+      "zh": "一公斤是两斤。",
+      "words": [
+        "一|yi1",
+        "公斤|gong1 jin1",
+        "是|shi4",
+        "两|liang3",
+        "斤|jin1"
+      ],
+      "spoken": "yi4/gong1 jin1/shi4/liang3/jin1 .",
+      "de": "Ein Kilo sind zwei Jin."
+    },
+    {
+      "id": "h3-l21-s03",
+      "zh": "丽娜买了四斤苹果。",
+      "words": [
+        "丽娜|li4 na4",
+        "买|mai3",
+        "了|le5",
+        "四|si4",
+        "斤|jin1",
+        "苹果|ping2 guo3"
+      ],
+      "spoken": "li4 na4/mai3/le5/si4/jin1/ping2 guo3 .",
+      "de": "Lena hat vier Jin Äpfel gekauft."
+    },
+    {
+      "id": "h3-l21-s04",
+      "zh": "她还要买鸡肉。",
+      "words": [
+        "她|ta1",
+        "还|hai2",
+        "要|yao4",
+        "买|mai3",
+        "鸡|ji1",
+        "肉|rou4"
+      ],
+      "spoken": "ta1/hai2/yao4/mai3/ji1/rou4 .",
+      "de": "Sie will auch noch Hühnerfleisch kaufen."
+    },
+    {
+      "id": "h3-l21-s05",
+      "zh": "鸡肉多少钱一斤？",
+      "words": [
+        "鸡|ji1",
+        "肉|rou4",
+        "多少|duo1 shao5",
+        "钱|qian2",
+        "一|yi1",
+        "斤|jin1"
+      ],
+      "spoken": "ji1/rou4/duo1 shao5/qian2/yi4/jin1 ?",
+      "de": "Was kostet ein Jin Hühnerfleisch?"
+    },
+    {
+      "id": "h3-l21-s06",
+      "zh": "我要一公斤苹果。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "一|yi1",
+        "公斤|gong1 jin1",
+        "苹果|ping2 guo3"
+      ],
+      "spoken": "wo3/yao4/yi4/gong1 jin1/ping2 guo3 .",
+      "de": "Ich hätte gern ein Kilo Äpfel."
+    },
+    {
+      "id": "h3-l21-s07",
+      "zh": "这儿的鸡肉很新鲜。",
+      "words": [
+        "这儿|zhe4 r5",
+        "的|de5",
+        "鸡|ji1",
+        "肉|rou4",
+        "很|hen3",
+        "新鲜|xin1 xian1"
+      ],
+      "spoken": "zhe4 r5/de5/ji1/rou4/hen3/xin1 xian1 .",
+      "de": "Das Hühnerfleisch hier ist sehr frisch."
+    },
+    {
+      "id": "h3-l21-v01",
+      "zh": "香蕉多少钱一斤？",
+      "words": [
+        "香蕉|xiang1 jiao1",
+        "多少|duo1 shao5",
+        "钱|qian2",
+        "一|yi1",
+        "斤|jin1"
+      ],
+      "spoken": "xiang1 jiao1/duo1 shao5/qian2/yi4/jin1 ?",
+      "de": "Was kostet ein Jin Bananen?",
+      "of": "h3-l21-s01"
+    },
+    {
+      "id": "h3-l21-v02",
+      "zh": "丽娜买了三斤香蕉。",
+      "words": [
+        "丽娜|li4 na4",
+        "买|mai3",
+        "了|le5",
+        "三|san1",
+        "斤|jin1",
+        "香蕉|xiang1 jiao1"
+      ],
+      "spoken": "li4 na4/mai3/le5/san1/jin1/xiang1 jiao1 .",
+      "de": "Lena hat drei Jin Bananen gekauft.",
+      "of": "h3-l21-s03"
+    },
+    {
+      "id": "h3-l21-s08",
+      "zh": "这种苹果五块五毛一斤。",
+      "words": [
+        "这|zhe4",
+        "种|zhong3",
+        "苹果|ping2 guo3",
+        "五|wu3",
+        "块|kuai4",
+        "五|wu3",
+        "毛|mao2",
+        "一|yi1",
+        "斤|jin1"
+      ],
+      "spoken": "zhe4/zhong3/ping2 guo2/wu3/kuai4/wu3/mao2/yi4/jin1 .",
+      "de": "Diese Apfelsorte kostet 5,50 Yuan das Jin."
+    },
+    {
+      "id": "h3-l21-s09",
+      "zh": "这儿有很多种水果。",
+      "words": [
+        "这儿|zhe4 r5",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "种|zhong3",
+        "水果|shui3 guo3"
+      ],
+      "spoken": "zhe4 r5/you2/hen3/duo1/zhong2/shui2 guo3 .",
+      "de": "Hier gibt es viele Sorten Obst."
+    },
+    {
+      "id": "h3-l21-s10",
+      "zh": "我要两斤这种苹果。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "两|liang3",
+        "斤|jin1",
+        "这|zhe4",
+        "种|zhong3",
+        "苹果|ping2 guo3"
+      ],
+      "spoken": "wo3/yao4/liang3/jin1/zhe4/zhong3/ping2 guo3 .",
+      "de": "Ich nehme zwei Jin von dieser Apfelsorte."
+    },
+    {
+      "id": "h3-l21-s11",
+      "zh": "一斤香蕉三块八毛。",
+      "words": [
+        "一|yi1",
+        "斤|jin1",
+        "香蕉|xiang1 jiao1",
+        "三|san1",
+        "块|kuai4",
+        "八|ba1",
+        "毛|mao2"
+      ],
+      "spoken": "yi4/jin1/xiang1 jiao1/san1/kuai4/ba1/mao2 .",
+      "de": "Ein Jin Bananen kostet 3,80 Yuan."
+    },
+    {
+      "id": "h3-l21-s12",
+      "zh": "一块是十角。",
+      "words": [
+        "一|yi1",
+        "块|kuai4",
+        "是|shi4",
+        "十|shi2",
+        "角|jiao3"
+      ],
+      "spoken": "yi2/kuai4/shi4/shi2/jiao3 .",
+      "de": "Ein Yuan sind zehn Jiao."
+    },
+    {
+      "id": "h3-l21-s13",
+      "zh": "你想买哪种？",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "买|mai3",
+        "哪|na3",
+        "种|zhong3"
+      ],
+      "spoken": "ni2/xiang2/mai2/na2/zhong3 ?",
+      "de": "Welche Sorte möchtest du kaufen?"
+    },
+    {
+      "id": "h3-l21-s14",
+      "zh": "这两种苹果都很好吃。",
+      "words": [
+        "这|zhe4",
+        "两|liang3",
+        "种|zhong3",
+        "苹果|ping2 guo3",
+        "都|dou1",
+        "很|hen3",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "zhe4/liang2/zhong3/ping2 guo3/dou1/hen2/hao3 chi1 .",
+      "de": "Beide Apfelsorten schmecken sehr gut."
+    },
+    {
+      "id": "h3-l21-s15",
+      "zh": "两斤加三斤是五斤。",
+      "words": [
+        "两|liang3",
+        "斤|jin1",
+        "加|jia1",
+        "三|san1",
+        "斤|jin1",
+        "是|shi4",
+        "五|wu3",
+        "斤|jin1"
+      ],
+      "spoken": "liang3/jin1/jia1/san1/jin1/shi4/wu3/jin1 .",
+      "de": "Zwei Jin plus drei Jin sind fünf Jin."
+    },
+    {
+      "id": "h3-l21-s16",
+      "zh": "五块一斤，一公斤就是十块。",
+      "words": [
+        "五|wu3",
+        "块|kuai4",
+        "一|yi1",
+        "斤|jin1",
+        "一|yi1",
+        "公斤|gong1 jin1",
+        "就|jiu4",
+        "是|shi4",
+        "十|shi2",
+        "块|kuai4"
+      ],
+      "spoken": "wu3/kuai4/yi4/jin1 , yi4/gong1 jin1/jiu4/shi4/shi2/kuai4 .",
+      "de": "Fünf Yuan das Jin, dann kostet ein Kilo zehn Yuan."
+    },
+    {
+      "id": "h3-l21-s17",
+      "zh": "再加一个苹果吧。",
+      "words": [
+        "再|zai4",
+        "加|jia1",
+        "一|yi1",
+        "个|ge4",
+        "苹果|ping2 guo3",
+        "吧|ba5"
+      ],
+      "spoken": "zai4/jia1/yi2/ge5/ping2 guo3/ba5 .",
+      "de": "Leg doch noch einen Apfel dazu."
+    },
+    {
+      "id": "h3-l21-s18",
+      "zh": "一斤不是一公斤。",
+      "words": [
+        "一|yi1",
+        "斤|jin1",
+        "不|bu4",
+        "是|shi4",
+        "一|yi1",
+        "公斤|gong1 jin1"
+      ],
+      "spoken": "yi4/jin1/bu2/shi4/yi4/gong1 jin1 .",
+      "de": "Ein Jin ist kein Kilo."
+    },
+    {
+      "id": "h3-l21-s19",
+      "zh": "你要几斤？",
+      "words": [
+        "你|ni3",
+        "要|yao4",
+        "几|ji3",
+        "斤|jin1"
+      ],
+      "spoken": "ni3/yao4/ji3/jin1 ?",
+      "de": "Wie viele Jin möchtest du?"
+    },
+    {
+      "id": "h3-l21-s20",
+      "zh": "我要半公斤。",
+      "words": [
+        "我|wo3",
+        "要|yao4",
+        "半|ban4",
+        "公斤|gong1 jin1"
+      ],
+      "spoken": "wo3/yao4/ban4/gong1 jin1 .",
+      "de": "Ich möchte ein halbes Kilo."
+    },
+    {
+      "id": "h3-l21-s21",
+      "zh": "一加一是二。",
+      "words": [
+        "一|yi1",
+        "加|jia1",
+        "一|yi1",
+        "是|shi4",
+        "二|er4"
+      ],
+      "spoken": "yi1/jia1/yi1/shi4/er4 .",
+      "de": "Eins plus eins ist zwei."
+    },
+    {
+      "id": "h3-l21-v03",
+      "zh": "十块一斤，一公斤就是二十块。",
+      "words": [
+        "十|shi2",
+        "块|kuai4",
+        "一|yi1",
+        "斤|jin1",
+        "一|yi1",
+        "公斤|gong1 jin1",
+        "就|jiu4",
+        "是|shi4",
+        "二|er4",
+        "十|shi2",
+        "块|kuai4"
+      ],
+      "spoken": "shi2/kuai4/yi4/jin1 , yi4/gong1 jin1/jiu4/shi4/er4/shi2/kuai4 .",
+      "de": "Zehn Yuan das Jin, dann kostet ein Kilo zwanzig Yuan.",
+      "of": "h3-l21-s16"
+    },
+    {
+      "id": "h3-l21-s22",
+      "zh": "一共多少钱？",
+      "words": [
+        "一共|yi2 gong4",
+        "多少|duo1 shao5",
+        "钱|qian2"
+      ],
+      "spoken": "yi2 gong4/duo1 shao5/qian2 ?",
+      "de": "Wie viel macht das insgesamt?"
+    },
+    {
+      "id": "h3-l21-s23",
+      "zh": "我只要两斤。",
+      "words": [
+        "我|wo3",
+        "只|zhi3",
+        "要|yao4",
+        "两|liang3",
+        "斤|jin1"
+      ],
+      "spoken": "wo2/zhi3/yao4/liang3/jin1 .",
+      "de": "Ich nehme nur zwei Jin."
+    },
+    {
+      "id": "h3-l21-s24",
+      "zh": "我就要一斤。",
+      "words": [
+        "我|wo3",
+        "就|jiu4",
+        "要|yao4",
+        "一|yi1",
+        "斤|jin1"
+      ],
+      "spoken": "wo3/jiu4/yao4/yi4/jin1 .",
+      "de": "Ich nehme nur ein Jin."
+    },
+    {
+      "id": "h3-l21-s25",
+      "zh": "这些苹果才十块钱。",
+      "words": [
+        "这些|zhe4 xie1",
+        "苹果|ping2 guo3",
+        "才|cai2",
+        "十|shi2",
+        "块|kuai4",
+        "钱|qian2"
+      ],
+      "spoken": "zhe4 xie1/ping2 guo3/cai2/shi2/kuai4/qian2 .",
+      "de": "Diese Äpfel kosten nur zehn Yuan."
+    },
+    {
+      "id": "h3-l21-s26",
+      "zh": "一共二十八块五毛。",
+      "words": [
+        "一共|yi2 gong4",
+        "二|er4",
+        "十|shi2",
+        "八|ba1",
+        "块|kuai4",
+        "五|wu3",
+        "毛|mao2"
+      ],
+      "spoken": "yi2 gong4/er4/shi2/ba1/kuai4/wu3/mao2 .",
+      "de": "Das macht insgesamt 28,50 Yuan."
+    },
+    {
+      "id": "h3-l21-s27",
+      "zh": "我们一共买了五斤水果。",
+      "words": [
+        "我们|wo3 men5",
+        "一共|yi2 gong4",
+        "买|mai3",
+        "了|le5",
+        "五|wu3",
+        "斤|jin1",
+        "水果|shui3 guo3"
+      ],
+      "spoken": "wo3 men5/yi2 gong4/mai3/le5/wu3/jin1/shui2 guo3 .",
+      "de": "Wir haben insgesamt fünf Jin Obst gekauft."
+    },
+    {
+      "id": "h3-l21-s28",
+      "zh": "这种苹果才三块钱一斤！",
+      "words": [
+        "这|zhe4",
+        "种|zhong3",
+        "苹果|ping2 guo3",
+        "才|cai2",
+        "三|san1",
+        "块|kuai4",
+        "钱|qian2",
+        "一|yi1",
+        "斤|jin1"
+      ],
+      "spoken": "zhe4/zhong3/ping2 guo3/cai2/san1/kuai4/qian2/yi4/jin1 !",
+      "de": "Diese Apfelsorte kostet nur drei Yuan das Jin!"
+    },
+    {
+      "id": "h3-l21-s29",
+      "zh": "才两块？太便宜了！",
+      "words": [
+        "才|cai2",
+        "两|liang3",
+        "块|kuai4",
+        "太|tai4",
+        "便宜|pian2 yi5",
+        "了|le5"
+      ],
+      "spoken": "cai2/liang3/kuai4 ? tai4/pian2 yi5/le5 !",
+      "de": "Nur zwei Yuan? Das ist ja billig!"
+    },
+    {
+      "id": "h3-l21-s30",
+      "zh": "卖水果的叔叔给了丽娜一个苹果。",
+      "words": [
+        "卖|mai4",
+        "水果|shui3 guo3",
+        "的|de5",
+        "叔叔|shu1 shu5",
+        "给|gei3",
+        "了|le5",
+        "丽娜|li4 na4",
+        "一|yi1",
+        "个|ge4",
+        "苹果|ping2 guo3"
+      ],
+      "spoken": "mai4/shui2 guo3/de5/shu1 shu5/gei3/le5/li4 na4/yi2/ge5/ping2 guo3 .",
+      "de": "Der Obsthändler hat Lena einen Apfel geschenkt."
+    },
+    {
+      "id": "h3-l21-s31",
+      "zh": "一共五斤，二十块钱。",
+      "words": [
+        "一共|yi2 gong4",
+        "五|wu3",
+        "斤|jin1",
+        "二|er4",
+        "十|shi2",
+        "块|kuai4",
+        "钱|qian2"
+      ],
+      "spoken": "yi2 gong4/wu3/jin1 , er4/shi2/kuai4/qian2 .",
+      "de": "Insgesamt fünf Jin, zwanzig Yuan."
+    },
+    {
+      "id": "h3-l21-s32",
+      "zh": "你买了几斤鸡肉？",
+      "words": [
+        "你|ni3",
+        "买|mai3",
+        "了|le5",
+        "几|ji3",
+        "斤|jin1",
+        "鸡|ji1",
+        "肉|rou4"
+      ],
+      "spoken": "ni2/mai3/le5/ji3/jin1/ji1/rou4 ?",
+      "de": "Wie viele Jin Hühnerfleisch hast du gekauft?"
+    },
+    {
+      "id": "h3-l21-s33",
+      "zh": "这种鸡肉比那种贵两块。",
+      "words": [
+        "这|zhe4",
+        "种|zhong3",
+        "鸡|ji1",
+        "肉|rou4",
+        "比|bi3",
+        "那|na4",
+        "种|zhong3",
+        "贵|gui4",
+        "两|liang3",
+        "块|kuai4"
+      ],
+      "spoken": "zhe4/zhong3/ji1/rou4/bi3/na4/zhong3/gui4/liang3/kuai4 .",
+      "de": "Dieses Hühnerfleisch ist zwei Yuan teurer als das andere."
+    },
+    {
+      "id": "h3-l21-s34",
+      "zh": "这些香蕉一共三斤。",
+      "words": [
+        "这些|zhe4 xie1",
+        "香蕉|xiang1 jiao1",
+        "一共|yi2 gong4",
+        "三|san1",
+        "斤|jin1"
+      ],
+      "spoken": "zhe4 xie1/xiang1 jiao1/yi2 gong4/san1/jin1 .",
+      "de": "Diese Bananen wiegen zusammen drei Jin."
+    },
+    {
+      "id": "h3-l21-v04",
+      "zh": "一共几斤？",
+      "words": [
+        "一共|yi2 gong4",
+        "几|ji3",
+        "斤|jin1"
+      ],
+      "spoken": "yi2 gong4/ji3/jin1 ?",
+      "de": "Wie viele Jin sind es insgesamt?",
+      "of": "h3-l21-s22"
+    },
+    {
+      "id": "h3-l21-v05",
+      "zh": "这些香蕉才八块钱。",
+      "words": [
+        "这些|zhe4 xie1",
+        "香蕉|xiang1 jiao1",
+        "才|cai2",
+        "八|ba1",
+        "块|kuai4",
+        "钱|qian2"
+      ],
+      "spoken": "zhe4 xie1/xiang1 jiao1/cai2/ba1/kuai4/qian2 .",
+      "de": "Diese Bananen kosten nur acht Yuan.",
+      "of": "h3-l21-s25"
+    },
+    {
+      "id": "h3-l21-v06",
+      "zh": "我只要一公斤。",
+      "words": [
+        "我|wo3",
+        "只|zhi3",
+        "要|yao4",
+        "一|yi1",
+        "公斤|gong1 jin1"
+      ],
+      "spoken": "wo2/zhi3/yao4/yi4/gong1 jin1 .",
+      "de": "Ich nehme nur ein Kilo.",
+      "of": "h3-l21-s23"
     }
   ]
 }

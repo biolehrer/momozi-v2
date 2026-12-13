@@ -1737,6 +1737,316 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-g46",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 199",
+      "title": "Wozu denn? 难过什么啊",
+      "summary": "Wort + 什么 (啊) ist oft keine echte Frage, sondern Widerspruch: 难过什么啊？ „Wieso denn traurig?“ Es gibt keinen Grund dafür.",
+      "explain": [
+        "什么 steht direkt hinter dem Verb oder Adjektiv, dem man widerspricht. Dahinter folgt meist der Grund: 难过什么啊，你的成绩不是挺好的吗？ Wieso denn traurig? Deine Noten sind doch ziemlich gut!",
+        "So weist man auch zurück, was jemand behauptet: 容易什么啊，最后一题特别难！ Von wegen leicht, die letzte Aufgabe war besonders schwer!",
+        "Ob jemand wirklich fragt, zeigen Lage und Ton: 你担心什么？ kann „Worüber machst du dir Sorgen?“ heißen oder „Mach dir doch keine Sorgen!“. 啊 am Ende macht den Widerspruch lebhafter."
+      ],
+      "patterns": [
+        {
+          "form": "Verb / Adjektiv + 什么 (啊)",
+          "de": "wozu denn …? von wegen …! (kein Grund dafür)"
+        }
+      ],
+      "examples": [
+        "h3-l18-s29",
+        "h3-l18-s30",
+        "h3-l18-s31"
+      ],
+      "pitfalls": [
+        "什么 steht hinter dem Wort: 急什么啊, nicht 什么急啊."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g47",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 210, 211, 181, 164",
+      "title": "Sehr, sehr: 热得很 (rè de hěn), 热极了, 累坏了, 极少",
+      "summary": "Hinter dem Adjektiv verstärken 得很 (de hěn) „sehr“ und 极了 „äußerst, wahnsinnig“: 外面热得很, 今天热极了。 Bei Unangenehmem heißt 坏了 „völlig, total“: 我们都累坏了。",
+      "explain": [
+        "得很 (de hěn) und 极了 stehen hinter dem Adjektiv und sagen mehr als 很 davor: 很热 „heiß“, 热得很 (rè de hěn) „richtig heiß“, 热极了 „wahnsinnig heiß“. 极了 passt auch zu Angenehmem: 舒服极了.",
+        "坏了 heißt hier nicht „kaputt“. Es sagt, dass es zu viel ist, oft beim Körper und bei Gefühlen: 累坏了 „völlig erschöpft“, 渴坏了 „total durstig“, 急坏了 „furchtbar aufgeregt“.",
+        "极 (jí) vor dem Adjektiv klingt eher geschrieben: 极少 „äußerst selten“. Im Gespräch sagt man davor lieber 非常 oder 特别."
+      ],
+      "patterns": [
+        {
+          "form": "Adjektiv + 得很 (de hěn)",
+          "de": "sehr …, richtig …"
+        },
+        {
+          "form": "Adjektiv + 极了",
+          "de": "äußerst …, wahnsinnig …"
+        },
+        {
+          "form": "Adjektiv / Verb + 坏了",
+          "de": "völlig …, total … (zu viel)"
+        },
+        {
+          "form": "极 + Adjektiv",
+          "de": "äußerst … (eher geschrieben)"
+        }
+      ],
+      "examples": [
+        "h3-l19-s08",
+        "h3-l19-s09",
+        "h3-l19-s10",
+        "h3-l19-s12"
+      ],
+      "pitfalls": [
+        "Vor 极了 und 得很 (de hěn) steht kein 很: 热极了, nicht 很热极了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g48",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 221, 164",
+      "title": "Noch heißer: 更 und 还 (hái) im Vergleich",
+      "summary": "更 (gèng) oder 还 (hái) vor dem Adjektiv heißen „noch …er“: 今天比昨天还热。 Heute ist es noch heißer als gestern.",
+      "explain": [
+        "Im Satz mit 比 steht 更 oder 还 (hái) direkt vor dem Adjektiv: 西瓜比冰激凌更好吃。 Gemeint ist: Das andere ist schon gut, das hier noch besser. Mit 还 (hái) klingt oft Staunen mit: 你的冰激凌比我的还大！",
+        "更 geht auch ohne 比, wenn klar ist, womit man vergleicht: 下午更热。 Am Nachmittag ist es noch heißer.",
+        "还 (hái) ohne 比 heißt dagegen meist „noch (immer)“: 我的汉语还很差。 Mein Chinesisch ist noch sehr schlecht."
+      ],
+      "patterns": [
+        {
+          "form": "A 比 B + 更 / 还 (hái) + Adjektiv",
+          "de": "A ist noch …er als B"
+        },
+        {
+          "form": "更 + Adjektiv",
+          "de": "noch …er"
+        }
+      ],
+      "examples": [
+        "h3-l19-s22",
+        "h3-l19-s23",
+        "h3-l19-s24"
+      ],
+      "pitfalls": [
+        "Im Satz mit 比 steht kein 很: 今天比昨天还热。 Nicht: 今天比昨天很热."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g49",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 233",
+      "title": "Und dazu: 又便宜又好看",
+      "summary": "又 A 又 B verbindet zwei Eigenschaften oder Handlungen: „… und dazu …, sowohl … als auch …“. 这件上衣又便宜又好看。",
+      "explain": [
+        "又 steht vor beiden Teilen, das Subjekt nur einmal vorn: 这件上衣又便宜又好看。 Dieses Oberteil ist billig und dazu hübsch.",
+        "Beide Teile zeigen in dieselbe Richtung, beide gut oder beide schlecht: 那家店的衣服又贵又不好看。",
+        "Auch mit Verben: 欣怡又想买裙子又想买短裤。 Xinyi will sowohl einen Rock als auch eine kurze Hose kaufen."
+      ],
+      "patterns": [
+        {
+          "form": "又 + Adjektiv + 又 + Adjektiv",
+          "de": "… und dazu …"
+        },
+        {
+          "form": "又 + Verb … + 又 + Verb …",
+          "de": "sowohl … als auch …"
+        }
+      ],
+      "examples": [
+        "h3-l20-s04",
+        "h3-l20-s05",
+        "h3-l20-s06"
+      ],
+      "pitfalls": [
+        "Nach 又 steht meist kein 很: 又便宜又好看."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g50",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 183",
+      "title": "Nicht zu groß, nicht zu klein: 不大不小",
+      "summary": "不 A 不 B mit zwei Gegenteilen heißt „weder zu … noch zu …“, also genau richtig: 这件衬衫不大不小。",
+      "explain": [
+        "A und B sind Gegenteile, und das Ganze lobt: 这件衬衫不大不小，特别合适。 Diese Bluse ist weder zu groß noch zu klein, sie passt perfekt.",
+        "Ebenso: 不冷不热 „weder zu kalt noch zu heiß“, 不早不晚 „genau zur rechten Zeit“.",
+        "Danach folgt oft, warum es gut ist: 合适, 舒服."
+      ],
+      "patterns": [
+        {
+          "form": "不 + A + 不 + B",
+          "de": "weder zu … noch zu …: genau richtig"
+        }
+      ],
+      "examples": [
+        "h3-l20-s19",
+        "h3-l20-s20",
+        "h3-l20-s21"
+      ],
+      "pitfalls": [
+        "Nur mit Gegenteilen. 不 vor dem 4. Ton spricht man bú: 不大不小 (bú dà bù xiǎo)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g51",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 196",
+      "title": "Überhaupt nicht: 一点儿也不贵",
+      "summary": "一点儿也不 + Adjektiv oder Verb heißt „überhaupt nicht, kein bisschen“: 这条裙子一点儿也不贵。",
+      "explain": [
+        "一点儿也不 steht vor dem Adjektiv oder Verb und verneint ganz: 商场里一点儿也不热。 Im Kaufhaus ist es überhaupt nicht heiß.",
+        "Das ist viel stärker als 不太 „nicht besonders“: 不太贵 „nicht besonders teuer“, 一点儿也不贵 „überhaupt nicht teuer“.",
+        "Wie bei 一辆车也没有 steht 也 vor der Verneinung. Statt 也 hört man auch 都: 一点儿都不贵."
+      ],
+      "patterns": [
+        {
+          "form": "一点儿也不 + Adjektiv / Verb",
+          "de": "überhaupt nicht …, kein bisschen …"
+        }
+      ],
+      "examples": [
+        "h3-l20-s31",
+        "h3-l20-s32",
+        "h3-l20-s33"
+      ],
+      "pitfalls": [
+        "有点儿 heißt „etwas“: 有点儿贵 „etwas teuer“, aber 一点儿也不贵 „überhaupt nicht teuer“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g52",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 160",
+      "title": "Beim Einkaufen: 一双鞋, 两斤, 五毛, 一种",
+      "summary": "Beim Einkaufen braucht man weitere Zählwörter: 双 für Paare, 种 für Sorten, 斤 und 公斤 fürs Gewicht, 毛 und 角 für den Zehntel-Yuan.",
+      "explain": [
+        "双 (shuāng) zählt, was zu zweit zusammengehört: 一双鞋 „ein Paar Schuhe“. 种 (zhǒng) zählt Arten und Sorten: 这种苹果 „diese Apfelsorte“, 很多种水果 „viele Sorten Obst“.",
+        "斤 (jīn) und 公斤 (gōngjīn) stehen wie ein Zählwort direkt vor dem Nomen: 两斤苹果 „zwei Jin Äpfel“. Der Preis für ein Jin steht wie der Stückpreis hinten: 这种苹果五块五毛一斤。",
+        "Beim Geld folgt auf 块 der Zehntel-Yuan, 毛 (máo) oder 角 (jiǎo): 三块八毛 sind 3,80 Yuan, 五毛 ein halber Yuan."
+      ],
+      "patterns": [
+        {
+          "form": "Zahl + 双 / 种 + Nomen",
+          "de": "ein Paar …, eine Sorte …"
+        },
+        {
+          "form": "Zahl + 斤 / 公斤 + Nomen",
+          "de": "… Jin / Kilo …"
+        },
+        {
+          "form": "Zahl + 块 + Zahl + 毛 / 角",
+          "de": "… Yuan und … Zehntel: 三块八毛 = 3,80 Yuan"
+        }
+      ],
+      "examples": [
+        "h3-l21-s08",
+        "h3-l21-s09",
+        "h3-l21-s10",
+        "h3-l21-s11"
+      ],
+      "pitfalls": [
+        "种 zählt Sorten, nicht Stücke: 两种苹果 sind zwei Apfelsorten, zwei Äpfel heißen 两个苹果."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g53",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Rechnen in Jin",
+      "summary": "Beim Einkaufen von Obst, Gemüse oder Fleisch hörst du Preise für ein 斤 (jīn) oder ein 公斤 (gōngjīn). Ein 斤 sind 500 Gramm, ein halbes Kilo.",
+      "explain": [
+        "Gefragt wird wie nach einem Stückpreis: 苹果多少钱一斤？ Was kostet ein Jin Äpfel? So übt es auch der HSK-Lehrplan, mit 斤 oder mit 公斤.",
+        "Wer in Kilo denkt, rechnet mal zwei: Ein 公斤 sind zwei 斤, 五块一斤 also zehn Yuan das Kilo.",
+        "Beim Geld hat ein Yuan (块) zehn 毛 (máo) oder 角 (jiǎo), beides heißt dasselbe, und hundert 分 (fēn): 八块五毛 sind 8,50 Yuan."
+      ],
+      "patterns": [
+        {
+          "form": "一斤 (yì jīn)",
+          "de": "ein Jin, 500 Gramm"
+        },
+        {
+          "form": "一公斤 (yì gōngjīn)",
+          "de": "ein Kilo, zwei Jin"
+        },
+        {
+          "form": "… 多少钱一斤？",
+          "de": "Was kostet ein Jin …?"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g54",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 165, 170",
+      "title": "Nur und insgesamt: 只 (zhǐ), 就要两斤, 才两块, 一共",
+      "summary": "只 (zhǐ) und betontes 就 (jiù) heißen vor dem Verb „nur“: 我只要两斤。 才 (cái) vor einer kleinen Menge heißt „nur, bloß“, 一共 (yígòng) „insgesamt“.",
+      "explain": [
+        "只 (zhǐ) steht vor dem Verb: 我只要两斤 „ich nehme nur zwei Jin“. Im Gespräch sagt man dafür auch betontes 就: 我就要一斤。",
+        "才 vor einer Zahl heißt „nur, bloß“ und klingt nach wenig: 这些苹果才十块钱。 Diese Äpfel kosten nur zehn Yuan. Von 才 kennst du schon „erst“ (才来).",
+        "一共 fasst alles zusammen und steht vor der Menge oder dem Verb: 一共多少钱？ Wie viel macht das insgesamt? 我们一共买了五斤水果。"
+      ],
+      "patterns": [
+        {
+          "form": "只 (zhǐ) / 就 + Verb + Menge",
+          "de": "nur …"
+        },
+        {
+          "form": "才 + Menge",
+          "de": "nur, bloß (wenig)"
+        },
+        {
+          "form": "一共 + Menge / Verb",
+          "de": "insgesamt"
+        }
+      ],
+      "examples": [
+        "h3-l21-s22",
+        "h3-l21-s23",
+        "h3-l21-s24",
+        "h3-l21-s25"
+      ],
+      "pitfalls": [
+        "只 (zhǐ) steht vor dem Verb, nicht vor der Menge: 我只要两斤, nicht 我要只两斤 (wǒ yào zhǐ liǎng jīn)."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

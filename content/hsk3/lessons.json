@@ -4454,6 +4454,1030 @@
           "after": "h3-tr04b"
         }
       ]
+    },
+    {
+      "id": "h3-u05",
+      "title": "Sommer",
+      "icon": "house",
+      "goal": "Du lernst, über Prüfungen und Noten zu sprechen, Hitze zu beschreiben, Kleidung zu kaufen und auf dem Markt in Jin einzukaufen.",
+      "lessons": [
+        {
+          "id": "h3-l18",
+          "title": "Die letzte Prüfung",
+          "goal": "Du kannst über Prüfungen und Noten sprechen, sagen, was schwer oder leicht war, und mit 什么啊 widersprechen.",
+          "scene": "Xinyis letzte Prüfung ist vorbei. Über eine Note ist sie trotzdem traurig.",
+          "kind": "neu",
+          "words": [
+            "复习|fu4 xi2",
+            "认真|ren4 zhen1",
+            "努力|nu3 li4",
+            "难|nan2",
+            "容易|rong2 yi4",
+            "简单|jian3 dan1",
+            "结束|jie2 shu4",
+            "放假|fang4 jia4",
+            "最后|zui4 hou4",
+            "成绩|cheng2 ji4",
+            "差|cha4",
+            "难过|nan2 guo4"
+          ],
+          "grammar": [
+            "h3-g46"
+          ],
+          "sentences": [
+            "h3-l18-s01",
+            "h3-l18-s02",
+            "h3-l18-s03",
+            "h3-l18-s04",
+            "h3-l18-s08",
+            "h3-l18-s09",
+            "h3-l18-s10",
+            "h3-l18-s11",
+            "h3-l18-s15",
+            "h3-l18-s16",
+            "h3-l18-s17",
+            "h3-l18-s18",
+            "h3-l18-s22",
+            "h3-l18-s23",
+            "h3-l18-s24",
+            "h3-l18-s25",
+            "h3-l18-s29",
+            "h3-l18-s30",
+            "h3-l18-s31",
+            "h3-l18-s32",
+            "h3-l18-s35",
+            "h3-l18-s36"
+          ],
+          "practice": [
+            "h3-l18-s05",
+            "h3-l18-s06",
+            "h3-l18-s07",
+            "h3-l18-s12",
+            "h3-l18-s13",
+            "h3-l18-s14",
+            "h3-l18-s19",
+            "h3-l18-s20",
+            "h3-l18-s21",
+            "h3-l18-s26",
+            "h3-l18-s27",
+            "h3-l18-s28",
+            "h3-l18-s33",
+            "h3-l18-s34",
+            "h3-l18-s37",
+            "h3-l18-s38",
+            "h3-l18-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l18-v01",
+            "h3-l18-v02",
+            "h3-l18-v03",
+            "h3-l18-v04",
+            "h3-l18-v05",
+            "h3-l18-v06",
+            "h3-l18-v07",
+            "h3-l18-v08"
+          ],
+          "write": [
+            "努力|nu3 li4",
+            "复习|fu4 xi2",
+            "难|nan2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l18-s30",
+              "gap": 1,
+              "wrong": [
+                "怎么|zen3 me5",
+                "为什么|wei4 shen2 me5"
+              ]
+            },
+            {
+              "s": "h3-l18-s16",
+              "gap": 3,
+              "wrong": [
+                "终于|zhong1 yu2",
+                "以后|yi3 hou4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "复习|fu4 xi2",
+                "认真|ren4 zhen1",
+                "努力|nu3 li4"
+              ],
+              "sentences": [
+                "h3-l18-s01",
+                "h3-l18-s02",
+                "h3-l18-s03",
+                "h3-l18-s04"
+              ],
+              "practice": [
+                "h3-l18-s05",
+                "h3-l18-s06",
+                "h3-l18-s07"
+              ],
+              "variants": [
+                "h3-l18-v01",
+                "h3-l18-v02"
+              ]
+            },
+            {
+              "words": [
+                "难|nan2",
+                "容易|rong2 yi4",
+                "简单|jian3 dan1"
+              ],
+              "sentences": [
+                "h3-l18-s08",
+                "h3-l18-s09",
+                "h3-l18-s10",
+                "h3-l18-s11"
+              ],
+              "practice": [
+                "h3-l18-s12",
+                "h3-l18-s13",
+                "h3-l18-s14"
+              ],
+              "variants": [
+                "h3-l18-v03",
+                "h3-l18-v04"
+              ]
+            },
+            {
+              "words": [
+                "结束|jie2 shu4",
+                "放假|fang4 jia4",
+                "最后|zui4 hou4"
+              ],
+              "sentences": [
+                "h3-l18-s15",
+                "h3-l18-s16",
+                "h3-l18-s17",
+                "h3-l18-s18"
+              ],
+              "practice": [
+                "h3-l18-s19",
+                "h3-l18-s20",
+                "h3-l18-s21"
+              ],
+              "variants": [
+                "h3-l18-v05"
+              ]
+            },
+            {
+              "words": [
+                "成绩|cheng2 ji4",
+                "差|cha4"
+              ],
+              "sentences": [
+                "h3-l18-s22",
+                "h3-l18-s23",
+                "h3-l18-s24",
+                "h3-l18-s25"
+              ],
+              "practice": [
+                "h3-l18-s26",
+                "h3-l18-s27",
+                "h3-l18-s28"
+              ],
+              "variants": [
+                "h3-l18-v06"
+              ]
+            },
+            {
+              "words": [
+                "难过|nan2 guo4"
+              ],
+              "grammar": [
+                "h3-g46"
+              ],
+              "sentences": [
+                "h3-l18-s29",
+                "h3-l18-s30",
+                "h3-l18-s31",
+                "h3-l18-s32"
+              ],
+              "practice": [
+                "h3-l18-s33",
+                "h3-l18-s34"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l18-s35",
+                "h3-l18-s36"
+              ],
+              "practice": [
+                "h3-l18-s37",
+                "h3-l18-s38",
+                "h3-l18-s39"
+              ],
+              "variants": [
+                "h3-l18-v07",
+                "h3-l18-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-pc05",
+          "title": "Neunundneunzig",
+          "goal": "Du hörst, wie Xinyi und Haoran über Noten reden, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l19",
+          "title": "Heiß!",
+          "goal": "Du kannst über Hitze und Durst sprechen, mit 极了 und 得很 verstärken und mit 更 und 比 … 还 steigern.",
+          "scene": "Über 35 Grad: Lena und Xinyi sitzen unter der Klimaanlage und essen Eis.",
+          "kind": "neu",
+          "words": [
+            "夏天|xia4 tian1",
+            "太阳|tai4 yang2",
+            "渴|ke3",
+            "极|ji2",
+            "冰|bing1",
+            "冰激凌|bing1 ji1 ling2",
+            "西瓜|xi1 gua1",
+            "外卖|wai4 mai4",
+            "更|geng4",
+            "饮料|yin3 liao4",
+            "矿泉水|kuang4 quan2 shui3",
+            "瓶子|ping2 zi5"
+          ],
+          "extra": [
+            "瓶|ping2"
+          ],
+          "grammar": [
+            "h3-g47",
+            "h3-g48"
+          ],
+          "sentences": [
+            "h3-l19-s01",
+            "h3-l19-s02",
+            "h3-l19-s03",
+            "h3-l19-s04",
+            "h3-l19-s08",
+            "h3-l19-s09",
+            "h3-l19-s10",
+            "h3-l19-s11",
+            "h3-l19-s12",
+            "h3-l19-s15",
+            "h3-l19-s16",
+            "h3-l19-s17",
+            "h3-l19-s18",
+            "h3-l19-s22",
+            "h3-l19-s23",
+            "h3-l19-s24",
+            "h3-l19-s25",
+            "h3-l19-s29",
+            "h3-l19-s30",
+            "h3-l19-s31",
+            "h3-l19-s32",
+            "h3-l19-s36",
+            "h3-l19-s37"
+          ],
+          "practice": [
+            "h3-l19-s05",
+            "h3-l19-s06",
+            "h3-l19-s07",
+            "h3-l19-s13",
+            "h3-l19-s14",
+            "h3-l19-s19",
+            "h3-l19-s20",
+            "h3-l19-s21",
+            "h3-l19-s26",
+            "h3-l19-s27",
+            "h3-l19-s28",
+            "h3-l19-s33",
+            "h3-l19-s34",
+            "h3-l19-s35",
+            "h3-l19-s38",
+            "h3-l19-s39",
+            "h3-l19-s40"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l19-v01",
+            "h3-l19-v02",
+            "h3-l19-v03",
+            "h3-l19-v04",
+            "h3-l19-v05"
+          ],
+          "write": [
+            "夏天|xia4 tian1",
+            "更|geng4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l19-s08",
+              "gap": 2,
+              "wrong": [
+                "很|hen3",
+                "太|tai4"
+              ]
+            },
+            {
+              "s": "h3-l19-s22",
+              "gap": 3,
+              "wrong": [
+                "也|ye3",
+                "都|dou1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "夏天|xia4 tian1",
+                "太阳|tai4 yang2",
+                "渴|ke3"
+              ],
+              "sentences": [
+                "h3-l19-s01",
+                "h3-l19-s02",
+                "h3-l19-s03",
+                "h3-l19-s04"
+              ],
+              "practice": [
+                "h3-l19-s05",
+                "h3-l19-s06",
+                "h3-l19-s07"
+              ],
+              "variants": [
+                "h3-l19-v01",
+                "h3-l19-v02"
+              ]
+            },
+            {
+              "words": [
+                "极|ji2"
+              ],
+              "grammar": [
+                "h3-g47"
+              ],
+              "sentences": [
+                "h3-l19-s08",
+                "h3-l19-s09",
+                "h3-l19-s10",
+                "h3-l19-s11",
+                "h3-l19-s12"
+              ],
+              "practice": [
+                "h3-l19-s13",
+                "h3-l19-s14"
+              ]
+            },
+            {
+              "words": [
+                "冰|bing1",
+                "冰激凌|bing1 ji1 ling2",
+                "西瓜|xi1 gua1",
+                "外卖|wai4 mai4"
+              ],
+              "sentences": [
+                "h3-l19-s15",
+                "h3-l19-s16",
+                "h3-l19-s17",
+                "h3-l19-s18"
+              ],
+              "practice": [
+                "h3-l19-s19",
+                "h3-l19-s20",
+                "h3-l19-s21"
+              ]
+            },
+            {
+              "words": [
+                "更|geng4"
+              ],
+              "grammar": [
+                "h3-g48"
+              ],
+              "sentences": [
+                "h3-l19-s22",
+                "h3-l19-s23",
+                "h3-l19-s24",
+                "h3-l19-s25"
+              ],
+              "practice": [
+                "h3-l19-s26",
+                "h3-l19-s27",
+                "h3-l19-s28"
+              ]
+            },
+            {
+              "words": [
+                "饮料|yin3 liao4",
+                "矿泉水|kuang4 quan2 shui3",
+                "瓶子|ping2 zi5"
+              ],
+              "extra": [
+                "瓶|ping2"
+              ],
+              "sentences": [
+                "h3-l19-s29",
+                "h3-l19-s30",
+                "h3-l19-s31",
+                "h3-l19-s32"
+              ],
+              "practice": [
+                "h3-l19-s33",
+                "h3-l19-s34",
+                "h3-l19-s35"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l19-s36",
+                "h3-l19-s37"
+              ],
+              "practice": [
+                "h3-l19-s38",
+                "h3-l19-s39",
+                "h3-l19-s40"
+              ],
+              "variants": [
+                "h3-l19-v03",
+                "h3-l19-v04",
+                "h3-l19-v05"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-st05",
+          "title": "Eis zum Trinken",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l20",
+          "title": "Sommersachen",
+          "goal": "Du kannst Kleidung anprobieren und kaufen, nach der Größe fragen und mit 又 … 又 und 一点儿也不 urteilen.",
+          "scene": "Lena und Xinyi kaufen Sommerkleidung. Lena findet kaum etwas in ihrer Größe.",
+          "kind": "neu",
+          "words": [
+            "短裤|duan3 ku4",
+            "裙子|qun2 zi5",
+            "衬衫|chen4 shan1",
+            "上衣|shang4 yi1",
+            "黄色|huang2 se4",
+            "蓝|lan2",
+            "试|shi4",
+            "大小|da4 xiao3",
+            "合适|he2 shi4",
+            "鞋|xie2",
+            "双|shuang1",
+            "换|huan4"
+          ],
+          "grammar": [
+            "h3-g49",
+            "h3-g50",
+            "h3-g51"
+          ],
+          "sentences": [
+            "h3-l20-s01",
+            "h3-l20-s02",
+            "h3-l20-s03",
+            "h3-l20-s04",
+            "h3-l20-s05",
+            "h3-l20-s06",
+            "h3-l20-s09",
+            "h3-l20-s10",
+            "h3-l20-s11",
+            "h3-l20-s12",
+            "h3-l20-s15",
+            "h3-l20-s16",
+            "h3-l20-s17",
+            "h3-l20-s19",
+            "h3-l20-s20",
+            "h3-l20-s21",
+            "h3-l20-s24",
+            "h3-l20-s25",
+            "h3-l20-s26",
+            "h3-l20-s27",
+            "h3-l20-s31",
+            "h3-l20-s32",
+            "h3-l20-s33",
+            "h3-l20-s36",
+            "h3-l20-s37"
+          ],
+          "practice": [
+            "h3-l20-s07",
+            "h3-l20-s08",
+            "h3-l20-s13",
+            "h3-l20-s14",
+            "h3-l20-s18",
+            "h3-l20-s22",
+            "h3-l20-s23",
+            "h3-l20-s28",
+            "h3-l20-s29",
+            "h3-l20-s30",
+            "h3-l20-s34",
+            "h3-l20-s35",
+            "h3-l20-s38",
+            "h3-l20-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l20-v01",
+            "h3-l20-v02",
+            "h3-l20-v03",
+            "h3-l20-v04",
+            "h3-l20-v05",
+            "h3-l20-v06",
+            "h3-l20-v07"
+          ],
+          "write": [
+            "合适|he2 shi4",
+            "换|huan4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l20-s04",
+              "gap": 3,
+              "wrong": [
+                "都|dou1",
+                "再|zai4"
+              ]
+            },
+            {
+              "s": "h3-l20-s26",
+              "gap": 1,
+              "wrong": [
+                "件|jian4",
+                "条|tiao2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "短裤|duan3 ku4",
+                "裙子|qun2 zi5",
+                "衬衫|chen4 shan1"
+              ],
+              "grammar": [
+                "h3-g49"
+              ],
+              "sentences": [
+                "h3-l20-s01",
+                "h3-l20-s02",
+                "h3-l20-s03",
+                "h3-l20-s04",
+                "h3-l20-s05",
+                "h3-l20-s06"
+              ],
+              "practice": [
+                "h3-l20-s07",
+                "h3-l20-s08"
+              ]
+            },
+            {
+              "words": [
+                "上衣|shang4 yi1",
+                "黄色|huang2 se4",
+                "蓝|lan2"
+              ],
+              "sentences": [
+                "h3-l20-s09",
+                "h3-l20-s10",
+                "h3-l20-s11",
+                "h3-l20-s12"
+              ],
+              "practice": [
+                "h3-l20-s13",
+                "h3-l20-s14"
+              ],
+              "variants": [
+                "h3-l20-v01",
+                "h3-l20-v02"
+              ]
+            },
+            {
+              "words": [
+                "试|shi4",
+                "大小|da4 xiao3",
+                "合适|he2 shi4"
+              ],
+              "grammar": [
+                "h3-g50"
+              ],
+              "sentences": [
+                "h3-l20-s15",
+                "h3-l20-s16",
+                "h3-l20-s17",
+                "h3-l20-s19",
+                "h3-l20-s20",
+                "h3-l20-s21"
+              ],
+              "practice": [
+                "h3-l20-s18",
+                "h3-l20-s22",
+                "h3-l20-s23"
+              ]
+            },
+            {
+              "words": [
+                "鞋|xie2",
+                "双|shuang1",
+                "换|huan4"
+              ],
+              "sentences": [
+                "h3-l20-s24",
+                "h3-l20-s25",
+                "h3-l20-s26",
+                "h3-l20-s27"
+              ],
+              "practice": [
+                "h3-l20-s28",
+                "h3-l20-s29",
+                "h3-l20-s30"
+              ],
+              "variants": [
+                "h3-l20-v03"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g51"
+              ],
+              "sentences": [
+                "h3-l20-s31",
+                "h3-l20-s32",
+                "h3-l20-s33"
+              ],
+              "practice": [
+                "h3-l20-s34",
+                "h3-l20-s35"
+              ],
+              "variants": [
+                "h3-l20-v04"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l20-s36",
+                "h3-l20-s37"
+              ],
+              "practice": [
+                "h3-l20-s38",
+                "h3-l20-s39"
+              ],
+              "variants": [
+                "h3-l20-v05",
+                "h3-l20-v06",
+                "h3-l20-v07"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l21",
+          "title": "Auf dem Markt",
+          "goal": "Du kannst auf dem Markt in Jin und Kilo einkaufen, Preise mit 毛 nennen und sagen, was es nur und insgesamt kostet.",
+          "scene": "Auf dem Markt kauft Lena Obst und Hühnerfleisch. Der Händler rechnet in Jin.",
+          "kind": "neu",
+          "words": [
+            "斤|jin1",
+            "公斤|gong1 jin1",
+            "鸡|ji1",
+            "角|jiao3",
+            "毛|mao2",
+            "种|zhong3",
+            "加|jia1",
+            "一共|yi2 gong4",
+            "只|zhi3"
+          ],
+          "grammar": [
+            "h3-g52",
+            "h3-g53",
+            "h3-g54"
+          ],
+          "sentences": [
+            "h3-l21-s01",
+            "h3-l21-s02",
+            "h3-l21-s03",
+            "h3-l21-s04",
+            "h3-l21-s08",
+            "h3-l21-s09",
+            "h3-l21-s10",
+            "h3-l21-s11",
+            "h3-l21-s15",
+            "h3-l21-s16",
+            "h3-l21-s17",
+            "h3-l21-s18",
+            "h3-l21-s22",
+            "h3-l21-s23",
+            "h3-l21-s24",
+            "h3-l21-s25",
+            "h3-l21-s26",
+            "h3-l21-s30",
+            "h3-l21-s31"
+          ],
+          "practice": [
+            "h3-l21-s05",
+            "h3-l21-s06",
+            "h3-l21-s07",
+            "h3-l21-s12",
+            "h3-l21-s13",
+            "h3-l21-s14",
+            "h3-l21-s19",
+            "h3-l21-s20",
+            "h3-l21-s21",
+            "h3-l21-s27",
+            "h3-l21-s28",
+            "h3-l21-s29",
+            "h3-l21-s32",
+            "h3-l21-s33",
+            "h3-l21-s34"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l21-v01",
+            "h3-l21-v02",
+            "h3-l21-v03",
+            "h3-l21-v04",
+            "h3-l21-v05",
+            "h3-l21-v06"
+          ],
+          "write": [
+            "斤|jin1",
+            "种|zhong3",
+            "一共|yi2 gong4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l21-s22",
+              "gap": 0,
+              "wrong": [
+                "一定|yi2 ding4",
+                "已经|yi3 jing1"
+              ]
+            },
+            {
+              "s": "h3-l21-s10",
+              "gap": 5,
+              "wrong": [
+                "双|shuang1",
+                "件|jian4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "斤|jin1",
+                "公斤|gong1 jin1",
+                "鸡|ji1"
+              ],
+              "sentences": [
+                "h3-l21-s01",
+                "h3-l21-s02",
+                "h3-l21-s03",
+                "h3-l21-s04"
+              ],
+              "practice": [
+                "h3-l21-s05",
+                "h3-l21-s06",
+                "h3-l21-s07"
+              ],
+              "variants": [
+                "h3-l21-v01",
+                "h3-l21-v02"
+              ]
+            },
+            {
+              "words": [
+                "角|jiao3",
+                "毛|mao2",
+                "种|zhong3"
+              ],
+              "grammar": [
+                "h3-g52"
+              ],
+              "sentences": [
+                "h3-l21-s08",
+                "h3-l21-s09",
+                "h3-l21-s10",
+                "h3-l21-s11"
+              ],
+              "practice": [
+                "h3-l21-s12",
+                "h3-l21-s13",
+                "h3-l21-s14"
+              ]
+            },
+            {
+              "words": [
+                "加|jia1"
+              ],
+              "grammar": [
+                "h3-g53"
+              ],
+              "sentences": [
+                "h3-l21-s15",
+                "h3-l21-s16",
+                "h3-l21-s17",
+                "h3-l21-s18"
+              ],
+              "practice": [
+                "h3-l21-s19",
+                "h3-l21-s20",
+                "h3-l21-s21"
+              ],
+              "variants": [
+                "h3-l21-v03"
+              ]
+            },
+            {
+              "words": [
+                "一共|yi2 gong4",
+                "只|zhi3"
+              ],
+              "grammar": [
+                "h3-g54"
+              ],
+              "sentences": [
+                "h3-l21-s22",
+                "h3-l21-s23",
+                "h3-l21-s24",
+                "h3-l21-s25",
+                "h3-l21-s26"
+              ],
+              "practice": [
+                "h3-l21-s27",
+                "h3-l21-s28",
+                "h3-l21-s29"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l21-s30",
+                "h3-l21-s31"
+              ],
+              "practice": [
+                "h3-l21-s32",
+                "h3-l21-s33",
+                "h3-l21-s34"
+              ],
+              "variants": [
+                "h3-l21-v04",
+                "h3-l21-v05",
+                "h3-l21-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-cv05",
+          "title": "Zwei Jin oder zwei Kilo?",
+          "goal": "Du spielst Lena und kaufst auf dem Markt Äpfel.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-tr05",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Die letzte Prüfung“, „Heiß!“, „Sommersachen“ und „Auf dem Markt“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-t05",
+          "title": "Test: Sommer",
+          "goal": "Du zeigst, dass du über Noten und Hitze sprichst, Kleidung anprobierst und auf dem Markt in Jin einkaufst.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l18-s04",
+            "h3-l18-s09",
+            "h3-l18-s16",
+            "h3-l18-s22",
+            "h3-l18-s29",
+            "h3-l18-s32",
+            "h3-l19-s03",
+            "h3-l19-s08",
+            "h3-l19-s10",
+            "h3-l19-s18",
+            "h3-l19-s22",
+            "h3-l19-s31",
+            "h3-l20-s12",
+            "h3-l20-s15",
+            "h3-l20-s17",
+            "h3-l20-s19",
+            "h3-l20-s25",
+            "h3-l20-s31",
+            "h3-l21-s01",
+            "h3-l21-s02",
+            "h3-l21-s08",
+            "h3-l21-s17",
+            "h3-l21-s23",
+            "h3-l21-s25"
+          ],
+          "write": [
+            "努力|nu3 li4",
+            "复习|fu4 xi2",
+            "难|nan2",
+            "夏天|xia4 tian1",
+            "更|geng4",
+            "合适|he2 shi4",
+            "换|huan4",
+            "斤|jin1",
+            "种|zhong3",
+            "一共|yi2 gong4"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l18-s04",
+                "h3-l18-s09",
+                "h3-l18-s16",
+                "h3-l18-s22",
+                "h3-l18-s29",
+                "h3-l18-s32",
+                "h3-l19-s03",
+                "h3-l19-s08"
+              ]
+            },
+            {
+              "review": [
+                "h3-l19-s10",
+                "h3-l19-s18",
+                "h3-l19-s22",
+                "h3-l19-s31",
+                "h3-l20-s12",
+                "h3-l20-s15",
+                "h3-l20-s17",
+                "h3-l20-s19"
+              ]
+            },
+            {
+              "review": [
+                "h3-l20-s25",
+                "h3-l20-s31",
+                "h3-l21-s01",
+                "h3-l21-s02",
+                "h3-l21-s08",
+                "h3-l21-s17",
+                "h3-l21-s23",
+                "h3-l21-s25"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-tr05-zeichen",
+          "after": "h3-st05"
+        },
+        {
+          "id": "h3-u05-zeichen",
+          "after": "h3-tr05"
+        }
+      ]
     }
   ]
 }

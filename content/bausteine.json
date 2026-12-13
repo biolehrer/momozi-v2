@@ -99,7 +99,8 @@
       "note": "Ein Dach über dem Zeichen: 家 „Zuhause“, 室 „Raum“."
     },
     {
-      "part": "女"
+      "part": "女",
+      "alsoIn": ["努"]
     },
     {
       "part": "田",
@@ -237,6 +238,12 @@
       "place": "oben",
       "note": "Als Zeichen heißt 禾 (hé) „Getreidehalm“. 香 (xiāng) „duftend“ meint den süßen Duft von frischem Getreide; in 和 (hé) „und“ gibt der Baustein nur den Klang.",
       "noMeaning": ["和"]
+    },
+    {
+      "part": "力",
+      "place": "unten",
+      "note": "Als Zeichen heißt 力 (lì) „Kraft“. 男 „Mann“ ist, wer auf dem Feld (田) Kraft einsetzt; in 努 (nǔ) aus 努力 „sich anstrengen“ steht 力 für die Mühe.",
+      "alsoIn": ["边"]
     }
   ]
 }

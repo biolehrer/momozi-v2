@@ -621,6 +621,150 @@
           ]
         }
       ]
+    },
+    {
+      "id": "einfach-leicht",
+      "de": "einfach, leicht",
+      "lines": [
+        {
+          "words": [
+            "简单|jian3 dan1"
+          ],
+          "text": "„Einfach“, nicht kompliziert: 第一题很简单。 Auch vor Dingen: 简单的饭.",
+          "cue": "einfach, nicht kompliziert"
+        },
+        {
+          "words": [
+            "容易|rong2 yi4"
+          ],
+          "text": "„Leicht zu tun“, oft vor einem Verb: 这个字很容易写。 „Das war nicht leicht!“ heißt 真不容易！",
+          "cue": "leicht zu tun, ohne Mühe"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Heute Abend gibt es nur ein einfaches Essen: Nudeln mit Ei.",
+          "answer": "简单|jian3 dan1",
+          "wrong": [
+            "容易|rong2 yi4"
+          ]
+        },
+        {
+          "text": "Haoran hat zwei Stunden gesucht und endlich sein Handy gefunden. Das war nicht leicht!",
+          "answer": "容易|rong2 yi4",
+          "wrong": [
+            "简单|jian3 dan1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endlich",
+      "de": "endlich, schließlich",
+      "lines": [
+        {
+          "words": [
+            "终于|zhong1 yu2"
+          ],
+          "text": "„Endlich“, nach langem Warten oder viel Mühe: 他终于来了！",
+          "cue": "endlich, nach langem Warten"
+        },
+        {
+          "words": [
+            "最后|zui4 hou4"
+          ],
+          "text": "„Zuletzt“: das Letzte einer Reihe (最后一天). Am Satzanfang „zum Schluss“: 最后，我们去吃饭了。",
+          "cue": "zuletzt, der letzte; zum Schluss"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Endlich! Nach einer Stunde Warten ist der Bus da.",
+          "answer": "终于|zhong1 yu2",
+          "wrong": [
+            "最后|zui4 hou4"
+          ]
+        },
+        {
+          "text": "Die letzte Aufgabe der Prüfung war am schwersten.",
+          "answer": "最后|zui4 hou4",
+          "wrong": [
+            "终于|zhong1 yu2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schlecht",
+      "de": "schlecht",
+      "lines": [
+        {
+          "words": [
+            "差|cha4"
+          ],
+          "text": "Schwach in Leistung oder Qualität: 他的成绩很差。",
+          "cue": "schwach (Noten, Können, Qualität)"
+        },
+        {
+          "words": [
+            "坏|huai4"
+          ],
+          "text": "„Schlecht, böse“, oft „kaputt“: 手机坏了。 Hinter einem Adjektiv heißt es „völlig“.",
+          "cue": "schlecht, böse; kaputt"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Haorans Noten in der Schule waren schwach.",
+          "answer": "差|cha4",
+          "wrong": [
+            "坏|huai4"
+          ]
+        },
+        {
+          "text": "Das Handy geht nicht mehr an, es ist kaputt.",
+          "answer": "坏|huai4",
+          "wrong": [
+            "差|cha4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nur",
+      "de": "nur",
+      "lines": [
+        {
+          "words": [
+            "只|zhi3"
+          ],
+          "text": "„Nur“ vor dem Verb: 我只要两斤。",
+          "cue": "nur (vor dem Verb)"
+        },
+        {
+          "words": [
+            "才|cai2"
+          ],
+          "text": "Vor einer Menge oder einem Preis „nur, bloß“, wenn es wenig ist: 才两块！ Vor dem Verb „erst“: 他八点才来。",
+          "cue": "nur (wenig); erst (spät)"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena will keine drei Jin Äpfel, sie nimmt nur zwei.",
+          "answer": "只|zhi3",
+          "wrong": [
+            "才|cai2"
+          ]
+        },
+        {
+          "text": "Ein Jin Äpfel für nur zwei Yuan? Das ist billig!",
+          "answer": "才|cai2",
+          "wrong": [
+            "只|zhi3"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -1016,6 +1160,55 @@
         "觉得|jue2 de5"
       ],
       "why": "觉得 ist das alltägliche „finden, fühlen“ (我觉得很累); 感到 nennt ein Gefühl, etwas förmlicher (感到很高兴)."
+    },
+    {
+      "words": [
+        "结束|jie2 shu4",
+        "完|wan2"
+      ],
+      "why": "结束 steht allein: „zu Ende gehen, beenden“ (考试结束了); 完 steht hinter dem Verb: „fertig“ (吃完, 做完)."
+    },
+    {
+      "words": [
+        "简单|jian3 dan1",
+        "平时|ping2 shi2"
+      ],
+      "why": "Deutsches „gewöhnlich“: 简单 heißt im Kurs „einfach“ (第一题很简单); „gewöhnlich, normalerweise“ heißt 平时 (我平时七点起床)."
+    },
+    {
+      "words": [
+        "结束|jie2 shu4",
+        "头|tou2"
+      ],
+      "why": "头 (tóu) übt der Kurs als „Kopf“ (头疼); „Ende, beenden“ heißt 结束 (考试结束了)."
+    },
+    {
+      "words": [
+        "太阳|tai4 yang2",
+        "日|ri4"
+      ],
+      "why": "日 übt der Kurs als „Tag“ im Datum (五月一日); die Sonne heißt 太阳."
+    },
+    {
+      "words": [
+        "极|ji2",
+        "非常|fei1 chang2"
+      ],
+      "why": "极 steht meist hinter dem Adjektiv (热极了), davor nur geschrieben (极少). Im Gespräch sagt man vor dem Adjektiv 非常 (非常热)."
+    },
+    {
+      "words": [
+        "更|geng4",
+        "还|hai2"
+      ],
+      "why": "Beide steigern im Vergleich: 今天比昨天更热, 今天比昨天还热。 Den Unterschied erklärt die Karte „Noch heißer“. Sonst heißt 还 (hái) „noch (immer)“ oder „außerdem“."
+    },
+    {
+      "words": [
+        "双|shuang1",
+        "都|dou1"
+      ],
+      "why": "Deutsches „beide“: 都 (dōu) fasst zusammen (我们都去), 双 zählt Paare (一双鞋)."
     }
   ],
   "examples": {
@@ -1052,6 +1245,16 @@
     "先吃饭，然后去公园。": "Erst essen wir, dann gehen wir in den Park.",
     "以后再说。": "Darüber reden wir später.",
     "我收到了你的邮件。": "Ich habe deine E-Mail bekommen.",
-    "欣怡去医院接爷爷。": "Xinyi holt Opa im Krankenhaus ab."
+    "欣怡去医院接爷爷。": "Xinyi holt Opa im Krankenhaus ab.",
+    "第一题很简单。": "Die erste Aufgabe ist einfach.",
+    "这个字很容易写。": "Dieses Zeichen ist leicht zu schreiben.",
+    "真不容易！": "Das war wirklich nicht leicht!",
+    "最后，我们去吃饭了。": "Zum Schluss sind wir essen gegangen.",
+    "他的成绩很差。": "Seine Noten sind sehr schlecht.",
+    "手机坏了。": "Das Handy ist kaputt.",
+    "我只要两斤。": "Ich nehme nur zwei Jin.",
+    "才两块！": "Nur zwei Yuan!",
+    "他八点才来。": "Er kommt erst um acht.",
+    "他终于来了！": "Endlich ist er da!"
   }
 }

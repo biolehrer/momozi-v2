@@ -2516,6 +2516,614 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-pc05",
+      "title": "Neunundneunzig",
+      "scene": "Xinyis Prüfungen sind vorbei. Im Podcast erzählt sie, warum sie trotzdem nicht ganz froh ist.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc05-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。我的考试都结束了，我放假了！",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "我|wo3",
+            "的|de5",
+            "考试|kao3 shi4",
+            "都|dou1",
+            "结束|jie2 shu4",
+            "了|le5",
+            "我|wo3",
+            "放假|fang4 jia4",
+            "了|le5"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 . wo3/de5/kao3 shi4/dou1/jie2 shu4/le5 , wo3/fang4 jia4/le5 !",
+          "de": "Hallo zusammen! Ich bin Xinyi. Meine Prüfungen sind alle vorbei, ich habe Ferien!"
+        },
+        {
+          "id": "h3-pc05-02",
+          "who": "haoran",
+          "zh": "我是浩然。放假了，你怎么还不太高兴？",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "放假|fang4 jia4",
+            "了|le5",
+            "你|ni3",
+            "怎么|zen3 me5",
+            "还|hai2",
+            "不|bu4",
+            "太|tai4",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . fang4 jia4/le5 , ni2/zen3 me5/hai2/bu2/tai4/gao1 xing4 ?",
+          "de": "Ich bin Haoran. Du hast Ferien, warum bist du dann nicht so richtig froh?",
+          "lit": "Ich bin Haoran. Ferien haben angefangen, wieso bist du noch nicht sehr froh?"
+        },
+        {
+          "id": "h3-pc05-03",
+          "who": "xinyi",
+          "zh": "因为最后一门考试，我考了九十九分。",
+          "words": [
+            "因为|yin1 wei4",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "门|men2",
+            "考试|kao3 shi4",
+            "我|wo3",
+            "考|kao3",
+            "了|le5",
+            "九|jiu3",
+            "十|shi2",
+            "九|jiu3",
+            "分|fen1"
+          ],
+          "spoken": "yin1 wei4/zui4 hou4/yi4/men2/kao3 shi4 , wo2/kao3/le5/jiu3/shi2/jiu3/fen1 .",
+          "de": "Weil ich in der letzten Prüfung 99 Punkte hatte.",
+          "lit": "Weil ich in der letzten Prüfung 99 Punkte bekommen habe."
+        },
+        {
+          "id": "h3-pc05-04",
+          "who": "haoran",
+          "zh": "九十九分？那不是很好吗？",
+          "words": [
+            "九|jiu3",
+            "十|shi2",
+            "九|jiu3",
+            "分|fen1",
+            "那|na4",
+            "不|bu4",
+            "是|shi4",
+            "很|hen3",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "jiu3/shi2/jiu3/fen1 ? na4/bu2/shi4/hen2/hao3/ma5 ?",
+          "de": "99 Punkte? Das ist doch sehr gut!",
+          "lit": "99 Punkte? Ist das nicht sehr gut?"
+        },
+        {
+          "id": "h3-pc05-05",
+          "who": "xinyi",
+          "zh": "可是我想考一百分。最后一题，我写错了一个字。",
+          "words": [
+            "可是|ke3 shi4",
+            "我|wo3",
+            "想|xiang3",
+            "考|kao3",
+            "一|yi1",
+            "百|bai3",
+            "分|fen1",
+            "最后|zui4 hou4",
+            "一|yi1",
+            "题|ti2",
+            "我|wo3",
+            "写|xie3",
+            "错|cuo4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4"
+          ],
+          "spoken": "ke3 shi4/wo2/xiang2/kao3/yi4/bai3/fen1 . zui4 hou4/yi4/ti2 , wo2/xie3/cuo4/le5/yi2/ge5/zi4 .",
+          "de": "Aber ich wollte 100 Punkte. Bei der letzten Aufgabe habe ich ein Zeichen falsch geschrieben.",
+          "lit": "Aber ich wollte 100 Punkte bekommen. Bei der letzten Aufgabe habe ich ein Zeichen falsch geschrieben."
+        },
+        {
+          "id": "h3-pc05-06",
+          "who": "haoran",
+          "zh": "难过什么啊！你复习得那么认真，成绩一直都很好。",
+          "words": [
+            "难过|nan2 guo4",
+            "什么|shen2 me5",
+            "啊|a5",
+            "你|ni3",
+            "复习|fu4 xi2",
+            "得|de5",
+            "那么|na4 me5",
+            "认真|ren4 zhen1",
+            "成绩|cheng2 ji4",
+            "一直|yi4 zhi2",
+            "都|dou1",
+            "很|hen3",
+            "好|hao3"
+          ],
+          "spoken": "nan2 guo4/shen2 me5/a5 ! ni3/fu4 xi2/de5/na4 me5/ren4 zhen1 , cheng2 ji4/yi4 zhi2/dou1/hen2/hao3 .",
+          "de": "Wozu denn traurig sein! Du hast so gewissenhaft wiederholt, und deine Noten sind immer sehr gut."
+        },
+        {
+          "id": "h3-pc05-07",
+          "who": "xinyi",
+          "zh": "你上学的时候，成绩怎么样？",
+          "words": [
+            "你|ni3",
+            "上学|shang4 xue2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "成绩|cheng2 ji4",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ni3/shang4 xue2/de5/shi2 hou5 , cheng2 ji4/zen3 me5 yang4 ?",
+          "de": "Wie waren deine Noten, als du zur Schule gegangen bist?"
+        },
+        {
+          "id": "h3-pc05-08",
+          "who": "haoran",
+          "zh": "很差。有一次我考了六十分，特别高兴。",
+          "words": [
+            "很|hen3",
+            "差|cha4",
+            "有|you3",
+            "一|yi1",
+            "次|ci4",
+            "我|wo3",
+            "考|kao3",
+            "了|le5",
+            "六|liu4",
+            "十|shi2",
+            "分|fen1",
+            "特别|te4 bie2",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "hen3/cha4 . you3/yi2/ci4/wo2/kao3/le5/liu4/shi2/fen1 , te4 bie2/gao1 xing4 .",
+          "de": "Sehr schlecht. Einmal hatte ich 60 Punkte und war total froh.",
+          "lit": "Sehr schlecht. Einmal habe ich 60 Punkte bekommen und war besonders froh."
+        },
+        {
+          "id": "h3-pc05-09",
+          "who": "xinyi",
+          "zh": "六十分？你还高兴？",
+          "words": [
+            "六|liu4",
+            "十|shi2",
+            "分|fen1",
+            "你|ni3",
+            "还|hai2",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "liu4/shi2/fen1 ? ni3/hai2/gao1 xing4 ?",
+          "de": "60 Punkte? Und da warst du froh?",
+          "lit": "60 Punkte? Du warst trotzdem froh?"
+        },
+        {
+          "id": "h3-pc05-10",
+          "who": "haoran",
+          "zh": "当然！那是我第一次考到六十分。我妈妈还请我吃了饺子。",
+          "words": [
+            "当然|dang1 ran2",
+            "那|na4",
+            "是|shi4",
+            "我|wo3",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "考|kao3",
+            "到|dao4",
+            "六|liu4",
+            "十|shi2",
+            "分|fen1",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "还|hai2",
+            "请|qing3",
+            "我|wo3",
+            "吃|chi1",
+            "了|le5",
+            "饺子|jiao3 zi5"
+          ],
+          "spoken": "dang1 ran2 ! na4/shi4/wo3/di4/yi1/ci4/kao3/dao4/liu4/shi2/fen1 . wo3/ma1 ma5/hai2/qing2/wo3/chi1/le5/jiao3 zi5 .",
+          "de": "Natürlich! Da hatte ich zum ersten Mal 60 Punkte. Meine Mutter hat mich sogar zu Jiaozi eingeladen.",
+          "lit": "Natürlich! Das war das erste Mal, dass ich 60 Punkte erreicht habe. Meine Mutter hat mich außerdem zu Jiaozi eingeladen."
+        },
+        {
+          "id": "h3-pc05-11",
+          "who": "xinyi",
+          "zh": "以前你都考多少分？",
+          "words": [
+            "以前|yi3 qian2",
+            "你|ni3",
+            "都|dou1",
+            "考|kao3",
+            "多少|duo1 shao5",
+            "分|fen1"
+          ],
+          "spoken": "yi3 qian2/ni3/dou1/kao3/duo1 shao5/fen1 ?",
+          "de": "Und wie viele Punkte hattest du sonst?",
+          "lit": "Früher, wie viele Punkte hast du immer bekommen?"
+        },
+        {
+          "id": "h3-pc05-12",
+          "who": "haoran",
+          "zh": "五十多分。所以六十分是我最好的成绩！",
+          "words": [
+            "五|wu3",
+            "十|shi2",
+            "多|duo1",
+            "分|fen1",
+            "所以|suo3 yi3",
+            "六|liu4",
+            "十|shi2",
+            "分|fen1",
+            "是|shi4",
+            "我|wo3",
+            "最好|zui4 hao3",
+            "的|de5",
+            "成绩|cheng2 ji4"
+          ],
+          "spoken": "wu3/shi2/duo1/fen1 . suo2 yi3/liu4/shi2/fen1/shi4/wo3/zui4 hao3/de5/cheng2 ji4 !",
+          "de": "Etwas über 50. Darum waren 60 Punkte meine beste Note!",
+          "lit": "Über fünfzig Punkte. Darum sind 60 Punkte meine beste Note!"
+        },
+        {
+          "id": "h3-pc05-13",
+          "who": "xinyi",
+          "zh": "那九十九分呢？",
+          "words": [
+            "那|na4",
+            "九|jiu3",
+            "十|shi2",
+            "九|jiu3",
+            "分|fen1",
+            "呢|ne5"
+          ],
+          "spoken": "na4/jiu3/shi2/jiu3/fen1/ne5 ?",
+          "de": "Und 99 Punkte?",
+          "lit": "Und dann 99 Punkte?"
+        },
+        {
+          "id": "h3-pc05-14",
+          "who": "haoran",
+          "zh": "九十九分？那我妈妈得请我吃一个星期的饺子！",
+          "words": [
+            "九|jiu3",
+            "十|shi2",
+            "九|jiu3",
+            "分|fen1",
+            "那|na4",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "得|dei3",
+            "请|qing3",
+            "我|wo3",
+            "吃|chi1",
+            "一|yi1",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "的|de5",
+            "饺子|jiao3 zi5"
+          ],
+          "spoken": "jiu3/shi2/jiu3/fen1 ? na4/wo3/ma1 ma5/dei2/qing2/wo3/chi1/yi2/ge5/xing1 qi1/de5/jiao3 zi5 !",
+          "de": "99 Punkte? Dann hätte meine Mutter mich eine Woche lang zu Jiaozi einladen müssen!",
+          "lit": "99 Punkte? Dann muss meine Mutter mich eine Woche lang zu Jiaozi einladen!"
+        },
+        {
+          "id": "h3-pc05-15",
+          "who": "xinyi",
+          "zh": "你妈妈请你吃饺子……那我考了九十九分，谁请我？",
+          "words": [
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "请|qing3",
+            "你|ni3",
+            "吃|chi1",
+            "饺子|jiao3 zi5",
+            "那|na4",
+            "我|wo3",
+            "考|kao3",
+            "了|le5",
+            "九|jiu3",
+            "十|shi2",
+            "九|jiu3",
+            "分|fen1",
+            "谁|shei2",
+            "请|qing3",
+            "我|wo3"
+          ],
+          "spoken": "ni3/ma1 ma5/qing2/ni3/chi1/jiao3 zi5/na4/wo2/kao3/le5/jiu3/shi2/jiu3/fen1 , shei2/qing2/wo3 ?",
+          "de": "Deine Mutter hat dich zu Jiaozi eingeladen … Und wer lädt mich für meine 99 Punkte ein?",
+          "lit": "Deine Mutter lädt dich zu Jiaozi ein … Dann habe ich 99 Punkte bekommen, wer lädt mich ein?"
+        },
+        {
+          "id": "h3-pc05-16",
+          "who": "haoran",
+          "zh": "……好吧，我请你。九十九分，真不容易！",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "我|wo3",
+            "请|qing3",
+            "你|ni3",
+            "九|jiu3",
+            "十|shi2",
+            "九|jiu3",
+            "分|fen1",
+            "真|zhen1",
+            "不|bu4",
+            "容易|rong2 yi4"
+          ],
+          "spoken": "hao3/ba5 , wo2/qing2/ni3 . jiu3/shi2/jiu3/fen1 , zhen1/bu4/rong2 yi4 !",
+          "de": "… Na gut, ich lade dich ein. 99 Punkte, das ist wirklich nicht leicht!"
+        },
+        {
+          "id": "h3-pc05-17",
+          "who": "xinyi",
+          "zh": "太好了！我不难过了。大家再见！",
+          "words": [
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "不|bu4",
+            "难过|nan2 guo4",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "tai4/hao3/le5 ! wo3/bu4/nan2 guo4/le5 . da4 jia1/zai4 jian4 !",
+          "de": "Super! Jetzt bin ich nicht mehr traurig. Tschüss, alle zusammen!",
+          "lit": "Super! Ich bin nicht mehr traurig. Alle, auf Wiedersehen!"
+        },
+        {
+          "id": "h3-pc05-18",
+          "who": "haoran",
+          "zh": "大家再见！……我请你吃包子吧，包子比饺子便宜。",
+          "words": [
+            "大家|da4 jia1",
+            "再见|zai4 jian4",
+            "我|wo3",
+            "请|qing3",
+            "你|ni3",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "吧|ba5",
+            "包子|bao1 zi5",
+            "比|bi3",
+            "饺子|jiao3 zi5",
+            "便宜|pian2 yi5"
+          ],
+          "spoken": "da4 jia1/zai4 jian4 ! wo2/qing2/ni3/chi1/bao1 zi5/ba5 , bao1 zi5/bi2/jiao3 zi5/pian2 yi5 .",
+          "de": "Tschüss, alle zusammen! … Ich lade dich zu Baozi ein, Baozi sind billiger als Jiaozi.",
+          "lit": "Alle, auf Wiedersehen! … Ich lade dich ein, Baozi zu essen, Baozi sind billiger als Jiaozi."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum ist Xinyi nicht richtig froh?",
+          "options": [
+            "Sie hatte in der letzten Prüfung 99 statt 100 Punkte.",
+            "Sie hat noch keine Ferien.",
+            "Sie hat die letzte Prüfung nicht bestanden."
+          ],
+          "answer": 0,
+          "at": "h3-pc05-05",
+          "from": "h3-pc05-03"
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc05-03",
+          "gap": 3,
+          "wrong": [
+            "件|jian4",
+            "条|tiao2"
+          ]
+        },
+        {
+          "q": "Was hat Haorans Mutter nach den 60 Punkten gemacht?",
+          "options": [
+            "Sie hat ihn zu Jiaozi eingeladen.",
+            "Sie hat ihm ein Eis gekauft.",
+            "Sie war traurig."
+          ],
+          "answer": 0,
+          "at": "h3-pc05-10"
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc05-10",
+          "at": "h3-pc05-12",
+          "q": {
+            "id": "h3-pc05-q1",
+            "zh": "浩然考了六十分，为什么特别高兴？",
+            "words": [
+              "浩然|hao4 ran2",
+              "考|kao3",
+              "了|le5",
+              "六|liu4",
+              "十|shi2",
+              "分|fen1",
+              "为什么|wei4 shen2 me5",
+              "特别|te4 bie2",
+              "高兴|gao1 xing4"
+            ],
+            "spoken": "hao4 ran2/kao3/le5/liu4/shi2/fen1 , wei4 shen2 me5/te4 bie2/gao1 xing4 ?",
+            "de": "Warum war Haoran über 60 Punkte so froh?"
+          },
+          "options": [
+            {
+              "id": "h3-pc05-q1a",
+              "zh": "以前他都考五十多分，六十分是他最好的成绩。",
+              "words": [
+                "以前|yi3 qian2",
+                "他|ta1",
+                "都|dou1",
+                "考|kao3",
+                "五|wu3",
+                "十|shi2",
+                "多|duo1",
+                "分|fen1",
+                "六|liu4",
+                "十|shi2",
+                "分|fen1",
+                "是|shi4",
+                "他|ta1",
+                "最好|zui4 hao3",
+                "的|de5",
+                "成绩|cheng2 ji4"
+              ],
+              "spoken": "yi3 qian2/ta1/dou1/kao2/wu3/shi2/duo1/fen1 , liu4/shi2/fen1/shi4/ta1/zui4 hao3/de5/cheng2 ji4 .",
+              "de": "Vorher hatte er immer etwas über 50 Punkte, 60 waren seine beste Note."
+            },
+            {
+              "id": "h3-pc05-q1b",
+              "zh": "那次考试很容易。",
+              "words": [
+                "那|na4",
+                "次|ci4",
+                "考试|kao3 shi4",
+                "很|hen3",
+                "容易|rong2 yi4"
+              ],
+              "spoken": "na4/ci4/kao3 shi4/hen3/rong2 yi4 .",
+              "de": "Die Prüfung damals war sehr leicht."
+            },
+            {
+              "id": "h3-pc05-q1c",
+              "zh": "他妈妈请他吃了包子。",
+              "words": [
+                "他|ta1",
+                "妈妈|ma1 ma5",
+                "请|qing3",
+                "他|ta1",
+                "吃|chi1",
+                "了|le5",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/ma1 ma5/qing3/ta1/chi1/le5/bao1 zi5 .",
+              "de": "Seine Mutter hat ihn zu Baozi eingeladen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h3-pc05-09"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc05-04",
+            "h3-pc05-09",
+            "h3-pc05-13",
+            "h3-pc05-17"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-pc05-16",
+          "q": {
+            "id": "h3-pc05-q2",
+            "zh": "最后，谁请谁吃饭？",
+            "words": [
+              "最后|zui4 hou4",
+              "谁|shei2",
+              "请|qing3",
+              "谁|shei2",
+              "吃|chi1",
+              "饭|fan4"
+            ],
+            "spoken": "zui4 hou4 , shei2/qing3/shei2/chi1/fan4 ?",
+            "de": "Wer lädt am Ende wen zum Essen ein?"
+          },
+          "options": [
+            {
+              "id": "h3-pc05-q2a",
+              "zh": "浩然请欣怡。",
+              "words": [
+                "浩然|hao4 ran2",
+                "请|qing3",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "hao4 ran2/qing3/xin1 yi2 .",
+              "de": "Haoran lädt Xinyi ein."
+            },
+            {
+              "id": "h3-pc05-q2b",
+              "zh": "欣怡请浩然。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "请|qing3",
+                "浩然|hao4 ran2"
+              ],
+              "spoken": "xin1 yi2/qing3/hao4 ran2 .",
+              "de": "Xinyi lädt Haoran ein."
+            },
+            {
+              "id": "h3-pc05-q2c",
+              "zh": "浩然的妈妈请欣怡。",
+              "words": [
+                "浩然|hao4 ran2",
+                "的|de5",
+                "妈妈|ma1 ma5",
+                "请|qing3",
+                "欣怡|xin1 yi2"
+              ],
+              "spoken": "hao4 ran2/de5/ma1 ma5/qing3/xin1 yi2 .",
+              "de": "Haorans Mutter lädt Xinyi ein."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum will Haoran Xinyi zu Baozi einladen?",
+          "options": [
+            "Baozi sind billiger als Jiaozi.",
+            "Xinyi mag keine Jiaozi.",
+            "Baozi schmecken besser."
+          ],
+          "answer": 0,
+          "at": "h3-pc05-18"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-pc05-14",
+            "h3-pc05-15",
+            "h3-pc05-16"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

@@ -2712,6 +2712,716 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-cv05",
+      "title": "Zwei Jin oder zwei Kilo?",
+      "scene": "Xinyi möchte zwei Jin Äpfel. Lena denkt, ein Jin und ein Kilo sind dasselbe.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "shushu": {
+          "name": "叔叔",
+          "de": "Obsthändler",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv05-01",
+          "who": "shushu",
+          "zh": "你好！要什么水果？",
+          "words": [
+            "你好|ni3 hao3",
+            "要|yao4",
+            "什么|shen2 me5",
+            "水果|shui3 guo3"
+          ],
+          "spoken": "ni2 hao3 ! yao4/shen2 me5/shui2 guo3 ?",
+          "de": "Hallo! Welches Obst darf es sein?",
+          "lit": "Hallo! Was für Obst möchtest du?"
+        },
+        {
+          "id": "h3-cv05-02",
+          "who": "lena",
+          "zh": "叔叔好！苹果多少钱一斤？",
+          "words": [
+            "叔叔|shu1 shu5",
+            "好|hao3",
+            "苹果|ping2 guo3",
+            "多少|duo1 shao5",
+            "钱|qian2",
+            "一|yi1",
+            "斤|jin1"
+          ],
+          "spoken": "shu1 shu5/hao3 ! ping2 guo3/duo1 shao5/qian2/yi4/jin1 ?",
+          "de": "Guten Tag! Was kostet ein Jin Äpfel?",
+          "lit": "Onkel, guten Tag! Äpfel, wie viel Geld ein Jin?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "叔叔好！我不买水果。",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "好|hao3",
+                  "我|wo3",
+                  "不|bu4",
+                  "买|mai3",
+                  "水果|shui3 guo3"
+                ],
+                "spoken": "shu1 shu5/hao3 ! wo3/bu4/mai2/shui2 guo3 .",
+                "de": "Guten Tag! Ich kaufe kein Obst.",
+                "why": "Du bist hier, um für Xinyi Äpfel zu kaufen."
+              },
+              {
+                "zh": "叔叔好！这双鞋多少钱？",
+                "words": [
+                  "叔叔|shu1 shu5",
+                  "好|hao3",
+                  "这|zhe4",
+                  "双|shuang1",
+                  "鞋|xie2",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "shu1 shu5/hao3 ! zhe4/shuang1/xie2/duo1 shao5/qian2 ?",
+                "de": "Guten Tag! Was kosten diese Schuhe?",
+                "why": "Du stehst an einem Obststand und möchtest Äpfel kaufen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-03",
+          "who": "shushu",
+          "zh": "这种五块一斤，那种才三块八。",
+          "words": [
+            "这|zhe4",
+            "种|zhong3",
+            "五|wu3",
+            "块|kuai4",
+            "一|yi1",
+            "斤|jin1",
+            "那|na4",
+            "种|zhong3",
+            "才|cai2",
+            "三|san1",
+            "块|kuai4",
+            "八|ba1"
+          ],
+          "spoken": "zhe4/zhong2/wu3/kuai4/yi4/jin1 , na4/zhong3/cai2/san1/kuai4/ba1 .",
+          "de": "Diese Sorte fünf Yuan das Jin, die da nur 3,80.",
+          "lit": "Diese Sorte fünf Yuan ein Jin, jene Sorte nur drei Yuan acht."
+        },
+        {
+          "id": "h3-cv05-04",
+          "who": "lena",
+          "zh": "我要这种，给我两公斤吧。",
+          "words": [
+            "我|wo3",
+            "要|yao4",
+            "这|zhe4",
+            "种|zhong3",
+            "给|gei3",
+            "我|wo3",
+            "两|liang3",
+            "公斤|gong1 jin1",
+            "吧|ba5"
+          ],
+          "spoken": "wo3/yao4/zhe4/zhong3 , gei2/wo2/liang3/gong1 jin1/ba5 .",
+          "de": "Ich nehme diese, geben Sie mir zwei Kilo.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我要这种，给我两双吧。",
+                "words": [
+                  "我|wo3",
+                  "要|yao4",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "给|gei3",
+                  "我|wo3",
+                  "两|liang3",
+                  "双|shuang1",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/yao4/zhe4/zhong3 , gei2/wo2/liang3/shuang1/ba5 .",
+                "de": "Ich nehme diese, geben Sie mir zwei Paar.",
+                "why": "Paare (双) zählt man bei Schuhen. Äpfel kauft man nach Gewicht."
+              },
+              {
+                "zh": "我要这种，一共多少钱？",
+                "words": [
+                  "我|wo3",
+                  "要|yao4",
+                  "这|zhe4",
+                  "种|zhong3",
+                  "一共|yi2 gong4",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "wo3/yao4/zhe4/zhong3 , yi2 gong4/duo1 shao5/qian2 ?",
+                "de": "Ich nehme diese. Was macht das insgesamt?",
+                "why": "Der Händler weiß noch nicht, wie viel du möchtest. Sag ihm zuerst die Menge."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-05",
+          "who": "shushu",
+          "zh": "好！两公斤……一共二十块。",
+          "words": [
+            "好|hao3",
+            "两|liang3",
+            "公斤|gong1 jin1",
+            "一共|yi2 gong4",
+            "二|er4",
+            "十|shi2",
+            "块|kuai4"
+          ],
+          "spoken": "hao3 ! liang3/gong1 jin1/yi2 gong4/er4/shi2/kuai4 .",
+          "de": "Gut! Zwei Kilo … macht zusammen zwanzig Yuan."
+        },
+        {
+          "id": "h3-cv05-06",
+          "who": "lena",
+          "zh": "二十块？不是五块一斤吗？",
+          "words": [
+            "二|er4",
+            "十|shi2",
+            "块|kuai4",
+            "不|bu4",
+            "是|shi4",
+            "五|wu3",
+            "块|kuai4",
+            "一|yi1",
+            "斤|jin1",
+            "吗|ma5"
+          ],
+          "spoken": "er4/shi2/kuai4 ? bu2/shi4/wu3/kuai4/yi4/jin1/ma5 ?",
+          "de": "Zwanzig Yuan? Sind es nicht fünf Yuan das Jin?",
+          "lit": "Zwanzig Yuan? Ist es nicht fünf Yuan ein Jin?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "二十块？太便宜了！",
+                "words": [
+                  "二|er4",
+                  "十|shi2",
+                  "块|kuai4",
+                  "太|tai4",
+                  "便宜|pian2 yi5",
+                  "了|le5"
+                ],
+                "spoken": "er4/shi2/kuai4 ? tai4/pian2 yi5/le5 !",
+                "de": "Zwanzig Yuan? Das ist ja billig!",
+                "why": "Du hast mit zehn Yuan gerechnet: zweimal fünf. Zwanzig sind dir zu viel."
+              },
+              {
+                "zh": "好，给你二十块。再见！",
+                "words": [
+                  "好|hao3",
+                  "给|gei3",
+                  "你|ni3",
+                  "二|er4",
+                  "十|shi2",
+                  "块|kuai4",
+                  "再见|zai4 jian4"
+                ],
+                "spoken": "hao3 , gei2/ni3/er4/shi2/kuai4 . zai4 jian4 !",
+                "de": "Gut, hier sind zwanzig Yuan. Tschüss!",
+                "why": "Du hast mit zehn Yuan gerechnet und wunderst dich über den Preis."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-07",
+          "who": "shushu",
+          "zh": "对啊。两公斤就是四斤，四斤二十块。",
+          "words": [
+            "对|dui4",
+            "啊|a5",
+            "两|liang3",
+            "公斤|gong1 jin1",
+            "就|jiu4",
+            "是|shi4",
+            "四|si4",
+            "斤|jin1",
+            "四|si4",
+            "斤|jin1",
+            "二|er4",
+            "十|shi2",
+            "块|kuai4"
+          ],
+          "spoken": "dui4/a5 . liang3/gong1 jin1/jiu4/shi4/si4/jin1 , si4/jin1/er4/shi2/kuai4 .",
+          "de": "Genau. Zwei Kilo sind vier Jin, und vier Jin kosten zwanzig Yuan.",
+          "lit": "Richtig. Zwei Kilo sind eben vier Jin, vier Jin zwanzig Yuan."
+        },
+        {
+          "id": "h3-cv05-08",
+          "who": "lena",
+          "zh": "四斤？一公斤不是一斤吗？",
+          "words": [
+            "四|si4",
+            "斤|jin1",
+            "一|yi1",
+            "公斤|gong1 jin1",
+            "不|bu4",
+            "是|shi4",
+            "一|yi1",
+            "斤|jin1",
+            "吗|ma5"
+          ],
+          "spoken": "si4/jin1 ? yi4/gong1 jin1/bu2/shi4/yi4/jin1/ma5 ?",
+          "de": "Vier Jin? Ist ein Kilo denn nicht ein Jin?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "四斤？那我要四公斤。",
+                "words": [
+                  "四|si4",
+                  "斤|jin1",
+                  "那|na4",
+                  "我|wo3",
+                  "要|yao4",
+                  "四|si4",
+                  "公斤|gong1 jin1"
+                ],
+                "spoken": "si4/jin1 ? na4/wo3/yao4/si4/gong1 jin1 .",
+                "de": "Vier Jin? Dann nehme ich vier Kilo.",
+                "why": "Du willst nicht noch mehr kaufen. Dich wundert, woher die vier Jin kommen."
+              },
+              {
+                "zh": "四斤？我不喜欢吃苹果。",
+                "words": [
+                  "四|si4",
+                  "斤|jin1",
+                  "我|wo3",
+                  "不|bu4",
+                  "喜欢|xi3 huan5",
+                  "吃|chi1",
+                  "苹果|ping2 guo3"
+                ],
+                "spoken": "si4/jin1 ? wo3/bu4/xi3 huan5/chi1/ping2 guo3 .",
+                "de": "Vier Jin? Ich esse nicht gern Äpfel.",
+                "why": "Du kaufst die Äpfel gern. Dich wundert nur die Zahl vier."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-09",
+          "who": "shushu",
+          "zh": "不是，一公斤是两斤。你要几斤？",
+          "words": [
+            "不|bu4",
+            "是|shi4",
+            "一|yi1",
+            "公斤|gong1 jin1",
+            "是|shi4",
+            "两|liang3",
+            "斤|jin1",
+            "你|ni3",
+            "要|yao4",
+            "几|ji3",
+            "斤|jin1"
+          ],
+          "spoken": "bu2/shi4 , yi4/gong1 jin1/shi4/liang3/jin1 . ni3/yao4/ji3/jin1 ?",
+          "de": "Nein, ein Kilo sind zwei Jin. Wie viele Jin möchtest du?"
+        },
+        {
+          "id": "h3-cv05-10",
+          "who": "lena",
+          "zh": "我朋友让我买两斤……那就是一公斤。",
+          "words": [
+            "我|wo3",
+            "朋友|peng2 you5",
+            "让|rang4",
+            "我|wo3",
+            "买|mai3",
+            "两|liang3",
+            "斤|jin1",
+            "那|na4",
+            "就|jiu4",
+            "是|shi4",
+            "一|yi1",
+            "公斤|gong1 jin1"
+          ],
+          "spoken": "wo3/peng2 you5/rang4/wo2/mai2/liang3/jin1/na4/jiu4/shi4/yi4/gong1 jin1 .",
+          "de": "Meine Freundin hat gesagt, ich soll zwei Jin kaufen … Das ist also ein Kilo.",
+          "lit": "Meine Freundin lässt mich zwei Jin kaufen … das ist dann ein Kilo.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我朋友让我买两斤……那就是两公斤。",
+                "words": [
+                  "我|wo3",
+                  "朋友|peng2 you5",
+                  "让|rang4",
+                  "我|wo3",
+                  "买|mai3",
+                  "两|liang3",
+                  "斤|jin1",
+                  "那|na4",
+                  "就|jiu4",
+                  "是|shi4",
+                  "两|liang3",
+                  "公斤|gong1 jin1"
+                ],
+                "spoken": "wo3/peng2 you5/rang4/wo2/mai2/liang3/jin1/na4/jiu4/shi4/liang3/gong1 jin1 .",
+                "de": "Meine Freundin hat gesagt, ich soll zwei Jin kaufen … Das sind also zwei Kilo.",
+                "why": "Ein Kilo sind zwei Jin. Zwei Jin sind also ein Kilo."
+              },
+              {
+                "zh": "我朋友让我买鸡肉。",
+                "words": [
+                  "我|wo3",
+                  "朋友|peng2 you5",
+                  "让|rang4",
+                  "我|wo3",
+                  "买|mai3",
+                  "鸡|ji1",
+                  "肉|rou4"
+                ],
+                "spoken": "wo3/peng2 you5/rang4/wo2/mai3/ji1/rou4 .",
+                "de": "Meine Freundin hat gesagt, ich soll Hühnerfleisch kaufen.",
+                "why": "Xinyi möchte Äpfel, zwei Jin."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-11",
+          "who": "shushu",
+          "zh": "那你要两斤还是四斤？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "要|yao4",
+            "两|liang3",
+            "斤|jin1",
+            "还是|hai2 shi5",
+            "四|si4",
+            "斤|jin1"
+          ],
+          "spoken": "na4/ni3/yao4/liang3/jin1/hai2 shi5/si4/jin1 ?",
+          "de": "Möchtest du dann zwei Jin oder vier?"
+        },
+        {
+          "id": "h3-cv05-12",
+          "who": "lena",
+          "zh": "四斤我都要了。一半给邻居李阿姨。",
+          "words": [
+            "四|si4",
+            "斤|jin1",
+            "我|wo3",
+            "都|dou1",
+            "要|yao4",
+            "了|le5",
+            "一半|yi2 ban4",
+            "给|gei3",
+            "邻居|lin2 ju1",
+            "李|li3",
+            "阿姨|a1 yi2"
+          ],
+          "spoken": "si4/jin1/wo3/dou1/yao4/le5 . yi2 ban4/gei3/lin2 ju1/li3/a1 yi2 .",
+          "de": "Ich nehme alle vier Jin. Die Hälfte bekommt unsere Nachbarin Frau Li.",
+          "lit": "Die vier Jin nehme ich alle. Eine Hälfte gebe ich der Nachbarin Tante Li.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我一个也不要了。",
+                "words": [
+                  "我|wo3",
+                  "一|yi1",
+                  "个|ge4",
+                  "也|ye3",
+                  "不要|bu2 yao4",
+                  "了|le5"
+                ],
+                "spoken": "wo3/yi2/ge5/ye3/bu2 yao4/le5 .",
+                "de": "Ich will gar keine mehr.",
+                "why": "Xinyi wartet auf ihre Äpfel."
+              },
+              {
+                "zh": "我要六斤，一共三十块。",
+                "words": [
+                  "我|wo3",
+                  "要|yao4",
+                  "六|liu4",
+                  "斤|jin1",
+                  "一共|yi2 gong4",
+                  "三|san1",
+                  "十|shi2",
+                  "块|kuai4"
+                ],
+                "spoken": "wo3/yao4/liu4/jin1 , yi2 gong4/san1/shi2/kuai4 .",
+                "de": "Ich nehme sechs Jin, das macht dreißig Yuan.",
+                "why": "Du brauchst nicht noch mehr Äpfel."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv05-13",
+          "who": "shushu",
+          "zh": "你真好！再给你加一个。",
+          "words": [
+            "你|ni3",
+            "真|zhen1",
+            "好|hao3",
+            "再|zai4",
+            "给|gei3",
+            "你|ni3",
+            "加|jia1",
+            "一|yi1",
+            "个|ge4"
+          ],
+          "spoken": "ni3/zhen1/hao3 ! zai4/gei2/ni3/jia1/yi2/ge5 .",
+          "de": "Das ist aber nett von dir! Ich lege dir noch einen dazu.",
+          "lit": "Du bist wirklich gut! Ich lege dir noch einen dazu."
+        },
+        {
+          "id": "h3-cv05-14",
+          "who": "lena",
+          "zh": "谢谢叔叔！那这个给欣怡。",
+          "words": [
+            "谢谢|xie4 xie5",
+            "叔叔|shu1 shu5",
+            "那|na4",
+            "这个|zhe4 ge5",
+            "给|gei3",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "xie4 xie5/shu1 shu5 ! na4/zhe4 ge5/gei3/xin1 yi2 .",
+          "de": "Danke! Dann ist der hier für Xinyi.",
+          "lit": "Danke, Onkel! Dann gebe ich diesen Xinyi.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不用了，我不要这个苹果。",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "我|wo3",
+                  "不要|bu2 yao4",
+                  "这个|zhe4 ge5",
+                  "苹果|ping2 guo3"
+                ],
+                "spoken": "bu2 yong4/le5 , wo3/bu2 yao4/zhe4 ge5/ping2 guo3 .",
+                "de": "Nein danke, diesen Apfel will ich nicht.",
+                "why": "Der Händler schenkt dir einen Apfel. Nimm ihn und bedanke dich."
+              },
+              {
+                "zh": "一共多少钱？",
+                "words": [
+                  "一共|yi2 gong4",
+                  "多少|duo1 shao5",
+                  "钱|qian2"
+                ],
+                "spoken": "yi2 gong4/duo1 shao5/qian2 ?",
+                "de": "Was macht das insgesamt?",
+                "why": "Den Preis hat er schon genannt: zwanzig Yuan. Den Apfel schenkt er dir."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was kostet ein Jin von der teureren Apfelsorte?",
+          "options": [
+            "fünf Yuan",
+            "3,80 Yuan",
+            "zehn Yuan"
+          ],
+          "answer": 0,
+          "at": "h3-cv05-03"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv05-01",
+            "h3-cv05-05",
+            "h3-cv05-09",
+            "h3-cv05-13"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv05-05",
+          "at": "h3-cv05-08",
+          "q": {
+            "id": "h3-cv05-q1",
+            "zh": "丽娜为什么觉得二十块太多？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "觉得|jue2 de5",
+              "二|er4",
+              "十|shi2",
+              "块|kuai4",
+              "太|tai4",
+              "多|duo1"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/jue2 de5/er4/shi2/kuai4/tai4/duo1 ?",
+            "de": "Warum findet Lena zwanzig Yuan zu viel?"
+          },
+          "options": [
+            {
+              "id": "h3-cv05-q1a",
+              "zh": "她觉得一公斤是一斤。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "一|yi1",
+                "公斤|gong1 jin1",
+                "是|shi4",
+                "一|yi1",
+                "斤|jin1"
+              ],
+              "spoken": "ta1/jue2 de5/yi4/gong1 jin1/shi4/yi4/jin1 .",
+              "de": "Sie denkt, ein Kilo ist ein Jin."
+            },
+            {
+              "id": "h3-cv05-q1b",
+              "zh": "她只有十块钱。",
+              "words": [
+                "她|ta1",
+                "只|zhi1",
+                "有|you3",
+                "十|shi2",
+                "块|kuai4",
+                "钱|qian2"
+              ],
+              "spoken": "ta1/zhi1/you3/shi2/kuai4/qian2 .",
+              "de": "Sie hat nur zehn Yuan dabei."
+            },
+            {
+              "id": "h3-cv05-q1c",
+              "zh": "她觉得苹果不新鲜。",
+              "words": [
+                "她|ta1",
+                "觉得|jue2 de5",
+                "苹果|ping2 guo3",
+                "不|bu4",
+                "新鲜|xin1 xian1"
+              ],
+              "spoken": "ta1/jue2 de5/ping2 guo3/bu4/xin1 xian1 .",
+              "de": "Sie findet die Äpfel nicht frisch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv05-09",
+          "gap": 3,
+          "wrong": [
+            "双|shuang1",
+            "种|zhong3"
+          ]
+        },
+        {
+          "q": "Wie viele Äpfel soll Lena für Xinyi kaufen?",
+          "options": [
+            "zwei Jin",
+            "zwei Kilo",
+            "vier Jin"
+          ],
+          "answer": 0,
+          "at": "h3-cv05-10"
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv05-12",
+          "q": {
+            "id": "h3-cv05-q2",
+            "zh": "丽娜最后买了几斤苹果？",
+            "words": [
+              "丽娜|li4 na4",
+              "最后|zui4 hou4",
+              "买|mai3",
+              "了|le5",
+              "几|ji3",
+              "斤|jin1",
+              "苹果|ping2 guo3"
+            ],
+            "spoken": "li4 na4/zui4 hou4/mai3/le5/ji3/jin1/ping2 guo3 ?",
+            "de": "Wie viele Jin Äpfel kauft Lena am Ende?"
+          },
+          "options": [
+            {
+              "id": "h3-cv05-q2a",
+              "zh": "四斤。",
+              "words": [
+                "四|si4",
+                "斤|jin1"
+              ],
+              "spoken": "si4/jin1 .",
+              "de": "Vier Jin."
+            },
+            {
+              "id": "h3-cv05-q2b",
+              "zh": "两斤。",
+              "words": [
+                "两|liang3",
+                "斤|jin1"
+              ],
+              "spoken": "liang3/jin1 .",
+              "de": "Zwei Jin."
+            },
+            {
+              "id": "h3-cv05-q2c",
+              "zh": "一斤。",
+              "words": [
+                "一|yi1",
+                "斤|jin1"
+              ],
+              "spoken": "yi4/jin1 .",
+              "de": "Ein Jin."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht der Händler am Ende?",
+          "options": [
+            "Er legt noch einen Apfel dazu.",
+            "Er nimmt zwei Jin wieder heraus.",
+            "Er gibt Lena zehn Yuan zurück."
+          ],
+          "answer": 0,
+          "at": "h3-cv05-13"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv05-11",
+            "h3-cv05-12",
+            "h3-cv05-13"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "斤|jin1",
+            "公斤|gong1 jin1",
+            "一半|yi2 ban4",
+            "一共|yi2 gong4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
