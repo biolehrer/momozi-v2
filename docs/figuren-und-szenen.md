@@ -281,6 +281,10 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Rolle 7 (August): Haorans ältere Schwester heiratet ihren festen Freund, einen Maler. Haoran lädt Lena, Xinyi und Paul ein. In den Sätzen haben die Schwester und ihr Mann keinen Namen; vor der Hochzeit heißt er 姐姐的男朋友, danach 姐姐的爱人 (新郎, 新娘 und 姐夫 stehen in keiner Liste bis HSK 3).
 - Der Bräutigam ist groß, hat kurze Haare und sieht auf Haorans Foto im weißen Hemd wie ein Lehrer aus; Lena hielt ihn dafür. Die Schwester ist viel kleiner als er.
 - Auf der Feier wird gesungen und getanzt, sogar Paul tanzt. Haorans Mutter weint vor Freude. Gäste geben rote Umschläge mit Geld (Kultur-Karte). Am Tag danach schauen alle die Fotos an, und das Paar fliegt in die Flitterwochen.
+- Rolle 8 (September): Das neue Semester beginnt, Lena ist seit einem Jahr in Peking und kennt Xinyi seit einem Jahr. In ihrem Kurs (班) sind Auslandsstudierende aus vielen Ländern, acht Männer und zehn Frauen; ihr Lehrer ist Herr Wang (王老师), der verlangt, dass sie jeden Tag Zeichen schreiben. Lena liest jeden neuen Text dreimal laut, Satz für Satz.
+- Lena leiht in der Uni-Bibliothek Wörterbücher aus; Xinyi macht sich im Unterricht schöne Notizen.
+- Pauls Sohn geht in die zweite Klasse der Mittelschule (初中二年级), ist klug und besonders gut in Mathe, spielt aber gern Computerspiele. Er hat sieben Stunden am Tag und um halb fünf Schulschluss.
+- Lena hilft den neuen Auslandsstudierenden mit Tipps. Xinyi möchte in Deutschland studieren.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -305,6 +309,9 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 | Die Einladung | Gespräch „Zum dritten Mal“ | Haoran lädt Lena zur Hochzeit seiner Schwester ein; seine Mutter freut sich, Lena kennenzulernen. Am Morgen hat sie ihn wieder nach einer Freundin gefragt, und er hat zum dritten Mal „nächstes Jahr“ gesagt. Lena will zu seiner eigenen Hochzeit eingeladen werden: „Gut, nächstes Jahr.“ |
 | Wer ist der Bräutigam? | Podcast „Der Maler“ | Lena hielt den Freund der Schwester auf dem Foto für einen Lehrer, er ist Maler; Xinyi dachte, Maler hätten lange Haare. Sein bestes Bild zeigt Haorans Katze, die bei seinem ersten Besuch die ganze Zeit neben ihm schlief. Das Bild hat die Schwester, und sie gibt es nicht her. |
 | Die Feier | Geschichte „Kennen wir uns?“ | Auf der Hochzeit lächelt ein Mann im weißen Hemd Lena die ganze Zeit an. Er fragt, ob sie ihn noch erkennt, und erinnert sie an die Taxifahrt aus ihrem ersten Jahr: Haorans Vater. Als Haoran die beiden vorstellen will, lachen sie. |
+| Neues Semester | Podcast „Ein Jahr Lena“ | Lena ist seit einem Jahr in Peking. Haoran meint, sie hätten sich zuerst im Restaurant getroffen; Xinyi weiß, dass er nach dem Unterricht vor dem Haus wartete. Haoran erinnert sich nur an das erste gemeinsame Frühstück: acht Baozi, zwei für Lena, sechs für ihn, und was Xinyi aß, weiß er nicht. Xinyi erlaubt ihm ab heute nur noch einmal die Woche Baozi; er bittet um „ab morgen“, heute hat er schon acht gegessen. |
+| In der Bibliothek | Gespräch „Zu spät zurück“ | Lena bringt zwei Wörterbücher drei Monate zu spät zurück: Im Juli waren sie mit in Qingdao, im August half sie einer guten Freundin mit ihrem Auftritt. Der Bibliothekar sperrt sie einen Monat. Lena braucht die Bücher angeblich dringend, doch während des ganzen Gesprächs hat sie kein einziges Zeichen nachgeschlagen; da ist ein Monat ohne auch in Ordnung. |
+| Pauls Sohn | Geschichte „Die letzte Reihe“ | Pauls Sohn macht in Mathe plötzlich viele Fehler und sagt, er sehe die Tafel nicht deutlich. Paul untersucht abends seine Augen: kein Befund. Der Mathelehrer verrät, dass er hinten neben seinem besten Freund sitzt und beide die ganze Stunde reden. Jetzt sitzt er ganz vorn, die Noten stimmen wieder, und nun sieht der Freund die Tafel nicht mehr. |
 
 Was die HSK-3-Texte über die Figuren festlegen:
 
@@ -327,3 +334,6 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - Haoran fotografiert viel, doch auf seinen über hundert Fotos vom ersten Tag am Meer ist Xinyi nur einmal zu sehen, winzig auf einem Boot.
 - Haorans Mutter fragt Haoran immer wieder nach einer Freundin; bis zur Hochzeit der Schwester hat er dreimal „nächstes Jahr“ gesagt. Lena kannte sie vor der Hochzeit nicht; Haorans Vater hatte sie seit der Taxifahrt in ihrem ersten Jahr nicht mehr gesehen und erkannte ihn auf der Feier erst nicht.
 - Der Mann von Haorans Schwester ist Maler und so alt wie sie (dreißig). Sein bestes Bild zeigt Haorans Katze; es hängt bei der Schwester, und Haoran hätte es gern.
+- Haoran hat Lena zum ersten Mal nach dem Unterricht vor dem Haus getroffen, nicht im Restaurant; vom ersten gemeinsamen Frühstück weiß er nur noch die acht Baozi. Seit Rolle 8 darf er nach Xinyis Willen nur einmal in der Woche Baozi essen.
+- Lena brachte zwei Wörterbücher drei Monate zu spät in die Bibliothek zurück und durfte einen Monat lang nichts ausleihen.
+- Pauls Sohn sitzt seit Rolle 8 ganz vorn, sein bester Freund weiter hinten. Paul hat als Arzt selbst die Augen seines Sohnes untersucht.

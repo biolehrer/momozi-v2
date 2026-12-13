@@ -2755,6 +2755,511 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-g73",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 212",
+      "title": "Schon ein Jahr her: 来北京已经一年了",
+      "summary": "Wie lange ist etwas her? Die Zeit steht hinter dem Verb, am Ende 了: 我来北京已经一年了。 Ich bin jetzt schon seit einem Jahr in Peking.",
+      "explain": [
+        "Bei Verben, die einmal geschehen und dann vorbei sind, wie 来, 到, 开学 und 结婚, zählt die Zeit von diesem Augenblick bis heute: 开学已经两个星期了。 Das Semester hat vor zwei Wochen angefangen.",
+        "Hat das Verb ein Objekt, steht die Zeit dahinter: 来北京一年了, 认识欣怡一年了. Bei getrennten Wörtern steht sie am Ende: 他们结婚一个月了。 Sie sind seit einem Monat verheiratet.",
+        "了 am Satzende sagt: bis jetzt. 已经 davor betont, dass es schon so lange ist. Fragen kann man mit 多久: 你来中国多久了？"
+      ],
+      "patterns": [
+        {
+          "form": "Verb (+ Objekt) + Zeitdauer + 了",
+          "de": "seit … (bis jetzt)"
+        },
+        {
+          "form": "… + 已经 + Zeitdauer + 了",
+          "de": "schon seit …"
+        },
+        {
+          "form": "Verb (+ Objekt) + 多久了？",
+          "de": "seit wann …?"
+        }
+      ],
+      "examples": [
+        "h3-l30-s01",
+        "h3-l30-s02",
+        "h3-l30-s03",
+        "h3-l30-s04"
+      ],
+      "pitfalls": [
+        "Die Zeit steht hinter dem Verb und seinem Objekt, nicht davor: 我来北京一年了, nicht 我一年来北京了."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g74",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 193",
+      "title": "Von … an: 从今天起",
+      "summary": "从 … 起 (cóng … qǐ) heißt „ab, von … an“: 从今天起 „ab heute“, 从这个学期起 „ab diesem Semester“.",
+      "explain": [
+        "Dazwischen steht ein Zeitpunkt. Danach kommt, was ab dann gilt: 从下个星期起，我们八点上课。 Ab nächster Woche haben wir um acht Unterricht.",
+        "Man sagt es gern bei Regeln und guten Vorsätzen: 从今天起，我每 天六点起。 Ab heute stehe ich jeden Tag um sechs auf. 起 allein heißt hier „aufstehen“.",
+        "Erzählt man, was seit einem Tag anders ist, folgt oft 就: 从那天起，我们就是好朋友了。 Seit jenem Tag sind wir gute Freunde."
+      ],
+      "patterns": [
+        {
+          "form": "从 + Zeitpunkt + 起，…",
+          "de": "ab …, von … an"
+        },
+        {
+          "form": "从那天起，… 就 …",
+          "de": "seit jenem Tag …"
+        }
+      ],
+      "examples": [
+        "h3-l30-s15",
+        "h3-l30-s16",
+        "h3-l30-s17"
+      ],
+      "pitfalls": [
+        "从 … 起 nennt einen Zeitpunkt, keine Dauer: „seit einem Jahr“ heißt 一年了 (vorige Karte), nicht 从一年起."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g75",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 180",
+      "title": "Wir Studenten: 我们留学生",
+      "summary": "Zwei Wörter für dieselben Menschen stehen direkt hintereinander, ohne 的: 我们留学生 „wir Auslandsstudierenden“, 你们女生 „ihr Mädchen“.",
+      "explain": [
+        "Zuerst steht ein Pronomen, dann genauer, wer gemeint ist. Das Deutsche macht es genauso: 我们留学生 „wir Studierenden aus dem Ausland“.",
+        "Ebenso mit 一个人: 我一个人去 „ich gehe allein“, wörtlich „ich, eine Person“."
+      ],
+      "patterns": [
+        {
+          "form": "我们 / 你们 / 他们 + Nomen",
+          "de": "wir …, ihr …, sie …"
+        },
+        {
+          "form": "Pronomen + 一个人",
+          "de": "allein"
+        }
+      ],
+      "examples": [
+        "h3-l30-s29",
+        "h3-l30-s30",
+        "h3-l30-s31"
+      ],
+      "pitfalls": [
+        "Kein 的 dazwischen: 我们留学生 heißt „wir Auslandsstudierenden“, 我们的留学生 „unsere Auslandsstudierenden“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g76",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 155, 213",
+      "title": "Wie? 怎样 … 才能 …",
+      "summary": "怎样 (zěnyàng) fragt „wie, auf welche Weise“ wie 怎么, klingt aber etwas förmlicher. Mit 才能 fragt man nach dem Weg zu einem Ziel: 怎样才能学好汉语？",
+      "explain": [
+        "怎样 steht vor dem Verb: 这个字怎样写？ Wie schreibt man dieses Zeichen? Im Gespräch sagt man dafür meist 怎么.",
+        "怎样才能 … heißt „wie kann man nur …, was muss man tun, damit …“: 怎样才能记住这么多汉字？ 才 sagt, dass es erst so gelingt.",
+        "Vor einem Nomen mit 的 fragt 怎样 „was für ein“: 他是一个怎样的人？ Was für ein Mensch ist er?"
+      ],
+      "patterns": [
+        {
+          "form": "怎样 + Verb？",
+          "de": "wie …?"
+        },
+        {
+          "form": "怎样才能 + Verb？",
+          "de": "wie kann man …? (Weg zum Ziel)"
+        },
+        {
+          "form": "怎样的 + Nomen",
+          "de": "was für ein …"
+        }
+      ],
+      "examples": [
+        "h3-l31-s29",
+        "h3-l31-s30",
+        "h3-l31-s31",
+        "h3-l31-s32"
+      ],
+      "pitfalls": [
+        "怎样 fragt nach der Art, nicht nach dem Maß: „Wie alt?“ heißt 多大, nicht 怎样大."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g77",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 182",
+      "title": "Satz für Satz: 一句一句地读 (yí jù yí jù de dú)",
+      "summary": "Zahl und Zählwort doppelt vor dem Verb heißen „… für …“, Schritt für Schritt: 一句一句地读 (yí jù yí jù de dú) „Satz für Satz lesen“.",
+      "explain": [
+        "Man tut etwas nacheinander, Stück für Stück: 王老师一句一句地教我们读课文。 Herr Wang bringt uns den Text Satz für Satz bei.",
+        "So geht es mit vielen Zählwörtern: 一段一段地读 (yí duàn yí duàn de dú) „Abschnitt für Abschnitt lesen“, 一个一个地进来 (yí gè yí gè de jìnlái) „einer nach dem anderen hereinkommen“.",
+        "Vor dem Verb steht de wie in 认真地学习 (rènzhēn de xuéxí) „fleißig lernen“: Es verbindet die Form mit dem Verb."
+      ],
+      "patterns": [
+        {
+          "form": "一 + Zählwort + 一 + Zählwort + de + Verb",
+          "de": "… für …, einer nach dem anderen"
+        }
+      ],
+      "examples": [
+        "h3-l32-s08",
+        "h3-l32-s09",
+        "h3-l32-s10"
+      ],
+      "pitfalls": [
+        "Die Form steht vor dem Verb: 一句一句地读 (yí jù yí jù de dú), nicht 读一句一句."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g78",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 162",
+      "title": "Wie oft? 读三遍, 喝一口, 说一声",
+      "summary": "Zählwörter für Handlungen stehen hinter dem Verb: 遍 (biàn) „einmal ganz, von Anfang bis Ende“, 回 „Mal“ wie 次, 口 „ein Schluck, ein Bissen“, 声 „ein Laut“.",
+      "explain": [
+        "遍 zählt, wie oft man etwas ganz durchgeht: 课文我读了三遍。 Den Text habe ich dreimal gelesen. 请再说一遍。 Sag es bitte noch einmal.",
+        "次 kennst du schon: 去过两次 (qùguo liǎng cì). 回 heißt dasselbe, nur umgangssprachlicher: 去过两回 (qùguo liǎng huí).",
+        "口 zählt Schlucke und Bissen: 喝了一口茶 „einen Schluck Tee getrunken“. 声 zählt Laute; 说一声 heißt „kurz Bescheid sagen“."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + Zahl + 遍",
+          "de": "… mal (ganz durch)"
+        },
+        {
+          "form": "Verb + Zahl + 回 / 次",
+          "de": "… mal"
+        },
+        {
+          "form": "喝 / 吃 + 一口",
+          "de": "einen Schluck, einen Bissen"
+        },
+        {
+          "form": "跟 + Person + 说一声",
+          "de": "jemandem Bescheid sagen"
+        }
+      ],
+      "examples": [
+        "h3-l32-s21",
+        "h3-l32-s22",
+        "h3-l32-s23",
+        "h3-l32-s24",
+        "h3-l32-s25"
+      ],
+      "pitfalls": [
+        "Das Zählwort steht hinter dem Verb, nicht davor: 读三遍 „dreimal lesen“, nicht 三遍读."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g79",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 209, 205, 181",
+      "title": "Gegenüberstellung: 看懂了, 看得懂 (kàn de dǒng), 看不懂",
+      "summary": "Alle drei haben 看 „lesen, ansehen“ und das Ergebnis 懂 „verstehen“. 了 sagt, dass es geschehen ist; de und 不 in der Mitte sagen, ob es möglich ist.",
+      "explain": [
+        "看懂了: Man hat gelesen und verstanden. Verneint heißt das 没看懂 „habe es nicht verstanden“.",
+        "看得懂 (kàn de dǒng) heißt „kann es verstehen“, man hört es meist in Fragen. 看不懂 sagt, dass es nicht geht: Es ist zu schwer."
+      ],
+      "patterns": [
+        {
+          "form": "看懂了",
+          "de": "hat es verstanden"
+        },
+        {
+          "form": "看得懂 (kàn de dǒng) 吗？",
+          "de": "kannst du es verstehen?"
+        },
+        {
+          "form": "看不懂",
+          "de": "kann es nicht verstehen"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "看懂了",
+            "text": "Ergebnis: Paul hat die Aufgabe gelesen und verstanden.",
+            "sentence": "h3-l33-s22"
+          },
+          {
+            "label": "看得懂 (kàn de dǒng)",
+            "text": "Möglichkeit: Kann man das Buch verstehen? Meist eine Frage.",
+            "sentence": "h3-l33-s23"
+          },
+          {
+            "label": "看不懂",
+            "text": "Es geht nicht: Paul liest, aber es ist zu schwer für ihn.",
+            "sentence": "h3-l33-s24"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Paul hat die Aufgabe zweimal gelesen. Jetzt ist ihm alles klar.",
+            "answer": "h3-l33-s22",
+            "wrong": [
+              "h3-l33-s24"
+            ],
+            "why": "Es ist geschehen: Er hat sie verstanden, 看懂了."
+          },
+          {
+            "situation": "Der Sohn will wissen, ob Paul so ein Mathebuch überhaupt verstehen kann.",
+            "answer": "h3-l33-s23",
+            "wrong": [
+              "h3-l33-s22"
+            ],
+            "why": "Gefragt ist, ob es möglich ist: 看得懂吗？"
+          },
+          {
+            "situation": "Paul versucht es, aber das Mathebuch seines Sohnes ist zu schwer für ihn.",
+            "answer": "h3-l33-s24",
+            "wrong": [
+              "h3-l33-s22"
+            ],
+            "why": "Es geht nicht, auch wenn er liest: 看不懂."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g80",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 170, 166",
+      "title": "Gegenüberstellung: 才 und 就",
+      "summary": "就 (jiù) und 才 (cái) vor dem Verb bewerten dasselbe gegensätzlich: 就 „schon“ heißt früher, schneller oder leichter als gedacht, 才 „erst“ später, langsamer oder mühsamer.",
+      "explain": [
+        "Davor steht, wann oder nach wie viel Mühe: 听一遍就懂了 „schon nach einmal Hören verstanden“, 看了三遍才明白 „erst nach dreimal Lesen verstanden“.",
+        "Nach 就 steht meist 了 am Satzende, nach 才 nicht: 他四点就写完了, 他十点才写完."
+      ],
+      "patterns": [
+        {
+          "form": "Zeit / Mühe + 就 + Verb + 了",
+          "de": "schon (früh, schnell, leicht)"
+        },
+        {
+          "form": "Zeit / Mühe + 才 + Verb",
+          "de": "erst (spät, langsam, mühsam)"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "就",
+            "text": "Schneller als gedacht: Einmal hören reicht.",
+            "sentence": "h3-l33-s28"
+          },
+          {
+            "label": "才",
+            "text": "Mühsamer als gedacht: Paul braucht drei Anläufe.",
+            "sentence": "h3-l33-s29"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Die Lehrerin erklärt eine Aufgabe, und der Sohn versteht sie sofort.",
+            "answer": "h3-l33-s28",
+            "wrong": [
+              "h3-l33-s29"
+            ],
+            "why": "Es ging schnell: 就 … 了."
+          },
+          {
+            "situation": "Paul liest die Aufgabe immer wieder. Endlich versteht er sie.",
+            "answer": "h3-l33-s29",
+            "wrong": [
+              "h3-l33-s28"
+            ],
+            "why": "Es hat gedauert: 才, ohne 了."
+          },
+          {
+            "situation": "Der Sohn ist früher mit den Hausaufgaben fertig, als Paul dachte.",
+            "answer": "h3-l33-s30",
+            "wrong": [
+              "h3-l33-s31"
+            ],
+            "why": "Früher als gedacht: 四点就写完了."
+          },
+          {
+            "situation": "Es ist spät, und der Sohn sitzt immer noch an den Hausaufgaben. Endlich ist er fertig.",
+            "answer": "h3-l33-s31",
+            "wrong": [
+              "h3-l33-s30"
+            ],
+            "why": "Später als gedacht: 十点才写完."
+          }
+        ],
+        "reshape": [
+          {
+            "from": "h3-l33-s30",
+            "to": "h3-l33-s31",
+            "task": "Sag, dass er erst um zehn fertig war."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g81",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Schule in China",
+      "summary": "Kinder kommen in China mit sechs Jahren in die Schule. Neun Jahre sind Pflicht: meist sechs Jahre 小学 (xiǎoxué) und drei Jahre 初中 (chūzhōng).",
+      "explain": [
+        "Die 初中 umfasst also die Klassen 7 bis 9. Pauls Sohn ist im 初中二年级, in der achten Klasse. Nach der 初中 kann man drei Jahre auf die 高中 (gāozhōng) gehen.",
+        "Das Bildungsministerium sagt: Schüler der 初中 sollen neun Stunden schlafen. Darum beginnt der Unterricht nicht vor acht Uhr.",
+        "Den größten Teil der schriftlichen Hausaufgaben sollen sie schon in der Schule machen. Nicht alle schaffen das."
+      ],
+      "patterns": [
+        {
+          "form": "小学 (xiǎoxué)",
+          "de": "Grundschule, meist 6 Jahre"
+        },
+        {
+          "form": "初中 (chūzhōng)",
+          "de": "Mittelschule, Klasse 7 bis 9"
+        },
+        {
+          "form": "高中 (gāozhōng)",
+          "de": "Oberstufe, Klasse 10 bis 12"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g82",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 194",
+      "title": "Für mich: 对我来说",
+      "summary": "对 … 来说 (duì … lái shuō) heißt „für …, aus Sicht von …“: 对我来说，汉字不难。 Für mich sind die Zeichen nicht schwer.",
+      "explain": [
+        "Dazwischen steht eine Person oder Gruppe, danach, wie es für sie ist: 对留学生来说，这个要求有点儿高。 Für Auslandsstudierende ist diese Anforderung etwas hoch.",
+        "Es steht meist vorn, mit Komma danach. Oft folgen Wörter wie 难, 容易, 重要 oder 有用.",
+        "对 allein kennst du als „zu, gegenüber“: 她对我很好 „sie ist nett zu mir“. Mit 来说 geht es um die Sicht einer Person, nicht um ihr Verhalten."
+      ],
+      "patterns": [
+        {
+          "form": "对 + Person + 来说，…",
+          "de": "für …, aus Sicht von …"
+        }
+      ],
+      "examples": [
+        "h3-l34-s01",
+        "h3-l34-s02",
+        "h3-l34-s03"
+      ],
+      "pitfalls": [
+        "对 … 来说 sagt, für wen etwas so ist, nicht, für wen man etwas tut: „Ich kaufe es für dich“ heißt 我给你买 oder 我为你买."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g83",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 241, 174",
+      "title": "Um zu: 为了",
+      "summary": "为了 (wèile) nennt das Ziel: 为了学好汉语，她来北京留学。 Um gut Chinesisch zu lernen, studiert sie in Peking.",
+      "explain": [
+        "为了 mit dem Ziel steht meist vorn, nach dem Komma folgt, was man dafür tut: 为了早一点儿到，我们坐地铁去吧。 Damit wir früher da sind, fahren wir mit der U-Bahn.",
+        "Hinten steht das Ziel nur mit 是: 我来中国是为了学汉语。 Ich bin nach China gekommen, um Chinesisch zu lernen.",
+        "为 (wèi) kennst du als „für“ (为大家买咖啡). 为了 sagt, wozu man etwas tut."
+      ],
+      "patterns": [
+        {
+          "form": "为了 + Ziel，(Subjekt) + Verb",
+          "de": "um … zu, damit …"
+        },
+        {
+          "form": "Subjekt + Verb + 是为了 + Ziel",
+          "de": "… ist da, um … zu"
+        }
+      ],
+      "examples": [
+        "h3-l34-s16",
+        "h3-l34-s17",
+        "h3-l34-s18",
+        "h3-l34-s19"
+      ],
+      "pitfalls": [
+        "Ohne 是 steht 为了 nicht hinten: 我来中国是为了学汉语, nicht 我来中国为了学汉语."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g84",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 176",
+      "title": "Nach, gemäß: 根据",
+      "summary": "根据 (gēnjù) heißt „nach, gemäß, laut“. Es nennt, worauf man sich stützt: 根据你的兴趣选择课。 Wähle die Kurse nach deinen Interessen.",
+      "explain": [
+        "根据 mit der Grundlage steht vorn oder vor dem Verb: 根据学校的要求，… Laut den Vorgaben der Uni …",
+        "Die Grundlage ist oft eine Regel, ein Wunsch, eine Angabe oder ein Interesse: 根据要求, 根据你的兴趣.",
+        "Das deutsche „laut“ heißt hier „gemäß“. Laut sprechen heißt 大声说."
+      ],
+      "patterns": [
+        {
+          "form": "根据 + Grundlage，…",
+          "de": "nach, gemäß, laut …"
+        },
+        {
+          "form": "Subjekt + 根据 + Grundlage + Verb",
+          "de": "tut etwas nach …"
+        }
+      ],
+      "examples": [
+        "h3-l34-s28",
+        "h3-l34-s29",
+        "h3-l34-s30"
+      ],
+      "pitfalls": [
+        "„Nach“ in der Zeit heißt 以后: 吃饭以后. 根据 heißt „nach“ nur im Sinn von „gemäß“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

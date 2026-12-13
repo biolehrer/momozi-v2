@@ -991,6 +991,114 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mal",
+      "de": "Mal",
+      "lines": [
+        {
+          "words": [
+            "次|ci4"
+          ],
+          "text": "Zählt Male allgemein: 他今天来了三次。",
+          "cue": "Mal (allgemein)"
+        },
+        {
+          "words": [
+            "遍|bian4"
+          ],
+          "text": "Einmal ganz, von Anfang bis Ende: 这个课文我读了三遍。",
+          "cue": "Mal, von Anfang bis Ende"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Du liest den ganzen Text noch einmal von vorn bis hinten.",
+          "answer": "遍|bian4",
+          "wrong": [
+            "次|ci4"
+          ]
+        },
+        {
+          "text": "Lena war schon dreimal in Shanghai.",
+          "answer": "次|ci4",
+          "wrong": [
+            "遍|bian4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "methode-weg",
+      "de": "Methode, Weg",
+      "lines": [
+        {
+          "words": [
+            "办法|ban4 fa3"
+          ],
+          "text": "Ein Weg aus einem Problem: 我有办法了！ 没办法 heißt „da ist nichts zu machen“.",
+          "cue": "Ausweg, Lösung"
+        },
+        {
+          "words": [
+            "方法|fang1 fa3"
+          ],
+          "text": "Die Art, wie man etwas macht: 这个学习方法很好。",
+          "cue": "Methode, Vorgehen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Lena erklärt, wie sie jeden Abend Zeichen lernt.",
+          "answer": "方法|fang1 fa3",
+          "wrong": [
+            "办法|ban4 fa3"
+          ]
+        },
+        {
+          "text": "Der Schlüssel ist weg, und niemand kann helfen: Da ist nichts zu machen.",
+          "answer": "办法|ban4 fa3",
+          "wrong": [
+            "方法|fang1 fa3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "klar-deutlich",
+      "de": "klar, deutlich",
+      "lines": [
+        {
+          "words": [
+            "清楚|qing1 chu5"
+          ],
+          "text": "Deutlich, genau: 老师说得很清楚。 我不清楚 heißt „weiß ich nicht genau“.",
+          "cue": "deutlich, genau"
+        },
+        {
+          "words": [
+            "明白|ming2 bai5"
+          ],
+          "text": "Verstanden, begriffen: 我明白了！ 我不明白 heißt „verstehe ich nicht“.",
+          "cue": "verstanden, begriffen"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Schrift an der Tafel ist zu klein, du siehst sie nicht genau.",
+          "answer": "清楚|qing1 chu5",
+          "wrong": [
+            "明白|ming2 bai5"
+          ]
+        },
+        {
+          "text": "Nach der dritten Erklärung hast du es endlich begriffen.",
+          "answer": "明白|ming2 bai5",
+          "wrong": [
+            "清楚|qing1 chu5"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -1606,19 +1714,153 @@
     },
     {
       "words": [
-        "像|xiang4",
-        "多|duo1",
-        "怎么|zen3 me5",
-        "怎么样|zen3 me5 yang4"
-      ],
-      "why": "Deutsches „wie“: 像 vergleicht (他像老师), 怎么 fragt nach der Art (怎么走？), 怎么样 nach dem Urteil, 多 vor Adjektiven „wie sehr“ (多高？)."
-    },
-    {
-      "words": [
         "脸|lian3",
         "面|mian4"
       ],
       "why": "Das Gesicht heißt 脸; 面 übt der Kurs als „Nudeln“ und „Seite“ (前面), „Gesicht“ steckt nur in Wörtern wie 见面."
+    },
+    {
+      "words": [
+        "国|guo2",
+        "国家|guo2 jia1"
+      ],
+      "why": "国家 heißt „Land, Staat“ als Wort allein (很多国家); 国 steht in Wörtern (中国, 外国, 回国)."
+    },
+    {
+      "words": [
+        "起|qi3",
+        "起床|qi3 chuang2",
+        "起来|qi3 lai2"
+      ],
+      "why": "起 heißt kurz „aufstehen“ (早上六点起) und „ab“ in 从 … 起; 起床 ist „aus dem Bett aufstehen“, 起来 auch „sich erheben“."
+    },
+    {
+      "words": [
+        "起|qi3",
+        "开始|kai1 shi3"
+      ],
+      "why": "起 steht für „ab, von … an“ in 从 … 起 (从明天起); „anfangen“ heißt 开始."
+    },
+    {
+      "words": [
+        "班|ban1",
+        "班级|ban1 ji2"
+      ],
+      "why": "班 sagt man im Alltag (我们班, 三班), 班级 förmlich und allgemein (每个班级)."
+    },
+    {
+      "words": [
+        "男生|nan2 sheng1",
+        "学生|xue2 sheng1",
+        "大学生|da4 xue2 sheng1",
+        "男孩儿|nan2 hai2 r5"
+      ],
+      "why": "学生 und 大学生 sagen nichts über das Geschlecht; 男生 ist ein Schüler oder Student. Für Jungen allgemein sagt man 男孩儿."
+    },
+    {
+      "words": [
+        "女生|nv3 sheng1",
+        "女孩儿|nv3 hai2 r5"
+      ],
+      "why": "女生 sagt man an Schule und Uni (我们班的女生), 女孩儿 für Mädchen allgemein."
+    },
+    {
+      "words": [
+        "字典|zi4 dian3",
+        "词典|ci2 dian3"
+      ],
+      "why": "字典 erklärt einzelne Zeichen, 词典 Wörter."
+    },
+    {
+      "words": [
+        "本子|ben3 zi5",
+        "笔记本|bi3 ji4 ben3"
+      ],
+      "why": "本子 ist ein Heft; 笔记本 ein Notizbuch und auch ein Laptop (笔记本电脑)."
+    },
+    {
+      "words": [
+        "像|xiang4",
+        "怎样|zen3 yang4",
+        "怎么|zen3 me5",
+        "怎么样|zen3 me5 yang4",
+        "多|duo1"
+      ],
+      "why": "Deutsches „wie“: 怎样 fragt wie 怎么 nach der Art (怎样写？), klingt aber förmlicher; 怎么样 fragt nach dem Urteil, 多 vor Adjektiven „wie sehr“ (多高？), 像 vergleicht (他像老师)."
+    },
+    {
+      "words": [
+        "句|ju4",
+        "句子|ju4 zi5"
+      ],
+      "why": "句子 ist der Satz (这个句子); 句 zählt Sätze (一句话) und steht in 第一句."
+    },
+    {
+      "words": [
+        "遍|bian4",
+        "回|hui2"
+      ],
+      "why": "回 zählt umgangssprachlich Male wie 次 (去过两回); 遍 heißt „einmal ganz, von Anfang bis Ende“ (读三遍)."
+    },
+    {
+      "words": [
+        "到处|dao4 chu4",
+        "遍|bian4"
+      ],
+      "why": "遍 übt der Kurs als Zählwort „Mal, von Anfang bis Ende“ (读三遍); „überall“ heißt 到处."
+    },
+    {
+      "words": [
+        "声音|sheng1 yin1",
+        "声|sheng1"
+      ],
+      "why": "声音 ist die Stimme oder ein Geräusch (声音很大); 声 steht in Wörtern (大声) und zählt Rufe (说一声)."
+    },
+    {
+      "words": [
+        "声|sheng1",
+        "根据|gen1 ju4"
+      ],
+      "why": "Deutsches „laut“ mit zwei Bedeutungen: 根据 heißt „laut, gemäß“ (根据天气); 声 ist ein Laut, „laut sprechen“ heißt 大声说."
+    },
+    {
+      "words": [
+        "懂|dong3",
+        "明白|ming2 bai5",
+        "了解|liao3 jie3"
+      ],
+      "why": "懂 heißt „verstehen“ bei Sprache und Inhalt (听懂); 明白 „begreifen, kapiert haben“ (我明白了); 了解 „genau kennen, sich auskennen“ (了解中国)."
+    },
+    {
+      "words": [
+        "晴|qing2",
+        "明白|ming2 bai5",
+        "清楚|qing1 chu5"
+      ],
+      "why": "Deutsches „klar“: 晴 heißt „sonnig, klar“ beim Wetter (晴天); 清楚 und 明白 heißen „klar, deutlich“ (Gruppe „klar, deutlich“)."
+    },
+    {
+      "words": [
+        "初中|chu1 zhong1",
+        "中学|zhong1 xue2"
+      ],
+      "why": "中学 ist die Mittelschule allgemein; 初中 ihre ersten drei Jahre (Klasse 7 bis 9), danach kommt 高中."
+    },
+    {
+      "words": [
+        "住|zhu4",
+        "节|jie2"
+      ],
+      "why": "Deutsches „fest“ mit zwei Bedeutungen: 住 hinter dem Verb heißt „fest“ (记住); 节 ist ein Fest und zählt Unterrichtsstunden (一节课)."
+    },
+    {
+      "words": [
+        "为了|wei4 le5",
+        "为|wei4",
+        "给|gei3",
+        "对|dui4"
+      ],
+      "why": "为了 heißt „um zu“ und nennt ein Ziel (为了学好汉语); 为 „für, zugunsten“ (为你高兴), 给 nennt, wer etwas bekommt, 对 „für“ bei Wirkungen (对身体好)."
     }
   ],
   "examples": {
@@ -1682,6 +1924,12 @@
     "他看起来很年轻。": "Er sieht sehr jung aus.",
     "这个杯子太小了。": "Diese Tasse ist zu klein.",
     "姐姐比她男朋友矮很多。": "Die Schwester ist viel kleiner als ihr Freund.",
-    "这个礼物我不能收。": "Dieses Geschenk kann ich nicht annehmen."
+    "这个礼物我不能收。": "Dieses Geschenk kann ich nicht annehmen.",
+    "他今天来了三次。": "Er war heute dreimal hier.",
+    "这个课文我读了三遍。": "Diesen Text habe ich dreimal gelesen.",
+    "我有办法了！": "Ich weiß, wie es geht!",
+    "这个学习方法很好。": "Diese Lernmethode ist sehr gut.",
+    "老师说得很清楚。": "Die Lehrerin erklärt es sehr deutlich.",
+    "我明白了！": "Jetzt verstehe ich!"
   }
 }

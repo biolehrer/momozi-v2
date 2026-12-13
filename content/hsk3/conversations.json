@@ -4870,6 +4870,805 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-cv08",
+      "title": "Zu spät zurück",
+      "scene": "Lena bringt zwei Wörterbücher in die Bibliothek zurück. Sie sind schon lange überfällig.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "laoshi": {
+          "name": "老师",
+          "de": "Bibliothekar",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv08-01",
+          "who": "laoshi",
+          "zh": "你好。这两本词典，你借了多久了？",
+          "words": [
+            "你好|ni3 hao3",
+            "这|zhe4",
+            "两|liang3",
+            "本|ben3",
+            "词典|ci2 dian3",
+            "你|ni3",
+            "借|jie4",
+            "了|le5",
+            "多|duo1",
+            "久|jiu3",
+            "了|le5"
+          ],
+          "spoken": "ni2 hao3 . zhe4/liang2/ben3/ci2 dian3 , ni3/jie4/le5/duo1/jiu3/le5 ?",
+          "de": "Hallo. Wie lange hast du diese beiden Wörterbücher schon?",
+          "lit": "Hallo. Diese zwei Wörterbücher, wie lange hast du sie schon ausgeliehen?"
+        },
+        {
+          "id": "h3-cv08-02",
+          "who": "lena",
+          "zh": "三个月了。对不起，早就该还了。",
+          "words": [
+            "三|san1",
+            "个|ge4",
+            "月|yue4",
+            "了|le5",
+            "对不起|dui4 bu5 qi3",
+            "早|zao3",
+            "就|jiu4",
+            "该|gai1",
+            "还|huan2",
+            "了|le5"
+          ],
+          "spoken": "san1/ge5/yue4/le5 . dui4 bu5 qi3 , zao3/jiu4/gai1/huan2/le5 .",
+          "de": "Seit drei Monaten. Entschuldigung, sie hätten längst zurückgemusst.",
+          "lit": "Drei Monate. Entschuldigung, sie hätten schon längst zurückgegeben werden sollen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "三个月了。我还想再借一年。",
+                "words": [
+                  "三|san1",
+                  "个|ge4",
+                  "月|yue4",
+                  "了|le5",
+                  "我|wo3",
+                  "还|hai2",
+                  "想|xiang3",
+                  "再|zai4",
+                  "借|jie4",
+                  "一|yi1",
+                  "年|nian2"
+                ],
+                "spoken": "san1/ge5/yue4/le5 . wo3/hai2/xiang3/zai4/jie4/yi4/nian2 .",
+                "de": "Seit drei Monaten. Ich möchte sie noch ein Jahr behalten.",
+                "why": "Du bringst sie gerade zurück, und sie sind schon überfällig."
+              },
+              {
+                "zh": "我没借过词典。",
+                "words": [
+                  "我|wo3",
+                  "没|mei2",
+                  "借|jie4",
+                  "过|guo5",
+                  "词典|ci2 dian3"
+                ],
+                "spoken": "wo3/mei2/jie4/guo5/ci2 dian3 .",
+                "de": "Ich habe nie Wörterbücher ausgeliehen.",
+                "why": "Du hast sie ausgeliehen und bringst sie gerade zurück."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv08-03",
+          "who": "laoshi",
+          "zh": "三个月？词典只能借一个月，你不知道吗？",
+          "words": [
+            "三|san1",
+            "个|ge4",
+            "月|yue4",
+            "词典|ci2 dian3",
+            "只能|zhi3 neng2",
+            "借|jie4",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "你|ni3",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "吗|ma5"
+          ],
+          "spoken": "san1/ge5/yue4 ? ci2 dian2/zhi3 neng2/jie4/yi2/ge5/yue4 , ni3/bu4/zhi1 dao4/ma5 ?",
+          "de": "Drei Monate? Wörterbücher darf man nur einen Monat ausleihen, weißt du das nicht?",
+          "lit": "Drei Monate? Wörterbücher kann man nur einen Monat ausleihen, weißt du das nicht?"
+        },
+        {
+          "id": "h3-cv08-04",
+          "who": "lena",
+          "zh": "我知道。可是七月我去了青岛，词典也带去了。",
+          "words": [
+            "我|wo3",
+            "知道|zhi1 dao4",
+            "可是|ke3 shi4",
+            "七|qi1",
+            "月|yue4",
+            "我|wo3",
+            "去|qu4",
+            "了|le5",
+            "青岛|qing1 dao3",
+            "词典|ci2 dian3",
+            "也|ye3",
+            "带|dai4",
+            "去|qu4",
+            "了|le5"
+          ],
+          "spoken": "wo3/zhi1 dao4 . ke3 shi4/qi1/yue4/wo3/qu4/le5/qing1 dao3 , ci2 dian2/ye3/dai4/qu4/le5 .",
+          "de": "Doch. Aber im Juli war ich in Qingdao, und die Wörterbücher hatte ich dabei.",
+          "lit": "Ich weiß. Aber im Juli bin ich nach Qingdao gefahren, die Wörterbücher habe ich auch mitgenommen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我不知道。我以为能借一年。",
+                "words": [
+                  "我|wo3",
+                  "不|bu4",
+                  "知道|zhi1 dao4",
+                  "我|wo3",
+                  "以为|yi3 wei2",
+                  "能|neng2",
+                  "借|jie4",
+                  "一|yi1",
+                  "年|nian2"
+                ],
+                "spoken": "wo3/bu4/zhi1 dao4 . wo2/yi3 wei2/neng2/jie4/yi4/nian2 .",
+                "de": "Nein. Ich dachte, man darf sie ein Jahr behalten.",
+                "why": "Lena wusste es und erklärt gleich, warum es so lange gedauert hat."
+              },
+              {
+                "zh": "我知道。可是七月图书馆没有人。",
+                "words": [
+                  "我|wo3",
+                  "知道|zhi1 dao4",
+                  "可是|ke3 shi4",
+                  "七|qi1",
+                  "月|yue4",
+                  "图书馆|tu2 shu1 guan3",
+                  "没有|mei2 you3",
+                  "人|ren2"
+                ],
+                "spoken": "wo3/zhi1 dao4 . ke3 shi4/qi1/yue4/tu2 shu1 guan3/mei2 you3/ren2 .",
+                "de": "Doch. Aber im Juli war niemand in der Bibliothek.",
+                "why": "Lena war im Juli gar nicht in Peking, sondern in Qingdao."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv08-05",
+          "who": "laoshi",
+          "zh": "那八月呢？",
+          "words": [
+            "那|na4",
+            "八|ba1",
+            "月|yue4",
+            "呢|ne5"
+          ],
+          "spoken": "na4/ba1/yue4/ne5 ?",
+          "de": "Und im August?"
+        },
+        {
+          "id": "h3-cv08-06",
+          "who": "lena",
+          "zh": "八月我朋友的姐姐结婚，我每天都很忙。",
+          "words": [
+            "八|ba1",
+            "月|yue4",
+            "我|wo3",
+            "朋友|peng2 you5",
+            "的|de5",
+            "姐姐|jie3 jie5",
+            "结婚|jie2 hun1",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "很|hen3",
+            "忙|mang2"
+          ],
+          "spoken": "ba1/yue4/wo3/peng2 you5/de5/jie3 jie5/jie2 hun1 , wo2/mei3/tian1/dou1/hen3/mang2 .",
+          "de": "Im August hat die Schwester eines Freundes geheiratet, ich hatte jeden Tag viel zu tun.",
+          "lit": "Im August hat die ältere Schwester meines Freundes geheiratet, ich war jeden Tag sehr beschäftigt.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "八月我结婚了，我每天都很忙。",
+                "words": [
+                  "八|ba1",
+                  "月|yue4",
+                  "我|wo3",
+                  "结婚|jie2 hun1",
+                  "了|le5",
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "都|dou1",
+                  "很|hen3",
+                  "忙|mang2"
+                ],
+                "spoken": "ba1/yue4/wo3/jie2 hun1/le5 , wo2/mei3/tian1/dou1/hen3/mang2 .",
+                "de": "Im August habe ich geheiratet, ich hatte jeden Tag viel zu tun.",
+                "why": "Nicht Lena hat geheiratet, sondern Haorans Schwester."
+              },
+              {
+                "zh": "八月我在图书馆看书。",
+                "words": [
+                  "八|ba1",
+                  "月|yue4",
+                  "我|wo3",
+                  "在|zai4",
+                  "图书馆|tu2 shu1 guan3",
+                  "看|kan4",
+                  "书|shu1"
+                ],
+                "spoken": "ba1/yue4/wo3/zai4/tu2 shu1 guan3/kan4/shu1 .",
+                "de": "Im August habe ich in der Bibliothek gelesen.",
+                "why": "Dann hätte Lena die Wörterbücher gleich zurückbringen können."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv08-07",
+          "who": "laoshi",
+          "zh": "结婚的不是你朋友的姐姐吗？你忙什么？",
+          "words": [
+            "结婚|jie2 hun1",
+            "的|de5",
+            "不|bu4",
+            "是|shi4",
+            "你|ni3",
+            "朋友|peng2 you5",
+            "的|de5",
+            "姐姐|jie3 jie5",
+            "吗|ma5",
+            "你|ni3",
+            "忙|mang2",
+            "什么|shen2 me5"
+          ],
+          "spoken": "jie2 hun1/de5/bu2/shi4/ni3/peng2 you5/de5/jie3 jie5/ma5 ? ni3/mang2/shen2 me5 ?",
+          "de": "Es hat doch die Schwester deines Freundes geheiratet. Womit warst du denn beschäftigt?",
+          "lit": "Die heiratet, ist das nicht die ältere Schwester deines Freundes? Womit bist du beschäftigt?"
+        },
+        {
+          "id": "h3-cv08-08",
+          "who": "lena",
+          "zh": "我的好朋友要表演节目，我每天帮她准备。",
+          "words": [
+            "我|wo3",
+            "的|de5",
+            "好|hao3",
+            "朋友|peng2 you5",
+            "要|yao4",
+            "表演|biao3 yan3",
+            "节目|jie2 mu4",
+            "我|wo3",
+            "每|mei3",
+            "天|tian1",
+            "帮|bang1",
+            "她|ta1",
+            "准备|zhun3 bei4"
+          ],
+          "spoken": "wo3/de5/hao3/peng2 you5/yao4/biao2 yan3/jie2 mu4 , wo2/mei3/tian1/bang1/ta1/zhun3 bei4 .",
+          "de": "Meine beste Freundin hatte einen Auftritt, und ich habe ihr jeden Tag bei der Vorbereitung geholfen.",
+          "lit": "Meine gute Freundin wollte eine Nummer aufführen, ich habe ihr jeden Tag beim Vorbereiten geholfen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "我每天在家睡觉。",
+                "words": [
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "在|zai4",
+                  "家|jia1",
+                  "睡觉|shui4 jiao4"
+                ],
+                "spoken": "wo2/mei3/tian1/zai4/jia1/shui4 jiao4 .",
+                "de": "Ich habe jeden Tag zu Hause geschlafen.",
+                "why": "Damit erklärt Lena nicht, warum sie so beschäftigt war."
+              },
+              {
+                "zh": "我每天跟浩然去旅游。",
+                "words": [
+                  "我|wo3",
+                  "每|mei3",
+                  "天|tian1",
+                  "跟|gen1",
+                  "浩然|hao4 ran2",
+                  "去|qu4",
+                  "旅游|lv3 you2"
+                ],
+                "spoken": "wo2/mei3/tian1/gen1/hao4 ran2/qu4/lv3 you2 .",
+                "de": "Ich bin jeden Tag mit Haoran verreist.",
+                "why": "Im August war die Hochzeit, gereist ist Lena im Juli."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv08-09",
+          "who": "laoshi",
+          "zh": "好吧。可是从今天起，你一个月不能借书。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "可是|ke3 shi4",
+            "从|cong2",
+            "今天|jin1 tian1",
+            "起|qi3",
+            "你|ni3",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "不|bu4",
+            "能|neng2",
+            "借|jie4",
+            "书|shu1"
+          ],
+          "spoken": "hao3/ba5 . ke3 shi4/cong2/jin1 tian1/qi3 , ni3/yi2/ge5/yue4/bu4/neng2/jie4/shu1 .",
+          "de": "Na gut. Aber ab heute darfst du einen Monat lang keine Bücher ausleihen.",
+          "lit": "Na gut. Aber ab heute kannst du einen Monat keine Bücher ausleihen."
+        },
+        {
+          "id": "h3-cv08-10",
+          "who": "lena",
+          "zh": "一个月？那我怎样学汉语？我不能没有词典啊！",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "那|na4",
+            "我|wo3",
+            "怎样|zen3 yang4",
+            "学|xue2",
+            "汉语|han4 yu3",
+            "我|wo3",
+            "不|bu4",
+            "能|neng2",
+            "没有|mei2 you3",
+            "词典|ci2 dian3",
+            "啊|a5"
+          ],
+          "spoken": "yi2/ge5/yue4 ? na4/wo2/zen3 yang4/xue2/han4 yu3 ? wo3/bu4/neng2/mei2 you3/ci2 dian3/a5 !",
+          "de": "Einen Monat? Wie soll ich dann Chinesisch lernen? Ohne Wörterbuch geht es doch nicht!",
+          "lit": "Einen Monat? Wie lerne ich dann Chinesisch? Ich kann doch nicht ohne Wörterbuch sein!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "一个月？太好了，我不想学汉语了。",
+                "words": [
+                  "一|yi1",
+                  "个|ge4",
+                  "月|yue4",
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "我|wo3",
+                  "不|bu4",
+                  "想|xiang3",
+                  "学|xue2",
+                  "汉语|han4 yu3",
+                  "了|le5"
+                ],
+                "spoken": "yi2/ge5/yue4 ? tai4/hao3/le5 , wo3/bu4/xiang3/xue2/han4 yu3/le5 .",
+                "de": "Einen Monat? Wunderbar, ich will sowieso kein Chinesisch mehr lernen.",
+                "why": "Lena lernt gern Chinesisch und braucht die Wörterbücher."
+              },
+              {
+                "zh": "一个月？那我明天再还词典。",
+                "words": [
+                  "一|yi1",
+                  "个|ge4",
+                  "月|yue4",
+                  "那|na4",
+                  "我|wo3",
+                  "明天|ming2 tian1",
+                  "再|zai4",
+                  "还|huan2",
+                  "词典|ci2 dian3"
+                ],
+                "spoken": "yi2/ge5/yue4 ? na4/wo3/ming2 tian1/zai4/huan2/ci2 dian3 .",
+                "de": "Einen Monat? Dann bringe ich die Wörterbücher morgen zurück.",
+                "why": "Die Wörterbücher gibt Lena gerade zurück."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv08-11",
+          "who": "laoshi",
+          "zh": "你可以用手机查。",
+          "words": [
+            "你|ni3",
+            "可以|ke3 yi3",
+            "用|yong4",
+            "手机|shou3 ji1",
+            "查|cha2"
+          ],
+          "spoken": "ni2/ke2 yi3/yong4/shou3 ji1/cha2 .",
+          "de": "Du kannst auf dem Handy nachschlagen."
+        },
+        {
+          "id": "h3-cv08-12",
+          "who": "lena",
+          "zh": "手机上的词典没有这两本有用。我还想借，好吗？",
+          "words": [
+            "手机|shou3 ji1",
+            "上|shang4",
+            "的|de5",
+            "词典|ci2 dian3",
+            "没有|mei2 you3",
+            "这|zhe4",
+            "两|liang3",
+            "本|ben3",
+            "有用|you3 yong4",
+            "我|wo3",
+            "还|hai2",
+            "想|xiang3",
+            "借|jie4",
+            "好|hao3",
+            "吗|ma5"
+          ],
+          "spoken": "shou3 ji1/shang5/de5/ci2 dian3/mei2 you3/zhe4/liang2/ben2/you3 yong4 . wo3/hai2/xiang3/jie4 , hao3/ma5 ?",
+          "de": "Die Wörterbücher auf dem Handy sind nicht so nützlich wie diese beiden. Darf ich sie noch mal ausleihen?",
+          "lit": "Die Wörterbücher auf dem Handy sind nicht so nützlich wie diese zwei. Ich möchte sie noch ausleihen, geht das?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "手机上的词典比这两本有用。",
+                "words": [
+                  "手机|shou3 ji1",
+                  "上|shang4",
+                  "的|de5",
+                  "词典|ci2 dian3",
+                  "比|bi3",
+                  "这|zhe4",
+                  "两|liang3",
+                  "本|ben3",
+                  "有用|you3 yong4"
+                ],
+                "spoken": "shou3 ji1/shang5/de5/ci2 dian2/bi3/zhe4/liang2/ben2/you3 yong4 .",
+                "de": "Die Wörterbücher auf dem Handy sind nützlicher als diese beiden.",
+                "why": "Lena will die Wörterbücher aus der Bibliothek doch behalten."
+              },
+              {
+                "zh": "我没有手机。",
+                "words": [
+                  "我|wo3",
+                  "没有|mei2 you3",
+                  "手机|shou3 ji1"
+                ],
+                "spoken": "wo3/mei2 you2/shou3 ji1 .",
+                "de": "Ich habe kein Handy.",
+                "why": "Lena hat ein Handy und schlägt sonst auch darauf nach."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv08-13",
+          "who": "laoshi",
+          "zh": "你跟我说了半天，一个字也没查。你还要词典吗？",
+          "words": [
+            "你|ni3",
+            "跟|gen1",
+            "我|wo3",
+            "说|shuo1",
+            "了|le5",
+            "半天|ban4 tian1",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "没|mei2",
+            "查|cha2",
+            "你|ni3",
+            "还|hai2",
+            "要|yao4",
+            "词典|ci2 dian3",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/gen1/wo3/shuo1/le5/ban4 tian1 , yi2/ge5/zi4/ye3/mei2/cha2 . ni3/hai2/yao4/ci2 dian3/ma5 ?",
+          "de": "Du hast so lange mit mir geredet und kein einziges Wort nachgeschlagen. Brauchst du da noch ein Wörterbuch?",
+          "lit": "Du hast mit mir einen halben Tag geredet und kein einziges Zeichen nachgeschlagen. Willst du noch Wörterbücher?"
+        },
+        {
+          "id": "h3-cv08-14",
+          "who": "lena",
+          "zh": "真的！我一个字也没查。那一个月不借，也没关系。",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "我|wo3",
+            "一|yi1",
+            "个|ge4",
+            "字|zi4",
+            "也|ye3",
+            "没|mei2",
+            "查|cha2",
+            "那|na4",
+            "一|yi1",
+            "个|ge4",
+            "月|yue4",
+            "不|bu4",
+            "借|jie4",
+            "也|ye3",
+            "没关系|mei2 guan1 xi5"
+          ],
+          "spoken": "zhen1/de5 ! wo3/yi2/ge5/zi4/ye3/mei2/cha2 . na4/yi2/ge5/yue4/bu2/jie4 , ye3/mei2 guan1 xi5 .",
+          "de": "Stimmt! Ich habe kein einziges Wort nachgeschlagen. Dann macht ein Monat ohne Ausleihen auch nichts.",
+          "lit": "Wirklich! Ich habe kein einziges Zeichen nachgeschlagen. Dann einen Monat nicht ausleihen, macht auch nichts.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "真的！那我先查一下词典。",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "那|na4",
+                  "我|wo3",
+                  "先|xian1",
+                  "查|cha2",
+                  "一下|yi2 xia4",
+                  "词典|ci2 dian3"
+                ],
+                "spoken": "zhen1/de5 ! na4/wo3/xian1/cha2/yi2 xia4/ci2 dian3 .",
+                "de": "Stimmt! Dann schlage ich erst mal im Wörterbuch nach.",
+                "why": "Lena hat gerade gemerkt, dass sie ohne Wörterbuch zurechtkommt."
+              },
+              {
+                "zh": "真的！那我借三个月吧。",
+                "words": [
+                  "真|zhen1",
+                  "的|de5",
+                  "那|na4",
+                  "我|wo3",
+                  "借|jie4",
+                  "三|san1",
+                  "个|ge4",
+                  "月|yue4",
+                  "吧|ba5"
+                ],
+                "spoken": "zhen1/de5 ! na4/wo3/jie4/san1/ge5/yue4/ba5 .",
+                "de": "Stimmt! Dann leihe ich sie drei Monate aus.",
+                "why": "Lena darf einen Monat nichts ausleihen, und sie braucht die Wörterbücher gar nicht."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie lange hat Lena die Wörterbücher schon?",
+          "options": [
+            "seit drei Monaten",
+            "seit einem Monat",
+            "seit einem Jahr"
+          ],
+          "answer": 0,
+          "at": "h3-cv08-02"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv08-01",
+            "h3-cv08-03",
+            "h3-cv08-09",
+            "h3-cv08-13"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv08-01",
+          "gap": 4,
+          "wrong": [
+            "图书馆|tu2 shu1 guan3",
+            "老师|lao3 shi1"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv08-03",
+          "at": "h3-cv08-08",
+          "q": {
+            "id": "h3-cv08-q1",
+            "zh": "丽娜为什么这么晚才还词典？",
+            "words": [
+              "丽娜|li4 na4",
+              "为什么|wei4 shen2 me5",
+              "这么|zhe4 me5",
+              "晚|wan3",
+              "才|cai2",
+              "还|hai2",
+              "词典|ci2 dian3"
+            ],
+            "spoken": "li4 na4/wei4 shen2 me5/zhe4 me5/wan3/cai2/hai2/ci2 dian3 ?",
+            "de": "Warum bringt Lena die Wörterbücher so spät zurück?"
+          },
+          "options": [
+            {
+              "id": "h3-cv08-q1a",
+              "zh": "七月她去了青岛，八月她每天都很忙。",
+              "words": [
+                "七|qi1",
+                "月|yue4",
+                "她|ta1",
+                "去|qu4",
+                "了|le5",
+                "青岛|qing1 dao3",
+                "八|ba1",
+                "月|yue4",
+                "她|ta1",
+                "每|mei3",
+                "天|tian1",
+                "都|dou1",
+                "很|hen3",
+                "忙|mang2"
+              ],
+              "spoken": "qi1/yue4/ta1/qu4/le5/qing1 dao3 , ba1/yue4/ta1/mei3/tian1/dou1/hen3/mang2 .",
+              "de": "Im Juli war sie in Qingdao, im August hatte sie jeden Tag viel zu tun."
+            },
+            {
+              "id": "h3-cv08-q1b",
+              "zh": "她的词典丢了，她找了很久。",
+              "words": [
+                "她|ta1",
+                "的|de5",
+                "词典|ci2 dian3",
+                "丢|diu1",
+                "了|le5",
+                "她|ta1",
+                "找|zhao3",
+                "了|le5",
+                "很|hen3",
+                "久|jiu3"
+              ],
+              "spoken": "ta1/de5/ci2 dian3/diu1/le5 , ta1/zhao3/le5/hen2/jiu3 .",
+              "de": "Ihre Wörterbücher waren weg, und sie hat lange gesucht."
+            },
+            {
+              "id": "h3-cv08-q1c",
+              "zh": "她不知道词典只能借一个月。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "知道|zhi1 dao4",
+                "词典|ci2 dian3",
+                "只能|zhi3 neng2",
+                "借|jie4",
+                "一|yi1",
+                "个|ge4",
+                "月|yue4"
+              ],
+              "spoken": "ta1/bu4/zhi1 dao4/ci2 dian2/zhi3 neng2/jie4/yi2/ge5/yue4 .",
+              "de": "Sie wusste nicht, dass man Wörterbücher nur einen Monat ausleihen darf."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was darf Lena ab heute nicht?",
+          "options": [
+            "einen Monat lang Bücher ausleihen",
+            "in die Bibliothek kommen",
+            "auf dem Handy nachschlagen"
+          ],
+          "answer": 0,
+          "at": "h3-cv08-09"
+        },
+        {
+          "type": "who",
+          "line": "h3-cv08-11"
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv08-13",
+          "at": "h3-cv08-14",
+          "q": {
+            "id": "h3-cv08-q2",
+            "zh": "丽娜最后发现了什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "最后|zui4 hou4",
+              "发现|fa1 xian4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/zui4 hou4/fa1 xian4/le5/shen2 me5 ?",
+            "de": "Was merkt Lena am Ende?"
+          },
+          "options": [
+            {
+              "id": "h3-cv08-q2a",
+              "zh": "她跟老师说了半天，一个字也没查。",
+              "words": [
+                "她|ta1",
+                "跟|gen1",
+                "老师|lao3 shi1",
+                "说|shuo1",
+                "了|le5",
+                "半天|ban4 tian1",
+                "一|yi1",
+                "个|ge4",
+                "字|zi4",
+                "也|ye3",
+                "没|mei2",
+                "查|cha2"
+              ],
+              "spoken": "ta1/gen1/lao3 shi1/shuo1/le5/ban4 tian1 , yi2/ge5/zi4/ye3/mei2/cha2 .",
+              "de": "Sie hat lange mit dem Bibliothekar geredet und kein einziges Wort nachgeschlagen."
+            },
+            {
+              "id": "h3-cv08-q2b",
+              "zh": "手机上的词典很有用。",
+              "words": [
+                "手机|shou3 ji1",
+                "上|shang4",
+                "的|de5",
+                "词典|ci2 dian3",
+                "很|hen3",
+                "有用|you3 yong4"
+              ],
+              "spoken": "shou3 ji1/shang5/de5/ci2 dian2/hen2/you3 yong4 .",
+              "de": "Die Wörterbücher auf dem Handy sind sehr nützlich."
+            },
+            {
+              "id": "h3-cv08-q2c",
+              "zh": "图书馆的词典都借完了。",
+              "words": [
+                "图书馆|tu2 shu1 guan3",
+                "的|de5",
+                "词典|ci2 dian3",
+                "都|dou1",
+                "借|jie4",
+                "完|wan2",
+                "了|le5"
+              ],
+              "spoken": "tu2 shu1 guan3/de5/ci2 dian3/dou1/jie4/wan2/le5 .",
+              "de": "Die Wörterbücher der Bibliothek sind alle ausgeliehen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv08-12",
+            "h3-cv08-13",
+            "h3-cv08-14"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "词典|ci2 dian3",
+            "借|jie4",
+            "查|cha2",
+            "有用|you3 yong4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
