@@ -259,3 +259,7 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Ein großes neues Sofa hat Haoran im Netz gekauft, ein älteres kam von Xinyis Eltern. Das alte schenken die beiden den neuen Nachbarn. Haoran duscht gern abends und hat einer der beiden seinen alten Computer geschenkt.
 - Über ihnen im 六层 zieht eine Familie ein: 王叔叔 und 李阿姨, auf Deutsch Herr Wang und Frau Li (weder Lenas Lehrer noch Pauls Kollegin), ein Ehepaar mit einem kleinen Kind und einer Katze. Frau Li ist sehr herzlich und schenkt den beiden einen selbst gebackenen Kuchen. Das Kind sagt zu Lena 阿姨 statt 姐姐, wie Kinder sonst junge Frauen nennen; daran knüpft die Geschichte „Tante Lena“ an.
 - Lena und Xinyi reden die Nachbarn mit 叔叔 und 阿姨 an, wie man Ältere aus der Nachbarschaft anspricht.
+- Rolle 2 (Mai): Lena eröffnet ein Konto und bekommt eine chinesische Bankkarte, Xinyi hilft ihr dabei. Danach kauft Lena ein gebrauchtes Fahrrad. Xinyi fährt jeden Tag mit dem Rad zur Uni, Paul jeden Tag mit dem Auto ins Krankenhaus.
+- Rund um die Wohnanlage: Die Uni liegt südlich der Wohnanlage, dazwischen erst der Supermarkt, dann die Bank; die U-Bahn-Station liegt südöstlich. Auf dem Weg zur Uni kommt man an zwei Kreuzungen vorbei. Zur Bank geht man zu Fuß, Bus oder Taxi braucht man nicht.
+- Lenas Rad ist eines Tages vor dem Supermarkt verschwunden. Wer es genommen hat, erzählt erst die Geschichte nach Lektion 8 (laut Struktur-Entwurf hat Haoran es geliehen, weil seines kaputt war).
+- Herr Wang (王叔叔) kommt aus dem Nordosten Chinas (东北).

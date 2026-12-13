@@ -118,6 +118,12 @@
       "hide": [0, 1]
     },
     {
+      "char": "初",
+      "part": "衤",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
       "char": "加",
       "part": "口",
       "place": "right",
@@ -374,6 +380,86 @@
       "hide": [0, 1, 2]
     },
     {
+      "char": "往",
+      "part": "彳",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "很",
+      "part": "彳",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "noMeaning": true,
+      "forms": {
+        "钅": "银",
+        "⻊": "跟",
+        "目": "眼",
+        "木": "根"
+      }
+    },
+    {
+      "char": "得",
+      "part": "彳",
+      "place": "left",
+      "hide": [0, 1, 2],
+      "noMeaning": true
+    },
+    {
+      "char": "忘",
+      "part": "心",
+      "place": "bottom",
+      "hide": [3, 4, 5, 6]
+    },
+    {
+      "char": "怎",
+      "part": "心",
+      "place": "bottom",
+      "hide": [5, 6, 7, 8]
+    },
+    {
+      "char": "思",
+      "part": "心",
+      "place": "bottom",
+      "hide": [5, 6, 7, 8]
+    },
+    {
+      "char": "急",
+      "part": "心",
+      "place": "bottom",
+      "hide": [5, 6, 7, 8]
+    },
+    {
+      "char": "息",
+      "part": "心",
+      "place": "bottom",
+      "hide": [6, 7, 8, 9]
+    },
+    {
+      "char": "您",
+      "part": "心",
+      "place": "bottom",
+      "hide": [7, 8, 9, 10]
+    },
+    {
+      "char": "想",
+      "part": "心",
+      "place": "bottom",
+      "hide": [9, 10, 11, 12]
+    },
+    {
+      "char": "意",
+      "part": "心",
+      "place": "bottom",
+      "hide": [9, 10, 11, 12]
+    },
+    {
+      "char": "感",
+      "part": "心",
+      "place": "bottom",
+      "hide": [9, 10, 11, 12]
+    },
+    {
       "char": "打",
       "part": "扌",
       "place": "left",
@@ -443,7 +529,8 @@
       "place": "left",
       "hide": [0, 1, 2],
       "forms": {
-        "讠": "诗"
+        "讠": "诗",
+        "彳": "待"
       }
     },
     {
@@ -556,7 +643,8 @@
       "forms": {
         "钅": "银",
         "⻊": "跟",
-        "目": "眼"
+        "目": "眼",
+        "彳": "很"
       }
     },
     {
@@ -819,6 +907,51 @@
       "noMeaning": true
     },
     {
+      "char": "行",
+      "part": "彳",
+      "place": "left",
+      "hide": [0, 1, 2]
+    },
+    {
+      "char": "衫",
+      "part": "衤",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "衬",
+      "part": "衤",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4],
+      "forms": {
+        "木": "村",
+        "日": "时",
+        "亻": "付"
+      }
+    },
+    {
+      "char": "被",
+      "part": "衤",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4],
+      "forms": {
+        "土": "坡",
+        "扌": "披"
+      }
+    },
+    {
+      "char": "裙",
+      "part": "衤",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
+      "char": "裤",
+      "part": "衤",
+      "place": "left",
+      "hide": [0, 1, 2, 3, 4]
+    },
+    {
       "char": "议",
       "part": "讠",
       "place": "left",
@@ -869,7 +1002,8 @@
       "forms": {
         "⻊": "跟",
         "目": "眼",
-        "木": "根"
+        "木": "根",
+        "彳": "很"
       }
     },
     {
