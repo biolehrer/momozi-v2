@@ -1,0 +1,441 @@
+{
+  "level": 3,
+  "stories": [
+    {
+      "id": "h3-st01",
+      "title": "Tante Lena",
+      "scene": "Der kleine Sohn der neuen Nachbarn sagt zu Xinyi „große Schwester“. Und zu Lena?",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st01-01",
+          "zh": "六层的新邻居有一个四岁的儿子，特别可爱。",
+          "words": [
+            "六|liu4",
+            "层|ceng2",
+            "的|de5",
+            "新|xin1",
+            "邻居|lin2 ju1",
+            "有|you3",
+            "一|yi1",
+            "个|ge4",
+            "四|si4",
+            "岁|sui4",
+            "的|de5",
+            "儿子|er2 zi5",
+            "特别|te4 bie2",
+            "可爱|ke3 ai4"
+          ],
+          "spoken": "liu4/ceng2/de5/xin1/lin2 ju1/you3/yi2/ge5/si4/sui4/de5/er2 zi5 , te4 bie2/ke3 ai4 .",
+          "de": "Die neuen Nachbarn im fünften Stock haben einen vierjährigen Sohn. Er ist besonders süß.",
+          "lit": "Die neuen Nachbarn im 6. Geschoss haben einen vierjährigen Sohn, besonders süß."
+        },
+        {
+          "id": "h3-st01-02",
+          "zh": "他一看见欣怡就叫她姐姐，一看见丽娜就叫她阿姨。",
+          "words": [
+            "他|ta1",
+            "一|yi1",
+            "看见|kan4 jian4",
+            "欣怡|xin1 yi2",
+            "就|jiu4",
+            "叫|jiao4",
+            "她|ta1",
+            "姐姐|jie3 jie5",
+            "一|yi1",
+            "看见|kan4 jian4",
+            "丽娜|li4 na4",
+            "就|jiu4",
+            "叫|jiao4",
+            "她|ta1",
+            "阿姨|a1 yi2"
+          ],
+          "spoken": "ta1/yi2/kan4 jian4/xin1 yi2/jiu4/jiao4/ta1/jie3 jie5 , yi2/kan4 jian4/li4 na4/jiu4/jiao4/ta1/a1 yi2 .",
+          "de": "Sobald er Xinyi sieht, nennt er sie „große Schwester“, sobald er Lena sieht, „Tante“.",
+          "note": "Zu jungen Frauen sagen Kinder meist 姐姐, 阿姨 eher zu Frauen im Alter ihrer Eltern."
+        },
+        {
+          "id": "h3-st01-03",
+          "zh": "欣怡觉得挺好玩儿的，丽娜不这样觉得。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "觉得|jue2 de5",
+            "挺|ting3",
+            "好玩儿|hao3 wan2 r5",
+            "的|de5",
+            "丽娜|li4 na4",
+            "不|bu4",
+            "这样|zhe4 yang4",
+            "觉得|jue2 de5"
+          ],
+          "spoken": "xin1 yi2/jue2 de5/ting2/hao3 wan2 r5/de5 , li4 na4/bu2/zhe4 yang4/jue2 de5 .",
+          "de": "Xinyi findet das ziemlich lustig, Lena nicht.",
+          "lit": "Xinyi findet es ziemlich lustig, Lena sieht das nicht so."
+        },
+        {
+          "id": "h3-st01-04",
+          "para": true,
+          "zh": "晚上，丽娜想了半天：欣怡的弟弟也叫丽娜姐姐啊！",
+          "words": [
+            "晚上|wan3 shang5",
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "了|le5",
+            "半天|ban4 tian1",
+            "欣怡|xin1 yi2",
+            "的|de5",
+            "弟弟|di4 di5",
+            "也|ye3",
+            "叫|jiao4",
+            "丽娜|li4 na4",
+            "姐姐|jie3 jie5",
+            "啊|a5"
+          ],
+          "spoken": "wan3 shang5 , li4 na4/xiang3/le5/ban4 tian1 : xin1 yi2/de5/di4 di5/ye3/jiao4/li4 na4/jie3 jie5/a5 !",
+          "de": "Am Abend denkt Lena eine ganze Weile nach: Xinyis kleiner Bruder nennt Lena doch auch „große Schwester“!",
+          "lit": "Am Abend denkt Lena eine ganze Weile nach: Xinyis kleiner Bruder nennt Lena auch „große Schwester“!"
+        },
+        {
+          "id": "h3-st01-05",
+          "zh": "她问欣怡为什么。欣怡说，丽娜每天睡得太晚了。",
+          "words": [
+            "她|ta1",
+            "问|wen4",
+            "欣怡|xin1 yi2",
+            "为什么|wei4 shen2 me5",
+            "欣怡|xin1 yi2",
+            "说|shuo1",
+            "丽娜|li4 na4",
+            "每|mei3",
+            "天|tian1",
+            "睡|shui4",
+            "得|de5",
+            "太|tai4",
+            "晚|wan3",
+            "了|le5"
+          ],
+          "spoken": "ta1/wen4/xin1 yi2/wei4 shen2 me5 . xin1 yi2/shuo1 , li4 na4/mei3/tian1/shui4/de5/tai4/wan3/le5 .",
+          "de": "Sie fragt Xinyi, warum. Xinyi sagt, Lena geht jeden Tag zu spät schlafen.",
+          "lit": "Sie fragt Xinyi warum. Xinyi sagt, Lena schläft jeden Tag zu spät."
+        },
+        {
+          "id": "h3-st01-06",
+          "zh": "九点，欣怡把丽娜的手机拿到自己的房间里了。",
+          "words": [
+            "九|jiu3",
+            "点|dian3",
+            "欣怡|xin1 yi2",
+            "把|ba3",
+            "丽娜|li4 na4",
+            "的|de5",
+            "手机|shou3 ji1",
+            "拿|na2",
+            "到|dao4",
+            "自己|zi4 ji3",
+            "的|de5",
+            "房间|fang2 jian1",
+            "里|li3",
+            "了|le5"
+          ],
+          "spoken": "jiu2/dian3 , xin1 yi2/ba3/li4 na4/de5/shou3 ji1/na2/dao4/zi4 ji3/de5/fang2 jian1/li5/le5 .",
+          "de": "Um neun nimmt Xinyi Lenas Handy mit in ihr eigenes Zimmer.",
+          "lit": "Um neun bringt Xinyi Lenas Handy in ihr eigenes Zimmer."
+        },
+        {
+          "id": "h3-st01-07",
+          "para": true,
+          "zh": "第二天早上，小朋友和妈妈在花园里。他还叫丽娜阿姨。",
+          "words": [
+            "第|di4",
+            "二|er4",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "小朋友|xiao3 peng2 you3",
+            "和|he2",
+            "妈妈|ma1 ma5",
+            "在|zai4",
+            "花园|hua1 yuan2",
+            "里|li3",
+            "他|ta1",
+            "还|hai2",
+            "叫|jiao4",
+            "丽娜|li4 na4",
+            "阿姨|a1 yi2"
+          ],
+          "spoken": "di4/er4/tian1/zao3 shang5 , xiao3 peng2 you5/he2/ma1 ma5/zai4/hua1 yuan2/li5 . ta1/hai2/jiao4/li4 na4/a1 yi2 .",
+          "de": "Am nächsten Morgen sind der Kleine und seine Mama im Garten. Er nennt Lena immer noch „Tante“.",
+          "lit": "Am nächsten Morgen sind das Kind und die Mama im Garten. Er nennt Lena noch „Tante“."
+        },
+        {
+          "id": "h3-st01-08",
+          "zh": "看来不是睡觉的问题。",
+          "words": [
+            "看来|kan4 lai2",
+            "不|bu4",
+            "是|shi4",
+            "睡觉|shui4 jiao4",
+            "的|de5",
+            "问题|wen4 ti2"
+          ],
+          "spoken": "kan4 lai2/bu2/shi4/shui4 jiao4/de5/wen4 ti2 .",
+          "de": "Wie es aussieht, liegt es nicht am Schlafen.",
+          "lit": "Wie es aussieht, ist es kein Problem des Schlafens."
+        },
+        {
+          "id": "h3-st01-09",
+          "zh": "丽娜问他为什么。他看了看妈妈，说丽娜比妈妈高。",
+          "words": [
+            "丽娜|li4 na4",
+            "问|wen4",
+            "他|ta1",
+            "为什么|wei4 shen2 me5",
+            "他|ta1",
+            "看了看|kan4 le5 kan4",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "丽娜|li4 na4",
+            "比|bi3",
+            "妈妈|ma1 ma5",
+            "高|gao1"
+          ],
+          "spoken": "li4 na4/wen4/ta1/wei4 shen2 me5 . ta1/kan4 le5 kan4/ma1 ma5 , shuo1/li4 na4/bi3/ma1 ma5/gao1 .",
+          "de": "Lena fragt ihn, warum. Er schaut kurz seine Mama an und sagt, Lena ist größer als Mama."
+        },
+        {
+          "id": "h3-st01-10",
+          "zh": "丽娜笑着坐下来。这次他叫她姐姐了！",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "着|zhe5",
+            "坐|zuo4",
+            "下来|xia4 lai2",
+            "这|zhe4",
+            "次|ci4",
+            "他|ta1",
+            "叫|jiao4",
+            "她|ta1",
+            "姐姐|jie3 jie5",
+            "了|le5"
+          ],
+          "spoken": "li4 na4/xiao4/zhe5/zuo4/xia4 lai5 . zhe4/ci4/ta1/jiao4/ta1/jie3 jie5/le5 !",
+          "de": "Lena setzt sich lachend hin. Diesmal nennt er sie „große Schwester“!"
+        },
+        {
+          "id": "h3-st01-11",
+          "zh": "现在丽娜一看见他就坐下来。",
+          "words": [
+            "现在|xian4 zai4",
+            "丽娜|li4 na4",
+            "一|yi1",
+            "看见|kan4 jian4",
+            "他|ta1",
+            "就|jiu4",
+            "坐|zuo4",
+            "下来|xia4 lai2"
+          ],
+          "spoken": "xian4 zai4/li4 na4/yi2/kan4 jian4/ta1/jiu4/zuo4/xia4 lai5 .",
+          "de": "Jetzt setzt sich Lena hin, sobald sie ihn sieht."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wer findet es lustig, wie der Kleine die beiden nennt?",
+          "options": [
+            "Xinyi",
+            "Lena",
+            "Xinyi und Lena"
+          ],
+          "answer": 0,
+          "at": "h3-st01-03"
+        },
+        {
+          "type": "gap",
+          "line": "h3-st01-06",
+          "gap": 3,
+          "wrong": [
+            "跟|gen1",
+            "对|dui4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-st01-04",
+          "at": "h3-st01-06",
+          "q": {
+            "id": "h3-st01-q1",
+            "zh": "欣怡为什么把丽娜的手机拿到自己的房间里了？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "为什么|wei4 shen2 me5",
+              "把|ba3",
+              "丽娜|li4 na4",
+              "的|de5",
+              "手机|shou3 ji1",
+              "拿|na2",
+              "到|dao4",
+              "自己|zi4 ji3",
+              "的|de5",
+              "房间|fang2 jian1",
+              "里|li3",
+              "了|le5"
+            ],
+            "spoken": "xin1 yi2/wei4 shen2 me5/ba3/li4 na4/de5/shou3 ji1/na2/dao4/zi4 ji3/de5/fang2 jian1/li5/le5 ?",
+            "de": "Warum nimmt Xinyi Lenas Handy mit in ihr Zimmer?"
+          },
+          "options": [
+            {
+              "id": "h3-st01-q1a",
+              "zh": "她不想让丽娜睡得太晚。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "想|xiang3",
+                "让|rang4",
+                "丽娜|li4 na4",
+                "睡|shui4",
+                "得|de5",
+                "太|tai4",
+                "晚|wan3"
+              ],
+              "spoken": "ta1/bu4/xiang3/rang4/li4 na4/shui4/de5/tai4/wan3 .",
+              "de": "Sie will nicht, dass Lena zu spät schlafen geht."
+            },
+            {
+              "id": "h3-st01-q1b",
+              "zh": "丽娜的手机没有电了。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "手机|shou3 ji1",
+                "没有|mei2 you3",
+                "电|dian4",
+                "了|le5"
+              ],
+              "spoken": "li4 na4/de5/shou3 ji1/mei2 you3/dian4/le5 .",
+              "de": "Lenas Handy hat keinen Strom mehr."
+            },
+            {
+              "id": "h3-st01-q1c",
+              "zh": "她想给弟弟打电话。",
+              "words": [
+                "她|ta1",
+                "想|xiang3",
+                "给|gei3",
+                "弟弟|di4 di5",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "ta1/xiang2/gei3/di4 di5/da3 dian4 hua4 .",
+              "de": "Sie will ihren kleinen Bruder anrufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was merkt Lena am nächsten Morgen?",
+          "options": [
+            "Am Schlafen liegt es nicht.",
+            "Sie muss noch früher schlafen gehen.",
+            "Der Kleine hat sie nicht gesehen."
+          ],
+          "answer": 0,
+          "at": "h3-st01-08"
+        },
+        {
+          "type": "zh",
+          "at": "h3-st01-09",
+          "q": {
+            "id": "h3-st01-q2",
+            "zh": "小朋友为什么叫丽娜阿姨？",
+            "words": [
+              "小朋友|xiao3 peng2 you3",
+              "为什么|wei4 shen2 me5",
+              "叫|jiao4",
+              "丽娜|li4 na4",
+              "阿姨|a1 yi2"
+            ],
+            "spoken": "xiao3 peng2 you5/wei4 shen2 me5/jiao4/li4 na4/a1 yi2 ?",
+            "de": "Warum nennt der Kleine Lena „Tante“?"
+          },
+          "options": [
+            {
+              "id": "h3-st01-q2a",
+              "zh": "因为丽娜比他妈妈高。",
+              "words": [
+                "因为|yin1 wei4",
+                "丽娜|li4 na4",
+                "比|bi3",
+                "他|ta1",
+                "妈妈|ma1 ma5",
+                "高|gao1"
+              ],
+              "spoken": "yin1 wei4/li4 na4/bi3/ta1/ma1 ma5/gao1 .",
+              "de": "Weil Lena größer ist als seine Mama."
+            },
+            {
+              "id": "h3-st01-q2b",
+              "zh": "因为丽娜每天睡得太晚。",
+              "words": [
+                "因为|yin1 wei4",
+                "丽娜|li4 na4",
+                "每|mei3",
+                "天|tian1",
+                "睡|shui4",
+                "得|de5",
+                "太|tai4",
+                "晚|wan3"
+              ],
+              "spoken": "yin1 wei4/li4 na4/mei3/tian1/shui4/de5/tai4/wan3 .",
+              "de": "Weil Lena jeden Tag zu spät schlafen geht."
+            },
+            {
+              "id": "h3-st01-q2c",
+              "zh": "因为丽娜是德国人。",
+              "words": [
+                "因为|yin1 wei4",
+                "丽娜|li4 na4",
+                "是|shi4",
+                "德国|de2 guo2",
+                "人|ren2"
+              ],
+              "spoken": "yin1 wei4/li4 na4/shi4/de2 guo2/ren2 .",
+              "de": "Weil Lena Deutsche ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was macht Lena jetzt, wenn sie den Kleinen sieht?",
+          "options": [
+            "Sie setzt sich hin.",
+            "Sie geht schnell weiter.",
+            "Sie ruft Xinyi."
+          ],
+          "answer": 0,
+          "at": "h3-st01-11"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st01-09",
+            "h3-st01-10",
+            "h3-st01-11"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "可爱|ke3 ai4",
+            "半天|ban4 tian1",
+            "手机|shou3 ji1",
+            "花园|hua1 yuan2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    }
+  ]
+}

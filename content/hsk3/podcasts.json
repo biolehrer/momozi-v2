@@ -1,0 +1,627 @@
+{
+  "level": 3,
+  "podcasts": [
+    {
+      "id": "h3-pc01",
+      "title": "Ausziehen",
+      "scene": "Xinyi zieht bald mit Lena zusammen. Haoran will wissen, was ihre Mutter dazu sagt.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc01-01",
+          "who": "haoran",
+          "zh": "大家好！我是浩然。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/hao4 ran2 .",
+          "de": "Hallo zusammen! Ich bin Haoran."
+        },
+        {
+          "id": "h3-pc01-02",
+          "who": "xinyi",
+          "zh": "我是欣怡。告诉大家一件事：我要和丽娜一起住了！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2",
+            "告诉|gao4 su5",
+            "大家|da4 jia1",
+            "一|yi1",
+            "件|jian4",
+            "事|shi4",
+            "我|wo3",
+            "要|yao4",
+            "和|he2",
+            "丽娜|li4 na4",
+            "一起|yi4 qi3",
+            "住|zhu4",
+            "了|le5"
+          ],
+          "spoken": "wo3/shi4/xin1 yi2 . gao4 su5/da4 jia1/yi2/jian4/shi4 : wo3/yao4/he2/li4 na4/yi4 qi3/zhu4/le5 !",
+          "de": "Ich bin Xinyi. Ich verrate euch etwas: Ich ziehe bald mit Lena zusammen!",
+          "lit": "Ich bin Xinyi. Ich sage allen eine Sache: Ich werde bald mit Lena zusammen wohnen!"
+        },
+        {
+          "id": "h3-pc01-03",
+          "who": "haoran",
+          "zh": "真的？房子找好了？",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "房子|fang2 zi5",
+            "找|zhao3",
+            "好|hao3",
+            "了|le5"
+          ],
+          "spoken": "zhen1/de5 ? fang2 zi5/zhao2/hao3/le5 ?",
+          "de": "Wirklich? Habt ihr eine Wohnung gefunden?",
+          "lit": "Wirklich? Ist die Wohnung fertig gesucht?"
+        },
+        {
+          "id": "h3-pc01-04",
+          "who": "xinyi",
+          "zh": "找好了！在学校附近的一个小区里。房子比较大，也挺安静的。",
+          "words": [
+            "找|zhao3",
+            "好|hao3",
+            "了|le5",
+            "在|zai4",
+            "学校|xue2 xiao4",
+            "附近|fu4 jin4",
+            "的|de5",
+            "一|yi1",
+            "个|ge4",
+            "小区|xiao3 qu1",
+            "里|li3",
+            "房子|fang2 zi5",
+            "比较|bi3 jiao4",
+            "大|da4",
+            "也|ye3",
+            "挺|ting3",
+            "安静|an1 jing4",
+            "的|de5"
+          ],
+          "spoken": "zhao2/hao3/le5 ! zai4/xue2 xiao4/fu4 jin4/de5/yi2/ge5/xiao3 qu1/li5 . fang2 zi5/bi3 jiao4/da4 , ye2/ting3/an1 jing4/de5 .",
+          "de": "Haben wir! In einer Wohnanlage in der Nähe der Uni. Die Wohnung ist relativ groß und auch ziemlich ruhig.",
+          "lit": "Fertig gesucht! In einer Wohnanlage in der Nähe der Uni. Die Wohnung ist relativ groß, auch ziemlich ruhig."
+        },
+        {
+          "id": "h3-pc01-05",
+          "who": "haoran",
+          "zh": "学校附近？那离你家也很近吧？",
+          "words": [
+            "学校|xue2 xiao4",
+            "附近|fu4 jin4",
+            "那|na4",
+            "离|li2",
+            "你|ni3",
+            "家|jia1",
+            "也|ye3",
+            "很|hen3",
+            "近|jin4",
+            "吧|ba5"
+          ],
+          "spoken": "xue2 xiao4/fu4 jin4 ? na4/li2/ni3/jia1/ye2/hen3/jin4/ba5 ?",
+          "de": "In der Nähe der Uni? Dann ist es auch nah bei deinen Eltern, oder?",
+          "lit": "In der Nähe der Uni? Dann ist es auch nah an deinem Zuhause, oder?"
+        },
+        {
+          "id": "h3-pc01-06",
+          "who": "xinyi",
+          "zh": "对，走路要十分钟。",
+          "words": [
+            "对|dui4",
+            "走路|zou3 lu4",
+            "要|yao4",
+            "十|shi2",
+            "分钟|fen1 zhong1"
+          ],
+          "spoken": "dui4 , zou3 lu4/yao4/shi2/fen1 zhong1 .",
+          "de": "Ja, zu Fuß sind es zehn Minuten.",
+          "lit": "Richtig, zu Fuß braucht man zehn Minuten."
+        },
+        {
+          "id": "h3-pc01-07",
+          "who": "haoran",
+          "zh": "你妈妈高兴吗？",
+          "words": [
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "高兴|gao1 xing4",
+            "吗|ma5"
+          ],
+          "spoken": "ni3/ma1 ma5/gao1 xing4/ma5 ?",
+          "de": "Freut sich deine Mutter?",
+          "lit": "Ist deine Mutter froh?"
+        },
+        {
+          "id": "h3-pc01-08",
+          "who": "xinyi",
+          "zh": "她不高兴。她说，家里很好，为什么要住在外面？",
+          "words": [
+            "她|ta1",
+            "不|bu4",
+            "高兴|gao1 xing4",
+            "她|ta1",
+            "说|shuo1",
+            "家|jia1",
+            "里|li3",
+            "很|hen3",
+            "好|hao3",
+            "为什么|wei4 shen2 me5",
+            "要|yao4",
+            "住|zhu4",
+            "在|zai4",
+            "外面|wai4 mian4"
+          ],
+          "spoken": "ta1/bu4/gao1 xing4 . ta1/shuo1 , jia1/li5/hen2/hao3 , wei4 shen2 me5/yao4/zhu4/zai4/wai4 mian5 ?",
+          "de": "Sie hat sich nicht gefreut. Sie hat gesagt: Zu Hause ist es schön, warum ausziehen?",
+          "lit": "Sie ist nicht froh. Sie sagt: Zu Hause ist es gut, warum draußen wohnen?",
+          "note": "住在外面 (wörtlich „draußen wohnen“) heißt hier: nicht bei den Eltern wohnen."
+        },
+        {
+          "id": "h3-pc01-09",
+          "who": "haoran",
+          "zh": "那现在呢？",
+          "words": [
+            "那|na4",
+            "现在|xian4 zai4",
+            "呢|ne5"
+          ],
+          "spoken": "na4/xian4 zai4/ne5 ?",
+          "de": "Und jetzt?",
+          "lit": "Und was ist jetzt?"
+        },
+        {
+          "id": "h3-pc01-10",
+          "who": "xinyi",
+          "zh": "现在她说可以了。但是她每天晚上都要来给我们送饭。",
+          "words": [
+            "现在|xian4 zai4",
+            "她|ta1",
+            "说|shuo1",
+            "可以|ke3 yi3",
+            "了|le5",
+            "但是|dan4 shi4",
+            "她|ta1",
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "都|dou1",
+            "要|yao4",
+            "来|lai2",
+            "给|gei3",
+            "我们|wo3 men5",
+            "送|song4",
+            "饭|fan4"
+          ],
+          "spoken": "xian4 zai4/ta1/shuo1/ke2 yi3/le5 . dan4 shi4/ta1/mei3/tian1/wan3 shang5/dou1/yao4/lai2/gei2/wo3 men5/song4/fan4 .",
+          "de": "Jetzt sagt sie, es ist in Ordnung. Aber sie will jeden Abend kommen und uns Essen bringen.",
+          "lit": "Jetzt sagt sie, es geht. Aber sie will jeden Abend kommen und uns Essen bringen."
+        },
+        {
+          "id": "h3-pc01-11",
+          "who": "haoran",
+          "zh": "每天晚上？为什么？",
+          "words": [
+            "每|mei3",
+            "天|tian1",
+            "晚上|wan3 shang5",
+            "为什么|wei4 shen2 me5"
+          ],
+          "spoken": "mei3/tian1/wan3 shang5 ? wei4 shen2 me5 ?",
+          "de": "Jeden Abend? Warum?"
+        },
+        {
+          "id": "h3-pc01-12",
+          "who": "xinyi",
+          "zh": "她说我做的饭没有她做的好吃。丽娜听了特别高兴！",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "我|wo3",
+            "做|zuo4",
+            "的|de5",
+            "饭|fan4",
+            "没有|mei2 you3",
+            "她|ta1",
+            "做|zuo4",
+            "的|de5",
+            "好吃|hao3 chi1",
+            "丽娜|li4 na4",
+            "听|ting1",
+            "了|le5",
+            "特别|te4 bie2",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "ta1/shuo1/wo3/zuo4/de5/fan4/mei2 you3/ta1/zuo4/de5/hao3 chi1 . li4 na4/ting1/le5/te4 bie2/gao1 xing4 !",
+          "de": "Sie sagt, mein Essen schmeckt nicht so gut wie ihres. Lena hat sich darüber besonders gefreut!",
+          "lit": "Sie sagt, das Essen, das ich mache, ist nicht so lecker wie das, was sie macht. Lena hörte es und war besonders froh!",
+          "note": "她做的 heißt hier „das, was sie kocht“: 饭 wird nicht wiederholt."
+        },
+        {
+          "id": "h3-pc01-13",
+          "who": "haoran",
+          "zh": "欣怡，这不是住在外面，这是住在家里！",
+          "words": [
+            "欣怡|xin1 yi2",
+            "这|zhe4",
+            "不|bu4",
+            "是|shi4",
+            "住|zhu4",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "这|zhe4",
+            "是|shi4",
+            "住|zhu4",
+            "在|zai4",
+            "家|jia1",
+            "里|li3"
+          ],
+          "spoken": "xin1 yi2 , zhe4/bu2/shi4/zhu4/zai4/wai4 mian5 , zhe4/shi4/zhu4/zai4/jia1/li5 !",
+          "de": "Xinyi, das ist nicht ausziehen, das ist zu Hause wohnen!",
+          "lit": "Xinyi, das ist nicht draußen wohnen, das ist zu Hause wohnen!"
+        },
+        {
+          "id": "h3-pc01-14",
+          "who": "xinyi",
+          "zh": "你也住在外面。你会做饭吗？",
+          "words": [
+            "你|ni3",
+            "也|ye3",
+            "住|zhu4",
+            "在|zai4",
+            "外面|wai4 mian4",
+            "你|ni3",
+            "会|hui4",
+            "做饭|zuo4 fan4",
+            "吗|ma5"
+          ],
+          "spoken": "ni2/ye3/zhu4/zai4/wai4 mian5 . ni3/hui4/zuo4 fan4/ma5 ?",
+          "de": "Du wohnst auch nicht bei deinen Eltern. Kannst du kochen?",
+          "lit": "Du wohnst auch draußen. Kannst du kochen?"
+        },
+        {
+          "id": "h3-pc01-15",
+          "who": "haoran",
+          "zh": "我？我吃包子。",
+          "words": [
+            "我|wo3",
+            "我|wo3",
+            "吃|chi1",
+            "包子|bao1 zi5"
+          ],
+          "spoken": "wo3 ? wo3/chi1/bao1 zi5 .",
+          "de": "Ich? Ich esse Baozi."
+        },
+        {
+          "id": "h3-pc01-16",
+          "who": "xinyi",
+          "zh": "你每天吃包子，我们每天吃我妈妈做的饭！",
+          "words": [
+            "你|ni3",
+            "每|mei3",
+            "天|tian1",
+            "吃|chi1",
+            "包子|bao1 zi5",
+            "我们|wo3 men5",
+            "每|mei3",
+            "天|tian1",
+            "吃|chi1",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "做|zuo4",
+            "的|de5",
+            "饭|fan4"
+          ],
+          "spoken": "ni2/mei3/tian1/chi1/bao1 zi5 , wo3 men5/mei3/tian1/chi1/wo3/ma1 ma5/zuo4/de5/fan4 !",
+          "de": "Du isst jeden Tag Baozi, und wir essen jeden Tag, was meine Mutter kocht!",
+          "lit": "Du isst jeden Tag Baozi, wir essen jeden Tag das Essen, das meine Mutter macht!"
+        },
+        {
+          "id": "h3-pc01-17",
+          "who": "haoran",
+          "zh": "欣怡，你们那儿还有房间吗？",
+          "words": [
+            "欣怡|xin1 yi2",
+            "你们|ni3 men5",
+            "那儿|na4 r5",
+            "还|hai2",
+            "有|you3",
+            "房间|fang2 jian1",
+            "吗|ma5"
+          ],
+          "spoken": "xin1 yi2 , ni3 men5/na4 r5/hai2/you3/fang2 jian1/ma5 ?",
+          "de": "Xinyi, ist bei euch noch ein Zimmer frei?",
+          "lit": "Xinyi, gibt es bei euch noch ein Zimmer?"
+        },
+        {
+          "id": "h3-pc01-18",
+          "who": "xinyi",
+          "zh": "没有！但是星期六你可以来帮忙，晚上我们请你吃饺子。",
+          "words": [
+            "没有|mei2 you3",
+            "但是|dan4 shi4",
+            "星期|xing1 qi1",
+            "六|liu4",
+            "你|ni3",
+            "可以|ke3 yi3",
+            "来|lai2",
+            "帮忙|bang1 mang2",
+            "晚上|wan3 shang5",
+            "我们|wo3 men5",
+            "请|qing3",
+            "你|ni3",
+            "吃|chi1",
+            "饺子|jiao3 zi5"
+          ],
+          "spoken": "mei2 you3 ! dan4 shi4/xing1 qi1/liu4/ni2/ke2 yi3/lai2/bang1 mang2 , wan3 shang5/wo3 men5/qing2/ni3/chi1/jiao3 zi5 .",
+          "de": "Nein! Aber am Samstag kannst du zum Helfen kommen, und am Abend laden wir dich zu Jiaozi ein.",
+          "lit": "Gibt es nicht! Aber am Samstag kannst du kommen und helfen, am Abend laden wir dich ein, Jiaozi zu essen."
+        },
+        {
+          "id": "h3-pc01-19",
+          "who": "haoran",
+          "zh": "饺子？好！我要吃三十个！",
+          "words": [
+            "饺子|jiao3 zi5",
+            "好|hao3",
+            "我|wo3",
+            "要|yao4",
+            "吃|chi1",
+            "三|san1",
+            "十|shi2",
+            "个|ge4"
+          ],
+          "spoken": "jiao3 zi5 ? hao3 ! wo3/yao4/chi1/san1/shi2/ge5 !",
+          "de": "Jiaozi? Gut! Ich esse dreißig Stück!",
+          "lit": "Jiaozi? Gut! Ich will dreißig essen!"
+        },
+        {
+          "id": "h3-pc01-20",
+          "who": "xinyi",
+          "zh": "三十个？那我妈妈最喜欢你了！大家再见！",
+          "words": [
+            "三|san1",
+            "十|shi2",
+            "个|ge4",
+            "那|na4",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "最|zui4",
+            "喜欢|xi3 huan5",
+            "你|ni3",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "san1/shi2/ge5 ? na4/wo3/ma1 ma5/zui4/xi3 huan5/ni3/le5 ! da4 jia1/zai4 jian4 !",
+          "de": "Dreißig? Dann bist du der Liebling meiner Mutter! Tschüss, alle zusammen!",
+          "lit": "Dreißig? Dann mag meine Mutter dich am meisten! Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wie weit ist die neue Wohnung von Xinyis Eltern entfernt?",
+          "options": [
+            "zehn Minuten zu Fuß",
+            "zehn Minuten mit der U-Bahn",
+            "eine Stunde zu Fuß"
+          ],
+          "answer": 0,
+          "at": "h3-pc01-06"
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc01-07",
+          "at": "h3-pc01-10",
+          "q": {
+            "id": "h3-pc01-q1",
+            "zh": "欣怡和丽娜要一起住，欣怡的妈妈怎么说？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "和|he2",
+              "丽娜|li4 na4",
+              "要|yao4",
+              "一起|yi4 qi3",
+              "住|zhu4",
+              "欣怡|xin1 yi2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "怎么|zen3 me5",
+              "说|shuo1"
+            ],
+            "spoken": "xin1 yi2/he2/li4 na4/yao4/yi4 qi3/zhu4 , xin1 yi2/de5/ma1 ma5/zen3 me5/shuo1 ?",
+            "de": "Xinyi und Lena ziehen bald zusammen. Was sagt Xinyis Mutter?"
+          },
+          "options": [
+            {
+              "id": "h3-pc01-q1a",
+              "zh": "她不高兴，但是现在说可以了。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "高兴|gao1 xing4",
+                "但是|dan4 shi4",
+                "现在|xian4 zai4",
+                "说|shuo1",
+                "可以|ke3 yi3",
+                "了|le5"
+              ],
+              "spoken": "ta1/bu4/gao1 xing4 , dan4 shi4/xian4 zai4/shuo1/ke2 yi3/le5 .",
+              "de": "Sie war nicht froh, aber jetzt sagt sie, es ist in Ordnung."
+            },
+            {
+              "id": "h3-pc01-q1b",
+              "zh": "她很高兴，因为房子离家很近。",
+              "words": [
+                "她|ta1",
+                "很|hen3",
+                "高兴|gao1 xing4",
+                "因为|yin1 wei4",
+                "房子|fang2 zi5",
+                "离|li2",
+                "家|jia1",
+                "很|hen3",
+                "近|jin4"
+              ],
+              "spoken": "ta1/hen3/gao1 xing4 , yin1 wei4/fang2 zi5/li2/jia1/hen3/jin4 .",
+              "de": "Sie freut sich sehr, weil die Wohnung nah an ihrem Zuhause ist."
+            },
+            {
+              "id": "h3-pc01-q1c",
+              "zh": "她不高兴，现在也不让她们一起住。",
+              "words": [
+                "她|ta1",
+                "不|bu4",
+                "高兴|gao1 xing4",
+                "现在|xian4 zai4",
+                "也|ye3",
+                "不|bu4",
+                "让|rang4",
+                "她们|ta1 men5",
+                "一起|yi4 qi3",
+                "住|zhu4"
+              ],
+              "spoken": "ta1/bu4/gao1 xing4 , xian4 zai4/ye3/bu2/rang4/ta1 men5/yi4 qi3/zhu4 .",
+              "de": "Sie war nicht froh und lässt sie auch jetzt nicht zusammenwohnen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "who",
+          "line": "h3-pc01-12"
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc01-04",
+          "gap": 12,
+          "wrong": [
+            "比|bi3",
+            "一起|yi4 qi3"
+          ]
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc01-03",
+            "h3-pc01-06",
+            "h3-pc01-09",
+            "h3-pc01-11",
+            "h3-pc01-17"
+          ]
+        },
+        {
+          "q": "Was sagt Haoran dazu, dass Xinyis Mutter jeden Abend Essen bringt?",
+          "options": [
+            "So wohnt Xinyi eigentlich noch zu Hause.",
+            "Das ist sehr praktisch.",
+            "Xinyi soll lieber kochen lernen."
+          ],
+          "answer": 0,
+          "at": "h3-pc01-13"
+        },
+        {
+          "type": "zh",
+          "at": "h3-pc01-16",
+          "q": {
+            "id": "h3-pc01-q2",
+            "zh": "浩然每天吃什么？",
+            "words": [
+              "浩然|hao4 ran2",
+              "每|mei3",
+              "天|tian1",
+              "吃|chi1",
+              "什么|shen2 me5"
+            ],
+            "spoken": "hao4 ran2/mei3/tian1/chi1/shen2 me5 ?",
+            "de": "Was isst Haoran jeden Tag?"
+          },
+          "options": [
+            {
+              "id": "h3-pc01-q2a",
+              "zh": "他吃包子。",
+              "words": [
+                "他|ta1",
+                "吃|chi1",
+                "包子|bao1 zi5"
+              ],
+              "spoken": "ta1/chi1/bao1 zi5 .",
+              "de": "Er isst Baozi."
+            },
+            {
+              "id": "h3-pc01-q2b",
+              "zh": "他吃欣怡的妈妈做的饺子。",
+              "words": [
+                "他|ta1",
+                "吃|chi1",
+                "欣怡|xin1 yi2",
+                "的|de5",
+                "妈妈|ma1 ma5",
+                "做|zuo4",
+                "的|de5",
+                "饺子|jiao3 zi5"
+              ],
+              "spoken": "ta1/chi1/xin1 yi2/de5/ma1 ma5/zuo4/de5/jiao3 zi5 .",
+              "de": "Er isst die Jiaozi von Xinyis Mutter."
+            },
+            {
+              "id": "h3-pc01-q2c",
+              "zh": "他吃自己做的饭。",
+              "words": [
+                "他|ta1",
+                "吃|chi1",
+                "自己|zi4 ji3",
+                "做|zuo4",
+                "的|de5",
+                "饭|fan4"
+              ],
+              "spoken": "ta1/chi1/zi4 ji3/zuo4/de5/fan4 .",
+              "de": "Er isst, was er selbst kocht."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-pc01-14",
+            "h3-pc01-15",
+            "h3-pc01-16"
+          ]
+        },
+        {
+          "q": "Was schlägt Xinyi Haoran vor?",
+          "options": [
+            "am Samstag helfen und abends Jiaozi essen",
+            "bei ihr und Lena einziehen",
+            "jeden Abend zum Essen kommen"
+          ],
+          "answer": 0,
+          "at": "h3-pc01-18"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    }
+  ]
+}

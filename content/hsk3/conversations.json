@@ -1,0 +1,610 @@
+{
+  "level": 3,
+  "conversations": [
+    {
+      "id": "h3-cv01",
+      "title": "Zehn Stockwerke zu hoch",
+      "scene": "Umzugstag. Der Aufzug ist kaputt, die Wohnung liegt im vierten Stock. Unten kommt der Fahrer an.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "siji": {
+          "name": "司机",
+          "de": "Fahrer",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv01-01",
+          "who": "siji",
+          "zh": "你好！你是丽娜吧？对不起，路上车太多，我来晚了。",
+          "words": [
+            "你好|ni3 hao3",
+            "你|ni3",
+            "是|shi4",
+            "丽娜|li4 na4",
+            "吧|ba5",
+            "对不起|dui4 bu5 qi3",
+            "路上|lu4 shang5",
+            "车|che1",
+            "太|tai4",
+            "多|duo1",
+            "我|wo3",
+            "来|lai2",
+            "晚|wan3",
+            "了|le5"
+          ],
+          "spoken": "ni2 hao3 ! ni3/shi4/li4 na4/ba5 ? dui4 bu5 qi3 , lu4 shang5/che1/tai4/duo1 , wo3/lai2/wan3/le5 .",
+          "de": "Guten Tag! Sie sind Lena, oder? Entschuldigung, unterwegs war zu viel Verkehr, ich bin zu spät.",
+          "lit": "Hallo! Du bist wohl Lena? Entschuldigung, unterwegs (waren) zu viele Autos, ich bin spät gekommen.",
+          "note": "Wie 错 in 听错 sagt 晚 nach dem Verb, wie es ausgegangen ist: 来晚了 heißt „zu spät gekommen“."
+        },
+        {
+          "id": "h3-cv01-02",
+          "who": "lena",
+          "zh": "对，是我！没关系。但是电梯坏了，咱们只能走楼梯了。",
+          "words": [
+            "对|dui4",
+            "是|shi4",
+            "我|wo3",
+            "没关系|mei2 guan1 xi5",
+            "但是|dan4 shi4",
+            "电梯|dian4 ti1",
+            "坏|huai4",
+            "了|le5",
+            "咱们|zan2 men5",
+            "只能|zhi3 neng2",
+            "走|zou3",
+            "楼梯|lou2 ti1",
+            "了|le5"
+          ],
+          "spoken": "dui4 , shi4/wo3 ! mei2 guan1 xi5 . dan4 shi4/dian4 ti1/huai4/le5 , zan2 men5/zhi3 neng2/zou3/lou2 ti1/le5 .",
+          "de": "Ja, das bin ich! Macht nichts. Aber der Aufzug ist kaputt, wir können nur die Treppe nehmen.",
+          "lit": "Richtig, (das) bin ich! Macht nichts. Aber der Aufzug ist kaputt, wir können nur die Treppe gehen.",
+          "note": "咱们 schließt den Angesprochenen ein: Lena und der Fahrer müssen beide die Treppe nehmen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对，是我！不客气。但是电梯坏了，咱们只能走楼梯了。",
+                "words": [
+                  "对|dui4",
+                  "是|shi4",
+                  "我|wo3",
+                  "不客气|bu2 ke4 qi5",
+                  "但是|dan4 shi4",
+                  "电梯|dian4 ti1",
+                  "坏|huai4",
+                  "了|le5",
+                  "咱们|zan2 men5",
+                  "只能|zhi3 neng2",
+                  "走|zou3",
+                  "楼梯|lou2 ti1",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , shi4/wo3 ! bu2 ke4 qi5 . dan4 shi4/dian4 ti1/huai4/le5 , zan2 men5/zhi3 neng2/zou3/lou2 ti1/le5 .",
+                "de": "Ja, das bin ich! Gern geschehen. Aber der Aufzug ist kaputt, wir können nur die Treppe nehmen.",
+                "why": "不客气 antwortet auf einen Dank. Auf eine Entschuldigung sagst du 没关系."
+              },
+              {
+                "zh": "对，是我！对不起，我来晚了。",
+                "words": [
+                  "对|dui4",
+                  "是|shi4",
+                  "我|wo3",
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "来|lai2",
+                  "晚|wan3",
+                  "了|le5"
+                ],
+                "spoken": "dui4 , shi4/wo3 ! dui4 bu5 qi3 , wo3/lai2/wan3/le5 .",
+                "de": "Ja, das bin ich! Entschuldigung, ich bin zu spät.",
+                "why": "Zu spät gekommen ist der Fahrer, nicht du."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv01-03",
+          "who": "siji",
+          "zh": "没问题！这个大箱子我搬上去。你们家是几层？",
+          "words": [
+            "没|mei2",
+            "问题|wen4 ti2",
+            "这个|zhe4 ge5",
+            "大|da4",
+            "箱子|xiang1 zi5",
+            "我|wo3",
+            "搬|ban1",
+            "上去|shang4 qu4",
+            "你们|ni3 men5",
+            "家|jia1",
+            "是|shi4",
+            "几|ji3",
+            "层|ceng2"
+          ],
+          "spoken": "mei2/wen4 ti2 ! zhe4 ge5/da4/xiang1 zi5/wo3/ban1/shang4 qu5 . ni3 men5/jia1/shi4/ji3/ceng2 ?",
+          "de": "Kein Problem! Diese große Kiste trage ich hoch. In welchem Stock wohnen Sie?",
+          "lit": "Kein Problem! Diese große Kiste trage ich hinauf. Eure Wohnung ist (im) wievielten Geschoss?"
+        },
+        {
+          "id": "h3-cv01-04",
+          "who": "lena",
+          "zh": "是五层。我朋友在上面等您。",
+          "words": [
+            "是|shi4",
+            "五|wu3",
+            "层|ceng2",
+            "我|wo3",
+            "朋友|peng2 you5",
+            "在|zai4",
+            "上面|shang4 mian4",
+            "等|deng3",
+            "您|nin2"
+          ],
+          "spoken": "shi4/wu3/ceng2 . wo3/peng2 you5/zai4/shang4 mian5/deng3/nin2 .",
+          "de": "Im vierten Stock. Meine Freundin wartet oben auf Sie.",
+          "lit": "(Es) ist (das) 5. Geschoss. Meine Freundin wartet oben auf Sie.",
+          "note": "Auf Chinesisch zählt das Erdgeschoss als 一层 (yī céng). 五层 ist darum der vierte Stock.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "是四层。我朋友在上面等您。",
+                "words": [
+                  "是|shi4",
+                  "四|si4",
+                  "层|ceng2",
+                  "我|wo3",
+                  "朋友|peng2 you5",
+                  "在|zai4",
+                  "上面|shang4 mian4",
+                  "等|deng3",
+                  "您|nin2"
+                ],
+                "spoken": "shi4/si4/ceng2 . wo3/peng2 you5/zai4/shang4 mian5/deng3/nin2 .",
+                "de": "Im dritten Stock. Meine Freundin wartet oben auf Sie.",
+                "why": "Eure Wohnung liegt im vierten Stock. Auf Chinesisch zählt das Erdgeschoss mit, darum heißt das 五层."
+              },
+              {
+                "zh": "是三号楼。我朋友在上面等您。",
+                "words": [
+                  "是|shi4",
+                  "三|san1",
+                  "号|hao4",
+                  "楼|lou2",
+                  "我|wo3",
+                  "朋友|peng2 you5",
+                  "在|zai4",
+                  "上面|shang4 mian4",
+                  "等|deng3",
+                  "您|nin2"
+                ],
+                "spoken": "shi4/san1/hao4/lou2 . wo3/peng2 you5/zai4/shang4 mian5/deng3/nin2 .",
+                "de": "Es ist Haus 3. Meine Freundin wartet oben auf Sie.",
+                "why": "Der Fahrer fragt nach dem Stockwerk (几层), nicht nach dem Haus."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv01-05",
+          "who": "siji",
+          "zh": "我回来了！十五层没有人啊。",
+          "words": [
+            "我|wo3",
+            "回来|hui2 lai2",
+            "了|le5",
+            "十|shi2",
+            "五|wu3",
+            "层|ceng2",
+            "没有|mei2 you3",
+            "人|ren2",
+            "啊|a5"
+          ],
+          "spoken": "wo3/hui2 lai5/le5 ! shi2/wu3/ceng2/mei2 you3/ren2/a5 .",
+          "de": "Da bin ich wieder! Im vierzehnten Stock ist niemand.",
+          "lit": "Ich bin zurückgekommen! Im 15. Geschoss gibt es niemanden."
+        },
+        {
+          "id": "h3-cv01-06",
+          "who": "lena",
+          "zh": "十五层？我们家是五层啊！",
+          "words": [
+            "十|shi2",
+            "五|wu3",
+            "层|ceng2",
+            "我们|wo3 men5",
+            "家|jia1",
+            "是|shi4",
+            "五|wu3",
+            "层|ceng2",
+            "啊|a5"
+          ],
+          "spoken": "shi2/wu3/ceng2 ? wo3 men5/jia1/shi4/wu3/ceng2/a5 !",
+          "de": "Im vierzehnten? Wir wohnen im vierten!",
+          "lit": "15. Geschoss? Unsere Wohnung ist (im) 5. Geschoss!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没关系，您把箱子放在十五层吧。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "您|nin2",
+                  "把|ba3",
+                  "箱子|xiang1 zi5",
+                  "放|fang4",
+                  "在|zai4",
+                  "十|shi2",
+                  "五|wu3",
+                  "层|ceng2",
+                  "吧|ba5"
+                ],
+                "spoken": "mei2 guan1 xi5 , nin2/ba3/xiang1 zi5/fang4/zai4/shi2/wu3/ceng2/ba5 .",
+                "de": "Macht nichts, stellen Sie die Kiste in den vierzehnten Stock.",
+                "why": "Die Kiste gehört in eure Wohnung im 五层, nicht in den 十五层."
+              },
+              {
+                "zh": "十五层？您坐电梯上去的吗？",
+                "words": [
+                  "十|shi2",
+                  "五|wu3",
+                  "层|ceng2",
+                  "您|nin2",
+                  "坐|zuo4",
+                  "电梯|dian4 ti1",
+                  "上去|shang4 qu4",
+                  "的|de5",
+                  "吗|ma5"
+                ],
+                "spoken": "shi2/wu3/ceng2 ? nin2/zuo4/dian4 ti1/shang4 qu5/de5/ma5 ?",
+                "de": "Im vierzehnten? Sind Sie mit dem Aufzug hochgefahren?",
+                "why": "Der Aufzug ist kaputt. Das hast du dem Fahrer selbst gesagt."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv01-07",
+          "who": "siji",
+          "zh": "你说的是十五层啊！",
+          "words": [
+            "你|ni3",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "十|shi2",
+            "五|wu3",
+            "层|ceng2",
+            "啊|a5"
+          ],
+          "spoken": "ni3/shuo1/de5/shi4/shi2/wu3/ceng2/a5 !",
+          "de": "Sie haben den vierzehnten gesagt!",
+          "lit": "Was du gesagt hast, war 15. Geschoss!"
+        },
+        {
+          "id": "h3-cv01-08",
+          "who": "lena",
+          "zh": "我说的是“是五层”！",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "的|de5",
+            "是|shi4",
+            "是|shi4",
+            "五|wu3",
+            "层|ceng2"
+          ],
+          "spoken": "wo3/shuo1/de5/shi4/shi4/wu3/ceng2 !",
+          "de": "Ich habe gesagt: „Es ist der vierte!“",
+          "lit": "Was ich gesagt habe, war: „(Es) ist (das) 5. Geschoss“!",
+          "note": "是 (shì) und 十 (shí) unterscheiden sich nur im Ton. 是五层 klingt darum fast wie 十五层.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "对不起，我说错了。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "说|shuo1",
+                  "错|cuo4",
+                  "了|le5"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3/shuo1/cuo4/le5 .",
+                "de": "Entschuldigung, ich habe mich versprochen.",
+                "why": "Du hast richtig 是五层 gesagt. Falsch gehört hat der Fahrer."
+              },
+              {
+                "zh": "您说得对，我们家是十五层。",
+                "words": [
+                  "您|nin2",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "我们|wo3 men5",
+                  "家|jia1",
+                  "是|shi4",
+                  "十|shi2",
+                  "五|wu3",
+                  "层|ceng2"
+                ],
+                "spoken": "nin2/shuo1/de5/dui4 , wo3 men5/jia1/shi4/shi2/wu3/ceng2 .",
+                "de": "Sie haben recht, wir wohnen im vierzehnten Stock.",
+                "why": "Eure Wohnung ist im 五层, nicht im 十五层."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv01-09",
+          "who": "siji",
+          "zh": "五层？看来我听错了。那个箱子还在十五层呢！",
+          "words": [
+            "五|wu3",
+            "层|ceng2",
+            "看来|kan4 lai2",
+            "我|wo3",
+            "听|ting1",
+            "错|cuo4",
+            "了|le5",
+            "那个|na4 ge5",
+            "箱子|xiang1 zi5",
+            "还|hai2",
+            "在|zai4",
+            "十|shi2",
+            "五|wu3",
+            "层|ceng2",
+            "呢|ne5"
+          ],
+          "spoken": "wu3/ceng2 ? kan4 lai2/wo3/ting1/cuo4/le5 . na4 ge5/xiang1 zi5/hai2/zai4/shi2/wu3/ceng2/ne5 !",
+          "de": "Im vierten? Wie es aussieht, habe ich mich verhört. Die Kiste ist noch im vierzehnten Stock!",
+          "lit": "5. Geschoss? Anscheinend habe ich falsch gehört. Jene Kiste ist noch im 15. Geschoss!"
+        },
+        {
+          "id": "h3-cv01-10",
+          "who": "lena",
+          "zh": "您休息一下吧，我让保罗去拿。他每天早上都跑步！",
+          "words": [
+            "您|nin2",
+            "休息|xiu1 xi5",
+            "一下|yi2 xia4",
+            "吧|ba5",
+            "我|wo3",
+            "让|rang4",
+            "保罗|bao3 luo2",
+            "去|qu4",
+            "拿|na2",
+            "他|ta1",
+            "每|mei3",
+            "天|tian1",
+            "早上|zao3 shang5",
+            "都|dou1",
+            "跑步|pao3 bu4"
+          ],
+          "spoken": "nin2/xiu1 xi5/yi2 xia4/ba5 , wo3/rang4/bao3 luo2/qu4/na2 . ta1/mei3/tian1/zao3 shang5/dou1/pao3 bu4 !",
+          "de": "Ruhen Sie sich kurz aus, ich lasse Paul sie holen. Er joggt jeden Morgen!",
+          "lit": "Ruhen Sie sich ein bisschen aus, ich lasse Paul hingehen und (sie) holen. Er joggt jeden Morgen!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那个箱子在哪儿？",
+                "words": [
+                  "那个|na4 ge5",
+                  "箱子|xiang1 zi5",
+                  "在|zai4",
+                  "哪儿|na3 r5"
+                ],
+                "spoken": "na4 ge5/xiang1 zi5/zai4/na3 r5 ?",
+                "de": "Wo ist die Kiste?",
+                "why": "Das hat der Fahrer gerade gesagt: im 十五层."
+              },
+              {
+                "zh": "看来您没听错。",
+                "words": [
+                  "看来|kan4 lai2",
+                  "您|nin2",
+                  "没|mei2",
+                  "听|ting1",
+                  "错|cuo4"
+                ],
+                "spoken": "kan4 lai2/nin2/mei2/ting1/cuo4 .",
+                "de": "Wie es aussieht, haben Sie sich nicht verhört.",
+                "why": "Der Fahrer hat sich verhört: Eure Wohnung ist im 五层."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum kommt der Fahrer zu spät?",
+          "options": [
+            "Unterwegs war zu viel Verkehr.",
+            "Der Aufzug war kaputt.",
+            "Er hat zu lange geschlafen."
+          ],
+          "answer": 0,
+          "at": "h3-cv01-01"
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv01-09",
+          "gap": 5,
+          "wrong": [
+            "对|dui4",
+            "懂|dong3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv01-04",
+          "at": "h3-cv01-06",
+          "q": {
+            "id": "h3-cv01-q1",
+            "zh": "司机为什么在十五层没有看见丽娜的朋友？",
+            "words": [
+              "司机|si1 ji1",
+              "为什么|wei4 shen2 me5",
+              "在|zai4",
+              "十|shi2",
+              "五|wu3",
+              "层|ceng2",
+              "没有|mei2 you3",
+              "看见|kan4 jian4",
+              "丽娜|li4 na4",
+              "的|de5",
+              "朋友|peng2 you5"
+            ],
+            "spoken": "si1 ji1/wei4 shen2 me5/zai4/shi2/wu3/ceng2/mei2 you3/kan4 jian4/li4 na4/de5/peng2 you5 ?",
+            "de": "Warum hat der Fahrer Lenas Freundin im vierzehnten Stock nicht gesehen?"
+          },
+          "options": [
+            {
+              "id": "h3-cv01-q1a",
+              "zh": "因为她在五层。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "在|zai4",
+                "五|wu3",
+                "层|ceng2"
+              ],
+              "spoken": "yin1 wei4/ta1/zai4/wu3/ceng2 .",
+              "de": "Weil sie im vierten Stock war."
+            },
+            {
+              "id": "h3-cv01-q1b",
+              "zh": "因为她不在家。",
+              "words": [
+                "因为|yin1 wei4",
+                "她|ta1",
+                "不|bu4",
+                "在|zai4",
+                "家|jia1"
+              ],
+              "spoken": "yin1 wei4/ta1/bu2/zai4/jia1 .",
+              "de": "Weil sie nicht zu Hause war."
+            },
+            {
+              "id": "h3-cv01-q1c",
+              "zh": "因为司机来晚了。",
+              "words": [
+                "因为|yin1 wei4",
+                "司机|si1 ji1",
+                "来|lai2",
+                "晚|wan3",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/si1 ji1/lai2/wan3/le5 .",
+              "de": "Weil der Fahrer zu spät gekommen ist."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv01-01",
+            "h3-cv01-03",
+            "h3-cv01-05",
+            "h3-cv01-07"
+          ]
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv01-07",
+            "h3-cv01-08",
+            "h3-cv01-09"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv01-09",
+          "q": {
+            "id": "h3-cv01-q2",
+            "zh": "司机把大箱子放在几层了？",
+            "words": [
+              "司机|si1 ji1",
+              "把|ba3",
+              "大|da4",
+              "箱子|xiang1 zi5",
+              "放|fang4",
+              "在|zai4",
+              "几|ji3",
+              "层|ceng2",
+              "了|le5"
+            ],
+            "spoken": "si1 ji1/ba3/da4/xiang1 zi5/fang4/zai4/ji3/ceng2/le5 ?",
+            "de": "In welchen Stock hat der Fahrer die große Kiste gestellt?"
+          },
+          "options": [
+            {
+              "id": "h3-cv01-q2a",
+              "zh": "十五层。",
+              "words": [
+                "十|shi2",
+                "五|wu3",
+                "层|ceng2"
+              ],
+              "spoken": "shi2/wu3/ceng2 .",
+              "de": "In den vierzehnten."
+            },
+            {
+              "id": "h3-cv01-q2b",
+              "zh": "五层。",
+              "words": [
+                "五|wu3",
+                "层|ceng2"
+              ],
+              "spoken": "wu3/ceng2 .",
+              "de": "In den vierten."
+            },
+            {
+              "id": "h3-cv01-q2c",
+              "zh": "四层。",
+              "words": [
+                "四|si4",
+                "层|ceng2"
+              ],
+              "spoken": "si4/ceng2 .",
+              "de": "In den dritten."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wer soll die Kiste holen?",
+          "options": [
+            "Paul",
+            "Lenas Freundin",
+            "der Fahrer"
+          ],
+          "answer": 0,
+          "at": "h3-cv01-10"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "箱子|xiang1 zi5",
+            "楼梯|lou2 ti1",
+            "休息|xiu1 xi5",
+            "跑步|pao3 bu4"
+          ]
+        },
+        {
+          "type": "who",
+          "line": "h3-cv01-03"
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    }
+  ]
+}

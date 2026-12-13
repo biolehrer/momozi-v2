@@ -259,3 +259,14 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Ein großes neues Sofa hat Haoran im Netz gekauft, ein älteres kam von Xinyis Eltern. Das alte schenken die beiden den neuen Nachbarn. Haoran duscht gern abends und hat einer der beiden seinen alten Computer geschenkt.
 - Über ihnen im 六层 zieht eine Familie ein: 王叔叔 und 李阿姨, auf Deutsch Herr Wang und Frau Li (weder Lenas Lehrer noch Pauls Kollegin), ein Ehepaar mit einem kleinen Kind und einer Katze. Frau Li ist sehr herzlich und schenkt den beiden einen selbst gebackenen Kuchen. Das Kind sagt zu Lena 阿姨 statt 姐姐, wie Kinder sonst junge Frauen nennen; daran knüpft die Geschichte „Tante Lena“ an.
 - Lena und Xinyi reden die Nachbarn mit 叔叔 und 阿姨 an, wie man Ältere aus der Nachbarschaft anspricht.
+
+| Nach | Text | Worum es geht |
+| --- | --- | --- |
+| Wohnung gesucht | Podcast „Ausziehen“ | Xinyi zieht mit Lena zusammen, zehn Minuten zu Fuß von ihren Eltern. Ihre Mutter war dagegen, ist jetzt einverstanden, bringt aber jeden Abend Essen, weil sie ihr Essen besser findet als Xinyis. Für Haoran ist das kein Ausziehen. Ein Zimmer für ihn gibt es nicht, aber er hilft am Samstag beim Umzug und bekommt dafür Jiaozi. |
+| Umzugstag | Gespräch „Zehn Stockwerke zu hoch“ | Der Fahrer der Umzugsfirma kommt wegen des Verkehrs zu spät. Lena sagt 是五层, er hört 十五层 und trägt die erste Kiste über die Treppe zehn Stockwerke zu hoch. Holen soll sie Paul, der jeden Morgen läuft. |
+| Neue Nachbarn | Geschichte „Tante Lena“ | Der vierjährige Sohn der Nachbarn nennt Xinyi 姐姐, Lena aber 阿姨. Xinyi meint, Lena gehe zu spät ins Bett, und nimmt ihr abends das Handy ab. Am nächsten Morgen nennt der Junge den Grund: Lena ist größer als seine Mutter. Seitdem setzt Lena sich hin, sobald sie ihn sieht. |
+
+Was die HSK-3-Texte über die Figuren festlegen:
+
+- Die neue Wohnung liegt zehn Minuten zu Fuß von Xinyis Eltern. Xinyis Mutter war gegen den Auszug, ist jetzt einverstanden und bringt jeden Abend Essen vorbei, weil sie ihr Essen besser findet als Xinyis; Lena freut sich darüber.
+- Das Kind von 王叔叔 und 李阿姨 ist ein Junge, vier Jahre alt. Lena ist größer als Frau Li.
