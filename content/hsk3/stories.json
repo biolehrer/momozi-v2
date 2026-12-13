@@ -436,6 +436,456 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-st03",
+      "title": "Urlaub im Juli",
+      "scene": "Haoran fragt seinen Chef nach Urlaub und rechnet mit einem Nein.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st03-01",
+          "zh": "七月欣怡有假期，浩然想跟她和丽娜一起去旅游。",
+          "words": [
+            "七|qi1",
+            "月|yue4",
+            "欣怡|xin1 yi2",
+            "有|you3",
+            "假期|jia4 qi1",
+            "浩然|hao4 ran2",
+            "想|xiang3",
+            "跟|gen1",
+            "她|ta1",
+            "和|he2",
+            "丽娜|li4 na4",
+            "一起|yi4 qi3",
+            "去|qu4",
+            "旅游|lv3 you2"
+          ],
+          "spoken": "qi1/yue4/xin1 yi2/you3/jia4 qi1 , hao4 ran2/xiang3/gen1/ta1/he2/li4 na4/yi4 qi3/qu4/lv3 you2 .",
+          "de": "Im Juli hat Xinyi Ferien, und Haoran möchte mit ihr und Lena verreisen.",
+          "lit": "Im Juli hat Xinyi Ferien, Haoran möchte mit ihr und Lena zusammen reisen gehen."
+        },
+        {
+          "id": "h3-st03-02",
+          "zh": "所以他必须先向经理请几天假。",
+          "words": [
+            "所以|suo3 yi3",
+            "他|ta1",
+            "必须|bi4 xu1",
+            "先|xian1",
+            "向|xiang4",
+            "经理|jing1 li3",
+            "请|qing3|请假",
+            "几|ji3",
+            "天|tian1",
+            "假|jia4|请假"
+          ],
+          "spoken": "suo2 yi3/ta1/bi4 xu1/xian1/xiang4/jing1 li2/qing2/ji3/tian1/jia4 .",
+          "de": "Dafür muss er zuerst beim Chef ein paar Tage Urlaub beantragen.",
+          "lit": "Darum muss er zuerst beim Chef um ein paar Tage Urlaub bitten."
+        },
+        {
+          "id": "h3-st03-03",
+          "zh": "但是最近浩然开会迟到了，还发错了邮箱。他认为经理可能不同意，所以准备了半天。",
+          "words": [
+            "但是|dan4 shi4",
+            "最近|zui4 jin4",
+            "浩然|hao4 ran2",
+            "开会|kai1 hui4",
+            "迟到|chi2 dao4",
+            "了|le5",
+            "还|hai2",
+            "发|fa1",
+            "错|cuo4",
+            "了|le5",
+            "邮箱|you2 xiang1",
+            "他|ta1",
+            "认为|ren4 wei2",
+            "经理|jing1 li3",
+            "可能|ke3 neng2",
+            "不|bu4",
+            "同意|tong2 yi4",
+            "所以|suo3 yi3",
+            "准备|zhun3 bei4",
+            "了|le5",
+            "半天|ban4 tian1"
+          ],
+          "spoken": "dan4 shi4/zui4 jin4/hao4 ran2/kai1 hui4/chi2 dao4/le5 , hai2/fa1/cuo4/le5/you2 xiang1 . ta1/ren4 wei2/jing1 li2/ke3 neng2/bu4/tong2 yi4 , suo2 yi2/zhun3 bei4/le5/ban4 tian1 .",
+          "de": "Aber Haoran ist neulich zu spät zur Sitzung gekommen und hat eine E-Mail an die falsche Adresse geschickt. Er glaubt, der Chef ist vielleicht nicht einverstanden, deshalb hat er sich lange vorbereitet.",
+          "lit": "Aber in letzter Zeit ist Haoran zur Sitzung zu spät gekommen und hat außerdem ans falsche Postfach geschickt. Er meint, der Chef ist vielleicht nicht einverstanden, darum hat er sich einen halben Tag vorbereitet."
+        },
+        {
+          "id": "h3-st03-04",
+          "para": true,
+          "zh": "今天上午，浩然去了经理的办公室。他说想请几天假，经理马上就同意了。",
+          "words": [
+            "今天|jin1 tian1",
+            "上午|shang4 wu3",
+            "浩然|hao4 ran2",
+            "去|qu4",
+            "了|le5",
+            "经理|jing1 li3",
+            "的|de5",
+            "办公室|ban4 gong1 shi4",
+            "他|ta1",
+            "说|shuo1",
+            "想|xiang3",
+            "请|qing3|请假",
+            "几|ji3",
+            "天|tian1",
+            "假|jia4|请假",
+            "经理|jing1 li3",
+            "马上|ma3 shang4",
+            "就|jiu4",
+            "同意|tong2 yi4",
+            "了|le5"
+          ],
+          "spoken": "jin1 tian1/shang4 wu3 , hao4 ran2/qu4/le5/jing1 li3/de5/ban4 gong1 shi4 . ta1/shuo1/xiang2/qing2/ji3/tian1/jia4 , jing1 li2/ma3 shang4/jiu4/tong2 yi4/le5 .",
+          "de": "Heute Vormittag geht Haoran ins Büro des Chefs. Er sagt, er möchte ein paar Tage Urlaub nehmen, und der Chef ist sofort einverstanden.",
+          "lit": "Heute Vormittag ging Haoran ins Büro des Chefs. Er sagte, er möchte ein paar Tage Urlaub, der Chef stimmte sofort zu."
+        },
+        {
+          "id": "h3-st03-05",
+          "zh": "经理还说，浩然工作了一年，该休假了。",
+          "words": [
+            "经理|jing1 li3",
+            "还|hai2",
+            "说|shuo1",
+            "浩然|hao4 ran2",
+            "工作|gong1 zuo4",
+            "了|le5",
+            "一|yi1",
+            "年|nian2",
+            "该|gai1",
+            "休假|xiu1 jia4",
+            "了|le5"
+          ],
+          "spoken": "jing1 li3/hai2/shuo1 , hao4 ran2/gong1 zuo4/le5/yi4/nian2 , gai1/xiu1 jia4/le5 .",
+          "de": "Der Chef sagt außerdem, Haoran habe ein Jahr gearbeitet, jetzt sei Urlaub dran.",
+          "lit": "Der Chef sagte außerdem, Haoran hat ein Jahr gearbeitet, es ist Zeit, Urlaub zu machen."
+        },
+        {
+          "id": "h3-st03-06",
+          "zh": "浩然觉得很奇怪：经理今天怎么这么好？",
+          "words": [
+            "浩然|hao4 ran2",
+            "觉得|jue2 de5",
+            "很|hen3",
+            "奇怪|qi2 guai4",
+            "经理|jing1 li3",
+            "今天|jin1 tian1",
+            "怎么|zen3 me5",
+            "这么|zhe4 me5",
+            "好|hao3"
+          ],
+          "spoken": "hao4 ran2/jue2 de5/hen3/qi2 guai4 : jing1 li3/jin1 tian1/zen3 me5/zhe4 me5/hao3 ?",
+          "de": "Haoran findet das sehr seltsam: Warum ist der Chef heute so nett?",
+          "lit": "Haoran findet es sehr seltsam: Wieso ist der Chef heute so gut?"
+        },
+        {
+          "id": "h3-st03-07",
+          "para": true,
+          "zh": "下午，老李告诉他，经理七月也要休假两个星期，所以最近特别高兴。",
+          "words": [
+            "下午|xia4 wu3",
+            "老|lao3",
+            "李|li3",
+            "告诉|gao4 su5",
+            "他|ta1",
+            "经理|jing1 li3",
+            "七|qi1",
+            "月|yue4",
+            "也|ye3",
+            "要|yao4",
+            "休假|xiu1 jia4",
+            "两|liang3",
+            "个|ge4",
+            "星期|xing1 qi1",
+            "所以|suo3 yi3",
+            "最近|zui4 jin4",
+            "特别|te4 bie2",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "xia4 wu3 , lao2/li3/gao4 su5/ta1 , jing1 li3/qi1/yue4/ye3/yao4/xiu1 jia4/liang3/ge5/xing1 qi1 , suo2 yi3/zui4 jin4/te4 bie2/gao1 xing4 .",
+          "de": "Am Nachmittag erzählt ihm Lao Li, dass der Chef im Juli auch zwei Wochen Urlaub macht. Deshalb ist er in letzter Zeit so gut gelaunt.",
+          "lit": "Am Nachmittag sagt Lao Li ihm, der Chef will im Juli auch zwei Wochen Urlaub machen, darum ist er in letzter Zeit besonders froh."
+        },
+        {
+          "id": "h3-st03-08",
+          "zh": "老李还说，如果经理不在，大家就不用开会，中午还可以多睡一会儿。",
+          "words": [
+            "老|lao3",
+            "李|li3",
+            "还|hai2",
+            "说|shuo1",
+            "如果|ru2 guo3",
+            "经理|jing1 li3",
+            "不|bu4",
+            "在|zai4",
+            "大家|da4 jia1",
+            "就|jiu4",
+            "不用|bu2 yong4",
+            "开会|kai1 hui4",
+            "中午|zhong1 wu3",
+            "还|hai2",
+            "可以|ke3 yi3",
+            "多|duo1",
+            "睡|shui4",
+            "一会儿|yi2 hui4 r5"
+          ],
+          "spoken": "lao2/li3/hai2/shuo1 , ru2 guo3/jing1 li3/bu2/zai4 , da4 jia1/jiu4/bu2 yong4/kai1 hui4 , zhong1 wu3/hai2/ke2 yi3/duo1/shui4/yi2 hui4 r5 .",
+          "de": "Lao Li sagt außerdem: Wenn der Chef nicht da ist, gibt es keine Sitzungen, und mittags kann man länger schlafen.",
+          "lit": "Lao Li sagt außerdem, wenn der Chef nicht da ist, brauchen alle keine Sitzung zu haben, und mittags kann man noch etwas mehr schlafen."
+        },
+        {
+          "id": "h3-st03-09",
+          "zh": "所以老李七月不但不休假，而且每天都想来上班。",
+          "words": [
+            "所以|suo3 yi3",
+            "老|lao3",
+            "李|li3",
+            "七|qi1",
+            "月|yue4",
+            "不但|bu2 dan4",
+            "不|bu4",
+            "休假|xiu1 jia4",
+            "而且|er2 qie3",
+            "每|mei3",
+            "天|tian1",
+            "都|dou1",
+            "想|xiang3",
+            "来|lai2",
+            "上班|shang4 ban1"
+          ],
+          "spoken": "suo2 yi2/lao2/li3/qi1/yue4/bu2 dan4/bu4/xiu1 jia4 , er2 qie2/mei3/tian1/dou1/xiang3/lai2/shang4 ban1 .",
+          "de": "Deshalb nimmt Lao Li im Juli nicht nur keinen Urlaub, sondern will auch jeden Tag zur Arbeit kommen.",
+          "lit": "Darum macht Lao Li im Juli nicht nur keinen Urlaub, sondern will auch jeden Tag zur Arbeit kommen."
+        },
+        {
+          "id": "h3-st03-10",
+          "zh": "现在浩然遇到了一个难题：七月去旅游，还是在没有经理的公司上班？",
+          "words": [
+            "现在|xian4 zai4",
+            "浩然|hao4 ran2",
+            "遇到|yu4 dao4",
+            "了|le5",
+            "一|yi1",
+            "个|ge4",
+            "难题|nan2 ti2",
+            "七|qi1",
+            "月|yue4",
+            "去|qu4",
+            "旅游|lv3 you2",
+            "还是|hai2 shi5",
+            "在|zai4",
+            "没有|mei2 you3",
+            "经理|jing1 li3",
+            "的|de5",
+            "公司|gong1 si1",
+            "上班|shang4 ban1"
+          ],
+          "spoken": "xian4 zai4/hao4 ran2/yu4 dao4/le5/yi2/ge5/nan2 ti2 : qi1/yue4/qu4/lv3 you2 , hai2 shi5/zai4/mei2 you3/jing1 li3/de5/gong1 si1/shang4 ban1 ?",
+          "de": "Jetzt steht Haoran vor einem schwierigen Problem: Im Juli verreisen oder in der Firma ohne Chef arbeiten?",
+          "lit": "Jetzt ist Haoran auf ein schwieriges Problem gestoßen: Im Juli reisen gehen oder in der Firma ohne Chef arbeiten?"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Warum möchte Haoran Urlaub nehmen?",
+          "options": [
+            "Er möchte im Juli mit Xinyi und Lena verreisen.",
+            "Er ist krank.",
+            "Er möchte seine Eltern besuchen."
+          ],
+          "answer": 0,
+          "at": "h3-st03-02"
+        },
+        {
+          "q": "Warum denkt Haoran, dass der Chef vielleicht Nein sagt?",
+          "options": [
+            "Er kam zu spät zur Sitzung und hat eine E-Mail falsch geschickt.",
+            "Er hat schon zu viel Urlaub gemacht.",
+            "Der Chef mag keine Reisen."
+          ],
+          "answer": 0,
+          "at": "h3-st03-03"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st03-04",
+          "at": "h3-st03-06",
+          "q": {
+            "id": "h3-st03-q1",
+            "zh": "浩然想请几天假，经理同意了吗？",
+            "words": [
+              "浩然|hao4 ran2",
+              "想|xiang3",
+              "请|qing3|请假",
+              "几|ji3",
+              "天|tian1",
+              "假|jia4|请假",
+              "经理|jing1 li3",
+              "同意|tong2 yi4",
+              "了|le5",
+              "吗|ma5"
+            ],
+            "spoken": "hao4 ran2/xiang2/qing2/ji3/tian1/jia4 , jing1 li3/tong2 yi4/le5/ma5 ?",
+            "de": "Haoran möchte ein paar Tage Urlaub nehmen. Ist der Chef einverstanden?"
+          },
+          "options": [
+            {
+              "id": "h3-st03-q1a",
+              "zh": "同意了，他马上就同意了。",
+              "words": [
+                "同意|tong2 yi4",
+                "了|le5",
+                "他|ta1",
+                "马上|ma3 shang4",
+                "就|jiu4",
+                "同意|tong2 yi4",
+                "了|le5"
+              ],
+              "spoken": "tong2 yi4/le5 , ta1/ma3 shang4/jiu4/tong2 yi4/le5 .",
+              "de": "Ja, er ist sofort einverstanden."
+            },
+            {
+              "id": "h3-st03-q1b",
+              "zh": "没同意，他说七月工作太多。",
+              "words": [
+                "没|mei2",
+                "同意|tong2 yi4",
+                "他|ta1",
+                "说|shuo1",
+                "七|qi1",
+                "月|yue4",
+                "工作|gong1 zuo4",
+                "太|tai4",
+                "多|duo1"
+              ],
+              "spoken": "mei2/tong2 yi4 , ta1/shuo1/qi1/yue4/gong1 zuo4/tai4/duo1 .",
+              "de": "Nein, er sagt, im Juli gibt es zu viel Arbeit."
+            },
+            {
+              "id": "h3-st03-q1c",
+              "zh": "他说下个星期再决定。",
+              "words": [
+                "他|ta1",
+                "说|shuo1",
+                "下|xia4",
+                "个|ge4",
+                "星期|xing1 qi1",
+                "再|zai4",
+                "决定|jue2 ding4"
+              ],
+              "spoken": "ta1/shuo1/xia4/ge5/xing1 qi1/zai4/jue2 ding4 .",
+              "de": "Er sagt, er entscheidet erst nächste Woche."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "zh",
+          "at": "h3-st03-07",
+          "q": {
+            "id": "h3-st03-q2",
+            "zh": "经理为什么最近特别高兴？",
+            "words": [
+              "经理|jing1 li3",
+              "为什么|wei4 shen2 me5",
+              "最近|zui4 jin4",
+              "特别|te4 bie2",
+              "高兴|gao1 xing4"
+            ],
+            "spoken": "jing1 li3/wei4 shen2 me5/zui4 jin4/te4 bie2/gao1 xing4 ?",
+            "de": "Warum ist der Chef in letzter Zeit so gut gelaunt?"
+          },
+          "options": [
+            {
+              "id": "h3-st03-q2a",
+              "zh": "他七月也要休假。",
+              "words": [
+                "他|ta1",
+                "七|qi1",
+                "月|yue4",
+                "也|ye3",
+                "要|yao4",
+                "休假|xiu1 jia4"
+              ],
+              "spoken": "ta1/qi1/yue4/ye3/yao4/xiu1 jia4 .",
+              "de": "Er macht im Juli auch Urlaub."
+            },
+            {
+              "id": "h3-st03-q2b",
+              "zh": "浩然不迟到了。",
+              "words": [
+                "浩然|hao4 ran2",
+                "不|bu4",
+                "迟到|chi2 dao4",
+                "了|le5"
+              ],
+              "spoken": "hao4 ran2/bu4/chi2 dao4/le5 .",
+              "de": "Haoran kommt nicht mehr zu spät."
+            },
+            {
+              "id": "h3-st03-q2c",
+              "zh": "老李请他吃饭了。",
+              "words": [
+                "老|lao3",
+                "李|li3",
+                "请|qing3",
+                "他|ta1",
+                "吃|chi1",
+                "饭|fan4",
+                "了|le5"
+              ],
+              "spoken": "lao2/li2/qing3/ta1/chi1/fan4/le5 .",
+              "de": "Lao Li hat ihn zum Essen eingeladen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-st03-09",
+          "gap": 8,
+          "wrong": [
+            "但是|dan4 shi4",
+            "所以|suo3 yi3"
+          ]
+        },
+        {
+          "q": "Warum will Lao Li im Juli keinen Urlaub machen?",
+          "options": [
+            "Ohne Chef gibt es keine Sitzungen, und mittags kann er länger schlafen.",
+            "Er hat kein Geld für eine Reise.",
+            "Der Chef hat es ihm nicht erlaubt."
+          ],
+          "answer": 0,
+          "at": "h3-st03-09"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st03-07",
+            "h3-st03-08",
+            "h3-st03-09"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "假期|jia4 qi1",
+            "经理|jing1 li3",
+            "同意|tong2 yi4",
+            "难题|nan2 ti2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
