@@ -594,10 +594,12 @@
       "lines": [
         {
           "words": [
-            "收到|shou1 dao4"
+            "收到|shou1 dao4",
+            "收|shou1"
           ],
           "text": "Etwas bekommen, das jemand schickt: 我收到了你的邮件。",
-          "cue": "bekommen, was jemand schickt"
+          "later": "收 allein heißt „annehmen“: 这个礼物我不能收。",
+          "cue": "bekommen, was jemand schickt; annehmen"
         },
         {
           "words": [
@@ -608,6 +610,13 @@
         }
       ],
       "quiz": [
+        {
+          "text": "Lena will so viel Geld nicht annehmen.",
+          "answer": "收|shou1",
+          "wrong": [
+            "接|jie1"
+          ]
+        },
         {
           "text": "Du holst eine Freundin am Bahnhof ab.",
           "answer": "接|jie1",
@@ -929,6 +938,56 @@
           "answer": "差不多|cha4 bu5 duo1",
           "wrong": [
             "大概|da4 gai4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jung-klein",
+      "de": "jung, klein",
+      "lines": [
+        {
+          "words": [
+            "年轻|nian2 qing1"
+          ],
+          "text": "„Jung“ bei Erwachsenen: 他看起来很年轻。 年轻人 sind junge Leute.",
+          "cue": "jung (Erwachsene)"
+        },
+        {
+          "words": [
+            "小|xiao3"
+          ],
+          "text": "„Klein“ allgemein, bei Menschen auch „jünger“: 这个杯子太小了。",
+          "cue": "klein; jünger"
+        },
+        {
+          "words": [
+            "矮|ai3"
+          ],
+          "text": "„Klein“ von Wuchs, das Gegenteil von 高: 姐姐比她男朋友矮很多。",
+          "cue": "klein gewachsen, nicht groß"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Die Mutter sieht aus, als wäre sie erst dreißig.",
+          "answer": "年轻|nian2 qing1",
+          "wrong": [
+            "矮|ai3"
+          ]
+        },
+        {
+          "text": "Haoran ist zwei Jahre jünger als seine Schwester.",
+          "answer": "小|xiao3",
+          "wrong": [
+            "年轻|nian2 qing1"
+          ]
+        },
+        {
+          "text": "Die Schwester reicht ihrem Freund nur bis zur Schulter.",
+          "answer": "矮|ai3",
+          "wrong": [
+            "小|xiao3"
           ]
         }
       ]
@@ -1464,6 +1523,102 @@
         "时|shi2"
       ],
       "why": "的话 nennt eine Bedingung, „falls“ (下雨的话); 时 ist zeitlich „wenn, als“ (吃饭时), kurz für 的时候."
+    },
+    {
+      "words": [
+        "久|jiu3",
+        "好久|hao3 jiu3"
+      ],
+      "why": "好久 heißt „sehr lange“ (好久不见); 久 steht in Fragen und Verneinungen (多久, 不久) und nach 很 (等了很久)."
+    },
+    {
+      "words": [
+        "见|jian4",
+        "见面|jian4 mian4"
+      ],
+      "why": "见面 steht ohne Objekt (我们见面吧) und lässt sich trennen (见过面); 见 nimmt die Person direkt (见朋友)."
+    },
+    {
+      "words": [
+        "认得|ren4 de5",
+        "认识|ren4 shi5",
+        "知道|zhi1 dao4"
+      ],
+      "why": "认得 heißt „(wieder)erkennen“ (你还认得我吗？, 认得这个字); 认识 „kennen, kennenlernen“ bei Menschen, 知道 „wissen“."
+    },
+    {
+      "words": [
+        "聊|liao2",
+        "聊天儿|liao2 tian1 r5"
+      ],
+      "why": "聊天儿 steht ohne Objekt (我们在聊天儿); 聊 nimmt ein Thema (聊什么？)."
+    },
+    {
+      "words": [
+        "头发|tou2 fa5",
+        "毛|mao2"
+      ],
+      "why": "毛 übt der Kurs als Geld (五毛); das Kopfhaar heißt 头发."
+    },
+    {
+      "words": [
+        "出发|chu1 fa1",
+        "起飞|qi3 fei1"
+      ],
+      "why": "Deutsches „starten“: 出发 heißt „aufbrechen, losfahren“ (几点出发？), 起飞 nur „abheben“ beim Flugzeug."
+    },
+    {
+      "words": [
+        "照相|zhao4 xiang4",
+        "拍照|pai1 zhao4"
+      ],
+      "why": "Beide heißen „fotografieren“: 拍照 hört man heute am meisten, 照相 etwas älter."
+    },
+    {
+      "words": [
+        "一下|yi2 xia4",
+        "短|duan3"
+      ],
+      "why": "Deutsches „kurz“: 短 ist kurz in Länge oder Zeit (短头发), 一下 hinter dem Verb „kurz mal“ (看一下)."
+    },
+    {
+      "words": [
+        "女|nv3",
+        "女人|nv3 ren2",
+        "女士|nv3 shi4"
+      ],
+      "why": "女 steht vor anderen Wörtern (女儿, 女朋友); allein heißt „Frau“ 女人, höflich und als Anrede 女士."
+    },
+    {
+      "words": [
+        "男|nan2",
+        "男人|nan2 ren2"
+      ],
+      "why": "男 steht vor anderen Wörtern (男朋友, 男老师); allein heißt „Mann“ 男人."
+    },
+    {
+      "words": [
+        "不久|bu4 jiu3",
+        "快|kuai4",
+        "快要|kuai4 yao4"
+      ],
+      "why": "快 und 快要 sagen, dass etwas gleich geschieht (快要结婚了); 不久 erzählt „bald darauf“ und steht vorn: 不久他们就结婚了."
+    },
+    {
+      "words": [
+        "像|xiang4",
+        "多|duo1",
+        "怎么|zen3 me5",
+        "怎么样|zen3 me5 yang4"
+      ],
+      "why": "Deutsches „wie“: 像 vergleicht (他像老师), 怎么 fragt nach der Art (怎么走？), 怎么样 nach dem Urteil, 多 vor Adjektiven „wie sehr“ (多高？)."
+    },
+    {
+      "words": [
+        "脸|lian3",
+        "面|mian4"
+      ],
+      "why": "Das Gesicht heißt 脸; 面 übt der Kurs als „Nudeln“ und „Seite“ (前面), „Gesicht“ steckt nur in Wörtern wie 见面."
     }
   ],
   "examples": {
@@ -1523,6 +1678,10 @@
     "他大概还在路上。": "Er ist wahrscheinlich noch unterwegs.",
     "这样行吗？": "Geht das so?",
     "行！": "Geht!",
-    "我们一块儿去吧！": "Lass uns zusammen hingehen!"
+    "我们一块儿去吧！": "Lass uns zusammen hingehen!",
+    "他看起来很年轻。": "Er sieht sehr jung aus.",
+    "这个杯子太小了。": "Diese Tasse ist zu klein.",
+    "姐姐比她男朋友矮很多。": "Die Schwester ist viel kleiner als ihr Freund.",
+    "这个礼物我不能收。": "Dieses Geschenk kann ich nicht annehmen."
   }
 }

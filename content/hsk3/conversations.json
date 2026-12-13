@@ -4177,6 +4177,699 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-cv07",
+      "title": "Zum dritten Mal",
+      "scene": "Haoran lädt Lena zur Hochzeit seiner Schwester ein. Heute Morgen hat seine Mutter angerufen.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv07-01",
+          "who": "haoran",
+          "zh": "丽娜，我姐姐八月结婚，我想请你去。",
+          "words": [
+            "丽娜|li4 na4",
+            "我|wo3",
+            "姐姐|jie3 jie5",
+            "八|ba1",
+            "月|yue4",
+            "结婚|jie2 hun1",
+            "我|wo3",
+            "想|xiang3",
+            "请|qing3",
+            "你|ni3",
+            "去|qu4"
+          ],
+          "spoken": "li4 na4 , wo2/jie3 jie5/ba1/yue4/jie2 hun1 , wo2/xiang2/qing2/ni3/qu4 .",
+          "de": "Lena, meine Schwester heiratet im August, und ich möchte dich einladen.",
+          "lit": "Lena, meine ältere Schwester heiratet im August, ich möchte dich einladen hinzugehen."
+        },
+        {
+          "id": "h3-cv07-02",
+          "who": "lena",
+          "zh": "真的吗？太好了！我一定去。",
+          "words": [
+            "真|zhen1",
+            "的|de5",
+            "吗|ma5",
+            "太|tai4",
+            "好|hao3",
+            "了|le5",
+            "我|wo3",
+            "一定|yi2 ding4",
+            "去|qu4"
+          ],
+          "spoken": "zhen1/de5/ma5 ? tai4/hao3/le5 ! wo3/yi2 ding4/qu4 .",
+          "de": "Wirklich? Wie schön! Ich komme auf jeden Fall.",
+          "lit": "Wirklich? Zu gut! Ich gehe bestimmt hin.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "太好了！我听说你也要结婚了。",
+                "words": [
+                  "太|tai4",
+                  "好|hao3",
+                  "了|le5",
+                  "我|wo3",
+                  "听说|ting1 shuo1",
+                  "你|ni3",
+                  "也|ye3",
+                  "要|yao4",
+                  "结婚|jie2 hun1",
+                  "了|le5"
+                ],
+                "spoken": "tai4/hao3/le5 ! wo3/ting1 shuo1/ni2/ye3/yao4/jie2 hun1/le5 .",
+                "de": "Wie schön! Ich habe gehört, du heiratest auch bald.",
+                "why": "Nicht Haoran heiratet, sondern seine Schwester."
+              },
+              {
+                "zh": "好啊，我们明天就去吧。",
+                "words": [
+                  "好|hao3",
+                  "啊|a5",
+                  "我们|wo3 men5",
+                  "明天|ming2 tian1",
+                  "就|jiu4",
+                  "去|qu4",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3/a5 , wo3 men5/ming2 tian1/jiu4/qu4/ba5 .",
+                "de": "Gut, dann gehen wir gleich morgen hin.",
+                "why": "Die Hochzeit ist erst im August."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv07-03",
+          "who": "haoran",
+          "zh": "欣怡和保罗我也请了。我妈妈听说你也来，非常高兴。",
+          "words": [
+            "欣怡|xin1 yi2",
+            "和|he2",
+            "保罗|bao3 luo2",
+            "我|wo3",
+            "也|ye3",
+            "请|qing3",
+            "了|le5",
+            "我|wo3",
+            "妈妈|ma1 ma5",
+            "听说|ting1 shuo1",
+            "你|ni3",
+            "也|ye3",
+            "来|lai2",
+            "非常|fei1 chang2",
+            "高兴|gao1 xing4"
+          ],
+          "spoken": "xin1 yi2/he2/bao3 luo2/wo2/ye2/qing3/le5 . wo3/ma1 ma5/ting1 shuo1/ni2/ye3/lai2 , fei1 chang2/gao1 xing4 .",
+          "de": "Xinyi und Paul habe ich auch eingeladen. Meine Mutter hat gehört, dass du auch kommst, und freut sich sehr.",
+          "lit": "Xinyi und Paul habe ich auch eingeladen. Meine Mama hat gehört, dass du auch kommst, sehr froh."
+        },
+        {
+          "id": "h3-cv07-04",
+          "who": "lena",
+          "zh": "是吗？我还没跟你妈妈见过面呢。",
+          "words": [
+            "是|shi4",
+            "吗|ma5",
+            "我|wo3",
+            "还|hai2",
+            "没|mei2",
+            "跟|gen1",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "见|jian4",
+            "过|guo5",
+            "面|mian4",
+            "呢|ne5"
+          ],
+          "spoken": "shi4/ma5 ? wo3/hai2/mei2/gen1/ni3/ma1 ma5/jian4/guo5/mian4/ne5 .",
+          "de": "Ach ja? Ich habe deine Mutter noch nie getroffen.",
+          "lit": "Ist das so? Ich habe mich mit deiner Mama noch nicht getroffen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "是吗？我不去了，我八月要回德国。",
+                "words": [
+                  "是|shi4",
+                  "吗|ma5",
+                  "我|wo3",
+                  "不|bu4",
+                  "去|qu4",
+                  "了|le5",
+                  "我|wo3",
+                  "八|ba1",
+                  "月|yue4",
+                  "要|yao4",
+                  "回|hui2",
+                  "德国|de2 guo2"
+                ],
+                "spoken": "shi4/ma5 ? wo3/bu2/qu4/le5 , wo3/ba1/yue4/yao4/hui2/de2 guo2 .",
+                "de": "Ach ja? Ich komme doch nicht, im August fahre ich nach Deutschland.",
+                "why": "Du hast gerade gesagt, dass du auf jeden Fall kommst."
+              },
+              {
+                "zh": "是吗？你妈妈也要结婚吗？",
+                "words": [
+                  "是|shi4",
+                  "吗|ma5",
+                  "你|ni3",
+                  "妈妈|ma1 ma5",
+                  "也|ye3",
+                  "要|yao4",
+                  "结婚|jie2 hun1",
+                  "吗|ma5"
+                ],
+                "spoken": "shi4/ma5 ? ni3/ma1 ma5/ye3/yao4/jie2 hun1/ma5 ?",
+                "de": "Ach ja? Heiratet deine Mutter auch?",
+                "why": "Haorans Mutter ist schon verheiratet. Es heiratet seine Schwester."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv07-05",
+          "who": "haoran",
+          "zh": "她很想见见你。可是今天早上她又问我：“你有女朋友吗？”",
+          "words": [
+            "她|ta1",
+            "很|hen3",
+            "想|xiang3",
+            "见|jian4",
+            "见|jian4",
+            "你|ni3",
+            "可是|ke3 shi4",
+            "今天|jin1 tian1",
+            "早上|zao3 shang5",
+            "她|ta1",
+            "又|you4",
+            "问|wen4",
+            "我|wo3",
+            "你|ni3",
+            "有|you3",
+            "女朋友|nv3 peng2 you5",
+            "吗|ma5"
+          ],
+          "spoken": "ta1/hen2/xiang3/jian4/jian4/ni3 . ke3 shi4/jin1 tian1/zao3 shang5/ta1/you4/wen4/wo3 : ni2/you2/nv3 peng2 you5/ma5 ?",
+          "de": "Sie möchte dich gern kennenlernen. Aber heute Morgen hat sie mich wieder gefragt: „Hast du eine Freundin?“",
+          "lit": "Sie möchte dich sehr gern einmal sehen. Aber heute Morgen hat sie mich wieder gefragt: „Hast du eine Freundin?“"
+        },
+        {
+          "id": "h3-cv07-06",
+          "who": "lena",
+          "zh": "你怎么说？",
+          "words": [
+            "你|ni3",
+            "怎么|zen3 me5",
+            "说|shuo1"
+          ],
+          "spoken": "ni2/zen3 me5/shuo1 ?",
+          "de": "Und was hast du gesagt?",
+          "lit": "Wie hast du gesagt?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "她为什么问我？",
+                "words": [
+                  "她|ta1",
+                  "为什么|wei4 shen2 me5",
+                  "问|wen4",
+                  "我|wo3"
+                ],
+                "spoken": "ta1/wei4 shen2 me5/wen4/wo3 ?",
+                "de": "Warum fragt sie mich?",
+                "why": "Die Mutter hat nicht dich gefragt, sondern Haoran."
+              },
+              {
+                "zh": "你妈妈什么时候结婚？",
+                "words": [
+                  "你|ni3",
+                  "妈妈|ma1 ma5",
+                  "什么|shen2 me5",
+                  "时候|shi2 hou5",
+                  "结婚|jie2 hun1"
+                ],
+                "spoken": "ni3/ma1 ma5/shen2 me5/shi2 hou5/jie2 hun1 ?",
+                "de": "Wann heiratet deine Mutter?",
+                "why": "Nicht die Mutter heiratet, sondern Haorans Schwester."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv07-07",
+          "who": "haoran",
+          "zh": "我说：“明年。”",
+          "words": [
+            "我|wo3",
+            "说|shuo1",
+            "明年|ming2 nian2"
+          ],
+          "spoken": "wo3/shuo1 : ming2 nian2 .",
+          "de": "Ich habe gesagt: „Nächstes Jahr.“",
+          "lit": "Ich sagte: „Nächstes Jahr.“"
+        },
+        {
+          "id": "h3-cv07-08",
+          "who": "lena",
+          "zh": "明年？过年的时候，你不是也说“明年”吗？",
+          "words": [
+            "明年|ming2 nian2",
+            "过年|guo4 nian2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "你|ni3",
+            "不|bu4",
+            "是|shi4",
+            "也|ye3",
+            "说|shuo1",
+            "明年|ming2 nian2",
+            "吗|ma5"
+          ],
+          "spoken": "ming2 nian2 ? guo4 nian2/de5/shi2 hou5 , ni3/bu2/shi4/ye3/shuo1/ming2 nian2/ma5 ?",
+          "de": "Nächstes Jahr? Hast du über Neujahr nicht auch „nächstes Jahr“ gesagt?",
+          "lit": "Nächstes Jahr? Zur Zeit von Neujahr, hast du nicht auch „nächstes Jahr“ gesagt?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "明年？好，我明年跟你女朋友见面。",
+                "words": [
+                  "明年|ming2 nian2",
+                  "好|hao3",
+                  "我|wo3",
+                  "明年|ming2 nian2",
+                  "跟|gen1",
+                  "你|ni3",
+                  "女朋友|nv3 peng2 you5",
+                  "见面|jian4 mian4"
+                ],
+                "spoken": "ming2 nian2 ? hao3 , wo3/ming2 nian2/gen1/ni2/nv3 peng2 you5/jian4 mian4 .",
+                "de": "Nächstes Jahr? Gut, dann treffe ich deine Freundin nächstes Jahr.",
+                "why": "Haoran hat noch keine Freundin. „Nächstes Jahr“ sagt er nur so."
+              },
+              {
+                "zh": "明年？你姐姐不是八月结婚吗？",
+                "words": [
+                  "明年|ming2 nian2",
+                  "你|ni3",
+                  "姐姐|jie3 jie5",
+                  "不|bu4",
+                  "是|shi4",
+                  "八|ba1",
+                  "月|yue4",
+                  "结婚|jie2 hun1",
+                  "吗|ma5"
+                ],
+                "spoken": "ming2 nian2 ? ni2/jie3 jie5/bu2/shi4/ba1/yue4/jie2 hun1/ma5 ?",
+                "de": "Nächstes Jahr? Heiratet deine Schwester nicht im August?",
+                "why": "Haorans Schwester heiratet im August, das weißt du schon. „Nächstes Jahr“ ging um Haoran selbst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv07-09",
+          "who": "haoran",
+          "zh": "对，去年也说了。这是第三次了。",
+          "words": [
+            "对|dui4",
+            "去年|qu4 nian2",
+            "也|ye3",
+            "说|shuo1",
+            "了|le5",
+            "这|zhe4",
+            "是|shi4",
+            "第|di4",
+            "三|san1",
+            "次|ci4",
+            "了|le5"
+          ],
+          "spoken": "dui4 , qu4 nian2/ye3/shuo1/le5 . zhe4/shi4/di4/san1/ci4/le5 .",
+          "de": "Ja, und letztes Jahr auch. Das war schon das dritte Mal.",
+          "lit": "Richtig, letztes Jahr auch gesagt. Das ist das dritte Mal."
+        },
+        {
+          "id": "h3-cv07-10",
+          "who": "lena",
+          "zh": "那你妈妈说什么了？",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "妈妈|ma1 ma5",
+            "说|shuo1",
+            "什么|shen2 me5",
+            "了|le5"
+          ],
+          "spoken": "na4/ni3/ma1 ma5/shuo1/shen2 me5/le5 ?",
+          "de": "Und was hat deine Mutter dazu gesagt?",
+          "lit": "Dann, was hat deine Mama gesagt?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "那你女朋友说什么了？",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "女朋友|nv3 peng2 you5",
+                  "说|shuo1",
+                  "什么|shen2 me5",
+                  "了|le5"
+                ],
+                "spoken": "na4/ni2/nv3 peng2 you5/shuo1/shen2 me5/le5 ?",
+                "de": "Und was hat deine Freundin dazu gesagt?",
+                "why": "Haoran hat keine Freundin, genau darum geht es."
+              },
+              {
+                "zh": "那你姐姐也是第三次结婚吗？",
+                "words": [
+                  "那|na4",
+                  "你|ni3",
+                  "姐姐|jie3 jie5",
+                  "也|ye3",
+                  "是|shi4",
+                  "第|di4",
+                  "三|san1",
+                  "次|ci4",
+                  "结婚|jie2 hun1",
+                  "吗|ma5"
+                ],
+                "spoken": "na4/ni2/jie3 jie5/ye3/shi4/di4/san1/ci4/jie2 hun1/ma5 ?",
+                "de": "Heiratet deine Schwester dann auch zum dritten Mal?",
+                "why": "Das dritte Mal war Haorans „nächstes Jahr“, nicht die Hochzeit der Schwester."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv07-11",
+          "who": "haoran",
+          "zh": "她说：“你姐姐要结婚了，你也快一点儿吧！”",
+          "words": [
+            "她|ta1",
+            "说|shuo1",
+            "你|ni3",
+            "姐姐|jie3 jie5",
+            "要|yao4",
+            "结婚|jie2 hun1",
+            "了|le5",
+            "你|ni3",
+            "也|ye3",
+            "快|kuai4",
+            "一点儿|yi4 dian3 r5",
+            "吧|ba5"
+          ],
+          "spoken": "ta1/shuo1 : ni2/jie3 jie5/yao4/jie2 hun1/le5 , ni2/ye3/kuai4/yi4 dian3 r5/ba5 !",
+          "de": "Sie hat gesagt: „Deine Schwester heiratet, jetzt beeil du dich auch mal!“",
+          "lit": "Sie sagte: „Deine ältere Schwester heiratet bald, du auch ein bisschen schneller!“"
+        },
+        {
+          "id": "h3-cv07-12",
+          "who": "lena",
+          "zh": "没关系。你结婚的时候，也一定请我！",
+          "words": [
+            "没关系|mei2 guan1 xi5",
+            "你|ni3",
+            "结婚|jie2 hun1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "也|ye3",
+            "一定|yi2 ding4",
+            "请|qing3",
+            "我|wo3"
+          ],
+          "spoken": "mei2 guan1 xi5 . ni3/jie2 hun1/de5/shi2 hou5 , ye3/yi2 ding4/qing2/wo3 !",
+          "de": "Macht nichts. Wenn du heiratest, lädst du mich aber auch ein!",
+          "lit": "Macht nichts. Wenn du heiratest, lad mich auch bestimmt ein!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "没关系。我听说你下个月结婚。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "我|wo3",
+                  "听说|ting1 shuo1",
+                  "你|ni3",
+                  "下|xia4",
+                  "个|ge4",
+                  "月|yue4",
+                  "结婚|jie2 hun1"
+                ],
+                "spoken": "mei2 guan1 xi5 . wo3/ting1 shuo1/ni3/xia4/ge5/yue4/jie2 hun1 .",
+                "de": "Macht nichts. Ich habe gehört, du heiratest nächsten Monat.",
+                "why": "Haoran hat ja nicht einmal eine Freundin. Im August heiratet seine Schwester."
+              },
+              {
+                "zh": "没关系。你姐姐结婚，我不去了。",
+                "words": [
+                  "没关系|mei2 guan1 xi5",
+                  "你|ni3",
+                  "姐姐|jie3 jie5",
+                  "结婚|jie2 hun1",
+                  "我|wo3",
+                  "不|bu4",
+                  "去|qu4",
+                  "了|le5"
+                ],
+                "spoken": "mei2 guan1 xi5 . ni2/jie3 jie5/jie2 hun1 , wo3/bu2/qu4/le5 .",
+                "de": "Macht nichts. Zur Hochzeit deiner Schwester komme ich nicht.",
+                "why": "Du hast gesagt, dass du auf jeden Fall kommst."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv07-13",
+          "who": "haoran",
+          "zh": "好！明年。",
+          "words": [
+            "好|hao3",
+            "明年|ming2 nian2"
+          ],
+          "spoken": "hao3 ! ming2 nian2 .",
+          "de": "Gut! Nächstes Jahr.",
+          "lit": "Gut! Nächstes Jahr.",
+          "note": "Zum vierten Mal „nächstes Jahr“."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wann heiratet Haorans Schwester?",
+          "options": [
+            "im August",
+            "im September",
+            "nächstes Jahr"
+          ],
+          "answer": 0,
+          "at": "h3-cv07-01"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv07-01",
+            "h3-cv07-03",
+            "h3-cv07-07",
+            "h3-cv07-13"
+          ]
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv07-03",
+          "gap": 9,
+          "wrong": [
+            "说话|shuo1 hua4",
+            "认识|ren4 shi5"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv07-05",
+          "at": "h3-cv07-07",
+          "q": {
+            "id": "h3-cv07-q1",
+            "zh": "浩然的妈妈问了浩然什么？浩然怎么说？",
+            "words": [
+              "浩然|hao4 ran2",
+              "的|de5",
+              "妈妈|ma1 ma5",
+              "问|wen4",
+              "了|le5",
+              "浩然|hao4 ran2",
+              "什么|shen2 me5",
+              "浩然|hao4 ran2",
+              "怎么|zen3 me5",
+              "说|shuo1"
+            ],
+            "spoken": "hao4 ran2/de5/ma1 ma5/wen4/le5/hao4 ran2/shen2 me5 ? hao4 ran2/zen3 me5/shuo1 ?",
+            "de": "Was hat Haorans Mutter ihn gefragt, und was hat er geantwortet?"
+          },
+          "options": [
+            {
+              "id": "h3-cv07-q1a",
+              "zh": "她问他有没有女朋友，他说明年。",
+              "words": [
+                "她|ta1",
+                "问|wen4",
+                "他|ta1",
+                "有|you3",
+                "没有|mei2 you3",
+                "女朋友|nv3 peng2 you5",
+                "他|ta1",
+                "说|shuo1",
+                "明年|ming2 nian2"
+              ],
+              "spoken": "ta1/wen4/ta1/you3/mei2 you2/nv3 peng2 you5 , ta1/shuo1/ming2 nian2 .",
+              "de": "Sie hat gefragt, ob er eine Freundin hat, und er hat „nächstes Jahr“ gesagt."
+            },
+            {
+              "id": "h3-cv07-q1b",
+              "zh": "她问丽娜来不来，他说一定来。",
+              "words": [
+                "她|ta1",
+                "问|wen4",
+                "丽娜|li4 na4",
+                "来|lai2",
+                "不|bu4",
+                "来|lai2",
+                "他|ta1",
+                "说|shuo1",
+                "一定|yi2 ding4",
+                "来|lai2"
+              ],
+              "spoken": "ta1/wen4/li4 na4/lai2/bu5/lai2 , ta1/shuo1/yi2 ding4/lai2 .",
+              "de": "Sie hat gefragt, ob Lena kommt, und er hat gesagt, bestimmt."
+            },
+            {
+              "id": "h3-cv07-q1c",
+              "zh": "她问他姐姐什么时候结婚，他说八月。",
+              "words": [
+                "她|ta1",
+                "问|wen4",
+                "他|ta1",
+                "姐姐|jie3 jie5",
+                "什么|shen2 me5",
+                "时候|shi2 hou5",
+                "结婚|jie2 hun1",
+                "他|ta1",
+                "说|shuo1",
+                "八|ba1",
+                "月|yue4"
+              ],
+              "spoken": "ta1/wen4/ta1/jie3 jie5/shen2 me5/shi2 hou5/jie2 hun1 , ta1/shuo1/ba1/yue4 .",
+              "de": "Sie hat gefragt, wann seine Schwester heiratet, und er hat „im August“ gesagt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie oft hat Haoran jetzt schon „nächstes Jahr“ gesagt?",
+          "options": [
+            "dreimal",
+            "einmal",
+            "zweimal"
+          ],
+          "answer": 0,
+          "at": "h3-cv07-09",
+          "from": "h3-cv07-07"
+        },
+        {
+          "type": "who",
+          "line": "h3-cv07-11"
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv07-12",
+          "q": {
+            "id": "h3-cv07-q2",
+            "zh": "丽娜最后让浩然做什么？",
+            "words": [
+              "丽娜|li4 na4",
+              "最后|zui4 hou4",
+              "让|rang4",
+              "浩然|hao4 ran2",
+              "做|zuo4",
+              "什么|shen2 me5"
+            ],
+            "spoken": "li4 na4/zui4 hou4/rang4/hao4 ran2/zuo4/shen2 me5 ?",
+            "de": "Worum bittet Lena Haoran am Ende?"
+          },
+          "options": [
+            {
+              "id": "h3-cv07-q2a",
+              "zh": "他结婚的时候也请她。",
+              "words": [
+                "他|ta1",
+                "结婚|jie2 hun1",
+                "的|de5",
+                "时候|shi2 hou5",
+                "也|ye3",
+                "请|qing3",
+                "她|ta1"
+              ],
+              "spoken": "ta1/jie2 hun1/de5/shi2 hou5/ye2/qing3/ta1 .",
+              "de": "Sie zu seiner eigenen Hochzeit auch einzuladen."
+            },
+            {
+              "id": "h3-cv07-q2b",
+              "zh": "明年跟她见面。",
+              "words": [
+                "明年|ming2 nian2",
+                "跟|gen1",
+                "她|ta1",
+                "见面|jian4 mian4"
+              ],
+              "spoken": "ming2 nian2/gen1/ta1/jian4 mian4 .",
+              "de": "Sie nächstes Jahr zu treffen."
+            },
+            {
+              "id": "h3-cv07-q2c",
+              "zh": "给他妈妈打电话。",
+              "words": [
+                "给|gei3",
+                "他|ta1",
+                "妈妈|ma1 ma5",
+                "打电话|da3 dian4 hua4"
+              ],
+              "spoken": "gei3/ta1/ma1 ma5/da3 dian4 hua4 .",
+              "de": "Seine Mutter anzurufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv07-11",
+            "h3-cv07-12",
+            "h3-cv07-13"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "结婚|jie2 hun1",
+            "听说|ting1 shuo1",
+            "一定|yi2 ding4",
+            "明年|ming2 nian2"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

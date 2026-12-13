@@ -3731,6 +3731,607 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-pc07",
+      "title": "Der Maler",
+      "scene": "Haorans Schwester heiratet bald ihren Freund. Lena hat ihn auf einem Foto gesehen.",
+      "speakers": {
+        "xinyi": {
+          "name": "欣怡",
+          "de": "Xinyi",
+          "voice": "f"
+        },
+        "haoran": {
+          "name": "浩然",
+          "de": "Haoran",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-pc07-01",
+          "who": "xinyi",
+          "zh": "大家好！我是欣怡。",
+          "words": [
+            "大家|da4 jia1",
+            "好|hao3",
+            "我|wo3",
+            "是|shi4",
+            "欣怡|xin1 yi2"
+          ],
+          "spoken": "da4 jia1/hao3 ! wo3/shi4/xin1 yi2 .",
+          "de": "Hallo zusammen! Ich bin Xinyi.",
+          "lit": "Hallo alle! Ich bin Xinyi."
+        },
+        {
+          "id": "h3-pc07-02",
+          "who": "haoran",
+          "zh": "我是浩然。我姐姐八月结婚！",
+          "words": [
+            "我|wo3",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "我|wo3",
+            "姐姐|jie3 jie5",
+            "八|ba1",
+            "月|yue4",
+            "结婚|jie2 hun1"
+          ],
+          "spoken": "wo3/shi4/hao4 ran2 . wo2/jie3 jie5/ba1/yue4/jie2 hun1 !",
+          "de": "Ich bin Haoran. Meine Schwester heiratet im August!",
+          "lit": "Ich bin Haoran. Meine ältere Schwester heiratet im August!"
+        },
+        {
+          "id": "h3-pc07-03",
+          "who": "xinyi",
+          "zh": "我听说昨天你给丽娜看了你姐姐男朋友的照片。",
+          "words": [
+            "我|wo3",
+            "听说|ting1 shuo1",
+            "昨天|zuo2 tian1",
+            "你|ni3",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "看|kan4",
+            "了|le5",
+            "你|ni3",
+            "姐姐|jie3 jie5",
+            "男朋友|nan2 peng2 you5",
+            "的|de5",
+            "照片|zhao4 pian4"
+          ],
+          "spoken": "wo3/ting1 shuo1/zuo2 tian1/ni2/gei3/li4 na4/kan4/le5/ni2/jie3 jie5/nan2 peng2 you5/de5/zhao4 pian4 .",
+          "de": "Ich habe gehört, du hast Lena gestern ein Foto vom Freund deiner Schwester gezeigt.",
+          "lit": "Ich habe gehört, gestern hast du Lena das Foto vom Freund deiner älteren Schwester sehen lassen."
+        },
+        {
+          "id": "h3-pc07-04",
+          "who": "haoran",
+          "zh": "对。丽娜以为他是老师。",
+          "words": [
+            "对|dui4",
+            "丽娜|li4 na4",
+            "以为|yi3 wei2",
+            "他|ta1",
+            "是|shi4",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "dui4 . li4 na4/yi3 wei2/ta1/shi4/lao3 shi1 .",
+          "de": "Ja. Lena dachte, er sei Lehrer.",
+          "lit": "Richtig. Lena dachte, er ist Lehrer."
+        },
+        {
+          "id": "h3-pc07-05",
+          "who": "xinyi",
+          "zh": "为什么？",
+          "words": [
+            "为什么|wei4 shen2 me5"
+          ],
+          "spoken": "wei4 shen2 me5 ?",
+          "de": "Warum?"
+        },
+        {
+          "id": "h3-pc07-06",
+          "who": "haoran",
+          "zh": "照片上他头发很短，穿着白色衬衫，看上去很像老师。",
+          "words": [
+            "照片|zhao4 pian4",
+            "上|shang4",
+            "他|ta1",
+            "头发|tou2 fa5",
+            "很|hen3",
+            "短|duan3",
+            "穿|chuan1",
+            "着|zhe5",
+            "白色|bai2 se4",
+            "衬衫|chen4 shan1",
+            "看|kan4",
+            "上去|shang4 qu4",
+            "很|hen3",
+            "像|xiang4",
+            "老师|lao3 shi1"
+          ],
+          "spoken": "zhao4 pian4/shang4/ta1/tou2 fa5/hen2/duan3 , chuan1/zhe5/bai2 se4/chen4 shan1 , kan4/shang4 qu5/hen3/xiang4/lao3 shi1 .",
+          "de": "Auf dem Foto hat er ganz kurze Haare und trägt ein weißes Hemd. Er sieht genau aus wie ein Lehrer.",
+          "lit": "Auf dem Foto sind seine Haare sehr kurz, er trägt ein weißes Hemd, sieht sehr wie ein Lehrer aus."
+        },
+        {
+          "id": "h3-pc07-07",
+          "who": "xinyi",
+          "zh": "那他其实是做什么的？",
+          "words": [
+            "那|na4",
+            "他|ta1",
+            "其实|qi2 shi2",
+            "是|shi4",
+            "做|zuo4",
+            "什么|shen2 me5",
+            "的|de5"
+          ],
+          "spoken": "na4/ta1/qi2 shi2/shi4/zuo4/shen2 me5/de5 ?",
+          "de": "Und was macht er wirklich?",
+          "lit": "Dann, was macht er eigentlich?"
+        },
+        {
+          "id": "h3-pc07-08",
+          "who": "haoran",
+          "zh": "他是画家。",
+          "words": [
+            "他|ta1",
+            "是|shi4",
+            "画家|hua4 jia1"
+          ],
+          "spoken": "ta1/shi4/hua4 jia1 .",
+          "de": "Er ist Maler."
+        },
+        {
+          "id": "h3-pc07-09",
+          "who": "xinyi",
+          "zh": "画家？我以为画家的头发都很长。",
+          "words": [
+            "画家|hua4 jia1",
+            "我|wo3",
+            "以为|yi3 wei2",
+            "画家|hua4 jia1",
+            "的|de5",
+            "头发|tou2 fa5",
+            "都|dou1",
+            "很|hen3",
+            "长|chang2"
+          ],
+          "spoken": "hua4 jia1 ? wo2/yi3 wei2/hua4 jia1/de5/tou2 fa5/dou1/hen3/chang2 .",
+          "de": "Maler? Ich dachte, Maler haben alle lange Haare.",
+          "lit": "Maler? Ich dachte, die Haare von Malern sind alle sehr lang."
+        },
+        {
+          "id": "h3-pc07-10",
+          "who": "haoran",
+          "zh": "他的头发不长。他个子很高，很爱笑。",
+          "words": [
+            "他|ta1",
+            "的|de5",
+            "头发|tou2 fa5",
+            "不|bu4",
+            "长|chang2",
+            "他|ta1",
+            "个子|ge4 zi5",
+            "很|hen3",
+            "高|gao1",
+            "很|hen3",
+            "爱|ai4",
+            "笑|xiao4"
+          ],
+          "spoken": "ta1/de5/tou2 fa5/bu4/chang2 . ta1/ge4 zi5/hen3/gao1 , hen3/ai4/xiao4 .",
+          "de": "Seine nicht. Er ist groß und lacht sehr gern.",
+          "lit": "Seine Haare sind nicht lang. Seine Statur ist sehr groß, er lacht sehr gern."
+        },
+        {
+          "id": "h3-pc07-11",
+          "who": "xinyi",
+          "zh": "他多大了？",
+          "words": [
+            "他|ta1",
+            "多|duo1",
+            "大|da4",
+            "了|le5"
+          ],
+          "spoken": "ta1/duo1/da4/le5 ?",
+          "de": "Wie alt ist er?",
+          "lit": "Wie groß (alt) ist er?"
+        },
+        {
+          "id": "h3-pc07-12",
+          "who": "haoran",
+          "zh": "他跟我姐姐一样大，三十岁。",
+          "words": [
+            "他|ta1",
+            "跟|gen1",
+            "我|wo3",
+            "姐姐|jie3 jie5",
+            "一样|yi2 yang4",
+            "大|da4",
+            "三|san1",
+            "十|shi2",
+            "岁|sui4"
+          ],
+          "spoken": "ta1/gen1/wo2/jie3 jie5/yi2 yang4/da4 , san1/shi2/sui4 .",
+          "de": "Genauso alt wie meine Schwester, dreißig.",
+          "lit": "Er ist wie meine ältere Schwester, dreißig Jahre."
+        },
+        {
+          "id": "h3-pc07-13",
+          "who": "xinyi",
+          "zh": "他画得怎么样？",
+          "words": [
+            "他|ta1",
+            "画|hua4",
+            "得|de5",
+            "怎么样|zen3 me5 yang4"
+          ],
+          "spoken": "ta1/hua4/de5/zen3 me5 yang4 ?",
+          "de": "Und wie malt er?",
+          "lit": "Wie malt er?"
+        },
+        {
+          "id": "h3-pc07-14",
+          "who": "haoran",
+          "zh": "非常好！他画得最好的一张，画的是我的猫。",
+          "words": [
+            "非常|fei1 chang2",
+            "好|hao3",
+            "他|ta1",
+            "画|hua4",
+            "得|de5",
+            "最好|zui4 hao3",
+            "的|de5",
+            "一|yi1",
+            "张|zhang1",
+            "画|hua4",
+            "的|de5",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "猫|mao1"
+          ],
+          "spoken": "fei1 chang2/hao3 ! ta1/hua4/de5/zui4 hao3/de5/yi4/zhang1 , hua4/de5/shi4/wo3/de5/mao1 .",
+          "de": "Sehr gut! Sein bestes Bild zeigt meine Katze.",
+          "lit": "Sehr gut! Das eine (Blatt), das er am besten gemalt hat, gemalt ist meine Katze."
+        },
+        {
+          "id": "h3-pc07-15",
+          "who": "xinyi",
+          "zh": "你的猫？他为什么画你的猫？",
+          "words": [
+            "你|ni3",
+            "的|de5",
+            "猫|mao1",
+            "他|ta1",
+            "为什么|wei4 shen2 me5",
+            "画|hua4",
+            "你|ni3",
+            "的|de5",
+            "猫|mao1"
+          ],
+          "spoken": "ni3/de5/mao1 ? ta1/wei4 shen2 me5/hua4/ni3/de5/mao1 ?",
+          "de": "Deine Katze? Warum malt er deine Katze?"
+        },
+        {
+          "id": "h3-pc07-16",
+          "who": "haoran",
+          "zh": "他第一次来我家的时候，我的猫一直在他旁边睡觉。",
+          "words": [
+            "他|ta1",
+            "第|di4",
+            "一|yi1",
+            "次|ci4",
+            "来|lai2",
+            "我|wo3",
+            "家|jia1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "我|wo3",
+            "的|de5",
+            "猫|mao1",
+            "一直|yi4 zhi2",
+            "在|zai4",
+            "他|ta1",
+            "旁边|pang2 bian1",
+            "睡觉|shui4 jiao4"
+          ],
+          "spoken": "ta1/di4/yi1/ci4/lai2/wo3/jia1/de5/shi2 hou5 , wo3/de5/mao1/yi4 zhi2/zai4/ta1/pang2 bian1/shui4 jiao4 .",
+          "de": "Als er das erste Mal bei mir war, hat meine Katze die ganze Zeit neben ihm geschlafen.",
+          "lit": "Als er das erste Mal zu mir nach Hause kam, schlief meine Katze die ganze Zeit neben ihm."
+        },
+        {
+          "id": "h3-pc07-17",
+          "who": "xinyi",
+          "zh": "那张画现在在哪儿？",
+          "words": [
+            "那|na4",
+            "张|zhang1",
+            "画|hua4",
+            "现在|xian4 zai4",
+            "在|zai4",
+            "哪儿|na3 r5"
+          ],
+          "spoken": "na4/zhang1/hua4/xian4 zai4/zai4/na3 r5 ?",
+          "de": "Und wo ist das Bild jetzt?",
+          "lit": "Dieses Bild, wo ist es jetzt?"
+        },
+        {
+          "id": "h3-pc07-18",
+          "who": "haoran",
+          "zh": "在我姐姐家。我很想要，可是她不给我。",
+          "words": [
+            "在|zai4",
+            "我|wo3",
+            "姐姐|jie3 jie5",
+            "家|jia1",
+            "我|wo3",
+            "很|hen3",
+            "想|xiang3",
+            "要|yao4",
+            "可是|ke3 shi4",
+            "她|ta1",
+            "不|bu4",
+            "给|gei3",
+            "我|wo3"
+          ],
+          "spoken": "zai4/wo2/jie3 jie5/jia1 . wo2/hen2/xiang3/yao4 , ke3 shi4/ta1/bu4/gei2/wo3 .",
+          "de": "Bei meiner Schwester. Ich hätte es so gern, aber sie gibt es mir nicht.",
+          "lit": "Im Haus meiner älteren Schwester. Ich will es sehr, aber sie gibt es mir nicht."
+        },
+        {
+          "id": "h3-pc07-19",
+          "who": "xinyi",
+          "zh": "那你结婚的时候，让她送给你吧！",
+          "words": [
+            "那|na4",
+            "你|ni3",
+            "结婚|jie2 hun1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "让|rang4",
+            "她|ta1",
+            "送|song4",
+            "给|gei3",
+            "你|ni3",
+            "吧|ba5"
+          ],
+          "spoken": "na4/ni3/jie2 hun1/de5/shi2 hou5 , rang4/ta1/song4/gei2/ni3/ba5 !",
+          "de": "Dann lass es dir doch zu deiner Hochzeit von ihr schenken!",
+          "lit": "Dann, wenn du heiratest, lass sie es dir schenken!"
+        },
+        {
+          "id": "h3-pc07-20",
+          "who": "haoran",
+          "zh": "好，我们不说这个了。大家再见！",
+          "words": [
+            "好|hao3",
+            "我们|wo3 men5",
+            "不|bu4",
+            "说|shuo1",
+            "这个|zhe4 ge5",
+            "了|le5",
+            "大家|da4 jia1",
+            "再见|zai4 jian4"
+          ],
+          "spoken": "hao3 , wo3 men5/bu4/shuo1/zhe4 ge5/le5 . da4 jia1/zai4 jian4 !",
+          "de": "Gut, lassen wir das. Tschüss, alle zusammen!",
+          "lit": "Gut, wir sprechen nicht mehr darüber. Alle, auf Wiedersehen!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Wofür hat Lena den Freund von Haorans Schwester gehalten?",
+          "options": [
+            "für einen Lehrer",
+            "für einen Maler",
+            "für einen Arzt"
+          ],
+          "answer": 0,
+          "at": "h3-pc07-04"
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-pc07-02",
+            "h3-pc07-08",
+            "h3-pc07-15",
+            "h3-pc07-18"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-pc07-06",
+          "at": "h3-pc07-10",
+          "q": {
+            "id": "h3-pc07-q1",
+            "zh": "欣怡以为画家的头发怎么样？浩然姐姐的男朋友呢？",
+            "words": [
+              "欣怡|xin1 yi2",
+              "以为|yi3 wei2",
+              "画家|hua4 jia1",
+              "的|de5",
+              "头发|tou2 fa5",
+              "怎么样|zen3 me5 yang4",
+              "浩然|hao4 ran2",
+              "姐姐|jie3 jie5",
+              "的|de5",
+              "男朋友|nan2 peng2 you5",
+              "呢|ne5"
+            ],
+            "spoken": "xin1 yi2/yi3 wei2/hua4 jia1/de5/tou2 fa5/zen3 me5 yang4 ? hao4 ran2/jie3 jie5/de5/nan2 peng2 you5/ne5 ?",
+            "de": "Was dachte Xinyi über die Haare von Malern? Und der Freund von Haorans Schwester?"
+          },
+          "options": [
+            {
+              "id": "h3-pc07-q1a",
+              "zh": "欣怡以为画家的头发都很长，可是他的头发很短。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "以为|yi3 wei2",
+                "画家|hua4 jia1",
+                "的|de5",
+                "头发|tou2 fa5",
+                "都|dou1",
+                "很|hen3",
+                "长|chang2",
+                "可是|ke3 shi4",
+                "他|ta1",
+                "的|de5",
+                "头发|tou2 fa5",
+                "很|hen3",
+                "短|duan3"
+              ],
+              "spoken": "xin1 yi2/yi3 wei2/hua4 jia1/de5/tou2 fa5/dou1/hen3/chang2 , ke3 shi4/ta1/de5/tou2 fa5/hen2/duan3 .",
+              "de": "Xinyi dachte, Maler haben alle lange Haare, aber er hat kurze Haare."
+            },
+            {
+              "id": "h3-pc07-q1b",
+              "zh": "欣怡以为画家都很爱笑，可是他不爱笑。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "以为|yi3 wei2",
+                "画家|hua4 jia1",
+                "都|dou1",
+                "很|hen3",
+                "爱|ai4",
+                "笑|xiao4",
+                "可是|ke3 shi4",
+                "他|ta1",
+                "不|bu4",
+                "爱|ai4",
+                "笑|xiao4"
+              ],
+              "spoken": "xin1 yi2/yi3 wei2/hua4 jia1/dou1/hen3/ai4/xiao4 , ke3 shi4/ta1/bu2/ai4/xiao4 .",
+              "de": "Xinyi dachte, Maler lachen alle gern, aber er lacht nicht gern."
+            },
+            {
+              "id": "h3-pc07-q1c",
+              "zh": "欣怡以为画家个子都很高，可是他很矮。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "以为|yi3 wei2",
+                "画家|hua4 jia1",
+                "个子|ge4 zi5",
+                "都|dou1",
+                "很|hen3",
+                "高|gao1",
+                "可是|ke3 shi4",
+                "他|ta1",
+                "很|hen3",
+                "矮|ai3"
+              ],
+              "spoken": "xin1 yi2/yi3 wei2/hua4 jia1/ge4 zi5/dou1/hen3/gao1 , ke3 shi4/ta1/hen2/ai3 .",
+              "de": "Xinyi dachte, Maler sind alle groß, aber er ist klein."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-pc07-09",
+          "gap": 2,
+          "wrong": [
+            "其实|qi2 shi2",
+            "以后|yi3 hou4"
+          ]
+        },
+        {
+          "q": "Was zeigt sein bestes Bild?",
+          "options": [
+            "Haorans Katze",
+            "Haorans Schwester",
+            "Lena"
+          ],
+          "answer": 0,
+          "at": "h3-pc07-14"
+        },
+        {
+          "q": "Warum gerade die Katze?",
+          "options": [
+            "Sie hat bei seinem ersten Besuch die ganze Zeit neben ihm geschlafen.",
+            "Haoran hat ihn darum gebeten.",
+            "Die Schwester mag Katzen sehr."
+          ],
+          "answer": 0,
+          "at": "h3-pc07-16"
+        },
+        {
+          "type": "who",
+          "line": "h3-pc07-09"
+        },
+        {
+          "type": "zh",
+          "at": "h3-pc07-18",
+          "q": {
+            "id": "h3-pc07-q2",
+            "zh": "那张画现在在哪儿？",
+            "words": [
+              "那|na4",
+              "张|zhang1",
+              "画|hua4",
+              "现在|xian4 zai4",
+              "在|zai4",
+              "哪儿|na3 r5"
+            ],
+            "spoken": "na4/zhang1/hua4/xian4 zai4/zai4/na3 r5 ?",
+            "de": "Wo ist das Bild jetzt?"
+          },
+          "options": [
+            {
+              "id": "h3-pc07-q2a",
+              "zh": "在浩然姐姐家。",
+              "words": [
+                "在|zai4",
+                "浩然|hao4 ran2",
+                "姐姐|jie3 jie5",
+                "家|jia1"
+              ],
+              "spoken": "zai4/hao4 ran2/jie3 jie5/jia1 .",
+              "de": "Bei Haorans Schwester."
+            },
+            {
+              "id": "h3-pc07-q2b",
+              "zh": "在浩然家。",
+              "words": [
+                "在|zai4",
+                "浩然|hao4 ran2",
+                "家|jia1"
+              ],
+              "spoken": "zai4/hao4 ran2/jia1 .",
+              "de": "Bei Haoran."
+            },
+            {
+              "id": "h3-pc07-q2c",
+              "zh": "在丽娜家。",
+              "words": [
+                "在|zai4",
+                "丽娜|li4 na4",
+                "家|jia1"
+              ],
+              "spoken": "zai4/li4 na4/jia1 .",
+              "de": "Bei Lena."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "画家|hua4 jia1",
+            "头发|tou2 fa5",
+            "其实|qi2 shi2",
+            "衬衫|chen4 shan1"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

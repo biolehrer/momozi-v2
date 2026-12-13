@@ -2645,6 +2645,436 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-st07",
+      "title": "Kennen wir uns?",
+      "scene": "Auf der Hochzeit von Haorans Schwester sitzt Lena beim Essen. Ein Mann schaut immer wieder zu ihr.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st07-01",
+          "zh": "浩然的姐姐结婚那天，大家吃着饭，听着音乐。",
+          "words": [
+            "浩然|hao4 ran2",
+            "的|de5",
+            "姐姐|jie3 jie5",
+            "结婚|jie2 hun1",
+            "那|na4",
+            "天|tian1",
+            "大家|da4 jia1",
+            "吃|chi1",
+            "着|zhe5",
+            "饭|fan4",
+            "听|ting1",
+            "着|zhe5",
+            "音乐|yin1 yue4"
+          ],
+          "spoken": "hao4 ran2/de5/jie3 jie5/jie2 hun1/na4/tian1 , da4 jia1/chi1/zhe5/fan4 , ting1/zhe5/yin1 yue4 .",
+          "de": "Am Tag der Hochzeit von Haorans Schwester essen alle und hören Musik.",
+          "lit": "An dem Tag, an dem Haorans ältere Schwester heiratet, essen alle und hören dabei Musik."
+        },
+        {
+          "id": "h3-st07-02",
+          "zh": "一个穿着白色衬衫的男人一直看着丽娜笑。",
+          "words": [
+            "一|yi1",
+            "个|ge4",
+            "穿|chuan1",
+            "着|zhe5",
+            "白色|bai2 se4",
+            "衬衫|chen4 shan1",
+            "的|de5",
+            "男人|nan2 ren2",
+            "一直|yi4 zhi2",
+            "看|kan4",
+            "着|zhe5",
+            "丽娜|li4 na4",
+            "笑|xiao4"
+          ],
+          "spoken": "yi2/ge5/chuan1/zhe5/bai2 se4/chen4 shan1/de5/nan2 ren2/yi4 zhi2/kan4/zhe5/li4 na4/xiao4 .",
+          "de": "Ein Mann im weißen Hemd schaut Lena die ganze Zeit lächelnd an.",
+          "lit": "Ein ein weißes Hemd tragender Mann schaut Lena die ganze Zeit an und lacht."
+        },
+        {
+          "id": "h3-st07-03",
+          "zh": "丽娜觉得在哪儿见过他，可是想不起来。",
+          "words": [
+            "丽娜|li4 na4",
+            "觉得|jue2 de5",
+            "在|zai4",
+            "哪儿|na3 r5",
+            "见|jian4",
+            "过|guo5",
+            "他|ta1",
+            "可是|ke3 shi4",
+            "想|xiang3",
+            "不|bu4",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "li4 na4/jue2 de5/zai4/na3 r5/jian4/guo5/ta1 , ke3 shi4/xiang3/bu4/qi3 lai5 .",
+          "de": "Lena hat das Gefühl, ihn schon einmal irgendwo gesehen zu haben, aber sie kommt nicht darauf.",
+          "lit": "Lena findet, sie hat ihn irgendwo gesehen, aber sie kann sich nicht erinnern."
+        },
+        {
+          "id": "h3-st07-04",
+          "para": true,
+          "zh": "吃完饭，那个男人走过来，问丽娜还认得他吗。",
+          "words": [
+            "吃|chi1",
+            "完|wan2",
+            "饭|fan4",
+            "那个|na4 ge5",
+            "男人|nan2 ren2",
+            "走|zou3",
+            "过来|guo4 lai2",
+            "问|wen4",
+            "丽娜|li4 na4",
+            "还|hai2",
+            "认得|ren4 de5",
+            "他|ta1",
+            "吗|ma5"
+          ],
+          "spoken": "chi1/wan2/fan4 , na4 ge5/nan2 ren2/zou3/guo4 lai5 , wen4/li4 na4/hai2/ren4 de5/ta1/ma5 .",
+          "de": "Nach dem Essen kommt der Mann herüber und fragt Lena, ob sie ihn noch erkennt.",
+          "lit": "Mit dem Essen fertig, kommt dieser Mann herüber und fragt Lena, ob sie ihn noch erkennt."
+        },
+        {
+          "id": "h3-st07-05",
+          "zh": "丽娜很不好意思，说不认得。",
+          "words": [
+            "丽娜|li4 na4",
+            "很|hen3",
+            "不好意思|bu4 hao3 yi4 si5",
+            "说|shuo1",
+            "不|bu4",
+            "认得|ren4 de5"
+          ],
+          "spoken": "li4 na4/hen3/bu4 hao3 yi4 si5 , shuo1/bu2/ren4 de5 .",
+          "de": "Lena ist es sehr peinlich, und sie sagt, dass sie ihn nicht erkennt.",
+          "lit": "Lena ist sehr verlegen, sagt, sie erkennt ihn nicht."
+        },
+        {
+          "id": "h3-st07-06",
+          "zh": "他笑着说，丽娜刚来北京的时候，坐过他的出租车。",
+          "words": [
+            "他|ta1",
+            "笑|xiao4",
+            "着|zhe5",
+            "说|shuo1",
+            "丽娜|li4 na4",
+            "刚|gang1",
+            "来|lai2",
+            "北京|bei3 jing1",
+            "的|de5",
+            "时候|shi2 hou5",
+            "坐|zuo4",
+            "过|guo5",
+            "他|ta1",
+            "的|de5",
+            "出租车|chu1 zu1 che1"
+          ],
+          "spoken": "ta1/xiao4/zhe5/shuo1 , li4 na4/gang1/lai2/bei3 jing1/de5/shi2 hou5 , zuo4/guo5/ta1/de5/chu1 zu1 che1 .",
+          "de": "Er sagt lächelnd, dass Lena kurz nach ihrer Ankunft in Peking schon einmal in seinem Taxi gefahren ist.",
+          "lit": "Er sagt lachend, als Lena gerade nach Peking gekommen war, ist sie in seinem Taxi gefahren."
+        },
+        {
+          "id": "h3-st07-07",
+          "zh": "丽娜想起来了：他就是浩然的爸爸！",
+          "words": [
+            "丽娜|li4 na4",
+            "想|xiang3",
+            "起来|qi3 lai2",
+            "了|le5",
+            "他|ta1",
+            "就|jiu4",
+            "是|shi4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "爸爸|ba4 ba5"
+          ],
+          "spoken": "li4 na4/xiang2/qi3 lai5/le5 : ta1/jiu4/shi4/hao4 ran2/de5/ba4 ba5 !",
+          "de": "Jetzt fällt es Lena wieder ein: Er ist Haorans Vater!",
+          "lit": "Lena hat sich erinnert: Er ist eben Haorans Vater!"
+        },
+        {
+          "id": "h3-st07-08",
+          "para": true,
+          "zh": "这时候浩然走过来，要给他们介绍一下。",
+          "words": [
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "浩然|hao4 ran2",
+            "走|zou3",
+            "过来|guo4 lai2",
+            "要|yao4",
+            "给|gei3",
+            "他们|ta1 men5",
+            "介绍|jie4 shao4",
+            "一下|yi2 xia4"
+          ],
+          "spoken": "zhe4/shi2 hou5/hao4 ran2/zou3/guo4 lai5 , yao4/gei3/ta1 men5/jie4 shao4/yi2 xia4 .",
+          "de": "In dem Moment kommt Haoran herüber und will die beiden einander vorstellen.",
+          "lit": "In diesem Moment kommt Haoran herüber und will sie einander kurz vorstellen."
+        },
+        {
+          "id": "h3-st07-09",
+          "zh": "他爸爸笑了起来，说他们早就见过面了。",
+          "words": [
+            "他|ta1",
+            "爸爸|ba4 ba5",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2",
+            "说|shuo1",
+            "他们|ta1 men5",
+            "早|zao3",
+            "就|jiu4",
+            "见|jian4",
+            "过|guo5",
+            "面|mian4",
+            "了|le5"
+          ],
+          "spoken": "ta1/ba4 ba5/xiao4/le5/qi3 lai5 , shuo1/ta1 men5/zao3/jiu4/jian4/guo5/mian4/le5 .",
+          "de": "Sein Vater fängt an zu lachen und sagt, dass sie sich längst kennen.",
+          "lit": "Sein Papa fängt an zu lachen und sagt, sie haben sich schon längst getroffen."
+        },
+        {
+          "id": "h3-st07-10",
+          "zh": "浩然不知道为什么，丽娜也笑了起来。",
+          "words": [
+            "浩然|hao4 ran2",
+            "不|bu4",
+            "知道|zhi1 dao4",
+            "为什么|wei4 shen2 me5",
+            "丽娜|li4 na4",
+            "也|ye3",
+            "笑|xiao4",
+            "了|le5",
+            "起来|qi3 lai2"
+          ],
+          "spoken": "hao4 ran2/bu4/zhi1 dao4/wei4 shen2 me5 , li4 na4/ye3/xiao4/le5/qi3 lai5 .",
+          "de": "Haoran weiß nicht, warum, und auch Lena fängt an zu lachen.",
+          "lit": "Haoran weiß nicht, warum, Lena fängt auch an zu lachen."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was macht der Mann im weißen Hemd beim Essen?",
+          "options": [
+            "Er schaut Lena die ganze Zeit lächelnd an.",
+            "Er singt ein Lied.",
+            "Er tanzt mit Paul."
+          ],
+          "answer": 0,
+          "at": "h3-st07-02"
+        },
+        {
+          "q": "Was fragt er Lena nach dem Essen?",
+          "options": [
+            "ob sie ihn noch erkennt",
+            "ob sie Hunger hat",
+            "wie sie heißt"
+          ],
+          "answer": 0,
+          "at": "h3-st07-04"
+        },
+        {
+          "type": "zh",
+          "from": "h3-st07-04",
+          "at": "h3-st07-07",
+          "q": {
+            "id": "h3-st07-q1",
+            "zh": "吃完饭以后，发生了什么？",
+            "words": [
+              "吃|chi1",
+              "完|wan2",
+              "饭|fan4",
+              "以后|yi3 hou4",
+              "发生|fa1 sheng1",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "chi1/wan2/fan4/yi3 hou4 , fa1 sheng1/le5/shen2 me5 ?",
+            "de": "Was geschieht nach dem Essen?"
+          },
+          "options": [
+            {
+              "id": "h3-st07-q1a",
+              "zh": "那个男人说丽娜坐过他的出租车，丽娜想起来他是浩然的爸爸。",
+              "words": [
+                "那个|na4 ge5",
+                "男人|nan2 ren2",
+                "说|shuo1",
+                "丽娜|li4 na4",
+                "坐|zuo4",
+                "过|guo5",
+                "他|ta1",
+                "的|de5",
+                "出租车|chu1 zu1 che1",
+                "丽娜|li4 na4",
+                "想|xiang3",
+                "起来|qi3 lai2",
+                "他|ta1",
+                "是|shi4",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爸爸|ba4 ba5"
+              ],
+              "spoken": "na4 ge5/nan2 ren2/shuo1/li4 na4/zuo4/guo5/ta1/de5/chu1 zu1 che1 , li4 na4/xiang2/qi3 lai5/ta1/shi4/hao4 ran2/de5/ba4 ba5 .",
+              "de": "Der Mann sagt, dass Lena in seinem Taxi gefahren ist, und Lena fällt ein, dass er Haorans Vater ist."
+            },
+            {
+              "id": "h3-st07-q1b",
+              "zh": "那个男人给丽娜介绍了浩然的爸爸。",
+              "words": [
+                "那个|na4 ge5",
+                "男人|nan2 ren2",
+                "给|gei3",
+                "丽娜|li4 na4",
+                "介绍|jie4 shao4",
+                "了|le5",
+                "浩然|hao4 ran2",
+                "的|de5",
+                "爸爸|ba4 ba5"
+              ],
+              "spoken": "na4 ge5/nan2 ren2/gei3/li4 na4/jie4 shao4/le5/hao4 ran2/de5/ba4 ba5 .",
+              "de": "Der Mann stellt Lena Haorans Vater vor."
+            },
+            {
+              "id": "h3-st07-q1c",
+              "zh": "丽娜马上认得那个男人，跟他聊了很久。",
+              "words": [
+                "丽娜|li4 na4",
+                "马上|ma3 shang4",
+                "认得|ren4 de5",
+                "那个|na4 ge5",
+                "男人|nan2 ren2",
+                "跟|gen1",
+                "他|ta1",
+                "聊|liao2",
+                "了|le5",
+                "很|hen3",
+                "久|jiu3"
+              ],
+              "spoken": "li4 na4/ma3 shang4/ren4 de5/na4 ge5/nan2 ren2 , gen1/ta1/liao2/le5/hen2/jiu3 .",
+              "de": "Lena erkennt den Mann sofort und unterhält sich lange mit ihm."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "line": "h3-st07-04",
+          "gap": 10,
+          "wrong": [
+            "聊天儿|liao2 tian1 r5",
+            "见面|jian4 mian4"
+          ]
+        },
+        {
+          "q": "Wer ist der Mann?",
+          "options": [
+            "Haorans Vater",
+            "der Maler",
+            "Haorans Lehrer"
+          ],
+          "answer": 0,
+          "at": "h3-st07-07"
+        },
+        {
+          "type": "zh",
+          "at": "h3-st07-09",
+          "q": {
+            "id": "h3-st07-q2",
+            "zh": "浩然要给他们介绍，他爸爸为什么笑了？",
+            "words": [
+              "浩然|hao4 ran2",
+              "要|yao4",
+              "给|gei3",
+              "他们|ta1 men5",
+              "介绍|jie4 shao4",
+              "他|ta1",
+              "爸爸|ba4 ba5",
+              "为什么|wei4 shen2 me5",
+              "笑|xiao4",
+              "了|le5"
+            ],
+            "spoken": "hao4 ran2/yao4/gei3/ta1 men5/jie4 shao4 , ta1/ba4 ba5/wei4 shen2 me5/xiao4/le5 ?",
+            "de": "Haoran will sie vorstellen. Warum lacht sein Vater?"
+          },
+          "options": [
+            {
+              "id": "h3-st07-q2a",
+              "zh": "因为他们早就见过面了。",
+              "words": [
+                "因为|yin1 wei4",
+                "他们|ta1 men5",
+                "早|zao3",
+                "就|jiu4",
+                "见|jian4",
+                "过|guo5",
+                "面|mian4",
+                "了|le5"
+              ],
+              "spoken": "yin1 wei4/ta1 men5/zao3/jiu4/jian4/guo5/mian4/le5 .",
+              "de": "Weil sie sich längst kennen."
+            },
+            {
+              "id": "h3-st07-q2b",
+              "zh": "因为丽娜唱歌唱得很好。",
+              "words": [
+                "因为|yin1 wei4",
+                "丽娜|li4 na4",
+                "唱|chang4",
+                "歌|ge1",
+                "唱|chang4",
+                "得|de5",
+                "很|hen3",
+                "好|hao3"
+              ],
+              "spoken": "yin1 wei4/li4 na4/chang4/ge1/chang4/de5/hen2/hao3 .",
+              "de": "Weil Lena sehr gut singt."
+            },
+            {
+              "id": "h3-st07-q2c",
+              "zh": "因为浩然穿着白色衬衫。",
+              "words": [
+                "因为|yin1 wei4",
+                "浩然|hao4 ran2",
+                "穿|chuan1",
+                "着|zhe5",
+                "白色|bai2 se4",
+                "衬衫|chen4 shan1"
+              ],
+              "spoken": "yin1 wei4/hao4 ran2/chuan1/zhe5/bai2 se4/chen4 shan1 .",
+              "de": "Weil Haoran ein weißes Hemd trägt."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st07-08",
+            "h3-st07-09",
+            "h3-st07-10"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "认得|ren4 de5",
+            "音乐|yin1 yue4",
+            "衬衫|chen4 shan1",
+            "介绍|jie4 shao4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

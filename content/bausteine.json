@@ -10,7 +10,8 @@
     ["口", "讠"],
     ["冫", "氵"],
     ["衤", "巾"],
-    ["心", "忄"]
+    ["心", "忄"],
+    ["扌", "攵"]
   ],
   "bausteine": [
     {
@@ -38,7 +39,7 @@
     },
     {
       "part": "土",
-      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮", "挺"],
+      "alsoIn": ["球", "玩", "现", "室", "画", "鱼", "男", "国", "起", "晴", "睛", "帮", "挺", "教"],
       "noMeaning": ["走", "去"]
     },
     {
@@ -117,7 +118,7 @@
     {
       "part": "夕",
       "note": "Alte Erklärung zu 名 „Name“: Am Abend sieht man sich nicht und nennt deshalb mit dem Mund seinen Namen.",
-      "alsoIn": ["然", "路", "疼", "药"],
+      "alsoIn": ["然", "路", "疼", "药", "胖"],
       "noMeaning": ["岁", "舞"]
     },
     {
@@ -250,6 +251,24 @@
       "place": "links",
       "note": "Links im Zeichen eine Form von 阜 (fù) „Erdhügel“: 除 (chú) aus 除了 meinte Stufen vor einem Palast. Rechts, wie in 那 und 都, steht dieselbe Form für 邑 (yì) „Stadt“.",
       "alsoIn": ["帮"]
+    },
+    {
+      "part": "车",
+      "place": "links",
+      "note": "Als Zeichen heißt 车 (chē) „Wagen“, links im Zeichen wird es schmaler. 轻 (qīng) „leicht“ meinte zuerst einen leichten Wagen."
+    },
+    {
+      "part": "攵",
+      "place": "rechts",
+      "note": "Eine Hand mit einem Stock, rechts im Zeichen: Hier wird etwas getan. 收 (shōu) hieß zuerst „festnehmen“, heute „annehmen“; ebenso 放 „hinlegen“, 教 „lehren“."
+    },
+    {
+      "part": "⺼",
+      "full": "肉",
+      "fullPinyin": "rou4",
+      "place": "links",
+      "note": "So sieht 肉 (ròu) „Fleisch“ links im Zeichen aus, oft bei Körperteilen: 胖 (pàng) „dick“, 脸 „Gesicht“. Es sieht aus wie 月 „Mond“.",
+      "alsoIn": ["然"]
     }
   ]
 }
