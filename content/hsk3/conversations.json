@@ -605,6 +605,681 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-cv02",
+      "title": "Am Bankschalter",
+      "scene": "Lena beantragt in der Bank eine Bankkarte. Der Mann am Schalter schaut in ihren deutschen Pass.",
+      "role": "lena",
+      "speakers": {
+        "lena": {
+          "name": "丽娜",
+          "de": "Lena",
+          "voice": "f"
+        },
+        "xiansheng": {
+          "name": "先生",
+          "de": "Bankangestellter",
+          "voice": "m"
+        }
+      },
+      "lines": [
+        {
+          "id": "h3-cv02-01",
+          "who": "xiansheng",
+          "zh": "您好！请问您要办什么？",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "请问|qing3 wen4",
+            "您|nin2",
+            "要|yao4",
+            "办|ban4",
+            "什么|shen2 me5"
+          ],
+          "spoken": "nin2/hao3 ! qing3 wen4/nin2/yao4/ban4/shen2 me5 ?",
+          "de": "Guten Tag! Was möchten Sie erledigen?",
+          "lit": "Hallo! Darf ich fragen, was Sie erledigen wollen?"
+        },
+        {
+          "id": "h3-cv02-02",
+          "who": "lena",
+          "zh": "您好！我想办一张银行卡。这是我的护照。",
+          "words": [
+            "您|nin2",
+            "好|hao3",
+            "我|wo3",
+            "想|xiang3",
+            "办|ban4",
+            "一|yi1",
+            "张|zhang1",
+            "银行卡|yin2 hang2 ka3",
+            "这|zhe4",
+            "是|shi4",
+            "我|wo3",
+            "的|de5",
+            "护照|hu4 zhao4"
+          ],
+          "spoken": "nin2/hao3 ! wo2/xiang3/ban4/yi4/zhang1/yin2 hang2 ka3 . zhe4/shi4/wo3/de5/hu4 zhao4 .",
+          "de": "Guten Tag! Ich möchte eine Bankkarte beantragen. Hier ist mein Pass.",
+          "lit": "Hallo! Ich möchte eine Bankkarte erledigen. Das ist mein Pass.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您好！我想去银行。这是我的护照。",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "我|wo3",
+                  "想|xiang3",
+                  "去|qu4",
+                  "银行|yin2 hang2",
+                  "这|zhe4",
+                  "是|shi4",
+                  "我|wo3",
+                  "的|de5",
+                  "护照|hu4 zhao4"
+                ],
+                "spoken": "nin2/hao3 ! wo2/xiang3/qu4/yin2 hang2 . zhe4/shi4/wo3/de5/hu4 zhao4 .",
+                "de": "Guten Tag! Ich möchte zur Bank. Hier ist mein Pass.",
+                "why": "Du bist schon in der Bank. Er fragt, was du hier erledigen möchtest."
+              },
+              {
+                "zh": "您好！我的银行卡在哪儿？这是我的护照。",
+                "words": [
+                  "您|nin2",
+                  "好|hao3",
+                  "我|wo3",
+                  "的|de5",
+                  "银行卡|yin2 hang2 ka3",
+                  "在|zai4",
+                  "哪儿|na3 r5",
+                  "这|zhe4",
+                  "是|shi4",
+                  "我|wo3",
+                  "的|de5",
+                  "护照|hu4 zhao4"
+                ],
+                "spoken": "nin2/hao3 ! wo3/de5/yin2 hang2 ka3/zai4/na3 r5 ? zhe4/shi4/wo3/de5/hu4 zhao4 .",
+                "de": "Guten Tag! Wo ist meine Bankkarte? Hier ist mein Pass.",
+                "why": "Du hast noch keine chinesische Bankkarte. Du willst erst eine beantragen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv02-03",
+          "who": "xiansheng",
+          "zh": "好的。您的护照上写着“汉堡”！我在汉堡学习了两年，咱们说德语吧！",
+          "words": [
+            "好|hao3",
+            "的|de5",
+            "您|nin2",
+            "的|de5",
+            "护照|hu4 zhao4",
+            "上|shang4",
+            "写|xie3",
+            "着|zhe5",
+            "汉堡|han4 bao3",
+            "我|wo3",
+            "在|zai4",
+            "汉堡|han4 bao3",
+            "学习|xue2 xi2",
+            "了|le5",
+            "两|liang3",
+            "年|nian2",
+            "咱们|zan2 men5",
+            "说|shuo1",
+            "德语|de2 yu3",
+            "吧|ba5"
+          ],
+          "spoken": "hao3/de5 . nin2/de5/hu4 zhao4/shang4/xie3/zhe5/han4 bao3 ! wo3/zai4/han4 bao3/xue2 xi2/le5/liang3/nian2 , zan2 men5/shuo1/de2 yu3/ba5 !",
+          "de": "Gern. In Ihrem Pass steht „Hamburg“! Ich habe zwei Jahre in Hamburg studiert, sprechen wir doch Deutsch!",
+          "lit": "Gut. Auf Ihrem Pass steht „Hamburg“ geschrieben! Ich habe in Hamburg zwei Jahre studiert, lass uns Deutsch sprechen!"
+        },
+        {
+          "id": "h3-cv02-04",
+          "who": "lena",
+          "zh": "不用了，谢谢！在中国，我想说汉语。",
+          "words": [
+            "不用|bu2 yong4",
+            "了|le5",
+            "谢谢|xie4 xie5",
+            "在|zai4",
+            "中国|zhong1 guo2",
+            "我|wo3",
+            "想|xiang3",
+            "说|shuo1",
+            "汉语|han4 yu3"
+          ],
+          "spoken": "bu2 yong4/le5 , xie4 xie5 ! zai4/zhong1 guo2 , wo2/xiang3/shuo1/han4 yu3 .",
+          "de": "Nicht nötig, danke! In China möchte ich Chinesisch sprechen.",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好啊，咱们说德语吧！",
+                "words": [
+                  "好|hao3",
+                  "啊|a5",
+                  "咱们|zan2 men5",
+                  "说|shuo1",
+                  "德语|de2 yu3",
+                  "吧|ba5"
+                ],
+                "spoken": "hao3/a5 , zan2 men5/shuo1/de2 yu3/ba5 !",
+                "de": "Gern, sprechen wir Deutsch!",
+                "why": "Du möchtest in China Chinesisch sprechen, nicht Deutsch."
+              },
+              {
+                "zh": "对不起，我不会说德语。",
+                "words": [
+                  "对不起|dui4 bu5 qi3",
+                  "我|wo3",
+                  "不|bu4",
+                  "会|hui4",
+                  "说|shuo1",
+                  "德语|de2 yu3"
+                ],
+                "spoken": "dui4 bu5 qi3 , wo3/bu2/hui4/shuo1/de2 yu3 .",
+                "de": "Entschuldigung, ich kann kein Deutsch.",
+                "why": "Du bist Deutsche und sprichst natürlich Deutsch."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv02-05",
+          "who": "xiansheng",
+          "zh": "好吧……那请写一下您的手机号码。",
+          "words": [
+            "好|hao3",
+            "吧|ba5",
+            "那|na4",
+            "请|qing3",
+            "写|xie3",
+            "一下|yi2 xia4",
+            "您|nin2",
+            "的|de5",
+            "手机|shou3 ji1",
+            "号码|hao4 ma3"
+          ],
+          "spoken": "hao3/ba5/na4/qing2/xie3/yi2 xia4/nin2/de5/shou3 ji1/hao4 ma3 .",
+          "de": "Na gut … Dann schreiben Sie bitte Ihre Handynummer auf."
+        },
+        {
+          "id": "h3-cv02-06",
+          "who": "lena",
+          "zh": "好的。您喜欢汉堡吗？",
+          "words": [
+            "好|hao3",
+            "的|de5",
+            "您|nin2",
+            "喜欢|xi3 huan5",
+            "汉堡|han4 bao3",
+            "吗|ma5"
+          ],
+          "spoken": "hao3/de5 . nin2/xi3 huan5/han4 bao3/ma5 ?",
+          "de": "Gern. Mögen Sie Hamburg?",
+          "lit": "Gut. Mögen Sie Hamburg?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "好的。您去过汉堡吗？",
+                "words": [
+                  "好|hao3",
+                  "的|de5",
+                  "您|nin2",
+                  "去|qu4",
+                  "过|guo5",
+                  "汉堡|han4 bao3",
+                  "吗|ma5"
+                ],
+                "spoken": "hao3/de5 . nin2/qu4/guo5/han4 bao3/ma5 ?",
+                "de": "Gern. Waren Sie schon einmal in Hamburg?",
+                "why": "Er hat gerade erzählt, dass er zwei Jahre in Hamburg studiert hat."
+              },
+              {
+                "zh": "好的。您的手机号码是多少？",
+                "words": [
+                  "好|hao3",
+                  "的|de5",
+                  "您|nin2",
+                  "的|de5",
+                  "手机|shou3 ji1",
+                  "号码|hao4 ma3",
+                  "是|shi4",
+                  "多少|duo1 shao5"
+                ],
+                "spoken": "hao3/de5 . nin2/de5/shou3 ji1/hao4 ma3/shi4/duo1 shao5 ?",
+                "de": "Gern. Wie ist Ihre Handynummer?",
+                "why": "Er braucht deine Handynummer, nicht du seine."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv02-07",
+          "who": "xiansheng",
+          "zh": "非常喜欢！汉堡的面包特别好吃。北京的面包没有汉堡的好吃……",
+          "words": [
+            "非常|fei1 chang2",
+            "喜欢|xi3 huan5",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "面包|mian4 bao1",
+            "特别|te4 bie2",
+            "好吃|hao3 chi1",
+            "北京|bei3 jing1",
+            "的|de5",
+            "面包|mian4 bao1",
+            "没有|mei2 you3",
+            "汉堡|han4 bao3",
+            "的|de5",
+            "好吃|hao3 chi1"
+          ],
+          "spoken": "fei1 chang2/xi3 huan5 ! han4 bao3/de5/mian4 bao1/te4 bie2/hao3 chi1 . bei3 jing1/de5/mian4 bao1/mei2 you3/han4 bao3/de5/hao3 chi1",
+          "de": "Sehr! Das Brot in Hamburg ist besonders lecker. Das Brot in Peking ist nicht so gut wie das in Hamburg …",
+          "lit": "Sehr gern! Hamburgs Brot ist besonders lecker. Pekings Brot ist nicht so lecker wie Hamburgs …"
+        },
+        {
+          "id": "h3-cv02-08",
+          "who": "lena",
+          "zh": "我也这样觉得！……那我的银行卡呢？",
+          "words": [
+            "我|wo3",
+            "也|ye3",
+            "这样|zhe4 yang4",
+            "觉得|jue2 de5",
+            "那|na4",
+            "我|wo3",
+            "的|de5",
+            "银行卡|yin2 hang2 ka3",
+            "呢|ne5"
+          ],
+          "spoken": "wo2/ye3/zhe4 yang4/jue2 de5 ! na4/wo3/de5/yin2 hang2 ka3/ne5 ?",
+          "de": "Finde ich auch! … Und was ist mit meiner Bankkarte?",
+          "lit": "Ich finde es auch so! … Und meine Bankkarte?",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您说得对，北京的面包比汉堡的好吃。",
+                "words": [
+                  "您|nin2",
+                  "说|shuo1",
+                  "得|de5",
+                  "对|dui4",
+                  "北京|bei3 jing1",
+                  "的|de5",
+                  "面包|mian4 bao1",
+                  "比|bi3",
+                  "汉堡|han4 bao3",
+                  "的|de5",
+                  "好吃|hao3 chi1"
+                ],
+                "spoken": "nin2/shuo1/de5/dui4 , bei3 jing1/de5/mian4 bao1/bi3/han4 bao3/de5/hao3 chi1 .",
+                "de": "Sie haben recht, das Brot in Peking ist besser als das in Hamburg.",
+                "why": "Er hat das Gegenteil gesagt: Das Brot in Peking ist nicht so gut wie das in Hamburg."
+              },
+              {
+                "zh": "我也这样觉得！……那咱们说德语吧。",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "这样|zhe4 yang4",
+                  "觉得|jue2 de5",
+                  "那|na4",
+                  "咱们|zan2 men5",
+                  "说|shuo1",
+                  "德语|de2 yu3",
+                  "吧|ba5"
+                ],
+                "spoken": "wo2/ye3/zhe4 yang4/jue2 de5 ! na4/zan2 men5/shuo1/de2 yu3/ba5 .",
+                "de": "Finde ich auch! … Dann sprechen wir Deutsch.",
+                "why": "Du möchtest doch Chinesisch sprechen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv02-09",
+          "who": "xiansheng",
+          "zh": "对对对！这是您的卡。请记住您的密码，别告诉别人。",
+          "words": [
+            "对|dui4",
+            "对|dui4",
+            "对|dui4",
+            "这|zhe4",
+            "是|shi4",
+            "您|nin2",
+            "的|de5",
+            "卡|ka3",
+            "请|qing3",
+            "记|ji4",
+            "住|zhu4",
+            "您|nin2",
+            "的|de5",
+            "密码|mi4 ma3",
+            "别|bie2",
+            "告诉|gao4 su5",
+            "别人|bie2 ren2"
+          ],
+          "spoken": "dui4/dui4/dui4 ! zhe4/shi4/nin2/de5/ka3 . qing3/ji4/zhu4/nin2/de5/mi4 ma3 , bie2/gao4 su5/bie2 ren2 .",
+          "de": "Ach ja, richtig! Hier ist Ihre Karte. Bitte merken Sie sich Ihre PIN und sagen Sie sie niemandem.",
+          "lit": "Richtig, richtig, richtig! Das ist Ihre Karte. Bitte merken Sie sich Ihr Passwort, sagen Sie es anderen nicht."
+        },
+        {
+          "id": "h3-cv02-10",
+          "who": "lena",
+          "zh": "我记住了，谢谢您！",
+          "words": [
+            "我|wo3",
+            "记|ji4",
+            "住|zhu4",
+            "了|le5",
+            "谢谢|xie4 xie5",
+            "您|nin2"
+          ],
+          "spoken": "wo3/ji4/zhu4/le5 , xie4 xie5/nin2 !",
+          "de": "Hab ich mir gemerkt, vielen Dank!",
+          "lit": "Ich habe es mir gemerkt, danke Ihnen!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "不用了，谢谢！",
+                "words": [
+                  "不用|bu2 yong4",
+                  "了|le5",
+                  "谢谢|xie4 xie5"
+                ],
+                "spoken": "bu2 yong4/le5 , xie4 xie5 !",
+                "de": "Nicht nötig, danke!",
+                "why": "Die PIN musst du dir merken, sonst kannst du die Karte nicht benutzen."
+              },
+              {
+                "zh": "我记住了。我告诉欣怡吧。",
+                "words": [
+                  "我|wo3",
+                  "记|ji4",
+                  "住|zhu4",
+                  "了|le5",
+                  "我|wo3",
+                  "告诉|gao4 su5",
+                  "欣怡|xin1 yi2",
+                  "吧|ba5"
+                ],
+                "spoken": "wo3/ji4/zhu4/le5 . wo3/gao4 su5/xin1 yi2/ba5 .",
+                "de": "Hab ich mir gemerkt. Ich sage sie Xinyi.",
+                "why": "Er hat gerade gesagt: Sag die PIN niemandem."
+              }
+            ]
+          }
+        },
+        {
+          "id": "h3-cv02-11",
+          "who": "xiansheng",
+          "zh": "不客气。……我们说了半天，我还没说德语呢！",
+          "words": [
+            "不客气|bu2 ke4 qi5",
+            "我们|wo3 men5",
+            "说|shuo1",
+            "了|le5",
+            "半天|ban4 tian1",
+            "我|wo3",
+            "还|hai2",
+            "没|mei2",
+            "说|shuo1",
+            "德语|de2 yu3",
+            "呢|ne5"
+          ],
+          "spoken": "bu2 ke4 qi5 . wo3 men5/shuo1/le5/ban4 tian1 , wo3/hai2/mei2/shuo1/de2 yu3/ne5 !",
+          "de": "Gern geschehen. … Wir haben so lange geredet, und ich habe noch kein Deutsch gesprochen!",
+          "lit": "Keine Ursache. … Wir haben einen halben Tag geredet, ich habe noch nicht Deutsch gesprochen!",
+          "note": "半天 heißt wörtlich „ein halber Tag“. Hier meint es „eine ganze Weile“."
+        },
+        {
+          "id": "h3-cv02-12",
+          "who": "lena",
+          "zh": "那我们用德语说“再见”吧！",
+          "words": [
+            "那|na4",
+            "我们|wo3 men5",
+            "用|yong4",
+            "德语|de2 yu3",
+            "说|shuo1",
+            "再见|zai4 jian4",
+            "吧|ba5"
+          ],
+          "spoken": "na4/wo3 men5/yong4/de2 yu3/shuo1/zai4 jian4/ba5 !",
+          "de": "Dann sagen wir „Auf Wiedersehen“ auf Deutsch!",
+          "lit": "Dann lass uns mit Deutsch „Auf Wiedersehen“ sagen!",
+          "choice": {
+            "wrong": [
+              {
+                "zh": "您的德语说得真好！",
+                "words": [
+                  "您|nin2",
+                  "的|de5",
+                  "德语|de2 yu3",
+                  "说|shuo1",
+                  "得|de5",
+                  "真|zhen1",
+                  "好|hao3"
+                ],
+                "spoken": "nin2/de5/de2 yu3/shuo1/de5/zhen1/hao3 !",
+                "de": "Sie sprechen wirklich gut Deutsch!",
+                "why": "Er hat ja noch kein Deutsch gesprochen."
+              },
+              {
+                "zh": "我也还没说汉语呢！",
+                "words": [
+                  "我|wo3",
+                  "也|ye3",
+                  "还|hai2",
+                  "没|mei2",
+                  "说|shuo1",
+                  "汉语|han4 yu3",
+                  "呢|ne5"
+                ],
+                "spoken": "wo2/ye3/hai2/mei2/shuo1/han4 yu3/ne5 !",
+                "de": "Ich habe auch noch kein Chinesisch gesprochen!",
+                "why": "Doch: Ihr habt die ganze Zeit Chinesisch gesprochen."
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was möchte Lena in der Bank?",
+          "options": [
+            "eine Bankkarte beantragen",
+            "Geld holen",
+            "Deutsch sprechen"
+          ],
+          "answer": 0,
+          "at": "h3-cv02-02"
+        },
+        {
+          "type": "gap",
+          "line": "h3-cv02-02",
+          "gap": 4,
+          "wrong": [
+            "做|zuo4",
+            "买|mai3"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-cv02-03",
+          "at": "h3-cv02-05",
+          "q": {
+            "id": "h3-cv02-q1",
+            "zh": "那位先生为什么想说德语？",
+            "words": [
+              "那|na4",
+              "位|wei4",
+              "先生|xian1 sheng5",
+              "为什么|wei4 shen2 me5",
+              "想|xiang3",
+              "说|shuo1",
+              "德语|de2 yu3"
+            ],
+            "spoken": "na4/wei4/xian1 sheng5/wei4 shen2 me5/xiang3/shuo1/de2 yu3 ?",
+            "de": "Warum möchte der Bankangestellte Deutsch sprechen?"
+          },
+          "options": [
+            {
+              "id": "h3-cv02-q1a",
+              "zh": "他在汉堡学习了两年。",
+              "words": [
+                "他|ta1",
+                "在|zai4",
+                "汉堡|han4 bao3",
+                "学习|xue2 xi2",
+                "了|le5",
+                "两|liang3",
+                "年|nian2"
+              ],
+              "spoken": "ta1/zai4/han4 bao3/xue2 xi2/le5/liang3/nian2 .",
+              "de": "Er hat zwei Jahre in Hamburg studiert."
+            },
+            {
+              "id": "h3-cv02-q1b",
+              "zh": "丽娜的汉语不好。",
+              "words": [
+                "丽娜|li4 na4",
+                "的|de5",
+                "汉语|han4 yu3",
+                "不|bu4",
+                "好|hao3"
+              ],
+              "spoken": "li4 na4/de5/han4 yu3/bu4/hao3 .",
+              "de": "Lenas Chinesisch ist nicht gut."
+            },
+            {
+              "id": "h3-cv02-q1c",
+              "zh": "银行里的人都说德语。",
+              "words": [
+                "银行|yin2 hang2",
+                "里|li3",
+                "的|de5",
+                "人|ren2",
+                "都|dou1",
+                "说|shuo1",
+                "德语|de2 yu3"
+              ],
+              "spoken": "yin2 hang2/li5/de5/ren2/dou1/shuo1/de2 yu3 .",
+              "de": "In der Bank sprechen alle Deutsch."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "hear",
+          "lines": [
+            "h3-cv02-01",
+            "h3-cv02-05",
+            "h3-cv02-09",
+            "h3-cv02-11"
+          ]
+        },
+        {
+          "type": "zh",
+          "at": "h3-cv02-07",
+          "q": {
+            "id": "h3-cv02-q2",
+            "zh": "那位先生觉得哪儿的面包特别好吃？",
+            "words": [
+              "那|na4",
+              "位|wei4",
+              "先生|xian1 sheng5",
+              "觉得|jue2 de5",
+              "哪儿|na3 r5",
+              "的|de5",
+              "面包|mian4 bao1",
+              "特别|te4 bie2",
+              "好吃|hao3 chi1"
+            ],
+            "spoken": "na4/wei4/xian1 sheng5/jue2 de5/na3 r5/de5/mian4 bao1/te4 bie2/hao3 chi1 ?",
+            "de": "Wo findet der Bankangestellte das Brot besonders lecker?"
+          },
+          "options": [
+            {
+              "id": "h3-cv02-q2a",
+              "zh": "汉堡的。",
+              "words": [
+                "汉堡|han4 bao3",
+                "的|de5"
+              ],
+              "spoken": "han4 bao3/de5 .",
+              "de": "In Hamburg."
+            },
+            {
+              "id": "h3-cv02-q2b",
+              "zh": "北京的。",
+              "words": [
+                "北京|bei3 jing1",
+                "的|de5"
+              ],
+              "spoken": "bei3 jing1/de5 .",
+              "de": "In Peking."
+            },
+            {
+              "id": "h3-cv02-q2c",
+              "zh": "银行附近的。",
+              "words": [
+                "银行|yin2 hang2",
+                "附近|fu4 jin4",
+                "的|de5"
+              ],
+              "spoken": "yin2 hang2/fu4 jin4/de5 .",
+              "de": "In der Nähe der Bank."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-cv02-09",
+            "h3-cv02-10",
+            "h3-cv02-11"
+          ]
+        },
+        {
+          "q": "Was soll Lena mit ihrer PIN machen?",
+          "options": [
+            "sie sich merken und niemandem sagen",
+            "sie aufschreiben und Xinyi geben",
+            "sie dem Bankangestellten sagen"
+          ],
+          "answer": 0,
+          "at": "h3-cv02-09"
+        },
+        {
+          "q": "Was fällt dem Bankangestellten am Ende auf?",
+          "options": [
+            "Er hat noch kein Deutsch gesprochen.",
+            "Lena hat ihre Handynummer nicht aufgeschrieben.",
+            "Lenas Pass fehlt."
+          ],
+          "answer": 0,
+          "at": "h3-cv02-11"
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "银行卡|yin2 hang2 ka3",
+            "护照|hu4 zhao4",
+            "面包|mian4 bao1",
+            "密码|mi4 ma3"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

@@ -436,6 +436,484 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-st02",
+      "title": "Wer hat das Fahrrad?",
+      "scene": "Lenas Fahrrad ist vor dem Supermarkt verschwunden. Am Abend wird es seltsam.",
+      "speakers": {},
+      "lines": [
+        {
+          "id": "h3-st02-01",
+          "zh": "丽娜刚买了一辆红色的自行车，朋友们都说很漂亮。",
+          "words": [
+            "丽娜|li4 na4",
+            "刚|gang1",
+            "买|mai3",
+            "了|le5",
+            "一|yi1",
+            "辆|liang4",
+            "红色|hong2 se4",
+            "的|de5",
+            "自行车|zi4 xing2 che1",
+            "朋友|peng2 you5",
+            "们|men5",
+            "都|dou1",
+            "说|shuo1",
+            "很|hen3",
+            "漂亮|piao4 liang5"
+          ],
+          "spoken": "li4 na4/gang1/mai3/le5/yi2/liang4/hong2 se4/de5/zi4 xing2 che1 , peng2 you5/men5/dou1/shuo1/hen3/piao4 liang5 .",
+          "de": "Lena hat sich vor Kurzem ein rotes Fahrrad gekauft. Alle ihre Freunde finden es schön.",
+          "lit": "Lena hat eben erst ein rotes Fahrrad gekauft, die Freunde sagen alle, (es ist) sehr schön."
+        },
+        {
+          "id": "h3-st02-02",
+          "zh": "星期六上午，她骑车去超市。从超市出来的时候，她突然发现车不见了！",
+          "words": [
+            "星期|xing1 qi1",
+            "六|liu4",
+            "上午|shang4 wu3",
+            "她|ta1",
+            "骑|qi2",
+            "车|che1",
+            "去|qu4",
+            "超市|chao1 shi4",
+            "从|cong2",
+            "超市|chao1 shi4",
+            "出来|chu1 lai2",
+            "的|de5",
+            "时候|shi2 hou5",
+            "她|ta1",
+            "突然|tu1 ran2",
+            "发现|fa1 xian4",
+            "车|che1",
+            "不见|bu2 jian4",
+            "了|le5"
+          ],
+          "spoken": "xing1 qi1/liu4/shang4 wu3 , ta1/qi2/che1/qu4/chao1 shi4 . cong2/chao1 shi4/chu1 lai5/de5/shi2 hou5 , ta1/tu1 ran2/fa1 xian4/che1/bu2 jian4/le5 !",
+          "de": "Am Samstagvormittag fährt sie mit dem Rad zum Supermarkt. Als sie herauskommt, merkt sie plötzlich: Das Rad ist weg!",
+          "lit": "Samstagvormittag fährt sie Rad zum Supermarkt. Als sie aus dem Supermarkt herauskommt, entdeckt sie plötzlich, dass das Rad verschwunden ist!"
+        },
+        {
+          "id": "h3-st02-03",
+          "zh": "她在超市附近找了半天，一辆红色的自行车也没看见。",
+          "words": [
+            "她|ta1",
+            "在|zai4",
+            "超市|chao1 shi4",
+            "附近|fu4 jin4",
+            "找|zhao3",
+            "了|le5",
+            "半天|ban4 tian1",
+            "一|yi1",
+            "辆|liang4",
+            "红色|hong2 se4",
+            "的|de5",
+            "自行车|zi4 xing2 che1",
+            "也|ye3",
+            "没|mei2",
+            "看见|kan4 jian4"
+          ],
+          "spoken": "ta1/zai4/chao1 shi4/fu4 jin4/zhao3/le5/ban4 tian1 , yi2/liang4/hong2 se4/de5/zi4 xing2 che1/ye3/mei2/kan4 jian4 .",
+          "de": "Sie sucht eine ganze Weile rund um den Supermarkt, sieht aber kein einziges rotes Fahrrad.",
+          "lit": "Sie sucht in der Nähe des Supermarkts einen halben Tag, sieht kein einziges rotes Fahrrad."
+        },
+        {
+          "id": "h3-st02-04",
+          "zh": "看来，车被人骑走了。",
+          "words": [
+            "看来|kan4 lai2",
+            "车|che1",
+            "被|bei4",
+            "人|ren2",
+            "骑|qi2",
+            "走|zou3",
+            "了|le5"
+          ],
+          "spoken": "kan4 lai2 , che1/bei4/ren2/qi2/zou3/le5 .",
+          "de": "Anscheinend ist jemand mit dem Rad weggefahren.",
+          "lit": "Anscheinend wurde das Rad von jemandem weggefahren."
+        },
+        {
+          "id": "h3-st02-05",
+          "para": true,
+          "zh": "晚上，丽娜和欣怡下楼去买水果。",
+          "words": [
+            "晚上|wan3 shang5",
+            "丽娜|li4 na4",
+            "和|he2",
+            "欣怡|xin1 yi2",
+            "下|xia4",
+            "楼|lou2",
+            "去|qu4",
+            "买|mai3",
+            "水果|shui3 guo3"
+          ],
+          "spoken": "wan3 shang5 , li4 na4/he2/xin1 yi2/xia4/lou2/qu4/mai2/shui2 guo3 .",
+          "de": "Am Abend gehen Lena und Xinyi hinunter, um Obst zu kaufen.",
+          "lit": "Am Abend gehen Lena und Xinyi nach unten, um Obst zu kaufen."
+        },
+        {
+          "id": "h3-st02-06",
+          "zh": "那辆红色的自行车就在楼门口！车比买的时候干净多了。",
+          "words": [
+            "那|na4",
+            "辆|liang4",
+            "红色|hong2 se4",
+            "的|de5",
+            "自行车|zi4 xing2 che1",
+            "就|jiu4",
+            "在|zai4",
+            "楼|lou2",
+            "门口|men2 kou3",
+            "车|che1",
+            "比|bi3",
+            "买|mai3",
+            "的|de5",
+            "时候|shi2 hou5",
+            "干净|gan1 jing4",
+            "多|duo1",
+            "了|le5"
+          ],
+          "spoken": "na4/liang4/hong2 se4/de5/zi4 xing2 che1/jiu4/zai4/lou2/men2 kou3 ! che1/bi2/mai3/de5/shi2 hou5/gan1 jing4/duo1/le5 .",
+          "de": "Das rote Fahrrad steht direkt vor der Haustür! Es ist viel sauberer als beim Kauf.",
+          "lit": "Jenes rote Fahrrad ist genau am Hauseingang! Das Rad ist viel sauberer als zur Zeit des Kaufs."
+        },
+        {
+          "id": "h3-st02-07",
+          "zh": "丽娜觉得特别奇怪：是谁把车骑走的？",
+          "words": [
+            "丽娜|li4 na4",
+            "觉得|jue2 de5",
+            "特别|te4 bie2",
+            "奇怪|qi2 guai4",
+            "是|shi4",
+            "谁|shei2",
+            "把|ba3",
+            "车|che1",
+            "骑|qi2",
+            "走|zou3",
+            "的|de5"
+          ],
+          "spoken": "li4 na4/jue2 de5/te4 bie2/qi2 guai4 : shi4/shei2/ba3/che1/qi2/zou3/de5 ?",
+          "de": "Lena findet das sehr seltsam: Wer ist mit dem Rad weggefahren?",
+          "lit": "Lena findet es besonders seltsam: Wer war es, der mit dem Rad weggefahren ist?"
+        },
+        {
+          "id": "h3-st02-08",
+          "para": true,
+          "zh": "这时候，浩然给丽娜打电话。他说，他的自行车上午在超市门口坏了。",
+          "words": [
+            "这|zhe4",
+            "时候|shi2 hou5",
+            "浩然|hao4 ran2",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "打电话|da3 dian4 hua4",
+            "他|ta1",
+            "说|shuo1",
+            "他|ta1",
+            "的|de5",
+            "自行车|zi4 xing2 che1",
+            "上午|shang4 wu3",
+            "在|zai4",
+            "超市|chao1 shi4",
+            "门口|men2 kou3",
+            "坏|huai4",
+            "了|le5"
+          ],
+          "spoken": "zhe4/shi2 hou5 , hao4 ran2/gei3/li4 na4/da3 dian4 hua4 . ta1/shuo1 , ta1/de5/zi4 xing2 che1/shang4 wu3/zai4/chao1 shi4/men2 kou3/huai4/le5 .",
+          "de": "In diesem Moment ruft Haoran Lena an. Er erzählt, sein Fahrrad sei am Vormittag vor dem Supermarkt kaputtgegangen.",
+          "lit": "In diesem Moment ruft Haoran Lena an. Er sagt, sein Fahrrad ist am Vormittag am Eingang des Supermarkts kaputtgegangen."
+        },
+        {
+          "id": "h3-st02-09",
+          "zh": "他有急事，一看见丽娜的车，就骑走了。",
+          "words": [
+            "他|ta1",
+            "有|you3",
+            "急|ji2",
+            "事|shi4",
+            "一|yi1",
+            "看见|kan4 jian4",
+            "丽娜|li4 na4",
+            "的|de5",
+            "车|che1",
+            "就|jiu4",
+            "骑|qi2",
+            "走|zou3",
+            "了|le5"
+          ],
+          "spoken": "ta1/you3/ji2/shi4 , yi2/kan4 jian4/li4 na4/de5/che1 , jiu4/qi2/zou3/le5 .",
+          "de": "Er hatte es eilig. Sobald er Lenas Rad sah, fuhr er damit los.",
+          "lit": "Er hatte eine dringende Sache; sobald er Lenas Rad sah, fuhr er (damit) weg."
+        },
+        {
+          "id": "h3-st02-10",
+          "zh": "他给丽娜打了三次电话，她都没听见。",
+          "words": [
+            "他|ta1",
+            "给|gei3",
+            "丽娜|li4 na4",
+            "打|da3",
+            "了|le5",
+            "三|san1",
+            "次|ci4",
+            "电话|dian4 hua4",
+            "她|ta1",
+            "都|dou1",
+            "没|mei2",
+            "听见|ting1 jian4"
+          ],
+          "spoken": "ta1/gei3/li4 na4/da3/le5/san1/ci4/dian4 hua4 , ta1/dou1/mei2/ting1 jian4 .",
+          "de": "Er hat Lena dreimal angerufen, sie hat keinen der Anrufe gehört.",
+          "lit": "Er hat Lena dreimal angerufen, sie hat es alle Male nicht gehört."
+        },
+        {
+          "id": "h3-st02-11",
+          "zh": "他很不好意思，所以给车洗了个澡。",
+          "words": [
+            "他|ta1",
+            "很|hen3",
+            "不好意思|bu4 hao3 yi4 si5",
+            "所以|suo3 yi3",
+            "给|gei3",
+            "车|che1",
+            "洗|xi3|洗澡",
+            "了|le5",
+            "个|ge4",
+            "澡|zao3|洗澡"
+          ],
+          "spoken": "ta1/hen3/bu4 hao3 yi4 si5 , suo2 yi2/gei3/che1/xi3/le5/ge5/zao3 .",
+          "de": "Das war ihm sehr unangenehm, deshalb hat er das Rad gründlich gewaschen.",
+          "lit": "Er war sehr verlegen, darum hat er dem Rad ein Bad gegeben.",
+          "note": "洗澡 heißt „duschen, baden“. 给车洗个澡 sagt man scherzhaft für „ein Fahrzeug gründlich waschen“."
+        },
+        {
+          "id": "h3-st02-12",
+          "zh": "丽娜笑了。现在她希望浩然的车再坏一次！",
+          "words": [
+            "丽娜|li4 na4",
+            "笑|xiao4",
+            "了|le5",
+            "现在|xian4 zai4",
+            "她|ta1",
+            "希望|xi1 wang4",
+            "浩然|hao4 ran2",
+            "的|de5",
+            "车|che1",
+            "再|zai4",
+            "坏|huai4",
+            "一|yi1",
+            "次|ci4"
+          ],
+          "spoken": "li4 na4/xiao4/le5 . xian4 zai4/ta1/xi1 wang4/hao4 ran2/de5/che1/zai4/huai4/yi2/ci4 !",
+          "de": "Lena lacht. Jetzt hofft sie, dass Haorans Rad noch einmal kaputtgeht!",
+          "lit": "Lena lacht. Jetzt hofft sie, dass Haorans Rad noch einmal kaputtgeht!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Was merkt Lena, als sie aus dem Supermarkt kommt?",
+          "options": [
+            "Ihr Fahrrad ist weg.",
+            "Ihr Handy ist weg.",
+            "Der Supermarkt hat zu."
+          ],
+          "answer": 0,
+          "at": "h3-st02-02"
+        },
+        {
+          "type": "gap",
+          "line": "h3-st02-04",
+          "gap": 2,
+          "wrong": [
+            "把|ba3",
+            "在|zai4"
+          ]
+        },
+        {
+          "type": "zh",
+          "from": "h3-st02-05",
+          "at": "h3-st02-07",
+          "q": {
+            "id": "h3-st02-q1",
+            "zh": "晚上丽娜和欣怡发现了什么？",
+            "words": [
+              "晚上|wan3 shang5",
+              "丽娜|li4 na4",
+              "和|he2",
+              "欣怡|xin1 yi2",
+              "发现|fa1 xian4",
+              "了|le5",
+              "什么|shen2 me5"
+            ],
+            "spoken": "wan3 shang5/li4 na4/he2/xin1 yi2/fa1 xian4/le5/shen2 me5 ?",
+            "de": "Was entdecken Lena und Xinyi am Abend?"
+          },
+          "options": [
+            {
+              "id": "h3-st02-q1a",
+              "zh": "车就在楼门口，比买的时候干净多了。",
+              "words": [
+                "车|che1",
+                "就|jiu4",
+                "在|zai4",
+                "楼|lou2",
+                "门口|men2 kou3",
+                "比|bi3",
+                "买|mai3",
+                "的|de5",
+                "时候|shi2 hou5",
+                "干净|gan1 jing4",
+                "多|duo1",
+                "了|le5"
+              ],
+              "spoken": "che1/jiu4/zai4/lou2/men2 kou3 , bi2/mai3/de5/shi2 hou5/gan1 jing4/duo1/le5 .",
+              "de": "Das Rad steht direkt vor der Haustür und ist viel sauberer als beim Kauf."
+            },
+            {
+              "id": "h3-st02-q1b",
+              "zh": "车还在超市门口，没有被人骑走。",
+              "words": [
+                "车|che1",
+                "还|hai2",
+                "在|zai4",
+                "超市|chao1 shi4",
+                "门口|men2 kou3",
+                "没有|mei2 you3",
+                "被|bei4",
+                "人|ren2",
+                "骑|qi2",
+                "走|zou3"
+              ],
+              "spoken": "che1/hai2/zai4/chao1 shi4/men2 kou3 , mei2 you3/bei4/ren2/qi2/zou3 .",
+              "de": "Das Rad steht noch vor dem Supermarkt, niemand ist damit weggefahren."
+            },
+            {
+              "id": "h3-st02-q1c",
+              "zh": "欣怡给丽娜买了一辆新的自行车。",
+              "words": [
+                "欣怡|xin1 yi2",
+                "给|gei3",
+                "丽娜|li4 na4",
+                "买|mai3",
+                "了|le5",
+                "一|yi1",
+                "辆|liang4",
+                "新|xin1",
+                "的|de5",
+                "自行车|zi4 xing2 che1"
+              ],
+              "spoken": "xin1 yi2/gei3/li4 na4/mai3/le5/yi2/liang4/xin1/de5/zi4 xing2 che1 .",
+              "de": "Xinyi hat Lena ein neues Fahrrad gekauft."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Warum ist Haoran mit Lenas Rad weggefahren?",
+          "options": [
+            "Sein Rad war kaputt, und er hatte es eilig.",
+            "Er wollte Lena überraschen.",
+            "Er dachte, es ist sein eigenes Rad."
+          ],
+          "answer": 0,
+          "at": "h3-st02-09"
+        },
+        {
+          "type": "zh",
+          "at": "h3-st02-11",
+          "q": {
+            "id": "h3-st02-q2",
+            "zh": "浩然为什么洗了丽娜的车？",
+            "words": [
+              "浩然|hao4 ran2",
+              "为什么|wei4 shen2 me5",
+              "洗|xi3",
+              "了|le5",
+              "丽娜|li4 na4",
+              "的|de5",
+              "车|che1"
+            ],
+            "spoken": "hao4 ran2/wei4 shen2 me5/xi3/le5/li4 na4/de5/che1 ?",
+            "de": "Warum hat Haoran Lenas Rad gewaschen?"
+          },
+          "options": [
+            {
+              "id": "h3-st02-q2a",
+              "zh": "他很不好意思。",
+              "words": [
+                "他|ta1",
+                "很|hen3",
+                "不好意思|bu4 hao3 yi4 si5"
+              ],
+              "spoken": "ta1/hen3/bu4 hao3 yi4 si5 .",
+              "de": "Es war ihm sehr unangenehm."
+            },
+            {
+              "id": "h3-st02-q2b",
+              "zh": "丽娜让他洗车。",
+              "words": [
+                "丽娜|li4 na4",
+                "让|rang4",
+                "他|ta1",
+                "洗|xi3",
+                "车|che1"
+              ],
+              "spoken": "li4 na4/rang4/ta1/xi3/che1 .",
+              "de": "Lena hat ihn darum gebeten."
+            },
+            {
+              "id": "h3-st02-q2c",
+              "zh": "他想买丽娜的车。",
+              "words": [
+                "他|ta1",
+                "想|xiang3",
+                "买|mai3",
+                "丽娜|li4 na4",
+                "的|de5",
+                "车|che1"
+              ],
+              "spoken": "ta1/xiang2/mai3/li4 na4/de5/che1 .",
+              "de": "Er will Lenas Rad kaufen."
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hofft Lena am Ende?",
+          "options": [
+            "dass Haorans Rad noch einmal kaputtgeht",
+            "dass Haoran ihr ein neues Rad kauft",
+            "dass niemand mehr mit ihrem Rad wegfährt"
+          ],
+          "answer": 0,
+          "at": "h3-st02-12"
+        },
+        {
+          "type": "order",
+          "lines": [
+            "h3-st02-09",
+            "h3-st02-10",
+            "h3-st02-11"
+          ]
+        },
+        {
+          "type": "pairs",
+          "words": [
+            "自行车|zi4 xing2 che1",
+            "超市|chao1 shi4",
+            "干净|gan1 jing4",
+            "奇怪|qi2 guai4"
+          ]
+        }
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }
