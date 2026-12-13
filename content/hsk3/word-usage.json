@@ -5,7 +5,11 @@
     "date": "2026-12-13"
   },
   "usage": {
-    "方便|fang1 bian4": "Praktisch, gut gelegen: 小区离学校很近，很方便。 Bequem zum Sitzen oder Liegen heißt dagegen 舒服."
+    "方便|fang1 bian4": "Praktisch, gut gelegen: 小区离学校很近，很方便。 Bequem zum Sitzen oder Liegen heißt dagegen 舒服.",
+    "骑|qi2": "Auf etwas sitzend selbst fahren, etwa Rad: 骑自行车. Als Fahrgast im Bus oder Taxi heißt es 坐, am Steuer eines Autos 开.",
+    "马路|ma3 lu4": "Die Straße mit Fahrbahn, auf der Autos fahren: 过马路 (guò mǎlù) „über die Straße gehen“. 路 heißt allgemeiner „Weg, Straße“.",
+    "不见|bu2 jian4": "„Weg, verschwunden“, meist mit 了: 我的自行车不见了！ Nicht sehen heißt 没看见.",
+    "急|ji2": "Eilig, dringend: 这件事很急。 Auch „ungeduldig, nervös“: 你别急！"
   },
   "groups": [
     {
@@ -144,6 +148,87 @@
           ]
         }
       ]
+    },
+    {
+      "id": "machen-erledigen",
+      "de": "machen, tun, erledigen",
+      "lines": [
+        {
+          "words": [
+            "做|zuo4"
+          ],
+          "text": "„Machen, tun“ ganz allgemein: 你做什么？",
+          "cue": "machen, tun"
+        },
+        {
+          "words": [
+            "办|ban4"
+          ],
+          "text": "Etwas erledigen, vor allem bei Bank und Amt: 办银行卡 „eine Bankkarte beantragen“.",
+          "cue": "erledigen, beantragen (Bank, Amt)"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "In der Bank: „Ich möchte eine Bankkarte beantragen.“",
+          "answer": "办|ban4",
+          "wrong": [
+            "做|zuo4"
+          ]
+        },
+        {
+          "text": "Du fragst einen Freund: „Was machst du gerade?“",
+          "answer": "做|zuo4",
+          "wrong": [
+            "办|ban4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerade-eben",
+      "de": "gerade eben, vorhin",
+      "lines": [
+        {
+          "words": [
+            "刚|gang1",
+            "刚刚|gang1 gang1"
+          ],
+          "text": "„Gerade erst“, direkt vor dem Verb: 我刚到。",
+          "cue": "gerade erst; direkt vor dem Verb"
+        },
+        {
+          "words": [
+            "刚才|gang1 cai2"
+          ],
+          "text": "Zeitwort „vorhin, eben noch“, steht auch vor dem Subjekt: 刚才车还在这儿。",
+          "cue": "vorhin; Zeitwort, auch am Satzanfang"
+        }
+      ],
+      "tip": "Verneint wird 刚才, nicht 刚: 刚才没看见 „vorhin nicht gesehen“. „Gerade dabei“ heißt 在 vor dem Verb: 我在吃饭 „ich esse gerade“.",
+      "quiz": [
+        {
+          "text": "Das Rad ist weg: „Eben stand es noch hier.“",
+          "answer": "刚才|gang1 cai2",
+          "wrong": [
+            "刚|gang1"
+          ]
+        },
+        {
+          "text": "Du bist erst seit zwei Tagen in der Stadt: „Ich bin erst seit zwei Tagen hier.“",
+          "answer": "刚|gang1",
+          "wrong": [
+            "刚才|gang1 cai2"
+          ]
+        },
+        {
+          "text": "Du hast ihn vorhin nicht gesehen.",
+          "answer": "刚才|gang1 cai2",
+          "wrong": [
+            "刚|gang1"
+          ]
+        }
+      ]
     }
   ],
   "distinct": [
@@ -271,6 +356,83 @@
         "拿|na2"
       ],
       "why": "Deutsches „halten“: 养 heißt „Tiere halten, großziehen“ (养猫), 拿 „in der Hand halten, nehmen“."
+    },
+    {
+      "words": [
+        "号码|hao4 ma3",
+        "号|hao4"
+      ],
+      "why": "号码 ist eine Telefon- oder Kartennummer (电话号码); 号 zählt im Datum und in einer Reihe (三号, 三号楼)."
+    },
+    {
+      "words": [
+        "卡|ka3",
+        "地图|di4 tu2"
+      ],
+      "why": "Deutsches „Karte“: 卡 ist eine Plastikkarte (银行卡), 地图 eine Landkarte (手机上的地图)."
+    },
+    {
+      "words": [
+        "骑|qi2",
+        "坐|zuo4",
+        "开|kai1"
+      ],
+      "why": "Deutsches „fahren“: Auf Rad oder Pferd sitzt man selbst (骑自行车), als Fahrgast fährt man mit (坐车), ein Auto lenkt man (开车). 坐 und 开 zeigt die HSK-1-Gruppe „fahren“."
+    },
+    {
+      "words": [
+        "汽车|qi4 che1",
+        "车|che1"
+      ],
+      "why": "汽车 ist das Wort „Auto“, im Alltag sagt man meist 车 (开车, 坐车); 车 heißt auch allgemein „Fahrzeug“, etwa ein Fahrrad."
+    },
+    {
+      "words": [
+        "马路|ma3 lu4",
+        "路|lu4"
+      ],
+      "why": "路 heißt allgemein „Weg, Straße“ (路上 „unterwegs“, 十四路 „Linie 14“); 马路 ist die Straße mit Fahrbahn (过马路). Die Gebrauchszeile von 马路 sagt es."
+    },
+    {
+      "words": [
+        "经过|jing1 guo4",
+        "过|guo4",
+        "过去|guo4 qu4"
+      ],
+      "why": "经过 heißt „an etwas vorbei, durch“ (经过银行); 过 „über etwas hinüber“ (过马路); 过去 „hinüber, vorbei“ ohne Ort (走过去)."
+    },
+    {
+      "words": [
+        "发现|fa1 xian4",
+        "觉得|jue2 de5"
+      ],
+      "why": "Deutsches „finden“: 发现 heißt „entdecken, bemerken“ (我发现车不见了); seine Meinung sagt man mit 觉得 (HSK-1-Gruppe „denken, meinen“)."
+    },
+    {
+      "words": [
+        "刚才|gang1 cai2",
+        "在|zai4",
+        "正在|zheng4 zai4",
+        "正|zheng4"
+      ],
+      "why": "Deutsches „gerade“: 刚才 schaut zurück, „vorhin“ (刚才他来了); 在, 正在 und 正 vor dem Verb heißen „gerade dabei“ (他在吃饭). Die Gruppe „gerade eben, vorhin“ sagt es."
+    },
+    {
+      "words": [
+        "向|xiang4",
+        "往|wang3",
+        "到|dao4",
+        "后|hou4"
+      ],
+      "why": "Deutsches „nach“: 向 und 往 nennen die Richtung (向北走, 往北走), 到 das Ziel (到车站), 后 die Zeit (吃饭后). 往, 到 und 后 zeigt die HSK-2-Gruppe „nach“, 向 die Karte Nr. 173."
+    },
+    {
+      "words": [
+        "向|xiang4",
+        "对|dui4",
+        "太|tai4"
+      ],
+      "why": "Deutsches „zu“: 向 heißt „zu jemandem hin“ (向他走过去), 对 „richtig“ und beim Sprechen „zu jemandem“, 太 „zu (sehr)“ (太贵了)."
     }
   ],
   "examples": {
@@ -279,6 +441,12 @@
     "这个楼有二十层。": "Dieses Haus hat zwanzig Stockwerke.",
     "附近有超市吗？": "Gibt es in der Nähe einen Supermarkt?",
     "房间挺大的。": "Die Zimmer sind ziemlich groß.",
-    "这个房子比较大。": "Diese Wohnung ist relativ groß."
+    "这个房子比较大。": "Diese Wohnung ist relativ groß.",
+    "我的自行车不见了！": "Mein Fahrrad ist weg!",
+    "这件事很急。": "Die Sache ist dringend.",
+    "你别急！": "Nur keine Eile!",
+    "你做什么？": "Was machst du?",
+    "我刚到。": "Ich bin gerade erst angekommen.",
+    "刚才车还在这儿。": "Eben stand das Rad noch hier."
   }
 }
