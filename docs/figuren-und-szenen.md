@@ -278,6 +278,9 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - In Qingdao ist es kühler als in Peking. Am Strand sind viele Touristen, Haoran fotografiert mit seiner neuen Kamera die ganze Zeit, Xinyi will Boot fahren. Abends essen sie in einem bekannten Restaurant am Meer: Haoran bestellt viel Fisch und lädt ein, Lena und Haoran trinken Bier aus Qingdao, Xinyi trinkt keinen Alkohol.
 - Beim Kleiderkauf findet Lena kaum etwas in ihrer Größe: Ein Rock ist ihr zu klein, passende Schuhe findet sie nicht, nur eine blaue Bluse passt. Xinyi probiert drei Oberteile an und kauft ein Paar Schuhe.
 - Auf dem Markt kauft Lena Obst und Hühnerfleisch. Der Obsthändler rechnet in Jin (ein Kilo sind zwei Jin) und schenkt ihr einen Apfel.
+- Rolle 7 (August): Haorans ältere Schwester heiratet ihren festen Freund, einen Maler. Haoran lädt Lena, Xinyi und Paul ein. In den Sätzen haben die Schwester und ihr Mann keinen Namen; vor der Hochzeit heißt er 姐姐的男朋友, danach 姐姐的爱人 (新郎, 新娘 und 姐夫 stehen in keiner Liste bis HSK 3).
+- Der Bräutigam ist groß, hat kurze Haare und sieht auf Haorans Foto im weißen Hemd wie ein Lehrer aus; Lena hielt ihn dafür. Die Schwester ist viel kleiner als er.
+- Auf der Feier wird gesungen und getanzt, sogar Paul tanzt. Haorans Mutter weint vor Freude. Gäste geben rote Umschläge mit Geld (Kultur-Karte). Am Tag danach schauen alle die Fotos an, und das Paar fliegt in die Flitterwochen.
 
 | Nach | Text | Worum es geht |
 | --- | --- | --- |
@@ -299,6 +302,9 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 | Wohin in den Ferien? | Podcast „Laufen im Regen“ | Haoran will in Qingdao jeden Tag bis neun schlafen und Fisch essen, Xinyi jeden Morgen laufen, denn Opa geht es wieder gut. Haoran handelt aus, dass bei Regen nicht gelaufen wird, und hofft auf Regen. Doch Xinyi hat schon zwei Regenmäntel gekauft: Bei Regen gehen sie eine Stunde spazieren. Haoran will ein Hotel weiter weg von Xinyi. |
 | Mit dem Schnellzug | Gespräch „Am Bahnhof“ | Haoran ist spät dran und kauft in Ruhe ein, weil laut Internet „ihr“ Zug eine halbe Stunde Verspätung hat. Lena gibt ihm eine ihrer zwei Zahnbürsten. Verspätung hat aber der Zug um zehn, ihrer fährt um 9:50. Haoran schafft es knapp, die Instantnudeln hat er vergessen. |
 | Am Meer | Geschichte „Hundert Fotos“ | Haoran hat am ersten Tag über hundert Fotos, auf jedem ist das Meer, auf keinem Xinyi, die auf dem Boot war. Lena findet sie doch, winzig auf Foto 67. Nächstes Mal soll Haoran näher herangehen. |
+| Die Einladung | Gespräch „Zum dritten Mal“ | Haoran lädt Lena zur Hochzeit seiner Schwester ein; seine Mutter freut sich, Lena kennenzulernen. Am Morgen hat sie ihn wieder nach einer Freundin gefragt, und er hat zum dritten Mal „nächstes Jahr“ gesagt. Lena will zu seiner eigenen Hochzeit eingeladen werden: „Gut, nächstes Jahr.“ |
+| Wer ist der Bräutigam? | Podcast „Der Maler“ | Lena hielt den Freund der Schwester auf dem Foto für einen Lehrer, er ist Maler; Xinyi dachte, Maler hätten lange Haare. Sein bestes Bild zeigt Haorans Katze, die bei seinem ersten Besuch die ganze Zeit neben ihm schlief. Das Bild hat die Schwester, und sie gibt es nicht her. |
+| Die Feier | Geschichte „Kennen wir uns?“ | Auf der Hochzeit lächelt ein Mann im weißen Hemd Lena die ganze Zeit an. Er fragt, ob sie ihn noch erkennt, und erinnert sie an die Taxifahrt aus ihrem ersten Jahr: Haorans Vater. Als Haoran die beiden vorstellen will, lachen sie. |
 
 Was die HSK-3-Texte über die Figuren festlegen:
 
@@ -319,3 +325,5 @@ Was die HSK-3-Texte über die Figuren festlegen:
 - Seit Rolle 6 läuft Xinyi wieder jeden Morgen, auch im Urlaub; bei Regen geht sie im Regenmantel spazieren. Für sich und Haoran hat sie zwei Regenmäntel gekauft. Im Urlaub schläft Haoran gern lange.
 - Der Schnellzug nach Qingdao fuhr um 9:50 Uhr. Haoran ist knapp dran und vergisst gern etwas (Zahnbürste, Instantnudeln).
 - Haoran fotografiert viel, doch auf seinen über hundert Fotos vom ersten Tag am Meer ist Xinyi nur einmal zu sehen, winzig auf einem Boot.
+- Haorans Mutter fragt Haoran immer wieder nach einer Freundin; bis zur Hochzeit der Schwester hat er dreimal „nächstes Jahr“ gesagt. Lena kannte sie vor der Hochzeit nicht; Haorans Vater hatte sie seit der Taxifahrt in ihrem ersten Jahr nicht mehr gesehen und erkannte ihn auf der Feier erst nicht.
+- Der Mann von Haorans Schwester ist Maler und so alt wie sie (dreißig). Sein bestes Bild zeigt Haorans Katze; es hängt bei der Schwester, und Haoran hätte es gern.

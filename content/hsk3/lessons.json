@@ -6506,6 +6506,982 @@
           "after": "h3-l25"
         }
       ]
+    },
+    {
+      "id": "h3-u07",
+      "title": "Eine Hochzeit",
+      "icon": "rings",
+      "goal": "Du lernst, Menschen zu beschreiben, über eine Hochzeit zu sprechen und auf einem Fest zu erzählen, was gerade geschieht.",
+      "lessons": [
+        {
+          "id": "h3-l26",
+          "title": "Die Einladung",
+          "goal": "Du kannst von einer Hochzeit erzählen, über Ehepaare und Geschwister sprechen und sagen, wann du jemanden zuletzt gesehen hast.",
+          "scene": "Haorans Schwester heiratet im August. Haoran lädt Lena, Xinyi und Paul ein.",
+          "kind": "neu",
+          "words": [
+            "结婚|jie2 hun1",
+            "听说|ting1 shuo1",
+            "不久|bu4 jiu3",
+            "爱人|ai4 ren5",
+            "夫妻|fu1 qi1",
+            "姐妹|jie3 mei4",
+            "好久|hao3 jiu3",
+            "久|jiu3",
+            "见面|jian4 mian4",
+            "收|shou1"
+          ],
+          "grammar": [
+            "h3-g63"
+          ],
+          "sentences": [
+            "h3-l26-s01",
+            "h3-l26-s02",
+            "h3-l26-s03",
+            "h3-l26-s04",
+            "h3-l26-s08",
+            "h3-l26-s09",
+            "h3-l26-s10",
+            "h3-l26-s11",
+            "h3-l26-s15",
+            "h3-l26-s16",
+            "h3-l26-s17",
+            "h3-l26-s18",
+            "h3-l26-s19",
+            "h3-l26-s22",
+            "h3-l26-s23",
+            "h3-l26-s24",
+            "h3-l26-s25",
+            "h3-l26-s28",
+            "h3-l26-s29"
+          ],
+          "practice": [
+            "h3-l26-s05",
+            "h3-l26-s06",
+            "h3-l26-s07",
+            "h3-l26-s12",
+            "h3-l26-s13",
+            "h3-l26-s14",
+            "h3-l26-s20",
+            "h3-l26-s21",
+            "h3-l26-s26",
+            "h3-l26-s27",
+            "h3-l26-s30",
+            "h3-l26-s31",
+            "h3-l26-s32"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l26-v01",
+            "h3-l26-v02",
+            "h3-l26-v03",
+            "h3-l26-v04",
+            "h3-l26-v06",
+            "h3-l26-v07",
+            "h3-l26-v08"
+          ],
+          "write": [
+            "结婚|jie2 hun1",
+            "好久|hao3 jiu3",
+            "收|shou1"
+          ],
+          "drills": [
+            {
+              "s": "h3-l26-s15",
+              "gap": 3,
+              "wrong": [
+                "认识|ren4 shi5",
+                "结婚|jie2 hun1"
+              ]
+            },
+            {
+              "s": "h3-l26-s22",
+              "gap": 6,
+              "wrong": [
+                "送|song4",
+                "给|gei3"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "结婚|jie2 hun1",
+                "听说|ting1 shuo1",
+                "不久|bu4 jiu3"
+              ],
+              "sentences": [
+                "h3-l26-s01",
+                "h3-l26-s02",
+                "h3-l26-s03",
+                "h3-l26-s04"
+              ],
+              "practice": [
+                "h3-l26-s05",
+                "h3-l26-s06",
+                "h3-l26-s07"
+              ],
+              "variants": [
+                "h3-l26-v01",
+                "h3-l26-v02"
+              ]
+            },
+            {
+              "words": [
+                "爱人|ai4 ren5",
+                "夫妻|fu1 qi1",
+                "姐妹|jie3 mei4"
+              ],
+              "sentences": [
+                "h3-l26-s08",
+                "h3-l26-s09",
+                "h3-l26-s10",
+                "h3-l26-s11"
+              ],
+              "practice": [
+                "h3-l26-s12",
+                "h3-l26-s13",
+                "h3-l26-s14"
+              ],
+              "variants": [
+                "h3-l26-v03"
+              ]
+            },
+            {
+              "words": [
+                "好久|hao3 jiu3",
+                "久|jiu3",
+                "见面|jian4 mian4"
+              ],
+              "grammar": [
+                "h3-g63"
+              ],
+              "sentences": [
+                "h3-l26-s15",
+                "h3-l26-s16",
+                "h3-l26-s17",
+                "h3-l26-s18",
+                "h3-l26-s19"
+              ],
+              "practice": [
+                "h3-l26-s20",
+                "h3-l26-s21"
+              ],
+              "variants": [
+                "h3-l26-v04"
+              ]
+            },
+            {
+              "words": [
+                "收|shou1"
+              ],
+              "sentences": [
+                "h3-l26-s22",
+                "h3-l26-s23",
+                "h3-l26-s24",
+                "h3-l26-s25"
+              ],
+              "practice": [
+                "h3-l26-s26",
+                "h3-l26-s27"
+              ],
+              "variants": [
+                "h3-l26-v06"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l26-s28",
+                "h3-l26-s29"
+              ],
+              "practice": [
+                "h3-l26-s30",
+                "h3-l26-s31",
+                "h3-l26-s32"
+              ],
+              "variants": [
+                "h3-l26-v07",
+                "h3-l26-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-cv07",
+          "title": "Zum dritten Mal",
+          "goal": "Du spielst Lena. Haoran lädt dich zur Hochzeit seiner Schwester ein.",
+          "kind": "gespraech",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l27",
+          "title": "Wer ist der Bräutigam?",
+          "goal": "Du kannst beschreiben, wie jemand aussieht, sagen, wofür du jemanden gehalten hast, und Menschen genau benennen.",
+          "scene": "Haoran zeigt Fotos vom Bräutigam. Lena hält ihn erst für einen Lehrer.",
+          "kind": "neu",
+          "words": [
+            "年轻|nian2 qing1",
+            "画家|hua4 jia1",
+            "像|xiang4",
+            "胖|pang4",
+            "瘦|shou4",
+            "矮|ai3",
+            "以为|yi3 wei2",
+            "其实|qi2 shi2",
+            "长|zhang3",
+            "头发|tou2 fa5",
+            "短|duan3",
+            "脸|lian3"
+          ],
+          "grammar": [
+            "h3-g64",
+            "h3-g65",
+            "h3-g66"
+          ],
+          "sentences": [
+            "h3-l27-s01",
+            "h3-l27-s02",
+            "h3-l27-s03",
+            "h3-l27-s04",
+            "h3-l27-s08",
+            "h3-l27-s09",
+            "h3-l27-s10",
+            "h3-l27-s11",
+            "h3-l27-s15",
+            "h3-l27-s16",
+            "h3-l27-s17",
+            "h3-l27-s18",
+            "h3-l27-s22",
+            "h3-l27-s23",
+            "h3-l27-s24",
+            "h3-l27-s25",
+            "h3-l27-s29",
+            "h3-l27-s30",
+            "h3-l27-s31",
+            "h3-l27-s35",
+            "h3-l27-s36"
+          ],
+          "practice": [
+            "h3-l27-s05",
+            "h3-l27-s06",
+            "h3-l27-s07",
+            "h3-l27-s12",
+            "h3-l27-s13",
+            "h3-l27-s14",
+            "h3-l27-s19",
+            "h3-l27-s20",
+            "h3-l27-s21",
+            "h3-l27-s26",
+            "h3-l27-s27",
+            "h3-l27-s28",
+            "h3-l27-s32",
+            "h3-l27-s33",
+            "h3-l27-s34",
+            "h3-l27-s37",
+            "h3-l27-s38",
+            "h3-l27-s39"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l27-v01",
+            "h3-l27-v02",
+            "h3-l27-v03",
+            "h3-l27-v04",
+            "h3-l27-v05",
+            "h3-l27-v06",
+            "h3-l27-v07"
+          ],
+          "write": [
+            "年轻|nian2 qing1",
+            "胖|pang4"
+          ],
+          "drills": [
+            {
+              "s": "h3-l27-s15",
+              "gap": 1,
+              "wrong": [
+                "觉得|jue2 de5",
+                "希望|xi1 wang4"
+              ]
+            },
+            {
+              "s": "h3-l27-s08",
+              "gap": 1,
+              "wrong": [
+                "长|chang2",
+                "新|xin1"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "年轻|nian2 qing1",
+                "画家|hua4 jia1",
+                "像|xiang4"
+              ],
+              "grammar": [
+                "h3-g64"
+              ],
+              "sentences": [
+                "h3-l27-s01",
+                "h3-l27-s02",
+                "h3-l27-s03",
+                "h3-l27-s04"
+              ],
+              "practice": [
+                "h3-l27-s05",
+                "h3-l27-s06",
+                "h3-l27-s07"
+              ]
+            },
+            {
+              "words": [
+                "胖|pang4",
+                "瘦|shou4",
+                "矮|ai3"
+              ],
+              "sentences": [
+                "h3-l27-s08",
+                "h3-l27-s09",
+                "h3-l27-s10",
+                "h3-l27-s11"
+              ],
+              "practice": [
+                "h3-l27-s12",
+                "h3-l27-s13",
+                "h3-l27-s14"
+              ],
+              "variants": [
+                "h3-l27-v01",
+                "h3-l27-v02"
+              ]
+            },
+            {
+              "words": [
+                "以为|yi3 wei2",
+                "其实|qi2 shi2"
+              ],
+              "grammar": [
+                "h3-g65"
+              ],
+              "sentences": [
+                "h3-l27-s15",
+                "h3-l27-s16",
+                "h3-l27-s17",
+                "h3-l27-s18"
+              ],
+              "practice": [
+                "h3-l27-s19",
+                "h3-l27-s20",
+                "h3-l27-s21"
+              ],
+              "variants": [
+                "h3-l27-v03",
+                "h3-l27-v04"
+              ]
+            },
+            {
+              "words": [
+                "长|zhang3",
+                "头发|tou2 fa5",
+                "短|duan3",
+                "脸|lian3"
+              ],
+              "sentences": [
+                "h3-l27-s22",
+                "h3-l27-s23",
+                "h3-l27-s24",
+                "h3-l27-s25"
+              ],
+              "practice": [
+                "h3-l27-s26",
+                "h3-l27-s27",
+                "h3-l27-s28"
+              ],
+              "variants": [
+                "h3-l27-v05",
+                "h3-l27-v06"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g66"
+              ],
+              "sentences": [
+                "h3-l27-s29",
+                "h3-l27-s30",
+                "h3-l27-s31"
+              ],
+              "practice": [
+                "h3-l27-s32",
+                "h3-l27-s33",
+                "h3-l27-s34"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l27-s35",
+                "h3-l27-s36"
+              ],
+              "practice": [
+                "h3-l27-s37",
+                "h3-l27-s38",
+                "h3-l27-s39"
+              ],
+              "variants": [
+                "h3-l27-v07"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-pc07",
+          "title": "Der Maler",
+          "goal": "Du hörst, wie Xinyi und Haoran über den Freund von Haorans Schwester sprechen, und löst neun Aufgaben dazu.",
+          "kind": "podcast",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l28",
+          "title": "Die Feier",
+          "goal": "Du kannst auf einem Fest erzählen, was gerade beginnt und was jemand dabei tut, und sagen, wen du dort triffst.",
+          "scene": "Auf der Hochzeit wird gesungen und getanzt. Sogar Paul tanzt.",
+          "kind": "neu",
+          "words": [
+            "节目|jie2 mu4",
+            "表演|biao3 yan3",
+            "音乐|yin1 yue4",
+            "饿|e4",
+            "聊天儿|liao2 tian1 r5",
+            "聊|liao2",
+            "哭|ku1",
+            "认得|ren4 de5",
+            "遇见|yu4 jian4",
+            "男人|nan2 ren2",
+            "女人|nv3 ren2"
+          ],
+          "grammar": [
+            "h3-g67",
+            "h3-g68",
+            "h3-g69"
+          ],
+          "sentences": [
+            "h3-l28-s01",
+            "h3-l28-s02",
+            "h3-l28-s03",
+            "h3-l28-s04",
+            "h3-l28-s08",
+            "h3-l28-s09",
+            "h3-l28-s10",
+            "h3-l28-s11",
+            "h3-l28-s12",
+            "h3-l28-s16",
+            "h3-l28-s17",
+            "h3-l28-s18",
+            "h3-l28-s19",
+            "h3-l28-s20",
+            "h3-l28-s23",
+            "h3-l28-s24",
+            "h3-l28-s25",
+            "h3-l28-s26",
+            "h3-l28-s29",
+            "h3-l28-s30",
+            "h3-l28-s31",
+            "h3-l28-s32",
+            "h3-l28-s35",
+            "h3-l28-s36"
+          ],
+          "practice": [
+            "h3-l28-s05",
+            "h3-l28-s06",
+            "h3-l28-s07",
+            "h3-l28-s13",
+            "h3-l28-s14",
+            "h3-l28-s15",
+            "h3-l28-s21",
+            "h3-l28-s22",
+            "h3-l28-s27",
+            "h3-l28-s28",
+            "h3-l28-s33",
+            "h3-l28-s34",
+            "h3-l28-s37",
+            "h3-l28-s38"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l28-v01",
+            "h3-l28-v02",
+            "h3-l28-v04",
+            "h3-l28-v05",
+            "h3-l28-v06",
+            "h3-l28-v07",
+            "h3-l28-v08"
+          ],
+          "drills": [
+            {
+              "s": "h3-l28-s13",
+              "gap": 2,
+              "wrong": [
+                "聊天儿|liao2 tian1 r5",
+                "见面|jian4 mian4"
+              ]
+            },
+            {
+              "s": "h3-l28-s18",
+              "gap": 2,
+              "wrong": [
+                "认识|ren4 shi5",
+                "知道|zhi1 dao4"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "节目|jie2 mu4",
+                "表演|biao3 yan3",
+                "音乐|yin1 yue4",
+                "饿|e4"
+              ],
+              "sentences": [
+                "h3-l28-s01",
+                "h3-l28-s02",
+                "h3-l28-s03",
+                "h3-l28-s04"
+              ],
+              "practice": [
+                "h3-l28-s05",
+                "h3-l28-s06",
+                "h3-l28-s07"
+              ],
+              "variants": [
+                "h3-l28-v01",
+                "h3-l28-v02"
+              ]
+            },
+            {
+              "words": [
+                "聊天儿|liao2 tian1 r5",
+                "聊|liao2",
+                "哭|ku1"
+              ],
+              "grammar": [
+                "h3-g67"
+              ],
+              "sentences": [
+                "h3-l28-s08",
+                "h3-l28-s09",
+                "h3-l28-s10",
+                "h3-l28-s11",
+                "h3-l28-s12"
+              ],
+              "practice": [
+                "h3-l28-s13",
+                "h3-l28-s14",
+                "h3-l28-s15"
+              ]
+            },
+            {
+              "words": [
+                "认得|ren4 de5",
+                "遇见|yu4 jian4",
+                "男人|nan2 ren2",
+                "女人|nv3 ren2"
+              ],
+              "sentences": [
+                "h3-l28-s16",
+                "h3-l28-s17",
+                "h3-l28-s18",
+                "h3-l28-s19",
+                "h3-l28-s20"
+              ],
+              "practice": [
+                "h3-l28-s21",
+                "h3-l28-s22"
+              ],
+              "variants": [
+                "h3-l28-v04",
+                "h3-l28-v05"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g68"
+              ],
+              "sentences": [
+                "h3-l28-s23",
+                "h3-l28-s24",
+                "h3-l28-s25",
+                "h3-l28-s26"
+              ],
+              "practice": [
+                "h3-l28-s27",
+                "h3-l28-s28"
+              ],
+              "variants": [
+                "h3-l28-v06"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g69"
+              ],
+              "sentences": [
+                "h3-l28-s29",
+                "h3-l28-s30",
+                "h3-l28-s31",
+                "h3-l28-s32"
+              ],
+              "practice": [
+                "h3-l28-s33",
+                "h3-l28-s34"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l28-s35",
+                "h3-l28-s36"
+              ],
+              "practice": [
+                "h3-l28-s37",
+                "h3-l28-s38"
+              ],
+              "variants": [
+                "h3-l28-v07",
+                "h3-l28-v08"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-st07",
+          "title": "Kennen wir uns?",
+          "goal": "Du liest eine Geschichte und löst acht Aufgaben dazu.",
+          "kind": "geschichte",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-l29",
+          "title": "Nach dem Fest",
+          "goal": "Du kannst über Fotos sprechen, sagen, dass sich etwas abwechselt, und erzählen, was kurz darauf geschah.",
+          "scene": "Am nächsten Tag schauen alle die Fotos an. Das Paar fliegt in die Flitterwochen.",
+          "kind": "neu",
+          "words": [
+            "照相|zhao4 xiang4",
+            "难看|nan2 kan4",
+            "生气|sheng1 qi4",
+            "关系|guan1 xi4",
+            "起飞|qi3 fei1"
+          ],
+          "grammar": [
+            "h3-g70",
+            "h3-g71",
+            "h3-g72"
+          ],
+          "sentences": [
+            "h3-l29-s01",
+            "h3-l29-s02",
+            "h3-l29-s03",
+            "h3-l29-s04",
+            "h3-l29-s08",
+            "h3-l29-s09",
+            "h3-l29-s10",
+            "h3-l29-s11",
+            "h3-l29-s15",
+            "h3-l29-s16",
+            "h3-l29-s17",
+            "h3-l29-s18",
+            "h3-l29-s22",
+            "h3-l29-s23",
+            "h3-l29-s24",
+            "h3-l29-s25",
+            "h3-l29-s28",
+            "h3-l29-s29"
+          ],
+          "practice": [
+            "h3-l29-s05",
+            "h3-l29-s06",
+            "h3-l29-s07",
+            "h3-l29-s12",
+            "h3-l29-s13",
+            "h3-l29-s14",
+            "h3-l29-s19",
+            "h3-l29-s20",
+            "h3-l29-s21",
+            "h3-l29-s26",
+            "h3-l29-s27",
+            "h3-l29-s30",
+            "h3-l29-s31"
+          ],
+          "review": [],
+          "variants": [
+            "h3-l29-v01",
+            "h3-l29-v02",
+            "h3-l29-v03",
+            "h3-l29-v04",
+            "h3-l29-v05",
+            "h3-l29-v06"
+          ],
+          "write": [
+            "其实|qi2 shi2",
+            "节目|jie2 mu4",
+            "哭|ku1",
+            "特别|te4 bie2"
+          ],
+          "drills": [
+            {
+              "s": "h3-l29-s09",
+              "gap": 3,
+              "wrong": [
+                "一下|yi2 xia4",
+                "一点儿|yi4 dian3 r5"
+              ]
+            },
+            {
+              "s": "h3-l29-s16",
+              "gap": 4,
+              "wrong": [
+                "出发|chu1 fa1",
+                "起来|qi3 lai2"
+              ]
+            }
+          ],
+          "parts": [
+            {
+              "words": [
+                "照相|zhao4 xiang4",
+                "难看|nan2 kan4"
+              ],
+              "sentences": [
+                "h3-l29-s01",
+                "h3-l29-s02",
+                "h3-l29-s03",
+                "h3-l29-s04"
+              ],
+              "practice": [
+                "h3-l29-s05",
+                "h3-l29-s06",
+                "h3-l29-s07"
+              ],
+              "variants": [
+                "h3-l29-v01",
+                "h3-l29-v02"
+              ]
+            },
+            {
+              "words": [
+                "生气|sheng1 qi4"
+              ],
+              "grammar": [
+                "h3-g70"
+              ],
+              "sentences": [
+                "h3-l29-s08",
+                "h3-l29-s09",
+                "h3-l29-s10",
+                "h3-l29-s11"
+              ],
+              "practice": [
+                "h3-l29-s12",
+                "h3-l29-s13",
+                "h3-l29-s14"
+              ],
+              "variants": [
+                "h3-l29-v03"
+              ]
+            },
+            {
+              "words": [
+                "关系|guan1 xi4",
+                "起飞|qi3 fei1"
+              ],
+              "grammar": [
+                "h3-g71"
+              ],
+              "sentences": [
+                "h3-l29-s15",
+                "h3-l29-s16",
+                "h3-l29-s17",
+                "h3-l29-s18"
+              ],
+              "practice": [
+                "h3-l29-s19",
+                "h3-l29-s20",
+                "h3-l29-s21"
+              ],
+              "variants": [
+                "h3-l29-v04"
+              ]
+            },
+            {
+              "grammar": [
+                "h3-g72"
+              ],
+              "sentences": [
+                "h3-l29-s22",
+                "h3-l29-s23",
+                "h3-l29-s24",
+                "h3-l29-s25"
+              ],
+              "practice": [
+                "h3-l29-s26",
+                "h3-l29-s27"
+              ],
+              "variants": [
+                "h3-l29-v05"
+              ]
+            },
+            {
+              "sentences": [
+                "h3-l29-s28",
+                "h3-l29-s29"
+              ],
+              "practice": [
+                "h3-l29-s30",
+                "h3-l29-s31"
+              ],
+              "variants": [
+                "h3-l29-v06"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-tr07",
+          "title": "Training",
+          "goal": "Du übst gemischt, was du in „Die Einladung“, „Wer ist der Bräutigam?“, „Die Feier“ und „Nach dem Fest“ gelernt hast.",
+          "kind": "training",
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        },
+        {
+          "id": "h3-t07",
+          "title": "Test: Eine Hochzeit",
+          "goal": "Du zeigst, dass du von einer Hochzeit erzählst, Menschen beschreibst und sagst, was auf einem Fest geschieht.",
+          "kind": "wiederholung",
+          "words": [],
+          "grammar": [],
+          "sentences": [],
+          "practice": [],
+          "review": [
+            "h3-l26-s01",
+            "h3-l26-s04",
+            "h3-l26-s09",
+            "h3-l26-s15",
+            "h3-l26-s16",
+            "h3-l26-s24",
+            "h3-l27-s01",
+            "h3-l27-s03",
+            "h3-l27-s08",
+            "h3-l27-s15",
+            "h3-l27-s22",
+            "h3-l27-s29",
+            "h3-l28-s02",
+            "h3-l28-s09",
+            "h3-l28-s12",
+            "h3-l28-s16",
+            "h3-l28-s24",
+            "h3-l28-s30",
+            "h3-l29-s02",
+            "h3-l29-s09",
+            "h3-l29-s16",
+            "h3-l29-s17",
+            "h3-l29-s22",
+            "h3-l29-s24"
+          ],
+          "write": [
+            "结婚|jie2 hun1",
+            "好久|hao3 jiu3",
+            "收|shou1",
+            "年轻|nian2 qing1",
+            "胖|pang4",
+            "其实|qi2 shi2",
+            "节目|jie2 mu4",
+            "哭|ku1",
+            "特别|te4 bie2"
+          ],
+          "parts": [
+            {
+              "review": [
+                "h3-l26-s01",
+                "h3-l26-s04",
+                "h3-l26-s09",
+                "h3-l26-s15",
+                "h3-l26-s16",
+                "h3-l26-s24",
+                "h3-l27-s01",
+                "h3-l27-s03"
+              ]
+            },
+            {
+              "review": [
+                "h3-l27-s08",
+                "h3-l27-s15",
+                "h3-l27-s22",
+                "h3-l27-s29",
+                "h3-l28-s02",
+                "h3-l28-s09",
+                "h3-l28-s12",
+                "h3-l28-s16"
+              ]
+            },
+            {
+              "review": [
+                "h3-l28-s24",
+                "h3-l28-s30",
+                "h3-l29-s02",
+                "h3-l29-s09",
+                "h3-l29-s16",
+                "h3-l29-s17",
+                "h3-l29-s22",
+                "h3-l29-s24"
+              ]
+            }
+          ],
+          "reviewed": {
+            "by": "Claude",
+            "date": "2026-12-13"
+          }
+        }
+      ],
+      "zeichen": [
+        {
+          "id": "h3-tr07-zeichen",
+          "after": "h3-st07"
+        },
+        {
+          "id": "h3-u07-zeichen",
+          "after": "h3-tr07"
+        }
+      ]
     }
   ]
 }

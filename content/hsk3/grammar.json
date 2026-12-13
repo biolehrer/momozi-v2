@@ -2339,6 +2339,422 @@
         "by": "Claude",
         "date": "2026-12-13"
       }
+    },
+    {
+      "id": "h3-g63",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 153",
+      "title": "Getrennte Wörter: 结了婚 (jié le hūn), 见过面 (jiàn guo miàn)",
+      "summary": "结婚 „heiraten“, 见面 „sich treffen“ und 放假 „Ferien haben“ sind getrennte Wörter wie 洗澡: Endungen stehen in der Mitte, 结了婚 (jié le hūn), 见过面 (jiàn guo miàn).",
+      "explain": [
+        "Das erste Zeichen ist ein Verb, das zweite wie sein Objekt. Endungen wie 了 und Zählwörter stehen dazwischen: 结了婚 (jié le hūn), 见过面 (jiàn guo miàn), 放了假 (fàng le jià).",
+        "Wen man trifft, steht mit 跟 davor, nicht dahinter: 我跟他见过面。 Ich habe ihn schon einmal getroffen. Ebenso 跟他结婚 „ihn heiraten“.",
+        "Mit 了 … 就 heißt es „gleich nach“: 放了假就去旅游 „gleich nach Ferienbeginn verreisen“. Mit 以后 „nachdem“: 结了婚 (jié le hūn) 以后."
+      ],
+      "patterns": [
+        {
+          "form": "结了婚 (jié le hūn) / 放了假 (fàng le jià)",
+          "de": "hat geheiratet / hat Ferien"
+        },
+        {
+          "form": "见过面 (jiàn guo miàn)",
+          "de": "hat sich schon einmal getroffen"
+        },
+        {
+          "form": "跟 + Person + 见面 / 结婚",
+          "de": "jemanden treffen / heiraten"
+        }
+      ],
+      "examples": [
+        "h3-l26-s15",
+        "h3-l26-s16",
+        "h3-l26-s17"
+      ],
+      "pitfalls": [
+        "Die Person steht nie hinter dem ganzen Wort: 我跟他见面, nicht 我见面他. Nur 见 nimmt sie direkt: 见朋友."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g64",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 188, 189",
+      "title": "Sieht aus wie: 看起来, 看上去",
+      "summary": "看起来 (kàn qilai) und 看上去 (kàn shangqu) heißen „sieht … aus, wirkt …“. Sie stehen nach dem Subjekt, dahinter ein Adjektiv oder 像 „wie“.",
+      "explain": [
+        "Man sagt damit, welchen Eindruck jemand oder etwas macht: 他看起来很年轻。 Er sieht sehr jung aus. 这个菜看上去很好吃。 Dieses Gericht sieht lecker aus. Beide heißen dasselbe.",
+        "Mit 像 (xiàng) „wie, ähnlich“ vergleicht man: 他看上去像老师。 Er sieht aus wie ein Lehrer. Verneint wird 像: 看上去不像画家 „sieht nicht wie ein Maler aus“.",
+        "Oft folgt, dass es in Wahrheit anders ist: 看上去很难，其实很简单。 Mehr dazu auf der nächsten Karte."
+      ],
+      "patterns": [
+        {
+          "form": "Person / Ding + 看起来 + Adjektiv",
+          "de": "sieht … aus"
+        },
+        {
+          "form": "Person / Ding + 看上去 + Adjektiv",
+          "de": "sieht … aus, wirkt …"
+        },
+        {
+          "form": "看上去 / 看起来 + (不) 像 + Nomen",
+          "de": "sieht (nicht) aus wie …"
+        }
+      ],
+      "examples": [
+        "h3-l27-s01",
+        "h3-l27-s02",
+        "h3-l27-s03"
+      ],
+      "pitfalls": [
+        "看起来 sagt, wie etwas aussieht, nicht, was man sieht: „Ich sehe ihn“ heißt 我看见他."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g65",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 170",
+      "title": "Dachte ich, aber eigentlich: 以为 … 其实 …",
+      "summary": "以为 (yǐwéi) heißt „dachte, glaubte (irrtümlich)“, 其实 (qíshí) „eigentlich, in Wirklichkeit“. Zusammen: 我以为他是老师，其实他是画家。",
+      "explain": [
+        "以为 steht vor dem, was man dachte, und sagt meist schon, dass es nicht stimmt: 我以为你不来了。 Ich dachte, du kommst nicht mehr.",
+        "其实 steht am Anfang des Satzes oder vor dem Verb und bringt die Wahrheit: 其实他是画家。 Auch allein heißt es „eigentlich“: 这个问题其实不难。",
+        "当然 (dāngrán) „natürlich, selbstverständlich“ ist das Gegenstück: So ist es, ganz klar. 我当然去！"
+      ],
+      "patterns": [
+        {
+          "form": "以为 + was man dachte",
+          "de": "dachte (irrtümlich), dass …"
+        },
+        {
+          "form": "其实 + wie es ist",
+          "de": "eigentlich, in Wirklichkeit"
+        },
+        {
+          "form": "当然 + Verb / Adjektiv",
+          "de": "natürlich, selbstverständlich"
+        }
+      ],
+      "examples": [
+        "h3-l27-s15",
+        "h3-l27-s16",
+        "h3-l27-s17",
+        "h3-l27-s18"
+      ],
+      "pitfalls": [
+        "以为 heißt nicht einfach „glauben, meinen“. Für die eigene Meinung sagt man 觉得 oder 认为: 我觉得他是画家."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g66",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 204",
+      "title": "Viele Merkmale vor dem Nomen: 那个穿着白色衬衫的人",
+      "summary": "Vor einem Nomen können mehrere Merkmale stehen. Ganz vorn steht, was das Ding am genauesten bestimmt, direkt vor dem Nomen, was eng zu ihm gehört wie 红色 in 红色衬衫.",
+      "explain": [
+        "Die übliche Reihenfolge: zuerst ein Satz mit 的 (我昨天买的), dann 这 / 那 mit Zählwort (那件), dann Merkmale mit 的 (很好看的), zuletzt Wörter ohne 的 (红色衬衫): 我昨天买的那件红色衬衫.",
+        "Auch Aussehen kann vorn stehen: 那个穿着白色衬衫的人 „der Mann im weißen Hemd“, 那个短头发的年轻人 „der junge Mann mit den kurzen Haaren“.",
+        "Im Deutschen stehen solche Angaben oft hinter dem Nomen („der Mann, der …“, „das Hemd von gestern“). Im Chinesischen kommen sie alle davor."
+      ],
+      "patterns": [
+        {
+          "form": "Satz + 的 + 那 + Zählwort + Nomen",
+          "de": "das …, das …: 我昨天买的那件衬衫"
+        },
+        {
+          "form": "那 + Zählwort + Merkmal + 的 + Nomen",
+          "de": "der … mit …: 那个短头发的人"
+        },
+        {
+          "form": "Merkmal ohne 的 + Nomen",
+          "de": "eng dazugehörig: 红色衬衫, 高个子"
+        }
+      ],
+      "examples": [
+        "h3-l27-s29",
+        "h3-l27-s30",
+        "h3-l27-s31"
+      ],
+      "pitfalls": [
+        "Das Nomen steht immer ganz am Ende: 那个穿着白色衬衫的人, nicht 那个人穿着白色衬衫的."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g67",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 207",
+      "title": "Es geht los: 唱起来, 吃上饭",
+      "summary": "起来 (qilai) hinter einem Verb heißt oft „anfangen zu …“: 大家唱起来了。 Alle fingen an zu singen. 上 (shang) heißt „endlich dazu kommen“: 我们终于吃上饭了。",
+      "explain": [
+        "Mit 起来 beginnt etwas und geht dann weiter, oft plötzlich: 孩子哭起来了 „das Kind fing an zu weinen“, 他们聊起来了 „sie kamen ins Gespräch“. Am Ende steht meist 了.",
+        "Hat das Verb ein Objekt, steht es zwischen 起 und 来: 唱起歌来 (chàng qǐ gē lai), 下起雨来 „es fängt an zu regnen“.",
+        "Mit 上 hat man etwas, worauf man gewartet hat: 等了两个小时，我们终于吃上饭了。 Nach zwei Stunden Warten kamen wir endlich zum Essen."
+      ],
+      "patterns": [
+        {
+          "form": "Verb + 起来 + 了",
+          "de": "fängt an zu …"
+        },
+        {
+          "form": "Verb + 起 + Objekt + 来",
+          "de": "fängt an, … zu …: 唱起歌来"
+        },
+        {
+          "form": "终于 + Verb + 上 + Objekt",
+          "de": "kommt endlich dazu: 吃上饭"
+        }
+      ],
+      "examples": [
+        "h3-l28-s09",
+        "h3-l28-s10",
+        "h3-l28-s11",
+        "h3-l28-s12"
+      ],
+      "pitfalls": [
+        "起来 heißt nicht immer „anfangen“: 站起来 „aufstehen“, 想起来 „sich erinnern“, 看起来 „aussehen“. Die Gegenüberstellung in dieser Lektion zeigt alle vier."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g68",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 220",
+      "title": "Dabei: 笑着说, 听着音乐跳舞",
+      "summary": "Verb + 着 + Verb: Das erste Verb sagt, wie oder wobei man das zweite tut. 她笑着说谢谢。 Sie sagt lächelnd danke.",
+      "explain": [
+        "着 (zhe) hinter dem ersten Verb macht daraus eine Begleitung: 笑着说 „lächelnd sagen“, 站着聊天儿 „im Stehen plaudern“.",
+        "Die Hauptsache ist das zweite Verb. Das erste kann auch ein Objekt haben: 保罗听着音乐跳舞。 Paul tanzt zur Musik, wörtlich: Musik hörend tanzt er.",
+        "Im Deutschen sagt man dafür „lächelnd“, „im Stehen“ oder „und dabei“."
+      ],
+      "patterns": [
+        {
+          "form": "Verb 1 + 着 + Verb 2",
+          "de": "Verb 2, und dabei Verb 1: 笑着说"
+        },
+        {
+          "form": "Verb 1 + 着 + Objekt + Verb 2",
+          "de": "mit …, zu …: 听着音乐跳舞"
+        }
+      ],
+      "examples": [
+        "h3-l28-s23",
+        "h3-l28-s24",
+        "h3-l28-s25"
+      ],
+      "pitfalls": [
+        "Das Verb mit 着 steht zuerst: 笑着说 „lächelnd sagen“. 说着笑 hieße „redend lachen“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g69",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 121, 206, 207, 188",
+      "title": "Gegenüberstellung: 起来 viermal",
+      "summary": "起来 hinter einem Verb kann vier Dinge heißen: aufwärts (站起来), wieder ins Gedächtnis (想起来), anfangen (笑起来) und aussehen (看起来).",
+      "explain": [
+        "Welche Bedeutung gemeint ist, hängt am Verb davor: Bewegung, Denken, eine Handlung, die beginnt, oder 看 für den Eindruck.",
+        "Bei 看起来 folgt immer, wie etwas aussieht (很高兴). Bei den anderen steht 了 am Ende, weil etwas geschehen ist."
+      ],
+      "patterns": [
+        {
+          "form": "站起来",
+          "de": "aufstehen (Richtung nach oben)"
+        },
+        {
+          "form": "想起来",
+          "de": "sich wieder erinnern"
+        },
+        {
+          "form": "笑起来",
+          "de": "anfangen zu lachen"
+        },
+        {
+          "form": "看起来 + Adjektiv",
+          "de": "aussieht …"
+        }
+      ],
+      "examples": [],
+      "contrast": {
+        "sides": [
+          {
+            "label": "站起来",
+            "text": "Richtung: Paul geht vom Sitzen nach oben.",
+            "sentence": "h3-l28-s29"
+          },
+          {
+            "label": "想起来",
+            "text": "Gedächtnis: Was man vergessen hatte, ist wieder da.",
+            "sentence": "h3-l28-s30"
+          },
+          {
+            "label": "笑起来",
+            "text": "Anfang: Paul fängt an zu lachen.",
+            "sentence": "h3-l28-s31"
+          },
+          {
+            "label": "看起来",
+            "text": "Eindruck: So wirkt Paul, man sieht es ihm an.",
+            "sentence": "h3-l28-s32"
+          }
+        ],
+        "choose": [
+          {
+            "situation": "Paul sagt nichts, aber man sieht ihm an, dass er froh ist.",
+            "answer": "h3-l28-s32",
+            "wrong": [
+              "h3-l28-s31"
+            ],
+            "why": "Es geht um den Eindruck, nicht darum, dass Paul etwas tut: 看起来 + 很高兴."
+          },
+          {
+            "situation": "Haoran erzählt einen Witz, und Paul lacht plötzlich los.",
+            "answer": "h3-l28-s31",
+            "wrong": [
+              "h3-l28-s32"
+            ],
+            "why": "Das Lachen beginnt: 笑起来了."
+          },
+          {
+            "situation": "Die Musik beginnt. Paul steht vom Stuhl auf, um zu tanzen.",
+            "answer": "h3-l28-s29",
+            "wrong": [
+              "h3-l28-s30"
+            ],
+            "why": "Paul bewegt sich nach oben: 站起来."
+          },
+          {
+            "situation": "Lena wusste lange nicht, woher sie den Mann kennt. Jetzt weiß sie es wieder.",
+            "answer": "h3-l28-s30",
+            "wrong": [
+              "h3-l28-s29"
+            ],
+            "why": "Etwas kommt wieder ins Gedächtnis: 想起来."
+          }
+        ]
+      },
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g70",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 232, 166",
+      "title": "Mal so, mal so: 一会儿 … 一会儿 …",
+      "summary": "一会儿 (yíhuìr) kennst du als „gleich, eine Weile“. Doppelt heißt es „mal …, mal …“: 天气一会儿冷，一会儿热。 Das Wetter ist mal kalt, mal heiß.",
+      "explain": [
+        "Zwei Dinge wechseln sich in kurzer Zeit ab. 一会儿 steht jedes Mal vor dem Verb oder Adjektiv, das Subjekt nur einmal vorn: 他一会儿笑，一会儿哭。",
+        "Allein heißt 一会儿 „eine Weile“ hinter dem Verb (休息一会儿) oder „gleich“ davor (我一会儿去).",
+        "Im Deutschen hilft „mal …, mal …“ oder „bald …, bald …“."
+      ],
+      "patterns": [
+        {
+          "form": "一会儿 + A，一会儿 + B",
+          "de": "mal A, mal B"
+        },
+        {
+          "form": "Verb + 一会儿",
+          "de": "eine Weile"
+        },
+        {
+          "form": "一会儿 + Verb",
+          "de": "gleich, in Kürze"
+        }
+      ],
+      "examples": [
+        "h3-l29-s09",
+        "h3-l29-s10",
+        "h3-l29-s11"
+      ],
+      "pitfalls": [
+        "Die beiden Teile sind gleich gebaut und verschieden: 一会儿笑，一会儿哭, nicht zweimal dasselbe."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g71",
+      "level": 3,
+      "ref": "Ergänzung (kein eigener Punkt im HSK-Lehrplan): Kultur",
+      "title": "Kultur: Hochzeit mit roten Umschlägen",
+      "summary": "Zur Hochzeit bringen Gäste in China meist kein Geschenk, sondern Geld in einem roten Umschlag, dem 红包 (hóngbāo).",
+      "explain": [
+        "Der Betrag soll eine gerade Zahl sein, das gilt als gut für ein Paar. Die 4 meidet man, denn 四 (sì) klingt ähnlich wie 死 (sǐ) „sterben“. Beliebt sind Beträge mit 8.",
+        "Am Eingang steht ein Tisch. Dort gibt man den Umschlag ab, und jemand schreibt für das Paar auf, wer wie viel gegeben hat.",
+        "Wie viel man gibt, hängt von der Stadt und davon ab, wie gut man sich kennt. Am besten fragt man Freunde, die auch eingeladen sind."
+      ],
+      "patterns": [
+        {
+          "form": "红包 (hóngbāo)",
+          "de": "roter Umschlag mit Geld"
+        },
+        {
+          "form": "双数 (shuāngshù)",
+          "de": "gerade Zahl"
+        },
+        {
+          "form": "四 (sì) – 死 (sǐ)",
+          "de": "vier – sterben: ähnlicher Klang"
+        }
+      ],
+      "examples": [],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
+    },
+    {
+      "id": "h3-g72",
+      "level": 3,
+      "ref": "HSK-Lehrplan 2025, Stufe 3: Nr. 184",
+      "title": "Kurz darauf: 不一会儿",
+      "summary": "不一会儿 (bù yíhuìr) heißt „kurz darauf, nach kurzer Zeit“. Es steht vorn, und vor dem Verb folgt oft 就: 不一会儿，飞机就起飞了。",
+      "explain": [
+        "Man erzählt damit, dass etwas schnell geschah: 不一会儿，浩然就来了。 Kurz darauf kam Haoran.",
+        "不一会儿 kann auch nach dem Subjekt stehen: 时间不一会儿就过去了。 Die Zeit verging im Nu."
+      ],
+      "patterns": [
+        {
+          "form": "不一会儿，(Subjekt) 就 + Verb + 了",
+          "de": "kurz darauf …"
+        }
+      ],
+      "examples": [
+        "h3-l29-s22",
+        "h3-l29-s23",
+        "h3-l29-s24"
+      ],
+      "pitfalls": [
+        "不一会儿 heißt nicht „nicht gleich“. Es heißt das Gegenteil: „schon nach kurzer Zeit“."
+      ],
+      "reviewed": {
+        "by": "Claude",
+        "date": "2026-12-13"
+      }
     }
   ]
 }

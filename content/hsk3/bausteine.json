@@ -155,6 +155,37 @@
       "chars": [
         "除"
       ]
+    },
+    {
+      "part": "车",
+      "de": "Wagen",
+      "unit": "h3-u07",
+      "chars": [
+        "轻"
+      ],
+      "known": [
+        "车"
+      ]
+    },
+    {
+      "part": "攵",
+      "de": "Hand mit Stock",
+      "unit": "h3-u07",
+      "chars": [
+        "收"
+      ],
+      "known": [
+        "放",
+        "教"
+      ]
+    },
+    {
+      "part": "⺼",
+      "de": "Fleisch, Körper",
+      "unit": "h3-u07",
+      "chars": [
+        "胖"
+      ]
     }
   ]
 }

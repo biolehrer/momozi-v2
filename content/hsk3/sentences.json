@@ -16861,6 +16861,2383 @@
       "spoken": "ni3/hai2/xiang3/he1/bie2 de5/ma5 ?",
       "de": "Möchtest du noch etwas anderes trinken?",
       "of": "h3-l25-s10"
+    },
+    {
+      "id": "h3-l26-s01",
+      "zh": "浩然的姐姐要结婚了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "姐姐|jie3 jie5",
+        "要|yao4",
+        "结婚|jie2 hun1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de5/jie3 jie5/yao4/jie2 hun1/le5 .",
+      "de": "Haorans Schwester heiratet bald."
+    },
+    {
+      "id": "h3-l26-s02",
+      "zh": "我听说她八月结婚。",
+      "words": [
+        "我|wo3",
+        "听说|ting1 shuo1",
+        "她|ta1",
+        "八|ba1",
+        "月|yue4",
+        "结婚|jie2 hun1"
+      ],
+      "spoken": "wo3/ting1 shuo1/ta1/ba1/yue4/jie2 hun1 .",
+      "de": "Ich habe gehört, sie heiratet im August."
+    },
+    {
+      "id": "h3-l26-s03",
+      "zh": "你听说了吗？",
+      "words": [
+        "你|ni3",
+        "听说|ting1 shuo1",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/ting1 shuo1/le5/ma5 ?",
+      "de": "Hast du schon gehört?"
+    },
+    {
+      "id": "h3-l26-s04",
+      "zh": "他们认识不久就结婚了。",
+      "words": [
+        "他们|ta1 men5",
+        "认识|ren4 shi5",
+        "不久|bu4 jiu3",
+        "就|jiu4",
+        "结婚|jie2 hun1",
+        "了|le5"
+      ],
+      "spoken": "ta1 men5/ren4 shi5/bu4 jiu3/jiu4/jie2 hun1/le5 .",
+      "de": "Nicht lange nachdem sie sich kennengelernt hatten, haben sie geheiratet."
+    },
+    {
+      "id": "h3-l26-s05",
+      "zh": "我听说保罗也去。",
+      "words": [
+        "我|wo3",
+        "听说|ting1 shuo1",
+        "保罗|bao3 luo2",
+        "也|ye3",
+        "去|qu4"
+      ],
+      "spoken": "wo3/ting1 shuo1/bao3 luo2/ye3/qu4 .",
+      "de": "Ich habe gehört, Paul geht auch hin."
+    },
+    {
+      "id": "h3-l26-s06",
+      "zh": "你什么时候结婚？",
+      "words": [
+        "你|ni3",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "结婚|jie2 hun1"
+      ],
+      "spoken": "ni3/shen2 me5/shi2 hou5/jie2 hun1 ?",
+      "de": "Wann heiratest du?"
+    },
+    {
+      "id": "h3-l26-s07",
+      "zh": "不久，浩然也来了。",
+      "words": [
+        "不久|bu4 jiu3",
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "bu4 jiu3 , hao4 ran2/ye3/lai2/le5 .",
+      "de": "Bald darauf kam auch Haoran."
+    },
+    {
+      "id": "h3-l26-v01",
+      "zh": "王老师的女儿要结婚了。",
+      "words": [
+        "王|wang2",
+        "老师|lao3 shi1",
+        "的|de5",
+        "女儿|nv3 er2",
+        "要|yao4",
+        "结婚|jie2 hun1",
+        "了|le5"
+      ],
+      "spoken": "wang2/lao3 shi1/de5/nv3 er2/yao4/jie2 hun1/le5 .",
+      "de": "Die Tochter von Lehrer Wang heiratet bald.",
+      "of": "h3-l26-s01"
+    },
+    {
+      "id": "h3-l26-v02",
+      "zh": "我听说她九月结婚。",
+      "words": [
+        "我|wo3",
+        "听说|ting1 shuo1",
+        "她|ta1",
+        "九|jiu3",
+        "月|yue4",
+        "结婚|jie2 hun1"
+      ],
+      "spoken": "wo3/ting1 shuo1/ta1/jiu3/yue4/jie2 hun1 .",
+      "de": "Ich habe gehört, sie heiratet im September.",
+      "of": "h3-l26-s02"
+    },
+    {
+      "id": "h3-l26-s08",
+      "zh": "结婚以后，他们就是夫妻了。",
+      "words": [
+        "结婚|jie2 hun1",
+        "以后|yi3 hou4",
+        "他们|ta1 men5",
+        "就|jiu4",
+        "是|shi4",
+        "夫妻|fu1 qi1",
+        "了|le5"
+      ],
+      "spoken": "jie2 hun1/yi3 hou4 , ta1 men5/jiu4/shi4/fu1 qi1/le5 .",
+      "de": "Nach der Hochzeit sind sie Mann und Frau."
+    },
+    {
+      "id": "h3-l26-s09",
+      "zh": "王叔叔和李阿姨是夫妻。",
+      "words": [
+        "王|wang2",
+        "叔叔|shu1 shu5",
+        "和|he2",
+        "李|li3",
+        "阿姨|a1 yi2",
+        "是|shi4",
+        "夫妻|fu1 qi1"
+      ],
+      "spoken": "wang2/shu1 shu5/he2/li3/a1 yi2/shi4/fu1 qi1 .",
+      "de": "Herr Wang und Frau Li sind ein Ehepaar."
+    },
+    {
+      "id": "h3-l26-s10",
+      "zh": "王叔叔的爱人是李阿姨。",
+      "words": [
+        "王|wang2",
+        "叔叔|shu1 shu5",
+        "的|de5",
+        "爱人|ai4 ren5",
+        "是|shi4",
+        "李|li3",
+        "阿姨|a1 yi2"
+      ],
+      "spoken": "wang2/shu1 shu5/de5/ai4 ren5/shi4/li3/a1 yi2 .",
+      "de": "Herr Wangs Frau ist Frau Li."
+    },
+    {
+      "id": "h3-l26-s11",
+      "zh": "你有姐妹吗？",
+      "words": [
+        "你|ni3",
+        "有|you3",
+        "姐妹|jie3 mei4",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/you2/jie3 mei4/ma5 ?",
+      "de": "Hast du Schwestern?"
+    },
+    {
+      "id": "h3-l26-s12",
+      "zh": "她们是姐妹吗？",
+      "words": [
+        "她们|ta1 men5",
+        "是|shi4",
+        "姐妹|jie3 mei4",
+        "吗|ma5"
+      ],
+      "spoken": "ta1 men5/shi4/jie3 mei4/ma5 ?",
+      "de": "Sind sie Schwestern?"
+    },
+    {
+      "id": "h3-l26-s13",
+      "zh": "他爱人是医生。",
+      "words": [
+        "他|ta1",
+        "爱人|ai4 ren5",
+        "是|shi4",
+        "医生|yi1 sheng1"
+      ],
+      "spoken": "ta1/ai4 ren5/shi4/yi1 sheng1 .",
+      "de": "Seine Frau ist Ärztin."
+    },
+    {
+      "id": "h3-l26-s14",
+      "zh": "我没有姐妹，有一个哥哥。",
+      "words": [
+        "我|wo3",
+        "没有|mei2 you3",
+        "姐妹|jie3 mei4",
+        "有|you3",
+        "一|yi1",
+        "个|ge4",
+        "哥哥|ge1 ge5"
+      ],
+      "spoken": "wo3/mei2 you2/jie3 mei4 , you3/yi2/ge5/ge1 ge5 .",
+      "de": "Ich habe keine Schwestern, aber einen älteren Bruder."
+    },
+    {
+      "id": "h3-l26-v03",
+      "zh": "欣怡有姐妹吗？",
+      "words": [
+        "欣怡|xin1 yi2",
+        "有|you3",
+        "姐妹|jie3 mei4",
+        "吗|ma5"
+      ],
+      "spoken": "xin1 yi2/you2/jie3 mei4/ma5 ?",
+      "de": "Hat Xinyi Schwestern?",
+      "of": "h3-l26-s11"
+    },
+    {
+      "id": "h3-l26-s15",
+      "zh": "我们好久没见面了。",
+      "words": [
+        "我们|wo3 men5",
+        "好久|hao3 jiu3",
+        "没|mei2",
+        "见面|jian4 mian4",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/hao2 jiu3/mei2/jian4 mian4/le5 .",
+      "de": "Wir haben uns lange nicht gesehen."
+    },
+    {
+      "id": "h3-l26-s16",
+      "zh": "我跟他见过面。",
+      "words": [
+        "我|wo3",
+        "跟|gen1",
+        "他|ta1",
+        "见|jian4|见面",
+        "过|guo5",
+        "面|mian4|见面"
+      ],
+      "spoken": "wo3/gen1/ta1/jian4/guo5/mian4 .",
+      "de": "Ich habe ihn schon einmal getroffen."
+    },
+    {
+      "id": "h3-l26-s17",
+      "zh": "结了婚以后，你姐姐还工作吗？",
+      "words": [
+        "结|jie2|结婚",
+        "了|le5",
+        "婚|hun1|结婚",
+        "以后|yi3 hou4",
+        "你|ni3",
+        "姐姐|jie3 jie5",
+        "还|hai2",
+        "工作|gong1 zuo4",
+        "吗|ma5"
+      ],
+      "spoken": "jie2/le5/hun1/yi3 hou4 , ni2/jie3 jie5/hai2/gong1 zuo4/ma5 ?",
+      "de": "Arbeitet deine Schwester nach der Hochzeit weiter?"
+    },
+    {
+      "id": "h3-l26-s18",
+      "zh": "好久不见！",
+      "words": [
+        "好久|hao3 jiu3",
+        "不|bu4",
+        "见|jian4"
+      ],
+      "spoken": "hao2 jiu3/bu2/jian4 !",
+      "de": "Lange nicht gesehen!"
+    },
+    {
+      "id": "h3-l26-s19",
+      "zh": "我等了很久。",
+      "words": [
+        "我|wo3",
+        "等|deng3",
+        "了|le5",
+        "很|hen3",
+        "久|jiu3"
+      ],
+      "spoken": "wo2/deng3/le5/hen2/jiu3 .",
+      "de": "Ich habe lange gewartet."
+    },
+    {
+      "id": "h3-l26-s20",
+      "zh": "你们等了多久？",
+      "words": [
+        "你们|ni3 men5",
+        "等|deng3",
+        "了|le5",
+        "多|duo1",
+        "久|jiu3"
+      ],
+      "spoken": "ni3 men5/deng3/le5/duo1/jiu3 ?",
+      "de": "Wie lange habt ihr gewartet?"
+    },
+    {
+      "id": "h3-l26-s21",
+      "zh": "欣怡放了假就去旅游了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "放|fang4|放假",
+        "了|le5",
+        "假|jia4|放假",
+        "就|jiu4",
+        "去|qu4",
+        "旅游|lv3 you2",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/fang4/le5/jia4/jiu4/qu4/lv3 you2/le5 .",
+      "de": "Gleich nach Ferienbeginn ist Xinyi verreist."
+    },
+    {
+      "id": "h3-l26-v04",
+      "zh": "我好久没去了。",
+      "words": [
+        "我|wo3",
+        "好久|hao3 jiu3",
+        "没|mei2",
+        "去|qu4",
+        "了|le5"
+      ],
+      "spoken": "wo2/hao2 jiu3/mei2/qu4/le5 .",
+      "de": "Ich war lange nicht dort.",
+      "of": "h3-l26-s15"
+    },
+    {
+      "id": "h3-l26-s22",
+      "zh": "这么多钱，我不能收。",
+      "words": [
+        "这么|zhe4 me5",
+        "多|duo1",
+        "钱|qian2",
+        "我|wo3",
+        "不|bu4",
+        "能|neng2",
+        "收|shou1"
+      ],
+      "spoken": "zhe4 me5/duo1/qian2 , wo3/bu4/neng2/shou1 .",
+      "de": "So viel Geld kann ich nicht annehmen."
+    },
+    {
+      "id": "h3-l26-s23",
+      "zh": "这是给你的，收下吧！",
+      "words": [
+        "这|zhe4",
+        "是|shi4",
+        "给|gei3",
+        "你|ni3",
+        "的|de5",
+        "收|shou1",
+        "下|xia4",
+        "吧|ba5"
+      ],
+      "spoken": "zhe4/shi4/gei2/ni3/de5 , shou1/xia4/ba5 !",
+      "de": "Das ist für dich, nimm es doch an!"
+    },
+    {
+      "id": "h3-l26-s24",
+      "zh": "这个礼物我不能收。",
+      "words": [
+        "这个|zhe4 ge5",
+        "礼物|li3 wu4",
+        "我|wo3",
+        "不|bu4",
+        "能|neng2",
+        "收|shou1"
+      ],
+      "spoken": "zhe4 ge5/li3 wu4/wo3/bu4/neng2/shou1 .",
+      "de": "Dieses Geschenk kann ich nicht annehmen."
+    },
+    {
+      "id": "h3-l26-s25",
+      "zh": "你收到浩然的邮件了吗？",
+      "words": [
+        "你|ni3",
+        "收到|shou1 dao4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "邮件|you2 jian4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shou1 dao4/hao4 ran2/de5/you2 jian4/le5/ma5 ?",
+      "de": "Hast du Haorans E-Mail bekommen?"
+    },
+    {
+      "id": "h3-l26-s26",
+      "zh": "我已经收到了。",
+      "words": [
+        "我|wo3",
+        "已经|yi3 jing1",
+        "收到|shou1 dao4",
+        "了|le5"
+      ],
+      "spoken": "wo2/yi3 jing1/shou1 dao4/le5 .",
+      "de": "Ich habe sie schon bekommen."
+    },
+    {
+      "id": "h3-l26-s27",
+      "zh": "妈妈不收我的钱。",
+      "words": [
+        "妈妈|ma1 ma5",
+        "不|bu4",
+        "收|shou1",
+        "我|wo3",
+        "的|de5",
+        "钱|qian2"
+      ],
+      "spoken": "ma1 ma5/bu4/shou1/wo3/de5/qian2 .",
+      "de": "Mama nimmt mein Geld nicht an."
+    },
+    {
+      "id": "h3-l26-v06",
+      "zh": "这个礼物我不能要。",
+      "words": [
+        "这个|zhe4 ge5",
+        "礼物|li3 wu4",
+        "我|wo3",
+        "不|bu4",
+        "能|neng2",
+        "要|yao4"
+      ],
+      "spoken": "zhe4 ge5/li3 wu4/wo3/bu4/neng2/yao4 .",
+      "de": "Dieses Geschenk kann ich nicht nehmen.",
+      "of": "h3-l26-s24"
+    },
+    {
+      "id": "h3-l26-s28",
+      "zh": "浩然的姐姐结婚，浩然也请了我们。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "姐姐|jie3 jie5",
+        "结婚|jie2 hun1",
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "请|qing3",
+        "了|le5",
+        "我们|wo3 men5"
+      ],
+      "spoken": "hao4 ran2/de5/jie3 jie5/jie2 hun1 , hao4 ran2/ye2/qing3/le5/wo3 men5 .",
+      "de": "Haorans Schwester heiratet, und Haoran hat auch uns eingeladen."
+    },
+    {
+      "id": "h3-l26-s29",
+      "zh": "我们下个月再见面吧。",
+      "words": [
+        "我们|wo3 men5",
+        "下|xia4",
+        "个|ge4",
+        "月|yue4",
+        "再|zai4",
+        "见面|jian4 mian4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/xia4/ge5/yue4/zai4/jian4 mian4/ba5 .",
+      "de": "Lass uns nächsten Monat wieder treffen.",
+      "alt": [
+        "下个月我们再见面吧。"
+      ]
+    },
+    {
+      "id": "h3-l26-s30",
+      "zh": "你们见过面吗？",
+      "words": [
+        "你们|ni3 men5",
+        "见|jian4|见面",
+        "过|guo5",
+        "面|mian4|见面",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/jian4/guo5/mian4/ma5 ?",
+      "de": "Habt ihr euch schon einmal getroffen?"
+    },
+    {
+      "id": "h3-l26-s31",
+      "zh": "他们结婚不久，就有了孩子。",
+      "words": [
+        "他们|ta1 men5",
+        "结婚|jie2 hun1",
+        "不久|bu4 jiu3",
+        "就|jiu4",
+        "有|you3",
+        "了|le5",
+        "孩子|hai2 zi5"
+      ],
+      "spoken": "ta1 men5/jie2 hun1/bu4 jiu3 , jiu4/you3/le5/hai2 zi5 .",
+      "de": "Kurz nach der Hochzeit haben sie ein Kind bekommen."
+    },
+    {
+      "id": "h3-l26-s32",
+      "zh": "好久没下雨了。",
+      "words": [
+        "好久|hao3 jiu3",
+        "没|mei2",
+        "下雨|xia4 yu3",
+        "了|le5"
+      ],
+      "spoken": "hao2 jiu3/mei2/xia4 yu3/le5 .",
+      "de": "Es hat lange nicht geregnet."
+    },
+    {
+      "id": "h3-l26-v07",
+      "zh": "浩然的姐姐结婚，浩然也请了保罗。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "姐姐|jie3 jie5",
+        "结婚|jie2 hun1",
+        "浩然|hao4 ran2",
+        "也|ye3",
+        "请|qing3",
+        "了|le5",
+        "保罗|bao3 luo2"
+      ],
+      "spoken": "hao4 ran2/de5/jie3 jie5/jie2 hun1 , hao4 ran2/ye2/qing3/le5/bao3 luo2 .",
+      "de": "Haorans Schwester heiratet, und Haoran hat auch Paul eingeladen.",
+      "of": "h3-l26-s28"
+    },
+    {
+      "id": "h3-l26-v08",
+      "zh": "我找了很久。",
+      "words": [
+        "我|wo3",
+        "找|zhao3",
+        "了|le5",
+        "很|hen3",
+        "久|jiu3"
+      ],
+      "spoken": "wo2/zhao3/le5/hen2/jiu3 .",
+      "de": "Ich habe lange gesucht.",
+      "of": "h3-l26-s19"
+    },
+    {
+      "id": "h3-l27-s01",
+      "zh": "他看起来很年轻。",
+      "words": [
+        "他|ta1",
+        "看|kan4",
+        "起来|qi3 lai2",
+        "很|hen3",
+        "年轻|nian2 qing1"
+      ],
+      "spoken": "ta1/kan4/qi3 lai5/hen3/nian2 qing1 .",
+      "de": "Er sieht sehr jung aus."
+    },
+    {
+      "id": "h3-l27-s02",
+      "zh": "这个菜看上去很好吃。",
+      "words": [
+        "这个|zhe4 ge5",
+        "菜|cai4",
+        "看|kan4",
+        "上去|shang4 qu4",
+        "很|hen3",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "zhe4 ge5/cai4/kan4/shang4 qu5/hen2/hao3 chi1 .",
+      "de": "Dieses Gericht sieht sehr lecker aus."
+    },
+    {
+      "id": "h3-l27-s03",
+      "zh": "他看上去像老师。",
+      "words": [
+        "他|ta1",
+        "看|kan4",
+        "上去|shang4 qu4",
+        "像|xiang4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "ta1/kan4/shang4 qu5/xiang4/lao3 shi1 .",
+      "de": "Er sieht aus wie ein Lehrer."
+    },
+    {
+      "id": "h3-l27-s04",
+      "zh": "浩然姐姐的男朋友是画家。",
+      "words": [
+        "浩然|hao4 ran2",
+        "姐姐|jie3 jie5",
+        "的|de5",
+        "男朋友|nan2 peng2 you5",
+        "是|shi4",
+        "画家|hua4 jia1"
+      ],
+      "spoken": "hao4 ran2/jie3 jie5/de5/nan2 peng2 you5/shi4/hua4 jia1 .",
+      "de": "Der Freund von Haorans Schwester ist Maler."
+    },
+    {
+      "id": "h3-l27-s05",
+      "zh": "你看起来很累。",
+      "words": [
+        "你|ni3",
+        "看|kan4",
+        "起来|qi3 lai2",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "ni3/kan4/qi3 lai5/hen3/lei4 .",
+      "de": "Du siehst sehr müde aus."
+    },
+    {
+      "id": "h3-l27-s06",
+      "zh": "他看上去不像画家。",
+      "words": [
+        "他|ta1",
+        "看|kan4",
+        "上去|shang4 qu4",
+        "不|bu4",
+        "像|xiang4",
+        "画家|hua4 jia1"
+      ],
+      "spoken": "ta1/kan4/shang4 qu5/bu2/xiang4/hua4 jia1 .",
+      "de": "Er sieht nicht wie ein Maler aus."
+    },
+    {
+      "id": "h3-l27-s07",
+      "zh": "年轻人都喜欢这儿。",
+      "words": [
+        "年轻|nian2 qing1",
+        "人|ren2",
+        "都|dou1",
+        "喜欢|xi3 huan5",
+        "这儿|zhe4 r5"
+      ],
+      "spoken": "nian2 qing1/ren2/dou1/xi3 huan5/zhe4 r5 .",
+      "de": "Junge Leute mögen es hier alle."
+    },
+    {
+      "id": "h3-l27-s08",
+      "zh": "你瘦了！",
+      "words": [
+        "你|ni3",
+        "瘦|shou4",
+        "了|le5"
+      ],
+      "spoken": "ni3/shou4/le5 !",
+      "de": "Du hast abgenommen!"
+    },
+    {
+      "id": "h3-l27-s09",
+      "zh": "我最近胖了。",
+      "words": [
+        "我|wo3",
+        "最近|zui4 jin4",
+        "胖|pang4",
+        "了|le5"
+      ],
+      "spoken": "wo3/zui4 jin4/pang4/le5 .",
+      "de": "Ich habe in letzter Zeit zugenommen.",
+      "alt": [
+        "最近我胖了。"
+      ]
+    },
+    {
+      "id": "h3-l27-s10",
+      "zh": "姐姐比她男朋友矮很多。",
+      "words": [
+        "姐姐|jie3 jie5",
+        "比|bi3",
+        "她|ta1",
+        "男朋友|nan2 peng2 you5",
+        "矮|ai3",
+        "很|hen3",
+        "多|duo1"
+      ],
+      "spoken": "jie3 jie5/bi3/ta1/nan2 peng2 you5/ai2/hen3/duo1 .",
+      "de": "Die Schwester ist viel kleiner als ihr Freund."
+    },
+    {
+      "id": "h3-l27-s11",
+      "zh": "他不胖也不瘦。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "胖|pang4",
+        "也|ye3",
+        "不|bu4",
+        "瘦|shou4"
+      ],
+      "spoken": "ta1/bu2/pang4/ye3/bu2/shou4 .",
+      "de": "Er ist weder dick noch dünn."
+    },
+    {
+      "id": "h3-l27-s12",
+      "zh": "他太瘦了，应该多吃一点儿。",
+      "words": [
+        "他|ta1",
+        "太|tai4",
+        "瘦|shou4",
+        "了|le5",
+        "应该|ying1 gai1",
+        "多|duo1",
+        "吃|chi1",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "ta1/tai4/shou4/le5 , ying1 gai1/duo1/chi1/yi4 dian3 r5 .",
+      "de": "Er ist zu dünn, er sollte mehr essen."
+    },
+    {
+      "id": "h3-l27-s13",
+      "zh": "我比我弟弟矮。",
+      "words": [
+        "我|wo3",
+        "比|bi3",
+        "我|wo3",
+        "弟弟|di4 di5",
+        "矮|ai3"
+      ],
+      "spoken": "wo2/bi2/wo3/di4 di5/ai3 .",
+      "de": "Ich bin kleiner als mein jüngerer Bruder."
+    },
+    {
+      "id": "h3-l27-s14",
+      "zh": "这只猫有点儿胖。",
+      "words": [
+        "这|zhe4",
+        "只|zhi1",
+        "猫|mao1",
+        "有点儿|you3 dian3 r5",
+        "胖|pang4"
+      ],
+      "spoken": "zhe4/zhi1/mao1/you2 dian3 r5/pang4 .",
+      "de": "Diese Katze ist ein bisschen dick."
+    },
+    {
+      "id": "h3-l27-v01",
+      "zh": "浩然最近胖了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "最近|zui4 jin4",
+        "胖|pang4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/zui4 jin4/pang4/le5 .",
+      "de": "Haoran hat in letzter Zeit zugenommen.",
+      "alt": [
+        "最近浩然胖了。"
+      ],
+      "of": "h3-l27-s09"
+    },
+    {
+      "id": "h3-l27-v02",
+      "zh": "你胖了！",
+      "words": [
+        "你|ni3",
+        "胖|pang4",
+        "了|le5"
+      ],
+      "spoken": "ni3/pang4/le5 !",
+      "de": "Du hast zugenommen!",
+      "of": "h3-l27-s08"
+    },
+    {
+      "id": "h3-l27-s15",
+      "zh": "我以为他是老师。",
+      "words": [
+        "我|wo3",
+        "以为|yi3 wei2",
+        "他|ta1",
+        "是|shi4",
+        "老师|lao3 shi1"
+      ],
+      "spoken": "wo2/yi3 wei2/ta1/shi4/lao3 shi1 .",
+      "de": "Ich dachte, er sei Lehrer."
+    },
+    {
+      "id": "h3-l27-s16",
+      "zh": "其实他是画家。",
+      "words": [
+        "其实|qi2 shi2",
+        "他|ta1",
+        "是|shi4",
+        "画家|hua4 jia1"
+      ],
+      "spoken": "qi2 shi2/ta1/shi4/hua4 jia1 .",
+      "de": "In Wirklichkeit ist er Maler."
+    },
+    {
+      "id": "h3-l27-s17",
+      "zh": "我以为你不来了。",
+      "words": [
+        "我|wo3",
+        "以为|yi3 wei2",
+        "你|ni3",
+        "不|bu4",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "wo2/yi3 wei2/ni3/bu4/lai2/le5 .",
+      "de": "Ich dachte, du kommst nicht mehr."
+    },
+    {
+      "id": "h3-l27-s18",
+      "zh": "这个问题其实不难。",
+      "words": [
+        "这个|zhe4 ge5",
+        "问题|wen4 ti2",
+        "其实|qi2 shi2",
+        "不|bu4",
+        "难|nan2"
+      ],
+      "spoken": "zhe4 ge5/wen4 ti2/qi2 shi2/bu4/nan2 .",
+      "de": "Diese Frage ist eigentlich nicht schwer."
+    },
+    {
+      "id": "h3-l27-s19",
+      "zh": "你以为我不知道吗？",
+      "words": [
+        "你|ni3",
+        "以为|yi3 wei2",
+        "我|wo3",
+        "不|bu4",
+        "知道|zhi1 dao4",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/yi3 wei2/wo3/bu4/zhi1 dao4/ma5 ?",
+      "de": "Denkst du etwa, ich weiß das nicht?"
+    },
+    {
+      "id": "h3-l27-s20",
+      "zh": "我当然去！",
+      "words": [
+        "我|wo3",
+        "当然|dang1 ran2",
+        "去|qu4"
+      ],
+      "spoken": "wo3/dang1 ran2/qu4 !",
+      "de": "Natürlich gehe ich hin!"
+    },
+    {
+      "id": "h3-l27-s21",
+      "zh": "其实我也不太会跳舞。",
+      "words": [
+        "其实|qi2 shi2",
+        "我|wo3",
+        "也|ye3",
+        "不|bu4",
+        "太|tai4",
+        "会|hui4",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "qi2 shi2/wo2/ye3/bu2/tai4/hui4/tiao4 wu3 .",
+      "de": "Eigentlich kann ich auch nicht so gut tanzen."
+    },
+    {
+      "id": "h3-l27-v03",
+      "zh": "我以为他是医生。",
+      "words": [
+        "我|wo3",
+        "以为|yi3 wei2",
+        "他|ta1",
+        "是|shi4",
+        "医生|yi1 sheng1"
+      ],
+      "spoken": "wo2/yi3 wei2/ta1/shi4/yi1 sheng1 .",
+      "de": "Ich dachte, er sei Arzt.",
+      "of": "h3-l27-s15"
+    },
+    {
+      "id": "h3-l27-v04",
+      "zh": "我以为他不来了。",
+      "words": [
+        "我|wo3",
+        "以为|yi3 wei2",
+        "他|ta1",
+        "不|bu4",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "wo2/yi3 wei2/ta1/bu4/lai2/le5 .",
+      "de": "Ich dachte, er kommt nicht mehr.",
+      "of": "h3-l27-s17"
+    },
+    {
+      "id": "h3-l27-s22",
+      "zh": "浩然长得像他爸爸。",
+      "words": [
+        "浩然|hao4 ran2",
+        "长|zhang3",
+        "得|de5",
+        "像|xiang4",
+        "他|ta1",
+        "爸爸|ba4 ba5"
+      ],
+      "spoken": "hao4 ran2/zhang3/de5/xiang4/ta1/ba4 ba5 .",
+      "de": "Haoran sieht seinem Vater ähnlich."
+    },
+    {
+      "id": "h3-l27-s23",
+      "zh": "他的头发很短。",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "头发|tou2 fa5",
+        "很|hen3",
+        "短|duan3"
+      ],
+      "spoken": "ta1/de5/tou2 fa5/hen2/duan3 .",
+      "de": "Seine Haare sind sehr kurz."
+    },
+    {
+      "id": "h3-l27-s24",
+      "zh": "你又长高了！",
+      "words": [
+        "你|ni3",
+        "又|you4",
+        "长|zhang3",
+        "高|gao1",
+        "了|le5"
+      ],
+      "spoken": "ni3/you4/zhang3/gao1/le5 !",
+      "de": "Du bist schon wieder gewachsen!"
+    },
+    {
+      "id": "h3-l27-s25",
+      "zh": "你的脸怎么了？",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "脸|lian3",
+        "怎么|zen3 me5",
+        "了|le5"
+      ],
+      "spoken": "ni3/de5/lian2/zen3 me5/le5 ?",
+      "de": "Was ist mit deinem Gesicht los?"
+    },
+    {
+      "id": "h3-l27-s26",
+      "zh": "她的头发比我的短。",
+      "words": [
+        "她|ta1",
+        "的|de5",
+        "头发|tou2 fa5",
+        "比|bi3",
+        "我|wo3",
+        "的|de5",
+        "短|duan3"
+      ],
+      "spoken": "ta1/de5/tou2 fa5/bi2/wo3/de5/duan3 .",
+      "de": "Ihre Haare sind kürzer als meine."
+    },
+    {
+      "id": "h3-l27-s27",
+      "zh": "孩子长得很快。",
+      "words": [
+        "孩子|hai2 zi5",
+        "长|zhang3",
+        "得|de5",
+        "很|hen3",
+        "快|kuai4"
+      ],
+      "spoken": "hai2 zi5/zhang3/de5/hen3/kuai4 .",
+      "de": "Kinder wachsen sehr schnell."
+    },
+    {
+      "id": "h3-l27-s28",
+      "zh": "我先去洗一下脸。",
+      "words": [
+        "我|wo3",
+        "先|xian1",
+        "去|qu4",
+        "洗|xi3",
+        "一下|yi2 xia4",
+        "脸|lian3"
+      ],
+      "spoken": "wo3/xian1/qu4/xi3/yi2 xia4/lian3 .",
+      "de": "Ich wasche mir erst kurz das Gesicht."
+    },
+    {
+      "id": "h3-l27-v05",
+      "zh": "她的头发很短。",
+      "words": [
+        "她|ta1",
+        "的|de5",
+        "头发|tou2 fa5",
+        "很|hen3",
+        "短|duan3"
+      ],
+      "spoken": "ta1/de5/tou2 fa5/hen2/duan3 .",
+      "de": "Ihre Haare sind sehr kurz.",
+      "of": "h3-l27-s23"
+    },
+    {
+      "id": "h3-l27-v06",
+      "zh": "欣怡长得像她妈妈。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "长|zhang3",
+        "得|de5",
+        "像|xiang4",
+        "她|ta1",
+        "妈妈|ma1 ma5"
+      ],
+      "spoken": "xin1 yi2/zhang3/de5/xiang4/ta1/ma1 ma5 .",
+      "de": "Xinyi sieht ihrer Mutter ähnlich.",
+      "of": "h3-l27-s22"
+    },
+    {
+      "id": "h3-l27-s29",
+      "zh": "照片上那个穿着白色衬衫的人就是他。",
+      "words": [
+        "照片|zhao4 pian4",
+        "上|shang4",
+        "那个|na4 ge5",
+        "穿|chuan1",
+        "着|zhe5",
+        "白色|bai2 se4",
+        "衬衫|chen4 shan1",
+        "的|de5",
+        "人|ren2",
+        "就|jiu4",
+        "是|shi4",
+        "他|ta1"
+      ],
+      "spoken": "zhao4 pian4/shang4/na4 ge5/chuan1/zhe5/bai2 se4/chen4 shan1/de5/ren2/jiu4/shi4/ta1 .",
+      "de": "Der Mann im weißen Hemd auf dem Foto, das ist er."
+    },
+    {
+      "id": "h3-l27-s30",
+      "zh": "那个短头发的年轻人是谁？",
+      "words": [
+        "那个|na4 ge5",
+        "短|duan3",
+        "头发|tou2 fa5",
+        "的|de5",
+        "年轻|nian2 qing1",
+        "人|ren2",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "na4 ge5/duan3/tou2 fa5/de5/nian2 qing1/ren2/shi4/shei2 ?",
+      "de": "Wer ist der junge Mann mit den kurzen Haaren?"
+    },
+    {
+      "id": "h3-l27-s31",
+      "zh": "我昨天买的那件红色衬衫很好看。",
+      "words": [
+        "我|wo3",
+        "昨天|zuo2 tian1",
+        "买|mai3",
+        "的|de5",
+        "那|na4",
+        "件|jian4",
+        "红色|hong2 se4",
+        "衬衫|chen4 shan1",
+        "很|hen3",
+        "好看|hao3 kan4"
+      ],
+      "spoken": "wo3/zuo2 tian1/mai3/de5/na4/jian4/hong2 se4/chen4 shan1/hen2/hao3 kan4 .",
+      "de": "Das rote Hemd, das ich gestern gekauft habe, ist sehr schön.",
+      "alt": [
+        "昨天我买的那件红色衬衫很好看。"
+      ]
+    },
+    {
+      "id": "h3-l27-s32",
+      "zh": "姐姐的男朋友是一个很爱笑的画家。",
+      "words": [
+        "姐姐|jie3 jie5",
+        "的|de5",
+        "男朋友|nan2 peng2 you5",
+        "是|shi4",
+        "一|yi1",
+        "个|ge4",
+        "很|hen3",
+        "爱|ai4",
+        "笑|xiao4",
+        "的|de5",
+        "画家|hua4 jia1"
+      ],
+      "spoken": "jie3 jie5/de5/nan2 peng2 you5/shi4/yi2/ge5/hen3/ai4/xiao4/de5/hua4 jia1 .",
+      "de": "Der Freund der Schwester ist ein Maler, der gern lacht."
+    },
+    {
+      "id": "h3-l27-s33",
+      "zh": "那个个子很高的人是浩然的爸爸。",
+      "words": [
+        "那个|na4 ge5",
+        "个子|ge4 zi5",
+        "很|hen3",
+        "高|gao1",
+        "的|de5",
+        "人|ren2",
+        "是|shi4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "爸爸|ba4 ba5"
+      ],
+      "spoken": "na4 ge5/ge4 zi5/hen3/gao1/de5/ren2/shi4/hao4 ran2/de5/ba4 ba5 .",
+      "de": "Der große Mann dort ist Haorans Vater."
+    },
+    {
+      "id": "h3-l27-s34",
+      "zh": "她穿着一件很好看的红色衣服。",
+      "words": [
+        "她|ta1",
+        "穿|chuan1",
+        "着|zhe5",
+        "一|yi1",
+        "件|jian4",
+        "很|hen3",
+        "好看|hao3 kan4",
+        "的|de5",
+        "红色|hong2 se4",
+        "衣服|yi1 fu5"
+      ],
+      "spoken": "ta1/chuan1/zhe5/yi2/jian4/hen2/hao3 kan4/de5/hong2 se4/yi1 fu5 .",
+      "de": "Sie trägt sehr schöne rote Sachen."
+    },
+    {
+      "id": "h3-l27-s35",
+      "zh": "我以为他很矮，其实他个子很高。",
+      "words": [
+        "我|wo3",
+        "以为|yi3 wei2",
+        "他|ta1",
+        "很|hen3",
+        "矮|ai3",
+        "其实|qi2 shi2",
+        "他|ta1",
+        "个子|ge4 zi5",
+        "很|hen3",
+        "高|gao1"
+      ],
+      "spoken": "wo2/yi3 wei2/ta1/hen2/ai3 , qi2 shi2/ta1/ge4 zi5/hen3/gao1 .",
+      "de": "Ich dachte, er sei klein, aber eigentlich ist er sehr groß."
+    },
+    {
+      "id": "h3-l27-s36",
+      "zh": "他看起来不像三十岁。",
+      "words": [
+        "他|ta1",
+        "看|kan4",
+        "起来|qi3 lai2",
+        "不|bu4",
+        "像|xiang4",
+        "三|san1",
+        "十|shi2",
+        "岁|sui4"
+      ],
+      "spoken": "ta1/kan4/qi3 lai5/bu2/xiang4/san1/shi2/sui4 .",
+      "de": "Er sieht nicht aus wie dreißig."
+    },
+    {
+      "id": "h3-l27-s37",
+      "zh": "欣怡的头发有点儿长。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "头发|tou2 fa5",
+        "有点儿|you3 dian3 r5",
+        "长|chang2"
+      ],
+      "spoken": "xin1 yi2/de5/tou2 fa5/you2 dian3 r5/chang2 .",
+      "de": "Xinyis Haare sind ziemlich lang."
+    },
+    {
+      "id": "h3-l27-s38",
+      "zh": "你看上去瘦了。",
+      "words": [
+        "你|ni3",
+        "看|kan4",
+        "上去|shang4 qu4",
+        "瘦|shou4",
+        "了|le5"
+      ],
+      "spoken": "ni3/kan4/shang4 qu5/shou4/le5 .",
+      "de": "Du siehst schlanker aus."
+    },
+    {
+      "id": "h3-l27-s39",
+      "zh": "其实我跟他见过面。",
+      "words": [
+        "其实|qi2 shi2",
+        "我|wo3",
+        "跟|gen1",
+        "他|ta1",
+        "见|jian4|见面",
+        "过|guo5",
+        "面|mian4|见面"
+      ],
+      "spoken": "qi2 shi2/wo3/gen1/ta1/jian4/guo5/mian4 .",
+      "de": "Eigentlich habe ich ihn schon einmal getroffen."
+    },
+    {
+      "id": "h3-l27-v07",
+      "zh": "他看起来不像四十岁。",
+      "words": [
+        "他|ta1",
+        "看|kan4",
+        "起来|qi3 lai2",
+        "不|bu4",
+        "像|xiang4",
+        "四|si4",
+        "十|shi2",
+        "岁|sui4"
+      ],
+      "spoken": "ta1/kan4/qi3 lai5/bu2/xiang4/si4/shi2/sui4 .",
+      "de": "Er sieht nicht aus wie vierzig.",
+      "of": "h3-l27-s36"
+    },
+    {
+      "id": "h3-l28-s01",
+      "zh": "晚上有很多节目。",
+      "words": [
+        "晚上|wan3 shang5",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "节目|jie2 mu4"
+      ],
+      "spoken": "wan3 shang5/you2/hen3/duo1/jie2 mu4 .",
+      "de": "Am Abend gibt es viele Programmpunkte."
+    },
+    {
+      "id": "h3-l28-s02",
+      "zh": "欣怡要表演一个节目。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "要|yao4",
+        "表演|biao3 yan3",
+        "一|yi1",
+        "个|ge4",
+        "节目|jie2 mu4"
+      ],
+      "spoken": "xin1 yi2/yao4/biao2 yan3/yi2/ge5/jie2 mu4 .",
+      "de": "Xinyi führt eine Nummer vor."
+    },
+    {
+      "id": "h3-l28-s03",
+      "zh": "这个音乐真好听。",
+      "words": [
+        "这个|zhe4 ge5",
+        "音乐|yin1 yue4",
+        "真|zhen1",
+        "好听|hao3 ting1"
+      ],
+      "spoken": "zhe4 ge5/yin1 yue4/zhen1/hao3 ting1 .",
+      "de": "Diese Musik ist wirklich schön."
+    },
+    {
+      "id": "h3-l28-s04",
+      "zh": "我饿了。",
+      "words": [
+        "我|wo3",
+        "饿|e4",
+        "了|le5"
+      ],
+      "spoken": "wo3/e4/le5 .",
+      "de": "Ich habe Hunger."
+    },
+    {
+      "id": "h3-l28-s05",
+      "zh": "你喜欢什么音乐？",
+      "words": [
+        "你|ni3",
+        "喜欢|xi3 huan5",
+        "什么|shen2 me5",
+        "音乐|yin1 yue4"
+      ],
+      "spoken": "ni2/xi3 huan5/shen2 me5/yin1 yue4 ?",
+      "de": "Welche Musik magst du?"
+    },
+    {
+      "id": "h3-l28-s06",
+      "zh": "他们表演得很好。",
+      "words": [
+        "他们|ta1 men5",
+        "表演|biao3 yan3",
+        "得|de5",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "ta1 men5/biao2 yan3/de5/hen2/hao3 .",
+      "de": "Sie treten sehr gut auf."
+    },
+    {
+      "id": "h3-l28-s07",
+      "zh": "我有点儿饿了，什么时候吃饭？",
+      "words": [
+        "我|wo3",
+        "有点儿|you3 dian3 r5",
+        "饿|e4",
+        "了|le5",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "吃|chi1",
+        "饭|fan4"
+      ],
+      "spoken": "wo2/you2 dian3 r5/e4/le5 , shen2 me5/shi2 hou5/chi1/fan4 ?",
+      "de": "Ich habe ein bisschen Hunger. Wann gibt es Essen?"
+    },
+    {
+      "id": "h3-l28-v01",
+      "zh": "浩然要表演一个节目。",
+      "words": [
+        "浩然|hao4 ran2",
+        "要|yao4",
+        "表演|biao3 yan3",
+        "一|yi1",
+        "个|ge4",
+        "节目|jie2 mu4"
+      ],
+      "spoken": "hao4 ran2/yao4/biao2 yan3/yi2/ge5/jie2 mu4 .",
+      "de": "Haoran führt eine Nummer vor.",
+      "of": "h3-l28-s02"
+    },
+    {
+      "id": "h3-l28-v02",
+      "zh": "这个歌真好听。",
+      "words": [
+        "这个|zhe4 ge5",
+        "歌|ge1",
+        "真|zhen1",
+        "好听|hao3 ting1"
+      ],
+      "spoken": "zhe4 ge5/ge1/zhen1/hao3 ting1 .",
+      "de": "Dieses Lied ist wirklich schön.",
+      "of": "h3-l28-s03"
+    },
+    {
+      "id": "h3-l28-s08",
+      "zh": "我们在聊天儿。",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "聊天儿|liao2 tian1 r5"
+      ],
+      "spoken": "wo3 men5/zai4/liao2 tian1 r5 .",
+      "de": "Wir unterhalten uns gerade."
+    },
+    {
+      "id": "h3-l28-s09",
+      "zh": "大家唱起来了。",
+      "words": [
+        "大家|da4 jia1",
+        "唱|chang4",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "da4 jia1/chang4/qi3 lai5/le5 .",
+      "de": "Alle fingen an zu singen."
+    },
+    {
+      "id": "h3-l28-s10",
+      "zh": "他们一见面就聊起来了。",
+      "words": [
+        "他们|ta1 men5",
+        "一|yi1",
+        "见面|jian4 mian4",
+        "就|jiu4",
+        "聊|liao2",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "ta1 men5/yi2/jian4 mian4/jiu4/liao2/qi3 lai5/le5 .",
+      "de": "Kaum hatten sie sich getroffen, kamen sie ins Gespräch."
+    },
+    {
+      "id": "h3-l28-s11",
+      "zh": "孩子哭起来了。",
+      "words": [
+        "孩子|hai2 zi5",
+        "哭|ku1",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "hai2 zi5/ku1/qi3 lai5/le5 .",
+      "de": "Das Kind fing an zu weinen."
+    },
+    {
+      "id": "h3-l28-s12",
+      "zh": "等了两个小时，我们终于吃上饭了。",
+      "words": [
+        "等|deng3",
+        "了|le5",
+        "两|liang3",
+        "个|ge4",
+        "小时|xiao3 shi2",
+        "我们|wo3 men5",
+        "终于|zhong1 yu2",
+        "吃|chi1",
+        "上|shang4",
+        "饭|fan4",
+        "了|le5"
+      ],
+      "spoken": "deng3/le5/liang3/ge5/xiao3 shi2 , wo3 men5/zhong1 yu2/chi1/shang4/fan4/le5 .",
+      "de": "Nach zwei Stunden Warten kamen wir endlich zum Essen."
+    },
+    {
+      "id": "h3-l28-s13",
+      "zh": "你们在聊什么？",
+      "words": [
+        "你们|ni3 men5",
+        "在|zai4",
+        "聊|liao2",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3 men5/zai4/liao2/shen2 me5 ?",
+      "de": "Worüber redet ihr?"
+    },
+    {
+      "id": "h3-l28-s14",
+      "zh": "我喜欢跟你聊天儿。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "跟|gen1",
+        "你|ni3",
+        "聊天儿|liao2 tian1 r5"
+      ],
+      "spoken": "wo2/xi3 huan5/gen1/ni3/liao2 tian1 r5 .",
+      "de": "Ich unterhalte mich gern mit dir."
+    },
+    {
+      "id": "h3-l28-s15",
+      "zh": "浩然的妈妈哭了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "哭|ku1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de5/ma1 ma5/ku1/le5 .",
+      "de": "Haorans Mutter hat geweint."
+    },
+    {
+      "id": "h3-l28-s16",
+      "zh": "你还认得我吗？",
+      "words": [
+        "你|ni3",
+        "还|hai2",
+        "认得|ren4 de5",
+        "我|wo3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hai2/ren4 de5/wo3/ma5 ?",
+      "de": "Erkennst du mich noch?"
+    },
+    {
+      "id": "h3-l28-s17",
+      "zh": "我在这儿遇见了一个老朋友。",
+      "words": [
+        "我|wo3",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "遇见|yu4 jian4",
+        "了|le5",
+        "一|yi1",
+        "个|ge4",
+        "老|lao3",
+        "朋友|peng2 you5"
+      ],
+      "spoken": "wo3/zai4/zhe4 r5/yu4 jian4/le5/yi2/ge5/lao3/peng2 you5 .",
+      "de": "Ich habe hier einen alten Freund getroffen."
+    },
+    {
+      "id": "h3-l28-s18",
+      "zh": "我不认得这个字。",
+      "words": [
+        "我|wo3",
+        "不|bu4",
+        "认得|ren4 de5",
+        "这个|zhe4 ge5",
+        "字|zi4"
+      ],
+      "spoken": "wo3/bu2/ren4 de5/zhe4 ge5/zi4 .",
+      "de": "Dieses Zeichen kenne ich nicht."
+    },
+    {
+      "id": "h3-l28-s19",
+      "zh": "那个男人是谁？",
+      "words": [
+        "那个|na4 ge5",
+        "男人|nan2 ren2",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "na4 ge5/nan2 ren2/shi4/shei2 ?",
+      "de": "Wer ist dieser Mann?"
+    },
+    {
+      "id": "h3-l28-s20",
+      "zh": "跳舞的那个女人是浩然的妈妈。",
+      "words": [
+        "跳舞|tiao4 wu3",
+        "的|de5",
+        "那个|na4 ge5",
+        "女人|nv3 ren2",
+        "是|shi4",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "妈妈|ma1 ma5"
+      ],
+      "spoken": "tiao4 wu3/de5/na4 ge5/nv3 ren2/shi4/hao4 ran2/de5/ma1 ma5 .",
+      "de": "Die Frau, die da tanzt, ist Haorans Mutter."
+    },
+    {
+      "id": "h3-l28-s21",
+      "zh": "我没想到在这儿遇见你！",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "想|xiang3",
+        "到|dao4",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "遇见|yu4 jian4",
+        "你|ni3"
+      ],
+      "spoken": "wo3/mei2/xiang3/dao4/zai4/zhe4 r5/yu4 jian4/ni3 !",
+      "de": "Ich hätte nicht gedacht, dich hier zu treffen!"
+    },
+    {
+      "id": "h3-l28-s22",
+      "zh": "男人和女人都在跳舞。",
+      "words": [
+        "男人|nan2 ren2",
+        "和|he2",
+        "女人|nv3 ren2",
+        "都|dou1",
+        "在|zai4",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "nan2 ren2/he2/nv3 ren2/dou1/zai4/tiao4 wu3 .",
+      "de": "Männer und Frauen tanzen."
+    },
+    {
+      "id": "h3-l28-v04",
+      "zh": "那个女人是谁？",
+      "words": [
+        "那个|na4 ge5",
+        "女人|nv3 ren2",
+        "是|shi4",
+        "谁|shei2"
+      ],
+      "spoken": "na4 ge5/nv3 ren2/shi4/shei2 ?",
+      "de": "Wer ist diese Frau?",
+      "of": "h3-l28-s19"
+    },
+    {
+      "id": "h3-l28-v05",
+      "zh": "你还认得他吗？",
+      "words": [
+        "你|ni3",
+        "还|hai2",
+        "认得|ren4 de5",
+        "他|ta1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/hai2/ren4 de5/ta1/ma5 ?",
+      "de": "Erkennst du ihn noch?",
+      "of": "h3-l28-s16"
+    },
+    {
+      "id": "h3-l28-s23",
+      "zh": "姐姐笑着说谢谢。",
+      "words": [
+        "姐姐|jie3 jie5",
+        "笑|xiao4",
+        "着|zhe5",
+        "说|shuo1",
+        "谢谢|xie4 xie5"
+      ],
+      "spoken": "jie3 jie5/xiao4/zhe5/shuo1/xie4 xie5 .",
+      "de": "Die Schwester sagt lächelnd danke."
+    },
+    {
+      "id": "h3-l28-s24",
+      "zh": "保罗听着音乐跳舞。",
+      "words": [
+        "保罗|bao3 luo2",
+        "听|ting1",
+        "着|zhe5",
+        "音乐|yin1 yue4",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "bao3 luo2/ting1/zhe5/yin1 yue4/tiao4 wu3 .",
+      "de": "Paul tanzt zur Musik."
+    },
+    {
+      "id": "h3-l28-s25",
+      "zh": "大家站着聊天儿。",
+      "words": [
+        "大家|da4 jia1",
+        "站|zhan4",
+        "着|zhe5",
+        "聊天儿|liao2 tian1 r5"
+      ],
+      "spoken": "da4 jia1/zhan4/zhe5/liao2 tian1 r5 .",
+      "de": "Alle unterhalten sich im Stehen."
+    },
+    {
+      "id": "h3-l28-s26",
+      "zh": "浩然的妈妈哭着说她很高兴。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "哭|ku1",
+        "着|zhe5",
+        "说|shuo1",
+        "她|ta1",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "hao4 ran2/de5/ma1 ma5/ku1/zhe5/shuo1/ta1/hen3/gao1 xing4 .",
+      "de": "Haorans Mutter sagt weinend, sie sei sehr glücklich."
+    },
+    {
+      "id": "h3-l28-s27",
+      "zh": "我喜欢听着音乐做饭。",
+      "words": [
+        "我|wo3",
+        "喜欢|xi3 huan5",
+        "听|ting1",
+        "着|zhe5",
+        "音乐|yin1 yue4",
+        "做|zuo4",
+        "饭|fan4"
+      ],
+      "spoken": "wo2/xi3 huan5/ting1/zhe5/yin1 yue4/zuo4/fan4 .",
+      "de": "Ich koche gern mit Musik."
+    },
+    {
+      "id": "h3-l28-s28",
+      "zh": "我们坐着聊吧。",
+      "words": [
+        "我们|wo3 men5",
+        "坐|zuo4",
+        "着|zhe5",
+        "聊|liao2",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zuo4/zhe5/liao2/ba5 .",
+      "de": "Setzen wir uns zum Reden."
+    },
+    {
+      "id": "h3-l28-v06",
+      "zh": "欣怡听着音乐跳舞。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "听|ting1",
+        "着|zhe5",
+        "音乐|yin1 yue4",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "xin1 yi2/ting1/zhe5/yin1 yue4/tiao4 wu3 .",
+      "de": "Xinyi tanzt zur Musik.",
+      "of": "h3-l28-s24"
+    },
+    {
+      "id": "h3-l28-s29",
+      "zh": "保罗站起来了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "站|zhan4",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/zhan4/qi3 lai5/le5 .",
+      "de": "Paul ist aufgestanden."
+    },
+    {
+      "id": "h3-l28-s30",
+      "zh": "我想起来他是谁了！",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "起来|qi3 lai2",
+        "他|ta1",
+        "是|shi4",
+        "谁|shei2",
+        "了|le5"
+      ],
+      "spoken": "wo2/xiang2/qi3 lai5/ta1/shi4/shei2/le5 !",
+      "de": "Jetzt weiß ich wieder, wer er ist!"
+    },
+    {
+      "id": "h3-l28-s31",
+      "zh": "保罗笑起来了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "笑|xiao4",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/xiao4/qi3 lai5/le5 .",
+      "de": "Paul fing an zu lachen."
+    },
+    {
+      "id": "h3-l28-s32",
+      "zh": "保罗看起来很高兴。",
+      "words": [
+        "保罗|bao3 luo2",
+        "看|kan4",
+        "起来|qi3 lai2",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "bao3 luo2/kan4/qi3 lai5/hen3/gao1 xing4 .",
+      "de": "Paul sieht sehr froh aus."
+    },
+    {
+      "id": "h3-l28-s33",
+      "zh": "他的名字，你想起来了吗？",
+      "words": [
+        "他|ta1",
+        "的|de5",
+        "名字|ming2 zi5",
+        "你|ni3",
+        "想|xiang3",
+        "起来|qi3 lai2",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ta1/de5/ming2 zi5 , ni2/xiang2/qi3 lai5/le5/ma5 ?",
+      "de": "Ist dir sein Name wieder eingefallen?"
+    },
+    {
+      "id": "h3-l28-s34",
+      "zh": "大家都站起来唱歌。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "站|zhan4",
+        "起来|qi3 lai2",
+        "唱|chang4",
+        "歌|ge1"
+      ],
+      "spoken": "da4 jia1/dou1/zhan4/qi3 lai5/chang4/ge1 .",
+      "de": "Alle stehen auf und singen."
+    },
+    {
+      "id": "h3-l28-s35",
+      "zh": "保罗也跳起舞来了。",
+      "words": [
+        "保罗|bao3 luo2",
+        "也|ye3",
+        "跳|tiao4|跳舞",
+        "起|qi3|起来",
+        "舞|wu3|跳舞",
+        "来|lai5|起来",
+        "了|le5"
+      ],
+      "spoken": "bao3 luo2/ye3/tiao4/qi2/wu3/lai5/le5 .",
+      "de": "Auch Paul hat angefangen zu tanzen."
+    },
+    {
+      "id": "h3-l28-s36",
+      "zh": "大家笑着唱起来了。",
+      "words": [
+        "大家|da4 jia1",
+        "笑|xiao4",
+        "着|zhe5",
+        "唱|chang4",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "da4 jia1/xiao4/zhe5/chang4/qi3 lai5/le5 .",
+      "de": "Alle fingen lachend an zu singen."
+    },
+    {
+      "id": "h3-l28-s37",
+      "zh": "我饿了，他们还在表演节目。",
+      "words": [
+        "我|wo3",
+        "饿|e4",
+        "了|le5",
+        "他们|ta1 men5",
+        "还|hai2",
+        "在|zai4",
+        "表演|biao3 yan3",
+        "节目|jie2 mu4"
+      ],
+      "spoken": "wo3/e4/le5 , ta1 men5/hai2/zai4/biao2 yan3/jie2 mu4 .",
+      "de": "Ich habe Hunger, und sie führen immer noch Nummern vor."
+    },
+    {
+      "id": "h3-l28-s38",
+      "zh": "那个女人一看到我就哭起来了。",
+      "words": [
+        "那个|na4 ge5",
+        "女人|nv3 ren2",
+        "一|yi1",
+        "看|kan4",
+        "到|dao4",
+        "我|wo3",
+        "就|jiu4",
+        "哭|ku1",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "na4 ge5/nv3 ren2/yi2/kan4/dao4/wo3/jiu4/ku1/qi3 lai5/le5 .",
+      "de": "Kaum hatte die Frau mich gesehen, fing sie an zu weinen."
+    },
+    {
+      "id": "h3-l28-v07",
+      "zh": "大家笑起来了。",
+      "words": [
+        "大家|da4 jia1",
+        "笑|xiao4",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "da4 jia1/xiao4/qi3 lai5/le5 .",
+      "de": "Alle fingen an zu lachen.",
+      "of": "h3-l28-s09"
+    },
+    {
+      "id": "h3-l28-v08",
+      "zh": "浩然的妈妈哭起来了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "哭|ku1",
+        "起来|qi3 lai2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/de5/ma1 ma5/ku1/qi3 lai5/le5 .",
+      "de": "Haorans Mutter fing an zu weinen.",
+      "of": "h3-l28-s11"
+    },
+    {
+      "id": "h3-l29-s01",
+      "zh": "我们一起照相吧！",
+      "words": [
+        "我们|wo3 men5",
+        "一起|yi4 qi3",
+        "照相|zhao4 xiang4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/yi4 qi3/zhao4 xiang4/ba5 !",
+      "de": "Lass uns zusammen ein Foto machen!"
+    },
+    {
+      "id": "h3-l29-s02",
+      "zh": "这张照片上的我真难看。",
+      "words": [
+        "这|zhe4",
+        "张|zhang1",
+        "照片|zhao4 pian4",
+        "上|shang4",
+        "的|de5",
+        "我|wo3",
+        "真|zhen1",
+        "难看|nan2 kan4"
+      ],
+      "spoken": "zhe4/zhang1/zhao4 pian4/shang4/de5/wo3/zhen1/nan2 kan4 .",
+      "de": "Auf diesem Foto sehe ich wirklich furchtbar aus."
+    },
+    {
+      "id": "h3-l29-s03",
+      "zh": "浩然很喜欢照相。",
+      "words": [
+        "浩然|hao4 ran2",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "照相|zhao4 xiang4"
+      ],
+      "spoken": "hao4 ran2/hen2/xi3 huan5/zhao4 xiang4 .",
+      "de": "Haoran fotografiert sehr gern."
+    },
+    {
+      "id": "h3-l29-s04",
+      "zh": "这件衣服一点儿也不难看。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "衣服|yi1 fu5",
+        "一点儿|yi4 dian3 r5",
+        "也|ye3",
+        "不|bu4",
+        "难看|nan2 kan4"
+      ],
+      "spoken": "zhe4/jian4/yi1 fu5/yi4 dian2 r5/ye3/bu4/nan2 kan4 .",
+      "de": "Das Oberteil ist überhaupt nicht hässlich."
+    },
+    {
+      "id": "h3-l29-s05",
+      "zh": "你们照相了吗？",
+      "words": [
+        "你们|ni3 men5",
+        "照相|zhao4 xiang4",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3 men5/zhao4 xiang4/le5/ma5 ?",
+      "de": "Habt ihr Fotos gemacht?"
+    },
+    {
+      "id": "h3-l29-s06",
+      "zh": "这个颜色有点儿难看。",
+      "words": [
+        "这个|zhe4 ge5",
+        "颜色|yan2 se4",
+        "有点儿|you3 dian3 r5",
+        "难看|nan2 kan4"
+      ],
+      "spoken": "zhe4 ge5/yan2 se4/you2 dian3 r5/nan2 kan4 .",
+      "de": "Diese Farbe ist ein bisschen hässlich."
+    },
+    {
+      "id": "h3-l29-s07",
+      "zh": "照相的时候，大家都笑了。",
+      "words": [
+        "照相|zhao4 xiang4",
+        "的|de5",
+        "时候|shi2 hou5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "笑|xiao4",
+        "了|le5"
+      ],
+      "spoken": "zhao4 xiang4/de5/shi2 hou5 , da4 jia1/dou1/xiao4/le5 .",
+      "de": "Beim Fotografieren haben alle gelacht."
+    },
+    {
+      "id": "h3-l29-v01",
+      "zh": "欣怡很喜欢照相。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "喜欢|xi3 huan5",
+        "照相|zhao4 xiang4"
+      ],
+      "spoken": "xin1 yi2/hen2/xi3 huan5/zhao4 xiang4 .",
+      "de": "Xinyi fotografiert sehr gern.",
+      "of": "h3-l29-s03"
+    },
+    {
+      "id": "h3-l29-v02",
+      "zh": "我们在这儿照相吧！",
+      "words": [
+        "我们|wo3 men5",
+        "在|zai4",
+        "这儿|zhe4 r5",
+        "照相|zhao4 xiang4",
+        "吧|ba5"
+      ],
+      "spoken": "wo3 men5/zai4/zhe4 r5/zhao4 xiang4/ba5 !",
+      "de": "Lass uns hier ein Foto machen!",
+      "of": "h3-l29-s01"
+    },
+    {
+      "id": "h3-l29-s08",
+      "zh": "别生气了！",
+      "words": [
+        "别|bie2",
+        "生气|sheng1 qi4",
+        "了|le5"
+      ],
+      "spoken": "bie2/sheng1 qi4/le5 !",
+      "de": "Sei nicht mehr böse!"
+    },
+    {
+      "id": "h3-l29-s09",
+      "zh": "欣怡看照片，一会儿笑，一会儿生气。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "看|kan4",
+        "照片|zhao4 pian4",
+        "一会儿|yi2 hui4 r5",
+        "笑|xiao4",
+        "一会儿|yi2 hui4 r5",
+        "生气|sheng1 qi4"
+      ],
+      "spoken": "xin1 yi2/kan4/zhao4 pian4 , yi2 hui4 r5/xiao4 , yi2 hui4 r5/sheng1 qi4 .",
+      "de": "Xinyi schaut die Fotos an: Mal lacht sie, mal ärgert sie sich."
+    },
+    {
+      "id": "h3-l29-s10",
+      "zh": "今天一会儿下雨，一会儿出太阳。",
+      "words": [
+        "今天|jin1 tian1",
+        "一会儿|yi2 hui4 r5",
+        "下雨|xia4 yu3",
+        "一会儿|yi2 hui4 r5",
+        "出|chu1",
+        "太阳|tai4 yang2"
+      ],
+      "spoken": "jin1 tian1/yi2 hui4 r5/xia4 yu3 , yi2 hui4 r5/chu1/tai4 yang2 .",
+      "de": "Heute regnet es mal, mal scheint die Sonne."
+    },
+    {
+      "id": "h3-l29-s11",
+      "zh": "孩子们一会儿进来，一会儿出去。",
+      "words": [
+        "孩子|hai2 zi5",
+        "们|men5",
+        "一会儿|yi2 hui4 r5",
+        "进来|jin4 lai2",
+        "一会儿|yi2 hui4 r5",
+        "出去|chu1 qu4"
+      ],
+      "spoken": "hai2 zi5/men5/yi2 hui4 r5/jin4 lai5 , yi2 hui4 r5/chu1 qu5 .",
+      "de": "Die Kinder laufen mal herein, mal hinaus."
+    },
+    {
+      "id": "h3-l29-s12",
+      "zh": "你为什么生气？",
+      "words": [
+        "你|ni3",
+        "为什么|wei4 shen2 me5",
+        "生气|sheng1 qi4"
+      ],
+      "spoken": "ni3/wei4 shen2 me5/sheng1 qi4 ?",
+      "de": "Warum bist du böse?"
+    },
+    {
+      "id": "h3-l29-s13",
+      "zh": "我没生气。",
+      "words": [
+        "我|wo3",
+        "没|mei2",
+        "生气|sheng1 qi4"
+      ],
+      "spoken": "wo3/mei2/sheng1 qi4 .",
+      "de": "Ich bin nicht böse."
+    },
+    {
+      "id": "h3-l29-s14",
+      "zh": "最近的天气一会儿冷，一会儿热。",
+      "words": [
+        "最近|zui4 jin4",
+        "的|de5",
+        "天气|tian1 qi4",
+        "一会儿|yi2 hui4 r5",
+        "冷|leng3",
+        "一会儿|yi2 hui4 r5",
+        "热|re4"
+      ],
+      "spoken": "zui4 jin4/de5/tian1 qi4/yi2 hui4 r5/leng3 , yi2 hui4 r5/re4 .",
+      "de": "In letzter Zeit ist das Wetter mal kalt, mal heiß."
+    },
+    {
+      "id": "h3-l29-v03",
+      "zh": "别哭了！",
+      "words": [
+        "别|bie2",
+        "哭|ku1",
+        "了|le5"
+      ],
+      "spoken": "bie2/ku1/le5 !",
+      "de": "Wein nicht mehr!",
+      "of": "h3-l29-s08"
+    },
+    {
+      "id": "h3-l29-s15",
+      "zh": "他们两个人的关系很好。",
+      "words": [
+        "他们|ta1 men5",
+        "两|liang3",
+        "个|ge4",
+        "人|ren2",
+        "的|de5",
+        "关系|guan1 xi4",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "ta1 men5/liang3/ge5/ren2/de5/guan1 xi4/hen2/hao3 .",
+      "de": "Die beiden verstehen sich sehr gut."
+    },
+    {
+      "id": "h3-l29-s16",
+      "zh": "飞机下午三点起飞。",
+      "words": [
+        "飞机|fei1 ji1",
+        "下午|xia4 wu3",
+        "三|san1",
+        "点|dian3",
+        "起飞|qi3 fei1"
+      ],
+      "spoken": "fei1 ji1/xia4 wu3/san1/dian2/qi3 fei1 .",
+      "de": "Das Flugzeug startet um drei Uhr nachmittags.",
+      "alt": [
+        "下午三点飞机起飞。"
+      ]
+    },
+    {
+      "id": "h3-l29-s17",
+      "zh": "这跟你没有关系。",
+      "words": [
+        "这|zhe4",
+        "跟|gen1",
+        "你|ni3",
+        "没有|mei2 you3",
+        "关系|guan1 xi4"
+      ],
+      "spoken": "zhe4/gen1/ni3/mei2 you3/guan1 xi4 .",
+      "de": "Das hat nichts mit dir zu tun."
+    },
+    {
+      "id": "h3-l29-s18",
+      "zh": "姐姐和她爱人今天坐飞机去旅游。",
+      "words": [
+        "姐姐|jie3 jie5",
+        "和|he2",
+        "她|ta1",
+        "爱人|ai4 ren5",
+        "今天|jin1 tian1",
+        "坐|zuo4",
+        "飞机|fei1 ji1",
+        "去|qu4",
+        "旅游|lv3 you2"
+      ],
+      "spoken": "jie3 jie5/he2/ta1/ai4 ren5/jin1 tian1/zuo4/fei1 ji1/qu4/lv3 you2 .",
+      "de": "Die Schwester und ihr Mann fliegen heute in den Urlaub.",
+      "alt": [
+        "今天姐姐和她爱人坐飞机去旅游。"
+      ]
+    },
+    {
+      "id": "h3-l29-s19",
+      "zh": "飞机晚点了，还没起飞。",
+      "words": [
+        "飞机|fei1 ji1",
+        "晚点|wan3 dian3",
+        "了|le5",
+        "还|hai2",
+        "没|mei2",
+        "起飞|qi3 fei1"
+      ],
+      "spoken": "fei1 ji1/wan2 dian3/le5 , hai2/mei2/qi3 fei1 .",
+      "de": "Das Flugzeug hat Verspätung und ist noch nicht gestartet."
+    },
+    {
+      "id": "h3-l29-s20",
+      "zh": "你跟浩然是什么关系？",
+      "words": [
+        "你|ni3",
+        "跟|gen1",
+        "浩然|hao4 ran2",
+        "是|shi4",
+        "什么|shen2 me5",
+        "关系|guan1 xi4"
+      ],
+      "spoken": "ni3/gen1/hao4 ran2/shi4/shen2 me5/guan1 xi4 ?",
+      "de": "In welcher Beziehung stehst du zu Haoran?"
+    },
+    {
+      "id": "h3-l29-s21",
+      "zh": "飞机起飞的时候，我有点儿害怕。",
+      "words": [
+        "飞机|fei1 ji1",
+        "起飞|qi3 fei1",
+        "的|de5",
+        "时候|shi2 hou5",
+        "我|wo3",
+        "有点儿|you3 dian3 r5",
+        "害怕|hai4 pa4"
+      ],
+      "spoken": "fei1 ji1/qi3 fei1/de5/shi2 hou5 , wo2/you2 dian3 r5/hai4 pa4 .",
+      "de": "Wenn das Flugzeug startet, habe ich ein bisschen Angst."
+    },
+    {
+      "id": "h3-l29-v04",
+      "zh": "飞机上午十点起飞。",
+      "words": [
+        "飞机|fei1 ji1",
+        "上午|shang4 wu3",
+        "十|shi2",
+        "点|dian3",
+        "起飞|qi3 fei1"
+      ],
+      "spoken": "fei1 ji1/shang4 wu3/shi2/dian2/qi3 fei1 .",
+      "de": "Das Flugzeug startet um zehn Uhr vormittags.",
+      "alt": [
+        "上午十点飞机起飞。"
+      ],
+      "of": "h3-l29-s16"
+    },
+    {
+      "id": "h3-l29-s22",
+      "zh": "不一会儿，飞机就起飞了。",
+      "words": [
+        "不|bu4",
+        "一会儿|yi2 hui4 r5",
+        "飞机|fei1 ji1",
+        "就|jiu4",
+        "起飞|qi3 fei1",
+        "了|le5"
+      ],
+      "spoken": "bu4/yi2 hui4 r5 , fei1 ji1/jiu4/qi3 fei1/le5 .",
+      "de": "Kurz darauf hob das Flugzeug ab."
+    },
+    {
+      "id": "h3-l29-s23",
+      "zh": "不一会儿，浩然就来了。",
+      "words": [
+        "不|bu4",
+        "一会儿|yi2 hui4 r5",
+        "浩然|hao4 ran2",
+        "就|jiu4",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "bu4/yi2 hui4 r5 , hao4 ran2/jiu4/lai2/le5 .",
+      "de": "Kurz darauf kam Haoran."
+    },
+    {
+      "id": "h3-l29-s24",
+      "zh": "时间不一会儿就过去了。",
+      "words": [
+        "时间|shi2 jian1",
+        "不|bu4",
+        "一会儿|yi2 hui4 r5",
+        "就|jiu4",
+        "过去|guo4 qu4",
+        "了|le5"
+      ],
+      "spoken": "shi2 jian1/bu4/yi2 hui4 r5/jiu4/guo4 qu5/le5 .",
+      "de": "Die Zeit verging im Nu."
+    },
+    {
+      "id": "h3-l29-s25",
+      "zh": "孩子哭了，不一会儿又笑了。",
+      "words": [
+        "孩子|hai2 zi5",
+        "哭|ku1",
+        "了|le5",
+        "不|bu4",
+        "一会儿|yi2 hui4 r5",
+        "又|you4",
+        "笑|xiao4",
+        "了|le5"
+      ],
+      "spoken": "hai2 zi5/ku1/le5 , bu4/yi2 hui4 r5/you4/xiao4/le5 .",
+      "de": "Das Kind weinte und lachte kurz darauf wieder."
+    },
+    {
+      "id": "h3-l29-s26",
+      "zh": "不一会儿，大家都吃饱了。",
+      "words": [
+        "不|bu4",
+        "一会儿|yi2 hui4 r5",
+        "大家|da4 jia1",
+        "都|dou1",
+        "吃|chi1",
+        "饱|bao3",
+        "了|le5"
+      ],
+      "spoken": "bu4/yi2 hui4 r5 , da4 jia1/dou1/chi1/bao3/le5 .",
+      "de": "Nach kurzer Zeit waren alle satt."
+    },
+    {
+      "id": "h3-l29-s27",
+      "zh": "我刚到家，不一会儿就下雨了。",
+      "words": [
+        "我|wo3",
+        "刚|gang1",
+        "到|dao4",
+        "家|jia1",
+        "不|bu4",
+        "一会儿|yi2 hui4 r5",
+        "就|jiu4",
+        "下雨|xia4 yu3",
+        "了|le5"
+      ],
+      "spoken": "wo3/gang1/dao4/jia1 , bu4/yi2 hui4 r5/jiu4/xia4 yu3/le5 .",
+      "de": "Kaum war ich zu Hause, fing es auch schon an zu regnen."
+    },
+    {
+      "id": "h3-l29-v05",
+      "zh": "不一会儿，保罗就来了。",
+      "words": [
+        "不|bu4",
+        "一会儿|yi2 hui4 r5",
+        "保罗|bao3 luo2",
+        "就|jiu4",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "bu4/yi2 hui4 r5 , bao3 luo2/jiu4/lai2/le5 .",
+      "de": "Kurz darauf kam Paul.",
+      "of": "h3-l29-s23"
+    },
+    {
+      "id": "h3-l29-s28",
+      "zh": "照片上的大家看起来都很开心。",
+      "words": [
+        "照片|zhao4 pian4",
+        "上|shang4",
+        "的|de5",
+        "大家|da4 jia1",
+        "看|kan4",
+        "起来|qi3 lai2",
+        "都|dou1",
+        "很|hen3",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "zhao4 pian4/shang4/de5/da4 jia1/kan4/qi3 lai5/dou1/hen3/kai1 xin1 .",
+      "de": "Auf den Fotos sehen alle sehr glücklich aus."
+    },
+    {
+      "id": "h3-l29-s29",
+      "zh": "浩然一会儿看照片，一会儿看手机。",
+      "words": [
+        "浩然|hao4 ran2",
+        "一会儿|yi2 hui4 r5",
+        "看|kan4",
+        "照片|zhao4 pian4",
+        "一会儿|yi2 hui4 r5",
+        "看|kan4",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "hao4 ran2/yi2 hui4 r5/kan4/zhao4 pian4 , yi2 hui4 r5/kan4/shou3 ji1 .",
+      "de": "Haoran schaut mal die Fotos an, mal aufs Handy."
+    },
+    {
+      "id": "h3-l29-s30",
+      "zh": "别生气，这张照片不难看。",
+      "words": [
+        "别|bie2",
+        "生气|sheng1 qi4",
+        "这|zhe4",
+        "张|zhang1",
+        "照片|zhao4 pian4",
+        "不|bu4",
+        "难看|nan2 kan4"
+      ],
+      "spoken": "bie2/sheng1 qi4 , zhe4/zhang1/zhao4 pian4/bu4/nan2 kan4 .",
+      "de": "Ärger dich nicht, das Foto ist nicht schlecht."
+    },
+    {
+      "id": "h3-l29-s31",
+      "zh": "飞机起飞了，浩然的妈妈又哭了。",
+      "words": [
+        "飞机|fei1 ji1",
+        "起飞|qi3 fei1",
+        "了|le5",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "妈妈|ma1 ma5",
+        "又|you4",
+        "哭|ku1",
+        "了|le5"
+      ],
+      "spoken": "fei1 ji1/qi3 fei1/le5 , hao4 ran2/de5/ma1 ma5/you4/ku1/le5 .",
+      "de": "Das Flugzeug ist gestartet, und Haorans Mutter hat wieder geweint."
+    },
+    {
+      "id": "h3-l29-v06",
+      "zh": "欣怡一会儿看照片，一会儿看手机。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "一会儿|yi2 hui4 r5",
+        "看|kan4",
+        "照片|zhao4 pian4",
+        "一会儿|yi2 hui4 r5",
+        "看|kan4",
+        "手机|shou3 ji1"
+      ],
+      "spoken": "xin1 yi2/yi2 hui4 r5/kan4/zhao4 pian4 , yi2 hui4 r5/kan4/shou3 ji1 .",
+      "de": "Xinyi schaut mal die Fotos an, mal aufs Handy.",
+      "of": "h3-l29-s29"
     }
   ]
 }
