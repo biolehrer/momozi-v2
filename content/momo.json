@@ -169,6 +169,28 @@
       ]
     },
     {
+      "id": "gegenueber",
+      "where": "Erste Gegenüberstellung (ab HSK 3): die Karte im Lernpfad oder, falls vorher eine kommt, die erste Übung „Welcher Satz passt?“. Eine Seite: ähnliche Sätze nebeneinander, in der Übung sind alle richtig, nur einer passt zur Lage.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Ähnliche Sätze nebeneinander",
+          "text": "Bei schwerer Grammatik stelle ich dir ähnliche Sätze gegenüber. Bei „Welcher Satz passt?“ ist jeder Satz richtiges Chinesisch, aber nur einer passt zur Lage. Lies also genau, worin sich die Sätze unterscheiden. Alle Gegenüberstellungen findest du unter „Üben“ bei „Grammatik“."
+        }
+      ]
+    },
+    {
+      "id": "umformen",
+      "where": "Erstes „Umformen“ (ab HSK 3, nach einer Gegenüberstellung). Eine Seite: den Satz in die andere Form bringen, Vorsicht vor dem Wort, das nur in den alten Satz gehört.",
+      "pose": "erklaert",
+      "pages": [
+        {
+          "title": "Umformen",
+          "text": "Jetzt bringst du einen Satz in die andere Form, etwa von 把 zu 被. Bau ihn aus den Bausteinen. Vorsicht: Dort liegt auch das Wort, das nur in den alten Satz gehört."
+        }
+      ]
+    },
+    {
       "id": "ueben",
       "where": "Erstes Öffnen des Tabs „Üben“, sobald es etwas zu wiederholen gibt (nach der ersten Lektion). Der Knopf „Wiederholen“ bleibt scharf.",
       "pose": "erklaert",

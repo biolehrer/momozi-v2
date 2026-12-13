@@ -6,6 +6,7 @@
 import {
   insertKind,
   introducedSentencesOf,
+  isContrastCard,
   knownBefore,
   newWordsOf,
   partsOf,
@@ -27,6 +28,7 @@ import type { Word } from '../types.ts'
 import { compareGroups, type UsageIndex } from '../word-usage.ts'
 import { sentenceIndex, type CourseSentences } from './distractors.ts'
 import { itemsOf, type Exercise } from './exercises.ts'
+import { addContrasts, contrastExercises, pickContrasts } from './contrast.ts'
 import {
   canBuild,
   LESSON_SECONDS,
@@ -151,6 +153,11 @@ export function splitItems(items: readonly MemoryItem[], allowed: (id: string) =
   return { words: ok.filter((i) => isWord(i.id)).map((i) => i.id.slice(2)), sentences: ok.filter((i) => isSentence(i.id)).map((i) => i.id.slice(2)) }
 }
 
+/** Gegenüberstellungen (isContrastCard), die die Lektionen `lessons` einführen, in Pfad-Reihenfolge */
+export function contrastCards(c: CourseIndex, lessons: readonly Pick<PathLesson, 'grammar'>[]): GrammarPoint[] {
+  return lessons.flatMap((l) => l.grammar.map((id) => c.grammar.get(id)).filter((g): g is GrammarPoint => !!g && isContrastCard(g)))
+}
+
 /**
  * Was eine Runde braucht. Ablenker: erst `first`, dann Bekanntes, dann weitere Wörter der Stufe außer `later` (Wörter
  * späterer Teile derselben Lektion: sie sollen nicht als falsche Antwort auftauchen, kurz bevor man sie lernt).
@@ -272,6 +279,8 @@ export function planForLesson(
     const inScope = (l: PathLesson) => (lesson.kind === 'test' ? l.level === lesson.level : l.unitId === lesson.unitId)
     return c.path.slice(0, index + 1).filter(inScope).flatMap(newWordsOf)
   }
+  /** Lektionen der Einheit vor dieser (für die Gegenüberstellungen im Test der Einheit) */
+  const unitBefore = () => c.path.slice(0, index).filter((l) => l.unitId === lesson.unitId)
 
   if (mix) {
     // gemischte Runde: eine Auswahl der Sätze der Lektion (jedes Mal eine andere) mit ihren Wörtern; bei einer neuen
@@ -283,20 +292,29 @@ export function planForLesson(
       if (other.length) chosen = shuffle([...chosen.slice(0, MIX_SENTENCES - other.length), ...other], rng)
     }
     const words = lesson.kind === 'neu' ? [...shuffle(newWordsOf(lesson), rng), ...wordsOfSentences(c, chosen)] : [...shuffle(wordsOfSentences(c, chosen), rng), ...shuffle(scopeWords(), rng)]
-    return withSilent(planReview({ sentences: chosen, words }, ctx), ctx)
+    // Gegenüberstellungen der Lektion (beim Test: der Einheit bis hier) kommen wieder
+    return withSilent(addContrasts(planReview({ sentences: chosen, words }, ctx), pickContrasts(contrastCards(c, lesson.kind === 'neu' ? [lesson] : unitBefore()), ctx)), ctx)
   }
 
   if (lesson.kind !== 'neu') {
-    // Teil einer Wiederholung oder eines Tests: seine Sätze verstehen und bauen, dazu ihre Wörter
+    // Teil einer Wiederholung oder eines Tests: seine Sätze verstehen und bauen, dazu ihre Wörter; im Test einer Einheit
+    // dazu Übungen zu ihren Gegenüberstellungen
+    const contrasts = lesson.kind === 'wiederholung' ? pickContrasts(contrastCards(c, unitBefore()), ctx) : []
     if (multi)
       return withSilent(
-        planReview({ sentences: shuffle(part.review, rng), words: [...shuffle(wordsOfSentences(c, part.review), rng), ...shuffle(scopeWords(), rng)] }, ctx),
+        addContrasts(
+          planReview({ sentences: shuffle(part.review, rng), words: [...shuffle(wordsOfSentences(c, part.review), rng), ...shuffle(scopeWords(), rng)] }, ctx),
+          contrasts,
+        ),
         ctx,
       )
     // ohne Teile: Sätze aus `review`, gemischt; gibt es mehr, als in eine Runde passen, bringt jeder Durchgang eine
     // andere Auswahl
     return withSilent(
-      planPractice({ words: [], sentences: shuffle(lesson.review, rng) }, ctx, { words: shuffle(scopeWords(), rng), sentences: [] }, PRACTICE_LESSON_SIZE),
+      addContrasts(
+        planPractice({ words: [], sentences: shuffle(lesson.review, rng) }, ctx, { words: shuffle(scopeWords(), rng), sentences: [] }, PRACTICE_LESSON_SIZE),
+        contrasts,
+      ),
       ctx,
     )
   }
@@ -360,7 +378,8 @@ export function planForTraining(c: CourseIndex, lessons: readonly PathLesson[], 
   ctx.weakForm = weakForms(items)
   ctx.rotate = variantRotation(c, items, reached)
   const grammar = lessons.flatMap((l) => sentencesByGrammar(l, (id) => c.grammar.get(id)?.examples).groups.map((g) => g.sentences))
-  return withSilent(planTraining({ grammar: grammar.filter((g) => g.length), sentences, words }, ctx), ctx)
+  const plan = planTraining({ grammar: grammar.filter((g) => g.length), sentences, words }, ctx)
+  return withSilent(addContrasts(plan, pickContrasts(contrastCards(c, lessons), ctx)), ctx)
 }
 
 /**
@@ -401,6 +420,7 @@ export function planForGrammar(c: CourseIndex, id: string, learned: Learned, aud
   const src = ruleSources(c.path).get(id)
   if (!point || !src) return []
   const rng = makeRng(seed)
+  if (isContrastCard(point)) return planForContrast(c, point, src.lesson, learned, audio, rng)
   const own = shuffle(
     ruleSentences(
       point,
@@ -426,6 +446,18 @@ export function planForGrammar(c: CourseIndex, id: string, learned: Learned, aud
 }
 
 /**
+ * Eine Gegenüberstellung üben (Üben → Grammatik, eigene Liste): alle ihre Übungen, erst „Welcher Satz passt?“, dann
+ * „Umformen“, je in neuer Reihenfolge. Bekannt ist alles bis zu ihrer Lektion und alles Gelernte.
+ */
+function planForContrast(c: CourseIndex, point: GrammarPoint, lesson: PathLesson, learned: Learned, audio: AudioCheck, rng: Rng): Exercise[] {
+  const known = new Set([...knownBefore(c.path, lesson.index + 1), ...learned.words])
+  const pool = [...sentencesBefore(c.path, lesson.index + 1)].reverse()
+  const ctx = context(c, known, [], pool, lesson.level, audio, rng)
+  const all = contrastExercises(point, ctx)
+  return [...shuffle(all.filter((e) => e.kind === 'fits'), rng), ...shuffle(all.filter((e) => e.kind === 'reshape'), rng)]
+}
+
+/**
  * Meisterprüfung der Einheit `unitId` (lib/path/mastery.ts): Wörter und Sätze ihrer neuen Lektionen, jedes Mal eine andere
  * Auswahl in anderer Reihenfolge (planMastery). Bekannt (Ablenker, Bausteine) ist alles bis zum Ende der Einheit,
  * Ablenker zuerst aus ihren Wörtern; Namen werden nie als Wort abgefragt. Gibt es die Einheit nicht: keine Übungen.
@@ -440,7 +472,8 @@ export function planForMastery(c: CourseIndex, unitId: string, items: readonly M
   const pool = [...new Set([...sentences, ...[...sentencesBefore(c.path, end)].reverse()])]
   const ctx = context(c, knownBefore(c.path, end), words, pool, lessons[0].level, audio, rng)
   ctx.rotate = variantRotation(c, items, end)
-  return planMastery({ words, sentences }, ctx, MASTERY_SIZE, MASTERY_WORDS)
+  // Gegenüberstellungen der Einheit kommen dazu (die Prüfung wird damit um sie länger)
+  return addContrasts(planMastery({ words, sentences }, ctx, MASTERY_SIZE, MASTERY_WORDS), pickContrasts(contrastCards(c, lessons), ctx))
 }
 
 /** Einstufungstest: die Übungen und aus welcher übersprungenen Einheit jedes abgefragte Wort und jeder Satz stammt */

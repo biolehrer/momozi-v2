@@ -5,7 +5,7 @@
 // wenige Worthilfen je Text (wordHelps), jede zählt als Fehler. Ganze Sätze übersetzt gibt es erst nach den Aufgaben zum
 // Nachlesen (Antippen einer Zeile). Im Rollenspiel wählen die Lernenden an Zeilen ihrer Rolle aus drei Antworten, was
 // sie sagen (choiceDeck, shownLine, otherFitting). Reine Rechenlogik für views/Story.svelte.
-import type { ReadingText, TextGap, TextLine } from './content.ts'
+import type { ReadingText, TextGap, TextLine, TextLook } from './content.ts'
 import { wordItem, type ItemId } from './memory.ts'
 import { shuffle, type Rng } from './rng.ts'
 import { wordHelps } from './text-shape.ts'
@@ -36,6 +36,32 @@ export function spanOf(lines: readonly Pick<TextLine, 'id'>[], from: string, at:
   const a = lines.findIndex((l) => l.id === from)
   const b = lines.findIndex((l) => l.id === at)
   return a < 0 || b < a ? [at] : lines.slice(a, b + 1).map((l) => l.id)
+}
+
+/** Block der Leseansicht: ein Absatz im Fließtext oder eine Überschrift oder Unterschrift eines Alltagstexts */
+export interface TextBlock<L> {
+  look: 'para' | TextLook
+  lines: L[]
+}
+
+/**
+ * Teilt die Zeilen in Blöcke: Ein neuer Absatz beginnt an jeder Zeile mit `para`; eine Zeile mit `look` (Überschrift,
+ * Unterschrift) steht für sich, aufeinanderfolgende mit demselben `look` zusammen.
+ */
+export function textBlocks<L extends Pick<TextLine, 'para' | 'look'>>(lines: readonly L[]): TextBlock<L>[] {
+  const blocks: TextBlock<L>[] = []
+  for (const line of lines) {
+    const look = line.look ?? 'para'
+    const last = blocks[blocks.length - 1]
+    if (last && last.look === look && !(look === 'para' && line.para)) last.lines.push(line)
+    else blocks.push({ look, lines: [line] })
+  }
+  return blocks
+}
+
+/** Leseansicht im Fließtext: Geschichten mit Absätzen und Alltagstexte; sonst steht jede Zeile für sich */
+export function readsAsFlow(text: Pick<ReadingText, 'form' | 'lines'>): boolean {
+  return !!text.form || text.lines.some((l) => l.para)
 }
 
 /** Reihenfolge: die Zeilen gemischt, aber nie schon in der richtigen Reihenfolge (sonst um eins verschoben) */

@@ -25,6 +25,9 @@
 //                 eigene Tastatur hat (fair: Sie bestimmt, was in der Leiste steht)
 //   tippensatz    erster Satz zum Tippen (ab Einheit 3): Wort für Wort oder am Stück, Wortgruppen in der Leiste
 //   ergaenzen     erstes „Zeichen ergänzen“ (ab HSK 2): fehlender Baustein, Bedeutung des Worts als Hilfe
+//   gegenueber    erste Gegenüberstellung (ab HSK 3, Karte oder „Welcher Satz passt?“, was zuerst kommt): ähnliche Sätze
+//                 nebeneinander; in der Übung sind alle Sätze richtig, nur einer passt zur Lage
+//   umformen      erstes „Umformen“ (ab HSK 3): einen Satz in die andere Form bringen, Falle unter den Bausteinen
 //   ueben         erstes Öffnen des Tabs „Üben“, sobald es etwas zu wiederholen gibt: was „Wiederholen“ tut, dass Fälliges
 //                 auch in jeder Lektion steckt, und dass „Zeichen üben“ einen eigenen Plan hat; „Wiederholen“ bleibt scharf
 //   schreiben     erste Karte mit Zeichenfläche (Kennenlernen oder Schreiben), unter „Zeichen üben“ oder im Zeichen-Knoten:
@@ -80,6 +83,8 @@ export const MOMO_HINTS = [
   'tippen',
   'tippensatz',
   'ergaenzen',
+  'gegenueber',
+  'umformen',
   'ueben',
   'schreiben',
   'zeichen',
@@ -169,6 +174,10 @@ export function shownWords(ex: Exercise, sentenceWords: (id: string) => readonly
       return ex.prompt === 'zh' ? [...(sentenceWords(ex.id) ?? [])] : []
     case 'gap':
       return [...(sentenceWords(ex.id) ?? []), ...ex.options]
+    case 'fits':
+      return ex.options.flatMap((id) => sentenceWords(id) ?? [])
+    case 'reshape':
+      return [...(sentenceWords(ex.from) ?? []), ...ex.tiles]
     default:
       return []
   }
@@ -177,6 +186,8 @@ export function shownWords(ex: Exercise, sentenceWords: (id: string) => readonly
 export interface ExerciseContext {
   /** Kultur-Einschub statt Grammatik? */
   culture: (grammarId: string) => boolean
+  /** Gegenüberstellung statt Grammatik (isContrastCard)? Fehlt: nie */
+  contrast?: (grammarId: string) => boolean
   /** Wort, bei dessen Vorstellung Momo Lena vorstellt */
   lenaWord?: string
   /** fehlt über einem dieser Wörter das Pinyin (nur Stufe „Automatisch“)? */
@@ -188,18 +199,21 @@ export interface ExerciseContext {
 }
 
 /**
- * Hinweise, die zu einer Übung passen, wichtigster zuerst: die Grammatikkarte (keine Kultur-Karte), Lenas Vorstellung,
- * die Sprechübung, Zeichen tippen, fehlendes Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste
+ * Hinweise, die zu einer Übung passen, wichtigster zuerst: die Grammatikkarte (keine Kultur-Karte; bei einer
+ * Gegenüberstellung deren Hinweis), Lenas Vorstellung, die Sprechübung, Zeichen tippen, Gegenüberstellungen, fehlendes
+ * Pinyin. Ob einer schon kam, entscheidet momo.svelte.ts; es kommt der erste
  * fällige.
  */
 export function hintsForExercise(ex: Exercise, ctx: ExerciseContext): MomoHintId[] {
-  if (ex.kind === 'grammar') return ctx.culture(ex.id) ? [] : ['grammatik']
+  if (ex.kind === 'grammar') return ctx.culture(ex.id) ? [] : ctx.contrast?.(ex.id) ? ['gegenueber'] : ['grammatik']
   if (ex.kind === 'word-intro') return ctx.lenaWord && ex.key === ctx.lenaWord ? ['lena'] : []
   const out: MomoHintId[] = []
   if (ex.kind === 'speak') out.push('sprechen')
   if (ex.kind === 'type') out.push('tippen')
   if (ex.kind === 'type-sentence') out.push('tippensatz')
   if (ex.kind === 'complete') out.push('ergaenzen')
+  if (ex.kind === 'fits') out.push('gegenueber')
+  if (ex.kind === 'reshape') out.push('umformen')
   if (ctx.pinyinMissing(shownWords(ex, ctx.sentenceWords))) out.push(ctx.strict ? 'pinyinstreng' : 'pinyin')
   return out
 }

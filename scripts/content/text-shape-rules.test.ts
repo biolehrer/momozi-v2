@@ -38,6 +38,13 @@ function conversation3(): Obj {
 }
 const all = (t: Obj, kind: Parameters<typeof checkTextSize>[1], level: number) => [...checkTextSize(t, kind, level), ...checkZhQuestions(t, kind, level)]
 
+/** Aushang in HSK 3: Überschrift, zwei Absätze (Zeile 2–4 und 5–6), Unterschrift */
+function aushang3(): Obj {
+  const body = lines('h3-st02', 6, 20, [4]).slice(1)
+  const lines_ = [{ id: 'h3-st02-01', zh: '通知', look: 'title' }, ...body, { id: 'h3-st02-07', zh: '服务中心', look: 'sign' }]
+  return { form: 'aushang', lines: lines_, questions: [...q(6), zh({ at: 'h3-st02-03' }), zh({ from: 'h3-st02-05', at: 'h3-st02-06' })] }
+}
+
 describe('Umfang der Texte je Stufe', () => {
   it('HSK 3 ist länger als HSK 1 und 2 und hat mehr Worthilfen', () => {
     expect(textShape(3, 'geschichte').lines[0]).toBeGreaterThan(textShape(2, 'geschichte').lines[1])
@@ -59,11 +66,11 @@ describe('Umfang der Texte je Stufe', () => {
   it('Zeilen, Schriftzeichen und Absätze', () => {
     const t = story3()
     t.lines = lines('h3-st01', 7, 20, [3])
-    expect(checkTextSize(t, 'geschichte', 3)).toContain('7 Zeilen, eine Geschichte in HSK 3 hat 8 bis 12')
+    expect(checkTextSize(t, 'geschichte', 3)).toContain('7 Zeilen (Geschichte in HSK 3: 8 bis 12)')
     t.lines = lines('h3-st01', 10, 30, [5])
-    expect(checkTextSize(t, 'geschichte', 3)).toContain('300 Schriftzeichen, eine Geschichte in HSK 3 hat 150 bis 250')
+    expect(checkTextSize(t, 'geschichte', 3)).toContain('300 Schriftzeichen ohne Satzzeichen (Geschichte in HSK 3: 150 bis 250)')
     t.lines = lines('h3-st01', 10, 20)
-    expect(checkTextSize(t, 'geschichte', 3)).toContain('1 Absätze, eine Geschichte in HSK 3 hat 2 bis 3 (para an der ersten Zeile jedes weiteren)')
+    expect(checkTextSize(t, 'geschichte', 3)).toContain('ein Absatz (Geschichte in HSK 3: 2 bis 3; para an der ersten Zeile jedes weiteren)')
     // Satzzeichen zählen nicht mit
     t.lines = [...lines('h3-st01', 9, 20, [5]), { id: 'h3-st01-10', zh: '好，好！' }]
     expect(checkTextSize(t, 'geschichte', 3).join(' ')).not.toContain('Schriftzeichen')
@@ -74,10 +81,10 @@ describe('Umfang der Texte je Stufe', () => {
   it('Aufgaben ohne die Fragen auf Chinesisch und die eigene Rolle im Gespräch', () => {
     const t = story3()
     ;(t.questions as Obj[]).shift()
-    expect(checkTextSize(t, 'geschichte', 3)).toContain('5 Aufgaben ohne die Fragen auf Chinesisch, eine Geschichte in HSK 3 hat 6')
+    expect(checkTextSize(t, 'geschichte', 3)).toContain('5 Aufgaben ohne die Fragen auf Chinesisch (Geschichte in HSK 3: 6)')
     const c = conversation3()
     c.lines = lines('h3-cv01', 12, 8, [], (i) => (i < 3 ? 'lena' : 'xinyi'))
-    expect(checkTextSize(c, 'gespraech', 3)).toContain('die eigene Rolle spricht 3 Zeilen, in einem Gespräch in HSK 3 mindestens 4')
+    expect(checkTextSize(c, 'gespraech', 3)).toContain('die eigene Rolle spricht 3 Zeilen (Gespräch in HSK 3: mindestens 4)')
   })
 
   it('Fragen auf Chinesisch: Zahl je Stufe', () => {
@@ -108,5 +115,18 @@ describe('Umfang der Texte je Stufe', () => {
     expect(checkZhQuestions(p, 'podcast', 3)).toEqual([
       'zu wenige Fragen auf Chinesisch nach einem Abschnitt von mindestens 3 Zeilen (from: seine erste Zeile, at: seine letzte), in HSK 3 mindestens 1',
     ])
+  })
+
+  it('Alltagstexte: eigener Umfang, erst ab HSK 3, Abschnittsfrage über einen Absatz ohne Überschrift', () => {
+    expect(all(aushang3(), 'geschichte', 3)).toEqual([])
+    expect(checkTextSize(aushang3(), 'geschichte', 2)).toEqual(['Alltagstexte (form) gibt es in HSK 2 noch nicht'])
+    const t = aushang3()
+    // Abschnitt mit der Überschrift ist kein Absatz
+    t.questions = [...q(6), zh({ from: 'h3-st02-01', at: 'h3-st02-04' }), zh({ at: 'h3-st02-06' })]
+    expect(checkZhQuestions(t, 'geschichte', 3).join(' ')).toContain('zu wenige Fragen auf Chinesisch nach einem ganzen Absatz')
+    t.questions = [...q(6), zh({ from: 'h3-st02-02', at: 'h3-st02-04' }), zh({ at: 'h3-st02-06' })]
+    expect(checkZhQuestions(t, 'geschichte', 3)).toEqual([])
+    t.lines = (t.lines as Obj[]).slice(0, 3)
+    expect(checkTextSize(t, 'geschichte', 3)[0]).toBe('3 Zeilen (Alltagstext in HSK 3: 4 bis 10)')
   })
 })

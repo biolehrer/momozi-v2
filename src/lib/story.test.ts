@@ -14,8 +14,10 @@ import {
   otherFitting,
   readingResult,
   readingShare,
+  readsAsFlow,
   shownLine,
   spanOf,
+  textBlocks,
   WORD_HELPS,
   wordTap,
 } from './story'
@@ -70,6 +72,32 @@ describe('spanOf', () => {
     expect(spanOf(lines, 'b', 'd')).toEqual(['b', 'c', 'd'])
     expect(spanOf(lines, 'c', 'b')).toEqual(['b'])
     expect(spanOf(lines, 'x', 'c')).toEqual(['c'])
+  })
+})
+
+describe('textBlocks', () => {
+  it('Absätze an para, Überschrift und Unterschrift für sich', () => {
+    const lines = [
+      { id: 't', look: 'title' as const },
+      { id: 'a' },
+      { id: 'b' },
+      { id: 'c', para: true as const },
+      { id: 's1', look: 'sign' as const },
+      { id: 's2', look: 'sign' as const },
+    ]
+    expect(textBlocks(lines).map((b) => [b.look, b.lines.map((l) => l.id).join('')])).toEqual([
+      ['title', 't'],
+      ['para', 'ab'],
+      ['para', 'c'],
+      ['sign', 's1s2'],
+    ])
+  })
+  it('ohne Absätze ist alles ein Block, und nur dann steht jede Zeile für sich', () => {
+    const lines = [{ id: 'a' }, { id: 'b' }] as TextLine[]
+    expect(textBlocks(lines)).toHaveLength(1)
+    expect(readsAsFlow({ lines })).toBe(false)
+    expect(readsAsFlow({ lines: [{ id: 'a' }, { id: 'b', para: true }] as TextLine[] })).toBe(true)
+    expect(readsAsFlow({ form: 'aushang', lines })).toBe(true)
   })
 })
 

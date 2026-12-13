@@ -210,6 +210,8 @@ export interface TextLine {
   note?: string
   /** nur in der Geschichte: Mit dieser Zeile beginnt ein neuer Absatz (nie an der ersten Zeile) */
   para?: true
+  /** nur im Alltagstext (`form`): Überschrift (steht oben in der Mitte) oder Unterschrift (steht unten rechts) */
+  look?: TextLook
   /** nur im Gespräch, an Zeilen der eigenen Rolle: Die Lernenden wählen, was ihre Figur sagt (Rollenspiel) */
   choice?: TextChoice
 }
@@ -324,6 +326,17 @@ export interface TextZh {
  */
 export type TextTask = TextQuestion | TextGap | TextOrder | TextPairs | TextHear | TextWho | TextZh
 
+/** Zeile eines Alltagstexts, die nicht zum Fließtext gehört: Überschrift oder Unterschrift */
+export type TextLook = 'title' | 'sign'
+export const TEXT_LOOKS: readonly TextLook[] = ['title', 'sign']
+
+/**
+ * Alltagstext als Spielart der Geschichte (ab HSK 3): nachricht – eine Nachricht im Chat, jeder Absatz eine Sprechblase,
+ * darüber der Name (`sender`); aushang – ein Zettel am Schwarzen Brett, mit Überschrift und Unterschrift (`look`)
+ */
+export type TextForm = 'nachricht' | 'aushang'
+export const TEXT_FORMS: readonly TextForm[] = ['nachricht', 'aushang']
+
 /** Geschichte, Gespräch oder Podcast */
 export interface ReadingText {
   id: string
@@ -334,6 +347,10 @@ export interface ReadingText {
   speakers: Record<string, Speaker>
   /** nur Gespräch: Schlüssel aus `speakers`, den die Lernenden spielen (steht rechts, wie eigene Nachrichten) */
   role?: string
+  /** nur Geschichte: Alltagstext statt Erzählung, so sieht er aus */
+  form?: TextForm
+  /** nur in der Nachricht: wer sie schickt (Name in Zeichen, die bis dahin gelernt sind, und auf Deutsch) */
+  sender?: Pick<Speaker, 'name' | 'de'>
   lines: TextLine[]
   /** Aufgaben nach dem Lesen (Verständnisfragen und die Formen aus TextTask) */
   questions: TextTask[]
@@ -611,6 +628,49 @@ export interface GrammarPattern {
   de: string
 }
 
+/**
+ * Gegenüberstellung (Karte „Gegenüberstellung: …“ in grammar.json, Logik lib/lesson/contrast.ts): ähnliche Sätze zu
+ * schwerer Grammatik nebeneinander (把 oder 被, 看懂了/看得懂/看不懂). Sie kommt, wenn beide Seiten bekannt sind, und
+ * wiederholt dabei die ältere. Alle Sätze sind Kurssätze (sentences.json), eingeführt spätestens im Teil der Karte.
+ */
+export interface Contrast {
+  /** zwei bis vier Seiten, nebeneinander auf der Karte */
+  sides: ContrastSide[]
+  /** Übung „Welcher Satz passt?“: eine Lage auf Deutsch, dazu fast gleiche Sätze, alle richtig, nur einer passt */
+  choose: ContrastChoice[]
+  /** Übung „Umformen“: ein Satz in die andere Form, mit Bausteinen gebaut (optional; nicht jedes Paar lässt sich umformen) */
+  reshape?: ContrastReshape[]
+}
+
+export interface ContrastSide {
+  /** Kurzname der Seite, etwa „把“, „Ergebnis“, „früh: 就“ */
+  label: string
+  /** wann man diese Form nimmt, ein bis zwei Sätze auf Deutsch */
+  text: string
+  /** Beispielsatz (Satz-ID) */
+  sentence: string
+}
+
+export interface ContrastChoice {
+  /** die Lage auf Deutsch, ohne den gesuchten Satz zu übersetzen */
+  situation: string
+  /** der passende Satz (Satz-ID) */
+  answer: string
+  /** fast gleiche Sätze, die richtiges Chinesisch sind, aber nicht zur Lage passen (Satz-IDs, ein oder zwei) */
+  wrong: string[]
+  /** warum der passende passt, nach der Antwort */
+  why: string
+}
+
+export interface ContrastReshape {
+  /** Ausgangssatz (Satz-ID) */
+  from: string
+  /** Zielsatz in der anderen Form (Satz-ID), wird aus Bausteinen gebaut */
+  to: string
+  /** Auftrag auf Deutsch, etwa „Sag es mit 被.“ */
+  task: string
+}
+
 export interface GrammarPoint {
   id: string
   level: number
@@ -626,6 +686,8 @@ export interface GrammarPoint {
   examples: string[]
   /** typische Fehler deutscher Lernender (optional) */
   pitfalls?: string[]
+  /** nur bei Gegenüberstellungen (Titel „Gegenüberstellung: …“, `examples` leer) */
+  contrast?: Contrast
   reviewed?: Reviewed
 }
 
@@ -1132,11 +1194,24 @@ export function unitsOf(path: readonly PathLesson[]): PathUnit[] {
 
 /**
  * Art eines Einschubs aus grammar.json: Ein Titel „Kultur: …“ ist ein Kultur-Einschub (etwa zu chinesischen Namen),
- * alles andere Grammatik. Die App zeigt die Art als Überschrift und den Titel ohne Vorsilbe.
+ * „Gegenüberstellung: …“ eine Gegenüberstellung (isContrastCard), alles andere Grammatik. Die App zeigt die Art als
+ * Überschrift und den Titel ohne Vorsilbe.
  */
-export function insertKind(title: string): { label: 'Grammatik' | 'Kultur'; title: string } {
-  const m = title.match(/^Kultur:\s*(\S.*)$/s)
-  return m ? { label: 'Kultur', title: m[1] } : { label: 'Grammatik', title }
+export function insertKind(title: string): { label: InsertLabel; title: string } {
+  const m = title.match(/^(Kultur|Gegenüberstellung):\s*(\S.*)$/s)
+  return m ? { label: m[1] as InsertLabel, title: m[2] } : { label: 'Grammatik', title }
+}
+
+/** Art eines Einschubs aus grammar.json: Grammatikregel, Kultur-Einschub oder Gegenüberstellung (Contrast) */
+export type InsertLabel = 'Grammatik' | 'Kultur' | 'Gegenüberstellung'
+
+/**
+ * Gegenüberstellung: Karte mit ähnlichen Sätzen nebeneinander (Titel „Gegenüberstellung: …“, Feld `contrast`). Sie
+ * zählt nicht als neue Regel des Teils, hat keine eigenen Lernsätze (`examples` leer), danach kommen ihre Übungen
+ * „Welcher Satz passt?“ und „Umformen“ (lib/lesson/contrast.ts).
+ */
+export function isContrastCard(point: Pick<GrammarPoint, 'contrast'>): point is GrammarPoint & { contrast: Contrast } {
+  return !!point.contrast
 }
 
 /**

@@ -45,6 +45,8 @@
     marks = [],
     revealed = [],
     hole,
+    flow = false,
+    hi = false,
     ontap,
   }: {
     s: Pick<Sentence, 'id' | 'zh' | 'words' | 'spoken'>
@@ -58,6 +60,10 @@
     marks?: readonly number[]
     revealed?: readonly number[]
     hole?: { word: number; char: number }
+    /** im Fließtext eines Absatzes: ohne eigenen Kasten, die Wortgruppen fließen im Absatz weiter (views/Story.svelte) */
+    flow?: boolean
+    /** der ganze Satz markiert (im Fließtext: „Wo steht das?“ oder beim Nachlesen aufgeklappt) */
+    hi?: boolean
     ontap?: (index: number, key: string) => void
   } = $props()
 
@@ -98,7 +104,7 @@
       >{/if}{/each}
 {/snippet}
 
-<span class="sentence {size}" class:pinyin={rows} lang="zh-Hans">
+<span class="sentence {size}" class:pinyin={rows} class:flow class:hi lang="zh-Hans">
   {#each groups as g, gi (gi)}<span class="group">{#each g as p, i (i)}
     {#if p.kind === 'punct'}
       <span class="punct">{#each [...p.text] as c, j (j)}<span class="ch"><span class="py" aria-hidden="true">&nbsp;</span><span class="hz">{c}</span></span>{/each}</span>
@@ -160,6 +166,13 @@
   .group {
     display: inline-flex;
     align-items: flex-end;
+  }
+  /* Fließtext: Der Satz bildet keinen eigenen Kasten, seine Wortgruppen stehen im Absatz neben denen der Nachbarsätze */
+  .sentence.flow {
+    display: contents;
+  }
+  .sentence.hi .group {
+    background: var(--accent-soft);
   }
   .word,
   .punct {

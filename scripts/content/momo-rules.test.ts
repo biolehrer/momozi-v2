@@ -43,6 +43,8 @@ function valid(): { reviewed?: { by: string; date: string }; hints: Hint[] } {
       { id: 'tippen', where: 'Zeichen tippen.', pose: 'erklaert', pages: [page('Tippen wie in China'), { text: 'Warum eine eigene Tastatur.' }] },
       { id: 'tippensatz', where: 'Satz tippen.', pose: 'erklaert', pages: [page('Ganze Sätze tippen')] },
       { id: 'ergaenzen', where: 'Zeichen ergänzen.', pose: 'erklaert', pages: [page('Zeichen ergänzen')] },
+      { id: 'gegenueber', where: 'Gegenüberstellung.', pose: 'erklaert', pages: [page('Ähnliche Sätze')] },
+      { id: 'umformen', where: 'Umformen.', pose: 'erklaert', pages: [page('Umformen')] },
       { id: 'ueben', where: 'Tab Üben.', pose: 'erklaert', pages: [page('Hier übst du extra')] },
       { id: 'schreiben', where: 'Erste Zeichenfläche.', pose: 'erklaert', pages: [page('Strich für Strich')] },
       {
@@ -71,7 +73,7 @@ describe('checkMomo', () => {
   it('lässt eine gültige Datei durch', () => {
     const r = checkMomo('momo.json', valid(), ctx)
     expect(r.problems).toEqual([])
-    expect(r.summary).toBe('25 Hinweise, 29 Seiten')
+    expect(r.summary).toBe('27 Hinweise, 31 Seiten')
   })
 
   it('verlangt einen Prüfvermerk', () => {

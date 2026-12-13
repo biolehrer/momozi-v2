@@ -123,6 +123,14 @@ describe('hintsForExercise', () => {
     const ex: Exercise = { kind: 'complete', key: '饭|fan4', at: 0, part: '饣', hide: [0, 1, 2], options: [{ part: '饣', de: 'Essen' }] }
     expect(hintsForExercise(ex, ctx())).toEqual(['ergaenzen'])
   })
+
+  it('erklärt die erste Gegenüberstellung an ihrer Karte, sonst bei „Welcher Satz passt?“, und das erste Umformen', () => {
+    const c = ctx({ contrast: (id) => id === 'g-c' })
+    expect(hintsForExercise({ kind: 'grammar', id: 'g-c' }, c)).toEqual(['gegenueber'])
+    expect(hintsForExercise({ kind: 'grammar', id: 'g-x' }, c)).toEqual(['grammatik'])
+    expect(hintsForExercise({ kind: 'fits', card: 'g-c', index: 0, id: 's1', options: ['s1'] }, c)).toEqual(['gegenueber'])
+    expect(hintsForExercise({ kind: 'reshape', card: 'g-c', index: 0, id: 's1', from: 's1', tiles: [] }, c)).toEqual(['umformen'])
+  })
 })
 
 describe('lessonHints', () => {

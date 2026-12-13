@@ -87,8 +87,10 @@
     orderPick,
     readingResult,
     readingShare,
+    readsAsFlow,
     shownLine,
     spanOf,
+    textBlocks,
     wordTap,
     type ChoiceOption,
     type LineHelp,
@@ -128,6 +130,11 @@
   const taskName = onlyQuestions ? 'Frage' : 'Aufgabe'
   const tasksName = onlyQuestions ? 'Fragen' : 'Aufgaben'
   const lineById = new Map((text?.lines ?? []).map((l) => [l.id, l]))
+  /**
+   * Geschichte mit Absätzen und Alltagstext: Fließtext in Blöcken (Absätze, Überschrift, Unterschrift), die Sätze eines
+   * Absatzes stehen hintereinander wie in einem gedruckten Text; sonst steht jede Zeile für sich
+   */
+  const blocks = text && !chat && readsAsFlow(text) ? textBlocks(text.lines) : null
   // gemischt je Aufgabe: Antworten der Fragen (in den Daten steht die richtige oft vorn), Antworten der Lücken, Zeilen
   // der Reihenfolge
   const rng = makeRng(seedFrom(`${id}:${Date.now()}`))
@@ -1232,12 +1239,15 @@
     </div>
     {#if reviewing}
       <p class="muted small">
-        Tippe auf {chat ? 'eine Sprechblase' : 'eine Zeile'},
+        Tippe auf {chat ? 'eine Sprechblase' : blocks ? 'einen Satz' : 'eine Zeile'},
         {anyMissing ? 'um das fehlende Pinyin zu sehen, und noch einmal für die Übersetzung.' : 'um die Übersetzung zu sehen.'}
       </p>
     {/if}
   </header>
 
+  {#if blocks}
+    {@render flowText(blocks)}
+  {:else}
   <ol class="lines" class:chat aria-live={chat && !pod && current < 0 && !reviewing ? 'polite' : undefined}>
     {#each visible as row, i (row.id)}
       <!-- line: wie die Zeile dasteht (im Rollenspiel die gewählte Antwort); ID, Seite und Name bleiben die der Zeile -->
@@ -1317,6 +1327,7 @@
       </li>
     {/if}
   </ol>
+  {/if}
   {#if !reviewing && (helped.length || spent)}
     <!-- aufgedeckte Bedeutungen gesammelt unter dem Text, damit die Zeilen beieinander bleiben -->
     <section class="lookup" aria-label="Nachgeschlagen" aria-live="polite">
@@ -1333,6 +1344,64 @@
     </section>
   {/if}
 {/if}
+{/snippet}
+
+<!-- Fließtext: Absätze, in einem Alltagstext dazu Überschrift und Unterschrift. Jeder Satz bleibt antippbar wie in der
+     Zeilenansicht (beim Lesen die Wörter, beim Nachlesen der ganze Satz); seine Übersetzung steht unter dem Absatz. -->
+{#snippet flowText(list: ReturnType<typeof textBlocks<TextLine>>)}
+  {@const form = text?.form}
+  <div class="flow" class:sheet={form === 'aushang'} class:phone={form === 'nachricht'}>
+    {#if form === 'nachricht' && text?.sender}
+      <div class="phone-head">
+        <span class="avatar" aria-hidden="true">{[...text.sender.name].slice(-1)[0]}</span>
+        <span class="phone-name"><span lang="zh-Hans">{text.sender.name}</span><span class="small muted">{text.sender.de}</span></span>
+      </div>
+    {/if}
+    {#each list as b, bi (b.lines[0].id)}
+      {@const opened = reviewing ? b.lines.filter((l) => helpOf(l) === 'übersetzung') : []}
+      <div class="block {b.look}" class:first={bi === 0}>
+        <!-- Absatz: ein Fließtext; Überschrift und Unterschrift: jede Zeile für sich -->
+        {#each b.look === 'para' ? [b.lines] : b.lines.map((l) => [l]) as row (row[0].id)}
+        <p class="para-text">
+          {#if b.look === 'para' && !form}<span class="indent" aria-hidden="true"></span>{/if}
+          {#each row as line (line.id)}
+            {@const h = helpOf(line)}
+            <span class="anchor" id="line-{line.id}"></span>
+            {#if reviewing}
+              <SentenceText
+                s={line}
+                {pinyin}
+                flow
+                hi={h === 'übersetzung' || pointed.includes(line.id)}
+                reveal={h !== 'keine'}
+                size="sm"
+                ontap={() => (help[line.id] = nextLineHelp(h, pinyinMissing(line)))}
+              />
+            {:else}
+              <SentenceText
+                s={line}
+                {pinyin}
+                flow
+                hi={pointed.includes(line.id)}
+                size="sm"
+                revealed={placesOf(line, [...peeked, ...helped])}
+                marks={placesOf(line, helped)}
+                ontap={(_, key) => tapWord(key)}
+              />
+            {/if}
+          {/each}
+        </p>
+        {/each}
+        {#each opened as line (line.id)}
+          <div class="de flow-de">
+            <p>{line.de}</p>
+            {#if line.lit}<p class="small muted">Wörtlich: {line.lit}</p>{/if}
+            {#if line.note}<p class="small muted">{line.note}</p>{/if}
+          </div>
+        {/each}
+      </div>
+    {/each}
+  </div>
 {/snippet}
 
 {#snippet who(key: string)}
@@ -1566,6 +1635,109 @@
   }
   .line-text :global(.sentence) {
     justify-content: flex-start;
+  }
+  /* Fließtext: Absätze mit Einzug wie in einem gedruckten chinesischen Text, die Sätze laufen in der Zeile weiter */
+  .flow {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .para-text {
+    margin: 0;
+    padding: 0 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    row-gap: 6px;
+    line-height: 1.1;
+  }
+  .indent {
+    width: calc(2 * 1.45rem * 1.25);
+  }
+  .anchor {
+    width: 0;
+    align-self: stretch;
+    scroll-margin: 24px;
+  }
+  .flow-de {
+    margin-top: 6px;
+    padding: 6px 10px;
+    border-left: 3px solid var(--accent-soft);
+  }
+  .block.title .para-text {
+    justify-content: center;
+  }
+  .block.title :global(.hz) {
+    font-weight: 700;
+  }
+  .block.sign .para-text {
+    justify-content: flex-end;
+  }
+  /* Aushang: ein Zettel mit Klebestreifen */
+  .flow.sheet {
+    position: relative;
+    margin: 14px 4px 0;
+    padding: 26px 14px 18px;
+    background: var(--surface);
+    border-radius: 4px;
+    box-shadow:
+      0 1px 2px rgb(0 0 0 / 0.08),
+      0 6px 18px rgb(0 0 0 / 0.08);
+  }
+  .flow.sheet::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    width: 84px;
+    height: 22px;
+    transform: translateX(-50%) rotate(-2deg);
+    background: color-mix(in srgb, var(--accent) 22%, transparent);
+    border-radius: 2px;
+  }
+  .block.sign {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  /* Nachricht: Kopf mit Absender, jeder Absatz eine Sprechblase von links */
+  .flow.phone {
+    gap: 8px;
+    padding: 12px 10px 16px;
+    border-radius: 22px;
+    background: var(--surface-2);
+  }
+  .phone-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 4px 8px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 4px;
+  }
+  .avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-family: var(--font-zh);
+    font-size: 1.2rem;
+  }
+  .phone-name {
+    display: flex;
+    flex-direction: column;
+    font-weight: 650;
+  }
+  .phone .block {
+    align-self: flex-start;
+    max-width: 92%;
+    padding: 8px 6px;
+    background: var(--surface);
+    border-radius: 4px 18px 18px 18px;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.06);
   }
   /* aufgedeckte Bedeutungen unter dem Text */
   .lookup {

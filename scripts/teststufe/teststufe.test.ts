@@ -1,5 +1,5 @@
-// Kleine Teststufe (scripts/teststufe/hsk3/): eine Einheit HSK 3 mit zwei Lektionen, Training, Test, einer
-// Grammatikkarte und Abschluss, damit sich der Pfad mit drei Stufen ausprobieren lässt, bevor echte HSK-3-Inhalte kommen.
+// Kleine Teststufe (scripts/teststufe/hsk3/): zwei Einheiten HSK 3 mit je zwei Lektionen, Training, Test und Abschluss,
+// in der zweiten 被 und die Gegenüberstellung „把 oder 被?“ (p3-g03) mit „Welcher Satz passt?“ und „Umformen“, damit sich der Pfad mit drei Stufen ausprobieren lässt, bevor echte HSK-3-Inhalte kommen.
 // IDs mit p3-, damit sie nie mit echten zusammenstoßen. Sie kommt nie in die App; nur der Entwicklungsserver lädt sie
 // auf Wunsch (`npm run dev:teststufe`, src/lib/course.svelte.ts).
 // Dieser Test schickt sie zusammen mit dem echten HSK 1 und HSK 2 durch dieselben Regeln wie die Inhaltsprüfung.
@@ -43,22 +43,46 @@ function levelFiles(level: number, dir: string): LevelFiles {
 }
 
 describe('Teststufe HSK 3', () => {
-  it('besteht mit HSK 1 und 2 die Regeln des Lernpfads', () => {
-    const dict = read<DictEntry[]>('public/data/dict.json')
-    const exceptions = new Set(Object.keys(read<Record<string, string>>('scripts/content/reading-exceptions.json')).filter((k) => !k.startsWith('_')))
-    const report = checkCourse({
-      levels: [levelFiles(1, 'content/hsk1'), levelFiles(2, 'content/hsk2'), levelFiles(3, PROBE)],
+  // HSK 3 mit echtem HSK 1 und 2; `change` verändert vorher die Gegenüberstellung „把 oder 被?“ (p3-g03)
+  let readings: ReturnType<typeof buildReadings> | undefined
+  const probe = (change?: (card: Record<string, any>) => void) => {
+    const hsk3 = levelFiles(3, PROBE)
+    if (change) {
+      const data = structuredClone(hsk3.grammar!.data) as { grammar: Record<string, any>[] }
+      change(data.grammar.find((g) => g.id === 'p3-g03')!)
+      hsk3.grammar = { ...hsk3.grammar!, data }
+    }
+    return checkCourse({
+      levels: [levelFiles(1, 'content/hsk1'), levelFiles(2, 'content/hsk2'), hsk3],
       extra: { file: 'content/extra-words.json', data: extra },
       extraExceptions: { file: 'scripts/content/extra-exceptions.json', data: read('scripts/content/extra-exceptions.json') },
       hsk,
-      readings: buildReadings(dict),
-      exceptions,
+      readings: (readings ??= buildReadings(read<DictEntry[]>('public/data/dict.json'))),
+      exceptions: new Set(Object.keys(read<Record<string, string>>('scripts/content/reading-exceptions.json')).filter((k) => !k.startsWith('_'))),
       today: TODAY,
       zerlegung: new Zerlegung(read<{ chars: Record<string, string> }>('scripts/content/data/zerlegung.json').chars),
     })
+  }
+
+  it('besteht mit HSK 1 und 2 die Regeln des Lernpfads', () => {
+    const report = probe()
     expect(report.problems).toEqual([])
-    expect(report.summary).toMatch(/ in 17 Einheiten/)
+    expect(report.summary).toMatch(/ in 18 Einheiten/)
   })
+
+  it('die Inhaltsprüfung findet Fehler in einer Gegenüberstellung', () => {
+    const has = (change: (card: Record<string, any>) => void, text: string) =>
+      expect(probe(change).problems.some((p) => p.includes(text)), text).toBe(true)
+    has((g) => (g.title = '把 oder 被?'), 'Gegenüberstellung')
+    has((g) => (g.contrast.sides = g.contrast.sides.slice(0, 1)), 'contrast.sides: 2 bis 4 Seiten')
+    has((g) => (g.contrast.sides[1].sentence = g.contrast.sides[0].sentence), 'zwei Seiten zeigen denselben Satz')
+    has((g) => (g.contrast.choose[0].situation = 'Dein 弟弟 hat dein Handy.'), 'nur Deutsch')
+    has((g) => (g.contrast.choose[0].wrong = []), 'neben dem passenden')
+    has((g) => (g.contrast.choose[0].wrong = [g.contrast.choose[0].answer]), 'ein Satz steht doppelt zur Wahl')
+    has((g) => (g.contrast.choose[0].wrong = ['p3-zukunft']), '„p3-zukunft“')
+    has((g) => (g.contrast.reshape[0].to = g.contrast.reshape[0].from), 'Ausgangs- und Zielsatz sind derselbe')
+    has((g) => (g.examples = ['p3-l05-s01']), 'examples')
+  }, 60_000)
 
   // Die Rundenplanung (plan-rules.ts) braucht mit ganz HSK 1 und 2 mehrere Minuten; sie lief beim Bau der Teststufe ohne
   // Befund und gehört nicht in jeden Testlauf

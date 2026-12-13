@@ -1179,6 +1179,39 @@ describe('Training, Geschichte, Gespräch und Podcast', () => {
       expectProblem(c, 'Zeile h1-pc01-02: para (neuer Absatz) gibt es nur in der Geschichte')
     })
 
+    it('Alltagstext: form nur in der Geschichte, Absender der Nachricht, Überschrift oben, Unterschrift unten', () => {
+      let c = withNodes()
+      story(c).form = 'aushang'
+      story(c).lines[0].look = 'title'
+      story(c).lines[2].look = 'sign'
+      expect(run(c).problems).toEqual([])
+      story(c).lines[1].look = 'title'
+      story(c).lines[0].look = 'sign'
+      let problems = run(c).problems.join('\n')
+      expect(problems).toContain('Zeile h1-st01-01: Unterschrift (look: sign) nur am Ende')
+      expect(problems).toContain('Zeile h1-st01-02: Überschrift (look: title) nur am Anfang')
+      c = withNodes()
+      story(c).form = 'zettel'
+      expectProblem(c, 'form muss nachricht oder aushang sein')
+      c = withNodes()
+      podcast(c).form = 'aushang'
+      expectProblem(c, 'form (Alltagstext) gibt es nur in der Geschichte')
+      c = withNodes()
+      story(c).lines[2].look = 'sign'
+      expectProblem(c, 'Zeile h1-st01-03: look (Überschrift, Unterschrift) gibt es nur im Aushang (form: aushang)')
+      c = withNodes()
+      story(c).form = 'nachricht'
+      expectProblem(c, 'sender fehlt (wer die Nachricht schickt: { name, de })')
+      story(c).sender = { name: '保罗', de: 'Paul' }
+      expect(run(c).problems).toEqual([])
+      story(c).sender = { name: '北京', de: 'Peking' }
+      expectProblem(c, 'sender: „北京“ enthält Zeichen, die bis hierhin nicht gelernt sind')
+      c = withNodes()
+      story(c).sender = { name: '保罗', de: 'Paul' }
+      problems = run(c).problems.join('\n')
+      expect(problems).toContain('sender gibt es nur in der Nachricht (form: nachricht)')
+    })
+
     it('unbekannte Art, unbekannte Felder, mindestens eine Verständnisfrage', () => {
       expectProblem(withTasks({ ...gap(), type: 'luecke' }), 'questions[1]: type „luecke“ gibt es nicht (gap, order, pairs, hear, who, zh; ohne type eine Verständnisfrage)')
       expectProblem(withTasks(gap({ q: 'Welches Wort fehlt?' })), 'questions[1]: unbekanntes Feld „q“')

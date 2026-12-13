@@ -28,8 +28,10 @@
   import Pinyin from '../components/Pinyin.svelte'
   import Popup from '../components/Popup.svelte'
   import QuickMenu from '../components/QuickMenu.svelte'
+  import RichText from '../components/RichText.svelte'
   import SentenceText from '../components/SentenceText.svelte'
   import BuildSentence from '../components/lesson/BuildSentence.svelte'
+  import ContrastFits from '../components/lesson/ContrastFits.svelte'
   import Done from '../components/lesson/Done.svelte'
   import FeedbackSheet from '../components/FeedbackSheet.svelte'
   import Gap from '../components/lesson/Gap.svelte'
@@ -335,7 +337,12 @@
         if (ex.kind === 'write') void loadWriteQuiz().catch(() => {})
       }
       if (ex.kind === 'pairs') preloadKeys(ex.keys)
-      if (ex.kind === 'build') preloadKeys(ex.tiles)
+      if (ex.kind === 'build' || ex.kind === 'reshape') preloadKeys(ex.tiles)
+      // Gegenüberstellungen: alle Sätze zur Wahl, beim Umformen den Ausgangssatz
+      for (const id of ex.kind === 'fits' ? ex.options : ex.kind === 'reshape' ? [ex.from] : []) {
+        const s = data.sentences.get(id)
+        if (s) preloadSentence(s)
+      }
       if ('id' in ex && ex.kind !== 'grammar') {
         const s = data.sentences.get(ex.id)
         if (s) preloadSentence(s)
@@ -417,7 +424,7 @@
     feedbackAt = performance.now()
     // Lösung anhören: der ganze Satz nach dem Bauen und nach der Lücke, das Wort, wenn es gesucht war
     if (!autoplayOn()) return
-    if (ex.kind === 'build' || ex.kind === 'gap' || ex.kind === 'type-sentence') {
+    if (ex.kind === 'build' || ex.kind === 'gap' || ex.kind === 'type-sentence' || ex.kind === 'reshape' || ex.kind === 'fits') {
       const s = data.sentences.get(ex.id)
       if (s) playSentence(s)
     } else if ((ex.kind === 'word-choice' && ex.mode === 'de-zh') || (ex.kind === 'type' && (ex.prompt === 'de' || !correct))) playKey(ex.key)
@@ -476,7 +483,7 @@
       } else if (isGrammar) {
         const res = await finishReview(r)
         finished = {
-          title: rule && insertKind(rule.title).label === 'Kultur' ? 'Gut geübt!' : 'Regel geübt!',
+          title: rule && insertKind(rule.title).label !== 'Grammatik' ? 'Gut geübt!' : 'Regel geübt!',
           xp: res.xp,
           correct: r.correct,
           answered: r.answered,
@@ -592,6 +599,7 @@
       ex,
       {
         culture: (id) => insertKind(data.grammar.get(id)?.title ?? '').label === 'Kultur',
+        contrast: (id) => !!data.grammar.get(id)?.contrast,
         lenaWord: momoWord('lena'),
         pinyinMissing: (keys) => app.settings.pinyin === 'automatisch' && keys.some((k) => !showsPinyin(pinyin, k)),
         strict: isStrict(contentLevel),
@@ -646,7 +654,9 @@
     return undefined
   }
   const asSentence = (ex: Exercise) =>
-    ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' || ex.kind === 'type-sentence' ? data.sentences.get(ex.id) : undefined
+    ex.kind === 'build' || ex.kind === 'translate' || ex.kind === 'gap' || ex.kind === 'type-sentence' || ex.kind === 'reshape' || ex.kind === 'fits'
+      ? data.sentences.get(ex.id)
+      : undefined
 </script>
 
 <svelte:window {onkeydown} />
@@ -795,6 +805,25 @@
             <GrammarCard id={ex.id} example={ex.example} pinyin={explainPinyin} onnext={seen} />
           {:else if ex.kind === 'build'}
             <BuildSentence {ex} {pinyin} onresult={(c, also) => result(c, also)} />
+          {:else if ex.kind === 'fits'}
+            <ContrastFits {ex} {pinyin} onresult={(c, chosen) => result(c, { typed: chosen })} />
+          {:else if ex.kind === 'reshape'}
+            <!-- Umformen: Bausteine wie beim Satzbau, oben Ausgangssatz und Auftrag statt der Übersetzung -->
+            {@const task = data.grammar.get(ex.card)?.contrast?.reshape?.[ex.index]}
+            {@const from = data.sentences.get(ex.from)}
+            {@const to = data.sentences.get(ex.id)}
+            <BuildSentence ex={{ kind: 'build', id: ex.id, prompt: 'de', tiles: ex.tiles }} {pinyin} label="Umformen" onresult={(c, also) => result(c, also)}>
+              {#snippet head()}
+                {#if from}
+                  <div class="reshape-from">
+                    <SentenceText s={from} size="md" {pinyin} />
+                    <SpeakButton size="sm" onclick={() => playSentence(from)} active={audio.playing === `s:${from.id}`} disabled={!audio.ready || !canPlaySentence(from)} />
+                  </div>
+                {/if}
+                <p class="reshape-task"><span class="reshape-arrow" aria-hidden="true">↓</span> {task?.task ?? ''}</p>
+                {#if to}<p class="reshape-de">{to.de}</p>{/if}
+              {/snippet}
+            </BuildSentence>
           {:else if ex.kind === 'translate'}
             <Translate {ex} {pinyin} onresult={(c) => result(c)} />
           {:else if ex.kind === 'gap'}
@@ -910,6 +939,24 @@
         </div>
       {:else if ex.kind === 'pairs'}
         <p class="fb-text">{feedback.correct ? 'Alle Paare auf Anhieb gefunden.' : 'Alle Paare gefunden. Die Wörter mit Fehler kommen bald wieder.'}</p>
+      {:else if s && ex.kind === 'fits'}
+        <!-- Welcher Satz passt?: warum der passende passt; bei einem Fehler, was der gewählte Satz sagt (er ist ja nicht
+             falsch, er passt nur nicht zur Lage) -->
+        {@const why = data.grammar.get(ex.card)?.contrast?.choose[ex.index]?.why}
+        {@const picked = feedback.typed && feedback.typed !== ex.id ? data.sentences.get(feedback.typed) : undefined}
+        {#if why}
+          <p class="fb-why">
+            <span class="fb-bulb" aria-hidden="true"><Icon name="bulb" size={20} /></span>
+            <span><RichText text={why} /></span>
+          </p>
+        {/if}
+        <div class="fb-sentence">
+          <SentenceText {s} size="sm" pinyin />
+          <p class="fb-text">{s.de}</p>
+        </div>
+        {#if picked}
+          <p class="fb-text small">Dein Satz ist auch richtiges Chinesisch, heißt aber: „{picked.de}“</p>
+        {/if}
       {:else if s && feedback.note}
         <!-- „Auch richtig“ (BuildSentence): Grund in normaler Größe und der Satz des Kurses auf eigener Karte; was anders
              steht, ist markiert wie im Antwortfeld, damit man nicht nur das Grün sieht. `klang`: nach dem Gehörten
@@ -1156,6 +1203,25 @@
     opacity: 0.85;
   }
   /* „Auch richtig“: Grund groß genug zum Lesen, Satz des Kurses auf eigener Karte */
+  /* Umformen: Ausgangssatz, Pfeil mit Auftrag, darunter klein, was der neue Satz sagt */
+  .reshape-from {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .reshape-task {
+    font-size: 1.15rem;
+    font-weight: 650;
+  }
+  .reshape-arrow {
+    color: var(--accent);
+    font-weight: 800;
+    margin-right: 4px;
+  }
+  .reshape-de {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
   .fb-why {
     margin: 0;
     display: flex;

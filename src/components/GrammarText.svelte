@@ -11,14 +11,18 @@
   // zum Lesen (isReadingCard: ohne Beispielsätze) sagt unten, dass nichts davon abgefragt wird.
   // Der Kopf (Art und Titel) ist durch Abstand und eine feine Linie vom Inhalt abgesetzt; darunter steht die Kurzfassung
   // als eigener Kasten, dann die Erklärung (sonst sind Kopf, Kurzfassung und Erklärung kaum zu unterscheiden).
+  // Eine Gegenüberstellung (isContrastCard, Titel „Gegenüberstellung: …“) zeigt statt Mustern und Beispiel ihre Seiten:
+  // je Seite ein Schild (把, 被 …), der Satz mit markiertem Unterschied (contrastMarks), seine Übersetzung und wann man
+  // diese Form nimmt. Am Handy untereinander, auf breiten Bildschirmen nebeneinander.
   import Icon from './Icon.svelte'
   import RichText from './RichText.svelte'
   import SentenceText from './SentenceText.svelte'
   import SpeakButton from './SpeakButton.svelte'
   import { audio, canPlaySentence, playSentence } from '../lib/audio/audio.svelte'
-  import { insertKind, isReadingCard } from '../lib/content'
+  import { insertKind, isContrastCard, isReadingCard } from '../lib/content'
   import { course, zhReaderFor } from '../lib/course.svelte'
   import type { PinyinShow } from '../lib/pinyin/pinyin-mode'
+  import { contrastMarks } from '../lib/lesson/contrast'
 
   let {
     id,
@@ -44,6 +48,13 @@
   const shown = $derived(data.sentences.get(example ?? '') ?? g.examples.map((x) => data.sentences.get(x)).find((s) => !!s))
   const kind = $derived(insertKind(g.title))
   const culture = $derived(kind.label === 'Kultur')
+  /** Seiten einer Gegenüberstellung mit ihren Sätzen und dem, was sie unterscheidet */
+  const sides = $derived.by(() => {
+    if (!isContrastCard(g)) return []
+    const list = g.contrast.sides.map((side) => ({ side, s: data.sentences.get(side.sentence) }))
+    const marks = contrastMarks(list.map((x) => x.s?.words ?? []))
+    return list.map((x, i) => ({ ...x, marks: marks[i] }))
+  })
 </script>
 
 <div class="grammar" class:py={pinyin !== false} class:culture>
@@ -59,17 +70,37 @@
     {#each g.explain as p, i (i)}<p><RichText text={p} {reader} {pinyin} /></p>{/each}
   </div>
 
+  {#if sides.length}
+    <div class="sides" style:--n={sides.length}>
+      {#each sides as { side, s, marks }, i (i)}
+        <div class="side">
+          <div class="side-head">
+            <span class="side-label"><RichText text={side.label} {reader} {pinyin} /></span>
+            {#if s}
+              <SpeakButton size="sm" onclick={() => playSentence(s)} active={audio.playing === `s:${s.id}`} disabled={!audio.ready || !canPlaySentence(s)} />
+            {/if}
+          </div>
+          {#if s}
+            <SentenceText {s} size="sm" {pinyin} {marks} />
+            <p class="de">{s.de}</p>
+          {/if}
+          <p class="side-text"><RichText text={side.text} {reader} {pinyin} /></p>
+        </div>
+      {/each}
+    </div>
+  {/if}
+
   {#if culture}<p class="section-title words-title">Wörter dazu</p>{/if}
-  <div class="patterns">
+  {#if g.patterns.length}<div class="patterns">
     {#each g.patterns as pt, i (i)}
       <div class="pattern">
         <span class="form"><RichText text={pt.form} {reader} {pinyin} /></span>
         <span class="pde"><RichText text={pt.de} {reader} {pinyin} /></span>
       </div>
     {/each}
-  </div>
+  </div>{/if}
 
-  {#if shown}
+  {#if shown && !sides.length}
     <p class="section-title">Beispiel</p>
     <div class="example">
       <div class="ex-text">
@@ -263,6 +294,46 @@
   }
   .words-title {
     margin-bottom: -6px !important;
+  }
+  /* Gegenüberstellung: Seiten als Karten, am Handy untereinander, ab 700 px nebeneinander (höchstens drei je Reihe) */
+  .sides {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @media (min-width: 700px) {
+    .sides {
+      grid-template-columns: repeat(min(var(--n), 3), minmax(0, 1fr));
+    }
+  }
+  .side {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 14px 12px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--accent);
+    background: var(--surface);
+  }
+  .side :global(.sentence) {
+    justify-content: flex-start;
+  }
+  .side-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .side-label {
+    font-weight: 750;
+    color: var(--accent);
+    font-size: 1.05rem;
+  }
+  .side-text {
+    font-size: 0.95rem;
+    padding-top: 6px;
+    border-top: 1px dashed var(--line);
   }
   .read-only {
     color: var(--muted);
