@@ -7,7 +7,8 @@
 //   mindestens einem Einschub „Unterschied“ dran.
 // - Chinesisch in den Texten: eindeutiges Pinyin wie in den Grammatiktexten (src/lib/zh-text.ts), und nur Wörter,
 //   die man an der Stelle kennt, an der der Text erscheint (auf der Karte des Wortes selbst, im Einschub nach einem
-//   späteren Wort seiner Gruppe).
+//   späteren Wort seiner Gruppe). Der Zusatz `later` einer Zeile erscheint erst mit ihrem letzten Wort und wird dort
+//   geprüft (usageView und compareView zeigen ihn erst dann).
 // - Beispielsätze: Jeder ganze Satz einer Gebrauchszeile hat eine deutsche Übersetzung (`examples`), außer einem
 //   einzelnen Wort mit Satzzeichen (好！).
 // - Erste Bedeutung: Wörter verschiedener Zeilen einer Gruppe unterscheiden sich schon in der ersten Bedeutung (nach
@@ -25,7 +26,7 @@ import { checkGermanText, checkReviewed, type Problems } from './rules.ts'
 const FIELDS = new Set(['level', 'reviewed', 'usage', 'groups', 'distinct', 'examples'])
 const GROUP_FIELDS = new Set(['id', 'de', 'lines', 'tip', 'quiz'])
 const QUIZ_FIELDS = new Set(['text', 'answer', 'wrong'])
-const LINE_FIELDS = new Set(['words', 'text', 'cue'])
+const LINE_FIELDS = new Set(['words', 'text', 'later', 'cue'])
 const DISTINCT_FIELDS = new Set(['words', 'why'])
 /** eine Gebrauchszeile: höchstens drei Zeilen am schmalen Handy */
 export const MAX_LINE = 150
@@ -163,7 +164,16 @@ export function checkWordUsage(file: string, data: unknown, ctx: UsageContext): 
         if (cues.has(cue)) p(`${at}: cue gleicht einer anderen Zeile der Gruppe und unterscheidet nichts`)
         cues.add(cue)
       }
-      if (checkText(`${at}: text`, l.text, MAX_LINE) && cueOk && good.length) lines.push({ words: good, text: l.text as string, cue: l.cue as string })
+      // Zusatz für ein später hinzukommendes Wort: steht mit dem Text auf der Karte, zusammen nicht länger als eine Zeile
+      let laterOk = true
+      if (l.later !== undefined) {
+        laterOk = checkText(`${at}: later`, l.later, MAX_LINE)
+        if (words.length < 2) p(`${at}: later nur in Zeilen mit mehreren Wörtern (Zusatz für das Wort, das später dazukommt)`)
+        else if (laterOk && typeof l.text === 'string' && l.text.length + 1 + (l.later as string).length > MAX_LINE)
+          p(`${at}: text und later zusammen ${l.text.length + 1 + (l.later as string).length} Zeichen, höchstens ${MAX_LINE}`)
+      }
+      if (checkText(`${at}: text`, l.text, MAX_LINE) && cueOk && laterOk && good.length)
+        lines.push({ words: good, text: l.text as string, ...(l.later !== undefined ? { later: l.later as string } : {}), cue: l.cue as string })
     }
     // Erste Bedeutungen (Antworten, Paare, Abfragen): Wörter verschiedener Zeilen müssen sich schon dort unterscheiden,
     // sonst zeigt die App 对不起 und 不好意思 beide als „Entschuldigung!“ (Schärfung: word-meanings.json)
@@ -212,7 +222,7 @@ export function checkWordUsage(file: string, data: unknown, ctx: UsageContext): 
       examples[zh] = de as string
     }
   const spelled = new Set([...ctx.words.values()].map((w) => w.s))
-  const lineTexts = [...Object.values(usage), ...groups.flatMap((g) => g.lines.map((l) => l.text))]
+  const lineTexts = [...Object.values(usage), ...groups.flatMap((g) => g.lines.flatMap((l) => [l.text, ...(l.later ? [l.later] : [])]))]
   const sentences = new Set(lineTexts.flatMap(exampleSentences))
   for (const zh of sentences)
     if (!(zh in examples) && !spelled.has(zh.replace(/[。？！]$/u, '')) && !(data.examples as Record<string, unknown> | undefined)?.[zh])

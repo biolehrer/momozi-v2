@@ -9208,6 +9208,2538 @@
       "spoken": "xin1 yi2/dang1 ran2/ye2/xiang3/qu4 .",
       "de": "Natürlich will Xinyi auch mit.",
       "of": "h3-l13-s34"
+    },
+    {
+      "id": "h3-l14-s01",
+      "zh": "欣怡的爷爷发烧了。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "爷爷|ye2 ye5",
+        "发烧|fa1 shao1",
+        "了|le5"
+      ],
+      "spoken": "xin1 yi2/de5/ye2 ye5/fa1 shao1/le5 .",
+      "de": "Xinyis Opa hat Fieber."
+    },
+    {
+      "id": "h3-l14-s02",
+      "zh": "爷爷住院了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "住院|zhu4 yuan4",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/zhu4 yuan4/le5 .",
+      "de": "Opa liegt im Krankenhaus."
+    },
+    {
+      "id": "h3-l14-s03",
+      "zh": "医院里有很多病人。",
+      "words": [
+        "医院|yi1 yuan4",
+        "里|li3",
+        "有|you3",
+        "很|hen3",
+        "多|duo1",
+        "病人|bing4 ren2"
+      ],
+      "spoken": "yi1 yuan4/li5/you2/hen3/duo1/bing4 ren2 .",
+      "de": "Im Krankenhaus gibt es viele Patienten."
+    },
+    {
+      "id": "h3-l14-s04",
+      "zh": "爷爷是韦医生的病人。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "是|shi4",
+        "韦|wei2",
+        "医生|yi1 sheng1",
+        "的|de5",
+        "病人|bing4 ren2"
+      ],
+      "spoken": "ye2 ye5/shi4/wei2/yi1 sheng1/de5/bing4 ren2 .",
+      "de": "Opa ist ein Patient von Doktor Weber."
+    },
+    {
+      "id": "h3-l14-s05",
+      "zh": "爷爷不想住院。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "不|bu4",
+        "想|xiang3",
+        "住院|zhu4 yuan4"
+      ],
+      "spoken": "ye2 ye5/bu4/xiang3/zhu4 yuan4 .",
+      "de": "Opa will nicht im Krankenhaus bleiben."
+    },
+    {
+      "id": "h3-l14-s06",
+      "zh": "你发烧了吗？",
+      "words": [
+        "你|ni3",
+        "发烧|fa1 shao1",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/fa1 shao1/le5/ma5 ?",
+      "de": "Hast du Fieber?"
+    },
+    {
+      "id": "h3-l14-s07",
+      "zh": "浩然昨天发烧了，没去上班。",
+      "words": [
+        "浩然|hao4 ran2",
+        "昨天|zuo2 tian1",
+        "发烧|fa1 shao1",
+        "了|le5",
+        "没|mei2",
+        "去|qu4",
+        "上班|shang4 ban1"
+      ],
+      "spoken": "hao4 ran2/zuo2 tian1/fa1 shao1/le5 , mei2/qu4/shang4 ban1 .",
+      "de": "Haoran hatte gestern Fieber und ist nicht zur Arbeit gegangen.",
+      "alt": [
+        "昨天浩然发烧了，没去上班。"
+      ]
+    },
+    {
+      "id": "h3-l14-v01",
+      "zh": "丽娜发烧了。",
+      "words": [
+        "丽娜|li4 na4",
+        "发烧|fa1 shao1",
+        "了|le5"
+      ],
+      "spoken": "li4 na4/fa1 shao1/le5 .",
+      "de": "Lena hat Fieber.",
+      "of": "h3-l14-s01"
+    },
+    {
+      "id": "h3-l14-v02",
+      "zh": "他住院了。",
+      "words": [
+        "他|ta1",
+        "住院|zhu4 yuan4",
+        "了|le5"
+      ],
+      "spoken": "ta1/zhu4 yuan4/le5 .",
+      "de": "Er liegt im Krankenhaus.",
+      "of": "h3-l14-s02"
+    },
+    {
+      "id": "h3-l14-s08",
+      "zh": "爷爷被送到医院了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "被|bei4",
+        "送|song4",
+        "到|dao4",
+        "医院|yi1 yuan4",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/bei4/song4/dao4/yi1 yuan4/le5 .",
+      "de": "Opa ist ins Krankenhaus gebracht worden."
+    },
+    {
+      "id": "h3-l14-s09",
+      "zh": "韦医生被叫走了。",
+      "words": [
+        "韦|wei2",
+        "医生|yi1 sheng1",
+        "被|bei4",
+        "叫|jiao4",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "wei2/yi1 sheng1/bei4/jiao4/zou3/le5 .",
+      "de": "Doktor Weber ist weggerufen worden."
+    },
+    {
+      "id": "h3-l14-s10",
+      "zh": "韦医生在给爷爷检查。",
+      "words": [
+        "韦|wei2",
+        "医生|yi1 sheng1",
+        "在|zai4",
+        "给|gei3",
+        "爷爷|ye2 ye5",
+        "检查|jian3 cha2"
+      ],
+      "spoken": "wei2/yi1 sheng1/zai4/gei3/ye2 ye5/jian3 cha2 .",
+      "de": "Doktor Weber untersucht gerade Opa."
+    },
+    {
+      "id": "h3-l14-s11",
+      "zh": "发生什么事了？",
+      "words": [
+        "发生|fa1 sheng1",
+        "什么|shen2 me5",
+        "事|shi4",
+        "了|le5"
+      ],
+      "spoken": "fa1 sheng1/shen2 me5/shi4/le5 ?",
+      "de": "Was ist passiert?"
+    },
+    {
+      "id": "h3-l14-s12",
+      "zh": "这件事是什么时候发生的？",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "是|shi4",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "发生|fa1 sheng1",
+        "的|de5"
+      ],
+      "spoken": "zhe4/jian4/shi4/shi4/shen2 me5/shi2 hou5/fa1 sheng1/de5 ?",
+      "de": "Wann ist das passiert?"
+    },
+    {
+      "id": "h3-l14-s13",
+      "zh": "医生给爷爷检查了一下。",
+      "words": [
+        "医生|yi1 sheng1",
+        "给|gei3",
+        "爷爷|ye2 ye5",
+        "检查|jian3 cha2",
+        "了|le5",
+        "一下|yi2 xia4"
+      ],
+      "spoken": "yi1 sheng1/gei3/ye2 ye5/jian3 cha2/le5/yi2 xia4 .",
+      "de": "Der Arzt hat Opa kurz untersucht."
+    },
+    {
+      "id": "h3-l14-s14",
+      "zh": "桌子上的药被拿走了。",
+      "words": [
+        "桌子|zhuo1 zi5",
+        "上|shang4",
+        "的|de5",
+        "药|yao4",
+        "被|bei4",
+        "拿|na2",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "zhuo1 zi5/shang5/de5/yao4/bei4/na2/zou3/le5 .",
+      "de": "Die Medikamente auf dem Tisch wurden weggenommen."
+    },
+    {
+      "id": "h3-l14-v03",
+      "zh": "李医生被叫走了。",
+      "words": [
+        "李|li3",
+        "医生|yi1 sheng1",
+        "被|bei4",
+        "叫|jiao4",
+        "走|zou3",
+        "了|le5"
+      ],
+      "spoken": "li3/yi1 sheng1/bei4/jiao4/zou3/le5 .",
+      "de": "Doktor Li ist weggerufen worden.",
+      "of": "h3-l14-s09"
+    },
+    {
+      "id": "h3-l14-v04",
+      "zh": "韦医生在给病人检查。",
+      "words": [
+        "韦|wei2",
+        "医生|yi1 sheng1",
+        "在|zai4",
+        "给|gei3",
+        "病人|bing4 ren2",
+        "检查|jian3 cha2"
+      ],
+      "spoken": "wei2/yi1 sheng1/zai4/gei3/bing4 ren2/jian3 cha2 .",
+      "de": "Doktor Weber untersucht gerade einen Patienten.",
+      "of": "h3-l14-s10"
+    },
+    {
+      "id": "h3-l14-s15",
+      "zh": "欣怡很担心爷爷。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "担心|dan1 xin1",
+        "爷爷|ye2 ye5"
+      ],
+      "spoken": "xin1 yi2/hen3/dan1 xin1/ye2 ye5 .",
+      "de": "Xinyi macht sich große Sorgen um Opa."
+    },
+    {
+      "id": "h3-l14-s16",
+      "zh": "别担心，不是什么大病。",
+      "words": [
+        "别|bie2",
+        "担心|dan1 xin1",
+        "不|bu4",
+        "是|shi4",
+        "什么|shen2 me5",
+        "大|da4",
+        "病|bing4"
+      ],
+      "spoken": "bie2/dan1 xin1 , bu2/shi4/shen2 me5/da4/bing4 .",
+      "de": "Keine Sorge, es ist nichts Ernstes."
+    },
+    {
+      "id": "h3-l14-s17",
+      "zh": "爷爷好像感冒了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "好像|hao3 xiang4",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/hao3 xiang4/gan3 mao4/le5 .",
+      "de": "Opa hat sich anscheinend erkältet."
+    },
+    {
+      "id": "h3-l14-s18",
+      "zh": "他好像不太舒服。",
+      "words": [
+        "他|ta1",
+        "好像|hao3 xiang4",
+        "不|bu4",
+        "太|tai4",
+        "舒服|shu1 fu5"
+      ],
+      "spoken": "ta1/hao3 xiang4/bu2/tai4/shu1 fu5 .",
+      "de": "Er scheint sich nicht ganz wohlzufühlen."
+    },
+    {
+      "id": "h3-l14-s19",
+      "zh": "你担心什么？",
+      "words": [
+        "你|ni3",
+        "担心|dan1 xin1",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/dan1 xin1/shen2 me5 ?",
+      "de": "Worüber machst du dir Sorgen?"
+    },
+    {
+      "id": "h3-l14-s20",
+      "zh": "外面好像下雨了。",
+      "words": [
+        "外面|wai4 mian4",
+        "好像|hao3 xiang4",
+        "下雨|xia4 yu3",
+        "了|le5"
+      ],
+      "spoken": "wai4 mian5/hao3 xiang4/xia4 yu3/le5 .",
+      "de": "Draußen regnet es anscheinend."
+    },
+    {
+      "id": "h3-l14-s21",
+      "zh": "我好像在哪儿见过他。",
+      "words": [
+        "我|wo3",
+        "好像|hao3 xiang4",
+        "在|zai4",
+        "哪儿|na3 r5",
+        "见|jian4",
+        "过|guo5",
+        "他|ta1"
+      ],
+      "spoken": "wo2/hao3 xiang4/zai4/na3 r5/jian4/guo5/ta1 .",
+      "de": "Ich habe ihn wohl schon irgendwo gesehen."
+    },
+    {
+      "id": "h3-l14-v05",
+      "zh": "丽娜也很担心爷爷。",
+      "words": [
+        "丽娜|li4 na4",
+        "也|ye3",
+        "很|hen3",
+        "担心|dan1 xin1",
+        "爷爷|ye2 ye5"
+      ],
+      "spoken": "li4 na4/ye2/hen3/dan1 xin1/ye2 ye5 .",
+      "de": "Lena macht sich auch große Sorgen um Opa.",
+      "of": "h3-l14-s15"
+    },
+    {
+      "id": "h3-l14-v06",
+      "zh": "爷爷好像发烧了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "好像|hao3 xiang4",
+        "发烧|fa1 shao1",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/hao3 xiang4/fa1 shao1/le5 .",
+      "de": "Opa hat anscheinend Fieber.",
+      "of": "h3-l14-s17"
+    },
+    {
+      "id": "h3-l14-s22",
+      "zh": "爷爷又发烧了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "又|you4",
+        "发烧|fa1 shao1",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/you4/fa1 shao1/le5 .",
+      "de": "Opa hat wieder Fieber."
+    },
+    {
+      "id": "h3-l14-s23",
+      "zh": "爷爷总是说他没事。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "总是|zong3 shi4",
+        "说|shuo1",
+        "他|ta1",
+        "没事|mei2 shi4"
+      ],
+      "spoken": "ye2 ye5/zong3 shi4/shuo1/ta1/mei2 shi4 .",
+      "de": "Opa sagt immer, ihm fehle nichts."
+    },
+    {
+      "id": "h3-l14-s24",
+      "zh": "欣怡一直在医院。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "xin1 yi2/yi4 zhi2/zai4/yi1 yuan4 .",
+      "de": "Xinyi ist die ganze Zeit im Krankenhaus."
+    },
+    {
+      "id": "h3-l14-s25",
+      "zh": "浩然又迟到了！",
+      "words": [
+        "浩然|hao4 ran2",
+        "又|you4",
+        "迟到|chi2 dao4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/you4/chi2 dao4/le5 !",
+      "de": "Haoran ist schon wieder zu spät!"
+    },
+    {
+      "id": "h3-l14-s26",
+      "zh": "爷爷总是不想去医院。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "总是|zong3 shi4",
+        "不|bu4",
+        "想|xiang3",
+        "去|qu4",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "ye2 ye5/zong3 shi4/bu4/xiang3/qu4/yi1 yuan4 .",
+      "de": "Opa will nie ins Krankenhaus."
+    },
+    {
+      "id": "h3-l14-s27",
+      "zh": "外面一直在下雨。",
+      "words": [
+        "外面|wai4 mian4",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "下雨|xia4 yu3"
+      ],
+      "spoken": "wai4 mian5/yi4 zhi2/zai4/xia4 yu3 .",
+      "de": "Draußen regnet es die ganze Zeit."
+    },
+    {
+      "id": "h3-l14-s28",
+      "zh": "欣怡总是很忙。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "总是|zong3 shi4",
+        "很|hen3",
+        "忙|mang2"
+      ],
+      "spoken": "xin1 yi2/zong3 shi4/hen3/mang2 .",
+      "de": "Xinyi hat immer viel zu tun."
+    },
+    {
+      "id": "h3-l14-v07",
+      "zh": "爷爷又感冒了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "又|you4",
+        "感冒|gan3 mao4",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/you4/gan3 mao4/le5 .",
+      "de": "Opa ist wieder erkältet.",
+      "of": "h3-l14-s22"
+    },
+    {
+      "id": "h3-l14-v08",
+      "zh": "浩然又忘了！",
+      "words": [
+        "浩然|hao4 ran2",
+        "又|you4",
+        "忘|wang4",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/you4/wang4/le5 !",
+      "de": "Haoran hat es schon wieder vergessen!",
+      "of": "h3-l14-s25"
+    },
+    {
+      "id": "h3-l14-s29",
+      "zh": "浩然把爷爷的苹果吃了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "爷爷|ye2 ye5",
+        "的|de5",
+        "苹果|ping2 guo3",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/ba3/ye2 ye5/de5/ping2 guo3/chi1/le5 .",
+      "de": "Haoran hat Opas Apfel gegessen."
+    },
+    {
+      "id": "h3-l14-s30",
+      "zh": "爷爷的苹果被浩然吃了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "的|de5",
+        "苹果|ping2 guo3",
+        "被|bei4",
+        "浩然|hao4 ran2",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/de5/ping2 guo3/bei4/hao4 ran2/chi1/le5 .",
+      "de": "Opas Apfel wurde von Haoran gegessen."
+    },
+    {
+      "id": "h3-l14-s31",
+      "zh": "爷爷把浩然的苹果吃了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "把|ba3",
+        "浩然|hao4 ran2",
+        "的|de5",
+        "苹果|ping2 guo3",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/ba3/hao4 ran2/de5/ping2 guo3/chi1/le5 .",
+      "de": "Opa hat Haorans Apfel gegessen."
+    },
+    {
+      "id": "h3-l14-s32",
+      "zh": "欣怡的爸爸把爷爷送到了医院。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "的|de5",
+        "爸爸|ba4 ba5",
+        "把|ba3",
+        "爷爷|ye2 ye5",
+        "送|song4",
+        "到|dao4",
+        "了|le5",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "xin1 yi2/de5/ba4 ba5/ba3/ye2 ye5/song4/dao4/le5/yi1 yuan4 .",
+      "de": "Xinyis Vater hat Opa ins Krankenhaus gebracht."
+    },
+    {
+      "id": "h3-l14-s33",
+      "zh": "你把药吃了吗？",
+      "words": [
+        "你|ni3",
+        "把|ba3",
+        "药|yao4",
+        "吃|chi1",
+        "了|le5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/ba3/yao4/chi1/le5/ma5 ?",
+      "de": "Hast du deine Medikamente genommen?"
+    },
+    {
+      "id": "h3-l14-s34",
+      "zh": "我的苹果被谁吃了？",
+      "words": [
+        "我|wo3",
+        "的|de5",
+        "苹果|ping2 guo3",
+        "被|bei4",
+        "谁|shei2",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "wo3/de5/ping2 guo3/bei4/shei2/chi1/le5 ?",
+      "de": "Wer hat meinen Apfel gegessen?"
+    },
+    {
+      "id": "h3-l14-v09",
+      "zh": "浩然把爷爷的蛋糕吃了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "把|ba3",
+        "爷爷|ye2 ye5",
+        "的|de5",
+        "蛋糕|dan4 gao1",
+        "吃|chi1",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/ba3/ye2 ye5/de5/dan4 gao1/chi1/le5 .",
+      "de": "Haoran hat Opas Kuchen gegessen.",
+      "of": "h3-l14-s29"
+    },
+    {
+      "id": "h3-l15-s01",
+      "zh": "爷爷需要休息。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "需要|xu1 yao4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "ye2 ye5/xu1 yao4/xiu1 xi5 .",
+      "de": "Opa braucht Ruhe."
+    },
+    {
+      "id": "h3-l15-s02",
+      "zh": "你应该多喝水。",
+      "words": [
+        "你|ni3",
+        "应该|ying1 gai1",
+        "多|duo1",
+        "喝|he1",
+        "水|shui3"
+      ],
+      "spoken": "ni3/ying1 gai1/duo1/he1/shui3 .",
+      "de": "Du solltest viel trinken."
+    },
+    {
+      "id": "h3-l15-s03",
+      "zh": "爷爷得在医院住几天。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "得|dei3",
+        "在|zai4",
+        "医院|yi1 yuan4",
+        "住|zhu4",
+        "几|ji3",
+        "天|tian1"
+      ],
+      "spoken": "ye2 ye5/dei3/zai4/yi1 yuan4/zhu4/ji3/tian1 .",
+      "de": "Opa muss ein paar Tage im Krankenhaus bleiben."
+    },
+    {
+      "id": "h3-l15-s04",
+      "zh": "医生说爷爷需要吃药。",
+      "words": [
+        "医生|yi1 sheng1",
+        "说|shuo1",
+        "爷爷|ye2 ye5",
+        "需要|xu1 yao4",
+        "吃|chi1",
+        "药|yao4"
+      ],
+      "spoken": "yi1 sheng1/shuo1/ye2 ye5/xu1 yao4/chi1/yao4 .",
+      "de": "Der Arzt sagt, Opa muss Medikamente nehmen."
+    },
+    {
+      "id": "h3-l15-s05",
+      "zh": "你需要什么？",
+      "words": [
+        "你|ni3",
+        "需要|xu1 yao4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/xu1 yao4/shen2 me5 ?",
+      "de": "Was brauchst du?"
+    },
+    {
+      "id": "h3-l15-s06",
+      "zh": "我们应该怎么做？",
+      "words": [
+        "我们|wo3 men5",
+        "应该|ying1 gai1",
+        "怎么|zen3 me5",
+        "做|zuo4"
+      ],
+      "spoken": "wo3 men5/ying1 gai1/zen3 me5/zuo4 ?",
+      "de": "Wie sollen wir es machen?"
+    },
+    {
+      "id": "h3-l15-s07",
+      "zh": "从这儿去医院需要多长时间？",
+      "words": [
+        "从|cong2",
+        "这儿|zhe4 r5",
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "需要|xu1 yao4",
+        "多|duo1",
+        "长|chang2",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "cong2/zhe4 r5/qu4/yi1 yuan4/xu1 yao4/duo1/chang2/shi2 jian1 ?",
+      "de": "Wie lange braucht man von hier zum Krankenhaus?"
+    },
+    {
+      "id": "h3-l15-s08",
+      "zh": "我们得快一点儿。",
+      "words": [
+        "我们|wo3 men5",
+        "得|dei3",
+        "快|kuai4",
+        "一点儿|yi4 dian3 r5"
+      ],
+      "spoken": "wo3 men5/dei3/kuai4/yi4 dian3 r5 .",
+      "de": "Wir müssen uns beeilen."
+    },
+    {
+      "id": "h3-l15-s09",
+      "zh": "爷爷平时身体很健康。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "平时|ping2 shi2",
+        "身体|shen1 ti3",
+        "很|hen3",
+        "健康|jian4 kang1"
+      ],
+      "spoken": "ye2 ye5/ping2 shi2/shen1 ti2/hen3/jian4 kang1 .",
+      "de": "Normalerweise ist Opa gesund.",
+      "alt": [
+        "平时爷爷身体很健康。"
+      ]
+    },
+    {
+      "id": "h3-l15-s10",
+      "zh": "运动对健康很好。",
+      "words": [
+        "运动|yun4 dong4",
+        "对|dui4",
+        "健康|jian4 kang1",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "yun4 dong4/dui4/jian4 kang1/hen2/hao3 .",
+      "de": "Sport ist gut für die Gesundheit."
+    },
+    {
+      "id": "h3-l15-s11",
+      "zh": "你最好在家休息两天。",
+      "words": [
+        "你|ni3",
+        "最好|zui4 hao3",
+        "在|zai4",
+        "家|jia1",
+        "休息|xiu1 xi5",
+        "两|liang3",
+        "天|tian1"
+      ],
+      "spoken": "ni3/zui4 hao3/zai4/jia1/xiu1 xi5/liang3/tian1 .",
+      "de": "Am besten ruhst du dich zwei Tage zu Hause aus."
+    },
+    {
+      "id": "h3-l15-s12",
+      "zh": "爷爷最好别喝咖啡。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "最好|zui4 hao3",
+        "别|bie2",
+        "喝|he1",
+        "咖啡|ka1 fei1"
+      ],
+      "spoken": "ye2 ye5/zui4 hao3/bie2/he1/ka1 fei1 .",
+      "de": "Opa trinkt besser keinen Kaffee."
+    },
+    {
+      "id": "h3-l15-s13",
+      "zh": "晚上最好早一点儿睡觉。",
+      "words": [
+        "晚上|wan3 shang5",
+        "最好|zui4 hao3",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "睡觉|shui4 jiao4"
+      ],
+      "spoken": "wan3 shang5/zui4 hao2/zao3/yi4 dian3 r5/shui4 jiao4 .",
+      "de": "Abends geht man am besten etwas früher schlafen."
+    },
+    {
+      "id": "h3-l15-s14",
+      "zh": "我希望爷爷身体健康。",
+      "words": [
+        "我|wo3",
+        "希望|xi1 wang4",
+        "爷爷|ye2 ye5",
+        "身体|shen1 ti3",
+        "健康|jian4 kang1"
+      ],
+      "spoken": "wo3/xi1 wang4/ye2 ye5/shen1 ti3/jian4 kang1 .",
+      "de": "Ich hoffe, dass Opa gesund bleibt."
+    },
+    {
+      "id": "h3-l15-s15",
+      "zh": "你最好去看看医生。",
+      "words": [
+        "你|ni3",
+        "最好|zui4 hao3",
+        "去|qu4",
+        "看看|kan4 kan5",
+        "医生|yi1 sheng1"
+      ],
+      "spoken": "ni3/zui4 hao3/qu4/kan4 kan5/yi1 sheng1 .",
+      "de": "Geh am besten mal zum Arzt."
+    },
+    {
+      "id": "h3-l15-v01",
+      "zh": "你应该多休息。",
+      "words": [
+        "你|ni3",
+        "应该|ying1 gai1",
+        "多|duo1",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "ni3/ying1 gai1/duo1/xiu1 xi5 .",
+      "de": "Du solltest dich viel ausruhen.",
+      "of": "h3-l15-s02"
+    },
+    {
+      "id": "h3-l15-v02",
+      "zh": "你最好在家休息一天。",
+      "words": [
+        "你|ni3",
+        "最好|zui4 hao3",
+        "在|zai4",
+        "家|jia1",
+        "休息|xiu1 xi5",
+        "一|yi1",
+        "天|tian1"
+      ],
+      "spoken": "ni3/zui4 hao3/zai4/jia1/xiu1 xi5/yi4/tian1 .",
+      "de": "Am besten ruhst du dich einen Tag zu Hause aus.",
+      "of": "h3-l15-s11"
+    },
+    {
+      "id": "h3-l15-v03",
+      "zh": "爷爷最好别喝茶。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "最好|zui4 hao3",
+        "别|bie2",
+        "喝|he1",
+        "茶|cha2"
+      ],
+      "spoken": "ye2 ye5/zui4 hao3/bie2/he1/cha2 .",
+      "de": "Opa trinkt besser keinen Tee.",
+      "of": "h3-l15-s12"
+    },
+    {
+      "id": "h3-l15-s16",
+      "zh": "你一定很累吧？",
+      "words": [
+        "你|ni3",
+        "一定|yi2 ding4",
+        "很|hen3",
+        "累|lei4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/yi2 ding4/hen3/lei4/ba5 ?",
+      "de": "Du bist bestimmt sehr müde, oder?"
+    },
+    {
+      "id": "h3-l15-s17",
+      "zh": "爷爷一定要吃药。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "一定|yi2 ding4",
+        "要|yao4",
+        "吃|chi1",
+        "药|yao4"
+      ],
+      "spoken": "ye2 ye5/yi2 ding4/yao4/chi1/yao4 .",
+      "de": "Opa muss unbedingt seine Medikamente nehmen."
+    },
+    {
+      "id": "h3-l15-s18",
+      "zh": "我明天一定来看你。",
+      "words": [
+        "我|wo3",
+        "明天|ming2 tian1",
+        "一定|yi2 ding4",
+        "来|lai2",
+        "看|kan4",
+        "你|ni3"
+      ],
+      "spoken": "wo3/ming2 tian1/yi2 ding4/lai2/kan4/ni3 .",
+      "de": "Morgen komme ich dich ganz bestimmt besuchen.",
+      "alt": [
+        "明天我一定来看你。"
+      ]
+    },
+    {
+      "id": "h3-l15-s19",
+      "zh": "爷爷好像好多了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "好像|hao3 xiang4",
+        "好|hao3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/hao3 xiang4/hao3/duo1/le5 .",
+      "de": "Opa scheint es viel besser zu gehen."
+    },
+    {
+      "id": "h3-l15-s20",
+      "zh": "我明天不一定有时间。",
+      "words": [
+        "我|wo3",
+        "明天|ming2 tian1",
+        "不|bu4",
+        "一定|yi2 ding4",
+        "有|you3",
+        "时间|shi2 jian1"
+      ],
+      "spoken": "wo3/ming2 tian1/bu4/yi2 ding4/you3/shi2 jian1 .",
+      "de": "Morgen habe ich vielleicht keine Zeit.",
+      "alt": [
+        "明天我不一定有时间。"
+      ]
+    },
+    {
+      "id": "h3-l15-s21",
+      "zh": "浩然说他一定不迟到。",
+      "words": [
+        "浩然|hao4 ran2",
+        "说|shuo1",
+        "他|ta1",
+        "一定|yi2 ding4",
+        "不|bu4",
+        "迟到|chi2 dao4"
+      ],
+      "spoken": "hao4 ran2/shuo1/ta1/yi2 ding4/bu4/chi2 dao4 .",
+      "de": "Haoran sagt, er kommt bestimmt nicht zu spät."
+    },
+    {
+      "id": "h3-l15-s22",
+      "zh": "外面好像很热。",
+      "words": [
+        "外面|wai4 mian4",
+        "好像|hao3 xiang4",
+        "很|hen3",
+        "热|re4"
+      ],
+      "spoken": "wai4 mian5/hao3 xiang4/hen3/re4 .",
+      "de": "Draußen scheint es sehr heiß zu sein."
+    },
+    {
+      "id": "h3-l15-v04",
+      "zh": "你一定很忙吧？",
+      "words": [
+        "你|ni3",
+        "一定|yi2 ding4",
+        "很|hen3",
+        "忙|mang2",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/yi2 ding4/hen3/mang2/ba5 ?",
+      "de": "Du hast bestimmt viel zu tun, oder?",
+      "of": "h3-l15-s16"
+    },
+    {
+      "id": "h3-l15-v05",
+      "zh": "他好像好多了。",
+      "words": [
+        "他|ta1",
+        "好像|hao3 xiang4",
+        "好|hao3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "ta1/hao3 xiang4/hao3/duo1/le5 .",
+      "de": "Ihm scheint es viel besser zu gehen.",
+      "of": "h3-l15-s19"
+    },
+    {
+      "id": "h3-l15-s23",
+      "zh": "你愿意帮我吗？",
+      "words": [
+        "你|ni3",
+        "愿意|yuan4 yi4",
+        "帮|bang1",
+        "我|wo3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/yuan4 yi4/bang1/wo3/ma5 ?",
+      "de": "Würdest du mir helfen?"
+    },
+    {
+      "id": "h3-l15-s24",
+      "zh": "我很愿意帮你。",
+      "words": [
+        "我|wo3",
+        "很|hen3",
+        "愿意|yuan4 yi4",
+        "帮|bang1",
+        "你|ni3"
+      ],
+      "spoken": "wo2/hen3/yuan4 yi4/bang1/ni3 .",
+      "de": "Ich helfe dir sehr gern."
+    },
+    {
+      "id": "h3-l15-s25",
+      "zh": "爷爷不愿意吃药。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "不|bu4",
+        "愿意|yuan4 yi4",
+        "吃|chi1",
+        "药|yao4"
+      ],
+      "spoken": "ye2 ye5/bu2/yuan4 yi4/chi1/yao4 .",
+      "de": "Opa will seine Medikamente nicht nehmen."
+    },
+    {
+      "id": "h3-l15-s26",
+      "zh": "欣怡愿意每天来医院。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "愿意|yuan4 yi4",
+        "每|mei3",
+        "天|tian1",
+        "来|lai2",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "xin1 yi2/yuan4 yi4/mei3/tian1/lai2/yi1 yuan4 .",
+      "de": "Xinyi ist bereit, jeden Tag ins Krankenhaus zu kommen."
+    },
+    {
+      "id": "h3-l15-s27",
+      "zh": "你愿意跟我一起去吗？",
+      "words": [
+        "你|ni3",
+        "愿意|yuan4 yi4",
+        "跟|gen1",
+        "我|wo3",
+        "一起|yi4 qi3",
+        "去|qu4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/yuan4 yi4/gen1/wo3/yi4 qi3/qu4/ma5 ?",
+      "de": "Würdest du mit mir hingehen?"
+    },
+    {
+      "id": "h3-l15-s28",
+      "zh": "他不愿意说。",
+      "words": [
+        "他|ta1",
+        "不|bu4",
+        "愿意|yuan4 yi4",
+        "说|shuo1"
+      ],
+      "spoken": "ta1/bu2/yuan4 yi4/shuo1 .",
+      "de": "Er will es nicht sagen."
+    },
+    {
+      "id": "h3-l15-v06",
+      "zh": "爷爷不愿意喝水。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "不|bu4",
+        "愿意|yuan4 yi4",
+        "喝|he1",
+        "水|shui3"
+      ],
+      "spoken": "ye2 ye5/bu2/yuan4 yi4/he1/shui3 .",
+      "de": "Opa will nichts trinken.",
+      "of": "h3-l15-s25"
+    },
+    {
+      "id": "h3-l15-v07",
+      "zh": "你愿意帮他吗？",
+      "words": [
+        "你|ni3",
+        "愿意|yuan4 yi4",
+        "帮|bang1",
+        "他|ta1",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/yuan4 yi4/bang1/ta1/ma5 ?",
+      "de": "Würdest du ihm helfen?",
+      "of": "h3-l15-s23"
+    },
+    {
+      "id": "h3-l15-v08",
+      "zh": "病人需要休息。",
+      "words": [
+        "病人|bing4 ren2",
+        "需要|xu1 yao4",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "bing4 ren2/xu1 yao4/xiu1 xi5 .",
+      "de": "Kranke brauchen Ruhe.",
+      "of": "h3-l15-s01"
+    },
+    {
+      "id": "h3-l15-s29",
+      "zh": "吃饭以前，爷爷得吃药。",
+      "words": [
+        "吃|chi1",
+        "饭|fan4",
+        "以前|yi3 qian2",
+        "爷爷|ye2 ye5",
+        "得|dei3",
+        "吃|chi1",
+        "药|yao4"
+      ],
+      "spoken": "chi1/fan4/yi3 qian2 , ye2 ye5/dei3/chi1/yao4 .",
+      "de": "Vor dem Essen muss Opa seine Medikamente nehmen.",
+      "alt": [
+        "爷爷吃饭以前得吃药。"
+      ]
+    },
+    {
+      "id": "h3-l15-s30",
+      "zh": "睡觉前别忘了吃药。",
+      "words": [
+        "睡觉|shui4 jiao4",
+        "前|qian2",
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "吃|chi1",
+        "药|yao4"
+      ],
+      "spoken": "shui4 jiao4/qian2/bie2/wang4/le5/chi1/yao4 .",
+      "de": "Vergiss vor dem Schlafen nicht, deine Medikamente zu nehmen."
+    },
+    {
+      "id": "h3-l15-s31",
+      "zh": "下班以后，保罗来看爷爷。",
+      "words": [
+        "下班|xia4 ban1",
+        "以后|yi3 hou4",
+        "保罗|bao3 luo2",
+        "来|lai2",
+        "看|kan4",
+        "爷爷|ye2 ye5"
+      ],
+      "spoken": "xia4 ban1/yi3 hou4 , bao3 luo2/lai2/kan4/ye2 ye5 .",
+      "de": "Nach der Arbeit besucht Paul Opa.",
+      "alt": [
+        "保罗下班以后来看爷爷。"
+      ]
+    },
+    {
+      "id": "h3-l15-s32",
+      "zh": "爷爷以前很少生病。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "以前|yi3 qian2",
+        "很|hen3",
+        "少|shao3",
+        "生病|sheng1 bing4"
+      ],
+      "spoken": "ye2 ye5/yi3 qian2/hen2/shao3/sheng1 bing4 .",
+      "de": "Früher war Opa selten krank.",
+      "alt": [
+        "以前爷爷很少生病。"
+      ]
+    },
+    {
+      "id": "h3-l15-s33",
+      "zh": "以后别喝那么多咖啡了。",
+      "words": [
+        "以后|yi3 hou4",
+        "别|bie2",
+        "喝|he1",
+        "那么|na4 me5",
+        "多|duo1",
+        "咖啡|ka1 fei1",
+        "了|le5"
+      ],
+      "spoken": "yi3 hou4/bie2/he1/na4 me5/duo1/ka1 fei1/le5 .",
+      "de": "Trink künftig nicht mehr so viel Kaffee."
+    },
+    {
+      "id": "h3-l15-s34",
+      "zh": "三天以后，爷爷就能回家了。",
+      "words": [
+        "三|san1",
+        "天|tian1",
+        "以后|yi3 hou4",
+        "爷爷|ye2 ye5",
+        "就|jiu4",
+        "能|neng2",
+        "回|hui2",
+        "家|jia1",
+        "了|le5"
+      ],
+      "spoken": "san1/tian1/yi3 hou4 , ye2 ye5/jiu4/neng2/hui2/jia1/le5 .",
+      "de": "In drei Tagen darf Opa schon nach Hause.",
+      "alt": [
+        "爷爷三天以后就能回家了。"
+      ]
+    },
+    {
+      "id": "h3-l15-s35",
+      "zh": "你以前来过这儿吗？",
+      "words": [
+        "你|ni3",
+        "以前|yi3 qian2",
+        "来|lai2",
+        "过|guo5",
+        "这儿|zhe4 r5",
+        "吗|ma5"
+      ],
+      "spoken": "ni2/yi3 qian2/lai2/guo5/zhe4 r5/ma5 ?",
+      "de": "Warst du früher schon einmal hier?",
+      "alt": [
+        "以前你来过这儿吗？"
+      ]
+    },
+    {
+      "id": "h3-l15-s36",
+      "zh": "一个星期以后再来检查。",
+      "words": [
+        "一|yi1",
+        "个|ge4",
+        "星期|xing1 qi1",
+        "以后|yi3 hou4",
+        "再|zai4",
+        "来|lai2",
+        "检查|jian3 cha2"
+      ],
+      "spoken": "yi2/ge5/xing1 qi1/yi3 hou4/zai4/lai2/jian3 cha2 .",
+      "de": "Komm in einer Woche zur Kontrolle wieder."
+    },
+    {
+      "id": "h3-l15-s37",
+      "zh": "保罗说爷爷需要多休息。",
+      "words": [
+        "保罗|bao3 luo2",
+        "说|shuo1",
+        "爷爷|ye2 ye5",
+        "需要|xu1 yao4",
+        "多|duo1",
+        "休息|xiu1 xi5"
+      ],
+      "spoken": "bao3 luo2/shuo1/ye2 ye5/xu1 yao4/duo1/xiu1 xi5 .",
+      "de": "Paul sagt, Opa braucht viel Ruhe."
+    },
+    {
+      "id": "h3-l15-s38",
+      "zh": "吃药以后，爷爷最好睡一会儿。",
+      "words": [
+        "吃|chi1",
+        "药|yao4",
+        "以后|yi3 hou4",
+        "爷爷|ye2 ye5",
+        "最好|zui4 hao3",
+        "睡|shui4",
+        "一会儿|yi2 hui4 r5"
+      ],
+      "spoken": "chi1/yao4/yi3 hou4 , ye2 ye5/zui4 hao3/shui4/yi2 hui4 r5 .",
+      "de": "Nach den Medikamenten schläft Opa am besten ein bisschen.",
+      "alt": [
+        "爷爷吃药以后最好睡一会儿。"
+      ]
+    },
+    {
+      "id": "h3-l15-s39",
+      "zh": "你应该早一点儿告诉我。",
+      "words": [
+        "你|ni3",
+        "应该|ying1 gai1",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "告诉|gao4 su5",
+        "我|wo3"
+      ],
+      "spoken": "ni3/ying1 gai1/zao3/yi4 dian3 r5/gao4 su5/wo3 .",
+      "de": "Du hättest es mir früher sagen sollen."
+    },
+    {
+      "id": "h3-l15-s40",
+      "zh": "爷爷愿意在医院住吗？",
+      "words": [
+        "爷爷|ye2 ye5",
+        "愿意|yuan4 yi4",
+        "在|zai4",
+        "医院|yi1 yuan4",
+        "住|zhu4",
+        "吗|ma5"
+      ],
+      "spoken": "ye2 ye5/yuan4 yi4/zai4/yi1 yuan4/zhu4/ma5 ?",
+      "de": "Ist Opa bereit, im Krankenhaus zu bleiben?"
+    },
+    {
+      "id": "h3-l15-s41",
+      "zh": "你需要我帮你吗？",
+      "words": [
+        "你|ni3",
+        "需要|xu1 yao4",
+        "我|wo3",
+        "帮|bang1",
+        "你|ni3",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/xu1 yao4/wo3/bang1/ni3/ma5 ?",
+      "de": "Brauchst du meine Hilfe?"
+    },
+    {
+      "id": "h3-l15-v09",
+      "zh": "奶奶以前很少生病。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "以前|yi3 qian2",
+        "很|hen3",
+        "少|shao3",
+        "生病|sheng1 bing4"
+      ],
+      "spoken": "nai3 nai5/yi3 qian2/hen2/shao3/sheng1 bing4 .",
+      "de": "Früher war Oma selten krank.",
+      "alt": [
+        "以前奶奶很少生病。"
+      ],
+      "of": "h3-l15-s32"
+    },
+    {
+      "id": "h3-l15-v10",
+      "zh": "睡觉前别忘了喝水。",
+      "words": [
+        "睡觉|shui4 jiao4",
+        "前|qian2",
+        "别|bie2",
+        "忘|wang4",
+        "了|le5",
+        "喝|he1",
+        "水|shui3"
+      ],
+      "spoken": "shui4 jiao4/qian2/bie2/wang4/le5/he1/shui3 .",
+      "de": "Vergiss vor dem Schlafen nicht, Wasser zu trinken.",
+      "of": "h3-l15-s30"
+    },
+    {
+      "id": "h3-l16-s01",
+      "zh": "我们给爷爷买了一些香蕉。",
+      "words": [
+        "我们|wo3 men5",
+        "给|gei3",
+        "爷爷|ye2 ye5",
+        "买|mai3",
+        "了|le5",
+        "一些|yi4 xie1",
+        "香蕉|xiang1 jiao1"
+      ],
+      "spoken": "wo3 men5/gei3/ye2 ye5/mai3/le5/yi4 xie1/xiang1 jiao1 .",
+      "de": "Wir haben Opa ein paar Bananen gekauft."
+    },
+    {
+      "id": "h3-l16-s02",
+      "zh": "这些水果很新鲜。",
+      "words": [
+        "这些|zhe4 xie1",
+        "水果|shui3 guo3",
+        "很|hen3",
+        "新鲜|xin1 xian1"
+      ],
+      "spoken": "zhe4 xie1/shui2 guo2/hen3/xin1 xian1 .",
+      "de": "Dieses Obst ist sehr frisch."
+    },
+    {
+      "id": "h3-l16-s03",
+      "zh": "爷爷喜欢吃香蕉。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "喜欢|xi3 huan5",
+        "吃|chi1",
+        "香蕉|xiang1 jiao1"
+      ],
+      "spoken": "ye2 ye5/xi3 huan5/chi1/xiang1 jiao1 .",
+      "de": "Opa isst gern Bananen."
+    },
+    {
+      "id": "h3-l16-s04",
+      "zh": "新鲜的水果对身体很好。",
+      "words": [
+        "新鲜|xin1 xian1",
+        "的|de5",
+        "水果|shui3 guo3",
+        "对|dui4",
+        "身体|shen1 ti3",
+        "很|hen3",
+        "好|hao3"
+      ],
+      "spoken": "xin1 xian1/de5/shui2 guo3/dui4/shen1 ti2/hen2/hao3 .",
+      "de": "Frisches Obst ist gut für den Körper."
+    },
+    {
+      "id": "h3-l16-s05",
+      "zh": "香蕉怎么卖？",
+      "words": [
+        "香蕉|xiang1 jiao1",
+        "怎么|zen3 me5",
+        "卖|mai4"
+      ],
+      "spoken": "xiang1 jiao1/zen3 me5/mai4 ?",
+      "de": "Was kosten die Bananen?"
+    },
+    {
+      "id": "h3-l16-s06",
+      "zh": "这些苹果不太新鲜。",
+      "words": [
+        "这些|zhe4 xie1",
+        "苹果|ping2 guo3",
+        "不|bu4",
+        "太|tai4",
+        "新鲜|xin1 xian1"
+      ],
+      "spoken": "zhe4 xie1/ping2 guo3/bu2/tai4/xin1 xian1 .",
+      "de": "Diese Äpfel sind nicht ganz frisch."
+    },
+    {
+      "id": "h3-l16-s07",
+      "zh": "浩然买的香蕉很好吃。",
+      "words": [
+        "浩然|hao4 ran2",
+        "买|mai3",
+        "的|de5",
+        "香蕉|xiang1 jiao1",
+        "很|hen3",
+        "好吃|hao3 chi1"
+      ],
+      "spoken": "hao4 ran2/mai3/de5/xiang1 jiao1/hen2/hao3 chi1 .",
+      "de": "Die Bananen, die Haoran gekauft hat, sind sehr lecker."
+    },
+    {
+      "id": "h3-l16-v01",
+      "zh": "我们给爷爷买了一些苹果。",
+      "words": [
+        "我们|wo3 men5",
+        "给|gei3",
+        "爷爷|ye2 ye5",
+        "买|mai3",
+        "了|le5",
+        "一些|yi4 xie1",
+        "苹果|ping2 guo3"
+      ],
+      "spoken": "wo3 men5/gei3/ye2 ye5/mai3/le5/yi4 xie1/ping2 guo3 .",
+      "de": "Wir haben Opa ein paar Äpfel gekauft.",
+      "of": "h3-l16-s01"
+    },
+    {
+      "id": "h3-l16-v02",
+      "zh": "这些香蕉很新鲜。",
+      "words": [
+        "这些|zhe4 xie1",
+        "香蕉|xiang1 jiao1",
+        "很|hen3",
+        "新鲜|xin1 xian1"
+      ],
+      "spoken": "zhe4 xie1/xiang1 jiao1/hen3/xin1 xian1 .",
+      "de": "Diese Bananen sind sehr frisch.",
+      "of": "h3-l16-s02"
+    },
+    {
+      "id": "h3-l16-s08",
+      "zh": "照顾老人很累。",
+      "words": [
+        "照顾|zhao4 gu4",
+        "老人|lao3 ren2",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "zhao4 gu4/lao3 ren2/hen3/lei4 .",
+      "de": "Alte Menschen zu pflegen ist anstrengend."
+    },
+    {
+      "id": "h3-l16-s09",
+      "zh": "身体健康最重要。",
+      "words": [
+        "身体|shen1 ti3",
+        "健康|jian4 kang1",
+        "最|zui4",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "shen1 ti3/jian4 kang1/zui4/zhong4 yao4 .",
+      "de": "Gesund zu sein ist das Wichtigste."
+    },
+    {
+      "id": "h3-l16-s10",
+      "zh": "奶奶每天照顾爷爷。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "每|mei3",
+        "天|tian1",
+        "照顾|zhao4 gu4",
+        "爷爷|ye2 ye5"
+      ],
+      "spoken": "nai3 nai5/mei3/tian1/zhao4 gu4/ye2 ye5 .",
+      "de": "Oma pflegt Opa jeden Tag.",
+      "alt": [
+        "每天奶奶照顾爷爷。"
+      ]
+    },
+    {
+      "id": "h3-l16-s11",
+      "zh": "谢谢你们的关心！",
+      "words": [
+        "谢谢|xie4 xie5",
+        "你们|ni3 men5",
+        "的|de5",
+        "关心|guan1 xin1"
+      ],
+      "spoken": "xie4 xie5/ni3 men5/de5/guan1 xin1 !",
+      "de": "Danke, dass ihr an mich denkt!"
+    },
+    {
+      "id": "h3-l16-s12",
+      "zh": "关心别人很重要。",
+      "words": [
+        "关心|guan1 xin1",
+        "别人|bie2 ren2",
+        "很|hen3",
+        "重要|zhong4 yao4"
+      ],
+      "spoken": "guan1 xin1/bie2 ren2/hen3/zhong4 yao4 .",
+      "de": "Es ist wichtig, an andere zu denken."
+    },
+    {
+      "id": "h3-l16-s13",
+      "zh": "多休息比较好。",
+      "words": [
+        "多|duo1",
+        "休息|xiu1 xi5",
+        "比较|bi3 jiao4",
+        "好|hao3"
+      ],
+      "spoken": "duo1/xiu1 xi5/bi3 jiao4/hao3 .",
+      "de": "Es ist besser, sich viel auszuruhen."
+    },
+    {
+      "id": "h3-l16-s14",
+      "zh": "很多老人在公园里跳舞。",
+      "words": [
+        "很|hen3",
+        "多|duo1",
+        "老人|lao3 ren2",
+        "在|zai4",
+        "公园|gong1 yuan2",
+        "里|li3",
+        "跳舞|tiao4 wu3"
+      ],
+      "spoken": "hen3/duo1/lao3 ren2/zai4/gong1 yuan2/li5/tiao4 wu3 .",
+      "de": "Viele alte Leute tanzen im Park."
+    },
+    {
+      "id": "h3-l16-s15",
+      "zh": "欣怡很会照顾人。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "很|hen3",
+        "会|hui4",
+        "照顾|zhao4 gu4",
+        "人|ren2"
+      ],
+      "spoken": "xin1 yi2/hen3/hui4/zhao4 gu4/ren2 .",
+      "de": "Xinyi kann sich gut um andere kümmern."
+    },
+    {
+      "id": "h3-l16-s16",
+      "zh": "放心吧，我们每天都来。",
+      "words": [
+        "放心|fang4 xin1",
+        "吧|ba5",
+        "我们|wo3 men5",
+        "每|mei3",
+        "天|tian1",
+        "都|dou1",
+        "来|lai2"
+      ],
+      "spoken": "fang4 xin1/ba5 , wo3 men5/mei3/tian1/dou1/lai2 .",
+      "de": "Keine Sorge, wir kommen jeden Tag.",
+      "alt": [
+        "放心吧，每天我们都来。"
+      ]
+    },
+    {
+      "id": "h3-l16-s17",
+      "zh": "看到大家，爷爷心里很高兴。",
+      "words": [
+        "看|kan4",
+        "到|dao4",
+        "大家|da4 jia1",
+        "爷爷|ye2 ye5",
+        "心里|xin1 li3",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "kan4/dao4/da4 jia1 , ye2 ye5/xin1 li2/hen3/gao1 xing4 .",
+      "de": "Opa freut sich sehr, alle zu sehen."
+    },
+    {
+      "id": "h3-l16-s18",
+      "zh": "爷爷让大家放心。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "让|rang4",
+        "大家|da4 jia1",
+        "放心|fang4 xin1"
+      ],
+      "spoken": "ye2 ye5/rang4/da4 jia1/fang4 xin1 .",
+      "de": "Opa sagt allen, sie sollen sich keine Sorgen machen."
+    },
+    {
+      "id": "h3-l16-s19",
+      "zh": "我们下午三点去看爷爷。",
+      "words": [
+        "我们|wo3 men5",
+        "下午|xia4 wu3",
+        "三|san1",
+        "点|dian3",
+        "去|qu4",
+        "看|kan4",
+        "爷爷|ye2 ye5"
+      ],
+      "spoken": "wo3 men5/xia4 wu3/san1/dian3/qu4/kan4/ye2 ye5 .",
+      "de": "Wir besuchen Opa um drei Uhr nachmittags.",
+      "alt": [
+        "下午三点我们去看爷爷。",
+        "下午我们三点去看爷爷。"
+      ]
+    },
+    {
+      "id": "h3-l16-s20",
+      "zh": "我心里也很担心。",
+      "words": [
+        "我|wo3",
+        "心里|xin1 li3",
+        "也|ye3",
+        "很|hen3",
+        "担心|dan1 xin1"
+      ],
+      "spoken": "wo3/xin1 li2/ye2/hen3/dan1 xin1 .",
+      "de": "Im Stillen mache ich mir auch große Sorgen."
+    },
+    {
+      "id": "h3-l16-s21",
+      "zh": "苹果是很好的礼物。",
+      "words": [
+        "苹果|ping2 guo3",
+        "是|shi4",
+        "很|hen3",
+        "好|hao3",
+        "的|de5",
+        "礼物|li3 wu4"
+      ],
+      "spoken": "ping2 guo3/shi4/hen2/hao3/de5/li3 wu4 .",
+      "de": "Äpfel sind ein gutes Geschenk."
+    },
+    {
+      "id": "h3-l16-s22",
+      "zh": "你心里怎么想？",
+      "words": [
+        "你|ni3",
+        "心里|xin1 li3",
+        "怎么|zen3 me5",
+        "想|xiang3"
+      ],
+      "spoken": "ni3/xin1 li2/zen3 me5/xiang3 ?",
+      "de": "Was denkst du wirklich?"
+    },
+    {
+      "id": "h3-l16-v03",
+      "zh": "照顾病人很累。",
+      "words": [
+        "照顾|zhao4 gu4",
+        "病人|bing4 ren2",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "zhao4 gu4/bing4 ren2/hen3/lei4 .",
+      "de": "Kranke zu pflegen ist anstrengend.",
+      "of": "h3-l16-s08"
+    },
+    {
+      "id": "h3-l16-v04",
+      "zh": "放心吧，我们明天再来。",
+      "words": [
+        "放心|fang4 xin1",
+        "吧|ba5",
+        "我们|wo3 men5",
+        "明天|ming2 tian1",
+        "再|zai4",
+        "来|lai2"
+      ],
+      "spoken": "fang4 xin1/ba5 , wo3 men5/ming2 tian1/zai4/lai2 .",
+      "de": "Keine Sorge, wir kommen morgen wieder.",
+      "alt": [
+        "放心吧，明天我们再来。"
+      ],
+      "of": "h3-l16-s16"
+    },
+    {
+      "id": "h3-l16-s23",
+      "zh": "虽然爷爷好多了，可是他还得住院。",
+      "words": [
+        "虽然|sui1 ran2",
+        "爷爷|ye2 ye5",
+        "好|hao3",
+        "多|duo1",
+        "了|le5",
+        "可是|ke3 shi4",
+        "他|ta1",
+        "还|hai2",
+        "得|dei3",
+        "住院|zhu4 yuan4"
+      ],
+      "spoken": "sui1 ran2/ye2 ye5/hao3/duo1/le5 , ke3 shi4/ta1/hai2/dei3/zhu4 yuan4 .",
+      "de": "Obwohl es Opa viel besser geht, muss er noch im Krankenhaus bleiben."
+    },
+    {
+      "id": "h3-l16-s24",
+      "zh": "爷爷想回家，可是医生不同意。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "想|xiang3",
+        "回|hui2",
+        "家|jia1",
+        "可是|ke3 shi4",
+        "医生|yi1 sheng1",
+        "不|bu4",
+        "同意|tong2 yi4"
+      ],
+      "spoken": "ye2 ye5/xiang3/hui2/jia1 , ke3 shi4/yi1 sheng1/bu4/tong2 yi4 .",
+      "de": "Opa will nach Hause, aber der Arzt ist dagegen."
+    },
+    {
+      "id": "h3-l16-s25",
+      "zh": "房间虽然不大，可是很干净。",
+      "words": [
+        "房间|fang2 jian1",
+        "虽然|sui1 ran2",
+        "不|bu4",
+        "大|da4",
+        "可是|ke3 shi4",
+        "很|hen3",
+        "干净|gan1 jing4"
+      ],
+      "spoken": "fang2 jian1/sui1 ran2/bu2/da4 , ke3 shi4/hen3/gan1 jing4 .",
+      "de": "Das Zimmer ist zwar nicht groß, aber sehr sauber."
+    },
+    {
+      "id": "h3-l16-s26",
+      "zh": "爷爷的声音很小。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "的|de5",
+        "声音|sheng1 yin1",
+        "很|hen3",
+        "小|xiao3"
+      ],
+      "spoken": "ye2 ye5/de5/sheng1 yin1/hen2/xiao3 .",
+      "de": "Opas Stimme ist sehr leise."
+    },
+    {
+      "id": "h3-l16-s27",
+      "zh": "欣怡一直在爷爷身边。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "一直|yi4 zhi2",
+        "在|zai4",
+        "爷爷|ye2 ye5",
+        "身边|shen1 bian1"
+      ],
+      "spoken": "xin1 yi2/yi4 zhi2/zai4/ye2 ye5/shen1 bian1 .",
+      "de": "Xinyi ist die ganze Zeit bei Opa."
+    },
+    {
+      "id": "h3-l16-s28",
+      "zh": "外面的声音太大了。",
+      "words": [
+        "外面|wai4 mian4",
+        "的|de5",
+        "声音|sheng1 yin1",
+        "太|tai4",
+        "大|da4",
+        "了|le5"
+      ],
+      "spoken": "wai4 mian5/de5/sheng1 yin1/tai4/da4/le5 .",
+      "de": "Draußen ist es zu laut."
+    },
+    {
+      "id": "h3-l16-s29",
+      "zh": "你身边有药吗？",
+      "words": [
+        "你|ni3",
+        "身边|shen1 bian1",
+        "有|you3",
+        "药|yao4",
+        "吗|ma5"
+      ],
+      "spoken": "ni3/shen1 bian1/you3/yao4/ma5 ?",
+      "de": "Hast du Medikamente bei dir?"
+    },
+    {
+      "id": "h3-l16-s30",
+      "zh": "我想早一点儿来，可是路上车太多了。",
+      "words": [
+        "我|wo3",
+        "想|xiang3",
+        "早|zao3",
+        "一点儿|yi4 dian3 r5",
+        "来|lai2",
+        "可是|ke3 shi4",
+        "路上|lu4 shang5",
+        "车|che1",
+        "太|tai4",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "wo2/xiang2/zao3/yi4 dian3 r5/lai2 , ke3 shi4/lu4 shang5/che1/tai4/duo1/le5 .",
+      "de": "Ich wollte früher kommen, aber unterwegs war zu viel Verkehr."
+    },
+    {
+      "id": "h3-l16-s31",
+      "zh": "爷爷虽然很累，可是心里很高兴。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "虽然|sui1 ran2",
+        "很|hen3",
+        "累|lei4",
+        "可是|ke3 shi4",
+        "心里|xin1 li3",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "ye2 ye5/sui1 ran2/hen3/lei4 , ke3 shi4/xin1 li2/hen3/gao1 xing4 .",
+      "de": "Opa ist zwar sehr müde, aber innerlich sehr froh."
+    },
+    {
+      "id": "h3-l16-s32",
+      "zh": "我们应该多关心老人。",
+      "words": [
+        "我们|wo3 men5",
+        "应该|ying1 gai1",
+        "多|duo1",
+        "关心|guan1 xin1",
+        "老人|lao3 ren2"
+      ],
+      "spoken": "wo3 men5/ying1 gai1/duo1/guan1 xin1/lao3 ren2 .",
+      "de": "Wir sollten mehr an alte Menschen denken."
+    },
+    {
+      "id": "h3-l16-s33",
+      "zh": "放心，爷爷身边一直有人。",
+      "words": [
+        "放心|fang4 xin1",
+        "爷爷|ye2 ye5",
+        "身边|shen1 bian1",
+        "一直|yi4 zhi2",
+        "有|you3",
+        "人|ren2"
+      ],
+      "spoken": "fang4 xin1 , ye2 ye5/shen1 bian1/yi4 zhi2/you3/ren2 .",
+      "de": "Keine Sorge, es ist immer jemand bei Opa."
+    },
+    {
+      "id": "h3-l16-s34",
+      "zh": "虽然香蕉很好吃，可是爷爷不想吃。",
+      "words": [
+        "虽然|sui1 ran2",
+        "香蕉|xiang1 jiao1",
+        "很|hen3",
+        "好吃|hao3 chi1",
+        "可是|ke3 shi4",
+        "爷爷|ye2 ye5",
+        "不|bu4",
+        "想|xiang3",
+        "吃|chi1"
+      ],
+      "spoken": "sui1 ran2/xiang1 jiao1/hen2/hao3 chi1 , ke3 shi4/ye2 ye5/bu4/xiang3/chi1 .",
+      "de": "Die Bananen sind zwar lecker, aber Opa will keine essen."
+    },
+    {
+      "id": "h3-l16-s35",
+      "zh": "我听到了爷爷的声音。",
+      "words": [
+        "我|wo3",
+        "听|ting1",
+        "到|dao4",
+        "了|le5",
+        "爷爷|ye2 ye5",
+        "的|de5",
+        "声音|sheng1 yin1"
+      ],
+      "spoken": "wo3/ting1/dao4/le5/ye2 ye5/de5/sheng1 yin1 .",
+      "de": "Ich habe Opas Stimme gehört."
+    },
+    {
+      "id": "h3-l16-v05",
+      "zh": "我们下午四点去看爷爷。",
+      "words": [
+        "我们|wo3 men5",
+        "下午|xia4 wu3",
+        "四|si4",
+        "点|dian3",
+        "去|qu4",
+        "看|kan4",
+        "爷爷|ye2 ye5"
+      ],
+      "spoken": "wo3 men5/xia4 wu3/si4/dian3/qu4/kan4/ye2 ye5 .",
+      "de": "Wir besuchen Opa um vier Uhr nachmittags.",
+      "alt": [
+        "下午四点我们去看爷爷。",
+        "下午我们四点去看爷爷。"
+      ],
+      "of": "h3-l16-s19"
+    },
+    {
+      "id": "h3-l16-v06",
+      "zh": "奶奶每天照顾他。",
+      "words": [
+        "奶奶|nai3 nai5",
+        "每|mei3",
+        "天|tian1",
+        "照顾|zhao4 gu4",
+        "他|ta1"
+      ],
+      "spoken": "nai3 nai5/mei3/tian1/zhao4 gu4/ta1 .",
+      "de": "Oma pflegt ihn jeden Tag.",
+      "alt": [
+        "每天奶奶照顾他。"
+      ],
+      "of": "h3-l16-s10"
+    },
+    {
+      "id": "h3-l16-v07",
+      "zh": "爷爷想回家，可是奶奶不同意。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "想|xiang3",
+        "回|hui2",
+        "家|jia1",
+        "可是|ke3 shi4",
+        "奶奶|nai3 nai5",
+        "不|bu4",
+        "同意|tong2 yi4"
+      ],
+      "spoken": "ye2 ye5/xiang3/hui2/jia1 , ke3 shi4/nai3 nai5/bu4/tong2 yi4 .",
+      "de": "Opa will nach Hause, aber Oma ist dagegen.",
+      "of": "h3-l16-s24"
+    },
+    {
+      "id": "h3-l16-v08",
+      "zh": "你的声音很小。",
+      "words": [
+        "你|ni3",
+        "的|de5",
+        "声音|sheng1 yin1",
+        "很|hen3",
+        "小|xiao3"
+      ],
+      "spoken": "ni3/de5/sheng1 yin1/hen2/xiao3 .",
+      "de": "Deine Stimme ist sehr leise.",
+      "of": "h3-l16-s26"
+    },
+    {
+      "id": "h3-l17-s01",
+      "zh": "爷爷今天出院。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "今天|jin1 tian1",
+        "出院|chu1 yuan4"
+      ],
+      "spoken": "ye2 ye5/jin1 tian1/chu1 yuan4 .",
+      "de": "Opa wird heute entlassen.",
+      "alt": [
+        "今天爷爷出院。"
+      ]
+    },
+    {
+      "id": "h3-l17-s02",
+      "zh": "欣怡去医院接爷爷。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "去|qu4",
+        "医院|yi1 yuan4",
+        "接|jie1",
+        "爷爷|ye2 ye5"
+      ],
+      "spoken": "xin1 yi2/qu4/yi1 yuan4/jie1/ye2 ye5 .",
+      "de": "Xinyi holt Opa im Krankenhaus ab."
+    },
+    {
+      "id": "h3-l17-s03",
+      "zh": "爷爷终于出院了！",
+      "words": [
+        "爷爷|ye2 ye5",
+        "终于|zhong1 yu2",
+        "出院|chu1 yuan4",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/zhong1 yu2/chu1 yuan4/le5 !",
+      "de": "Opa ist endlich aus dem Krankenhaus!"
+    },
+    {
+      "id": "h3-l17-s04",
+      "zh": "你接电话吧！",
+      "words": [
+        "你|ni3",
+        "接|jie1",
+        "电话|dian4 hua4",
+        "吧|ba5"
+      ],
+      "spoken": "ni3/jie1/dian4 hua4/ba5 !",
+      "de": "Geh doch ran!"
+    },
+    {
+      "id": "h3-l17-s05",
+      "zh": "我去机场接你。",
+      "words": [
+        "我|wo3",
+        "去|qu4",
+        "机场|ji1 chang3",
+        "接|jie1",
+        "你|ni3"
+      ],
+      "spoken": "wo3/qu4/ji1 chang3/jie1/ni3 .",
+      "de": "Ich hole dich am Flughafen ab."
+    },
+    {
+      "id": "h3-l17-s06",
+      "zh": "浩然终于来了。",
+      "words": [
+        "浩然|hao4 ran2",
+        "终于|zhong1 yu2",
+        "来|lai2",
+        "了|le5"
+      ],
+      "spoken": "hao4 ran2/zhong1 yu2/lai2/le5 .",
+      "de": "Haoran ist endlich da."
+    },
+    {
+      "id": "h3-l17-s07",
+      "zh": "爷爷什么时候出院？",
+      "words": [
+        "爷爷|ye2 ye5",
+        "什么|shen2 me5",
+        "时候|shi2 hou5",
+        "出院|chu1 yuan4"
+      ],
+      "spoken": "ye2 ye5/shen2 me5/shi2 hou5/chu1 yuan4 ?",
+      "de": "Wann wird Opa entlassen?"
+    },
+    {
+      "id": "h3-l17-v01",
+      "zh": "欣怡去学校接弟弟。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "去|qu4",
+        "学校|xue2 xiao4",
+        "接|jie1",
+        "弟弟|di4 di5"
+      ],
+      "spoken": "xin1 yi2/qu4/xue2 xiao4/jie1/di4 di5 .",
+      "de": "Xinyi holt ihren kleinen Bruder von der Schule ab.",
+      "of": "h3-l17-s02"
+    },
+    {
+      "id": "h3-l17-v02",
+      "zh": "爷爷终于回家了！",
+      "words": [
+        "爷爷|ye2 ye5",
+        "终于|zhong1 yu2",
+        "回|hui2",
+        "家|jia1",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/zhong1 yu2/hui2/jia1/le5 !",
+      "de": "Opa ist endlich wieder zu Hause!",
+      "of": "h3-l17-s03"
+    },
+    {
+      "id": "h3-l17-s08",
+      "zh": "爷爷吃了药就好多了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "吃|chi1",
+        "了|le5",
+        "药|yao4",
+        "就|jiu4",
+        "好|hao3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/chi1/le5/yao4/jiu4/hao3/duo1/le5 .",
+      "de": "Nachdem Opa die Medikamente genommen hatte, ging es ihm gleich viel besser."
+    },
+    {
+      "id": "h3-l17-s09",
+      "zh": "我下了班就去接你。",
+      "words": [
+        "我|wo3",
+        "下|xia4|下班",
+        "了|le5",
+        "班|ban1|下班",
+        "就|jiu4",
+        "去|qu4",
+        "接|jie1",
+        "你|ni3"
+      ],
+      "spoken": "wo3/xia4/le5/ban1/jiu4/qu4/jie1/ni3 .",
+      "de": "Gleich nach der Arbeit hole ich dich ab."
+    },
+    {
+      "id": "h3-l17-s10",
+      "zh": "欣怡接了电话就去了医院。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "接|jie1",
+        "了|le5",
+        "电话|dian4 hua4",
+        "就|jiu4",
+        "去|qu4",
+        "了|le5",
+        "医院|yi1 yuan4"
+      ],
+      "spoken": "xin1 yi2/jie1/le5/dian4 hua4/jiu4/qu4/le5/yi1 yuan4 .",
+      "de": "Gleich nach dem Anruf ist Xinyi ins Krankenhaus gefahren."
+    },
+    {
+      "id": "h3-l17-s11",
+      "zh": "爷爷今天很开心。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "今天|jin1 tian1",
+        "很|hen3",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "ye2 ye5/jin1 tian1/hen3/kai1 xin1 .",
+      "de": "Opa ist heute richtig gut gelaunt.",
+      "alt": [
+        "今天爷爷很开心。"
+      ]
+    },
+    {
+      "id": "h3-l17-s12",
+      "zh": "爷爷感到很累。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "感到|gan3 dao4",
+        "很|hen3",
+        "累|lei4"
+      ],
+      "spoken": "ye2 ye5/gan3 dao4/hen3/lei4 .",
+      "de": "Opa fühlt sich sehr müde."
+    },
+    {
+      "id": "h3-l17-s13",
+      "zh": "我们玩得很开心。",
+      "words": [
+        "我们|wo3 men5",
+        "玩|wan2",
+        "得|de5",
+        "很|hen3",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "wo3 men5/wan2/de5/hen3/kai1 xin1 .",
+      "de": "Wir hatten viel Spaß."
+    },
+    {
+      "id": "h3-l17-s14",
+      "zh": "爷爷回了家就想去公园。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "回|hui2",
+        "了|le5",
+        "家|jia1",
+        "就|jiu4",
+        "想|xiang3",
+        "去|qu4",
+        "公园|gong1 yuan2"
+      ],
+      "spoken": "ye2 ye5/hui2/le5/jia1/jiu4/xiang3/qu4/gong1 yuan2 .",
+      "de": "Kaum ist Opa zu Hause, will er schon in den Park."
+    },
+    {
+      "id": "h3-l17-s15",
+      "zh": "大家都感到很高兴。",
+      "words": [
+        "大家|da4 jia1",
+        "都|dou1",
+        "感到|gan3 dao4",
+        "很|hen3",
+        "高兴|gao1 xing4"
+      ],
+      "spoken": "da4 jia1/dou1/gan3 dao4/hen3/gao1 xing4 .",
+      "de": "Alle sind sehr froh."
+    },
+    {
+      "id": "h3-l17-s16",
+      "zh": "爷爷说他不害怕。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "说|shuo1",
+        "他|ta1",
+        "不|bu4",
+        "害怕|hai4 pa4"
+      ],
+      "spoken": "ye2 ye5/shuo1/ta1/bu2/hai4 pa4 .",
+      "de": "Opa sagt, er habe keine Angst."
+    },
+    {
+      "id": "h3-l17-s17",
+      "zh": "别害怕！",
+      "words": [
+        "别|bie2",
+        "害怕|hai4 pa4"
+      ],
+      "spoken": "bie2/hai4 pa4 !",
+      "de": "Hab keine Angst!"
+    },
+    {
+      "id": "h3-l17-s18",
+      "zh": "爷爷差不多好了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "差不多|cha4 bu5 duo1",
+        "好|hao3",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/cha4 bu5 duo1/hao3/le5 .",
+      "de": "Opa ist fast wieder gesund."
+    },
+    {
+      "id": "h3-l17-s19",
+      "zh": "我们差不多到了。",
+      "words": [
+        "我们|wo3 men5",
+        "差不多|cha4 bu5 duo1",
+        "到|dao4",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/cha4 bu5 duo1/dao4/le5 .",
+      "de": "Wir sind fast da."
+    },
+    {
+      "id": "h3-l17-s20",
+      "zh": "浩然跟他爸爸差不多高。",
+      "words": [
+        "浩然|hao4 ran2",
+        "跟|gen1",
+        "他|ta1",
+        "爸爸|ba4 ba5",
+        "差不多|cha4 bu5 duo1",
+        "高|gao1"
+      ],
+      "spoken": "hao4 ran2/gen1/ta1/ba4 ba5/cha4 bu5 duo1/gao1 .",
+      "de": "Haoran ist ungefähr so groß wie sein Vater."
+    },
+    {
+      "id": "h3-l17-s21",
+      "zh": "你害怕什么？",
+      "words": [
+        "你|ni3",
+        "害怕|hai4 pa4",
+        "什么|shen2 me5"
+      ],
+      "spoken": "ni3/hai4 pa4/shen2 me5 ?",
+      "de": "Wovor hast du Angst?"
+    },
+    {
+      "id": "h3-l17-s22",
+      "zh": "小时候我很害怕狗。",
+      "words": [
+        "小时候|xiao3 shi2 hou5",
+        "我|wo3",
+        "很|hen3",
+        "害怕|hai4 pa4",
+        "狗|gou3"
+      ],
+      "spoken": "xiao3 shi2 hou5/wo2/hen3/hai4 pa4/gou3 .",
+      "de": "Als Kind hatte ich große Angst vor Hunden.",
+      "alt": [
+        "我小时候很害怕狗。"
+      ]
+    },
+    {
+      "id": "h3-l17-v03",
+      "zh": "我吃了药就好多了。",
+      "words": [
+        "我|wo3",
+        "吃|chi1",
+        "了|le5",
+        "药|yao4",
+        "就|jiu4",
+        "好|hao3",
+        "多|duo1",
+        "了|le5"
+      ],
+      "spoken": "wo3/chi1/le5/yao4/jiu4/hao3/duo1/le5 .",
+      "de": "Nachdem ich die Medikamente genommen hatte, ging es mir gleich viel besser.",
+      "of": "h3-l17-s08"
+    },
+    {
+      "id": "h3-l17-v04",
+      "zh": "我们差不多到家了。",
+      "words": [
+        "我们|wo3 men5",
+        "差不多|cha4 bu5 duo1",
+        "到|dao4",
+        "家|jia1",
+        "了|le5"
+      ],
+      "spoken": "wo3 men5/cha4 bu5 duo1/dao4/jia1/le5 .",
+      "de": "Wir sind fast zu Hause.",
+      "of": "h3-l17-s19"
+    },
+    {
+      "id": "h3-l17-v05",
+      "zh": "欣怡说她不害怕。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "说|shuo1",
+        "她|ta1",
+        "不|bu4",
+        "害怕|hai4 pa4"
+      ],
+      "spoken": "xin1 yi2/shuo1/ta1/bu2/hai4 pa4 .",
+      "de": "Xinyi sagt, sie habe keine Angst.",
+      "of": "h3-l17-s16"
+    },
+    {
+      "id": "h3-l17-s23",
+      "zh": "爷爷在医院哪儿都没去。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "在|zai4",
+        "医院|yi1 yuan4",
+        "哪儿|na3 r5",
+        "都|dou1",
+        "没|mei2",
+        "去|qu4"
+      ],
+      "spoken": "ye2 ye5/zai4/yi1 yuan4/na3 r5/dou1/mei2/qu4 .",
+      "de": "Im Krankenhaus ist Opa nirgendwohin gegangen."
+    },
+    {
+      "id": "h3-l17-s24",
+      "zh": "谁都可以来看爷爷。",
+      "words": [
+        "谁|shei2",
+        "都|dou1",
+        "可以|ke3 yi3",
+        "来|lai2",
+        "看|kan4",
+        "爷爷|ye2 ye5"
+      ],
+      "spoken": "shei2/dou1/ke2 yi3/lai2/kan4/ye2 ye5 .",
+      "de": "Jeder darf Opa besuchen."
+    },
+    {
+      "id": "h3-l17-s25",
+      "zh": "爷爷现在什么都想吃。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "现在|xian4 zai4",
+        "什么|shen2 me5",
+        "都|dou1",
+        "想|xiang3",
+        "吃|chi1"
+      ],
+      "spoken": "ye2 ye5/xian4 zai4/shen2 me5/dou1/xiang3/chi1 .",
+      "de": "Jetzt will Opa alles essen.",
+      "alt": [
+        "现在爷爷什么都想吃。"
+      ]
+    },
+    {
+      "id": "h3-l17-s26",
+      "zh": "你想吃什么就吃什么吧。",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "吃|chi1",
+        "什么|shen2 me5",
+        "就|jiu4",
+        "吃|chi1",
+        "什么|shen2 me5",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/xiang3/chi1/shen2 me5/jiu4/chi1/shen2 me5/ba5 .",
+      "de": "Iss einfach, was du möchtest."
+    },
+    {
+      "id": "h3-l17-s27",
+      "zh": "这件事谁都知道。",
+      "words": [
+        "这|zhe4",
+        "件|jian4",
+        "事|shi4",
+        "谁|shei2",
+        "都|dou1",
+        "知道|zhi1 dao4"
+      ],
+      "spoken": "zhe4/jian4/shi4/shei2/dou1/zhi1 dao4 .",
+      "de": "Das weiß jeder."
+    },
+    {
+      "id": "h3-l17-s28",
+      "zh": "我什么都不想做。",
+      "words": [
+        "我|wo3",
+        "什么|shen2 me5",
+        "都|dou1",
+        "不|bu4",
+        "想|xiang3",
+        "做|zuo4"
+      ],
+      "spoken": "wo3/shen2 me5/dou1/bu4/xiang3/zuo4 .",
+      "de": "Ich habe zu gar nichts Lust."
+    },
+    {
+      "id": "h3-l17-s29",
+      "zh": "你哪天来都可以。",
+      "words": [
+        "你|ni3",
+        "哪|na3",
+        "天|tian1",
+        "来|lai2",
+        "都|dou1",
+        "可以|ke3 yi3"
+      ],
+      "spoken": "ni2/na3/tian1/lai2/dou1/ke2 yi3 .",
+      "de": "Du kannst an jedem Tag kommen."
+    },
+    {
+      "id": "h3-l17-v06",
+      "zh": "谁都可以来看你。",
+      "words": [
+        "谁|shei2",
+        "都|dou1",
+        "可以|ke3 yi3",
+        "来|lai2",
+        "看|kan4",
+        "你|ni3"
+      ],
+      "spoken": "shei2/dou1/ke2 yi3/lai2/kan4/ni3 .",
+      "de": "Jeder darf dich besuchen.",
+      "of": "h3-l17-s24"
+    },
+    {
+      "id": "h3-l17-v07",
+      "zh": "你想喝什么就喝什么吧。",
+      "words": [
+        "你|ni3",
+        "想|xiang3",
+        "喝|he1",
+        "什么|shen2 me5",
+        "就|jiu4",
+        "喝|he1",
+        "什么|shen2 me5",
+        "吧|ba5"
+      ],
+      "spoken": "ni2/xiang3/he1/shen2 me5/jiu4/he1/shen2 me5/ba5 .",
+      "de": "Trink einfach, was du möchtest.",
+      "of": "h3-l17-s26"
+    },
+    {
+      "id": "h3-l17-s30",
+      "zh": "爷爷出了院就去了公园。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "出|chu1|出院",
+        "了|le5",
+        "院|yuan4|出院",
+        "就|jiu4",
+        "去|qu4",
+        "了|le5",
+        "公园|gong1 yuan2"
+      ],
+      "spoken": "ye2 ye5/chu1/le5/yuan4/jiu4/qu4/le5/gong1 yuan2 .",
+      "de": "Gleich nach der Entlassung ist Opa in den Park gegangen."
+    },
+    {
+      "id": "h3-l17-s31",
+      "zh": "爷爷现在什么都不害怕了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "现在|xian4 zai4",
+        "什么|shen2 me5",
+        "都|dou1",
+        "不|bu4",
+        "害怕|hai4 pa4",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/xian4 zai4/shen2 me5/dou1/bu2/hai4 pa4/le5 .",
+      "de": "Jetzt hat Opa vor nichts mehr Angst.",
+      "alt": [
+        "现在爷爷什么都不害怕了。"
+      ]
+    },
+    {
+      "id": "h3-l17-s32",
+      "zh": "谁都不想住院。",
+      "words": [
+        "谁|shei2",
+        "都|dou1",
+        "不|bu4",
+        "想|xiang3",
+        "住院|zhu4 yuan4"
+      ],
+      "spoken": "shei2/dou1/bu4/xiang3/zhu4 yuan4 .",
+      "de": "Niemand will ins Krankenhaus."
+    },
+    {
+      "id": "h3-l17-s33",
+      "zh": "爷爷吃了饭就睡了。",
+      "words": [
+        "爷爷|ye2 ye5",
+        "吃|chi1",
+        "了|le5",
+        "饭|fan4",
+        "就|jiu4",
+        "睡|shui4",
+        "了|le5"
+      ],
+      "spoken": "ye2 ye5/chi1/le5/fan4/jiu4/shui4/le5 .",
+      "de": "Gleich nach dem Essen ist Opa eingeschlafen."
+    },
+    {
+      "id": "h3-l17-s34",
+      "zh": "这两个苹果差不多大。",
+      "words": [
+        "这|zhe4",
+        "两|liang3",
+        "个|ge4",
+        "苹果|ping2 guo3",
+        "差不多|cha4 bu5 duo1",
+        "大|da4"
+      ],
+      "spoken": "zhe4/liang3/ge5/ping2 guo3/cha4 bu5 duo1/da4 .",
+      "de": "Die beiden Äpfel sind ungefähr gleich groß."
+    },
+    {
+      "id": "h3-l17-v08",
+      "zh": "欣怡今天很开心。",
+      "words": [
+        "欣怡|xin1 yi2",
+        "今天|jin1 tian1",
+        "很|hen3",
+        "开心|kai1 xin1"
+      ],
+      "spoken": "xin1 yi2/jin1 tian1/hen3/kai1 xin1 .",
+      "de": "Xinyi ist heute richtig gut gelaunt.",
+      "alt": [
+        "今天欣怡很开心。"
+      ],
+      "of": "h3-l17-s11"
     }
   ]
 }
