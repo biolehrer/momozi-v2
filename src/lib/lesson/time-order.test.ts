@@ -25,6 +25,7 @@ describe('Zeitangabe vor oder nach dem Subjekt', () => {
     expect(timeOrders(S('我早上七点起床。', '我', '早上', '七', '点', '起床'))).toEqual(['早上我七点起床。', '早上七点我起床。'])
     expect(timeOrders(S('我六点半起床。', '我', '六', '点', '半', '起床'))).toEqual(['六点半我起床。'])
     expect(timeOrders(S('现在我两点十分走。', '现在', '我', '两', '点', '十', '分', '走'))).toEqual(['我现在两点十分走。'])
+    expect(timeOrders(S('我们八点一刻见吧。', '我们', '八', '点', '一', '刻', '见', '吧'))).toEqual(['八点一刻我们见吧。'])
     expect(timeOrders(S('我每天八点上班。', '我', '每', '天', '八', '点', '上班'))).toEqual(['每天我八点上班。', '每天八点我上班。'])
     expect(timeOrders(S('星期一你在学校吗？', '星期', '一', '你', '在', '学校', '吗'))).toEqual(['你星期一在学校吗？'])
   })

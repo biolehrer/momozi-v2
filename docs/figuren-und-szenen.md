@@ -261,5 +261,27 @@ Was die HSK-3-Lektionen über die Figuren festlegen:
 - Lena und Xinyi reden die Nachbarn mit 叔叔 und 阿姨 an, wie man Ältere aus der Nachbarschaft anspricht.
 - Rolle 2 (Mai): Lena eröffnet ein Konto und bekommt eine chinesische Bankkarte, Xinyi hilft ihr dabei. Danach kauft Lena ein gebrauchtes Fahrrad. Xinyi fährt jeden Tag mit dem Rad zur Uni, Paul jeden Tag mit dem Auto ins Krankenhaus.
 - Rund um die Wohnanlage: Die Uni liegt südlich der Wohnanlage, dazwischen erst der Supermarkt, dann die Bank; die U-Bahn-Station liegt südöstlich. Auf dem Weg zur Uni kommt man an zwei Kreuzungen vorbei. Zur Bank geht man zu Fuß, Bus oder Taxi braucht man nicht.
-- Lenas Rad ist eines Tages vor dem Supermarkt verschwunden. Wer es genommen hat, erzählt erst die Geschichte nach Lektion 8 (laut Struktur-Entwurf hat Haoran es geliehen, weil seines kaputt war).
+- Lenas Rad ist eines Tages vor dem Supermarkt verschwunden. Wer es genommen hat, erzählt erst die Geschichte nach Lektion 8: Haoran, weil seines kaputt war.
 - Herr Wang (王叔叔) kommt aus dem Nordosten Chinas (东北).
+- Rolle 3 (Juni): Haoran arbeitet in einem Büro im 八层, der Sitzungsraum ist im 三层. Sein Chef (经理) ist ein Mann und hat in den Sätzen keinen Namen. Der ältere Kollege 老李 ist ein alter Freund des Chefs und spielt gut Basketball. 老李 und der Chef nennen Haoran 小刘.
+- Normalerweise ist Haoran um halb neun im Büro. An einem Montag ist um Viertel nach neun Sitzung, und er kommt eine Viertelstunde zu spät; der Chef war schon um halb acht da, 老李 um acht. Mittags schläft Haoran normalerweise ein bisschen im Büro, 老李 auf seinem Stuhl.
+- Haorans Computer im Büro ist alt und geht eines Tages nicht an. Die E-Mail an den Chef schickt er mit dem Handy, aber an die falsche Adresse.
+- Die Sitzungen sind zu lang. Haorans Idee: alle Stühle aus dem Sitzungsraum holen. Der Chef beschließt, dass am nächsten Montag keiner sitzt, und die Sitzung ist nach zwanzig Minuten vorbei.
+- Im Juli will Haoran mit Lena und Xinyi verreisen, Xinyi hat dann Ferien. Haoran bittet um Urlaub; was der Chef sagt, erzählt erst die Geschichte nach Lektion 13, wohin die Reise geht, Rolle 6.
+
+| Nach | Text | Worum es geht |
+| --- | --- | --- |
+| Wohnung gesucht | Podcast „Ausziehen“ | Xinyi zieht mit Lena zusammen, zehn Minuten zu Fuß von ihren Eltern. Ihre Mutter war dagegen, ist jetzt einverstanden, bringt aber jeden Abend Essen, weil sie ihr Essen besser findet als Xinyis. Für Haoran ist das kein Ausziehen. Ein Zimmer für ihn gibt es nicht, aber er hilft am Samstag beim Umzug und bekommt dafür Jiaozi. |
+| Umzugstag | Gespräch „Zehn Stockwerke zu hoch“ | Der Fahrer der Umzugsfirma kommt wegen des Verkehrs zu spät. Lena sagt 是五层, er hört 十五层 und trägt die erste Kiste über die Treppe zehn Stockwerke zu hoch. Holen soll sie Paul, der jeden Morgen läuft. |
+| Neue Nachbarn | Geschichte „Tante Lena“ | Der vierjährige Sohn der Nachbarn nennt Xinyi 姐姐, Lena aber 阿姨. Xinyi meint, Lena gehe zu spät ins Bett, und nimmt ihr abends das Handy ab. Am nächsten Morgen nennt der Junge den Grund: Lena ist größer als seine Mutter. Seitdem setzt Lena sich hin, sobald sie ihn sieht. |
+| In der Bank | Gespräch „Am Bankschalter“ | Der Angestellte am Schalter liest im Pass „Hamburg“, hat dort zwei Jahre studiert und will Deutsch sprechen. Lena will Chinesisch sprechen und fragt ihn nach Hamburg; er schwärmt vom Hamburger Brot und vergisst darüber Karte und Deutsch. Zum Abschied sagen beide „Auf Wiedersehen“ auf Deutsch. |
+| Wo ist mein Fahrrad? | Geschichte „Wer hat das Fahrrad?“ | Lenas Rad ist vor dem Supermarkt weg. Abends steht es frisch gewaschen vor dem Haus: Haorans Rad war dort kaputtgegangen, er hatte es eilig und nahm Lenas. Er hatte dreimal angerufen, sie hat es nicht gehört. Lena hofft, dass sein Rad noch einmal kaputtgeht. |
+| Wo ist Norden? | Podcast „Immer nach Norden“ | Lena hat nach dem Weg gefragt und nur „东边就是东边“ gehört. Haoran gibt zu, dass er nie weiß, wo Norden ist, obwohl sein Vater Taxifahrer ist. Einmal war sein Handy leer, und er hörte „北边就是北边“; sein Vater holte ihn mit dem Auto ab. |
+
+Was die HSK-3-Texte über die Figuren festlegen:
+
+- Die neue Wohnung liegt zehn Minuten zu Fuß von Xinyis Eltern. Xinyis Mutter war gegen den Auszug, ist jetzt einverstanden und bringt jeden Abend Essen vorbei, weil sie ihr Essen besser findet als Xinyis; Lena freut sich darüber.
+- Das Kind von 王叔叔 und 李阿姨 ist ein Junge, vier Jahre alt. Lena ist größer als Frau Li.
+- Lenas Rad ist rot, die Freunde finden es schön. Haoran hat auch ein Rad.
+- Der Bankangestellte hat zwei Jahre in Hamburg studiert und findet Hamburger Brot besser als Pekinger.
+- Haoran findet Norden nie und schaut auf jedem Weg auf die Karte im Handy, auch auf dem Weg zu seinen Eltern. Dass sie von ihm aus im Norden wohnen, weiß er.
