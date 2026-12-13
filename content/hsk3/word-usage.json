@@ -1,0 +1,284 @@
+{
+  "level": 3,
+  "reviewed": {
+    "by": "Claude",
+    "date": "2026-12-13"
+  },
+  "usage": {
+    "方便|fang1 bian4": "Praktisch, gut gelegen: 小区离学校很近，很方便。 Bequem zum Sitzen oder Liegen heißt dagegen 舒服."
+  },
+  "groups": [
+    {
+      "id": "haus-stockwerk",
+      "de": "Haus, Gebäude, Stockwerk",
+      "lines": [
+        {
+          "words": [
+            "房子|fang2 zi5"
+          ],
+          "text": "Haus oder Wohnung, in der man wohnt: 我们在找房子。",
+          "cue": "Haus, Wohnung zum Wohnen"
+        },
+        {
+          "words": [
+            "楼|lou2"
+          ],
+          "text": "Das Gebäude, im Alltag auch das Stockwerk: 三楼, und 一楼 (yī lóu) ist das Erdgeschoss.",
+          "cue": "Gebäude; im Alltag auch Stockwerk"
+        },
+        {
+          "words": [
+            "层|ceng2"
+          ],
+          "text": "Zählt Stockwerke: 这个楼有二十层。 Mit Zahl davor auch das Geschoss: 五层.",
+          "cue": "zählt Stockwerke; auch das Geschoss"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Ihr wollt zusammenziehen: „Wir suchen eine Wohnung.“",
+          "answer": "房子|fang2 zi5",
+          "wrong": [
+            "楼|lou2"
+          ]
+        },
+        {
+          "text": "Das Hochhaus ist hoch: „Es hat zwanzig Stockwerke.“",
+          "answer": "层|ceng2",
+          "wrong": [
+            "楼|lou2"
+          ]
+        },
+        {
+          "text": "In der Wohnanlage stehen viele Gebäude: „Hier gibt es viele Häuser.“",
+          "answer": "楼|lou2",
+          "wrong": [
+            "层|ceng2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naehe",
+      "de": "in der Nähe",
+      "lines": [
+        {
+          "words": [
+            "附近|fu4 jin4"
+          ],
+          "text": "Die Gegend ringsum, steht wie ein Ort: 附近有超市吗？",
+          "cue": "die Gegend ringsum, wie ein Ort"
+        },
+        {
+          "words": [
+            "近|jin4"
+          ],
+          "text": "Nah als Eigenschaft, meist mit 离: 离学校很近 „nah an der Schule“.",
+          "cue": "nah als Eigenschaft: wie nah etwas ist"
+        }
+      ],
+      "tip": "附近 steht wie ein Ort (附近有…, 在附近); 近 sagt, wie nah etwas ist (很近).",
+      "quiz": [
+        {
+          "text": "Du fragst nach der Gegend: „Gibt es in der Nähe ein Krankenhaus?“",
+          "answer": "附近|fu4 jin4",
+          "wrong": [
+            "近|jin4"
+          ]
+        },
+        {
+          "text": "Bis zur Uni sind es fünf Minuten: „Die Uni ist sehr nah.“",
+          "answer": "近|jin4",
+          "wrong": [
+            "附近|fu4 jin4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ziemlich",
+      "de": "ziemlich, sehr",
+      "lines": [
+        {
+          "words": [
+            "挺|ting3"
+          ],
+          "text": "Umgangssprachlich „ziemlich, recht“, meist mit 的 am Ende: 房间挺大的。",
+          "cue": "ziemlich, recht; locker gesprochen"
+        },
+        {
+          "words": [
+            "比较|bi3 jiao4"
+          ],
+          "text": "Vor dem Adjektiv „relativ, eher“, verglichen mit anderem: 这个房子比较大。 Als Verb „vergleichen“.",
+          "cue": "relativ, eher (im Vergleich)"
+        },
+        {
+          "words": [
+            "很|hen3"
+          ],
+          "text": "Neutrales „sehr“, passt gesprochen und geschrieben: 很好.",
+          "cue": "neutrales „sehr“"
+        }
+      ],
+      "quiz": [
+        {
+          "text": "Du erzählst einer Freundin locker: „Die Wohnung ist ziemlich groß.“",
+          "answer": "挺|ting3",
+          "wrong": [
+            "很|hen3"
+          ]
+        },
+        {
+          "text": "Verglichen mit den anderen Wohnungen ist diese eher groß.",
+          "answer": "比较|bi3 jiao4",
+          "wrong": [
+            "很|hen3"
+          ]
+        },
+        {
+          "text": "In einem Aufsatz schreibst du: „Die Stadt ist sehr groß.“",
+          "answer": "很|hen3",
+          "wrong": [
+            "挺|ting3"
+          ]
+        }
+      ]
+    }
+  ],
+  "distinct": [
+    {
+      "words": [
+        "层|ceng2",
+        "班|ban1"
+      ],
+      "why": "Deutsches „Schicht“: 层 ist eine Lage oder ein Stockwerk (五层), 班 die Arbeitsschicht oder Klasse (上班, 三班)."
+    },
+    {
+      "words": [
+        "比较|bi3 jiao4",
+        "比|bi3"
+      ],
+      "why": "比 übt der Kurs als „als“ im Vergleich (他比我高); 比较 heißt vor Adjektiven „relativ, eher“ (Karte Nr. 164) und als Verb „vergleichen“."
+    },
+    {
+      "words": [
+        "挺|ting3",
+        "好|hao3",
+        "太|tai4",
+        "非常|fei1 chang2"
+      ],
+      "why": "好 heißt vor allem „gut“, „sehr“ nur im Ausruf (好冷！); 太 „zu (sehr)“ (太贵了); 非常 ist stärker als 很. Das zeigt die HSK-1-Gruppe „sehr“; 挺 steht in der Gruppe „ziemlich, sehr“."
+    },
+    {
+      "words": [
+        "方便|fang1 bian4",
+        "舒服|shu1 fu5"
+      ],
+      "why": "Deutsches „bequem“: 方便 heißt „praktisch, gut gelegen“ (很方便), 舒服 „angenehm für den Körper“ (这个沙发很舒服). Die Gebrauchszeile von 方便 sagt es."
+    },
+    {
+      "words": [
+        "咱们|zan2 men5",
+        "我们|wo3 men5"
+      ],
+      "why": "Den Unterschied erklärt die Karte Nr. 158: 咱们 schließt den Hörer immer ein, 我们 nicht unbedingt."
+    },
+    {
+      "words": [
+        "别人|bie2 ren2",
+        "别|bie2"
+      ],
+      "why": "别人 sind „andere Leute“ (别人的东西); 别 übt der Kurs als „nicht (tun)!“ (别走)."
+    },
+    {
+      "words": [
+        "搬家|ban1 jia1",
+        "搬|ban1"
+      ],
+      "why": "搬家 heißt „umziehen“ und steht ohne Objekt; 搬 heißt „tragen, wegbringen“ (搬箱子) und mit Ort „umziehen“ (搬到北京)."
+    },
+    {
+      "words": [
+        "搬|ban1",
+        "穿|chuan1"
+      ],
+      "why": "Deutsches „tragen“: 穿 heißt „Kleidung tragen“ (穿衣服), 搬 „etwas Schweres tragen, wegbringen“ (搬箱子)."
+    },
+    {
+      "words": [
+        "帮助|bang1 zhu4",
+        "帮|bang1",
+        "帮忙|bang1 mang2"
+      ],
+      "why": "帮助 klingt förmlicher und ist auch das Nomen „Hilfe“ (谢谢你的帮助); 帮 und 帮忙 zeigt die HSK-2-Gruppe „helfen“."
+    },
+    {
+      "words": [
+        "只能|zhi3 neng2",
+        "要|yao4"
+      ],
+      "why": "Deutsches „müssen“: 只能 heißt „nur können, keine Wahl haben“ (我们只能走楼梯), 要 „wollen, müssen“. Die Gruppe „müssen, sollen“ kommt mit 必须 und 应该."
+    },
+    {
+      "words": [
+        "地|di4",
+        "地方|di4 fang5"
+      ],
+      "why": "地 übt der Kurs als „Boden“ (扫地); jeder Ort, jede Stelle heißt 地方 (这儿没有地方了)."
+    },
+    {
+      "words": [
+        "卫生间|wei4 sheng1 jian1",
+        "洗手间|xi3 shou3 jian1"
+      ],
+      "why": "卫生间 ist das Bad mit Toilette in der Wohnung; 洗手间 sagt man höflich für die Toilette, auch im Restaurant."
+    },
+    {
+      "words": [
+        "屋子|wu1 zi5",
+        "房间|fang2 jian1"
+      ],
+      "why": "屋子 heißt im Alltag, besonders im Norden, wie 房间 „Zimmer“; beides ist richtig."
+    },
+    {
+      "words": [
+        "然后|ran2 hou4",
+        "那|na4",
+        "那么|na4 me5",
+        "就|jiu4"
+      ],
+      "why": "Deutsches „dann“: 然后 heißt „danach, als Nächstes“ (先 … 然后 …); 那 und 那么 „dann, in dem Fall“ am Satzanfang; 就 „dann“ vor dem Verb."
+    },
+    {
+      "words": [
+        "张|zhang1",
+        "打开|da3 kai1",
+        "开|kai1"
+      ],
+      "why": "张 übt der Kurs als Zählwort (一张床); „öffnen, einschalten“ heißen 打开 und 开."
+    },
+    {
+      "words": [
+        "中间|zhong1 jian1",
+        "间|jian1"
+      ],
+      "why": "中间 heißt „Mitte, in der Mitte, zwischen“ (屋子中间); 间 übt der Kurs als Zählwort für Räume (一间屋子)."
+    },
+    {
+      "words": [
+        "养|yang3",
+        "拿|na2"
+      ],
+      "why": "Deutsches „halten“: 养 heißt „Tiere halten, großziehen“ (养猫), 拿 „in der Hand halten, nehmen“."
+    }
+  ],
+  "examples": {
+    "小区离学校很近，很方便。": "Die Wohnanlage liegt nah an der Uni, das ist praktisch.",
+    "我们在找房子。": "Wir suchen eine Wohnung.",
+    "这个楼有二十层。": "Dieses Haus hat zwanzig Stockwerke.",
+    "附近有超市吗？": "Gibt es in der Nähe einen Supermarkt?",
+    "房间挺大的。": "Die Zimmer sind ziemlich groß.",
+    "这个房子比较大。": "Diese Wohnung ist relativ groß."
+  }
+}

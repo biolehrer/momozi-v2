@@ -9,7 +9,8 @@
 //   - hide: aufsteigende, gültige Strichnummern des Zeichens, so viele wie der Baustein Striche hat
 //   - noMeaning steht, wo content/bausteine.json das Zeichen unter noMeaning des Bausteins nennt
 //   - forms: jeder Baustein dort ergäbe an derselben Stelle mit demselben Rest genau das genannte Zeichen, und das steht
-//     als Einzelwort in den HSK-Listen (die Rückmeldung zeigt es mit Pinyin und Bedeutung)
+//     als Einzelwort in den HSK-Listen (die Rückmeldung zeigt es mit Pinyin und Bedeutung). Ein unbekannter Rest („？“ in
+//     den Zerlegungsdaten) ist nie derselbe: 节 ⿱艹？ und 足 ⿱口？ haben unten verschiedene Teile
 import { COMPLETE_PLACES } from '../../src/lib/content.ts'
 import { checkReviewed, type Problems } from './rules.ts'
 import { VARIANTS, type Zerlegung } from './zerlegung.ts'
@@ -100,7 +101,8 @@ export function checkComplete(file: string, data: unknown, level: number, ctx: C
           }
           if (!ctx.singles.has(x)) problems.push(`${where}: forms: ${x} steht nicht als Einzelwort in den HSK-Listen`)
           const sx = ctx.zerlegung.split(x)
-          const fits = !!sx && sx.op === place.op && sx.parts.length === 2 && norm(sx.parts[place.at]) === norm(other) && sx.parts[1 - place.at] === rest
+          const fits =
+            rest !== '？' && !!sx && sx.op === place.op && sx.parts.length === 2 && norm(sx.parts[place.at]) === norm(other) && sx.parts[1 - place.at] === rest
           if (!fits) problems.push(`${where}: forms: ${other} an Stelle von ${part} ergibt laut Zerlegung nicht ${x}`)
         }
     }
